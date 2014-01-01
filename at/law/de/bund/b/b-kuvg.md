@@ -334,7 +334,7 @@ Ab 1.1.2015 beträgt die Höchstbeitragsgrundlage 4 650,00 € vgl. BGBl. II Nr.
 (3) Weist der Versicherte/die Versicherte für die geringfügige Tätigkeit bis zum 30. Juni des Kalenderjahres, das dem Jahr der Beitragsgrundlagenbildung gemäß den Abs. 1 und 2 folgt, die tatsächlichen allgemeinen monatlichen Beitragsgrundlagen für die einzelnen Kalendermonate nach, so sind diese für die Feststellung der Vollversicherungspflicht und für die Bemessung der Beiträge maßgeblich.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40145263","since":"2013-01-01","amended_by":"BGBl. II Nr. 441/2012"} -->
+<!-- {"label":"§ 20","id":"NOR40161885","since":"2014-01-01","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Allgemeine Beiträge**
 § 20. (1) Als allgemeiner Beitrag sind, sofern sich nicht aus Abs. 2 etwas anderes ergibt, 6,70 % der Beitragsgrundlage (§ 19) zu leisten.
@@ -386,7 +386,7 @@ der Beitragsgrundlage.
 (2) Der Zusatzbeitrag nach § 20a sowie der Pauschalbeitrag nach § 20d sind unter Bedachtnahme auf Abs. 1 auch von den Sonderzahlungen zu leisten.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40137790","since":"2012-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 22","id":"NOR40161887","since":"2014-01-01","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Aufteilung der Beitragslast**
 § 22. (1) Von den nach den §§ 20 Abs. 1 und 21 festgesetzten Beiträgen entfallen auf den Versicherten 3,75% der Beitragsgrundlage und auf den Dienstgeber 2,95 % der Beitragsgrundlage. ist die Beitragsgrundlage ein Waisenversorgungsgenuß, so hat der Dienstgeber den Beitrag zur Gänze allein zu tragen.
@@ -1212,7 +1212,7 @@ notwendig sind und sich nicht aus der Benützung öffentlicher Verkehrsmittel in
 § 83a. § 31c ASVG ist mit der Maßgabe anzuwenden, dass in der Satzung vorzusehen ist, von welchen anspruchsberechtigten Personen ein Service-Entgelt einzuheben ist. Die Satzung hat hiebei auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt Bedacht zu nehmen.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40110466","since":"2008-10-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 84","id":"NOR40146686","since":"2014-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **3. Unterabschnitt**
 **Sonderbestimmungen über das Leistungsrecht der Versicherten nach § 1 Abs. 1 Z 17 bis 23 sowie der Selbstversicherten nach § 7a Abs. 2 Z 1 mit Ausnahme der in § 1 Abs. 1 Z 5 genannten Personen**
@@ -1232,13 +1232,13 @@ Anspruchsberechtigung während der Dauer der Versicherung und nach dem Ausscheid
 Satzungsermächtigung über das Verfahren zur Feststellung des Versicherungsfalles bei Arbeitsunfähigkeit infolge Krankheit gemäß § 131 Abs. 2 erster Satz,
 Jugendlichenuntersuchungen gemäß § 132a,
 Dauer der Krankenbehandlung gemäß § 134,
-Krankengeld gemäß den §§ 138 bis 143 und
+Krankengeld gemäß den §§ 138 bis 143 und Rehabilitationsgeld gemäß § 143a und
 Wochengeld gemäß den §§ 162 sowie 165 bis 168.
 (2) Für Selbstversicherte nach § 7a Abs. 2 Z 1 mit Ausnahme der in § 1 Abs. 1 Z 5 genannten Personen ist Abs. 1 mit der Maßgabe anzuwenden, dass der Höhe nach Krankengeld nach § 141 Abs. 5 ASVG und Wochengeld nach § 162 Abs. 3a Z 1 ASVG gebührt.
 (3) Auf Personen nach § 1 Abs. 1 Z 20 sind die Bestimmungen über das Wochengeld nach den §§ 162 bis 168 ASVG anzuwenden.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR12117808","since":"1999-01-01","amended_by":"BGBl. I Nr. 174/1999"} -->
+<!-- {"label":"§ 85","id":"NOR40167915","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Grundlage für die Bemessung des Krankengeldes**
 § 85. Abweichend von den Bestimmungen des Allgemeinen Sozialversicherungsgesetzes ist Bemessungsgrundlage für das Krankengeld gemäß den §§ 138 ff ASVG ein Dreißigstel der um ein Sechstel erhöhten Beitragsgrundlage im letzten Monat mit vollem Entgeltanspruch. Kommt ein solcher Monat nicht in Betracht, so ist der Monat des Eintrittes des Versicherungsfalles maßgebend.
@@ -1624,11 +1624,24 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 **Belastungsausgleich für den Aufwand für Anstalts(Entbindungsheim)pflege**
 § 118a. Für den Ausgleich der sich aus der Durchführung der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens ergebenden unterschiedlichen Belastungen der Krankenversicherungsträger ist § 322a des Allgemeinen Sozialversicherungsgesetzes entsprechend anzuwenden.
 
+## § 118b
+<!-- {"label":"§ 118b","id":"NOR40146687","since":"2014-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
+
+**Kostenersatz für die Leistung von Rehabilitationsgeld**
+§ 118b. (1) Die Pensionsversicherungsanstalt hat der Versicherungsanstalt für nach diesem Bundesgesetz krankenversicherte BezieherInnen von Rehabilitationsgeld (§ 143a ASVG) die ausgewiesenen tatsächlichen Kosten für das Rehabilitationsgeld sowie die anteiligen Verwaltungskosten zu ersetzen. Zur Ermittlung des Kostenersatzes hat die Versicherungsanstalt eine eigene Kostenstelle zu führen. Der Aufwandersatz hat quartalsmäßig jeweils bis zum Ende des Folgemonats nach entsprechender Rechnungslegung zu erfolgen.
+(2) Die Pensionsversicherungsanstalt hat für nach diesem Bundesgesetz krankenversicherte BezieherInnen von Rehabilitationsgeld an die Versicherungsanstalt einen pauschalen Krankenversicherungsbeitrag in der Höhe von 7,65 % der Aufwendungen für das Rehabilitationsgeld zu entrichten.
+
 ## § 119
 <!-- {"label":"§ 119","id":"NOR40027227","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
 
 **Gegenseitige Verwaltungshilfe**
 § 119. Die Versicherungsanstalt und die übrigen Träger der Sozialversicherung (der Hauptverband der österreichischen Sozialversicherungsträger) sind verpflichtet, bei Erfüllung ihrer Aufgaben einander zu unterstützen; sie haben insbesondere Ersuchen, die zu diesem Zweck an sie ergehen, im Rahmen ihrer sachlichen und örtlichen Zuständigkeit zu entsprechen und auch unaufgefordert anderen Versicherungsträgern alle Mitteilungen zukommen zu lassen, die für deren Geschäftsbetrieb von Wichtigkeit sind, sowie Anträge und Meldungen fristwahrend weiterzuleiten. Die Verpflichtung zur gegenseitigen Hilfe bezieht sich auch auf die Übermittlung von Daten im Sinne des § 4 des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, im automationsunterstützten Datenverkehr zwischen der Versicherungsanstalt und den übrigen Trägern der Sozialversicherung (Hauptverband der österreichischen Sozialversicherungsträger), die zur Durchführung des Melde- und Beitragsverfahrens, zur Erbringung von Leistungen sowie zur Durchsetzung von Ersatzansprüchen notwendig sind.
+
+## § 119a
+<!-- {"label":"§ 119a","id":"NOR40146688","since":"2014-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
+
+**Akademie für ärztliche und pflegerische Begutachtung**
+§ 119a. Für die Ausbildung von Personen, die zur Erstellung von Gutachten in Angelegenheiten der Dienstunfähigkeit und des Pflegegeldes im Sinne des Bundespflegegeldgesetzes herangezogen werden dürfen, hat die Versicherungsanstalt gemeinsam mit den Trägern der Pensionsversicherung nach dem ASVG, GSVG und BSVG im Rahmen eines gemeinnützigen Vereines eine Akademie für ärztliche und pflegerische Begutachtung aufzubauen und zu betreiben.
 
 ## § 120
 <!-- {"label":"§ 120","id":"NOR12095607","since":"1980-01-01","amended_by":"BGBl. Nr. 534/1979"} -->
@@ -1698,7 +1711,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 § 127. Für die Verjährung der Ersatzansprüche nach diesem Bundesgesetz gelten die Bestimmungen des § 1489 des Allgemeinen Bürgerlichen Gesetzbuches.
 
 ## § 128
-<!-- {"label":"§ 128","id":"NOR40071329","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
+<!-- {"label":"§ 128","id":"NOR40153353","since":"2014-01-01","amended_by":"BGBl. I Nr. 130/2013"} -->
 
 **ABSCHNITT III**
 **Beziehungen zu den Vertragspartnern**
@@ -1707,7 +1720,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 - 2. die für jedes Land gemäß den §§ 344, 345 und 345a des Allgemeinen Sozialversicherungsgesetzes errichteten Kommissionen und die gemäß § 346 des Allgemeinen Sozialversicherungsgesetzes errichtete Bundesschiedskommission auch zuständig ist, wenn am Verfahren die Versicherungsanstalt öffentlich Bediensteter beteiligt ist.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR12095616","since":"1987-01-01","amended_by":"BGBl. Nr. 104/1985"} -->
+<!-- {"label":"§ 129","id":"NOR40154147","since":"2014-01-01","amended_by":"BGBl. I Nr. 139/2013"} -->
 
 **ABSCHNITT IV**
 **Verfahren**
@@ -2744,7 +2757,7 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 § 229. Die §§ 22b Abs. 1, 27a, 121 Abs. 4 und 152 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2011 treten mit 1. Jänner 2012 in Kraft.
 
 ## § 230
-<!-- {"label":"§ 230","id":"NOR40137792","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 230","id":"NOR40161889","since":"2014-01-01","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Schlussbestimmungen zu Art. 52 des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35**
 § 230. Es treten in Kraft:
