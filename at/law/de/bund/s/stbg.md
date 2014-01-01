@@ -577,11 +577,6 @@ jede von ihr in Angelegenheiten der Staatsbürgerschaft ausgestellte Bestätigun
   - f) ein durchbrechendes Vaterschaftsanerkenntnis gemäß § 147 ABGB.
 - 6. (Anm.: aufgehoben durch BGBl. I Nr. 38/2011)
 
-## § 54
-<!-- {"label":"§ 54","id":"NOR12061402","since":"1985-07-31"} -->
-
-§ 54. Jede Entscheidung, die den Familien- oder Vornamen einer Person beeinflußt, ist von der entscheidenden Behörde unverzüglich der Evidenzstelle mitzuteilen, wenn diese Entscheidung eine Person betrifft, welche die Staatsbürgerschaft besitzt oder besessen hat, und die Entscheidung nicht schon nach § 53 mitzuteilen ist.
-
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12061403","since":"1985-07-31"} -->
 
