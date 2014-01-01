@@ -237,13 +237,13 @@ Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssi
 (3) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat nähere Bestimmungen über Form und Inhalt der Hebammenausweise durch Verordnung festzulegen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12137390","since":"1994-04-29"} -->
+<!-- {"label":"§ 17","id":"NOR40150035","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Fortbildung bei Ausbildung außerhalb des EWR**
 § 17. (1) Personen, die eine außerhalb des Europäischen Wirtschaftsraumes erworbene Urkunde über eine abgeschlossene Hebammenausbildung besitzen, die der in diesem Bundesgesetz geregelten Ausbildung gleichwertig ist, dürfen zu Fortbildungszwecken eine Tätigkeit als Hebamme gemäß einer vom Landeshauptmann erteilten Bewilligung bis zur Dauer eines Jahres ausüben. Diese Bewilligung kann um ein Jahr verlängert werden. Eine weitere Fortbildung ist jeweils frühestens nach Ablauf von fünf Jahren für die Dauer von jeweils höchstens einem Jahr möglich.
 (2) Die Bewilligung ist unter Bedachtnahme auf die Kenntnisse und Fertigkeiten, die in der Ausbildung vermittelt worden sind, zu erteilen. Fehlendes grundlegendes Wissen in berufsspezifischen Fächern oder mangelnde Deutschkenntnisse schließen eine Tätigkeit zu Fortbildungszwecken aus.
 (3) Die Bewilligung ist auf die Ausübung der Tätigkeit in Krankenanstalten zu beschränken.
-(4) Gegen Bescheide des Landeshauptmannes gemäß Abs. 1 ist eine Berufung nicht zulässig.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40120586","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
@@ -273,7 +273,7 @@ erfolgen.
 § 20. Im Zusammenhang mit der freiberuflichen Berufsausübung ist eine dem beruflichen Ansehen abträgliche, insbesondere jede vergleichende, diskriminierende, unsachliche oder marktschreierische Anpreisung oder Werbung verboten.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40097183","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 21","id":"NOR40150036","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Vorübergehende freiberufliche Berufsausübung - EWR**
 § 21. (1) Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft, die den Hebammenberuf in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft rechtmäßig ausüben, sind berechtigt, von ihrem ausländischen Berufssitz oder Dienstort aus im Rahmen des Dienstleistungsverkehrs vorübergehend Dienstleistungen der Hebamme in Österreich ohne Eintragung in das Hebammenregister zu erbringen.
@@ -284,7 +284,7 @@ erfolgen.
 (3) Die Meldung gemäß Abs. 2 ist einmal jährlich zu erneuern, wenn die Dienstleistungserbringerin/der Dienstleistungserbringer beabsichtigt, während des betreffenden Jahres vorübergehend Dienstleistungen als Hebamme zu erbringen. Bei wesentlichen Änderungen gegenüber dem in den Urkunden gemäß Abs. 2 Z 1 bis 3 bescheinigten Sachverhalt sind die entsprechenden ergänzenden Urkunden vorzulegen.
 (4) Legt eine Dienstleistungserbringerin/ein Dienstleistungserbringer bei der Meldung gemäß Abs. 2 einen Qualifikationsnachweis gemäß § 12 Abs. 1 Z 4 oder 5 vor, hat das Österreichische Hebammengremium vor Aufnahme der vorübergehenden Dienstleistung zur Verhinderung einer schwerwiegenden Beeinträchtigung der Gesundheit der Dienstleistungsempfängerin auf Grund mangelnder Berufsqualifikation der Dienstleistungserbringerin/des Dienstleistungserbringers deren/dessen Qualifikation nachzuprüfen.
 (5) Das Österreichische Hebammengremium hat innerhalb eines Monats nach vollständiger Meldung gemäß Abs. 2 die Dienstleistungserbringerin/den Dienstleistungserbringer über die Entscheidung betreffend die Nachprüfung der Berufsqualifikation gemäß Abs. 4 und deren Ergebnis bzw. bei Verzögerung der Entscheidung über die Gründe für die Verzögerung sowie über den Zeitplan für die Entscheidung zu unterrichten. Die Entscheidung betreffend die Nachprüfung gemäß Abs. 4 hat spätestens innerhalb von zwei Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
-(6) Ergibt die Nachprüfung gemäß Abs. 4, dass ein wesentlicher Unterschied zwischen der Qualifikation der Dienstleistungserbringerin/des Dienstleistungserbringers und der für die Ausübung der entsprechenden Tätigkeiten nach diesem Bundesgesetz erforderlichen Qualifikation besteht, der die Gesundheit der Dienstleistungsempfängerin gefährden könnte, hat das Österreichische Hebammengremium der Dienstleistungserbringerin/dem Dienstleistungserbringer die Möglichkeit zu geben, innerhalb eines Monats ab Zustellung der Entscheidung im Rahmen einer Eignungsprüfung die fehlenden Kenntnisse und Fertigkeiten nachzuweisen. Kann die Dienstleistungserbringerin/der Dienstleistungserbringer die fehlenden Kenntnisse und Fertigkeiten im Rahmen der Eignungsprüfung nicht nachweisen, hat das Österreichische Hebammengremium dieser/diesem die vorübergehende Erbringung von Dienstleistungen als Hebamme mit Bescheid zu untersagen. Gegen diese Entscheidung ist kein ordentliches Rechtsmittel zulässig.
+(6) Ergibt die Nachprüfung gemäß Abs. 4, dass ein wesentlicher Unterschied zwischen der Qualifikation der Dienstleistungserbringerin/des Dienstleistungserbringers und der für die Ausübung der entsprechenden Tätigkeiten nach diesem Bundesgesetz erforderlichen Qualifikation besteht, der die Gesundheit der Dienstleistungsempfängerin gefährden könnte, hat das Österreichische Hebammengremium der Dienstleistungserbringerin/dem Dienstleistungserbringer die Möglichkeit zu geben, innerhalb eines Monats ab Zustellung der Entscheidung im Rahmen einer Eignungsprüfung die fehlenden Kenntnisse und Fertigkeiten nachzuweisen. Kann die Dienstleistungserbringerin/der Dienstleistungserbringer die fehlenden Kenntnisse und Fertigkeiten im Rahmen der Eignungsprüfung nicht nachweisen, hat das Österreichische Hebammengremium dieser/diesem die vorübergehende Erbringung von Dienstleistungen als Hebamme mit Bescheid zu untersagen.
 (7) Die Erbringung der vorübergehenden Dienstleistung darf
 - 1. in Fällen des Abs. 4 nach positiver Entscheidung des Österreichischen Hebammengremiums oder nach Ablauf der in Abs. 5 und 6 angeführten Fristen,
 - 2. ansonsten nach vollständiger Meldung gemäß Abs. 2
@@ -297,7 +297,7 @@ aufgenommen werden.
 - 2. ihr/ihm die Berechtigung zur Berufsausübung zum Zeitpunkt der Ausstellung der Bescheinigung nicht zurückgenommen ist.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40099843","since":"2008-07-04","amended_by":"BGBl. I Nr. 102/2008"} -->
+<!-- {"label":"§ 22","id":"NOR40156290","since":"2014-01-01","amended_by":"BGBl. I Nr. 197/2013"} -->
 
 **Zurücknahme der Berufsberechtigung**
 § 22. (1) Der Landeshauptmann hat die Berechtigung zur Berufsausübung zurückzunehmen, wenn
@@ -323,7 +323,7 @@ aufgenommen werden.
 (7) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat durch Verordnung nähere Bestimmungen über Form und Inhalt des Fortbildungspasses festzulegen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12137412","since":"1994-04-29"} -->
+<!-- {"label":"§ 38","id":"NOR40150037","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Sonderausbildung**
 § 38. (1) Hebammen können zur Erlangung zusätzlicher, für die Ausübung von Lehr- und Führungsaufgaben erforderlicher Kenntnisse und Fertigkeiten Sonderausbildungskurse besuchen, die für
@@ -332,7 +332,7 @@ aufgenommen werden.
 - 3. für Hebammen
 eingerichtet werden.
 (2) Die Abhaltung eines Sonderausbildungskurses gemäß Abs. 1 Z 3 bedarf der Bewilligung des Landeshauptmannes. Die Bewilligung ist zu erteilen, wenn die Voraussetzungen für die Vermittlung der für die Lehr- und Führungsaufgaben erforderlichen Kenntnisse und Fertigkeiten gewährleistet sind.
-(3) Gegen Bescheide des Landeshauptmannes gemäß Abs. 2 ist eine Berufung nicht zulässig.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 80/2013)
 (4) Nach Abschluß eines Kurses gemäß Abs. 1 Z 3 ist eine kommissionelle Prüfung abzunehmen. Über die erfolgreich abgelegte Prüfung ist ein Zeugnis auszustellen.
 (5) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz kann durch Verordnung nähere Vorschriften über den Lehrplan und die Abhaltung der Kurse unter Bedachtnahme auf einen geordneten und zweckmäßigen Kursbetrieb sowie über die Durchführung der Prüfungen, die Prüfungskommission, die Wertung der Prüfungsergebnisse und über die Voraussetzungen, unter denen eine Prüfung wiederholt werden kann sowie über Form und Inhalt der auszustellenden Prüfungszeugnisse erlassen.
 (6) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz kann durch Verordnung feststellen, daß Hochschullehrgänge gemäß § 18 Allgemeines Hochschul-Studiengesetz, BGBl. Nr. 177/1966, in der jeweils geltenden Fassung, oder Lehrgänge gemäß § 40a leg. cit. den gemäß Abs. 1 Z 3 eingerichteten Sonderausbildungskursen gleichgehalten sind, sofern sie die Vermittlung einer die Erfordernisse des Hebammenberufes berücksichtigenden ausreichenden Ausbildung gewährleisten.
@@ -436,14 +436,10 @@ nach vollständiger Vorlage der Unterlagen zu erledigen.
 (8) Das Österreichische Hebammengremium hat den Landeshauptmann umgehend darüber zu informieren, wenn bei Hebammen die für die Berufsausübung erforderlichen Voraussetzungen gemäß § 10 nicht oder nicht mehr vorliegen.
 
 ## § 42b
-<!-- {"label":"§ 42b","id":"NOR40099847","since":"2008-07-04","amended_by":"BGBl. I Nr. 102/2008"} -->
+<!-- {"label":"§ 42b","id":"NOR40150038","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Versagung der Eintragung**
-§ 42b. (1) Erfüllt die betreffende Person die Erfordernisse gemäß § 10 Z 1 bis 4 sowie gegebenenfalls § 42a Abs. 2 nicht, so hat das Österreichische Hebammengremium die Eintragung in das Hebammenregister mit Bescheid zu versagen.
-(2) Gegen Bescheide des Österreichischen Hebammengremiums gemäß Abs. 1 steht die Berufung an den unabhängigen Verwaltungssenat jenes Landes offen, in dessen Bereich die betreffende Person
-- 1. den in Aussicht genommenen Berufssitz oder Dienstort oder, sofern ein solcher noch nicht in Aussicht genommen ist,
-- 2. den Hauptwohnsitz
-hat.
+§ 42b. Erfüllt die betreffende Person die Erfordernisse gemäß § 10 Z 1 bis 4 sowie gegebenenfalls § 42a Abs. 2 nicht, so hat das Österreichische Hebammengremium die Eintragung in das Hebammenregister mit Bescheid zu versagen.
 
 ## § 42c
 <!-- {"label":"§ 42c","id":"NOR40099848","since":"2008-07-04","amended_by":"BGBl. I Nr. 102/2008"} -->
@@ -457,7 +453,7 @@ hat.
 (2) Das Österreichische Hebammengremium hat die erforderlichen Änderungen und Ergänzungen im Hebammenregister vorzunehmen.
 
 ## § 42d
-<!-- {"label":"§ 42d","id":"NOR40099849","since":"2008-07-04","amended_by":"BGBl. I Nr. 102/2008"} -->
+<!-- {"label":"§ 42d","id":"NOR40156294","since":"2014-01-01","amended_by":"BGBl. I Nr. 197/2013"} -->
 
 **Streichung aus dem Hebammenregister**
 § 42d. (1) Das Österreichische Hebammengremium hat in folgenden Fällen die Streichung aus dem Hebammenregister vorzunehmen:
