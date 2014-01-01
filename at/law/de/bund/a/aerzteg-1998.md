@@ -299,12 +299,6 @@ Die nach Z 3 erforderliche Berufserfahrung hat die Lehrgruppenpraxis durch eine 
 (8) Die in Ausbildung stehenden Turnusärzte sind vom Leiter des Lehrambulatoriums bis längstens 15. Jänner und 15. Juli eines jeden Jahres schriftlich im Wege der Landesärztekammer der Österreichischen Ärztekammer unter Angabe des Namens und des Geburtsdatums jeweils zum Stichtag 1. Jänner und 1. Juli eines jeden Jahres bekannt zu geben.
 (9) Eine rückwirkende Anerkennung von Lehrambulatorien oder Festsetzung von Ausbildungsstellen ist nur auf Antrag und nur für einen Zeitraum zulässig, in dem die hiefür geltenden Voraussetzungen ohne Unterbrechung vorgelegen sind. Die Anerkennung als Lehrambulatorium oder Festsetzung einer Ausbildungsstelle ist von der Österreichischen Ärztekammer zurückzunehmen, wenn sich die für die Anerkennung als Lehrambulatorium oder für die Festsetzung einer Ausbildungsstelle maßgeblichen Umstände geändert haben oder nachträglich hervorkommt, dass eine hiefür erforderliche Voraussetzung schon ursprünglich nicht bestanden hat.
 
-## § 13a
-<!-- {"label":"§ 13a","id":"NOR40114435","since":"2010-01-01"} -->
-
-**Rechtsmittelverfahren**
-§ 13a. Bescheide der Österreichischen Ärztekammer in den Angelegenheiten der §§ 9, 10, 11 und 13 können durch Berufung unmittelbar beim unabhängigen Verwaltungssenat des Landes, in dessen Bereich die Anerkennung der Ausbildungseinrichtung beabsichtigt ist, angefochten werden.
-
 ## § 13b
 <!-- {"label":"§ 13b","id":"NOR40114436","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
@@ -577,12 +571,6 @@ sind, jedoch nicht gemäß § 4 zur ärztlichen Berufsausübung berechtigt sind 
 (8) § 27 über die Eintragung in die Ärzteliste und § 59 über das Erlöschen der Berechtigung zur Berufsausübung sind auf die im Abs. 1 genannten Ärzte mit der Maßgabe entsprechend anzuwenden, dass der Wegfall einer für die Bewilligung erforderlichen Voraussetzung nicht zur Erfüllung der Voraussetzungen gemäß § 4 führt.
 (9) Zeiten einer ärztlichen Tätigkeit in unselbstständiger Stellung zu Studienzwecken sind auf die Ausbildung zum Arzt für Allgemeinmedizin, zum Facharzt oder in einem Additivfach nicht anrechenbar.
 
-## § 35a
-<!-- {"label":"§ 35a","id":"NOR40029488","since":"2002-08-01"} -->
-
-**Rechtsmittelverfahren**
-§ 35a. Bescheide der Österreichischen Ärztekammer in den Angelegenheiten der §§ 32, 33 und 35 können durch Berufung unmittelbar beim unabhängigen Verwaltungssenat des Landes, in dessen Bereich die Ausübung der ärztlichen Tätigkeit beabsichtigt ist, angefochten werden.
-
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40106866","since":"2007-10-20","amended_by":"BGBl. I Nr. 62/2009"} -->
 
@@ -602,7 +590,7 @@ sind, jedoch nicht gemäß § 4 zur ärztlichen Berufsausübung berechtigt sind 
 (2) Ärzte gemäß Abs. 1 sind ab dem Tag der Aufnahme der Ausübung des ärztlichen Berufes ordentliche Kammermitglieder jener Ärztekammer, in deren Bereich sie den ärztlichen Beruf ausüben. Sie sind unbeschadet der Nichtanwendung des § 69 verpflichtet, die von der Ärztekammer im Rahmen ihres gesetzlichen Wirkungskreises gefassten Beschlüsse, die das Ansehen der in Österreich tätigen Ärzteschaft oder die Berufspflichten betreffen, zu befolgen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40114440","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+<!-- {"label":"§ 37","id":"NOR40150140","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Freier Dienstleistungsverkehr**
 § 37. (1) Staatsangehörige eines EWR-Vertragsstaates oder der Schweizerischen Eidgenossenschaft, die den ärztlichen Beruf in einem der übrigen EWR-Vertragsstaaten oder der Schweizerischen Eidgenossenschaft rechtmäßig ausüben, dürfen von ihrem ausländischen Berufssitz oder Dienstort aus im Rahmen des Dienstleistungsverkehrs in Österreich unter der entsprechenden Berufsbezeichnung gemäß § 43 Abs. 2 ärztlich tätig werden. Die Erbringung einer Dienstleistung im Sinne der folgenden Absätze liegt vor, wenn die ärztliche Tätigkeit vorübergehend und gelegentlich erfolgt, was im Einzelfall, insbesondere anhand der Dauer, der Häufigkeit, der regelmäßigen Wiederkehr und der Kontinuität der Tätigkeit, zu beurteilen ist.
@@ -620,13 +608,13 @@ Die Urkunden sind im Original oder in beglaubigter Abschrift und fremdsprachige 
 - 1. über ihre Entscheidung, seine Qualifikation nicht nachzuprüfen, oder
 - 2. bei Vornahme der Nachprüfung über deren Ergebnis
 zu unterrichten. Wenn Schwierigkeiten, insbesondere inhaltliche oder formale Verfahrensfragen, auftreten, die zu einer Verzögerung führen könnten, hat die Österreichische Ärztekammer den Dienstleistungserbringer jedenfalls innerhalb eines Monats über die Gründe der Verzögerung sowie über den Zeitplan der Entscheidung zu unterrichten. Die Entscheidung über die Nachprüfung gemäß Abs. 4 hat jedenfalls spätestens innerhalb von zwei Monaten nach Vorlage der vollständigen Unterlagen zu erfolgen.
-(7) Wenn die Nachprüfung ergibt, dass ein wesentlicher Unterschied zwischen der ärztlichen Qualifikation des Dienstleistungserbringers und der entsprechenden österreichischen ärztlichen Ausbildung besteht und mit einer Gefährdung der Gesundheit des Dienstleistungsempfängers einhergeht, hat die Österreichische Ärztekammer dem Dienstleistungserbringer innerhalb eines Monats ab Zustellung der Entscheidung die Möglichkeit zu geben, im Rahmen einer Eignungsprüfung nachzuweisen, dass er die fehlenden Kenntnisse, Erfahrungen und Fertigkeiten erworben hat. Wenn der Dienstleistungserbringer diesen Nachweis nicht erbringen kann, hat der Präsident der Österreichischen Ärztekammer ihm die Erbringung von Dienstleistungen mit Bescheid zu untersagen. Gegen diese Entscheidung ist kein ordentliches Rechtsmittel zulässig.
+(7) Wenn die Nachprüfung ergibt, dass ein wesentlicher Unterschied zwischen der ärztlichen Qualifikation des Dienstleistungserbringers und der entsprechenden österreichischen ärztlichen Ausbildung besteht und mit einer Gefährdung der Gesundheit des Dienstleistungsempfängers einhergeht, hat die Österreichische Ärztekammer dem Dienstleistungserbringer innerhalb eines Monats ab Zustellung der Entscheidung die Möglichkeit zu geben, im Rahmen einer Eignungsprüfung nachzuweisen, dass er die fehlenden Kenntnisse, Erfahrungen und Fertigkeiten erworben hat. Wenn der Dienstleistungserbringer diesen Nachweis nicht erbringen kann, hat der Präsident der Österreichischen Ärztekammer ihm die Erbringung von Dienstleistungen mit Bescheid zu untersagen.
 (8) Die Erbringung der Dienstleistung darf
 - 1. in Fällen des Abs. 5 nach positiver Entscheidung der Österreichischen Ärztekammer oder, wenn keine Entscheidung erfolgt, nach Ablauf der in den Abs. 6 und 7 angeführten Fristen,
 - 2. ansonsten nach Meldung und Eingang der vollständigen und mangelfreien Unterlagen gemäß Abs. 3
 aufgenommen werden.
 (9) Die Österreichische Ärztekammer hat den Dienstleistungserbringer aufgrund seiner Meldung in die Ärzteliste mit dem Hinweis auf seine Eigenschaft als Dienstleistungserbringer einzutragen. Die Eintragung ist zu löschen, wenn eine Voraussetzung für die Dienstleistungserbringung weggefallen ist. Die Eintragung begründet keine Zugehörigkeit zu einer Ärztekammer. § 27 ist nicht anzuwenden.
-(10) Der Dienstleistungserbringer oder sein Dienstgeber haben erforderlichenfalls der Österreichischen Ärztekammer die Unterlagen vorzulegen, die für die Beurteilung, ob die vom Dienstleistungserbringer ausgeübte Tätigkeit den Anforderungen an die Erbringung einer Dienstleistung gemäß Abs. 1 entspricht. Wenn die Beurteilung ergibt, dass die Tätigkeit nicht nur vorübergehend und gelegentlich erfolgt, ist dieses Ergebnis dem Dienstleistungserbringer mitzuteilen und, sofern die Fortsetzung der ärztlichen Tätigkeit im selben Ausmaß angestrebt wird, auf das Erfordernis der Eintragung in die Ärzteliste im Rahmen der Niederlassung hinzuweisen. Wenn der Dienstleistungserbringer die Tätigkeit nicht auf das Ausmaß einer Dienstleistungserbringung gemäß Abs. 1 reduziert und zugleich die Eintragung in die Ärzteliste gemäß § 27 beantragt, hat die Österreichische Ärztekammer einen Feststellungsbescheid erlassen, wonach unter den gegebenen Bedingungen die Ausübung einer weiteren ärztlichen Tätigkeit in Österreich durch den Dienstleistungserbringer nicht zulässig ist. Ein ordentliches Rechtsmittel ist nicht zulässig.
+(10) Der Dienstleistungserbringer oder sein Dienstgeber haben erforderlichenfalls der Österreichischen Ärztekammer die Unterlagen vorzulegen, die für die Beurteilung, ob die vom Dienstleistungserbringer ausgeübte Tätigkeit den Anforderungen an die Erbringung einer Dienstleistung gemäß Abs. 1 entspricht. Wenn die Beurteilung ergibt, dass die Tätigkeit nicht nur vorübergehend und gelegentlich erfolgt, ist dieses Ergebnis dem Dienstleistungserbringer mitzuteilen und, sofern die Fortsetzung der ärztlichen Tätigkeit im selben Ausmaß angestrebt wird, auf das Erfordernis der Eintragung in die Ärzteliste im Rahmen der Niederlassung hinzuweisen. Wenn der Dienstleistungserbringer die Tätigkeit nicht auf das Ausmaß einer Dienstleistungserbringung gemäß Abs. 1 reduziert und zugleich die Eintragung in die Ärzteliste gemäß § 27 beantragt, hat die Österreichische Ärztekammer einen Feststellungsbescheid zu erlassen, wonach unter den gegebenen Bedingungen die Ausübung einer weiteren ärztlichen Tätigkeit in Österreich durch den Dienstleistungserbringer nicht zulässig ist.
 (11) Die Organisation und Durchführung der Eignungsprüfung gemäß Abs. 7 obliegt der Österreichischen Ärztekammer, die sich dazu der Österreichischen Akademie der Ärzte bedienen darf. Die Österreichische Ärztekammer hat nähere Vorschriften über die Organisation und Durchführung der Eignungsprüfung einschließlich eines für die Durchführung der Eignungsprüfung zu entrichtenden Prüfungsentgelts zu erlassen. Bei der Festsetzung des Prüfungsentgelts ist auf den mit der Organisation und Durchführung der Prüfung verbundenen Zeit- und Sachaufwand Bedacht zu nehmen.
 
 ## § 38
@@ -888,7 +876,7 @@ voraus.
 (4) Wenn eine Gruppenpraxis gemäß Abs. 1 Z 2 lit. b sozialversicherungsrechtlich erstattungsfähige Leistungen erbringt, sind diesbezüglich geschlossene Behandlungsverträge hinsichtlich des Honorars nichtig, worüber der Patient vor Inanspruchnahme der Leistung nachweislich aufzuklären ist. Gleiches gilt, wenn eine Gruppenpraxis gemäß Abs. 1 Z 2 lit. a oder eine gemäß § 52c zugelassene Gruppenpraxis über das zugelassene Leistungsangebot hinaus sozialversicherungsrechtlich erstattungsfähige Leistungen erbringt.
 
 ## § 52c
-<!-- {"label":"§ 52c","id":"NOR40150142","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
+<!-- {"label":"§ 52c","id":"NOR40150175","since":"2014-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **Zulassungsverfahren für Gruppenpraxen im Rahmen der ambulanten öffentlichen Gesundheitsversorgung**
 § 52c. (1) Der Landeshauptmann hat auf Antrag einer Gesellschaft oder Vorgesellschaft, die die Gründung einer Gruppenpraxis gemäß § 52b beabsichtigt, unter Wahrung der Zielsetzung
@@ -1025,7 +1013,7 @@ eines entsprechenden Versicherungsvertrags nachzuweisen. Die Versicherer sind ve
 § 61. Wenn einem Arzt die Ausübung des ärztlichen Berufes durch Disziplinarerkenntnis mit zeitlicher Beschränkung untersagt ist, so erlangt er mit dem Ablauf der Zeit, auf die sich die Untersagung erstreckt, wieder diese Berechtigung. Er hat vor der Wiederaufnahme der Berufsausübung der Österreichischen Ärztekammer den Ablauf der zeitlichen Beschränkung nachzuweisen. Zeiten, in denen der Arzt den Beruf trotz Verbotes ausgeübt hat, sind bei der Ermittlung des Tages des Ablaufes der zeitlichen Beschränkung ebensowenig zu berücksichtigen wie Zeiten, in denen er nicht in der Lage war, den ärztlichen Beruf tatsächlich auszuüben.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40093995","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 62","id":"NOR40150143","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Vorläufige Untersagung der Berufsausübung**
 § 62. (1) In Wahrung des öffentlichen Wohles und bei Gefahr in Verzug hat der Landeshauptmann Ärzten die Ausübung des ärztlichen Berufes bis zum rechtskräftigen Abschluss eines Verfahrens über die Bestellung eines Sachwalters nach § 268 ABGB oder eines Strafverfahrens zu untersagen, wenn gegen sie
@@ -1038,7 +1026,7 @@ eines entsprechenden Versicherungsvertrags nachzuweisen. Die Versicherer sind ve
 - 1. die Einleitung, Fortsetzung und den Ausgang von Verfahren über die Bestellung eines Sachwalters sowie
 - 2. die Beendigung eines Hauptverfahrens nach der Strafprozessordnung 1975, BGBl. Nr. 631/1975 (StPO)
 unverzüglich bekanntzugeben, soweit Ärzte hievon betroffen sind. Gleiches gilt für die Staatsanwaltschaften in Bezug auf die Einleitung und Beendigung eines Ermittlungsverfahrens gegen einen Arzt als Beschuldigten (§ 48 Abs. 1 Z 1 StPO). Ebenso sind die Verwaltungsbehörden verpflichtet, dem Landeshauptmann Anzeigen wegen grober Verfehlungen im Sinne des Abs. 1 Z 3 und die von Amts wegen eingeleiteten Strafverfahren unverzüglich zur Kenntnis zu bringen. Diese Anzeigen sind bei Ärzten, die ihren Beruf im Rahmen eines Dienstverhältnisses bei einer Gebietskörperschaft oder einer anderen Körperschaft öffentlichen Rechts ausüben, auch der vorgesetzten Dienststelle des Arztes zu erstatten.
-(5) Vor der Untersagung nach den Abs. 1 oder 2 ist die Österreichische Ärztekammer, bei Ärzten, die ihren Beruf im Rahmen eines Dienstverhältnisses bei einer Gebietskörperschaft oder einer anderen Körperschaft öffentlichen Rechts ausüben, auch die vorgesetzte Dienststelle zu hören. Die Untersagung ist ihr in jedem Falle mitzuteilen. Gegen die Untersagung nach Abs. 2 hat die Österreichische Ärztekammer das Recht der Berufung.
+(5) Vor der Untersagung nach den Abs. 1 oder 2 ist die Österreichische Ärztekammer, bei Ärzten, die ihren Beruf im Rahmen eines Dienstverhältnisses bei einer Gebietskörperschaft oder einer anderen Körperschaft öffentlichen Rechts ausüben, auch die vorgesetzte Dienststelle zu hören. Die Untersagung ist ihr in jedem Falle mitzuteilen. Gegen die Untersagung nach Abs. 2 hat die Österreichische Ärztekammer das Recht der Beschwerde.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40106899","since":"2007-10-20","amended_by":"BGBl. I Nr. 62/2009"} -->
@@ -1107,19 +1095,18 @@ unverzüglich bekanntzugeben, soweit Ärzte hievon betroffen sind. Gleiches gilt
 - 9. Rechnungsabschluss.
 
 ## § 66b
-<!-- {"label":"§ 66b","id":"NOR40114465","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+<!-- {"label":"§ 66b","id":"NOR40150144","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Verfahrensrecht und Datenschutz**
-§ 66b. (1) Die Ärztekammern haben bei der Wahrnehmung behördlicher Aufgaben das Allgemeine Verwaltungsverfahrensgesetz 1991 (AVG), BGBl. Nr. 51, anzuwenden.
-(2) Die Ärztekammern sind im Sinne des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, zur
+§ 66b. (1) Die Ärztekammern sind im Sinne des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, zur
 - 1. Ermittlung und Verarbeitung von persönlichen und persönlichen berufsbezogenen Daten der Ärzte und von persönlichen Daten allfälliger Anspruchsberechtigter oder Begünstigter aus dem Wohlfahrtsfonds sowie
 - 2. Übermittlung von öffentlichen Daten aus der Ärzteliste und von Ärzten zur Veröffentlichung bekannt gegebenen Daten
 ermächtigt.
-(3) Unbeschadet des Abs. 2 sind die Ärztekammern berechtigt, Daten im Sinne des DSG 2000 in folgendem Umfang zu übermitteln:
+(2) Unbeschadet des Abs. 2 sind die Ärztekammern berechtigt, Daten im Sinne des DSG 2000 in folgendem Umfang zu übermitteln:
 - 1. an Sozialversicherungsträger, Krankenfürsorgeanstalten und Dienstgeber von angestellten Ärzten die für die Durchführung der Einbehalte der Wohlfahrtsfondsbeiträge und Kammerumlagen vom Monatsbezug notwendigen Daten,
 - 2. an die Sozialversicherungsanstalt der gewerblichen Wirtschaft die in der Ärzteliste aufscheinenden Daten der Ärzte einschließlich der Änderungen und relevanten Angaben über Tätigkeiten und Einkünfte zur Durchführung der Sozialversicherung.
-(4) Die Weitergabe von Daten durch Empfänger gemäß Abs. 3 ist untersagt.
-(5) Die Ärztekammern dürfen ihren Kammerangehörigen Informationen auch im Wege elektronischer Post übermitteln. Massensendungen an ihre Kammerangehörigen, die der Erfüllung der gesetzlichen Aufgaben der Ärztekammern dienen, bedürfen keiner Einwilligung der Empfänger gemäß § 107 Telekommunikationsgesetz 2003 (TKG 2003), BGBl. I Nr. 70/2003.
+(3) Die Weitergabe von Daten durch Empfänger gemäß Abs. 3 ist untersagt.
+(4) Die Ärztekammern dürfen ihren Kammerangehörigen Informationen auch im Wege elektronischer Post übermitteln. Massensendungen an ihre Kammerangehörigen, die der Erfüllung der gesetzlichen Aufgaben der Ärztekammern dienen, bedürfen keiner Einwilligung der Empfänger gemäß § 107 Telekommunikationsgesetz 2003 (TKG 2003), BGBl. I Nr. 70/2003.
 
 ## § 66c
 <!-- {"label":"§ 66c","id":"NOR40114466","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
@@ -1205,19 +1192,18 @@ zu bilden. In Ärztekammern mit weniger als 3 000 Kammerangehörigen können ent
 (4) Nähere Vorschriften über die örtliche und fachliche Gliederung können durch Satzung erlassen werden.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40071982","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+<!-- {"label":"§ 73","id":"NOR40150145","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Organe der Ärztekammern**
-§ 73. (1) Organe der Ärztekammern sind:
+§ 73. (1) Organe der Ärztekammer sind:
 - 1. die Vollversammlung (§§ 74 bis 80),
 - 2. der Kammervorstand (§ 81),
 - 3. der Präsident und die Vizepräsidenten (§ 83),
 - 4. die Kurienversammlungen (§ 84),
 - 5. die Kurienobmänner und ihre Stellvertreter (§ 85),
 - 6. das Präsidium (§ 86),
-- 7. die Erweiterte Vollversammlung (§§ 80a und 80b),
-- 8. der Verwaltungsausschuss des Wohlfahrtsfonds (§ 113) sowie
-- 9. der Beschwerdeausschuss des Wohlfahrtsfonds (§ 113).
+- 7. die Erweiterte Vollversammlung (§§ 80a und 80b) sowie
+- 8. der Verwaltungsausschuss des Wohlfahrtsfonds (§ 113).
 (2) Vizepräsidenten sind jedenfalls die Kurienobmänner. Darüber hinaus kann die Satzung die Wahl eines zusätzlichen Vizepräsidenten vorsehen, wobei festzulegen ist, dass zum Vizepräsidenten nur wählbar ist, wer nicht derselben Kurie zugeordnet ist, der der Präsident angehört.
 
 ## § 74
@@ -1283,14 +1269,14 @@ Erhält im ersten Wahlgang keiner der Kandidaten die notwendigen Stimmenmehrheit
 (7) Über alle Beratungen ist ein Protokoll aufzunehmen, das vom Vorsitzenden zu zeichnen ist. Das Protokoll ist in der nächstfolgenden Sitzung durch Beschluss zu verifizieren.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40071987","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+<!-- {"label":"§ 80","id":"NOR40150146","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Aufgaben der Vollversammlung**
 § 80. Der Vollversammlung obliegt
 - 1. die Anordnung der Wahl in die Vollversammlung und die Festsetzung der Zahl der Kammerräte,
 - 2. die Wahl des Präsidenten und eines zusätzlichen Vizepräsidenten, sofern ein solcher in der Satzung vorgesehen ist (§ 73 Abs. 2),
 - 3. die Festsetzung der Zahl der weiteren Vorstandsmitglieder (§ 81 Abs. 1),
-- 4. die Wahl der übrigen ärztlichen Mitglieder des Verwaltungsausschusses (§ 113 Abs. 2 Z 2) und des Beschwerdeausschusses (§ 113 Abs. 5 vorletzter Satz) sowie der beiden ärztlichen Rechnungsprüfer des Überprüfungsausschusses des Wohlfahrtsfonds (§ 114 Abs. 1 Z 2),
+- 4. die Wahl der übrigen ärztlichen Mitglieder des Verwaltungsausschusses (§ 113 Abs. 2 Z 2) und der beiden ärztlichen Rechnungsprüfer des Überprüfungsausschusses des Wohlfahrtsfonds (§ 114 Abs. 1 Z 2),
 - 5. die Beschlussfassung über den Jahresvoranschlag und den Rechnungsabschluss,
 - 6. die Erlassung einer Umlagenordnung,
 - 7. die Erlassung einer Diäten- und Reisegebührenordnung (Tag- und Nächtigungsgelder, Fahrtkostenersatz) einschließlich Gebühren (insbesondere feste Aufwandsentschädigungen, Sitzungsgelder, Bearbeitungsgebühren) für Funktionäre, Referenten und sonstige Beauftragte der Ärztekammern mit Ausnahme jener Referenten, die von den Kurienversammlungen bestellt werden,
@@ -1308,13 +1294,13 @@ Erhält im ersten Wahlgang keiner der Kandidaten die notwendigen Stimmenmehrheit
 (2) Für die Erweiterte Vollversammlung sind die Bestimmungen dieses Bundesgesetzes über die Vollversammlung anzuwenden.
 
 ## § 80b
-<!-- {"label":"§ 80b","id":"NOR40114447","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+<!-- {"label":"§ 80b","id":"NOR40150147","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Aufgaben der Erweiterten Vollversammlung**
 § 80b. Der Erweiterten Vollversammlung obliegen im eigenen Wirkungsbereich
 - 1. die Erlassung einer Satzung des Wohlfahrtsfonds, deren Beschlussfassung und deren Änderung der Zweidrittelmehrheit bei Anwesenheit von mindestens zwei Dritteln ihrer Mitglieder bedarf,
 - 2. die Erlassung einer Wohlfahrtsfondsbeitragsordnung,
-- 3. die Festlegung der Anzahl der weiteren Mitglieder des Verwaltungsausschusses und die Wahl des Vorsitzenden des Beschwerdeausschusses sowie
+- 3. die Festlegung der Anzahl der weiteren Mitglieder des Verwaltungsausschusses sowie
 - 4. die Beschlussfassung über den Jahresvoranschlag und den Rechnungsabschluss des Wohlfahrtsfonds.
 
 ## § 80c
@@ -1478,7 +1464,7 @@ vorzulegen. Zur Unterstützung im Zusammenhang mit der Einhebung der Kammerumlag
 Die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstgrenzen der zulässigen Ausgaben, wobei für jeden Monat ein Zwölftel dieser Ausgabenansätze als Grundlage dient. Die zur Erfüllung von Verpflichtungen erforderlichen Ausgaben sind jedoch nach Maßgabe ihrer Fälligkeit zu leisten.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40141308","since":"2012-08-15","amended_by":"BGBl. I Nr. 80/2012"} -->
+<!-- {"label":"§ 91","id":"NOR40150148","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 § 91. (1) Zur Bestreitung des Sachaufwandes, des Aufwandes für die Organe, des Personalaufwandes und der anderen finanziellen Erfordernisse für die Durchführung der den Ärztekammern übertragenen Aufgaben (§ 84), ausgenommen für den Wohlfahrtsfonds, sowie zur Erfüllung der gegenüber der Österreichischen Ärztekammer bestehenden Umlageverpflichtung heben die Ärztekammern von sämtlichen Kammerangehörigen die Kammerumlage ein.
 (2) Die Kurienversammlung kann zur Bestreitung der finanziellen Erfordernisse für kurienspezifische Maßnahmen eine Kurienumlage von den Kurienmitgliedern einheben. Zur Unterstützung im Zusammenhang mit der Einhebung der Kurienumlage kann sich die Kurienversammlung eines Dritten bedienen. Die Betrauung eines Dritten ist in der Umlagenordnung zu regeln.
@@ -1489,10 +1475,9 @@ der Kammerangehörigen festzusetzen, wobei die Höhe der Umlagen betragsmäßig 
 (4) Die Umlagenordnung hat nähere Bestimmungen, insbesondere über die Festsetzung und Entrichtung der Kammerumlage und der monatlichen oder vierteljährlichen Vorauszahlungen sowie über die Einbehalte der Kammerumlage und Vorauszahlungen vom Kassenhonorar durch die gesetzlichen Sozialversicherungsträger und Krankenfürsorgeanstalten bei Vertragsärzten, vorzusehen. Die Umlagenordnung kann vorsehen, daß Kammerangehörige verpflichtet sind, alljährlich bis zu einem in der Umlagenordnung zu bestimmenden Zeitpunkt schriftlich alle für die Errechnung der Kammerumlage erforderlichen Angaben zu machen und auf Verlangen die geforderten Nachweise über die Richtigkeit dieser Erklärung vorzulegen; wenn dieser Verpflichtung nicht rechtzeitig und vollständig entsprochen wird, erfolgt die Vorschreibung auf Grund einer Schätzung; diese ist unter Berücksichtigung aller für die Errechnung der Kammerumlage bedeutsamen Umstände vorzunehmen. Für diesen Fall kann die Umlagenordnung die Zahlung eines einmaligen Säumniszuschlages, der 10 vH der festzusetzenden Kammerumlage nicht übersteigen darf und bei dessen Festsetzung alle bedeutsamen Umstände, insbesondere die wirtschaftliche Leistungsfähigkeit des Kammerangehörigen, zu berücksichtigen sind, vorsehen.
 (5) Die gesetzlichen Sozialversicherungsträger und Krankenfürsorgeanstalten haben die Kammerumlagen, die in der jeweiligen Umlagenordnung als Eurobeträge oder Prozentsätze ausgewiesen sind, bei den Honorarabrechnungen einzubehalten und sie längstens bis zum 15. Tag nach Fälligkeit der Honorarzahlung an die zuständige Ärztekammer abzuführen, sofern dies in der Umlagenordnung vorgesehen ist. Sie haben den Ärztekammern über deren Verlangen zur Überprüfung der Berechnung der Kammerumlagen im Einzelfall das arztbezogene Kassenhonorar, die arztbezogenen Fallzahlen sowie eine Aufschlüsselung des Bruttoumsatzes eines Arztes nach den jeweiligen Einzelleistungen zu übermitteln. Eine Übermittlung dieser Daten durch die Ärztekammer ist unzulässig.
 (6) Die Kammerumlagen sind bei Kammerangehörigen, die den ärztlichen Beruf ausschließlich im Dienstverhältnis ausüben, vom Dienstgeber einzubehalten und spätestens bis zum 15. Tag nach Ablauf des Kalendermonates an die zuständige Ärztekammer abzuführen. Über Verlangen der Ärztekammer sind vom Dienstgeber die zur Feststellung der Bemessungsgrundlage der Kammerumlage erforderlichen Daten zu übermitteln. Eine Weitergabe dieser Daten durch die Ärztekammer an Dritte ist unzulässig.
-(7) Erste Instanz für das Verfahren über die Kammerumlage gemäß Abs. 1 ist der Präsident. Gegen Beschlüsse des Präsidenten steht den Betroffenen das Recht der Beschwerde an den Vorstand zu.
-(8) Erste Instanz für das Verfahren über die Kurienumlage gemäß Abs. 2 ist der Kurienobmann. Gegen Beschlüsse des Kurienobmannes steht den Betroffenen das Recht der Beschwerde an die Kurienversammlung zu.
-(9) Für Verfahren gemäß Abs. 7 und 8 ist das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, anzuwenden.
-(10) Die mit dem Betrieb von wirtschaftlichen Einrichtungen verbundenen Verwaltungskosten sind aus deren Mitteln aufzubringen.
+(7) Die Entscheidung in Verfahren über die Kammerumlage gemäß Abs. 1 obliegt dem Präsidenten.
+(8) Die Entscheidung in Verfahren über die Kurienumlage gemäß Abs. 2 obliegt dem Kurienobmann.
+(9) Die mit dem Betrieb von wirtschaftlichen Einrichtungen verbundenen Verwaltungskosten sind aus deren Mitteln aufzubringen.
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR40072001","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
@@ -1723,7 +1708,7 @@ der beitragspflichtigen Kammerangehörigen Bedacht zu nehmen. Die Höhe der Beit
 (6) Die Beitragsordnung hat zu regeln, wie die nach Maßgabe der Bestimmungen des § 115 nicht rückerstatteten Beiträge verwendet werden, wenn die Kammerangehörigkeit oder Beitragspflicht wieder entsteht. Bei Zuständigkeit und Leistungsverpflichtung einer anderen Ärztekammer gelten die Überweisungsbestimmungen des § 115 sinngemäß.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40114452","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+<!-- {"label":"§ 113","id":"NOR40150149","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Verwaltung des Wohlfahrtsfonds**
 § 113. (1) Die Verwaltung des Wohlfahrtsfonds ist von der Verwaltung des übrigen Kammervermögens getrennt zu führen und obliegt einem Verwaltungsausschuß, der sich zur Unterstützung eines Dritten bedienen darf. Die Betrauung eines Dritten ist in der Satzung des Wohlfahrtsfonds zu regeln.
@@ -1732,19 +1717,17 @@ der beitragspflichtigen Kammerangehörigen Bedacht zu nehmen. Die Höhe der Beit
 - 2. hinsichtlich der übrigen Mitglieder von der Vollversammlung aus dem Kreis der Kammerräte der Ärztekammer nach den Grundsätzen des Verhältniswahlrechts gewählt.
 Scheidet eines der weiteren Mitglieder aus dem Verwaltungsausschuss aus, so hat die Gruppe, aus der das scheidende Mitglied stammt, unverzüglich die Nominierung eines Nachfolgers vorzunehmen. Mit der Nominierung vor dem Verwaltungsausschuss gilt das betreffende Verwaltungsausschussmitglied als bestellt.
 (3) Die Mitglieder des Verwaltungsausschusses wählen aus ihrer Mitte in getrennten Wahlgängen mit absoluter Mehrheit der abgegebenen gültigen Stimmen den Vorsitzenden und seinen Stellvertreter. Wird bei der ersten Wahl des Vorsitzenden oder seines Stellvertreters keine absolute Mehrheit der gültigen Stimmen erzielt, so findet eine engere Wahl statt. In diese kommen jene beiden Personen, die bei der ersten Wahl die meisten Stimmen erhalten haben. Soweit bei der ersten Wahl mehrere Personen gleich viele Stimmen erhalten haben, entscheidet das Los, wer von ihnen in die engere Wahl kommt. Ergibt sich auch bei der engeren Wahl Stimmengleichheit, so hat ebenfalls das Los zu entscheiden. Der Vorsitzende hat die Verwaltungsgeschäfte nach den Beschlüssen des Verwaltungsausschusses zu führen. Der Verwaltungsausschuss ist beschlussfähig, wenn mindestens die Hälfte seiner Mitglieder anwesend ist. Die Bestimmungen des § 83 Abs. 10 sind sinngemäß anzuwenden.
-(4) Die Beschlüsse des Verwaltungsausschusses werden mit einfacher Mehrheit der abgegebenen gültigen Stimmen gefasst. Gegen Beschlüsse des Verwaltungsausschusses steht den Betroffenen das Recht der Beschwerde an einen von der Erweiterten Vollversammlung bestellten Beschwerdeausschuss zu.
-(5) Der Beschwerdeausschuss besteht aus einem Vorsitzenden und vier weiteren Mitgliedern. Wenn zum Vorsitzenden ein Kammerangehöriger bestellt wird, ist den Sitzungen des Beschwerdeausschusses eine rechtskundige Person beizuziehen. Für den Vorsitzenden und die Mitglieder sind Stellvertreter zu bestellen. Ein Mitglied und dessen Stellvertreter ist von der zuständigen Landeszahnärztekammer nach den Bestimmungen des ZÄKG zu bestellen. Von der Erweiterten Vollversammlung sind für die Dauer ihrer Funktionsperiode der Vorsitzende und sein Stellvertreter, die nicht Kammerangehörige sein müssen, mit absoluter Stimmenmehrheit zu bestellen oder in getrennten Wahlgängen aus dem Kreis der Kammerangehörigen zu wählen. Wird bei der ersten Wahl des Vorsitzenden oder seines Stellvertreters keine absolute Mehrheit der gültigen Stimmen erzielt, so findet eine engere Wahl statt. In diese kommen jene beiden Personen, die bei der ersten Wahl die meisten Stimmen erhalten haben. Soweit bei der ersten Wahl mehrere Personen gleich viele Stimmen erhalten haben, entscheidet das Los, wer von ihnen in die engere Wahl kommt. Ergibt sich auch bei der engeren Wahl Stimmengleichheit, so hat ebenfalls das Los zu entscheiden. Die weiteren Mitglieder und deren Stellvertreter – mit Ausnahme der von der Landeszahnärztekammer bestellten – sind von der Vollversammlung in je einem Wahlgang nach den Grundsätzen des Verhältniswahlrechtes jeweils aus dem Kreis der Kammerangehörigen der Ärztekammer zu wählen. Die Mitglieder des Beschwerdeausschusses dürfen dem Kammervorstand der Ärztekammer oder der jeweiligen Landeszahnärztekammer, dem Verwaltungsausschuss und dem Überprüfungsausschuss nicht angehören.
-(6) Der Beschwerdeausschuss entscheidet mit einfacher Mehrheit der abgegebenen gültigen Stimmen. Für die Beschlussfähigkeit ist die Anwesenheit von zumindest drei Mitgliedern erforderlich. Eine Stimmenthaltung ist nicht zulässig, der Vorsitzende stimmt zuletzt ab. Die Entscheidungen des Beschwerdeausschusses sind endgültig und können durch ein ordentliches Rechtsmittel nicht angefochten werden.
-(7) Für das Verfahren vor dem Verwaltungsausschuß und dem Beschwerdeausschuß ist das Allgemeine Verwaltungsverfahrensgesetz 1991 anzuwenden.
+(4) Die Beschlüsse des Verwaltungsausschusses werden mit einfacher Mehrheit der abgegebenen gültigen Stimmen gefasst.
+(Anm.: Abs. 5 bis 7 aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR40072018","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+<!-- {"label":"§ 114","id":"NOR40150150","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 § 114. (1) Die Geschäftsführung des Wohlfahrtsfonds ist von einem Überprüfungsausschuss mindestens einmal jährlich zu überprüfen. Der Überprüfungsausschuss besteht aus drei Rechnungsprüfern, von denen für die Dauer eines Jahres
 - 1. einer von der zuständigen Landeszahnärztekammer nach den Bestimmungen des ZÄKG zu bestellen ist und
 - 2. die beiden anderen von der Vollversammlung aus dem Kreis der Kammerangehörigen der Ärztekammer nach den Grundsätzen des Verhältniswahlrechts zu wählen sind.
 Für jeden Rechnungsprüfer ist ein Stellvertreter zu wählen.
-(2) Die Rechnungsprüfer und ihre Stellvertreter dürfen dem Verwaltungsausschuss und dem Beschwerdeausschuss nicht angehören.
+(2) Die Rechnungsprüfer und ihre Stellvertreter dürfen dem Verwaltungsausschuss nicht angehören.
 
 ## § 115
 <!-- {"label":"§ 115","id":"NOR40072019","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
@@ -1754,9 +1737,9 @@ Für jeden Rechnungsprüfer ist ein Stellvertreter zu wählen.
 (3) Ein Rückersatz von Beiträgen nach Abs. 1 oder 2 ist nur dann möglich, wenn der Kammerangehörige schriftlich bestätigt, dass er nicht in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweizerischen Eidgenossenschaft von einem Zweig eines gesetzlich vorgesehenen Systems der sozialen Sicherheit für Arbeitnehmer oder Selbständige erfasst wird, der Leistungen für den Fall der Invalidität, des Alters oder an Hinterbliebene vorsieht.
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR40072020","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+<!-- {"label":"§ 116","id":"NOR40150151","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
-§ 116. In der Satzung sind auf Grund der §§ 96 bis 115 nähere Vorschriften über die Verwaltung der Fondsmittel, die Zusammensetzung des Verwaltungsausschusses, des Beschwerdeausschusses, die Tätigkeit des Überprüfungsausschusses und schließlich über die Höhe, die Festlegung der Voraussetzungen und das Verfahren für die Gewährung der vorgesehenen Versorgungs- und Unterstützungsleistungen zu treffen. Nähere Vorschriften über die Aufbringung der Wohlfahrtsfondsbeiträge sind in der Beitragsordnung für den Wohlfahrtsfonds zu treffen.
+§ 116. In der Satzung sind auf Grund der §§ 96 bis 115 nähere Vorschriften über die Verwaltung der Fondsmittel, die Zusammensetzung des Verwaltungsausschusses, die Tätigkeit des Überprüfungsausschusses und schließlich über die Höhe, die Festlegung der Voraussetzungen und das Verfahren für die Gewährung der vorgesehenen Versorgungs- und Unterstützungsleistungen zu treffen. Nähere Vorschriften über die Aufbringung der Wohlfahrtsfondsbeiträge sind in der Beitragsordnung für den Wohlfahrtsfonds zu treffen.
 
 ## § 116a
 <!-- {"label":"§ 116a","id":"NOR40072021","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
@@ -1873,19 +1856,18 @@ Bei der Aufgabenerfüllung kann sich die Österreichische Ärztekammer hilfsweis
 - 10. Verordnung über Qualifikationen und einen Operationspass für ästhetische Operationen (§ 4 Abs. 5 und § 9 ÄsthOpG).
 
 ## § 117d
-<!-- {"label":"§ 117d","id":"NOR40114470","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+<!-- {"label":"§ 117d","id":"NOR40150154","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Verfahrensrecht und Datenschutz**
-§ 117d. (1) Die Österreichische Ärztekammer hat bei der Wahrnehmung behördlicher Aufgaben das AVG anzuwenden.
-(2) Die Österreichische Ärztekammer ist im Sinne des DSG 2000 zur
+§ 117d. (1) Die Österreichische Ärztekammer ist im Sinne des DSG 2000 zur
 - 1. Ermittlung und Verarbeitung von persönlichen und persönlichen berufsbezogenen Daten der Ärzte und von persönlichen Daten allfälliger Anspruchsberechtigter oder Begünstigter aus dem Wohlfahrtsfonds sowie
 - 2. Übermittlung von öffentlichen Daten aus der Ärzteliste und von Ärzten zur Veröffentlichung bekannt gegebenen Daten
 ermächtigt.
-(3) Unbeschadet des Abs. 2 ist die Österreichische Ärztekammer berechtigt, Daten im Sinne des DSG 2000 in folgendem Umfang zu übermitteln:
+(2) Unbeschadet des Abs. 2 ist die Österreichische Ärztekammer berechtigt, Daten im Sinne des DSG 2000 in folgendem Umfang zu übermitteln:
 - 1. an Sozialversicherungsträger, Krankenfürsorgeanstalten und Dienstgeber von angestellten Ärzten die für die Durchführung der Einbehalte der Wohlfahrtsfondsbeiträge und Kammerumlagen vom Monatsbezug notwendigen Daten,
 - 2. an die Sozialversicherungsanstalt der gewerblichen Wirtschaft die in der Ärzteliste aufscheinenden Daten der Ärzte einschließlich der Änderungen und relevanten Angaben über Tätigkeiten und Einkünfte zur Durchführung der Sozialversicherung.
-(4) Die Weitergabe von Daten durch Empfänger gemäß Abs. 3 ist untersagt.
-(5) Die Österreichische Ärztekammer darf ihren Kammerangehörigen und den Kammerangehörigen der Ärztekammern in den Bundesländern Informationen auch im Wege elektronischer Post übermitteln. Massensendungen an diesen Personenkreis, die der Erfüllung der gesetzlichen Aufgaben der Österreichischen Ärztekammer dienen, bedürfen keiner Einwilligung der Empfänger gemäß § 107 TKG 2003.
+(3) Die Weitergabe von Daten durch Empfänger gemäß Abs. 3 ist untersagt.
+(4) Die Österreichische Ärztekammer darf ihren Kammerangehörigen und den Kammerangehörigen der Ärztekammern in den Bundesländern Informationen auch im Wege elektronischer Post übermitteln. Massensendungen an diesen Personenkreis, die der Erfüllung der gesetzlichen Aufgaben der Österreichischen Ärztekammer dienen, bedürfen keiner Einwilligung der Empfänger gemäß § 107 TKG 2003.
 
 ## § 117e
 <!-- {"label":"§ 117e","id":"NOR40114471","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
@@ -2022,7 +2004,7 @@ durchzuführen (spezifische Evaluierung). Zur Teilnahme am Besuch von Ordination
 § 119. Mitglieder der Österreichischen Ärztekammer sind die Ärztekammern in den Bundesländern.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40072028","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+<!-- {"label":"§ 120","id":"NOR40150155","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Organe**
 § 120. Organe der Österreichischen Ärztekammer sind
@@ -2032,9 +2014,9 @@ durchzuführen (spezifische Evaluierung). Zur Teilnahme am Besuch von Ordination
 - 4. die Bundeskurien (§ 126),
 - 5. die Bundeskurienobmänner und ihre Stellvertreter (§ 127),
 - 6. das Präsidium (§ 128),
-- 6a. die Ausbildungskommission (§ 128a),
-- 7. der Verwaltungsausschuß und der Berufungsausschuß eines gemeinsamen Wohlfahrtsfonds (§ 134),
-- 8. der Disziplinarrat (§ 140).
+- 7. die Ausbildungskommission (§ 128a),
+- 8. der Verwaltungsausschuss eines gemeinsamen Wohlfahrtsfonds (§ 134) sowie
+- 9. der Disziplinarrat (§ 140).
 
 ## § 121
 <!-- {"label":"§ 121","id":"NOR40072029","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
@@ -2236,13 +2218,13 @@ vorzulegen.
 Die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstgrenzen der zulässigen Ausgaben, wobei für jeden Monat ein Zwölftel dieser Ausgabenansätze als Grundlage dient. Die zur Erfüllung von Verpflichtungen erforderlichen Ausgaben sind jedoch nach Maßgabe ihrer Fälligkeit zu leisten.
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR40072050","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+<!-- {"label":"§ 132","id":"NOR40150156","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 § 132. (1) Zur Bestreitung des Sachaufwandes, des Aufwandes für die Organe, des Personalaufwandes und der anderen finanziellen Erfordernisse für die Durchführung der der Österreichischen Ärztekammer übertragenen Aufgaben, ausgenommen für den Wohlfahrtsfonds, hebt die Österreichische Ärztekammer von den Landesärztekammern Kammerumlagen ein. Die notwendigen Kosten aus der Geschäftsführung der Österreichischen Ärztekammer sind von den Landesärztekammern im Verhältnis der Anzahl der bei ihnen gemeldeten Kammerangehörigen zu tragen. Bei der Festsetzung der Kammerumlage ist auf die wirtschaftliche Leistungsfähigkeit und die Art der Berufsausübung der Kammerangehörigen Bedacht zu nehmen.
 (2) Die Bundeskurien können zur Bestreitung der kurienspezifischen Maßnahmen eine Bundeskurienumlage von den Landeskurien einheben.
-(3) Erste Instanz für Verfahren über Umlagen gemäß Abs. 1 ist der Präsident. Gegen Beschlüsse des Präsidenten steht das Recht der Beschwerde an den Vorstand zu.
-(4) Erste Instanz für Verfahren über die Kammerumlage gemäß Abs. 2 ist der Bundeskurienobmann. Gegen Beschlüsse des Bundeskurienobmannes steht das Recht der Beschwerde an die Bundeskurie zu.
-(5) Für Verfahren gemäß Abs. 3 und 4 ist das Allgemeine Verwaltungsverfahrensgesetz 1991 anzuwenden. Rückständige Kammerumlagen können nach Ausstellung eines Rückstandsausweises durch den Präsidenten nach dem Verwaltungsvollstreckungsgesetz 1991 eingebracht werden. Für rückständige Kammerumlagen kann die Umlagenordnung die Einhebung von Verzugszinsen vorsehen. Die Verzugszinsen können bis zu 8 vH p.a. betragen.
+(3) Die Entscheidung in Verfahren über Umlagen gemäß Abs. 1 obliegt dem Präsidenten.
+(4) Die Entscheidung in Verfahren über die Kammerumlage gemäß Abs. 2 obliegt dem Bundeskurienobmann.
+(5) Rückständige Kammerumlagen können nach Ausstellung eines Rückstandsausweises durch den Präsidenten nach dem Verwaltungsvollstreckungsgesetz 1991 eingebracht werden. Für rückständige Kammerumlagen kann die Umlagenordnung die Einhebung von Verzugszinsen vorsehen. Die Verzugszinsen können bis zu 8 vH p.a. betragen.
 
 ## § 133
 <!-- {"label":"§ 133","id":"NOR40022953","since":"2002-01-01","amended_by":"BGBl. I Nr. 110/2001"} -->
@@ -2253,15 +2235,14 @@ Die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstg
 (3) Die Ordnungsstrafen können nach dem Verwaltungsvollstreckungsgesetz 1991 eingebracht werden.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR40022954","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 134","id":"NOR40150157","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **5. Abschnitt**
 **Wohlfahrtsfonds**
 § 134. (1) Auf Grund gleichlautender Beschlüsse ihrer Vollversammlungen können zwei oder mehrere Ärztekammern übereinkommen, daß für ihre Kammerangehörigen und deren Hinterbliebene ein gemeinsamer Wohlfahrtsfonds bei der Österreichischen Ärztekammer errichtet und betrieben wird. Hiebei sind die §§ 96 bis 116 sinngemäß anzuwenden, soweit im folgenden nicht anderes bestimmt ist. Die Tätigkeit des gemeinsamen Wohlfahrtsfonds kann sich auch nur auf die gemeinsame Abdeckung eines Großschadensfalles erstrecken; ein solcher Fall gilt als gegeben, wenn aus ein und derselben Ursache zwei oder mehr Schadensfälle mit lebenslangen Versorgungsleistungsverpflichtungen eintreten und die gesamten versicherungsmathematischen Barwerte der dadurch ausgelösten Grundleistungen das 666fache der Grundleistung im Bereich einer Ärztekammer übersteigen.
 (2) Die Verwaltung des Wohlfahrtsfonds obliegt einem Verwaltungsausschuss, der von den an der Einrichtung beteiligten Kammern zu bilden ist. Der Verwaltungsausschuss besteht aus einem Obmann, einem Stellvertreter und weiteren Mitgliedern. Der Obmann und sein Stellvertreter werden vom Verwaltungsausschuss in getrennten Wahlgängen mit absoluter Mehrheit der abgegebenen gültigen Stimmen aus seiner Mitte gewählt. Wird bei der ersten Wahl des Obmannes oder seines Stellvertreters keine absolute Mehrheit der gültigen Stimmen erzielt, so findet eine engere Wahl statt. In diese kommen jene beiden Personen, die bei der ersten Wahl die meisten Stimmen erhalten haben. Soweit bei der ersten Wahl mehrere Personen gleich viele Stimmen erhalten haben, entscheidet das Los, wer von ihnen in die engere Wahl kommt. Ergibt sich auch bei der engeren Wahl Stimmengleichheit, so hat ebenfalls das Los zu entscheiden.
-(3) Gegen Beschlüsse des Verwaltungsausschusses steht dem davon Betroffenen die Beschwerde an einen Berufungsausschuss zu. Der Berufungsausschuss wird von den an der Einrichtung beteiligten Kammern gebildet. Er besteht aus einem Obmann, einem Stellvertreter und weiteren Mitgliedern. Der Obmann und sein Stellvertreter werden vom Berufungsausschuss in getrennten Wahlgängen mit absoluter Mehrheit der abgegebenen gültigen Stimmen aus seiner Mitte gewählt. Wird bei der ersten Wahl des Obmannes oder seines Stellvertreters keine absolute Mehrheit der gültigen Stimmen erzielt, so findet eine engere Wahl statt. In diese kommen jene beiden Personen, die bei der ersten Wahl die meisten Stimmen erhalten haben. Soweit bei der ersten Wahl mehrere Personen gleich viele Stimmen erhalten haben, entscheidet das Los, wer von ihnen in die engere Wahl kommt. Ergibt sich auch bei der engeren Wahl Stimmengleichheit, so hat ebenfalls das Los zu entscheiden.
-(4) Die Österreichische Ärztekammer kann die Geschäftsführung des Wohlfahrtsfonds einer der beteiligten Kammern übertragen.
-(5) Sofern für Beschlüsse in den §§ 96 bis 116 die Genehmigung der Landesregierung vorgesehen ist, tritt an deren Stelle der Bundesminister für Arbeit, Gesundheit und Soziales.
+(3) Die Österreichische Ärztekammer kann die Geschäftsführung des Wohlfahrtsfonds einer der beteiligten Kammern übertragen.
+(4) Sofern für Beschlüsse in den §§ 96 bis 116 die Genehmigung der Landesregierung vorgesehen ist, tritt an deren Stelle der Bundesminister für Arbeit, Gesundheit und Soziales.
 
 ## § 135
 <!-- {"label":"§ 135","id":"NOR40022955","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
@@ -2274,7 +2255,7 @@ Die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstg
 (2) Außerordentliche Kammerangehörige sind hinsichtlich der disziplinarrechtlichen Bestimmungen den Ärzten gemäß Abs. 1 gleichgestellt.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR40072051","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+<!-- {"label":"§ 136","id":"NOR40150158","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **2. Abschnitt**
 **Disziplinarvergehen**
@@ -2288,7 +2269,7 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 (3) Ärzte, die Staatsangehörige der Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind und im Inland vorübergehend ärztliche Dienstleistungen erbringen (§ 37) sowie Ärzte, die den ärztlichen Beruf im Inland gemäß § 36 ausüben, unterliegen jedoch nur hinsichtlich der im Inland begangenen Disziplinarvergehen den disziplinarrechtlichen Vorschriften.
 (4) Auf Ärzte, die ihren Beruf im Rahmen eines Dienstverhältnisses bei einer Gebietskörperschaft oder einer anderen Körperschaft öffentlichen Rechts mit eigenem Disziplinarrecht ausüben, sind die disziplinarrechtlichen Vorschriften dieses Bundesgesetzes hinsichtlich ihrer dienstlichen Tätigkeit und der damit verbundenen Berufspflichten nicht anzuwenden. Wird das Dienstverhältnis zur Körperschaft öffentlichen Rechts allerdings vor rechtskräftigem Abschluß eines dort anhängigen Disziplinarverfahrens beendet, so finden auf Disziplinarvergehen nach diesem Bundesgesetz die disziplinarrechtlichen Vorschriften dieses Bundesgesetzes Anwendung. Die Beendigung des Disziplinarverfahrens wegen Ausscheidens des Arztes aus dem Dienstverhältnis ist von der Körperschaft öffentlichen Rechts der Österreichischen Ärztekammer unverzüglich bekanntzugeben.
 (5) Die disziplinäre Verfolgung wird nicht dadurch ausgeschlossen, daß der dem angelasteten Disziplinarvergehen zugrunde liegende Sachverhalt einen gerichtlichen Straftatbestand oder einen Verwaltungsstraftatbestand bildet.
-(6) Die disziplinäre Verfolgung ist jedoch ausgeschlossen, soweit der Arzt oder außerordentliche Kammerangehörige bereits von einem anderen für ihn zuständigen Träger der Disziplinargewalt hinsichtlich derselben Tat disziplinär bestraft worden ist. Bis zur Erledigung eines vor diesem anhängig gemachten Verfahrens ist das Verfahren vor dem Disziplinarrat oder Disziplinarsenat zu unterbrechen.
+(6) Die disziplinäre Verfolgung ist jedoch ausgeschlossen, soweit der Arzt oder außerordentliche Kammerangehörige bereits von einem anderen für ihn zuständigen Träger der Disziplinargewalt hinsichtlich derselben Tat disziplinär bestraft worden ist. Bis zur Erledigung eines vor diesem anhängig gemachten Verfahrens ist das Verfahren vor dem Disziplinarrat zu unterbrechen.
 (7) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, genügt für die Strafbarkeit fahrlässiges Verhalten (§ 6 StGB).
 (8) Ein Disziplinarvergehen ist vom Disziplinarrat nicht zu verfolgen, wenn die Schuld des Arztes gering ist und sein Verhalten keine oder nur unbedeutende Folgen nach sich gezogen hat.
 
@@ -2338,20 +2319,20 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 (10) Sofern es im Interesse der Wahrung des Ansehens der österreichischen Ärzteschaft und der Einhaltung der Berufspflichten gelegen ist, kann im Disziplinarerkenntnis auf Veröffentlichung des gesamten Disziplinarerkenntnisses in den Mitteilungen der zuständigen Ärztekammer oder allenfalls zusätzlich auch in der Österreichischen Ärztezeitung erkannt werden.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR40049295","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
+<!-- {"label":"§ 140","id":"NOR40150159","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **5. Abschnitt**
-**Disziplinarrat und Disziplinaranwalt in erster Instanz**
-§ 140. (1) Über Disziplinarvergehen erkennt in erster Instanz der Disziplinarrat der Österreichischen Ärztekammer.
+**Disziplinarrat und Disziplinaranwalt**
+§ 140. (1) Über Disziplinarvergehen erkennt der Disziplinarrat der Österreichischen Ärztekammer.
 (2) Im Rahmen des Disziplinarrates ist zur Durchführung der Disziplinarverfahren für den Bereich eines jeden Oberlandesgerichtssprengels zumindest eine Disziplinarkommission einzurichten. Die Bestellung mehrerer Disziplinarkommissionen mit örtlich verschiedenem Wirkungsbereich ist zulässig. Überdies sind jeder Disziplinarkommission mehrere vom Vorstand der Österreichischen Ärztekammer zu bestellende rechtskundige Untersuchungsführer beizugeben, die in einer vom Vorstand der Österreichischen Ärztekammer zu führenden Liste zu erfassen sind.
 (3) Jede Disziplinarkommission besteht aus dem Vorsitzenden, der rechtskundig sein muss und auf Vorschlag des Vorstandes der Österreichischen Ärztekammer vom Bundesminister für Gesundheit und Frauen bestellt wird, sowie aus zwei ärztlichen Beisitzern, die vom Vorstand der Österreichischen Ärztekammer bestellt werden. Für den Vorsitzenden sind gleichzeitig zwei Stellvertreter, die rechtskundig sein müssen, auf Vorschlag des Vorstandes der Österreichischen Ärztekammer vom Bundesminister für Gesundheit und Frauen und für die ärztlichen Beisitzer gleichzeitig vier Stellvertreter vom Vorstand der Österreichischen Ärztekammer zu bestellen. Der Bundesminister für Gesundheit und Frauen hat bei der Bestellung eines Richters zum Vorsitzenden oder zum Stellvertreter des Vorsitzenden das Einvernehmen mit dem Bundesminister für Justiz herzustellen. Mitglieder des Vorstandes der Österreichischen Ärztekammer dürfen einer Disziplinarkommission nicht angehören.
 (4) Die ärztlichen Beisitzer haben dem Vorsitzenden vor Antritt ihrer Tätigkeit die gewissenhafte und unparteiische Erfüllung ihrer Pflichten zu geloben.
 (5) Die einzelnen Disziplinarkommissionen des Disziplinarrates sind ermächtigt, soweit dies zur Vermeidung unnötiger Kosten und zur rascheren Durchführung des Verfahrens angezeigt ist, ihre Tätigkeit in den Räumlichkeiten jener Ärztekammer auszuüben, der der Beschuldigte angehört.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40049296","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
+<!-- {"label":"§ 141","id":"NOR40150160","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
-§ 141. Die Vertretung der Anzeigen beim Disziplinarrat der Österreichischen Ärztekammer obliegt dem Disziplinaranwalt, der rechtskundig sein muß. Auf Weisung des Bundesministers für Arbeit, Gesundheit und Soziales oder des Präsidenten der Österreichischen Ärztekammer ist der Disziplinaranwalt zur Disziplinarverfolgung und zur Ergreifung von Rechtsmitteln verpflichtet. Der Disziplinaranwalt und ein Stellvertreter für jede Disziplinarkommission sind vom Vorstand der Österreichischen Ärztekammer zu bestellen.
+§ 141. Die Vertretung der Anzeigen beim Disziplinarrat der Österreichischen Ärztekammer sowie beim Verwaltungsgericht des Landes obliegt dem Disziplinaranwalt, der in diesen Verfahren Parteistellung im Sinne des § 8 AVG sowie das Recht der Revision gemäß Art. 133 Abs. 8 B-VG hat. Auf Weisung des Bundesministers für Gesundheit oder des Präsidenten der Österreichischen Ärztekammer ist der Disziplinaranwalt zur Disziplinarverfolgung und zur Ergreifung von Rechtsmitteln verpflichtet. Der Disziplinaranwalt und ein Stellvertreter für jede Disziplinarkommission sind vom Vorstand der Österreichischen Ärztekammer zu bestellen und müssen rechtskundig sein.
 
 ## § 142
 <!-- {"label":"§ 142","id":"NOR40023186","since":"2002-01-01","amended_by":"BGBl. I Nr. 110/2001"} -->
@@ -2384,31 +2365,31 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 (6) Der Disziplinarrat und der Disziplinaranwalt haben die zur Belastung und die zur Verteidigung des Beschuldigten dienenden Umstände mit gleicher Sorgfalt zu berücksichtigen.
 
 ## § 146
-<!-- {"label":"§ 146","id":"NOR40093998","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 146","id":"NOR40150161","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 § 146. (1) Von der Teilnahme am Disziplinarverfahren ist ein Mitglied des Disziplinarrates ausgeschlossen, wenn
 - 1. das Mitglied durch das Disziplinarvergehen selbst betroffen oder Anzeiger oder
 - 2. gesetzlicher Vertreter des Betroffenen oder des Anzeigers ist oder
 - 3. der Beschuldigte, der Anzeiger oder der Betroffene Angehöriger des Mitglieds im Sinn des § 72 StGB ist.
-(2) Mitglieder des Disziplinarrates und deren Stellvertreter sowie der Disziplinaranwalt und seine Stellvertreter, gegen die ein Verfahren nach der StPO wegen einer oder mehrerer Vorsatzstraftaten, die mit Freiheitsstrafe oder mit Geldstrafe von zumindest 360 Tagessätzen oder einer Geldstrafe von mehr als 36 340 Euro bedroht sind, oder ein Disziplinarverfahren nach diesem oder einem anderen Bundesgesetz eingeleitet worden ist, dürfen bis zur Beendigung des Verfahrens ihr Amt nicht ausüben. Der Disziplinarrat kann jedoch nach Anhörung des Betroffenen und, sofern ein Mitglied des Disziplinarrates betroffen ist, auch des Disziplinaranwaltes, unter Bedachtnahme auf Art und Gewicht des Verdachts beschließen, dass der Betroffene sein Amt weiter ausüben kann, sofern keine Suspendierung nach § 146 Abs. 1 des Richterdienstgesetzes verfügt oder in einem gegen den Betroffenen anhängigen Disziplinarverfahren kein Einleitungsbeschluss gefasst worden ist. Gegen einen solchen Beschluss ist ein Rechtsmittel nicht zulässig.
+(2) Mitglieder des Disziplinarrates und deren Stellvertreter sowie der Disziplinaranwalt und seine Stellvertreter, gegen die ein Verfahren nach der StPO wegen einer oder mehrerer Vorsatzstraftaten, die mit Freiheitsstrafe oder mit Geldstrafe von zumindest 360 Tagessätzen oder einer Geldstrafe von mehr als 36 340 Euro bedroht sind, oder ein Disziplinarverfahren nach diesem oder einem anderen Bundesgesetz eingeleitet worden ist, dürfen bis zur Beendigung des Verfahrens ihr Amt nicht ausüben. Der Disziplinarrat kann jedoch nach Anhörung des Betroffenen und, sofern ein Mitglied des Disziplinarrates betroffen ist, auch des Disziplinaranwaltes, unter Bedachtnahme auf Art und Gewicht des Verdachts beschließen, dass der Betroffene sein Amt weiter ausüben kann, sofern keine Suspendierung nach § 146 Abs. 1 des Richterdienstgesetzes verfügt oder in einem gegen den Betroffenen anhängigen Disziplinarverfahren kein Einleitungsbeschluss gefasst worden ist.
 (3) Der Beschuldigte und der Disziplinaranwalt sind darüber hinaus berechtigt, einzelne Mitglieder der Disziplinarkommission wegen Befangenheit abzulehnen, wenn sie Gründe anzugeben vermögen, die geeignet sind, die volle Unbefangenheit des Abzulehnenden in Zweifel zu setzen (§ 44 Abs. 3 1. Satz StPO).
 (4) Die Mitglieder der Disziplinarkommission und der Disziplinaranwalt haben sie betreffende Ausschließungs- oder Befangenheitsgründe dem Vorsitzenden der Disziplinarkommission unverzüglich bekanntzugeben.
-(5) Über das Vorliegen von Ausschließungs- oder Befangenheitsgründen entscheidet der Vorsitzende der Disziplinarkommission. Ist hievon der Vorsitzende der Disziplinarkommission selbst betroffen, so entscheidet der Vorsitzende des Disziplinarsenates. Gegen diese Entscheidung ist ein Rechtsmittel nicht zulässig. Nach Beginn der mündlichen Verhandlung entscheidet die Disziplinarkommission durch Beschluß, gegen den ein abgesondertes Rechtsmittel nicht zulässig ist.
+(5) Über das Vorliegen von Ausschließungs- oder Befangenheitsgründen entscheidet der Vorsitzende der Disziplinarkommission. Ist hievon der Vorsitzende der Disziplinarkommission selbst betroffen, so entscheidet der an Lebensjahren älteste Vorsitzende aller anderen Disziplinarkommissionen. Nach Beginn der mündlichen Verhandlung entscheidet die Disziplinarkommission durch Beschluss.
 (6) Der Untersuchungsführer ist von der Teilnahme an der mündlichen Verhandlung und Entscheidung ausgeschlossen.
 
 ## § 147
-<!-- {"label":"§ 147","id":"NOR12142785","since":"1998-11-11"} -->
+<!-- {"label":"§ 147","id":"NOR40150162","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
-§ 147. (1) Die Durchführung des Disziplinarverfahrens kann wegen Befangenheit der Mitglieder der Disziplinarkomission oder aus anderen wichtigen Gründen, insbesondere aus Gründen der Verfahrensökonomie, auf Antrag des Beschuldigten oder des Disziplinaranwaltes - nach Anhörung der jeweils anderen Partei - oder der Disziplinarkommission selbst nach Anhörung des Beschuldigten und des Disziplinaranwaltes einer anderen Disziplinarkommission übertragen werden. Über den Antrag entscheidet der Disziplinarsenat ohne mündliche Verhandlung.
+§ 147. (1) Die Durchführung des Disziplinarverfahrens kann wegen Befangenheit der Mitglieder der Disziplinarkomission oder aus anderen wichtigen Gründen, insbesondere aus Gründen der Verfahrensökonomie, auf Antrag des Beschuldigten oder des Disziplinaranwaltes nach Anhörung der jeweils anderen Partei oder der Disziplinarkommission selbst nach Anhörung des Beschuldigten und des Disziplinaranwaltes einer anderen Disziplinarkommission übertragen werden. Über den Antrag entscheidet der an Lebensjahren älteste Vorsitzende aller anderen Disziplinarkommissionen ohne mündliche Verhandlung.
 (2) Der Beschuldigte und der Disziplinaranwalt müssen einen solchen Antrag spätestens zwei Wochen nach Zustellung des Einleitungsbeschlusses bei der zuständigen Disziplinarkommission einbringen. Wird im Antrag jedoch glaubhaft gemacht, daß die Tatsachen, auf die der Antrag gestützt wird, erst nach Ablauf dieser Frist eingetreten oder dem Antragsteller bekannt geworden sind, so kann der Antrag auch noch nachher, spätestens jedoch innerhalb von zwei Wochen ab Bekanntwerden, eingebracht werden. In diesem Fall ist auch der Zeitpunkt des Bekanntwerdens im Antrag glaubhaft zu machen.
-(3) Hat der Disziplinarsenat einen solchen Antrag abgelehnt, so ist ein neuer Antrag unzulässig, es sei denn, es wird im Antrag glaubhaft gemacht, daß die Tatsachen, auf die der Antrag gestützt wird, erst nach der Entscheidung eingetreten oder dem Antragsteller bekannt geworden sind. Auch in diesem Fall ist der Antrag innerhalb von zwei Wochen ab Bekanntwerden einzubringen und der Zeitpunkt des Bekanntwerdens im Antrag glaubhaft zu machen.
-(4) Verspätete oder unzulässige Anträge nach Abs. 2 und 3 sind von der Disziplinarkommission zurückzuweisen. Gegen einen solchen Beschluß ist ein abgesondertes Rechtsmittel nicht zulässig.
+(3) Hat der an Lebensjahren älteste Vorsitzende aller anderen Disziplinarkommissionen einen solchen Antrag abgelehnt, so ist ein neuer Antrag unzulässig, es sei denn, es wird im Antrag glaubhaft gemacht, daß die Tatsachen, auf die der Antrag gestützt wird, erst nach der Entscheidung eingetreten oder dem Antragsteller bekannt geworden sind. Auch in diesem Fall ist der Antrag innerhalb von zwei Wochen ab Bekanntwerden einzubringen und der Zeitpunkt des Bekanntwerdens im Antrag glaubhaft zu machen.
+(4) Verspätete oder unzulässige Anträge nach Abs. 2 und 3 sind von der Disziplinarkommission zurückzuweisen.
 
 ## § 148
-<!-- {"label":"§ 148","id":"NOR40094000","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 148","id":"NOR40150163","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 § 148. (1) Begründet das einem Kammermitglied angelastete Disziplinarvergehen den Verdacht einer von Amts wegen zu verfolgenden gerichtlich strafbaren Handlung, so hat der Vorsitzende der Disziplinarkommission Anzeige an die Staatsanwaltschaft zu erstatten.
-(2) Ist wegen eines dem angelasteten Disziplinarvergehen zugrunde liegenden Sachverhalts ein Verfahren nach der StPO anhängig, so kann bis zu dessen rechtskräftigem Abschluß das Verfahren vor dem Disziplinarrat unterbrochen werden. Gegen die Abweisung des Antrages auf Unterbrechung des Verfahrens ist kein Rechtsmittel zulässig.
+(2) Ist wegen eines dem angelasteten Disziplinarvergehen zugrunde liegenden Sachverhalts ein Verfahren nach der StPO anhängig, so kann bis zu dessen rechtskräftigem Abschluß das Verfahren vor dem Disziplinarrat unterbrochen werden.
 
 ## § 149
 <!-- {"label":"§ 149","id":"NOR12142787","since":"1998-11-11"} -->
@@ -2425,18 +2406,18 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 (5) Solange der Angezeigte keine Äußerung erstattet hat, kann der Disziplinaranwalt unabhängig davon, ob die Voraussetzungen für eine Wiederaufnahme vorliegen, auch nach Zurücklegung der Anzeige einen Antrag auf Durchführung von Erhebungen oder, wenn solche nicht erforderlich sind, auf Einleitung des Verfahrens stellen.
 
 ## § 151
-<!-- {"label":"§ 151","id":"NOR40049297","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
+<!-- {"label":"§ 151","id":"NOR40150164","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 § 151. (1) Tritt der Vorsitzende des Disziplinarrates dem Antrag des Disziplinaranwaltes auf Durchführung von Erhebungen bei, so hat er den Untersuchungsführer mit der Durchführung der von ihm erforderlich erachteten Erhebungen zu beauftragen. An den Inhalt der Erhebungsanträge des Disziplinaranwaltes ist der Vorsitzende hiebei nicht gebunden. Hält der Vorsitzende der Disziplinarkommission dafür, daß Grund zur Zurücklegung der Anzeige besteht, so hat er die Disziplinarkommission einzuberufen.
 (2) Erachtet die Disziplinarkommission anläßlich der Beratung darüber, ob eine bestimmte Verfolgungshandlung vorzunehmen oder ein Einleitungsbeschluß zu fassen ist, daß ein Disziplinarvergehen nicht vorliegt oder daß die Verfolgung aus einem der in diesem Bundesgesetz genannten Gründe ausgeschlossen ist, so hat sie einen Rücklegungsbeschluß zu fassen. Findet die Disziplinarkommission Grund zur Verfolgung des Beschuldigten, so hat sie die Durchführung von Erhebungen oder, wenn solche nicht erforderlich sind, sogleich die Einleitung des Disziplinarverfahrens zu beschließen.
-(3) Von dem Rücklegungsbeschluss ist der Disziplinaranwalt zu verständigen, der dagegen innerhalb von vier Wochen Beschwerde an den Disziplinarsenat erheben kann. Zugleich sind von dem Rücklegungsbeschluss die für den Disziplinarbeschuldigten zuständige Ärztekammer und die Österreichische Ärztekammer sowie der Bundesminister für Gesundheit und Frauen zu verständigen.
+(3) Von dem Rücklegungsbeschluss ist der Disziplinaranwalt zu verständigen, der dagegen Beschwerde erheben kann. Zugleich sind von dem Rücklegungsbeschluss die für den Disziplinarbeschuldigten zuständige Ärztekammer und die Österreichische Ärztekammer sowie der Bundesminister für Gesundheit und Frauen zu verständigen.
 (4) Beschließt die Disziplinarkommission die Durchführung von Erhebungen, hat der Vorsitzende den Untersuchungsführer mit der Durchführung der von ihm erforderlich erachteten Erhebungen zu beauftragen und hievon den Beschuldigten unter Bekanntgabe des Namens des Untersuchungsführers und der wesentlichen Verdachtsgründe sowie den Disziplinaranwalt zu verständigen.
 (5) Die Auswahl des Untersuchungsführers hat aus der vom Vorstand der Österreichischen Ärztekammer zu erstellenden Liste zu erfolgen.
 
 ## § 152
-<!-- {"label":"§ 152","id":"NOR40093999","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 152","id":"NOR40150165","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
-§ 152. Der Beschuldigte und der Disziplinaranwalt können den Untersuchungsführer wegen Befangenheit ablehnen, wenn sie Gründe anzugeben vermögen, die geeignet sind, seine volle Unbefangenheit in Zweifel zu setzen (§ 44 Abs. 3 1. Satz StPO). Die Ausschließungsgründe des § 146 Abs. 1 und 2 sind auf Untersuchungsführer sinngemäß anzuwenden. Über das Vorliegen von Ausschließungs- oder Befangenheitsgründen entscheidet der Vorsitzende der Disziplinarkommission. Gegen diese Entscheidung steht dem Beschuldigten oder dem Disziplinaranwalt kein abgesondertes Rechtsmittel zu.
+§ 152. Der Beschuldigte und der Disziplinaranwalt können den Untersuchungsführer wegen Befangenheit ablehnen, wenn sie Gründe anzugeben vermögen, die geeignet sind, seine volle Unbefangenheit in Zweifel zu setzen (§ 44 Abs. 3 1. Satz StPO). Die Ausschließungsgründe des § 146 Abs. 1 und 2 sind auf Untersuchungsführer sinngemäß anzuwenden. Über das Vorliegen von Ausschließungs- oder Befangenheitsgründen entscheidet der Vorsitzende der Disziplinarkommission.
 
 ## § 153
 <!-- {"label":"§ 153","id":"NOR40094001","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
@@ -2447,18 +2428,18 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 (4) Dem Beschuldigten, seinem Verteidiger sowie dem Disziplinaranwalt steht das Recht der Akteneinsicht zu. Ausgenommen von der Akteneinsicht sind Beratungsprotokolle. Der Untersuchungsführer kann jedoch bis zur Fassung eines Einleitungsbeschlusses einzelne Aktenstücke von der Einsichtnahme durch den Beschuldigten und dessen Verteidiger ausschließen, wenn besondere Umstände die Befürchtung rechtfertigen, daß durch eine sofortige Kenntnisnahme von diesen Aktenstücken der Zweck der Untersuchung gefährdet wäre.
 
 ## § 154
-<!-- {"label":"§ 154","id":"NOR40049298","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
+<!-- {"label":"§ 154","id":"NOR40150166","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 § 154. (1) Nach Abschluß der Untersuchung hat der Untersuchungsführer die Akten dem Disziplinaranwalt zur Stellung weiterer Anträge zuzuleiten. Der Disziplinaranwalt kann sodann beim Untersuchungsführer weitere Erhebungen beantragen oder beim Vorsitzenden der Disziplinarkommission entweder die Fassung eines Einstellungsbeschlusses oder die Einleitung des Verfahrens beantragen. Über einen solchen Antrag des Disziplinaranwaltes hat die Disziplinarkommission durch Beschluß zu erkennen, ob Grund zu einer Disziplinarbehandlung des Beschuldigten in mündlicher Verhandlung vorliegt.
-(2) Der Beschluß, daß Grund zur Disziplinarbehandlung in mündlicher Verhandlung vorliegt (Einleitungsbeschluß), hat die Beschuldigungspunkte bestimmt zu bezeichnen. Gegen diesen Beschluß ist ein abgesondertes Rechtsmittel nicht zulässig. Eine Ausfertigung des Beschlusses ist dem Beschuldigten, seinem Verteidiger, dem Disziplinaranwalt sowie der für den Disziplinarbeschuldigten zuständigen Ärztekammer und der Österreichischen Ärztekammer zuzustellen.
-(3) Der Beschluss, dass kein Grund zur Disziplinarbehandlung vorliegt (Einstellungsbeschluss), ist dem Disziplinaranwalt zuzustellen, der dagegen innerhalb von vier Wochen Beschwerde an den Disziplinarsenat erheben kann. Zugleich sind von dem Einstellungsbeschluss die für den Disziplinarbeschuldigten zuständige Ärztekammer, die Österreichische Ärztekammer sowie der Bundesminister für Gesundheit und Frauen zu verständigen.
+(2) Der Beschluß, daß Grund zur Disziplinarbehandlung in mündlicher Verhandlung vorliegt (Einleitungsbeschluß), hat die Beschuldigungspunkte bestimmt zu bezeichnen. Eine Ausfertigung des Beschlusses ist dem Beschuldigten, seinem Verteidiger, dem Disziplinaranwalt sowie der für den Disziplinarbeschuldigten zuständigen Ärztekammer und der Österreichischen Ärztekammer zuzustellen.
+(3) Der Beschluss, dass kein Grund zur Disziplinarbehandlung vorliegt (Einstellungsbeschluss), ist dem Disziplinaranwalt zuzustellen, der dagegen Beschwerde erheben kann. Zugleich sind von dem Einstellungsbeschluss die für den Disziplinarbeschuldigten zuständige Ärztekammer, die Österreichische Ärztekammer sowie der Bundesminister für Gesundheit und Frauen zu verständigen.
 
 ## § 155
-<!-- {"label":"§ 155","id":"NOR12142793","since":"1998-11-11"} -->
+<!-- {"label":"§ 155","id":"NOR40150167","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 § 155. (1) Wurde ein Einleitungsbeschluß gefaßt, so hat der Vorsitzende der Disziplinarkommission die zur Durchführung der mündlichen Verhandlung erforderlichen Vorkehrungen zu treffen. Insbesondere hat er Ort, Tag und Stunde der mündlichen Verhandlung zu bestimmen, den Beschuldigten, seinen Verteidiger und die Zeugen zu laden sowie den Disziplinaranwalt zu verständigen. Dem Beschuldigten sind mit der Ladung zur Disziplinarverhandlung die Namen der Mitglieder der Disziplinarkommission mitzuteilen. Dem Beschuldigten sind 14 Tage Zeit zur Vorbereitung seiner Verteidigung zu gewähren.
 (2) Der Vorsitzende kann auch noch von Amts wegen oder auf Antrag des Beschuldigten, seines Verteidigers oder des Disziplinaranwaltes Ergänzungen der Erhebungen durch den Untersuchungsführer veranlassen.
-(3) Dem Beschuldigten, seinem Verteidiger sowie dem Disziplinaranwalt ist vor der mündlichen Verhandlung die Einsichtnahme in die Akten gestattet. Ausgenommen von der Akteneinsicht sind neben den im § 153 Abs. 4 genannten Aktenteilen Entwürfe des Vorsitzenden für die Berichterstattung in der Disziplinarkommission. Gegen die Verweigerung der Akteneinsicht ist ein abgesondertes Rechtsmittel nicht zulässig.
+(3) Dem Beschuldigten, seinem Verteidiger sowie dem Disziplinaranwalt ist vor der mündlichen Verhandlung die Einsichtnahme in die Akten gestattet. Ausgenommen von der Akteneinsicht sind neben den im § 153 Abs. 4 genannten Aktenteilen Entwürfe des Vorsitzenden für die Berichterstattung in der Disziplinarkommission.
 
 ## § 156
 <!-- {"label":"§ 156","id":"NOR40094002","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
@@ -2528,129 +2509,54 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 § 166. Zustellungen an den Beschuldigten sind nach Maßgabe des §§ 81 bis 83 StPO vorzunehmen. Der Einleitungsbeschluß und das Erkenntnis der Disziplinarkommission sind dem Disziplinarbeschuldigten zu eigenen Handen zuzustellen. Hat der Beschuldigte einen Verteidiger bestellt, so ist, von Ladungen und vom Fall des § 154 Abs. 2 abgesehen, nur an diesen zuzustellen.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR40094005","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 167","id":"NOR40150168","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
-§ 167. (1) Ist der Aufenthalt des Beschuldigten unbekannt oder hält er sich nicht bloß vorübergehend im Ausland auf und hat er keinen Verteidiger bestellt, so sind, soweit nicht die Bestimmungen über die Durchführung der Verhandlung und Fällung des Disziplinarerkenntnisses in Abwesenheit des Beschuldigten (§ 157) anzuwenden sind, die Bestimmungen des § 197 StPO sinngemäß anzuwenden. Zustellungen können jedoch mit Rechtswirksamkeit für den Beschuldigten solange an einen von der Disziplinarkommission von Amts wegen zu bestellenden Angehörigen jener Ärztekammer, welcher der Disziplinarbeschuldigte angehört, vorgenommen werden, bis dieser seinen Aufenthalt im Inland bekannt gibt oder einen Verteidiger bestellt. Mitglieder des Disziplinarrates, des Disziplinarsenates sowie der Disziplinaranwalt und dessen Stellvertreter dürfen mit dieser Aufgabe nicht betraut werden.
+§ 167. (1) Ist der Aufenthalt des Beschuldigten unbekannt oder hält er sich nicht bloß vorübergehend im Ausland auf und hat er keinen Verteidiger bestellt, so sind, soweit nicht die Bestimmungen über die Durchführung der Verhandlung und Fällung des Disziplinarerkenntnisses in Abwesenheit des Beschuldigten (§ 157) anzuwenden sind, die Bestimmungen des § 197 StPO sinngemäß anzuwenden. Zustellungen können jedoch mit Rechtswirksamkeit für den Beschuldigten solange an einen von der Disziplinarkommission von Amts wegen zu bestellenden Angehörigen jener Ärztekammer, welcher der Disziplinarbeschuldigte angehört, vorgenommen werden, bis dieser seinen Aufenthalt im Inland bekannt gibt oder einen Verteidiger bestellt. Mitglieder des Disziplinarrates sowie der Disziplinaranwalt und dessen Stellvertreter dürfen mit dieser Aufgabe nicht betraut werden.
 (2) Der gemäß Abs. 1 Bestellte ist verpflichtet, das Interesse des Abwesenden in dieser Disziplinarsache mit allen dem Beschuldigten zustehenden Rechten zu wahren.
 
-## § 168
-<!-- {"label":"§ 168","id":"NOR12142806","since":"1998-11-11"} -->
+## § 167a
+<!-- {"label":"§ 167a","id":"NOR40150177","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
-**7. Abschnitt**
-**Rechtsmittelverfahren**
-§ 168. (1) Erkenntnisse des Disziplinarrates können mit dem Rechtsmittel der Berufung, Beschlüsse mit dem Rechtsmittel der Beschwerde angefochten werden. Gegen verfahrensleitende Verfügungen ist ein abgesondertes Rechtsmittel nicht zulässig. Zur Entscheidung über die Rechtsmittel ist in oberster Instanz der Disziplinarsenat der Österreichischen Ärztekammer beim Bundesministerium für Arbeit, Gesundheit und Soziales (§ 180) berufen.
-(2) Die Rechtsmittel der Berufung und der Beschwerde können vom Beschuldigten und vom Disziplinaranwalt ergriffen werden.
+**Kanzleigeschäfte des Disziplinarrates**
+§ 167a. Die Kanzleigeschäfte des Disziplinarrates sind von der Österreichischen Ärztekammer zu führen. Die Kosten für diese Tätigkeit sind, sofern in diesem Bundesgesetz nicht anderes bestimmt ist, von der Österreichischen Ärztekammer zu tragen.
 
-## § 169
-<!-- {"label":"§ 169","id":"NOR12142807","since":"1998-11-11"} -->
+## § 167b
+<!-- {"label":"§ 167b","id":"NOR40150178","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
-§ 169. (1) Die Berufung muß eine Erklärung enthalten, in welchen Punkten und aus welchen Gründen das Erkenntnis angefochten wird. Das Vorbringen neuer Tatsachen und die Geltendmachung neuer Beweismittel ist zulässig. Eine Anfechtung des Ausspruchs über die Schuld gilt auch als Anfechtung des Strafausspruchs.
-(2) Die Berufung oder die Beschwerde ist binnen vier Wochen nach Zustellung der Entscheidung bei der Disziplinarkommission, die sie gefällt hat, schriftlich in zweifacher Ausfertigung einzubringen.
-(3) Die rechtzeitige Einbringung der Berufung hat, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, aufschiebende Wirkung.
-(4) Eine verspätete oder unzulässige Berufung oder eine Berufung, die keine Erklärung im Sinne des Abs. 1 enthält, ist ohne mündliche Verhandlung mit Beschluß zurückzuweisen.
-(5) Eine Ausfertigung des Rechtsmittels ist dem anderen zur Erhebung eines Rechtsmittels Berechtigten zuzustellen, der hiezu binnen vier Wochen eine schriftliche Äußerung abgeben kann. Nach Einlangen der Äußerung oder nach Fristablauf sind die Akten dem Disziplinarsenat vorzulegen.
-(6) Für die Akteneinsicht der im § 168 Abs. 2 Genannten gilt § 155 Abs. 3 sinngemäß.
+**Ordnungsstrafen**
+§ 167b. (1) Die Vorsitzenden der Disziplinarkommissionen haben für die Aufrechterhaltung der Ordnung und für die Wahrung des Anstandes im Disziplinarverfahren zu sorgen. Personen, die die Disziplinarverhandlung stören oder durch ungeziemendes Benehmen den Anstand verletzen, sind vom Vorsitzenden zu ermahnen. Bleibt die Ermahnung erfolglos, so kann ihnen nach vorausgegangener Androhung durch den Vorsitzenden der Disziplinarkommission das Wort entzogen und ihre Entfernung verfügt oder gegen sie eine Ordnungsstrafe bis zur Höhe von 1 450 Euro verhängt werden.
+(2) Entspricht der Verteidiger des Beschuldigten in Ermahnung des Vorsitzenden, die Ordnung nicht zu stören oder den Anstand nicht durch ungeziemendes Verhalten zu verletzen, nicht, so kann dem Beschuldigten aufgetragen werden, einen anderen Verteidiger zu bestellen.
+(3) Die gleichen Ordnungsstrafen können gegen Personen verhängt werden, die sich in schriftlichen Eingaben einer beleidigenden Schreibweise bedienen sowie gegen Zeugen, die sich ihrer Verpflichtung zum Erscheinen (§ 153 Abs. 2) entziehen.
+(4) Vor der Verhängung der Ordnungsstrafe ist dem Betroffenen gemäß § 45 Abs. 3 AVG Gelegenheit zu geben, sich schriftlich oder mündlich zu rechtfertigen.
+(5) Gegen öffentliche Organe und gegen berufsmäßige Parteienvertreter ist, wenn sie einem Disziplinarrecht unterstehen, keine Ordnungsstrafe zu verhängen, sondern lediglich Anzeige an die Disziplinarbehörde zu erstatten.
+(6) Die Verhängung einer Ordnungsstrafe schließt die strafgerichtliche Verfolgung wegen derselben Handlung nicht aus.
+(7) Sofern der Betroffene gegen die Verhängung einer Ordnungsstrafe durch eine Disziplinarkommission Beschwerde erhoben hat, ist der Vollzug der Ordnungsstrafe bis zur Entscheidung des Verwaltungsgerichtes des Landes auszusetzen.
+(8) Die nach Abs. 1 verhängten Strafgelder fließen der Österreichischen Ärztekammer zu.
 
-## § 170
-<!-- {"label":"§ 170","id":"NOR40094006","since":"2008-01-01"} -->
+## § 167c
+<!-- {"label":"§ 167c","id":"NOR40150179","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
-§ 170. (1) Auf die Mitglieder des Disziplinarsenates sind die Ausschließungsgründe des § 146 sinngemäß anzuwenden. Ausgeschlossen ist ferner, wer an der angefochtenen Entscheidung teilgenommen oder am vorangegangenen Verfahren als Disziplinaranwalt, Verteidiger des Beschuldigten oder Vertreter eines sonst Beteiligten mitgewirkt hat.
-(2) Der Disziplinaranwalt und der Beschuldigte sind darüber hinaus berechtigt, einzelne Mitglieder des Disziplinarsenates wegen Befangenheit abzulehnen, wenn sie Gründe anzugeben vermögen, die geeignet sind, die volle Unbefangenheit des Abzulehnenden in Zweifel zu setzen (§ 44 Abs. 3 1. Satz StPO).
-(3) Die Mitglieder des Disziplinarsenates haben sie betreffende Ausschließungs- oder Befangenheitsgründe dem Vorsitzenden des Disziplinarsenates unverzüglich bekanntzugeben.
-(4) Über das Vorliegen von Ausschließungs- oder Befangenheitsgründen entscheidet der Disziplinarsenat, wobei Mitglieder, die Ausschließungs- oder Befangenheitsgründe bekanntgegeben haben, durch Ersatzmitglieder, auf die dies nicht zutrifft, zu ersetzen sind.
+**Geldstrafen, Verfahrenskosten und Strafmilderung**
+§ 167c. (1) Die verhängten Geldstrafen sowie die vom Bestraften zu tragenden Kosten des Disziplinarverfahrens fließen der Österreichischen Ärztekammer zu und können von dieser nach dem Verwaltungsvollstreckungsgesetz 1991 eingebracht werden.
+(2) Wenn der Disziplinarbeschuldigte eine über ihn verhängte Geldstrafe und die Verfahrenskosten nicht unverzüglich nach Eintritt der Rechtskraft erlegt, ist er schriftlich aufzufordern, die Strafe und die Kosten binnen vierzehn Tagen zu zahlen, widrigenfalls sie zwangsweise eingetrieben werden.
+(3) Wenn die unverzügliche Zahlung einer Geldstrafe oder der Verfahrenskosten den Zahlungspflichtigen unbillig hart träfe, hat die Disziplinarkommission auf Antrag durch Bescheid einen angemessenen Aufschub zu gewähren. Der Aufschub darf bei Geldstrafen (einschließlich der Verfahrenskosten) bis zu 14 530 Euro bei Bezahlung der ganzen Schuld oder bei Entrichtung von Teilbeträgen insgesamt nicht mehr als ein Jahr, bei Geldstrafen (einschließlich der Verfahrenskosten) über 14 350 Euro insgesamt nicht mehr als zwei Jahre betragen.
+(4) § 409a Abs. 3 und 4 StPO sind sinngemäß anzuwenden.
+(5) Wenn nach eingetretener Rechtskraft eines Disziplinarerkenntnisses gewichtige Milderungsgründe hervorkommen, die zur Zeit der Fällung des Erkenntnisses noch nicht vorhanden oder doch nicht bekannt waren und die offenbar eine mildere Bemessung der Strafe herbeigeführt hätten, so hat die Disziplinarkommission sobald sie sich vom Vorhandensein dieser Milderungsgründe überzeugt hat, von Amts wegen oder auf Antrag mit Beschluss über die Strafmilderung zu entscheiden.
 
-## § 171
-<!-- {"label":"§ 171","id":"NOR40094007","since":"2008-01-01"} -->
+## § 167d
+<!-- {"label":"§ 167d","id":"NOR40150180","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
-§ 171. (1) Nach dem Einlangen der Berufungsakten hat der Vorsitzende des Disziplinarsenates die Berufungsakten zu prüfen.
-(2) Hält der Vorsitzende des Disziplinarsenates die Berufung für unzulässig oder verspätet, so hat er sie vor den Disziplinarsenat zu bringen, ohne daß zunächst eine mündliche Verhandlung anberaumt wird. Ist keiner dieser Fälle gegeben, so ist die Verhandlung anzuberaumen. Dem Beschuldigten sind 14 Tage Zeit zur Vorbereitung zu gewähren.
-(3) Sind zur Vorbereitung der mündlichen Verhandlung Erhebungen notwendig, so hat der Vorsitzende das Erforderliche vorzukehren. Er kann solche Erhebungen von einem beauftragten Senatsmitglied, von der Disziplinarkommission durch ein von deren Vorsitzenden zu bestimmendes Mitglied oder von einer ersuchten Staatsanwaltschaft durchführen lassen.
-(4) Zur mündlichen Verhandlung sind der Disziplinaranwalt, der Beschuldigte und sein Verteidiger zu laden.
-(5) Für die Beiziehung eines Verteidigers gilt § 156 erster Satz. Die Bestellung eines Berufskollegen des Beschuldigten ist jedoch unzulässig.
-(6) Hinsichtlich der Übersendung von Akten durch die Gerichte und Verwaltungsbehörden gilt § 149 im Verfahren zweiter Instanz sinngemäß.
-
-## § 172
-<!-- {"label":"§ 172","id":"NOR12142810","since":"1998-11-11"} -->
-
-§ 172. (1) Die mündliche Verhandlung ist auf Antrag des Beschuldigten öffentlich. Die Öffentlichkeit kann jedoch aus den Gründen des § 229 StPO ausgeschlossen werden. Ist die Verhandlung nicht öffentlich, so kann der Beschuldigte drei Personen seines Vertrauens beiziehen. Zeugen sind als Vertrauenspersonen ausgeschlossen. § 194 erster Satz gilt auch für die vom Beschuldigten beigezogenen Vertrauenspersonen.
-(2) Die Verhandlung beginnt mit der Darstellung des Sachverhalts durch den Vorsitzenden.
-(3) Hierauf trägt der Berufungswerber die Berufung vor. Die anderen im § 171 Abs. 4 Genannten haben ebenfalls das Recht auf Anhörung. Die Reihenfolge bestimmt der Vorsitzende. Das Schlußwort gebührt jedenfalls dem Beschuldigten.
-(4) Sind die im § 171 Abs. 4 Genannten nicht erschienen, so wird hiedurch die Durchführung der Verhandlung nicht gehindert; dies ist dem Disziplinarbeschuldigten in der Vorladung zur mündlichen Berufungsverhandlung mit dem Bemerken mitzuteilen, daß auch im Falle seines Ausbleibens über die Berufung unter Berücksichtigung des in der Berufungsausführung und in der Gegenausführung sowie in sonstigen Schriftsätzen Vorgebrachten dem Gesetz gemäß erkannt werden würde.
-
-## § 173
-<!-- {"label":"§ 173","id":"NOR40022964","since":"2001-08-11"} -->
-
-§ 173. Der Disziplinarsenat kann in der mündlichen Verhandlung selbst Beweise aufnehmen und die notwendigen Verfahrensergänzungen vornehmen. Personen, die als Zeugen vorgeladen werden, sind zum Erscheinen verpflichtet. Die Beeidigung von Zeugen und Sachverständigen durch den Vorsitzenden des Disziplinarsenates ist zulässig. Der Disziplinarsenat kann die Beweisaufnahmen und Verfahrensergänzungen auch von einem beauftragten Senatsmitglied, vom Disziplinarrat durch ein vom Vorsitzenden des Disziplinarsenates zu bestimmendes Mitglied oder von einem ersuchten Gericht durchführen lassen.
-
-## § 174
-<!-- {"label":"§ 174","id":"NOR12142812","since":"1998-11-11"} -->
-
-§ 174. (1) Ist die Erhebung des Sachverhalts oder das Verfahren erster Instanz mangelhaft, sodaß es ganz oder zum Teil wiederholt oder ergänzt werden muß, und nimmt der Disziplinarsenat die Beweisaufnahme und die Verfahrensergänzungen weder selbst vor, noch läßt er sie vornehmen (§ 173), so hat er ohne Anberaumung einer mündlichen Verhandlung das Erkenntnis des Disziplinarrates ganz oder zum Teil aufzuheben und die Sache zur neuerlichen Verhandlung und Entscheidung im Umfang der Aufhebung an den Disziplinarrat zurückzuverweisen.
-(2) In allen anderen Fällen hat der Disziplinarsenat in der mündlichen Berufungsverhandlung in der Sache selbst zu entscheiden. Zeigt sich erst in dieser, daß ein im Abs. 1 erwähnter Mangel vorliegt, so kann der Disziplinarsenat das Erkenntnis des Disziplinarrates ganz oder zum Teil aufheben und die Sache zur neuerlichen Verhandlung und Entscheidung im Umfang der Aufhebung an den Disziplinarrat zurückverweisen. Entscheidet der Disziplinarsenat in der Sache selbst, ist er berechtigt, das Erkenntnis in jeder Richtung zu ändern, zum Nachteil des Beschuldigten jedoch nur im Umfang der Anfechtung.
-(3) Ist die Berufung lediglich zugunsten des Beschuldigten ergriffen worden, so darf weder der Disziplinarsenat noch im Fall einer Zurückverweisung der Disziplinarrat eine strengere Strafe als in dem angefochtenen Erkenntnis verhängen.
-
-## § 175
-<!-- {"label":"§ 175","id":"NOR12142813","since":"1998-11-11"} -->
-
-§ 175. Über die mündliche Verhandlung ist eine Niederschrift im Sinne des § 164 aufzunehmen.
-
-## § 176
-<!-- {"label":"§ 176","id":"NOR12142814","since":"1998-11-11"} -->
-
-§ 176. Erkenntnisse, die auf Grund einer mündlichen Verhandlung gefällt werden, sind samt den wesentlichen Gründen sogleich zu verkünden. Ausfertigungen des Erkenntnisses samt Gründen sind ehestens der Disziplinarkommission, dem Disziplinaranwalt, dem Beschuldigten, im Fall der Bestellung eines Verteidigers aber diesem, zuzustellen. Eine Ausfertigung des Erkenntnisses ist weiters der für den Disziplinarbeschuldigten zuständigen Ärztekammer sowie der Österreichischen Ärztekammer zu übermitteln.
-
-## § 177
-<!-- {"label":"§ 177","id":"NOR12142815","since":"1998-11-11"} -->
-
-§ 177. Über Beschwerden entscheidet der Disziplinarsenat ohne mündliche Verhandlung mit Beschluß.
-
-## § 178
-<!-- {"label":"§ 178","id":"NOR12142816","since":"1998-11-11"} -->
-
-§ 178. Entscheidungen des Disziplinarsenates haben, wenn dem Standpunkt des Disziplinarbeschuldigten nicht vollinhaltlich Rechnung getragen wird, auf die Möglichkeit einer Beschwerde beim Verfassungsgerichtshof, auf die bei der Einbringung einer solchen Beschwerde einzuhaltende Frist sowie auf das Formalerfordernis der Unterschrift eines Rechtsanwaltes hinzuweisen.
-
-## § 179
-<!-- {"label":"§ 179","id":"NOR12142817","since":"1998-11-11"} -->
-
-§ 179. Hinsichtlich der Kosten des Verfahrens im Falle eines Schuldspruches ist § 163 anzuwenden. Dem verurteilten Disziplinarbeschuldigten fallen auch die Kosten des Rechtsmittelverfahrens zur Last, sofern sie nicht durch ein gänzlich erfolglos gebliebenes Rechtsmittel des Disziplinaranwaltes verursacht worden sind. Wird der Disziplinarbeschuldigte im Rechtsmittelverfahren teilweise freigesprochen, so sind die auf den Freispruch entfallenden Kosten, soweit es tunlich ist, vom Ersatz auszuscheiden. Wird einer bloß wegen des Strafausspruches erhobenen Berufung des Disziplinarbeschuldigten auch nur teilweise Folge gegeben und die Strafe zu seinen Gunsten abgeändert, so sind die Kosten des Berufungsverfahrens dem Berufungswerber nicht aufzuerlegen.
-
-## § 180
-<!-- {"label":"§ 180","id":"NOR40050131","since":"2003-12-31"} -->
-
-**8. Abschnitt**
-**Disziplinarsenat und Disziplinaranwalt in zweiter Instanz**
-§ 180. (1) Der Diziplinarsenat der Österreichischen Ärztekammer beim Bundesministerium für Arbeit, Gesundheit und Soziales besteht aus einem Richter als Vorsitzendem, zwei Bedienstete des Bundesministeriums für Gesundheit und Frauen, von denen der eine rechtskundig und der andere Amtsarzt sein muß, sowie aus zwei weiteren Beisitzern, die vom Vorstand der Österreichischen Ärztekammer aus dem Kreis der kammerangehörigen Ärzte bestellt werden (§ 195 Abs. 7 Z 3). Für den Vorsitzenden und die Beisitzer sind Stellvertreter zu bestellen.
-(2) Der Vorsitzende sowie die Mitglieder des Disziplinarsenates und deren Stellvertreter, mit Ausnahme der vom Vorstand der Österreichischen Ärztekammer bestellten Beisitzer, werden vom Bundesminister für Arbeit, Gesundheit und Soziales bestellt. Der Bundesminister für Arbeit, Gesundheit und Soziales hat bei der Bestellung des Vorsitzenden und seines Stellvertreters das Einvernehmen mit dem Bundesminister für Justiz herzustellen. Die Funktionsdauer der Mitglieder des Disziplinarsenates und deren Stellvertreter beträgt vier Jahre.
-
-## § 181
-<!-- {"label":"§ 181","id":"NOR12142819","since":"1998-11-11"} -->
-
-§ 181. (1) Die Mitglieder des Disziplinarsenates sind in der Ausübung ihres Amtes an keine Weisungen gebunden. Die Entscheidungen des Disziplinarsenates unterliegen nicht der Aufhebung oder Abänderung im Verwaltungsweg.
-(2) Die Mitglieder des Disziplinarsenates haben ihr Amt unparteiisch auszuüben. Die ärztlichen Beisitzer haben vor Antritt ihrer Tätigkeit dem Vorsitzenden die gewissenhafte und unparteiische Erfüllung ihrer Pflichten zu geloben.
-
-## § 182
-<!-- {"label":"§ 182","id":"NOR12142820","since":"1998-11-11"} -->
-
-§ 182. Für die Vertretung der Disziplinaranzeige vor dem Disziplinarsenat hat der Bundesminister für Arbeit, Gesundheit und Soziales nach Anhörung der Österreichischen Ärztekammer einen Disziplinaranwalt, der rechtskundig sein muß, sowie einen Stellvertreter für diesen zu bestellen. Die Funktionsdauer des Disziplinaranwaltes und seines Stellvertreters beträgt vier Jahre.
-
-## § 183
-<!-- {"label":"§ 183","id":"NOR12142821","since":"1998-11-11"} -->
-
-§ 183. Eine Person, über die rechtskräftig eine gerichtliche Strafe oder eine Disziplinarstrafe nach diesem oder einem anderen Bundesgesetz verhängt worden ist, kann vor deren Tilgung nicht zum Mitglied des Disziplinarsenates oder zum Disziplinaranwalt bestellt werden.
-
-## § 184
-<!-- {"label":"§ 184","id":"NOR12142822","since":"1998-11-11"} -->
-
-§ 184. (1) Die Mitglieder des Disziplinarsenates und der Disziplinaranwalt sowie deren Stellvertreter haben Anspruch auf Vergütung ihrer Fahrt- und sonstigen Barauslagen und auf eine dem Zeit- und Arbeitsaufwand entsprechende Bearbeitungs- oder Sitzungsgebühr, die von der Vollversammlung der Österreichischen Ärztekammer festzusetzen ist (§ 122 Z 5).
-(2) Der Disziplinarsenat übt seine Tätigkeit in den Räumlichkeiten der Österreichischen Ärztekammer an ihrem Sitz in Wien aus.
+**Sinngemäße Anwendung von anderen gesetzlichen Bestimmungen**
+§ 167d. (1) Für die Berechnung von Fristen, die Beratung und Abstimmung sowie die Wiederaufnahme des Verfahrens gelten sinngemäß die Bestimmungen der Strafprozessordnung, soweit sich aus den Bestimmungen des dritten Hauptstückes dieses Bundesgesetz nicht anderes ergibt.
+(2) Für die Wiedereinsetzung gelten sinngemäß die Bestimmungen der Strafprozessordnung mit der Maßgabe, dass die Wiedereinsetzung gegen die Versäumung aller Fristen zulässig ist und dass sie durch einen minderen Grad des Versehens nicht verhindert wird. Über einen Antrag auf Wiedereinsetzung entscheidet der Disziplinarrat.
+(3) Im Übrigen sind die Bestimmungen des AVG mit Ausnahme der §§ 2 bis 4, 12, 42 Abs. 1 und 2, 51, 57, 63 Abs. 1 und 5 erster und zweiter Satz zweiter Halbsatz, 64 Abs. 2, 64a, 68 Abs. 2 und 3 und 75 bis 80, sowie die Bestimmungen des Zustellgesetzes, BGBl. Nr. 200/1982, insoweit sinngemäß anzuwenden, als sich aus den Bestimmungen des dritten Hauptstückes dieses Bundesgesetzes nichts anderes ergibt.
 
 ## § 185
-<!-- {"label":"§ 185","id":"NOR12142823","since":"1998-11-11"} -->
+<!-- {"label":"§ 185","id":"NOR40150169","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **9. Abschnitt**
-**Kanzleigeschäfte des Disziplinarrates und des Disziplinarsenates**
-§ 185. (1) Die Kanzleigeschäfte des Disziplinarrates und des Disziplinarsenates sind von der Österreichischen Ärztekammer zu führen. Die Kosten für diese Tätigkeit sind, sofern in diesem Bundesgesetz nicht anderes bestimmt ist, von der Österreichischen Ärztekammer zu tragen.
-(2) Die Österreichische Ärztekammer hat die entscheidungswesentlichen Inhalte der rechtskräftigen Erkenntnisse des Disziplinarrates und des Disziplinarsenates in Rechtssatzform regelmäßig in der Österreichischen Ärztezeitung zu veröffentlichen.
+**Veröffentlichung in der Österreichischen Ärztezeitung**
+§ 185. Die Österreichische Ärztekammer hat die entscheidungswesentlichen Inhalte der rechtskräftigen Erkenntnisse des Disziplinarrates und des Verwaltungsgerichtes des Landes in Rechtssatzform regelmäßig in der Österreichischen Ärztezeitung zu veröffentlichen.
 
 ## § 186
 <!-- {"label":"§ 186","id":"NOR40114461","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
@@ -2659,31 +2565,19 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 **Vollzug der Entscheidungen**
 § 186. Jede in Rechtskraft erwachsene Disziplinarstrafe ist in ein von der Österreichischen Ärztekammer zu führendes Disziplinarregister einzutragen (§ 117b Abs. 1 Z 23). Den Präsidenten der Ärztekammern in den Bundesländern sind Abschriften der Eintragungen, die Kammerangehörige ihrer Kammern betreffen, zu übermitteln. Von der Disziplinarstrafe nach § 139 Abs. 1 Z 3 und 4 sind die zuständige Bezirksverwaltungsbehörde sowie das zuständige Amt der Landesregierung zu verständigen.
 
-## § 187
-<!-- {"label":"§ 187","id":"NOR40022965","since":"2002-01-01"} -->
-
-§ 187. (1) Die verhängten Geldstrafen sowie die vom Bestraften zu tragenden Kosten des Disziplinarverfahrens fließen der Österreichischen Ärztekammer zu und können von dieser nach dem Verwaltungsvollstreckungsgesetz 1991 eingebracht werden.
-(2) Wenn der Disziplinarbeschuldigte eine über ihn verhängte Geldstrafe und die Verfahrenskosten nicht unverzüglich nach Eintritt der Rechtskraft erlegt, ist er schriftlich aufzufordern, die Strafe und die Kosten binnen vierzehn Tagen zu zahlen, widrigenfalls sie zwangsweise eingetrieben werden.
-(3) Wenn die unverzügliche Zahlung einer Geldstrafe oder der Verfahrenskosten den Zahlungspflichtigen unbillig hart träfe, hat die Disziplinarkommission bzw. der Disziplinarsenat auf Antrag durch Bescheid einen angemessenen Aufschub zu gewähren. Der Aufschub darf bei Geldstrafen (einschließlich der Verfahrenskosten) bis zu 14 530 Euro bei Bezahlung der ganzen Schuld oder bei Entrichtung von Teilbeträgen insgesamt nicht mehr als ein Jahr, bei Geldstrafen (einschließlich der Verfahrenskosten) über 14 530 Euro insgesamt nicht mehr als zwei Jahre betragen.
-(4) § 409a Abs. 3 und 4 StPO sind sinngemäß anzuwenden.
-(5) Gegen den Bescheid gemäß Abs. 3 steht kein Rechtsmittel zu.
-(6) Wenn nach eingetretener Rechtskraft eines Disziplinarerkenntnisses gewichtige Milderungsgründe hervorkommen, die zur Zeit der Fällung des Erkenntnisses noch nicht vorhanden oder doch nicht bekannt waren und die offenbar eine mildere Bemessung der Strafe herbeigeführt hätten, so hat die Disziplinarkommission, sobald sie sich vom Vorhandensein dieser Milderungsgründe überzeugt hat, von Amts wegen oder auf Antrag mit Beschluß über die Strafmilderung zu entscheiden.
-(7) Gegen einen Beschluß nach Abs. 6 steht dem Disziplinaranwalt und dem Disziplinarbeschuldigten die binnen vier Wochen einzubringende Beschwerde an den Disziplinarsenat der Österreichischen Ärztekammer zu.
-
 ## § 188
-<!-- {"label":"§ 188","id":"NOR12142826","since":"1998-11-11"} -->
+<!-- {"label":"§ 188","id":"NOR40150170","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
-§ 188. (1) Ist über ein Mitglied einer Ärztekammer rechtskräftig die Disziplinarstrafe der Streichung von der Ärzteliste verhängt worden und erklärt es innerhalb von drei Tagen nach der Verkündung des Disziplinarerkenntnisses durch den Disziplinarsenat schriftlich gegenüber der Österreichischen Ärztekammer, daß es dagegen Beschwerde nach Art. 144 Abs. 1 B-VG, verbunden mit einem Antrag auf Zuerkennung der aufschiebenden Wirkung, erheben werde, so darf, wenn es in der Folge die rechtzeitige Erhebung der Beschwerde durch Übersendung einer Gleichschrift nachweist, das Erkenntnis erst vollzogen werden, wenn der Verfassungsgerichtshof die aufschiebende Wirkung nicht zuerkennt oder das Beschwerdeverfahren beendet ist.
-(2) Der Vorsitzende des Disziplinarsenates hat die für den Disziplinarbeschuldigten zuständige Ärztekammer sowie die Österreichische Ärztekammer unverzüglich nach Zustellung der Entscheidung des Verfassungsgerichtshofs über die aufschiebende Wirkung oder über die Beendigung des Beschwerdeverfahrens zu verständigen.
+§ 188. Ist über ein Mitglied einer Ärztekammer rechtskräftig die Disziplinarstrafe der Streichung von der Ärzteliste verhängt worden und erklärt es innerhalb von drei Tagen nach der Verkündung des Disziplinarerkenntnisses durch das Verwaltungsgericht des Landes schriftlich gegenüber der Österreichischen Ärztekammer, dass es dagegen Beschwerde nach Art. 144 Abs. 1 B-VG an den Verfassungsgerichtshof und/oder Revision nach Art. 133 Abs. 1 Z 1 B-VG an den Verwaltungsgerichtshof, verbunden mit einem Antrag auf Zuerkennung der aufschiebenden Wirkung, erheben werde, so darf, wenn es in der Folge die rechtzeitige Erhebung der Beschwerde durch Übersendung einer Gleichschrift nachweist, das Erkenntnis erst vollzogen werden, wenn der Verfassungsgerichtshof und/oder der Verwaltungsgerichtshof die aufschiebende Wirkung nicht zuerkannt hat oder das Beschwerde- und/oder Revisionsverfahren beendet ist.
 
 ## § 189
-<!-- {"label":"§ 189","id":"NOR12142827","since":"1998-11-11"} -->
+<!-- {"label":"§ 189","id":"NOR40150171","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **11. Abschnitt**
 **Tilgung von Disziplinarstrafen**
 § 189. (1) Die Tilgung der im Disziplinarregister eingetragenen Disziplinarstrafen tritt nach Ablauf der im § 190 angeführten Fristen kraft Gesetzes ein.
 (2) Getilgte Disziplinarstrafen dürfen in einem Disziplinarverfahren weder berücksichtigt noch in Erkenntnissen und Beschlüssen erwähnt werden.
-(3) Der Bestrafte kann die Feststellung beantragen, daß seine Disziplinarstrafe getilgt ist. Dieser Antrag ist beim Disziplinarrat einzubringen, der darüber mit Beschluß zu entscheiden hat. Gegen den Beschluß des Disziplinarrates kann der Betroffene binnen vier Wochen beim Disziplinarsenat Beschwerde erheben. § 169 Abs. 1 ist sinngemäß anzuwenden.
+(3) Der Bestrafte kann die Feststellung beantragen, daß seine Disziplinarstrafe getilgt ist. Dieser Antrag ist beim Disziplinarrat einzubringen, der darüber mit Beschluß zu entscheiden hat. § 169 Abs. 1 ist sinngemäß anzuwenden.
 
 ## § 190
 <!-- {"label":"§ 190","id":"NOR12142828","since":"1998-11-11"} -->
@@ -2699,39 +2593,12 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 
 § 191. Wird jemand zu mehr als einer Disziplinarstrafe oder vor Ablauf der Tilgungsfrist erneut zu einer Disziplinarstrafe rechtskräftig verurteilt, so werden alle Disziplinarstrafen nur gemeinsam getilgt. Die Tilgungsfrist bestimmt sich in diesem Fall nach der Einzelfrist, die am spätesten enden würde, verlängert sich aber um so viele Jahre, als rechtskräftige und noch nicht getilgte Verurteilungen vorliegen. Die zuletzt rechtskräftig gewordene Verurteilung ist mitzuzählen.
 
-## § 192
-<!-- {"label":"§ 192","id":"NOR40022966","since":"2002-01-01"} -->
-
-**12. Abschnitt**
-**Ordnungsstrafen**
-§ 192. (1) Die Vorsitzenden der Disziplinarkommissionen und des Disziplinarsenates haben für die Aufrechterhaltung der Ordnung und für die Wahrung des Anstandes im Disziplinarverfahren zu sorgen. Personen, die die Disziplinarverhandlung stören oder durch ungeziemendes Benehmen den Anstand verletzen, sind vom Vorsitzenden zu ermahnen. Bleibt die Ermahnung erfolglos, so kann ihnen nach vorausgegangener Androhung durch den Vorsitzenden der Disziplinarkommission bzw. vom Disziplinarsenat das Wort entzogen und ihre Entfernung verfügt oder gegen sie eine Ordnungsstrafe bis zur Höhe von 1 450 Euro verhängt werden.
-(2) Entspricht der Verteidiger des Beschuldigten der Ermahnung des Vorsitzenden, die Ordnung nicht zu stören oder den Anstand nicht durch ungeziemendes Verhalten zu verletzen, nicht, so kann dem Beschuldigten aufgetragen werden, einen anderen Verteidiger zu bestellen.
-(3) Die gleichen Ordnungsstrafen können gegen Personen verhängt werden, die sich in schriftlichen Eingaben einer beleidigenden Schreibweise bedienen sowie gegen Zeugen, die sich ihrer Verpflichtung zum Erscheinen (§ 153 Abs. 2) entziehen.
-(4) Vor der Verhängung der Ordnungsstrafe ist dem Betroffenen gemäß § 45 Abs. 3 Allgemeines Verwaltungsverfahrensgesetz 1991 Gelegenheit zu geben, sich schriftlich oder mündlich zu rechtfertigen.
-(5) Gegen öffentliche Organe und gegen berufsmäßige Parteienvertreter ist, wenn sie einem Disziplinarrecht unterstehen, keine Ordnungsstrafe zu verhängen, sondern lediglich Anzeige an die Disziplinarbehörde zu erstatten.
-(6) Die Verhängung einer Ordnungsstrafe schließt die strafgerichtliche Verfolgung wegen derselben Handlung nicht aus.
-(7) Gegen die Verhängung einer Ordnungsstrafe durch eine Disziplinarkommission kann der Betroffene beim Disziplinarsenat binnen vier Wochen Berufung erheben. Der Disziplinarsenat entscheidet endgültig. Der Vollzug der Ordnungsstrafe ist bis zur Entscheidung des Disziplinarsenates auszusetzen. Gegen den Beschluß auf Verhängung einer Ordnungsstrafe durch den Disziplinarsenat ist kein ordentliches Rechtsmittel zulässig.
-(8) Die nach Abs. 1 verhängten Strafgelder fließen der Österreichischen Ärztekammer zu.
-
-## § 193
-<!-- {"label":"§ 193","id":"NOR12142831","since":"1998-11-11"} -->
-
-**13. Abschnitt**
-**Sinngemäße Anwendung von anderen gesetzlichen Bestimmungen**
-§ 193. (1) Für die Berechnung von Fristen, die Beratung und Abstimmung sowie die Wiederaufnahme des Verfahrens gelten sinngemäß die Bestimmungen der Strafprozeßordnung, soweit sich aus den Bestimmungen des dritten Hauptstückes dieses Bundesgesetzes nicht anderes ergibt.
-(2) Für die Wiedereinsetzung gelten sinngemäß die Bestimmungen der Strafprozeßordnung mit der Maßgabe, daß die Wiedereinsetzung gegen die Versäumung aller Fristen zulässig ist und daß sie durch einen minderen Grad des Versehens nicht verhindert wird. Über einen Antrag auf Wiedereinsetzung entscheidet die Disziplinarbehörde, bei der die versäumte Prozeßhandlung vorzunehmen war. Gegen die Verweigerung der Wiedereinsetzung ist kein Rechtsmittel zulässig.
-(3) Im übrigen sind
-- 1. im Verfahren vor dem Disziplinarrat die Bestimmungen des AVG mit Ausnahme der §§ 2 bis 4, 12, 42 Abs. 1 und 2, 51, 51a, 57, 63 Abs. 1 und 5 erster und zweiter Satz zweiter Halbsatz, 64 Abs. 2, 64a, 67a bis 67h, 68 Abs. 2 und 3 und 75 bis 80,
-- 2. im Verfahren vor dem Disziplinarsenat die Bestimmungen der Strafprozeßordnung über Rechtsmittel gegen Urteile der Bezirksgerichte und
-- 3. im Verfahren vor dem Disziplinarrat und dem Disziplinarsenat die Bestimmungen des Zustellgesetzes, BGBl. Nr. 200/1982,
-insoweit sinngemäß anzuwenden, als sich aus den Bestimmungen des dritten Hauptstückes dieses Bundesgesetzes nicht anderes ergibt und die Anwendung der Bestimmungen der Strafprozeßordnung mit den Grundsätzen und Eigenheiten des Disziplinarverfahrens vereinbar ist.
-
 ## § 194
-<!-- {"label":"§ 194","id":"NOR12142832","since":"1998-11-11"} -->
+<!-- {"label":"§ 194","id":"NOR40150172","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **14. Abschnitt**
 **Mitteilungen an die Öffentlichkeit**
-§ 194. Mitteilungen an die Öffentlichkeit über den Verlauf und die Ergebnisse eines Disziplinarverfahrens, über den Inhalt der Disziplinarakten sowie über den Inhalt einer mündlichen Verhandlung und der Disziplinarentscheidungen sind, soweit das Verfahren nicht öffentlich ist (§ 172 Abs. 1) und außer im Falle des § 139 Abs. 10, untersagt. Das Kammermitglied, auf das sich das Disziplinarverfahren bezogen hat, darf jedoch über den Ausgang des Disziplinarverfahrens soweit berichten, als es damit nicht seine berufliche Verschwiegenheitspflicht verletzt.
+§ 194. Mitteilungen an die Öffentlichkeit über den Verlauf und die Ergebnisse eines Disziplinarverfahrens, über den Inhalt der Disziplinarakten sowie über den Inhalt einer mündlichen Verhandlung und der Disziplinarentscheidungen sind, soweit das Verfahren nicht öffentlich ist und außer im Falle des § 139 Abs. 10, untersagt. Das Kammermitglied, auf das sich das Disziplinarverfahren bezogen hat, darf jedoch über den Ausgang des Disziplinarverfahrens soweit berichten, als es damit nicht seine berufliche Verschwiegenheitspflicht verletzt.
 
 ## § 195
 <!-- {"label":"§ 195","id":"NOR40114462","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
@@ -2795,13 +2662,12 @@ und die Ärztekammer im Rahmen der gesetzlichen Möglichkeiten nicht selbst die 
 (9) Die Österreichische Ärztekammer hat die Aufhebung oder Teilaufhebung unverzüglich im Internet auf ihrer Homepage allgemein zugänglich und dauerhaft zu verlautbaren.
 
 ## § 195e
-<!-- {"label":"§ 195e","id":"NOR40114476","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+<!-- {"label":"§ 195e","id":"NOR40150173","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Genehmigung von disziplinarrechtlichen Bestellungen**
 § 195e. Der Genehmigung des Bundesministers für Gesundheit bedarf die Bestellung
-- 1. der beiden ärztlichen Mitglieder der Disziplinarkommission und deren Stellvertreter (§ 140 Abs. 3),
-- 2. des Disziplinaranwaltes und seiner Stellvertreter beim Disziplinarrat (§ 141) sowie
-- 3. der beiden weiteren Beisitzer aus dem Stand der Ärzte beim Disziplinarsenat und ihrer Stellvertreter (§ 180 Abs. 1).
+- 1. der beiden ärztlichen Mitglieder der Disziplinarkommission und deren Stellvertreter (§ 140 Abs. 3) sowie
+- 2. des Disziplinaranwaltes und seiner Stellvertreter beim Disziplinarrat (§ 141).
 Der Bundesminister für Gesundheit hat die Genehmigung zu erteilen, wenn die Bestellung diesem Bundesgesetz nicht widerspricht.
 
 ## § 195f
@@ -2843,12 +2709,12 @@ und die Österreichische Ärztekammer im Rahmen der gesetzlichen Möglichkeiten 
 (2) (Grundsatzbestimmung) Auf die Zahl der gemäß Abs. 1 zu beschäftigenden, in Ausbildung zum Arzt für Allgemeinmedizin stehenden Ärzte können in Ausbildung zum Facharzt stehende Ärzte angerechnet werden, sofern sie auf Ausbildungsstellen beschäftigt werden, die wegen des dringenden Bedarfes an Fachärzten der betreffenden Sonderfächer nach dem 31. Dezember 1987 geschaffen worden sind oder geschaffen werden; diese Sonderfächer sind von der Landesregierung durch Verordnung zu bestimmen. In Ausbildung zum Facharzt eines solchen Sonderfaches stehende Ärzte können auch während der Absolvierung der erforderlichen Ausbildung in den hiefür einschlägigen Nebenfächern entsprechend angerechnet werden.
 
 ## § 197
-<!-- {"label":"§ 197","id":"NOR40022969","since":"2002-01-01","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 197","id":"NOR40150174","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 § 197. (1) Distrikts-, Gemeinde-, Kreis- und Sprengelärzte sind verpflichtet, als nichtamtliche Sachverständige Untersuchungen zwecks Ausstellung einer Bescheinigung gemäß § 8 Unterbringungsgesetz, BGBl. Nr. 155/1990, vorzunehmen, wenn hiefür ein anderer im öffentlichen Sanitätsdienst stehender Arzt oder ein Polizeiarzt nicht zur Verfügung steht.
 (2) Distrikts-, Gemeinde-, Kreis- und Sprengelärzten, die für eine Tätigkeit gemäß Abs. 1 herangezogen werden, gebührt hiefür eine pauschale Abgeltung in der Höhe von 87 Euro zuzüglich der allfälligen Abgeltung der Kosten für die Benützung eines eigenen Kraftfahrzeuges in der nach der Reisegebührenvorschrift für Bundesbeamte hiefür vorgesehenen Vergütung.
 (3) Der Anspruch nach Abs. 2 ist binnen sechs Monaten mündlich oder schriftlich bei der Bezirksverwaltungsbehörde geltend zu machen, in deren örtlichen Zuständigkeitsbereich die Untersuchung zur Ausstellung einer Bescheinigung gemäß § 8 des Unterbringungsgesetzes erfolgte. Die Auszahlung der Entschädigung ist kostenfrei.
-(4) Gegen die Festsetzung der Entschädigung durch die im Abs. 3 genannte Behörde ist die Berufung an den Landeshauptmann zulässig. Eine weitere Berufung ist unzulässig.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 198
 <!-- {"label":"§ 198","id":"NOR12142836","since":"1998-11-11"} -->
@@ -3104,6 +2970,14 @@ in Kraft.
 
 **Schlussbestimmung zur Ärztegesetz-Novelle BGBl. I Nr. 80/2012**
 § 231. § 130 Abs. 1 in der Fassung der Ärztegesetz-Novelle BGBl. I Nr. 80/2012 tritt mit 1. April 2012 in Kraft.
+
+## § 232
+<!-- {"label":"§ 232","id":"NOR40150181","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+
+**Schlussbestimmungen**
+§ 232. Mit 1. Jänner 2014 treten
+- 1. § 37 Abs. 7 und 10, § 52c Abs. 4 bis 7, § 62 Abs. 5, § 66b, § 73 Abs. 1, § 80 Z 4, § 80b Z 3, § 91 Abs. 7 bis 9, § 113 Abs. 4, § 114 Abs. 2, § 116, § 117d, § 120, § 132 Abs. 3 bis 5, § 134 Abs. 3 und 4, die Überschrift des 5. Abschnitts des 3. Hauptstücks, § 136 Abs. 6, § 138 Abs. 6, § 140 Abs. 1, § 141, § 146 Abs. 2 und 5, § 147 Abs. 1, 3 und 4, § 148 Abs. 2, § 151 Abs. 3, § 152, § 154 Abs. 2 und 3, § 155 Abs. 3, § 167 Abs. 1, §§ 167a bis 167d samt Überschriften, § 185 samt Überschrift, § 188, § 189 Abs. 3, § 194, § 195e und § 232 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 in Kraft sowie
+- 2. § 13a samt Überschrift, § 35a samt Überschrift, § 52c Abs. 5, § 66b Abs. 1, § 91 Abs. 9, § 113 Abs. 5, 6 und 7, § 117d Abs. 1, § 134 Abs. 3, § 138 Abs. 6, §§ 168 bis 184 samt Überschriften und Abschnittsbezeichnungen, § 187, § 192 samt Überschrift, § 193 samt Überschrift und § 197 Abs. 4 außer Kraft.
 
 ## § 233
 <!-- {"label":"§ 233","id":"NOR40150182","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
