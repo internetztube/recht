@@ -21,8 +21,9 @@ language_status: "official"
 - 2. vom Bundesminister für Arbeit, Soziales und Konsumentenschutz bereitgestellten Mitteln des Europäischen Sozialfonds für Gemeinschaftsinitiativen,
 - 3. Abgaben der Dienstgeber gemäß § 2b,
 - 4. einem Beitrag der Bauarbeiter-Urlaubs- und Abfertigungskasse gemäß § 13j Abs. 3 des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes (BUAG), BGBl. Nr. 414/1972,
-- 5. sonstigen bundesgesetzlich vorgesehenen Beiträgen und
-- 6. sonstigen zur Verfügung gestellten Mitteln sind die Ausgaben gemäß Abs. 2 zu bestreiten.
+- 5. Beiträgen der Pensionsversicherung gemäß § 307a Abs. 4 ASVG zur Finanzierung von beruflichen Maßnahmen der Rehabilitation und sonstigen der Arbeitsmarktintegration dienenden arbeitsmarktpolitischen Maßnahmen des Arbeitsmarktservice für Personen, die Umschulungsgeld oder Rehabilitationsgeld beziehen oder bezogen haben,
+- 6. sonstigen bundesgesetzlich vorgesehenen Beiträgen und
+- 7. sonstigen zur Verfügung gestellten Mitteln sind die Ausgaben gemäß Abs. 2 zu bestreiten.
 (2) Die Einnahmen gemäß Abs. 1 sind für folgende Ausgaben zu verwenden:
 - 1. für die Abgeltung der Personal- und Sachausgaben des Arbeitsmarktservice [§ 41 Abs. 1 des Arbeitsmarktservicegesetzes (AMSG)], BGBl. Nr. 313/1994,
 - 2. für finanzielle Leistungen gemäß dem 2. Teil, 3. Hauptstück AMSG,
