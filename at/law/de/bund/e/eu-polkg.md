@@ -245,7 +245,7 @@ Diese Daten dürfen auch verarbeitet werden, wenn noch kein Personenbezug besteh
 <!-- {"label":"§ 25","id":"NOR40154671","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Abfragen aus Zulassungsevidenzen**
-§ 25. (1) Der Bundesminister für Inneres hat den Nationalen Kontaktstellen der anderen Mitgliedstaaten zur Abwehr allgemeiner Gefahren und zur Aufklärung und Verfolgung von Straftaten, die nach dem Recht des Staates der ersuchenden Kontaktstelle in die Zuständigkeit der Gerichte oder Staatsanwaltschaft fallen, sowie zur Abwehr von Gefahren für die öffentliche Sicherheit Abfragen aus der Zulassungsevidenz gemäß § 47 Abs. 4 KFG im Datenfernverkehr zu ermöglichen.
+§ 25. (1) Der Bundesminister für Inneres hat den Nationalen Kontaktstellen der anderen Mitgliedstaaten zur Abwehr allgemeiner Gefahren und zur Aufklärung und Verfolgung von Straftaten, die nach dem Recht des Staates der ersuchenden Kontaktstelle in die Zuständigkeit der ordentlichen Gerichte oder Staatsanwaltschaft fallen, sowie zur Abwehr von Gefahren für die öffentliche Sicherheit Abfragen aus der Zulassungsevidenz gemäß § 47 Abs. 4 KFG im Datenfernverkehr zu ermöglichen.
 (2) Abfragen gemäß Abs. 1 sind nur zulässig, wenn entweder eine vollständige Fahrgestellnummer oder ein vollständiges Kennzeichen als Abfragekriterium verwendet wird. Die auf Grund einer solchen Abfrage erteilte Auskunft hat sich auf den Zulassungsbesitzer und die Angaben zum Kraftfahrzeug zu beschränken.
 (3) Die Sicherheitsbehörden sind zur Abwehr allgemeiner Gefahren und zur Aufklärung und Verfolgung von gerichtlich strafbaren Handlungen ermächtigt, im Wege des Bundesministers für Inneres Abfragen aus Fahrzeugregistern der anderen Mitgliedstaaten durchzuführen, wenn als Abfragekriterium ein vollständiges Kennzeichen oder eine vollständige Fahrgestellnummer verwendet wird.
 
@@ -349,7 +349,7 @@ zu verwenden.
 (3) Fingerabdrücke und Lichtbilder dürfen nur zur Überprüfung der Identität nach einer alphanumerischen Abfrage verwendet werden. Darüber hinaus dürfen Fingerabdrücke, soweit die technischen und unionsrechtlichen Voraussetzungen dafür bestehen, auch als Auswahlkriterium für eine Abfrage verwendet werden.
 (4) Ausschreibungen müssen jedenfalls die Angaben zu Abs. 2 Z 1, 4 und 12 und zutreffendenfalls Z 11 enthalten. Darüber hinaus sind alle in Abs. 2 genannten Datenarten anzuführen, soweit sie vorhanden sind.
 (5) Ausschreibungen im Schengener Informationssystem dürfen nur vorgenommen werden, wenn dies im Hinblick auf die Maßnahme unbedingt geboten erscheint (§ 29 SPG).
-(6) Von den Sicherheitsbehörden abgesehen und unbeschadet der für die Abgabenbehörden im Bereich des Bundesministeriums für Finanzen nach sonstigen Rechtsvorschriften eingeräumten Abfrageberechtigungen darf eine Abfrageberechtigung im Wege des Datenfernverkehrs nur dem Bundesminister für Justiz sowie den Gerichten und Staatsanwaltschaften für Zwecke eines Strafverfahrens eingeräumt werden, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist.
+(6) Von den Sicherheitsbehörden abgesehen und unbeschadet der für die Abgabenbehörden im Bereich des Bundesministeriums für Finanzen nach sonstigen Rechtsvorschriften eingeräumten Abfrageberechtigungen darf eine Abfrageberechtigung im Wege des Datenfernverkehrs nur dem Bundesminister für Justiz sowie den ordentlichen Gerichten und Staatsanwaltschaften für Zwecke eines Strafverfahrens eingeräumt werden, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist.
 (7) Daten, die gemäß Abs. 1 verarbeitet werden, dürfen von Sicherheitsbehörden nicht an Behörden von Drittstaaten oder internationalen Organisationen weitergegeben werden.
 (8) Über die in Abs. 2 genannten Datenarten hinaus dürfen keine personenbezogenen Daten verarbeitet werden, welche die rassische Herkunft, politische Anschauungen oder religiöse oder andere Überzeugungen erkennen lassen oder die Gesundheit oder das Sexualleben betreffen.
 
@@ -366,19 +366,19 @@ zu verwenden.
 <!-- {"label":"§ 35","id":"NOR40154674","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Ausschreibung von Personen zum Zwecke der Übergabe oder Auslieferung**
-§ 35. (1) Der Bundesminister für Inneres ist ermächtigt, auf Ersuchen der Gerichte oder Staatsanwaltschaften Daten zu Personen im Schengener Informationssystem zu verarbeiten, nach denen mit Europäischem Haftbefehl zum Zwecke der Übergabe oder nach denen für Zwecke der Auslieferung gesucht wird.
+§ 35. (1) Der Bundesminister für Inneres ist ermächtigt, auf Ersuchen der ordentlichen Gerichte oder Staatsanwaltschaften Daten zu Personen im Schengener Informationssystem zu verarbeiten, nach denen mit Europäischem Haftbefehl zum Zwecke der Übergabe oder nach denen für Zwecke der Auslieferung gesucht wird.
 (2) Abs. 1 gilt auch für Personen, nach denen zum Zwecke der Übergabehaft mit Haftbefehl gefahndet wird, der auf Grund eines Übereinkommens zwischen der EU und einem Drittstaat, in dem eine Ausschreibung solcher Haftbefehle im Schengener Informationssystem vorgesehen ist, ausgestellt wurde.
 (3) Im Falle einer Ausschreibung auf Grund eines Europäischen Haftbefehls ist dieser in einer Kopie des Originals im Schengener Informationssystem zu verarbeiten.
 (4) Im Falle einer Ausschreibung zum Zweck der Übergabe- oder Auslieferungshaft sind den Behörden der anderen Mitgliedstaaten als Zusatzinformationen (§ 34) jedenfalls zu Verfügung zu stellen:
 - 1. die Identität und die Staatsangehörigkeit der gesuchten Person;
-- 2. Name, Adresse, Telefon- und Telefaxnummer sowie E-Mail-Adresse der ausstellenden Gerichte oder Staatsanwaltschaften;
+- 2. Name, Adresse, Telefon- und Telefaxnummer sowie E-Mail-Adresse der ausstellenden ordentlichen Gerichte oder Staatsanwaltschaften;
 - 3. die Angabe, ob ein vollstreckbares Urteil, ein Haftbefehl oder eine andere vollstreckbare justizielle Entscheidung mit gleicher Rechtswirkung vorliegt;
 - 4. die Art und rechtliche Würdigung der Straftat;
 - 5. die Beschreibung der Umstände, unter denen die Straftat begangen wurde, einschließlich der Tatzeit, des Tatortes und der Art der Tatbeteiligung der gesuchten Person;
 - 6. im Fall eines rechtskräftigen Urteils die verhängte Strafe oder der für die betreffende Straftat im Ausstellungsmitgliedstaat gesetzlich vorgeschriebene Strafrahmen;
 - 7. soweit möglich, die anderen Folgen der Straftat.
 (5) Ist die Durchführung der Übergabe- oder Auslieferungshaft auf Grund anderer gesetzlicher Bestimmungen oder internationaler Verpflichtungen nicht möglich, so ist das Sirene-Büro jenes Mitgliedstaates, der die Ausschreibung veranlasst hat, zu ersuchen, die Ausschreibung entsprechend zu kennzeichnen. Solcher Art gekennzeichnete Ausschreibungen gelten als Ausschreibungen zur Aufenthaltsermittlung.
-(6) Einer Ausschreibung nach Abs. 1 und 2 kommen die Wirkungen einer Anordnung der Festnahme und ihrer Ausschreibung nach den Bestimmungen der Strafprozessordnung 1975 zu. Wird daher eine Person auf Grund einer Ausschreibung gemäß Abs. 1 oder 2 im Inland betreten, so ist sie unter unverzüglicher Verständigung der Staatsanwaltschaft festzunehmen, und in die Justizanstalt des zuständigen Gerichtes einzuliefern (§ 172 StPO).
+(6) Einer Ausschreibung nach Abs. 1 und 2 kommen die Wirkungen einer Anordnung der Festnahme und ihrer Ausschreibung nach den Bestimmungen der Strafprozessordnung 1975 zu. Wird daher eine Person auf Grund einer Ausschreibung gemäß Abs. 1 oder 2 im Inland betreten, so ist sie unter unverzüglicher Verständigung der Staatsanwaltschaft festzunehmen, und in die Justizanstalt des zuständigen ordentlichen Gerichtes einzuliefern (§ 172 StPO).
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40113887","since":"2010-01-01"} -->
