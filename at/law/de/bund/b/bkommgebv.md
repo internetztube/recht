@@ -50,7 +50,7 @@ language_status: "official"
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40158717","since":"2014-01-01","amended_by":"BGBl. II Nr. 403/2013"} -->
 
-**In-Kraft-Treten**
+**Inkrafttreten**
 § 6. (1) Diese Verordnung tritt mit Ablauf des Monats ihrer Kundmachung in Kraft.
 (2) In der Fassung der Verordnung BGBl. II Nr. 403/2013 treten in bzw. außer Kraft:
 - 1. die Promulgationsklausel, § 1, § 4 Abs. 2 letzter Satz und Abs. 3, die Überschrift zu § 6 und die Anlage in der Fassung der Z 7 mit 1. Jänner 2014;
