@@ -100,7 +100,7 @@ Haben sie das 14. Lebensjahr bereits vollendet, so gelten die Abs. 2 und 3 sinng
 § 9. Der Aufenthalt von Fremden als Träger von Privilegien und Immunitäten (§ 95 FPG), gilt nicht als Niederlassung im Sinne dieses Bundesgesetzes.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40154236","since":"2013-08-01","amended_by":"BGBl. I Nr. 136/2013"} -->
+<!-- {"label":"§ 10","id":"NOR40154242","since":"2014-01-01","amended_by":"BGBl. I Nr. 136/2013"} -->
 
 **Verleihung**
 § 10. (1) Die Staatsbürgerschaft darf einem Fremden, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, nur verliehen werden, wenn
@@ -167,7 +167,7 @@ Haben sie das 14. Lebensjahr bereits vollendet, so gelten die Abs. 2 und 3 sinng
 § 11. Bei Entscheidungen nach diesem Bundesgesetz ist das Gesamtverhalten des Fremden im Hinblick auf das allgemeine Wohl, die öffentlichen Interessen und das Ausmaß seiner Integration zu berücksichtigen. Zu dieser zählt insbesondere die Orientierung des Fremden am gesellschaftlichen, wirtschaftlichen und kulturellen Leben in Österreich sowie das Bekenntnis zu den Grundwerten eines europäischen demokratischen Staates und seiner Gesellschaft.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR40154244","since":"2013-08-01","amended_by":"BGBl. I Nr. 136/2013"} -->
+<!-- {"label":"§ 11a","id":"NOR40154245","since":"2014-01-01","amended_by":"BGBl. I Nr. 136/2013"} -->
 
 § 11a. (1) Einem Fremden ist nach einem rechtmäßigen und ununterbrochenen Aufenthalt von mindestens sechs Jahren im Bundesgebiet und unter den Voraussetzungen des § 10 Abs. 1 Z 2 bis 8, Abs. 2 und 3 die Staatsbürgerschaft zu verleihen, wenn
 - 1. sein Ehegatte Staatsbürger ist und bei fünfjähriger aufrechter Ehe im gemeinsamen Haushalt mit ihm lebt;
@@ -245,10 +245,10 @@ Vom Erfordernis der Niederlassung gemäß Z 1 ist abzusehen, wenn der Vater nach
 (2) Eine Person, die an Bord eines die Seeflagge der Republik führenden Schiffes oder eines Luftfahrzeuges mit österreichischer Staatszugehörigkeit geboren wurde, gilt bei der Anwendung des Abs. 1 Z 1 als im Gebiet der Republik geboren.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40128735","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 15","id":"NOR40141141","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
 
 § 15. (1) Die Frist des rechtmäßigen und ununterbrochenen Aufenthalts nach diesem Bundesgesetz sowie der Lauf der Wohnsitzfristen nach den §§ 12 Z 1 lit. a und 14 Abs. 1 Z 2 werden unterbrochen
-- 1. durch eine durchsetzbare Rückkehrentscheidung gemäß § 52 FPG oder durch ein rechtskräftiges Aufenthaltsverbot gemäß §§ 63 oder 67 FPG;
+- 1. durch eine durchsetzbare Rückkehrentscheidung gemäß § 52 FPG oder durch ein rechtskräftiges Aufenthaltsverbot gemäß § 67 FPG;
 - 2. durch einen mehr als sechsmonatigen Aufenthalt in einer Anstalt zum Vollzug von Freiheitsstrafen, in einer Anstalt für geistig abnorme Rechtsbrecher, einer Anstalt für entwöhnungsbedürftige Rechtsbrecher oder einer Anstalt für gefährliche Rückfallstäter des Inlandes oder diesen gleich zu wertenden Anstalten des Auslandes infolge Verurteilung wegen einer nach österreichischem Recht gerichtlich strafbaren Handlung; hierbei sind der Aufenthalt in einer Anstalt zum Vollzug von Freiheitsstrafen und die Zeit des Vollzuges einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme zusammenzurechnen;
 - 3. wenn sich der Fremde innerhalb dieser Frist insgesamt länger als 20 v.H. der Zeitspanne außerhalb des Bundesgebietes aufgehalten hat; in diesen Fällen beginnt die Frist ab der letzten rechtmäßigen Einreise neuerlich zu laufen oder
 - 4. wenn sich der Fremde im Fall des § 11a Abs. 4 Z 1 als Asylwerber dem Verfahren gemäß § 24 Abs. 1 AsylG 2005 entzogen hat und das Verfahren eingestellt wurde.
@@ -466,7 +466,7 @@ die Staatsbürgerschaft verliert, es sei denn der andere Elternteil ist weiterhi
 § 40. (Verfassungsbestimmung) Der Antrag gemäß § 28 kann auch bei der gemäß § 41 Abs. 2 zuständigen Vertretungsbehörde eingebracht werden, die sie an die Behörde weiterzuleiten hat.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40146974","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
+<!-- {"label":"§ 41","id":"NOR40235187","since":"2014-01-01","amended_by":"BGBl. I Nr. 107/2021"} -->
 
 § 41. (1) Von Fällen des Abs. 2 abgesehen, ist zur Ausstellung von Bestätigungen in Angelegenheiten der Staatsbürgerschaft und zur Entscheidung über derartige Anträge jene Gemeinde (Gemeindeverband) zuständig, an die (den) sich der Antragsteller im Inland wendet.
 (2) (Verfassungsbestimmung) Liegt der Hauptwohnsitz dieser Person nicht im Gebiet der Republik, so ist das österreichische Berufskonsulat, wo jedoch ein solches nicht besteht, die österreichische diplomatische Vertretungsbehörde zuständig, in deren Bereich der Hauptwohnsitz liegt. Die Vertretungsbehörden haben hiebei das AVG, BGBl. Nr. 51/1991, anzuwenden; über die Berufung gegen einen Bescheid, womit der Antrag auf Ausstellung einer Bestätigung abgewiesen wird, entscheidet die Landesregierung.
