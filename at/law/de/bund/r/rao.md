@@ -97,13 +97,13 @@ Diese Wissensgebiete sind in einem zur Sicherstellung der für die Ausübung des
 (6) Wird die Eintragung wegen Vertrauensunwürdigkeit abgewiesen, so kann ein neuerliches Eintragungsansuchen bei keiner Rechtsanwaltskammer vor Ablauf von drei Jahren seit der rechtskräftigen Abweisung gestellt werden.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40114085","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
+<!-- {"label":"§ 5a","id":"NOR40155907","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
-§ 5a. (1) Wird die Eintragung (§ 5) vom Ausschuß verweigert, so steht dem Bewerber das Recht der Berufung an die Oberste Berufungs- und Disziplinarkommission (siebenter Abschnitt des Disziplinarstatuts für Rechtsanwälte und Rechtsanwaltsanwärter) zu. Die Berufungsfrist beträgt 14 Tage.
-(2) Auf das Verfahren nach Abs. 1 vor der Obersten Berufungs- und Disziplinarkommission sind die folgenden Vorschriften anzuwenden:
-- 1. Die Oberste Berufungs- und Disziplinarkommission entscheidet mit Stimmenmehrheit; bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
+§ 5a. (1) Wird die Eintragung (§ 5) vom Ausschuß verweigert, so steht dem Bewerber das Recht der Berufung an den Obersten Gerichtshof (siebenter Abschnitt des Disziplinarstatuts für Rechtsanwälte und Rechtsanwaltsanwärter) zu. Die Berufungsfrist beträgt vier Wochen.
+(2) Auf das Verfahren nach Abs. 1 vor dem Obersten Gerichtshof sind die folgenden Vorschriften anzuwenden:
+- 1. Der Oberste Gerichtshof entscheidet mit Stimmenmehrheit; bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
 - 2. Die Entscheidung samt Gründen ist dem Ausschuß zu übersenden, dem die erforderlichen Zustellungen obliegen.
-- 3. Im übrigen sind die Vorschriften des AußStrG anzuwenden.
+- 3. Im Übrigen sind die §§ 49 bis 52, 54, 55, 57 und 58 DSt sowie subsidiär die Vorschriften des AußStrG sinngemäß anzuwenden, soweit deren Anwendung mit den Grundsätzen und Eigenheiten des Eintragungsverfahrens vereinbar ist.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40012436","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
@@ -157,12 +157,12 @@ Ich gelobe bei meinem Gewissen und bei meiner staatsbürgerlichen Ehre, der (Anm
 (7) Ist der Rechtsanwalt nicht oder nicht mehr in der Lage, die Identität der Partei und jene des wirtschaftlichen Eigentümers festzustellen und zu prüfen oder Informationen über den Zweck und die angestrebte Art der Geschäftsbeziehung einzuholen, darf das Auftragsverhältnis nicht begründet und die Transaktion nicht durchgeführt werden; eine bereits bestehende Geschäftsbeziehung ist zu beenden. Überdies ist eine Meldung an den Bundesminister für Inneres (Bundeskriminalamt, Geldwäschemeldestelle gemäß § 4 Abs. 2 Bundeskriminalamt-Gesetz) in Erwägung zu ziehen. Kommt die Partei mutwillig einem berechtigten Auskunftsverlangen des Rechtsanwalts im Rahmen seiner Identifizierungsverpflichtung nicht nach, so ist der Bundesminister für Inneres (Bundeskriminalamt, Geldwäschemeldestelle gemäß § 4 Abs. 2 Bundeskriminalamt-Gesetz) zu verständigen. § 8c Abs. 1 zweiter Satz gilt sinngemäß.
 
 ## § 8c
-<!-- {"label":"§ 8c","id":"NOR40118698","since":"2010-07-01","amended_by":"BGBl. I Nr. 38/2010"} -->
+<!-- {"label":"§ 8c","id":"NOR40155908","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 § 8c. (1) In den Fällen des § 8a Abs. 1 hat der Rechtsanwalt unverzüglich den Bundesminister für Inneres (Bundeskriminalamt, Geldwäschemeldestelle gemäß § 4 Abs. 2 Bundeskriminalamt-Gesetz) zu informieren, wenn er weiß, den Verdacht oder berechtigten Grund zu der Annahme hat, dass das Geschäft der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) dient (Verdachtsmeldung). Der Rechtsanwalt ist aber nicht zur Verdachtsmeldung hinsichtlich solcher Tatsachen verpflichtet, die er von einer oder über eine Partei im Rahmen der Rechtsberatung oder im Zusammenhang mit ihrer Vertretung vor einem Gericht oder einer diesem vorgeschalteten Behörde oder Staatsanwaltschaft erfahren hat, es sei denn, dass die Partei für den Rechtsanwalt erkennbar die Rechtsberatung offenkundig zum Zweck der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) in Anspruch nimmt.
 (1a) Von einer Verdachtsmeldung oder einer Meldung an den Bundesminister für Inneres (Bundeskriminalamt, Geldwäschemeldestelle gemäß § 4 Abs. 2 Bundeskriminalamt-Gesetz) nach § 8b darf der Rechtsanwalt nur die zur Bekämpfung der Geldwäscherei und Terrorismusfinanzierung zuständigen Behörden, die Rechtsanwaltskammer und die Strafverfolgungsbehörden in Kenntnis setzen (Verbot der Informationsweitergabe). Die Weitergabe dieser Information innerhalb der Rechtsanwaltskanzlei sowie gegebenenfalls der Rechtsanwalts-Gesellschaft ist zulässig. Das Verbot der Informationsweitergabe steht Bemühungen des Rechtsanwalts nicht entgegen, die Partei davon abzuhalten, eine rechtswidrige Handlung zu begehen. Ist die Partei auch Auftraggeber eines anderen Rechtsanwalts aus einem Mitgliedstaat der Europäischen Union oder einem Drittland, in dem der Richtlinie 2005/60/EG gleichwertige Anforderungen sowie gleichwertige Verschwiegenheits- und Datenschutzpflichten gelten, oder ist ein solcher Rechtsanwalt sonst an der Transaktion der Partei beteiligt, so können Informationen, die sich auf diese Transaktion beziehen, zwischen den Rechtsanwälten weitergegeben werden. Die ausgetauschten Informationen dürfen jedoch ausschließlich zur Verhinderung der Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) verwendet werden.
 (2) Hat der Rechtsanwalt eine Verdachtsmeldung nach Abs. 1 zu erstatten, so darf er das Geschäft nicht vornehmen, bevor er den Bundesminister für Inneres (Bundeskriminalamt, Geldwäschemeldestelle gemäß § 4 Abs. 2 Bundeskriminalamt-Gesetz) benachrichtigt hat. Der Rechtsanwalt ist berechtigt, vom Bundesminister für Inneres (Bundeskriminalamt, Geldwäschemeldestelle gemäß § 4 Abs. 2 Bundeskriminalamt-Gesetz) zu verlangen, dass dieser entscheidet, ob gegen die unverzügliche Durchführung des Geschäfts Bedenken bestehen; äußert sich der Bundesminister für Inneres (Bundeskriminalamt, Geldwäschemeldestelle gemäß § 4 Abs. 2 Bundeskriminalamt-Gesetz) nicht bis zum Ende des folgenden Werktags, so darf das Geschäft unverzüglich durchgeführt werden. Falls der Verzicht auf die Durchführung des Geschäfts aber nicht möglich ist oder durch einen solchen Verzicht die Ermittlung des Sachverhalts oder die Sicherstellung der Vermögenswerte erschwert oder verhindert würde, so hat der Rechtsanwalt dem Bundesminister für Inneres (Bundeskriminalamt, Geldwäschemeldestelle gemäß § 4 Abs. 2 Bundeskriminalamt-Gesetz) unmittelbar danach die nötige Information zu erteilen.
-(3) Der Bundesminister für Inneres (Bundeskriminalamt, Geldwäschemeldestelle gemäß § 4 Abs. 2 Bundeskriminalamt-Gesetz) ist ermächtigt, anzuordnen, dass die Durchführung eines solchen Geschäfts zu unterbleiben hat oder vorläufig aufzuschieben ist. Der Bundesminister für Inneres (Bundeskriminalamt, Geldwäschemeldestelle gemäß § 4 Abs. 2 Bundeskriminalamt-Gesetz) hat den Rechtsanwalt, die Partei und die Staatsanwaltschaft ohne unnötigen Aufschub von der Anordnung zu verständigen. Mit der Verständigung des Rechtsanwalts gilt diese Anordnung als erlassen. Die Verständigung der Partei hat den Hinweis zu enthalten, dass sie oder ein sonst Betroffener berechtigt sei, Beschwerde wegen Verletzung ihrer Rechte an den unabhängigen Verwaltungssenat zu erheben; auf die in § 67c AVG enthaltenen Bestimmungen für solche Beschwerden ist hinzuweisen. Sobald die Partei von einer solchen Anordnung zu verständigen wäre, darf der Rechtsanwalt seine Partei jedenfalls davon in Kenntnis setzen.
+(3) Der Bundesminister für Inneres (Bundeskriminalamt, Geldwäschemeldestelle gemäß § 4 Abs. 2 Bundeskriminalamt-Gesetz) ist ermächtigt, anzuordnen, dass die Durchführung eines solchen Geschäfts zu unterbleiben hat oder vorläufig aufzuschieben ist. Der Bundesminister für Inneres (Bundeskriminalamt, Geldwäschemeldestelle gemäß § 4 Abs. 2 Bundeskriminalamt-Gesetz) hat den Rechtsanwalt, die Partei und die Staatsanwaltschaft ohne unnötigen Aufschub von der Anordnung zu verständigen. Mit der Verständigung des Rechtsanwalts gilt diese Anordnung als erlassen. Die Verständigung der Partei hat den Hinweis zu enthalten, dass sie oder ein sonst Betroffener berechtigt sei, Beschwerde wegen Verletzung ihrer Rechte an das Bundesverwaltungsgericht zu erheben; auf die in §§ 7 und 9 VwGVG enthaltenen Bestimmungen für solche Beschwerden ist hinzuweisen. Sobald die Partei von einer solchen Anordnung zu verständigen wäre, darf der Rechtsanwalt seine Partei jedenfalls davon in Kenntnis setzen.
 (4) Der Bundesminister für Inneres (Bundeskriminalamt, Geldwäschemeldestelle gemäß § 4 Abs. 2 Bundeskriminalamt-Gesetz) hat die Anordnung nach Abs. 3 aufzuheben, sobald die Voraussetzungen für die Erlassung weggefallen sind oder die Staatsanwaltschaft erklärt, dass die Voraussetzungen für die Beschlagnahme nach § 115 Abs. 1 Z 3 StPO nicht bestehen. Die Anordnung tritt im Übrigen außer Kraft,
 - 1. wenn seit ihrer Erlassung sechs Monate vergangen sind, oder
 - 2. sobald das Gericht über einen Antrag auf Erlassung einer einstweiligen Verfügung nach § 144a StPO rechtskräftig entschieden hat.
@@ -410,7 +410,7 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 (3) Zum Zweck der elektronischen Unterfertigung bei Führung der Geschäfte der Rechtsanwaltskammer hat sich der Präsident seiner elektronischen Anwaltssignatur unter Beisetzung einer bildlichen Darstellung des Amtssiegels der Rechtsanwaltskammer (§ 19 Abs. 3 E-GovG) und des Vermerks „als Präsident der Rechtsanwaltskammer“ zu bedienen; entsprechendes gilt sinngemäß auch für seine Stellvertreter.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40114090","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
+<!-- {"label":"§ 23","id":"NOR40155909","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 § 23. (1) Der Wirkungsbereich der Rechtsanwaltskammer erstreckt sich auf das Bundesland, für das sie errichtet wurde, sowie auf alle Rechtsanwälte und Rechtsanwaltsanwärter, die in die Listen dieser Rechtsanwaltskammer eingetragen sind. Die Rechtsanwaltskammer besorgt ihre Geschäfte teils unmittelbar in Plenarversammlungen teils mittelbar durch ihren Ausschuss.
 (2) Die Rechtsanwaltskammer hat innerhalb ihres Wirkungsbereiches die beruflichen, sozialen und wirtschaftlichen Interessen der der Rechtsanwaltskammer angehörenden Rechtsanwälte und Rechtsanwaltsanwärter wahrzunehmen, zu fördern und zu vertreten. Dabei obliegt der Rechtsanwaltskammer insbesondere auch die Wahrung der Ehre, des Ansehens und der Unabhängigkeit des Rechtsanwaltsstandes sowie die Wahrung der Rechte und die Überwachung der Pflichten ihrer Mitglieder.
@@ -420,6 +420,7 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 - 1. die Versagung oder die Erteilung der Genehmigung der ihm innerhalb eines Monats nach der Beschlussfassung vorzulegenden Geschäftsordnungen der Rechtsanwaltskammern und der Ausschüsse sowie der Satzungen der Versorgungseinrichtungen nach § 27 Abs. 6,
 - 2. die Erlassung von Satzungen der Versorgungseinrichtungen nach § 49 Abs. 3 und
 - 3. die Einforderung der Vorlage der von der Rechtsanwaltskammer zu führenden Register über die Bestellungen im Sinn des § 45 nach § 56 Abs. 2.
+(6) Sofern gesetzlich nichts anderes bestimmt ist, sind die aufgrund dieses Gesetzes ergehenden Bescheide mittels Beschwerde an das Verwaltungsgericht des Landes anfechtbar.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40114091","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
@@ -448,10 +449,10 @@ gewählt.
 (7) Im Rahmen der Auszählung der Stimmen sind die in der Plenarversammlung und die im Weg der Briefwahl abgegebenen Stimmzettel gemeinsam auszuzählen. Im Übrigen gilt § 24.
 
 ## § 24b
-<!-- {"label":"§ 24b","id":"NOR40114107","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
+<!-- {"label":"§ 24b","id":"NOR40155910","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 § 24b. (1) Der Vorsitzende der Plenarversammlung stellt das Wahlergebnis der Wahlen nach § 24 Abs. 1 jeweils gesondert fest. Die Wahl kann von jedem Wahlberechtigten binnen einer Woche nach Veröffentlichung des Wahlergebnisses (§ 25 Abs. 5) angefochten werden, wenn eine Person zu Unrecht von der Wahl ausgeschlossen, zur Wahl zugelassen oder als gewählt erklärt worden ist.
-(2) Über die Anfechtung der Wahl entscheidet die Oberste Berufungs- und Disziplinarkommission. Die Wahl ist neu durchzuführen, wenn es rechnerisch möglich ist, dass ohne den geltend gemachten Wahlanfechtungsgrund eine andere Person in die jeweilige Funktion gewählt worden wäre.
+(2) Über die Anfechtung der Wahl entscheidet der Oberste Gerichtshof. Die Wahl ist neu durchzuführen, wenn es rechnerisch möglich ist, dass ohne den geltend gemachten Wahlanfechtungsgrund eine andere Person in die jeweilige Funktion gewählt worden wäre.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40114092","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
@@ -463,7 +464,7 @@ gewählt.
 (5) Das Ergebnis jeder Wahl ist im Internet auf der Website der Rechtsanwaltskammer unverzüglich und allgemein zugänglich zu veröffentlichen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40154311","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
+<!-- {"label":"§ 26","id":"NOR40155911","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **§. 26.**
 (1) Der Ausschuß besteht in Rechtsanwaltskammern, in deren Liste der Rechtsanwälte am 31. Dezember des der Wahl des Ausschusses vorangegangenen Kalenderjahrs nicht mehr als 100 Rechtsanwälte eingetragen sind, aus 5 Mitgliedern, mit 101 bis 250 Rechtsanwälten aus 10 Mitgliedern, mit 251 bis 1 000 Rechtsanwälten aus 15 Mitgliedern und mit mehr als 1 000 Rechtsanwälten aus 30 Mitgliedern. Der Präsident und die Präsidenten-Stellvertreter sind Mitglieder des Ausschusses.
@@ -472,10 +473,10 @@ gewählt.
 - 2. zwischen 101 bis 1 000 Rechtsanwaltsanwärter eingetragen sind, zwei Rechtsanwaltsanwärter, und
 - 3. mehr als 1 000 Rechtsanwaltsanwärter eingetragen sind, drei Rechtsanwaltsanwärter
 in den Ausschuss zu wählen sind.
-(2) Besteht der Ausschuss aus mindestens zehn Mitgliedern, so sind die in § 28 Abs. 1 lit. b, d, f, g, h, i und m aufgezählten Aufgaben, ferner die Aufsicht über Rechtsanwälte und Rechtsanwaltsanwärter, die Beschlussfassung nach § 16 Abs. 5 sowie die Zuerkennung von Leistungen aus der Versorgungseinrichtung in Abteilungen zu erledigen. Die Abteilungen setzen sich aus zumindest drei Mitgliedern des Ausschusses zusammen; ferner sind jeweils zumindest zwei Mitglieder des Ausschusses als Ersatzmitglieder vorzusehen. Der Ausschuss hat die Abteilungen zusammenzusetzen und die Geschäfte unter die Abteilungen zu verteilen.
+(2) Besteht der Ausschuss aus mindestens zehn Mitgliedern, so sind die in § 28 Abs. 1 lit. b, d, f, g, h, i und m aufgezählten Aufgaben, ferner die Aufsicht über Rechtsanwälte und Rechtsanwaltsanwärter, die Beschlussfassung nach § 16 Abs. 5 sowie die Zuerkennung von Leistungen aus der Versorgungseinrichtung für den Ausschuss durch eine seiner Abteilungen zu erledigen, soweit dies ohne Durchführung eines Ermittlungsverfahrens möglich ist. Die Abteilungen setzen sich aus zumindest drei Mitgliedern des Ausschusses zusammen; ferner sind jeweils zumindest zwei Mitglieder des Ausschusses als Ersatzmitglieder vorzusehen. Der Ausschuss hat die Abteilungen zusammenzusetzen und die Geschäfte unter die Abteilungen zu verteilen.
 (3) Im Ausschuss und in den Abteilungen führen der Präsident, ein Präsidenten-Stellvertreter oder das an Lebensjahren älteste Mitglied den Vorsitz; sind diese verhindert, kann die Vorsitzführung auch an ein vom Ausschuss gewähltes Mitglied des Ausschusses übertragen werden.
 (4) Der Ausschuss und die Abteilungen entscheiden mit einfacher Mehrheit. Der Vorsitzende hat nur bei Stimmengleichheit ein Stimmrecht. Zur Beschlussfassung des Ausschusses und der Abteilungen ist jeweils die Anwesenheit von mindestens der Hälfte ihrer Mitglieder erforderlich. Für alle Entscheidungen im Zusammenhang mit den dem Ausschuss nach § 28 Abs. 1 lit. a zukommenden Aufgaben mit Ausnahme der Entscheidung über die Eintragung in die Liste der Rechtsanwälte oder deren Verweigerung sowie die Verweigerung der Eintragung oder die Streichung einer Gesellschaft, zur Ausstellung von Beglaubigungsurkunden für Kanzleibeamte (§ 28 Abs. 1 lit. b), zur Einbringung der Jahresbeiträge (§ 28 Abs. 1 lit. d), sowie, wenn eine sofortige Beschlussfassung erforderlich ist, zur Bestellung von Rechtsanwälten nach § 28 Abs. 1 lit. h und nach den §§ 45 oder 45a ist das vom Ausschuss oder der Abteilung dazu bestimmte Mitglied namens des Ausschusses oder der Abteilung berufen. Wird nach der Geschäftsordnung der Kammer bei der Bestellung von Rechtsanwälten nach den §§ 45 oder 45a das in alphabetischer Reihenfolge nächste Kammermitglied aus dem Kreis der Rechtsanwälte herangezogen, so kann der betreffende Beschluss ohne gesonderte Beschlussfassung von der Kammerkanzlei im Namen des Ausschusses oder der Abteilung ausgefertigt werden.
-(5) Gegen den Beschluß einer Abteilung kann binnen 14 Tagen nach Zustellung des Beschlusses Vorstellung erhoben werden; über diese entscheidet der Ausschuß.
+(5) Gegen den von einer Abteilung für den Ausschuss gefassten Beschluss kann binnen 14 Tagen nach Zustellung des Beschlusses Vorstellung an den Ausschuss erhoben werden.
 (6) In dringenden Fällen können Beschlüsse des Ausschusses oder der Abteilung auch schriftlich, mittels Telefax oder auf elektronischem Weg unter Verwendung der elektronischen Anwaltssignatur gefasst werden, ohne dass der Ausschuss oder die Abteilung zu einer Sitzung zusammentritt (Umlaufverfahren), wenn alle stimmberechtigten Mitglieder des Ausschusses oder der Abteilung der Beschlussfassung in dieser Form vorab zugestimmt haben.
 
 ## § 27
@@ -522,15 +523,15 @@ in den Ausschuss zu wählen sind.
 § 29. Auf Antrag und gegen Kostenersatz hat die Rechtsanwaltskammer ihren Mitgliedern aus dem Kreis der Rechtsanwälte Ausweiskarten auszustellen, die amtliche Lichtbildausweise im Sinn des § 8b Abs. 2 sein müssen und für die elektronische Anwaltssignatur zu verwenden sind.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40094753","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 30","id":"NOR40155912","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
-§. 30.
+**§. 30.**
 (1) Um die Eintragung in die Liste der Rechtsanwaltsanwärter zu erwirken, ist beim Eintritt in die Praxis bei einem Rechtsanwalt die Anzeige an den Ausschuss unter Nachweis der österreichischen Staatsbürgerschaft, der Staatsangehörigkeit eines Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft und dem Nachweis des Abschlusses eines Studiums des österreichischen Rechts (§ 3) zu erstatten. Die Zeit der praktischen Verwendung bei einem Rechtsanwalt (§ 2 Abs. 2) wird erst von dem Tag des Einlangens dieser Anzeige an gerechnet.
 (1a) Ist fraglich, ob das vom Bewerber abgeschlossene Studium des österreichischen Rechts den Voraussetzungen des § 3 entspricht, kann der Ausschuss vor seiner Entscheidung auf Kosten des Bewerbers im Wege des Präses der gemäß § 5 Abs. 4 ABAG zuständigen Ausbildungsprüfungskommission ein Gutachten eines oder mehrerer Prüfungskommissäre aus dem Kreis der Universitätsprofessoren (§ 3 Abs. 3 ABAG) einholen.
 (2) Ebenso ist jeder Rechtsanwalt verpflichtet, von jedem Austritte eines Candidaten, sowie von jeder einen Monat übersteigenden Verhinderung desselben in Ausübung dieser Praxis die Anzeige an den Ausschuß zu erstatten.
 (3) Die Eintragung in die Liste ist zu verweigern, wenn einer der Ausschlussgründe nach § 2 Abs. 2 RPG vorliegt oder der Bewerber eine Handlung begangen hat, die ihn des Vertrauens unwürdig macht. Der Ausschuß hat die etwa notwendigen Erhebungen zu pflegen und, wenn die Eintragung verweigert werden soll, den Bewerber vorher einzuvernehmen.
-(4) Gegen die Verweigerung der Eintragung in die Liste der Rechtsanwaltsanwärter, gegen die Löschung aus dieser Liste und gegen die Verweigerung der Bestätigung der Rechtsanwaltspraxis steht den Beteiligten das Recht der Berufung an die Oberste Berufungs- und Disziplinarkommission (siebenter Abschnitt des Disziplinarstatuts für Rechtsanwälte und Rechtsanwaltsanwärter) zu. Die Bestimmungen des zweiten Absatzes des § 5a sind anzuwenden.
-(5) (Anm.: aufgehoben durch BGBl. I Nr. 111/2007)
+(4) Gegen die Verweigerung der Eintragung in die Liste der Rechtsanwaltsanwärter, gegen die Löschung aus dieser Liste und gegen die Verweigerung der Bestätigung der Rechtsanwaltspraxis steht den Beteiligten das Recht der Berufung an den Obersten Gerichtshof (siebenter Abschnitt des Disziplinarstatuts für Rechtsanwälte und Rechtsanwaltsanwärter) zu. § 5a Abs. 1 letzter Satz und Abs. 2 ist anzuwenden.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 111/2007)
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40012470","since":"1919-02-13","amended_by":"StGBl. Nr. 95/1919"} -->
@@ -547,7 +548,7 @@ in den Ausschuss zu wählen sind.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 141/2009)
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40154312","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
+<!-- {"label":"§ 34","id":"NOR40155913","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **IV. Abschnitt.**
 **Erlöschung der Rechtsanwaltschaft.**
@@ -562,7 +563,7 @@ in den Ausschuss zu wählen sind.
 - 1. in den Fällen des § 20;
 - 2. bei Untersagung der Ausübung der Rechtsanwaltschaft im Rahmen eines Disziplinarverfahrens oder durch den Ausschuß mangels Aufrechterhaltung der Haftpflichtversicherung nach § 21a Abs. 2;
 - 3. wenn in Ansehung eines Rechtsanwalts ein Verfahren zur Bestellung eines Sachwalters eingeleitet und auf Grund der Ergebnisse der Erstanhörung fortgesetzt wird und der Ausschuss dem Rechtsanwalt wegen zu besorgender schwerer Nachteile für die Interessen der rechtsuchenden Bevölkerung oder das Ansehen des Standes die Ausübung der Rechtsanwaltschaft bis zur rechtskräftigen Beendigung des Sachwalterbestellungsverfahrens untersagt.
-(3) Gegen Entscheidungen nach Abs. 1 und 2, soweit sie nicht auf Grund eines Disziplinarerkenntnisses oder im Rahmen eines Disziplinarverfahrens ergehen, steht dem Rechtsanwalt das Recht der Berufung an die Oberste Berufungs- und Disziplinarkommission (siebenter Abschnitt des Disziplinarstatuts für Rechtsanwälte und Rechtsanwaltsanwärter) zu. In den Fällen des Abs. 1 Z 2 und 4 und des Abs. 2 Z 2 und 3 hat die Berufung keine aufschiebende Wirkung. Im Übrigen sind die Bestimmungen des § 5a Abs. 2 anzuwenden.
+(3) Gegen Entscheidungen nach Abs. 1 und 2, soweit sie nicht auf Grund eines Disziplinarerkenntnisses oder im Rahmen eines Disziplinarverfahrens ergehen, steht dem Rechtsanwalt das Recht der Berufung an den Obersten Gerichtshof (siebenter Abschnitt des Disziplinarstatuts für Rechtsanwälte und Rechtsanwaltsanwärter) zu. In den Fällen des Abs. 1 Z 2 und 4 und des Abs. 2 Z 2 und 3 hat die Berufung keine aufschiebende Wirkung. Im Übrigen sind die Bestimmungen des § 5a Abs. 1 letzter Satz und Abs. 2 anzuwenden.
 (4) Dem Rechtsanwalt ist in den Fällen des Abs. 1 und 2 ein mittlerweiliger Stellvertreter zu bestellen. Dieser ist über Mitteilung der zuständigen Rechtsanwaltskammer von Amts wegen beim Betroffenen in das Firmenbuch einzutragen und nach Ablauf seiner Bestellung wieder zu löschen. Der Österreichische Rechtsanwaltskammertag hat dem mittlerweiligen Stellvertreter Zugang zu den vom Rechtsanwalt im anwaltlichen Urkundenarchiv gespeicherten Urkunden zu ermöglichen. Ein mittlerweiliger Stellvertreter ist auch bei Erkrankung oder Abwesenheit eines Rechtsanwalts für die Dauer der Verhinderung zu bestellen, wenn der Rechtsanwalt nicht selbst einen Substituten nach § 14 namhaft gemacht hat oder namhaft machen konnte; in diesem Fall kommt dem mittlerweiligen Stellvertreter die Stellung eines Substituten nach § 14 zu.
 (5) Rechtsanwaltsanwärter, die die österreichische Staatsbürgerschaft verloren haben, sind in der Liste zu löschen.
 (6) Abs. 1 Z 1 und Abs. 5 gelten sinngemäß für den Verlust der Staatsangehörigkeit zu einem der in § 1 Abs. 3 und § 30 Abs. 1 genannten Staaten. Die mit dem Verlust der Staatsangehörigkeit verbundenen Rechtsfolgen treten nicht ein, wenn der Rechtsanwalt oder Rechtsanwaltsanwärter Staatsangehöriger eines der in § 1 Abs. 3 und § 30 Abs. 1 genannten Staaten bleibt.
@@ -702,9 +703,9 @@ Die Präsidenten der Rechtsanwaltskammern haben der Vertreterversammlung jedenfa
 (5) Von jeder Bestellung hat der Ausschuß der Rechtsanwaltskammer in den Fällen des Abs. 2 das benachrichtigende Gericht, in den Fällen des Abs. 3 das Gericht, bei dem das Verfahren in erster Instanz geführt wird, oder, falls der bestellte Rechtsanwalt bei einem anderen Gericht einzuschreiten hat, dieses zu verständigen. Gleiches gilt in den Fällen des Abs. 4 und des Abs. 4a.
 
 ## § 45a
-<!-- {"label":"§ 45a","id":"NOR40094759","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 45a","id":"NOR40155914","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
-§ 45a. Für die Bestellung eines Rechtsanwalts im Rahmen der Verfahrenshilfe vor den unabhängigen Verwaltungssenaten in den Ländern gilt § 45 sinngemäß.
+§ 45a. Für die Bestellung eines Rechtsanwalts im Rahmen der Verfahrenshilfe vor den Verwaltungsgerichten gilt § 45 sinngemäß.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40072093","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
@@ -823,7 +824,7 @@ In der Umlagenordnung kann ferner vorgesehen werden, dass die Beiträge der Rech
 (2) Die Rechtsanwaltskammern haben diese Register durch sieben Jahre vom Schluß des jeweiligen Kalenderjahrs aufzubewahren und dem Bundesminister für Justiz auf dessen Verlangen jederzeit vorzulegen.
 
 ## § 56a
-<!-- {"label":"§ 56a","id":"NOR40094764","since":"2009-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 56a","id":"NOR40155915","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 § 56a. (1) Auf die Leistungen der nach § 45a bestellten Rechtsanwälte sind die §§ 55 und 56 mit der Maßgabe sinngemäß anzuwenden, dass an die Stelle des Bundesministers für Justiz der Bundeskanzler tritt.
 (2) Der Bund hat dem Österreichischen Rechtsanwaltskammertag jährlich spätestens zum 30. September für die im abgelaufenen Kalenderjahr erbrachten Leistungen der nach § 45a bestellten Rechtsanwälte eine angemessene Pauschalvergütung zu zahlen, deren Höhe durch Verordnung des Bundeskanzlers festzusetzen ist. Übersteigt die voraussichtliche Höhe der Pauschalvergütung den Betrag von 25 000 Euro, hat der Bundeskanzler dazu das Einvernehmen mit dem Bundesminister für Finanzen und dem Hauptausschuss des Nationalrats herzustellen.
@@ -831,7 +832,7 @@ In der Umlagenordnung kann ferner vorgesehen werden, dass die Beiträge der Rech
 - 1. sich die wirtschaftlichen Verhältnisse im Vergleich zu dem Zeitpunkt, bis zu dem diese Umstände bei der erstmaligen Festsetzung oder der letzten Neufestsetzung berücksichtigt worden sind, auch im Rahmen der Durchschnittsbetrachtung wesentlich ändern oder
 - 2. die Anzahl der jährlichen Bestellungen oder der Umfang der Leistungen im Sinn des Abs. 1 gemessen am Durchschnitt der jeweils letzten fünf Kalenderjahre vor dem Zeitpunkt der Neufestsetzung um mehr als 20 vH gestiegen oder gesunken ist.
 (4) Für nach § 16 Abs. 4 erster Satz erbrachte Leistungen der nach § 45a bestellten Rechtsanwälte ist eine angemessene Pauschalvergütung gesondert festzusetzen.
-(5) Die Länder haben dem Bund zwei Drittel der Pauschalvergütung nach Abs. 2 spätestens zum 31. März des auf das abgelaufene Kalenderjahr folgenden Jahres zu ersetzen. Die Anteile der Länder bestimmen sich nach dem Verhältnis der auf den unabhängigen Verwaltungssenat des jeweiligen Landes entfallenden Bestellungen zur Gesamtzahl dieser Bestellungen.
+(5) Die Pauschalvergütung nach Abs. 2 ist vom Bund und den Ländern anteilsmäßig zu tragen, wobei sich die Anteile nach dem Verhältnis der auf das jeweilige Verwaltungsgericht entfallenden Bestellungen zur Gesamtzahl dieser Bestellungen bestimmen. Die Länder haben dem Bund den jeweils auf sie entfallenden Anteil spätestens zum 31. März des dem Kalenderjahr nachfolgenden Jahres zu ersetzen, in dem die Zahlung durch den Bund nach Abs. 2 erfolgt ist.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40094766","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
@@ -843,9 +844,9 @@ In der Umlagenordnung kann ferner vorgesehen werden, dass die Beiträge der Rech
 (3) Die vorstehenden Bestimmungen sind nicht anzuwenden, wenn eine der nach Abs. 1 und 2 strafbaren Handlungen zugleich den Tatbestand einer gerichtlich strafbaren Handlung bildet.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40012499","since":"1986-01-01","amended_by":"BGBl. Nr. 556/1985"} -->
+<!-- {"label":"§ 58","id":"NOR40155916","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
-§ 58. Im Verwaltungsstrafverfahren nach § 57 sowie in einem anderen Verfahren wegen Winkelschreiberei durch unbefugte Ausübung einer den Rechtsanwälten vorbehaltenen Tätigkeit hat die Rechtsanwaltskammer, in deren Sprengel die zur Verfolgung zuständige Behörde ihren Sitz hat, Parteistellung einschließlich der Rechtsmittelbefugnis und des Rechtes auf Erhebung der Verwaltungsgerichtshofbeschwerde gemäß Art. 131 B-VG.
+§ 58. Im Verwaltungsstrafverfahren nach § 57 sowie in einem anderen Verfahren wegen Winkelschreiberei durch unbefugte Ausübung einer den Rechtsanwälten vorbehaltenen Tätigkeit hat die Rechtsanwaltskammer, in deren Sprengel die zur Verfolgung zuständige Behörde ihren Sitz hat, Parteistellung einschließlich der Rechtsmittelbefugnis und des Rechtes auf Erhebung einer Revision an den Verwaltungsgerichtshof gemäß Art. 133 Abs. 1 Z 1 B-VG.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR40030079","since":"2002-05-01","amended_by":"BGBl. I Nr. 76/2002"} -->
