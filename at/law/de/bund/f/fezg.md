@@ -93,7 +93,7 @@ sofern das Haushalts-Nettoeinkommen gemäß § 2 Abs. 2 und § 2 Abs. 3 dieser P
 - 6. missbräuchliche Weitergabe des Anschlusses an Dritte.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40125551","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 9","id":"NOR40151324","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
 
 **Zuständigkeit**
 § 9. (1) Über einen Antrag auf Zuschussleistungen zu den Fernsprechentgelten hat die GIS Gebühren Info Service GmbH mittels Bescheid zu entscheiden, in welchem hinsichtlich der Höhe der Zuschussleistung auf die Verordnung gemäß § 6 hinzuweisen ist.
@@ -101,7 +101,7 @@ sofern das Haushalts-Nettoeinkommen gemäß § 2 Abs. 2 und § 2 Abs. 3 dieser P
 (3) Im Falle der Verletzung der Auskunfts-, Vorlage- bzw. Meldepflichten des § 7 hat die GIS Gebühren Info Service GmbH mittels Bescheid die Zuschussleistung zu entziehen.
 (4) Zu Unrecht bezogene Zuschussleistungen (§ 7 Abs. 2, § 9 Abs. 2) sind von der GIS Gebühren Info Service GmbH mittels Bescheid zurückzufordern, wenn der Zuschussempfänger den Bezug durch bewusst unwahre Angaben, bewusste Verschweigung wesentlicher Tatsachen oder Verletzung der Meldepflicht (§ 7 Abs. 2) herbeigeführt hat oder wenn er erkennen musste, dass die Zuschussleistung nicht gebührt.
 (5) Ist die Rückzahlung auf Grund der wirtschaftlichen Verhältnisse des Ersatzpflichtigen oder nach der Lage des Falles nicht möglich oder unbillig, ist die Abstattung in Raten zu bewilligen oder kann die Forderung von der GIS Gebühren Info Service GmbH gestundet werden. Wenn die Verpflichtung zum Ersatz zu Unrecht bezogener Zuschussleistungen eine besondere Härte bedeuten würde oder wenn das Verfahren mit Kosten oder Weiterungen verbunden wäre, die in keinem Verhältnis zur zu Unrecht bezogenen Leistung stehen würden, kann die GIS Gebühren Info Service GmbH von der Hereinbringung absehen.
-(6) Zur Entscheidung über Berufungen gegen Bescheide der GIS Gebühren Info Service GmbH ist der Bundesminister für Verkehr, Innovation und Technologie zuständig.
+(6) Gegen Bescheide der GIS Gebühren Info Service GmbH und wegen Verletzung ihrer Entscheidungspflicht in Verwaltungssachen kann Beschwerde an das Bundesverwaltungsgericht erhoben werden.
 (7) Unbeschadet der Rechte der Generalversammlung gemäß dem Gesetz über Gesellschaften mit beschränkter Haftung, RGBl. Nr. 58/1906, unterliegt die Tätigkeit der Gesellschaft der Aufsicht des Bundesministers für Verkehr, Innovation und Technologie. Die Geschäftsführer der Gesellschaft sind bei der Besorgung der ihnen nach diesem Bundesgesetz zukommenden Aufgaben an die Weisungen des Bundesministers für Verkehr, Innovation und Technologie gebunden. Dem Bundesminister für Verkehr, Innovation und Technologie sind von der Geschäftsführung alle zur Erfüllung seiner Aufgaben erforderlichen Auskünfte zu geben und die entsprechenden Unterlagen zu übermitteln.
 (8) In Verfahren gemäß Abs. 1 bis 4 sind das AVG und das VVG anzuwenden.
 
