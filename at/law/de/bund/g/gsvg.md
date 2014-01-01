@@ -3032,7 +3032,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 - 2a. die Beziehungen des Versicherungsträgers zu den freiberuflich tätigen Zahnärzten/Zahnärztinnen und Gruppenpraxen durch einen Gesamtvertrag geregelt werden, der für den Versicherungsträger durch den Hauptverband der österreichischen Sozialversicherungsträger mit der Österreichischen Zahnärztekammer abzuschließen ist und der Zustimmung des Versicherungsträgers bedarf;
 - 3. die gemäß § 342 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes zu treffenden Vereinbarungen über die Vergütung der ärztlichen Tätigkeit nach Einzelleistungen nach einem bundeseinheitlichen Tarif zu erfolgen haben;
 - 4. die Bestimmungen des § 343a des Allgemeinen Sozialversicherungsgesetzes entsprechend auch auf die Durchführung der Untersuchungen bzw. Maßnahmen gemäß den §§ 88, 89 und 89a anzuwenden sind;
-- 5. die für jedes Land gemäß den §§ 345 und 345a des Allgemeinen Sozialversicherungsgesetzes errichteten Kommissionen bzw. die gemäß § 346 des Allgemeinen Sozialversicherungsgesetzes errichtete Bundesschiedskommission auch zuständig ist, wenn am Verfahren der Versicherungsträger beteiligt ist;
+- 5. die für jedes Land gemäß den §§ 344 und 345 des Allgemeinen Sozialversicherungsgesetzes errichteten Kommissionen bzw. die gemäß § 346 des Allgemeinen Sozialversicherungsgesetzes errichtete Bundesschiedskommission auch zuständig ist, wenn am Verfahren der Versicherungsträger beteiligt ist;
 - 6. die Bestimmungen des § 350 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes auch auf Verschreibungen von Heilmitteln in den Fällen des § 85 Abs. 2 lit. b anzuwenden sind.
 
 ## § 194
@@ -5242,6 +5242,12 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 
 **Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 87/2013**
 § 349. Die §§ 46 Abs. 1 Z 2, 194 Z 4, 224a samt Überschrift und 254a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2013 treten mit 1. Jänner 2014 in Kraft.
+
+## § 350
+<!-- {"label":"§ 350","id":"NOR40153350","since":"2014-01-01","amended_by":"BGBl. I Nr. 130/2013"} -->
+
+**Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 130/2013**
+§ 350. § 193 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2013 tritt mit 1. Jänner 2014 in Kraft.
 
 ## § 351
 <!-- {"label":"§ 351","id":"NOR40150973","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
