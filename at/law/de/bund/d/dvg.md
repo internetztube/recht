@@ -95,7 +95,7 @@ language_status: "official"
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40146764","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
-**Zu den §§ 58 und 61a AVG**
+**Zu § 58 AVG**
 § 10. Ernennungen, Verleihungen von Amtstiteln, Verständigungen über solche Ernennungen und Verleihungen sowie die mit Ernennungen und Verleihungen von Amtstiteln zusammenhängenden und gleichzeitig getroffenen Feststellungen und Verfügungen bedürfen weder der Bezeichnung als Bescheid, noch einer Begründung, noch einer Rechtsmittelbelehrung.
 
 ## § 11

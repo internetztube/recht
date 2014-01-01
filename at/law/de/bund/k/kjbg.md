@@ -99,7 +99,7 @@ Die Verwendung von Kindern in Varietes, Kabaretts, Bars, Sexshops, Tanzlokalen, 
 (5) Die Bewilligung kann für eine bestimmte Aufführung oder jeweils für einen begrenzten Zeitraum erteilt werden. Handelt es sich um erwerbsmäßige Aufführungen, so sind in den Bewilligungsbescheid Bestimmungen über Dauer und Lage der Arbeitszeit und der Ruhepausen und über etwaige Sonn- und Feiertagsarbeit aufzunehmen. Diese Bedingungen hat das zuständige Arbeitsinspektorat dem Landeshauptmann in der gutächtlichen Äußerung (Abs. 3) bekanntzugeben.
 (6) Der Landeshauptmann hat Abschriften seiner Bewilligungsbescheide der nach dem Beschäftigungsort des Kindes zuständigen Bezirksverwaltungsbehörde zu übermitteln. Bei erwerbsmäßigen Aufführungen hat der Landeshauptmann eine weitere Bescheidabschrift dem örtlich zuständigen Arbeitsinspektorat zu übermitteln.
 (7) Die Verwendung von Kindern bei Musikaufführungen, Theatervorstellungen und sonstigen Aufführungen, die von der Schule oder einer Schulbehörde veranstaltet werden, bedarf der Bewilligung im Sinne der Abs. 1 bis 6 nicht. In diesen Fällen ist die schriftliche Zustimmung des gesetzlichen Vertreters des Kindes erforderlich.
-(8) Gegen Bescheide des Landeshauptmannes auf Grund des § 6 ist eine Berufung nicht zulässig.
+(Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 71/2013)
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40122533","since":"2010-11-30","amended_by":"BGBl. I Nr. 93/2010"} -->
