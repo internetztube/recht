@@ -32,12 +32,12 @@ language_status: "official"
 - c) der von den Abgabenbehörden der Länder und Gemeinden zuzuerkennenden oder rückzufordernden landesrechtlich geregelten Erstattungen von Abgaben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40130705","since":"2012-01-01","amended_by":"BGBl. I Nr. 76/2011"} -->
+<!-- {"label":"§ 3","id":"NOR40145046","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 3. (1) Abgaben im Sinn dieses Bundesgesetzes sind, wenn nicht anderes bestimmt ist, neben den im § 1 bezeichneten öffentlichen Abgaben und Beiträgen auch die im § 2 lit. a und c angeführten Ansprüche sowie die in Angelegenheiten, auf die dieses Bundesgesetz anzuwenden ist, anfallenden sonstigen Ansprüche auf Geldleistungen einschließlich der Nebenansprüche aller Art.
 (2) Zu den Nebenansprüchen gehören insbesondere
 - a) die Abgabenerhöhungen,
-- b) der Verspätungszuschlag, die Berufungszinsen und die Anspruchszinsen,
+- b) der Verspätungszuschlag, die Beschwerdezinsen und die Anspruchszinsen,
 - c) die im Abgabenverfahren auflaufenden Kosten und die in diesem Verfahren festgesetzten Zwangs-, Ordnungs- und Mutwillensstrafen, Verwaltungskostenbeiträge sowie die Kosten der Ersatzvornahme,
 - d) die Nebengebühren der Abgaben, wie die Stundungszinsen, die Aussetzungszinsen, die Säumniszuschläge und die Kosten (Gebühren und Auslagenersätze) des Vollstreckungs- und Sicherungsverfahrens.
 (3) Abgabenvorschriften im Sinn dieses Bundesgesetzes sind die Bundesabgabenordnung sowie alle Abgaben im Sinn des Abs. 1 und Monopole (§ 2 lit. b) regelnden oder sichernden
@@ -134,9 +134,9 @@ Dies gilt nur insoweit, als der Erwerber im Zeitpunkt der Übereignung die in Be
 (2) Die Bestimmungen des Abs. 1 gelten nicht bei einem Erwerb im Zuge eines Vollstreckungsverfahrens, bei einem Erwerb aus einer Insolvenzmasse im Sinne des § 2 Abs 2 der Insolvenzordnung (IO) oder bei einem Erwerb während der Überwachung durch eine im Sanierungsplan bezeichnete Person als Treuhänder der Gläubiger (§§ 157 bis 157f IO).
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40104627","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 15","id":"NOR40145048","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 15. (1) Personen, die als Erben, Kuratoren, Liquidatoren oder sonst bei Wegfall eines Abgabepflichtigen zur Verwaltung seines Vermögens berufen sind und erkennen, daß Erklärungen, die der Abgabepflichtige zur Festsetzung von Abgaben abzugeben hatte, unrichtig oder unvollständig sind oder daß es der Abgabepflichtige pflichtwidrig unterlassen hat, solche Erklärungen abzugeben, haften für die vorenthaltenen Abgabenbeträge wenn sie den erkannten Verstoß nicht binnen drei Monaten, vom Zeitpunkt der Kenntnis an gerechnet, der Abgabenbehörde erster Instanz anzeigen.
+§ 15. (1) Personen, die als Erben, Kuratoren, Liquidatoren oder sonst bei Wegfall eines Abgabepflichtigen zur Verwaltung seines Vermögens berufen sind und erkennen, daß Erklärungen, die der Abgabepflichtige zur Festsetzung von Abgaben abzugeben hatte, unrichtig oder unvollständig sind oder daß es der Abgabepflichtige pflichtwidrig unterlassen hat, solche Erklärungen abzugeben, haften für die vorenthaltenen Abgabenbeträge wenn sie den erkannten Verstoß nicht binnen drei Monaten, vom Zeitpunkt der Kenntnis an gerechnet, der Abgabenbehörde anzeigen.
 (2) Abs. 1 gilt sinngemäß für die Erwerber von Unternehmen, auf deren Betrieb sich eine Abgabepflicht gründet, sowie bei einem Wechsel in der Person des gesetzlichen Vertreters.
 (3) Trifft die Verpflichtung zur Anzeige gemäß Abs. 1 oder 2 mehrere Personen, so bewirkt die rechtzeitige Erstattung der Anzeige durch eine dieser Personen das Erlöschen der Haftung für alle Anzeigepflichtigen.
 
@@ -429,10 +429,10 @@ anvertraut oder zugänglich geworden sind, unbefugt offenbart oder verwertet.
 § 50. Die Abgabenbehörden haben ihre sachliche und örtliche Zuständigkeit von Amts wegen wahrzunehmen. Langen bei ihnen Anbringen ein, zu deren Behandlung sie nicht zuständig sind, so haben sie diese ohne unnötigen Aufschub auf Gefahr des Einschreiters an die zuständige Stelle weiterzuleiten oder den Einschreiter an diese zu weisen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40115708","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
+<!-- {"label":"§ 52","id":"NOR40145050","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **2. Zuständigkeit der Abgabenbehörden des Bundes**
-§ 52. Soweit nicht anderes bestimmt wird, sind für die Zuständigkeit der Abgabenbehörden des Bundes die Vorschriften des Abgabenverwaltungsorganisationsgesetzes 2010 – AVOG 2010 und des Bundesgesetzes über den unabhängigen Finanzsenat – UFSG maßgeblich.
+§ 52. Soweit nicht anderes bestimmt wird, sind für die Zuständigkeit der Abgabenbehörden des Bundes die Vorschriften des Abgabenverwaltungsorganisationsgesetzes 2010 – AVOG 2010 maßgeblich.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40115709","since":"2010-01-14"} -->
@@ -444,15 +444,15 @@ anvertraut oder zugänglich geworden sind, unbefugt offenbart oder verwertet.
 - 3. in sonstigen Sachen: zunächst nach dem Wohnsitz (Sitz) des Abgabepflichtigen, dann nach seinem Aufenthalt, schließlich nach seinem letzten Wohnsitz (Sitz) im Inland, wenn aber keiner dieser Zuständigkeitsgründe in Betracht kommen kann oder Gefahr im Verzug ist, nach dem Anlaß zum Einschreiten.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40118961","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
+<!-- {"label":"§ 76","id":"NOR40145051","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **4. Befangenheit von Organen der Abgabenbehörden.**
-§ 76. (1) Organe der Abgabenbehörden haben sich der Ausübung ihres Amtes wegen Befangenheit zu enthalten und ihre Vertretung zu veranlassen,
+§ 76. (1) Organe der Abgabenbehörden und der Verwaltungsgerichte haben sich der Ausübung ihres Amtes wegen Befangenheit zu enthalten und ihre Vertretung zu veranlassen,
 - a) wenn es sich um ihre eigenen Abgabenangelegenheiten oder um jene eines ihrer Angehörigen (§ 25), oder um jene eines ihrer Pflegebefohlenen handelt;
 - b) wenn sie als Vertreter einer Partei (§ 78) noch bestellt sind oder bestellt waren;
 - c) wenn sonstige wichtige Gründe vorliegen, die geeignet sind, ihre volle Unbefangenheit in Zweifel zu ziehen;
-- d) im Rechtsmittelverfahren vor der Abgabenbehörde zweiter Instanz überdies, wenn sie an der Erlassung des angefochtenen Bescheides oder der Berufungsvorentscheidung (§ 276 Abs. 1 und 5) mitgewirkt oder eine Weisung im betreffenden Verfahren erteilt haben oder wenn eine der in lit. a genannten Personen dem Rechtsmittelverfahren beigetreten ist.
-(2) Bei Gefahr im Verzug hat, wenn die Vertretung durch ein anderes Organ nicht sogleich bewirkt werden kann, auch das befangene Organ die unaufschiebbaren Amtshandlungen selbst vorzunehmen.
+- d) im Beschwerdeverfahren vor den Verwaltungsgerichten überdies, wenn sie an der Erlassung des angefochtenen Bescheides oder der Beschwerdevorentscheidung (§ 262) mitgewirkt oder eine Weisung im betreffenden Verfahren erteilt haben oder wenn einer der in lit. a genannten Personen dem Beschwerdeverfahren beigetreten ist.
+(2) Bei Gefahr im Verzug hat, wenn die Vertretung durch ein anderes Organ nicht sogleich bewirkt werden kann, auch das befangene Organ die unaufschiebbaren Amtshandlungen selbst vorzunehmen. Dies gilt nicht in den in Abs. 1 lit. a bezeichneten Fällen.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12043850","since":"1962-01-01"} -->
@@ -463,9 +463,9 @@ anvertraut oder zugänglich geworden sind, unbefugt offenbart oder verwertet.
 (2) Die für die Abgabepflichtigen getroffenen Anordnungen gelten, soweit nicht anderes bestimmt ist, sinngemäß auch für die kraft abgabenrechtlicher Vorschriften persönlich für eine Abgabe Haftenden.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40047400","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 78","id":"NOR40145052","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 78. (1) Partei im Abgabenverfahren ist der Abgabepflichtige (§ 77), im Berufungsverfahren auch jeder, der eine Berufung einbringt (Berufungswerber), einem Berufungsverfahren beigetreten ist (§§ 257 bis 259) oder, ohne Berufungswerber zu sein, einen Vorlageantrag (§ 276 Abs. 2) gestellt hat.
+§ 78. (1) Partei im Abgabenverfahren ist der Abgabepflichtige (§ 77), im Beschwerdeverfahren auch jeder, der eine Beschwerde einbringt (Beschwerdeführer), einem Beschwerdeverfahren beigetreten ist (§§ 257 bis 259) oder, ohne Beschwerdeführer zu sein, einen Vorlageantrag (§ 264) gestellt hat.
 (2) Parteien des Abgabenverfahrens sind ferner,
 - a) wenn die Erlassung von Feststellungsbescheiden vorgesehen ist, diejenigen, an die diese Bescheide ergehen (§ 191 Abs. 1 und 2);
 - b) wenn nach den Abgabenvorschriften Steuermeßbeträge oder Einheitswerte zu zerlegen oder zuzuteilen sind, die Körperschaften, denen ein Zerlegungsanteil zugeteilt worden ist oder die auf eine Zuteilung Anspruch erheben.
@@ -636,7 +636,7 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 (6) Enthält der Bescheid keine oder eine unrichtige Angabe über die Abgabenbehörde, bei welcher das Rechtsmittel einzubringen ist, so ist das Rechtsmittel richtig eingebracht, wenn es bei der Abgabenbehörde, die den Bescheid ausgefertigt hat, oder bei der angegebenen Abgabenbehörde eingebracht wurde.
 
 ## § 93a
-<!-- {"label":"§ 93a","id":"NOR40145146","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 93a","id":"NOR40146295","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 93a. Die für Bescheide geltenden Bestimmungen (insbesondere die §§ 198 Abs. 2, 200 Abs. 2, 210, 295, 295a, 303) sind, soweit nicht anderes angeordnet ist, sinngemäß auf Erkenntnisse und Beschlüsse der Verwaltungsgerichte sowie auf in der Sache selbst ergangene Entscheidungen des Verwaltungsgerichtshofs anzuwenden.
 
@@ -707,19 +707,19 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 § 102a. Für Landes und Gemeindeabgaben gilt § 102 nicht.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40047403","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 103","id":"NOR40145054","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 103. (1) Ungeachtet einer Zustellungsbevollmächtigung sind Vorladungen (§ 91) dem Vorgeladenen zuzustellen. Im Einhebungsverfahren ergehende Erledigungen können aus Gründen der Zweckmäßigkeit, insbesondere zur Vereinfachung und Beschleunigung des Verfahrens, trotz Vorliegens einer Zustellungsbevollmächtigung wirksam dem Vollmachtgeber unmittelbar zugestellt werden.
-(2) Eine Zustellungsbevollmächtigung ist Abgabenbehörden gegenüber unwirksam, wenn sie
+(2) Eine Zustellungsbevollmächtigung ist Abgabenbehörden und Verwaltungsgerichten gegenüber unwirksam, wenn sie
 - a) ausdrücklich auf nur einige dem Vollmachtgeber zugedachte Erledigungen eingeschränkt ist, die im Zuge eines Verfahrens ergehen, oder
 - b) ausdrücklich auf nur einige jener Abgaben eingeschränkt ist, deren Gebarung gemäß § 213 zusammengefasst verbucht wird.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 71/2003)
-(4) (Anm.: aufgehoben durch BGBl. Nr. 797/1996)
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 71/2003)
+(Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 797/1996)
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR12043877","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
+<!-- {"label":"§ 104","id":"NOR40145055","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 104. Abgabenbehörden erster Instanz gegenüber besteht die Verpflichtung zur Mitteilung im Sinne des § 8 Abs. 1 des Zustellgesetzes für Abgabepflichtige auch so lange, als von ihnen Abgaben, ausgenommen durch Einbehaltung im Abzugswege zu entrichtende, wiederkehrend zu erheben sind. § 8 Abs. 2 des Zustellgesetzes ist sinngemäß anzuwenden.
+§ 104. Abgabenbehörden gegenüber besteht die Verpflichtung zur Mitteilung im Sinne des § 8 Abs. 1 des Zustellgesetzes für Abgabepflichtige auch so lange, als von ihnen Abgaben, ausgenommen durch Einbehaltung im Abzugswege zu entrichtende, wiederkehrend zu erheben sind. § 8 Abs. 2 des Zustellgesetzes ist sinngemäß anzuwenden.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR12043881","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
@@ -796,7 +796,7 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 (2) Entscheidungen der Gerichte, durch die privatrechtliche Vorfragen als Hauptfragen entschieden wurden, sind von der Abgabenbehörde im Sinn des Abs. 1 zu beurteilen. Eine Bindung besteht nur insoweit, als in dem gerichtlichen Verfahren, in dem die Entscheidung ergangen ist, bei der Ermittlung des Sachverhaltes von Amts wegen vorzugehen war.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR40145056","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 118","id":"NOR40145153","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **B. Auskunftsbescheid, Forschungsbestätigung**
 **Auskunftsbescheid**
@@ -857,7 +857,7 @@ Wird der Antrag von mehreren Parteien gestellt, so sind sie Gesamtschuldner. Fü
 (2) Der Offenlegung dienen insbesondere die Abgabenerklärungen, Anmeldungen, Anzeigen, Abrechnungen und sonstige Anbringen des Abgabepflichtigen, welche die Grundlage für abgabenrechtliche Feststellungen, für die Festsetzung der Abgaben, für die Freistellung von diesen oder für Begünstigungen bilden oder die Berechnungsgrundlagen der nach einer Selbstberechnung des Abgabepflichtigen zu entrichtenden Abgaben bekanntgeben.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40145154","since":"2013-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 120","id":"NOR40145156","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **2. Schenkungsmeldung und andere Anzeigepflichten**
 § 120. (1) Die Abgabepflichtigen haben dem Finanzamt alle Umstände anzuzeigen, die hinsichtlich der Einkommensteuer, der Körperschaftsteuer, der Umsatzsteuer oder Abgaben vom Vermögen die persönliche Abgabepflicht begründen, ändern oder beendigen. Sie haben dem Finanzamt auch den Wegfall von Voraussetzungen für die Befreiung von einer solchen Abgabe anzuzeigen.
@@ -900,9 +900,9 @@ Wird durch einen anzeigepflichtigen Vorgang die Betragsgrenze der lit. a oder b 
 (9) Verweise auf das Erbschafts- und Schenkungssteuergesetz 1955 beziehen sich auf die Fassung dieses Bundesgesetzes vor dem Bundesgesetz BGBl. I Nr. 85/2008.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR12054060","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"§ 122","id":"NOR40145058","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 122. (1) Wer Gegenstände herstellen oder gewinnen will, an deren Herstellung, Gewinnung, Wegbringung oder Verbrauch eine Abgabepflicht geknüpft ist, hat dies der Abgabenbehörde erster Instanz vor Eröffnung des Betriebes anzuzeigen.
+§ 122. (1) Wer Gegenstände herstellen oder gewinnen will, an deren Herstellung, Gewinnung, Wegbringung oder Verbrauch eine Abgabepflicht geknüpft ist, hat dies der Abgabenbehörde vor Eröffnung des Betriebes anzuzeigen.
 (2) Wer Erzeugnisse oder Waren, für die eine Abgabenbegünstigung unter einer Bedingung gewährt worden ist, in einer Weise verwenden will, die der Bedingung nicht entspricht, hat dies vorher der Abgabenbehörde anzuzeigen.
 
 ## § 123
@@ -1089,14 +1089,14 @@ Die gemäß den §§ 124 oder 125 zu führenden Bücher und Aufzeichnungen sowie
 (2) Auf Prüfungen, die nur den Zweck verfolgen, die Zahlungsfähigkeit eines Abgabepflichtigen und deren voraussichtliche Entwicklung festzustellen, finden die Bestimmungen des § 148 Abs. 3 und die §§ 149 und 150 keine Anwendung.
 
 ## § 148
-<!-- {"label":"§ 148","id":"NOR40047412","since":"2004-03-01","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 148","id":"NOR40145059","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 148. (1) Die von der Abgabenbehörde mit der Vornahme von Außenprüfungen beauftragten Organe haben sich zu Beginn der Amtshandlung unaufgefordert über ihre Person auszuweisen und den Auftrag der Abgabenbehörde auf Vornahme der Prüfung (Prüfungsauftrag) vorzuweisen.
 (2) Der Prüfungsauftrag hat den Gegenstand der vorzunehmenden Prüfung zu umschreiben. Soweit es sich nicht um eine unter § 147 Abs. 2 fallende Prüfung handelt, hat der Prüfungsauftrag die den Gegenstand der Prüfung bildenden Abgabenarten und Zeiträume zu bezeichnen.
 (3) Für einen Zeitraum, für den eine Außenprüfung bereits vorgenommen worden ist, darf ein neuerlicher Prüfungsauftrag ohne Zustimmung des Abgabepflichtigen nur erteilt werden
 - a) zur Prüfung von Abgabenarten, die in einem früheren Prüfungsauftrag nicht enthalten waren;
 - b) zur Prüfung, ob die Voraussetzungen für eine Wiederaufnahme des Verfahrens (§ 303) gegeben sind;
-- c) im Rechtsmittelverfahren im Auftrag (§ 279 Abs. 2) der Abgabenbehörde zweiter Instanz, jedoch nur zur Prüfung der Begründung des Rechtsmittels (§ 250 Abs. 1 lit. d) oder neuer Tatsachen und Beweise (§ 280).
+- c) im Beschwerdeverfahren auf Veranlassung (§ 269 Abs. 2) des Verwaltungsgerichtes, jedoch nur zur Prüfung der Begründung der Bescheidbeschwerde (§ 250 Abs. 1 lit. d) oder neuer Tatsachen und Beweise (§ 270).
 (4) Gegen den Prüfungsauftrag ist ein abgesondertes Rechtsmittel nicht zulässig.
 (5) Außenprüfungen sind dem Abgabepflichtigen oder seinem Bevollmächtigten tunlichst eine Woche vorher anzukündigen, sofern hiedurch der Prüfungszweck nicht vereitelt wird.
 
@@ -1447,15 +1447,16 @@ wenn an den Einkünften derselben Einkunftsart mehrere Personen beteiligt sind.
 § 199. Sind zur Entrichtung einer Abgabe mehrere Personen als Gesamtschuldner verpflichtet, so kann gegen sie ein einheitlicher Abgabenbescheid erlassen werden, und zwar auch dann, wenn nach dem zwischen ihnen bestehenden Rechtsverhältnis die Abgabe nicht von allen Gesamtschuldnern zu tragen ist.
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR12043974","since":"1986-01-01","amended_by":"BGBl. Nr. 557/1985"} -->
+<!-- {"label":"§ 200","id":"NOR40145067","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 200. (1) Die Abgabenbehörde kann die Abgabe vorläufig festsetzen, wenn nach den Ergebnissen des Ermittlungsverfahrens die Abgabepflicht zwar noch ungewiß, aber wahrscheinlich oder wenn der Umfang der Abgabepflicht noch ungewiß ist. Die Ersetzung eines vorläufigen durch einen anderen vorläufigen Bescheid ist im Fall der teilweisen Beseitigung der Ungewißheit zulässig.
 (2) Wenn die Ungewißheit (Abs. 1) beseitigt ist, ist die vorläufige Abgabenfestsetzung durch eine endgültige Festsetzung zu ersetzen. Gibt die Beseitigung der Ungewißheit zu einer Berichtigung der vorläufigen Festsetzung keinen Anlaß so ist ein Bescheid zu erlassen, der den vorläufigen zum endgültigen Abgabenbescheid erklärt.
 (3) Die Bestimmungen des Erbschafts- und Schenkungssteuerrechtes über die vorläufige Festsetzung der Erbschafts- und Schenkungssteuer bleiben unberührt.
 (4) Die Abs. 1 und 2 gelten sinngemäß für Bescheide, mit denen festgestellt wird, daß eine Veranlagung unterbleibt, oder die aussprechen, daß eine Abgabe nicht festgesetzt wird.
+(5) Die Erlassung gemäß Abs. 2 endgültiger oder endgültig erklärender Bescheide obliegt der Abgabenbehörde, die für die Erlassung des vorläufigen Bescheides zuständig war oder vor Übergang der Zuständigkeit als Folge einer Bescheidbeschwerde oder einer Säumnisbeschwerde (§ 284 Abs. 3) zuständig gewesen wäre. Ist die diesbezügliche Zuständigkeit auf eine andere Abgabenbehörde übergegangen, so obliegt die Erlassung des endgültigen oder endgültig erklärenden Bescheides der zuletzt zuständig gewordenen Abgabenbehörde.
 
 ## § 201
-<!-- {"label":"§ 201","id":"NOR40130706","since":"2012-01-01","amended_by":"BGBl. I Nr. 76/2011"} -->
+<!-- {"label":"§ 201","id":"NOR40149206","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
 
 § 201. (1) Ordnen die Abgabenvorschriften die Selbstberechnung einer Abgabe durch den Abgabepflichtigen an oder gestatten sie dies, so kann nach Maßgabe des Abs. 2 und muss nach Maßgabe des Abs. 3 auf Antrag des Abgabepflichtigen oder von Amts wegen eine erstmalige Festsetzung der Abgabe mit Abgabenbescheid erfolgen, wenn der Abgabepflichtige, obwohl er dazu verpflichtet ist, keinen selbst berechneten Betrag der Abgabenbehörde bekannt gibt oder wenn sich die bekanntgegebene Selbstberechnung als nicht richtig erweist.
 (2) Die Festsetzung kann erfolgen,
@@ -1495,7 +1496,7 @@ Liegen die Voraussetzungen für eine bescheidmäßige Festsetzung gemäß § 201
 (3) Obliegt einem abgabenrechtlich Haftungspflichtigen die Selbstberechnung und Abfuhr einbehaltener Steuerabzugsbeträge (§ 202), gilt Abs. 1 sinngemäß für die Endsumme des abzuführenden Betrages.
 
 ## § 205
-<!-- {"label":"§ 205","id":"NOR40145069","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 205","id":"NOR40145157","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **Anspruchszinsen**
 § 205. (1) Differenzbeträge an Einkommensteuer und Körperschaftsteuer, die sich aus Abgabenbescheiden unter Außerachtlassung von Anzahlungen (Abs. 3), nach Gegenüberstellung mit Vorauszahlungen oder mit der bisher festgesetzt gewesenen Abgabe ergeben, sind für den Zeitraum ab 1. Oktober des dem Jahr des Entstehens des Abgabenanspruchs folgenden Jahres bis zum Zeitpunkt der Bekanntgabe dieser Bescheide zu verzinsen (Anspruchszinsen). Dies gilt sinngemäß für Differenzbeträge aus
@@ -1509,13 +1510,14 @@ Liegen die Voraussetzungen für eine bescheidmäßige Festsetzung gemäß § 201
 (6) Auf Antrag des Abgabepflichtigen sind Anspruchszinsen insoweit herabzusetzen bzw. nicht festzusetzen, als der Differenzbetrag (Abs. 1) Folge eines rückwirkenden Ereignisses (§ 295a) ist und die Zinsen die Zeit vor Eintritt des Ereignisses betreffen.
 
 ## § 205a
-<!-- {"label":"§ 205a","id":"NOR40130707","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
+<!-- {"label":"§ 205a","id":"NOR40145070","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 205a. (1) Soweit eine bereits entrichtete Abgabenschuldigkeit, deren Höhe unmittelbar oder mittelbar von der Erledigung einer Berufung abhängt, als Folge der Berufung herabgesetzt wird, sind auf Antrag des Abgabepflichtigen Zinsen für den Zeitraum ab Entrichtung bis zur Bekanntgabe des die Abgabe herabsetzenden Bescheides festzusetzen (Berufungszinsen).
+**Beschwerdezinsen**
+§ 205a. (1) Soweit eine bereits entrichtete Abgabenschuldigkeit, deren Höhe unmittelbar oder mittelbar von der Erledigung einer Bescheidbeschwerde abhängt, herabgesetzt wird, sind auf Antrag des Abgabepflichtigen Zinsen für den Zeitraum ab Entrichtung bis zur Bekanntgabe des die Abgabe herabsetzenden Bescheides bzw. Erkenntnisses festzusetzen (Beschwerdezinsen).
 (2) Der Antrag (Abs. 1) hat zu enthalten:
-  - a) die Bezeichnung der Berufung, von deren Erledigung die Abgabenhöhe unmittelbar oder mittelbar abhängt;
-  - b) die Bezeichnung des Bescheides, mit dem die entrichtete Abgabenschuldigkeit herabgesetzt wurde;
-  - c) die für die Höhe der Bemessungsgrundlage der Zinsen maßgebenden Angaben.
+- a) die Bezeichnung der Bescheidbeschwerde, von deren Erledigung die Abgabenhöhe unmittelbar oder mittelbar abhängt;
+- b) die Bezeichnung des Bescheides bzw. Erkenntnisses, mit dem die entrichtete Abgabenschuldigkeit herabgesetzt wurde;
+- c) die für die Höhe der Bemessungsgrundlage der Zinsen maßgebenden Angaben.
 (3) Zinsen sind nur insoweit festzusetzen, als ein Bescheid in Punkten angefochten wird, in denen er von dem ihm zugrunde liegenden Anbringen abweicht oder ein Bescheid angefochten wird, dem kein Anbringen zugrunde liegt.
 (4) Die Zinsen betragen pro Jahr 2% über dem Basiszinssatz. Zinsen, die den Betrag von 50 Euro nicht erreichen, sind nicht festzusetzen.
 
@@ -1565,18 +1567,13 @@ Liegen die Voraussetzungen für eine bescheidmäßige Festsetzung gemäß § 201
 (4) Abweichend von Abs. 3 verjährt das Recht, eine gemäß § 200 Abs. 1 vorläufige Abgabenfestsetzung wegen der Beseitigung einer Ungewissheit im Sinn des § 200 Abs. 1 durch eine endgültige Festsetzung zu ersetzen, spätestens fünfzehn Jahre nach Entstehung des Abgabenanspruches.
 
 ## § 209a
-<!-- {"label":"§ 209a","id":"NOR40130710","since":"2011-09-01","amended_by":"BGBl. I Nr. 76/2011"} -->
+<!-- {"label":"§ 209a","id":"NOR40145072","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 209a. (1) Einer Abgabenfestsetzung, die in einer Berufungsentscheidung zu erfolgen hat, steht der Eintritt der Verjährung nicht entgegen.
-(2) Hängt eine Abgabenfestsetzung unmittelbar oder mittelbar von der Erledigung einer Berufung oder eines in Abgabenvorschriften vorgesehenen Antrages (§ 85) ab, so steht der Abgabenfestsetzung der Eintritt der Verjährung nicht entgegen, wenn die Berufung oder der Antrag vor diesem Zeitpunkt, wenn ein Antrag auf Aufhebung gemäß § 299 Abs. 1 vor Ablauf der Jahresfrist des § 302 Abs. 1 oder wenn ein Antrag auf Wiederaufnahme des Verfahrens rechtzeitig im Sinn des § 304 eingebracht wurde.
+§ 209a. (1) Einer Abgabenfestsetzung, die in einer Beschwerdevorentscheidung oder in einem Erkenntnis zu erfolgen hat, steht der Eintritt der Verjährung nicht entgegen.
+(2) Hängt eine Abgabenfestsetzung unmittelbar oder mittelbar von der Erledigung einer Beschwerde oder eines in Abgabenvorschriften vorgesehenen Antrages (§ 85) ab, so steht der Abgabenfestsetzung der Eintritt der Verjährung nicht entgegen, wenn die Beschwerde oder der Antrag vor diesem Zeitpunkt, wenn ein Antrag auf Aufhebung gemäß § 299 Abs. 1 vor Ablauf der Jahresfrist des § 302 Abs. 1 oder wenn ein Antrag auf Wiederaufnahme des Verfahrens rechtzeitig im Sinn des § 304 eingebracht wurde.
 (3) Sofern nicht Abs. 1 oder 2 anzuwenden ist, darf in einem an die Stelle eines früheren Bescheides tretenden Abgabenbescheid, soweit für einen Teil der festzusetzenden Abgabe bereits Verjährung eingetreten ist, vom früheren Bescheid nicht abgewichen werden.
 (4) Abgabenerklärungen gelten als Anträge im Sinn des Abs. 2, wenn die nach Eintritt der Verjährung vorzunehmende Abgabenfestsetzung zu einer Gutschrift führen würde.
-
-## § 209b
-<!-- {"label":"§ 209b","id":"NOR40104672","since":"2009-03-26"} -->
-
-§ 209b. Für Landes- und Gemeindeabgaben gilt Folgendes:
-Soweit die Verjährung der Festsetzung einer Abgabe in einem Bescheid nicht entgegenstehen würde, der durch die Aufsichtsbehörde in einer Entscheidung über eine Vorstellung (Art. 119a Abs. 5 Bundes-Verfassungsgesetz) aufgehoben wird, steht sie auch nicht der Festsetzung im den aufgehobenen Bescheid ersetzenden Bescheid entgegen; § 209a gilt sinngemäß.
+(5) Soweit die Verjährung der Festsetzung einer Abgabe in einem Erkenntnis (§ 279) nicht entgegenstehen würde, steht sie auch nicht der Abgabenfestsetzung in dem Bescheid der Abgabenbehörde entgegen, der den gemäß § 278 oder § 300 aufgehobenen Bescheid ersetzt, wenn dieser Bescheid binnen einem Jahr ab Bekanntgabe (§ 97) des aufhebenden Beschlusses bzw. innerhalb der Frist des § 300 Abs. 1 lit. b ergeht.
 
 ## § 210
 <!-- {"label":"§ 210","id":"NOR40013957","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -1611,31 +1608,32 @@ Soweit die Verjährung der Festsetzung einer Abgabe in einem Bescheid nicht entg
 (4) Die Entrichtung von Abgaben durch Hingabe von Wechseln ist unzulässig.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40062328","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 212","id":"NOR40145073","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 212. (1) Auf Ansuchen des Abgabepflichtigen kann die Abgabenbehörde für Abgaben, hinsichtlich derer ihm gegenüber auf Grund eines Rückstandsausweises (§ 229) Einbringungsmaßnahmen für den Fall des bereits erfolgten oder späteren Eintrittes aller Voraussetzungen hiezu in Betracht kommen, den Zeitpunkt der Entrichtung der Abgaben hinausschieben (Stundung) oder die Entrichtung in Raten bewilligen, wenn die sofortige oder die sofortige volle Entrichtung der Abgaben für den Abgabepflichtigen mit erheblichen Härten verbunden wäre und die Einbringlichkeit der Abgaben durch den Aufschub nicht gefährdet wird. Eine vom Ansuchen abweichende Bewilligung von Zahlungserleichterungen kann sich auch auf Abgaben, deren Gebarung mit jener der den Gegenstand des Ansuchens bildenden Abgaben zusammengefaßt verbucht wird (§ 213), erstrecken.
 (2) Für Abgabenschuldigkeiten, die den Betrag von insgesamt 750 Euro übersteigen, sind,
 - a) solange auf Grund eines Ansuchens um Zahlungserleichterungen, über das noch nicht entschieden wurde, Einbringungsmaßnahmen weder eingeleitet noch fortgesetzt werden dürfen (§ 230 Abs. 3) oder
 - b) soweit infolge einer gemäß Abs. 1 erteilten Bewilligung von Zahlungserleichterungen ein Zahlungsaufschub eintritt,
-Stundungszinsen in Höhe von viereinhalb Prozent über dem jeweils geltenden Basiszinssatz pro Jahr zu entrichten; Stundungszinsen, die den Betrag von 50 Euro nicht erreichen, sind nicht festzusetzen. Im Fall eines Terminverlustes gilt der Zahlungsaufschub im Sinn dieser Bestimmung erst im Zeitpunkt der Ausstellung des Rückstandsausweises (§ 229) als beendet. Im Fall der nachträglichen Herabsetzung einer Abgabenschuld hat auf Antrag des Abgabepflichtigen die Berechnung der Stundungszinsen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen.
-(3) Wird die Bewilligung einer Zahlungserleichterung durch Abänderung oder Zurücknahme des Bescheides widerrufen (§ 294), so steht dem Abgabepflichtigen für die Entrichtung des noch aushaftenden Abgabenbetrages eine Nachfrist von einem Monat ab Bekanntgabe des Widerrufsbescheides zu. Soweit einem vor Ablauf der für die Entrichtung einer Abgabe zur Verfügung stehenden Frist oder während der Dauer eines diese Abgabe betreffenden Zahlungsaufschubes im Sinn des § 212 Abs. 2 zweiter Satz eingebrachten Ansuchen um Zahlungserleichterungen nicht stattgegeben wird, steht dem Abgabepflichtigen für die Entrichtung eine Nachfrist von einem Monat ab Bekanntgabe des das Ansuchen erledigenden Bescheides zu. Dies gilt - abgesehen von Fällen des Abs. 4 - nicht für innerhalb der Nachfristen des ersten oder zweiten Satzes eingebrachte Ansuchen um Zahlungserleichterungen.
-(4) Die für Ansuchen um Zahlungserleichterungen geltenden Vorschriften sind auf Berufungen gegen die Abweisung derartiger Ansuchen und auf solche Berufungen betreffende Vorlageanträge (§ 276 Abs. 2) sinngemäß anzuwenden.
+Stundungszinsen in Höhe von viereinhalb Prozent über dem jeweils geltenden Basiszinssatz pro Jahr zu entrichten; Stundungszinsen, die den Betrag von 50 Euro nicht erreichen, sind nicht festzusetzen. Im Fall eines Terminverlustes gilt der Zahlungsaufschub im Sinn dieser Bestimmung erst im Zeitpunkt der Ausstellung des Rückstandsausweises (§ 229) als beendet. Im Fall der nachträglichen Herabsetzung einer Abgabenschuld hat die Berechnung der Stundungszinsen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen.
+(3) Wird die Bewilligung einer Zahlungserleichterung durch Abänderung oder Zurücknahme des Bescheides widerrufen (§ 294), so steht dem Abgabepflichtigen für die Entrichtung des noch aushaftenden Abgabenbetrages eine Nachfrist von einem Monat ab Bekanntgabe des Widerrufsbescheides zu. Soweit einem vor Ablauf der für die Entrichtung einer Abgabe zur Verfügung stehenden Frist oder während der Dauer eines diese Abgabe betreffenden Zahlungsaufschubes im Sinn des § 212 Abs. 2 zweiter Satz eingebrachten Ansuchen um Zahlungserleichterungen nicht stattgegeben wird, steht dem Abgabepflichtigen für die Entrichtung eine Nachfrist von einem Monat ab Bekanntgabe des das Ansuchen erledigenden Bescheides zu. Dies gilt abgesehen von Fällen des Abs. 4 nicht für innerhalb der Nachfristen des ersten oder zweiten Satzes eingebrachte Ansuchen um Zahlungserleichterungen.
+(4) Die für Ansuchen um Zahlungserleichterungen geltenden Vorschriften sind auf Bescheidbeschwerden gegen die Abweisung derartiger Ansuchen und auf solche Beschwerden betreffende Vorlageanträge (§ 264) sinngemäß anzuwenden.
 
 ## § 212a
-<!-- {"label":"§ 212a","id":"NOR40062329","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 212a","id":"NOR40145074","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 212a. (1) Die Einhebung einer Abgabe, deren Höhe unmittelbar oder mittelbar von der Erledigung einer Berufung abhängt, ist auf Antrag des Abgabepflichtigen insoweit auszusetzen, als eine Nachforderung unmittelbar oder mittelbar auf einen Bescheid, der von einem Anbringen abweicht, oder auf einen Bescheid, dem kein Anbringen zugrunde liegt, zurückzuführen ist, höchstens jedoch im Ausmaß der sich bei einer dem Begehren des Abgabepflichtigen Rechnung tragenden Berufungserledigung ergebenden Herabsetzung der Abgabenschuld. Dies gilt sinngemäß, wenn mit einer Berufung die Inanspruchnahme für eine Abgabe angefochten wird.
+§ 212a. (1) Die Einhebung einer Abgabe, deren Höhe unmittelbar oder mittelbar von der Erledigung einer Bescheidbeschwerde abhängt, ist auf Antrag des Abgabepflichtigen von der Abgabenbehörde insoweit auszusetzen, als eine Nachforderung unmittelbar oder mittelbar auf einen Bescheid, der von einem Anbringen abweicht, oder auf einen Bescheid, dem kein Anbringen zugrunde liegt, zurückzuführen ist, höchstens jedoch im Ausmaß der sich bei einer dem Begehren des Abgabepflichtigen Rechnung tragenden Beschwerdeerledigung ergebenden Herabsetzung der Abgabenschuld. Dies gilt sinngemäß, wenn mit einer Bescheidbeschwerde die Inanspruchnahme für eine Abgabe angefochten wird.
 (2) Die Aussetzung der Einhebung ist nicht zu bewilligen,
-- a) insoweit die Berufung nach Lage des Falles wenig erfolgversprechend erscheint, oder
-- b) insoweit mit der Berufung ein Bescheid in Punkten angefochten wird, in denen er nicht von einem Anbringen des Abgabepflichtigen abweicht, oder
+- a) soweit die Beschwerde nach Lage des Falles wenig erfolgversprechend erscheint, oder
+- b) soweit mit der Bescheidbeschwerde ein Bescheid in Punkten angefochten wird, in denen er nicht von einem Anbringen des Abgabepflichtigen abweicht, oder
 - c) wenn das Verhalten des Abgabepflichtigen auf eine Gefährdung der Einbringlichkeit der Abgabe gerichtet ist.
-(3) Anträge auf Aussetzung der Einhebung können bis zur Entscheidung über die Berufung (Abs. 1) gestellt werden. Sie sind zurückzuweisen, wenn sie nicht die Darstellung der Ermittlung des gemäß Abs. 1 für die Aussetzung in Betracht kommenden Abgabenbetrages enthalten. Weicht der vom Abgabepflichtigen ermittelte Abgabenbetrag von dem sich aus Abs. 1 ergebenden nicht wesentlich ab, so steht dies der Bewilligung der Aussetzung im beantragten Ausmaß nicht entgegen.
-(4) Die für Anträge auf Aussetzung der Einhebung geltenden Vorschriften sind auf Berufungen gegen die Abweisung derartiger Anträge und auf solche Berufungen betreffende Vorlageanträge (§ 276 Abs. 2) sinngemäß anzuwenden.
-(5) Die Wirkung einer Aussetzung der Einhebung besteht in einem Zahlungsaufschub. Dieser endet mit Ablauf der Aussetzung oder ihrem Widerruf (§ 294). Der Ablauf der Aussetzung ist anläßlich einer über die Berufung (Abs. 1) ergehenden
-- a) Berufungsvorentscheidung oder
-- b) Berufungsentscheidung oder
-- c) anderen das Berufungsverfahren abschließenden Erledigung zu verfügen. Die Verfügung des Ablaufes anläßlich des Ergehens einer Berufungsvorentscheidung schließt eine neuerliche Antragstellung im Fall der Einbringung eines Vorlageantrages (§ 276 Abs. 2) nicht aus.
-Wurden dem Abgabepflichtigen für einen Abgabenbetrag sowohl Zahlungserleichterungen als auch eine Aussetzung der Einhebung bewilligt, so tritt bis zum Ablauf der Aussetzung oder ihrem Widerruf der Zahlungsaufschub auf Grund der Aussetzung ein.
+(3) Anträge auf Aussetzung der Einhebung können bis zur Entscheidung über die Bescheidbeschwerde (Abs. 1) gestellt werden. Sie haben die Darstellung der Ermittlung des gemäß Abs. 1 für die Aussetzung in Betracht kommenden Abgabenbetrages zu enthalten. Weicht der vom Abgabepflichtigen ermittelte Abgabenbetrag von dem sich aus Abs. 1 ergebenden nicht wesentlich ab, so steht dies der Bewilligung der Aussetzung im beantragten Ausmaß nicht entgegen.
+(4) Die für Anträge auf Aussetzung der Einhebung geltenden Vorschriften sind auf Bescheidbeschwerden gegen die Abweisung derartiger Anträge und auf solche Beschwerden betreffende Vorlageanträge (§ 264) sinngemäß anzuwenden.
+(5) Die Wirkung einer Aussetzung der Einhebung besteht in einem Zahlungsaufschub. Dieser endet mit Ablauf der Aussetzung oder ihrem Widerruf (§ 294). Der Ablauf der Aussetzung ist anlässlich einer (eines) über die Beschwerde (Abs. 1) ergehenden
+- a) Beschwerdevorentscheidung (§ 262) oder
+- b) Erkenntnisses (§ 279) oder
+- c) anderen das Beschwerdeverfahren abschließenden Erledigung
+zu verfügen. Die Verfügung des Ablaufes anlässlich des Ergehens einer Beschwerdevorentscheidung schließt eine neuerliche Antragstellung im Fall der Einbringung eines Vorlageantrages nicht aus.
+Wurden dem Abgabepflichtigen für einen Abgabenbetrag sowohl Zahlungserleichterungen (§ 212) als auch eine Aussetzung der Einhebung bewilligt, so tritt bis zum Ablauf der Aussetzung oder ihrem Widerruf der Zahlungsaufschub auf Grund der Aussetzung ein.
 (6) Wurde eine Abgabenschuldigkeit durch die Verwendung von sonstigen Gutschriften (§ 213 Abs. 1) oder Guthaben (§ 215 Abs. 4) gänzlich oder teilweise getilgt, so sind, falls dies beantragt wurde, die getilgten Beträge in die Bewilligung der Aussetzung der Einhebung einzubeziehen, wenn die Tilgung
 - a) vor Fälligkeit der Abgabenschuldigkeit oder
 - b) vor Ablauf einer sonst für ihre Entrichtung gemäß § 210 Abs. 2 zustehenden Frist oder
@@ -1705,7 +1703,7 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des § 214 Abs. 4
 § 216. Mit Bescheid (Abrechnungsbescheid) ist über die Richtigkeit der Verbuchung der Gebarung (§ 213) sowie darüber, ob und inwieweit eine Zahlungsverpflichtung durch Erfüllung eines bestimmten Tilgungstatbestandes erloschen ist, auf Antrag des Abgabepflichtigen (§ 77) abzusprechen. Ein solcher Antrag ist nur innerhalb von fünf Jahren nach Ablauf des Jahres, in dem die betreffende Verbuchung erfolgt ist oder erfolgen hätte müssen, zulässig.
 
 ## § 217
-<!-- {"label":"§ 217","id":"NOR40115725","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
+<!-- {"label":"§ 217","id":"NOR40145076","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **2. Säumniszuschläge**
 § 217. (1) Wird eine Abgabe, ausgenommen Nebengebühren (§ 3 Abs. 2 lit. d), nicht spätestens am Fälligkeitstag entrichtet, so sind nach Maßgabe der folgenden Bestimmungen Säumniszuschläge zu entrichten.
@@ -1719,7 +1717,7 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des § 214 Abs. 4
 (5) Die Verpflichtung zur Entrichtung eines Säumniszuschlages gemäß Abs. 2 entsteht nicht, soweit die Säumnis nicht mehr als fünf Tage beträgt und der Abgabepflichtige innerhalb der letzten sechs Monate vor dem Eintritt der Säumnis alle Abgabenschuldigkeiten, hinsichtlich derer die Gebarung (§ 213) mit jener der nicht zeitgerecht entrichteten Abgabenschuldigkeit zusammengefasst verbucht wird, zeitgerecht entrichtet hat. In den Lauf der fünftägigen Frist sind Samstage, Sonntage, gesetzliche Feiertage, der Karfreitag und der 24. Dezember nicht einzurechnen; sie beginnt in den Fällen des § 211 Abs. 2 und 3 erst mit dem Ablauf der dort genannten Frist.
 (6) Wird vor dem Ende einer für die Entrichtung einer Abgabe zustehenden Frist ein Vollstreckungsbescheid (§ 230 Abs. 7) erlassen, so tritt die Verpflichtung zur Entrichtung des Säumniszuschlages gemäß Abs. 2 erst mit dem ungenützten Ablauf dieser Frist, spätestens jedoch einen Monat nach Erlassung des Vollstreckungsbescheides ein und beginnt erst ab diesem Zeitpunkt die Dreimonatsfrist des Abs. 3 erster Satz zu laufen.
 (7) Auf Antrag des Abgabepflichtigen sind Säumniszuschläge insoweit herabzusetzen bzw. nicht festzusetzen, als ihn an der Säumnis kein grobes Verschulden trifft, insbesondere insoweit bei nach Abgabenvorschriften selbst zu berechnenden Abgaben kein grobes Verschulden an der Unrichtigkeit der Selbstberechnung vorliegt.
-(8) Im Fall der nachträglichen Herabsetzung der Abgabenschuld hat auf Antrag des Abgabepflichtigen die Berechnung der Säumniszuschläge unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen; dies gilt sinngemäß
+(8) Im Fall der nachträglichen Herabsetzung der Abgabenschuld hat die Berechnung der Säumniszuschläge unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen; dies gilt sinngemäß
 - a) für bei Veranlagung durch Anrechnung von Vorauszahlungen entstehende Gutschriften und
 - b) für Nachforderungszinsen (§ 205), soweit nachträglich dieselbe Abgabe betreffende Gutschriftszinsen festgesetzt werden.
 (9) Im Fall der nachträglichen rückwirkenden Zuerkennung oder Verlängerung von Zahlungsfristen hat auf Antrag des Abgabepflichtigen die Berechnung der Säumniszuschläge unter rückwirkender Berücksichtigung der zuerkannten oder verlängerten Zahlungsfrist zu erfolgen.
@@ -1758,9 +1756,9 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des § 214 Abs. 4
 (3) Die erstmalige Geltendmachung eines Abgabenanspruches anläßlich der Erlassung eines Haftungsbescheides gemäß Abs. 1 ist nach Eintritt der Verjährung des Rechtes zur Festsetzung der Abgabe nicht mehr zulässig.
 
 ## § 225
-<!-- {"label":"§ 225","id":"NOR40047425","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 225","id":"NOR40145077","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 225. (1) Sachliche Haftungen, die nach Abgabenvorschriften an beweglichen Sachen bestehen, werden durch Erlassung eines die Beschlagnahme der haftenden Sachen aussprechenden Bescheides geltend gemacht. Die §§ 248, 249 Abs. 2 und 290 Abs. 2 gelten sinngemäß.
+§ 225. (1) Sachliche Haftungen, die nach Abgabenvorschriften an beweglichen Sachen bestehen, werden durch Erlassung eines die Beschlagnahme der haftenden Sachen aussprechenden Bescheides geltend gemacht. Die §§ 248, 249 Abs. 2 und § 281 Abs. 2 gelten sinngemäß.
 (2) In Abgabenvorschriften vorgesehene sachliche Haftungen unbeweglicher Sachen sind nach den Bestimmungen der Exekutionsordnung geltend zu machen.
 
 ## § 226
@@ -1872,7 +1870,7 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des § 214 Abs. 4
 (2) Wird die Entlassung aus der Gesamtschuld widerrufen (§ 294), so lebt der Abgabenanspruch gegen den bisher aus der Gesamtschuld entlassenen Schuldner (Abs. 1) wieder auf. Für die Zahlung, die auf Grund des Widerrufes zu leisten ist, ist eine Frist von einem Monat zu setzen.
 
 ## § 238
-<!-- {"label":"§ 238","id":"NOR40078650","since":"2006-06-27","amended_by":"BGBl. I Nr. 99/2006"} -->
+<!-- {"label":"§ 238","id":"NOR40145081","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **F. Verjährung fälliger Abgaben.**
 § 238. (1) Das Recht eine fällige Abgabe einzuheben und zwangsweise einzubringen, verjährt binnen fünf Jahren nach Ablauf des Kalenderjahres, in welchem die Abgabe fällig geworden ist, keinesfalls jedoch früher als das Recht zur Festsetzung der Abgabe.
@@ -1881,7 +1879,7 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des § 214 Abs. 4
 (3) Die Verjährung ist gehemmt, solange
 - a) die Einhebung oder zwangsweise Einbringung einer Abgabe innerhalb der letzten sechs Monate der Verjährungsfrist wegen höherer Gewalt nicht möglich ist, oder
 - b) die Einhebung einer Abgabe ausgesetzt ist, oder
-- c) einer Beschwerde gemäß § 30 Verwaltungsgerichtshofgesetz 1985 oder § 85 Verfassungsgerichtshofgesetz 1953 aufschiebende Wirkung zuerkannt ist.
+- c) einer Revision gemäß § 30 des Verwaltungsgerichtshofgesetzes 1985 – VwGG, BGBl. Nr. 10/1985, oder einer Beschwerde gemäß § 85 des Verfassungsgerichtshofgesetzes – VfGG, BGBl. Nr. 85/1953, aufschiebende Wirkung zuerkannt ist.
 (4) Wenn fällige Abgaben durch Handpfand gesichert sind, findet § 1483 ABGB. sinngemäß Anwendung. Sind sie durch bücherliche Eintragung gesichert, so kann innerhalb von dreißig Jahren nach erfolgter Eintragung gegen die Geltendmachung der durch das Pfandrecht gesicherten Forderung die seither eingetretene Verjährung der Abgabe nicht eingewendet werden.
 (5) Wird ein Bescheid, mit dem eine Abgabenschuldigkeit gelöscht (§ 235) oder nachgesehen (§ 236) wird, innerhalb von drei Jahren ab seiner Bekanntgabe (§ 97) abgeändert oder aufgehoben, so lebt dadurch der Abgabenanspruch wieder auf und beginnt die Verjährungsfrist mit der Bekanntgabe des Abänderungs- oder Aufhebungsbescheides neu zu laufen.
 (6) Die Abs. 1 bis 5 gelten auch für die Einhebung und zwangsweise Einbringung der im § 207 Abs. 4 bezeichneten gegen Abgabepflichtige gerichteten Ansprüche.
@@ -1934,338 +1932,446 @@ Der Antrag kann bis zum Ablauf des fünften Kalenderjahres, das auf das Jahr der
 (2) Für Landes- und Gemeindeabgaben gilt Folgendes: Guthaben (§ 215) unter fünf Euro sind nicht zurückzuzahlen. Dies gilt sinngemäß für Rückzahlungen gemäß § 240 Abs. 3 und § 241.
 
 ## § 243
-<!-- {"label":"§ 243","id":"NOR40032009","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 243","id":"NOR40145082","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-7. ABSCHNITT Rechtsschutz.
-A. Ordentliche Rechtsmittel.
-**1. Berufung.**
-§ 243. Gegen Bescheide, die Abgabenbehörden in erster Instanz erlassen, sind Berufungen zulässig, soweit in Abgabenvorschriften nicht anderes bestimmt ist.
+**7. ABSCHNITT**
+**Rechtsschutz.**
+**A. Ordentliche Rechtsmittel.**
+**1. Beschwerden an Verwaltungsgerichte**
+§ 243. Gegen Bescheide, die Abgabenbehörden erlassen, sind Beschwerden (Bescheidbeschwerden) an die Verwaltungsgerichte zulässig, soweit in Abgabenvorschriften nicht anderes bestimmt ist.
 
 ## § 244
-<!-- {"label":"§ 244","id":"NOR12044020","since":"1962-01-01"} -->
+<!-- {"label":"§ 244","id":"NOR40145083","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 244. Gegen nur das Verfahren betreffende Verfügungen ist ein abgesondertes Rechtsmittel nicht zulässig. Sie können erst in der Berufung gegen den die Angelegenheit abschließenden Bescheid angefochten werden.
+§ 244. Gegen nur das Verfahren betreffende Verfügungen ist ein abgesondertes Rechtsmittel nicht zulässig. Diese können erst in der Bescheidbeschwerde gegen den die Angelegenheit abschließenden Bescheid angefochten werden.
 
 ## § 245
-<!-- {"label":"§ 245","id":"NOR12054074","since":"1994-08-27","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"§ 245","id":"NOR40145084","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-**2. Einbringung.**
-§ 245. (1) Die Berufungsfrist beträgt einen Monat. Enthält ein Bescheid die Ankündigung, daß noch eine Begründung zum Bescheid ergehen wird, so wird die Berufungsfrist nicht vor Bekanntgabe der fehlenden Begründung oder der Mitteilung, daß die Ankündigung als gegenstandslos zu betrachten ist, in Lauf gesetzt.
-(2) Durch einen Antrag auf Mitteilung der einem Bescheid ganz oder teilweise fehlenden Begründung (§ 93 Abs. 3 lit. a) wird der Lauf der Berufungsfrist gehemmt.
-(3) Die Berufungsfrist kann aus berücksichtigungswürdigen Gründen, erforderlichenfalls auch wiederholt, verlängert werden. Durch einen Antrag auf Fristverlängerung wird der Lauf der Berufungsfrist gehemmt.
-(4) Die Hemmung des Fristenlaufes beginnt mit dem Tag der Einbringung des Antrages (Abs. 2 oder 3) und endet mit dem Tag, an dem die Mitteilung (Abs. 2) oder die Entscheidung (Abs. 3) über den Antrag dem Antragsteller zugestellt wird. In den Fällen des Abs. 3 kann jedoch die Hemmung nicht dazu führen, daß die Berufungsfrist erst nach dem Zeitpunkt, bis zu dem letztmals ihre Verlängerung beantragt wurde, abläuft.
+**2. Einbringung der Beschwerde**
+§ 245. (1) Die Beschwerdefrist beträgt einen Monat. Enthält ein Bescheid die Ankündigung, dass noch eine Begründung zum Bescheid ergehen wird, so wird die Beschwerdefrist nicht vor Bekanntgabe der fehlenden Begründung oder der Mitteilung, dass die Ankündigung als gegenstandslos zu betrachten ist, in Lauf gesetzt. Dies gilt sinngemäß, wenn ein Bescheid auf einen Bericht (§ 150) verweist.
+(2) Durch einen Antrag auf Mitteilung der einem Bescheid ganz oder teilweise fehlenden Begründung (§ 93 Abs. 3 lit. a) wird der Lauf der Beschwerdefrist gehemmt.
+(3) Die Beschwerdefrist ist auf Antrag von der Abgabenbehörde aus berücksichtigungswürdigen Gründen, erforderlichenfalls auch wiederholt, zu verlängern. Durch einen Antrag auf Fristverlängerung wird der Lauf der Beschwerdefrist gehemmt.
+(4) Die Hemmung des Fristenlaufes beginnt mit dem Tag der Einbringung des Antrages (Abs. 2 oder 3) und endet mit dem Tag, an dem die Mitteilung (Abs. 2) oder die Entscheidung (Abs. 3) über den Antrag dem Antragsteller zugestellt wird. In den Fällen des Abs. 3 kann jedoch die Hemmung nicht dazu führen, dass die Beschwerdefrist erst nach dem Zeitpunkt, bis zu dem letztmals ihre Verlängerung beantragt wurde, abläuft.
+(5) Abs. 3 und 4 gelten sinngemäß für Anträge auf Verlängerung der Frist des § 85 Abs. 2 bei Mängeln von Beschwerden.
 
 ## § 246
-<!-- {"label":"§ 246","id":"NOR40104686","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 246","id":"NOR40145085","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 246. (1) Zur Einbringung einer Berufung ist jeder befugt, an den der den Gegenstand der Anfechtung bildende Bescheid ergangen ist.
-(2) Zur Einbringung einer Berufung gegen Feststellungsbescheide und Grundsteuermeßbescheide ist ferner jeder befugt, gegen den diese Bescheide gemäß § 191 Abs. 3, 4 und 5, und gemäß § 194 Abs. 5 wirken.
+§ 246. (1) Zur Einbringung einer Bescheidbeschwerde ist jeder befugt, an den der den Gegenstand der Anfechtung bildende Bescheid ergangen ist.
+(2) Zur Einbringung einer Bescheidbeschwerde gegen Feststellungsbescheide und Grundsteuermessbescheide ist ferner jeder befugt, gegen den diese Bescheide gemäß § 191 Abs. 3, 4 und 5 und gemäß § 194 Abs. 5 wirken.
 
 ## § 248
-<!-- {"label":"§ 248","id":"NOR12044023","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 248","id":"NOR40145086","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 248. Der nach Abgabenvorschriften Haftungspflichtige kann unbeschadet der Einbringung einer Berufung gegen seine Heranziehung zur Haftung (Haftungsbescheid, § 224, Abs. 1) innerhalb der für die Einbringung der Berufung gegen den Haftungsbescheid offenstehenden Frist auch gegen den Bescheid über den Abgabenanspruch berufen. Beantragt der Haftungspflichtige die Mitteilung des ihm noch nicht zur Kenntnis gebrachten Abgabenanspruches, so gilt § 245 Abs. 2 und 4 sinngemäß.
+§ 248. Der nach Abgabenvorschriften Haftungspflichtige kann unbeschadet der Einbringung einer Bescheidbeschwerde gegen seine Heranziehung zur Haftung (Haftungsbescheid, § 224 Abs. 1) innerhalb der für die Einbringung der Bescheidbeschwerde gegen den Haftungsbescheid offenstehenden Frist auch gegen den Bescheid über den Abgabenanspruch Bescheidbeschwerde einbringen. Beantragt der Haftungspflichtige die Mitteilung des ihm noch nicht zur Kenntnis gebrachten Abgabenanspruches, so gilt § 245 Abs. 2, 4 und 5 sinngemäß.
 
 ## § 249
-<!-- {"label":"§ 249","id":"NOR40133331","since":"2011-12-08","amended_by":"BGBl. I Nr. 112/2011"} -->
+<!-- {"label":"§ 249","id":"NOR40145087","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 249. (1) Die Berufung ist bei der Abgabenbehörde einzubringen, die den angefochtenen Bescheid erlassen hat. Die Berufung kann im Fall einer Änderung der Zuständigkeit jedoch auch bei der neu zuständigen Abgabenbehörde eingebracht werden. Wird eine Berufung innerhalb der Frist gemäß § 245 bei der Abgabenbehörde zweiter Instanz eingebracht, so gilt dies als rechtzeitige Einbringung; die Abgabenbehörde zweiter Instanz hat die bei ihr eingebrachte Berufung unverzüglich an die Abgabenbehörde erster Instanz weiterzuleiten.
-(2) In den Fällen des § 248 kann die Berufung gegen den Bescheid über den Abgabenanspruch auch bei der Abgabenbehörde eingebracht werden, die den Haftungsbescheid erlassen hat.
+§ 249. (1) Die Bescheidbeschwerde ist bei der Abgabenbehörde einzubringen, die den angefochtenen Bescheid erlassen hat. Die Bescheidbeschwerde kann im Fall einer Änderung der Zuständigkeit jedoch auch bei der neu zuständigen Abgabenbehörde eingebracht werden. Wird eine Bescheidbeschwerde innerhalb der Frist gemäß § 245 beim Verwaltungsgericht eingebracht, so gilt dies als rechtzeitige Einbringung; das Verwaltungsgericht hat die bei ihr eingebrachte Bescheidbeschwerde unverzüglich an die Abgabenbehörde weiterzuleiten.
+(2) In den Fällen des § 248 kann die Bescheidbeschwerde gegen den Bescheid über den Abgabenanspruch auch bei der Abgabenbehörde eingebracht werden, die den Haftungsbescheid erlassen hat.
 
 ## § 250
-<!-- {"label":"§ 250","id":"NOR12044025","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 250","id":"NOR40145088","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-**3. Inhalt und Wirkung.**
-§ 250. (1) Die Berufung muß enthalten:
+**3. Inhalt und Wirkung der Beschwerde**
+§ 250. (1) Die Bescheidbeschwerde hat zu enthalten:
 - a) die Bezeichnung des Bescheides, gegen den sie sich richtet;
 - b) die Erklärung, in welchen Punkten der Bescheid angefochten wird;
 - c) die Erklärung, welche Änderungen beantragt werden;
 - d) eine Begründung.
-(2) Wird mit der Berufung die Einreihung einer Ware in den Zolltarif angefochten, so sind der Berufung Muster, Abbildungen oder Beschreibungen, aus denen die für die Einreihung maßgeblichen Merkmale der Ware hervorgehen, beizugeben. Ferner ist nachzuweisen, daß die den Gegenstand des angefochtenen Bescheides bildende Ware mit diesen Mustern, Abbildungen oder Beschreibungen übereinstimmt.
+(2) Wird mit Bescheidbeschwerde die Einreihung einer Ware in den Zolltarif angefochten, so sind der Bescheidbeschwerde Muster, Abbildungen oder Beschreibungen, aus denen die für die Einreihung maßgeblichen Merkmale der Ware hervorgehen, beizugeben. Ferner ist nachzuweisen, dass die den Gegenstand des angefochtenen Bescheides bildende Ware mit diesen Mustern, Abbildungen oder Beschreibungen übereinstimmt.
 
 ## § 251
-<!-- {"label":"§ 251","id":"NOR12044026","since":"1962-01-01"} -->
+<!-- {"label":"§ 251","id":"NOR40145089","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 251. Bescheide, die an die Stelle eines früheren Bescheides treten, sind in vollem Umfang anfechtbar. Das gleiche gilt für endgültige Bescheide, die an die Stelle eines vorläufigen Bescheides (§ 200) treten und für Bescheide, die einen vorläufigen zum endgültigen Bescheid erklären.
+§ 251. Bescheide, die an die Stelle eines früheren Bescheides treten, sind in vollem Umfang mit Bescheidbeschwerde anfechtbar. Das gleiche gilt für endgültige Bescheide, die an die Stelle eines vorläufigen Bescheides (§ 200) treten und für Bescheide, die einen vorläufigen zum endgültigen Bescheid erklären.
 
 ## § 252
-<!-- {"label":"§ 252","id":"NOR40032010","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 252","id":"NOR40145090","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 252. (1) Liegen einem Bescheid Entscheidungen zugrunde, die in einem Feststellungsbescheid getroffen worden sind, so kann der Bescheid nicht mit der Begründung angefochten werden, daß die im Feststellungsbescheid getroffenen Entscheidungen unzutreffend sind.
-(2) Liegen einem Bescheid Entscheidungen zugrunde, die in einem Abgaben-, Meß-, Zerlegungs- oder Zuteilungsbescheid getroffen worden sind, so gilt Abs. 1 sinngemäß.
-(3) Ist ein Bescheid gemäß § 295 Abs. 3 geändert oder aufgehoben worden, so kann der ändernde oder aufhebende Bescheid nicht mit der Begründung angefochten werden, daß die in dem zur Änderung oder Aufhebung Anlaß gebenden Bescheid getroffenen Entscheidungen unzutreffend sind.
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 97/2002)
+§ 252. (1) Liegen einem Bescheid Entscheidungen zugrunde, die in einem Feststellungsbescheid getroffen worden sind, so kann der Bescheid nicht mit der Begründung angefochten werden, dass die im Feststellungsbescheid getroffenen Entscheidungen unzutreffend sind.
+(2) Liegen einem Bescheid Entscheidungen zugrunde, die in einem Abgaben-, Mess-, Zerlegungs- oder Zuteilungsbescheid getroffen worden sind, so gilt Abs. 1 sinngemäß.
+(3) Ist ein Bescheid gemäß § 295 Abs. 3 geändert oder aufgehoben worden, so kann der ändernde oder aufhebende Bescheid nicht mit der Begründung angefochten werden, dass die in dem zur Änderung oder Aufhebung Anlass gebenden Bescheid getroffenen Entscheidungen unzutreffend sind.
+
+## § 253
+<!-- {"label":"§ 253","id":"NOR40145147","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+
+§ 253. Tritt ein Bescheid an die Stelle eines mit Bescheidbeschwerde angefochtenen Bescheides, so gilt die Bescheidbeschwerde auch als gegen den späteren Bescheid gerichtet. Dies gilt auch dann, wenn der frühere Bescheid einen kürzeren Zeitraum als der ihn ersetzende Bescheid umfasst.
 
 ## § 254
-<!-- {"label":"§ 254","id":"NOR12043715","since":"1987-12-01","amended_by":"BGBl. Nr. 312/1987"} -->
+<!-- {"label":"§ 254","id":"NOR40145091","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 254. Durch Einbringung einer Berufung wird die Wirksamkeit des angefochtenen Bescheides nicht gehemmt, insbesondere die Einhebung und zwangsweise Einbringung einer Abgabe nicht aufgehalten.
+§ 254. Durch Einbringung einer Bescheidbeschwerde wird die Wirksamkeit des angefochtenen Bescheides nicht gehemmt, insbesondere die Einhebung und zwangsweise Einbringung einer Abgabe nicht aufgehalten.
 
 ## § 255
-<!-- {"label":"§ 255","id":"NOR12044030","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 255","id":"NOR40145092","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-**4. Verzicht und Zurücknahme.**
-§ 255. (1) Auf die Einbringung einer Berufung kann verzichtet werden. Der Verzicht ist schriftlich oder zur Niederschrift (§ 87) zu erklären.
-(2) Vor Erlassung eines Bescheides kann ein Verzicht rechtswirksam nur abgegeben werden, wenn aus der Verzichtserklärung (Niederschrift) hervorgeht, daß dem Verzichtenden im Zeitpunkt ihrer Abgabe der Inhalt des zu erwartenden Bescheides, bei Abgabenbescheiden die Grundlagen der Abgabenfestsetzung, die Höhe der Abgabe und die Abweichungen von den bisherigen Festsetzungen, bekannt waren. Eine Abschrift der Niederschrift ist dem Abgabepflichtigen auszufolgen.
-(3) Eine trotz Verzicht eingebrachte Berufung ist unzulässig (§ 273). Die Möglichkeit, den Bescheid hinsichtlich der Fälligkeit einer festgesetzten Abgabe anzufechten, bleibt unberührt.
+**4. Verzicht auf Beschwerde**
+§ 255. (1) Auf die Einbringung einer Bescheidbeschwerde kann verzichtet werden. Der Verzicht ist schriftlich oder mündlich zu erklären.
+(2) Vor Erlassung eines Bescheides kann ein Verzicht rechtswirksam nur abgegeben werden, wenn aus der Verzichtserklärung (Niederschrift) hervorgeht, dass dem Verzichtenden im Zeitpunkt ihrer Abgabe der Inhalt des zu erwartenden Bescheides, bei Abgabenbescheiden die Grundlagen der Abgabenfestsetzung, die Höhe der Abgabe und die Abweichungen von den bisherigen Festsetzungen, bekannt waren. Eine Abschrift der Niederschrift ist dem Abgabepflichtigen auszufolgen.
+(3) Eine trotz Verzicht eingebrachte Bescheidbeschwerde ist unzulässig (§ 260). Die Möglichkeit, den Bescheid hinsichtlich der Fälligkeit einer festgesetzten Abgabe anzufechten, bleibt unberührt.
 
 ## § 256
-<!-- {"label":"§ 256","id":"NOR40032011","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 256","id":"NOR40145093","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 256. (1) Berufungen können bis zur Bekanntgabe (§ 97) der Entscheidung über die Berufung zurückgenommen werden. Die Zurücknahme ist schriftlich oder zur Niederschrift (§ 87) zu erklären.
-(2) Wurden Beitrittserklärungen abgegeben, ist die Zurücknahme der Berufung nur wirksam, wenn ihr alle zustimmen, die der Berufung beigetreten sind.
-(3) Wurde eine Berufung zurückgenommen (Abs. 1), so hat die Abgabenbehörde die Berufung mit Bescheid als gegenstandslos zu erklären.
+**5. Zurücknahme der Beschwerde**
+§ 256. (1) Beschwerden können bis zur Bekanntgabe (§ 97) der Entscheidung über die Beschwerde zurückgenommen werden. Die Zurücknahme ist schriftlich oder mündlich zu erklären.
+(2) Wurden Beitrittserklärungen abgegeben, so ist die Zurücknahme der Bescheidbeschwerde nur wirksam, wenn ihr alle zustimmen, die der Beschwerde beigetreten sind.
+(3) Wurde eine Beschwerde zurückgenommen (Abs. 1), so ist sie mit Beschwerdevorentscheidung (§ 262) oder mit Beschluss (§ 278) als gegenstandslos zu erklären.
 
 ## § 257
-<!-- {"label":"§ 257","id":"NOR12044032","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 257","id":"NOR40145094","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-**5. Beitritt zur Berufung.**
-§ 257. (1) Einer Berufung, über die noch nicht rechtskräftig entschieden ist, kann beitreten, wer nach Abgabenvorschriften für die den Gegenstand des angefochtenen Bescheides bildende Abgabe als Gesamtschuldner oder als Haftungspflichtiger (§ 224 Abs. 1) in Betracht kommt.
-(2) Wer einer Berufung beigetreten ist, kann die gleichen Rechte geltend machen, die dem Berufungswerber zustehen.
+**6. Beitritt zur Beschwerde**
+§ 257. (1) Einer Bescheidbeschwerde, über die noch nicht rechtskräftig entschieden wurde, kann beitreten, wer nach Abgabenvorschriften für die den Gegenstand des angefochtenen Bescheides bildende Abgabe als Gesamtschuldner oder als Haftungspflichtiger in Betracht kommt.
+(2) Wer einer Bescheidbeschwerde beigetreten ist, kann die gleichen Rechte geltend machen, die dem Beschwerdeführer zustehen.
 
 ## § 258
-<!-- {"label":"§ 258","id":"NOR40043940","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 258","id":"NOR40145095","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 258. (1) Der Beitritt ist bei der Abgabenbehörde, die den angefochtenen Bescheid erlassen hat, schriftlich zu erklären. Die Abgabenbehörde hat die Beitrittserklärung der Vorlage der Berufung (§ 276 Abs. 6) anzuschließen oder, falls diese schon vorgelegt ist, nachträglich vorzulegen.
-(2) Die im Abs. 1 bezeichnete Abgabenbehörde hat eine Beitrittserklärung durch Bescheid zurückzuweisen,
-- a) wenn im Zeitpunkt des Einlangens der Beitrittserklärung die Entscheidung über die Berufung bereits rechtskräftig ist,
-- b) wenn sie von jemandem abgegeben wurde, der zum Beitritt nicht befugt ist. In diesem Fall darf die Berufungsentscheidung erst nach Rechtskraft des Zurückweisungsbescheides ergehen.
+§ 258. (1) Der Beitritt ist bei der Abgabenbehörde, die den angefochtenen Bescheid erlassen hat, schriftlich oder mündlich zu erklären.
+(2) Die Abgabenbehörde (Abs. 1) hat eine Beitrittserklärung durch Bescheid zurückzuweisen,
+- a) wenn im Zeitpunkt des Einlangens der Beitrittserklärung die Entscheidung über die Bescheidbeschwerde bereits rechtskräftig ist,
+- b) wenn sie von jemandem abgegeben wurde, der zum Beitritt nicht befugt ist. In diesem Fall darf das Erkenntnis (§ 279) erst nach Rechtskraft des Zurückweisungsbescheides ergehen.
 
 ## § 259
-<!-- {"label":"§ 259","id":"NOR12044034","since":"1962-01-01"} -->
+<!-- {"label":"§ 259","id":"NOR40145096","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 259. (1) Einer Berufung gegen einen Zerlegungs- oder Zuteilungsbescheid (§§ 196 und 197) können die im § 78 Abs. 2 lit. b bezeichneten Körperschaften und der Abgabepflichtige beitreten.
-(2) Die Körperschaften (Abs. 1), deren Interessen durch das Berufungsbegehren berührt werden, und der Abgabepflichtige sind vom Finanzamt von der Einbringung der Berufung unter Hinweis auf die Möglichkeit des Beitrittes (Abs. 1) in Kenntnis zu setzen.
-(3) Das Berufungsverfahren ist ohne Teilnahme der Beitrittsberechtigten fortzusetzen, wenn deren Beitrittserklärung nicht innerhalb eines Monates nach Zustellung der Mitteilung (Abs. 2) abgegeben wird.
+§ 259. (1) Einer Bescheidbeschwerde gegen einen Zerlegungs- oder Zuteilungsbescheid (§§ 196 und 197) können die im § 78 Abs. 2 lit. b bezeichneten Körperschaften und der Abgabepflichtige beitreten.
+(2) Die Körperschaften (Abs. 1), deren Interessen durch das Beschwerdebegehren berührt werden, und der Abgabepflichtige sind vom Finanzamt von der Einbringung der Bescheidbeschwerde unter Hinweis auf die Möglichkeit des Beitrittes (Abs. 1) in Kenntnis zu setzen.
+(3) Das Beschwerdeverfahren ist ohne Teilnahme der Beitrittsberechtigten fortzusetzen, wenn deren Beitrittserklärung nicht innerhalb eines Monates nach Zustellung der Mitteilung (Abs. 2) abgegeben wird.
 
 ## § 260
-<!-- {"label":"§ 260","id":"NOR40032013","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 260","id":"NOR40145097","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-**6.Entscheidungsbefugnis.**
-**a)Allgemeine Bestimmungen.**
-§ 260. Über Berufungen gegen von Finanzämtern oder von Finanzlandesdirektionen erlassene Bescheide hat der unabhängige Finanzsenat (§ 1 UFSG) als Abgabenbehörde zweiter Instanz durch Berufungssenate zu entscheiden, soweit nicht anderes bestimmt ist.
+**7. Zurückweisung der Beschwerde**
+§ 260. (1) Die Bescheidbeschwerde ist mit Beschwerdevorentscheidung (§ 262) oder mit Beschluss (§ 278) zurückzuweisen, wenn sie
+- a) nicht zulässig ist oder
+- b) nicht fristgerecht eingebracht wurde.
+(2) Eine Bescheidbeschwerde darf nicht deshalb als unzulässig zurückgewiesen werden, weil sie vor Beginn der Beschwerdefrist eingebracht wurde.
+
+## § 261
+<!-- {"label":"§ 261","id":"NOR40145148","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+
+**8. Gegenstandsloserklärung der Beschwerde**
+§ 261. (1) Die Bescheidbeschwerde ist mit Beschwerdevorentscheidung (§ 262) oder mit Beschluss (§ 278) als gegenstandslos zu erklären, wenn dem Beschwerdebegehren Rechnung getragen wird
+- a) in einem an die Stelle des angefochtenen Bescheides tretenden Bescheid oder
+- b) in einem den angefochtenen Bescheid abändernden oder aufhebenden Bescheid.
+(2) Wird einer Bescheidbeschwerde gegen einen gemäß § 299 Abs. 1 aufhebenden Bescheid oder gegen einen die Wiederaufnahme des Verfahrens bewilligenden oder verfügenden Bescheid (§ 307 Abs. 1) entsprochen, so ist eine gegen den den aufgehobenen Bescheid ersetzenden Bescheid (§ 299 Abs. 2) oder eine gegen die Sachentscheidung (§ 307 Abs. 1) gerichtete Bescheidbeschwerde mit Beschwerdevorentscheidung (§ 262) oder mit Beschluss (§ 278) als gegenstandslos zu erklären.
+
+## § 262
+<!-- {"label":"§ 262","id":"NOR40145149","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+
+**9. Beschwerdevorentscheidung**
+§ 262. (1) Über Bescheidbeschwerden ist nach Durchführung der etwa noch erforderlichen Ermittlungen von der Abgabenbehörde, die den angefochtenen Bescheid erlassen hat, mit als Beschwerdevorentscheidung zu bezeichnendem Bescheid abzusprechen.
+(2) Die Erlassung einer Beschwerdevorentscheidung hat zu unterbleiben,
+- a) wenn dies in der Bescheidbeschwerde beantragt wird und
+- b) wenn die Abgabenbehörde die Bescheidbeschwerde innerhalb von drei Monaten ab ihrem Einlangen dem Verwaltungsgericht vorlegt.
+(3) Wird in der Bescheidbeschwerde lediglich die Gesetzwidrigkeit von Verordnungen, die Verfassungswidrigkeit von Gesetzen oder die Rechtswidrigkeit von Staatsverträgen behauptet, so ist keine Beschwerdevorentscheidung zu erlassen, sondern die Bescheidbeschwerde unverzüglich dem Verwaltungsgericht vorzulegen.
+(4) Weiters ist keine Beschwerdevorentscheidung zu erlassen, wenn der Bundesminister für Finanzen den angefochtenen Bescheid erlassen hat.
 
 ## § 263
-<!-- {"label":"§ 263","id":"NOR40032014","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 263","id":"NOR40145098","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-**b) Berufungssenate**
-§ 263. (1) Die gesetzlichen Berufsvertretungen haben für jede Außenstelle (§ 1 Abs. 3 UFSG) in erforderlicher Anzahl Mitglieder für die Berufungssenate zu entsenden. Die Vollversammlung (§ 7 UFSG) hat unter Berücksichtigung der Bedeutung der Berufsgruppen für die Steuerleistung die Zahl der von den einzelnen Berufsvertretungen zu entsendenden Mitglieder zu bestimmen.
-(2) Die Berufsvertretungen der Notare, Rechtsanwälte und Wirtschaftstreuhänder sind nicht berechtigt, Mitglieder zu entsenden.
+§ 263. (1) Ist in der Beschwerdevorentscheidung die Bescheidbeschwerde
+- a) weder als unzulässig oder als nicht rechtzeitig eingebracht zurückzuweisen (§ 260) noch
+- b) als zurückgenommen (§ 85 Abs. 2, § 86a Abs. 1) oder als gegenstandslos (§ 256 Abs. 3, § 261) zu erklären,
+so ist der angefochtene Bescheid nach jeder Richtung abzuändern, aufzuheben oder die Bescheidbeschwerde als unbegründet abzuweisen.
+(2) In der Beschwerdevorentscheidung ist auf das Recht zur Stellung eines Vorlageantrages (§ 264) hinzuweisen.
+(3) Eine Beschwerdevorentscheidung wirkt wie ein Beschluss (§ 278) bzw. ein Erkenntnis (§ 279) über die Beschwerde.
+(4) § 281 gilt sinngemäß für Beschwerdevorentscheidungen; § 281 Abs. 2 allerdings nur, soweit sich aus der in § 278 Abs. 3 oder in § 279 Abs. 3 angeordneten Bindung nicht anderes ergibt.
 
 ## § 264
-<!-- {"label":"§ 264","id":"NOR40032015","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 264","id":"NOR40145099","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 264. (1) Entsendet dürfen nur Personen werden, die
-- 1. die österreichische Staatsbürgerschaft besitzen,
-- 2. zu Beginn des Jahres der Entsendung das 25. Lebensjahr vollendet haben und
-- 3. sich im Vollgenuss der bürgerlichen und politischen Rechte befinden.
-(2) Ausgenommen von der Entsendung sind Mitglieder des Nationalrates, des Bundesrates oder der Landtage, Mitglieder der Bundesregierung oder einer Landesregierung, Staatssekretäre, der Präsident des Rechnungshofes, Mitglieder der Volksanwaltschaft des Bundes, ein Landesvolksanwalt, Bürgermeister sowie Notare, Rechtsanwälte und Wirtschaftstreuhänder.
-(3) Ausgenommen von der Entsendung sind ferner Personen, die von einer Finanzstrafbehörde oder einem Gericht wegen eines Finanzvergehens bestraft wurden, solange die Strafe nicht getilgt ist.
+**10. Vorlageantrag**
+§ 264. (1) Gegen eine Beschwerdevorentscheidung kann innerhalb eines Monats ab Bekanntgabe (§ 97) der Antrag auf Entscheidung über die Bescheidbeschwerde durch das Verwaltungsgericht gestellt werden (Vorlageantrag).
+(2) Zur Einbringung eines Vorlageantrages ist befugt
+- a) der Beschwerdeführer, ferner
+- b) jeder, dem gegenüber die Beschwerdevorentscheidung wirkt.
+(3) Wird ein Vorlageantrag rechtzeitig eingebracht, so gilt die Bescheidbeschwerde von der Einbringung des Antrages an wiederum als unerledigt. Die Wirksamkeit der Beschwerdevorentscheidung wird durch den Vorlageantrag nicht berührt. Bei Zurücknahme des Antrages gilt die Bescheidbeschwerde wieder als durch die Beschwerdevorentscheidung erledigt; dies gilt, wenn solche Anträge von mehreren hiezu Befugten gestellt wurden, nur für den Fall der Zurücknahme aller dieser Anträge.
+(4) Für Vorlageanträge sind sinngemäß anzuwenden:
+- a) § 93 Abs. 4 und 5 sowie § 245 Abs. 1 zweiter Satz und Abs. 2 bis 5 (Frist),
+- b) § 93 Abs. 6 und § 249 Abs. 1 (Einbringung),
+- c) § 255 (Verzicht),
+- d) § 256 (Zurücknahme),
+- e) § 260 Abs. 1 (Unzulässigkeit, nicht fristgerechte Einbringung).
 
 ## § 265
-<!-- {"label":"§ 265","id":"NOR40032016","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 265","id":"NOR40145100","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 265. (1) Ihre Entsendung können ablehnen:
-- 1. Geistliche und Ordenspersonen der gesetzlich anerkannten Kirchen und Religionsgesellschaften,
-- 2. Personen, die über 60 Jahre alt oder auf Grund eines Gebrechens an der Ausübung der Tätigkeit im Berufungssenat gehindert sind,
-- 3. Personen, die bereits durch sechs Jahre ununterbrochen entsendete Mitglieder (§ 263 Abs. 1) waren, während der folgenden sechs Jahre,
-- 4. aktive Dienstnehmer von Gebietskörperschaften.
-(2) Die Entscheidung über die Ablehnung obliegt dem Präsidenten des unabhängigen Finanzsenates.
+**11. Vorlage der Beschwerde und der Akten**
+§ 265. (1) Die Abgabenbehörde hat die Bescheidbeschwerde, über die keine Beschwerdevorentscheidung zu erlassen ist oder über die infolge eines Vorlageantrages vom Verwaltungsgericht zu entscheiden ist, nach Durchführung der etwa noch erforderlichen Ermittlungen ohne unnötigen Aufschub dem Verwaltungsgericht vorzulegen.
+(2) Die Vorlage der Bescheidbeschwerde hat jedenfalls auch die Vorlage von Ablichtungen (Ausdrucken) des angefochtenen Bescheides, der Beschwerdevorentscheidung, des Vorlageantrages und von Beitrittserklärungen zu umfassen.
+(3) Der Vorlagebericht hat insbesondere die Darstellung des Sachverhaltes, die Nennung der Beweismittel und eine Stellungnahme der Abgabenbehörde zu enthalten.
+(4) Die Abgabenbehörde hat die Parteien (§ 78) vom Zeitpunkt der Vorlage an das Verwaltungsgericht unter Anschluss einer Ausfertigung des Vorlageberichtes zu verständigen.
+(5) Partei im Beschwerdeverfahren vor dem Verwaltungsgericht ist auch die Abgabenbehörde, deren Bescheid mit Bescheidbeschwerde angefochten ist.
+(6) Die Abgabenbehörde ist ab der Vorlage der Bescheidbeschwerde verpflichtet, das Verwaltungsgericht über Änderungen aller für die Entscheidung über die Beschwerde bedeutsamen tatsächlichen und rechtlichen Verhältnisse unverzüglich zu verständigen. Diese Pflicht besteht ab Verständigung (Abs. 4) auch für den Beschwerdeführer.
 
 ## § 266
-<!-- {"label":"§ 266","id":"NOR40032017","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 266","id":"NOR40145101","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 266. (1) Wird die Entsendung in den unabhängigen Finanzsenat offenbar durch Verschulden einer gesetzlichen Berufsvertretung nicht rechtzeitig vorgenommen oder bleiben Entsendete trotz ordnungsmäßiger Einladung drei Berufungssenatssitzungen unentschuldigt fern, so sind diese abzuberufen und ist die zur Ergänzung erforderliche Anzahl von Mitgliedern zu ernennen. Diese ernannten Mitglieder haben dieselben Rechte und Pflichten wie die entsendeten Mitglieder. Sie sind jedoch, sobald dies ohne Störung des Geschäftsganges des unabhängigen Finanzsenates möglich ist, abzuberufen, wenn die Entsendung nachträglich vorgenommen wird oder wenn für die wegen Fernbleibens abberufenen Personen eine Neuentsendung erfolgt ist.
-(2) Abberufungen und Ernennungen nach Abs. 1 obliegen dem Präsidenten des unabhängigen Finanzsenates.
+§ 266. (1) Die Abgabenbehörde hat, soweit nicht anderes angeordnet ist, gleichzeitig mit der Vorlage der Bescheidbeschwerde die Akten (samt Aktenverzeichnis) vorzulegen. Die Abgabenbehörde hat den Parteien (§ 78) eine Ausfertigung des Aktenverzeichnisses zu übermitteln.
+(2) Mit Zustimmung des Verwaltungsgerichtes darf die Übermittlung der Beschwerde (§ 265) und die Aktenvorlage (Abs. 1) in Form von Ablichtungen erfolgen.
+(3) Soweit Akten oder Beweismittel nur auf Datenträgern vorliegen, sind auf Verlangen des Verwaltungsgerichtes ohne Hilfsmittel lesbare, dauerhafte Wiedergaben von der Abgabenbehörde bzw. von der Partei (§ 78) beizubringen.
+(4) Soweit die Abgabenbehörde die Vorlage von Akten (Abs. 1 bzw. bezüglich Maßnahmenbeschwerden oder Säumnisbeschwerden auf Verlangen des Verwaltungsgerichtes) unterlässt, kann das Verwaltungsgericht nach erfolgloser Aufforderung unter Setzung einer angemessenen Nachfrist auf Grund der Behauptungen des Beschwerdeführers erkennen.
 
 ## § 267
-<!-- {"label":"§ 267","id":"NOR40032018","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 267","id":"NOR40145102","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 267. (1) Die Entsendungen haben für die Dauer von sechs Jahren zu erfolgen.
-(2) Ersatzweise Entsendungen sowie die Ernennungen zum Ersatz vorzeitig ausgeschiedener oder abberufener Mitglieder gelten für die noch übrige Zeit der Amtsdauer (Abs. 1).
-(3) Entspricht ein entsendetes oder nach § 266 ernanntes Mitglied nicht mehr den im § 264 angeführten Voraussetzungen, so ist es vom Präsidenten des unabhängigen Finanzsenates abzuberufen.
+**12. Verbindung mehrerer Beschwerden**
+§ 267. Ist ein Bescheid von mehreren Beschwerdeführern angefochten oder sind gegen einen Bescheid mehrere Bescheidbeschwerden eingebracht, so sind diese Beschwerden zu einem gemeinsamen Verfahren zu verbinden. Ist auch nur über eine solcher Beschwerden nach § 272 Abs. 2 von einem Senat zu entscheiden, so obliegt diesem Senat auch die Entscheidung über die anderen Beschwerden.
 
 ## § 268
-<!-- {"label":"§ 268","id":"NOR40032019","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 268","id":"NOR40145103","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 268. Die entsendeten Mitglieder behalten ihr Mandat, auch wenn während der Amtsdauer die zur Entsendung berechtigten Berufsvertretungen in der zur Zeit der Entsendung bestandenen Zusammensetzung nicht mehr bestehen.
+**13. Ablehnung wegen Befangenheit oder Wettbewerbsgefährdung**
+§ 268. (1) Den Parteien steht das Recht zu, den Einzelrichter oder ein Mitglied des Senates mit der Begründung abzulehnen, dass einer der im § 76 Abs. 1 aufgezählten Befangenheitsgründe vorliegt.
+(2) Den Parteien (§ 78) steht das Recht zu, den Einzelrichter oder ein Mitglied des Senates abzulehnen, wenn anzunehmen ist, dass die Bekanntgabe der zu erörternden Tatsachen an diese Person die Wettbewerbsfähigkeit der Partei (§ 78) gefährden könnte.
+(3) Anträge nach Abs. 1 und 2 sind beim Verwaltungsgericht einzubringen. Die Gründe für die Ablehnung sind glaubhaft zu machen.
+
+## § 269
+<!-- {"label":"§ 269","id":"NOR40145150","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+
+**14. Ermittlungen**
+§ 269. (1) Im Beschwerdeverfahren haben die Verwaltungsgerichte die Obliegenheiten und Befugnisse, die den Abgabenbehörden auferlegt und eingeräumt sind. Dies gilt nicht für:
+- a) § 245 Abs. 3 (Verlängerung der Beschwerdefrist),
+- b) §§ 262 und 263 (Erlassung einer Beschwerdevorentscheidung),
+- c) §§ 278 Abs. 3 und 279 Abs. 3 (Bindung an die für den aufhebenden Beschluss bzw. für das Erkenntnis maßgebliche Rechtsanschauung).
+(2) Die Verwaltungsgerichte können das zur Feststellung des maßgebenden Sachverhaltes erforderliche Ermittlungsverfahren durch eine von ihnen selbst zu bestimmende Abgabenbehörde durchführen oder ergänzen lassen.
+(3) Der Einzelrichter bzw. der Berichterstatter kann die Parteien zur Erörterung der Sach- und Rechtslage sowie zur Beilegung des Rechtsstreits laden. Über das Ergebnis ist eine Niederschrift anzufertigen.
 
 ## § 270
-<!-- {"label":"§ 270","id":"NOR40081200","since":"2006-08-12","amended_by":"BGBl. I Nr. 143/2006"} -->
+<!-- {"label":"§ 270","id":"NOR40145104","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 270. (1) Die Geschäftsverteilung (§ 11 UFSG) hat festzulegen:
-- 1. die Zuständigkeit der Vorsitzenden, wobei einem Vorsitzenden der Vorsitz in mehreren Senaten zugewiesen werden darf,
-- 2. welche (höchstens neun) hauptberufliche Mitglieder des unabhängigen Finanzsenates dem Vorsitzenden je Senat zugewiesen sind, wobei eine Zuweisung zu mehreren Senaten zulässig ist,
-- 3. die Zuständigkeit der entsendeten Mitglieder, wobei diese Beisitzer mehreren Senaten angehören dürfen,
-- 4. für den Fall, dass der Vorsitzende selbst Referent (Abs. 3) ist, das zweite hauptberufliche Mitglied des Berufungssenates.
-(2) In der Geschäftsverteilung sind weiters für den Fall der Verhinderung von Mitgliedern der Berufungssenate Regelungen über die Vertretung vorzusehen. Überdies ist zu regeln, wem die Entscheidung über Ablehnungsanträge (§ 278) obliegt.
-(3) Anlässlich der Vorlage (§ 276 Abs. 6) oder des Einlangens der Berufung oder des Vorlageantrages hat der Vorsitzende für die Erledigung der Berufung unter Beachtung der Gleichmäßigkeit der Arbeitsbelastung und der Verwaltungsökonomie ein hauptberufliches Mitglied (Abs. 1 Z 2) oder sich selbst zum Referenten zu bestellen.
-(4) Rückwirkende Änderungen der Bestellung sind im Interesse der Gleichmäßigkeit der Arbeitsbelastung und im Fall der langandauernden Verhinderung des Referenten zulässig. Dies ist nur mit Zustimmung des Präsidenten des unabhängigen Finanzsenates und abgesehen vom Fall der langandauernden Verhinderung des Referenten weiters nur mit dessen Zustimmung zulässig.
-(5) Der Berufungssenat besteht aus folgenden vier Personen:
-- 1. der Vorsitzende,
-- 2. der Referent, wenn jedoch der Vorsitzende selbst Referent ist, ein weiteres hauptberufliches Mitglied (Abs. 1 Z 2),
-- 3. zwei entsendete Mitglieder, wobei je ein Mitglied von einer gesetzlichen Berufsvertretung selbständiger Berufe und von einer gesetzlichen Berufsvertretung unselbständiger Berufe entsendet sein muss.
+**15. Kein Neuerungsverbot**
+§ 270. Auf neue Tatsachen, Beweise und Anträge, die der Abgabenbehörde im Laufe des Beschwerdeverfahrens zur Kenntnis gelangen, ist von der Abgabenbehörde Bedacht zu nehmen, auch wenn dadurch das Beschwerdebegehren geändert oder ergänzt wird. Dies gilt sinngemäß für dem Verwaltungsgericht durch eine Partei oder sonst zur Kenntnis gelangte Umstände.
 
 ## § 271
-<!-- {"label":"§ 271","id":"NOR40094025","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 271","id":"NOR40145105","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 271. Die Mitglieder des unabhängigen Finanzsenates sind in Ausübung ihres Amtes an keine Weisungen gebunden.
+**16. Aussetzung der Entscheidung**
+§ 271. (1) Ist wegen einer gleichen oder ähnlichen Rechtsfrage eine Beschwerde anhängig oder schwebt sonst vor einem Gericht oder einer Verwaltungsbehörde ein Verfahren, dessen Ausgang von wesentlicher Bedeutung für die Entscheidung über die Beschwerde ist, so kann die Entscheidung über diese unter Mitteilung der hiefür maßgebenden Gründe ausgesetzt werden, sofern nicht überwiegende Interessen der Partei (§ 78) entgegenstehen. Dies hat vor Vorlage der Beschwerde durch Bescheid der Abgabenbehörde, nach Vorlage der Beschwerde durch Beschluss des Verwaltungsgerichtes zu erfolgen.
+(2) Nach rechtskräftiger Beendigung des Verfahrens, das Anlass zur Aussetzung gemäß Abs. 1 gegeben hat, ist das ausgesetzte Beschwerdeverfahren von Amts wegen fortzusetzen.
+(3) Von der Abgabenbehörde erlassene Aussetzungsbescheide verlieren ihre Wirksamkeit, sobald die Partei (§ 78) die Fortsetzung des Beschwerdeverfahrens beantragt.
 
 ## § 272
-<!-- {"label":"§ 272","id":"NOR12044047","since":"1962-01-01"} -->
+<!-- {"label":"§ 272","id":"NOR40149207","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
 
 § 272. (1) Die Senatsmitglieder haben Anspruch auf Vergütung der Reise(Fahrt)auslagen und Aufenthaltskosten sowie auf Entschädigung für Zeitversäumnis. Für die Höhe und die Voraussetzungen der zu leistenden Vergütungen sind sinngemäß die jeweils für Schöffen geltenden Bestimmungen maßgebend.
 (2) Aktive Dienstnehmer von Gebietskörperschaften erhalten die gemäß Abs. 1 zu leistenden Vergütungen nach Maßgabe der Reisegebührenvorschriften des Bundes.
 
 ## § 273
-<!-- {"label":"§ 273","id":"NOR40032022","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 273","id":"NOR40145107","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-**7. Berufungsverfahren.**
-§ 273. (1) Die Abgabenbehörde hat eine Berufung durch Bescheid zurückzuweisen, wenn die Berufung
-- a) nicht zulässig ist oder
-- b) nicht fristgerecht eingebracht wurde.
-(2) Eine Berufung darf nicht deshalb als unzulässig zurückgewiesen werden, weil sie vor Beginn der Berufungsfrist eingebracht wurde.
+§ 273. (1) Zu den Verhandlungen des Senates kann ein Schriftführer beigezogen werden.
+(2) An der Verhandlung, Beratung und Abstimmung über die Beschwerde haben alle Mitglieder des Senates teilzunehmen.
+(3) Ein Mitglied des Senates, bei dem einer der im § 76 Abs. 1 aufgezählten Befangenheitsgründe zutrifft, hat hievon dem Senatsvorsitzenden Mitteilung zu machen.
 
 ## § 274
-<!-- {"label":"§ 274","id":"NOR40032023","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 274","id":"NOR40145108","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 274. Tritt ein Bescheid an die Stelle eines mit Berufung angefochtenen Bescheides, so gilt die Berufung als auch gegen den späteren Bescheid gerichtet. Soweit der spätere Bescheid dem Berufungsbegehren Rechnung trägt, ist die Berufung als gegenstandslos zu erklären.
+§ 274. (1) Über die Beschwerde hat eine mündliche Verhandlung stattzufinden,
+- 1. wenn es beantragt wird
+  - a) in der Beschwerde,
+  - b) im Vorlageantrag (§ 264),
+  - c) in der Beitrittserklärung (§ 258 Abs. 1) oder
+  - d) wenn ein Bescheid gemäß § 253 an die Stelle eines mit Bescheidbeschwerde angefochtenen Bescheides tritt, innerhalb eines Monates nach Bekanntgabe (§ 97) des späteren Bescheides, oder
+- 2. wenn es der Berichterstatter für erforderlich hält.
+(2) Obliegt die Entscheidung über die Beschwerde dem Senat, so hat eine mündliche Verhandlung weiters stattzufinden,
+- 1. wenn es der Senatsvorsitzende für erforderlich hält oder
+- 2. wenn es der Senat auf Antrag eines Mitglieds beschließt.
+(3) Der Senat kann ungeachtet eines Antrages (Abs. 1 Z 1) von einer mündlichen Verhandlung absehen, wenn die Beschwerde
+- 1. als unzulässig oder nicht rechtzeitig eingebracht zurückzuweisen ist (§ 260),
+- 2. als zurückgenommen (§ 85 Abs. 2, § 86a Abs. 1) oder als gegenstandslos (§ 256 Abs. 3, § 261) zu erklären ist oder
+- 3. wenn eine Aufhebung unter Zurückverweisung der Sache an die Abgabenbehörde erfolgt (§ 278).
+(4) Der Senatsvorsitzende hat den Ort und den Zeitpunkt der Verhandlung zu bestimmen. Hat eine mündliche Verhandlung stattzufinden, so sind die Parteien mit dem Beifügen vorzuladen, dass ihr Fernbleiben der Durchführung der Verhandlung nicht entgegensteht.
+(5) Obliegt die Entscheidung über die Beschwerde dem Einzelrichter und hat nach Abs. 1 eine mündliche Verhandlung stattzufinden, so sind Abs. 3 und 4 sowie § 273 Abs. 1, § 275 und § 277 Abs. 4 sinngemäß anzuwenden; hierbei sind die Obliegenheiten und Befugnisse des Senatsvorsitzenden dem Einzelrichter auferlegt bzw. eingeräumt.
+
+## § 275
+<!-- {"label":"§ 275","id":"NOR40145151","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+
+§ 275. (1) Der Senatsvorsitzende hat die mündliche Verhandlung zu eröffnen, zu leiten, erforderlichenfalls zu vertagen und zu schließen. Er hat dafür zu sorgen, dass die Sache vollständig, erforderlichenfalls in Rede und Gegenrede, erörtert wird. Er hat das Wort zu erteilen und kann es bei Missbrauch entziehen.
+(2) Der Berichterstatter hat die Sache vorzutragen und über die Ergebnisse etwa bereits durchgeführter Beweisaufnahmen oder vorangegangener mündlicher Verhandlungen zu berichten. Dann hat der Senat erforderlichenfalls weitere Beweisaufnahmen vorzunehmen und die Parteien zu hören. Das letzte Wort kommt den Parteien (§ 78) zu.
+(3) Die mündliche Verhandlung ist öffentlich. Die Öffentlichkeit ist auf Anordnung des Senatsvorsitzenden auszuschließen,
+- 1. soweit eine Partei (§ 78) es verlangt,
+- 2. von Amts wegen oder auf Antrag der Abgabenbehörde (§ 265 Abs. 5), eines Zeugen, einer Auskunftsperson oder eines Sachverständigen, soweit unter die abgabenrechtliche Geheimhaltungspflicht (§ 48a) oder unter andere Geheimhaltungspflichten fallende Umstände erörtert werden oder soweit die Öffentlichkeit der Verhandlung die Interessen der Abgabenerhebung beeinträchtigen würde.
+(4) Bei Verhandlungen und sonstigen Amtshandlungen dürfen nur unbewaffnete Personen anwesend sein. Dies gilt nicht für Personen, die vermöge ihres öffentlichen Dienstes zum Tragen einer Waffe verpflichtet sind oder mit der Sicherung von Amtshandlungen oder Amtsräumen beauftragt sind.
+(5) Fernseh- und Hörfunkaufnahmen und übertragungen, jede sonstige Form von Bild- und Tonübertragungen sowie Film- und Fotoaufnahmen von Verhandlungen sind unzulässig. Tonaufnahmen sind nur zulässig, soweit sie für die Abfassung der Niederschrift (§ 87 Abs. 6) gestattet sind.
+(6) Außer den Mitgliedern des Senates sind auch die Parteien berechtigt, an Personen, die einvernommen werden, Fragen zu stellen. Der Senatsvorsitzende kann Fragen, die nicht der Klärung des Sachverhaltes dienen, zurückweisen.
+(7) Über den Verlauf der mündlichen Verhandlung ist eine Niederschrift aufzunehmen. Die Niederschrift hat die Namen der Mitglieder des Senates und des etwa beigezogenen Schriftführers, die Namen der zur Verhandlung erschienenen Parteien und ihrer Vertreter sowie die wesentlichen Vorkommnisse der Verhandlung, insbesondere das Parteienvorbringen und die Anträge der Parteien, die über diese Anträge gefassten Beschlüsse des Senates sowie die durchgeführten Beweisaufnahmen zu enthalten. Die Niederschrift ist vom Senatsvorsitzenden und vom Schriftführer zu unterfertigen.
 
 ## § 276
-<!-- {"label":"§ 276","id":"NOR40104687","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 276","id":"NOR40145109","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 276. (1) Ist die Berufung weder zurückzuweisen (§ 273) noch als zurückgenommen (§ 85 Abs. 2, § 86a Abs. 1) oder als gegenstandslos (§ 256 Abs. 3, § 274) zu erklären, so kann die Abgabenbehörde erster Instanz die Berufung nach Durchführung der etwa noch erforderlichen Ermittlungen durch Berufungsvorentscheidung erledigen und hiebei den angefochtenen Bescheid nach jeder Richtung abändern, aufheben oder die Berufung als unbegründet abweisen.
-(2) Gegen einen solchen Bescheid, der wie eine Entscheidung über die Berufung wirkt, kann innerhalb eines Monats der Antrag auf Entscheidung über die Berufung durch die Abgabenbehörde zweiter Instanz gestellt werden (Vorlageantrag). Zur Einbringung eines solchen Antrages ist der Berufungswerber und ferner jeder befugt, dem gegenüber die Berufungsvorentscheidung wirkt.
-(3) Wird ein Vorlageantrag rechtzeitig eingebracht, so gilt ungeachtet des Umstandes, dass die Wirksamkeit der Berufungsvorentscheidung dadurch nicht berührt wird, die Berufung von der Einbringung des Antrages an wiederum als unerledigt. Bei Zurücknahme des Antrages gilt die Berufung wieder als durch die Berufungsvorentscheidung erledigt; dies gilt, wenn solche Anträge von mehreren hiezu Befugten gestellt wurden, nur für den Fall der Zurücknahme aller dieser Anträge.
-(4) Auf das Recht zur Stellung des Vorlageantrages ist in der Berufungsvorentscheidung hinzuweisen. § 93 Abs. 4 bis 6, § 245 Abs. 1 zweiter Satz und Abs. 2 bis 4, § 249 Abs. 1, § 255, § 256 sowie § 273 Abs. 1 sind sinngemäß anzuwenden.
-(5) Eine zweite Berufungsvorentscheidung darf - außer wenn sie dem Berufungsbegehren vollinhaltlich Rechnung trägt - nur erlassen werden, wenn alle Parteien, die einen Vorlageantrag gestellt haben, zustimmen und die Antragsfrist für alle Antragsberechtigten abgelaufen ist. Die Zustimmung ist schriftlich oder zur Niederschrift (§ 87) zu erklären.
-(6) Die Abgabenbehörde erster Instanz hat die Berufung, über die eine Berufungsvorentscheidung nicht erlassen wurde oder über die infolge eines zeitgerechten Vorlageantrages von der Abgabenbehörde zweiter Instanz zu entscheiden ist, nach Durchführung der etwa noch erforderlichen Ermittlungen ohne unnötigen Aufschub der Abgabenbehörde zweiter Instanz vorzulegen. Die Abgabenbehörde erster Instanz hat die Parteien (§ 78) vom Zeitpunkt der Vorlage an den unabhängigen Finanzsenat unter Anschluss einer Ausfertigung des Vorlageberichtes zu verständigen. Erfolgt innerhalb von zwei Monaten ab Einbringung der Berufung oder des Vorlageantrages bei der Abgabenbehörde erster Instanz weder eine das Berufungsverfahren abschließende Erledigung der Abgabenbehörde erster Instanz, noch eine Aussetzung der Berufung nach § 281 oder eine Verständigung von der Vorlage der Berufung, so kann eine Partei (§ 78) bei dem unabhängigen Finanzsenat eine Vorlageerinnerung einbringen. Diese wirkt wie eine Vorlage der Berufung durch die Abgabenbehörde erster Instanz, wenn sie die Bezeichnung des angefochtenen Bescheides und Angaben über die Einbringung der Berufung enthält.
-(7) Partei im Berufungsverfahren vor dem unabhängigen Finanzsenat
-ist auch die Abgabenbehörde erster Instanz, deren Bescheid mit Berufung angefochten ist.
-(8) Sowohl die Vorlage als auch die Vorlageerinnerung lässt das Recht zur Erlassung einer Berufungsvorentscheidung ebenso unberührt wie das Recht der Abgabenbehörde erster Instanz zur Erlassung von Bescheiden gemäß den §§ 85 Abs. 2, 86a Abs. 1, 256 Abs. 3, 273, 274 und 281. In diesen Fällen hat die Abgabenbehörde erster Instanz die Abgabenbehörde zweiter Instanz unverzüglich von Berufungsvorentscheidungen, von das Berufungsverfahren abschließenden Erledigungen gemäß den §§ 85 Abs. 2, 86a Abs. 1, 256 Abs. 3, 273 und 274 sowie von Bescheiden gemäß § 281 unter Anschluss einer Ausfertigung des Bescheides zu verständigen. Diese Pflicht zur Verständigung umfasst weiters Änderungen aller für die Entscheidung über die Berufung bedeutsamen tatsächlichen und rechtlichen Verhältnisse.
+§ 276. (1) Der Senat hat über die Beschwerde zu beraten und über die Entscheidung sowie über allfällige Vorfragen abzustimmen. Hat eine mündliche Verhandlung stattgefunden, so ist die Beratung und Abstimmung im Anschluss an die Verhandlung durchzuführen. Die Beratung und Abstimmung ist nicht öffentlich.
+(2) Der Senat kann nach Entscheidung über die maßgebenden Sach- und Rechtsfragen einstimmig beschließen, dass die Berechnung der Bemessungsgrundlagen und der Höhe der Abgabe erst anlässlich der schriftlichen Ausfertigung des Erkenntnisses ohne neuerliche Beschlussfassung des Senates zu erfolgen hat.
 
 ## § 277
-<!-- {"label":"§ 277","id":"NOR40032026","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 277","id":"NOR40145110","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 277. Ist ein Bescheid von mehreren Berufungswerbern angefochten oder sind gegen einen Bescheid mehrere Berufungen eingebracht, so sind diese Berufungen zu einem gemeinsamen Verfahren zu verbinden. Ist auch nur über eine solcher Berufungen nach § 282 Abs. 1 vom gesamten Berufungssenat (§ 270 Abs. 5) zu entscheiden, so obliegt diesem Berufungssenat auch die Entscheidung über die anderen Berufungen.
+§ 277. (1) Der Senatsvorsitzende hat die Beratung und Abstimmung des Senates zu leiten. Der Berichterstatter hat seine Stimme als erster, der Senatsvorsitzende als letzter abzugeben. Ist der Senatsvorsitzende selbst auch Berichterstatter, so gibt er seine Stimme als letzter ab. Im Übrigen haben die Mitglieder ihre Stimmen in alphabetischer Reihenfolge abzugeben. Kein Mitglied des Senates darf die Abgabe der Stimme über eine zur Beschlussfassung gestellte Frage verweigern. Dies gilt auch dann, wenn ein Mitglied bei der Abstimmung über eine früher gestellte Frage in der Minderheit geblieben ist.
+(2) Der Senat fasst seine Beschlüsse mit einfacher Mehrheit. Bei Stimmengleichheit gibt die Stimme des Senatsvorsitzenden den Ausschlag. Bilden sich wegen eines Betrages, über den ein Beschluss zu fassen ist, mehr als zwei Meinungen, so werden die Stimmen für den höchsten Betrag jenen für den nächstniedrigeren Betrag hinzugezählt, bis sich eine Mehrheit ergibt.
+(3) Über die Beratung und Abstimmung des Senates ist eine Niederschrift aufzunehmen, die vom Senatsvorsitzenden und vom etwa beigezogenen Schriftführer zu unterfertigen ist. Diese Niederschrift ist von der nach § 275 Abs. 7 aufgenommenen Niederschrift zu trennen.
+(4) Wird die mündliche Verhandlung nicht vertagt, so schließt sie mit der Verkündung der Entscheidung über die Beschwerde, die jedoch immer auch zugestellt werden muss, oder mit der Verkündung des Beschlusses, dass die Entscheidung der schriftlichen Ausfertigung vorbehalten bleibt. Die Verkündung obliegt dem Senatsvorsitzenden.
 
 ## § 278
-<!-- {"label":"§ 278","id":"NOR40032027","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 278","id":"NOR40145111","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 278. (1) Den Parteien steht das Recht zu, ein Mitglied des Berufungssenates mit der Begründung abzulehnen, dass einer der im § 76 Abs. 1 aufgezählten Befangenheitsgründe vorliegt.
-(2) Den Parteien (§ 78) steht das Recht zu, ein Mitglied des Berufungssenates abzulehnen, wenn anzunehmen ist, dass die Bekanntgabe der zu erörternden Tatsachen an dieses Mitglied die Wettbewerbsfähigkeit der Partei (§ 78) gefährden könnte.
-(3) Anträge nach Abs. 1 und Abs. 2 sind bei der Abgabenbehörde zweiter Instanz einzubringen. Die Gründe für die Ablehnung sind glaubhaft zu machen.
+**18. Erkenntnisse und Beschlüsse**
+§ 278. (1) Ist die Bescheidbeschwerde mit Beschluss des Verwaltungsgerichtes
+- a) weder als unzulässig oder nicht rechtzeitig eingebracht zurückzuweisen (§ 260) noch
+- b) als zurückgenommen (§ 85 Abs. 2, § 86a Abs. 1) oder als gegenstandlos (§ 256 Abs. 3, § 261) zu erklären,
+so kann das Verwaltungsgericht mit Beschluss die Beschwerde durch Aufhebung des angefochtenen Bescheides und allfälliger Beschwerdevorentscheidungen unter Zurückverweisung der Sache an die Abgabenbehörde erledigen, wenn Ermittlungen (§ 115 Abs. 1) unterlassen wurden, bei deren Durchführung ein anders lautender Bescheid hätte erlassen werden oder eine Bescheiderteilung hätte unterbleiben können. Eine solche Aufhebung ist unzulässig, wenn die Feststellung des maßgeblichen Sachverhaltes durch das Verwaltungsgericht selbst im Interesse der Raschheit gelegen oder mit einer erheblichen Kostenersparnis verbunden ist.
+(2) Durch die Aufhebung des angefochtenen Bescheides tritt das Verfahren in die Lage zurück, in der es sich vor Erlassung dieses Bescheides befunden hat.
+(3) Im weiteren Verfahren sind die Abgabenbehörden an die für die Aufhebung maßgebliche, im aufhebenden Beschluss dargelegte Rechtsanschauung gebunden. Dies gilt auch dann, wenn der Beschluss einen kürzeren Zeitraum als der spätere Bescheid umfasst.
 
 ## § 279
-<!-- {"label":"§ 279","id":"NOR40081202","since":"2006-08-12","amended_by":"BGBl. I Nr. 143/2006"} -->
+<!-- {"label":"§ 279","id":"NOR40145112","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 279. (1) Im Berufungsverfahren haben die Abgabenbehörden zweiter Instanz die Obliegenheiten und Befugnisse, die den Abgabenbehörden erster Instanz auferlegt und eingeräumt sind.
-(2) Die Abgabenbehörden zweiter Instanz können notwendige Ergänzungen des Ermittlungsverfahrens auch durch Abgabenbehörden erster Instanz vornehmen lassen. Den Abgabenbehörden erster Instanz kann eine angemessene Frist aufgetragen werden, innerhalb der die notwendigen Ergänzungen des Ermittlungsverfahrens durchzuführen sind.
-(3) Der Referent (§ 270 Abs. 3) kann die Parteien zur Erörterung der Sach- und Rechtslage sowie zur Beilegung des Rechtsstreits laden.
+§ 279. (1) Außer in den Fällen des § 278 hat das Verwaltungsgericht immer in der Sache selbst mit Erkenntnis zu entscheiden. Es ist berechtigt, sowohl im Spruch als auch hinsichtlich der Begründung seine Anschauung an die Stelle jener der Abgabenbehörde zu setzen und demgemäß den angefochtenen Bescheid nach jeder Richtung abzuändern, aufzuheben oder die Bescheidbeschwerde als unbegründet abzuweisen.
+(2) Durch die Aufhebung des angefochtenen Bescheides tritt das Verfahren in die Lage zurück, in der es sich vor Erlassung dieses Bescheides befunden hat.
+(3) Im Verfahren betreffend Bescheide, die Erkenntnisse (Abs. 1) abändern, aufheben oder ersetzen, sind die Abgabenbehörden an die für das Erkenntnis maßgebliche, dort dargelegte Rechtsanschauung gebunden. Dies gilt auch dann, wenn das Erkenntnis einen kürzeren Zeitraum als der spätere Bescheid umfasst.
 
 ## § 280
-<!-- {"label":"§ 280","id":"NOR40062331","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 280","id":"NOR40145113","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 280. Auf neue Tatsachen, Beweise und Anträge, die der Abgabenbehörde im Laufe des Berufungsverfahrens zur Kenntnis gelangen, ist Bedacht zu nehmen, auch wenn dadurch das Berufungsbegehren geändert oder ergänzt wird.
+§ 280. (1) Ausfertigungen von Erkenntnissen und Beschlüssen der Verwaltungsgerichte haben zu enthalten:
+  - a) den Namen des Richters,
+  - b) die Namen der Parteien des Beschwerdeverfahrens und ihrer Vertreter,
+  - c) die Bezeichnung des angefochtenen Bescheides,
+  - d) den Spruch, einschließlich der Entscheidung, ob eine Revision beim Verwaltungsgerichtshof nach Art. 133 Abs. 4 B-VG zulässig ist,
+  - e) die Begründung.
+(2) Ausfertigungen von Erkenntnissen und Beschlüssen der Senate haben überdies die Namen der Senatsmitglieder und des etwa beigezogenen Schriftführers zu enthalten. Sie sind vom Senatsvorsitzenden zu unterfertigen.
+(3) Erkenntnisse sind im Namen der Republik zu verkünden und auszufertigen
+(4) Ausfertigungen von Erkenntnissen haben eine Belehrung über die Möglichkeit der Erhebung einer Beschwerde an den Verfassungsgerichtshof und einer ordentlichen oder außerordentlichen Revision an den Verwaltungsgerichtshof zu enthalten. Das Verwaltungsgericht hat ferner hinzuweisen:
+  - a) auf die bei der Einbringung einer solchen Beschwerde bzw. Revision einzuhaltenden Fristen;
+  - b) auf die gesetzlichen Erfordernisse der Einbringung einer solchen Beschwerde bzw. Revision durch einen bevollmächtigten Rechtsanwalt (bei Beschwerden) bzw. durch einen bevollmächtigten Rechtsanwalt oder Wirtschaftstreuhänder (bei Revisionen);
+  - c) auf die für eine solche Beschwerde bzw. Revision zu entrichtenden Eingabengebühren.
 
 ## § 281
-<!-- {"label":"§ 281","id":"NOR40032029","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 281","id":"NOR40145114","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 281. (1) Ist wegen einer gleichen oder ähnlichen Rechtsfrage eine Berufung anhängig oder schwebt sonst vor einem Gericht oder einer Verwaltungsbehörde ein Verfahren, dessen Ausgang von wesentlicher Bedeutung für die Entscheidung über die Berufung ist, so kann die Abgabenbehörde die Entscheidung über diese unter Mitteilung der hiefür maßgebenden Gründe aussetzen, sofern nicht überwiegende Interessen der Partei (§ 78) entgegenstehen.
-(2) Nach rechtskräftiger Beendigung des Verfahrens, das Anlass zur Aussetzung gemäß Abs. 1 gegeben hat, ist das ausgesetzte Berufungsverfahren von Amts wegen fortzusetzen.
-(3) Von der Abgabenbehörde erster Instanz erlassene Aussetzungsbescheide (Abs. 1) verlieren ihre Wirksamkeit, sobald die Partei (§ 78) die Fortsetzung des Berufungsverfahrens beantragt.
+§ 281. (1) Im Beschwerdeverfahren können nur einheitliche Entscheidungen (Beschwerdevorentscheidungen, Erkenntnisse und gemäß § 278 aufhebende Beschlüsse) getroffen werden. Sie wirken für und gegen die gleichen Personen wie der angefochtene Bescheid.
+(2) Ein Erkenntnis über das Bestehen und die Höhe einer Abgabenschuld, das auf Grund einer vom Haftungspflichtigen eingebrachten Bescheidbeschwerde (§ 248) ergeht, wirkt auch für und gegen den Abgabepflichtigen.
+(3) Eine einheitliche Entscheidung unterbleibt abweichend von Abs. 1, wenn in einem Dokument, das Form und Inhalt eines Feststellungsbescheides (§ 188) hat, gemeinschaftliche Einkünfte auch Personen oder Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit zugerechnet werden, die nicht oder nicht mehr rechtlich existent sind (insbesondere infolge Todes, Beendigung der Gesellschaft, Gesamtrechtsnachfolge) oder die nicht oder nicht mehr handlungsfähig sind (zB infolge Sachwalterbestellung). Dies steht der Wirksamkeit als Erkenntnis nicht entgegen. Ein solches Erkenntnis wirkt lediglich gegenüber den übrigen, denen im Spruch Einkünfte zugerechnet bzw. nicht zugerechnet werden.
 
 ## § 282
-<!-- {"label":"§ 282","id":"NOR40143754","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 282","id":"NOR40145115","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 282. (1) Die Entscheidung über Berufungen obliegt namens des Berufungssenates dem Referenten (§ 270 Abs. 3), außer
-- 1. in der Berufung (§ 250), im Vorlageantrag (§ 276 Abs. 2) oder in der Beitrittserklärung (§ 258 Abs. 1) wird die Entscheidung durch den gesamten Berufungssenat beantragt oder
-- 2. der Referent verlangt, dass der gesamte Berufungssenat zu entscheiden hat.
-Ein Verlangen nach Z 2 ist zulässig, wenn die zu entscheidenden Fragen besondere Schwierigkeiten tatsächlicher oder rechtlicher Art aufweisen oder wenn der Entscheidung grundsätzliche Bedeutung zukommt. Ein solches Verlangen ist weiters zulässig, wenn die Verbindung von Berufungen, über die der gesamte Berufungssenat zu entscheiden hat, mit Berufungen, über die ansonsten der Referent namens des Berufungssenates zu entscheiden hätte, zu einem gemeinsamen Verfahren insbesondere zur Vereinfachung und Beschleunigung des Verfahrens zweckmäßig ist. Das Verlangen ist zu begründen; es kann bis zur Bekanntgabe (§ 97) der Entscheidung über die Berufung gestellt werden.
-(2) Obliegt die Entscheidung über Berufungen dem gesamten Berufungssenat (§ 270 Abs. 5), so können die der Abgabenbehörde zweiter Instanz gemäß § 279 Abs. 1 und 2 eingeräumten Rechte zunächst vom Referenten ausgeübt werden. Diesem obliegen auch zunächst die Erlassung von Mängelbehebungsaufträgen (§ 85 Abs. 2), Gegenstandsloserklärungsbescheiden (§ 256 Abs. 3) und von Aufträgen gemäß § 86a Abs. 1 sowie die Verfügung der Aussetzung der Entscheidung gemäß § 281 Abs. 1.
-(3) Berichtigungen (§ 293 und § 293b) und Aufhebungen (§ 300) der gemäß Abs. 1 oder 2 ergangenen Bescheide obliegen dem Referenten, wenn jedoch der gesamte Berufungssenat entschieden hat, dem Berufungssenat.
-(4) Die gemäß Abs. 1 oder 2 ergehenden Bescheide wirken wie Bescheide des gesamten Berufungssenates.
+**19. Vollstreckung**
+§ 282. Die Abgabenbehörden sind verpflichtet, in dem betreffenden Fall mit den ihnen zu Gebote stehenden rechtlichen Mitteln unverzüglich den der Rechtsanschauung des Verwaltungsgerichtes entsprechenden Rechtszustand herzustellen.
 
 ## § 283
-<!-- {"label":"§ 283","id":"NOR40032031","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 283","id":"NOR40145117","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 283. (1) Zu den Verhandlungen des Berufungssenates kann ein Schriftführer beigezogen werden.
-(2) An der Verhandlung, Beratung und Abstimmung über die Berufung haben alle Mitglieder des Berufungssenates (§ 270 Abs. 5) teilzunehmen.
-(3) Ein Mitglied (§ 270 Abs. 5 Z 2 und 3), bei dem einer der im § 76 Abs. 1 aufgezählten Befangenheitsgründe zutrifft, hat hievon dem Vorsitzenden des Berufungssenates Mitteilung zu machen.
+**20. Maßnahmenbeschwerde**
+§ 283. (1) Gegen die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt durch Abgabenbehörden kann wegen Rechtswidrigkeit Beschwerde (Maßnahmenbeschwerde) erheben, wer durch sie in seinen Rechten verletzt zu sein behauptet.
+(2) Die Maßnahmenbeschwerde ist innerhalb eines Monats ab dem Zeitpunkt, in dem der Beschwerdeführer von der Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt Kenntnis erlangt hat, sofern er aber durch sie behindert war, von seinem Beschwerderecht Gebrauch zu machen, ab dem Wegfall dieser Behinderung beim Verwaltungsgericht einzubringen. Wird die Maßnahmenbeschwerde innerhalb der Frist gemäß § 245 bei einem anderen Verwaltungsgericht oder bei einer Abgabenbehörde eingebracht, so gilt dies als rechtzeitige Einbringung; solche Maßnahmenbeschwerden sind unverzüglich an das Verwaltungsgericht weiterzuleiten.
+(3) Die Maßnahmenbeschwerde hat zu enthalten:
+- a) die Bezeichnung des angefochtenen Verwaltungsaktes;
+- b) soweit dies zumutbar ist, eine Angabe darüber, welches Organ den angefochtenen Verwaltungsakt gesetzt hat;
+- c) den Sachverhalt;
+- d) die Gründe, auf die sich die Behauptung der Rechtswidrigkeit stützt;
+- e) das Begehren, den angefochtenen Verwaltungsakt für rechtswidrig zu erklären;
+- f) die Angaben, die zur Beurteilung der fristgerechten Einbringung der Maßnahmenbeschwerde erforderlich sind.
+(4) Der angefochtene Verwaltungsakt ist vom Verwaltungsgericht mit Erkenntnis für rechtswidrig zu erklären, wenn die Maßnahmenbeschwerde nicht mit Beschluss bzw. mit Erkenntnis
+- a) als nicht zulässig oder nicht fristgerecht eingebracht zurückzuweisen ist (§ 260),
+- b) als zurückgenommen (§ 85 Abs. 2, § 86a Abs. 1) oder als gegenstandslos zu erklären ist (§ 256 Abs. 3) oder
+- c) als unbegründet abzuweisen ist.
+(5) Dauert der für rechtswidrig erklärte Verwaltungsakt noch an, so hat die belangte Behörde unverzüglich den dem Erkenntnis entsprechenden Rechtszustand herzustellen.
+(6) Partei im Beschwerdeverfahren ist auch die belangte Behörde.
+(7) Sinngemäß sind anzuwenden:
+- a) § 245 Abs. 1 erster Satz, 3, 4 und 5 (Frist),
+- b) § 256 Abs. 1 und 3 (Zurücknahme der Beschwerde),
+- c) § 260 Abs. 1 (Unzulässigkeit, nicht fristgerechte Einbringung),
+- d) § 265 Abs. 4 und 6 (Verständigungspflichten),
+- e) § 266 (Vorlage der Akten),
+- f) § 268 (Ablehnung wegen Befangenheit oder Wettbewerbsgefährdung),
+- g) § 269 (Obliegenheiten und Befugnisse, Ermittlungen, Erörterungstermin),
+- h) § 271 (Aussetzung der Entscheidung),
+- i) §§ 272 bis 277 (Verfahren),
+- j) § 280 (Inhalt des Erkenntnisses oder des Beschlusses).
 
 ## § 284
-<!-- {"label":"§ 284","id":"NOR40104689","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 284","id":"NOR40145118","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 284. (1) Über die Berufung hat eine mündliche Verhandlung stattzufinden,
-- 1. wenn es in der Berufung (§ 250), im Vorlageantrag (§ 276 Abs. 2) oder in der Beitrittserklärung (§ 258 Abs. 1) beantragt wird oder
-- 2. wenn es der Referent (§ 270 Abs. 3) für erforderlich hält.
-(2) Obliegt die Entscheidung über die Berufung dem gesamten Berufungssenat, so hat eine mündliche Verhandlung weiters stattzufinden,
-- 1. wenn es der Vorsitzende für erforderlich hält oder
-- 2. wenn es der Berufungssenat auf Antrag eines Mitglieds beschließt.
-(3) Der Berufungssenat kann ungeachtet eines Antrages (Abs. 1 Z 1) von einer mündlichen Verhandlung absehen, wenn die Berufung zurückzuweisen (§ 273) oder als zurückgenommen (§ 85 Abs. 2, § 86a Abs. 1) oder als gegenstandslos (§ 256 Abs. 3, § 274) zu erklären ist oder wenn eine Aufhebung nach § 289 Abs. 1 erfolgt.
-(4) Der Vorsitzende des Berufungssenates hat den Ort und den Zeitpunkt der Verhandlung zu bestimmen. Hat eine mündliche Verhandlung stattzufinden, so sind die Parteien mit dem Beifügen vorzuladen, dass ihr Fernbleiben der Durchführung der Verhandlung nicht entgegensteht.
-(5) Obliegt die Entscheidung über die Berufung dem Referenten (§ 270 Abs. 3) und hat nach Abs. 1 eine mündliche Verhandlung stattzufinden, so sind Abs. 3 und 4 sowie § 283 Abs. 1, § 285 Abs. 1, 2, 5, 6 und 7 und § 287 Abs. 4 sinngemäß anzuwenden; hiebei sind die Obliegenheiten und Befugnisse des Vorsitzenden dem Referenten auferlegt bzw. eingeräumt.
+**21. Säumnisbeschwerde**
+§ 284. (1) Wegen Verletzung der Entscheidungspflicht kann die Partei Beschwerde (Säumnisbeschwerde) beim Verwaltungsgericht erheben, wenn ihr Bescheide der Abgabenbehörden nicht innerhalb von sechs Monaten nach Einlangen der Anbringen oder nach dem Eintritt zur Verpflichtung zu ihrer amtswegigen Erlassung bekanntgegeben (§ 97) werden. Hiezu ist jede Partei befugt, der gegenüber der Bescheid zu ergehen hat.
+(2) Das Verwaltungsgericht hat der Abgabenbehörde aufzutragen, innerhalb einer Frist von bis zu drei Monaten ab Einlangen der Säumnisbeschwerde zu entscheiden und gegebenenfalls eine Abschrift des Bescheides vorzulegen oder anzugeben, warum eine Verletzung der Entscheidungspflicht nicht oder nicht mehr vorliegt. Die Frist kann einmal verlängert werden, wenn die Abgabenbehörde das Vorliegen von in der Sache gelegenen Gründen nachzuweisen vermag, die eine fristgerechte Entscheidung unmöglich machen.
+(3) Die Zuständigkeit zur Entscheidung geht erst dann auf das Verwaltungsgericht über, wenn die Frist (Abs. 2) abgelaufen ist oder wenn die Abgabenbehörde vor Ablauf der Frist mitteilt, dass keine Verletzung der Entscheidungspflicht vorliegt.
+(4) Säumnisbeschwerden sind mit Erkenntnis abzuweisen, wenn die Verspätung nicht auf ein überwiegendes Verschulden der Abgabenbehörde zurückzuführen ist.
+(5) Das Verwaltungsgericht kann sein Erkenntnis vorerst auf die Entscheidung einzelner maßgeblicher Rechtsfragen beschränken und der Abgabenbehörde auftragen, den versäumten Bescheid unter Zugrundelegung der hiermit festgelegten Rechtsanschauung binnen bestimmter, acht Wochen nicht übersteigender Frist zu erlassen. Kommt die Abgabenbehörde dem Auftrag nicht nach, so entscheidet das Verwaltungsgericht über die Beschwerde durch Erkenntnis in der Sache selbst.
+(6) Partei im Beschwerdeverfahren ist auch die Abgabenbehörde, deren Säumnis geltend gemacht wird.
+(7) Sinngemäß sind anzuwenden:
+- a) § 256 Abs. 1 und 3 (Zurücknahme der Beschwerde),
+- b) § 260 Abs. 1 lit. a (Unzulässigkeit),
+- c) § 265 Abs. 6 (Verständigungspflichten),
+- d) § 266 (Vorlage der Akten),
+- e) § 268 (Ablehnung wegen Befangenheit oder Wettbewerbsgefährdung),
+- f) § 269 (Obliegenheiten und Befugnisse, Ermittlungen, Erörterungstermin),
+- g) §§ 272 bis 277 (Verfahren),
+- h) § 280 (Inhalt des Erkenntnisses oder des Beschlusses).
 
 ## § 285
-<!-- {"label":"§ 285","id":"NOR40047429","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 285","id":"NOR40145119","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 285. (1) Der Vorsitzende des Berufungssenates hat die mündliche Verhandlung zu eröffnen, zu leiten, erforderlichenfalls zu vertagen und zu schließen. Er hat dafür zu sorgen, dass die Sache vollständig, erforderlichenfalls in Rede und Gegenrede, erörtert wird. Er hat das Wort zu erteilen und kann es bei Missbrauch entziehen.
-(2) Der Referent (§ 270 Abs. 3) hat die Sache vorzutragen und über die Ergebnisse etwa bereits durchgeführter Beweisaufnahmen oder vorangegangener mündlicher Verhandlungen zu berichten. Dann hat der Berufungssenat erforderlichenfalls weitere Beweisaufnahmen vorzunehmen und die Parteien zu hören. Das letzte Wort kommt den Parteien (§ 78) zu.
-(3) Die mündliche Verhandlung ist öffentlich. Die Öffentlichkeit ist auf Anordnung des Vorsitzenden auszuschließen,
-- 1. soweit eine Partei (§ 78) es verlangt,
-- 2. von Amts wegen oder auf Antrag der Abgabenbehörde erster Instanz (§ 276 Abs. 7), eines Zeugen, einer Auskunftsperson oder eines Sachverständigen, soweit unter die abgabenrechtliche Geheimhaltungspflicht (§ 48a) oder unter andere Geheimhaltungspflichten fallende Umstände erörtert werden oder soweit die Öffentlichkeit der Verhandlung die Interessen der Abgabenerhebung beeinträchtigen würde.
-(4) Bei Verhandlungen und sonstigen Amtshandlungen dürfen nur unbewaffnete Personen anwesend sein. Dies gilt nicht für Personen, die vermöge ihres öffentlichen Dienstes zum Tragen einer Waffe verpflichtet sind oder mit der Sicherung von Amtshandlungen oder Amtsräumen beauftragt sind.
-(5) Fernseh- und Hörfunkaufnahmen und -übertragungen, jede sonstige Form von Bild- und Tonübertragungen sowie Film- und Fotoaufnahmen von Verhandlungen sind unzulässig. Tonaufnahmen sind nur zulässig, soweit sie für die Abfassung der Niederschrift (§ 87 Abs. 6) gestattet sind.
-(6) Außer den Mitgliedern des Berufungssenates sind auch die Parteien berechtigt, an Personen, die einvernommen werden, Fragen zu stellen. Der Vorsitzende kann Fragen, die nicht der Klärung des Sachverhaltes dienen, zurückweisen.
-(7) Über den Verlauf der mündlichen Verhandlung ist eine Niederschrift aufzunehmen. Die Niederschrift hat die Namen der Mitglieder des Berufungssenates und des etwa beigezogenen Schriftführers, die Namen der zur Verhandlung erschienenen Parteien und ihrer Vertreter sowie die wesentlichen Vorkommnisse der Verhandlung, insbesondere das Parteienvorbringen und die Anträge der Parteien, die über diese Anträge gefassten Beschlüsse des Berufungssenates sowie die durchgeführten Beweisaufnahmen zu enthalten. Die Niederschrift ist vom Vorsitzenden und vom Schriftführer zu unterfertigen.
+§ 285. (1) Die Säumnisbeschwerde hat zu enthalten:
+- a) die Bezeichnung der säumigen Abgabenbehörde;
+- b) die Darstellung des Inhaltes des unerledigten Antrages bzw. der Angelegenheit, in der eine Verpflichtung zur amtswegigen Erlassung eines Bescheides besteht;
+- c) die Angaben, die zur Beurteilung des Ablaufes der Frist des § 284 Abs. 1 notwendig sind.
+(2) Die Frist des § 284 Abs. 2 wird durch einen Mängelbehebungsauftrag (§ 85 Abs. 2) gehemmt. Die Hemmung beginnt mit dem Tag der Zustellung des Mängelbehebungsauftrages und endet mit Ablauf der Mängelbehebungsfrist oder mit dem früheren Tag des Einlangens der Mängelbehebung beim Verwaltungsgericht.
 
 ## § 286
-<!-- {"label":"§ 286","id":"NOR40032034","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 286","id":"NOR40145120","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 286. (1) Der Berufungssenat hat über die Berufung zu beraten und über die Entscheidung sowie über allfällige Vorfragen abzustimmen. Hat eine mündliche Verhandlung stattgefunden, so ist die Beratung und Abstimmung im Anschluss an die Verhandlung durchzuführen. Die Beratung und Abstimmung ist nicht öffentlich.
-(2) Der Berufungssenat kann nach Entscheidung über die maßgebenden Sach- und Rechtsfragen einstimmig beschließen, dass die Berechnung der Bemessungsgrundlagen und der Höhe der Abgabe erst anlässlich der schriftlichen Ausfertigung der Berufungsentscheidung ohne neuerliche Beschlussfassung des gesamten Berufungssenates zu erfolgen hat.
+§ 286. Ist wegen einer gleichen oder ähnlichen Rechtsfrage eine Säumnisbeschwerde anhängig oder schwebt sonst vor einem Gericht oder einer Verwaltungsbehörde ein Verfahren, dessen Ausgang von wesentlicher Bedeutung für die Entscheidung in der Angelegenheit, in der die Säumnisbeschwerde eingebracht wurde, ist, so kann das Verwaltungsgericht die Entscheidung über die Säumnisbeschwerde unter Mitteilung der hiefür maßgebenden Gründe mit Beschluss aussetzen, sofern nicht überwiegende Interessen der Partei (§ 78) entgegenstehen. Während der Zeit der Wirksamkeit des Aussetzungsbescheides ist die Frist des § 284 Abs. 2 gehemmt. Nach Beendigung des Verfahrens, das Anlass zur Aussetzung gegeben hat, ist das ausgesetzte Verfahren von Amts wegen fortzusetzen.
 
 ## § 287
-<!-- {"label":"§ 287","id":"NOR40032035","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 287","id":"NOR40145121","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 287. (1) Der Vorsitzende hat die Beratung und Abstimmung des Berufungssenates zu leiten. Der Referent hat seine Stimme als erster, der Vorsitzende als letzter abzugeben. Ist der Vorsitzende selbst zum Referenten bestellt, so gibt er seine Stimme als letzter ab. Im Übrigen haben die dem Lebensalter nach jüngeren Mitglieder vor den älteren zu stimmen. Kein Mitglied des Berufungssenates darf die Abgabe der Stimme über eine zur Beschlussfassung gestellte Frage verweigern. Dies gilt auch dann, wenn ein Mitglied bei der Abstimmung über eine früher gestellte Frage in der Minderheit geblieben ist.
-(2) Der Berufungssenat fasst seine Beschlüsse mit einfacher Mehrheit. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag. Bilden sich wegen eines Betrages, über den ein Beschluss zu fassen ist, mehr als zwei Meinungen, so werden die Stimmen für den höchsten Betrag jenen für den nächstniedrigeren Betrag hinzugezählt, bis sich eine Mehrheit ergibt.
-(3) Über die Beratung und Abstimmung des Berufungssenates ist eine Niederschrift aufzunehmen, die vom Vorsitzenden und vom etwa beigezogenen Schriftführer zu unterfertigen ist. Diese Niederschrift ist von der nach § 285 Abs. 7 aufgenommenen Niederschrift zu trennen.
-(4) Wird die mündliche Verhandlung nicht vertagt, so schließt sie mit der Verkündung der Entscheidung über die Berufung, die jedoch immer auch zugestellt werden muss, oder mit der Verkündung des Beschlusses, dass die Entscheidung der schriftlichen Ausfertigung vorbehalten bleibt. Die Verkündung obliegt dem Vorsitzenden.
+**22. Nebenansprüche**
+§ 287. (1) Die Einhebung und zwangsweise Einbringung der von Verwaltungsgerichten mit Beschluss festgesetzten Nebenansprüche obliegt der vom Verwaltungsgericht bestimmten Abgabenbehörde.
+(2) Für solche Beschlüsse gelten die §§ 293, 303, 304 und 307 sinngemäß. Solche Maßnahmen obliegen dem Verwaltungsgericht.
 
 ## § 288
-<!-- {"label":"§ 288","id":"NOR40043944","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 288","id":"NOR40145122","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-**8. Berufungsentscheidung.**
-§ 288. (1) Das Berufungsverfahren abschließende Erledigungen der Abgabenbehörde zweiter Instanz haben zu enthalten:
-- a) die Namen der Parteien des Berufungsverfahrens und ihrer Vertreter,
-- b) die Bezeichnung des angefochtenen Bescheides,
-- c) den Spruch,
-- d) die Begründung.
-(2) Erledigungen des gesamten Berufungssenates (§ 270 Abs. 5) haben auch die Namen der Senatsmitglieder und des etwa beigezogenen Schriftführers zu enthalten. Sie sind vom Vorsitzenden des Berufungssenates zu unterfertigen.
+**23. Zweistufiger Instanzenzug bei Gemeinden**
+§ 288. (1) Besteht ein zweistufiger Instanzenzug für Angelegenheiten des eigenen Wirkungsbereiches der Gemeinden, so gelten für das Berufungsverfahren die für Bescheidbeschwerden und für den Inhalt der Berufungsentscheidungen die für Beschwerdevorentscheidungen anzuwendenden Bestimmungen sinngemäß. Weiters sind die Beschwerden betreffenden Bestimmungen (insbesondere die §§ 76 Abs. 1 lit. d, 209a, 212 Abs. 4, 212a und 254) sowie § 93 Abs. 3 lit. b und Abs. 4 bis 6 sinngemäß anzuwenden.
+(2) Im Berufungsverfahren sind die §§ 278 und 279 Abs. 3 (Aufhebung unter Zurückverweisung, Bindung an Rechtsanschauung) nicht anzuwenden.
+(3) Besteht ein zweistufiger Instanzenzug (Abs. 1), so sind die §§ 262 bis 264 (Beschwerdevorentscheidung, Vorlageantrag) im Beschwerdeverfahren nicht anzuwenden.
 
 ## § 289
-<!-- {"label":"§ 289","id":"NOR40104690","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 289","id":"NOR40145123","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 289. (1) Ist die Berufung weder zurückzuweisen (§ 273) noch als zurückgenommen (§ 85 Abs. 2, § 86a Abs. 1) oder als gegenstandslos (§ 256 Abs. 3, § 274) zu erklären, so kann die Abgabenbehörde zweiter Instanz die Berufung durch Aufhebung des angefochtenen Bescheides und allfälliger Berufungsvorentscheidungen unter Zurückverweisung der Sache an die Abgabenbehörde erster Instanz erledigen, wenn Ermittlungen (§ 115 Abs. 1) unterlassen wurden, bei deren Durchführung ein anders lautender Bescheid hätte erlassen werden oder eine Bescheiderteilung hätte unterbleiben können. Im weiteren Verfahren sind die Behörden an die für die Aufhebung maßgebliche, im Aufhebungsbescheid dargelegte Rechtsanschauung gebunden. Durch die Aufhebung des angefochtenen Bescheides tritt das Verfahren in die Lage zurück, in der es sich vor Erlassung dieses Bescheides befunden hat. Soweit die Verjährung der Festsetzung einer Abgabe in einer Berufungsentscheidung (Abs. 2) nicht entgegenstehen würde, steht sie auch nicht der Abgabenfestsetzung im den aufgehobenen Bescheid ersetzenden Bescheid der Abgabenbehörde erster Instanz entgegen; § 209a gilt sinngemäß.
-(2) Außer in den Fällen des Abs. 1 hat die Abgabenbehörde zweiter Instanz immer in der Sache selbst zu entscheiden. Sie ist berechtigt, sowohl im Spruch als auch hinsichtlich der Begründung ihre Anschauung an die Stelle jener der Abgabenbehörde erster Instanz zu setzen und demgemäß den angefochtenen Bescheid nach jeder Richtung abzuändern, aufzuheben oder die Berufung als unbegründet abzuweisen.
-(3) Im Verfahren betreffend Bescheide, die Berufungsentscheidungen (Abs. 2) abändern, aufheben oder ersetzen, sind die Behörden an die für die Berufungsentscheidung maßgebliche, dort dargelegte Rechtsanschauung gebunden.
+**24. Klaglosstellung**
+§ 289. (1) Das Verwaltungsgericht kann Erkenntnisse und Beschlüsse nur aufheben, wenn sie beim Verwaltungsgerichtshof mit Revision oder beim Verfassungsgerichtshof mit Beschwerde angefochten sind, und zwar
+- a) wegen Rechtswidrigkeit ihres Inhaltes, oder
+- b) wenn sie von einem unzuständigen Verwaltungsgericht, von einem hiezu nicht berufenen Organ oder von einem nicht richtig zusammengesetzten Senat erlassen wurden, oder
+- c) wenn der ihnen zugrunde gelegte Sachverhalt in einem wesentlichen Punkt unrichtig festgestellt oder aktenwidrig angenommen wurde, oder
+- d) wenn Verfahrensvorschriften außer Acht gelassen wurden, bei deren Einhaltung ein anders lautendes Erkenntnis oder ein anders lautender Beschluss hätte erlassen werden können.
+(2) Eine Aufhebung (Abs. 1) darf in jedem Beschwerdeverfahren nur einmal erfolgen. Sie ist bis zum Ablauf von fünf Jahren ab Bekanntgabe (§ 97) des angefochtenen Erkenntnisses bzw. Beschlusses zulässig.
+(3) Durch die Aufhebung tritt das Verfahren in die Lage zurück, in der es sich vor Erlassung des aufgehobenen Erkenntnisses bzw. Beschlusses befunden hat.
 
 ## § 290
-<!-- {"label":"§ 290","id":"NOR40143755","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 290","id":"NOR40145124","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 290. (1) Im Berufungsverfahren können nur einheitliche Entscheidungen getroffen werden. Die Berufungsentscheidung wirkt für und gegen die gleichen Personen wie der angefochtene Bescheid.
-(2) Eine Berufungsentscheidung über das Bestehen und die Höhe einer Abgabenschuld, die auf Grund eines vom Haftungspflichtigen eingebrachten Rechtsmittels (§ 248) ergeht, wirkt auch für und gegen den Abgabepflichtigen, soweit sich nicht aus § 289 Abs. 1 oder 3 anderes ergibt.
-(3) Eine einheitliche Entscheidung unterbleibt abweichend von Abs. 1, wenn in einem Dokument, das Form und Inhalt eines Feststellungsbescheides (§ 188) hat, gemeinschaftliche Einkünfte auch Personen oder Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit zugerechnet werden, die nicht oder nicht mehr rechtlich existent sind (insbesondere infolge Todes, Beendigung der Gesellschaft, Gesamtrechtsnachfolge) oder die nicht oder nicht mehr handlungsfähig sind (zB infolge Sachwalterbestellung). Dies steht der Wirksamkeit als Berufungsentscheidung nicht entgegen. Ein solcher Bescheid wirkt lediglich gegenüber den übrigen, denen Einkünfte zugerechnet werden.
+**25. Antrag auf Vorabentscheidung**
+§ 290. (1) Ein Beschluss des Verwaltungsgerichtes, dem Gerichtshof der Europäischen Union eine Frage zur Vorabentscheidung nach Art. 267 des Vertrages über die Arbeitsweise der Europäischen Union (AEUV) vorzulegen, ist den Parteien zuzustellen.
+(2) Nach Vorlage (Abs. 1) dürfen bis zum Einlangen der Vorabentscheidung nur solche Amtshandlungen vorgenommen werden, die durch die Vorabentscheidung nicht beeinflusst werden können oder die die Frage nicht abschließend regeln und keinen Aufschub gestatten.
+(3) Erachtet das Verwaltungsgericht die noch nicht ergangene Vorabentscheidung für ihre Entscheidung in der Sache nicht mehr für erforderlich, so hat sie ihren Antrag unverzüglich zurückzuziehen. Hievon sind die Parteien in Kenntnis zu setzen.
 
 ## § 291
-<!-- {"label":"§ 291","id":"NOR40032040","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 291","id":"NOR40145125","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 291. (1) Gegen Bescheide der Abgabenbehörden zweiter Instanz ist ein ordentliches Rechtsmittel nicht zulässig.
-(2) Der Bundesminister für Finanzen ist nicht berechtigt, an Stelle des unabhängigen Finanzsenates nach § 22 Verwaltungsgerichtshofgesetz 1985 in das Verfahren einzutreten.
+§ 291. (1) Soweit die Bundes- oder Landesgesetze nicht anderes vorsehen, ist das Verwaltungsgericht verpflichtet, über Anträge der Parteien und über Beschwerden ohne unnötigen Aufschub, spätestens aber sechs Monate nach deren Einlangen zu entscheiden. Im Verfahren über Bescheidbeschwerden beginnt die Entscheidungsfrist mit der Vorlage der Beschwerde (§ 265). In den Fällen des § 284 Abs. 5 beginnt die Entscheidungsfrist mit Ablauf der vom Verwaltungsgericht gesetzten Frist.
+(2) Die Zeit eines Verfahrens vor dem Verfassungsgerichtshof gemäß Art. 139, 139a, 140 und 140a B-VG oder eines Vorabentscheidungsverfahrens vor dem Gerichtshof der Europäischen Union ist in die Entscheidungsfrist nach Abs. 1 nicht einzurechnen.
 
 ## § 292
-<!-- {"label":"§ 292","id":"NOR40032041","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 292","id":"NOR40189985","since":"2017-01-01","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 § 292. Das Recht, gegen die Entscheidung über eine Berufung durch den unabhängigen Finanzsenat wegen Rechtswidrigkeit ihres Inhaltes oder wegen Rechtswidrigkeit infolge Verletzung von Verfahrensvorschriften Beschwerde gemäß Artikel 131 Abs. 2 Bundes-Verfassungsgesetz an den Verwaltungsgerichtshof zu erheben, wird auch der Abgabenbehörde erster Instanz (§ 276 Abs. 7) eingeräumt.
 
@@ -2277,9 +2383,9 @@ Ein Verlangen nach Z 2 ist zulässig, wenn die zu entscheidenden Fragen besonder
 § 293. Die Abgabenbehörde kann auf Antrag einer Partei (§ 78) oder von Amts wegen in einem Bescheid unterlaufene Schreib- und Rechenfehler oder andere offenbar auf einem ähnlichen Versehen beruhende tatsächliche oder ausschließlich auf dem Einsatz einer automationsunterstützten Datenverarbeitungsanlage beruhende Unrichtigkeiten berichtigen.
 
 ## § 293a
-<!-- {"label":"§ 293a","id":"NOR40032043","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 293a","id":"NOR40145128","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 293a. Die Abgabenbehörde kann auf Antrag einer Partei oder von Amts wegen einen unmittelbar auf einer unrichtigen oder nachträglich unrichtig gewordenen Verbuchung der Gebarung beruhenden Nebengebührenbescheid aufheben oder ändern.
+293a. Verletzt die Angabe der Einkunftsart in der Begründung (§ 93 Abs. 3 lit. a) eines Abgabenbescheides rechtliche Interessen der Partei (§ 78), so kann sie auf Antrag der Partei auch dann berichtigt werden, wenn eine Berichtigung nach § 293 nicht zulässig ist.
 
 ## § 293b
 <!-- {"label":"§ 293b","id":"NOR40032044","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
@@ -2287,16 +2393,17 @@ Ein Verlangen nach Z 2 ist zulässig, wenn die zu entscheidenden Fragen besonder
 § 293b. Die Abgabenbehörde kann auf Antrag einer Partei (§ 78) oder von Amts wegen einen Bescheid insoweit berichtigen, als seine Rechtswidrigkeit auf der Übernahme offensichtlicher Unrichtigkeiten aus Abgabenerklärungen beruht.
 
 ## § 294
-<!-- {"label":"§ 294","id":"NOR40032045","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 294","id":"NOR40145129","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 294. (1) Eine Änderung oder Zurücknahme eines Bescheides, der Begünstigungen, Berechtigungen oder die Befreiung von Pflichten betrifft, durch die Abgabenbehörde ist - soweit nicht Widerruf oder Bedingungen vorbehalten sind - nur zulässig,
+§ 294. (1) Eine Änderung oder Zurücknahme eines Bescheides, der Begünstigungen, Berechtigungen oder die Befreiung von Pflichten betrifft, durch die Abgabenbehörde ist soweit nicht Widerruf oder Bedingungen vorbehalten sind nur zulässig,
 - a) wenn sich die tatsächlichen Verhältnisse geändert haben, die für die Erlassung des Bescheides maßgebend gewesen sind, oder
 - b) wenn das Vorhandensein dieser Verhältnisse auf Grund unrichtiger oder irreführender Angaben zu Unrecht angenommen worden ist.
 (2) Die Änderung oder Zurücknahme kann ohne Zustimmung der betroffenen Parteien mit rückwirkender Kraft nur ausgesprochen werden, wenn der Bescheid durch wissentlich unwahre Angaben oder durch eine strafbare Handlung herbeigeführt worden ist.
 (3) Die Bestimmungen der Abgabenvorschriften über die Änderung und den Widerruf von Bescheiden der im Abs. 1 bezeichneten Art bleiben unberührt.
+(4) Die Entscheidung über Änderungen und Zurücknahmen nach Abs. 1 und 2 steht der Abgabenbehörde zu, die für die Erlassung des zu ändernden bzw. zurückzunehmenden Bescheides zuständig war oder vor Übergang der Zuständigkeit als Folge einer Bescheidbeschwerde oder einer Säumnisbeschwerde (§ 284 Abs. 3) zuständig gewesen wäre. Ist die diesbezügliche Zuständigkeit auf eine andere Abgabenbehörde übergegangen, so steht die Entscheidung der zuletzt zuständig gewordenen Abgabenbehörde zu.
 
 ## § 295
-<!-- {"label":"§ 295","id":"NOR40130713","since":"2011-09-01","amended_by":"BGBl. I Nr. 76/2011"} -->
+<!-- {"label":"§ 295","id":"NOR40149208","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
 
 § 295. (1) Ist ein Bescheid von einem Feststellungsbescheid abzuleiten, so ist er ohne Rücksicht darauf, ob die Rechtskraft eingetreten ist, im Fall der nachträglichen Abänderung, Aufhebung oder Erlassung des Feststellungsbescheides von Amts wegen durch einen neuen Bescheid zu ersetzen oder, wenn die Voraussetzungen für die Erlassung des abgeleiteten Bescheides nicht mehr vorliegen, aufzuheben. Mit der Änderung oder Aufhebung des abgeleiteten Bescheides kann gewartet werden, bis die Abänderung oder Aufhebung des Feststellungsbescheides oder der nachträglich erlassene Feststellungsbescheid rechtskräftig geworden ist.
 (2) Ist ein Bescheid von einem Abgaben-, Meß-, Zerlegungs- oder Zuteilungsbescheid abzuleiten, so gilt Abs. 1 sinngemäß.
@@ -2309,9 +2416,10 @@ gerichtet ist, als nicht zulässig zurückgewiesen, weil das Dokument kein Besch
 Anm. 1: Der Verfassungsgerichtshof hat mit Erkenntnis vom 4. Dezember 2019, G 159/2019-13, G 226/2019-11, G 248/2019-8 der Bundeskanzlerin zugestellt am 23. Dezember 2019, zu Recht erkannt, dass der Satz „Der Antrag ist vor Ablauf der für Wiederaufnahmsanträge nach § 304 maßgeblichen Frist zu stellen.“ in Abs. 4 idF BGBl. I Nr. 76/2011 verfassungswidrig war (vgl. BGBl. I Nr. 2/2020).)
 
 ## § 295a
-<!-- {"label":"§ 295a","id":"NOR40047430","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 295a","id":"NOR40145152","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 295a. Ein Bescheid kann auf Antrag der Partei (§ 78) oder von Amts wegen insoweit abgeändert werden, als ein Ereignis eintritt, das abgabenrechtliche Wirkung für die Vergangenheit auf den Bestand oder Umfang eines Abgabenanspruches hat.
+§ 295a. (1) Ein Bescheid kann auf Antrag der Partei (§ 78) oder von Amts wegen insoweit abgeändert werden, als ein Ereignis eintritt, das abgabenrechtliche Wirkung für die Vergangenheit auf den Bestand oder Umfang eines Abgabenanspruches hat.
+(2) Die Entscheidung über die Abänderung steht der Abgabenbehörde zu, die für die Erlassung des abzuändernden Bescheides zuständig war oder vor Übergang der Zuständigkeit als Folge einer Bescheidbeschwerde oder einer Säumnisbeschwerde (§ 284 Abs. 3) zuständig gewesen wäre. Ist die diesbezügliche Zuständigkeit auf eine andere Abgabenbehörde übergegangen, so steht die Entscheidung der zuletzt zuständig gewordenen Abgabenbehörde zu.
 
 ## § 297
 <!-- {"label":"§ 297","id":"NOR12044072","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
@@ -2325,57 +2433,52 @@ Anm. 1: Der Verfassungsgerichtshof hat mit Erkenntnis vom 4. Dezember 2019, G 15
 § 298. Ein Abgabenbescheid, in dem der Abgabenbetrag auf Grund eines Steuermeßbetrages unter Anwendung eines Hundertsatzes (Hebesatzes) berechnet wurde, ist im Fall einer nachträglichen Änderung des Hebesatzes von Amts wegen durch einen neuen Abgabenbescheid zu ersetzen.
 
 ## § 299
-<!-- {"label":"§ 299","id":"NOR40104692","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 299","id":"NOR40145131","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 299. (1) Die Abgabenbehörde erster Instanz kann auf Antrag der Partei oder von Amts wegen einen Bescheid der Abgabenbehörde erster Instanz aufheben, wenn der Spruch des Bescheides sich als nicht richtig erweist.
+§ 299. (1) Die Abgabenbehörde kann auf Antrag der Partei oder von Amts wegen einen Bescheid der Abgabenbehörde aufheben, wenn der Spruch des Bescheides sich als nicht richtig erweist. Der Antrag hat zu enthalten:
+- a) die Bezeichnung des aufzuhebenden Bescheides;
+- b) die Gründe, auf die sich die behauptete Unrichtigkeit stützt.
 (2) Mit dem aufhebenden Bescheid ist der den aufgehobenen Bescheid ersetzende Bescheid zu verbinden. Dies gilt nur, wenn dieselbe Abgabenbehörde zur Erlassung beider Bescheide zuständig ist.
 (3) Durch die Aufhebung des aufhebenden Bescheides (Abs. 1) tritt das Verfahren in die Lage zurück, in der es sich vor der Aufhebung (Abs. 1) befunden hat.
 
 ## § 300
-<!-- {"label":"§ 300","id":"NOR40104693","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 300","id":"NOR40145132","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 300. (1) Abgabenbehörden können einen von ihnen selbst erlassenen, beim Verwaltungsgerichtshof oder Verfassungsgerichtshof mit Beschwerde angefochtenen Bescheid aufheben,
-- a) wegen Rechtswidrigkeit seines Inhaltes, oder
-- b) wenn er von einer unzuständigen Behörde, von einem hiezu nicht berufenen Organ oder von einem nicht richtig zusammengesetzten Kollegialorgan einer Behörde erlassen wurde, oder
-- c) wenn der dem Bescheid zugrunde liegende Sachverhalt in einem wesentlichen Punkt unrichtig festgestellt oder aktenwidrig angenommen wurde, oder
-- d) wenn Verfahrensvorschriften außer Acht gelassen wurden, bei deren Einhaltung ein anders lautender Bescheid hätte erlassen werden oder eine Bescheiderteilung hätte unterbleiben können.
-(2) Eine Aufhebung (Abs. 1) darf in jedem Abgabenverfahren nur einmal erfolgen.
-(3) Durch die Aufhebung eines Bescheides tritt das Verfahren in die Lage zurück, in der es sich vor Erlassung des aufgehobenen Bescheides befunden hat.
+§ 300. (1) Ab Stellung des Vorlageantrages bzw. in den Fällen des § 262 Abs. 2 bis 4 (Unterbleiben einer Beschwerdevorentscheidung) ab Einbringung der Bescheidbeschwerde können Abgabenbehörden beim Verwaltungsgericht mit Bescheidbeschwerde angefochtene Bescheide und allfällige Beschwerdevorentscheidungen bei sonstiger Nichtigkeit weder abändern noch aufheben. Sie können solche Bescheide, wenn sich ihr Spruch als nicht richtig erweist, nur dann aufheben,
+- a) wenn der Beschwerdeführer einer solchen Aufhebung gegenüber dem Verwaltungsgericht nach Vorlage der Beschwerde zugestimmt hat und
+- b) wenn das Verwaltungsgericht mit Beschluss die Zustimmungserklärung an die Abgabenbehörde unter Setzung einer angemessenen Frist zur Aufhebung weitergeleitet hat und
+- c) wenn die Frist (lit. b) noch nicht abgelaufen ist.
+(2) Vor Ablauf der Frist des Abs. 1 lit. b kann das Verwaltungsgericht über die Beschwerde weder mit Erkenntnis noch mit Beschluss absprechen, es sei denn, die Abgabenbehörde teilt mit, dass sie keine Aufhebung vornehmen wird.
+(3) Mit dem aufhebenden Bescheid ist der den aufgehobenen Bescheid ersetzende Bescheid zu verbinden.
+(4) Aufhebungen (Abs. 1) sind bis zur abschließenden Erledigung der Bescheidbeschwerde durch das Verwaltungsgericht zulässig.
+(5) Durch die Bekanntgabe der Aufhebung (Abs. 1) lebt die Entscheidungspflicht des § 291 wieder auf. Die Abgabenbehörde hat das Verwaltungsgericht unverzüglich von der Aufhebung zu verständigen.
 
 ## § 302
-<!-- {"label":"§ 302","id":"NOR40104694","since":"2009-11-01","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 302","id":"NOR40145133","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 302. (1) Abänderungen, Zurücknahmen und Aufhebungen von Bescheiden sind, soweit nicht anderes bestimmt ist, bis zum Ablauf der Verjährungsfrist, Aufhebungen gemäß § 299 jedoch bis zum Ablauf eines Jahres nach Bekanntgabe (§ 97) des Bescheides zulässig.
 (2) Darüber hinaus sind zulässig:
 - a) Berichtigungen nach § 293 innerhalb eines Jahres ab Rechtskraft des zu berichtigenden Bescheides oder wenn der Antrag auf Berichtigung innerhalb dieses Jahres eingebracht ist, auch nach Ablauf dieses Jahres;
-- b) Aufhebungen nach § 299 auch dann, wenn der Antrag auf Aufhebung vor Ablauf der sich aus Abs. 1 ergebenden Jahresfrist eingebracht ist;
-- c) (Anm.: aufgehoben durch BGBl. I Nr. 20/2009)
-- d) Aufhebungen nach § 300 bis zum Ablauf von fünf Jahren ab Rechtskraft des angefochtenen Bescheides.
+- b) Aufhebungen nach § 299 auch dann, wenn der Antrag auf Aufhebung vor Ablauf der sich aus Abs. 1 ergebenden Jahresfrist eingebracht ist.
+(Anm.: lit. c) aufgehoben durch BGBl. I Nr. 20/2009)
+(Anm.: lit. d) aufgehoben durch BGBl. I Nr. 14/2013)
 
 ## § 303
-<!-- {"label":"§ 303","id":"NOR40032049","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 303","id":"NOR40145134","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **2. Wiederaufnahme des Verfahrens.**
-§ 303. (1) Dem Antrag einer Partei auf Wiederaufnahme eines durch Bescheid abgeschlossenen Verfahrens ist stattzugeben, wenn ein Rechtsmittel gegen den Bescheid nicht oder nicht mehr zulässig ist und
-- a) der Bescheid durch Fälschung einer Urkunde, falsches Zeugnis oder eine andere gerichtlich strafbare Tat herbeigeführt oder sonstwie erschlichen worden ist, oder
-- b) Tatsachen oder Beweismittel neu hervorkommen, die im abgeschlossenen Verfahren ohne grobes Verschulden der Partei nicht geltend gemacht werden konnten, oder
-- c) der Bescheid von Vorfragen abhängig war und nachträglich über eine solche Vorfrage von der hiefür zuständigen Behörde (Gericht) in wesentlichen Punkten anders entschieden wurde
+§ 303. (1) Ein durch Bescheid abgeschlossenes Verfahren kann auf Antrag einer Partei oder von Amts wegen wiederaufgenommen werden, wenn
+- a) der Bescheid durch eine gerichtlich strafbare Tat herbeigeführt oder sonstwie erschlichen worden ist, oder
+- b) Tatsachen oder Beweismittel im abgeschlossenen Verfahren neu hervorgekommen sind, oder
+- c) der Bescheid von Vorfragen (§ 116) abhängig war und nachträglich über die Vorfrage von der Verwaltungsbehörde bzw. dem Gericht in wesentlichen Punkten anders entschieden worden ist,
 und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Ergebnis des Verfahrens einen im Spruch anders lautenden Bescheid herbeigeführt hätte.
-(2) Der Antrag auf Wiederaufnahme gemäß Abs. 1 ist binnen einer Frist von drei Monaten von dem Zeitpunkt an, in dem der Antragsteller nachweislich von dem Wiederaufnahmsgrund Kenntnis erlangt hat, bei der Abgabenbehörde einzubringen, die im abgeschlossenen Verfahren den Bescheid in erster Instanz erlassen hat.
-(3) Wenn die Zuständigkeit zur Abgabenerhebung auf eine andere Abgabenbehörde übergegangen ist, kann der Antrag auf Wiederaufnahme des Verfahrens auch bei der Abgabenbehörde erster Instanz eingebracht werden, die im Zeitpunkt der Antragstellung zur Abgabenerhebung zuständig ist.
-(4) Eine Wiederaufnahme des Verfahrens von Amts wegen ist unter den Voraussetzungen des Abs. 1 lit. a und c und in allen Fällen zulässig, in denen Tatsachen oder Beweismittel neu hervorkommen, die im Verfahren nicht geltend gemacht worden sind, und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Ergebnis des Verfahrens einen im Spruch anders lautenden Bescheid herbeigeführt hätte.
-
-## § 303a
-<!-- {"label":"§ 303a","id":"NOR40104695","since":"2009-03-26"} -->
-
-§ 303a. Der Wiederaufnahmsantrag hat zu enthalten:
+(2) Der Wiederaufnahmsantrag hat zu enthalten:
 - a) die Bezeichnung des Verfahrens, dessen Wiederaufnahme beantragt wird;
-- b) die Bezeichnung der Umstände (§ 303 Abs. 1), auf die der Antrag gestützt wird;
-- c) die Angaben, die zur Beurteilung der Rechtzeitigkeit des Antrags notwendig sind;
-- d) bei einem auf § 303 Abs. 1 lit. b gestützten Antrag weiters Angaben, die zur Beurteilung des fehlenden groben Verschuldens an der Nichtgeltendmachung im abgeschlossenen Verfahren notwendig sind.
+- b) die Bezeichnung der Umstände (Abs. 1), auf die der Antrag gestützt wird.
+(3) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung die für die Ermessensübung bedeutsamem Umstände zu bestimmen.
 
 ## § 304
-<!-- {"label":"§ 304","id":"NOR40051973","since":"2005-01-01","amended_by":"BGBl. I Nr. 57/2004"} -->
+<!-- {"label":"§ 304","id":"NOR40145135","since":"2014-01-01"} -->
 
 § 304. Nach Eintritt der Verjährung ist eine Wiederaufnahme des Verfahrens ausgeschlossen, sofern ihr nicht ein
 - a) innerhalb des Zeitraumes, bis zu dessen Ablauf die Wiederaufnahme von Amts wegen unter der Annahme einer Verjährungsfrist (§§ 207 bis 209 Abs. 2) von sieben Jahren zulässig wäre, oder
@@ -2383,10 +2486,9 @@ und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Er
 eingebrachter Antrag gemäß § 303 Abs. 1 zugrunde liegt.
 
 ## § 305
-<!-- {"label":"§ 305","id":"NOR40118963","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
+<!-- {"label":"§ 305","id":"NOR40145136","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 305. (1) Die Entscheidung über die Wiederaufnahme des Verfahrens steht der Abgabenbehörde zu, die den Bescheid in erster Instanz erlassen hat. Ist im abgeschlossenen Verfahren die Zuständigkeit gemäß § 311 Abs. 4 auf die Abgabenbehörde zweiter Instanz übergegangen, so steht die Entscheidung über die Wiederaufnahme des Verfahrens der Abgabenbehörde erster Instanz zu.
-(2) Wenn die Zuständigkeit zur Abgabenerhebung auf eine andere Abgabenbehörde übergegangen ist, steht die Entscheidung über die Wiederaufnahme der zuletzt zuständig gewordenen Abgabenbehörde zu.
+§ 305. Die Entscheidung über die Wiederaufnahme steht der Abgabenbehörde zu, die für die Erlassung des nach § 307 Abs. 1 aufzuhebenden Bescheides zuständig war oder vor Übergang der Zuständigkeit als Folge einer Bescheidbeschwerde oder einer Säumnisbeschwerde (§ 284 Abs. 3) zuständig gewesen wäre. Ist die diesbezügliche Zuständigkeit auf eine andere Abgabenbehörde übergegangen, so steht die Entscheidung der zuletzt zuständig gewordenen Abgabenbehörde zu.
 
 ## § 307
 <!-- {"label":"§ 307","id":"NOR40104696","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
@@ -2396,70 +2498,48 @@ eingebrachter Antrag gemäß § 303 Abs. 1 zugrunde liegt.
 (3) Durch die Aufhebung des die Wiederaufnahme des Verfahrens bewilligenden oder verfügenden Bescheides tritt das Verfahren in die Lage zurück, in der es sich vor seiner Wiederaufnahme befunden hat.
 
 ## § 308
-<!-- {"label":"§ 308","id":"NOR40073274","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
+<!-- {"label":"§ 308","id":"NOR40145137","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **3. Wiedereinsetzung in den vorigen Stand.**
-§ 308. (1) Gegen die Versäumung einer Frist (§§ 108 bis 110) ist auf Antrag der Partei, die durch die Versäumung einen Rechtsnachteil erleidet, die Wiedereinsetzung in den vorigen Stand zu bewilligen, wenn die Partei glaubhaft macht, daß sie durch ein unvorhergesehenes oder unabwendbares Ereignis verhindert war, die Frist einzuhalten. Daß der Partei ein Verschulden an der Versäumung zur Last liegt, hindert die Bewilligung der Wiedereinsetzung nicht, wenn es sich nur um einen minderen Grad des Versehens handelt.
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 124/2003)
-(3) Der Antrag auf Wiedereinsetzung muß binnen einer Frist von drei Monaten nach Aufhören des Hindernisses bei der Abgabenbehörde, bei der die Frist wahrzunehmen war, bei Versäumung einer Berufungsfrist oder einer Frist zur Stellung eines Vorlageantrages (§ 276 Abs. 2) bei der Abgabenbehörde erster oder zweiter Instanz eingebracht werden. Spätestens gleichzeitig mit dem Wiedereinsetzungsantrag hat der Antragsteller die versäumte Handlung nachzuholen.
-(4) Wenn die Zuständigkeit zur Abgabenerhebung auf eine andere Abgabenbehörde übergegangen ist, kann der Antrag unter gleichzeitiger Nachholung der versäumten Handlung auch bei der Abgabenbehörde erster Instanz eingebracht werden, die im Zeitpunkt der Antragstellung zur Abgabenerhebung zuständig ist.
-(5) (Anm.: aufgehoben durch BGBl. Nr. 680/1994)
+§ 308. (1) Gegen die Versäumung einer Frist (§§ 108 bis 110) oder einer mündlichen Verhandlung ist auf Antrag der Partei, die durch die Versäumung einen Rechtsnachteil erleidet, die Wiedereinsetzung in den vorigen Stand zu bewilligen, wenn die Partei glaubhaft macht, daß sie durch ein unvorhergesehenes oder unabwendbares Ereignis verhindert war, die Frist einzuhalten oder zur Verhandlung zu erscheinen. Daß der Partei ein Verschulden an der Versäumung zur Last liegt, hindert die Bewilligung der Wiedereinsetzung nicht, wenn es sich nur um einen minderen Grad des Versehens handelt.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 124/2003)
+(3) Der Antrag auf Wiedereinsetzung muss binnen einer Frist von drei Monaten nach Aufhören des Hindernisses bei der Behörde (Abgabenbehörde oder Verwaltungsgericht), bei der die Frist wahrzunehmen war bzw. bei der die Verhandlung stattfinden sollte, eingebracht werden. Bei Versäumnis einer Beschwerdefrist (§ 245) oder einer Frist zur Stellung eines Vorlageantrages (§ 264) gilt § 249 Abs. 1 dritter Satz sinngemäß. Im Fall der Versäumung einer Frist hat der Antragsteller spätestens gleichzeitig mit dem Wiedereinsetzungsantrag die versäumte Handlung nachzuholen.
+(4) Wenn die Zuständigkeit zur Abgabenerhebung auf eine andere Abgabenbehörde übergegangen ist, kann der Antrag unter gleichzeitiger Nachholung der versäumten Handlung auch bei der Abgabenbehörde eingebracht werden, die im Zeitpunkt der Antragstellung zur Abgabenerhebung zuständig ist.
+(Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 680/1994)
 
 ## § 309
-<!-- {"label":"§ 309","id":"NOR12055716","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 309","id":"NOR40145138","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 309. Nach Ablauf von fünf Jahren, vom Ende der versäumten Frist an gerechnet, ist ein Antrag auf Wiedereinsetzung in den vorigen Stand nicht mehr zulässig.
+§ 309. Nach Ablauf von fünf Jahren, vom Ende der versäumten Frist oder vom Termin der versäumten mündlichen Verhandlung an gerechnet, ist ein Antrag auf Wiedereinsetzung in den vorigen Stand nicht mehr zulässig.
 
 ## § 309a
-<!-- {"label":"§ 309a","id":"NOR40104697","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 309a","id":"NOR40145139","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 309a. Der Wiedereinsetzungsantrag hat zu enthalten:
-- a) die Bezeichnung der versäumten Frist;
+- a) die Bezeichnung der versäumten Frist oder der versäumten mündlichen Verhandlung;
 - b) die Bezeichnung des unvorhergesehenen oder unabwendbaren Ereignisses (§ 308 Abs. 1);
-- c) die Angaben, die zur Beurteilung des fehlenden groben Verschuldens an der Fristversäumung notwendig sind;
+- c) die Angaben, die zur Beurteilung des fehlenden groben Verschuldens an der Fristversäumung oder der Versäumung der mündlichen Verhandlung notwendig sind;
 - d) die Angaben, die zur Beurteilung der Rechtzeitigkeit des Antrags notwendig sind.
 
 ## § 310
-<!-- {"label":"§ 310","id":"NOR40118964","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
+<!-- {"label":"§ 310","id":"NOR40145140","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 310. (1) Zur Entscheidung über den Antrag auf Wiedereinsetzung in den vorigen Stand ist die Abgabenbehörde, bei der die versäumte Handlung vorzunehmen war, bei Versäumung einer Berufungsfrist oder einer Frist zur Stellung eines Vorlageantrages (§ 276 Abs. 2) die Abgabenbehörde erster Instanz berufen.
+§ 310. (1) Die Entscheidung über den Antrag auf Wiedereinsetzung in den vorigen Stand obliegt der Behörde, bei der die versäumte Handlung vorzunehmen war.
 (2) Wenn die Zuständigkeit zur Abgabenerhebung auf eine andere Abgabenbehörde übergegangen ist, steht die Entscheidung über den Antrag auf Wiedereinsetzung der zuletzt zuständig gewordenen Abgabenbehörde zu.
 (3) Durch die Bewilligung der Wiedereinsetzung tritt das Verfahren in die Lage zurück, in der es sich vor dem Eintritt der Versäumung befunden hat. Soweit die versäumte Handlung erst die Einleitung eines Verfahrens zur Folge gehabt hätte, ist durch die Bewilligung der Wiedereinsetzung die ursprünglich versäumte Handlung als rechtzeitig vorgenommen anzusehen.
 
-## § 311
-<!-- {"label":"§ 311","id":"NOR40104698","since":"2009-03-26"} -->
-
-**C. Entscheidungspflicht.**
-§ 311. (1) Die Abgabenbehörden sind verpflichtet, über Anbringen (§ 85) der Parteien ohne unnötigen Aufschub zu entscheiden.
-(2) Werden Bescheide der Abgabenbehörden erster Instanz der Partei nicht innerhalb von sechs Monaten nach Einlangen der Anbringen oder nach dem Eintritt der Verpflichtung zu ihrer amtswegigen Erlassung bekanntgegeben (§ 97), so kann jede Partei, der gegenüber der Bescheid zu ergehen hat, den Übergang der Zuständigkeit zur Entscheidung auf die Abgabenbehörde zweiter Instanz beantragen (Devolutionsantrag). Devolutionsanträge sind bei der Abgabenbehörde zweiter Instanz einzubringen.
-(3) Die Abgabenbehörde zweiter Instanz hat der Abgabenbehörde erster Instanz aufzutragen, innerhalb einer Frist bis zu drei Monaten ab Einlangen des Devolutionsantrages zu entscheiden und gegebenenfalls eine Abschrift des Bescheides vorzulegen oder anzugeben, warum eine Verletzung der Entscheidungspflicht nicht oder nicht mehr vorliegt. Die Frist kann einmal verlängert werden, wenn die Abgabenbehörde erster Instanz das Vorliegen von in der Sache gelegenen Gründen nachzuweisen vermag, die eine fristgerechte Entscheidung unmöglich machen.
-(4) Die Zuständigkeit zur Entscheidung geht erst dann auf die Abgabenbehörde zweiter Instanz über, wenn die Frist (Abs. 3) abgelaufen ist oder wenn die Abgabenbehörde erster Instanz vor Ablauf der Frist mitteilt, dass keine Verletzung der Entscheidungspflicht vorliegt.
-(5) Devolutionsanträge sind abzuweisen, wenn die Verspätung nicht auf ein überwiegendes Verschulden der Abgabenbehörde erster Instanz zurückzuführen ist.
-(6) Obliegt die Entscheidung über Devolutionsanträge dem unabhängigen Finanzsenat, so sind die §§ 270 bis 272, 278, 279 sowie 282 bis 287 sinngemäß anzuwenden. Aufträge und Verlängerungen nach Abs. 3 sowie Aufträge nach § 311a Abs. 2 obliegen dem Referenten.
-
-## § 311a
-<!-- {"label":"§ 311a","id":"NOR40081206","since":"2006-08-12"} -->
-
-§ 311a. (1) Der Devolutionsantrag hat zu enthalten:
-- a) die Bezeichnung der säumigen Abgabenbehörde;
-- b) die Darstellung des Inhaltes des unerledigten Antrages bzw. der Angelegenheit, in der eine Verpflichtung zur amtswegigen Erlassung eines Bescheides besteht;
-- c) die Angaben, die zur Beurteilung des Ablaufes der Frist des § 311 Abs. 2 notwendig sind.
-(2) Entspricht der Devolutionsantrag nicht den in Abs. 1 umschriebenen Erfordernissen, so hat die Abgabenbehörde zweiter Instanz dem Antragsteller die Behebung dieser inhaltlichen Mängel mit dem Hinweis aufzutragen, dass der Antrag nach fruchtlosem Ablauf einer gleichzeitig zu bestimmenden angemessenen Frist als zurückgenommen gilt.
-(3) Die Frist des § 311 Abs. 3 erster Satz wird durch den Auftrag (Abs. 2) gehemmt. Die Hemmung beginnt mit dem Tag der Zustellung des Auftrages und endet mit Ablauf der Mängelbehebungsfrist oder mit dem früheren Tag des Einlangens der Mängelbehebung bei der Abgabenbehörde zweiter Instanz.
-(4) Ist wegen einer gleichen oder ähnlichen Rechtsfrage ein Antrag anhängig oder schwebt sonst vor einem Gericht oder einer Verwaltungsbehörde ein Verfahren, dessen Ausgang von wesentlicher Bedeutung für die Entscheidung in der Angelegenheit, in der der Devolutionsantrag gestellt wurde, ist, so kann die Abgabenbehörde zweiter Instanz die Entscheidung über den Devolutionsantrag unter Mitteilung der hiefür maßgebenden Gründe aussetzen, sofern nicht überwiegende Interessen der Partei (§ 78) entgegenstehen. Während der Zeit der Wirksamkeit des Aussetzungsbescheides ist die Frist des § 311 Abs. 3 erster Satz gehemmt. Nach Beendigung des Verfahrens, das Anlass zur Aussetzung gegeben hat, ist das ausgesetzte Verfahren von Amts wegen fortzusetzen.
-
 ## § 312
-<!-- {"label":"§ 312","id":"NOR12044087","since":"1962-01-01"} -->
+<!-- {"label":"§ 312","id":"NOR40145141","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-8. ABSCHNITT.
-Kosten.
+**8. ABSCHNITT.**
+**Kosten.**
 **A. Allgemeine Bestimmungen.**
-§ 312. Sofern sich aus diesem Bundesgesetz oder aus sonstigen gesetzlichen Vorschriften nicht anderes ergibt, sind die Kosten für die Tätigkeit der Abgabenbehörden von Amts wegen zu tragen.
+§ 312. Sofern sich aus diesem Bundesgesetz oder aus sonstigen gesetzlichen Vorschriften nicht anderes ergibt, sind die Kosten für die Tätigkeit der Abgabenbehörden und der Verwaltungsgerichte von Amts wegen zu tragen.
 
 ## § 313
-<!-- {"label":"§ 313","id":"NOR12044088","since":"1962-01-01"} -->
+<!-- {"label":"§ 313","id":"NOR40145142","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 313. Die Parteien haben die ihnen im Abgabenverfahren erwachsenden Kosten selbst zu bestreiten.
+§ 313. Die Parteien haben die ihnen im Abgabenverfahren und im Beschwerdeverfahren erwachsenden Kosten selbst zu bestreiten.
 
 ## § 313a
 <!-- {"label":"§ 313a","id":"NOR12057380","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
