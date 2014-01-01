@@ -678,13 +678,13 @@ Die Bestimmungen der §§ 58 Abs. 2 und 4, 61, 62 und 63 sind sinngemäß anzuwe
 (2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft wird ermächtigt, mit Verordnung neben den in § 57 Abs. 2 genannten Organen auch die Zollorgane für die Kontrolle der Ein- und Ausfuhr der in Anhang I der Verordnung (EG) Nr. 689/2008 aufgeführten Chemikalien heranzuziehen, wenn dies im Interesse der Einfachheit, Raschheit oder Zweckmäßigkeit der Vollziehung gelegen ist. In dieser Verordnung können auch nähere Bestimmungen über die Kontrolle erlassen und es kann vorgesehen werden, dass die Zollorgane bei ihren Maßnahmen für fachliche Angelegenheiten die Organe gemäß § 57 Abs. 2 beiziehen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40136320","since":"2012-03-01","amended_by":"BGBl. I Nr. 7/2012"} -->
+<!-- {"label":"§ 61","id":"NOR40151701","since":"2014-01-01","amended_by":"BGBl. I Nr. 97/2013"} -->
 
 § 61. (1) Die gemäß §§ 58 oder 60 zur Überwachung befugten Organe und Sachverständigen dürfen Herstellungsverfahren und Arbeitseinrichtungen überprüfen sowie Proben von Stoffen, Gemischen und Erzeugnissen, die durch dieses Bundesgesetz oder die einschlägigen Rechtsvorschriften der Europäischen Union erfasst sind, im erforderlichen Ausmaß entnehmen.
 (2) Die entnommene Probe ist, soweit dies ihrer Natur nach möglich ist und hiedurch nicht ihre einwandfreie Beurteilung vereitelt wird, in zwei gleiche Teile zu teilen, die amtlich zu verschließen sind. Der eine Teil ist der Untersuchung zuzuführen, der andere der Partei zu Beweiszwecken zurückzulassen.
 (3) Ist eine Teilung der entnommenen Probe ihrer Natur nach nicht möglich, so ist die Probe ohne vorherige Teilung der Untersuchung zuzuführen. Sind noch augenscheinlich gleiche Einheiten des Stoffes, des Gemisches oder des Erzeugnisses vorhanden, so ist eine Einheit zu entnehmen und der Partei zurückzulassen.
 (4) Die entnommene Probe ist darauf zu untersuchen, ob die Vorschriften dieses Bundesgesetzes, der auf seiner Grundlage erlassenen Verwaltungsakte und einschlägiger Rechtsvorschriften der Europäischen Union in Bezug auf diesen Stoff, das Gemisch oder das Erzeugnis eingehalten wurden. Soweit dies zur Durchführung eines ordnungsgemäßen Ermittlungsverfahrens erforderlich ist, sind für die Untersuchung der Probe sachkundige Personen oder geeignete Einrichtungen als Sachverständige heranzuziehen.
-(5) Auf Antrag des Geschäfts- oder Betriebsinhabers hat der Bund für die entnommene Probe eine Entschädigung in der Höhe des Einstandspreises zu leisten. Die Entschädigung entfällt, wenn auf Grund dieser Probe eine bestimmte Person bestraft oder auf den Verfall der betreffenden Ware erkannt worden ist. Für Proben oder Einheiten, die der Partei zu Beweiszwecken zurückgelassen worden sind, ist keine Entschädigung zu leisten. Der Antrag auf Entschädigungsleistung kann frühestens nach einer Mitteilung der Behörde, dass kein Grund für eine Beanstandung vorliegt, nach rechtskräftiger Einstellung eines Verwaltungsstrafverfahrens oder nach dem Eintritt der Verfolgungsverjährung (§ 74) beim Landeshauptmann jenes Bundeslandes eingebracht werden, in dem die Probe entnommen worden ist. Dieser entscheidet mit Bescheid darüber, ob und gegebenenfalls in welcher Höhe eine Entschädigung zu leisten ist. Über eine dagegen erhobene Berufung entscheidet der Unabhängige Verwaltungssenat.
+(5) Auf Antrag des Geschäfts- oder Betriebsinhabers hat der Bund für die entnommene Probe eine Entschädigung in der Höhe des Einstandspreises zu leisten. Die Entschädigung entfällt, wenn auf Grund dieser Probe eine bestimmte Person bestraft oder auf den Verfall der betreffenden Ware erkannt worden ist. Für Proben oder Einheiten, die der Partei zu Beweiszwecken zurückgelassen worden sind, ist keine Entschädigung zu leisten. Der Antrag auf Entschädigungsleistung kann frühestens nach einer Mitteilung der Behörde, dass kein Grund für eine Beanstandung vorliegt, nach rechtskräftiger Einstellung eines Verwaltungsstrafverfahrens oder nach dem Eintritt der Verfolgungsverjährung (§ 74) beim Landeshauptmann jenes Bundeslandes eingebracht werden, in dem die Probe entnommen worden ist. Dieser entscheidet mit Bescheid darüber, ob und gegebenenfalls in welcher Höhe eine Entschädigung zu leisten ist.
 (6) Der Landeshauptmann hat unter dem Gesichtspunkt einer zweckmäßigen und wirksamen Kontrolle jeweils für das folgende Kalenderjahr Richtlinien für die Überwachung der Einhaltung der nach den Bestimmungen dieses Bundesgesetzes, darauf beruhender Verwaltungsakte oder einschlägiger Verordnungen der Europäischen Union bestehenden Verpflichtungen sowie Beschränkungen und Verbote für bestimmte Stoffe, Gemische und Erzeugnisse zu erstellen (Proben- und Revisionsplan) und dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mitzuteilen.
 
 ## § 62
@@ -732,7 +732,7 @@ Die Bestimmungen der §§ 58 Abs. 2 und 4, 61, 62 und 63 sind sinngemäß anzuwe
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 98/2004)
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40136325","since":"2012-03-01","amended_by":"BGBl. I Nr. 7/2012"} -->
+<!-- {"label":"§ 67","id":"NOR40151706","since":"2014-01-01","amended_by":"BGBl. I Nr. 97/2013"} -->
 
 **Beschlagnahme**
 § 67. (1) Die Überwachungsorgane können unter Bedachtnahme auf die Schutzziele dieses Bundesgesetzes, der darauf beruhenden Verwaltungsakte oder der nachstehend genannten Verordnungen der Europäischen Union Stoffe, Gemische oder Erzeugnisse einschließlich ihrer Verpackung (im Folgenden: Gegenstände) vorläufig beschlagnahmen, wenn der begründete Verdacht besteht, dass sie
@@ -753,7 +753,7 @@ Die Überwachungsorgane haben die vorläufige Beschlagnahme dem Landeshauptmann 
 (3) Über die vorläufige Beschlagnahme hat das Überwachungsorgan dem bisher Verfügungsberechtigten eine Bescheinigung auszuhändigen, in welcher der Ort der Lagerung sowie die Art und die Menge der beschlagnahmten Gegenstände anzugeben sind. In dieser Bescheinigung ist auch auf die strafgerichtlichen Folgen der Verbringung oder Veränderung der beschlagnahmten Gegenstände sowie der Verletzung des Dienstsiegels aufmerksam zu machen.
 (4) Die vorläufig beschlagnahmten Gegenstände sind im Betrieb zu belassen. Dies gilt nicht, wenn die sachgerechte Aufbewahrung nicht gewährleistet ist oder wenn bei Belassung der Gegenstände ein Mißbrauch zu befürchten ist. Belassene Gegenstände sind tunlichst so zu verschließen oder zu kennzeichnen, daß ihre Veränderung ohne Verletzung der Verpackungen oder der Kennzeichnung nicht möglich ist.
 (5) Die Bewahrung der im Betrieb belassenen Gegenstände vor Schäden obliegt dem bisher Verfügungsberechtigten. Sind hiezu besondere Maßnahmen erforderlich, so hat der bisher Verfügungsberechtigte die zuständige Behörde vorher zu verständigen, sofern nicht Gefahr im Verzug besteht. Die Maßnahmen sind in Anwesenheit eines Überwachungsorgans oder eines Organs des Landeshauptmannes durchzuführen. Das Organ hat über den Vorgang eine Niederschrift aufzunehmen, in der die getroffenen Maßnahmen, die allfällige Entfernung eines Dienstsiegels und dessen neuerliche Anbringung festzuhalten sind.
-(6) Wenn die vorläufig beschlagnahmten Gegenstände nicht im Betrieb belassen werden können, hat der bisher Verfügungsberechtigte die bei der Behörde anfallenden Transport- und Lagerkosten zu tragen. Über die Kostenersatzpflicht entscheidet dem Grunde und der Höhe nach der Landeshauptmann mit Bescheid. Über eine dagegen erhobene Berufung entscheidet der Unabhängige Verwaltungssenat.
+(6) Wenn die vorläufig beschlagnahmten Gegenstände nicht im Betrieb belassen werden können, hat der bisher Verfügungsberechtigte die bei der Behörde anfallenden Transport- und Lagerkosten zu tragen. Über die Kostenersatzpflicht entscheidet dem Grunde und der Höhe nach der Landeshauptmann mit Bescheid. Über eine dagegen erhobene Beschwerde entscheidet das Verwaltungsgericht.
 (7) Während der vorläufigen Beschlagnahme dürfen Proben der Gegenstände nur über Auftrag der zuständigen Behörde entnommen werden.
 (8) Für die zwangsweise Durchsetzung einer vorläufigen Beschlagnahme ist § 62 Abs. 2 anzuwenden.
 
@@ -851,11 +851,23 @@ begeht, wenn die Tat nicht mit gerichtlicher Strafe bedroht ist, eine Verwaltung
 (2) Die Frist nach Abs. 1 ist von dem Zeitpunkt zu berechnen, an dem die strafbare Tätigkeit abgeschlossen worden ist oder das strafbare Verhalten aufgehört hat.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40055448","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
+<!-- {"label":"§ 75","id":"NOR40151702","since":"2014-01-01","amended_by":"BGBl. I Nr. 97/2013"} -->
 
-**Amtsbeschwerde**
-§ 75. (1) Gegen Bescheide der Unabhängigen Verwaltungssenate, die in Verwaltungsstrafverfahren auf Grund dieses Bundesgesetzes erlassen worden sind, steht dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft das Recht zu, Beschwerde beim Verwaltungsgerichtshof zu erheben.
-(2) Die Verwaltungsstrafbehörden erster Instanz haben Entscheidungen der Unabhängigen Verwaltungssenate, mit denen in Verwaltungsstrafverfahren auf Grund dieses Bundesgesetzes erstinstanzliche Bescheide abgeändert oder aufgehoben worden sind, dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft vorzulegen.
+**Revision**
+§ 75. (1) Gegen Erkenntnisse und Beschlüsse des Verwaltungsgerichtes, die in Angelegenheiten dieses Bundesgesetzes und der darauf beruhenden Verordnungen ergangen sind, steht dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft gemäß Art. 133 Abs. 8 BVG das Recht zu, Revision wegen Rechtswidrigkeit an den Verwaltungsgerichtshof zu erheben.
+(2) In den Angelegenheiten dieses Bundesgesetzes und der darauf beruhenden Verordnungen hat die belangte Behörde, dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Falle einer Beschwerde an das Verwaltungsgericht unverzüglich eine Ausfertigung der Beschwerde zu übermitteln. Nach Erlassung des Erkenntnisses oder Beschlusses des Verwaltungsgerichts hat die belangte Behörde dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft unverzüglich auch eine schriftliche Ausfertigung des Erkenntnisses oder Beschlusses des Verwaltungsgerichtes vorzulegen.
+
+## § 75a
+<!-- {"label":"§ 75a","id":"NOR40151704","since":"2014-01-01","amended_by":"BGBl. I Nr. 97/2013"} -->
+
+**Beschwerde**
+§ 75a. In den Angelegenheiten dieses Bundesgesetzes und der darauf beruhenden Verordnungen hat über Beschwerden gegen Bescheide des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft wegen Rechtswidrigkeit und über Beschwerden wegen Verletzung der Entscheidungspflicht durch den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft das Verwaltungsgericht zu entscheiden.
+
+## § 75b
+<!-- {"label":"§ 75b","id":"NOR40151705","since":"2014-01-01","amended_by":"BGBl. I Nr. 97/2013"} -->
+
+**Eintrittsrecht**
+§ 75b. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann in Angelegenheiten dieses Bundesgesetzes und der darauf beruhenden Verordnungen anstelle eines anderen beschwerdeführenden staatlichen Organs oder einer anderen belangten Behörde jederzeit in das Verfahren eintreten.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40136331","since":"2012-03-01","amended_by":"BGBl. I Nr. 7/2012"} -->

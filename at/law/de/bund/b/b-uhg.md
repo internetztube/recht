@@ -95,10 +95,10 @@ unverzüglich
 (6) Fällt ein Umweltschaden in den Anwendungsbereich dieses Gesetzes, gelten die vorerst nach anderen umweltrechtlichen Vorschriften des Bundes ergriffenen behördlichen Maßnahmen zur Verringerung oder Sanierung der Gefahr als Maßnahmen im Sinn dieser Bestimmung.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40134813","since":"2011-12-29","amended_by":"BGBl. I Nr. 144/2011"} -->
+<!-- {"label":"§ 8","id":"NOR40151695","since":"2014-01-01","amended_by":"BGBl. I Nr. 97/2013"} -->
 
 **Kosten der Vermeidungs- und Sanierungstätigkeit**
-§ 8. (1) Soweit in den folgenden Absätzen nicht anderes bestimmt wird, hat der Betreiber sämtliche sich aus § 4 Z 12 ergebende Kosten der nach diesem Bundesgesetz durchgeführten Vermeidungs- und Sanierungstätigkeiten zu tragen, unter Einschluss der Kosten von administrativen Rechtsmittelverfahren, in denen er unterlegen ist. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundesminister für Wirtschaft, Familie und Jugend sowie nach Anhörung der Landeshauptleute mit Verordnung im Interesse der Vereinfachung der Ermittlung nähere Bestimmungen für die zu erstattenden Verwaltungs- und Verfahrenskosten, Kosten für die Durchsetzung der Maßnahmen und sonstigen Gemeinkosten festzulegen.
+§ 8. (1) Soweit in den folgenden Absätzen nicht anderes bestimmt wird, hat der Betreiber sämtliche sich aus § 4 Z 12 ergebende Kosten der nach diesem Bundesgesetz durchgeführten Vermeidungs- und Sanierungstätigkeiten zu tragen, unter Einschluss der Kosten von Verfahren vor den Verwaltungsgerichten, in denen er unterlegen ist. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundesminister für Wirtschaft, Familie und Jugend sowie nach Anhörung der Landeshauptleute mit Verordnung im Interesse der Vereinfachung der Ermittlung nähere Bestimmungen für die zu erstattenden Verwaltungs- und Verfahrenskosten, Kosten für die Durchsetzung der Maßnahmen und sonstigen Gemeinkosten festzulegen.
 (2) Sind von der Behörde Vermeidungs- oder Sanierungsmaßnahmen gegen Ersatz der Kosten durch den Betreiber durchführen zu lassen, hat die Behörde dem Betreiber zugleich die Stellung einer dinglichen Sicherheit oder anderer geeigneter Garantien in Höhe des geschätzten Aufwands vorzuschreiben, der bei der Behörde voraussichtlich anfallen wird. Die Vorschreibung ist aufzuheben, wenn der Verpflichtete einen Nachweis im Sinn des Abs. 3 erbringt. Ansonsten ist die Sicherheit mit dem Wirksamwerden der Kostentragung bei den Rechtsträgern, die den Aufwand der Behörde tragen, gegen die Kostenvorschreibung zu verrechnen.
 (3) Der Betreiber hat die Kosten der Vermeidungs- und Sanierungstätigkeit nicht zu tragen, wenn er nachweist, dass der Schaden oder die unmittelbare Gefahr des Schadens
 - 1. durch einen Dritten (das sind Personen, die weder im Auftrag des Betreibers tätig sind noch die Einrichtungen, mit denen die Tätigkeit ausgeübt wird, entsprechend ihrer Bestimmung in Anspruch nehmen) verursacht wurden und eingetreten sind, obwohl geeignete Sicherheitsvorkehrungen getroffen wurden und er weiters nachweist, dass bei Nichtvorliegen sämtlicher für die Anwendung dieses Bundesgesetzes notwendigen Voraussetzungen im Sinn des § 2 Abs. 1 Z 1 auch keine dem § 31 WRG 1959 unterliegende Gewässerverunreinigung vorliegt, oder
@@ -148,11 +148,12 @@ Der Betreiber hat unter denselben Voraussetzungen Anspruch auf Ersatz der ihm f�
 - 2. jene in § 11 Abs. 1 genannten Personen und Organisationen, die innerhalb von zwei Wochen nach Veröffentlichung gemäß § 7 Abs. 3 schriftlich erklärt haben, dass sie am Verfahren als Partei teilnehmen wollen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40105874","since":"2009-06-20"} -->
+<!-- {"label":"§ 13","id":"NOR40151696","since":"2014-01-01","amended_by":"BGBl. I Nr. 97/2013"} -->
 
 **Rechtsschutz**
-§ 13. (1) Gegen Bescheide, die in Anwendung dieses Bundesgesetzes erlassen werden, steht den Parteien das Recht der Berufung an den unabhängigen Verwaltungssenat jenes Bundeslandes zu, in dem die Behörde, die den Bescheid erlassen hat, ihren Sitz hat.
-(2) Der Bund, vertreten durch den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, ist berechtigt, gegen letztinstanzliche Entscheidungen über Kosten und Ersätze nach diesem Bundesgesetz Beschwerde an den Verwaltungsgerichtshof gemäß Art. 131 Abs. 2 B-VG zu erheben.
+§ 13. (1) Gegen Bescheide, die in Anwendung dieses Bundesgesetzes erlassen werden, steht den Parteien das Recht der Beschwerde an die Verwaltungsgerichte der Länder zu.
+(2) Gegen behördliche Entscheidungen über Kosten und Ersätze nach diesem Bundesgesetz kann der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Beschwerde an das Verwaltungsgericht des Landes erheben.
+(3) Gegen Erkenntnisse und Beschlüsse der Verwaltungsgerichte über Kosten und Ersätze nach diesem Bundesgesetz kann der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Revision an den Verwaltungsgerichtshof erheben.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40105875","since":"2009-06-20"} -->

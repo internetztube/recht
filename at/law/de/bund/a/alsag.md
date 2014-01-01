@@ -179,7 +179,7 @@ zu übermitteln.
 Z 16a der Novelle BGBl. I Nr. 40/2008 lautet: „Im Art. I § 9a Abs. 2 wird nach der Wortfolge „eine Anlage zur Herstellung von Brennstoffprodukten,“ die Wortfolge „einen Hochofen zur Herstellung von Roheisen, eine Anlage zur Herstellung von Produkten für das Einbringen in einen Hochofen zur Herstellung von Roheisen“ eingefügt ...“. Richtig wäre: „... wird nach der Wortfolge „eine Anlage zur Herstellung von Brennstoffprodukten aus Abfällen,“ ...“.)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40096283","since":"2008-04-01","amended_by":"BGBl. I Nr. 40/2008"} -->
+<!-- {"label":"§ 10","id":"NOR40151777","since":"2014-01-01","amended_by":"BGBl. I Nr. 97/2013"} -->
 
 **Feststellungsbescheid**
 § 10. (1) Die Behörde (§ 21) hat in begründeten Zweifelsfällen auf Antrag des in Betracht kommenden Beitragsschuldners oder des Bundes, vertreten durch das Zollamt, durch Bescheid festzustellen,
@@ -193,7 +193,7 @@ Z 16a der Novelle BGBl. I Nr. 40/2008 lautet: „Im Art. I § 9a Abs. 2 wird nac
 - 1. der dem Bescheid zugrunde liegende Sachverhalt unrichtig festgestellt oder aktenwidrig angenommen wurde oder
 - 2. der Inhalt des Bescheides rechtswidrig ist.
 Die Zeit des Parteiengehörs ist nicht in die Frist einzurechnen.
-(3) Dem Bund, vertreten durch das Zollamt, wird das Recht eingeräumt, Beschwerde gemäß Art. 131 Abs. 2 B-VG an den Verwaltungsgerichtshof zu erheben.
+(3) Verfahrensparteien gemäß § 8 AVG sind der Beitragsschuldner und der durch das Zollamt vertretene Bund als Abgabengläubiger.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40124911","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -275,20 +275,20 @@ Die Zeit des Parteiengehörs ist nicht in die Frist einzurechnen.
 Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „Im § 17 Abs. 1 dritter Satz wird die Wendung „§§ 30 bis 35 und 138“ durch die Wendung „§§ 21a, 30 bis 35 und 138“ ersetzt.“. Richtig wäre: „Im § 17 Abs. 1 erster Satz ....“.)
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12136516","since":"1993-03-17","amended_by":"BGBl. Nr. 185/1993"} -->
+<!-- {"label":"§ 18","id":"NOR40151778","since":"2014-01-01","amended_by":"BGBl. I Nr. 97/2013"} -->
 
 **Sanierungsmaßnahmen durch den Bund**
 § 18. (1) Sofern nicht einem Verpflichteten nach § 17 Abs. 1 die Sicherung oder Sanierung von Altlasten aufgetragen werden kann, führt der Bund als Träger von Privatrechten die erforderlichen Sicherungs- oder Sanierungsmaßnahmen nach Maßgabe der Prioritätenklassifizierung durch, wobei für den Bund keine über den Ertrag der Altlastenbeiträge hinausgehende finanzielle Belastung entstehen darf.
-(2) Wer rechtswidrig und schuldhaft entweder eine Altlast verursacht hat oder als Liegenschaftseigentümer der Ablagerung, die zum Entstehen der Altlast geführt hat, zugestimmt oder sie geduldet hat, ist verpflichtet, dem Bund die zur Sicherung oder Sanierung der Altlast erforderlichen Kosten zu ersetzen, soweit dieser nach § 18 Abs. 1 tätig geworden ist. Haben mehrere Personen das Entstehen der Altlast verschuldet, sind die §§ 1301 und 1302 des Allgemeinen Bürgerlichen Gesetzbuches anzuwenden. Über den Ersatz der Kosten haben die Gerichte zu entscheiden.
-(3) Besteht das Verschulden des Ersatzpflichtigen nur in einem Versehen, so kann das Gericht aus Gründen der Billigkeit den Ersatz mäßigen oder, sofern der Schaden nach einem niederen Grad des Versehens zugefügt worden ist, auch ganz erlassen.
+(2) Wer rechtswidrig und schuldhaft entweder eine Altlast verursacht hat oder als Liegenschaftseigentümer der Ablagerung, die zum Entstehen der Altlast geführt hat, zugestimmt oder sie geduldet hat, ist verpflichtet, dem Bund die zur Sicherung oder Sanierung der Altlast erforderlichen Kosten zu ersetzen, soweit dieser nach § 18 Abs. 1 tätig geworden ist. Haben mehrere Personen das Entstehen der Altlast verschuldet, sind die §§ 1301 und 1302 des Allgemeinen Bürgerlichen Gesetzbuches anzuwenden. Über den Ersatz der Kosten entscheiden die ordentlichen Gerichte.
+(3) Besteht das Verschulden des Ersatzpflichtigen nur in einem Versehen, so kann das ordentliche Gericht aus Gründen der Billigkeit den Ersatz mäßigen oder, sofern der Schaden nach einem niederen Grad des Versehens zugefügt worden ist, auch ganz erlassen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40043921","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 19","id":"NOR40151779","since":"2014-01-01","amended_by":"BGBl. I Nr. 97/2013"} -->
 
 **Entschädigungen**
 § 19. (1) Soweit durch Maßnahmen zum Aufsuchen, Untersuchen, Sichern und Sanieren von Verdachtsflächen und Altlasten Personen, die an der Entstehung einer Verdachtsfläche oder Altlast nicht mitgewirkt oder der Entstehung nicht zugestimmt oder diese nicht geduldet haben, ein Schaden entsteht, sind diese angemessen zu entschädigen.
 (2) Für die Entschädigung und das Verfahren gelten nach Maßgabe des Abs. 3 die §§ 18 bis 20a des Bundesstraßengesetzes 1971, BGBl. Nr. 286, sinngemäß.
-(3) Eine Berufung bezüglich der Höhe der im Verwaltungsweg zuerkannten Entschädigung ist unzulässig. Doch steht es dem Entschädigung Beanspruchenden frei, binnen drei Monaten nach Erlassung des Bescheides die Entscheidung über die Höhe der Entschädigung bei jenem Bezirksgericht zu begehren, in dessen Sprengel sich die Liegenschaft befindet.
+(3) Eine Beschwerde bezüglich der Höhe der im Verwaltungsweg zuerkannten Entschädigung ist unzulässig. Doch steht es dem Entschädigung Beanspruchenden frei, binnen drei Monaten nach Erlassung des Bescheides die Entscheidung über die Höhe der Entschädigung bei jenem Bezirksgericht zu begehren, in dessen Sprengel sich die Liegenschaft befindet.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40043922","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -331,13 +331,27 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 (4) Mit der Vollziehung des § 18 Abs. 2 und 3 ist der Bundesminister für Justiz betraut.
 (5) Mit der Vollziehung des § 20 hinsichtlich gewerblicher Betriebsanlagen und Bergbauanlagen ist der Bundesminister für wirtschaftliche Angelegenheiten betraut.
 
+## § 25a
+<!-- {"label":"§ 25a","id":"NOR40151780","since":"2014-01-01","amended_by":"BGBl. I Nr. 97/2013"} -->
+
+**Beschwerde und Revision**
+§ 25a. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann in den Angelegenheiten dieses Bundesgesetzes gegen Bescheide der ihm untergeordneten Verwaltungsbehörden wegen Rechtswidrigkeit Beschwerde an das Verwaltungsgericht erheben.
+(2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann in den Angelegenheiten dieses Bundesgesetzes gegen Erkenntnisse und Beschlüsse der Verwaltungsgerichte wegen Rechtswidrigkeit Revision an den Verwaltungsgerichtshof erheben.
+(3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann in den Angelegenheiten dieses Bundesgesetzes an Stelle eines anderen beschwerdeführenden staatlichen Organs oder einer anderen belangten Behörde jederzeit in das Verfahren eintreten.
+
+## § 25b
+<!-- {"label":"§ 25b","id":"NOR40151781","since":"2014-01-01","amended_by":"BGBl. I Nr. 97/2013"} -->
+
+**Übermittlungspflichten**
+§ 25b. In den Angelegenheiten dieses Bundesgesetzes hat die belangte Behörde dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft unverzüglich eine Ausfertigung der Beschwerde zu übermitteln. Nach Erlassung eines Erkenntnisses oder Beschlusses durch das Verwaltungsgericht hat das Verwaltungsgericht dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft unverzüglich eine schriftliche Ausfertigung des Erkenntnisses oder Beschlusses zu übermitteln.
+
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40043924","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 § 26. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR40153634","since":"2013-06-21","amended_by":"BGBl. I Nr. 103/2013"} -->
+<!-- {"label":"Art. 7","id":"NOR40152030","since":"2014-01-01","amended_by":"BGBl. I Nr. 103/2013"} -->
 
 **Artikel VII**
 **Inkrafttreten**

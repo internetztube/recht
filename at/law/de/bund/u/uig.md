@@ -106,15 +106,15 @@ oder
 (2) Hat sich der/die Betroffene gegen eine Mitteilung ausgesprochen und werden die begehrten Informationen nach Prüfung der Begründung des Geheimhaltungsinteresses und Vornahme der Interessensabwägung gemäß § 6 Abs. 2, 3 und 4 mitgeteilt, so ist der/die Betroffene von der Mitteilung an den/die Informationssuchende/n schriftlich zu verständigen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40062559","since":"2005-02-14","amended_by":"BGBl. I Nr. 6/2005"} -->
+<!-- {"label":"§ 8","id":"NOR40151693","since":"2014-01-01","amended_by":"BGBl. I Nr. 97/2013"} -->
 
 **Rechtsschutz**
 § 8. (1) Werden die verlangten Umweltinformationen nicht oder nicht im begehrten Umfang mitgeteilt, so ist auf Antrag des/der Informationssuchenden hierüber ein Bescheid zu erlassen. Zuständig zur Erlassung des Bescheides ist die informationspflichtige Stelle soweit sie behördliche Aufgaben besorgt. Über gleichgerichtete Anträge kann unter einem entschieden werden.
 (2) Als Verfahrensordnung, nach der der Bescheid zu erlassen ist, gilt das Allgemeine Verwaltungsverfahrensgesetz 1991 (AVG), sofern nicht für die Sache, in der die Auskunft erteilt wird, ein anderes Verfahrensgesetz anzuwenden ist.
 (3) Eine informationspflichtige Stelle im Sinne des § 3 Abs. 1, die zur Erlassung von Bescheiden nicht befugt ist, hat Anträge im Sinne des Abs. 1 ohne unnötigen Aufschub an die für die Führung der sachlichen Aufsicht zuständige Stelle, in sonstigen Fällen an die Bezirksverwaltungsbehörde, in deren Sprengel die informationspflichtige Stelle ihren Sitz hat, weiterzuleiten oder den/die Informationssuchende/n an diese zu verweisen.
-(4) Über Berufungen entscheidet der unabhängige Verwaltungssenat des Bundeslandes, in dem das bescheiderlassende Organ der Verwaltung seinen Sitz hat (Art. 129a Abs. 1 Z 3 B-VG).
-(5) Der unabhängige Verwaltungssenat des Bundeslandes, in dem die zur Erlassung des Bescheides zuständige Stelle ihren Sitz hat, erkennt über Beschwerden von Betroffenen, die behaupten, durch die Mitteilung in ihren Rechten verletzt worden zu sein.
-(6) Die unabhängigen Verwaltungssenate entscheiden über Berufungen gemäß Abs. 4 und Beschwerden gemäß Abs. 5 durch Einzelmitglied.
+(4) Über Beschwerden in Rechtssachen in den Angelegenheiten des Art. 131 Abs. 2 B-VG (unmittelbare Bundesverwaltung) erkennt das Verwaltungsgericht des Bundes; über Beschwerden in Rechtssachen in den übrigen Angelegenheiten erkennen die Verwaltungsgerichte der Länder.
+(5) Behauptet ein/eine Betroffene/r, durch die Mitteilung in seinen/ihren Rechten verletzt worden zu sein, so ist auf dessen/deren Antrag von der informationspflichtigen Stelle, soweit sie behördliche Aufgaben besorgt, hierüber ein Bescheid zu erlassen. Abs. 2 bis 4 sind sinngemäß anzuwenden.
+(6) (Anm.: aufgehoben durch BGBl. I Nr. 97/2013)
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40062561","since":"2005-02-14","amended_by":"BGBl. I Nr. 6/2005"} -->
