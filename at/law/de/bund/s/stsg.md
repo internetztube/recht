@@ -199,6 +199,18 @@ Derartige Änderungen oder Abweichungen hat der Tunnel-Manager der Tunnel-Verwal
 **Behördenzuständigkeit**
 § 13. Behörde im Sinne dieses Bundesgesetzes, mit Ausnahme des § 14, ist der Bundesminister für Verkehr, Innovation und Technologie.
 
+## § 13a
+<!-- {"label":"§ 13a","id":"NOR40151204","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
+
+**Örtliche Zuständigkeit der Landesverwaltungsgerichte**
+§ 13a. Fällt eine Angelegenheit in den örtlichen Wirkungsbereich mehrerer Verwaltungsgerichte, ist jenes Verwaltungsgericht zuständig, in dessen Sprengel das längere Teilstück des Tunnels liegt.
+
+## § 13b
+<!-- {"label":"§ 13b","id":"NOR40151205","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
+
+**Aufschiebende Wirkung**
+§ 13b. Die §§ 13 Abs. 2 und 22 Abs. 2 des Verwaltungsgerichtsverfahrensgesetzes (VwGVG), BGBl. I Nr. 33/2013, sind mit der Maßgabe anzuwenden, dass die aufschiebende Wirkung einer Beschwerde gegen einen Bescheid nach diesem Bundesgesetz auch dann ausgeschlossen werden kann, wenn die vorzeitige Vollstreckung aus zwingenden Gründen des öffentlichen Interesses geboten ist und nach Abwägung aller berührten Interessen, insbesondere des volkswirtschaftlichen Interesses, mit dem Vollzug oder mit der Ausübung der mit Bescheid eingeräumten Berechtigung für die anderen Parteien kein unverhältnismäßiger Nachteil verbunden wäre. Dies gilt nicht in Verfahren nach § 14.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40125583","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
