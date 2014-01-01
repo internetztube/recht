@@ -39,7 +39,7 @@ Alterspensionen sind lebenslang, Hinterbliebenenpensionen entsprechend der im Pe
 - 3. Prämien für eine zugunsten des Arbeitnehmers und seiner Hinterbliebenen abgeschlossenen Lebensversicherung zu zahlen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40149315","since":"2013-07-01","amended_by":"BGBl. I Nr. 67/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40154006","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **ABSCHNITT 2**
 **Pensionskasse**
@@ -63,7 +63,7 @@ werden die Regelungen des Kollektivvertrages über eine Pensionskassenzusage Inh
 - 1. in den in § 6 genannten Fällen oder
 - 2. in den Fällen, in denen der Arbeitnehmer zusätzlich zu einer leistungsorientierten Zusage des Arbeitgebers eigene Beiträge (beitragsorientiert) leistet und die Beiträge des Arbeitgebers sich zulässigerweise vermindern, ohne dass die Zusage verändert wird, oder
 - 3. der Arbeitnehmer eigene Beiträge bis zu der in § 108a des Einkommensteuergesetzes, BGBl. Nr. 400/1988, genannten Höhe leistet, wobei der Erstattungsbetrag nach § 108a EStG, der dem Konto für Arbeitnehmerbeiträge gutgeschrieben werden kann, auf diesen Betrag nicht anzurechnen ist.
-Für die Dauer einer Karenz im Sinne des Mutterschutzgesetzes 1979 (MSchG), BGBl. Nr. 221, oder des Väter-Karenzgesetzes (VKG), BGBl. Nr. 651/1989, einer Bildungskarenz nach § 11 des Arbeitsvertragsrechts-Anpassungsgesetzes (AVRAG), BGBl. Nr. 459/1993, sowie einer Freistellung gegen Entfall des Entgelts nach den §§ 12, 14a oder 14b AVRAG kann der/die Arbeitnehmer/in seine/ihre Beiträge in der bisherigen Höhe weiterzahlen oder auch die Beiträge des/der Arbeitgebers/in übernehmen. Werden infolge einer Herabsetzung der Normalarbeitszeit gemäß den §§ 11a, 13, 14, 14a oder 14b AVRAG oder einer Teilzeitbeschäftigung im Sinne des MSchG oder VKG die Beiträge des/der Arbeitgebers/in vermindert, kann der/die Arbeitnehmer/in seine/ihre Beiträge in der bisherigen Höhe weiterzahlen oder für die Dauer der Arbeitszeitreduktion auch die entfallenden Beiträge des/der Arbeitgebers/in übernehmen.
+Für die Dauer einer Karenz im Sinne des Mutterschutzgesetzes 1979 (MSchG), BGBl. Nr. 221, oder des Väter-Karenzgesetzes (VKG), BGBl. Nr. 651/1989, einer Bildungskarenz nach § 11 des Arbeitsvertragsrechts-Anpassungsgesetzes (AVRAG), BGBl. Nr. 459/1993, sowie einer Freistellung gegen Entfall des Entgelts nach den §§ 12, 14a oder 14b, 14c AVRAG kann der/die Arbeitnehmer/in seine/ihre Beiträge in der bisherigen Höhe weiterzahlen oder auch die Beiträge des/der Arbeitgebers/in übernehmen. Werden infolge einer Herabsetzung der Normalarbeitszeit gemäß den §§ 11a, 13, 14, 14a oder 14b, 14d AVRAG oder einer Teilzeitbeschäftigung im Sinne des MSchG oder VKG die Beiträge des/der Arbeitgebers/in vermindert, kann der/die Arbeitnehmer/in seine/ihre Beiträge in der bisherigen Höhe weiterzahlen oder für die Dauer der Arbeitszeitreduktion auch die entfallenden Beiträge des/der Arbeitgebers/in übernehmen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12088313","since":"1997-01-01","amended_by":"BGBl. Nr. 754/1996"} -->
@@ -128,7 +128,7 @@ Für die Dauer einer Karenz im Sinne des Mutterschutzgesetzes 1979 (MSchG), BGBl
 (8) Durch Aussetzen oder Einschränken der Beiträge des Arbeitgebers oder Arbeitnehmers wird der Ablauf der Unverfallbarkeitsfrist (§ 5 Abs. 1 Satz 2) nicht berührt.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40149316","since":"2013-07-01","amended_by":"BGBl. I Nr. 67/2013"} -->
+<!-- {"label":"§ 6a","id":"NOR40154007","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **Abschnitt 2a**
 **Betriebliche Kollektivversicherung**
@@ -152,7 +152,7 @@ werden die Regelungen des Kollektivvertrages über eine betriebliche Kollektivve
 - 1. in den in § 6d genannten Fällen, oder
 - 2. in den Fällen, in denen der Arbeitnehmer zusätzlich zu einer leistungsorientierten Zusage des Arbeitgebers eigene Prämien (beitragsorientiert) leistet und die Prämien des Arbeitgebers sich zulässigerweise vermindern, ohne dass die Zusage verändert wird, oder
 - 3. der Arbeitnehmer eigene Prämien bis zu der in § 108a des Einkommensteuergesetzes, BGBl. Nr. 400/1988, genannten Höhe leistet, wobei der Erstattungsbetrag nach § 108a EStG, der dem Konto für Arbeitnehmer Prämien gutgeschrieben werden kann, auf diesen Betrag nicht anzurechnen ist.
-Für die Dauer einer Karenz im Sinne des MSchG oder des VKG, einer Bildungskarenz nach § 11 AVRAG, sowie einer Freistellung gegen Entfall des Entgelts nach den §§ 12, 14a oder 14b AVRAG kann der/die Arbeitnehmer/in seine/ihre Prämien in der bisherigen Höhe weiterzahlen oder auch die Prämien des/der Arbeitgebers/in übernehmen. Werden infolge einer Herabsetzung der Normalarbeitszeit gemäß den §§ 11a, 13, 14, 14a oder 14b AVRAG oder einer Teilzeitbeschäftigung im Sinne des MSchG oder VKG die Prämien des/der Arbeitgebers/in vermindert, kann der/die Arbeitnehmer/in seine/ihre Prämien in der bisherigen Höhe weiterzahlen oder für die Dauer der Arbeitszeitreduktion auch die entfallenden Prämien des/der Arbeitgebers/in übernehmen.
+Für die Dauer einer Karenz im Sinne des MSchG oder des VKG, einer Bildungskarenz nach § 11 AVRAG, sowie einer Freistellung gegen Entfall des Entgelts nach den §§ 12, 14a oder 14b, 14c AVRAG kann der/die Arbeitnehmer/in seine/ihre Prämien in der bisherigen Höhe weiterzahlen oder auch die Prämien des/der Arbeitgebers/in übernehmen. Werden infolge einer Herabsetzung der Normalarbeitszeit gemäß den §§ 11a, 13, 14, 14a oder 14b, 14d AVRAG oder einer Teilzeitbeschäftigung im Sinne des MSchG oder VKG die Prämien des/der Arbeitgebers/in vermindert, kann der/die Arbeitnehmer/in seine/ihre Prämien in der bisherigen Höhe weiterzahlen oder für die Dauer der Arbeitszeitreduktion auch die entfallenden Prämien des/der Arbeitgebers/in übernehmen.
 
 ## § 6b
 <!-- {"label":"§ 6b","id":"NOR40062785","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
