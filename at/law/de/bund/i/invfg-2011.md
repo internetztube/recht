@@ -32,7 +32,7 @@ language_status: "official"
 (3) Ein OGAW kann sich aus verschiedenen Teilfonds zusammensetzen; für die Zwecke des 2. Teiles 3. Hauptstück 3. Abschnitt gilt jeder Teilfonds eines OGAW als eigener OGAW. Für die Zwecke des 2. Teiles 3. Hauptstück 6. Abschnitt und 4. Hauptstück schließt ein OGAW die dazugehörigen Teilfonds ein. Für jeden Teilfonds ist ein eigenes KID zu erstellen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40153820","since":"2013-07-22","amended_by":"BGBl. I Nr. 135/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40155674","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Begriffsbestimmungen**
 § 3. (1) Auf den Inhalt der in diesem Bundesgesetz verwendeten Begriffe sind, soweit in diesem Bundesgesetz nicht eigene Begriffsbestimmungen festgelegt sind, die Begriffsbestimmungen des Bankwesengesetzes – BWG (BGBl. Nr. 532/1993), des Kapitalmarktgesetzes – KMG (BGBl. Nr. 625/1991) sowie der Verordnungen (EU) Nr. 583/2010 und (EU) Nr. 584/2010 anzuwenden.
@@ -124,7 +124,7 @@ nach Maßgabe von § 69 mit Ausnahme der in § 73 genannten Techniken und Instru
 (5) Verwaltungsgesellschaften, die ausschließlich von der FMA bewilligte OGAW und gegebenenfalls AIF verwalten, können Aufgaben gemäß Abs. 2 Z 1 lit. b sublit. cc bis hh hinsichtlich der verwalteten OGAW an die Depotbank übertragen, wenn dies im Prospekt vorgesehen ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40153822","since":"2013-07-22","amended_by":"BGBl. I Nr. 135/2013"} -->
+<!-- {"label":"§ 6","id":"NOR40155675","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Konzessionsantrag und Konzessionserteilung**
 § 6. (1) Der Antragsteller hat dem Antrag auf Erteilung einer Konzession die in § 4 Abs. 3 Z 1, 2, 4, 5 und 6 BWG genannten Angaben und Unterlagen anzuschließen sowie einen Geschäftsplan, aus dem der organisatorische Aufbau der Verwaltungsgesellschaft, die geplanten Strategien und Verfahren zur Überwachung, Steuerung und Begrenzung der in § 86 Abs. 3 beschriebenen Risken und die Verfahren und Pläne gemäß §§ 86 bis 89 hervorgehen.
@@ -161,7 +161,7 @@ nach Maßgabe von § 69 mit Ausnahme der in § 73 genannten Techniken und Instru
 (3) Eine Verwaltungsgesellschaft kann ihre Auflösung nicht beschließen, bevor ihr Recht zur Verwaltung aller OGAW gemäß § 60 geendet hat.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40130757","since":"2011-09-01"} -->
+<!-- {"label":"§ 8","id":"NOR40155676","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **2. Abschnitt**
 **Bedingungen für die Ausübung der Tätigkeit**
@@ -176,7 +176,7 @@ nach Maßgabe von § 69 mit Ausnahme der in § 73 genannten Techniken und Instru
 § 9. Der Bundesminister für Finanzen hat bei jeder Verwaltungsgesellschaft einen Staatskommissär und dessen Stellvertreter für eine Funktionsperiode von längstens fünf Jahren zu bestellen; die Wiederbestellung ist zulässig. Die Staatskommissäre und deren Stellvertreter handeln als Organe der FMA und sind in dieser Funktion ausschließlich deren Weisungen unterworfen. § 76 Abs. 2 bis 9 BWG ist anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40130759","since":"2011-07-01"} -->
+<!-- {"label":"§ 10","id":"NOR40155677","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Allgemeine organisatorische Anforderungen**
 § 10. (1) Eine Verwaltungsgesellschaft hat
@@ -1016,7 +1016,7 @@ erworben werden.
 (6) Anlagen eines OGAW in indexbasierten Derivaten werden bei den Anlagegrenzen der §§ 74 und 76 nicht berücksichtigt. Ist ein Derivat in ein Wertpapier oder ein Geldmarktinstrument eingebettet, so muss es hinsichtlich der Einhaltung der Vorschriften der Abs. 1 bis 5 berücksichtigt werden.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40130823","since":"2011-07-01"} -->
+<!-- {"label":"§ 74","id":"NOR40155678","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Quantitative Beschränkungen zur Vermeidung einer Emittentenkonzentration**
 § 74. (1) Wertpapiere oder Geldmarktinstrumente desselben Emittenten dürfen nur bis zu 10 vH des Fondsvermögens erworben werden, wobei der Gesamtwert der Wertpapiere und Geldmarktinstrumente von Emittenten, in deren Wertpapieren und/oder Geldmarktinstrumenten mehr als 5 vH des Fondsvermögens angelegt sind, 40 vH des Fondsvermögens nicht übersteigen dürfen. Diese Begrenzung findet keine Anwendung auf Sichteinlagen, kündbare Einlagen und auf Geschäfte mit OTC-Derivaten, die mit Kreditinstituten oder mit Finanzinstituten gemäß Art. 4 Z 5 der Richtlinie 2006/48/EG getätigt werden, die einer Aufsicht unterliegen. Optionsscheine sind dem Aussteller des Wertpapiers zuzurechnen, auf das die Option ausgeübt werden kann. Wertpapiere und Geldmarktinstrumente im Sinne von Abs. 4 und 5 sind bei der Anlagegrenze von 40 vH nicht zu berücksichtigen. Weites dürfen nur bis zu 20 vH des Fondsvermögens in Sichteinlagen und kündbare Einlagen bei ein und demselben Kreditinstitut angelegt werden.
@@ -1922,13 +1922,13 @@ zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktio
 (4) Bei der Zusammenarbeit mit anderen Behörden ist § 72 BWG anzuwenden.
 
 ## § 144
-<!-- {"label":"§ 144","id":"NOR40130893","since":"2011-09-01"} -->
+<!-- {"label":"§ 144","id":"NOR40153831","since":"2014-01-01","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **Kostenbestimmung**
 § 144. Hinsichtlich der Zuordnung der Kosten ist § 69a BWG anzuwenden.
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR40130894","since":"2011-07-01"} -->
+<!-- {"label":"§ 145","id":"NOR40155679","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Datenschutz**
 § 145. (1) Die FMA und die Oesterreichische Nationalbank sind zur konventionellen und automatisierten Ermittlung und Verarbeitung von Daten im Sinne des DSG 2000 ermächtigt, soweit dies in ihrem Aufgabenbereich nach diesem Bundesgesetz liegt; dieser umfasst:
@@ -1985,7 +1985,7 @@ Die FMA kann bei der Übermittlung der Informationen darauf hinweisen und im Fal
 (3) Bei einer Prüfung gemäß Abs. 2 Z 3 oder 5 sind die Prüfungsorgane mit einem schriftlichen Prüfungsauftrag zu versehen und haben sich vor Beginn der Prüfung unaufgefordert auszuweisen sowie den Prüfungsauftrag vorzuweisen. Im Übrigen ist § 71 BWG anzuwenden.
 
 ## § 148
-<!-- {"label":"§ 148","id":"NOR40130897","since":"2011-09-01"} -->
+<!-- {"label":"§ 148","id":"NOR40155680","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Aufsichtsmaßnahmen**
 § 148. (1) Zur Abwendung einer Gefahr für die finanziellen Belange der Anteilinhaber eines OGAW gemäß § 50 oder der Kunden einer Verwaltungsgesellschaft gemäß § 5 Abs. 1 im Zusammenhang mit deren Tätigkeit kann die FMA befristete Maßnahmen durch Bescheid anordnen, die spätestens 18 Monate nach Wirksamkeitsbeginn außer Kraft treten. Die FMA kann durch Bescheid insbesondere
@@ -2011,7 +2011,7 @@ Die FMA kann bei der Übermittlung der Informationen darauf hinweisen und im Fal
 (2) Ergibt sich für die FMA bei der Wahrnehmung ihrer Aufgaben der Verdacht, dass eine Transaktion der Geldwäscherei oder der Terrorismusfinanzierung dient, so hat sie die Geldwäschemeldestelle (§ 4 Abs. 2 des Bundeskriminalamt-Gesetzes, BGBl. I Nr. 22/2002) hievon unverzüglich in Kenntnis zu setzen. § 41 Abs. 6 BWG ist anzuwenden.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40130899","since":"2011-09-01"} -->
+<!-- {"label":"§ 150","id":"NOR40155681","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Veröffentlichungen**
 § 150. (1) Die FMA kann zur Abwendung einer Gefahr für die finanziellen Belange der Anteilinhaber eines OGAW gemäß § 50 oder der Kunden einer Verwaltungsgesellschaft gemäß § 5 Abs. 1 im Zusammenhang mit deren Tätigkeit von ihr getroffene Maßnahmen nach § 148 Abs. 1, 2 und 5 durch Kundmachung im Internet, Abdruck im „Amtsblatt zur Wiener Zeitung“ oder in einer Zeitung mit Verbreitung im gesamten Bundesgebiet oder durch Aushang an geeigneter Stelle in den Geschäftsräumlichkeiten der Verwaltungsgesellschaft (§ 5) bekannt machen. Veröffentlichungen von Maßnahmen oder Sanktionen dürfen jedoch nur vorgenommen werden, wenn dies nach Art und Schwere des Verstoßes zur Information der Öffentlichkeit erforderlich ist, die Stabilität der Finanzmärkte nicht ernstlich gefährdet ist, nicht nachteilig für die Interessen der Anleger ist und im Hinblick auf mögliche Nachteile des Betroffenen verhältnismäßig ist. Diese Veröffentlichungsmaßnahmen können auch kumulativ getroffen werden. Die FMA kann weiters jede Maßnahme oder Sanktion wegen einer Verletzung dieses Bundesgesetzes, des BWG oder auf Grund dieses Bundesgesetzes oder des BWG ergangener Verordnungen oder von zur Richtlinie 2009/65/EG erlassener EU-Verordnungen bekannt machen, sofern eine solche Bekanntgabe die Stabilität der Finanzmärkte nicht ernstlich gefährdet, nachteilig für die Interessen der Anleger wäre oder den Beteiligten kein unverhältnismäßig hohen Schaden zufügt. Diese Veröffentlichungsmaßnahmen können auch kumulativ getroffen werden.
@@ -2019,7 +2019,7 @@ Die FMA kann bei der Übermittlung der Informationen darauf hinweisen und im Fal
 (3) Der von der Veröffentlichung Betroffene kann eine Überprüfung der Rechtmäßigkeit der Veröffentlichung gemäß Abs. 1 oder 2 in einem bescheidmäßig zu erledigenden Verfahren bei der FMA beantragen. Die FMA hat diesfalls die Einleitung eines solchen Verfahrens in gleicher Weise bekannt zu machen. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Veröffentlichung festgestellt, so hat die FMA die Veröffentlichung richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen. Wird einer Beschwerde gegen einen Bescheid, der gemäß Abs. 1 bekannt gemacht worden ist, in einem Verfahren vor den Gerichtshöfen öffentlichen Rechts aufschiebende Wirkung zuerkannt, so hat die FMA dies in gleicher Weise bekannt zu machen. Die Veröffentlichung ist richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen, wenn der Bescheid aufgehoben wird.
 
 ## § 151
-<!-- {"label":"§ 151","id":"NOR40130900","since":"2011-07-01"} -->
+<!-- {"label":"§ 151","id":"NOR40155682","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Anzeigepflichten an die FMA**
 § 151. Die Verwaltungsgesellschaft hat der FMA unverzüglich jede für die Konzessionserteilung maßgebliche Änderung schriftlich mitzuteilen – wobei im Fall einer Beschlussfassung das Eintreten der Wirksamkeit des Beschlussgegenstandes nicht abzuwarten ist – und zwar:
@@ -2406,7 +2406,7 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 (5) Die FMA ist von der Einleitung und der Beendigung eines gerichtlichen Strafverfahrens nach Abs. 1 oder 2 zu verständigen.
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR40153841","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
+<!-- {"label":"§ 190","id":"NOR40155683","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Verwaltungsstrafen**
 § 190. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen, wer
@@ -2454,7 +2454,7 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 - 2. wider besseres Wissen eine Bestätigung gemäß § 119 Abs. 1 vornimmt.
 
 ## § 191
-<!-- {"label":"§ 191","id":"NOR40130940","since":"2011-09-01"} -->
+<!-- {"label":"§ 191","id":"NOR40155684","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Verstöße gegen das BWG**
 § 191. Die §§ 96, 97, 98 Abs. 1 und Abs. 2 Z 3 bis 5 und Z 8 bis 10, Z 11 BWG im Hinblick auf § 44 BWG, § 98 Abs. 3 Z 10, 11a, 12 und Abs. 5 sowie § 99 Abs. 1 Z 3 bis 10, 15 und 16 und Abs. 2 sowie die §§ 99a bis 101 BWG sind auf Verwaltungsgesellschaften anzuwenden.
@@ -2466,11 +2466,11 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 § 192. Verletzt eine Depotbank Bestimmungen dieses Bundesgesetzes oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung oder eines Bescheides, so sind die §§ 70 Abs. 4 und 96 BWG mit der Maßgabe anzuwenden, dass an die Stelle des Konzessionsentzuges gemäß § 70 Abs. 4 Z 3 BWG die Rücknahme der Bewilligung gemäß § 50 Abs. 2 Z 3 tritt.
 
 ## § 193
-<!-- {"label":"§ 193","id":"NOR40130942","since":"2011-09-01"} -->
+<!-- {"label":"§ 193","id":"NOR40149125","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
 
 **Verfahren und Schlichtungsstelle**
 § 193. (1) Für die Verhängung von Verwaltungsstrafen gemäß §§ 190 bis 191 sowie von Zwangsstrafen gemäß § 192 ist in erster Instanz die FMA zuständig.
-(2) Bei Verwaltungsübertretungen gemäß den §§ 190 bis 191 gilt anstelle der Verjährungsfrist des § 31 Abs. 2 VStG von sechs Monaten eine Verjährungsfrist von 18 Monaten. In diese Verjährungsfrist und diejenige nach § 31 Abs. 3 VStG sind Zeiten eines gerichtlichen Strafverfahrens nicht einzurechnen.
+(2) Bei Verwaltungsübertretungen gemäß den §§ 190 bis 191 gilt anstelle der Verjährungsfrist des § 31 Abs. 1 VStG eine Verjährungsfrist von 18 Monaten.
 (3) Bei der Ermittlung in Verwaltungsstrafverfahren gemäß §§ 190 bis 191 kommen der FMA alle Kompetenzen gemäß den §§ 147 bis 150 zu.
 (4) Die FMA hat Kunden von Verwaltungsgesellschaften oder OGAW, die eine Beschwerde gegen einen Verstoß einer Verwaltungsgesellschaft oder eines OGAW gegen die §§ 10 bis 35 oder gegen eine Bestimmung des 3. oder 4. Hauptstückes zur Anzeige bringen, auf die Möglichkeit einer Beschwerde bei der außergerichtlichen FIN-NET Schlichtungsstelle (§ 3 Z 9 ZaDiG) unter Angabe von deren Sitz und Adresse zu verweisen.
 
@@ -2495,7 +2495,7 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 (7) Für AIFM welche vor dem 22. Juli 2013 Anteile an AIF in Österreich gemäß 3. Teil 2. Hauptstück öffentlich vertreiben dürfen, sind §§ 175 bis 180, § 181 Abs. 3 und 4 und §§ 182 bis 185 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2013 bis 31. Dezember 2014 weiterhin anzuwenden.
 
 ## § 196
-<!-- {"label":"§ 196","id":"NOR40130945","since":"2011-09-01"} -->
+<!-- {"label":"§ 196","id":"NOR40155685","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Verweise und Verordnungen**
 § 196. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden, außer es ist ausdrücklich anderes angeordnet.
