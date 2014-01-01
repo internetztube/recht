@@ -13,10 +13,10 @@ language_status: "official"
 # Organstrafverfügungenverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40002857","since":"1999-12-31"} -->
+<!-- {"label":"§ 1","id":"NOR40158705","since":"2014-01-01","amended_by":"BGBl. II Nr. 401/2013"} -->
 
 **Formular für die Organstrafverfügung**
-§ 1. Für die Einhebung von Geldstrafen mit Organstrafverfügung (§ 50 VStG) ist das Formular 35 der Verwaltungsformularverordnung, BGBl. II Nr. 508/1999, in der jeweils geltenden Fassung, zu verwenden.
+§ 1. Für die Einhebung von Geldstrafen mit Organstrafverfügung (§ 50 VStG) ist das Formular 45 der Verwaltungsformularverordnung – VwFormV, BGBl. II Nr. 400/2013, in der jeweils geltenden Fassung, zu verwenden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40002858","since":"1999-12-31"} -->
@@ -60,11 +60,11 @@ Die Angabe weiterer sich aus dem Wesen der Organstrafverfügung ergebender Daten
 (3) In den Fällen des Abs. 2 Z 1 und 2 beginnt der Lauf der Frist mit Ablauf des Tages, an dem der Beleg am Tatort hinterlassen oder dem Beanstandeten übergeben wurde.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40002861","since":"1999-12-31"} -->
+<!-- {"label":"§ 5","id":"NOR40158706","since":"2014-01-01","amended_by":"BGBl. II Nr. 401/2013"} -->
 
 **Aufbewahrungs- und Löschungsfristen**
-§ 5. (1) Die Durchschrift der Organstrafverfügung ist nach einem Jahr, der für die Behörde bestimmte Teil des Beleges ist nach sechs Monaten bzw. für den Fall der Gefährdung, Verkürzung oder Hinterziehung von Gemeindeabgaben nach einem Jahr (§ 31 Abs. 2 VStG) zu vernichten.
-(2) Die gemäß § 3 durch ein mobiles Datenerfassungsgerät festgehaltenen und der Behörde zur Verfügung gestellten Daten, die ausschließlich zur Überprüfung der Einzahlung des Strafbetrages verwendet werden dürfen, sind spätestens sechs Monate bzw. für den Fall der Gefährdung, Verkürzung oder Hinterziehung von Gemeindeabgaben ein Jahr (§ 31 Abs. 2 VStG) nach dem Zeitpunkt, in dem die Organstrafverfügung gegenstandslos geworden oder die Einzahlung des Strafbetrages erfolgt ist, zu löschen.
+§ 5. (1) Die Durchschrift der Organstrafverfügung und der für die Behörde bestimmte Teil des Beleges sind nach einem Jahr (§ 31 Abs. 1 VStG) zu vernichten.
+(2) Die gemäß § 3 durch ein mobiles Datenerfassungsgerät festgehaltenen und der Behörde zur Verfügung gestellten Daten, die ausschließlich zur Überprüfung der Einzahlung des Strafbetrages verwendet werden dürfen, sind spätestens ein Jahr (§ 31 Abs. 1 VStG) nach dem Zeitpunkt, in dem die Organstrafverfügung gegenstandslos geworden oder die Einzahlung des Strafbetrages erfolgt ist, zu löschen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40158707","since":"2013-12-04","amended_by":"BGBl. II Nr. 401/2013"} -->
