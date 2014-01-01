@@ -616,17 +616,17 @@ so hat der Konzessionär unverzüglich die Behörde (Geldwäschemeldestelle (§ 
 § 49. Die dem Glücksspielmonopol unterliegenden Ziehungen bei Glückshäfen, Juxausspielungen und Tombolaspielen sind sicherheitspolizeilich zu überwachen. Die notwendigen Kosten der Überwachung hat der Veranstalter zu tragen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40143647","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 50","id":"NOR40149193","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
 
 **STRAF- UND VERFAHRENSBESTIMMUNGEN**
 **Behörden und Verfahren**
-§ 50. (1) Für Strafverfahren und Betriebsschließungen nach diesem Bundesgesetz sind in erster Instanz die Bezirksverwaltungsbehörden, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion, und in zweiter Instanz die Unabhängigen Verwaltungssenate gemäß § 51 Abs. 1 VStG zuständig.
+§ 50. (1) Für Strafverfahren und Betriebsschließungen nach diesem Bundesgesetz sind die Bezirksverwaltungsbehörden, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion zuständig. Gegen diese Entscheidungen kann Beschwerde an ein Verwaltungsgericht des Landes erhoben werden.
 (2) Diese Behörden können sich der Mitwirkung der Organe der öffentlichen Aufsicht bedienen und zur Klärung von Sachverhaltsfragen in Zusammenhang mit den Bestimmungen dieses Bundesgesetzes die Amtssachverständigen des § 1 Abs. 3 hinzuziehen. Zu den Organen der öffentlichen Aufsicht zählen jedenfalls die Organe des öffentlichen Sicherheitsdienstes und der Abgabenbehörden.
 (3) Zur Überwachung der Einhaltung der Bestimmungen dieses Bundesgesetzes sind die Organe der öffentlichen Aufsicht auch aus eigenem Antrieb berechtigt. Die Organe der Abgabenbehörden können zur Sicherung der Ausübung ihrer Überwachungsbefugnisse die Organe des öffentlichen Sicherheitsdienstes hinzuziehen.
 (4) Die Behörde nach Abs. 1 und die in Abs. 2 und 3 genannten Organe sind zur Durchführung ihrer Überwachungsaufgaben berechtigt, Betriebsstätten und Betriebsräume sowie Räumlichkeiten zu betreten, auch wenn dies sonst der Allgemeinheit untersagt ist, soweit dies zur Überwachung der Einhaltung der Bestimmungen dieses Bundesgesetzes erforderlich ist. Veranstalter und Inhaber sowie Personen, die Glücksspieleinrichtungen bereithalten, haben der Behörde nach Abs. 1, dem Amtssachverständigen (§ 1 Abs. 3) und den Organen der öffentlichen Aufsicht umfassend Auskünfte zu erteilen, umfassende Überprüfungen und Testspiele unter Bereitstellung von Geld oder Spieleinsätzen zu ermöglichen und Einblick in die geführten Aufzeichnungen, in die Aufzeichnungen der Glücksspieleinrichtungen und in die nach diesem Bundesgesetz aufzulegenden Spielbeschreibungen zu gewähren sowie dafür zu sorgen, dass eine anwesende Person diesen Verpflichtungen gegenüber Kontrollorganen nachkommt.
-(5) Die Abgabenbehörde hat in Verwaltungsverfahren nach §§ 52, 53 und 54 dann, wenn zu der Verwaltungsübertretung eine von ihr stammende Anzeige vorliegt, Parteistellung und kann Berufung gegen Bescheide sowie Einspruch gegen Strafverfügungen erheben.
+(5) Die Abgabenbehörde hat in Verwaltungsverfahren nach §§ 52, 53 und 54 dann, wenn zu der Verwaltungsübertretung eine von ihr stammende Anzeige vorliegt, Parteistellung und kann Beschwerde gegen Bescheide sowie Einspruch gegen Strafverfügungen erheben.
 (6) Eine von der Bezirksverwaltungsbehörde oder von der Landespolizeidirektion beabsichtigte Aufhebung einer Beschlagnahme oder die Einstellung eines Strafverfahrens ist im Falle des Vorliegens einer Anzeige einer Abgabenbehörde dieser zuvor unverzüglich zur Stellungnahme zu übermitteln.
-(7) Der Bundesminister für Finanzen ist berechtigt, gegen Entscheidungen der Unabhängigen Verwaltungssenate Beschwerde an den Verwaltungsgerichtshof zu erheben. Die Unabhängigen Verwaltungssenate haben Ausfertigungen glücksspielrechtlicher Entscheidungen unverzüglich dem Bundesminister für Finanzen zu übermitteln.
+(7) Der Bundesminister für Finanzen ist berechtigt, gegen Entscheidungen der Verwaltungsgerichte der Länder Revision an den Verwaltungsgerichtshof zu erheben. Die Verwaltungsgerichte der Länder haben Ausfertigungen glücksspielrechtlicher Entscheidungen unverzüglich dem Bundesminister für Finanzen zu übermitteln.
 (8) Wird das Ermittlungsverfahren, dem eine Anzeige einer Abgabenbehörde zugrunde liegt, von der Staatsanwaltschaft eingestellt, so ist die anzeigende Abgabenbehörde davon unter Darlegung der Gründe unmittelbar zu verständigen. Zur Erfüllung der glücksspielrechtlichen Überwachungsaufgaben haben die Strafgerichte den Bundesminister für Finanzen über den Ausgang von Strafverfahren nach § 168 StGB zu verständigen und ihm unmittelbar nach Rechtskraft eine Urteilsausfertigung zu übermitteln.
 (9) Der Bundesminister für Finanzen kann den Informationsaustausch sowie die Form der Übermittlung der Berichte und Dokumente (Abs. 5 bis 8) mit Verordnung regeln.
 (10) Erwachsen einer Behörde bei einer Amtshandlung im Zusammenhang mit dem Beschlagnahme- oder Einziehungsverfahren Barauslagen, so sind diese den Bestraften zur ungeteilten Hand im Strafbescheid, allenfalls mittels gesonderten Bescheids, aufzuerlegen.
@@ -688,11 +688,11 @@ so hat der Konzessionär unverzüglich die Behörde (Geldwäschemeldestelle (§ 
 (4) Die beschlagnahmten Gegenstände sind amtlich zu verwahren. Bereitet die amtliche Verwahrung Schwierigkeiten, so sind die Gegenstände einer dritten Person in Verwahrung zu geben; sie können aber auch dem bisherigen Inhaber belassen werden, wenn hierdurch der Zweck der Beschlagnahme nicht gefährdet wird. In solchen Fällen ist ein Verbot zu erlassen, über die Gegenstände zu verfügen, wobei hinsichtlich der Benützung, Pflege und Wertsicherung der Gegenstände die erforderlichen Bedingungen und Auflagen festzulegen sind. Die Gegenstände können auch durch amtliche Verschlüsse gesichert werden.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40120820","since":"2010-08-19","amended_by":"BGBl. I Nr. 73/2010"} -->
+<!-- {"label":"§ 54","id":"NOR40149195","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
 
 **Einziehung**
 § 54. (1) Gegenstände, mit denen gegen eine oder mehrere Bestimmungen des § 52 Abs. 1 verstoßen wird, sind zur Verhinderung weiterer Verwaltungsübertretungen gemäß einer oder mehrerer Bestimmungen des § 52 Abs. 1 einzuziehen, es sei denn der Verstoß war geringfügig.
-(2) Die Einziehung ist mit selbständigem Bescheid zu verfügen. Dieser ist all jenen der Behörde bekannten Personen zuzustellen, die ein Recht auf die von der Einziehung bedrohten Gegenstände haben oder ein solches geltend machen und kann, soweit die Einziehung betroffen ist, von ihnen mit Berufung angefochten werden. Kann keine solche Person ermittelt werden, so hat die Zustellung solcher Bescheide durch öffentliche Bekanntmachung zu erfolgen.
+(2) Die Einziehung ist mit selbständigem Bescheid zu verfügen. Dieser ist all jenen der Behörde bekannten Personen zuzustellen, die ein Recht auf die von der Einziehung bedrohten Gegenstände haben oder ein solches geltend machen und kann, soweit die Einziehung betroffen ist, von ihnen mit Beschwerde angefochten werden. Kann keine solche Person ermittelt werden, so hat die Zustellung solcher Bescheide durch öffentliche Bekanntmachung zu erfolgen.
 (3) Eingezogene Gegenstände sind nach Rechtskraft des Einziehungsbescheides binnen Jahresfrist von der Behörde nachweislich zu vernichten.
 (4) § 54 Abs. 1 gilt auch für vor dem Inkrafttreten dieses Bundesgesetzes beschlagnahmte Gegenstände.
 
@@ -725,6 +725,12 @@ Entsprechen die Werbemaßnahmen nicht den Anforderungen nach Abs. 1, kann dem Be
 (5) Ordentlichen Rechtsmitteln gegen Bescheide über Verfügungen nach Abs. 1 kommt keine aufschiebende Wirkung zu.
 (6) Die Bescheide gemäß Abs. 3 treten, wenn sie nicht kürzer befristet sind, mit Ablauf eines Jahres außer Wirksamkeit. Durch einen Wechsel in der Person des Inhabers der von den einstweiligen Zwangs- und Sicherheitsmaßnahmen betroffenen Anlagen, Anlagenteile oder Gegenstände wird die Wirksamkeit dieser Bescheide nicht berührt.
 (7) Liegen die Voraussetzungen für die Erlassung eines Bescheides gemäß Abs. 3 nicht mehr vor und ist zu erwarten, dass in Hinkunft jene glücksspielrechtlichen Vorschriften, deren Nichteinhaltung für die Maßnahmen nach Abs. 3 bestimmend war, von der Person eingehalten werden, die die betriebliche Tätigkeit ausüben oder die Betriebsanlage betreiben will, so hat die Behörde auf Antrag dieser Person die mit Bescheid gemäß Abs. 3 getroffenen Maßnahmen ehestens zu widerrufen.
+
+## § 56b
+<!-- {"label":"§ 56b","id":"NOR40149198","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
+
+**Verfahren vor dem Bundesverwaltungsgericht**
+§ 56b. Gegen Bescheide des Bundesministers für Finanzen in Angelegenheiten des Vollzuges dieses Bundesgesetzes kann Beschwerde an das Bundesverwaltungsgericht erhoben werden. In Verfahren nach den §§ 14, 21 und 22 hat die Entscheidung des Bundesverwaltungsgerichts durch einen Senat zu erfolgen.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40124351","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -778,7 +784,7 @@ Der Bundesminister für Finanzen hat die Höhe des aktuellen Steuersatzes dem Ko
 (7) Bloße entgeltliche Veröffentlichungen (§ 26 Mediengesetz) im Zusammenhang mit Gewinnspielen (Preisausschreiben) ohne vermögenswerte Leistung (§ 58 Abs. 3) gelten weder als Veranstaltung einer Ausspielung durch den Medieninhaber (Abs. 2 Z 1) noch als Ausspielung im Verfügungsbereich des Medieninhabers (Abs. 4 lit. a), wenn der Medieninhaber nicht selbst als (Mit-) Veranstalter auftritt.
 
 ## § 59a
-<!-- {"label":"§ 59a","id":"NOR40130727","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
+<!-- {"label":"§ 59a","id":"NOR40149196","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
 
 § 59a. (1) Für Konzessionserteilungen nach diesem Bundesgesetz sind nach Maßgabe der folgenden Bestimmungen Gebühren zu entrichten. Die Gebühr beträgt
 - 1. 10 000 Euro für Anträge auf Konzessionserteilung nach den §§ 14, 21 und 22 sowie
@@ -787,7 +793,7 @@ Der Bundesminister für Finanzen hat die Höhe des aktuellen Steuersatzes dem Ko
 (3) Die Gebühren sind unter Angabe des Verwendungszwecks durch Überweisung auf ein entsprechendes Konto des Finanzamtes für Gebühren, Verkehrsteuern und Glücksspiel zu entrichten. Die Entrichtung der Gebühr ist im Fall des Abs. 1 Z 1 durch einen von einer Post-Geschäftsstelle oder einem Kreditinstitut bestätigten Zahlungsbeleg in Urschrift nachzuweisen und dieser Beleg ist der Eingabe anzuschließen.
 (4) Im Übrigen gelten für die Gebühren die Bestimmungen des Gebührengesetzes 1957 über Eingaben und amtliche Ausfertigungen mit Ausnahme der §§ 9, 11 Abs. 1 Z 1 und Z 2 und 14 sowie die §§ 203 und 241 Abs. 2 und 3 der Bundesabgabenordnung.
 (5) Die Gebühr nach Abs. 1 Z 2 ist in den Spruch des Konzessionsbescheides aufzunehmen. Sie ist zu erstatten, wenn der Konzessionsbescheid infolge eines Rechtsmittels gegen das Konzessionierungsverfahren aufgehoben wird.
-(6) Für die Erhebung der Gebühren ist das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel in erster Instanz zuständig. Die Gebühren fließen dem Bund zu.
+(6) Für die Erhebung der Gebühren ist das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel zuständig. Die Gebühren fließen dem Bund zu.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40154621","since":"2013-08-03","amended_by":"BGBl. I Nr. 167/2013"} -->
