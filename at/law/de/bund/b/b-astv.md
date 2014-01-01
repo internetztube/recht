@@ -13,16 +13,15 @@ language_status: "official"
 # Bundes-Arbeitsstättenverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40035358","since":"2002-10-01"} -->
+<!-- {"label":"§ 1","id":"NOR40158442","since":"2014-01-01","amended_by":"BGBl. II Nr. 356/2013"} -->
 
 **Anwendungsbereich**
 § 1. (1) Diese Verordnung gilt für Arbeitsstätten der Dienststellen des Bundes im Sinne des § 2 Abs. 7 B-BSG, und zwar sowohl für Arbeitsstätten in Gebäuden als auch, soweit sich die einzelnen Bestimmungen nicht ausdrücklich auf Gebäude oder auf Räume beziehen, für Arbeitsstätten im Freien.
 (2) Diese Verordnung gilt nicht für
 - 1. Felder, Wälder und sonstige Flächen, die zu einem land- und forstwirtschaftlichen Betrieb gehören und außerhalb seiner bebauten Fläche liegen,
-- 2. jene Teile von Unterrichts- und Erziehungsanstalten, Universitäten und Hochschulen, die zur Unterrichtserteilung oder zum Aufenthalt der Benutzer bestimmt sind,
-- 3. jene Teile von Museen, Bibliotheken und wissenschaftlichen Anstalten, die unmittelbar der Zweckbestimmung der jeweiligen Einrichtung dienen und die überwiegend von nicht in einem Dienst- oder Ausbildungsverhältnis zum Bund stehenden Personen benutzt werden,
-- 4. jene Teile von Kasernen und sonstigen militärischen Baulichkeiten und Anlagen, die für die Unterbringung, den Aufenthalt oder die Dienstleistung von Präsenzdienern bestimmt sind,
-- 5. jene Teile von Justizanstalten und Polizeianhaltezentren oder vorübergehend im Rahmen von sicherheits- oder kriminalpolizeilichen Sonderlagen in Betrieb zu nehmenden Arbeitsstätten, die der Unterbringung, dem Aufenthalt oder der Beschäftigung von Anstaltsinsassen oder Angehaltenen dienen.
+- 2. jene Teile von Museen, Bibliotheken und wissenschaftlichen Anstalten, die unmittelbar der Zweckbestimmung der jeweiligen Einrichtung dienen und die überwiegend von nicht in einem Dienst- oder Ausbildungsverhältnis zum Bund stehenden Personen benutzt werden,
+- 3. jene Teile von Kasernen und sonstigen militärischen Baulichkeiten und Anlagen, die für die Unterbringung, den Aufenthalt oder die Dienstleistung von Präsenzdienern bestimmt sind,
+- 4. jene Teile von Justizanstalten und Polizeianhaltezentren oder vorübergehend im Rahmen von sicherheits- oder kriminalpolizeilichen Sonderlagen in Betrieb zu nehmenden Arbeitsstätten, die der Unterbringung, dem Aufenthalt oder der Beschäftigung von Anstaltsinsassen oder Angehaltenen dienen.
 (3) Arbeitsstätten, die nur einen Teilbereich eines Gebäudes umfassen, dürfen nur in Gebäuden eingerichtet werden, in denen auch die außerhalb der jeweiligen Arbeitsstätte gelegenen Gebäudeteile, die von Bediensteten benutzt werden, dem 1. und 2. Abschnitt dieser Verordnung entsprechen.
 (4) Der 3. Abschnitt dieser Verordnung gilt für Räume, in denen mindestens ein ständiger Arbeitsplatz eingerichtet ist (Arbeitsräume). Ständige Arbeitsplätze sind jene räumlichen Bereiche, in denen sich Bedienstete, der Zweckbestimmung des Raumes entsprechend, bei der von ihnen im regulären Dienstbetrieb auszuübenden Tätigkeit aufhalten. Führer- oder Bedienungsstände von Arbeitsmitteln sind keine Arbeitsräume im Sinne dieser Verordnung.
 
@@ -841,10 +840,26 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 (5) Es sind mindestens einmal jährlich Brandalarm- und Räumungsübungen durchzuführen. Werden bei einer solchen Übung Mängel der Alarmeinrichtung festgestellt, ist die Übung nach höchstens drei Monaten zu wiederholen.
 (6) Alle Bediensteten, die in jenen Bereichen beschäftigt werden, in denen die den erhöhten Brandschutz begründeten Verhältnisse vorliegen, sind in der ordnungsgemäßen Handhabung der Löschgeräte zu unterweisen.
 
-## § 46
-<!-- {"label":"§ 46","id":"NOR40035403","since":"2002-10-01"} -->
+## § 45a
+<!-- {"label":"§ 45a","id":"NOR40158445","since":"2014-01-01","amended_by":"BGBl. II Nr. 356/2013"} -->
 
 **6. Abschnitt**
+**Ergänzende Bestimmungen für bestimmte Arbeitsstätten**
+**Arbeits- und Unterrichtsräume in Unterrichtsanstalten**
+§ 45a. (1) Abweichend von § 5 Abs. 2 Z 1 kann die Schaltung der Verkehrswege- und Allgemeinraumbeleuchtung von jedem Ausgang aus entfallen, sofern eine zentral geschaltete Beleuchtung dieser Flächen während der Zeiten, in denen Bedienstete anwesend sind, sichergestellt wird.
+(2) Bei der Ermittlung der Anzahl der Personen gemäß § 18 Abs. 3, die im Gefahrenfall auf den Fluchtweg oder Notausgang angewiesen sind, ist die Verteilung der Personen auf Arbeits- und Unterrichtsräume in der Unterrichtsanstalt zu berücksichtigen.
+(3) § 24 Abs. 1 bis 4 findet auf Arbeitsräume in Unterrichtsanstalten mit der Maßgabe Anwendung, dass der Berechnung der erforderlichen Bodenfläche und des erforderlichen Luftraums die Anzahl der regelmäßig gleichzeitig im Arbeitsraum anwesenden Bediensteten zu Grunde zu legen ist.
+(4) Unterrichtsräume in Unterrichtsanstalten müssen abweichend von § 24 Abs. 3 und 4 für jede im Raum anwesende Person einen Luftraum von
+- 1. 10 m³ pro Person oder
+- 2. 5 m³ pro Person, wenn Belüftungsflächen bei natürlicher Belüftung gemäß § 26 Abs. 2 im Ausmaß von mindestens 4 % der Bodenfläche vorhanden sind, oder
+- 3. 5 m³ pro Person, wenn eine mechanische Lüftungsanlage gemäß § 27 vorhanden ist,
+aufweisen.
+(5) Sonderunterrichtsräume, bei denen die natürliche Belichtung und Sichtverbindung gemäß § 25 die durchgeführten Arbeiten oder die Erreichung der Lernziele beeinträchtigen würden oder andere wichtige Gründe bestehen, dürfen auch dann verwendet werden, wenn sie keine natürliche oder eine verringerte Belichtung gemäß § 25 Abs. 1 oder keine Sichtverbindung gemäß § 25 Abs. 5 aufweisen, wie Turnhallen, EDV-Räume oder Vortragssäle.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR40158443","since":"2014-01-01","amended_by":"BGBl. II Nr. 356/2013"} -->
+
+**7. Abschnitt**
 **Übergangs- und Schlussbestimmungen**
 **Übergangsbestimmungen**
 § 46. (1) Arbeitsstätten, die bereits vor In-Kraft-Treten dieser Verordnung genutzt wurden und deren vorhandene Ausführung einzelnen Bestimmungen dieser Verordnung nicht entspricht, dürfen weiterhin genutzt werden, wenn
