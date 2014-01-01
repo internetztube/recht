@@ -21,10 +21,10 @@ language_status: "official"
 § 1. Zivilluftfahrt im Sinne dieses Bundesgesetzes ist die gesamte Luftfahrt mit Ausnahme der Militärluftfahrt. Militärluftfahrt ist die der Landesverteidigung dienende Luftfahrt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40099315","since":"2008-06-27","amended_by":"BGBl. I Nr. 83/2008"} -->
+<!-- {"label":"§ 2","id":"NOR40151557","since":"2014-01-01","amended_by":"BGBl. I Nr. 108/2013"} -->
 
 | Freiheit des Luftraumes |
-§ 2. Die Benützung des Luftraumes durch Luftfahrzeuge und Luftfahrtgerät im Fluge ist frei, soweit sich aus diesem Bundesgesetz nichts anderes ergibt.
+§ 2. Die Benützung des Luftraumes durch Luftfahrzeuge, Luftfahrtgerät, Flugmodelle und unbemannte Luftfahrzeuge im Fluge ist frei, soweit sich aus diesem Bundesgesetz nichts anderes ergibt.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40099317","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
@@ -34,13 +34,13 @@ language_status: "official"
 (2) Der Bundesminister für Verkehr, Innovation und Technologie hat im Einvernehmen mit dem Bundesminister für Landesverteidigung nach Maßgabe der Erfordernisse der Verkehrssicherheit kontrollierte Lufträume, deren Klassifizierung sowie allfällige besondere Verfahren in diesen Lufträumen durch Verordnung festzulegen. Diese Verordnung ist in luftfahrtüblicher Weise kundzumachen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40099319","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
+<!-- {"label":"§ 4","id":"NOR40151558","since":"2014-01-01","amended_by":"BGBl. I Nr. 108/2013"} -->
 
 | Luftraumbeschränkungen |
 § 4. (1) Für allseits umgrenzte Lufträume können dauernd oder für bestimmte Zeiträume folgende Beschränkungen bekannt gegeben werden (Luftraumbeschränkungsgebiete):
-- 1. das Verbot des Ein-, Aus-, Durchfluges oder Betriebes von Luftfahrzeugen oder selbständig im Fluge verwendbarem Luftfahrtgerät (Luftsperrgebiete),
-- 2. die Anordnung, dass der Ein-, Aus-, Durchflug oder Betrieb von Luftfahrzeugen oder selbständig im Fluge verwendbarem Luftfahrtgerät nur mit bestimmten Einschränkungen zulässig ist (Flugbeschränkungsgebiete), oder
-- 3. der Hinweis darauf, dass der Ein-, Aus-, Durchflug oder Betrieb von Luftfahrzeugen oder selbständig im Fluge verwendbarem Luftfahrtgerät mit Gefahren verbunden ist (Gefahrengebiete).
+- 1. das Verbot des Ein-, Aus-, Durchfluges oder Betriebes von Luftfahrzeugen, Flugmodellen, unbemannten Luftfahrzeugen oder selbständig im Fluge verwendbarem Luftfahrtgerät (Luftsperrgebiete),
+- 2. die Anordnung, dass der Ein-, Aus-, Durchflug oder Betrieb von Luftfahrzeugen, Flugmodellen, unbemannten Luftfahrzeugen oder selbständig im Fluge verwendbarem Luftfahrtgerät nur mit bestimmten Einschränkungen zulässig ist (Flugbeschränkungsgebiete), oder
+- 3. der Hinweis darauf, dass der Ein-, Aus-, Durchflug oder Betrieb von Luftfahrzeugen, Flugmodellen, unbemannten Luftfahrzeugen oder selbständig im Fluge verwendbarem Luftfahrtgerät mit Gefahren verbunden ist (Gefahrengebiete).
 (2) Luftraumbeschränkungsgebiete sind so anzuordnen, daß ihre seitliche Begrenzung mit Geländemerkmalen zusammenfällt, die aus der Luft leicht wahrzunehmen sind. Die obere Begrenzung des Luftraumbeschränkungsgebietes ist durch eine waagrechte Fläche zu bilden, deren absolute Höhe über dem Meeresspiegel anzugeben ist. Das gleiche gilt für die untere Begrenzungsfläche, sofern diese sich nicht nach der Erdoberfläche richtet oder mit ihr zusammenfällt.
 
 ## § 5
@@ -122,12 +122,14 @@ durchgeführt werden. Darüber hinaus kann der Bundesminister für Verkehr, Inno
 § 10a. Zivile Fallschirmabsprünge dürfen nur aus Luftfahrzeugen aus einer Mindestflughöhe von 600 m über Grund durchgeführt werden. Außer im Rahmen von gemäß § 126 genehmigten Luftfahrtveranstaltung dürfen Abflüge mit Hänge- oder Paragleitern nicht aus Luftfahrzeugen, von Brücken, Türmen, Gebäuden und dergleichen durchgeführt werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40099328","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
+<!-- {"label":"§ 11","id":"NOR40151564","since":"2014-01-01","amended_by":"BGBl. I Nr. 108/2013"} -->
 
-**II. Teil: Luftfahrzeuge und Luftfahrtgerät.**
-**A. Luftfahrzeuge.**
+**2. Teil**
+**Luftfahrzeuge, Luftfahrtgerät, Flugmodelle und unbemannte Luftfahrzeuge**
+**1. Abschnitt**
+**Luftfahrzeuge**
 | Begriffsbestimmung |
-§ 11. (1) Luftfahrzeuge sind Fahrzeuge, die sich zur Fortbewegung von Personen oder Sachen in der Luft ohne mechanische Verbindung mit der Erde eignen, gleichgültig, ob sie schwerer als Luft (zum Beispiel Flugzeuge, Segelflugzeuge, Hänge- oder Paragleiter, Schwingenflugzeuge, Hubschrauber, Tragschrauber und Fallschirme) oder leichter als Luft (zum Beispiel Luftschiffe und Freiballone) sind.
+§ 11. (1) Luftfahrzeuge sind Fahrzeuge, die sich zur Fortbewegung von Personen oder Sachen in der Luft ohne mechanische Verbindung mit der Erde eignen, gleichgültig, ob sie schwerer als Luft (zum Beispiel Flugzeuge, Segelflugzeuge, Hänge- oder Paragleiter, Schwingenflugzeuge, Hubschrauber, Tragschrauber und Fallschirme) oder leichter als Luft (zum Beispiel Luftschiffe und Freiballone) sind. Für Flugmodelle und unbemannte Luftfahrzeuge sind die Begriffsbestimmungen gemäß den §§ 24c, 24f und 24g anzuwenden.
 (2) Militärluftfahrzeuge sind Luftfahrzeuge, die das Kennzeichen eines österreichischen Militärluftfahrzeuges tragen oder im Dienste des Bundesheeres verwendet werden. Alle übrigen Luftfahrzeuge sind Zivilluftfahrzeuge.
 (3) Als im Fluge befindlich gilt:
 - a) ein Luftfahrzeug schwerer als Luft von dem Zeitpunkt an, in dem Kraft für die eigentliche Abflugsbewegung verwendet wird, bis zur Beendigung der eigentlichen Landungsbewegung,
@@ -243,7 +245,7 @@ Soweit die Joint Aviation Authorities (JAA) oder andere internationale Einrichtu
 festzulegen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40151571","since":"2013-10-01","amended_by":"BGBl. I Nr. 108/2013"} -->
+<!-- {"label":"§ 22","id":"NOR40151651","since":"2014-01-01","amended_by":"BGBl. I Nr. 108/2013"} -->
 
 **2. Abschnitt**
 **Luftfahrtgerät**
@@ -294,6 +296,93 @@ der von der ausführenden Festlegung umfassten Luftfahrzeuge sowie die genaue Be
 - 1. auf welchen Staat die Aufgaben übertragen werden bzw. von welchem Staat die Aufgaben auf die Republik Österreich übertragen werden, und
 - 2. der im Abs. 2 erster Satz angeführten Angaben.
 (7) Die gemäß Abs. 1, 2 und 5 abgeschlossenen Vereinbarungen sind gemäß Art. 83bis (b) AIZ im Falle von Rahmenvereinbarungen vom Bundesminister für Verkehr, Innovation und Technologie und in allen anderen Fällen von der Austro Control GmbH entweder dem Rat der Internationalen Zivilluftfahrtorganisation zur Registrierung mitzuteilen oder den Behörden eines anderen betroffenen Vertragsstaates oder anderer betroffener Vertragsstaaten bekannt zu geben.
+
+## § 24c
+<!-- {"label":"§ 24c","id":"NOR40151652","since":"2014-01-01"} -->
+
+**4. Abschnitt**
+**Flugmodelle und unbemannte Luftfahrzeuge**
+**Flugmodelle**
+§ 24c. (1) Flugmodelle sind nicht der Landesverteidigung dienende unbemannte Geräte, die selbständig im Fluge in direkter, ohne technische Hilfsmittel bestehender Sichtverbindung zum Piloten verwendet werden können und
+- 1. in einem Umkreis von höchstens 500 m und
+- 2. ausschließlich unentgeltlich und nicht gewerblich im Freizeitbereich und ausschließlich zum Zwecke des Fluges selbst,
+betrieben werden.
+(2) Flugmodelle mit einem Gewicht bis einschließlich 25 kg dürfen ohne Bewilligung gemäß Abs. 3 betrieben werden. Der Pilot hat stets darauf zu achten, dass durch den Betrieb dieser Flugmodelle keine Personen oder Sachen gefährdet werden.
+(3) Flugmodelle mit einem Gewicht über 25 kg dürfen nur mit Bewilligung der Austro Control GmbH oder einer auf Grund einer Übertragung gemäß § 140b zuständigen Behörde betrieben werden. Diese Bewilligung ist zu erteilen, wenn
+- 1. durch Vorlage einer Bescheinigung glaubhaft gemacht werden kann, dass das Flugmodell den gemäß § 24h erlassenen Lufttüchtigkeitsanforderungen entspricht sowie die gemäß § 24h erlassenen Betriebstüchtigkeitsanforderungen erfüllt, und
+- 2. durch den Betrieb des Flugmodells das öffentliche Interesse der Sicherheit der Luftfahrt nicht gefährdet wird.
+Die Austro Control GmbH oder eine auf Grund einer Übertragung gemäß § 140b zuständigen Behörde hat unter Bedachtnahme des öffentlichen Interesses der Sicherheit der Luftfahrt mit Lufttüchtigkeitshinweis gemäß § 24h festzulegen, welche Voraussetzungen für die Ausstellung einer Bescheinigung im Sinne der Z 1 zu erfüllen sind. Bewilligungen, die von einem Mitgliedstaat der europäischen Union oder einem durch zwischenstaatliche Vereinbarung gleichgestellten Staat ausgestellt worden sind, sind von der Austro Control GmbH oder der auf Grund einer Übertragung gemäß § 140b zuständigen Behörde anzuerkennen, soweit in dem jeweiligen Staat zumindest die gleichen Lufttüchtigkeits- und Betriebstüchtigkeitsanforderungen gestellt werden.
+(4) Die Bewilligung gemäß Abs. 3 ist insoweit bedingt, befristet und mit Auflagen zu erteilen, als dies im Interesse der Sicherheit der Luftfahrt erforderlich ist. Die Bewilligung ist zu widerrufen, wenn einer der Bewilligungsvoraussetzungen nicht oder nicht mehr gegeben ist oder gegen Auflagen verstoßen worden ist.
+(5) Auf Antrag des Betreibers (§ 13 sinngemäß) des Flugmodells kann die Austro Control GmbH oder eine auf Grund einer Übertragung gemäß § 140b zuständige Behörde für Einzelfälle Ausnahmen von der Betriebsvoraussetzung für Flugmodelle gemäß Abs. 1 Z 1 bewilligen, wenn dadurch das öffentliche Interesse der Sicherheit der Luftfahrt nicht gefährdet wird. Diese Ausnahmebewilligung ist insoweit bedingt, befristet oder mit Auflagen zu erteilen, als dies zur Verhinderung von Gefährdungen der Sicherheit der Luftfahrt erforderlich ist. Die Bewilligung ist zu widerrufen, wenn einer der Bewilligungsvoraussetzungen nicht oder nicht mehr gegeben ist oder gegen Auflagen verstoßen worden ist. Die Abs. 3 und 4 bleiben unberührt.
+(6) Die für selbständig im Fluge verwendbares Luftfahrtgerät geltenden Bestimmungen über die Haftung und Versicherung gemäß den §§ 146 bis 168 sind für Flugmodelle anzuwenden, wobei der Betreiber des Flugmodells als Halter im Sinne dieser Bestimmungen gilt.
+(7) Etwaige vom Bundesminister für Verkehr, Innovation und Technologie in einer Verordnung gemäß § 124 erlassene Bestimmungen über den Betrieb von Flugmodellen bleiben unberührt.
+(8) Der Betrieb eines Flugmodells innerhalb von Sicherheitszonen bei Militärflugplätzen ist nur mit Bewilligung des Bundesministers für Landesverteidigung und Sport zulässig. Diese Bewilligung ist insoweit bedingt, befristet oder mit Auflagen zu erteilen, als dies im Interesse der Sicherheit der Luftfahrt bzw. im Interesse der Landesverteidigung erforderlich ist. Die Bewilligung ist zu widerrufen, wenn einer der Bewilligungsvoraussetzungen nicht oder nicht mehr gegeben ist oder gegen Auflagen verstoßen worden ist.
+
+## § 24d
+<!-- {"label":"§ 24d","id":"NOR40151653","since":"2014-01-01"} -->
+
+**Unbemannte Geräte bis zu 79 Joule maximaler Bewegungsenergie**
+§ 24d. Soweit unbemannte Geräte mit einer maximalen Bewegungsenergie unter oder gleich 79 Joule, die selbständig im Fluge verwendet werden können, nicht höher als 30 Meter über Grund betrieben werden, ist darauf zu achten, dass durch den Betrieb keine Personen oder Sachen gefährdet werden. Abgesehen davon fallen diese Geräte nicht in den Anwendungsbereich dieses Bundesgesetzes.
+
+## § 24e
+<!-- {"label":"§ 24e","id":"NOR40151654","since":"2014-01-01"} -->
+
+**Modellflugplätze**
+§ 24e. (1) Werden Flugmodelle innerhalb von Modellflugplätzen betrieben, kann der Pilot von der Betriebsvoraussetzung für Flugmodelle gemäß § 24c Abs. 1 Z 1 ohne Bewilligung gemäß § 24c Abs. 5 abweichen. Die übrigen Bestimmungen des § 24c bleiben davon unberührt.
+(2) Modellflugplätze sind der Austro Control GmbH vom Nutzungsberechtigten unter Angabe der Lage, der Betriebsarten und Betriebszeiten zu melden und von dieser luftfahrtüblich kundzumachen.
+
+## § 24f
+<!-- {"label":"§ 24f","id":"NOR40151655","since":"2014-01-01","amended_by":"BGBl. I Nr. 108/2013"} -->
+
+**Unbemannte Luftfahrzeuge der Klasse 1**
+§ 24f. (1) Unbemannte Luftfahrzeuge der Klasse 1 sind nicht der Landesverteidigung dienende unbemannte Fahrzeuge, die selbständig im Fluge verwendet werden können und in direkter, ohne technische Hilfsmittel bestehender Sichtverbindung zum Piloten
+- 1. auch in einem Umkreis von mehr als 500 m und/oder
+- 2. gegen Entgelt oder gewerblich oder zu anderen als in § 24c Abs. 1 Z 2 genannten Zwecken
+betrieben werden.
+(2) Unbemannte Luftfahrzeuge der Klasse 1 dürfen nur mit Bewilligung der Austro Control GmbH oder einer auf Grund einer Übertragung gemäß § 140b zuständigen Behörde betrieben werden. Diese Bewilligung ist zu erteilen, wenn
+- 1. vom Antragsteller glaubhaft gemacht werden kann, dass das unbemannte Luftfahrzeug der Klasse 1 den gemäß § 24h erlassenen Lufttüchtigkeits- und Betriebstüchtigkeitsanforderungen entspricht, sowie
+- 2. durch den Betrieb des unbemannten Luftfahrzeuges der Klasse 1 das öffentliche Interesse der Sicherheit der Luftfahrt nicht gefährdet wird.
+(3) Die Bewilligung gemäß Abs. 2 ist insoweit bedingt, befristet und mit Auflagen zu erteilen, als dies im Interesse der Sicherheit der Luftfahrt erforderlich ist. Die Bewilligung ist zu widerrufen, wenn einer der Bewilligungsvoraussetzungen nicht oder nicht mehr gegeben ist oder gegen Auflagen verstoßen worden ist. Bewilligungen oder Zertifizierungen, die von einem Mitgliedstaat der europäischen Union oder einem durch zwischenstaatliche Vereinbarung gleichgestellten Staat ausgestellt worden sind, sind von der Austro Control GmbH oder der auf Grund einer Übertragung gemäß § 140b zuständigen Behörde anzuerkennen, soweit in dem jeweiligen Staat zumindest die gleichen Lufttüchtigkeits- und Betriebstüchtigkeitsanforderungen gestellt werden.
+(4) Die Bestimmungen des § 13 und § 17 sowie die für Luftfahrzeuge geltenden Bestimmungen über die Haftung und Versicherung gemäß den §§ 146 bis 168 sind anzuwenden. Weiters ist § 136 anzuwenden, wobei das unbemannte Luftfahrzeug der Klasse 1 als Zivilluftfahrzeug im Sinne dieser Bestimmung gilt.
+(5) Etwaige vom Bundesminister für Verkehr, Innovation und Technologie in einer Verordnung gemäß § 124 erlassene Bestimmungen über den Betrieb von unbemannten Luftfahrzeugen der Klasse 1 bleiben unberührt.
+(6) Der Betrieb eines unbemannten Luftfahrzeuges der Klasse 1 innerhalb von Sicherheitszonen bei Militärflugplätzen ist nur mit Bewilligung des Bundesministers für Landesverteidigung und Sport zulässig. Diese Bewilligung ist insoweit bedingt, befristet oder mit Auflagen zu erteilen, als dies im Interesse der Sicherheit der Luftfahrt bzw. im Interesse der Landesverteidigung erforderlich ist. Die Bewilligung ist zu widerrufen, wenn einer der Bewilligungsvoraussetzungen nicht oder nicht mehr gegeben ist oder gegen Auflagen verstoßen worden ist.
+
+## § 24g
+<!-- {"label":"§ 24g","id":"NOR40151656","since":"2014-01-01","amended_by":"BGBl. I Nr. 108/2013"} -->
+
+**Unbemannte Luftfahrzeuge der Klasse 2**
+§ 24g. (1) Unbemannte Luftfahrzeuge der Klasse 2 sind nicht der Landesverteidigung dienende unbemannte Fahrzeuge, die selbständig im Fluge verwendet werden können und ohne Sichtverbindung betrieben werden.
+(2) Für unbemannte Luftfahrzeuge der Klasse 2 sind sämtliche für Zivilluftfahrzeuge und deren Betrieb geltende Bestimmungen dieses Bundesgesetzes oder von auf Grund dieses Bundesgesetzes erlassenen Verordnungen anzuwenden. Der Bundesminister für Verkehr, Innovation und Technologie kann mit Verordnung Sonderbestimmungen für unbemannte Luftfahrzeuge der Klasse 2 festlegen, wenn dadurch das öffentliche Interesse der Sicherheit der Luftfahrt nicht gefährdet wird.
+
+## § 24h
+<!-- {"label":"§ 24h","id":"NOR40151657","since":"2014-01-01","amended_by":"BGBl. I Nr. 108/2013"} -->
+
+**Lufttüchtigkeits- und Betriebstüchtigkeitshinweise**
+§ 24h. Die im Interesse der Sicherheit der Luftfahrt erforderlichen Lufttüchtigkeits- und Betriebstüchtigkeitsanforderungen für Flugmodelle sowie unbemannte Luftfahrzeuge der Klasse 1 sind von der Austro Control GmbH oder einer auf Grund einer Übertragung gemäß § 140b zuständigen Behörde mittels Lufttüchtigkeits- oder Betriebstüchtigkeitshinweisen vorzuschreiben und in luftfahrtüblicher Weise kundzumachen. Dabei sind insbesondere die Art und der Umfang der zur Feststellung der Lufttüchtigkeit erforderlichen Überprüfungen, die Kennzeichnung, die Ausrüstungserfordernisse sowie die für den Betrieb erforderliche Befähigung für den Piloten festzulegen. Diese Lufttüchtigkeits- und Betriebstüchtigkeitshinweise sind von den Betreibern der Flugmodelle sowie den Haltern der unbemannten Luftfahrzeuge der Klasse 1 zu beachten und einzuhalten.
+
+## § 24i
+<!-- {"label":"§ 24i","id":"NOR40151658","since":"2014-01-01","amended_by":"BGBl. I Nr. 108/2013"} -->
+
+**Unbemannte Wetterballone**
+§ 24i. Abweichend von § 24g Abs. 2 dürfen unbemannte Wetterballone nach Maßgabe der vom Bundesminister für Verkehr, Innovation und Technologie diesbezüglich unter Bedachtnahme auf das öffentliche Interesse der Sicherheit der Luftfahrt in einer Verordnung gemäß § 124 erlassenen Bestimmungen betrieben werden. Die für selbständig im Fluge verwendbares Luftfahrtgerät geltenden Bestimmungen über die Haftung und Versicherung gemäß den §§ 146 bis 168 sind für unbemannte Wetterballone anzuwenden.
+
+## § 24j
+<!-- {"label":"§ 24j","id":"NOR40151659","since":"2014-01-01","amended_by":"BGBl. I Nr. 108/2013"} -->
+
+**Unionsrechtliche Bestimmungen**
+§ 24j. Soweit Bestimmungen über die Lufttüchtigkeit, die Lärmzulässigkeit, die Aufrechterhaltung der Lufttüchtigkeit, den Flugbetrieb sowie Piloten von unbemannten Luftfahrzeugen in der Verordnung (EG) Nr. 216/2008 sowie in den Verordnungen (EU) Nr. 748/2012 und (EG) Nr. 2042/2003 und in der Durchführungsverordnung (EU) Nr. 923/2012 zur Festlegung gemeinsamer Luftverkehrsregeln und Betriebsvorschriften für Dienste und Verfahren der Flugsicherung, ABl. Nr. L 281 vom 13.10.2012 S. 1, und anderen Durchführungsverordnungen zur Verordnung (EG) Nr. 216/2008 festgelegt sind, sind diese in der jeweils geltenden Fassung verbindlich. Zuständige nationale Behörde im Sinne dieser Bestimmungen ist die Austro Control GmbH.
+
+## § 24k
+<!-- {"label":"§ 24k","id":"NOR40151660","since":"2014-01-01","amended_by":"BGBl. I Nr. 108/2013"} -->
+
+**Grenzüberschreitende Einflüge unbemannter Luftfahrzeuge der Klasse 1 und 2**
+§ 24k. Grenzüberschreitende Einflüge mit unbemannten Luftfahrzeugen der Klasse 1 und 2 in das Bundesgebiet dürfen nur durchgeführt werden, wenn diese die österreichische Staatszugehörigkeit besitzen oder diese auf Grund der in § 24j genannten unionsrechtlichen Regelungen zertifiziert oder bewilligt sind oder für diese von der Austro Control GmbH eine Bewilligung erteilt worden ist. Diese Bewilligung darf nur erteilt werden, wenn im Herkunftsstaat des Betreibers oder im Registerstaat des unbemannten Luftfahrzeuges mindestens die gleichen Anforderungen wie gemäß § 24f und § 24g gestellt werden. Die Bewilligung ist insoweit bedingt, befristet und mit Auflagen zu erteilen, als dies im Interesse der Sicherheit der Luftfahrt erforderlich ist. Die Bewilligung ist zu widerrufen, wenn einer der Bewilligungsvoraussetzungen nicht oder nicht mehr gegeben ist oder gegen Auflagen verstoßen worden ist.
+
+## § 24l
+<!-- {"label":"§ 24l","id":"NOR40151661","since":"2014-01-01","amended_by":"BGBl. I Nr. 108/2013"} -->
+
+**Datenschutz**
+§ 24l. Die Zulässigkeit bzw. Genehmigung des Betriebes von Flugmodellen oder unbemannten Luftfahrzeugen der Klasse 1 und 2 gemäß den §§ 24c bis 24k entbinden die Betreiber bzw. Piloten nicht von ihrer Verpflichtung zur Wahrung überwiegender schutzwürdiger Geheimhaltungsinteressen Betroffener insbesondere nach den §§ 7 ff in Verbindung mit § 6 und den §§ 50a ff des Datenschutzgesetzes 2000 – DSG 2000, BGBl. I Nr. 165/1999.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40151574","since":"2013-10-01","amended_by":"BGBl. I Nr. 108/2013"} -->
@@ -799,6 +888,18 @@ für Zwecke der Zivilluftfahrt erteilen, wenn keine Interessen der Landesverteid
 zu verstehen sind.
 (2) Durch die in den Bestimmungen gemäß Abs. 1 normierten Verpflichtungen werden die in anderen Bestimmungen festgelegten Verpflichtungen weder berührt noch ersetzt.
 
+## § 80b
+<!-- {"label":"§ 80b","id":"NOR40151664","since":"2014-01-01","amended_by":"BGBl. I Nr. 108/2013"} -->
+
+**Krankenhaus-Hubschrauberlandeflächen**
+§ 80b. (1) Abweichend von den §§ 66, 69 bis 72 und 77 kann für Hubschrauberlandeflächen bei Krankenhäusern, die ausschließlich für Ambulanz- und/oder Rettungseinsätze verwendet werden, vom Betreiber dieser Landefläche bei der zur Erteilung der Zivilflugplatz-Bewilligung zuständigen Behörde (§ 68) eine Zivilflugplatz-Bewilligung gemäß Abs. 2 beantragt werden. Die übrigen Bestimmungen bleiben unberührt, soweit sich aus den Abs. 2 bis 7 nichts anderes ergibt.
+(2) Die Zivilflugplatz-Bewilligung für eine Hubschrauberlandefläche bei Krankenhäusern ist zu erteilen, wenn auf Grund der Beschaffenheit der Landefläche und der geplanten Bodeneinrichtungen sowie der Umgebung ein sicherer An- und Abflug von Hubschraubern im Rettungs- und Ambulanzdienst gewährleistet ist und keine öffentlichen Interessen entgegenstehen. Die Bewilligung ist insoweit bedingt, befristet oder mit Auflagen zu erteilen, als dies im Interesse der Sicherheit der Luftfahrt erforderlich ist. Sie ist zu widerrufen, wenn eine der Genehmigungsvoraussetzungen nicht oder nicht mehr erfüllt wird oder wiederholt gegen Auflagen verstoßen worden ist.
+(3) Die gemäß Abs. 2 bewilligten Landeflächen sind unter Angabe zumindest der Größe der Landefläche sowie der vorhandenen technischen Einrichtungen und der in unmittelbarer Nähe befindlichen Umgebung luftfahrtüblich kundzumachen.
+(4) Das Luftfahrtunternehmen darf die gemäß Abs. 2 bewilligten Landeflächen nur mit jenen Hubschraubermustern benützen, die gemäß dem jeweiligen auf das Hubschrauberbaumuster bezogenen Flug- bzw. Betriebshandbuch für einen sicheren Betrieb auf der Landefläche geeignet sind.
+(5) Der Bundesminister für Verkehr, Innovation und Technologie kann nach Maßgabe der Erfordernisse der Sicherheit der Luftfahrt mit Verordnung nähere Voraussetzungen für die Erteilung der Bewilligung gemäß Abs. 2 erlassen.
+(6) Die Bestimmung des § 73 ist mit der Maßgabe anzuwenden, dass die Betriebsaufnahmebewilligung zu erteilen ist, wenn vom Inhaber der Zivilflugplatz-Bewilligung nachgewiesen wird, dass die in der Bewilligung gemäß Abs. 2 auferlegten Verpflichtungen erfüllt sind sowie ein sicherer und geordneter Flugbetrieb gewährleistet ist.
+(7) Für zum Zeitpunkt des 1. Jänner 2014 bestehende Krankenhaus-Hubschrauberlandeflächen, die ausschließlich für Rettungs- und/oder Ambulanzeinsätze benützt werden und für die keine Zivilflugplatz-Bewilligung gemäß § 68 besteht, ist ein Antrag auf Erteilung einer Bewilligung gemäß Abs. 2 bis längstens 1. Juli 2014 einzubringen. Wird dieser Antrag fristgerecht eingebracht, darf die Benützung der Landefläche bis zur rechtskräftigen Erledigung dieses Antrages weiterhin für Rettungs- und/oder Ambulanzeinsätze gemäß § 9 Abs. 2 bewilligt werden. Wird der Antrag nicht fristgerecht eingebracht, bleiben etwaige zum Zeitpunkt des 1. Jänner 2014 für die Benützung dieser Flächen bestehende Bewilligungen gemäß § 9 Abs. 2 bis zum Ablauf der jeweiligen Befristung aufrecht. Eine erneute Erteilung einer Bewilligung gemäß § 9 Abs. 2 für die Benützung dieser Flächen für Rettungs- oder Ambulanzeinsätze ist nicht zulässig.
+
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40151593","since":"2013-10-01","amended_by":"BGBl. I Nr. 108/2013"} -->
 
@@ -1216,7 +1317,7 @@ Im Falle von Rundflügen mit Motorluftfahrzeugen, ausgenommen mit Ultraleichtluf
 (4) Die gemäß Anhang I der Durchführungsverordnung (EU) Nr. 1035/2011 zur Festlegung gemeinsamer Anforderungen bezüglich der Erbringung von Flugsicherungsdiensten und zur Änderung der Verordnung (EG) Nr. 482/2008 und (EU) Nr. 691/2010, ABl. Nr. L 271 vom 18.10.2011 S. 23, in der jeweils geltenden Fassung, erforderliche Haftungs- und Versicherungsdeckung hat auch die Absicherung des Rückersatzanspruches des Bundes gegen die Flugsicherungsorganisation sowie gegen deren Organe zu umfassen.
 
 ## § 120c
-<!-- {"label":"§ 120c","id":"NOR40152257","since":"2013-10-01","amended_by":"BGBl. I Nr. 108/2013"} -->
+<!-- {"label":"§ 120c","id":"NOR40152256","since":"2014-01-01","amended_by":"BGBl. I Nr. 108/2013"} -->
 
 **Aufsicht**
 § 120c. (1) Soweit nicht auf Grund einer Vereinbarung gemäß § 121a Z 2 etwas anderes festgelegt ist, unterliegen die Flugsicherungsorganisationen gemäß § 120 Abs. 1 und 2 sowie die gemäß § 120 Abs. 3 in Anspruch genommenen Dienstleister der Aufsicht des Bundesministers für Verkehr, Innovation und Technologie. Die Bestimmung des § 141 Abs. 2 und 3 ist, unbeschadet der unionsrechtlichen Regelungen gemäß Abs. 2, sinngemäß anzuwenden. Der Bundesminister für Verkehr, Innovation und Technologie ist im Instanzenzug unmittelbar übergeordnet und berechtigt, Weisungen zu erteilen.
@@ -1332,24 +1433,12 @@ Im Falle von Rundflügen mit Motorluftfahrzeugen, ausgenommen mit Ultraleichtluf
 (5) Die Bewilligung ist zu erteilen, wenn durch das Steigenlassen des Fesselballons, des Drachens oder der Kleinluftballone weder der Luftverkehr noch Personen oder Sachen auf der Erde gefährdet werden können.
 (6) Die Bewilligung ist insoweit bedingt, befristet oder mit Auflagen zu erteilen, als dies zur Verhinderung von Gefährdungen erforderlich ist.
 
-## § 129
-<!-- {"label":"§ 129","id":"NOR40099476","since":"2008-06-27"} -->
-
-| Modellflüge |
-§ 129. (1) Modellflüge dürfen unbeschadet anderer Bestimmungen nur mit einer Bewilligung der gemäß Abs. 2 zuständigen Behörde durchgeführt werden. Außerhalb von Sicherheitszonen gilt dies nur, wenn das Gewicht des Flugmodells 25 kg übersteigt.
-(2) Zuständig zur Erteilung der Bewilligung ist
-- 1. innerhalb von Sicherheitszonen bei Flugfeldern die Bezirksverwaltungsbehörde,
-- 2. innerhalb von Sicherheitszonen bei Flughäfen die Austro Control GmbH,
-- 3. innerhalb von Sicherheitszonen bei Militärflugplätzen der Bundesminister für Landesverteidigung und
-- 4. außerhalb von Sicherheitszonen der Landeshauptmann.
-(3) Die Bewilligung ist zu erteilen, wenn durch den Modellflug öffentliche Interessen nicht gefährdet werden können. Die Bestimmungen des § 128 Abs. 4 gelten sinngemäß.
-
 ## § 130
-<!-- {"label":"§ 130","id":"NOR40099477","since":"2008-06-27","amended_by":"BGBl. I Nr. 83/2008"} -->
+<!-- {"label":"§ 130","id":"NOR40151627","since":"2014-01-01","amended_by":"BGBl. I Nr. 108/2013"} -->
 
 | Luftbildaufnahmen |
-§ 130. (1) Der Bundesminister für Landesverteidigung hat bei einem Einsatz des Bundesheeres im Falle des § 2 Abs. 1 lit. a des Wehrgesetzes 2001 sowie bei der Vorbereitung eines solchen Einsatzes einschließlich der Durchführung einsatzähnlicher Übungen die Herstellung von Luftbildaufnahmen aus Zivilluftfahrzeugen im Fluge oder von zivilen Luftfahrtgeräten aus durch Verordnung zu verbieten, soweit dies zur Wahrung der militärischen Interessen erforderlich ist. Hinsichtlich der Kundmachung dieser Verordnung gelten die Bestimmungen des § 6 sinngemäß.
-(2) Für die Verbreitung von Luftbildaufnahmen, die aus Zivilluftfahrzeugen im Fluge außerhalb des Linienflugverkehrs oder von zivilem Luftfahrtgerät aus hergestellt wurden, kann der Bundesminister für Landesverteidigung bei Vorliegen wichtiger militärischer Interessen durch Verordnung Beschränkungen anordnen.
+§ 130. (1) Der Bundesminister für Landesverteidigung hat bei einem Einsatz des Bundesheeres im Falle des § 2 Abs. 1 lit. a des Wehrgesetzes 2001 sowie bei der Vorbereitung eines solchen Einsatzes einschließlich der Durchführung einsatzähnlicher Übungen die Herstellung von Luftbildaufnahmen aus Zivilluftfahrzeugen im Fluge oder von zivilem Luftfahrtgerät, Flugmodellen oder unbemannten Luftfahrzeugen aus durch Verordnung zu verbieten, soweit dies zur Wahrung der militärischen Interessen erforderlich ist. Hinsichtlich der Kundmachung dieser Verordnung gelten die Bestimmungen des § 6 sinngemäß.
+(2) Für die Verbreitung von Luftbildaufnahmen, die aus Zivilluftfahrzeugen im Fluge außerhalb des Linienflugverkehrs oder von zivilem Luftfahrtgerät, Flugmodellen oder unbemannten Luftfahrzeugen aus hergestellt wurden, kann der Bundesminister für Landesverteidigung bei Vorliegen wichtiger militärischer Interessen durch Verordnung Beschränkungen anordnen.
 (3) Ausnahmebewilligungen von den Verboten gemäß Abs. 1 und von den Beschränkungen gemäß Abs. 2 sind vom Bundesminister für Landesverteidigung zu erteilen, wenn militärische Interessen nicht entgegenstehen; sie sind insoweit bedingt, befristet oder mit Auflagen zu erteilen, als dies unter Bedachtnahme auf die Interessen der militärischen Landesverteidigung erforderlich ist. Diese Bewilligungen gelten als erteilt, sofern sie nicht innerhalb von sechs Wochen ab dem Einlangen des Antrages versagt werden.
 
 ## § 131
@@ -1497,14 +1586,13 @@ In anderen Bestimmungen festgelegte Meldeverpflichtungen bleiben unberührt.
 (3) Der Bundesminister für Verkehr, Innovation und Technologie hat Richtlinien für die Durchführung der in Abs. 1 und 2 vorgesehenen Verfahren in geeigneter Form zu veröffentlichen. In den Richtlinien sind insbesondere auch angemessene Fristen für die Beendigung des Verfahrens festzulegen.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR40099488","since":"2008-06-27","amended_by":"BGBl. I Nr. 83/2008"} -->
+<!-- {"label":"§ 140","id":"NOR40152258","since":"2014-01-01","amended_by":"BGBl. I Nr. 108/2013"} -->
 
-| Oberbehörde und Instanzenzug |
-§ 140. (1) Der Bundesminister für Verkehr, Innovation und Technologie ist in den Angelegenheiten der Zivilluftfahrt im Verhältnis zum Landeshauptmann und zur Austro Control GmbH die sachlich in Betracht kommende Oberbehörde und im Instanzenzug unmittelbar übergeordnet.
-(1a) Gegen Bescheide der Bezirksverwaltungsbehörde kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
-(2) Gegen eine Entscheidung des Landeshauptmannes ist in den Fällen der §§ 9, 126, 128, 129 und 133 eine Berufung nicht zulässig.
-(3) Wenn es im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist, kann der Bundesminister für Verkehr, Innovation und Technologie die Austro Control GmbH zur Wahrnehmung von Aufgaben und Befugnissen einschließlich der Entscheidungsbefugnisse hinsichtlich der in den §§ 102 und 108 geregelten Angelegenheiten durch Verordnung ermächtigen.
-(4) Im Interesse der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit kann der Bundesminister für Verkehr, Innovation und Technologie durch Verordnung festlegen, daß das Ermittlungsverfahren für von ihm zu erteilende Bewilligungen von der Austro Control GmbH durchzuführen ist.
+| Oberbehörde |
+§ 140. (1) Der Bundesminister für Verkehr, Innovation und Technologie ist in den Angelegenheiten der Zivilluftfahrt im Verhältnis zum Landeshauptmann und zur Austro Control GmbH die sachlich in Betracht kommende Oberbehörde.
+(2) Wenn es im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist, kann der Bundesminister für Verkehr, Innovation und Technologie die Austro Control GmbH zur Wahrnehmung von Aufgaben und Befugnissen einschließlich der Entscheidungsbefugnisse hinsichtlich der in den §§ 102 und 108 geregelten Angelegenheiten durch Verordnung ermächtigen.
+(3) Im Interesse der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit kann der Bundesminister für Verkehr, Innovation und Technologie durch Verordnung festlegen, daß das Ermittlungsverfahren für von ihm zu erteilende Bewilligungen von der Austro Control GmbH durchzuführen ist.
+(4) Der Bundesminister für Verkehr, Innovation und Technologie kann gemäß Art. 133 Abs. 8 BVG in den Angelegenheiten dieses Bundesgesetzes und der auf Grund dieses Bundesgesetzes erlassenen Verordnungen gegen Erkenntnisse und Beschlüsse der Landesverwaltungsgerichte und des Bundesverwaltungsgerichtes wegen Rechtswidrigkeit Revision an den Verwaltungsgerichtshof erheben.
 
 ## § 140a
 <!-- {"label":"§ 140a","id":"NOR40059847","since":"2005-01-01","amended_by":"BGBl. I Nr. 173/2004"} -->
@@ -1513,7 +1601,7 @@ In anderen Bestimmungen festgelegte Meldeverpflichtungen bleiben unberührt.
 § 140a. Das den Gemeinden gemäß den §§ 70 Abs. 2 und 3, 82 Abs. 2 und 105 zustehende Recht auf Stellungnahme wird von den Gemeinden im eigenen Wirkungsbereich wahrgenommen.
 
 ## § 140b
-<!-- {"label":"§ 140b","id":"NOR40152260","since":"2013-10-01","amended_by":"BGBl. I Nr. 108/2013"} -->
+<!-- {"label":"§ 140b","id":"NOR40152259","since":"2014-01-01","amended_by":"BGBl. I Nr. 108/2013"} -->
 
 **Übertragung von Zuständigkeiten**
 § 140b. (1) Der Bundesminister für Verkehr, Innovation und Technologie kann im Interesse der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit und, sofern die Sicherheit der Luftfahrt nicht beeinträchtigt wird, durch Verordnung die Wahrnehmung von Aufgaben einschließlich der Entscheidungsbefugnis von im Luftfahrtgesetz oder in den auf Grund dieses Gesetzes erlassenen Verordnungen geregelten Angelegenheiten, insbesondere die
