@@ -269,7 +269,7 @@ sowie in jeder Sparte
 - 6. Bestellung von Ausschüssen zur Beratung in Angelegenheiten des eigenen Wirkungsbereiches,
 - 7. Errichtung der Regionalstellen, Festsetzung der Anzahl und Bestellung der Mitglieder der Regionalstellenausschüsse und
 - 8. Errichtung eines Schiedsgerichts.
-(3) In Ausübung des Aufsichtsrechtes der Landeskammer obliegt dem Erweiterten Präsidium insbesondere die Aufhebung von rechtswidrigen Beschlüssen von Sparten und Fachgruppen sowie der Fachvertreter.
+(3) In Ausübung des Aufsichtsrechts der Landeskammer obliegt dem Erweiterten Präsidium insbesondere die Aufhebung von rechtswidrigen Beschlüssen von Sparten, Fachgruppen, Fachvertretern und Arbeitsgemeinschaften. Gegen Bescheide des Erweiterten Präsidiums steht den betroffenen Körperschaften und Arbeitsgemeinschaften innerhalb von vier Wochen ab Zustellung die Beschwerde an das Verwaltungsgericht offen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40078075","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
@@ -427,7 +427,7 @@ sowie in jeder Sparte
 - 13. Beschlussfassung über Kriterien für die Errichtung von Fachverbänden und von Fachgruppen als Körperschaften öffentlichen Rechts gemäß § 15 Abs. 2 und
 - 14. Beschlussfassung über die Höchstgrenzen des Anteils der Landeskammern an den Grundumlagen gemäß § 123 Abs. 4.
 (4) Die Beschlüsse des Erweiterten Präsidiums bedürfen der Mehrheit von zwei Drittel der abgegebenen gültigen Stimmen. In Angelegenheiten der Abs. 2, 3 Z 1 bis 7 und Z 8 hinsichtlich des Anteils der Landeskammern an der Umlage gemäß § 122 Abs. 1 und 2 sowie des Abs. 3 Z 13 und 14 ist zudem die Zustimmung von zwei Drittel der Präsidenten der Landeskammern erforderlich.
-(5) In Ausübung des Aufsichtsrechtes der Bundeskammer obliegt dem Erweiterten Präsidium die Aufhebung von rechtswidrigen Beschlüssen von Landeskammern, Bundessparten und Fachverbänden.
+(5) In Ausübung des Aufsichtsrechts der Bundeskammer obliegt dem Erweiterten Präsidium die Aufhebung von rechtswidrigen Beschlüssen von Landeskammern, Bundessparten, Fachverbänden und Arbeitsgemeinschaften. Gegen Bescheide des Erweiterten Präsidiums steht den betroffenen Körperschaften und Arbeitsgemeinschaften innerhalb von vier Wochen ab Zustellung die Beschwerde an das Verwaltungsgericht offen.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40025899","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
@@ -522,10 +522,9 @@ sowie in jeder Sparte
 (6) Abweichend von Abs. 5 kann in der Spartenordnung vorgesehen werden, dass Unternehmungen bestimmter Berufszweige unabhängig von ihrer Ausübungsform einer bestimmten Sparte zugeordnet werden, wenn dies wegen einheitlicher Betreuungsinteressen erforderlich ist.
 (7) Wird von einer nach diesem Bundesgesetz gebildeten Körperschaft öffentlichen Rechts oder einer Bundes- oder Landessparte die von der Kammerdirektion gemäß Abs. 1 vorgenommene Eintragung eines Mitgliedes bestritten, hat das Präsidium der Landeskammer nach Anhörung der betroffenen Sparte auf Grund eines diesbezüglichen Antrages darüber zu entscheiden, welcher Fachgruppe oder welchem Fachverband das Mitglied angehört.
 (8) Einen Antrag gemäß Abs. 7 kann auch das unmittelbar betroffene Mitglied selbst stellen.
-(9) Gegen die Entscheidung des Präsidiums gemäß Abs. 7 und 8 steht den betroffenen Organisationen und Mitgliedern innerhalb von vier Wochen die Berufung an das Erweiterte Präsidium der Bundeskammer offen.
-(10) Das Erweiterte Präsidium der Bundeskammer hat über Antrag der betroffenen Organisationen und Mitglieder auch dann zu entscheiden, wenn die Entscheidung des Präsidiums der Landeskammer gemäß Abs. 7 oder 8 nicht binnen sechs Monaten erfolgt.
-(11) Auf das Verfahren gemäß der Absätze 7 bis 10 sind die Vorschriften des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51/1991, sinngemäß anzuwenden.
-(12) Die Rechtswirkungen von Entscheidungen gemäß Abs. 7 bis 10, mit welchen die Fachgruppenzugehörigkeit eines Mitgliedes geändert wird, treten mit Beginn des auf die Rechtskraft der Entscheidung folgenden Jahres ein.
+(9) Gegen die Entscheidung des Präsidiums gemäß Abs. 7 und 8 steht den betroffenen Organisationen und Mitgliedern innerhalb von vier Wochen ab Zustellung die Beschwerde an das Verwaltungsgericht offen.
+(10) Auf das Verfahren gemäß Abs. 7 und 8 sind die Vorschriften des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51/1991, sinngemäß anzuwenden.
+(11) Die Rechtswirkungen von Entscheidungen gemäß Abs. 7 bis 9, mit welchen die Fachgruppenzugehörigkeit eines Mitgliedes geändert wird, treten mit Beginn des auf die Rechtskraft der Entscheidung folgenden Jahres ein.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40025904","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
@@ -624,7 +623,7 @@ Hiezu gehören insbesondere:
 - 1. nachträglich Umstände eintreten, die ihre Wählbarkeit ausschließen,
 - 2. nachträglich Umstände bekannt werden, die ihre Wählbarkeit bereits im Zeitpunkt der Wahl ausgeschlossen haben oder
 - 3. sie sich eine gröbliche Verletzung oder Vernachlässigung ihrer Pflichten zuschulden kommen lassen.
-(2) Die Abberufung hat in den Fällen des Abs. 1 Z 1 und 2 von der zuständigen Hauptwahlkommission, in den Fällen des Abs. 1 Z 3 von der Aufsichtsbehörde zu erfolgen.
+(2) Die Abberufung hat in den Fällen des Abs. 1 Z 1 und 2 von der zuständigen Hauptwahlkommission, in den Fällen des Abs. 1 Z 3 von der Aufsichtsbehörde zu erfolgen. Gegen Bescheide gemäß Abs. 1 kann binnen vier Wochen ab Zustellung Beschwerde an das Verwaltungsgericht erhoben werden.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40025909","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
@@ -1185,8 +1184,8 @@ Die Inhalte der Bestimmungen des § 107 Abs. 2 und 3.
 § 98. (1) Der Zustellungsbevollmächtigte einer betroffenen Wählergruppe kann nach Verlautbarung des endgültigen Wahlergebnisses gegen dessen Ermittlung schriftlich Einspruch bei der Hauptwahlkommission erheben. Der Einspruch muss für jede Fachgruppe oder Fachvertretung gesondert eingebracht werden und muss binnen einer Woche bei der Hauptwahlkommission eingelangt sein. Der Einspruch hat eine Begründung zu enthalten. Der Einspruch hat keine aufschiebende Wirkung.
 (2) Die Hauptwahlkommission hat auf Grund der Aktenlage das Wahlergebnis zu überprüfen und allfällige Unrichtigkeiten sofort richtig zu stellen. Gegebenenfalls ist die Verlautbarung für nichtig zu erklären und das richtige Ergebnis zu verlautbaren.
 (3) Wurden wesentliche Bestimmungen über das Wahlverfahren verletzt, bei deren Beachtung das Wahlergebnis voraussichtlich ein anderes gewesen wäre, hat die Hauptwahlkommission die Wahl für ungültig zu erklären und eine neue Wahl auszuschreiben. Die Entscheidung der Hauptwahlkommission ist allen betroffenen Wählergruppen mitzuteilen.
-(4) Gegen die Abweisung des Einspruchs steht binnen einer Woche nach Zustellung der Entscheidung der Hauptwahlkommission die Beschwerde an den Bundesminister für Wirtschaft und Arbeit offen, die bei der Hauptwahlkommission einzubringen ist. Ebenso steht die Beschwerde gegen eine stattgebende Entscheidung der Hauptwahlkommission jenen Wählergruppen zu, die keinen Einspruch erhoben haben.
-(5) Wenn der Bundesminister für Wirtschaft und Arbeit die Wahlhandlung für ungültig erklärt, hat er gleichzeitig anzuordnen, welche Teile der Wahlhandlung bei der unverzüglich auszuschreibenden Neuwahl vorzunehmen sind.
+(4) Gegen die Abweisung des Einspruchs steht binnen vier Wochen nach Zustellung der Entscheidung der Hauptwahlkommission die Beschwerde an das Verwaltungsgericht offen. Ebenso steht die Beschwerde gegen eine stattgebende Entscheidung der Hauptwahlkommission jenen Wählergruppen zu, die keinen Einspruch erhoben haben.
+(5) Wenn das Verwaltungsgericht die Wahlhandlung für ungültig erklärt, hat es gleichzeitig auszusprechen, welche Teile der Wahlhandlung bei der unverzüglich auszuschreibenden Neuwahl vorzunehmen sind.
 (6) Die Bestimmung des § 76 Abs. 2 gilt sinngemäß.
 
 ## § 99
@@ -1538,7 +1537,7 @@ Um die Verhältnismäßigkeit der Inanspruchnahme dieser Kammermitglieder im Ver
 
 **Vorschreibung und Einhebung der Kammerumlagen**
 § 126. (1) Die Höhe der Kammerumlagen ist unverzüglich nach ihrer Festsetzung vom Generalsekretariat der Bundeskammer dem Bundesministerium für Finanzen bekanntzugeben. Die Höhe der Vergütung für die Einhebung dieser Umlagen ist von der Bundeskammer mit dem Bundesministerium für Finanzen zu vereinbaren; sie darf vier Prozent der eingehobenen Beträge nicht übersteigen. Die eingegangenen Kammerumlagen sind bei der Umlage gemäß § 122 Abs. 1 der Bundeskammer und bei den Umlagen gemäß § 122 Abs. 7 und 8 den zuschlagsberechtigten Kammern zu überweisen.
-(2) Kammerumlagen stellen Abgaben im Sinne der Bundesabgabenordnung dar, weshalb die entsprechenden Verfahrensvorschriften insoweit anzuwenden sind, als das Wirtschaftskammergesetz keine abweichenden Bestimmungen enthält. Insbesondere hat über Rechtsmittel, mit denen die Kammerumlagepflicht dem Grunde nach bestritten wird, der Präsident der Landeskammer zu entscheiden. Solche Rechtsmittel gelten als Berufungen nach § 128 Abs. 3; § 128 Abs. 3 und 5 sind sinngemäß anzuwenden.
+(2) Kammerumlagen stellen Abgaben im Sinne der Bundesabgabenordnung dar, weshalb die entsprechenden Verfahrensvorschriften insoweit anzuwenden sind, als das Wirtschaftskammergesetz keine abweichenden Bestimmungen enthält. Wird ein Rechtsmittel erhoben, mit dem die Umlagepflicht dem Grunde nach bestritten wird, so ist das Verfahren zu unterbrechen und die Frage dem Präsidenten der zuständigen Landeskammer zur Entscheidung vorzulegen. § 128 Abs. 3 und 5 ist sinngemäß anzuwenden.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR40078110","since":"2010-01-01","amended_by":"BGBl. I Nr. 78/2006"} -->
@@ -1564,9 +1563,9 @@ Um die Verhältnismäßigkeit der Inanspruchnahme dieser Kammermitglieder im Ver
 **Feststellung der Umlagenpflicht bei Grundumlagen und bei Gebühren für Sonderleistungen**
 § 128. (1) Der Präsident der Landeskammer hat über Art und Ausmaß der Grundumlagepflicht einen Bescheid zu erlassen, wenn dies vom Zahlungspflichtigen spätestens einen Monat nach Vorschreibung verlangt wird.
 (2) Die Verpflichtung gemäß Abs. 1 trifft bei Gebühren für Sonderleistungen den Obmann oder Präsidenten jener Körperschaft, die die Sonderleistung erbracht hat.
-(3) Gegen den Bescheid des Präsidenten der Landeskammer nach Abs. 1 und 2 sowie gegen den Bescheid des Obmannes des Fachverbandes nach Abs. 2 steht binnen zwei Wochen die Berufung an den Präsidenten der Bundeskammer offen, gegen dessen Entscheidung kein weiteres ordentliches Rechtsmittel zulässig ist.
-(4) Gegen den Bescheid des Obmannes der Fachgruppe gemäß Abs. 2 kann binnen zwei Wochen ab Zustellung Berufung an den Präsidenten der Landeskammer erhoben werden, gegen dessen Entscheidung kein weiteres ordentliches Rechtsmittel zulässig ist.
-(5) Auf das Verfahren nach Abs. 1 bis 4 sind die Vorschriften des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51/1991, sinngemäß anzuwenden.
+(3) Gegen den Bescheid des Präsidenten der Landeskammer nach Abs. 1 und 2, den Bescheid des Präsidenten der Bundeskammer nach Abs. 2 sowie gegen den Bescheid des Obmannes des Fachverbands nach Abs. 2 kann binnen vier Wochen ab Zustellung Beschwerde an das Verwaltungsgericht erhoben werden.
+(4) Gegen den Bescheid des Obmannes der Fachgruppe gemäß Abs. 2 kann binnen vier Wochen ab Zustellung Beschwerde an das Verwaltungsgericht erhoben werden.
+(5) Auf das Verfahren nach Abs. 1 und 2 sind die Vorschriften des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51/1991, sinngemäß anzuwenden.
 
 ## § 129
 <!-- {"label":"§ 129","id":"NOR40026004","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
@@ -1637,13 +1636,13 @@ Um die Verhältnismäßigkeit der Inanspruchnahme dieser Kammermitglieder im Ver
 **Aufsichtsbehördliche Fachgruppenzuordnung**
 § 137. (1) Erhebt eine in Betracht kommende kollektivvertragsfähige Körperschaft der Arbeitnehmer eine Aufsichtsbeschwerde in einer Arbeitnehmerinteressen berührenden Angelegenheit der Fachgruppenzugehörigkeit eines Kammermitgliedes, ist ein paritätischer Ausschuß gemäß § 140 einzurichten. Dieser Ausschuß besteht aus vier Mitgliedern, wobei je zwei von der antragstellenden kollektivvertragsfähigen Körperschaft der Arbeitnehmer und von der zuständigen Landeskammer nominiert werden. Den Vorsitz führt in abwechselnder Reihenfolge ein Vertreter der beiden Körperschaften.
 (2) Kommt der Ausschuß gemäß Abs. 1 nicht innerhalb von drei Monaten nach Antragstellung zu einer einvernehmlichen Regelung, ist ein solcher paritätischer Ausschuß bei der Bundeskammer einzurichten. Je zwei Mitglieder werden vom Österreichischen Gewerkschaftsbund und der Bundeskammer nominiert.
-(3) Kommt der Ausschuß gemäß Abs. 2 nicht innerhalb von weiteren drei Monaten zu einer einvernehmlichen Regelung oder wird die einvernehmliche Lösung nicht vollzogen, hat die Aufsichtsbehörde unverzüglich zu entscheiden.
+(3) Kommt der Ausschuß gemäß Abs. 2 nicht innerhalb von weiteren drei Monaten zu einer einvernehmlichen Regelung oder wird die einvernehmliche Lösung nicht vollzogen, hat die Aufsichtsbehörde unverzüglich zu entscheiden. Gegen deren Entscheidung kann binnen vier Wochen ab Zustellung Beschwerde an das Verwaltungsgericht erhoben werden.
 
 ## § 138
 <!-- {"label":"§ 138","id":"NOR40152460","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2013"} -->
 
 **Parteistellung**
-§ 138. (1) Im aufsichtsbehördlichen Verfahren haben die nach diesem Bundesgesetz errichteten Organisationen der gewerblichen Wirtschaft einschließlich der Sparten und Fachvertretungen sowie die betroffenen Organe und Organwalter und das betroffene Mitglied Parteistellung sowie das Recht, gegen aufsichtsbehördliche Bescheide vor dem Verwaltungsgerichtshof und dem Verfassungsgerichtshof Beschwerde zu führen.
+§ 138. (1) Im aufsichtsbehördlichen Verfahren haben die nach diesem Bundesgesetz errichteten Organisationen der gewerblichen Wirtschaft einschließlich der Sparten und Fachvertretungen sowie die betroffenen Organe und Organwalter und das betroffene Mitglied Parteistellung sowie das Recht, gegen aufsichtsbehördliche Bescheide binnen vier Wochen Beschwerde beim Verwaltungsgericht zu erheben und gegen dessen Entscheidungen beim Verwaltungsgerichtshof nach Maßgabe des Art. 133 Abs. 4 B-VG Revision zu erheben und vor dem Verfassungsgerichtshof Beschwerde zu führen.
 (2) Sind in einem aufsichtsbehördlichen Verfahren über die Fachgruppenzugehörigkeit eines Kammermitgliedes mit mehr als 250 Arbeitnehmern Arbeitnehmerinteressen berührt, gilt dies auch für die in Betracht kommenden kollektivvertragsfähigen Körperschaften der Arbeitnehmer.
 
 ## § 139
@@ -1708,10 +1707,16 @@ Um die Verhältnismäßigkeit der Inanspruchnahme dieser Kammermitglieder im Ver
 ## § 147
 <!-- {"label":"§ 147","id":"NOR40152464","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2013"} -->
 
+**Gerichtszuständigkeit**
+§ 147. Über Beschwerden gegen sämtliche Bescheide, die in Ausübung von in diesem Bundesgesetz geregelten Zuständigkeiten ergehen, entscheidet das zuständige Landesverwaltungsgericht.
+
+## § 148
+<!-- {"label":"§ 148","id":"NOR40152461","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2013"} -->
+
 **2. Abschnitt**
 **Übergangsbestimmungen**
 **Weiterbestand der Organisationen der gewerblichen Wirtschaft**
-§ 147. Die auf Grund des Handelskammergesetzes, BGBl. Nr. 182/1946, in der jeweils geltenden Fassung errichteten Kammern der gewerblichen Wirtschaft und Fachorganisationen bleiben als Wirtschaftskammern und Fachorganisationen im Sinne dieses Bundesgesetzes bestehen.
+§ 148. Die auf Grund des Handelskammergesetzes, BGBl. Nr. 182/1946, in der jeweils geltenden Fassung errichteten Kammern der gewerblichen Wirtschaft und Fachorganisationen bleiben als Wirtschaftskammern und Fachorganisationen im Sinne dieses Bundesgesetzes bestehen.
 
 ## § 149
 <!-- {"label":"§ 149","id":"NOR40026014","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
