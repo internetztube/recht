@@ -3866,6 +3866,12 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 - k) hinsichtlich der Bestimmung des § 102d der Bundesminister für Umwelt, Jugend und Familie,
 - l) hinsichtlich aller übrigen Bestimmungen der Bundesminister für soziale Verwaltung.
 
+## § 254a
+<!-- {"label":"§ 254a","id":"NOR40151897","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2013"} -->
+
+**Vollziehung in unmittelbarer Bundesverwaltung**
+§ 254a. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz und der Bundesminister für Gesundheit besorgen die Aufgaben nach den §§ 412 und 414 ASVG in Verbindung mit § 194 dieses Bundesgesetzes sowie § 224a in unmittelbarer Bundesverwaltung.
+
 ## § 255
 <!-- {"label":"§ 255","id":"NOR12098767","since":"1991-12-28","amended_by":"BGBl. Nr. 677/1991"} -->
 
