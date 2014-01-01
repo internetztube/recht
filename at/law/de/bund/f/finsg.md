@@ -19,24 +19,24 @@ language_status: "official"
 § 1. Dieses Bundesgesetz regelt die Bestellung und Verwertung von Finanzsicherheiten zwischen bestimmten Finanzmarktteilnehmern.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40131022","since":"2011-08-02","amended_by":"BGBl. I Nr. 77/2011"} -->
+<!-- {"label":"§ 2","id":"NOR40155660","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 § 2. (1) Dieses Bundesgesetz ist anzuwenden, wenn sowohl der Sicherungsgeber als auch der Sicherungsnehmer einer der folgenden Kategorien angehören:
 - 1. Körperschaften öffentlichen Rechts und diejenigen Rechtsträger, die für die Verwaltung der Schulden der öffentlichen Hand zuständig sind oder daran mitwirken oder die berechtigt sind, Konten für Kunden zu führen, mit Ausnahme von Unternehmen, die mit einer öffentlichen Garantie ausgestattet sind und nicht in den Z 2 bis 5 genannt werden;
-- 2. übergeordnete Finanzmarkteinrichtungen, das sind Zentralbanken, die Europäische Zentralbank, die Bank für Internationalen Zahlungsausgleich, multilaterale Entwicklungsbanken gemäß Anhang VI Teil 1 Abschnitt 4 der Richtlinie 2006/48/EG über die Aufnahme und Ausübung der Tätigkeit der Kreditinstitute (Neufassung), ABl. Nr. L 177 vom 30. Juni 2006, S 1, der Internationale Währungsfonds und die Europäische Investitionsbank;
+- 2. übergeordnete Finanzmarkteinrichtungen, das sind Zentralbanken, die Europäische Zentralbank, die Bank für Internationalen Zahlungsausgleich, multilaterale Entwicklungsbanken gemäß Art. 117 der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.6.2013 S. 1, der internationale Währungsfonds und die Europäische Investitionsbank;
 - 3. beaufsichtigte Finanzinstitute, das sind insbesondere
-  - a) Kreditinstitute im Sinne von Art. 4 Nr. 1 der Richtlinie 2006/48/EG einschließlich der in Art. 2 dieser Richtlinie bezeichneten Institute,
+  - a) Kreditinstitute gemäß Art. 4 Abs. 1 Nummer 1 der Verordnung (EU) Nr. 575/2013 einschließlich der in Art. 2 Abs. 3 der Richtlinie 2013/36/EU bezeichneten Institute;
   - b) Wertpapierfirmen im Sinne von Art. 4 Abs. 1 Nr. 1 der Richtlinie 2004/39/EG über Märkte für Finanzinstrumente, ABl. Nr. L 145 vom 30. April 2004, S 66,
-  - c) Finanzinstitute im Sinne von Art. 4 Nr. 5 der Richtlinie 2006/48/EG,
+  - c) Finanzinstitute im Sinne von Art. 4 Abs. 1 Nummer 26 der Verordnung (EU) Nr. 575/2013,
   - d) Versicherungsunternehmen im Sinne des Art. 1 lit. a der Richtlinie 92/49/EWG zur Koordinierung der Rechts- und Verwaltungsvorschriften für die Direktversicherung (mit Ausnahme der Lebensversicherung), ABl. Nr. L 228 vom 11. August 1992, S 1, und im Sinne des Art. 1 Abs. 1 lit. a der Richtlinie 2002/83/EG über Lebensversicherungen, ABl. Nr. L 345 vom 19. Dezember 2002, S 1,
   - e) Organismen für gemeinsame Anlagen in Wertpapieren im Sinne des Art. 1 Abs. 2 der Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW), (ABl. L Nr. 302 vom 17.11.2009, S. 32);
   - f) Verwaltungsgesellschaften im Sinne des Art. 2 Abs. 1 lit. b der Richtlinie 2009/65/EG;
-- 4. zentrale Vertragsparteien, Verrechnungsstellen und Clearingstellen im Sinne des Art. 2 lit. c, d und e der Richtlinie 98/26/EG über die Wirksamkeit von Abrechnungen in Zahlungs- sowie Wertpapierliefer- und -abrechnungssystemen, ABl. Nr. L 166 vom 11. Juni 1998, S 45, und mit diesen vergleichbare, von der genannten Richtlinie nicht erfasste Einrichtungen, die nach dem Recht eines Mitgliedstaats der Europäischen Gemeinschaften einer Aufsicht unterliegen und für Terminkontrakt-, Options- und Derivatemärkte fungieren;
+- 4. zentrale Vertragsparteien, Verrechnungsstellen und Clearingstellen im Sinne des Art. 2 lit. c, d und e der Richtlinie 98/26/EG über die Wirksamkeit von Abrechnungen in Zahlungs- sowie Wertpapierliefer- und abrechnungssystemen, ABl. Nr. L 166 vom 11. Juni 1998, S 45, und mit diesen vergleichbare, von der genannten Richtlinie nicht erfasste Einrichtungen, die nach dem Recht eines Mitgliedstaats der Europäischen Gemeinschaften einer Aufsicht unterliegen und für Terminkontrakt-, Options- und Derivatemärkte fungieren;
 - 5. juristische Personen, die als Treuhänder oder Vertreter für eine oder mehrere Personen tätig sind, insbesondere für Anleihegläubiger, Inhaber sonstiger verbriefter Forderungen oder für einen Finanzmarktteilnehmer im Sinne der Z 1 bis 4.
 (2) Dieses Bundesgesetz ist auch auf Verträge über die Bestellung und Verwertung von Finanzsicherheiten anzuwenden, an denen auf der einen Seite eine juristische Person, ein Einzelunternehmer oder eine Personengesellschaft und auf der anderen Seite ein Finanzmarktteilnehmer im Sinne des Abs. 1 beteiligt sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40122567","since":"2011-06-30","amended_by":"BGBl. I Nr. 90/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40155661","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Begriffsbestimmungen**
 § 3. (1) Im Sinne dieses Bundesgesetzes bedeuten:
@@ -55,10 +55,10 @@ language_status: "official"
 - 11. Sanierungsverfahren und Sanierungsmaßnahmen: ein Sanierungsverfahren und eine vergleichbare gerichtliche oder behördliche Maßnahme zur Sicherung oder Wiederherstellung der finanziellen Lage, mit der in die Rechte Dritter eingegriffen wird, insbesondere auch Maßnahmen, die die Aussetzung von Zahlungen oder von Vollstreckungsmaßnahmen oder eine Kürzung der Forderungen vorsehen;
 - 12. Verwertungs- oder Beendigungsfall: eine Vertragsverletzung und jedes andere von den Vertragsparteien vertraglich einer Vertragsverletzung gleichgestellte Ereignis, die oder das den Sicherungsnehmer auf Grund des Vertrags oder kraft Gesetzes zur Verwertung oder Aneignung der Finanzsicherheit oder zur Aufrechnung infolge Beendigung berechtigt;
 - 13. Verfügungsrecht: das Recht des Inhabers eines beschränkten dinglichen Sicherungsrechts an einem Finanzaktivum, darüber auf Grund des Vertrags wie ein Eigentümer zu verfügen;
-- 14. Aufrechnung infolge Beendigung (“Close Out Netting”): eine vertragliche Bestimmung im Rahmen der Bestellung einer Finanzsicherheit oder einer die Bestellung einer Finanzsicherheit umfassenden Vereinbarung oder – sofern die Vertragsparteien keine Vereinbarung getroffen haben – eine Rechtsvorschrift, nach der im Verwertungs- oder Beendigungsfall im Weg der Verrechnung, Aufrechnung oder auf andere Weise
+- 14. Aufrechnung infolge Beendigung („Close Out Netting“): eine vertragliche Bestimmung im Rahmen der Bestellung einer Finanzsicherheit oder einer die Bestellung einer Finanzsicherheit umfassenden Vereinbarung oder – sofern die Vertragsparteien keine Vereinbarung getroffen haben – eine Rechtsvorschrift, nach der im Verwertungs- oder Beendigungsfall im Weg der Verrechnung, Aufrechnung oder auf andere Weise
   - a) die entsprechenden Verpflichtungen entweder sofort fällig und in eine Zahlungsverpflichtung in Höhe ihres geschätzten aktuellen Wertes umgewandelt werden oder beendet und durch einen entsprechenden Zahlungsanspruch ersetzt werden oder
   - b) der Wert der beiderseits fälligen finanziellen Verpflichtungen ermittelt wird und die Partei mit den höheren Verbindlichkeiten den errechneten Nettosaldo an die andere Partei zu zahlen hat;
-- 15. Kreditforderungen: Geldforderungen aus einer Vereinbarung, auf Grund derer ein Kreditinstitut im Sinne von Art. 4 Nr. 1 der Richtlinie 2006/48/EG, einschließlich der in Art. 2 dieser Richtlinie bezeichneten Institute, einen Kredit gewährt, mit Ausnahme von Forderungen, bei denen der Schuldner ein Verbraucher im Sinne von § 1 Abs. 1 Z 2 und Abs. 3 KSchG oder ein Kleinstunternehmen oder kleines Unternehmen im Sinne von Art. 1 und Art. 2 Abs. 2 und 3 des Anhangs der Empfehlung 2003/361/EG der Kommission vom 6. Mai 2003 betreffend die Definition der Kleinstunternehmen sowie der kleinen und mittleren Unternehmen, ABl. Nr. L 124 vom 20. Mai 2003, S 36, ist, sofern es sich bei dem Sicherungsnehmer oder dem Sicherungsgeber dieser Kreditforderungen nicht um ein Institut gemäß § 2 Abs. 1 Z 2 handelt;
+- 15. Kreditforderungen: Geldforderungen aus einer Vereinbarung, auf Grund derer ein Kreditinstitut im Sinne von Art. 4 Abs. 1 Nummer 1 der Verordnung (EU) Nr. 575/2013, einschließlich der in Art. 2 Abs. 3 der Richtlinie 2013/36/EU bezeichneten Institute, einen Kredit gewährt, mit Ausnahme von Forderungen, bei denen der Schuldner ein Verbraucher im Sinne von § 1 Abs. 1 Z 2 und Abs. 3 KSchG oder ein Kleinstunternehmen oder kleines Unternehmen im Sinne von Art. 1 und Art. 2 Abs. 2 und 3 des Anhangs der Empfehlung 2003/361/EG der Kommission vom 6. Mai 2003 betreffend die Definition der Kleinstunternehmen sowie der kleinen und mittleren Unternehmen, ABl. Nr. L 124 vom 20. Mai 2003, S 36, ist, sofern es sich bei dem Sicherungsnehmer oder dem Sicherungsgeber dieser Kreditforderungen nicht um ein Institut gemäß § 2 Abs. 1 Z 2 handelt;
 - 16. Bestellung: die Lieferung einer Finanzsicherheit an den Sicherungsnehmer oder seinen Vertreter, die Gutschrift im Wege des Effektengiros und jede sonstige Verschaffung des Besitzes oder der Kontrolle an der Finanzsicherheit (sofern der Sicherungsnehmer den Besitz oder die Kontrolle nicht bereits innehat), auch wenn der Sicherungsgeber Anspruch auf Rückübertragung bestellter Sicherheiten im Tausch gegen andere Sicherheiten oder Anspruch auf Rückübertragung überschüssiger Sicherheiten hat oder im Falle von Kreditforderungen bis auf Weiteres die Erträge aus diesen Forderungen einziehen kann.
 (2) Der Schriftlichkeit im Sinne dieses Bundesgesetzes stehen die elektronische Aufzeichnung sowie jede andere Art der Aufzeichnung mittels eines dauerhaften Datenträgers gleich.
 
@@ -139,10 +139,10 @@ language_status: "official"
 § 13. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40122574","since":"2011-06-30","amended_by":"BGBl. I Nr. 90/2010"} -->
+<!-- {"label":"§ 14","id":"NOR40155663","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 § 14. (1) Mit diesem Bundesgesetz wird die Richtlinie 2002/47/EG über Finanzsicherheiten, ABl. Nr. L 168 vom 27. Juni 2002, S 43, in der Fassung der Richtlinie 2009/44/EG zur Änderung der Richtlinie 98/26/EG über die Wirksamkeit von Abrechnungen in Zahlungs- sowie Wertpapierliefer- und abrechnungssystemen und der Richtlinie 2002/47/EG über Finanzsicherheiten im Hinblick auf verbundene Systeme und Kreditforderungen, ABl. Nr. L 146 vom 10. Juni 2009, S 37, umgesetzt.
-(2) Soweit in diesem Bundesgesetz auf andere Richtlinien verwiesen wird, beziehen sich die Verweise auf die jeweils am 30. Juni 2011 geltende Fassung dieser Richtlinien.
+(2) Soweit in diesem Bundesgesetz auf andere Richtlinien oder Verordnungen verwiesen wird, beziehen sich die Verweise auf die jeweils am 1. Jänner 2014 geltende Fassung dieser Richtlinien oder Verordnungen.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40155664","since":"2013-08-08"} -->
