@@ -2917,6 +2917,16 @@ In den Fällen des Abs. 1 Z. 3 hat eine Erhöhung der Geld- und Sachbezüge, die
 - 3. wiederholt Bestimmungen der Krankenordnung oder Anordnungen des behandelnden Arztes verletzt hat,
 in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verhaltens schriftlich hingewiesen worden ist.
 
+## § 143a
+<!-- {"label":"§ 143a","id":"NOR40206237","since":"2014-01-01","amended_by":"BGBl. I Nr. 59/2018"} -->
+
+**3a. Unterabschnitt**
+**Rehabilitationsgeld**
+§ 143a. (1) Personen, für die auf Antrag bescheidmäßig festgestellt wurde, dass vorübergehende Invalidität (Berufsunfähigkeit) voraussichtlich im Ausmaß von zumindest sechs Monaten vorliegt (§ 367 Abs. 4) und berufliche Maßnahmen der Rehabilitation nicht zweckmäßig (§ 303 Abs. 3) oder nicht zumutbar (§ 303 Abs. 4) sind, haben ab dem Stichtag (§ 223 Abs. 2) für die Dauer der vorübergehenden Invalidität (Berufsunfähigkeit) Anspruch auf Rehabilitationsgeld. Das weitere Vorliegen der vorübergehenden Invalidität (Berufsunfähigkeit) ist vom Krankenversicherungsträger jeweils bei Bedarf, jedenfalls aber nach Ablauf eines Jahres nach der Zuerkennung des Rehabilitationsgeldes oder der letzten Begutachtung, im Rahmen des Case Managements zu überprüfen, und zwar unter Inanspruchnahme des Kompetenzzentrums Begutachtung (§ 307g). Die Zuerkennung sowie die Entziehung des Rehabilitationsgeldes erfolgt durch Bescheid des Pensionsversicherungsträgers.
+(2) Das Rehabilitationsgeld gebührt im Ausmaß des Krankengeldes nach § 141 Abs. 1 und ab dem 43. Tag im Ausmaß des erhöhten Krankengeldes nach § 141 Abs. 2, das aus der letzten Erwerbstätigkeit gebührt hätte, wobei unmittelbar vorangehende Zeiten des Krankengeldbezuges anzurechnen sind. Jedenfalls gebührt es jedoch in der Höhe des Richtsatzes nach § 293 Abs. 1 lit. a sublit. bb. Die Erhöhung bis zu diesem Richtsatz ist nur zu gewähren, so lange die das Rehabilitationsgeld beziehende Person ihren rechtmäßigen, gewöhnlichen Aufenthalt im Inland hat.
+(3) Trifft der Anspruch auf Rehabilitationsgeld mit einem Anspruch auf Erwerbseinkommen, das den Betrag nach § 5 Abs. 2 Z 2 übersteigt, zusammen, so gebührt ein Teilrehabilitationsgeld, dessen Höhe sinngemäß nach § 254 Abs. 7 zu bestimmen ist. Trifft der Anspruch auf Rehabilitationsgeld mit einem Anspruch auf Krankengeld zusammen, so ruht der Anspruch auf Krankengeld mit dem Betrag des Rehabilitationsgeldes. § 143 Abs. 1 Z 3 ist anzuwenden. Zeiten, für die der Anspruch auf Krankengeld auf Grund des Rehabilitationsgeldbezuges ruht, sind auf die Höchstdauer nach § 139 nicht anzurechnen.
+(4) Verweigert die zu rehabilitierende Person die ihr zumutbare Mitwirkung an medizinischen Maßnahmen der Rehabilitation, so ist ihr das Rehabilitationsgeld nach Hinweis auf diese Rechtsfolge für die Dauer der verweigerten Mitwirkung zu entziehen.
+
 ## § 143b
 <!-- {"label":"§ 143b","id":"NOR40147038","since":"2014-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
@@ -4464,6 +4474,12 @@ An die Stelle dieser Eurobeträge treten ab 1. Jänner eines jeden Jahres, erstm
 **Feststellung der Invalidität**
 § 255a. Die versicherte Person ist ausschließlich zum Zweck der Prüfung der Durchführbarkeit von medizinischen oder beruflichen Maßnahmen der Rehabilitation berechtigt, vor Stellung eines Antrages auf Pension einen gesonderten Antrag auf Feststellung zu stellen, ob Invalidität im Sinne des § 255 Abs. 1 und 2 oder im Sinne des § 255 Abs. 3 voraussichtlich dauerhaft vorliegt. Über diesen Antrag hat der Versicherungsträger in einem gesonderten Verfahren (§ 354 Z 4a) zu entscheiden.
 
+## § 255b
+<!-- {"label":"§ 255b","id":"NOR40206242","since":"2014-01-01","amended_by":"BGBl. I Nr. 59/2018"} -->
+
+**Feststellung des Anspruches auf Rehabilitationsgeld**
+§ 255b. Anspruch auf Rehabilitationsgeld hat die versicherte Person, wenn vorübergehende Invalidität voraussichtlich im Ausmaß von zumindest sechs Monaten und die Voraussetzungen nach § 254 Abs. 1 Z 2 bis 4 vorliegen. Der Pensionsversicherungsträger hat über das Vorliegen dieser Voraussetzungen auf Grund eines Antrages nach § 361 Abs. 1 letzter Satz mit gesondertem Feststellungsbescheid zu entscheiden. § 223 Abs. 2 gilt entsprechend.
+
 ## § 257
 <!-- {"label":"§ 257","id":"NOR40121031","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
@@ -4662,6 +4678,12 @@ das 60fache der Höchstbeitragsgrundlage für das Kalenderjahr 2012 (§ 45), so 
 **Feststellung der Berufsunfähigkeit**
 § 273a. Die versicherte Person ist ausschließlich zum Zweck der Prüfung der Durchführbarkeit von medizinischen oder beruflichen Maßnahmen der Rehabilitation berechtigt, vor Stellung eines Antrages auf Pension einen gesonderten Antrag auf Feststellung zu stellen, ob Berufsunfähigkeit im Sinne des § 273 Abs. 1 oder im Sinne des § 273 Abs. 2 voraussichtlich dauerhaft vorliegt. Über diesen Antrag hat der Versicherungsträger in einem gesonderten Verfahren (§ 354 Z 4a) zu entscheiden.
 
+## § 273b
+<!-- {"label":"§ 273b","id":"NOR40206243","since":"2014-01-01","amended_by":"BGBl. I Nr. 59/2018"} -->
+
+**Feststellung des Anspruches auf Rehabilitationsgeld**
+§ 273b. Anspruch auf Rehabilitationsgeld hat die versicherte Person, wenn vorübergehende Berufsunfähigkeit voraussichtlich im Ausmaß von zumindest sechs Monaten und die Voraussetzungen nach § 271 Abs. 1 Z 2 bis 4 vorliegen. Der Pensionsversicherungsträger hat über das Vorliegen dieser Voraussetzungen auf Grund eines Antrages nach § 361 Abs. 1 letzter Satz mit gesondertem Feststellungsbescheid zu entscheiden. § 223 Abs. 2 gilt entsprechend.
+
 ## § 274
 <!-- {"label":"§ 274","id":"NOR12113495","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
@@ -4731,6 +4753,12 @@ das 60fache der Höchstbeitragsgrundlage für das Kalenderjahr 2012 (§ 45), so 
 
 **Feststellung der Invalidität**
 § 280a. Die versicherte Person ist ausschließlich zum Zweck der Prüfung der Durchführbarkeit von medizinischen oder beruflichen Maßnahmen der Rehabilitation berechtigt, vor Stellung eines Antrages auf Pension einen gesonderten Antrag auf Feststellung zu stellen, ob Invalidität im Sinne des § 255 Abs. 1 und 2 oder im Sinne des § 255 Abs. 3 voraussichtlich dauerhaft vorliegt. Über diesen Antrag hat der Versicherungsträger in einem gesonderten Verfahren (§ 354 Z 4a) zu entscheiden.
+
+## § 280b
+<!-- {"label":"§ 280b","id":"NOR40206244","since":"2014-01-01","amended_by":"BGBl. I Nr. 59/2018"} -->
+
+**Feststellung des Anspruches auf Rehabilitationsgeld**
+§ 280b. Anspruch auf Rehabilitationsgeld hat die versicherte Person, wenn vorübergehende Invalidität voraussichtlich im Ausmaß von zumindest sechs Monaten und die Voraussetzungen nach § 279 Abs. 1 Z 2 bis 4 vorliegen. Der Pensionsversicherungsträger hat über das Vorliegen dieser Voraussetzungen auf Grund eines Antrages nach § 361 Abs. 1 letzter Satz mit gesondertem Feststellungsbescheid zu entscheiden. § 223 Abs. 2 gilt entsprechend.
 
 ## § 281
 <!-- {"label":"§ 281","id":"NOR40114495","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
