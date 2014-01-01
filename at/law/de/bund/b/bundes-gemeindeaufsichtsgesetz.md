@@ -26,7 +26,7 @@ language_status: "official"
 
 § 2. (1) Die Aufsicht des Bundes ist dahin auszuüben, daß die Gemeinde bei Besorgung ihrer Aufgaben (§ 1 Abs. 3) die Gesetze und Verordnungen nicht verletzt, insbesondere ihren Wirkungsbereich nicht überschreitet und die ihr gesetzlich obliegenden Aufgaben erfüllt.
 (2) Wenn von der Gemeinde Vollzugsakte rechtswidrig gesetzt oder unterlassen werden, ist, soweit die nach Artikel 10 B-VG erlassenen Bundesgesetze nicht anderes bestimmen, nach Maßgabe dieses Bundesgesetzes Abhilfe zu schaffen.
-(3) Auf die Ausübung des Aufsichtsrechtes durch die Aufsichtsbehörde steht außer in den Fällen der §§ 5 und 7 ein Rechtsanspruch nicht zu.
+(3) Auf die Ausübung des Aufsichtsrechtes durch die Aufsichtsbehörde steht außer in den Fällen der §§ 5 und 6 ein Rechtsanspruch nicht zu.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12006759","since":"1967-04-06"} -->
@@ -56,7 +56,7 @@ language_status: "official"
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40154657","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
-§ 8. (1) Außer im Falle des § 7 kann ein rechtskräftiger Bescheid eines Gemeindeorgans von der Aufsichtsbehörde nur aus den Gründen des § 68 Abs. 3 und 4 des Allgemeinen Verwaltungsverfahrensgesetzes 1950, BGBl. Nr. 172, aufgehoben werden.
+§ 8. (1) Ein rechtskräftiger Bescheid eines Gemeindeorgans kann von der Aufsichtsbehörde nur aus den Gründen des § 68 Abs. 3 und 4 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 – AVG, BGBl. Nr. 51/1991, aufgehoben werden.
 (2) Nach Ablauf von drei Jahren nach Erlassung eines Bescheides ist dessen Nichtigerklärung aus den Gründen des § 68 Abs. 4 Z 1 AVG nicht mehr zulässig.
 
 ## § 9
@@ -82,11 +82,11 @@ language_status: "official"
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40154660","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
-§ 12. (1) Der Bescheid eines Gemeindeorgans, gegen den eine Vorstellung zulässig ist, hat eine Belehrung über die Bestimmungen des § 7 Abs. 1 bis 3 dieses Bundesgesetzes zu enthalten.
+§ 12. (Anm.: Abs 1 aufgehoben durch BGBl. I Nr. 161/2013)
 (2) Für das Verfahren vor der Aufsichtsbehörde, ausgenommen jenes nach den §§ 6 und 11, finden ohne Rücksicht auf den Gegenstand des Verfahrens, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, die Bestimmungen des AVG Anwendung. Im Verfahren zur Vollstreckung von Kostenvorschreibungen nach § 9 Abs. 3 sind jedoch die Bestimmungen des Verwaltungsvollstreckungsgesetzes 1991 – VVG, BGBl. Nr. 53/1991, anzuwenden.
-(3) Im aufsichtsbehördlichen Verfahren - ausgenommen in jenem nach den §§ 6 und 11 - kommt jedenfalls der Gemeinde, im Verfahren nach den §§ 7 und 8 auch jenen Personen Parteistellung zu, die als Parteien an dem von der Gemeinde durchgeführten Verwaltungsverfahren beteiligt waren.
-(4) Gegen aufsichtsbehördliche Bescheide ist eine Berufung nur im Falle des § 10 Abs. 1 zulässig. Über die Berufung entscheidet das Bundesministerium für Inneres.
-(5) Die Gemeinde ist berechtigt, gegen die Aufsichtsbehörde vor dem Verwaltungsgerichtshof (Artikel 131 und 132 B.-VG.) und vor dem Verfassungsgerichtshof (Artikel 144 B.-VG.) Beschwerde zu führen sowie nach § 6 Abs. 2 erlassene Verordnungen der Aufsichtsbehörde vor dem Verfassungsgerichtshof (Artikel 139 Abs. 1 B.-VG.) anzufechten.
+(3) Im aufsichtsbehördlichen Verfahren ausgenommen in jenem nach den §§ 6 und 11 kommt jedenfalls der Gemeinde, im Verfahren nach § 8 auch jenen Personen Parteistellung zu, die als Parteien an dem von der Gemeinde durchgeführten Verwaltungsverfahren beteiligt waren.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 161/2013)
+(5) Die Gemeinde ist berechtigt, gegen die Aufsichtsbehörde Beschwerde beim Verwaltungsgericht (Artikel 130 B-VG), Revision beim Verwaltungsgerichtshof (Artikel 133 B-VG) und Beschwerde beim Verfassungsgerichtshof (Artikel 144 B-VG) zu erheben sowie nach § 6 Abs. 2 erlassene Verordnungen der Aufsichtsbehörde vor dem Verfassungsgerichtshof (Artikel 139 Abs. 1 B-VG) anzufechten.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40154661","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->

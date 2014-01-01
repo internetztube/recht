@@ -64,13 +64,13 @@ language_status: "official"
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40154746","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
-§ 8. (1) Der Bundesminister für Inneres hat über den Antrag einen Bescheid zu erlassen. Hiebei hat er, ohne an eine vom Antragsteller allenfalls vorgenommene nähere Bestimmung des Anspruches gebunden zu sein, über das Bestehen einer Ersatzpflicht und - nach Erfordernis - über
+§ 8. (1) Der Bundesminister für Inneres hat über den Antrag einen Bescheid zu erlassen. Hiebei hat er, ohne an eine vom Antragsteller allenfalls vorgenommene nähere Bestimmung des Anspruches gebunden zu sein, über das Bestehen einer Ersatzpflicht und – nach Erfordernis – über
 - 1. die im Verhältnis zu einem allenfalls bestehenden Verschulden des Antragstellers gerechtfertigte Ersatzquote sowie
 - 2. die sich daraus und aus dem erlittenen Schaden ergebende Schadloshaltung
 abzusprechen.
 (2) Übersteigt der Betrag der Schadloshaltung, die einem Geschädigten zuerkannt werden soll, 2 180 Euro, so hat der Bundesminister für Inneres ein Gutachten der Finanzprokuratur nach § 2 Abs. 1 Z 6 des Finanzprokuraturgesetzes – ProkG, BGBl. I Nr. 110/2008, einzuholen.
 (3) Hat der Bundesminister für Inneres im Rahmen des Parteiengehörs (§ 45 Abs. 3 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 – AVG, BGBl. Nr. 51/1991) den Antragsteller auch darüber in Kenntnis gesetzt, wie er gemäß Abs. 1 zu entscheiden beabsichtigt, so bedarf ein dementsprechend abgefaßter Bescheid keiner Begründung, wenn der Antragsteller binnen einer ihm einzuräumenden Frist von mindestens zwei Wochen der in Aussicht genommenen Entscheidung ausdrücklich zugestimmt hat.
-(4) Die Anfechtung von Bescheiden gemäß Abs. 1 und 3 bei Verwaltungs- oder Verfassungsgerichtshof ist unzulässig.
+(4) Die Anfechtung von Bescheiden gemäß Abs. 1 und 3 beim Bundesverwaltungsgericht ist unzulässig.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40154742","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
@@ -92,7 +92,7 @@ abzusprechen.
 § 11. (1) Der Rückersatz (§ 4) ist vom Bundesminister für Inneres mit Bescheid zu fordern.
 (2) Hat der Bundesminister für Inneres im Rahmen des Parteiengehörs (§ 45 Abs. 3 AVG) den Entschädigten auch darüber in Kenntnis gesetzt, welchen Rückersatz er zu fordern beabsichtige, so bedarf ein dementsprechend abgefaßter Bescheid keiner Begründung, wenn der Antragsteller binnen einer ihm einzuräumenden Frist von mindestens zwei Wochen der in Aussicht genommenen Entscheidung ausdrücklich zugestimmt hat.
 (3) In allen Fällen ist eine angemessene Leistungsfrist zu bestimmen. Über Antrag des Geschädigten ist aus berücksichtigungswürdigen Gründen die Zahlung in Teilbeträgen zu bewilligen.
-(4) Die Anfechtung von Bescheiden gemäß Abs. 1 und 2 bei Verwaltungs- oder Verfassungsgerichtshof ist unzulässig.
+(4) Die Anfechtung von Bescheiden gemäß Abs. 1 und 2 beim Bundesverwaltungsgericht ist unzulässig.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40154744","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
