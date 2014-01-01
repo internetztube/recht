@@ -114,24 +114,24 @@ vorzulegen. Unterbleibt ein Antrag auf Fortsetzung des Verfahrens, ist das Zulas
 
 **Anpassungslehrgang**
 § 6c. (1) Ein Anpassungslehrgang gemäß § 6b Abs. 5
-- 1. ist die Ausübung des entsprechenden gehobenen medizinisch-technischen Dienstes in Österreich unter der Verantwortung eines (einer) qualifizierten Berufsangehörigen an oder in Verbindung mit einer entsprechenden medizinisch-technischen Akademie oder einem entsprechenden Fachhochschul-Bachelorstudiengang gemäß § 3 Abs. 4,
-- 2. hat, sofern diese fachlich erforderlich ist, mit einer Zusatzausbildung an einer entsprechenden medizinisch-technischen Akademie oder einem entsprechenden Fachhochschul-Bachelorstudiengang gemäß § 3 Abs. 4 einherzugehen,
-- 3. ist durch den (die) Direktor(in) einer entsprechenden medizinisch-technischen Akademie oder an Fachhochschulen bzw. Einrichtungen zur Durchführung von Fachhochschul-Bachelorstudiengängen vom jeweiligen Kollegium zu bewerten und
+- 1. ist die Ausübung des entsprechenden gehobenen medizinisch-technischen Dienstes in Österreich unter der Verantwortung eines (einer) qualifizierten Berufsangehörigen an oder in Verbindung mit einem entsprechenden Fachhochschul-Bachelorstudiengang gemäß § 3 Abs. 4,
+- 2. hat, sofern dies fachlich erforderlich ist, mit einer Zusatzausbildung an einem entsprechenden Fachhochschul-Bachelorstudiengang gemäß § 3 Abs. 4 einherzugehen,
+- 3. ist vom jeweiligen Kollegium der Fachhochschule bzw. der Einrichtung zur Durchführung von Fachhochschul-Bachelorstudiengängen zu bewerten und
 - 4. kann im Rahmen eines Dienstverhältnisses absolviert werden.
-(2) Ein Anpassungslehrgang, der in Verbindung mit einer medizinisch-technischen Akademie oder einem Fachhochschul-Bachelorstudiengang erfolgt, bedarf der schriftlichen Zustimmung des (der) Direktors(-in) der medizinisch-technischen Akademie oder an Fachhochschulen bzw. Einrichtungen zur Durchführung von Fachhochschul-Bachelorstudiengängen des jeweiligen Kollegiums. Er hat an jenen Einrichtungen gemäß der MTD-Ausbildungsverordnung, BGBl. Nr. 678/1993, bzw. der FH-MTD-Ausbildungsverordnung, BGBl. II Nr. 2/2006, zu erfolgen, die den Erwerb der erforderlichen fachlich-methodischen Kompetenzen zur Ausübung des Berufs gewährleisten.
+(2) Ein Anpassungslehrgang bedarf der schriftlichen Zustimmung des jeweiligen Kollegiums der Fachhochschule bzw. der Einrichtung zur Durchführung von Fachhochschul-Bachelorstudiengängen. Er hat an jenen Einrichtungen gemäß der FH-MTD-Ausbildungsverordnung, BGBl. II Nr. 2/2006, zu erfolgen, die den Erwerb der erforderlichen fachlich-methodischen Kompetenzen zur Ausübung des Berufs gewährleisten.
 (3) Die Zustimmung ist zu erteilen, sofern
 - 1. die in der Einrichtung bzw. die durch den (die) qualifizierten Berufsangehörige(n) erbrachten Leistungen nach Inhalt und Umfang die zu erlernenden Fähigkeiten und Fertigkeiten vermitteln und
 - 2. die fachliche und pädagogische Eignung des (der) qualifizierten Berufsangehörigen, unter dessen (deren) Anleitung und Aufsicht der Anpassungslehrgang absolviert wird, vorliegt.
 (4) Personen, die einen Anpassungslehrgang absolvieren, dürfen nur Tätigkeiten des entsprechenden gehobenen medizinisch-technischen Dienstes ausüben, die in unmittelbarem Zusammenhang mit den zu erlernenden Fähigkeiten und Fertigkeiten stehen. Sie haben Aufzeichnungen über die durchgeführten Tätigkeiten zu führen, die
 - 1. vom (von der) qualifizierten Berufsangehörigen, unter dessen (deren) Anleitung und Aufsicht der Anpassungslehrgang absolviert wird, unter Hinzufügung einer Kurzbeurteilung schriftlich abzuzeichnen und
-- 2. nach Abschluss des Anpassungslehrgangs dem (der) Direktor(in) der medizinisch-technischen Akademie oder an Fachhochschulen bzw. Einrichtungen zur Durchführung von Fachhochschul-Bachelorstudiengängen dem jeweiligen Kollegium zur Durchführung der Bewertung vorzulegen
+- 2. nach Abschluss des Anpassungslehrgangs dem jeweiligen Kollegium der Fachhochschule bzw. der Einrichtung zur Durchführung von Fachhochschul-Bachelorstudiengängen zur Durchführung der Bewertung vorzulegen
 sind.
 
 ## § 6d
 <!-- {"label":"§ 6d","id":"NOR40155781","since":"2014-01-01"} -->
 
 **Eignungsprüfung**
-§ 6d. (1) Eine Eignungsprüfung gemäß § 6b Abs. 5 ist eine ausschließlich die beruflichen Kenntnisse und Fertigkeiten des (der) Antragstellers(-in) betreffende Prüfung an einer entsprechenden medizinisch-technischen Akademie oder einem entsprechenden Fachhochschul-Bachelorstudiengang gemäß § 3 Abs. 4, mit der die Fähigkeit des (der) Antragstellers(-in), in Österreich den entsprechenden gehobenen medizinisch-technischen Dienst auszuüben, vom (von der) Direktor(in) einer entsprechenden medizinisch-technischen Akademie oder an Fachhochschulen bzw. Einrichtungen zur Durchführung von Fachhochschul-Bachelorstudiengängen vom jeweiligen Kollegium beurteilt wird.
+§ 6d. (1) Eine Eignungsprüfung gemäß § 6b Abs. 5 ist eine ausschließlich die beruflichen Kenntnisse und Fertigkeiten des (der) Antragstellers(-in) betreffende Prüfung an einem entsprechenden Fachhochschul-Bachelorstudiengang gemäß § 3 Abs. 4, mit der die Fähigkeit des (der) Antragstellers(-in), in Österreich den entsprechenden gehobenen medizinisch-technischen Dienst auszuüben, vom jeweiligen Kollegium der Fachhochschule bzw. der Einrichtung zur Durchführung von Fachhochschul-Bachelorstudiengängen beurteilt wird.
 (2) Die Eignungsprüfung ist anhand eines Verzeichnisses jener Sachgebiete,
 - 1. die auf Grund eines Vergleichs zwischen der im Rahmen der österreichischen Ausbildung im entsprechenden gehobenen medizinisch-technischen Dienst vorgeschriebenen Unterrichtsfächer und Fachbereiche und der von der betreffenden Person absolvierten Ausbildung von dieser nicht abgedeckt werden und
 - 2. deren Kenntnis eine wesentliche Voraussetzung für die Ausübung des entsprechenden gehobenen medizinisch-technischen Dienstes ist,
@@ -145,8 +145,8 @@ durchzuführen.
 - 1. „bestanden“ oder
 - 2. „nicht bestanden“
 zu beurteilen. Ein Anpassungslehrgang oder eine Eignungsprüfung, der bzw. die mit „nicht bestanden“ beurteilt wird, darf höchstens zweimal wiederholt werden.
-(2) Über den absolvierten Anpassungslehrgang oder die absolvierte Eignungsprüfung ist eine Bestätigung vom (von der) Direktor(in) der medizinisch-technischen Akademie oder an Fachhochschulen bzw. Einrichtungen zur Durchführung von Fachhochschul-Bachelorstudiengängen vom jeweiligen Kollegium auszustellen. Die Bestätigung ist zu unterzeichnen, mit der Stampiglie der Akademie oder der Fachhochschule bzw. der fachhochschulischen Einrichtung zu versehen und dem Zulassungsbescheid anzufügen.
-(3) Der (Die) Direktor(in) der medizinisch-technischen Akademie oder an Fachhochschulen bzw. Einrichtungen zur Durchführung von Fachhochschul-Bachelorstudiengängen das jeweilige Kollegium hat jährlich spätestens bis zum 15. März des jeweils folgenden Kalenderjahrs einen Bericht an den (die) Bundesminister(in) für Gesundheit, Familie und Jugend über die Anzahl der erfolgreich bzw. nicht erfolgreich absolvierten Anpassungslehrgänge und Eignungsprüfungen zu erstatten.
+(2) Über den absolvierten Anpassungslehrgang oder die absolvierte Eignungsprüfung ist eine Bestätigung vom jeweiligen Kollegium der Fachhochschule bzw. der Einrichtung zur Durchführung von Fachhochschul-Bachelorstudiengängen auszustellen. Die Bestätigung ist zu unterzeichnen und mit der Stampiglie der Fachhochschule bzw. der Einrichtung zur Durchführung von Fachhochschul-Bachelorstudiengängen zu versehen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 185/2013)
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40141371","since":"2012-09-26","amended_by":"BGBl. I Nr. 89/2012"} -->
@@ -242,7 +242,7 @@ zu informieren. Im Rahmen der Aufklärung über die Kosten der Behandlung ist in
 - 2. in einer bestimmten sonstigen, unter ärztlicher Leitung oder Aufsicht stehenden Einrichtung, die der Vorbeugung, Feststellung oder Heilung von Krankheiten oder der Betreuung pflegebedürftiger Personen dient, oder
 - 3. bei einem(r) freiberuflich tätigen Arzt(Ärztin)
 zu beschränken.
-(3) Gegen Bescheide des Landeshauptmannes gemäß Abs. 1 ist eine Berufung nicht zulässig.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40066116","since":"2005-07-06"} -->
@@ -338,7 +338,7 @@ einzuziehen sowie die Landeshauptmänner und der Bundesminister für soziale Sic
 - 2. nachgewiesen wird, daß die für die theoretische und praktische Ausbildung erforderlichen Lehrkräfte, die hiezu fachlich und pädagogisch geeignet sind und über die nötige Berufserfahrung verfügen, vorhanden sind,
 - 3. das Erfordernis des § 14 Abs. 1 erfüllt ist und gewährleistet ist, daß die Absolvent(inn)en die erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten erlangen können.
 (3) Eine Bewilligung gemäß Abs. 1 ist zurückzunehmen, wenn die Voraussetzungen des Abs. 2 nicht oder nicht mehr gegeben sind.
-(4) Gegen Bescheide des Landeshauptmannes gemäß Abs. 1 und 3 ist eine Berufung nicht zulässig.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40078429","since":"2006-06-24"} -->
@@ -381,7 +381,7 @@ einzuziehen sowie die Landeshauptmänner und der Bundesminister für soziale Sic
 (3) Vor Entscheidung über den Ausschluß ist
 - 1. der (die) leitende Sanitätsbeamte(in) zu hören und
 - 2. dem (der) Betroffenen Gelegenheit zur Rechtfertigung vor der Kommission zu geben.
-(4) Gegen die Entscheidung über den Ausschluß von der Ausbildung kann Berufung an den Landeshauptmann erhoben werden.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 17b
 <!-- {"label":"§ 17b","id":"NOR12139610","since":"1996-07-01"} -->
@@ -633,7 +633,7 @@ einzuziehen sowie die Landeshauptmänner und der Bundesminister für soziale Sic
 (2) Prüfungen und Praktika, die im Ausland im Rahmen einer staatlich anerkannten Ausbildung in einem gehobenen medizinisch-technischen Dienst innerhalb der letzten zehn Jahre erfolgreich absolviert wurden, sind auf die entsprechenden Prüfungen und Praktika durch den (die) Direktor(in) insoweit anzurechnen, als sie nach Inhalt und Umfang gleichwertig sind.
 (3) Die Anrechnung gemäß Abs. 1 und 2 befreit von der Verpflichtung zur Teilnahme am praktischen und theoretischen Unterricht und der Verpflichtung zur Ablegung der Prüfungen aus den jeweiligen Fächern.
 (4) Eine Anrechnung von Prüfungen auf die Diplomprüfung ist nicht zulässig.
-(5) Gegen die Entscheidung des (der) Direktors(in) gemäß Abs. 1 und 2 kann Berufung an den Landeshauptmann erhoben werden.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12135908","since":"1992-09-01"} -->
@@ -657,7 +657,7 @@ einzuziehen sowie die Landeshauptmänner und der Bundesminister für soziale Sic
 
 **Akademieordnung**
 § 30. (1) Die Leitung der medizinisch-technischen Akademie hat den im Rahmen der Ausbildung durchzuführenden Dienst und Unterrichtsbetrieb durch eine Akademieordnung festzulegen und für deren Einhaltung zu sorgen.
-(2) Die Akademieordnung ist vor Aufnahme des Akademiebetriebes dem Landeshauptmann zur Genehmigung vorzulegen. Wird die Genehmigung innerhalb eines Zeitraumes von drei Monaten nicht untersagt, gilt sie als erteilt. Eine Berufung gegen die Entscheidung des Landeshauptmannes ist unzulässig.
+(2) Die Akademieordnung ist vor Aufnahme des Akademiebetriebes dem Landeshauptmann zur Genehmigung vorzulegen. Wird die Genehmigung innerhalb eines Zeitraumes von drei Monaten nicht untersagt, gilt sie als erteilt.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40150079","since":"2014-01-01"} -->
@@ -666,7 +666,7 @@ einzuziehen sowie die Landeshauptmänner und der Bundesminister für soziale Sic
 **Fort- und Sonderausbildung**
 **Fortbildungskurse**
 § 31. (1) Zur Vertiefung der in der Ausbildung erworbenen Kenntnisse und unter Berücksichtigung des Fortschrittes der Entwicklung können Personen, die gemäß § 3 zur Ausübung eines gehobenen medizinisch-technischen Dienstes berechtigt sind, der Fortbildung dienende Lehrkurse besuchen.
-(2) Lehrkurse gemäß Abs. 1 sind dem Landeshauptmann anzuzeigen. Dieser hat die Abhaltung eines Kurses binnen sechs Wochen nach Anzeige zu untersagen, wenn die organisatorischen und fachlichen Voraussetzungen für die Vermittlung einer den jeweiligen Berufserfordernissen entsprechenden Fortbildung nicht gewährleistet sind. Eine Berufung gegen die Entscheidung des Landeshauptmannes ist unzulässig.
+(2) Lehrkurse gemäß Abs. 1 sind dem Landeshauptmann anzuzeigen. Dieser hat die Abhaltung eines Kurses binnen sechs Wochen nach Anzeige zu untersagen, wenn die organisatorischen und fachlichen Voraussetzungen für die Vermittlung einer den jeweiligen Berufserfordernissen entsprechenden Fortbildung nicht gewährleistet sind.
 (3) Über den regelmäßigen Besuch des Lehrkurses ist eine Bestätigung auszustellen.
 (4) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz kann durch Verordnung Richtlinien über den Lehrplan und die Abhaltung der Lehrkurse gemäß Abs. 1 unter Bedachtnahme auf die zu vermittelnden Kenntnisse und auf einen geordneten, zweckmäßigen Kursbetrieb erlassen.
 
@@ -679,7 +679,7 @@ einzuziehen sowie die Landeshauptmänner und der Bundesminister für soziale Sic
 - 2. Lehr- und Unterrichtstätigkeit und
 - 3. Führungsaufgaben
 Kurse einzurichten. Diese Kurse haben je nach Ausbildungsinhalt unter der Leitung eines diplomierten Angehörigen der gehobenen medizinischtechnischen Dienste oder eines Arztes (einer Ärztin) zu stehen.
-(2) Die Kurse gemäß Abs. 1 bedürfen der Bewilligung des Landeshauptmannes. Die Bewilligung ist zu erteilen, wenn die Voraussetzungen für die Vermittlung der für die Erfüllung der in Abs. 1 genannten Aufgaben und Tätigkeiten gewährleistet sind. Eine Berufung gegen die Entscheidung des Landeshauptmannes ist unzulässig.
+(2) Die Kurse gemäß Abs. 1 bedürfen der Bewilligung des Landeshauptmannes. Die Bewilligung ist zu erteilen, wenn die Voraussetzungen für die Vermittlung der für die Erfüllung der in Abs. 1 genannten Aufgaben und Tätigkeiten gewährleistet sind.
 (3) Nach Abschluß eines Kurses gemäß Abs. 1 ist von einer durch den Landeshauptmann zu bestellenden Kommission eine Prüfung abzunehmen. Über die erfolgreich abgelegte Prüfung ist ein Zeugnis auszustellen.
 (4) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat durch Verordnung Richtlinien über den Lehrplan und die Abhaltung der Kurse unter Bedachtnahme auf einen geordneten und zweckmäßigen Kursbetrieb sowie über die Durchführung der Prüfung, die Wertung des Prüfungsergebnisses und über die Voraussetzungen, unter denen eine Prüfung wiederholt werden kann sowie über die Form und den Inhalt der auszustellenden Prüfungszeugnisse zu erlassen.
 (5) Der Bundesminister für Gesundheit und Konsumentenschutz hat durch Verordnung festzustellen, daß
@@ -711,6 +711,7 @@ Kurse einzurichten. Diese Kurse haben je nach Ausbildungsinhalt unter der Leitun
 § 34a. (1) Die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 7/2004 anhängigen Verfahren gemäß § 5 sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen.
 (2) Die zum Ablauf des 30. Juni 2008 anhängigen Verfahren gemäß § 6 sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen.
 (3) Ergänzungsausbildungen, die gemäß § 6 Abs. 6 in der Fassung vor der Novelle BGBl. I Nr. 57/2008 im Rahmen der Nostrifikation vorgeschrieben wurden, dürfen nach der vor diesem Zeitpunkt geltenden Rechtslage absolviert werden und sind bis spätestens 31. Dezember 2010 abzuschließen.
+(4) § 6b Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/2013 ist auf Bescheide anzuwenden, die nach dem 31. Dezember 2013 erlassen werden.
 
 ## § 34b
 <!-- {"label":"§ 34b","id":"NOR40155792","since":"2013-10-25"} -->
@@ -722,7 +723,7 @@ Kurse einzurichten. Diese Kurse haben je nach Ausbildungsinhalt unter der Leitun
 
 § 35. Mit der Vollziehung dieses Bundesgesetzes ist
 - 1. hinsichtlich § 3 Abs. 3 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2008 der (die) Bundesminister(in) für Wissenschaft und Forschung,
-- 2. im Übrigen der (die) Bundesminister(in) für Gesundheit, Familie und Jugend, hinsichtlich § 3 Abs. 4 bis 6 sowie §§ 6c bis 6e bei Durchführung der Eignungsprüfung an oder des Anpassungslehrgangs an oder in Verbindung mit einem Fachhochschul-Bachelorstudiengang im Einvernehmen mit dem (der) Bundesminister(in) für Wissenschaft und Forschung
+- 2. im Übrigen der (die) Bundesminister(in) für Gesundheit, Familie und Jugend, hinsichtlich § 3 Abs. 4 bis 6 sowie §§ 6c bis 6e im Einvernehmen mit dem (der) Bundesminister(in) für Wissenschaft und Forschung
 betraut.
 
 ## § 35a
@@ -733,9 +734,7 @@ betraut.
 - 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Verordnung (EG) Nr. 1137/2008 zur Anpassung einiger Rechtsakte, für die das Verfahren des Artikel 251 des Vertrags gilt, an den Beschluss 1999/468/EG des Rates in Bezug auf das Regelungsverfahren mit Kontrolle, ABl. Nr. L 311 vom 21.11.2008 S. 1;
 - 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, BGBl. III Nr. 134/2002, in der Fassung des Beschlusses Nr. 2/2011 des Gemischten Ausschusses EU-Schweiz vom 30. September 2011 über die Änderung von Anhang III (Gegenseitige Anerkennung von Berufsqualifikationen) dieses Abkommens (2011/702/EU), ABl. Nr. L 277 vom 22.10.2011 S. 20;
 - 3. die Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 04.04.2011 S. 45;
-- 4. die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004 S. 77, in der berichtigten Fassung, ABl. Nr. L 229 vom 29.06.2004 S. 35;
-- 5. die Richtlinie 2004/83/EG über Mindestnormen für die Anerkennung und den Status von Drittstaatsangehörigen oder Staatenlosen als Flüchtlinge oder als Personen, die anderweitig internationalen Schutz benötigen, und über den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 304 vom 30.09.2004 S. 12, in der berichtigten Fassung, ABl. Nr. L 204 vom 05.08.2005 S 24;
-- 6. die Richtlinie 2009/50/EG über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hochqualifizierten Beschäftigung, ABl. Nr. L 155 vom 18.06.2009 S. 17;
+(Anm.: Z 4 bis 6 aufgehoben durch BGBl. I Nr. 185/2013)
 in österreichisches Recht umgesetzt.
 
 ## § 35b
