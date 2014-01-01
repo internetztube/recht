@@ -2807,8 +2807,9 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 - c) in der Krankenversicherung der Rentner Bezieher einer Rente aus der Pensionsversicherung gemäß § 8 Abs. 1 Z. 1,
 - d) gemäß § 9 in die Krankenversicherung einbezogene Personen;
 - e) die nach § 4 Abs. 1 Z 11 pflichtversicherten Personen;
-(Anm.: lit. f aufgehoben durch BGBl. I Nr. 101/2007)
-- g) die nach § 8 Abs. 1 Z 1 lit. f Teilversicherten.
+- f) die nach § 8 Abs. 1 Z 1 lit. d Teilversicherten;
+- g) die nach § 8 Abs. 1 Z 1 lit. f Teilversicherten;
+- h) die nach § 8 Abs. 1 Z 5 Teilversicherten.
 (3) Nach Abs. 1 Anspruchsberechtigte, die Pflichtmitglieder der Tierärztekammern und die der Österreichischen Zahnärztekammer angehörenden Dentisten/Dentistinnen haben den Beginn der Arbeitsunfähigkeit infolge Krankheit dem Versicherungsträger innerhalb einer Woche zu melden. Die Meldung der Arbeitsunfähigkeit durch den behandelnden Arzt oder durch eine Krankenanstalt ist der Meldung durch den Anspruchsberechtigten gleichzuhalten.
 
 ## § 139
