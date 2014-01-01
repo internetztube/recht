@@ -19,6 +19,12 @@ language_status: "official"
 § 1. (1) Zur Besorgung der im § 2 angeführten Aufgaben wird ein Bundesamt für Soziales und Behindertenwesen (Bundessozialamt - BSB) mit Sitz in Wien errichtet. Das Bundessozialamt ist eine dem Bundesminister für soziale Sicherheit und Generationen unmittelbar nachgeordnete Dienstbehörde.
 (2) In der Landeshauptstadt eines jeden Bundeslandes ist eine Landesstelle einzurichten. Außenstellen können mit Zustimmung des Bundesministers für soziale Sicherheit und Generationen eingerichtet werden, soweit dies zur Erfüllung der Aufgaben zweckmäßig ist.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40139431","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+
+**Unmittelbare Bundesverwaltung**
+§ 1a. (Verfassungsbestimmung) Soweit durch Bundesgesetz eine Zuständigkeit des Bundesamtes für Soziales und Behindertenwesen vorgesehen ist, können diese Angelegenheiten in unmittelbarer Bundesverwaltung besorgt werden.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40066939","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
 
