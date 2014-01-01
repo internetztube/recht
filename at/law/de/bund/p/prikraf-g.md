@@ -229,16 +229,16 @@ language_status: "official"
 (5) Scheidet ein Mitglied (Ersatzmitglied) vor dem Ablauf der Amtsdauer, für die es bestellt wurde, aus, so ist für den Rest der Amtsdauer ein Mitglied (Ersatzmitglied) nach den Bestimmungen der Abs. 1 und 2 nachzubestellen. Endet das Amt als Mitglied (Ersatzmitglied) während eines bei der Schiedskommission anhängigen Verfahrens, so ist dieses von neuem durchzuführen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40059188","since":"2005-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR40150414","since":"2014-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **Verfahrensbestimmungen**
-§ 21. (1) Auf das Verfahren vor der Schiedskommission ist das Allgemeine Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51 anzuwenden.
+§ 21. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 81/2013)
 (2) Wird ein Verfahren vor der Schiedskommission anhängig gemacht, so sind von den jeweiligen Streitparteien je eine/ein Vertreterin/Vertreter für dieses Verfahren zu nominieren. Diese Vertreter sind den Mitgliedern gemäß § 20 Abs. 1 gleichgestellt.
 (3) Die Mitglieder der Schiedskommission sind zu den Sitzungen unter Bekanntgabe der Tagesordnung unter Anschluss der Anträge rechtzeitig einzuberufen. Die Einberufung hat schriftlich und unter Nachweis der Zustellung zu erfolgen.
 (4) Die Schiedskommission ist beschlussfähig, wenn die Einberufung aller Mitglieder der Schiedskommission ordnungsgemäß erfolgt ist und jedenfalls die/der Vorsitzende und mindestens drei weitere Mitglieder anwesend sind.
 (5) Die Beschlüsse der Schiedskommission werden mit einfacher Stimmenmehrheit gefasst. Die/Der Vorsitzende gibt ihre/seine Stimme als letzte/r ab; bei Stimmengleichheit entscheidet ihre/seine Stimme. Stimmenthaltung ist unzulässig.
 (6) Die Entscheidung und ihre wesentliche Begründung sind tunlichst nach Ende der Verhandlung mündlich zu verkünden. Überdies ist den Parteien eine schriftliche Ausfertigung zuzustellen. Kann der Bescheid nicht mündlich verkündet werden, so ist er der schriftlichen Ausfertigung vorzubehalten, die innerhalb von vier Wochen nach dem Ende der Verhandlung erfolgen soll.
-(7) Die Entscheidungen der Schiedskommission unterliegen weder der Aufhebung noch der Abänderung im Verwaltungsweg.
+(7) Gegen Entscheidungen der Schiedskommission kann Beschwerde an das Bundesverwaltungsgericht erhoben werden.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40059189","since":"2005-01-01"} -->
