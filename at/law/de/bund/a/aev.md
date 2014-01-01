@@ -56,11 +56,11 @@ language_status: "official"
 - 4. das Gericht, die Geschäftszahl der Eingabe, die Bezeichnung der Rechtssache und, soweit eine solche vorhanden ist, die Bemessungsgrundlage für die Gerichtsgebühren.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40147999","since":"2013-02-01","amended_by":"BGBl. II Nr. 56/2013"} -->
+<!-- {"label":"§ 13","id":"NOR40160020","since":"2014-01-01","amended_by":"BGBl. II Nr. 469/2013"} -->
 
 **Einbringung von Gebühren**
 § 13. (1) Wenn die Gerichtsgebühren nicht oder nicht vollständig abgebucht und eingezogen werden konnten, hat die BAWAG P.S.K. Bank für Arbeit und Wirtschaft und Österreichische Postsparkasse Aktiengesellschaft hievon die Buchhaltungsagentur des Bundes unter Rückbelastung eines Justizkontos (§ 1) zu verständigen; die Buchhaltungsagentur des Bundes hat dies dem Gericht mitzuteilen, bei dem die Gebührenpflicht begründet wurde.
-(2) Liegt die Ursache der unterbliebenen oder unvollständigen Gebührenentrichtung durch Abbuchung und Einziehung im Bereich des Gerichts, etwa in einem Versehen des Kostenbeamten, so hat dieser nochmals einen Gebühreneinzug zu veranlassen. In den übrigen Fällen unterbliebener oder unvollständiger Gebührenentrichtung hat der Kostenbeamte des Gerichts unter Bedachtnahme auf § 31 GGG einen Zahlungsauftrag zu erlassen.
+(2) Liegt die Ursache der unterbliebenen oder unvollständigen Gebührenentrichtung durch Abbuchung und Einziehung im Bereich der Vorschreibungsbehörde (§ 6 GEG, § 209 Abs. 1 Geo.), so hat diese nochmals einen Gebühreneinzug zu veranlassen. In den übrigen Fällen unterbliebener oder unvollständiger Gebührenentrichtung hat die Vorschreibungsbehörde unter Bedachtnahme auf § 31 GGG einen Zahlungsauftrag zu erlassen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12034871","since":"1989-12-16"} -->
