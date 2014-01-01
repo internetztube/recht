@@ -25,13 +25,13 @@ language_status: "official"
 - 2. mit außergewöhnlichen wirtschaftlichen Auswirkungen verbunden wäre, etwa wenn die Entrichtung der Abgabenschuldigkeit trotz zumutbarer Sorgfalt nur durch Vermögensveräußerung möglich wäre und dies einer Verschleuderung gleichkäme.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40072920","since":"2005-12-21"} -->
+<!-- {"label":"§ 3","id":"NOR40159088","since":"2014-01-01","amended_by":"BGBl. II Nr. 449/2013"} -->
 
 § 3. Eine sachliche Unbilligkeit liegt bei der Einhebung von Abgaben insbesondere vor, soweit die Geltendmachung des Abgabenanspruches
 - 1. von Rechtsauslegungen des Verfassungsgerichtshofes oder des Verwaltungsgerichtshofes abweicht, wenn im Vertrauen auf die betreffende Rechtsprechung für die Verwirklichung des die Abgabepflicht auslösenden Sachverhaltes bedeutsame Maßnahmen gesetzt wurden;
 - 2. in Widerspruch zu nicht offensichtlich unrichtigen Rechtsauslegungen steht, die
-  - a) dem Abgabepflichtigen gegenüber von der für ihn zuständigen Abgabenbehörde erster Instanz geäußert oder
-  - b) vom Bundesministerium für Finanzen im Amtsblatt der österreichischen Finanzverwaltung veröffentlicht
+  - a) dem Abgabepflichtigen gegenüber von der für ihn zuständigen Abgabenbehörde geäußert oder
+  - b) vom Bundesministerium für Finanzen im Amtsblatt der österreichischen Finanzverwaltung oder im Internet als Amtliche Veröffentlichung in der Findok veröffentlicht
 wurden, wenn im Vertrauen auf die betreffende Äußerung bzw. Veröffentlichung für die Verwirklichung des die Abgabepflicht auslösenden Sachverhaltes bedeutsame Maßnahmen gesetzt wurden;
 - 3. zu einer internationalen Doppelbesteuerung führt, deren Beseitigung ungeachtet einer Einigung in einem Verständigungsverfahren die Verjährung oder das Fehlen eines Verfahrenstitels entgegensteht.
 
