@@ -34,13 +34,15 @@ im Zeitpunkt der Zuwendung einen Wohnsitz, den gewöhnlichen Aufenthalt, den Sit
 - 5. Zuwendungen von Grundstücken im Sinne des § 2 des Grunderwerbsteuergesetzes 1987.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40133328","since":"2012-01-01","amended_by":"BGBl. I Nr. 112/2011"} -->
+<!-- {"label":"§ 2","id":"NOR40148819","since":"2014-01-01","amended_by":"BGBl. I Nr. 62/2013"} -->
 
 § 2. (1) Die Steuer beträgt 2,5 vH der Zuwendungen. Davon abweichend beträgt die Steuer 25 vH bei Zuwendungen, wenn
 - a) die Stiftung oder vergleichbare Vermögensmasse nicht mit einer Privatstiftung nach dem Privatstiftungsgesetz oder mit einer unter § 5 Z 6 des Körperschaftsteuergesetzes 1988 fallenden Stiftung vergleichbar ist oder
 - b) sämtliche Dokumente in der jeweils geltenden Fassung, die die innere Organisation der Stiftung oder vergleichbaren Vermögensmasse, die Vermögensverwaltung oder die Vermögensverwendung betreffen (wie insbesondere Stiftungsurkunde, Stiftungszusatzurkunden und damit vergleichbare Unterlagen), nicht spätestens im Zeitpunkt der Fälligkeit der Stiftungseingangssteuer dem zuständigen Finanzamt offen gelegt worden sind oder
-- c) mit dem Ansässigkeitsstaat der Stiftung oder vergleichbaren Vermögensmasse keine umfassende Amts- und Vollstreckungshilfe besteht.
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 112/2011)
+- c) die Stiftung oder vergleichbare Vermögensmasse nicht einer dem § 5 des Privatstiftungsgesetzes entsprechenden gesetzlichen Verpflichtung unterliegt, die Begünstigten mitzuteilen oder
+- d) die Stiftung oder vergleichbare Vermögensmasse nicht unter Vorlage der Stiftungsurkunde (Statut) in das Firmenbuch oder ein vergleichbares ausländisches öffentliches Register eingetragen ist oder
+- e) mit dem Ansässigkeitsstaat der Stiftung oder vergleichbaren Vermögensmasse keine umfassende Amts- und Vollstreckungshilfe besteht.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 112/2011)
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40133329","since":"2012-01-01","amended_by":"BGBl. I Nr. 112/2011"} -->
