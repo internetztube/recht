@@ -33,7 +33,7 @@ language_status: "official"
 - 2. der Elternteil mit diesem Kind im gemeinsamen Haushalt lebt,
 - 3. der Gesamtbetrag der maßgeblichen Einkünfte (§ 8 Abs. 1) des Elternteiles im Kalenderjahr den absoluten Grenzbetrag von 16.200 € oder den höheren individuellen Grenzbetrag nach § 8b nicht übersteigt,
 - 4. der Elternteil und das Kind den Mittelpunkt der Lebensinteressen im Bundesgebiet haben und
-- 5. der Elternteil und das Kind sich nach §§ 8 und 9 des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, rechtmäßig in Österreich aufhalten, es sei denn, es handelt sich
+- 5. der Elternteil und das Kind sich nach §§ 8 und 9 des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, oder nach § 54 des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100/2005 idF BGBl. I Nr. 87/2012, rechtmäßig in Österreich aufhalten, es sei denn, es handelt sich
   - a) um österreichische Staatsbürger oder
   - b) Personen, denen Asyl nach dem Asylgesetz 2005 (AsylG 2005), BGBl. I Nr. 100, gewährt wurde, oder
   - c) Personen, denen der Status des subsidiär Schutzberechtigten nach dem Asylgesetz 2005 zuerkannt wurde und die keine Leistungen aus der Grundversorgung erhalten und unselbständig oder selbständig erwerbstätig sind.
