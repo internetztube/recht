@@ -13,9 +13,9 @@ language_status: "official"
 # Vorläufige-Sicherheiten-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40002712","since":"1999-12-31"} -->
+<!-- {"label":"§ 1","id":"NOR40158710","since":"2014-01-01","amended_by":"BGBl. II Nr. 402/2013"} -->
 
-§ 1. Bei Einhebung einer vorläufigen Sicherheit (§ 37a Abs. 1 und 2 VStG) und bei Beschlagnahme verwertbarer Sachen (§ 37a Abs. 3 VStG) ist das Formular 22 der Verwaltungsformularverordnung, BGBl. II Nr. 508/1999, in der jeweils geltenden Fassung, zu verwenden.
+§ 1. Bei Einhebung einer vorläufigen Sicherheit (§ 37a Abs. 1 und 2 VStG) und bei Beschlagnahme verwertbarer Sachen (§ 37a Abs. 3 VStG) ist das Formular 26 der Verwaltungsformularverordnung – VwFormV, BGBl. II Nr. 400/2013, in der jeweils geltenden Fassung, zu verwenden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40002713","since":"1999-12-31"} -->
