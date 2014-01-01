@@ -84,6 +84,30 @@ den österreichischen Vertretungsbehörden.
 **Revision**
 § 8. Gegen Erkenntnisse oder Beschlüsse des Bundesverwaltungsgerichtes über Beschwerden gegen Bescheide des Bundesamtes steht dem Bundesminister für Inneres das Recht zu, beim Verwaltungsgerichtshof nach Zustellung des Erkenntnisses an das Bundesamt Revision zu erheben.
 
+## § 9
+<!-- {"label":"§ 9","id":"NOR40154397","since":"2014-01-01","amended_by":"BGBl. I Nr. 144/2013"} -->
+
+**3. Hauptstück**
+**Allgemeine Verfahrensbestimmungen**
+**Schutz des Privat- und Familienlebens**
+§ 9. (1) Wird durch eine Rückkehrentscheidung gemäß § 52 FPG, eine Anordnung zur Außerlandesbringung gemäß § 61 FPG, eine Ausweisung gemäß § 66 FPG oder ein Aufenthaltsverbot gemäß § 67 FPG in das Privat- oder Familienleben des Fremden eingegriffen, so ist die Erlassung der Entscheidung zulässig, wenn dies zur Erreichung der im Art. 8 Abs. 2 EMRK genannten Ziele dringend geboten ist.
+(2) Bei der Beurteilung des Privat- und Familienlebens im Sinne des Art. 8 EMRK sind insbesondere zu berücksichtigen:
+- 1. die Art und Dauer des bisherigen Aufenthaltes und die Frage, ob der bisherige Aufenthalt des Fremden rechtswidrig war,
+- 2. das tatsächliche Bestehen eines Familienlebens,
+- 3. die Schutzwürdigkeit des Privatlebens,
+- 4. der Grad der Integration,
+- 5. die Bindungen zum Heimatstaat des Fremden,
+- 6. die strafgerichtliche Unbescholtenheit,
+- 7. Verstöße gegen die öffentliche Ordnung, insbesondere im Bereich des Asyl-, Fremdenpolizei- und Einwanderungsrechts,
+- 8. die Frage, ob das Privat- und Familienleben des Fremden in einem Zeitpunkt entstand, in dem sich die Beteiligten ihres unsicheren Aufenthaltsstatus bewusst waren,
+- 9. die Frage, ob die Dauer des bisherigen Aufenthaltes des Fremden in den Behörden zurechenbaren überlangen Verzögerungen begründet ist.
+(3) Über die Zulässigkeit der Rückkehrentscheidung gemäß § 52 FPG ist jedenfalls begründet, insbesondere im Hinblick darauf, ob diese gemäß Abs. 1 auf Dauer unzulässig ist, abzusprechen. Die Unzulässigkeit einer Rückkehrentscheidung gemäß § 52 FPG ist nur dann auf Dauer, wenn die ansonsten drohende Verletzung des Privat- und Familienlebens auf Umständen beruht, die ihrem Wesen nach nicht bloß vorübergehend sind. Dies ist insbesondere dann der Fall, wenn die Rückkehrentscheidung gemäß § 52 FPG schon allein auf Grund des Privat- und Familienlebens im Hinblick auf österreichische Staatsbürger oder Personen, die über ein unionsrechtliches Aufenthaltsrecht oder ein unbefristetes Niederlassungsrecht (§§ 45 und 48 oder §§ 51 ff Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005) verfügen, unzulässig wäre.
+(4) Gegen einen Drittstaatsangehörigen, der sich auf Grund eines Aufenthaltstitels rechtmäßig im Bundesgebiet aufhält, darf eine Rückkehrentscheidung gemäß §§ 52 Abs. 4 iVm 53 Abs. 1a FPG nicht erlassen werden, wenn
+- 1. ihm vor Verwirklichung des maßgeblichen Sachverhaltes die Staatsbürgerschaft gemäß § 10 Abs. 1 des Staatsbürgerschaftsgesetzes 1985 (StbG), BGBl. Nr. 311, verliehen hätte werden können, oder
+- 2. er von klein auf im Inland aufgewachsen und hier langjährig rechtmäßig niedergelassen ist.
+(5) Gegen einen Drittstaatsangehörigen, der vor Verwirklichung des maßgeblichen Sachverhaltes bereits fünf Jahre, aber noch nicht acht Jahre ununterbrochen und rechtmäßig im Bundesgebiet niedergelassen war, darf mangels eigener Mittel zu seinem Unterhalt, mangels ausreichenden Krankenversicherungsschutzes, mangels eigener Unterkunft oder wegen der Möglichkeit der finanziellen Belastung einer Gebietskörperschaft eine Rückkehrentscheidung gemäß §§ 52 Abs. 4 iVm 53 FPG nicht erlassen werden. Dies gilt allerdings nur, wenn der Drittstaatsangehörige glaubhaft macht, die Mittel zu seinem Unterhalt und seinen Krankenversicherungsschutz durch Einsatz eigener Kräfte zu sichern oder eine andere eigene Unterkunft beizubringen, und dies nicht aussichtslos scheint.
+(6) Gegen einen Drittstaatsangehörigen, der vor Verwirklichung des maßgeblichen Sachverhaltes bereits acht Jahre ununterbrochen und rechtmäßig im Bundesgebiet niedergelassen war, darf eine Rückkehrentscheidung gemäß § 52 Abs. 4 FPG nur mehr erlassen werden, wenn die Voraussetzungen gemäß § 53 Abs. 3 FPG vorliegen. § 73 Strafgesetzbuch (StGB), BGBl. Nr. 60/1974 gilt.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40141924","since":"2014-01-01"} -->
 
@@ -245,6 +269,19 @@ Dabei ist vor allem auf das Bestehen oder Fehlen von staatlicher Verfolgung, Sch
 § 22. (1) Eine Entscheidung des Bundesamtes, mit der der faktische Abschiebeschutz eines Fremden aufgehoben wurde (§ 12a Abs. 2 AsylG 2005), ist vom Bundesverwaltungsgericht unverzüglich einer Überprüfung zu unterziehen. Das Verfahren ist ohne Abhaltung einer mündlichen Verhandlung zu entscheiden. § 20 gilt sinngemäß. § 28 Abs. 3 2. Satz VwGVG ist nicht anzuwenden.
 (2) Die Aufhebung des Abschiebeschutzes gemäß § 12a Abs. 2 AsylG 2005 und eine aufrechte Rückkehrentscheidung gemäß § 52 FPG oder eine Ausweisung gemäß § 66 FPG sind mit der Erlassung der Entscheidung gemäß § 12a Abs. 2 AsylG 2005 durchsetzbar. Mit der Durchführung der die Rückkehrentscheidung oder Ausweisung umsetzenden Abschiebung gemäß § 46 FPG ist bis zum Ablauf des dritten Arbeitstages ab Einlangen der gemäß § 22 Abs. 10 AsylG 2005 zu übermittelnden Verwaltungsakten bei der zuständigen Gerichtsabteilung des Bundesverwaltungsgerichtes zuzuwarten. Das Bundesverwaltungsgericht hat das Bundesamt unverzüglich vom Einlangen der Verwaltungsakten bei der zuständigen Gerichtsabteilung und von der im Rahmen der Überprüfung gemäß Abs. 1 getroffenen Entscheidung über die Rechtmäßigkeit der Aufhebung des Abschiebeschutzes zu verständigen.
 (3) Über die Rechtmäßigkeit der Aufhebung des Abschiebeschutzes im Rahmen der Überprüfung gemäß Abs. 1 hat das Bundesverwaltungsgericht binnen acht Wochen zu entscheiden.
+
+## § 22a
+<!-- {"label":"§ 22a","id":"NOR40154398","since":"2014-01-01","amended_by":"BGBl. I Nr. 144/2013"} -->
+
+**Rechtsschutz bei Festnahme, Anhaltung und Schubhaft**
+§ 22a. (1) Der Fremde hat das Recht, das Bundesverwaltungsgericht mit der Behauptung der Rechtswidrigkeit des Schubhaftbescheides, der Festnahme oder der Anhaltung anzurufen, wenn
+- 1. er nach diesem Bundesgesetz festgenommen worden ist,
+- 2. er unter Berufung auf dieses Bundesgesetz angehalten wird oder wurde, oder
+- 3. gegen ihn Schubhaft gemäß dem 8. Hauptstück des FPG angeordnet wurde.
+(2) Die Entscheidung des Bundesverwaltungsgerichtes über die Fortsetzung der Schubhaft hat binnen einer Woche zu ergehen, es sei denn, die Anhaltung des Fremden hätte vorher geendet.
+(3) Sofern die Anhaltung noch andauert, hat das Bundesverwaltungsgericht jedenfalls festzustellen, ob zum Zeitpunkt seiner Entscheidung die für die Fortsetzung der Schubhaft maßgeblichen Voraussetzungen vorliegen.
+(4) Soll ein Fremder länger als vier Monate durchgehend in Schubhaft angehalten werden, so ist die Verhältnismäßigkeit der Anhaltung nach dem Tag, an dem das vierte Monat überschritten wurde, und danach alle vier Wochen vom Bundesverwaltungsgericht zu überprüfen. Das Bundesamt hat die Verwaltungsakten so rechtzeitig vorzulegen, dass dem Bundesverwaltungsgericht eine Woche zur Entscheidung vor den gegenständlichen Terminen bleibt. Mit Vorlage der Verwaltungsakten gilt die Beschwerde als für den in Schubhaft befindlichen Fremden eingebracht. Das Bundesamt hat darzulegen, warum die Aufrechterhaltung der Schubhaft notwendig und verhältnismäßig ist. Das Bundesverwaltungsgericht hat jedenfalls festzustellen, ob zum Zeitpunkt seiner Entscheidung die für die Fortsetzung der Schubhaft maßgeblichen Voraussetzungen vorliegen und ob die Aufrechterhaltung der Schubhaft verhältnismäßig ist. Diese Überprüfung hat zu entfallen, soweit eine Beschwerde gemäß Abs. 1 bereits eingebracht wurde.
+(5) Gegen die Anordnung der Schubhaft ist eine Vorstellung nicht zulässig.
 
 ## § 22b
 <!-- {"label":"§ 22b","id":"NOR40148953","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
@@ -623,6 +660,16 @@ Abgenommene Karten sind dem Bundesamt vorzulegen.
 
 **Verweisungen**
 § 55. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR40154399","since":"2014-01-01","amended_by":"BGBl. I Nr. 144/2013"} -->
+
+**Inkrafttreten**
+§ 56. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2014 in Kraft.
+(2) Verordnungen oder Regierungsübereinkommen aufgrund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen oder abgeschlossen werden; sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft treten.
+(3) Die §§ 7, 8, 13 Abs. 6, 15, die Überschrift des 5. Hauptstückes und die §§ 16 bis 22b samt Überschriften, §§ 26 Abs. 1 letzter Satz, 27 Abs. 1 Z 12 und § 58 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2013 treten mit 1. Jänner 2014 in Kraft. Die Überschrift des 5. Hauptstückes in der Fassung vor dem BGBl. I Nr. 68/2013 tritt mit Ablauf des 31. Dezember 2013 außer Kraft.
+(4) Die Anordnungen des Bundesgesetzes BGBl. I Nr. 68/2013 sind so zu verstehen, dass sie sich auf jene Fassung dieses Bundesgesetzes beziehen, die es durch das Fremdenbehördenneustrukturierungsgesetz – FNG, BGBl. I Nr. 87/2012, erhalten würde.
+(5) Die §§ 9 Abs. 5 und 22a Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2013 treten mit 1. Jänner 2014 in Kraft. Die Anordnungen des Bundesgesetzes BGBl. I Nr. 144/2013 sind so zu verstehen, dass sie sich auf jene Fassung dieses Bundesgesetzes beziehen, die es durch das FNG-Anpassungsgesetz, BGBl. I Nr. 68/2013, erhalten würde.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40141971","since":"2014-01-01"} -->
