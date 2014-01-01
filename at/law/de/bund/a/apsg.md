@@ -222,14 +222,14 @@ stehen.
 (2) Unbeschadet der in § 15 angeführten Entlassungsgründe kann das Gericht die Zustimmung zur Entlassung erteilen, wenn sich nachträglich herausstellt, daß der Vertragsbedienstete die Aufnahme in das Dienstverhältnis durch unwahre Angaben, ungültige Urkunden oder durch Verschweigen von Umständen erschlichen hat, die seine Aufnahme nach den Bestimmungen des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, ausgeschlossen hätte.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40047450","since":"2004-01-01","amended_by":"BGBl. I Nr. 137/2003"} -->
+<!-- {"label":"§ 24","id":"NOR40149435","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **ABSCHNITT IV**
 **Sonderbestimmungen für Arbeitnehmer im Sinne des Landarbeitsgesetzes 1984**
 § 24. (1) Die §§ 6 Abs. 2, 11 Abs. 2, 12, 14, 15 und 16 gelten sinngemäß mit der Maßgabe, daß jeweils anstelle des Gerichts die gemäß § 226 des Landarbeitsgesetzes 1984 vorgesehenen Einigungskommissionen zuständig sind.
-(2) Gegen die Entscheidung der Einigungskommissionen nach §§ 6 Abs. 2, 14 und 15 ist keine Berufung zulässig. Dem Dienstnehmer kommt im Verfahren Parteistellung zu.
-(3) § 12 Abs. 7 gilt mit der Maßgabe, dass anstelle des Zitates “§§ 105 bis 107 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974”, das Zitat “§§ 210 bis 212 des Landarbeitsgesetzes 1984”, anstelle des Zitates “§§ 120 bis 122 des Arbeitsverfassungsgesetzes” das Zitat “§§ 223 bis 225 des Landarbeitsgesetzes 1984”, anstelle des Zitates “§§ 10 und 12 des Mutterschutzgesetzes 1979, BGBl. Nr. 221” das Zitat “§§ 102 und 103 des Landarbeitsgesetzes 1984” und anstelle des Zitates “§ 7 des Väter-Karenzgesetzes, BGBl. Nr. 651/1989” das Zitat “§ 26f des Landarbeitsgesetzes 1984” treten.
-(4) § 6 Abs. 1 Z 2 gilt mit der Maßgabe, daß anstelle des Zitates “§ 18 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969” “§ 125 Abs. 7 des Landarbeitsgesetzes 1984” tritt.
+(2) In Verfahren nach den §§ 6 Abs. 2, 14 und 15 kommt dem Dienstnehmer Parteistellung zu.
+(3) § 12 Abs. 7 gilt mit der Maßgabe, dass anstelle des Zitates „§§ 105 bis 107 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974“, das Zitat „§§ 210 bis 212 des Landarbeitsgesetzes 1984“, anstelle des Zitates „§§ 120 bis 122 des Arbeitsverfassungsgesetzes“ das Zitat „§§ 223 bis 225 des Landarbeitsgesetzes 1984“, anstelle des Zitates „§§ 10 und 12 des Mutterschutzgesetzes 1979, BGBl. Nr. 221“ das Zitat „§§ 102 und 103 des Landarbeitsgesetzes 1984“ und anstelle des Zitates „§ 7 des Väter-Karenzgesetzes, BGBl. Nr. 651/1989“ das Zitat „§ 26f des Landarbeitsgesetzes 1984“ treten.
+(4) § 6 Abs. 1 Z 2 gilt mit der Maßgabe, daß anstelle des Zitates „§ 18 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969“ „§ 125 Abs. 7 des Landarbeitsgesetzes 1984“ tritt.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12105912","since":"1992-01-01"} -->
