@@ -773,20 +773,6 @@ Unbeschadet eigener Unterhaltsmittel hat der Zusammenführende jedenfalls auch e
 - 3. wegen zwingender Erteilungshindernisse gemäß § 11 Abs. 1 abzuweisen ist.
 Erwächst die negative Entscheidung der regionalen Geschäftsstelle des Arbeitsmarktservice über die Zulassung im Fall des § 20e Abs. 1 Z 1 AuslBG in Rechtskraft, ist das Verfahren ohne Weiteres einzustellen.
 
-## § 48
-<!-- {"label":"§ 48","id":"NOR40067979","since":"2006-01-01"} -->
-
-**Aufenthaltstitel „Daueraufenthalt – Familienangehöriger”**
-§ 48. (1) Familienangehörigen von Zusammenführenden im Sinne des § 47 Abs. 1, die bereits fünf Jahre ununterbrochen zur Niederlassung berechtigt waren, ist ein Aufenthaltstitel „Daueraufenthalt – Familienangehöriger” zu erteilen, wenn sie
-- 1. die Voraussetzungen des 1. Teiles erfüllen,
-- 2. das Modul 2 der Integrationsvereinbarung (§ 14b) erfüllt haben und
-- 3. im Fall des Ehegatten oder eingetragenen Partners seit mindestens zwei Jahren mit dem Zusammenführenden in aufrechter Ehe oder eingetragener Partnerschaft leben.
-(2) Zur Niederlassung berechtigten Drittstaatsangehörigen ist die Zeit eines unmittelbar vorangehenden rechtmäßigen Aufenthalts im Bundesgebiet auf Grund einer Aufenthaltsbewilligung (§ 8 Abs. 1 Z 10) oder einer Aufenthaltsberechtigung als subsidiär Schutzberechtigter (§ 8 Abs. 4 AsylG 2005) zur Hälfte auf die Fünfjahresfrist gemäß Abs. 1 anzurechnen.
-(3) Hinsichtlich der Durchbrechung der Fünfjahresfrist gemäß Abs. 1 gilt § 45 Abs. 4, 6 und 7.
-(4) Liegt ein Fall des § 41a Abs. 6 vor, verkürzt sich die Fünfjahresfrist gemäß Abs. 1 auf 30 Monate.
-(5) Im Bundesgebiet aufhältigen Drittstaatsangehörigen gemäß Abs. 1 ist auf Antrag ohne weiteres ein Aufenthaltstitel „Daueraufenthalt – Familienangehöriger“ zu erteilen, wenn ein Fall des § 59 Abs. 2 StbG vorliegt und sie in den letzten fünf Jahren zur Niederlassung berechtigt waren.
-(6) Abs. 1 gilt auch für Familienangehörige von Zusammenführenden im Sinne des § 47 Abs. 1, denen in den letzten fünf Jahren ununterbrochen das unionsrechtliche Aufenthaltsrecht zugekommen ist, eine Aufenthaltsbeendigung trotz Verlusts dieses Aufenthaltsrechts jedoch unterblieben ist.
-
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40149043","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
 
@@ -984,10 +970,10 @@ Für den Erwerb des Rechts nach den Z 1 und 2 gelten die Zeiten der Erwerbstäti
 <!-- {"label":"§ 61","id":"NOR40149047","since":"2014-01-01"} -->
 
 **Künstler**
-§ 61. Drittstaatsangehörigen kann eine Aufenthaltsbewilligung als Künstler ausgestellt werden, wenn
-- 1. deren Tätigkeit überwiegend durch Aufgaben der künstlerischen Gestaltung bestimmt ist, sofern ihr Unterhalt durch das Einkommen gedeckt wird, das sie aus ihrer künstlerischen Tätigkeit beziehen; eine Haftungserklärung ist zulässig;
-- 2. sie die Voraussetzungen des 1. Teiles erfüllen und
-- 3. im Fall der Unselbständigkeit eine Sicherungsbescheinigung oder eine Beschäftigungsbewilligung als Künstler nach dem Ausländerbeschäftigungsgesetz vorliegt.
+§ 61. (1) Drittstaatsangehörigen kann eine Aufenthaltsbewilligung als Künstler ausgestellt werden, wenn sie die Voraussetzungen des 1. Teiles erfüllen; eine Haftungserklärung ist zulässig; und
+- 1. im Fall der Unselbständigkeit eine schriftliche Mitteilung der regionalen Geschäftsstelle des Arbeitsmarktservice gemäß § 20d Abs. 1 Z 6 AuslBG vorliegt oder
+- 2. im Fall der Selbständigkeit, deren Tätigkeit überwiegend durch Aufgaben der künstlerischen Gestaltung bestimmt ist, sofern ihr Unterhalt durch das Einkommen gedeckt wird, das sie aus ihrer künstlerischen Tätigkeit beziehen.
+(2) § 47 Abs. 5 gilt sinngemäß.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40149048","since":"2013-04-18","amended_by":"BGBl. I Nr. 68/2013"} -->
