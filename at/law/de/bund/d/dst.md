@@ -62,7 +62,7 @@ language_status: "official"
 (3) Ist ein gemeinsamer Disziplinarrat errichtet, so sind die Beitragsleistungen der beteiligten Rechtsanwaltskammern zu den Kosten des Disziplinarrats, sofern zwischen ihnen nichts anderes vereinbart wird, nach dem Verhältnis der Anzahl der in die Liste dieser Kammern eingetragenen Rechtsanwälte zu bestimmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40154430","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
+<!-- {"label":"§ 7","id":"NOR40155536","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 § 7. (1) In der Vollversammlung werden
 - 1. der Präsident, der Kammeranwalt und dessen Stellvertreter durch alle Kammermitglieder,
@@ -72,7 +72,7 @@ gewählt (§ 24 RAO), wobei die Amtsdauer bei den in Z 1 und 2 genannten Funktio
 (2) Ein Rechtsanwalt oder Rechtsanwaltsanwärter, gegen den rechtskräftig eine Disziplinarstrafe verhängt worden ist, kann vor deren Tilgung nicht zu einem der im Abs. 1 genannten Ämter gewählt werden.
 (3) Ein Mitglied des Ausschusses darf nicht zugleich Mitglied des Disziplinarrats sein.
 (4) Der Disziplinarrat hat aus seiner Mitte einen, bei 21 Mitgliedern zwei und bei 35 Mitgliedern vier Vizepräsidenten aus dem Kreis der Rechtsanwälte zu wählen.
-(5) Das Ergebnis der Wahlen ist binnen einem Monat dem Präsidenten der Obersten Berufungs- und Disziplinarkommission mitzuteilen und im Internet auf der Website der Rechtsanwaltskammer unverzüglich und allgemein zugänglich zu veröffentlichen.
+(5) Das Ergebnis der Wahlen ist im Internet auf der Website der Rechtsanwaltskammer unverzüglich und allgemein zugänglich zu veröffentlichen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12035249","since":"1991-01-01"} -->
@@ -175,11 +175,11 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 (7) Einstweilige Maßnahmen sind bei der Verhängung von Disziplinarstrafen angemessen zu berücksichtigen. Die Zeit, während der die Ausübung der Rechtsanwaltschaft vorläufig untersagt war, ist auf die Disziplinarstrafe der Untersagung der Ausübung der Rechtsanwaltschaft, die Zeit, während der die Aufnahme von Rechtsanwaltsanwärtern zur praktischen Verwendung vorläufig verboten war, auf das mit einer Disziplinarstrafe verbundene Verbot der Aufnahme von Rechtsanwaltsanwärtern anzurechnen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12035261","since":"1991-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40152989","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **Fünfter Abschnitt**
 **Verfahren vor dem Disziplinarrat**
-§ 20. (1) Zur Ausübung der Disziplinargewalt ist der Disziplinarrat derjenigen Rechtsanwaltskammer zuständig, bei der der Beschuldigte in dem Zeitpunkt, in dem der Kammeranwalt vom Verdacht des Disziplinarvergehens Kenntnis erlangt (§ 22 Abs. 1), in die Liste der Rechtsanwälte oder Rechtsanwaltsanwärter eingetragen ist. Über Zuständigkeitsstreitigkeiten entscheidet die Oberste Berufungs- und Disziplinarkommission ohne mündliche Verhandlung.
+§ 20. (1) Zur Ausübung der Disziplinargewalt ist der Disziplinarrat derjenigen Rechtsanwaltskammer zuständig, bei der der Beschuldigte in dem Zeitpunkt, in dem der Kammeranwalt vom Verdacht des Disziplinarvergehens Kenntnis erlangt (§ 22 Abs. 1), in die Liste der Rechtsanwälte oder Rechtsanwaltsanwärter eingetragen ist. Über Zuständigkeitsstreitigkeiten entscheidet der Oberste Gerichtshof ohne mündliche Verhandlung.
 (2) Der Disziplinarrat schreitet auf Antrag des Kammeranwalts ein und führt sodann das Verfahren von Amts wegen; er fällt seine Entscheidungen nach Anhörung des Kammeranwalts.
 (3) Der Disziplinarrat und der Kammeranwalt haben die zugunsten und zu Lasten eines Beschuldigten sprechenden Umstände mit gleicher Sorgfalt zu berücksichtigen.
 
@@ -210,16 +210,16 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 (2) Der Disziplinarrat und die Gerichte sowie die Verwaltungsbehörden sind zur wechselseitigen Hilfeleistung im Rahmen ihres gesetzmäßigen Wirkungsbereichs verpflichtet.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12040928","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+<!-- {"label":"§ 25","id":"NOR40152990","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
-§ 25. (1) Die Durchführung des Disziplinarverfahrens kann wegen Befangenheit der Mitglieder des Disziplinarrats oder aus anderen wichtigen Gründen auf Antrag des Beschuldigten, des Kammeranwalts oder des Disziplinarrats selbst einem anderen Disziplinarrat übertragen werden. Über den Antrag entscheidet die Oberste Berufungs- und Disziplinarkommission ohne mündliche Verhandlung.
+§ 25. (1) Die Durchführung des Disziplinarverfahrens kann wegen Befangenheit der Mitglieder des Disziplinarrats oder aus anderen wichtigen Gründen auf Antrag des Beschuldigten, des Kammeranwalts oder des Disziplinarrats selbst einem anderen Disziplinarrat übertragen werden. Über den Antrag entscheidet der Oberste Gerichtshof ohne mündliche Verhandlung.
 (2) Der Beschuldigte und der Kammeranwalt müssen einen solchen Antrag spätestens vier Wochen nach Zustellung des Einleitungsbeschlusses beim Disziplinarrat einbringen. Wird im Antrag jedoch glaubhaft gemacht, daß die Tatsachen, auf die der Antrag gestützt wird, erst nach Ablauf dieser Frist eingetreten oder dem Antragsteller bekannt geworden sind, so kann der Antrag auch noch nachher, spätestens jedoch innerhalb von vier Wochen ab Bekanntwerden, eingebracht werden. In diesem Fall ist auch der Zeitpunkt des Bekanntwerdens im Antrag glaubhaft zu machen.
-(3) Hat die Oberste Berufungs- und Disziplinarkommission einen solchen Antrag abgelehnt, so ist ein neuer Antrag unzulässig, es sei denn, es wird im Antrag glaubhaft gemacht, daß die Tatsachen, auf die der Antrag gestützt wird, erst nach der Entscheidung eingetreten oder dem Antragsteller bekannt geworden sind. Auch in diesem Fall ist der Antrag innerhalb von vier Wochen ab Bekanntwerden einzubringen und der Zeitpunkt des Bekanntwerdens im Antrag glaubhaft zu machen.
+(3) Hat der Oberste Gerichtshof einen solchen Antrag abgelehnt, so ist ein neuer Antrag unzulässig, es sei denn, es wird im Antrag glaubhaft gemacht, daß die Tatsachen, auf die der Antrag gestützt wird, erst nach der Entscheidung eingetreten oder dem Antragsteller bekannt geworden sind. Auch in diesem Fall ist der Antrag innerhalb von vier Wochen ab Bekanntwerden einzubringen und der Zeitpunkt des Bekanntwerdens im Antrag glaubhaft zu machen.
 (4) Verspätete oder unzulässige Anträge nach Abs. 2 und 3 sind vom Disziplinarrat zurückzuweisen. Gegen einen solchen Beschluß ist ein abgesondertes Rechtsmittel nicht zulässig.
 (5) Wurde die Durchführung eines Disziplinarverfahrens gemäß Abs. 1 einem anderen Disziplinarrat übertragen, so ist zur Verfolgung der Kammeranwalt derjenigen Rechtsanwaltskammer berufen, an deren Disziplinarrat das Verfahren übertragen worden ist. Allfällige Aufträge im Sinn des § 21 sind ihm jedoch vom Ausschuß derjenigen Rechtsanwaltskammer zu erteilen, die gemäß §20 Abs. 1 zur Ausübung der Disziplinargewalt zuständig war.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40094896","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 26","id":"NOR40152991","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 § 26. (1) Von der Teilnahme am Disziplinarverfahren ist ein Mitglied des Disziplinarrats ausgeschlossen, wenn
 - 1. das Mitglied durch das Disziplinarvergehen selbst betroffen oder Anzeiger oder
@@ -228,7 +228,7 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 (2) Der Untersuchungskommissär ist von der Teilnahme an der mündlichen Verhandlung und Entscheidung ausgeschlossen.
 (3) Der Beschuldigte und der Kammeranwalt sind darüber hinaus berechtigt, einzelne Mitglieder des Disziplinarrats unter Angabe bestimmter Gründe wegen Befangenheit abzulehnen.
 (4) Die Mitglieder des Disziplinarrats haben sie betreffende Ausschließungs- oder Befangenheitsgründe dem Präsidenten des Disziplinarrats unverzüglich bekanntzugeben.
-(5) Über das Vorliegen von Ausschließungs- oder Befangenheitsgründen entscheidet der Präsident des Disziplinarrats. Ist hievon der Präsident des Disziplinarrats selbst betroffen, so entscheidet der Präsident der Obersten Berufungs- und Disziplinarkommission. Gegen diese Entscheidungen ist ein Rechtsmittel nicht zulässig. Nach Beginn der mündlichen Verhandlung entscheidet der erkennende Senat (§ 30) durch Beschluß, gegen den ein abgesondertes Rechtsmittel nicht zulässig ist.
+(5) Über das Vorliegen von Ausschließungs- oder Befangenheitsgründen entscheidet der Präsident des Disziplinarrats. Ist hievon der Präsident des Disziplinarrats selbst betroffen, so entscheidet der Präsident des Obersten Gerichtshofs. Gegen diese Entscheidungen ist ein Rechtsmittel nicht zulässig. Nach Beginn der mündlichen Verhandlung entscheidet der erkennende Senat (§ 30) durch Beschluß, gegen den ein abgesondertes Rechtsmittel nicht zulässig ist.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40154436","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
@@ -247,11 +247,11 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 (3) Der Beschluß, daß kein Grund zur Disziplinarbehandlung vorliegt (Einstellungsbeschluß), ist dem Beschuldigten, dem Kammeranwalt und der Oberstaatsanwaltschaft zuzustellen. Eine Abschrift dieses Beschlusses ist dem Ausschuß der Rechtsanwaltskammer zu übermitteln. Der Anzeiger ist nach Rechtskraft von dem Ergebnis zu verständigen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12040929","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+<!-- {"label":"§ 29","id":"NOR40152992","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 § 29. (1) Erachtet der Präsident, daß die Anzeige schon vom Kammeranwalt zurückzulegen gewesen wäre (§ 22 Abs. 2) oder das Disziplinarvergehen nach § 3 nicht zu verfolgen ist, so kann er die Anzeige sogleich einem von ihm zu bestellenden Senat vorlegen, der aus dem Präsidenten oder einem Vizepräsidenten als Vorsitzendem und zwei weiteren Mitgliedern des Disziplinarrats zu bestehen hat; die Bestellung eines Untersuchungskommissärs entfällt.
-(2) Findet der Senat nach Anhörung des Kammeranwalts, daß die Voraussetzungen des Abs. 1 vorliegen, so hat er die Anzeige zurückzulegen (Rücklegungsbeschluß). Dieser Beschluß ist dem Kammeranwalt zuzustellen, der dagegen innerhalb von vier Wochen Vorstellung erheben kann. Wird keine Vorstellung erhoben, so ist in sinngemäßer Anwendung des § 28 Abs. 3 vorzugehen.
-(3) Findet der Senat, daß die Voraussetzungen des Abs. 1 nicht vorliegen oder erhebt der Kammeranwalt gegen den Rücklegungsbeschluß Vorstellung, so hat der Präsident gemäß § 27 Abs. 1 vorzugehen.
+(2) Findet der Senat nach Anhörung des Kammeranwalts, daß die Voraussetzungen des Abs. 1 vorliegen, so hat er die Anzeige zurückzulegen (Rücklegungsbeschluß). Dieser Beschluß ist dem Kammeranwalt zuzustellen, der dagegen innerhalb von vier Wochen Beschwerde an den Obersten Gerichtshof erheben kann. Wird keine Beschwerde erhoben, so ist in sinngemäßer Anwendung des § 28 Abs. 3 vorzugehen.
+(3) Findet der Senat, daß die Voraussetzungen des Abs. 1 nicht vorliegen oder erhebt der Kammeranwalt gegen den Rücklegungsbeschluß Beschwerde, so hat der Präsident gemäß § 27 Abs. 1 vorzugehen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12035271","since":"1991-01-01"} -->
@@ -283,9 +283,9 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 § 34. Der Beschuldigte hat das Recht, sich im Disziplinarverfahren durch einen Rechtsanwalt oder substitutionsberechtigten Rechtsanwaltsanwärter verteidigen zu lassen. Rechtsanwälte oder Rechtsanwaltsanwärter, gegen die eine der im § 16 Abs. 1 Z 3 angeführten Disziplinarstrafen rechtskräftig verhängt, sowie Rechtsanwälte, gegen die die im § 19 Abs. 3 Z 1 lit. d angeführte einstweilige Maßnahme oder die Einstellung der Ausübung der Rechtsanwaltschaft gemäß § 34 Abs. 2 der Rechtsanwaltsordnung beschlossen ist, sind von der Verteidigung ausgeschlossen. Die Vertretung durch einen Machthaber ist unzulässig.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12035276","since":"1991-01-01"} -->
+<!-- {"label":"§ 35","id":"NOR40152993","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
-§ 35. In Abwesenheit des Beschuldigten kann die Verhandlung durchgeführt und das Disziplinarerkenntnis gefällt werden, wenn er bereits vorher Gelegenheit zur Stellungnahme hatte, ihm die Ladung ordnungsgemäß zugestellt wurde und er dennoch ohne ausreichende Entschuldigung nicht teilnimmt. Der Beschuldigte kann innerhalb der Rechtsmittelfrist gegen ein in seiner Abwesenheit gefälltes Disziplinarerkenntnis Einspruch an die Oberste Berufungs- und Disziplinarkommission erheben und mit diesem die Berufung verbinden; § 427 Abs. 3 StPO ist sinngemäß anzuwenden.
+§ 35. In Abwesenheit des Beschuldigten kann die Verhandlung durchgeführt und das Disziplinarerkenntnis gefällt werden, wenn er bereits vorher Gelegenheit zur Stellungnahme hatte, ihm die Ladung ordnungsgemäß zugestellt wurde und er dennoch ohne ausreichende Entschuldigung nicht teilnimmt. Der Beschuldigte kann innerhalb der Rechtsmittelfrist gegen ein in seiner Abwesenheit gefälltes Disziplinarerkenntnis Einspruch an den Obersten Gerichtshof erheben und mit diesem die Berufung verbinden; § 427 Abs. 3 StPO ist sinngemäß anzuwenden.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12035277","since":"1991-01-01"} -->
@@ -349,11 +349,11 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 (2) Der bestellte Rechtsanwalt ist verpflichtet, das Interesse des Abwesenden in dieser Disziplinarsache mit allen dem Beschuldigten zustehenden Rechten zu wahren. Zustellungen im Verfahren sind solange an ihn mit Rechtswirksamkeit für den Beschuldigten vorzunehmen, bis dieser seinen Aufenthalt im Inland bekanntgibt oder einen Verteidiger bestellt.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12035287","since":"1991-01-01"} -->
+<!-- {"label":"§ 46","id":"NOR40152994","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **Sechster Abschnitt**
 **Rechtsmittelverfahren**
-§ 46. Erkenntnisse des Disziplinarrats können mit dem Rechtsmittel der Berufung, Beschlüsse, auch solche über die Höhe der Kosten nach § 41, mit dem Rechtsmittel der Beschwerde angefochten werden. Zur Entscheidung über die Rechtsmittel ist die Oberste Berufungs- und Disziplinarkommission berufen.
+§ 46. Erkenntnisse des Disziplinarrats können mit dem Rechtsmittel der Berufung, Beschlüsse, auch solche über die Höhe der Kosten nach § 41, mit dem Rechtsmittel der Beschwerde angefochten werden. Zur Entscheidung über die Rechtsmittel ist der Oberste Gerichtshof berufen.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12035288","since":"1991-01-01"} -->
@@ -364,21 +364,21 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 - 3. der Oberstaatsanwaltschaft, in deren Sprengel der Disziplinarrat seinen Sitz hat, jedoch nur bei einem Disziplinarvergehen, durch das Berufspflichten verletzt wurden.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12035289","since":"1991-01-01"} -->
+<!-- {"label":"§ 48","id":"NOR40152995","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 § 48. (1) Die Berufung oder die Beschwerde ist binnen vier Wochen nach Zustellung der Entscheidung bei dem Disziplinarrat, der sie gefällt hat, schriftlich in dreifacher Ausfertigung einzubringen.
-(2) Je eine Ausfertigung des Rechtsmittels ist den anderen zur Erhebung eines Rechtsmittels Berechtigten zuzustellen, die hiezu binnen vier Wochen eine schriftliche Äußerung abgeben können. Nach Einlangen aller Äußerungen oder nach Fristablauf sind die Akten der Obersten Berufungs- und Disziplinarkommission vorzulegen.
+(2) Je eine Ausfertigung des Rechtsmittels ist den anderen zur Erhebung eines Rechtsmittels Berechtigten zuzustellen, die hiezu binnen vier Wochen eine schriftliche Äußerung abgeben können. Nach Einlangen aller Äußerungen oder nach Fristablauf sind die Akten dem Obersten Gerichtshof vorzulegen.
 (3) Für die Akteneinsicht der im § 47 Genannten sowie der Generalprokuratur gilt § 31 Abs. 3 sinngemäß.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12035290","since":"1991-01-01"} -->
+<!-- {"label":"§ 49","id":"NOR40152996","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
-§ 49. Die Berufung hat die Erklärung zu enthalten, in welchen Punkten und aus welchen Gründen das Erkenntnis angefochten wird. Das Vorbringen neuer Tatsachen und die Geltendmachung neuer Beweismittel ist zulässig. Eine Anfechtung des Ausspruchs über die Schuld gilt auch als Anfechtung des Strafausspruchs.
+§ 49. Die Berufung hat die Erklärung zu enthalten, in welchen Punkten und aus welchen Gründen das Erkenntnis angefochten wird. Das Vorbringen neuer Tatsachen und die Benützung neuer Beweismittel ist zulässig, es sei denn, dass diese dem Berufungswerber bereits spätestens zum Zeitpunkt des Abschlusses des Beweisverfahrens im Verfahren vor dem Disziplinarrat bekannt waren oder bekannt sein mussten und es ihm nicht als Versehen bloß minderen Grades anzulasten ist, dass er von diesen nicht Gebrauch gemacht hat. Eine Anfechtung des Ausspruchs über die Schuld gilt auch als Anfechtung des Strafausspruchs.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12035291","since":"1991-01-01"} -->
+<!-- {"label":"§ 50","id":"NOR40152997","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
-§ 50. (1) Nach dem Einlangen der Berufungsakten bei der Obersten Berufungs- und Disziplinarkommission hat der Vorsitzende des nach der Geschäftsverteilung (§ 63 Abs. 3) zuständigen Senats die Berufungsakten zu prüfen. Hält er die Berufung für unzulässig oder verspätet, so hat er sie vor den Senat zu bringen, ohne daß zunächst eine mündliche Verhandlung anberaumt wird. Ist keiner dieser Fälle gegeben, so ist die Verhandlung anzuberaumen und aus dem Kreis der Anwaltsrichter des Senats der Berichterstatter zu bestellen. Dem Beschuldigten ist ausreichend Zeit zur Vorbereitung zu gewähren.
+§ 50. (1) Nach dem Einlangen der Berufungsakten beim Obersten Gerichtshof hat der Vorsitzende des nach der Geschäftsverteilung zuständigen Senats die Berufungsakten zu prüfen. Hält er die Berufung für unzulässig oder verspätet, so hat er sie vor den Senat zu bringen, ohne daß zunächst eine mündliche Verhandlung anberaumt wird. Ist keiner dieser Fälle gegeben, so ist die Verhandlung anzuberaumen und aus dem Kreis der Anwaltsrichter des Senats der Berichterstatter zu bestellen. Dem Beschuldigten ist ausreichend Zeit zur Vorbereitung zu gewähren.
 (2) Sind zur Vorbereitung der mündlichen Verhandlung Erhebungen notwendig, so hat der Vorsitzende das Erforderliche vorzukehren. Er kann solche Erhebungen von einem beauftragten Senatsmitglied, vom Disziplinarrat durch ein von dessen Präsidenten zu bestimmendes Mitglied oder von einem ersuchten Gericht durchführen lassen.
 (3) Zur mündlichen Verhandlung sind die Generalprokuratur, der Kammeranwalt, der Beschuldigte und sein Verteidiger zu laden.
 (4) Für die Beiziehung eines Verteidigers gilt der §34.
@@ -392,22 +392,17 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 (4) Sind die im § 50 Abs. 3 Genannten nicht erschienen, so wird hiedurch die Durchführung der Verhandlung nicht gehindert; für die Durchführung der Verhandlung in Abwesenheit des Beschuldigten und den Einspruch gegen das in seiner Abwesenheit gefällte Erkenntnis gilt § 35 sinngemäß. Allenfalls vorliegende Schriftsätze sind vom Berichterstatter zu verlesen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12035293","since":"1991-01-01"} -->
+<!-- {"label":"§ 52","id":"NOR40152998","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
-§ 52. Die Oberste Berufungs- und Disziplinarkommission kann in der mündlichen Verhandlung selbst Beweise aufnehmen und die notwendigen Verfahrensergänzungen vornehmen. Die Beeidigung von Zeugen und Sachverständigen durch die Oberste Berufungs- und Disziplinarkommission ist zulässig. Die Oberste Berufungs- und Disziplinarkommission kann die Beweisaufnahmen und Verfahrensergänzungen auch von einem beauftragten Senatsmitglied, vom Disziplinarrat durch ein von dessen Präsidenten zu bestimmendes Mitglied oder von einem ersuchten Gericht durchführen lassen.
-
-## § 53
-<!-- {"label":"§ 53","id":"NOR12035294","since":"1991-01-01"} -->
-
-§ 53. Über die mündliche Verhandlung ist eine Niederschrift im Sinn des § 42 aufzunehmen.
+§ 52. Der Oberste Gerichtshof kann in der mündlichen Verhandlung selbst Beweise aufnehmen und die notwendigen Verfahrensergänzungen vornehmen. Der Oberste Gerichtshof kann die Beweisaufnahmen und Verfahrensergänzungen auch von einem beauftragten Senatsmitglied, vom Disziplinarrat durch ein von dessen Präsidenten zu bestimmendes Mitglied oder von einem ersuchten Gericht durchführen lassen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12035295","since":"1991-01-01"} -->
+<!-- {"label":"§ 54","id":"NOR40152999","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 § 54. (1) Eine verspätete oder unzulässige Berufung oder eine Berufung, die keine Erklärung im Sinn des § 49 enthält, ist ohne mündliche Verhandlung mit Beschluß zurückzuweisen.
-(2) Ist die Erhebung des Sachverhalts oder das Verfahren mangelhaft, sodaß es ganz oder zum Teil wiederholt oder ergänzt werden muß, und nimmt die Oberste Berufungs- und Disziplinarkommission die Beweisaufnahme und die Verfahrensergänzungen weder selbst vor, noch läßt sie sie vornehmen (§ 52), so hat sie das Erkenntnis des Disziplinarrats ganz oder zum Teil aufzuheben und die Sache zur neuerlichen Verhandlung und Entscheidung im Umfang der Aufhebung an den Disziplinarrat zurückzuverweisen.
-(3) In allen anderen Fällen hat die Oberste Berufungs- und Disziplinarkommission in der Sache selbst zu entscheiden. Sie ist berechtigt, das Erkenntnis in jeder Richtung zu ändern, zum Nachteil des Beschuldigten jedoch nur im Umfang der Anfechtung.
-(4) Ist die Berufung lediglich zugunsten des Beschuldigten ergriffen worden, so darf weder die Oberste Berufungs- und Disziplinarkommission noch im Fall einer Zurückverweisung der Disziplinarrat eine strengere Strafe als in dem angefochtenen Erkenntnis verhängen.
+(2) Wenn die Erhebung des Sachverhalts oder das Verfahren mangelhaft ist, sodass es ganz oder zum Teil wiederholt oder ergänzt werden muss, und der Oberste Gerichtshof die Beweisaufnahme und die Verfahrensergänzungen weder selbst vornimmt noch vornehmen lässt (§ 52), hat er das Erkenntnis des Disziplinarrats ganz oder zum Teil aufzuheben und die Sache zur neuerlichen Verhandlung und Entscheidung im Umfang der Aufhebung an den Disziplinarrat zurückzuverweisen.
+(3) In allen anderen Fällen hat der Oberste Gerichtshof in der Sache selbst zu entscheiden. Er ist berechtigt, das Erkenntnis in jeder Richtung zu ändern, zum Nachteil des Beschuldigten jedoch nur im Umfang der Anfechtung.
+(4) Ist die Berufung lediglich zugunsten des Beschuldigten ergriffen worden, so darf weder der Oberste Gerichtshof noch im Fall einer Zurückverweisung der Disziplinarrat eine strengere Strafe als in dem angefochtenen Erkenntnis verhängen.
 (5) Das Erkenntnis hat den Ausspruch über die Pflicht des Beschuldigten zum Ersatz der Kosten des Verfahrens zu enthalten.
 
 ## § 55
@@ -417,9 +412,9 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 (2) Der Disziplinarrat hat je eine Ausfertigung des Erkenntnisses der Generalprokuratur, der Oberstaatsanwaltschaft, dem Kammeranwalt, dem Beschuldigten, im Fall der Bestellung eines Verteidigers aber diesem, sowie dem Ausschuß der Rechtsanwaltskammer, der der Beschuldigte angehört, zuzustellen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12035297","since":"1991-01-01"} -->
+<!-- {"label":"§ 56","id":"NOR40153000","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
-§ 56. Über Beschwerden entscheidet die Oberste Berufungs- und Disziplinarkommission ohne mündliche Verhandlung mit Beschluß.
+§ 56. Über Beschwerden entscheidet der Oberste Gerichtshof ohne mündliche Verhandlung mit Beschluß.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12035298","since":"1991-01-01"} -->
@@ -433,56 +428,42 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 § 58. Gegen prozeßleitende Verfügungen ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40114657","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
+<!-- {"label":"§ 59","id":"NOR40153001","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **Siebenter Abschnitt**
-**Oberste Berufungs- und Disziplinarkommission**
-§ 59. (1) Die Oberste Berufungs- und Disziplinarkommission besteht einschließlich des Präsidenten und des Vizepräsidenten aus mindestens 8 und höchstens 16 Richtern des Obersten Gerichtshofs und aus 32 Rechtsanwälten (Anwaltsrichtern). Sie hat ihren Sitz in Wien.
-(2) Die Richter werden vom Bundesminister für Justiz nach Anhörung des Präsidenten des Obersten Gerichtshofs und des Präsidenten der Obersten Berufungs- und Disziplinarkommission jeweils zum 1. Jänner auf die Dauer von sechs Jahren ernannt. Die Anwaltsrichter werden von den Rechtsanwaltskammern für sechs Kalenderjahre gewählt. Eine neuerliche Ernennung oder Wiederwahl ist zulässig. Die Rechtsanwaltskammern haben das Ergebnis der Wahl dem Österreichischen Rechtsanwaltskammertag und dem Präsidenten der Obersten Berufungs- und Disziplinarkommission mitzuteilen und im Internet auf der Website der Rechtsanwaltskammer unverzüglich und allgemein zugänglich zu veröffentlichen.
-(3) Wählbar sind nur Rechtsanwälte, die seit wenigstens zehn Jahren in die Liste der Rechtsanwälte einer Rechtsanwaltskammer eingetragen sind. Ein Mitglied der Obersten Berufungs- und Disziplinarkommission darf nicht zugleich Mitglied des Ausschusses oder Disziplinarrats, Kammeranwalt oder Stellvertreter des Kammeranwalts einer Rechtsanwaltskammer sein.
-(4) Im übrigen gelten für die Wählbarkeit der Anwaltsrichter, für den Wahlvorgang und für die Ablehnung, Rücklegung sowie das Erlöschen des Amtes sinngemäß die Bestimmungen für den Disziplinarrat (§§ 7, 11 und 13). Über die Ablehnung und Rücklegung des Amtes durch ein Mitglied der Obersten Berufungs- und Disziplinarkommission entscheidet der Präsident der Obersten Berufungs- und Disziplinarkommission. Das Amt eines Mitglieds aus dem Kreis der Richter erlischt jedenfalls, wenn der Richter aus dem Personalstand des Obersten Gerichtshofs ausscheidet.
-(5) Scheidet ein Mitglied während der Amtsdauer aus, so ist für den Rest der Amtsdauer ein neues Mitglied nach Abs. 2 zu ernennen beziehungsweise in der nächsten Plenarversammlung zu wählen.
+**Tätigwerden des Obersten Gerichtshofs in berufs- und disziplinarrechtlichen Angelegenheiten der Rechtsanwälte und Rechtsanwaltsanwärter**
+§ 59. (1) Die dem Obersten Gerichtshof nach diesem Bundesgesetz zugewiesenen Aufgaben sind von diesem in Senaten zu erledigen, die aus zwei Richtern und zwei aus dem Rechtsanwaltsstand gewählten Richtern (Anwaltsrichter) bestehen; die Geschäftsverteilung (§ 13 des Bundesgesetzes vom 19. Juni 1968 über den Obersten Gerichtshof – OGH-Gesetz) kann auch vorsehen, dass insofern lediglich ein Senat gebildet wird. Die Richter (§ 13 Abs. 1 OGH-Gesetz) und Anwaltsrichter können gegebenenfalls auch mehreren Senaten angehören.
+(2) Die Anwaltsrichter sind in Ausübung ihres Amtes unabhängig. Sie haben hierbei die mit dem Richteramt verbundenen Befugnisse in vollem Umfang.
+(3) Die Anwaltsrichter werden von den Rechtsanwaltskammern durch alle Kammermitglieder für sechs Kalenderjahre gewählt. Eine neuerliche Ernennung oder Wiederwahl ist zulässig. Die Rechtsanwaltskammern haben das Ergebnis der Wahl dem Österreichischen Rechtsanwaltskammertag und dem Präsidenten des Obersten Gerichtshofs mitzuteilen und im Internet auf der Website der Rechtsanwaltskammer unverzüglich und allgemein zugänglich zu veröffentlichen.
+(4) Wählbar sind nur Rechtsanwälte, die seit wenigstens zehn Jahren in die Liste der Rechtsanwälte einer Rechtsanwaltskammer eingetragen sind. Ein Anwaltsrichter darf nicht zugleich Mitglied des Ausschusses oder Disziplinarrats, Kammeranwalt oder Stellvertreter des Kammeranwalts einer Rechtsanwaltskammer sein.
+(5) Im Übrigen gelten für die Wählbarkeit der Anwaltsrichter, für den Wahlvorgang und für die Ablehnung, Rücklegung sowie das Erlöschen des Amtes sinngemäß die Bestimmungen für den Disziplinarrat (§§ 7, 11 und 13). Scheidet ein Anwaltsrichter während der Amtsdauer aus, so ist für den Rest der Amtsdauer ein neuer Anwaltsrichter in der nächsten Plenarversammlung zu wählen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12035301","since":"1991-01-01"} -->
+<!-- {"label":"§ 60","id":"NOR40153002","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
-§ 60. Auf Anwaltsrichter ist die Bestimmung des § 12 anzuwenden. Über die weitere Ausübung des Amtes entscheidet der Präsident der Obersten Berufungs- und Disziplinarkommission nach Anhörung des Betroffenen.
+§ 60. Auf Anwaltsrichter ist die Bestimmung des § 12 sinngemäß anzuwenden.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12035302","since":"1991-01-01"} -->
+<!-- {"label":"§ 61","id":"NOR40153003","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
-§ 61. Die Rechtsanwaltskammer Wien wählt zwölf, die Rechtsanwaltskammern für Steiermark und Oberösterreich wählen je vier, die übrigen Rechtsanwaltskammern je zwei Anwaltsrichter der Obersten Berufungs- und Disziplinarkommission. Die Kammern können auch Anwaltsrichter wählen, die einer anderen Kammer angehören.
-
-## § 62
-<!-- {"label":"§ 62","id":"NOR40114658","since":"2010-01-01"} -->
-
-§ 62. (1) Die Vollversammlung der Mitglieder der Obersten Berufungs- und Disziplinarkommission wählt aus ihren Mitgliedern in geheimer Wahl mittels Stimmzettel auf die Dauer von sechs Jahren den Präsidenten aus dem Kreis der Richter und den Vizepräsidenten aus dem Kreis der Rechtsanwälte. Als gewählt gilt jeweils diejenige Person, die die meisten abgegebenen Stimmen erhält, wobei für die Wahl zum Präsidenten zusätzlich die Mehrheit der Stimmen der Mitglieder aus dem Kreis der Richter und für die Wahl zum Vizepräsidenten zusätzlich die Mehrheit der Stimmen aus dem Kreis der Rechtsanwälte erforderlich ist.
-(2) Bei der Wahl ist die Vertretung durch ein anderes, schriftlich hiezu bevollmächtigtes Mitglied zulässig.
-(3) Der Präsident hat das Ergebnis der Wahl dem Bundesminister für Justiz und dem Österreichischen Rechtsanwaltskammertag mitzuteilen.
-(4) Bei Verhinderung des Präsidenten übt dessen Amt der Vizepräsident aus, bei dessen Verhinderung das Mitglied der Obersten Berufungs- und Disziplinarkommission aus dem Kreis der Richter mit der längsten Amtsdauer; bei gleicher Amtsdauer ist das Lebensalter maßgeblich.
+§ 61. Die Rechtsanwaltskammer Wien wählt zwölf, die Rechtsanwaltskammern für Steiermark und Oberösterreich wählen je vier, die übrigen Rechtsanwaltskammern je zwei Anwaltsrichter. Die Kammern können auch Anwaltsrichter wählen, die einer anderen Kammer angehören.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12035304","since":"1991-01-01"} -->
+<!-- {"label":"§ 63","id":"NOR40153004","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
-§ 63. (1) Die Oberste Berufungs- und Disziplinarkommission verhandelt und entscheidet in Senaten, die aus zwei Richtern und zwei Anwaltsrichtern bestehen. Jedes Mitglied der Obersten Berufungs- und Disziplinarkommission darf mehreren Senaten angehören.
-(2) Den Vorsitz des Senats führt ein Richter. Ein Anwaltsrichter des Senats soll nach Möglichkeit dem Kreis derjenigen Rechtsanwälte angehören, die von der Rechtsanwaltskammer des Beschuldigten gewählt wurden.
-(3) Der Präsident der Obersten Berufungs- und Disziplinarkommission hat jeweils bis zum Jahresschluß für das folgende Kalenderjahr die Senate zu bilden und die Geschäfte unter diese zu verteilen. Gleichzeitig ist die Reihenfolge zu bestimmen, in der die weiteren Mitglieder der Obersten Berufungs- und Disziplinarkommission bei Verhinderung eines Senatsmitglieds als Ersatzmitglieder in die Senate eintreten. Die Zusammensetzung der Senate darf nur im Fall unbedingten Bedarfs abgeändert werden.
+§ 63. (1) Die vom Obersten Gerichtshof nach diesem Bundesgesetz zu erledigenden Geschäfte sind in der Geschäftsverteilung (§ 13 OGH-Gesetz) für die Dauer des nächsten Jahres unter die zu bildenden Senate (§ 59 Abs. 1) zu verteilen.
+(2) Den Vorsitz im Senat führt ein Richter. Ein Anwaltsrichter des Senats soll nach Möglichkeit dem Kreis derjenigen Rechtsanwälte angehören, die von der Rechtsanwaltskammer des Beschuldigten gewählt wurden.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12035305","since":"1991-01-01"} -->
+<!-- {"label":"§ 64","id":"NOR40153005","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
-§ 64. (1) Die Mitglieder der Obersten Berufungs- und Disziplinarkommission sind in Ausübung dieses Amtes an keine Weisungen gebunden. Sie haben ihr Amt unparteiisch auszuüben. Bei der mündlichen Verhandlung haben sie ihr Amtskleid zu tragen. Die Entscheidungen der Obersten Berufungs- und Disziplinarkommission unterliegen nicht der Aufhebung oder Abänderung im Verwaltungsweg.
-(2) Auf die Mitglieder der Obersten Berufungs- und Disziplinarkommission sind die Ausschließungsgründe des § 26 anzuwenden. Ausgeschlossen ist ferner, wer an der angefochtenen Entscheidung teilgenommen oder am vorangegangenen Verfahren als Kammeranwalt, Verteidiger des Beschuldigten oder Vertreter eines sonst Beteiligten mitgewirkt hat.
-(3) Die Generalprokuratur, der Kammeranwalt und der Beschuldigte sind darüber hinaus berechtigt, einzelne Mitglieder der Obersten Berufungs- und Disziplinarkommission unter Angabe bestimmter Gründe wegen Befangenheit abzulehnen.
-(4) Die Mitglieder der Obersten Berufungs- und Disziplinarkommission haben sie betreffende Ausschließungs- oder Befangenheitsgründe dem Präsidenten der Obersten Berufungs- und Disziplinarkommission unverzüglich bekanntzugeben.
-(5) Über das Vorliegen von Ausschließungs- oder Befangenheitsgründen entscheidet der Präsident. Ist der Präsident selbst betroffen, so entscheidet der Vizepräsident. Trifft dies auch auf diesen zu, so entscheidet das nicht betroffene Mitglied der Obersten Berufungs- und Disziplinarkommission aus dem Kreis der Richter mit der längsten Amtsdauer; bei gleicher Amtsdauer ist das Lebensalter maßgeblich.
+§ 64. Neben § 43 StPO ist auf die Richter und Anwaltsrichter auch der Ausschließungsgrund des § 26 Abs. 1 Z 1 anzuwenden. Ausgeschlossen ist ferner, wer am vorangegangenen Verfahren als Kammeranwalt oder Vertreter eines sonst Beteiligten mitgewirkt hat.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12035306","since":"1991-01-01"} -->
+<!-- {"label":"§ 65","id":"NOR40153006","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
-§ 65. (1) Die Kanzleigeschäfte der Obersten Berufungs- und Disziplinarkommission führt der Österreichische Rechtsanwaltskammertag.
-(2) Die vom Österreichischen Rechtsanwaltskammertag hiefür bestellten Kanzleibediensteten und Schriftführer sind in dieser Eigenschaft an die Weisungen des Präsidenten der Obersten Berufungs- und Disziplinarkommission gebunden.
-(3) Die Kosten der Kanzleibediensteten und der Schriftführer trägt der Österreichische Rechtsanwaltskammertag.
+§ 65. (1) Die beim Obersten Gerichtshof und bei der Generalprokuratur im Rahmen deren Tätigwerden in berufs- und disziplinarrechtlichen Angelegenheiten der Rechtsanwälte und Rechtsanwaltsanwärter nach diesem Bundesgesetz erwachsenden Kosten sind vom Österreichischen Rechtsanwaltskammertag zu tragen.
+(2) Diese Kosten, zu denen auch der tatsächliche Aufwand für Personal und Infrastruktur zählt und die der Bundesminister für Justiz dem Österreichischen Rechtsanwaltskammertag jährlich für das abgelaufene Kalenderjahr bekannt zu geben hat, sind dem Bund durch Zahlung an den Bundesminister für Justiz zu ersetzen. Die Zahlung hat bis zum 30. September des auf das Kalenderjahr, in dem die Kosten entstanden sind, folgenden Jahres zu erfolgen.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12035307","since":"1991-01-01"} -->
@@ -490,12 +471,12 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 § 66. Die Anwaltsrichter üben ihr Amt als Ehrenamt aus. Den außerhalb Wiens wohnenden Anwaltsrichtern werden die notwendigen Reise- und Aufenthaltskosten von der Rechtsanwaltskammer ersetzt, die sie gewählt hat.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12040931","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+<!-- {"label":"§ 67","id":"NOR40153007","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **Achter Abschnitt**
 **Vollzug der Entscheidungen**
-§ 67. (1) Der Ausschuß der Rechtsanwaltskammer, der der Beschuldigte angehört, hat die Entscheidungen des Disziplinarrats und der Obersten Berufungs- und Disziplinarkommission zu vollziehen.
-(2) Jede rechtskräftige Verurteilung ist in ein Register einzutragen, das vom Ausschuß der jeweils zuständigen Rechtsanwaltskammer zu führen ist. Die Einsicht in das Register ist außer dem Rechtsanwalt hinsichtlich der ihn betreffenden Eintragungen nur den Mitgliedern des Disziplinarrats und der Obersten Berufungs- und Disziplinarkommission, dem Kammeranwalt und dessen Stellvertretern sowie den Mitgliedern des Ausschusses der Rechtsanwaltskammer soweit gestattet, als dies zur Wahrnehmung der ihnen gesetzlich übertragenen Aufgaben erforderlich ist.
+§ 67. (1) Der Ausschuß der Rechtsanwaltskammer, der der Beschuldigte angehört, hat die Entscheidungen des Disziplinarrats und des Obersten Gerichtshofs zu vollziehen.
+(2) Jede rechtskräftige Verurteilung ist in ein Register einzutragen, das vom Ausschuß der jeweils zuständigen Rechtsanwaltskammer zu führen ist. Die Einsicht in das Register ist außer dem Rechtsanwalt hinsichtlich der ihn betreffenden Eintragungen nur den Mitgliedern des Disziplinarrats und des Obersten Gerichtshofs, dem Kammeranwalt und dessen Stellvertretern sowie den Mitgliedern des Ausschusses der Rechtsanwaltskammer soweit gestattet, als dies zur Wahrnehmung der ihnen gesetzlich übertragenen Aufgaben erforderlich ist.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12035309","since":"1991-01-01"} -->
@@ -517,13 +498,6 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 <!-- {"label":"§ 71","id":"NOR12035312","since":"1991-01-01"} -->
 
 § 71. Ist eine Disziplinarstrafe oder eine einstweilige Maßnahme gegen einen Rechtsanwaltsanwärter zu vollziehen, der in eine Verteidigerliste eingetragen ist, so ist eine Ausfertigung der Entscheidung auch dem Präsidenten des in Betracht kommenden Oberlandesgerichts zu übermitteln.
-
-## § 72
-<!-- {"label":"§ 72","id":"NOR12035313","since":"1991-01-01"} -->
-
-§ 72. (1) Ist über einen Rechtsanwalt rechtskräftig die Disziplinarstrafe der Streichung von der Liste oder der Untersagung der Ausübung der Rechtsanwaltschaft verhängt worden, erklärt er innerhalb von drei Tagen nach der Verkündung des Disziplinarerkenntnisses durch die Oberste Berufungs- und Disziplinarkommission schriftlich gegenüber dem zum Vollzug zuständigen Ausschuß der Rechtsanwaltskammer, daß er dagegen Beschwerde nach Art. 144 Abs. 1 B-VG, verbunden mit einem Antrag auf Zuerkennung der aufschiebenden Wirkung, erheben werde, und weist er in der Folge die rechtzeitige Erhebung der Beschwerde durch Übersendung einer Gleichschrift an den Ausschuß nach, so darf das Erkenntnis erst vollzogen werden, wenn der Verfassungsgerichtshof die aufschiebende Wirkung nicht zuerkennt oder das Beschwerdeverfahren beendet ist.
-(2) Die Oberste Berufungs- und Disziplinarkommission hat den Ausschuß unverzüglich nach Zustellung der Entscheidung des Verfassungsgerichtshofs über die aufschiebende Wirkung oder über die Beendigung des Beschwerdeverfahrens zu verständigen.
-(3) Eine über den Rechtsanwalt verhängte einstweilige Maßnahme bleibt im Fall des Abs. 1 auch über die rechtskräftige Beendigung des Disziplinarverfahrens hinaus so lange wirksam, bis das Disziplinarerkenntnis vom Ausschuß vollzogen werden darf. § 19 Abs. 4 ist jedoch weiter anzuwenden.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR12040932","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
@@ -564,20 +538,20 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 (3) Im übrigen sind die Bestimmungen der Strafprozeßordnung im Disziplinarverfahren auch insoweit sinngemäß anzuwenden, als sich aus diesem Bundesgesetz nichts anderes ergibt und die Anwendung der Bestimmungen der Strafprozeßordnung mit den Grundsätzen und Eigenheiten des Disziplinarverfahrens vereinbar ist.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40114659","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
+<!-- {"label":"§ 78","id":"NOR40153008","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **Elfter Abschnitt**
 **Aufsichtsrecht des Bundesministers für Justiz**
-§ 78. (1) Die dem Disziplinarrat gesetzlich übertragenen Aufgaben sind von diesem im eigenen Wirkungsbereich zu besorgen. Das Aufsichtsrecht des Bundesministers für Justiz umfaßt die Sorge für die gesetzmäßige Führung der Geschäfte und die ordnungsgemäße Durchführung von Disziplinarverfahren. Zu diesem Zweck ist der Bundesminister für Justiz berechtigt, sich jederzeit von der Geschäftsführung des Disziplinarrats und der Obersten Berufungs- und Disziplinarkommission sowie vom Stand der anhängigen Disziplinarverfahren zu unterrichten und die Beseitigung diesbezüglicher Mißstände zu verlangen. Im Rahmen der Aufsicht kommt dem Bundesminister für Justiz nach § 6 auch das Recht zu, über einvernehmlichen Antrag von Rechtsanwaltskammern desselben Oberlandesgerichtssprengels, bei Vorliegen der Voraussetzungen des § 6 Abs. 2 auch ohne einen solchen, durch Verordnung einen gemeinsamen Disziplinarrat am Sitz einer dieser Kammern zu errichten.
+§ 78. (1) Die dem Disziplinarrat gesetzlich übertragenen Aufgaben sind von diesem im eigenen Wirkungsbereich zu besorgen. Das Aufsichtsrecht des Bundesministers für Justiz umfaßt die Sorge für die gesetzmäßige Führung der Geschäfte und die ordnungsgemäße Durchführung von Disziplinarverfahren. Zu diesem Zweck ist der Bundesminister für Justiz berechtigt, sich jederzeit von der Geschäftsführung des Disziplinarrats sowie vom Stand der anhängigen Disziplinarverfahren zu unterrichten und die Beseitigung diesbezüglicher Mißstände zu verlangen. Im Rahmen der Aufsicht kommt dem Bundesminister für Justiz nach § 6 auch das Recht zu, über einvernehmlichen Antrag von Rechtsanwaltskammern desselben Oberlandesgerichtssprengels, bei Vorliegen der Voraussetzungen des § 6 Abs. 2 auch ohne einen solchen, durch Verordnung einen gemeinsamen Disziplinarrat am Sitz einer dieser Kammern zu errichten.
 (2) Werden die Mißstände nicht beseitigt, so ist der Bundesminister für Justiz berechtigt, den Disziplinarrat aufzulösen, wenn die gesetzmäßige Führung der Geschäfte und die ordnungsgemäße Durchführung von Disziplinarverfahren nicht anders gewährleistet werden kann. In diesem Fall ist eine Neuwahl durchzuführen.
 (3) Der Ausschuß der Rechtsanwaltskammer hat zum Ende eines jeden Jahres dem Bundesminister für Justiz ein Verzeichnis der eingegangenen Anzeigen sowie der erledigten und der noch anhängigen Disziplinarverfahren vorzulegen. Dabei sind Verfahren, die einen Verstoß gegen die Bestimmungen zum Inhalt haben, die der Verhinderung oder Bekämpfung der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) dienen, gesondert auszuweisen.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR12035320","since":"1991-01-01"} -->
+<!-- {"label":"§ 79","id":"NOR40153009","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **Zwölfter Abschnitt**
 **Mitteilungen an die Öffentlichkeit**
-§ 79. Mit Ausnahme der im § 70 vorgesehenen Mitteilungen und Bekanntmachungen sind Mitteilungen an die Öffentlichkeit über den Verlauf und die Ergebnisse eines Disziplinarverfahrens, über den Inhalt der Disziplinarakten sowie über den Inhalt einer nichtöffentlichen mündlichen Verhandlung und der Disziplinarentscheidungen untersagt. Der Rechtsanwalt, auf den sich das Disziplinarverfahren bezogen hat, darf jedoch über den Ausgang des Disziplinarverfahrens soweit berichten, als er damit nicht seine berufliche Verschwiegenheit verletzt.
+§ 79. Mit Ausnahme der im § 70 vorgesehenen Mitteilungen und Bekanntmachungen sind Mitteilungen an die Öffentlichkeit über den Verlauf und die Ergebnisse eines Disziplinarverfahrens, über den Inhalt der Disziplinarakten sowie über den Inhalt einer nichtöffentlichen mündlichen Verhandlung und der Disziplinarentscheidungen untersagt. Die Bestimmungen über die Entscheidungsdokumentation Justiz (§ 15 OGH-Gesetz) bleiben unberührt. Der Rechtsanwalt, auf den sich das Disziplinarverfahren bezogen hat, darf jedoch über den Ausgang des Disziplinarverfahrens soweit berichten, als er damit nicht seine berufliche Verschwiegenheit verletzt.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12160378","since":"1999-06-01"} -->

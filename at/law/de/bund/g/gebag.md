@@ -186,12 +186,13 @@ gemäß BGBl. II Nr. 430/2023 ab 1.1.2024: 20,60 Euro)
 (3) Auf seine Ansprüche und die allfällige Notwendigkeit des Beweises oder der Bescheinigung ist der Zeuge durch das Gericht in der Ladung aufmerksam zu machen. Dies gilt für den Sachverständigen bei dessen Einladung eines Zeugen (§ 2 Abs. 1) sinngemäß.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40124521","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 20","id":"NOR40155612","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **Bestimmung der Gebühr**
-§ 20. (1) Die Gebühr ist im Justizverwaltungsweg von dem damit betrauten Bediensteten desjenigen Gerichtes zu bestimmen, vor dem die Beweisaufnahme stattgefunden hat oder stattfinden sollte; bei einem aus dem Ausland geladenen Zeugen vom Leiter des Gerichtes. Das entscheidende Organ hat auch über die Gewährung eines Vorschusses zu entscheiden. Im Zivilprozeß entfallen die Bestimmung der Gebühr und ihre Entrichtung, wenn die Parteien dem Zeugen die von ihm geltend gemachte Gebühr sogleich entrichten.
+§ 20. (1) Die Gebühr ist im Justizverwaltungsweg vom Leiter des Gerichts zu bestimmen, vor dem die Beweisaufnahme stattgefunden hat oder stattfinden sollte. Dieser hat auch über die Gewährung eines Vorschusses zu entscheiden. Soweit es sich nicht um einen aus dem Ausland geladenen Zeugen handelt, kann der Leiter des Gerichts einen geeigneten Bediensteten des Gerichts mit der Durchführung des Verfahrens betrauen und ihn ermächtigen, in seinem Namen zu entscheiden. Auch in diesem Fall kommt die Befugnis zur Erlassung einer Beschwerdevorentscheidung (§ 14 VwGVG) dem Leiter des Gerichts zu. Im Zivilprozeß entfallen die Bestimmung der Gebühr und ihre Entrichtung, wenn die Parteien dem Zeugen die von ihm geltend gemachte Gebühr sogleich entrichten.
 (2) Vor der Gebührenbestimmung kann der Zeuge aufgefordert werden, sich über Umstände, die für die Gebührenbestimmung bedeutsam sind, zu äußern und, unter Setzung einer bestimmten Frist, noch fehlende Bestätigungen vorzulegen.
 (3) Die Gebührenbeträge sind kaufmännisch auf volle 10 Cent zu runden.
+(4) Soweit in diesem Bundesgesetz nichts anderes angeordnet ist, sind auf das Verfahren das AVG und die §§ 89a bis 89i GOG anzuwenden.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40095133","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
@@ -204,12 +205,12 @@ gemäß BGBl. II Nr. 430/2023 ab 1.1.2024: 20,60 Euro)
 - 3. den Revisorinnen oder Revisoren, wenn die Gebühr nicht zur Gänze aus einem bereits erlegten Vorschuss bezahlt werden kann.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12035041","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 22","id":"NOR40155613","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **Rechtsmittel**
-§ 22. (1) Gegen die Entscheidung über die Gebühr können der Zeuge und unter den Voraussetzungen des § 21 Abs. 2 die dort genannten Personen binnen 14 Tagen die Beschwerde an den Leiter des Gerichtes, hat aber dieser entschieden, an den Leiter des übergeordneten Gerichtshofs, wäre dies aber der Oberste Gerichtshof, an das Bundesministerium für Justiz, erheben. Die Frist beginnt mit der mündlichen Bekanntgabe der Entscheidung an den Zeugen, im Fall der schriftlichen Ausfertigung nach § 21 Abs. 1 oder Abs. 2 mit dem Tag nach der Zustellung der Entscheidung. Die angefochtene Entscheidung kann auch zum Nachteil des Zeugen geändert werden. Die Entscheidung über die Beschwerde ist zu begründen und dem Zeugen, dem Beschwerdeführer und den im § 21 Abs. 2 sonst genannten Personen in schriftlicher Ausfertigung zuzustellen.
-(2) Eine Entscheidung, mit der ein Antrag auf Gewährung eines Vorschusses (§ 5) ganz oder teilweise abgewiesen worden ist, ist dem Zeugen stets in schriftlicher Ausfertigung zuzustellen und kann nur von diesem angefochten werden. Gegen die Gewährung eines Vorschusses ist ein Rechtsmittel nicht zulässig. Im übrigen gilt der Abs. 1 sinngemäß.
-(3) Gegen die Entscheidung über die Beschwerde ist ein ordentliches Rechtsmittel nicht zulässig.
+§ 22. (1) Gegen die Entscheidung über die Gebühr können der Zeuge und unter den Voraussetzungen des § 21 Abs. 2 die dort genannten Personen Beschwerde an das Bundesverwaltungsgericht erheben. Die Frist beginnt mit der mündlichen Bekanntgabe der Entscheidung an den Zeugen, im Fall der schriftlichen Ausfertigung nach § 21 Abs. 1 oder Abs. 2 mit dem Tag nach der Zustellung der Entscheidung.
+(2) Eine Entscheidung, mit der ein Antrag auf Gewährung eines Vorschusses (§ 5) ganz oder teilweise abgewiesen worden ist, ist dem Zeugen stets in schriftlicher Ausfertigung zuzustellen und kann nur von diesem angefochten werden; Abs. 1 gilt sinngemäß.
+(3) Gegen die Entscheidung über die Beschwerde steht auch dem Revisor das Recht auf Erhebung einer Revision an den Verwaltungsgerichtshof zu (Art. 133 Abs. 8 B-VG).
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12030109","since":"1975-05-01"} -->
@@ -220,10 +221,10 @@ gemäß BGBl. II Nr. 430/2023 ab 1.1.2024: 20,60 Euro)
 (3) Wird die Gebühr durch eine Rechtsmittelentscheidung herabgesetzt oder übersteigt der dem Zeugen gezahlte Vorschuß die rechtskräftig bestimmte Gebühr, so hat der Zeuge den zuviel gezahlten Betrag zurückzuzahlen. Hierzu ist er unter Setzung einer Frist von 14 Tagen aufzufordern. Bei nicht rechtzeitiger Zurückzahlung ist der Betrag vom Zeugen nach den für die Einbringung der gerichtlichen Gebühren und Kosten geltenden Vorschriften einzubringen.
 
 ## § 23a
-<!-- {"label":"§ 23a","id":"NOR40095134","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 23a","id":"NOR40155614","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **Besonderheiten im Ermittlungsverfahren der Staatsanwaltschaft (§ 103 Abs. 2 StPO)**
-§ 23a. (1) Die Bestimmungen des II. Abschnitts sind auf Zeuginnen und Zeugen, die durch die Staatsanwaltschaft (§ 103 Abs. 2 StPO) vernommen werden, mit der Maßgabe anzuwenden, dass an die Stelle des Gerichts die Staatsanwaltschaft, und an die Stelle des übergeordneten Gerichtshofs die übergeordnete Oberstaatsanwaltschaft tritt; falls die Gebühr durch den Leiter der Oberstaatsanwaltschaft bestimmt wurde, hat über eine Beschwerde die Bundesministerin für Justiz zu entscheiden. Gerichtlich bestellten Sachverständigen sind von der Staatsanwaltschaft gemäß § 126 Abs. 3 StPO bestellte Sachverständige gleichzuhalten.
+Die Bestimmungen des II. Abschnitts sind auf Zeuginnen und Zeugen, die durch die Staatsanwaltschaft (§ 103 Abs. 2 StPO) vernommen werden, mit der Maßgabe anzuwenden, dass an die Stelle des Leiters des Gerichts der Leiter der Staatsanwaltschaft oder – falls im Einzelfall die Vernehmung durch die Oberstaatsanwaltschaft erfolgt ist oder erfolgen sollte – der Leiter der Oberstaatsanwaltschaft tritt. Gerichtlich bestellten Sachverständigen sind von der Staatsanwaltschaft gemäß § 126 Abs. 3 StPO bestellte Sachverständige gleichzuhalten.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12030110","since":"1975-05-01"} -->
