@@ -231,7 +231,7 @@ language_status: "official"
 (2) Im Rahmen der Maßnahmen gemäß Abs. 1 wird die AMA ermächtigt, Richtlinien für die Vergabe und Verwendung von Gütezeichen zur Kennzeichnung qualitativ hochwertiger landwirtschaftlicher Erzeugnisse und daraus hergestellter Erzeugnisse festzulegen. Diese Richtlinien bedürfen der Zustimmung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft. Die Zustimmung gilt als erteilt, sofern innerhalb einer Frist von einem Monat ab Einlangen kein schriftlicher Widerspruch durch den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft erfolgt.
 
 ## § 21b
-<!-- {"label":"§ 21b","id":"NOR40153593","since":"2013-08-01","amended_by":"BGBl. I Nr. 177/2013"} -->
+<!-- {"label":"§ 21b","id":"NOR40153608","since":"2014-01-01","amended_by":"BGBl. I Nr. 177/2013"} -->
 
 **Begriffsbestimmungen**
 § 21b. Im Sinne dieses Abschnitts sind:
@@ -273,7 +273,7 @@ ist nach Maßgabe der folgenden Bestimmungen ein Beitrag zu entrichten.
 (3) Auf außerhalb des Bundesgebiets verbrachten oder exportierten Wein wird kein Beitrag erhoben, wenn vom Beitragsschuldner nachgewiesen wird, dass dieser Wein im Ausland nicht als Wein im Sinne des § 21b Z 14 in Behältnissen mit einem Inhalt unter 60 l vermarktet wird.
 
 ## § 21d
-<!-- {"label":"§ 21d","id":"NOR40154164","since":"2013-08-07","amended_by":"BGBl. I Nr. 177/2013"} -->
+<!-- {"label":"§ 21d","id":"NOR40154165","since":"2014-01-01","amended_by":"BGBl. I Nr. 177/2013"} -->
 
 **Beitragshöhe**
 § 21d. (1) Die AMA hat durch Verordnung die Beitragshöhe für die in § 21c Abs. 1 genannten Erzeugnisse unter Bedachtnahme auf die Marktlage der jeweiligen Erzeugnisse und die Notwendigkeit und Zweckmäßigkeit der Durchführung von Marketingmaßnahmen, höchstens aber bis zu den in Abs. 2 jeweils angeführten Sätzen, festzusetzen. Dabei ist insbesondere auf die Absatzentwicklung und die Erlössituation inländischer Erzeugnisse in Österreich und im Ausland Rücksicht zu nehmen.
@@ -326,7 +326,7 @@ ______________
 (Anm. 1: Art. 3 Z 23 der Novelle BGBl. I Nr. 55/2007 lautet: „In § 21e Abs. 1 Z 3 wird die Wortfolge „Fleischuntersuchungsgesetz, BGBl. Nr. 522/1982“ durch die Wortfolge „Lebensmittelsicherheits- und Verbraucherschutzgesetz – LMSVG, BGBl. I Nr. 13/2006 in der jeweils geltenden Fassung,“ ersetzt.“. Die Anweisung konnte nur teilweise durchgeführt werden, da der Begriff „Fleischuntersuchungsgeetz“ bereits mit Novelle BGBl. I Nr. 13/2006 ersetzt wurde.
 
 ## § 21f
-<!-- {"label":"§ 21f","id":"NOR40153597","since":"2013-08-01","amended_by":"BGBl. I Nr. 177/2013"} -->
+<!-- {"label":"§ 21f","id":"NOR40153609","since":"2014-01-01","amended_by":"BGBl. I Nr. 177/2013"} -->
 
 **Entstehung der Beitragsschuld**
 § 21f. (1) Die Beitragsschuld entsteht
@@ -379,12 +379,12 @@ die der AMA vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasser
 (2) Die der AMA im Zusammenhang mit der Beitragserhebung bekanntgewordenen Daten dürfen ohne ausdrückliche schriftliche Zustimmung des Beitragsschuldners nur zur Wahrnehmung der auf Grund dieses Abschnitts durchzuführenden Aufgaben herangezogen werden.
 
 ## § 21i
-<!-- {"label":"§ 21i","id":"NOR40023000","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 21i","id":"NOR40153600","since":"2014-01-01","amended_by":"BGBl. I Nr. 177/2013"} -->
 
 **Beitragserhebung**
 § 21i. (1) Die Erhebung des Beitrags obliegt der AMA.
-(2) Gegen Bescheide der AMA auf Grund dieses Abschnitts ist eine Berufung an den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zulässig.
-(3) Die AMA und der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft sind bei der Vollziehung dieses Abschnitts Abgabenbehörden im Sinne des § 49 Abs. 1 BAO in der jeweils geltenden Fassung; weiters ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Oberbehörde bei Ausübung des Aufsichtsrechts.
+(2) Gegen Bescheide der AMA auf Grund dieses Abschnittes ist eine Beschwerde an das Bundesverwaltungsgericht zulässig.
+(3) Die AMA hat bei der Vollziehung dieses Abschnittes die BAO in der jeweils geltenden Fassung anzuwenden.
 (4) Die AMA ist berechtigt, im Interesse der Raschheit, Zweckmäßigkeit und Wirtschaftlichkeit fällige Beiträge unter Anwendung des § 1438 ABGB aufzurechnen gegen von der AMA auszubezahlende Förderungen, die dem Beitragsschuldner gewährt werden, soweit nicht nach anderen Vorschriften eine Aufrechnung ausgeschlossen wird.
 
 ## § 21j
@@ -508,13 +508,13 @@ die der AMA vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasser
 § 28b. Die AMA ist berechtigt, bei Abdeckung der auftretenden Kosten Dienstleistungen im Auftrag Dritter zu übernehmen, soweit diese Dienstleistungen im engen Zusammenhang mit anderen von der AMA zu vollziehenden Aufgaben stehen. Die nähere Ausgestaltung dieses Dienstleistungsverhältnisses, insbesondere auch die Frage der Kostenabgeltung, ist zwischen AMA und Auftraggeber durch vertragliche Vereinbarung, die der Zustimmung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und des Bundesministers für Finanzen bedarf, zu regeln.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40089467","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
+<!-- {"label":"§ 29","id":"NOR40153603","since":"2014-01-01","amended_by":"BGBl. I Nr. 177/2013"} -->
 
 **Verwaltungsvorschriften**
 § 29. (1) Die AMA hat bei der Durchführung von Verwaltungsverfahren das Allgemeine Verwaltungsverfahrensgesetz anzuwenden, soweit nicht ausdrücklich anderes angeordnet ist.
 (1a) Ausfertigungen der AMA, die mittels automationsunterstützter Datenverarbeitung erstellt werden, bedürfen weder einer Unterschrift noch einer Beglaubigung und gelten, wenn sie weder eine Unterschrift noch eine Beglaubigung aufweisen, als durch den Zeichnungsberechtigten des auf der Ausfertigung bezeichneten Organs der AMA genehmigt.
 (2) Das Recht, Beiträge und Zuschüsse festzusetzen oder zu beanspruchen oder zu Unrecht geleistete Beiträge und Zuschüsse zurückzufordern, unterliegt der Verjährung. Die Verjährungsfrist beträgt fünf Jahre, bei Vorliegen einer gerichtlich strafbaren Handlung zehn Jahre. Die Verjährungsfrist beginnt mit Ablauf des Kalenderjahres, für das die Leistungspflicht oder der Leistungsanspruch entstanden ist oder für das zu Unrecht Leistungen erbracht wurden. Hinsichtlich der Unterbrechung der Verjährung ist § 209 Abs. 1 und § 238 BAO anzuwenden.
-(3) Soweit auf Grund des Marktordnungsgesetzes 1985, des Mühlengesetzes 1981, des Viehwirtschaftsgesetzes 1983 oder des MOG 2007 Berufungen zulässig sind, kann gegen Bescheide des zuständigen Organs der AMA Berufung an den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und hinsichtlich des Geschäftsbereichs Mühlen an den Bundesminister für wirtschaftliche Angelegenheiten erhoben werden.
+(3) Soweit aufgrund des Marktordnungsgesetzes 2007 Beschwerden zulässig sind, kann gegen Bescheide des zuständigen Organs der AMA Beschwerde an das Bundesverwaltungsgericht erhoben werden.
 (4) Soweit bei der Durchführung von Verwaltungsverfahren die Vorschriften der Bundesabgabenordnung anzuwenden sind, kann der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft unter sinngemäßer Heranziehung der §§ 86a, 90a und 97 Abs. 3 BAO durch Verordnung festlegen, dass und unter welchen Voraussetzungen Anbringen im Wege automationsunterstützter Datenübertragung eingereicht werden können.
 (5) Für die Durchführung von Kontrollen vor Ort haben sich die Kontrollorgane der AMA mit einem von der AMA ausgestellten Ausweis zu legitimieren und den Gegenstand der Prüfung darzulegen.
 
