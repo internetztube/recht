@@ -84,10 +84,11 @@ language_status: "official"
 § 6. Änderungen des Familiennamens oder Vornamens, ausgenommen solche nach § 2 Abs. 1 Z 11, gegebenenfalls in Verbindung mit Abs. 2 erster Halbsatz, sind von den Verwaltungsabgaben und Gebühren des Bundes befreit.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12062091","since":"1988-07-01"} -->
+<!-- {"label":"§ 7","id":"NOR40154696","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Zuständigkeit**
-§ 7. Die Bewilligung der Änderung des Familiennamens und des Vornamens obliegt der Bezirksverwaltungsbehörde, in deren örtlichen Wirkungsbereich der Antragsteller seinen Wohnsitz, mangels eines solchen seinen gewöhnlichen Aufenthalt hat. Hat der Antragsteller weder einen Wohnsitz noch einen gewöhnlichen Aufenthalt im Inland, ist die Bezirksverwaltungsbehörde zuständig, in deren örtlichen Wirkungsbereich der Antragsteller seinen letzten Wohnsitz im Inland hatte. Ergibt sich auch danach keine Zuständigkeit, ist der Magistrat der Stadt Wien als Bezirksverwaltungsbehörde zuständig.
+§ 7. (1) Die Bewilligung der Änderung des Familiennamens und des Vornamens obliegt der Bezirksverwaltungsbehörde, in deren örtlichen Wirkungsbereich der Antragsteller seinen Wohnsitz, mangels eines solchen seinen gewöhnlichen Aufenthalt hat. Hat der Antragsteller weder einen Wohnsitz noch einen gewöhnlichen Aufenthalt im Inland, ist die Bezirksverwaltungsbehörde zuständig, in deren örtlichen Wirkungsbereich der Antragsteller seinen letzten Wohnsitz im Inland hatte. Ergibt sich auch danach keine Zuständigkeit, ist der Magistrat der Stadt Wien als Bezirksverwaltungsbehörde zuständig.
+(2) Über Beschwerden gegen Bescheide nach diesem Bundesgesetz entscheidet das Landesverwaltungsgericht.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12065059","since":"1995-05-01","amended_by":"BGBl. Nr. 25/1995"} -->

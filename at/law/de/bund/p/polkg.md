@@ -99,7 +99,7 @@ language_status: "official"
 (5) Die Sicherheitsbehörden sind ermächtigt, Amtshilfe durch das Verwenden von Daten, die von ausländischen Sicherheitsbehörden und Sicherheitsorganisationen in gemeinsam geführten Informationssammlungen verarbeitet werden, unmittelbar in Anspruch zu nehmen. Besondere Bestimmungen in völkerrechtlichen Verträgen bleiben davon unberührt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40113849","since":"2010-01-01","amended_by":"BGBl. I Nr. 132/2009"} -->
+<!-- {"label":"§ 8","id":"NOR40154748","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **3. Abschnitt**
 **Gemeinsame Bestimmungen**
@@ -117,7 +117,7 @@ hat eine Übermittlung personenbezogener Daten im Rahmen der Amtshilfe zu unterb
   - b) die übermittelnde Sicherheitsbehörde mitteilt, daß die übermittelten Daten rechtswidrig ermittelt oder übermittelt worden sind, oder
   - c) die Daten nicht mehr zur Erfüllung der für die Übermittlung maßgeblichen behördlichen Aufgabe benötigt werden, es sei denn, daß eine ausdrückliche Ermächtigung besteht, die übermittelten Daten zu anderen Zwecken zu verwenden, und
 - 3. im Falle eines Ersuchens einer Sicherheitsbehörde Auskunft über jegliche Verwendung zu geben; eine nachgeordnete Sicherheitsbehörde hat ein solches Ersuchen im Wege des Bundesministers für Inneres zu übermitteln.
-(4) Soweit die Zulässigkeit der Übermittlung von Daten von der Zustimmung oder Genehmigung eines Gerichtes oder einer Staatsanwaltschaft abhängig ist, hat die Amtshilfe leistende Sicherheitsbehörde vor der Übermittlung der Daten die Zustimmung oder Genehmigung einzuholen.
+(4) Soweit die Zulässigkeit der Übermittlung von Daten von der Zustimmung oder Genehmigung eines ordentlichen Gerichtes oder einer Staatsanwaltschaft abhängig ist, hat die Amtshilfe leistende Sicherheitsbehörde vor der Übermittlung der Daten die Zustimmung oder Genehmigung einzuholen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12066127","since":"1997-10-01"} -->
@@ -179,11 +179,11 @@ hat eine Übermittlung personenbezogener Daten im Rahmen der Amtshilfe zu unterb
 (3) Im Falle des Einschreitens der Organe ausländischer Sicherheitsbehörden nach Abs. 1 sind auf das Führen, den Besitz, die Einfuhr und die Ausfuhr ihrer Dienstwaffen die Bestimmungen des Waffengesetzes und des Kriegsmaterialgesetzes nicht anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40139260","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 17","id":"NOR40154749","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Besonderer Rechtsschutz**
-§ 17. (1) Auf Beschwerden von Menschen, die behaupten, durch das Einschreiten der Organe des öffentlichen Sicherheitsdienstes im Ausland in ihren Rechten verletzt worden zu sein, finden die §§ 88, 90 und 91 SPG mit der Maßgabe Anwendung, daß örtlich zuständig der unabhängige Verwaltungssenat jenes Landes ist, von dem aus die Organe des öffentlichen Sicherheitsdienstes die Grenze überschritten haben.
-(2) Die unabhängigen Verwaltungssenate erkennen außerdem über Beschwerden von Menschen, die behaupten, durch die Tätigkeit von Organen ausländischer Sicherheitsbehörden im Bundesgebiet in ihren Rechten verletzt zu sein, sofern nicht nach völkerrechtlichen Vereinbarungen ein anderes Beschwerderecht besteht. Die §§ 88, 90 und 91 SPG gelten.
+§ 17. (1) Auf Beschwerden von Menschen, die behaupten, durch das Einschreiten der Organe des öffentlichen Sicherheitsdienstes im Ausland in ihren Rechten verletzt worden zu sein, finden die §§ 88, 90 und 91 SPG mit der Maßgabe Anwendung, daß örtlich zuständig das Verwaltungsgericht jenes Landes ist, von dem aus die Organe des öffentlichen Sicherheitsdienstes die Grenze überschritten haben.
+(2) Die Landesverwaltungsgerichte erkennen außerdem über Beschwerden von Menschen, die behaupten, durch die Tätigkeit von Organen ausländischer Sicherheitsbehörden im Bundesgebiet in ihren Rechten verletzt zu sein, sofern nicht nach völkerrechtlichen Vereinbarungen ein anderes Beschwerderecht besteht. Die §§ 88, 90 und 91 SPG gelten.
 (3) Ist das Einschreiten der Organe der ausländischen Sicherheitsbehörden, gegen das sich die Beschwerde richtet, sonst keiner Behörde zurechenbar, so findet im Umfang der Beschwerde eine Zurechnung zur Landespolizeidirektion jenes Landes statt, in dem eingeschritten worden ist. Gleiches gilt für die Geltendmachung von Schadenersatzansprüchen gegenüber dem Bund.
 (4) Der Beschwerdeführer kann sich in einer Beschwerde nach den Abs. 1 oder 2 nicht auf ausländisches Recht berufen.
 
