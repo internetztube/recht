@@ -55,16 +55,10 @@ Berufes als Arzt für Allgemeinmedizin.
 (4) Auf Gemeindeärzte des Dienststandes und auf Gemeindeärzte, die gemäß § 23 Abs. 2 in den Ruhestand versetzt worden sind, findet Abs. 2 lit. c und Abs. 3 keine Anwendung.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG12001632","since":"1972-01-01"} -->
+<!-- {"label":"§ 5","id":"LBG40015911","since":"2014-01-01","amended_by":"LGBl. Nr. 49/2013"} -->
 
 **§ 5**
-**Vakanz der Gemeindearztstelle, Stellenausschreibung**
-(1) Wird die Stelle eines Gemeindearztes (Kreisarztes) frei, so hat die Gemeinde (der Sanitätskreis) die Stelle unverzüglich im Landesamtsblatt derart auszuschreiben, daß den Bewerbern für die an den Gemeinderat zu richtenden Gesuche eine Frist von mindestens sechs Wochen nach Erscheinen des Landesamtsblattes offensteht. Gleichzeitig hat der Gemeinderat unter Bedachtnahme auf § 4 Abs. 1 und 2 einen Arzt mit den gemeindeärztlichen Aufgaben bis zur Wiederbesetzung der Stelle zu betrauen und hievon die Bezirkshauptmannschaft zu verständigen.
-(2) Das Gesuch ist mit Geburtsurkunde, Staatsbürgerschaftsnachweis, Diplom oder einer beglaubigten Abschrift des Diploms, sowie den Zeugnissen über die Ausbildung und bisherige Tätigkeit zu belegen. Dem Gesuche ist überdies ein amtsärztliches Zeugnis über den Gesundheitszustand des Bewerbers anzuschließen.
-(3) Die Bewerbungen sind vor Beschlußfassung über die Anstellung an die Ärztekammer für Burgenland zur Stellungnahme zu übersenden. Für die Abgabe der Stellungnahme ist eine Frist von mindestens vier Wochen einzuräumen.
-(4) Jede freie Stelle eines Gemeindearztes (Kreisarztes) ist spätestens binnen vier Monaten nach deren Freiwerden zu besetzen. Die erfolgte Anstellung des Gemeindearztes ist unverzüglich dem Amte der Landesregierung und der Bezirkshauptmannschaft mitzuteilen.
-(5) Durch die Betrauung eines Arztes mit den gemeindeärztlichen Aufgaben im Sinne des Abs. 1 zweiter Satz wird ein Dienstverhältnis nicht begründet.
-(6) Hinsichtlich der Vergütung für die Tätigkeit des mit den gemeindeärztlichen Aufgaben betrauten Arztes und hinsichtlich der Reisekostenvergütung gilt § 18 Abs. 5 und 6 sinngemäß.
+(Anm: entfallen mit LGBl. Nr. 49/2013)
 
 ## § 6
 <!-- {"label":"§ 6","id":"LBG12001628","since":"1972-01-01"} -->
@@ -78,13 +72,13 @@ Der Gemeindearzt antwortet unter Leistung eines Handschlages:
 (2) Ein Gelöbnis unter Bedingungen oder mit Zusätzen gilt als verweigert; die Beifügung einer religiösen Eidesformel ist zulässig.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40009711","since":"2009-01-01","amended_by":"LGBl. Nr. 76/2009"} -->
+<!-- {"label":"§ 7","id":"LBG40015912","since":"2014-01-01","amended_by":"LGBl. Nr. 49/2013"} -->
 
 **2. Abschnitt**
 **Gemeindeverbände (Sanitätskreise)**
 **§ 7**
 **Bildung, Änderung und Auflösung**
-(1) Die Landesregierung kann zur gemeinsamen Anstellung von Ärzten (Kreisärzten) und zur Besorgung der sich aus diesem Gesetz ergebenden, die Kreisärzte betreffenden dienstrechtlichen Maßnahmen durch Verordnung aus Gemeinden desselben politischen Bezirkes Gemeindeverbände bilden. Hiebei ist unter Berücksichtigung der Bevölkerungszahl und Flächenausdehnung der Gemeinden sowie der berechtigten wirtschaftlichen Interessen der Kreisärzte auf die Erzielung einer weitgehenden Minderung der den Gemeinden erwachsenden Belastungen Bedacht zu nehmen.
+(1) (Anm: Abs. 1 ist laut LGBl. Nr. 49/2013 nicht anzuwenden)
 (2) In den Verordnungen ist, unter Bedachtnahme auf die kundgemachte Volkszahl nach der letzten Volkszählung und die Verkehrslage der beteiligten Gemeinden, zu bestimmen, in welchen Gemeinden die Gemeindeverbände ihren Sitz haben. In der Verordnung sind auch die Berufssitze der Kreisärzte zu bestimmen.
 (3) Die Gemeindeverbände sind aufzulösen oder zu ändern, wenn sie den Bedingungen ihres Bestandes (Abs. 1) nicht mehr entsprechen.
 (4) Vor Bildung, Änderung oder Auflösung von Gemeindeverbänden sind die Gemeinderäte der zu einem Gemeindeverband zusammenzuschließenden bzw. zusammengeschlossenen Gemeinden und, wenn hiebei eine Gemeinde einem Sanitätskreis angehört, die Gemeinderäte sämtlicher diesem Sanitätskreis angehörigen Gemeinden sowie die Ärztekammer für Burgenland zu hören.
@@ -286,7 +280,7 @@ Scheidet ein definitiver Gemeindearzt aus dem im § 21 Abs. 1 Z 7 angeführten G
 Hinsichtlich des Ersatzes zu Unrecht empfangener Leistungen (Übergenüsse) und hinsichtlich der Verjährung des Anspruches auf rückständige Leistungen und des Rechtes auf Rückforderung zu Unrecht entrichteter Leistungen finden die Bestimmungen der §§ 14 und 15 LBBG 2001 sinngemäß Anwendung.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40005225","since":"2005-06-01","amended_by":"LGBl. Nr. 36/2005"} -->
+<!-- {"label":"§ 25","id":"LBG40017519","since":"2014-01-01","amended_by":"LGBl. Nr. 53/2015"} -->
 
 **4. Abschnitt**
 **Pensionsansprüche**
@@ -307,12 +301,12 @@ Hinsichtlich des Ersatzes zu Unrecht empfangener Leistungen (Übergenüsse) und 
 (2) Die Bemessungsgrundlage der Abfertigung der Witwe und der Waise gemäß § 30 Abs. 4 LBPG 2002 bildet der jeweilige Anfangsgehalt eines Landesbeamten der Verwendungsgruppe A.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG40005227","since":"2005-06-01","amended_by":"LGBl. Nr. 36/2005"} -->
+<!-- {"label":"§ 27","id":"LBG40015913","since":"2014-01-01","amended_by":"LGBl. Nr. 49/2013"} -->
 
 **§ 27**
 **Ruhegenußvordienstzeiten**
 (1) Zeiten, während der der Gemeindearzt mit den Aufgaben eines Gemeinde- bzw. Kreisarztes anläßlich der Erledigung der Gemeindearztstelle bis zu deren Wiederbesetzung betraut war, sind in vollem Ausmaße als Ruhegenußvordienstzeiten anzurechnen.
-(2) Die Zeit einer selbständigen Ausübung des ärztlichen Berufes ist dem Gemeindearzt zur Hälfte als Ruhegenußvordienstzeit anzurechnen. Zeiten der Ausübung einer anderen selbständigen Erwerbstätigkeit sind von einer Anrechnung ausgeschlossen.
+(2) Zeiten der Ausübung einer selbständigen Erwerbstätigkeit können auf Antrag ganz oder teilweise als Ruhegenussvordienstzeit angerechnet werden. Die Zeit einer selbständigen Ausübung des ärztlichen Berufes ist zumindest zur Hälfte als Ruhegenussvordienstzeit anzurechnen.
 (3) Im übrigen gelten die Bestimmungen der des 8. Abschnittes des 2. Hauptstückes des LBPG 2002.
 
 ## § 28
@@ -371,7 +365,7 @@ der Beschuldigte seinen Berufssitz hat,
 - 4. zwei Gemeinde- bzw. Kreisärzten.
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG12001681","since":"1972-01-01"} -->
+<!-- {"label":"§ 34","id":"LBG40015914","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 34**
 **Disziplinaroberkommission**
@@ -382,7 +376,7 @@ der Beschuldigte seinen Berufssitz hat,
 - 4. zwei Gemeinde- bzw. Kreisärzten.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG12001682","since":"1972-01-01"} -->
+<!-- {"label":"§ 35","id":"LBG40015915","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 35**
 **Bestellung der Mitglieder der Disziplinarkommission und Disziplinaroberkommission**
@@ -391,14 +385,14 @@ der Beschuldigte seinen Berufssitz hat,
 (3) Die dem Stande der Gemeinde- und Kreisärzte angehörenden Mitglieder der Disziplinarkommission und der Disziplinaroberkommission sind auf Grund eines Vorschlages der Ärztekammer für Burgenland zu bestellen. Die Ärztekammer für Burgenland ist zur Einbringung eines Vorschlages unter Setzung einer angemessenen Frist schriftlich aufzufordern. Kommt die Ärztekammer für Burgenland dieser Aufforderung nicht fristgemäß nach, hat die Landesregierung die Bestellung vorzunehmen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG12001683","since":"1972-01-01"} -->
+<!-- {"label":"§ 36","id":"LBG40017522","since":"2014-01-01","amended_by":"LGBl. Nr. 53/2015"} -->
 
 **§ 36**
 **Bestellung des Disziplinaranwaltes**
 Der Landeshauptmann hat aus dem Stande der rechtskundigen Landesbeamten für die Disziplinarkommission und die Disziplinaroberkommission je einen Disziplinaranwalt und dessen Stellvertreter zu bestellen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG40009713","since":"2009-01-01","amended_by":"LGBl. Nr. 76/2009"} -->
+<!-- {"label":"§ 37","id":"LBG40015916","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **6. Abschnitt**
 **Kostentragung**
@@ -409,7 +403,7 @@ Der Landeshauptmann hat aus dem Stande der rechtskundigen Landesbeamten für die
 (3) Das Amt der Landesregierung hat die Beiträge zum Pensionsaufwand (Abs. 1) den Gemeinden und Sanitätskreisen halbjährlich im nachhinein vorzuschreiben. Nach Ablauf eines Monates nach erfolgter Vorschreibung nicht entrichtete Beiträge (Rückstände) können im Verwaltungswege eingebracht werden (§ 1 Abs. 1 Z 3 VVG).
 
 ## § 38
-<!-- {"label":"§ 38","id":"LBG40009714","since":"2009-01-01","amended_by":"LGBl. Nr. 76/2009"} -->
+<!-- {"label":"§ 38","id":"LBG40015919","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 38**
 **Aufbringung der Mittel durch die Gemeinden (die Sanitätskreise)**
@@ -465,7 +459,7 @@ Die in den Angelegenheiten des § 39 Abs. 3 Ziff. 2, 6 und 7 gefaßten Beschlüs
 Der Instanzenzug gegen Bescheide des Obmannes des Sanitätsausschusses in Angelegenheiten des eigenen Wirkungsbereiches (§ 2) geht an den Sanitätsausschuß. Der Sanitätsausschuß übt auch die in den verfahrensrechtlichen Bestimmungen vorgesehenen oberbehördlichen Befugnisse aus.
 
 ## § 43
-<!-- {"label":"§ 43","id":"LBG40005232","since":"2005-06-01","amended_by":"LGBl. Nr. 36/2005"} -->
+<!-- {"label":"§ 43","id":"LBG40015917","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 43**
 **Vorstellung**
@@ -503,8 +497,15 @@ Der Instanzenzug gegen Bescheide des Obmannes des Sanitätsausschusses in Angele
 **§ 46**
 (Anm.: entfallen mit LGBl. Nr. 36/2005)
 
+## § 46a
+<!-- {"label":"§ 46a","id":"LBG40015920","since":"2014-01-01","amended_by":"LGBl. Nr. 49/2013"} -->
+
+**§ 46a**
+**Rückwirkendes Inkrafttreten von Verordnungen**
+Verordnungen auf Grund dieses Gesetzes dürfen auch rückwirkend, frühestens jedoch mit 1. Jänner 2014, in Kraft gesetzt werden.
+
 ## § 47
-<!-- {"label":"§ 47","id":"LBG40009715","since":"2009-12-03","amended_by":"LGBl. Nr. 76/2009"} -->
+<!-- {"label":"§ 47","id":"LBG40015918","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 47**
 **Inkrafttreten des Gesetzes und Aufhebung älteren Rechtes**
