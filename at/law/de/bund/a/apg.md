@@ -89,14 +89,14 @@ nicht übersteigt;
 <!-- {"label":"§ 6","id":"NOR40167870","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Invaliditäts-, Berufsunfähigkeits- und Erwerbsunfähigkeitspension, Ausmaß**
-§ 6. (1) Wird die Invaliditäts- oder Berufsunfähigkeits- oder Erwerbsunfähigkeitspension nach Vollendung des 60. Lebensjahres in Anspruch genommen, so bestimmt sich das Ausmaß der Leistung nach § 5, wobei abweichend von § 5 Abs. 3 das Höchstausmaß der Verminderung bei einem Pensionsantritt vor dem Regelpensionsalter
+§ 6. (1) Wird die Invaliditäts- oder Berufsunfähigkeits- oder Erwerbsunfähigkeitspension nach Vollendung des 60. Lebensjahres in Anspruch genommen, so bestimmt sich das Ausmaß der Leistung nach § 5, wobei das Höchstausmaß der Verminderung bei einem Pensionsantritt vor dem Regelpensionsalter
 - 1. 13,8 % dieser Leistung beträgt oder
 - 2. 11 % dieser Leistung beträgt, wenn mindestens 120 Schwerarbeitsmonate innerhalb der letzten 240 Kalendermonate vor dem Stichtag vorliegen.
 (2) Wird die Invaliditäts- oder Berufsunfähigkeits- oder Erwerbsunfähigkeitspension vor Vollendung des 60. Lebensjahres in Anspruch genommen, so sind zu ermitteln:
 - 1. die Leistung nach § 5 unter Anwendung des Abs. 1 Z 1 und 2, wobei die Z 2 nur auf Personen anzuwenden ist, die das 57. Lebensjahr vollendet haben;
 - 2. die Zahl der Monate ab dem Stichtag (§ 223 Abs. 2 ASVG) bis zum Monatsersten nach Vollendung des 60. Lebensjahres (Zurechnungsmonate); fällt der Zeitpunkt der Vollendung des 60. Lebensjahres selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Halbsatzes.
 Das Ausmaß der Leistung ergibt sich aus der Leistung nach Z 1, wenn die Zahl der Versicherungsmonate den Wert von 476 Monaten übersteigt, sonst aus der Vervielfachung der Leistung nach Z 1 mit der Summe aus den Versicherungsmonaten und Zurechnungsmonaten, die den Wert von 476 Monaten nicht übersteigen darf, geteilt durch die Zahl der Versicherungsmonate.
-(3) Bei der Anwendung des Abs. 2 sind Teilgutschriften, die bis zum Ablauf des Kalenderjahres der Vollendung des 18. Lebensjahres erworben wurden, sowie die darauf entfallenden Versicherungszeiten nur dann zu berücksichtigen, wenn dies für die versicherte Person günstiger ist.
+(3) Liegen ausschließlich Versicherungsmonate nach diesem Bundesgesetz vor, so sind bei der Anwendung des Abs. 2 jene Teilgutschriften, die bis zum Ablauf des Kalenderjahres der Vollendung des 18. Lebensjahres erworben wurden, sowie die darauf entfallenden Versicherungszeiten nur dann zu berücksichtigen, wenn dies für die versicherte Person günstiger ist.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40060231","since":"2005-01-01"} -->
@@ -241,12 +241,12 @@ die §§ 25 Abs. 7 GSVG und 23 Abs. 12 BSVG sind in diesen Fällen nicht anzuwen
 (3a) Für die Erfüllung der Mindestversicherungszeit nach § 4 Abs. 1 gelten als Versicherungsmonate auch Ersatzzeiten der Kindererziehung nach den §§ 227a ASVG, 116a GSVG und 107a BSVG, die vor dem 1. Jänner 2005 erworben wurden.
 (3b) Für die Erfüllung der Mindestversicherungszeit nach § 4 Abs. 1 gelten als Versicherungsmonate einer Erwerbstätigkeit auch die im § 4 Abs. 5 genannten Zeiten einer Selbstversicherung, einer Weiterversicherung und einer Familienhospizkarenz, die vor dem 1. Jänner 2005 erworben wurden.
 (4) Für Personen, die vor dem 1. Jänner 1954 geboren sind und eine Korridorpension (§ 4 Abs. 2) beanspruchen, ist die Verminderung der Leistung nach § 15 Abs. 4 Z 1 und 2 in der am 31. Dezember 2010 geltenden Fassung durchzuführen, wenn sie eine vorzeitige Alterspension nach § 607 Abs. 10 ASVG (§ 298 Abs. 10 GSVG, § 287 Abs. 10 BSVG) erst nach Vollendung des 62. Lebensjahres in Anspruch nehmen könnten. Im Übrigen hat die Berechnung der Leistung nach den Bestimmungen für die Alterspension nach dem ASVG oder GSVG oder BSVG zu erfolgen; Abs. 5 letzter Satz ist anzuwenden.
-(4a) Für Personen, die nach dem 31. Dezember 1953 und vor dem 1. Jänner 1955 geboren sind und eine Korridorpension (§ 4 Abs. 2) beanspruchen, ist die Verminderung der Leistung nach § 15 Abs. 4 Z 1 und 2 durchzuführen; Abs. 4 letzter Satz und Abs. 5 letzter Satz sind anzuwenden.
+(4a) Für Personen, die nach dem 31. Dezember 1953 und vor dem 1. Jänner 1955 geboren sind und eine Korridorpension (§ 4 Abs. 2) beanspruchen, ist die Verminderung der Leistung nach § 15 Abs. 4 Z 1 und 2 in der am 31. Dezember 2013 geltenden Fassung durchzuführen; Abs. 4 letzter Satz und Abs. 5 letzter Satz sind anzuwenden.
 (5) Für Personen, die vor dem 1. Jänner 1955 geboren sind und eine Schwerarbeitspension (§ 4 Abs. 3) beanspruchen, hat die Berechnung der Leistung nach den Bestimmungen für die Invaliditäts- oder Berufsunfähigkeits- oder Erwerbsunfähigkeitspension nach dem ASVG oder GSVG oder BSVG zu erfolgen. Für den Wegfall der so ermittelten Leistung sowie für eine Erhöhung der Leistung nach Erreichung des Regelpensionsalters gilt § 9 dieses Bundesgesetzes.
 (6) Abweichend von § 4 Abs. 1 bestimmt sich das Anfallsalter für weibliche Versicherte, die das 60. Lebensjahr vor dem 1. Jänner 2024 vollenden, nach § 253 Abs. 1 ASVG (§ 130 Abs. 1 GSVG, § 121 Abs. 1 BSVG); für weibliche Versicherte, die das 60. Lebensjahr am oder nach dem 1. Jänner 2024 vollenden, bestimmt sich das Anfallsalter nach § 3 des Bundesverfassungsgesetzes über unterschiedliche Altersgrenzen von männlichen und weiblichen Sozialversicherten, BGBl. Nr. 832/1992.
 (7) Der in § 6 Abs. 2 letzter Satz genannte Wert von 476 Monaten verringert sich laut Anlage 5 zu diesem Bundesgesetz, wenn die Verminderung der Leistung auf Grund des Pensionsantrittes vor dem Regelpensionsalter geringer als 15% ist, sodass der Wert im Fall einer Verminderung von 0% 404,49 Monate beträgt; der so ermittelte Wert ist ganzzahlig zu runden.
 (8) Die erstmalige Kontomitteilung nach § 13 an eine versicherte Person hat unter Berücksichtigung des § 10 Abs. 2 alle bis zum Zeitpunkt dieser Mitteilung erworbenen Teilgutschriften sowie die bis dahin erworbene Gesamtgutschrift zu enthalten.
-(9) Auf Personen, die nach dem 31. Dezember 1954 geboren und am Stichtag (§ 223 Abs. 2 ASVG) der knappschaftlichen Pensionsversicherung leistungszugehörig sind, sind, wenn dies nach Durchführung der Parallelrechnung nach § 15 für die versicherte Person günstiger ist, bis zum Ablauf des 31. Dezember 2025 ausschließlich die Bestimmungen des Vierten und Zehnten Teiles des ASVG in der am 31. Dezember 2004 geltenden Fassung anzuwenden.
+(9) Auf Personen, die nach dem 31. Dezember 1954 geboren und am Stichtag (§ 223 Abs. 2 ASVG) der knappschaftlichen Pensionsversicherung leistungszugehörig sind, sind, wenn dies nach Ermittlung des Pensionsausmaßes nach den §§ 5 bis 7 nach § 15 für die versicherte Person günstiger ist, bis zum Ablauf des 31. Dezember 2025 ausschließlich die Bestimmungen des Vierten und Zehnten Teiles des ASVG in der am 31. Dezember 2004 geltenden Fassung anzuwenden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40071312","since":"2005-11-19","amended_by":"BGBl. I Nr. 132/2005"} -->
@@ -316,17 +316,26 @@ die §§ 25 Abs. 7 GSVG und 23 Abs. 12 BSVG sind in diesen Fällen nicht anzuwen
 - 1. mit 1. Jänner 2013 die §§ 4 Abs. 2 Z 1 sowie 5 Abs. 2 und 3;
 - 2. mit 1. Jänner 2014 die §§ 15 samt Überschrift und 16 Abs. 9 sowie die Anlage 7.
 (2) § 4 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2012 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 2012 liegt, und zwar so, dass das Mindestausmaß von 480 Versicherungsmonaten bei Stichtagen im Kalenderjahr 2013 durch 456, bei Stichtagen im Kalenderjahr 2014 durch 462, bei Stichtagen im Kalenderjahr 2015 durch 468 und bei Stichtagen im Kalenderjahr 2016 durch 474 Versicherungsmonate ersetzt wird. Personen, die die Anspruchsvoraussetzungen für die Korridorpension – mit Ausnahme der in § 4 Abs. 2 Z 2 in Verbindung mit Abs. 6 genannten Voraussetzung – unter Annahme einer früheren Antragstellung bereits erfüllt haben, bleibt dieser Pensionsanspruch gewahrt.
-(3) Auf weibliche Versicherte, die vor dem 1. Jänner 1959 geboren sind und bis zum Ablauf des 31. Dezember 2013 die Anspruchsvoraussetzungen für die vorzeitige Alterspension nach § 607 Abs. 12 ASVG (§ 298 Abs. 12 GSVG, § 287 Abs. 12 BSVG) – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag – erfüllen, ist § 5 Abs. 2 so anzuwenden, dass an die Stelle von 0,35 % der Wert von 0,1 % tritt.
+(3) Auf weibliche Versicherte, die vor dem 1. Jänner 1959 geboren sind und bis zum Ablauf des 31. Dezember 2013 die Anspruchsvoraussetzungen für die vorzeitige Alterspension nach § 607 Abs. 12 ASVG (§ 298 Abs. 12 GSVG, § 287 Abs. 12 BSVG) – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag – erfüllen, ist § 5 Abs. 2 in Versicherungsfällen mit einem Stichtag nach dem 31. Dezember 2013 so anzuwenden, dass an die Stelle von 0,35 % folgende Werte treten:
+- 1. für Versicherte, die vor dem 1. Jänner 1956 geboren sind, 0,1 %;
+- 2. für Versicherte, die nach dem 31. Dezember 1955 und vor dem 1. Jänner 1957 geboren sind, 0,14 %;
+- 3. für Versicherte, die nach dem 31. Dezember 1956 und vor dem 1. Jänner 1958 geboren sind, 0,17 %;
+- 4. für Versicherte, die nach dem 31. Dezember 1957 und vor dem 1. Jänner 1959 geboren sind, 0,2 %.
 (4) Im Fall der Inanspruchnahme einer vorzeitigen Alterspension bei langer Versicherungsdauer nach dem ASVG, GSVG und BSVG (einschließlich einer vorzeitigen Alterspension nach § 607 Abs. 12 ASVG, § 298 Abs. 12 GSVG und § 287 Abs. 12 BSVG sowie § 617 Abs. 13 ASVG, § 306 Abs. 10 GSVG und § 295 Abs. 11 BSVG) ist diese nach § 5 Abs. 1 zu berechnen. Bei einem Pensionsantritt vor dem Monatsersten nach der Erreichung des Regelpensionsalters (§§ 4 Abs. 1 und 16 Abs. 6) ist das Ausmaß der monatlichen Bruttoleistung um 0,35 % für jeden Monat des früheren Pensionsantrittes zu vermindern. Die Verminderung der Leistung bei einem Pensionsantritt vor dem Regelpensionsalter darf 15 % dieser Leistung nicht überschreiten.
 (5) Für männliche Versicherte, die nach dem 31. Dezember 1954 und vor dem 1. Jänner 1959 und für weibliche Versicherte, die nach dem 31. Dezember 1958 und vor dem 1. Jänner 1964 geboren sind und eine vorzeitige Alterspension nach § 607 Abs. 14 ASVG (§ 298 Abs. 13a GSVG, § 287 Abs. 13a BSVG) in Anspruch nehmen, ist § 5 Abs. 2 so anzuwenden, dass die Verminderung des Wertes nach § 5 Abs. 1 für jeden Monat des früheren Pensionsantrittes 0,15 % beträgt.
+(6) Im Fall der Inanspruchnahme einer vorzeitigen Alterspension nach den Abs. 3 bis 5 ist
+- 1. für den Wegfall ausschließlich § 9 Abs. 1 anzuwenden;
+- 2. für die Erhöhung nach Vollendung des Regelpensionsalters ausschließlich § 9 Abs. 2 anzuwenden, und zwar so, dass die Leistung
+  - a) für jeden Monat, in dem eine in Abs. 3 oder 4 genannte vorzeitige Alterspension weggefallen ist, um 0,55% zu erhöhen ist;
+  - b) für jeden Monat, in dem die in Abs. 5 genannte vorzeitige Alterspension weggefallen ist, um 0,312% zu erhöhen ist.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40167873","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 86/2013 (10. Novelle)**
 § 26. (1) Die §§ 6 Abs. 3, 13 Abs. 4, 15 Abs. 2 Z 8, Abs. 4 Z 2, Abs. 8 und Abs. 9a bis 11 sowie 25 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2013 treten mit 1. Jänner 2014 in Kraft.
-(2) Besteht am 1. Jänner 2014 Anspruch auf eine Pensionsleistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit oder aus dem Versicherungsfall der Erwerbsunfähigkeit, so ist die Kontoerstgutschrift abweichend von § 15 in der am 1. Jänner 2014 geltenden Fassung das 14fache der am 31. Dezember 2013 gebührenden Pensionsleistung.
-(3) Wurden in den Fällen des Abs. 2 während des Anspruches auf eine Pensionsleistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit oder der Erwerbsunfähigkeit Zeiten der Pflichtversicherung in der Pensionsversicherung nach dem ASVG, GSVG, FSVG oder BSVG auf Grund einer Erwerbstätigkeit vor dem 1. Jänner 2014 erworben, so ist für diese Versicherungsmonate ein Ausgangsbetrag nach § 15 Abs. 2 zu berechnen. Das 14-fache dieses Ausgangsbetrages ist der Kontoerstgutschrift nach Abs. 2 zuzuzählen.
+(2) Besteht am 31. Dezember 2013 Anspruch auf eine Pensionsleistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit oder aus dem Versicherungsfall der Erwerbsunfähigkeit, so ist die Kontoerstgutschrift nach § 15 zu ermitteln.
+(3) Tritt bei Anspruch auf eine Pensionsleistung nach Abs. 2 nach dem Ende des Leistungsanspruchs (erneut) der Versicherungsfall der geminderten Arbeitsfähigkeit oder der Erwerbsunfähigkeit oder der Versicherungsfall des Alters ein, so darf das Ausmaß der neuen Pensionsleistung nicht das Ausmaß der am 31. Dezember 2013 gebührenden und mit dem Produkt der Aufwertungszahlen (§ 108a ASVG) bis zum Kalenderjahr, in das der neue Stichtag fällt, vervielfachten Pensionsleistung unterschreiten.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40154109","since":"2013-07-31","amended_by":"BGBl. I Nr. 138/2013"} -->
@@ -546,3 +555,46 @@ die §§ 25 Abs. 7 GSVG und 23 Abs. 12 BSVG sind in diesen Fällen nicht anzuwen
 | 38 | 1 948 € | 64 | 2 066 € |
 | 39 | 1 959 € | ab 65 | 1 947 € |
 | 40 | 1 955 € |
+
+## Anl. 7
+<!-- {"label":"Anl. 7","id":"NOR40167874","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
+
+**Anlage 7**
+Aufwertungsfaktoren für die Ermittlung der Kontoerstgutschrift
+| Jahr | Aufwertungsfaktor | Jahr | Aufwertungsfaktor |
+| 1955 | 20,681 | 1991 | 1,635 |
+| 1956 | 19,500 | 1992 | 1,552 |
+| 1957 | 18,461 | 1993 | 1,473 |
+| 1958 | 17,822 | 1994 | 1,428 |
+| 1959 | 17,320 | 1995 | 1,378 |
+| 1960 | 15,699 | 1996 | 1,336 |
+| 1961 | 14,249 | 1997 | 1,336 |
+| 1962 | 12,846 | 1998 | 1,314 |
+| 1963 | 11,759 | 1999 | 1,291 |
+| 1964 | 10,775 | 2000 | 1,281 |
+| 1965 | 9,756 | 2001 | 1,268 |
+| 1966 | 9,007 | 2002 | 1,250 |
+| 1967 | 8,246 | 2003 | 1,242 |
+| 1968 | 7,705 | 2004 | 1,226 |
+| 1969 | 7,054 | 2005 | 1,203 |
+| 1970 | 6,435 | 2006 | 1,165 |
+| 1971 | 5,761 | 2007 | 1,141 |
+| 1972 | 5,069 | 2008 | 1,116 |
+| 1973 | 4,501 | 2009 | 1,071 |
+| 1974 | 3,938 | 2010 | 1,051 |
+| 1975 | 3,631 | 2011 | 1,035 |
+| 1976 | 3,356 | 2012 | 1,000 |
+| 1977 | 3,113 |
+| 1978 | 2,916 |
+| 1979 | 2,751 |
+| 1980 | 2,596 |
+| 1981 | 2,438 |
+| 1982 | 2,332 |
+| 1983 | 2,250 |
+| 1984 | 2,155 |
+| 1985 | 2,051 |
+| 1986 | 1,994 |
+| 1987 | 1,936 |
+| 1988 | 1,892 |
+| 1989 | 1,832 |
+| 1990 | 1,735 |
