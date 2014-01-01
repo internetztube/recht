@@ -322,9 +322,9 @@ Ein Verzicht auf Bezüge und Sitzungsgelder ist zulässig.
 **§ 31**
 **Verweisungen auf andere Gesetze**
 (1) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der nachstehend angeführten Fassung und mit dem nachstehend angeführten Titel anzuwenden:
-- 1. Bundesverfassungsgesetz über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, in der Fassung des Bundesverfassungsgesetzes BGBl. I Nr. 59/2012,
-- 2. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2012,
-- 3. Gewerbliches Sozialversicherungsgesetz - GSVG, BGBl. Nr. 560/1978, in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2012.
+- 1. Bundesverfassungsgesetz über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, in der Fassung des Bundesverfassungsgesetzes BGBl. I Nr. 209/2013,
+- 2. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 187/2013 und der Kundmachung BGBl. II Nr. 434/2013,
+- 3. Gewerbliches Sozialversicherungsgesetz - GSVG, BGBl. Nr. 560/1978, in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2013 und der Kundmachung BGBl. II Nr. 434/2013.
 (2) Soweit in diesem Gesetz auf andere Landesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 32
@@ -346,6 +346,8 @@ Die Gemeinden haben ihre in diesem Gesetz geregelten Aufgaben im eigenen Wirkung
 - 2. § 26 Abs. 1a und 2, § 27 Abs. 3 und § 35 Abs. 1 mit 1. Jänner 2013.
 (4) Die in § 2 Abs. 2 vorgesehene Anpassung des Ausgangsbetrags gemäß § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre richtet sich für die Kalenderjahre 2010, 2011, 2012 und 2013 nach § 11 Abs. 14, 15, 16, 17, 18, 19 und 20 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre.
 (5) § 35 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 67/2013 tritt mit 1. Jänner 2014 in Kraft.
+(6) Die in § 2 Abs. 2 vorgesehene Anpassung des Ausgangsbetrags gemäß § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre richtet sich für das Kalenderjahr 2014 nach § 11 Abs. 21 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre.
+(7) § 31 Abs. 1 Z 1 bis 3 und § 33 Abs. 6 in der Fassung des Gesetzes LGBl. Nr. 7/2014 treten mit 1. Jänner 2014 in Kraft.
 
 ## § 34
 <!-- {"label":"§ 34","id":"LBG12007010","since":"1998-07-01"} -->
