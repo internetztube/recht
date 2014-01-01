@@ -162,7 +162,7 @@ language_status: "official"
 (13) Die Bundesministerin oder der Bundesminister kann im Falle der drohenden oder eingetretenen Zahlungsunfähigkeit der Universität ein Sanierungskonzept als verbindlichen Rahmen für ihre Wirtschaftsführung vorgeben, welches dem Ziel dient, im Rahmen einer geordneten Gebarung die künftige, dauerhafte Leistungsfähigkeit der Universität zu erreichen. Das Sanierungskonzept kann die Bestellung einer Universitätskuratorin, eines Universitätskurators oder von mehreren Universitätskuratorinnen oder Universitätskuratoren beinhalten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40153053","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
+<!-- {"label":"§ 13","id":"NOR40153052","since":"2014-01-01","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **Leistungsvereinbarung**
 § 13. (1) Die Leistungsvereinbarung ist ein öffentlich-rechtlicher Vertrag. Sie ist zwischen den einzelnen Universitäten und dem Bund im Rahmen der Gesetze für jeweils drei Jahre abzuschließen.
@@ -219,7 +219,7 @@ Die Wissensbilanz hat einen Berichtsteil zu enthalten, der auf der Basis der Lei
 (10) Die Bundesministerin oder der Bundesminister stellt von Amts wegen oder auf Antrag bescheidmäßig die aus einer Leistungsvereinbarung nach Abs. 1 oder Abs. 8 folgenden Verpflichtungen fest. Die Universität hat in diesem Verfahren Parteistellung sowie das Recht, gegen den das Verfahren abschließenden Bescheid vor dem Verwaltungsgerichtshof Beschwerde zu führen.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40054377","since":"2004-10-01","amended_by":"BGBl. I Nr. 96/2004"} -->
+<!-- {"label":"§ 13a","id":"NOR40150691","since":"2014-01-01","amended_by":"BGBl. I Nr. 79/2013"} -->
 
 **Schlichtungskommission**
 § 13a. (1) Zur Entscheidung über Anträge nach § 13 Abs. 8 ist eine Schlichtungskommission beim Bundesministerium für Bildung, Wissenschaft und Kultur zu errichten.
@@ -227,7 +227,7 @@ Die Wissensbilanz hat einen Berichtsteil zu enthalten, der auf der Basis der Lei
 (3) Die Beisitzer müssen eine entsprechende Tätigkeit in der wissenschaftlichen Lehre und Forschung oder im Universitätsmanagement aufweisen, die zur sachkundigen Beurteilung von Fragen der Steuerung und Finanzierung von Universitäten qualifiziert. Die Mitglieder der Schlichtungskommission dürfen keine Mitarbeiterinnen oder Mitarbeiter des für die Angelegenheiten der Universitäten zuständigen Bundesministeriums und keine Universitätsangehörigen gemäß § 94 der beteiligten Universität sein. Sie dürfen nicht Mitglieder der Bundesregierung oder einer Landesregierung, Mitglieder des Nationalrats, des Bundesrats oder eines sonstigen allgemeinen Vertretungskörpers und Funktionäre einer politischen Partei sowie Personen, die eine dieser Funktionen in den letzten vier Jahren ausgeübt haben, sein. Ferner müssen sie die Gewähr der Unabhängigkeit und Unparteilichkeit gegenüber den Parteien des Verfahrens erfüllen.
 (4) Die Schlichtungskommission hat auf das Verfahren das Allgemeine Verwaltungsverfahrensgesetz 1991 anzuwenden, sofern dieses Bundesgesetz nicht anderes anordnet. Der Schlichtungskommission sind von den Parteien alle sachdienlichen Informationen zugänglich zu machen. Sie kann ferner bei Bedarf geeignete Personen als Sachverständige heranziehen. Im Übrigen ist die Geschäftsordnung der Schlichtungskommission von der Bundesministerin oder vom Bundesminister nach Anhörung der oder des Vorsitzenden durch Verordnung zu regeln. Vor der Erlassung eines Bescheides hat die Schlichtungskommission auf den Abschluss oder die einvernehmliche Abänderung einer Leistungsvereinbarung innerhalb einer vierwöchigen Frist ab Antragstellung hinzuwirken.
 (5) Die Bundesministerin oder der Bundesminister hat die Vorsitzende oder den Vorsitzenden oder deren Stellvertreter mit Bescheid des Amtes zu entheben, wenn sich ergibt, dass die Voraussetzungen für die Bestellung nicht gegeben waren oder sie sich einer groben Verletzung oder dauernden Vernachlässigung ihrer Amtspflichten schuldig gemacht haben. Wird die Vorsitzende oder der Vorsitzende enthoben, ist die Stellvertreterin oder der Stellvertreter für die Dauer der laufenden Verfahren heranzuziehen, bis eine neue Vorsitzende oder ein neuer Vorsitzender bestellt wird.
-(6) Die Mitglieder der Schlichtungskommission sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden. Entscheidungen der Schlichtungskommission unterliegen weder der Aufhebung noch der Abänderung im Verwaltungsweg. Gegen die Entscheidung ist die Anrufung des Verwaltungsgerichtshofes durch jede der beiden Parteien zulässig.
+(6) Die Mitglieder der Schlichtungskommission sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden. Entscheidungen der Schlichtungskommission unterliegen weder der Aufhebung noch der Abänderung im Verwaltungsweg. Gegen die Entscheidung ist die Anrufung des Bundesverwaltungsgerichts durch jede der beiden Parteien zulässig.
 (7) Die Mitglieder der Schlichtungskommission haben Anspruch auf Ersatz der angemessenen Reisekosten und Barauslagen sowie auf eine dem Zeit- und Arbeitsaufwand entsprechende Vergütung, die von der Bundesministerin oder vom Bundesminister durch Verordnung unter Bedachtnahme auf die Bedeutung und den Umfang der zu besorgenden Aufgaben festzusetzen ist.
 
 ## § 14
@@ -595,7 +595,7 @@ Der Senat und die Bundesregierung haben gleich viele Mitglieder zu bestellen, di
 (4) Eine Vizerektorin oder ein Vizerektor kann vom Universitätsrat wegen einer schweren Pflichtverletzung, einer strafgerichtlichen Verurteilung, wegen mangelnder gesundheitlicher Eignung oder wegen eines begründeten Vertrauensverlusts von der Funktion abberufen werden. Die Rektorin oder der Rektor kann die Abberufung einer Vizerektorin oder eines Vizerektors beim Universitätsrat anregen. Die Abberufung bedarf der Zweidrittelmehrheit aller Mitglieder des Universitätsrats, der Senat ist anzuhören. Mit der Wirksamkeit der Abberufung endet das Arbeitsverhältnis der Vizerektorin oder des Vizerektors zur Universität.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40109712","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
+<!-- {"label":"§ 25","id":"NOR40150692","since":"2014-01-01","amended_by":"BGBl. I Nr. 79/2013"} -->
 
 **Senat**
 § 25. (1) Der Senat hat folgende Aufgaben:
@@ -611,7 +611,7 @@ Der Senat und die Bundesregierung haben gleich viele Mitglieder zu bestellen, di
 - 9. Mitwirkung an Berufungsverfahren;
 - 10. Erlassung und Änderung der Curricula für ordentliche Studien und Lehrgänge (§§ 56 und 57) nach Maßgabe des § 22 Abs. 1 Z 12 und § 54 Abs. 10;
 - 11. Festlegung von akademischen Graden und Bezeichnungen für die Absolventinnen und Absolventen von Universitätslehrgängen;
-- 12. Entscheidungen in zweiter Instanz in Studienangelegenheiten;
+- 12. Abgabe von Gutachten im Beschwerdevorentscheidungsverfahren gemäß § 14 des Verwaltungsgerichtsverfahrensgesetzes – VwGVG, BGBl. I Nr. 33/2013 bei Beschwerden in Studienangelegenheiten;
 - 13. Festlegung der Kategorien für die Zweckwidmung der Studienbeiträge durch die Studierenden;
 - 14. Einsetzung von Kollegialorganen mit und ohne Entscheidungsbefugnis (Abs. 7 und 8);
 - 15. Erlassung von Richtlinien für die Tätigkeit von Kollegialorganen;
@@ -845,7 +845,7 @@ Bei der Organisation dieser beiden Einrichtungen sind die Aufgaben und die beson
 (10) Dem Universitätsrat und dem Rektorat ist jährlich ein Tätigkeitsbericht des Arbeitskreises zu übermitteln.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40109719","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
+<!-- {"label":"§ 43","id":"NOR40150693","since":"2014-01-01","amended_by":"BGBl. I Nr. 79/2013"} -->
 
 **Schiedskommission**
 § 43. (1) An jeder Universität ist eine Schiedskommission einzurichten. Zu ihren Aufgaben zählen:
@@ -858,7 +858,7 @@ Bei der Organisation dieser beiden Einrichtungen sind die Aufgaben und die beson
 (4) Alle Organe und Angehörigen der Universität sind verpflichtet, den Mitgliedern der Schiedskommission Auskünfte in der Sache zu erteilen und an Kontaktgesprächen teilzunehmen.
 (5) Die Schiedskommission hat in den Angelegenheiten gemäß Abs. 1 Z 2 innerhalb von drei Monaten mit Bescheid darüber abzusprechen, ob durch die Entscheidung des Universitätsorgans eine Diskriminierung auf Grund des Geschlechts, auf Grund der ethnischen Zugehörigkeit, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung vorliegt. Betrifft die Beschwerde den Vorschlag der Findungskommission oder den Vorschlag des Senates zur Bestellung der Rektorin oder des Rektors, so hat die Schiedskommission binnen 14 Tagen zu entscheiden.
 (6) Bejaht die Schiedskommission in den Fällen des Abs. 1 Z 2 das Vorliegen einer Diskriminierung auf Grund des Geschlechts, auf Grund der ethnischen Zugehörigkeit, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung, hat das Universitätsorgan eine neue Personalentscheidung unter Beachtung der Rechtsauffassung der Schiedskommission zu treffen. Betrifft die Diskriminierung den Vorschlag der Findungskommission oder des Senates zur Bestellung der Rektorin oder des Rektors, ist der Vorschlag an die Findungskommission oder den Senat zurückzustellen. Die Findungskommission und der Senat sind in diesem Fall verpflichtet, den der Rechtsanschauung der Schiedskommission entsprechenden Rechtszustand unverzüglich herzustellen.
-(7) Gegen den Bescheid der Schiedskommission ist kein ordentliches Rechtsmittel zulässig. Der Arbeitskreis für Gleichbehandlungsfragen und das betroffene Universitätsorgan haben das Recht, gegen den das Verfahren abschließenden Bescheid vor dem Verwaltungsgerichtshof Beschwerde zu führen.
+(7) Der Arbeitskreis für Gleichbehandlungsfragen und das betroffene Universitätsorgan haben das Recht, gegen den das Verfahren abschließenden Bescheid vor dem Bundesverwaltungsgericht Beschwerde zu führen.
 (8) Arbeitsverträge, die von der Rektorin oder vom Rektor während eines anhängigen Verfahrens vor der Schiedskommission oder trotz eines negativen Bescheids der Schiedskommission abgeschlossen werden, sind unwirksam.
 (9) Die Schiedskommission besteht aus sechs Mitgliedern, die keine Angehörigen der betreffenden Universität sein müssen. Je ein männliches und ein weibliches Mitglied sind vom Senat, vom Universitätsrat und vom Arbeitskreis für Gleichbehandlungsfragen für eine Funktionsperiode von zwei Jahren zu nominieren. Zwei der Mitglieder müssen rechtskundig sein. Vom Senat, vom Universitätsrat und vom Arbeitskreis für Gleichbehandlungsfragen ist jeweils ein Ersatzmitglied zu nominieren.
 (10) Die Mitglieder der Schiedskommission sind bei der Ausübung dieser Funktion an keine Weisungen oder Aufträge gebunden (Art. 81c B-VG).
@@ -872,7 +872,7 @@ Bei der Organisation dieser beiden Einrichtungen sind die Aufgaben und die beson
 § 44. Auf alle Angehörigen der Universität sowie auf die Bewerberinnen und Bewerber um Aufnahme in ein Arbeitsverhältnis zur Universität oder um Aufnahme als Studierende ist das Bundes-Gleichbehandlungsgesetz, BGBl. Nr. 100/1993, mit Ausnahme des vierten und fünften Abschnitts des dritten Teils und des § 50 mit der Maßgabe anzuwenden, dass die Universität als Dienststelle und als Zentralstelle (§ 2 Abs. 1 und 2 B-GBG) gilt und sie die Pflicht zur Leistung von Schadenersatz gemäß § 10 Abs. 1 B-GBG trifft. Das Recht zur Erstellung eines Vorschlags für den Frauenförderungsplan (§ 41 Abs. 1 B-GBG) steht dem Arbeitskreis für Gleichbehandlungsfragen zu.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40109720","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
+<!-- {"label":"§ 45","id":"NOR40150694","since":"2014-01-01","amended_by":"BGBl. I Nr. 79/2013"} -->
 
 **4. Abschnitt**
 **Verfahren**
@@ -883,14 +883,14 @@ Bei der Organisation dieser beiden Einrichtungen sind die Aufgaben und die beson
 (4) Die Bundesministerin oder der Bundesminister hat mit Bescheid Wahlen, die im Widerspruch zu geltenden Gesetzen oder Verordnungen einschließlich der Satzung stehen, aufzuheben.
 (5) Ab der formellen Einleitung eines aufsichtsbehördlichen Verfahrens durch das aufsichtsführende Organ ist die Durchführung der diesem Verfahren zu Grunde liegenden Beschlüsse bis zum Abschluss des Verfahrens unzulässig. Ein in diesem Zeitraum oder nach der aufsichtsbehördlichen Aufhebung des betreffenden Beschlusses dennoch ergangener Bescheid leidet an einem gemäß § 68 Abs. 4 Z 4 Allgemeines Verwaltungsverfahrensgesetz 1991 – AVG, BGBl. Nr. 51/1991, mit Nichtigkeit bedrohten Fehler. Hebt die Bundesministerin oder der Bundesminister eine Entscheidung eines Universitätsorganes mit Bescheid auf, so enden Arbeitsverhältnisse, die auf der aufgehobenen Entscheidung beruhen, mit Eintritt der Rechtskraft des Bescheides.
 (6) Die Universitätsorgane sind im Fall der Abs. 3 und 4 verpflichtet, den der Rechtsanschauung der Bundesministerin oder des Bundesministers entsprechenden Rechtszustand unverzüglich herzustellen.
-(7) Im aufsichtsbehördlichen Verfahren haben die Universitätsorgane Parteistellung sowie das Recht, gegen den das Verfahren abschließenden Bescheid vor dem Verwaltungsgerichtshof Beschwerde zu führen.
+(7) Im aufsichtsbehördlichen Verfahren haben die Universitätsorgane Parteistellung sowie das Recht, gegen den das Verfahren abschließenden Bescheid vor dem Bundesverwaltungsgericht Beschwerde zu führen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40109721","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
+<!-- {"label":"§ 46","id":"NOR40150695","since":"2014-01-01","amended_by":"BGBl. I Nr. 79/2013"} -->
 
 **Verfahren in behördlichen Angelegenheiten**
-§ 46. (1) Die Universitätsorgane haben in allen behördlichen Angelegenheiten das AVG anzuwenden. § 73 Abs. 2 AVG gilt mit der Maßgabe, dass die Bundesministerin oder der Bundesminister nicht sachlich in Betracht kommende Oberbehörde ist.
-(2) In Studienangelegenheiten endet der administrative Instanzenzug in behördlichen Verfahren beim Senat.
+§ 46. (1) Die Universitätsorgane haben in allen behördlichen Angelegenheiten das AVG anzuwenden.
+(2) Beschwerden in Studienangelegenheiten sind bei dem Organ einzubringen, das den Bescheid erlassen hat. Dieses hat, wenn die Beschwerde nicht unzulässig oder verspätet ist, die Beschwerde mit dem gesamten Akt unverzüglich dem Senat vorzulegen. Der Senat kann ein Gutachten zur Beschwerde erstellen. Liegt ein derartiges Gutachten vor, so hat die Beschwerdevorentscheidung unter Beachtung dieses Gutachtens zu erfolgen. Wird die Beschwerde dem Bundesverwaltungsgericht vorgelegt, so ist das Gutachten des Senats anzuschließen. Abweichend von § 14 Abs. 1 VwGVG hat das zuständige Organ innerhalb von vier Monaten zu entscheiden.
 (3) In Studienangelegenheiten sind auch die Organe der gesetzlichen Vertretung der Studierenden zur Einbringung von Rechtsmitteln berechtigt, sofern die betroffenen Studierenden nicht ausdrücklich die Zustimmung verweigern.
 
 ## § 47
@@ -1374,10 +1374,10 @@ Bei Zeugnissen über die Beurteilung wissenschaftlicher Arbeiten sowie künstler
 (8) Über Anerkennungsanträge in erster Instanz ist abweichend von § 73 AVG spätestens zwei Monate nach Einlangen des Antrages bescheidmäßig zu entscheiden.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40109735","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
+<!-- {"label":"§ 79","id":"NOR40150696","since":"2014-01-01","amended_by":"BGBl. I Nr. 79/2013"} -->
 
 **Rechtsschutz bei Prüfungen**
-§ 79. (1) Die Berufung gegen die Beurteilung einer Prüfung ist unzulässig. Wenn die Durchführung einer negativ beurteilten Prüfung einen schweren Mangel aufweist, hat das für die studienrechtlichen Angelegenheiten zuständige Organ diese Prüfung auf Antrag der oder des Studierenden mit Bescheid aufzuheben. Die oder der Studierende hat den Antrag innerhalb von zwei Wochen ab der Bekanntgabe der Beurteilung einzubringen und den schweren Mangel glaubhaft zu machen. Der Antritt zu der Prüfung, die aufgehoben wurde, ist nicht auf die zulässige Zahl der Prüfungsantritte anzurechnen.
+§ 79. (1) Die Beschwerde gegen die Beurteilung einer Prüfung ist unzulässig. Wenn die Durchführung einer negativ beurteilten Prüfung einen schweren Mangel aufweist, hat das für die studienrechtlichen Angelegenheiten zuständige Organ diese Prüfung auf Antrag der oder des Studierenden mit Bescheid aufzuheben. Die oder der Studierende hat den Antrag innerhalb von zwei Wochen ab der Bekanntgabe der Beurteilung einzubringen und den schweren Mangel glaubhaft zu machen. Der Antritt zu der Prüfung, die aufgehoben wurde, ist nicht auf die zulässige Zahl der Prüfungsantritte anzurechnen.
 (2) Mündliche Prüfungen sind öffentlich. Es ist zulässig, den Zutritt erforderlichenfalls auf eine den räumlichen Verhältnissen entsprechende Anzahl von Personen zu beschränken. Bei kommissionellen mündlichen Prüfungen hat jedes Mitglied des Prüfungssenates während der gesamten Prüfungszeit anwesend zu sein. Das Ergebnis einer mündlichen Prüfung ist unmittelbar nach der Prüfung der oder dem Studierenden bekannt zu geben. Wurde die Prüfung negativ beurteilt, sind die Gründe dafür der oder dem Studierenden zu erläutern.
 (3) Wenn die Beurteilungsunterlagen (insbesondere Gutachten, Korrekturen schriftlicher Prüfungen und Prüfungsarbeiten) den Studierenden nicht ausgehändigt werden, ist sicherzustellen, dass diese mindestens sechs Monate ab der Bekanntgabe der Beurteilung aufbewahrt werden.
 (4) Die Prüferin oder der Prüfer oder die oder der Vorsitzende des Prüfungssenats hat für den geordneten Ablauf der Prüfung zu sorgen und das Prüfungsprotokoll zu führen. In das Protokoll sind der Prüfungsgegenstand, der Ort und die Zeit der Prüfung, die Namen der Prüferin oder des Prüfers oder die Namen der Mitglieder des Prüfungssenats, die Namen der oder des Studierenden, die gestellten Fragen, die erteilten Beurteilungen, die Gründe für die negative Beurteilung sowie allfällige besondere Vorkommnisse aufzunehmen. Die Gründe für die negative Beurteilung sind der oder dem Studierenden auf Antrag schriftlich mitzuteilen. Das Prüfungsprotokoll ist mindestens ein Jahr ab der Bekanntgabe der Beurteilung aufzubewahren.
@@ -1491,7 +1491,7 @@ Bei Zeugnissen über die Beurteilung wissenschaftlicher Arbeiten sowie künstler
 (8) (Anm.: aufgehoben durch VfGH, BGBl. I Nr. 45/2011)
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40109741","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
+<!-- {"label":"§ 92","id":"NOR40150697","since":"2014-01-01","amended_by":"BGBl. I Nr. 79/2013"} -->
 
 **Erlass und Rückerstattung des Studienbeitrages**
 § 92. (1) Der Studienbeitrag ist insbesondere zu erlassen
@@ -1508,7 +1508,7 @@ Bei Zeugnissen über die Beurteilung wissenschaftlicher Arbeiten sowie künstler
 (5) Studierende, denen gemäß Abs. 1 Z 1 und 2 der Studienbeitrag erlassen wurde und die in diesem Semester keine Studien oder Praxiszeiten im Sinne dieser Bestimmungen im Ausland absolviert haben, müssen den Studienbeitrag nachträglich entrichten. Dies hat das Rektorat bescheidmäßig zu verfügen.
 (6) Sofern Studierende den Erlass des Studienbeitrages durch unvollständige oder unwahre Angaben maßgebender Tatsachen schuldhaft veranlasst oder erschlichen haben, haben sie unbeschadet strafrechtlicher Verantwortlichkeit den doppelten Studienbeitrag zu entrichten. Dies hat das Rektorat bescheidmäßig zu verfügen.
 (7) Studierende, die beurlaubt sind, haben keinen Studienbeitrag zu entrichten.
-(8) Gegen Bescheide des Rektorats ist die Berufung an den Senat zulässig.
+(8) Gegen Bescheide des Rektorats ist die Beschwerde an das Bundesverwaltungsgericht zulässig.
 (9) Die Bundesministerin oder der Bundesminister ist berechtigt, entsprechend den Schwerpunktsetzungen Österreichs bei den Maßnahmen zur Unterstützung und Förderung der wirtschaftlichen und sozialen Entwicklung der Entwicklungsländer sowie der Unterstützung der Reformländer Zentral- und Osteuropas durch Verordnung Staaten festzulegen, deren Angehörigen der Studienbeitrag erstattet werden kann.
 (10) Die Erstattung erfolgt im Rahmen der Privatwirtschaftsverwaltung auf Grund von Anträgen der Studierenden. Die Erstattung hat binnen vier Wochen ab Antragstellung auf Erstattung zu erfolgen. Auf die Erstattung besteht kein Rechtsanspruch.
 
@@ -1637,7 +1637,7 @@ Bei Zeugnissen über die Beurteilung wissenschaftlicher Arbeiten sowie künstler
 § 102. Privatdozentinnen und Privatdozenten sind Personen, denen auf Grund ihrer wissenschaftlichen oder künstlerischen Qualifikation von der Universität die Lehrbefugnis (venia docendi) für ein wissenschaftliches oder künstlerisches Fach verliehen wurde. Sie stehen in dieser Funktion in keinem Arbeitsverhältnis zur Universität.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40110377","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
+<!-- {"label":"§ 103","id":"NOR40150698","since":"2014-01-01","amended_by":"BGBl. I Nr. 79/2013"} -->
 
 **Habilitation**
 § 103. (1) Das Rektorat hat das Recht, auf Antrag die Lehrbefugnis (venia docendi) für ein ganzes wissenschaftliches oder künstlerisches Fach zu erteilen. Die beantragte Lehrbefugnis muss in den Wirkungsbereich der Universität fallen. Mit der Erteilung der Lehrbefugnis ist das Recht verbunden, die wissenschaftliche oder künstlerische Lehre an dieser Universität mittels deren Einrichtungen frei auszuüben sowie wissenschaftliche oder künstlerische Arbeiten (§§ 81 bis 83, § 124) zu betreuen und zu beurteilen.
@@ -1652,7 +1652,7 @@ Die vorgelegten künstlerischen Arbeiten müssen die Fähigkeit zur Vertretung d
 (6) Die Universitätsprofessorinnen und Universitätsprofessoren des Fachbereichs und des fachlich nahe stehenden Bereichs haben das Recht, Stellungnahmen zu den Gutachten abzugeben.
 (7) Der Senat hat eine entscheidungsbevollmächtigte Habilitationskommission einzusetzen. Die Universitätsprofessorinnen und Universitätsprofessoren stellen mehr als die Hälfte der Mitglieder der Habilitationskommission, die Studierenden mindestens ein Mitglied.
 (8) Die Habilitationskommission entscheidet auf Grund der Gutachten und Stellungnahmen.
-(9) Das Rektorat erlässt auf Grund des Beschlusses der Habilitationskommission den Bescheid über den Antrag auf Erteilung der Lehrbefugnis. Gegen diesen Bescheid ist kein ordentliches Rechtsmittel zulässig.
+(9) Das Rektorat erlässt auf Grund des Beschlusses der Habilitationskommission den Bescheid über den Antrag auf Erteilung der Lehrbefugnis. Gegen diesen Bescheid ist Beschwerde an das Bundesverwaltungsgericht zulässig.
 (10) Das Rektorat hat einen Beschluss der Habilitationskommission zurückzuverweisen, wenn wesentliche Grundsätze des Verfahrens verletzt wurden.
 (11) Durch die Erteilung der Lehrbefugnis (venia docendi) wird weder ein Arbeitsverhältnis begründet, noch ein bestehendes Arbeitsverhältnis zur Universität verändert (Privatdozentin oder Privatdozent).
 
@@ -1987,24 +1987,23 @@ oder dem Bundesminister nicht rechtzeitig vor, beträgt das Budget für das betr
 (6) Die Bundesregierung kann auf Vorschlag der Bundesministerin oder des Bundesministers in einem Studium, das von einem am 1. Oktober 2009 bestehenden deutschen Numerus-Clausus-Studium betroffen ist, auf Antrag aller Universitäten, an denen das betreffende Studium angeboten wird, durch Verordnung eine Zahl an Studienplätzen für Studienanfängerinnen und Studienanfänger festsetzen und die Rektorate ermächtigen, ein qualitatives Aufnahmeverfahren festzulegen, wenn durch die erhöhte Nachfrage ausländischer Staatsangehöriger die Studienbedingungen in diesen Studien unvertretbar sind. Vor dem Antrag des Rektorates der jeweiligen Universität ist dem Senat Gelegenheit zu einer Stellungnahme zu geben, die innerhalb einer Frist von zwei Wochen erstattet werden muss. Die Mindestzahl an Studienplätzen darf die durchschnittliche Anzahl der Studierenden dieses Studiums der drei Jahre vor der Festsetzung nicht unterschreiten.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40110383","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
+<!-- {"label":"§ 125","id":"NOR40150699","since":"2014-01-01","amended_by":"BGBl. I Nr. 79/2013"} -->
 
 **4. Abschnitt**
 **Überleitung des Personals**
 **Beamtinnen und Beamte des Bundes**
-§ 125. (1) Für den Bereich jeder Universität wird ein “Amt der Universität ...” eingerichtet, das in seiner Bezeichnung den Namen der betreffenden Universität zu führen hat. Das “Amt der Universität ...” ist der Bundesministerin oder dem Bundesminister unmittelbar nachgeordnet und wird von der Rektorin oder dem Rektor dieser Universität geleitet. Diese oder dieser ist in dieser Funktion an die Weisungen der Bundesministerin oder des Bundesministers gebunden. Das “Amt der Universität ...” ist Dienstbehörde erster Instanz. In Dienstrechtsverfahren hat die Rektorin oder der Rektor als Leiterin oder Leiter des “Amts der Universität ...” das Dienstrechtsverfahrensgesetz 1984, BGBl. Nr. 29/1984, anzuwenden. Über Berufungen gegen Bescheide des “Amts der Universität ...”
-entscheidet die Bundesministerin oder der Bundesminister.
+§ 125. (1) Für den Bereich jeder Universität wird ein „Amt der Universität ...“ eingerichtet, das in seiner Bezeichnung den Namen der betreffenden Universität zu führen hat. Das „Amt der Universität ...“ ist der Bundesministerin oder dem Bundesminister unmittelbar nachgeordnet und wird von der Rektorin oder dem Rektor dieser Universität geleitet. Diese oder dieser ist in dieser Funktion an die Weisungen der Bundesministerin oder des Bundesministers gebunden. Das „Amt der Universität ...“ ist Dienstbehörde erster Instanz. In Dienstrechtsverfahren hat die Rektorin oder der Rektor als Leiterin oder Leiter des „Amts der Universität ...“ das Dienstrechtsverfahrensgesetz 1984, BGBl. Nr. 29/1984, anzuwenden. Über Beschwerden gegen Bescheide des „Amts der Universität …“ entscheidet das Bundesverwaltungsgericht.
 (2) Beamtinnen oder Beamte, die am Tag vor dem vollen Wirksamwerden dieses Bundesgesetzes an der Universität im Planstellenbereich Universitäten oder Universitäten der Künste ernannt sind, gehören ab dem auf diesen Zeitpunkt folgenden Tag (Stichtag) für die Dauer ihres Dienststandes dem Amt jener Universität an, deren Aufgaben sie überwiegend besorgt haben, und sind dieser Universität zur dauernden Dienstleistung zugewiesen, solange sie nicht zu einer anderen Bundesdienststelle versetzt werden.
 (3) Beamtinnen und Beamte, die in einem anderen Planstellenbereich ernannt und der Universität zur Dienstleistung zugewiesen sind, gelten bei entsprechendem Bedarf ab dem Stichtag weiterhin der Universität zur Dienstleistung zugewiesen.
 (4) Beamtinnen oder Beamte, die am Tag vor dem vollen Wirksamwerden dieses Bundesgesetzes an der Universität im Planstellenbereich Universitäten ernannt und einer Einrichtung einer Medizinischen Fakultät zugeordnet sind, gehören ab dem auf diesen Zeitpunkt folgenden Tag (Stichtag) für die Dauer ihres Dienststandes dem Amt jener Medizinischen Universität an, welche die Nachfolgeeinrichtung der betreffenden Medizinischen Fakultät ist, und sind dieser Medizinischen Universität zur dauernden Dienstleistung zugewiesen, solange sie nicht zu einer anderen Bundesdienststelle versetzt werden.
 (5) Beamtinnen oder Beamte, die zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes einer Interuniversitären Einrichtung zugeordnet sind oder in der Zeit danach zugeordnet werden, gelten mit dem Tag des vollen Wirksamwerdens dieses Bundesgesetzes an der Universität, welche die Nachfolgeeinrichtung der betreffenden Interuniversitären Einrichtung ist, als dieser Universität zugeordnet, solange sie nicht zu einer anderen Bundesdienststelle versetzt werden.
 (6) Die in den Abs. 2 bis 5 genannten und in einem definitiven Bundesdienstverhältnis stehenden Beamtinnen und Beamten sind den Arbeitnehmerinnen und Arbeitnehmern der Universität in einem unbefristeten Arbeitsverhältnis organisationsrechtlich gleichgestellt.
 (7) Die Verwendung der Beamtinnen und Beamten gemäß Abs. 2 bis 5 in einer Gesellschaft, an der die Universität mehrheitlich beteiligt ist, ist unter Beachtung der Art. 17 und 17a StGG zulässig.
-(8) Dem “Amt der Universität ...” zugewiesene Beamtinnen und Beamte gemäß Abs. 2, 4 und 5 in einem definitiven Dienstverhältnis haben, wenn sie innerhalb von drei Jahren ab dem Stichtag ihren Austritt aus dem Bundesdienst erklären, mit Wirksamkeit von dem auf den Austritt folgenden Monatsersten Anspruch auf Aufnahme in ein Arbeitsverhältnis zur betreffenden Universität zu den zu diesem Zeitpunkt für neu eintretende Arbeitnehmerinnen und Arbeitnehmer geltenden Bestimmungen.
-(9) Dem “Amt der Universität ...” zugewiesene Beamtinnen und Beamte gemäß Abs. 2, 4 und 5, die sich zum Stichtag im provisorischen Dienstverhältnis (§§ 10 und 177 BDG 1979) befinden, haben, wenn sie innerhalb von drei Jahren ab ihrer Definitivstellung ihren Austritt aus dem Bundesdienst erklären, mit Wirksamkeit von dem auf den Austritt folgenden Monatsersten Anspruch auf Aufnahme in ein Arbeitsverhältnis zur betreffenden Universität zu den zu diesem Zeitpunkt für neu eintretende Arbeitnehmerinnen und Arbeitnehmer geltenden Bestimmungen.
+(8) Dem „Amt der Universität ...“ zugewiesene Beamtinnen und Beamte gemäß Abs. 2, 4 und 5 in einem definitiven Dienstverhältnis haben, wenn sie innerhalb von drei Jahren ab dem Stichtag ihren Austritt aus dem Bundesdienst erklären, mit Wirksamkeit von dem auf den Austritt folgenden Monatsersten Anspruch auf Aufnahme in ein Arbeitsverhältnis zur betreffenden Universität zu den zu diesem Zeitpunkt für neu eintretende Arbeitnehmerinnen und Arbeitnehmer geltenden Bestimmungen.
+(9) Dem „Amt der Universität ...“ zugewiesene Beamtinnen und Beamte gemäß Abs. 2, 4 und 5, die sich zum Stichtag im provisorischen Dienstverhältnis (§§ 10 und 177 BDG 1979) befinden, haben, wenn sie innerhalb von drei Jahren ab ihrer Definitivstellung ihren Austritt aus dem Bundesdienst erklären, mit Wirksamkeit von dem auf den Austritt folgenden Monatsersten Anspruch auf Aufnahme in ein Arbeitsverhältnis zur betreffenden Universität zu den zu diesem Zeitpunkt für neu eintretende Arbeitnehmerinnen und Arbeitnehmer geltenden Bestimmungen.
 (10) Die beim Bund zurückgelegte Dienstzeit ist in den Fällen der Abs. 8 und 9 für alle zeitabhängigen Ansprüche anzurechnen. Forderungen des Bundes gegenüber diesen Bediensteten aus ihrem öffentlich-rechtlichen Dienstverhältnis, die bis zum Austritt entstanden sind, gehen bei Begründung eines Arbeitsverhältnisses zur Universität auf die Universität über und sind von dieser dem Bund zu refundieren.
 (11) Eine Beamtin oder ein Beamter, die oder der in ein Arbeitsverhältnis zur Universität übertritt, hat keinen Anspruch auf Abfertigung gemäß § 26 und § 54 des Gehaltsgesetzes 1956, BGBl. Nr. 54. Wird eine Beamtin oder ein Beamter, die oder der gemäß § 21 BDG 1979 in Verbindung mit § 26 Abs. 3 Gehaltsgesetz 1956 aus dem Dienstverhältnis ausgetreten ist, innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in ein Arbeitsverhältnis zur Universität aufgenommen, hat sie oder er der Universität die anlässlich der Beendigung des bisherigen Dienstverhältnisses gemäß § 26 Abs. 3 Gehaltsgesetz 1956 erhaltene Abfertigung zu erstatten.
-(12) Für dem “Amt der Universität ...” zugewiesene Beamtinnen und Beamten hat die Universität dem Bund den gesamten Aktivitätsaufwand samt Nebenkosten zu ersetzen und einen Beitrag zur Deckung des Pensionsaufwands zu leisten. Dieser Beitrag beträgt 31,8 vH des Aufwandes an Aktivbezügen. Als Aktivbezüge gelten alle Geldleistungen, von denen ein Pensionsbeitrag zu entrichten ist. Die von den Beamtinnen und Beamten einzubehaltenden Pensionsbeiträge sind anzurechnen. Im Falle einer künftigen Änderung der Höhe des Pensionsbeitrages der Bundesbeamtinnen und Bundesbeamten gemäß § 22 Gehaltsgesetz 1956 ändert sich der Prozentsatz des Deckungsbeitrages im gleichen Ausmaß. Ab 1. Jänner 2004 geleistete besondere Pensionsbeiträge und Überweisungsbeträge sind umgehend und in voller Höhe an den Bund zu überweisen. Die sonstigen Zahlungen an den Bund sind jeweils am 10. des betreffenden Monats fällig.
+(12) Für dem „Amt der Universität ...“ zugewiesene Beamtinnen und Beamten hat die Universität dem Bund den gesamten Aktivitätsaufwand samt Nebenkosten zu ersetzen und einen Beitrag zur Deckung des Pensionsaufwands zu leisten. Dieser Beitrag beträgt 31,8 vH des Aufwandes an Aktivbezügen. Als Aktivbezüge gelten alle Geldleistungen, von denen ein Pensionsbeitrag zu entrichten ist. Die von den Beamtinnen und Beamten einzubehaltenden Pensionsbeiträge sind anzurechnen. Im Falle einer künftigen Änderung der Höhe des Pensionsbeitrages der Bundesbeamtinnen und Bundesbeamten gemäß § 22 Gehaltsgesetz 1956 ändert sich der Prozentsatz des Deckungsbeitrages im gleichen Ausmaß. Ab 1. Jänner 2004 geleistete besondere Pensionsbeiträge und Überweisungsbeträge sind umgehend und in voller Höhe an den Bund zu überweisen. Die sonstigen Zahlungen an den Bund sind jeweils am 10. des betreffenden Monats fällig.
 (13) Für Beamtinnen und Beamte an den Universitäten gilt das ArbeitnehmerInnenschutzgesetz, BGBl. Nr. 450/1994.
 (14) Beamtinnen und Beamte, die einer Einrichtung für Gerichtliche Medizin zugeordnet sind, haben im Rahmen ihrer Dienstpflichten an der Erstellung von Gutachten und Befunden in gerichtlichen Verfahren mitzuwirken. Auftraggeberin ist die jeweils zuständige Ermittlungs- oder Justizbehörde.
 
