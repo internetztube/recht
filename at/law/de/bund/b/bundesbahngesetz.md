@@ -277,14 +277,14 @@ language_status: "official"
 § 51b. Die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH ist berechtigt, einen auf Vorschlag der Geschäftsführung der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH vom Bundesminister für Verkehr, Innovation und Technologie bestellten Bediensteten zu solchen Sitzungen des Aufsichtsrates der ÖBB-Infrastruktur AG zu entsenden, in denen Gegenstände behandelt werden, deren Wahrnehmung in den gesetzlichen Aufgabenbereich der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH fällt.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40110041","since":"2009-08-19","amended_by":"BGBl. I Nr. 95/2009"} -->
+<!-- {"label":"§ 52","id":"NOR40137739","since":"2014-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **7. Teil**
 **Bedienstete, Ruhe- und Versorgungsgenussempfänger**
 **Übernahme der Bediensteten und der Ruhe- und Versorgungsgenussempfänger**
 § 52. (1) Das Unternehmen Österreichische Bundesbahnen und mit Rechtswirksamkeit der angeordneten Spaltungs- und Umwandlungsvorgänge die ÖBB-Holding AG, die im 3. Teil dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2003 angeführten Gesellschaften, deren Rechtsnachfolger und Unternehmen, die durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus einer der Gesellschaften hervorgegangen sind, sowie die Unternehmen, auf die die Dienstverhältnisse der am 31. Dezember 2003 bei den Österreichischen Bundesbahnen beschäftigten Bediensteten infolge eines (auch mehrmaligen) Betriebsüberganges oder vertraglich übergegangen sind, setzen die Rechte und Pflichten des Bundes gegenüber den aktiven Bediensteten und den Empfängern von Ruhe- und Versorgungsgenüssen fort.
 (1a) Der Bund hat wie ein Ausfallsbürge (§ 1356 ABGB) jedem aktiven Bediensteten, der sich zum Stichtag 31. Dezember 1992 in einem Dienstverhältnis zum Bund/Wirtschaftskörper Österreichische Bundesbahnen befunden hat, für die Befriedigung seiner Forderungen aus folgenden Dienstverhältnissen zu haften:
-- 1. - Dienstverhältnisse zum Unternehmen Österreichische Bundesbahnen,
+- 1. Dienstverhältnisse zum Unternehmen Österreichische Bundesbahnen,
   - - Dienstverhältnisse zur ÖBB-Holding AG und zu den im 3. Teil dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2003 angeführten Gesellschaften,
 sowie zu deren Rechtsnachfolgern oder Unternehmen, die durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus einer der Gesellschaften hervorgegangen sind;
 - 2. Dienstverhältnisse zu Unternehmen, auf die am 31. Dezember 2003 bei den Österreichischen Bundesbahnen beschäftigte Mitarbeiter infolge eines (auch mehrmaligen) Betriebsüberganges oder vertraglich nach dem 31. Dezember 2003 übergehen.
@@ -346,8 +346,6 @@ Von Versorgungsgenüssen, die erstmals ab dem 1. Jänner 2018 gebühren, ist kei
 - 4. Für Bundesbahnbeamte vermindert sich der Pensionssicherungsbeitrag für jedes angefangene Dienstjahr ab dem frühestmöglichen Zeitpunkt der Versetzung in den Ruhestand nach § 2 Abs. 1 Z 1 oder 3 um 0,2 Prozentpunkte. Diese Beamten entrichten auch nach der Ruhestandsversetzung einen verminderten Pensionssicherungsbeitrag. Die Verminderung beträgt 0,2 Prozentpunkte für jedes volle Dienstjahr, das der Beamte über das Erreichen des Zeitpunktes gemäß § 2 Abs. 1 Z 1 oder 3 BB-PG in Verbindung mit § 54a BB-PG hinaus im Aktivstand verbracht hat. Sie gilt auch für die Hinterbliebenen der betreffenden Beamten.
 - 5. Für Bundesbahnbeamte der in der folgenden Tabelle angeführten Geburtsjahrgänge gelten abweichend von Abs. 3b folgende Prozentsätze für den Pensionsbeitrag für Bezugsteile über der monatlichen Höchstbeitragsgrundlage nach § 45 ASVG und den Pensionssicherungsbeitrag:
 | Pensionsbeitrag für Bezugsteile über der monatlichen Höchstbeitragsgrundlage nach § 45 ASVG | Pensionssicherungs-beitrag anstelle des am 31. Dezember 2004 geltenden Beitragssatzes von 4,8% | Pensionssicherungs-beitrag anstelle des am 31. Dezember 2004 geltenden Beitragssatzes von 3,3% |
-| 1977 | 4,10% | 1,92% | 1,32% |
-| 1976 | 4,23% | 1,98% | 1,36% |
 | 1975 | 4,40% | 2,06% | 1,42% |
 | 1974 | 4,57% | 2,14% | 1,47% |
 | 1973 | 4,75% | 2,22% | 1,53% |
