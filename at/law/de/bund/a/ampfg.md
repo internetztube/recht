@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitsmarktpolitik-Finanzierungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40154363","since":"2013-10-01","amended_by":"BGBl. I Nr. 163/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40154365","since":"2014-01-01","amended_by":"BGBl. I Nr. 163/2013"} -->
 
 **Gebarung Arbeitsmarktpolitik**
 § 1. (1) Durch die Einnahmen aus
@@ -243,7 +243,7 @@ für 2014: 115 €, vgl. BGBl. II Nr. 429/2013)
 (3) § 1 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 gilt hinsichtlich der nach dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 82/2008 anfallenden Verpflichtungen auf Grund von Vereinbarungen nach dem Jugendausbildungs-Sicherungsgesetz (JASG), BGBl. I Nr. 91/1998, weiter.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40149307","since":"2013-07-01","amended_by":"BGBl. I Nr. 67/2013"} -->
+<!-- {"label":"§ 13","id":"NOR40162455","since":"2014-01-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Finanzielle Bedeckung bestimmter Beihilfen nach dem AMSG**
 § 13. In den Jahren 2011 bis 2014 sind Ausgaben für Aktivierungsbeihilfen gemäß § 37d AMSG, für Beihilfen bei Kurzarbeit gemäß § 37b AMSG und für Beihilfen bei Kurzarbeit mit Qualifizierung gemäß § 37c AMSG wie Ausgaben nach dem AlVG zu behandeln. In den Jahren 2013 und 2014 sind Ausgaben für Fachkräftestipendien gemäß § 34b AMSG wie Ausgaben nach dem AlVG zu behandeln. Für die Bedeckung von Aktivierungsbeihilfen gilt eine Obergrenze, die im Jahr 2012 76 Mio. € und in den übrigen Jahren jeweils 56 Mio. € beträgt. Für die Bedeckung von Fachkräftestipendien gilt eine Obergrenze von 25 Mio. € jährlich.
@@ -263,6 +263,12 @@ für 2014: 115 €, vgl. BGBl. II Nr. 429/2013)
 § 15. (1) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat zur Sicherstellung der Finanzierung besonderer arbeitsmarktpolitischer Projekte insbesondere für Jugendliche, Frauen und Ältere Mittel im Ausmaß von jeweils 41 vH der auf Grund der Änderung des § 2 Abs. 8 durch das Bundesgesetz BGBl. I Nr. 39/2011 sowie des Entfalls des § 2 Abs. 8 durch das 2. Stabilitätsgesetz 2012, BGBl. I Nr. 35/2012, durch Beitragsleistungen für Personen, die das 60. Lebensjahr noch nicht vollendet haben, erzielten zusätzlichen Mehreinnahmen der Arbeitsmarktrücklage gemäß § 50 AMSG zur Verfügung zu stellen.
 (2) Die betreffenden Mittel sind jeweils zu akontieren und auf der Grundlage einer gesonderten Berechnung des Hauptverbandes der österreichischen Sozialversicherungsträger abzurechnen. Die Abrechnung hat jeweils im September des Folgejahres zu erfolgen. Die Differenz zwischen der Akontierung und den tatsächlichen bei der Abrechnung festgestellten Einnahmen ist mit der jeweils nächstfolgenden Akontierung gegen zu rechnen.
 (3) Die Akontierung der Mittel für das Jahr 2011 hat im Dezember 2011 zu erfolgen. Die Akontierung der Mittel für das Jahr 2012 und für die Folgejahre hat jeweils im Oktober des laufenden Jahres zu erfolgen. Die Akontierung hat auf der Grundlage einer Prognose ausgehend von den bis dahin vorliegenden Daten betreffend die Entwicklung der Beschäftigung und der Einkommen der arbeitslosenversicherungs(beitrags)pflichtigen unselbständig Beschäftigten, die das 58. Lebensjahr vollendet haben, zu erfolgen
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40144572","since":"2014-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
+
+**Finanzielle Bedeckung von beruflichen Maßnahmen der Rehabilitation**
+§ 16. Die Beiträge der Pensionsversicherung zur Finanzierung von beruflichen Maßnahmen der Rehabilitation und sonstigen der Arbeitsmarktintegration dienenden arbeitsmarktpolitischen Maßnahmen des Arbeitsmarktservice für Personen, die Umschulungsgeld oder Rehabilitationsgeld beziehen oder bezogen haben, gemäß § 1 Abs. 1 Z 5 sind der Arbeitsmarktrücklage zuzuführen. Die Aufwendungen für berufliche Maßnahmen der Rehabilitation sind jeweils zur Gänze und die Aufwendungen für die sonstigen der Arbeitsmarktintegration dienenden Maßnahmen während des Bezuges von Umschulungsgeld oder Rehabilitationsgeld zur Gänze und in den ersten drei Jahren danach zur Hälfte zu ersetzen. Im Jahr 2014 hat die Pensionsversicherungsanstalt im März eine Akontierung in Höhe von 20 Millionen Euro zu leisten. In den Folgejahren hat die Akontierung durch die betroffenen Pensionsversicherungsträger jeweils im März auf der Grundlage einer Bestandsprognose für das laufende Jahr unter Gegenrechnung der Differenz aus Akontierung und Abrechnung (nachgewiesenem Aufwand) des Vorjahres zu erfolgen. Die Modalitäten der Akontierung und der Abrechnung von beruflichen Maßnahmen der Rehabilitation und sonstigen der Arbeitsmarktintegration dienenden Maßnahmen sind zwischen den Pensionsversicherungsträgern und dem Arbeitsmarktservice mit Zustimmung des Bundesministeriums für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesministerium für Finanzen zu vereinbaren.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40153959","since":"2013-07-01","amended_by":"BGBl. I Nr. 137/2013"} -->
