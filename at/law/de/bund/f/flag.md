@@ -18,7 +18,7 @@ language_status: "official"
 § 1. Zur Herbeiführung eines Lastenausgleiches im Interesse der Familie werden die nach diesem Bundesgesetz vorgesehenen Leistungen gewährt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40136851","since":"2012-06-01","amended_by":"BGBl. I Nr. 17/2012"} -->
+<!-- {"label":"§ 2","id":"NOR40162115","since":"2014-01-01","amended_by":"BGBl. I Nr. 35/2014"} -->
 
 **ABSCHNITT I**
 **Familienbeihilfe**
@@ -66,7 +66,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (Anm.: Abs. 3 aufgehoben durch § 50a Abs. 7 idF BGBl. Nr. 511/1994)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40085664","since":"2006-07-01","amended_by":"BGBl. I Nr. 168/2006"} -->
+<!-- {"label":"§ 3","id":"NOR40162116","since":"2014-01-01","amended_by":"BGBl. I Nr. 35/2014"} -->
 
 § 3. (1) Personen, die nicht österreichische Staatsbürger sind, haben nur dann Anspruch auf Familienbeihilfe, wenn sie sich nach §§ 8 und 9 des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, rechtmäßig in Österreich aufhalten.
 (2) Anspruch auf Familienbeihilfe besteht für Kinder, die nicht österreichische Staatsbürger sind, sofern sie sich nach §§ 8 und 9 des Niederlassungs- und Aufenthaltsgesetzes rechtmäßig in Österreich aufhalten.
@@ -341,10 +341,10 @@ Die Entfernung ist nach der Wegstrecke des zwischen der Wohnung im Hauptwohnort 
 (3) Insoweit dem Bund für die Anschaffung der Erlagscheine für den Selbstbehalt, für Vordrucke, Richtlinien, eine EDV-unterstützte Vollziehung der Fahrpreisersätze und Geldverkehrsspesen Kosten entstehen, sind diese aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
 
 ## § 30h
-<!-- {"label":"§ 30h","id":"NOR40124759","since":"2010-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 30h","id":"NOR40148900","since":"2014-01-01","amended_by":"BGBl. I Nr. 60/2013"} -->
 
 § 30h. (1) Zu Unrecht bezogene Schulfahrtbeihilfe ist zurückzuzahlen.
-(2) Der Schüler hat den von der Republik Österreich für eine Schülerfreifahrt geleisteten Fahrpreis (§ 30f Abs. 1 und 2) zu ersetzen, wenn er die Schülerfreifahrt durch unwahre Angaben erlangt hat oder weiter in Anspruch genommen hat, obwohl die Voraussetzungen weggefallen sind. Für diese Ersatzpflicht des Schülers haftet der Erziehungsberechtigte, wenn der Schüler noch minderjährig ist. Über die Verpflichtung zum Ersatz entscheidet das nach dem Wohnsitz oder gewöhnlichen Aufenthalt des Schülers zuständige Finanzamt, wobei von der Festsetzung eines Ersatzes ganz oder teilweise Abstand genommen werden kann, wenn der Ersatz im Einzelfall den Betrag von 100 € nicht übersteigt. Gegen die Entscheidung des Finanzamtes ist die Berufung an den unabhängigen Finanzsenat zulässig. Die Bestimmungen der Bundesabgabenordnung sind sinngemäß anzuwenden.
+(2) Der Schüler hat den von der Republik Österreich für eine Schülerfreifahrt geleisteten Fahrpreis (§ 30f Abs. 1 und 2) zu ersetzen, wenn er die Schülerfreifahrt durch unwahre Angaben erlangt hat oder weiter in Anspruch genommen hat, obwohl die Voraussetzungen weggefallen sind. Für diese Ersatzpflicht des Schülers haftet der Erziehungsberechtigte, wenn der Schüler noch minderjährig ist. Über die Verpflichtung zum Ersatz entscheidet das nach dem Wohnsitz oder gewöhnlichen Aufenthalt des Schülers zuständige Finanzamt, wobei von der Festsetzung eines Ersatzes ganz oder teilweise Abstand genommen werden kann, wenn der Ersatz im Einzelfall den Betrag von 100 € nicht übersteigt. Gegen die Entscheidung des Finanzamtes ist die Beschwerde an das Verwaltungsgericht des Bundes für Finanzen zulässig. Die Bestimmungen der Bundesabgabenordnung sind sinngemäß anzuwenden.
 (3) Die Oberbehörden sind ermächtigt, in Ausübung des Aufsichtsrechtes die nachgeordneten Abgabenbehörden anzuweisen, von der Rückforderung der zu Unrecht bezogenen Schulfahrtbeihilfe (Abs. 1) sowie vom Ersatz des für eine Schülerfreifahrt geleisteten Fahrpreises (Abs. 2) abzusehen, wenn die Rückforderung bzw. die Geltendmachung des Ersatzanspruches unbillig wäre.
 (4) Wer vorsätzlich oder grob fahrlässig Schulfahrtbeihilfe zu Unrecht bezieht oder durch unwahre Angaben einen Schülerfreifahrausweis zu Unrecht erlangt hat oder weiter in Anspruch genommen hat, obwohl die Voraussetzungen weggefallen sind, begeht, sofern die Tat nicht nach anderen Rechtsvorschriften strenger zu ahnden ist, eine Verwaltungsübertretung und ist hiefür mit einer Geldstrafe bis zu 360 € zu bestrafen. Der Versuch ist strafbar. Die Verjährungsfrist (§ 31 des Verwaltungsstrafgesetzes 1950) beträgt zwei Jahre.
 
@@ -470,17 +470,17 @@ wenn diese von der Schule als für den Unterricht erforderlich bestimmt wurden.
 (4) Über strittige Ansprüche eines Schülers/einer Schülerin auf ein Schulbuch sowie über die Verpflichtung eines Schulerhalters zur Ausgabe eines Schulbuches entscheidet das für die Schule, die der Schüler/die Schülerin besucht, zuständige Finanzamt nach Anhörung der Schulbehörde erster Instanz. Die Bestimmungen der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind sinngemäß anzuwenden.
 
 ## § 31d
-<!-- {"label":"§ 31d","id":"NOR40143527","since":"2012-09-01","amended_by":"BGBl. I Nr. 19/2013"} -->
+<!-- {"label":"§ 31d","id":"NOR40148901","since":"2014-01-01","amended_by":"BGBl. I Nr. 60/2013"} -->
 
 § 31d. (1) Die den Schülern zur Verfügung gestellten Schulbücher gehen in das Eigentum der Schüler über.
 (2) Die Schüler (die Erziehungsberechtigten) können der Schule freiwillig Schulbücher für die Wiederverwendung zur Verfügung stellen. Dies erfolgt nach Richtlinien, die vom Schulforum bzw. vom Schulgemeinschaftsausschuß gemäß dem Schulunterrichtsgesetz festzulegen sind. Die Schüler haben bis spätestens zum Ende des Kalenderjahres der Schule mitzuteilen, welche Schulbücher sie der Wiederverwendung zur Verfügung stellen werden.
 (3) Die für die Wiederverwendung zur Verfügung gestellten Schulbücher stehen ab der Überlassung nicht mehr im Eigentum der Schüler. Die Richtlinien des Schulforums bzw. des Schulgemeinschaftsausschusses sind Aufzeichnungen im Sinne des § 31c Abs. 3 FLAG.
-(4) Zu Unrecht erhaltene Schulbücher hat der Schüler zurückzugeben. Für die Rückgabe haftet der Erziehungsberechtigte. Insoweit eine Rückgabe nicht mehr möglich ist, ist der seinerzeitige Anschaffungswert des Schulbuches zu ersetzen. Über die Verpflichtung zur Rückgabe eines Schulbuches oder über die Verpflichtung zum Ersatz des Anschaffungswertes entscheidet das für die Schule, die der Schüler besucht oder besucht hat, zuständige Finanzamt, gegen deren Entscheidung die Berufung an den unabhängigen Finanzsenat zulässig ist. Die Bestimmungen der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind sinngemäß anzuwenden.
+(4) Zu Unrecht erhaltene Schulbücher hat der Schüler zurückzugeben. Für die Rückgabe haftet der Erziehungsberechtigte. Insoweit eine Rückgabe nicht mehr möglich ist, ist der seinerzeitige Anschaffungswert des Schulbuches zu ersetzen. Über die Verpflichtung zur Rückgabe eines Schulbuches oder über die Verpflichtung zum Ersatz des Anschaffungswertes entscheidet das für die Schule, die der Schüler besucht oder besucht hat, zuständige Finanzamt, gegen deren Entscheidung die Beschwerde an das Verwaltungsgericht des Bundes für Finanzen zulässig ist. Die Bestimmungen der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind sinngemäß anzuwenden.
 
 ## § 31e
-<!-- {"label":"§ 31e","id":"NOR40124783","since":"2009-08-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 31e","id":"NOR40148902","since":"2014-01-01","amended_by":"BGBl. I Nr. 60/2013"} -->
 
-§ 31e. Die Schulerhalter haften dem Bund für eine korrekte Bekanntgabe der an der Schulbuchaktion teilnehmenden Schüleranzahl und die richtige Ausgabe der Schulbücher an die Schüler/innen. Sie sind zum Ersatz von angeschafften Schulbüchern, die weder an Schüler/innen ausgefolgt noch den Unternehmen gem. § 31b Abs. 1 zurückgegeben wurden, und für zu Unrecht ausgegebene Schulbücher verpflichtet. Über die Ersatzansprüche entscheidet das für die jeweilige Schule zuständige Finanzamt. Von der Festsetzung eines Ersatzes kann ganz oder teilweise Abstand genommen werden, wenn der Ersatz pro Schule und Schuljahr 3 % des maßgeblichen Schulbuchbudgets, höchstens aber 100 Euro, nicht übersteigt. Gegen diese Entscheidung ist das Rechtsmittel der Berufung zulässig, über welches der unabhängige Finanzsenat entscheidet. Die Bestimmungen der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind sinngemäß anzuwenden.
+§ 31e. Die Schulerhalter haften dem Bund für eine korrekte Bekanntgabe der an der Schulbuchaktion teilnehmenden Schüleranzahl und die richtige Ausgabe der Schulbücher an die Schüler/innen. Sie sind zum Ersatz von angeschafften Schulbüchern, die weder an Schüler/innen ausgefolgt noch den Unternehmen gem. § 31b Abs. 1 zurückgegeben wurden, und für zu Unrecht ausgegebene Schulbücher verpflichtet. Über die Ersatzansprüche entscheidet das für die jeweilige Schule zuständige Finanzamt. Von der Festsetzung eines Ersatzes kann ganz oder teilweise Abstand genommen werden, wenn der Ersatz pro Schule und Schuljahr 3 % des maßgeblichen Schulbuchbudgets, höchstens aber 100 Euro, nicht übersteigt. Gegen diese Entscheidung ist das Rechtsmittel der Beschwerde zulässig, über welches das Verwaltungsgericht des Bundes für Finanzen entscheidet. Die Bestimmungen der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind sinngemäß anzuwenden.
 
 ## § 31f
 <!-- {"label":"§ 31f","id":"NOR12095414","since":"1972-07-28","amended_by":"BGBl. Nr. 284/1972"} -->
@@ -633,7 +633,7 @@ in Anspruch nehmen, in besonderen Härtefällen eine Geldzuwendung gewähren.
 (3) Der Bundesminister für soziale Sicherheit und Generationen hat Richtlinien zu erlassen, in denen das Nähere bestimmt wird. Die Richtlinien sind im Amtsblatt zur Wiener Zeitung zu veröffentlichen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40136853","since":"2012-03-28","amended_by":"BGBl. I Nr. 17/2012"} -->
+<!-- {"label":"§ 39","id":"NOR40162505","since":"2014-01-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **ABSCHNITT III**
 **Aufbringung der Mittel**
@@ -717,7 +717,7 @@ gewährleisten, auf Ansuchen fördern.
 § 39i. Die Kosten für Forschungsförderungen und Forschungsaufträge, sowie sonstige wissenschaftliche Untersuchungen und Arbeiten im Interesse der Familien und Generationenbeziehungen insbesondere an das österreichische Institut für Familienforschung oder dessen Rechtsnachfolger sind aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
 
 ## § 39j
-<!-- {"label":"§ 39j","id":"NOR40161804","since":"2013-05-24","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 39j","id":"NOR40161805","since":"2014-01-01","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 § 39j. (1) Der Aufwand für das Kinderbetreuungsgeld sowie die Kosten für den diesbezüglichen Verwaltungsaufwand nach dem Kinderbetreuungsgeldgesetz (KBGG), BGBl. I Nr. 103/2001, sind aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
 (2) Der Aufwand für Zeiten der Kindererziehung in der Pensionsversicherung nach Maßgabe der §§ 52 Abs. 4 Z 3 ASVG, 27e Z 2 GSVG und 24e Z 2 BSVG in Verbindung mit den §§ 617 Abs. 5 ASVG, 306 Abs. 4 GSVG und 295 Abs. 5 BSVG sowie der Aufwand für diesbezügliche Informationsmaßnahmen ist aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
@@ -795,7 +795,7 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 (7) Die Steuerbefreiung nach § 50 Abs. 2 des Bundesbahngesetzes, BGBl. Nr. 825/1992, ist in Bezug auf den Dienstgeberbeitrag nicht anzuwenden.
 
 ## § 42a
-<!-- {"label":"§ 42a","id":"NOR12095442","since":"1984-01-01","amended_by":"BGBl. Nr. 617/1983"} -->
+<!-- {"label":"§ 42a","id":"NOR40148904","since":"2014-01-01"} -->
 
 § 42a. Das Bundesministerium für Familie, Jugend und Konsumentenschutz kann die Arbeitslöhne bestimmter Dienstnehmer von der Beitragsgrundlage für den Dienstgeberbeitrag zum Ausgleichsfonds für Familienbeihilfen ausnehmen, wenn die Dienstnehmer von einem Dienstgeber im Ausland zur Dienstleistung in das Inland entsendet wurden oder die Dienstnehmer von einem Dienstgeber im Inland zur Dienstleistung in das Ausland entsendet wurden und die Dienstnehmer vom Anspruch auf die Familienbeihilfe gemäß § 4 ausgeschlossen sind.
 
