@@ -3424,7 +3424,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 - 2. für die Beziehungen des Versicherungsträgers zu den freiberuflich tätigen Dentisten ein zwischen dem Hauptverband der österreichischen Sozialversicherungsträger namens der Gebietskrankenkassen (§ 26 Abs. 1 Z 1 ASVG) und der Österreichischen Dentistenkammer abgeschlossener Gesamtvertrag bindend ist und der Versicherungsträger kraft Gesetzes zur Vertragspartei wird;
 - 3. § 343 Abs. 1 zweiter Satz des Allgemeinen Sozialversicherungsgesetzes für die im § 85 Abs. 1 Z 1 bis 3 des Bauern-Sozialversicherungsgesetzes den Ärzten Gleichgestellten nicht anzuwenden ist;
 - 4. die Bestimmungen des § 343a des Allgemeinen Sozialversicherungsgesetzes entsprechend auch auf die Durchführung der Untersuchungen bzw. Maßnahmen gemäß den §§ 81, 82 und 82a anzuwenden sind;
-- 5. die für jedes Land gemäß den §§ 345 und 345a des Allgemeinen Sozialversicherungsgesetzes errichteten Kommissionen bzw. die gemäß § 346 des Allgemeinen Sozialversicherungsgesetzes errichtete Bundesschiedskommission auch zuständig ist, wenn am Verfahren der Versicherungsträger beteiligt ist;
+- 5. die für jedes Land gemäß den §§ 344 und 345 des Allgemeinen Sozialversicherungsgesetzes errichteten Kommissionen bzw. die gemäß § 346 des Allgemeinen Sozialversicherungsgesetzes errichtete Bundesschiedskommission auch zuständig ist, wenn am Verfahren der Versicherungsträger beteiligt ist;
 - 6. die Bestimmungen des § 350 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes auch auf Verschreibungen von Heilmitteln durch nicht in einem Vertragsverhältnis mit dem Versicherungsträger stehende Ärzte anzuwenden sind.
 
 ## § 182
@@ -5633,6 +5633,12 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 
 **Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 87/2013**
 § 341. Die §§ 44 Abs. 1 Z 2, 212a samt Überschrift und 241a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2013 treten mit 1. Jänner 2014 in Kraft.
+
+## § 342
+<!-- {"label":"§ 342","id":"NOR40153352","since":"2014-01-01","amended_by":"BGBl. I Nr. 130/2013"} -->
+
+**Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 130/2013**
+§ 342. § 181 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2013 tritt mit 1. Jänner 2014 in Kraft.
 
 ## § 343
 <!-- {"label":"§ 343","id":"NOR40150979","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
