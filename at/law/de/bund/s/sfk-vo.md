@@ -53,7 +53,7 @@ language_status: "official"
 (4) Das Bundesministerium für Arbeit, Soziales und Konsumentenschutz ist vom Prüfungstermin zeitgerecht zu verständigen und ist berechtigt, eine/n Vertreter/in zur Prüfung zu entsenden.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40086294","since":"2007-02-01","amended_by":"BGBl. II Nr. 13/2007"} -->
+<!-- {"label":"§ 3a","id":"NOR40153536","since":"2014-01-01","amended_by":"BGBl. II Nr. 210/2013"} -->
 
 **Ausbildung im Ausland**
 § 3a. (1) Eine Ausbildungseinrichtung mit gemäß § 6 anerkannter Fachausbildung, die als öffentlich-rechtliche Körperschaft eingerichtet ist, muss auf Antrag an Staatsangehörige eines Mitgliedstaates der Europäischen Union ohne Absolvierung einer Ausbildung und Ablegung einer Prüfung nach dieser Verordnung ein Zeugnis gemäß § 3 Abs. 3 ausstellen, wenn diese Person nachweist einen entsprechenden Befähigungs- oder Ausbildungsnachweis zu besitzen, der in einem anderen Mitgliedstaat erforderlich ist, um in dessen Hoheitsgebiet die Erlaubnis zur Aufnahme oder Ausübung dieses Berufs zu erhalten.
@@ -65,7 +65,7 @@ nachweist.
 (4) Befähigungs- oder Ausbildungsnachweise, die außerhalb der Europäischen Union oder den in Abs. 3 genannten Staaten erworben wurden und bereits in einem Mitgliedstaat der Europäischen Union nach der Richtlinie über die Anerkennung von Berufsqualifikationen 2005/36/EG anerkannt worden sind, gelten als Nachweis der Fachkenntnisse und sind durch die Ausbildungseinrichtung (Abs. 1) auf Antrag durch Zeugnisausstellung gemäß § 3 Abs. 3 anzuerkennen. Wurden solche Befähigungs- oder Ausbildungsnachweise noch nicht in einem Mitgliedstaat der Europäischen Union anerkannt, haben Ausbildungseinrichtungen (Abs. 1) auf Antrag solche Nachweise durch Zeugnisausstellung gemäß § 3 als Nachweis der Fachkenntnisse nach dieser Verordnung anzuerkennen, wenn die Gewähr dafür gegeben ist, dass Fachkenntnisse im Sinn dieser Verordnung vorliegen. Ist auf Grund der vorgelegten Nachweise nicht eindeutig feststellbar, dass zumindest Fachkenntnisse vorliegen, die den Fachkenntnissen nach dieser Verordnung entsprechen, hat sich die Ausbildungseinrichtung vom Vorliegen ausreichender Fachkenntnisse durch eine theoretische und/oder praktische Prüfung zu überzeugen.
 (5) Antragsberechtigt ist jene Person, die über einen Befähigungs- oder Ausbildungsnachweis oder im Fall des Abs. 2 über eine nachweisliche einschlägige Berufserfahrung verfügt, oder deren Arbeitgeber/in im Inland.
 (6) Eine Ausbildungseinrichtung nach Abs. 1 gilt als zuständige benannte Stelle gemäß Artikel 56 Abs. 3 der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen im Anwendungsbereich dieser Verordnung. Sie hat dem/der Antragsteller/in binnen eines Monats den Empfang der Unterlagen zu bestätigen und gegebenenfalls mitzuteilen, welche Unterlagen fehlen. Sie hat über Anträge ohne unnötigen Verzug, spätestens aber binnen drei Monaten nach Einreichung der vollständigen Unterlagen zu entscheiden.
-(7) Gegen Entscheidungen der ermächtigten Ausbildungseinrichtung ist eine Berufung an den Bundesminister für Wirtschaft und Arbeit zulässig.
+(Anm.: Abs. 7 aufgehoben durch BGBl. II Nr. 210/2013)
 (8) Sind die Voraussetzungen gemäß Abs. 1, 2, 3 oder 4 nicht erfüllt, ist zur Erlangung eines Zeugnisses gemäß § 3 Abs. 3 die Absolvierung einer Ausbildung und erfolgreiche Ablegung einer Prüfung nach dieser Verordnung erforderlich.
 
 ## § 4
