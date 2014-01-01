@@ -13,11 +13,11 @@ language_status: "official"
 # Sparkassengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40020769","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 1","id":"NOR40155712","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Begriff**
-§ 1. (1) Sparkassen sind von Gemeinden oder von Sparkassenvereinen gegründete juristische Personen des privaten Rechts. Sie sind nach Maßgabe der ihnen auf Grund der Bestimmungen des Bankwesengesetzes (BWG), BGBl. Nr. 532/1993, in der jeweils geltenden Fassung erteilten Konzession Kreditinstitute. Sparkassen sind Kaufleute im Sinne des Handelsgesetzbuches und sind im Firmenbuch einzutragen.
-(2) Gemeinden, Sparkassenvereine sowie sonstige juristische und natürliche Personen sind grundsätzlich von einer Beteiligung am Vermögen oder Gewinn einer Sparkasse ausgeschlossen. Sie können am Gewinn oder Verlust nur über das Partizipationskapital (§ 23 Abs. 4 und 5 BWG) und Ergänzungskapital (§ 23 Abs. 7 BWG) und am Vermögen nur über das Partizipationskapital teilnehmen.
+§ 1. (1) Sparkassen sind von Gemeinden oder von Sparkassenvereinen gegründete juristische Personen des privaten Rechts. Sie sind nach Maßgabe der ihnen auf Grund der Bestimmungen des Bankwesengesetzes (BWG), BGBl. Nr. 532/1993, in der jeweils geltenden Fassung erteilten Konzession Kreditinstitute. Sparkassen sind Unternehmen kraft Rechtsform gemäß § 2 des Unternehmensgesetzbuches und sind im Firmenbuch einzutragen.
+(2) Gemeinden, Sparkassenvereine sowie sonstige juristische und natürliche Personen sind grundsätzlich von einer Beteiligung am Vermögen oder Gewinn einer Sparkasse ausgeschlossen. Sie können am Gewinn oder Verlust nur über eigenmittelfähige Instrumente, die die Anforderungen von Teil 2 der Verordnung (EU) Nr. 575/2013 erfüllen und am Vermögen nur über Instrumente, die die Anforderungen an das Kernkapital gemäß Art. 25 der Verordnung (EU) Nr. 575/2013 erfüllen, teilnehmen.
 (3) Sparkassen Aktiengesellschaften sind Kreditinstitute, die durch Einbringung des Unternehmens oder des bankgeschäftlichen Teilbetriebs einer Sparkasse in eine Aktiengesellschaft entstanden sind. Für sie gelten die §§ 2, 23, 24 (einschließlich der Anlage zu § 24 – Prüfungsordnung für Sparkassen), 28 und 29 mit der Maßgabe, daß sich die den Sparkassenrat betreffenden Bestimmungen auf den Aufsichtsrat beziehen.
 
 ## § 2
@@ -181,7 +181,7 @@ language_status: "official"
 (10) Jede Änderung in der Person der Mitglieder des Vorstandes sowie die Einhaltung von § 15 Abs. 1 und 2 sind der FMA unverzüglich schriftlich anzuzeigen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40094687","since":"2008-01-01","amended_by":"BGBl. I Nr. 108/2007"} -->
+<!-- {"label":"§ 17","id":"NOR40155713","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Sparkassenrat**
 § 17. (1) Der Sparkassenrat hat die Tätigkeit des Vorstands zu überwachen.
@@ -198,7 +198,7 @@ language_status: "official"
 - 10. die Geltendmachung von Ersatzansprüchen gegen Mitglieder des Vorstands;
 - 11. die Beschlußfassung über die Verschmelzung oder die Auflösung der Sparkasse;
 - 12. die Bestellung der Abwickler und ihre Entlastung.
-(3) Die Beschlüsse des Vorstands über die Einbringung des Unternehmens oder des bankgeschäftlichen Teilbetriebs gemäß § 92 BWG in eine Sparkasse Aktiengesellschaft sowie die Hereinnahme von Partizipationskapital (§ 23 Abs. 4 und 5 BWG) und Ergänzungskapital (§ 23 Abs. 7 BWG) bedürfen der Zustimmung des Sparkassenrats.
+(3) Die Beschlüsse des Vorstands über die Einbringung des Unternehmens oder des bankgeschäftlichen Teilbetriebs gemäß § 92 BWG in eine Sparkassen Aktiengesellschaft sowie die Hereinnahme von eigenmittelfähigen Instrumenten, die die Anforderungen gemäß Teil 2 Titel II Kapitel 4 der Verordnung (EU) Nr. 575/2013 erfüllen, bedürfen der Zustimmung des Sparkassenrats.
 (4) Maßnahmen der Geschäftsführung können dem Sparkassenrat nicht übertragen werden. Die Satzung kann jedoch bestimmen, daß bestimmten Arten von Geschäften nur mit Zustimmung des Sparkassenrats oder eines dazu gemäß § 18 Abs. 5 eingesetzten Ausschusses durchgeführt werden dürfen.
 (5) Die Beschlüsse gemäß Abs. 2 Z 11 und Abs. 3 über die Einbringung des Unternehmens oder des bankgeschäftlichen Teilbetriebs in eine Sparkasse Aktiengesellschaft (§ 92 BWG) bedürfen bei Gemeindesparkassen der Zustimmung der Haftungsgemeinden, bei Vereinssparkassen der Zustimmung der Vereinsversammlung.
 (6) Der Sparkassenrat besteht aus dem Vorsitzenden und mindestens drei weiteren Mitgliedern sowie den vom Betriebsrat (Zentralbetriebsrat) entsendeten Mitgliedern. Die Gesamtzahl der Mitglieder des Sparkassenrats darf insgesamt dreißig nicht übersteigen.
@@ -221,10 +221,10 @@ language_status: "official"
 (8) Für die Sorgfaltspflicht und Verantwortlichkeit der Mitglieder des Sparkassenrats gilt der § 16 Abs. 7 sinngemäß.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12047012","since":"1979-03-01"} -->
+<!-- {"label":"§ 19","id":"NOR40155714","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Vertretung**
-§ 19. (1) Die Sparkasse wird durch zwei Vorstandsmitglieder oder ein Vorstandsmitglied und einen Gesamtprokuristen gemeinschaftlich vertreten. Mit den handelsgesetzlichen Einschränkungen kann die Sparkasse auch durch zwei Gesamtprokuristen vertreten werden, wenn die Satzung dies vorsieht. Dritten gegenüber sind andere Beschränkungen der Vertretungsbefugnis des Vorstands unwirksam.
+§ 19. (1) Die Sparkasse wird durch zwei Vorstandsmitglieder oder ein Vorstandsmitglied und einen Gesamtprokuristen gemeinschaftlich vertreten. Mit den unternehmensrechtlichen Einschränkungen kann die Sparkasse auch durch zwei Gesamtprokuristen vertreten werden, wenn die Satzung dies vorsieht. Dritten gegenüber sind andere Beschränkungen der Vertretungsbefugnis des Vorstands unwirksam.
 (2) Ist eine Willenserklärung von Dritten der Sparkasse gegenüber abzugeben, genügt die Abgabe gegenüber einem Vorstandsmitglied.
 (3) In Rechtsbeziehungen zwischen den Vorstandsmitgliedern und der Sparkasse wird diese durch den Sparkassenrat vertreten.
 
@@ -237,11 +237,11 @@ language_status: "official"
 - 2. des Vorstandes, wenn dies der Sparkassenrat unterlässt, geltend machen; die Rechte des Masseverwalters zur Geltendmachung von Ersatzansprüchen der Gläubiger gegen Organe der Sparkasse bleiben unberührt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40020779","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 22","id":"NOR40155715","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Jahresergebnis**
-§ 22. (1) Die Sparkasse hat für jedes abgelaufene Geschäftsjahr einen Jahresabschluß (Bilanz, Gewinn- und Verlustrechnung sowie Anhang) und Lagebericht zu erstellen. Der sich nach Bildung der Haftrücklage (§ 23 Abs. 6 BWG) ergebende Gewinn zuzüglich eines Gewinnvortrags, abzüglich eines Verlustvortrags, ist nach Zuweisung der Gewinnanteile für Partizipationskapital (§ 23 Abs. 4 und 5 BWG) und Ergänzungskapital (§ 23 Abs. 7 BWG) der Sicherheitsrücklage, den nach den einkommensteuerlichen Bestimmungen zulässigen Rücklagen sowie den Rücklagen für besondere betriebliche Verwendungszwecke der Sparkasse (Sonderrücklagen) zuzuführen oder ist auf neue Rechnung vorzutragen. Das Gründungskapital der Sparkasse und die gebundene Rücklage im Sinne des § 130 Aktiengesetz 1965 sind der Sicherheitsrücklage gleichgestellt.
-(2) Neben den Rücklagen gemäß Abs. 1 kann auch eine Rücklage für Zwecke der Allgemeinheit (Widmungsrücklage) gebildet werden. Der Widmungsrücklage darf höchstens jener prozentmäßige Anteil des Gewinns zugeführt werden, um den die vorhandenen anrechenbaren Eigenmittel die gemäß § 22 Abs. 1 BWG erforderlichen Eigenmittel übersteigen; dieser Betrag darf 30 vH des Gewinns nicht übersteigen.
+§ 22. (1) Die Sparkasse hat für jedes abgelaufene Geschäftsjahr einen Jahresabschluss (Bilanz, Gewinn- und Verlustrechnung sowie Anhang) und Lagebericht zu erstellen. Der sich nach Bildung der Haftrücklage (§ 57 Abs. 5 BWG) ergebende Gewinn zuzüglich eines Gewinnvortrages, abzüglich eines Verlustvortrages, ist nach Zuweisung der Gewinnanteile für Instrumente, die am Gewinn oder Verlust gemäß § 1 Abs. 2 teilnehmen, der Sicherheitsrücklage, den nach den einkommensteuerlichen Bestimmungen zulässigen Rücklagen sowie den Rücklagen für besondere betriebliche Verwendungszwecke der Sparkasse (Sonderrücklagen) zuzuführen oder auf neue Rechnung vorzutragen. Das Gründungskapital der Sparkasse und die gebundene Rücklage gemäß § 229 UGB sind der Sicherheitsrücklage gleichgestellt.
+(2) Neben den Rücklagen gemäß Abs. 1 kann auch eine Rücklage für Zwecke der Allgemeinheit (Widmungsrücklage) gebildet werden. Der Widmungsrücklage darf höchstens jener prozentmäßige Anteil des Gewinns zugeführt werden, um den die vorhandenen anrechenbaren Eigenmittel die Eigenmittelanforderungen gemäß Art. 92 der Verordnung (EU) Nr. 575/2013 übersteigen; dieser Betrag darf 30 vH des Gewinns nicht übersteigen.
 (3) Für Sparkassen, die ihr Unternehmen oder den bankgeschäftlichen Teilbetrieb in eine Sparkassen Aktiengesellschaft eingebracht haben, bilden die Eigenmittel der Sparkassen Aktiengesellschaft und der Gewinn dieser Sparkassen die Grundlage für die Berechnung der Widmungsrücklage.
 (4) Die Verwendung der Widmungsrücklage ist der FMA einmal jährlich schriftlich anzuzeigen.
 
@@ -326,7 +326,7 @@ language_status: "official"
 (8) Nach Beendigung der Abwicklung haben die Abwickler dem Sparkassenrat Schlussrechnung zu legen und ihre Entlastung zu beantragen. Nach ihrer Entlastung haben sie der FMA einen Schlussbericht zu erstatten und nach dessen Genehmigung die Löschung der Sparkasse im Firmenbuch zu veranlassen. Die Abwickler haben die Löschung der Sparkasse im Firmenbuch der FMA anzuzeigen.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR40020785","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 27a","id":"NOR40155716","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Formwechselnde Umwandlung in eine Privatstiftung**
 § 27a. (1) Sparkassen, die ihr Unternehmen oder den bankgeschäftlichen Teilbetrieb in eine Sparkassen Aktiengesellschaft eingebracht haben, können durch Beschluß des Vorstandes der Sparkasse nach den folgenden Bestimmungen in eine Privatstiftung gemäß Privatstiftungsgesetz – PSG, BGBl. Nr. 694/1993 in der jeweils geltenden Fassung, umgewandelt werden (formwechselnde Umwandlung). Für solche Privatstiftungen gelten § 21, die §§ 27a bis 27c und § 41 weiter.
@@ -338,13 +338,13 @@ language_status: "official"
 - 3. die Stiftungserklärung hat einen oder mehrere Begünstigte namentlich oder einen Kreis von Begünstigten anzuführen, deren Aufgabenbereich ausschließlich die Verfolgung gemeinnütziger, mildtätiger oder kirchlicher Zwecke zum Gegenstand haben darf; für die Begriffsbestimmung der genannten Zwecke sind die §§ 34 bis 40 der Bundesabgabenordnung, BGBl. Nr. 194/1961 in der jeweils geltenden Fassung, mit der Maßgabe heranzuziehen, daß gemeinnützige Wohnbaugesellschaften nicht dem Kreis der Begünstigten angehören dürfen; der Vorstand hat Begünstigte, die nicht mehr die Verfolgung gemeinnütziger, mildtätiger oder kirchlicher Zwecke zum Gegenstand haben, auszuschließen; weiters kann die Stiftungserklärung Gebietskörperschaften als Begünstigte vorsehen, wobei Verfügungen der Gebietskörperschaften über Zuwendungen der Privatstiftung den vorgenannten Zwecken zu entsprechen haben; der Vorstand kann die Stiftungserklärung um weitere Begünstigte ergänzen, deren Aufgabenbereich jedenfalls den genannten Zwecken zu entsprechen hat; der Beschluß des Vorstandes über den Ausschluß von Begünstigten oder die Ergänzung um weitere Begünstigte bedarf bei Bestehen eines Aufsichtsrates (Abs. 5) dessen Zustimmung, wobei ein gültiger Beschluß nur bei Anwesenheit von mindestens zwei Dritteln der Mitglieder und einer Zweidrittelmehrheit der abgegebenen Stimmen zustande kommt;
 - 4. das sich aus der Schlußbilanz (Abs. 6) ergebende Vermögen der Sparkasse bleibt der Privatstiftung auf Dauer gewidmet und ist zu erhalten; Begünstigungen dürfen nur aus Erträgen der Privatstiftung zugewendet werden; ist in der Stiftungserklärung der Begünstigte nicht namentlich angeführt, hat der Vorstand der Privatstiftung den oder die Begünstigten im Sinne der Z 3 festzulegen; der Beschluß des Vorstandes bedarf bei Bestehen eines Aufsichtsrates (Abs. 5) dessen Zustimmung, wobei ein gültiger Beschluß nur bei Anwesenheit von mindestens zwei Dritteln der Mitglieder und einer Zweidrittelmehrheit der abgegebenen Stimmen zustande kommt;
 - 5. der Letztbegünstigte hat dem Personenkreis der Z 3 zu entsprechen;
-- 6. die Privatstiftung kann in ihrem Namen (§ 2 PSG) auch die Bezeichnung „Sparkasse” oder eine Bezeichnung, in der das Wort „Sparkasse” enthalten ist, führen;
+- 6. die Privatstiftung kann in ihrem Namen (§ 2 PSG) auch die Bezeichnung „Sparkasse“ oder eine Bezeichnung, in der das Wort „Sparkasse“ enthalten ist, führen;
 - 7. Gründungsprüfer (§ 11 PSG) und Stiftungsprüfer (§ 20 PSG) ist die Prüfungsstelle des Sparkassen-Prüfungsverbandes, wobei es keiner gesonderten Bestellung bedarf; die Prüfungsstelle des Sparkassen-Prüfungsverbandes kann auch als Sonderprüfer (§ 31 PSG) bestellt werden; sie kann sich bei der Durchführung dieser Prüfungen auf Antrag der Privatstiftung der Mitwirkung eines Stiftungsprüfers im Sinne des § 20 PSG bedienen.
 (5) Für den Vorstand und den Aufsichtsrat einer Privatstiftung gelten:
 - 1. Die bisherigen Mitglieder des Vorstandes der Sparkasse und die bisherigen Mitglieder des Sparkassenrates werden zu Mitgliedern des ersten Vorstandes der Privatstiftung, wobei bei einer Privatstiftung, die durch formwechselnde Umwandlung einer nach § 2 gegründeten Sparkasse entstanden ist, die Anzahl der Vorstandsmitglieder, die dem Vorstand einer Sparkassen Aktiengesellschaft angehören, ein Drittel der Gesamtzahl der Mitglieder des Vorstandes der Privatstiftung nicht überschreiten darf; können demnach nicht alle Mitglieder des Vorstandes der Sparkasse dem Vorstand der Privatstiftung angehören, ist in der Stiftungserklärung festzulegen, welche bisherigen Mitglieder des Vorstandes der Sparkasse zu Mitgliedern des Vorstandes der Privatstiftung werden; ist gemäß Z 3 oder gemäß § 22 PSG ein Aufsichtsrat zu bestellen, werden die bisherigen Mitglieder des Sparkassenrates nicht zu Mitgliedern des ersten Vorstandes sondern zu Mitgliedern des ersten Aufsichtsrates der Privatstiftung;
 - 2. die Bestellung nachfolgender oder zusätzlicher Mitglieder des Vorstandes der Privatstiftung ist bei Bestehen eines Aufsichtsrates von diesem, sonst von den verbleibenden Mitgliedern des Vorstandes der Privatstiftung vorzunehmen; ein gültiger Beschluß des Aufsichtsrates kommt nur bei Anwesenheit von mindestens zwei Dritteln der Mitglieder und einer Zweidrittelmehrheit der abgegebenen Stimmen zustande; die Anzahl der Vorstandsmitglieder, die dem Vorstand einer Sparkassen Aktiengesellschaft angehören, darf bei einer Privatstiftung, die durch formwechselnde Umwandlung einer nach § 2 gegründeten Sparkasse entstanden ist, ein Drittel der Gesamtzahl der Mitglieder des Vorstandes der Privatstiftung nicht überschreiten;
 - 3. bei einer Privatstiftung, die durch formwechselnde Umwandlung einer nach § 3 gegründeten Sparkasse entstanden ist, ist ein Aufsichtsrat zu bestellen; die Mitglieder des Aufsichtsrates werden mit Ausnahme des ersten Aufsichtsrates von der Vereinsversammlung gewählt.
-(6) Der Vorstand hat eine Schlußbilanz aufzustellen, die den §§ 189 bis 216 HGB entspricht. § 220 Abs. 3 AktG gilt sinngemäß. Der Vorstand hat die Schlußbilanz der FMA unverzüglich vorzulegen.
+(6) Der Vorstand hat eine Schlußbilanz aufzustellen, die den §§ 189 bis 216 UGB entspricht. § 220 Abs. 3 AktG gilt sinngemäß. Der Vorstand hat die Schlußbilanz der FMA unverzüglich vorzulegen.
 (7) Mit der Anmeldung zur Eintragung der Privatstiftung in das Firmenbuch (§ 12 PSG) hat der Vorstand der Sparkasse die Schlußbilanz und einen Prüfungsbericht im Sinne des § 11 PSG vorzulegen.
 
 ## § 27b
@@ -477,7 +477,7 @@ Die dem § 24 Sparkassengesetz entsprechende Satzung des Sparkassen-Prüfungsver
 Wird der zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestellte Leiter der Prüfungsstelle oder sein Stellvertreter Vorstandsmitglied gemäß § 24 Abs. 6 bis 8 Sparkassengesetz, so ist die Voraussetzung der Fachprüfung für Wirtschaftsprüfer und Steuerberater (§ 2 Abs. 2 der Prüfungsordnung) nicht erforderlich; dies gilt auch für Wiederbestellungen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40181575","since":"2006-08-12","amended_by":"BGBl. I Nr. 141/2006"} -->
+<!-- {"label":"Anl. 1","id":"NOR40181562","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Anlage zu § 24**
 **PRÜFUNGSORDNUNG FÜR SPARKASSEN**
@@ -497,9 +497,9 @@ Wird der zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestellte Leiter
 § 7. (1) Der Bericht über die Prüfung des Jahresabschlusses hat eine ausführliche Darstellung über den Umfang und das Ergebnis der Prüfung zu enthalten. Dem Bericht sind insbesondere die Bilanz, die Gewinn- und Verlustrechnung sowie Erläuterungen und Aufgliederungen zu den einzelnen Positionen des Jahresabschlusses anzuschließen.
 (2) Der Bericht über eine Sonderprüfung (§ 6) hat sich nach dem Anlaß und Zweck der durchgeführten Prüfung zu richten.
 § 8. Das Prüfungsergebnis ist mit dem Vorstand eingehend zu erörtern, wobei alle wesentlichen Prüfungsfeststellungen bekanntzugeben sind. Zur Schlußbesprechung hat der Vorstand den Vorsitzenden des Sparkassenrats und den Staatskommissär schriftlich einzuladen.
-§ 9. (1) Der Bericht über den Jahresabschluß ist von der Prüfungsstelle mit dem Bestätigungsvermerk, soweit dieser in uneingeschränkter oder eingeschränkter Form erteilt werden kann, und mit einer allfälligen Ergänzung des Bestätigungsvermerks gemäß § 274 Abs. 2 HGB abzuschließen.
-(2) Der uneingeschränkte Bestätigungsvermerk ist gemäß § 274 Abs. 1 HGB zu erteilen, wenn keine Einwendungen zu erheben sind.
-(3) Sind Einwendungen zu erheben, ist der Bestätigungsvermerk einzuschränken oder zu versagen; § 274 Abs. 3 HGB ist anzuwenden. Wurde der Bestätigungsvermerk versagt, ist die FMA unverzüglich schriftlich zu benachrichtigen.
+§ 9. (1) Der Bericht über den Jahresabschluß ist von der Prüfungsstelle mit dem Bestätigungsvermerk, soweit dieser in uneingeschränkter oder eingeschränkter Form erteilt werden kann, und mit einer allfälligen Ergänzung des Bestätigungsvermerks gemäß § 274 Abs. 2 UGB abzuschließen.
+(2) Der uneingeschränkte Bestätigungsvermerk ist gemäß § 274 Abs. 1 UGB zu erteilen, wenn keine Einwendungen zu erheben sind.
+(3) Sind Einwendungen zu erheben, ist der Bestätigungsvermerk einzuschränken oder zu versagen; § 274 Abs. 3 UGB ist anzuwenden. Wurde der Bestätigungsvermerk versagt, ist die FMA unverzüglich schriftlich zu benachrichtigen.
 (4) Der Bestätigungsvermerk ist in der von der Prüfungsstelle verwendeten Fassung in alle Veröffentlichungen und Vervielfältigungen des Jahresabschlusses und des Lageberichts aufzunehmen.
 § 10. Die Prüfungsstelle hat jeden Bericht über eine Prüfung gemäß § 24 Abs. 1 Sparkassengesetz unverzüglich den Vorsitzenden des Sparkassenrats und des Vorstands, dem Staatskommissär der geprüften Sparkasse sowie der FMA in je einer Ausfertigung zu übermitteln.
 § 11. (1) Der Vorsitzende des Vorstands hat nach dem Einlangen des Prüfungsberichts unverzüglich den Vorstand einzuberufen und diesem den Prüfungsbericht vollständig bekanntzugeben. Der Vorstand hat umgehend die Behebung der festgestellten Fehler und Mängel zu veranlassen und hierüber dem Vorsitzenden des Sparkassenrats eine ausführliche schriftliche Stellungnahme vorzulegen.
