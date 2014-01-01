@@ -20,14 +20,14 @@ language_status: "official"
 (2) Die Führung des Strafregisters obliegt der Landespolizeidirektion Wien.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40138130","since":"2012-04-27","amended_by":"BGBl. I Nr. 29/2012"} -->
+<!-- {"label":"§ 2","id":"NOR40154806","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Gegenstand der Aufnahme in das Strafregister**
 § 2. (1) In das Strafregister sind aufzunehmen:
 - 1. alle rechtskräftigen Verurteilungen durch inländische Strafgerichte sowie die auf Grund solcher Verurteilungen im Zusammenhang mit einer Übernahme der Überwachung oder der Vollstreckung getroffenen Entscheidungen ausländischer Strafgerichte;
 - 2. alle rechtskräftigen Verurteilungen österreichischer Staatsbürger und solcher Personen, die in Österreich ihren Wohnsitz oder gewöhnlichen Aufenthalt haben, durch ausländische Strafgerichte sowie die auf Grund solcher Verurteilungen im Zusammenhang mit einer Übernahme der Überwachung oder der Vollstreckung getroffenen Entscheidungen inländischer Strafgerichte;
 - 3. alle rechtskräftigen Verurteilungen durch ausländische Strafgerichte, zu deren gegenseitiger Mitteilung sich die vertragschließenden Staaten in dem Internationalen Abkommen vom 4. Mai 1910, RGBl. Nr. 116/1912, betreffend die Bekämpfung der Verbreitung unzüchtiger Veröffentlichungen, dem Internationalen Abkommen zur Bekämpfung der Falschmünzerei vom 20. April 1929, BGBl. Nr. 347/1931, dem Abkommen zur Beschränkung der Herstellung und zur Regelung der Verteilung der Betäubungsmittel vom 13. Juli 1931, BGBl. Nr. 198/1934 II, und dem Internationalen Abkommen zur Unterdrückung des Handels mit volljährigen Frauen vom 11. Oktober 1933, BGBl. Nr. 317/1936, verpflichtet haben;
-- 4. alle sich auf eine der in den Z 1 bis 3 angeführten Verurteilungen beziehenden Entschließungen des Bundespräsidenten und Entscheidungen der inländischen Gerichte über
+- 4. alle sich auf eine der in den Z 1 bis 3 angeführten Verurteilungen beziehenden Entschließungen des Bundespräsidenten und Entscheidungen der inländischen ordentlichen Gerichte über
   - a) die nachträgliche Festsetzung einer Strafe;
   - b) die nachträgliche Bestellung eines Bewährungshelfers oder die Aufhebung der Bewährungshilfe;
   - c) die Begnadigung des Verurteilten, die Milderung, Umwandlung oder Neubemessung einer Strafe;
@@ -52,13 +52,13 @@ language_status: "official"
 - a) alle vor dem 27. April 1945 erfolgten Verurteilungen durch inländische oder ausländische Strafgerichte, sofern sie nicht auf Todesstrafe oder lebenslange Freiheitsstrafe lauten;
 - b) alle vor dem 26. Oktober 1955 erfolgten Verurteilungen österreichischer Staatsbürger durch ausländische Strafgerichte zu nicht mehr als fünf Jahren Freiheitsstrafe;
 - c) alle vor dem 26. Oktober 1955 erfolgten Verurteilungen österreichischer Staatsbürger durch ausländische Militärgerichte.
-(3) Als Verurteilung im Sinne dieses Bundesgesetzes ist jedes Erkenntnis anzusehen, mit dem wegen einer nach österreichischem Recht von den Gerichten nach der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631 abzuurteilenden Handlung in einem den Grundsätzen des Artikels 6 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, entsprechenden Verfahren über eine Person eine Strafe oder eine vorbeugende Maßnahme verhängt wird oder doch ein Schuldspruch ergeht.
+(3) Als Verurteilung im Sinne dieses Bundesgesetzes ist jedes Erkenntnis anzusehen, mit dem wegen einer nach österreichischem Recht von den ordentlichen Gerichten nach der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631 abzuurteilenden Handlung in einem den Grundsätzen des Artikels 6 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, entsprechenden Verfahren über eine Person eine Strafe oder eine vorbeugende Maßnahme verhängt wird oder doch ein Schuldspruch ergeht.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40139274","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 3","id":"NOR40154807","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Strafkarten**
-§ 3. (1) Die Verurteilungen durch inländische Strafgerichte sind nach Eintritt der Rechtskraft von den Gerichten, die in erster Instanz erkannt haben, der Landespolizeidirektion Wien durch Übersendung von Strafkarten mitzuteilen.
+§ 3. (1) Die Verurteilungen durch inländische Strafgerichte sind nach Eintritt der Rechtskraft von den ordentlichen Gerichten, die in erster Instanz erkannt haben, der Landespolizeidirektion Wien durch Übersendung von Strafkarten mitzuteilen.
 (2) Die Strafkarten haben folgende Angaben zu enthalten:
 - 1. die Bezeichnung und das Aktenzeichen des Strafgerichtes (erster Instanz);
 - 2. Vor- und Familiennamen sowie alle früher geführten Namen des Verurteilten, Tag und Ort seiner Geburt sein Geschlecht, seine Staatsangehörigkeit oder seine Staatsangehörigkeiten, seinen Wohnort und seine Anschrift;
@@ -71,43 +71,43 @@ alle vom Strafgericht ausgesprochenen mit Freiheitsentziehung verbundenen vorbeu
 - 8. ob eine der Taten ein Verkehrsdelikt war;
 - 9. ob es sich um die erste Verurteilung handelt, oder die Zahl der früheren Verurteilungen, auf die deshalb Bedacht genommen wurde, weil sie wegen einer auf der gleichen schädlichen Neigung beruhenden strafbaren Handlung ergangen sind (§§ 33 Z 2 und 39 StGB);
 - 10. einen Ausspruch über den Ausschluss des Wahlrechts gemäß § 446a StPO.
-(2a) Die Landespolizeidirektion Wien hat bei gekennzeichneten Verurteilungen gemäß § 2 Abs. 1a die vom Gericht gemäß Abs. 2 Z 2 mitgeteilten Daten über Wohnort und Anschrift alle 6 Monate ab Rechtskraft oder nach Verständigung über die Entlassung durch automationsunterstützte Abfrage im zentralen Melderegister zu überprüfen und erforderlichenfalls zu aktualisieren. Die Änderung der Wohnanschrift ist jener Sicherheitsbehörde, in deren Sprengel der Entlassene zuletzt Unterkunft genommen hat, und gemeinsam mit den Daten nach § 9a jener, in deren Sprengel er gegenwärtig Unterkunft nimmt, bekanntzugeben.
+(2a) Die Landespolizeidirektion Wien hat bei gekennzeichneten Verurteilungen gemäß § 2 Abs. 1a die vom ordentlichen Gericht gemäß Abs. 2 Z 2 mitgeteilten Daten über Wohnort und Anschrift alle 6 Monate ab Rechtskraft oder nach Verständigung über die Entlassung durch automationsunterstützte Abfrage im zentralen Melderegister zu überprüfen und erforderlichenfalls zu aktualisieren. Die Änderung der Wohnanschrift ist jener Sicherheitsbehörde, in deren Sprengel der Entlassene zuletzt Unterkunft genommen hat, und gemeinsam mit den Daten nach § 9a jener, in deren Sprengel er gegenwärtig Unterkunft nimmt, bekanntzugeben.
 (3) Wurde bei der Verurteilung nach § 31 StGB auf eine frühere Verurteilung Bedacht genommen, so ist unter Hinweis auf § 31 StGB auch die frühere Verurteilung anzugeben (Abs. 2 Z 1 und 4).
 (4) Wurde jemand wegen einer Tat verurteilt, derentwegen er bereits im Ausland verurteilt worden ist, so ist unter Hinweis auf diese Tatsache auch die ausländische Verurteilung anzugeben.
-(4a) Gleichzeitig mit der Übermittlung der Strafkarte an die Landespolizeidirektion Wien hat das Gericht der gemäß § 2 Abs. 1 des Wählerevidenzgesetzes 1973 bzw. § 2 Abs. 1 des Europa-Wählerevidenzgesetzes zuständigen Gemeinde die Tatsache des Ausspruchs über den Ausschluss vom Wahlrecht im Sinne des § 22 der Nationalrats-Wahlordnung 1992 - NRWO sowie die Höhe der Haftstrafe unmittelbar mitzuteilen. In gleicher Weise hat das Gericht Gemeinden in jenen Ländern zu verständigen, in denen aufgrund landesgesetzlicher Bestimmungen eigene Wählerevidenzen geführt werden.
+(4a) Gleichzeitig mit der Übermittlung der Strafkarte an die Landespolizeidirektion Wien hat das ordentliche Gericht der gemäß § 2 Abs. 1 des Wählerevidenzgesetzes 1973 bzw. § 2 Abs. 1 des Europa-Wählerevidenzgesetzes zuständigen Gemeinde die Tatsache des Ausspruchs über den Ausschluss vom Wahlrecht im Sinne des § 22 der Nationalrats-Wahlordnung 1992 NRWO sowie die Höhe der Haftstrafe unmittelbar mitzuteilen. In gleicher Weise hat das ordentliche Gericht Gemeinden in jenen Ländern zu verständigen, in denen aufgrund landesgesetzlicher Bestimmungen eigene Wählerevidenzen geführt werden.
 (5) Die näheren Vorschriften über die Form der Strafkarten sind von den mit der Vollziehung dieses Bundesgesetzes betrauten Bundesministerien einvernehmlich durch Dienstanweisungen zu erlassen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40139275","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 4","id":"NOR40154808","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Sonstige Mitteilungen**
-§ 4. (1) Die sich auf eine der in den Z 1 bis 3 des § 2 Abs. 1 angeführten Verurteilungen beziehenden Entschließungen des Bundespräsidenten und rechtskräftigen Entscheidungen inländischer Strafgerichte sind der Landespolizeidirektion Wien von dem Gerichte mitzuteilen, das den Verurteilten davon zu verständigen hat. In der Mitteilung ist die Verurteilung anzugeben, auf die sich die Entschließung oder Entscheidung bezieht. Die näheren Vorschriften über die äußere Form dieser Mitteilungen sind von den mit der Vollziehung dieses Bundesgesetzes betrauten Bundesministerien einvernehmlich durch Dienstanweisungen zu erlassen.
-(2) Der Umstand, wann alle in einer Verurteilung ausgesprochenen Freiheitsstrafen, Geldstrafen (Verfallsersatz- und Wertersatzstrafen) und mit Freiheitsentziehung verbundenen vorbeugenden Maßnahmen vollzogen sind, als vollzogen gelten, nachgesehen werden dürfen (§ 2 Abs. 1 Z 5), ist der Landespolizeidirektion Wien durch das Gericht, das in erster Instanz erkannt hat, mitzuteilen. Liegt in den Fällen einer Verurteilung im Sinne des § 6 Abs. 4 des Tilgungsgesetzes 1972, BGBl. Nr. 68, zu einer nicht bedingt nachgesehenen Freiheitsstrafe oder zu einer ganz oder zum Teil bedingt nachgesehenen Freiheitsstrafe, deren Nachsicht widerrufen worden ist, der Zeitpunkt der Entlassung aus der Freiheitsstrafe vor dem im ersten Satz angegebenen Zeitpunkt, so ist auch diese Entlassung mitzuteilen.
+§ 4. (1) Die sich auf eine der in den Z 1 bis 3 des § 2 Abs. 1 angeführten Verurteilungen beziehenden Entschließungen des Bundespräsidenten und rechtskräftigen Entscheidungen inländischer Strafgerichte sind der Landespolizeidirektion Wien von dem ordentlichen Gerichte mitzuteilen, das den Verurteilten davon zu verständigen hat. In der Mitteilung ist die Verurteilung anzugeben, auf die sich die Entschließung oder Entscheidung bezieht. Die näheren Vorschriften über die äußere Form dieser Mitteilungen sind von den mit der Vollziehung dieses Bundesgesetzes betrauten Bundesministerien einvernehmlich durch Dienstanweisungen zu erlassen.
+(2) Der Umstand, wann alle in einer Verurteilung ausgesprochenen Freiheitsstrafen, Geldstrafen (Verfallsersatz- und Wertersatzstrafen) und mit Freiheitsentziehung verbundenen vorbeugenden Maßnahmen vollzogen sind, als vollzogen gelten, nachgesehen werden dürfen (§ 2 Abs. 1 Z 5), ist der Landespolizeidirektion Wien durch das ordentliche Gericht, das in erster Instanz erkannt hat, mitzuteilen. Liegt in den Fällen einer Verurteilung im Sinne des § 6 Abs. 4 des Tilgungsgesetzes 1972, BGBl. Nr. 68, zu einer nicht bedingt nachgesehenen Freiheitsstrafe oder zu einer ganz oder zum Teil bedingt nachgesehenen Freiheitsstrafe, deren Nachsicht widerrufen worden ist, der Zeitpunkt der Entlassung aus der Freiheitsstrafe vor dem im ersten Satz angegebenen Zeitpunkt, so ist auch diese Entlassung mitzuteilen.
 (3) Die Verurteilungen und die sich auf Verurteilungen beziehenden Entscheidungen, Verfügungen und Mitteilungen ausländischer Organe sind der Landespolizeidirektion Wien von allen inländischen Behörden und Ämtern mitzuteilen, die hievon Kenntnis erlangen, falls ihnen nicht bekannt ist, daß der Landespolizeidirektion Wien bereits eine entsprechende Mitteilung zugegangen ist.
 (4) Erlangen inländische Behörden oder Ämter Kenntnis vom Ableben einer Person, deren Verurteilung in das Strafregister aufzunehmen war, so haben sie hievon der Landespolizeidirektion Wien Mitteilung zu machen, falls ihnen nicht bekannt ist, daß dieser Behörde eine entsprechende Mitteilung bereits zugegangen ist.
-(5) Die Gerichte haben der Landespolizeidirektion Wien die Anordnung der gerichtlichen Aufsicht gemäß § 52a StGB, Weisungen gemäß § 51 StGB, die einem wegen einer strafbaren Handlungen gegen die sexuelle Integrität und Selbstbestimmung Verurteilten erteilt wurden, rechtskräftige Tätigkeitsverbote und ihre Dauer gemäß § 220b StGB sowie Beschlüsse, mit denen die Verlängerung der Tilgungsfrist beendet oder die Tilgbarkeit ausgesprochen wird (§§ 4a Abs. 3 und 5 Abs. 2 des Tilgungsgesetzes 1972, BGBl. Nr. 68), für die Aufnahme in das Strafregister zu übermitteln.
+(5) Die ordentlichen Gerichte haben der Landespolizeidirektion Wien die Anordnung der gerichtlichen Aufsicht gemäß § 52a StGB, Weisungen gemäß § 51 StGB, die einem wegen einer strafbaren Handlungen gegen die sexuelle Integrität und Selbstbestimmung Verurteilten erteilt wurden, rechtskräftige Tätigkeitsverbote und ihre Dauer gemäß § 220b StGB sowie Beschlüsse, mit denen die Verlängerung der Tilgungsfrist beendet oder die Tilgbarkeit ausgesprochen wird (§§ 4a Abs. 3 und 5 Abs. 2 des Tilgungsgesetzes 1972, BGBl. Nr. 68), für die Aufnahme in das Strafregister zu übermitteln.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40139276","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 5","id":"NOR40154809","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Berichtigung früherer Mitteilungen**
 § 5. (1) Gelangt einem inländischen Strafgericht zur Kenntnis, daß in den persönlichen Verhältnissen eines Verurteilten (§ 3 Abs. 2 Z 2) eine Änderung eingetreten ist oder daß die im Strafregister enthaltenen Angaben über einen Verurteilten oder eine Verurteilung unrichtig sind oder daß eine Person Verurteilungen erlitten hat, die in das Strafregister nicht aufgenommen worden sind, so hat es hievon der Landespolizeidirektion Wien Mitteilung zu machen.
-(2) Die Leiter von Justizanstalten haben solche Umstände, sobald sie ihnen zur Kenntnis kommen, dem zur Mitteilung der betreffenden Verurteilung zuständigen Gericht zu berichten.
+(2) Die Leiter von Justizanstalten haben solche Umstände, sobald sie ihnen zur Kenntnis kommen, dem zur Mitteilung der betreffenden Verurteilung zuständigen ordentlichen Gericht zu berichten.
 (3) Erlangen inländische Behörden oder Ämter hinsichtlich einer der Landespolizeidirektion Wien mitgeteilten ausländischen Verurteilung Kenntnis von Umständen der in Abs. 1 bezeichneten Art, so haben sie davon der Landespolizeidirektion Wien Mitteilung zu machen, falls ihnen nicht bekannt ist, daß dieser Behörde eine entsprechende Mitteilung bereits zugegangen ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40139277","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 6","id":"NOR40154810","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Mitteilungen über das Ableben von Verurteilten**
 § 6. Die Landespolizeidirektion Wien hat von dem ihr von einer Behörde oder Dienststelle mitgeteilten Ableben eines Verurteilten zu benachrichtigen:
-- 1. im Falle einer bedingten Verurteilung oder einer Verurteilung unter bedingter Strafnachsicht oder bedingter Nachsicht der mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme das zur Mitteilung der betreffenden Verurteilung zuständige Gericht;
-- 2. wenn der Verurteilte aus einer Freiheitsstrafe oder aus einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme bedingt entlassen worden war, das Gericht, das die bedingte Entlassung ausgesprochen hat.
+- 1. im Falle einer bedingten Verurteilung oder einer Verurteilung unter bedingter Strafnachsicht oder bedingter Nachsicht der mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme das zur Mitteilung der betreffenden Verurteilung zuständige ordentliche Gericht;
+- 2. wenn der Verurteilte aus einer Freiheitsstrafe oder aus einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme bedingt entlassen worden war, das ordentliche Gericht, das die bedingte Entlassung ausgesprochen hat.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40139278","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 7","id":"NOR40154811","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Mitteilungen über spätere Verurteilungen**
-§ 7. Wird der Landespolizeidirektion Wien die neuerliche Verurteilung einer Person mitgeteilt, die bedingt verurteilt worden ist oder deren Strafe oder mit Freiheitsentziehung verbundene vorbeugende Maßnahme bedingt nachgesehen oder die bedingt entlassen worden ist, ohne daß bereits eine der im § 2 Abs. 1 Z 4 lit. a, e, f, i, j oder l vorgesehenen Entscheidungen mitgeteilt worden ist, so hat die Landespolizeidirektion Wien von der neuerlichen Verurteilung das für die in Betracht kommende Entscheidung zuständige Gericht zu benachrichtigen.
+§ 7. Wird der Landespolizeidirektion Wien die neuerliche Verurteilung einer Person mitgeteilt, die bedingt verurteilt worden ist oder deren Strafe oder mit Freiheitsentziehung verbundene vorbeugende Maßnahme bedingt nachgesehen oder die bedingt entlassen worden ist, ohne daß bereits eine der im § 2 Abs. 1 Z 4 lit. a, e, f, i, j oder l vorgesehenen Entscheidungen mitgeteilt worden ist, so hat die Landespolizeidirektion Wien von der neuerlichen Verurteilung das für die in Betracht kommende Entscheidung zuständige ordentliche Gericht zu benachrichtigen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40138132","since":"2012-04-27","amended_by":"BGBl. I Nr. 29/2012"} -->
@@ -129,11 +129,11 @@ alle vom Strafgericht ausgesprochenen mit Freiheitsentziehung verbundenen vorbeu
 (2) Zwischenstaatliche Vereinbarungen, nach denen Verurteilungen durch inländische Strafgerichte und die sich darauf beziehenden Entschließungen des Bundespräsidenten und rechtskräftige Entscheidungen inländischer Strafgerichte ausländischen Staaten ohne besonderes Verlangen mitzuteilen sind, bleiben unberührt.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR40139280","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 9a","id":"NOR40154812","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Sonderauskünfte zu Sexualstraftätern**
 § 9a. (1) Die Landespolizeidirektion Wien hat kostenfrei und wenn möglich im Wege des Datenfernverkehrs
-- 1. Gerichten in Strafverfahren, Verfahren nach dem Strafvollzugsgesetz, in Verfahren über die Annahme an Kindes statt und über die Regelung der Obsorge und des persönlichen Verkehrs zwischen Eltern und minderjährigen Kindern, über die Sachwalterschaft sowie in Unterbringungsverfahren,
+- 1. ordentlichen Gerichten in Strafverfahren, Verfahren nach dem Strafvollzugsgesetz, in Verfahren über die Annahme an Kindes statt und über die Regelung der Obsorge und des persönlichen Verkehrs zwischen Eltern und minderjährigen Kindern, über die Sachwalterschaft sowie in Unterbringungsverfahren,
 - 2. Staatsanwaltschaften, Sicherheitsbehörden und Sicherheitsdienststellen für Zwecke der Strafverfolgung und der Überwachung der gerichtlichen Aufsicht und der Überprüfung von Tätigkeitsverboten,
 - 3. Strafvollzugsbehörden für Zwecke des Strafvollzugs,
 - 4. Sicherheitsbehörden und Sicherheitsdienststellen für Zwecke der Vorbeugung und Abwehr gefährlicher Angriffe und
@@ -157,7 +157,7 @@ Auskunft über die gemäß § 2 Abs. 1a gekennzeichnete Verurteilungen sowie Dat
 § 9c. Die Landespolizeidirektion Wien hat Ersuchen inländischer Behörden um Einholung von Informationen aus dem Strafregister eines anderen Mitgliedstaates an die Zentralbehörde des Herkunftsstaats des Betroffenen zu übermitteln und die einlangenden Auskünfte an die anfragende Behörde weiterzuleiten.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40139281","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 10","id":"NOR40153727","since":"2014-01-01","amended_by":"BGBl. I Nr. 195/2013"} -->
 
 **Strafregisterbescheinigungen**
 § 10. (1) Die Bürgermeister, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion, sowie die österreichischen Vertretungsbehörden im Ausland haben auf Antrag auf Grund der bei der Landespolizeidirektion Wien gesammelten Unterlagen Bescheinigungen über die im Strafregister enthaltenen Verurteilungen des Antragstellers mit Ausnahme von Daten gemäß § 2 Abs. 1 Z 7, 8 und Z 9 oder darüber auszustellen, daß das Strafregister keine solche Verurteilung enthält (Strafregisterbescheinigungen).
@@ -181,7 +181,7 @@ Auskunft über die gemäß § 2 Abs. 1a gekennzeichnete Verurteilungen sowie Dat
 § 10b. Die Landespolizeidirektion Wien hat von Zentralbehörden der anderen Mitgliedstaaten übermittelte Ersuchen um Information aus dem Strafregister zum Zwecke der Auskunft an den betroffenen österreichischen Staatsbürger innerhalb von zwanzig Arbeitstagen ab Eingang des Ersuchens zu beantworten. Die inhaltlichen Beschränkungen des § 10 Abs. 1 in Bezug auf Daten gemäß § 2 Abs. 1 Z 7 bis 9 und der in § 10 Abs. 3 zweiter Satz geregelte Ablehnungsgrund sind dabei zu berücksichtigen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40139282","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 11","id":"NOR40153728","since":"2014-01-01","amended_by":"BGBl. I Nr. 195/2013"} -->
 
 **Gemeinsame Bestimmungen für Auskünfte und Bescheinigungen**
 § 11. (1) Die Verurteilungen einer Person und die sich darauf beziehenden Entschließungen, Entscheidungen und Verfügungen (§ 2) dürfen in Auskünfte oder Bescheinigungen im Sinne der §§ 9, 9a und 10 nicht mehr aufgenommen werden, wenn seit dem Tode dieser Person fünf Jahre verstrichen sind oder diese Person das 90. Lebensjahr vollendet hat.
@@ -193,16 +193,16 @@ Auskunft über die gemäß § 2 Abs. 1a gekennzeichnete Verurteilungen sowie Dat
 (6) Die nach den §§ 9c und 10a Abs. 1 von anderen Mitgliedstaaten der Europäischen Union erlangten personenbezogenen Daten dürfen nur zu dem Zweck verwendet werden, für den sie angefragt wurden.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR40139470","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 11a","id":"NOR40154814","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Mitteilungen an Mitgliedstaaten der Europäischen Union**
-§ 11a. Die Landespolizeidirektion Wien hat die Zentralbehörde des Herkunftsstaates des Verurteilten und, sofern ihr bekannt ist, dass der Verurteilte die Staatsangehörigkeit mehrerer Mitgliedstaaten besitzt, die Zentralbehörden der betreffenden Herkunftsstaaten so schnell wie möglich von jeder deren Staatsangehörige betreffenden, im Strafregister eingetragenen Verurteilung sowie über spätere Änderungen oder Tilgungen bzw. über Löschungen der Einträge in Kenntnis zu setzen. Ersuchen der Zentralbehörde des Herkunftsstaates im Einzelfall um Übermittlung einer Abschrift des der Verurteilung zugrunde liegenden Urteils und um Erteilung zusätzlicher Auskünfte sind dem Gericht, das in erster Instanz erkannt hat, zur weiteren Veranlassung weiterzuleiten.
+§ 11a. Die Landespolizeidirektion Wien hat die Zentralbehörde des Herkunftsstaates des Verurteilten und, sofern ihr bekannt ist, dass der Verurteilte die Staatsangehörigkeit mehrerer Mitgliedstaaten besitzt, die Zentralbehörden der betreffenden Herkunftsstaaten so schnell wie möglich von jeder deren Staatsangehörige betreffenden, im Strafregister eingetragenen Verurteilung sowie über spätere Änderungen oder Tilgungen bzw. über Löschungen der Einträge in Kenntnis zu setzen. Ersuchen der Zentralbehörde des Herkunftsstaates im Einzelfall um Übermittlung einer Abschrift des der Verurteilung zugrunde liegenden Urteils und um Erteilung zusätzlicher Auskünfte sind dem ordentlichen Gericht, das in erster Instanz erkannt hat, zur weiteren Veranlassung weiterzuleiten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40138137","since":"2012-04-27","amended_by":"BGBl. I Nr. 29/2012"} -->
+<!-- {"label":"§ 12","id":"NOR40154815","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Löschung von Strafregisterdaten**
-§ 12. Nach Ablauf von zwei Jahren nach Eintritt der Tilgung sind die die getilgte Verurteilung und den Verurteilten betreffenden Daten im Strafregister zu löschen. Die Löschung von Tätigkeitsverboten nach § 220b StGB bestimmt sich nach deren vom Gericht verfügten Dauer. Von den übrigen Mitgliedstaaten ausgesprochene Tätigkeitsverbote gemäß § 2 Abs. 1 Z 8 sind über Mitteilung des Urteilsstaates, in Ermangelung einer solchen nach Ablauf von zehn Jahren ab Eintragung zu löschen.
+§ 12. Nach Ablauf von zwei Jahren nach Eintritt der Tilgung sind die die getilgte Verurteilung und den Verurteilten betreffenden Daten im Strafregister zu löschen. Die Löschung von Tätigkeitsverboten nach § 220b StGB bestimmt sich nach deren vom ordentlichen Gericht verfügten Dauer. Von den übrigen Mitgliedstaaten ausgesprochene Tätigkeitsverbote gemäß § 2 Abs. 1 Z 8 sind über Mitteilung des Urteilsstaates, in Ermangelung einer solchen nach Ablauf von zehn Jahren ab Eintragung zu löschen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40139283","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
@@ -216,12 +216,18 @@ Auskunft über die gemäß § 2 Abs. 1a gekennzeichnete Verurteilungen sowie Dat
 § 13a. Die Landespolizeidirektion Wien hat über die Bestimmungen der §§ 9, 9a und 10 hinaus, soweit dies mit den Grundsätzen einer sparsamen, wirtschaftlichen und zweckmäßigen Verwaltung vereinbar ist, und nach Maßgabe der technischen Erfordernisse der Führung des Strafregisters den inländischen Hochschulen und den Bundesministerien auf Verlangen im Strafregister enthaltene Daten zur Auswertung bei nicht personenbezogenen wissenschaftlichen Arbeiten bekanntzugeben.
 
 ## § 13b
-<!-- {"label":"§ 13b","id":"NOR40139285","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 13b","id":"NOR40154816","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Bereinigung des Strafregisters**
-§ 13b. (1) Durch ein inländisches Gericht verhängte Strafen gelten mit 1. Jänner 2005 als nachgesehen, soweit sie bis zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes nicht vollstreckt sind, die Verurteilung spätestens am 31. Dezember 1989 in Rechtskraft erwachsen ist und die Freiheitsstrafe oder Ersatzfreiheitsstrafe oder die Summe dieser Strafen ein Jahr nicht übersteigt.
-(2) Die Landespolizeidirektion Wien hat jene Verurteilungen zu erfassen, auf die Abs. 1 zur Anwendung kommt, ihnen den 1. Jänner 2005 als Beginn der Tilgungsfrist zuzuordnen und sie dem Gericht, das in erster Instanz erkannt hat, unter Angabe der Personaldaten des Verurteilten mitzuteilen.
-(3) Das Gericht hat nach Anhörung der Staatsanwaltschaft den Verurteilten nach Möglichkeit von der Strafnachsicht in Kenntnis zu setzen, sofern Abs. 1 anzuwenden ist. Andernfalls hat das Gericht das Strafregisteramt davon zu verständigen, dass die Voraussetzungen nach Abs. 1 nicht vorliegen, und die Berichtigung des Strafregisters zu veranlassen.
+§ 13b. (1) Durch ein inländisches ordentliches Gericht verhängte Strafen gelten mit 1. Jänner 2005 als nachgesehen, soweit sie bis zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes nicht vollstreckt sind, die Verurteilung spätestens am 31. Dezember 1989 in Rechtskraft erwachsen ist und die Freiheitsstrafe oder Ersatzfreiheitsstrafe oder die Summe dieser Strafen ein Jahr nicht übersteigt.
+(2) Die Landespolizeidirektion Wien hat jene Verurteilungen zu erfassen, auf die Abs. 1 zur Anwendung kommt, ihnen den 1. Jänner 2005 als Beginn der Tilgungsfrist zuzuordnen und sie dem ordentlichen Gericht, das in erster Instanz erkannt hat, unter Angabe der Personaldaten des Verurteilten mitzuteilen.
+(3) Das ordentliche Gericht hat nach Anhörung der Staatsanwaltschaft den Verurteilten nach Möglichkeit von der Strafnachsicht in Kenntnis zu setzen, sofern Abs. 1 anzuwenden ist. Andernfalls hat das ordentliche Gericht das Strafregisteramt davon zu verständigen, dass die Voraussetzungen nach Abs. 1 nicht vorliegen, und die Berichtigung des Strafregisters zu veranlassen.
+
+## § 13c
+<!-- {"label":"§ 13c","id":"NOR40154818","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+
+**Beschwerden**
+§ 13c. Über Beschwerden gegen Bescheide nach diesem Bundesgesetz entscheidet das Landesverwaltungsgericht.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40153729","since":"2013-09-24","amended_by":"BGBl. I Nr. 195/2013"} -->

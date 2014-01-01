@@ -248,10 +248,10 @@ oder
 (6) Die Bundesrechenzentrum GmbH hat bei der Führung von Datenanwendungen gemäß § 22a und § 22b gegen Entgelt mitzuwirken.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40113336","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 17","id":"NOR40154707","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Entscheidungspflicht**
-§ 17. (1) Die Behörden haben über Anträge auf Ausstellung, Erweiterung des Geltungsbereiches und Änderung von gewöhnlichen Reisepässen binnen drei Monaten zu entscheiden, widrigenfalls gilt § 73 Abs. 2 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 (AVG), BGBl. Nr. 51.
+§ 17. (1) Die Behörden haben über Anträge auf Ausstellung, Erweiterung des Geltungsbereiches und Änderung von gewöhnlichen Reisepässen binnen drei Monaten zu entscheiden, widrigenfalls gilt § 8 des Verwaltungsgerichtsverfahrensgesetzes – VwGVG, BGBl. I Nr. 161/2013.
 (2) Bedient sich die Passbehörde bei der Einbringung der Daten in einen gewöhnlichen Reisepass eines Dienstleisters (§ 3 Abs. 6 und 7), kann der Antragssteller erklären, dass er eine beschleunigte Zustellung des Dokuments wünscht (Expresspass). Weiters kann der Antragssteller eine darüber hinaus beschleunigte Zustellung durch besondere Zustelldienste verlangen (Ein-Tages-Expresspass), sobald der Bundesminister für Inneres den Dienstleister dazu durch Verordnung ermächtigt. In diesen Fällen ist der Reisepass im Produktionsprozess vorrangig zu behandeln und beschleunigt auszustellen. Die beschleunigte Zustellung ist nur im Inland möglich.
 (3) Soweit der Bundesminister für europäische und internationale Angelegenheiten dies für bestimmte Staaten oder Vertretungsbehörden mit Verordnung vorsieht, kann ein Antragssteller erklären, dass er auch bei einem bei der Vertretungsbehörde im Ausland beantragten Reisepass eine beschleunigte Zustellung wünscht. Die näheren Bestimmungen zu den Voraussetzungen unter denen dies möglich ist, werden durch Verordnung des Bundesministers für europäische und internationale Angelegenheiten bestimmt.
 
@@ -283,11 +283,14 @@ oder
 (3) Die Vertretungsbehörde hat die Gültigkeitsdauer in dem zur Rückstellung erforderlichen Ausmaß festzusetzen und für die Einreise einen. bestimmten Grenzübergang vorzuschreiben.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40138834","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 22","id":"NOR40154708","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
-**Verfahrensbestimmungen für die Vertretungsbehörden; Instanzenzug**
-§ 22. (1) Die Vertretungsbehörden haben bei den im § 16 Abs. 1 sowie im § 19 Abs. 5 genannten Amtshandlungen das AVG mit Ausnahme der §§ 76 bis 78 anzuwenden. § 17 gilt. Über die Berufung gegen einen Bescheid, der auf Grund dieser Bestimmungen von einer Vertretungsbehörde erlassen worden ist, entscheidet der Bundesminister für Inneres. Dieser ist für diesen Bereich auch die sachlich in Betracht kommende Oberbehörde im Sinne des AVG.
-(2) Über Berufungen gegen Bescheide der Bezirksverwaltungsbehörde und des Bürgermeisters entscheidet die Landespolizeidirektion in zweiter und letzter Instanz.
+**Verfahrensbestimmungen für die Vertretungsbehörden; Beschwerden**
+§ 22. (1) Für die Vertretungsbehörden gilt bei den in § 16 Abs. 1 und § 19 Abs. 5 genannten Amtshandlungen abweichend vom AVG Folgendes:
+- 1. § 10 Abs. 1 letzter Satz AVG gilt nur für in Österreich zur berufsmäßigen Parteienvertretung befugte Personen.
+- 2. Die Zustellung hat durch Übergabe in der Behörde oder, soweit die internationale Übung dies zulässt, auf postalischem Wege oder elektronisch zu erfolgen; ist dies nicht möglich, so ist sie durch Anschlag an der Amtstafel der Behörde vorzunehmen.
+- 3. Die §§ 76 bis 78 AVG sind nicht anzuwenden.
+(2) Über Beschwerden gegen Bescheide nach diesem Bundesgesetz entscheidet das Landesverwaltungsgericht.
 
 ## § 22a
 <!-- {"label":"§ 22a","id":"NOR40104183","since":"2009-03-30","amended_by":"BGBl. I Nr. 6/2009"} -->
@@ -317,7 +320,7 @@ des Antragstellers zum Zwecke der Einbringung dieser Daten in den Reisepass oder
 (6) Die Datenverwendungen im Rahmen dieser Bestimmung sind so zu protokollieren, dass eine Zuordnung vorgenommener Verarbeitungsvorgänge samt deren Grund zu einem bestimmten Organwalter möglich ist. Die Protokollaufzeichnungen sind nach drei Jahren zu löschen.
 
 ## § 22b
-<!-- {"label":"§ 22b","id":"NOR40104184","since":"2009-03-30","amended_by":"BGBl. I Nr. 6/2009"} -->
+<!-- {"label":"§ 22b","id":"NOR40154709","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Verwendung personenbezogener Daten im Rahmen der zentralen Evidenz**
 § 22b. (1) Die Passbehörden dürfen die Daten nach § 22a Abs. 1 mit Ausnahme der lit. k sowie ab dem Zeitpunkt der Ausstellung
@@ -335,7 +338,7 @@ im Rahmen einer zentralen Evidenz verarbeiten. Der Bundesminister für Inneres �
 - 2. der betroffenen Person ein Reisepass oder Passersatz gemäß §§ 14 oder 15 versagt oder entzogen worden ist.
 Zweck dieser Verarbeitung ist die Feststellung der Identität von Personen und die Verhinderung missbräuchlicher Verwendung von Reisedokumenten sowie die Information der Behörden über bestehende Versagungs und Entziehungsgründe. Für die Verwendung der Lichtbilddaten gilt § 22a Abs. 3 letzter Satz sinngemäß.
 (3) Die Passbehörden sind ermächtigt, die von ihnen in der zentralen Evidenz gespeicherten personenbezogenen Daten aus Anlass eines konkreten Verfahrens für die Zwecke nach Abs. 1 letzter Satz und Abs. 2 letzter Satz zu verwenden. Ein Abruf der Daten ist nur anhand der in § 22a Abs. 3 genannten Suchkriterien zulässig.
-(4) Über Anfrage im Einzelfall dürfen gemäß Abs. 1 und 2 verarbeitete Daten bestimmter Personen an die Passbehörden für Zwecke von Verfahren nach diesem Bundesgesetz, an die Sicherheitsbehörden, Gerichte und staatsanwaltschaftliche Behörden für deren Tätigkeit im Dienste der Strafrechtspflege übermittelt werden. Im Falle der Einräumung einer Möglichkeit zum automatisierten Abruf der Daten ist ein solcher nur anhand der in § 22a Abs. 3 genannten Suchkriterien zu gestatten. Sonst sind Übermittlungen nur zulässig, wenn hiefür eine ausdrückliche gesetzliche Ermächtigung besteht.
+(4) Über Anfrage im Einzelfall dürfen gemäß Abs. 1 und 2 verarbeitete Daten bestimmter Personen an die Passbehörden für Zwecke von Verfahren nach diesem Bundesgesetz, an die Sicherheitsbehörden, ordentliche Gerichte und staatsanwaltschaftliche Behörden für deren Tätigkeit im Dienste der Strafrechtspflege übermittelt werden. Im Falle der Einräumung einer Möglichkeit zum automatisierten Abruf der Daten ist ein solcher nur anhand der in § 22a Abs. 3 genannten Suchkriterien zu gestatten. Sonst sind Übermittlungen nur zulässig, wenn hiefür eine ausdrückliche gesetzliche Ermächtigung besteht.
 (5) Die Protokollierungsregelungen des § 22a Abs. 6 finden auch auf die zentralen Evidenzen nach Abs. 1 und 2 dieser Bestimmung Anwendung.
 
 ## § 22c
