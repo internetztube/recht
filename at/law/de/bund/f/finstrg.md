@@ -702,9 +702,9 @@ diese Spruchsenate bestehen auch als Organe des Finanzamtes für Gebühren, Verk
 ## Art. 1 § 67
 <!-- {"label":"Art. 1 § 67","id":"NOR40149210","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
 
-§ 67. (1) Die Personen, die als Mitglieder der Spruchsenate herangezogen werden können, sind vom Bundespräsidenten zu bestellen; hiebei sind jene Finanzstrafbehörden zu bezeichnen, für deren Senate sie in Betracht kommen. In gleicher Weise sind die Personen, die als Laienbeisitzer der Berufungssenate herangezogen werden können, zu bestellen. Die Bestellung der übrigen Mitglieder der Berufungssenate richtet sich nach dem Bundesgesetz über den unabhängigen Finanzsenat.
-(2) Die Personen, die gemäß Abs. 1 zur Bestellung als Laienbeisitzer vorgeschlagen werden, sind aus dem Kreis der von den gesetzlichen Berufsvertretungen in die Berufungssenate in Abgabensachen entsendeten Mitglieder zu entnehmen.
-(3) Die Bestellung gemäß Abs. 1 erster und zweiter Satz gilt jeweils für die Dauer von sechs Jahren. Eine Wiederbestellung ist zulässig. Die infolge Ablaufes der Amtsdauer ausscheidenden Senatsmitglieder haben bis zur Wiederbesetzung der Stellen im Amt zu bleiben.
+§ 67. (1) Die Personen, die als Mitglieder der Spruchsenate herangezogen werden können, sind vom Bundespräsidenten zu bestellen; hiebei sind jene Finanzstrafbehörden zu bezeichnen, für deren Senate sie in Betracht kommen.
+(2) Die Personen, die gemäß Abs. 1 zur Bestellung als Laienbeisitzer vorgeschlagen werden, sind aus dem Kreis der von den gesetzlichen Berufsvertretungen in die Senate beim Bundesfinanzgericht entsendeten Mitglieder zu entnehmen.
+(3) Die Bestellung gemäß Abs. 1 gilt jeweils für die Dauer von sechs Jahren. Eine Wiederbestellung ist zulässig. Die infolge Ablaufes der Amtsdauer ausscheidenden Senatsmitglieder haben bis zur Wiederbesetzung der Stellen im Amt zu bleiben.
 
 ## Art. 1 § 68
 <!-- {"label":"Art. 1 § 68","id":"NOR40144886","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
@@ -726,8 +726,8 @@ diese Spruchsenate bestehen auch als Organe des Finanzamtes für Gebühren, Verk
 ## Art. 1 § 70
 <!-- {"label":"Art. 1 § 70","id":"NOR40149211","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
 
-§ 70. (1) Die Tätigkeit der Richter in den Spruchsenaten stellt eine Nebentätigkeit im Sinne der dienstrechtlichen Vorschriften dar; hiefür gebührt den Richtern eine angemessene Vergütung. Die Bemessung der Vergütung obliegt den Finanzämtern und den Zollämtern für die bei ihnen eingerichteten Senate. Gegen die Bemessung der Vergütung ist nach Maßgabe der dienstrechtlichen Vorschriften die Berufung an das Bundesministerium für Finanzen zulässig.
-(2) Die Laienbeisitzer haben Anspruch auf Vergütung der Reise(Fahrt)auslagen und der Aufenthaltskosten, die ihnen durch ihre Tätigkeit in den Spruchsenaten und in den Berufungssenaten erwachsen. Sie haben ferner Anspruch auf Entschädigung für die durch diese Tätigkeit verursachte Zeitversäumnis. Hinsichtlich der Höhe der Vergütungen und Entschädigungen und hinsichtlich der Voraussetzungen, unter denen sie zu leisten sind, sind die für Schöffen im gerichtlichen Strafverfahren geltenden Bestimmungen anzuwenden. Die Bemessung der Vergütung obliegt den Finanzämtern und den Zollämtern für die bei ihnen eingerichteten Spruchsenate und dem unabhängigen Finanzsenat für die Berufungssenate.
+§ 70. (1) Die Tätigkeit der Richter in den Spruchsenaten stellt eine Nebentätigkeit im Sinne der dienstrechtlichen Vorschriften dar; hiefür gebührt den Richtern eine angemessene Vergütung. Die Bemessung der Vergütung obliegt den Finanzämtern und den Zollämtern für die bei ihnen eingerichteten Senate. Gegen die Bemessung der Vergütung ist nach Maßgabe der dienstrechtlichen Vorschriften die Beschwerde an das Bundesverwaltungsgericht zulässig.
+(2) Die Laienbeisitzer haben Anspruch auf Vergütung der Reise(Fahrt)auslagen und der Aufenthaltskosten, die ihnen durch ihre Tätigkeit in den Spruchsenaten erwachsen. Sie haben ferner Anspruch auf Entschädigung für die durch diese Tätigkeit verursachte Zeitversäumnis. Hinsichtlich der Höhe der Vergütungen und Entschädigungen und hinsichtlich der Voraussetzungen, unter denen sie zu leisten sind, sind die für Schöffen im gerichtlichen Strafverfahren geltenden Bestimmungen anzuwenden. Die Bemessung der Vergütung obliegt den Finanzämtern und den Zollämtern für die bei ihnen eingerichteten Spruchsenate.
 
 ## Art. 1 § 71
 <!-- {"label":"Art. 1 § 71","id":"NOR40144889","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
@@ -737,7 +737,12 @@ diese Spruchsenate bestehen auch als Organe des Finanzamtes für Gebühren, Verk
 ## Art. 1 § 71a
 <!-- {"label":"Art. 1 § 71a","id":"NOR40149212","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
 
-§ 71a. Bei den in § 65 Abs. 1 genannten Finanz- und Zollämtern ist jeweils eine Geschäftsstelle zur organisatorischen Abwicklung der Spruchsenatsverfahren einzurichten.
+**2. Senate für Finanzstrafrecht beim Bundesfinanzgericht.**
+§ 71a. (1) Beim Bundesfinanzgericht haben Senate für Finanzstrafrecht zu bestehen.
+(2) Die Senate für Finanzstrafrecht beim Bundesfinanzgericht bestehen aus vier Mitgliedern. Den Vorsitz führt ein dazu aus dem Kreis der Richter des Bundesfinanzgerichtes nach den Bestimmungen des BFGG bestellter Vorsitzender. Die weiteren Mitglieder sind ein Richter des Bundesfinanzgerichtes und zwei fachkundige Laienrichter.
+(3) Für die Bestellung der Personen, die als fachkundige Laienrichter herangezogen werden können, ist § 67 sinngemäß anzuwenden. Die Bestellung der übrigen Mitglieder richtet sich nach den Bestimmungen des BFGG.
+(4) Für die vom Bundesfinanzgericht zu erlassende Geschäftsverteilung der Senate für Finanzstrafrecht ist § 68 sinngemäß anzuwenden. Die Veröffentlichung richtet sich nach den Bestimmungen des BFGG.
+(5) Die fachkundigen Laienrichter der Senate für Finanzstrafrecht beim Bundesfinanzgericht haben Anspruch auf Vergütung gemäß § 70. Die Bemessung obliegt dem Bundesfinanzgericht.
 
 ## Art. 1 § 72
 <!-- {"label":"Art. 1 § 72","id":"NOR40144891","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
@@ -754,7 +759,7 @@ diese Spruchsenate bestehen auch als Organe des Finanzamtes für Gebühren, Verk
 ## Art. 1 § 73
 <!-- {"label":"Art. 1 § 73","id":"NOR40149213","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
 
-§ 73. Dem Beschuldigten, den Nebenbeteiligten und dem Amtsbeauftragten steht in jeder Lage des Verfahrens das Recht zu, am Verfahren beteiligte Organe der Finanzstrafbehörde mit der Begründung abzulehnen, daß Umstände der im § 72 bezeichneten Art vorliegen.
+§ 73. Dem Beschuldigten, den Nebenbeteiligten und dem Amtsbeauftragten steht in jeder Lage des Verfahrens das Recht zu, am Verfahren beteiligte Organe der Finanzstrafbehörde und des Bundesfinanzgerichtes mit der Begründung abzulehnen, daß Umstände der im § 72 bezeichneten Art vorliegen.
 
 ## Art. 1 § 74
 <!-- {"label":"Art. 1 § 74","id":"NOR40144892","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
