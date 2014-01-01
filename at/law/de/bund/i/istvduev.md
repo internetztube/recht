@@ -56,6 +56,16 @@ language_status: "official"
   - - Gültig bis
   - - Abmeldedatum
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR40159185","since":"2014-01-01","amended_by":"BGBl. II Nr. 451/2013"} -->
+
+§ 3. Für Kraftfahrzeuge, auf die § 5 Abs. 2 und 3 IStVG angewendet werden, sind folgende Daten zu übermitteln:
+  - - Zulassungsbesitzerin oder Zulassungsbesitzer samt Akkreditierung
+  - - Marke und Type
+  - - Fahrgestellnummer (Fahrzeugidentitätsnummer)
+  - - Sperrfrist
+  - - Erwerbsart
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40159184","since":"2013-12-17","amended_by":"BGBl. II Nr. 451/2013"} -->
 
