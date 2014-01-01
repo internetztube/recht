@@ -274,12 +274,12 @@ und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 7 270 €
 (2) Im Straferkenntnis können Rebenbestände und Reben, die den Gegenstand der strafbaren Handlung bilden, oder der Erlös aus der Verwertung dieser Gegenstände für verfallen erklärt werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40033506","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
+<!-- {"label":"§ 20","id":"NOR40151945","since":"2014-01-01","amended_by":"BGBl. I Nr. 189/2013"} -->
 
 **Zuständigkeit**
 § 20. (1) Behörde im Sinne dieses Bundesgesetzes ist, soweit nicht ausdrücklich anderes bestimmt ist, der Landeshauptmann.
 (2) Die Behörde kann juristischen Personen des öffentlichen oder privaten Rechts Aufgaben gemäß diesem Bundesgesetz, die unter ihrer Aufsicht und Kontrolle zu erfüllen sind, übertragen, sofern diese Personen und ihre Mitglieder am Ergebnis der von ihnen getroffenen Maßnahmen kein persönliches Interesse haben. Die Behörde hat sich besonders geschulter Aufsichtsorgane zu bedienen; als geeignet gelten Personen, die einen Ausbildungslehrgang der Höheren Bundeslehranstalt und des Bundesamtes für Wein- und Obstbau in Klosterneuburg absolviert haben.
-(3) Die Höhere Bundeslehranstalt und Bundesamt für Wein- und Obstbau hat bei der Vollziehung dieses Bundesgesetzes das AVG anzuwenden. Gegen Bescheide der Höheren Bundeslehranstalt und Bundesamt für Wein- und Obstbau kann Berufung an den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft erhoben werden.
+(3) Die Höhere Bundeslehranstalt und Bundesamt für Wein- und Obstbau hat bei der Vollziehung dieses Bundesgesetzes das AVG anzuwenden. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ist weisungsberechtigte Oberbehörde.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12139745","since":"1996-08-21"} -->

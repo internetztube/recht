@@ -296,10 +296,9 @@ Der Sortenschutzinhaber ist in diesen Fällen vom Bundesamt für Ernährungssich
 **Behörden**
 **Zuständigkeit und Verfahrensrecht**
 § 19. (1) Sortenschutzamt ist das Bundesamt für Ernährungssicherheit.
-(2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat über Berufungen gegen Entscheidungen des Bundesamtes für Ernährungssicherheit zu entscheiden.
-(3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ist gegenüber dem Bundesamt für Ernährungssicherheit die sachlich in Betracht kommende Oberbehörde im Sinne des AVG.
-(4) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, haben die Behörden das AVG anzuwenden.
-(5) Soweit in diesem Bundesgesetz auf andere Rechtsvorschriften verwiesen wird, ist dies in der jeweils geltenden Fassung zu verstehen.
+(2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ist weisungsberechtigte Oberbehörde.
+(3) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, haben die Behörden das AVG anzuwenden.
+(4) Soweit in diesem Bundesgesetz auf andere Rechtsvorschriften verwiesen wird, ist dies in der jeweils geltenden Fassung zu verstehen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40152782","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->

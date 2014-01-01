@@ -319,11 +319,11 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (3) Der Versuch ist strafbar.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40125012","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 22","id":"NOR40152088","since":"2014-01-01","amended_by":"BGBl. I Nr. 189/2013"} -->
 
 **Verfall und Beschlagnahme**
 § 22. (1) Wird mit einer Ware eine Übertretung im Sinne des § 21 Abs. 1 Z 1 bis 4 begangen, so kann von der Bezirksverwaltungsbehörde unter Abwägung der Schwere des Verstoßes nach Maßgabe der §§ 17 und 39 des Verwaltungsstrafgesetzes 1991 (VStG), BGBl. Nr. 52, der Verfall und die Beschlagnahme der Ware ausgesprochen werden.
-(2) Ist die Verfolgung oder Verurteilung einer bestimmten Person nicht zulässig oder nicht ausführbar, so können die gemäß Abs. 1 zulässigen Verfügungen selbständig getroffen werden. Gegen den Bescheid, der allen Parteien bekannt zu geben ist, steht jeder Partei das Rechtsmittel der Berufung zu.
+(2) Ist die Verfolgung oder Verurteilung einer bestimmten Person nicht zulässig oder nicht ausführbar, so können die gemäß Abs. 1 zulässigen Verfügungen selbständig getroffen werden. Gegen den Bescheid, der allen Parteien bekannt zu geben ist, steht jeder Partei das Rechtsmittel der Beschwerde zu.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40091150","since":"2007-10-02"} -->
