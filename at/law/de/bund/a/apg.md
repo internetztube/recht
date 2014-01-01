@@ -44,7 +44,7 @@ versicherten Personen.
 **Versicherungszeiten**
 § 3. (1) Versicherungszeiten nach diesem Bundesgesetz sind nach dem 31. Dezember 2004 erworbene
 - 1. Zeiten einer Pflichtversicherung in der Pensionsversicherung nach dem ASVG, GSVG, FSVG und BSVG auf Grund einer Erwerbstätigkeit,
-- 2. Zeiten einer Pflichtversicherung in der Pensionsversicherung nach § 8 Abs. 1 Z 2 lit. a bis g ASVG, nach § 3 Abs. 3 GSVG, nach § 4a BSVG und nach Art. II Abschnitt 2a AlVG, für die der Bund, das Bundesministerium für Landesverteidigung, das Arbeitsmarktservice oder ein öffentlicher Fonds Beiträge zu zahlen hat,
+- 2. Zeiten einer Pflichtversicherung in der Pensionsversicherung nach § 8 Abs. 1 Z 2 lit. a bis g und j ASVG, nach § 3 Abs. 3 GSVG, nach § 4a BSVG und nach Art. II Abschnitt 2a AlVG, für die der Bund, das Bundesministerium für Landesverteidigung, das Arbeitsmarktservice oder ein öffentlicher Fonds Beiträge zu zahlen hat,
 - 3. Zeiten einer freiwilligen Versicherung in der Pensionsversicherung nach dem ASVG, GSVG, FSVG und BSVG.
 (2) Als Zeiten einer Pflichtversicherung nach Abs. 1 Z 1 gelten auch Zeiten einer Pflichtversicherung nach § 225 Abs. 1 Z 4 bis 7 ASVG, für die ein Überweisungs- oder Anrechnungsbetrag geleistet wurde, sowie Zeiten einer Anhaltung nach § 506a ASVG.
 
@@ -65,15 +65,15 @@ versicherten Personen.
 (5) Für die Erfüllung der Mindestversicherungszeit nach Abs. 1 gelten als Versicherungsmonate, die auf Grund einer Erwerbstätigkeit erworben wurden, auch folgende Zeiten:
 - 1. Zeiten einer Selbstversicherung nach den §§ 18a und 18b ASVG;
 - 2. Zeiten einer Weiterversicherung nach § 17 ASVG für den in § 77 Abs. 6 ASVG genannten Personenkreis, Zeiten einer Weiterversicherung nach § 12 GSVG für den in § 33 Abs. 9 GSVG genannten Personenkreis und Zeiten einer Weiterversicherung nach § 9 BSVG für den in § 28 Abs. 6 BSVG genannten Personenkreis;
-- 3. Zeiten einer Familienhospizkarenz nach den §§ 14a und 14b des Arbeitsvertragsrechts-Anpassungsgesetzes, BGBl. Nr. 459/1993, nach § 78d des Beamten-Dienstrechtsgesetzes 1979 und nach § 32 AlVG.
+- 3. Zeiten einer Familienhospizkarenz nach den §§ 14a und 14b des Arbeitsvertragsrechts-Anpassungsgesetzes, BGBl. Nr. 459/1993, nach § 78d des Beamten-Dienstrechtsgesetzes 1979 und nach § 32 AlVG;
+- 4. Zeiten einer Pflichtversicherung nach § 8 Abs. 1 Z 2 lit. j ASVG.
 (6) Bei der Anwendung von Abs. 2 Z 2 und Abs. 3 Z 2 bleiben außer Betracht:
 - 1. eine Pflichtversicherung auf Grund einer Beschäftigung als HausbesorgerIn im Sinne des Hausbesorgergesetzes, wenn das aus dieser Beschäftigung erzielte Entgelt das nach § 5 Abs. 2 ASVG jeweils in Betracht kommende Monatseinkommen nicht übersteigt;
 - 2. eine Pflichtversicherung in der Pensionsversicherung nach dem BSVG, wenn der Einheitswert des bäuerlichen Betriebes 2 400 €
 nicht übersteigt;
 - 3. eine Pflichtversicherung in der Pensionsversicherung nach § 471g ASVG trotz Nichtüberschreitung der Geringfügigkeitsgrenze (§ 5 Abs. 2 ASVG);
 - 4. eine Pflichtversicherung in der Pensionsversicherung nach § 2 Abs. 1 Z 4 GSVG trotz Nichtüberschreitung des zwölffachen Betrages nach § 5 Abs. 2 Z 2 ASVG bei Einkünften nach § 25 Abs. 1 GSVG aus dieser Erwerbstätigkeit, und zwar unter der Voraussetzung, dass sowohl die Aufnahme der Ausübung der Erwerbstätigkeit als auch deren Unterbrechung oder Beendigung rechtzeitig (§ 18 GSVG) gemeldet wird;
-- 5. eine Pflichtversicherung für die Zeit des Bezuges einer Ersatzleistung für Urlaubsentgelt nach § 11 Abs. 2 zweiter Satz
-ASVG.
+- 5. eine Pflichtversicherung für die Zeit des Bezuges einer Ersatzleistung für Urlaubsentgelt nach § 11 Abs. 2 zweiter Satz ASVG.
 (7) Personen, die die Anspruchsvoraussetzungen für die Schwerarbeitspension – mit Ausnahme der in Abs. 3 Z 2 in Verbindung mit Abs. 6 genannten Voraussetzung – unter Annahme einer früheren Antragstellung bereits erfüllt haben, bleibt dieser Pensionsanspruch gewahrt.
 
 ## § 5
