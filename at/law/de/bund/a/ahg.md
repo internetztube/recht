@@ -22,10 +22,10 @@ language_status: "official"
 (3) Mit dem im Abs. 1 genannten Rechtsträger haftet zur ungeteilten Hand auch derjenige, als dessen Organ die handelnde Person gewählt, ernannt oder sonstwie bestellt worden ist. Hat dieser Rechtsträger auf Grund dieser Haftung Zahlungen geleistet, so hat er an den im Abs. 1 genannten Rechtsträger einen Anspruch auf Rückersatz.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12003783","since":"1949-02-01"} -->
+<!-- {"label":"§ 2","id":"NOR40148283","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 § 2. (1) Bei Geltendmachung des Ersatzanspruches muß ein bestimmtes Organ nicht genannt werden; es genügt der Beweis, daß der Schaden nur durch die Rechtsverletzung eines Organes des beklagten Rechtsträgers entstanden sein konnte.
-(2) Der Ersatzanspruch besteht nicht, wenn der Geschädigte den Schaden durch Rechtsmittel oder durch Beschwerde an den Verwaltungsgerichtshof hätte abwenden können.
+(2) Der Ersatzanspruch besteht nicht, wenn der Geschädigte den Schaden durch Rechtsmittel oder durch Beschwerde beim Verwaltungsgericht und Revision beim Verwaltungsgerichtshof hätte abwenden können.
 (3) Aus einem Erkenntnis des Verfassungsgerichtshofes, des Obersten Gerichtshofes und des Verwaltungsgerichtshofes kann ein Ersatzanspruch nicht abgeleitet werden.
 
 ## § 3
@@ -84,7 +84,7 @@ für haftbar erachtet, den Streit zu verkünden (§ 21 ZPO). Diese können dem R
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 33/2013)
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40148287","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 11","id":"NOR40148292","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 § 11. (1) Ist die Entscheidung des Rechtsstreites von der Frage der Rechtswidrigkeit des Bescheides einer Verwaltungsbehörde abhängig, über die noch kein Erkenntnis des Verwaltungsgerichtshofes oder des Verfassungsgerichtshofes vorliegt, und hält das Gericht den Bescheid für rechtswidrig, so hat es, sofern die Klage nicht gemäß § 2 abzuweisen ist, das Verfahren zu unterbrechen und beim Verwaltungsgerichtshof gemäß Art. 131 Abs. 2 des Bundes-Verfassungsgesetzes – B-VG, BGBl. Nr. 1/1930, die Feststellung der Rechtswidrigkeit des Bescheides zu beantragen. Nach Einlangen des Erkenntnisses des Verwaltungsgerichtshofes hat das Gericht das Verfahren fortzusetzen und den Rechtsstreit unter Bindung an die Rechtsanschauung des Verwaltungsgerichtshofes zu entscheiden.
 (2) Abs. 1 ist nicht anzuwenden, wenn der Bescheid in einer Angelegenheit erlassen wurde, die gemäß Art. 133 B-VG von der Zuständigkeit des Verwaltungsgerichtshofes ausgeschlossen ist.
