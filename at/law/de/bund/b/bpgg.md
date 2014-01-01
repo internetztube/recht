@@ -352,7 +352,7 @@ Liegt ein Überwiegen im Sinne der Z 1 oder 2 nicht vor, besteht die Bezugsberec
 
 **Einkommensteuer- und Gebührenfreiheit**
 § 21. (1) Das Pflegegeld unterliegt nicht der Einkommensteuer.
-(2) Die zur Durchführung dieses Bundesgesetzes erforderlichen Amtshandlungen, Eingaben und Vollmachten sind von den Stempelgebühren und Verwaltungsabgaben befreit.
+(2) Die zur Durchführung dieses Bundesgesetzes erforderlichen Amtshandlungen, Eingaben und Vollmachten sind von den Stempelgebühren und Verwaltungsabgaben befreit. Die Befreiung gilt auch in Verfahren vor den Verwaltungsgerichten der Länder.
 (3) Die Gebühren für die Zustellung der nach diesem Bundesgesetz gewährten Pflegegelder im Inland trägt der Bund bzw. der zuständige Unfallversicherungsträger.
 
 ## § 21a
@@ -428,7 +428,7 @@ Für Personen nach
 **6. ABSCHNITT**
 **Verfahren**
 **Allgemeine Bestimmungen**
-§ 24. Auf das Verfahren finden, soweit dieses Bundesgesetz nichts anderes bestimmt, vor den Sozialversicherungsträgern die Bestimmungen der §§ 354, 357 bis 361, 363 bis 367 und 412 ASVG und vor den übrigen Entscheidungsträgern die Vorschriften des AVG mit Ausnahme der §§ 45 Abs. 3 und 68 Abs. 2 AVG Anwendung.
+§ 24. Auf das Verfahren finden, soweit dieses Bundesgesetz nichts anderes bestimmt, vor den Sozialversicherungsträgern die Bestimmungen der §§ 354, 358 bis 361, 362a bis 367 ASVG und vor den übrigen Entscheidungsträgern die Vorschriften des AVG mit Ausnahme der §§ 45 Abs. 3 und 68 Abs. 2 AVG Anwendung.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40130116","since":"2012-01-01","amended_by":"BGBl. I Nr. 58/2011"} -->
