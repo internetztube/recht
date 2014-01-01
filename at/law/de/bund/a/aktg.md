@@ -93,10 +93,10 @@ language_status: "official"
 (4) Die Satzung kann bestimmen, dass auf Verlangen eines Aktionärs seine Inhaberaktien in Namensaktien und in den Fällen des Abs. 1 seine Namensaktien in Inhaberaktien umzuwandeln sind.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40109221","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 10a","id":"NOR40130128","since":"2014-01-01","amended_by":"BGBl. I Nr. 53/2011"} -->
 
 **Nachweis der Aktionärseigenschaft bei Inhaberaktien**
-§ 10a. (1) Wenn Aktionäre bei depotverwahrten Inhaberaktien gegenüber der Gesellschaft zur Ausübung ihrer Rechte die Tatsache oder den Umfang ihres Aktienbesitzes nachweisen müssen, genügt anstelle der Vorlage der Aktienurkunden die Vorlage einer Bestätigung des Anteilsbesitzes, die vom depotführenden Kreditinstitut mit Sitz in einem Mitgliedstaat des Europäischen Wirtschaftsraums oder in einem Vollmitgliedstaat der OECD ausgestellt wurde (Depotbestätigung). In der Satzung oder in der Einberufung können weitere geeignete Personen oder Stellen festgelegt werden, deren Depotbestätigungen von der Gesellschaft entgegengenommen werden.
+§ 10a. (1) Bei Inhaberaktien ist der Anteilsbesitz durch eine Bestätigung des depotführenden Kreditinstituts mit Sitz in einem Mitgliedstaat des Europäischen Wirtschaftsraums oder in einem Vollmitgliedstaat der OECD nachzuweisen (Depotbestätigung). In der Satzung oder in der Einberufung können weitere geeignete Personen oder Stellen festgelegt werden, deren Depotbestätigungen von der Gesellschaft entgegengenommen werden.
 (2) Die Depotbestätigung hat folgende Angaben zu enthalten:
 - 1. den Aussteller durch Angabe von Name (Firma) und Anschrift oder eines im Verkehr zwischen Kreditinstituten gebräuchlichen Codes;
 - 2. den Aktionär durch Angabe von Name (Firma) und Anschrift, bei natürlichen Personen zusätzlich das Geburtsdatum, bei juristischen Personen gegebenenfalls das Register und die Nummer, unter der die juristische Person in ihrem Herkunftsstaat geführt wird;
@@ -996,7 +996,7 @@ Die Verhandlung über diese Gegenstände ist unter einem durchzuführen. Der Abs
 (4) Wenn die Einberufung nicht vom Vorstand oder vom Aufsichtsrat ausgeht, ist sie auch der Gesellschaft zur Kenntnis zu bringen.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40130142","since":"2011-08-01","amended_by":"BGBl. I Nr. 53/2011"} -->
+<!-- {"label":"§ 108","id":"NOR40130162","since":"2014-01-01","amended_by":"BGBl. I Nr. 53/2011"} -->
 
 **Bereitstellung von Informationen**
 § 108. (1) Der Vorstand und der Aufsichtsrat haben zu jedem Punkt der Tagesordnung, über den die Hauptversammlung beschließen soll, Vorschläge zur Beschlussfassung zu machen; zu Wahlen in den Aufsichtsrat sowie zur Bestellung von Abschluss- und Sonderprüfern hat nur der Aufsichtsrat Vorschläge zu machen. Diese Verpflichtung entfällt, wenn die Hauptversammlung gemäß § 105 Abs. 3 oder Abs. 4 einberufen oder ein Punkt gemäß § 109 auf die Tagesordnung gesetzt wird.
@@ -1038,22 +1038,22 @@ Die Begründung muss nicht zugänglich gemacht werden, wenn sie insgesamt mehr a
 (6) Die Gesellschaft haftet nicht für Schäden, die allein aus der Tatsache der Bekanntmachung von Beschlussvorschlägen von Aktionären entstehen.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR40109248","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 111","id":"NOR40130145","since":"2014-01-01","amended_by":"BGBl. I Nr. 53/2011"} -->
 
 **Dritter Unterabschnitt**
 **Teilnahmeberechtigung und Vertretung**
 **Teilnahmeberechtigung bei einer börsenotierten Gesellschaft**
 § 111. (1) Die Berechtigung zur Teilnahme an der Hauptversammlung einer börsenotierten Gesellschaft und zur Ausübung der Aktionärsrechte, die im Rahmen der Hauptversammlung geltend zu machen sind, richtet sich bei Inhaberaktien nach dem Anteilsbesitz, bei Namensaktien nach der Eintragung im Aktienbuch jeweils am Ende des zehnten Tages vor dem Tag der Hauptversammlung (Nachweisstichtag). Abweichend davon kann eine Gesellschaft, die nach ihrer Satzung ausschließlich Namensaktien ausgibt, in der Satzung vorsehen, dass der Stand des Aktienbuchs am Beginn des Tages der Hauptversammlung maßgeblich ist.
-(2) Bei depotverwahrten Inhaberaktien genügt für den Nachweis des Anteilsbesitzes am Nachweisstichtag eine Depotbestätigung gemäß § 10a, die der Gesellschaft spätestens am dritten Werktag vor der Hauptversammlung unter der in der Einberufung hierfür mitgeteilten Adresse zugehen muss, wenn nicht in der Einberufung ein späterer Zeitpunkt festgelegt wird. Bei nicht depotverwahrten Inhaberaktien richtet sich die Art des Nachweises nach der Satzung, die jedoch die Teilnahmeberechtigung nicht von einer Hinterlegung der Aktien oder einer sonstigen Verfügungsbeschränkung abhängig machen darf. Mangels einer solchen Regelung genügt die schriftliche Bestätigung eines Notars, für deren Zugang der erste Satz sinngemäß gilt.
+(2) Bei depotverwahrten Inhaberaktien genügt für den Nachweis des Anteilsbesitzes am Nachweisstichtag eine Depotbestätigung gemäß § 10a, die der Gesellschaft spätestens am dritten Werktag vor der Hauptversammlung unter der in der Einberufung hierfür mitgeteilten Adresse zugehen muss, wenn nicht in der Einberufung ein späterer Zeitpunkt festgelegt wird.
 (3) Bei Namensaktien kann in der Einberufung festgelegt werden, dass nur solche Aktionäre zur Teilnahme an der Hauptversammlung berechtigt sind, deren Anmeldung in Textform der Gesellschaft spätestens am dritten Werktag vor der Versammlung unter der in der Einberufung hierfür mitgeteilten Adresse zugeht, wenn nicht in der Einberufung ein späterer Zeitpunkt festgelegt wird. § 10a Abs. 4 und § 114 Abs. 2 gelten sinngemäß.
 (4) Für die elektronische Teilnahme (§ 102 Abs. 3) oder die Abstimmung per Brief (§ 127) kann in der Satzung oder, soweit die Satzung dazu ermächtigt, in der Einberufung eine gesonderte Anmeldung verlangt werden, wobei für das Ende der Anmeldefrist auch ein früherer Zeitpunkt festgelegt werden kann; im Übrigen gilt Abs. 3 sinngemäß.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR40109249","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 112","id":"NOR40130146","since":"2014-01-01","amended_by":"BGBl. I Nr. 53/2011"} -->
 
 **Teilnahmeberechtigung bei einer nicht börsenotierten Gesellschaft**
-§ 112. (1) Die Berechtigung zur Teilnahme an der Hauptversammlung einer nicht börsenotierten Gesellschaft und zur Ausübung der Aktionärsrechte, die im Rahmen der Hauptversammlung geltend zu machen sind, richtet sich bei Inhaberaktien nach dem Anteilsbesitz, bei Namensaktien nach der Eintragung im Aktienbuch jeweils zu Beginn der Versammlung, sofern nicht die Satzung den Nachweisstichtag gemäß § 111 Abs. 1 erster Satz für maßgeblich erklärt.
-(2) Die Satzung kann bestimmen, wie die Berechtigung zur Teilnahme an der Hauptversammlung nachzuweisen ist. Macht die Satzung die Berechtigung zur Teilnahme oder zur Ausübung des Stimmrechts davon abhängig, dass die Aktien vor der Versammlung hinterlegt werden, so genügt es, wenn die Hinterlegung spätestens am siebenten Tag vor der Hauptversammlung bei einem Notar oder bei der Hauptniederlassung eines inländischen Kreditinstituts erfolgt. In der Satzung oder in der Einberufung können weitere Hinterlegungsstellen bestimmt werden.
+§ 112. (1) Die Berechtigung zur Teilnahme an der Hauptversammlung einer nicht börsenotierten Gesellschaft und zur Ausübung der Aktionärsrechte, die im Rahmen der Hauptversammlung geltend zu machen sind, richtet sich nach der Eintragung im Aktienbuch zu Beginn der Versammlung, sofern nicht die Satzung den Nachweisstichtag gemäß § 111 Abs. 1 erster Satz für maßgeblich erklärt.
+(Anm.: Abs. 2 aufgehoben durch BGBl.I Nr. 53/2011)
 (3) Mangels abweichender Regelung in der Satzung müssen Aktionäre zur Hauptversammlung zugelassen werden, deren Anmeldung der Gesellschaft spätestens am dritten Werktag vor der Versammlung zugeht.
 (4) § 111 Abs. 4 gilt sinngemäß.
 
@@ -1182,7 +1182,7 @@ Die Begründung muss nicht zugänglich gemacht werden, wenn sie insgesamt mehr a
 (4) Das Formular muss so gestaltet sein, dass die Aktionäre zu jedem angekündigten Beschlussvorschlag abstimmen können. Abgegebene Stimmen sind nichtig, wenn der Beschluss in der Hauptversammlung mit einem anderen Inhalt gefasst wird als im Formular vorgesehen.
 
 ## § 128
-<!-- {"label":"§ 128","id":"NOR40130152","since":"2011-08-01","amended_by":"BGBl. I Nr. 53/2011"} -->
+<!-- {"label":"§ 128","id":"NOR40130163","since":"2014-01-01","amended_by":"BGBl. I Nr. 53/2011"} -->
 
 **Abstimmungsergebnis, Beschluss**
 § 128. (1) Nach jeder Abstimmung verkündet der Vorsitzende
