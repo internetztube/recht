@@ -13,7 +13,7 @@ language_status: "official"
 # Vertragsbedienstetengesetz 1948
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40160460","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40160476","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **ABSCHNITT I**
 **Allgemeine Bestimmungen**
@@ -67,10 +67,12 @@ Die Partieführer sind durch den Bundesminister für Land- und Forstwirtschaft, 
 (3) Durch die Abs. 1 und 2 werden die wechselseitigen Rechtsbeziehungen zwischen Dienstgeber und Dienstnehmer nicht berührt.
 
 ## § 2e
-<!-- {"label":"§ 2e","id":"NOR40115591","since":"2013-01-01","amended_by":"BGBl. I Nr. 6/2010"} -->
+<!-- {"label":"§ 2e","id":"NOR40145407","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Wahrnehmung der Dienstgeberzuständigkeit**
-§ 2e. (1) Die obersten Verwaltungsorgane des Bundes sind für die Dienstrechtsangelegenheiten der der Zentralstelle angehörenden Vertragsbediensteten als Personalstelle in erster Instanz zuständig. Die den obersten Verwaltungsorganen nachgeordneten, von der jeweiligen Bundesministerin oder vom jeweiligen Bundesminister im Einvernehmen mit der Bundeskanzlerin oder dem Bundeskanzler durch Verordnung bezeichneten Dienststellen, die nach ihrer Organisation und personellen Besetzung zur Durchführung der Dienstrechtsangelegenheiten geeignet sind, sind als Personalstellen für die Dienstrechtsangelegenheiten der Vertragsbediensteten ihres Wirkungsbereiches zuständig. In Dienstrechtsangelegenheiten eines Vertragsbediensteten, der eine unmittelbar nachgeordnete Personalstelle leitet oder einer beim obersten Verwaltungsorgan eingerichteten Dienststelle ununterbrochen mehr als zwei Monate zur Dienstleistung zugeteilt ist, ist jedoch das oberste Verwaltungsorgan als Personalstelle zuständig.
+§ 2e. (1) Die obersten Verwaltungsorgane des Bundes sind innerhalb ihres Wirkungsbereichs jeweils als oberste Personalstelle zuständig.
+(1a) Jede Bundesministerin oder jeder Bundesminister kann im Einvernehmen mit der Bundeskanzlerin oder dem Bundeskanzler durch Verordnung für den Wirkungsbereich der nachgeordneten Dienststellen innerhalb ihres oder seines Ressorts nachgeordnete Personalstellen errichten.
+(1b) In Dienstrechtsangelegenheiten einer oder eines Vertragsbediensteten, die oder der eine nachgeordnete Dienstbehörde leitet, sowie einer oder eines Vertragsbediensteten einer nachgeordneten Dienststelle, die oder der der Zentralstelle ohne Unterbrechung mehr als zwei Monate zur Dienstleistung zugeteilt ist, ist die oberste Personalstelle zuständig.
 (2) (Anm.: aufgehoben durch BGBl. I Nr. 87/2002)
 (3) Dienstrechtsangelegenheiten, die ihrer Natur nach einer sofortigen Erledigung bedürfen oder von untergeordneter Bedeutung sind, obliegen dem Leiter der Dienststelle; welche Angelegenheiten dies sind, wird durch Verordnung der Bundesregierung festgestellt. Die Zuständigkeit des Leiters der Dienststelle erstreckt sich in diesem Falle auf alle bei der Dienststelle in Verwendung stehenden Vertragsbediensteten, unabhängig davon, ob diese der Dienststelle angehören oder nur zur Dienstleistung zugewiesen sind; diese Bestimmung ist insoweit nicht anzuwenden, als verfassungsrechtliche Vorschriften über die Ausübung der Diensthoheit entgegenstehen.
 (4) Welche Dienststelle als Personalstelle im einzelnen Fall zuständig ist, richtet sich bei Vertragsbediensteten nach der Dienststelle, der der Bedienstete angehört, und bei der Begründung eines Dienstverhältnisses nach der Dienststelle, bei der die Anstellung angestrebt wird. Ist die Dienststelle, der der Vertragsbedienstete angehört, nicht gleichzeitig Personalstelle, ist für sie jene Personalstelle zuständig, zu der sie auf Grund der Organisationsvorschriften gehört.
@@ -462,7 +464,7 @@ keine Klage ein, so gilt die Unterbrechung als nicht eingetreten.
 (2) Die Vorrückung findet an dem auf die Vollendung des zwei- oder fünfjährigen Zeitraumes folgenden 1. Jänner oder 1. Juli statt (Vorrückungstermin). Die zwei- oder fünfjährige Frist gilt auch dann als am Vorrückungstermin vollstreckt, wenn sie vor dem Ablauf des dem Vorrückungstermin folgenden 31. März bzw. 30. September endet.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40047665","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 20","id":"NOR40160463","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Dienstzeit**
 § 20. (1) Auf die Dienstzeit des Vertragsbediensteten sind die §§ 47a bis 50d BDG 1979 mit der Maßgabe anzuwenden, daß
@@ -773,7 +775,7 @@ so gebührt ein Erholungsurlaub, soweit er noch nicht verbraucht worden ist, in 
 (2) Konnte ein Vertragsbediensteter wegen einer solchen abändernden Verfügung den Erholungsurlaub nicht zum festgesetzten Tag antreten oder ist der Vertragsbedienstete aus dem Urlaub zurückberufen worden, sind ihm die hiedurch entstandenen unvermeidlichen Mehrauslagen zu ersetzen, soweit sie nicht gemäß § 15 der Reisegebührenvorschriften 1955 zu ersetzen sind. Die Ersatzpflicht umfaßt auch die entstandenen unvermeidlichen Mehrauslagen für die mit ihm im gemeinsamen Haushalt lebenden nahen Angehörigen im Sinne des § 29f Abs. 2, wenn ihnen ein Urlaubsantritt oder eine Fortsetzung des Urlaubes ohne den Vertragsbediensteten nicht zumutbar ist.
 
 ## § 28b
-<!-- {"label":"§ 28b","id":"NOR40185706","since":"2012-12-29","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 28b","id":"NOR40185887","since":"2014-01-01","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Ansprüche bei Beendigung des Dienstverhältnisses**
 § 28b. (1) Dem Vertragsbediensteten gebührt für das Kalenderjahr, in dem das Dienstverhältnis endet, zum Zeitpunkt der Beendigung des Dienstverhältnisses eine Ersatzleistung als Abgeltung für den der Dauer der Dienstzeit in diesem Kalenderjahr im Verhältnis zum gesamten Kalenderjahr entsprechenden Erholungsurlaub. Bereits verbrauchter Erholungsurlaub dieses Kalenderjahres ist auf das aliquote Urlaubsausmaß anzurechnen.
@@ -823,18 +825,17 @@ Die Verwendungsdauer wird durch einen Urlaub unter Entfall der Bezüge (Karenzur
 (4) Die Gesamtdauer der für ein Kalenderjahr gewährten Sonderurlaube darf das Ausmaß der auf zwölf Wochen entfallenden regelmäßigen Dienstzeit des Vertragsbediensteten nicht übersteigen.
 
 ## § 29b
-<!-- {"label":"§ 29b","id":"NOR40089028","since":"2006-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 29b","id":"NOR40145415","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Karenzurlaub**
 § 29b. (1) Dem Vertragsbediensteten kann auf Antrag ein Urlaub unter Entfall der Bezüge (Karenzurlaub) gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
-(2) Ein Vertragsbediensteter,
-- 1. mit dem ein befristetes Dienstverhältnis zu einem Land oder zur Gemeinde Wien als Mitglied eines unabhängigen Verwaltungssenates begründet wird oder
-- 2. der befristet zum Mitglied eines Organes einer zwischenstaatlichen Einrichtung über Vorschlag der oder im Einvernehmen mit der Republik Österreich bestellt wird oder
-- 3. der zum Vizepräsidenten eines Landesschulrates oder des Stadtschulrates Wien bestellt wird oder
-- 4. der mit der Funktion eines Generalsekretärs gemäß § 7 Abs. 11 des Bundesministeriengesetzes 1986, BGBl. Nr. 76, für einen fünf Jahre nicht übersteigenden Zeitraum durch Dienstvertrag betraut wird, wobei neuerliche Betrauungen zulässig sind oder
-- 5. der zum Rektor gemäß § 23 des Universitätsgesetzes 2002, BGBl. I Nr. 120/2002, oder hauptamtlichen Vizerektor gemäß § 24 des Universitätsgesetzes 2002 einer Universität gewählt wird oder
-- 6. der zum Rektor oder Vizerektor einer Pädagogischen Hochschule gemäß § 1 Abs. 1 oder § 4 Abs. 1 Z 1 des Hochschulgesetzes 2005, BGBl. I Nr. 30/2006, bestellt wird,
-ist für die Dauer der Mitgliedschaft zum unabhängigen Verwaltungssenat oder zu einem Organ einer zwischenstaatlichen Einrichtung oder der Bestellung zum Vizepräsidenten oder der Betrauung mit der Funktion eines Generalsekretärs oder der Ausübung der Funktion als Rektor oder als hauptamtlicher Vizerektor einer Universität oder der Ausübung der Funktion als Rektor oder als Vizerektor einer Pädagogischen Hochschule gegen Entfall der Bezüge beurlaubt.
+(2) Eine Vertragsbedienstete oder ein Vertragsbediensteter,
+- 1. die oder der befristet zum Mitglied eines Organs einer zwischenstaatlichen Einrichtung über Vorschlag der oder im Einvernehmen mit der Republik Österreich bestellt wird oder
+- 2. die oder der zur Vizepräsidentin oder zum Vizepräsidenten eines Landesschulrats oder des Stadtschulrats Wien bestellt wird oder
+- 3. die oder der durch Dienstvertrag mit der Funktion einer Generalsekretärin oder eines Generalsekretärs gemäß § 7 Abs. 11 BMG betraut wird oder
+- 4. die oder der zur Rektorin oder zum Rektor gemäß § 23 des Universitätsgesetzes 2002 (UG), BGBl. I Nr. 120, oder zur hauptamtlichen Vizerektorin oder zum hauptamtlichen Vizerektor gemäß § 24 UG einer Universität gewählt wird oder
+- 5. die oder der zur Rektorin oder zum Rektor oder zur Vizerektorin oder zum Vizerektor einer Pädagogischen Hochschule gemäß § 1 Abs. 1 oder § 4 Abs. 1 Z 1 des Hochschulgesetzes 2005 (HG), BGBl. I Nr. 30/2006, bestellt wird,
+ist für die Dauer der Mitgliedschaft oder Funktion gegen Entfall des Monatsentgelts beurlaubt.
 (3) Ein Karenzurlaub endet spätestens mit Ablauf des Kalendermonates, in dem er gemeinsam mit früheren Karenzurlauben oder Freistellungen nach § 160 Abs. 2 BDG 1979 eine Gesamtdauer von zehn Jahren erreicht. Auf die Gesamtdauer von zehn Jahren sind frühere, nach dienstrechtlichen Vorschriften des Bundes gewährte Karenzurlaube anzurechnen, ausgenommen Zeiten von Karenzen nach dem MSchG oder dem VKG.
 (4) Abs. 3 gilt nicht für Karenzurlaube,
 - 1. die zur Betreuung
@@ -844,7 +845,7 @@ ist für die Dauer der Mitgliedschaft zum unabhängigen Verwaltungssenat oder zu
 längstens bis zum Beginn der Schulpflicht des betreffenden Kindes gewährt worden sind,
 - 2. auf die ein Rechtsanspruch besteht oder
 - 3. die kraft Gesetzes eintreten.
-(5) Abs. 2 Z 1 und § 30 Abs. 1 Z 7 sind auf alle Bundesbediensteten, nicht jedoch auf Beamte, anzuwenden.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 120/2012)
 
 ## § 29c
 <!-- {"label":"§ 29c","id":"NOR40145416","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
@@ -878,7 +879,7 @@ gewährt worden ist: insgesamt höchstens fünf Jahre;
 betraut zu werden. Bei der Zuweisung eines Arbeitsplatzes einer anderen Dienststelle ist nach Möglichkeit auf Wünsche des Vertragsbediensteten Bedacht zu nehmen, die sich auf die örtliche Lage des Arbeitsplatzes beziehen.
 
 ## § 29e
-<!-- {"label":"§ 29e","id":"NOR40109007","since":"2009-08-19","amended_by":"BGBl. I Nr. 76/2009"} -->
+<!-- {"label":"§ 29e","id":"NOR40160465","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Karenzurlaub zur Pflege eines behinderten Kindes oder eines pflegebedürftigen Angehörigen**
 § 29e. (1) Einer oder einem Vertragsbediensteten ist auf ihr oder sein Ansuchen ein Urlaub unter Entfall der Bezüge zu gewähren (Karenzurlaub), wenn sie oder er sich der Pflege
@@ -1017,7 +1018,7 @@ zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwi
 (4) Die Zeit des Karenzurlaubes ist in dienst- und besoldungsrechtlicher Hinsicht wie eine Karenz nach dem VKG zu behandeln.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40137677","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 30","id":"NOR40160466","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Enden des Dienstverhältnisses**
 § 30. (1) Das Dienstverhältnis des Vertragsbediensteten endet
@@ -1066,7 +1067,7 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 § 31. Beim Ausscheiden aus dem Dienstverhältnis ist dem Vertragsbediensteten ein schriftliches Zeugnis über die Dauer und die Art seiner Dienstleistung auszustellen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40078395","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
+<!-- {"label":"§ 32","id":"NOR40160467","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Kündigung**
 § 32. (1) Der Dienstgeber kann ein Dienstverhältnis, das ununterbrochen ein Jahr gedauert hat, nur schriftlich und mit Angabe des Grundes kündigen.
@@ -1161,7 +1162,7 @@ so gilt das Dienstverhältnis mit dem Zeitpunkt des Eintritts der Rechtskraft de
 (4) Auf Sonderverträge, die anläßlich der Betrauung mit einer Leitungsfunktion befristet abgeschlossen werden, ist § 4 Abs. 4 nicht anzuwenden.
 
 ## § 36a
-<!-- {"label":"§ 36a","id":"NOR40160468","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 36a","id":"NOR40160477","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Abschnitt Ia**
 **Verwaltungspraktikum**
@@ -1177,7 +1178,7 @@ so gilt das Dienstverhältnis mit dem Zeitpunkt des Eintritts der Rechtskraft de
 (3) Auf Verwaltungspraktikanten ist, soweit in diesem Abschnitt nicht anderes bestimmt ist, der Abschnitt I mit Ausnahme von § 4 Abs. 4, §§ 6 bis 6b, §§ 8a bis 15a, § 17, § 19, § 20, soweit er sich auf die §§ 49 bis 50e BDG 1979 bezieht, §§ 20a bis 23, § 24 Abs. 2, 3 und 9, § 24a, §§ 25 bis 27c, § 27e Abs. 2, § 27f, § 28b, §§ 29 bis 29k, § 29o, § 30, §§ 32 bis 33a und § 36 anzuwenden. § 18 ist mit der Maßgabe anzuwenden, dass an die Stelle des Monatsentgelts der Ausbildungsbeitrag tritt.
 
 ## § 36b
-<!-- {"label":"§ 36b","id":"NOR40206105","since":"2012-01-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 36b","id":"NOR40206106","since":"2014-01-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Rechte des Verwaltungspraktikanten**
 § 36b. (1) Dem Verwaltungspraktikanten gebührt für die Dauer der ordnungsgemäßen Teilnahme am Verwaltungspraktikum ein monatlicher Ausbildungsbeitrag. Dieser beträgt 50% des Monatsentgelts eines Vertragsbediensteten während der Ausbildungsphase (§ 72 Abs. 1) der Entlohnungsgruppe v1, v2, v3 oder v4, jeweils Entlohnungsstufe 1. Die Zuordnung ist bei entsprechender Verwendung folgendermaßen vorzunehmen:
@@ -1222,7 +1223,7 @@ so gilt das Dienstverhältnis mit dem Zeitpunkt des Eintritts der Rechtskraft de
 § 36e. Die Begründung eines unentgeltlichen Ausbildungs- oder Beschäftigungsverhältnisses zum Bund ist unzulässig.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40134024","since":"2011-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 37","id":"NOR40160470","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **ABSCHNITT II**
 **Sonderbestimmungen für Vertragsbedienstete im Lehramt**
@@ -2201,7 +2202,7 @@ der Semesterstunde anzurechnen.
 (6) Aufnahmen gemäß Abs. 2 bis 5 mit Wirksamkeit nach dem 30. September 2001 sind unzulässig.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40031274","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 52","id":"NOR40145428","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Verwendungsdauer**
 § 52. (1) Das Dienstverhältnis des Vertragsassistenten ist vorerst mit zwei Jahren zu befristen. Eine kürzere Dauer des Dienstverhältnisses kann in begründeten Fällen vereinbart werden. Sie ist jedenfalls dann zu vereinbaren, wenn dies auf Grund anderer gesetzlicher Bestimmungen erforderlich ist. Eine Weiterbestellung ist nach Maßgabe der wissenschaftlichen oder künstlerischen Eignung des Vertragsassistenten möglich, soweit nicht § 51 Abs. 3 Z 2 entgegensteht.
@@ -2214,9 +2215,7 @@ der Semesterstunde anzurechnen.
   - a) um Zeiten der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes,
   - b) um Zeiten eines Karenzurlaubes, bei dem anläßlich der Gewährung verfügt worden ist, daß sich das Dienstverhältnis um die Dauer des Karenzurlaubes verlängert.
 (4) Eine Gesamtbestellungsdauer im zeitlich befristeten Dienstverhältnis gemäß Abs. 2 und 3 von insgesamt sieben Jahren, im Falle der Teilbeschäftigung von insgesamt neun Jahren, darf nicht überschritten werden.
-(5) Die im Abs. 2 angeführte Zeit von vier Jahren verlängert sich ungeachtet des Abs. 4, soweit nicht § 51 Abs. 3 Z 2 entgegensteht, um
-- 1. Zeiten, in denen der Vertragsassistent nach Art. VI des Bundesgesetzes BGBl. Nr. 612/1983 oder nach § 29f in der bis zum 30. Juni 1997 geltenden Fassung oder gemäß § 29h oder § 29i freizustellen war oder Anspruch auf Gewährung der erforderlichen freien Zeit hatte,
-- 2. Zeiten von Karenzurlauben gemäß § 29b Abs. 2 Z 1.
+(5) Die im Abs. 2 angeführte Zeit von vier Jahren verlängert sich ungeachtet des Abs. 4, soweit nicht § 51 Abs. 3 Z 2 entgegensteht, um Zeiten, in denen der Vertragsassistent nach Art. VI des Bundesgesetzes BGBl. Nr. 612/1983 oder nach § 29f in der bis zum 30. Juni 1997 geltenden Fassung oder gemäß § 29h oder § 29i freizustellen war oder Anspruch auf Gewährung der erforderlichen freien Zeit hatte.
 (6) Das Dienstverhältnis eines Vertragsassistenten, der sich am 30. September 1996 seit mehr als zwei Jahren in dieser Verwendung befindet und der bis zum spätest möglichen Zeitpunkt der Antragstellung auf Verlängerung seines Dienstverhältnisses gemäß § 52a Abs. 1 zwar die Voraussetzungen des § 52a Abs. 2 Z 4, noch nicht aber die des § 52a Abs. 2 Z 2 erfüllt, ist abweichend von Abs. 2 bis 5 auf Antrag um zwei Jahre zu verlängern. Wird innerhalb dieses Zeitraumes das fehlende Erfordernis erbracht, so gilt das Dienstverhältnis mit dem auf die Erfüllung des Erfordernisses folgenden Monatsersten als gemäß § 52a Abs. 1 verlängert.
 (7) Abs. 3 Z 2 lit. b und Abs. 5 sind nicht anzuwenden, soweit die in diesen Bestimmungen genannten Zeiträume nach dem 30. September 2001 liegen.
 (8) Ein Vertragsassistent im Dienstverhältnis gemäß Abs. 1 und 2, der schon vor seiner Aufnahme das Erfordernis gemäß § 52a Abs. 2 Z 2 lit. a oder b erbracht hat, ist ab 30. September 2001 berechtigt, einen Antrag gemäß § 52b zu stellen. Für einen Vertragsassistenten in ärztlicher Verwendung gilt dies nur, wenn er die Ausbildung zum Facharzt eines für die Verwendung in Betracht kommenden Sonderfaches bereits vor seiner Aufnahme abgeschlossen hat.
@@ -2227,7 +2226,7 @@ der Semesterstunde anzurechnen.
 Für Ärzte (einschließlich der Fachärzte für Zahn-, Mund- und Kieferheilkunde) tritt an die Stelle der Voraussetzung gemäß Z 1 der Erwerb des Doktorats der gesamten Heilkunde und der Abschluss der Ausbildung zum Facharzt eines für die Verwendung in Betracht kommenden oder der Verwendung nahe stehenden Sonderfaches. Der Rektor hat vor seiner Entscheidung Stellungnahmen des (der) Dienstvorgesetzten und zwei voneinander unabhängige Gutachten fachzuständiger Universitätsprofessoren oder von Universitätsprofessoren eines verwandten Faches über die fachliche Qualifikation des Antragstellers einzuholen. Der Antragsteller hat das Recht, von sich aus Gutachten vorzulegen.
 
 ## § 52a
-<!-- {"label":"§ 52a","id":"NOR40031276","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 52a","id":"NOR40145429","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 § 52a. (1) Auf Antrag des Vertragsassistenten kann sein zeitlich befristetes Dienstverhältnis (§ 52) um sechs Jahre verlängert werden, soweit nicht § 51 Abs. 3 Z 2 entgegensteht.
 (2) Eine Verlängerung nach Abs. 1 ist nur zulässig, wenn
@@ -2239,11 +2238,11 @@ Für Ärzte (einschließlich der Fachärzte für Zahn-, Mund- und Kieferheilkund
 (3) § 176 Abs. 3 und 4 BDG 1979 ist bezüglich des Nachweises der in Abs. 2 Z 4 genannten Erfordernisse sinngemäß anzuwenden. Weiters ist eine allfällige Tätigkeit als Mitglied eines Arbeitskreises für Gleichbehandlungsfragen zu berücksichtigen.
 (4) Die im Abs. 1 angeführte Zeit von sechs Jahren verlängert sich, soweit nicht § 51 Abs. 3 Z 2 entgegensteht, um folgende zeitlich nach dem Ablauf des Dienstverhältnisses gemäß § 52 liegende Zeiträume:
 - 1. Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG, einer Karenz nach dem MSchG oder dem VKG bis zu einem Höchstausmaß von drei Jahren,
-- 2. Zeiten, in denen der Vertragsassistent nach Art. VI des Bundesgesetzes BGBl. Nr. 612/1983 oder nach § 29f in der bis zum 30. Juni 1997 geltenden Fassung oder gemäß § 29h oder § 29i freizustellen war oder Anspruch auf Gewährung der erforderlichen freien Zeit hatte,
-- 3. Zeiten von Karenzurlauben gemäß § 29b Abs. 2 Z 1.
+- 2. Zeiten, in denen der Vertragsassistent nach Art. VI des Bundesgesetzes BGBl. Nr. 612/1983 oder nach § 29f in der bis zum 30. Juni 1997 geltenden Fassung oder gemäß § 29h oder § 29i freizustellen war oder Anspruch auf Gewährung der erforderlichen freien Zeit hatte.
+- 3. (Anm.: aufgehoben durch BGBl. I Nr. 120/2012)
 (5) Abs. 1 bis 3 ist auf einen Vertragsassistenten, dessen zeitlich befristetes Dienstverhältnis nach dem 29. September 2001 endet, nicht mehr anzuwenden.
 (6) Vertragsassistenten, deren zeitlich begrenztes Dienstverhältnis sich über den 1. September 2001 hinaus gemäß § 52 Abs. 3 Z 1 lit. a und Z 2 kraft Gesetzes verlängert, sind abweichend von Abs. 5 berechtigt, mit Wirkung des Tages des Ablaufs der Verlängerungsfrist einen Antrag gemäß Abs. 1 bis 3 zu stellen.
-(7) Abs. 4 Z 2 und 3 sind nicht anzuwenden, soweit die in diesen Bestimmungen genannten Zeiträume nach dem 30. September 2001 liegen.
+(7) Abs. 4 Z 2 ist nicht anzuwenden, soweit die in dieser Bestimmung genannten Zeiträume nach dem 30. September 2001 liegen.
 
 ## § 52b
 <!-- {"label":"§ 52b","id":"NOR40047727","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -2940,7 +2939,7 @@ sind 86,35% des bisherigen fixen Monatsentgelts der Bemessung der Ergänzungszul
 § 78. § 40a Abs. 1 und 3 bis 5, § 40b Abs. 1 bis 5 und § 40c Abs. 1 bis 4 und 6 des Gehaltsgesetzes 1956 sind auf entsprechend verwendete Vertragsbedienstete der Entlohnungsschemata v und h mit der Maßgabe anzuwenden, dass an die Stelle der im § 40b Abs. 5 und im § 40c Abs. 4 des Gehaltsgesetzes 1956 angeführten Arten von Teilbeschäftigungen eine Teilbeschäftigung oder Teilzeitbeschäftigung des Vertragsbediensteten tritt. § 40c Abs. 6 des Gehaltsgesetzes 1956 ist auf entsprechend verwendete Vertragsbedienstete des Entlohnungsschemas v mit der Maßgabe anzuwenden, dass an die Stelle der Zugehörigkeit zum Dienststand das Bestehen des Dienstverhältnisses des Vertragsbediensteten tritt.
 
 ## § 78a
-<!-- {"label":"§ 78a","id":"NOR40160472","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 78a","id":"NOR40160478","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Pensionskassenvorsorge**
 § 78a. (1) Der Bund hat allen
@@ -2984,7 +2983,7 @@ Die Aufhebung der Verordnung kann in den Fällen der lit. a und lit. b nur erfol
 § 79. Für Organe, die mit Aufgaben der Bundesverwaltung betraut sind und für die keine dienstrechtliche Regelung über die Amtsverschwiegenheit besteht, gilt § 46 Abs. 1 bis 4 BDG 1979.
 
 ## § 79a
-<!-- {"label":"§ 79a","id":"NOR40115592","since":"2013-01-01","amended_by":"BGBl. I Nr. 6/2010"} -->
+<!-- {"label":"§ 79a","id":"NOR40189338","since":"2014-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
 
 **Abschnitt VIII**
 **Übergangsbestimmungen**
@@ -3118,7 +3117,7 @@ nicht auf die dreijährige Verjährungsfrist des § 18a dieses Bundesgesetzes an
 § 83b. § 29c Abs. 4 Z 2 lit. e gilt nur für am 1. Jänner 2005 noch nicht beendete und nach dem 31. Dezember 2004 neu angetretene Karenzurlaube.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40172505","since":"2013-10-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 84","id":"NOR40172488","since":"2014-01-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Abfertigung**
 § 84. (1) Auf die nachstehend angeführten Vertragsbediensteten sind die folgenden Abs. 1a bis 8 anzuwenden:
