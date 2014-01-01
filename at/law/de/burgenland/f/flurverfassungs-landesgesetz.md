@@ -1092,10 +1092,9 @@ Wirtschaftspläne, die auf Grund des Flurverfassungs-Landesgesetzes, LGBl. Nr. 4
 ## § 88a
 <!-- {"label":"§ 88a","id":"LBG40016015","since":"2014-01-01","amended_by":"LGBl. Nr. 1/2014"} -->
 
-**Verfahren vor dem Landesverwaltungsgericht**
+**Übermittlungspflicht**
 **§ 88a**
-(1) In den Angelegenheiten dieses Gesetzes entscheidet das Landesverwaltungsgericht.
-(2) Das Landesverwaltungsgericht hat dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft schriftliche Ausfertigungen der in den Angelegenheiten dieses Gesetzes ergangenen Erkenntnisse zu übermitteln.
+Das Landesverwaltungsgericht hat dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft schriftliche Ausfertigungen der in den Angelegenheiten dieses Gesetzes ergangenen Erkenntnisse zu übermitteln.
 
 ## § 89
 <!-- {"label":"§ 89","id":"LBG12001482","since":"1970-10-22"} -->
@@ -1290,4 +1289,5 @@ Alle Amtshandlungen und schriftlichen Ausfertigungen in Angelegenheiten dieses G
 
 **Inkrafttreten, Außerkrafttreten**
 **§ 109**
-§ 14 Abs. 3, § 16b Abs. 8 bis 10, § 20 Abs. 5, § 26 Abs. 1, § 27b Abs. 1, § 88 Abs. 2 bis 4, §§ 88a, 95 Abs. 3, § 98 Abs. 1 und 2, §§ 99 und 100 Abs. 1, 4 und 5 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfällt § 30 Abs. 2.
+(1) § 14 Abs. 3, § 16b Abs. 8 bis 10, § 20 Abs. 5, § 26 Abs. 1, § 27b Abs. 1, § 88 Abs. 2 bis 4, §§ 88a, 95 Abs. 3, § 98 Abs. 1 und 2, §§ 99 und 100 Abs. 1, 4 und 5 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfällt § 30 Abs. 2.
+(2) § 88a in der Fassung des Gesetzes LGBl. Nr. 1/2014 tritt mit 1. Jänner 2014 in Kraft.

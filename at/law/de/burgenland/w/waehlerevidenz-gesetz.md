@@ -74,23 +74,23 @@ Auf Verlangen der Gemeinde hat der Antragsteller seine Identität durch einen mi
 In die Landes-Wählerevidenz und die Gemeinde-Wählerevidenz kann jeder österreichische Staatsbürger, der sich von ihrer Vollständigkeit und Richtigkeit überzeugen will, Einsicht nehmen. Das Einsichtsrecht in die Gemeinde-Wählerevidenz steht auch Angehörigen eines anderen Mitgliedsstaates der Europäischen Union zu. Die in allgemeinen Vertretungskörpern vertretenen Wählergruppen können überdies aus der Landes-Wählerevidenz und der Gemeinde-Wählerevidenz Abschriften verlangen. Wenn eine Wählergruppe ein solches Ersuchen an die Gemeinde stellt, hat diese Abschriften herzustellen und der Wählergruppe gegen Ersatz der Kosten auszufolgen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG12005790","since":"1996-01-01"} -->
+<!-- {"label":"§ 6","id":"LBG40016008","since":"2014-01-01","amended_by":"LGBl. Nr. 1/2014"} -->
 
 **§ 6**
-**Einspruch**
-(1) Jeder österreichische Staatsbürger kann gegen die Aufnahme oder Nichtaufnahme einer Person in die Landes-Wählerevidenz und die Gemeinde-Wählerevidenz schriftlich oder mündlich einen begründeten Einspruch erheben. Das Einspruchsrecht gegen die Gemeinde-Wählerevidenz steht auch Angehörigen eines anderen Mitgliedsstaates der Europäischen Union zu. Im Einspruch kann auch die Aufnahme einer Person in die Landes-Wählerevidenz oder eine Gemeinde-Wählerevidenz oder die Streichung einer Person aus diesen Evidenzen begehrt werden. Wenn der Einspruch mündlich erhoben wird, ist sein wesentlicher Inhalt in einer Niederschrift, die vom Einspruchswerber zu unterfertigen ist, festzuhalten. Schriftliche Einsprüche können nach Maßgabe der zur Verfügung stehenden technischen Mittel auch telegraphisch, fernschriftlich, im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise eingebracht werden.
-(2) Der Einspruch ist beim Gemeindeamt jener Gemeinde einzubringen, in deren Landes-Wählerevidenz oder Gemeinde-Wählerevidenz eine Änderung begehrt wird. Das Gemeindeamt hat den Einspruch unverzüglich der Gemeindewahlbehörde zur Entscheidung vorzulegen.
-(3) Die Namen der Einspruchswerber unterliegen der Amtsverschwiegenheit.
-(4) Die Gemeindewahlbehörde hat die Person, gegen deren Aufnahme in die Landes-Wählerevidenz oder die Gemeinde-Wählerevidenz Einspruch erhoben wurde, hievon unter Bekanntgabe der Gründe innerhalb von zwei Wochen nach Einlangen des Einspruches mit der Mitteilung zu verständigen, daß sie innerhalb von zwei Wochen schriftlich oder mündlich Stellung nehmen kann.
-(5) Die Gemeindewahlbehörde hat über den Einspruch innerhalb von drei Monaten zu entscheiden. Der Einspruch ist zurückzuweisen, wenn der Einspruchswerber zur Erhebung des Einspruches nicht berechtigt ist oder der Einspruch kein bestimmtes Begehren oder keine Begründung enthält. In allen anderen Fällen ist in der Sache selbst zu entscheiden. Die Entscheidung ist zu begründen und mit einer Rechtsmittelbelehrung zu versehen. Die Entscheidung ist schriftlich auszufertigen und dem Einspruchswerber sowie der Person, gegen deren Aufnahme oder Nichtaufnahme in die Landes-Wählerevidenz oder die Gemeinde-Wählerevidenz Einspruch erhoben wurde, zu eigenen Handen zuzustellen.
+**Berichtigungsantrag**
+(1) Jeder österreichische Staatsbürger kann gegen die Aufnahme oder Nichtaufnahme einer Person in die Landes-Wählerevidenz und die Gemeinde-Wählerevidenz schriftlich oder mündlich einen begründeten Berichtigungsantrag erheben. Das Antragsrecht auf Berichtigung gegen die Gemeinde-Wählerevidenz steht auch Angehörigen eines anderen Mitgliedsstaates der Europäischen Union zu. Im Berichtigungsantrag kann auch die Aufnahme einer Person in die Landes-Wählerevidenz oder eine Gemeinde-Wählerevidenz oder die Streichung einer Person aus diesen Evidenzen begehrt werden. Wenn der Berichtigungsantrag mündlich erhoben wird, ist sein wesentlicher Inhalt in einer Niederschrift, die vom Berichtigungswerber zu unterfertigen ist, festzuhalten. Schriftliche Berichtigungsanträge können nach Maßgabe der zur Verfügung stehenden technischen Mittel auch telegraphisch, fernschriftlich, im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise eingebracht werden.
+(2) Der Berichtigungsantrag ist beim Gemeindeamt jener Gemeinde einzubringen, in deren Landes-Wählerevidenz oder Gemeinde-Wählerevidenz eine Änderung begehrt wird. Das Gemeindeamt hat den Berichtigungsantrag unverzüglich der Gemeindewahlbehörde zur Entscheidung vorzulegen.
+(3) Die Namen der Berichtigungswerber unterliegen der Amtsverschwiegenheit.
+(4) Die Gemeindewahlbehörde hat die Person, gegen deren Aufnahme in die Landes-Wählerevidenz oder die Gemeinde-Wählerevidenz Berichtigungsantrag erhoben wurde, hievon unter Bekanntgabe der Gründe innerhalb von zwei Wochen nach Einlangen des Berichtigungsantrages mit der Mitteilung zu verständigen, daß sie innerhalb von zwei Wochen schriftlich oder mündlich Stellung nehmen kann.
+(5) Die Gemeindewahlbehörde hat über den Berichtigungsantrag innerhalb von drei Monaten zu entscheiden. Der Berichtigungsantrag ist zurückzuweisen, wenn der Berichtigungswerber zur Erhebung des Berichtigungsantrages nicht berechtigt ist oder der Berichtigungsantrag kein bestimmtes Begehren oder keine Begründung enthält. In allen anderen Fällen ist in der Sache selbst zu entscheiden. Die Entscheidung ist zu begründen und mit einer Rechtsmittelbelehrung zu versehen. Die Entscheidung ist schriftlich auszufertigen und dem Berichtigungswerber sowie der Person, gegen deren Aufnahme oder Nichtaufnahme in die Landes-Wählerevidenz oder die Gemeinde-Wählerevidenz Berichtigungsantrag erhoben wurde, zu eigenen Handen zuzustellen.
 (6) Wenn die Entscheidung eine Richtigstellung der Landes-Wählerevidenz oder der Gemeinde-Wählerevidenz erfordert, ist sie nach Rechtskraft auch der Gemeinde gegebenenfalls unter Anschluß des Wähleranlageblattes zuzustellen. Die Gemeinde hat die Richtigstellung der Landes-Wählerevidenz bzw. der Gemeinde-Wählerevidenz unter Anführung der Entscheidungsdaten durchzuführen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40015819","since":"2013-12-19","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 7","id":"LBG40016009","since":"2014-01-01","amended_by":"LGBl. Nr. 1/2014"} -->
 
 **§ 7**
 **Beschwerde an das Landesverwaltungsgericht**
-(1) Gegen die Entscheidung gemäß § 6 Abs. 5 können die Einspruchswerberin oder der Einspruchswerber sowie die von der Entscheidung betroffene Person innerhalb von zwei Wochen nach Zustellung der Entscheidung schriftlich eine Beschwerde an das Landesverwaltungsgericht erheben. Diese Beschwerde ist bei der Gemeindewahlbehörde einbringen. Die Gemeindewahlbehörde hat der Beschwerdegegnerin oder den Beschwerdegegner von der eingebrachten Beschwerde innerhalb von zwei Wochen mit dem Beifügen zu verständigen, dass es ihr oder ihm freisteht, innerhalb von zwei Wochen nach der an sie oder ihn ergangenen Verständigung in die Beschwerde Einsicht und zu den vorgebrachten Beschwerdegründen Stellung zu nehmen.
+(1) Gegen die Entscheidung gemäß § 6 Abs. 5 können die Berichtigungswerberin oder der Berichtigungswerber sowie die von der Entscheidung betroffene Person innerhalb von zwei Wochen nach Zustellung der Entscheidung schriftlich eine Beschwerde an das Landesverwaltungsgericht erheben. Diese Beschwerde ist bei der Gemeindewahlbehörde einbringen. Die Gemeindewahlbehörde hat der Beschwerdegegnerin oder den Beschwerdegegner von der eingebrachten Beschwerde innerhalb von zwei Wochen mit dem Beifügen zu verständigen, dass es ihr oder ihm freisteht, innerhalb von zwei Wochen nach der an sie oder ihn ergangenen Verständigung in die Beschwerde Einsicht und zu den vorgebrachten Beschwerdegründen Stellung zu nehmen.
 (2) Über die Beschwerde hat das Landesverwaltungsgericht in der Sache selbst zu entscheiden.
 
 ## § 8
@@ -103,19 +103,19 @@ In die Landes-Wählerevidenz und die Gemeinde-Wählerevidenz kann jeder österre
 (3) Personen, denen der Besuch des zuständigen Wahllokals am Wahltag infolge mangelnder Geh- und Transportunfähigkeit oder Bettlägerigkeit, sei es aus Krankheits-, Alters- oder sonstigen Gründen nicht möglich ist, erhalten eine Wahlkarte gemäß §§ 33 und 34 der Landtagswahlordnung 1995, LGBl. Nr. 4/1996, in der jeweils geltenden Fassung, und §§ 30a und 30b der Gemeindewahlordnung 1992, LGBl. Nr. 54, in der jeweils geltenden Fassung, oder eine Stimmkarte gemäß § 10 Abs. 4 des Burgenländischen Volksabstimmungsgesetzes, LGBl. Nr. 44/1981, in der jeweils geltenden Fassung, und § 13 Abs. 2 des Burgenländischen Volksbegehrensgesetzes, LGBl. Nr. 43/1981, in der jeweils geltenden Fassung, sowie § 8 Abs. 4 des Burgenländischen Volksbefragungsgesetzes, LGBl. Nr. 45/1981, in der jeweils geltenden Fassung, amtswegig zugestellt, wenn sie dies bei der Gemeinde schriftlich beantragen. Hierbei haben sie nachweislich zur Kenntnis zu nehmen, dass sie ihres Wahlrechts im Fall eines Wechsels des Wohnsitzes oder der Zustelladresse auf Grund einer sich daraus ergebenden Fehlzustellung der Wahlkarte oder der Stimmkarte verlustig gehen könnten, wenn sie die Gemeinde in einem solchen Fall nicht entsprechend in Kenntnis setzen. Die amtswegige Zustellung endet mit der Streichung aus der Landes-Wählerevidenz oder der Gemeinde-Wählerevidenz, mit dem Wegfall der Voraussetzungen oder auf Verlangen der betreffenden Personen. Personen, die einen entsprechenden Antrag gestellt haben, haben die Gemeinde über den Wegfall der Voraussetzungen in Kenntnis zu setzen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40015820","since":"2013-12-19","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 9","id":"LBG40016010","since":"2014-01-01","amended_by":"LGBl. Nr. 1/2014"} -->
 
 **§ 9**
 **Behörden**
-Die gemäß § 6 und § 7 mit dem Einspruchsverfahren befaßten Wahlbehörden sind die nach den landesgesetzlichen Wahlvorschriften jeweils im Amt befindlichen, gleichnamigen Wahlbehörden. Sie sind von ihrem Vorsitzenden zur Entscheidung über die eingelangten Einsprüche nach Bedarf einzuberufen. Im übrigen sind auf diese Wahlbehörden die einschlägigen Bestimmungen der landesgesetzlichen Wahlvorschriften anzuwenden.
+Die gemäß § 6 mit dem Berichtigungsverfahren befassten Wahlbehörden sind die nach den landesgesetzlichen Wahlvorschriften jeweils im Amt befindlichen, gleichnamigen Wahlbehörden. Sie sind von ihrem Vorsitzenden zur Entscheidung über die eingelangten Berichtigungsanträge nach Bedarf einzuberufen. Im übrigen sind auf diese Wahlbehörden die einschlägigen Bestimmungen der landesgesetzlichen Wahlvorschriften anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40002153","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
+<!-- {"label":"§ 10","id":"LBG40016011","since":"2014-01-01","amended_by":"LGBl. Nr. 1/2014"} -->
 
 **§ 10**
 **Strafbestimmungen**
 Mit einer Geldstrafe bis zu 440 Euro ist von der Bezirksverwaltungsbehörde zu bestrafen, wer
-- 1. offensichtlich mutwillig Einspruch erhebt (§ 6 Abs. 1) oder
+- 1. offensichtlich mutwillig Berichtigungsanträge erhebt (§ 6 Abs. 1) oder
 - 2. auf den Wähleranlageblättern wissentlich unwahre Angaben macht.
 
 ## § 11
@@ -148,12 +148,13 @@ Die in diesem Gesetz verwendeten personenbezogenen Ausdrücke beziehen sich glei
 § 3 Abs. 1, § 5 und § 6 Abs. 1 ergehen in Umsetzung der Richtlinie 94/80/EG des Rates vom 19. Dezember 1994 über die Einzelheiten der Ausübung des aktiven und passiven Wahlrechtes bei den Kommunalwahlen für Unionsbürger mit Wohnsitz in einem Mitgliedsstaat, dessen Staatsangehörigkeit sie nicht besitzen, ABl. 1994 Nr. L 368/38.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40015821","since":"2013-12-19","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 15","id":"LBG40016012","since":"2014-01-01","amended_by":"LGBl. Nr. 1/2014"} -->
 
 **§ 15**
 **Inkrafttreten**
 (1) Dieses Gesetz tritt mit 1. Jänner 1996 in Kraft.
 (2) §§ 7 und 9 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
+(3) § 6 Abs. 1 bis 5, § 7 Abs. 1, § 9 und § 10 Z 1 in der Fassung des Gesetzes LGBl. Nr. 1/2014 treten mit 1. Jänner 2014 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40012335","since":"2002-06-25","amended_by":"LGBl. Nr. 65/2002"} -->

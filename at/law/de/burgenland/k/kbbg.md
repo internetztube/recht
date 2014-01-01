@@ -507,4 +507,5 @@ zu verwenden, sofern diese Daten für die Erfüllung der nach diesem Gesetz obli
 (14) Die Änderungen durch das Landesgesetzblatt LGBl. Nr. 36/2013 treten wie folgt in Kraft:
 - 1. Das Inhaltsverzeichnis, §§ 2, 12, 14, 17, 18, 19, 21, 24, 31 Abs. 6 sowie § 33a mit 1. September 2013;
 - 2. § 31 Abs. 5 und 9 mit 1. Jänner 2014.
-(14) § 21 Abs. 1 und 3 sowie § 34 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
+(15) § 21 Abs. 1 und 3 sowie § 34 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
+(16) § 14 Abs. 9 und § 15 in der Fassung des Gesetzes LGBl. Nr. 1/2014 treten mit 1. Dezember 2013 in Kraft.

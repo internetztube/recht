@@ -164,13 +164,10 @@ Gemäß Artikel III, § 1, des Bundesgesetzes vom 18. August 1932, BGBl. Nr. 259
 <!-- {"label":"§ 19","id":"LBG40016017","since":"2014-01-01","amended_by":"LGBl. Nr. 1/2014"} -->
 
 **III. Hauptstück.**
-**Behörden und Verfahren.**
+**Zuständigkeit und Übermittlungspflicht**
 **§ 19.**
-(1) Zur Durchführung dieses Gesetzes ist, soweit es nichts anderes bestimmt, die Agrarbehörde berufen. Gegen die Entscheidung der Agrarbehörde I. Instanz steht außer dem Falle des § 11, Absatz 3, die Berufung an den Landesagrarsenat offen.
-(2) Die Berufung an den Obersten Agrarsenat ist offen gegen Erkenntnisse, mit welchen
-- a) dem Begehren um Einräumung eines landwirtschaftlichen Bringungsrechtes keine Folge gegeben wird,
-- b) ein landwirtschaftliches Bringungsrecht eingeräumt oder ein bereits bestehendes aufgehoben oder abgeändert wird.
-(3) In allen anderen Fällen, insbesondere auch bei Bescheiden auf Grund des § 3 endet der Rechtsmittelzug beim Landesagrarsenat.
+(1) Zur Durchführung dieses Gesetzes ist, soweit es nichts anderes bestimmt, die Agrarbehörde zuständig.
+(2) Das Landesverwaltungsgericht hat dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft schriftliche Ausfertigungen der in den Angelegenheiten dieses Gesetzes ergangenen Erkenntnisse zu übermitteln.
 
 ## § 20
 <!-- {"label":"§ 20","id":"LBG12000243","since":"1949-07-23"} -->

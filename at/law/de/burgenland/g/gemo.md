@@ -1052,8 +1052,7 @@ Die Aufsichtsbehörde ist berechtigt sich über jedwede Angelegenheit der Gemein
 **§ 94**
 **Parteistellung, Verfahren**
 (1) Alle in Handhabung des Aufsichtsrechts des Landes ergehenden Maßnahmen mit Ausnahme jener gegen von der Gemeinde erlassene Verordnungen sind durch Bescheid zu treffen. Für das Verfahren vor der Aufsichtsbehörde sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 anzuwenden.
-(2) Im aufsichtsbehördlichen Verfahren, ausgenommen in jenem nach den §§ 58 Abs. 4 und 89, kommt jedenfalls der Gemeinde, im Verfahren nach den §§ 84 und 91 auch jenen Personen Parteistellung zu, die als Parteien an dem von der Gemeinde durchgeführten Verwaltungsverfahren beteiligt sind.
-(3) Die Gemeinde ist berechtigt, gegen die Aufsichtsbehörde vor dem Verwaltungsgerichtshof (Art. 131 und 132 B-VG) und vor dem Verfassungsgerichtshof (Art. 144 B-VG) Beschwerde zu führen.
+(2) Im aufsichtsbehördlichen Verfahren, ausgenommen in jenem nach den §§ 58 Abs. 4 und 89, kommt jedenfalls der Gemeinde, im Verfahren nach § 91 auch jenen Personen Parteistellung zu, die als Parteien an dem von der Gemeinde durchgeführten Verwaltungsverfahren beteiligt sind.
 
 ## § 95
 <!-- {"label":"§ 95","id":"LBG40004199","since":"2003-08-13"} -->
@@ -1095,6 +1094,7 @@ Wenn Funktionen nach diesem Verfassungsgesetz von Frauen ausgeübt werden, so ka
 **Inkrafttreten und Außerkrafttreten von Bestimmungen**
 (1) Die Änderungen des Inhaltsverzeichnisses, des § 20 Abs. 1, § 66a, § 68 Abs. 2, 3, 4 und 5, § 72 Abs. 2, § 73, § 75 Abs. 1 und § 97 Abs. 3 und 4 in der Fassung des Verfassungsgesetzes LGBl. Nr. 27/2012 treten mit 1. Jänner 2012 in Kraft.
 (2) Das Inhaltsverzeichnis, § 58 Abs. 2 bis 4, § 83 Abs. 3, § 86 Abs. 3 und 5 sowie § 94 Abs. 2 in der Fassung des Art. 24 (Verfassungsbestimmung) des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfallen § 83 Abs. 2, §§ 84, 86 Abs. 4 und § 91 Abs. 3.
+(3) § 94 Abs. 3 entfällt mit 1. Jänner 2014 auf Grund des Gesetzes LGBl. Nr. 1/2014.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"LBG40004097","since":"2003-08-13"} -->

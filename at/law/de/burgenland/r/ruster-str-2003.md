@@ -1005,8 +1005,7 @@ Die Aufsichtsbehörde ist berechtigt sich über jedwede Angelegenheit der Stadt 
 **§ 91**
 **Parteistellung, Verfahren**
 (1) Alle in Handhabung des Aufsichtsrechts des Landes ergehenden Maßnahmen mit Ausnahme jener gegen von der Stadt erlassene Verordnungen sind durch Bescheid zu treffen. Für das Verfahren vor der Aufsichtsbehörde sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 anzuwenden.
-(2) Im aufsichtsbehördlichen Verfahren, ausgenommen in jenem nach § 55 Abs. 4 und § 86, kommt jedenfalls der Stadt, im Verfahren nach den §§ 81 und 88 auch jenen Personen Parteistellung zu, die als Parteien an dem von der Stadt durchgeführten Verwaltungsverfahren beteiligt waren.
-(3) Die Stadt ist berechtigt, gegen die Aufsichtsbehörde vor dem Verwaltungsgerichtshof (Art. 131 und 132 B-VG) und vor dem Verfassungsgerichtshof (Art. 144 B-VG) Beschwerde zu führen.
+(2) Im aufsichtsbehördlichen Verfahren, ausgenommen in jenem nach § 55 Abs. 4 und § 86, kommt jedenfalls der Stadt, im Verfahren nach den § 88 auch jenen Personen Parteistellung zu, die als Parteien an dem von der Stadt durchgeführten Verwaltungsverfahren beteiligt waren.
 
 ## § 92
 <!-- {"label":"§ 92","id":"LBG40004404","since":"2003-08-15"} -->
@@ -1039,6 +1038,7 @@ Wenn Funktionen nach diesem Verfassungsgesetz von Frauen ausgeübt werden, so ka
 **Inkrafttreten und Außerkrafttreten von Bestimmungen**
 (1) Die Änderungen des Inhaltsverzeichnisses, des § 63a, § 65 Abs. 2 und 3, § 70, § 72 Abs. 1 und § 94 in der Fassung des Verfassungsgesetzes LGBl. Nr. 35/2012 treten mit 1. Jänner 2012 in Kraft
 (2) Das Inhaltsverzeichnis, § 55 Abs. 2 bis 4, § 80 Abs. 4 und § 91 Abs. 2 in der Fassung des Art. 81 (Verfassungsbestimmung) des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfallen § 80 Abs. 3, §§ 81 und 88 Abs. 3.
+(3) § 91 Abs. 3 entfällt mit 1. Jänner 2014 auf Grund des Gesetzes LGBl. Nr. 1/2014.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"LBG40004305","since":"2003-08-15"} -->

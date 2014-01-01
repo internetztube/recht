@@ -1019,7 +1019,6 @@ Nichtigkeit bedrohten Fehler leidet.
 **Parteistellung, Verfahren**
 (1) Alle in Handhabung des Aufsichtsrechts des Landes ergehenden Maßnahmen mit Ausnahme jener gegen von der Stadt erlassene Verordnungen sind durch Bescheid zu treffen. Für das Verfahren vor der Aufsichtsbehörde sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 anzuwenden.
 (2) Im aufsichtsbehördlichen Verfahren, ausgenommen in jenem nach § 56 Abs. 4 und § 87, kommt jedenfalls der Stadt, im Verfahren nach § 89 auch jenen Personen Parteistellung zu, die als Parteien an dem von der Stadt durchgeführten Verwaltungsverfahren beteiligt waren.
-(3) Die Stadt ist berechtigt, gegen die Aufsichtsbehörde vor dem Verwaltungsgerichtshof (Art. 131 und 132 B-VG) und vor dem Verfassungsgerichtshof (Art. 144 B-VG) Beschwerde zu führen.
 
 ## § 93
 <!-- {"label":"§ 93","id":"LBG40004303","since":"2003-08-14"} -->
@@ -1044,6 +1043,7 @@ Wenn Funktionen nach diesem Verfassungsgesetz von Frauen ausgeübt werden, so ka
 **Inkrafttreten und Außerkrafttreten von Bestimmungen**
 (1) Die Änderungen des Inhaltsverzeichnisses, des § 64a, § 66 Abs. 2 und 3, § 71, § 73 Abs. 1 und § 95 in der Fassung des Verfassungsgesetzes LGBl. Nr. 34/2012 treten mit 1. Jänner 2012 in Kraft.
 (2) Das Inhaltsverzeichnis, § 56 Abs. 2 bis 4 und § 81 Abs. 4 in der Fassung des Art. 64 (Verfassungsbestimmung) des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfallen § 81 Abs. 3, §§ 82 und 89 Abs. 3.
+(3) § 92 Abs. 3 entfällt mit 1. Jänner 2014 auf Grund des Gesetzes LGBl. Nr. 1/2014.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"LBG40004203","since":"2003-08-14"} -->
