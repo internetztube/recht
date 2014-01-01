@@ -583,12 +583,10 @@ begeht eine Verwaltungsübertretung. Die Übertretungen sind mit einer Geldstraf
 (3) Bei stichprobenartigen Untersuchungen ist eine Gebühr jedoch nur dann zu entrichten, wenn Zuwiderhandlungen gegen Bestimmungen dieses Bundesgesetzes festgestellt werden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40110009","since":"2009-08-19","amended_by":"BGBl. I Nr. 86/2009"} -->
+<!-- {"label":"§ 42","id":"NOR40151899","since":"2014-01-01","amended_by":"BGBl. I Nr. 189/2013"} -->
 
 **Anwendbarkeit der Bestimmungen anderer Rechtsvorschriften**
-§ 42. (1) Soweit sich aus diesem Bundesgesetz nichts anderes ergibt, hat das Bundesamt für Wald das AVG und VStG anzuwenden.
-(2) Gegen Entscheidungen des Bundesamtes für Wald ist ein ordentliches Rechtsmittel zulässig. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ist sachlich in Betracht kommende Oberbehörde.
-(3) Verweise in diesem Bundesgesetz auf andere Rechtsvorschriften sind als Verweis auf die jeweils geltende Fassung zu verstehen.
+§ 42. Verweise in diesem Bundesgesetz auf andere Rechtsvorschriften sind als Verweis auf die jeweils geltende Fassung zu verstehen.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40033260","since":"2003-01-01"} -->
@@ -608,11 +606,12 @@ begeht eine Verwaltungsübertretung. Die Übertretungen sind mit einer Geldstraf
 (6) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann eine Verwendung von Ergebnissen von Vergleichsprüfungen und genetischen Prüfungen (Erbwertprüfungen) nach Auslaufen der Übergangsfrist mit Verordnung festsetzen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40033262","since":"2003-01-01"} -->
+<!-- {"label":"§ 45","id":"NOR40151900","since":"2014-01-01","amended_by":"BGBl. I Nr. 189/2013"} -->
 
 **Behörden**
 § 45. (1) Zur Vollziehung dieses Bundesgesetzes ist, sofern hievon nicht abweichendes bestimmt ist, in erster Instanz die Bezirksverwaltungsbehörde zuständig.
 (2) In den Fällen der §§ 12, 13, 14, 15, 16 und 30 kann die Bezirksverwaltungsbehörde juristische Personen im Sinne des § 2 Z 16 lit. c betrauen.
+(3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ist sachlich in Betracht kommende Oberbehörde.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40033263","since":"2003-01-01"} -->
