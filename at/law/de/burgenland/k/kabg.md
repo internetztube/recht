@@ -21,7 +21,7 @@ language_status: "official"
 Unter einer Kanalisationsanlage ist die Gesamtheit aller Einrichtungen einer Gemeinde zu verstehen, durch welche die in der Gemeinde anfallenden Abwässer (Schmutzwässerung und Niederschlagswässer) gesammelt, abgeleitet und gereinigt werden. Diesem Zweck dienende Einrichtungen eines anderen Rechtsträgers, an denen die Gemeinde beteiligt ist, sind wie Teile der Kanalisationsanlage zu behandeln.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40009955","since":"2010-01-01","amended_by":"LGBl. Nr. 10/2010"} -->
+<!-- {"label":"§ 2","id":"LBG40015017","since":"2014-01-02","amended_by":"LGBl. Nr. 72/2013"} -->
 
 **2. Abschnitt**
 **Kanalisationsbeiträge**
@@ -34,56 +34,74 @@ Unter einer Kanalisationsanlage ist die Gesamtheit aller Einrichtungen einer Gem
 (5) Für die Kanalisationsbeiträge haftet neben dem bisherigen Eigentümer der neue Eigentümer zur ungeteilten Hand.
 (6) Das Beitragsausmaß ergibt sich aus dem mit der Berechnungsfläche vervielfachten Beitragssatz.
 (7) Das Recht, die Kanalisationsbeiträge festzusetzen, verjährt binnen fünf Jahren.
-(8) § 212 Bundesabgabenordnung, BGBl. Nr. 194/1961, zuletzt geändert durch das Gesetz BGBl. I Nr. 52/2009, ist hinsichtlich der Kanalisationsbeiträge mit der Maßgabe anzuwenden, daß Zahlungserleichterungen bei Zutreffen der dort genannten Voraussetzungen zu gewähren sind. Für die Dauer des Bestehens von Zahlungserleichterungen ist die Verjährung des Rechtes, fällige Kanalisationsbeiträge einzuheben und zwangsweise einzubringen, gehemmt.
+(8) § 212 Bundesabgabenordnung, BGBl. Nr. 194/1961, in der Fassung des Gesetzes BGBl. I Nr. 70/2013, ist hinsichtlich der Kanalisationsbeiträge mit der Maßgabe anzuwenden, daß Zahlungserleichterungen bei Zutreffen der dort genannten Voraussetzungen zu gewähren sind. Für die Dauer des Bestehens von Zahlungserleichterungen ist die Verjährung des Rechtes, fällige Kanalisationsbeiträge einzuheben und zwangsweise einzubringen, gehemmt.
 (9) Anschlußgrundflächen sind Flächen im Sinne des § 1 Abs. 4 Bgld. Kanalanschlußgesetz 1989.
+(10) Für die Kanalisationsbeiträge samt Nebengebühren sowie für die Kanalbenützungsgebühren haftet auf dem Grundstück (Baurecht) ein gesetzliches Pfandrecht.
+(11) Die nach diesem Gesetz an Eigentümer von Anschlussgrundflächen oder Bauwerken erlassenen Bescheide wirken auch gegen alle späteren Eigentümer.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG12002781","since":"1984-12-01"} -->
+<!-- {"label":"§ 3","id":"LBG40015018","since":"2014-01-02","amended_by":"LGBl. Nr. 72/2013"} -->
 
 **§ 3**
 **Beitragssatz**
-(1) Der Beitragssatz ist vom Gemeinderat durch Verordnung festzusetzen. Er darf jenen Betrag nicht überschreiten, der sich aus der Teilung der abgerechneten Errichtungskosten der Kanalisationsanlage (§ 2 Abs. 1 und 2) durch die um 10 v.H. erhöhte Summe aller Berechnungsflächen gemäß § 5 Abs. 2 in der Gemeinde ergibt. Für die Ermittlung der Summe aller Berechnungsflächen in der Gemeinde ist der Zeitpunkt der erstmaligen Beschlußfassung einer Verordnung nach dem 2. Abschnitt dieses Gesetzes maßgebend.
+(1) Der Beitragssatz ist vom Gemeinderat durch Verordnung festzusetzen. Er darf jenen Betrag nicht überschreiten, der sich aus der Teilung der abgerechneten Errichtungskosten der Kanalisationsanlage (§ 2 Abs. 1 und 2) durch die um 10 v.H. erhöhte Summe aller Berechnungsflächen gemäß § 5 Abs. 2 in der Gemeinde ergibt. Für die Ermittlung der Summe aller Berechnungsflächen in der Gemeinde ist der 30.09. des jeweiligen Jahres bzw. des Vorjahres maßgebend.
 (2) Der Beitragssatz kann neu festgesetzt werden, wenn sich auf Grund einer Änderung der Kanalisationsanlage die der letzten Festsetzung des Beitragssatzes zugrundeliegenden Baukosten um mindestens 2 v.H. erhöht haben.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40009584","since":"1990-03-31","amended_by":"LGBl. Nr. 37/1990"} -->
+<!-- {"label":"§ 4","id":"LBG40015019","since":"2014-01-02","amended_by":"LGBl. Nr. 72/2013"} -->
 
 **§ 4**
 **Erschließungsbeitrag**
-(1) Für die Erschließung unbebauter Anschlußgrundflächen, die im Flächenwidmungsplan als Bauland gewidmet sind und deren nächstgelegene Grenze nicht mehr als 30 m von der Achse des nächstgelegenen Straßenkanals entfernt ist, ist ein Erschließungsbeitrag zu erheben. Einfriedungen gelten nicht als Bebauung.
+(1) Für die Erschließung unbebauter Anschlußgrundflächen, die im Flächenwidmungsplan als Bauland gewidmet sind und deren nächstgelegene Grenze nicht mehr als 30 m von der Achse des nächstgelegenen Sammelkanals entfernt ist, ist ein Erschließungsbeitrag zu erheben. Einfriedungen gelten nicht als Bebauung.
 (2) Die Berechnungsfläche hat 10 v.H. der als Bauland gewidmeten Anschlußgrundfläche zu betragen.
-(3) Der Abgabenanspruch entsteht mit dem Zeitpunkt der Betriebsfertigstellung des Straßenkanals. Erfolgt die Betriebsfertigstellung jedoch vor der Widmung der betreffenden Anschlußgrundfläche als Bauland, so entsteht der Abgabenanspruch mit der Rechtswirksamkeit der Widmung.
-(4) Zum Bauland gemäß Abs. 1 bis 3 zählt nicht das Aufschließungsgebiet (§ 14 Abs. 2 des Burgenländischen Raumplanungsgesetzes, LGBl. Nr. 18/1969).
+(3) Der Abgabenanspruch entsteht mit dem Zeitpunkt der Betriebsfertigstellung des Sammelkanals. Erfolgt die Betriebsfertigstellung jedoch vor der Widmung der betreffenden Anschlußgrundfläche als Bauland, so entsteht der Abgabenanspruch mit der Rechtswirksamkeit der Widmung.
+(4) Zum Bauland gemäß Abs. 1 bis 3 zählt nicht das Aufschließungsgebiet (§ 14 Abs. 2 des Burgenländischen Raumplanungsgesetzes, LGBl. Nr. 18/1969, in der Fassung des Gesetzes LGBl. Nr. 1/2010).
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40009585","since":"1990-03-31","amended_by":"LGBl. Nr. 37/1990"} -->
+<!-- {"label":"§ 5","id":"LBG40015020","since":"2014-01-02","amended_by":"LGBl. Nr. 72/2013"} -->
 
 **§ 5**
 **Anschlußbeitrag**
 (1) Für jene Anschlußgrundfläche bzw. Teile der Anschlußgrundfläche, für die eine Anschlußverpflichtung oder eine Anschlußbewilligung rechtskräftig ausgesprochen wurde, ist ein Anschlußbeitrag zu erheben.
 (2) Die Berechnungsfläche ergibt sich aus der Summe der in Z 1 und Z 2 genannten, mit dem Bewertungsfaktor vervielfachten Flächen.
 | Bewertungsfaktor |
-| 1. | Bebaute Fläche: Als bebaute Fläche gilt die von Gebäude und überdachten Bauwerken bedeckte bzw. überdeckte Grundfläche; nicht einzurechnen sind Eingangsüberdeckungen, Vordächer, Balkone, Erker, Terrassen, Außenstiegen, Außenrampen, Lichtschächte, Dachüberstände, Gesimse und dgl. |
-| Ausmaß der bebauten Flächen | 0,5 |
-| 2. | Nutzfläche: Für die Berechnung dieser Fläche in Gebäuden ist die Grundfläche des Mauerwerks, das die Nutzfläche umgibt, einzubeziehen. Sind in demselben Gebäude in einem Geschoß Nutzflächen mit verschiedenen Bewertungsfaktoren zu berücksichtigen, dann ist die zwischen diesen Nutzflächen liegende Mauerfläche je mit ihrem halben Ausmaß den beiden Flächen zuzuschlagen. Nicht mitzurechnen sind: Keller- und Dachbodenräume, die ihrer Ausstattung noch nicht für die unter lit. a bis lit. l genannten Zwecke geeignet sind; Kellerräume in Wohngebäuden, die nur für Haushaltszwecke genutzt und nicht für die unter lit. a genannten Zwecke verwendet werden, in denen keine Abwässer anfallen und die nicht an die Kanalisationsanlage angeschlossen sind; Gebäude, ausgenommen Wohngebäude, bei denen nur Niederschlagswässer anfallen und die an die Kanalisationsanlage angeschlossen sind. |
-| a) | Wohnungen: Ausmaß der der Unterkunft und Haushaltsführung von Menschen dienenden Gebäudefläche. Dazu zählen insbesondere Wohn- und Schlafräume, Küchen, Sanitärräume, Speis, Vorräume, Stiegenhäuser, Bäder, Waschküchen | 1 |
+| 1. Bebaute Fläche: |
+| Als bebaute Fläche gilt die von Gebäuden und überdachten Bauwerken sowie von Schwimmbecken ab einer Kubatur von 10 m³ bedeckte bzw. überdeckte Grundfläche. Nicht einzurechnen sind Eingangsüberdeckungen, Vordächer, Balkone, Erker, Terrassen, Außenstiegen, Außenrampen, Lichtschächte, Dachüberstände, Gesimse. Ausmaß der bebauten Flächen | 0,5 |
+| 2. Nutzfläche: |
+| Für die Berechnung dieser Fläche in Gebäuden ist die Grundfläche des Mauerwerks, das die Nutzfläche umgibt, einzubeziehen. Sind in demselben Gebäude in einem Geschoß Nutzflächen mit verschiedenen Bewertungsfaktoren zu berücksichtigen, dann ist die zwischen diesen Nutzflächen liegende Mauerfläche je mit ihrem halben Ausmaß den beiden Flächen zuzuschlagen. Nicht mitzurechnen sind: Lufträume; Keller- und Dachbodenräume, die ihrer Ausstattung nach nicht für die unter lit. a bis lit. m genannten Zwecke geeignet sind; Kellerräume in Wohngebäuden, die nur für Haushaltszwecke genutzt und nicht für die unter lit. a genannten Zwecke verwendet werden, in denen keine Abwässer anfallen und die nicht an die Kanalisationsanlage angeschlossen sind; Gebäude, ausgenommen Wohngebäude, bei denen nur Niederschlagswässer anfallen und die an die Kanalisationsanlage angeschlossen sind. |
+| a) | Wohnungen: |
+| Ausmaß der der Unterkunft und Haushaltsführung von Menschen dienenden Gebäudefläche. Dazu zählen insbesondere Wohn- und Schlafräume, Küchen, Sanitärräume, Speis, Vorräume, Stiegenhäuser, Bäder, Waschküchen | 1 |
 | b) | Heime aller Art, wie Schülerheime, Lehrlingsheime, Erholungsheime, Sportheime, Jugendherbergen, Internate, Altenheime sowie Kasernen, Klöster: Ausmaß der dem Heimbetrieb dienenden Gebäudefläche | 1 |
 | c) | Schulen aller Art und Kindergärten: Ausmaß der dem Schul- und Kindergartenbetrieb dienenden Gebäudefläche | 0,5 |
 | d) | Campingplätze: Ausmaß der für die behördlich zugelassene Personenanzahl insgesamt erforderlichen gesetzlichen Mindestfläche Die sanitären Einrichtungen sind nicht in Rechnung zu stellen. | 0,8 |
-| e) | Mobilheimplätze: Je Aufstellplatz 40 m2 Die sanitären Einrichtungen sind nicht in Rechnung zu stellen. | 1,5 |
+| e) | Mobilheimplätze: Je Aufstellplatz 40 m² Die sanitären Einrichtungen sind nicht in Rechnung zu stellen. | 1,5 |
 | f) | Fleischereien: Ausmaß der Fläche der Arbeitsräume, Verkaufsräume und Lagerräume |
-| aa) mit eigener Schlachtung oder Verarbeitung | 4 |
-| bb) ohne eigene Schlachtung oder Verarbeitung | 1,5 |
+| aa) mit eigener Schlachtung oder Verarbeitung |
+| a. ohne Abscheideanlage | 4 |
+| b. mit Abscheideanlage | 2 |
+| bb) ohne eigene Schlachtung oder Verarbeitung |
+| a. ohne Abscheideanlage | 2 |
+| b. mit Abscheideanlage | 1 |
 | g) | Gastgewerbebetriebe: |
-| aa) Ausmaß der Fläche der Schank- und Speiseräume, Küchen, Vorrats- und Sanitärräume | 2 |
+| aa) Ausmaß der Fläche der Schank- und Speiseräume, Küchen, Vorrats- und Sanitärräume |
+| a. ohne Abscheideanlage | 2 |
+| b. mit Abscheideanlage | 1 |
 | bb) Ausmaß der der Beherbergung dienenden Gebäudefläche | 1 |
-| h) | Buschenschenken: Ausmaß der Fläche der Gasträume | 1 |
-| i) | Kraftfahrzeugwaschanlagen: Je Waschstand (sowohl überdeckt als auch im Freien) 40 m2 | 8 |
-| j) | Weinbaubetriebe: Ausmaß der der Kellereiwirtschaft dienenden Gebäudefläche | 1,5 |
-| k) | Sonderbetriebe: Dies sind Betriebe oder Einrichtungen, die durch ihre Zweckbestimmung die Kanalisationsanlage in einem wesentlich höheren Maß beanspruchen, als er einem nach lit. a - j und l berechneten Anschlußbeitrag entspricht. Das Ausmaß der dem Sonderbetrieb dienenden Gebäudefläche ist mit einem Bewertungsfaktor zu vervielfachen, der die durch den Betrieb verursachte Gesamtbelastung erfaßt. Für die Berechnung dieses Bewertungsfaktors sind die einwohneräquiva- lenten Belastungsgrundwerte (Hydraulische Belastung 0,004 l/s EGW, Organische Belastung 60 g BSB5/EGW d bzw. 100 g CSB/EGW d) heranzuziehen. Hierüber ist ein Gutachten eines Amtssachverständigen des Amtes der Burgenländischen Landesregierung einzuholen. |
-| l) | Sonstige nicht gesondert angeführte Räumlichkeiten aller Art (Verkaufsräume, Werkstätten, Arbeits-, Amts-, Lager-, Büro- und Kanzleiräume, Garagen, gelegentlich genützte Veranstaltungsräume), Räumlichkeiten land- und forstwirtschaftlicher Betriebe und sonstige dem Aufenthalt von Personen dienende Räumlichkeiten: Ausmaß der Gebäudefläche | 0,5 |
+| h) | Buschenschenken: |
+| Ausmaß der Fläche der Gasträume |
+| a. ohne Abscheideanlage | 1 |
+| b. mit Abscheideanlage | 0,5 |
+| i) | Kraftfahrzeugwaschanlagen: |
+| Je Waschstand (sowohl überdeckt als auch im Freien) 40 m² | 8 |
+| j) | Weinbaubetriebe: |
+| Ausmaß der der Kellereiwirtschaft dienenden Gebäudefläche | 1,5 |
+| k) | Sonstige nicht gesondert angeführte Räumlichkeiten aller Art (Verkaufsräume, Werkstätten, Arbeits-, Amts-, Lager-, Büro- und Kanzleiräume, Garagen, gelegentlich genützte Veranstaltungsräume), Räumlichkeiten land- und forstwirtschaftlicher Betriebe und sonstige dem Aufenthalt von Personen dienende Räumlichkeiten: Ausmaß der Gebäudefläche | 0,5 |
+| l) | Schwimmbecken ab einer Kubatur von 10 m³: |
+| Ausmaß der Grundfläche | 1,5 |
+| m) | Sonderbetriebe: |
+| Dies sind Betriebe oder Einrichtungen, die durch ihre Zweckbestimmung die Kanalisationsanlage in einem wesentlich höheren Maß beanspruchen, als einem nach lit. a - l berechneten Anschlussbeitrag entspricht. Das Ausmaß der dem Sonderbetrieb dienenden Gebäudefläche ist mit einem Bewertungsfaktor zu vervielfachen, der die durch den Betrieb verursachte Gesamtbelastung erfasst. Für die Berechnung dieses Bewertungsfaktors sind die einwohneräquivalenten Belastungsgrundwerte (Hydraulische Belastung 0,004 l/s EGW, Organische Belastung 60 g BSB5/EGW d bzw. 100 g CSB/EGW d) heranzuziehen. Hierüber ist ein Gutachten einzuholen. |
 (3) Der Abgabenanspruch entsteht mit der Rechtskraft des Anschlußbescheides bzw. der Anschlußbewilligung.
-(4) Auf den Anschlußbeitrag sind der Erschließungsbeitrag und der vorläufige Anschlußbeitrag in der Höhe des tatsächlichen geleisteten Betrages anzurechnen.
+(4) Auf den Anschlußbeitrag sind der Erschließungsbeitrag und der vorläufige Anschlußbeitrag in der Höhe des tatsächlichen geleisteten Betrages anzurechnen. Soweit der Abgabenschuldner oder einer seiner Rechtsvorgänger aufgrund privatrechtlicher Vereinbarungen mit der Gemeinde bereits Beiträge zur Deckung der Errichtungskosten erbracht hat, sind diese mit dem tatsächlich geleisteten Betrag bei der Vorschreibung des Anschlussbeitrages zu berücksichtigen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"LBG40009586","since":"1990-03-31","amended_by":"LGBl. Nr. 37/1990"} -->
@@ -106,11 +124,11 @@ Unter einer Kanalisationsanlage ist die Gesamtheit aller Einrichtungen einer Gem
 (3) Der Abgabenanspruch entsteht mit Rechtskraft der baurechtlichen Benützungsbewilligung, wenn jedoch eine solche nicht erforderlich ist, mit der Vollendung des Vorhabens, das eine Änderung nach Abs. 1 bewirkt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG12002786","since":"1984-12-01"} -->
+<!-- {"label":"§ 8","id":"LBG40015021","since":"2014-01-02","amended_by":"LGBl. Nr. 72/2013"} -->
 
 **§ 8**
 **Nachtragsbeitrag**
-(1) Ein Nachtragsbeitrag zum Anschlußbeitrag ist zu erheben, wenn der Beitragssatz gemäß § 3 Abs. 2 neu festgesetzt wird.
+(1) Ein Nachtragsbeitrag zum Anschlussbeitrag kann erhoben werden, wenn der Beitragssatz gemäß § 3 Abs. 2 neu festgesetzt wird.
 (2) Die Höhe des Nachtragsbeitrages ist nach den Bestimmungen der §§ 3 und 5 unter Zugrundelegung des Ausmaßes der Erhöhung des Beitragssatzes zu bemessen.
 (3) Auf den Nachtragsbeitrag ist der vorläufige Nachtragsbeitrag in der Höhe des tatsächlich geleisteten Betrages anzurechnen.
 (4) Der Abgabenanspruch entsteht mit der Rechtswirksamkeit der Erhöhung des Beitragssatzes.
@@ -136,17 +154,11 @@ Unter einer Kanalisationsanlage ist die Gesamtheit aller Einrichtungen einer Gem
 (2) Dem Gemeinderat steht es frei, innerhalb der bundesgesetzlichen Ermächtigung hinsichtlich des Abgabengegenstandes, der Entstehung der Abgabenschuld, des Abgabenschuldners und der Fälligkeit von diesem Gesetz abweichende Bestimmungen zu treffen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40005344","since":"2005-04-23","amended_by":"LGBl. Nr. 28/2005"} -->
+<!-- {"label":"§ 11","id":"LBG40015022","since":"2014-01-02","amended_by":"LGBl. Nr. 72/2013"} -->
 
 **§ 11**
 **Höhe der Gebühr**
-[(1) Die Kanalbenützungsgebühren dürfen das jährliche Erfordernis für
-- a) den Betrieb und die Instandhaltung der Kanalisationsanlage,
-- b) die Zinsen für Darlehen, die für die Errichtung oder Änderung
-der Kanalisationsanlage aufgenommen worden sind,
-- c) die Tilgung der Errichtungskosten unter Berücksichtigung einer der Art der Kanalisationsanlage entsprechenden Lebensdauer und
-- d) die Bildung einer Erneuerungsrücklage von höchstens drei v.H. der Errichtungskosten (§ 2 Abs. 1 und 2)
-nicht übersteigen.]
+(1) Das Ausmaß des mutmaßlichen Jahresertrages der Kanalbenützungsgebühren darf das doppelte Jahreserfordernis für die Erhaltung und den Betrieb der Kanalisationsanlage, für die Verzinsung und Tilgung der Kosten für die Errichtung, die Erweiterung, den Umbau oder die Erneuerung unter Berücksichtigung einer der Art der Anlage entsprechenden Lebensdauer sowie für die Bildung einer angemessenen Erneuerungsrücklage nicht übersteigen.
 (2) Zu den Errichtungskosten im Sinne des Abs. 1 lit. c zählen nicht
 - a) die der Gemeinde für die Errichtung oder Änderung der Kanalisationsanlage gewährten Zuschüsse, die nicht zurückzuzahlen sind, und
 - b) der durch Kanalisationsbeiträge (§ 2 Abs. 1) gedeckte Teil der Errichtungskosten.
@@ -163,22 +175,28 @@ nicht übersteigen.]
 (2) Ist die im § 5 Abs. 1 genannte Anschlußgrundfläche vermietet, verpachtet oder sonst zum Gebrauch überlassen, so ist die Kanalbenützungsgebühr dem Inhaber (Mieter, Pächter, Fruchtnießer) vorzuschreiben. Der Eigentümer haftet persönlich für die Abgabenschuld.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG12002791","since":"1984-12-01"} -->
+<!-- {"label":"§ 13","id":"LBG40015023","since":"2014-01-02","amended_by":"LGBl. Nr. 72/2013"} -->
 
 **4. Abschnitt**
 **§ 13**
 **Ortsverwaltungsteile**
-Die Gemeinden werden ermächtigt, für Ortsverwaltungsteile (Stadtbezirke) sowie für Feriensiedlungen und Ferienzentren (§ 14a Abs. 2 und 3 des Burgenländischen Raumplanungsgesetzes, LGBl. Nr. 18/1969, in der Fassung des Gesetzes LGBl. Nr. 5/1974) gesonderte Abgabenverordnungen zu erlassen. Hiebei ist von den Errichtungskosten der Kanalisationsanlage und der Summe der Berechnungsflächen des jeweiligen Ortsverwaltungsteiles (Stadtbezirkes), Ferienzentrums oder der Feriensiedlung auszugehen. Die Kosten gemeinsamer Anlagen sind zwischen diesen Bereichen im Verhältnis der hydraulischen und organischen Belastung aufzuteilen. Hierüber ist ein Gutachten eines Amtssachverständigen des Amtes der Bgld. Landesregierung einzuholen.
+Die Gemeinden werden ermächtigt, für Ortsverwaltungsteile (Stadtbezirke) sowie für Feriensiedlungen und Ferienzentren (§ 14a Abs. 2 und 3 des Burgenländischen Raumplanungsgesetzes) gesonderte Abgabenverordnungen zu erlassen. Hiebei ist von den Errichtungskosten der Kanalisationsanlage und der Summe der Berechnungsflächen des jeweiligen Ortsverwaltungsteiles (Stadtbezirkes), Ferienzentrums oder der Feriensiedlung auszugehen. Die Kosten gemeinsamer Anlagen sind zwischen diesen Bereichen im Verhältnis der hydraulischen und organischen Belastung aufzuteilen. Hierüber ist ein Gutachten eines Amtssachverständigen des Amtes der Bgld. Landesregierung einzuholen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG12002792","since":"1984-12-01"} -->
+<!-- {"label":"§ 14","id":"LBG40015024","since":"2014-01-02","amended_by":"LGBl. Nr. 72/2013"} -->
 
 **§ 14**
 **Eigener Wirkungsbereich**
 Die in diesem Gesetz den Gemeinden übertragenen Aufgaben sind solche des eigenen Wirkungsbereiches.
 
+## § 14a
+<!-- {"label":"§ 14a","id":"LBG40015027","since":"2014-01-02","amended_by":"LGBl. Nr. 72/2013"} -->
+
+(Anm: Laut LGBl. Nr. 72/2013 wird folgender § 14a eingefügt.)
+Die Gemeinden werden ermächtigt, durch Verordnung eine Anzeigepflicht des Abgabenschuldners für jede Änderung des Abgabengegenstandes zu normieren.
+
 ## § 15
-<!-- {"label":"§ 15","id":"LBG12002793","since":"1984-12-01"} -->
+<!-- {"label":"§ 15","id":"LBG40015025","since":"2014-01-02","amended_by":"LGBl. Nr. 72/2013"} -->
 
 **§ 15**
 **Übergangsbestimmungen**
@@ -188,15 +206,18 @@ Die in diesem Gesetz den Gemeinden übertragenen Aufgaben sind solche des eigene
 (4) Wenn der Abgabenanspruch hinsichtlich des Ergänzungsbeitrages, des Nachtragsbeitrages oder des vorläufigen Nachtragsbeitrages vor Inkrafttreten dieses Gesetzes entstanden ist und keine jeweils vergleichbare Kanalanschlußgebühr erhoben wurde, entsteht der Abgabenanspruch mit dem Inkrafttreten dieses Gesetzes. Wenn der Abgabenanspruch hinsichtlich des vorläufigen Anschlußbeitrages vor Inkrafttreten dieses Gesetzes entstanden ist, entsteht der Abgabenanspruch mit dem Inkrafttreten dieses Gesetzes; auf den vorläufigen Anschlußbeitrag sind eine bereits geleistete vorläufige Kanalanschlußgebühr oder Sondergebühr anzurechnen.
 (5) Den Abgabenschuldnern gemäß § 2 Abs. 3 zweiter Satz sind jene Grundstückseigentümer gleichzuhalten, deren Grundstücke vor Inkrafttreten dieses Gesetzes ohne Erlassung eines Bescheides über die Anschlußverpflichtung oder Anschlußbewilligung an die Kanalisationsanlage angeschlossen wurden.
 (6) Soweit vor Inkrafttreten dieses Gesetzes die Entrichtung der (vorläufigen) Kanalanschlußgebühr bzw. Sondergebühr in Raten gewährt wurde, verjährt das Recht, diese Abgaben einzuheben und zwangsweise einzubringen binnen fünf Jahren nach Ablauf des Kalenderjahres, in dem die letzte Rate zu entrichten ist.
+(7) Das gesetzliche Pfandrecht und die dingliche Wirkung gelten erst für jene Kanalisationsbeiträge und Kanalbenützungsgebühren, bei denen der Abgabenanspruch nach dem Inkrafttreten dieses Gesetzes entsteht.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40009956","since":"2010-01-01","amended_by":"LGBl. Nr. 10/2010"} -->
+<!-- {"label":"§ 16","id":"LBG40015026","since":"2014-01-02","amended_by":"LGBl. Nr. 72/2013"} -->
 
 **§ 16**
 **Inkrafttreten**
 (1) Dieses Gesetz tritt am 1. Dezember 1984 in Kraft.
 (2) Verordnungen auf Grund dieses Gesetzes können von dem der Kundmachung dieses Gesetzes folgenden Tag an erlassen werden. Sie treten jedoch frühestens mit diesem Gesetz in Kraft.
 (3) Die Änderung des § 2 Abs. 8, in der Fassung des Gesetzes LGBl. Nr. 10/2010, tritt mit 1. Jänner 2010 in Kraft.
+(4) Die Änderungen durch das Landesgesetzblatt Nr. 72/2013 treten wie folgt in Kraft:
+§ 2 Abs. 8, 10 und 11, § 3 Abs. 1, § 4 Abs. 1, 3 und 4, § 5 Abs. 2 und 4, § 8 Abs. 1, § 11 Abs. 1, § 13, § 14a und § 15 Abs. 7 mit 2. Jänner 2014.
 
 ## § 17
 <!-- {"label":"§ 17","id":"LBG12002795","since":"1984-12-01"} -->
