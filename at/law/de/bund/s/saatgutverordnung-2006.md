@@ -13,28 +13,28 @@ language_status: "official"
 # Saatgutverordnung 2006
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40140241","since":"2012-06-05","amended_by":"BGBl. II Nr. 193/2012"} -->
+<!-- {"label":"§ 1","id":"NOR40160524","since":"2014-01-08","amended_by":"BGBl. II Nr. 3/2014"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Gegenstand**
 § 1. (1) Mit dieser Verordnung werden Durchführungsbestimmungen zum SaatG 1997 erlassen.
 (2) Neben den Bestimmungen dieser Verordnung und anderer auf Grund des SaatG 1997 erlassener Verordnungen sind im Rahmen der Vollziehung des SaatG 1997 folgende Rechtsvorschriften anzuwenden:
-- 1. Richtlinie 66/401/EWG über den Verkehr mit Futterpflanzensaatgut, ABl. Nr. 125 vom 11.7.1966 S. 2298, zuletzt geändert durch die Richtlinie 2009/74/EG, ABl. Nr. L 166 vom 27.6.2009;
-- 2. Richtlinie 66/402/EWG über den Verkehr mit Getreidesaatgut, ABl. Nr. 125 vom 11.7.1966 S. 2309, zuletzt geändert durch die Richtlinie 2012/1/EU, ABl. Nr. L 4 vom 7.1.2012 S. 8;
+- 1. Richtlinie 66/401/EWG über den Verkehr mit Futterpflanzensaatgut, ABl. Nr. 125 vom 11.7.1966 S. 2298, zuletzt geändert durch die Richtlinie 2012/37/EU, ABl. Nr. L 325 vom 23.11.2012 S. 13;
+- 2. Richtlinie 66/402/EWG über den Verkehr mit Getreidesaatgut, ABl. Nr. 125 vom 11.7.1966 S. 2309, zuletzt geändert durch die Richtlinie 2012/37/EU, ABl. Nr. L 325 vom 23.11.2012 S. 13;
 - 3. Richtlinie 2002/53/EG über einen gemeinsamen Sortenkatalog für landwirtschaftliche Pflanzenarten, ABl. Nr. L vom 20.7.2002 S. 1, zuletzt geändert durch die Verordnung 2003/1829, ABl. Nr. L 268 vom 18.10.2003 S.1;
 - 4. Richtlinie 2002/54/EG über den Verkehr mit Betarübensaat, ABl. Nr. L 193 vom 20.7.2002 S. 7, zuletzt geändert durch die Richtlinie 2004/117/EG, ABl. Nr. L 14 vom 18.1.2005 S. 18;
-- 5. Richtlinie 2002/55/EG über den Verkehr mit Gemüsesaatgut, ABl. Nr. L 193 vom 20.7.2002 S. 33, zuletzt geändert durch die Richtlinie 2009/74/EG, ABl. Nr. L 166 vom 27.6.2009 S. 40;
+- 5. Richtlinie 2002/55/EG über den Verkehr mit Gemüsesaatgut, ABl. Nr. L 193 vom 20.7.2002 S. 33, zuletzt geändert durch die Richtlinie 2013/45/EU, ABl. Nr. L 213 vom 8.8.2013 S. 20;
 - 6. Richtlinie 2002/56/EG über den Verkehr mit Pflanzkartoffeln, ABl. Nr. L 193 vom 20.7.2002 S. 60, zuletzt geändert durch die Richtlinie 2003/61/EG, ABl. Nr. L 165 vom 3.7.2003 S. 23;
 - 7. Richtlinie 2002/57/EG über den Verkehr mit Saatgut von Öl- und Faserpflanzen, ABl. Nr. L 193 vom 20.7.2002 S. 74, zuletzt geändert durch die Richtlinie 2009/74/EG, ABl. Nr. L 166 vom 27.6.2009 S. 40;
-- 8. Richtlinie 2003/90/EG mit Durchführungsbestimmungen zu Artikel 7 der Richtlinie 2002/53/EG des Rates hinsichtlich der Merkmale, auf welche sich die Prüfungen mindestens zu erstrecken haben, und der Mindestanforderungen für die Prüfung bestimmter Sorten landwirtschaftlicher Pflanzenarten, ABl. Nr. L 254 vom 8.10.2003 S. 7, zuletzt geändert durch die Richtlinie 2012/8/EU, ABl. Nr. L 64 vom 3.3.2012 S. 9;
-- 9. Richtlinie 2003/91/EG mit Durchführungsbestimmungen zu Artikel 7 der Richtlinie 2002/55/EG des Rates hinsichtlich der Merkmale, auf welche sich die Prüfungen mindestens zu erstrecken haben, und der Mindestanforderungen für die Prüfung bestimmter Sorten von Gemüsearten, ABl. Nr. L 254 vom 8.10.2003 S. 11, zuletzt geändert durch die Richtlinie 2012/8/EU, ABl. Nr. L 64 vom 3.3.2012 S. 9;
+- 8. Richtlinie 2003/90/EG mit Durchführungsbestimmungen zu Artikel 7 der Richtlinie 2002/53/EG des Rates hinsichtlich der Merkmale, auf welche sich die Prüfungen mindestens zu erstrecken haben, und der Mindestanforderungen für die Prüfung bestimmter Sorten landwirtschaftlicher Pflanzenarten, ABl. Nr. L 254 vom 8.10.2003 S. 7, zuletzt geändert durch die Richtlinie 2012/44/EU, ABl. Nr. L 327 vom 27.11.2012 S. 37;
+- 9. Richtlinie 2003/91/EG mit Durchführungsbestimmungen zu Artikel 7 der Richtlinie 2002/55/EG des Rates hinsichtlich der Merkmale, auf welche sich die Prüfungen mindestens zu erstrecken haben, und der Mindestanforderungen für die Prüfung bestimmter Sorten von Gemüsearten, ABl. Nr. L 254 vom 8.10.2003 S. 11, zuletzt geändert durch die Richtlinie 2012/44/EU, ABl. Nr. L 327 vom 27.11.2012 S. 37;
 - 10. Entscheidung 2004/371/EG der Kommission über die Bedingungen für das Inverkehrbringen von Saatgutmischungen für Futterpflanzen, ABl. Nr. L 116 vom 22.4.2004 S. 39;
 - 11. Entscheidung 2004/842/EG der Kommission über Durchführungsbestimmungen, nach denen die Mitgliedstaaten das Inverkehrbringen von Saatgut der Sorten genehmigen können, für die die Aufnahme in den einzelstaatlichen Sortenkatalog für landwirtschaftliche Pflanzenarten oder für Gemüsearten beantragt wurde, ABl. Nr. L 362 vom 9.12.2004 S. 21;
 - 12. Verordnung 2006/217/EG mit Regeln für die Anwendung der Richtlinien 66/401/EWG, 66/402/EG, 2002/55/EG und 2002/57/EG des Rates hinsichtlich der Ermächtigung der Mitgliedstaaten, den Anforderungen in Bezug auf die Mindestkeimfähigkeit nicht entsprechendes Saatgut vorübergehend zum Verkehr zuzulassen, ABl. Nr. L 38 vom 9.2.2006 S. 17;
 - 13. Richtlinie 2006/47/EG zur Festlegung besonderer Voraussetzungen im Hinblick auf das Vorhandensein von Avena fatua in Getreidesaatgut, ABl. Nr. L 136 vom 24.5.2006 S. 18;
 - 14. Richtlinie 2008/62/EG mit Ausnahmeregelungen für die Zulassung von Landsorten und anderen Sorten, die an die natürlichen und regionalen Gegebenheiten angepasst und von genetischer Erosion bedroht sind, sowie für das Inverkehrbringen von Saatgut bzw. Pflanzkartoffeln dieser Sorten, ABl. Nr. L 162 vom 21.6.2008 S. 13;
-- 15. Richtlinie 2009/145/EG mit Ausnahmeregelungen für die Zulassung von Gemüselandsorten und anderen Sorten, die traditionell an besonderen Orten und in besonderen Regionen angebaut werden und von genetischer Erosion bedroht sind, sowie von Gemüsesorten, die an sich ohne Wert für den Anbau zu kommerziellen Zwecken sind, aber für den Anbau unter besonderen Bedingungen gezüchtet werden, sowie für das Inverkehrbringen von Saatgut dieser Landsorten und anderer Sorten, ABl. Nr. L 312 vom 27.11.2009 S. 44;
+- 15. Richtlinie 2009/145/EG mit Ausnahmeregelungen für die Zulassung von Gemüselandsorten und anderen Sorten, die traditionell an besonderen Orten und in besonderen Regionen angebaut werden und von genetischer Erosion bedroht sind, sowie von Gemüsesorten, die an sich ohne Wert für den Anbau zu kommerziellen Zwecken sind, aber für den Anbau unter besonderen Bedingungen gezüchtet werden, sowie für das Inverkehrbringen von Saatgut dieser Landsorten und anderer Sorten, ABl. Nr. L 312 vom 27.11.2009 S. 44, geändert durch die Richtlinie 2013/45/EU, ABl. Nr. L 213 vom 8.8.2013 S. 20;
 - 16. Richtlinie 2010/60/EU mit Ausnahmeregelungen für das Inverkehrbringen von Futterpflanzensaatgutmischungen zur Erhaltung der natürlichen Umwelt, ABl. Nr. L 228 vom 31.8.2010 S. 10.
 
 ## § 2
@@ -129,7 +129,7 @@ language_status: "official"
 (2) Die Einfuhr oder das Verbringen von Pflanzgut von Kartoffeln ist in jedem Fall unabhängig von der Menge anzuzeigen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40084313","since":"2006-11-15"} -->
+<!-- {"label":"§ 7","id":"NOR40160525","since":"2014-01-08","amended_by":"BGBl. II Nr. 3/2014"} -->
 
 **2. Abschnitt**
 **Geeignete Rechtsträger gemäß § 39 Abs. 4 SaatG 1997**
@@ -149,15 +149,17 @@ language_status: "official"
 - 8. die Landwirtschaftskammer für Vorarlberg,
 - 9. die Wiener Landwirtschaftskammer.
 (3) Für Aufgaben gemäß Abs. 1 können weiters herangezogen werden:
-- 1. das Landwirtschaftliche Versuchszentrum Steiermark,
-- 2. Amt der Tiroler Landesregierung.
+- 1. Amt der Kärntner Landesregierung,
+- 2. Amt der Steiermärkischen Landesregierung,
+- 3. Amt der Tiroler Landesregierung,
+- 4. Magistrat der Stadt Wien..
 (4) Darüberhinaus kann jeder Private herangezogen werden, der als fachlich befähigte Person gemäß § 39 Abs. 5 SaatG 1997 bestellt wurde, sofern die in Abs. 2 Z 1 bis 9 und Abs. 3 Z 1 und 2 genannten Stellen die Aufgaben nicht oder nicht vollständig durchführen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40084314","since":"2006-11-15"} -->
+<!-- {"label":"§ 8","id":"NOR40160526","since":"2014-01-08","amended_by":"BGBl. II Nr. 3/2014"} -->
 
 **Anforderungen**
-§ 8. Zur Erreichung der fachlichen Befähigung gemäß § 39 Abs. 1 Z 2 SaatG 1997 ist eine theoretische und praktische Prüfung vor dem Bundesamt für Ernährungssicherheit unter Vorsitz eines Vertreters des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft abzulegen. Darüber hat das Bundesamt für Ernährungssicherheit eine Bescheinigung auszustellen.
+§ 8. Zur Erreichung der fachlichen Befähigung gemäß § 39 Abs. 1 Z 2 SaatG 1997 ist eine theoretische und praktische Prüfung vor dem Bundesamt für Ernährungssicherheit unter Vorsitz eines Vertreters des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft abzulegen. Darüber hat das Bundesamt für Ernährungssicherheit eine Bescheinigung auszustellen. Davon ausgenommen sind Organe des Amtlichen Österreichischen Pflanzenschutzdienstes im Zusammenhang mit Probenahmen für die Beschaffenheitsprüfung von Kartoffelpflanzgut.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40084315","since":"2006-11-15"} -->
@@ -257,7 +259,7 @@ language_status: "official"
 (3) Die in der Richtlinie 2006/124/EG Art. 3 Abs. 1 zweiter Unterabsatz vorgesehene Übergangsbestimmung findet Anwendung.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40116292","since":"2010-01-09","amended_by":"BGBl. II Nr. 11/2010"} -->
+<!-- {"label":"Anl. 1","id":"NOR40160527","since":"2014-01-08","amended_by":"BGBl. II Nr. 3/2014"} -->
 
 **Anlage zu § 2 und § 4**
 | 1. | Landwirtschaftliche Arten |
@@ -434,7 +436,7 @@ language_status: "official"
 | 2.23.1. | Kopfsalat | Lactuca sativa L., Lactuca sativa | Vm, Z, S | 0,10 | 0,03 |
 | 2.23.2. | Schnitt-salat | Lactuca sativa L., Lactuca sativa | Vm, Z, S | 0,10 | 0,03 |
 | 2.23.3. | Kochsalat | Lactuca sativa L., Lactuca sativa | Vm, Z, S | 0,10 | 0,03 |
-| 2.24. | Tomate | Lycopersicon esculentum Mill., Lycopersicon esculentum | Vm, Z, S | 0,03 | 0,01 |
+| 2.24. | Tomate | Solanum lycopersicum L. | Vm, Z, S | 0,03 | 0,01 |
 | 2.25. | Petersilie Hill, | Petroselinum crispum (Mill.) Nyman ex A. W. Petroselinum crispum | Vm, Z, S | 0,50 | 0,10 |
 | 2.26. | Feuer-bohne, Prunkbohne | Phaseolus coccineus L., Phaseolus coccineus | Vm, Z, S | 5,00 | 2,00 |
 | 2.27. | Gartenbohne | Phaseolus vulgaris L., Phaseolus vulgaris | Vm, Z, S |
