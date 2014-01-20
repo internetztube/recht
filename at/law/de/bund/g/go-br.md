@@ -657,6 +657,15 @@ Wenn der EU-Ausschuss nichts anderes beschließt, sind Stellungnahmen, begründe
 (7) Über die mündliche Beantwortung einer Anfrage findet eine Debatte statt, wenn dies von mindestens fünf Bundesräten schriftlich verlangt wird. Werden Einwendungen gegen den gewünschten Zeitpunkt der Debatte erhoben, entscheidet darüber der Bundesrat. Eine solche Debatte darf jedoch nicht länger als bis an den Schluß der nächsten Sitzung aufgeschoben werden.
 (8) Der Fragesteller kann eine Anfrage bis zum Einlangen der Beantwortung beim Präsidenten durch schriftliche Mitteilung an denselben zurückziehen. Der Präsident hat unverzüglich die Verständigung des Befragten hierüber zu veranlassen. Die Zurückziehung einer Anfrage ist vom Präsidenten in der nächstfolgenden Sitzung des Bundesrates bekanntzugeben bzw. die Mitteilung darüber in gleicher Weise wie die Anfrage selbst zu vervielfältigen und zu verteilen.
 
+## § 59a
+<!-- {"label":"§ 59a","id":"NOR40134810","since":"2014-01-20","amended_by":"BGBl. I Nr. 141/2011"} -->
+
+§ 59a. (1) Fünf Bundesräte können kurze schriftliche Anfragen an ein Mitglied der Bundesregierung richten, um Auskunft darüber zu verlangen, welche Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu einem bestimmten Vorhaben im Rahmen der Europäischen Union in seinem Wirkungsbereich innerhalb eines konkret bestimmten Zeitraums, höchstens jedoch innerhalb der letzten drei Monate, eingelangt sind.
+(2) Eine Anfrage gemäß Abs. 1 ist dem Präsidenten schriftlich mit mindestens vier Abschriften zu übergeben. Sie muss mit den eigenhändig beigesetzten Unterschriften von wenigstens fünf Bundesräten, den Fragesteller eingeschlossen, versehen sein und Angaben zum Vorhaben, auf das sie sich bezieht, enthalten. Die Anfrage ist dem Befragten durch die Parlamentsdirektion mitzuteilen.
+(3) Jeder Bundesrat kann innerhalb von drei Monaten nur eine solche Anfrage unterstützen.
+(4) Der Befragte hat innerhalb von zwanzig Arbeitstagen nach Übergabe der Anfrage an den Präsidenten schriftlich zu antworten. Ist dem Befragten eine Erteilung der gewünschten Auskunft nicht möglich, so hat er dies in der Beantwortung zu begründen. Jeder Beantwortung sind mindestens vier Abschriften beizulegen. Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu einem Vorhaben im Rahmen der Europäischen Union, die dem Nationalrat gemäß § 2 Abs. 1, 2 oder 3 EU-Informationsgesetz in der Fassung BGBl. I Nr. 113/2011 bereits zur Verfügung stehen, müssen vom Befragten in der Beantwortung nicht angeführt werden.
+(5) Die Verteilung der Beantwortung erfolgt gemäß § 18 Abs. 4.
+
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12012575","since":"1988-07-01"} -->
 
