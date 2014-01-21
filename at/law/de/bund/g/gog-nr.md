@@ -429,6 +429,16 @@ Wenn der Hauptausschuss nichts anderes beschließt, sind Stellungnahmen und Besc
 (2) Im Rahmen der übertragenen Aufgaben gelten für den Ständigen Unterausschuss in Angelegenheiten der Europäischen Union die für den Hauptausschuss geltenden Vorschriften.
 (3) Wenn keine neuerliche Befassung des Nationalrates im Sinne des Art. 23e Abs. 3 B-VG erforderlich ist, können Aufgaben des Hauptausschusses bzw. des Ständigen Unterausschusses in Angelegenheiten der Europäischen Union auch von einem Komitee wahrgenommen werden, dem der Vorsitzende (oder ein Vertreter) des Ständigen Unterausschusses als Vorsitzender und ein von jedem Klub namhaft gemachtes Mitglied angehört. Beschlüsse können nicht gefasst werden. Nach Beendigung der Beratungen teilt der Vorsitzende die Meinungen der Mitglieder des Komitees dem Präsidenten des Nationalrates mit, der sie dem österreichischen Vertreter im Europäischen Rat bzw. im Rat übermittelt.
 
+## § 31f
+<!-- {"label":"§ 31f","id":"NOR40133193","since":"2014-01-21","amended_by":"BGBl. I Nr. 114/2011"} -->
+
+§ 31f. (1) Fünf Abgeordnete können innerhalb einer Tagung kurze schriftliche Anfragen an ein Mitglied der Bundesregierung richten, um Auskunft darüber zu verlangen, welche Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu einem bestimmten Vorhaben im Rahmen der Europäischen Union in seinem Wirkungsbereich innerhalb eines konkret bestimmten Zeitraums, höchstens jedoch innerhalb der letzten drei Monate, eingelangt sind.
+(2) Eine Anfrage gemäß Abs. 1 ist dem Präsidenten schriftlich mit mindestens vier Abschriften zu übergeben. Sie muss mit den eigenhändig beigesetzten Unterschriften von wenigstens fünf Abgeordneten, die Fragesteller eingeschlossen, versehen sein und Angaben zum Vorhaben, auf das sie sich bezieht, enthalten. Die Anfrage ist dem Befragten durch die Parlamentsdirektion mitzuteilen.
+(3) Jeder Abgeordnete kann innerhalb von drei Monaten nur eine solche Anfrage unterstützen.
+(4) Der Befragte hat innerhalb von zehn Arbeitstagen nach Übergabe der Anfrage an den Präsidenten schriftlich zu antworten. Ist dem Befragten eine Erteilung der gewünschten Auskunft nicht möglich, so hat er dies in der Beantwortung zu begründen. Jeder Beantwortung sind mindestens vier Abschriften beizulegen. Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu einem Vorhaben im Rahmen der Europäischen Union, die dem Nationalrat gemäß § 2 Abs. 1, 2 oder 3 EU-Informationsgesetz in der Fassung BGBl. I Nr. 113/2011 bereits zur Verfügung stehen, müssen vom Befragten in der Beantwortung nicht angeführt werden.
+(5) Die Verteilung der Beantwortung erfolgt gemäß § 31b.
+(6) Eine Anfrage gemäß Abs. 1 kann auch außerhalb einer Tagung an ein Mitglied der Bundesregierung gerichtet werden. In diesem Fall hat der Befragte binnen 20 Arbeitstagen nach Übergabe der Anfrage an den Präsidenten des Nationalrates zu antworten.
+
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12014638","since":"1993-09-15","amended_by":"BGBl. Nr. 569/1993"} -->
 
