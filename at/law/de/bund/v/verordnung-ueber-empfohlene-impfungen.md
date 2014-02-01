@@ -13,14 +13,14 @@ language_status: "official"
 # Verordnung über empfohlene Impfungen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40138845","since":"2012-01-01","amended_by":"BGBl. II Nr. 148/2012"} -->
+<!-- {"label":"§ 1","id":"NOR40161400","since":"2014-02-01","amended_by":"BGBl. II Nr. 33/2014"} -->
 
 § 1. Impfungen im Sinne des § 1b Abs. 2 des Impfschadengesetzes sind Impfungen - auch in Kombination - gegen
 - 1. Diphtherie,
 - 2. Frühsommermeningoencephalitis,
 - 3. Haemophilus influenzae b,
 - 4. Hepatitis B,
-- 5. Masern,
+- 5. Humane Papillomviren (HPV),
 - 6. Meningokokken,
 - 7. Mumps,
 - 8. Pertussis (Keuchhusten),
