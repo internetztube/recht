@@ -153,19 +153,20 @@ language_status: "official"
 (3) Für gemäß § 4 GMMO-VO 2012 an Grenzkopplungspunkten gebündelt angebotene Kapazitäten ist das jeweilige Entgelt gemäß § 3 Teil des Startpreises für die Auktion der gebündelten Kapazität. Für gebündelt angebotene day-ahead-Kapazitäten gemäß § 6 Abs. 3 GMMO-VO 2012 ist das jeweilige Entgelt gemäß Abs. 1 Satz 2 Teil des Startpreises für die Auktion der gebündelten Kapazität.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40160680","since":"2014-01-01","amended_by":"BGBl. II Nr. 479/2013"} -->
+<!-- {"label":"§ 9","id":"NOR40161160","since":"2014-02-01","amended_by":"BGBl. II Nr. 20/2014"} -->
 
 **3. Teil**
 **Systemnutzungsentgelte im Verteilernetz**
 **Bestimmung des Netzbereitstellungsentgelts im Verteilernetz**
 § 9. (1) Für die Netzbereitstellungsentgelte im Verteilernetz werden bezogen auf die vertraglich vereinbarte Höchstleistung folgende Preisansätze bestimmt, wobei die Preisansätze in Euro (€) pro Kilowattstunde pro Stunde (kWh/h) angegeben werden:
 - 1. Netzbereitstellungsentgelt für leistungsgemessene Anlagen und Speicheranlagen der Netzebenen 1 und 2: Bereiche Burgenland, Kärnten, Niederösterreich, Oberösterreich, Salzburg, Steiermark, Tirol, Vorarlberg und Wien:
-- a) für Standardkapazitäten für Speicheranlagen: 3,-- €
-- b) für unterbrechbare Kapazitäten für Speicheranlagen: 1,50 €
+  - a) für feste Kapazität bzw. Standardkapazitäten: 3,-- €
+  - b) für unterbrechbare Kapazitäten für Speicheranlagen: 1,50 €
 - 3. Netzbereitstellungsentgelt für leistungsgemessene Anlagen und Speicheranlagen der Netzebene 3 Bereiche Burgenland, Kärnten, Niederösterreich, Oberösterreich, Salzburg, Steiermark, Tirol, Vorarlberg und Wien:
-- a) für Standardkapazitäten für Speicheranlagen: 5,-- €
-- b) für unterbrechbare Kapazitäten für Speicheranlagen: 2,50 €
-- 4. Netzbereitstellungsentgelt für nicht leistungsgemessene Anlagen der Netzebene 3: Bereiche Burgenland, Kärnten, Niederösterreich, Oberösterreich, Salzburg, Steiermark, Tirol, Vorarlberg und Wien: 0,-- €
+  - a) für feste Kapazitäten bzw. Standardkapazitäten: 5,-- €
+  - b) für unterbrechbare Kapazitäten für Speicheranlagen: 2,50 €
+- 4. Netzbereitstellungsentgelt für nicht leistungsgemessene Anlagen der Netzebene 3:
+Bereiche Burgenland, Kärnten, Niederösterreich, Oberösterreich, Salzburg, Steiermark, Tirol, Vorarlberg und Wien: 0,-- €
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40160681","since":"2014-01-01","amended_by":"BGBl. II Nr. 479/2013"} -->
