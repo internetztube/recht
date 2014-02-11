@@ -217,11 +217,12 @@ In den Fällen des § 13 kommen die Vorschriften über das Verfahren zur Zusamme
 Gemäß Artikel III, § 2, des Bundesgesetzes vom 18. August 1932, BGBl. Nr. 259, sind alle zur Durchführung eines in diesem Landesgesetze vorgesehenen Verfahrens erforderlichen Eingaben, Verhandlungsschriften, Beilagen, Rechtsurkunden, Erklärungen, Ausfertigungen, Bescheide (Erkenntnisse), Vergleiche und Legalisierungen, insolange hievon kein anderer Gebrauch gemacht wird, ferner die zur Durchführung dieser Verfahren erforderlichen Vermögensübertragungen, Rechtserwerbungen und bücherlichen Eintragungen von den Stempel- und Rechtsgebühren befreit.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40015909","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 26","id":"LBG40016018","since":"2014-02-11","amended_by":"LGBl. Nr. 1/2014"} -->
 
 **Inkrafttreten**
 **§ 26**
-§ 11 Abs. 2 und 3, §§ 19, 23 Abs. 3 und § 24 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
+(1) § 11 Abs. 2 und 3, §§ 19, 23 Abs. 3 und § 24 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
+(2) § 19 in der Fassung des Gesetzes LGBl. Nr. 1/2014 tritt mit 1. Jänner 2014 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"LBG12000222","since":"1949-07-23"} -->
