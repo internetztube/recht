@@ -3511,7 +3511,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40160588","since":"2013-12-28","amended_by":"BGBl. I Nr. 211/2013"} -->
+<!-- {"label":"§ 100","id":"NOR40161080","since":"2014-02-18","amended_by":"BGBl. I Nr. 8/2014"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
@@ -3536,7 +3536,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 - 1. § 26 Abs. 2b in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995
 mit 1. Jänner 1994,
 - 2. § 26 Abs. 2 Z 7 in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 mit 1. Juli 1994,
-- 3. § 2c Abs. 2, § 11 Abs. 1, § 14 Abs. 1, § 22 Abs. 2 , § 26 Abs. 2 Z 5 lit. a, § 41 Abs. 1, § 44, § 44a Abs. 2 bis 9, § 44b, § 44c Abs. 1, § 54 Abs. 1, § 61 Abs. 1 und § 70 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 mit 1. Jänner 1995.
+- 3. § 2c Abs. 2, § 11 Abs. 1, § 14 Abs. 1, § 22 Abs. 2, § 26 Abs. 2 Z 5 lit. a, § 41 Abs. 1, § 44, § 44a Abs. 2 bis 9, § 44b, § 44c Abs. 1, § 54 Abs. 1, § 61 Abs. 1 und § 70 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 mit 1. Jänner 1995.
 (9) In der Fassung des Bundesgesetzes BGBl. 297/1995 treten in Kraft:
 - 1. § 8a Abs. 1 und 2, § 16 samt Überschrift, § 17 Abs. 5, § 18 Abs. 1 und 4, § 21, § 22 Abs. 1, § 24 Abs. 1, 2, 3 und 7, § 26 Abs. 1 bis 4, 6 und 7, § 28a Abs. 2, § 28b Abs. 2, § 29 Abs. 4, § 29b Abs. 6, § 29e Abs. 6 Z 2 lit. a, § 35 Abs. 3e Z 1 und 2 und Abs. 4 und 6, § 41 Abs. 3, § 46 Abs. 2 und 3, § 49 Abs. 3, § 56 Abs. 2 und 3, § 57 Abs. 1 und die §§ 72a und 72b samt Überschriften mit 1. Mai 1995,
 - 2. § 45 Abs. 2 mit 1. September 1995.
@@ -3595,7 +3595,7 @@ Mit Ablauf des 31. Dezember 1998 treten § 8 samt Überschrift und § 15 Abs. 8 
 (23) In der Fassung des Bundesgesetzes BGBl. I Nr. 6/1999 treten in Kraft:
 - 1. § 44e samt Überschrift, soweit sich diese Bestimmung nicht auf § 63b des Gehaltsgesetzes 1956 bezieht, mit 1. September 1998,
 - 2. § 23 mit 1. Jänner 1999 und
-- 3. § 41 Abs. 4 und - soweit sich diese Bestimmung auf § 63b des Gehaltsgesetzes 1956 bezieht - § 44e samt Überschrift mit 1. April 1999.
+- 3. § 41 Abs. 4 und soweit sich diese Bestimmung auf § 63b des Gehaltsgesetzes 1956 bezieht § 44e samt Überschrift mit 1. April 1999.
 (24) In der Fassung des Bundesgesetzes BGBl. I Nr. 127/1999 treten in Kraft:
 - 1. § 19, § 26 Abs. 1, Abs. 2 Z 1 und 4 lit. d bis f und Abs. 3, 4, 6 und 7 sowie § 82 (in der Zeit vor dem 1. Jänner 1999 § 72b) Abs. 9 mit 17. Juni 1998,
 - 2. § 50 Abs. 3, § 54d und § 56d mit 1. Oktober 1998,
@@ -3610,7 +3610,7 @@ Mit Ablauf des 31. Dezember 2003 tritt § 22 Abs. 5 in der bis zu diesem Zeitpun
 (26) § 52a Abs. 3 und § 52b Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/1999 treten mit 1. Jänner 2000 in Kraft.
 (27) § 2c Abs. 2, § 11 Abs. 1, § 14 Abs. 1, § 22 Abs. 2, § 27h, § 28a Abs. 3, § 29b Abs. 3, § 29c Abs. 2, § 29d Abs. 2, § 29f Abs. 1 Z 2, § 29g Abs. 3, § 32 Abs. 3 Z 1 lit. a, § 35 Abs. 3 Z 2 lit. c, Z 3 und 4 und Abs. 4a, § 41 Abs. 1, § 42c Abs. 1 Z 1, § 42f Abs. 1 Z 2, § 44, § 44a Abs. 2, 3, 4, 5, 6, 7, 8 und 9, § 44b, § 44c Abs. 1, § 52 Abs. 3 Z 1 lit. a, § 52a Abs. 4 Z 1, § 54, § 56 Abs. 1, § 58c Abs. 1, § 61 Abs. 1, § 71 Abs. 1 und 2, § 72 Abs. 1 und 2, § 73 Abs. 2, § 74 Abs. 2 und § 95 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2000 treten mit 1. Jänner 2000 in Kraft.
 (28) In der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 treten in Kraft:
-- 1. § 83 (der vor dem 1. Jänner 1999 die Bezeichnung “§ 72a” führte) Abs. 3 mit 1. September 1998,
+- 1. § 83 (der vor dem 1. Jänner 1999 die Bezeichnung „§ 72a“ führte) Abs. 3 mit 1. September 1998,
 - 2. die Überschrift zu § 22, § 22 Abs. 6, die §§ 54e und 56e samt Überschriften, die Neubezeichnung des bisherigen § 54e als § 54f und § 78 samt Überschrift mit 1. Jänner 1999,
 - 3. die Anlage zu § 26 Abs. 2a Z 3 und (Anm.: § 26) Abs. 6 Z 2 mit 1. August 1999,
 - 4. § 89 samt Überschrift mit 1. Jänner 2000,
@@ -3757,6 +3757,10 @@ wenn die Auflösung des Dienstverhältnisses spätestens bis zum 31. Mai 2012 wi
 - 1. Die Änderungen des Inhaltsverzeichnisses, § 15 Abs. 2 Z 1, § 15 Abs. 3, § 26 Abs. 2 Z 5a, 6 und 8, Abs. 2a Z 1a und Abschnitt II (ausgenommen § 39, § 39a, § 46a Abs. 1 Z 1 und Abs. 8), die Neubezeichnung der bisherigen §§ 37 bis 48, § 48a Abs. 1, § 48b Abs. 2, § 48c zweiter Satz, § 50 Abs. 2 Z 2, § 84 Abs. 1 Z 2, die Überschrift zu § 90, § 90 Abs. 1 erster Satz, die Neubezeichnung der bisherigen §§ 90 bis 92a und des bisherigen § 92c, § 90g, § 90i Abs. 1 und 3, § 90j Abs. 2, § 90k Abs. 2, § 90l Abs. 1, § 90m Abs. 1, 1a und 2, § 90p Abs. 5, § 91a Abs. 8 § 91l Abs. 4, die Bezeichnung „Anlage 1“ zu § 26 Abs. 2a Z 6, die Anlage 2 zu § 38 und die Anlage 3 zu § 40a mit 1. September 2015,
 - 2. § 39, § 39a, § 46a Abs. 1 Z 1 und Abs. 8 und § 90e Abs. 4 Z 3 mit 1. September 2019.
 Der bisherige § 92b tritt mit 1. September 2015 außer Kraft. Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältnis als Vertragslehrperson des Bundes aufgenommen werden, haben, wenn ihr Dienstverhältnis auf unbestimmte Zeit eingegangen worden ist, das Recht auf Festlegung im Sinne des § 37 Abs. 2 erster Satz; diese Festlegung wird mit 1. September 2015 wirksam. Die Nichterfüllung der Voraussetzungen gemäß § 38 Abs. 2 Z 2 steht bis zum Ablauf des 31. August 2029 einer Einreihung in die Entlohnungsgruppe pd nicht entgegen, wenn die Vertragslehrperson sich verpflichtet, das Masterstudium innerhalb von fünf Jahren berufsbegleitend zu absolvieren.
+(68) In der Fassung des Bundesgesetzes BGBl. I Nr. 8/2014 treten in Kraft:
+- 1. § 11 Abs. 1, § 14 Abs. 1, § 22 Abs. 2, § 41 Abs. 1, § 44, § 44a, § 44b, § 44c Abs. 1, § 48o Abs. 3 und 5, § 48p Abs. 2, § 49q Abs. 1 und 1a, § 49v Abs. 1, § 54, § 54e Abs. 1, § 56, § 56e Abs. 1, § 61 Abs. 1, § 71 Abs. 1 und 2, § 72 Abs. 1 und 2, § 73 Abs. 2, § 74 Abs. 2 und § 95 Abs. 1 und 1a mit 1. März 2014,
+- 2. § 46 Abs. 1, § 46a Abs. 9 bis 11, § 46b Abs. 3, § 46c Abs. 2, § 46e Abs. 2, § 47 Abs. 4, § 47a und § 47b mit 1. September 2015,
+- 3. § 46a Abs. 8 mit 1. September 2019.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
