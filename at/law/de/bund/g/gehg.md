@@ -5254,7 +5254,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40159171","since":"2014-01-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+<!-- {"label":"§ 175","id":"NOR40161043","since":"2014-02-18","amended_by":"BGBl. I Nr. 8/2014"} -->
 
 **Inkrafttreten**
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -5423,7 +5423,7 @@ des Bundesgesetzes BGBl. Nr. 375/1996 mit 1. Jänner 1997,
 - 10. § 59b Abs. 6 in der Fassung des Art. II Z 25b, § 59e, § 71a Abs. 2, § 113c und die Aufhebung des § 64b samt Überschrift, des § 71 Abs. 3 und des § 71a Abs. 3 mit 1. Jänner 2003.
 § 112g tritt mit Ablauf des 31. März 2005 außer Kraft.
 (30) In der Fassung des Bundesgesetzes BGBl. I Nr. 6/1999 treten in Kraft:
-- 1. der zweite und dritte Satz des § 24a Abs. 7, der in der Zeit vor dem 1. Juli 1998 die Absatzbezeichnung „(5)” führte, mit 1. April 1997,
+- 1. der zweite und dritte Satz des § 24a Abs. 7, der in der Zeit vor dem 1. Juli 1998 die Absatzbezeichnung „(5)“ führte, mit 1. April 1997,
 - 2. § 63a samt Überschrift mit 1. September 1998,
 - 3. § 40a Abs. 1, § 61 Abs. 5, die §§ 82a und 82b samt Überschriften, § 93 Abs. 10 und 11, die §§ 144a und 144b samt Überschriften und § 150 mit 1. Jänner 1999,
 - 4. § 63b samt Überschrift mit 1. April 1999.
@@ -5433,7 +5433,7 @@ Die Aufhebung des § 48 Abs. 5 letzter Satz tritt mit 1. März 1998 in Kraft.
 - 1. § 12 Abs. 1, Abs. 2 Z 1 und 4 lit. d bis f und Abs. 3, 4, 6 und 7 sowie § 113 Abs. 9 mit 17. Juni 1998,
 - 2. § 24a Abs. 4, § 112c Abs. 4, § 112f Abs. 1 und 2 und § 112h mit 1. Juli 1998,
 - 3. § 53a Abs. 1 und 4 mit 1. Oktober 1998,
-- 4. § 36a Abs. 1 Z 1 und Abs. 2, § 82a Abs. 2 Z 2, § 82b Abs. 4 Z 1, § 111 Abs. 2 Z 2 und 3, § 113a Abs. 6 bis 8, § 113b Abs. 1 Z 4 in der Fassung des Art. II Z 51 des in der Einleitung angeführten Bundesgesetzes, § 113b Abs. 1 Z 5, § 113e samt Überschrift, § 124 Abs. 2 Z 2 und 3 und § 156d Abs. 1, der für die Zeit ab 1. September 1999 die Bezeichnung „§ 160 Abs. 1” erhält, mit 1. Jänner 1999,
+- 4. § 36a Abs. 1 Z 1 und Abs. 2, § 82a Abs. 2 Z 2, § 82b Abs. 4 Z 1, § 111 Abs. 2 Z 2 und 3, § 113a Abs. 6 bis 8, § 113b Abs. 1 Z 4 in der Fassung des Art. II Z 51 des in der Einleitung angeführten Bundesgesetzes, § 113b Abs. 1 Z 5, § 113e samt Überschrift, § 124 Abs. 2 Z 2 und 3 und § 156d Abs. 1, der für die Zeit ab 1. September 1999 die Bezeichnung „§ 160 Abs. 1“ erhält, mit 1. Jänner 1999,
 - 5. § 4, § 6 Abs. 4 und 5, § 7 Abs. 1, § 12 Abs. 2a bis 2c und 5, die Anlage zu § 12 Abs. 2a Z 2, § 39 Abs. 1, § 80 Abs. 1, § 83 Abs. 2, § 97 Abs. 1, § 112a Abs. 3, § 128 und § 142 Abs. 1 mit 1. August 1999,
 - 6. § 2 Z 5, § 12b Abs. 3 Z 3, § 64, die Überschrift zu Abschnitt VI, die §§ 65 bis 67 samt Überschriften, § 71 samt Überschrift, § 113b Abs. 1 Z 4 in der Fassung des Art. II Z 17 des in der Einleitung angeführten Bundesgesetzes, die Bezeichnungsänderungen der bisherigen §§ 156a bis 162, § 163, Unterabschnitt H des Abschnittes XI und § 171 Abs. 1 und 2 mit 1. September 1999,
 - 7. § 48 Abs. 1, 3, 4, 5, 7, 11 und 12, § 48a Abs. 5, § 49 Abs. 2, § 50 Abs. 2 und 4, § 50a Abs. 1, § 51a samt Überschrift, § 53 Abs. 1 und 6, § 58 Abs. 1 und § 59 Abs. 2 mit 1. Oktober 1999,
@@ -5625,6 +5625,10 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 - 5. § 116e Abs. 2 mit 1. September 2013,
 - 6. § 12e Abs. 1 Z 1, § 15a Abs. 1 Z 1, § 22 Abs. 3 Z 1, § 22 Abs. 6 zweiter Satz, § 40a Abs. 1 Z 3, § 40b Abs. 5 Z 1, § 40c Abs. 4 Z 1, § 50a Abs. 4 Z 3, § 53b Abs. 4 Z 1, § 61 Abs. 12, § 83 Abs. 2 Z 1, § 112 Abs. 4 Z 1, § 113i und § 175 Abs. 50 mit 1. Jänner 2014.
 (76) § 63 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013 tritt mit 1. September 2019 in Kraft.
+(77) In der Fassung des Bundesgesetzes BGBl. I Nr. 8/2014 treten in Kraft:
+- 1. § 28 Abs. 1 und 3, § 30 Abs. 1, § 31 Abs. 2, § 40a Abs. 1, § 40b Abs. 2, § 40c Abs. 1, § 48 Abs. 1, § 48a Abs. 1, § 50 Abs. 4, § 52 Abs. 1, § 53b Abs. 1, § 54c Abs. 1 und 3, § 54d Abs. 2, § 55 Abs. 1, § 57 Abs. 2, § 58 Abs. 4 und 6, § 59 Abs. 2, § 59a Abs. 1 bis 3 und 5a, § 59b, § 60 Abs. 1, 3 und 4, § 60a Abs. 2, § 61 Abs. 8, § 61a Abs. 1, § 61b Abs. 1, § 61c Abs. 1, § 61d Abs. 1, § 61e Abs. 1 und 2, § 62 Abs. 2, § 63b Abs. 4 und 8, § 65 Abs. 1, § 72 Abs. 1, § 74 Abs. 1, § 74a Abs. 1, § 81 Abs. 2, § 83 Abs. 1, § 85 Abs. 1, § 87 Abs. 2, § 89 Abs. 1, § 91 Abs. 1, § 98 Abs. 2, § 101 Abs. 2, § 101a Abs. 5, § 109 Abs. 1, § 111 Abs. 2, § 112 Abs. 1, § 114 Abs. 2 und 3, § 115 Abs. 1, § 117a Abs. 2, § 117c Abs. 1 und 3, § 118 Abs. 3, 4 und 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131 Abs. 1 und 2, § 140 Abs. 1 und 3, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2 und § 165 Abs. 1, 3 und 4 mit 1. März 2014,
+- 2. § 170a samt Überschrift mit 1. März 2015,
+- 3. § 63 Abs. 2 mit 1. September 2019.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
