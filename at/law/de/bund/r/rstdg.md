@@ -2664,7 +2664,7 @@ Es beträgt:
 (4) Die Richterin oder der Richter hat ihrer oder seiner Dienststelle ihren oder seinen jeweiligen Wohnsitz bekannt zu geben. Falls sich die Richterin oder der Richter länger als drei Tage außerhalb ihres oder seines Wohnsitzes aufhält, hat sie oder er ihrer oder seiner Dienststelle nach Möglichkeit die Anschrift bekannt zu geben, unter der ihr oder ihm eine amtliche Verständigung zukommen kann.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40159759","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 212","id":"NOR40161107","since":"2014-02-18","amended_by":"BGBl. I Nr. 8/2014"} -->
 
 **6. Teil**
 **Inkrafttreten und Vollziehung**
@@ -2814,6 +2814,9 @@ anzuwenden und
 - 3. Artikel IIa Abs. 2, Art. III Abs. 2, Art. IV Abs. 4, § 63 Abs. 3, § 64b Abs. 3, § 65a Abs. 1, § 72 Abs. 3, § 75b Abs. 1, 1a, 2 und 3, § 75e Abs. 1, § 76a samt Überschrift, § 76b Abs. 1 Z 1, § 76c Abs. 1, § 76d Abs. 1 Z 1, § 76e samt Überschrift, §§ 76f bis 76h, § 77 Abs. 7, § 94 Abs. 1, § 100a samt Überschrift, § 152 lit. a, § 166k samt Überschrift, § 206, § 207 Abs. 3 erster Satz, § 208 Abs. 1, § 210 Abs. 1und § 212a Abs. 4 mit 1. Jänner 2014,
 - 4. § 208 Abs. 1 und § 210 Abs. 1 mit 1. Februar 2014.
 § 76b Abs. 2 tritt mit 1. Jänner 2014 außer Kraft.
+(62) „(77) In der Fassung des Bundesgesetzes BGBl. I Nr. 8/2014 treten in Kraft:
+- 1. § 212a Abs. 5 mit 1. Jänner 2014,
+- 2. § 66 Abs. 1, § 67, § 68, § 168 Abs. 2, § 168a Abs. 2, § 169a, § 170 Abs. 1, § 190 Abs. 1. § 192, § 197 Abs. 2, § 198, § 200 Abs. 1 und § 210 mit 1. März 2014.
 
 ## § 212a
 <!-- {"label":"§ 212a","id":"NOR40161108","since":"2014-01-01","amended_by":"BGBl. I Nr. 8/2014"} -->
