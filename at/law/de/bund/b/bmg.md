@@ -206,7 +206,7 @@ language_status: "official"
 (3) § 9 in der Fassung des Bundesgesetzes BGBl. Nr. 550/1994 tritt mit 1. Jänner 1995 in Kraft.
 
 ## § 17b
-<!-- {"label":"§ 17b","id":"NOR40153331","since":"2013-07-12","amended_by":"BGBl. I Nr. 122/2013"} -->
+<!-- {"label":"§ 17b","id":"NOR40161091","since":"2014-02-18","amended_by":"BGBl. I Nr. 11/2014"} -->
 
 § 17b. (1) § 1 Abs. 1, §§ 16 und 16a, § 17b Abs. 3 sowie im Teil 2 der Anlage zu § 2 der sechste und siebente Tatbestand in Z 1 und die Z 13 im Abschnitt A, die Anfügung der Tatbestände im Abschnitt B, die Z 9, die Ersetzung eines Begriffes in Z 17 und die Z 25 im Abschnitt C, die Überschrift, der Entfall der Z 6 und die Neubezeichnung der bisherigen Z 7 im Abschnitt F, Abschnitt H, die Neubezeichnungen der bisherigen Abschnitte H bis J, die Neubezeichnung des bisherigen Abschnittes K einschließlich der Überschrift und der Entfall der Z 3 bis 7 und Z 9 bis 12, die Neubezeichnung des bisherigen Abschnittes L einschließlich der Überschrift und der Z 2 dieses Abschnittes, die Neubezeichnung des bisherigen Abschnittes M, die Z 10 sowie die Neubezeichnung des bisherigen Abschnittes N einschließlich der Überschrift, der Anfügung in Z 2 und Z 3 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 treten mit 1. Jänner 1995 in Kraft.
 (2) Bescheide und Dienstgebererklärungen auf Grund des § 16 Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 können bereits ab seiner Kundmachung erlassen oder abgegeben werden, sie dürfen jedoch frühestens mit 1. Jänner 1995 in Kraft gesetzt werden.
@@ -276,6 +276,14 @@ language_status: "official"
 - 3. die neue Paragraphenbezeichnung des § 16a (§ 17 neu), die Überschriften zur Anlage zu § 2, zu den Teilen 1 und 2 dieser Anlage und zu den Abschnitten A bis M dieser Teile, Abschnitt A Z 3 des Teiles 2 der Anlage zu § 2 und Abschnitt D Z 2a des Teiles 2 der Anlage zu § 2 mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes; gleichzeitig tritt § 17 außer Kraft.
 (24) Mit 1. Jänner 2014 werden jene Bediensteten des Bundesvergabeamtes, die nicht rechtsprechende Aufgaben zu besorgen haben, in das Bundeskanzleramt übernommen. Auf Verlangen eines betroffenen Bediensteten stellt der Bundesminister für Wirtschaft, Familie und Jugend fest, ob der Bedienstete mit Ablauf des 31. Dezember 2013 solche Aufgaben des Bundesvergabeamtes zu besorgen hatte. Den in das Bundeskanzleramt übernommenen Bediensteten ist, sofern nicht wichtige dienstliche Interessen entgegenstehen, eine Verwendung im Aufgabenbereich des Bundesverwaltungsgerichtes zuzuweisen, die der bisherigen Verwendung des Bediensteten zumindest gleichwertig ist.
 (25) Abschnitt A Z 3 des Teiles 2 der Anlage zu § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2013 tritt mit Ablauf des 28. Februar 2013 in Kraft.
+(26) Für das Inkrafttreten durch die Bundesministeriengesetz-Novelle 2014, BGBl. I Nr. 11/2014, neu gefasster oder eingefügter Bestimmungen, für das Außerkrafttreten durch dasselbe Bundesgesetz aufgehobener Teile dieses Bundesgesetzes sowie für den Übergang zur neuen Rechtslage gelten §§ 16 und 17 sowie die folgenden Bestimmungen:
+- 1. § 1 Abs. 1, § 15, die Überschriften vor § 16, § 17, § 17a und § 18, Teil 1 Z 2 der Anlage zu § 2, Abschnitt A Z 1, 5 bis 7 und 13 bis 21, Abschnitt B, Abschnitt C Z 10, Abschnitt D (neu) und E (neu), die Bezeichnungen der Abschnitte F bis M (bisher D bis I, K und L), Abschnitt F (neu) Z 2, 9a und 9b, Abschnitt H (neu) Z 1, Abschnitt I (neu) Z 7, Abschnitt K (neu) Z 7 und 16, die Überschrift des Abschnittes M (bisher L), Abschnitt L (neu) Z 13 sowie Abschnitt M (neu) Z 5, 15 bis 17, 19, 23 und 34 (neu) bis 36 (neu) des Teiles 2 der Anlage zu § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2014 treten mit 1. März 2014 in Kraft. Zugleich treten Abschnitt J, Abschnitt L Z 34 bis 41 und die Überschrift des Abschnitts M des Teiles 2 der Anlage zu § 2 in der bisherigen Fassung außer Kraft.
+- 2. § 16 Z 6 ist bezüglich
+  - a) der aus dem Bundeskanzleramt in das Bundesministerium für Bildung und Frauen,
+  - b) der aus dem Bundesministerium für Inneres in das Bundesministerium für Europa, Integration und Äußeres,
+  - c) der aus dem Bundesministerium für Unterricht, Kunst und Kultur in das Bundeskanzleramt sowie
+  - d) der aus dem Bundesministerium für Wirtschaft, Familie und Jugend in das Bundesministerium für Familien und Jugend
+übernommenen Bediensteten anzuwenden.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12011688","since":"1986-02-21"} -->
@@ -366,7 +374,7 @@ Auf Grund der nach diesem Bundesgesetz eintretenden Änderungen im Wirkungsberei
 (Anm.: Abs. 3 Vollziehungsklausel der Novelle BGBl. Nr. 78/1987)
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40153332","since":"2013-03-01","amended_by":"BGBl. I Nr. 122/2013"} -->
+<!-- {"label":"Anl. 1","id":"NOR40161147","since":"2014-02-18","amended_by":"BGBl. I Nr. 11/2014"} -->
 
 **Anlage zu § 2**
 **Teil 1**
@@ -810,8 +818,8 @@ Angelegenheiten der Kernenergie.
 Verwaltung der Anteilsrechte des Bundes an den Unternehmungen im Sinne des Bundesverfassungsgesetzes, mit dem die Eigentumsverhältnisse an den Unternehmen der österreichischen Elektrizitätswirtschaft geregelt werden, BGBl. I Nr. 143/1998 Art. 2.
 - 14. Wahrnehmung handels- und wirtschaftspolitischer Angelegenheiten gegenüber dem Ausland einschließlich Exportcluster sowie die Vorbereitung und Verhandlung von Staatsverträgen auf diesem Gebiet, soweit es sich nicht um Angelegenheiten der wirtschaftlichen Integration, um Angelegenheiten des Europarates und der OECD sowie der Vereinten Nationen einschließlich UNCTAD und ECE handelt.
 - 15. Unbeschadet Art. 65 Abs. 1 B-VG Vertretung der Republik Österreich in den in den Z 14 genannten Angelegenheiten gegenüber ausländischen Staaten und anderen Völkerrechtssubjekten einschließlich zwischenstaatlicher Organisationen mit Ausnahme der Europäischen Union und der Europäischen Gemeinschaften, des Europarates und der OECD sowie der Vereinten Nationen einschließlich UNCTAD und ECE.
-- 16. Angelegenheiten der österreichischen Vertretungsbehörde bei der WTO, wobei jedoch mit dieser im Wege des Bundesministeriums für europäische und internationale Angelegenheiten zu verkehren ist.
-- 17. Verkehr auch mit anderen österreichischen Vertretungsbehörden als der in Z 16 genannten im Ausland in Angelegenheiten der Z 14 im Wege des Bundesministeriums für europäische und internationale Angelegenheiten.
+- 16. Angelegenheiten der österreichischen Vertretungsbehörde bei der WTO, wobei jedoch mit dieser im Wege des Bundesministeriums für Europa, Integration und Äußeres zu verkehren ist.
+- 17. Verkehr auch mit anderen österreichischen Vertretungsbehörden als der in Z 16 genannten im Ausland in Angelegenheiten der Z 14 im Wege des Bundesministeriums für Europa, Integration und Äußeres.
 (Anm.: Z 18 und 19 aufgehoben durch BGBl. I Nr. 17/2003)
 - 20. Angelegenheiten der wirtschaftlichen Landesverteidigung einschließlich der Koordination der wirtschaftlichen Landesverteidigung.
 - 21. Verwaltung aller Bauten und Liegenschaften des Bundes einschließlich der von Bundeseinrichtungen genutzten Liegenschaften, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
