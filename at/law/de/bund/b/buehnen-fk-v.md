@@ -163,7 +163,7 @@ angeführten Ausbildungsinhalten entspricht, nachdem diese Person über die nich
 (2) Der Nachweis der Fachkenntnisse im Sinne dieser Verordnung wird weiters durch das Lehrabschlusszeugnis im Lehrberuf Veranstaltungstechnik erbracht.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40153533","since":"2013-07-16","amended_by":"BGBl. II Nr. 210/2013"} -->
+<!-- {"label":"§ 10","id":"NOR40161247","since":"2014-02-19","amended_by":"BGBl. II Nr. 26/2014"} -->
 
 **Übergangs- und Schlussbestimmungen**
 § 10. (1) § 1 Abs. 3, 6 und 7 tritt mit 1. Jänner 2004 in Kraft, die übrigen Bestimmungen treten mit dem auf die Kundmachung folgenden Monatsersten in Kraft.
@@ -174,3 +174,4 @@ angeführten Ausbildungsinhalten entspricht, nachdem diese Person über die nich
 (6) § 1 Abs. 7 und § 6, jeweils in der Fassung BGBl. II Nr. 13/2007, treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
 (7) § 6 Abs. 7 in der Fassung BGBl. II Nr. 215/2012 tritt mit 1. Juli 2012 in Kraft.
 (8) Die § 4 Abs. 6, § 5 Abs. 1, § 6 Abs. 4 und § 7 jeweils in der Fassung BGBl. II Nr. 210/2013 treten mit dem der Kundmachung folgenden Monatsersten in Kraft. § 6 Abs. 7 in der Fassung BGBl. II Nr. 210/2013 tritt mit Ablauf des 31. Dezember 2013 außer Kraft.
+(8) § 4 Abs. 4 und § 8 Abs. 5 in der Fassung BGBl. II Nr. 26/2014, treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
