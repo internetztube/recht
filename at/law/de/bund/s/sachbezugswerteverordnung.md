@@ -68,11 +68,11 @@ und
   - - die Beleuchtung mit 10%.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40059780","since":"2004-12-10","amended_by":"BGBl. II Nr. 467/2004"} -->
+<!-- {"label":"§ 4","id":"NOR40161221","since":"2014-02-20","amended_by":"BGBl. II Nr. 29/2014"} -->
 
 **Privatnutzung des arbeitgebereigenen Kraftfahrzeuges**
-§ 4. (1) Besteht für den Arbeitnehmer die Möglichkeit, ein arbeitgebereigenes Kraftfahrzeug für nicht beruflich veranlasste Fahrten einschließlich Fahrten zwischen Wohnung und Arbeitsstätte zu benützen, dann ist ein Sachbezug von 1,5% der tatsächlichen Anschaffungskosten des Kraftfahrzeuges (einschließlich Umsatzsteuer und Normverbrauchsabgabe), maximal 600 Euro monatlich, anzusetzen. Die Anschaffungskosten umfassen auch Kosten für Sonderausstattungen. Selbständig bewertbare Sonderausstattungen gehören nicht zu den Anschaffungskosten.
-(2) Beträgt die monatliche Fahrtstrecke für Fahrten im Sinne des Abs. 1 im Jahr nachweislich nicht mehr als 500 km, ist ein Sachbezugswert im halben Betrag (0,75% der tatsächlichen Anschaffungskosten, maximal 300 Euro monatlich) anzusetzen. Unterschiedliche Fahrtstrecken in den einzelnen Lohnzahlungszeiträumen sind unbeachtlich.
+§ 4. (1) Besteht für den Arbeitnehmer die Möglichkeit, ein arbeitgebereigenes Kraftfahrzeug für nicht beruflich veranlasste Fahrten einschließlich Fahrten zwischen Wohnung und Arbeitsstätte zu benützen, dann ist ein Sachbezug von 1,5% der tatsächlichen Anschaffungskosten des Kraftfahrzeuges (einschließlich Umsatzsteuer und Normverbrauchsabgabe), maximal 720 Euro monatlich, anzusetzen. Die Anschaffungskosten umfassen auch Kosten für Sonderausstattungen. Selbständig bewertbare Sonderausstattungen gehören nicht zu den Anschaffungskosten.
+(2) Beträgt die monatliche Fahrtstrecke für Fahrten im Sinne des Abs. 1 im Jahr nachweislich nicht mehr als 500 km, ist ein Sachbezugswert im halben Betrag (0,75% der tatsächlichen Anschaffungskosten, maximal 360 Euro monatlich) anzusetzen. Unterschiedliche Fahrtstrecken in den einzelnen Lohnzahlungszeiträumen sind unbeachtlich.
 (3) Ergibt sich bei Ansatz von 0,50 Euro (Fahrzeugbenützung ohne Chauffeur) bzw. 0,72 Euro (Fahrzeugbenützung mit Chauffeur) pro Kilometer Fahrtstrecke im Sinne des Abs. 1 ein um mehr als 50% geringerer Sachbezugswert als nach Abs. 2, ist der geringere Sachbezugswert anzusetzen. Voraussetzung ist, dass sämtliche Fahrten lückenlos in einem Fahrtenbuch aufgezeichnet werden.
 (4) Bei Gebrauchtfahrzeugen ist für die Sachbezugsbewertung der Listenpreis im Zeitpunkt der erstmaligen Zulassung des Fahrzeuges maßgebend. Sonderausstattungen bleiben dabei unberücksichtigt. Anstelle dieses Betrages können die nachgewiesenen tatsächlichen Anschaffungskosten (einschließlich allfälliger Sonderausstattungen und Rabatte) im Sinne des Abs. 1 des ersten Erwerbes des Kraftfahrzeuges zu Grunde gelegt werden.
 (5) Bei geleasten Kraftfahrzeugen ist der Sachbezugswert von jenen Anschaffungskosten im Sinne des Abs. 1 zu berechnen, die der Berechnung der Leasingrate zu Grunde gelegt wurden.
@@ -143,18 +143,21 @@ Unentgeltlich oder verbilligt bereitgestellte landwirtschaftliche Maschinen und 
 § 7. Der Wert von an Mitarbeiter kostenlos oder verbilligt abgegebenen Optionen, die Wirtschaftsgüter darstellen, zum Erwerb von Beteiligungen (zB Aktien) ist mit dem gemeinen Wert der Option anzusetzen. Bei Optionen, die an einer Börse notieren, entspricht der gemeine Wert dem Börsenkurs am Tag des Überganges der Verfügungsmacht (der Einräumung der Option). Notiert die Option nicht an der Börse, ist der Wert der Option unter Berücksichtigung des inneren Wertes und des Zeitwertes zu ermitteln. Der innere Wert der Option ergibt sich aus der Differenz des gemeinen Wertes der Beteiligung (bei börsenotierten Wertpapieren der Börsenkurs) zum Zeitpunkt der Einräumung der Option und des (niedrigeren) Ausübungspreises. Bei einem über dem Tageskurs liegenden Ausübungspreis ergibt sich ein negativer innerer Wert. Der Zeitwert der Option ist in Höhe eines Prozentsatzes pro Kalendermonat der Laufzeit der Option vom gemeinen Wert der Beteiligung (bei börsenotierten Wertpapieren der Börsenkurs) zum Zeitpunkt der Einräumung der Option anzusetzen. Dieser Prozentsatz berücksichtigt den nicht erforderlichen Kapitaleinsatz für das Halten der Beteiligung sowie den Ausschluss eines Kursrisikos unter Abzug einer allfälligen Dividendenzahlung während der Laufzeit der Option. Für die ersten zwölf Monate der Laufzeit beträgt der Prozentsatz 1,4% pro Kalendermonat, für die restliche Laufzeit 1% pro Kalendermonat. Der gemeine Wert ergibt sich aus der Summe des inneren Wertes und des Zeitwertes, wobei durch einen negativen inneren Wert der Zeitwert maximal auf ein Drittel reduziert werden kann.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40143882","since":"2012-12-01","amended_by":"BGBl. II Nr. 396/2012"} -->
+<!-- {"label":"§ 8","id":"NOR40161222","since":"2014-02-20","amended_by":"BGBl. II Nr. 29/2014"} -->
 
 § 8. (1) Die Verordnung ist erstmals für Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 2001 enden. § 5 Abs. 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 582/2003 ist erstmals für Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 2003 enden. § 4 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 467/2004 sowie § 4 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 467/2004 ist anzuwenden, wenn
-- - die Einkommensteuer veranlagt wird, erstmals bei der Veranlagung für das Kalenderjahr 2005,
-- - die Einkommensteuer (Lohnsteuer) durch Abzug eingehoben wird, erstmals für Lohnzahlungszeiträume, die nach dem 31. Dezember 2004 enden.
+- – die Einkommensteuer veranlagt wird, erstmals bei der Veranlagung für das Kalenderjahr 2005,
+- – die Einkommensteuer (Lohnsteuer) durch Abzug eingehoben wird, erstmals für Lohnzahlungszeiträume, die nach dem 31. Dezember 2004 enden.
 (2) § 2 in der Fassung der Verordnung BGBl. II Nr. 468/2008 ist erstmals für Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 2008 enden. War vom Arbeitgeber für den Lohnzahlungszeitraum Dezember 2008 ein Sachbezugswert gemäß § 2 der Verordnung in der Fassung BGBl. II Nr. 416/2001 anzusetzen und ist der Sachbezugswert gemäß § 2 der Verordnung in der Fassung BGBl. II Nr. 468/2008 höher als der Sachbezugswert für Dezember 2008, ist für die Kalenderjahre 2009, 2010 und 2011 jeweils der Differenzbetrag zwischen dem Sachbezugswert gemäß § 2 der Verordnung in der Fassung BGBl. II Nr. 468/2008 und dem Sachbezugswert gemäß § 2 der Verordnung in der Fassung BGBl. II Nr. 416/2001 zu ermitteln. Der sich gemäß § 2 Abs. 1 bis 4 ergebende Sachbezugswert vermindert sich
-- - für Lohnzahlungszeiträume des Jahres 2009 um 75% des Differenzbetrages,
-- - für Lohnzahlungszeiträume des Jahres 2010 um 50% des Differenzbetrages und
-- - für Lohnzahlungszeiträume des Jahres 2011 um 25% des Differenzbetrages.
+- – für Lohnzahlungszeiträume des Jahres 2009 um 75% des Differenzbetrages,
+- – für Lohnzahlungszeiträume des Jahres 2010 um 50% des Differenzbetrages und
+- – für Lohnzahlungszeiträume des Jahres 2011 um 25% des Differenzbetrages.
 (3) § 2 Abs. 7a in der Fassung der Verordnung BGBl. II Nr. 366/2012 ist anzuwenden, wenn
-- - die Einkommensteuer veranlagt wird, erstmals bei der Veranlagung für das Jahr 2013,
-- - die Einkommensteuer (Lohnsteuer) durch Abzug eingehoben wird, erstmals für Lohnzahlungszeiträume, die nach dem 31. Dezember 2012 enden.
+- – die Einkommensteuer veranlagt wird, erstmals bei der Veranlagung für das Jahr 2013,
+- – die Einkommensteuer (Lohnsteuer) durch Abzug eingehoben wird, erstmals für Lohnzahlungszeiträume, die nach dem 31. Dezember 2012 enden.
 (4) § 5 in der Fassung der Verordnung BGBl. II Nr. 396/2012 ist anzuwenden, wenn
 - 1. die Einkommensteuer veranlagt wird, erstmals bei der Veranlagung für das Jahr 2013,
 - 2. die Einkommensteuer (Lohnsteuer) durch Abzug eingehoben wird, erstmals für Lohnzahlungszeiträume, die nach dem 31. Dezember 2012 enden.
+(5) § 4 Abs. 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 29/2014 sind anzuwenden, wenn
+- 1. die Einkommensteuer veranlagt wird, erstmals bei der Veranlagung für das Kalenderjahr 2014 für Zeiträume, die nach dem 28. Februar 2014 enden.
+- 2. die Einkommensteuer (Lohnsteuer) durch Abzug eingehoben wird, erstmals für Lohnzahlungszeiträume die nach dem 28. Februar 2014 enden.
