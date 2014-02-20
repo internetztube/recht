@@ -610,7 +610,7 @@ dies gilt auch für Schüler, deren Hauptwohnsitz in einem anderen Bundesland li
 Wenn ein gesetzlicher Schulerhalter oder eine zur Leistung von Schulerhaltungsbeiträgen verpflichtete Gebietskörperschaft den gesetzlichen Verpflichtungen nicht nachkommt, ist nach den Bestimmungen der Gemeindeordnung sowie des Eisenstädter und Ruster Stadtrechtes vorzugehen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"LBG40014526","since":"2013-07-06","amended_by":"LGBl. Nr. 35/2013"} -->
+<!-- {"label":"§ 47","id":"LBG40016004","since":"2014-02-20","amended_by":"LGBl. Nr. 2/2014"} -->
 
 **§ 47**
 **Auflassung**
@@ -618,8 +618,8 @@ Wenn ein gesetzlicher Schulerhalter oder eine zur Leistung von Schulerhaltungsbe
 (2) Die Landesregierung hat nach Anhörung des Landesschulrates (Kollegium) die Auflassung einer öffentlichen Pflichtschule sowie die Aufhebung der Bestimmung einer öffentlichen Schule als ganztägige Schulform von Amts wegen anzuordnen, wenn die Voraussetzungen für deren Bestand nicht mehr gegeben sind. Abs. 1 zweiter Satz ist anzuwenden.
 (3) Die Landesregierung hat die Auflassung von Volksschulen mit weniger als 10 Schülerinnen und Schülern zu verfügen. Ausgenommen hievon sind die Volksschulen nach § 11 Abs. 4. Sofern eine Gemeinde nur mehr über einen Volksschulstandort verfügt, ist auf Antrag des Schulerhalters von der Auflassung dieser Volksschule abzusehen.
 (4) Die Landesregierung hat ab dem Schuljahr 2016/2017 die Auflassung einer Neuen Mittelschule zu verfügen, wenn die Zahl der Schülerinnen und Schüler im vorangegangenen Unterrichtsjahr die Zahl 80 unterschritten hat. Ausgenommen hievon sind die Neuen Mittelschulen nach § 17b Abs. 3. Wird in einem Verfahren hinsichtlich der Auflassung einer Neuen Mittelschule vom Schulerhalter der aufzulassenden Schule die Errichtung von Expositurklassen beantragt, kann die Landesregierung bei Vorliegen der Voraussetzungen für die Errichtung von Expositurklassen (§ 17b Abs. 1 Z 2) und Zustimmung des Schulerhalters einer in zumutbarer örtlicher Entfernung gelegenen Neuen Mittelschule die Auflassung bei gleichzeitiger Bewilligung der Expositurklassen bewilligen.
-(5) Die Landesregierung hat ab dem Schuljahr 2016/2017 die Auflassung einer Sonderschule zu verfügen, wenn die Voraussetzungen des § 34 nicht mehr gegeben sind; jeder Bezirk hat jedoch über einen Sonderschulstandort zu verfügen.
-(6) Die Landesregierung hat ab dem Schuljahr 2016/2017 die Auflassung einer Polytechnischen Schule zu verfügen, wenn die Voraussetzungen des § 35 Abs. 1 nicht mehr gegeben sind; jeder Bezirk hat jedoch über einen Standort einer Polytechnischen Schule zu verfügen.
+(5) Die Landesregierung hat die Auflassung einer Sonderschule zu verfügen, wenn die Voraussetzungen des § 34 nicht mehr gegeben sind; jeder Bezirk hat jedoch über einen Sonderschulstandort zu verfügen.
+(6) Die Landesregierung hat die Auflassung einer Polytechnischen Schule zu verfügen, wenn die Voraussetzungen des § 35 Abs. 1 nicht mehr gegeben sind; jeder Bezirk hat jedoch über einen Standort einer Polytechnischen Schule zu verfügen.
 
 ## § 48
 <!-- {"label":"§ 48","id":"LBG40014527","since":"2012-09-01","amended_by":"LGBl. Nr. 35/2013"} -->
@@ -733,7 +733,7 @@ Die Landesregierung kann zur Erprobung von Schulzeitregelungen Schulversuche dur
 Die bestehenden Hauptschulen werden beginnend mit dem Schuljahr 2012/2013 nach Maßgabe des § 130a Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Gesetzes BGBl. I Nr. 36/2012, zu Neuen Mittelschulen weiterentwickelt. Dabei ist vom Fortbestand der bestehenden Schulen (Schulstandorte) auszugehen; jeweils bestehende Bewilligungen erstrecken sich fortan auf die Neue Mittelschule.
 
 ## § 58
-<!-- {"label":"§ 58","id":"LBG40015413","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 58","id":"LBG40016005","since":"2014-02-20","amended_by":"LGBl. Nr. 2/2014"} -->
 
 **§ 58**
 **Wirksamkeitsbeginn, Außerkrafttreten früherer Rechtsvorschriften**
@@ -752,6 +752,7 @@ hinsichtlich der 4. und 8. Schulstufe mit 1. September 1997,
 - 3. § 47 Abs. 2 bis 6 mit dem auf die Kundmachung folgenden Tag;
 - 4. § 38 Abs. 9, § 42 Abs. 4, 6, 7 und 8 sowie § 43 Abs. 1 und 3 mit 1. Jänner 2014.
 (7) § 44 in der Fassung des Gesetzes LGBl. Nr. 35/2013 tritt mit Ablauf des 31. Dezember 2013 außer Kraft.
+(8) Die Änderungen des § 47 Abs. 5 und 6 in der Fassung der Novelle LGBl. Nr. 2/2014 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40016090","since":"1999-09-28","amended_by":"LGBl. Nr. 46/1996"} -->
