@@ -75,14 +75,14 @@ Die Meldung gemäß der Anlage A3c hat ab dem ersten Meldestichtag des auf den B
 § 8. Die Vermögens- und Erfolgsausweise gemäß den Anlagen B1 und C1 sind unverzüglich nach Ablauf jeden Kalendervierteljahres, spätestens aber zwei Monate nach dem Meldestichtag zu übermitteln. Die Detailtabellen der Anlage C1 sind in den Quartalen eins bis drei zu übermitteln, im vierten Quartal nur die Detailtabelle 4B.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40135174","since":"2011-12-30","amended_by":"BGBl. II Nr. 463/2011"} -->
+<!-- {"label":"§ 9","id":"NOR40161212","since":"2014-02-20","amended_by":"BGBl. II Nr. 28/2014"} -->
 
 § 9. (1) Übergeordnete Kreditinstitute haben den Risikoausweis gemäß § 74 Abs. 1 BWG entsprechend folgender Anlagen zu gliedern:
 - 1. Anlage B3a bzw. C3a;
 - 2. Anlage B3b bzw. C3b, sofern kein Zinsrisiko vorliegt, ist eine Leermeldung zu erstatten;
 - 3. Anlage B3c bzw. C3c, sofern die Summe der Marktpreise aller Aktien im Konzern den Betrag von 10 Millionen Euro bzw. den entsprechenden Gegenwert in Euro erreicht. Die Meldung gemäß der Anlage B3c bzw. C3c hat ab dem ersten Meldestichtag des auf den Bilanzstichtag, an dem das Überschreiten festgestellt wurde, folgenden Geschäftsjahres zu erfolgen;
 - 4. Anlage B3d bzw. C3d, wobei übergeordnete Kreditinstitute, deren Auslandsaktiva (Aktivposten 1 unter der Bilanz) im geprüften nicht-konsolidierten Jahresabschluss des auf die Meldung vorangegangenen Geschäftsjahres 100 Millionen Euro übersteigen, die Positionen „bis 1 Jahr“, „über 1 bis 2 Jahre“, „über 2 Jahre“, „nicht zuzuordnen“ sowie „Aktiva der ausländischen Geschäftsstellen gegenüber dem Sitzland in Sitzlandwährung“ des Kapitels 1A. (Restlaufzeitenstatistik/Aktiva), die Position „Passiva der ausländischen Geschäftsstellen gegenüber dem Sitzland in Sitzlandwährung“ des Kapitels 1B. (Restlaufzeitenstatistik/Passiva) und Kapitel 2. (Länderrisikostatistik) ab dem ersten Meldestichtag des auf den Bilanzstichtag, an dem das Überschreiten festgestellt wurde, folgenden Geschäftsjahres auf konsolidierter Basis zu melden haben.
-(2) Die Konsolidierung für den Zweck der Meldungen nach Abs. 1 ist nach § 59 oder § 59a BWG vorzunehmen. In die Konsolidierung für den Zweck der Meldungen nach Abs. 1 Z 4 sind ausschließlich Tochterunternehmen (§ 2 Z 12 BWG), die inländische Kreditinstitute sind und deren Auslandsaktiva 5 vH ihrer Bilanzsumme und 100 Millionen Euro im geprüften Jahresabschluss des der Meldung vorangegangenen Geschäftsjahres übersteigen, sowie sämtliche Tochterunternehmen (§ 2 Z 12 BWG), die in einem Mitgliedstaat oder Drittland zugelassene Kreditinstitute im Sinne von Art. 4 Z 1 der Richtlinie 2006/48/EG sind, mit einzubeziehen.
+(2) Die Konsolidierung für den Zweck der Meldungen nach Abs. 1 ist nach § 59 oder § 59a BWG vorzunehmen. In die Konsolidierung für den Zweck der Meldungen nach Abs. 1 Z 4 sind ausschließlich Tochterunternehmen (Art. 4 Abs. 1 Nummer 16 der Verordnung (EU) Nr. 575/2013), die inländische Kreditinstitute sind und deren Auslandsaktiva 5 vH ihrer Bilanzsumme und 100 Millionen Euro im geprüften Jahresabschluss des der Meldung vorangegangenen Geschäftsjahres übersteigen, sowie sämtliche Tochterunternehmen (§ 2 Z 12 BWG), die in einem Mitgliedstaat oder Drittland zugelassene Kreditinstitute im Sinne von Art. 4 Abs. 1 Nummer 1 der Verordnung (EU) Nr. 575/2013 sind, mit einzubeziehen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40085474","since":"2007-01-01"} -->
@@ -144,7 +144,7 @@ hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiv
 (2) Eine Übermittlung der Meldungen an die FMA ist nur auf deren ausdrückliches Verlangen erforderlich.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40144440","since":"2012-12-11","amended_by":"BGBl. II Nr. 425/2012"} -->
+<!-- {"label":"§ 17","id":"NOR40161213","since":"2014-02-20","amended_by":"BGBl. II Nr. 28/2014"} -->
 
 **Übergangs- und Schlussbestimmungen**
 § 17. (1) Diese Verordnung tritt mit 1. Jänner 2007 in Kraft. § 5 Abs. 1 Z 1 sowie die §§ 7 bis 14, ausgenommen § 9 Abs. 1 Z 4 in Verbindung mit § 10, und § 13 Abs. 1 Z 3 sind erstmalig auf Meldungen zum Stichtag 31. März 2008 anzuwenden.
@@ -155,9 +155,10 @@ hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiv
 (6) § 5 Abs. 1 Z 4 und Abs. 2, § 9 Abs. 1 Z 4 sowie die Anlagen A1a, A3d, B3d und C3d in der Fassung der Verordnung BGBl. II Nr. 463/2011 sind erstmals auf Meldungen zum Meldestichtag 31. Dezember 2011 anzuwenden.
 (7) § 11a in der Fassung der Verordnung BGBl. II Nr. 218/2012 ist erstmals auf Meldungen zum Meldestichtag 30. Juni 2012 anzuwenden.
 (8) § 5 Abs. 1 Z 5, § 6, § 10a und § 11 sowie die Anlagen A3e, A3f, F3e und F3f in der Fassung der Verordnung BGBl. II Nr. 425/2012 treten mit 31. Dezember 2012 in Kraft.
+(9) § 9 Abs. 2 tritt mit dem der Kundmachung folgenden Tag in Kraft. Die Anlagen A1a, A2, A3d, B1, B3d, C1, C3d, D3d und E3d in der Fassung der Verordnung BGBl. II Nr. 28/2014 sind erstmals auf Meldungen zum Meldestichtag 31. März 2014 anzuwenden.
 
 ## Anl. 1/1a
-<!-- {"label":"Anl. 1/1a","id":"NOR40135176","since":"2011-12-30","amended_by":"BGBl. II Nr. 463/2011"} -->
+<!-- {"label":"Anl. 1/1a","id":"NOR40161215","since":"2014-02-20","amended_by":"BGBl. II Nr. 28/2014"} -->
 
 **Anlage A1a**
 **Vermögensausweis**
@@ -175,11 +176,11 @@ hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiv
 (Anm.: Anlage A1b als PDF dokumentiert)
 
 ## Anl. 1/2
-<!-- {"label":"Anl. 1/2","id":"NOR40116840","since":"2010-03-19","amended_by":"BGBl. II Nr. 88/2010"} -->
+<!-- {"label":"Anl. 1/2","id":"NOR40161214","since":"2014-02-20","amended_by":"BGBl. II Nr. 28/2014"} -->
 
 **Anlage A2**
 **Erfolgsausweis**
-**Unkonsolidiert**
+**unkonsolidiert**
 **gemäß § 3 Abs. 1 VERA-V**
 (Anm.: Anlage A2 als PDF dokumentiert)
 
@@ -211,7 +212,7 @@ hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiv
 (Anm.: Anlage A3c als PDF dokumentiert)
 
 ## Anl. 1/3d
-<!-- {"label":"Anl. 1/3d","id":"NOR40135177","since":"2011-12-30","amended_by":"BGBl. II Nr. 463/2011"} -->
+<!-- {"label":"Anl. 1/3d","id":"NOR40161216","since":"2014-02-20"} -->
 
 **Anlage A3d**
 **Risikoausweis unkonsolidiert**
@@ -239,10 +240,10 @@ hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiv
 (Anm.: Anlage A3f als PDF dokumentiert)
 
 ## Anl. 2/1
-<!-- {"label":"Anl. 2/1","id":"NOR40116845","since":"2010-03-19","amended_by":"BGBl. II Nr. 88/2010"} -->
+<!-- {"label":"Anl. 2/1","id":"NOR40161217","since":"2014-02-20","amended_by":"BGBl. II Nr. 28/2014"} -->
 
 **Anlage B1**
-**Vermögens- und Erfolgsausweis für Konzerne nach § 59 BWG**
+**Vermögens- und Erfolgsausweis der Bankkonzerne nach § 59 BWG**
 **konsolidiert**
 **gemäß § 7 Abs. 1 VERA-V**
 (Anm.: Anlage B1 als PDF dokumentiert)
@@ -266,29 +267,20 @@ hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiv
 (Anm.: Anlagen B3b und C3b als PDF dokumentiert)
 
 ## Anl. 2/3c_u._3_3c
-<!-- {"label":"Anl. 2/3c_u._3_3c","id":"NOR40116875","since":"2010-03-19"} -->
+<!-- {"label":"Anl. 2/3c_u._3_3c","id":"NOR40161218","since":"2014-02-20"} -->
 
-**Anlage B3c und C3c**
-**Risikoausweis konsolidiert**
-**Aktienpositionsrisiko**
-**gemäß § 9 Abs. 1 Z 3 VERA-V**
-(Anm.: Anlage B3c und C3c als PDF dokumentiert)
-
-## Anl. 2/3d_u._3_3d
-<!-- {"label":"Anl. 2/3d_u._3_3d","id":"NOR40135178","since":"2011-12-30","amended_by":"BGBl. II Nr. 463/2011"} -->
-
-**Anlage B3d/C3d**
+**Anlage B3d und C3d**
 **Risikoausweis konsolidiert**
 **Länderrisiko**
 **gemäß § 9 Abs. 1 Z 4 VERA-V**
-(Anm.: Anlage B3d/C3d als PDF dokumentiert)
+(Anm.: Anlage B3d und C3d als PDF dokumentiert)
 
 ## Anl. 3/1
-<!-- {"label":"Anl. 3/1","id":"NOR40116877","since":"2010-03-19","amended_by":"BGBl. II Nr. 88/2010"} -->
+<!-- {"label":"Anl. 3/1","id":"NOR40161219","since":"2014-02-20"} -->
 
 **Anlage C1**
-**Vermögens- und Erfolgsausweis für Konzerne nach § 59a BWG**
-**IFRS/FINREP**
+**Vermögens- und Erfolgsausweis der Bankkonzerne nach § 59a BWG**
+**(IFRS/FINREP)**
 **gemäß § 7 Abs. 1 VERA-V**
 (Anm.: Anlage C1 als PDF dokumentiert)
 
@@ -319,10 +311,11 @@ hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiv
 (Anm.: Anlagen D3b und E3b als PDF dokumentiert)
 
 ## Anl. 4/3d_u._5_3d
-<!-- {"label":"Anl. 4/3d_u._5_3d","id":"NOR40116881","since":"2010-03-19","amended_by":"BGBl. II Nr. 88/2010"} -->
+<!-- {"label":"Anl. 4/3d_u._5_3d","id":"NOR40161220","since":"2014-02-20"} -->
 
 **Anlage D3d und E3d**
-**Risikoausweis Auslandstöchter**
+**Risikoausweis**
+**Auslandstochterbanken**
 **Länderrisiko**
 **gemäß § 13 Abs. 1 Z 3 VERA-V**
 (Anm.: Anlage D3d und E3d als PDF dokumentiert)
