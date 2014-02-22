@@ -23,9 +23,10 @@ language_status: "official"
 § 2. Die im § 2 des Gesetzes vorgeschriebene Anzeige an die Bezirksverwaltungsbehörde (Gesundheitsamt) kann schriftlich, mündlich, telegraphisch oder telephonisch erstattet werden; wurde die Anzeige mündlich oder telephonisch bewirkt, so ist sie unverzüglich schriftlich zu wiederholen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12129783","since":"1948-09-18"} -->
+<!-- {"label":"§ 3","id":"NOR40161249","since":"2014-02-22","amended_by":"BGBl. II Nr. 31/2014"} -->
 
-§ 3. Die im § 3, Abs. (1), Z 1, des Gesetzes bezeichneten Personen haben die im § 2 des Gesetzes vorgeschriebene Anzeige, wenn sie dadurch nicht zweckwidrig verzögert wird, mittels des aus der Anlage I ersichtlichen Formulares zu erstatten; wurde die Anzeige in anderer Weise bewirkt, so ist sie binnen 24 Stunden mittels dieses Formulars zu wiederholen.
+§ 3. (1) Die im § 3 Abs. 1 Z 1 des Epidemiegesetzes bezeichneten Personen haben die im § 2 dieses Gesetzes vorgeschriebene Anzeige, wenn sie dadurch nicht zweckwidrig verzögert wird und der Meldepflicht nicht elektronisch nach der Verordnung betreffend elektronische Meldungen von Ärztinnen/Ärzten und Krankenanstalten in das Register anzeigepflichtiger Krankheiten, BGBl. II Nr. 200/2013, in der jeweils geltenden Fassung, nachgekommen wurde, mittels des aus der Anlage I ersichtlichen Formulars zu erstatten.
+(2) Insofern die Anzeige in anderer Weise bewirkt wurde, so ist sie binnen 24 Stunden mittels des aus der Anlage I ersichtlichen Formulars zu wiederholen. Dies gilt nicht, wenn der Meldepflicht elektronisch nach der Verordnung betreffend elektronische Meldungen von Ärztinnen/Ärzten und Krankenanstalten in das Register anzeigepflichtiger Krankheiten, BGBl. II Nr. 200/2013, in der jeweils geltenden Fassung, nachgekommen wurde.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12129784","since":"1948-09-18"} -->
