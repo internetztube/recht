@@ -13,7 +13,7 @@ language_status: "official"
 # Verordnung über empfohlene Impfungen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40161400","since":"2014-02-01","amended_by":"BGBl. II Nr. 33/2014"} -->
+<!-- {"label":"§ 1","id":"NOR40161403","since":"2014-02-28","amended_by":"BGBl. II Nr. 33/2014"} -->
 
 § 1. Impfungen im Sinne des § 1b Abs. 2 des Impfschadengesetzes sind Impfungen - auch in Kombination - gegen
 - 1. Diphtherie,
@@ -51,6 +51,7 @@ language_status: "official"
 § 4. Die Verordnung des Bundesministers für soziale Sicherheit und Generationen über empfohlene Impfungen vom 17. April 2003, BGBl. II Nr. 223/2003, zuletzt geändert durch die Verordnung BGBl. II Nr. 400/2003, tritt mit dem In-Kraft-Treten dieser Verordnung außer Kraft.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40138847","since":"2012-05-03","amended_by":"BGBl. II Nr. 148/2012"} -->
+<!-- {"label":"§ 5","id":"NOR40161401","since":"2014-02-28","amended_by":"BGBl. II Nr. 33/2014"} -->
 
-§ 5. § 1 Z 6 in der Fassung der Verordnung BGBl. II Nr. 148/2012 tritt mit 1. Jänner 2012 in Kraft.
+§ 5. (1) § 1 Z 6 in der Fassung der Verordnung BGBl. II Nr. 148/2012 tritt mit 1. Jänner 2012 in Kraft.
+(2) § 1 Z 5 in der Fassung der Verordnung BGBl. II Nr. 33/2014 tritt mit 1. Februar 2014 in Kraft.
