@@ -15,20 +15,21 @@ language_status: "official"
 ## § 1
 <!-- {"label":"§ 1","id":"NOR40161403","since":"2014-02-28","amended_by":"BGBl. II Nr. 33/2014"} -->
 
-§ 1. Impfungen im Sinne des § 1b Abs. 2 des Impfschadengesetzes sind Impfungen - auch in Kombination - gegen
+§ 1. Impfungen im Sinne des § 1b Abs. 2 des Impfschadengesetzes sind Impfungen – auch in Kombination – gegen
 - 1. Diphtherie,
 - 2. Frühsommermeningoencephalitis,
 - 3. Haemophilus influenzae b,
 - 4. Hepatitis B,
 - 5. Humane Papillomviren (HPV),
-- 6. Meningokokken,
-- 7. Mumps,
-- 8. Pertussis (Keuchhusten),
-- 9. Pneumokokken,
-- 10. Poliomyelitis (Kinderlähmung),
-- 11. Rotavirus-Infektionen,
-- 12. Röteln,
-- 13. Tetanus (Wundstarrkrampf).
+- 6. Masern,
+- 7. Meningokokken,
+- 8. Mumps,
+- 9. Pertussis (Keuchhusten),
+- 10. Pneumokokken,
+- 11. Poliomyelitis (Kinderlähmung),
+- 12. Rotavirus-Infektionen,
+- 13. Röteln,
+- 14. Tetanus (Wundstarrkrampf).
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40086090","since":"2006-12-29"} -->
