@@ -61,10 +61,10 @@ language_status: "official"
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 120/2005)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40152065","since":"2013-07-01","amended_by":"BGBl. I Nr. 109/2013"} -->
+<!-- {"label":"§ 6","id":"NOR40161275","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
-§ 6.
-(1) Stammkapital und Stammeinlage müssen auf einen in Euro bestimmten Nennbetrag lauten. Das Stammkapital muß mindestens 10 000 Euro erreichen und besteht aus den Stammeinlagen der einzelnen Gesellschafter, deren jede mindestens 70 Euro betragen muß.
+**§ 6.**
+(1) Stammkapital und Stammeinlage müssen auf einen in Euro bestimmten Nennbetrag lauten. Das Stammkapital muß mindestens 35 000 Euro erreichen und besteht aus den Stammeinlagen der einzelnen Gesellschafter, deren jede mindestens 70 Euro betragen muß.
 (2) Der Betrag der Stammeinlage kann für die einzelnen Gesellschafter verschieden bestimmt werden.
 (3) Kein Gesellschafter darf bei Errichtung der Gesellschaft mehrere Stammeinlagen übernehmen.
 (4) Soll einem Gesellschafter die Vergütung für Vermögensgegenstände, die von der Gesellschaft übernommen werden, auf die Stammeinlage angerechnet oder sollen einem Gesellschafter besondere Begünstigungen eingeräumt werden, so sind die Person des Gesellschafters, der Gegenstand der Übernahme, der Geldwert, wofür die Vermögensgegenstände übernommen werden, und die besonders eingeräumten Begünstigungen im Gesellschaftsvertrage im einzelnen genau und vollständig festzusetzen.
@@ -103,10 +103,10 @@ language_status: "official"
 (3) Zugleich mit der Anmeldung haben die Geschäftsführer ihre Unterschrift vor dem Registergerichte zu zeichnen oder die Zeichnung in beglaubigter Form vorzulegen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40152066","since":"2013-07-01","amended_by":"BGBl. I Nr. 109/2013"} -->
+<!-- {"label":"§ 10","id":"NOR40161276","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
-§ 10.
-(1) Auf jede bar zu leistende Stammeinlage muß mindestens ein Viertel, jedenfalls aber ein Betrag von 70 Euro eingezahlt sein; soweit auf eine Stammeinlage weniger als 70 Euro bar zu leisten sind, muß die Bareinlage voll eingezahlt sein. Auf die bar zu leistenden Einlagen müssen mindestens insgesamt 5 000 Euro eingezahlt sein; sind sie gemäß § 6a Abs. 2 bis 4 niedriger, müssen sie bar voll eingezahlt sein. Insofern auf eine Stammeinlage nach dem Gesellschaftsvertrag die Vergütung für übernommene Vermögensgegenstände angerechnet werden soll, muß die Leistung sofort im vollen Umfang bewirkt werden.
+**§ 10.**
+(1) Auf jede bar zu leistende Stammeinlage muß mindestens ein Viertel, jedenfalls aber ein Betrag von 70 Euro eingezahlt sein; soweit auf eine Stammeinlage weniger als 70 Euro bar zu leisten sind, muß die Bareinlage voll eingezahlt sein. Auf die bar zu leistenden Einlagen müssen mindestens insgesamt 17 500 Euro eingezahlt sein; sind sie gemäß § 6a Abs. 2 bis 4 niedriger, müssen sie bar voll eingezahlt sein. Insofern auf eine Stammeinlage nach dem Gesellschaftsvertrag die Vergütung für übernommene Vermögensgegenstände angerechnet werden soll, muß die Leistung sofort im vollen Umfang bewirkt werden.
 (2) Der vor der Anmeldung der Gesellschaft eingeforderte Betrag kann nur in gesetzlichen Zahlungsmitteln oder durch Gutschrift bei einem Kreditinstitut im Inland oder der Österreichischen Postsparkasse auf ein Konto der Gesellschaft oder der Geschäftsführer zur deren freien Verfügung eingezahlt werden. Forderungen der Geschäftsführer aus diesen Einzahlungen gegen Kreditinstitute und die Österreichische Postsparkasse gelten als Forderungen der Gesellschaft.
 (3) In der Anmeldung ist die Erklärung abzugeben, daß die bar zu leistenden Stammeinlagen in dem eingeforderten Betrag bar eingezahlt sind und daß die eingezahlten Beträge sowie die Vermögensgegenstände, die nach dem Gesellschaftsvertrag nicht bar auf die Stammeinlagen zu leisten sind, sich in der freien Verfügung der Geschäftsführer befinden. Es ist nachzuweisen, daß die Geschäftsführer in der Verfügung über den eingezahlten Betrag nicht, namentlich nicht durch Gegenforderungen, beschränkt sind. Der Nachweis der Einzahlung der in bar zu leistenden Einlagen ist jedenfalls durch Vorlage einer schriftlichen Bestätigung eines Kreditinstituts zu führen; für die Richtigkeit der Bestätigung ist das Kreditinstitut der Gesellschaft verantwortlich. Sind von dem eingezahlten Betrag Abgaben, Gebühren und Kosten bezahlt worden, so ist dies nach Art und Höhe der Beträge nachzuweisen.
 (4) Für einen durch falsche Angaben verursachten Schaden haften die Geschäftsführer der Gesellschaft persönlich zur ungeteilten Hand.
@@ -119,10 +119,20 @@ language_status: "official"
 § 10a. (1) Erreicht der Wert einer Sacheinlage im Zeitpunkt der Anmeldung der Gesellschaft zur Eintragung in das Firmenbuch nicht den Betrag der dafür übernommenen Stammeinlage, so hat der Gesellschafter in Höhe des Fehlbetrags eine Einlage in Geld zu leisten.
 (2) Der Anspruch der Gesellschaft verjährt in fünf Jahren seit der Eintragung der Gesellschaft in das Firmenbuch.
 
-## § 11
-<!-- {"label":"§ 11","id":"NOR12022997","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+## § 10b
+<!-- {"label":"§ 10b","id":"NOR40161280","since":"2014-03-01"} -->
 
-§ 11. Die Eintragung der Gesellschaft wird durch Eintragung des Gesellschaftsvertrags in das Firmenbuch vorgenommen. Bei der Eintragung sind die Firma, der Sitz sowie die für Zustellungen maßgebliche Geschäftsanschrift der Gesellschaft, der Tag des Abschlusses des Gesellschaftsvertrags, die Höhe des Stammkapitals, Name und Geburtsdatum der Gesellschafter, gegebenenfalls die Firmenbuchnummer, die Höhe ihrer Stammeinlagen und der darauf geleisteten Einzahlungen, Name und Geburtsdatum des Vorsitzenden, seines Stellvertreters und der übrigen Mitglieder des Aufsichtsrats, allfällige Bestimmungen des Gesellschaftsvertrags über die Zeitdauer der Gesellschaft sowie Name und Geburtsdatum der Geschaftsführer anzugeben. Ferner ist einzutragen, welche Vertretungsbefugnis die Geschäftsführer haben.
+**Gründungsprivilegierung**
+§ 10b. (1) Im Gesellschaftsvertrag, nicht jedoch durch eine Abänderung des Gesellschaftsvertrags (§ 49), kann vorgesehen werden, dass die Gesellschaft die Gründungsprivilegierung nach Maßgabe der folgenden Absätze in Anspruch nimmt.
+(2) Im Gesellschaftsvertrag ist für jeden Gesellschafter auch die Höhe seiner gründungsprivilegierten Stammeinlage festzusetzen, die nicht höher als die jeweils übernommene Stammeinlage sein darf. Die Summe der gründungsprivilegierten Stammeinlagen muss mindestens 10 000 Euro betragen.
+(3) Auf die gründungsprivilegierten Stammeinlagen müssen abweichend von § 10 Abs. 1 insgesamt mindestens 5 000 Euro bar eingezahlt werden. Sacheinlagen sind ausgeschlossen.
+(4) Während aufrechter Gründungsprivilegierung sind die Gesellschafter abweichend von § 63 Abs. 1 nur insoweit zu weiteren Einzahlungen auf die von ihnen übernommenen Stammeinlagen verpflichtet, als die bereits geleisteten Einzahlungen hinter den gründungsprivilegierten Stammeinlagen zurückbleiben. Dies gilt auch für den Fall, dass während aufrechter Gründungsprivilegierung ein Insolvenzverfahren über das Vermögen der Gesellschaft eröffnet wird.
+(5) Die Gründungsprivilegierung gemäß Abs. 2 bis 4 kann durch eine Änderung des Gesellschaftsvertrags beendet werden, wobei vor Anmeldung der Änderung zum Firmenbuch (§ 51) die Mindesteinzahlungserfordernisse nach § 10 Abs. 1 zu erfüllen sind. Ansonsten endet die Gründungsprivilegierung spätestens zehn Jahre nach der Eintragung der Gesellschaft im Firmenbuch. Die Eintragungen betreffend die Gründungsprivilegierung im Firmenbuch (§ 5 Z 2a und 6 FBG) können erst entfallen, wenn zuvor die Mindesteinzahlungserfordernisse nach § 10 Abs. 1 erfüllt wurden.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40161277","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+
+§ 11. Die Eintragung der Gesellschaft wird durch Eintragung des Gesellschaftsvertrags in das Firmenbuch vorgenommen. Bei der Eintragung sind die Firma, der Sitz sowie die für Zustellungen maßgebliche Geschäftsanschrift der Gesellschaft, der Tag des Abschlusses des Gesellschaftsvertrags, die Höhe des Stammkapitals, Name und Geburtsdatum der Gesellschafter, gegebenenfalls die Firmenbuchnummer, die Höhe ihrer Stammeinlagen und der darauf geleisteten Einzahlungen, Name und Geburtsdatum des Vorsitzenden, seines Stellvertreters und der übrigen Mitglieder des Aufsichtsrats, allfällige Bestimmungen des Gesellschaftsvertrags über die Zeitdauer der Gesellschaft sowie Name und Geburtsdatum der Geschaftsführer anzugeben. Ferner ist einzutragen, welche Vertretungsbefugnis die Geschäftsführer haben. Gegebenenfalls sind auch die Inanspruchnahme der Gründungsprivilegierung nach § 10b und die Höhe der für die einzelnen Gesellschafter festgesetzten gründungsprivilegierten Stammeinlagen einzutragen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40152067","since":"2013-07-01","amended_by":"BGBl. I Nr. 109/2013"} -->
@@ -615,14 +625,14 @@ Zu den in den Z 1 und 2 genannten Geschäften kann der Gesellschaftsvertrag Betr
 (2) Der Anmeldung sind die Übernahmserklärungen in notarieller Ausfertigung oder in beglaubigter Abschrift beizuschließen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40152072","since":"2013-07-01","amended_by":"BGBl. I Nr. 109/2013"} -->
+<!-- {"label":"§ 54","id":"NOR40161278","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 **3. Titel.**
 **Herabsetzung des Stammkapitals.**
 **§ 54.**
 (1) Die Herabsetzung des Stammkapitals kann nur auf Grund eines Beschlusses auf Abänderung des Gesellschaftsvertrages und nach Durchführung des in diesem Gesetze bestimmten Aufgebotsverfahrens erfolgen. Der Beschluß muß den Umfang und den Zweck der Herabsetzung des Stammkapitals bestimmt bezeichnen und die Art der Durchführung festsetzen.
 (2) Als Herabsetzung des Stammkapitals gilt jede Verminderung der im Gesellschaftsvertrage bestimmten Höhe des Stammkapitals, mag diese durch eine Rückzahlung von Stammeinlagen an die Gesellschafter, durch eine Herabsetzung des Nennbetrages der Stammeinlagen oder durch die gänzliche oder teilweise Befreiung der Gesellschafter und ihrer haftungspflichtigen Vormänner von der Verpflichtung zur Volleinzahlung der Stammeinlagen erfolgen.
-(3) Eine Herabsetzung des Stammkapitals unter 10 000 Euro ist unzulässig. Erfolgt die Herabsetzung durch Zurückzahlung von Stammeinlagen oder durch Befreiung von der Volleinzahlung, so darf der verbleibende Betrag jeder Stammeinlage nicht unter 70 Euro herabgesetzt werden.
+(3) Eine Herabsetzung des Stammkapitals unter 35 000 Euro ist unzulässig. Erfolgt die Herabsetzung durch Zurückzahlung von Stammeinlagen oder durch Befreiung von der Volleinzahlung, so darf der verbleibende Betrag jeder Stammeinlage nicht unter 70 Euro herabgesetzt werden.
 (4) Das Stammkapital kann jedoch unter den nach § 6 Abs. 1 zulässigen Mindestnennbetrag herabgesetzt werden, wenn dieser durch eine zugleich mit der Herabsetzung des Stammkapitals beschlossene Erhöhung des Stammkapitals, bei der Sacheinlagen nicht bedungen sind, wieder erreicht wird. § 181 Abs. 2 AktG gilt sinngemäß.
 
 ## § 55
@@ -1091,9 +1101,9 @@ die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erh
 § 125. Die Geschäftsführer oder die Liquidatoren, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen unternehmensrechtlichen Vorschriften, zur Befolgung der §§ 30d, 30j Abs. 2 und 3, 91 Abs. 1 erster Satz und 93 Abs. 3 dieses Bundesgesetzes sowie der §§ 222 Abs. 1 und 281 UGB vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten. § 24 Abs. 2 bis 5 FBG ist anzuwenden.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40152073","since":"2013-07-03","amended_by":"BGBl. I Nr. 109/2013"} -->
+<!-- {"label":"§ 127","id":"NOR40161279","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
-§ 127.
+**§ 127.**
 (1) Mit dem Vollzuge dieses Gesetzes, das drei Monate nach seiner Kundmachung in Wirksamkeit tritt, und mit der Erlassung der zu dessen Durchführung erforderlichen Vorschriften sind Mein Justizminister und Meine Minister des Innern, der Finanzen, des Handels, der Eisenbahnen und des Ackerbaues beauftragt.
 (2) § 44 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 und der durch dieses Bundesgesetz angeordnete Entfall des § 93 Abs. 2 treten mit 1. Jänner 2002 in Kraft.
 (3) § 122 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 tritt mit 1. Jänner 2002 in Kraft.
@@ -1106,6 +1116,11 @@ die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erh
 (10) § 125 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, ist auf Verstöße gegen die in § 125 genannten Pflichten anzuwenden, die nach dem 1. Jänner 2011 gesetzt werden.
 (11) § 100 Abs. 1 in der Fassung des Gesellschaftsrechts-Änderungsgesetzes 2011, BGBl. I Nr. 53/2011, tritt mit 1. August 2011 in Kraft. Auf Verschmelzungen, bei denen vor diesem Zeitpunkt die Übersendung der Unterlagen (§ 97 Abs. 1) erfolgte oder ein Verzicht darauf wirksam wurde, sind die bis dahin geltenden Bestimmungen weiter anzuwenden.
 (12) § 4 Abs. 3, § 6 Abs. 1, § 10 Abs. 1, § 12, § 36, § 51 Abs. 2, § 52 Abs. 4 und § 54 Abs. 3 in der Fassung des Gesellschaftsrechts-Änderungsgesetzes 2013, BGBl. I Nr. 109/2013, treten mit 1. Juli 2013 in Kraft.
+(13) § 6 Abs. 1, § 10 Abs. 1, § 10b, § 11 und § 54 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014 treten mit 1. März 2014 in Kraft.
+(14) Auf Gesellschaften, die vor dem 1. März 2014 zur Eintragung in das Firmenbuch angemeldet wurden (§ 9 Abs. 1), sind § 6 Abs. 1 und § 10 Abs. 1 in der Fassung des GesRÄG 2013, BGBl. I Nr. 109/2013, weiter anzuwenden.
+(15) Auf Gesellschaften, die vor dem 1. März 2014 eine beabsichtigte Herabsetzung des Stammkapitals zum Firmenbuch angemeldet haben (§ 55 Abs. 1), ist § 54 Abs. 3 in der Fassung des GesRÄG 2013, BGBl. I Nr. 109/2013, weiter anzuwenden.
+(16) Gesellschaften, deren Stammkapital 35 000 Euro nicht erreicht, haben bis längstens 1. März 2024 eine Kapitalerhöhung auf diesen oder einen höheren Betrag durchzuführen.
+(17) Bei Gesellschaften, deren Stammkapital 35 000 Euro nicht erreicht, ist eine Kapitalerhöhung auf diesen oder einen höheren Betrag von der Eintragungsgebühr gemäß TP 10 Z I lit. b Z 4 GGG befreit.
 
 ## Art. 3 § 2
 <!-- {"label":"Art. 3 § 2","id":"NOR12160160","since":"1984-01-01"} -->

@@ -490,7 +490,7 @@ anvertraut oder zugänglich geworden sind, unbefugt offenbart oder verwertet.
 (3) Vertreter (Abs. 1) der aufgelösten Gesellschaft mit beschränkter Haftung nach Beendigung der Liquidation ist, wer nach § 93 Abs. 3 GmbHG zur Aufbewahrung der Bücher und Schriften der aufgelösten Gesellschaft verpflichtet ist oder zuletzt verpflichtet war.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR12043854","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 81","id":"NOR40161282","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 § 81. (1) Abgabenrechtliche Pflichten einer Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit sind von den zur Führung der Geschäfte bestellten Personen und, wenn solche nicht vorhanden sind, von den Gesellschaftern (Mitgliedern) zu erfüllen.
 (2) Kommen zur Erfüllung der im Abs. 1 umschriebenen Pflichten mehrere Personen in Betracht, so haben diese hiefür eine Person aus ihrer Mitte oder einen gemeinsamen Bevollmächtigten der Abgabenbehörde gegenüber als vertretungsbefugte Person namhaft zu machen; diese Person gilt solange als zur Empfangnahme von Schriftstücken der Abgabenbehörde ermächtigt, als nicht eine andere Person als Zustellungsbevollmächtigter namhaft gemacht wird. Solange und soweit eine Namhaftmachung im Sinn des ersten Satzes nicht erfolgt, kann die Abgabenbehörde eine der zur Erfüllung der im Abs. 1 umschriebenen Pflichten in Betracht kommenden mehreren Personen als Vertreter mit Wirkung für die Gesamtheit bestellen. Die übrigen Personen, die im Inland Wohnsitz, Geschäftsleitung oder Sitz haben, sind hievon zu verständigen.
@@ -501,6 +501,7 @@ anvertraut oder zugänglich geworden sind, unbefugt offenbart oder verwertet.
 (7) Werden an alle Gesellschafter (Mitglieder) einer Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit in dieser ihrer Eigenschaft schriftliche Ausfertigungen einer Abgabenbehörde gerichtet, so gilt der nach Abs. 1 bis 5 für die Personenvereinigung (Personengemeinschaft) Zustellungsbevollmächtigte auch als gemeinsamer Zustellungsbevollmächtigter der Gesellschafter (Mitglieder). Ergehen solche schriftliche Ausfertigungen nach Beendigung einer Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit, so gilt die nach Abs. 6 vertretungsbefugte Person auch als Zustellungsbevollmächtigter der ehemaligen Gesellschafter (Mitglieder), sofern ein solcher nicht eigens namhaft gemacht wurde. Die Bestimmung des Abs. 6 über die Erhebung eines Widerspruches gilt sinngemäß.
 (8) Vertretungsbefugnisse nach den vorstehenden Absätzen bleiben auch für ausgeschiedene Gesellschafter (Mitglieder) von Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit hinsichtlich der vor dem Ausscheiden gelegene Zeiträume und Zeitpunkte betreffenden Maßnahmen bestehen, solange dem nicht von Seiten des ausgeschiedenen Gesellschafters (Mitglieds) oder der vertretungsbefugten Person widersprochen wird.
 (9) Die Abs. 1 bis 4 gelten sinngemäß für Vermögensmassen, die als solche der Besteuerung unterliegen.
+(10) Namhaftmachungen und Bestellungen (Abs. 2) wirken auch im Beschwerdeverfahren.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40104642","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
@@ -550,11 +551,11 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 § 86. Anbringen, die nicht unter § 85 Abs. 1 fallen, können mündlich vorgebracht werden, soweit nicht die Wichtigkeit oder der Umfang des Anbringens Schriftlichkeit erfordert, in welchem Fall § 85 Abs. 3 mit Ausnahme von lit. a und b sinngemäß anzuwenden ist.
 
 ## § 86a
-<!-- {"label":"§ 86a","id":"NOR12054058","since":"1994-08-27","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"§ 86a","id":"NOR40161283","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
-§ 86a. (1) Anbringen, für die Abgabenvorschriften Schriftlichkeit vorsehen oder gestatten, können auch telegraphisch, fernschriftlich oder, soweit es durch Verordnung des Bundesministers für Finanzen zugelassen wird, im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise eingereicht werden. Durch Verordnung des Bundesministers für Finanzen kann zugelassen werden, daß sich der Einschreiter einer bestimmten geeigneten öffentlich-rechtlichen oder privatrechtlichen Übermittlungsstelle bedienen darf. Die für schriftliche Anbringen geltenden Bestimmungen sind auch in diesen Fällen mit der Maßgabe anzuwenden, daß das Fehlen einer Unterschrift keinen Mangel darstellt. Die Abgabenbehörde kann jedoch, wenn es die Wichtigkeit des Anbringens zweckmäßig erscheinen läßt, dem Einschreiter die unterschriebene Bestätigung des Anbringens mit dem Hinweis auftragen, daß dieses nach fruchtlosem Ablauf einer gleichzeitig zu bestimmenden angemessenen Frist als zurückgenommen gilt.
+§ 86a. (1) Anbringen, für die Abgabenvorschriften Schriftlichkeit vorsehen oder gestatten, können auch telegraphisch, fernschriftlich oder, soweit es durch Verordnung des Bundesministers für Finanzen zugelassen wird, im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise eingereicht werden. Durch Verordnung des Bundesministers für Finanzen kann zugelassen werden, daß sich der Einschreiter einer bestimmten geeigneten öffentlich-rechtlichen oder privatrechtlichen Übermittlungsstelle bedienen darf. Die für schriftliche Anbringen geltenden Bestimmungen sind auch in diesen Fällen mit der Maßgabe anzuwenden, daß das Fehlen einer Unterschrift keinen Mangel darstellt. Die Abgabenbehörde und das Verwaltungsgericht können jedoch, wenn es die Wichtigkeit des Anbringens zweckmäßig erscheinen läßt, dem Einschreiter die unterschriebene Bestätigung des Anbringens mit dem Hinweis auftragen, daß dieses nach fruchtlosem Ablauf einer gleichzeitig zu bestimmenden angemessenen Frist als zurückgenommen gilt.
 (2) Der Bundesminister für Finanzen kann durch Verordnung im Sinn des Abs. 1 erster Satz bestimmen,
-- a) unter welchen Voraussetzungen welche Arten der Datenübertragung an Abgabenbehörden zugelassen sind,
+- a) unter welchen Voraussetzungen welche Arten der Datenübertragung an Abgabenbehörden und an Verwaltungsgerichte zugelassen sind,
 - b) daß für bestimmte Arten von Anbringen bestimmte Arten der Datenübertragung ausgeschlossen sind und
 - c) welche Unterlagen wie lange vom Einschreiter im Zusammenhang mit bestimmten Arten der Datenübertragung aufzubewahren sind.
 
@@ -565,7 +566,7 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 Anbringen, für die Abgabenvorschriften Schriftlichkeit vorsehen oder gestatten, können in jeder technisch möglichen Form eingebracht werden, mit E-Mail jedoch nur insoweit, als für den elektronischen Verkehr zwischen der Behörde und den Parteien (§ 78) nicht besondere Übermittlungsformen vorgesehen sind. Etwaige technische Voraussetzungen oder organisatorische Beschränkungen des elektronischen Verkehrs zwischen der Behörde und den Parteien sind im Internet bekannt zu machen.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40104646","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 87","id":"NOR40161284","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 **B. Niederschriften.**
 § 87. (1) In den Fällen der unmittelbaren oder sinngemäßen Anwendung des § 85 Abs. 3 ist das Anbringen, soweit nicht in Abgabenvorschriften anderes bestimmt ist, seinem wesentlichen Inhalt nach in einer Niederschrift festzuhalten.
@@ -577,6 +578,7 @@ Anbringen, für die Abgabenvorschriften Schriftlichkeit vorsehen oder gestatten,
 (4) Jede Niederschrift ist den vernommenen oder sonst beigezogenen Personen vorzulegen und von ihnen durch Beisetzung ihrer eigenhändigen Unterschrift zu bestätigen. Kann eine Person nicht oder nur mittels Handzeichen unterfertigen, hat sie die Unterfertigung verweigert oder sich vor Abschluß der Niederschrift oder des ihre Aussage enthaltenden Teiles der Niederschrift entfernt, so ist unter Angabe des Grundes, aus dem die Unterfertigung nicht erfolgte, die Richtigkeit der schriftlichen Wiedergabe von dem die Amtshandlung leitenden Organ ausdrücklich zu bestätigen.
 (5) In der Niederschrift darf nichts Erhebliches ausgelöscht, hinzugefügt oder verändert werden. Durchstrichene Stellen sollen noch lesbar bleiben. Erhebliche Zusätze oder Einwendungen des Vernommenen wegen behaupteter Unvollständigkeit oder Unrichtigkeit der Niederschrift sind in einen Nachtrag aufzunehmen und abgesondert zu bestätigen.
 (6) Die Behörde kann sich für die Abfassung der Niederschrift eines Schallträgers bedienen oder die Niederschrift in Kurzschrift abfassen, wenn weder von der vernommenen noch von einer sonst beigezogenen Person dagegen Einwand erhoben wird. Die Schallträgeraufnahme und die in Kurzschrift abgefaßte Niederschrift sind nachträglich in Vollschrift zu übertragen. Die vernommene oder sonst beigezogene Person kann spätestens bei Beendigung der betreffenden Amtshandlung die Zustellung einer Abschrift der Niederschrift, zu deren Abfassung sich die Behörde eines Schallträgers bedient hat, beantragen und innerhalb von zwei Wochen ab Zustellung Einwendungen wegen behaupteter Unvollständigkeit oder Unrichtigkeit der Übertragung der Schallträgeraufnahme erheben. Wird eine solche Zustellung beantragt, so darf die Schallträgeraufnahme frühestens einen Monat nach Ablauf der Frist zur Erhebung von Einwendungen gelöscht werden; ansonsten darf sie frühestens einen Monat nach erfolgter Übertragung gelöscht werden.
+(6a) Eine nachträgliche Übertragung der Schallträgeraufnahme in Vollschrift kann unterbleiben, wenn keine der in Abs. 6 erster Satz genannten Personen spätestens bei Beendigung der betreffenden Amtshandlung dagegen Einwand erhoben hat. Eine solche Schallträgeraufnahme ist auf einem Datenträger aufzubewahren.
 (7) Niederschriften, die mittels automationsunterstützter Datenverarbeitung, insbesondere unter Einsatz von Textverarbeitungsprogrammen, erstellt worden sind, bedürfen nicht der Unterschrift des Leiters der Amtshandlung und der beigezogenen Personen, wenn sichergestellt ist, dass auf andere Weise festgestellt werden kann, dass der Leiter der Amtshandlung den Inhalt der Niederschrift bestätigt hat. Die vernommene oder sonst beigezogene Person kann spätestens bei Beendigung der Amtshandlung die Zustellung einer Abschrift einer solchen Niederschrift beantragen und innerhalb von zwei Wochen ab Zustellung Einwendungen wegen behaupteter Unvollständigkeit oder Unrichtigkeit der Niederschrift erheben.
 (8) Von der gemäß Abs. 1 aufgenommenen Niederschrift ist der Partei, von der gemäß Abs. 2 aufgenommenen Niederschrift der vernommenen Person über Verlangen eine Abschrift auszufolgen.
 
@@ -1347,10 +1349,10 @@ Die gemäß den §§ 124 oder 125 zu führenden Bücher und Aufzeichnungen sowie
 (3) Zu schätzen ist ferner, wenn der Abgabepflichtige Bücher oder Aufzeichnungen, die er nach den Abgabenvorschriften zu führen hat, nicht vorlegt oder wenn die Bücher oder Aufzeichnungen sachlich unrichtig sind oder solche formelle Mängel aufweisen, die geeignet sind, die sachliche Richtigkeit der Bücher oder Aufzeichnungen in Zweifel zu ziehen.
 
 ## § 185
-<!-- {"label":"§ 185","id":"NOR12043959","since":"1962-01-01"} -->
+<!-- {"label":"§ 185","id":"NOR40161285","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 **B. Gesonderte Feststellungen.**
-§ 185. Als Grundlage für die Festsetzung der Abgaben sind gesonderte Feststellungen vorzunehmen, soweit dies in den §§ 186 bis 189 oder in den Abgabenvorschriften angeordnet wird.
+§ 185. Als Grundlage für die Festsetzung der Abgaben sind gesonderte Feststellungen vorzunehmen, soweit dies in den §§ 186 und 188 oder in den Abgabenvorschriften angeordnet wird.
 
 ## § 186
 <!-- {"label":"§ 186","id":"NOR40104664","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
@@ -1549,11 +1551,11 @@ Liegen die Voraussetzungen für eine bescheidmäßige Festsetzung gemäß § 201
 (2) Durch die Abstandnahme (Abs. 1) erlischt der Abgabenanspruch (§ 4) nicht. Die Abstandnahme berührt nicht die Befugnis, diesbezügliche persönliche Haftungen gegenüber Haftungspflichtigen geltend zu machen.
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR40123067","since":"2010-12-15","amended_by":"BGBl. I Nr. 105/2010"} -->
+<!-- {"label":"§ 207","id":"NOR40161286","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 **E. Verjährung.**
 § 207. (1) Das Recht, eine Abgabe festzusetzen, unterliegt nach Maßgabe der nachstehenden Bestimmungen der Verjährung.
-(2) Die Verjährungsfrist beträgt bei den Verbrauchsteuern, bei den festen Stempelgebühren nach dem II. Abschnitt des Gebührengesetzes 1957, weiters bei den Gebühren gemäß § 17a des Verfassungsgerichtshofgesetzes 1953 und § 24 des Verwaltungsgerichtshofgesetzes 1985 drei Jahre, bei allen übrigen Abgaben fünf Jahre. Soweit eine Abgabe hinterzogen ist, beträgt die Verjährungsfrist zehn Jahre. Das Recht, einen Verspätungszuschlag, Anspruchszinsen, Säumniszuschläge oder Abgabenerhöhungen festzusetzen, verjährt gleichzeitig mit dem Recht auf Festsetzung der Abgabe.
+(2) Die Verjährungsfrist beträgt bei den Verbrauchsteuern, bei den festen Stempelgebühren nach dem II. Abschnitt des Gebührengesetzes 1957, weiters bei den Gebühren gemäß § 17a des Verfassungsgerichtshofgesetzes 1953 und § 24a des Verwaltungsgerichtshofgesetzes 1985 drei Jahre, bei allen übrigen Abgaben fünf Jahre. Soweit eine Abgabe hinterzogen ist, beträgt die Verjährungsfrist zehn Jahre. Das Recht, einen Verspätungszuschlag, Anspruchszinsen, Säumniszuschläge oder Abgabenerhöhungen festzusetzen, verjährt gleichzeitig mit dem Recht auf Festsetzung der Abgabe.
 (3) Das Recht zur Verhängung von Zwangs-, Ordnungs- und Mutwillensstrafen sowie zur Anforderung von Kostenersätzen im Abgabenverfahren verjährt in einem Jahr.
 (4) Das Recht, den Ersatz zu Unrecht geleisteter oder die Rückzahlung zu Unrecht bezogener Beihilfen zu fordern, sowie das Recht auf Rückforderung zu Unrecht zuerkannter Erstattungen, Vergütungen oder Abgeltungen von Abgaben verjährt in fünf Jahren. Abs. 2 zweiter Satz gilt sinngemäß.
 (5) Abs. 2 zweiter Satz gilt sinngemäß für Abgaben, deren vorsätzliche Verkürzung nicht in den Anwendungsbereich des Finanzstrafgesetzes fällt.
@@ -1661,11 +1663,11 @@ erfolgte.
 Aussetzungszinsen in Höhe von zwei Prozent über dem jeweils geltenden Basiszinssatz pro Jahr zu entrichten. Aussetzungszinsen, die den Betrag von 50 Euro nicht erreichen, sind nicht festzusetzen. Im Fall der nachträglichen Herabsetzung einer Abgabenschuld hat die Berechnung der Aussetzungszinsen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen. Wird einem Antrag auf Aussetzung der Einhebung nicht stattgegeben, so sind Aussetzungszinsen vor der Erlassung des diesen Antrag erledigenden Bescheides nicht festzusetzen. Im Fall der Bewilligung der Aussetzung der Einhebung sind Aussetzungszinsen vor der Verfügung des Ablaufes (Abs. 5) oder des Widerrufes der Aussetzung nicht festzusetzen.
 
 ## § 212b
-<!-- {"label":"§ 212b","id":"NOR40104673","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 212b","id":"NOR40161287","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 § 212b. Für Landes- und Gemeindeabgaben gilt Folgendes:
 - 1. Abweichend von § 212 Abs. 2 erster Satz sind Stundungszinsen für Abgabenschuldigkeiten, die den Betrag von insgesamt 200 Euro übersteigen, in Höhe von sechs Prozent pro Jahr zu entrichten. Stundungszinsen, die den Betrag von zehn Euro nicht erreichen, sind nicht festzusetzen.
-- 2. Abweichend von § 212 Abs. 2 letzter Satz hat im Fall der nachträglichen Herabsetzung einer Abgabenschuld die Berechnung der Stundungszinsen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages von Amts wegen zu erfolgen.
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 13/2014)
 - 3. Abweichend von § 212a Abs. 9 erster Satz sind Aussetzungszinsen in Höhe von drei Prozent pro Jahr zu entrichten.
 - 4. Abweichend von § 212a Abs. 9 zweiter Satz sind Aussetzungszinsen, die den Betrag von zehn Euro nicht erreichen, nicht festzusetzen.
 
@@ -2065,13 +2067,13 @@ Der Antrag kann bis zum Ablauf des fünften Kalenderjahres, das auf das Jahr der
 (2) Eine Bescheidbeschwerde darf nicht deshalb als unzulässig zurückgewiesen werden, weil sie vor Beginn der Beschwerdefrist eingebracht wurde.
 
 ## § 261
-<!-- {"label":"§ 261","id":"NOR40145148","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 261","id":"NOR40161288","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 **8. Gegenstandsloserklärung der Beschwerde**
 § 261. (1) Die Bescheidbeschwerde ist mit Beschwerdevorentscheidung (§ 262) oder mit Beschluss (§ 278) als gegenstandslos zu erklären, wenn dem Beschwerdebegehren Rechnung getragen wird
 - a) in einem an die Stelle des angefochtenen Bescheides tretenden Bescheid oder
 - b) in einem den angefochtenen Bescheid abändernden oder aufhebenden Bescheid.
-(2) Wird einer Bescheidbeschwerde gegen einen gemäß § 299 Abs. 1 aufhebenden Bescheid oder gegen einen die Wiederaufnahme des Verfahrens bewilligenden oder verfügenden Bescheid (§ 307 Abs. 1) entsprochen, so ist eine gegen den den aufgehobenen Bescheid ersetzenden Bescheid (§ 299 Abs. 2) oder eine gegen die Sachentscheidung (§ 307 Abs. 1) gerichtete Bescheidbeschwerde mit Beschwerdevorentscheidung (§ 262) oder mit Beschluss (§ 278) als gegenstandslos zu erklären.
+(2) Wird einer Bescheidbeschwerde gegen einen gemäß § 299 Abs. 1 oder § 300 Abs. 1 aufhebenden Bescheid oder gegen einen die Wiederaufnahme des Verfahrens bewilligenden oder verfügenden Bescheid (§ 307 Abs. 1) entsprochen, so ist eine gegen den den aufgehobenen Bescheid ersetzenden Bescheid (§ 299 Abs. 2 bzw. § 300 Abs. 3) oder eine gegen die Sachentscheidung (§ 307 Abs. 1) gerichtete Bescheidbeschwerde mit Beschwerdevorentscheidung (§ 262) oder mit Beschluss (§ 278) als gegenstandslos zu erklären.
 
 ## § 262
 <!-- {"label":"§ 262","id":"NOR40145149","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
@@ -2096,7 +2098,7 @@ so ist der angefochtene Bescheid nach jeder Richtung abzuändern, aufzuheben ode
 (4) § 281 gilt sinngemäß für Beschwerdevorentscheidungen; § 281 Abs. 2 allerdings nur, soweit sich aus der in § 278 Abs. 3 oder in § 279 Abs. 3 angeordneten Bindung nicht anderes ergibt.
 
 ## § 264
-<!-- {"label":"§ 264","id":"NOR40145099","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 264","id":"NOR40161289","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 **10. Vorlageantrag**
 § 264. (1) Gegen eine Beschwerdevorentscheidung kann innerhalb eines Monats ab Bekanntgabe (§ 97) der Antrag auf Entscheidung über die Bescheidbeschwerde durch das Verwaltungsgericht gestellt werden (Vorlageantrag).
@@ -2110,6 +2112,7 @@ so ist der angefochtene Bescheid nach jeder Richtung abzuändern, aufzuheben ode
 - c) § 255 (Verzicht),
 - d) § 256 (Zurücknahme),
 - e) § 260 Abs. 1 (Unzulässigkeit, nicht fristgerechte Einbringung).
+(5) Die Zurückweisung nicht zulässiger oder nicht fristgerecht eingebrachter Vorlageanträge obliegt dem Verwaltungsgericht.
 
 ## § 265
 <!-- {"label":"§ 265","id":"NOR40145100","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
@@ -2170,7 +2173,7 @@ so ist der angefochtene Bescheid nach jeder Richtung abzuändern, aufzuheben ode
 (3) Von der Abgabenbehörde erlassene Aussetzungsbescheide verlieren ihre Wirksamkeit, sobald die Partei (§ 78) die Fortsetzung des Beschwerdeverfahrens beantragt.
 
 ## § 272
-<!-- {"label":"§ 272","id":"NOR40149207","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
+<!-- {"label":"§ 272","id":"NOR40161290","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 **17. Verfahren**
 § 272. (1) Sind für die Erledigung von Beschwerden durch Bundesgesetz oder durch Landesgesetz Senate vorgesehen, so richtet sich das Verfahren, soweit gesetzlich nicht anderes angeordnet ist, nach den folgenden Bestimmungen.
@@ -2180,9 +2183,9 @@ so ist der angefochtene Bescheid nach jeder Richtung abzuändern, aufzuheben ode
   - b) im Vorlageantrag (§ 264),
   - c) in der Beitrittserklärung (§ 258 Abs. 1) oder
   - d) wenn ein Bescheid gemäß § 253 an die Stelle eines mit Bescheidbeschwerde angefochtenen Bescheides tritt, innerhalb eines Monats nach Bekanntgabe (§ 97) des späteren Bescheides oder
-- 2. wenn dies der Berichterstatter verlangt.
+- 2. wenn dies der Einzelrichter verlangt.
 (3) Ein Verlangen nach Abs. 2 Z 2 ist zulässig, wenn der Entscheidung grundsätzliche Bedeutung zukommt, insbesondere weil der Bescheid von der Rechtsprechung des Verwaltungsgerichts abweicht, eine solche Rechtsprechung fehlt, die zu lösende Rechtsfrage in der bisherigen Rechtsprechung nicht einheitlich beantwortet wird oder wenn ein Antrag des Verwaltungsgerichtes beim Verfassungsgerichtshof wegen Gesetzwidrigkeit von Verordnungen oder wegen Verfassungswidrigkeit von Gesetzen gestellt werden soll oder bei Annahme einer Verdrängung nationalen Rechts durch Unionsrecht. Ein solches Verlangen ist weiters zulässig, wenn die Verbindung von Beschwerden, über die der Senat zu entscheiden hat, mit Beschwerden, über die ansonsten der Einzelrichter zu entscheiden hätte, zu einem gemeinsamen Verfahren insbesondere zur Vereinfachung und Beschleunigung des Verfahrens zweckmäßig ist. Das Verlangen ist zu begründen; es kann bis zur Bekanntgabe (§ 97) der Entscheidung über die Beschwerde gestellt werden.
-(4) Obliegt die Entscheidung über Beschwerden dem Senat, so können die dem Verwaltungsgericht gemäß § 269 Abs. 1 und 2 eingeräumten Rechte zunächst vom Berichterstatter ausgeübt werden. Diesem obliegen auch zunächst die Erlassung von Mängelbehebungsaufträgen (§ 85 Abs. 2), von Aufträgen gemäß § 86a Abs. 1 und von Gegenstandsloserklärungen (§ 256 Abs. 3) sowie die Verfügung der Aussetzung der Entscheidung gemäß § 271 Abs. 1.
+(4) Obliegt die Entscheidung über Beschwerden dem Senat, so können die dem Verwaltungsgericht gemäß § 269 eingeräumten Rechte zunächst vom Berichterstatter ausgeübt werden. Diesem obliegen auch zunächst die Erlassung von Mängelbehebungsaufträgen (§ 85 Abs. 2), von Aufträgen gemäß § 86a Abs. 1 und von Gegenstandsloserklärungen (§ 256 Abs. 3) sowie die Verfügung der Aussetzung der Entscheidung gemäß § 271 Abs. 1.
 (5) Berichtigungen (§ 293, § 293a und § 293b) und Aufhebungen zur Klaglosstellung (§ 289) der vom Einzelrichter erlassenen Erkenntnisse und Beschlüsse obliegen dem Einzelrichter, wenn jedoch der Senat entschieden hat, dem Senat.
 
 ## § 273
@@ -2193,7 +2196,7 @@ so ist der angefochtene Bescheid nach jeder Richtung abzuändern, aufzuheben ode
 (3) Ein Mitglied des Senates, bei dem einer der im § 76 Abs. 1 aufgezählten Befangenheitsgründe zutrifft, hat hievon dem Senatsvorsitzenden Mitteilung zu machen.
 
 ## § 274
-<!-- {"label":"§ 274","id":"NOR40145108","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 274","id":"NOR40161291","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 § 274. (1) Über die Beschwerde hat eine mündliche Verhandlung stattzufinden,
 - 1. wenn es beantragt wird
@@ -2201,7 +2204,7 @@ so ist der angefochtene Bescheid nach jeder Richtung abzuändern, aufzuheben ode
   - b) im Vorlageantrag (§ 264),
   - c) in der Beitrittserklärung (§ 258 Abs. 1) oder
   - d) wenn ein Bescheid gemäß § 253 an die Stelle eines mit Bescheidbeschwerde angefochtenen Bescheides tritt, innerhalb eines Monates nach Bekanntgabe (§ 97) des späteren Bescheides, oder
-- 2. wenn es der Berichterstatter für erforderlich hält.
+- 2. Wenn es der Einzelrichter bzw. der Berichterstatter für erforderlich hält.
 (2) Obliegt die Entscheidung über die Beschwerde dem Senat, so hat eine mündliche Verhandlung weiters stattzufinden,
 - 1. wenn es der Senatsvorsitzende für erforderlich hält oder
 - 2. wenn es der Senat auf Antrag eines Mitglieds beschließt.
@@ -2258,20 +2261,20 @@ so kann das Verwaltungsgericht mit Beschluss die Beschwerde durch Aufhebung des 
 (3) Im Verfahren betreffend Bescheide, die Erkenntnisse (Abs. 1) abändern, aufheben oder ersetzen, sind die Abgabenbehörden an die für das Erkenntnis maßgebliche, dort dargelegte Rechtsanschauung gebunden. Dies gilt auch dann, wenn das Erkenntnis einen kürzeren Zeitraum als der spätere Bescheid umfasst.
 
 ## § 280
-<!-- {"label":"§ 280","id":"NOR40145113","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 280","id":"NOR40161292","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 § 280. (1) Ausfertigungen von Erkenntnissen und Beschlüssen der Verwaltungsgerichte haben zu enthalten:
-  - a) den Namen des Richters,
-  - b) die Namen der Parteien des Beschwerdeverfahrens und ihrer Vertreter,
-  - c) die Bezeichnung des angefochtenen Bescheides,
-  - d) den Spruch, einschließlich der Entscheidung, ob eine Revision beim Verwaltungsgerichtshof nach Art. 133 Abs. 4 B-VG zulässig ist,
-  - e) die Begründung.
+- a) den Namen des Richters,
+- b) die Namen der Parteien des Beschwerdeverfahrens und ihrer Vertreter,
+- c) die Bezeichnung des angefochtenen Bescheides,
+- d) den Spruch, einschließlich der Entscheidung, ob eine Revision beim Verwaltungsgerichtshof nach Art. 133 Abs. 4 B-VG zulässig ist,
+- e) die Begründung.
 (2) Ausfertigungen von Erkenntnissen und Beschlüssen der Senate haben überdies die Namen der Senatsmitglieder und des etwa beigezogenen Schriftführers zu enthalten. Sie sind vom Senatsvorsitzenden zu unterfertigen.
 (3) Erkenntnisse sind im Namen der Republik zu verkünden und auszufertigen
-(4) Ausfertigungen von Erkenntnissen haben eine Belehrung über die Möglichkeit der Erhebung einer Beschwerde an den Verfassungsgerichtshof und einer ordentlichen oder außerordentlichen Revision an den Verwaltungsgerichtshof zu enthalten. Das Verwaltungsgericht hat ferner hinzuweisen:
-  - a) auf die bei der Einbringung einer solchen Beschwerde bzw. Revision einzuhaltenden Fristen;
-  - b) auf die gesetzlichen Erfordernisse der Einbringung einer solchen Beschwerde bzw. Revision durch einen bevollmächtigten Rechtsanwalt (bei Beschwerden) bzw. durch einen bevollmächtigten Rechtsanwalt oder Wirtschaftstreuhänder (bei Revisionen);
-  - c) auf die für eine solche Beschwerde bzw. Revision zu entrichtenden Eingabengebühren.
+(4) Ausfertigungen von Erkenntnissen und Beschlüssen haben eine Belehrung über die Möglichkeit der Erhebung einer Beschwerde an den Verfassungsgerichtshof und einer ordentlichen oder außerordentlichen Revision an den Verwaltungsgerichtshof zu enthalten. Das Verwaltungsgericht hat ferner hinzuweisen:
+- a) auf die bei der Einbringung einer solchen Beschwerde bzw. Revision einzuhaltenden Fristen;
+- b) auf die gesetzlichen Erfordernisse der Einbringung einer solchen Beschwerde bzw. Revision durch einen bevollmächtigten Rechtsanwalt (bei Beschwerden) bzw. durch einen bevollmächtigten Rechtsanwalt oder Wirtschaftstreuhänder (bei Revisionen);
+- c) auf die für eine solche Beschwerde bzw. Revision zu entrichtenden Eingabengebühren.
 
 ## § 281
 <!-- {"label":"§ 281","id":"NOR40145114","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
@@ -2359,12 +2362,12 @@ so kann das Verwaltungsgericht mit Beschluss die Beschwerde durch Aufhebung des 
 (2) Für solche Beschlüsse gelten die §§ 293, 303, 304 und 307 sinngemäß. Solche Maßnahmen obliegen dem Verwaltungsgericht.
 
 ## § 288
-<!-- {"label":"§ 288","id":"NOR40145122","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 288","id":"NOR40161293","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 **23. Zweistufiger Instanzenzug bei Gemeinden**
 § 288. (1) Besteht ein zweistufiger Instanzenzug für Angelegenheiten des eigenen Wirkungsbereiches der Gemeinden, so gelten für das Berufungsverfahren die für Bescheidbeschwerden und für den Inhalt der Berufungsentscheidungen die für Beschwerdevorentscheidungen anzuwendenden Bestimmungen sinngemäß. Weiters sind die Beschwerden betreffenden Bestimmungen (insbesondere die §§ 76 Abs. 1 lit. d, 209a, 212 Abs. 4, 212a und 254) sowie § 93 Abs. 3 lit. b und Abs. 4 bis 6 sinngemäß anzuwenden.
 (2) Im Berufungsverfahren sind die §§ 278 und 279 Abs. 3 (Aufhebung unter Zurückverweisung, Bindung an Rechtsanschauung) nicht anzuwenden.
-(3) Besteht ein zweistufiger Instanzenzug (Abs. 1), so sind die §§ 262 bis 264 (Beschwerdevorentscheidung, Vorlageantrag) im Beschwerdeverfahren nicht anzuwenden.
+(3) Besteht ein zweistufiger Instanzenzug (Abs. 1), so sind die §§ 262 bis 264 (Beschwerdevorentscheidung, Vorlageantrag) weder im Berufungsverfahren noch im Beschwerdeverfahren anzuwenden. § 300 gilt sinngemäß ab Einbringung der gegen die Entscheidung über die Berufung gerichteten Bescheidbeschwerde.
 
 ## § 289
 <!-- {"label":"§ 289","id":"NOR40145123","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
@@ -2638,7 +2641,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40149209","since":"2013-04-18","amended_by":"BGBl. I Nr. 70/2013"} -->
+<!-- {"label":"§ 323","id":"NOR40161294","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 § 323. (1) Dieses Bundesgesetz tritt am 1. Jänner 1962 in Kraft.
 (2) § 44 Abs. 2 und die Bezeichnung des früheren § 323 Abs. 2 als § 324 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -2686,6 +2689,8 @@ Die §§ 212 Abs. 2 und 212a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr
 (38) Die am 31. Dezember 2013 bei dem unabhängigen Finanzsenat als Abgabenbehörde zweiter Instanz anhängigen Berufungen und Devolutionsanträge sind vom Bundesfinanzgericht als Beschwerden im Sinn des Art. 130 Abs. 1 B-VG zu erledigen. Solche Verfahren betreffende Anbringen wirken mit 1. Jänner 2014 auch gegenüber dem Bundesfinanzgericht. Die Ausfertigung von noch vor dem 1. Jänner 2014 verkündeten Rechtsmittelentscheidungen hat jedoch noch im Namen des unabhängigen Finanzsenates als Abgabenbehörde zweiter Instanz nach den zum 31. Dezember 2013 geltenden Verfahrensbestimmungen zu erfolgen. Nach dem 31. Dezember 2013 wirksam werdende Erledigungen des unabhängigen Finanzsenates als Abgabenbehörde zweiter Instanz gelten als Erledigungen des Bundesfinanzgerichtes.
 (39) Soweit zum 31. Dezember 2013 eine Befugnis zur geschäftsmäßigen Vertretung im Abgabenverfahren vor den Abgabenbehörden zweiter Instanz besteht, ist diese auch im Beschwerdeverfahren vor den Verwaltungsgerichten gegeben.
 (40) Die §§ 2a, 201 Abs. 2 und 3, 272 Abs. 5 und 295 Abs. 4, jeweils in der Fassung des Bundesgesetzes, BGBl. I Nr. 70/2013, treten mit 1. Jänner 2014 in Kraft.
+(41) Die §§ 81 Abs. 10, 86a, 185, 207 Abs. 2, 261 Abs. 2, 264 Abs. 5, 272 Abs. 2 und 4, 274 Abs. 1, 280 und 288 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014 treten mit 1. März 2014 in Kraft.
+(42) Wurde eine Berufung vor dem 1. Jänner 2014, ohne vorher eine Berufungsvorentscheidung zu erlassen, der Abgabenbehörde zweiter Instanz vorgelegt, so ist § 262 (Erlassung einer Beschwerdevorentscheidung) nicht anwendbar.
 
 ## § 323a
 <!-- {"label":"§ 323a","id":"NOR40118966","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
