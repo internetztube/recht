@@ -124,17 +124,17 @@ Tarifpost
 **2 Amtliche Ausfertigungen**
 | vom ersten Bogen |
 | feste Gebühr |
-| (1) 1. | Erteilung einer Befugnis oder Anerkennung einer Befähigung oder sonstigen gesetzlichen Voraussetzung zur Ausübung einer Erwerbstätigkeit, sofern nicht unten besonders angeführt ……...………………….............. | 83,60 Euro, |
-| 2. | Ernennung zum Notare, Handelsmakler, Zulassung als Steuerberater oder Wirtschaftsprüfer, Eintragung als Rechtsanwalt oder Patentanwalt ……. | 285,90 Euro, |
+| (1) 1. | Erteilung einer Befugnis oder Anerkennung einer Befähigung oder sonstigen gesetzlichen Voraussetzung zur Ausübung einer Erwerbstätigkeit, sofern nicht unten besonders angeführt ……...…………………......... | 83,60 Euro, |
+| 2. | Ernennung zum Notare, Handelsmakler, Zulassung als Steuerberater oder Wirtschaftsprüfer, Eintragung als Rechtsanwalt oder Patentanwalt …… | 285,90 Euro, |
 | 3. | Verleihung der österreichischen Staatsbürgerschaft |
-| a) | in den Fällen des § 10 StbG, soweit es sich nicht um solche des § 10 Abs. 4 StbG handelt, ………………………………………………. | 976,80 Euro, |
+| a) | in den Fällen des § 10 StbG, soweit es sich nicht um solche des § 10 Abs. 4 StbG handelt, ……………………………………………….…. | 976,80 Euro, |
 | b) | in den Fällen der §§ 10 Abs. 4, 11a Abs. 2, 11b oder 12 Abs. 2 StbG | 217,10 Euro, |
-| c) | in den Fällen der §§ 12 Abs. 1 Z 3, 17 und 25 StbG ..……………. | 217,10 Euro, |
-| d) | in anderen als in lit. a bis c genannten Fällen …..………………… | 759,70 Euro, |
-| 4. | Bergführerbücher ………………….…………………………….……… | 16,50 Euro, |
-| 5. | Trägerlegitimationen …………………………………………………… | 14,30 Euro, |
-| 6. | Ausstellung eines Leichenpasses ……………………………………….. | 83,60 Euro, |
-| 7. | Bewilligung zur Enterdigung einer Leiche …………………………….. | 83,60 Euro, |
+| c) | in den Fällen der §§ 12 Abs. 1 Z 3, 17 und 25 StbG ..………… | 217,10 Euro, |
+| d) | in anderen als in lit. a bis c genannten Fällen …..……………… | 759,70 Euro, |
+| 4. | Bergführerbücher ………………….…………………………….…… | 16,50 Euro, |
+| 5. | Trägerlegitimationen ………………………………………………… | 14,30 Euro, |
+| 6. | Ausstellung eines Leichenpasses …………………………………….. | 83,60 Euro, |
+| 7. | Bewilligung zur Enterdigung einer Leiche …………………………… | 83,60 Euro, |
 | 8. | Erteilung einer bergrechtlichen Suchbewilligung oder Verlängerung von deren Geltungsdauer, Erteilung einer bergrechtlichen Bewilligung zum Suchen und Erforschen nichtkohlenwasserstofführender geologischer Strukturen …………………………………………………………… | 382,60 Euro, |
 | 9. | a) | Verleihung einer Bergwerksberechtigung für ein Grubenmaß oder eine Überschar, Genehmigung der Übertragung einer Bergwerksberechtigung durch Rechtsgeschäft unter Lebenden … | 95,60 Euro, |
 | b) | Anerkennung eines bergrechtlichen Gewinnungsfeldes, Erteilung einer bergrechtlichen Speicherbewilligung oder Genehmigung der Übertragung einer Speicherbewilligung durch Rechtsgeschäft unter Lebenden ………………………………………………………… | 797 Euro, |
@@ -244,20 +244,20 @@ Tarifpost
 | 1. | auf Antrag |
 | a) | befristeter Aufenthaltstitel (§ 8 Abs. 1 Z 1 bis 6, 8 und 10 NAG) .....………..……..…. | 20 Euro, |
 | bei Minderjährigen ....…………...………………………………………..…..…. | 50 Euro |
-| b) | unbefristeter Aufenthaltstitel (§ 8 Abs. 1 Z 7 und 9 NAG) …………………….. | 70 Euro, |
+| b) | unbefristeter Aufenthaltstitel (§ 8 Abs. 1 Z 7 NAG) ……………………........... | 70 Euro, |
 | bei Minderjährigen ………………..………………………………………….… | 100 Euro |
 | 2. | von Amts wegen ……………………………………………….…………….…..… | 100 Euro. |
 (5a) Ausstellung
 | 1. | einer Anmeldebescheinigung (§ 9 Abs. 1 Z 1 NAG) oder einer Bescheinigung des Daueraufenthalts (§ 9 Abs. 2 Z 1 NAG) …………………………………………... | 15 Euro |
 | 2. | einer Daueraufenthaltskarte (§ 9 Abs. 2 Z 2 NAG) oder einer Aufenthaltskarte für Angehörige eines EWR-Bürgers (§ 9 Abs. 1 Z 2 NAG) ……………..……………. | 56 Euro |
-(5b) Abnahme der erforderlichen erkennungsdienstlichen Daten bei Antragstellung oder Erteilung von Amts wegen (§ 19 Abs. 4 und 10 NAG)…………………………………………20 Euro
+(5b) Abnahme der erforderlichen erkennungsdienstlichen Daten bei Antragstellung oder Erteilung von Amts wegen ................................................................…………………………………………20 Euro
 Erfolgt die Abnahme dieser Daten durch eine Behörde eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft der Betrag zur Gänze zu.
 (5c) Ausstellung einer
 | 1. | Karte für Geduldete (§ 46a FPG) …….…………………………………………... | 26,30 Euro |
 | 2. | Identitätskarte für Fremde (§ 94a FPG) ……………...……………..……………. | 56 Euro |
 | 3. | eines Lichtbildausweises für EWR-Bürger (§ 9 Abs. 3 NAG) …………………... | 56 Euro. |
-(6) Die Erteilung von Aufenthaltstiteln gemäß Abs. 5, die Dokumentationen des gemeinschaftsrechtlichen Aufenthaltsrechts gemäß Abs. 5a und Schriften gemäß Abs. 5c sind von den Verwaltungsabgaben des Bundes befreit.
-(7) Hinsichtlich des Entstehens der Gebührenschuld, des Gebührenschuldners sowie des Pauschalbetrages bei Aufenthaltstiteln gemäß Abs. 5, bei Dokumentationen des gemeinschaftsrechtlichen Aufenthaltsrechts gemäß Abs. 5a sowie bei Schriften gemäß Abs. 5c gelten die Abs. 3 und 4 sinngemäß mit der Maßgabe, dass der Pauschalbetrag im Falle des Abs. 5 Z 1 lit. a 20 Euro, im Falle des Abs. 5 Z 1 lit. b und Z 2 35 Euro je erteiltem Aufenthaltstitel, im Falle des Abs. 5a Z 1 3 Euro und im Falle des Abs. 5a Z 2 35 Euro je ausgestellter Dokumentation des gemeinschaftsrechtlichen Aufenthaltsrechts, beträgt. Im Falle des Abs. 5c Z 1 steht der Gebietskörperschaft der gesamte Betrag, im Falle des Abs. 5c Z 2 und 3 der Betrag von 35 Euro zu. Bei Abnahme der Daten nach Abs. 5b sind für das Entstehen der Gebührenschuld § 11 Abs. 1 Z 3 und für die Person des Gebührenschuldners § 13 Abs. 1 Z 3 anzuwenden. Die Behörde darf Aufenthaltstitel (Abs. 5), Dokumentationen des gemeinschaftsrechtlichen Aufenthaltsrechts (Abs. 5a) sowie Schriften gemäß Abs. 5c nur nach erfolgter Entrichtung der Gebühr aushändigen.
+(6) Die Erteilung von Aufenthaltstiteln gemäß Abs. 5, die Dokumentationen des unionsrechtlichen Aufenthaltsrechts gemäß Abs. 5a und Schriften gemäß Abs. 5c sind von den Verwaltungsabgaben des Bundes befreit.
+(7) Hinsichtlich des Entstehens der Gebührenschuld, des Gebührenschuldners sowie des Pauschalbetrages bei Aufenthaltstiteln gemäß Abs. 5, bei Dokumentationen des unionsrechtlichen Aufenthaltsrechts gemäß Abs. 5a sowie bei Schriften gemäß Abs. 5c gelten die Abs. 3 und 4 sinngemäß mit der Maßgabe, dass der Pauschalbetrag im Falle des Abs. 5 Z 1 lit. a 20 Euro, im Falle des Abs. 5 Z 1 lit. b und Z 2 35 Euro je erteiltem Aufenthaltstitel, im Falle des Abs. 5a Z 1 3 Euro und im Falle des Abs. 5a Z 2 35 Euro je ausgestellter Dokumentation des unionsrechtlichen Aufenthaltsrechts, beträgt. Im Falle des Abs. 5c Z 1 steht der Gebietskörperschaft der gesamte Betrag, im Falle des Abs. 5c Z 2 und 3 der Betrag von 35 Euro zu. Bei Abnahme der Daten nach Abs. 5b sind für das Entstehen der Gebührenschuld § 11 Abs. 1 Z 3 und für die Person des Gebührenschuldners § 13 Abs. 1 Z 3 anzuwenden. Die Behörde darf Aufenthaltstitel (Abs. 5), Dokumentationen des unionsrechtlichen Aufenthaltsrechts (Abs. 5a) sowie Schriften gemäß Abs. 5c nur nach erfolgter Entrichtung der Gebühr aushändigen.
 Tarifpost
 **9 Reisedokumente**
 (1) Reisepässe
