@@ -80,17 +80,18 @@ bei eingetragenen Personengesellschaften außerdem:
 - 7. der Tag der Einreichung des Jahres- und Konzernabschlusses sowie deren Abschlußstichtag, falls die Einreichung des Jahresabschlusses oder des Konzernabschlusses vorgeschrieben ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40130203","since":"2011-08-01","amended_by":"BGBl. I Nr. 53/2011"} -->
+<!-- {"label":"§ 5","id":"NOR40161269","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 § 5. Bei Aktiengesellschaften und Gesellschaften mit beschränkter Haftung sind ferner einzutragen:
 - 1. Name und Geburtsdatum des Vorsitzenden seiner Stellvertreter und der übrigen Mitglieder des Aufsichtsrats;
 - 2. die Höhe des Grund- oder Stammkapitals, dessen Erhöhung oder Herabsetzung und die darauf gerichteten Beschlüsse sowie bei Aktiengesellschaften die Art der Aktien (Nennbetragsaktien oder Stückaktien) und bei Stückaktien deren Zahl;
+- 2a. bei Gesellschaften mit beschränkter Haftung gegebenenfalls die Inanspruchnahme der Gründungsprivilegierung (§ 10b GmbHG);
 - 3. der Tag der Einreichung des Jahres- und Konzernabschlusses (§§ 277 bis 280 UGB) sowie deren Abschlußstichtag;
 - 4. die Verschmelzung in den Fällen der §§ 219 ff Aktiengesetz 1965, die Vermögensübertragung in den Fällen der §§ 235 ff Aktiengesetz 1965, die Umwandlung in den Fällen der §§ 239 ff Aktiengesetz 1965 und nach dem UmwG, die Verschmelzung nach §§ 96 ff GmbHG, die Spaltung nach dem SpaltG sowie die grenzüberschreitende Verschmelzung nach dem EU-VerschG;
 - 4a. die beabsichtigte Verschmelzung durch Übertragung des Vermögens der Gesellschaft auf eine Kapitalgesellschaft oder eine Europäische Gesellschaft (SE) mit Sitz im Ausland und die Erfüllung der Gründungsbedingungen für die beabsichtigte Gründung einer Holding-SE;
 - 4b. bei börsenotierten Aktiengesellschaften (§ 3 AktG) der Umstand der Börsenotierung und die Adresse der Internetseite der Gesellschaft;
 - 5. Urteile, durch die eine Aktiengesellschaft, eine Gesellschaft mit beschränkter Haftung oder ein in das Firmenbuch eingetragener Beschluß der Hauptversammlung einer Aktiengesellschaft oder der Generalversammlung einer Gesellschaft mit beschränkter Haftung rechtskräftig für nichtig erklärt werden;
-- 6. bei Gesellschaften mit beschränkter Haftung außerdem Name und Geburtsdatum der Gesellschafter, gegebenenfalls ihre Firmenbuchnummer sowie ihre Stammeinlagen und die darauf geleisteten Einzahlungen; gehören alle Anteile an einer Aktiengesellschaft alleine oder neben der Gesellschaft einem Aktionär, dieser Umstand sowie sein Name, gegenenfalls sein Geburtsdatum bzw. seine Firmenbuchnummer.
+- 6. bei Gesellschaften mit beschränkter Haftung außerdem Name und Geburtsdatum der Gesellschafter, gegebenenfalls ihre Firmenbuchnummer, ihre Stammeinlagen, gegebenenfalls ihre gründungsprivilegierten Stammeinlagen (§ 10b Abs. 2 GmbHG), und die darauf geleisteten Einzahlungen; gehören alle Anteile an einer Aktiengesellschaft alleine oder neben der Gesellschaft einem Aktionär, dieser Umstand sowie sein Name, gegebenenfalls sein Geburtsdatum bzw. seine Firmenbuchnummer.
 
 ## § 5a
 <!-- {"label":"§ 5a","id":"NOR40078457","since":"2006-08-18","amended_by":"BGBl. I Nr. 103/2006"} -->
@@ -373,7 +374,7 @@ bei eingetragenen Personengesellschaften außerdem:
 § 42. Die §§ 39 bis 41 finden auf Erwerbs- und Wirtschaftsgenossenschaften mit der Maßgabe Anwendung, daß bei Genossenschaften, die einem Revisionsverband angeschlossen sind, im Fall des § 40 Abs. 1 und 2 der Revisionsverband an die Stelle der gesetzlichen Interessenvertretung tritt.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40130205","since":"2011-07-28","amended_by":"BGBl. I Nr. 53/2011"} -->
+<!-- {"label":"§ 43","id":"NOR40161270","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 **In-Kraft-Treten**
 § 43. (1) §§ 5a, 6 Z 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2006 treten am 18. August 2006 in Kraft.“
@@ -384,6 +385,7 @@ bei eingetragenen Personengesellschaften außerdem:
 (6) § 3 Abs. 1 Z 14, die Überschrift vor § 39 und § 39 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft. § 3 Abs. 1 Z 14a tritt mit Ablauf des 31. Juli 2010 außer Kraft.
 (7) Die §§ 22 Abs. 1 und 24 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft; § 24 ist auf Pflichtverstöße anzuwenden, die nach dem 1. Jänner 2011 gesetzt werden.
 (8) § 3 Abs. 3, § 5 Z 4b und § 11 in der Fassung des Gesellschaftsrechts-Änderungsgesetzes 2011, BGBl. I Nr. 53/2011, treten mit 1. August 2011 in Kraft. Die Anmeldung gemäß § 5 Z 4b ist bis zum 31. Juli 2012 vorzunehmen.
+(9) § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014 tritt mit 1. März 2014 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160382","since":"1999-07-01"} -->
