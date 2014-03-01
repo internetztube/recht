@@ -26,7 +26,7 @@ beinhalten.
 (4) Den in diesem Bundesgesetz angeführten Arbeitsplätzen, bei denen auf die für Beamte geltenden Bewertungs- und Zuordnungsbestimmungen des BDG 1979 abgestellt wird, sind Arbeitsplätze von Vertragsbediensteten gleichzuhalten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12113957","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 2","id":"NOR40160128","since":"2014-03-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Abschnitt II**
 **Auszuschreibende Funktionen und Arbeitsplätze**
@@ -40,6 +40,7 @@ beinhalten.
 - 1. Leiter der Parlamentsdirektion und dessen Stellvertreter,
 - 2. Leiter der Parlamentsdienste.
 (3) Abweichend von Abs. 1 sind in der Präsidentschaftskanzlei nur die Funktionen des Leiters der Präsidentschaftskanzlei und dessen Stellvertreters auszuschreiben.
+(4) Soll die Leitung einer Gruppe in einer Zentralstelle mit der Leitung einer der ihr zugeordneten Abteilungen verbunden sein, findet auf die Ausschreibung der Gruppenleitung anstelle der Abschnitte III bis V der Abschnitt Va sinngemäß Anwendung, wenn der Arbeitsplatz der Funktionsgruppe 7 der Verwendungsgruppe A 1 oder M BO 1 oder der Funktionsgruppe 12 der Verwendungsgruppe E 1 zugeordnet ist. § 15b Abs. 2 zweiter Satz gilt mit der Maßgabe, dass an die Stelle der betreffenden Sektion die betreffende Gruppe tritt.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40141482","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
