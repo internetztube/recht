@@ -13,24 +13,24 @@ language_status: "official"
 # Bundesministeriengesetz 1986
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40103925","since":"2009-02-01","amended_by":"BGBl. I Nr. 3/2009"} -->
+<!-- {"label":"§ 1","id":"NOR40161086","since":"2014-03-01","amended_by":"BGBl. I Nr. 11/2014"} -->
 
 **Abschnitt I**
 **Zahl der Bundesministerien**
 § 1. (1) Bundesministerien im Sinne des Art. 77 B-VG sind:
 - 1. das Bundeskanzleramt,
-- 2. das Bundesministerium für europäische und internationale Angelegenheiten,
+- 2. das Bundesministerium für Europa, Integration und Äußeres,
 - 3. das Bundesministerium für Arbeit, Soziales und Konsumentenschutz,
-- 4. das Bundesministerium für Finanzen,
-- 5. das Bundesministerium für Gesundheit,
-- 6. das Bundesministerium für Inneres,
-- 7. das Bundesministerium für Justiz,
-- 8. das Bundesministerium für Landesverteidigung und Sport,
-- 9. das Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft,
-- 10. das Bundesministerium für Unterricht, Kunst und Kultur,
-- 11. das Bundesministerium für Verkehr, Innovation und Technologie,
-- 12. das Bundesministerium für Wirtschaft, Familie und Jugend und
-- 13. das Bundesministerium für Wissenschaft und Forschung.
+- 4. das Bundesministerium für Bildung und Frauen,
+- 5. das Bundesministerium für Familien und Jugend,
+- 6. das Bundesministerium für Finanzen,
+- 7. das Bundesministerium für Gesundheit,
+- 8. das Bundesministerium für Inneres,
+- 9. das Bundesministerium für Justiz,
+- 10. das Bundesministerium für Landesverteidigung und Sport,
+- 11. das Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft,
+- 12. das Bundesministerium für Verkehr, Innovation und Technologie,
+- 13. das Bundesministerium für Wissenschaft, Forschung und Wirtschaft.
 (2) Soweit der Bundespräsident mit Entschließung gemäß Art. 77 Abs. 3 B-VG die sachliche Leitung bestimmter, zum Wirkungsbereich des Bundeskanzleramtes gehörender Angelegenheiten einem eigenen Bundesminister überträgt, führt dieser einen auf die ihm übertragenen Angelegenheiten hinweisenden Titel.
 
 ## § 2
@@ -169,22 +169,23 @@ language_status: "official"
 § 14. (Entfällt; Abschnitt A Art. IV Abs. 1 und 2 Z 2 der Kundmachung)
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40086323","since":"2007-03-01","amended_by":"BGBl. I Nr. 6/2007"} -->
+<!-- {"label":"§ 15","id":"NOR40161087","since":"2014-03-01","amended_by":"BGBl. I Nr. 11/2014"} -->
 
 **Abschnitt V**
 **Verkehr mit dem Ausland**
-§ 15. (1) Der Bundesminister für europäische und internationale Angelegenheiten kann im Rahmen seines Wirkungsbereiches mit Verordnung im Einvernehmen mit dem beteiligten Bundesminister ein anderes Bundesministerium als das Bundesministerium für europäische und internationale Angelegenheiten im Interesse der Verwaltungsvereinfachung ermächtigen, soweit dadurch weder völkerrechtliche noch außenpolitische Fragen berührt werden und soweit staatsvertragliche Vereinbarungen dem nicht entgegenstehen,
+§ 15. (1) Der Bundesminister für Europa, Integration und Äußeres kann im Rahmen seines Wirkungsbereiches mit Verordnung im Einvernehmen mit dem beteiligten Bundesminister ein anderes Bundesministerium als das Bundesministerium für Europa, Integration und Äußeres im Interesse der Verwaltungsvereinfachung ermächtigen, soweit dadurch weder völkerrechtliche noch außenpolitische Fragen berührt werden und soweit staatsvertragliche Vereinbarungen dem nicht entgegenstehen,
 - 1. zum Schriftverkehr mit ausländischen Staaten und sonstigen Völkerrechtssubjekten einschließlich internationaler Organisationen in Angelegenheiten des Wirkungsbereiches dieses Bundesministeriums;
 - 2. zur Verhandlung von Staatsverträgen, die Angelegenheiten des Wirkungsbereiches dieses Bundesministeriums zum Gegenstand haben;
 - 3. unbeschadet Art. 65 Abs. 1 B-VG zur Vertretung der Republik Österreich gegenüber internationalen Organisationen, die zur Behandlung von Angelegenheiten errichtet wurden, die in den Wirkungsbereich dieses Bundesministeriums fallen, und zum Verkehr mit diesen.
-(2) In der Verordnung gemäß Abs. 1 sind auch die Bedingungen und Auflagen festzulegen, die zur Erfüllung der Aufgaben notwendig sind, die dem Bundesministerium für europäische und internationale Angelegenheiten insbesondere auf dem Gebiet des Völkerrechts und der Außenpolitik vorbehalten bleiben.
-(3) Die gemäß Abs. 1 ermächtigten Bundesministerien haben mit den ausländischen Vertretungsbehörden in Österreich sowie mit den österreichischen Vertretungsbehörden im Ausland im Wege des Bundesministeriums für europäische und internationale Angelegenheiten zu verkehren.
+(2) In der Verordnung gemäß Abs. 1 sind auch die Bedingungen und Auflagen festzulegen, die zur Erfüllung der Aufgaben notwendig sind, die dem Bundesministerium für Europa, Integration und Äußeres insbesondere auf dem Gebiet des Völkerrechts und der Außenpolitik vorbehalten bleiben.
+(3) Die gemäß Abs. 1 ermächtigten Bundesministerien haben mit den ausländischen Vertretungsbehörden in Österreich sowie mit den österreichischen Vertretungsbehörden im Ausland im Wege des Bundesministeriums für Europa, Integration und Äußeres zu verkehren.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40005065","since":"2000-04-01","amended_by":"BGBl. I Nr. 16/2000"} -->
+<!-- {"label":"§ 16","id":"NOR40161088","since":"2014-03-01","amended_by":"BGBl. I Nr. 11/2014"} -->
 
 **Abschnitt VI**
 **Schlußbestimmungen**
+**Überleitung von Planstellen und Bediensteten**
 § 16. Wenn auf Grund von Änderungen dieses Bundesgesetzes Änderungen im Wirkungsbereich der Bundesministerien vorgesehen sind, so gilt für die davon betroffenen Planstellen und Bediensteten folgendes:
 - 1. Die für die Besorgung dieser Aufgaben bisher vorgesehenen Planstellen gehen in den entsprechenden Planstellenbereich des übernehmenden Bundesministeriums über oder bilden dort einen eigenen Planstellenbereich. Bedienstete, die ausschließlich oder überwiegend Aufgaben besorgen, die nunmehr in den Wirkungsbereich des übernehmenden Bundesministeriums fallen, werden in den entsprechenden Planstellenbereich dieses Bundesministeriums übernommen.
 - 2. Der Bundesminister, der das abgebende Bundesministerium leitet, hat nach Anhörung des zuständigen Zentralausschusses mit Bescheid festzustellen, welche Beamten des abgebenden Bundesministeriums ausschließlich oder überwiegend Aufgaben besorgen, die nunmehr in den Wirkungsbereich des übernehmenden Bundesministeriums fallen.
@@ -194,13 +195,15 @@ language_status: "official"
 - 6. Soweit dies in § 17b angeordnet ist oder sonst keine Zugehörigkeit zum Wirkungsbereich eines Personalvertretungsorgans gegeben wäre, erstreckt sich der Wirkungsbereich der Personalvertretungsorgane, die zum Zeitpunkt des Wirksamwerdens der Änderung beim abgebenden Bundesministerium eingerichtet sind, bis zum Ablauf ihrer Funktionsperiode weiterhin auf die in ein anderes Bundesministerium übernommenen Bediensteten.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40147748","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 17","id":"NOR40161089","since":"2014-03-01","amended_by":"BGBl. I Nr. 11/2014"} -->
 
+**Zuständigkeitsänderungen**
 § 17. Wenn auf Grund von Änderungen dieses Bundesgesetzes Änderungen im Wirkungsbereich der Bundesministerien vorgesehen sind, so gelten Zuständigkeitsvorschriften in besonderen Bundesgesetzen als entsprechend geändert.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR40040404","since":"2003-04-26","amended_by":"BGBl. I Nr. 17/2003"} -->
+<!-- {"label":"§ 17a","id":"NOR40161090","since":"2014-03-01","amended_by":"BGBl. I Nr. 11/2014"} -->
 
+**Inkrafttretens- und Übergangsbestimmungen zu Novellen**
 § 17a. (1) Abschnitt H Z 1 und Abschnitt M Z 13 des Teiles 2 der Anlage zu § 2 in der Fassung des Bundesgesetzes BGBl. Nr. 256/1993 tritt mit 1. Juli 1993 in Kraft.
 (2) § 17 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. Nr. 25/1993 treten mit 1. Jänner 1993 in Kraft.
 (3) § 9 in der Fassung des Bundesgesetzes BGBl. Nr. 550/1994 tritt mit 1. Jänner 1995 in Kraft.
@@ -286,8 +289,9 @@ language_status: "official"
 übernommenen Bediensteten anzuwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12011688","since":"1986-02-21"} -->
+<!-- {"label":"§ 18","id":"NOR40161092","since":"2014-03-01","amended_by":"BGBl. I Nr. 11/2014"} -->
 
+**Vollziehung**
 § 18. Mit der Vollziehung dieses Bundesgesetzes ist, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, die Bundesregierung betraut.
 
 ## Art. 2
@@ -374,7 +378,7 @@ Auf Grund der nach diesem Bundesgesetz eintretenden Änderungen im Wirkungsberei
 (Anm.: Abs. 3 Vollziehungsklausel der Novelle BGBl. Nr. 78/1987)
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40161147","since":"2014-02-18","amended_by":"BGBl. I Nr. 11/2014"} -->
+<!-- {"label":"Anl. 1","id":"NOR40161093","since":"2014-03-01","amended_by":"BGBl. I Nr. 11/2014"} -->
 
 **Anlage zu § 2**
 **Teil 1**
