@@ -72,49 +72,20 @@ Die Befreiung erfolgt im Wege der Vergütung (§ 12 Abs. 1 Z 3). Voraussetzung i
 (3) Die Normverbrauchsabgabe gehört nicht zur Bemessungsgrundlage.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40105896","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 6","id":"NOR40161297","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 **Tarif**
-§ 6. (1) Der Steuersatz beträgt für Motorräder 0,02% vervielfacht mit dem um 100 Kubikzentimeter verminderten Hubraum in Kubikzentimetern. Bei einem Hubraum von nicht mehr als 125 Kubikzentimetern beträgt der Steuersatz 0%.
-(2) Der Steuersatz beträgt für andere Kraftfahrzeuge
-- 1. mit Benzinmotoren 2% vervielfacht mit dem um drei Liter verminderten Kraftstoffverbrauch in Litern,
-- 2. mit Dieselmotoren 2% vervielfacht mit dem um zwei Liter verminderten Kraftstoffverbrauch in Litern,
-- 3. mit Motoren für andere Kraftstoffarten 2% vervielfacht mit dem um drei Liter verminderten Kraftstoffverbrauch in Liter; liegt ein Kraftstoffverbrauch in Kubikmeter Erdgas vor, gilt ein Normkubikmeter Erdgas als ein Liter Benzin,
-wobei jeweils der Gesamtverbrauch gemäß MVEG-Zyklus nach der EU-Richtlinie 1980/1268 in der Fassung der Richtlinie 2004/3/EG, ABl. Nr. L 49 vom 19.02.2004 S. 36 zugrunde zu legen ist. Bei einem Durchschnittsverbrauch von nicht mehr als drei Litern bzw. Kilogramm (bei Fahrzeugen mit Dieselmotor von nicht mehr als zwei Litern) beträgt der Steuersatz 0%.
-(3) Die errechneten Steuersätze sind auf volle Prozentsätze auf- oder abzurunden. Die Abgabe beträgt höchstens 16% der Bemessungsgrundlage.
-(4) Für die Berechnung des Durchschnittsverbrauchs sind die gemäß § 28 Abs. 3b KFG bekanntzugebenden Werte maßgebend. Besteht keine Verpflichtung zur Bekanntgabe des Gesamtverbrauchs gemäß MVEG-Zyklus, so hat bei Kraftfahrzeugen gemäß § 2 Z 2 der Steuerschuldner den Kraftstoffverbrauch durch eine Bestätigung des Herstellers des Kraftfahrzeuges nachzuweisen. Bei ausländischen Herstellern trifft die Verpflichtung den gemäß § 29 Abs. 2 KFG Bevollmächtigten. Wird keine derartige Bestätigung beigebracht, so ist der Steuersatz mit dem 0,2fachen der Leistung in Kilowatt anzunehmen.
-(5) Der Bundesminister für Verkehr, Innovation und Technologie hat auf Antrag des Abgabenschuldners oder des Bundesministers für Finanzen den Gesamtverbrauch gemäß MVEG-Zyklus festzustellen, wenn begründete Zweifel an den Angaben gemäß Abs. 4 bestehen. Dem Antrag ist ein Gutachten eines gemäß § 125 KFG bestellten Sachverständigen, der Bundesanstalt für Verkehr (§ 131 KFG) oder eines Ziviltechnikers beizulegen. Diese Werte treten an die Stelle der Werte nach Abs. 4. Sie sind dem Bundesminister für Finanzen mitzuteilen und von diesem im „Amtsblatt zur Wiener Zeitung” kundzumachen. Sie gelten ab dem der Kundmachung folgenden Kalendertag für alle Kraftfahrzeuge der beurteilten Type.
-(6) Die Steuer erhöht sich in jenen Fällen, in denen die Normverbrauchsabgabe nicht Teil der Bemessungsgrundlage für die Umsatzsteuer ist, um 20%.
-
-## § 6a
-<!-- {"label":"§ 6a","id":"NOR40143931","since":"2012-12-15"} -->
-
-§ 6a. (1) Die § 6 Abs. 2 bis 5 errechnete Steuer ändert sich auf Grund der folgenden Regelungen:
-- 1. Für Fahrzeuge, deren Ausstoß an CO2 geringer als 120 g/km ist, vermindert sich die Steuerschuld um höchstens 300 Euro.
-  - 2. a) Für Fahrzeuge, deren CO2-Ausstoß größer als 180 g/km ist, erhöht sich die Steuerschuld im Zeitraum vom 1. Juli 2008 bis zum 31. Dezember 2009 für den die Grenze von 180 g/km übersteigenden CO2-Ausstoß um 25 Euro je g/km.
-  - b) Für Fahrzeuge, deren CO2-Ausstoß größer als 160 g/km ist, erhöht sich die Steuerschuld ab dem 1. Jänner 2010 für den die Grenze von 160 g/km übersteigenden CO2-Ausstoß um 25 Euro je g/km.
-- 2a. Im Zeitraum zwischen dem 1. März 2011 und dem Ablauf des 31. Dezembers 2012 gilt Folgendes:
-  - a) Für Fahrzeuge, deren CO2Ausstoß größer als 160 g/km ist, erhöht sich die Steuerschuld für den die Grenze von 160 g/km übersteigenden CO2Ausstoß um 25 Euro je g/km.
-  - b) Darüber hinaus erhöht sich die Steuerschuld für Fahrzeuge, deren CO2Ausstoß größer als 180 g/km ist, um weitere 25 Euro je g/km CO2 für den die Grenze von 180 g/km übersteigenden CO2Ausstoß.
-  - c) Darüber hinaus erhöht sich die Steuerschuld für Fahrzeuge, deren CO2Ausstoß größer als 220 g/km ist, um weitere 25 Euro je g/km CO2 für den die Grenze von 220 g/km übersteigenden CO2Ausstoß.
-- 2b. Ab dem 1. Jänner 2013 gilt Folgendes:
-  - a) Für Fahrzeuge, deren CO2Ausstoß größer als 150 g/km ist, erhöht sich die Steuerschuld für den die Grenze von 150 g/km übersteigenden CO2Ausstoß um 25 Euro je g/km.
-  - b) Darüber hinaus erhöht sich die Steuerschuld für Fahrzeuge, deren CO2Ausstoß größer als 170 g/km ist, um weitere 25 Euro je g/km CO2 für den die Grenze von 170 g/km übersteigenden CO2Ausstoß.
-  - c) Darüber hinaus erhöht sich die Steuerschuld für Fahrzeuge, deren CO2Ausstoß größer als 210 g/km ist, um weitere 25 Euro je g/km CO2 für den die Grenze von 210 g/km übersteigenden CO2Ausstoß.
-- 3. Für Fahrzeuge mit Benzinantrieb, die die Schadstoffgrenze von 60 mg/km NOx bzw. für Fahrzeuge mit Dieselantrieb, die die Schadstoffgrenze von 80 mg/km NOx einhalten und bei denen die partikelförmigen Luftverunreinigungen nicht mehr als 0,005 g/km betragen, vermindert sich die Steuerschuld um höchstens 200 Euro.
-- 4. Für Fahrzeuge mit umweltfreundlichem Antriebsmotor (Hybridantrieb; Verwendung von Kraftstoff der Spezifikation E 85, von Methan in Form von Erdgas/Biogas, Flüssiggas oder Wasserstoff) vermindert sich die Steuerschuld bis zum Ablauf des 31. Dezember 2014 um höchstens 500 Euro.
-(2) Die Summe der Steuerverminderungen gemäß Abs. 1 darf den Betrag von 500 Euro nicht übersteigen. Die Berechnung kann zu keiner Gutschrift an Steuer führen.
-(3) Bei Fahrzeugen im Sinne des § 2 Z 2, für die kein CO2-Emissionswert vorliegt, gilt Folgendes:
-- 1. Liegt nur der Kraftstoffverbrauchswert gemäß § 6 Abs. 4 vor, dann gilt
-  - a) bei Fahrzeugen mit Benzinmotoren oder mit Motoren für andere Kraftstoffarten der Kraftstoffverbrauch vervielfacht mit 25 als CO2-Emissionswert und
-  - b) bei Fahrzeugen mit Dieselmotoren der Kraftstoffverbrauch vervielfacht mit 28 als CO2-Emissionswert.
-- 2. Liegt weder ein CO2-Emissionswert noch ein Kraftstoffverbrauchswert vor, ist der Kraftstoffverbrauch in Liter je 100 km nach folgender Formel zu berechnen:
-Ein Zehntel der Leistung in kW plus 3 bei Benzinmotoren oder
-ein Zehntel der Leistung in kW plus 2 bei Dieselmotoren.
-Wird vom Antragsteller der entsprechende CO2-Emissionswert oder Kraftstoffverbrauchswert nachgewiesen, ist dieser heranzuziehen.
-(4) Für Fahrzeuge im Sinne des § 2 Z 2, die mit Dieselmotoren angetrieben werden und bei denen die partikelförmigen Luftverunreinigungen mehr als 0,005 g/km betragen, erhöht sich die nach § 6 berechnete Steuer um 300 Euro.
-(5) Für die Befreiungen gemäß § 3 Z 3 sind Abs. 1 bis 4 nicht anzuwenden.
-(6) Bei Gebrauchtfahrzeugen, die unmittelbar aus dem übrigen Gemeinschaftsgebiet in das Inland gebracht werden, wird der Malus im Verhältnis zur Wertentwicklung des Fahrzeuges vermindert.
+§ 6. (1) Der Steuersatz bestimmt sich für Motorräder in Prozent nach der folgenden Formel: Der um 100 Kubikzentimeter verminderte Hubraum in Kubikzentimeter multipliziert mit 0,02. Bei einem Hubraum von nicht mehr als 125 Kubikzentimeter beträgt der Steuersatz 0%. Der Höchststeuersatz beträgt 20%.
+(2) Für andere Kraftfahrzeuge bestimmt sich der Steuersatz in Prozent nach der folgenden Formel: (CO2-Emissionswert in Gramm je Kilometer minus 90 Gramm) dividiert durch fünf. Der Höchststeuersatz beträgt 32%. Hat ein Fahrzeug einen höheren CO2-Ausstoß als 250 g/km, erhöht sich die Steuer für den die Grenze von 250 g/km übersteigenden CO2-Ausstoß um 20 Euro je Gramm CO2 pro Kilometer.
+Der maßgebliche CO2-Emissionswert ergibt sich aus dem CO2-Emissionswert des kombinierten Verbrauches laut Typen- bzw. Einzelgenehmigung gemäß Kraftfahrgesetz 1967 oder der EG-Typengenehmigung.
+(3) Die errechneten Steuersätze sind auf volle Prozentsätze auf- bzw. abzurunden. Die gemäß Abs. 2 errechnete Steuer ist um einen Abzugsposten zu vermindern, wenn kein Bonus gemäß Abs. 5 anzuwenden ist. Im Zeitraum von 1. März 2014 bis zum 31. Dezember 2014 beträgt der Abzugsposten für Fahrzeuge mit Dieselmotor 350 Euro, für Fahrzeuge mit anderen Kraftstoffarten 450 Euro. Im Kalenderjahr 2015 beträgt der Abzugsposten für alle Fahrzeuge 400 Euro und ab dem 1. Jänner 2016 300 Euro. Die Berechnung kann zu keiner Steuergutschrift führen.
+(4) Bei Fahrzeugen im Sinne des § 2 Z 2, für die kein CO2-Emissionswert vorliegt, gilt Folgendes:
+- 1. Liegt nur ein Kraftstoffverbrauch, aber kein CO2-Emissionswert vor, dann gilt bei Fahrzeugen mit Benzinmotoren oder mit Motoren für andere Kraftstoffarten der Kraftstoffverbrauch in Liter pro 100 Kilometer vervielfacht mit 25, bei Fahrzeugen mit Dieselmotoren vervielfacht mit 28 als CO2-Emissionswert.
+- 2. Liegt weder ein CO2-Emissionswert noch ein Kraftstoffverbrauchswert vor, wird der CO2-Emissionswert mit dem Zweifachen der Nennleistung des Verbrennungsmotors in Kilowatt angenommen.
+Wird vom Antragsteller der entsprechende CO2-Emissionswert oder Kraftstoffverbrauch nachgewiesen, ist dieser heranzuziehen.
+(5) Für Fahrzeuge mit umweltfreundlichem Antriebsmotor (Hybridantrieb, Verwendung von Kraftstoff der Spezifikation E 85, von Methan in Form von Erdgas/Biogas, Flüssiggas oder Wasserstoff) vermindert sich die Steuerschuld bis zum Ablauf des 31. Dezember 2015 um höchstens 600 Euro, wobei die Berechnung zu keiner Steuergutschrift führen kann.
+(6) Bei Gebrauchtfahrzeugen, die unmittelbar aus dem übrigen Gemeinschaftsgebiet in das Inland gebracht werden, ist bei Vorliegen der Voraussetzungen die vor dem 1. März 2014 geltende Rechtslage anzuwenden. Die Steuer ist in der Höhe zu bemessen, die im Zeitpunkt der erstmaligen Zulassung des Fahrzeuges in der Europäischen Union im Inland anzuwenden gewesen wäre, wobei für die Bonus-Malus-Berechnung die Wertentwicklung des Fahrzeuges zu berücksichtigen ist.
+(7) Wird für ein Fahrzeug nach der Lieferung durch den Fahrzeughändler oder der erstmaligen Zulassung beim unmittelbar folgenden umsatzsteuerpflichtigen Rechtsgeschäft über das Kraftfahrzeug die Normverbrauchsabgabe für die Berechnung des Entgelts einbezogen, dann ist dem Erwerber des Fahrzeuges ein Betrag von 16,67% der Normverbrauchsabgabe zu vergüten.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40119032","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
@@ -129,13 +100,13 @@ Wird vom Antragsteller der entsprechende CO2-Emissionswert oder Kraftstoffverbra
 (3) Im Fall der Änderung der Bemessungsgrundlage einer Lieferung oder des Durchschnittsverbrauchs entsteht die Steuerschuld mit Ablauf des Kalendermonats, in dem die Änderung eingetreten ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12051116","since":"1991-12-31"} -->
+<!-- {"label":"§ 8","id":"NOR40161298","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 **Änderung der Bemessungsgrundlage oder des Durchschnittsverbrauchs**
-§ 8. (1) Hat sich die Bemessungsgrundlage für eine steuerpflichtige Lieferung oder der Durchschnittsverbrauch (§ 6 Abs. 5) geändert, so ist eine Berichtigung für den Anmeldungszeitraum vorzunehmen, in dem die Änderung eingetreten ist.
+§ 8. (1) Hat sich die Bemessungsgrundlage für eine steuerpflichtige Lieferung oder der CO2-Emissionswert geändert, so ist eine Berichtigung für den Anmeldungszeitraum vorzunehmen, in dem die Änderung eingetreten ist.
 (2) Ist das Entgelt für eine steuerpflichtige Lieferung uneinbringlich geworden, so ist eine Berichtigung für den Anmeldungszeitraum vorzunehmen, in dem die Uneinbringlichkeit feststeht. Wird das Entgelt nachträglich vereinnahmt, so ist der Steuerbetrag erneut zu berichtigen.
 (3) Wurde die steuerpflichtige Lieferung des Kraftfahrzeuges vor der erstmaligen Zulassung zum Verkehr rückgängig gemacht, so ist der Steuerbetrag für den Anmeldungszeitraum der Rücklieferung zu berichtigen.
-(4) Ergeht in den Fällen des § 1 Z 3 ein Feststellungsbescheid (§ 6 Abs. 5), so ist die Abgabe bescheidmäßig festzusetzen.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 13/2014)
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12051117","since":"1991-12-31"} -->
@@ -200,7 +171,7 @@ Ist der Vorgang gemäß § 3 Z 4 lit. c befreit, darf eine Zulassung nur dann vo
 § 14. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40143930","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 15","id":"NOR40161299","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 **Inkrafttreten, Übergangsregelungen**
 § 15. (1) Dieses Bundesgesetz ist auf Vorgänge nach dem 31. Dezember 1991 anzuwenden.
@@ -217,6 +188,7 @@ Ist der Vorgang gemäß § 3 Z 4 lit. c befreit, darf eine Zulassung nur dann vo
 (12) § 1 Z 2 und 3, § 4 Z 1a, § 5 Abs. 1, § 7 Abs. 1 Z 1a, § 11 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2010 sind auf Vorgänge nach dem 30. Juni 2010 anzuwenden.
 (13) § 6a Abs. 1 Z 2a und 2b in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, ist auf Vorgänge nach dem 28. Februar 2011 anzuwenden.
 (14) § 6a Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2012, tritt mit 1. September 2012 in Kraft.
+(15) § 6 und § 8 Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014 sind auf Vorgänge nach dem 28. Februar 2014 anzuwenden. § 6a und § 8 Abs. 4 treten mit Ablauf des 28. Februar 2014 außer Kraft. Bei Fahrzeugen, für die ein unwiderruflicher schriftlicher Kaufvertrag vor dem 16. Februar 2014 abgeschlossen wurde und deren Lieferung gemäß § 1 Z 1 oder 2 vor dem 1. Oktober 2014 erfolgt, kann die bis zum 28. Februar 2014 geltende Rechtslage angewendet werden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40043818","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
