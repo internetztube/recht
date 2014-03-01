@@ -41,10 +41,10 @@ language_status: "official"
 (9) Werden den Steuergegenstand bestimmende Untergliederungen der Kombinierten Nomenklatur geändert, ohne daß dies Auswirkungen auf den Steuergegenstand hat, wie durch Einführung zusätzlicher Untergliederungen, so hat der Bundesminister für Finanzen die dadurch bewirkten Änderungen der Bezeichnung des Steuergegenstandes durch Aufnahme in den Gebrauchszolltarif (§ 45 Abs. 1 Zollrechts-Durchführungsgesetz) in Wirksamkeit zu setzen. Der Gebrauchszolltarif ist insoweit verbindlich.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40100997","since":"2009-06-01","amended_by":"BGBl. I Nr. 122/2008"} -->
+<!-- {"label":"§ 2","id":"NOR40161316","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 **Steuersätze**
-§ 2. (1) Die Alkoholsteuer beträgt 1 000 Euro je 100 l A (Regelsatz). Für Erzeugnisse, für welche die Steuerschuld nach dem 31. Mai 2000 und vor dem 1. Jänner 2002 entsteht, beträgt die Alkoholsteuer 13 800 S je 100 l A.
+§ 2. (1) Die Alkoholsteuer beträgt 1 200 Euro je 100 l A (Regelsatz).
 (2) Die Alkoholsteuer ermäßigt sich auf 54 vH des im Abs. 1 angeführten Steuersatzes für Alkohol, der
 - 1. unter Abfindung (§ 55) im Rahmen der Erzeugungsmenge (§ 65 Abs. 1) oder
 - 2. über Antrag in Verschlussbrennereien (§ 20) mit einer Jahreserzeugung bis zu 400 l A
@@ -1294,6 +1294,12 @@ Diese Verpflichtungen gelten vorbehaltlich des Abs. 7 nicht, wenn die technische
 (8) Für jede Beförderung von Alkohol unter Steueraussetzung aus einem Steuerlager in ein anderes Steuerlager im Steuergebiet, die mit einem elektronischen Verwaltungsdokument im Sinne des Abs. 2 eröffnet wird, entfällt die Verpflichtung zur Ausstellung eines Begleitdokuments nach § 42 in der vor dem Bundesgesetz BGBl. I Nr. 151/2009 geltenden Fassung.
 (9) Berechtigte Empfänger im Sinne des § 40 Abs. 1 Z 1 in der vor dem Bundesgesetz BGBl. I Nr. 151/2009 geltenden Fassung gelten als registrierte Empfänger im Sinne des § 40 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2009.
 (10) Bewilligungen als Beauftragte nach § 41 in der vor dem Bundesgesetz BGBl. I Nr. 151/2009 geltenden Fassung gelten bis zum Ablauf des 30. April 2010. Während dieses Zeitraums bleiben die den Beauftragten betreffenden gesetzlichen Verpflichtungen nach § 41 Abs. 1 und 4, § 55 Abs. 1 und § 71 Abs. 5 in der vor dem Bundesgesetz BGBl. I Nr. 151/2009 geltenden Fassung weiterhin aufrecht.
+
+## § 116h
+<!-- {"label":"§ 116h","id":"NOR40161317","since":"2014-03-01"} -->
+
+§ 116h. (1) § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014 tritt mit 1. März 2014 in Kraft.
+(2) § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2012 ist weiterhin auf Erzeugnisse anzuwenden, für welche die Steuerschuld vor dem 1. März 2014 entstanden ist.
 
 ## § 117
 <!-- {"label":"§ 117","id":"NOR12053445","since":"1995-01-01"} -->
