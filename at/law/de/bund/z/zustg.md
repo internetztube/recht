@@ -93,11 +93,11 @@ language_status: "official"
 - 2. über eine inländische Abgabestelle verfügt und diese der Behörde bekannt gegeben hat.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40148257","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 11","id":"NOR40192230","since":"2014-03-01","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **Besondere Fälle der Zustellung**
 § 11. (1) Zustellungen im Ausland sind nach den bestehenden internationalen Vereinbarungen oder allenfalls auf dem Weg, den die Gesetze oder sonstigen Rechtsvorschriften des Staates, in dem zugestellt werden soll, oder die internationale Übung zulassen, erforderlichenfalls unter Mitwirkung der österreichischen Vertretungsbehörden, vorzunehmen.
-(2) Zur Vornahme von Zustellungen an Ausländer oder internationale Organisationen, denen völkerrechtliche Privilegien und Immunitäten zustehen, ist unabhängig von ihrem Aufenthaltsort oder Sitz die Vermittlung des Bundesministeriums für europäische und internationale Angelegenheiten in Anspruch zu nehmen.
+(2) Zur Vornahme von Zustellungen an Ausländer oder internationale Organisationen, denen völkerrechtliche Privilegien und Immunitäten zustehen, ist unabhängig von ihrem Aufenthaltsort oder Sitz die Vermittlung des Bundesministeriums für Europa, Integration und Äußeres in Anspruch zu nehmen.
 (3) Zustellungen an Personen, die nach den Vorschriften des Bundesverfassungsgesetzes über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997, in das Ausland entsendet wurden, sind im Wege des zuständigen Bundesministers, sofern aber diese Personen anlässlich ihrer Entsendung zu einer Einheit oder zu mehreren Einheiten zusammengefasst wurden, im Wege des Vorgesetzten der Einheit vorzunehmen.
 
 ## § 12
