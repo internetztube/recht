@@ -13,9 +13,9 @@ language_status: "official"
 # Beihilfen- und Ausgleichsprozentsätze im Rahmen des Gesundheits- und Sozialbereich-Beihilfengesetzes
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40147381","since":"2014-01-01","amended_by":"BGBl. II Nr. 42/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40147382","since":"2014-03-01"} -->
 
-§ 1. (1) Die Beihilfe gemäß § 1 Abs. 2 GSBG 1996 beträgt 4,3% der Krankenversicherungsaufwendungen. Für die dem Hauptverband der österreichischen Sozialversicherungsträger zugeordneten Sozialversicherungsträger wird die Beihilfe für Zeiträume, die nach dem 31. Dezember 2002 liegen, auf 5,07% der Krankenversicherungsaufwendungen angehoben. Unter Anrechnung auf den Ausgleichssatz von 5,07% sind an den Ausgleichsfonds der Krankenversicherungsträger ein Pauschale in Höhe von 0,585% der Krankenversicherungsaufwendungen und an die Sozialversicherungsanstalt der Bauern ein Pauschale in Höhe von 0,185% der Krankenversicherungsaufwendungen in monatlichen Raten zu überweisen. Auch die an den Ausgleichsfonds der Krankenversicherungsträger und an die Sozialversicherungsanstalt der Bauern überwiesenen Beträge sind vom Hauptverband der Sozialversicherungsträger in die Jahresabrechnung gemäß § 7 GSBG 1996 einzubeziehen.
+§ 1. (1) 24% der pauschalierten Beihilfe gemäß § 1a Gesundheits- und Sozialbereich-Beihilfengesetz, BGBl. I Nr. 746/1996, sind der Sozialversicherungsanstalt der Bauern zu überweisen.
 (2) (Anm.: Tritt mit Ablauf des 31.12.2013 außer Kraft.)
 (3) Unter Krankenversicherungsaufwendungen ist – abweichend von Abs. 2 – für Tatbestände, die nach dem 31. Dezember 2010 und vor dem 1. Jänner 2014 verwirklicht wurden, die auf folgende Weise berechnete Bemessungsgrundlage der Beihilfe nach § 1 Abs. 2 Gesundheits- und Sozialbereich-Beihilfengesetz, BGBl. I Nr. 746/1996 in der Fassung vor BGBl. I Nr. 22/2012 zu verstehen:
 Die Aufwendungen entsprechend der Erfolgsrechnungen der Sozialversicherungsträger für den Versicherungszweig der Krankenversicherung, wie sie nach den gemäß § 444 Abs. 6 ASVG, BGBl. Nr. 189/1955, erlassenen Weisungen für die Rechnungslegung und Rechnungsführung bei den Sozialversicherungsträgern und dem Hauptverband erstellt werden, werden um die Investitionsausgaben vermehrt, dann um folgende Positionen verringert, soweit sie in die Erfolgsrechnung aufgenommen und nicht aufwandsmindernd verbucht werden:
