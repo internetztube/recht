@@ -92,11 +92,12 @@ Auf den Sonderbeitrag zur Stabilitätsabgabe sind die §§ 6, 7 und 8 sinngemä�
 § 8. Die Erhebung der Stabilitätsabgabe obliegt dem für die Erhebung der Körperschaftsteuer des Kreditinstitutes oder der Zweigstelle zuständigen Finanzamt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40155736","since":"2013-08-08","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 9","id":"NOR40161365","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 **Inkrafttreten**
 § 9. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2011 in Kraft.
 (2) § 2 Abs. 2 erster Satz und Z 3 und § 4 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft. § 2 Abs. 2 Z 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 tritt mit 1. Jänner 2015 in Kraft. § 2 Abs. 2 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 tritt mit Ablauf des 31. Dezember 2014 außer Kraft.
+(3) § 3, § 7a und § 7b in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014 treten mit 1. April 2014 in Kraft. § 4 und § 5 treten mit Ablauf des 31. März 2014 außer Kraft.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40137517","since":"2012-04-01","amended_by":"BGBl. I Nr. 22/2012"} -->
