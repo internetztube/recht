@@ -82,19 +82,21 @@ befasst sind.
 (5) Eine gemäß § 201 der Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961, festgesetzte Abgabe hat den in Abs. 2 genannten Fälligkeitstag.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40130640","since":"2011-01-01","amended_by":"BGBl. I Nr. 76/2011"} -->
+<!-- {"label":"§ 8","id":"NOR40161362","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 **Fiskalvertreter**
-§ 8. (1) Ein Luftfahrzeughalter, der im Inland weder Wohnsitz noch Sitz oder Betriebsstätte hat, ist verpflichtet, vor der Durchführung des ersten Abfluges von einem inländischen Flughafen, durch den eine Abgabenschuld entsteht, einen Fiskalvertreter zu beauftragen.
+- § 8. (1) 1. Ein Luftfahrzeughalter, der in einem Mitgliedstaat der Europäischen Union außerhalb Österreichs Wohnsitz, Sitz oder Betriebsstätte hat, darf einen nach Abs. 3 zugelassenen Fiskalvertreter beauftragen.
+- 2. Ein Luftfahrzeughalter, der weder im Inland noch in einem Mitgliedstaat der Europäischen Union Wohnsitz, Sitz oder Betriebsstätte hat, ist verpflichtet, vor der Durchführung des ersten Abfluges von einem inländischen Flughafen, durch den eine Abgabenschuld entsteht, einen nach Abs. 3 zugelassenen Fiskalvertreter zu beauftragen.
 (2) Der Fiskalvertreter hat die abgabenrechtlichen Pflichten des von ihm Vertretenen zu erfüllen. Er ist befugt, die dem Vertretenen zustehenden Rechte wahrzunehmen. Er haftet für die Abgabe. Der Fiskalvertreter muss auch Zustellungsbevollmächtigter sein.
 (3) Als Fiskalvertreter können nur
 - 1. Wirtschaftstreuhänder, Rechtsanwälte, Notare oder Unternehmer im Sinne des § 2 Abs. 1 des Umsatzsteuergesetzes 1994 (UStG 1994), BGBl. 663/1994, jeweils mit Sitz oder Wohnsitz im Inland oder
 - 2. internationale Verbände von Flugunternehmen, die mit einer inländischen Zweigniederlassung im Firmenbuch eingetragen sind,
 bestellt werden, wenn sie in der Lage sind, den abgabenrechtlichen Pflichten nachzukommen.
-(4) Der Luftfahrzeughalter hat dem für die Erhebung der Abgabe zuständigen Finanzamt vor der Durchführung des ersten Abfluges von einem inländischen Flughafen, durch den eine Abgabenschuld entsteht, mitzuteilen:
+(4) Der Luftfahrzeughalter hat dem für die Erhebung der Abgabe zuständigen Finanzamt mitzuteilen:
 - 1. den von ihm beauftragten Fiskalvertreter,
 - 2. den Sitz oder Wohnsitz des Fiskalvertreters,
-- 3. die Steuernummer und die Umsatzsteuer-Identifikationsnummer gemäß Art 28 UStG 1994 des Fiskalvertreters.
+- 3. die Steuernummer und die Umsatzsteuer-Identifikationsnummer gemäß Art. 28 UStG 1994 des Fiskalvertreters.
+Luftfahrzeughalter gemäß Abs. 1 Z 2 müssen dieser Mitteilungsverpflichtung vor der Durchführung des ersten Abfluges von einem inländischen Flughafen, durch den eine Abgabenschuld entsteht, nachkommen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40130641","since":"2011-01-01","amended_by":"BGBl. I Nr. 76/2011"} -->
