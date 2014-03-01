@@ -49,10 +49,11 @@ language_status: "official"
   - b) beim Eingang aus Drittgebieten der Ort, an dem der Schaumwein in sinngemäßer Anwendung von Art. 40 des Zollkodex zu gestellen ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40115276","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 3","id":"NOR40161331","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 **Steuersatz**
-§ 3. Die Schaumweinsteuer beträgt 0 € je Hektoliter Schaumwein.
+§ 3. (1) Die Schaumweinsteuer beträgt 100 Euro je Hektoliter Schaumwein.
+(2) Der Berechnung der Steuer für Schaumwein, der sich in einer Umschließung befindet, die nach Handelsbrauch mit an den Verbraucher übergeht, ist die Menge zugrunde zu legen, welche dem Rauminhalt (Nenninhalt) der unmittelbaren Umschließung des Schaumweins entspricht.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40115277","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
@@ -191,7 +192,7 @@ in einem Betrieb verwendet wird, dem die Bewilligung zum unversteuerten Bezug un
 - 3. zur Erleichterung des Warenverkehrs oder im Interesse der heimischen Wirtschaft mit anderen Mitgliedstaaten Vereinbarungen zu schließen, um in jenen Fällen, in denen Schaumwein häufig und regelmäßig unter Steueraussetzung zwischen zwei oder mehreren Mitgliedstaaten befördert wird, Verfahrensvereinfachungen vorzusehen, wenn durch diese Vereinbarungen die Gegenseitigkeit gewährleistet wird und eine Beeinträchtigung steuerlicher Interessen der Republik Österreich nicht zu befürchten ist.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40115281","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 12","id":"NOR40161332","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 **Verkehr unter Steueraussetzung im Steuergebiet**
 § 12. (1) Schaumwein darf unter Steueraussetzung befördert werden aus Steuerlagern im Steuergebiet oder von registrierten Versendern (§ 15) vom Ort der Einfuhr im Steuergebiet
@@ -199,7 +200,7 @@ in einem Betrieb verwendet wird, dem die Bewilligung zum unversteuerten Bezug un
 - 2. in Betriebe, denen die steuerfreie Verwendung nach § 4 Abs. 1 bewilligt wurde, oder
 - 3. soweit die Voraussetzungen für die Steuerfreiheit nach den internationalen Übereinkommen und zwischenstaatlichen Verträgen vorliegen, zu diplomatischen Missionen, konsularischen Vertretungen oder zu den in internationalen Übereinkommen und Amtssitzabkommen vorgesehenen internationalen Einrichtungen
 im Steuergebiet.
-(2) Die Beförderungen nach Abs. 1 sind von den in § 11a Abs. 1 und 2 genannten Verpflichtungen ausgenommen.
+(2) Die Beförderungen nach Abs. 1 Z 2 sind von den in § 11a Abs. 1 und 2 genannten Verpflichtungen ausgenommen.
 (3) Der Schaumwein ist unverzüglich vom Inhaber des beziehenden Steuerlagers in sein Steuerlager oder vom Inhaber des Schaumweinverwendungsbetriebes in seinen Betrieb aufzunehmen oder von den im Abs. 1 Z 3 genannten Empfängern zu übernehmen.
 (4) In den Fällen des Abs. 1 beginnt die Beförderung unter Steueraussetzung, wenn der Schaumwein das Steuerlager verlässt oder am Ort der Einfuhr in den zollrechtlich freien Verkehr nach Art. 79 des Zollkodex überführt worden ist und endet mit der Aufnahme oder Übernahme des Schaumweins.
 (5) Der Inhaber des abgebenden Steuerlagers oder der registrierte Versender hat Sicherheit für den Versand in Höhe der Steuer zu leisten, die bei einer Entnahme des Schaumweins in den freien Verkehr entstehen würde, wenn Anzeichen für eine Gefährdung der Einbringlichkeit der Schaumweinsteuer erkennbar sind. Besteht eine ausreichende Lagersicherheit, deckt diese auch den Versand ab. Das Zollamt kann auf Antrag zulassen, dass die Sicherheit durch den Beförderer oder den Empfänger des Schaumweins geleistet wird.
@@ -497,20 +498,23 @@ Steuerschuldner ist der Bezieher und jede Person, in deren Gewahrsame sich der S
 (2) Die Aufzeichnungen sind so zu führen, daß in dem Betrieb, auf welchen sie sich beziehen, innerhalb einer angemessenen Frist die Eintragungen festgestellt und die dazugehörenden Belege eingesehen werden können.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40115298","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 40","id":"NOR40161333","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 **Teil 2**
 **Zwischenerzeugnisse**
 **Steuergegenstand**
 § 40. (1) Zwischenerzeugnisse, die im Steuergebiet hergestellt oder in das Steuergebiet eingebracht werden, unterliegen einer Verbrauchsteuer (Zwischenerzeugnissteuer).
 (2) Zwischenerzeugnisse im Sinne dieses Bundesgesetzes sind die Erzeugnisse der Positionen 2204, 2205 und 2206 der Kombinierten Nomenklatur mit einem vorhandenen Alkoholgehalt von mehr als 1,2% vol bis 22% vol, die nicht von § 2 Abs. 1 oder § 43 erfaßt oder als Bier besteuert werden.
-(3) Auf Zwischenerzeugnisse sind vorbehaltlich des § 42 die Bestimmungen des § 1 Abs. 2, § 2 Abs. 2 und 3, § 2a sowie die §§ 4 bis 39, ausgenommen § 12 Abs. 2, sinngemäß anzuwenden.
+(3) Auf Zwischenerzeugnisse sind vorbehaltlich des § 42 die Bestimmungen des § 1 Abs. 2, § 2 Abs. 2 und 3, § 2a sowie die §§ 4 bis 39 sinngemäß anzuwenden.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40051967","since":"2005-04-01","amended_by":"BGBl. I Nr. 57/2004"} -->
+<!-- {"label":"§ 41","id":"NOR40161334","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
-**Steuersatz**
-§ 41. Die Zwischenerzeugnissteuer beträgt 73 € je Hektoliter.
+**Steuersätze**
+§ 41. (1) Die Zwischenerzeugnissteuer beträgt 80 Euro je Hektoliter.
+(2) Abweichend von Abs. 1 beträgt die Steuer 100 Euro je Hektoliter für Zwischenerzeugnisse
+- 1. in Flaschen mit Schaumweinstopfen, der durch eine besondere Haltevorrichtung befestigt ist, oder
+- 2. die bei + 20 C einen auf gelöstes Kohlendioxid zurückzuführenden Überdruck von 3 bar oder mehr aufweisen.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40115299","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
@@ -597,10 +601,10 @@ ________________
 (2) § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2000 ist weiterhin auf Waren anzuwenden, für welche die Steuerschuld vor dem 1. Jänner 2002 entstanden ist. § 3 Abs. 1 BGBl. I Nr. 142/2000 ist auf Waren anzuwenden, für welche die Steuerschuld nach dem 31. Dezember 2001 entsteht.
 
 ## § 48d
-<!-- {"label":"§ 48d","id":"NOR40051968","since":"2004-06-05","amended_by":"BGBl. I Nr. 57/2004"} -->
+<!-- {"label":"§ 48d","id":"NOR40161335","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 § 48d. (1) § 3 Abs. 1 Z 1 und Z 2 und § 41 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2004 treten am 1. April 2005 in Kraft.
-(2) § 6 und § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2003 sind nach dem 31. März 2005 auf Schaumwein nicht mehr anzuwenden.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 13/2014)
 (3) § 3 Abs. 1 Z 1 und Z 2, § 6, § 7 und § 41 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2003 sind weiter auf Schaumwein anzuwenden, für den die Steuerschuld vor dem 1. April 2005 entstanden ist.
 
 ## § 48e
@@ -627,6 +631,17 @@ jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2009, die nach Ablauf 
 (6) Für jede Beförderung von Zwischenerzeugnissen unter Steueraussetzung aus einem Steuerlager in ein anderes Steuerlager im Steuergebiet, die mit einem elektronischen Verwaltungsdokument im Sinne des Abs. 2 eröffnet wird, entfällt die Verpflichtung zur Ausstellung einer Anzeige nach § 34 in der vor dem Bundesgesetz BGBl. I Nr. 151/2009 geltenden Fassung.
 (7) Berechtigte Empfänger im Sinne des § 14 Abs. 1 Z 1 in der vor dem Bundesgesetz BGBl. I Nr. 151/2009 geltenden Fassung gelten als registrierte Empfänger im Sinne des § 14 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2009.
 (8) Bewilligungen als Beauftragte nach § 15 in der vor dem Bundesgesetz BGBl. I Nr. 151/2009 geltenden Fassung gelten bis zum Ablauf des 30. April 2010. Während dieses Zeitraums bleiben die den Beauftragten betreffenden gesetzlichen Verpflichtungen nach § 15 Abs. 1 und 4, § 29 Abs. 1 und § 38 Abs. 1 in der vor dem Bundesgesetz BGBl. I Nr. 151/2009 geltenden Fassung weiterhin aufrecht.
+
+## § 48g
+<!-- {"label":"§ 48g","id":"NOR40161336","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+
+§ 48g. (1) § 3 samt Überschrift, § 12 Abs. 2, § 40 Abs. 3 und § 41 samt Überschrift, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014, treten am 1. März 2014 in Kraft.
+(2) § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2012 ist weiterhin auf Schaumwein anzuwenden, für den die Steuerschuld vor dem 1. März 2014 entstanden ist. § 41 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2012 ist weiterhin auf Zwischenerzeugnisse anzuwenden, für die die Steuerschuld vor dem 1. März 2014 entstanden ist.
+(3) § 6 und § 7, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2012, sind nach Ablauf des 28. Februar 2014 auf Schaumwein neuerlich anzuwenden.
+(4) § 48d Abs. 2 tritt mit Ablauf des 28. Februar 2014 außer Kraft.
+(5) Für jede Beförderung von Schaumwein in den Fällen des § 12 Abs. 1 Z 1 oder 3, die nach Ablauf des 28. Februar 2014 begonnen wird, hat
+- 1. der Versender ein elektronisches Verwaltungsdokument nach Artikel 21 der Systemrichtlinie, das den in Art. 2 und 3 der Verordnung (EG) Nr. 684/2009 zur Durchführung der Richtlinie 2008/118/EG in Bezug auf die EDV-gestützten Verfahren für die Beförderung verbrauchsteuerpflichtiger Waren unter Steueraussetzung (ABl. Nr. L 197 vom 29.07.2009, S. 24) genannten Anforderungen entspricht, zu übermitteln;
+- 2. der Inhaber des beziehenden Steuerlagers eine den Anforderungen des Art. 24 der Systemrichtlinie und des Art. 7 der Verordnung (EG) Nr. 684/2009 zur Durchführung der Richtlinie 2008/118/EG in Bezug auf die EDV-gestützten Verfahren für die Beförderung verbrauchsteuerpflichtiger Waren unter Steueraussetzung entsprechende Eingangsmeldung auf elektronischem Wege zu übermitteln.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12053328","since":"1995-01-01"} -->
