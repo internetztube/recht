@@ -70,7 +70,7 @@ language_status: "official"
 (3) Ansprüche auf Leistung von Ehegattenunterhalt oder Kindesunterhalt einschließlich der Ansprüche auf Leistung des einstweiligen Unterhalts sind mit dem Einfachen der Jahresleistung zu bewerten. Abs. 1 letzter Satz und Abs. 2 gelten sinngemäß.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40152108","since":"2013-07-01","amended_by":"BGBl. I Nr. 109/2013"} -->
+<!-- {"label":"§ 10","id":"NOR40161267","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 § 10. Der Gegenstand ist zu bewerten:
 - 1. in Streitigkeiten über Besitzstörungsklagen mit 580 Euro;
@@ -82,8 +82,7 @@ language_status: "official"
   - a) bei objektbezogenen Ansprüchen
 - aa) bei Geschäftsräumlichkeiten, bei Wohnungen, deren Nutzfläche 90 m2 übersteigt, und bei Garagen mit mehr als zwei Parkplätzen, wenn der Gegenstand nicht aus einem Geldbetrag besteht, mit 2 000 Euro,
 - ansonsten höchstens mit 6 000 Euro,
-- bb) bei Wohnungen mit einer Nutzfläche von mehr als 60 m2 und bis zu 90 m2, wenn der Gegenstand nicht aus einem Geldbetrag besteht, mit 1 500 Euro,
-- ansonsten höchstens mit 4 500 Euro,
+- bb) bei Wohnungen mit einer Nutzfläche von mehr als 60 m2 und bis zu 90 m2, wenn der Gegenstand nicht aus einem Geldbetrag besteht, mit 1 500 Euro, ansonsten höchstens mit 4 500 Euro,
 - cc) bei anderen Objekten, wenn der Gegenstand nicht aus einem Geldbetrag besteht, mit 1 000 Euro,
 - ansonsten höchstens mit 3 000 Euro,
   - b) bei liegenschaftsbezogenen Ansprüchen
@@ -98,7 +97,7 @@ der Streitwert der mit Streitigkeiten nach lit. a und b verbundenen vermögensre
 - 5. in Sachen des Handels- und des Genossenschaftsregisters, falls aus dem Antrag kein anderer Wert hervorgeht, mit dem Geschäftskapital, mindestens aber mit folgenden Beträgen:
 - a) bei Einzelfirmen mit 2 180 Euro,
 - b) bei Aktiengesellschaften mit 70 000 Euro,
-- c) bei Gesellschaften mit beschränkter Haftung. mit 10 000 Euro,
+- c) bei Gesellschaften mit beschränkter Haftung. mit 35 000 Euro,
 - d) bei anderen Gesellschaften und bei Genossenschaften mit 14 530 Euro;
 bei Anträgen auf Eintragung einer Gesellschaft mit beschränkter Haftung auf der Grundlage einer die Voraussetzungen des § 5 Abs. 8 dritter Satz NTG erfüllenden Erklärung ist der Gegenstand mit 1 000 Euro zu bewerten.
 - 6. in Streitigkeiten über Klagen nach § 1330 ABGB, soweit der Gegenstand nicht aus einem Geldbetrag besteht,
@@ -253,7 +252,7 @@ ab 1.5.2023: 9,50 Euro)
 § 25. Der Bundesminister für Justiz wird ermächtigt, im Einvernehmen mit dem Hauptausschuß des Nationalrates, durch Verordnung zu den im Tarif als Entlohnung des Rechtsanwaltes angeführten festen Beträgen und zu den im § 23a angeführten Beträgen einen Zuschlag festzusetzen, wenn und soweit dies notwendig ist, um den Rechtsanwälten eine den geänderten wirtschaftlichen Verhältnissen entsprechende angemessene Entlohnung zu sichern. Die sich hienach ergebende Entlohnung ist in der Verordnung festzustellen; die Beträge sind auf volle 10 Cent aufzurunden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40152109","since":"2013-07-03","amended_by":"BGBl. I Nr. 109/2013"} -->
+<!-- {"label":"§ 26","id":"NOR40161268","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 **Schluß- und Übergangsbestimmungen**
 § 26. (1) Dieses Bundesgesetz tritt mit dem 1. Juli 1969 in Kraft.
@@ -263,6 +262,7 @@ ab 1.5.2023: 9,50 Euro)
 - 2. die Verordnung des Bundesministeriums für Justiz vom 14. Jänner 1954, BGBl. Nr. 33, über den Rechtsanwaltstarif, in der Fassung der Verordnung vom 23. August 1961, BGBl. Nr. 218, der Kundmachung vom 30. August 1963, BGBl. Nr. 232, und der Verordnung vom 20. Juli 1964, BGBl. Nr. 177.
 (4) Die §§ 23a und 25 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2008 treten mit 1. Oktober 2008 in Kraft. Sie sind auf Schriftsätze anzuwenden, die nach dem 30. September 2008 bei Gericht eingebracht werden.
 (5) § 10 Z 5 in der Fassung des Gesellschaftsrechts-Änderungsgesetzes 2013, BGBl. I Nr. 109/2013, tritt mit 1. Juli 2013 in Kraft und ist auf Anträge anzuwenden, die nach dem 30. Juni 2013 bei Gericht eingebracht werden.
+(6) § 10 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014 tritt mit 1. März 2014 in Kraft und ist auf Anträge anzuwenden, die nach dem 28. Februar 2014 bei Gericht eingebracht werden.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40016667","since":"1969-07-01"} -->
