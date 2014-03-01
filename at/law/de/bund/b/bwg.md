@@ -169,7 +169,7 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 (Anm.: Z 76 aufgehoben durch BGBl. I Nr. 184/2013)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40156116","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40161318","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 **Ausnahmen**
 § 3. (1) Die Bestimmungen dieses Bundesgesetzes und der Verordnung (EU) Nr. 575/2013 finden keine Anwendung auf
@@ -181,14 +181,15 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 - 6. Unternehmen, die Fördergesellschaften sind, die keine Gelder vom Publikum aufnehmen und die die geförderte Finanzierung durch Betreiben des Kapitalfinanzierungsgeschäftes, oder des Garantiegeschäftes oder die Vergabe von Krediten und Darlehen (Kreditgeschäft) für Gebietskörperschaften abwickeln und
   - a) an denen Gebietskörperschaften oder andere öffentlich-rechtliche Körperschaften zu mindestens 20 vH beteiligt sind,
   - b) an denen neben den öffentlich-rechtlichen Körperschaften nur Kreditinstitute und Versicherungsunternehmungen beteiligt sind und
-  - c) in deren Aufsichtsorgan entsprechend der Beteiligung der öffentlich-rechtlichen Körperschaften Personen bestellt sind, die von den öffentlich-rechtlichen Körperschaften nominiert sind;
+  - c) in deren Aufsichtsorgan entsprechend der Beteiligung der öffentlich-rechtlichen Körperschaften Personen bestellt sind, die von den öffentlich-rechtlichen Körperschaften nominiert sind,
+und für die nicht auf deren Antrag mit Bescheid der FMA festgestellt wurde, dass auf das betreffende Unternehmen § 3 Abs. 1 Z 11 Anwendung findet;
 - 7. die Oesterreichische Kontrollbank Aktiengesellschaft in Bezug auf Rechtsgeschäfte im Rahmen der Ausfuhrförderung gemäß dem Ausfuhrförderungsgesetz 1981 und dem Ausfuhrfinanzierungsförderungsgesetz 1981 hinsichtlich der Verordnung (EU) Nr. 575/2013 und § 39 Abs. 3 und 4;
 - 8. den Fonds zur Förderung der wissenschaftlichen Forschung gemäß § 2 Forschungs- und Technologieförderungsgesetz – FTFG, BGBl. Nr. 434/1982, sowie die Österreichische Forschungsförderungsgesellschaft mbH hinsichtlich der vom Fonds bzw. der Gesellschaft vergebenen Förderdarlehen;
 - 9. den Betrieb des Wechselstubengeschäfts (§ 1 Abs. 1 Z 22) hinsichtlich §§ 31 bis 34, §§ 36, 37 und 39a, §§ 42 bis 65, soweit nicht die Mitwirkung an der Erstellung des Konzernabschlusses des übergeordneten Kreditinstitutes erforderlich ist, § 1 Abs. 3, § 5 Abs. 1 Z 5, 12 und 13, §§ 27a bis 28b, § 30, §§ 39 Abs. 3 und 4 und Teil 2 bis 8 und Teil 1 Titel II der Verordnung (EU) Nr. 575/2013, soweit es sich um ein übergeordnetes Kreditinstitut handeln würde, §§ 66 bis 68, § 73 Abs. 1 Z 1, §§ 74 bis 76, § 78 Abs. 1 bis 7, des XIX. Abschnitts;
 - 10. Kreditinstitute gemäß § 5 Z 3 KStG 1988 hinsichtlich der §§ 39a und 74 und Art. 99 bis 101, Art. 394 und 415, Teil 3 Titel III und Teil 8 der Verordnung (EU) Nr. 575/2013;
-- 11. Unternehmen, die Fördergesellschaften sind, keine Gelder vom Publikum aufnehmen und ausschließlich das Kapitalfinanzierungsgeschäft, das Garantiegeschäft oder die Vergabe von Krediten und Darlehen (Kreditgeschäft) zur Vergabe und Verwaltung von Förderungen durch Gebietskörperschaften oder Einrichtungen der Europäischen Union betreiben und sofern sie nicht bereits von § 3 Abs. 1 Z 6 erfasst sind, nach Maßgabe von lit. a und b:
-  - a) an diesen Unternehmen sind ausschließlich öffentlich-rechtliche Körperschaften, Kreditinstitute oder Versicherungsunternehmen beteiligt;
-  - b) auf solche Unternehmen finden die folgenden Bestimmungen dieses Bundesgesetzes Anwendung: § 5 Abs. 1 Z 1 bis 4a und Z 6 bis 14, §§ 38 bis 39b, §§ 40 bis 42, § 65, § 69 bis 73a und §§ 98 bis 99e.
+- 11. Kreditinstitute, die Fördergesellschaften sind, keine Gelder vom Publikum aufnehmen und ausschließlich das Kapitalfinanzierungsgeschäft, das Garantiegeschäft oder die Vergabe von Krediten und Darlehen (Kreditgeschäft) zur Vergabe und Verwaltung von Förderungen durch Gebietskörperschaften oder Einrichtungen der Europäischen Union betreiben, nach Maßgabe von lit. a und b:
+  - a) an diesen Kreditinstituten sind ausschließlich öffentlich-rechtliche Körperschaften, Kreditinstitute oder Versicherungsunternehmen beteiligt;
+  - b) auf solche Kreditinstitute finden die folgenden Bestimmungen dieses Bundesgesetzes Anwendung: § 5 Abs. 1 Z 1 bis 4a und Z 6 bis 14, §§ 38 bis 39b, §§ 40 bis 42, § 65, §§ 69 bis 73a und §§ 98 bis 99e.
 (2) Die Bestimmungen von Teil 6 der Verordnung (EU) Nr. 575/2013, die §§ 25, 27a, 39 Abs. 3 und 4 und § 74 Abs. 6 Z 3 lit. a in Verbindung mit § 74 Abs. 1 finden keine Anwendung auf
 - 1. Kreditinstitute, die keine Konzession für das Spareinlagengeschäft (§ 1 Abs. 1 Z 1) haben und auf Grund ihrer Satzung ausschließlich oder überwiegend Geldmarkt-, Konsortial-, Treuhand- oder Auftragsgeschäfte, insbesondere für den Bund oder andere Gebietskörperschaften und die Finanzierung von Ausfuhrgeschäften betreiben;
 - 2. Kreditinstitute, die keine Konzession für das Spareinlagengeschäft (§ 1 Abs. 1 Z 1) haben und auf Grund ihrer Satzung ausschließlich oder überwiegend das Garantiegeschäft oder das Kapitalfinanzierungsgeschäft betreiben;
@@ -1302,7 +1303,7 @@ Die FMA kann darüber hinaus mit Zustimmung des Bundesministers für Finanzen du
 (2) Jedenfalls ist den Kredit- und Finanzinstituten das Führen anonymer Konten und die Entgegennahme anonymer Spareinlagen untersagt; § 40 Abs. 5 bis 7 sind anzuwenden.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40149086","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
+<!-- {"label":"§ 41","id":"NOR40161321","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 **Meldepflichten**
 § 41. (1) Ergibt sich der Verdacht oder der berechtigte Grund zur Annahme,
@@ -1317,7 +1318,7 @@ so haben die Kredit- und Finanzinstitute die Behörde (Geldwäschemeldestelle (�
 - 3. die Auszahlung von einer Spareinlage erfolgen soll, deren Guthabensstand mindestens 15 000 Euro oder Euro-Gegenwert beträgt.
 Auszahlungen von solchen Spareinlagen dürfen erst nach Ablauf von sieben Kalendertagen ab dem Auszahlungsantrag erfolgen, es sei denn, dass die Behörde (Abs. 1) gemäß Abs. 3 eine längere Frist anordnet.
 (2) Die Kredit- und Finanzinstitute haben der Behörde (Abs. 1), unabhängig von einer Meldung gemäß Abs. 1, auf Verlangen unverzüglich alle Auskünfte zu erteilen, die dieser zur Verhinderung oder zur Verfolgung von Geldwäscherei oder von Terrorismusfinanzierung erforderlich scheinen.
-(3) Die Behörde (Abs. 1) ist ermächtigt anzuordnen, daß eine laufende oder bevorstehende Transaktion, bei der der Verdacht oder der berechtigte Grund zu der Annahme besteht, dass sie der Geldwäscherei (§ 165 StGB - unter Einbeziehung von Vermögensbestandteilen, die aus einer strafbaren Handlung des Täter selbst herrühren) oder der Terrorismusfinanzierung (§ 278d StGB) dient, unterbleibt oder vorläufig aufgeschoben wird und daß Aufträge des Kunden über Geldausgänge nur mit Zustimmung der Behörde duchgeführt (Anm.: richtig: durchgeführt) werden dürfen. Die Behörde hat den Kunden und die Staatsanwaltschaft ohne unnötigen Aufschub von der Anordnung zu verständigen. Die Verständigung des Kunden hat den Hinweis zu enthalten, dass er oder ein sonst Betroffener berechtigt sei, Beschwerde wegen Verletzung seiner Rechte an das Bundesverwaltungsgericht zu erheben.
+(3) Die Behörde (Abs. 1) ist ermächtigt anzuordnen, daß eine laufende oder bevorstehende Transaktion, bei der der Verdacht oder der berechtigte Grund zu der Annahme besteht, dass sie der Geldwäscherei (§ 165 StGB unter Einbeziehung von Vermögensbestandteilen, die aus einer strafbaren Handlung des Täter selbst herrühren) oder der Terrorismusfinanzierung (§ 278d StGB) dient, unterbleibt oder vorläufig aufgeschoben wird und daß Aufträge des Kunden über Geldausgänge nur mit Zustimmung der Behörde duchgeführt (Anm.: richtig: durchgeführt) werden dürfen. Die Behörde hat den Kunden und die Staatsanwaltschaft ohne unnötigen Aufschub von der Anordnung zu verständigen. Die Verständigung des Kunden hat den Hinweis zu enthalten, dass er oder ein sonst Betroffener berechtigt sei, Beschwerde wegen Verletzung seiner Rechte an das Bundesverwaltungsgericht zu erheben.
 (3a) Die Behörde hat die Anordnung nach Abs. 3 aufzuheben, sobald die Voraussetzungen für die Erlassung weggefallen sind oder die Staatsanwaltschaft erklärt, daß die Voraussetzungen für eine Beschlagnahme gemäß §§ 109 Z 2 und 115 Abs. 1 Z 3 StPO nicht bestehen. Die Anordnung tritt im übrigen außer Kraft,
 - 1. wenn seit ihrer Erlassung sechs Monate vergangen sind;
 - 2. sobald das Gericht über einen Antrag auf Beschlagnahme gemäß §§ 109 Z 2 und 115 Abs. 1 Z 3 StPO rechtskräftig entschieden hat.
@@ -1335,10 +1336,7 @@ Die FMA hat die zuständigen Behörden der anderen Mitgliedstaaten, die Europäi
 - 6. innerhalb ihres Unternehmens einen besonderen Beauftragten zur Sicherstellung der Einhaltung der §§ 40 ff zur Bekämpfung von Geldwäscherei und Terrorismusfinanzierung vorzusehen. Die Position des besonderen Beauftragten ist so einzurichten, dass dieser lediglich den Geschäftsleitern gegenüber verantwortlich ist und den Geschäftsleitern direkt – ohne Zwischenebenen – zu berichten hat. Weiters ist ihm freier Zugang zu sämtlichen Informationen, Daten, Aufzeichnungen und Systemen, die in irgend einem möglichen Zusammenhang mit Geldwäscherei und Terrorismusfinanzierung stehen könnten, sowie ausreichende Befugnisse einzuräumen. Kreditinstitute und Finanzinstitute haben durch entsprechende organisatorische Vorkehrungen sicherzustellen, dass die Aufgaben des besonderen Beauftragten jederzeit vor Ort erfüllt werden können.
 Die Behörde (Abs. 1) hat den Kredit- und Finanzinstituten Zugang zu aktuellen Informationen über Methoden der Geldwäscherei und der Terrorismusfinanzierung und über Anhaltspunkte zu verschaffen, an denen sich verdächtige Transaktionen erkennen lassen. Ebenso sorgt sie dafür, dass eine zeitgerechte Rückmeldung in Bezug auf die Wirksamkeit von Verdachtsmeldungen bei Geldwäscherei oder Terrorismusfinanzierung und die daraufhin getroffenen Maßnahmen erfolgt, soweit dies praktikabel ist.
 (5) Ergibt sich der FMA oder der Oesterreichischen Nationalbank bei Ausübung der Bankenaufsicht der Verdacht, daß eine Transaktion der Geldwäscherei oder der Terrorismusfinanzierung dient, so haben sie die Behörde (Abs. 1) hievon unverzüglich in Kenntnis zu setzen.
-(6) Bei sonstiger Nichtigkeit dürfen zum Nachteil des Beschuldigten oder Nebenbeteiligten nicht verwendet werden:
-- 1. Daten, die von der Behörde gemäß Abs. 1, 2 oder 5 ermittelt wurden, in ausschließlich wegen Finanzvergehen, mit Ausnahme der in die Zuständigkeit der Gerichte fallenden Finanzvergehen des Schmuggels, der Hinterziehung von Eingangs- oder Ausgangsabgaben und der Finanzvergehen gemäß § 38a und § 39 FinStrG, geführten Verfahren;
-- 2. Daten, die von der Behörde gemäß Abs. 1a ermittelt wurden, in ausschließlich wegen Finanzvergehen nach Z 1 oder wegen einer anderen, mit nicht mehr als einjähriger Freiheitsstrafe bedrohten strafbaren Handlung geführten Verfahren.
-Ergibt sich bei der Behörde (Abs. 1) lediglich ein Verdacht einer strafbaren Handlung nach Z 1 oder 2, so hat sie die Anzeige gemäß § 78 StPO oder § 81 FinStrG zu unterlassen.
+(6) (Anm.: aufgehoben durch BGBl. I Nr. 13/2014)
 (7) Schadenersatzansprüche können aus dem Umstand, daß ein Kredit- oder Finanzinstitut oder ein dort Beschäftigter in fahrlässiger Unkenntnis, daß der Verdacht auf Geldwäscherei oder der Terrorismusfinanzierung oder der Verdacht auf ein Zuwiderhandeln im Sinne des § 40 Abs. 2 falsch war, eine Transaktion verspätet oder nicht durchgeführt hat, nicht erhoben werden.
 (8) Zur Wahrnehmung der Aufgaben nach dieser Bestimmung ist die Behörde (Abs. 1) unbeschadet des Abs. 2 ermächtigt, von natürlichen und juristischen Personen sowie von sonstigen Einrichtungen mit Rechtspersönlichkeit die hiefür erforderlichen Daten zu ermitteln und zu verarbeiten. Weiters ist sie ermächtigt, personenbezogene Daten über den Kunden, die sie bei der Vollziehung von Bundes- oder Landesgesetzen ermittelt haben, zu verwenden und mit Stellen anderer Staaten auszutauschen, denen die Bekämpfung von Geldwäscherei und Terrorismusfinanzierung obliegt.
 (9) Die FMA arbeitet für die Zwecke der Richtlinie 2005/60/EG in Übereinstimmung mit der Verordnung (EU) Nr. 1093/2010, der Verordnung (EU) Nr. 1094/2010 und der Verordnung (EU) Nr. 1095/2010 mit der EBA, der EIOPA und der ESMA zusammen und stellt diesen alle Informationen zur Verfügung, die zur Durchführung ihrer Aufgaben aufgrund der Richtlinie 2005/60/EG sowie der in diesem Absatz genannten Verordnungen erforderlich sind.
@@ -2607,15 +2605,13 @@ berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die d
 § 96. Für die Vollstreckung eines Bescheides nach diesem Bundesgesetz tritt an die Stelle des im § 5 Abs. 3 VVG vorgesehenen Betrages von 10 000 S der Betrag von 30 000 Euro. Die Vollstreckung solcher Bescheide durch Geldstrafen als Zwangsstrafe ist auch gegen Körperschaften des öffentlichen Rechts zulässig.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR40136904","since":"2012-03-28","amended_by":"BGBl. I Nr. 20/2012"} -->
+<!-- {"label":"§ 97","id":"NOR40161322","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 § 97. (1) Die FMA hat den Kreditinstituten und der Zentralorganisation bei einem Kreditinstitute-Verbund gemäß § 30a für folgende Beträge Zinsen vorzuschreiben:
-- 1. 2 vH der Unterschreitung der erforderlichen Eigenmittel gemäß § 22 Abs. 1 in Verbindung mit § 103, gerechnet pro Jahr für 30 Tage, ausgenommen bei Aufsichtsmaßnahmen nach § 70 Abs. 2 oder bei Überschuldung des Kreditinstitutes;
-- 2. 5 vH über der jeweiligen Bankrate der Unterschreitung der flüssigen Mittel ersten Grades gemäß § 25 Abs. 7, gerechnet pro Jahr, für 30 Tage; von dem Fehlbetrag auf das erforderliche Ausmaß an flüssigen Mitteln ersten Grades sind die Beträge, mit denen das Kreditinstitut sein Mindestreserve-Soll (Art. 5 der Verordnung (EG) Nr. 2818/98 der Europäischen Zentralbank vom 1. Dezember 1998 über die Auferlegung einer Mindestreservepflicht, ABl. Nr. L 356 vom 30. Dezember 1998) unterschreitet, abzusetzen;
-- 3. 2 vH der Unterschreitung der flüssigen Mittel zweiten Grades gemäß § 25 Abs. 12, gerechnet pro Jahr, für 30 Tage;
-- 4. (Anm.: aufgehoben durch BGBl. I Nr. 33/2000);
-- 5. 0,5 vH der Überschreitung der offenen Fristigkeitspositionen gemäß § 26a Abs. 2 und 3, gerechnet pro Jahr, für 30 Tage, ausgenommen bei Aufsichtsmaßnahmen nach § 70 Abs. 2 oder bei Überschuldung des Kreditinstitutes;
-- 6. 2 vH der Überschreitung der Großveranlagungsgrenzen gemäß § 27 Abs. 15, gerechnet pro Jahr, für 30 Tage, ausgenommen bei Aufsichtsmaßnahmen nach § 70 Abs. 2 oder bei Überschuldung des Kreditinstitutes; dies gilt auch bei Überschreitung der Großveranlagungsgrenze gemäß § 27 Abs. 16
+- 1. 2 vH der Unterschreitung der erforderlichen Eigenmittel gemäß Art. 92 der Verordnung (EU) Nr. 575/2013 und § 70 Abs. 4a Z 1, gerechnet pro Jahr, für 30 Tage, ausgenommen bei Aufsichtsmaßnahmen nach § 70 Abs. 2 oder bei Überschuldung des Kreditinstitutes;
+- 2. 5 vH über der jeweiligen Bankrate der Unterschreitung der flüssigen Mittel ersten Grades gemäß § 25 Abs. 5, gerechnet pro Jahr, für 30 Tage; von dem Fehlbetrag auf das erforderliche Ausmaß an flüssigen Mitteln ersten Grades sind die Beträge, mit denen das Kreditinstitut sein Mindestreserve-Soll (Art. 5 Abs. 1 und 2 der Verordnung (EG) Nr. 1745/2003 der Europäischen Zentralbank über die Auferlegung einer Mindestreservepflicht, ABl. Nr. L 250 vom 2.10.2003 S. 10, in der Fassung der Verordnung (EU) Nr. 1358/2011 der Europäischen Zentralbank zur Änderung der Verordnung (EG) Nr. 1745/2003 über die Auferlegung einer Mindestreservepflicht, ABl. Nr. L 338 vom 21.12.2011 S. 51) unterschreitet, abzusetzen;
+- 3. 2 vH der Unterschreitung der flüssigen Mittel zweiten Grades gemäß § 25 Abs. 10, gerechnet pro Jahr, für 30 Tage;
+- 4. 2 vH der Überschreitung der Obergrenze für Großkredite gemäß Art. 395 Abs. 1 der Verordnung (EU) Nr. 575/2013, gerechnet pro Jahr, für 30 Tage, ausgenommen bei Aufsichtsmaßnahmen nach § 70 Abs. 2 oder bei Überschuldung des Kreditinstitutes.
 (2) Die nach Abs. 1 zu zahlenden Zinsen sind an den Bund abzuführen.
 
 ## § 98
@@ -3163,6 +3159,12 @@ Haben die zuständigen Behörden eines Mitgliedstaats eine mit diesem Absatz ver
   - b) Verfahren für die Verwendung der IFRS für Meldezwecke gemäß § 29a in der Fassung vor dem BGBl. I Nr. 184/2013 sind nicht zu wiederholen. Bescheide, die auf Grundlage der §§ 29a in der Fassung vor dem BGBl. I Nr. 184/2013 erlassen wurden, gelten als Bescheide auf Basis von § 74b Abs. 2.
 - 19. (zu Z 8a und 8b der Anlage zu § 39b): Z 8a und 8b der Anlage zu § 39b in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 sind erstmals auf Vergütungen anzuwenden, welche für Leistungen gewährt werden, die nach dem 31. Dezember 2013 erbracht werden.
 
+## § 103r
+<!-- {"label":"§ 103r","id":"NOR40161324","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+
+§ 103r. (1) Die der FMA für die Durchführung der Prüfung nach Art. 33 Abs. 4 der Verordnung (EU) Nr. 1024/2013 zur Übertragung besonderer Aufgaben im Zusammenhang mit der Aufsicht über Kreditinstitute auf die Europäische Zentralbank, ABl. Nr. L 287 vom 29.10.2013 S. 63, entstehenden externen Kosten sind von den in die Prüfung einbezogenen Kreditinstituten zu ersetzen; auf diese Kosten ist § 69a Abs. 6 nicht anwendbar.
+(2) Die Konzession von Unternehmen gemäß § 3 Abs. 1 Z 6 erlischt mit Ablauf des 30. Juni 2014, soweit diese bis zum Ablauf des 30. Juni 2014 keinen Antrag gemäß § 3 Abs. 1 Z 6 Schlussteil gestellt haben. Das Erlöschen der Konzession ist von der FMA durch Bescheid festzustellen.
+
 ## § 104
 <!-- {"label":"§ 104","id":"NOR12052478","since":"1994-01-01"} -->
 
@@ -3216,7 +3218,7 @@ Haben die zuständigen Behörden eines Mitgliedstaats eine mit diesem Absatz ver
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40156186","since":"2013-08-08","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 107","id":"NOR40161323","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3312,6 +3314,7 @@ Haben die zuständigen Behörden eines Mitgliedstaats eine mit diesem Absatz ver
 - 6. Das Inhaltsverzeichnis hinsichtlich des XXIII. Abschnitts samt Überschrift und der §§ 102 und 102a, sowie § 2 Z 2, 3, 5a bis 7, 9 bis 12, 15, 16, 23 bis 25b, 30 bis 32, 34, 36, 37, 48, 53, 56 bis 57e, 60 bis 70 und 76, § 5 Abs. 4, § 21c bis § 21h samt Überschriften, die Überschriften des 1. bis 6. Unterabschnitts des V. Abschnitts, § 24b samt Überschrift, die Überschriften des 7. bis 9. Unterabschnitts des V. Abschnitts, § 29a samt Überschrift, § 30 Abs. 4 Z 3, § 42 Abs. 4 Z 2 und 6, § 63 Abs. 4 Z 7, § 69 Abs. 6, § 70 Abs. 11 § 73 Abs. 1 Z 17a bis 19, § 98 Abs. 2 Z 3, 4, 4b und 9, § 99 Abs. 1 Z 5, die Überschrift des XXIII. Abschnitts, §§ 102 und 102a, § 103 Z 9 lit. b und c, die Anlagen 1 und 2 zu § 22 und die Z 7 der Anlage 2 zu Artikel I § 43, Teil 1 Passiva Posten unter der Bilanz treten mit Ablauf des 31. Dezember 2013 außer Kraft.
 - 7. Das Inhaltsverzeichnis hinsichtlich des 1. Unterabschnitts des VI. Abschnitts samt Überschrift, § 3 Abs. 2 Z 7, die Überschrift des 1. Unterabschnitts des VI. Abschnitts, § 25 samt Überschrift und § 74 Abs. 6 Z 3 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit Ablauf des 31. Dezember 2014 außer Kraft.
 (81) § 98 Abs. 1, § 98 Abs. 5 und § 99d Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft.
+(82) § 41 Abs. 6 tritt mit Ablauf des 28. Februar 2014 außer Kraft.
 ______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.

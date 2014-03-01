@@ -109,7 +109,7 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40161373","since":"2014-01-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"§ 14","id":"NOR40161374","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -700,7 +700,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 (6) Schriften, die unmittelbar durch die Geburt eines Kindes veranlasst sind (insbesondere Geburtsurkunde, Staatsbürgerschaftsnachweis, Reisedokument), sofern sie innerhalb von zwei Jahren ab der Geburt ausgestellt werden, sind von den Stempelgebühren und den Verwaltungsabgaben des Bundes befreit; dies gilt auch für jene ausländischen Schriften, die in diesem Zusammenhang zum amtlichen Gebrauch vorgelegt werden. Die Befreiung ist auf Schriften gemäß § 14 Tarifpost 2 Abs. 1 Z 3 sowie auf Reisedokumente gemäß § 14 Tarifpost 9 Abs. 1 Z 4 und 4a nicht anzuwenden. Den Städten mit eigenem Statut (einschließlich Wien) sowie den Gemeinden Leoben und Schwechat steht für die Ausstellung von gebührenfreien Reisedokumenten und Aufenthaltstiteln ein Pauschalbetrag zu, der für die Städte mit eigenem Statut 0,12 Euro jährlich je Einwohner und für die Gemeinden Leoben und Schwechat 0,20 Euro jährlich je Einwohner (§ 9 Abs. 9 des Finanzausgleichsgesetzes 2008, BGBl. I Nr. 103/2007, in der jeweils geltenden Fassung) beträgt.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40149191","since":"2013-04-18","amended_by":"BGBl. I Nr. 70/2013"} -->
+<!-- {"label":"§ 37","id":"NOR40161371","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 § 37. (1) § 14 TP 6 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 tritt am 1. September 1997 in Kraft.
 (2) Die festen Gebührensätze, § 2 Z 3, § 4, § 5 Abs. 2, § 14 Tarifpost 1 Abs. 1 Z 1 und Abs. 3, Tarifpost 6 Abs. 3, Tarifpost 6 Abs. 5 Z 3, Z 4, Z 4a, Z 8, Z 14, Z 17, Z 19, Tarifpost 11 und Tarifpost 14 Abs. 2 Z 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997, treten mit 1. Dezember 1997 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 30. November 1997 verwirklicht werden. § 14 Tarifpost 1 Abs. 4 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 130/1997 ist auf Sachverhalte anzuwenden, die vor dem 1. Dezember 1997 verwirklicht wurden. Abweichend vom ersten Satz treten die Gebührensätze des § 14 Tarifpost 15 (Anm.: idF BGBl. I Nr. 103/1997) mit 1. März 1998 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 28. Februar 1998 verwirklicht werden. § 14 Tarifpost 6 Abs. 5 Z 22 tritt mit 1. März 1998 in Kraft und ersetzt Art. IV Z 1 des Bundesgesetzes, mit dem das Kraftfahrgesetz 1967 (19. KFG-Novelle), die 4. Kraftfahrgesetz-Novelle und das Gebührengesetz 1957 geändert werden, BGBl. I Nr. 103/1997.
@@ -744,6 +744,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 (31) § 14 Tarifpost 11 in der Fassung des Bundesgesetzes BGBI. I Nr. 112/2012 tritt mit 1. Jänner 2013 in Kraft und ist auf Waffendokumente anzuwenden, für die der Antrag auf Ausstellung nach dem 31. Dezember 2012 gestellt wird. § 14 Tarifposten 17 und 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2012 treten mit 1. April 2013 in Kraft und sind auf Anträge anzuwenden, die nach dem 31. März 2013 gestellt werden.
 § 33 Tarifpost 5 Abs. 5 Z 3 in der Fassung des Bundesgesetzes BGBI. I Nr. 112/2012 tritt mit 1. Jänner 2013 in Kraft und ist auf alle Bestandverträge anzuwenden, die nach dem 31. Dezember 2012 abgeschlossen werden.
 (32) § 14 Tarifpost 6 Abs. 5 Z 1, 4 und 4a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2013, tritt mit 1. Jänner 2014 in Kraft. § 14 Tarifpost 10 Abs. 1 Z 4 und Z 6 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 70/2013 tritt mit 1. Jänner 2014 außer Kraft und ist letztmalig auf alle Sachverhalte anzuwenden, für die die Gebührenschuld vor dem 1. Jänner 2014 entsteht.
+(33) § 14 Tarifpost 2 Abs. 1 Z 3 lit. b und c in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014 tritt mit 1. August 2013 in Kraft und ist auf alle Sachverhalte anzuwenden, für die die Gebührenschuld nach dem 31. Juli 2013 entstanden ist.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12042983","since":"1957-12-20"} -->
