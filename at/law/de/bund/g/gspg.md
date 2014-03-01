@@ -13,12 +13,12 @@ language_status: "official"
 # Glücksspielgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40154620","since":"2013-08-03","amended_by":"BGBl. I Nr. 167/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40161340","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 **Allgemeiner Teil**
 **Glücksspiele**
 § 1. (1) Ein Glücksspiel im Sinne dieses Bundesgesetzes ist ein Spiel, bei dem die Entscheidung über das Spielergebnis ausschließlich oder vorwiegend vom Zufall abhängt.
-(2) Glücksspiele im Sinne dieses Bundesgesetzes sind insbesondere die Spiele Roulette, Beobachtungsroulette, Black Jack, Two Aces, Bingo, Keno, Baccarat und Baccarat chemin de fer und deren Spielvarianten. Der Bundesminister für Finanzen ist ermächtigt, aus Gründen der Rechtssicherheit durch Verordnung weitere Spiele als Glücksspiele im Sinne des Abs. 1 zu bezeichnen.
+(2) Glücksspiele im Sinne dieses Bundesgesetzes sind insbesondere die Spiele Roulette, Beobachtungsroulette, Poker, Black Jack, Two Aces, Bingo, Keno, Baccarat und Baccarat chemin de fer und deren Spielvarianten. Der Bundesminister für Finanzen ist ermächtigt, aus Gründen der Rechtssicherheit durch Verordnung weitere Spiele als Glücksspiele im Sinne des Abs. 1 zu bezeichnen.
 (3) In Angelegenheiten des Glücksspiels kann der Bundesminister für Finanzen Amtssachverständige bestellen.
 (4) Der Bundesminister für Finanzen hat eine Stelle für Spielerschutz einzurichten, deren Aufgabe die inhaltliche, wissenschaftliche und finanzielle Unterstützung des Spielerschutzes ist. Zur Finanzierung der Arbeit dieser Stelle wird ab 1. Jänner 2011 ein Finanzierungsbeitrag von 1 vT der jeweiligen Bemessungsgrundlage nach § 28 sowie nach § 57 Abs. 4 gemeinsam mit den jeweiligen Abgaben erhoben.
 
@@ -367,6 +367,12 @@ diese ist mit mindestens 10 vH des Grundkapitals des Konzessionärs festzusetzen
 (10) Der Bundesminister für Finanzen ist ermächtigt, durch Verordnung bau- und spieltechnische Merkmale von Glücksspielautomaten in Spielbanken näher zu regeln sowie Aufzeichnungs- und Aufbewahrungspflichten festzulegen. Glücksspielautomaten in Spielbanken sind verpflichtend an die Bundesrechenzentrum GmbH elektronisch anzubinden. Der Bundesminister für Finanzen kann im Wege einer Verordnung den Zeitpunkt dieser Anbindung festlegen. Darüber hinaus kann der Bundesminister für Finanzen zu den Details der elektronischen Anbindung und den zu übermittelnden Datensätzen in dieser Verordnung Mindeststandards festsetzen, wobei auch der Zugriff der Behörde auf einzelne Glücksspielautomaten in Spielbanken zu regeln ist. Die für die Errichtung auf zehn Jahre verteilten Kosten sowie die Kosten für den laufenden Betrieb des Datenrechenzentrums sind vom Bundesminister für Finanzen den Konzessionären auf Grundlage einer durchzuführenden Abrechnung über die durch die Konzessionäre verursachten Kosten jährlich bescheidmäßig vorzuschreiben. Im Rahmen des laufenden Betriebs des Datenrechenzentrums kann der Bundesminister für Finanzen ferner jederzeit eine technische Überprüfung von Glücksspielautomaten in Spielbanken, der über diese laufende Software sowie deren zentraler Vernetzung vornehmen oder die Vorlage eines unabhängigen technischen Gutachtens über die Einhaltung der glücksspielrechtlichen Bestimmungen verlangen. Mit der Errichtung des Datenrechenzentrums und der elektronischen Anbindung sind dem Bundesminister für Finanzen Quellcodes oder Referenzprogramme der Spielprogramme der daran anzubindenden Glücksspielautomaten in Spielbanken gesondert vorab zu hinterlegen.
 (11) Bei nachträglichem Wegfall des Konzessionsbescheides hat der Konzessionär die Glücksspiele während einer vom Bundesminister für Finanzen mit längstens 18 Monaten festzusetzenden Frist weiter zu betreiben. Wird über fristgerecht eingebrachte Anträge nach § 21 nicht vor Ablauf der Konzessionsdauer entschieden, hat der zuletzt berechtigte Konzessionär die Glücksspiele während einer vom Bundesminister für Finanzen mit längstens einem Jahr festzusetzenden Frist weiter zu betreiben. Diese Fristen sind so zu bestimmen, dass mit ihrem Ablauf der Bund oder ein neuer Konzessionär die Glücksspiele durchführen können.
 
+## § 22
+<!-- {"label":"§ 22","id":"NOR40161344","since":"2014-03-01"} -->
+
+**Pokersalon**
+§ 22. Der Bundesminister für Finanzen kann das Recht zum Betrieb weiterer drei Spielbanken durch Erteilung von Konzessionen gemäß § 21 übertragen, wenn er diese zum ausschließlichen Betrieb jeweils eines Pokersalons für Pokerspiele ohne Bankhalter im Lebendspiel beschränkt. Dabei reduziert sich das erforderliche eingezahlte Grundkapital auf mindestens 5 Millionen Euro.
+
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40143644","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
@@ -388,7 +394,7 @@ diese ist mit mindestens 10 vH des Grundkapitals des Konzessionärs festzusetzen
 § 24a. Die Erweiterung des Geschäftsgegenstandes des Konzessionärs bedarf der Bewilligung des Bundesministers für Finanzen. Die Bewilligung ist zu erteilen, wenn keine Beeinträchtigung des Spielbankenabgabeaufkommens zu erwarten ist.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40120809","since":"2010-08-19","amended_by":"BGBl. I Nr. 73/2010"} -->
+<!-- {"label":"§ 25","id":"NOR40161341","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 **Spielbankbesucher**
 § 25. (1) Der Besuch der Spielbank ist nur volljährigen Personen gestattet, die ihre Identität durch Vorlage eines amtlichen Lichtbildausweises nachgewiesen haben, der den Anforderungen des § 40 Abs. 1 BWG entspricht. Der Konzessionär hat die Identität des Besuchers und die Daten des amtlichen Lichtbildausweises, mit dem diese Identität nachgewiesen wurde, festzuhalten und diese Aufzeichnungen mindestens fünf Jahre aufzubewahren.
@@ -402,7 +408,7 @@ diese ist mit mindestens 10 vH des Grundkapitals des Konzessionärs festzusetzen
   - b) Im Anschluss daran ist der Spielteilnehmer zu befragen, ob seine Einkommens- und Vermögenssituation derart ist, dass durch seine Teilnahme am Spiel sein konkretes Existenzminimum gefährdet ist.
   - c) Wird durch das Beratungsgespräch und die Befragung des Spielteilnehmers über eine allfällige Gefährdung seines Existenzminimums die begründete Annahme bestätigt, dass die fortgesetzte und nach Häufigkeit und Intensität unveränderte Teilnahme am Spiel sein konkretes Existenzminimum gefährden würde, oder verweigert der Spielteilnehmer das Beratungsgespräch oder die Auskunft, ob eine Gefährdung seines Existenzminimums vorliegt, ist die Spielbankleitung verpflichtet, ihm den Besuch der Spielbank dauernd oder auf eine bestimmte Zeit zu untersagen oder die Anzahl der Besuche einzuschränken.
 Eine über die Einholung der unabhängigen Bonitätsauskünfte, das Beratungsgespräch oder die Befragung des Spielteilnehmers hinausgehende Überprüfungs- und Nachforschungspflicht der Spielbankleitung besteht nicht.
-Verletzt die Spielbankleitung die nach Z 1 und 2 vorgeschriebenen Pflichten und beeinträchtigt der Spielteilnehmer durch die deshalb unveränderte Teilnahme am Spiel sein konkretes Existenzminimum, haftet die Spielbankleitung für die dadurch während der unveränderten Teilnahme am Spiel eintretenden Verluste. Die Haftung der Spielbankleitung ist der Höhe nach mit der Differenz zwischen dem nach Verlusten das Existenzminimum unterschreitenden Nettoeinkommen des Spielers unter Berücksichtigung seines liquidierbaren Vermögens einerseits und dem Existenzminimum andererseits abschließend beschränkt; höchstens beträgt der Ersatz das konkrete Existenzminimum. Das Existenzminimum ist nach der Exekutionsordnung in der jeweils geltenden Fassung (allgemeiner monatlicher Grundbetrag) zu ermitteln.
+Verletzt die Spielbankleitung die nach Z 1 und 2 vorgeschriebenen Pflichten und beeinträchtigt der Spielteilnehmer durch die deshalb unveränderte Teilnahme am Spiel sein konkretes Existenzminimum, haftet die Spielbankleitung für die dadurch während der unveränderten Teilnahme am Spiel eintretenden Verluste. Das Existenzminimum ist nach der Exekutionsordnung in der jeweils geltenden Fassung (allgemeiner monatlicher Grundbetrag) zu ermitteln.
 Die Haftung ist innerhalb von drei Jahren nach dem jeweiligen Verlust gerichtlich geltend zu machen. Die Spielbankleitung haftet nicht, sofern der Spielteilnehmer bei seiner Befragung nicht offensichtlich unrichtige oder unvollständige Angaben macht oder wenn ihr bei der Erfüllung ihrer Pflichten nur leichte Fahrlässigkeit vorwerfbar ist.
 Dieser Absatz regelt abschließend alle Ansprüche des Spielteilnehmers gegen die Spielbankleitung im Zusammenhang mit der Gültigkeit des Spielvertrages oder mit Verlusten aus dem Spiel.
 (4) Den Spielbankbesuchern ist das Mitführen technischer Hilfsmittel, die geeignet sind, sich oder anderen einen Spielvorteil zu verschaffen, nicht gestattet.
@@ -647,25 +653,25 @@ so hat der Konzessionär unverzüglich die Behörde (Geldwäschemeldestelle (§ 
 - 7. in Ermittlungs- und Verwaltungsverfahren nach §§ 52 bis 54.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40149194","since":"2013-07-01","amended_by":"BGBl. I Nr. 70/2013"} -->
+<!-- {"label":"§ 52","id":"NOR40161342","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 **Verwaltungsstrafbestimmungen**
-§ 52. (1) Es begeht eine Verwaltungsübertretung und ist von der Behörde in den Fällen der Z 1 mit einer Geldstrafe von bis zu 40 000 Euro und in den Fällen der Z 2 bis 11 mit bis zu 22 000 Euro zu bestrafen,
+§ 52. (1) Es begeht eine Verwaltungsübertretung und ist von der Behörde in den Fällen der Z 1 mit einer Geldstrafe von bis zu 60 000 Euro und in den Fällen der Z 2 bis 11 mit bis zu 22 000 Euro zu bestrafen,
 - 1. wer zur Teilnahme vom Inland aus verbotene Ausspielungen im Sinne des § 2 Abs. 4 veranstaltet, organisiert oder unternehmerisch zugänglich macht oder sich als Unternehmer im Sinne des § 2 Abs. 2 daran beteiligt;
 - 2. wer gewerbsmäßig ohne Berechtigung Spielanteile eines von diesem Bundesgesetz erfassten Glücksspieles oder Urkunden, durch welche solche Spielanteile zum Eigentum oder zum Gewinnbezug übertragen werden, veräußert oder an andere überlässt;
 - 3. wer die Bewilligungsbedingungen eines genehmigten Glücksspieles nicht einhält;
 - 4. wer die Auflagen des § 5 nicht einhält oder ein Glücksspiel trotz Untersagung oder nach Zurücknahme der Spielbewilligung durchführt;
 - 5. wer gegen eine Bestimmung der in § 2 Abs. 3 vorgesehenen Verordnung, gegen die Auflageverpflichtung von Spielbeschreibungen, die Anzeigeverpflichtung gemäß § 4 Abs. 6 oder eine Duldungs- oder Mitwirkungspflicht nach § 50 Abs. 4 verstößt;
 - 6. wer die Teilnahme an verbotenen Ausspielungen im Sinne des § 2 Abs. 4 – insbesondere durch die Vermittlung der Spielteilnahme, das Bereithalten von anderen Eingriffsgegenständen als Glücksspielautomaten oder die unternehmerische Schaltung von Internet-Links – fördert oder ermöglicht;
-- 7. wer technische Hilfsmittel (z.B. eine entsprechend geeignete Fernbedienung) bereit hält, mit sich führt oder einsetzt, die geeignet sind, sich selbst oder anderen einen unlauteren Spielvorteil zu verschaffen oder den Spielablauf zu beeinflussen;
+- 7. wer technische Hilfsmittel (z. B. eine entsprechend geeignete Fernbedienung) bereit hält, mit sich führt oder einsetzt, die geeignet sind, sich selbst oder anderen einen unlauteren Spielvorteil zu verschaffen oder den Spielablauf zu beeinflussen;
 - 8. wer die Pflichten der Geldwäschevorbeugung gemäß § 25 Abs. 6 und 7 oder § 25a verletzt;
 - 9. wer verbotene Ausspielungen (§ 2 Abs. 4) im Inland bewirbt oder deren Bewerbung ermöglicht, es sei denn es liegt eine Bewilligung des Bundesministers für Finanzen gemäß § 56 Abs. 2 vor;
 - 10. wer als Kreditinstitut wissentlich die vermögenswerte Leistung eines Spielers an den Veranstalter oder Anbieter verbotener Ausspielungen weiterleitet, wenn dies im vorsätzlichen unmittelbaren Zusammenwirken mit dem Veranstalter oder Anbieter geschieht;
 - 11. wer bei der Durchführung von Ausspielungen Trinkgelder direkt annimmt.
-(2) Werden in Zusammenhang mit der Teilnahme an Ausspielungen vermögenswerte Leistungen für ein Spiel von über 10 Euro von Spielern oder anderen geleistet, so handelt es sich nicht mehr um geringe Beträge und tritt insoweit eine allfällige Strafbarkeit nach diesem Bundesgesetz hinter eine allfällige Strafbarkeit nach § 168 StGB zurück. Die Befugnisse der Organe der öffentlichen Aufsicht gemäß § 50 Abs. 2 sowie die Befugnisse im Rahmen der behördlichen Sicherungsmaßnahmen nach §§ 53, 54 und 56a bleiben davon unberührt.
-(3) Werden Verwaltungsübertretungen nach Abs. 1 nicht im Inland begangen, gelten sie als an jenem Ort begangen, von dem aus die Teilnahme im Inland erfolgt. Gegenstände, mit deren Hilfe eine verbotene Ausspielung im Sinne des § 2 Abs. 4 durchgeführt oder auf andere Weise in das Glücksspielmonopol des Bundes eingegriffen wird, unterliegen, sofern sie nicht gemäß § 54 einzuziehen sind, dem Verfall.
-(4) Die Teilnahme an Elektronischen Lotterien, für die keine Konzession des Bundesministers für Finanzen erteilt wurde, ist strafbar, wenn die erforderlichen Einsätze vom Inland aus geleistet werden. Der Verstoß gegen dieses Verbot wird bei vorsätzlicher Begehung mit einer Geldstrafe bis zu 7 500 Euro, ansonsten mit einer Geldstrafe bis zu 1 500 Euro geahndet.
-(5) (Anm.: aufgehoben durch BGBl. I Nr. 70/2013)
+(2) Bei Übertretung des Abs. 1 Z 1 mit bis zu drei Glücksspielautomaten oder anderen Eingriffsgegenständen ist für jeden Glücksspielautomaten oder anderen Eingriffsgegenstand eine Geldstrafe in der Höhe von 1 000 Euro bis zu 10 000 Euro, im Falle der erstmaligen und weiteren Wiederholung von 3 000 Euro bis zu 30 000 Euro, bei Übertretung mit mehr als drei Glücksspielautomaten oder anderen Eingriffsgegenständen für jeden Glücksspielautomaten oder anderen Eingriffsgegenstand eine Geldstrafe von 3 000 Euro bis zu 30 000 Euro, im Falle der erstmaligen und weiteren Wiederholung von 6 000 Euro bis zu 60 000 Euro zu verhängen.
+(3) Ist durch eine Tat sowohl der Tatbestand der Verwaltungsübertretung nach § 52 als auch der Tatbestand des § 168 StGB verwirklicht, so ist nur nach den Verwaltungsstrafbestimmungen des § 52 zu bestrafen.
+(4) Werden Verwaltungsübertretungen nach Abs. 1 nicht im Inland begangen, gelten sie als an jenem Ort begangen, von dem aus die Teilnahme im Inland erfolgt. Gegenstände, mit deren Hilfe eine verbotene Ausspielung im Sinne des § 2 Abs. 4 durchgeführt oder auf andere Weise in das Glücksspielmonopol des Bundes eingegriffen wird, unterliegen, sofern sie nicht gemäß § 54 einzuziehen sind, dem Verfall.
+(5) Die Teilnahme an Elektronischen Lotterien, für die keine Konzession des Bundesministers für Finanzen erteilt wurde, ist strafbar, wenn die erforderlichen Einsätze vom Inland aus geleistet werden. Der Verstoß gegen dieses Verbot wird bei vorsätzlicher Begehung mit einer Geldstrafe bis zu 7 500 Euro, ansonsten mit einer Geldstrafe bis zu 1 500 Euro geahndet.
 
 ## § 52a
 <!-- {"label":"§ 52a","id":"NOR40119845","since":"2010-07-20","amended_by":"BGBl. I Nr. 54/2010"} -->
@@ -796,7 +802,7 @@ Der Bundesminister für Finanzen hat die Höhe des aktuellen Steuersatzes dem Ko
 (6) Für die Erhebung der Gebühren ist das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel zuständig. Die Gebühren fließen dem Bund zu.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40154621","since":"2013-08-03","amended_by":"BGBl. I Nr. 167/2013"} -->
+<!-- {"label":"§ 60","id":"NOR40161343","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 § 60. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1990 in Kraft.
 (2) Die §§ 16, 17, 19, 22, 29, 31, 36, 38, 40, 42, 44, 46, 48 bis 50, 52, 57 und 58 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 344/1991 sowie der Entfall des § 5 treten mit 1. April 1991 in Kraft.
@@ -836,6 +842,8 @@ Der Bundesminister für Finanzen hat die Höhe des aktuellen Steuersatzes dem Ko
 (30) § 50 Abs. 1 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 (31) § 52 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2012 tritt mit 1. Jänner 2013 in Kraft.
 (32) § 50 Abs. 1, 5 und 7, § 54 Abs. 2, § 56b und § 59a Abs. 6, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2013 treten mit 1. Jänner 2014 in Kraft. § 52 Abs. 5 tritt mit Ablauf des 30. Juni 2013 außer Kraft.
+(33) § 2 Abs. 4 ist auf Pokerangebote auf Grundlage einer gewerberechtlichen Bewilligung, die zum 31. Dezember 2012 aufrecht war, ab 1. Jänner 2017 anzuwenden.
+(34) § 1 Abs. 2, § 22 samt Überschrift, § 25 Abs. 3 und § 52, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014, treten am Tag nach der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40119852","since":"2010-07-20","amended_by":"BGBl. I Nr. 54/2010"} -->
