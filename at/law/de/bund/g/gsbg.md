@@ -19,6 +19,11 @@ language_status: "official"
 (2) Diese Beihilfe für die Träger der Sozialversicherung und ihre Verbände, die Krankenfürsorgeeinrichtungen im Sinne des § 2 Abs. 1 Z 2 des Beamten-Kranken- und Unfallversicherungsgesetzes, BGBl. Nr. 200/1967, und die Träger des öffentlichen Fürsorgewesens ergibt sich aus den unmittelbar in Zusammenhang mit den gemäß § 6 Abs. 1 Z 7 UStG 1994 befreiten Umsätzen stehenden, nach § 12 Abs. 3 UStG 1994 nicht abziehbaren Vorsteuern.
 (3) Die Beihilfe für die Träger des öffentlichen Fürsorgewesens ergibt sich weiters aus einem Ausgleich für die Kürzung der Beihilfe bei Kranken- oder Kuranstalten auf Grund von Leistungen an den Träger des öffentlichen Fürsorgewesens, sofern der Kürzungsbetrag dem Träger des öffentlichen Fürsorgewesens in der über diese Leistung gelegten Rechnung bekanntgegeben wird.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40137501","since":"2014-03-01","amended_by":"BGBl. I Nr. 22/2012"} -->
+
+§ 1a. Zusätzlich zur Beihilfe nach § 1 ist einzelnen Sozialversicherungsträgern und dem Ausgleichsfonds der Gebietskrankenkassen eine pauschalierte Beihilfe in der Höhe von 122 Millionen Euro pro Jahr zu gewähren. Ab dem Folgejahr der erstmaligen Gewährung richtet sich die Höhe dieser pauschalierten Beihilfe nach dem mit der Aufwertungszahl für dieses Kalenderjahr nach § 108 Abs. 2 ASVG vervielfachten Vorjahreswert. Von dieser pauschalierten Beihilfe sind 76% dem Ausgleichsfonds der Gebietskrankenkassen und der verbleibende Betrag einzelnen Sozialversicherungsträgern zu überweisen. Diese Sozialversicherungsträger und der auf sie entfallende Anteil der pauschalierten Beihilfe sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Gesundheit durch Verordnung festzusetzen.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40130081","since":"2011-07-30","amended_by":"BGBl. I Nr. 56/2011"} -->
 
@@ -51,9 +56,11 @@ language_status: "official"
 § 6. Die Geltendmachung der Beihilfe nach §§ 1 und 2 hat von den in §§ 1 und 2 genannten Unternehmern bzw. ihren Rechtsträgern für jeden Monat mit Erklärung zu erfolgen. Die Erklärungen sind bei der gemäß § 4 für die Einhebung und zwangsweise Einbringung zuständigen Stelle im Wege der Länder, des Hauptverbandes der Sozialversicherungsträger oder - soweit sie Beihilfen gemäß § 2 Abs. 2 betreffen und nicht Krankenbeförderungseinrichtungen der Länder und Gemeinden zuordenbar sind - des Österreichischen Roten Kreuzes einzureichen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40043850","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 7","id":"NOR40137498","since":"2014-03-01","amended_by":"BGBl. I Nr. 22/2012"} -->
 
-§ 7. Die Beihilfe nach § 1 Abs. 2 für die Träger der Sozialversicherung wird in zwölf Teilbeträgen, jeweils am Ersten eines Kalendermonats, beginnend mit März 1997, an den Hauptverband der Sozialversicherungsträger akontiert. Der zu akontierende Betrag wird durch Anwendung des in der Verordnung festgelegten Prozentsatzes auf die um 10% erhöhten Krankenversicherungsausgaben des vorvergangenen Jahres berechnet. Für die Ausgaben der Jahre 1995 und 1996 ist bei dieser Berechnung von den ab 1. Jänner 1997 geltenden umsatzsteuerlichen Regelungen auszugehen. Sobald die tatsächlichen Ausgaben eines Jahres feststehen, wird die Beihilfe abgerechnet, spätestens jedoch bis Ende des Folgejahres, auf das sich die Abrechnung bezieht. Unterschiedsbeträge gegenüber den akontierten Beträgen werden mit der nächsten Zahlung ausgeglichen. Der Hauptverband der Sozialversicherungsträger hat die erhaltenen Beträge entsprechend weiter zu verteilen.
+§ 7. Die Beihilfe nach § 1a wird in zwölf Teilbeträgen, jeweils am Ersten eines Kalendermonats, an den Hauptverband der Sozialversicherungsträger (Anm. 1) ausbezahlt. Der Hauptverband der Sozialversicherungsträger (Anm. 1) hat die erhaltenen Beträge entsprechend weiter zu verteilen.
+(__________________
+Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40137499","since":"2012-04-01","amended_by":"BGBl. I Nr. 22/2012"} -->
