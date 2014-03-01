@@ -280,26 +280,27 @@ language_status: "official"
 (4) Ausführende Regelungen sind in der Geschäftsordnung zu treffen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40146319","since":"2013-01-12"} -->
+<!-- {"label":"§ 23","id":"NOR40161314","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 **Veröffentlichung der Entscheidungen**
 § 23. (1) Die Bundesministerin oder der Bundesminister für Finanzen hat die Erkenntnisse und Beschlüsse des Bundesfinanzgerichtes (Volltexte, soweit vorhanden Rechtssätze) der Öffentlichkeit im Internet unentgeltlich zugänglich zu machen.
 (2) Bei der Veröffentlichung sind personenbezogene Daten nur soweit unkenntlich zu machen, als es die berechtigten Interessen der Parteien an der Geheimhaltung dieser Daten gebieten (wie etwa Umstände des Privat- und Familienlebens, Steuergeheimnis), ohne hiedurch die Verständlichkeit der Entscheidung zu beeinträchtigen.
-(3) Eine Veröffentlichung hat zu unterbleiben, wenn im Einzelfall wesentliche Interessen der Parteien oder wesentliche öffentliche Interessen entgegenstehen. Die Veröffentlichung von Formalbeschlüssen kann unterbleiben.
+(3) Eine Veröffentlichung hat zu unterbleiben, wenn im Einzelfall wesentliche Interessen der Parteien oder wesentliche öffentliche Interessen entgegenstehen. Die Veröffentlichung von Formalbeschlüssen sowie von Erkenntnissen ohne besondere rechtliche Bedeutung insbesondere betreffend Verwaltungsübertretungen kann unterbleiben.
 (4) Der Ausschluss der Veröffentlichung ist von jenem Organ, das die Entscheidung getroffen hat, zu verfügen. Dieses hat bei zu veröffentlichenden Entscheidungen festzulegen, welche personenbezogenen Daten unkenntlich zu machen sind; die Festlegung kann bei einem Senat einem Mitglied ganz oder teilweise übertragen werden.
 (5) Ausführende Regelungen sind in der Geschäftsordnung zu treffen.
 (6) Die Bundesministerin oder der Bundesminister für Finanzen ist ermächtigt, durch Verordnung nähere Bestimmungen im Hinblick auf technische Standards der Entscheidungsdokumentation festzulegen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40146320","since":"2013-01-12"} -->
+<!-- {"label":"§ 24","id":"NOR40161315","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
-**2. Teil Verfahren und Vollstreckung**
+**2. Teil**
+**Verfahren und Vollstreckung**
 **Verfahren**
-§ 24. (1) Das Verfahren vor dem Bundesfinanzgericht ist in der BAO, im Zollrechts-Durchführungsgesetz (ZollR-DG), BGBl. Nr. 659/1994, und im Finanzstrafgesetz (FinStrG), BGBl. Nr. 129/1958, geregelt.
+§ 24. (1) Das Verfahren vor dem Bundesfinanzgericht ist in der BAO, im Zollrechts-Durchführungsgesetz (ZollR-DG), BGBl. Nr. 659/1994, und im Finanzstrafgesetz (FinStrG), BGBl. Nr. 129/1958, geregelt. Für gemäß Art. 131 Abs. 5 B-VG dem Bundesfinanzgericht übertragene Rechtsmittel betreffend Verwaltungsübertretungen ist das Verfahren im Verwaltungsgerichtsverfahrensgesetz (VwGVG), BGBl. I Nr. 33/2013, geregelt, wobei jedoch die Frist gemäß § 43 Abs. 1 VwGVG 24 Monate beträgt. Die Vollstreckung diesbezüglicher Erkenntnisse und Beschlüsse hat nach den Bestimmungen des Verwaltungsvollstreckungsgesetzes 1991 zu erfolgen.
 (2) Die von den Richterinnen und Richtern im Verfahren zu verwendenden elektronischen Formulare sind in der Geschäftsordnung zu regeln.
 (3) Wer im Senatsverfahren die Ausfertigung der Entscheidung auszuarbeiten hat, ist in der Geschäftsordnung zu regeln.
 (4) Die Erkenntnisse sind im Namen der Republik zu verkünden und auszufertigen.
-(5) Nach Maßgabe der vorhandenen technischen und organisatorischen Voraussetzungen sind die Akten in elektronischer Form vorzulegen.
+(5) Nach Maßgabe der vorhandenen technischen und organisatorischen Voraussetzungen sind die Akten in elektronischer Form vorzulegen und können Erkenntnisse und Beschlüsse an Finanzämter und Zollämter elektronisch zugestellt werden.
 (6) Die §§ 1 bis 14 GOG sind sinngemäß anzuwenden.
 
 ## § 25
