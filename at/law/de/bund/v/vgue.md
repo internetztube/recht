@@ -19,7 +19,7 @@ language_status: "official"
 § 1. Diese Verordnung gilt für die Beschäftigung von Arbeitnehmern/Arbeitnehmerinnen, für die Untersuchungen im Sinne des 5. Abschnitts des ArbeitnehmerInnenschutzgesetzes vorgesehen sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40090961","since":"2008-03-01","amended_by":"BGBl. II Nr. 224/2007"} -->
+<!-- {"label":"§ 2","id":"NOR40161229","since":"2014-03-01","amended_by":"BGBl. II Nr. 26/2014"} -->
 
 **Eignungs- und Folgeuntersuchungen gemäß § 49 Abs. 1 ASchG**
 § 2. (1) Arbeitnehmer/innen dürfen mit Tätigkeiten, bei denen sie einer der nachstehenden Einwirkungen ausgesetzt sind, nur beschäftigt werden, wenn vor Aufnahme der Tätigkeit Eignungsuntersuchungen durchgeführt wurden und bei Fortdauer der Tätigkeit in regelmäßigen Zeitabständen Folgeuntersuchungen durchgeführt werden:
@@ -31,7 +31,7 @@ language_status: "official"
 - 6. Chrom VI-Verbindungen;
 - 7. Cobalt oder seine Verbindungen;
 - 8. Nickel oder seine Verbindungen;
-- 9. Aluminiumstaub oder aluminiumhältiger Schweißrauch;
+- 9. Aluminium-, aluminiumoxid- oder aluminiumhydroxid-haltige Stäube und Rauche;
 - 10. Quarz- oder asbesthaltiger Staub oder Hartmetallstaub;
 - 11. Schweißrauch;
 - 12. Fluor oder seine anorganischen Verbindungen;
@@ -39,26 +39,32 @@ language_status: "official"
 - 14. Benzol;
 - 15. Toluol;
 - 16. Xylole;
-- 17. Trichlormethan (Chloroform), Trichlorethen (Trichlorethylen), Tetrachlormethan (Tetrachlorkohlenstoff), Tetrachlorethan, Tetrachlorethen (Perchlorethylen) oder Chlorbenzole;
+- 17. Trichlormethan (Chloroform), Trichlorethen (Trichlorethylen), Tetrachlormethan (Tetrachlorkohlenstoff), Tetrachlorethan, Tetrachlorethen (Perchlorethylen) oder Chlorbenzol;
 - 18. Kohlenstoffdisulfid (Schwefelkohlenstoff);
 - 19. Dimethylformamid;
 - 20. Ethylenglykoldinitrat (Nitroglykol) oder Glyzerintrinitrat (Nitroglyzerin);
-- 21. Aromatische Nitro- und Aminoverbindungen;
+- 21. Aromatische Nitro- oder Aminoverbindungen;
 - 22. Phosphorsäureester;
 - 23. Rohbaumwoll-, Rohhanf- oder Rohflachsstaub;
 - 24. Isocyanate.
-(2) Ergibt die Ermittlung und Beurteilung der Gefahren gemäß §§ 4 und 41 ASchG, daß diese Arbeitsstoffe in einer Apparatur so verwendet werden, daß während des normalen Arbeitsvorganges kein Entweichen in den Arbeitsraum möglich ist, so ist Abs. 1 nicht anzuwenden. Dies gilt nicht für Abs. 1 Z 13.
-(3) Abs. 1 ist nicht anzuwenden, wenn Arbeitnehmer/innen mit Tätigkeiten, bei denen sie einer Einwirkung nach Abs. 1 ausgesetzt sind, nicht mehr als eine Stunde pro Arbeitstag beschäftigt werden. Dies gilt nicht für die Einwirkung von eindeutig krebserzeugenden Arbeitsstoffen.
+(2) Ergibt die Ermittlung und Beurteilung der Gefahren gemäß §§ 4 und 41 ASchG, daß diese Arbeitsstoffe in einer Apparatur so verwendet werden, daß während des normalen Arbeitsvorganges kein Entweichen in den Arbeitsraum möglich ist, so ist Abs. 1 nicht anzuwenden.
+(3) Abs. 1 ist nicht anzuwenden, wenn die Ermittlung und Beurteilung der Gefahren (§§ 4 und 41 ASchG) hinsichtlich des Arbeitsbereiches/des Arbeitsplatzes oder des Arbeitsvorganges, für den die Eignungs- und Folgeuntersuchungen durchzuführen sind, ergibt, dass
+- 1. Arbeitnehmer/innen mit Tätigkeiten, bei denen sie einer Einwirkung nach Abs. 1 ausgesetzt sind, im Durchschnitt einer Arbeitswoche nicht länger als eine Stunde pro Arbeitstag beschäftigt werden, ausgenommen die Einwirkung eindeutig krebserzeugender Arbeitsstoffe, oder
+- 2. das durchschnittliche tägliche Expositionsausmaß maximal der Hälfte des MAK-Werts (als Tagesmittelwert) entspricht, wobei dies durch eine repräsentative Messung im Sinne des 5. Abschnittes der Grenzwerteverordnung 2011 (GKV 2011), BGBl. II Nr. 429/2011, zu belegen ist. Dies gilt nicht für Arbeitsstoffe, die gemäß Anhang I (Stoffliste) der GKV 2011 in Spalte 12 mit „H“ gekennzeichnet sind.
+(4) Abs. 1 ist für eindeutig krebserzeugende Arbeitsstoffe nicht anzuwenden, wenn die Ermittlung und Beurteilung (§§ 4 und 41 ASchG) hinsichtlich des Arbeitsbereiches/des Arbeitsplatzes oder des Arbeitsvorganges, für den die Eignungs- und Folgeuntersuchungen durchzuführen sind, ergibt, dass
+- 1. die Arbeitsstoffbelastung im Organismus der untersuchten Arbeitnehmer/innen in drei aufeinander folgenden Untersuchungen die Referenzwerte der jeweiligen Arbeitsstoffe für Erwachsene (www.arbeitsinspektion.gv.at) nicht überschreitet oder
+- 2. das durchschnittliche tägliche Expositionsausmaß maximal 1/20 des TRK-Werts (als Tagesmittelwert) entspricht, wobei dies durch eine repräsentative Messung im Sinne des 5. Abschnittes der GKV 2011 zu belegen ist. Dies gilt nicht für Arbeitsstoffe, die gemäß Anhang I (Stoffliste) der GKV 2011 in Spalte 12 mit „H“ gekennzeichnet sind.
+(5) Abs. 1 ist weiters nicht anzuwenden, wenn durch eine Bewertung nach dem Stand der Technik unter Berücksichtigung von Vergleichsdaten (insbesondere Angaben von Hersteller/innen und Inverkehrbringer/innen, Berechnungsverfahren sowie Messergebnisse vergleichbarer Arbeitsplätze) repräsentativ für den jeweiligen Arbeitsplatz nachgewiesen wird, dass das durchschnittliche tägliche Expositionsausmaß maximal die Hälfte des MAK-Werts bzw. 1/20 des TRK-Werts beträgt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40090962","since":"2008-03-01","amended_by":"BGBl. II Nr. 224/2007"} -->
+<!-- {"label":"§ 3","id":"NOR40161230","since":"2014-03-01","amended_by":"BGBl. II Nr. 26/2014"} -->
 
 **Eignungs- und Folgeuntersuchungen gemäß § 49 Abs. 2 ASchG**
 § 3. (1) Arbeitnehmer/innen dürfen mit nachfolgenden Tätigkeiten nur beschäftigt werden, wenn vor Aufnahme der Tätigkeit Eignungsuntersuchungen durchgeführt wurden und bei Fortdauer der Tätigkeit in regelmäßigen Zeitabständen Folgeuntersuchungen durchgeführt werden:
-- 1. Tätigkeiten, bei denen Atemschutzgeräte mit einer Masse von mehr als 5 kg länger als jeweils 30 Minuten pro Arbeitstag getragen werden müssen;
+- 1. Tätigkeiten, bei denen Atemschutzgeräte mit einer Masse von mehr als 5 kg länger als 30 Minuten durchgehend getragen werden müssen;
 - 2. Tätigkeiten im Rahmen von Gasrettungsdiensten und Grubenwehren sowie als deren ortskundige Führer/innen;
-- 3. Tätigkeiten, bei denen eine den Organismus besonders belastende Hitze im Sinne des Art. VII Abs. 2 Z 2 des Nachtschwerarbeitsgesetzes (NSchG), BGBl. Nr. 354/1981, idF BGBl. Nr. 473/1992 vorliegt.
-(2) Einrichtungen im Sinne des Abs. 1 Z 2 sind besondere betriebliche Einrichtungen zur Leistung erster Hilfe oder Rettung von Arbeitnehmer/innen in Fällen, in denen die Arbeitnehmer/innen infolge besonderer Ereignisse der Einwirkung gesundheitsgefährdender oder sonst für die Atmung nicht geeigneter Gase, Dämpfe oder Stäube ausgesetzt sind.
+- 3. Tätigkeiten, bei denen eine den Organismus belastende Hitze im Sinne des Art. VII Abs. 2 Z 2 des Nachtschwerarbeitsgesetzes (NSchG), BGBl. Nr. 354/1981 idF BGBl. I Nr. 87/2013, vorliegt. Als Beurteilungszeitraum für die Untersuchungspflicht gilt ein Arbeitstag, an dem der/die Arbeitnehmer/in dieser Einwirkung ausgesetzt ist.
+(2) Einrichtungen im Sinne des Abs. 1 Z 2 sind besondere betriebliche Einrichtungen zur Leistung Erster Hilfe oder Rettung von Arbeitnehmer/innen in Fällen, in denen die Arbeitnehmer/innen infolge besonderer Ereignisse der Einwirkung gesundheitsgefährdender oder sonst für die Atmung nicht geeigneter Gase, Dämpfe oder Stäube ausgesetzt sind.
 
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR40035721","since":"2002-10-01","amended_by":"BGBl. II Nr. 343/2002"} -->
@@ -69,30 +75,30 @@ language_status: "official"
 (3) Eignungs- und Folgeuntersuchungen gemäß Abs. 1 sind von Arbeitsmediziner/innen durchzuführen und zu beurteilen. Abweichend von § 56 Abs. 1 ASchG bedarf es keiner Ermächtigung.
 
 ## § 3b
-<!-- {"label":"§ 3b","id":"NOR40090963","since":"2008-03-01","amended_by":"BGBl. II Nr. 224/2007"} -->
+<!-- {"label":"§ 3b","id":"NOR40161231","since":"2014-03-01","amended_by":"BGBl. II Nr. 26/2014"} -->
 
 **Eignungs- und Folgeuntersuchungen für Arbeitnehmer/innen, die in Räumen beschäftigt werden, in denen die Sauerstoffkonzentration zum Zweck der Brandvermeidung herabgesetzt ist**
 § 3b. (1) Arbeitnehmer/innen dürfen in Räumen, in denen die Sauerstoffkonzentration zum Zweck der Brandvermeidung unter 17 Volumsprozent, nicht jedoch unter 15 Volumsprozent, herabgesetzt ist, nur beschäftigt werden, wenn vor Aufnahme der Tätigkeit Eignungsuntersuchungen durchgeführt wurden und bei Fortdauer der Tätigkeit in Zeitabständen von zwei Jahren Folgeuntersuchungen durchgeführt werden.
-(2) Eignungs- und Folgeuntersuchungen gemäß Abs. 1 sind von hiezu vom Bundesminister für Wirtschaft und Arbeit ermächtigten Ärzten/Ärztinnen in dem in Anlage 2 (Untersuchungsrichtlinien) festgelegten Umfang durchzuführen.
+(2) Eignungs- und Folgeuntersuchungen gemäß Abs. 1 sind von hiezu vom Bundesminister für Arbeit, Soziales und Konsumentenschutz ermächtigten Ärzten/Ärztinnen in dem in Anlage 2 (Untersuchungsrichtlinien) festgelegten Umfang durchzuführen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40075181","since":"2006-01-26","amended_by":"BGBl. II Nr. 22/2006"} -->
+<!-- {"label":"§ 4","id":"NOR40161232","since":"2014-03-01","amended_by":"BGBl. II Nr. 26/2014"} -->
 
 **Untersuchungen bei Lärmeinwirkung**
 § 4. (1) Eine gesundheitsgefährdende Lärmeinwirkung im Sinne des § 50 des ArbeitnehmerInnenschutzgesetzes (ASchG), BGBl. Nr. 450/1994, liegt vor, wenn für Arbeitnehmer/innen folgende Expositionsgrenzwerte überschritten werden, wobei die dämmende Wirkung von persönlicher Schutzausrüstung nicht zu berücksichtigen ist:
 - 1. LA,EX,8h = 85 dB, sofern nicht die Lärmexposition von einem Arbeitstag zum anderen erheblich schwankt und die wöchentliche Lärmexposition LA,EX,40h von 85 dB nicht überschritten wird oder
 - 2. ppeak = 140 Pa (entspricht: LC,peak = 137 dB).
 (2) Bei Durchführung von Untersuchungen gemäß § 50 Abs. 2 ASchG hat der/die untersuchende Arzt/Ärztin dem Arbeitgeber/der Arbeitgeberin eine Bestätigung darüber zu übermitteln, daß eine Untersuchung durchgeführt wurde.
-(3) Wenn die Ermittlung und Beurteilung der Gefahren oder die Bewertungen und Messungen der Lärmexposition oder Gesundheitsbeschwerden von Arbeitnehmer/innen auf ein Gesundheitsrisiko hindeuten und die Exposition der Arbeitnehmer/innen die nachstehenden Auslösewerte für Lärm überschreitet, müssen Arbeitgeber/innen dafür sorgen, dass die Arbeitnehmer/innen sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der Tätigkeit in regelmäßigen Zeitabständen einer besonderen Untersuchung im Sinne des § 51 ASchG unterziehen können. Diese Untersuchungen dürfen nur von Ärzten/Ärztinnen vorgenommen werden, die den Anforderungen für Arbeitsmediziner gemäß § 79 Abs. 2 ASchG entsprechen. Die Auslösewerte betragen:
+(3) Wenn die Ermittlung und Beurteilung der Gefahren oder die Bewertungen und Messungen der Lärmexposition oder Gesundheitsbeschwerden von Arbeitnehmer/innen auf ein Gesundheitsrisiko hindeuten und die Exposition der Arbeitnehmer/innen die nachstehenden Auslösewerte für Lärm überschreitet, müssen Arbeitgeber/innen dafür sorgen, dass die Arbeitnehmer/innen sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der Tätigkeit in regelmäßigen Zeitabständen einer besonderen Untersuchung im Sinne des § 51 ASchG unterziehen können. Diese Untersuchungen dürfen nur von Ärzten/Ärztinnen vorgenommen werden, die den Anforderungen für Arbeitsmediziner/innen gemäß § 79 Abs. 2 ASchG entsprechen. Die Auslösewerte betragen:
 - 1. LA,EX,8h = 80 dB, sofern nicht die Lärmexposition von einem Arbeitstag zum anderen erheblich schwankt und die wöchentliche Lärmexposition LA,EX,40h von 80 dB nicht überschritten wird oder
 - 2. ppeak = 112 Pa (entspricht: LC,peak = 135 dB).
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40119777","since":"2010-07-09","amended_by":"BGBl. II Nr. 221/2010"} -->
+<!-- {"label":"§ 5","id":"NOR40161233","since":"2014-03-01","amended_by":"BGBl. II Nr. 26/2014"} -->
 
 **Sonstige besondere Untersuchungen gemäß § 51 ASchG**
 § 5. (1) Arbeitgeber/innen müssen dafür sorgen, daß Arbeitnehmer/innen, die eine Tätigkeit ausüben, bei der sie einer der nachstehenden Einwirkungen ausgesetzt sind, sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der Tätigkeit in regelmäßigen Zeitabständen einer ärztlichen Untersuchung unterziehen können:
-- 1. eindeutig krebserzeugende Arbeitsstoffe im Sinne der Verordnung über Grenzwerte für Arbeitsstoffe und krebserzeugende Arbeitsstoffe,
+- 1. eindeutig krebserzeugende Arbeitsstoffe im Sinne der Verordnung über Grenzwerte für Arbeitsstoffe sowie über krebserzeugende und fortpflanzungsgefährdende (reproduktionstoxische) Arbeitsstoffe (Grenzwerteverordnung 2011 – GKV 2011),
 - 2. biologische Arbeitsstoffe der Gruppe 2, 3 oder 4 gemäß § 40 Abs. 4 ASchG,
 - 3. Vibrationen, die einen Auslösewert (Hand-Arm-Vibrationen:ahw,8h = 2,5 m/s2 und Ganzkörper-Vibrationen) aw,8h = 0,5 m/s2) überschreiten,
 - 4. inkohärente künstliche optische Strahlung oder kohärente optische Strahlung (LASER), durch die Expositionsgrenzwerte nach § 3 der Verordnung optische Strahlung – VOPST, BGBl. II Nr. 221/2010 überschritten werden.
@@ -101,25 +107,29 @@ language_status: "official"
 - 1. die regelmäßig Nachtarbeit leisten oder
 - 2. die in mindestens 30 Nächten im Kalenderjahr Nachtarbeit leisten,
 sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der Tätigkeit in regelmäßigen Zeitabständen einer allgemeinen ärztlichen Untersuchung unterziehen können. Als Nachtarbeit gilt eine Tätigkeit von mindestens drei Stunden im Zeitraum zwischen 22 und 6 Uhr.
-(4) Sonstige besondere Untersuchungen gemäß Abs. 1 und 3 dürfen nur von Ärzten/Ärztinnen vorgenommen werden, die den Anforderungen für Arbeitsmediziner gemäß § 79 Abs. 2 ASchG entsprechen.
+(4) Sonstige besondere Untersuchungen gemäß Abs. 1 und 3 dürfen nur von Ärzten/Ärztinnen vorgenommen werden, die den Anforderungen für Arbeitsmediziner/innen gemäß § 79 Abs. 2 ASchG entsprechen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40090964","since":"2008-03-01","amended_by":"BGBl. II Nr. 224/2007"} -->
+<!-- {"label":"§ 6","id":"NOR40161234","since":"2014-03-01","amended_by":"BGBl. II Nr. 26/2014"} -->
 
 **Gemeinsame Bestimmungen**
-§ 6. (1) Bei Aufnahme der Tätigkeit dürfen Eignungsuntersuchungen höchstens zwei Monate zurückliegen.
+§ 6. (1) Als Eignungsuntersuchung im Sinne dieser Verordnung gilt die für die erstmalige Aufnahme einer Tätigkeit durchgeführte Untersuchung betreffend eine bestimmte Einwirkung, unabhängig davon, in welchem Betrieb die Tätigkeit erfolgte.
 (2) Die Zeitabstände der Folgeuntersuchungen sowie der wiederkehrenden Untersuchungen der Hörfähigkeit werden in der Anlage 1 dieser Verordnung festgelegt.
-(3) Eignungs- und Folgeuntersuchungen gemäß § 49 ASchG, Untersuchungen der Hörfähigkeit gemäß § 50 ASchG und sonstige besondere Untersuchungen gemäß § 51 ASchG sind in dem in Anlage 2 (Untersuchungsrichtlinien) festgelegten Umfang durchzuführen.
-(4) Bei Durchführung der Untersuchungen ist nach den anerkannten Regeln der Arbeitsmedizin vorzugehen.
-(5) Werden zu Teilbereichen der Untersuchungen andere Ärzte/Ärztinnen oder Labors herangezogen, so sind die Ergebnisse dieser Teiluntersuchungen bei der Beurteilung zu berücksichtigen.
-(6) Bei Eignungs- und Folgeuntersuchungen sind zur Vereinheitlichung der Anamnese, des Untersuchungsganges und der Befundermittlung sowie zur Dokumentation die auf der Website des Bundesministeriums für Wirtschaft und Arbeit (www.bmwa.gv.at) und der Arbeitsinspektion (www.arbeitsinspektion.gv.at) zum Download zur Verfügung stehenden Untersuchungsformulare zu verwenden. Es können auch Untersuchungsformulare verwendet werden, die diesen inhaltlich entsprechen und gut lesbar sind.
-(7) Die untersuchenden Ärzte/Ärztinnen haben sich Kenntnis von den konkreten Arbeitsbedingungen des/der zu untersuchenden Arbeitnehmers/Arbeitnehmerin zu beschaffen. Dies kann durch Besichtigung des jeweiligen Arbeitsplatzes und/oder durch Einholung der zur Beurteilung und Beratung erforderlichen Informationen über den Arbeitsplatz erfolgen.
+(3) Untersuchungen, die denselben/dieselbe Arbeitnehmer/in betreffen, sind möglichst zu demselben Zeitpunkt durchzuführen. Zur Zusammenführung der Untersuchungszeitpunkte können die in Anlage 1 geltenden Zeitabstände auf maximal das 1,5fache erstreckt werden, bis ein einheitlicher Untersuchungszeitpunkt erreicht ist.
+(4) Eignungs- und Folgeuntersuchungen gemäß § 49 ASchG, Untersuchungen der Hörfähigkeit gemäß § 50 ASchG und sonstige besondere Untersuchungen gemäß § 51 ASchG sind in dem in Anlage 2 (Untersuchungsrichtlinien) festgelegten Umfang durchzuführen.
+(5) Bei Durchführung der Untersuchungen ist nach den anerkannten Regeln der Arbeitsmedizin vorzugehen. Der/die untersuchende Arzt/Ärztin hat allenfalls vorhandene Befunde vorangegangener Untersuchungen im Sinne dieser Verordnung zu berücksichtigen.
+(6) Werden zu Teilbereichen der Untersuchungen andere Ärzte/Ärztinnen oder Labors herangezogen, so hat der/die untersuchende Arzt/Ärztin die Ergebnisse dieser Teiluntersuchungen bei der Beurteilung zu berücksichtigen. Er/sie hat die Beurteilung eigenhändig zu unterzeichnen oder mit einer qualifizierten elektronischen Signatur zu versehen.
+(7) Bei Eignungs- und Folgeuntersuchungen sind zur Vereinheitlichung der Anamnese, des Untersuchungsganges und der Befundermittlung sowie zur Dokumentation die auf der Website des Bundesministeriums für Arbeit, Soziales und Konsumentenschutz (www.bmask.gv.at) und der Arbeitsinspektion (www.arbeitsinspektion.gv.at) zum Download zur Verfügung stehenden Untersuchungsformulare zu verwenden. Es können auch Untersuchungsformulare verwendet werden, die diesen inhaltlich entsprechen und gut lesbar sind.
+(8) Untersuchungen im Sinne dieser Verordnung sind vorrangig von gemäß § 79 ASchG bestellten Arbeitsmedizinern/Arbeitsmedizinerinnen durchzuführen. Arbeitgeber/innen müssen den untersuchenden Ärzten/Ärztinnen Zugang zu den Arbeitsplätzen der zu untersuchenden Arbeitnehmer/innen gewähren und alle erforderlichen Informationen über die Arbeitsplätze zur Verfügung stellen. Die untersuchenden Ärzte/Ärztinnen haben sich jedenfalls Kenntnis von den konkreten Arbeitsbedingungen des/der zu untersuchenden Arbeitnehmers/Arbeitnehmerin zu verschaffen. Dies kann durch Besichtigung des jeweiligen Arbeitsplatzes und/oder durch Einholung der zur Beurteilung und Beratung erforderlichen Informationen über den Arbeitsplatz erfolgen.
+(9) Ermächtigte Ärzte/Ärztinnen haben Änderungen ihres Namens, ihrer Anschrift, der für die Ermächtigung maßgeblichen Umstände sowie die Einstellung ihrer Tätigkeit unverzüglich dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz mitzuteilen.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40090965","since":"2008-03-01","amended_by":"BGBl. II Nr. 224/2007"} -->
+<!-- {"label":"§ 6a","id":"NOR40161235","since":"2014-03-01","amended_by":"BGBl. II Nr. 26/2014"} -->
 
 **Ermittlung und Beurteilung der Gefahren**
-§ 6a. Wird im Rahmen der Gesundheitsüberwachung eine Gesundheitsbeeinträchtigung festgestellt, die nach Auffassung des/der untersuchenden Arztes/Ärztin auf Einwirkungen am Arbeitsplatz zurückzuführen ist, so hat der Arbeitgeber/die Arbeitgeberin die Ermittlung und Beurteilung der Gefahren für den Arbeitsplatz des/der untersuchten Arbeitnehmers/Arbeitnehmerin zu überprüfen. Dies ist jedenfalls erforderlich, wenn die Beurteilung der gesundheitlichen Eignung bei Durchführung von Eignungs- und Folgeuntersuchungen gemäß § 52 ASchG auf „nicht geeignet“ oder „geeignet mit Verkürzung des Zeitabstandes bis zur Folgeuntersuchung“ lautet.
+§ 6a. (1) Der/die Arbeitgeber/in hat auf Grundlage der Ermittlung und Beurteilung der Gefahren einschließlich der Ergebnisse von Messungen und Bewertungen und in den Fällen des § 49 Abs. 1 ASchG unter der Voraussetzung, dass die Gefahr des Entstehens einer Berufskrankheit besteht, festzulegen, ob eine Untersuchung im Sinne dieser Verordnung für einen bestimmten Arbeitsbereich, Arbeitsplatz oder einen bestimmten Arbeitsvorgang erforderlich ist. Erforderlichenfalls ist das Sicherheits- und Gesundheitsschutzdokument im Sinne der § 2 Abs. 2 Z 1 und § 3 DOK-VO entsprechend anzupassen.
+(2) Wird im Rahmen der Gesundheitsüberwachung eine Gesundheitsbeeinträchtigung festgestellt, die nach Auffassung des/der untersuchenden Arztes/Ärztin auf Einwirkungen bei der Arbeit zurückzuführen ist, so hat der Arbeitgeber/die Arbeitgeberin die Ermittlung und Beurteilung der Gefahren für den Arbeitsbereich des/der untersuchten Arbeitnehmers/Arbeitnehmerin zu überprüfen. Dies ist jedenfalls erforderlich, wenn die Beurteilung der gesundheitlichen Eignung bei Durchführung von Eignungs- und Folgeuntersuchungen gemäß § 52 ASchG auf „nicht geeignet“ oder „geeignet mit Verkürzung des Zeitabstandes bis zur Folgeuntersuchung“ lautet.
+(3) Der/die untersuchende Arzt/Ärztin muss den/die Arbeitgeber/in nachweislich über das Erfordernis der Überprüfung und Anpassung der Ermittlung und Beurteilung der Gefahren in Kenntnis setzen. Dem/der untersuchenden Arzt/Ärztin ist Einsicht in das gemäß Abs. 1 letzter Satz angepasste Sicherheits- und Gesundheitsschutzdokument zu gewähren.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40090966","since":"2008-03-01","amended_by":"BGBl. II Nr. 224/2007"} -->
@@ -129,14 +139,15 @@ sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der T
 (2) Dies gilt nicht für Tätigkeiten unter Einwirkungen gemäß § 2 Abs. 1.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40119778","since":"2010-07-09","amended_by":"BGBl. II Nr. 221/2010"} -->
+<!-- {"label":"§ 8","id":"NOR40161236","since":"2014-03-01","amended_by":"BGBl. II Nr. 26/2014"} -->
 
 **Information der Arbeitnehmer/innen**
 § 8. (1) Arbeitgeber/innen sind verpflichtet, jeden Arbeitnehmer/jede Arbeitnehmerin vor Aufnahme der Beschäftigung mit einer Tätigkeit, für die diese Verordnung Untersuchungen vorsieht, zu informieren,
 - 1. daß vor Aufnahme der Tätigkeit sowie bei Fortdauer der Tätigkeit Gesundheitsuntersuchungen auf Kosten des Arbeitgebers/der Arbeitgeberin durchgeführt werden müssen, damit eine Beschäftigung erfolgen kann,
-- 2. ob es sich um sonstige besondere Untersuchungen handelt, denen sich Arbeitnehmer/innen auf eigenen Wunsch unterziehen können, und
-- 3. über die Zeitabstände der Folgeuntersuchungen bzw. der wiederkehrenden Untersuchungen.
-(2) Wenn bei einer Untersuchung gemäß § 4 Abs. 3 oder gemäß § 5 Abs. 1 Z 3 und 4 bei einem/einer Arbeitnehmer/in eine die Gesundheit schädigende Auswirkung festgestellt wurde, sind Arbeitgeber/innen, die davon Kenntnis haben, verpflichtet, alle anderen in ähnlicher Weise exponierten Arbeitnehmer/innen verstärkt über die Möglichkeit solcher Untersuchungen zu informieren.
+- 2. ob es sich um sonstige besondere Untersuchungen handelt, denen sich Arbeitnehmer/innen auf eigenen Wunsch unterziehen können,
+- 3. über die Zeitabstände der Folgeuntersuchungen bzw. der wiederkehrenden Untersuchungen und
+- 4. dass die ermächtigten Ärzte/Ärztinnen sowie die Ärzte/Ärztinnen der Arbeitsinspektion dem Arbeitnehmer/der Arbeitnehmerin die Ergebnisse der Untersuchung auf Verlangen zu erläutern haben.
+(2) Wenn bei einer Untersuchung gemäß § 4 Abs. 3 oder gemäß § 5 Abs. 1 Z 2, 3 und 4 bei einem/einer Arbeitnehmer/in eine die Gesundheit schädigende Auswirkung festgestellt wurde, sind Arbeitgeber/innen, die davon Kenntnis haben, verpflichtet, alle anderen in ähnlicher Weise exponierten Arbeitnehmer/innen verstärkt über die Möglichkeit solcher Untersuchungen zu informieren.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40090967","since":"2008-03-01","amended_by":"BGBl. II Nr. 224/2007"} -->
@@ -172,64 +183,69 @@ Arbeitnehmer/innen dürfen mit Tätigkeiten, die mit gesundheitsgefährlicher L�
 (12) Der Titel der Verordnung und § 2 Abs. 1 Z 9, Z 17 und Z 21, § 2 Abs. 2, 3, 4 und 5, § 3 Abs. 1 Z 1 und Z 3 sowie Abs. 2, § 3b Abs. 2, § 4 Abs. 3, § 5 Abs. 1 Z 1, § 5 Abs. 4, § 6 samt Überschrift, § 6a samt Überschrift, § 8 Abs. 1 Z 2, 3 und 4 sowie Abs. 2 und Anlage 1 und Anlage 2 in der Fassung der Verordnung BGBl. II Nr. 26/2014 treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40119779","since":"2010-07-09","amended_by":"BGBl. II Nr. 221/2010"} -->
+<!-- {"label":"Anl. 1","id":"NOR40161238","since":"2014-03-01","amended_by":"BGBl. II Nr. 26/2014"} -->
 
 **Anlage 1**
 **Zeitabstände der ärztlichen Untersuchungen**
 **(ausgenommen Verkürzungen nach Anlage 2)**
 **Teil I: Eignungs- und Folgeuntersuchungen (§§ 2, 3, 3a, 3b)**
-| Zeitabstände (ausgenommen Verkürzungen Anlage 2) |
-| 1.1. | Blei, seine Legierungen oder Verbindungen | 3 Monate Rostschutzarbeiten 1: 4 Wochen Spritzlackierarbeiten: 6 Monate |
-| 1.2. | Bleitetraethyl oder Bleitetramethyl | 6 Monate |
-| 2. | Quecksilber oder seine anorganischen Verbindungen | 6 Monate |
+| Zeitabstände |
+| 1. | Blei, seine Legierungen oder Verbindungen | 1 Jahr Glasherstellung und Akkumulatorenfertigung: 3 Monate Rostschutzarbeiten1: 4 Wochen |
+| 2. | Quecksilber oder seine anorganischen Verbindungen | 1 Jahr; Leuchtstoffröhrenrecycling, Amalgamentsorgung: 3 Monate |
 | 3. | Arsen oder seine Verbindungen | 1 Jahr |
-| 4. | Mangan oder seine Verbindungen | 6 Monate |
+| 4. | Mangan oder seine Verbindungen | 1 Jahr |
 | 5. | Cadmium oder seine Verbindungen | 1 Jahr |
 | 6. | Chrom-VI-Verbindungen | 1 Jahr |
 | 7. | Cobalt oder seine Verbindungen | 1 Jahr |
 | 8. | Nickel oder seine Verbindungen | 1 Jahr |
-| 9. | Aluminiumstaub oder aluminiumhältiger Schweißrauch | 1 Jahr |
+| 9. | Aluminium-, aluminiumoxid- oder aluminiumhydroxid-haltige Stäube und Rauche | 1 Jahr |
 | 10. | Quarz- oder asbesthaltiger Staub oder Hartmetallstaub | 2 Jahre für die Röntgenuntersuchung: 4 Jahre |
 | 11. | Schweißrauch | 2 Jahre |
-| 12. | Fluor oder seine anorganischen Verbindungen | 1 Jahr für die Röntgenuntersuchung: 3 Jahre |
+| 12. | Fluor oder seine anorganischen Verbindungen | 1 Jahr |
 | 13. | Rohparaffin, Teer, Teeröle, Anthracen, Pech oder Ruß2 | 2 Jahre |
-| 14. | Benzol | 3 Monate für die Blutuntersuchung: 1 Jahr, für hochexponierte Personen: 6 Monate |
-| 15. | Toluol | 6 Monate für die Blutuntersuchung: 1 Jahr |
-| 16. | Xylole | 6 Monate |
-| 17. | Trichlormethan (Chloroform), Trichlorethen (Trichlorethylen), Tetrachlormethan (Tetrachlorkohlenstoff), Tetrachlorethan, Tetrachlorethen (Perchlorethylen) oder Chlorbenzole | 6 Monate |
-| 18. | Kohlenstoffdisulfid (Schwefelkohlenstoff) | 6 Monate für die Ergometrie: 1 Jahr |
-| 19. | Dimethylformamid | 6 Monate |
+| 14. | Benzol | 1 Jahr; Kokereiarbeiten: 3 Monate |
+| 15. | Toluol | 1 Jahr |
+| 16. | Xylole | 1 Jahr |
+| 17. | Trichlormethan (Chloroform), Trichlorethen (Trichlorethylen), Tetrachlormethan (Tetrachlorkohlenstoff), Tetrachlorethan, Tetrachlorethen (Perchlorethylen) oder Chlorbenzol | 1 Jahr |
+| 18. | Kohlenstoffdisulfid (Schwefelkohlenstoff) | 1 Jahr |
+| 19. | Dimethylformamid | 1 Jahr |
 | 20. | Ethylenglykoldinitrat (Nitroglykol) oder Glyzerintrinitrat (Nitroglyzerin) | 1 Jahr |
-| 21. | Aromatische Nitro- und Aminoverbindungen | 6 Monate |
-| 22. | Phosphorsäureester | 6 Monate oder am Ende der Saison3 |
+| 21. | Aromatische Nitro- oder Aminoverbindungen | 1 Jahr |
+| 22. | Phosphorsäureester | 1 Jahr oder am Ende der Saison3 |
 | 23. | Rohbaumwoll-, Rohhanf- oder Rohflachsstaub | 1 Jahr |
 | 24. | Isocyanate | 1 Jahr |
-| 25. | Gasrettungsdienste, Grubenwehren sowie deren ortskundige Führer/innen, Tragen schwerer Atemschutzgeräte (mehr als 5 kg) | 1 Jahr |
+| 25. | Gasrettungsdienste, Grubenwehren sowie deren ortskundige Führer/innen, Tragen schwerer Atemschutzgeräte (mehr als 5 kg) | 2 Jahre |
 | 26. | Den Organismus besonders belastende Hitze | 2 Jahre |
 | 27. | Herabgesetzte Sauerstoffkonzentration (unter 17 Vol%, nicht unter 15 Vol%) | 2 Jahre |
 | 28. | Arbeitnehmer/innen unter 21 Jahren unter Tage im Bergbau | 1 Jahr |
-1 Rostschutzarbeiten einschließlich Trennen und Schneiden von rostschutzbeschichteten Teilen.
-2 Ruß mit hohem Anteil an polyzyklischen aromatischen Kohlenwasserstoffen, wenn die Ermittlung und Beurteilung der Gefahren ergibt, dass eine Gesundheitsgefährdung bestehen könnte.
-3 Bei zeitlich begrenzten Saisonarbeiten, die kürzer als 6 Monate dauern.
 **Teil II: Untersuchungen bei Lärmeinwirkung (§ 4)**
-| Zeitabstände (ausgenommen Verkürzungen Anlage 2) |
+| Zeitabstände |
 | Lärm | 5 Jahre |
 **Teil III: Sonstige besondere Untersuchungen (§ 5)**
-| Zeitabstände (ausgenommen Verkürzungen Anlage 2) |
+| Zeitabstände |
 | 1. | Krebserzeugende Arbeitsstoffe | 5 Jahre |
-| 2. | Biologische Arbeitsstoffe der Gruppen 2, 3 oder 4 | 1 Jahr |
+| 2. | Biologische Arbeitsstoffe der Risikogruppen 2, 3 und 4 | 2 Jahre |
 | 3. | Vibrationen (Hand-Arm-Vibrationen oder Ganzkörpervibrationen) | 4 Jahre |
 | 4. | Nachtarbeit | 2 Jahre, für Arbeitnehmer/innen nach Vollendung des 50. Lebensjahres oder nach 10 Jahren als Nachtarbeitnehmer/in 1 Jahr |
 | 5. | Künstliche optische Strahlung | 2 Jahre |
+Die in dieser Anlage enthaltenen Zeitabstände der Folgeuntersuchungen und wiederkehrenden Untersuchungen der Hörfähigkeit dürfen um 10 %, höchstens aber um 30 Tage überschritten werden. § 6 Abs. 3 erster Satz bleibt unberührt.
+____________________________
+1 Rostschutzarbeiten einschließlich Trennen und Schneiden von rostschutzbeschichteten Teilen.
+2 Ruß mit hohem Anteil an polyzyklischen aromatischen Kohlenwasserstoffen, wenn die Ermittlung und Beurteilung der Gefahren ergibt, dass eine Gesundheitsgefährdung bestehen könnte.
+3 Bei zeitlich begrenzten Saisonarbeiten, die kürzer als 1 Jahr dauern.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40121834","since":"2010-07-09","amended_by":"BGBl. II Nr. 221/2010"} -->
+<!-- {"label":"Anl. 2","id":"NOR40161239","since":"2014-03-01","amended_by":"BGBl. II Nr. 26/2014"} -->
 
 **Anlage 2**
 Richtlinien zur Durchführung der ärztlichen Untersuchungen
 Inhaltsverzeichnis
-Teil I: Eignungs- und Folgeuntersuchungen (§§ 2, 3, 3a, 3b)
-- 1. Blei, seine Legierungen oder Verbindungen, Bleitetraethyl oder Bleitetramethyl
+Teil I: Allgemeine Bestimmungen zur Durchführung von Untersuchungen
+- 1. Grundsätzliche Bestimmungen
+- 2. Spirometrie
+- 3. Ergometrie
+Teil II: Eignungs- und Folgeuntersuchungen (§§ 2, 3, 3a, 3b)
+- 1. Blei, seine Legierungen oder Verbindungen
 - 2. Quecksilber oder seine anorganischen Verbindungen
 - 3. Arsen oder seine Verbindungen
 - 4. Mangan oder seine Verbindungen
@@ -237,7 +253,7 @@ Teil I: Eignungs- und Folgeuntersuchungen (§§ 2, 3, 3a, 3b)
 - 6. Chrom-VI-Verbindungen
 - 7. Cobalt oder seine Verbindungen
 - 8. Nickel oder seine Verbindungen
-- 9. Aluminiumstaub oder aluminiumhältiger Schweißrauch
+- 9. Aluminium-, aluminiumoxid- oder aluminiumhydroxid-haltige Stäube oder Rauche
 - 10. Quarz- oder asbesthaltiger Staub oder Hartmetallstaub
 - 11. Schweißrauch
 - 12. Fluor oder seine anorganischen Verbindungen
@@ -245,11 +261,11 @@ Teil I: Eignungs- und Folgeuntersuchungen (§§ 2, 3, 3a, 3b)
 - 14. Benzol
 - 15. Toluol
 - 16. Xylole
-- 17. Trichlormethan (Chloroform), Trichlorethen (Trichlorethylen), Tetrachlormethan (Tetrachlorkohlenstoff), Tetrachlorethan, Tetrachlorethen (Perchlorethylen) oder Chlorbenzole
+- 17. Trichlormethan (Chloroform), Trichlorethen (Trichlorethylen), Tetrachlormethan (Tetrachlorkohlenstoff), Tetrachlorethan, Tetrachlorethen (Perchlorethylen) oder Chlorbenzol
 - 18. Kohlenstoffdisulfid (Schwefelkohlenstoff)
 - 19. Dimethylformamid
 - 20. Ethylenglykoldinitrat (Nitroglykol) oder Glyzerintrinitrat (Nitroglyzerin)
-- 21. Aromatische Nitro- und Aminoverbindungen
+- 21. Aromatische Nitro- oder Aminoverbindungen
 - 22. Phosphorsäureester
 - 23. Rohbaumwoll-, Rohhanf- oder Rohflachsstaub
 - 24. Isocyanate
@@ -257,45 +273,61 @@ Teil I: Eignungs- und Folgeuntersuchungen (§§ 2, 3, 3a, 3b)
 - 26. Hitze
 - 27. Herabgesetzte Sauerstoffkonzentration
 - 28. Arbeitnehmer/innen unter 21 Jahren unter Tage im Bergbau
-Teil II: Untersuchungen bei Lärmeinwirkung (§ 4)
+Teil III: Untersuchungen bei Lärmeinwirkung (§ 4)
 - 1. Eignungsuntersuchung
 - 2. Wiederkehrende Untersuchung
-Teil III: Sonstige besondere Untersuchungen (§ 5)
+Teil IV: Sonstige besondere Untersuchungen (§ 5)
 - 1. Krebserzeugende Arbeitsstoffe
 - 2. Biologische Arbeitsstoffe der Gruppen 2, 3 oder 4
 - 3. Vibrationen
 - 4. Nachtarbeit
 - 5. Künstliche optische Strahlung
-**Teil IV: Regressionsgleichungen und standardisierter Fragebogen**
+Teil V: Regressionsgleichungen und standardisierter Fragebogen
 Rohbaumwoll-, Rohhanf- oder Rohflachsstaub
-- 1. Regressionsgleichungen
-- 2. Standardisierter Fragebogen Rohbaumwoll-, Rohhanf- oder Rohflachsstaub
 **Teil I**
+**Allgemeine Bestimmungen zur Durchführung von Untersuchungen (alle Untersuchungen)**
+**1. Grundsätzliche Bestimmungen**
+**Durchführung von Folgeuntersuchungen**
+Bei jeder Folgeuntersuchung ist die Anamnese sowie die Arbeitsanamnese zu erheben und eine ärztliche Untersuchung durchzuführen. Auch muss bei jeder Untersuchung die gezielte Beratung des/der Untersuchten hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen erfolgen.
+**1.1 Arbeitsanamnese**
+Die Arbeitsanamnese stellt einen wesentlichen Teil der arbeitsmedizinischen Untersuchung dar, sie ist daher auch mit besonderer Sorgfalt und Gründlichkeit zu erheben und zu dokumentieren. Unverzichtbar ist stets eine umfassende ärztlich qualifiziert erhobene Arbeitsanamnese.
+Die Arbeitsanamnese muss die Beschreibung der Tätigkeit, Angaben zur Expositionsdauer pro Arbeitstag, zur Gesamtdauer der Exposition, zu den technischen und persönlichen Schutzmaßnahmen und deren Verwendung sowie Angaben über die zusätzlichen für die Eignungsbeurteilung relevanten Belastungen enthalten.
+Es ist eine gezielte Beratung der Arbeitnehmer/innen hinsichtlich Belastungen (z. B. Gesundheitsgefährdung durch die verwendeten Arbeitsstoffe), Arbeitsgestaltung und Schutzmaßnahmen (inkl. die korrekte Verwendung der persönlichen Schutzausrüstung) durchzuführen.
+**1.2 Verkürzung von Untersuchungsabständen**
+Eignungs- und Folgeuntersuchungen sind in den in den Anlagen 1 und 2 aufgelisteten Untersuchungsabständen durchzuführen, sofern nicht aus ärztlichen Gründen ein kürzerer Zeitabstand erforderlich ist.
+Bei vorzeitiger Folgeuntersuchung ist nur jener Untersuchungsbefund zu erheben, der die vorzeitige Folgeuntersuchung begründet hat.
+**1.3 Weiterführende ärztliche Untersuchung**
+Bei anamnestischem und/oder klinischem Verdacht auf das Vorliegen einer Erkrankung, die auf eine untersuchungspflichtige Schadstoffeinwirkung zurückgeführt werden kann oder die für die Beurteilung der gesundheitlichen Eignung von Bedeutung ist, ist eine ärztliche Abklärung gegebenenfalls anzuraten.
+**1.4 BK-Meldung**
+Ermächtigte Ärzte/Ärztinnen müssen bei Vorliegen einer Berufskrankheit oder bei Krankheitserscheinungen, die den begründeten Verdacht einer solchen rechtfertigen, eine BK-Meldung an die zuständige Unfallversicherungsanstalt durchführen (gemäß § 363 Abs. 2 ASVG).
+**1.5 Übermittlung von Befunden**
+Spirometrie-Kurven, Ergometrie- und/oder Röntgenbefunde müssen nicht routinemäßig den Arbeitsinspektionsärztinnen/-ärzten übermittelt werden. Sie sind dem/der zuständigen Arbeitsinspektionsarzt/-ärztin auf Anforderung zu übersenden.
+**2. Spirometrie**
+Spirometrien sind nach wissenschaftlich anerkannten Verfahren (siehe zB Leitlinie der deutschen Gesellschaft für Arbeitsmedizin) durchzuführen, wobei als Sollwerte die Werte nach Forche und Neuberger (siehe Teil V. Regressionsgleichungen) heranzuziehen sind.
+Pro Untersuchung ist die Lungenfunktionsüberprüfung mindestens dreimal vorzunehmen und der jeweils beste Messwert ist zu registrieren.
+**3. Ergometrie**
+Zur Bestimmung der Leistungsfähigkeit des cardio-pulmonalen Systems sowie zur Erkennung von Koronarerkrankungen ist die symptomlimitierte Ergometrie nach den „Praxisleitlinien Ergometrie“ der Österreichischen Kardiologischen Gesellschaft durchzuführen.
+Für die Belastungsprüfung ist das Fahrradergometer heranzuziehen. Zur Beurteilung der Messwerte sind die in den „Praxisleitlinien Ergometrie“ angeführten Normwerte heranzuziehen. Auf die Kontraindikationen für die Ergometrie und die Kriterien für den Abbruch der Belastung ist besonders zu achten. Wegen der zirkadianen Schwankungen der Leistungsfähigkeit ist die Ergometrie am Vormittag durchzuführen. Die Uhrzeit ist auf dem Untersuchungsformular festzuhalten. Das Erreichen der Normwerte darf nicht dazu führen, dass routinemäßig die Belastung bei Erreichen dieses Wertes abgebrochen wird, da nur eine symptomlimitierte Ergometrie zum Ausschluss von Koronarkrankheiten geeignet ist; aus dem Erreichen der Normwerte kann daher nicht automatisch die Eignung für die jeweils untersuchte Einwirkung bzw. Tätigkeit resultieren.
+**Teil II**
 **Eignungs- und Folgeuntersuchungen**
-**1. Einwirkung durch BLEI, seine Legierungen oder Verbindungen, BLEITETRAETHYL oder BLEITETRAMETHYL**
-**1.1. BLEI, seine Legierungen oder Verbindungen:**
+**1. Einwirkung durch BLEI, seine Legierungen oder Verbindungen**
+Bei der Beschäftigung von Frauen mit Tätigkeiten, bei denen eine Einwirkung von Blei besteht, ist die Verordnung über Beschäftigungsverbote und –beschränkungen für Arbeitnehmerinnen zu beachten.
 **a. Allgemeine Anamnese, Beschwerden:**
 Es ist besonders zu achten auf:
-Beschwerden oder Erkrankungen im Bereich des hämatopoetischen und des gastrointestinalen
-Systems (insbesondere Hautblässe, Abgeschlagenheit, Appetitlosigkeit, Obstipation, Koliken),
-der Nieren,
-des peripheren und zentralen Nervensystems (Konzentrationsstörungen, Kopfschmerzen,
-Vergesslichkeit, Sensibilitätsstörungen und Muskelschwäche),
-Sehbeschwerden (Blendempfindlichkeit, Schleiersehen),
-Männer: Störungen der Fertilität (nichterfüllter Kinderwunsch),
-Frauen: Störungen der Fertilität, Abortus,
-arterielle Hypertonie.
+Beschwerden oder Erkrankungen im Bereich des erythropoetischen und des gastrointestinalen Systems (insbesondere Hautblässe, Abgeschlagenheit, Appetitlosigkeit, Obstipation, Koliken),
+Beschwerden und Erkrankungen des peripheren und zentralen Nervensystems (Konzentrationsstörungen, Kopfschmerzen, Sensibilitätsstörungen und Schwächegefühl),
+Störungen der Fertilität (nicht erfüllter Kinderwunsch sowohl bei Frauen als auch bei Männern),
+arterielle Hypertonie,
+Beschwerden und Erkrankungen der Niere.
 **b. Arbeitsanamnese:**
 Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen Schutzmaßnahmen,
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+technischen und persönlichen Schutzmaßnahmen und deren Verwendung,
+zusätzlichen für die Beurteilung relevanten Belastungen,
 dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltungen und Schutzmaßnahmen ist durchzuführen.
 **c. Befunderhebung:**
-1. Untersuchung bei Einwirkungen ausgenommen Spritzlackierarbeiten:
 Allgemeine ärztliche Untersuchung.
-Neurologischer Status:
-Es ist besonders zu achten auf Zeichen einer peripheren Neuropathie (Sensibilität, Motorik, Temperatur- und Vibrationsempfinden).
 Blut:
 * Rotes Blutbild (Erythrozyten, Hämoglobin, Hämatokrit)
 * Blutbleibestimmung (EDTA-Blut)
@@ -305,177 +337,108 @@ Harn:
 * immunologischer Teststreifen auf Mikroalbumin (Normbereich: bis 20 mg/l)
 * Spezifisches Gewicht
 * δ-Aminolävulinsäure (ALA-U)
-Für die δ-Aminolävulinsäurebestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 mg/ml beträgt.
-2. Untersuchung bei Spritzlackierarbeiten:
-Allgemeine ärztliche Untersuchung.
-Blut:
-* Rotes Blutbild (Erythrozyten, Hämoglobin, Hämatokrit)
-Harn:
-* Gesamtprotein (z. B. mittels Harnstreifen)
-* Spezifisches Gewicht
-* ALA-U
+Für die δ-Aminolävulinsäurebestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht ≥ 1010 mg/ml beträgt.
 **d. Beurteilung:**
 Eignung:
-Als noch zulässige Grenzwerte sind anzusehen:
+Als Grenzwerte sind anzusehen:
 Blut:
-| Erythrozyten: | 3,2 Millionen/mm3 für Frauen |
-| 3,8 Millionen/mm3 für Männer |
+| Erythrozyten: | 3,2 Millionen/µl für Frauen |
+| 3,8 Millionen/µl für Männer |
 | Hämoglobin: | 10 g/dl für Frauen |
 | 12 g/dl für Männer |
 | Hämatokrit: | 30% für Frauen |
 | 35% für Männer |
 | EPP: | 120 µg/100 ml RBC |
 | Blutblei: | 30 µg/100 ml |
-| Harn: |
-| ALA-U: | 10 mg/l (Davis; Männer, Frauen 45 a) |
-| 6 mg/l (Davis; Frauen ≤ 45 a) |
+| Harn: ALA-U: 10 mg/l (Davis; Männer, Frauen 50 a) 6 mg/l (Davis; Frauen ≤ 50 a) |
 Eignung mit vorzeitiger Folgeuntersuchung:
-Bei Überschreiten bzw. Unterschreiten der zulässigen Grenzwerte im Blut oder im Harn.
+Bei Überschreiten bzw. Unterschreiten der Grenzwerte im Blut oder im Harn.
 Nichteignung:
 Bei Überschreitung folgender Grenzwerte (Expositionskarenz bis zur Normalisierung der Werte für Blutblei und ALA-U):
 | Blut: |
-| Blutblei | 70 µg/100 ml (Männer, Frauen 45 a) |
-| 45 µg/100 ml (Frauen ≤ 45 a) |
-| Harn |
-| ALA-U: | 20 mg/l Harn (Männer, Frauen 45 a) |
-| 10 mg/l Harn (Frauen ≤ 45 a) |
+| Blutblei | 70 µg/100 ml (Männer, Frauen 50 a) |
+| 45 µg/100 ml (Frauen ≤ 50 a) |
+| Harn: |
+| ALA-U: | 20 mg/l Harn (Männer, Frauen 50 a) |
+| 10 mg/l Harn (Frauen ≤ 50 a) |
 Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Blei verbunden sind, ist im Allgemeinen nicht gegeben bei ausgeprägten:
 Erkrankungen des erythropoetischen Systems,
-Erkrankungen der Nieren,
-Erkrankungen des peripheren und zentralen Nervensystems.
-**e. Zeitabstand:**
-Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
-für Rostschutzarbeiten (einschließlich Trennen und Schneiden von rostschutzbeschichteten Teilen) vier Wochen, für Spritzlackierarbeiten sechs Monate, für alle anderen Tätigkeiten unter Bleieinwirkung drei Monate;
-bei Eignung mit vorzeitiger Folgeuntersuchung:
-für Rostschutzarbeiten zwei Wochen, für Spritzlackierarbeiten drei Monate, für alle anderen Tätigkeiten sechs Wochen, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand erforderlich ist.
-Bei vorzeitiger Nachuntersuchung ist nur jener Untersuchungsbefund zu erheben, der die vorzeitige Folgeuntersuchung begründet hat.
-**1.2. BLEITETRAETHYL oder BLEITETRAMETHYL:**
-**a. Allgemeine Anamnese, Beschwerden:**
-Es ist besonders zu achten auf zentralnervöse Symptome wie:
-Verstimmungs- und Angstzustände,
-Schlafstörungen,
-Kopfschmerzen,
-Händezittern,
-Übelkeit,
-Gewichtsabnahme und unter Umständen
-stärkere Verwirrtheitszustände.
-**b. Arbeitsanamnese:**
-Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen Schutzmaßnahmen (insbesondere bei
-Hautkontakt),
-dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
-**c. Befunderhebung:**
-Allgemeine ärztliche Untersuchung.
-Neurologischer Status:
-im Hinblick auf die selektive Giftwirkung der Bleialkyle auf das zentrale Nervensystem.
-Bei klinisch-neurologischem Verdacht auf erhöhte Bleialkyleinwirkung:
-quantitative Blutbleibestimmung.
-Blut:
-* Rotes Blutbild (Erythrozyten, Hämoglobin, Hämatokrit)
-Harn:
-* Gesamtprotein (z. B. mittels Harnstreifen)
-* immunologischer Teststreifen auf Mikroalbumin (Normbereich: bis 20 mg/l)
-* spezifisches Gewicht
-* Blei
-Für die Bleibestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 mg/ml beträgt.
-**d. Beurteilung:**
-Eignung:
-Als noch zulässige Grenzwerte sind anzusehen:
-| Blut: | 3,2 Millionen/mm3 für Frauen |
-| Erythrozyten: | 3,8 Millionen/mm3 für Männer |
-| Hämoglobin: | 10 g/dl für Frauen |
-| 12 g/dl für Männer |
-| Hämatokrit: | 30% für Frauen |
-| 35% für Männer |
-| Harn: |
-| Blei im Harn: | 50 µg/l Harn |
-Eignung mit vorzeitiger Folgeuntersuchung:
-Bei Überschreiten bzw. Unterschreiten der zulässigen Grenzwerteim Blut oder im Harn.
-Nichteignung:
-Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Bleitetraethyl oder Bleitetramethyl verbunden sind, ist im Allgemeinen nicht gegeben bei ausgeprägten:
-Erkrankungen des erythropoetischen Systems,
-Erkrankungen der Nieren,
-Erkrankungen des Magen-Darmtrakts,
 Erkrankungen des peripheren und zentralen Nervensystems,
-schweren Gefäßerkrankungen mit ausgeprägter Hypertonie,
-Bleiausscheidung im Harn 100 µg/l.
+Erkrankungen der Niere.
 **e. Zeitabstand:**
 Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
-sechs Monate;
+ein Jahr
+für Glas- und Akkumulatorenarbeiten drei Monate
+für Rostschutzarbeiten (einschließlich Trennen und Schneiden von rostschutzbeschichteten Teilen) vier Wochen,
 bei Eignung mit vorzeitiger Folgeuntersuchung:
-drei Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand erforderlich ist.
-Bei vorzeitiger Nachuntersuchung ist nur jener Untersuchungsbefund zu erheben, der die vorzeitige Folgeuntersuchung begründet hat.
+drei Monate,
+für Glas- und Akkumulatorenarbeiten sechs Wochen
+für Rostschutzarbeiten zwei Wochen.
 **2. Einwirkung durch metallisches QUECKSILBER oder seine anorganischen Verbindungen**
+Als Tätigkeiten mit erhöhtem Gefahrenpotential gelten insbesondere jene in der Leuchtstoffröhrenentsorgung und beim Recycling von Amalgam.
 **a. Allgemeine Anamnese, Beschwerden:**
-Es ist besonders zu achten auf Klagen über:
-Mattigkeit,
-Kopfschmerzen,
-Gliederschmerzen,
-Schlafstörungen,
-neurologische und psychische Auffälligkeiten,
+Es ist besonders zu achten auf:
+Mattigkeit, Gliederschmerzen,
+neurologische und psychische Auffälligkeiten (Kopfschmerzen, Schlafstörungen, Störungen der Merkfähigkeit, Tremor, Stimmungslabilität),
 erhöhten Speichelfluss,
-Herzrhythmusstörungen.
+Beschwerden und Erkrankungen der Niere.
 **b. Arbeitsanamnese:**
 Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen Schutzmaßnahmen (insbesondere bei Hautkontakt),
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+technischen und persönlichen Schutzmaßnahmen und deren Verwendung,
+zusätzlichen für die Beurteilung relevanten Belastungen,
 dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
 **c. Befunderhebung:**
 Allgemeine ärztliche Untersuchung:
-Sie muss insbesondere erfassen:
+Sie muss insbesondere umfassen:
 Schleimhäute der Mundhöhle und des Rachenraumes (Ulcerationen),
-Zustand des Gebisses (Zahnfleisch),
-Funktion der Nieren.
+Zustand des Gebisses (Zahnfleisch).
 Neurologischer Status:
 Es ist besonders zu achten auf:
+Anästhesien, Parästhesien,
+motorische oder sensible Lähmungen,
 Fingertremor,
 Schüttelbewegungen der Arme, der Beine und des Kopfes.
-In diesem Zusammenhang ist auch eine Schriftprobe vorzunehmen. Sie ist unter Berücksichtigung der Schriftproben aus vergangenen Untersuchungen zu beurteilen.
 Harn:
-Die Harnprobe ist nach Ablauf einer Arbeitswoche, am Ende des Arbeitstages abzunehmen (der Zeitpunkt der Abnahme der Harnprobe ist anzugeben).
+Die Harnprobe ist nach Ablauf einer Arbeitswoche/am Ende des Arbeitstages/am Schichtende abzunehmen (der Zeitpunkt der Abnahme der Harnprobe ist anzugeben).
 * Gesamtprotein (z. B. mittels Harnstreifen)
 * immunologischer Teststreifen auf Mikroalbumin (Normbereich: bis 20 mg/l)
-* Spezifisches Gewicht
+* Harnkreatinin
 * Quecksilberausscheidung quantitativ
-Für die Quecksilberbestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 mg/ml beträgt.
 **d. Beurteilung:**
 Eignung:
-Als noch zulässiger Grenzwert ist anzusehen:
+Als Grenzwert ist anzusehen:
 Harn:
-Quecksilber: 50 µg/l.
+Quecksilber: 25 µg/g Kreatinin.
 Eignung mit vorzeitiger Folgeuntersuchung:
-Bei Überschreiten des zulässigen Grenzwertes für Quecksilber im Harn.
+Bei Überschreiten des Grenzwertes für Quecksilber im Harn.
 Nichteignung:
 Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Quecksilber verbunden sind, ist im Allgemeinen nicht gegeben bei:
 ausgeprägten Nierenerkrankungen,
 ausgeprägten neurologischen Erkrankungen,
-Quecksilberausscheidung von 100 µg/l Harn.
-**e.Zeitabstand:**
+Quecksilberausscheidung von 50 µg/g Kreatinin.
+**e. Zeitabstand:**
 Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
-sechs Monate;
+ein Jahr;
+bei Leuchtstoffröhrenrecycling und Amalgamentsorgung drei Monate
 bei Eignung mit vorzeitiger Folgeuntersuchung:
-drei Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand erforderlich ist.
+sechs Monate;
+bei Leuchtstoffröhrenrecycling und Amalgamentsorgung: sechs Wochen.
 **3. Einwirkung durch ARSEN oder seine Verbindungen**
 **a. Allgemeine Anamnese, Beschwerden:**
-Es ist besonders zu fragen nach:
-Aufmerksamkeitsstörungen,
-Störung der Merkfähigkeit,
-emotionelle Labilität,
-Muskelschwäche,
-Schwitzen,
-Parästhesien,
-Magen-Darmstörungen.
+Es ist besonders zu achten auf:
+Beschwerden oder Erkrankungen im Bereich der Atemwege (Reizungen, Husten, Atemnot),
+neurologische und psychische Auffälligkeiten (Kopfschmerzen, Verwirrtheitszustände, Konzentrationsstörungen),
+Magen-Darm-Beschwerden.
 **b. Arbeitsanamnese:**
 Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen
-Schutzmaßnahmen,
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+technischen und persönlichen Schutzmaßnahmen und deren Verwendung,
+zusätzlichen für die Beurteilung relevanten Belastungen,
 dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
-**c. .Befunderhebung:**
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
+**c. Befunderhebung:**
 Allgemeine ärztliche Untersuchung:
 Es ist besonders zu achten auf lokale und generalisierte Hautreaktionen wie:
 Erythem,
@@ -489,28 +452,26 @@ Es ist besonders zu achten auf Zeichen einer peripheren Neuropathie (Sensibilit�
 Blut:
 * Rotes und weißes Blutbild
 Harn:
-Die Harnprobe ist an drei aufeinander folgenden Tagen abzunehmen,
-für die Beurteilung ist der höchste gemessene Arsen-Wert heranzuziehen.
+Die Harnprobe ist nach Ablauf einer Arbeitswoche/am Ende des Arbeitstages/am Schichtende abzunehmen (der Zeitpunkt der Abnahme der Harnprobe ist anzugeben).
 * Spezifisches Gewicht
 * Arsenbestimmung
-Für die Arsenbestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 mg/ml beträgt.
+Für die Arsenbestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht ≥ 1010 mg/ml beträgt.
 **d. Beurteilung:**
 Eignung:
-Als noch zulässige Grenzwerte sind anzusehen:
-| Blut: | 3,2 Millionen/mm3 für Frauen |
-| Erythrozyten: | 3,8 Millionen/mm3 für Männer |
-| Leukozyten: | unterer Grenzwert: 4.000 (davon 2.000 Granulozyten) |
-| bzw. 3.700 bei nicht pathologischem |
-| Differentialblutbild |
-| oberer Grenzwert: 13.000 |
+Als Grenzwerte sind anzusehen:
+| Blut | 3,2 Millionen/µl für Frauen |
+| Erythrozyten: | 3,8 Millionen/µl für Männer |
+| Leukozyten: | unterer Grenzwert: 4.000/µl (davon 2.000 Granulozyten) |
+| bzw. 3.700/µl bei nicht pathologischem Differentialblutbild |
+| oberer Grenzwert: 13.000/µl |
 | Hämoglobin: | 10 g/dl für Frauen |
 | 12 g/dl für Männer |
 | Hämatokrit: | 30% für Frauen |
 | 35% für Männer |
 | Harn: |
-| Arsen: | 100 µg/l |
+| Arsen: | 50 µg/l |
 Eignung mit vorzeitiger Folgeuntersuchung:
-Bei Überschreiten bzw. Unterschreiten der zulässigen Grenzwerte im Blut oder im Harn.
+Bei Überschreiten bzw. Unterschreiten der Grenzwerte im Blut oder im Harn.
 Nichteignung:
 Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Arsen oder seine Verbindungen verbunden sind, ist im Allgemeinen nicht gegeben bei ausgeprägten:
 Erkrankungen des zentralen und peripheren Nervensystems,
@@ -519,42 +480,38 @@ Erkrankungen des Blutes,
 Nierenerkrankungen,
 Hauterkrankungen (z. B. Schuppenflechte, multiple Hyperkeratosen, bekannte
 Arsenüberempfindlichkeit),
-Arsenausscheidung 130 µg/l.
+Arsenausscheidung 100 µg/l.
 **e. Zeitabstand:**
 Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
 ein Jahr;
 bei Eignung mit vorzeitiger Folgeuntersuchung:
-drei Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand erforderlich ist.
-Bei vorzeitiger Nachuntersuchung ist nur jener Untersuchungsbefund zu erheben, der die vorzeitige Folgeuntersuchung begründet hat.
+sechs Monate.
 **4. Einwirkung durch MANGAN oder seine Verbindungen**
 **a. Allgemeine Anamnese, Beschwerden:**
-Es ist besonders zu fragen nach allgemeinen Beschwerden wie:
-Erregung,
-Müdigkeit, großes Schlafbedürfnis,
-Kopfschmerzen,
+Es ist besonders zu achten auf:
+Beschwerden oder Erkrankungen im Bereich der Atemwege (Reizungen/Entzündungen, Husten),
+Müdigkeit,
 Vergesslichkeit,
-Schwäche,
-Schwindel,
-häufige Infekte der Atemwege,
-Hinweise für Episoden eines “Metall-Dampf-Fiebers”.
+Schwächegefühl,
+Schwindel.
 **b. Arbeitsanamnese:**
 Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen Schutzmaßnahmen,
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+technischen und persönlichen Schutzmaßnahmen und deren Verwendung,
+zusätzlichen für die Beurteilung relevanten Belastungen,
 dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
 **c. Befunderhebung:**
 Allgemeine ärztliche Untersuchung:
 Es ist insbesondere zu achten auf:
-Reizerscheinungen im Bereich der Luftwege,
+Reizerscheinungen im Bereich der Atemwege,
 chronischen Husten,
 Abfall des systolischen Blutdrucks unter Berücksichtigung der vorangegangenen einschlägigen
 Untersuchungen.
 Neurologischer Status:
-Für beginnende Manganvergiftungen sind charakteristisch:
+Es ist zu achten auf:
 Steigerung der Sehnenreflexe,
 erhöhter Muskeltonus,
-später: Zwangshaltung der Gliedmaßen,
 Mobilitätsstarre,
 Gangstörungen (breitbeiniger, unsicherer Gang).
 Ferner ist zu achten auf:
@@ -568,113 +525,106 @@ Im Rahmen psychischer Veränderungen sind charakteristisch:
 Vergesslichkeit,
 Zwangslachen,
 Zwangsweinen.
-Eine Schriftprobe ist anzufertigen (Mikrographie für Manganvergiftung typisch). Sie ist unter Berücksichtigung der Schriftproben aus vergangenen Untersuchungen zu beurteilen.
-Blut:
-* Manganbestimmung (Vollblut)
-Harn:
-* immunologischer Teststreifen auf Mikroalbumin (Normbereich: bis 20 mg/l)
-**d. Beurteilung:**
-Eignung:
-Als noch zulässiger Grenzwert ist anzusehen:
-Blut:
-Mangan: 20 µg/l
-Eignung mit vorzeitiger Folgeuntersuchung:
-Bei Überschreiten des zulässigen Grenzwertes für Mangan im Blut.
-Bei anhaltendem Husten oder Abfall des systolischen Blutdrucks.
-Nichteignung:
-Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Mangan verbunden sind, ist im Allgemeinen nicht gegeben bei ausgeprägten:
-Erkrankungen des zentralen und peripheren Nervensystems.
-**e. Zeitabstand:**
-Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
-sechs Monate;
-bei Eignung mit vorzeitiger Folgeuntersuchung:
-drei Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand erforderlich ist.
-**5. Einwirkung durch CADMIUM oder seine Verbindungen**
-**a. Allgemeine Anamnese, Beschwerden:**
-Es ist besonders zu fragen nach:
-auffälliger Müdigkeit,
-chronischem Schnupfen,
-Atembeschwerden,
-Husten,
-blutigem Auswurf,
-Nachtschweiß,
-Geruchsstörungen,
-Geschmacksstörungen,
-Magen-Darmbeschwerden,
-Appetitverlust,
-ungewollter Gewichtsabnahme,
-Miktionsstörungen,
-Nykturie.
-**b. Arbeitsanamnese:**
-Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen Schutzmaßnahmen,
-dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
-**c. Befunderhebung:**
-Allgemeine ärztliche Untersuchung:
-Es ist besonders zu achten auf:
-Reizzustände im Nasen- und Rachenraum sowie im Bereich der oberen Luftwege.
-Spekulumuntersuchung der Nase.
-Für eine chronische Cadmiumvergiftung ist charakteristisch:
-Gelbfärbung der Zahnhälse, insbesondere der Schneide- und Eckzähne (nur nach hoher Exposition).
-In fortgeschrittenen Fällen sind auch Knochenveränderungen im Sinne einer Osteomalazie oder transversaler Knochenfissuren möglich.
+Blut: nur bei Verdacht auf manganbedingte neurologische Symptomatik
+*Manganbestimmung (Vollblut)
 Lungenfunktion:
 Bestimmung der:
 * Forcierten Vitalkapazität (FVC)
 * 1-Sekundenkapazität (FEV1)
-* FEV 1 % FVC
+* FEV1%FVC
 * MEF50 (max. exspir. Flusswert bei 50% der VC)
-Bei der Durchführung der Spirometrie ist vor jeder Untersuchungsserie die Kalibrierung des Geräts vorzunehmen und zu dokumentieren. Zu beachten ist ferner die dem jeweiligen Messsystem entsprechende BTPS-Korrektur. Pro Untersuchung ist die Lungenfunktionsprüfung mindestens dreimal vorzunehmen und der jeweils beste Messwert zu registrieren.
-Die standardisierte Untersuchung erfolgt im Stehen; sollte aus bestimmten Gründen in einer anderen Körperstellung gemessen werden, ist dies und die Gründe dafür am Untersuchungsblatt zu vermerken.
-Die Messkurven sind graphisch zu dokumentieren; die Uhrzeit ist auf dem Untersuchungsformular festzuhalten. Zur Beurteilung der Messwerte sind die vom Arbeitskreis für Standardisierung der Österreichischen Gesellschaft für Lungenerkrankungen und Tuberkulose 1994 herausgegebenen Sollwerte für die Lungenfunktion heranzuziehen.
-Die Österreichischen Sollwerte beruhen auf der statistischen Bearbeitung der Ergebnisse von spirographischen Untersuchungen unter der Leitung von Prim. Doz. Dr. G. FORCHE an Personen im Alter zwischen 16 und 90 Jahren unter Einbeziehung von Geschlecht, Alter, Größe und bei Jugendlichen von Gewicht. Aus den Regressionsgleichungen (siehe Teil IV) können die entsprechenden Sollwerte errechnet werden.
-Bei anamnestischem und/oder klinischem Verdacht auf das Vorliegen eines Bronchialkarzinoms oder eines Lungenemphysems ist eine fachärztliche Abklärung einzuleiten.
-Blut:
-* Cadmium (EDTA-Blut)
-Harn:
-* Gesamtprotein (z. B. mittels Harnstreifen)
-* NAG (N-Acetylglucosaminidase)
+Durchführung der Spirometrie: siehe Teil I/2 Allgemeine Bestimmungen zur Durchführung von Untersuchungen.
 **d. Beurteilung:**
 Eignung:
-Als noch zulässiger Grenzwert ist anzusehen:
-Blut:
-Cadmium: 5 µg/l
+Als Grenzwert ist anzusehen:
+Blut: nur bei Verdacht auf manganbedingte neurologische Symptomatik
+Mangan: 20 µg/l
 Eignung mit vorzeitiger Folgeuntersuchung:
-Eine wesentliche Beeinträchtigung der Lungenfunktion, die bei der Beurteilung der Eignung zu berücksichtigen ist, liegt jedenfalls vor, wenn nach mehrmaliger Messung der beste gemessene Wert den für den/die Untersuchte/n maßgebenden Sollwert um 20% unterschreitet, bzw. den MEF50-Sollwert um 50% unterschreitet.
-Bei Überschreiten des zulässigen Grenzwertes für Cadmium im Blut.
-Bei Überschreiten des der angewendeten NAG-Bestimmungsmethode entsprechenden Grenzwertes im Harn.
-Bei wiederholter Überschreitung des Harngrenzwertes für die NAG ist eine fachärztliche Abklärung einer Nierenschädigung einzuleiten.
-Bei anhaltenden Reizzuständen im Nasen- und Rachenraum sowie im Bereich der oberen Luftwege.
+Bei Überschreiten des Grenzwertes für Mangan im Blut.
+Bei anhaltendem Husten oder Abfall des systolischen Blutdrucks.
+Bei Vorliegen einer wesentlichen Beeinträchtigung der Lungenfunktion. Diese liegt vor, wenn nach mehrmaliger Messung der beste gemessene Wert den für den/die Untersuchte/n maßgebenden Sollwert um 20% unterschreitet bzw. den MEF50-Sollwert um 50% unterschreitet.
+Eine vorzeitige Folgeuntersuchung ist jedoch nicht erforderlich, wenn im Vergleich zu Vorbefunden der altersabhängige physiologische Abfall der 1-Sekundenkapazität (FEV1) von 40 ml/Jahr nicht überschritten wird oder aus der Beurteilung des Kurvenverlaufes der Forcierten Vitalkapazität (FVC) eine eingeschränkte Mitarbeit des Untersuchten/der Untersuchten ersichtlich ist.
 Nichteignung:
-Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Cadmium verbunden sind, ist im Allgemeinen nicht gegeben bei:
-ausgeprägten Nierenerkrankungen,
-Erkrankungen der Atmungsorgane mit hochgradig eingeschränkter Lungenfunktion.
+Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Mangan verbunden sind, ist im Allgemeinen nicht gegeben bei ausgeprägten Erkrankungen des zentralen und peripheren Nervensystems.
 **e. Zeitabstand:**
 Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
 ein Jahr;
 bei Eignung mit vorzeitiger Folgeuntersuchung:
-sechs Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand erforderlich ist.
-Bei der vorzeitigen Folgeuntersuchung ist neben der Anamnese, der Arbeitsanamnese und der allgemeinen ärztlichen Untersuchung nur jener Untersuchungsbefund zu erheben, der die vorzeitige Folgeuntersuchung begründet hat.
-**6. Einwirkung durch CHROM-VI-Verbindungen**
+sechs Monate.
+**5. Einwirkung durch CADMIUM oder seine Verbindungen**
 **a. Allgemeine Anamnese, Beschwerden:**
-Es ist besonders zu fragen nach:
-Erkrankungen im Bereich der Atmungsorgane (Husten, insbesondere nächtlich oder chronisch
-therapieresistent, Atemnot, blutiger Auswurf, chronischer therapieresistenter Schnupfen),
-der Haut (chronische Ekzeme, schlecht heilende Wunden, wiederkehrende Hautentzündungen,
-eventuell. mit Streuherden, Sensibilisierung),
-des Gastrointestinaltraktes (Übelkeit, Durchfälle, Gastritis, Magenulcera),
-Allgemeinsymptomen wie Appetitverlust, ungewollter Gewichtsabnahme und Nachtschweiß.
+Es ist besonders zu achten auf:
+Beschwerden oder Erkrankungen im Bereich der Atemwege (behinderte Nasenatmung, chronischer Schnupfen, blutiges Nasensekret, Husten, blutiger Auswurf),
+Geruchsstörungen,
+Magen-Darmbeschwerden,
+Symptome eines „Metall-Dampf-Fiebers“ (z. B. Fieber, Schüttelfrost, Gelenks- und/oder Muskelschmerzen).
 **b. Arbeitsanamnese:**
 Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen Schutzmaßnahmen,
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+technischen und persönlichen Schutzmaßnahmen und deren Verwendung,
+zusätzlichen für die Beurteilung relevanten Belastungen,
 dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
 **c. Befunderhebung:**
 Allgemeine ärztliche Untersuchung:
 Es ist besonders zu achten auf:
-Reizerscheinungen an den Schleimhäuten der Augen und oberen Luftwege,
+Reizzustände im Nasen- und Rachenraum sowie im Bereich der oberen Atemwege.
+Spekulumuntersuchung der Nase.
+Für eine chronische Cadmiumvergiftung ist charakteristisch:
+Gelbfärbung der Zahnhälse, insbesondere der Schneide- und Eckzähne (nur nach hoher Exposition).
+Lungenfunktion:
+Bestimmung der:
+* Forcierten Vitalkapazität (FVC)
+* 1-Sekundenkapazität (FEV1)
+* FEV1%FVC
+* MEF50 (max. exspir. Flusswert bei 50% der VC)
+Die Durchführung der Spirometrie hat gemäß dem Skriptum des „Arbeitskreises für Klinische Atemphysiologie, Standardisierung und Begutachtung“ der Österreichischen Gesellschaft für Pneumologie zu erfolgen (siehe Teil I/2 Allgemeine Bestimmungen zur Durchführung von Untersuchungen).
+Harn:
+* Gesamtprotein (z. B. mittels Harnstreifen)
+* Harnkreatinin
+* Cadmiumausscheidung quantitativ
+* NAG (N-Acetylglucosaminidase)
+Grenzwert für NAG je nach Bestimmungsmethode!
+**d. Beurteilung:**
+Eignung:
+Als Grenzwert ist anzusehen:
+Harn:
+Cadmium: 2,5 µg/g Kreatinin
+Eignung mit vorzeitiger Folgeuntersuchung:
+Bei Überschreiten des Grenzwertes für Cadmium im Harn.
+Bei Überschreiten des der angewendeten NAG-Bestimmungsmethode entsprechenden Grenzwertes im Harn. Bei wiederholter Überschreitung des Harngrenzwertes für NAG ist eine fachärztliche Abklärung anzuraten.
+Bei Vorliegen einer wesentlichen Beeinträchtigung der Lungenfunktion. Diese liegt vor, wenn nach mehrmaliger Messung der beste gemessene Wert den für den/die Untersuchte/n maßgebenden Sollwert um 20% unterschreitet bzw. den MEF50-Sollwert um 50% unterschreitet.
+Eine vorzeitige Folgeuntersuchung ist jedoch nicht erforderlich, wenn im Vergleich zu Vorbefunden der altersabhängige physiologische Abfall der 1-Sekundenkapazität (FEV1) von 40 ml/Jahr nicht überschritten wird oder aus der Beurteilung des Kurvenverlaufes der Forcierten Vitalkapazität (FVC) eine eingeschränkte Mitarbeit des Untersuchten/der Untersuchten ersichtlich ist.
+Nichteignung:
+Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Cadmium verbunden sind, ist im Allgemeinen nicht gegeben bei:
+ausgeprägten Nierenerkrankungen,
+Erkrankungen der Atmungsorgane mit hochgradig eingeschränkter Lungenfunktion,
+Herzinsuffizienz.
+**e. Zeitabstand:**
+Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
+ein Jahr;
+bei Eignung mit vorzeitiger Folgeuntersuchung:
+sechs Monate.
+Bei der vorzeitigen Folgeuntersuchung ist nur jener Untersuchungsbefund zu erheben, der die vorzeitige Folgeuntersuchung begründet hat.
+**6. Einwirkung durch CHROM-VI-Verbindungen**
+**a. Allgemeine Anamnese, Beschwerden:**
+Es ist besonders zu achten auf:
+Erkrankungen im Bereich der Atmungsorgane (Behinderung der Nasenatmung, chronischer Schnupfen, blutiges Nasensekret, Husten, blutiger Auswurf),
+der Haut (chronische Ekzeme, schlecht heilende Wunden, wiederkehrende Hautentzündungen oder Hautausschläge an exponierten Körperteilen – eventuell mit Streuherden, Sensibilisierung),
+Magen-Darm-Beschwerden oder –Erkrankungen (Übelkeit, Durchfälle, Gastritis),
+Appetitverlust,
+ungewollte Gewichtsabnahme.
+**b. Arbeitsanamnese:**
+Es ist gezielt zu fragen nach:
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+technischen und persönlichen Schutzmaßnahmen und deren Verwendung,
+zusätzlichen für die Beurteilung relevanten Belastungen,
+dem Status der Gefahreninformation und der Unterweisung.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
+**c. Befunderhebung:**
+Allgemeine ärztliche Untersuchung:
+Es ist besonders zu achten auf:
+Reizerscheinungen an den Schleimhäuten der Augen und oberen Atemwege,
 Geschwüre und schmerzlose Perforationen der Nasenscheidewand,
 Hautekzeme, insbesondere an Händen und Gesicht.
 Spekulumuntersuchung der Nase.
@@ -682,107 +632,103 @@ Lungenfunktion:
 Bestimmung der:
 * Forcierten Vitalkapazität (FVC)
 * 1-Sekundenkapazität (FEV1)
-* FEV 1 % FVC
+* FEV1%FVC
 * MEF50 (max. exspir. Flusswert bei 50% der VC)
-Bei der Durchführung der Spirometrie ist vor jeder Untersuchungsserie die Kalibrierung des Geräts vorzunehmen und zu dokumentieren. Zu beachten ist ferner die dem jeweiligen Messsystem entsprechende BTPS-Korrektur. Pro Untersuchung ist die Lungenfunktionsprüfung mindestens dreimal vorzunehmen und der jeweils beste Messwert zu registrieren.
-Die standardisierte Untersuchung erfolgt im Stehen; sollte aus bestimmten Gründen in einer anderen Körperstellung gemessen werden, ist dies und die Gründe dafür am Untersuchungsblatt zu vermerken.
-Die Messkurven sind grafisch zu dokumentieren; die Uhrzeit ist auf dem Untersuchungsformular festzuhalten. Zur Beurteilung der Messwerte sind die vom Arbeitskreis für Standardisierung der Österreichischen Gesellschaft für Lungenerkrankungen und Tuberkulose 1994 herausgegebenen Sollwerte für die Lungenfunktion heranzuziehen.
-Die Österreichischen Sollwerte beruhen auf der statistischen Bearbeitung der Ergebnisse von spirographischen Untersuchungen unter der Leitung von Prim. Doz. Dr. G. FORCHE an Personen im Alter zwischen 16 und 90 Jahren unter Einbeziehung von Geschlecht, Alter, Größe und bei Jugendlichen von Gewicht. Aus den Regressionsgleichungen (siehe Teil IV) können die entsprechenden Sollwerte errechnet werden.
-Bei anamnestischem oder klinischem Verdacht auf das Vorliegen eines Bronchialkarzinoms oder bei lungenfunktionsanalytischen Zeichen einer obstruktiven bzw. restriktiven Lungenerkrankung ist umgehend eine fachärztliche Abklärung einzuleiten.
+Die Durchführung der Spirometrie hat gemäß dem Skriptum des „Arbeitskreises für Klinische Atemphysiologie, Standardisierung und Begutachtung“ der Österreichischen Gesellschaft für Pneumologie zu erfolgen (siehe Teil I/2 Allgemeine Bestimmungen zur Durchführung von Untersuchungen).
 Blut:
+Nur bei Nicht-Schweißrauch-Exponierten
 * Chrombestimmung im Erythrozyten (EDTA-Blut)
 Harn:
-Die Harnprobe ist nach Ablauf einer Arbeitswoche, am Ende des Arbeitstages abzunehmen (der Zeitpunkt der Abnahme der Harnprobe ist anzugeben).
+Nur bei Schweißrauch-Exponierten
+Die Harnprobe ist nach Ablauf einer Arbeitswoche/am Ende des Arbeitstages/am Schichtende abzunehmen (der Zeitpunkt der Abnahme der Harnprobe ist anzugeben).
 * Spezifisches Gewicht
 * Chrombestimmung (Spontanharn)
-Für die Chrombestimmung ist nur eine Harnprobe geeignet, deren
-spezifisches Gewicht 1010 mg/ml beträgt.
+Für die Chrombestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht ≥ 1010 mg/ml beträgt.
 **d. Beurteilung:**
 Eignung:
-Als noch zulässige Grenzwerte sind anzusehen:
+Als Grenzwerte sind anzusehen:
 Blut:
+gilt für Chrom (VI)-Einwirkung bei Nicht-Schweißrauch-Exponierten
 Chrom: 9 µg/l
 Harn:
+gilt für Chrom (VI)-Einwirkung bei Schweißrauch-Exponierten
 Chrom: 12 µg/l
 Eignung mit vorzeitiger Folgeuntersuchung:
-Eine wesentliche Beeinträchtigung der Lungenfunktion, die bei der Beurteilung der Eignung zu berücksichtigen ist, liegt jedenfalls vor, wenn nach mehrmaliger Messung der beste gemessene Wert den für den/die Untersuchte/n maßgebenden Sollwert um 20% unterschreitet, bzw. den MEF50-Sollwert um 50% unterschreitet.
-Bei Überschreiten der zulässigen Grenzwerte für Chrom im Blut oder im Harn.
+Bei Überschreiten der Grenzwerte für Chrom im Blut oder im Harn.
+Bei Vorliegen einer wesentlichen Beeinträchtigung der Lungenfunktion. Diese liegt vor, wenn nach mehrmaliger Messung der beste gemessene Wert den für den/die Untersuchte/n maßgebenden Sollwert um 20% unterschreitet bzw. den MEF50-Sollwert um 50% unterschreitet.
+Eine vorzeitige Folgeuntersuchung ist jedoch nicht erforderlich, wenn im Vergleich zu Vorbefunden der altersabhängige physiologische Abfall der 1 Sekundenkapazität (FEV1) von 40 ml/Jahr nicht überschritten wird oder aus der Beurteilung des Kurvenverlaufes der Forcierten Vitalkapazität (FVC) eine eingeschränkte Mitarbeit des Untersuchten/der Untersuchten ersichtlich ist.
 Nichteignung:
-Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Chrom verbunden sind, ist im Allgemeinen nicht gegeben bei ausgeprägten:
-Erkrankungen der Atmungsorgane mit hochgradig eingeschränkter Lungenfunktion.
+Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Chrom verbunden sind, ist im Allgemeinen nicht gegeben bei:
+Erkrankungen der Atmungsorgane mit hochgradig eingeschränkter Lungenfunktion,
+Herzinsuffizienz.
 Bei der Eignungsbeurteilung ist eine allfällige ausgeprägte Chromallergie zu beachten.
 **e. Zeitabstand:**
-Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung;
+Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
 ein Jahr;
-bei Eignung mit vorzeitiger Folgeuntersuchung: sechs Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand erforderlich ist.
-Bei der vorzeitigen Folgeuntersuchung ist neben der Anamnese, der Arbeitsanamnese und der allgemeinen ärztlichen Untersuchung nur jener Untersuchungsbefund zu erheben, der die vorzeitige Folgeuntersuchung begründet hat.
+bei Eignung mit vorzeitiger Folgeuntersuchung: sechs Monate.
 **7. Einwirkung durch COBALT oder seine Verbindungen**
 **a. Allgemeine Anamnese, Beschwerden:**
-Es ist besonders zu fragen nach:
-Chronischen Ekzemen oder wiederkehrenden Hautausschlägen an exponierten Körperstellen,
-eventuell mit Streuherden,
-chronisch wiederkehrendem Schnupfen,
-Husten, Atemnot, blutigem Auswurf,
-Appetitverlust, ungewollter Gewichtsabnahme,
-Nachtschweiß,
-Symptome einer Herzinsuffizienz.
+Es ist besonders zu achten auf:
+Erkrankungen im Bereich der Atmungsorgane (Behinderung der Nasenatmung, chronischer Schnupfen, blutiges Nasensekret, Husten, blutiger Auswurf),
+der Haut (chronische Ekzeme, schlecht heilende Wunden, wiederkehrende Hautentzündungen oder Hautausschläge an exponierten Körperteilen – eventuell mit Streuherden, Sensibilisierung),
+Magen-Darm-Beschwerden oder –Erkrankungen (Übelkeit, Durchfälle, Gastritis),
+Appetitverlust,
+ungewollte Gewichtsabnahme.
 **b. Arbeitsanamnese:**
 Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen Schutzmaßnahmen,
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+technischen und persönlichen Schutzmaßnahmen und deren Verwendung,
+zusätzlichen für die Beurteilung relevanten Belastungen,
 dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
 **c. Befunderhebung:**
 Allgemeine ärztliche Untersuchung.
 Lungenfunktion:
 Bestimmung der:
 * Forcierten Vitalkapazität (FVC)
 * 1-Sekundenkapazität (FEV1)
-* FEV 1 % FVC
+* FEV1%FVC
 * MEF50 (max. exspir. Flusswert bei 50% der VC)
-Bei der Durchführung der Spirometrie ist vor jeder Untersuchungsserie die Kalibrierung des Geräts vorzunehmen und zu dokumentieren. Zu beachten ist ferner die dem jeweiligen Messsystem entsprechende BTPS-Korrektur. Pro Untersuchung ist die Lungenfunktionsprüfung mindestens dreimal vorzunehmen und der jeweils beste Messwert zu registrieren.
-Die standardisierte Untersuchung erfolgt im Stehen; sollte aus bestimmten Gründen in einer anderen Körperstellung gemessen werden, ist dies und die Gründe dafür am Untersuchungsblatt zu vermerken.
-Die Messkurven sind graphisch zu dokumentieren; die Uhrzeit ist auf dem Untersuchungsformular festzuhalten. Zur Beurteilung der Messwerte sind die vom Arbeitskreis für Standardisierung der Österreichischen Gesellschaft für Lungenerkrankungen und Tuberkulose 1994 herausgegebenen Sollwerte für die Lungenfunktion heranzuziehen.
-Die Österreichischen Sollwerte beruhen auf der statistischen Bearbeitung der Ergebnisse von spirographischen Untersuchungen unter der Leitung von Prim. Doz. Dr. G. FORCHE an Personen im Alter zwischen 16 und 90 Jahren unter Einbeziehung von Geschlecht, Alter, Größe und bei Jugendlichen von Gewicht. Aus den Regressionsgleichungen (siehe Teil IV) können die entsprechenden Sollwerte errechnet werden.
+Durchführung der Spirometrie: siehe Teil I/2 Allgemeine Bestimmungen zur Durchführung von Untersuchungen.
 Harn:
-Die Harnprobe ist nach Ablauf einer Arbeitswoche, am Ende des Arbeitstages abzunehmen (der Zeitpunkt der Abnahme der Harnprobe ist anzugeben).
+Die Harnprobe ist nach Ablauf einer Arbeitswoche/am Ende des Arbeitstages/am Schichtende abzunehmen (der Zeitpunkt der Abnahme der Harnprobe ist anzugeben).
 * Spezifisches Gewicht
 * Cobaltbestimmung (Spontanharn)
-Für die Cobaltbestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 mg/ml beträgt.
-Bei anamnestischem und/oder klinischem Verdacht auf das Vorliegen einer Sensibilisierung von Haut oder Atemwegen oder eines Bronchialkarzinoms ist umgehend eine fachärztliche Abklärung einzuleiten.
+Für die Cobaltbestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht ≥ 1010 mg/ml beträgt.
 **d. Beurteilung:**
 Eignung:
-Als noch zulässiger Grenzwert ist anzusehen:
+Als Grenzwert ist anzusehen:
 Harn:
 Cobalt: 10 µg/l
 Eignung mit vorzeitiger Folgeuntersuchung:
-Eine wesentliche Beeinträchtigung der Lungenfunktion, die bei der Beurteilung der Eignung zu berücksichtigen ist, liegt jedenfalls vor, wenn nach mehrmaliger Messung der beste gemessene Wert den für den/die Untersuchte/n maßgebenden Sollwert um 20% unterschreitet, bzw. den MEF50-Sollwert um 50% unterschreitet.
-Bei Überschreiten des zulässigen Grenzwertes für Cobalt im Harn.
+Überschreiten des Grenzwertes für Cobalt im Harn.
+Bei Vorliegen einer wesentlichen Beeinträchtigung der Lungenfunktion. Diese liegt vor, wenn nach mehrmaliger Messung der beste gemessene Wert den für den/die Untersuchte/n maßgebenden Sollwert um 20% unterschreitet, bzw. den MEF50-Sollwert um 50% unterschreitet.
+Eine vorzeitige Folgeuntersuchung ist jedoch nicht erforderlich, wenn im Vergleich zu Vorbefunden der altersabhängige physiologische Abfall der 1 Sekundenkapazität (FEV1) von 40 ml/Jahr nicht überschritten wird oder aus der Beurteilung des Kurvenverlaufes der Forcierten Vitalkapazität (FVC) eine eingeschränkte Mitarbeit des Untersuchten/der Untersuchten ersichtlich ist.
 Nichteignung:
-Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Cobalt verbunden sind, ist im Allgemeinen nicht gegeben bei ausgeprägten:
+Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Cobalt verbunden sind, ist im Allgemeinen nicht gegeben oder eingeschränkt bei ausgeprägten:
 Erkrankungen der Atmungsorgane mit hochgradig eingeschränkter Lungenfunktion,
-sowie Asthma bronchiale durch nachgewiesene Cobaltsensibilisierung.
+Herzinsuffizienz.
+Bei der Eignungsbeurteilung ist eine allfällige Cobaltallergie zu berücksichtigen.
 **e. Zeitabstand:**
 Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
 ein Jahr,
 bei Eignung mit vorzeitiger Folgeuntersuchung:
-sechs Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand erforderlich ist.
-Bei der vorzeitigen Folgeuntersuchung ist neben der Anamnese, der Arbeitsanamnese und der allgemeinen ärztlichen Untersuchung nur jener Untersuchungsbefund zu erheben, der die vorzeitige Folgeuntersuchung begründet hat.
+sechs Monate.
 **8. Einwirkung durch NICKEL oder seine Verbindungen**
 **a. Allgemeine Anamnese, Beschwerden:**
-Es ist besonders zu fragen nach:
-Chronischen Ekzemen oder wiederkehrenden Hautausschlägen an exponierten Körperstellen,
-eventuell mit Streuherden,
-Behinderung der Nasenatmung, blutigem Nasensekret,
-Husten, Atemnot, blutigem Auswurf,
-Appetitverlust, ungewollter Gewichtsabnahme,
-Nachtschweiß.
+Es ist besonders zu achten auf:
+Erkrankungen im Bereich der Atmungsorgane (Behinderung der Nasenatmung, chronischer Schnupfen, blutiges Nasensekret, Husten, blutiger Auswurf),
+der Haut (chronische Ekzeme, schlecht heilende Wunden, wiederkehrende Hautentzündungen oder Hautausschläge an exponierten Körperteilen – eventuell mit Streuherden, Sensibilisierung),
+Magen-Darm-Beschwerden oder –Erkrankungen (Übelkeit, Durchfälle, Gastritis),
+Appetitverlust,
+ungewollte Gewichtsabnahme.
 **b. Arbeitsanamnese:**
 Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen Schutzmaßnahmen,
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+technischen und persönlichen Schutzmaßnahmen und deren Verwendung,
+zusätzlichen für die Beurteilung relevanten Belastungen,
 dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
 **c. Befunderhebung:**
 Allgemeine ärztliche Untersuchung.
 Spekulumuntersuchung der Nase.
@@ -790,207 +736,182 @@ Lungenfunktion:
 Bestimmung der:
 * Forcierten Vitalkapazität (FVC)
 * 1-Sekundenkapazität (FEV1)
-* FEV 1 % FVC
+* FEV1%FVC
 * MEF50 (max. exspir. Flusswert bei 50% der VC)
-Vor der Durchführung der Spirometrie ist vor jeder Untersuchungsserie die Kalibrierung des Geräts vorzunehmen und zu dokumentieren. Zu beachten ist ferner die dem jeweiligen Messsystem entsprechende BTPS-Korrektur. Pro Untersuchung ist die Lungenfunktionsprüfung mindestens dreimal vorzunehmen und der jeweils beste Messwert zu registrieren.
-Die standardisierte Untersuchung erfolgt im Stehen; sollte aus bestimmten Gründen in einer anderen Körperstellung gemessen werden, ist dies und die Gründe dafür am Untersuchungsblatt zu vermerken.
-Die Messkurven sind graphisch zu dokumentieren; die Uhrzeit ist auf dem Untersuchungsformular festzuhalten. Zur Beurteilung der Messwerte sind die vom Arbeitskreis für Standardisierung der Österreichischen Gesellschaft für Lungenerkrankungen und Tuberkulose 1994 herausgegebenen Sollwerte für die Lungenfunktion heranzuziehen.
-Die Österreichischen Sollwerte beruhen auf der statistischen Bearbeitung der Ergebnisse von spirographischen Untersuchungen unter der Leitung von Prim. Doz. Dr. G. FORCHE an Personen im Alter zwischen 16 und 90 Jahren unter Einbeziehung von Geschlecht, Alter, Größe und bei Jugendlichen von Gewicht. Aus den Regressionsgleichungen (siehe Teil IV) können die entsprechenden Sollwerte errechnet werden.
+Die Durchführung der Spirometrie hat gemäß dem Skriptum des „Arbeitskreises für Klinische Atemphysiologie, Standardisierung und Begutachtung“ der Österreichischen Gesellschaft für Pneumologie zu erfolgen (siehe Teil I/2 Allgemeine Bestimmungen zur Durchführung von Untersuchungen).
 Harn:
-Die Harnprobe ist nach Ablauf einer Arbeitswoche, am Ende des Arbeitstages abzunehmen (der Zeitpunkt der Abnahme der Harnprobe ist anzugeben).
+Die Harnprobe ist nach Ablauf einer Arbeitswoche/am Ende des Arbeitstages/am Schichtende abzunehmen (der Zeitpunkt der Abnahme der Harnprobe ist anzugeben).
 * Spezifisches Gewicht
 * Nickelbestimmung (Spontanharn)
-Für die Nickelbestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 mg/ml beträgt.
-Bei anamnestischem und/oder klinischem Verdacht auf das Vorliegen einer Sensibilisierung von Haut oder Atemwegen oder eines Bronchialkarzinoms oder eines Karzinoms der Nasenhöhlen oder Nasennebenhöhlen ist umgehend eine fachärztliche Abklärung einzuleiten.
+Für die Nickelbestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht ≥ 1010 mg/ml beträgt.
 **d. Beurteilung:**
 Eignung:
-Als noch zulässiger Grenzwert ist anzusehen:
+Als Grenzwert ist anzusehen:
 Harn:
 Nickel: 7 µg/l
 Eignung mit vorzeitiger Folgeuntersuchung:
-Eine wesentliche Beeinträchtigung der Lungenfunktion, die bei der Beurteilung der Eignung zu berücksichtigen ist, liegt jedenfalls vor, wenn nach mehrmaliger Messung der beste gemessene Wert den für den/die Untersuchte/n maßgebenden Sollwert um 20% unterschreitet, bzw. den MEF50-Sollwert um 50% unterschreitet.
-Bei Überschreiten des zulässigen Grenzwertes für Nickel im Harn.
+Bei Überschreiten des Grenzwertes für Nickel im Harn.
+Bei Vorliegen einer wesentlichen Beeinträchtigung der Lungenfunktion. Diese ist anzunehmen, wenn nach mehrmaliger Messung der beste gemessene Wert den für den/die Untersuchte/n maßgebenden Sollwert um 20% unterschreitet, bzw. den MEF50-Sollwert um 50% unterschreitet.
+Eine vorzeitige Folgeuntersuchung ist jedoch nicht erforderlich, wenn im Vergleich zu Vorbefunden der altersabhängige physiologische Abfall der 1 Sekundenkapazität (FEV1) von 40 ml/Jahr nicht überschritten wird oder aus der Beurteilung des Kurvenverlaufes der Forcierten Vitalkapazität (FVC) eine eingeschränkte Mitarbeit des Untersuchten/der Untersuchten ersichtlich ist.
 Nichteignung:
-Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Nickel verbunden sind, ist im Allgemeinen nicht gegeben bei ausgeprägten:
-Erkrankungen der Atmungsorgane mit hochgradig eingeschränkter Lungenfunktion sowie Asthma bronchiale durch nachgewiesene Nickelsensibilisierung.
-**e.Zeitabstand:**
+Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Nickel verbunden sind, ist im Allgemeinen nicht gegeben bei:
+Erkrankungen der Atmungsorgane mit hochgradig eingeschränkter Lungenfunktion,
+Herzinsuffizienz.
+Bei der Eignungsbeurteilung ist eine allfällige Nickelallergie zu berücksichtigen.
+**e. Zeitabstand:**
 Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
 ein Jahr;
 bei Eignung mit vorzeitiger Folgeuntersuchung:
-sechs Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand erforderlich ist.
-Bei der vorzeitigen Folgeuntersuchung ist neben der Anamnese, der Arbeitsnamnese und der allgemeinen ärztlichen Untersuchung nur jener Untersuchungsbefund zu erheben, der die vorzeitige Folgeuntersuchung begründet hat.
-**9. Einwirkung durch ALUMINIUMSTAUB oder ALUMINIUMHALTIGEN SCHWEISSRAUCH**
-Aluminiumhaltiger Schweißrauch liegt vor, wenn Aluminiummetall oder Aluminiumlegierungen geschweißt werden.
+sechs Monate.
+**9. Einwirkung durch ALUMINIUM-, ALUMINIUMOXID- oder ALUMINIUMHYDROXID-haltige STÄUBE UND RAUCHE**
+Bei Beschäftigten, die Arbeiten mit korundhaltigen Schleif- oder Trennscheiben oder Schleifmitteln durchführen, ist davon auszugehen, dass sie keiner Einwirkung durch Aluminiumoxid ausgesetzt sind, die eine Untersuchungspflicht begründet.
 **a. Allgemeine Anamnese, Beschwerden:**
-Besonders zu berücksichtigen sind:
-Erkrankungen, Operationen oder Verletzungen der Atmungsorgane sowie Restzustände nach
-solchen, sofern diese die Funktion der Atmungsorgane wesentlich beeinträchtigen,
-Häufigkeit des Auftretens von Husten, nächtlicher Husten,
-Kurzatmigkeit, auffällige Leistungsminderung, Ödeme, Herzrhythmusstörungen
+Es ist besonders zu achten auf:
+Beschwerden (Husten, Kurzatmigkeit), Erkrankungen, Operationen oder Verletzungen der Atmungsorgane sowie Restzustände nach solchen, sofern diese die Funktion der Atmungsorgane wesentlich beeinträchtigen,
+Ödeme,
+Herzrhythmusstörungen.
 **b. Arbeitsanamnese:**
 Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen Schutzmaßnahmen,
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+technischen und persönlichen Schutzmaßnahmen und deren Verwendung,
+zusätzlichen für die Beurteilung relevanten Belastungen,
 dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
 **c. Befunderhebung:**
 Allgemeine ärztliche Untersuchung
 Lungenfunktion:
 Bestimmung der:
 * Forcierten Vitalkapazität (FVC)
 * 1-Sekundenkapazität (FEV1)
-* FEV 1 % FVC
+* FEV1%FVC
 * MEF50 (max. exspir. Flusswert bei 50% der VC)
-Bei der Durchführung der Spirometrie ist vor jeder Untersuchungsserie die Kalibrierung des Geräts vorzunehmen und zu dokumentieren. Zu beachten ist ferner die dem jeweiligen Messsystem entsprechende BTPS-Korrektur. Pro Untersuchung ist die Lungenfunktionsprüfung mindestens dreimal vorzunehmen und der jeweils beste Messwert zu registrieren.
-Die standardisierte Untersuchung erfolgt im Stehen; sollte aus bestimmten Gründen in einer anderen Körperstellung gemessen werden, ist dies und die Gründe dafür am Untersuchungsblatt zu vermerken.
-Die Messkurven sind grafisch zu dokumentieren; die Uhrzeit ist auf dem Untersuchungsformular festzuhalten. Zur Beurteilung der Messwerte sind die vom Arbeitskreis für Standardisierung der Österreichischen Gesellschaft für Lungenerkrankungen und Tuberkulose 1994 herausgegebenen Sollwerte für die Lungenfunktion heranzuziehen.
-Die Österreichischen Sollwerte beruhen auf der statistischen Bearbeitung der Ergebnisse von spirographischen Untersuchungen unter der Leitung von Prim. Doz. Dr. G. FORCHE an Personen im Alter zwischen 16 und 90 Jahren unter Einbeziehung von Geschlecht, Alter, Größe und bei Jugendlichen von Gewicht. Aus den Regressionsgleichungen (siehe Teil IV) können die entsprechenden Sollwerte errechnet werden.
+Durchführung der Spirometrie: siehe Teil I/2 Allgemeine Bestimmungen zur Durchführung von Untersuchungen.
 Harn:
-Die Harnprobe ist nach Ablauf einer Arbeitswoche, am Ende des Arbeitstages abzunehmen (der Zeitpunkt der Abnahme der Harnprobe ist anzugeben).
-* Spezifisches Gewicht
+Die Harnprobe ist nach Ablauf einer Arbeitswoche/am Ende des Arbeitstages/am Schichtende abzunehmen (der Zeitpunkt der Abnahme der Harnprobe ist anzugeben).
+* Harnkreatinin
 * Aluminiumbestimmung
-Für die Aluminiumbestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 mg/ml beträgt.
 **d. Beurteilung:**
 Eignung:
-Als noch zulässiger Grenzwert ist anzusehen:
+Als Grenzwert ist anzusehen:
 Harn:
-Aluminium: 200 µg/l
+Aluminium: 60 µg/g Kreatinin.
 Eignung mit vorzeitiger Folgeuntersuchung:
-Eine wesentliche Beeinträchtigung der Lungenfunktion, die bei der Beurteilung der Eignung zu berücksichtigen ist, liegt jedenfalls vor, wenn nach mehrmaliger Messung der beste gemessene Wert den für den/die Untersuchte/n maßgebenden Sollwert um 20% unterschreitet, bzw. den MEF50-Sollwert um 50% unterschreitet.
-Bei Überschreiten des zulässigen Grenzwertes für Aluminium im Harn.
+Bei Überschreiten des Grenzwertes für Aluminium im Harn.
+Bei Vorliegen einer wesentlichen Beeinträchtigung der Lungenfunktion. Diese liegt vor, wenn nach mehrmaliger Messung der beste gemessene Wert den für den/die Untersuchte/n maßgebenden Sollwert um 20% unterschreitet, bzw. den MEF50-Sollwert um 50% unterschreitet.
+Eine vorzeitige Folgeuntersuchung ist jedoch nicht erforderlich, wenn im Vergleich zu Vorbefunden der altersabhängige physiologische Abfall der 1 Sekundenkapazität (FEV1) von 40 ml/Jahr nicht überschritten wird oder aus der Beurteilung des Kurvenverlaufes der Forcierten Vitalkapazität (FVC) eine eingeschränkte Mitarbeit des Untersuchten/der Untersuchten ersichtlich ist.
 Nichteignung:
-Eine Eignung für die oben angeführten Tätigkeiten ist im Allgemeinen nicht gegeben oder eingeschränkt bei:
-Missbildungen, chronischen Entzündungen, Deformierungen des Brustkorbes oder der Wirbelsäule,
-nach Lungenoperationen oder Lungenverletzungen,
-chronisch-obstruktiver Bronchitis, Bronchialasthma, Emphysem,
-sonstigen Störungen der Lungenfunktion,
-aktiver Tuberkulose, ausgedehnten inaktiven Tuberkuloseformen,
-manifester oder vorzeitig zu erwartender Herzinsuffizienz.
+Eine Eignung für die oben angeführten Tätigkeiten ist im Allgemeinen nicht gegeben bei:
+Erkrankungen der Atmungsorgane mit hochgradig eingeschränkter Lungenfunktion,
+Herzinsuffizienz.
 **e. Zeitabstand:**
 Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
-ein Jahr,
+ein Jahr;
 bei Eignung mit vorzeitiger Folgeuntersuchung:
-sechs Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand erforderlich ist.
-Bei der vorzeitigen Folgeuntersuchung ist neben der Anamnese, der Arbeitsanamnese und der allgemeinen ärztlichen Untersuchung nur jener Untersuchungsbefund zu erheben, der die vorzeitige Folgeuntersuchung begründet hat.
+sechs Monate.
 **10. Einwirkung durch QUARZ- oder ASBESTHALTIGEN STAUB**
 **oder HARTMETALLSTAUB**
+Die Untersuchung wegen Einwirkung durch asbesthaltigen Staub entfällt, wenn keine Meldung nach § 22 GKV zu erfolgen hat.
+Eine Untersuchung auf Einwirkung von Hartmetallstaub ist nicht durchzuführen, wenn die Ermittlung und Beurteilung der Untersuchungspflicht ergibt, dass eine Untersuchung auf Einwirkung von Cobalt aus arbeitsmedizinischer Sicht erforderlich ist.
 **a. Allgemeine Anamnese, Beschwerden:**
-Besonders zu berücksichtigen sind:
+Es ist besonders zu achten auf:
+Beschwerden (Husten, Kurzatmigkeit), Erkrankungen, Operationen oder Verletzungen der Atmungsorgane sowie Restzustände nach solchen, sofern diese die Funktion der Atmungsorgane wesentlich beeinträchtigen,
+Ödeme,
+Herzrhythmusstörungen.
+**b. Arbeitsanamnese:**
+Es ist gezielt zu fragen nach:
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+technischen und persönlichen Schutzmaßnahmen und deren Verwendung,
+zusätzlichen für die Beurteilung relevanten Belastungen,
+dem Status der Gefahreninformation und der Unterweisung.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
+**c. Befunderhebung:**
+Allgemeine ärztliche Untersuchung
+Lungenfunktion:
+Bestimmung der:
+* Forcierten Vitalkapazität (FVC)
+* 1-Sekundenkapazität (FEV1)
+* FEV1%FVC
+* MEF50 (max. exspir. Flusswert bei 50% der VC)
+Durchführung der Spirometrie: siehe Teil I/2 Allgemeine Bestimmungen zur Durchführung von Untersuchungen.
+Röntgenuntersuchung:
+* p.a.-Aufnahme und eine seitliche Röntgenaufnahme der Thoraxorgane gemäß dem Stand der Technik
+Röntgenbilder, die diesen Anforderungen entsprechen und nicht älter als zwei Jahre sind, ersetzen die hier vorgesehene Röntgenaufnahme.
+Die Beurteilung der Röntgenaufnahme hat gemäß der aktuellen ILO-Klassifikation zu erfolgen.
+Radiographische Veränderungen, die nicht einer Staublungenerkrankung zugeordnet werden können, sind nach freier Diktion zu beschreiben, sofern ihnen für die Beurteilung der Eignung oder weiteren Eignung des/der Untersuchten Bedeutung zukommt.
+**d. Beurteilung:**
+Eignung mit vorzeitiger Folgeuntersuchung:
+Bei Vorliegen einer wesentlichen Beeinträchtigung der Lungenfunktion. Diese liegt jedenfalls vor, wenn nach mehrmaliger Messung der beste gemessene Wert den für den/die Untersuchte/n maßgebenden Sollwert um 20% unterschreitet bzw. den MEF50-Sollwert um 50% unterschreitet.
+Eine vorzeitige Folgeuntersuchung ist jedoch nicht erforderlich, wenn im Vergleich zu Vorbefunden der altersabhängige physiologische Abfall der 1-Sekundenkapazität (FEV1) von 40 ml/Jahr nicht überschritten wird oder aus der Beurteilung des Kurvenverlaufes der Forcierten Vitalkapazität (FVC) eine eingeschränkte Mitarbeit des Untersuchten/der Untersuchten ersichtlich ist.
+Nichteignung:
+Eine Eignung für die oben angeführten Tätigkeiten ist im Allgemeinen nicht gegeben bei:
+Erkrankungen der Atmungsorgane mit hochgradig eingeschränkter Lungenfunktion,
+Herzinsuffizienz,
+röntgenologisch eindeutiger Staublunge,
+anderen fibrotischen oder granulomatösen Veränderungen der Lunge, sofern diese die Funktion
+der Atmungsorgane wesentlich beeinträchtigen,
+Pleuraschwarten verbunden mit dauerhafter Einschränkung der cardio-pulmonalen Leistungsfähigkeit.
+Eine röntgenologisch eindeutige Staublungenerkrankung liegt vor, wenn die im genannten Klassifikationsschema angeführten typischen Veränderungen erkennbar sind und den nach der Staubexposition in Betracht kommenden Staublungenerkrankungen zugeordnet werden können. Hinsichtlich der Silikose müssen auf der Röntgenaufnahme zumindest punktförmige Schatten (p-Form) in einer Durchsetzungsdichte (Streuung) von mindestens 2/1 oder 1/2 und in einer Verteilung auf mehr als ein Lungenfeld erkennbar sein, hinsichtlich der Asbestose unregelmäßige Streifenschatten (s-förmig, t-förmig) in einer Durchsetzungsdichte von zumindest 1/1 und in einer vorwiegend auf die Mittel- und Unterfelder beschränkten Verteilung erkennbar sein.
+**e. Zeitabstand:**
+Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
+zwei Jahre bzw. für die Röntgenuntersuchung 4 Jahre;
+bei Eignung mit vorzeitiger Folgeuntersuchung:
+ein Jahr.
+Sofern eine vorzeitige Folgeuntersuchung lediglich auf Grund veränderter Lungenfunktionswerte erfolgt, ist die Lungenfunktionsprüfung durchzuführen, jedoch keine Röntgen-Aufnahme anzufertigen.
+**11. Einwirkung durch SCHWEISSRAUCH**
+Eine Untersuchung auf Einwirkung von Schweißrauch ist nicht durchzuführen, wenn die Ermittlung und Beurteilung der Untersuchungspflicht ergibt, dass eine Untersuchung auf Einwirkung von Nickel, Chrom VI oder Mangan aus arbeitsmedizinischer Sicht erforderlich ist
+**a. Allgemeine Anamnese, Beschwerden:**
+Es ist besonders zu achten auf:
 Erkrankungen, Operationen oder Verletzungen der Atmungsorgane sowie Restzustände nach
-solchen, sofern diese die Funktion der Atmungsorgane wesentlich beeinträchtigen,
+solchen, sofern diese die Funktion der Atmungsorgane wesentlich beeinträchtigen.
 Häufigkeit des Auftretens von Husten, nächtlicher Husten,
 Kurzatmigkeit, auffällige Leistungsminderung, Ödeme, Herzrhythmusstörungen.
 **b. Arbeitsanamnese:**
 Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen Schutzmaßnahmen,
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+technischen und persönlichen Schutzmaßnahmen und deren Verwendung,
+zusätzlichen für die Beurteilung relevanten Belastungen,
 dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
-**c. Befunderhebung:**
-Allgemeine ärztliche Untersuchung
-Lungenfunktion:
-Bestimmung der:
-* Forcierten Vitalkapazität (FVC)
-* 1-Sekundenkapazität (FEV1)
-* FEV 1 % FVC
-* MEF50 (max. exspir. Flusswert bei 50% der VC)
-Bei der Durchführung der Spirometrie ist vor jeder Untersuchungsserie die Kalibrierung des Geräts vorzunehmen und zu dokumentieren. Zu beachten ist ferner die dem jeweiligen Messsystem entsprechende BTPS-Korrektur. Pro Untersuchung ist die Lungenfunktionsprüfung mindestens dreimal vorzunehmen und der jeweils beste Messwert zu registrieren.
-Die standardisierte Untersuchung erfolgt im Stehen; sollte aus bestimmten Gründen in einer anderen Körperstellung gemessen werden, ist dies und die Gründe dafür am Untersuchungsblatt zu vermerken.
-Die Messkurven sind grafisch zu dokumentieren; die Uhrzeit ist auf dem Untersuchungsformular festzuhalten. Zur Beurteilung der Messwerte sind die vom Arbeitskreis für Standardisierung der Österreichischen Gesellschaft für Lungenerkrankungen und Tuberkulose 1994 herausgegebenen Sollwerte für die Lungenfunktion heranzuziehen.
-Die Österreichischen Sollwerte beruhen auf der statistischen Bearbeitung der Ergebnisse von spirographischen Untersuchungen unter der Leitung von Prim. Doz. Dr. G. FORCHE an Personen im Alter zwischen 16 und 90 Jahren unter Einbeziehung von Geschlecht, Alter, Größe und bei Jugendlichen vom Gewicht. Aus den Regressionsgleichungen (siehe Teil IV) können die entsprechenden Sollwerte errechnet werden.
-Röntgenuntersuchung:
-* p.a.-Aufnahme und eine seitliche Röntgenaufnahme der Thoraxorgane
-Bei den Untersuchungen ist Großformat mit Hartstrahltechnik erforderlich;
-Röntgenbilder, die diesen Anforderungen entsprechen und nicht älter als ein Jahr sind, sind zu berücksichtigen.
-Die Beurteilung der Röntgenaufnahme hat entsprechend dem Schema des Untersuchungsvordruckes zu erfolgen. Als Beurteilungsgrundlage ist die letztgültige Standardfilmserie der ILO zu verwenden.
-Radiographische Veränderungen, die nicht einer Staublungenerkrankung zugeordnet werden können, dürfen nicht nach oben genanntem Schema beschrieben werden; sie sind nach freier Diktion zu beschreiben, sofern ihnen für die Beurteilung der Eignung oder weiteren Eignung des/der Untersuchten Bedeutung zukommt.
-**d. Beurteilung:**
-Eignung mit vorzeitiger Folgeuntersuchung:
-Eine wesentliche Beeinträchtigung der Lungenfunktion, die bei der Beurteilung der Eignung zu berücksichtigen ist, liegt jedenfalls vor, wenn nach mehrmaliger Messung der beste gemessene Wert den für den/die Untersuchte/n maßgebenden Sollwert um 20% unterschreitet, bzw. den MEF50-Sollwert um 50% unterschreitet.
-Nichteignung:
-Eine Eignung für die oben angeführten Tätigkeiten ist im Allgemeinen nicht gegeben oder eingeschränkt bei:
-Missbildungen, chronischen Entzündungen und Pleuraschwarten, Deformierungen des
-Brustkorbes oder der Wirbelsäule,
-nach Lungenoperationen oder Lungenverletzungen,
-chronisch-obstruktiver Bronchitis, Bronchialasthma, Emphysem,
-sonstigen Störungen der Lungenfunktion,
-aktiver Tuberkulose, ausgedehnten inaktiven Tuberkuloseformen,
-manifester oder vorzeitig zu erwartender Herzinsuffizienz,
-röntgenologisch eindeutiger Staublunge,
-anderen fibrotischen oder granulomatösen Veränderungen der Lunge, sofern diese die Funktion
-der Atmungsorgane wesentlich beeinträchtigen.
-Eine röntgenologisch eindeutige Staublungenerkrankung liegt vor, wenn die im genannten Klassifikationsschema angeführten typischen Veränderungen erkennbar sind und der nach der Staubexposition in Betracht kommenden Staublungenerkrankungen zugeordnet werden können. Hinsichtlich der Silikose müssen auf der Röntgenaufnahme zumindest punktförmige Schatten (p-Form) in einer Durchsetzungsdichte (Streuung) von mindestens 2/1 oder 1/2 und in einer Verteilung auf mehr als ein Lungenfeld erkennbar sein, hinsichtlich der Asbestose unregelmäßige Streifenschatten (s, t-förmig) in einer Durchsetzungsdichte von zumindest 1/1 und in einer vorwiegend auf die Mittel- und Unterfelder beschränkten Verteilung erkennbar sein.
-**e. Zeitabstand:**
-Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
-zwei Jahre, bzw. für die Röntgenuntersuchung 4 Jahre;
-bei Eignung mit vorzeitiger Folgeuntersuchung:
-ein Jahr, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand erforderlich ist.
-Sofern eine vorzeitige Folgeuntersuchung lediglich auf Grund veränderter Lungenfunktionswerte erfolgt, ist die Lungenfunktionsprüfung durchzuführen, jedoch keine Röntgen-Aufnahme anzufertigen.
-**11. Einwirkung durch SCHWEISSRAUCH**
-**a. Allgemeine Anamnese, Beschwerden:**
-Besonders zu berücksichtigen sind:
-Erkrankungen, Operationen oder Verletzungen der Atmungsorgane sowie Restzustände nach
-solchen, sofern diese die Funktion der Atmungsorgane wesentlich beeinträchtigen.
-Häufigkeit des Auftretens von Husten, nächtlicher Husten,
-Kurzatmigkeit, auffällige Leistungsminderung, Ödeme, Herzrhythmusstörungen
-**b. Arbeitsanamnese:**
-Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen
-Schutzmaßnahmen,
-dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
 **c. Befunderhebung:**
 Allgemeine ärztliche Untersuchung.
 Lungenfunktion:
 Bestimmung der:
 * Forcierten Vitalkapazität (FVC)
 * 1-Sekundenkapazität (FEV1)
-* FEV 1 % FVC
-* MEF50 (max. exspir. Flusswert bei 50% der VC)
-Bei der Durchführung der Spirometrie ist vor jeder Untersuchungsserie die Kalibrierung des Geräts vorzunehmen und zu dokumentieren. Zu beachten ist ferner die dem jeweiligen Messsystem entsprechende BTPS-Korrektur. Pro Untersuchung ist die Lungenfunktionsprüfung mindestens dreimal vorzunehmen und der jeweils beste Messwert zu registrieren.
-Die standardisierte Untersuchung erfolgt im Stehen; sollte aus bestimmten Gründen in einer anderen Körperstellung gemessen werden, ist dies und die Gründe dafür am Untersuchungsblatt zu vermerken.
-Die Messkurven sind grafisch zu dokumentieren; die Uhrzeit ist auf dem Untersuchungsformular festzuhalten. Zur Beurteilung der Messwerte sind die vom Arbeitskreis für Standardisierung der Österreichischen Gesellschaft für Lungenerkrankungen und Tuberkulose 1994 herausgegebenen Sollwerte für die Lungenfunktion heranzuziehen.
-Die Österreichischen Sollwerte beruhen auf der statistischen Bearbeitung der Ergebnisse von spirographischen Untersuchungen unter der Leitung von Prim. Doz. Dr. G. FORCHE an Personen im Alter zwischen 16 und 90 Jahren unter Einbeziehung von Geschlecht, Alter, Größe und bei Jugendlichen vom Gewicht. Aus den Regressionsgleichungen (siehe Teil IV) können die entsprechenden Sollwerte errechnet werden.
-Röntgenuntersuchung nur bei der Eignungsuntersuchung (nicht bei wiederkehrender Untersuchung):
-* p.a.-Aufnahme und eine seitliche Röntgenaufnahme der Thoraxorgane
-Bei den Untersuchungen ist Großformat mit Hartstrahltechnik erforderlich;
-Röntgenbilder, die diesen Anforderungen entsprechen und nicht älter als ein Jahr sind, sind zu berücksichtigen. Die Beurteilung der Röntgenaufnahme hat entsprechend dem Schema des Untersuchungsvordruckes zu erfolgen. Als Beurteilungsgrundlage ist die letztgültige Standardfilmserie der ILO zu verwenden.
-Radiographische Veränderungen, die nicht einer Staublungenerkrankung zugeordnet werden können, dürfen nicht nach oben genanntem Schema beschrieben werden; sie sind nach freier Diktion zu beschreiben, sofern ihnen für die Beurteilung der Eignung oder weiteren Eignung des/der Untersuchten Bedeutung zukommt.
+* FEV1%FVC
+* MEF50 (max. exspir. Flusswert bei 50 % der VC)
+Durchführung der Spirometrie: siehe Teil I/2 Allgemeine Bestimmungen zur Durchführung von Untersuchungen.
+Röntgenuntersuchung (nur bei Eignungsuntersuchung)
+* p.a.-Aufnahme und eine seitliche Röntgenaufnahme der Thoraxorgane gemäß dem Stand der Technik
+Röntgenbilder, die diesen Anforderungen entsprechen und nicht älter als zwei Jahre sind, ersetzen die hier vorgesehene Röntgenaufnahme.
+Radiographische Veränderungen sind nach freier Diktion zu beschreiben, sofern ihnen für die Beurteilung der Eignung oder weiteren Eignung des/der Untersuchten Bedeutung zukommt.
 **d. Beurteilung:**
 Eignung mit vorzeitiger Folgeuntersuchung:
-Eine wesentliche Beeinträchtigung der Lungenfunktion, die bei der Beurteilung der Eignung zu berücksichtigen ist, liegt jedenfalls vor, wenn nach mehrmaliger Messung der beste gemessene Wert den für den/die Untersuchte/n maßgebenden Sollwert um 20% unterschreitet, bzw. den MEF50-Sollwert um 50% unterschreitet.
+Bei Vorliegen einer wesentlichen Beeinträchtigung der Lungenfunktion. Diese liegt jedenfalls vor, wenn nach mehrmaliger Messung der beste gemessene Wert den für den/die Untersuchte/n maßgebenden Sollwert um 20% unterschreitet, bzw. den MEF50-Sollwert um 50% unterschreitet.
+Eine vorzeitige Folgeuntersuchung ist jedoch nicht erforderlich, wenn im Vergleich zu Vorbefunden der altersabhängige physiologische Abfall der 1 Sekundenkapazität (FEV1) von 40 ml/Jahr nicht überschritten wird oder aus der Beurteilung des Kurvenverlaufes der Forcierten Vitalkapazität (FVC) eine eingeschränkte Mitarbeit des Untersuchten/der Untersuchten ersichtlich ist.
 Nichteignung:
-Eine Eignung für die oben angeführten Tätigkeiten ist im Allgemeinen nicht gegeben oder eingeschränkt bei:
-Missbildungen, chronischen Entzündungen, Deformierungen des Brustkorbes oder der Wirbelsäule,
-nach Lungenoperationen oder Lungenverletzungen,
-chronisch-obstruktiver Bronchitis, Bronchialasthma, Emphysem,
-sonstigen Störungen der Lungenfunktion,
-aktiver Tuberkulose, ausgedehnten inaktiven Tuberkuloseformen,
-manifester oder vorzeitig zu erwartender Herzinsuffizienz.
+Eine Eignung für die oben angeführten Tätigkeiten ist im Allgemeinen nicht gegeben bei:
+Erkrankungen der Atmungsorgane mit hochgradig eingeschränkter Lungenfunktion,
+Herzinsuffizienz.
 **e. Zeitabstand:**
 Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
 zwei Jahre;
 bei Eignung mit vorzeitiger Folgeuntersuchung:
-ein Jahr, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand erforderlich ist.
+ein Jahr.
 **12. Einwirkung durch FLUOR oder seine anorganischen Verbindungen**
 **a. Allgemeine Anamnese, Beschwerden:**
-Es ist besonders zu achten auf Beschwerden allgemeiner Art wie:
-Appetitlosigkeit,
-Übelkeit,
-sonstige Magen-Darmbeschwerden.
-Ferner ist zu fragen nach Symptomen einer Osteosklerose:
-Gliederschmerzen,
-bleierner Schwere in den Gliedern,
-Steifheit der Wirbelsäule,
-sonstigen Bewegungseinschränkungen,
+Es ist besonders zu achten auf:
+Appetitlosigkeit, Übelkeit, sonstige Magen-Darmbeschwerden,
+Symptome einer Osteosklerose wie Gliederschmerzen, bleierne Schwere in den Gliedern,
+Steifheit der Wirbelsäule, sonstige Bewegungseinschränkungen,
 Knochenfrakturen.
 **b. Arbeitsanamnese:**
 Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen Schutzmaßnahmen,
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+technischen und persönlichen Schutzmaßnahmen und deren Verwendung,
+zusätzlichen für die Beurteilung relevanten Belastungen,
 dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
 **c. Befunderhebung:**
 Allgemeine ärztliche Untersuchung:
 Besonders ist zu achten auf:
@@ -999,20 +920,13 @@ Reizerscheinungen in den Atemwegen und Augen,
 chronischer Husten,
 vermehrter Auswurf,
 Atemnot.
-Die Schneidekanten der Zähne zeigen bei erhöhter Fluoraufnahme frühzeitige Abnützung. Mitunter ist die ganze Zahnoberfläche kreideweiß oder braun verfärbt bzw. zeigt sie braune Flecken oder Streifen (“mottled teeth”).
-Röntgenuntersuchung :
-Die Röntgenuntersuchung ist in Abständen von drei Jahren durchzuführen.
-* Röntgenaufnahme der Beckenknochen
-* Röntgenaufnahme der Lendenwirbelsäule
-Auf osteosklerotische Knochenprozesse ist besonders zu achten.
-Röntgenbilder von entsprechender Qualität, die nicht älter als ein Jahr sind, sind zu berücksichtigen.
+Die Schneidekanten der Zähne zeigen bei erhöhter Fluoraufnahme frühzeitige Abnützung. Mitunter zeigen sich weiße Flecken (“mottled teeth”).
 Harn:
 * Kreatinin
 * Fluoridausscheidung quantitativ
-Für die Fluoridbestimmung ist nur eine Harnprobe geeignet, deren Kreatininkonzentration 0,5 g/l beträgt.
 **d. Beurteilung:**
 Eignung:
-Als noch zulässige Grenzwerte sind anzusehen:
+Als Grenzwerte sind anzusehen:
 Harn:
 Wenn die Harnprobe unmittelbar nach Expositions- bzw. Schichtende abgenommen wurde:
 Fluorid 7 mg/g Kreatinin.
@@ -1021,27 +935,28 @@ Fluorid 4 mg/g Kreatinin.
 Eignung mit vorzeitiger Folgeuntersuchung:
 Bei Überschreiten der zulässigen Grenzwerte für Fluorid im Harn.
 Nichteignung:
-Eine Eignung für mit einer Einwirkung durch Fluor verbundene Tätigkeiten ist im Allgemeinen nicht gegeben bei ausgeprägten:
-Knochenerkrankungen, insbesondere osteosklerotischen Prozessen, sonstigen Störungen des Kalziumstoffwechsels.
+Eine Eignung für mit einer Einwirkung durch Fluor verbundene Tätigkeiten ist im Allgemeinen nicht gegeben bei :
+Knochenerkrankungen, insbesondere osteosklerotischen Prozessen,
+sonstigen Störungen des Kalziumstoffwechsels.
 **e. Zeitabstand:**
 Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
-ein Jahr, bzw. für die Röntgenuntersuchung drei Jahre;
+ein Jahr;
 bei Eignung mit vorzeitiger Folgeuntersuchung:
-sechs Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand erforderlich ist.
-Bei der vorzeitigen Folgeuntersuchung ist neben der Anamnese, der Arbeitsanamnese und der allgemeinen ärztlichen Untersuchung nur jener Untersuchungsbefund zu erheben, der die vorzeitige Folgeuntersuchung begründet hat.
+sechs Monate.
 **13. Einwirkung durch ROHPARAFFIN, TEER, TEERÖLE, ANTHRACEN, PECH oder RUSS (mit hohem Anteil an polyzyklischen aromatischen Kohlenwasserstoffen)**
 **a. Allgemeine Anamnese, Beschwerden:**
-Besonders zu berücksichtigen sind:
+Es ist besonders zu achten auf:
 chronische und allergische Hauterkrankungen,
 besondere Empfindlichkeit gegenüber Sonnenbestrahlung,
 deutliche Veränderung von Muttermalen,
 Pigmentveränderungen.
 **b. Arbeitsanamnese:**
 Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen Schutzmaßnahmen,
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+technischen und persönlichen Schutzmaßnahmen und deren Verwendung,
+zusätzlichen für die Beurteilung relevanten Belastungen,
 dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
 **c. Befunderhebung:**
 Eingehende Inspektion der unbedeckten Körperstellen mittels Dermatoskop oder Leuchtlupe, insbesondere der Haut-Schleimhautübergänge.
 Besonders ist zu achten auf:
@@ -1058,9 +973,9 @@ Körperstellen vorlag.
 Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
 zwei Jahre;
 bei Eignung mit vorzeitiger Folgeuntersuchung:
-drei Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand erforderlich ist.
+drei Monate.
 **14. Einwirkung durch BENZOL**
-Als hochexponierte Personen gelten insbesondere Arbeitnehmer/innen in Kockereien. Bei Beschäftigten in Tankstellen ist davon auszugehen, dass sie keiner Benzol-Einwirkung die eine Untersuchungspflicht begründet ausgesetzt sind
+Bei Beschäftigten in Tankstellen ist davon auszugehen, dass sie keiner Benzol-Einwirkung, die eine Untersuchungspflicht begründet, ausgesetzt sind.
 **a. Allgemeine Anamnese, Beschwerden:**
 Es ist besonders zu achten auf:
 Haut- und Schleimhautreizungen,
@@ -1071,204 +986,172 @@ Auftreten von flächenhaften Haut- und Schleimhautblutungen bei geringfügigen T
 und auf Einnahme von Medikamenten, die Knochenmarksdepressionen verursachen können.
 **b. Arbeitsanamnese:**
 Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen Schutzmaßnahmen (insbesondere bei Hautkontakt),
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+technischen und persönlichen Schutzmaßnahmen und deren Verwendung,
+zusätzlichen für die Beurteilung relevanten Belastungen,
 dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
 **c. Befunderhebung:**
 Allgemeine ärztliche Untersuchung.
 Blut:
-Die Blutuntersuchung ist bei der Erstuntersuchung und einmal jährlich bzw. bei hochexponierten Personen alle sechs Monate durchzuführen.
+Die Blutuntersuchung ist bei der Erstuntersuchung und einmal jährlich bzw. bei Arbeiten in Kokereien alle sechs Monate durchzuführen.
 * Blutstatus (Hämoglobin, Leukozyten, Erythrozyten, Thrombozyten, Differentialblutbild, MCV)
 Harn:
-Die Harnprobe ist nach Ablauf einer Arbeitswoche, am Ende des Arbeitstages abzunehmen (der Zeitpunkt der Abnahme der Harnprobe ist anzugeben).
+Die Harnprobe ist nach Ablauf einer Arbeitswoche/am Ende des Arbeitstages/am Schichtende abzunehmen (der Zeitpunkt der Abnahme der Harnprobe ist anzugeben).
 * spezifisches Gewicht
 * t,t-Muconsäure
-Für die t,t-Muconsäurebestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 mg/ml beträgt.
+Für die t,t-Muconsäurebestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht ≥ 1010 mg/ml beträgt.
 **d. Beurteilung:**
 Eignung:
-Als noch zulässige Grenzwerte sind anzusehen:
+Als Grenzwerte sind anzusehen:
 | Blut: |
 | Hämoglobin: | 10 g/dl für Frauen |
 | 12 g/dl für Männer |
 | MCV: | 79-97 fl |
-| Erythrozyten: | 3,2 Millionen/mm3 für Frauen |
-| 3,8 Millionen/mm3 für Männer |
-| Leukozyten: | unterer Grenzwert: 4.000 (davon 2 000 Granulozyten |
-| bzw. 3.700 bei nicht pathologischem |
+| Erythrozyten: | 3,2 Millionen/µl für Frauen |
+| 3,8 Millionen/µl für Männer |
+| Leukozyten: | unterer Grenzwert: 4.000/µl (davon 2.000 Granulozyten |
+| bzw. 3.700/µl bei nicht pathologischem |
 | Differentialblutbild, |
-| oberer Grenzwert: 13.000 |
-| Thrombozyten: | 150.000 bzw. 130.000 bei nicht pathologischem |
-| Differentialblutbild: | Segmentkernige: | 1.600 – 7.000/ml |
-| Eosinophile: | bis 450/ml |
-| Basophile: | bis 200/ml |
-| Monozyten: | bis 800/ml |
-| Lymphozyten: | 1.000 – 5.500/ml |
+| oberer Grenzwert: 13.000/µl |
+| Thrombozyten: | 150.000 bzw. 130.000/µl bei nicht pathologischem Differentialblutbild |
 Harn:
 t,t-Muconsäure: 1,6 mg/l
 Eignung mit vorzeitiger Folgeuntersuchung:
-Bei Unterschreiten bzw. Überschreiten der zulässigen Grenzwerte im Blut (ausgenommen Differentialblutbild) oder im Harn sowie bei atypischen Morphologien im Blut.
+Bei Unterschreiten bzw. Überschreiten der Grenzwerte im Blut (ausgenommen Differentialblutbild) oder im Harn sowie bei atypischen Morphologien im Blut.
 Nichteignung:
-Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Benzol verbunden sind, ist im Allgemeinen nicht gegeben bei ausgeprägten und anhaltenden:
-Erkrankungen des Blutes,
+Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Benzol verbunden sind, ist im Allgemeinen nicht gegeben bei: Erkrankungen des Blutes,
 Erkrankungen der Blut bildenden Organe.
 **e. Zeitabstand:**
 Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
-drei Monate, für die Blutuntersuchung ein Jahr bzw. sechs Monate für hochexponierte Personen
-wie z. B. Beschäftigte in Kokereien;
+ein Jahr;
+bei Arbeiten in Kokereien: drei Monate, für die Blutuntersuchung sechs Monate;
 bei Eignung mit vorzeitiger Folgeuntersuchung:
-sechs Wochen, für die Blutuntersuchung sechs Monate bzw. drei Monate für
-hochexponierte Personen, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand erforderlich ist. Bei vorzeitiger Nachuntersuchung ist nur jener Untersuchungsbefund zu erheben, der die vorzeitige Folgeuntersuchung begründet hat.
+drei Monate;
+bei Arbeiten in Kokereien: sechs Wochen.
 **15. Einwirkung durch TOLUOL**
 **a. Allgemeine Anamnese, Beschwerden:**
-Es ist besonders zu achten auf
+Es ist besonders zu achten auf:
 Erkrankungen des Blutes und der Blut bildenden Organe,
 chronisch entzündliche Hauterkrankungen,
 ausgeprägte chronische konjunktivale Reizerscheinungen,
 sowie auf Beschwerden im Bereich des zentralen und des peripheren Nervensystems wie:
-Kopfschmerzen,
-Schwindelgefühl,
-leichte Ermüdbarkeit,
-Merkfähigkeitsstörungen,
-Konzentrationsstörungen,
-Farbsehstörungen,
-Herzklopfen,
-Zittern in den Händen,
-Schweißausbrüche,
-Appetitlosigkeit,
-Übelkeit,
-sonstige Magen-Darmbeschwerden,
+Kopfschmerzen, Schwindelgefühl, leichte Ermüdbarkeit,
+Merkfähigkeitsstörungen, Konzentrationsstörungen, Farbsehstörungen,
+Herzklopfen, Zittern in den Händen, Schweißausbrüche,
+Appetitlosigkeit, Übelkeit, sonstige Magen-Darmbeschwerden,
 Alkoholintoleranz.
 **b. Arbeitsanamnese:**
 Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen Schutzmaßnahmen (insbesondere bei Hautkontakt),
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+technischen und persönlichen Schutzmaßnahmen und deren Verwendung,
+zusätzlichen für die Beurteilung relevanten Belastungen,
 dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
 **c. Befunderhebung:**
 Allgemeine ärztliche Untersuchung.
 Blut:
 Die Blutuntersuchung ist bei der Erstuntersuchung und einmal jährlich durchzuführen:
 * Blutstatus (Hämoglobin, Leukozyten, Erythrozyten, Thrombozyten, Differentialblutbild)
 Harn:
-Die Harnprobe ist am Ende eines Arbeitstages abzunehmen (der Zeitpunkt der Abnahme der Harnprobe ist anzugeben).
+Die Harnprobe ist nach Ablauf einer Arbeitswoche/am Ende eines Arbeitstages/am Schichtende abzunehmen (der Zeitpunkt der Abnahme der Harnprobe ist anzugeben).
 * spezifisches Gewicht
 * o-Cresol
-Für die o-Cresolbestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 mg/ml beträgt.
+Für die o-Cresolbestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht ≥ 1010 mg/ml beträgt.
 **d. Beurteilung:**
 Eignung:
-Als noch zulässige Grenzwerte sind anzusehen:
+Als Grenzwerte sind anzusehen:
 | Blut: |
 | Hämoglobin: | 10 g/dl für Frauen |
 | 12 g/dl für Männer |
-| Erythrozyten: | 3,2 Millionen/mm3 für Frauen |
-| 3,8 Millionen/mm3 für Männer |
-| Leukozyten: | unterer Grenzwert: 4.000 (davon 2 000 Granulozyten |
-| bzw. 3.700 bei nicht pathologischem |
-| Differentialblutbild, |
-| oberer Grenzwert: 13.000 |
-| Thrombozyten: | 150.000 bzw. 130.000 bei nicht pathologischem |
-| Differentialblutbild: | Segmentkernige: | 1.600 – 7.000/ml |
-| Eosinophile: | bis 450/ml |
-| Basophile: | bis 200/ml |
-| Monozyten: | bis 800/ml |
-| Lymphozyten: | 1.000 – 5.500/ml |
+| Erythrozyten: | 3,2 Millionen/µl für Frauen |
+| 3,8 Millionen/µl für Männer |
+| Leukozyten: | unterer Grenzwert: 4.000/µl (davon 2.000 Granulozyten bzw. 3.700/µl bei nicht pathologischem Differentialblutbild, |
+| oberer Grenzwert: 13.000/µl |
+| Thrombozyten: | 150.000 bzw. 130.000/µl bei nicht pathologischem Differentialblutbild |
 Harn:
 o-Cresol: 0,8 mg/l
 Bei wiederholt erhöhten o-Cresolwerten ist zusätzlich Toluol im Blut am Ende eines Arbeitstages zu bestimmen (der Zeitpunkt der Untersuchung ist anzugeben).
 Grenzwert:
-Toluol: 25 µg/100 ml Blut
+Toluol: 250 µg/l Blut
 Eignung mit vorzeitiger Folgeuntersuchung:
-Bei Unterschreiten bzw. Überschreiten der zulässigen Grenzwerte im Blut (ausgenommen Differentialblutbild) oder im Harn sowie bei atypischen Morphologien im Blut.
+Bei Unterschreiten bzw. Überschreiten der Grenzwerte im Blut (ausgenommen Differentialblutbild) oder im Harn sowie bei atypischen Morphologien im Blut.
 Nichteignung:
-Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Toluol verbunden sind, ist im Allgemeinen nicht gegeben bei ausgeprägten:
+Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Toluol verbunden sind, ist im Allgemeinen nicht gegeben bei :
 Erkrankungen des Blutes und der Blut bildenden Organe, erheblichen Störungen im Bereich des zentralen und peripheren Nervensystems.
 **e. Zeitabstand:**
 Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
-sechs Monate, bzw. für die Blutuntersuchung ein Jahr;
+ein Jahr;
 bei Eignung mit vorzeitiger Folgeuntersuchung:
-drei Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand erforderlich ist.
-Bei vorzeitiger Nachuntersuchung ist nur jener Untersuchungsbefund zu erheben, der die vorzeitige Folgeuntersuchung begründet hat.
+drei Monate.
 **16. Einwirkung durch XYLOLE**
 **a. Allgemeine Anamnese, Beschwerden:**
-Es ist besonders zu achten auf
+Es ist besonders zu achten auf:
 chronisch entzündliche Hauterkrankungen,
 ausgeprägte chronische konjunktivale Reizerscheinungen,
 sowie auf Beschwerden im Bereich des zentralen und des peripheren Nervensystems wie:
-Kopfschmerzen,
-Schwindelgefühl,
-leichte Ermüdbarkeit,
-Merkfähigkeitsstörungen,
-Konzentrationsstörungen,
-Farbsehstörungen,
-Herzklopfen,
-Zittern in den Händen,
-Schweißausbrüche,
-Appetitlosigkeit,
-Übelkeit,
-sonstige Magen-Darmbeschwerden,
+Kopfschmerzen, Schwindelgefühl, leichte Ermüdbarkeit,
+Merkfähigkeitsstörungen, Konzentrationsstörungen, Farbsehstörungen,
+Herzklopfen, Zittern in den Händen, Schweißausbrüche,
+Appetitlosigkeit, Übelkeit, sonstige Magen-Darmbeschwerden,
 Alkoholintoleranz.
 **b. Arbeitsanamnese:**
 Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen Schutzmaßnahmen (insbesondere bei Hautkontakt),
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+technischen und persönlichen Schutzmaßnahmen und deren Verwendung,
+zusätzlichen für die Beurteilung relevanten Belastungen,
 dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
 **c. Befunderhebung:**
 Allgemeine ärztliche Untersuchung.
 Harn:
-Die Harnprobe ist am Ende eines Arbeitstages abzunehmen (der Zeitpunkt der Abnahme der Harnprobe ist anzugeben).
+Die Harnprobe ist nach Ablauf einer Arbeitswoche/am Ende eines Arbeitstages/am Schichtende abzunehmen (der Zeitpunkt der Abnahme der Harnprobe ist anzugeben).
 * Spezifisches Gewicht
 * Methylhippursäure
-Für die Methylhippursäurebestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 mg/ml beträgt.
+Für die Methylhippursäurebestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht ≥1010 mg/ml beträgt.
 **d. Beurteilung:**
 Eignung:
-Als noch zulässiger Grenzwert ist anzusehen:
+Als Grenzwert ist anzusehen:
 Harn:
 Methylhippursäure: 1,5 g/l
 Bei wiederholten Überschreitungen des Grenzwertes im Harn ist zusätzlich Xylol im Blut am Ende eines Arbeitstages zu bestimmen (der Zeitpunkt der Untersuchung ist anzugeben).
 Grenzwert:
-Xylol: 100 µg/100 ml Blut
+Xylol: 1000 µg/l Blut (= 1 mg/l Blut)
 Eignung mit vorzeitiger Folgeuntersuchung:
-Bei Überschreiten der zulässigen Grenzwerte im Blut oder im Harn.
+Bei Überschreiten der Grenzwerte im Blut oder im Harn.
 Nichteignung:
 Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Xylole verbunden sind, ist im Allgemeinen nicht gegeben bei:
 erheblichen Störungen im Bereich des zentralen und peripheren Nervensystems.
 **e. Zeitabstand:**
 Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
-sechs Monate;
+ein Jahr;
 bei Eignung mit vorzeitiger Folgeuntersuchung:
-drei Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand erforderlich ist.
+drei Monate.
 **17. Einwirkung durch TRICHLORMETHAN (Chloroform), TRICHLORETHEN (Trichlorethylen), TETRACHLORMETHAN (Tetrachlorkohlenstoff), TETRACHLORETHAN, TETRACHLORETHEN (Perchlorethylen) oder CHLORBENZOL**
-**17.1. Einwirkung durch TRICHLORETHEN oder TETRACHLORETHEN**
-(Tri- oder Perchlorethylen):
 Bei Beschäftigten in Chemisch-Reinigungen ist davon auszugehen, dass sie keiner Per-Einwirkung, die eine Untersuchungspflicht begründet, ausgesetzt sind.
 **a. Allgemeine Anamnese, Beschwerden:**
-Es ist besonders zu achten auf Beschwerden im Bereich des zentralen, peripheren und vegetativen Nervensystems, wie:
-Kopfschmerzen,
-Schwindel,
-Konzentrationsschwäche,
-Vergesslichkeit,
+Es ist besonders zu achten auf:
+Beschwerden im Bereich des zentralen, peripheren und vegetativen Nervensystems, wie:
+Kopfschmerzen, Schwindel,
+Konzentrationsschwäche, Vergesslichkeit,
 Sensibilitätsstörungen,
 Geruchs- und Geschmacksstörungen,
 Seh- und Hörstörungen,
-Beklemmungen,
-Klagen über Herzunruhe,
+Beklemmungen, Klagen über Herzunruhe,
 psycho-vegetative Übererregbarkeit.
-Weitere Zeichen einer erhöhten Einwirkung durch
-Halogenkohlenwasserstoffe können sein:
-Appetitlosigkeit,
-Gewichtsabnahme,
+Weitere Zeichen einer erhöhten Einwirkung durch Halogenkohlenwasserstoffe können sein:
+Appetitlosigkeit, Übelkeit, Erbrechen,
 sonstige Magen-Darmstörungen,
-Brechreiz, Erbrechen,
+ungewollte Gewichtsabnahme,
 Alkoholintoleranz.
 Es ist nach Hautveränderungen zu fragen.
 **b. Arbeitsanamnese:**
 Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen Schutzmaßnahmen (insbesondere bei Hautkontakt),
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+technischen und persönlichen Schutzmaßnahmen und deren Verwendung,
+zusätzlichen für die Beurteilung relevanten Belastungen,
 dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
 **c. Befunderhebung:**
 Allgemeine ärztliche Untersuchung.
 Neurologischer Status:
@@ -1277,107 +1160,53 @@ Motorik,
 Sensibilität,
 Verhalten der Sehnenreflexe.
 Bei Arbeiten mit Trichlorethen (Trichlorethylen) ist auf Zeichen einer “Tri-Sucht” besonders zu achten.
-Harn:
-Die Harnprobe ist nach Ablauf einer Arbeitswoche, am Ende des Arbeitstages abzunehmen (der Zeitpunkt der Abnahme der Harnprobe ist anzugeben).
-* Gesamtprotein (z. B. mittels Harnstreifen)
-* Spezifisches Gewicht
-* quantitative Trichloressigsäurebestimmung
-Für die Trichloressigsäurebestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 mg/ml beträgt.
-**d. Beurteilung:**
-Eignung:
-Als noch zulässige Grenzwerte sind anzusehen:
-Harn:
-Trichloressigsäure:
-| bei Tri-Exposition: | 80 mg/l |
-| bei Per-Exposition: | 40 mg/l |
-Eignung mit vorzeitiger Folgeuntersuchung:
-Bei Überschreiten der zulässigen Grenzwerte für Trichloressigsäure im Harn, Eignung mit vorzeitiger Folgeuntersuchung mit Bestimmung der Serumtransaminasen SGOT, SGPT sowie GGT.
-Nichteignung:
-Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Tri- oder Perchloräthylen verbunden sind, ist im Allgemeinen nicht gegeben bei ausgeprägten:
-Erkrankungen des peripheren und zentralen Nervensystems,
-vegetativen Störungen,
-chronischen Leberschäden,
-Nierenschäden.
-**e. Zeitabstand:**
-Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
-sechs Monate;
-bei Eignung mit vorzeitiger Folgeuntersuchung:
-drei Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand erforderlich ist.
-Bei vorzeitiger Nachuntersuchung ist nur jener Untersuchungsbefund zu erheben, der die vorzeitige Folgeuntersuchung begründet hat.
-**17.2. Einwirkung durch TRICHLORMETHAN (Chloroform), TETRACHLORMETHAN**
-(Tetrachlorkohlenstoff), TETRACHLORETHAN oder CHLORBENZOL:
-**a. Allgemeine Anamnese, Beschwerden:**
-Es ist besonders zu achten auf Beschwerden im Bereich des zentralen, peripheren und vegetativen Nervensystems, wie:
-Kopfschmerzen,
-Schwindel,
-Konzentrationsschwäche,
-Vergesslichkeit,
-Sensibilitätsstörungen,
-Geruchs- und Geschmacksstörungen,
-Seh- und Hörstörungen,
-Beklemmungen,
-Klagen über Herzunruhe,
-psycho-vegetative Übererregbarkeit.
-Weitere Zeichen einer erhöhten Einwirkung durch Halogenkohlenwasserstoffe können sein:
-Appetitlosigkeit,
-Gewichtsabnahme,
-sonstige Magen-Darmstörungen,
-Brechreiz, Erbrechen,
-Alkoholintoleranz.
-Es ist nach Hautveränderungen zu fragen.
-**b. Arbeitsanamnese:**
-Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen Schutzmaßnahmen (insbesondere bei Hautkontakt),
-dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
-**c. Befunderhebung:**
-Allgemeine ärztliche Untersuchung.
-Neurologischer Status:
-Zu berücksichtigen sind:
-Motorik,
-Sensibilität,
-Verhalten der Sehnenreflexe.
 Blut:
 * Bestimmung der Serum-Transaminasen SGOT, SGPT sowie GGT
 Harn:
 * Gesamtprotein (z. B. mittels Harnstreifen)
 * immunologischer Teststreifen auf Mikroalbumin (Normbereich: bis 20 mg/l)
+* quantitative Trichloressigsäure-Bestimmung (bei Per-Exposition)
 **d. Beurteilung:**
 Eignung:
-Als noch zulässige Grenzwerte sind anzusehen:
+Als Grenzwerte sind anzusehen:
 Blut:
-Leberfunktionsprüfung: SGOT (AST) 60 U/I + SGPT (ALT) 60 U/I +GGT 100 U/I
+Leberfunktionsprüfung: SGOT bis 50 U/I für Männer; bis 35 U/I für Frauen;
+SGPT bis 50 U/I für Männer;
+bis 35 U/I für Frauen;
+GGT bis 66 U/I für Männer;
+bis 39 U/l für Frauen.
+Harn:
+Trichloressigsäure bei Per-Exposition: 40 mg/l
 Eignung mit vorzeitiger Folgeuntersuchung:
-Bei Überschreiten der zulässigen Grenzwerte im Blut.
+Bei Überschreiten von mindestens zwei der Grenzwerte im Blut;
+Bei Überschreitung des Grenzwertes für Trichloressigsäure im Harn; nur bei Per-Exposition.
 Nichteignung:
-Eine Eignung für Tätigkeiten unter Einwirkung von Tetrachlorkohlenstoff, Tetrachlorethan und Chlorbenzolen ist im Allgemeinen nicht gegeben bei ausgeprägten:
+Eine Eignung für Tätigkeiten unter Einwirkung von Trichlorethylen, Perchlorethylen, Chloroform, Tetrachlorkohlenstoff, Tetrachlorethan und Chlorbenzol ist im Allgemeinen nicht gegeben bei
 Erkrankungen des peripheren und zentralen Nervensystems,
-chronischen Lebererkrankungen,
-Nierenschäden.
+chronischen Leberschäden,
+Nierenerkrankungen.
 **e. Zeitabstand:**
 Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
-sechs Monate;
+ein Jahr;
 bei Eignung mit vorzeitiger Folgeuntersuchung:
-drei Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand erforderlich ist.
+drei Monate.
 **18. Einwirkung durch KOHLENSTOFFDISULFID (Schwefelkohlenstoff)**
 **a. Allgemeine Anamnese, Beschwerden:**
-Es ist besonders zu achten auf Beschwerden wie:
-Sehstörungen,
+Es ist besonders zu achten auf:
 Appetitlosigkeit,
 stärkere Gewichtsveränderungen,
 Schlaflosigkeit,
-Gedächtnisschwäche,
-Gereiztheit,
-Konzentrationsstörungen,
-Stimmungslabilität,
+Gedächtnisschwäche, Konzentrationsstörungen,
+Gereiztheit, Stimmungslabilität,
+Sehstörungen,
 sowie auf Symptome, die auf koronare oder periphere Gefäßveränderungen hinweisen.
 **b. Arbeitsanamnese:**
 Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen Schutzmaßnahmen (insbesondere bei Hautkontakt),
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+technischen und persönlichen Schutzmaßnahmen und deren Verwendung,
+zusätzlichen für die Beurteilung relevanten Belastungen,
 dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
 **c. Befunderhebung:**
 Allgemeine ärztliche Untersuchung.
 Neurologischer Status:
@@ -1391,37 +1220,35 @@ Parkinson-Symptome.
 Ophthalmologische Untersuchung:
 Zu berücksichtigen sind Störungen im Farb- und Tiefensehen (wie z. B. Lanthony D 15-d-Test unter standardisierten Bedingungen).
 Ergometrie:
-Die Ergometrie ist bei der Erstuntersuchung und einmal jährlich durchzuführen.
-Zur Bestimmung der Leistungsfähigkeit des cardio-pulmonalen Systems sowie zur Erkennung Koronarkranker bzw. der Entwicklung einer koronaren Herzkrankheit ist die symptomlimitierte Ergometrie nach den Richtlinien der Österreichischen Arbeitsgemeinschaft für Ergometrie durchzuführen. Für die Belastungsprüfung ist das Fahrradergometer heranzuziehen.
-Zur Beurteilung der Messwerte sind die in den Richtlinien der Österreichischen Arbeitsgemeinschaft für Ergometrie angeführten Normwerte heranzuziehen.
-Auf die Kontraindikationen für die Ergometrie und die Kriterien für den Abbruch der Belastung ist besonders zu achten. Wegen der zirkadianen Schwankungen der Leistungsfähigkeit ist die Ergometrie am Vormittag durchzuführen. Die Uhrzeit ist auf dem Untersuchungsformular festzuhalten.
-Das Erreichen der Normwerte darf nicht dazu führen, dass routinemäßig die Belastung bei Erreichen dieses Wertes abgebrochen wird, da nur eine symptomlimitierte Ergometrie zum Ausschluss von Koronarkranken geeignet ist; aus dem Erreichen kann daher nicht automatisch die Eignung für Schwefelkohlenstoff resultieren.
+Die Ergometrie ist bei der Erstuntersuchung und bei den Folgeuntersuchungen durchzuführen.
+Zur Bestimmung der Leistungsfähigkeit des cardio-pulmonalen Systems sowie zur Erkennung Koronarkranker ist die symptomlimitierte Ergometrie nach den „Praxisleitlinien Ergometrie“ der Österreichischen Kardiologischen Gesellschaft durchzuführen.
+Weitere Bestimmungen zur Durchführung der Ergometrie sind im Teil I/3 geregelt.
 Harn:
+Die Harnprobe ist nach Ablauf einer Arbeitswoche/am Ende des Arbeitstages/am Schichtende abzunehmen (der Zeitpunkt der Abnahme der Harnprobe ist anzugeben).
 * Gesamtprotein (z. B. mittels Harnstreifen)
 * Kreatinin
 * 2-Thioxothiazolidin-4-carbonsäure (TTCA)
-Für die TTCA-Bestimmung ist nur eine Harnprobe geeignet, deren Kreatininkonzentration 0,5 g/l beträgt.
 **d. Beurteilung:**
 Eignung:
-Als zulässiger Grenzwert ist anzusehen:
+Als Grenzwert ist anzusehen:
 Harn:
-| TTCA im Harn: | 5 mg/g Kreatinin |
+| TTCA | 2 mg/g Kreatinin |
 Eignung mit vorzeitiger Folgeuntersuchung:
-Wenn bei der Ergometrie eine Leistung von weniger als 70% des Normwertes vorliegt oder bei Überschreiten des zulässigen Grenzwertes für TTCA im Harn.
+Bei Vorliegen einer Leistung von weniger als 70% des Normwertes bei der Ergometrie.
+Bei Überschreiten des Grenzwertes für TTCA im Harn.
 Nichteignung:
-Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Kohlenstoffdisulfid (Schwefelkohlenstoff) verbunden sind, ist im Allgemeinen nicht gegeben bei ausgeprägten:
-Erkrankungen des peripheren und zentralen Nervensystems, insbesondere mit Polyneuritischen
+Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Kohlenstoffdisulfid (Schwefelkohlenstoff) verbunden sind, ist im Allgemeinen nicht gegeben bei ausgeprägter/n:
+Erkrankungen des peripheren und zentralen Nervensystems, insbesondere mit polyneuritischen
 Erscheinungen,
 nachgewiesener Coronarsklerose,
 Herzrhythmusstörungen,
 therapieresistenter Hypertonie,
-Nierenleiden mit erheblich gestörter Nierenfunktion.
+Nierenerkrankungen mit erheblich eingeschränkter Nierenfunktion.
 **e. Zeitabstand:**
 Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung
-sechs Monate, bzw. für die Ergometrie ein Jahr;
+ein Jahr;
 bei Eignung mit vorzeitiger Folgeuntersuchung:
-drei Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand erforderlich ist.
-Bei der vorzeitigen Folgeuntersuchung ist neben der Anamnese, der Arbeitsanamnese und der allgemeinen ärztlichen Untersuchung nur jener Untersuchungsbefund zu erheben, der die vorzeitige Folgeuntersuchung begründet hat.
+drei Monate.
 **19. Einwirkung durch DIMETHYLFORMAMID**
 **a. Allgemeine Anamnese, Beschwerden:**
 Es ist besonders zu achten auf:
@@ -1429,91 +1256,92 @@ Magen-Darmbeschwerden,
 Erkrankungen der Leber.
 **b. Arbeitsanamnese:**
 Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen Schutzmaßnahmen (insbesondere bei Hautkontakt),
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+technischen und persönlichen Schutzmaßnahmen und deren Verwendung,
+zusätzlichen für die Beurteilung relevanten Belastungen,
 dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
 **c. Befunderhebung:**
 Allgemeine ärztliche Untersuchung.
 Blut:
 * Bestimmung der Serum-Transaminasen SGOT, SGPT sowie GGT
 **d. Beurteilung:**
 Eignung:
-Als noch zulässige Grenzwerte sind anzusehen:
+Als Grenzwerte sind anzusehen:
 Blut:
-Leberfunktionsprüfung: SGOT (AST) 60 U/I + SGPT (ALT) 60 U/I + GGT 100 U/I
+Leberfunktionsprüfung:
+SGOT bis 50 U/I für Männer;
+bis 35 U/I für Frauen;
+SGPT bis 50 U/I für Männer;
+bis 35 U/I für Frauen;
+GGT bis 66 U/I für Männer;
+bis 39 U/l für Frauen.
 Eignung mit vorzeitiger Folgeuntersuchung:
-Bei Überschreiten der zulässigen Grenzwerte im Blut.
+Bei Überschreiten von mindestens zwei der Grenzwerte im Blut.
 Nichteignung:
 Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Dimethylformamid verbunden sind, ist im Allgemeinen nicht gegeben bei:
-schweren chronischen Lebererkrankungen.
+chronischen Lebererkrankungen.
 **e. Zeitabstand:**
 Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
-sechs Monate;
+ein Jahr;
 bei Eignung mit vorzeitiger Folgeuntersuchung:
-drei Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand erforderlich ist.
+drei Monate.
 **20. Einwirkung durch ETHYLENGLYKOLDINITRAT (Nitroglykol) oder GLYZERINTRINITRAT (Nitroglyzerin)**
 **a. Allgemeine Anamnese, Beschwerden:**
-Es ist besonders zu achten auf Beschwerden wie:
-Kopfschmerzen,
-Schwindel,
-Brechreiz,
-Appetitlosigkeit,
+Es ist besonders zu achten auf:
+Kopfschmerzen, Schwindel,
+Brechreiz, Appetitlosigkeit,
 erhöhte Erregbarkeit,
 Schlafstörungen,
-Schmerzzustände in der Herzgegend.
+Herz-Kreislauf-Beschwerden und Erkrankungen.
 Gezielt zu fragen ist nach verstärkten Beschwerden dieser Art bei Arbeitsaufnahme nach Arbeitsunterbrechungen, z. B. nach Wochenenden, die für eine chronische Nitroglykol- oder Nitroglyzerineinwirkung charakteristisch sind.
 **b. Arbeitsanamnese:**
 Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen Schutzmaßnahmen (insbesondere bei Hautkontakt),
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+technischen und persönlichen Schutzmaßnahmen und deren Verwendung,
+zusätzlichen für die Beurteilung relevanten Belastungen,
 dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
 **c. Befunderhebung:**
 Allgemeine ärztliche Untersuchung:
 Dabei ist die Herz-Kreislauf-Funktion besonders zu berücksichtigen.
 Ergometrie:
-Zur Bestimmung der Leistungsfähigkeit des cardio-pulmonalen Systems sowie zur Erkennung Koronarkranker bzw. der Entwicklung einer koronaren Herzkrankheit ist die symptomlimitierte Ergometrie nach den Richtlinien der Österreichischen Arbeitsgemeinschaft für Ergometrie durchzuführen. Für die Belastungsprüfung ist das Fahrradergometer heranzuziehen.
-Zur Beurteilung der Messwerte sind die in den Richtlinien der Österreichischen Arbeitsgemeinschaft für Ergometrie angeführten Normwerte heranzuziehen.
-Auf die Kontraindikationen für die Ergometrie und die Kriterien für den Abbruch der Belastung ist besonders zu achten. Wegen der zirkadianen Schwankungen der Leistungsfähigkeit ist die Ergometrie am Vormittag durchzuführen. Die Uhrzeit ist auf dem Untersuchungsformular festzuhalten.
-Das Erreichen der Normwerte darf nicht dazu führen, dass routinemäßig die Belastung bei Erreichen dieses Wertes abgebrochen wird, da nur eine symptomlimitierte Ergometrie zum Ausschluss von Koronarkranken geeignet ist; aus dem Erreichen kann daher nicht automatisch die Eignung für Nitroglykol oder Nitroglyzerin resultieren.
+Die Ergometrie ist bei der Erstuntersuchung und einmal jährlich durchzuführen.
+Zur Bestimmung der Leistungsfähigkeit des cardio-pulmonalen Systems sowie zur Erkennung Koronarkranker ist die symptomlimitierte Ergometrie nach den „Praxisleitlinien Ergometrie“ der Österreichischen Kardiologischen Gesellschaft durchzuführen.
+Weitere Bestimmungen zur Durchführung der Ergometrie sind im Teil I/3 geregelt.
 **d. Beurteilung:**
 Eignung mit vorzeitiger Folgeuntersuchung:
-Wenn bei der Ergometrie eine Leistung von weniger als 70% des Normwertes vorliegt.
+Bei Vorliegen einer Leistung von weniger als 80% des Normwertes bei der Ergometrie.
 Auf das Verhalten des systolischen und diastolischen Blutdruckwerts sowie der Blutdruckamplitude ( 30 mmHg) ist bei den Folgeuntersuchungen besonders zu achten. Ein Absinken des systolischen Blutdrucks und später auch des diastolischen ist für die Anfangsphase einer chronischen Vergiftung typisch. Im weiteren Verlauf kann der diastolische Druck ansteigen und die Blutdruckamplitude wird kleiner.
 Nichteignung:
-Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Nitroglykol oder Nitroglyzerin verbunden sind, ist im Allgemeinen nicht gegeben bei ausgeprägten:
-Herz-Kreislauferkrankungen sowie bei
-therapieresistenter Hypertonie oder Hypotonie.
+Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Nitroglykol oder Nitroglyzerin verbunden sind, ist im Allgemeinen nicht gegeben bei :
+Therapieresistenter Hypertonie oder Hypotonie,
+dauerhafter Einschränkung der cardialen Leistungsfähigkeit.
 **e. Zeitabstand:**
 Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
 ein Jahr;
 bei Eignung mit vorzeitiger Folgeuntersuchung:
 drei Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand erforderlich ist.
-**21. Einwirkung durch AROMATISCHE NITRO- und AMINOVERBINDUNGEN**
-**a. Allgemeine Anamnese, Beschwerden:**
+**21. Einwirkung durch AROMATISCHE NITRO- oder AMINOVERBINDUNGEN**
+**a. Allgemeine Anamnese, Beschwerden**
 Es ist besonders zu achten auf:
-Appetitlosigkeit,
-Magenstörungen,
-Schwindel,
-Schwächegefühl,
+Appetitlosigkeit, sonstige Magen-Darmbeschwerden,
 Schweißausbrüche,
 Unruhe,
 Kopfschmerzen,
-Herzbeklemmung,
-Herzjagen,
+Beschwerden des Herz-Kreislauf-Systems,
 Kurzatmigkeit,
 Haut- und Schleimhautreizungen,
-allergischen Dermatosen, Ekzeme und Asthma bronchiale.
+allergische Dermatosen, Ekzeme und Asthma bronchiale.
 Bei Arbeiten mit Aminoverbindungen ist zusätzlich zu achten auf:
 Miktionsstörungen bzw. -beschwerden.
 **b. Arbeitsanamnese:**
 Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen Schutzmaßnahmen (insbesondere bei Hautkontakt),
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+technischen und persönlichen Schutzmaßnahmen und deren Verwendung,
+zusätzlichen für die Beurteilung relevanten Belastungen,
 dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
-Bei Erhebung der Arbeitsvorgeschichte ist zu berücksichtigen, dass in “Nitrolacken” keine Nitroverbindungen, jedoch Toluol und Xylole enthalten sind.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
 **c. Befunderhebung:**
 Allgemeine ärztliche Untersuchung:
 Es ist besonders zu achten auf Zeichen einer Zyanose (Methämoglobinbildung) an Nägeln, Ohren und Nasenspitze.
@@ -1523,44 +1351,42 @@ Blut:
 * Bestimmung der Serumtransaminasen SGOT, SGPT sowie GGT
 Harn:
 * Gesamtprotein (z. B. mittels Harnstreifen)
-Bei Arbeiten mit aromatischen Nitroverbindungen zusätzlich:
-* Webster Probe
 Bei Arbeiten mit krebserzeugenden aromatischen Aminoverbindungen:
 * einmal jährlich zytologische Harnuntersuchung (Färbung nach Papanicolaou)
 **d. Beurteilung:**
 Eignung:
-Als noch zulässige Grenzwerte sind anzusehen:
+Als Grenzwerte sind anzusehen:
 | Blut: |
 | Hämoglobin: | 10 g/dl für Frauen |
 | 12 g/dl für Männer |
 | MCV: | 79-97fl |
-| Erythrozyten: | 3,2 Millionen/mm3 für Frauen |
-| 3,8 Millionen/mm3 für Männer |
-| Leukozyten: | unterer Grenzwert: 4.000 (davon 2 000 Granulozyten |
-| bzw. 3.700 bei nicht pathologischem |
+| Erythrozyten: | 3,2 Millionen/µl für Frauen |
+| 3,8 Millionen/µl für Männer |
+| Leukozyten: | unterer Grenzwert: 4.000/µl (davon 2.000 Granulozyten |
+| bzw. 3.700/µl bei nicht pathologischem |
 | Differentialblutbild, |
-| oberer Grenzwert: 13.000 |
-| Thrombozyten: | 150.000 bzw. 130.000 bei nicht pathologischem |
-| Differentialblutbild: | Segmentkernige: | 1.600 – 7.000/ml |
-| Eosinophile: | bis 450/ml |
-| Basophile: | bis 200/ml |
-| Monozyten: | bis 800/ml |
-| Lymphozyten: | 1.000 – 5.500/ml |
-| Leberfunktionsprüfung | SGOT (AST) 60 U/I + SGPT (ALT) 60 U/I + GGT 100 U/I |
+| oberer Grenzwert: 13.000/µl |
+| Thrombozyten: | 150.000 bzw. 130.000/µl bei nicht pathologischem Differentialblutbild |
+Leberfunktionsprüfung:
+SGOT bis 50 U/I für Männer;
+bis 35 U/I für Frauen;
+SGPT bis 50 U/I für Männer;
+bis 35 U/I für Frauen;
+GGT bis 66 U/I für Männer;
+bis 39 U/l für Frauen.
 Eignung mit vorzeitiger Folgeuntersuchung:
-Bei Unterschreiten bzw. Überschreiten der zulässigen Grenzwerte im Blut (ausgenommen Differentialblutbild), bei positiver Webster Probe oder bei positivem Ergebnis der zytologischen Harnuntersuchung PAP III-IV.
+Bei Unterschreiten bzw. Überschreiten der Grenzwerte im Blut (ausgenommen Differentialblutbild), bei Überschreiten von mindestens zwei der Lebergrenzwerte im Blut oder bei positivem Ergebnis der zytologischen Harnuntersuchung PAP III-IV.
 Nichteignung:
-Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch aromatische Nitro- und Aminoverbindungen verbunden sind, ist im Allgemeinen nicht gegeben bei ausgeprägten:
+Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch aromatische Nitro- und Aminoverbindungen verbunden sind, ist im Allgemeinen nicht gegeben bei :
 Erkrankungen des Blutes,
-chronischen Leberschäden,
-Nierenschäden, Hauterkrankungen,
-Erkrankungen der Harnblase und der ableitenden Harnwege.
+chronischen Lebererkrankungen,
+Hauterkrankungen,
+Erkrankungen der Nieren, der Harnblase und der ableitenden Harnwege.
 **e. Zeitabstand:**
 Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
-sechs Monate;
+ein Jahr;
 bei Eignung mit vorzeitiger Folgeuntersuchung:
-drei Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand erforderlich ist.
-Bei vorzeitiger Nachuntersuchung ist nur jener Untersuchungsbefund zu erheben, der die vorzeitige Folgeuntersuchung begründet hat.
+drei Monate
 **22. Einwirkung durch PHOSPHORSÄUREESTER**
 **a. Allgemeine Anamnese, Beschwerden:**
 Es ist besonders zu achten auf:
@@ -1569,10 +1395,11 @@ Appetitlosigkeit,
 Übelkeit.
 **b. Arbeitsanamnese:**
 Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen Schutzmaßnahmen (insbesondere bei Hautkontakt),
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+technischen und persönlichen Schutzmaßnahmen und deren Verwendung,
+zusätzlichen für die Beurteilung relevanten Belastungen,
 dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
 **c. Befunderhebung:**
 Allgemeine ärztliche Untersuchung.
 Neurologischer Status:
@@ -1582,50 +1409,49 @@ Vor Expositionsbeginn:
 * Cholinesterase-Bestimmung im Blut:
 Bestimmung der Aktivität der (Pseudo)Cholinesterase im Serum. Der Bezugswert (= Ausgangswert) ist individuell variabel, ist vor Beginn der Exposition zu bestimmen und entspricht 100%.
 Folgeuntersuchung:
-Die Folgeuntersuchungen sind nach Ablauf einer Arbeitswoche, am Ende eines Arbeitstages durchzuführen (der Zeitpunkt der Untersuchung ist anzugeben).
+Die Folgeuntersuchungen sind nach Ablauf einer Arbeitswoche am Ende eines Arbeitstages durchzuführen (der Zeitpunkt der Untersuchung ist anzugeben).
 * Cholinesterase-Bestimmung im Blut:
 Bestimmung der Aktivität der (Pseudo)Cholinesterase im Serum.
 **d. Beurteilung:**
 Eignung mit vorzeitiger Folgeuntersuchung:
-Bei Unterschreitung von 70% des individuellen Bezugswertes oder bei einem Wert 4.000 U/l.
+Bei Unterschreitung von 80% des individuellen Bezugswertes oder bei einem Wert 4.000 U/l.
 Nichteignung:
-Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Phosphorsäureester verbunden sind, ist im Allgemeinen nicht gegeben bei ausgeprägten:
+Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Phosphorsäureester verbunden sind, ist im Allgemeinen nicht gegeben bei :
 Erkrankungen des zentralen und peripheren Nervensystems, insbesondere bei myasthenischen
 Krankheitsbildern,
-schweren Lebererkrankungen.
+chronischen Lebererkrankungen.
 **e. Zeitabstand:**
 Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
-sechs Monate, oder bei zeitlich begrenzten Saisonarbeiten, die kürzer als sechs Monate dauern, am Ende dieser Tätigkeiten;
+ein Jahr, oder bei zeitlich begrenzten Saisonarbeiten, die kürzer als ein Jahr dauern, am Ende der Saison;
 bei Eignung mit vorzeitiger Folgeuntersuchung:
-drei Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand erforderlich ist.
+drei Monate.
 **23. Einwirkung durch ROHBAUMWOLL-, ROHHANF- oder ROHFLACHSSTAUB**
+Bei der Entstehung einer Byssinose spielen sowohl die direkte pathophysiologische Wirkung von Baumwollbestandteilen als auch Endotoxine und andere Begleitfaktoren eine Rolle. Die mikrobielle Belastung der Baumwolle variiert je nach Herkunftsregion der Baumwolle und Reinigungsgrad. Entsprechend kommt es in der Baumwollverarbeitung zu sehr unterschiedlicher Endotoxinexposition, die mit zunehmender Reinheit der Baumwolle abnimmt.
 **a. Allgemeine Anamnese, Beschwerden:**
-Die Anamnese ist anhand des speziellen standardisierten Fragebogens zu erheben (Muster siehe Teil IV).
+Es ist besonders zu achten auf:
+Beschwerden (Husten, Kurzatmigkeit), Erkrankungen, Operationen oder Verletzungen der Atmungsorgane sowie Restzustände nach solchen, sofern diese die Funktion der Atmungsorgane wesentlich beeinträchtigen.
 **b. Arbeitsanamnese:**
 Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen Schutzmaßnahmen,
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+technischen und persönlichen Schutzmaßnahmen und deren Verwendung,
+zusätzlichen für die Beurteilung relevanten Belastungen,
 dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
 **c. Befunderhebung:**
 Allgemeine ärztliche Untersuchung.
 Lungenfunktion:
 Bestimmung der:
 * Forcierten Vitalkapazität (FVC)
 * 1-Sekundenkapazität (FEV1)
+* FEV1%FVC
+* MEF50 (max. exspir. Flusswert bei 50% der FVC)
 Die Prüfung der Lungenfunktion ist am ersten Tag der Arbeitsaufnahme nach einer Unterbrechung von mindestens 36 Stunden (z. B. Wochenende) nach wenigstens sechsstündiger Staubexposition durchzuführen. Die wiederkehrenden Untersuchungen sind nach Möglichkeit in den Monaten Mai bis Oktober durchzuführen, um Witterungseinflüsse auf die Untersuchungsergebnisse möglichst auszuscheiden.
-Bei der Durchführung der Spirometrie ist vor jeder Untersuchungsserie die Kalibrierung des Geräts vorzunehmen und zu dokumentieren. Zu beachten ist ferner die dem jeweiligen Messsystem entsprechende BTPS-Korrektur. Pro Untersuchung ist die Lungenfunktionsprüfung mindestens dreimal vorzunehmen und der jeweils beste Messwert zu registrieren.
-Die standardisierte Untersuchung erfolgt im Stehen; sollte aus bestimmten Gründen in einer anderen Körperstellung gemessen werden, ist dies und die Gründe dafür am Untersuchungsblatt zu vermerken.
-Die Messkurven sind grafisch zu dokumentieren; die Uhrzeit ist auf dem Untersuchungsformular festzuhalten. Zur Beurteilung der Messwerte sind die vom Arbeitskreis für Standardisierung der Österreichischen Gesellschaft für Lungenerkrankungen und Tuberkulose 1994 herausgegebenen Sollwerte für die Lungenfunktion heranzuziehen.
-Die Österreichischen Sollwerte beruhen auf der statistischen Bearbeitung der Ergebnisse von spirographischen Untersuchungen unter der Leitung von Prim. Doz. Dr. G. FORCHE an Personen im Alter zwischen 16 und 90 Jahren unter Einbeziehung von Geschlecht, Alter, Größe und bei Jugendlichen von Gewicht. Aus den Regressionsgleichungen (siehe Teil IV) können die entsprechenden Sollwerte errechnet werden.
-Röntgenuntersuchung:
-Bei der Erstuntersuchung:
-* p.a.-Aufnahme und seitliche Röntgenaufnahme der Thoraxorgane. Die Beurteilung der Röntgenaufnahme hat entsprechend dem Schema des Untersuchungsvordruckes zu erfolgen. Bei den Untersuchungen ist Großformat mit Hartstrahltechnik erforderlich; Röntgenbilder, die diesen Anforderungen entsprechen und nicht älter als ein Jahr sind, sind zu berücksichtigen.
+Durchführung der Spirometrie: siehe Teil I/2 Allgemeine Bestimmungen zur Durchführung von Untersuchungen.
 **d. Beurteilung:**
 Eignung mit vorzeitiger Folgeuntersuchung:
 Eine Verkürzung des Untersuchungsintervalles ist bei Arbeitnehmer/innen, welche in der Anamnese über Beklemmungen und Kurzatmigkeit klagen, vorwiegend am ersten Tag einer Arbeitsunterbrechung (entspricht Stadium 1 der Klassifikation nach Schilling) oder regelmäßig an allen Arbeitstagen (entspricht Stadium 2 der Klassifikation nach Schilling) oder eine 1-Sekundenkapazität von weniger als 80% des Sollwertes aufweisen, angezeigt.
 Nichteignung:
-Vor einer Nichteignungserklärung ist der Arbeitnehmer/die Arbeitnehmerin auch am Ende der Woche einer Lungenfunktionsprüfung wie angeführt zu unterziehen. Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Rohbaumwoll-, Rohhanf- oder Rohflachsstaub verbunden sind, ist im Allgemeinen nicht gegeben bei:
+Vor einer Nichteignungserklärung ist der untersuchte Arbeitnehmer/die untersuchte Arbeitnehmerin auch am Ende der Woche einer Lungenfunktionsprüfung wie angeführt zu unterziehen. Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Rohbaumwoll-, Rohhanf- oder Rohflachsstaub verbunden sind, ist im Allgemeinen nicht gegeben bei:
 ausgeprägtem Bronchialasthma und chronisch obstruktiver Bronchitis,
 Byssinose Grad 3 (siehe Klassifikation nach Schilling) mit einer Einschränkung der
 1-Sekundenkapazität von weniger als 60% des in Betracht kommenden Sollwertes.
@@ -1639,8 +1465,7 @@ Klassifikation nach Schilling:
 Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
 ein Jahr;
 bei Eignung mit vorzeitiger Folgeuntersuchung:
-sechs Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand erforderlich ist.
-Sofern eine vorzeitige Folgeuntersuchung lediglich auf Grund veränderter Lungenfunktionswerte erfolgt, ist die Lungenfunktionsprüfung durchzuführen, jedoch keine Röntgen-Aufnahme anzufertigen.
+sechs Monate.
 **24. Einwirkung durch ISOCYANATE**
 **a. Allgemeine Anamnese, Beschwerden:**
 Es ist besonders zu achten auf:
@@ -1650,14 +1475,15 @@ Neigung zu Bronchospasmen (anfallsartiger Hustenreiz, anfallsartige Atemnot, Gef
 chronische Bronchitis, chronische Rhinitis, chronische Konjunktivitis.
 **b. Arbeitsanamnese:**
 Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen Schutzmaßnahmen,
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+technischen und persönlichen Schutzmaßnahmen und deren Verwendung,
+zusätzlichen für die Beurteilung relevanten Belastungen,
 dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
 **c. Befunderhebung:**
 Allgemeine ärztliche Untersuchung:
 Es ist besonders zu achten auf:
-Reizerscheinungen im Bereich der Schleimhäute der Augen und oberen Luftwege,
+Reizerscheinungen im Bereich der Schleimhäute der Augen und oberen Atemwege,
 bei Auskultation der Lunge ist besonders zu achten auf:
 verlängertes Exspirium,
 sonstige Anzeichen für Bronchospasmen.
@@ -1665,28 +1491,26 @@ Lungenfunktion:
 Bestimmung der:
 * Forcierten Vitalkapazität (FVC)
 * 1-Sekundenkapazität (FEV1)
-* FEV 1 % FVC
+* FEV1%FVC
 * MEF tief 50 (max. exspir. Flusswert bei 50% der VC)
-Bei der Durchführung der Spirometrie ist vor jeder Untersuchungsserie die Kalibrierung des Geräts vorzunehmen und zu dokumentieren. Zu beachten ist ferner die dem jeweiligen Messsystem entsprechende BTPS-Korrektur. Pro Untersuchung ist die Lungenfunktionsprüfung mindestens dreimal vorzunehmen und der jeweils beste Messwert zu registrieren.
-Die standardisierte Untersuchung erfolgt im Stehen; sollte aus bestimmten Gründen in einer anderen Körperstellung gemessen werden, ist dies und die Gründe dafür am Untersuchungsblatt zu vermerken.
-Die Messkurven sind grafisch zu dokumentieren; die Uhrzeit ist auf dem Untersuchungsformular festzuhalten. Zur Beurteilung der Messwerte sind die vom Arbeitskreis für Standardisierung der Österreichischen Gesellschaft für Lungenerkrankungen und Tuberkulose 1994 herausgegebenen Sollwerte für die Lungenfunktion heranzuziehen.
-Die Österreichischen Sollwerte beruhen auf der statistischen Bearbeitung der Ergebnisse von spirographischen Untersuchungen unter der Leitung von Prim. Doz. Dr. G. FORCHE an Personen im Alter zwischen 16 und 90 Jahren unter Einbeziehung von Geschlecht, Alter, Größe und bei Jugendlichen von Gewicht. Aus den Regressionsgleichungen (siehe Teil IV) können die entsprechenden Sollwerte errechnet werden.
+Durchführung der Spirometrie: siehe Teil I/2 Allgemeine Bestimmungen zur Durchführung von Untersuchungen.
 Bei Exposition gegenüber Diphenylmethan-4,4´-diisocyanat (MDI)
 sind zusätzlich folgende Untersuchungen durchzuführen:
 Harn:
-Die Harnprobe ist am Ende eines Arbeitstages abzunehmen (der Zeitpunkt der Abnahme der Harnprobe ist anzugeben).
+Die Harnprobe ist nach Ablauf einer Arbeitswoche/am Ende eines Arbeitstages/am Schichtende abzunehmen (der Zeitpunkt der Abnahme der Harnprobe ist anzugeben).
 * Kreatinin
 * Bestimmung des 4,4´-Diaminodiphenylmethan (MDA)
 **d. Beurteilung:**
 Eignung:
-Als noch zulässiger Grenzwert ist anzusehen:
+Als Grenzwert ist anzusehen:
 Harn:
 4,4´-Diaminodiphenylmethan: 10 µg/g Kreatinin
 Eignung mit vorzeitiger Folgeuntersuchung:
-Eine wesentliche Beeinträchtigung der Lungenfunktion, die bei der Beurteilung der Eignung zu berücksichtigen ist, liegt jedenfalls vor, wenn nach mehrmaliger Messung der beste gemessene Wert den für den/die Untersuchte/n maßgebenden Sollwert um 20% unterschreitet, bzw. den MEF50-Sollwert um 50% unterschreitet.
-Bei Überschreiten des zulässigen Grenzwertes für 4,4´-Diaminodiphenylmethan im Harn.
+Bei Überschreiten des Grenzwertes für 4,4´-Diaminodiphenylmethan im Harn.
+Bei Vorliegen einer wesentlichen Beeinträchtigung der Lungenfunktion. Diese liegt jedenfalls vor, wenn nach mehrmaliger Messung der beste gemessene Wert den für den/die Untersuchte/n maßgebenden Sollwert um 20% unterschreitet bzw. den MEF50-Sollwert um 50% unterschreitet.
+Eine vorzeitige Folgeuntersuchung ist jedoch nicht erforderlich, wenn im Vergleich zu Vorbefunden der altersabhängige physiologische Abfall der 1-Sekundenkapazität (FEV1) von 40 ml/Jahr nicht überschritten wird oder aus der Beurteilung des Kurvenverlaufes der Forcierten Vitalkapazität (FVC) eine eingeschränkte Mitarbeit des Untersuchten/der Untersuchten ersichtlich ist.
 Nichteignung:
-Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Isocyanate verbunden sind, ist im Allgemeinen nicht gegeben bei ausgeprägten:
+Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Isocyanate verbunden sind, ist im Allgemeinen nicht gegeben bei:
 Erkrankungen der Atemwege mit erheblicher Einschränkung der Atemfunktion,
 Asthma bronchiale,
 sonstigen Erkrankungen mit bronchialer Obstruktion.
@@ -1694,8 +1518,7 @@ sonstigen Erkrankungen mit bronchialer Obstruktion.
 Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
 ein Jahr;
 bei Eignung mit vorzeitiger Folgeuntersuchung:
-sechs Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand erforderlich ist.
-Bei vorzeitiger Nachuntersuchung ist nur jener Untersuchungsbefund zu erheben, der die vorzeitige Folgeuntersuchung begründet hat.
+sechs Monate.
 **25. GASRETTUNGSDIENSTE, GRUBENWEHREN sowie deren ortskundige Führer/innen, Tragen schwerer ATEMSCHUTZGERÄTE (mehr als 5 kg)**
 **a. Allgemeine Anamnese, Beschwerden:**
 Es ist besonders zu achten auf:
@@ -1705,88 +1528,83 @@ Erkrankungen des zentralen und peripheren Nervensystems,
 Bewusstseins- und Gleichgewichtsstörungen,
 Anfallsleiden,
 Klaustrophobie,
-Erkrankungen der Atmungsorgane,
+Erkrankungen und Beschwerden der Atmungsorgane,
 Alkoholabhängigkeit.
 **b. Arbeitsanamnese:**
 Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen Schutzmaßnahmen,
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+technischen und persönlichen Schutzmaßnahmen und deren Verwendung,
+zusätzlichen für die Beurteilung relevanten Belastungen,
 dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
 **c. Befunderhebung:**
 Allgemeine ärztliche Untersuchung:
 Dabei ist die Herz-Kreislauf-Funktion besonders zu berücksichtigen.
-Prüfung des Seh- und Hörvermögens.
+Prüfung des Seh- und Hörvermögens (grobklinisch).
 Ergometrie:
-Zur Bestimmung der Leistungsfähigkeit des cardio-pulmonalen Systems sowie zur Erkennung Koronarkranker bzw. der Entwicklung einer koronaren Herzkrankheit ist die symptomlimitierte Ergometrie nach den Richtlinien der Österreichischen Arbeitsgemeinschaft für Ergometrie durchzuführen. Für die Belastungsprüfung ist das Fahrradergometer heranzuziehen.
-Zur Beurteilung der Messwerte sind die in den Richtlinien der Österreichischen Arbeitsgemeinschaft für Ergometrie angeführten Normwerte heranzuziehen.
-Auf die Kontraindikationen für die Ergometrie und die Kriterien für den Abbruch der Belastung ist besonders zu achten. Wegen der zirkadianen Schwankungen der Normwerte ist die Ergometrie am Vormittag durchzuführen. Die Uhrzeit ist auf dem Untersuchungsformular festzuhalten.
-Das Erreichen der Normwerte darf nicht dazu führen, dass routinemäßig die Belastung abgebrochen wird, da nur eine symptomlimitierte Ergometrie zum Ausschluss von Koronarkranken geeignet ist; aus dem Erreichen kann daher nicht automatisch die Eignung resultieren.
+Die Ergometrie ist bei der Erstuntersuchung und einmal jährlich durchzuführen.
+Zur Bestimmung der Leistungsfähigkeit des cardio-pulmonalen Systems sowie zur Erkennung Koronarkranker ist die symptomlimitierte Ergometrie nach den „Praxisleitlinien Ergometrie“ der Österreichischen Kardiologischen Gesellschaft durchzuführen.
+Weitere Bestimmungen zur Durchführung der Ergometrie sind im Teil I/3 geregelt.
 Lungenfunktion:
 Bestimmung der:
 * Forcierten Vitalkapazität (FVC)
 * 1-Sekundenkapazität (FEV1)
-* FEV 1 % FVC
+* FEV1%FVC
 * MEF50 (max. exspir. Flusswert bei 50% der VC)
-Bei der Durchführung der Spirometrie ist vor jeder Untersuchungsserie die Kalibrierung des Geräts vorzunehmen und zu dokumentieren. Zu beachten ist ferner die dem jeweiligen Messsystem entsprechende BTPS-Korrektur. Pro Untersuchung ist die Lungenfunktionsprüfung mindestens dreimal vorzunehmen und der jeweils beste Messwert zu registrieren.
-Die standardisierte Untersuchung erfolgt im Stehen; sollte aus bestimmten Gründen in einer anderen Körperstellung gemessen werden, ist dies und die Gründe dafür am Untersuchungsblatt zu vermerken.
-Die Messkurven sind grafisch zu dokumentieren; die Uhrzeit ist auf dem Untersuchungsformular festzuhalten. Zur Beurteilung der Messwerte sind die vom Arbeitskreis für Standardisierung der Österreichischen Gesellschaft für Lungenerkrankungen und Tuberkulose 1994 herausgegebenen Sollwerte für die Lungenfunktion heranzuziehen.
-Die Österreichischen Sollwerte beruhen auf der statistischen Bearbeitung der Ergebnisse von spirographischen Untersuchungen unter der Leitung von Prim. Doz. Dr. G. FORCHE an Personen im Alter zwischen 16 und 90 Jahren unter Einbeziehung von Geschlecht, Alter, Größe und bei Jugendlichen von Gewicht. Aus den Regressionsgleichungen (siehe Teil IV) können die entsprechenden Sollwerte errechnet werden.
+Durchführung der Spirometrie: siehe Teil I/2 Allgemeine Bestimmungen zur Durchführung von Untersuchungen.
 **d. Beurteilung:**
 Eignung mit vorzeitiger Folgeuntersuchung:
-Bei Vorliegen einer wesentlichen Beeinträchtigung der Lungenfunktion; diese liegt jedenfalls vor, wenn nach mehrmaliger Messung der beste gemessene Wert den für den/die Untersuchte/n maßgebenden Sollwert um 20% unterschreitet, bzw. den MEF50-Sollwert um 50% unterschreitet.
+Bei Vorliegen einer wesentlichen Beeinträchtigung der Lungenfunktion. Diese liegt vor, wenn nach mehrmaliger Messung der beste gemessene Wert den für den/die Untersuchte/n maßgebenden Sollwert um 20% unterschreitet bzw. den MEF50-Sollwert um 50% unterschreitet.
 Bei einmaliger Unterschreitung von 100% des entsprechenden Normwertes in der Ergometrie bei einer Folgeuntersuchung.
+Eine vorzeitige Folgeuntersuchung ist jedoch nicht erforderlich, wenn im Vergleich zu Vorbefunden der altersabhängige physiologische Abfall der 1-Sekundenkapazität (FEV1) von 40 ml/Jahr nicht überschritten wird oder aus der Beurteilung des Kurvenverlaufes der Forcierten Vitalkapazität (FVC) eine eingeschränkte Mitarbeit des Untersuchten/der Untersuchten ersichtlich ist.
 Nichteignung:
 Eine Eignung für Tätigkeiten im Rahmen des Einsatzes in Gasrettungsdiensten und Grubenwehren bzw. für solche, die durch das Tragen von schweren Atemschutzgeräten als besonders belastend einzustufen sind, ist im Allgemeinen nicht gegeben bei:
 Vorliegen einer absoluten oder relativen Kontraindikation für die Ergometrie,
 Erkrankungen der Atmungsorgane mit hochgradig eingeschränkter Lungenfunktion,
 Unterschreitung von 100% des entsprechenden Normwertes in der Ergometrie bei der
-Eignungsuntersuchung,
-wiederholter Unterschreitung von 100% des entsprechenden Normwertes in der Ergometrie bei
-einer Folgeuntersuchung,
+Eignungsuntersuchung, wiederholter Unterschreitung von 100% des entsprechenden Normwertes in der Ergometrie bei einer Folgeuntersuchung,
 Epilepsie,
 insulinpflichtiger Diabetes,
 hochgradiger Beeinträchtigung des Sehvermögens und des Hörvermögens.
 **e. Zeitabstand:**
 Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
-ein Jahr;
+zwei Jahre;
 bei Eignung mit vorzeitiger Folgeuntersuchung:
-sechs Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand erforderlich ist.
-Bei vorzeitiger Nachuntersuchung ist nur jener Untersuchungsbefund zu erheben, der die vorzeitige Folgeuntersuchung begründet hat.
+sechs Monate.
 **26. Einwirkung durch den Organismus besonders belastende HITZE**
 **a. Allgemeine Anamnese, Beschwerden:**
-Es ist besonders zu fragen nach:
+Es ist besonders zu achten auf:
 Erkrankungen des Herz-Kreislaufsystems.
 **b. Arbeitsanamnese:**
 Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen Schutzmaßnahmen,
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+technischen und persönlichen Schutzmaßnahmen und deren Verwendung,
+zusätzlichen für die Beurteilung relevanten Belastungen,
 dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
 **c. Befunderhebung:**
 Allgemeine ärztliche Untersuchung:
 Dabei ist die Herz-Kreislauf-Funktion besonders zu berücksichtigen.
 Ergometrie:
-Zur Bestimmung der Leistungsfähigkeit des cardio-pulmonalen Systems sowie zur Erkennung Koronarkranker bzw. der Entwicklung einer koronaren Herzkrankheit ist die symptomlimitierte Ergometrie nach den Richtlinien der Österreichischen Arbeitsgemeinschaft für Ergometrie durchzuführen. Für die Belastungsprüfung ist das Fahrradergometer heranzuziehen.
-Zur Beurteilung der Messwerte sind die in den Richtlinien der Österreichischen Arbeitsgemeinschaft für Ergometrie angeführten Normwerte heranzuziehen.
-Auf die Kontraindiaktionen für die Ergometrie und die Kriterien für den Abbruch der Belastung ist besonders zu achten. Wegen der zirkadianen Schwankungen der Leistungsfähigkeit ist die Ergometrie am Vormittag durchzuführen. Die Uhrzeit ist auf dem Untersuchungsformular festzuhalten.
-Das Erreichen der Normwerte darf nicht dazu führen, dass routinemäßig die Belastung bei Erreichen dieses Wertes abgebrochen wird, da nur eine symptomlimitierte Ergometrie zum Ausschluss von Koronarkranken geeignet ist; aus dem Erreichen kann daher nicht automatisch die Eignung für Hitzearbeit resultieren.
+Die Ergometrie ist bei der Erstuntersuchung und alle zwei Jahre durchzuführen.
+Zur Bestimmung der Leistungsfähigkeit des cardio-pulmonalen Systems sowie zur Erkennung Koronarkranker ist die symptomlimitierte Ergometrie nach den „Praxisleitlinien Ergometrie“ der Österreichischen Kardiologischen Gesellschaft durchzuführen.
+Weitere Bestimmungen zur Durchführung der Ergometrie sind im Teil I/3 geregelt.
 **d. Beurteilung:**
 Eignung mit vorzeitiger Folgeuntersuchung:
-Wenn bei der Ergometrie eine Leistung von weniger als 80% des Normwertes vorliegt.
+Bei Vorliegen einer Leistung von weniger als 80% des Normwertes bei der Ergometrie.
 Nichteignung:
-Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch den Organismus besonders belastenden Hitze verbunden sind, ist im Allgemeinen nicht gegeben bei:
+Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch den Organismus besonders belastende Hitze verbunden sind, ist im Allgemeinen nicht gegeben bei:
 Vorliegen einer absoluten oder relativen Kontraindikation für die Ergometrie,
 nachgewiesener Arteriosklerose,
 arterieller Verschlusskrankheit,
-hochgradiger Fettleibigkeit (Broca-Index über 130%) in der Eignungsuntersuchung,
-wiederholter Unterschreitung von 70% des entsprechenden Normwertes in der Ergometrie bei
+hochgradiger Fettleibigkeit ab Adipositas Grad II in der Eignungsuntersuchung,
+wiederholter Unterschreitung von 80% des entsprechenden Normwertes in der Ergometrie bei
 einer Folgeuntersuchung.
 **e. Zeitabstand:**
 Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
 zwei Jahre;
 bei Eignung mit vorzeitiger Folgeuntersuchung:
-sechs Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand erforderlich ist.
+sechs Monate.
 **27. Herabgesetzte SAUERSTOFFKONZENTRATION**
 **(unter 17 Volumsprozent, nicht unter 15 Volumsprozent)**
 **a. Allgemeine Anamnese, Beschwerden:**
@@ -1801,112 +1619,117 @@ Erkrankungen des Blutes (Anämie, Sichelzellanämie).
 Gezielt ist zu fragen nach Symptomen einer Höhenkrankheit und Beschwerden, die beim Aufenthalt in den Räumen mit Sauerstoff reduzierter Atmosphäre auftreten (Kopfschmerzen, Atemnot, Übelkeit).
 **b. Arbeitsanamnese:**
 Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen Schutzmaßnahmen,
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+technischen und persönlichen Schutzmaßnahmen und deren Verwendung,
+zusätzlichen für die Beurteilung relevanten Belastungen,
 dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
 **c. Befunderhebung:**
 Allgemeine ärztliche Untersuchung:
 Dabei ist die Herz-Kreislauf-Funktion besonders zu berücksichtigen.
 Blut:
 * Rotes Blutbild (Erythrozyten, Hämoglobin, Hämatokrit)
-Ergometrie:
-Zur Bestimmung der Leistungsfähigkeit des cardio-pulmonalen Systems sowie zur Erkennung Koronarkranker bzw. der Entwicklung einer koronaren Herzkrankheit ist die symptomlimitierte Ergometrie nach den Richtlinien der Österreichischen Arbeitsgemeinschaft für Ergometrie durchzuführen. Für die Belastungsprüfung ist das Fahrradergometer heranzuziehen.
-Zur Beurteilung der Messwerte sind die in den Richtlinien der Österreichischen Arbeitsgemeinschaft für Ergometrie angeführten Normwerte heranzuziehen.
-Auf die Kontraindikationen für die Ergometrie und die Kriterien für den Abbruch der Belastung ist besonders zu achten. Wegen der zirkadianen Schwankungen der Normwerte ist die Ergometrie am Vormittag durchzuführen. Die Uhrzeit ist auf dem Untersuchungsformular festzuhalten.
-Das Erreichen der Normwerte darf nicht dazu führen, dass routinemäßig die Belastung abgebrochen wird, da nur eine symptomlimitierte Ergometrie zum Ausschluss von Koronarkranken geeignet ist; aus dem Erreichen kann daher nicht automatisch die Eignung resultieren.
-Blutgasanalyse:
-Nur wenn aus Gründen, die im Muskel-Skelett-Bereich (z. B. Gonarthrosen) oder konditioneller Kreislaufschwäche liegen, nicht 100% des entsprechenden Normwertes in der Ergometrie erreicht werden bei sonstigen normalen Parametern, ist zusätzlich eine Blutgasanalyse durchzuführen. Die Blutgasanalyse ist aus Kapillarblut (hyperämisiertes Ohrläppchen) in Ruhe und während der fünften Minute der fahrradergometrischen Belastung durchzuführen.
-Zur Beurteilung der Messwerte sind die vom Arbeitskreis für Standardisierung der Österreichischen Gesellschaft für Lungenerkrankungen und Tuberkulose herausgegebenen Sollwerte für die Blutgasanalyse heranzuziehen.
+Ergometrie mit Pulsoxymetrie:
+Die Ergometrie ist bei der Erstuntersuchung und alle zwei Jahre durchzuführen.
+Zur Bestimmung der Leistungsfähigkeit des cardio-pulmonalen Systems sowie zur Erkennung Koronarkranker ist die symptomlimitierte Ergometrie nach den „Praxisleitlinien Ergometrie“ der Österreichischen Kardiologischen Gesellschaft durchzuführen.
+Weitere Bestimmungen zur Durchführung der Ergometrie sind im Teil I/3 geregelt.
 Lungenfunktion:
 Bestimmung der:
-* Forcierten Vitalkapazität (FVC
+* Forcierten Vitalkapazität (FVC)
 * 1-Sekundenkapazität (FEV1)
-* FEV 1 % FVC
+* FEV1%FVC
 * MEF50 (max. exspir. Flusswert bei 50% der VC)
-Bei der Durchführung der Spirometrie ist vor jeder Untersuchungsserie die Kalibrierung des Geräts ist vorzunehmen und zu dokumentieren. Zu beachten ist ferner die dem jeweiligen Messsystem entsprechende BTPS-Korrektur. Pro Untersuchung ist die Lungenfunktionsprüfung mindestens dreimal vorzunehmen und der jeweils beste Messwert zu registrieren.
-Die standardisierte Untersuchung erfolgt im Stehen; sollte aus bestimmten Gründen in einer anderen Körperstellung gemessen werden, ist dies und die Gründe dafür am Untersuchungsblatt zu vermerken.
-Die Messkurven sind graphisch zu dokumentieren; die Uhrzeit ist auf dem Untersuchungsformular festzuhalten. Zur Beurteilung der Messwerte sind die vom Arbeitskreis für Standardisierung der Österreichischen Gesellschaft für Lungenerkrankungen und Tuberkulose 1994 herausgegebenen Sollwerte für die Lungenfunktion heranzuziehen.
-Die Österreichischen Sollwerte beruhen auf der statistischen Bearbeitung der Ergebnisse von spirographischen Untersuchungen unter der Leitung von Prim. Doz. Dr. G. FORCHE an Personen im Alter zwischen 16 und 90 Jahren unter Einbeziehung von Geschlecht, Alter, Größe und bei Jugendlichen von Gewicht. Aus den Regressionsgleichungen (siehe Teil IV) können die entsprechenden Sollwerte errechnet werden.
+Durchführung der Spirometrie siehe Teil I/2 Allgemeine Bestimmungen zur Durchführung von Untersuchungen.
 **d. Beurteilung:**
 Eignung:
-Als noch zulässige Grenzwerte sind anzusehen:
+Als Grenzwerte sind anzusehen:
 | Blut: |
-| Erythrozyten: | 3,2 bis 5,4 Millionen/mm3 für Frauen |
-| 3,8 bis 5,8 Millionen/mm3 für Männer |
+| Erythrozyten: | 3,2 bis 5,4 Millionen/µl für Frauen |
+| 3,8 bis 5,8 Millionen/µl für Männer |
 | Hämoglobin: | 10 g/dl für Frauen |
 | 12 g/dl für Männer |
 | Hämatokrit | 30 bis 50% für Frauen |
 | 35 bis 52% für Männer |
-Ergometrie:
-100% des entsprechenden Normwertes.
-Wenn aus Gründen, die im Muskel-Skelett-Bereich (z. B. Gonarthrosen) oder in konditioneller Kreislaufschwäche liegen, zwar die 100% des entsprechenden Normwertes nicht erreicht, jedoch die sonstigen Parameter und die Blutgaswerte unter Belastung im Normalbereich liegen.
 Eignung mit vorzeitiger Folgeuntersuchung:
-Bei Überschreiten bzw. Unterschreiten der zulässigen Grenzwerte. Wenn die Blutgaswerte unter Belastung nicht normal sind. Bei Vorliegen einer wesentlichen Beeinträchtigung der Lungenfunktion; diese liegt jedenfalls vor, wenn nach mehrmaliger Messung der beste gemessene Wert den für den/die Untersuchte/n maßgebenden Sollwert um 20% unterschreitet, bzw. den MEF50-Sollwert um 50% unterschreitet.
+Bei Vorliegen einer Leistung von weniger als 80% des Normwertes bei der Ergometrie.
+Bei Überschreiten bzw. Unterschreiten der Grenzwerte im Blut.
+Bei deutlichem Abfall der Sauerstoffsättigung unter Belastung.
+Bei Vorliegen einer wesentlichen Beeinträchtigung der Lungenfunktion. Diese liegt vor, wenn nach mehrmaliger Messung der beste gemessene Wert den für den/die Untersuchte/n maßgebenden Sollwert um 20% unterschreitet bzw. den MEF50-Sollwert um 50% unterschreitet.
+Eine vorzeitige Folgeuntersuchung ist jedoch nicht erforderlich, wenn im Vergleich zu Vorbefunden der altersabhängige physiologische Abfall der 1-Sekundenkapazität (FEV1) von 40 ml/Jahr nicht überschritten wird oder aus der Beurteilung des Kurvenverlaufes der Forcierten Vitalkapazität (FVC) eine eingeschränkte Mitarbeit des Untersuchten/der Untersuchten ersichtlich ist.
 Nichteignung:
 Bei Unterschreiten bzw. Überschreiten folgender Grenzwerte:
 Blut:
-| Hämoglobin: | 8 bzw. 16 g/dl für Frauen |
-| 8 bzw. 18 g/dl für Männer |
-Eine Eignung für Tätigkeiten in Räumen mit sauerstoffreduzierter Atmosphäre, ist im Allgemeinen nicht gegeben bei:
+| Hämoglobin: | mind. 8 g/dl, höchstens 16g/dl für Frauen |
+| mind. 8 g/dl, höchstens 18g/dl für Männer |
+Eine Eignung für Tätigkeiten in Räumen mit sauerstoffreduzierter Atmosphäre ist im Allgemeinen nicht gegeben bei:
 Vorliegen einer absoluten oder relativen Kontraindikation für die Ergometrie,
-myokardiale Herzerkrankungen,
+myokardialen Herzerkrankungen,
 Zeichen einer Coronarinsuffizienz im EKG,
 Erkrankungen der Atmungsorgane mit höhergradiger eingeschränkter Lungenfunktion, Asthma
 bronchiale mit häufiger Beschwerdesymptomatik,
 Sichelzellanämie mit aufgetretener Sichelzellkrise,
-Unterschreitung von 100% des entsprechenden Normwertes in der Ergometrie bei der
+Unterschreitung von 80% des entsprechenden Normwertes in der Ergometrie bei der
 Eignungsuntersuchung,
-wiederholter Unterschreitung von 100% des entsprechenden Normwertes in der Ergometrie, sofern
-die Gründe dafür nicht nur im Muskel-Skelett-Bereich oder in konditioneller Kreislaufschwäche liegen.
+wiederholter Unterschreitung von 80% des entsprechenden Normwertes in der Ergometrie, sofern die Gründe dafür nicht nur im Muskel-Skelett-Bereich liegen.
 **e. Zeitabstand:**
 Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
 zwei Jahre;
 bei Eignung mit vorzeitiger Folgeuntersuchung:
-drei Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand erforderlich ist.
-Bei vorzeitiger Nachuntersuchung ist nur jener Untersuchungsbefund zu erheben, der die vorzeitige Folgeuntersuchung begründet hat.
+drei Monate.
 **28. Arbeitnehmer/innen UNTER 21 JAHREN unter Tage im BERGBAU**
 **(sofern nicht andere Eignungs- und Folgeuntersuchungen vorgesehen sind)**
 **a. Allgemeine Anamnese, Beschwerden:**
-Es ist besonders zu fragen nach:
-Erkrankungen und Beschwerden von Seiten des Herz-Kreislaufsystems, der Atmungsorgane und
+Es ist besonders zu achten auf:
+Erkrankungen und Beschwerden
 des Muskel-Skelett-Apparates,
+Cardio-pulmonale Erkrankungen,
 Bewusstseins- und Gleichgewichtsstörungen,
 Anfallsleiden,
 Klaustrophobie.
 **b. Arbeitsanamnese:**
 Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen Schutzmaßnahmen,
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+technischen und persönlichen Schutzmaßnahmen und deren Verwendung,
+zusätzlichen für die Beurteilung relevanten Belastungen,
 dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
 **c. Befunderhebung:**
 Allgemeine ärztliche Untersuchung:
-Dabei ist die Herz-Kreislauf-Funktion und die Funktion der Atemwege sowie der Muskel-Skelett-Apparat besonders zu berücksichtigen.
+Dabei sind die Herz-Kreislauf-Funktion und die Funktion der Atemwege sowie der Muskel-Skelett-Apparat besonders zu berücksichtigen.
 Ergometrie.
+Zur Bestimmung der Leistungsfähigkeit des cardiopulmonalen Systems sind die Normwerte für Jugendliche heranzuziehen.
 Lungenfunktion:
-Erforderlichenfalls ein Lungenröntgen bzw. Berücksichtigung eines Röntgenbefunds nicht älter als ein Jahr.
+Bestimmung der:
+* Forcierten Vitalkapazität (FVC)
+* 1-Sekundenkapazität (FEV1)
+* FEV1%FVC
+* MEF50 (max. exspir. Flusswert bei 50% der FVC)
+Durchführung der Spirometrie: siehe Teil I/2 Allgemeine Bestimmungen zur Durchführung von Untersuchungen.
+Erforderlichenfalls ein Lungenröntgen bzw. Berücksichtigung eines Röntgenbefunds, nicht älter als zwei Jahre.
 **d. Beurteilung:**
 Die Beurteilung der Eignung von Arbeitnehmer/innen unter 21 Jahren, die unter Tage im Bergbau beschäftigt werden, ist im Einzelfall nach dem körperlichen Gesamtzustand entsprechend dem Stand der Arbeitsmedizin vorzunehmen. Sie ist im Allgemeinen nicht gegeben bei:
 Vorliegen einer absoluten oder relativen Kontraindikation für Ergometrie,
 Erkrankungen der Atmungsorgane mit hochgradig eingeschränkter Lungenfunktion,
-Epilepsie,
-insulinpflichtiger Diabetes.
+Epilepsie.
 **e. Zeitabstand:**
 Der Zeitabstand zwischen den Untersuchungen beträgt ein Jahr.
-**Teil II**
+**Teil III**
 **Untersuchungen bei Lärmeinwirkung (§ 4)**
 **1. EIGNUNGSUNTERSUCHUNG**
 **a. Allgemeine Anamnese, Beschwerden:**
 Es ist besonders zu achten auf:
-Gehörgangsekzem, Ohrfluss.
-**b. Arbeitsanamnese:**
+Erkrankungen, die das Tragen von Gehörschutz zeitweilig oder dauernd behindern oder unmöglich machen (z. B. Gehörgangsekzem, Ohrfluss),
+Tinnitus,
+Einwirkung ototoxischer Substanzen (wie z. B. Blei, Cadmium, n-Hexan, Kohlenmonoxid, Kohlenstoffdisulfid, Mangan, Quecksilber, Styrol, Trichlorethylen, Toluol, Xylol, Zyanide).
+b. Arbeitsanamnese:
 Die Gesamtzahl der Lärmarbeitsjahre ist zu ermitteln.
 Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen Schutzmaßnahmen,
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+technischen und persönlichen Schutzmaßnahmen und deren Verwendung,
+zusätzlichen für die Beurteilung relevanten Belastungen,
 dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
+Es ist eine Beratung über das Hörvermögen durchzuführen, wobei das persönliche Audiogramm zu besprechen ist. Dabei ist nochmals auf die speziellen Schäden aufmerksam zu machen, die ohne gezielten Schutz durch Lärm entstehen können.
 **c. Befunderhebung:**
 Otoskopischer Befund:
 Der otoskopische Befund ist unmittelbar vor der Aufnahme des Tonschwellenaudiogramms zu erheben.
@@ -1917,11 +1740,12 @@ Das Audiometer muss die Möglichkeit haben das Gegenohr zu vertäuben.
 Zwischen letzter Lärmexposition und Untersuchung muss wenigstens ein Zeitraum von 20 Minuten liegen.
 **d. Beurteilung:**
 Die Beurteilung hat nur bei Eignungsuntersuchungen zu erfolgen.
-1. Folgende Kriterien gelten für jugendliche Arbeitnehmer/innen bis zum 18. Lebensjahr, die vorher beruflich nie lärmexponiert waren:
+1. Folgende Kriterien gelten für jugendliche Arbeitnehmer/innen bis zum vollendeten 18. Lebensjahr, die vorher beruflich nie lärmexponiert waren:
 Nichteignung:
 Wenn schon ein Hörverlust in der Knochenleitung des schlechteren Ohres vorliegt, der folgendes Ausmaß überschreitet:
-Die Hörschwellenverluste zwischen 250 und 3000 Hz (Sprachgehörbereich) betragen in mindestens zwei nebeneinander liegenden Frequenzen mehr als 30 dB.
-2. Folgende Kriterien gelten für Arbeitnehmer/innen über dem 18. Lebensjahr:
+Die Hörschwellenverluste zwischen 250 und 3.000 Hz (Sprachgehörbereich) betragen in mindestens zwei nebeneinander liegenden Frequenzen mehr als 30 dB und unter Einhaltung von Auflagen ist eine Zunahme des Hörverlustes zu erwarten.
+Auflagen gemäß § 54 Abs. 1 ASchG: Bereitstellung und Verwendung speziell ausgewählten, gegebenenfalls angepassten Gehörschutzes, besondere Kontrolle der Verwendung des Gehörschutzes, Minimierung des Einsatzes unter gehörgefährdender Einwirkung. Überprüfung und gegebenenfalls Anpassung des Maßnahmenprogramms gemäß § 9 VOLV und dessen Durchführung.
+2. Folgende Kriterien gelten für Arbeitnehmer/innen nach der Vollendung des 18. Lebensjahres:
 Die Beurteilung eines Hörverlustes hat nach der vorliegenden Schablone (Prof. Dr. F. Schwetz, Wien), zu erfolgen. Die Schablone enthält drei Hörverlustkurven (Grenzkurven I, II und III), die auf die Anzahl der geleisteten Lärmjahre (bis 10, 11 bis 20 und über 20 Lärmjahre) abgestimmt sind. Ihre Verlaufsformen entsprechen denen einer reinen Lärmschädigung. Falls keine reine Schallempfindungsstörung, sondern eine kombinierte Schwerhörigkeit vorliegt, ist das Ausmaß der allfälligen Lärmschädigung an der Knochenleitungshörschwelle zu beurteilen.
 Zur Beurteilung ist der Hörverlust des besseren Ohres heranzuziehen. Bei einseitiger Lärmbelastung (durch ohrnahen Schall) wird das beschallte Ohr zur Beurteilung herangezogen.
 Eignung:
@@ -1931,119 +1755,111 @@ Als noch zulässige Hörverlustkurven sind die Grenzkurven der Schablone von Pro
 | Grenzkurve III: | bei über 20 geleisteten Lärmjahren |
 Taube sowie hochgradig Schwerhörige, deren Gehör sich nach dem Sprachaudiogramm nicht mehr verstärken lässt, sind für Lärmarbeiten prinzipiell geeignet.
 Eignung mit vorzeitig wiederkehrender Untersuchung der Hörfähigkeit:
-Bei Überschreitung der entsprechenden Grenzkurve in mindestens zwei nebeneinander liegenden Frequenzen ist die audiometrische Kontrolle in einem Jahr durchzuführen.
+Bei Überschreitung der entsprechenden Grenzkurve in mindestens zwei nebeneinander liegenden Frequenzen.
 **e. Zeitabstand:**
 Der Zeitabstand zur wiederkehrenden Untersuchung beträgt fünf Jahre;
-bei vorzeitig wiederkehrender Untersuchung aus den oben genannten Gründen ein Jahr.
+bei vorzeitig wiederkehrender Untersuchung aus den oben genannten Gründen zweieinhalb Jahre.
 **2. WIEDERKEHRENDE UNTERSUCHUNG der Hörfähigkeit**
 **a. Allgemeine Anamnese, Beschwerden:**
 Es ist besonders zu achten auf:
-Erkrankungen, die das Tragen von Gehörschutz zeitweilig oder dauernd behindern oder unmöglich
-machen (z. B. Gehörgangsekzem, Ohrfluss).
+Erkrankungen, die das Tragen von Gehörschutz zeitweilig oder dauernd behindern oder unmöglich machen (z. B. Gehörgangsekzem, Ohrfluss),
+Tinnitus,
+Einwirkung ototoxischer Substanzen (wie z. B. Blei, Cadmium, n-Hexan, Kohlenmonoxid, Kohlenstoffdisulfid, Mangan, Quecksilber, Styrol, Trichlorethylen, Toluol, Xylol, Zyanide).
 **b. Arbeitsanamnese:**
 Die Gesamtzahl der Lärmarbeitsjahre ist zu ermitteln.
 Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen Schutzmaßnahmen,
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+technischen und persönlichen Schutzmaßnahmen und deren Verwendung,
+zusätzlichen für die Beurteilung relevanten Belastungen,
 dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
+Es ist eine Beratung über das Hörvermögen durchzuführen, wobei das persönliche Audiogramm zu besprechen ist. Dabei ist auf die speziellen Schäden aufmerksam zu machen, die ohne gezielten Schutz durch Lärm entstehen können.
 **c. Befunderhebung:**
-Otoskopischer Befund
-Der otoskopische Befund ist unmittelbar vor der Aufnahme des Tonschwellenaudiogramms zu erheben.
 Tonschwellenaudiogramm:
 Das Luftleitungsgehör ist bei den Frequenzen 250, 500, 1.000, 2.000, 3.000, 4.000, 6.000 und 8.000 Hz zu prüfen.
 Das Audiometer muss die Möglichkeit haben das Gegenohr zu vertäuben.
 Zwischen letzter Lärmexposition und Untersuchung muss wenigstens ein Zeitraum von 20 Minuten liegen.
-Überschreitet die ermittelte Hörverlustkurve des besseren Ohres (bei einseitiger Lärmbelastung (durch ohrnahen Schall) wird das beschallte Ohr zur Beurteilung herangezogen) die zugehörige Grenzkurve der Schablone von Prof. Dr. F. Schwetz in mindestens zwei nebeneinander liegenden Frequenzen, ist eine vorzeitig wiederkehrende Untersuchung der Hörfähigkeit in einem Jahr durchzuführen.
-Ergibt die vorzeitige Untersuchung eine Progredienz, ist nochmals eine vorzeitig wiederkehrende Untersuchung der Hörfähigkeit in einem Jahr durchzuführen.
+Überschreitet die ermittelte Hörverlustkurve des besseren Ohres (bei einseitiger Lärmbelastung (durch ohrnahen Schall) wird das beschallte Ohr zur Beurteilung herangezogen) die zugehörige Grenzkurve der Schablone von Prof. Dr. F. Schwetz in mindestens zwei nebeneinander liegenden Frequenzen in Richtung eines höheren Hörverlustes, ist eine vorzeitig wiederkehrende Untersuchung der Hörfähigkeit in zweieinhalb Jahren durchzuführen.
+Ergibt die vorzeitige Untersuchung eine Progredienz, ist noch einmal eine vorzeitig wiederkehrende Untersuchung der Hörfähigkeit in zweieinhalb Jahren durchzuführen. Alle weiteren wiederkehrende Untersuchungen sind im Zeitabstand von fünf Jahren durchzuführen.
 **d. Zeitabstand:**
-Der Zeitabstand zwischen den Untersuchungen beträgt fünf Jahre;
-bei vorzeitig wiederkehrender Untersuchung aus den oben genannten Gründen ein Jahr.
-**Teil III**
+Der Zeitabstand zwischen den Untersuchungen beträgt fünf Jahre.
+**Teil IV**
 **Sonstige besondere Untersuchungen (§ 5)**
 **1. Einwirkung durch eindeutig als KREBSERZEUGEND EINGESTUFTE ARBEITSSTOFFE (§ 10 GKV)**
-Diese sonstigen besonderen Untersuchungen sind nur dann durchzuführen, sofern nicht Eignungs- und Folgeuntersuchungen vorgesehen sind.
+Diese sonstigen besonderen Untersuchungen sind nur durchzuführen, wenn keine Eignungs- und Folgeuntersuchungen vorgesehen sind.
 **a. Allgemeine Anamnese, Beschwerden:**
 Es ist besonders zu achten auf:
 wiederholte schwere Infektionskrankheiten,
 schlecht heilende Wunden,
-ungewollte Gewichtsabnahme, Appetitverlust,
-chronischen Reizhusten,
+ungewollte Gewichtsabnahme, Appetitlosigkeit,
+chronischen Reizhusten, blutigen Auswurf,
 länger andauernde Heiserkeit,
-Auswurf mit Blutbeimengung,
 Blut im Harn,
 Stuhlgang von wechselnder Konsistenz mit Blut- und Schleimbeimengungen,
-immunsupressive Therapie,
+immunsuppressive Therapie,
 frühere therapeutische oder sonstige erhebliche Exposition durch ionisierende Strahlen,
 frühere berufliche Belastung durch krebserzeugende Stoffe.
 **b. Arbeitsanamnese:**
 Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen
-Schutzmaßnahmen,
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+technischen und persönlichen Schutzmaßnahmen und deren Verwendung,
+zusätzlichen relevanten Belastungen,
 dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
+Auf das Erfordernis der unbedingten Expositionsminimierung ist nachdrücklich hinzuweisen.
 **c. Befunderhebung:**
 Allgemeine ärztliche Untersuchung:
 Es ist besonders zu achten auf:
-Hauterscheinungen (Ekzeme, Hyperkeratosen, Ulzerationen, Pigmentstörungen, Naevi, Strahlenhaut), Schleimhautveränderungen von Mund, Rachen und Nase (Nasenspekulum),
+Hauterscheinungen (Ekzeme, Hyperkeratosen, Ulzerationen, Pigmentstörungen, Naevi, Strahlenhaut),
+Schleimhautveränderungen von Mund, Rachen und Nase (Nasenspekulum),
 Lymphknotenschwellungen.
 Blut:
-* Blutsenkung
-* Blutstatus (Hämoglobin, Leukozyten, Erythrozyten, Thrombozyten, Differentialblutbild, MCV)
-* SGOT, SGPT und GGT, LDH
-Harn:
-* Gesamtprotein (z. B. mittels Harnstreifen)
-Bei entsprechenden Befunden sowie Fortbestehen eindeutig pathologischer Blutwerte kann eine fachärztliche Abklärung angezeigt sein.
+* CRP
+* Blutbild (Hämoglobin, Leukozyten, Erythrozyten, Thrombozyten, Differentialblutbild, MCV)
 **d. Zeitabstand:**
 Der empfohlene Zeitabstand zwischen den Untersuchungen beträgt fünf Jahre.
-**2. Einwirkung durch BIOLOGISCHE ARBEITSSTOFFE der Gruppen 2, 3 oder 4 (§ 40 Abs. 4 ASchG)**
+**2. Einwirkung durch BIOLOGISCHE ARBEITSSTOFFE der Risikogruppen 2, 3 oder 4 (§ 40 Abs. 4 ASchG)**
 **a. Allgemeine Anamnese, Beschwerden:**
 Es ist besonders zu achten auf:
 chronische Erkrankungen, die die Abwehrmechanismen des Körpers nachhaltig schwächen (z. B.
 bestehende Krebserkrankungen, Zustand nach Milzentfernung),
-Behandlung mit Immunsupressiva, Zytostatika und ionisierenden Strahlen,
+Behandlung mit Immunsuppressiva, Zytostatika und ionisierenden Strahlen,
 systemische Behandlung mit Corticosteroiden oder Antibiotika,
 Infektionskrankheiten,
 akute oder chronische Hauterkrankungen.
 **b. Arbeitsanamnese:**
 Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen Schutzmaßnahmen,
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+technischen und persönlichen Schutzmaßnahmen und deren Verwendung,
+zusätzlichen relevanten Belastungen,
 dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
 **c. Befunderhebung:**
 Allgemeine ärztliche Untersuchung:
 Es ist besonders zu achten auf Hautekzeme.
 Blut:
-* Blutsenkung
-* Blutstatus (Hämoglobin, Leukozyten, Erythrozyten, Thrombozyten, Differentialblutbild, MCV)
-* SGOT, SGPT, GGT, LDH
-Harn:
-* Gesamtprotein (z. B. mittels Harnstreifen)
-* Zucker
+* CRP
+* Blutbild (Hämoglobin, Leukozyten, Erythrozyten, Thrombozyten, Differentialblutbild, MCV)
 Lungenfunktion:
 * VK
 * FEV 1
+* FEV1%FVC
 * MEF50
-Bei unklaren Fällen kann eine fachärztliche Abklärung angezeigt sein.
 **d. Zeitabstand:**
-Der empfohlene Zeitabstand zwischen den Untersuchungen beträgt ein Jahr.
+Der empfohlene Zeitabstand zwischen den Untersuchungen beträgt zwei Jahre.
 **3. Einwirkung durch VIBRATIONEN**
 **3.1. GANZKÖRPER-Vibrationen:**
 **a. Allgemeine Anamnese:**
-Es ist besonders zu achten auf folgende Veränderungen und Symptome:
-degenerative Veränderungen im Bereich der Lendenwirbelsäule (L4/L5, L5/S1) nach langjähriger
-sitzender Tätigkeit auf vertikal schwingenden Arbeitsgeräten,
-akute (Lumbago) oder chronisch rezidivierende Schmerzen im lumbosakralen Bereich (vor allem in
-den letzten 12 Monaten),
+Es ist besonders zu achten auf:
+degenerative Veränderungen im Bereich der Lendenwirbelsäule (L4/L5, L5/S1) nach langjähriger sitzender Tätigkeit auf vertikal schwingenden Arbeitsgeräten,
+akute (Lumbago) oder chronisch rezidivierende Schmerzen im lumbosakralen Bereich (vor allem in den letzten 12 Monaten),
 Schmerzcharakter (dumpf, brennend, ziehend, stechend, ausstrahlend, z. B. ein- oder beidseitige
 Schmerzausstrahlung in die Oberschenkelmuskulatur, Häufigkeit),
 Bewegungseinschränkungen, Kraftverminderung und Sensibilitätsstörungen,
-teilweise positives Lasèguezeichen, ischialgiforme Fehlhaltung, segmentale
+teilweise positives Lasèguezeichen, ischialgieforme Fehlhaltung, segmentale
 Reflexabschwächungen und motorische Störungen,
-langjähriger Zigarettenkonsum,
-akute Störungen des allgemeinen Wohlbefindens (Übelkeit und Bewusstseinstörungen), die
+langjährigen Zigarettenkonsum,
+akute Störungen des allgemeinen Wohlbefindens (Übelkeit und Bewusstseinsstörungen), die
 besonders bei tieffrequenten ( 0,5 Hz) Schwingungen, die auch als sog. Kinetosen bezeichnet werden, auftreten können,
 funktionelle und organische Magenerkrankungen.
 **b. Arbeitsanamnese:**
@@ -2052,9 +1868,9 @@ Dauer der aktuellen und vergangenen Einwirkung von Ganzkörper-Vibrationen,
 Art der Maschinen, tägliche und gesamte Expositionsdauer in Jahren,
 Arbeitspositionen (wie z. B. gebückte oder verdrehte Körperhaltung, Knien oder Hocken,
 dauerndes Stehen, Arbeiten mit Händen über Schulterhöhe, dauernde sitzende Tätigkeit),
-zusätzliche Aufgaben mit manueller Lastenhandhabung und andere Belastungen der Wirbelsäule, Mehrfachbelastungen wie Lärm, Schichtarbeit, sowie starke psychische Belastungen, die das
-Auftreten von Magen-Darm-Erkrankungen begünstigen,
+zusätzliche Aufgaben mit manueller Lastenhandhabung und andere Belastungen der Wirbelsäule, Mehrfachbelastungen wie Lärm, Schichtarbeit, sowie starke psychische Belastungen, die das Auftreten von Magen-Darm-Erkrankungen begünstigen,
 Arbeitsunfälle und Operationen.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
 **c. Klinische Untersuchungen:**
 | * | Blutdruck |
 | * | Inspektion, Palpation, Funktionsprüfungen und orientierender neurologischer Status |
@@ -2062,19 +1878,19 @@ Arbeitsunfälle und Operationen.
 | Rumpfextension, Rumpfflexion, laterale Rumpfflexion, Rotation links/rechts, |
 | * | Prüfung der Nervenirritationen |
 | Lasègue Test (bei liegender Person passives Heben des gestreckten Beines im Hüftgelenk; L4 – S1), |
-| * | Prüfung von Hypästhesien im Dermatom L4 - S1, |
+| * | Prüfung von Hypästhesien im Dermatom L4 – S1, |
 | * | Prüfung von motorischen Störungen (Tonusabschwächungen oder |
 | einseitige Umfangsminderungen im Bereich M. quadriceps, M. extensor hallucis longus, M. triceps surae), |
-| * | Prüfung von Reflexabschwächungen (Patellarsehnenreflex L3 - L4, Achillessehnenreflex S1). |
+| * | Prüfung von Reflexabschwächungen (Patellarsehnenreflex L3 – L4, Achillessehnenreflex S1). |
 **d. Zeitabstand:**
 Der empfohlene Zeitabstand zwischen den Untersuchungen beträgt vier Jahre.
 **3.2. HAND-ARM-Vibrationen:**
 **a. Anamnese:**
-Es ist besonders zu achten auf folgende Veränderungen und Symptome:
+Es ist besonders zu achten auf:
 Vorliegen peripherer Durchblutungsstörungen und Nervenfunktionsstörungen im Bereich der
 Hände, wie eine beginnende Durchblutungsstörung im Sinne eines primären und sekundären Raynaud-Syndroms oder von Sensibilitätsstörungen der Haut,
 Symptome irreversibler, degenerativer Veränderungen von Knorpel und Knochen an Hand- und
-Armgelenken wobei die schmerzfreie Funktionsweise der Hand-, Ellbogen- und Schultergelenke einzubeziehen ist,
+Armgelenken, wobei die schmerzfreie Funktionsweise der Hand-, Ellbogen- und Schultergelenke einzubeziehen ist,
 vorübergehende Ermüdungs- und Reizerscheinungen im Hand-Arm-Bereich,
 Gelenkschmerzen zunächst bei Arbeitsbeginn, später auch in Ruhe,
 kalte, steife und gefühllose Finger, wodurch es zu einer Behinderung der feinmotorischen
@@ -2084,12 +1900,13 @@ typischerweise weiße Verfärbung (Weißfingerkrankheit) bevorzugt des 2. bis 5.
 Bei Schmerzsymptomatik ist der Beginn, das Intensitätsmuster und Einflussfaktoren (Kälte, Schlaf, körperliche Anstrengung und Nikotineinfluss) zu erheben.
 **b. Arbeitsanamnese:**
 Es ist besonders zu achten auf:
-Dauer der aktuellen täglichen, wöchentlichen und gesamten jährlichen Expositionsdauer,
+Dauer der aktuellen täglichen, wöchentlichen und gesamten jährlichen Exposition,
 Art der Tätigkeit, Art der Maschinen (Arbeitsgeräte),
 ob eine starke Ankopplung der Hände an die vibrierenden Handgriffe und ob die
 Schwingbelastung vorwiegend in Unterarmrichtung besteht,
 zusätzliche Einflussfaktoren auf die Durchblutung, wie Kälte oder Hitze,
 Arbeitsunfälle und Operationen.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
 **c. Klinische Untersuchungen:**
 Alle Untersuchungen sind bei Zimmertemperatur durchzuführen.
 | * | Blutdruckmessung am rechten und am linken Arm |
@@ -2101,68 +1918,95 @@ Alle Untersuchungen sind bei Zimmertemperatur durchzuführen.
 | Prüfung der Sensibilität der betroffenen Finger (2. – 5.) |
 | * | Abklärung von Dys-, Hyp- und Parästhesien (Finger bamstig, taub, gefühllos) und Schmerzen, Ausschluss einer Makroangiopathie durch Tasten aller arteriellen Armpulse (Allentest), Vergleich der Grobkraft beidseits (gegebenenfalls Handdynamometrie zur Verlaufskontrolle), auffällige Muskelatrophien. |
 Kaltwasser Provokationstest:
-Dazu ist erforderlich eine Einrichtung zur automatischen Aufrechterhaltung der Temperatur über die komplette Messzeit, auch bei mehreren Probanden/Probandinnen (Thermostat) sowie ein kalibriertes Messgerät (z. B. Infrarotthermometer).
+Dazu ist erforderlich: Eine Einrichtung zur automatischen Aufrechterhaltung der Temperatur über die komplette Messzeit, auch bei mehreren Probanden/Probandinnen (Thermostat) sowie ein kalibriertes Messgerät (z. B. Infrarotthermometer).
 Die Untersuchungsperson muss vor der Untersuchung in unbelastetem Zustand sein (noch keine Vibrationsbelastung am Tag der Untersuchung).
 | * | Messung an den Fingerkuppen vor Untersuchungsbeginn |
-| * | Kaltwasserexposition: 2 Minuten mit Wassertemperatur 10,0 bis 12,0 °C |
+| * | Kaltwasserexposition: 2 Minuten mit Wassertemperatur 10,0 bis 12,0° C |
 | * | danach vorsichtiges Abtrocknen unter Vermeiden von Reibung |
 | * | Temperaturmessungen im Abstand von 5 Minuten jeweils an allen Fingerkuppen |
 | * | dazwischen körperliche Ruhe (Sitzen), die Finger und Hände dürfen nicht gerieben werden |
 | * | schriftliche Registrierung der Temperaturmessungen an allen Fingern |
 | * | 15 Minuten nach dem Ende der Kaltwasserexposition Aufzeichnung der Temperaturen an allen zehn Fingern |
-Handlungsbedarf besteht, wenn 15 Minuten nach dem Ende der Kaltwasserexposition an zumindest einem Finger die Temperatur von 28°C noch nicht wieder erreicht ist oder wenn bei der Untersuchungsperson eine mit der Vibrationseinwirkung im Zusammenhang stehende Gesundheitsschädigung oder Anzeichen einer drohenden Gesundheitsschädigung im Rahmen der übrigen klinischen Untersuchungen festgestellt werden.
+Handlungsbedarf besteht, wenn 15 Minuten nach dem Ende der Kaltwasserexposition an zumindest einem Finger die Temperatur von 28° C noch nicht wieder erreicht ist oder wenn bei der Untersuchungsperson eine mit der Vibrationseinwirkung im Zusammenhang stehende Gesundheitsschädigung oder Anzeichen einer drohenden Gesundheitsschädigung im Rahmen der übrigen klinischen Untersuchungen festgestellt werden.
 **d. Zeitabstand:**
 Der empfohlene Zeitabstand zwischen den Untersuchungen beträgt vier Jahre.
 **4. NACHTARBEIT**
 **a. Allgemeine Anamnese, Beschwerden:**
 Es ist besonders zu achten auf:
-Magen-Darm-Erkrankungen oder -Beschwerden,
+Appetitlosigkeit, Magen-Darm-Erkrankungen oder -Beschwerden,
 Diabetes mellitus,
-epileptische Anfälle,
-Herz-Kreislauf-Erkrankungen oder -Beschwerden,
+Bluthochdruck, Herz-Kreislauf-Erkrankungen oder -Beschwerden,
 Schlafstörungen,
-Appetitstörungen.
+Kopfschmerzen,
+innere Unruhe, Nervosität, Anfallsleiden,
+psychische Erkrankungen, insbesondere Depressionen.
 **b. Arbeitsanamnese:**
 Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen,
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+zusätzlichen relevanten Belastungen,
 dem Status der Gefahreninformation und der Unterweisung.
-Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung bei Nachtarbeit ist durchzuführen.
+Eine gezielte Beratung hinsichtlich Belastungen und der Arbeitsgestaltung bei Nachtarbeit ist durchzuführen.
 **c. Befunderhebung:**
 Allgemeine ärztliche Untersuchung:
 Dabei ist die Herz-Kreislauf-Funktion besonders zu berücksichtigen.
 **d. Zeitabstand:**
 Der empfohlene Zeitabstand zwischen den Untersuchungen beträgt zwei Jahre;
 für Arbeitnehmer/innen nach Vollendung des 50. Lebensjahres oder nach 10 Jahren als Nachtarbeitnehmer/innen ein Jahr.
-**Teil IV**
-**Regressionsgleichungen und standardisierter Fragebogen**
+**5. Einwirkung durch künstliche OPTISCHE STRAHLUNG**
+**a. Allgemeine Anamnese, Beschwerden:**
+Es ist besonders zu achten auf:
+Episoden von Juckreiz, Hautrötungen und das Auftreten von anderen Hauteffloreszenzen an exponierten Körperstellen,
+Vergrößerungen und Veränderungen von Hauteffloreszenzen oder Juckreiz an Hauteffloreszenzen,
+„Verblitzen“, starke Blendungen bei der Arbeit, Episoden von Augenrötungen, Veränderungen des Sehfeldes, Flimmern, Fleckensehen, Schleiersehen, Farbsehveränderungen, Skotome.
+Besonders zu berücksichtigen sind:
+eine besondere Empfindlichkeit gegenüber UV-Bestrahlung (Hautphototyp I nach Fitzpatrick; Personen mit photoinduzierten oder photoaggravierten Dermatosen),
+eine deutliche Veränderung von Muttermalen, Pigmentveränderungen,
+maligne Melanome oder nicht-melanozytäre Hauttumore (Basaliom, Plattenepithelkarzinom) in der Anamnese,
+ein genetisch bedingtes, erhöhtes Risiko an UV-induzierten Hauttumoren zu erkranken (z. B. Basalzellnävussyndrom, Nävuszellnävussyndrom),
+der Einfluss von phototoxischen/photoallergischen/immunsuppressiven Medikamenten oder phototoxischen/photoallergischen Arbeitsstoffen,
+Auftreten von chronischen durch optische Strahlung induzierten Augenerscheinungen (z. B. Pterygium conjunctivae, Photokonjunktivitis, Photokeratitis, Linsentrübung).
+**b. Arbeitsanamnese:**
+Es ist gezielt zu fragen nach:
+der Tätigkeit und den Expositionsbedingungen (Expositionshöhe, Expositionsdauer),
+der zeitlichen Abfolge von beruflicher Exposition durch optische Strahlung und dem Auftreten von Symptomen an der Haut und an den Augen,
+der Verwendung von technischen und persönlichen Schutzmaßnahmen (insbesondere Schutzbrillen, Schutzbekleidung und Hautschutzmitteln),
+dem Status der Gefahreninformation und der Unterweisung in Schutzmaßnahmen.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
+**c. Befunderhebung:**
+Allgemeine ärztliche Untersuchung:
+Inspektion beruflich exponierter Hautareale,
+Inspektion des äußeren Auges, zentrale Visusprüfung, Amsler-Test.
+**d. Zeitabstand:**
+Der empfohlene Zeitabstand zwischen den Untersuchungen beträgt zwei Jahre.
+**Teil V Regressionsgleichungen und standardisierter Fragebogen**
 **Rohbaumwoll-, Rohhanf- oder Rohflachsstaub**
 **1. REGRESSIONSGLEICHUNGEN**
 **TABELLE 1**
-| Regressionsgleichungen |
-| Männer: n = 4.928, 18 - 90 Jahre, 1,44 - 2,00 m |
+**Regressionsgleichungen**
+Männer: n = 4.928, 18 – 90 Jahre, 1,44 – 2,00 m
 | r2 | se |
 | FVC | = -11.606 + 8172H – 0.0339 A x H + 1.2869 In(A) | 0.594 | 0.628 |
 | FEV1 | = -8.125 + 6.212H – 0.0300 A x H + 0.9770 In(A) | 0.611 | 0.533 |
-| /Dokumente/Bundesnormen/NOR40121834/hauptdokument.img1is.png | = 1.798 + 2.311 In(H) + 0.0159A – 0,000248A2 | 0.312 | 0.269 |
-| /Dokumente/Bundesnormen/NOR40121834/hauptdokument.img2is.png | = 1.581 + 1.854 In(H) + 0.0213A - 0.000283A2 | 0.193 | 0.300 |
-| /Dokumente/Bundesnormen/NOR40121834/hauptdokument.img3is.png | = 1.490 + 1.290 In(H) + 0.0125A – 0.000218A2 | 0.206 | 0.314 |
-| /Dokumente/Bundesnormen/NOR40121834/hauptdokument.img4is.png | = 1.314 + 0.898In(H) - 0.0083A – 0.000026A2 | 0.396 | 0.231 |
+| /Dokumente/Bundesnormen/NOR40161239/hauptdokument.img1is.png | = 1.798 + 2.311 In(H) + 0.0159A – 0,000248A2 | 0.312 | 0.269 |
+| /Dokumente/Bundesnormen/NOR40161239/hauptdokument.img2is.png | = 1.581 + 1.854 In(H) + 0.0213A – 0.000283A2 | 0.193 | 0.300 |
+| /Dokumente/Bundesnormen/NOR40161239/hauptdokument.img3is.png | = 1.490 + 1.290 In(H) + 0.0125A – 0.000218A2 | 0.206 | 0.314 |
+| /Dokumente/Bundesnormen/NOR40161239/hauptdokument.img4is.png | = 1.314 + 0.898In(H) – 0.0083A – 0.000026A2 | 0.396 | 0.231 |
 | FEV1%FVC | = 101.99 – 1.191H2 – 3.962 In(A) | 0.257 | 5.45 |
 | TLC = (1.134 + 0.0053A)VC | se = 1.36se(VC) |
 **TABELLE 2**
-| Regressionsgleichungen |
-| Frauen: n= 6.633, 16 - 90 Jahre, 1,40 - 1,90 m |
+**Regressionsgleichungen**
+Frauen: n= 6.633, 16 – 90 Jahre, 1,40 – 1,90 m
 | r2 | se |
 | FVC | = -10. 815 + 6.640H – 0.0408 A x H + 1.7293 In(A) | 0.658 | 0.450 |
 | FEV1 | = -6.995 +5.174H – 0.0314A x H + 1.0251 In (A) | 0.711 | 0.384 |
-| /Dokumente/Bundesnormen/NOR40121834/hauptdokument.img5is.png | = 1.832 + 1.838 In(H) + 0.0078A – 0.000172A2 | 0.391 | 0.236 |
-| /Dokumente/Bundesnormen/NOR40121834/hauptdokument.img6is.png | = 1.779 + 1.421 In(H) + 0.0096A – 0.000179A2 | 0.295 | 0.247 |
-| /Dokumente/Bundesnormen/NOR40121834/hauptdokument.img7is.png | = 1.561 + 1.177 In(H) + 0.0045A – 0.000140A2 | 0.304 | 0.268 |
-| /Dokumente/Bundesnormen/NOR40121834/hauptdokument.img8is.png | = 1.372 + 0.938 In(H) – 0.0152A - 0.000036A2 | 0.545 | 0.212 |
+| /Dokumente/Bundesnormen/NOR40161239/hauptdokument.img5is.png | = 1.832 + 1.838 In(H) + 0.0078A – 0.000172A2 | 0.391 | 0.236 |
+| /Dokumente/Bundesnormen/NOR40161239/hauptdokument.img6is.png | = 1.779 + 1.421 In(H) + 0.0096A – 0.000179A2 | 0.295 | 0.247 |
+| /Dokumente/Bundesnormen/NOR40161239/hauptdokument.img7is.png | = 1.561 + 1.177 In(H) + 0.0045A – 0.000140A2 | 0.304 | 0.268 |
+| /Dokumente/Bundesnormen/NOR40161239/hauptdokument.img8is.png | = 1.372 + 0.938 In(H) – 0.0152A – 0.000036A2 | 0.545 | 0.212 |
 | FEV1%FVC | = 118.993 – 3.0320H2 – 6.9053 In(A) | 0.249 | 5.318 |
 | TLC = (1.2413 + 0.0036A)VC | se 136se (VC) |
 | H = Größe [m], A = Alter[J] |
-| r2 = Bestimmheitsgrad, se= Standardabweichung der Regression |
+| r2 = Bestimmtheitsgrad, se= Standardabweichung der Regression |
 **2. Standardisierter FRAGEBOGEN bei Einwirkung durch**
 **ROHBAUMWOLL-, ROHHANF- ODER ROHFLACHSSTAUB**
 | Name ................................ | Versicherungsnummer ..................... |
@@ -2170,63 +2014,61 @@ für Arbeitnehmer/innen nach Vollendung des 50. Lebensjahres oder nach 10 Jahren
 | Plz./Wohnort ......................... | Männlich | ◻ |
 | Str./Nr. ............................ | Weiblich | ◻ |
 **Berufsvorgeschichte:**
-Haben Sie jemals gearbeitet in:
+Haben Sie jemals gearbeitet in
 | Kohlenbergwerken | ◻ | Asbestbetrieben | ◻ |
-| anderen Bergbauen | ◻ | Hanf- u. Juteverarbeitung | ◻ |
 | Steinbrüchen u. ähnl. | ◻ | anderen Staubberufen | ◻ |
 | Gießereien, Eisen- u. Stahlwerken | ◻ | anderen Baumwollbetrieben | ◻ |
-Wenn ”ja”, in welchem
-| Betrieb | Abteilung | von - bis | Jahre |
+**Wenn ”ja”, in welchem**
+| Betrieb | Abteilung | von – bis | Jahre |
 | derzeit |
-Krankheitsvorgeschichte:
+**Krankheitsvorgeschichte:**
 1. An welcher der folgenden Krankheiten haben Sie jemals gelitten?
 | Ja | Nein | Ja | Nein |
 | Bronchitis | ◻ | ◻ | Bronchialasthma | ◻ | ◻ |
 | Lungenentzündung | ◻ | ◻ | Andere Lungenerkrankungen | ◻ | ◻ |
 | Rippenfellentzündung | ◻ | ◻ | Herz-Kreislauf-Erkrankungen | ◻ | ◻ |
 | Tuberkulose | ◻ | ◻ |
-| 2. Hatten Sie in den vergangenen drei Jahren irgendeine Lungenerkrankung, welche | Ja | Nein |
-| Arbeitsunfähigkeit bedingt hat oder einen Krankenhausaufenthalt notwendig machte? | ◻ | ◻ |
+| 2. Hatten Sie in den vergangenen drei Jahren irgendeine Lungenerkrankung, | Ja | Nein |
+| welcheArbeitsunfähigkeit bedingt hat oder einen Krankenhausaufenthalt | ◻ | ◻ |
+| notwendig machte? |
 | Wenn ”ja”: |
 | Jahr | Krankheitsdauer | Auswurf | Ärztliche Diagnose |
 | weniger als 1 Woche | 1 Woche oder mehr | ja/nein |
 | Ja | Nein |
 | 3. Gibt es Lungenerkrankungen in Ihrer Familie? | ◻ | ◻ |
-| Wenn ”ja”, welche: |
+| Wenn”ja”, welche: |
 Husten:
 | nie | geleg. | öfter | meistens |
-| 4. Husten Sie in der Früh beim Aufstehen (z.B. nach der | ◻ | ◻ | ◻ | ◻ |
-| ersten Zigarette)? |
+| 4. Husten Sie in der Früh beim Aufstehen |
+| (z. B. nach der ersten Zigarette) | ◻ | ◻ | ◻ | ◻ |
 | 5. Husten Sie beim Gang ins Freie? | ◻ | ◻ | ◻ | ◻ |
 | 6. Husten Sie während der Nacht? | ◻ | ◻ | ◻ | ◻ |
 | 7. Husten Sie während des Tages? | ◻ | ◻ | ◻ | ◻ |
-| 8. Husten Sie an einem oder an mehreren bestimmten | ◻ | ◻ | ◻ | ◻ |
-| Tagen in d. Woche? | ◻ | ◻ | ◻ | ◻ |
-| Wenn ”öfter” oder ”meistens”: |
-| 9. Welche(r) Tag(e) ist (sind) das? |
+| 8. Husten Sie an einem oder an mehreren bestimmten Tagen in der Woche? | ◻ | ◻ | ◻ | ◻ |
+| Wenn „öfter“ oder „meistens“: | ◻ | ◻ | ◻ | ◻ |
+| 9. Welche(r) Tag(e) ist (sind) das |
 | Mo | Di | Mi | Do | Fr | Sa | So |
 | ◻ | ◻ | ◻ | ◻ | ◻ | ◻ | ◻ |
 **Auswurf:**
 | nie | geleg. | öfter | meistens |
-| 10. Haben Sie Auswurf in der Früh beim Aufstehen | ◻ | ◻ | ◻ | ◻ |
-| (z.B. nach der ersten Zigarette)? |
+| 10. Haben Sie Auswurf in der Früh beim Aufstehen |
+| (z.B.nach der ersten Zigarette)? | ◻ | ◻ | ◻ | ◻ |
 | 11. Haben Sie Auswurf beim Gang ins Freie? | ◻ | ◻ | ◻ | ◻ |
 | 12. Haben Sie Auswurf während der Nacht? | ◻ | ◻ | ◻ | ◻ |
 | 13. Haben Sie Auswurf während des Tages? | ◻ | ◻ | ◻ | ◻ |
-| 14. Haben sie in den vergangenen Jahren drei Wochen oder länger | Ja | Nein |
-| an Husten bzw. Auswurf gelitten? | ◻ | ◻ |
+| 14. Haben Sie in den vergangenen Jahren drei Wochen oder länger an Husten bzw. Auswurf gelitten? | Ja ◻ | Nein ◻ |
 | Wenn ”ja”: |
-| 15. Leiden Sie in einem Jahr drei Monate oder länger an Husten und Auswurf? | ◻ | ◻ |
+| 15. Haben Sie in einem Jahr drei Monate oder länger an Husten und Auswurf gelitten? | ◻ | ◻ |
 Atemnot (Beklemmung)
 | - ohne erkältet (verkühlt) zu sein: |
 | nie | geleg. | öfter | meistens |
 | 16. Haben Sie ein Gefühl der Beklemmung oder Atemnot? | ◻ | ◻ | ◻ | ◻ |
 | Wenn ”öfter” oder ”meistens”: |
 | 17. Haben Sie diese Beschwerden nur an einem oder mehreren | nein | manchmal | immer |
-| bestimmtenTagen in der Woche? | ◻ | ◻ | ◻ |
+| bestimmten Tagen in der Woche? | ◻ | ◻ | ◻ |
 | Wenn ”manchmal” oder ”immer”: |
-| 18. An welchem Tag der Woche treten diese Beschwerden | Mo | Di | Mi | Do | Fr | Sa | So |
-| auf? | ◻ | ◻ | ◻ | ◻ | ◻ | ◻ | ◻ |
+| 18. An welchem Tag der Woche treten diese | Mo | Di | Mi | Do | Fr | Sa | So |
+| Beschwerden auf? | ◻ | ◻ | ◻ | ◻ | ◻ | ◻ | ◻ |
 | 19. Zu welcher Zeit treten am Montag diese Beschwerden auf |
 | und wie lange dauern sie an? | Von ................... bis .................. |
 | 20. Zu welcher Zeit treten am Dienstag Beschwerden auf |
@@ -2261,31 +2103,3 @@ Atemnot (Beklemmung)
 | Zigarren am Tag | ................... |
 | Wie viele Jahre haben Sie geraucht? | ................... |
 | Wann haben Sie aufgehört zu rauchen? | ................... |
-**5. Einwirkung durch künstliche OPTISCHE STRAHLUNG**
-**a. Allgemeine Anamnese, Beschwerden:**
-Es ist besonders zu achten auf:
-Episoden von Juckreiz, Hautrötungen und das Auftreten von anderen Hauteffloreszenzen an exponierten Körperstellen,
-Vergrößerungen und Veränderungen von Hauteffloreszenzen oder Juckreiz an Hauteffloreszenzen,
-„Verblitzen“, starke Blendungen bei der Arbeit, Episoden von Augenrötungen, Veränderungen des Sehfeldes, Flimmern, Fleckensehen, Schleiersehen, Farbsehveränderungen, Skotome.
-Besonders zu berücksichtigen sind:
-eine besondere Empfindlichkeit gegenüber UV-Bestrahlung (Hautphototyp I nach Fitzpatrick; Personen mit photinduzierten (Anm.: richtig: photoinduzierten) oder photoaggravierten Dermatosen),
-eine deutliche Veränderung von Muttermalen, Pigmentveränderungen,
-maligne Melanome oder nicht-melanozytären Hauttumore (Basaliom, Plattenepithelkarzinom) in der Anamnese,
-ein genetisch bedingtes, erhöhtes Risiko an UV-induzierten Hauttumoren zu erkranken (z.B. Basalzellnävussydrom, Nävuszellnävussyndrom),
-der Einfluss von phototoxischen/photoallergischen/immunsuppresiven Medikamenten oder phototoxischen/photoallergischen Arbeitsstoffen,
-Auftreten von chronischen durch optische Strahlung induzierten Augenerscheinungen (z.B. Pterygium conjunctivae, Photokonkunktivitis (Anm.: richtig: Photokonjunktivitis), Photokeratitis, Linsentrübung).
-**b. Arbeitsanamnese:**
-Es ist gezielt zu fragen nach:
-der Tätigkeit und den Expositionsbedingungen (Expositionshöhe, Expositionsdauer),
-der zeitlichen Abfolge von beruflicher Exposition durch optische Strahlung und dem Auftreten von Symptomen an der Haut und an den Augen,
-der Verwendung von technischen und persönlichen Schutzmaßnahmen (insbesondere Schutzbrillen, Schutzbekleidung und Hautschutzmitteln),
-dem Status der Gefahreninformation und der Unterweisung in Schutzmaßnahmen.
-Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
-**c. Befunderhebung:**
-**Ällgemeine (Anm.: richtig: Allgemeine) ärztliche Untersuchung:**
-Inspektion beruflich exponierter Hautareale,
-Inspektion des äußeren Auges, zentrale Visusprüfung, Amsler-Test,
-ophthalmoskopische Untersuchung des Augenhintergrundes beidseits.
-Bei entsprechenden anamnestischen Hinweisen sowie bei pathologischen Befunden und bei Veränderungen von Muttermalen können weiterführende fachärztliche Untersuchungen angezeigt sein.
-**d. Zeitabstand:**
-Der empfohlene Zeitabstand zwischen den Untersuchungen beträgt zwei Jahre.
