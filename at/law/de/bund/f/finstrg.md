@@ -276,7 +276,7 @@ erlitten hat, jedoch in beiden Fällen nur, soweit die Haft nicht bereits auf ei
 (2) Für von der Finanzstrafbehörde zu ahndende Finanzvergehen von Verbänden sind die §§ 2, 3, 4 Abs. 1, 5, 10, 11 und 12 Abs. 2 des Verbandsverantwortlichkeitsgesetzes sinngemäß anzuwenden. Die Verbandsgeldbuße ist nach der für das Finanzvergehen, für das der Verband verantwortlich ist, angedrohten Geldstrafe zu bemessen. Im Übrigen gelten die Bestimmungen dieses Abschnittes, soweit sie nicht ausschließlich auf natürliche Personen anwendbar sind.
 
 ## Art. 1 § 29
-<!-- {"label":"Art. 1 § 29","id":"NOR40143679","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"Art. 1 § 29","id":"NOR40161300","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 **Selbstanzeige.**
 § 29. (1) Wer sich eines Finanzvergehens schuldig gemacht hat, wird insoweit straffrei, als er seine Verfehlung darlegt (Selbstanzeige). Die Darlegung hat, wenn die Handhabung der verletzten Abgaben- oder Monopolvorschriften den Zollämtern obliegt, gegenüber einem Zollamt, sonst gegenüber einem Finanzamt zu erfolgen. Sie ist bei Betretung auf frischer Tat ausgeschlossen.
@@ -287,7 +287,7 @@ erlitten hat, jedoch in beiden Fällen nur, soweit die Haft nicht bereits auf ei
 - c) wenn bei einem vorsätzlich begangenen Finanzvergehen die Selbstanzeige anläßlich einer finanzbehördlichen Nachschau, Beschau, Abfertigung oder Prüfung von Büchern oder Aufzeichnungen nicht schon bei Beginn der Amtshandlung erstattet wird.
 (4) Ungeachtet der Straffreiheit ist auf Verfall von Monopolgegenständen zu erkennen. Dies gilt auch für Behältnisse und Beförderungsmittel der im § 17 Abs. 2 lit. b bezeichneten Art, es sei denn, daß die besonderen Vorrichtungen entfernt werden können; die Kosten hat der Anzeiger zu ersetzen. Ein Wertersatz ist nicht aufzuerlegen.
 (5) Die Selbstanzeige wirkt nur für den Anzeiger und für die Personen, für die sie erstattet wird.
-(6) Wurde bereits einmal hinsichtlich desselben Abgabenanspruches, ausgenommen Vorauszahlungen, eine Selbstanzeige erstattet, so tritt strafbefreiende Wirkung der neuerlichen Selbstanzeige nur ein, wenn abgesehen von der Erfüllung der übrigen Voraussetzungen, die für die strafbefreiende Wirkung einer Selbstanzeige erforderlich sind, auch eine mit Bescheid der Abgabenbehörde festzusetzende Abgabenerhöhung von 25 % eines sich aus der neuerlichen Selbstanzeige ergebenden Mehrbetrages, sofern es sich bei diesem nicht um Vorauszahlungen handelt, rechtzeitig im Sinn des Abs. 2 entrichtet wird. Tritt Straffreiheit nicht ein, so entfällt ab diesem Zeitpunkt die Verpflichtung zur Entrichtung der Abgabenerhöhung. Allenfalls bis dahin entrichtete Beträge sind gutzuschreiben. Die Abgabenerhöhung gilt als Nebenanspruch im Sinne des § 3 Abs. 2 lit. c BAO.
+(6) Wurde bereits einmal hinsichtlich desselben Abgabenanspruches, ausgenommen Vorauszahlungen, eine Selbstanzeige erstattet, so tritt strafbefreiende Wirkung der neuerlichen Selbstanzeige nur ein, wenn abgesehen von der Erfüllung der übrigen Voraussetzungen, die für die strafbefreiende Wirkung einer Selbstanzeige erforderlich sind, auch eine mit Bescheid der Abgabenbehörde festzusetzende Abgabenerhöhung von 25 % eines sich aus der neuerlichen Selbstanzeige ergebenden Mehrbetrages, sofern es sich bei diesem nicht um Vorauszahlungen handelt, rechtzeitig im Sinn des Abs. 2 entrichtet wird. Tritt Straffreiheit nicht ein, so entfällt ab diesem Zeitpunkt die Verpflichtung zur Entrichtung der Abgabenerhöhung. Allenfalls bis dahin entrichtete Beträge sind gutzuschreiben. Die Abgabenerhöhung gilt als Nebenanspruch im Sinne des § 3 Abs. 2 lit. a BAO.
 (7) Wird eine Selbstanzeige betreffend Vorauszahlungen an Umsatzsteuer im Zuge der Umsatzsteuerjahreserklärung erstattet, bedarf es keiner Zuordnung der Verkürzungsbeträge zu den einzelnen davon betroffenen Voranmeldungszeiträumen.
 
 ## Art. 1 § 30
@@ -311,7 +311,7 @@ erlitten hat, jedoch in beiden Fällen nur, soweit die Haft nicht bereits auf ei
 (8) Die Abgabenerhöhung gilt als Nebenanspruch im Sinne des § 3 BAO.
 
 ## Art. 1 § 31
-<!-- {"label":"Art. 1 § 31","id":"NOR40144875","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"Art. 1 § 31","id":"NOR40161301","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 **Verjährung der Strafbarkeit.**
 § 31. (1) Die Strafbarkeit eines Finanzvergehens erlischt durch Verjährung. Die Verjährungsfrist beginnt, sobald die mit Strafe bedrohte Tätigkeit abgeschlossen ist oder das mit Strafe bedrohte Verhalten aufhört. Gehört zum Tatbestand ein Erfolg, so beginnt die Verjährungsfrist erst mit dessen Eintritt zu laufen. Sie beginnt aber nie früher zu laufen als die Verjährungsfrist für die Festsetzung der Abgabe, gegen die sich die Straftat richtet.
@@ -320,13 +320,13 @@ erlitten hat, jedoch in beiden Fällen nur, soweit die Haft nicht bereits auf ei
 (4) In die Verjährungsfrist werden nicht eingerechnet:
 - a) die Zeit, während der nach einer gesetzlichen Vorschrift die Verfolgung nicht eingeleitet oder fortgesetzt werden kann;
 - b) die Zeit, während der wegen der Tat gegen den Täter ein Strafverfahren bei der Staatsanwaltschaft, bei Gericht, bei einer Finanzstrafbehörde oder beim Bundesfinanzgericht geführt wird;
-- c) die Zeit, während der bezüglich des Finanzstrafverfahrens oder der mit diesem im Zusammenhang stehenden Abgaben- oder Monopolverfahren ein Verfahren beim Verfassungsgerichtshof oder beim Verwaltungsgerichtshof anhängig ist;
+- c) die Zeit von der Einbringung einer Beschwerde an den Verfassungsgerichtshof oder einer Revision an den Verwaltungsgerichtshof bezüglich des Finanzstrafverfahrens oder der mit diesem im Zusammenhang stehenden Abgaben- oder Monopolverfahren bis zur deren Erledigung;
 - d) die Probezeit nach § 203 Abs. 1 StPO sowie die Fristen zur Zahlung eines Geldbetrages samt allfälliger Schadensgutmachung und zur Erbringung gemeinnütziger Leistungen samt allfälligem Tatfolgenausgleich (§§ 200 Abs. 2 und 3, 201 Abs. 1 und 3 StPO).
 (5) Bei Finanzvergehen, für deren Verfolgung die Finanzstrafbehörde zuständig ist, erlischt die Strafbarkeit jedenfalls, wenn seit dem Beginn der Verjährungsfrist zehn Jahre und gegebenenfalls die in Abs. 4 lit. c genannte Zeit verstrichen sind. Bei Finanzvergehen nach § 49a FinStrG erlischt die Strafbarkeit jedenfalls, wenn dieser Zeitraum ab dem Ende der Anzeigefrist gemäß § 121a Abs. 4 BAO oder der Mitteilungsfrist nach § 109b Abs. 6 EStG 1988 verstrichen ist.
 (6) Die Bestimmungen der Abs. 1 bis 5 gelten dem Sinne nach auch für die Nebenbeteiligten (§ 76) und für das selbständige Verfahren (§§ 148 und 243).
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40088713","since":"2008-01-01","amended_by":"BGBl. I Nr. 44/2007"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40161302","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 **Verjährung der Vollstreckbarkeit.**
 § 32. (1) Die Vollstreckbarkeit von Strafen wegen Finanzvergehen erlischt durch Verjährung. Die Frist für die Verjährung beginnt mit der Rechtskraft der Entscheidung, in der auf die zu vollstreckende Strafe erkannt worden ist. Sie beträgt fünf Jahre.
@@ -336,7 +336,7 @@ erlitten hat, jedoch in beiden Fällen nur, soweit die Haft nicht bereits auf ei
 - b) Zeiten, für die dem Bestraften ein Aufschub des Vollzuges einer Freiheitsstrafe, es sei denn wegen Vollzugsuntauglichkeit, oder der Zahlung einer Geldstrafe oder eines Wertersatzes gewährt worden ist;
 - c) Zeiten, in denen der Bestrafte auf behördliche Anordnung angehalten worden ist;
 - d) Zeiten, in denen sich der Bestrafte im Ausland aufgehalten hat;
-- e) Zeiten, in denen bezüglich des Strafverfahrens ein Verfahren beim Verfassungsgerichtshof oder beim Verwaltungsgerichtshof anhängig ist.
+- e) Zeiten von der Einbringung einer Beschwerde an den Verfassungsgerichtshof oder einer Revision an den Verwaltungsgerichtshof bezüglich des Strafverfahrens bis zu deren Erledigung.
 (4) Der Vollzug der Freiheitsstrafe unterbricht die Verjährung. Hört die Unterbrechung auf, ohne daß der Bestrafte endgültig entlassen wird, so beginnt die Verjährungsfrist unbeschadet der Bestimmungen des Abs. 3 von neuem zu laufen.
 (5) Die Bestimmungen der Abs. 1 und 3 gelten dem Sinne nach auch für den Haftungsbeteiligten (§ 76 lit. b).
 
@@ -1471,9 +1471,9 @@ als strafbestimmender Wertbetrag hat der auf die Ware entfallende Abgabenbetrag 
 (4) Das Bundesfinanzgericht hat zunächst zu prüfen, ob ein von der Finanzstrafbehörde nicht aufgegriffener Grund zur Zurückweisung oder für einen Auftrag zur Mängelbehebung vorliegt, und hat erforderlichenfalls selbst sinngemäß nach den Abs. 1 und 2 mit Beschluss vorzugehen.
 
 ## Art. 1 § 157
-<!-- {"label":"Art. 1 § 157","id":"NOR40144934","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"Art. 1 § 157","id":"NOR40161303","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
-§ 157. Soweit für das Beschwerdeverfahren nicht besondere Regelungen getroffen werden, sind die für das verwaltungsbehördliche Finanzstrafverfahren geltenden Bestimmungen sinngemäß anzuwenden. Für die vom Bundesfinanzgericht mit Beschluss festzusetzenden Zwangs-, Ordnungs- und Mutwillensstrafen sowie deren Einhebung und zwangsweise Einbringung gilt § 287 BAO sinngemäß. Von der Durchführung einer mündlichen Verhandlung kann auch dann abgesehen werden, wenn das angefochtene Erkenntnis bereits aufgrund der Aktenlage aufzuheben ist. Die Bestimmung des § 131 ist mit der Maßgabe sinngemäß anzuwenden, dass die fachkundigen Laienrichter ihre Stimmen in alphabetischer Reihenfolge abgeben.
+§ 157. Soweit für das Beschwerdeverfahren nicht besondere Regelungen getroffen werden, sind die für das verwaltungsbehördliche Finanzstrafverfahren geltenden Bestimmungen sinngemäß anzuwenden. Für die vom Bundesfinanzgericht mit Beschluss festzusetzenden Zwangs-, Ordnungs- und Mutwillensstrafen sowie deren Einhebung und zwangsweise Einbringung gilt § 287 BAO sinngemäß. Die Bestimmung des § 131 ist mit der Maßgabe sinngemäß anzuwenden, dass die fachkundigen Laienrichter ihre Stimmen in alphabetischer Reihenfolge abgeben.
 
 ## Art. 1 § 158
 <!-- {"label":"Art. 1 § 158","id":"NOR40144935","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
@@ -1486,26 +1486,30 @@ als strafbestimmender Wertbetrag hat der auf die Ware entfallende Abgabenbetrag 
 § 159. Die Bestellung des Amtsbeauftragten gemäß § 124 Abs. 2 gilt auch für das Beschwerdeverfahren. Ist die Bestellung eines anderen Amtsbeauftragten erforderlich oder zweckmäßig oder ist noch kein Amtsbeauftragter bestellt worden, so hat der Vorstand der Finanzstrafbehörde anlässlich der Vorlage der Beschwerde an das Bundesfinanzgericht einen Amtsbeauftragten für das Beschwerdeverfahren zu bestellen.
 
 ## Art. 1 § 160
-<!-- {"label":"Art. 1 § 160","id":"NOR40144937","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"Art. 1 § 160","id":"NOR40161304","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
-§ 160. (1) Über Beschwerden gegen Erkenntnisse ist nach vorangegangener mündlicher Verhandlung zu entscheiden
-- a) im Verfahren vor dem Senat,
-- b) in sonstigen Beschwerdeverfahren, wenn dies der Beschwerdeführer in der Beschwerde beantragt hat oder wenn es das Bundesfinanzgericht für erforderlich hält,
-- c) im Verfahren gegen Jugendliche.
-(2) Über Beschwerden, die sich nicht gegen Erkenntnisse richten, ist ohne mündliche Verhandlung zu entscheiden.
+§ 160. (1) Über Beschwerden ist nach vorangegangener mündlicher Verhandlung zu entscheiden, es sei denn, die Beschwerde ist zurückzuweisen oder der angefochtene Bescheid bereits aufgrund der Aktenlage aufzuheben oder es ist nach § 161 Abs. 4 vorzugehen.
+(2) Das Bundesfinanzgericht kann von der Durchführung einer mündlichen Verhandlung absehen, wenn
+  - a) in der Beschwerde nur eine unrichtige rechtliche Beurteilung behauptet wird oder
+  - b) nur die Höhe der Strafe bekämpft wird oder
+  - c) im angefochtenen Bescheid eine 500 Euro nicht übersteigende Geldstrafe verhängt wurde oder
+  - d) sich die Beschwerde nicht gegen ein Erkenntnis richtet
+und keine Partei die Durchführung einer mündlichen Verhandlung in der Beschwerde beantragt hat. Ein solcher Antrag kann nur mit Zustimmung der anderen Parteien zurückgezogen werden.
+(3) Das Bundesfinanzgericht kann von der Durchführung oder Fortsetzung einer mündlichen Verhandlung absehen, wenn die Parteien ausdrücklich darauf bis zum Beginn der (fortgesetzten) Verhandlung verzichten.
+(4) Die mündliche Verhandlung ist öffentlich. Die Öffentlichkeit ist unter den Voraussetzungen des § 127 Abs. 2 auszuschließen. Die §§ 127 Abs. 4 und 134 sind sinngemäß anzuwenden.
 
 ## Art. 1 § 161
-<!-- {"label":"Art. 1 § 161","id":"NOR40144938","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"Art. 1 § 161","id":"NOR40161305","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 **3. Entscheidungen über Beschwerden.**
 § 161. (1) Das Bundesfinanzgericht hat, sofern die Beschwerde nicht gemäß § 156 mit Beschluss zurückzuweisen ist, grundsätzlich in der Sache selbst mit Erkenntnis zu entscheiden. Es ist berechtigt, sowohl im Spruch als auch hinsichtlich der Begründung des Erkenntnisses seine Anschauung an die Stelle jener der Finanzstrafbehörde zu setzen und das angefochtene Erkenntnis (den Bescheid) abzuändern oder aufzuheben, den angefochtenen Verwaltungsakt für rechtswidrig zu erklären oder die Beschwerde als unbegründet abzuweisen.
 (2) Anerkennt das Bundesfinanzgericht das Eigentumsrecht eines Verfallsbeteiligten, so ist der Verfall aufzuheben und auf den vom Täter, von den anderen an der Tat Beteiligten und vom Hehler zu leistenden Wertersatz zu erkennen, wobei diesen Personen die Stellung eines Beschuldigten zukommt, auch wenn sie selbst keine Beschwerde erhoben haben; werden Pfand- oder Zurückbehaltungsrechte anerkannt, so ist gleichfalls auf Wertersatz zu erkennen.
 (3) Eine Änderung des angefochtenen Erkenntnisses zum Nachteil des Beschuldigten oder der Nebenbeteiligten ist nur bei Anfechtung durch den Amtsbeauftragten zulässig. Überzeugt sich das Bundesfinanzgericht aus Anlass der Beschwerde, dass zum Nachteil eines anderen Beschuldigten oder Nebenbeteiligten, welcher keine Beschwerde eingebracht hat, das Gesetz unrichtig angewendet wurde, so hat es so vorzugehen, als wäre auch von diesen Personen eine Beschwerde eingebracht worden.
-(4) Das Bundesfinanzgericht kann auch die Aufhebung des angefochtenen Erkenntnisses (Bescheides) unter Zurückverweisung der Sache an die Finanzstrafbehörde mit Beschluss verfügen, wenn es umfangreiche Ergänzungen des Untersuchungsverfahrens für erforderlich hält; die Finanzstrafbehörde ist im weiteren Verfahren an die in der zurückverweisenden Beschwerdeentscheidung niedergelegte Rechtsanschauung gebunden. Für das neue verwaltungsbehördliche Erkenntnis gelten die Abs. 2 und 3 sinngemäß.
+(4) Das Bundesfinanzgericht kann auch die Aufhebung des angefochtenen Erkenntnisses (Bescheides) unter Zurückverweisung der Sache an die Finanzstrafbehörde mit Beschluss verfügen, wenn es umfangreiche Ergänzungen des Untersuchungsverfahrens für erforderlich hält; die Finanzstrafbehörde ist im weiteren Verfahren an die in dem zurückverweisenden Beschluss niedergelegte Rechtsanschauung gebunden. Für das neue verwaltungsbehördliche Erkenntnis gelten die Abs. 2 und 3 sinngemäß.
 (5) Säumnisbeschwerden sind mit Erkenntnis abzuweisen, wenn die Verspätung nicht auf ein überwiegendes Verschulden der Finanzstrafbehörde zurückzuführen ist.
 
 ## Art. 1 § 162
-<!-- {"label":"Art. 1 § 162","id":"NOR40144939","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"Art. 1 § 162","id":"NOR40161306","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 § 162. (1) Erkenntnisse des Bundesfinanzgerichtes haben im Namen der Republik zu ergehen.
 (2) Die Ausfertigung eines Erkenntnisses oder Beschlusses hat soweit zutreffend zu enthalten:
@@ -1517,11 +1521,11 @@ als strafbestimmender Wertbetrag hat der auf die Ware entfallende Abgabenbetrag 
 - f) die Zahlungsaufforderung;
 - g) im Verfahren vor einem Senat die Unterschrift des Vorsitzenden; in den übrigen Fällen die Unterschrift des Mitgliedes des Bundesfinanzgerichtes, das die Rechtsmittelentscheidung erlassen hat; an die Stelle der Unterschrift kann die Beglaubigung der Kanzlei treten, dass die Ausfertigung mit der Erledigung des betreffenden Geschäftsstückes übereinstimmt und das Geschäftsstück die eigenhändig beigesetzte Unterschrift aufweist;
 - h) das Datum der mündlichen Verkündung, sonst das Datum der Unterfertigung.
-(3) Der Spruch hat die Entscheidung in der Sache und die Entscheidung über die Kosten oder die Aufhebung des angefochtenen Erkenntnisses (Bescheides) unter Zurückverweisung der Sache an die Finanzstrafbehörde oder die Aufhebung der Entscheidung wegen Unzuständigkeit der Finanzstrafbehörde sowie den Ausspruch über die Zulässigkeit einer Revision an den Verwaltungsgerichtshof zu enthalten. Im Übrigen gelten für den Spruch, die Begründung und die Zahlungsaufforderung die §§ 138 und 139 sowie § 140 Abs. 5 sinngemäß. Auf die Möglichkeit der Erhebung einer Beschwerde an den Verfassungsgerichtshof ist hinzuweisen.
+(3) Der Spruch hat die Entscheidung in der Sache und die Entscheidung über die Kosten oder die Aufhebung des angefochtenen Erkenntnisses (Bescheides) unter Zurückverweisung der Sache an die Finanzstrafbehörde oder die Aufhebung der Entscheidung wegen Unzuständigkeit der Finanzstrafbehörde sowie den Ausspruch über die Zulässigkeit einer Revision an den Verwaltungsgerichtshof zu enthalten. Im Übrigen gelten für den Spruch, die Begründung und die Zahlungsaufforderung die §§ 138 und 139 sowie § 140 Abs. 5 sinngemäß.
 (4) Ausfertigungen von Erkenntnissen haben eine Belehrung über die Möglichkeit der Erhebung einer Beschwerde an den Verfassungsgerichtshof und einer ordentlichen oder außerordentlichen Revision an den Verwaltungsgerichtshof zu enthalten. Das Verwaltungsgericht hat ferner hinzuweisen:
-  - a) auf die bei der Einbringung einer solchen Beschwerde bzw. Revision einzuhaltenden Fristen;
-  - b) auf die gesetzlichen Erfordernisse der Einbringung einer solchen Beschwerde bzw. Revision durch einen bevollmächtigten Rechtsanwalt (bei Beschwerden) bzw. durch einen bevollmächtigten Rechtsanwalt oder Wirtschaftstreuhänder (bei Revisionen);
-  - c) auf die für eine solche Beschwerde bzw. Revision zu entrichtenden Eingabengebühren.
+- a) auf die bei der Einbringung einer solchen Beschwerde bzw. Revision einzuhaltenden Fristen;
+- b) auf die gesetzlichen Erfordernisse der Einbringung einer solchen Beschwerde bzw. Revision durch einen bevollmächtigten Rechtsanwalt (bei Beschwerden) bzw. durch einen bevollmächtigten Rechtsanwalt oder Wirtschaftstreuhänder (bei Revisionen);
+- c) auf die für eine solche Beschwerde bzw. Revision zu entrichtenden Eingabengebühren.
 
 ## Art. 1 § 163
 <!-- {"label":"Art. 1 § 163","id":"NOR40144940","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
@@ -1582,11 +1586,11 @@ und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Er
 § 169. Die Finanzstrafbehörde, vertreten durch den Amtsbeauftragten, kann gegen eine Entscheidung des Bundesfinanzgerichtes Revision gemäß Art. 133 B-VG an den Verwaltungsgerichtshof erheben. Dies kann sowohl zugunsten als auch zum Nachteil der durch die Entscheidung Betroffenen geschehen. Die Revisionsfrist beginnt mit der Zustellung der Entscheidung an den Amtsbeauftragten zu laufen.
 
 ## Art. 1 § 170
-<!-- {"label":"Art. 1 § 170","id":"NOR40144946","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"Art. 1 § 170","id":"NOR40161307","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 § 170. (1) Die Behörde, welche die Entscheidung erlassen hat, kann bis zum Eintritt der Verjährung der Strafbarkeit in der Entscheidung unterlaufene Schreib- und Rechenfehler oder andere offenbar auf einem ähnlichen Versehen beruhende tatsächliche Unrichtigkeiten berichtigen.
-(2) Die Oberbehörde kann Entscheidungen der Finanzstrafbehörden in Ausübung des Aufsichtsrechtes aus den Gründen des § 289 Abs. 1 lit. a bis d BAO aufheben. Entscheidungen der Spruchsenate dürfen in Ausübung des Aufsichtsrechtes nicht aufgehoben werden.
-(3) Die Oberbehörde, die Senate des Bundesfinanzgerichtes oder ein Richter des Bundesfinanzgerichtes können eine von ihnen erlassene Entscheidung unbeschadet der sich aus Abs. 1 ergebenden Befugnisse aus den Gründen des § 289 BAO ändern oder aufheben, wenn sie mit Revision beim Verwaltungsgerichtshof oder mit Beschwerde beim Verfassungsgerichtshof angefochten ist.
+(2) Die Oberbehörde kann Entscheidungen der Finanzstrafbehörden in Ausübung des Aufsichtsrechtes aus den Gründen des § 289 Abs. 1 lit. a bis d BAO aufheben. Entscheidungen der Spruchsenate oder deren Vorsitzenden dürfen in Ausübung des Aufsichtsrechtes nicht aufgehoben werden.
+(3) Die Senate des Bundesfinanzgerichtes oder ein Richter des Bundesfinanzgerichtes können eine von ihnen erlassene Entscheidung unbeschadet der sich aus Abs. 1 ergebenden Befugnisse aus den Gründen des § 289 BAO ändern oder aufheben, wenn sie mit Revision beim Verwaltungsgerichtshof oder mit Beschwerde beim Verfassungsgerichtshof angefochten ist.
 (4) Durch die Aufhebung einer Entscheidung tritt das Verfahren in die Lage zurück, in der es sich vor Erlassung der aufgehobenen Entscheidung befunden hat. Die Behörde, deren Entscheidung aufgehoben wurde, ist an die Rechtsansicht der aufhebenden Behörde gebunden. Eine Strafentscheidung darf jedoch für den Beschuldigten nicht nachteiliger sein als die aufgehobene Entscheidung. Maßnahmen gemäß Abs. 2 und 3 sind nur innerhalb eines Jahres nach Eintritt der Rechtskraft der Entscheidung zulässig. Auf die Ausübung der der Behörde gemäß Abs. 1 bis 3 zustehenden Rechte steht niemandem ein Anspruch zu.
 
 ## Art. 1 § 171
@@ -1618,7 +1622,7 @@ und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Er
 (2) In Grenznähe für verfallen erklärte Sachen, die raschem Verderben unterliegen, sind von Organen der Zollgrenzdienststellen auf kurzem Weg bestmöglich zu verwerten.
 
 ## Art. 1 § 175
-<!-- {"label":"Art. 1 § 175","id":"NOR40154161","since":"2014-01-01","amended_by":"BGBl. I Nr. 155/2013"} -->
+<!-- {"label":"Art. 1 § 175","id":"NOR40161308","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 **IX. Hauptstück.**
 **Vollzug der Freiheitsstrafen (Ersatzfreiheitsstrafen).**
@@ -1630,7 +1634,7 @@ und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Er
 (3) Die Finanzstrafbehörde hat zugleich den Leiter des zuständigen gerichtlichen Gefangenenhauses oder der Strafvollzugsanstalt um den Vollzug der Freiheitsstrafe zu ersuchen.
 (4) Eine gemäß § 142 Abs. 1 verhängte Haft ist beim Strafvollzug zu berücksichtigen.
 (5) Personen, die eine Freiheitsstrafe verbüßen, dürfen sich angemessen beschäftigen. Mit ihrer Zustimmung dürfen sie zu einer ihren Fähigkeiten und Kenntnissen entsprechenden Tätigkeit herangezogen werden.
-(6) Wird gegen die Verhängung einer Freiheitsstrafe Beschwerde an den Verfassungsgerichtshof oder an den Verwaltungsgerichtshof eingebracht, so ist mit dem Vollzug dieser Strafe bis zur Entscheidung des Gerichtshofes zuzuwarten, es sei denn, daß Fluchtgefahr (§ 86 Abs. 1 lit. a und Abs. 2) besteht.
+(6) Wird gegen die Verhängung einer Freiheitsstrafe Beschwerde an den Verfassungsgerichtshof oder Revision an den Verwaltungsgerichtshof eingebracht, so ist mit dem Vollzug dieser Strafe bis zur Entscheidung des Gerichtshofes zuzuwarten, es sei denn, daß Fluchtgefahr (§ 86 Abs. 1 lit. a und Abs. 2) besteht.
 
 ## Art. 1 § 176
 <!-- {"label":"Art. 1 § 176","id":"NOR40144950","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
@@ -1650,9 +1654,9 @@ und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Er
 (3) Gegen Bescheide, mit denen ein Antrag auf Aufschub des Strafvollzuges abgewiesen wird, ist die Beschwerde an das Bundesfinanzgericht zulässig.
 
 ## Art. 1 § 178
-<!-- {"label":"Art. 1 § 178","id":"NOR40144952","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"Art. 1 § 178","id":"NOR40161309","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
-§ 178. Der Aufschub des Strafvollzuges ist durch die Finanzstrafbehörde zu widerrufen, wenn sich herausstellt, daß die Voraussetzungen für seine Bewilligung nicht zugetroffen haben. Der Bestrafte ist aufzufordern, die Strafe unverzüglich anzutreten; im übrigen gilt § 175 Abs. 2 zweiter und dritter Satz sinngemäß. Der Aufschub ist auch zu widerrufen, wenn der Bestrafte versucht, sich dem Strafvollzug durch Flucht zu entziehen, oder wenn begründete Besorgnis besteht, daß er dies versuchen werde; in diesen Fällen gilt § 175 Abs. 2 letzter Satz sinngemäß.
+§ 178. Der Aufschub des Strafvollzuges ist durch die Finanzstrafbehörde zu widerrufen, wenn sich herausstellt, daß die Voraussetzungen für seine Bewilligung nicht zugetroffen haben. Der Bestrafte ist aufzufordern, die Strafe unverzüglich anzutreten; im übrigen gilt § 175 Abs. 2 zweiter und dritter Satz sinngemäß. Der Aufschub ist auch zu widerrufen, wenn der Bestrafte versucht, sich dem Strafvollzug durch Flucht zu entziehen, oder wenn begründete Besorgnis besteht, daß er dies versuchen werde; in diesen Fällen gilt § 175 Abs. 2 vierter Satz sinngemäß.
 
 ## Art. 1 § 179
 <!-- {"label":"Art. 1 § 179","id":"NOR40154158","since":"2013-08-01","amended_by":"BGBl. I Nr. 155/2013"} -->
@@ -1718,11 +1722,11 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 (8) Wird einem Antrag auf Wiederaufnahme des Finanzstrafverfahrens nicht stattgegeben, so gelten hinsichtlich des Kostenersatzes die Abs. 1 bis 5 und 7 sinngemäß.
 
 ## Art. 1 § 186
-<!-- {"label":"Art. 1 § 186","id":"NOR12043216","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 186","id":"NOR40161310","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 **XII. Hauptstück.**
 **Tilgung.**
-§ 186. (1) Bestrafungen durch Finanzstrafbehörden gelten mit Ablauf der im Abs. 3 genannten Fristen als getilgt. Mit der Tilgung erlöschen, sofern gesetzlich nicht anderes bestimmt ist, die kraft Gesetzes mit der Bestrafung verbundenen Folgen.
+§ 186. (1) Bestrafungen durch Finanzstrafbehörden gelten mit Ablauf der im Abs. 3 genannten Fristen als getilgt. Mit der Tilgung erlöschen, sofern gesetzlich nicht anderes bestimmt ist, die kraft Gesetzes mit der Bestrafung verbundenen Folgen. Dies gilt auch für Bestrafungen durch das Bundesfinanzgericht oder den Verwaltungsgerichtshof.
 (2) Getilgte Bestrafungen dürfen bei der Strafbemessung nicht berücksichtigt und in Auskünfte an Gerichte oder andere Behörden nicht aufgenommen werden. Der Bestrafte ist nicht verpflichtet, getilgte Bestrafungen auf Befragen vor Gericht oder einer anderen Behörde anzugeben.
 (3) Die Tilgungsfrist beginnt, sobald die Strafen vollzogen oder nachgesehen worden sind oder die Vollstreckbarkeit verjährt ist. Sie beträgt drei Jahre bei Bestrafungen wegen Finanzordnungswidrigkeiten und fünf Jahre bei Bestrafungen wegen aller übrigen Finanzvergehen.
 (4) Wird jemand rechtskräftig wegen eines Finanzvergehens bestraft, bevor eine oder mehrere frühere Bestrafungen wegen Finanzvergehen getilgt sind, so tritt die Tilgung aller Bestrafungen nur gemeinsam und zwar erst mit dem Ablauf der Tilgungsfrist ein, die am spätesten endet.
@@ -1819,17 +1823,17 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 (2) Die erfaßten Daten sind spätestens zwei Jahre nach rechtskräftiger Einstellung des Strafverfahrens, nach Eintritt der Tilgung oder nach Kenntnis des Todes der Person zu löschen.
 
 ## Art. 1 § 194d
-<!-- {"label":"Art. 1 § 194d","id":"NOR40144956","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"Art. 1 § 194d","id":"NOR40161311","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
-§ 194d. (1) Auskünfte aus dem Finanzstrafregister sind für finanzstrafrechtliche Zwecke allen Finanzstrafbehörden, Strafgerichten und Staatsanwaltschaften, dem Bundesfinanzgericht sowie dem Bundesministerium für Finanzen zu erteilen. Nur der zuständigen Finanzstrafbehörde und dem Bundesministerium für Finanzen sind auch Auskünfte zu erteilen, wenn eine Bestrafung bereits getilgt ist.
+§ 194d. (1) Auskünfte aus dem Finanzstrafregister sind für finanzstrafrechtliche Zwecke allen Finanzstrafbehörden, Strafgerichten und Staatsanwaltschaften, dem Bundesfinanzgericht sowie dem Bundesministerium für Finanzen zu erteilen. Nur den Finanzstrafbehörden, dem Bundesfinanzgericht und dem Bundesministerium für Finanzen sind auch Auskünfte zu erteilen, wenn eine Bestrafung bereits getilgt ist.
 (2) Anderen inländischen Stellen sind über rechtskräftige, noch nicht getilgte Bestrafungen Auskünfte zu erteilen, sofern eine gesetzliche Verpflichtung zur Auskunftserteilung besteht oder die Stellen Gesetze zu vollziehen haben, die an eine Bestrafung wegen eines Finanzvergehens Rechtsfolgen knüpfen. Ausländischen Stellen dürfen Auskünfte über die Daten von Bestraften und von Finanzvergehen nur insoweit erteilt werden, als diesen Stellen Amtshilfe gewährt werden kann.
 (3) Das Auskunftsrecht der Person, deren Daten erfaßt sind, richtet sich nach den für Betroffene geltenden Bestimmungen des Datenschutzgesetzes.
 
 ## Art. 1 § 194e
-<!-- {"label":"Art. 1 § 194e","id":"NOR12055665","since":"1997-01-01","amended_by":"BGBl. Nr. 757/1996"} -->
+<!-- {"label":"Art. 1 § 194e","id":"NOR40161312","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 § 194e. (1) Das Finanzstrafregister ist automationsunterstützt zu führen. Der Bundesminister für Finanzen hat den Beginn der Führung nach den technisch-organisatorischen Gegebenheiten mit Verordnung festzulegen.
-(2) Bei der Führung des Finanzstrafregisters ist die Bundesrechenzentrum GmbH als Dienstleister heranzuziehen. Die Bundesrechenzentrum GmbH hat den Finanzstrafbehörden und dem Bundesministerium für Finanzen im Umfang der gemäß § 194d eingeräumten Berechtigungen einen direkten Zugang zum Finanzstrafregister einzurichten.
+(2) Bei der Führung des Finanzstrafregisters ist die Bundesrechenzentrum GmbH als Dienstleister heranzuziehen. Die Bundesrechenzentrum GmbH hat den Finanzstrafbehörden, dem Bundesfinanzgericht und dem Bundesministerium für Finanzen im Umfang der gemäß § 194d eingeräumten Berechtigungen einen direkten Zugang zum Finanzstrafregister einzurichten.
 
 ## Art. 1 § 195
 <!-- {"label":"Art. 1 § 195","id":"NOR40088727","since":"2008-01-01","amended_by":"BGBl. I Nr. 44/2007"} -->
@@ -2230,11 +2234,11 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 (4) Der Täter ist nur auf Verlangen des in seinem Interesse an der Geheimhaltung Verletzten zu verfolgen.
 
 ## Art. 3 § 254
-<!-- {"label":"Art. 3 § 254","id":"NOR40148266","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"Art. 3 § 254","id":"NOR40161313","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 **ARTIKEL III.**
 **Bestimmungen für den Bereich des landesgesetzlichen und kommunalsteuerlichen Abgabenstrafrechts**
-§ 254. (1) Für den Bereich des landesgesetzlichen und kommunalsteuerlichen Abgabenstrafrechts gelten § 29 und das Verwaltungsstrafgesetz 1991 – VStG, BGBl. Nr. 52/1991.
+§ 254. (1) Für den Bereich des landesgesetzlichen und kommunalsteuerlichen Abgabenstrafrechts gelten § 29 sinngemäß und das Verwaltungsstrafgesetz 1991 – VStG, BGBl. Nr. 52/1991.
 (2) Abs. 1 gilt nicht für jene Fälle, in denen zur Durchführung des Strafverfahrens in erster Instanz eine Finanzstrafbehörde des Bundes zuständig ist. In diesen Fällen gelten für das Verfahren in allen Instanzen die verfahrensrechtlichen Bestimmungen des Art. I.
 
 ## Art. 4
