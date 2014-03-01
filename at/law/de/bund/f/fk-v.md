@@ -13,10 +13,10 @@ language_status: "official"
 # Fachkenntnisnachweis-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40086265","since":"2007-02-01"} -->
+<!-- {"label":"§ 1","id":"NOR40161240","since":"2014-03-01","amended_by":"BGBl. II Nr. 26/2014"} -->
 
 **Geltungsbereich**
-§ 1. (1) Diese Verordnung gilt für die Beschäftigung von Arbeitnehmern/Arbeitnehmerinnen in Arbeitsstätten, auf Baustellen oder an auswärtigen Arbeitsstellen im Sinn des ArbeitnehmerInnenschutzgesetzes (ASchG).
+§ 1. Diese Verordnung gilt für die Beschäftigung von Arbeitnehmern/Arbeitnehmerinnen in Arbeitsstätten, auf Baustellen oder an auswärtigen Arbeitsstellen im Sinn des ArbeitnehmerInnenschutzgesetzes (ASchG).
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40086266","since":"2007-02-01"} -->
@@ -155,13 +155,13 @@ Eine ergänzende theoretische Ausbildung ist nicht erforderlich. Zusätzliche pr
 (4) Die Ausbildungseinrichtung hat den Kursteilnehmern/Kursteilnehmerinnen Unterlagen zur Verfügung zu stellen, in denen insbesondere die maßgeblichen gesetzlichen Vorschriften sowie der aktuelle Stand der Richtlinien und Normen Berücksichtigung finden. Die Ausbildungseinrichtung hat geeignetes Lehrmaterial (wie Skripten, CD-Rom, Video) für das Selbststudium zur Verfügung zu stellen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40086274","since":"2007-02-01"} -->
+<!-- {"label":"§ 10","id":"NOR40161241","since":"2014-03-01","amended_by":"BGBl. II Nr. 26/2014"} -->
 
 **Prüfungen**
 § 10. (1) Die Ausbildungseinrichtung hat Prüfungen durchzuführen. Sie darf zu den Prüfungen nur Personen zulassen, die eine von ihr durchgeführte Ausbildung absolviert haben.
 (2) Die Prüfung muss aus einem theoretischen und einem praktischen Teil bestehen. Die Prüfung kann in Teilprüfungen abgelegt werden. Die Ausbildungseinrichtung hat zu gewährleisten, dass die Ausbildung bei normalem Ausbildungsgang innerhalb von zwei Jahren abgeschlossen werden kann.
 (3) Die Prüfung zur Erlangung eines Nachweises der Fachkenntnisse im Sinn dieser Verordnung muss alle zum jeweiligen Ausbildungsgebiet im Anhang 1 bis 6 angeführten Ausbildungsinhalte umfassen. Der theoretische sowie praktische Prüfungsteil zu kombinierten Ausbildungen (§ 7 Abs. 1) muss die Ausbildungsinhalte aller kombinierten Ausbildungsgebiete umfassen, der praktische Prüfungsteil muss zu jedem der kombinierten Ausbildungsgebiete abgelegt werden.
-(4) Theoretische und praktische Prüfungen sind vor einer Prüfungskommission abzulegen, der zumindest der/die Ausbildungsleiter/in und eine weitere Person des Lehrpersonals angehören.
+(4) Theoretische und praktische Prüfungen sind vor einer Prüfungskommission abzulegen, der zumindest zwei Personen des Lehrpersonals angehören.
 (5) Über die gesamte Prüfung ist ein Prüfungsprotokoll zu erstellen, das mindestens folgende Angaben zu enthalten hat:
 - 1. Art der Fachausbildung (Ausbildungsgebiet),
 - 2. Namen der Mitglieder der Prüfungskommission,
@@ -215,7 +215,7 @@ nachweist.
 (4) Auf Verlangen des in Abs. 1 genannten Bundesministeriums sind die in der Ausbildung verwendeten Lehrmittel, insbesondere Skripten und Unterlagen zum Selbststudium, und das Prüfungsprotokoll zur Einsichtnahme zu übermitteln.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40153518","since":"2013-08-01","amended_by":"BGBl. II Nr. 210/2013"} -->
+<!-- {"label":"§ 14","id":"NOR40161242","since":"2014-03-01","amended_by":"BGBl. II Nr. 26/2014"} -->
 
 **Ermächtigung von Ausbildungseinrichtungen**
 § 14. (1) Auf Antrag des Betreibers/der Betreiberin der Ausbildungseinrichtung hat der Bundesminister für Arbeit, Soziales und Konsumentenschutz die Ermächtigung zur Ausstellung von Zeugnissen gemäß § 63 Abs. 1 ASchG zu erteilen, wenn
@@ -230,6 +230,7 @@ nachweist.
 - 1. die in Abs. 1 genannten Voraussetzungen nicht mehr vorliegen,
 - 2. die nach Abs. 3 vorgeschriebenen Auflagen nicht eingehalten werden, oder
 - 3. gegen eine Verpflichtung nach §§ 10 bis 13 verstoßen wird.
+(5) Die Ermächtigung erlischt, wenn die ermächtigte Ausbildungseinrichtung fünf Jahre keine Ausbildung durchführt.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40086279","since":"2007-02-01"} -->

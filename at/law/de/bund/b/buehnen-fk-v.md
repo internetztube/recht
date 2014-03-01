@@ -78,13 +78,13 @@ Unterrichtseinheiten umfassen:
 (7) Als einschlägig im Sinne des Abs. 2 und 4 gilt eine Tätigkeit im Rahmen der bühnentechnischen oder beleuchtungstechnischen Umsetzung von Inszenierungen in Theaterbetrieben, sonstigen örtlich gebundenen Veranstaltungsstätten oder Produktionsstätten für Hörfunk- oder Fernsehaufnahmen, die über bühnentechnische oder beleuchtungstechnische Einrichtungen im Sinne dieser Verordnung verfügen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40153529","since":"2013-08-01","amended_by":"BGBl. II Nr. 210/2013"} -->
+<!-- {"label":"§ 4","id":"NOR40161245","since":"2014-03-01","amended_by":"BGBl. II Nr. 26/2014"} -->
 
 **Prüfungen**
 § 4. (1) Die Ausbildungseinrichtung hat Prüfungen durchzuführen. Sie darf zu den Prüfungen nur Personen zulassen, die eine von ihr durchgeführte Ausbildung gemäß §§ 2 und 3 absolviert haben.
 (2) Die Prüfung muss aus einem schriftlichen und einem praktischen Teil bestehen. Zusätzlich kann eine mündliche Prüfung durchgeführt werden. Die Prüfung kann in Teilprüfungen abgelegt werden. Die Ausbildungseinrichtung hat zu gewährleisten, dass die Ausbildung bei normalem Ausbildungsgang innerhalb von zwei Jahren abgeschlossen werden kann.
 (3) Die Prüfung zur Erlangung des Nachweises der Fachkenntnisse für bühnentechnische Vorbereitungs- und Organisationsarbeiten muss alle in § 2 Abs. 3 und 4 angeführten Gebiete umfassen, die Prüfung zur Erlangung des Nachweises der Fachkenntnisse für beleuchtungstechnische Vorbereitungs- und Organisationsarbeiten muss alle in § 2 Abs. 3 und 5 angeführten Gebiete umfassen.
-(4) Die praktische und, wird eine solche durchgeführt, die mündliche Prüfung ist vor einer Prüfungskommission abzulegen, der zumindest der/die Ausbildungsleiter/in und zwei weitere Personen des Lehrpersonals angehören.
+(4) Die praktische und, wird eine solche durchgeführt, die mündliche Prüfung ist vor einer Prüfungskommission abzulegen, der zumindest drei Personen des Lehrpersonals angehören.
 (5) Über die gesamte Prüfung ist ein Prüfungsprotokoll zu erstellen, das mindestens folgende Angaben zu enthalten hat:
 - 1. Art der Fachausbildung,
 - 2. Namen der Mitglieder der Prüfungskommission,
@@ -139,7 +139,7 @@ angeführten Ausbildungsinhalten entspricht, nachdem diese Person über die nich
 (4) Auf Verlangen sind die in den Kursen verwendeten Lehrmittel, insbesondere Skripten und Unterlagen zum Selbststudium, dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz zur Einsichtnahme zu übermitteln.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40044754","since":"2003-10-01"} -->
+<!-- {"label":"§ 8","id":"NOR40161246","since":"2014-03-01","amended_by":"BGBl. II Nr. 26/2014"} -->
 
 **Ermächtigung**
 § 8. (1) Auf Antrag des Betreibers/der Betreiberin der Ausbildungseinrichtung ist die Ermächtigung zur Ausstellung von Zeugnissen gemäß § 63 Abs. 1 ASchG in Verbindung mit § 5 dieser Verordnung zu erteilen, wenn
@@ -154,6 +154,7 @@ angeführten Ausbildungsinhalten entspricht, nachdem diese Person über die nich
 - 1. die in Abs. 1 genannten Voraussetzungen nicht mehr vorliegen,
 - 2. die nach Abs. 3 vorgeschriebenen Auflagen nicht eingehalten werden,
 - 3. gegen §§ 4 bis 7 verstoßen wird.
+(5) Die Ermächtigung erlischt, wenn die ermächtigte Ausbildungseinrichtung fünf Jahre keine Ausbildung durchführt.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40044755","since":"2003-10-01"} -->
