@@ -397,12 +397,12 @@ Wird ein einem Prüfungsgebiet entsprechender Unterrichtsgegenstand um einen von
 Bei vier Klausurarbeiten hat die Klausurprüfung eine weitere schriftliche Klausurarbeit nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten aus einem noch nicht gewählten Prüfungsgebiet gemäß Z 2 zu umfassen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40141682","since":"2012-09-01","amended_by":"BGBl. II Nr. 264/2012"} -->
+<!-- {"label":"§ 34","id":"NOR40161448","since":"2014-03-08","amended_by":"BGBl. II Nr. 47/2014"} -->
 
 **5. Abschnitt**
 **Schlussbestimmungen**
 **Übergangsbestimmungen**
-§ 34. (1) Die Verordnung über die Reifeprüfung in den allgemein bildenden höheren Schulen, BGBl. Nr. 432/1990, in der Fassung der Verordnung BGBl. II Nr. 211/2008, ist auf Reifeprüfungen bis zum Wirksamwerden dieser Verordnung gemäß § 35 Abs. 1 sowie auf die Wiederholung von solchen Reifeprüfungen auch über den Zeitpunkt dieses Wirksamwerdens hinaus weiterhin anzuwenden.
+§ 34. (1) Die Verordnung über die Reifeprüfung in den allgemein bildenden höheren Schulen, BGBl. Nr. 432/1990, in der Fassung der Verordnung BGBl. II Nr. 211/2008, ist auf Reifeprüfungen bis zum Wirksamwerden dieser Verordnung gemäß § 35 Abs. 1 sowie auf die Wiederholung von solchen Reifeprüfungen auch über den Zeitpunkt dieses Wirksamwerdens hinaus weiterhin mit der Maßgabe anzuwenden, dass abweichend von § 28 Abs. 2 Z 1 die Vorlage der Aufgabenstellungen für die schriftlichen Klausurarbeiten im Haupttermin im Schuljahr 2013/14 bis spätestens acht Wochen nach Beginn des zweiten Semesters zu erfolgen hat.
 (2) Abweichend von § 8 Abs. 1 hat die Themenfestlegung der vorwissenschaftlichen Arbeit hinsichtlich jener Prüfungskandidatinnen und Prüfungskandidaten, welche
 - 1. an Sonderformen gemäß § 36 Abs. 1 Z 1 im Schuljahr 2015/16 die letzte Schulstufe wiederholen, bis Ende September 2015 und
 - 2. an den übrigen Formen der allgemein bildenden höheren Schulen im Schuljahr 2014/15 die letzte Schulstufe wiederholen, bis Ende September 2014
@@ -410,7 +410,7 @@ zu erfolgen.
 (3) Abweichend von § 18 Abs. 3 sind bei Klausurarbeiten im Prüfungsgebiet „Mathematik“ bis zum Haupttermin 2017 sowie bei allfälligen Wiederholungen dieser Klausurarbeit über diesen Termin hinaus bei der Bearbeitung beider Aufgabenbereiche der Einsatz von herkömmlichen Schreibgeräten, Bleistiften, Lineal, Geo-Dreieck und Zirkel sowie die Verwendung von approbierten Formelsammlungen und elektronischen Hilfsmitteln zulässig.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40141683","since":"2012-09-01","amended_by":"BGBl. II Nr. 264/2012"} -->
+<!-- {"label":"§ 35","id":"NOR40161449","since":"2014-03-08","amended_by":"BGBl. II Nr. 47/2014"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 35. (1) Diese Verordnung, die §§ 17 Abs. 1, 27 Abs. 1 Z 11, 28 Abs. 2 Z 3 und 4 sowie 34 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 264/2012, tritt mit 1. September 2012 in Kraft und ist abweichend von diesem Zeitpunkt
@@ -418,3 +418,4 @@ zu erfolgen.
 - 2. hinsichtlich der übrigen Formen der allgemein bildenden höheren Schulen auf Reifeprüfungen mit Haupttermin ab 2015
 anzuwenden.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Unterricht, Kunst und Sport über die Reifeprüfung in den allgemein bildenden höheren Schulen, BGBl. Nr. 432/1990, in der Fassung der Verordnungen BGBl. Nr. 789/1992, BGBl. II Nr. 232/1998, BGBl. II Nr. 96/2000, BGBl. II Nr. 270/2004, BGBl. II Nr. 123/2007 und BGBl. II Nr. 211/2008, außer Kraft.
+(3) § 34 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 47/2014 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
