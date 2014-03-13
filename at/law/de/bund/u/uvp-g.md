@@ -630,7 +630,7 @@ Die Behörde hat dabei notwendige Ergänzungen des Ermittlungsverfahrens zu vorz
   - d) entgegen § 23 Abs. 1 und 2 Erhebungen, Kontrollen oder Probenahmen nicht ermöglicht oder behindert oder Auskünfte nicht erteilt oder verlangte Unterlagen nicht zur Verfügung stellt.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40151806","since":"2013-06-18","amended_by":"BGBl. I Nr. 95/2013"} -->
+<!-- {"label":"§ 46","id":"NOR40161424","since":"2014-03-13","amended_by":"BGBl. I Nr. 14/2014"} -->
 
 **Inkrafttreten, Außerkraftreten, Übergangsbestimmungen**
 § 46. (1) Dieses Bundesgesetz tritt, sofern im folgenden nichts anderes bestimmt wird, am 1. Juli 1994 in Kraft.
@@ -683,7 +683,7 @@ Die Behörde hat dabei notwendige Ergänzungen des Ermittlungsverfahrens zu vorz
 - 2. § 3 Abs. 1 und 2 des Verwaltungsgerichtsbarkeits-Übergangsgesetzes gilt auch für Überprüfungsanträge gemäß den §§ 3 Abs. 7a und 24 Abs. 5a in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 95/2013.
 - 3. Die § 3 Abs. 3, § 4 Abs. 2 und 4, sowie § 6 Abs. 2 und 4 des Verwaltungsgerichtsbarkeits-Übergangsgesetzes gelten sinngemäß.
 - 4. Verfahren, die mit Ablauf des 31. Dezember 2013 beim Umweltsenat auf Grund eines Devolutionsantrages gemäß § 73 Abs. 2 AVG anhängig sind, sind vom Bundesverwaltungsgericht als Säumnisbeschwerdeverfahren weiterzuführen.
-- 5. Beschwerden gegen Entscheidungen von Verwaltungsbehörden über Vorhaben nach § 23a, die nach dem 31. Dezember 2013 getroffen werden, in Verfahren, die vor dem 31. Dezember 2012 eingeleitet wurden und gegen die nach der bis zum 31. Dezember 2013 geltenden Rechtslage kein ordentliches Rechtsmittel zulässig gewesen wäre, kommt keine aufschiebende Wirkung zu. § 30 Abs. 2 und 3 VwGG gilt sinngemäß.
+- 5. Beschwerden gegen Entscheidungen von Verwaltungsbehörden über Vorhaben nach den §§ 23a oder 23b, die nach dem 31. Dezember 2013 getroffen werden, in Verfahren, die vor dem 31. Dezember 2012 eingeleitet wurden und gegen die nach der bis zum 31. Dezember 2013 geltenden Rechtslage kein ordentliches Rechtsmittel zulässig gewesen wäre, kommt keine aufschiebende Wirkung zu. § 30 Abs. 2 und 3 VwGG gilt sinngemäß.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40058763","since":"2005-01-01","amended_by":"BGBl. I Nr. 153/2004"} -->
