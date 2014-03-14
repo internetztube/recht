@@ -1,0 +1,28 @@
+---
+title: "Tabakwarenanmeldungsverordnung 2014"
+short: "Tabakwarenanmeldungsverordnung 2014"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 53/2014"
+source_id: "20008800"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Tabakwarenanmeldungsverordnung 2014
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40161516","since":"2014-03-14"} -->
+
+§ 1. Zigaretten aus den in § 29a Tabaksteuergesetz 1995 genannten Mitgliedstaaten, die nicht tabaksteuerfrei sind, hat der Steuerschuldner unter Bekanntgabe der Menge, der Sortenbezeichnung sowie sonstiger für die Abgabenerhebung erforderlicher Angaben mündlich anzumelden.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40161517","since":"2014-03-14"} -->
+
+§ 2. Der Reisende ist verpflichtet, sich für die Abgabe der Steueranmeldung unverzüglich nach der Einreise zu dem nach § 29a Abs. 2 Tabaksteuergesetz 1995 zuständigen Zollamt zu begeben. Die Tabaksteuer ist durch das zuständige Zollamt unverzüglich bescheidmäßig festzusetzen und ist unverzüglich zu entrichten.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40161518","since":"2014-03-14"} -->
+
+§ 3. Die Verordnung des Bundesministers für Finanzen betreffend die Anmeldung verbrauchsteuerpflichtiger Tabakwaren im privaten Reiseverkehr während der Dauer der Übergangsfristen (Tabakwarenanmeldungsverordnung), BGBl. II Nr. 169/2004, tritt außer Kraft.
