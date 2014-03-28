@@ -663,7 +663,7 @@ für je weitere 500 jugendliche Arbeitnehmer um ein Mitglied mehr, wobei Bruchte
 § 66. Jedem Wahlausschuß (§§ 14, 61) sind zur ordnungsgemäßen Erfüllung seiner Aufgaben insbesondere Räumlichkeiten, Kanzlei- und Geschäftserfordernisse sowie sonstige Sacherfordernisse im angemessenen Ausmaß vom Betriebsinhaber unentgeltlich zur Verfügung zu stellen. Zu den Sacherfordernissen zählen insbesondere der Aufwand für Wählerlisten, Stimmzettel, Wahlkuverts, Wahlkarten, Porto- und Reisekosten. Desgleichen hat der Betriebsinhaber unentgeltlich für die Instandhaltung der bereitgestellten Räume und Gegenstände zu sorgen. Soweit die Tätigkeit des Wahlausschusses dies erforderlich macht, ist der Betriebsinhaber überdies zur zeitweisen oder dauernden Beistellung von einem oder mehreren Mitarbeitern verpflichtet.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12115635","since":"1998-05-01"} -->
+<!-- {"label":"§ 67","id":"NOR40161632","since":"2014-03-28","amended_by":"BGBl. II Nr. 67/2014"} -->
 
 **Fristenberechnung**
 § 67. (1) Bei der Berechnung der in dieser Verordnung festgesetzten Fristen, die nach Tagen bestimmt sind, wird der Tag nicht mitgerechnet, in den der Zeitpunkt oder die Ereignung fällt, wonach sich der Anfang der Frist richten soll.
@@ -671,6 +671,7 @@ für je weitere 500 jugendliche Arbeitnehmer um ein Mitglied mehr, wobei Bruchte
 (3) Der Beginn und der Lauf einer Frist wird durch Sonn- und Feiertage, einen Samstag oder den Karfreitag nicht behindert.
 (4) Fällt das Ende einer Frist auf einen Sonn- oder Feiertag, auf einen Samstag oder den Karfreitag, so endet die Frist am nächstfolgenden Werktag. Ist der betreffende Werktag ein Samstag, so endet die Frist am folgenden Montag.
 (5) Die Tage des Postenlaufes werden in die Frist nicht eingerechnet.
+(4) § 55, § 59 Abs. 1 sowie § 60 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 67/2014 treten mit 1. April 2014 in Kraft.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12115636","since":"1998-05-01"} -->
