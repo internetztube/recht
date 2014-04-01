@@ -553,10 +553,10 @@ sowie für je weitere 500 vertretene Arbeitnehmer je einen weiteren Delegierten.
 § 54. Umfaßt ein Unternehmen mindestens zwei Betriebe im Sinne des § 52 Abs. 1, die eine wirtschaftliche Einheit bilden und vom Unternehmen zentral verwaltet werden (§ 4 Abs. 2 PBVG), so ist ein Zentraljugendvertrauensrat (§ 54 Abs. 1 Z 4 PBVG) zu wählen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12115623","since":"1998-05-01"} -->
+<!-- {"label":"§ 55","id":"NOR40161629","since":"2014-04-01","amended_by":"BGBl. II Nr. 67/2014"} -->
 
 **Jugendliche Arbeitnehmer**
-§ 55. Jugendliche Arbeitnehmer im Sinne dieser Verordnung sind Arbeitnehmer, die das 18. Lebensjahr noch nicht vollendet haben.
+§ 55. (1) Jugendliche Arbeitnehmer im Sinne dieser Verordnung sind Arbeitnehmer, die das 18. Lebensjahr noch nicht vollendet haben, sowie Lehrlinge, die das 21. Lebensjahr noch nicht vollendet haben.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR12115624","since":"1998-05-01"} -->
@@ -598,22 +598,19 @@ für je weitere 500 jugendliche Arbeitnehmer um ein Mitglied mehr, wobei Bruchte
 (3) Wird nur ein Wahlvorschlag eingebracht, so sind die Mitglieder des Organs der Jugendvertretung mit einfacher Mehrheit der abgegebenen Stimmen zu wählen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12115627","since":"1998-05-01"} -->
+<!-- {"label":"§ 59","id":"NOR40161630","since":"2014-04-01","amended_by":"BGBl. II Nr. 67/2014"} -->
 
 **Aktives Wahlrecht**
-§ 59. (1) Wahlberechtigt sind alle jugendlichen Arbeitnehmer ohne Unterschied der Staatsbürgerschaft, die am Tag der Wahlausschreibung (§ 57) das 18. Lebensjahr noch nicht vollendet haben und an diesem Tag sowie am Tag der Wahl im Betrieb beschäftigt sind.
+§ 59. (1) Wahlberechtigt sind alle jugendlichen Arbeitnehmer des Betriebes, die am Tag der Wahlausschreibung sowie am Tag der Wahl im Betrieb beschäftigt sind.
 (2) Für die Wahlberechtigung zum Personaljugendvertrauensrat (Zentraljugendvertrauensrat) ist erforderlich, daß der Arbeitnehmer am Tag der Wahlausschreibung im Wirkungsbereich des Personalausschusses (im Unternehmen) beschäftigt ist.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12115628","since":"1998-05-01"} -->
+<!-- {"label":"§ 60","id":"NOR40161631","since":"2014-04-01","amended_by":"BGBl. II Nr. 67/2014"} -->
 
 **Passives Wahlrecht**
-§ 60. (1) Wählbar sind alle Arbeitnehmer im Wirkungsbereich des Organs der Jugendvertretung, die
-  - 1. a) österreichische Staatsbürger oder
-  - b) Angehörige von Staaten sind, die Mitgliedstaaten der Europäischen Union oder Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind, und
-- 2. am Tag der Wahl das 21. Lebensjahr noch nicht vollendet haben und
-- 3. seit mindestens sechs Monaten im Betrieb oder im Unternehmen beschäftigt sind und
-- 4. abgesehen vom Erfordernis der österreichischen Staatsbürgerschaft und des Alters vom Wahlrecht zum Nationalrat nicht ausgeschlossen sind (§ 22 Nationalrats-Wahlordnung 1992, BGBl. Nr. 471).
+§ 60.(1) Wählbar sind alle Arbeitnehmer im Wirkungsbereich des Organs der Jugendvertretung, die
+- 1. am Tag der Wahl das 23. Lebensjahr noch nicht vollendet haben und
+- 2. am Tag der Wahl seit mindestens sechs Monaten im Betrieb oder im Unternehmen beschäftigt sind.
 (2) § 13 Abs. 2 und 3 ist sinngemäß anzuwenden.
 
 ## § 61
