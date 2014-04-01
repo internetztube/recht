@@ -73,12 +73,12 @@ Eine gesonderte Kundmachung dieser Richtwerte durch die Bundesministerin für Ju
 (2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
 
 ## Art. 2 § 2
-<!-- {"label":"Art. 2 § 2","id":"NOR40096855","since":"2008-04-01"} -->
+<!-- {"label":"Art. 2 § 2","id":"NOR40180175","since":"2014-04-01"} -->
 
 **Artikel 2**
 **Inkrafttreten, Übergangsbestimmung, Vollziehung**
-**(Anm.: aus BGBl. I Nr. 50/2008, zu § 5, BGBl. Nr. 800/1993)**
-§ 2. § 5 des Richtwertgesetzes in der Fassung dieses Bundesgesetzes gilt für die Höhe der Richtwerte ab dem 1. April 2008; für die Richtwerthöhe vor diesem Zeitpunkt gilt diese Bestimmung in ihrer früheren Fassung.
+**(Anm.: aus BGBl. I Nr. 12/2016, zu § 5, BGBl. Nr. 800/1993)**
+§ 2. § 5 des Richtwertgesetzes in der Fassung dieses Bundesgesetzes gilt für die Höhe der Richtwerte ab dem 1. April 2014; für die Richtwerthöhe vor diesem Zeitpunkt gilt diese Bestimmung in ihrer früheren Fassung.
 
 ## Art. 10 § 2
 <!-- {"label":"Art. 10 § 2","id":"NOR40048045","since":"2005-01-01"} -->
