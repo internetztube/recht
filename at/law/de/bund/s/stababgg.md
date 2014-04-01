@@ -36,28 +36,12 @@ language_status: "official"
 (6) Für Kreditinstitute gemäß § 1 mit Sitz in einem anderen Mitgliedstaat (§ 2 Z 5 BWG), die in Österreich im Wege einer Zweigstelle tätig sind, ist eine fiktive Bilanzsumme des dieser Zweigstelle zuzurechnenden Geschäftsvolumens nach den Bestimmungen des Abs. 1 bis 5 zu errechnen und bildet diese die Bemessungsgrundlage.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40124208","since":"2011-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40161363","since":"2014-04-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 **Höhe der Stabilitätsabgabe**
 § 3. Die Stabilitätsabgabe beträgt für jene Teile der Bemessungsgrundlage gemäß § 2,
-- 1. die einen Betrag von einer Milliarde Euro überschreiten und 20 Milliarden Euro nicht überschreiten, 0,055%,
-- 2. die einen Betrag von 20 Milliarden Euro überschreiten, 0,085%.
-
-## § 4
-<!-- {"label":"§ 4","id":"NOR40155735","since":"2014-01-01"} -->
-
-**Stabilitätsabgabe für Derivate**
-§ 4. (1) Die Stabilitätsabgabe für Derivate beträgt 0,013% der Bemessungsgrundlage gemäß Abs. 2.
-(2) Bemessungsgrundlage ist das Geschäftsvolumen sämtlicher dem Handelsbuch nach Art. 102 der Verordnung (EU) Nr. 575/2013 zugeordneter Derivate gemäß Anhang II der Verordnung (EU) 575/2013 zuzüglich aller verkauften Optionen des Handelsbuches. Das Geschäftsvolumen ist zum Nennwert gemäß Art. 94 Abs. 2 der Verordnung (EU) Nr. 575/2013 zu berechnen. Ausgenommen sind Handelsbücher gemäß Art. 94 der Verordnung (EU) Nr. 575/2013. Bei zweiseitigen Derivatgeschäften, bei denen Kauf und Verkauf in einem Vertrag determiniert werden, ist für die Berechnung der Steuer jeweils nur ein Teil des Derivatgeschäftes zu berücksichtigen. Maßgeblich für die Stabilitätsabgabe für die Kalenderjahre 2011, 2012 und 2013 ist jeweils das durchschnittliche Geschäftsvolumen des Jahres 2010, wobei der Durchschnitt aus den am 31. März, 30. Juni, 30. September und 31. Dezember ausgewiesenen Beständen zu bilden ist. Ab dem darauf folgenden Kalenderjahr ist jeweils das durchschnittliche Geschäftsvolumen des Kalenderjahres, das ein Jahr vor dem Kalenderjahr liegt, für das die Stabilitätsabgabe zu entrichten ist, maßgeblich, wobei der Durchschnitt aus den am 31. März, 30. Juni, 30. September und 31. Dezember ausgewiesenen Beständen zu bilden ist.
-(3) Bei ab dem Jahr 2010 neu gegründeten Kreditinstituten, die nicht unter Abs. 4 fallen, ist das durchschnittliche Geschäftsvolumen jenes Geschäftsjahres, das im Jahr vor dem Kalenderjahr endet, für das die Stabilitätsabgabe zu entrichten ist, zugrunde zu legen.
-(4) Ist zwischen dem nach Abs. 2 maßgeblichen Jahr und dem Jahr, für das die Stabilitätsabgabe zu entrichten ist, Vermögen durch eine Umgründung im Sinne des Umgründungssteuergesetzes (UmgrStG), BGBl. Nr. 699/1991, im Wege der gesellschaftsrechtlichen Gesamtrechtsnachfolge auf ein Kreditinstitut im Sinne des § 1 übergegangen, ist das dem übertragenen Vermögen zuzuordnende Geschäftsvolumen gemäß Abs. 2 beim Rechtsnachfolger zu erfassen. Beim Rechtsvorgänger ist dieses Geschäftsvolumen zum Abzug zu bringen.
-(5) Für Kreditinstitute gemäß § 1 mit Sitz in einem anderen Mitgliedstaat (§ 2 Z 5 BWG), die in Österreich im Wege einer Zweigstelle tätig sind, ist das dieser Zweigstelle zuzurechnende Geschäftsvolumen nach den Bestimmungen des Abs. 1 bis 4 zu errechnen und bildet dieses die Bemessungsgrundlage.
-
-## § 5
-<!-- {"label":"§ 5","id":"NOR40124210","since":"2011-01-01"} -->
-
-**Wesentliche Änderung der Verhältnisse**
-§ 5. Beträgt im Geschäftsjahr, das im Jahr 2011 endet, sowohl die durchschnittliche Bilanzsumme (§ 2) als auch das durchschnittliche Geschäftsvolumen der Derivate (§ 4) weniger als die Hälfte oder mehr als das Eineinhalbfache der durchschnittlichen Bilanzsumme (§ 2) und des durchschnittlichen Geschäftsvolumens der Derivate (§ 4) jenes Geschäftsjahres, das im Jahr 2010 endet, dann sind als Bemessungsgrundlage für die Stabilitätsabgabe im Jahr 2012 und im Jahr 2013 die durchschnittliche Bilanzsumme (§ 2) und das durchschnittliche Geschäftsvolumen der Derivate (§ 4) jenes Geschäftsjahres, das im Jahr 2011 endet, zugrunde zu legen. Dies gilt nicht, wenn die Verringerung oder Erhöhung der durchschnittlichen Bilanzsumme (§ 2) und des durchschnittlichen Geschäftsvolumens der Derivate (§ 4) auf eine Umgründung im Sinne des Umgründungssteuergesetzes (UmgrStG), BGBl. Nr. 699/1991, die mit einem Stichtag ab dem Jahr 2010 wirksam geworden ist, zurückzuführen ist. Tritt die Verringerung oder Erhöhung der durchschnittlichen Bilanzsumme (§ 2) und des durchschnittlichen Geschäftsvolumens der Derivate (§ 4) in dem Geschäftsjahr ein, das im Jahr 2012 endet, ist der Stabilitätsabgabe 2013 die durchschnittliche Bilanzsumme (§ 2) und das durchschnittliche Geschäftsvolumen der Derivate (§ 4) jenes Geschäftsjahres, das im Jahr 2012 endet, zugrunde zu legen.
+- 1. die einen Betrag von einer Milliarde Euro überschreiten und 20 Milliarden Euro nicht überschreiten, 0,09%,
+- 2. die einen Betrag von 20 Milliarden Euro überschreiten, 0,11%.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40124211","since":"2011-01-01"} -->
@@ -76,14 +60,25 @@ language_status: "official"
 (3) Bei Neugründung eines Kreditinstitutes nach dem 31. Oktober eines Kalenderjahres ist die Stabilitätsabgabe dieses Kalenderjahres erstmals zum 31. Jänner des Folgejahres zu entrichten. Die Abgabenerklärung für dieses Kalenderjahr ist bis zum 31. Jänner des Folgejahres abzugeben.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40137518","since":"2012-04-01","amended_by":"BGBl. I Nr. 22/2012"} -->
+<!-- {"label":"§ 7a","id":"NOR40161364","since":"2014-04-01"} -->
 
 § 7a. (1) Zusätzlich zur Abgabenschuld der Stabilitätsabgabe wird für die Kalenderjahre 2012 bis 2017 ein Sonderbeitrag zur Stabilitätsabgabe erhoben. Der Sonderbeitrag zur Stabilitätsabgabe beträgt
   - a) 50% des jeweils am 31. Juli 2012 bzw. am 31. Oktober 2012 zu entrichtenden Betrages im Sinne des § 7 Abs. 2;
-  - b) 25% der in den Kalenderjahren 2013 bis 2017 zu entrichtenden Beträge im Sinne des § 7 Abs. 2.
+  - b) 25% der im Kalenderjahr 2013 zu entrichtenden Beträge im Sinne des § 7 Abs. 2.
+  - c) 25% des am 31. Jänner 2014, 55% des jeweils am 30. April 2014 und am 31. Juli 2014, sowie 60% des am 31. Oktober 2014 zu entrichtenden Betrages im Sinne des § 7 Abs. 2.
+  - d) 45% der in den Kalenderjahren 2015 bis 2017 zu entrichtenden Beträge im Sinne des § 7 Abs. 2.
 Auf den Sonderbeitrag zur Stabilitätsabgabe sind die §§ 6, 7 und 8 sinngemäß anzuwenden.
 (2) Der Sonderbeitrag zur Stabilitätsabgabe ist eine ausschließliche Bundesabgabe.
 (3) Beim Bundesministerium für Finanzen wird für den Zeitraum 2012 bis 2017 ein Verwaltungsfonds „Fonds für Maßnahmen gemäß FinStaG“ eingerichtet. Dieser wird vom Bundesminister für Finanzen verwaltet. Das Aufkommen aus dem Sonderbeitrag zur Stabilitätsabgabe fließt in den „Fonds für Maßnahmen gemäß FinStaG“ und ist im Rahmen dieses Fonds zweckgebunden für Maßnahmen, die im Bundesgesetz über Maßnahmen zur Sicherung der Stabilität des Finanzmarktes, BGBl. I Nr. 136/2008, vorgesehen sind, zu verwenden.
+
+## § 7b
+<!-- {"label":"§ 7b","id":"NOR40161366","since":"2014-04-01"} -->
+
+§ 7b. (1) Abweichend von § 6 Abs. 2 erster Satz entsteht die Abgabenschuld für das Kalenderjahr 2014 mit 1. April 2014. Der zum 31. Jänner 2014 zu entrichtende Betrag gemäß § 7 Abs. 2 stellt eine Vorauszahlung auf die Stabilitätsabgabe dar.
+(2) Für das Kalenderjahr 2014 berechnet sich die Stabilitätsabgabe wie folgt:
+- 1. Für das erste Kalendervierteljahr ist das Stabilitätsabgabegesetz in der Fassung vor dem Bundesgesetz BGBl. I Nr. 13/2014 anzuwenden mit der Maßgabe, dass ein Viertel der durchschnittlichen unkonsolidierten Bilanzsumme gemäß § 2 Abs. 2 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 184/2013 für das Geschäftsjahr 2013 die Bemessungsgrundlage für den Steuersatz gemäß § 3 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 13/2014 bildet. Für die Berechnung der Stabilitätsabgabe für das erste Kalendervierteljahr ist § 3 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 13/2014 mit der Maßgabe anzuwenden, dass an die Stelle des Betrages von einer Milliarde ein Betrag von 250 Millionen und an die Stelle des Betrages von 20 Milliarden ein Betrag von fünf Milliarden tritt. Ein Viertel des durchschnittlichen Geschäftsvolumens der Derivate gemäß § 4 Abs. 2 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 13/2014 des Kalenderjahres 2013 bildet die Bemessungsgrundlage für den Steuersatz gemäß § 4 Abs. 1 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 13/2014.
+- 2. Für das zweite bis vierte Kalendervierteljahr ist die Stabilitätsabgabe gemäß §§ 2 und 3 zu berechnen mit der Maßgabe, dass drei Viertel der durchschnittlichen unkonsolidierten Bilanzsumme gemäß § 2 Abs. 2 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 184/2013 für das Geschäftsjahr 2013 die Bemessungsgrundlage für den Steuersatz gemäß § 3 bilden. Für die Berechnung der Stabilitätsabgabe für das zweite bis vierte Kalendervierteljahr ist § 3 mit der Maßgabe anzuwenden, dass an die Stelle des Betrages von einer Milliarde ein Betrag von 750 Millionen und an die Stelle des Betrages von 20 Milliarden ein Betrag von 15 Milliarden tritt.
+- 3. Die errechnete Steuer gemäß Z 1 ist mit der errechneten Steuer gemäß Z 2 zu addieren und bildet die Abgabenschuld für das Jahr 2014.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40124213","since":"2011-01-01"} -->
