@@ -250,8 +250,10 @@ durchzuführen.
 ## § 14h
 <!-- {"label":"§ 14h","id":"NOR40173750","since":"2014-04-01","amended_by":"BGBl. I Nr. 52/2013"} -->
 
+**2a. Unterabschnitt**
+**Implementierung der kapazitätsorientierten, studierendenbezogenen Universitätsfinanzierung**
 **Zugangsregelungen in besonders stark nachgefragten Studien**
-§ 14h. (1) Für die in Abs. 2 geregelten Bachelor- und Diplomstudien dargestellt auf Studienfeldebene (ISCED 3) wird eine österreichweite Anzahl an Studienplätzen für Studienanfängerinnen und –anfänger pro Studienjahr und Studienfeld festgelegt. Die Festlegung erfolgt unter Berücksichtigung der Bedürfnisse des jeweiligen wissenschaftlichen oder künstlerischen Faches mit dem Ziel, eine ausreichende Anzahl von Studienplätzen unter im internationalen Vergleich qualitativ adäquaten Studienbedingungen zur Verfügung zu stellen. Insbesondere sind unter Berücksichtigung der Bedürfnisse des jeweiligen wissenschaftlichen oder künstlerischen Faches die Betreuungsrelationen zu verbessern.
+§ 14h. (1) Für die in Abs. 2 geregelten Bachelor- und Diplomstudien dargestellt auf Studienfeldebene (ISCED 3) wird eine österreichweite Anzahl an Studienplätzen für Studienanfängerinnen und -anfänger pro Studienjahr und Studienfeld festgelegt. Die Festlegung erfolgt unter Berücksichtigung der Bedürfnisse des jeweiligen wissenschaftlichen oder künstlerischen Faches mit dem Ziel, eine ausreichende Anzahl von Studienplätzen unter im internationalen Vergleich qualitativ adäquaten Studienbedingungen zur Verfügung zu stellen. Insbesondere sind unter Berücksichtigung der Bedürfnisse des jeweiligen wissenschaftlichen oder künstlerischen Faches die Betreuungsrelationen zu verbessern.
 (2) Folgende Anzahl an Studienplätzen für Studienanfängerinnen und –anfänger pro Studienjahr und Studienfeld muss österreichweit zur Verfügung gestellt werden:
 | Studienfeld | Gesamt |
 | Architektur und Städteplanung* | 2.020 |
@@ -267,7 +269,7 @@ durchzuführen.
 (6) Vor der Festlegung des Aufnahme- oder Auswahlverfahrens durch das Rektorat ist dem Senat die Möglichkeit zur Stellungnahme innerhalb von zwei Wochen zu geben. Die Festlegung durch das Rektorat hat bis spätestens 30. April zu erfolgen, um ab dem darauffolgenden Studienjahr wirksam zu werden.
 (7) Das Aufnahme- bzw. Auswahlverfahren hat insbesondere folgende Vorgaben zu berücksichtigen:
 - 1. Überprüfung der für das den Ausbildungserfordernissen des jeweiligen Studiums entsprechenden leistungsbezogenen Kriterien,
-- 2. Sicherung der Zugänglichkeit für nichttraditionelle Studienwerberinnen und –werber,
+- 2. Sicherung der Zugänglichkeit für nichttraditionelle Studienwerberinnen und -werber,
 - 3. rechtzeitige Zurverfügungstellung des Prüfungsstoffes auf der Homepage der Universität (bei Aufnahmeverfahren vor der Zulassung spätestens vier Monate vor dem Prüfungstermin, bei Auswahlverfahren nach der Zulassung spätestens zu Beginn des betreffenden Semesters) und
 - 4. eine mehrstufige Gestaltung der Aufnahme- oder Auswahlverfahren. Allfällige mündliche Komponenten können nur ein Teil der Aufnahme- oder Auswahlverfahren sein und dürfen nicht zu Beginn des Aufnahme- oder Auswahlverfahrens stattfinden. Weiters dürfen die mündlichen Komponenten nicht das alleinige Kriterium für das Bestehen des Aufnahme- oder Auswahlverfahrens sein.
 Für die Durchführung der Aufnahme- oder Auswahlverfahren ist § 41 B-GlBG anzuwenden.
