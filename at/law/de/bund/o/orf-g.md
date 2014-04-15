@@ -710,7 +710,7 @@ nicht betraut werden.
 (2) Bei der Auswahl von Bewerbern um eine ausgeschriebene Stelle sowie bei der Beförderung von Dienstnehmern ist in erster Linie die fachliche Eignung zu berücksichtigen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40150523","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
+<!-- {"label":"§ 28","id":"NOR40161860","since":"2014-04-15","amended_by":"BGBl. I Nr. 23/2014"} -->
 
 **Publikumsrat**
 § 28. (1) Zur Wahrung der Interessen der Hörer und Seher ist am Sitz des Österreichischen Rundfunks ein Publikumsrat einzurichten.
@@ -733,11 +733,10 @@ nicht betraut werden.
 - 6. die Akademie der Wissenschaften bestellt ein Mitglied.
 (4) Der Bundeskanzler hat für die weiteren Mitglieder Vorschläge von Einrichtungen bzw. Organisationen, die für die nachstehenden Bereiche bzw. Gruppen repräsentativ sind, einzuholen: die Hochschulen, die Bildung, die Kunst, der Sport, die Jugend, die Schüler, die älteren Menschen, die behinderten Menschen, die Eltern bzw. Familien, die Volksgruppen, die Touristik, die Kraftfahrer, die Konsumenten und der Umweltschutz.
 (5) Der Bundeskanzler hat die in Frage kommenden Einrichtungen und Organisationen gemäß Abs. 4 durch Verlautbarung im „Amtsblatt zur Wiener Zeitung“ zur Erstattung von Dreier-Vorschlägen einzuladen und die eingelangten Vorschläge öffentlich bekannt zu machen.
-(Anm.: Abs. 6 bis 10 aufgehoben durch VfGH, BGBl. I Nr. 97/2011)
-(11) Der Bundeskanzler hat nach Bestellung der Mitglieder gemäß Abs. 10 siebzehn weitere Mitglieder aus den eingelangten Vorschlägen zu den in Abs. 4 genannten Bereichen bzw. Gruppen zu bestellen, wobei für jeden Bereich ein Mitglied zu bestellen ist.
+(6) Der Bundeskanzler hat siebzehn weitere Mitglieder aus den eingelangten Vorschlägen zu den in Abs. 4 genannten Bereichen bzw. Gruppen zu bestellen, wobei für jeden Bereich ein Mitglied zu bestellen ist.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40150524","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
+<!-- {"label":"§ 29","id":"NOR40161861","since":"2014-04-15","amended_by":"BGBl. I Nr. 23/2014"} -->
 
 **Funktionsdauer, Vorsitz und Beschlussfassung**
 § 29. (1) Die Funktionsperiode des Publikumsrates dauert vier Jahre vom Tag seines ersten Zusammentrittes an gerechnet, jedenfalls aber bis zu dem Tag, an dem der neue Publikumsrat zusammentritt.
@@ -745,15 +744,15 @@ nicht betraut werden.
 (3) Der Publikumsrat ist vom Vorsitzenden, im Verhinderungsfall von seinem Stellvertreter wenigstens dreimal jährlich, ansonsten binnen 14 Tagen, wenn dies wenigstens ein Viertel seiner Mitglieder oder ein Viertel der Mitglieder des Stiftungsrates verlangt, zu einer Sitzung einzuberufen.
 (4) Der Publikumsrat fasst seine Beschlüsse bei Anwesenheit von mindestens der Hälfte der Mitglieder und mit der einfachen Mehrheit der abgegebenen Stimmen. Für Beschlüsse gemäß § 41 Abs. 1 ist eine Zweidrittelmehrheit erforderlich. Die für den Stiftungsrat geltenden Bestimmungen zur Feststellung der Beschlussfähigkeit bei Nichtbestellung und über die Vertretung im Fall der Verhinderung bei einer Sitzung gelten sinngemäß.
 (5) Hat ein Mitglied des Publikumsrates drei aufeinander folgenden Einladungen zu einer Sitzung ohne genügende Entschuldigung keine Folge geleistet oder tritt bei einem Mitglied nachträglich ein Ausschlussgrund gemäß § 28 Abs. 2 ein, so hat dies nach seiner Anhörung der Publikumsrat durch Beschluss festzustellen. Diese Feststellung hat den Verlust der Mitgliedschaft zur Folge und es ist unverzüglich für den Rest der Funktionsperiode ein neues Mitglied zu bestellen.
-(6) Scheidet ein Mitglied des Publikumsrates vor Ablauf seiner Funktionsperiode aus seiner Funktion, so ist für den Rest der Funktionsperiode ein neues Mitglied zu bestellen. Scheidet ein gemäß § 28 Abs. 6 bis 10 oder Abs. 11 bestelltes Mitglied vorzeitig aus, so hat der Bundeskanzler die Einrichtungen bzw. Gruppen des vom ausgeschiedenen Mitglied vertretenen Bereiches zur Erstattung von Vorschlägen aufzufordern. Die Vorschläge sind ohne Verzug zu erstatten. Aus den eingelangten Vorschlägen hat der Bundeskanzler ein Mitglied zu bestellen.
+(6) Scheidet ein Mitglied des Publikumsrates vor Ablauf seiner Funktionsperiode aus seiner Funktion, so ist für den Rest der Funktionsperiode ein neues Mitglied zu bestellen. Scheidet ein gemäß § 28 Abs. 6 bestelltes Mitglied vorzeitig aus, so hat der Bundeskanzler die Einrichtungen bzw. Gruppen des vom ausgeschiedenen Mitglied vertretenen Bereiches zur Erstattung von Vorschlägen aufzufordern. Die Vorschläge sind ohne Verzug zu erstatten. Aus den eingelangten Vorschlägen hat der Bundeskanzler ein Mitglied zu bestellen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40119469","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 30","id":"NOR40161862","since":"2014-04-15","amended_by":"BGBl. I Nr. 23/2014"} -->
 
 **Aufgaben des Publikumsrats**
 § 30. (1) Dem Publikumsrat obliegt
 - 1. die Erstattung von Empfehlungen hinsichtlich der Programmgestaltung und von Vorschlägen für den technischen Ausbau;
-- 2. die Bestellung von sechs Mitgliedern des Stiftungsrates, wobei drei Mitglieder aus den auf Grund der Ergebnisse der Direktwahl bestellten sechs Mitgliedern des Publikumsrates stammen müssen und jedenfalls je ein Mitglied aus den Bereichen der gesetzlich anerkannten Kirchen und Religionsgesellschaften, der Hochschulen und der Kunst zu bestellen ist;
+- 2. die Bestellung von sechs Mitgliedern des Stiftungsrates;
 - 3. die Anrufung der Regulierungsbehörde;
 - 4. die Genehmigung von Beschlüssen des Stiftungsrates, mit denen die Höhe des Programmentgelts (Radioentgelt, Fernsehentgelt) festgelegt wird;
 - 5. die Erstattung von Vorschlägen zur Erfüllung des gesetzlichen Auftrages in den in diesem Gesetz vorgesehenen Fällen, und Stellungnahme zur Anrechnung von Programmanteilen für Volksgruppen. Dazu können vom Publikumsrat Vertreter der Volksgruppenbeiräte angehört werden;
