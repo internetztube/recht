@@ -13,18 +13,24 @@ language_status: "official"
 # Gewebeentnahmeeinrichtungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40099012","since":"2008-06-14"} -->
+<!-- {"label":"§ 1","id":"NOR40162042","since":"2014-04-23","amended_by":"BGBl. II Nr. 87/2014"} -->
 
-**Anwendungsbereich**
-§ 1. (1) Diese Verordnung findet Anwendung auf den Betrieb von Entnahmeeinrichtungen gemäß § 2 Z 14 des Gewebesicherheitsgesetzes (GSG), BGBl. I Nr. 49/2008.
-(2) Die Begriffsbestimmungen des § 2 Gewebesicherheitsgesetzes (GSG), BGBl. I Nr. 49/2008, finden auch für diese Verordnung Anwendung.
+**Anwendungsbereich und Begriffsbestimmungen**
+§ 1. (1) Diese Verordnung findet Anwendung auf den Betrieb von Entnahmeeinrichtungen gemäß § 2 Z 14 des Gewebesicherheitsgesetzes (GSG), BGBl. I Nr. 49/2008, in der jeweils geltenden Fassung.
+(2) Die Begriffsbestimmungen des § 2 des Gewebesicherheitsgesetzes finden auch auf diese Verordnung Anwendung.
+(3) Darüber hinaus bedeuten:
+- 1. Direktverwendung: jegliches Verfahren, bei dem Zellen gespendet und verwendet werden, ohne in eine Gewebebank aufgenommen zu werden;
+- 2. Keimzellen: alle Gewebe und Zellen, die für die Verwendung zur medizinisch unterstützten Fortpflanzung bestimmt sind;
+- 3. entwicklungsfähige Zellen: befruchtete Eizellen und daraus entwickelte Zellen;
+- 4. Partnerspende: die Spende von Keimzellen von Personen verschiedenen Geschlechts, die in einer Ehe oder Lebensgemeinschaft leben;
+- 5. Standardarbeitsanweisung (SOP): eine schriftliche Anweisung zur Beschreibung der einzelnen Schritte eines spezifischen Verfahrens, einschließlich der zu verwendenden Materialien und Methoden sowie des erwarteten Endprodukts.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40099013","since":"2008-06-14"} -->
+<!-- {"label":"§ 2","id":"NOR40162043","since":"2014-04-23","amended_by":"BGBl. II Nr. 87/2014"} -->
 
-**Personal**
-§ 2. (1) Die Entnahmeeinrichtungen haben dafür zu sorgen, dass jede Gewinnung von Zellen oder Geweben durch Personen erfolgt, die ein Schulungsprogramm erfolgreich absolviert haben, das von einem klinischen Team, welches im Hinblick auf die zu entnehmende Gewebeart über ausreichend klinische Erfahrung verfügt, entsprechend dem Stand der Wissenschaften und Technik spezifiziert wurde.
-(2) Die Entnahmeeinrichtungen haben über alle Schulungsmaßnahmen Aufzeichnungen zu führen.
+**Qualifikation**
+§ 2. (1) Die Entnahmeeinrichtungen haben dafür zu sorgen, dass jede Gewinnung von Zellen oder Geweben durch Personen erfolgt, die über ausreichende klinische Erfahrung verfügen und ein Schulungsprogramm erfolgreich absolviert haben, das von einem Entnahmeteam, welches im Hinblick auf die zu entnehmende Gewebeart über ausreichend klinische Erfahrung verfügt, entsprechend dem Stand der Wissenschaften und Technik spezifiziert wurde.
+(2) Die Entnahmeeinrichtungen haben über alle Schulungsmaßnahmen Aufzeichnungen zu führen, in denen insbesondere Datum, Dauer, Ort, Inhalt sowie sämtliche Vortragenden und Teilnehmenden angeführt sind. Die Durchführung jeder Schulungsveranstaltung ist durch die Unterschrift der/des Vortragenden sowie der Teilnehmerinnen/Teilnehmer zu bestätigen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40099014","since":"2008-06-14"} -->
@@ -55,17 +61,18 @@ language_status: "official"
 (6) Bei autologen lebenden Spendern sind die gleichen Auswahlkriterien und Mindestanforderungen an Laboruntersuchungen zu erfüllen wie bei einem allogenen lebenden Spender. Bei positiven Testergebnissen können die Gewebe bzw. Zellen oder daraus gewonnene Produkte gelagert, verarbeitet und reimplantiert werden, sofern geeignete isolierte Lagereinrichtungen vorhanden sind, um jegliches Risiko einer Kreuzkontamination mit anderen Transplantaten und/oder einer Kontamination mit Adventiv-Agenzien und/oder einer Verwechslung zu vermeiden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40099015","since":"2008-06-14"} -->
+<!-- {"label":"§ 4","id":"NOR40162044","since":"2014-04-23","amended_by":"BGBl. II Nr. 87/2014"} -->
 
 **Laboruntersuchungen**
 § 4. (1) Jeder lebende Spender von Zellen oder Geweben muss folgenden Laboruntersuchungen unterzogen werden:
-- 1. AIDS/HIV-Infektion: HIV-Antikörperbestimmung gemäß der Verordnung über Qualitätskontrolle und Qualitätssicherung in der HIV-Diagnostik und die bei der Vornahme von HIV-Tests einzuhaltende Vorgangsweise, BGBl. Nr. 772/1994, zuletzt geändert durch BGBl. II Nr. 221/2004,
+- 1. AIDS/HIV-Infektion: HIV-Antikörperbestimmung gemäß der Verordnung über Qualitätskontrolle und Qualitätssicherung in der HIV-Diagnostik und die bei der Vornahme von HIV-Tests einzuhaltende Vorgangsweise, BGBl. Nr. 772/1994, in der jeweils geltenden Fassung,
 - 2. Hepatitis B: Anti HBc und HBsAg,
 - 3. Hepatitis C: Anti-HCV-Ab und
 - 4. Syphilis: Test gemäß Abs. 5.
 Für autologe Spender gelten dieselben Testanforderungen.
 (2) Bei verstorbenen Spendern ist eine Bestimmung auf HIV-, HBVund HCV-Genome mittels NAT sowie ein Syphilistest gemäß Abs. 5 durchzuführen.
-(3) HTLV-I-Antikörpertests sind bei Spendern vorzunehmen, die in Gebieten mit hoher Inzidenz leben oder aus solchen stammen oder deren Sexualpartner oder Eltern aus solchen Gebieten stammen.
+(2a) Auf Grundlage einer schriftlichen Risikobewertung ist von der Entnahmeeinrichtung unter Berücksichtigung anerkannter wissenschaftlicher Grundsätze und Anforderungen schriftlich festzulegen, für welche Spenden welche mikrobiologischen Testungen erforderlich sind.
+(3) HTLV-I-Antikörpertests sind bei Spendern vorzunehmen, die in Gebieten mit hoher Prävalenz leben oder aus solchen stammen oder deren Sexualpartner oder Eltern aus solchen Gebieten stammen.
 (4) Ist der Anti-HBc-Test positiv und der HBsAg negativ, sind weitere Untersuchungen zur Risikobewertung erforderlich, um die klinische Verwendbarkeit festzustellen.
 (5) Zum Ausschluss einer Infektion mit Treponema Pallidum ist entweder eine Bestimmung auf Treponema Pallidum-Genome mittels NAT oder ein validierter Testalgorithmus einzusetzen. Ein spezifischer oder nichtspezifischer nichtreaktiver Test kann die Freigabe der Gewebe bzw. Zellen ermöglichen. Wird ein nichtspezifischer Test durchgeführt, steht ein reaktives Testergebnis der Entnahme oder Freigabe nicht entgegen, sofern ein spezifischer Test zur Bestätigung von Treponema nichtreaktiv ist. Ein Spender, dessen Probe auf einen spezifischen Treponema-Test reagiert, ist einer Risikobewertung zu unterziehen, um die klinische Verwendbarkeit festzustellen.
 (6) Je nach der Vorgeschichte des Spenders und den Merkmalen der gespendeten Gewebe bzw. Zellen können auf Grundlage einer Risikobewertung zusätzliche Laboruntersuchungen erforderlich sein.
@@ -80,9 +87,9 @@ Gewebe und Zellen von Spendern mit mehr als 50%-iger Plasmaverdünnung darf nur 
 (12) Können die Gewebe und Zellen langfristig gelagert werden, ist bei allogenen lebenden Spendern nach 180 Tagen eine erneute Probenahme und ein Wiederholungstest durchzuführen. Bei wiederholter Testung kann die Spenderprobe bis zu 30 Tage vor und sieben Tage nach der Spende entnommen werden.
 (13) Können Gewebe und Zellen allogener lebender Spender nicht langfristig gelagert werden und ist deshalb keine Wiederholungsprobenahme möglich, findet Abs. 14 Anwendung.
 (14) Wird bei einem lebenden Spender (ausgenommen Spender von Knochenmarkstammzellen und peripheren Blutstammzellen) die „Spendenprobe“, wie in Abs. 11 definiert, zusätzlich mittels Nukleinsäure-Amplifikationsverfahren (NAT) auf HIV, HBV und HCV getestet, kann der Test einer Wiederholungsblutprobe entfallen. Der Wiederholungstest kann auch entfallen, wenn die Verarbeitung einen Inaktivierungsschritt umfasst, der für die betreffenden Viren validiert worden ist.
-(15) Bei der Entnahme von Knochenmark und peripheren Blutstammzellen sind die Blutproben innerhalb von 30 Tagen vor der Spende zur Testung zu entnehmen.
+(15) Bei der Entnahme von Knochenmark und peripheren Blutstammzellen sind die Blutproben innerhalb von 30 Tagen vor der Spende zur Testung zu entnehmen, wobei das Testergebnis vor der Spende vorzuliegen hat.
 (16) Handelt es sich bei dem Spender um ein Neugeborenes, ist der biologische Spendertest an der Mutter vorzunehmen, sofern dadurch ein unnötiger Eingriff am Neugeborenen vermieden werden kann.
-(17) Von allen entnommenen Proben sind in ausreichender Menge Rückstellmuster anzulegen, sodass zumindest eine zweimalige Wiederholung der freigaberelevanten Laboruntersuchungen möglich ist. Die Rückstellmuster sind an die jeweilige Gewebebank zu übermitteln.
+(17) Jede Entnahmeeinrichtung hat im Voraus – basierend auf einer Risikoevaluierung – zu definieren, ob und in welcher Menge Rückstellproben von geeigneten Körperflüssigkeiten oder Geweben und Zellen des Spenders anzulegen sind, um zu gewährleisten, dass eine zumindest zweimalige Wiederholung der freigaberelevanten Laboruntersuchungen möglich ist. Die Rückstellproben sind an die jeweilige Gewebebank zu übermitteln.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40099016","since":"2008-06-14"} -->
@@ -105,7 +112,7 @@ Gewebe und Zellen von Spendern mit mehr als 50%-iger Plasmaverdünnung darf nur 
 (15) Für alle Tätigkeiten müssen die Spezifikationen aller kritischen Betriebsmittel und Reagenzien sowie Spezifikationen für das Verpackungsmaterial festgelegt werden. Kritische Betriebsmittel und Reagenzien müssen dokumentierten Anforderungen und Spezifikationen entsprechen und gegebenenfalls den Anforderungen des Medizinproduktegesetzes, BGBl. Nr. 657/1996, zuletzt geändert durch die Bundesgesetze BGBl. I Nr. 153/2005 und BGBl. I Nr. 6/2007, der Richtlinie 93/42/EWG des Rates vom 14. Juni 1993 über Medizinprodukte und der Richtlinie 98/79/EG des Europäischen Parlaments und des Rates vom 27. Oktober 1998 über In-vitro-Diagnostika oder – bei einer Beschaffung in Drittländern – gleichwertige Standards erfüllen. Das gesamte beteiligte Personal ist auf geeignete Weise im Umgang mit kritischen Betriebsmitteln und Reagenzien zu schulen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40099017","since":"2008-06-14"} -->
+<!-- {"label":"§ 6","id":"NOR40162045","since":"2014-04-23","amended_by":"BGBl. II Nr. 87/2014"} -->
 
 **Dokumentation**
 § 6. (1) Für jeden Spender ist eine Spenderdokumentation mit folgenden Angaben anzulegen:
@@ -124,9 +131,10 @@ Gewebe und Zellen von Spendern mit mehr als 50%-iger Plasmaverdünnung darf nur 
 - 3. Beschreibung und Identifizierung der entnommenen Gewebe bzw. Zellen (einschließlich der zur Testung entnommenen Zellen),
 - 4. Identität der für diese Entnahme zuständigen Person, einschließlich deren Unterschrift,
 - 5. Datum, Uhrzeit (wenn zweckdienlich, Beginn und Ende), Ort der Entnahme und das verwendete Verfahren (SOP), einschließlich etwaiger Zwischenfälle; gegebenenfalls Umgebungsbedingungen in der Entnahmeeinrichtung (Beschreibung des Bereichs, wo die Entnahme stattfand),
-- 6. bei verstorbenen Spendern Beschreibung der Bedingungen, unter denen die Leiche aufbewahrt wird: gekühlt (oder nicht), Zeitpunkt des Beginns und des Endes der Kühlung,
-- 7. Identifizierung/Chargennummern der verwendeten Reagenzien und Transportlösungen und
-- 8. bei Zellkulturen zur autologen Verwendung auch die Möglichkeit von Arzneimittelallergien des Empfängers.
+- 6. bei verstorbenen Spenderinnen/Spendern Ort und Zeitpunkt des Todes und Beschreibung der Bedingungen, unter denen die Leiche aufbewahrt wird: gekühlt (oder nicht), Zeitpunkt des Beginns und des Endes der Kühlung,
+- 7. Identifizierung/Chargennummern der verwendeten Reagenzien und Transportlösungen,
+- 8. bei Zellkulturen zur autologen Verwendung auch die Möglichkeit von Arzneimittelallergien des Empfängers und
+- 9. werden Samenzellen außerhalb einer Entnahmeeinrichtung gewonnen, ist dies im Entnahmebericht anzugeben; dieser hat in diesem Falle Datum und Uhrzeit der Spende zu enthalten.
 (3) Der Entnahmebericht sowie die Dokumentationsinhalte gemäß Abs. 1 Z 3, 4, 5, 6, 7 und 8 sind der jeweiligen Gewebebank zu übermitteln.
 (4) Die für eine vollständige Rückverfolgbarkeit erforderlichen Aufzeichnungen über die Spende sind mindestens 30 Jahre nach der klinischen Verwendung oder dem Verfalldatum in geeigneter Weise aufzubewahren. Alle Aufzeichnungen müssen während des gesamten angegebenen Aufbewahrungszeitraums klar und erkennbar sein, vor unbefugter Änderung geschützt werden, in diesem Zustand aufbewahrt werden und leicht abrufbar sein.
 
@@ -168,7 +176,7 @@ Kann eine dieser Informationen nicht auf der Primärverpackung angegeben werden,
 (2) Für alle Kennzeichnungsvorgänge muss die Entnahmeeinrichtung über SOPs verfügen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40099021","since":"2008-06-14"} -->
+<!-- {"label":"§ 10","id":"NOR40162046","since":"2014-04-23","amended_by":"BGBl. II Nr. 87/2014"} -->
 
 **Standardarbeitsanweisungen (SOPs)**
 § 10. (1) Jede Entnahmeeinrichtung hat über Standardarbeitsanweisungen (SOPs) für
@@ -177,32 +185,42 @@ Kann eine dieser Informationen nicht auf der Primärverpackung angegeben werden,
 - 3. die Bewertung der in § 3 aufgeführten Auswahlkriterien für Spender, und
 - 4. die Bewertung der für Spender vorgeschriebenen Labortests
 zu verfügen.
-(2) Die Entnahmeeinrichtung muss weiters über SOPs für die Entnahme, Verpackung, Kennzeichnung und Weitergabe von Geweben und Zellen an die Gewebebank oder, im Falle der Direktverwendung von Geweben und Zellen, an das für ihre Verwendung verantwortlichen klinischen Team oder, im Falle von Gewebe- bzw. Zellproben, an das Labor für die Testdurchführung verfügen.
+(2) Die Entnahmeeinrichtung muss weiters über SOPs für die Entnahme, Verpackung, Kennzeichnung und Weitergabe von Geweben und Zellen an die Gewebebank oder, im Falle der Direktverwendung von Geweben und Zellen, an die/den für ihre Verwendung verantwortliche/verantwortlichen Anwenderin/Anwender oder, im Falle von Gewebe- bzw. Zellproben, an das Labor für die Testdurchführung verfügen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40099022","since":"2008-06-14"} -->
+<!-- {"label":"§ 11","id":"NOR40162047","since":"2014-04-23","amended_by":"BGBl. II Nr. 87/2014"} -->
 
 **Auswahlkriterien für die Spender von Keimzellen**
 § 11. (1) Die Auswahlkriterien gemäß § 3 und Laboruntersuchungen gemäß § 4 gelten nicht für Spender bei der Partnerspende von Keimzellen zur Direktverwendung.
-(2) Bei der nicht zur Direktverwendung bestimmten Partnerspenden müssen die in den Abs. 3 bis 7 genannten Voraussetzungen erfüllt werden.
+(2) Bei nicht zur Direktverwendung bestimmten Partnerspenden müssen die in Abs. 3 bis 9 genannten Voraussetzungen erfüllt werden. § 4 Abs. 17 gilt nicht.
 (3) Der für den Spender zuständige Arzt muss anhand der Anamnese und der therapeutischen Indikationen entscheiden und dokumentieren, ob die Spende gerechtfertigt und deren Sicherheit für die Empfängerin und das daraus möglicherweise entstehende Kind bzw. die Kinder gewährleistet ist.
 (4) Folgende Laboruntersuchungen sind durchzuführen, um festzustellen, ob das Risiko einer Kreuzkontamination besteht:
 - 1. HIV 1 und 2: Anti-HIV-1,2,
 - 2. Hepatitis B: HBsAg und Anti-HBc,
-- 3. Hepatitis C: Anti-HCV-Ab.
-Bei Sperma, das zur intrauterinen Samenübertragung verarbeitet und nicht gelagert wird, und sofern die Gewebebank nachweisen kann, dass dem Risiko der Kreuzkontamination und der Exposition des Personals durch die Anwendung validierter Verfahren begegnet wurde, ist die Laboruntersuchung nicht erforderlich.
-(5) Wenn die Ergebnisse der Tests auf HIV 1 und 2, Hepatitis B oder Hepatitis C positiv sind oder keine Ergebnisse vorliegen oder ein Infektionsrisiko des Spenders bekannt ist, muss die Spende getrennt gelagert werden.
-(6) HTLV-I-Antikörpertests sind bei Spendern vorzunehmen, die in Gebieten mit hoher Inzidenz leben oder aus solchen Gebieten stammen oder deren Sexualpartner oder Eltern aus solchen Gebieten stammen.
-(7) Je nach der Vorgeschichte des Spenders und den Merkmalen der gespendeten Gewebe bzw. sind auf Grundlage einer Risikobewertung zusätzliche Tests durchzuführen.
-(8) Die Verwendung von Keimzellen für andere als Partnerspenden muss folgende Voraussetzungen erfüllen:
+- 3. Hepatitis C: Anti-HCV-Ab und
+- 4. Syphilis.
+Darüber hinaus haben Urinproben bei Spenderinnen/Spendern von Keimzellen beim Test auf Chlamydien mittels Nukleinsäure-Amplifikationsverfahren (NAT) negativ zu reagieren.
+(5) HTLV-I-Antikörpertests sind bei Spendern vorzunehmen, die in Gebieten mit hoher Prävalenz leben oder aus solchen Gebieten stammen oder deren Sexualpartner oder Eltern aus solchen Gebieten stammen.
+(6) Je nach der Vorgeschichte des Spenders und den Merkmalen der gespendeten Gewebe oder Zellen sind auf Grundlage einer Risikobewertung bei Spendern zusätzliche Tests durchzuführen.
+(7) Die Blutproben zur Testung sind innerhalb von drei Monaten vor der erstmaligen Spende zu entnehmen, wobei das Testergebnis vor der Spende vorzuliegen hat. Weitere Blutproben zur Durchführung der in Abs. 4 genannten Laboruntersuchungen sind spätestens 24 Monate nach der vorherigen Probenahme zu entnehmen.
+(8) Bei Samenzellen, die zur intrauterinen Samenübertragung verarbeitet und nicht gelagert werden, und sofern die Gewebebank nachweisen kann, dass dem Risiko der Kreuzkontamination und der Exposition des Personals durch die Anwendung validierter Verfahren begegnet wurde, ist eine Laboruntersuchung nicht erforderlich.
+(9) Wenn die Ergebnisse der Laboruntersuchungen gemäß Abs. 4 positiv sind, keine Ergebnisse vorliegen oder ein Infektionsrisiko des Spenders bekannt ist, muss die Spende getrennt gelagert werden, um jegliches Risiko einer Kreuzkontamination mit anderen Transplantaten und/oder einer Kontamination mit Adventiv-Agenzien und/oder einer Verwechslung zu vermeiden.
+(10) Die Verwendung von Keimzellen für andere als Partnerspenden muss folgende Voraussetzungen erfüllen:
 - 1. Die Spender sind anhand ihres Alters, Gesundheitszustands und ihrer Anamnese auszuwählen, die mittels eines Fragebogens und einer persönlichen Befragung durch einen Arzt erhoben werden. Diese Prüfung enthält relevante Faktoren, die zur Identifizierung und zum Ausschluss von Personen beitragen können, deren Spende mit einem Gesundheitsrisiko für andere, wie einer möglichen Krankheitsübertragung oder mit einem Gesundheitsrisiko für sie selbst verbunden sein könnte.
 - 2. Die Serum- oder Plasmaproben der Spender müssen beim Test gemäß § 4 Abs. 1 negativ auf HIV 1 und 2, HCV, HBV und Syphilis reagieren; die Urinproben von Spermaspendern müssen darüber hinaus beim Test auf Chlamydien mittels Nukleinsäure-Amplifikationsverfahren (NAT) negativ reagieren.
-- 3. HTLV-I-Antikörpertests sind bei Spendern vorzunehmen, die in Gebieten mit hoher Inzidenz leben oder aus solchen Gebieten stammen oder deren Sexualpartner oder Eltern aus solchen Gebieten stammen.
+- 3. HTLV-I-Antikörpertests sind bei Spendern vorzunehmen, die in Gebieten mit hoher Prävalenz leben oder aus solchen Gebieten stammen oder deren Sexualpartner oder Eltern aus solchen Gebieten stammen.
 - 4. Je nach der Vorgeschichte des Spenders und den Merkmalen der gespendeten Gewebe bzw. Zellen sind auf Grundlage einer Risikobewertung zusätzliche Tests durchzuführen.
-(9) Für autologe Spender gelten die Anforderungen des Abs. 8, sofern die entnommenen Gewebe oder Zellen gelagert oder kultiviert werden sollen; positive Testergebnisse schließen nicht unbedingt aus, dass die Gewebe bzw. Zellen oder daraus gewonnene Produkte gelagert, verarbeitet und reimplantiert werden, sofern geeignete isolierte Lagereinrichtungen vorhanden sind, um jegliches Risiko einer Kreuzkontamination mit anderen Transplantaten und/oder einer Kontamination mit Adventiv-Agenzien und/oder einer Verwechslung zu vermeiden.
+- 5. Die Serum- oder Plasmaproben sind zum Zeitpunkt jeder Spende zu entnehmen.
+
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR40162049","since":"2014-04-23","amended_by":"BGBl. II Nr. 87/2014"} -->
+
+§ 11a. Für den Umgang mit entwicklungsfähigen Zellen gilt § 9 des Fortpflanzungsmedizingesetzes (FMedG), BGBl. Nr. 275/1992, in der jeweils geltenden Fassung.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40099023","since":"2008-06-14"} -->
+<!-- {"label":"§ 12","id":"NOR40162048","since":"2014-04-23","amended_by":"BGBl. II Nr. 87/2014"} -->
 
-**Bezugnahme auf Rechtsakte der Europäischen Gemeinschaft**
-§ 12. Durch diese Verordnung wird die Richtlinie 2006/17/EG der Kommission vom 8. Februar 2006 zur Durchführung der Richtlinie 2004/23/EG des Europäischen Parlaments und des Rates hinsichtlich technischer Vorschriften für die Spende, Beschaffung und Testung von menschlichen Geweben und Zellen, ABl. Nr. L 38 vom 9. Februar 2006 S 40, umgesetzt.
+**Bezugnahme auf Rechtsakte der Europäischen Union**
+§ 12. Durch diese Verordnung werden folgende Rechtsakte der Europäischen Union umgesetzt:
+- 1. die Richtlinie 2006/17/EG zur Durchführung der Richtlinie 2004/23/EG hinsichtlich technischer Vorschriften für die Spende, Beschaffung und Testung von menschlichen Geweben und Zellen, ABl. Nr. L 38 vom 09.02.2006 S. 40,
+- 2. die Richtlinie 2012/39/EU zur Änderung der Richtlinie 2006/17/EG hinsichtlich bestimmter technischer Vorschriften für die Testung menschlicher Gewebe und Zellen, ABl. Nr. L 327 vom 26.11.2012 S. 24.
