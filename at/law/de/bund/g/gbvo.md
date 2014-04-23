@@ -13,12 +13,12 @@ language_status: "official"
 # Gewebebankenverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40099060","since":"2008-06-14"} -->
+<!-- {"label":"§ 1","id":"NOR40162056","since":"2014-04-23","amended_by":"BGBl. II Nr. 87/2014"} -->
 
 **Geltungsbereich**
 § 1. (1) Diese Verordnung findet Anwendung auf den Betrieb von Gewebebanken gemäß § 2 Z 15 des Gewebesicherheitsgesetzes (GSG), BGBl. I Nr. 49/2008.
 (2) Die Allgemeine Arbeitnehmerschutzverordnung, BGBl. Nr. 218/1983, zuletzt geändert durch die Verordnung BGBl. II Nr. 77/2007, und die Verordnung biologische Arbeitsstoffe, BGBl. II Nr. 237/1998, werden durch diese Verordnung nicht berührt.
-(3) Die Begriffsbestimmungen des § 2 GSG finden auch für diese Verordnung Anwendung.
+(3) Die Begriffsbestimmungen des § 2 des Gewebesicherheitsgesetzes (GSG), BGBl. I Nr. 49/2008, und des § 1 der Gewebeentnahmeeinrichtungsverordnung, BGBl. II Nr. 191/2008, jeweils in der geltenden Fassung, finden auch auf diese Verordnung Anwendung.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40099061","since":"2008-06-14"} -->
@@ -30,11 +30,11 @@ language_status: "official"
 (4) Alle schriftlichen Anleitungen, Verfahrensanweisungen, Spezifikationen, Herstellungsvorschriften, Standardarbeitsanweisungen (SOPs) und sonstigen relevanten Dokumente im Zusammenhang mit der Entgegennahme, Verarbeitung, Testung, Lagerung und Verteilung von Zellen und Geweben sind von der verantwortlichen Person durch Unterschrift zu genehmigen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40099062","since":"2008-06-14"} -->
+<!-- {"label":"§ 3","id":"NOR40162057","since":"2014-04-23","amended_by":"BGBl. II Nr. 87/2014"} -->
 
 **Personal**
 § 3. (1) Gewebebanken müssen über ausreichendes qualifiziertes Personal verfügen, um die Tätigkeiten, für die sie bewilligt wurden, durchzuführen zu können.
-(2) Das Personal muss vor Aufnahme der Tätigkeit sowie bei Änderung der Verfahren oder neuen wissenschaftlichen Erkenntnissen geschult werden sowie ausreichende Gelegenheiten zur entsprechenden beruflichen Entwicklung erhalten. Die Schulungsprogramme müssen sicherstellen, dass sich alle Mitarbeiter bei der Durchführung der ihnen zugewiesenen Aufgaben als sachkundig erwiesen haben, über ausreichende Kenntnisse und Verständnis der wissenschaftlichen/technischen Verfahren und Grundsätze verfügen, die für die ihnen zugewiesenen Aufgaben relevant sind, den organisatorischen Rahmen, das Qualitätssystem sowie die Gesundheits- und Sicherheitsvorschriften der Einrichtung, in der sie arbeiten, verstehen und ausreichend über den weiteren ethischen und rechtlichen Zusammenhang ihrer Arbeit informiert sind. Über die Schulungsmaßnahmen sind Aufzeichnungen zu führen. Die Fachkunde des Personals ist regelmäßig im Rahmen des Qualitätssystems zu bewerten.
+(2) Das Personal muss vor Aufnahme der Tätigkeit sowie bei Änderung der Verfahren oder neuen wissenschaftlichen Erkenntnissen geschult werden sowie ausreichende Gelegenheiten zur entsprechenden beruflichen Entwicklung erhalten. Die Schulungsprogramme müssen sicherstellen, dass sich alle Mitarbeiter bei der Durchführung der ihnen zugewiesenen Aufgaben als sachkundig erwiesen haben, über ausreichende Kenntnisse und Verständnis der wissenschaftlichen/technischen Verfahren und Grundsätze verfügen, die für die ihnen zugewiesenen Aufgaben relevant sind, den organisatorischen Rahmen, das Qualitätssystem sowie die Gesundheits- und Sicherheitsvorschriften der Einrichtung, in der sie arbeiten, verstehen und ausreichend über den weiteren ethischen und rechtlichen Zusammenhang ihrer Arbeit informiert sind. Über die Schulungsmaßnahmen sind Aufzeichnungen zu führen, in denen insbesondere Datum, Dauer, Ort und Inhalt sowie alle Vortragenden und Teilnehmenden angeführt sind. Die Durchführung jeder Schulungsveranstaltung ist durch die Unterschrift der/des Vortragenden sowie der Teilnehmerinnen/Teilnehmer zu bestätigen. Die Fachkunde des Personals ist regelmäßig im Rahmen des Qualitätssystems zu bewerten.
 (3) Die Aufgaben und Verantwortungsbereiche sind in einem Organisationsschema festzulegen.
 (4) Die Aufgaben und Verantwortlichkeiten des Personals in Gewebebanken müssen in Funktionsbeschreibungen festgelegt werden, die regelmäßig zu aktualisieren sind.
 (5) Die Funktionsbeschreibungen und Organisationsschemata sind nach betriebsinternen Verfahren zu genehmigen.
@@ -121,7 +121,7 @@ Die Umgebungsbedingungen sind zu spezifizieren. Es ist nachzuweisen und zu dokum
 (3) Korrekturmaßnahmen sind ohne unnötigen Aufschub umzusetzen. Die Umsetzung ist zu dokumentieren. Präventiv- und Korrekturmaßnahmen sind nach ihrer Einführung auf ihre Wirksamkeit zu überprüfen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40099068","since":"2008-06-14"} -->
+<!-- {"label":"§ 9","id":"NOR40162058","since":"2014-04-23","amended_by":"BGBl. II Nr. 87/2014"} -->
 
 **Entgegennahme von Zellen und Geweben**
 § 9. (1) Alle Eingänge von Zellen oder Geweben sind bei der Übernahme dahingehend zu prüfen, ob die Lieferung einschließlich der Transportbedingungen, der Verpackung, der Kennzeichnung einschließlich der zugehörigen Unterlagen und Rückstellproben der Spender den Vorschriften der Gewebeentnahmeeinrichtungsverordnung (GEEVO), BGBl. II Nr. 191/2008, und den Spezifikationen der Gewebebank entspricht. Eingänge, die diesen Vorgaben nicht entsprechen, sind abzusondern. Sie sind zu verwerfen, wenn auf Grund der Abweichungen anzunehmen ist, dass nach dem Stand der Wissenschaften und Technik die Zellen oder Gewebe für eine Verwendung beim Menschen nicht geeignet sind.
@@ -136,7 +136,7 @@ Die Umgebungsbedingungen sind zu spezifizieren. Es ist nachzuweisen und zu dokum
   - e) entnommene Gewebe und Zellen und einschlägige Merkmale.
 - 2. hinsichtlich aller übrigen Eingänge die Daten gemäß § 6 Abs. 3
 der GEEVO dokumentieren.
-(5) Rückstellproben der Spender müssen mindestens 30 Jahre aufbewahrt werden.
+(5) Rückstellproben der Spenderinnen/Spender sind für jenen Zeitraum aufzubewahren, der basierend auf einer Risikoevaluierung von der Gewebebank festgelegt wurde.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40099069","since":"2008-06-14"} -->
