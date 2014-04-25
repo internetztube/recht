@@ -12,6 +12,15 @@ language_status: "official"
 
 # Psychotherapiegesetz
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40161797","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+
+**Umsetzung von Unionsrecht**
+§ 1a. Durch dieses Bundesgesetz werden
+- 1. die Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl Nr. L 88 vom 4.4.2011 S. 45, sowie
+- 2. die Richtlinie 2011/95/EU über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Person mit Anspruch auf internationalem Schutz, für einen einheitlichen Status für Flüchtlinge oder für Personen mit Anrecht auf subsidiären Schutz und für den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 337 vom 20.12.2011 S. 9,
+in österreichisches Recht umgesetzt.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40161831","since":"2014-04-25"} -->
 
@@ -119,6 +128,29 @@ language_status: "official"
 
 § 15. Der Psychotherapeut sowie seine Hilfspersonen sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufes anvertrauten oder bekannt gewordenen Geheimnisse verpflichtet.
 
+## § 16a
+<!-- {"label":"§ 16a","id":"NOR40161798","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+
+**Dokumentationspflicht**
+§ 16a. (1) Der Psychotherapeut hat über jede von ihm gesetzte psychotherapeutische Maßnahme Aufzeichnungen zu führen. Die Dokumentation hat insbesondere folgende Inhalte, sofern sie Gegenstand der Behandlung oder für diese bedeutsam geworden sind, zu umfassen:
+- 1. Vorgeschichte der Problematik und der allfälligen Erkrankung sowie die bisherigen Diagnosen und den bisherigen Krankheitsverlauf,
+- 2. Beginn, Verlauf und Beendigung der psychotherapeutischen Leistungen,
+- 3. Art und Umfang der diagnostischen Leistungen, der beratenden oder behandelnden Interventionsformen sowie Ergebnisse einer allfälligen Evaluierung,
+- 4. vereinbartes Honorar und sonstige weitere Vereinbarungen aus dem Behandlungsvertrag, insbesondere mit allfälligen gesetzlichen Vertretern,
+- 5. erfolgte Aufklärungsschritte und nachweisliche Informationen,
+- 6. Konsultationen von Berufsangehörigen oder anderen Gesundheitsberufen,
+- 7. Übermittlung von Daten und Informationen an Dritte, insbesondere an Krankenversicherungsträger,
+- 8. allfällige Empfehlungen zu ergänzenden ärztlichen, klinisch-psychologischen, gesundheitspsychologischen oder musiktherapeutischen Leistungen oder anderen Abklärungen,
+- 9. Einsichtnahmen in die Dokumentation sowie
+- 10. Begründung der Verweigerungen der Einsichtnahme in die Dokumentation.
+(2) Dem Behandelten oder seinem gesetzlichen Vertreter sind unter besonderer Bedachtnahme auf die therapeutische Beziehung auf Verlangen alle Auskünfte über die gemäß Abs. 1 geführte Dokumentation sowie Einsicht in die Dokumentation zu gewähren oder gegen Kostenersatz die Herstellung von Abschriften zu ermöglichen, soweit diese das Vertrauensverhältnis zum Behandelten nicht gefährden.
+(3) Die Dokumentation ist mindestens zehn Jahre ab Beendigung der psychotherapeutischen Leistungen aufzubewahren. Die Führung und Aufbewahrung in geeigneter automationsunterstützter Form ist zulässig. Der Behandelte hat das Recht auf Richtigstellung unrichtiger Daten. Bei Erlöschen der Berufstätigkeit ist die Dokumentation von außerhalb von Einrichtungen tätig gewesenen Berufsangehörigen für die der Aufbewahrungspflicht entsprechende Dauer aufzubewahren.
+(4) Im Falle des Todes von außerhalb von Einrichtungen tätig gewesenen Psychotherapeuten ist der Erbe oder sonstige Rechtsnachfolger unter Wahrung des Datenschutzes verpflichtet, die Dokumentation über psychotherapeutische Leistungen für die der Aufbewahrungspflicht entsprechende Dauer gegen Kostenersatz
+- 1. einem vom verstorbenen Berufsangehörigen rechtzeitig dem Bundesministerium für Gesundheit schriftlich benannten, außerhalb einer Einrichtung tätigen Berufsangehörigen, der in diese Benennung und Pflichtenübernahme schriftlich eingewilligt hat, oder
+- 2. sofern diese Erfordernisse nicht vorliegen, vom Bundesministerium für Gesundheit zu bestimmenden Dritten
+zu übermitteln.
+(5) Personen gemäß Abs. 4 treten in die Pflicht zur Aufbewahrung der Dokumentation ein und unterliegen der Verschwiegenheitspflicht (§ 15). Auf Verlangen des Behandelten haben sie die diese Person betreffende Dokumentation dieser auszuhändigen.
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40161843","since":"2014-04-25"} -->
 
@@ -128,6 +160,17 @@ language_status: "official"
 (3) Der Nachweis der für die Erfüllung der Berufspflichten eines Psychotherapeuten erforderlichen gesundheitlichen Eignung ist durch ein ärztliches Zeugnis zu erbringen. Der Nachweis der Vertrauenswürdigkeit ist durch eine Strafregisterbescheinigung zu erbringen, in der keine Verurteilung aufscheint, die eine verläßliche Berufsausübung nicht erwarten läßt. Das ärztliche Zeugnis und die Strafregisterbescheinigung dürfen im Zeitpunkt der Anmeldung zur Eintragung nicht älter als drei Monate sein.
 (4) In der Anmeldung zur Eintragung sind insbesondere die psychotherapeutische Ausbildungseinrichtung, bei der das psychotherapeutische Fachspezifikum absolviert worden ist, im Hinblick auf die Zusatzbezeichnung, der in Aussicht genommene Berufssitz bei freiberuflicher Tätigkeit oder auch der in Aussicht genommene Dienstort bei einer Tätigkeit im Rahmen eines Arbeitsverhältnisses anzuführen.
 (5) Wer zur selbständigen Ausübung der Psychotherapie berechtigt ist, ist vom Bundeskanzler nach Anhörung des Psychotherapiebeirates in die Psychotherapeutenliste als Psychotherapeut einzutragen. Der Bundeskanzler hat Personen, die die Voraussetzungen nicht erfüllen, die Eintragung mit Bescheid zu versagen.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40161795","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+
+**Erlöschen der Berufsberechtigung**
+§ 19. (1) Die Berechtigung zur selbständigen Ausübung der Psychotherapie erlischt:
+- 1. durch den Wegfall einer für die selbständige Ausübung der Psychotherapie erforderlichen Voraussetzung,
+- 2. wenn hervorkommt, daß eine für die Eintragung in die Psychotherapeutenliste erforderliche Voraussetzung schon ursprünglich nicht bestanden hat oder
+- 3. auf Grund einer länger als fünf Jahre dauernden Einstellung der selbständigen Ausübung der Psychotherapie.
+(2) Der Bundeskanzler hat nach Anhörung des Psychotherapiebeirates in diesen Fällen die Streichung aus der Psychotherapeutenliste vorzunehmen und mit Bescheid festzustellen, daß die Berechtigung zur selbständigen Ausübung der Psychotherapie und zur Führung der Berufsbezeichnung „Psychotherapeut“ oder „Psychotherapeutin“ nicht besteht.
+(3) Der Bundesminister für Gesundheit hat auf Anfrage der zuständigen Behörden anderer Mitgliedstaaten der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft Informationen betreffend Berufsangehörige, die in Österreich in die Psychotherapeutenliste eingetragen sind oder waren, insbesondere über das Vorliegen von strafrechtlichen oder verwaltungsstrafrechtlichen Maßnahmen oder sonstige schwerwiegende, genau bestimmte Sachverhalte, die sich auf die selbständige Ausübung der Psychotherapie auswirken könnten, gemäß der Richtlinie 2011/24/EU insbesondere im Wege des Binnenmarktinformationssystems (IMI) gemäß der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, zu erteilen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40161845","since":"2014-04-25"} -->
@@ -175,6 +218,13 @@ language_status: "official"
 - 5. eigenberechtigt sind.
 (3) Für die Eintragung in die Psychotherapeutenliste gelten die §§ 17 und 18. Der Bundeskanzler hat Personen, die die im Abs. 1 oder 2 genannten Voraussetzungen nicht erfüllen, die Eintragung mit Bescheid zu versagen.
 (4) Die im Abs. 1 und 2 genannten Personen sind nach Eintragung in die Psychotherapeutenliste zur selbständigen Ausübung der Psychotherapie berechtigt. Für die Führung der Berufsbezeichnung „Psychotherapeut“ oder „Psychotherapeutin“ gilt § 13, für das Erlöschen der Berufsberechtigung § 19.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR40161803","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+
+§ 27. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler, hinsichtlich des § 4 Abs. 1 und 5 und des § 7 Abs. 1 und 6 im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung betraut.
+(2) Dieses Bundesgesetz tritt mit 1. Jänner 1991 in Kraft.
+(3) Der Abschluss einer Berufshaftpflichtversicherung gemäß § 16b hat durch Berufsangehörige, die zum Zeitpunkt des Inkrafttretens dieser Bestimmung in die Psychotherapeutenliste eingetragen sind, bis längstens 31. Dezember 2015 zu erfolgen.
 
 ## Art. 1 § 1
 <!-- {"label":"Art. 1 § 1","id":"NOR12135238","since":"1991-01-01"} -->
