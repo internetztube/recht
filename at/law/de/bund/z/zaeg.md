@@ -22,16 +22,13 @@ language_status: "official"
 § 1. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze Bezug genommen wird, sind diese, sofern nicht anderes bestimmt ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40135605","since":"2012-05-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+<!-- {"label":"§ 2","id":"NOR40161818","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Umsetzung von Unionsrecht**
 § 2. Durch dieses Bundesgesetz werden
-- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Verordnung (EG) Nr. 1137/2008 zur Anpassung einiger Rechtsakte, für die das Verfahren des Artikel 251 des Vertrags gilt, an den Beschluss 1999/468/EG des Rates in Bezug auf das Regelungsverfahren mit Kontrolle, ABl. Nr. L 311 vom 21.11.2008 S. 1;
-- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, BGBl. III Nr. 133/2002, in der Fassung des Protokolls im Hinblick auf die Aufnahme der Tschechischen Republik, Estland, Zypern, Lettland, Litauen, Ungarn, Malta, Polen, Slowenien und Slowakei als Vertragsparteien infolge ihres Beitritts zur Europäischen Union, ABl. Nr. L 89 vom 28.03.2006 S. 30, BGBl. III Nr. 162/2006;
-- 3. die Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 16 vom 23.01.2004 S. 44;
-- 4. die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004 S. 77, in der berichtigten Fassung, ABl. Nr. L 229 vom 29.06.2004 S. 35;
-- 5. die Richtlinie 2004/83/EG über Mindestnormen für die Anerkennung und den Status von Drittstaatsangehörigen oder Staatenlosen als Flüchtlinge oder als Personen, die anderweitig internationalen Schutz benötigen, und über den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 304 vom 30.09.2004 S. 12, in der berichtigten Fassung, ABl. Nr. L 204 vom 05.08.2005 S 24;
-- 6. die Richtlinie 2009/50/EG über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hochqualifizierten Beschäftigung, ABl. Nr. L 155 vom 18.06.2009 S. 17;
+- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/25/EU, ABl. Nr. L 158 vom 10.6.2013 S. 368;
+- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, zuletzt geändert durch den Beschluss Nr. 1/2012, ABl. Nr. L 103 vom 13.04.2012 S. 51;
+- 3. die Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 4.4.2011 S. 45;
 in österreichisches Recht umgesetzt.
 
 ## § 3
@@ -145,21 +142,16 @@ erbracht werden.
 gelten als in Österreich nostrifizierte Doktorate der Zahnheilkunde.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40150083","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 9","id":"NOR40161819","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Qualifikationsnachweise – EWR**
-§ 9. (1) Folgende Qualifikationsnachweise, die einem/einer Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind als zahnärztliche Qualifikationsnachweise nach den Bestimmungen der Richtlinie 2005/36/EG anzuerkennen:
+§ 9. (1) Folgende Qualifikationsnachweise sind als zahnärztliche Qualifikationsnachweise nach den Bestimmungen der Richtlinie 2005/36/EG anzuerkennen:
 - 1. Ausbildungsnachweise des/der Zahnarztes/Zahnärztin gemäß Anhang V Nummer 5.3.2 in Verbindung mit Artikel 21 Abs. 1 der Richtlinie 2005/36/EG;
 - 2. Ausbildungsnachweise des/der Zahnarztes/Zahnärztin einschließlich einer Bescheinigung gemäß Artikel 23 Abs. 1, 2, 4, 5 oder 6 der Richtlinie 2005/36/EG;
 - 3. Ausbildungsnachweise des/der Arztes/Ärztin einschließlich einer Bescheinigung gemäß Artikel 37 Abs. 1 oder 2 der Richtlinie 2005/36/EG;
 - 4. Ausbildungsnachweise des/der Zahnarztes/Zahnärztin gemäß Artikel 10 lit. b der Richtlinie 2005/36/EG;
 - 5. Ausbildungsnachweise des/der Zahnarztes/Zahnärztin gemäß Artikel 10 lit. g einschließlich einer Bescheinigung gemäß Artikel 3 Abs. 3 der Richtlinie 2005/36/EG.
-(2) Personen, die nicht Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft sind (Drittstaatsangehörige) und
-- 1. über einen Aufenthaltstitel mit einem Recht auf Niederlassung gemäß §§ 45 bzw. 49 Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, verfügen oder
-- 2. als Angehörige von unionsrechtlich aufenthaltsberechtigten Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder Österreichern/Österreicherinnen zum Aufenthalt berechtigt sind und über eine Aufenthaltskarte gemäß § 54 NAG oder eine Daueraufenthaltskarte gemäß § 54a NAG verfügen oder
-- 3. durch eine österreichische Asylbehörde oder den Asylgerichtshof oder das Bundesverwaltungsgericht den Status eines/einer Asylberechtigten gemäß § 3 Asylgesetz 2005, BGBl. I Nr. 100, oder den Status eines/einer subsidiär Schutzberechtigten gemäß § 8 Asylgesetz 2005 oder einen entsprechenden Status nach den vor Inkrafttreten des Asylgesetzes 2005 geltenden asylrechtlichen Bestimmungen zuerkannt erhalten haben oder
-- 4. über einen Aufenthaltstitel „Blaue Karte EU“ gemäß § 42 NAG verfügen.
-sind Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft in Bezug auf die Anwendung der Richtlinie 2005/36/EG gleichgestellt.
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 32/2014)
 (3) Der/Die Bundesminister/Bundesministerin für Gesundheit, Familie und Jugend hat durch Verordnung nähere Bestimmungen über die gemäß Abs. 1 Z 1 bis 5 anzuerkennenden Qualifikationsnachweise festzulegen.
 
 ## § 11
@@ -223,11 +215,10 @@ nach vollständiger Vorlage der Unterlagen zu erledigen. Diese Frist wird im Fal
 (9) Die Österreichische Zahnärztekammer hat jede Eintragung in die Zahnärzteliste ohne Verzug im Wege der jeweiligen Landeszahnärztekammer dem nach dem gewählten Berufssitz, Dienstort oder Wohnsitz zuständigen Landeshauptmann mitzuteilen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40150084","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 13","id":"NOR40161820","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Versagung der Eintragung**
-§ 13. (1) Erfüllt die betreffende Person die Erfordernisse gemäß § 12 Abs. 1 und 2 nicht, so hat die Österreichische Zahnärztekammer die Eintragung in die Zahnärzteliste mit Bescheid zu versagen.
-(2) Gegen Bescheide der Österreichischen Zahnärztekammer gemäß Abs. 1 steht die Beschwerde an das Verwaltungsgericht des Landes offen, in dessen Bereich die Anmeldung in die Zahnärzteliste gemäß § 12 Abs. 1 eingebracht wurde.
+§ 13. Erfüllt die betreffende Person die Erfordernisse gemäß § 12 Abs. 1 und 2 nicht, so hat die Österreichische Zahnärztekammer die Eintragung in die Zahnärzteliste mit Bescheid zu versagen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40097418","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -281,7 +272,7 @@ des/der Berufsangehörigen sowie das Datum der Ausstellung des Ausweises zu enth
 (2) Die Österreichische Zahnärztekammer kann Richtlinien über das Ausmaß und die Form der zahnärztlichen Fortbildung erlassen sowie Fortbildungsprogramme erstellen und durchführen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40070391","since":"2006-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40161821","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Aufklärungspflicht**
 § 18. (1) Angehörige des zahnärztlichen Berufs haben die in ihre zahnärztliche Beratung und Behandlung übernommenen Personen oder deren gesetzliche Vertreter/Vertreterinnen insbesondere über
@@ -289,10 +280,11 @@ des/der Berufsangehörigen sowie das Datum der Ausstellung des Ausweises zu enth
 - 2. den geplanten Behandlungsablauf,
 - 3. die Risiken der zahnärztlichen Behandlung,
 - 4. die Alternativen der bzw. zur zahnärztlichen Behandlung,
-- 5. die Kosten der zahnärztlichen Behandlung und
-- 6. die Folgen der zahnärztlichen Behandlung sowie eines Unterbleibens dieser Behandlung
+- 5. die Kosten der zahnärztlichen Behandlung,
+- 6. die Folgen der zahnärztlichen Behandlung sowie eines Unterbleibens dieser Behandlung und
+- 7. den beruflichen Versicherungsschutz
 aufzuklären.
-(2) Im Rahmen der Aufklärung über die Kosten der Behandlung ist insbesondere auch darüber zu informieren, welche Behandlungskosten von dem entsprechenden inländischen Träger der Sozialversicherung bzw. der Krankenfürsorge voraussichtlich übernommen werden und welche vom/von der Patienten/Patientin zu tragen sind.
+(2) Im Rahmen der Aufklärung über die Kosten der Behandlung ist insbesondere auch darüber zu informieren, welche Behandlungskosten von dem entsprechenden inländischen Träger der Sozialversicherung bzw. der Krankenfürsorge voraussichtlich übernommen werden und welche vom/von der Patienten/Patientin zu tragen sind. Es ist sicherzustellen, dass in jedem Fall die dem Patienten im Sinne der Richtlinie 2011/24/EU in Rechnung gestellten Kosten nach objektiven, nichtdiskriminierenden Kriterien berechnet werden. Der/Die Angehörige des zahnärztlichen Berufs hat, sofern die zahnärztliche Leistung nicht direkt mit einem inländischen Träger der Sozialversicherung oder der Krankenfürsorge verrechnet wird, nach erbrachter zahnärztlicher Leistung eine Rechnung über diese auszustellen.
 (3) Die Aufklärung über die vom/von der Patienten/Patientin zu tragenden Kosten der Behandlung hat in Form eines schriftlichen Heil- und Kostenplans zu erfolgen, sofern
 - 1. im Hinblick auf die Art und den Umfang der Behandlung wesentliche Kosten (Abs. 4) anfallen,
 - 2. die Kosten die in den Autonomen Honorar-Richtlinien der Österreichischen Zahnärztekammer festgelegte Honorarhöhe übersteigen oder
@@ -466,7 +458,7 @@ Die Nichteinhaltung von Auflagen gemäß Z 3 ist eine Berufspflichtverletzung.
 (Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 26c
-<!-- {"label":"§ 26c","id":"NOR40120490","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 26c","id":"NOR40161822","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Berufshaftpflichtversicherung**
 § 26c. (1) Eine freiberufliche zahnärztliche Tätigkeit darf erst nach Abschluss und Nachweis einer Berufshaftpflichtversicherung bei einem zum Geschäftsbetrieb in Österreich berechtigten Versicherer aufgenommen werden.
@@ -478,6 +470,7 @@ Die Nichteinhaltung von Auflagen gemäß Z 3 ist eine Berufspflichtverletzung.
 eines entsprechenden Versicherungsvertrags nachzuweisen. Die Versicherer sind verpflichtet, der Österreichischen Zahnärztekammer unaufgefordert und umgehend den Abschluss des Versicherungsvertrags sowie jeden Umstand, der eine Beendigung oder Einschränkung des Versicherungsschutzes oder eine Abweichung von der ursprünglichen Versicherungsbestätigung bedeutet oder bedeuten kann, zu melden. Die Versicherer sind verpflichtet, auf Verlangen der Österreichischen Zahnärztekammer über solche Umstände Auskunft zu erteilen.
 (5) Der Ausschluss oder eine zeitliche Begrenzung der Nachhaftung des Versicherers ist unzulässig. Die Versicherer sind verpflichtet, der Österreichischen Zahnärztekammer unaufgefordert und umgehend jeden Umstand zu melden, der eine Beendigung oder Einschränkung des Versicherungsschutzes oder eine Abweichung von der ursprünglichen Versicherungsbestätigung bedeutet oder bedeuten kann, und auf Verlangen über solche Umstände Auskunft zu erteilen.
 (6) Der/Die geschädigte Dritte kann den ihm/ihr zustehenden Schadenersatzanspruch im Rahmen des betreffenden Versicherungsvertrags auch gegen den Versicherer geltend machen. Der Versicherer und der/die ersatzpflichtige Versicherte haften als Gesamtschuldner.
+(6a) Der/Die Versicherte und erforderlichenfalls die Österreichische Zahnärztekammer haben dem/der Patienten/Patientin oder dessen/deren gesetzlichem Vertreter auf Nachfrage Auskunft über die abgeschlossene Berufshaftpflichtversicherung, insbesondere über den Versicherer, zu erteilen.
 (7) Die Österreichische Zahnärztekammer hat mit dem Fachverband der Versicherungsunternehmen für die jeweiligen Haftpflichtversicherungsverträge verbindliche Rahmenbedingungen abzuschließen.
 
 ## § 27
@@ -782,7 +775,7 @@ zu führen.
 ist verboten.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40150092","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 55","id":"NOR40161823","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Bescheinigung gemäß Artikel 37 der Richtlinie 2005/36/EG**
 § 55. (1) Die Österreichische Zahnärztekammer hat Fachärzten/Fachärztinnen für Zahn-, Mund- und Kieferheilkunde, die
@@ -793,11 +786,7 @@ auf Antrag eine Bescheinigung gemäß Artikel 37 der Richtlinie 2005/36/EG über
 - 1. eine dreijährige Ausbildung nach der Verordnung betreffend die Regelung der Ausbildung zum Zahnarzt, in der Fassung des Bundesgesetzes BGBl. Nr. 829/1995, absolviert haben und
 - 2. eine Bescheinigung einer Medizinischen Universität in der Republik Österreich vorlegen, wonach diese Ausbildung der im Artikel 34 der Richtlinie 2005/36/EG genannten Ausbildung gleichwertig ist.
 (3) Liegen die Voraussetzungen der Abs. 1 und 2 nicht vor, so hat die Österreichische Zahnärztekammer die Ausstellung der Bescheinigung mit Bescheid zu versagen.
-(4) Gegen Bescheide der Österreichischen Zahnärztekammer gemäß Abs. 3 steht die Beschwerde an das Verwaltungsgericht des Landes offen, in dessen Bereich
-- 1. der Hauptwohnsitz,
-- 2. wenn ein Hauptwohnsitz in Österreich nicht besteht, der zuletzt in Österreich innegehabte Hauptwohnsitz oder
-- 3. sofern ein solcher nicht bestanden hat, der letzte Wohnsitz oder Aufenthalt in Österreich
-des/der Facharztes/Fachärztin für Zahn-, Mund- und Kieferheilkunde gelegen ist.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 32/2014)
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40070429","since":"2006-01-01"} -->
@@ -1002,14 +991,14 @@ erfolgen.
 (2) Einem Qualifikationsnachweis gemäß Abs. 1 gleichgehalten ist die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf „Zahnärztliche Fachassistenz“ nach den Bestimmungen der Zahnärztliche Fachassistenz-Ausbildungsordnung, BGBl. II Nr. 200/2009.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40135620","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+<!-- {"label":"§ 78","id":"NOR40161824","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Qualifikationsnachweis – Ausland**
-§ 78. (1) Der/Die Bundesminister/Bundesministerin für Gesundheit hat Qualifikationsnachweise in der Zahnärztlichen Assistenz, die einem/einer Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft von einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, nach den Bestimmungen der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen anzuerkennen.
-(2) Einem Qualifikationsnachweis gemäß Abs. 1 gleichgestellt ist ein einem/einer Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellter Ausbildungsnachweis in der Zahnärztlichen Assistenz (Drittlanddiplom), sofern sein/seine Inhaber/Inhaberin
+§ 78. (1) Der/Die Bundesminister/Bundesministerin für Gesundheit hat Personen, denen von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ein Qualifikationsnachweis in der Zahnärztlichen Assistenz ausgestellt wurde, auf Antrag die Anerkennung in der Zahnärztlichen Assistenz zu erteilen.
+(2) Einem Qualifikationsnachweis gemäß Abs. 1 gleichgestellt ist ein außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellter Ausbildungsnachweis in der Zahnärztlichen Assistenz (Drittlanddiplom), sofern sein/seine Inhaber/Inhaberin
 - 1. in einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft zur Ausübung der Zahnärztlichen Assistenz berechtigt ist und
 - 2. eine Bescheinigung des Staates gemäß Z 1 darüber vorlegt, dass er/sie drei Jahre die Zahnärztliche Assistenz im Hoheitsgebiet dieses Staates ausgeübt hat.
-(3) Drittstaatsangehörige gemäß § 9 Abs. 2 sind Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft in Bezug auf die Anwendung der Richtlinie 2005/36/EG gleichgestellt.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 32/2014)
 (4) Der/Die Landeshauptmann/Landeshauptfrau hat außerhalb Österreichs ausgestellte Qualifikationsnachweise über eine erfolgreich absolvierte Ausbildung in der Zahnärztlichen Assistenz, die nicht unter Abs. 1 bis 3 fallen, durch Nostrifikation anzuerkennen.
 (5) Der/Die Bundesminister/Bundesministerin für Gesundheit hat nähere Bestimmungen über die Anerkennung gemäß Abs. 1 bis 4 durch Verordnung festzulegen.
 
