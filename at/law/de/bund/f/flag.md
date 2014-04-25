@@ -1110,7 +1110,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40154359","since":"2013-08-03","amended_by":"BGBl. I Nr. 163/2013"} -->
+<!-- {"label":"§ 55","id":"NOR40161807","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 § 55. (1) Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
 (2) §§ 39i und 39m Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2006 treten mit 1. Jänner 2006 in Kraft.
@@ -1160,6 +1160,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 (23) §§ 8 Abs. 3 und 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2013 treten mit 1. September 2013 in Kraft. § 39g Abs. 2 in der Fassung des genannten Bundesgesetzes tritt mit dem der Kundmachung folgenden Tag in Kraft. §§ 30h Abs. 2, 31d Abs. 4, 31e und 42a Abs. 2 in der Fassung des genannten Bundesgesetzes treten mit 1. Jänner 2014 in Kraft.
 (24) §§ 5 Abs. 1 und 6 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013 treten mit 1. Jänner 2013 in Kraft und sind erstmals in Bezug auf das Kalenderjahr 2013 anzuwenden. § 39n in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013 tritt mit 1. Jänner 2014 in Kraft.
 (25) § 39 Abs. 2 lit. g und h in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2013 tritt mit 1. Jänner 2014 in Kraft.
+(26) § 39j Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2014 tritt mit 24. Mai 2013 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161582","since":"1994-07-13"} -->
