@@ -29,14 +29,13 @@ geregelt.
 (6) Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter. Die weibliche Form von „medizinischer Masseur“ lautet „medizinische Masseurin“. Die weibliche Form von „Heilmasseur“ lautet „Heilmasseurin“.
 
 ## § 1a
-<!-- {"label":"§ 1a","id":"NOR40097322","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 1a","id":"NOR40161809","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
-**Umsetzung von Gemeinschaftsrecht**
+**Umsetzung von Unionsrecht**
 § 1a. Durch dieses Bundesgesetz werden
-- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2006/100/EG zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr. L 363 vom 20.12.2006 S. 141;
-- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, BGBl. III Nr. 133/2002, in der Fassung des Protokolls im Hinblick auf die Aufnahme der Tschechischen Republik, Estland, Zypern, Lettland, Litauen, Ungarn, Malta, Polen, Slowenien und Slowakei als Vertragsparteien infolge ihres Beitritts zur Europäischen Union, ABl. Nr. L 89 vom 28.03.2006 S. 30, BGBl. III Nr. 162/2006;
-- 3. die Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 16 vom 23.01.2004 S. 44;
-- 4. die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004 S. 77, in der berichtigten Fassung, ABl. Nr. L 229 vom 29.06.2004 S. 35;
+- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/25/EU, ABl. Nr. L 158 vom 10.6.2013 S. 368;
+- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002, S. 6, zuletzt geändert durch den Beschluss Nr. 1/2012, ABl. Nr. L 103 vom 13.04.2012 S. 51;
+- 3. die Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 4.4.2011 S. 45;
 in österreichisches Recht umgesetzt.
 
 ## § 2
@@ -160,34 +159,30 @@ so hat der medizinische Masseur unverzüglich Meldung an den Dienstgeber zu erst
 - 3. § 27 Abs. 5.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40097323","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 10","id":"NOR40161810","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
-**Qualifikationsnachweis - Medizinischer Masseur - EWR**
-§ 10. (1) Qualifikationsnachweise als medizinischer Masseur, die einem Staatsangehörigen eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind nach den Bestimmungen der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen anzuerkennen.
-(2) Einem Qualifikationsnachweis gemäß Abs. 1 gleichgestellt ist ein einem Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellter Ausbildungsnachweis als medizinischer Masseur (Drittlanddiplom), sofern sein Inhaber
+**Qualifikationsnachweis Medizinischer Masseur EWR**
+§ 10. (1) Der Bundesminister für Gesundheit hat Personen, denen von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ein Qualifikationsnachweis als medizinischer Masseur ausgestellt wurde, auf Antrag die Anerkennung als medizinischer Masseur zu erteilen.
+(2) Einem Qualifikationsnachweis gemäß Abs. 1 gleichgestellt ist ein außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellter Ausbildungsnachweis als medizinischer Masseur (Drittlanddiplom), sofern sein Inhaber
 - 1. in einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft zur Berufsausübung als medizinischer Masseur berechtigt ist und
 - 2. eine Bescheinigung des Staates gemäß Z 1 darüber vorlegt, dass er drei Jahre den Beruf als medizinischer Masseur im Hoheitsgebiet dieses Staates ausgeübt hat.
-(3) Personen, die nicht Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft sind (Drittstaatsangehörige) und
-- 1. über einen Aufenthaltstitel mit einem Recht auf Niederlassung gemäß §§ 45 bzw. 49 Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, verfügen oder
-- 2. als Angehörige von freizügigkeitsberechtigten Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder von Österreichern zum Aufenthalt berechtigt sind und über eine Daueraufenthaltskarte gemäß § 54 NAG verfügen,
-sind Staatsangehörigen eines EWR-Vertragsstaats in Bezug auf die Anwendung der Richtlinie 2005/36/EG gleichgestellt.
-(4) Der Bundesminister für Gesundheit, Familie und Jugend hat Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft und Drittstaatsangehörigen gemäß Abs. 3, denen ein Qualifikationsnachweis gemäß Abs. 1 ausgestellt wurde, der einem Zeugnis oder Diplom gemäß Art. 11 lit. b bis e der Richtlinie 2005/36/EG entspricht, auf Antrag die Zulassung zur Berufsausübung als medizinischer Masseur zu erteilen.
-(5) Die Zulassung zur Berufsausübung ist an die Bedingung der erfolgreichen Absolvierung eines höchstens dreijährigen Anpassungslehrgangs oder einer Eignungsprüfung zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der österreichischen Ausbildung als medizinischer Masseur unterscheidet. Die Wahl zwischen dem Anpassungslehrgang und der Eignungsprüfung steht dem Antragsteller zu.
+(3) und (4) (Anm.: aufgehoben durch BGBl. I Nr. 32/2014)
+(5) Die Anerkennung ist an die Bedingung der erfolgreichen Absolvierung eines höchstens dreijährigen Anpassungslehrgangs oder einer Eignungsprüfung zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der österreichischen Ausbildung als medizinischer Masseur unterscheidet. Die Wahl zwischen dem Anpassungslehrgang und der Eignungsprüfung steht dem Antragsteller zu.
 (6) Ein Anpassungslehrgang gemäß Abs. 5 ist die Berufsausübung als medizinischer Masseur in Österreich unter der Verantwortung eines qualifizierten Heilmasseurs, eines Angehörigen des physiotherapeutischen Dienstes oder eines entsprechend qualifizierten Arztes, hat mit einer Zusatzausbildung einherzugehen, sofern diese fachlich erforderlich ist, und ist zu bewerten.
 (7) Eine Eignungsprüfung gemäß Abs. 5 ist eine ausschließlich die beruflichen Kenntnisse und Fertigkeiten des Antragstellers betreffende Prüfung, mit der die Fähigkeit des Antragstellers, in Österreich den Beruf als medizinischer Masseur auszuüben, beurteilt wird.
 (8) Nähere Vorschriften über die Zulassung zu sowie Durchführung und Bewertung von Anpassungslehrgang und Eignungsprüfung hat der Bundesminister für Gesundheit, Familie und Jugend durch Verordnung festzulegen.
 (9) Der Antragsteller hat
-- 1. einen Nachweis der Staatsangehörigkeit sowie bei Drittstaatsangehörigen gemäß Abs. 3 einen Nachweis des Aufenthaltstitels,
+- 1. einen Nachweis der Staatsangehörigkeit,
 - 2. den Qualifikationsnachweis, den Nachweis über die Berufsberechtigung im Herkunftsstaat und gegebenenfalls den Nachweis über erworbene Berufserfahrung,
 - 3. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen gesundheitlichen Eignung,
 - 4. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen Vertrauenswürdigkeit und
 - 5. einen Nachweis eines Wohnsitzes oder Zustellungsbevollmächtigten in Österreich
 vorzulegen. Nachweise gemäß Z 3 und 4 dürfen bei ihrer Vorlage nicht älter als drei Monate sein. Über eine Änderung des Wohnsitzes oder des Zustellungsbevollmächtigten (Z 5) hat der Antragsteller die Behörde umgehend zu benachrichtigen.
-(10) Der Bundesminister für Gesundheit, Familie und Jugend hat innerhalb eines Monats den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen. Die Entscheidung über die Zulassung zur Berufsausübung hat innerhalb von vier Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
+(10) Der Bundesminister für Gesundheit, Familie und Jugend hat innerhalb eines Monats den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen. Die Entscheidung über die Anerkennung hat innerhalb von vier Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
 (11) Werden im Rahmen des Verfahrens wesentliche Unterschiede zwischen der nach diesem Bundesgesetz erforderlichen und der im Herkunftsstaat erworbenen Qualifikation festgestellt, die gemäß Abs. 5 die Vorschreibung von Ausgleichmaßnahmen erfordern, ist der Antragsteller berechtigt, bis zum Nachholen der fehlenden Ausbildungsinhalte ein Aussetzen des Verfahrens zu beantragen. Das Verfahren ist auf Antrag fortzusetzen. Bei einer Aussetzung des Verfahrens von länger als sechs Monaten sind bei Antragstellung auf Fortsetzung des Verfahrens zusätzlich zu den ergänzenden Qualifikationsnachweisen und Nachweisen über Berufserfahrung
 - 1. neue Nachweise gemäß Abs. 9 Z 3 und 4 und
 - 2. bei Änderungen aktualisierte Nachweise gemäß Abs. 9 Z 1 und 5
-vorzulegen. Unterbleibt ein Antrag auf Fortsetzung des Verfahrens, ist das Zulassungsverfahren nach Ablauf von zwei Jahren ab Einbringung des Aussetzungsantrags ohne weiteres Verfahren formlos einzustellen.
+vorzulegen. Unterbleibt ein Antrag auf Fortsetzung des Verfahrens, ist das Anerkennungsverfahren nach Ablauf von zwei Jahren ab Einbringung des Aussetzungsantrags ohne weiteres Verfahren formlos einzustellen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40097324","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -198,9 +193,9 @@ vorzulegen. Unterbleibt ein Antrag auf Fortsetzung des Verfahrens, ist das Zulas
 - 2. die im Nostrifikationsbescheid vorgeschriebenen Bedingungen erfüllt sind.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40097325","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 12","id":"NOR40161811","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
-**Nostrifikation - Medizinischer Masseur**
+**Nostrifikation Medizinischer Masseur**
 § 12. (1) Personen, die eine im Ausland staatlich anerkannte Ausbildung als medizinischer Masseur absolviert haben und beabsichtigen, in Österreich eine Tätigkeit als medizinischer Masseur auszuüben, sind berechtigt, die Anerkennung ihrer außerhalb Österreichs erworbenen Urkunden über eine mit Erfolg abgeschlossene Ausbildung als medizinischer Masseur beim Landeshauptmann, in dessen Bundesland
 - 1. der Hauptwohnsitz,
 - 2. dann der in Aussicht genommene Dienstort
@@ -216,7 +211,7 @@ gelegen ist, zu beantragen.
 - 1. innerhalb angemessener Frist vom Antragsteller glaubhaft gemacht wird, dass die Urkunden nicht beigebracht werden können, und
 - 2. die vorgelegten Urkunden für eine Entscheidung ausreichen.
 (5) Für Flüchtlinge, denen nach dem Asylgesetz 1997, BGBl. I Nr. 76, Asyl gewährt worden ist, entfällt das Erfordernis des Abs. 2 Z 1. Ist die Vorlage eines Nachweises gemäß Abs. 2 Z 5 nicht möglich, so ist der Nachweis der gleichwertigen Qualifikation durch eine mit Erfolg abgelegte kommissionelle Prüfung (§ 24) zum medizinischen Masseur zu erbringen.
-(6) Der Landeshauptmann hat zu prüfen, ob die vom Antragsteller im Ausland absolvierte Ausbildung hinsichtlich des Gesamtumfangs und der Ausbildungsinhalte der österreichischen Ausbildung gleichwertig ist. Im Rahmen der Nostrifikation sind von Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder Drittstaatsangehörigen gemäß § 10 Abs. 3 im Europäischen Wirtschaftsraum oder in der Schweizerischen Eidgenossenschaft erworbene Berufserfahrung und weitere Ausbildung als medizinischer Masseur zu berücksichtigen. Einschlägige Berufserfahrungen sind bei der Beurteilung der praktischen Ausbildung zu berücksichtigen, sofern diese die fehlenden Fachgebiete inhaltlich abdecken. Zur Beurteilung der ausländischen Ausbildung ist im Falle des Abs. 4 jedenfalls ein Sachverständigengutachten einzuholen.
+(6) Der Landeshauptmann hat zu prüfen, ob die vom Antragsteller im Ausland absolvierte Ausbildung hinsichtlich des Gesamtumfangs und der Ausbildungsinhalte der österreichischen Ausbildung gleichwertig ist. Im Rahmen der Nostrifikation ist eine einschlägige Berufserfahrung zu berücksichtigen, sofern diese fehlende Inhalte abdeckt. Zur Beurteilung der ausländischen Ausbildung ist im Falle des Abs. 4 jedenfalls ein Sachverständigengutachten einzuholen.
 (7) Bei Erfüllung sämtlicher Voraussetzungen hat der Landeshauptmann die Gleichwertigkeit der ausländischen Ausbildung bescheidmäßig festzustellen.
 (8) Sofern die Gleichwertigkeit nicht zur Gänze vorliegt, ist die Nostrifikation an eine oder beide der folgenden Bedingungen zu knüpfen:
 - 1. erfolgreiche Ablegung einer oder mehrerer kommissionellen Ergänzungsprüfungen,
@@ -477,10 +472,16 @@ ist verboten.
 (2) Der Heilmasseur darf keine Vergütungen für die Zuweisung von Kranken sich oder einem anderen versprechen, geben, nehmen oder sich zusichern lassen. Rechtsgeschäfte, die gegen dieses Verbot verstoßen, sind nichtig. Leistungen aus solchen Rechtsgeschäften können zurückgefordert werden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40037443","since":"2003-04-01"} -->
+<!-- {"label":"§ 33","id":"NOR40161812","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Informationspflicht**
-§ 33. Heilmasseure sind verpflichtet, den anordnenden Arzt unverzüglich über nicht dem Therapieverlauf entsprechende sowie für die weitere Behandlung bedeutsame gesundheitliche Auffälligkeiten zu informieren und die dafür notwendigen Daten zu übermitteln.
+§ 33. (1) Heilmasseure sind verpflichtet, den anordnenden Arzt unverzüglich über nicht dem Therapieverlauf entsprechende sowie für die weitere Behandlung bedeutsame gesundheitliche Auffälligkeiten zu informieren und die dafür notwendigen Daten zu übermitteln.
+(2) Im Rahmen der freiberuflichen Berufsausübung haben Heilmasseure die zur Behandlung übernommenen Patienten oder die zu ihrer gesetzlichen Vertretung befugten Personen insbesondere über
+- 1. den geplanten Behandlungsablauf,
+- 2. die Kosten der von ihnen zu erbringenden Behandlung und
+- 3. den beruflichen Versicherungsschutz
+zu informieren. Dabei ist sicherzustellen, dass in jedem Fall die der behandelten Person im Sinne der Richtlinie 2011/24/EU in Rechnung gestellten Kosten nach objektiven, nichtdiskriminierenden Kriterien berechnet werden. Im Rahmen der Aufklärung über die Kosten der Behandlung ist insbesondere auch darüber zu informieren, welche Behandlungskosten von dem entsprechenden inländischen Träger der Sozialversicherung oder der Krankenfürsorge voraussichtlich übernommen werden und welche von dem betroffenen Patienten zu tragen sind.
+(3) Heilmasseure haben, sofern die Leistung nicht direkt mit einem inländischen Träger der Sozialversicherung oder der Krankenfürsorge verrechnet wird, nach erbrachter Leistung eine Rechnung über diese auszustellen.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40037444","since":"2003-04-01"} -->
@@ -530,20 +531,20 @@ ist verboten.
 § 38. Als Qualifikationsnachweis gemäß § 36 Z 4 gilt ein Zeugnis gemäß § 54 Abs. 2.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40097326","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 39","id":"NOR40161813","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
-**Qualifikationsnachweis - Heilmasseur - EWR**
-§ 39. (1) Qualifikationsnachweise als Heilmasseur, die einem Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind nach den Bestimmungen der Richtlinie 2005/36/EG anzuerkennen.
-(2) Der Bundesminister für Gesundheit, Familie und Jugend hat Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft und Drittstaatsangehörigen gemäß § 10 Abs. 3, denen ein Qualifikationsnachweis gemäß Abs. 1 ausgestellt wurde, der einem Zeugnis oder Diplom gemäß Art. 11 lit. b bis e der Richtlinie 2005/36/EG entspricht, auf Antrag die Zulassung zur Berufsausübung als Heilmasseur zu erteilen.
-(3) § 10 Abs. 2, 3 und 5 bis 11 ist anzuwenden.
+**Qualifikationsnachweis Heilmasseur EWR**
+§ 39. (1) Der Bundesminister für Gesundheit hat Personen, denen von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ein Qualifikationsnachweis als Heilmasseur ausgestellt wurde, auf Antrag die Anerkennung als Heilmasseur zu erteilen.
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 32/2014)
+(3) § 10 Abs. 2 und 5 bis 11 ist anzuwenden.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40097327","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 40","id":"NOR40161814","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
-**Lehraufgaben - EWR**
-§ 40. (1) Qualifikationsnachweise für Lehraufgaben, die einem Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind nach den Bestimmungen der Richtlinie 2005/36/EG anzuerkennen.
-(2) Der Bundesminister für Gesundheit, Familie und Jugend hat Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft und Drittstaatsangehörigen gemäß § 10 Abs. 3, denen ein Qualifikationsnachweis gemäß Abs. 1 ausgestellt wurde, der einem Zeugnis oder Diplom gemäß Art. 11 lit. b bis e der Richtlinie 2005/36/EG entspricht, auf Antrag die Berechtigung zur Durchführung von Lehraufgaben zu erteilen. Voraussetzung für eine Zulassung ist eine Berufsberechtigung als Heilmasseur.
-(3) § 10 Abs. 2, 3 und 5 bis 11 ist anzuwenden.
+**Lehraufgaben EWR**
+§ 40. (1) Der Bundesminister für Gesundheit hat Personen, denen von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ein Qualifikationsnachweis für Lehraufgaben in der medizinischen Massage ausgestellt wurde, auf Antrag die Berechtigung zur Durchführung von Lehraufgaben zu erteilen. Voraussetzung für eine Anerkennung ist eine Berufsberechtigung als Heilmasseur.
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 32/2014)
+(3) § 10 Abs. 2 und 5 bis 11 ist anzuwenden.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40097328","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -555,9 +556,9 @@ ist verboten.
 (2) Die Nostrifikation einer Ausbildung für Lehraufgaben setzt die Berufsberechtigung als Heilmasseur voraus.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40097329","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 42","id":"NOR40161815","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
-**Nostrifikation - Heilmasseur und Lehraufgaben**
+**Nostrifikation Heilmasseur und Lehraufgaben**
 § 42. (1) Personen, die eine im Ausland staatlich anerkannte Ausbildung als Heilmasseur absolviert haben und beabsichtigen, in Österreich eine Tätigkeit als Heilmasseur auszuüben, sind berechtigt, die Anerkennung ihrer außerhalb Österreichs erworbenen Urkunden über eine mit Erfolg abgeschlossene Ausbildung als Heilmasseur beim Landeshauptmann jenes Landes, in dessen Bereich
 - 1. der Hauptwohnsitz,
 - 2. dann der in Aussicht genommene Wohnsitz,
@@ -576,7 +577,7 @@ gelegen ist, zu beantragen. Dies gilt auch für die Nostrifikation von Lehraufga
 - 1. innerhalb angemessener Frist vom Antragsteller glaubhaft gemacht wird, dass die Urkunden nicht beigebracht werden können, und
 - 2. die vorgelegten Urkunden für eine Entscheidung ausreichen.
 (5) Für Flüchtlinge, denen nach dem Asylgesetz 1997 Asyl gewährt worden ist, entfällt das Erfordernis des Abs. 2 Z 1. Ist die Vorlage eines Nachweises gemäß Abs. 2 Z 5 nicht möglich, so ist der Nachweis der gleichwertigen Qualifikation durch eine mit Erfolg abgelegte kommissionelle Abschlussprüfung (§ 54) zum Heilmasseur zu erbringen.
-(6) Der Landeshauptmann hat zu prüfen, ob die vom Antragsteller im Ausland absolvierte Ausbildung hinsichtlich des Gesamtumfangs und der Ausbildungsinhalte der österreichischen Ausbildung gleichwertig ist. Im Rahmen der Nostrifikation sind von Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder Drittstaatsangehörigen gemäß § 10 Abs. 3 im Europäischen Wirtschaftsraum oder in der Schweizerischen Eidgenossenschaft erworbene Berufserfahrung und weitere Ausbildung als Heilmasseur oder für Lehraufgaben zu berücksichtigen. Einschlägige Berufserfahrungen sind bei der Beurteilung der praktischen Ausbildung zu berücksichtigen, sofern diese die fehlenden Fachgebiete inhaltlich abdecken. Zur Beurteilung der ausländischen Ausbildung ist im Falle des Abs. 4 jedenfalls ein Sachverständigengutachten einzuholen.
+(6) Der Landeshauptmann hat zu prüfen, ob die vom Antragsteller im Ausland absolvierte Ausbildung hinsichtlich des Gesamtumfangs und der Ausbildungsinhalte der österreichischen Ausbildung gleichwertig ist. Im Rahmen der Nostrifikation ist eine einschlägige Berufserfahrung zu berücksichtigen, sofern diese fehlende Inhalte abdeckt. Zur Beurteilung der ausländischen Ausbildung ist im Falle des Abs. 4 jedenfalls ein Sachverständigengutachten einzuholen.
 (7) Bei Erfüllung sämtlicher Voraussetzungen hat der Landeshauptmann die Gleichwertigkeit der ausländischen Ausbildung bescheidmäßig festzustellen.
 (8) Sofern die Gleichwertigkeit nicht zur Gänze vorliegt, ist die Nostrifikation an eine oder beide der folgenden Bedingungen zu knüpfen:
 - 1. erfolgreiche Ablegung einer oder mehrerer kommissionellen Ergänzungsprüfungen,
@@ -879,15 +880,15 @@ ist verboten.
 (4) Heilmasseure mit einer Berechtigung gemäß Abs. 1 oder 2 dürfen die entsprechenden Spezialqualifikationen nach ärztlicher Anordnung eigenverantwortlich durchführen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40097332","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 63","id":"NOR40161816","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
-**Spezialqualifikationen - EWR**
-§ 63. (1) Qualifikationsnachweise in der Elektrotherapie und in der Hydro- und Balneotherapie, die einem Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind nach den Bestimmungen der Richtlinie 2005/36/EG anzuerkennen.
-(2) Der Bundesminister für Gesundheit, Familie und Jugend hat Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft und Drittstaatsangehörigen gemäß § 10 Abs. 3, denen ein Qualifikationsnachweis gemäß Abs. 1 ausgestellt wurde, der einem Zeugnis oder Diplom gemäß Art. 11 lit. b bis e der Richtlinie 2005/36/EG entspricht, auf Antrag die Berechtigung zur Durchführung
+**Spezialqualifikationen – EWR**
+§ 63. (1) Der Bundesminister für Gesundheit hat Personen, denen von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ein Qualifikationsnachweis in der Elektrotherapie oder in der Hydro- und Balneotherapie ausgestellt wurde, ist auf Antrag die Berechtigung zur Durchführung
 - 1. der Spezialaufgabe Elektrotherapie oder
 - 2. der Spezialaufgabe Hydro- und Balneotherapie
-zu erteilen. Voraussetzung für eine Zulassung gemäß Z 1 und 2 ist eine Berufsberechtigung als medizinischer Masseur oder als Heilmasseur.
-(3) § 10 Abs. 2, 3 und 5 bis 11 ist anzuwenden.
+zu erteilen. Voraussetzung für eine Anerkennung gemäß Z 1 und 2 ist eine Berufsberechtigung als medizinischer Masseur oder als Heilmasseur.
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 32/2014)
+(3) § 10 Abs. 2 und 5 bis 11 ist anzuwenden.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40097333","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -899,9 +900,9 @@ zu erteilen. Voraussetzung für eine Zulassung gemäß Z 1 und 2 ist eine Berufs
 (2) Die Nostrifikation einer Ausbildung für eine Spezialqualifikation setzt die Berufsberechtigung als medizinischer Masseur oder als Heilmasseur voraus.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40097334","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 65","id":"NOR40161817","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
-**Nostrifikation - Spezialqualifikationen**
+**Nostrifikation Spezialqualifikationen**
 § 65. (1) Medizinische Masseure und Heilmasseure, die eine im Ausland staatlich anerkannte Ausbildung von Spezialqualifikationen absolviert haben, sind berechtigt, die Anerkennung ihrer außerhalb Österreichs erworbenen Urkunden über eine mit Erfolg abgeschlossene Ausbildung beim Landeshauptmann, in dessen Bundesland
 - 1. der Hauptwohnsitz,
 - 2. dann der Wohnsitz,
@@ -920,7 +921,7 @@ gelegen ist, zu beantragen.
 - 1. innerhalb angemessener Frist vom Antragsteller glaubhaft gemacht wird, dass die Urkunden nicht beigebracht werden können, und
 - 2. die vorgelegten Urkunden für eine Entscheidung ausreichen.
 (5) Für Flüchtlinge, denen nach dem Asylgesetz 1997 Asyl gewährt worden ist, entfällt das Erfordernis des Abs. 2 Z 1. Ist die Vorlage eines Nachweises gemäß Abs. 2 Z 5 nicht möglich, so ist der Nachweis der gleichwertigen Qualifikation durch eine mit Erfolg abgelegte kommissionelle Abschlussprüfung (§§ 69 oder 70) zu erbringen.
-(6) Der Landeshauptmann hat zu prüfen, ob die vom Antragsteller im Ausland absolvierte Ausbildung hinsichtlich des Gesamtumfangs und der Ausbildungsinhalte der österreichischen Ausbildung gleichwertig ist. Im Rahmen der Nostrifikation sind von Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder Drittstaatsangehörigen gemäß § 10 Abs. 3 im Europäischen Wirtschaftsraum oder in der Schweizerischen Eidgenossenschaft erworbene Berufserfahrung und weitere Ausbildung in Spezialqualifikationen zu berücksichtigen. Einschlägige Berufserfahrungen sind bei der Beurteilung der praktischen Ausbildung zu berücksichtigen, sofern diese die fehlenden Fachgebiete inhaltlich abdecken. Zur Beurteilung der ausländischen Ausbildung ist im Falle des Abs. 4 jedenfalls ein Sachverständigengutachten einzuholen.
+(6) Der Landeshauptmann hat zu prüfen, ob die vom Antragsteller im Ausland absolvierte Ausbildung hinsichtlich des Gesamtumfangs und der Ausbildungsinhalte der österreichischen Ausbildung gleichwertig ist. Im Rahmen der Nostrifikation ist eine einschlägige Berufserfahrung zu berücksichtigen, sofern diese fehlende Inhalte abdeckt. Zur Beurteilung der ausländischen Ausbildung ist im Falle des Abs. 4 jedenfalls ein Sachverständigengutachten einzuholen.
 (7) Bei Erfüllung sämtlicher Voraussetzungen hat der Landeshauptmann die Gleichwertigkeit der ausländischen Ausbildung bescheidmäßig festzustellen.
 (8) Sofern die Gleichwertigkeit nicht zur Gänze vorliegt, ist die Nostrifikation an eine oder beide der folgenden Bedingungen zu knüpfen:
 - 1. erfolgreiche Ablegung einer oder mehrerer kommissionellen Ergänzungsprüfungen,
