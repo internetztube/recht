@@ -133,3 +133,8 @@ language_status: "official"
 
 **In-Kraft-Treten**
 § 15. Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft und gilt für Arbeitsverhältnisse, die nach Ablauf des 31. Dezember 2005 abgeschlossen werden. Vorbereitungshandlungen zur Durchführung dieses Bundesgesetzes, einschließlich des Abschlusses entsprechender Vereinbarungen und Verträge, können bereits ab dem Tag nach der Kundmachung dieses Bundesgesetzes begonnen werden.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40161707","since":"2014-04-25","amended_by":"BGBl. I Nr. 30/2014"} -->
+
+§ 16. § 4 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2014 tritt mit 1. Juli 2014 in Kraft.
