@@ -1423,7 +1423,7 @@ festzusetzen, wobei der Kostenanteil 30% der dem Versicherungsträger erwachsend
 (4) Für Angehörige (§ 83), die sonst einen gesetzlichen Anspruch auf Krankenbehandlung haben, besteht kein Anspruch auf die Leistungen der Krankenbehandlung nach diesem Bundesgesetz.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40061379","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
+<!-- {"label":"§ 91","id":"NOR40161653","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Ärztliche Hilfe**
 § 91. (1) Ärztliche Hilfe wird durch niedergelassene Ärzte, durch Ärzte in Gruppenpraxen oder in Einrichtungen des Versicherungsträgers bzw. in Vertragseinrichtungen für die Dauer der Krankheit ohne zeitliche Begrenzung als Pflichtleistung gewährt. Sie wird durch approbierte Ärzte (§ 44 Abs. 1 des Ärztegesetzes 1998) nur dann gewährt, wenn der Arzt gemäß Artikel 36 Abs. 2 der Richtlinie 93/16/EWG das Recht erworben hat, den ärztlichen Beruf als Arzt für Allgemeinmedizin im Rahmen eines Sozialversicherungssystems auszuüben. Im Rahmen der Krankenbehandlung (§ 90 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
@@ -1496,6 +1496,15 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 - 2. Zahnersatz, der notwendig ist, um eine Gesundheitsstörung oder eine wesentliche Störung der Berufsfähigkeit hintanzuhalten.
 (2) Zahnbehandlung und Zahnersatz sind durch niedergelassene Zahnärzte/Zahnärztinnen, Gruppenpraxen oder Dentisten/Dentistinnen, in eigenen hiefür ausgestatteten Einrichtungen des Versicherungsträgers oder in Vertragseinrichtungen nach Maßgabe der Bestimmungen der Satzung zu gewähren. § 90 Abs. 2 gilt entsprechend.
 (3) Bei der Inanspruchnahme der Zahnbehandlung oder des Zahnersatzes als Sachleistung ist die Anspruchsberechtigung nachzuweisen.
+
+## § 94a
+<!-- {"label":"§ 94a","id":"NOR40161654","since":"2014-04-25","amended_by":"BGBl. I Nr. 28/2014"} -->
+
+**Kieferregulierungen für Kinder und Jugendliche**
+§ 94a. (Anm.: Abs. 1 tritt mit 1.7.2015 in Kraft)
+(2) Die Behandlungsbedürftigkeit, die geeignete zahnmedizinische Versorgung und die Qualitätsanforderungen für die Erbringung der Sachleistung nach Abs. 1 sind bundesweit einheitlich in der Satzung nach den Regelungen der Mustersatzung (§ 455 Abs. 2 ASVG) entsprechend dem Stand der zahnmedizinischen Wissenschaft zu regeln.
+(3) Anspruch auf Kostenerstattung nach § 85 Abs. 4 – unbeschadet der Bestimmungen nach § 85 Abs. 2 – besteht für Leistungen nach dieser Bestimmung nur dann und solange, als der Gesamtvertrag eine flächendeckende Sachleistungsversorgung nach § 343e ASVG sicherstellt. Fällt ein Gesamtvertrag nach § 343e ASVG weg, so ist § 85 Abs. 4 zweiter Satz nicht anzuwenden.
+(4) Der Anspruch, die Höhe und die Qualitätsanforderungen für die Zuerkennung eines Kostenersatzes sind für den Fall des Fehlens einer flächendeckenden Sachleistungsversorgung (§ 343e ASVG) bundesweit einheitlich in der Satzung des Versicherungsträgers zu regeln.
 
 ## § 95
 <!-- {"label":"§ 95","id":"NOR40120893","since":"2003-12-31","amended_by":"BGBl. I Nr. 61/2010"} -->
@@ -5286,6 +5295,12 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 - 1. mit 1. Juli 2013 die §§ 4 Abs. 1 Z 7 und 133 Abs. 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2013;
 - 2. mit 1. August 2013 die §§ 83 Abs. 3, 137 und 145 Abs. 10 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2013;
 - 3. mit 1. Jänner 2014 § 194 Z 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2013.
+
+## § 354
+<!-- {"label":"§ 354","id":"NOR40161655","since":"2014-04-25","amended_by":"BGBl. I Nr. 28/2014"} -->
+
+**Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 28/2014**
+§ 354. Die §§ 86 Abs. 5 lit. e und 94a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2014 treten mit 1. Juli 2015 in Kraft.
 
 ## § 356
 <!-- {"label":"§ 356","id":"NOR40167798","since":"2014-01-14","amended_by":"BGBl. I Nr. 2/2015"} -->
