@@ -529,6 +529,12 @@ Anm. 1: vgl. BGBl. II Nr. 216/2009)
 **Inkrafttreten der Novelle BGBl. I Nr. 35/2012**
 § 29. § 12 Abs. 2 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Jänner 2013 in Kraft und gilt für Personen, die nach dem 31. Dezember 1952 geboren sind.
 
+## § 30
+<!-- {"label":"§ 30","id":"NOR40161705","since":"2014-04-25"} -->
+
+**Inkrafttreten der Novelle BGBl. I Nr. 30/2014**
+§ 30. § 12 Abs. 3 und Abs. 6 sowie § 13 Abs. 2 und Abs. 8 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2014 treten mit 1. Mai 2014 in Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40062854","since":"2005-02-16"} -->
 
