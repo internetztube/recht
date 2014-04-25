@@ -13,7 +13,7 @@ language_status: "official"
 # Kardiotechnikergesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12142409","since":"1999-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40161777","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **1. Abschnitt**
 **Allgemeines**
@@ -21,10 +21,19 @@ language_status: "official"
 (2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (3) Auf die Ausübung dieses Berufes findet die Gewerbeordnung 1994, BGBl. Nr. 194, keine Anwendung. Hilfeleistungen im Rahmen der Nachbarschafts-, Familien- und Freundschaftshilfe werden durch dieses Bundesgesetz nicht berührt.
 (4) Durch dieses Bundesgesetz werden das
-- 1. Ärztegesetz 1984, BGBl. Nr. 373,
-- 2. Bundesgesetz über die Regelung des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste, BGBl. Nr. 102/1961,
-- 3. Gesundheits- und Krankenpflegegesetz, BGBl. I Nr. 108/1997, und
-- 4. MTD-Gesetz, BGBl. Nr. 460/1992,
+- 1. Apothekengesetz, RGBl. Nr. 5/1907,
+- 2. Ärztegesetz 1998 – ÄrzteG 1998, BGBl. I Nr. 169/1998,
+- 3. Gesundheits- und Krankenpflegegesetz – GuKG, BGBl. I Nr. 108/1997,
+- 4. Hebammengesetz – HebG, BGBl. Nr. 310/1994,
+- 5. Medizinische Assistenzberufe-Gesetz – MABG, BGBl. I Nr. 89/2012,
+- 6. Medizinischer Masseur- und Heilmasseurgesetz – MMHmG, BGBl. I Nr. 169/2002,
+- 7. MTF-SHD-G, BGBl. Nr. 102/1961,
+- 8. MTD-Gesetz, BGBl. Nr. 460/1992,
+- 9. Musiktherapiegesetz – MuthG, BGBl. I Nr. 93/2008,
+- 10. Psychologengesetz 2013, BGBl. I Nr. 182/2013,
+- 11. Psychotherapiegesetz, BGBl. Nr. 361/1990,
+- 12. Sanitätergesetz – SanG, BGBl. I Nr. 30/2002,
+- 13. Zahnärztegesetz – ZÄG, BGBl. I Nr. 126/2005,
 nicht berührt.
 
 ## § 2
@@ -33,14 +42,13 @@ nicht berührt.
 § 2. Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter. Die weibliche Form von „diplomierter Kardiotechniker“ ist „diplomierte Kardiotechnikerin“.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40097306","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 2a","id":"NOR40161778","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
-**Umsetzung von Gemeinschaftsrecht**
+**Umsetzung von Unionsrecht**
 § 2a. Durch dieses Bundesgesetz werden
-- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2006/100/EG zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr. L 363 vom 20.12.2006 S. 141;
-- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, BGBl. III Nr. 133/2002, in der Fassung des Protokolls im Hinblick auf die Aufnahme der Tschechischen Republik, Estland, Zypern, Lettland, Litauen, Ungarn, Malta, Polen, Slowenien und Slowakei als Vertragsparteien infolge ihres Beitritts zur Europäischen Union, ABl. Nr. L 89 vom 28.03.2006 S. 30, BGBl. III Nr. 162/2006;
-- 3. die Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 16 vom 23.01.2004 S. 44;
-- 4. die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004 S. 77, in der berichtigten Fassung, ABl. Nr. L 229 vom 29.06.2004 S. 35;
+- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/25/EU, ABl. Nr. L 158 vom 10.6.2013 S. 368;
+- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002, S. 6, zuletzt geändert durch den Beschluss Nr. 1/2012, ABl. Nr. L 103 vom 13.04.2012 S. 51;
+- 3. die Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 4.4.2011 S. 45;
 in österreichisches Recht umgesetzt.
 
 ## § 3
@@ -129,34 +137,30 @@ zu dokumentieren.
 § 10. Als Qualifikationsnachweis gilt ein Diplom über eine mit Erfolg abgeschlossene Ausbildung nach den Bestimmungen dieses Bundesgesetzes.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40097307","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 11","id":"NOR40161779","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
-**Qualifikationsnachweis - EWR**
-§ 11. (1) Qualifikationsnachweise im kardiotechnischen Dienst, die einem Staatsangehörigen eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind nach den Bestimmungen der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen anzuerkennen.
-(2) Einem Qualifikationsnachweis gemäß Abs. 1 gleichgestellt ist ein einem Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellter Ausbildungsnachweis im kardiotechnischen Dienst (Drittlanddiplom), sofern sein Inhaber
+**Qualifikationsnachweis EWR**
+§ 11. (1) Der Bundesminister für Gesundheit hat Personen, denen von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ein Qualifikationsnachweis im kardiotechnischen Dienst ausgestellt wurde, der einem Diplom gemäß Artikel 11 lit. c, d oder e der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen entspricht, auf Antrag die Anerkennung im kardiotechnischen Dienst zu erteilen.
+(2) Einem Qualifikationsnachweis gemäß Abs. 1 gleichgestellt ist ein außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellter Ausbildungsnachweis im kardiotechnischen Dienst (Drittlanddiplom), sofern sein Inhaber
 - 1. in einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft zur Ausübung des kardiotechnischen Dienstes berechtigt ist und
 - 2. eine Bescheinigung des Staates gemäß Z 1 darüber vorlegt, dass er drei Jahre den kardiotechnischen Dienst im Hoheitsgebiet dieses Staates ausgeübt hat.
-(3) Personen, die nicht Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft sind (Drittstaatsangehörige) und
-- 1. über einen Aufenthaltstitel mit einem Recht auf Niederlassung gemäß §§ 45 bzw. 49 Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, verfügen oder
-- 2. als Angehörige von freizügigkeitsberechtigten Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder von Österreichern zum Aufenthalt berechtigt sind und über eine Daueraufenthaltskarte gemäß § 54 NAG verfügen,
-sind Staatsangehörigen eines EWR-Vertragsstaats in Bezug auf die Anwendung der Richtlinie 2005/36/EG gleichgestellt.
-(4) Der Bundesminister für Gesundheit, Familie und Jugend hat Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft und Drittstaatsangehörigen gemäß Abs. 3, denen ein Qualifikationsnachweis gemäß Abs. 1 ausgestellt wurde, der einem Diplom gemäß Artikel 11 lit. c, d oder e der Richtlinie 2005/36/EG entspricht, auf Antrag die Zulassung zur Berufsausübung im kardiotechnischen Dienst zu erteilen.
-(5) Die Zulassung zur Berufsausübung ist an die Bedingung der erfolgreichen Absolvierung eines höchstens dreijährigen Anpassungslehrgangs oder einer Eignungsprüfung zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der österreichischen Ausbildung im kardiotechnischen Dienst unterscheidet. Die Wahl zwischen dem Anpassungslehrgang und der Eignungsprüfung steht dem Antragsteller zu.
+(3) und (4) (Anm.: aufgehoben durch BGBl. I Nr. 32/2014)
+(5) Die Anerkennung ist an die Bedingung der erfolgreichen Absolvierung eines höchstens dreijährigen Anpassungslehrgangs oder einer Eignungsprüfung zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der österreichischen Ausbildung im kardiotechnischen Dienst unterscheidet. Die Wahl zwischen dem Anpassungslehrgang und der Eignungsprüfung steht dem Antragsteller zu.
 (6) Ein Anpassungslehrgang gemäß Abs. 5 ist die Ausübung des kardiotechnischen Dienstes in Österreich unter der Verantwortung eines qualifizierten Angehörigen des kardiotechnischen Dienstes, hat mit einer Zusatzausbildung einherzugehen, sofern diese fachlich erforderlich ist, und ist zu bewerten.
 (7) Eine Eignungsprüfung gemäß Abs. 5 ist eine ausschließlich die beruflichen Kenntnisse und Fertigkeiten des Antragstellers betreffende Prüfung, mit der die Fähigkeit des Antragstellers, in Österreich den kardiotechnischen Dienst auszuüben, beurteilt wird.
 (8) Nähere Vorschriften über die Zulassung zu sowie Durchführung und Bewertung von Anpassungslehrgang und Eignungsprüfung hat der Bundesminister für Gesundheit, Familie und Jugend durch Verordnung festzulegen.
 (9) Der Antragsteller hat
-- 1. einen Nachweis der Staatsangehörigkeit sowie bei Drittstaatsangehörigen gemäß Abs. 3 einen Nachweis des Aufenthaltstitels,
+- 1. einen Nachweis der Staatsangehörigkeit,
 - 2. den Qualifikationsnachweis, den Nachweis über die Berufsberechtigung im Herkunftsstaat und gegebenenfalls den Nachweis über erworbene Berufserfahrung,
 - 3. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen gesundheitlichen Eignung,
 - 4. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen Vertrauenswürdigkeit und
 - 5. einen Nachweis eines Wohnsitzes oder Zustellungsbevollmächtigten in Österreich
 vorzulegen. Nachweise gemäß Z 3 und 4 dürfen bei ihrer Vorlage nicht älter als drei Monate sein. Über eine Änderung des Wohnsitzes oder des Zustellungsbevollmächtigten (Z 5) hat der Antragsteller die Behörde umgehend zu benachrichtigen.
-(10) Der Bundesminister für Gesundheit, Familie und Jugend hat innerhalb eines Monats den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen. Die Entscheidung über die Zulassung zur Berufsausübung hat innerhalb von vier Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
+(10) Der Bundesminister für Gesundheit, Familie und Jugend hat innerhalb eines Monats den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen. Die Entscheidung über die Anerkennung hat innerhalb von vier Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
 (11) Werden im Rahmen des Verfahrens wesentliche Unterschiede zwischen der nach diesem Bundesgesetz erforderlichen und der im Herkunftsstaat erworbenen Qualifikation festgestellt, die gemäß Abs. 5 die Vorschreibung von Ausgleichmaßnahmen erfordern, ist der Antragsteller berechtigt, bis zum Nachholen der fehlenden Ausbildungsinhalte ein Aussetzen des Verfahrens zu beantragen. Das Verfahren ist auf Antrag fortzusetzen. Bei einer Aussetzung des Verfahrens von länger als sechs Monaten sind bei Antragstellung auf Fortsetzung des Verfahrens zusätzlich zu den ergänzenden Qualifikationsnachweisen und Nachweisen über Berufserfahrung
 - 1. neue Nachweise gemäß Abs. 9 Z 3 und 4 und
 - 2. bei Änderungen aktualisierte Nachweise gemäß Abs. 9 Z 1 und 5
-vorzulegen. Unterbleibt ein Antrag auf Fortsetzung des Verfahrens, ist das Zulassungsverfahren nach Ablauf von zwei Jahren ab Einbringung des Aussetzungsantrags ohne weiteres Verfahren formlos einzustellen.
+vorzulegen. Unterbleibt ein Antrag auf Fortsetzung des Verfahrens, ist das Anerkennungsverfahren nach Ablauf von zwei Jahren ab Einbringung des Aussetzungsantrags ohne weiteres Verfahren formlos einzustellen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40097308","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -167,7 +171,7 @@ vorzulegen. Unterbleibt ein Antrag auf Fortsetzung des Verfahrens, ist das Zulas
 - 2. die im Nostrifikationsbescheid vorgeschriebenen Bedingungen erfüllt sind.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40097309","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 13","id":"NOR40161780","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Nostrifikation**
 § 13. (1) Personen, die
@@ -183,7 +187,7 @@ sind berechtigt, die Anerkennung ihrer außerhalb Österreichs erworbenen Urkund
 (3) Die in Abs. 2 angeführten Unterlagen sind im Original oder in beglaubigter Abschrift samt Übersetzung durch einen gerichtlich beeidigten Übersetzer vorzulegen.
 (4) Von der Vorlage einzelner Unterlagen gemäß Abs. 2 Z 3 und 4 kann abgesehen werden, wenn innerhalb angemessener Frist vom Antragsteller glaubhaft gemacht wird, daß die Urkunden nicht beigebracht werden können, und die vorgelegten Urkunden für eine Entscheidung ausreichen.
 (5) Für Flüchtlinge gemäß Artikel 1 der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955, die sich erlaubterweise auf dem Gebiet der Republik Österreich aufhalten oder um die österreichische Staatsbürgerschaft angesucht haben, entfällt – unbeschadet Abs. 4 – die Verpflichtung zur Vorlage des Reisepasses gemäß Abs. 2 Z 1.
-(6) Der Bundesminister für Arbeit, Gesundheit und Soziales hat nach Anhörung des Kardiotechnikerbeirates zu prüfen, ob die vom Antragsteller im Ausland absolvierte Ausbildung hinsichtlich des Gesamtumfanges und der Ausbildungsinhalte der österreichischen Ausbildung gleichwertig ist. Im Rahmen der Nostrifikation sind von Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder Drittstaatsangehörigen gemäß § 11 Abs. 3 im Europäischen Wirtschaftsraum oder in der Schweizerischen Eidgenossenschaft erworbene Berufserfahrung und weitere Ausbildung im kardiotechnischen Dienst zu berücksichtigen. Einschlägige Berufserfahrungen können bei der Beurteilung der praktischen Ausbildung berücksichtigt werden, sofern diese die fehlenden Fachgebiete inhaltlich abdecken.
+(6) Der Bundesminister für Arbeit, Gesundheit und Soziales hat nach Anhörung des Kardiotechnikerbeirates zu prüfen, ob die vom Antragsteller im Ausland absolvierte Ausbildung hinsichtlich des Gesamtumfanges und der Ausbildungsinhalte der österreichischen Ausbildung gleichwertig ist. Im Rahmen der Nostrifikation ist eine einschlägige Berufserfahrung zu berücksichtigen, sofern diese fehlende Inhalte abdeckt.
 (7) Bei Erfüllung sämtlicher Voraussetzungen hat der Bundesminister für Arbeit, Gesundheit und Soziales die Gleichwertigkeit der ausländischen Ausbildung bescheidmäßig festzustellen.
 (8) Sofern die Gleichwertigkeit nicht zur Gänze vorliegt, ist die Nostrifikation an eine oder beide der folgenden Bedingungen zu knüpfen:
 - 1. erfolgreiche Ablegung einer kommissionellen Ergänzungsprüfung,
@@ -259,7 +263,7 @@ ist die Berufsberechtigung auf Antrag der Person, der die Berufsberechtigung gem
 (4) Die Mitglieder des Kardiotechnikerbeirates üben ihre Funktion ehrenamtlich aus.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12142427","since":"1999-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR40161781","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Kardiotechnikerliste**
 § 19. (1) Der Bundesminister für Arbeit, Gesundheit und Soziales hat eine Liste der zur Ausübung des Berufes des diplomierten Kardiotechnikers berechtigten Personen zu führen (Kardiotechnikerliste).
@@ -268,6 +272,10 @@ ist die Berufsberechtigung auf Antrag der Person, der die Berufsberechtigung gem
 (4) Wer die Voraussetzungen des § 9 Abs. 1 Z 1 bis 4 erfülllt (Anm.: richtig: erfüllt), ist vom Bundesminister für Arbeit, Gesundheit und Soziales nach Anhörung des Kardiotechnikerbeirates in die Liste der Kardiotechniker einzutragen. Personen, die sich gemäß Abs. 2 zur Eintragung in die Kardiotechnikerliste angemeldet haben und diese Voraussetzungen nicht erfüllen, ist die Eintragung durch den Bundesminister für Arbeit, Gesundheit und Soziales mit Bescheid zu versagen.
 (5) Die Ausübung des Berufes des diplomierten Kardiotechnikers darf erst nach Eintragung in die Kardiotechnikerliste aufgenommen werden.
 (6) Die Kardotechnikerliste ist hinsichtlich Namen, Berufsbezeichnung und sonstiger Titel öffentlich. Die Einsichtnahme in den öffentlichen Teil der Kardiotechnikerliste sowie die Anfertigung von Abschriften ist jedermann gestattet.
+(7) Der Bundesminister für Gesundheit hat den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizerischen Eidgenossenschaft die zur Anwendung
+- 1. der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen sowie
+- 2. der Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung
+erforderlichen Auskünfte betreffend Kardiotechniker, die in Österreich in die Kardiotechnikerliste eingetragen sind oder waren, insbesondere über das Vorliegen von strafrechtlichen oder verwaltungsstrafrechtlichen Maßnahmen oder sonstige schwerwiegende, genau bestimmte Sachverhalte, die sich auf die Berufsausübung als Kardiotechniker auswirken könnten, insbesondere im Wege des Binnenmarktinformationssystems (IMI) zu erteilen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12142428","since":"1999-01-01"} -->
