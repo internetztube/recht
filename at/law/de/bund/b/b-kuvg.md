@@ -887,7 +887,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (4) Zwischen der Versicherungsanstalt und dem Dienstgeber kann, wenn dies der Verwaltungsvereinfachung dient, eine Vereinbarung getroffen werden, wonach der Anspruch des Dienstgebers nach Abs. 3 durch einen von der Versicherungsanstalt zu leistenden Pauschbetrag abgegolten wird. Die Vereinbarung hat auch sonstige die Kostenerstattung betreffende Fragen, wie die Fälligkeit der Pauschbeträge, die Geltungsdauer der Vereinbarung und die Auflösungsgründe zu regeln.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40021450","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
+<!-- {"label":"§ 59","id":"NOR40161888","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Erstattung der Kosten der Krankenbehandlung**
 § 59. (1) Nimmt der Anspruchsberechtigte nicht die Vertragspartner (§ 128) oder die eigenen Einrichtungen (Vertragseinrichtungen) der Versicherungsanstalt zur Erbringung der Sachleistungen der Krankenbehandlung (ärztliche Hilfe, Heilmittel, Heilbehelfe und Hilfsmittel) in Anspruch, so gebührt ihm der Ersatz der Kosten einer anderweitigen Krankenbehandlung in der Höhe des Betrages, der bei Inanspruchnahme der entsprechenden Vertragspartner aufzuwenden gewesen wäre. Die Kosten einer Inanspruchnahme der Anstaltspflege außerhalb der allgemeinen Gebührenklasse sind nach Maßgabe der Bestimmungen der Satzung zu ersetzen. Bei der Festsetzung dieses Ersatzes ist auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt Bedacht zu nehmen. Die Kostenerstattung ist um den Betrag zu vermindern, der vom Versicherten als Behandlungsbeitrag (§ 63 Abs. 4) bzw. als Rezeptgebühr (§ 64 Abs. 3) bei Inanspruchnahme der ärztlichen Hilfe bzw. von Heilmitteln als Sachleistung zu leisten gewesen wäre.
@@ -1101,6 +1101,15 @@ für 2019: 20,31 €)
 (5) Bei der Inanspruchnahme der Zahnbehandlung (der Gewährung des Zahnersatzes) als Sachleistung hat der Versicherte einen Behandlungsbeitrag zu entrichten. § 63 Abs. 4 ist entsprechend anzuwenden, wobei im Falle der Inanspruchnahme skelettierter Metallprothesen einschließlich der Klammerzähne sowie von kieferorthopädischen Behandlungen die Satzung auch einen höheren Behandlungsbeitrag vorsehen kann.
 (6) Nimmt der Anspruchsberechtigte nicht die Vertragspartner (§ 128) oder die eigenen Einrichtungen (Vertragseinrichtungen) der Versicherungsanstalt zur Erbringung der Sachleistung der Zahnbehandlung (des Zahnersatzes) in Anspruch, so gebührt ihm der Ersatz der Kosten einer anderweitigen Zahnbehandlung (der anderweitigen Beschaffung eines unentbehrlichen Zahnersatzes) in der Höhe des Betrages, der bei Inanspruchnahme der entsprechenden Vertragspartner aufzuwenden gewesen wäre. § 59 ist entsprechend anzuwenden.
 (7) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten gilt § 83 entsprechend.
+
+## § 69a
+<!-- {"label":"§ 69a","id":"NOR40161892","since":"2014-04-25","amended_by":"BGBl. I Nr. 28/2014"} -->
+
+**Kieferregulierungen für Kinder und Jugendliche**
+§ 69a. (Anm.: Abs. 1 tritt mit 1.7.2015 in Kraft)
+(2) Die Behandlungsbedürftigkeit, die geeignete zahnmedizinische Versorgung und die Qualitätsanforderungen für die Erbringung der Sachleistung nach Abs. 1 sind bundesweit einheitlich in der Satzung nach den Regelungen der Mustersatzung (§ 455 Abs. 2 ASVG iVm § 158) entsprechend dem Stand der zahnmedizinischen Wissenschaft zu regeln.
+(3) Anspruch auf Kostenerstattung nach § 59 besteht für Leistungen nach dieser Bestimmung nur dann und solange, als der Gesamtvertrag eine flächendeckende Sachleistungsversorgung nach § 343e ASVG sicherstellt. Fällt ein Gesamtvertrag nach § 343e ASVG weg, so ist § 60 nicht anzuwenden.
+(4) Der Anspruch, die Höhe und die Qualitätsanforderungen für die Zuerkennung eines Kostenzuschusses sind für den Fall des Fehlens einer flächendeckenden Sachleistungsversorgung (§ 343e ASVG) bundesweit einheitlich in der Satzung der Versicherungsanstalt zu regeln. § 60a ist nicht anzuwenden.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40094922","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
