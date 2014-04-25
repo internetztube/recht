@@ -216,10 +216,10 @@ eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht 
 (3) Der Träger des Transplantationszentrums hat sicherzustellen, dass im Rahmen des Qualitätssystems zumindest Standardarbeitsanweisungen (Standard Operating Procedures-SOPs), Leitlinien, Ausbildungs- oder Referenzhandbücher sowie Aufzeichnungen zur Sicherstellung der Rückverfolgbarkeit von Organen geführt werden. Die Dokumentation hat eine nach dem Stand der Wissenschaft lückenlose Nachvollziehbarkeit der Transplantationskette von der Spende bis zur Transplantation oder Entsorgung, soweit dies in den Aufgabenbereich des Transplantationszentrums fällt, sicherzustellen und ist für einen Zeitraum von mindestens 30 Jahren aufzubewahren.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40060862","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
+<!-- {"label":"§ 4","id":"NOR40161728","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 § 4. (1) Jede geplante räumliche Veränderung ist der Landesregierung anzuzeigen. Wesentliche Veränderungen, auch der apparativen Ausstattung oder des Leistungsangebotes, bedürfen der Bewilligung der Landesregierung. Bei Fondskrankenanstalten ist die Bewilligung insbesondere nur dann zu erteilen, wenn die Vorgaben des jeweiligen Landeskrankenanstaltenplanes und die vorgesehenen Strukturqualitätskriterien erfüllt sind.
-(2) Für die Erwerbung oder die Erweiterung von Ambulatorien eines Krankenversicherungsträgers sind die Bestimmungen des § 3 entsprechend anzuwenden.
+(2) Für die Erwerbung oder die Erweiterung von Ambulatorien eines Krankenversicherungsträgers sind die Bestimmungen des § 3a entsprechend anzuwenden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40120525","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
@@ -227,7 +227,7 @@ eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht 
 § 5. Die Verpachtung einer Krankenanstalt, ihre Übertragung – auch einen Teils – auf einen anderen Rechtsträger und jede Änderung ihrer Bezeichnung bedarf gleichfalls der Bewilligung der Landesregierung (§ 3 Abs. 2 lit. d und § 3a Abs. 2 Z 4).
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40150348","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
+<!-- {"label":"§ 5a","id":"NOR40161729","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Patientenrechte, transparentes Wartelistenregime**
 § 5a. (1) Durch die Landesgesetzgebung sind die Träger von Krankenanstalten unter Beachtung des Anstaltszwecks und des Leistungsangebotes zu verpflichten, daß
@@ -244,6 +244,8 @@ eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht 
 - 11. bei der stationären Versorgung von Kindern eine möglichst kindergerechte Ausstattung der Krankenräume gegeben ist.
 (2) Durch die Landesgesetzgebung sind die nach Anstaltszweck und Leistungsangebot in Betracht kommenden Träger von öffentlichen und privaten gemeinnützigen Krankenanstalten gemäß § 16 Abs. 1 zu verpflichten, ein transparentes Wartelistenregime in anonymisierter Form für elektive Operationen sowie für Fälle invasiver Diagnostik zumindest für die Sonderfächer Augenheilkunde und Optometrie, Orthopädie und orthopädische Chirurgie sowie Neurochirurgie einzurichten, sofern die jeweilige Wartezeit vier Wochen überschreitet. Die Landesgesetzgebung hat Kriterien für den Ablauf und die Organisation dieses Wartelistenregimes vorzusehen, wobei die Gesamtanzahl der pro Abteilung für den Eingriff vorgemerkten Personen und von diesen die der Sonderklasse angehörigen vorgemerkten Personen erkennbar zu machen sind.
 (3) Die für den Eingriff vorgemerkte Person ist auf ihr Verlangen über die gegebene Wartezeit zu informieren. Dabei ist nach Maßgabe der technischen Möglichkeiten tunlichst eine Auskunftseinholung auf elektronischem Weg zu ermöglichen.
+(4) Die Träger von Krankenanstalten sind zu verpflichten, Pfleglingen klare Preisinformationen zur Verfügung zu stellen, soweit sie im Zeitpunkt der Aufnahme vorhersehbar sind und die Leistungen nicht über den Landesgesundheitsfonds abgerechnet oder durch einen inländischen Träger der Sozialversicherung oder der Krankenfürsorge übernommen werden.
+(5) Pfleglinge sind auf Nachfrage über die Haftpflichtversicherung nach § 5c zu informieren.
 
 ## § 5b
 <!-- {"label":"§ 5b","id":"NOR40150349","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
@@ -431,7 +433,7 @@ Für jedes Mitglied ist ein in gleicher Weise qualifizierter Vertreter zu bestel
 (3) Durch die Landesgesetzgebung sind Vorschriften über die Ahndung von Zuwiderhandlungen gegen die Verschwiegenheitspflicht zu erlassen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40143488","since":"2012-12-14","amended_by":"BGBl. I Nr. 108/2012"} -->
+<!-- {"label":"§ 10","id":"NOR40161730","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Führung von Krankengeschichten und sonstigen Vormerkungen**
 § 10. (1) Durch die Landesgesetzgebung sind die Krankenanstalten zu verpflichten:
@@ -441,6 +443,7 @@ Für jedes Mitglied ist ein in gleicher Weise qualifizierter Vertreter zu bestel
   - b) sonstige angeordnete sowie erbrachte wesentliche Leistungen, insbesondere der pflegerischen, einer allfälligen psychologischen bzw. psychotherapeutischen Betreuung sowie Leistungen der medizinisch-technischen Dienste, darzustellen sind;
 - 3. die Krankengeschichten mindestens 30 Jahre, allenfalls in Mikrofilmen in doppelter Ausfertigung oder auf anderen gleichwertigen Informationsträgern, deren Lesbarkeit für den Aufbewahrungszeitraum gesichert sein muss, aufzubewahren; für Röntgenbilder und andere Bestandteile von Krankengeschichten, deren Beweiskraft nicht 30 Jahre hindurch gegeben ist, sowie bei ambulanter Behandlung kann durch die Landesgesetzgebung eine kürzere Aufbewahrungsfrist, mindestens jedoch zehn Jahre vorgesehen werden;
 - 4. den Gerichten und Verwaltungsbehörden in Angelegenheiten, in denen die Feststellung des Gesundheitszustandes für eine Entscheidung oder Verfügung im öffentlichen Interesse von Bedeutung ist, ferner den Sozialversicherungsträgern und Organen von Landesgesundheitsfonds im Sinne der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens bzw. von diesen beauftragten Sachverständigen, soweit dies zur Wahrnehmung der diesen obliegenden Aufgaben erforderlich ist, sowie einweisenden oder weiterbehandelnden Ärzten oder Zahnärzten oder Krankenanstalten kostenlos Kopien von Krankengeschichten und ärztlichen Äußerungen über den Gesundheitszustand von Pfleglingen zu übermitteln;
+- 4a. Pfleglingen Einsicht in ihre Krankengeschichte zu gewähren und gegen Kostenersatz die Herstellung von Kopien zu ermöglichen;
 - 5. den mit dem öffentlichen Gesundheitsdienst betrauten Behörden alle Mitteilungen zu erstatten, die zur Einhaltung zwischenstaatlicher Verpflichtungen und zur Überwachung der Einhaltung bestehender Vorschriften erforderlich sind.
 - 6. über Entnahmen nach § 5 Organtransplantationsgesetz, BGBl. I Nr. 108/2012 und § 4 Abs. 5 Gewebesicherheitsgesetz, BGBl. I Nr. 49/2008, Niederschriften zur Krankengeschichte aufzunehmen und gemäß Z 3 zu verwahren;
 - 7. bei der Führung der Krankengeschichte Patientenverfügungen (§ 2 Abs. 1 Patientenverfügungsgesetz, BGBl. I Nr. 55/2006) des Pfleglings zu dokumentieren;
@@ -688,10 +691,10 @@ notwendig ist.
 (6) In den Fällen des § 23 Abs. 2 erster Satz werden die LKF-Gebühren oder die Pflegegebühren nur für eine Person in Rechnung gestellt. Im Übrigen dürfen in der allgemeinen Gebührenklasse Begleitpersonen zur Entrichtung eines Entgelts bis zur Höhe der durch ihre Unterbringung in der Krankenanstalt entstehenden Kosten verpflichtet werden.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR40129958","since":"2011-07-30","amended_by":"BGBl. I Nr. 69/2011"} -->
+<!-- {"label":"§ 27a","id":"NOR40161731","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 § 27a. (1) Von sozialversicherten Pfleglingen der allgemeinen Gebührenklasse, für deren Anstaltspflege als Sachleistung entweder LKF-Gebührenersätze durch den Landesgesundheitsfonds oder Gebührenersätze zur Gänze durch einen Träger der Sozialversicherung getragen werden, ist durch den Träger der Krankenanstalt ein Kostenbeitrag in der Höhe von 3,63 Euro pro Verpflegstag einzuheben. Dieser Beitrag darf pro Pflegling für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden. Von der Kostenbeitragspflicht sind jedenfalls Personen, für die bereits ein Kostenbeitrag nach anderen bundesgesetzlichen Regelungen geleistet wird, die Anstaltspflege im Fall der Mutterschaft, im Krankheitsfall im Zusammenhang mit der Mutterschaft oder als Folge der Niederkunft in Anspruch nehmen, die Anstaltspflege im Zusammenhang mit einer Organspende in Anspruch nehmen, sowie jene Personen ausgenommen, für die eine besondere soziale Schutzbedürftigkeit gegeben ist, wobei die Familien-, Einkommens- und Vermögensverhältnisse sowie die Art und Dauer der Erkrankung zu berücksichtigen sind. Im Falle einer Transferierung ist der Kostenbeitrag für den Tag der Transferierung nur von jener Krankenanstalt einzuheben, in welche der Pflegling transferiert wird.
-(2) Die Landesgesetzgebung wird ermächtigt, für die Jahre 2005 bis einschließlich 2013 den in Abs. 1 genannten Beitrag so weit zu erhöhen, dass die Summe aller Kostenbeiträge nach Abs. 1 bis 6 maximal zehn Euro (Basis 2005) beträgt.
+(2) Die Landesgesetzgebung wird ermächtigt, ab dem Jahr 2005 den in Abs. 1 genannten Betrag so weit zu erhöhen, dass die Summe aller Kostenbeiträge nach Abs. 1 bis 6 maximal zehn Euro (Basis 2005) beträgt.
 (3) Zusätzlich zum Kostenbeitrag gemäß Abs. 1 ist von sozialversicherten Pfleglingen der allgemeinen Gebührenklasse, für deren Anstaltspflege als Sachleistung entweder LKF-Gebührenersätze durch den Landesgesundheitsfonds oder Gebührenersätze zur Gänze durch einen Träger der Sozialversicherung getragen werden, durch den Träger der Krankenanstalt für die Landesgesundheitsfonds ein Beitrag in der Höhe von 1,45 Euro pro Verpflegstag einzuheben. Dieser Beitrag darf pro Pflegling für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden. Von der Beitragspflicht sind jedenfalls Personen, für die bereits ein Kostenbeitrag nach anderen bundesgesetzlichen Regelungen geleistet wird, die Anstaltspflege im Fall der Mutterschaft, im Krankheitsfall im Zusammenhang mit der Mutterschaft oder als Folge der Niederkunft in Anspruch nehmen, die Anstaltspflege im Zusammenhang mit einer Organspende in Anspruch nehmen, sowie jene Personen ausgenommen, für die eine besondere soziale Schutzbedürftigkeit gegeben ist, wobei die Familien-, Einkommens- und Vermögensverhältnisse sowie die Art und Dauer der Erkrankung zu berücksichtigen sind. Im Falle einer Transferierung ist der Kostenbeitrag für den Tag der Transferierung nur von jener Krankenanstalt einzuheben, in welche der Pflegling transferiert wird.
 (4) Der Kostenbeitrag gemäß Abs. 1 in Verbindung mit Abs. 2 vermindert oder erhöht sich jährlich in dem Maß, das sich aus der Veränderung des vom Österreichischen Statistischen Zentralamt verlautbarten Verbraucherpreisindex 1986 oder des an seine Stelle tretenden Index gegenüber dem Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes, BGBl. Nr. 282/1988, ergibt. Sofern die Landesgesetzgebung von der Möglichkeit der Erhöhung des Kostenbeitrages gemäß Abs. 2 insoweit Gebrauch macht, dass dadurch für das Jahr 2005 die Summe aller Beiträge nach Abs. 1 bis 6 unter Berücksichtigung der Valorisierung zehn Euro übersteigen würde, ist diese erstmals für das Jahr 2006 vorzunehmen.
 (5) Zusätzlich zum Kostenbeitrag gemäß Abs. 1 und zum Beitrag gemäß Abs. 3 ist von sozialversicherten Pfleglingen der allgemeinen Gebührenklasse und von Pfleglingen der Sonderklasse ein Beitrag von 0,73 Euro einzuheben. Dieser Beitrag darf pro Pflegling für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden. Von der Beitragspflicht sind jedenfalls Personen, für die – abgesehen von der Sonderklassegebühr gemäß § 27 Abs. 4 Z 1 – bereits ein Kostenbeitrag nach anderen bundesgesetzlichen Regelungen geleistet wird, die Anstaltspflege im Fall der Mutterschaft, im Krankheitsfall im Zusammenhang mit der Mutterschaft oder als Folge der Niederkunft in Anspruch nehmen, die Anstaltspflege im Zusammenhang mit einer Organspende in Anspruch nehmen, sowie jene Personen ausgenommen, für die eine besondere soziale Schutzbedürftigkeit gegeben ist, wobei die Familien-, Einkommens- und Vermögensverhältnisse sowie die Art und Dauer der Erkrankung zu berücksichtigen sind. Im Falle einer Transferierung ist der Kostenbeitrag für den Tag der Transferierung nur von jener Krankenanstalt einzuheben, in welche der Pflegling transferiert wird.
@@ -724,9 +727,11 @@ Bei der Zuordnung zu den Versorgungsstufen sind auch die Versorgungsfunktionen e
 (5) In den Fällen der Befundung oder Begutachtung gemäß § 22 Abs. 3 zweiter Halbsatz sind die LKF-Gebühren oder die Pflegegebühren von den Trägern der Sozialversicherung in voller Höhe zu entrichten.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40060880","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
+<!-- {"label":"§ 29","id":"NOR40161732","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 § 29. (1) Durch die Landesgesetzgebung kann die Aufnahme von Personen, die über keinen Wohnsitz im Bundesgebiet verfügen und die die voraussichtlichen LKF-Gebühren oder Pflege(Sonder)gebühren sowie Kostenbeiträge bzw. die voraussichtlichen tatsächlichen Behandlungskosten im Sinne des Abs. 2 nicht erlegen oder sicherstellen, auf die Fälle der Unabweisbarkeit (§ 22 Abs. 4) beschränkt werden.
+(1a) Sofern es sich nicht um Fälle der Unabweisbarkeit handelt, kann die Landesgesetzgebung abweichend von Abs. 1 vorsehen, dass eine Aufnahme abgelehnt werden kann, wenn durch die Aufnahme eine Krankenanstalt ihrem Versorgungsauftrag nach dem Landeskrankenanstaltenplan für Personen mit Wohnsitz im Bundesgebiet nicht mehr in einem angemessenem Zeitraum nachkommen könnte.
+(1b) Die Landesgesetzgebung kann bestimmen, dass die Landesregierung vorsehen kann, dass für die Verrechnung von Leistungen für Personen, die auf Grund der Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 04.04.2011 S 45, aufgenommen werden, die entsprechenden Regelungen herangezogen werden, die für Personen gelten, die auf Grund der Verordnung (EG) Nr. 883/2004 zur Koordinierung der Systeme der sozialen Sicherheit, ABl. Nr. 166 vom 30.04.2004 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 517/2013, ABl. Nr. L 158 vom 10.06.2013 S. 1, aufgenommen werden.
 (2) Weiters kann die Landesgesetzgebung bestimmen, dass die Landesregierung bei der Aufnahme fremder Staatsangehöriger statt der LKF-Gebühren oder Pflege(Sonder)gebühren sowie Kostenbeiträge die Bezahlung der tatsächlich erwachsenden Behandlungskosten vorsehen kann. Dies gilt nicht für
 - 1. Fälle der Unabweisbarkeit (§ 22 Abs. 4), sofern sie im Inland eingetreten sind,
 - 2. Flüchtlinge, denen im Sinne des Asylgesetzes 1997, BGBl. I Nr. 76/1997, zuletzt geändert durch die Kundmachung BGBl. I Nr. 105/2003 Asyl gewährt wurde, und Asylwerbern, denen im Sinne des Asylgesetzes 1997 eine vorläufige Aufenthaltsberechtigung bescheinigt wurde,
@@ -838,7 +843,7 @@ in den Fällen der Z 2, 3 und 4 einschließlich der allenfalls nötigen Abwehr v
 § 38f. Die §§ 22 und 24 finden insoweit Anwendung, als sich nicht aus dem Unterbringungsgesetz anderes ergibt.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12130399","since":"1957-01-08"} -->
+<!-- {"label":"§ 39","id":"NOR40161733","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Hauptstück D.**
 **Bestimmungen für private Krankenanstalten.**
@@ -846,9 +851,10 @@ in den Fällen der Z 2, 3 und 4 einschließlich der allenfalls nötigen Abwehr v
 **Allgemeine Vorschriften.**
 § 39. (1) Private Krankenanstalten sind Krankenanstalten, die das Öffentlichkeitsrecht nicht besitzen. Sie können auch von physischen Personen errichtet und betrieben werden.
 (2) Die Rechte und Pflichten, die sich aus der Aufnahme in eine private Krankenanstalt ergeben, sind nach den Bestimmungen des bürgerlichen Rechtes zu beurteilen.
+(3) Es ist sicherzustellen, dass in jedem Fall die dem Pflegling im Sinne der Richtlinie 2011/24/EU in Rechnung gestellten Kosten nach objektiven, nichtdiskriminierenden Kriterien berechnet werden.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40134464","since":"2011-12-30","amended_by":"BGBl. I Nr. 147/2011"} -->
+<!-- {"label":"§ 40","id":"NOR40161734","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 § 40. (1) Für die Errichtung und den Betrieb privater Krankenanstalten gelten die Bestimmungen der Hauptstücke A und B zur Gänze und die des Hauptstückes C wie folgt:
 - a) In Bundesländern, in denen öffentliche Krankenanstalten in einem ihrer Größe und der Zahl der Bevölkerung entsprechenden Ausmaße nicht bestehen, sind die von einer Gebietskörperschaft betriebenen Krankenanstalten zu verpflichten, Personen im Sinne des § 22 Abs. 2, 3 und 4 in Krankenanstaltspflege zu nehmen.
@@ -857,6 +863,7 @@ in den Fällen der Z 2, 3 und 4 einschließlich der allenfalls nötigen Abwehr v
 - d) Für gemeinnützige Krankenanstalten (§ 16) finden darüber hinaus auch die §§ 19a Abs. 4, 27, 27a, 28 Abs. 3 und 4 und 32 Anwendung.
 - e) Der § 20 mit der Maßgabe, dass Konsiliarapotheker den Arzneimittelvorrat von selbstständigen Ambulatorien entsprechend deren Anstaltszweck regelmäßig, mindestens aber einmal jährlich zu kontrollieren haben.
 (2) Durch die Landesgesetzgebung können nähere Vorschriften darüber erlassen werden, ob, unter welchen Voraussetzungen und in welchem Umfang bei den von physischen Personen betriebenen Krankenanstalten Fortbetriebsrechte zulässig sind.
+(3) Die Krankenanstalt hat, sofern die Leistungen nicht über den Landesgesundheitsfonds abgerechnet oder durch einen inländischen Träger der Sozialversicherung oder der Krankenfürsorge übernommen werden, nach erbrachter Leistung, eine Rechnung über diese auszustellen.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12130401","since":"1990-03-22","amended_by":"BGBl. Nr. 157/1990"} -->
@@ -1216,7 +1223,7 @@ Selbständige Ambulatorien haben diese Form der Überprüfung unter Vorlage des 
 § 64a. Soweit in diesem Bundesgesetz bei personenbezogenen Bezeichnungen nur die männlichen Formen angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40143492","since":"2012-12-14","amended_by":"BGBl. I Nr. 108/2012"} -->
+<!-- {"label":"§ 65","id":"NOR40161735","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 § 65. (1) Dieses Bundesgesetz tritt gegenüber den Bundesländern für die Ausführungsgesetzgebung mit dem Tage der Kundmachung, im übrigen in jedem Bundesland gleichzeitig mit dem in dem betreffenden Bundesland erlassenen Ausführungsgesetz in Kraft.
 (2) Die Ausführungsgesetze der Bundesländer zu den im Ersten Teil dieses Bundesgesetzes enthaltenen grundsatzgesetzlichen Bestimmungen sind binnen Jahresfrist, vom Tage der Kundmachung dieses Bundesgesetzes an gerechnet, zu erlassen (Art. 15 Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929).
@@ -1232,6 +1239,7 @@ Selbständige Ambulatorien haben diese Form der Überprüfung unter Vorlage des 
 (4h) (Grundsatzbestimmung) Die Landesgesetzgebung hat vorzusehen, dass die vor dem 1. Jänner 2012 im Rahmen von Abteilungen für Chirurgie eingerichteten Departments für Unfallchirurgie bis 31. Dezember 2015 in Satellitendepartments gemäß § 2a Abs. 5 Z 1 lit. a umzuwandeln sind.
 (4i) (Grundsatzbestimmung) Die Landesgesetzgebung hat vorzusehen, dass die vor dem 1. Jänner 2012 im Rahmen von Abteilungen für Chirurgie eingerichteten Departments für Mund-, Kiefer- und Gesichtschirurgie bis 31. Dezember 2015 in Fachschwerpunkte gemäß § 2a Abs. 5 Z 2 umzuwandeln sind.
 (4j) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu den §§ 1, 2b Abs. 2 Z 3, 3e, 3f und 6 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2012 innerhalb von sechs Monaten zu erlassen.
+(4k) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu § 4 Abs. 2, § 5a Abs. 4 und 5, § 10 Abs. 1 Z 4a, § 29 Abs. 1a und Abs. 1b, § 39 Abs. 3 und § 40 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2014 innerhalb von sechs Monaten zu erlassen.
 (5) Mit der Wahrnehmung der Rechte des Bundes gemäß Artikel 15 Abs. 8 B-VG hinsichtlich des Ersten Teiles ist der Bundesminister für Gesundheit und Frauen betraut.
 (6) Die Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG hinsichtlich § 27a in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2004 steht dem Bundesminister für Gesundheit und Frauen zu.
 
@@ -1248,6 +1256,12 @@ Selbständige Ambulatorien haben diese Form der Überprüfung unter Vorlage des 
 § 65b. (1) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu den Änderungen in § 3 Abs. 2a, § 3a Abs. 4, § 5a Abs. 1 Z 2, § 5b Abs. 6, § 10a Abs. 1, § 19a Abs. 3 und § 27b Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013 innerhalb von sechs Monaten zu erlassen.
 (2) Die §§ 56a, 59, 59a, 59c, 59e, 59g und 59j in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013 treten mit 1. Jänner 2013 in Kraft.
 (3) Das Vermögen der mit dem Bundesgesetz zur Anpassung von Rechtsvorschriften an die Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens für die Jahre 2008 bis 2013, BGBl. I Nr. 101/2007, eingerichteten Bundesgesundheitsagentur geht mit allen Rechten und Verbindlichkeiten auf die aufgrund dieses Gesetzes einzurichtende Bundesgesundheitsagentur über.
+
+## § 65c
+<!-- {"label":"§ 65c","id":"NOR40161736","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+
+**Umsetzung von Unionsrecht**
+§ 65c. Durch dieses Bundesgesetz wird die Richtlinie 2011/24/EU in österreichisches Recht umgesetzt.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12130433","since":"1957-01-08"} -->
