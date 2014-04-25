@@ -34,6 +34,15 @@ language_status: "official"
 **Sprachliche Gleichbehandlung**
 § 1b. Soweit im folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
+## § 1c
+<!-- {"label":"§ 1c","id":"NOR40161696","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+
+**Umsetzung von Unionsrecht**
+§ 1c. Durch dieses Bundesgesetz werden umgesetzt:
+- 1. die Richtlinie 89/105/EWG betreffend die Transparenz von Maßnahmen zur Regelung der Preisfestsetzung bei Arzneimitteln für den menschlichen Gebrauch und ihre Einbeziehung in die staatlichen Krankenversicherungssysteme, ABl. Nr. L 40 vom 11.02.1989 S. 8,
+- 2. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/25/EU, ABl. Nr. L 158 vom 10.06.2013 S. 368 sowie
+- 3. die Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 04.04.2011 S. 45.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40120826","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
@@ -1413,7 +1422,7 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 6,10 €)
 (2) Durch die Krankenordnung kann die Zuschußleistung ausgeschlossen werden, wenn der Versicherte in demselben Versicherungsfall einen Vertragspartner oder eine eigene Einrichtung (Vertragseinrichtung) der Bauernkrankenversicherung in Anspruch nimmt.
 (3) Bei im Inland eingetretenen Unfällen, plötzlichen Erkrankungen und ähnlichen Ereignissen kann der nächsterreichbare Arzt (Dentist) oder die nächsterreichbare Gruppenpraxis, erforderlichenfalls auch die nächsterreichbare Krankenanstalt in Anspruch genommen werden, falls ein Vertragsarzt (Vertragsdentist), eine Vertrags-Gruppenpraxis, eine Vertragskrankenanstalt oder eine eigene Einrichtung des Versicherungsträgers für die ärztliche Hilfe (Anstaltspflege) nicht rechtzeitig die notwendige Hilfe leisten kann. Der Versicherungsträger hat in solchen Fällen zu den dem Versicherten tatsächlich erwachsenden Kosten (Arztkosten, Heilmittelkosten, Kosten der Anstaltspflege und Transportkosten) den in der Satzung festgesetzten Zuschuß zu leisten. Darüber hinaus können nach Maßgabe der Satzung auch die notwendigen Reise(Fahrt)kosten übernommen werden. Für die weitere Behandlung ist, sofern der Versicherte nicht eine anderweitige Krankenbehandlung im Sinne des Abs. 1 in Anspruch nimmt, so bald wie möglich ein Vertragspartner oder eine eigene Einrichtung (Vertragseinrichtung) der Bauernkrankenversicherung heranzuziehen, wenn der Zustand des Erkrankten (Verletzten) dies ohne Gefahr einer Verschlimmerung zuläßt.
 (4) Zu Bergungskosten und zu den Kosten der Beförderung bis ins Tal werden bei Unfällen in Ausübung von Sport und Touristik keine Zuschüsse geleistet.
-(5) Ein Kostenzuschuß für die Hilfe eines selbständig tätigen approbierten Arztes (§ 44 Abs. 1 des Ärztegesetzes 1998), der nicht gemäß Artikel 36 Abs. 2 der Richtlinie 93/16/EWG das Recht erworben hat, den ärztlichen Beruf als Arzt für Allgemeinmedizin im Rahmen eines Sozialversicherungssystems auszuüben, ist ausgeschlossen.
+(5) Ein Kostenzuschuß für die Hilfe eines selbständig tätigen approbierten Arztes (§ 44 Abs. 1 des Ärztegesetzes 1998), der nicht gemäß Artikel 29 der Richtlinie 2005/36/EG das Recht erworben hat, den ärztlichen Beruf als Arzt für Allgemeinmedizin im Rahmen eines Sozialversicherungssystems auszuüben, ist ausgeschlossen.
 
 ## § 89
 <!-- {"label":"§ 89","id":"NOR40120795","since":"2005-01-01","amended_by":"BGBl. I Nr. 61/2010"} -->
