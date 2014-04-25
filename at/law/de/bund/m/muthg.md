@@ -33,14 +33,18 @@ language_status: "official"
 (2) Auf die berufsmäßige Ausübung der Musiktherapie findet die Gewerbeordnung 1994, BGBl. Nr. 194, keine Anwendung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40099586","since":"2009-07-01"} -->
+<!-- {"label":"§ 3","id":"NOR40161755","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
-**Umsetzung von Gemeinschaftsrecht**
+**Umsetzung von Unionsrecht**
 § 3. Durch dieses Bundesgesetz werden
-- 1. die Richtlinie 2005/36/EG vom 07.09.2005 über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Verordnung (EG) Nr. 1430/2007, ABl. Nr. L 320 vom 06.12.2007 S. 3,
-- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, BGBl. III Nr. 133/2002, zuletzt geändert durch Beschluss Nr. 1/2006 (2006/652/EG) des Gemischten Ausschusses EU-Schweiz vom 06.07.2006 zur Änderung des Anhangs II (Soziale Sicherheit) des Abkommens zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. L 270 vom 29.09.2006 S. 67,
+- 1. die Richtlinie 2005/36/EG vom 07.09.2005 über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/25/EU, ABl. Nr. L 158 vom 10.6.2013 S. 368,
+- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002, S. 6, zuletzt geändert durch den Beschluss Nr. 1/2012, ABl. Nr. L 103 vom 13.04.2012 S. 51,
 - 3. die Richtlinie 2003/109/EG vom 25.11.2003 betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 16 vom 23.01.2004 S. 44 sowie
 - 4. die Richtlinie 2004/38/EG vom 29.04.2004 über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004 S. 77, in der berichtigten Fassung, ABl. Nr. L 229 vom 29.06.2004 S. 35,
+- 5. die Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl Nr. L 88 vom 4.4.2011 S. 45,
+- 6. die Richtlinie 2011/95/EU über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Person mit Anspruch auf internationalem Schutz, für einen einheitlichen Status für Flüchtlinge oder für Personen mit Anrecht auf subsidiären Schutz und für den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 337 vom 20.12.2011 S. 9,
+- 7. die Richtlinie 2011/51/EU zur Änderung der Richtlinie 2003/109/EG zur Erweiterung ihres Anwendungsbereichs auf Personen, die internationalen Schutz genießen, ABl. Nr. L 132 vom 19.5.2011 S. 1,
+- 8. die Richtlinie 2011/98/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiert eines Mitgliedstaates aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. Nr. L 343 vom 23.12.2011 S. 1,
 in österreichisches Recht umgesetzt.
 
 ## § 4
@@ -167,7 +171,7 @@ vorzusehen.
   - c) ein Diplom über eine absolvierte musiktherapeutische Ausbildung an einer in- oder ausländischen postsekundären Bildungseinrichtung, sofern diese von einer österreichischen Universität oder österreichischen Fachhochschule, die eine Ausbildung für die eigenverantwortliche Berufsausübung der Musiktherapie anbietet, als dieser gleichwertig anerkannt wurde.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40099596","since":"2009-07-01"} -->
+<!-- {"label":"§ 13","id":"NOR40161756","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Voraussetzungen für die mitverantwortliche Berufsausübung der Musiktherapie**
 § 13. (1) Zur mitverantwortlichen Berufsausübung der Musiktherapie bedarf es des Nachweises der Erfüllung der nachfolgend angeführten allgemeinen und besonderen Voraussetzungen sowie der Eintragung in die Musiktherapeutenliste, erforderlichenfalls nach Anhörung von Sachverständigen.
@@ -178,32 +182,29 @@ vorzusehen.
 (3) Besondere Voraussetzungen im Sinne des Abs. 1 sind
 - 1. die erfolgreiche Absolvierung der Ausbildung für die mitverantwortliche Berufsausübung der Musiktherapie und die Ausstellung der diesbezüglichen Urkunde über die Verleihung des akademischen Grades oder
 - 2. der Erwerb eines der Z 1 gleichzuhaltenden Ausbildungsnachweises:
-  - a) ein aufgrund von § 14 Abs. 1, gegebenenfalls unter Berücksichtigung von § 14 Abs. 2, in einem EWR-Vertragsstaat oder in der Schweizerischen Eidgenossenschaft erworbener musiktherapeutischer Qualifikationsnachweis oder
+  - a) ein aufgrund von § 14 Abs. 1, gegebenenfalls unter Berücksichtigung von § 14 Abs. 2, in einem Mitgliedstaat der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder in der Schweizerischen Eidgenossenschaft erworbener musiktherapeutischer Qualifikationsnachweis oder
   - b) ein im Ausland erworbener und an einer österreichischen Universität oder österreichischen Fachhochschule, die eine Ausbildung für die mitverantwortliche Berufsausübung der Musiktherapie anbietet, nostrifizierter Studienabschluss oder
   - c) ein Diplom über eine absolvierte musiktherapeutische Ausbildung an einer in- oder ausländischen postsekundären Bildungseinrichtung, sofern diese von einer österreichischen Universität oder österreichischen Fachhochschule, die eine Ausbildung für die mitverantwortliche Berufsausübung der Musiktherapie anbietet, als dieser gleichwertig anerkannt wurde.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40099597","since":"2009-07-01"} -->
+<!-- {"label":"§ 14","id":"NOR40161757","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Musiktherapeutische Qualifikationsnachweise aus dem EWR**
 § 14. (1) Der Bundesminister (Die Bundesministerin) hat Qualifikationsnachweise für den reglementierten Beruf des Musiktherapeuten (der Musiktherapeutin) in Form der
 - 1. eigenverantwortlichen Berufsausübung der Musiktherapie oder
 - 2. mitverantwortlichen Berufsausübung der Musiktherapie, die einem
-(einer) Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft von den zuständigen Behörden eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, nach den Bestimmungen der Richtlinie 2005/36/EG auf Gleichwertigkeit der fachlichen Qualifikation, erforderlichenfalls unter Einholung eines Sachverständigengutachtens, zu prüfen. Die Erlangung der Berufsberechtigung ist an die Bedingung der erfolgreichen Absolvierung einer Ausgleichsmaßnahme zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse und Erfahrungen wesentlich von der entsprechenden österreichischen Ausbildung unterscheidet.
-(2) Personen, die nicht Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft sind und
-- 1. über einen Aufenthaltstitel mit unbefristetem Recht auf Niederlassung gemäß § 45 oder § 49 Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, verfügen oder
-- 2. als Angehörige von freizügigkeitsberechtigten Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder von österreichischen Staatsbürgern (Staatsbürgerinnen) zum Aufenthalt berechtigt sind und über eine Daueraufenthaltskarte gemäß § 54 NAG verfügen,
-sind Staatsangehörigen eines EWR-Vertragsstaats in Bezug auf die Anwendung der Richtlinie 2005/36/EG gleichgestellt.
-(3) Der Bundesminister (Die Bundesministerin) für Gesundheit, Familie und Jugend hat Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft, die die Musiktherapie berufsmäßig in Österreich ausüben, zum Zweck der Dienstleistungserbringung in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft auf Antrag eine Bescheinigung darüber auszustellen, dass der (die) Betreffende
+(einer) Staatsangehörigen eines Mitgliedstaats der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft von den zuständigen Behörden eines Mitgliedstaats der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, nach den Bestimmungen der Richtlinie 2005/36/EG auf Gleichwertigkeit der fachlichen Qualifikation, erforderlichenfalls unter Einholung eines Sachverständigengutachtens, zu prüfen. Die Erlangung der Berufsberechtigung ist an die Bedingung der erfolgreichen Absolvierung einer Ausgleichsmaßnahme zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse und Erfahrungen wesentlich von der entsprechenden österreichischen Ausbildung unterscheidet.
+(2) Personen, die nicht Staatsangehörige eines Mitgliedstaates der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft sind, sind Staatsangehörigen eines Mitgliedstaates der EU oder einer sonstigen Vertragspartei des EWR-Abkommens in Bezug auf die Anwendung der Richtlinie 2005/36/EG gleichgestellt.
+(3) Der Bundesminister (Die Bundesministerin) für Gesundheit, Familie und Jugend hat Staatsangehörigen eines Mitgliedstaats der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft, die die Musiktherapie berufsmäßig in Österreich ausüben, zum Zweck der Dienstleistungserbringung in einem anderen Mitgliedstaat der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft auf Antrag eine Bescheinigung darüber auszustellen, dass der (die) Betreffende
 - 1. die Musiktherapie berufsmäßig in Österreich rechtmäßig ausübt und
 - 2. den für die Berufsausübung erforderlichen Qualifikationsnachweis besitzt.
 Erlischt die Berufsberechtigung des Betreffenden, so hat der Bundesminister (die Bundesministerin) für Gesundheit, Familie und Jugend das Erlöschen der Berufsberechtigung erforderlichenfalls bescheidmäßig festzustellen und die ausgestellte Bescheinigung erforderlichenfalls unter Anwendung des Verwaltungsvollstreckungsgesetzes 1991 (VVG), BGBl. Nr. 53/1991, einzuziehen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40099598","since":"2009-07-01"} -->
+<!-- {"label":"§ 15","id":"NOR40161758","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Freier Dienstleistungsverkehr**
-§ 15. (1) Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft, die die Musiktherapie berufsmäßig in einem der übrigen EWR-Vertragsstaaten oder der Schweizerischen Eidgenossenschaft rechtmäßig ausüben, dürfen von ihrem ausländischen Arbeitsort aus im Rahmen des Dienstleistungsverkehrs die Musiktherapie berufsmäßig vorübergehend in Österreich ohne Eintragung in die Musiktherapeutenliste ausüben.
+§ 15. (1) Staatsangehörige eines Mitgliedstaats der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft, die die Musiktherapie berufsmäßig in einem der übrigen Mitgliedstaaten der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft rechtmäßig ausüben, dürfen von ihrem ausländischen Arbeitsort aus im Rahmen des Dienstleistungsverkehrs die Musiktherapie berufsmäßig vorübergehend in Österreich ohne Eintragung in die Musiktherapeutenliste ausüben.
 (2) Vor Ausübung einer Tätigkeit im Sinne des Abs. 1, die einen vorübergehenden Aufenthalt im Bundesgebiet erfordert, hat der Dienstleistungserbringer (die Dienstleistungserbringerin) dem Bundesminister (der Bundesministerin) für Gesundheit, Familie und Jugend
 - 1. mittels eines vom Bundesministerium für Gesundheit, Familie und Jugend aufzulegenden Formblatts zumindest den Zeitpunkt, die Dauer, die Art und den Ort der Tätigkeit schriftlich mitzuteilen und
 - 2. eine Bescheinigung der zuständigen Behörde des Heimat- oder Herkunftsstaats vorzulegen, die bei Vorlage nicht älter als zwölf Monate sein darf, aus der hervorgeht, dass der Dienstleistungserbringer (die Dienstleistungserbringerin) die für die Berufsausübung der Musiktherapie erforderlichen Diplome, Prüfungszeugnisse oder sonstigen Befähigungsnachweise besitzt und die Musiktherapie berufsmäßig im Herkunftsstaat rechtmäßig ausübt.
@@ -212,18 +213,18 @@ Sofern eine vorherige Anzeige aus Gründen der Dringlichkeit, insbesondere im Fa
 - 1. einmal jährlich zu erneuern, wenn der Dienstleistungserbringer (die Dienstleistungserbringerin) beabsichtigt, während des betreffenden Jahres Tätigkeiten im Sinne des Abs. 1 auszuüben und unabhängig davon
 - 2. im Fall einer wesentlichen Änderung der Tätigkeit unverzüglich zu erstatten.
 (4) Legt ein Dienstleistungserbringer (eine Dienstleistungserbringerin) bei der Meldung gemäß Abs. 2
-- 1. einen in einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft erworbenen musiktherapeutischen Ausbildungsnachweis, der nicht alle Anforderungen an die Ausbildung gemäß Artikel 34 der Richtlinie 2005/36/EG erfüllt, oder
-- 2. einen außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellten musiktherapeutischen Ausbildungsnachweis einschließlich einer Bescheinigung über eine dreijährige musiktherapeutische Berufserfahrung im Hoheitsgebiet jenes EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft, der (die) diesen Ausbildungsnachweis anerkannt hat (Artikel 10 lit. g in Verbindung mit Artikel 3 Abs. 3 der Richtlinie 2005/36/EG),
+- 1. einen in einem Mitgliedstaat der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft erworbenen musiktherapeutischen Ausbildungsnachweis, der nicht alle Anforderungen an die Ausbildung gemäß Artikel 34 der Richtlinie 2005/36/EG erfüllt, oder
+- 2. einen außerhalb der Europäischen Union oder oder der Schweizerischen Eidgenossenschaft ausgestellten musiktherapeutischen Ausbildungsnachweis einschließlich einer Bescheinigung über eine dreijährige musiktherapeutische Berufserfahrung im Hoheitsgebiet jenes Mitgliedstaats der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft, der (die) diesen Ausbildungsnachweis anerkannt hat (Artikel 10 lit. g in Verbindung mit Artikel 3 Abs. 3 der Richtlinie 2005/36/EG),
 vor, so kann der Bundesminister (die Bundesministerin) für Gesundheit, Familie und Jugend vor Aufnahme der Tätigkeit im Sinne des Abs. 1 die musiktherapeutische Qualifikation des Dienstleistungserbringers (der Dienstleistungserbringerin) nachprüfen, um eine schwerwiegende Beeinträchtigung der Gesundheit des Dienstleistungsempfängers (der Dienstleistungsempfängerin) auf Grund dessen (deren) mangelnder Berufsqualifikation zu verhindern.
 (5) Über die Entscheidung betreffend die Nachprüfung der Berufsqualifikation gemäß Abs. 4 bzw. deren Ergebnis hat der Bundesminister (die Bundesministerin) für Gesundheit, Familie und Jugend den Dienstleistungserbringer (die Dienstleistungserbringerin) innerhalb eines Monats nach vollständiger Meldung gemäß Abs. 2 zu unterrichten. Treten Schwierigkeiten auf, die zu einer Verzögerung der Entscheidung führen könnten, ist der Dienstleistungserbringer (die Dienstleistungserbringerin) innerhalb eines Monats über die Gründe der Verzögerung sowie über den Zeitplan der Entscheidung zu unterrichten. Die Entscheidung betreffend die Nachprüfung hat spätestens innerhalb von zwei Monaten nach Vorlage der vollständigen Unterlagen zu erfolgen.
 (6) Ergibt die Nachprüfung der Berufsqualifikation gemäß Abs. 4, dass ein wesentlicher Unterschied zwischen der Qualifikation des Dienstleistungserbringers (der Dienstleistungserbringerin) und den entsprechenden Ausbildungsnachweisen gemäß § 9 oder § 10 besteht, der die Gesundheit des Dienstleistungsempfängers (der Dienstleistungsempfängerin) gefährden könnte, hat der Bundesminister (die Bundesministerin) für Gesundheit, Familie und Jugend dem Dienstleistungserbringer (der Dienstleistungserbringerin) innerhalb eines Monats ab Zustellung der Entscheidung die Möglichkeit zu geben, im Rahmen einer Eignungsprüfung die fehlenden Kenntnisse und Erfahrungen nachzuweisen. Kann der Dienstleistungserbringer (die Dienstleistungserbringerin) die fehlenden Kenntnisse und Erfahrungen im Rahmen der Eignungsprüfung nicht nachweisen, hat der Bundesminister (die Bundesministerin) für Gesundheit, Familie und Jugend diesem (dieser) die Ausübung von Tätigkeiten gemäß Abs. 1 zu untersagen.
 (7) Personen gemäß Abs. 1 unterliegen bei Erbringung der Dienstleistung den für Musiktherapeuten (Musiktherapeutinnen) geltenden Berufspflichten. Verstößt der Dienstleistungserbringer (die Dienstleistungserbringerin) gegen diese Pflichten, so hat der Bundesminister (die Bundesministerin) für Gesundheit, Familie und Jugend dies unverzüglich bei der zuständigen Behörde seines Herkunftsstaats anzuzeigen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40099599","since":"2009-07-01"} -->
+<!-- {"label":"§ 16","id":"NOR40161759","since":"2014-04-25"} -->
 
 **EWR-Musiktherapie-Verordnung**
-§ 16. Der Bundesminister (Die Bundesministerin) für Gesundheit, Familie und Jugend hat Näheres über die musiktherapeutischen Qualifikationsnachweise aus dem EWR und der Schweizerischen Eidgenossenschaft, insbesondere über die Durchführung der Prüfung der Gleichwertigkeit der fachlichen Qualifikation und die Festlegung von Ausgleichsmaßnahmen, durch Verordnung festzulegen.
+§ 16. Der Bundesminister (Die Bundesministerin) für Gesundheit, Familie und Jugend hat Näheres über die musiktherapeutischen Qualifikationsnachweise aus der EU oder dem EWR und der Schweizerischen Eidgenossenschaft, insbesondere über die Durchführung der Prüfung der Gleichwertigkeit der fachlichen Qualifikation und die Festlegung von Ausgleichsmaßnahmen, durch Verordnung festzulegen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40099600","since":"2009-07-01"} -->
@@ -252,7 +253,7 @@ vor, so kann der Bundesminister (die Bundesministerin) für Gesundheit, Familie 
 (6) Die Beweislast für die Glaubhaftmachung des Bestehens der Vertrauenswürdigkeit trägt der Musiktherapeut (die Musiktherapeutin).
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40099601","since":"2009-07-01"} -->
+<!-- {"label":"§ 18","id":"NOR40161760","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Informationspflichten**
 § 18. (1) Die in den Abs. 2 bis 5 geregelten Informationspflichten gelten für jene Fälle, in denen Musiktherapeuten (Musiktherapeutinnen) von einer Sachwalterschaft (potenziell) betroffene Personen, Beschuldigte oder Angeklagte sind.
@@ -264,6 +265,7 @@ unverzüglich zu verständigen.
 (4) Die Strafgerichte sind verpflichtet, den Bundesminister (die Bundesministerin) für Gesundheit, Familie und Jugend von der Beendigung des Hauptverfahrens gemäß der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631/1975, unverzüglich zu verständigen.
 (5) Die Verwaltungsbehörden sind verpflichtet, soweit es sich um Verwaltungsübertretungen im Zusammenhang mit der Berufsausübung der Musiktherapie handelt, den Bundesminister (die Bundesministerin) für Gesundheit, Familie und Jugend von der Einleitung und Beendigung eines Strafverfahrens unverzüglich zu verständigen und ihm (ihr) eine Ausfertigung des rechtskräftigen Straferkenntnisses zu übersenden. Die Verwaltungsbehörden sind verpflichtet, diese Anzeigen auch der vorgesetzten Dienststelle des Musiktherapeuten (der Musiktherapeutin) zu erstatten, sofern dieser (diese) die Musiktherapie im Rahmen eines Dienstverhältnisses bei einer Gebietskörperschaft oder einer anderen Körperschaft öffentlichen Rechts ausübt.
 (6) Die Behörden, gesetzlichen beruflichen Vertretungen sowie die Träger der Sozialversicherung haben innerhalb ihres Wirkungsbereiches dem Bundesminister (der Bundesministerin) für Gesundheit, Familie und Jugend auf sein (ihr) Verlangen die zur Erfüllung seiner (ihrer) Obliegenheiten erforderlichen Auskünfte zu erteilen und den Bundesminister (die Bundesministerin) für Gesundheit, Familie und Jugend bei der Erfüllung seiner (ihrer) Aufgaben nach diesem Bundesgesetz zu unterstützen.
+(7) Der Bundesminister (Die Bundesministerin) für Gesundheit hat auf Anfrage der zuständigen Behörden anderer Mitgliedstaaten der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft Informationen betreffend Berufsangehörige, die in Österreich in die Musiktherapeutenliste eingetragen sind oder waren, insbesondere über das Vorliegen von strafrechtlichen oder verwaltungsstrafrechtlichen Maßnahmen oder sonstige schwerwiegende, genau bestimmte Sachverhalte, die sich auf die Berufsausübung der Musiktherapie auswirken könnten, gemäß der Richtlinie 2011/24/EU insbesondere im Wege des Binnenmarktinformationssystems (IMI) gemäß der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, zu erteilen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40099602","since":"2009-07-01"} -->
@@ -360,12 +362,12 @@ zu erbringen. In der Bescheinigung (den Bescheinigungen) darf keine Verurteilung
 (2) Der Bundesminister (Die Bundesministerin) für Gesundheit, Familie und Jugend hat die erforderlichen Änderungen und Ergänzungen in der Musiktherapeutenliste unverzüglich vorzunehmen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40099608","since":"2009-07-01"} -->
+<!-- {"label":"§ 25","id":"NOR40161761","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Verwaltungszusammenarbeit**
-§ 25. Der Bundesminister (Die Bundesministerin) für Gesundheit, Familie und Jugend hat innerhalb seines (ihres) Wirkungsbereichs den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizerischen Eidgenossenschaft die zur Anwendung der Richtlinie 2005/36/EG erforderlichen Auskünfte zu erteilen, insbesondere
+§ 25. Der Bundesminister (Die Bundesministerin) für Gesundheit, Familie und Jugend hat innerhalb seines (ihres) Wirkungsbereichs den zuständigen Behörden der anderen Mitgliedstaaten der EU oder einer sonstigen Vertragspartei des EWR-Abkommens und der Schweizerischen Eidgenossenschaft die zur Anwendung der Richtlinie 2005/36/EG erforderlichen Auskünfte zu erteilen, insbesondere
 - 1. über das Vorliegen von strafrechtlichen, verwaltungsstrafrechtlichen, zur Wiederherstellung der Vertrauenswürdigkeit bestimmten Maßnahmen betreffend Musiktherapeuten (Musiktherapeutinnen) sowie über sonstige diese Personen betreffende schwerwiegende genau bestimmte Sachverhalte, die sich auf deren Berufsausübung auswirken könnten, und
-- 2. sofern nicht Z 1 zur Anwendung kommt, hinsichtlich von in Österreich niedergelassenen Musiktherapeuten (Musiktherapeutinnen), die in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft vorübergehend musiktherapeutische Dienstleistungen erbringen wollen, über die Rechtmäßigkeit deren Niederlassung und guter Führung (Vertrauenswürdigkeit) in Österreich sowie über die Tatsache, dass gegen sie keine berufsbezogenen Maßnahmen gemäß Z 1 vorliegen.
+- 2. sofern nicht Z 1 zur Anwendung kommt, hinsichtlich von in Österreich niedergelassenen Musiktherapeuten (Musiktherapeutinnen), die in einem anderen Mitgliedstaat der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft vorübergehend musiktherapeutische Dienstleistungen erbringen wollen, über die Rechtmäßigkeit deren Niederlassung und guter Führung (Vertrauenswürdigkeit) in Österreich sowie über die Tatsache, dass gegen sie keine berufsbezogenen Maßnahmen gemäß Z 1 vorliegen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40099609","since":"2009-07-01"} -->
@@ -401,15 +403,16 @@ zu führen.
 § 28. Der Berufspflicht zur Berufsausübung nach bestem Wissen und Gewissen haben Musiktherapeuten (Musiktherapeutinnen) insbesondere durch den regelmäßigen Besuch von in- oder ausländischen Fortbildungsveranstaltungen über aktuelle Entwicklungen und Erkenntnisse der musiktherapeutischen und anderer berufsrelevanter Wissenschaften sowie durch die Inanspruchnahme von Supervision, insgesamt zumindest im Ausmaß von 90 Einheiten innerhalb eines Zeitraumes von drei Jahren, zu entsprechen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40099612","since":"2009-07-01"} -->
+<!-- {"label":"§ 29","id":"NOR40161762","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Aufklärungspflicht**
-§ 29. Musiktherapeuten (Musiktherapeutinnen) haben insbesondere über
+§ 29. (1) Musiktherapeuten (Musiktherapeutinnen) haben klare Informationen über
 - 1. den geplanten Behandlungsablauf,
 - 2. die Risiken der Behandlung,
 - 3. die Alternativen der bzw. zur musiktherapeutischen Behandlung sowie
-- 4. die Kosten der Behandlung
-aufzuklären.
+- 4. die Preise der von ihnen zu erbringenden Leistungen, sofern nicht eine direkte Abrechnung mit einem inländischen Träger der Sozialversicherung oder der Krankenfürsorge erfolgt,
+zur Verfügung zu stellen.
+(2) Nach erbrachter musiktherapeutischer Leistung haben Musiktherapeuten (Musiktherapeutinnen), sofern nicht eine direkte Abrechnung mit einem inländischen Träger der Sozialversicherung oder der Krankenfürsorge erfolgt, eine Rechnung über diese auszustellen. Dabei haben Musiktherapeuten (Musiktherapeutinnen) sicherzustellen, dass in jedem Fall die der behandelten Person im Sinne der Richtlinie 2011/24/EU gelegte Rechnung nach objektiven, nichtdiskriminierenden Kriterien ausgestellt wird.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40099613","since":"2009-07-01"} -->
@@ -461,7 +464,7 @@ insofern Auskünfte über die Behandlung zu erteilen, als diese das Vertrauensve
 (3) Die Vornahme der gemäß Abs. 1 und 2 verbotenen Tätigkeiten ist auch sonstigen physischen und juristischen Personen untersagt.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40099617","since":"2009-07-01"} -->
+<!-- {"label":"§ 34","id":"NOR40161763","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Haftpflichtversicherung**
 § 34. (1) Die eigenverantwortlich berufsberechtigten Musiktherapeuten (Musiktherapeutinnen) haben zur Deckung der aus der Berufsausübung entstehenden Schadenersatzansprüche eine Haftpflichtversicherung bei einem zum Geschäftsbetrieb in Österreich berechtigten Versicherer abzuschließen und diese während der Dauer ihrer Berufsberechtigung aufrecht zu erhalten.
@@ -470,6 +473,8 @@ insofern Auskünfte über die Behandlung zu erteilen, als diese das Vertrauensve
 - 2. Der Ausschluss oder eine zeitliche Begrenzung der Nachhaftung des Versicherers ist unzulässig.
 (3) Die Versicherer sind verpflichtet, dem Bundesminister (der Bundesministerin) für Gesundheit, Familie und Jugend unaufgefordert und umgehend jeden Umstand zu melden, der eine Beendigung oder Einschränkung des Versicherungsschutzes oder eine Abweichung von der ursprünglichen Versicherungsbestätigung bedeutet oder bedeuten kann, und auf Verlangen des Bundesministers (der Bundesministerin) für Gesundheit, Familie und Jugend über solche Umstände Auskunft zu erteilen.
 (4) Die eigenverantwortlich berufsberechtigten Musiktherapeuten (Musiktherapeutinnen) haben dem Bundesminister (der Bundesministerin) für Gesundheit, Familie und Jugend den Bestand der Haftpflichtversicherung auf dessen (deren) Verlangen jederzeit nachzuweisen.
+(5) Die eigenverantwortlich berufsberechtigten Musiktherapeuten (Musiktherapeutinnen) haben dem Patienten, dessen gesetzlichen Vertreter oder dessen Vorsorgebevollmächtigten oder Personen, die von der behandelten Person als auskunftsberechtigt benannt wurden, auf Nachfrage Auskunft über die abgeschlossene Haftpflichtversicherung (Abs. 1 bis 3), insbesondere den Versicherer, zu erteilen.
+(6) Der geschädigte Dritte kann den ihm zustehenden Schadenersatzanspruch im Rahmen des betreffenden Versicherungsvertrages auch gegen den Versicherer geltend machen. Der Versicherer und der ersatzpflichtige Versicherte haften als Gesamtschuldner.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40099618","since":"2009-07-01"} -->
