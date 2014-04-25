@@ -52,19 +52,23 @@ wobei ein gleichzeitiges Tätigwerden für mehr als eine Abteilung oder Organisa
 (4) Anderen als den in den Abs. 1 und 3 Genannten ist jede Ausübung des ärztlichen Berufes verboten.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40107075","since":"2007-10-20","amended_by":"BGBl. I Nr. 62/2009"} -->
+<!-- {"label":"§ 3a","id":"NOR40161720","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
-**Umsetzung von Gemeinschaftsrecht**
+**Umsetzung von Unionsrecht**
 § 3a. Durch dieses Bundesgesetz werden
-- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Verordnung (EG) Nr. 755/2008, ABl. Nr. L 205 vom 01.08.2008 S. 10,
-- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, BGBl. III Nr. 133/2002, zuletzt geändert durch Beschluss Nr. 1/2006 (2006/652/EG) des Gemischten Ausschusses EU - Schweiz vom 06.07.2006 zur Änderung des Anhangs II (Soziale Sicherheit) des Abkommens zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 270 vom 29.09.2006 S. 67,
+- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/25/EU, ABl. Nr. L 158 vom 10.6.2013 S. 368,
+- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002, S. 6, zuletzt geändert durch den Beschluss Nr. 1/2012, ABl. Nr. L 103 vom 13.04.2012 S. 51,
 - 3. die Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 16 vom 23.01.2004 S. 44,
 - 4. die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004 S. 77, in der berichtigten Fassung, ABl. Nr. L 204 vom 04.08.2007 S. 28, sowie
-- 5. die Richtlinie 2004/83/EG über Mindestnormen für die Anerkennung und den Status von Drittstaatsangehörigen oder Staatenlosen als Flüchtlinge oder als Personen, die anderweitig internationalen Schutz benötigen, und über den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 304 vom 30.09.2004 S. 12,
+- 5. die Richtlinie 2009/50/EG über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hochqualifizierten Beschäftigung, ABl. Nr. L 155 vom 18.6.2009 S. 17,
+- 6. die Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl Nr. L 88 vom 4.4.2011 S. 45,
+- 7. die Richtlinie 2011/95/EU über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Person mit Anspruch auf internationalem Schutz, für einen einheitlichen Status für Flüchtlinge oder für Personen mit Anrecht auf subsidiären Schutz und für den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 337 vom 20.12.2011 S. 9,
+- 8. die Richtlinie 2011/51/EU zur Änderung der Richtlinie 2003/109/EG zur Erweiterung ihres Anwendungsbereichs auf Personen, die internationalen Schutz genießen, ABl. Nr. L 132 vom 19.5.2011 S. 1,
+- 9. die Richtlinie 2011/98/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiert eines Mitgliedstaates aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. Nr. L 343 vom 23.12.2011 S. 1,
 in österreichisches Recht umgesetzt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40106835","since":"2007-10-20","amended_by":"BGBl. I Nr. 62/2009"} -->
+<!-- {"label":"§ 4","id":"NOR40161721","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Erfordernisse zur Berufsausübung**
 § 4. (1) Zur selbständigen Ausübung des ärztlichen Berufes als approbierter Arzt, als Arzt für Allgemeinmedizin oder als Facharzt bedarf es, unbeschadet der §§ 32 bis 35, 36, 36a und 37, des Nachweises der Erfüllung der nachfolgend angeführten allgemeinen und besonderen Erfordernisse sowie der Eintragung in die Ärzteliste.
@@ -91,6 +95,7 @@ in österreichisches Recht umgesetzt.
 (5) Ist die Vorlage von einzelnen Nachweisen hinsichtlich besonderer Erfordernisse durch Personen gemäß § 5b Z 3 nicht möglich, so ist von der Verpflichtung zur Vorlage abzusehen, wenn innerhalb einer angemessenen Frist vom Antragsteller glaubhaft gemacht wird, dass
 - 1. die betreffenden Nachweise nicht beigebracht werden können und
 - 2. die sonstigen vorgelegten Nachweise für eine Entscheidung ausreichen.
+(6) Ist die Vorlage aller Nachweise hinsichtlich besonderer Erfordernisse durch Personen gemäß § 5b Z 3 nicht möglich, so ist von der Verpflichtung zur Vorlage abzusehen, wenn innerhalb einer angemessenen Frist vom Antragsteller glaubhaft gemacht wird, dass die betreffenden Nachweise nicht beigebracht werden können und diesen Personen Zugang zur Prüfung zum Arzt für Allgemeinmedizin oder zur Facharztprüfung zu gewähren.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40106836","since":"2007-10-20","amended_by":"BGBl. I Nr. 62/2009"} -->
@@ -132,14 +137,14 @@ unterscheidet und der wesentliche Unterschied gemäß Z 1 oder 2 nicht durch die
 - 2. eine Bescheinigung des betreffenden Staates gemäß Z 1 darüber vorlegt, dass er drei Jahre den ärztlichen Beruf im Hoheitsgebiet dieses Staates tatsächlich und rechtmäßig ausgeübt hat.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR40107076","since":"2007-10-20","amended_by":"BGBl. I Nr. 62/2009"} -->
+<!-- {"label":"§ 5b","id":"NOR40161722","since":"2014-04-25"} -->
 
 **Gleichstellung von Drittstaatsangehörigen**
 § 5b. Personen, die nicht Staatsangehörige eines EWR-Vertragsstaates oder der Schweizerischen Eidgenossenschaft sind (Drittstaatsangehörige) und
-- 1. über einen Aufenthaltstitel mit einem Recht auf Niederlassung gemäß §§ 45, 47, 48, 49 oder 81 des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, verfügen, oder
-- 2. als Angehörige von freizügigkeitsberechtigten Staatsangehörigen eines EWR-Vertragsstaates, der Schweizerischen Eidgenossenschaft oder von der Republik Österreich zum Aufenthalt im Bundesgebiet berechtigt sind und über eine Daueraufenthaltskarte gemäß § 54 NAG verfügen, oder
-- 3. denen der Status eines Asylberechtigten gemäß § 3 des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, oder eines subsidiär Schutzberechtigten gemäß § 8 AsylG 2005 oder einen lit. a oder b entsprechenden Status nach vorherigen asylrechtlichen Bestimmungen zuerkannt worden ist (Begünstigte gemäß Art. 27 Abs. 3 Richtlinie 2004/83/EG),
-sind Staatsangehörigen eines EWR-Vertragsstaates oder der Schweizerischen Eidgenossenschaft im Bezug auf die Anwendung der Richtlinie 2005/36/EG gleichgestellt.
+- 1. über einen Aufenthaltstitel gemäß Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, der mit dem Recht zur Ausübung einer selbständigen oder unselbständigen Erwerbstätigkeit verbunden ist, verfügen, oder
+- 2. als Angehörige von freizügigkeitsberechtigten Staatsangehörigen eines EWR-Vertragsstaates oder der Schweizerischen Eidgenossenschaft über ein unionsrechtliches Aufenthaltsrecht gemäß §§ 54 oder 54a Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, verfügen, oder
+- 3. denen der Status eines Asylberechtigten gemäß § 3 des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100/2005, oder eines subsidiär Schutzberechtigten gemäß § 8 AsylG 2005 oder einen entsprechenden Status nach vorherigen asylrechtlichen Bestimmungen zuerkannt worden ist (Begünstigte gemäß Art. 27 Abs. 3 Richtlinie 2004/83/EG),
+sind Staatsangehörigen eines EWR-Vertragsstaates oder der Schweizerischen Eidgenossenschaft im Bezug auf die Anwendung der Richtlinie 2005/36/EG gleichgestellt. In den Fällen der Z 1 ergibt sich eine allfällige Einschränkung der ärztlichen Berufsberechtigung auf die Ausübung des ärztlichen Berufes im Rahmen eines Dienstverhältnisses aus dem Berechtigungsumfang des Aufenthaltstitels.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40106838","since":"2009-07-16","amended_by":"BGBl. I Nr. 62/2009"} -->
@@ -435,7 +440,7 @@ nach vollständiger Vorlage der Unterlagen zu entscheiden. Diese Frist wird im F
 (12) Die Österreichische Ärztekammer hat jede Eintragung in die Ärzteliste ohne Verzug der nach dem gewählten Berufssitz oder Dienstort oder nach dem Wohnsitz (§ 47) zuständigen Bezirksverwaltungsbehörde sowie dem Landeshauptmann mitzuteilen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40049270","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
+<!-- {"label":"§ 29","id":"NOR40161723","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 § 29. (1) Der Österreichischen Ärztekammer sind vom Arzt im Wege der Ärztekammern in den Bundesländern binnen einer Woche ferner folgende schriftliche Meldungen zu erstatten:
 - 1. jede Namensänderung;
@@ -445,17 +450,18 @@ nach vollständiger Vorlage der Unterlagen zu entscheiden. Diese Frist wird im F
 - 5. die Aufnahme einer ärztlichen Berufstätigkeit außerhalb des ersten Berufssitzes (§ 45 Abs. 3 erster Satz) sowie die Beendigung einer solchen Tätigkeit;
 - 6. die Aufnahme und Beendigung einer ärztlichen Nebentätigkeit;
 - 7. jede Eröffnung, Erweiterung und Schließung von Ordinations- und Apparategemeinschaften und/oder Gruppenpraxen sowie den Beginn und das Ende der Beteiligung an solchen;
+- 7a. jede Änderung der Eigenschaft als gleichgestellter Drittstaatsangehöriger (§ 5b);
 - 8. die Wiederaufnahme der Berufsausübung gemäß § 59 Abs. 5 und
 - 9. bei Ausübung einer ärztlichen Tätigkeit gemäß § 59 Abs. 7 der Hauptwohnsitz.
 (2) Die Österreichische Ärztekammer hat jede Änderung und Ergänzung in der Ärzteliste ohne Verzug der nach dem gewählten Berufssitz oder Dienstort oder nach dem Wohnsitz (§ 47) zuständigen Bezirksverwaltungsbehörde sowie dem zuständigen Landeshauptmann mitzuteilen.
 (3) Näheres über die Einrichtung der Ärzteliste, über das Verfahren zur Eintragung und Streichung in diese Liste, über Inhalt und Form des Ärzteausweises und über die nach diesem Bundesgesetz an die Behörden und Ärztekammern ergehenden Meldungen ist von der Österreichischen Ärztekammer durch Verordnung zu bestimmen. Dabei ist sicherzustellen, dass das an einer geordneten Erfassung der Ärzte bestehende öffentliche Interesse gewahrt bleibt. Die Verordnung des Bundesministers für Gesundheit und Konsumentenschutz über die Ärzteliste sowie über Inhalt und Form der Ärzteausweise (Ärzteliste-Verordnung), BGBl. Nr. 392/1995, tritt mit In-Kraft-Treten der Ärzteliste-Verordnung der Österreichischen Ärztekammer außer Kraft.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40106859","since":"2007-10-20","amended_by":"BGBl. I Nr. 62/2009"} -->
+<!-- {"label":"§ 30","id":"NOR40161724","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Auskünfte mit EWR-Bezug und Disziplinarbescheinigungen**
-§ 30. (1) Die Österreichische Ärztekammer hat innerhalb ihres Wirkungsbereichs den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizerischen Eidgenossenschaft die zur Anwendung der Richtlinie 2005/36/EG erforderlichen Auskünfte über Personen zu erteilen, die
-- 1. in Österreich in die Ärzteliste eingetragen sind oder waren, insbesondere über das Vorliegen von disziplinarrechtlichen, verwaltungsrechtlichen, verwaltungsstrafrechtlichen oder justizstrafrechtlichen Maßnahmen oder sonstige schwerwiegende, genau bestimmte Sachverhalte, die sich auf die Ausübung des ärztlichen Berufes auswirken könnten, oder
+§ 30. (1) Die Österreichische Ärztekammer hat innerhalb ihres Wirkungsbereichs den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizerischen Eidgenossenschaft auf deren Anfrage die zur Anwendung der Richtlinie 2005/36/EG sowie der Richtlinie 2011/24/EU erforderlichen Auskünfte insbesondere im Wege des Binnenmarktinformationssystems (IMI) gemäß der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, über Personen zu erteilen, die
+- 1. in Österreich in die Ärzteliste eingetragen sind oder waren, insbesondere über das Vorliegen von disziplinarrechtlichen, verwaltungsrechtlichen, verwaltungsstrafrechtlichen oder justizstrafrechtlichen Maßnahmen oder sonstige schwerwiegende, genau bestimmte Sachverhalte, die sich auf die selbständige Ausübung des ärztlichen Berufes auswirken könnten, oder
 - 2. in Österreich den ärztlichen Beruf ausüben und in einem anderen EWR-Vertragsstaat oder in der Schweizerischen Eidgenossenschaft ärztliche Dienstleistungen erbringen wollen, über die Rechtmäßigkeit der Ausübung des ärztlichen Berufes in Österreich sowie über die Tatsache, dass keine berufsbezogenen Maßnahmen gemäß Z 1 vorliegen.
 (2) Darüber hinaus hat die Österreichische Ärztekammer Personen auf Antrag eine Bescheinigung darüber auszustellen, ob gegen sie im Geltungsbereich dieses Bundesgesetzes eine rechtskräftige Disziplinarstrafe verhängt worden ist.
 
@@ -805,10 +811,11 @@ im Rahmen deren Betreuungstätigkeit in einem Privathaushalt übertragen, sofern
 (7) Personen gemäß Abs. 1, denen ärztliche Tätigkeiten übertragen worden sind, sind verpflichtet, deren Durchführung ausreichend und regelmäßig zu dokumentieren und die Dokumentation den Angehörigen der Gesundheitsberufe, die die betreute Person behandeln und pflegen, zugänglich zu machen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40022863","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 51","id":"NOR40161725","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Dokumentationspflicht und Auskunftserteilung**
 § 51. (1) Der Arzt ist verpflichtet, Aufzeichnungen über jede zur Beratung oder Behandlung übernommene Person, insbesondere über den Zustand der Person bei Übernahme der Beratung oder Behandlung, die Vorgeschichte einer Erkrankung, die Diagnose, den Krankheitsverlauf sowie über Art und Umfang der beratenden, diagnostischen oder therapeutischen Leistungen einschließlich der Anwendung von Arzneispezialitäten und der zur Identifizierung dieser Arzneispezialitäten und der jeweiligen Chargen im Sinne des § 26 Abs. 8 des Arzneimittelgesetzes, BGBl. Nr. 185/1983, erforderlichen Daten zu führen und hierüber der beratenen oder behandelten oder zu ihrer gesetzlichen Vertretung befugten Person alle Auskünfte zu erteilen. In Fällen eines Verdachts im Sinne des § 54 Abs. 4 sind Aufzeichnungen über die den Verdacht begründenden Wahrnehmungen zu führen. Den gemäß § 54 Abs. 5 oder 6 verständigten Behörden oder öffentlichen Dienststellen ist hierüber Auskunft zu erteilen. Der Arzt ist verpflichtet, dem Patienten Einsicht in die Dokumentation zu gewähren oder gegen Kostenersatz die Herstellung von Abschriften zu ermöglichen.
+(1a) Im Rahmen der Auskunftspflicht gemäß Abs. 1 hat der Arzt der zur Beratung oder Behandlung übernommenen oder zur ihrer gesetzlichen Vertretung befugten Person aus einem EU-Mitgliedstaat insbesondere eine klare Preisinformation über die von ihm zu erbringende ärztliche Leistung zur Verfügung zu stellen, sofern nicht eine direkte Abrechnung mit einem inländischen Träger der Sozialversicherung oder der Krankenfürsorge erfolgt. Nach erbrachter ärztlicher Leistung hat der Arzt eine Rechnung auszustellen. Der Arzt hat sicherzustellen, dass in jedem Fall die dem Patienten im Sinne der Richtlinie 2011/24/EU gelegte Rechnung nach objektiven, nichtdiskriminierenden Kriterien erstellt wird.
 (2) Ärzte sind zur automationsunterstützten Ermittlung und Verarbeitung personenbezogener Daten gemäß Abs. 1 sowie zur Übermittlung dieser Daten
 - 1. an die Sozialversicherungsträger und Krankenfürsorgeanstalten in dem Umfang, als er für den Empfänger zur Wahrnehmung der ihm übertragenen Aufgaben eine wesentliche Voraussetzung bildet, sowie
 - 2. an andere Ärzte oder medizinische Einrichtungen, in deren Behandlung der Kranke steht, mit Zustimmung des Kranken
@@ -905,7 +912,7 @@ Die Nichteinhaltung von Auflagen gemäß Z 3 stellt eine Berufspflichtverletzung
 (7) Der Landeshauptmann hat der Österreichischen Ärztekammer die Zurücknahme eines Bescheids gemäß Abs. 6 unverzüglich mitzuteilen. Die Österreichische Ärztekammer hat umgehend die Streichung der Gruppenpraxis aus der Ärzteliste durchzuführen.
 
 ## § 52d
-<!-- {"label":"§ 52d","id":"NOR40120386","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 52d","id":"NOR40161726","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Berufshaftpflichtversicherung**
 § 52d. (1) Eine freiberufliche ärztliche Tätigkeit darf erst nach Abschluss und Nachweis einer Berufshaftpflichtversicherung bei einem zum Geschäftsbetrieb in Österreich berechtigten Versicherer aufgenommen werden.
@@ -917,6 +924,7 @@ Die Nichteinhaltung von Auflagen gemäß Z 3 stellt eine Berufspflichtverletzung
 eines entsprechenden Versicherungsvertrags nachzuweisen. Die Versicherer sind verpflichtet, der Österreichischen Ärztekammer unaufgefordert und umgehend den Abschluss des Versicherungsvertrags sowie jeden Umstand, der eine Beendigung oder Einschränkung des Versicherungsschutzes oder eine Abweichung von der ursprünglichen Versicherungsbestätigung bedeutet oder bedeuten kann, zu melden. Die Versicherer sind verpflichtet, auf Verlangen der Österreichischen Ärztekammer über solche Umstände Auskunft zu erteilen.
 (5) Der Ausschluss oder eine zeitliche Begrenzung der Nachhaftung des Versicherers ist unzulässig. Die Versicherer sind verpflichtet, der Österreichischen Ärztekammer unaufgefordert und umgehend jeden Umstand zu melden, der eine Beendigung oder Einschränkung des Versicherungsschutzes oder eine Abweichung von der ursprünglichen Versicherungsbestätigung bedeutet oder bedeuten kann, und auf Verlangen über solche Umstände Auskunft zu erteilen.
 (6) Der geschädigte Dritte kann den ihm zustehenden Schadenersatzanspruch im Rahmen des betreffenden Versicherungsvertrages auch gegen den Versicherer geltend machen. Der Versicherer und der ersatzpflichtige Versicherte haften als Gesamtschuldner.
+(7) Der Versicherte und erforderlichenfalls die Österreichische Ärztekammer hat dem Patienten, dessen gesetzlichen Vertreter oder dessen Vorsorgebevollmächtigten auf Nachfrage Auskunft über die abgeschlossene Berufshaftpflichtversicherung (Abs. 1 bis 3), insbesondere den Versicherer, zu erteilen.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40022870","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
@@ -2154,7 +2162,7 @@ _____________
 Da es keinen Absatz 5 gibt, konnte diese Anweisung nicht eingearbeitet werden.)
 
 ## § 128a
-<!-- {"label":"§ 128a","id":"NOR40114460","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+<!-- {"label":"§ 128a","id":"NOR40161727","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Ausbildungskommission**
 § 128a. (1) Die Ausbildungskommission besteht aus elf vom Vorstand der Österreichischen Ärztekammer bestellten Mitgliedern, wobei zwei Mitglieder dem Vorstand der Österreichischen Ärztekammer und je ein Mitglied der in den Bundesländern eingerichteten Ärztekammern angehören müssen. Den Ärztekammern in den Bundesländern steht jeweils ein Vorschlagsrecht für die Bestellung eines Mitgliedes zu. Die Ausbildungskommission hat für die Dauer der Funktionsperiode der Vollversammlung in getrennten Wahlgängen mit einfacher Mehrheit der abgegebenen gültigen Stimmen aus ihrer Mitte den Vorsitzenden und seinen Stellvertreter zu wählen. Näheres hat die Österreichische Ärztekammer in der Geschäftsordnung gemäß Abs. 7 festzulegen.
@@ -2162,7 +2170,7 @@ Da es keinen Absatz 5 gibt, konnte diese Anweisung nicht eingearbeitet werden.)
 (3) Der Präsident der Österreichischen Ärztekammer und der Vorsitzende des Bildungsausschusses sind berechtigt, an den Sitzungen der Ausbildungskommission teilzunehmen und Anträge zu stellen.
 (4) Die Ausbildungskommission ist beschlussfähig, wenn zumindest sieben Mitglieder anwesend sind. Jedes Mitglied hat eine Stimme. Für die Beschlüsse der Ausbildungskommission ist die Zweidrittelmehrheit der abgegebenen gültigen Stimmen erforderlich. Über jeden Antrag ist gesondert abzustimmen.
 (5) Der Ausbildungskommission obliegt
-- 1. die Entscheidung in Verfahren gemäß §§ 12, 12a, 14 und 39 Abs. 2 als erste und letzte Instanz,
+- 1. die Entscheidung in Verfahren gemäß §§ 12, 12a, 14 und 39 Abs. 2 als erste Instanz,
 - 2. die Entscheidung in Verfahren gemäß §§ 9 bis 11, 13, 32 bis 35 als erste Instanz,
 - 3. die Überprüfung der Qualität der Ausbildung von Ärzten in anerkannten Ausbildungsstätten und der Ausbildung zum Arbeitsmediziner gemäß § 38 in anerkannten Ausbildungslehrgängen an Ort und Stelle (Visitation), gegebenenfalls mit Unterstützung der gemäß § 82 eingerichteten beratenden Ausschüsse und unter Beiziehung fachkundiger Personen,
 - 4. die Beantwortung von individuellen an die Ausbildungskommission herangetragenen Anfragen, sofern sie eine über den Einzelfall hinausgehende Bedeutung haben, sowie
