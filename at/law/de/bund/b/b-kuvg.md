@@ -893,7 +893,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 § 59. (1) Nimmt der Anspruchsberechtigte nicht die Vertragspartner (§ 128) oder die eigenen Einrichtungen (Vertragseinrichtungen) der Versicherungsanstalt zur Erbringung der Sachleistungen der Krankenbehandlung (ärztliche Hilfe, Heilmittel, Heilbehelfe und Hilfsmittel) in Anspruch, so gebührt ihm der Ersatz der Kosten einer anderweitigen Krankenbehandlung in der Höhe des Betrages, der bei Inanspruchnahme der entsprechenden Vertragspartner aufzuwenden gewesen wäre. Die Kosten einer Inanspruchnahme der Anstaltspflege außerhalb der allgemeinen Gebührenklasse sind nach Maßgabe der Bestimmungen der Satzung zu ersetzen. Bei der Festsetzung dieses Ersatzes ist auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt Bedacht zu nehmen. Die Kostenerstattung ist um den Betrag zu vermindern, der vom Versicherten als Behandlungsbeitrag (§ 63 Abs. 4) bzw. als Rezeptgebühr (§ 64 Abs. 3) bei Inanspruchnahme der ärztlichen Hilfe bzw. von Heilmitteln als Sachleistung zu leisten gewesen wäre.
 (2) Die Erstattung von Kosten der Krankenbehandlung ist ausgeschlossen, wenn der Anspruchsberechtigte in demselben Versicherungsfall einen Vertragspartner oder eine eigene Einrichtung (Vertragseinrichtung) der Versicherungsanstalt in Anspruch nimmt.
 (3) Stehen eigene Einrichtungen (Vertragseinrichtungen) der Versicherungsanstalt nicht zur Verfügung, kann die nächstgelegene geeignete Einrichtung in Anspruch genommen werden. Das gleiche gilt bei im Inland eingetretenen Unfällen, plötzlichen Erkrankungen und ähnlichen Ereignissen. Die Versicherungsanstalt hat in solchen Fällen für die dem Versicherten tatsächlich erwachsenen Kosten (Arztkosten, Heilmittelkosten, Kosten der Anstaltspflege und Transportkosten) den in der Satzung festgesetzten Ersatz zu leisten; darüber hinaus können nach Maßgabe der Satzung auch die notwendigen Reise(Fahrt)kosten übernommen werden. Bei der Festsetzung des Ersatzes ist auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt Bedacht zu nehmen. Abs. 1 letzter Satz gilt entsprechend. Für die weitere Behandlung ist, sofern der Versicherte nicht eine anderweitige Krankenbehandlung im Sinne des Abs. 1 in Anspruch nimmt, so bald wie möglich ein Vertragspartner oder eine eigene Einrichtung (Vertragseinrichtung) der Versicherungsanstalt heranzuziehen, wenn der Zustand des Erkrankten (Verletzten) dies ohne Gefahr einer Verschlimmerung zuläßt.
-(4) Für Leistungen eines approbierten Arztes (§ 44 Abs. 1 des Ärztegesetzes 1998) besteht nur dann Anspruch auf Kostenerstattung, wenn der Arzt gemäß Artikel 36 Abs. 2 der Richtlinie 93/16/EWG das Recht erworben hat, den ärztlichen Beruf als Arzt für Allgemeinmedizin im Rahmen eines Sozialversicherungssystems auszuüben.
+(4) Für Leistungen eines approbierten Arztes (§ 44 Abs. 1 des Ärztegesetzes 1998) besteht nur dann Anspruch auf Kostenerstattung, wenn der Arzt gemäß Artikel 29 der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/25/EU, ABl. Nr. L 158 vom 10.06.2013 S. 368 das Recht erworben hat, den ärztlichen Beruf als Arzt für Allgemeinmedizin im Rahmen eines Sozialversicherungssystems auszuüben.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40071324","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
@@ -2185,6 +2185,15 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 **Sprachliche Gleichbehandlung**
 § 159f. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
+## § 159g
+<!-- {"label":"§ 159g","id":"NOR40161893","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+
+**Umsetzung von Unionsrecht**
+§ 159g. Durch dieses Bundesgesetz werden umgesetzt:
+- 1. die Richtlinie 89/105/EWG betreffend die Transparenz von Maßnahmen zur Regelung der Preisfestsetzung bei Arzneimitteln für den menschlichen Gebrauch und ihre Einbeziehung in die staatlichen Krankenversicherungssysteme, ABl. Nr. L 40 vom 11.02.1989 S. 8,
+- 2. die Richtlinie 2005/36/EG sowie
+- 3. die Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 04.04.2011 S. 45.
+
 ## § 160
 <!-- {"label":"§ 160","id":"NOR12095662","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
 
@@ -2843,6 +2852,15 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 - 1. mit 1. August 2013 die §§ 56 Abs. 2a, 113 Abs. 7 sublit. bb und 114a in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2013;
 - 2. mit 1. Jänner 2014 § 129 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2013.
 (2) § 114 Abs. 2 tritt mit Ablauf des 31. Juli 2013 außer Kraft.
+
+## § 239
+<!-- {"label":"§ 239","id":"NOR40161896","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+
+**Schlussbestimmungen zu Art. 6 des Bundesgesetzes BGBl. I Nr. 32/2014**
+§ 239. (1) Es treten in Kraft:
+- 1. rückwirkend mit 1. Jänner 2014 die §§ 20 Abs. 1 in der Fassung der Z 1 und 22 Abs. 1 in der Fassung der Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2014;
+- 2. mit 1. Jänner 2017 die §§ 20 Abs. 1 in der Fassung der Z 2 und 22 Abs. 1 in der Fassung der Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2014 und mit dem nach § 675 Abs. 3 ASVG durch Verordnung des Bundesministers für Gesundheit festgestellten Zeitpunkt außer Kraft.
+(2) Die §§ 20 Abs. 1 in der Fassung der Z 3, 22 Abs. 1 in der Fassung der Z 6 und 230 Z 2 und 3 treten rückwirkend mit Ablauf des 31. Dezember 2013 außer Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
