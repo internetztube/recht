@@ -34,6 +34,15 @@ language_status: "official"
 **Sprachliche Gleichbehandlung**
 § 1b. Soweit im folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
+## § 1c
+<!-- {"label":"§ 1c","id":"NOR40161657","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+
+**Umsetzung von Unionsrecht**
+§ 1c. Durch dieses Bundesgesetz werden umgesetzt:
+- 1. die Richtlinie 89/105/EWG betreffend die Transparenz von Maßnahmen zur Regelung der Preisfestsetzung bei Arzneimitteln für den menschlichen Gebrauch und ihre Einbeziehung in die staatlichen Krankenversicherungssysteme, ABl. Nr. L 40 vom 11.02.1989 S. 8,
+- 2. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/25/EU, ABl. Nr. L 158 vom 10.06.2013 S. 368 sowie
+- 3. die Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 04.04.2011 S. 45.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40080783","since":"2007-01-01","amended_by":"BGBl. I Nr. 131/2006"} -->
 
@@ -1426,7 +1435,7 @@ festzusetzen, wobei der Kostenanteil 30% der dem Versicherungsträger erwachsend
 <!-- {"label":"§ 91","id":"NOR40161653","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Ärztliche Hilfe**
-§ 91. (1) Ärztliche Hilfe wird durch niedergelassene Ärzte, durch Ärzte in Gruppenpraxen oder in Einrichtungen des Versicherungsträgers bzw. in Vertragseinrichtungen für die Dauer der Krankheit ohne zeitliche Begrenzung als Pflichtleistung gewährt. Sie wird durch approbierte Ärzte (§ 44 Abs. 1 des Ärztegesetzes 1998) nur dann gewährt, wenn der Arzt gemäß Artikel 36 Abs. 2 der Richtlinie 93/16/EWG das Recht erworben hat, den ärztlichen Beruf als Arzt für Allgemeinmedizin im Rahmen eines Sozialversicherungssystems auszuüben. Im Rahmen der Krankenbehandlung (§ 90 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
+§ 91. (1) Ärztliche Hilfe wird durch niedergelassene Ärzte, durch Ärzte in Gruppenpraxen oder in Einrichtungen des Versicherungsträgers bzw. in Vertragseinrichtungen für die Dauer der Krankheit ohne zeitliche Begrenzung als Pflichtleistung gewährt. Sie wird durch approbierte Ärzte (§ 44 Abs. 1 des Ärztegesetzes 1998) nur dann gewährt, wenn der Arzt gemäß Artikel 29 der Richtlinie 2005/36/EG das Recht erworben hat, den ärztlichen Beruf als Arzt für Allgemeinmedizin im Rahmen eines Sozialversicherungssystems auszuüben. Im Rahmen der Krankenbehandlung (§ 90 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
 - 1. eine auf Grund ärztlicher Verschreibung erforderliche
   - a) physiotherapeutische,
   - b) logopädisch-phoniatrisch-audiologische oder
