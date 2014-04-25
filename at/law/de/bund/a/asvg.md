@@ -10511,6 +10511,13 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 - 4. mit 1. Jänner 2015 die §§ 67a Abs. 4 Z 2, Abs. 5a, Abs. 6 Z 1, Abs. 6a und Abs. 8a, 67c Abs. 1 und 2, 67e samt Überschrift und 112a in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2013.
 (2) § 217 Abs. 2 tritt mit Ablauf des 31. Juli 2013 außer Kraft.
 
+## § 681
+<!-- {"label":"§ 681","id":"NOR40161660","since":"2014-04-25","amended_by":"BGBl. I Nr. 30/2014"} -->
+
+**Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 30/2014**
+§ 681. (1) Die §§ 51 Abs. 1 Z 2 und 53a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2014 treten mit 1. Juli 2014 in Kraft.
+(2) § 669 Abs. 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2014 tritt rückwirkend mit 1. Jänner 2014 in Kraft und mit Ablauf des 31. Dezember 2015 außer Kraft.
+
 ## § 682
 <!-- {"label":"§ 682","id":"NOR40161671","since":"2014-04-25","amended_by":"BGBl. I Nr. 28/2014"} -->
 
