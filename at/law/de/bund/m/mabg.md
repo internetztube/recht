@@ -53,27 +53,25 @@ nicht berührt.
 § 2. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40142476","since":"2013-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40161782","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Umsetzung von Unionsrecht**
 § 3. Durch dieses Bundesgesetz werden
-- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Verordnung (EG) Nr. 1137/2008 zur Anpassung einiger Rechtsakte, für die das Verfahren des Art. 251 des Vertrages gilt, an den Beschluss 1999/468/EG des Rates in Bezug auf das Regelungsverfahren mit Kontrolle, ABl. Nr. L 311 vom 22.11.2008 S. 1;
-- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, BGBl. III Nr. 134/2002, in der Fassung des Beschlusses Nr. 2/2011 des Gemischten Ausschusses EU-Schweiz vom 30. September 2011 über die Änderung von Anhang III (Gegenseitige Anerkennung von Berufsqualifikationen) dieses Abkommens (2011/702/EU), ABl. Nr. L 277 vom 22.10.2011 S. 20;
-- 3. die Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 16 vom 23.01.2004 S. 44;
-- 4. die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004 S. 77, in der berichtigten Fassung, ABl. Nr. L 229 vom 29.06.2004 S. 35;
-- 5. die Richtlinie 2004/83/EG über Mindestnormen für die Anerkennung und den Status von Drittstaatsangehörigen oder Staatenlosen als Flüchtlinge oder als Personen, die anderweitig internationalen Schutz benötigen, und über den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 304 vom 30.09.2004 S. 12, in der berichtigten Fassung, ABl. Nr. L 204 vom 05.08.2005 S. 24;
-- 6. die Richtlinie 2009/50/EG über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hochqualifizierten Beschäftigung, ABl. Nr. L 155 vom 18.06.2009 S. 17;
+- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/25/EU, ABl. Nr. L 158 vom 10.6.2013 S. 368;
+- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, zuletzt geändert durch den Beschluss Nr. 1/2012, ABl. Nr. L 103 vom 13.04.2012 S. 51;
 in österreichisches Recht umgesetzt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40142477","since":"2013-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40161783","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **2. Hauptstück**
 **Medizinische Assistenzberufe**
 **1. Abschnitt**
 **Berufsbilder und Berufsbezeichnungen**
 **Desinfektionsassistenz**
-§ 4. (1) Die Desinfektionsassistenz umfasst die Reduktion und Beseitigung von Mikroorganismen und parasitären makroskopischen Organismen in Einrichtungen gemäß § 18 Abs. 1 nach ärztlicher Anordnung und unter ärztlicher Aufsicht.
+§ 4. (1) Die Desinfektionsassistenz umfasst die Reduktion und Beseitigung von Mikroorganismen und parasitären makroskopischen Organismen in Einrichtungen gemäß § 18 Abs. 1 nach ärztlicher Anordnung und unter ärztlicher Aufsicht. Nach Maßgabe der ärztlichen Anordnung kann
+- 1. die Aufsicht durch einen/eine Angehörigen/Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege erfolgen oder
+- 2. der/die Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege die angeordnete Tätigkeit im Einzelfall an Angehörige der Desinfektionsassistenz weiterdelegieren und die Aufsicht über deren Durchführung wahrnehmen.
 (2) Der Tätigkeitsbereich der Desinfektionsassistenz umfasst insbesondere
 - 1. die Übernahme von kontaminiertem Instrumentarium sowie die Vorbereitung und Durchführung der weiteren manuellen und maschinellen Reinigung,
 - 2. die Durchführung von Sicht- und Funktionskontrollen am gereinigten Instrumentarium,
@@ -249,32 +247,27 @@ ist verboten.
 § 15. Als Qualifikationsnachweis in einem medizinischen Assistenzberuf gilt ein Zeugnis über eine mit Erfolg abgeschlossene Ausbildung gemäß § 20 Abs. 1 bis 7 oder ein Diplom über die mit Erfolg abgeschlossene Ausbildung in der medizinischen Fachassistenz (§ 21).
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40150040","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 16","id":"NOR40161784","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Qualifikationsnachweis – EWR**
-§ 16. (1) Der/Die Bundesminister/in für Gesundheit hat Qualifikationsnachweise in medizinischen Assistenzberufen, die einem/einer Staatsangehörigen eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder einem/einer Staatsangehörigen der Schweizerischen Eidgenossenschaft von einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, nach den Bestimmungen der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen anzuerkennen.
-(2) Einem Qualifikationsnachweis gemäß Abs. 1 gleichgestellt ist ein einem/einer Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellter Ausbildungsnachweis in einem medizinischen Assistenzberuf (Drittlanddiplom), sofern sein/seine Inhaber/in
+§ 16. (1) Der/Die Bundesminister/in für Gesundheit hat Personen, denen von einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft ein Qualifikationsnachweis in einem medizinischen Assistenzberuf ausgestellt wurde, auf Antrag die Anerkennung im entsprechenden medizinischen Assistenzberuf zu erteilen.
+(2) Einem Qualifikationsnachweis gemäß Abs. 1 gleichgestellt ist ein außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellter Ausbildungsnachweis in einem medizinischen Assistenzberuf (Drittlanddiplom), sofern sein/seine Inhaber/in
 - 1. in einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft zur Ausübung des entsprechenden medizinischen Assistenzberufs berechtigt ist und
 - 2. eine Bescheinigung des Staates gemäß Z 1 darüber vorlegt, dass er/sie drei Jahre den entsprechenden medizinischen Assistenzberuf im Hoheitsgebiet dieses Staates ausgeübt hat.
-(3) Personen, die nicht Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft sind (Drittstaatsangehörige) und
-- 1. über einen Aufenthaltstitel mit einem Recht auf Niederlassung gemäß §§ 45 bzw. 49 Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, verfügen oder
-- 2. als Angehörige von unionsrechtlich aufenthaltsberechtigten Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder Österreichern/-innen zum Aufenthalt berechtigt sind und über eine Aufenthaltskarte gemäß § 54 NAG oder eine Daueraufenthaltskarte gemäß § 54a NAG verfügen oder
-- 3. durch eine österreichische Asylbehörde oder den Asylgerichtshof oder das Bundesverwaltungsgericht den Status eines/einer Asylberechtigten gemäß § 3 Asylgesetz 2005, BGBl. I Nr. 100, oder den Status eines/einer subsidiär Schutzberechtigten gemäß § 8 Asylgesetz 2005 oder einen entsprechenden Status nach den vor Inkrafttreten des Asylgesetzes 2005 geltenden asylrechtlichen Bestimmungen zuerkannt erhalten haben oder
-- 4. über einen Aufenthaltstitel „Blaue Karte EU“ gemäß § 42 NAG verfügen,
-sind Staatsangehörigen eines EWR-Vertragsstaats in Bezug auf die Anwendung der Richtlinie 2005/36/EG gleichgestellt.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 32/2014)
 (4) Der/Die Antragsteller/in hat
-- 1. einen Nachweis der Staatsangehörigkeit sowie bei Drittstaatsangehörigen gemäß Abs. 3 einen Nachweis des Aufenthaltstitels,
+- 1. einen Nachweis der Staatsangehörigkeit,
 - 2. den Qualifikationsnachweis und gegebenenfalls den Nachweis über die Berufsberechtigung und die erworbene Berufserfahrung,
 - 3. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen gesundheitlichen Eignung,
 - 4. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen Vertrauenswürdigkeit und
 - 5. einen Nachweis eines Wohnsitzes oder Zustellungsbevollmächtigten in Österreich
 vorzulegen. Nachweise gemäß Z 3 und 4 dürfen bei ihrer Vorlage nicht älter als drei Monate sein. Über eine Änderung des Wohnsitzes oder des Zustellungsbevollmächtigten (Z 5) hat der/die Antragsteller/in die Behörde umgehend zu benachrichtigen.
-(5) Der/Die Bundesminister/in für Gesundheit hat innerhalb eines Monats den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen. Die Entscheidung über die Zulassung zur Berufsausübung hat innerhalb von vier Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
-(6) Die Zulassung zur Berufsausübung ist an die Bedingung der erfolgreichen Absolvierung einer Ausgleichmaßnahme in Form eines Anpassungslehrgangs (Abs. 7) oder einer Eignungsprüfung (Abs. 8) zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der entsprechenden österreichischen Ausbildung unterscheidet. Dem/Der Antragsteller/in steht die Wahl zwischen dem Anpassungslehrgang und der Eignungsprüfung zu.
+(5) Der/Die Bundesminister/in für Gesundheit hat innerhalb eines Monats den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen. Die Entscheidung über die Anerkennung hat innerhalb von vier Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
+(6) Die Anerkennung ist an die Bedingung der erfolgreichen Absolvierung einer Ausgleichmaßnahme in Form eines Anpassungslehrgangs (Abs. 7) oder einer Eignungsprüfung (Abs. 8) zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der entsprechenden österreichischen Ausbildung unterscheidet. Dem/Der Antragsteller/in steht die Wahl zwischen dem Anpassungslehrgang und der Eignungsprüfung zu.
 (7) Ein Anpassungslehrgang ist die Ausübung des entsprechenden medizinischen Assistenzberufs in Österreich unter der Verantwortung eines/einer qualifizierten Berufsangehörigen, hat mit einer Zusatzausbildung einherzugehen, sofern diese fachlich erforderlich ist, und ist zu bewerten.
 (8) Eine Eignungsprüfung ist eine ausschließlich die beruflichen Kenntnisse und Fertigkeiten des/der Antragstellers/-in betreffende Prüfung, mit der die Fähigkeit des/der Antragstellers/-in, in Österreich den entsprechenden medizinischen Assistenzberuf auszuüben, beurteilt wird.
 (9) Nähere Vorschriften über die Zulassung zu sowie Durchführung und Bewertung von Anpassungslehrgang und Eignungsprüfung hat der/die Bundesminister/in für Gesundheit durch Verordnung festzulegen.
-(10) In Fällen, in denen die Zulassung zur Berufsausübung an die Bedingung der erfolgreichen Absolvierung einer Ausgleichsmaßnahme geknüpft wird, ist die Erfüllung der vorgeschriebenen Ausgleichsmaßnahme vom/von der Bundesminister/in für Gesundheit im Berufszulassungsbescheid einzutragen. Die Berechtigung zur Ausübung des medizinischen Assistenzberufs entsteht erst mit Eintragung.
+(10) In Fällen, in denen die Anerkennung an die Bedingung der erfolgreichen Absolvierung einer Ausgleichsmaßnahme geknüpft wird, ist die Erfüllung der vorgeschriebenen Ausgleichsmaßnahme vom/von der Bundesminister/in für Gesundheit im Anerkennungsbescheid einzutragen. Die Berechtigung zur Ausübung des medizinischen Assistenzberufs entsteht erst mit Eintragung.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40142490","since":"2013-01-01"} -->
@@ -561,17 +554,35 @@ festzulegen.
 - 2. eine Fachbereichsarbeit gemäß § 21 Abs. 1 Z 2
 nach den Bestimmungen dieses Bundesgesetzes.
 
+## § 35a
+<!-- {"label":"§ 35a","id":"NOR40161787","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+
+§ 35a. (1) Der/Die Landeshauptmann/Landeshauptfrau hat Personen, die
+- 1. Ordinationshilfeseminare des Zentrums für Allgemeinmedizin der Ärztekammer für Wien vor dem 1. Juli 2006 erfolgreich absolviert und
+- 2. in den letzten zehn Jahren vor Inkrafttreten dieses Bundesgesetzes mindestens 36 Monate einfache Hilfsdienste bei ärztlichen Verrichtungen im Rahmen ärztlicher Ordinationen gemäß § 44 lit. f MTF-SHD-G verrichtet haben,
+auf Antrag die Berechtigung zur Ausübung der Ordinationsassistenz auszustellen.
+(2) Anträge gemäß Abs. 1 sind bis spätestens 30. Juni 2015 beim/bei der Landeshauptmann/Landeshauptfrau einzubringen.
+(3) Für Personen gemäß Abs. 1 ist § 35 Abs. 6 anzuwenden.
+
+## § 35b
+<!-- {"label":"§ 35b","id":"NOR40161788","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+
+§ 35b. (1) Der/Die Landeshauptmann/Landeshauptfrau hat Personen, die eine Sanitätsgrundausbildung oder eine weitere Sanitätsausbildung im Bundesheer vor dem 1. Jänner 2013 erfolgreich absolviert haben, auf Antrag die Berechtigung zur Ausübung der Desinfektionsassistenz, der Operationsassistenz bzw. der Ordinationsassistenz auszustellen, sofern die absolvierte Ausbildung der Ausbildung zum/zur Desinfektionsgehilfen/-in, Operationsgehilfen/-in bzw. Ordinationsgehilfen/-in gemäß MTF-SHD-G im Wesentlichen gleichwertig war.
+(2) Anträge gemäß Abs. 1 sind bis spätestens 30. Juni 2015 beim/bei der Landeshauptmann/Landeshauptfrau einzubringen.
+(3) Für Personen gemäß Abs. 1 ist § 35 Abs. 6 anzuwenden.
+
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40150044","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 36","id":"NOR40161785","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Gipser/innen**
 § 36. (1) Personen, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes
 - 1. zur Berufsausübung als Operationsgehilfe/-in gemäß § 52 Abs. 1 MTF-SHD-G oder zur Ausübung eines Gesundheits- und Krankenpflegeberufs nach den Bestimmungen des GuKG berechtigt sind und
 - 2. in den letzten fünf Jahren vor Inkrafttreten dieses Bundesgesetzes mindestens 36 Monate vollbeschäftigt oder entsprechend länger bei Teilzeitbeschäftigung Tätigkeiten der Gipsassistenz ausgeübt haben,
 sind zur Ausübung der Gipsassistenz und zur Führung der Berufsbezeichnung „Gipsassistent“/„Gipsassistentin“ nach den Bestimmungen dieses Bundesgesetzes berechtigt.
+(1a) Gleiches gilt für Personen, die auf Grund des § 35b zur Ausübung der Operationsassistenz berechtigt sind und eine Tätigkeit gemäß Abs. 1 Z 2 nachweisen.
 (2) Der/Die Landeshauptmann/Landeshauptfrau hat auf Grund der nachgewiesenen Tätigkeit gemäß Abs. 1 Z 2 auf Antrag eine Bestätigung auszustellen. Diese Bestätigung berechtigt zur Ausübung der Gipsassistenz.
-(3) Anträge gemäß Abs. 2 sind bis spätestens 31. Dezember 2014 beim/bei der Landeshauptmann/Landeshauptfrau einzubringen.
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
+(3) Anträge gemäß Abs. 2 sind bis spätestens 31. Dezember 2014, hinsichtlich Personen gemäß Abs. 1a bis spätestens 30. Juni 2015, beim/bei der Landeshauptmann/Landeshauptfrau einzubringen.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40142510","since":"2013-01-01"} -->
@@ -651,13 +662,13 @@ anzuschließen.
 (4) Personen, die ein Studium der Sportwissenschaften absolviert haben und zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes Tätigkeiten in der Trainingstherapie ausüben, jedoch die Voraussetzungen des Abs. 1 nicht erfüllen, dürfen Tätigkeiten in der Trainingstherapie gemäß § 27 bis zum Ablauf des 31. Dezember 2015 weiterhin ausüben. Nach diesem Zeitpunkt erlischt die Berechtigung.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40142514","since":"2013-01-01"} -->
+<!-- {"label":"§ 41","id":"NOR40161786","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **2. Abschnitt**
 **Straf- und Schlussbestimmungen**
 **Strafbestimmungen**
 § 41. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 5 000 Euro zu bestrafen, wer
-- 1. eine Tätigkeit in einem medizinischen Assistenzberuf oder in der Trainingstherapie gemäß §§ 4 bis 11 und 27 ausübt, ohne hiezu durch dieses Bundesgesetz oder eine andere gesetzliche Vorschrift berechtigt zu sein, oder
+- 1. eine Tätigkeit in einem medizinischen Assistenzberuf oder in der Trainingstherapie gemäß §§ 5 bis 11 und 27 ausübt, ohne hiezu durch dieses Bundesgesetz oder eine andere gesetzliche Vorschrift berechtigt zu sein, oder
 - 2. jemanden, der hiezu durch dieses Bundesgesetz oder eine andere gesetzliche Vorschrift nicht berechtigt ist, zu einer Tätigkeit in einem medizinischen Assistenzberuf oder in der Trainingstherapie heranzieht.
 (2) Wer
 - 1. eine Tätigkeit unter einer der in diesem Bundesgesetz festgelegten Berufsbezeichnung (§§ 12 und 28 Abs. 1) ausübt, ohne hiezu berechtigt zu sein,
