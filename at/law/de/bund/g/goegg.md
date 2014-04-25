@@ -56,11 +56,11 @@ Weitere Geschäftsbereiche können durch die Generalversammlung eingerichtet wer
 (4) Zur Sicherstellung der fachlichen Unabhängigkeit der Gesellschaft haben die Beschäftigten und die Mitglieder in den wissenschaftlichen Beiräten alle Beziehungen zu Interessenvertretungen, Auftraggebern/Auftraggeberinnen, insbesondere der pharmazeutischen Industrie und der Medizinprodukteindustrie einschließlich Art und Höhe allfälliger Zuwendungen offenzulegen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40143498","since":"2012-12-14","amended_by":"BGBl. I Nr. 108/2012"} -->
+<!-- {"label":"§ 4","id":"NOR40161717","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Aufgaben der Gesellschaft**
 § 4. (1) Dem Geschäftsbereich ÖBIG obliegen im Rahmen der Erarbeitung von Informationsgrundlagen, Methoden und Instrumenten betreffend überregionale oder bundesweite Planungs-, Steuerungs- und Evaluierungsmaßnahmen im Gesundheitswesen und der Zurverfügungstellung derselben an den Entscheidungsträger folgende Aufgaben:
-- 1. Vorbereitende Maßnahmen der Planung und der Erarbeitung von Orientierungshilfen auf dem Gebiet der strukturellen Gestaltung des österreichischen Gesundheits- und Sozialsystems (Gesundheitssystem- und -strukturplanung) insbesondere zu Fragen der Organisation der ärztlichen einschließlich der spitalsmäßigen Versorgung und des Nahtstellenmanagements,
+- 1. Vorbereitende Maßnahmen der Planung und der Erarbeitung von Orientierungshilfen auf dem Gebiet der strukturellen Gestaltung des österreichischen Gesundheits- und Sozialsystems (Gesundheitssystem- und strukturplanung) insbesondere zu Fragen der Organisation der ärztlichen einschließlich der spitalsmäßigen Versorgung und des Nahtstellenmanagements,
 - 2. Beobachtung, Analyse und Evaluierung von strukturverändernden Maßnahmen und Projekten sowie von Maßnahmen zur Kostendämpfung und Effizienzsteigerung im Gesundheitswesen einschließlich Berichtswesen und Dokumentation,
 - 3. Erstellung von Expertisen aus gesundheitsstrukturpolitischer Sicht für die Konzeption und Weiterentwicklung von leistungsorientierten Vergütungssystemen,
 - 4. Erarbeitung von Methoden zur Erfassung, Darstellung, Analyse und Auswertung von Daten, die für den Gesundheitszustand der Bevölkerung von Bedeutung sind,
@@ -69,7 +69,7 @@ Weitere Geschäftsbereiche können durch die Generalversammlung eingerichtet wer
 - 7. Entwicklung von Grundlagen für die Weiterentwicklung von Gesundheitsberufen einschließlich Ausarbeitung von Curricula,
 - 8. Führung des IVF-Registers gemäß § 7 des Bundesgesetzes, mit dem ein Fonds zur Finanzierung der In-vitro-Fertilisation eingerichtet wird (IVF-Fonds-Gesetz), BGBl. I Nr. 180/1999 idF BGBl. I Nr. 3/2010, des Widerspruchsregisters gemäß § 6 des Organtransplantationsgesetzes, BGBl. I Nr. 108/2012, und weiterer Register auf dem Gebiet des Gesundheitswesens nach Maßgabe besonderer gesetzlicher Bestimmungen,
 - 9. Führung von Verzeichnissen der zur Ausübung nichtärztlicher Gesundheitsberufe Berechtigten nach Maßgabe besonderer gesetzlicher Bestimmungen,
-- 10. Durchführung internationaler Arzneimittelpreisvergleiche und -analysen als Unterstützung der Preiskommission bei der Ermittlung des EU-Durchschnittspreises gemäß § 351c Abs. 6 Allgemeines Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, und
+- 10. Durchführung internationaler Arzneimittelpreisvergleiche und analysen als Unterstützung der Preiskommission bei der Ermittlung des EU-Durchschnittspreises gemäß § 351c Abs. 6 Allgemeines Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, und
 - 11. Führung der Vergiftungsinformationszentrale.
 (2) Dem Geschäftsbereich BIQG obliegen unter Bedachtnahme auf die Bundeseinheitlichkeit im Rahmen der bundesländer-, sektoren- und berufsübergreifenden Entwicklung, Umsetzung und regelmäßigen Evaluation eines Qualitätssystems basierend auf den Prinzipien der Patientenorientierung/Patientinnenorientierung, Transparenz, Effektivität und Effizienz, folgende Aufgaben:
 - 1. Erstellung von allgemeinen Vorgaben und Grundsätzen
@@ -80,8 +80,9 @@ Weitere Geschäftsbereiche können durch die Generalversammlung eingerichtet wer
 - 2. Überprüfung, Empfehlung sowie Erarbeitung von Qualitätsstandards, die von dem/der Bundesminister/Bundesministerin für Gesundheit und Frauen erlassen (Bundesqualitätsrichtlinien) oder als Orientierungshilfe (Bundesqualitätsleitlinie) empfohlen werden können,
 - 3. Führung von Qualitätsregistern,
 - 4. Erstellung von Qualitätsberichten,
-- 5. Durchführung von bzw. Mitwirkung bei der Setzung von Fördermaßnahmen und Anreizmechanismen und
-- 6. Durchführung der bzw. Mitwirkung an der Kontrolle der Einhaltung der Bestimmungen des § 8 GQG und der auf seiner Grundlage erlassenen Verordnungen oder sonstiger Vorgaben.
+- 5. Durchführung von bzw. Mitwirkung bei der Setzung von Fördermaßnahmen und Anreizmechanismen,
+- 6. Durchführung der bzw. Mitwirkung an der Kontrolle der Einhaltung der Bestimmungen des § 8 GQG und der auf seiner Grundlage erlassenen Verordnungen oder sonstiger Vorgaben,
+- 7. Wahrnehmung der Aufgaben der nationalen Kontaktstelle nach Art. 6 der Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 04.04.2011 S. 45.
 (3) Dem Geschäftsbereich FGÖ obliegt
 - 1. die Durchführung von Maßnahmen und Initiativen gemäß Gesundheitsförderungsgesetz (GfG), BGBl. I Nr. 51/1998, sowie
 - 2. die Abstimmung der Maßnahmen und Initiativen gemäß GfG mit bestehenden Aktivitäten im Bereich der Gesundheitsförderung, insbesondere nach dem Bundes-Sportförderungsgesetz 2005 (BSFG), BGBl. I Nr. 143.
@@ -247,6 +248,23 @@ im Zusammenhang mit bestimmten Indikationen oder Behandlungsmethoden Qualitätsr
 (11) Der Geschäftsführer der Gesundheit Österreich GmbH ist verpflichtet, die Zugriffsberechtigung für die einzelnen Benutzer der Gesundheit Österreich GmbH individuell zuzuweisen. Die Zugriffsberechtigten sind über die Bestimmungen gemäß § 15 Datenschutzgesetz 2000 und das Datensicherheitskonzept zu belehren. Diesen Zugriffsberechtigten ist ihre Zugriffsberechtigung zu entziehen, wenn sie diese zur weiteren Erfüllung der ihnen übertragenen Aufgaben nicht mehr benötigen oder sie die Daten nicht entsprechend ihrer Zweckbestimmung verwenden.
 (12) Der Geschäftsführer der Gesundheit Österreich GmbH hat durch organisatorische und technische Vorkehrungen sicherzustellen, dass der Zutritt zu Räumen, in denen sich der Datenbankserver befindet, grundsätzlich nur Zugriffsberechtigten der Gesundheit Österreich GmbH möglich ist.
 (13) Wird der Datenbankserver aus dem Bereich der Gesundheit Österreich GmbH entfernt, hat der Geschäftsführer der Gesundheit Österreich GmbH sicherzustellen, dass eine unberechtigte Verwendung ausgeschlossen ist.
+
+## § 15b
+<!-- {"label":"§ 15b","id":"NOR40161718","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+
+**Nationale Kontaktstelle für die grenzüberschreitende Gesundheitsversorgung**
+§ 15b. (1) Die Gesundheit Österreich GmbH nimmt die Aufgaben der nationalen Kontaktstelle (§ 4 Abs. 2 Z 7) über das öffentliche Gesundheitsportal wahr.
+(2) Die Kontaktstelle stellt insbesondere Informationen über
+- 1. nationale Gesundheitsdienstleisterinnen/Gesundheitsdienstleister,
+- 2. geltende Qualitätsstandards und Sicherheitsbestimmungen sowie Informationen darüber, welche Gesundheitsdienstleisterinnen/Gesundheitsdienstleister diesen Standards unterliegen sowie Informationen über die Zugänglichkeit von Krankenanstalten für Personen mit Behinderungen,
+- 3. Patientinnen-/Patientenrechte einschließlich der Möglichkeit ihrer Durchsetzung,
+- 4. Rechte und Ansprüche der Versicherten bei Inanspruchnahme grenzüberschreitender Leistungen in anderen Mitgliedstaaten des EWR,
+- 5. die Anforderungen an Verschreibungen, die in einem anderen Mitgliedstaat eingelöst werden sollen, sowie über
+- 6. Kontaktstellen in anderen Mitgliedstaaten
+zur Verfügung. Auf Anfrage werden – soweit öffentlich zugänglich – auch Informationen über die Berechtigung einer konkreten Dienstleisterin/eines konkreten Dienstleisters zur Erbringung von Leistungen sowie Informationen über Tätigkeitsbeschränkungen zur Verfügung gestellt. Die Informationen müssen leicht zugänglich sein und, soweit erforderlich, auf elektronischem Weg und in barrierefreien Formaten zur Verfügung stehen.
+(3) Der Kontaktstelle obliegt die Kooperation mit den Kontaktstellen der anderen Mitgliedstaaten des EWR und mit der Europäischen Kommission.
+(4) Unbeschadet sonstiger Auskunftsverpflichtungen haben das Bundesministerium für Gesundheit, das Bundesministerium für Arbeit, Soziales und Konsumentenschutz, die Sozialversicherungsträger, die gesetzlichen Berufsvertretungen der Gesundheitsdienstleisterinnen/Gesundheitsdienstleister und der In-vitro-Fertilisationsfonds der Kontaktstelle die bei ihnen verfügbaren und für die Aufgabenerfüllung der Kontaktstelle erforderlichen Informationen genereller Art zur Verfügung zu stellen. Ebenso hat die Kontaktstelle jene Daten genereller Art entgegenzunehmen, die ihr aus dem Bereich der Länder (z. B. bezüglich Krankenfürsorge und Patientenanwaltschaften) zur Verfügung gestellt werden.
+(5) Die Durchführung der angeführten Dienste obliegt der Gesellschaft als Trägerin von Privatrechten. Die Gesellschaft übernimmt keine Haftung für die Vollständigkeit oder dauernde Verfügbarkeit der Inhalte.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40080803","since":"2006-08-01"} -->
