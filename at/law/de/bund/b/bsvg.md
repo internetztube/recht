@@ -1406,7 +1406,7 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 6,10 €)
 (9) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten, die im Zusammenhang mit der körpergerechten Anpassung von Heilbehelfen erwachsen, gilt § 85 Abs. 4 und 5 entsprechend.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40071633","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
+<!-- {"label":"§ 88","id":"NOR40161693","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Zuschüsse zu den Kosten der Krankenbehandlung**
 § 88. (1) Nimmt der Anspruchsberechtigte nicht die Vertragspartner, die eigenen Einrichtungen oder Vertragseinrichtungen der Bauernkrankenversicherung zur Erbringung der Leistungen der Krankenbehandlung (ärztliche Hilfe, Heilmittel, Heilbehelfe) in Anspruch, so gebührt ihm ein Kostenzuschuß (§ 80) zu einer anderweitigen Krankenbehandlung in der Höhe des Betrages, der bei Inanspruchnahme der entsprechenden Vertragspartner aufzuwenden gewesen wäre. Um eine bundesweit einheitliche Bemessung von Kostenzuschüssen bei ärztlicher Hilfe und Zahnbehandlung bei Inanspruchnahme freiberuflich tätiger Wahlärzte/Wahlärztinnen, Wahlzahnärzte/Wahlzahnärztinnen bzw. Dentisten/Dentistinnen zu gewährleisten, können in der Satzung Tarife für Einzelleistungen festgesetzt werden. In diesen Fällen beträgt der Kostenzuschuß 80% des jeweiligen Satzungstarifes. Wird die Vergütung für die Tätigkeit des entsprechenden Vertragspartners nicht nach den erbrachten Einzelleistungen bestimmt, hat die Satzung Pauschbeträge für die Kostenzuschüsse festzusetzen.
@@ -1486,6 +1486,15 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 6,10 €)
 (5) Bei der Inanspruchnahme der chirurgischen oder konservierenden Zahnbehandlung durch einen Vertragszahnarzt oder Vertragsdentisten oder in einer Vertrags-Gruppenpraxis oder in einer eigenen Einrichtung (Vertragseinrichtung) des Versicherungsträgers ist die innerhalb des ELSY als Krankenscheinersatz zu verwendende Chipkarte vorzulegen.
 (6) Nimmt der Anspruchsberechtigte nicht die Vertragspartner, die eigenen Einrichtungen oder Vertragseinrichtungen der Bauernkrankenversicherung zur Erbringung der Leistungen der Zahnbehandlung und des Zahnersatzes in Anspruch, gilt § 88 Abs. 1 bis 3 entsprechend.
 (7) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten gilt § 85 Abs. 4 und 5 entsprechend.
+
+## § 95a
+<!-- {"label":"§ 95a","id":"NOR40161694","since":"2014-04-25","amended_by":"BGBl. I Nr. 28/2014"} -->
+
+**Kieferregulierungen für Kinder und Jugendliche**
+§ 95a. (Anm.: Abs. 1 tritt mit 1.7.2015 in Kraft)
+(2) Die Behandlungsbedürftigkeit, die geeignete zahnmedizinische Versorgung und die Qualitätsanforderungen für die Erbringung der Sachleistung nach Abs. 1 sind bundesweit einheitlich in der Satzung nach den Regelungen der Mustersatzung (§ 455 Abs. 2 ASVG) entsprechend dem Stand der zahnmedizinischen Wissenschaft zu regeln.
+(3) Anspruch auf Kostenerstattung oder Kostenzuschuss nach § 80 Abs. 2 viertletzter und drittletzter Satz besteht für Leistungen nach dieser Bestimmung nur dann und solange, als der Gesamtvertrag eine flächendeckende Sachleistungsversorgung nach § 343e ASVG sicherstellt.
+(4) Der Anspruch, die Höhe und die Qualitätsanforderungen für die Zuerkennung eines Kostenersatzes sind für den Fall des Fehlens einer flächendeckenden Sachleistungsversorgung (§ 343e ASVG) bundesweit einheitlich in der Satzung des Versicherungsträgers zu regeln.§ 239 ist nicht anzuwenden.
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR40022070","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
@@ -5673,6 +5682,12 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 - 2. mit 1. August 2013 die §§ 78 Abs. 3, 128, 136 Abs. 10 lit. b, 149o Abs. 3 sublit. bb und 149t in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2013;
 - 3. mit 1. Jänner 2014 § 182 Z 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2013.
 (2) § 149q Abs. 2 tritt mit Ablauf des 31. Juli 2013 außer Kraft.
+
+## § 346
+<!-- {"label":"§ 346","id":"NOR40161695","since":"2014-04-25","amended_by":"BGBl. I Nr. 28/2014"} -->
+
+**Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 28/2014**
+§ 346. Die §§ 80 Abs. 3 lit. h und 95a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2014 treten mit 1. Juli 2015 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
