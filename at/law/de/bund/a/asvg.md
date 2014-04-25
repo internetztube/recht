@@ -879,7 +879,7 @@ Ebenso kann die Trägerkonferenz mit einer Mehrheit von drei Vierteln seiner Mit
 - 4. im Ausmaß des über Abs. 2 hinausgehenden Betrages, wenn es für eine Person für ein Kalenderjahr mehrfach eingehoben wurde.
 
 ## § 31d
-<!-- {"label":"§ 31d","id":"NOR40150935","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
+<!-- {"label":"§ 31d","id":"NOR40161673","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Elektronische Gesundheitsakte (ELGA)**
 § 31d. (1) Der Hauptverband hat sich an der Einführung und Umsetzung der Elektronischen Gesundheitsakte (ELGA) zu beteiligen.
@@ -1918,6 +1918,15 @@ zu überweisen.
 **Verwaltungs- und Verrechnungsaufwand der Pensionsversicherungsträger**
 § 80b. Der Bund leistet in den Geschäftsjahren 1996 und 1997 zur Tragung des Verwaltungs- und Verrechnungsaufwandes der Pensionsversicherungsträger mit Ausnahme der Vergütungen an Sozialversicherungsträger einen Beitrag in der Höhe des Verwaltungs- und Verrechnungsaufwandes des Jahres 1995 mit Ausnahme der Vergütungen an Sozialversicherungsträger. Unterschreitet der tatsächliche Verwaltungs- und Verrechnungsaufwand eines Pensionsversicherungsträgers im betreffenden Geschäftsjahr den für ihn geltenden Betrag, so leistet der Bund den Zuschuß in der Höhe des tatsächlichen Aufwandes.
 
+## § 80c
+<!-- {"label":"§ 80c","id":"NOR40161665","since":"2014-04-25","amended_by":"BGBl. I Nr. 28/2014"} -->
+
+**Beitrag des Bundes zur Finanzierung von Kieferregulierungen**
+§ 80c. (1) Der Bund hat bis zum 31. Jänner eines jeden Jahres, erstmals bis zum 31. Jänner 2016 für Kieferregulierungen 80 Mio. Euro an den beim Hauptverband eingerichteten Zahngesundheitsfonds (§ 447i) zu überweisen.
+(2) Bis zum 31. Juli 2015 hat der Bund 20 Mio. Euro an den beim Hauptverband eingerichteten Zahngesundheitsfonds (§ 447i) zu überweisen. Dieser hat diese Mittel auf die Krankenversicherungsträger angemessen aufzuteilen.
+(3) Die Überweisung der Mittel nach Abs. 1 und 2 erfolgt mit der Maßgabe des Wirksamwerdens des Gesamtvertrages nach § 343e Abs. 1.
+(4) Wird die Sachleistung nach den §§ 153a dieses Bundesgesetzes, 94a GSVG, 95a BSVG und 69a B-KUVG auf Grund von Verträgen nach § 343e Abs. 2 erbracht, so hat der Bund die Mittel für diese Leistungen in der Höhe des voraussichtlich anfallenden Aufwandes, höchstens jedoch in der Höhe nach Abs. 1, an den beim Hauptverband eingerichteten Zahngesundheitsfonds (§ 447i) zu überweisen.
+
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40144711","since":"2012-12-15","amended_by":"BGBl. I Nr. 111/2012"} -->
 
@@ -2695,7 +2704,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (4) Die im Abs. 3 als Ersatz der Kosten für Heilmittel und ärztliche Hilfe für den Kalendertag der Behandlungszeit vorgesehenen Höchstsätze werden für jene Zeit verdoppelt, in welcher der Anspruch des Versicherten auf Krankengeld gemäß § 143 Abs. 1 Z. 3 zur Gänze ruht.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40121011","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 131","id":"NOR40161674","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Erstattung von Kosten der Krankenbehandlung.**
 § 131. (1) Nimmt der Anspruchsberechtigte nicht die Vertragspartner (§ 338) oder die eigenen Einrichtungen (Vertragseinrichtungen) des Versicherungsträgers zur Erbringung der Sachleistungen der Krankenbehandlung (ärztliche Hilfe, Heilmittel, Heilbehelfe) in Anspruch, so gebührt ihm der Ersatz der Kosten dieser Krankenbehandlung im Ausmaß von 80 vH des Betrages, der bei Inanspruchnahme der entsprechenden Vertragspartner des Versicherungsträgers von diesem aufzuwenden gewesen wäre. Wird die Vergütung für die Tätigkeit des entsprechenden Vertragspartners nicht nach den erbrachten Einzelleistungen oder nicht nach Fallpauschalen, wenn diese einer erbrachten Einzelleistung gleichkommen, bestimmt, so hat die Satzung des Versicherungsträgers Pauschbeträge für die Kostenerstattung festzusetzen.
@@ -3046,6 +3055,20 @@ Ausgenommen davon sind Leistungen im Rahmen der Mutter-Kind-Pass-Untersuchungen,
 (4) Bei der Inanspruchnahme der chirurgischen oder konservierenden Zahnbehandlung durch einen Vertragszahnarzt oder Vertragsdentisten oder in einer Vertrags-Gruppenpraxis oder in einer eigenen Einrichtung (Vertragseinrichtung) des Versicherungsträgers ist die innerhalb des ELSY als Krankenscheinersatz zu verwendende Chipkarte vorzulegen. Für die ecard ist ein Service-Entgelt nach § 31c zu entrichten.
 (4a) Bei Inanspruchnahme chirurgischer oder konservierender Zahnbehandlung hat der (die) Versicherte einen Kostenbeitrag nach Maßgabe der Verordnung nach § 31 Abs. 5a zu leisten.
 (5) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten gilt § 135 Abs. 4 und 5 entsprechend.
+
+## § 153a
+<!-- {"label":"§ 153a","id":"NOR40161666","since":"2014-04-25","amended_by":"BGBl. I Nr. 28/2014"} -->
+
+**Kieferregulierungen für Kinder und Jugendliche**
+§ 153a. (Anm.: Abs. 1 tritt mit 1.7.2015 in Kraft)
+(2) Die Behandlungsbedürftigkeit, die geeignete zahnmedizinische Versorgung und die Qualitätsanforderungen für die Erbringung der Sachleistung nach Abs. 1 sind bundesweit einheitlich in der Satzung des Krankenversicherungsträgers nach den Regelungen der Mustersatzung (§ 455 Abs. 2) entsprechend dem Stand der zahnmedizinischen Wissenschaft zu regeln.
+(3) Der Hauptverband hat für die Leistungserbringung nach Abs. 1 ein Qualitätssicherungssystem vorzusehen. Die Krankenversicherungsträger haben die Erfüllung der Qualitätsanforderungen, insbesondere die Struktur- und die Ergebnisqualität (Behandlungserfolg) zu überprüfen und darüber dem Hauptverband zu berichten.
+(4) Anspruch auf Kostenerstattung nach § 131 besteht für Leistungen nach dieser Bestimmung unter der Voraussetzung, dass
+- 1. die für Kieferregulierungen zu erbringenden Zahlungen (Honorare) einschließlich deren Veränderungen vom jeweiligen Anbieter auf Dauer im Internet veröffentlicht werden, und
+- 2. ein Gesamtvertrag über Richttarife nach § 343c besteht,
+wenn und solange als der Gesamtvertrag nach § 343e Abs. 1 eine flächendeckende Sachleistungsversorgung sicherstellt oder die Sachleistungsversorgung nach § 343e Abs. 3 gegeben ist.
+(5) Das Nicht-Zustande-Kommen und der Wegfall eines Gesamtvertrages nach § 343e ist vom Hauptverband im Internet kundzumachen. Die Kostenerstattung für Behandlungen nach Abs. 1, die zum Zeitpunkt der Kundmachung des Hauptverbandes bereits begonnen wurden, bleibt unberührt. Fällt ein Gesamtvertrag nach § 343e weg, so ist § 131a nicht anzuwenden.
+(6) Der Anspruch, die Höhe und die Qualitätsanforderungen für die Zuerkennung eines Kostenzuschusses sind für den Fall des Fehlens einer regional ausgewogenen flächendeckenden Sachleistungsversorgung (§ 343e) bundesweit einheitlich in der Satzung des Krankenversicherungsträgers nach den Regelungen der Mustersatzung (§ 455 Abs. 2) zu regeln. § 131b ist nicht anzuwenden.
 
 ## § 154
 <!-- {"label":"§ 154","id":"NOR40021964","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
@@ -5536,7 +5559,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (5) Ist für eine Gruppenpraxis kein Gruppenpraxis-Gesamtvertrag anwendbar, so können zur Sicherstellung oder Verbesserung des Sachleistungsangebotes vom Hauptverband unter Bedachtnahme auf die Regionalen Strukturpläne Gesundheit (RSG) für die Träger der Krankenversicherung Sonder-Einzelverträge mit Gruppenpraxen nach einheitlichen Grundsätzen abgeschlossen werden. Ein solcher Sonder-Einzelvertrag bedarf der Zustimmung des Krankenversicherungsträgers, für den er abgeschlossen wird, und der zuständigen Ärztekammer. Der Sonder-Einzelvertrag hat insbesondere die Öffnungszeiten unter Berücksichtigung von Tagesrand- und Nachtzeiten, Sams-, Sonn- und Feiertagen sowie erforderlichenfalls Bereitschaftszeiten sowie das Leistungsspektrum festzulegen.
 
 ## § 343
-<!-- {"label":"§ 343","id":"NOR40153355","since":"2014-01-01","amended_by":"BGBl. I Nr. 130/2013"} -->
+<!-- {"label":"§ 343","id":"NOR40161675","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Aufnahme der Ärzte in den Vertrag und Auflösung des Vertragsverhältnisses.**
 § 343. (1) Die Auswahl der Vertragsärztinnen/Vertragsärzte und der Vertrags-Gruppenpraxen und der Abschluss der Einzelverträge zwischen dem zuständigen Träger der Krankenversicherung und dem Arzt/der Ärztin oder der Gruppenpraxis erfolgt nach den Bestimmungen des Gesamtvertrages und im Einvernehmen mit der zuständigen Ärztekammer. Diese Einzelverträge sind sodann für alle Gebiets- und Betriebskrankenkassen sowie für die Sozialversicherungsanstalt der Bauern wirksam. Die Einzelvertragsparteien können abweichend von § 341 Abs. 3 mit Zustimmung der zuständigen Ärztekammer ergänzende oder abweichende Regelungen hinsichtlich Art, Umfang und Honorierung der vertragsärztlichen Tätigkeit insbesondere im Zusammenhang mit der Festlegung der Öffnungszeiten, für Spitalsambulanzen entlastende Leistungen, oder für dislozierte Standorte treffen. Wurden in einem Zulassungsverfahren nach § 52c ÄrzteG 1998 oder § 26b Abs. 1 ZÄG Auflagen erteilt, so sind diese Inhalt des jeweiligen Einzelvertrages. Einzelverträge, die nicht im Rahmen der jeweils nach § 342 Abs. 1 Z 1 vereinbarten Zahl und örtlichen Verteilung abgeschlossen werden, bedürfen zu ihrer Wirksamkeit der Zustimmung des Hauptverbandes und der zuständigen Ärztekammer, bei Nichteinigung der Zustimmung des Hauptverbandes und der Österreichischen Ärztekammer. Mit approbierten Ärztinnen/Ärzten (§ 44 Abs. 1 ÄrzteG 1998) kann kein Einzelvertrag abgeschlossen werden, es sei denn, der Arzt/die Ärztin hat gemäß Artikel 36 Abs. 2 der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen das Recht erworben, den ärztlichen Beruf als Arzt/Ärztin für Allgemeinmedizin im Rahmen eines Sozialversicherungssystems auszuüben.
@@ -5596,6 +5619,21 @@ In den Fällen der Z 4 bis 7 kann eine Vertrags-Gruppenpraxis das Erlöschen des
 (2) Die Bestimmungen des 3. Unterabschnittes des Abschnittes II des Sechsten Teiles sind mit der Maßgabe anzuwenden, dass
 - 1. in den Verfahren nach den §§ 344 Abs. 2 und 345 zwei Beisitzer/Beisitzerinnen durch die zuständige Landeszahnärztekammer bestellt werden,
 - 2. die Kanzleigeschäfte der in den §§ 344 und 345 vorgesehenen Kommissionen kalenderjährlich abwechselnd von den Landeszahnärztekammern und den Gebietskrankenkassen jener Länder zu führen sind, in denen die betreffende Kommission eingerichtet ist oder im Einzelfall einzurichten ist.
+
+## § 343e
+<!-- {"label":"§ 343e","id":"NOR40161668","since":"2014-04-25","amended_by":"BGBl. I Nr. 28/2014"} -->
+
+**Vertragliche Regelung für die Durchführung von Kieferregulierungen für Kinder und Jugendliche**
+§ 343e. (1) Zwischen dem Hauptverband und der Österreichischen Zahnärztekammer ist ein Gesamtvertrag abzuschließen, der die Erbringung der Leistung nach § 153a regelt. Dieser Gesamtvertrag wird nur dann wirksam, wenn eine in ihm unter Bedachtnahme auf eine regional ausgewogene Versorgung festzusetzende Anzahl von Zahnärzten/Zahnärztinnen Einzelverträge nach diesem Gesamtvertrag abgeschlossen hat und damit eine flächendeckende Sachleistungsversorgung nach § 153a gewährleistet werden kann.
+(2) Kommt bis zum 31. Dezember 2014 ein Gesamtvertrag nach Abs. 1 mit Wirksamkeitsbeginn 1. Juli 2015 nicht zustande oder tritt danach ein vertragsloser Zustand ein, so haben – unter Zugrundelegung eines vom Hauptverband zu erstellenden Versorgungsplanes – die Krankenversicherungsträger die Leistung nach § 153a, durch Sonder-Einzelverträge gleichen Leistungsinhalts mit Leistungsanbietern, insbesondere Zahnärzten/Zahnärztinnen, Gruppenpraxen und selbständigen Ambulatorien sowie in eigenen Einrichtungen der Krankenversicherungsträger zu erbringen. Auf Grund von bestehenden Sonder-Einzelverträgen besteht kein Anspruch auf Kostenerstattung nach § 131 und § 60 B-KUVG.
+(3) Abweichend von Abs. 1 kann der Gesamtvertrag auch dann wirksam abgeschlossen werden, wenn durch Einzelverträge auf Grund dieses Gesamtvertrages maßgeblich mehr als zwei Drittel des Leistungsbedarfes der Kinder und Jugendlichen nach § 153a sicherstellt und eine regional ausgewogene Versorgung gegeben ist. In diesem Fall haben die Krankenversicherungsträger im Sinn einer flächendeckenden Sachleistungsversorgung die Leistung nach § 153a ergänzend durch Sonder-Einzelverträge gleichen Leistungsinhalts mit Leistungsanbietern, insbesondere Zahnärzten/Zahnärztinnen, Gruppenpraxen und selbständigen Ambulatorien sowie in eigenen Einrichtungen der Krankenversicherungsträger im Sinn des Versorgungsplanes nach Abs. 2 zu erbringen.
+(4) Ist die flächendeckende ausgewogene Sachleistungsversorgung nach Abs. 1 oder 3 insbesondere auf Grund der Auflösung von Vertragsverhältnissen nicht mehr gegeben, so gilt der Gesamtvertrag als gekündigt. Dies ist dann anzunehmen, wenn die Sachleistungsversorgung durch Einzelverträge auf Grund des Gesamtvertrages weniger als zwei Drittel des Leistungsbedarfes der Kinder und Jugendlichen abdeckt. Der Hauptverband hat diese Tatsache im Internet kundzumachen. § 348 ist mit der Maßgabe anzuwenden, dass Umfang, Höhe und Ausmaß des Leistungsbedarfes nicht Gegenstand des Verfahrens ist, keine Vertragsänderung festgesetzt werden kann und die Antragstellung innerhalb von vier Wochen nach der Kundmachung durch den Hauptverband zu erfolgen hat.
+
+## § 343f
+<!-- {"label":"§ 343f","id":"NOR40161669","since":"2014-04-25","amended_by":"BGBl. I Nr. 28/2014"} -->
+
+**Preistransparenz**
+§ 343f. Die Anbieter/Anbieterinnen von Kieferregulierungen sollen die Preise für die von ihnen angebotenen Leistungen der Kieferregulierung nach § 153a, 94a GSVG, 95a BSVG und 69a B-KUVG jährlich dem Hauptverband oder der Österreichischen Zahnärztekammer bekanntgeben. Die Österreichische Zahnärztekammer hat die bei ihr eingelangten Meldungen dem Hauptverband zur Verfügung zu stellen. Der Hauptverband hat alle ihm diesbezüglich gemeldeten Angaben im Internet zu veröffentlichen.
 
 ## § 344
 <!-- {"label":"§ 344","id":"NOR40153357","since":"2014-01-01","amended_by":"BGBl. I Nr. 130/2013"} -->
@@ -6086,7 +6124,7 @@ Eine weitere Ausfertigung der Meldung einer Berufskrankheit hat der Träger der 
 (4) Zur Klärung der Frage, ob berufliche Maßnahmen der Rehabilitation nach § 303 Abs. 4 zumutbar sind, hat der Träger der Pensionsversicherung unter persönlicher Mitwirkung der antragstellenden Person eine berufskundliche Beurteilung durchzuführen und sie zu den Feststellungen anzuhören, soweit sich diese Frage nicht bereits auf Grund der ärztlichen Untersuchung nach Abs. 1 beantworten lässt. Können wegen mangelnder Mitwirkung der antragstellenden Person die Feststellungen nach § 367 Abs. 4 Z 3 nicht getroffen werden, so gilt der Antrag auf eine Pension aus den Versicherungsfällen der geminderten Arbeitsfähigkeit als Antrag auf Feststellung der Invalidität nach § 255a (§ 280a) oder der Berufsunfähigkeit nach § 273a.
 
 ## § 367
-<!-- {"label":"§ 367","id":"NOR40167900","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
+<!-- {"label":"§ 367","id":"NOR40167644","since":"2014-04-25","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Bescheide der Versicherungsträger in Leistungssachen.**
 § 367. (1) Über den Antrag auf Zuerkennung einer Leistung aus der Krankenversicherung oder auf Gewährung von Unfallheilbehandlung, von Familien-, Tag-, Versehrten- und Übergangsgeld oder von Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln aus der Unfallversicherung, ferner bei amtswegiger Feststellung der angeführten Leistungen der Unfallversicherung sowie über den Antrag auf Gewährung von Übergangsgeld oder medizinische Maßnahmen der Rehabilitation aus der Pensionsversicherung ist ein Bescheid zu erlassen, wenn
@@ -6929,6 +6967,18 @@ Diese Vorweganteile sind jeweils zur Hälfte von den Mitteln nach Abs. 3 Z 3 und
 - 3. die Auswirkungen auf Leistungen, die nicht im Untersuchungsprogramm enthalten sind,
 - 4. eine gezielte Evaluierung der Vorsorge(Gesunden)untersuchungen nach spezifischen Risikogruppen,
 - 5. die Maßnahmen für zielgerichtete, wirkungsorientierte Gesundheitsförderung und Prävention, die in Koordination durch den Hauptverband (teil-)finanziert wurden.
+
+## § 447i
+<!-- {"label":"§ 447i","id":"NOR40161670","since":"2014-04-25","amended_by":"BGBl. I Nr. 28/2014"} -->
+
+**Zahngesundheitsfonds**
+§ 447i. (1) Beim Hauptverband ist ein Fonds für Zahngesundheit zu errichten. Das Vermögen dieses Fonds ist getrennt vom sonstigen Vermögen des Hauptverbandes zu verwalten. Für jedes Jahr ist ein Rechnungsabschluss zu erstellen, der jedenfalls aus einer Erfolgsrechnung und einer Schlussbilanz zum Ende des Jahres bestehen muss. Weiters ist zum Abschluss eines jeden Jahres ein Geschäftsbericht zu verfassen und mit dem Rechnungsabschluss dem Bundesministerium für Gesundheit vorzulegen.
+(2) Die Mittel des Fonds werden aufgebracht durch:
+- 1. Mittel des Bundes nach § 80c und
+- 2. sonstige Einnahmen.
+(3) Die Mittel des Fonds im Ausmaß von 80 Mio. Euro jährlich sind für Kieferregulierungen für Kinder und Jugendliche nach Maßgabe der §§ 153a dieses Bundesgesetzes, 94a GSVG, 95a BSVG und 69a B-KUVG zu verwenden. Verbleibende Mittel sind für weitere Leistungen im Zahngesundheitsbereich zu verwenden.
+(4) Der Hauptverband hat die Mittel nach Abs. 2 unter Bedachtnahme auf die Aufwendungen für Kieferregulierungen nach den §§ 153a dieses Bundesgesetzes, 94a GSVG, 95a BSVG sowie 69a BKUVG angemessen aufzuteilen. Tritt der Falle des § 80c Abs. 4 ein, so ist nach Vorliegen der endgültigen Ergebnisse der tatsächlich angefallene Aufwand heranzuziehen.
+(5) Die Überweisung der an die Krankenversicherungsträger nach diesem Bundesgesetz, die Sozialversicherungsanstalt der gewerblichen Wirtschaft, die Sozialversicherungsanstalt der Bauern und die Versicherungsanstalt öffentlich Bediensteter als Träger der Krankenversicherung erfolgt jedenfalls halbjährlich durch Beschluss der Trägerkonferenz.
 
 ## § 448
 <!-- {"label":"§ 448","id":"NOR40114532","since":"2010-03-01","amended_by":"BGBl. I Nr. 147/2009"} -->
@@ -8363,7 +8413,7 @@ nach den §§ 21 bis 24 der Bundesabgabenordnung für Abgaben zu beurteilen sind
 § 544. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, wenn nicht ausdrücklich anderes bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 545
-<!-- {"label":"§ 545","id":"NOR40167903","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
+<!-- {"label":"§ 545","id":"NOR40167648","since":"2014-04-25","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Vollzug des Bundesgesetzes.**
 § 545. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit darin nichts anderes angeordnet ist, hinsichtlich der Bestimmungen der §§ 370 bis 407 das Bundesministerium für Justiz im Einvernehmen mit dem Bundesministerium für soziale Verwaltung, hinsichtlich aller übrigen Bestimmungen das Bundesministerium für soziale Verwaltung im Einvernehmen mit den beteiligten Bundesministerien betraut.
@@ -10451,7 +10501,7 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 (2) Die Pensionsversicherungsanstalt leistet an die BauarbeiterUrlaubs- und Abfertigungskasse am 1. Juni 2014 einen Betrag von 6,5 Millionen Euro. Die Pensionsversicherungsanstalt leistet am 1. Jänner eines jeden Jahres, erstmals am 1. Jänner 2015, einen Betrag in der Höhe von 13 Millionen Euro, soweit mindestens 1 700 Personen jährlich einen Antrag auf Gewährung von Überbrückungsgeld nach § 13l des BauarbeiterUrlaubs- und Abfertigungsgesetzes oder auf Gewährung einer Überbrückungsabgeltung bei Nichtinanspruchnahme von Überbrückungsgeld nach § 13m des BauarbeiterUrlaubs- und Abfertigungsgesetzes stellen. Werden weniger Anträge gestellt, so gebührt der aliquote Teil dieses Betrages. Der Betrag ab dem Jahr 2015 ist in den Monaten Jänner, Juni, September und Oktober als Vorauszahlung jeweils in der Höhe eines Viertels des Gesamtbetrages zu leisten. Die Differenz zwischen der Vorauszahlung und der Abrechnung auf der Grundlage der tatsächlich erfolgten Anträge ist mit der jeweils nächstfolgenden Vorauszahlung gegenzurechnen.
 
 ## § 680
-<!-- {"label":"§ 680","id":"NOR40154342","since":"2013-07-31","amended_by":"BGBl. I Nr. 139/2013"} -->
+<!-- {"label":"§ 680","id":"NOR40161672","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Schlussbestimmung zu Art. 1 des Bundesgesetzes BGBl. I Nr. 139/2013**
 § 680. (1) Es treten in Kraft:
@@ -10460,6 +10510,12 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 - 3. mit 1. Jänner 2014 die §§ 49 Abs. 7 Z 2, 66, 139 Abs. 6, 307h samt Überschrift und 414 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2013;
 - 4. mit 1. Jänner 2015 die §§ 67a Abs. 4 Z 2, Abs. 5a, Abs. 6 Z 1, Abs. 6a und Abs. 8a, 67c Abs. 1 und 2, 67e samt Überschrift und 112a in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2013.
 (2) § 217 Abs. 2 tritt mit Ablauf des 31. Juli 2013 außer Kraft.
+
+## § 682
+<!-- {"label":"§ 682","id":"NOR40161671","since":"2014-04-25","amended_by":"BGBl. I Nr. 28/2014"} -->
+
+**Schlussbestimmung zu Art. 1 des Bundesgesetzes BGBl. I Nr. 28/2014**
+§ 682. Die §§ 153a Abs. 1 und 343c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2014 treten mit 1. Juli 2015 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
