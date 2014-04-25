@@ -2853,6 +2853,12 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 - 2. mit 1. Jänner 2014 § 129 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2013.
 (2) § 114 Abs. 2 tritt mit Ablauf des 31. Juli 2013 außer Kraft.
 
+## § 238
+<!-- {"label":"§ 238","id":"NOR40167916","since":"2014-04-25","amended_by":"BGBl. I Nr. 2/2015"} -->
+
+**Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 28/2014**
+§ 238. § 69a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2014 tritt mit 1. Juli 2015 in Kraft.
+
 ## § 239
 <!-- {"label":"§ 239","id":"NOR40161896","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
