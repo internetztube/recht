@@ -22,11 +22,11 @@ language_status: "official"
 - 2. durch die Änderung der örtlichen Lage der durchgehenden Gleise (Streckengleise) in den maßgebenden Immissionspunkten eine Erhöhung des Beurteilungspegels um mehr als zwei dB (Dezibel) eintritt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12154059","since":"1993-06-26"} -->
+<!-- {"label":"§ 2","id":"NOR40158479","since":"2014-05-01","amended_by":"BGBl. II Nr. 362/2013"} -->
 
 **Allgemeine Festlegungen**
-§ 2. (1) Hinsichtlich der schalltechnischen Begriffe, Größen und Meßverfahren gelten die Bestimmungen der ÖNORMEN S 5002 (Ausgabe 1973), S 5003, Teile 1 und 2 (Ausgabe 1974), S 5004 (Ausgabe 1985) und S 5005 (Ausgabe 1992).
-(2) Die Schallimmissionen sind gemäß ÖAL-Richtlinie Nr. 30 (Ausgabe 1990), herausgegeben vom Österreichischen Arbeitsring für Lärmbekämpfung, zu berechnen.
+§ 2. (1) Hinsichtlich der schalltechnischen Begriffe, Größen und Meßverfahren gelten die Bestimmungen der ÖNORMEN S 5002 (Ausgabe 1973), S 5003, Teile 1 und 2 (Ausgabe 1974).
+(Anm.: Abs. 2 aufgehoben durch VfGH, BGBl. II Nr. 362/2013)
 (3) Sämtliche Schallpegel sind unter Anwendung der Bewertungsfunktion A gemäß Verordnung des Bundesamtes für Eich- und Vermessungswesen vom 29. Juni 1979, veröffentlicht im Amtsblatt für das Eichwesen Nr. 6/79, zu bewerten.
 (4) Der für die Beurteilung des Schienenverkehrslärms maßgebliche Beurteilungspegel Lr ist der um fünf dB verminderte A-bewertete energieäquivalente Dauerschallpegel LA,eq.
 (5) Bei Gebäuden befindet sich der maßgebende Immissionspunkt 0,50 m außerhalb und in der Mitte des betrachteten Fensters. Bei Freiflächen (Erholungs-, Park- und Gartenanlagen), die vor Lärm zu schützen sind, ist der Immissionspunkt 1,50 m über Boden an der maßgebenden Stelle anzunehmen.
