@@ -169,6 +169,8 @@ für die Dauer von zwei Jahren zu bestellen. Die Wiederbestellung ist möglich. 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40201954","since":"2014-05-01"} -->
 
+**Abschnitt V**
+**Schlussbestimmungen**
 **Beobachtungszeitraum und Auszahlung**
 § 14. (1) Die in diesem Bundesgesetz vorgesehenen Zuwendungen werden für jenes Kalenderjahr gewährt, für das der Förderungswerber die für die Zuerkennung notwendigen Unterlagen und Nachweise beigebracht hat.
 (2) Die Auszahlung sämtlicher Förderungen erfolgt in zwei gleich hohen Teilbeträgen. Der zweite Teilbetrag ist spätestens im November des jeweiligen Jahres zur Auszahlung zu bringen. Für den Fall, dass eine Tages- oder Wochenzeitung zum Zeitpunkt der Auszahlung eines Teilbetrages nicht mehr verlegt wird, ist von einer Auszahlung abzusehen. Der einbehaltene Betrag kann nicht für eine andere Förderung nach diesem Bundesgesetz verwendet werden. Diese Bestimmung gilt sinngemäß auch für alle anderen Förderungswerber.
