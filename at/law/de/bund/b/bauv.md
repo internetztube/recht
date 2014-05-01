@@ -97,11 +97,11 @@ in jedem Fall gesondert gemeldet werden, sofern die Arbeiten voraussichtlich lä
 (7) Die unmittelbare Umgebung und die Grenze der Baustelle sind klar sichtbar und als solche erkennbar zu kennzeichnen und zu gestalten. Soweit durch das Betreten von Baustellen durch Unbefugte Gefahren für Leben und Gesundheit von Arbeitnehmern herbeigeführt werden können, sind Unbefugte durch geeignete Maßnahmen, wie Absperrungen oder Verweisen, von der Baustelle fernzuhalten und ist das Betreten der Baustelle durch Unbefugte durch Anschlag zu verbieten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40086298","since":"2007-02-01","amended_by":"BGBl. II Nr. 13/2007"} -->
+<!-- {"label":"§ 5","id":"NOR40161933","since":"2014-05-01","amended_by":"BGBl. II Nr. 77/2014"} -->
 
 **Eignung der Arbeitnehmer**
 § 5. (1) Arbeitnehmer, von denen dem Arbeitgeber bekannt ist, daß sie an körperlichen Schwächen oder Gebrechen in einem Maße leiden, daß sie dadurch bei bestimmten Arbeiten einer besonderen Gefahr ausgesetzt wären oder andere gefährden könnten, dürfen mit Arbeiten dieser Art nicht beschäftigt werden.
-(2) Arbeitnehmer, die aus gesundheitlichen Gründen persönliche Schutzausrüstungen nicht verwenden können, dürfen mit Arbeiten, die das Tragen der Schutzausrüstungen erfordern, nicht betraut werden.
+(Anm.: Abs. 2 aufgehoben durch BGBl. II Nr. 77/2014)
 (3) Arbeitnehmer, die sich offenbar in einem durch Alkohol, Arzneimittel oder Suchtgift beeinträchtigten Zustand befinden, in dem sie sich selbst oder andere auf der Baustelle Beschäftigte gefährden könnten, dürfen auf der Baustelle nicht beschäftigt werden.
 (4) Mit der selbständigen Ausführung von Arbeiten, die mit besonderen Gefahren verbunden sind, dürfen nur Arbeitnehmer beschäftigt werden, die mit diesen Arbeiten vertraut, körperlich und fachlich geeignet sowie besonders unterwiesen worden sind. Sofern solche Arbeiten von einem Arbeitnehmer allein ausgeführt werden, muß eine wirksame Überwachung dieses Arbeitnehmers sichergestellt sein, wie durch Beaufsichtigen des Arbeitnehmers, Personenüberwachungsanlagen oder sonstige geeignete Maßnahmen. Dies gilt insbesondere für:
 - 1. das Einbringen von Künettenverbauen (§ 51),
@@ -119,10 +119,10 @@ in jedem Fall gesondert gemeldet werden, sofern die Arbeiten voraussichtlich lä
 (6) Zu Arbeiten mit schweren Baumaschinen, wie Baggern, Planierraupen oder Radladern, dürfen nur Arbeitnehmer herangezogen werden, die
 - 1. die erforderliche körperliche und geistige Eignung und Berufserfahrung besitzen und
 - 2. die vom Standpunkt des Arbeitnehmerschutzes notwendigen fachlichen Kenntnisse für die sichere Durchführung dieser Arbeiten besitzen.
-(7) (Anm.: aufgehoben durch BGBl. II Nr. 313/2002)
+(Anm.: Abs. 7 aufgehoben durch BGBl. II Nr. 313/2002)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40125742","since":"2011-02-01","amended_by":"BGBl. II Nr. 3/2011"} -->
+<!-- {"label":"§ 6","id":"NOR40161934","since":"2014-05-01","amended_by":"BGBl. II Nr. 77/2014"} -->
 
 **Arbeitsplätze und Verkehrswege**
 § 6. (1) Arbeitsplätze und die Zugänge zu diesen sowie sonstige Verkehrswege im Bereich der Baustelle sind ordnungsgemäß anzulegen und in einem solchen Zustand zu erhalten. Arbeitsplätze und Verkehrswege sind von Hindernissen und Abfällen freizuhalten. Sie müssen gegen herabfallende Gegenstände geschützt sein. Lagerungen sind nur soweit zulässig, als dadurch der für die Ausführung der Arbeiten unter Bedachtnahme auf die Grundsätze der Ergonomie erforderliche Raum und die für den Verkehr erforderliche Breite der Verkehrswege nicht beeinträchtigt werden.
@@ -134,16 +134,16 @@ in jedem Fall gesondert gemeldet werden, sofern die Arbeiten voraussichtlich lä
 (7) Zum Erreichen von schwer zugänglichen Arbeitsplätzen und zur Durchführung von Arbeiten an diesen Plätzen müssen geeignete Einrichtungen verwendet werden, wie Arbeitskörbe, Hubarbeitsbühnen, mechanische Leitern oder Anlegeleitern. Zugangs- und Positionierungsverfahren unter Zuhilfenahme von Seilen dürfen nur angewendet werden, wenn die Ermittlung und Beurteilung der Gefahren ergeben hat, dass die Arbeit sicher durchgeführt werden kann und die Verwendung anderer Einrichtungen im Sinne des ersten Satzes nicht gerechtfertigt ist. Unter Berücksichtigung der Ergebnisse der Ermittlung und Beurteilung der Gefahren und insbesondere nach Maßgabe der Dauer der Arbeiten und der ergonomischen Beanspruchungen ist ein Arbeitssitz mit angemessenem Zubehör zur Verfügung zu stellen.
 (8) Bei Zugangs- und Positionierungsverfahren unter Zuhilfenahme von Seilen müssen folgende Bedingungen erfüllt sein:
 - 1. Das System muss mindestens zwei getrennt voneinander befestigte Seile umfassen, wobei eines als Zugangs-, Absenk- und Haltemittel (Arbeitsseil) und das andere als Sicherungsmittel (Sicherungsseil) dient. Wenn die Ermittlung und Beurteilung der Gefahren ergibt, dass die Verwendung eines zweiten Seils wegen außergewöhnlicher Umstände eine größere Gefährdung bei den Arbeiten bewirken würde, ist abweichend davon die Verwendung eines einzigen Seils zulässig, sofern geeignete Maßnahmen zur Gewährleistung der Sicherheit der Arbeitnehmer getroffen worden sind.
-- 2. Zur Sicherung der Arbeitnehmer müssen geeignete Sicherheitsgeschirre verwendet werden. Diese Sicherheitsgeschirre müssen mit dem Sicherungsseil, oder auf Grund der gemäß Z 1, 2. Satz getroffenen Maßnahmen mit einer anderen Einrichtung, die einen Absturz verhindert, wie einem Höhensicherungsgerät, verbunden sein.
+- 2. Zur Sicherung der Arbeitnehmer muss geeignete persönliche Schutzausrüstung gegen Absturz, Ertrinken oder Versinken verwendet werden. Die persönliche Schutzausrüstung muss mit dem Sicherungsseil, oder auf Grund der gemäß Z 1, 2. Satz getroffenen Maßnahmen mit einer anderen Einrichtung, die einen Absturz verhindert, wie einem Höhensicherungsgerät, verbunden sein.
 - 3. Das Arbeitsseil muss mit sicheren Mitteln für das Aufseilen und Abseilen ausgerüstet sein; es muss ein selbstsicherndes System umfassen, das in den Fällen, in denen der Anwender die Kontrolle über seine Bewegungen verliert, einen Absturz verhindert. Das Sicherungsseil ist mit einer bewegungssynchron mitlaufenden beweglichen Absturzsicherung auszurüsten. Wenn die Ermittlung und Beurteilung der Gefahren dies rechtfertigt, ist es zulässig, die mit dem Sicherungsseil verbundene bewegliche Absturzsicherung nicht bewegungssynchron auszuführen.
 - 4. Arbeitssitze, die dazu bestimmt sind, auch entlang von Wänden bewegt zu werden, müssen so gestaltet sein, dass ein gefahrloses Bewegen möglich ist und Quetschstellen für die Beine vermieden werden.
-- 5. Werkzeug und anderes Zubehör, das von den Arbeitnehmern benutzt werden soll, sind am Sicherheitsgeschirr oder am Sitz oder unter Rückgriff auf andere angemessene Mittel zu befestigen.
+- 5. Werkzeug und anderes Zubehör, das von den Arbeitnehmern benutzt werden soll, sind an der persönlichen Schutzausrüstung gegen Absturz, Ertrinken oder Versinken oder am Sitz oder unter Rückgriff auf andere angemessene Mittel zu befestigen.
 - 6. Durch sorgfältige Planung und Überwachung der Arbeiten ist sicher zu stellen, dass Arbeitnehmern bei Bedarf unmittelbar Hilfe geleistet werden kann.
 - 7. Die betreffenden Arbeitnehmer sind in den vorgesehenen Arbeitsverfahren, insbesondere in Bezug auf die Rettungsverfahren, besonders zu unterweisen.
 (9) Arbeitsplätze an erhöhten oder tiefer liegenden Standorten müssen standsicher und stabil sein. Zu berücksichtigen sind dabei die Zahl der dort beschäftigten Arbeitnehmer/innen, die höchstmögliche Belastung und Verteilung der Lasten sowie etwaige äußere Einwirkungen. Wenn die tragenden und die sonstigen Teile dieser Arbeitsplätze selbst nicht standsicher sind, ist ihre Standsicherheit durch geeignete und sichere Befestigungsvorrichtungen zu gewährleisten, um jede zufällige bzw. ungewollte Ortsveränderung des gesamten bzw. eines Teils des Arbeitsplatzes zu verhindern.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40125743","since":"2011-02-01","amended_by":"BGBl. II Nr. 3/2011"} -->
+<!-- {"label":"§ 7","id":"NOR40161935","since":"2014-05-01","amended_by":"BGBl. II Nr. 77/2014"} -->
 
 **Absturzgefahr**
 § 7. (1) Bei Absturzgefahr sind Absturzsicherungen (§ 8), Abgrenzungen (§ 9) oder Schutzeinrichtungen (§ 10) anzubringen.
@@ -153,11 +153,13 @@ in jedem Fall gesondert gemeldet werden, sofern die Arbeiten voraussichtlich lä
 - 3. an Wandöffnungen, an Stiegenläufen und -podesten sowie an Standflächen zur Bedienung oder Wartung von stationären Maschinen bei mehr als 1,00 m Absturzhöhe,
 - 4. an sonstigen Arbeitsplätzen, Standplätzen und Verkehrswegen bei mehr als 2,00 m Absturzhöhe.
 (3) Müssen zur Durchführung von Arbeiten Absturzsicherungen (§ 8), Abgrenzungen (§ 9) oder Schutzeinrichtungen (§ 10) entfernt werden, sind geeignete andere Schutzmaßnahmen zu treffen, wie die Verwendung von persönlichen Schutzausrüstungen. Nach Beendigung oder Unterbrechung solcher Arbeiten ist unverzüglich dafür zu sorgen, daß diese Absturzsicherungen, Abgrenzungen und Schutzeinrichtungen wieder angebracht oder andere gleichwertige Schutzmaßnahmen getroffen werden.
-(4) Die Anbringung von Absturzsicherungen (§ 8) oder Schutzeinrichtungen (§ 10) kann entfallen, wenn der hiefür erforderliche Aufwand unverhältnismäßig hoch gegenüber dem Aufwand für die durchzuführende Arbeit ist. In diesen Fällen müssen die Arbeitnehmer entsprechend § 30 sicher angeseilt sein.
+(4) Die Anbringung von Absturzsicherungen (§ 8) oder Schutzeinrichtungen (§ 10) kann entfallen, wenn
+- 1. der hiefür erforderliche Aufwand unverhältnismäßig hoch gegenüber dem Aufwand für die durchzuführenden Arbeiten ist und
+- 2. die Arbeitnehmer mittels geeigneter persönlicher Schutzausrüstung gegen Absturz gesichert sind.
 (5) Werden Stockwerksdecken hergestellt oder werden von Stockwerksdecken aus die Wände errichtet, können
 - 1. bei Mauern über die Hand von der Stockwerksdecke aus zur Herstellung von Giebelmauern, Trempelwänden und Mauerwerksbänken bis zu einer Absturzhöhe von 7,00 m,
 - 2. bei sonstigen Arbeiten mit Blick zur Absturzkante bis zu einer Absturzhöhe von 5,00 m
-Absturzsicherungen, Abgrenzungen und Schutzeinrichtungen entfallen, wenn die Arbeiten von unterwiesenen, erfahrenen und körperlich geeigneten Arbeitnehmern durchgeführt werden. In diesem Fall kann auch die Sicherung der Arbeitnehmer durch Anseilen entfallen. Abs. 2 Z 1 bleibt unberührt.
+Absturzsicherungen, Abgrenzungen und Schutzeinrichtungen entfallen, wenn die Arbeiten von unterwiesenen, erfahrenen und körperlich geeigneten Arbeitnehmern durchgeführt werden. In diesem Fall kann auch die Sicherung der Arbeitnehmer durch geeignete persönliche Schutzausrüstung gegen Absturz entfallen. Abs. 2 Z 1 bleibt unberührt.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40125744","since":"2011-02-01","amended_by":"BGBl. II Nr. 3/2011"} -->
@@ -175,15 +177,15 @@ Absturzsicherungen, Abgrenzungen und Schutzeinrichtungen entfallen, wenn die Arb
 (5) Auf auswärtigen Arbeitsstellen gelten abweichend von Abs. 1 Z 2 auch Umwehrungen als ausreichend, die dem § 11 Abs. 3 der Arbeitsstättenverordnung entsprechen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40125745","since":"2011-02-01","amended_by":"BGBl. II Nr. 3/2011"} -->
+<!-- {"label":"§ 9","id":"NOR40161936","since":"2014-05-01","amended_by":"BGBl. II Nr. 77/2014"} -->
 
 **Abgrenzungen**
 § 9. (1) Anstelle von Absturzsicherungen nach § 8 sind stabile Abgrenzungen durch Brustwehren aus Holz, Metallrohr, gespannten Seilen oder Ketten zulässig.
-(2) Eine Abgrenzung ist nur auf Flächen bis 20 Grad Neigung zulässig.
+(2) Eine Abgrenzung ist nur auf Flächen bis 20 ° Neigung zulässig.
 (3) Abgrenzungen sind anzuordnen
 - 1. bei Balkonen oder Loggien an der Zutrittsöffnung zum Balkon oder zur Loggia,
 - 2. in den übrigen Fällen in einem Abstand von ca. 2 m zur Absturzkante.
-(4) Der Bereich zwischen Abgrenzung und Absturzkante darf nur betreten werden, wenn dies aus arbeitstechnischen Gründen erforderlich ist. In diesem Fall müssen die Arbeitnehmer entsprechend § 30 sicher angeseilt sein.
+(4) Der Bereich zwischen Abgrenzung und Absturzkante darf nur betreten werden, wenn dies aus arbeitstechnischen Gründen erforderlich ist. In diesem Fall müssen die Arbeitnehmer durch geeignete persönliche Schutzausrüstung gegen Absturz gesichert sein.
 (5) Für die Abgrenzung gelten die Regelungen des § 8 Abs. 2 und 2a betreffend Brustwehren mit der Maßgabe, daß die Brustwehren in mindestens 1,00 m und höchstens 1,20 m Höhe über den Arbeitsplätzen oder Verkehrswegen anzubringen sind.
 
 ## § 10
@@ -230,7 +232,7 @@ Absturzsicherungen, Abgrenzungen und Schutzeinrichtungen entfallen, wenn die Arb
 (Anm.: Abs. 6 und 7 aufgehoben durch BGBl. II Nr. 164/2000)
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40109039","since":"2010-01-01","amended_by":"BGBl. II Nr. 256/2009"} -->
+<!-- {"label":"§ 17","id":"NOR40161937","since":"2014-05-01","amended_by":"BGBl. II Nr. 77/2014"} -->
 
 **2. ABSCHNITT**
 **Arbeitsvorgänge und Arbeitsverfahren**
@@ -240,6 +242,7 @@ Absturzsicherungen, Abgrenzungen und Schutzeinrichtungen entfallen, wenn die Arb
 (3) Bei der Vorbereitung, Gestaltung und Durchführung von Arbeitsvorgängen und Arbeitsverfahren ist dem Stand der Technik und der Medizin entsprechend auch auf die arbeitshygienischen, arbeitsphysiologischen, arbeitspsychologischen und ergonomischen Erkenntnisse Bedacht zu nehmen.
 (4) Die vom Hersteller (Erzeuger) oder Vertreiber vorgeschriebenen Schutzmaßnahmen sind einzuhalten, dies gilt insbesondere für die Verwendung von Arbeitsstoffen, Betriebseinrichtungen und sonstigen mechanischen Einrichtungen.
 (5) In Bereichen, in denen hinsichtlich der Atemluft erhöhte Gefahr besteht, darf ein/e Arbeitnehmer/in allein nur dann beschäftigt werden, wenn er/sie ständig überwacht wird und alle geeigneten Vorkehrungen getroffen sind, um eine wirksame und sofortige Hilfeleistung zu ermöglichen.
+(6) Die über die Bestimmungen der BauV über persönliche Schutzausrüstungen hinausgehenden Bestimmungen der Verordnung persönliche Schutzausrüstung (PSA-V) sind zusätzlich zu beachten.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40112425","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
@@ -279,121 +282,12 @@ Absturzsicherungen, Abgrenzungen und Schutzeinrichtungen entfallen, wenn die Arb
 (8) Heizeinrichtungen für feste oder flüssige Brennstoffe dürfen, insbesondere in geschlossenen Räumen, ohne Anschluß an eine Abgasanlage nur betrieben werden, wenn eine gefährliche oder in anderer Weise für die Gesundheit nachteilige Konzentration von gesundheitsschädlichen Gasen gemäß Abs. 3 mit Sicherheit ausgeschlossen und ein Volumenanteil des Sauerstoffes in der Atemluft von mindestens 17% gewährleistet ist. Heizeinrichtungen für gasförmige Brennstoffe dürfen ohne Anschluß an eine ins Freie führende Abzugseinrichtung nur betrieben werden, wenn die stündlich verbrauchte Gasmenge weniger als 20 l pro Kubikmeter des Aufstellungsraumes beträgt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12108452","since":"1995-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR40161938","since":"2014-05-01","amended_by":"BGBl. II Nr. 77/2014"} -->
 
 **3. ABSCHNITT**
 **Persönliche Schutzausrüstung**
 **Allgemeines**
-§ 22. (1) Wenn der Schutz der Arbeitnehmer während der Arbeit nicht durch entsprechende technische und organisatorische Maßnahmen, Methoden oder Verfahren erreicht wird, müssen persönliche Schutzausrüstungen kostenlos zur Verfügung gestellt werden. Die zweckentsprechende Verwendung der Schutzausrüstung ist zu überwachen.
-(2) Eine persönliche Schutzausrüstung muß
-- 1. Schutz gegenüber den zu verhütenden Gefahren bieten,
-- 2. für die am Arbeitsplatz gegebenen Bedingungen geeignet sein,
-- 3. den ergonomischen Anforderungen und den gesundheitlichen Erfordernissen des jeweiligen Arbeitnehmers Rechnung tragen und
-- 4. den Arbeitnehmern, erforderlichenfalls nach erfolgter Anpassung mittels Korrekturvorrichtungen, angepaßt sein.
-(3) Machen verschiedene Gefahren den gleichzeitigen Einsatz mehrerer persönlicher Schutzausrüstungen notwendig, müssen diese Ausrüstungen aufeinander abgestimmt und muß ihre Schutzwirkung gegenüber jeder dieser Gefahren gewährleistet sein.
-(4) Als Bedingungen im Sinne des Abs. 2 Z 3 sind insbesondere die Dauer des Einsatzes, das Ausmaß der Gefahren, die Häufigkeit der Exposition gegenüber diesen Gefahren und die spezifischen Merkmale jedes Arbeitsplatzes und jedes einzelnen Arbeitnehmers zu berücksichtigen.
-(5) Die persönliche Schutzausrüstung muß grundsätzlich für den persönlichen Gebrauch bestimmt sein. Erfordern die Umstände, daß eine persönliche Schutzausrüstung von mehreren Personen benutzt wird, so sind entsprechende Maßnahmen zu treffen, damit sich dadurch für die verschiedenen Benutzer keine Gesundheits- und Hygieneprobleme ergeben.
-(6) Für die sachgemäße Aufbewahrung der persönlichen Schutzausrüstungen ist besonders Sorge zu tragen.
-
-## § 23
-<!-- {"label":"§ 23","id":"NOR12108453","since":"1995-01-01"} -->
-
-**Schutz der Augen und des Gesichtes**
-§ 23. (1) Jedem Arbeitnehmer, für den die Möglichkeit einer Gefährdung der Augen oder des Gesichtes besteht, insbesondere durch
-- 1. Staub, Splitter, Späne oder Flüssigkeitsteilchen, wie bei Schleif-, Strahl- und Trennarbeiten, Stemm- und Meißelarbeiten, Arbeiten mit Bolzensetzgeräten, Flüssigkeits- oder Dampfstrahlgeräten,
-- 2. ätzende oder reizende Arbeitsstoffe, wie beim Arbeiten mit Säuren und Laugen, beim Mischen und Aufbringen von Klebern und Beschichtungsstoffen im Spritz- und Sprühverfahren,
-- 3. blendendes Licht oder schädigende Strahlung, wie bei Schweißarbeiten und Arbeiten mit Laser,
-- 4. Flammen- oder Hitzeeinwirkung,
-ist ein geeigneter Augenschutz, wie Schutzbrillen, Schutzschilder, Schutzhauben oder Schutzschirme, zur Verfügung zu stellen.
-(2) Schutzbrillen gegen Laserstrahlen dürfen nicht mehr getragen werden, wenn die angegebene Verwendungsdauer abgelaufen ist.
-(3) Schutzausrüstungen nach Abs. 1 müssen bei Nichtgebrauch vor Beschädigung und Verschmutzung geschützt aufbewahrt werden, erforderlichenfalls sind geeignete Behältnisse beizustellen.
-(4) Arbeitnehmern, die einer Sehhilfe bedürfen, sind solche Schutzbrillen zur Verfügung zu stellen, die ein ungehindertes Tragen der Sehhilfe erlauben.
-
-## § 24
-<!-- {"label":"§ 24","id":"NOR40075291","since":"2006-01-26"} -->
-
-**Schutz des Gehörs**
-§ 24. (1) (Anm.: aufgehoben durch BGBl. II Nr. 22/2006)
-(2) Gehörschutzmittel, wie Gehörschutzstöpsel, Bügelstöpsel, Kapselgehörschützer, Schallschutzhelme und spezielle Gehörschützer, müssen den Bedingungen der Arbeitsumgebung hinsichtlich ihrer Beschaffenheit entsprechen und mit anderen am Kopf getragenen Ausrüstungsgegenständen vereinbar sein.
-(3) Gehörschutzmittel müssen bei Nichtgebrauch vor Beschädigung und Verschmutzung geschützt aufbewahrt werden, erforderlichenfalls sind geeignete Behältnisse beizustellen.
-(4) (Anm.: aufgehoben durch BGBl. II Nr. 22/2006)
-(5) (Anm.: aufgehoben durch BGBl. II Nr. 22/2006)
-
-## § 25
-<!-- {"label":"§ 25","id":"NOR40034936","since":"2002-08-10"} -->
-
-**Schutz der Atmungsorgane**
-§ 25. (1) Jedem Arbeitnehmer, der Einwirkungen von gesundheitsschädigenden Gasen, Dämpfen oder Schwebstoffen in einer gesundheitsgefährdenden Konzentration (§ 21 Abs. 3) ausgesetzt ist, muß ein geeignetes Atemschutzgerät, wie Filter-, Schlauch-, Regenerations- oder Behältergerät, zur Verfügung gestellt werden. Bei zu geringem Sauerstoffgehalt der Luft ist ein von der Umgebungsluft unabhängiges Atemschutzgerät zur Verfügung zu stellen.
-(2) Atemschutzgeräte müssen in ausreichender Zahl vorhanden, leicht erreichbar sowie vor Beschädigung, Verschmutzung und vor schädlichen Einwirkungen, wie Hitze, Feuchtigkeit oder chemischen Einwirkungen, geschützt aufbewahrt sein, erforderlichenfalls sind geeignete Behältnisse beizustellen. Atemschutzgeräte, ausgenommen Atemschutzgeräte zur Selbstrettung, müssen außerhalb gefährdeter Bereiche aufbewahrt sein.
-(3) Aufbewahrungsbehältnisse für Atemschutzgeräte müssen entsprechend gekennzeichnet sein. Für eine regelmäßige Wartung und entsprechende Pflege der Atemschutzgeräte muß gesorgt sein.
-(4) Bartträger dürfen zu Tätigkeiten, die das Tragen von Voll- oder Halbmasken erfordern, nur herangezogen werden, wenn ein dichter Sitz des Gerätes gegeben ist oder wenn Geräte mit Überdruck verwendet werden. Wenn die Träger eines Atemschutzgerätes von vornherein nicht feststehen, sind Atemschutzgeräte zur Verfügung zu stellen, die auf Grund ihrer Bauart ein persönliches Anpassen nicht erfordern.
-(5) Arbeitnehmer müssen in der Benützung der Atemschutzgeräte, bei Atemschutzgeräten zur Selbstrettung in deren Handhabung, entsprechend § 154 unterwiesen sein. Arbeitnehmer, die Atemschutzgeräte nur fallweise benützen, müssen mindestens vierteljährlich Übungen mit angelegtem Gerät durchführen. Über die Übungen sind Vormerke zu führen.
-(6) Atemschutzgeräte sind mindestens vierteljährlich einer wiederkehrenden Prüfung (§ 151) zu unterziehen. Über die Prüfungen sind Vormerke zu führen.
-(7) Abs. 5 zweiter und dritter Satz sowie Abs. 6 gelten nicht für einfache Filtermasken.
-(8) Bereiche, in denen Atemschutzgeräte zu tragen sind, müssen entsprechend gekennzeichnet sein. Die Kennzeichnung hat deutlich und dauerhaft zu erfolgen.
-
-## § 26
-<!-- {"label":"§ 26","id":"NOR12108456","since":"1995-01-01"} -->
-
-**Besondere Bestimmungen über Atemschutzgeräte**
-§ 26. (1) Bei nicht genau bekannten Einsatzbedingungen, wie bei Brandbekämpfungs- oder Rettungsarbeiten, sowie bei Arbeiten in kleinen, engen oder schlecht lüftbaren Räumen müssen von der Umgebungsluft unabhängige Geräte, wie Schlauch-, Regenerations- oder Behältergeräte, verwendet werden.
-(2) Zum Verlassen gefährdeter Bereiche, in denen gesundheitsgefährdende Gase, Dämpfe oder Schwebstoffe oder ein zu geringer Sauerstoffgehalt der Luft unvorhergesehen auftreten können, sind den Arbeitnehmern geeignete Atemschutzgeräte zur Selbstrettung zur Verfügung zu stellen.
-(3) Filtergeräte dürfen als Atemschutzgeräte nur verwendet werden, wenn zweifelsfrei, erforderlichenfalls nach Messung der Sauerstoffkonzentration oder der Konzentration der Gase oder Dämpfe, feststeht, daß die Luft einen Volumenanteil von mindestens 17% Sauerstoff enthält und die Konzentration gesundheitsgefährdender Gase, Dämpfe oder Schwebstoffe in der Luft die für das Aufnahme- oder Rückhaltevermögen des Filters zulässigen Werte nicht überschreitet.
-(4) Es dürfen nur Filtereinsätze verwendet werden, aus deren Kennzeichnung hervorgeht, daß sie zum Schutz vor dem einwirkenden Stoff geeignet sind und deren vom Erzeuger angegebene Lagerfrist noch nicht abgelaufen ist. Das Datum des Öffnens der gasdichten Verpackung von Filtern und die vom Erzeuger angegebene Verbrauchsfrist muß am Filtereinsatz dauerhaft vermerkt werden.
-(5) Grobstaubfilter, wie Schwamm-, Faserstoff- oder Wattefilter, dürfen nur bei biologisch inertem Staub verwendet werden, dessen Feinstaubanteil mit einer Teilchengröße von weniger als 5 mym unter der jeweils festgelegten zulässigen Konzentration liegt.
-(6) Bei Verwendung von Schlauchgeräten ist dafür zu sorgen, daß sich die Ansaugöffnung für die Frischluft stets in einem Bereich reiner Luft befindet. Die Schlauchlänge von Saugschlauchgeräten darf 20 m nicht überschreiten, die lichte Weite des Schlauches muß mindestens 25 mm betragen. Bei A darf die Schlauchlänge bei Zuführung der Atemluft mit Gebläse oder aus Druckluftflaschen mit Injektor bis zu 100 m betragen. Aus Druckluftschlauchgeräten, Druckluftflaschen oder Druckluftleitungen zugeführte Luft muß ölfrei und geruchlos, frei von gesundheitsgefährdenden Beimengungen und allenfalls vorgewärmt oder gekühlt sein. Schlauchgeräte dürfen nur verwendet werden, wenn eine Beschädigung oder Querschnittsverminderung der Schläuche durch äußere Einflüsse nicht zu erwarten ist.
-(7) Bei Verwendung von Regenerations- oder Behältergeräten ist unter Berücksichtigung der Einsatzbedingungen auf die Gebrauchsdauer der Geräte zu achten. Es dürfen nur Geräte verwendet werden, bei denen dem Benützer durch eine selbsttätig wirkende Warneinrichtung rechtzeitig angezeigt wird, daß der Atemgasvorrat zu Ende geht.
-
-## § 27
-<!-- {"label":"§ 27","id":"NOR12108457","since":"1995-01-01"} -->
-
-**Schutz des Kopfes**
-§ 27. (1) Jedem Arbeitnehmer, für den durch herabfallende, umfallende oder fortgeschleuderte Gegenstände oder Materialien sowie pendelnde Lasten die Gefahr einer Kopfverletzung besteht oder eine solche durch Anstoßen an Hindernisse zu erwarten ist, ist ein geeigneter Schutzhelm zur Verfügung zu stellen. Dies gilt insbesondere für Bauarbeiten unter oder in der Nähe von Gerüsten und hochgelegenen Arbeitsplätzen, Abbrucharbeiten, Arbeiten in Gruben, Gräben, Künetten, Schächten und Stollen, Arbeiten unter Tage, Sprengarbeiten, Arbeiten im Bereich von Aufzügen, Hebezeugen, Kranen und Fördermitteln, Arbeiten im Stahl- und Freileitungsbau und Arbeiten mit Bolzensetzgeräten.
-(2) Schutzhelme müssen den Einsatzbedingungen entsprechend aus geeignetem Material bestehen, das insbesondere gegen auftretende mechanische Beanspruchungen sowie Einwirkungen wie Flammen-, Hitze- und Kälteeinwirkungen, chemische Einwirkungen oder ultraviolette Strahlen, ausreichend widerstandsfähig und elektrisch isolierend ist. Erforderlichenfalls müssen Schutzhelme auch einen Kinnriemen, eine Befestigungsvorrichtung für eine Leuchte oder für Kapselgehörschützer und einen genügend breiten Rand besitzen sowie das Tragen eines Kälteschutzes ermöglichen.
-(3) Schutzhelme aus thermoplastischem Material dürfen, sofern sie sich in ordnungsgemäßem Zustand befinden, bis zum Ablauf von vier Jahren ab dem auf dem Schutzhelm angegebenen Herstellungsdatum verwendet werden.
-(4) Schutzhelme, die sichtbare Schäden aufweisen, deformierte Helme sowie Kunststoffhelme, die durch herabfallende, umfallende oder fortgeschleuderte Gegenstände und Materialien sowie durch andere im Abs. 1 angeführte Einwirkungen stark beansprucht wurden, dürfen nicht mehr verwendet werden.
-(5) Eingrenzbare Bereiche, in denen Schutzhelme zu tragen sind, müssen entsprechend gekennzeichnet sein. Die Kennzeichnung hat deutlich und dauerhaft zu erfolgen.
-
-## § 28
-<!-- {"label":"§ 28","id":"NOR12108458","since":"1995-01-01"} -->
-
-**Schutz der Beine**
-§ 28. (1) Jedem Arbeitnehmer, für den die Gefahr von Fußverletzungen durch herabfallende, umfallende oder fortgeschleuderte Gegenstände oder Materialien, durch Treten auf spitze oder scharfe Gegenstände, durch Arbeiten mit oder auf heißen oder sehr kalten Massen besteht, müssen geeignete Sicherheits- oder Schutzschuhe zur Verfügung gestellt werden. Dies gilt insbesondere für die im Abs. 2 angeführten Arbeiten. Ist zusätzlich mit dem Eindringen von Nässe zu rechnen, sind den Arbeitnehmern Sicherheits- oder Schutzstiefel zur Verfügung zu stellen.
-(2) Schuhe oder Stiefel gemäß Abs. 1 müssen aufweisen:
-- 1. eine Zehenschutzkappe und eine durchtrittsichere Sohle bei Rohbauarbeiten und allen Bauarbeiten während des Rohbaus, Tiefbauarbeiten, Abbrucharbeiten und Ausbauarbeiten, wie Putz-, Stuck- und Fassadenverkleidungsarbeiten,
-- 2. eine Zehenschutzkappe bei folgenden Arbeiten, soweit nicht Z 1 anzuwenden ist: bei Arbeiten im Bereich von Aufzügen, Kranen und Hebezeugen, Stahlbauarbeiten, Montagearbeiten im Sinne des 10. Abschnittes, Arbeiten an Türmen, Ofenbauarbeiten, Installationsarbeiten, Be- und Verarbeitung von Steinen und Transportarbeiten,
-- 3. eine ausreichend feste und abrutschsichere Sohle bei Dacharbeiten und Arbeiten an Masten,
-- 4. einen wärmeisolierenden Unterbau bei Arbeiten mit und auf heißen oder sehr kalten Massen und bei Straßenbauarbeiten.
-(3) Für Arbeiten, die ständig oder während längerer Zeit am Boden liegend, sitzend oder kniend durchgeführt werden müssen, sind Unterlagen mit ausreichend hoher Wärmedämmung und geringer Wärmeableitung beizustellen. Für Arbeiten, die ständig oder während längerer Zeit in knieender Stellung ausgeführt werden, sind gepolsterte Unterlagen oder Knieschützer und erforderlichenfalls auch ein Schutz gegen Feuchtigkeit zur Verfügung zu stellen.
-
-## § 29
-<!-- {"label":"§ 29","id":"NOR12108459","since":"1995-01-01"} -->
-
-**Schutz des Körpers und der Arme**
-§ 29. (1) Jedem Arbeitnehmer, für den die Gefahr von Verletzungen oder Hautschädigungen für den Körper oder für die Arme, insbesondere durch mechanische Einwirkungen, Flammen-, Nässe-, Hitze- und Kälteeinwirkungen, giftige, ätzende oder reizende Arbeitsstoffe besteht, ist eine passende, zweckentsprechende Schutzkleidung aus geeignetem Material zur Verfügung zu stellen, wie Schutzhandschuhe, die erforderlichenfalls mit Stulpen versehen sein müssen, Schutzschürzen, Schutzanzüge und warme Bekleidung.
-(2) Als Schutzkleidung sind zur Verfügung zu stellen:
-- 1. Schutzhandschuhe bei Arbeiten mit scharfkantigen, spitzen und hautschädigenden Stoffen und Betriebsmitteln,
-- 2. Schutzanzüge und Schutzhandschuhe bei Arbeiten mit ätzenden Stoffen wie Säuren, Laugen, Arbeiten mit Beschichtungsstoffen, Arbeiten mit Klebern, Arbeiten, bei denen Bleistaub frei wird, wie beim autogenen Schneiden von minisierten Bauteilen oder beim Abkratzen von bleihältigen Anstrichen, Strahlarbeiten, Abtrage- und Sanierungsarbeiten von mit Spritzasbest beschichteten Bauteilen,
-- 3. schwer entflammbare Schutzanzüge bei Schweißarbeiten in engen Räumen und Arbeiten mit Flüssiggas in Kesseln, Behältern oder Schächten,
-- 4. Schutzschürzen und Schutzhandschuhe bei sonstigen Schweißarbeiten,
-- 5. Wetterschutzkleidung bei Arbeiten im Freien, bei Nässe und bei Arbeiten unter Kälteeinwirkung, wie bei Arbeiten des Roh- und Tiefbaues während der kalten Jahreszeit,
-- 6. Warnbekleidung bei Arbeiten, bei denen aus Gründen der Sicherheit ein rechtzeitiges Erkennen des Arbeitnehmers erforderlich ist, wie bei Arbeiten auf oder in der Nähe von Straßen mit Fahrzeugverkehr und im Bereich von Eisenbahnanlagen oder bei Signalgebung im Kranbetrieb.
-(3) Sofern die Gefahr besteht, durch bewegte Teile von Betriebseinrichtungen oder Betriebsmitteln sowie durch bewegte Maschinenwerkzeuge oder Werkstücke erfaßt zu werden, muß die Schutzkleidung enganliegend sein. Arbeitnehmer, die der Einwirkung von gesundheitsgefährdendem, brandförderndem, leicht entzündlichem oder explosionsgefährlichem Staub ausgesetzt sind, dürfen nur Schutzkleidung ohne Taschen, Manschetten, Stulpen oder Falten tragen.
-(4) Schutzkleidung, die mit öligen, fetten, brandfördernden, leicht entzündlichen oder explosionsgefährlichen Arbeitsstoffen verunreinigt ist, darf bei Arbeiten, bei denen sie in Brand geraten kann, nicht getragen werden. Dies gilt auch für Kleidung aus leicht entzündlichen, leicht brennbaren oder schmelzenden Kunststoffen. Schutzkleidung darf nicht durch Ausblasen mit Sauerstoff oder Druckluft gereinigt werden. Druckluft darf jedoch zum Reinigen dann verwendet werden, wenn hiefür geeignete Geräte bereitgestellt werden, die eine Gefährdung der Arbeitnehmer ausschließen.
-(5) Zusätzlich zur erforderlichen Schutzkleidung sind jedem Arbeitnehmer, der Arbeiten mit ätzenden oder hautreizenden Arbeitsstoffen durchführt, geeignete Hautschutz- und Hautreinigungsmittel sowie hautfettende Mittel zur Verfügung zu stellen.
-
-## § 30
-<!-- {"label":"§ 30","id":"NOR40061923","since":"2005-01-22"} -->
-
-**Schutz gegen Absturz**
-§ 30. (1) Sofern bei Arbeiten an absturzgefährlichen Stellen durch technische Schutzmaßnahmen ein ausreichender Schutz nicht erreicht wird, sind den Arbeitnehmern Sicherheitsgeschirre oder Sicherheitsgürtel einschließlich der dazugehörigen Ausrüstungen, wie Sicherheitsseile (Fangseile), Karabinerhaken, Falldämpfer, Seilkürzer und Höhensicherungsgeräte, zur Verfügung zu stellen. Sicherheitsseile dürfen nur in Verbindung mit Sicherheitsgeschirren oder -gürteln verwendet werden.
-(2) An Stellen, an denen Schutzausrüstungen gemäß Abs. 1 verwendet werden, müssen möglichst lotrecht oberhalb dieser Stellen geeignete Befestigungsvorrichtungen oder -möglichkeiten vorhanden sein, die den bei einem Absturz auftretenden Belastungen standhalten. Sicherheitsseile (Fangseile) müssen so befestigt werden, daß eine Schlaffseilbildung möglichst vermieden wird. Sicherheitsgürtel dürfen nur als Haltegurt oder als Sicherung gegen Abrutschen verwendet werden, in allen anderen Fällen sind Sicherheitsgeschirre mit Einrichtungen zur Verminderung des Fangstoßes oder in Verbindung mit Höhensicherungsgeräten zu verwenden.
-(3) (Anm.: aufgehoben durch BGBl. II Nr. 17/2005)
-(4) Das Befestigen, Kürzen oder Verlängern von Sicherheitsseilen (Fangseilen) durch Knoten ist nicht zulässig. Sicherungen gegen unbeabsichtigtes Öffnen der Zungen von Karabinerhaken müssen benützt werden.
-(5) Schutzausrüstungen gemäß Abs. 1 müssen in trockenen, nicht zu warmen Räumen vor schädlichen Einwirkungen geschützt freihängend aufbewahrt sein.
-(6) Schutzausrüstungen gemäß Abs. 1, die durch den Absturz einer Person beansprucht wurden, dürfen nicht mehr verwendet werden. Höhensicherungsgeräte dürfen erst nach Prüfung durch eine in § 151 genannte Person wieder verwendet werden. Über die Prüfungen sind Vormerke zu führen.
-(7) Schutzausrüstungen gemäß Abs. 1 sind mindestens einmal jährlich einer wiederkehrenden Prüfung (§ 151) zu unterziehen. Über die Prüfungen sind Vormerke zu führen.
-(8) Bei Arbeiten an, über oder in Gewässern ist, sofern Ertrinkungsgefahr besteht, jedem Arbeitnehmer eine geeignete Schwimmweste oder eine gleichwertige Schutzausrüstung zur Verfügung zu stellen.
+§ 22. Die zweckentsprechende Verwendung der Schutzausrüstung ist zu überwachen.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40112426","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
@@ -435,12 +329,12 @@ ist ein geeigneter Augenschutz, wie Schutzbrillen, Schutzschilder, Schutzhauben 
 (3) Bei Arbeiten unter besonders erschwerenden Arbeitsbedingungen, wie größerer Hitze- oder Kälteeinwirkung, bei denen in verstärktem Maße die Notwendigkeit besteht, Getränke zu sich zu nehmen, hat die Behörde für die damit befaßten Arbeitnehmern die Bereitstellung alkoholfreier Getränke vorzuschreiben, wobei anzugeben ist, welchen Anforderungen diese genügen müssen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12108464","since":"1995-01-01"} -->
+<!-- {"label":"§ 34","id":"NOR40161939","since":"2014-05-01","amended_by":"BGBl. II Nr. 77/2014"} -->
 
-Waschgelegenheiten
+**Waschgelegenheiten**
 § 34. (1) Auf jeder Baustelle muß Vorsorge getroffen werden, daß einwandfreies Waschwasser zur Verfügung steht. Für je fünf Arbeitnehmer, die gleichzeitig ihre Arbeit beenden, muß ein Waschplatz oder ein Waschgefäß zur Verfügung stehen. Abweichend hievon sind bei kurzfristigen Arbeiten, bei denen kein Waschwasser zur Verfügung steht, wie Installationsreparaturarbeiten, andere geeignete Mittel zum Händereinigen ausreichend.
 (2) Bei jedem Waschplatz müssen die notwendigen Mittel zum Reinigen sowie zum Abtrocknen zur Verfügung gestellt werden.
-(3) Zur Beseitigung von stärkeren Verschmutzungen der Haut muß auch warmes fließendes Wasser zur Verfügung stehen, ausgenommen bei kurzfristigen Arbeiten, sofern die Arbeitnehmer in angemessener Zeit eine entsprechende Waschgelegenheit mit warmem fließenden Wasser in der Betriebsstätte oder in der Unterkunft erreichen können. Ferner müssen geeignete hautschonende Reinigungsmittel in gebrauchsfertiger Form bereitgestellt sein. Bei Arbeiten mit ätzenden oder reizenden Arbeitsstoffen, wie Säuren, Laugen, Lacken, Lösemitteln, Entfettungsmitteln oder Mineralölen, müssen außerdem geeignete Hautschutz- und Hautpflegemittel sowie bei Arbeiten mit infektiösen Arbeitsstoffen auch geeignete Desinfektionsmittel zur Verfügung stehen.
+(3) Zur Beseitigung von stärkeren Verschmutzungen der Haut muß auch warmes fließendes Wasser zur Verfügung stehen, ausgenommen bei kurzfristigen Arbeiten, sofern die Arbeitnehmer in angemessener Zeit eine entsprechende Waschgelegenheit mit warmem fließenden Wasser in der Betriebsstätte oder in der Unterkunft erreichen können. Geeignete Hautmittel (Hautschutz-, Hautreinigungs-, Hautpflegemittel) müssen in gebrauchsfertiger Form bereitgestellt sein.
 (4) Arbeitnehmern, die einer besonders starken Verschmutzung, starker Staubeinwirkung, der Einwirkung giftiger, ätzender, leicht zersetzlicher, ekelerregender oder infektiöser Arbeitsstoffe oder größerer Hitze ausgesetzt sind, müssen Brausen zur Verfügung stehen, wobei auf höchstens fünf Arbeitnehmer, die ihre Arbeit gleichzeitig beenden, eine Brauseeinrichtung mit fließendem Kalt- und Warmwasser zu entfallen hat.
 (5) Werden auf einer Baustelle von einem Arbeitgeber mehr als zehn Arbeitnehmer länger als zwei Wochen beschäftigt, müssen den Arbeitnehmern Waschräume zur Verfügung stehen, sofern die Arbeitnehmer nicht nach Beendigung der Arbeit in ihre Betriebsstätte oder Unterkünfte mit entsprechenden Waschräumen zu Fuß innerhalb von 30 Minuten oder mit zur Verfügung gestellten Fahrgelegenheiten zurückkehren können. In den Waschräumen muß für je 20 Arbeitnehmer eine Brauseeinrichtung mit fließendem Kalt- und Warmwasser zur Verfügung stehen.
 (6) Waschräume müssen sich möglichst in der Nähe der Aufenthaltsräume befinden, wobei die Verbindungswege gegen Witterungseinflüsse zu schützen sind. Waschräume müssen ausreichend beleucht- und lüftbar eingerichtet sein. Waschräume müssen während der kalten Jahreszeit so beheizt werden, daß eine Raumtemperatur von mindestens 21 ºC erreicht wird. Fußroste aus Holz dürfen nicht verwendet werden. Für eine regelmäßige und wirksame Desinfektion von Fußböden und Rosten muß gesorgt sein. Fußböden und Roste müssen gleitsicher sein. Unmittelbar ins Freie führende Ausgänge von Waschräumen müssen als Windfang ausgebildet sein.
@@ -889,7 +783,7 @@ Gerüsthöhen bis 8,00 m, 1 : 1 bei Gerüsthöhen bis 12,00 m,
 (5) Bei einer Auskragung der Ausleger von mehr als 1,50 m ist eine statische Berechnung gemäß § 56 Abs. 3 zu erstellen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12108500","since":"1995-01-01"} -->
+<!-- {"label":"§ 70","id":"NOR40161940","since":"2014-05-01","amended_by":"BGBl. II Nr. 77/2014"} -->
 
 **Gerüste für Arbeiten an Schornsteinen**
 § 70. (1) Beim Schornsteinbau dürfen Steigeisen nicht als Auflager für Arbeits- und Schutzgerüste verwendet werden. Konsolgerüste dürfen an eingeschlagenen Haken oder Klammern nicht befestigt werden.
@@ -899,7 +793,7 @@ Gerüsthöhen bis 8,00 m, 1 : 1 bei Gerüsthöhen bis 12,00 m,
 - 2. in sonstigen Fällen keinen größeren Abstand als 1,00 m haben.
 (4) Zum Aufhängen der Konsolen sind um den Schornstein zwei Stahldrahtseile zu legen, von denen jedes in der Lage sein muß, die volle Belastung zu tragen. Sie müssen an jeder Verbindungsstelle mit mindestens fünf Backenzahnklemmen oder gleichwertigen Verbindungsmitteln verbunden und mit Holzkeilen so gespannt sein, daß sie gegen Abrutschen gesichert sind. Die Konsolen müssen mit ihren Haken stets in beide Seile eingehängt sein, beim Auf- und Abrüsten genügt es, die Konsolen nur in ein Stahldrahtseil einzuhängen.
 (5) Als Gerüstbelag dürfen nur Bretter mit einer Mindestdicke von 3 cm und einer Mindestbreite von 20 cm verwendet werden.
-(6) Abweichend von § 8 ist als Absturzsicherung ein straff gespanntes Faserseil von mindestens 12 mm Durchmesser oder ein gleichwertiges Seil in mindestens 1,00 m Höhe über dem Gerüstbelag zulässig. Die auf dem Gerüstbelag beschäftigten Arbeitnehmer müssen zusätzlich gemäß § 30 sicher angeseilt sein.
+(6) Abweichend von § 8 ist als Absturzsicherung ein straff gespanntes Faserseil von mindestens 12 mm Durchmesser oder ein gleichwertiges Seil in mindestens 1,00 m Höhe über dem Gerüstbelag zulässig. Die auf dem Gerüstbelag beschäftigten Arbeitnehmer müssen zusätzlich durch geeignete persönliche Schutzausrüstung gegen Absturz gesichert sein.
 (7) Die für die Baustoffbeförderung beim Schornsteinbau erforderlichen Ausleger oder Galgen dürfen nicht an den Stahldrahtseilen befestigt sein, die die Konsolen tragen.
 (8) Zum Schutz der im Bereich des Schornsteinschaftes beschäftigten Arbeitnehmer muß ein Schutzdach mit durchschlagsicherem Belag, wie mit doppelter Pfostenlage und dazwischenliegender Dämmschicht, errichtet sein, der übrige Gefahrenbereich muß abgesperrt und durch Warnschilder gekennzeichnet sein.
 
@@ -979,16 +873,16 @@ Gerüsthöhen bis 8,00 m, 1 : 1 bei Gerüsthöhen bis 12,00 m,
 (4) Schalholz und Schalungsteile sind unmittelbar nach dem Ausschalen aus dem Arbeitsbereich zu entfernen und sachgemäß zu lagern. Aus dem Schalholz sowie aus Konstruktionsteilen vorstehende Nägel oder sonstige spitze oder scharfkantige Befestigungsmittel sind zu entfernen oder umzuschlagen.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR12108515","since":"1995-01-01"} -->
+<!-- {"label":"§ 85","id":"NOR40161941","since":"2014-05-01","amended_by":"BGBl. II Nr. 77/2014"} -->
 
 **10. ABSCHNITT**
 **Montagearbeiten des Stahlbaus und des konstruktiven Holzbaus, Bauen mit Fertigteilen**
 **Montagearbeiten**
-§ 85. (1) Bei der Ausführung von Montagearbeiten muß die Tragfähigkeit und die Standsicherheit des Bauwerkes während der einzelnen Montagezustände gewährleistet sein. Wenn bei der Montage besondere Sicherheitsmaßnahmen erforderlich sind oder für die Montage die Kenntnis besonderer sicherheitstechnischer Angaben erforderlich ist, sind von einer fachkundigen Person schriftliche Montageanweisungen und Zeichnungen zu erstellen. Dabei sind die für die Durchführung der Montagearbeiten erforderlichen Standplätze, die Absturzsicherungen, die Schutzeinrichtungen und die Befestigungseinrichtungen für die persönliche Schutzausrüstung (Sicherheitsgeschirr) festzulegen.
+§ 85. (1) Bei der Ausführung von Montagearbeiten muß die Tragfähigkeit und die Standsicherheit des Bauwerkes während der einzelnen Montagezustände gewährleistet sein. Wenn bei der Montage besondere Sicherheitsmaßnahmen erforderlich sind oder für die Montage die Kenntnis besonderer sicherheitstechnischer Angaben erforderlich ist, sind von einer fachkundigen Person schriftliche Montageanweisungen und Zeichnungen zu erstellen. Dabei sind die für die Durchführung der Montagearbeiten erforderlichen Standplätze, die Absturzsicherungen, die Schutzeinrichtungen und die Befestigungseinrichtungen für die persönliche Schutzausrüstung (gegen Absturz) festzulegen.
 (2) Bereiche, in denen Personen durch herabfallende, abgleitende oder abrollende Gegenstände gefährdet werden können, dürfen nicht betreten werden. Sie müssen gekennzeichnet und erforderlichenfalls abgesperrt oder durch Warnposten, die mit anderen Arbeiten nicht beschäftigt werden dürfen, gesichert sein.
-(3) Für die Durchführung von Montagearbeiten dürfen abweichend von § 6 Abs. 2 und 7 und § 7 Konsolen, angeschweißte Sprossen, Profile von Gittermasten oder ähnliche tragfähige Konstruktionsteile als Standplätze verwendet werden, wenn eine Befestigungsmöglichkeit für eine Absturzsicherung vorhanden ist, an der die Arbeitnehmer angeseilt sind.
+(3) Für die Durchführung von Montagearbeiten dürfen abweichend von § 6 Abs. 2 und 7 und § 7 Konsolen, angeschweißte Sprossen, Profile von Gittermasten oder ähnliche tragfähige Konstruktionsteile als Standplätze verwendet werden, wenn eine Befestigungsmöglichkeit für eine Absturzsicherung vorhanden ist, an der die Arbeitnehmer mittels geeigneter persönlicher Schutzausrüstung gegen Absturz gesichert sind.
 (4) Bei Vorliegen aller in Z 1 bis 6 genannten Voraussetzungen dürfen abweichend von Abs. 3, § 6 Abs. 2 und 7 und § 7 zum Lösen oder Befestigen von Anschlagmitteln sowie für das Fixieren von Bauteilen geeignete Bauteile als Zugang und Standplatz verwendet werden:
-- 1. Das Anbringen von Absturzsicherungen, Schutzeinrichtungen sowie das Erreichen oder Anbringen der zum Benützen der persönlichen Schutzausrüstung (Sicherheitsgeschirr) erforderlichen Befestigungsmöglichkeiten wäre mit größeren Gefahren verbunden als die Durchführung der im Einleitungssatz genannten Tätigkeiten ohne Absturzsicherung,
+- 1. Das Anbringen von Absturzsicherungen, Schutzeinrichtungen sowie das Erreichen oder Anbringen der zum Benützen der persönlichen Schutzausrüstung (gegen Absturz) erforderlichen Befestigungsmöglichkeiten wäre mit größeren Gefahren verbunden als die Durchführung der im Einleitungssatz genannten Tätigkeiten ohne Absturzsicherung,
 - 2. die in § 6 Abs. 7 genannten Einrichtungen können aus technischen Gründen zur Durchführung der im Einleitungssatz genannten Tätigkeiten nicht eingesetzt werden, oder es käme durch die Verwendung dieser Einrichtungen zu größeren Absturzgefahren als bei Durchführung der im Einleitungssatz genannten Tätigkeiten ohne Absturzsicherung,
 - 3. es liegen günstige Witterungsverhältnisse vor,
 - 4. die Tätigkeiten werden von unterwiesenen, erfahrenen und körperlich geeigneten Arbeitnehmern durchgeführt,
@@ -1019,25 +913,25 @@ Gerüsthöhen bis 8,00 m, 1 : 1 bei Gerüsthöhen bis 12,00 m,
 (6) Großflächige und lange Fertigteile sind mit Leitseilen zu führen, wenn diese Teile beim Hochziehen anstoßen oder hängenbleiben können.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40112439","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
+<!-- {"label":"§ 87","id":"NOR40161942","since":"2014-05-01","amended_by":"BGBl. II Nr. 77/2014"} -->
 
 **11. ABSCHNITT**
 **Arbeiten auf Dächern**
 **Allgemeines**
-§ 87. (1) Bei Arbeiten auf Dächern bis zu einer Absturzhöhe von 3,00 m dürfen Absturzsicherungen, Abgrenzungen und Schutzeinrichtungen abweichend von § 7 entfallen, wenn die Arbeiten bei günstigen Witterungsverhältnissen sowie von unterwiesenen, erfahrenen und körperlich geeigneten Arbeitnehmern durchgeführt werden. In diesem Fall kann auch die Sicherung der Arbeitnehmer durch Anseilen entfallen, ausgenommen bei Arbeiten am Dachsaum und bei Arbeiten auf Dächern mit einer Neigung von mehr als 45 Grad. § 7 Abs. 2 Z 1 bleibt unberührt.
-(2) Bei Arbeiten auf Dächern mit einer Neigung bis zu 20 Grad und einer Absturzhöhe von mehr als 3,00 m müssen Absturzsicherungen oder Schutzeinrichtungen gemäß §§ 7 bis 10 vorhanden sein.
-(3) Bei Arbeiten auf Dächern mit einer Neigung von mehr als 20° und einer Absturzhöhe von mehr als 3,00 m müssen geeignete Schutzeinrichtungen vorhanden sein, die den Absturz von Menschen, Materialien und Geräten in sicherer Weise verhindern, wie insbesondere Dachfanggerüste (§ 88). Bei besonderen Gegebenheiten, wie auf glatter, nasser oder vereister Dachhaut, die ein Ausgleiten begünstigen, müssen auch bei geringerer Neigung solche Schutzeinrichtungen vorhanden sein. Wenn Arbeiten auf Dächern gleichzeitig oder aufeinanderfolgend sowohl an der Dachfläche als auch an der Traufe durchgeführt werden, müssen solche Schutzeinrichtungen verwendet werden, die sowohl für die Arbeiten an der Dachfläche als auch für die Arbeiten an der Traufe wirksam sind.
+§ 87. (1) Bei Arbeiten auf Dächern bis zu einer Absturzhöhe von 3,00 m dürfen Absturzsicherungen, Abgrenzungen und Schutzeinrichtungen abweichend von § 7 entfallen, wenn die Arbeiten bei günstigen Witterungsverhältnissen sowie von unterwiesenen, erfahrenen und körperlich geeigneten Arbeitnehmern durchgeführt werden. In diesem Fall kann auch die Sicherung der Arbeitnehmer durch persönliche Schutzausrüstung gegen Absturz entfallen, ausgenommen bei Arbeiten am Dachsaum und bei Arbeiten auf Dächern mit einer Neigung von mehr als 45 °. § 7 Abs. 2 Z 1 bleibt unberührt.
+(2) Bei Arbeiten auf Dächern mit einer Neigung bis zu 20 ° und einer Absturzhöhe von mehr als 3,00 m müssen Absturzsicherungen oder Schutzeinrichtungen gemäß §§ 7 bis 10 vorhanden sein.
+(3) Bei Arbeiten auf Dächern mit einer Neigung von mehr als 20 ° und einer Absturzhöhe von mehr als 3,00 m müssen geeignete Schutzeinrichtungen vorhanden sein, die den Absturz von Menschen, Materialien und Geräten in sicherer Weise verhindern, wie insbesondere Dachfanggerüste (§ 88). Bei besonderen Gegebenheiten, wie auf glatter, nasser oder vereister Dachhaut, die ein Ausgleiten begünstigen, müssen auch bei geringerer Neigung solche Schutzeinrichtungen vorhanden sein. Wenn Arbeiten auf Dächern gleichzeitig oder aufeinanderfolgend sowohl an der Dachfläche als auch an der Traufe durchgeführt werden, müssen solche Schutzeinrichtungen verwendet werden, die sowohl für die Arbeiten an der Dachfläche als auch für die Arbeiten an der Traufe wirksam sind.
 (4) Die Absturzhöhe wird lotrecht gemessen bei:
-- 1. Dachneigungen bis einschließlich 45 Grad von der Traufenkante bis
+- 1. Dachneigungen bis einschließlich 45 ° von der Traufenkante bis
 zur Auftrefffläche (Anm.: richtig: Auftreffläche),
-- 2. Dachneigungen von mehr als 45 Grad vom Arbeitsplatz auf dem Dach bis
+- 2. Dachneigungen von mehr als 45 ° vom Arbeitsplatz auf dem Dach bis
 zur Auftreffläche.
-(5) In folgenden Fällen darf bei Arbeiten auf Dächern das Anbringen von Schutzeinrichtungen nach Abs. 2 und 3 entfallen, sofern die Arbeitnehmer mittels Sicherheitsgeschirr angeseilt sind:
-- 1. bei geringfügigen Arbeiten, wie Reparatur oder Anstricharbeiten, die nicht länger als einen Tag dauern, oder
+(5) In folgenden Fällen darf bei Arbeiten auf Dächern das Anbringen von Schutzeinrichtungen nach Abs. 2 und 3 entfallen, sofern die Arbeitnehmer durch geeignete persönliche Schutzausrüstung gegen Absturz gesichert sind:
+- 1. bei geringfügigen Arbeiten, wie Reparatur- oder Anstricharbeiten, die nicht länger als einen Tag dauern, oder
 - 2. bei Arbeiten am Dachsaum, wenn nicht gleichzeitig oder aufeinanderfolgend auch an der Dachfläche Arbeiten durchgeführt werden, sowie bei Arbeiten im Giebelbereich.
-(6) Bei Arbeiten auf Dächern mit einer Neigung von mehr als 45 Grad müssen die Arbeitnehmer zusätzlich zu den nach Abs. 3 erforderlichen Schutzeinrichtungen angeseilt sein.
+(6) Bei Arbeiten auf Dächern mit einer Neigung von mehr als 45 ° müssen die Arbeitnehmer zusätzlich zu den nach Abs. 3 erforderlichen Schutzeinrichtungen durch geeignete persönliche Schutzausrüstung gegen Absturz gesichert sein.
 (7) Bei Arbeiten, die von Dachdeckerfahrstühlen (fahrbaren Arbeitssitzen) aus durchgeführt werden, müssen keine Schutzeinrichtungen nach Abs. 3 vorhanden sein.
-(8) Arbeiten auf Dächern, bei denen die Arbeitnehmer einer besonderen Gefährdung ausgesetzt sind, dürfen von einem Arbeitnehmer allein nicht ausgeführt werden. Es muß zumindest ein zweiter Arbeitnehmer zur Überwachung und Sicherung eingesetzt sein. Die Arbeiten müssen von unterwiesenen, erfahrenen und körperlich geeigneten Arbeitnehmern durchgeführt werden. Dies gilt insbesondere für Arbeiten nach Abs. 5 und 7 sowie für Arbeiten auf Dächern mit einer Neigung von mehr als 60 Grad.
+(8) Arbeiten auf Dächern, bei denen die Arbeitnehmer einer besonderen Gefährdung ausgesetzt sind, dürfen von einem Arbeitnehmer allein nicht ausgeführt werden. Es muß zumindest ein zweiter Arbeitnehmer zur Überwachung und Sicherung eingesetzt sein. Die Arbeiten müssen von unterwiesenen, erfahrenen und körperlich geeigneten Arbeitnehmern durchgeführt werden. Dies gilt insbesondere für Arbeiten nach Abs. 5 und 7 sowie für Arbeiten auf Dächern mit einer Neigung von mehr als 60 °.
 (9) Es ist sicherzustellen, daß Arbeitnehmer durch herabfallende Materialien, Werkzeuge u. dgl. nicht gefährdet werden können.
 
 ## § 88
@@ -1051,19 +945,17 @@ zur Auftreffläche.
 (5) Dachschutzblenden und die Schutzwände von Dachfanggerüsten müssen aus Brettern oder aus Netzen mit einer Maschenweite von nicht mehr als 10 cm bestehen.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40034956","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
+<!-- {"label":"§ 89","id":"NOR40161943","since":"2014-05-01","amended_by":"BGBl. II Nr. 77/2014"} -->
 
 **Arbeitsplätze und Zugänge**
-§ 89. (1) Bei Arbeiten auf Dächern mit einer Neigung von mehr als 45 Grad müssen besondere Arbeitsplätze und Zugänge wie Dachdeckerstühle, Dachdeckerfahrstühle oder sicher befestigte Dachleitern, geschaffen werden. Dies gilt auch, wenn gemäß § 87 Schutzeinrichtungen nicht erforderlich sind.
+§ 89. (1) Bei Arbeiten auf Dächern mit einer Neigung von mehr als 45 ° müssen besondere Arbeitsplätze und Zugänge wie Dachdeckerstühle, Dachdeckerfahrstühle oder sicher befestigte Dachleitern, geschaffen werden. Dies gilt auch, wenn gemäß § 87 Schutzeinrichtungen nicht erforderlich sind.
 (2) Dachdeckerstühle müssen Verstelleinrichtungen zur Anpassung an die Dachneigung besitzen, die gegen unbeabsichtigtes Lösen gesichert sein müssen. Belagträger müssen am äußeren Ende mindestens 6 cm hoch aufgekantet sein oder andere Einrichtungen besitzen, die ein Abgleiten der Belagspfosten verhindern. Der Belag muß mindestens 25 cm breit sein. Jeder Dachdeckerstuhl muß an einem ausreichend bemessenen Tragmittel, wie einem Sicherheitsseil, hängen. Das Einhängen der Tragmittel in Dachhaken ist nur zulässig, wenn deren ausreichende Tragfähigkeit vorher festgestellt worden ist. Dachdeckerstühle dürfen nicht mit Geländern ausgestattet sein.
 (3) Dachdeckerfahrstühle dürfen für Arbeiten an Türmen oder turmähnlichen Bauwerken verwendet werden.
-(4) (Anm.: aufgehoben durch BGBl. II Nr. 313/2002)
-(5) (Anm.: aufgehoben durch BGBl. II Nr. 313/2002)
-(6) (Anm.: aufgehoben durch BGBl. II Nr. 313/2002)
-(7) Dachleitern (Auflegeleitern aus Holz) dürfen höchstens 6,00 m lang sein. Zumindest zwei Anfangs- und zwei Endsprossen müssen durch geeignete Beschläge gesichert sein. Werden bei Dacharbeiten mehrere Dachleitern übereinander verwendet, muß die oberste Dachleiter im Firstbereich sicher befestigt und müssen die Dachleitern miteinander sicher verbunden sein. Für die Befestigung der Dachleitern und zum Anseilen sind nach Möglichkeit entsprechend starke Dachhaken zu verwenden, die sicher befestigt sein müssen. Die oberste Sprosse von Dachleitern darf nicht zum Einhängen benützt werden. Bei Dachneigungen von mehr als 75 Grad dürfen Dachleitern nicht verwendet werden.
+(Anm.: Abs. 4 bis 6 aufgehoben durch BGBl. II Nr. 313/2002)
+(7) Dachleitern (Auflegeleitern aus Holz) dürfen höchstens 6,00 m lang sein. Zumindest zwei Anfangs- und zwei Endsprossen müssen durch geeignete Beschläge gesichert sein. Werden bei Dacharbeiten mehrere Dachleitern übereinander verwendet, muß die oberste Dachleiter im Firstbereich sicher befestigt und müssen die Dachleitern miteinander sicher verbunden sein. Für die Befestigung der Dachleitern und persönlicher Schutzausrüstung gegen Absturz sind nach Möglichkeit entsprechend starke Dachhaken zu verwenden, die sicher befestigt sein müssen. Die oberste Sprosse von Dachleitern darf nicht zum Einhängen benützt werden. Bei Dachneigungen von mehr als 75 ° dürfen Dachleitern nicht verwendet werden.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12108520","since":"1995-01-01"} -->
+<!-- {"label":"§ 90","id":"NOR40161944","since":"2014-05-01","amended_by":"BGBl. II Nr. 77/2014"} -->
 
 **Arbeiten auf nicht durchbruchsicheren Dachflächen**
 § 90. (1) Nicht durchbruchsichere Dachflächen dürfen nur betreten werden, wenn Sicherungsmaßnahmen nach Abs. 2 bis 7 getroffen sind.
@@ -1071,13 +963,13 @@ zur Auftreffläche.
 - 1. Unterdachkonstruktionen, wie volle Schalung, Unterspanntafeln oder korrosionsbeständiges Maschendrahtgitter,
 - 2. Lauf- und Arbeitsstege,
 - 3. Dachleitern.
-(3) Lauf- und Arbeitsstege müssen bei Dachneigungen bis 20 Grad und bei einer Verlegerichtung der Eindeckungselemente parallel zum Dachsaum mit einer Breite von mindestens 25 cm verlegt sein. In den übrigen Fällen müssen sie mit einer Breite von mindestens 50 cm verlegt sein. Beträgt die Dachneigung mehr als 20 Grad, müssen Lauf- und Arbeitsstege gegen unbeabsichtigtes Verschieben bzw. Abrutschen gesichert sein. Sie müssen bei einer Dachneigung von mehr als 10 Grad mit Trittleisten und bei einer Dachneigung von mehr als 30 Grad mit Stufen versehen sein.
-(4) Dachleitern dürfen ohne zusätzliche Maßnahmen gegen Durchbrechen bei Dachneigungen von 20 Grad bis 75 Grad verwendet werden. Bei Dachneigungen unter 20 Grad dürfen sie nur verwendet werden, wenn durch geeignete Maßnahmen, wie Unterspanntafeln, ein Durchbrechen zwischen den Sprossen vermieden wird.
+(3) Lauf- und Arbeitsstege müssen bei Dachneigungen bis 20 ° und bei einer Verlegerichtung der Eindeckungselemente parallel zum Dachsaum mit einer Breite von mindestens 25 cm verlegt sein. In den übrigen Fällen müssen sie mit einer Breite von mindestens 50 cm verlegt sein. Beträgt die Dachneigung mehr als 20 °, müssen Lauf- und Arbeitsstege gegen unbeabsichtigtes Verschieben bzw. Abrutschen gesichert sein. Sie müssen bei einer Dachneigung von mehr als 10 ° mit Trittleisten und bei einer Dachneigung von mehr als 30 ° mit Stufen versehen sein.
+(4) Dachleitern dürfen ohne zusätzliche Maßnahmen gegen Durchbrechen bei Dachneigungen von 20 ° bis 75 ° verwendet werden. Bei Dachneigungen unter 20 ° dürfen sie nur verwendet werden, wenn durch geeignete Maßnahmen, wie Unterspanntafeln, ein Durchbrechen zwischen den Sprossen vermieden wird.
 (5) Beträgt die Absturzhöhe ins Innere des Bauwerkes mehr als 5,00 m, ist eine der folgenden Schutzmaßnahmen gegen Absturz zu treffen:
 - 1. Unterdachkonstruktionen nach Abs. 2 Z 1,
 - 2. Fanggerüste nach § 59 Abs. 2 bis 5,
 - 3. Auffangnetze nach § 10 Abs. 2,
-- 4. die Sicherung der Arbeitnehmer durch Anseilen, wenn geeignete Anschlagpunkte zur Verfügung stehen.
+- 4. die Sicherung der Arbeitnehmer durch Absturzsicherungssysteme als persönliche Schutzausrüstung, wenn geeignete Anschlagpunkte zur Verfügung stehen.
 (6) Der Gefahrenbereich unterhalb von nicht durchbruchsicheren Dachflächen muß entsprechend abgesperrt und durch Warnschilder gekennzeichnet sein.
 (7) Bei Ausführung von Maurer-, Verputz-, Gerüst- und ähnlichen Arbeiten auf nicht durchbruchsicheren Dachflächen, bei denen zu erwarten ist, daß durch die Art der Arbeiten größere Belastungen auftreten, müssen die Arbeitsplätze und Verkehrswege so hergestellt und gestaltet sein, als ob das Dach nicht eingedeckt wäre.
 
@@ -1098,7 +990,7 @@ zur Auftreffläche.
 (Anm.: Abs. 9 aufgehoben durch BGBl. II Nr. 313/2002)
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR12108522","since":"1995-01-01"} -->
+<!-- {"label":"§ 92","id":"NOR40161945","since":"2014-05-01","amended_by":"BGBl. II Nr. 77/2014"} -->
 
 **Schornsteinreinigungsarbeiten**
 § 92. (1) Vor der erstmaligen Reinigung von Schornsteinen ist zu prüfen, ob im vorgesehenen Arbeits- und Verkehrsbereich Anlagen, wie elektrische Anlagen, Antennen, Rohrleitungen oder maschinelle Anlagen, vorhanden sind, durch die Arbeitnehmer gefährdet werden können. Sind solche Anlagen vorhanden, müssen mit dem Eigentümer oder Betreiber dieser Anlagen die erforderlichen Sicherungsmaßnahmen festgelegt werden. Reinigungsarbeiten dürfen erst ausgeführt werden, nachdem die erforderlichen Sicherungsmaßnahmen durchgeführt wurden.
@@ -1111,7 +1003,7 @@ haben.
 - 1. bei seitlich oberhalb der Mündung des Schornsteines geführten Leitungen 50 cm,
 - 2. bei seitlich unterhalb der Mündung des Schornsteines geführten Leitungen 20 cm.
 (4) Schornsteine dürfen von innen befahren werden, wenn an ihrer Sohle eine Einstiegsöffnung von mindestens 60 x 60 cm vorhanden ist. Schornsteine dürfen nur dann innen bestiegen und befahren werden, wenn sich in den angeschlossenen Feuerstätten kein Feuer befindet. Automatisch anfahrende Feuerstätten müssen außer Betrieb gesetzt und gegen unbeabsichtigtes Wiedereinschalten gesichert sein. Schornsteine sind vor dem Besteigen und Befahren zu belüften.
-(5) Wenn für die Durchführung von Schornsteinreinigungsarbeiten keine mit Absturzsicherungen gemäß § 8 versehenen Standplätze und Zugänge zu diesen vorhanden sind, müssen die Arbeitnehmer in sonstiger geeigneter Weise gesichert sein. Als geeignete Sicherung gilt insbesondere das Anseilen der Arbeitnehmer an einem am Dach montierten hiefür vorgesehenen gespannten Stahldrahtseil.
+(5) Wenn für die Durchführung von Schornsteinreinigungsarbeiten keine mit Absturzsicherungen gemäß § 8 versehenen Standplätze und Zugänge zu diesen vorhanden sind, müssen die Arbeitnehmer in sonstiger geeigneter Weise durch persönliche Schutzausrüstung gegen Absturz gesichert sein. Als geeignete Sicherung gilt insbesondere die Befestigung der persönlichen Schutzausrüstung der Arbeitnehmer gegen Absturz an einem am Dach montierten hiefür vorgesehenen gespannten Stahldrahtseil.
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR12108523","since":"1995-01-01"} -->
@@ -1129,7 +1021,7 @@ haben.
 (2) Die Übersendung gemäß Abs. 1 ist nicht erforderlich, wenn keine besonderen Stützungs- und Sicherungsmaßnahmen oder Arbeitsanweisungen erforderlich sind.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR12108525","since":"1995-01-01"} -->
+<!-- {"label":"§ 95","id":"NOR40161946","since":"2014-05-01","amended_by":"BGBl. II Nr. 77/2014"} -->
 
 **Allgemeines**
 § 95. (1) Bei der Durchführung von Untertagebauarbeiten sind die aufgrund des geotechnischen Gutachtens festgelegten Stützungs- und Sicherungsmaßnahmen einzuhalten.
@@ -1141,17 +1033,17 @@ ist unverzüglich die überwachende fachkundige Person nach Abs. 2 beizuziehen. 
 (4) Der Ausbruch darf nur in solcher Fläche und Tiefe erfolgen, daß die notwendigen Stützungsmaßnahmen der Hohlraumflächen innerhalb der Standzeit des Umgebungsgebirges sicher durchgeführt werden können.
 (5) Zur Herstellung von Spritzbeton sind quarzarme, nach Möglichkeit quarzfreie Zuschlagstoffe und Bindemittel zu verwenden. Spritzbetonarbeiten dürfen nur von geeigneten zuverlässigen Personen ausgeführt werden, die in der Bedienung und Wartung der Betonspritzmaschine unterwiesen und mit der Arbeitsweise vertraut sind.
 (6) Bohrarbeiten, Sicherungsarbeiten gegen Hereinbrechen von Material und ähnliche Arbeiten dürfen nur von sicheren Standplätzen aus, wie Plattformen oder beweglichen Arbeitskörben, ausgeführt werden. Werden dabei Plattformen oder Arbeitskörbe an Ladeschaufeln von Ladegeräten oder Baggern befestigt, dürfen hiezu nur solche Ladegeräte oder Bagger mit ausreichender Standsicherheit verwendet werden, die mit entsprechenden Steuerelementen und Einrichtungen für gesicherte Bewegungen der Standplätze ausgestattet sind, wie Steuerelemente ohne Selbsthaltung (Totmannsteuerung) und Hubeinrichtungen mit Parallelführung der Standplätze.
-(7) Standplätze gemäß Abs. 6 müssen eine ebene und trittsichere Standfläche haben und mit einem ausreichenden, mindestens 1,90 m hohen, lotrechten stabilen Rahmen zur Sicherung der angehobenen Arbeitnehmer gegen Einquetschen ausgerüstet sein. Zur Sicherung gegen Absturz müssen abweichend von § 8 Brustwehren oder geeignete Anschlagpunkte vorhanden sein, an denen sich die Arbeitnehmer gemäß § 30 sicher anseilen. Bei Gefahr von herabfallendem Ausbruchmaterial ist ein Schutzdach mit durchschlagsicherem Belag zu errichten.
+(7) Standplätze gemäß Abs. 6 müssen eine ebene und trittsichere Standfläche haben und mit einem ausreichenden, mindestens 1,90 m hohen, lotrechten stabilen Rahmen zur Sicherung der angehobenen Arbeitnehmer gegen Einquetschen ausgerüstet sein. Zur Sicherung gegen Absturz müssen abweichend von § 8 Brustwehren oder geeignete Anschlagpunkte vorhanden sein, an denen sich die Arbeitnehmer durch persönliche Schutzausrüstung gegen Absturz sichern. Bei Gefahr von herabfallendem Ausbruchmaterial ist ein Schutzdach mit durchschlagsicherem Belag zu errichten.
 (8) Bei Vortrieben durch Sprengen sind Sprengstoffe einzusetzen, die in den Schwaden einen möglichst geringen Anteil von giftigen Gasen aufweisen, wie Emulsions-Slurrys.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40112440","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
+<!-- {"label":"§ 96","id":"NOR40161947","since":"2014-05-01","amended_by":"BGBl. II Nr. 77/2014"} -->
 
 **Bewetterung**
 § 96. (1) Bei Untertagebauarbeiten ist für eine ausreichende, gleichmäßige und möglichst zugfreie Belüftung (Bewetterung) der Arbeitsplätze und Verkehrswege zu sorgen. Die Bewetterung ist als ausreichend anzusehen, wenn
 - 1. ein Volumenanteil des Sauerstoffes in der Atemluft von mehr als 19% vorhanden ist,
 - 2. eine gefährliche oder in anderer Weise für die Gesundheit nachteilige Konzentration gesundheitsgefährdender Stoffe, wie Kohlenmonoxid, Stickoxid, Schwefeldioxid oder lungengängiger Quarz- oder Silikatstaub, im Sinne des § 21 Abs. 3 vermieden wird und
-- 3. (Anm.: aufgehoben durch BGBl. II Nr. 309/2004)
+(Anm.: Z 3 aufgehoben durch BGBl. II Nr. 309/2004)
 - 4. die in Brusthöhe gemessene Luftgeschwindigkeit mindestens 0,20 m/s beträgt.
 (2) Bei der Bemessung der Bewetterung nach Abs. 1 ist zusätzlich zu berücksichtigen, daß für jeden in Untertagebauten beschäftigten Arbeitnehmer eine Frischluftmenge von mindestens 2 m3/min und für jeden eingesetzten Verbrennungsmotor mindestens 4 m3/min pro kW Nennleistung zugeführt werden muß.
 (3) Die Behörde kann geringere Frischluftmengen als die in Abs. 2 genannten zulassen, wenn entsprechend einem von einer fachkundigen Person erstellten Nachweis sichergestellt ist, daß durch geeignete Maßnahmen, wie die Verwendung von schadstoffarmen Motoren und Sprengstoffen, dem zusätzlichen Einbau von Ventilatoren und Auslässen in den Luttenleitungen, sowie einem koordinierten Geräteeinsatz, die in Abs. 1 Z 1 und 2 angeführten Werte jederzeit eingehalten werden.
@@ -1159,10 +1051,10 @@ ist unverzüglich die überwachende fachkundige Person nach Abs. 2 beizuziehen. 
 (5) Die Einhaltung der in den Abs. 1 Z 1 und 2 angeführten Werte, insbesondere für Sauerstoff, Kohlenmonoxid und Stickstoffdioxid, ist durch Messungen zu kontrollieren, die mindestens einmal täglich, bei Sprengvortrieb jedenfalls nach jedem Abschlag, durchzuführen sind. Die Einhaltung des im Abs. 1 Z 4 angeführten Wertes ist durch Messungen zu kontrollieren, die mindestens einmal wöchentlich durchzuführen sind. Die Einhaltung des in Abs. 1 Z 2 angeführten Wertes für Staub ist
 - 1. durch eine Erstmessung, die nach erfolgter Lüftungsinstallation, längstens aber bei einer Vortriebslänge des Tunnels oder Stollens von 70 m durchzuführen ist, und
 - 2. durch weitere Messungen, die in Abhängigkeit von den geologischen Verhältnissen und der vorangegangenen Messung, im Regelfall alle 2 Monate durchzuführen sind, zu kontrollieren. Über diese Messungen sind Aufzeichnungen zu führen.
-(6) (Anm.: aufgehoben durch BGBl. II Nr. 309/2004)
-(7) (Anm.: aufgehoben durch BGBl. II Nr. 358/2004)
-(8) Zeigen die Meßwerte gemäß Abs. 5 eine Überschreitung der in den Abs. 1 Z 1 und 2 angeführten Werte, dürfen die Arbeitsplätze vor Ort erst betreten werden, wenn durch entsprechende technische Maßnahmen, wie eine verstärkte Bewetterung oder Besprühung des Haufwerks zur Staubvermeidung, die angeführten Werte unterschritten sind. Abweichend hievon dürfen, wenn trotz dieser technischen Maßnahmen der in der Grenzwerteverordnung in der jeweils geltenden Fassung verlautbarte MAK-Wert für Quarzstaub überschritten wird, Arbeitnehmer die Arbeitsplätze vor Ort betreten, wenn sie mit geeigneten Feinstaubfiltermasken ausgerüstet sind.
-(9) (Anm.: aufgehoben durch BGBl. II Nr. 309/2004)
+(Anm.: Abs. 6 aufgehoben durch BGBl. II Nr. 309/2004)
+(Anm.: Abs. 7 aufgehoben durch BGBl. II Nr. 358/2004)
+(8) Zeigen die Meßwerte gemäß Abs. 5 eine Überschreitung der in den Abs. 1 Z 1 und 2 angeführten Werte, dürfen die Arbeitsplätze vor Ort erst betreten werden, wenn durch entsprechende technische Maßnahmen, wie eine verstärkte Bewetterung oder Besprühung des Haufwerks zur Staubvermeidung, die angeführten Werte unterschritten sind. Abweichend hievon dürfen, wenn trotz dieser technischen Maßnahmen der in der Grenzwerteverordnung in der jeweils geltenden Fassung verlautbarte MAK-Wert für Quarzstaub überschritten wird, Arbeitnehmer die Arbeitsplätze vor Ort betreten, wenn sie mit geeigneter persönlicher Schutzausrüstung (Atemschutz) ausgerüstet sind.
+(Anm.: Abs. 9 aufgehoben durch BGBl. II Nr. 309/2004)
 
 ## § 98
 <!-- {"label":"§ 98","id":"NOR40112441","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
@@ -1260,12 +1152,12 @@ vorhanden sind.
 (6) Im Bereich vor Ort müssen bei Untertagebauten von mehr als 500 m Länge geeignete Abortanlagen, bei Tunneln von mehr als 500 m Länge darüber hinaus geeignete Aufenthaltsräume zur Verfügung gestellt werden.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR12108536","since":"1995-01-01"} -->
+<!-- {"label":"§ 106","id":"NOR40161948","since":"2014-05-01","amended_by":"BGBl. II Nr. 77/2014"} -->
 
 **14. ABSCHNITT**
 **Wasserbauarbeiten**
 **Allgemeines**
-§ 106. (1) Bei Arbeiten an, über oder in Gewässern sind, sofern Ertrinkungsgefahr auftreten kann, nach Möglichkeit des Schwimmens kundige Personen zu beschäftigen. Es müssen überdies geeignete Schutz- und Rettungsausrüstungen, wie Schwimmwesten, Schwimmkragen, Rettungsringe, Seile, Wurfleinen oder Haken, erforderlichenfalls auch Fangnetze oder Boote, bereitgestellt sein. Bei solchen Arbeiten müssen mit der Handhabung dieser Schutz- und Rettungsausrüstungen unterwiesene Personen in ausreichender Zahl einsatzbereit anwesend sein. Mindestens eine Person muß die für die Durchführung der Wiederbelebung von im Wasser verunglückten Personen notwendigen Kenntnisse besitzen.
+§ 106. (1) Bei Arbeiten an, über oder in Gewässern sind, sofern Ertrinkungsgefahr auftreten kann, nach Möglichkeit des Schwimmens kundige Personen zu beschäftigen. Es müssen überdies geeignete persönliche Schutzausrüstungen zum Schutz gegen Ertrinken (Rettungs-, Schwimmwesten, Rettungskombinationen, Schwimmhilfen) sowie Rettungsausrüstungen wie Rettungsringe, Seile, Wurfleinen oder Haken, erforderlichenfalls auch Fangnetze oder Boote, bereitgestellt sein. Bei solchen Arbeiten müssen mit der Handhabung dieser Schutz- und Rettungsausrüstungen unterwiesene Personen in ausreichender Zahl einsatzbereit anwesend sein. Mindestens eine Person muß die für die Durchführung der Wiederbelebung von im Wasser verunglückten Personen notwendigen Kenntnisse besitzen.
 (2) Vor Beginn der Arbeiten nach Abs. 1 sind die Arbeitnehmer in der Handhabung der Schutz- und Rettungsausrüstungen sowie über das richtige Verhalten bei Unfällen zu unterweisen. Mit diesen Ausrüstungen sind mindestens einmal jährlich Übungen durchzuführen. Über die Unterweisungen und Übungen sind Vormerke zu führen.
 (3) Bei Arbeiten über oder an Flüssen mit starker Strömung und in sonstigen Fällen einer erhöhten Gefährdung, wie bei Arbeiten in der Nähe von überströmten Wehrverschlüssen, müssen geeignete (selbstaufblasende) Schwimmwesten getragen, Schutzmaßnahmen gegen Absturz im Sinne des § 7 getroffen und Motorboote bereitgestellt sein, die während der Dauer der Arbeiten besetzt sein müssen.
 (4) Arbeiten im unmittelbaren Bereich von in Betrieb befindlichen Wasserstollen und von Wassergerinnen oder Leitungen mit erheblicher Sogwirkung dürfen erst begonnen werden, wenn diese abgesperrt oder andere geeignete Schutzmaßnahmen, die ein Abstürzen und Abtreiben von Personen verhindern, getroffen sind. Die Einhaltung dieser Schutzmaßnahmen während der gesamten Dauer der Arbeiten muß sichergestellt sein.
@@ -1281,15 +1173,15 @@ vorhanden sind.
 (3) Bereiche, von denen Absturzgefahr ins Wasser besteht, wie an Arbeitsplattformen, müssen soweit möglich mit standsicheren Geländern umwehrt sein. Deckluken, Bunkerlöcher und sonstige Öffnungen sind, ausgenommen die Zeit ihrer Benützung, verschlossen zu halten.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR12108538","since":"1995-01-01"} -->
+<!-- {"label":"§ 108","id":"NOR40161949","since":"2014-05-01","amended_by":"BGBl. II Nr. 77/2014"} -->
 
-15. ABSCHNITT
+**15. ABSCHNITT**
 **Bau- und Erhaltungsarbeiten bei Eisenbahnanlagen und auf Straßen mit Fahrzeugverkehr**
 **Bau- und Erhaltungsarbeiten bei Eisenbahnanlagen**
 § 108. (1) Bau- und Erhaltungsarbeiten im Bereich von Gleisen von in Betrieb befindlichen Eisenbahnen sind unter Bedachtnahme auf die besonderen Gefahren des Eisenbahnbetriebes auszuführen. Werden Arbeiten im Gefährdungsbereich von in Betrieb befindlichen Gleisen durchgeführt und wird die Sicherheit der in diesem Bereich tätigen Arbeitnehmer nicht auf andere Weise sichergestellt, sind geeignete Sicherungsposten einzusetzen, soweit nicht Sicherungsposten vom Bahnbetreiber beigestellt werden.
 (2) Mit Arbeiten im Gleisbereich darf erst begonnen werden, nachdem ein Aufsichtsorgan des Bahnbetreibers hiezu nachweislich die Bewilligung erteilt hat und die erforderlichen Sicherungsposten die Sicherung der Arbeitnehmer übernommen haben. Den Anordnungen der Aufsichtsorgane und der Sicherungsposten des Bahnbetreibers hinsichtlich der besonderen Gefahren des Eisenbahnbetriebes ist Folge zu leisten.
 (3) Vor Beginn der Arbeiten im Gleisbereich von in Betrieb befindlichen Eisenbahnen sind die Arbeitnehmer auf der Baustelle über die Gefahren durch den Bahnbetrieb und deren Abwendung nachweislich zu unterweisen. Die Arbeitnehmer sind insbesondere über den Ort, an dem sie bei Annäherung von Schienenfahrzeugen vor diesen Schutz finden können, sowie über die Bedeutung der Warnsignale zu unterrichten.
-(4) Sicherungsposten und alle im Bereich der Gleisanlagen Beschäftigten müssen Warnbekleidung tragen. Sicherungsposten dürfen während des Einsatzes keine anderen Tätigkeiten ausüben, durch die ihre Aufgabe als Sicherungsposten beeinträchtigt wird. Sicherungsposten müssen mit entsprechenden Einrichtungen zur Abgabe von Warnsignalen ausgerüstet sein, sie haben die im Bereich der Baustelle tätigen Arbeitnehmer vor Gefahren rechtzeitig zu warnen. Die erforderlichen Schutzmaßnahmen sind im Einvernehmen mit dem örtlich Aufsichtsführenden des Bahnbetreibers anzuordnen.
+(4) Sicherungsposten und alle im Bereich der Gleisanlagen Beschäftigten müssen geeignete persönliche Schutzausrüstung (insbesondere Warnkleidung) tragen. Sicherungsposten dürfen während des Einsatzes keine anderen Tätigkeiten ausüben, durch die ihre Aufgabe als Sicherungsposten beeinträchtigt wird. Sicherungsposten müssen mit entsprechenden Einrichtungen zur Abgabe von Warnsignalen ausgerüstet sein, sie haben die im Bereich der Baustelle tätigen Arbeitnehmer vor Gefahren rechtzeitig zu warnen. Die erforderlichen Schutzmaßnahmen sind im Einvernehmen mit dem örtlich Aufsichtsführenden des Bahnbetreibers anzuordnen.
 (5) Bei Annäherung eines Schienenfahrzeuges darf der Gleisbereich nur nach der Seite verlassen werden, die vor Beginn der Arbeiten festgelegt worden ist. Der Gleisbereich darf erst wieder betreten werden, wenn der Sicherungsposten das Wiederbetreten erlaubt hat.
 (6) Bei schlechter Sicht, bei der die Sicherung der Arbeitnehmer durch die Sicherungsposten nicht gewährleistet ist, dürfen Arbeiten nur durchgeführt werden, wenn die Gleise gesperrt sind oder von den Sichtverhältnissen unabhängige Sicherungseinrichtungen, wie signalabhängige Arbeitsplatzsicherungsanlagen, vorhanden sind.
 (7) Bauteile, Baustoffe, Werkzeuge und Geräte müssen so gelagert werden, daß sie von Schienenfahrzeugen nicht erfaßt werden können. In Rettungsnischen dürfen keine Lagerungen vorgenommen werden.
@@ -1297,11 +1189,11 @@ vorhanden sind.
 (9) Gerüste, die sich im Bereich von Gleisanlagen befinden, müssen so aufgestellt sein, daß sie von Schienenfahrzeugen nicht erfaßt werden können. Die Gerüste müssen so bemessen und aufgestellt sein, daß ihre Standsicherheit auch durch vorbeifahrende Schienenfahrzeuge nicht gefährdet ist.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40125746","since":"2011-02-01","amended_by":"BGBl. II Nr. 3/2011"} -->
+<!-- {"label":"§ 109","id":"NOR40161950","since":"2014-05-01","amended_by":"BGBl. II Nr. 77/2014"} -->
 
 **Bau- und Erhaltungsarbeiten auf Straßen mit Fahrzeugverkehr**
 § 109. (1) Bau und Erhaltungsarbeiten auf Straßen mit Fahrzeugverkehr dürfen nur durchgeführt werden, wenn die zum Schutz der Arbeitnehmer vor dem Fahrzeugverkehr erforderlichen Maßnahmen, insbesondere Verkehrssicherungsmaßnahmen wie die Anbringung von Verkehrszeichen und Absperreinrichtungen, im Einklang mit den verkehrsrechtlichen Vorschriften getroffen sind.
-(2) Die bei Bau- und Erhaltungsarbeiten auf Straßen mit Fahrzeugverkehr beschäftigten Arbeitnehmer müssen mit geeigneter Warnbekleidung ausgestattet sein.
+(2) Die bei Bau- und Erhaltungsarbeiten auf Straßen mit Fahrzeugverkehr beschäftigten Arbeitnehmer müssen mit geeigneter persönlicher Schutzausrüstung (insbesondere Warnkleidung) ausgestattet sein.
 
 ## § 110
 <!-- {"label":"§ 110","id":"NOR40079305","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
@@ -1413,16 +1305,16 @@ beträgt.
 (7) Bei den maschinellen Einrichtungen dürfen während des Einschlagens nur die für die Bedienung notwendigen Arbeitnehmer anwesend sein. Alle übrigen Arbeitnehmer haben sich außerhalb des Gefahrenbereiches aufzuhalten.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR12108549","since":"1995-01-01"} -->
+<!-- {"label":"§ 119","id":"NOR40161951","since":"2014-05-01","amended_by":"BGBl. II Nr. 77/2014"} -->
 
 **Abbruch durch Demontage**
 § 119. (1) Der Abbruch durch Demontage hat im Regelfall in umgekehrter Reihenfolge wie bei der Montage zu erfolgen, indem die Verbindungen der einzelnen Konstruktionsteile gelöst oder durch Sägen oder thermisch getrennt werden.
 (2) Die zu demontierenden Konstruktionsteile müssen so fixiert oder an Hebezeugen mit Anschlagmitteln gesichert sein, daß sie nach dem Lösen oder Trennen der Verbindungen nicht gefahrbringend abstürzen oder ausschwingen.
 (3) Beim thermischen Trennen müssen den Arbeitnehmern als persönliche Schutzausrüstung zur Verfügung gestellt werden:
-- 1. Sicherheitsstiefel,
-- 2. Schutzanzüge aus schwer entflammbaren Materialien, bei beengten Platzverhältnissen darüber hinaus noch Lederschürzen,
+- 1. Fuß- und Beinschutz,
+- 2. Schutzkleidung aus schwer entflammbaren Materialien, bei beengten Platzverhältnissen darüber hinaus noch Lederschürzen,
 - 3. Schutzhandschuhe mit Stulpen aus schwer entflammbaren Materialien und
-- 4. Schutzhelme mit Nackenschirm und Gesichtsschutz.
+- 4. Kopf- und Nackenschutz, Augen- und Gesichtsschutz.
 (4) Beim thermischen Trennen ist besonders darauf zu achten, daß im Arbeitsbereich befindliche brennbare Baustoffe nicht in Brand gesetzt werden. Erforderlichenfalls sind eine ausreichende Anzahl von geeigneten Handfeuerlöschern oder ein unter Druck stehender Wasserschlauch für Löschzwecke bereitzuhalten und Brandwachen einzurichten.
 (5) Sofern beim thermischen Trennen der Boden unterhalb der Arbeitsfläche brennbar ist, muß er mit Blechen abgedeckt werden, auf die eine Schicht Sand aufzubringen ist, oder es müssen andere gleichwertige Maßnahmen getroffen werden.
 (6) Bei Anwendung des thermischen Trennverfahrens in geschlossenen oder engen Räumen sind Maßnahmen zu treffen, die eine gesundheitsgefährdende Anreicherung von Gasen und Dämpfen im Arbeitsbereich verhindern. An Arbeitsplätzen, an denen eine Anreicherung von Gasen zu erwarten ist, sind für die Gaszufuhr Panzerschläuche zu verwenden.
@@ -1443,14 +1335,14 @@ beträgt.
 (7) Sofern Schüttgut in Einrichtungen, wie Silos oder Bunkern, zur Bildung von Stauungen, Brücken oder Ansätzen neigt, müssen zur Beseitigung der Störungen oder zum Lockern des Schüttgutes entsprechende Vorrichtungen vorhanden oder geeignete Geräte beigestellt sein. Diese Vorrichtungen oder Geräte müssen in der Regel ein Beseitigen von Störungen von außen ermöglichen. Arbeitnehmer dürfen sich im Inneren von solchen Einrichtungen nicht unterhalb von anstehendem oder haftendem Schüttgut aufhalten. Solches Schüttgut darf nur von oben her gelöst oder beseitigt werden. Während des Abziehens von losem Material aus Bunkern oder Silos ist das Befahren unzulässig.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40054941","since":"2004-08-01","amended_by":"BGBl. II Nr. 309/2004"} -->
+<!-- {"label":"§ 122","id":"NOR40161952","since":"2014-05-01","amended_by":"BGBl. II Nr. 77/2014"} -->
 
 **Einsteigen**
 § 122. (1) Das Einsteigen in Einrichtungen gemäß § 120 Abs. 1 ist nur unter Anwendung entsprechender Schutzmaßnahmen zulässig. Als Schutzmaßnahmen sind insbesondere das Einblasen von Frischluft möglichst in die Nähe des Arbeitsplatzes, eine ausreichende, allenfalls mechanische Lüftung der Betriebseinrichtung und das Bereitstellen von geeigneten Atemschutzgeräten außerhalb der Betriebseinrichtung anzuwenden. Das Einblasen von Sauerstoff zur Belüftung ist verboten.
-(2) Sofern nicht auszuschließen ist, daß in der Einrichtung ein Sauerstoffmangel oder eine Konzentration von Gasen, Dämpfen oder Schwebstoffen gesundheitsgefährdender Arbeitsstoffe im Sinne des § 21 Abs. 3 auftreten kann, darf das Einsteigen nur mit einem geeigneten Atemschutzgerät und erforderlichenfalls mit einer geeigneten Schutzkleidung erfolgen.
-(3) An der Einstiegstelle muß außerhalb der Einrichtung während der Dauer des Befahrens eine mit den Arbeiten vertraute und über die in Betracht kommenden Schutz- und Rettungsmaßnahmen unterrichtete Person ständig anwesend sein. Diese Person muß in der Lage sein, den Eingefahrenen, wenn er angeseilt ist, allein zu bergen. Wenn der Einfahrende nicht angeseilt werden kann, wie bei Behinderungen durch Einbauten in der Einrichtung, muß die im ersten Satz genannte Person Hilfe herbeiholen können, ohne sich entfernen zu müssen. In diesem Fall muß, sofern eine Sichtverbindung mit dem Eingefahrenen nicht besteht und eine Verständigung durch Zuruf nicht möglich ist, durch technische Maßnahmen, wie Funk- oder Fernsprechverbindung, eine verläßliche Überwachung des Eingefahrenen möglich sein.
-(4) Der Einfahrende ist, soweit nicht Befahreinrichtungen, wie Arbeitssitze, eingesetzt werden, unter Verwendung eines Sicherheitsgeschirres so anzuseilen, daß eine allenfalls erforderliche Bergung rasch erfolgen kann. Das Seilende ist außerhalb der Einrichtung derart zu befestigen, daß es nicht in diese hineinfallen kann. Schlaffseilbildung ist nach Möglichkeit zu vermeiden. Muß die Bergung nach oben erfolgen, so müssen hiezu erforderlichenfalls geeignete Bergeeinrichtungen, wie Seilwinden oder Hubzüge, beigestellt sein. Sofern die Einrichtung brandgefährliche Stoffe enthält, enthalten hat oder sich solche Stoffe in der Einrichtung ansammeln können, dürfen nur Seile mit ausreichender Hitzebeständigkeit verwendet werden.
-(5) Falls der Einfahrende nicht durch Anseilen gesichert werden kann, müssen geeignete Ausstiegseinrichtungen vorhanden sein, die ein Verlassen der Einrichtung auch ohne fremde Hilfe ermöglichen.
+(2) Sofern nicht auszuschließen ist, daß in der Einrichtung ein Sauerstoffmangel oder eine Konzentration von Gasen, Dämpfen oder Schwebstoffen gesundheitsgefährdender Arbeitsstoffe im Sinne des § 21 Abs. 3 auftreten kann, darf das Einsteigen nur mit geeigneter persönlicher Schutzausrüstung (Atemschutz, erforderlichenfalls Schutzkleidung) erfolgen.
+(3) An der Einstiegstelle muß außerhalb der Einrichtung während der Dauer des Befahrens eine mit den Arbeiten vertraute und über die in Betracht kommenden Schutz- und Rettungsmaßnahmen unterrichtete Person ständig anwesend sein. Diese Person muß in der Lage sein, den Eingefahrenen, wenn er durch geeignete persönliche Schutzausrüstung gegen Absturz, Ertrinken und Versinken gesichert ist, allein zu bergen. Wenn der Einfahrende nicht durch die persönliche Schutzausrüstung gesichert werden kann, wie bei Behinderungen durch Einbauten in der Einrichtung, muß die im ersten Satz genannte Person Hilfe herbeiholen können, ohne sich entfernen zu müssen. In diesem Fall muß, sofern eine Sichtverbindung mit dem Eingefahrenen nicht besteht und eine Verständigung durch Zuruf nicht möglich ist, durch technische Maßnahmen, wie Funk- oder Fernsprechverbindung, eine verläßliche Überwachung des Eingefahrenen möglich sein.
+(4) Der Einfahrende ist, soweit nicht Befahreinrichtungen, wie Arbeitssitze, eingesetzt werden, unter Verwendung einer geeigneten persönlichen Schutzausrüstung gegen Absturz, Ertrinken oder Versinken so zu sichern, daß eine allenfalls erforderliche Bergung rasch erfolgen kann. Das Seilende ist außerhalb der Einrichtung derart zu befestigen, daß es nicht in diese hineinfallen kann. Schlaffseilbildung ist nach Möglichkeit zu vermeiden. Muß die Bergung nach oben erfolgen, so müssen hiezu erforderlichenfalls geeignete Bergeeinrichtungen, wie Seilwinden oder Hubzüge, beigestellt sein. Sofern die Einrichtung brandgefährliche Stoffe enthält, enthalten hat oder sich solche Stoffe in der Einrichtung ansammeln können, dürfen nur geeignete persönliche Schutzausrüstungen mit ausreichender Hitzebeständigkeit verwendet werden.
+(5) Falls der Einfahrende nicht durch geeignete persönliche Schutzausrüstungen gesichert werden kann, müssen geeignete Ausstiegseinrichtungen vorhanden sein, die ein Verlassen der Einrichtung auch ohne fremde Hilfe ermöglichen.
 (6) Zur Bergung von Eingefahrenen dürfen weitere entsprechend gesicherte und ausgerüstete Personen in die Einrichtung erst dann einsteigen, wenn zur Sicherung dieser Eingefahrenen genügend Personen anwesend sind.
 
 ## § 123
@@ -1464,20 +1356,20 @@ beträgt.
 (3) Die in Einrichtungen nach Abs. 1 tätigen Arbeitnehmer sind mit geeigneten Atemschutzgeräten für die Selbstrettung auszustatten.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR12108555","since":"1995-01-01"} -->
+<!-- {"label":"§ 125","id":"NOR40161953","since":"2014-05-01","amended_by":"BGBl. II Nr. 77/2014"} -->
 
 **Arbeiten mit Blei**
 § 125. (1) Das Auftragen von Farben und Lacken, die einen Massenanteil von mehr als 2% Blei enthalten, im Spritzverfahren ist nicht zulässig.
-(2) Arbeiten, bei denen Bleistaub frei wird, wie beim autogenen Schneiden von minisierten Eisenteilen oder beim Abkratzen von bleihältigen Anstrichen, dürfen nur von Arbeitnehmern durchgeführt werden, die mit Feinstaubfiltermasken mit geeignetem Partikelfilter ausgestattet sind. Ebenso sind alle sonstigen Arbeitnehmer, die der Einwirkung von Bleistaub ausgesetzt sind, mit diesen Filtermasken auszustatten.
-(3) Die mit Arbeiten nach Abs. 2 beschäftigten Arbeitnehmer sind mit Schutzhandschuhen auszustatten, darüber hinaus sind den Arbeitnehmern zur Reinigung warmes, fließendes Wasser und geeignete hautschonende Reinigungsmittel zur Verfügung zu stellen.
+(2) Arbeiten, bei denen Bleistaub frei wird, wie beim autogenen Schneiden von minisierten Eisenteilen oder beim Abkratzen von bleihältigen Anstrichen, dürfen nur von Arbeitnehmern durchgeführt werden, die mit geeigneter persönlicher Schutzausrüstung (Atemschutz, Schutzhandschuhe) ausgestattet sind. Ebenso sind alle sonstigen Arbeitnehmer, die der Einwirkung von Bleistaub ausgesetzt sind, mit geeigneter persönlicher Schutzausrüstung (Atemschutz) auszustatten.
+(3) Darüber hinaus sind den mit Arbeiten nach Abs. 2 beschäftigten Arbeitnehmern zur Reinigung warmes fließendes Wasser und geeignete Hautmittel (Hautschutz-, Hautreinigungs-, Hautpflegemittel) zur Verfügung zu stellen.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR12108556","since":"1995-01-01"} -->
+<!-- {"label":"§ 126","id":"NOR40161954","since":"2014-05-01","amended_by":"BGBl. II Nr. 77/2014"} -->
 
 **Sandstrahlen**
 § 126. (1) Sandstrahlen ist die Bearbeitung von Oberflächen von Bauteilen, bei der Strahlmittel mit hoher Geschwindigkeit auf die Bauteile geschleudert werden.
 (2) Strahlmittel, die einen Masseanteil von mehr als 2% Quarz enthalten, dürfen zum Strahlen nicht verwendet werden.
-(3) Die mit den Strahlarbeiten beschäftigten Arbeitnehmer sowie Arbeitnehmer, die der Einwirkung des Staubes ausgesetzt sind, müssen mit von der Umgebungsluft unabhängigen Atemschutzgeräten und mit Schutzanzügen ausgestattet sein. Können derartige Atemschutzgeräte aus besonderen Gründen, wie bei beengten Platzverhältnissen, nicht getragen werden, sind den Arbeitnehmern Filtergeräte mit geeignetem Partikelfilter zur Verfügung zu stellen.
+(3) Die mit den Strahlarbeiten beschäftigten Arbeitnehmer, sowie Arbeitnehmer, die der Einwirkung des Staubes ausgesetzt sind, müssen mit geeigneter persönlicher Schutzausrüstung (Atemschutz, Schutzkleidung) ausgestattet sein.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR40044999","since":"2003-09-13","amended_by":"BGBl. II Nr. 425/2003"} -->
@@ -1684,33 +1576,33 @@ nicht gefährdet werden.
 (9) Bei Eisenbiegemaschinen ist darauf zu achten, daß Arbeitnehmer durch die zu verformenden Bewehrungseisen nicht eingeklemmt oder verletzt werden.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR12108580","since":"1995-01-01"} -->
+<!-- {"label":"§ 150","id":"NOR40161955","since":"2014-05-01","amended_by":"BGBl. II Nr. 77/2014"} -->
 
 **III. HAUPTSTÜCK**
 **Instandhaltung, Prüfung, Reinigung und Unterweisung**
 **Instandhaltung**
-§ 150. Arbeitsplätze und die Zugänge zu diesen, Betriebseinrichtungen, sonstige mechanische Einrichtungen, Betriebsmittel, Aufenthaltsräume, Unterkünfte, sanitäre Einrichtungen sowie die Schutzausrüstung und sonstige Einrichtungen oder Gegenstände für den Schutz der Arbeitnehmer sind in gutem und sicherem Zustand zu erhalten.
+§ 150. Arbeitsplätze und die Zugänge zu diesen, Betriebseinrichtungen, sonstige mechanische Einrichtungen, Betriebsmittel, Aufenthaltsräume, Unterkünfte, sanitäre Einrichtungen sowie sonstige Einrichtungen oder Gegenstände für den Schutz der Arbeitnehmer sind in gutem und sicherem Zustand zu erhalten.
 
 ## § 151
-<!-- {"label":"§ 151","id":"NOR40034995","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
+<!-- {"label":"§ 151","id":"NOR40161956","since":"2014-05-01","amended_by":"BGBl. II Nr. 77/2014"} -->
 
 **Prüfungen**
-§ 151. (1) Betriebseinrichtungen, sonstige mechanische Einrichtungen, Betriebsmittel und Gegenstände der persönlichen Schutzausrüstung, für die im I. oder im II. Hauptstück Prüfungen ihres ordnungsgemäßen Zustands vorgesehen sind, dürfen nur verwendet werden, wenn diese Prüfungen durchgeführt und dabei festgestellte Mängel beseitigt wurden. Die Prüfungen sind von Ziviltechnikern des hiefür in Betracht kommenden Fachgebietes, fachkundigen Organen des Technischen Überwachungsvereines oder von sonstigen geeigneten, fachkundigen und hierzu berechtigten Personen durchzuführen, die auch Betriebsangehörige sein können.
-(2) Soweit in den Arbeitnehmerschutzvorschriften für Betriebseinrichtungen, sonstige mechanische Einrichtungen, Betriebsmittel und Gegenstände der persönlichen Schutzausrüstung nicht besondere Abnahmeprüfungen und wiederkehrende Prüfungen vorgeschrieben sind, sind diese in regelmäßigen Abständen, mindestens jedoch einmal jährlich, von dem in Abs. 1 genannten Personenkreis auf ihren ordnungsgemäßen Zustand zu prüfen.
+§ 151. (1) Betriebseinrichtungen, sonstige mechanische Einrichtungen und Betriebsmittel, für die im I. oder im II. Hauptstück Prüfungen ihres ordnungsgemäßen Zustands vorgesehen sind, dürfen nur verwendet werden, wenn diese Prüfungen durchgeführt und dabei festgestellte Mängel beseitigt wurden. Die Prüfungen sind von Ziviltechnikern des hiefür in Betracht kommenden Fachgebietes, fachkundigen Organen des Technischen Überwachungsvereines oder von sonstigen geeigneten, fachkundigen und hierzu berechtigten Personen durchzuführen, die auch Betriebsangehörige sein können.
+(2) Soweit in den Arbeitnehmerschutzvorschriften für Betriebseinrichtungen, sonstige mechanische Einrichtungen und Betriebsmittel nicht besondere Abnahmeprüfungen und wiederkehrende Prüfungen vorgeschrieben sind, sind diese in regelmäßigen Abständen, mindestens jedoch einmal jährlich, von dem in Abs. 1 genannten Personenkreis auf ihren ordnungsgemäßen Zustand zu prüfen.
 
 ## § 153
-<!-- {"label":"§ 153","id":"NOR12108583","since":"1995-01-01"} -->
+<!-- {"label":"§ 153","id":"NOR40161957","since":"2014-05-01","amended_by":"BGBl. II Nr. 77/2014"} -->
 
 **Reinigung**
-§ 153. (1) Für die Reinhaltung der Arbeitsplätze und Zugänge zu diesen, der Betriebseinrichtungen, sonstigen mechanischen Einrichtungen und Betriebsmittel, Aufenthaltsräume, Unterkünfte und sanitären Einrichtungen, der Schutzausrüstung und sonstigen Einrichtungen oder Gegenstände für den Schutz der Arbeitnehmer ist Sorge zu tragen. Sofern gesundheitsgefährdende, brandgefährliche oder explosionsgefährliche Arbeitsstoffe verwendet oder gelagert werden, ist dafür Sorge zu tragen, daß auch Rückstände oder Abfälle derselben bei der Reinigung gefahrlos beseitigt werden.
+§ 153. (1) Für die Reinhaltung der Arbeitsplätze und Zugänge zu diesen, der Betriebseinrichtungen, sonstigen mechanischen Einrichtungen und Betriebsmittel, Aufenthaltsräume, Unterkünfte und sanitären Einrichtungen und sonstigen Einrichtungen oder Gegenstände für den Schutz der Arbeitnehmer ist Sorge zu tragen. Sofern gesundheitsgefährdende, brandgefährliche oder explosionsgefährliche Arbeitsstoffe verwendet oder gelagert werden, ist dafür Sorge zu tragen, daß auch Rückstände oder Abfälle derselben bei der Reinigung gefahrlos beseitigt werden.
 (2) Erforderlichenfalls ist in regelmäßigen Zeitabständen eine Desinfektion der in Abs. 1 angeführten Objekte, Einrichtungen, Mittel oder Gegenstände vorzunehmen.
 
 ## § 154
-<!-- {"label":"§ 154","id":"NOR40086299","since":"2007-02-01","amended_by":"BGBl. II Nr. 13/2007"} -->
+<!-- {"label":"§ 154","id":"NOR40161958","since":"2014-05-01","amended_by":"BGBl. II Nr. 77/2014"} -->
 
 **Unterweisung**
 § 154. (1) Arbeitnehmer müssen vor der erstmaligen Aufnahme der Tätigkeit auf der Baustelle in der sicheren Durchführung der Arbeiten unterwiesen werden. Die Unterweisung hat sich auch auf die fachgerechte Durchführung der Arbeiten zu erstrecken, soweit dies aufgrund des Ausbildungsstandes der Arbeitnehmer im Interesse des Schutzes von Leben und Gesundheit der Arbeitnehmer geboten ist.
-(2) Vor der erstmaligen Heranziehung von Arbeitnehmern zu Arbeiten mit gesundheitsgefährdenden, brandgefährlichen oder explosionsgefährlichen Arbeitsstoffen, ferner zu Arbeitsvorgängen und Arbeitsverfahren, bei denen Einwirkungen durch solche Arbeitsstoffe auftreten können, müssen die Arbeitnehmer insbesondere über die wesentlichen Eigenschaften dieser Arbeitsstoffe, über die von ihnen ausgehenden Gesundheits-, Brand-, Explosions- oder Infektionsgefahren, über die zu beachtenden Schutzmaßnahmen sowie über die allenfalls zu tragende Schutzausrüstung mündlich und erforderlichenfalls auch schriftlich unterwiesen werden. Vom Erzeuger oder Vertreiber den Verpackungen beigegebenen Anleitungen, die bei der Verwendung der Arbeitsstoffe zu beachten sind, wie Sicherheitsdatenblätter, müssen den Arbeitnehmern bekanntgegeben oder ausgefolgt werden.
+(2) Vor der erstmaligen Heranziehung von Arbeitnehmern zu Arbeiten mit gesundheitsgefährdenden, brandgefährlichen oder explosionsgefährlichen Arbeitsstoffen, ferner zu Arbeitsvorgängen und Arbeitsverfahren, bei denen Einwirkungen durch solche Arbeitsstoffe auftreten können, müssen die Arbeitnehmer insbesondere über die wesentlichen Eigenschaften dieser Arbeitsstoffe, über die von ihnen ausgehenden Gesundheits-, Brand-, Explosions- oder Infektionsgefahren und über die zu beachtenden Schutzmaßnahmen mündlich und erforderlichenfalls auch schriftlich unterwiesen werden. Vom Erzeuger oder Vertreiber den Verpackungen beigegebenen Anleitungen, die bei der Verwendung der Arbeitsstoffe zu beachten sind, wie Sicherheitsdatenblätter, müssen den Arbeitnehmern bekanntgegeben oder ausgefolgt werden.
 (3) Vor der erstmaligen Heranziehung von Arbeitnehmern zu Arbeiten an Betriebseinrichtungen, sonstigen mechanischen Einrichtungen und Betriebsmitteln sowie vor der erstmaligen Heranziehung zu Arbeiten, die mit einer besonderen Gefahr für die damit beschäftigten Arbeitnehmer oder für andere Arbeitnehmer verbunden sind, müssen die Arbeitnehmer, sofern sie noch nicht über die geforderten Kenntnisse oder Erfahrungen verfügen, über die Arbeitsweise und ihr Verhalten sowie über die bestehenden oder anzuwendenden Schutzmaßnahmen mündlich und, sofern dies in dieser Verordnung verlangt wird, auch schriftlich unterwiesen werden. Vom Erzeuger oder Vertreiber solcher Einrichtungen und Mittel herausgegebene Bedienungsanleitungen und Wartungsvorschriften sind den Arbeitnehmern bekanntzugeben oder auszufolgen.
 (4) Die Unterweisung hat durch den Arbeitgeber zu erfolgen. Er kann diese Aufgabe der Aufsichtsperson oder sonstigen geeigneten fachkundigen Personen übertragen.
 (5) Die Unterweisung der Arbeitnehmer hat in mündlicher und erforderlichenfalls in schriftlicher Form zu erfolgen. Arbeitnehmer, die der deutschen Sprache nicht hinreichend mächtig sind, müssen in einer Sprache unterwiesen werden, die eine für sie verständliche Unterweisung ermöglicht. Die Unterweisung hat durch geeignete Personen und erforderlichenfalls in schriftlicher Form und bildlicher Darstellung zu erfolgen. Über die Durchführung der Unterweisung sind Aufzeichnungen zu führen. Nach erfolgter Unterweisung ist in geeigneter Form zu prüfen, ob die Unterweisung verstanden wurde. Für eine angemessene Aufsicht, insbesondere bei der erstmaligen Durchführung von Arbeiten, muß gesorgt sein.
@@ -1718,17 +1610,17 @@ nicht gefährdet werden.
 (7) Unterweisungen sind nach Erfordernis, zumindest aber einmal im Kalenderjahr, in dem jeweils gebotenen Umfang zu wiederholen. Ein solches Erfordernis ist jedenfalls bei Änderungen auf der Baustelle gegeben, durch die eine neue Gefährdung für Leben oder Gesundheit der Arbeitnehmer hervorgerufen werden kann. Unterweisungen sind ferner nach Unfällen zu wiederholen, soweit dies zur Verhütung weiterer Unfälle nützlich erscheint. Dies gilt auch nach Ereignissen, die beinahe zu einem Unfall geführt hätten und von denen die Aufsichtsperson oder die für die Unterweisung zuständige Person Kenntnis erhalten hat.
 
 ## § 155
-<!-- {"label":"§ 155","id":"NOR12108585","since":"1995-01-01"} -->
+<!-- {"label":"§ 155","id":"NOR40161959","since":"2014-05-01","amended_by":"BGBl. II Nr. 77/2014"} -->
 
 **IV. HAUPTSTÜCK**
 **Durchführung des Arbeitnehmerschutzes**
 **Besondere Pflichten der Arbeitgeber**
 § 155. (1) Der Arbeitgeber hat dafür zu sorgen, daß den Vorschriften des I., II. und III. Hauptstückes dieser Verordnung sowie den aufgrund dieser Bestimmungen von der Behörde vorgeschriebenen Bedingungen und Auflagen sowie den erteilten Aufträgen sowohl bei der Einrichtung als auch bei der Unterhaltung und Führung der Baustelle entsprochen wird.
-(2) Der Arbeitgeber hat dafür zu sorgen, daß Betriebseinrichtungen, sonstige mechanische Einrichtungen, Betriebsmittel, Gegenstände der persönlichen Schutzausrüstung, Aufenthaltsräume, Unterkünfte sowie sanitäre Einrichtungen in einem den Vorschriften des I., II. und III. Hauptstückes dieser Verordnung entsprechenden Zustand versetzt und in diesem erhalten werden.
+(2) Der Arbeitgeber hat dafür zu sorgen, daß Betriebseinrichtungen, sonstige mechanische Einrichtungen, Betriebsmittel, Aufenthaltsräume, Unterkünfte sowie sanitäre Einrichtungen in einem den Vorschriften des I., II. und III. Hauptstückes dieser Verordnung entsprechenden Zustand versetzt und in diesem erhalten werden.
 (3) Der Arbeitgeber hat das Interesse der Arbeitnehmer an allen Fragen, die den Schutz des Lebens und der Gesundheit sowie den durch Alter und Geschlecht der Arbeitnehmer gebotenen Schutz der Sittlichkeit betreffen, entsprechend zu fördern und auch sein Verhalten danach einzurichten. Der Arbeitgeber darf ein den im Abs. 1 angeführten Vorschriften, Bedingungen, Auflagen oder Aufträgen widersprechendes Verhalten nicht dulden, es sei denn, es handelt sich um eine Anordnung im Sinne des § 4 Abs. 4.
 
 ## § 156
-<!-- {"label":"§ 156","id":"NOR12108586","since":"1995-01-01"} -->
+<!-- {"label":"§ 156","id":"NOR40161960","since":"2014-05-01","amended_by":"BGBl. II Nr. 77/2014"} -->
 
 **Besondere Pflichten und Verhalten der Arbeitnehmer**
 § 156. (1) Jeder Arbeitnehmer hat die zum Schutz des Lebens und der Gesundheit der Arbeitnehmer durch das I., II. und III. Hauptstück dieser Verordnung gebotenen Schutzmaßnahmen anzuwenden sowie sich entsprechend diesen Anordnungen zu verhalten und die ihm im Zusammenhang damit erteilten Weisungen zu befolgen.
@@ -1736,10 +1628,10 @@ nicht gefährdet werden.
 (3) Arbeitnehmer dürfen an Betriebseinrichtungen, sonstigen mechanischen Einrichtungen und Betriebsmitteln angebrachte Schutzvorrichtungen oder Schutzmaßnahmen anderer Art weder beschädigen noch abnehmen oder unwirksam machen. Sie dürfen ferner die Betätigung von Schutzvorrichtungen, die Anwendung von Schutzmaßnahmen anderer Art sowie von Arbeitsvorgängen und Arbeitsverfahren, die zum Zweck einer Verringerung der Gefahren für Leben und Gesundheit vorgeschrieben sind, nicht verhindern.
 (4) Arbeitnehmer dürfen sich nicht an Betriebseinrichtungen, sonstigen mechanischen Einrichtungen und Betriebsmitteln betätigen, deren Bedienung, Benützung oder Instandhaltung ihnen nicht obliegt.
 (5) Arbeitnehmer, die sich in einem durch Alkohol, Arzneimittel oder Suchtgift beeinträchtigten Zustand befinden, dürfen die Baustelle nicht betreten. Der Genuß alkoholhältiger Getränke während der Arbeitszeit ist verboten. In den Ruhepausen dürfen solche Getränke nur getrunken werden, wenn sich die Arbeitnehmer dadurch nicht in einen Zustand versetzen, in dem sie sich selbst oder andere auf der Baustelle Beschäftigte gefährden.
-(6) Die Arbeitnehmer haben sich, soweit dies auf Grund ihrer fachlichen Kenntnisse und Berufserfahrungen von ihnen verlangt werden kann, vor der Benützung von Betriebseinrichtungen, sonstigen mechanischen Einrichtungen und von Betriebsmitteln sowie Gegenständen der Schutzausrüstung und von sonstigen Einrichtungen oder Gegenständen für den Schutz der Arbeitnehmer zu vergewissern, ob diese offenkundige Mängel aufweisen, durch die der notwendige Schutz der Arbeitnehmer beeinträchtigt wird. Festgestellte Mängel und auffallende Erscheinungen an solchen Einrichtungen, Mitteln oder Gegenständen sind sogleich dem Arbeitgeber, der Aufsichtsperson oder der von diesen hiefür bestimmten Stelle auf der Baustelle und den Organen der Arbeitnehmerschaft zu melden.
+(6) Die Arbeitnehmer haben sich, soweit dies auf Grund ihrer fachlichen Kenntnisse und Berufserfahrungen von ihnen verlangt werden kann, vor der Benützung von Betriebseinrichtungen, sonstigen mechanischen Einrichtungen und von Betriebsmitteln und von sonstigen Einrichtungen oder Gegenständen für den Schutz der Arbeitnehmer zu vergewissern, ob diese offenkundige Mängel aufweisen, durch die der notwendige Schutz der Arbeitnehmer beeinträchtigt wird. Festgestellte Mängel und auffallende Erscheinungen an solchen Einrichtungen, Mitteln oder Gegenständen sind sogleich dem Arbeitgeber, der Aufsichtsperson oder der von diesen hiefür bestimmten Stelle auf der Baustelle und den Organen der Arbeitnehmerschaft zu melden.
 (7) Arbeitnehmer haben unverzüglich dem Arbeitgeber oder der Aufsichtsperson Mitteilung zu machen, wenn sie
-- 1. an Schwächen und Gebrechen gemäß § 5 Abs. 1 leiden,
-- 2. aus gesundheitlichen Gründen persönliche Schutzausrüstungen nicht verwenden können (§ 5 Abs. 2), oder
+- 1. an Schwächen und Gebrechen gemäß § 5 Abs. 1 leiden oder
+(Anm.: Z 2 aufgehoben durch BGBl. II Nr. 77/2014)
 - 3. mit dem Lenken von Fahrzeugen gemäß § 5 Abs. 5 beauftragt sind und Umstände auftreten, die ihre Lenkfähigkeit in Frage stellen.
 
 ## § 157
@@ -1765,7 +1657,7 @@ nicht gefährdet werden.
 (3) Werden auf einer Baustelle von einem Arbeitgeber weniger als fünf Arbeitnehmer nicht länger als fünf Tage beschäftigt, finden die §§ 32 bis 41 dieser Verordnung keine Anwendung. Der Arbeitgeber hat jedoch im gebotenem Umfang unter Berücksichtigung der örtlichen Gegebenheiten für notwendige Maßnahmen im Sinn der §§ 32 bis 41 dieser Verordnung zu sorgen.
 
 ## § 159
-<!-- {"label":"§ 159","id":"NOR40109045","since":"2010-01-01","amended_by":"BGBl. II Nr. 256/2009"} -->
+<!-- {"label":"§ 159","id":"NOR40161961","since":"2014-05-01","amended_by":"BGBl. II Nr. 77/2014"} -->
 
 **VI. HAUPTSTÜCK**
 **Schluß- und Übergangsbestimmungen**
@@ -1780,7 +1672,7 @@ nicht gefährdet werden.
 - 1. Nachweise und Berechnungen gemäß §§ 45 Abs. 8, 50 Abs. 3, 52 Abs. 6, 53 Abs. 2, 56 Abs. 3 und 4, 65 Abs. 7, 68 Abs. 3, 69 Abs. 5, 71 Abs. 2, 82 Abs. 2 und 154 Abs. 5,
 - 2. Anweisungen und Zeichnungen gemäß §§ 65 Abs. 7, 82 Abs. 8, 85 Abs. 1, 110 Abs. 4, 120 Abs. 2 und 130 Abs. 3,
 - 3. Bewilligungen gemäß § 5 Abs. 5,
-- 4. Vormerke über Übungen und Messungen gemäß §§ 25 Abs. 5, 46 Abs. 3, 96 Abs. 5, 105 Abs. 3 und 106 Abs. 2,
+- 4. Vormerke über Übungen und Messungen gemäß §§ 46 Abs. 3, 96 Abs. 5, 105 Abs. 3 und 106 Abs. 2,
 - 5. Brandalarmpläne und Brandschutzordnungen gemäß § 46 Abs. 2 und
 - 6. Gutachten gemäß § 94 Abs. 1.
 (5) Anstelle der in Abs. 4 Z 1 genannten Nachweise und Berechnungen können auch die sich aus diesen Berechnungen ergebenden von der fachkundigen Person verfaßten Arbeitsanweisungen auf der Baustelle zur Einsichtnahme aufliegen.
