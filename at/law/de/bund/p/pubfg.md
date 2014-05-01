@@ -64,7 +64,7 @@ language_status: "official"
 (BGBl. Nr. 357/1982, Art. I Z 1)
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40048068","since":"2004-01-01","amended_by":"BGBl. I Nr. 136/2003"} -->
+<!-- {"label":"§ 7","id":"NOR40162277","since":"2014-05-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 § 7. (1) Förderungsmittel nach diesem Bundesgesetz können Verlegern periodischer Druckschriften gewährt werden, sofern diese Druckschriften
 - 1. mindestens viermal jährlich und höchstens vierzigmal jährlich zum Verkauf erscheinen und nicht mehr als 50 vH der Auflage gratis abgeben;
@@ -84,6 +84,8 @@ language_status: "official"
 - 1. an denen Gebietskörperschaften oder juristische Personen des öffentlichen Rechts mit Ausnahme von gesetzlich anerkannten Kirchen und Religionsgesellschaften als Eigentümer, Herausgeber oder Verleger beteiligt sind oder
 - 2. die von einer Gebietskörperschaft eine andere Förderung erhalten.
 (4) Förderungsmittel dürfen nur gewährt werden, wenn sich Eigentümer, Herausgeber und Verleger der zu fördernden periodischen Druckschrift verpflichten, diese ausschließlich zur Deckung von Aufwendungen für die geförderte periodische Druckschrift zu verwenden.
+(5) Wird in einer periodischen Druckschrift eine gerichtlich strafbare Handlung nach § 283 StGB oder nach den Bestimmungen des Verbotsgesetzes verwirklicht, so entfällt – vorausgesetzt es liegt eine rechtskräftige Verurteilung dieser Tat vor – die Förderungswürdigkeit für das Kalenderjahr, in dem die rechtskräftige Verurteilung erfolgt.
+(6) Bei Entfall der Förderungswürdigkeit sind allfällige bereits ausbezahlte Mittel unverzüglich zurückzufordern oder mit auszuzahlenden Fördermitteln gegenzurechnen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40079563","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
