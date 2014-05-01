@@ -392,16 +392,6 @@ Geschosse eines Gebäudes, die über dem Erdgeschoß liegen,
 § 83. (Anm.: Abs. 1 aufgehoben durch BGBl. II Nr. 368/1998)
 (2) Bei Arbeiten unter besonders erschwerenden Arbeitsbedingungen, wie größerer Hitze- oder Kälteeinwirkung, bei denen in verstärktem Maße die Notwendigkeit besteht, Getränke zu sich zu nehmen, hat die Behörde für die damit befaßten Arbeitnehmer die Bereitstellung alkoholfreier Getränke vorzuschreiben, wobei anzugeben ist, welchen Anforderungen diese genügen müssen.
 
-## § 84
-<!-- {"label":"§ 84","id":"NOR12115184","since":"1999-01-01"} -->
-
-**Waschgelegenheiten**
-§ 84. (Anm.: Abs. 1 aufgehoben durch BGBl. II Nr. 368/1998)
-(Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 450/1994)
-(Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 368/1998)
-(4) Bei Arbeiten mit ätzenden oder reizenden Arbeitsstoffen, wie Säuren, Laugen, Lacke, Lösemittel, Entfettungsmittel oder Mineralöle, müssen außerdem geeignete Hautschutz- und Hautpflegemittel sowie bei Arbeiten mit infektiösen Arbeitsstoffen auch geeignete Desinfektionsmittel zur Verfügung stehen.
-(Anm.: Abs. 5 und 6 aufgehoben durch BGBl. II Nr. 368/1998)
-
 ## § 86
 <!-- {"label":"§ 86","id":"NOR12115185","since":"1999-01-01","amended_by":"BGBl. II Nr. 368/1998"} -->
 
@@ -411,12 +401,3 @@ Geschosse eines Gebäudes, die über dem Erdgeschoß liegen,
 (Anm.: Abs. 5 aufgehoben durch BGBl. II Nr. 368/1998)
 (6) Sofern die Arbeitskleidung bei Arbeiten stark verschmutzt wird oder die Schutzkleidung mit giftigen, ätzenden, leicht zersetzlichen, ekelerregenden oder infektiösen Arbeitsstoffen in Berührung kommt, muß die Straßenkleidung von der Arbeits- und Schutzkleidung getrennt verwahrt werden.
 (Anm.: Abs. 7 bis 9 aufgehoben durch BGBl. II Nr. 368/1998)
-
-## § 90
-<!-- {"label":"§ 90","id":"NOR12110848","since":"1995-10-26"} -->
-
-**Prüfung**
-§ 90. (1) (Anm.: aufgehoben durch BGBl. Nr. 450/1994)
-(2) Betriebsgebäude, Betriebsräumlichkeiten, Verkehrswege im Betriebsgelände und sonstige, für betriebliche Zwecke benützte Teile desselben, Betriebseinrichtungen, sonstige mechanische Einrichtungen und Betriebsmittel, Wohnräume und Unterkünfte sowie die Schutzausrüstung und sonstige Einrichtungen oder Gegenstände für den Schutz der Arbeitnehmer sind, soweit nicht besondere Prüfungen in bestimmten Zeitabständen festgelegt sind, in regelmäßigen Zeitabständen, nach Möglichkeit mindestens jedoch einmal jährlich, ihrer Eigenart entsprechend durch geeignete, fachkundige Personen im Sinne des § 5 Abs. 4 des Arbeitnehmerschutzgesetzes auf ihren ordnungsgemäßen Zustand zu prüfen; dies gilt sinngemäß auch für sonstige Schutzmaßnahmen und Schutzvorkehrungen, die der Gestaltung der Arbeitsvorgänge und Arbeitsbedingungen dienen, wie Prüfung von Ausschaltvorrichtungen, Warn- und Signaleinrichtungen oder Verriegelungen, auf ihre ordnungsgemäße Funktion. Solche Prüfungen sowie besondere Prüfungen sind zusätzlich dann vorzunehmen, wenn begründete Zweifel darüber bestehen, ob sich die Objekte, Teile des Betriebsgeländes, Einrichtungen, Mittel oder Gegenstände in ordnungsgemäßem Zustand befinden sowie nach größeren Instandhaltungsarbeiten oder nach längerem Betriebsstillstand.
-(3) Soweit auf Grund dieser Verordnung über die Prüfung der im Abs. 2 angeführten Objekte, Teile des Betriebsgeländes, Einrichtungen, Mittel oder Gegenstände Vormerke oder Aufzeichnungen zu führen sind, müssen diese im Betrieb oder, soweit Einrichtungen, Mittel oder Ausrüstungen außerhalb der festen Betriebsstätte verwendet werden, an der Arbeitsstelle aufbewahrt sein.
-(4) Vormerke und Aufzeichnungen über die auf Grund dieser Verordnung durchgeführten Prüfungen, Untersuchungen oder Übungen sind bis mindestens drei Jahre nach Durchführung der darauffolgenden Prüfung, Untersuchung oder Übung im Betrieb aufzubewahren.
