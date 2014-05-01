@@ -108,10 +108,10 @@ language_status: "official"
 (10) Im Falle von Einschränkungen der Transportdienstleistung aufgrund von ungeplanten Wartungsarbeiten, die vom Fernleitungsnetzbetreiber nicht gemäß Punkt 3.3 Z 1 lit. g des Anhangs 1 zur Verordnung (EG) Nr. 715/2009 42 Tage im Voraus veröffentlicht wurden, ist dem Netzbenutzer für die Dauer und in dem Umfang der Transporteinschränkung eine Entgeltreduktion zu gewähren. Die Entgeltkürzung innerhalb eines Leistungsmonats wird vom Entgelt für den betreffenden Leistungsmonat abgezogen. Die vom Fernleitungsnetzbetreiber zu gewährende Entgeltkürzung (Ekm) errechnet sich anhand der Formel gemäß Anlage 2. Wird die vom Fernleitungsnetzbetreiber zur Verfügung gestellte Stundenrate vom Netzbenutzer nicht, oder nicht in vollem Umfang genutzt, ist für die Berechnung der Entgeltkürzung die zur Verfügung gestellte Stundenrate maßgeblich.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40146628","since":"2013-01-01","amended_by":"BGBl. II Nr. 478/2012"} -->
+<!-- {"label":"§ 4","id":"NOR40161642","since":"2014-05-01","amended_by":"BGBl. II Nr. 69/2014"} -->
 
 **Netznutzungsentgelt für Speicherunternehmen**
-§ 4. (1) Für das Netznutzungsentgelt für die Ausspeisung aus dem Fernleitungsnetz in Speicheranlagen werden Entgelte bestimmt, die, sofern nicht besonders ausgewiesen, in EUR/kWh/h pro Jahr und pro Ausspeisepunkt angegeben werden und in denen die Kosten für Verdichterenergie inkludiert sind. Das Entgelt ist vom jeweiligen Speicherunternehmen auch dann zu entrichten, wenn für gebuchte Kapazität nicht oder nur teilweise nominiert wird.
+§ 4. (1) Für das Netznutzungsentgelt für die Ausspeisung aus dem Fernleitungsnetz in Speicheranlagen werden Entgelte bestimmt, die, sofern nicht besonders ausgewiesen, in EUR/kWh/h pro Jahr und pro Ausspeisepunkt angegeben werden und in denen die Kosten für Verdichterenergie inkludiert sind. Das Entgelt ist vom jeweiligen Speicherunternehmen auch dann zu entrichten, wenn für gemäß § 16 Gas-Marktmodell-Verordnung 2012 gebuchte Kapazität nicht oder nur teilweise nominiert wird.
 (2) Das Netznutzungsentgelt für die Ausspeisung aus dem Fernleitungsnetz in Speicheranlagen wird für Verträge mit einer Laufzeit von einem Jahr für die folgenden Ausspeisepunkte, bezogen auf die vertraglich vereinbarte Leistung für feste, frei zuordenbare Ausspeisekapazitäten wie folgt bestimmt:
 - 1. Speicher 7-fields: 0,36
 - 2. Speicher MAB: 0,36
@@ -120,6 +120,26 @@ language_status: "official"
 - 2. Speicher MAB (Oberkappel): 0,14
 (4) Das Entgelt für unterbrechbare Kapazitäten entspricht grundsätzlich dem Entgelt für die gleiche Leistung auf fester Basis. Im Falle von Unterbrechungen ist dem Netzbenutzer eine Refundierung zu gewähren. Eine allfällige Refundierung innerhalb eines Leistungsmonats wird vom Entgelt für den betreffenden Leistungsmonat abgezogen. Das vom Fernleitungsnetzbetreiber zu refundierende Entgelt (ERm) errechnet sich anhand der Formel gemäß Anlage 1. Unterbrechbare Transportdienstleistungen auf Basis von dynamisch zuordenbaren Kapazitäten sind von der Refundierung ausgenommen.
 (5) Im Falle von Einschränkungen der Transportdienstleistung aufgrund von ungeplanten Wartungsarbeiten entsprechend der gemäß § 32 GWG 2011 genehmigten der Allgemeinen Bedingungen für den Netzzugang zu Fernleitungsnetzten ist dem Netzbenutzer für die Dauer und in dem Umfang der Transporteinschränkung eine Entgeltreduktion zu gewähren. Die Entgeltkürzung innerhalb eines Leistungsmonats wird vom Entgelt für den betreffenden Leistungsmonat abgezogen. Die vom Fernleitungsnetzbetreiber zu gewährende Entgeltkürzung (Ekm) errechnet sich anhand der Formel gemäß Anlage 2. Wird die vom Fernleitungsnetzbetreiber zur Verfügung gestellte Stundenrate vom Netzbenutzer nicht, oder nicht in vollem Umfang genutzt, ist für die Berechnung der Entgeltkürzung die zur Verfügung gestellte Stundenrate maßgeblich.
+(6) Das Netznutzungsentgelt für die grenzüberschreitende Nutzung einer Speicheranlage im Fernleitungsnetz gemäß Abs. 8 Z 1 wird in Cent/kWh/h pro Tag wie folgt bestimmt:
+- 1. Speicher 7-fields: 1,05
+- 2. Speicher MAB: 0,22
+Die Verrechnung des Netznutzungsentgelts erfolgt auf Basis der Summe der Minima der gemäß Abs. 8 Z 1 ermittelten Kontosaldi der Bilanzgruppen eines Gastages in kWh/h.
+(7) Das Netznutzungsentgelt für die grenzüberschreitende Nutzung einer Speicheranlage im Fernleitungsnetz gemäß Abs. 8 Z 2 wird in Cent/kWh/h pro Tag wie folgt bestimmt:
+- 1. Speicher 7-fields: 0,42
+- 2. Speicher MAB: 0,19
+Die Verrechnung des Netznutzungsentgelts erfolgt auf Basis der Summe der Maxima der gemäß Abs. 8 Z 2 ermittelten Kontosaldi der Bilanzgruppen eines Gastages in kWh/h.
+(8) Eine grenzüberschreitende Nutzung der Speicheranlage liegt vor, wenn der Kontosaldo auf Stundenbasis gemäß Abs. 10 Z 2 ungleich Null ist.
+- 1. Ist der Kontosaldo auf Stundenbasis negativ liegt eine grenzüberschreitende Nutzung einer Speicheranlage vom Marktgebiet Ost in ein angrenzendes Marktgebiet vor;
+- 2. Ist der Kontosaldo auf Stundenbasis positiv liegt eine grenzüberschreitende Nutzung einer Speicheranlage von einem angrenzenden Marktgebiet in das Marktgebiet Ost vor.
+Die Fernleitungs- und Verteilernetzbetreiber sind verpflichtet sich wechselseitig die entsprechenden Daten gemäß Abs. 9 Z 2 und Z 3 zur Verfügung zu stellen.
+(9) Speicherunternehmen haben gegenüber dem Netzbetreiber, an dessen Netz die Speicheranlage angeschlossen ist, nachzuweisen, dass keine grenzüberschreitende Nutzung der Speicheranlage stattgefunden hat. Sofern eine Speicheranlage an das Fernleitungsnetz und das Verteilernetz angeschlossen ist, hat dieser Nachweis gegenüber dem Verteiler- und Fernleitungsnetzbetreiber zu erfolgen Dazu wird vom Speicherunternehmen ein Speicherstandkonto pro Bilanzgruppe und Marktgebiet eingerichtet, auf dem Ein- und Ausspeisenominierungen gemäß Z 2 und Z 3 sowie Umbuchungen zwischen den Speicherstandkonten der Marktgebiete abgebildet werden. Daher sind vom Speicherunternehmen folgende Daten an die Netzbetreiber zu übermitteln:
+- 1. Stündliche Veränderung des Ist-Werts des Speicherstandkontos pro Bilanzgruppe, die Nominierungsrechte an den relevanten Speicherpunkten hält, wobei ein unabhängiger Wirtschaftsprüfer diese Werte gegenüber den Netzbetreibern bestätigt;
+- 2. Einspeisenominierungen in die Speicheranlage pro Bilanzgruppe auf stündlicher Basis aus dem Fernleitungsnetz und aus dem Verteilernetz, wobei der Verteilergebietsmanager und der Marktgebietsmanager die entsprechenden Werte gegenüber den Netzbetreibern bestätigen;
+- 3. Ausspeisenominierungen aus der Speicheranlage pro Bilanzgruppe auf stündlicher Basis in das Fernleitungsnetz und in das Verteilernetz, wobei der Verteilergebietsmanager und der Marktgebietsmanager die entsprechenden Werte gegenüber den Netzbetreibern bestätigen;
+(10) Der stündliche Saldo des Speicherstandkontos pro Bilanzgruppe (Kontosaldo) wird wie folgt ermittelt:
+- 1. Die stündliche Veränderung des Soll-Werts des Speicherstandkontos pro Bilanzgruppe ergibt sich aus den Einspeisenominierungen (Abs. 9 Z 2) minus den Ausspeisenominierungen (Abs. 9 Z 3) der zu berechnenden Stunde;
+- 2. Der stündliche Saldo des Speicherstandkontos pro Bilanzgruppe (Kontosaldo) ergibt sich aus der stündlichen Veränderung des Ist-Werts des Speicherstandkontos pro Bilanzgruppe (Abs. 9 Z 1) minus der stündlichen Veränderung des Soll-Werts des Speicherstandkontos (Z 1).
+(11) Die Entgelte gemäß Abs. 6 und 7 sind vom Speicherunternehmen monatlich und zusätzlich zum Entgelt gemäß Abs. 2 und 3 sowie § 12 Abs. 2 an den Netzbetreiber, an dessen Netz die Speicheranlage angeschlossen ist, zu entrichten. Ist eine Speicheranlage sowohl an das Fernleitungsnetz als auch das Verteilernetz angeschlossen, ist das Entgelt an den Verteilernetzbetreiber zu entrichten. Die Aufteilung der Erlöse gemäß Abs. 6 zwischen den Netzbetreibern erfolgt je Bilanzgruppe im Verhältnis der im jeweiligen Monat aus der Speicheranlage in das jeweilige Netz eingespeisten Mengen in kWh. Die Aufteilung der Erlöse gemäß Abs. 7 zwischen den Netzbetreibern erfolgt je Bilanzgruppe im Verhältnis der im jeweiligen Monat in die Speicheranlage aus dem jeweiligen Netz ausgespeisten Mengen in kWh.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40142403","since":"2013-01-01"} -->
@@ -251,12 +271,16 @@ i) Bereich Wien – Netzebene 3:
 - 3. für Tagesprodukte: (E/365)*1,75.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40160683","since":"2014-01-01","amended_by":"BGBl. II Nr. 479/2013"} -->
+<!-- {"label":"§ 12","id":"NOR40161643","since":"2014-05-01","amended_by":"BGBl. II Nr. 69/2014"} -->
 
 **Netznutzungsentgelt im Verteilernetz für Speicherunternehmen**
 § 12. (1) Für das Netznutzungsentgelt für die Ausspeisung aus dem Verteilernetz in Speicheranlagen werden gemäß § 73 Abs. 5 GWG 2011 Entgelte bestimmt, die, sofern nicht besonders ausgewiesen, in EUR/kWh/h pro Jahr und pro Ausspeisepunkt angegeben werden. Das Entgelt ist auch dann zu entrichten, wenn für gebuchte Kapazität nicht oder nur teilweise nominiert wird.
 (2) Das Netznutzungsentgelt für die Ausspeisung aus dem Verteilernetz in Speicheranlagen wird für Verträge mit einer Laufzeit von einem Jahr einheitlich für das gesamte Verteilergebiet, bezogen auf die vertraglich vereinbarte Leistung für Standardkapazitäten wie folgt bestimmt: 0,33
 (3) Das Entgelt für unterbrechbare Kapazitäten entspricht grundsätzlich dem Entgelt für die gleiche Leistung für Standardkapazität. Im Falle von Unterbrechungen ist dem Speicherunternehmen eine Refundierung zu gewähren. Eine allfällige Refundierung innerhalb eines Leistungsmonats wird vom Entgelt für den betreffenden Leistungsmonat abgezogen. Das vom Verteilernetzbetreiber zu refundierende Entgelt (ERm) errechnet sich anhand der Formel gemäß Anlage 1.
+(4) Das Netznutzungsentgelt für die grenzüberschreitende Nutzung einer Speicheranlage im Verteilernetz gemäß § 4 Abs. 8 Z 1 wird in Cent/kWh/h pro Tag wie folgt bestimmt: 1,05
+Die Verrechnung des Netznutzungsentgelts erfolgt auf Basis der Summe der Minima der gemäß § 4 Abs. 8 Z 1 ermittelten Kontosaldi der Bilanzgruppen eines Gastages in kWh/h. § 4 Abs. 8 bis 11 gelten sinngemäß.
+(5) Das Netznutzungsentgelt für die grenzüberschreitende Nutzung einer Speicheranlage im Verteilernetz gemäß § 4 Abs. 8 Z 2 wird in Cent/kWh/h pro Tag wie folgt bestimmt: 0,42
+Die Verrechnung des Netznutzungsentgelts erfolgt auf Basis der Summe der Maxima der gemäß § 4 Abs. 8 Z 2 ermittelten Kontosaldi der Bilanzgruppen eines Gastages in kWh/h. § 4 Abs. 8 bis 11 gelten sinngemäß.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40160684","since":"2014-01-01","amended_by":"BGBl. II Nr. 479/2013"} -->
@@ -417,14 +441,15 @@ Für Drehkolbengaszähler welche als intelligentes Messgerät Verwendung finden,
 - a) für den Netzbereich Vorarlberg die Vorarlberger Energienetze GmbH 234,2.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40146641","since":"2013-01-01","amended_by":"BGBl. II Nr. 478/2012"} -->
+<!-- {"label":"§ 20","id":"NOR40161644","since":"2014-05-01","amended_by":"BGBl. II Nr. 69/2014"} -->
 
 **5. Teil**
 **Schlussbestimmungen**
 **Übergangsbestimmung**
 § 20. (1) Diese Verordnung findet auch auf die den Netzbetrieb übernehmenden Rechtsnachfolger der von dieser Verordnung erfassten Erdgasunternehmen Anwendung.
-(2) Die Zahlungen des § 14 Abs. 7 Z 2 und 3 in der Fassung der GSNE-VO 2013 - Novelle 2013 sind abweichend zu § 14 Abs. 7 zweiter Satz Werte für den Zeitraum von Oktober 2013 bis Dezember 2013 und sind ab 1. Oktober 2013 in gleichen Teilbeträgen monatlich in Rechnung zu stellen.“
+(2) Die Zahlungen des § 14 Abs. 7 Z 2 und 3 in der Fassung der GSNE-VO 2013 – Novelle 2013 sind abweichend zu § 14 Abs. 7 zweiter Satz Werte für den Zeitraum von Oktober 2013 bis Dezember 2013 und sind ab 1. Oktober 2013 in gleichen Teilbeträgen monatlich in Rechnung zu stellen.“
 (3) Die in §§ 9, 10, 15 und 18 GSNE-VO 2013-Novelle 2013 festgelegten Systemnutzungsentgelte gelten in den Marktgebieten Tirol und Vorarlberg ab dem 1. Jänner 2013, 0 Uhr. Die in den §§ 9 bis 13, § 15 und § 18 GSNE-VO 2013-Novelle 2013 gelten im Marktgebiet Ost ab dem 1. Jänner 2013, 6 Uhr.
+(4) Das Speicherunternehmen ist verpflichtet, dem Netzbetreiber den von einem unabhängigen Wirtschaftsprüfer bestätigten Ist-Wert des Speicherstandkontos per 1. Mai 2014, 6.00 Uhr pro Bilanzgruppe zu melden, wobei Einspeisenominierungen in die Speicheranlage von einem angrenzenden Marktgebiet in das Marktgebiet Ost bei der erstmaligen Kontostandsermittlung pro Bilanzgruppe nicht berücksichtigt werden dürfen. Kommt das Speicherunternehmen dieser Verpflichtung nicht nach, wird ein Ist-Wert des Speicherstandkontos von Null angesetzt.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40161645","since":"2014-04-01","amended_by":"BGBl. II Nr. 69/2014"} -->
