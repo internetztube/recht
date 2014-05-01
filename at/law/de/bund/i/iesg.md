@@ -242,7 +242,7 @@ Berücksichtigungswürdige Gründe liegen insbesondere vor, wenn dem Arbeitnehme
 (3) Ist jedoch der Anspruch nach Abs. 1 auf den Insolvenz-Entgelt-Fonds übergegangen, so ist ein Zugriff auf künftiges Vermögen, das der Arbeitgeber nach der Aufhebung des Insolvenzverfahrens erworben hat, insoweit ausgeschlossen. Das gleiche gilt sinngemäß in den im § 1 Abs. 1 Z 1 bis 6 angeführten Fällen, jedoch nicht, wenn die nach dem Sanierungsplan, Zahlungsplan oder Abschöpfungsverfahren dem Insolvenz-Entgelt-Fonds zustehenden Zahlungen (Quotenzahlungen, Abschöpfungserträge), einschließlich solcher allenfalls noch aushaftender Masseforderungen, noch nicht erfolgt sind. Wird der Arbeitgeber bzw. dessen Organ im Zusammenhang mit der Insolvenz nach § 1 allerdings wegen schweren Betruges (§ 147 StGB), wegen gewerbsmäßigen Betruges (§ 148 StGB), wegen Vorenthaltens von Dienstnehmerbeiträgen zur Sozialversicherung (§ 153c StGB), wegen betrügerischen Vorenthaltens von Sozialversicherungsbeiträgen und Zuschlägen nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz (§ 153d StGB), wegen organisierter Schwarzarbeit (§ 153e StGB), wegen Sachwuchers (§ 155 StGB), wegen betrügerischer Krida (§ 156 StGB), wegen Schädigung fremder Gläubiger (§ 157 StGB) oder wegen Begünstigung eines Gläubigers (§ 158 StGB) verurteilt, so ist der Insolvenz-Entgelt-Fonds berechtigt, zur Hereinbringung der auf ihn übergegangenen und nicht hereingebrachten Forderungen auf das Vermögen des Verurteilten zu greifen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40137968","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 12","id":"NOR40161703","since":"2014-05-01","amended_by":"BGBl. I Nr. 30/2014"} -->
 
 **Aufbringung der Mittel und Deckung des Aufwandes**
 § 12. (1) Die Ausgaben des Insolvenz-Entgelt-Fonds werden bestritten aus:
@@ -253,20 +253,20 @@ Berücksichtigungswürdige Gründe liegen insbesondere vor, wenn dem Arbeitnehme
 - 5. Mitteln aus der Gebarung Arbeitsmarktpolitik nach Maßgabe des § 14 AMPFG und
 - 6. sonstigen dem Insolvenz-Entgelt-Fonds zufließenden Mitteln.
 (2) Die Arbeitgeber von Personen im Sinne des § 1 Abs. 6 haben für diese Personen keinen Zuschlag gemäß Abs. 1 Z 4 zu entrichten. Für Lehrlinge ist für die gesamte Lehrzeit kein Zuschlag zu entrichten. Für Personen, die das 63. Lebensjahr vollendet haben, ist ab Beginn des folgenden Kalendermonates kein Zuschlag zu entrichten.
-(3) Der Zuschlag gemäß Abs. 1 Z 4 ist, soweit gesetzlich nicht anderes verfügt ist, vom Bundesminister für Arbeit, Soziales und Konsumentenschutz durch Verordnung so festzusetzen, dass eine ausgeglichene Gebarung des Insolvenz-Entgelt-Fonds gewährleistet ist. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat den Zuschlag
+(3) Der Zuschlag gemäß Abs. 1 Z 4 beträgt ab dem Beitragsjahr 2015 0,45 vH. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat darauf zu achten, dass eine ausgeglichene Gebarung des Insolvenz-Entgelt-Fonds gewährleistet ist und den Zuschlag
 - 1. zu erhöhen, wenn der voraussichtliche Leistungsaufwand des laufenden Jahres oder des Folgejahres unter Berücksichtigung allfälliger Reserven und der Kreditmöglichkeiten gemäß § 13 Abs. 3 nicht gedeckt ist,
 - 2. zu senken, wenn sich unter Berücksichtigung des Ergebnisses der Bilanz des Vorjahres sowie des voraussichtlichen Gebarungsabschlusses des laufenden Jahres und des Folgejahres laut Voranschlag ein Überschuss ergibt, der 20 vH des durchschnittlichen Leistungsaufwandes dieser Jahre übersteigt.
 (4) Die Erhöhung des Zuschlages gemäß Abs. 3 Z 1 ist so zu bemessen, dass nach Abdeckung allfälliger Kredite (§ 13 Abs. 3) die voraussichtliche Gebarung des laufenden Jahres und des Folgejahres laut Voranschlag ausgeglichen ist. Allfällige Kredite sind dabei jeweils nur insoweit anteilig zu berücksichtigen, als sie in den betreffenden Jahren abzudecken sind.
 (5) Für die Einhebung und Abfuhr des Zuschlages gemäß Abs. 1 Z 4 findet § 5 AMPFG Anwendung. Der Zuschlag ist auf ein Konto des Insolvenz-Entgelt-Fonds (§ 13 Abs. 6) abzuführen.
-(6) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat jährlich im zweiten Halbjahr zu prüfen, ob die Voraussetzungen für eine Veränderung der Höhe des Zuschlages gemäß Abs. 1 Z 4 vorliegen.
+(6) Die Geschäftsführung der IEF-Service GmbH hat den Bundesminister für Arbeit, Soziales und Konsumentenschutz regelmäßig über die Entwicklung der Einnahmen und Ausgaben des Insolvenz-Entgelt-Fonds zu informieren. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat unter Berücksichtigung der Erfahrungen über die Einnahmen- und Ausgabenentwicklung des Fonds und der Prognosen über die zu erwartende wirtschaftliche Entwicklung zu prüfen, ob die Voraussetzungen für eine Veränderung der Höhe des Zuschlages gemäß Abs. 3 vorliegen.
 (7) Die Mittel des Insolvenz-Entgelt-Fonds sind für die gesetzlich übertragenen Aufgaben zweckgebunden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40128684","since":"2011-07-01","amended_by":"BGBl. I Nr. 39/2011"} -->
+<!-- {"label":"§ 13","id":"NOR40161704","since":"2014-05-01","amended_by":"BGBl. I Nr. 30/2014"} -->
 
 **Insolvenz-Entgelt-Fonds**
-§ 13. (1) Die Mittel gemäß § 12 Abs. 1 sind dem Insolvenz-Entgelt-Fonds (im folgenden “Fonds”) zuzuführen. Dieser Fonds besitzt Rechtspersönlichkeit. Sein Sitz ist in Wien. Der Fonds wird durch den Bundesminister für Arbeit, Soziales und Konsumentenschutz vertreten.
-(2) Der Fonds hat für jedes Geschäftsjahr (Kalenderjahr) einen Voranschlag und eine Bilanz zu erstellen sowie einen Geschäftsbericht zu verfassen. Dem Voranschlag ist jeweils eine Vorschau über das folgende Jahr anzuschließen. Der Voranschlag ist bis zum 30. Juni des dem Geschäftsjahr vorangehenden Kalenderjahres, die Bilanz und der Geschäftsbericht bis zum 30. Juni des dem Geschäftsjahr folgenden Kalenderjahres vorzulegen. Die Bilanz ist im “Amtsblatt zur Wiener Zeitung” zu veröffentlichen.
+§ 13. (1) Die Mittel gemäß § 12 Abs. 1 sind dem Insolvenz-Entgelt-Fonds (im folgenden „Fonds“) zuzuführen. Dieser Fonds besitzt Rechtspersönlichkeit. Sein Sitz ist in Wien. Der Fonds wird durch den Bundesminister für Arbeit, Soziales und Konsumentenschutz vertreten.
+(2) Der Fonds hat für jedes Geschäftsjahr (Kalenderjahr) einen Voranschlag und eine Bilanz zu erstellen sowie einen Geschäftsbericht zu verfassen. Dem Voranschlag ist jeweils eine Vorschau über das folgende Jahr anzuschließen. Der Voranschlag ist bis Mitte Oktober des dem Geschäftsjahr vorangehenden Kalenderjahres, die Bilanz und der Geschäftsbericht bis Mitte Oktober des dem Geschäftsjahr folgenden Kalenderjahres vorzulegen. Die Bilanz ist zu veröffentlichen.
 (3) Der Fonds ist ermächtigt, zur Überbrückung finanzieller Bedeckungsschwierigkeiten Kredite aufzunehmen.
 (4) Unbeschadet der Vertretung durch die Finanzprokuratur sind der Fonds und im hoheitlichen Bereich die IEF-Service GmbH ermächtigt, insbesondere für die Geltendmachung und weitere Verfolgung ihrer Ansprüche im Sinne des § 11 Abs. 1 geeignete physische oder juristische Personen zu beauftragen. Die diesbezüglichen Kosten trägt der Fonds. Die Vereinbarung zur Pauschalabgeltung der Vertretungskosten mit dem jeweiligen Rechtsvertreter ist zulässig.
 (4a) Die Bundesrechenzentrum GmbH hat IT-Aufgaben im Sinne des § 2 Abs. 2 des Bundesgesetzes über die Bundesrechenzentrum GmbH (BRZ GmbH), BGBl. Nr.757/1996, für die IEF-Service GmbH, soweit dies für die Vollziehung der ihr nach diesem Bundesgesetz und nach dem IEF-Service-GmbH-Gesetz (IEFG), BGBl. I Nr. 88/2001, übertragenen Aufgaben eine wesentliche Voraussetzung bildet, auf deren Verlangen gegen Entgelt zu erbringen.
@@ -274,8 +274,8 @@ Berücksichtigungswürdige Gründe liegen insbesondere vor, wenn dem Arbeitnehme
 (6) Die Mittel des Fonds sind derart anzulegen, daß sie zur Deckung des Aufwandes jederzeit herangezogen werden können.
 (7) Der Fonds ist von den Stempel- und Rechtsgebühren sowie den Gerichts- und Justizverwaltungsgebühren befreit.
 (8) Hinsichtlich der nachstehenden Angelegenheiten von grundsätzlicher Bedeutung sind die gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer zu hören:
-- 1. nach jeder Überprüfung gemäß § 12 Abs. 6 unter Anschließung des Voranschlages einschließlich der Vorschau, des Rechnungsabschlusses und des Geschäftsberichts gemäß Abs. 2;
-- 2. vor Erlassung einer Verordnung über Höhe und Änderung des Zuschlages gemäß § 12 Abs. 1 Z 4 unter Anschließung der Unterlagen nach Z 1;
+- 1. zum Voranschlag und zur Vorschau sowie zur Bilanz und zum Geschäftsbericht gemäß Abs. 2;
+- 2. vor jeder Veränderung der Zuschlagshöhe durch Verordnung gemäß § 12 Abs. 3;
 - 3. vor Erlassung einer Verordnung über die örtliche Zuständigkeit der Geschäftsstellen gemäß § 5 Abs. 2;
 - 4. vor Erlassung von Durchführungsrichtlinien grundsätzlicher Art, insbesondere hinsichtlich der gesicherten Ansprüche im Sinne des § 1 Abs. 2 Z 4;
 - 5. vor Erlassung von Richtlinien des Insolvenz-Entgelt-Fonds über die Verrechnung von Stundungszinsen für auf diesen nach § 11 übergegangene Forderungen.
