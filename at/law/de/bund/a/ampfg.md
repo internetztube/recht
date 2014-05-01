@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitsmarktpolitik-Finanzierungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40154365","since":"2014-01-01","amended_by":"BGBl. I Nr. 163/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40161697","since":"2014-05-01","amended_by":"BGBl. I Nr. 30/2014"} -->
 
 **Gebarung Arbeitsmarktpolitik**
 § 1. (1) Durch die Einnahmen aus
@@ -41,7 +41,7 @@ language_status: "official"
 - 14. für Aufwendungen nach dem Arbeit-und-Gesundheit-Gesetz (AGG), BGBl. I Nr. 111/2010,
 - 15. für Beiträge zur Ausbildung von Zivildienstleistenden gemäß § 38a des Zivildienstgesetzes 1986 (ZDG), BGBl. Nr. 679/1986, und
 - 16. für sonstige in diesem Bundesgesetz vorgesehene Überweisungen.
-(3) Beihilfen bei Kurzarbeit gemäß § 37b AMSG und Beihilfen bei Kurzarbeit mit Qualifizierung gemäß § 37c AMSG sowie sonstige Beihilfen nach dem AMSG wie insbesondere Aktivierungsbeihilfen und Fachkräftestipendien gemäß § 34b AMSG können aus dem für Leistungen nach dem AlVG vorgesehenen Aufwand bedeckt werden.
+(3) Beihilfen bei Kurzarbeit gemäß § 37b AMSG und Beihilfen bei Kurzarbeit mit Qualifizierung gemäß § 37c AMSG sowie sonstige Beihilfen nach dem AMSG wie insbesondere Aktivierungsbeihilfen und Fachkräftestipendien gemäß § 34b AMSG können aus dem für Leistungen nach dem AlVG vorgesehenen Aufwand bedeckt werden. Insbesondere sind Beihilfen und Maßnahmen für Personen, die das 50. Lebensjahr vollendet haben und länger als 180 Tage beim Arbeitsmarktservice vorgemerkt sind, aus dem für Leistungen nach dem AlVG vorgesehenen Aufwand zu bedecken.
 (4) Abgänge in der Gebarung Arbeitsmarktpolitik sind vom Bund zu tragen.
 
 ## § 2
@@ -252,12 +252,12 @@ für 2014: 115 €, vgl. BGBl. II Nr. 429/2013)
 (2) (Anm.: tritt mit 1.7.2014 in Kraft)
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40138049","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 14","id":"NOR40161700","since":"2014-05-01","amended_by":"BGBl. I Nr. 30/2014"} -->
 
 **Überweisung an den Insolvenz-Entgelt-Fonds**
-§ 14. (1) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat dem Insolvenz-Entgelt-Fonds als vorübergehenden Beitrag zur Erfüllung seiner Verpflichtungen in den Jahren 2011 bis 2015 Mittel aus der Gebarung Arbeitsmarktpolitik im Ausmaß von jeweils 41 vH der auf Grund der Änderung des § 2 Abs. 8 durch das Bundesgesetz BGBl. I Nr. 39/2011 sowie des Entfalls des § 2 Abs. 8 durch das 2. Stabilitätsgesetz 2012, BGBl. I Nr. 35/2012, durch Beitragsleistungen für Personen, die das 60. Lebensjahr noch nicht vollendet haben, erzielten zusätzlichen Mehreinnahmen zur Verfügung zu stellen.
-(2) Die betreffenden Mittel sind jeweils zu akontieren und auf der Grundlage einer gesonderten Berechnung des Hauptverbandes der österreichischen Sozialversicherungsträger abzurechnen. Die Abrechnung hat jeweils im September des Folgejahres zu erfolgen. Die Differenz zwischen der Akontierung und den tatsächlichen bei der Abrechnung festgestellten Einnahmen ist mit der jeweils nächstfolgenden Akontierung gegen zu rechnen. Forderungen oder Verbindlichkeiten des Bundes gegenüber dem Insolvenz-Entgelt-Fonds, die sich aus der Abrechnung für 2015 ergeben, sind unverzüglich zu berichtigen.
-(3) Die Akontierung der Mittel für das Jahr 2011 hat im Dezember 2011 zu erfolgen. Die Akontierung der Mittel für das Jahr 2012 und für die Folgejahre hat jeweils im Oktober des laufenden Jahres zu erfolgen. Die Akontierung hat auf der Grundlage einer Prognose ausgehend von den bis dahin vorliegenden Daten betreffend die Entwicklung der Beschäftigung und der Einkommen der arbeitslosenversicherungs(beitrags)pflichtigen unselbständig Beschäftigten, die das 58. Lebensjahr vollendet haben, zu erfolgen.
+§ 14. (1) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat dem Insolvenz-Entgelt-Fonds als Beitrag zur Erfüllung seiner Verpflichtungen ab dem Jahr 2011 Mittel aus der Gebarung Arbeitsmarktpolitik im Ausmaß von jeweils 41 vH der auf Grund der Neuregelung des § 2 Abs. 8 durch das Bundesgesetz BGBl. I Nr. 39/2011 sowie des Entfalls des § 2 Abs. 8 durch das 2. Stabilitätsgesetz 2012, BGBl. I Nr. 35/2012, durch Beitragsleistungen für Personen, die das 60. Lebensjahr noch nicht vollendet haben, erzielten zusätzlichen Mehreinnahmen zur Verfügung zu stellen.
+(2) Die betreffenden Mittel sind jeweils zu akontieren und auf der Grundlage einer gesonderten Berechnung des Hauptverbandes der österreichischen Sozialversicherungsträger abzurechnen. Die Abrechnung hat jeweils im September des Folgejahres zu erfolgen. Die Differenz zwischen der Akontierung und den tatsächlichen bei der Abrechnung festgestellten Einnahmen ist mit der jeweils nächstfolgenden Akontierung gegen zu rechnen. Die Akontierung hat auf der Grundlage einer Prognose ausgehend von den bis dahin vorliegenden Daten betreffend die Entwicklung der Beschäftigung und der Einkommen der arbeitslosenversicherungs(beitrags)pflichtigen unselbständig Beschäftigten, die das 58. Lebensjahr vollendet haben, zu erfolgen.
+(3) Die Akontierung der Mittel hat für das Jahr 2011 im Dezember 2011 und ab 2012 jeweils im Oktober des betreffenden Jahres zu erfolgen. Im Jahr 2014 hat im Juni eine Anzahlung auf die in Abs. 2 genannte Akontierung iHv 70 %, ab dem Jahr 2015 im Februar iHv jeweils 40 %, und im Juni iHv 30 % zu erfolgen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40138050","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
@@ -282,3 +282,9 @@ für 2014: 115 €, vgl. BGBl. II Nr. 429/2013)
 (3) Die Pauschalabgeltung für das erste Halbjahr 2013 beträgt 4,8 Mio. € und ist bis spätestens 30. Juni 2013 zu leisten.
 (4) Die Pauschalabgeltung für das zweite Halbjahr 2013 beträgt 8,2 Mio. € und ist bis spätestens 31. Oktober 2013 zu leisten.
 (5) Die Pauschalabgeltung ab dem Jahr 2014 ist in den Monaten März, Juni, September und Oktober als Vorauszahlung jeweils in Höhe eines Viertels des Gesamtbetrages des Vorjahres zu leisten. Die Differenz zwischen der Vorauszahlung und der Abrechnung auf der Grundlage der tatsächlichen abgabepflichtigen Beendigungen ist mit der jeweils nächstfolgenden Vorauszahlung gegen zu rechnen.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40161701","since":"2014-05-01"} -->
+
+**Evaluierung**
+§ 18. Das Arbeitsmarktservice Österreich hat die Auswirkungen und die Entwicklung der Beihilfen und Maßnahmen für Personen, die das 50. Lebensjahr vollendet haben und länger als 180 Tage beim Arbeitsmarktservice vorgemerkt sind, im Jahr 2016 zu evaluieren und dem Bundesminister für Arbeit, Soziales und Konsumentenschutz über die Ergebnisse zu berichten.
