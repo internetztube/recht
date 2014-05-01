@@ -23,7 +23,7 @@ language_status: "official"
 (3) Die Zuteilung der Fördermittel an die Förderungswerber obliegt der nach dem KommAustria-Gesetz, Art. I BGBl. I Nr. 32/2001, eingerichteten Kommunikationsbehörde Austria (KommAustria).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40048049","since":"2004-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40162279","since":"2014-05-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Allgemeine Förderungsvoraussetzungen**
 § 2. (1) Fördermittel sind nach Maßgabe dieses Bundesgesetzes und der im Bundesfinanzgesetz vorgesehenen Mittel Verlegern von Tages- oder Wochenzeitungen auf deren Verlangen zu gewähren, sofern von der periodischen Druckschrift folgende Voraussetzungen erfüllt sind:
@@ -40,6 +40,8 @@ language_status: "official"
 (5) Sämtliche Auflagezahlen müssen durch eine einschlägige Branchenorganisation, die diese Leistungsmerkmale für die Mitglieder nach branchenüblichen Kriterien erhebt, bestätigt werden. Soweit der Förderungswerber nicht Mitglied einer solchen Branchenorganisation ist, hat er die Bestätigung eines Wirtschaftstreuhänders, der sonst in keinem Auftragsverhältnis zu ihm steht, über die Prüfung der Auflagezahlen beizubringen. Des weiteren kann die KommAustria von den Förderungswerbern weitere Daten und Belege anfordern, wenn dies zur Beurteilung der Förderungswürdigkeit oder Berechnung der Förderhöhe erforderlich ist.
 (6) Verleger von Tages- und Wochenzeitungen, die Förderungen gemäß diesem Bundesgesetz in Anspruch nehmen wollen, haben gegenüber der KommAustria Eigentums- und Beteiligungsverhältnisse offen zu legen.
 (7) Kopfblätter, Mutationen sowie andere Druckschriften, die von demselben Verleger unter dem gleichen Namen oder unter einem nur durch eine regionale Bezeichnung abweichenden Namen herausgebracht oder überwiegend von derselben Redaktion gestaltet werden, sind nicht gesondert zu fördern, sondern sind dem Stammblatt zuzurechnen.
+(8) Wird in einer Tages- oder Wochenzeitung eine gerichtlich strafbare Handlung nach § 283 StGB oder nach den Bestimmungen des Verbotsgesetzes verwirklicht, so entfällt – vorausgesetzt es liegt eine rechtskräftige Verurteilung dieser Tat vor – die Förderungswürdigkeit für das Kalenderjahr, in dem die rechtskräftige Verurteilung erfolgt.
+(9) Bei Entfall der Förderungswürdigkeit sind allfällige bereits ausbezahlte Mittel unverzüglich zurückzufordern oder mit auszuzahlenden Fördermitteln gegenzurechnen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40119176","since":"2010-01-01","amended_by":"BGBl. I Nr. 42/2010"} -->
@@ -100,13 +102,13 @@ für die Dauer von zwei Jahren zu bestellen. Die Wiederbestellung ist möglich. 
 (3) Die Höhe der Vertriebsförderung für Wochenzeitungen errechnet sich in der Weise, dass die Anzahl der Abonnementexemplare mit dem Faktor A multipliziert wird. Der Faktor A, der für die ersten vollen 1 000 Exemplare den Wert 0,015 hat, verringert sich bei jedem Tausenderschritt linear um den Wert 0,001. Das jeweilige Produkt ist mit der Anzahl der jährlichen Nummern zu multiplizieren. Die sich daraus ergebenden Werte sind mittels eines Verteilungsschlüssels so umzurechnen, dass die im Fördertopf „Vertriebsförderung für Wochenzeitungen“ vorgesehenen Mittel voll ausgeschöpft werden können. Es werden nur volle Tausenderpakete gefördert.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40048055","since":"2004-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40162280","since":"2014-05-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Abschnitt III**
 **Besondere Förderung zur Erhaltung der regionalen Vielfalt der Tageszeitungen**
 **Voraussetzungen und Berechnung**
 § 8. (1) Der Bund trägt durch eine Besondere Förderung zur Erhaltung der Vielfalt der Tageszeitungen in den Bundesländern bei. Diese Besondere Förderung besteht in finanziellen Zuwendungen des Bundes an Tageszeitungen einschließlich Kopfblätter mit besonderer Bedeutung für die politische Meinungs- und Willensbildung, denen jedoch nicht eine marktführende Stellung gemäß Abs. 4 zukommt.
-(2) Eine Förderung nach diesem Abschnitt erhalten Tageszeitungen, deren verkaufte Auflage pro Nummer im Jahresdurchschnitt auf das gesamte Bundesgebiet bezogen 100 000 Stück nicht übersteigt und deren jährlicher Seitenumfang nicht zu mehr als der Hälfte aus Anzeigen besteht.
+(2) Eine Förderung nach diesem Abschnitt erhalten Tageszeitungen, deren verkaufte Auflage pro Nummer im Jahresdurchschnitt auf das gesamte Bundesgebiet bezogen 100 000 Stück nicht übersteigt, deren jährlicher Seitenumfang nicht zu mehr als der Hälfte aus Anzeigen besteht und die mindestens 12 hauptberuflich tätige Journalisten beschäftigen.
 (3) Von der Besonderen Förderung ausgeschlossen ist die nach der Anzahl der verkauften Exemplare national marktführende Tageszeitung. Des Weiteren ausgeschlossen sind die regional marktführenden Tageszeitungen. Sollte die national marktführende Tageszeitung auch regional marktführend sein, ist im jeweiligen Bundesland auch jene Tageszeitung mit der zweithöchsten Anzahl an verkauften Exemplaren einer regional marktführenden gleichzuhalten und ebenfalls von der Besonderen Förderung ausgeschlossen.
 (4) Nationaler Marktführer im Sinne des Abs. 3 ist die Tageszeitung mit der größten Anzahl an verkauften Exemplaren unter den Tageszeitungen im Bundesgebiet. Regionaler Marktführer im Sinne des Abs. 3 ist die Tageszeitung mit der größten Anzahl an verkauften Exemplaren unter den Tageszeitungen in ihrem jeweiligen regionalen Hauptverbreitungsgebiet. Eine Tageszeitung hat ihr regionales Hauptverbreitungsgebiet in dem Bundesland, in dem sie die größte Anzahl an verkauften Exemplaren aufweist. Für die Ermittlung der Marktführerschaft nach dieser Bestimmung ist die gesamte verkaufte Auflage heranzuziehen.
 (5) Die Mittel für Besondere Förderung werden wie folgt verteilt:
@@ -164,16 +166,8 @@ für die Dauer von zwei Jahren zu bestellen. Die Wiederbestellung ist möglich. 
 (3) Nicht durch Zahlungen in Anspruch genommene sowie durch Förderungszusage gebundene aber noch nicht ausbezahlte Mittel des Fonds sind jährlich einer Rücklage zuzuführen. Die Rücklage wird gebildet aus vorhandenen Rücklagemitteln des Vorjahres und den sich jährlich bildenden Reserven einschließlich der anfallenden Nettozinsen.
 (4) Das Prüfungsrecht des Rechnungshofes bestimmt sich nach § 13 Abs. 3 Rechnungshofgesetz.
 
-## § 13
-<!-- {"label":"§ 13","id":"NOR40048060","since":"2004-01-01"} -->
-
-**Abschnitt V**
-**Schlussbestimmungen**
-**Evaluierung der Maßnahmen**
-§ 13. Die KommAustria hat im Verlauf des Jahres 2006 eine Evaluierung der in diesem Bundesgesetz festgelegten Fördermaßnahmen durchzuführen und der Bundesregierung darüber einen schriftlichen Bericht bis Ende 2006 vorzulegen. Dieser Bericht hat insbesondere eine Bewertung der in diesem Bundesgesetz vorgesehenen Maßnahmen sowie allfällige Vorschläge zur Modifikation derselben zu enthalten.
-
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40048061","since":"2004-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40201954","since":"2014-05-01"} -->
 
 **Beobachtungszeitraum und Auszahlung**
 § 14. (1) Die in diesem Bundesgesetz vorgesehenen Zuwendungen werden für jenes Kalenderjahr gewährt, für das der Förderungswerber die für die Zuerkennung notwendigen Unterlagen und Nachweise beigebracht hat.
