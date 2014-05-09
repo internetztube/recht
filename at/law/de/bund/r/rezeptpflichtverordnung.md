@@ -28,7 +28,7 @@ language_status: "official"
 § 2. Diese Verordnung tritt mit 1. Oktober 1973 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40120988","since":"2010-07-20","amended_by":"BGBl. II Nr. 240/2010"} -->
+<!-- {"label":"Anl. 1","id":"NOR40162179","since":"2014-05-09","amended_by":"BGBl. II Nr. 102/2014"} -->
 
 **Anlage**
 Die folgenden Listen für Humanarzneimittel und Veterinärarzneimittel enthalten unter Angabe des Rezeptpflichtstatus
@@ -112,6 +112,7 @@ Zeichenerklärung:
 | ABARELIX | NR |
 | ABATACEPT | NR |
 | ABCIXIMAB | NR |
+| ABIRATERON | NR |
 | ACAMPROSAT | RP |
 | ACARBOSE | RP |
 | ACEDIASULFON | RP |
@@ -202,6 +203,7 @@ Zeichenerklärung:
 | Antimon und seine Verbindungen | RP |
 | Salze der Antimonylweinsäure | NR |
 | ANTITHROMBIN III | NR |
+| APIXABAN | RP |
 | Apomorphin | RP |
 | APRACLONIDIN | RP |
 | APREPITANT | NR |
@@ -228,6 +230,7 @@ Zeichenerklärung:
 | AZATHIOPRIN | NR |
 | AZELAINSÄURE | RP |
 | AZELASTIN | RP, R 82 |
+| AZILSARTANMEDOXOMIL | RP |
 | AZITHROMYCIN | NR |
 | AZLOCILLIN | NR |
 | AZTREONAM | NR |
@@ -248,6 +251,8 @@ Zeichenerklärung:
 | BAZEDOXIFEN | NR |
 | BECAPLERMIN | NR |
 | BECLOMETASON | NR |
+| BELATACEPT | NR |
+| BELIMUMAB | NR |
 | BEMIPARIN | RP |
 | BENACTYZIN | RP |
 | BENCYCLAN | RP |
@@ -262,6 +267,7 @@ Zeichenerklärung:
 | BENZYDAMIN | RP, R 64, R 85 |
 | BENZYLPENICILLIN | NR |
 | Benzylphenylglykolat | RP |
+| BESILESOMAB | NR |
 | BETACAROTEN | RP, R 28, R 29, W 13 |
 | BETAHISTIN | RP |
 | BETAMETHASON | NR |
@@ -287,6 +293,7 @@ Zeichenerklärung:
 | Blutgerinnungsfaktor IX vom Menschen | NR |
 | Blutgerinnungsfaktor X vom Menschen | NR |
 | Blutgerinnungsfaktor XIII vom Menschen | NR |
+| BOCEPREVIR | NR |
 | BORNAPRIN | RP |
 | BORTEZOMIB | NR |
 | BOSENTAN | NR |
@@ -294,6 +301,7 @@ Zeichenerklärung:
 | BRINZOLAMID | RP |
 | BRIVUDIN | NR |
 | BROMAZEPAM | NR |
+| BROMFENAC | RP |
 | Bromide, anorganische | RP |
 | BROMOCRIPTIN | RP |
 | BROTIZOLAM | NR |
@@ -471,6 +479,7 @@ Zeichenerklärung:
 | CYPROHEPTADIN | RP |
 | CYPROTERON | RP |
 | CYTARABIN | NR |
+| DABIGATRAN | RP |
 | DACARBAZIN | NR |
 | DACLIZUMAB | NR |
 | DACTINOMYCIN | NR |
@@ -494,6 +503,7 @@ Zeichenerklärung:
 | DEGARELIX | NR |
 | DELAPRIL | RP |
 | DEMECLOCYCLIN | NR |
+| DENOSUMAB | NR |
 | DEPREOTID | NR |
 | DEQUALINIUM CHLORID | RP, R 22 |
 | DESFLURAN | NR |
@@ -510,6 +520,7 @@ Zeichenerklärung:
 | DEXCHLORPHENIRAMIN | RP, R 29 |
 | DEXIBUPROFEN | RP |
 | DEXKETOPROFEN | RP |
+| DEXMEDETOMIDIN | NR |
 | DEXRAZOXAN | NR |
 | DEXTROMETHORPHAN | RP, R 51 |
 | DIACEREIN | RP |
@@ -660,6 +671,7 @@ Zeichenerklärung:
 | Faktor VIII - Inhibitor-Bypassing-Aktivität | NR |
 | FAMCICLOVIR | NR |
 | FAMOTIDIN | RP |
+| FAMPRIDIN | NR |
 | FELBAMAT | RP |
 | FELODIPIN | RP |
 | FENOFIBRAT | RP |
@@ -669,6 +681,7 @@ Zeichenerklärung:
 | FEXOFENADIN | RPF |
 | FIBRINOGEN | NR |
 | FIBRINOLYSIN | RP |
+| FIDAXOMICIN | NR |
 | FILGRASTIM | NR |
 | FINASTERID | RP |
 | FLAVOXAT | RP |
@@ -857,6 +870,7 @@ Zeichenerklärung:
 | IOVERSOL | NR |
 | IOXAGLINSÄURE | NR |
 | IOXITALAMINSÄURE | NR |
+| IPILIMUMAB | NR |
 | IPRATROPIUM BROMID | RP |
 | IRBESARTAN | RP |
 | IRINOTECAN | NR |
@@ -881,7 +895,7 @@ Zeichenerklärung:
 | KALLIDINOGENASE | RP |
 | KEBUZON | NR |
 | KETOCONAZOL | RP, R 35 |
-| KETOPROFEN | RP, R 64 |
+| KETOPROFEN | RP |
 | KETOROLAC | RP |
 | KETOTIFEN | RP |
 | Kollagenase | RP |
@@ -987,7 +1001,7 @@ Zeichenerklärung:
 | MESNA | RP |
 | MESTEROLON | RP |
 | MESUXIMID | RP |
-| METAMIZOL | RP |
+| METAMIZOL | NR |
 | METENOLON | RP |
 | METFORMIN | RP |
 | METHAZOLAMID | RP |
@@ -1022,6 +1036,7 @@ Zeichenerklärung:
 | MIFERPRISTON | NR |
 | MIGLITOL | RP |
 | MIGLUSTAT | NR |
+| MIKROBIELLE COLLAGENASE aus CLOSTRIDIUM HISTOLYTICUM | NR |
 | MILNACIPRAN | NR |
 | MILTEFOSIN | NR |
 | MILRINON | RP |
@@ -1110,6 +1125,7 @@ Zeichenerklärung:
 | NIZATIDIN | RP |
 | NONACOG ALFA | NR |
 | NONIVAMID | RP, R 32 |
+| NOMEGESTROLACETAT | RP |
 | NORELGESTROMIN | RP |
 | NOREPINEPHRIN | RP |
 | NORETHISTERON | RP |
@@ -1176,6 +1192,7 @@ Zeichenerklärung:
 | PARNAPARIN | RP |
 | PAROMOMYCIN | NR |
 | PAROXETIN | NR |
+| PAZOPANIB | NR |
 | PEGAPTANIB | NR |
 | PEGFILGRASTIM | NR |
 | Peginterferon alfa | NR |
@@ -1231,12 +1248,15 @@ Zeichenerklärung:
 | PIPECURONIUM BROMID | NR |
 | PIPEMIDSÄURE | NR |
 | PIPERACILLIN | NR |
+| PIPERAQUINTETRAPHOSPHAT / DIHYDROARTEMISININ | NR |
 | PIPRINHYDRINAT | RP |
 | PIRACETAM | RP |
 | PIRARUBICIN | NR |
 | PIRENZEPIN | RP |
 | PIRETANID | RP |
+| PIRFENIDON | NR |
 | PIROXICAM | NR, R64 |
+| PITAVASTATIN | RP |
 | PIVMECILLINAM | NR |
 | Plasma vom Menschen | NR |
 | PLERIXAFOR | NR |
@@ -1303,6 +1323,7 @@ Zeichenerklärung:
 | QUINAPRILAT | RP |
 | QUINUPRISTIN | NR |
 | RABEPRAZOL | RP |
+| RACECADOTRIL | NR |
 | RACEPHEDRIN | RP, R 26 |
 | RALOXIFEN | NR |
 | RALTEGRAVIR | NR |
@@ -1330,6 +1351,7 @@ Zeichenerklärung:
 | RIFAXIMIN | NR |
 | RILMENIDIN | RP |
 | RILONACEPT | NR |
+| RILPIVIRIN | NR |
 | RILUZOL | NR |
 | RIMEXOLON | NR |
 | RIMONABANT | NR |
@@ -1341,6 +1363,7 @@ Zeichenerklärung:
 | RIVASTIGMIN | RP |
 | RIZATRIPTAN | RP |
 | ROCURONIUM BROMID | NR |
+| ROFLUMILAST | NR |
 | ROMIPLOSTIM | NR |
 | ROPINIROL | RP |
 | ROPIVACAIN | RP |
@@ -1349,6 +1372,7 @@ Zeichenerklärung:
 | ROTIGOTIN | RP |
 | ROXITHROMYCIN | NR |
 | RUFINAMID | RP |
+| RUPATADIN | RP |
 | SALBUTAMOL | RP |
 | Salicylsäure | RP, R 36 |
 | Salze, Ester | RP, R 29 |
@@ -1427,6 +1451,7 @@ Zeichenerklärung:
 | TACALCITOL | RP |
 | TACROLIMUS | NR |
 | TADALAFIL | NR |
+| TAFAMIDIS | NR |
 | TAFLUPROST | RP |
 | TAMOXIFEN | NR |
 | TAMSULOSIN | RP |
@@ -1436,7 +1461,9 @@ Zeichenerklärung:
 | TAZOBACTAM | NR |
 | TEGAFUR | NR |
 | TEICOPLANIN | NR |
+| TELAPREVIR | NR |
 | TELBIVUDIN | NR |
+| TELEVANCIN | NR |
 | TELITHROMYCIN | NR |
 | TELMISARTAN | RP |
 | TEMAZEPAM | NR |
@@ -1834,8 +1861,9 @@ Zeichenerklärung:
 | Butylscopolaminiumbromid | RP |
 | CABERGOLIN | RP |
 | CAMBENDAZOL | RP |
-| CARBETOCIN | RP |
 | CARAZOLOL | RP |
+| CARBETOCIN | RP |
+| CARBIMAZOL | RP |
 | CARPROFEN | RP |
 | CEFACETRIL | NR |
 | CEFADROXIL | NR |
@@ -1853,6 +1881,7 @@ Zeichenerklärung:
 | CHORIONGONADOTROPIN | NR |
 | Chromverbindungen | RP |
 | CICLOSPORIN | NR |
+| CIMICOXIB | RP |
 | CITIOLON | RP |
 | CLANOBUTIN | RP |
 | CLAVULANSÄURE | NR |
@@ -1875,10 +1904,12 @@ Zeichenerklärung:
 | Cymiazol | RP |
 | DANOFLOXACIN | NR |
 | DELMADINON | RP |
+| DELTAMETHRIN | RP |
 | DEMBREXIN | RP |
 | DESLORELIN | RP |
 | DETOMIDIN | NR |
 | DEXAMETHASON | NR |
+| DIBOTERMIN ALFA | NR |
 | Diclazuril | RP |
 | DICLOXACILLIN | NR |
 | DIFLOXACIN | NR |
@@ -1941,6 +1972,7 @@ Zeichenerklärung:
 | HYDROXYZIN | RP |
 | IBAFLOXACIN | NR |
 | IMIDAPRIL | RP |
+| INDOXACARB | RP |
 | INSULIN | RP |
 | ISOFLURAN | NR |
 | ITRACONAZOL | RP |
@@ -1984,6 +2016,7 @@ Zeichenerklärung:
 | MOFEBUTAZON | NR |
 | Molybdate | RP |
 | MOMETASON | NR |
+| MONEPANTEL | RP |
 | MORANTEL | RP |
 | MOXIDECTIN | NR |
 | Mucopolysaccharidpolyschwefelsäureester | RP |
@@ -2018,11 +2051,13 @@ Zeichenerklärung:
 | PENETHACILLIN | NR |
 | PENTOBARBITAL | NR |
 | PERMETHRIN | RP |
+| PHENOBARBITAL | NR |
 | Phenol | RP |
 | PHENYLBUTAZON | NR |
 | PHENYLPROPANOLAMIN | RP |
 | Phosphor | NR |
 | PHOXIM | RP |
+| PHYTOMENADION | RP |
 | Picrinsäure | RP |
 | PIMOBENDAN | RP |
 | Piperazin | RP |
@@ -2030,6 +2065,7 @@ Zeichenerklärung:
 | POLICRESULEN | RP |
 | POLYMYXIN B | NR |
 | POSACONAZOL | RP |
+| PRADOFLOXACIN | NR |
 | PRAZIQUANTEL | RP |
 | PREDNISOLON | NR |
 | PRIFINIUM BROMID | RP |
@@ -2046,7 +2082,6 @@ Zeichenerklärung:
 | Pyriptole | RP |
 | Quecksilber und seine Verbindungen | RP |
 | RAFOXANID | RP |
-| RAMIFENAZON | RPF |
 | RAMIPRIL | RP |
 | RESOCORTOL | NR |
 | RETINOL | RP |
@@ -2061,6 +2096,7 @@ Zeichenerklärung:
 | SEVOFLURAN | NR |
 | Silber und seine Verbindungen | RP |
 | SPECTINOMYCIN | NR |
+| SPINOSAD | RP |
 | SPIRAMYCIN | NR |
 | SPIRONOLACTON | NR |
 | STREPTOMYCIN | NR |
@@ -2077,6 +2113,7 @@ Zeichenerklärung:
 | SULFAMOXOL | RP |
 | SULFANILAMID | RP |
 | SULFATHIAZOL | RP |
+| SUXIBUZON | NR |
 | TEPOXALIN | RP |
 | TESTOSTERON | RP |
 | TETRACAIN | RP, NR für die Anwendung am Auge |
@@ -2088,6 +2125,7 @@ Zeichenerklärung:
 | Thymol | RP |
 | TIAMULIN | NR |
 | TIAPROST | RP |
+| TILDIPIROSIN | NR |
 | TILMICOSIN | NR |
 | TILUDRONSÄURE | RP |
 | TOCERANIB | NR |
