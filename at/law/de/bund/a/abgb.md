@@ -7843,7 +7843,7 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 § 1502. Der Verjährung kann weder im voraus entsagt, noch kann eine längere Verjährungsfrist, als durch die Gesetze bestimmt ist, bedungen werden.
 
 ## § 1503
-<!-- {"label":"§ 1503","id":"NOR40154951","since":"2013-08-07","amended_by":"BGBl. I Nr. 179/2013"} -->
+<!-- {"label":"§ 1503","id":"NOR40162145","since":"2014-05-27","amended_by":"BGBl. I Nr. 33/2014"} -->
 
 **Fünftes Hauptstück**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Februar 2013**
@@ -7860,6 +7860,7 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
   - (2) 1. Die §§ 905, 907a, 1417 und 1420 in der Fassung des Zahlungsverzugsgesetzes, BGBl. I Nr. 50/2013, sowie die Änderung der Paragraphenbezeichnung des bisherigen § 905a in § 907b und des bisherigen § 905b in § 905a durch dieses Bundesgesetz treten mit 16. März 2013 in Kraft. Die genannten Bestimmungen sind in der Fassung des Zahlungsverzugsgesetzes auf Rechtsverhältnisse anzuwenden, die ab dem 16. März 2013 begründet werden. Auf Rechtsverhältnisse, die vor dem 16. März 2013 begründet wurden, sind die bisherigen Bestimmungen weiter anzuwenden; wenn solche früher begründeten Rechtsverhältnisse jedoch wiederholte Geldleistungen vorsehen, gelten die neuen Bestimmungen für diejenigen Zahlungen, die ab dem 16. März 2013 fällig werden.
   - 2. § 1100 in der Fassung des Zahlungsverzugsgesetzes, BGBl. I Nr. 50/2013, tritt mit 16. März 2013 in Kraft und ist in dieser Fassung auch auf Verträge anzuwenden, die vor diesem Zeitpunkt geschlossen wurden.
 (3) §§ 197, 199 und 201 in der Fassung des Adoptionsrechts-Änderungsgesetzes 2013, BGBl. I Nr. 179/2013, treten mit 1. August 2013 in Kraft. Sie sind in dieser Fassung auch auf Annahmen an Kindes statt anzuwenden, bei denen der schriftliche Vertrag vor dem 31. Juli 2013 geschlossen wurde.
+(4) Die §§ 429, 905 und 1420 in der Fassung des Verbraucherrechte-Richtlinie-Umsetzungsgesetzes, BGBl. I Nr. 33/2014, treten mit 13. Juni 2014 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40065249","since":"2005-06-10"} -->
