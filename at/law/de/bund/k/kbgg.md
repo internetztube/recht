@@ -550,7 +550,7 @@ sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (24) § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2009 tritt mit 1. Jänner 2010 in Kraft und ist auf Geburten nach dem 30. September 2009 anzuwenden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40156280","since":"2013-09-27","amended_by":"BGBl. I Nr. 197/2013"} -->
+<!-- {"label":"§ 50","id":"NOR40162124","since":"2014-05-27","amended_by":"BGBl. I Nr. 35/2014"} -->
 
 § 50. (1) §§ 24a Abs. 1, 25 Abs. 2 und 3, 31 Abs. 4, 32 Abs. 1 und 3, 36 Abs. 2, 37 Abs. 1, 38 Abs. 2 und 3, 42 und 43 samt Überschriften sowie 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2011 treten mit 1. Jänner 2012 in Kraft.
 (2) §§ 8 Abs. 1 Z 2, 8b Abs. 1 Z 1 und 2, 24 Abs 1 Z 2 und Abs. 2 sowie 24a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2011 treten mit 1. Jänner 2012 in Kraft und sind für Geburten nach dem 31. Dezember 2011 anzuwenden.
@@ -562,3 +562,5 @@ sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (8) §§ 24d Abs. 2, 26a und 36 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2013 treten mit 1. Jänner 2014 in Kraft und sind auf erstmalige Antragstellungen ab 1. Jänner 2014 anzuwenden.
 (9) § 31 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2013 tritt mit 1. Jänner 2013 in Kraft.
 (10) § 7 Abs. 1, § 35 Abs. 3a und § 35 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 197/2013 treten mit 1. November 2013 in Kraft.
+(11) § 2 Abs. 1 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2014 tritt mit 1. Jänner 2014 in Kraft.
+(12) § 33 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2014 tritt mit 31. März 2012 in Kraft.
