@@ -43,13 +43,13 @@ language_status: "official"
 (3) Bezieht sich ein Rechtsvorgang auf mehrere Grundstücke, die zu einer wirtschaftlichen Einheit gehören, so werden diese Grundstücke als ein Grundstück behandelt. Bezieht sich ein Rechtsvorgang auf einen oder mehrere Teile eines Grundstückes, so werden diese Teile als ein Grundstück behandelt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40143651","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 3","id":"NOR40162263","since":"2014-05-31","amended_by":"BGBl. I Nr. 36/2014"} -->
 
 **Ausnahmen von der Besteuerung**
 § 3. (1) Von der Besteuerung sind ausgenommen:
   - 1. a) der Erwerb eines Grundstückes, wenn der für die Berechnung der Steuer maßgebende Wert 1 100 Euro nicht übersteigt oder
   - b) der Erwerb eines Grundstückes gemäß § 13 des Liegenschaftsteilungsgesetzes, BGBl. Nr. 3/1930 in der geltenden Fassung, wenn der für die Berechnung der Steuer maßgebende Wert 2 000 Euro nicht übersteigt,
-- 2. unentgeltliche Erwerbe von Vermögen gemäß lit. a, wenn ein Grunderwerbsteuertatbestand verwirklicht wird und die Steuer nach § 4 Abs. 2 Z 1 oder Z 4 zu berechnen ist, nach Maßgabe der lit. b und c bis zu einem Wert von 365 000 Euro (Freibetrag), sofern der Erwerber eine natürliche Person ist und der Übergeber im Falle einer Zuwendung unter Lebenden das 55. Lebensjahr vollendet hat oder wegen körperlicher oder geistiger Behinderung in einem Ausmaß erwerbsunfähig ist, dass er nicht in der Lage ist, seinen Betrieb fortzuführen oder die mit seiner Stellung als Gesellschafter verbundenen Aufgaben oder Verpflichtungen zu erfüllen. Das Vorliegen der Erwerbsunfähigkeit wegen körperlicher oder geistiger Behinderung ist auf Grundlage eines vom Steuerpflichtigen beizubringenden medizinischen Gutachtens eines allgemein beeideten und gerichtlich zertifizierten Sachverständigen zu beurteilen, es sei denn, es liegt eine medizinische Beurteilung durch den für den Steuerpflichtigen zuständigen Sozialversicherungsträger vor.
+- 2. unentgeltliche Erwerbe von Vermögen gemäß lit. a, wenn ein Grunderwerbsteuertatbestand verwirklicht wird und die Steuer nach § 4 Abs. 2 Z 1 lit. a oder b oder Z 2 lit. a oder b zu berechnen ist, nach Maßgabe der lit. b und c bis zu einem Wert von 365 000 Euro (Freibetrag), sofern der Erwerber eine natürliche Person ist und der Übergeber im Falle einer Zuwendung unter Lebenden das 55. Lebensjahr vollendet hat oder wegen körperlicher oder geistiger Behinderung in einem Ausmaß erwerbsunfähig ist, dass er nicht in der Lage ist, seinen Betrieb fortzuführen oder die mit seiner Stellung als Gesellschafter verbundenen Aufgaben oder Verpflichtungen zu erfüllen. Ein unentgeltlicher Erwerb liegt vor, wenn eine Gegenleistung nicht vorhanden oder nicht zu ermitteln ist oder die Gegenleistung für den Erwerb eines land- und forstwirtschaftlichen Grundstückes (§ 4 Abs. 2 Z 2) geringer ist als der einfache Einheitswert des Grundstückes, im Übrigen geringer ist als der dreifache Einheitswert des Grundstückes oder 30% des gemeinen Wertes des Grundstückes, wenn dieser nachgewiesen wird. Das Vorliegen der Erwerbsunfähigkeit wegen körperlicher oder geistiger Behinderung ist auf Grundlage eines vom Steuerpflichtigen beizubringenden medizinischen Gutachtens eines allgemein beeideten und gerichtlich zertifizierten Sachverständigen zu beurteilen, es sei denn, es liegt eine medizinische Beurteilung durch den für den Steuerpflichtigen zuständigen Sozialversicherungsträger vor.
   - a) Zum Vermögen zählen nur
     - – Betriebe und Teilbetriebe, die der Einkunftserzielung gemäß § 2 Abs. 3 Z 1 bis 3 des Einkommensteuergesetzes 1988, in der jeweils geltenden Fassung, dienen;
     - – Grundstücke, die der Mitunternehmerschaft von einem Mitunternehmer zur Nutzung überlassen sind (Sonderbetriebsvermögen), wenn diese gemeinsam mit Mitunternehmeranteilen zugewendet werden und der Übergeber im Zeitpunkt des Entstehens der Steuerschuld mindestens zu einem Viertel unmittelbar am Vermögen der Gesellschaft beteiligt ist.
@@ -69,22 +69,30 @@ Bei einem Erwerb durch mehrere Erwerber steht jedem Erwerber unter Berücksichti
 - 4. der Erwerb eines Grundstückes im Wege eines Zusammenlegungsverfahrens im Sinne des I. Hauptstückes, I. Abschnitt, und im Wege eines Flurbereinigungsverfahrens im Sinne des II. Hauptstückes des Flurverfassungs-Grundsatzgesetzes 1951, BGBl. Nr. 103, in der jeweils geltenden Fassung,
 - 5. bei behördlichen Maßnahmen zur besseren Gestaltung von Bauland der Erwerb eines Grundstückes nach den für die bessere Gestaltung von Bauland geltenden Vorschriften,
 - 6. der Erwerb eines Grundstückes durch einen fremden Staat für Zwecke seiner ausländischen Vertretungsbehörden, soweit Gegenseitigkeit gewährleistet ist.
-- 7. Erwerbe eines Grundstückes unter Lebenden durch den Ehegatten oder eingetragenen Partner unmittelbar zum Zwecke der gleichteiligen Anschaffung oder Errichtung einer Wohnstätte mit höchstens 150 m² Wohnnutzfläche zur Befriedigung des dringenden Wohnbedürfnisses der Ehegatten oder eingetragenen Partner, wenn die Steuer nach § 4 Abs. 2 Z 1 zu berechnen ist. Die Steuerbefreiung tritt außer Kraft, wenn diese Wohnstätte nicht unter Aufgabe der Rechte an der bisherigen Ehewohnung oder der gemeinsamen Wohnung der eingetragenen Partner innerhalb von drei Monaten ab Übergabe zur Befriedigung des dringenden Wohnbedürfnisses bezogen und ohne Änderung der Eigentumsverhältnisse weitere fünf Jahre benützt wird; wird die Wohnstätte erst errichtet, muss die Benutzung zur Befriedigung des dringenden Wohnbedürfnisses innerhalb von drei Monaten ab Fertigstellung, längstens jedoch innerhalb von acht Jahren nach vertraglicher Begründung des Miteigentums – bei schon bestehendem, nicht nach dieser Bestimmung steuerfrei erworbenem Miteigentum ab Einreichung des Ansuchens um Erteilung der Baubewilligung – erfolgen; Umstände, die zur Nacherhebung der Steuer führen, sind innerhalb eines Monats nach ihrem Eintritt dem Finanzamt anzuzeigen,
-(Anm.: Z 8 aufgehoben durch BGBl. I Nr. 112/2011)
-- 9. Zuwendungen öffentlich rechtlicher Körperschaften, wenn die Steuer nach § 4 Abs. 2 Z 1 zu berechnen ist.
+- 7. Erwerbe eines Grundstückes unter Lebenden durch den Ehegatten oder eingetragenen Partner unmittelbar zum Zwecke der gleichteiligen Anschaffung oder Errichtung einer Wohnstätte mit höchstens 150 m² Wohnnutzfläche zur Befriedigung des dringenden Wohnbedürfnisses der Ehegatten oder eingetragenen Partner, wenn die Steuer nach § 4 Abs. 2 Z 1 lit. a zu berechnen ist. Die Steuerbefreiung tritt außer Kraft, wenn diese Wohnstätte nicht unter Aufgabe der Rechte an der bisherigen Ehewohnung oder der gemeinsamen Wohnung der eingetragenen Partner innerhalb von drei Monaten ab Übergabe zur Befriedigung des dringenden Wohnbedürfnisses bezogen und ohne Änderung der Eigentumsverhältnisse weitere fünf Jahre benützt wird; wird die Wohnstätte erst errichtet, muss die Benutzung zur Befriedigung des dringenden Wohnbedürfnisses innerhalb von drei Monaten ab Fertigstellung, längstens jedoch innerhalb von acht Jahren nach vertraglicher Begründung des Miteigentums – bei schon bestehendem, nicht nach dieser Bestimmung steuerfrei erworbenem Miteigentum ab Einreichung des Ansuchens um Erteilung der Baubewilligung – erfolgen; Umstände, die zur Nacherhebung der Steuer führen, sind innerhalb eines Monats nach ihrem Eintritt dem Finanzamt anzuzeigen,
+- 8. der Erwerb eines Grundstückes infolge eines behördlichen Eingriffs oder aufgrund eines Rechtsgeschäftes zur Vermeidung eines solchen nachweisbar unmittelbar drohenden Eingriffs,
+- 9. Zuwendungen öffentlich-rechtlicher Körperschaften.
 (2) Wird ein Grundstück, das mehreren Miteigentümern gehört, von diesen der Fläche nach geteilt, so wird die Steuer nicht erhoben, soweit der Wert des Teilgrundstückes, das der einzelne Erwerber erhält, dem Bruchteil entspricht, mit dem er am gesamten zu verteilenden Grundstück beteiligt ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40112942","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 4","id":"NOR40162264","since":"2014-05-31","amended_by":"BGBl. I Nr. 36/2014"} -->
 
 **Art der Berechnung**
-§ 4. (1) Die Steuer ist vom Wert der Gegenleistung zu berechnen.
-(2) Die Steuer ist vom Wert des Grundstückes zu berechnen,
-- 1. wenn eine Gegenleistung nicht vorhanden oder nicht zu ermitteln ist oder die Gegenleistung geringer ist als der Wert des Grundstückes,
-- 2. wenn ein land- und forstwirtschaftliches Grundstück an den Ehegatten, den eingetragenen Partner, einen Elternteil, ein Kind, ein Enkelkind, ein Stiefkind, ein Wahlkind oder ein Schwiegerkind des Übergebers zur weiteren Bewirtschaftung gegen Sicherung des Lebensunterhaltes des Übergebers überlassen wird,
-- 3. wenn alle Anteile einer Gesellschaft vereinigt werden oder alle Anteile einer Gesellschaft übergehen. Das gleiche gilt bei den entsprechenden schuldrechtlichen Geschäften.
-- 4. beim Erwerb durch Erbanfall, durch Vermächtnis oder in Erfüllung eines Pflichtteilsanspruches, wenn die Leistung an Erfüllungs Statt vor Beendigung des Abhandlungsverfahrens vereinbart wird.
-(3) Bei einem Tauschvertrag, der für jeden Vertragsteil den Anspruch auf Übereignung eines Grundstückes begründet, ist die Steuer sowohl vom Werte der Leistung des einen als auch vom Werte der Leistung des anderen Vertragsteiles zu berechnen.
+§ 4. (1) Die Steuer ist vom Wert der Gegenleistung (§ 5) zu berechnen.
+(2) Abweichend von Abs. 1 gilt Folgendes:
+- 1. Bei den nachstehend angeführten begünstigten Erwerbsvorgängen ist die Steuer vom Dreifachen des Einheitswertes (§ 6), maximal jedoch von 30% des gemeinen Wertes, wenn dieser nachgewiesen wird, zu berechnen:
+  - a) bei Übertragung eines Grundstückes an den in § 7 Abs. 1 Z 1 und 2 angeführten Personenkreis;
+  - b) bei Erwerb eines Grundstückes durch Erbanfall, durch Vermächtnis oder in Erfüllung eines Pflichtteilsanspruches, wenn die Leistung an Erfüllungs Statt vor Beendigung des Verlassenschaftsverfahrens vereinbart wird, durch den in § 7 Abs. 1 Z 1 und 2 angeführten Personenkreis;
+  - c) wenn alle Anteile einer Gesellschaft vereinigt werden oder alle Anteile einer Gesellschaft übergehen; das gleiche gilt bei den entsprechenden schuldrechtlichen Geschäften.
+- 2. Bei den nachstehend angeführten Erwerbsvorgängen betreffend land- und forstwirtschaftliche Grundstücke ist die Steuer vom Einheitswert (§ 6) zu berechnen:
+  - a) bei Übertragung eines Grundstückes an den in § 7 Abs. 1 Z 1 und 2 angeführten Personenkreis;
+  - b) bei Erwerb eines Grundstückes durch Erbanfall, durch Vermächtnis oder in Erfüllung eines Pflichtteilsanspruches, wenn die Leistung an Erfüllungs Statt vor Beendigung des Verlassenschaftsverfahrens vereinbart wird, durch den in § 7 Abs. 1 Z 1 und 2 angeführten Personenkreis;
+  - c) wenn alle Anteile einer Gesellschaft vereinigt werden oder alle Anteile einer Gesellschaft übergehen; das gleiche gilt bei den entsprechenden schuldrechtlichen Geschäften;
+  - d) bei Erwerb eines Grundstückes auf Grund einer Umgründung im Sinne des Umgründungssteuergesetzes.
+- 3. Die Steuer ist – abgesehen von Z 1 und 2 – vom gemeinen Wert zu berechnen:
+  - a) wenn eine Gegenleistung nicht vorhanden oder nicht zu ermitteln ist oder die Gegenleistung geringer ist als der gemeine Wert des Grundstückes;
+  - b) beim Erwerb durch Erbanfall, durch Vermächtnis oder in Erfüllung eines Pflichtteilsanspruches, wenn die Leistung an Erfüllungs Statt vor Beendigung des Abhandlungsverfahrens vereinbart wird.
+- 4. Bei einem Tauschvertrag, der für jeden Vertragsteil den Anspruch auf Übereignung eines Grundstückes begründet, ist die Steuer sowohl vom Wert der Leistung des einen als auch vom Wert der Leistung des anderen Vertragsteiles zu berechnen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12049301","since":"1987-07-17"} -->
@@ -112,34 +120,32 @@ die Entschädigung. Wird ein Grundstück enteignet, das zusammen mit anderen Gru
 (4) Die Grunderwerbsteuer, die für den zu besteuernden Erwerbsvorgang zu entrichten ist, wird der Gegenleistung weder hinzugerechnet noch von ihr abgezogen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40143652","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 6","id":"NOR40162265","since":"2014-05-31","amended_by":"BGBl. I Nr. 36/2014"} -->
 
-**Wert des Grundstückes**
-§ 6. (1) Als Wert des Grundstückes ist
-- a) im Falle des § 4 Abs. 2 Z 2 der Einheitswert anzusetzen, wenn das Grundstück, das Gegenstand des Erwerbsvorganges ist, eine wirtschaftliche Einheit (Untereinheit) bildet. Maßgebend ist der Einheitswert, der auf den dem Erwerbsvorgang unmittelbar vorausgegangenen Feststellungszeitpunkt festgestellt ist, im Übrigen
-- b) das Dreifache des Einheitswertes (lit. a) anzusetzen. Wird von einem Steuerschuldner nachgewiesen, dass der gemeine Wert des Grundstückes im Zeitpunkt des Entstehens der Steuerschuld geringer ist als das Dreifache des Einheitswertes, ist der nachgewiesene gemeine Wert maßgebend.
-(2) Bildet das Grundstück, das Gegenstand des Erwerbsvorganges ist, einen Teil einer wirtschaftlichen Einheit (Untereinheit), für die ein Einheitswert festgestellt ist, so ist als Wert das Dreifache des auf das Grundstück entfallenden Teilbetrages des Einheitswertes anzusetzen; im Falle des § 4 Abs. 2 Z 2 ist der entsprechende Teilbetrag des Einheitswertes anzusetzen. Der Teilbetrag ist unter sinngemäßer Anwendung der Grundsätze, die für die Zerlegung der Einheitswerte gelten, zu ermitteln.
-(3) Haben sich in den Fällen der Abs. 1 und 2 die Verhältnisse zwischen dem unmittelbar vorausgegangenen Feststellungszeitpunkt und dem Zeitpunkt des Erwerbsvorganges (Stichtag) dergestalt geändert, dass nach den Vorschriften des Bewertungsgesetzes die Voraussetzungen für eine Wertfortschreibung oder eine Artfortschreibung oder spätestens durch den Erwerbsvorgang die Voraussetzungen für eine Nachfeststellung gegeben sind, so ist auf den Zeitpunkt des Erwerbsvorganges (Stichtag) ein besonderer Einheitswert unter sinngemäßer Anwendung der Grundsätze für Fortschreibungen oder Nachfeststellungen zu ermitteln; in den Fällen des Abs. 2 aber nur dann, wenn sich die Wertabweichung auch auf den Teil der wirtschaftlichen Einheit erstreckt. Wird ein besonderer Einheitswert ermittelt, ist – abgesehen vom Fall des § 4 Abs. 2 Z 2 – das Dreifache des besonderen Einheitswertes (Teilbetrages des besonderen Einheitswertes) anzusetzen.
+**Einheitswert**
+§ 6. (1) Maßgebend ist der Einheitswert, der auf den dem Erwerbsvorgang unmittelbar vorausgegangenen Feststellungszeitpunkt festgestellt ist.
+(2) Bildet das Grundstück, das Gegenstand des Erwerbsvorganges ist, einen Teil einer wirtschaftlichen Einheit (Untereinheit), für die ein Einheitswert festgestellt ist, so ist als Wert der entsprechende Teilbetrag des Einheitswertes anzusetzen. Der Teilbetrag ist unter sinngemäßer Anwendung der Grundsätze, die für die Zerlegung der Einheitswerte gelten, zu ermitteln.
+(3) Haben sich die Verhältnisse zwischen dem unmittelbar vorausgegangenen Feststellungszeitpunkt und dem Zeitpunkt des Erwerbsvorganges (Stichtag) dergestalt geändert, dass nach den Vorschriften des Bewertungsgesetzes die Voraussetzungen für eine Wertfortschreibung oder eine Artfortschreibung oder spätestens durch den Erwerbsvorgang die Voraussetzungen für eine Nachfeststellung gegeben sind, so ist auf den Zeitpunkt des Erwerbsvorganges (Stichtag) ein besonderer Einheitswert unter sinngemäßer Anwendung der Grundsätze für Fortschreibungen oder Nachfeststellungen zu ermitteln; in den Fällen des Abs. 2 aber nur dann, wenn sich die Wertabweichung auch auf den Teil der wirtschaftlichen Einheit erstreckt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40133322","since":"2011-12-08","amended_by":"BGBl. I Nr. 112/2011"} -->
+<!-- {"label":"§ 7","id":"NOR40162266","since":"2014-05-31","amended_by":"BGBl. I Nr. 36/2014"} -->
 
 **Steuersatz**
 § 7. (1) Die Steuer beträgt beim Erwerb von Grundstücken:
-- 1. durch den Ehegatten, den eingetragenen Partner, einen Elternteil, ein Kind, ein Enkelkind, ein Stiefkind, ein Wahlkind oder ein Schwiegerkind des Übergebers 2 v.H.,
+- 1. durch den Ehegatten, den eingetragenen Partner, den Lebensgefährten, sofern die Lebensgefährten einen gemeinsamen Hauptwohnsitz haben oder hatten, einen Elternteil, ein Kind, ein Enkelkind, ein Stiefkind, ein Wahlkind oder ein Schwiegerkind des Übergebers 2 v.H.,
   - 2. a) durch einen Ehegatten von dem anderen Ehegatten bei Aufteilung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse anlässlich der Scheidung, Aufhebung oder Nichtigerklärung der Ehe 2 v.H.,
   - b) durch einen eingetragenen Partner von dem anderen eingetragenen Partner bei Aufteilung partnerschaftlichen Gebrauchsvermögens und partnerschaftlicher Ersparnisse anlässlich der Auflösung oder Nichtigerklärung der eingetragenen Partnerschaft 2 v.H.
 - 3. durch andere Personen 3,5 vH.
-Beim Erwerb von land- und forstwirtschaftlichen Grundstücken, wenn die Steuer nach § 4 Abs. 2 Z 1 oder Z 4 zu berechnen ist, ermäßigt sich diese um höchstens 110 Euro. Diese Ermäßigung steht innerhalb von zehn Jahren einmalig zu, wenn zwischen denselben Personen mehrere derartige Erwerbe von land- und forstwirtschaftlichen Grundstücken erfolgen.
-(2) Beim Erwerb durch eine privatrechtliche Stiftung oder durch eine damit vergleichbare Vermögensmasse erhöht sich in den Fällen des § 4 Abs. 1 und Abs. 2 Z 1 und 4 die Steuer gemäß Abs. 1 um 2,5% der jeweiligen Bemessungsgrundlage (Stiftungseingangssteueräquivalent). Dies gilt nur, wenn der Wert der Gegenleistung geringer ist als der halbe gemeine Wert des Grundstückes (§ 10 BewG).
+(2) Beim Erwerb durch eine privatrechtliche Stiftung oder durch eine damit vergleichbare Vermögensmasse erhöht sich in den Fällen des § 4 Abs. 1 und Abs. 2 Z 3 und 4 die Steuer gemäß Abs. 1 um 2,5% der jeweiligen Bemessungsgrundlage (Stiftungseingangssteueräquivalent). Dies gilt nur, wenn der Wert der Gegenleistung geringer ist als der halbe gemeine Wert des Grundstückes (§ 10 BewG).
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40099514","since":"2008-06-27","amended_by":"BGBl. I Nr. 85/2008"} -->
+<!-- {"label":"§ 8","id":"NOR40162267","since":"2014-05-31","amended_by":"BGBl. I Nr. 36/2014"} -->
 
 **Steuerschuld**
 § 8. (1) Die Steuerschuld entsteht, sobald ein nach diesem Bundesgesetz steuerpflichtiger Erwerbsvorgang verwirklicht ist.
 (2) Ist die Wirksamkeit des Erwerbsvorganges vom Eintritt einer Bedingung oder von der Genehmigung einer Behörde abhängig, so entsteht die Steuerschuld mit dem Eintritt der Bedingung oder mit der Genehmigung.
 (3) Für Erwerbe aufgrund einer Schenkung auf den Todesfall entsteht die Steuerschuld mit dem Tod des Geschenkgebers.
+(4) Bei Erwerben durch Erbanfall entsteht die Steuerschuld mit der Rechtskraft des Beschlusses über die Einantwortung und bei Erwerben durch Vermächtnis mit Bestätigung des Verlassenschaftsgerichts gemäß § 182 Abs. 3 Außerstreitgesetz, BGBl. I Nr. 111/2003, in der jeweils geltenden Fassung.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40099515","since":"2008-06-27","amended_by":"BGBl. I Nr. 85/2008"} -->
@@ -174,16 +180,16 @@ die am Erwerbsvorgang beteiligten Personen.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 28/1999)
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40144770","since":"2013-01-01","amended_by":"BGBl. I Nr. 1/2013"} -->
+<!-- {"label":"§ 12","id":"NOR40162268","since":"2014-05-31","amended_by":"BGBl. I Nr. 36/2014"} -->
 
 **Selbstberechnungserklärung**
-§ 12. Der Parteienvertreter ist befugt, gegenüber dem Grundbuchsgericht je Erwerbsvorgang zu erklären, dass eine Selbstberechnung gemäß § 11 vorgenommen worden ist und die Grunderwerbsteuer gemäß § 13 abgeführt wird. Die Erklärung, dass eine Selbstberechnung gemäß § 11 vorgenommen worden ist, muss auch dann abgegeben werden, wenn keine Grunderwerbsteuer anfällt; von dieser Verpflichtung sind nur Erwerbsvorgänge gemäß § 3 Abs. 1 Z 1 lit b ausgenommen.
+§ 12. Der Parteienvertreter ist befugt, gegenüber dem Grundbuchsgericht je Erwerbsvorgang elektronisch zu erklären, dass eine Selbstberechnung gemäß § 11 vorgenommen worden ist und die Grunderwerbsteuer sowie die Eintragungsgebühr nach dem Gerichtsgebührengesetz – GGG, BGBl. Nr. 501/1984 in der jeweils geltenden Fassung, soweit das GGG die gemeinsame Entrichtung mit der Grunderwerbsteuer vorsieht, gemäß § 13 abgeführt werden. Die nähere Regelung betreffend die Form, den Inhalt und den elektronischen Übermittlungsweg der Selbstberechnungserklärung wird einer Verordnung des Bundesministers für Finanzen im Einvernehmen mit dem Bundesminister für Justiz vorbehalten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40144771","since":"2013-01-01","amended_by":"BGBl. I Nr. 1/2013"} -->
+<!-- {"label":"§ 13","id":"NOR40162269","since":"2014-05-31","amended_by":"BGBl. I Nr. 36/2014"} -->
 
 **Erhebung der Steuer bei Selbstberechnung**
-§ 13. (1) Parteienvertreter haben für Erwerbsvorgänge, für die sie eine Selbstberechnung vornehmen, spätestens am 15. Tag (Fälligkeitstag) des auf den Kalendermonat (Anmeldungszeitraum), in dem die Selbstberechnung erfolgt, zweitfolgenden Kalendermonats eine Anmeldung über die selbst berechneten Erwerbsvorgänge beim Finanzamt vorzulegen. Die Selbstberechnung und Anmeldung hat elektronisch zu erfolgen. Ist über einen der in der elektronischen Anmeldung enthaltenen Erwerbsvorgänge eine Urkunde errichtet worden, die in ein durch Bundesgesetz vorgesehenes Urkundenarchiv aufgenommen wurde, so ist der Abgabenbehörde der Zugriffscode zu dieser Urkunde bekannt zu geben. Die Abgabenbehörden sind berechtigt, auf diese Urkunde lesend zuzugreifen. Der Bundesminister für Finanzen wird ermächtigt, die elektronische Selbstberechnung und Anmeldung durch Verordnung näher zu regeln, soweit sich die Regelungen auf die gerichtlichen Eintragungsgebühren beziehen. Aus der Anmeldung muss sich ergeben, für welchen Steuerschuldner in welchem Ausmaß die Steuer selbst berechnet und entrichtet wurden. Im Zweifel ist bei den betreffenden Steuerschuldnern eine verhältnismäßige Entrichtung anzunehmen. Die Anmeldung gilt als Abgabenerklärung.
+§ 13. (1) Parteienvertreter haben für Erwerbsvorgänge, für die sie eine Selbstberechnung vornehmen, spätestens am 15. Tag (Fälligkeitstag) des auf den Kalendermonat (Anmeldungszeitraum), in dem die Selbstberechnung erfolgt, zweitfolgenden Kalendermonats eine Anmeldung über die selbst berechneten Erwerbsvorgänge beim Finanzamt vorzulegen. Die Selbstberechnung und Anmeldung hat elektronisch zu erfolgen. Ist über einen der in der elektronischen Anmeldung enthaltenen Erwerbsvorgänge eine Urkunde errichtet worden, die in ein durch Bundesgesetz vorgesehenes Urkundenarchiv aufgenommen wurde, so ist der Abgabenbehörde der Zugriffscode zu dieser Urkunde bekannt zu geben. Die Abgabenbehörden sind berechtigt, auf diese Urkunde lesend zuzugreifen. Der Bundesminister für Finanzen wird ermächtigt, die elektronische Selbstberechnung und Anmeldung durch Verordnung näher zu regeln, soweit sich die Regelungen auf die gerichtlichen Eintragungsgebühren und die elektronische Übermittlung der Daten an die Justiz beziehen, im Einvernehmen mit dem Bundesminister für Justiz. Aus der Anmeldung muss sich ergeben, für welchen Steuerschuldner in welchem Ausmaß die Steuer und – nach Maßgabe der Bestimmungen im GGG – die Eintragungsgebühren nach dem GGG selbst berechnet und entrichtet wurden. Im Zweifel ist bei den betreffenden Steuerschuldnern eine verhältnismäßige Entrichtung anzunehmen. Die Anmeldung gilt als Abgabenerklärung.
 (2) Ist über den Erwerbsvorgang eine Schrift errichtet worden, so ist darauf der Umstand der Selbstberechnung und der im automationsunterstützten Verfahren vergebene Ordnungsbegriff (Erfassungsnummer) zu vermerken.
 (3) Ein gemäß § 201 BAO festgesetzter Steuerbetrag hat den im Abs. 1 genannten Fälligkeitstag. Die selbstzuberechnende Steuer ist spätestens am Fälligkeitstag zu entrichten.
 (4) Die Parteienvertreter haften für die Entrichtung der selbstberechneten Steuer.
@@ -194,6 +200,12 @@ die am Erwerbsvorgang beteiligten Personen.
 **Aufbewahrung, Überprüfung**
 § 15. (1) Der Parteienvertreter hat die Abschriften (Durchschriften) der Erklärungen (§ 12) und die Abschriften (Durchschriften, Gleichschriften) der über den Erwerbsvorgang ausgefertigten Schriften sieben Jahre aufzubewahren. Im Übrigen ist § 132 BAO anzuwenden.
 (2) Das Finanzamt ist befugt, Prüfungen hinsichtlich sämtlicher in der Anmeldung enthaltenen Angaben durchzuführen.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40162271","since":"2014-05-31","amended_by":"BGBl. I Nr. 36/2014"} -->
+
+**Mitteilungspflicht**
+§ 16. Stellt sich die Unrichtigkeit der Bemessungsgrundlage für die Selbstberechnung bei der Grunderwerbsteuer heraus, hat das Finanzamt ohne unnötigen Aufschub dem Grundbuchsgericht in elektronischer Form die richtige Bemessungsgrundlage mitzuteilen. Die nähere Regelung betreffend die Form, den Inhalt und den elektronischen Übermittlungsweg der Selbstberechnungserklärung wird einer Verordnung des Bundesministers für Finanzen im Einvernehmen mit dem Bundesminister für Justiz vorbehalten.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40105821","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
@@ -212,7 +224,7 @@ die am Erwerbsvorgang beteiligten Personen.
 (5) Anträge nach Abs. 1 bis 4 sind bis zum Ablauf des fünften Kalenderjahres zu stellen, das auf das Jahr folgt, in dem das den Anspruch auf Nichtfestsetzung oder Abänderung der Steuer begründende Ereignis eingetreten ist. Die Frist endet keinesfalls jedoch vor Ablauf eines Jahres nach Wirksamwerden der Festsetzung.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40144772","since":"2013-01-10","amended_by":"BGBl. I Nr. 1/2013"} -->
+<!-- {"label":"§ 18","id":"NOR40162270","since":"2014-05-31","amended_by":"BGBl. I Nr. 36/2014"} -->
 
 **Übergangsbestimmungen und Aufhebung bisheriger Rechtsvorschriften**
 § 18. (1) Die Bestimmungen dieses Bundesgesetzes sind auf alle Erwerbsvorgänge anzuwenden, die nach dem 30. Juni 1987 verwirklicht werden. Andere Rechtsvorschriften, die eine Grunderwerbsteuerbefreiung vorsehen, sind für Erwerbsvorgänge, die nach dem 30. Juni 1987 verwirklicht werden, nicht mehr anzuwenden. Die auf völkerrechtlichen Verträgen beruhenden sowie internationalen Organisationen eingeräumten grunderwerbsteuerlichen Begünstigungen bleiben unberührt. Die in den §§ 2 und 10 des Strukturverbesserungsgesetzes, BGBl. Nr. 69/1969, in der jeweils geltenden Fassung, enthaltenen Grunderwerbsteuerbefreiungen finden auf Erwerbsvorgänge Anwendung, bei welchen die der Verschmelzung oder Einbringung zugrunde zu legende Bilanz der übertragenden Gesellschaft oder des Einbringenden auf einen Zeitpunkt aufgestellt ist, der vor dem 1. Juli 1987 liegt.
@@ -233,6 +245,9 @@ Bei Schenkungsverträgen auf den Todesfall, die teils entgeltlich und teils unen
 (2j) § 10 Abs. 1 und 2 in der Fassung des 1. Stabilitätsgesetzes 2012, BGBl. I Nr. 22/2012, tritt mit 1. Jänner 2013 in Kraft und ist erstmals auf Erwerbsvorgänge anzuwenden, für die die Steuerschuld nach dem 31. Dezember 2012 entsteht oder entstehen würde.
 (2k) § 3 Abs. 1 Z 1, § 6 Abs. 3 und § 10 Abs. 1 und 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2012 treten mit 1. Jänner 2013 in Kraft und sind erstmals auf Erwerbsvorgänge anzuwenden, für die die Steuerschuld nach dem 31. Dezember 2012 entsteht oder entstehen würde.
 (2l) §§ 12 und 13 in der Fassung der Grundbuchsgebührennovelle, BGBl. I Nr. 1/2013, treten mit 1. Jänner 2013 in Kraft und sind auf alle Erwerbsvorgänge anzuwenden, für die die Selbstberechnung gemäß § 11 nach dem 31. Dezember 2012 vorgenommen wird. § 16 tritt mit Ablauf des 31. Dezember 2012 außer Kraft, ist aber weiterhin auf Erwerbsvorgänge anzuwenden, für die eine Selbstberechnung gemäß § 11 vor dem 1. Jänner 2013 vorgenommen worden ist.
+(2m) § 3 Abs. 1 Z 2, 7, 8 und 9, § 4 Abs. 1 und Abs. 2 Z 1, 3 und 4, §§ 6 und 7 und § 8 Abs. 4 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2014 sind auf alle Erwerbsvorgänge anzuwenden, die nach dem 31. Mai 2014 verwirklicht werden oder für die die Steuerschuld oder ein Erhebungsgrund für die Steuer nach dem 31. Mai 2014 entsteht. Wurde der Erwerbsvorgang vor dem 1. Juni 2014 verwirklicht oder ist der Erblasser vor dem 1. Juni 2014 verstorben, kann der Steuerschuldner gegenüber dem die Steuer selbstberechnenden Parteienvertreter oder gegenüber dem Finanzamt schriftlich erklären, dass die Besteuerung nach § 4 Abs. 2 und §§ 6 und 7, jeweils in der Fassung vor dem Bundesgesetz BGBl. I Nr. 36/2014, erfolgen soll.
+(2n) § 4 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2014 ist auf alle Erwerbs-vorgänge betreffend land- und forstwirtschaftliche Grundstücke anzuwenden, die nach dem 31. Dezember 2014 verwirklicht werden oder für die die Steuerschuld oder ein Erhebungsgrund für die Steuer nach dem 31. Dezember 2014 entsteht. Wurde der Erwerbsvorgang nach dem 31. Mai 2014 und vor dem 1. Jänner 2015 verwirklicht oder ist der Erblasser nach dem 31. Mai 2014 und vor dem 1. Jänner 2015 verstorben, kann der Steuerschuldner gegenüber dem die Steuer selbstberechnenden Parteienvertreter oder gegenüber dem Finanzamt schriftlich erklären, dass die Besteuerung nach § 4 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2014 erfolgen soll. Wurde der Erwerbsvorgang vor dem 1. Juni 2014 verwirklicht oder ist der Erblasser vor dem 1. Juni 2014 verstorben, kann der Steuerschuldner gegenüber dem die Steuer selbstberechnenden Parteienvertreter oder gegenüber dem Finanzamt schriftlich erklären, dass die Besteuerung nach § 4 Abs. 2 und §§ 6 und 7 jeweils in der Fassung vor dem Bundesgesetz BGBl. I Nr. 36/2014 erfolgen soll.
+(2o) Die §§ 12, 13 und 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2014 sind auf alle Erwerbsvorgänge anzuwenden, für die die Selbstberechnung gemäß § 11 nach dem 31. Dezember 2014 vorgenommen wird.
 (3) Wird in anderen bundesgesetzlichen Vorschriften auf Bestimmungen des Grunderwerbsteuergesetzes 1955, BGBl. Nr. 140, zuletzt geändert durch die Kundmachung BGBl. Nr. 175/1987, verwiesen, bezieht sich diese Verweisung bei Erwerbsvorgängen, die nach dem 30. Juni 1987 verwirklicht werden, auf die entsprechenden Bestimmungen dieses Bundesgesetzes.
 (4) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
