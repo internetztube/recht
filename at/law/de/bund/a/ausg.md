@@ -43,7 +43,7 @@ beinhalten.
 (4) Soll die Leitung einer Gruppe in einer Zentralstelle mit der Leitung einer der ihr zugeordneten Abteilungen verbunden sein, findet auf die Ausschreibung der Gruppenleitung anstelle der Abschnitte III bis V der Abschnitt Va sinngemäß Anwendung, wenn der Arbeitsplatz der Funktionsgruppe 7 der Verwendungsgruppe A 1 oder M BO 1 oder der Funktionsgruppe 12 der Verwendungsgruppe E 1 zugeordnet ist. § 15b Abs. 2 zweiter Satz gilt mit der Maßgabe, dass an die Stelle der betreffenden Sektion die betreffende Gruppe tritt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40141482","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
+<!-- {"label":"§ 3","id":"NOR40157304","since":"2014-06-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **Leitung von nachgeordneten Dienststellen**
 § 3. Vor der Betrauung einer Person mit der Leitung einer der folgenden nachgeordneten Dienststellen ist die betreffende Funktion auszuschreiben:
@@ -53,11 +53,11 @@ beinhalten.
   - a) Bundesamt für Eich- und Vermessungswesen,
   - b) Burghauptmannschaft Österreich,
 - 4. im Bereich des Bundesministeriums für Arbeit, Soziales und Konsumentenschutz:
-  - a) Bundessozialamt,
-  - b) Landesstellen des Bundessozialamtes,
+  - a) Sozialministeriumservice,
+  - b) Landesstellen des Sozialministeriumservice,
   - c) Arbeitsinspektorate,
 - 5. im Bereich des Bundesministeriums für Finanzen:
-  - a) (Anm.: aufgehoben durch BGBl. I Nr. 89/2006)
+(Anm.: lit. aaufgehoben durch BGBl. I Nr. 89/2006)
   - b) Finanzprokuratur,
   - c) Unabhängiger Finanzsenat,
 - 6. im Bereich des Bundesministeriums für Inneres:
