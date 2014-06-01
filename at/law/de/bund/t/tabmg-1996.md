@@ -203,14 +203,14 @@ zu leisten.
 an.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40115337","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 20","id":"NOR40157321","since":"2014-06-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **Besetzungskommission**
 § 20. (1) Die Monopolverwaltung GmbH hat für die Mitwirkung bei der Bestellung von Tabaktrafikanten für jedes Bundesland eine Besetzungskommission zu bilden.
 (2) Dieser Besetzungskommission gehören je ein Vertreter
 - 1. des zuständigen Zollamtes, der rechtskundig sein muß,
 - 2. der Monopolverwaltung GmbH,
-- 3. des Bundessozialamtes,
+- 3. des Sozialministeriumservice,
 - 4. des Landesgremiums der Tabaktrafikanten und
 - 5. entweder der organisierten Kriegsopfer oder der organisierten Behinderten,
 an.
