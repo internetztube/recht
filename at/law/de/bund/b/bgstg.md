@@ -100,15 +100,15 @@ language_status: "official"
 (5) Als Reaktion auf eine Beschwerde oder auf die Einleitung eines Verfahrens zur Durchsetzung des Diskriminierungsverbots darf die betroffene Person nicht benachteiligt werden. Auch eine andere Person, die als Zeugin oder Zeuge oder Auskunftsperson in einem Verfahren auftritt oder eine Beschwerde einer betroffenen Person unterstützt, darf als Reaktion auf eine Beschwerde oder auf die Einleitung eines Verfahrens zur Durchsetzung des Diskriminierungsverbots nicht benachteiligt werden. Abs. 1 und 2 sowie §§ 12 und 14 ff gelten sinngemäß.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40097813","since":"2008-05-01","amended_by":"BGBl. I Nr. 67/2008"} -->
+<!-- {"label":"§ 10","id":"NOR40157311","since":"2014-06-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **2. Abschnitt**
 **Verfahren**
 **Geltendmachung von Ansprüchen**
 § 10. (1) Ansprüche aus Diskriminierungen in Vollziehung der Gesetze können nach dem Amtshaftungsgesetz (AHG), BGBl. Nr. 20/1949, geltend gemacht werden. Das Schlichtungsverfahren gemäß §§ 14 ff ersetzt dabei das Aufforderungsverfahren gemäß § 8 AHG.
-(2) Sonstige Ansprüche nach diesem Bundesgesetz können bei den ordentlichen Gerichten nur geltend gemacht werden, wenn in der Sache vorher beim Bundessozialamt ein Schlichtungsverfahren gemäß §§ 14 ff durchgeführt wurde. Die Klage ist nur zulässig, wenn nicht längstens innerhalb von drei Monaten ab Einleitung des Schlichtungsverfahrens eine gütliche Einigung erzielt worden ist. Die klagende Partei hat der Klage eine Bestätigung des Bundessozialamts darüber anzuschließen, dass keine gütliche Einigung erzielt werden konnte.
+(2) Sonstige Ansprüche nach diesem Bundesgesetz können bei den ordentlichen Gerichten nur geltend gemacht werden, wenn in der Sache vorher beim Sozialministeriumservice ein Schlichtungsverfahren gemäß §§ 14 ff durchgeführt wurde. Die Klage ist nur zulässig, wenn nicht längstens innerhalb von drei Monaten ab Einleitung des Schlichtungsverfahrens eine gütliche Einigung erzielt worden ist. Die klagende Partei hat der Klage eine Bestätigung des Sozialministeriumservice darüber anzuschließen, dass keine gütliche Einigung erzielt werden konnte.
 (3) Die Klage gemäß Abs. 2 kann auch bei dem Gericht eingebracht werden, in dessen Sprengel sich der Wohnsitz oder der gewöhnliche Aufenthalt der betroffenen Person befindet. Für die gerichtliche Geltendmachung eines Anspruchs aus einer Belästigung gilt eine Verjährungsfrist von einem Jahr, für alle anderen Ansprüche eine Frist von drei Jahren.
-(4) Die Einleitung des Schlichtungsverfahrens (§ 14 Abs. 2) bewirkt die Hemmung der Fristen zur gerichtlichen Geltendmachung. Die Zustellung der Bestätigung des Bundessozialamts an die eine Diskriminierung behauptende Person, dass keine gütliche Einigung erzielt werden konnte (§ 14 Abs. 3), beendet die Hemmung. Die Bestätigung ist auf Antrag oder, wenn nach Ablauf der Frist gemäß Abs. 2 eine Einigung nicht mehr zu erwarten ist, amtswegig auszustellen.
+(4) Die Einleitung des Schlichtungsverfahrens (§ 14 Abs. 2) bewirkt die Hemmung der Fristen zur gerichtlichen Geltendmachung. Die Zustellung der Bestätigung des Sozialministeriumservice an die eine Diskriminierung behauptende Person, dass keine gütliche Einigung erzielt werden konnte (§ 14 Abs. 3), beendet die Hemmung. Die Bestätigung ist auf Antrag oder, wenn nach Ablauf der Frist gemäß Abs. 2 eine Einigung nicht mehr zu erwarten ist, amtswegig auszustellen.
 (5) Nach Zustellung der Bestätigung steht der betroffenen Person zumindest noch eine Frist von drei Monaten zur gerichtlichen Geltendmachung offen.
 
 ## § 11
@@ -133,29 +133,29 @@ language_status: "official"
 (3) Verstößt der Versicherer gegen die Regelungen des § 1d VersVG und werden dadurch die allgemeinen Interessen des durch diese Bestimmung geschützten Personenkreises wesentlich und in mehreren Fällen beeinträchtigt, so können die Österreichische Arbeitsgemeinschaft für Rehabilitation, der Klagsverband zur Durchsetzung der Rechte von Diskriminierungsopfern (§ 62 GlBG) und auch der Behindertenanwalt (§ 13b BBG) eine Klage auf Unterlassung des gegen § 1d VersVG verstoßenden Verhaltens einbringen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40066751","since":"2006-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40157312","since":"2014-06-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **3. Abschnitt**
 **Schlichtung**
 **Schlichtungsverfahren**
-§ 14. (1) Bei jeder Landesstelle des Bundessozialamts sind in Angelegenheiten der Gleichstellung von Menschen mit Behinderungen im Sinne dieses Bundesgesetzes sowie der Gleichbehandlung von Menschen mit Behinderungen in der Arbeitswelt (§§ 7a bis 7q BEinstG) Schlichtungsverfahren durchzuführen.
+§ 14. (1) Bei jeder Landesstelle des Sozialministeriumservice sind in Angelegenheiten der Gleichstellung von Menschen mit Behinderungen im Sinne dieses Bundesgesetzes sowie der Gleichbehandlung von Menschen mit Behinderungen in der Arbeitswelt (§§ 7a bis 7q BEinstG) Schlichtungsverfahren durchzuführen.
 (2) Das Schlichtungsverfahren beginnt mit der Einbringung des Anbringens, mit dem Schlichtung begehrt wird, durch die eine Diskriminierung behauptende Person. Auf die Einbringung ist § 13 AVG mit der Maßgabe anzuwenden, dass das Anbringen schriftlich oder mündlich zu Protokoll eingebracht werden muss. §§ 32 und 33 AVG sind anzuwenden.
-(3) Das Schlichtungsverfahren endet mit der Einigung oder mit der Zustellung der Bestätigung des Bundessozialamts, dass keine gütliche Einigung erzielt werden konnte, an die eine Diskriminierung behauptende Person. § 8 des Zustellgesetzes, BGBl. Nr. 200/1982, ist anzuwenden.
-(4) Das Bundessozialamt hat den Behindertenanwalt (§ 13b des Bundesbehindertengesetzes) vom Ergebnis des Schlichtungsverfahrens in Kenntnis zu setzen.
+(3) Das Schlichtungsverfahren endet mit der Einigung oder mit der Zustellung der Bestätigung des Sozialministeriumservice, dass keine gütliche Einigung erzielt werden konnte, an die eine Diskriminierung behauptende Person. § 8 des Zustellgesetzes, BGBl. Nr. 200/1982, ist anzuwenden.
+(4) Das Sozialministeriumservice hat den Behindertenanwalt (§ 13b des Bundesbehindertengesetzes) vom Ergebnis des Schlichtungsverfahrens in Kenntnis zu setzen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40066752","since":"2006-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40157313","since":"2014-06-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **Mediation**
-§ 15. (1) Das Bundessozialamt hat unter Einbeziehung einer Prüfung des Einsatzes möglicher Förderungen nach bundes- oder landesgesetzlichen Vorschriften zu versuchen, einen einvernehmlichen Ausgleich der Interessensgegensätze zwischen den Parteien herbeizuführen.
+§ 15. (1) Das Sozialministeriumservice hat unter Einbeziehung einer Prüfung des Einsatzes möglicher Förderungen nach bundes- oder landesgesetzlichen Vorschriften zu versuchen, einen einvernehmlichen Ausgleich der Interessensgegensätze zwischen den Parteien herbeizuführen.
 (2) Der Einsatz von Mediation ist anzubieten. Mediation ist durch externe Mediatorinnen und Mediatoren im Sinne des Bundesgesetzes über Mediation in Zivilrechtssachen, BGBl. I Nr. 29/2003, zu erbringen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40066753","since":"2006-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40157314","since":"2014-06-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **Kosten der Schlichtung**
 § 16. (1) Die Kosten für die Mediation und eine allfällige Beiziehung von Sachverständigen, Dolmetscherinnen und Dolmetschern sowie sonstigen Fachleuten trägt der Bund nach Maßgabe der von der Bundesministerin bzw. vom Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz zu erlassenden Richtlinien.
-(2) Personen, die einer Einladung des Bundessozialamts oder des Mediators/der Mediatorin im Rahmen des Schlichtungsverfahrens nachkommen, haben auf Antrag Anspruch auf die Zeuginnen und Zeugen zustehenden Gebühren (§ 3 des Gebührenanspruchsgesetzes 1975, BGBl. Nr. 136). Die Kosten trägt der Bund.
+(2) Personen, die einer Einladung des Sozialministeriumservice oder des Mediators/der Mediatorin im Rahmen des Schlichtungsverfahrens nachkommen, haben auf Antrag Anspruch auf die Zeuginnen und Zeugen zustehenden Gebühren (§ 3 des Gebührenanspruchsgesetzes 1975, BGBl. Nr. 136). Die Kosten trägt der Bund.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40066754","since":"2006-01-01"} -->
