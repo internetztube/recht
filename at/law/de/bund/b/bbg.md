@@ -438,14 +438,14 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 (2) Wenn der Behindertenpaß gemäß Abs. 1 ungültig ist oder der Verlust des Behindertenpasses glaubhaft gemacht wurde, ist ein neuer Behindertenpaß auszustellen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40149399","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
+<!-- {"label":"§ 45","id":"NOR40157309","since":"2014-06-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 § 45. (1) Anträge auf Ausstellung eines Behindertenpasses, auf Vornahme einer Zusatzeintragung oder auf Einschätzung des Grades der Behinderung sind unter Anschluß der erforderlichen Nachweise bei dem Bundesamt für Soziales und Behindertenwesen einzubringen.
 (2) Ein Bescheid ist nur dann zu erteilen, wenn einem Antrag gemäß Abs. 1 nicht stattgegeben oder der Paß eingezogen wird.
 (3) In Verfahren auf Ausstellung eines Behindertenpasses, auf Vornahme von Zusatzeintragungen oder auf Einschätzung des Grades der Behinderung hat die Entscheidung des Bundesverwaltungsgerichts durch den Senat zu erfolgen.
 (4) Bei Senatsentscheidungen in Verfahren gemäß Abs. 3 hat eine Vertreterin oder ein Vertreter der Interessenvertretung der Menschen mit Behinderung als fachkundige Laienrichterin oder fachkundiger Laienrichter mitzuwirken. Die fachkundigen Laienrichterinnen oder Laienrichter (Ersatzmitglieder) haben für die jeweiligen Agenden die erforderliche Qualifikation (insbesondere Fachkunde im Bereich des Sozialrechts) aufzuweisen.
 (5) Die im § 10 Abs. 1 Z 6 des Bundesbehindertengesetzes genannte Vereinigung entsendet die Vertreterin oder den Vertreter der Interessenvertretung der Menschen mit Behinderung. Hinsichtlich der Aufteilung des Nominierungsrechtes auf gleichartige Vereinigungen ist § 10 Abs. 2 des Bundesbehindertengesetzes anzuwenden. Für jede Vertreterin und jeden Vertreter ist jeweils auch die erforderliche Anzahl von Ersatzmitgliedern zu entsenden.
-(6) Reisekosten, die einem behinderten Menschen dadurch erwachsen, dass er im Zusammenhang mit einem Verfahren auf Ausstellung eines Behindertenpasses einer Ladung des Bundessozialamtes Folge leistet, sind in dem im § 49 des Kriegsopferversorgungsgesetzes 1957 angeführten Umfang zu ersetzen. Der Ersatz der Reisekosten entfällt, wenn die Fahrtstrecke (Straßenkilometer) zwischen dem Wohnort und dem Ort der Untersuchung 50 km (einfache Strecke) nicht übersteigt.
+(6) Reisekosten, die einem behinderten Menschen dadurch erwachsen, dass er im Zusammenhang mit einem Verfahren auf Ausstellung eines Behindertenpasses einer Ladung des Sozialministeriumservice Folge leistet, sind in dem im § 49 des Kriegsopferversorgungsgesetzes 1957 angeführten Umfang zu ersetzen. Der Ersatz der Reisekosten entfällt, wenn die Fahrtstrecke (Straßenkilometer) zwischen dem Wohnort und dem Ort der Untersuchung 50 km (einfache Strecke) nicht übersteigt.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40149400","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
@@ -544,14 +544,14 @@ Die in Frage kommenden Datenarten sind:
 (15) Die §§ 45 Abs. 3 bis 6, § 46, § 51, § 52 Abs. 2 und § 53 Abs. 3 und 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40124750","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 55","id":"NOR40157310","since":"2014-06-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 § 55. (1) Abschnitt IVa dieses Bundesgesetzes gilt für Personen, die einen Rentenanspruch aus der gesetzlichen Unfallversicherung oder einer gesetzlichen Unfallversorgung aus einem spätestens am 31. Dezember 2003 eingetretenen Versicherungsfall haben.
 (2) Ansuchen an den Nationalfonds, die vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 60/2001 beim Bundesamt für Soziales und Behindertenwesen eingelangt sind, gelten nach Inkrafttreten dieses Bundesgesetzes als Ansuchen an den Unterstützungsfonds für Menschen mit Behinderung.
 (3) Die Bestimmung des § 45 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2002 ist auf zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes anhängige Berufungsverfahren nicht anzuwenden. Diese Verfahren sind vom zuständigen Landeshauptmann unter Zugrundelegung der bis zum 31. Dezember 2002 geltenden Vorschriften zu Ende zu führen.
 (4) Die Bestimmung des § 41 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2010 ist auf zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängige Verfahren nicht anzuwenden. Diese Verfahren sind unter Zugrundelegung der bis zum 31. August 2010 geltenden Vorschriften zu Ende zu führen. Dies gilt bis 31. August 2013 auch für Verfahren nach §§ 40ff, sofern zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes ein rechtskräftiger Bescheid nach §§ 40ff oder auf Grund der Bestimmungen des § 14 des Behinderteneinstellungsgesetzes vorliegt.
 (5) Im Falle eines Antrages auf Neufestsetzung des Grades der Behinderung nach Ablauf des 31. August 2013 hat die Einschätzung unter Zugrundelegung der Bestimmungen der Einschätzungsverordnung (BGBl. II Nr. 261/2010) zu erfolgen. Im Falle einer von Amts wegen durchgeführten Nachuntersuchung bleibt – bei objektiv unverändertem Gesundheitszustand – der festgestellte Grad der Behinderung unberührt.
-(6) Verfahren gemäß § 36, die am 31. Dezember 2010 beim Bundessozialamt oder der Bundesberufungskommission anhängig sind, sind nach den bis zum 31. Dezember 2010 geltenden Vorschriften zu Ende zu führen.
+(6) Verfahren gemäß § 36, die am 31. Dezember 2010 beim Sozialministeriumservice oder der Bundesberufungskommission anhängig sind, sind nach den bis zum 31. Dezember 2010 geltenden Vorschriften zu Ende zu führen.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40100646","since":"2009-01-01","amended_by":"BGBl. I Nr. 109/2008"} -->
