@@ -355,7 +355,7 @@ Liegt ein Überwiegen im Sinne der Z 1 oder 2 nicht vor, besteht die Bezugsberec
 (3) Die Gebühren für die Zustellung der nach diesem Bundesgesetz gewährten Pflegegelder im Inland trägt der Bund bzw. der zuständige Unfallversicherungsträger.
 
 ## § 21a
-<!-- {"label":"§ 21a","id":"NOR40102037","since":"2009-01-01","amended_by":"BGBl. I Nr. 128/2008"} -->
+<!-- {"label":"§ 21a","id":"NOR40157457","since":"2014-06-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **3a. ABSCHNITT**
 **Zuwendungen aus dem Unterstützungsfonds**
@@ -366,8 +366,8 @@ Liegt ein Überwiegen im Sinne der Z 1 oder 2 nicht vor, besteht die Bezugsberec
   - c) eine pflegebedürftige minderjährige Person, der zumindest ein Pflegegeld der Stufe 1 nach diesem Bundesgesetz gebührt,
 überwiegend pflegt, und
 - 2. an der Erbringung der Pflegeleistung wegen Krankheit, Urlaub oder aus sonstigen wichtigen Gründen verhindert ist.
-(2) Ansuchen auf Gewährung einer Zuwendung nach Abs. 1 sind unter Anschluss der erforderlichen Unterlagen beim Bundessozialamt einzubringen.
-(3) Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat nähere Bestimmungen über die Voraussetzungen, unter denen eine Zuwendung im Sinne des Abs. 1 gewährt werden kann (wie die Höhe der Zuwendung, besonders berücksichtigungswürdige Umstände), in Form von Richtlinien zu erlassen. Vor Erlassung dieser Richtlinien ist der Bundesbehindertenbeirat (§ 8 des Bundesbehindertengesetzes) zu hören. Diese Richtlinien haben sowohl im Bundesministerium für soziale Sicherheit, Generationen und Konsumentenschutz als auch im Bundessozialamt zur Einsichtnahme aufzuliegen.
+(2) Ansuchen auf Gewährung einer Zuwendung nach Abs. 1 sind unter Anschluss der erforderlichen Unterlagen beim Sozialministeriumservice einzubringen.
+(3) Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat nähere Bestimmungen über die Voraussetzungen, unter denen eine Zuwendung im Sinne des Abs. 1 gewährt werden kann (wie die Höhe der Zuwendung, besonders berücksichtigungswürdige Umstände), in Form von Richtlinien zu erlassen. Vor Erlassung dieser Richtlinien ist der Bundesbehindertenbeirat (§ 8 des Bundesbehindertengesetzes) zu hören. Diese Richtlinien haben sowohl im Bundesministerium für soziale Sicherheit, Generationen und Konsumentenschutz als auch im Sozialministeriumservice zur Einsichtnahme aufzuliegen.
 (4) § 24 des Bundesbehindertengesetzes ist auf Zuwendungen nach diesem Abschnitt nicht anzuwenden; §§ 25 und 26 des Bundesbehindertengesetzes gelten sinngemäß.
 
 ## § 21b
