@@ -13,10 +13,10 @@ language_status: "official"
 # Sozialministeriumservicegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40035688","since":"2003-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40154135","since":"2014-06-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **Bundesamt für Soziales und Behindertenwesen**
-§ 1. (1) Zur Besorgung der im § 2 angeführten Aufgaben wird ein Bundesamt für Soziales und Behindertenwesen (Bundessozialamt - BSB) mit Sitz in Wien errichtet. Das Bundessozialamt ist eine dem Bundesminister für soziale Sicherheit und Generationen unmittelbar nachgeordnete Dienstbehörde.
+§ 1. (1) Zur Besorgung der im § 2 angeführten Aufgaben wird ein Bundesamt für Soziales und Behindertenwesen (Sozialministeriumservice) mit Sitz in Wien errichtet. Das Sozialministeriumservice ist eine dem Bundesminister für Arbeit, Soziales und Konsumentenschutz unmittelbar nachgeordnete Dienstbehörde.
 (2) In der Landeshauptstadt eines jeden Bundeslandes ist eine Landesstelle einzurichten. Außenstellen können mit Zustimmung des Bundesministers für soziale Sicherheit und Generationen eingerichtet werden, soweit dies zur Erfüllung der Aufgaben zweckmäßig ist.
 
 ## § 1a
@@ -80,17 +80,17 @@ language_status: "official"
 (2) Die Bestimmungen der Reisegebührenvorschrift, BGBl. Nr. 133/1955, sind auf diese Versetzungen nicht anzuwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40035695","since":"2003-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40154136","since":"2014-06-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 § 8. (1) Die zum 31. Dezember 2002 mit der Funktion der Leitung der Bundesämter für Soziales und Behindertenwesen Kärnten, Oberösterreich, Salzburg, Steiermark, Tirol und Vorarlberg betrauten Bediensteten werden mit In-Kraft-Treten dieses Bundesgesetzes zu Landesstellenleitern/Landesstellenleiterinnen für das jeweilige Bundesland.
 (2) Alle übrigen zum 31. Dezember 2002 mit einer Funktion betrauten Bediensteten der Bundessozialämter mit Ausnahme der Bediensteten, die mit der Funktion der Amtsleitung bzw. der stellvertretenden Amtsleitung des Bundesamtes für Soziales und Behindertenwesen Wien Niederösterreich Burgenland betraut sind, behalten diese bis zur Erlassung einer neuen Geschäftseinteilung.
-(3) Die gewählten Personalvertretungsorgane der Bundessozialämter werden zu Personalvertretungsorganen der Landesstellen des Bundessozialamtes. Hinsichtlich der Bediensteten jener Organisationseinheiten, die dem Amtsleiter/der Amtsleiterin unmittelbar unterstellt werden, ist das Personalvertretungsorgan der Landesstelle zuständig, an der der jeweilige Arbeitsplatz dieser Bediensteten eingerichtet ist.
+(3) Die gewählten Personalvertretungsorgane der Bundessozialämter werden zu Personalvertretungsorganen der Landesstellen des Sozialministeriumservice. Hinsichtlich der Bediensteten jener Organisationseinheiten, die dem Amtsleiter/der Amtsleiterin unmittelbar unterstellt werden, ist das Personalvertretungsorgan der Landesstelle zuständig, an der der jeweilige Arbeitsplatz dieser Bediensteten eingerichtet ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40066943","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"§ 9","id":"NOR40154137","since":"2014-06-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **Bezugnahmen in anderen Bundesgesetzen**
-§ 9. (1) Soweit in anderen Rechtsvorschriften auf die Bundesämter für Soziales und Behindertenwesen oder auf ein bestimmtes Bundesamt für Soziales und Behindertenwesen Bezug genommen wird, gilt dies als Bezugnahme auf das Bundesamt für Soziales und Behindertenwesen im Sinne dieses Bundesgesetzes.
+§ 9. (1) Soweit in anderen Rechtsvorschriften auf die Bundesämter für Soziales und Behindertenwesen oder auf ein bestimmtes Bundesamt für Soziales und Behindertenwesen Bezug genommen wird, gilt dies als Bezugnahme auf das Bundesamt für Soziales und Behindertenwesen im Sinne dieses Bundesgesetzes. Soweit in anderen Bundesgesetzen die Bezeichnung „Bundessozialamt“ in der jeweiligen Endungsform oder „BSB“ enthalten ist, tritt an deren Stelle die Bezeichnung „Sozialministeriumservice“.
 (2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 10
