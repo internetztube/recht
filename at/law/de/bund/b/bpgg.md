@@ -778,8 +778,14 @@ Der Vervielfachung sind die für das Jahr 2008 gebührenden Beträge zugrunde zu
 (2) Die Vorschriften des 3b. Abschnittes zur Familienhospizkarenz sind nur dann anzuwenden, wenn die Familienhospizkarenz ab dem 1. Jänner 2014 beginnt.
 (3) Die Vorschriften des 3b. Abschnittes treten hinsichtlich der Bediensteten der Länder, Gemeinden und Gemeindeverbände (Art. 21 B-VG) mit dem Ende der laufenden Finanzausgleichsperiode außer Kraft.
 
+## § 48e
+<!-- {"label":"§ 48e","id":"NOR40162528","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+
+**Übergangsbestimmung zur Novelle BGBl. I Nr. 40/2014**
+§ 48e. § 21c Abs. 3a in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, ist nur dann anzuwenden, wenn die Pflegekarenz oder die Familienhospizkarenz ab dem 1. Juli 2014 beginnt.
+
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40154079","since":"2013-07-31","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"§ 49","id":"NOR40168015","since":"2015-01-14","amended_by":"BGBl. I Nr. 12/2015"} -->
 
 **Inkrafttreten**
 § 49. (1) § 4 Abs. 1, § 5, § 9 Abs. 1 und Abs. 3 Z 2, § 12, § 13 Abs. 1, § 14a, § 17, § 25 Abs. 1, § 32 und § 47 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Mai 1996 in Kraft.
