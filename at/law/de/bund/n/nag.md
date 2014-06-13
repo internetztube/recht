@@ -94,11 +94,11 @@ In den Fällen der Z 1 und 2 ist die Nichtigerklärung nur binnen drei Jahren na
 § 4. Die örtliche Zuständigkeit im Inland richtet sich nach dem Wohnsitz oder beabsichtigten Wohnsitz des Fremden. Ist der Fremde im Bundesgebiet nicht mehr tatsächlich aufhältig oder ist sein Aufenthalt unbekannt, richtet sich die Zuständigkeit nach der Behörde, die zuletzt eine Aufenthaltsberechtigung erteilt hat. Ist in diesem Fall diese Behörde nicht mehr nach diesem Bundesgesetz sachlich zuständig, so hat jene Behörde zu entscheiden, die nunmehr sachlich zuständig wäre.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40112571","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40162434","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Örtliche Zuständigkeit im Ausland**
-§ 5. (1) Die örtliche Zuständigkeit zur Vornahme von Amtshandlungen nach diesem Bundesgesetz richtet sich im Ausland nach dem Wohnsitz des Fremden. Auf Weisung des Bundesministers für europäische und internationale Angelegenheiten kann jede Berufsvertretungsbehörde tätig werden.
-(2) Der Bundesminister für europäische und internationale Angelegenheiten kann im Einvernehmen mit dem Bundesminister für Inneres durch Verordnung Behörden, die nicht mit der berufsmäßigen Vertretung Österreichs im Ausland betraut sind, zur Vornahme von Amtshandlungen nach diesem Bundesgesetz bestimmen.
+§ 5. (1) Die örtliche Zuständigkeit zur Vornahme von Amtshandlungen nach diesem Bundesgesetz richtet sich im Ausland nach dem Wohnsitz des Fremden. Auf Weisung des Bundesministers für Europa, Integration und Äußeres kann jede Berufsvertretungsbehörde tätig werden.
+(2) Der Bundesminister für Europa, Integration und Äußeres kann im Einvernehmen mit dem Bundesminister für Inneres durch Verordnung Behörden, die nicht mit der berufsmäßigen Vertretung Österreichs im Ausland betraut sind, zur Vornahme von Amtshandlungen nach diesem Bundesgesetz bestimmen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40128750","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
@@ -107,10 +107,10 @@ In den Fällen der Z 1 und 2 ist die Nichtigerklärung nur binnen drei Jahren na
 § 6. Kontaktstelle im Sinne unionsrechtlicher Vorschriften der Europäischen Union ist der Bundesminister für Inneres.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40112572","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 7","id":"NOR40162435","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Dezentrale Informationszentren**
-§ 7. Der Bundesminister für europäische und internationale Angelegenheiten kann im Einvernehmen mit dem Bundesminister für Inneres durch Verordnung Berufsvertretungsbehörden mit bestimmten Aufgaben, insbesondere
+§ 7. Der Bundesminister für Europa, Integration und Äußeres kann im Einvernehmen mit dem Bundesminister für Inneres durch Verordnung Berufsvertretungsbehörden mit bestimmten Aufgaben, insbesondere
 - 1. mit den Aufgaben einer Kontakt- und Informationsstelle für Fremde,
 - 2. mit den Aufgaben einer Kontaktstelle für die die Verfahren führenden Behörden,
 - 3. mit der Erfassung von Daten im Rahmen dieses Bundesgesetzes,
@@ -309,37 +309,36 @@ Die Erfüllung des Moduls 2 (§ 14b) beinhaltet das Modul 1.
 (5) Der Österreichische Integrationsfonds kann die Zertifizierung während der Gültigkeit entziehen, wenn die Lernziele, die Lehrmethode oder die Qualifikationen des Lehrpersonals nicht Abs. 1 oder der nach Abs. 4 erlassenen Verordnung entsprechen. Nach einem Entzug der Zertifizierung ist eine neuerliche Zertifizierung frühestens nach Ablauf von sechs Monaten zulässig.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40128760","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 17","id":"NOR40162436","since":"2014-06-13"} -->
 
 **5. Hauptstück**
-**Integrationsförderung und Beirat für Asyl- und Migrationsfragen**
+**Integrationsförderung und Integrationsbeirat**
 **Integrationsförderung**
-§ 17. (1) Fremden, die zur Niederlassung berechtigt sind, kann - unbeschadet der Bestimmungen der §§ 14 bis 16 - Integrationsförderung gewährt werden; damit sollen ihre Einbeziehung in das gesellschaftliche, wirtschaftliche und kulturelle Leben in Österreich und die Chancengleichheit mit österreichischen Staatsbürgern in diesen Bereichen herbeigeführt werden.
-(1a) Die Behörde kann mit dem Drittstaatsangehörigen Orientierungsgespräche führen, spezielle Integrationserfordernisse identifizieren und konkrete Schritte zur Integrationsverbesserung empfehlen.
+§ 17. (1) Fremden, die zur Niederlassung berechtigt sind, kann unbeschadet der Bestimmungen der §§ 14 bis 16 Integrationsförderung gewährt werden; damit sollen ihre Einbeziehung in das gesellschaftliche, wirtschaftliche und kulturelle Leben in Österreich und die Chancengleichheit mit österreichischen Staatsbürgern in diesen Bereichen herbeigeführt werden.
+(1a) Der Österreichische Integrationsfonds kann mit dem Fremden Orientierungsgespräche führen, spezielle Integrationserfordernisse identifizieren und konkrete Schritte zur Integrationsverbesserung empfehlen.
 (2) Maßnahmen der Integrationsförderung sind insbesondere
 - 1. Sprachkurse;
 - 2. Kurse zur Aus- und Weiterbildung;
 - 3. Veranstaltungen zur Einführung in die österreichische Kultur und Geschichte;
-- 4. gemeinsame Veranstaltungen mit österreichischen Staatsbürgern zur Förderung des gegenseitigen Verständnisses;
-- 5. die Weitergabe von Informationen über den Wohnungsmarkt und
-- 6. Leistungen des Österreichischen Integrationsfonds.
+- 4. gemeinsame Veranstaltungen mit österreichischen Staatsbürgern zur Förderung des gegenseitigen Verständnisses und
+- 5. Leistungen des Österreichischen Integrationsfonds.
 (3) Zur Durchführung der Integrationsförderung sind möglichst private, humanitäre und kirchliche Einrichtungen sowie Einrichtungen der freien Wohlfahrt oder der Gemeinden heranzuziehen. Die zu erbringenden Leistungen sind in einem privatrechtlichen Vertrag festzulegen, der auch den Kostenersatz zu regeln hat.
-(4) Soweit der Bundesminister für Inneres zum Abschluss von Ressortübereinkommen gemäß Art. 66 Abs. 2 B-VG ermächtigt ist, kann er die Mitwirkung an internationalen Organisationen vereinbaren, deren Zweck die Bewältigung von Problemen der Migration und der Integration Fremder in Europa ist.
+(4) Soweit der Bundesminister für Europa, Integration und Äußeres zum Abschluss von Ressortübereinkommen gemäß Art. 66 Abs. 2 B-VG ermächtigt ist, kann er die Mitwirkung an internationalen Organisationen vereinbaren, deren Zweck die Bewältigung von Problemen der Integration Fremder in Europa ist.
 (5) Die Ermittlung und Verarbeitung personenbezogener Daten sowie deren Übermittlung für Zwecke der Integration an Einrichtungen des Bundes und der Länder zur Durchführung der Integrationsförderung ist nach Maßgabe des § 37 zulässig.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40128761","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 18","id":"NOR40162437","since":"2014-06-13"} -->
 
 **Integrationsbeirat**
 § 18. (1) Der Integrationsbeirat dient dem Meinungsaustausch zu integrationsrelevanten Angelegenheiten von allgemeiner Bedeutung und zu Empfehlungen des Expertenrates für Integration sowie der Beratung über die Umsetzung dieser Empfehlungen.
-(2) Die Mitglieder des Integrationsbeirates werden vom Bundesminister für Inneres für eine Funktionsdauer von fünf Jahren bestellt. Die Mitglieder üben ihre Tätigkeit ehrenamtlich aus und unterliegen der Verpflichtung zur Wahrung des Amtsgeheimnisses. Dem Integrationsbeirat gehören an
-- 1. ein Vertreter des Bundesministeriums für Inneres sowie je ein Vertreter der mit Integrationsfragen befassten Bundesministerien auf Vorschlag des jeweiligen Bundesministers;
+(2) Die Mitglieder des Integrationsbeirates werden vom Bundesminister für Europa, Integration und Äußeres für eine Funktionsdauer von fünf Jahren bestellt. Die Mitglieder üben ihre Tätigkeit ehrenamtlich aus und unterliegen der Verpflichtung zur Wahrung des Amtsgeheimnisses. Dem Integrationsbeirat gehören an
+- 1. ein Vertreter des Bundesministeriums für Europa, Integration und Äußeres sowie je ein Vertreter der mit Integrationsfragen befassten Bundesministerien auf Vorschlag des jeweiligen Bundesministers;
 - 2. je ein Vertreter auf Vorschlag jedes Bundeslandes;
 - 3. je ein Vertreter auf Vorschlag des Österreichischen Gemeindebundes und des Österreichischen Städtebundes;
 - 4. je ein Vertreter auf Vorschlag der Bundesarbeitskammer, der Wirtschaftskammer Österreich, des Österreichischen Gewerkschaftsbundes, der Vereinigung der Österreichischen Industrie und der Präsidentenkonferenz der Landwirtschaftskammern Österreichs;
-- 5. ein Vertreter des Österreichischen Integrationsfonds sowie je ein Vertreter von fünf vom Bundesminister für Inneres bestimmten, ausschließlich humanitären oder kirchlichen Einrichtungen, die sich insbesondere der Integration widmen.
+- 5. ein Vertreter des Österreichischen Integrationsfonds sowie je ein Vertreter von fünf vom Bundesminister für Europa, Integration und Äußeres bestimmten, ausschließlich humanitären oder kirchlichen Einrichtungen, die sich insbesondere der Integration widmen.
 (3) Der Vertreter des Österreichischen Integrationsfonds führt im Integrationsbeirat den Vorsitz.
-(4) Der Bundesminister für Inneres stellt dem Integrationsbeirat die zur Bewältigung der administrativen Tätigkeit notwendigen Personal- und Sacherfordernisse zur Verfügung. Der Integrationsbeirat gibt sich eine Geschäftsordnung.
+(4) Der Bundesminister für Europa, Integration und Äußeres stellt dem Integrationsbeirat die zur Bewältigung der administrativen Tätigkeit notwendigen Personal- und Sacherfordernisse zur Verfügung. Der Integrationsbeirat gibt sich eine Geschäftsordnung.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40149027","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
@@ -404,7 +403,7 @@ Die Stellung eines solchen Antrages ist nur bis zur Erlassung des Bescheides zul
 (6) Eine Inlandsantragstellung nach Abs. 2 Z 1 und Z 4 bis 8, Abs. 3 und 5 schafft kein über den erlaubten visumfreien oder visumpflichtigen Aufenthalt hinausgehendes Bleiberecht. Ebenso steht sie der Erlassung und Durchführung von Maßnahmen nach dem FPG nicht entgegen und kann daher in Verfahren nach dem FPG keine aufschiebende Wirkung entfalten.
 
 ## § 21a
-<!-- {"label":"§ 21a","id":"NOR40149030","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 21a","id":"NOR40162438","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Nachweis von Deutschkenntnissen**
 § 21a. (1) Drittstaatsangehörige haben mit der Stellung eines Erstantrages auf Erteilung eines Aufenthaltstitels gemäß § 8 Abs. 1 Z 2, 4, 5, 6 oder 8 Kenntnisse der deutschen Sprache nachzuweisen. Dieser Nachweis hat mittels eines allgemein anerkannten Sprachdiploms oder Kurszeugnisses einer durch Verordnung gemäß Abs. 6 oder 7 bestimmten Einrichtung zu erfolgen, in welchem diese schriftlich bestätigt, dass der Drittstaatsangehörige über Kenntnisse der deutschen Sprache zumindest zur elementaren Sprachverwendung auf einfachstem Niveau verfügt. Das Sprachdiplom oder das Kurszeugnis darf zum Zeitpunkt der Vorlage nicht älter als ein Jahr sein.
@@ -419,7 +418,7 @@ Die Stellung eines solchen Antrages ist nur bis zur Erlassung des Bescheides zul
 - 2. zur Aufrechterhaltung des Privat- und Familienlebens im Sinne des Art. 8 EMRK (§ 11 Abs. 3).
 Die Stellung eines solchen Antrages ist nur bis zur Erlassung des Bescheides zulässig. Über diesen Umstand ist der Drittstaatsangehörige zu belehren; § 13 Abs. 3 AVG gilt.
 (6) Durch Verordnung des Bundesministers für Inneres sind jene Einrichtungen zu bestimmen, deren Sprachdiplome und Kurszeugnisse als Nachweis gemäß Abs. 1 gelten.
-(7) Der Bundesminister für europäische und internationale Angelegenheiten kann im Einvernehmen mit dem Bundesminister für Inneres für den örtlichen Wirkungsbereich einer österreichischen Berufsvertretungsbehörde im Ausland durch Verordnung auch andere als in der Verordnung gemäß Abs. 6 genannte Einrichtungen bestimmen, deren Sprachdiplome und Kurszeugnisse als Nachweis gemäß Abs. 1 gelten, wenn diese Einrichtungen mit den in der Verordnung gemäß Abs. 6 genannten Einrichtungen vergleichbare Standards einhalten. Solche Verordnungen sind durch Anschlag an der Amtstafel der jeweiligen Berufsvertretungsbehörde kundzumachen und gelten für den Zeitraum eines Jahres ab Kundmachung.
+(7) Der Bundesminister für Europa, Integration und Äußeres kann im Einvernehmen mit dem Bundesminister für Inneres für den örtlichen Wirkungsbereich einer österreichischen Berufsvertretungsbehörde im Ausland durch Verordnung auch andere als in der Verordnung gemäß Abs. 6 genannte Einrichtungen bestimmen, deren Sprachdiplome und Kurszeugnisse als Nachweis gemäß Abs. 1 gelten, wenn diese Einrichtungen mit den in der Verordnung gemäß Abs. 6 genannten Einrichtungen vergleichbare Standards einhalten. Solche Verordnungen sind durch Anschlag an der Amtstafel der jeweiligen Berufsvertretungsbehörde kundzumachen und gelten für den Zeitraum eines Jahres ab Kundmachung.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40128765","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
@@ -1122,7 +1121,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 § 80. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40149052","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 81","id":"NOR40162439","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Übergangsbestimmungen**
 § 81. (1) Verfahren auf Erteilung von Aufenthalts- und Niederlassungsberechtigungen, die bei In-Kraft-Treten dieses Bundesgesetzes anhängig sind, sind nach den Bestimmungen dieses Bundesgesetzes zu Ende zu führen.
@@ -1162,15 +1161,16 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 (32) Vor dem 1. Jänner 2014 erteilte Niederlassungsbewilligungen gemäß § 43 Abs. 3 gelten innerhalb ihrer Gültigkeitsdauer und ihres Berechtigungsumfanges als „Aufenthaltsberechtigung“ gemäß § 55 Abs. 2 AsylG 2005 weiter. Vor dem 1. Jänner 2014 erteilte Niederlassungsbewilligungen gemäß § 43 Abs. 4 gelten innerhalb ihrer Gültigkeitsdauer und ihres Berechtigungsumfanges als „Aufenthaltsberechtigung“ gemäß § 56 Abs. 2 AsylG 2005 weiter.
 (33) Für Inhaber eines Aufenthaltstitels „Rot-Weiß-Rot – Karte plus“ gemäß § 41a Abs. 7 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 68/2013 gilt § 45 Abs. 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2013, auch wenn sie in den fünf Jahren nicht nur aufgrund einer Aufenthaltsberechtigung als subsidiär Schutzberechtigter (§ 8 Abs. 4 AsylG 2005) ununterbrochen rechtmäßig aufhältig waren.
 (34) Gültige Aufenthaltstitel von jenen Drittstaatsangehörigen, die mit 1. Juli 2013 aufgrund des Vertrages über den Beitritt der Republik Kroatien zur Europäischen Union, ABl. Nr. L 112 vom 24. April 2012 S. 10 EWR-Bürger sind, gelten ab 1. Juli 2013 innerhalb ihrer Gültigkeitsdauer als Anmeldebescheinigung gemäß § 53.
+(35) Die Bestellungen der Mitglieder des Integrationsbeirates, die gemäß § 18 Abs. 2 in der Fassung vor dem Budgetbegleitgesetz 2014, BGBl. I Nr. 40/2014, vorgenommen wurden, gelten bis zum Ende ihrer Funktionsdauer weiter, sofern sie nicht vorher anderweitig enden.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40149054","since":"2013-04-18","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 82","id":"NOR40162440","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **In-Kraft-Treten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
-(2) (Anm.: Durch Art. 2 § 2 Abs. 2 Z 85, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
+(Anm.: Abs. 2 wurde durch Art. 2 § 2 Abs. 2 Z 85, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt.)
 (3) Verordnungen oder Regierungsübereinkommen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen oder abgeschlossen werden; sie dürfen jedoch frühestens mit dem In-Kraft-Treten dieses Bundesgesetzes in Kraft gesetzt werden.
-(4) (Verfassungsbestimmung) Die Niederlassungsverordnung für das Jahr 2006 kann - nach Durchführung des in § 13 normierten Verfahrens - bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie darf jedoch frühestens mit dem In-Kraft-Treten dieses Bundesgesetzes in Kraft gesetzt werden.
+(4) (Verfassungsbestimmung) Die Niederlassungsverordnung für das Jahr 2006 kann – nach Durchführung des in § 13 normierten Verfahrens – bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie darf jedoch frühestens mit dem In-Kraft-Treten dieses Bundesgesetzes in Kraft gesetzt werden.
 (5) Die §§ 2 Abs. 1 Z 11, 11 Abs. 5, 19 Abs. 4, 24 Abs. 2 und 4, 37 Abs. 5 und 60 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2005 treten mit 1. Jänner 2006 in Kraft.
 (6) § 40 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2006 tritt mit 1. Jänner 2006 in Kraft.
 (7) Die §§ 36 Abs. 2 und 45 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2008 treten mit 1. Juli 2008 in Kraft.
@@ -1186,16 +1186,18 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 (17) Die §§ 2 Abs. 1 Z 11 und Abs. 7, 3 Abs. 2, 3a samt Überschrift, 8 Abs. 1 Z 10, 10 Abs. 1 und 1a, 11 Abs. 1 Z 1, 12 Abs. 4 und 6 bis 8, 21 Abs. 6, 24 Abs. 1, 25 Abs. 1, 27 Abs. 2 und 3 Z 3, 28 Abs. 1, 30a Abs. 1, 36 Abs. 2, 37 Abs. 1, 3 und 4, 38 Abs. 3 und 4, 41a Abs. 3, 9 und 10, 43 Abs. 3, 44a, 45 Abs. 2 und 8, 48 Abs. 2, 55 Abs. 3 und 4, 64 Abs. 5 und 81 Abs. 5 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2012 treten mit 1. Jänner 2014 in Kraft. Die §§ 2 Abs. 1 Z 18, 3 Abs. 5, 11 Abs. 1 Z 3, 19 Abs. 10, 41a Abs. 11, 43 Abs. 4 und 5, 44b, 69a samt Überschrift, die Überschrift des 7. Hauptstückes des 2. Teiles, die §§ 73 bis 75 samt Überschriften und die Überschrift des 8. Hauptstückes des 2. Teiles sowie § 76 samt Überschrift in der Fassung vor dem Bundesgesetz BGBl. I Nr. 87/2012 treten mit Ablauf des 31. Dezember 2013 außer Kraft.
 (18) Die §§ 3 Abs. 2 bis 5, 3a, 8 Abs. 1 Z 3, 4, 7 und 8, 10 Abs. 2 und 3 Z 3 und 4, 11 Abs. 3, 12 Abs. 5 und 7, 13 Abs. 2 Z 5, 19 Abs. 8, 20 Abs. 3, 4a und 5, 21 Abs. 3, 21a Abs. 5, 24 Abs. 4, 25 Abs. 1, 28 Abs. 1, 33 Abs. 2, 37 Abs. 3 und 4, die Zitatanpassung in § 41 Abs. 1, §§ 41 Abs. 2 bis 4, 41a Abs. 1 Z 3 und Abs. 2 Z 3 sowie Abs. 7, 8, 9 und 11, die §§ 42 Abs. 1 bis 3, 43 Abs. 1, 3 und 4, die Überschrift des § 45, die §§ 45 Abs. 1, 2, 8, 10 und 12, 46 Abs. 1 Z 2 lit. a, 47 Abs. 4 und 5, die Überschrift des § 49, die §§ 49 Abs. 1 bis 5, die Überschrift des § 50, die §§ 50 Abs. 1, 56 Abs. 3, 61, 64 Abs. 4, die Überschrift des § 65, die §§ 65 und 81 Abs. 23 bis 27 und 29 bis 33 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2013 treten mit 1. Jänner 2014 in Kraft. Die §§ 8 Abs. 1 Z 9, 48 samt Überschrift und 78 samt Überschrift in der Fassung vor dem Bundesgesetz BGBl. I Nr. 68/2013 treten mit Ablauf des 31. Dezember 2013 außer Kraft.
 (19) Die Anordnungen des Bundesgesetzes BGBl. I Nr. 68/2013 sind so zu verstehen, dass sie sich auf jene Fassung der Bestimmungen dieses Bundesgesetzes beziehen, die sie durch das Fremdenbehördenneustrukturierungsgesetz – FNG, BGBl. I Nr. 87/2012, erhalten würden.
+(20) Das Inhaltsverzeichnis, § 5, § 7, die Überschrift des 5. Hauptstückes des 1. Teiles, § 17 Abs. 1a, 2 und 4, § 18 Abs. 2 und 4, § 21a Abs. 7, § 81 Abs. 35 und § 83 in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40112618","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 83","id":"NOR40162441","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Vollziehung**
 § 83. Mit der Vollziehung
-- 1. der §§ 13, 38 Abs. 1 und 76 Abs. 1 ist die Bundesregierung;
-- 2. der §§ 5 Abs. 2 und 7 der Bundesminister für europäische und internationale Angelegenheiten im Einvernehmen mit dem Bundesminister für Inneres;
-- 3. des § 15 Abs. 4 der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen und
-- 4. der übrigen Bestimmungen der Bundesminister für Inneres
+- 1. der §§ 13, 38 Abs. 1 und 76 Abs. 1 ist die Bundesregierung,
+- 2. der §§ 5 Abs. 2 und 7 ist der Bundesminister für Europa, Integration und Äußeres im Einvernehmen mit dem Bundesminister für Inneres,
+- 3. des § 15 Abs. 4 ist der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen,
+- 4. der §§ 17 und 18 ist der Bundesminister für Europa, Integration und Äußeres und
+- 5. der übrigen Bestimmungen ist der Bundesminister für Inneres
 betraut.
 
 ## Art. 79
