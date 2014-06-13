@@ -146,17 +146,17 @@ language_status: "official"
 § 15. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40135078","since":"2012-01-11","amended_by":"BGBl. I Nr. 2/2012"} -->
+<!-- {"label":"Anl. 1","id":"NOR40162149","since":"2014-06-13","amended_by":"BGBl. I Nr. 33/2014"} -->
 
 **Anhang**
 Richtlinien und Verordnungen nach § 3:
 1.
-- a) Richtlinie 85/577/EWG betreffend den Verbraucherschutz im Falle von außerhalb von Geschäftsräumen geschlossenen Verträgen, ABl. Nr. L 372 vom 31. Dezember 1985, S. 31;
+- a) Richtlinie 2011/83/EU über die Rechte der Verbraucher, zur Abänderung der Richtlinie 93/13/EWG und der Richtlinie 1999/44/EG sowie zur Aufhebung der Richtlinie 85/577/EWG und der Richtlinie 97/7/EG, ABl. Nr. L 304 vom 22. November 2011, S. 64;
 - b) Richtlinie 2008/48/EG über Verbraucherkreditverträge und zur Aufhebung der Richtlinie 87/102/EWG, ABl. L 133 vom 22. Mai. 2008, S. 66, soweit diese Richtlinie nicht die in Z 3 lit. b angeführten Bereiche betrifft.
 - c) Richtlinie 90/314/EWG 1990 über Pauschalreisen, ABl. Nr. L 158 vom 23. Juni 1990, S. 59, soweit diese Richtlinie nicht die in Z 3 lit. c angeführten Bereiche betrifft;
 - d) Richtlinie 93/13/EWG über missbräuchliche Klauseln in Verbraucherverträgen, ABl. Nr. L 95 vom 21. April 1993, S. 29;
 - e) Richtlinie 2008/122/EG über den Schutz der Verbraucher im Hinblick auf bestimmte Aspekte von Teilzeitnutzungsverträgen, Verträgen über langfristige Urlaubsprodukte sowie Wiederverkaufs- und Tauschverträgen, ABl. L 33 vom 3. Februar 2009, S. 10;
-- f) Richtlinie 97/7/EG über den Verbraucherschutz bei Vertragsabschlüssen im Fernabsatz, ABl. Nr. L 144 vom 4. Juni 1997, S. 19, geändert durch die Richtlinie 2002/65/EG, ABl. Nr. L 271 vom 9. Oktober 2002, S. 16;
+- f) (Anm.: aufgehoben durch BGBl. I Nr. 33/2014)
 - g) Richtlinie 1999/44/EG zu bestimmten Aspekten des Verbrauchsgüterkaufs und der Garantien für Verbrauchsgüter, ABl. Nr. L 171 vom 7. Juli 1999, S. 12;
 - h) Richtlinie 2000/31/EG über bestimmte rechtliche Aspekte der Dienste der Informationsgesellschaft, insbesondere des elektronischen Geschäftsverkehrs, im Binnenmarkt („Richtlinie über den elektronischen Geschäftsverkehr“), ABl. Nr. L 178 vom 17. Juli 2000, S. 1;
 - i) Richtlinie 2002/65/EG über den Fernabsatz von Finanzdienstleistungen an Verbraucher, ABl. Nr. L 271 vom 9. Oktober 2002, S 16.
