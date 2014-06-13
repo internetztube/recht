@@ -452,6 +452,12 @@ zu leisten; in den Folgejahren zuzüglich einer Valorisierung von 3%.
 (12) Die gemäß § 11 Abs. 4 den Gemeinden zu leistende Kostenabfindung wird der Bundesanstalt vom Bund unter Berücksichtigung der für diese Zwecke erhaltenen Einnahmen gesondert ersetzt.
 (13) Die gemäß Abs. 6 in einem Kalenderjahr nicht benötigten Mittel können im darauffolgenden Kalenderjahr in Anspruch genommen werden.
 
+## § 32a
+<!-- {"label":"§ 32a","id":"NOR40162360","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+
+**Refundierung von Abfertigungen**
+§ 32a. Der Bund refundiert der Bundesanstalt jährlich die jeweils im vorangegangenen Kalenderjahr, erstmals für das Jahr 2014, tatsächlich an die Vertragsbediensteten gemäß § 56 Abs. 1 ausgezahlten Abfertigungen bis zu der nach dem Vertragsbedienstetengesetz 1948 vorgesehenen Höhe.
+
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12067265","since":"2000-01-01"} -->
 
@@ -553,10 +559,10 @@ zu leisten; in den Folgejahren zuzüglich einer Valorisierung von 3%.
 (8) Die Abgabe einer Erklärung und die Zustellung von Vorladungen und andere Zustellungen an die Bundesanstalt können mit rechtlicher Wirkung an jede Person, die zu zeichnen oder mitzuzeichnen befugt ist, erfolgen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12067275","since":"2000-01-01"} -->
+<!-- {"label":"§ 43","id":"NOR40162357","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Jahresabschluß, Lagebericht**
-§ 43. Der Jahresabschluß und der Lagebericht der Bundesanstalt sind unter sinngemäßer Anwendung der §§ 189 bis 243 des Handelsgesetzbuches zu erstellen und durch einen Abschlußprüfer unter sinngemäßer Anwendung der §§ 268 bis 276 leg. cit. zu prüfen. Der festgestellte Jahresabschluß ist beim Firmenbuch einzureichen.
+§ 43. Der Jahresabschluß und der Lagebericht der Bundesanstalt sind unter sinngemäßer Anwendung der §§ 189 bis 243 des Handelsgesetzbuches zu erstellen und durch einen Abschlußprüfer unter sinngemäßer Anwendung der §§ 268 bis 276 leg. cit. zu prüfen. Der festgestellte Jahresabschluß ist beim Firmenbuch einzureichen. Aufgrund des § 32a findet auf die Anwartschaften dieser Abfertigungen § 198 Abs. 8 Z 4 lit. a in Verbindung mit § 211 UGB keine Anwendung.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40092598","since":"2007-12-05","amended_by":"BGBl. I Nr. 92/2007"} -->
@@ -731,12 +737,12 @@ zu leisten; in den Folgejahren zuzüglich einer Valorisierung von 3%.
 (4) Ab der formellen Einleitung eines aufsichtsbehördlichen Verfahrens ist die Durchführung des diesem Verfahren zugrunde liegenden Beschlusses bis zum Abschluß des Verfahrens unzulässig.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12067287","since":"2000-01-01"} -->
+<!-- {"label":"§ 55","id":"NOR40162358","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **6. Abschnitt**
 **Überleitung der Bediensteten des Österreichischen Statistischen Zentralamtes**
 **Beamte, Amt des Österreichischen Statistischen Zentralamtes**
-§ 55. (1) Für Beamte gemäß Abs. 2 wird das Amt des „Österreichischen Statistischen Zentralamtes“ eingerichtet. Diese Dienststelle ist dem Bundeskanzleramt nachgeordnet und wird vom kaufmännischen Geschäftsführer der Bundesanstalt geleitet, der in dieser Funktion an die Weisungen des Bundeskanzlers gebunden ist.
+§ 55. (1) Für Beamte gemäß Abs. 2 wird das Amt des „Österreichischen Statistischen Zentralamtes“ eingerichtet. Diese Dienststelle ist eine dem Bundeskanzleramt nachgeordnete Dienstbehörde und wird vom kaufmännischen Geschäftsführer der Bundesanstalt geleitet, der in dieser Funktion an die Weisungen des Bundeskanzlers gebunden ist.
 (2) Beamte des Bundes, die am Tag vor dem Zeitpunkt der Gesamtrechtsnachfolge gemäß § 33 Abs. 1 im Planstellenbereich „Österreichisches Statistisches Zentralamt“ ernannt sind, gehören ab dem Zeitpunkt der Gesamtrechtsnachfolge für die Dauer ihres Dienststandes der Dienststelle gemäß Abs. 1 an und sind der Bundesanstalt zur Dienstleistung zugewiesen, solange sie nicht zu einem Tochterunternehmen der Bundesanstalt zur Dienstleistung zugewiesen oder zu einer anderen Bundesdienststelle dienstzugeteilt oder versetzt werden. Die dem Planstellenbereich „Österreichisches Statistisches Zentralamt“ zu diesem Zeitpunkt aus einem anderen Planstellenbereich dienstzugeteilten Bundesbeamten gelten ab dem Zeitpunkt der Gesamtrechtsnachfolge als diesem Amt dienstzugeteilt.
 (3) Beamte gemäß Abs. 2 haben, wenn sie innerhalb von fünf Jahren ab dem Zeitpunkt der Gesamtrechtsnachfolge ihren Austritt aus dem Bundesdienst erklären, mit Wirksamkeit von dem dem Austritt folgenden Monatsersten Anspruch auf Aufnahme in ein Arbeitsverhältnis zur Bundesanstalt zu den zu diesem Zeitpunkt für neu eintretende Arbeitnehmer geltenden Bestimmungen. Die beim Bund verbrachte Dienstzeit ist dabei für alle zeitabhängigen Ansprüche anzurechnen. Außerdem ist auf diese Arbeitnehmer § 56 Abs. 3 anzuwenden.
 (4) Für Beamte gemäß Abs. 2 gelten das Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, und das ArbeitnehmerInnenschutzgesetz, BGBl. Nr. 450/1994.
@@ -877,7 +883,7 @@ zu leisten; in den Folgejahren zuzüglich einer Valorisierung von 3%.
 § 72. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40124816","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 73","id":"NOR40162359","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Inkrafttreten, Übergangsbestimmungen**
 § 73. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2000 in Kraft.
@@ -894,6 +900,7 @@ zu leisten; in den Folgejahren zuzüglich einer Valorisierung von 3%.
 - 5. Die Verordnung über die Statistische Zentralkommission und Fachbeiräte, BGBl. Nr. 31/1966, gilt im Bezug auf die Fachbeiräte gemäß § 65 Abs. 2 weiter;
 - 6. Die derzeit bestellten Mitglieder der Fachbeiräte und der Wirtschaftskurie gelten als gemäß § 63 Abs. 3 bestellt.
 (8) § 6 Abs. 4, § 28 Abs. 3, § 32 Abs. 6, § 46 Abs. 4 und 5, § 66 Abs. 1, § 74 Z 1 sowie die Anlage II in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
+(9) Das Inhaltsverzeichnis, § 32a samt Überschrift, § 43 und § 55 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, treten mit Ablauf des Tages der Kundmachung in Kraft. Im Jahre 2014 beträgt der Pauschalbetrag gemäß § 32 Abs. 5 anstatt 50,391 Millionen Euro 43,391 Millionen Euro.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40124817","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
