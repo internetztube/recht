@@ -10535,6 +10535,12 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 **Schlussbestimmung zu Art. 1 des Bundesgesetzes BGBl. I Nr. 28/2014**
 § 682. Die §§ 153a Abs. 1 und 343c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2014 treten mit 1. Juli 2015 in Kraft.
 
+## § 683
+<!-- {"label":"§ 683","id":"NOR40162733","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+
+**Schlussbestimmung zu Art. 34 des Bundesgesetzes BGBl. I Nr. 40/2014**
+§ 683. § 8 Abs. 1 Z 2 lit. j in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2014 tritt rückwirkend mit 1. Jänner 2014 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
