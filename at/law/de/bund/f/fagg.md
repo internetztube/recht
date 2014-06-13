@@ -1,0 +1,303 @@
+---
+title: "Fern- und Auswärtsgeschäfte-Gesetz"
+short: "FAGG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 33/2014"
+source_id: "20008847"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Fern- und Auswärtsgeschäfte-Gesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40162327","since":"2014-06-13"} -->
+
+**1. Abschnitt**
+**Allgemeines**
+**Geltungsbereich**
+§ 1. (1) Dieses Bundesgesetz gilt für Fernabsatz- und außerhalb von Geschäftsräumen geschlossene Verträge (Fern- und Auswärtsgeschäfte) zwischen Unternehmern und Verbrauchern (§ 1 KSchG).
+(2) Dieses Bundesgesetz gilt – soweit in § 8 Abs. 4 nicht anderes bestimmt ist – nicht für Verträge,
+- 1. die außerhalb von Geschäftsräumen geschlossen werden (§ 3 Z 1) und bei denen das vom Verbraucher zu zahlende Entgelt den Betrag von 50 Euro nicht überschreitet,
+- 2. über soziale Dienstleistungen einschließlich der Bereitstellung und Vermietung von Sozialwohnungen, der Kinderbetreuung oder der Unterstützung von dauerhaft oder vorübergehend hilfsbedürftigen Familien oder Personen einschließlich Langzeitpflege,
+- 3. über Gesundheitsdienstleistungen gemäß Artikel 3 Buchstabe a der Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 4.4.2011 S. 45, unabhängig davon, ob sie von einer Einrichtung des Gesundheitswesens erbracht werden, dies mit Ausnahme des Vertriebs von Arzneimitteln und Medizinprodukten im Fernabsatz,
+- 4. über Glücksspiele, die einen geldwerten Einsatz verlangen, einschließlich Lotterien, Glücksspiele in Spielkasinos und Wetten,
+- 5. über Finanzdienstleistungen,
+- 6. über die Begründung, den Erwerb oder die Übertragung von Eigentum oder anderen Rechten an unbeweglichen Sachen,
+- 7. über den Bau von neuen Gebäuden, erhebliche Umbaumaßnahmen an bestehenden Gebäuden oder die Vermietung von Wohnraum,
+- 8. die in den Geltungsbereich der Richtlinie 90/314/EWG über Pauschalreisen, ABl. Nr. L 158 vom 23.6.1990 S. 59, fallen,
+- 9. die in den Geltungsbereich der Richtlinie 2008/122/EG über den Schutz der Verbraucher im Hinblick auf bestimmte Aspekte von Teilzeitnutzungsverträgen, Verträgen über langfristige Urlaubsprodukte sowie Wiederverkaufs- und Tauschverträgen, ABl. Nr. L 33 vom 3.2.2009 S. 10, fallen,
+- 10. die vor einem öffentlichen Amtsträger geschlossen werden, der gesetzlich zur Unabhängigkeit und Unparteilichkeit verpflichtet ist und durch umfassende rechtliche Aufklärung sicherzustellen hat, dass der Verbraucher den Vertrag nur aufgrund gründlicher rechtlicher Prüfung und in Kenntnis seiner rechtlichen Tragweite abschließt,
+- 11. über die Lieferung von Lebensmitteln, Getränken oder sonstigen Haushaltsgegenständen des täglichen Bedarfs, die vom Unternehmer im Rahmen häufiger und regelmäßiger Fahrten am Wohnsitz, am Aufenthaltsort oder am Arbeitsplatz des Verbrauchers geliefert werden,
+- 12. die unter Verwendung von Warenautomaten oder automatisierten Geschäftsräumen geschlossen werden,
+- 13. die mit Betreibern von Telekommunikationsmitteln mit Hilfe öffentlicher Fernsprecher zu deren Nutzung geschlossen werden oder die zur Nutzung einer einzelnen von einem Verbraucher hergestellten Telefon-, Internet- oder Faxverbindung geschlossen werden.
+(3) Für Verträge über die Beförderung von Personen ist nur § 8 anzuwenden.
+(4) Soweit eine Bestimmung dieses Bundesgesetzes zu einer anderen Gesetzesbestimmung, die der Umsetzung eines sektorspezifischen Unionsrechtsakts dient, oder zu einem innerstaatlich unmittelbar anwendbaren Unionsrechtsakt in einem unlösbaren inhaltlichen Widerspruch steht, ist sie auf die von der kollidierenden Vorschrift erfassten Verträge nicht anzuwenden.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40162328","since":"2014-06-13"} -->
+
+**Zwingendes Recht**
+§ 2. Soweit Vereinbarungen zum Nachteil des Verbrauchers von den Bestimmungen dieses Bundesgesetzes abweichen, sind sie unwirksam.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40162329","since":"2014-06-13"} -->
+
+**Begriffsbestimmungen**
+§ 3. In diesem Bundesgesetz bezeichnet der Ausdruck
+- 1. „außerhalb von Geschäftsräumen geschlossener Vertrag“ jeden Vertrag zwischen einem Unternehmer und einem Verbraucher,
+  - a) der bei gleichzeitiger körperlicher Anwesenheit des Unternehmers und des Verbrauchers an einem Ort geschlossen wird, der kein Geschäftsraum des Unternehmers ist,
+  - b) für den der Verbraucher unter den in lit. a genannten Umständen ein Angebot gemacht hat,
+  - c) der in den Geschäftsräumen des Unternehmers oder durch Fernkommunikationsmittel geschlossen wird, unmittelbar nachdem der Verbraucher an einem anderen Ort als den Geschäftsräumen des Unternehmers bei gleichzeitiger körperlicher Anwesenheit des Unternehmers oder dessen Beauftragten und des Verbrauchers persönlich und individuell angesprochen wurde, oder
+  - d) der auf einem Ausflug geschlossen wird, der von einem Unternehmer oder von dessen Beauftragten in der Absicht oder mit dem Ergebnis organisiert wurde, dass der Unternehmer für den Verkauf von Waren oder die Erbringung von Dienstleistungen beim Verbraucher wirbt oder werben lässt und entsprechende Verträge mit dem Verbraucher abschließt;
+- 2. „Fernabsatzvertrag“ jeden Vertrag, der zwischen einem Unternehmer und einem Verbraucher ohne gleichzeitige körperliche Anwesenheit des Unternehmers und des Verbrauchers im Rahmen eines für den Fernabsatz organisierten Vertriebs- oder Dienstleistungssystems geschlossen wird, wobei bis einschließlich des Zustandekommens des Vertrags ausschließlich Fernkommunikationsmittel verwendet werden;
+- 3. „Geschäftsräume“ unbewegliche Gewerberäume, in denen der Unternehmer seine Tätigkeit dauerhaft ausübt, oder bewegliche Gewerberäume, in denen der Unternehmer seine Tätigkeit für gewöhnlich ausübt;
+- 4. „öffentliche Versteigerung“ eine Verkaufsmethode, bei der der Unternehmer Verbrauchern, die bei der Versteigerung persönlich anwesend sind oder denen diese Möglichkeit gewährt wird, Waren oder Dienstleistungen anbietet, und zwar in einem vom Versteigerer durchgeführten, auf konkurrierenden Geboten basierenden transparenten Verfahren, bei dem der Bieter, der den Zuschlag erhalten hat, zum Erwerb der Waren oder Dienstleistungen verpflichtet ist;
+- 5. „dauerhafter Datenträger“ jedes Medium, das es dem Verbraucher oder dem Unternehmer gestattet, an ihn persönlich gerichtete Informationen derart zu speichern, dass er sie in der Folge für eine für die Zwecke der Informationen angemessene Dauer einsehen kann, und das die unveränderte Wiedergabe der gespeicherten Informationen ermöglicht;
+- 6. „digitale Inhalte“ Daten, die in digitaler Form hergestellt oder bereitgestellt werden;
+- 7. „akzessorischer Vertrag“ einen Vertrag, mit dem der Verbraucher Waren oder Dienstleistungen erwirbt, die im Zusammenhang mit einem Fern- oder Auswärtsgeschäft stehen und bei dem diese Waren oder Dienstleistungen von dem Unternehmer oder einem Dritten auf der Grundlage einer Vereinbarung zwischen diesem Dritten und dem Unternehmer geliefert oder erbracht werden.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40162330","since":"2014-06-13"} -->
+
+**2. Abschnitt**
+**Informationspflichten**
+**Inhalt der Informationspflicht; Rechtsfolgen**
+§ 4. (1) Bevor der Verbraucher durch einen Vertrag oder seine Vertragserklärung gebunden ist, muss ihn der Unternehmer in klarer und verständlicher Weise über Folgendes informieren:
+- 1. die wesentlichen Eigenschaften der Ware oder Dienstleistung in dem für das Kommunikationsmittel und die Ware oder Dienstleistung angemessenen Umfang,
+- 2. den Namen oder die Firma des Unternehmers sowie die Anschrift seiner Niederlassung,
+- 3. gegebenenfalls
+  - a) die Telefonnummer, die Faxnummer und die E-Mail-Adresse, unter denen der Verbraucher den Unternehmer schnell erreichen und ohne besonderen Aufwand mit ihm in Verbindung treten kann,
+  - b) die von der Niederlassung des Unternehmers abweichende Geschäftsanschrift, an die sich der Verbraucher mit jeder Beschwerde wenden kann, und
+  - c) den Namen oder die Firma und die Anschrift der Niederlassung jener Person, in deren Auftrag der Unternehmer handelt, sowie die allenfalls abweichende Geschäftsanschrift dieser Person, an die sich der Verbraucher mit jeder Beschwerde wenden kann,
+- 4. den Gesamtpreis der Ware oder Dienstleistung einschließlich aller Steuern und Abgaben, wenn aber der Preis aufgrund der Beschaffenheit der Ware oder Dienstleistung vernünftigerweise nicht im Voraus berechnet werden kann, die Art der Preisberechnung und gegebenenfalls alle zusätzlichen Fracht-, Liefer-, Versand- oder sonstigen Kosten oder, wenn diese Kosten vernünftigerweise nicht im Voraus berechnet werden können, das allfällige Anfallen solcher zusätzlichen Kosten,
+- 5. bei einem unbefristeten Vertrag oder einem Abonnementvertrag die für jeden Abrechnungszeitraum anfallenden Gesamtkosten, wenn für einen solchen Vertrag Festbeträge in Rechnung gestellt werden, die monatlichen Gesamtkosten, wenn aber die Gesamtkosten vernünftigerweise nicht im Voraus berechnet werden können, die Art der Preisberechnung,
+- 6. die Kosten für den Einsatz der für den Vertragsabschluss genutzten Fernkommunikationsmittel, sofern diese nicht nach dem Grundtarif berechnet werden,
+- 7. die Zahlungs-, Liefer- und Leistungsbedingungen, den Zeitraum, innerhalb dessen nach der Zusage des Unternehmers die Ware geliefert oder die Dienstleistung erbracht wird, sowie ein allenfalls vorgesehenes Verfahren beim Umgang des Unternehmers mit Beschwerden,
+- 8. bei Bestehen eines Rücktrittsrechts die Bedingungen, die Fristen und die Vorgangsweise für die Ausübung dieses Rechts, dies unter Zurverfügungstellung des Muster-Widerrufsformulars gemäß Anhang I Teil B,
+- 9. gegebenenfalls die den Verbraucher im Fall seines Rücktritts vom Vertrag gemäß § 15 treffende Pflicht zur Tragung der Kosten für die Rücksendung der Ware sowie bei Fernabsatzverträgen über Waren, die wegen ihrer Beschaffenheit üblicherweise nicht auf dem Postweg versendet werden, die Höhe der Rücksendungskosten,
+- 10. gegebenenfalls die den Verbraucher im Fall seines Rücktritts vom Vertrag gemäß § 16 treffende Pflicht zur Zahlung eines anteiligen Betrags für die bereits erbrachten Leistungen,
+- 11. gegebenenfalls über das Nichtbestehen eines Rücktrittsrechts nach § 18 oder über die Umstände, unter denen der Verbraucher sein Rücktrittsrecht verliert,
+- 12. zusätzlich zu dem Hinweis auf das Bestehen eines gesetzlichen Gewährleistungsrechts für die Ware gegebenenfalls das Bestehen und die Bedingungen von Kundendienstleistungen und von gewerblichen Garantien,
+- 13. gegebenenfalls bestehende einschlägige Verhaltenskodizes gemäß § 1 Abs. 4 Z 4 UWG und darüber, wie der Verbraucher eine Ausfertigung davon erhalten kann,
+- 14. gegebenenfalls die Laufzeit des Vertrags oder die Bedingungen für die Kündigung unbefristeter Verträge oder sich automatisch verlängernder Verträge,
+- 15. gegebenenfalls die Mindestdauer der Verpflichtungen, die der Verbraucher mit dem Vertrag eingeht,
+- 16. gegebenenfalls das Recht des Unternehmers, vom Verbraucher die Stellung einer Kaution oder anderer finanzieller Sicherheiten zu verlangen, sowie deren Bedingungen,
+- 17. gegebenenfalls die Funktionsweise digitaler Inhalte einschließlich anwendbarer technischer Schutzmaßnahmen für solche Inhalte,
+- 18. gegebenenfalls – soweit wesentlich – die Interoperabilität digitaler Inhalte mit Hard- und Software, soweit diese dem Unternehmer bekannt ist oder vernünftigerweise bekannt sein muss, und
+- 19. gegebenenfalls die Möglichkeit des Zugangs zu einem außergerichtlichen Beschwerde- und Rechtsbehelfsverfahren, dem der Unternehmer unterworfen ist, und die Voraussetzungen für diesen Zugang.
+(2) Im Fall einer öffentlichen Versteigerung können anstelle der in Abs. 1 Z 2 und 3 genannten Informationen die entsprechenden Angaben des Versteigerers übermittelt werden.
+(3) Die Informationen nach Abs. 1 Z 8, 9 und 10 können mittels der Muster-Widerrufsbelehrung gemäß Anhang I Teil A erteilt werden. Mit dieser formularmäßigen Informationserteilung gelten die genannten Informationspflichten des Unternehmers als erfüllt, sofern der Unternehmer dem Verbraucher das Formular zutreffend ausgefüllt übermittelt hat.
+(4) Die dem Verbraucher nach Abs. 1 erteilten Informationen sind Vertragsbestandteil. Änderungen sind nur dann wirksam, wenn sie von den Vertragsparteien ausdrücklich vereinbart wurden.
+(5) Hat der Unternehmer seine Pflicht zur Information über zusätzliche und sonstige Kosten nach Abs. 1 Z 4 oder über die Kosten für die Rücksendung der Ware nach Abs. 1 Z 9 nicht erfüllt, so hat der Verbraucher die zusätzlichen und sonstigen Kosten nicht zu tragen.
+(6) Die Informationspflichten nach Abs. 1 gelten unbeschadet anderer Informationspflichten nach gesetzlichen Vorschriften, die auf der Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27.12.2006 S. 36, oder auf der Richtlinie 2000/31/EG über bestimmte rechtliche Aspekte der Dienste der Informationsgesellschaft, insbesondere des elektronischen Geschäftsverkehrs, im Binnenmarkt, ABl. Nr. L 178 vom 17.7.2000 S. 1, beruhen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40162331","since":"2014-06-13"} -->
+
+**Informationserteilung bei außerhalb von Geschäftsräumen geschlossenen Verträgen**
+§ 5. (1) Bei außerhalb von Geschäftsräumen geschlossenen Verträgen sind die in § 4 Abs. 1 genannten Informationen dem Verbraucher auf Papier oder, sofern der Verbraucher dem zustimmt, auf einem anderen dauerhaften Datenträger bereitzustellen. Die Informationen müssen lesbar, klar und verständlich sein.
+(2) Der Unternehmer hat dem Verbraucher eine Ausfertigung des unterzeichneten Vertragsdokuments oder die Bestätigung des geschlossenen Vertrags auf Papier oder, sofern der Verbraucher dem zustimmt, auf einem anderen dauerhaften Datenträger bereitzustellen. Gegebenenfalls muss die Ausfertigung oder Bestätigung des Vertrags auch eine Bestätigung der Zustimmung und Kenntnisnahme des Verbrauchers nach § 18 Abs. 1 Z 11 enthalten.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40162332","since":"2014-06-13"} -->
+
+**Vereinfachte Informationserteilung bei Handwerkerverträgen**
+§ 6. (1) Bei außerhalb von Geschäftsräumen geschlossenen Verträgen über Reparatur- oder Instandhaltungsarbeiten, bei denen der Verbraucher das Kommen und die Dienste des Unternehmers zur Ausführung dieser Arbeiten ausdrücklich angefordert hat, das vom Verbraucher zu zahlende Entgelt den Betrag von 200 Euro nicht übersteigt und beide Vertragsteile ihre vertraglichen Verpflichtungen sofort erfüllen, gelten für die Informationserteilung abweichend von § 5 Abs. 1 die Bestimmungen des nachfolgenden Absatzes.
+(2) Der Unternehmer hat dem Verbraucher die in § 4 Abs. 1 Z 2 und 3 lit. a und c genannten Informationen sowie Informationen über die Höhe des Preises oder die Art der Preisberechnung zusammen mit einem Kostenvoranschlag über die Gesamtkosten auf Papier oder, wenn der Verbraucher dem zustimmt, einem anderen dauerhaften Datenträger bereitzustellen. Überdies hat der Unternehmer dem Verbraucher die in § 4 Abs. 1 Z 1, 8 und 11 genannten Informationen zu erteilen, kann jedoch davon absehen, diese auf Papier oder einem anderen dauerhaften Datenträger bereitzustellen, wenn sich der Verbraucher damit ausdrücklich einverstanden erklärt. Die nach § 5 Abs. 2 zur Verfügung zu stellende Ausfertigung oder Bestätigung muss auch die in § 4 Abs. 1 genannten Informationen enthalten.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40162333","since":"2014-06-13"} -->
+
+**Informationserteilung bei Fernabsatzverträgen**
+§ 7. (1) Bei Fernabsatzverträgen sind die in § 4 Abs. 1 genannten Informationen dem Verbraucher klar und verständlich in einer dem verwendeten Fernkommunikationsmittel angepassten Art und Weise bereitzustellen. Werden diese Informationen auf einem dauerhaften Datenträger bereitgestellt, so müssen sie lesbar sein.
+(2) Wird der Vertrag unter Verwendung eines Fernkommunikationsmittels geschlossen, bei dem für die Darstellung der Information nur begrenzter Raum oder begrenzte Zeit zur Verfügung steht, so hat der Unternehmer dem Verbraucher vor dem Vertragsabschluss über dieses Fernkommunikationsmittel zumindest die in § 4 Abs. 1 Z 1, 2, 4, 5, 8 und 14 genannten Informationen über die wesentlichen Merkmale der Waren oder Dienstleistungen, den Namen des Unternehmers, den Gesamtpreis, das Rücktrittsrecht, die Vertragslaufzeit und die Bedingungen der Kündigung unbefristeter Verträge zu erteilen. Die anderen in § 4 Abs. 1 genannten Informationen sind dem Verbraucher auf geeignete Weise unter Beachtung von Abs. 1 zu erteilen.
+(3) Der Unternehmer hat dem Verbraucher innerhalb einer angemessenen Frist nach dem Vertragsabschluss, spätestens jedoch mit der Lieferung der Waren oder vor dem Beginn der Dienstleistungserbringung, eine Bestätigung des geschlossenen Vertrags auf einem dauerhaften Datenträger zur Verfügung zu stellen, die die in § 4 Abs. 1 genannten Informationen enthält, sofern er diese Informationen dem Verbraucher nicht schon vor Vertragsabschluss auf einem dauerhaften Datenträger bereitgestellt hat. Gegebenenfalls muss die Vertragsbestätigung auch eine Bestätigung der Zustimmung und Kenntnisnahme des Verbrauchers nach § 18 Abs. 1 Z 11 enthalten.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40162334","since":"2014-06-13"} -->
+
+**Besondere Erfordernisse bei elektronisch geschlossenen Verträgen**
+§ 8. (1) Wenn ein elektronisch, jedoch nicht ausschließlich im Weg der elektronischen Post oder eines damit vergleichbaren individuellen elektronischen Kommunikationsmittels geschlossener Fernabsatzvertrag den Verbraucher zu einer Zahlung verpflichtet, hat der Unternehmer den Verbraucher, unmittelbar bevor dieser seine Vertragserklärung abgibt, klar und in hervorgehobener Weise auf die in § 4 Abs. 1 Z 1, 4, 5, 14 und 15 genannten Informationen hinzuweisen.
+(2) Der Unternehmer hat dafür zu sorgen, dass der Verbraucher bei der Bestellung ausdrücklich bestätigt, dass die Bestellung mit einer Zahlungsverpflichtung verbunden ist. Wenn der Bestellvorgang die Aktivierung einer Schaltfläche oder die Betätigung einer ähnlichen Funktion erfordert, muss diese Schaltfläche oder Funktion gut lesbar ausschließlich mit den Worten „zahlungspflichtig bestellen“ oder einer gleichartigen, eindeutigen Formulierung gekennzeichnet sein, die den Verbraucher darauf hinweist, dass die Bestellung mit einer Zahlungsverpflichtung gegenüber dem Unternehmer verbunden ist. Kommt der Unternehmer den Pflichten nach diesem Absatz nicht nach, so ist der Verbraucher an den Vertrag oder seine Vertragserklärung nicht gebunden.
+(3) Auf Websites für den elektronischen Geschäftsverkehr ist spätestens bei Beginn des Bestellvorgangs klar und deutlich anzugeben, ob Lieferbeschränkungen bestehen und welche Zahlungsmittel akzeptiert werden.
+(4) (Anm.: tritt mit 1.7.2015 in Kraft)
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40162335","since":"2014-06-13"} -->
+
+**Besondere Erfordernisse bei telefonisch geschlossenen Verträgen**
+§ 9. (1) Bei Ferngesprächen mit Verbrauchern, die auf den Abschluss eines Fernabsatzvertrags abzielen, hat der Unternehmer dem Verbraucher zu Beginn des Gesprächs seinen Namen oder seine Firma, gegebenenfalls den Namen der Person, in deren Auftrag er handelt, sowie den geschäftlichen Zweck des Gesprächs offenzulegen.
+(2) Bei einem Fernabsatzvertrag über eine Dienstleistung, der während eines vom Unternehmer eingeleiteten Anrufs ausgehandelt wurde, ist der Verbraucher erst gebunden, wenn der Unternehmer dem Verbraucher eine Bestätigung seines Vertragsanbots auf einem dauerhaften Datenträger zur Verfügung stellt und der Verbraucher dem Unternehmer hierauf eine schriftliche Erklärung über die Annahme dieses Anbots auf einem dauerhaften Datenträger übermittelt.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40162336","since":"2014-06-13"} -->
+
+**Beginn der Vertragserfüllung vor Ablauf der Rücktrittsfrist**
+§ 10. Hat ein Fernabsatzvertrag oder ein außerhalb von Geschäftsräumen geschlossener Vertrag eine Dienstleistung, die nicht in einem begrenzten Volumen oder in einer bestimmten Menge angebotene Lieferung von Wasser, Gas oder Strom oder die Lieferung von Fernwärme zum Gegenstand und wünscht der Verbraucher, dass der Unternehmer noch vor Ablauf der Rücktrittsfrist nach § 11 mit der Vertragserfüllung beginnt, so muss der Unternehmer den Verbraucher dazu auffordern, ihm ein ausdrücklich auf diese vorzeitige Vertragserfüllung gerichtetes Verlangen – im Fall eines außerhalb von Geschäftsräumen geschlossenen Vertrags auf einem dauerhaften Datenträger – zu erklären.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40162337","since":"2014-06-13"} -->
+
+**3. Abschnitt**
+**Rücktritt vom Vertrag**
+**Rücktrittsrecht und Rücktrittsfrist**
+§ 11. (1) Der Verbraucher kann von einem Fernabsatzvertrag oder einem außerhalb von Geschäftsräumen geschlossenen Vertrag binnen 14 Tagen ohne Angabe von Gründen zurücktreten.
+(2) Die Frist zum Rücktritt beginnt
+- 1. bei Dienstleistungsverträgen mit dem Tag des Vertragsabschlusses,
+- 2. bei Kaufverträgen und sonstigen auf den entgeltlichen Erwerb einer Ware gerichteten Verträgen
+  - a) mit dem Tag, an dem der Verbraucher oder ein vom Verbraucher benannter, nicht als Beförderer tätiger Dritter den Besitz an der Ware erlangt,
+  - b) wenn der Verbraucher mehrere Waren im Rahmen einer einheitlichen Bestellung bestellt hat, die getrennt geliefert werden, mit dem Tag, an dem der Verbraucher oder ein vom Verbraucher benannter, nicht als Beförderer tätiger Dritter den Besitz an der zuletzt gelieferten Ware erlangt,
+  - c) bei Lieferung einer Ware in mehreren Teilsendungen mit dem Tag, an dem der Verbraucher oder ein vom Verbraucher benannter, nicht als Beförderer tätiger Dritter den Besitz an der letzten Teilsendung erlangt,
+  - d) bei Verträgen über die regelmäßige Lieferung von Waren über einen festgelegten Zeitraum hinweg mit dem Tag, an dem der Verbraucher oder ein vom Verbraucher benannter, nicht als Beförderer tätiger Dritter den Besitz an der zuerst gelieferten Ware erlangt,
+- 3. bei einem Vertrag, der die nicht in einem begrenzten Volumen oder in einer bestimmten Menge angebotene Lieferung von Wasser, Gas oder Strom, die Lieferung von Fernwärme oder die Lieferung von nicht auf einem körperlichen Datenträger gespeicherten digitalen Inhalten zum Gegenstand hat, mit dem Tag des Vertragsabschlusses.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40162338","since":"2014-06-13"} -->
+
+**Unterbliebene Aufklärung über das Rücktrittsrecht**
+§ 12. (1) Ist der Unternehmer seiner Informationspflicht nach § 4 Abs. 1 Z 8 nicht nachgekommen, so verlängert sich die in § 11 vorgesehene Rücktrittsfrist um zwölf Monate.
+(2) Holt der Unternehmer die Informationserteilung innerhalb von zwölf Monaten ab dem gemäß § 11 Abs. 2 für den Fristbeginn maßgeblichen Tag nach, so endet die Rücktrittsfrist 14 Tage nach dem Zeitpunkt, zu dem der Verbraucher diese Information erhält.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40162339","since":"2014-06-13"} -->
+
+**Ausübung des Rücktrittsrechts**
+§ 13. (1) Die Erklärung des Rücktritts ist an keine bestimmte Form gebunden. Der Verbraucher kann dafür das Muster-Widerrufsformular gemäß Anhang I Teil B verwenden. Die Rücktrittsfrist ist gewahrt, wenn die Rücktrittserklärung innerhalb der Frist abgesendet wird.
+(2) Der Unternehmer kann dem Verbraucher auch die Möglichkeit einräumen, das Muster-Widerrufsformular gemäß Anhang I Teil B oder eine anders formulierte Rücktrittserklärung auf der Website des Unternehmers elektronisch auszufüllen und abzuschicken. Gibt der Verbraucher eine Rücktrittserklärung auf diese Weise ab, so hat ihm der Unternehmer unverzüglich eine Bestätigung über den Eingang der Rücktrittserklärung auf einem dauerhaften Datenträger zu übermitteln.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40162340","since":"2014-06-13"} -->
+
+**Pflichten des Unternehmers bei Rücktritt des Verbrauchers vom Vertrag**
+§ 14. (1) Tritt der Verbraucher nach § 11 Abs. 1 vom Vertrag zurück, so hat der Unternehmer alle vom Verbraucher geleisteten Zahlungen, gegebenenfalls einschließlich der Lieferkosten, unverzüglich, spätestens jedoch binnen 14 Tagen ab Zugang der Rücktrittserklärung zu erstatten. Er hat für die Rückzahlung dasselbe Zahlungsmittel zu verwenden, dessen sich der Verbraucher für die Abwicklung seiner Zahlung bedient hat; die Verwendung eines anderen Zahlungsmittels ist aber dann zulässig, wenn dies mit dem Verbraucher ausdrücklich vereinbart wurde und dem Verbraucher dadurch keine Kosten anfallen.
+(2) Hat sich der Verbraucher ausdrücklich für eine andere Art der Lieferung als die vom Unternehmer angebotene günstigste Standardlieferung entschieden, so hat er keinen Anspruch auf Erstattung der ihm dadurch entstandenen Mehrkosten.
+(3) Bei Kaufverträgen und sonstigen auf den entgeltlichen Erwerb einer Ware gerichteten Verträgen kann der Unternehmer die Rückzahlung verweigern, bis er entweder die Ware wieder zurückerhalten oder ihm der Verbraucher einen Nachweis über die Rücksendung der Ware erbracht hat; dies gilt nicht, wenn der Unternehmer angeboten hat, die Ware selbst abzuholen.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40162341","since":"2014-06-13"} -->
+
+**Pflichten des Verbrauchers bei Rücktritt vom Kaufvertrag**
+§ 15. (1) Tritt der Verbraucher nach § 11 Abs. 1 von einem Kaufvertrag oder einem sonstigen auf den entgeltlichen Erwerb einer Ware gerichteten Vertrag zurück, so hat er die empfangene Ware unverzüglich, spätestens jedoch binnen 14 Tagen ab Abgabe der Rücktrittserklärung, an den Unternehmer zurückzustellen; dies gilt nicht, wenn der Unternehmer angeboten hat, die Ware selbst abzuholen. Die Rückstellungsfrist ist gewahrt, wenn die Ware innerhalb der Frist abgesendet wird.
+(2) Die unmittelbaren Kosten der Rücksendung der Ware sind vom Verbraucher zu tragen; dies gilt nicht, wenn der Unternehmer sich bereit erklärt hat, diese Kosten zu tragen, oder wenn er es unterlassen hat, den Verbraucher über dessen Kostentragungspflicht zu unterrichten.
+(3) Bei außerhalb von Geschäftsräumen geschlossenen Verträgen, bei denen die Ware zum Zeitpunkt des Vertragsabschlusses zur Wohnung des Verbrauchers geliefert wurde, hat der Unternehmer die Ware auf eigene Kosten abzuholen, wenn solche Waren wegen ihrer Beschaffenheit üblicherweise nicht auf dem Postweg versendet werden.
+(4) Der Verbraucher hat dem Unternehmer nur dann eine Entschädigung für eine Minderung des Verkehrswerts der Ware zu zahlen, wenn dieser Wertverlust auf einen zur Prüfung der Beschaffenheit, der Eigenschaften und der Funktionsweise der Ware nicht notwendigen Umgang mit derselben zurückzuführen ist. Der Verbraucher haftet in keinem Fall für einen Wertverlust der Ware, wenn er vom Unternehmer nicht gemäß § 4 Abs. 1 Z 8 über sein Rücktrittsrecht belehrt wurde.
+(5) Außer den in dieser Bestimmung angeführten Zahlungen und allfälligen Mehrkosten nach § 14 Abs. 2 dürfen dem Verbraucher wegen seines Rücktritts keine sonstigen Lasten auferlegt werden.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40162342","since":"2014-06-13"} -->
+
+**Pflichten des Verbrauchers bei Rücktritt von einem Vertrag über Dienstleistungen, Energie- und Wasserlieferungen oder digitale Inhalte**
+§ 16. (1) Tritt der Verbraucher nach § 11 Abs. 1 von einem Vertrag über Dienstleistungen oder über die in § 10 genannten Energie- und Wasserlieferungen zurück, nachdem er ein Verlangen gemäß § 10 erklärt und der Unternehmer hierauf mit der Vertragserfüllung begonnen hat, so hat er dem Unternehmer einen Betrag zu zahlen, der im Vergleich zum vertraglich vereinbarten Gesamtpreis verhältnismäßig den vom Unternehmer bis zum Rücktritt erbrachten Leistungen entspricht. Ist der Gesamtpreis überhöht, so wird der anteilig zu zahlende Betrag auf der Grundlage des Marktwerts der erbrachten Leistungen berechnet.
+(2) Die anteilige Zahlungspflicht nach Abs. 1 besteht nicht, wenn der Unternehmer seiner Informationspflicht nach § 4 Abs. 1 Z 8 und 10 nicht nachgekommen ist.
+(3) Tritt der Verbraucher nach § 11 Abs. 1 von einem Vertrag über die Lieferung von nicht auf einem körperlichen Datenträger gespeicherten digitalen Inhalten zurück, so trifft ihn für bereits erbrachte Leistungen des Unternehmers keine Zahlungspflicht.
+(4) Außer der in Abs. 1 angeführten Zahlung dürfen dem Verbraucher wegen seines Rücktritts keine sonstigen Lasten auferlegt werden.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40162343","since":"2014-06-13"} -->
+
+**Auswirkungen des Rücktritts auf akzessorische Verträge**
+§ 17. Tritt der Verbraucher nach § 11 Abs. 1 vom Vertrag zurück, so gilt der Rücktritt auch für einen akzessorischen Vertrag. Außer den in §§ 15 und 16 angeführten Zahlungen dürfen dem Verbraucher daraus keine sonstigen Lasten auferlegt werden.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40162344","since":"2014-06-13"} -->
+
+**Ausnahmen vom Rücktrittsrecht**
+§ 18. (1) Der Verbraucher hat kein Rücktrittsrecht bei Fernabsatz- oder außerhalb von Geschäftsräumen geschlossenen Verträgen über
+- 1. Dienstleistungen, wenn der Unternehmer – auf Grundlage eines ausdrücklichen Verlangens des Verbrauchers nach § 10 sowie einer Bestätigung des Verbrauchers über dessen Kenntnis vom Verlust des Rücktrittsrechts bei vollständiger Vertragserfüllung – noch vor Ablauf der Rücktrittsfrist nach § 11 mit der Ausführung der Dienstleistung begonnen hatte und die Dienstleistung sodann vollständig erbracht wurde,
+- 2. Waren oder Dienstleistungen, deren Preis von Schwankungen auf dem Finanzmarkt abhängt, auf die der Unternehmer keinen Einfluss hat und die innerhalb der Rücktrittsfrist auftreten können,
+- 3. Waren, die nach Kundenspezifikationen angefertigt werden oder eindeutig auf die persönlichen Bedürfnisse zugeschnitten sind,
+- 4. Waren, die schnell verderben können oder deren Verfallsdatum schnell überschritten würde,
+- 5. Waren, die versiegelt geliefert werden und aus Gründen des Gesundheitsschutzes oder aus Hygienegründen nicht zur Rückgabe geeignet sind, sofern deren Versiegelung nach der Lieferung entfernt wurde,
+- 6. Waren, die nach ihrer Lieferung auf Grund ihrer Beschaffenheit untrennbar mit anderen Gütern vermischt wurden,
+- 7. alkoholische Getränke, deren Preis bei Vertragsabschluss vereinbart wurde, die aber nicht früher als 30 Tage nach Vertragsabschluss geliefert werden können und deren aktueller Wert von Schwankungen auf dem Markt abhängt, auf die der Unternehmer keinen Einfluss hat,
+- 8. Ton- oder Videoaufnahmen oder Computersoftware, die in einer versiegelten Packung geliefert werden, sofern deren Versiegelung nach der Lieferung entfernt wurde,
+- 9. Zeitungen, Zeitschriften oder Illustrierte mit Ausnahme von Abonnement-Verträgen über die Lieferung solcher Publikationen,
+- 10. Dienstleistungen in den Bereichen Beherbergung zu anderen als zu Wohnzwecken, Beförderung von Waren, Vermietung von Kraftfahrzeugen sowie Lieferung von Speisen und Getränken und Dienstleistungen, die im Zusammenhang mit Freizeitbetätigungen erbracht werden, sofern jeweils für die Vertragserfüllung durch den Unternehmer ein bestimmter Zeitpunkt oder Zeitraum vertraglich vorgesehen ist,
+- 11. die Lieferung von nicht auf einem körperlichen Datenträger gespeicherten digitalen Inhalten, wenn der Unternehmer – mit ausdrücklicher Zustimmung des Verbrauchers, verbunden mit dessen Kenntnisnahme vom Verlust des Rücktrittsrechts bei vorzeitigem Beginn mit der Vertragserfüllung, und nach Zurverfügungstellung einer Ausfertigung oder Bestätigung nach § 5 Abs. 2 oder § 7 Abs. 3 – noch vor Ablauf der Rücktrittsfrist nach § 11 mit der Lieferung begonnen hat.
+(2) Der Verbraucher hat weiters kein Rücktrittsrecht bei Verträgen über dringende Reparatur- oder Instandhaltungsarbeiten, bei denen der Verbraucher den Unternehmer ausdrücklich zu einem Besuch zur Ausführung dieser Arbeiten aufgefordert hat. Erbringt der Unternehmer bei einem solchen Besuch weitere Dienstleistungen, die der Verbraucher nicht ausdrücklich verlangt hat, oder liefert er Waren, die bei der Instandhaltung oder Reparatur nicht unbedingt als Ersatzteile benötigt werden, so steht dem Verbraucher hinsichtlich dieser zusätzlichen Dienstleistungen oder Waren das Rücktrittsrecht zu.
+(3) Dem Verbraucher steht schließlich kein Rücktrittsrecht bei Verträgen zu, die auf einer öffentlichen Versteigerung geschlossen werden.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40162345","since":"2014-06-13"} -->
+
+**4. Abschnitt**
+**Strafbestimmungen**
+§ 19. Sofern die Tat nicht den Tatbestand einer gerichtlich strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht ein Unternehmer eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 1 450 Euro zu bestrafen, wenn er
+- 1. in die gemäß § 4 Abs. 1 gebotenen vorvertraglichen Informationen falsche Angaben aufnimmt oder die Informationspflichten gemäß § 4 Abs. 1 nicht oder nicht vollständig erfüllt,
+- 2. gegen eine der in § 5 Abs. 1, § 6 Abs. 2 und § 7 Abs. 1 und 2 getroffenen Anordnungen über die Art der Informationsverteilung verstößt,
+- 3. dem Verbraucher entgegen § 5 Abs. 2 oder § 7 Abs. 3 keine Vertragsausfertigung oder bestätigung zur Verfügung stellt;
+- 4. seine besonderen vorvertraglichen Informationspflichten bei elektronisch geschlossenen Verträgen gemäß § 8 Abs. 1 und 3 nicht oder nicht vollständig erfüllt;
+- 5. ein Ferngespräch beginnt, ohne zu Beginn des Gesprächs den Namen (die Firma) des Unternehmers, gegebenenfalls den Namen der Person, in deren Auftrag er handelt, sowie den geschäftlichen Zweck des Gesprächs gemäß § 9 Abs. 1 offenzulegen;
+- 6. es unterlässt, dem Verbraucher gemäß § 13 Abs. 2 eine Bestätigung über den Eingang der Rücktrittserklärung auf einem dauerhaften Datenträger zu übermitteln;
+- 7. gegen seine Erstattungspflicht nach § 14 Abs. 1 verstößt.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40162346","since":"2014-06-13"} -->
+
+**5. Abschnitt**
+**Schlussbestimmungen**
+**Inkrafttreten**
+§ 20. (1) § 8 Abs. 4 tritt mit 1. Juli 2015 in Kraft und ist auf Fern- und Auswärtsgeschäfte anzuwenden, die ab diesem Zeitpunkt geschlossen werden.
+(2) Im Übrigen tritt dieses Bundesgesetz mit 13. Juni 2014 in Kraft und ist auf Fern- und Auswärtsgeschäfte anzuwenden, die ab diesem Zeitpunkt geschlossen werden.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40162347","since":"2014-06-13"} -->
+
+**Vollziehung**
+§ 21. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40162348","since":"2014-06-13"} -->
+
+**Umsetzungshinweis**
+§ 22. Mit diesem Bundesgesetz wird die Richtlinie 2011/83/EU über die Rechte der Verbraucher, zur Abänderung der Richtlinie 93/13/EWG und der Richtlinie 1999/44/EG sowie zur Aufhebung der Richtlinie 85/577/EWG und der Richtlinie 97/7/EG, ABl. Nr. L 304 vom 22.11.2011 S. 64, umgesetzt.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40162349","since":"2014-06-13"} -->
+
+ANHANG I
+**Informationen zur Ausübung des Widerrufsrechts**
+**A. Muster-Widerrufsbelehrung**
+Widerrufsrecht
+Sie haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen.
+Die Widerrufsfrist beträgt vierzehn Tage ab dem Tag [1].
+Um Ihr Widerrufsrecht auszuüben, müssen Sie uns ( [2] ) mittels einer eindeutigen Erklärung (z. B. ein mit der Post versandter Brief, Telefax oder E-Mail) über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren. Sie können dafür das beigefügte Muster-Widerrufsformular verwenden, das jedoch nicht vorgeschrieben ist. [3]
+Zur Wahrung der Widerrufsfrist reicht es aus, dass Sie die Mitteilung über die Ausübung des Widerrufsrechts vor Ablauf der Widerrufsfrist absenden.
+Folgen des Widerrufs
+Wenn Sie diesen Vertrag widerrufen, haben wir Ihnen alle Zahlungen, die wir von Ihnen erhalten haben, einschließlich der Lieferkosten (mit Ausnahme der zusätzlichen Kosten, die sich daraus ergeben, dass Sie eine andere Art der Lieferung als die von uns angebotene, günstigste Standardlieferung gewählt haben), unverzüglich und spätestens binnen vierzehn Tagen ab dem Tag zurückzuzahlen, an dem die Mitteilung über Ihren Widerruf dieses Vertrags bei uns eingegangen ist. Für diese Rückzahlung verwenden wir dasselbe Zahlungsmittel, das Sie bei der ursprünglichen Transaktion eingesetzt haben, es sei denn, mit Ihnen wurde ausdrücklich etwas anderes vereinbart; in keinem Fall werden Ihnen wegen dieser Rückzahlung Entgelte berechnet. [4]
+[5]
+[6]
+Gestaltungshinweise:
+- [1.] Fügen Sie einen der folgenden in Anführungszeichen gesetzten Textbausteine ein:
+  - a) im Falle eines Dienstleistungsvertrags oder eines Vertrags über die Lieferung von Wasser, Gas oder Strom, wenn sie nicht in einem begrenzten Volumen oder in einer bestimmten Menge zum Verkauf angeboten werden, von Fernwärme oder von digitalen Inhalten, die nicht auf einem körperlichen Datenträger geliefert werden: „des Vertragsabschlusses.“;
+  - b) im Falle eines Kaufvertrags: „, an dem Sie oder ein von Ihnen benannter Dritter, der nicht der Beförderer ist, die Waren in Besitz genommen haben bzw. hat.“;
+  - c) im Falle eines Vertrags über mehrere Waren, die der Verbraucher im Rahmen einer einheitlichen Bestellung bestellt hat und die getrennt geliefert werden: „, an dem Sie oder ein von Ihnen benannter Dritter, der nicht der Beförderer ist, die letzte Ware in Besitz genommen haben bzw. hat.“;
+  - d) im Falle eines Vertrags über die Lieferung einer Ware in mehreren Teilsendungen oder Stücken: „, an dem Sie oder ein von Ihnen benannter Dritter, der nicht der Beförderer ist, die letzte Teilsendung oder das letzte Stück in Besitz genommen haben bzw. hat.“;
+  - e) im Falle eines Vertrags zur regelmäßigen Lieferung von Waren über einen festgelegten Zeitraum hinweg: „, an dem Sie oder ein von Ihnen benannter Dritter, der nicht der Beförderer ist, die erste Ware in Besitz genommen haben bzw. hat.“
+- [2.] Fügen Sie Ihren Namen, Ihre Anschrift und, soweit verfügbar, Ihre Telefonnummer, Faxnummer und E-Mail-Adresse ein.
+- [3.] Wenn Sie dem Verbraucher die Wahl einräumen, die Information über seinen Widerruf des Vertrags auf Ihrer Webseite elektronisch auszufüllen und zu übermitteln, fügen Sie Folgendes ein: „Sie können das Muster-Widerrufsformular oder eine andere eindeutige Erklärung auch auf unserer Webseite [Internet-Adresse einfügen] elektronisch ausfüllen und übermitteln. Machen Sie von dieser Möglichkeit Gebrauch, so werden wir Ihnen unverzüglich (z. B. per E-Mail) eine Bestätigung über den Eingang eines solchen Widerrufs übermitteln.“
+- [4.] Im Falle von Kaufverträgen, in denen Sie nicht angeboten haben, im Fall des Widerrufs die Waren selbst abzuholen, fügen Sie Folgendes ein: „Wir können die Rückzahlung verweigern, bis wir die Waren wieder zurückerhalten haben oder bis Sie den Nachweis erbracht haben, dass Sie die Waren zurückgesandt haben, je nachdem, welches der frühere Zeitpunkt ist.“
+- [5.] Wenn der Verbraucher Waren im Zusammenhang mit dem Vertrag erhalten hat:
+- a) Fügen Sie ein:
+  - – „Wir holen die Waren ab.“ oder
+  - – „Sie haben die Waren unverzüglich und in jedem Fall spätestens binnen vierzehn Tagen ab dem Tag, an dem Sie uns über den Widerruf dieses Vertrags unterrichten, an … uns oder an [hier sind gegebenenfalls der Name und die Anschrift der von Ihnen zur Entgegennahme der Waren ermächtigten Person einzufügen] zurückzusenden oder zu übergeben. Die Frist ist gewahrt, wenn Sie die Waren vor Ablauf der Frist von vierzehn Tagen absenden.“
+- b) Fügen Sie ein:
+  - – „Wir tragen die Kosten der Rücksendung der Waren.“;
+  - – „Sie tragen die unmittelbaren Kosten der Rücksendung der Waren.“;
+  - – Wenn Sie bei einem Fernabsatzvertrag nicht anbieten, die Kosten der Rücksendung der Waren zu tragen, und die Waren aufgrund ihrer Beschaffenheit nicht normal mit der Post zurückgesandt werden können: „Sie tragen die unmittelbaren Kosten der Rücksendung der Waren in Höhe von … EUR [Betrag einfügen].“, oder wenn die Kosten vernünftigerweise nicht im Voraus berechnet werden können: „Sie tragen die unmittelbaren Kosten der Rücksendung der Waren. Die Kosten werden auf höchstens etwa … EUR [Betrag einfügen] geschätzt.“ oder
+  - – wenn die Waren bei einem außerhalb von Geschäftsräumen geschlossenen Vertrag aufgrund ihrer Beschaffenheit nicht normal mit der Post zurückgesandt werden können und zum Zeitpunkt des Vertragsschlusses zur Wohnung des Verbrauchers geliefert worden sind: „Wir holen die Waren auf unsere Kosten ab.“ und
+- c) Fügen Sie ein: „Sie müssen für einen etwaigen Wertverlust der Waren nur aufkommen, wenn dieser Wertverlust auf einen zur Prüfung der Beschaffenheit, Eigenschaften und Funktionsweise der Waren nicht notwendigen Umgang mit ihnen zurückzuführen ist.“
+- [6.] Im Falle eines Vertrags zur Erbringung von Dienstleistungen oder der Lieferung von Wasser, Gas oder Strom, wenn sie nicht in einem begrenzten Volumen oder in einer bestimmten Menge zum Verkauf angeboten werden, oder von Fernwärme fügen Sie Folgendes ein: „Haben Sie verlangt, dass die Dienstleistungen oder Lieferung von Wasser/Gas/Strom/Fernwärme [Unzutreffendes streichen] während der Widerrufsfrist beginnen soll, so haben Sie uns einen angemessenen Betrag zu zahlen, der dem Anteil der bis zu dem Zeitpunkt, zu dem Sie uns von der Ausübung des Widerrufsrechts hinsichtlich dieses Vertrags unterrichten, bereits erbrachten Dienstleistungen im Vergleich zum Gesamtumfang der im Vertrag vorgesehenen Dienstleistungen entspricht.“
+**B. Muster-Widerrufsformular**
+(Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück)
+- – An [hier ist der Name, die Anschrift und gegebenenfalls die Faxnummer und E-Mail-Adresse des Unternehmers durch den Unternehmer einzufügen]:
+- – Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über den Kauf der folgenden Waren (*)/die Erbringung der folgenden Dienstleistung (*)
+- – Bestellt am (*)/erhalten am (*)
+- – Name des/der Verbraucher(s)
+- – Anschrift des/der Verbraucher(s)
+- – Unterschrift des/der Verbraucher(s) (nur bei Mitteilung auf Papier)
+- – Datum
+(*) Unzutreffendes streichen.
