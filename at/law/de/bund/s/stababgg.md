@@ -44,12 +44,13 @@ language_status: "official"
 - 2. die einen Betrag von 20 Milliarden Euro überschreiten, 0,11%.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40124211","since":"2011-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40162351","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Abgabenschuldner und Abgabenschuld**
 § 6. (1) Abgabenschuldner ist das Kreditinstitut im Sinne des § 1.
 (2) Die Abgabenschuld entsteht mit 1. Jänner des Kalenderjahres, für das die Stabilitätsabgabe zu entrichten ist. Abweichend davon entsteht die Abgabenschuld bei unterjähriger Neugründung eines Kreditinstitutes mit der Eintragung des Kreditinstitutes im Firmenbuch.
 (3) Bei unterjähriger Begründung oder Beendigung der Abgabepflicht ist die Stabilitätsabgabe anteilig nach der Zahl der vollen Kalendermonate zu entrichten, in denen die Steuerpflicht im Kalenderjahr bestanden hat.
+(4) Die Abgabenschuld für Kreditinstitute im Sinne des § 2 Abs. 2 Z 4 endet mit jenem Monat, in dem die Europäische Kommission den Beschluss gefasst hat, dass die staatliche Beihilfe für die geordnete Abwicklung eines Kreditinstituts mit dem Binnenmarkt gemäß Art. 107 Abs. 3 Buchst. b AEUV vereinbar ist.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40124212","since":"2011-01-01"} -->
@@ -87,12 +88,13 @@ Auf den Sonderbeitrag zur Stabilitätsabgabe sind die §§ 6, 7 und 8 sinngemä�
 § 8. Die Erhebung der Stabilitätsabgabe obliegt dem für die Erhebung der Körperschaftsteuer des Kreditinstitutes oder der Zweigstelle zuständigen Finanzamt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40161365","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"§ 9","id":"NOR40162352","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Inkrafttreten**
 § 9. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2011 in Kraft.
 (2) § 2 Abs. 2 erster Satz und Z 3 und § 4 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft. § 2 Abs. 2 Z 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 tritt mit 1. Jänner 2015 in Kraft. § 2 Abs. 2 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 tritt mit Ablauf des 31. Dezember 2014 außer Kraft.
 (3) § 3, § 7a und § 7b in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014 treten mit 1. April 2014 in Kraft. § 4 und § 5 treten mit Ablauf des 31. März 2014 außer Kraft.
+(4) § 6 Abs. 4 tritt mit der Veranlagung 2013 in Kraft.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40137517","since":"2012-04-01","amended_by":"BGBl. I Nr. 22/2012"} -->
