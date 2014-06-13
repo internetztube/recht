@@ -64,16 +64,16 @@ language_status: "official"
 (5) Das Stammkapital des Umweltbundesamtes beträgt Nominale eine Million Schilling. Es ist durch den Vermögensübergang gemäß § 8 aufgebracht und steht zur freien Verfügung der Geschäftsführung. Auf den Vermögensübergang sind die aktienrechtlichen Vorschriften über die Gründung mit Sacheinlagen sinngemäß anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12142075","since":"1999-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40162501","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Gesellschaftszweck und Aufgaben**
 § 6. (1) Das Umweltbundesamt ist die Umweltschutzfachstelle des Bundes. Als solche hat das Umweltbundesamt
-- a) unter Beachtung der Zuständigkeitsvorschriften, insbesondere des Bundesministeriengesetzes, die Umweltpolitik und Vollziehung des Bundes nach Maßgabe dieses Bundesgesetzes durch fachliche Arbeiten zu unterstützen,
+- a) die Umweltpolitik sowie die Vollziehung des Bundes, insbesondere im Bereich Umwelt, nach Maßgabe dieses Bundesgesetzes durch fachliche Arbeiten und durch sonstige IT- und Laborleistungen zu unterstützen; bei Aufträgen von ausgegliederten Einheiten des Bundes ist von diesen die Zustimmung des zuständigen Eigentümervertreters einzuholen,
 - b) die auf Grund anderer Bundesgesetze dem Umweltbundesamt übertragenen Aufgaben durchzuführen,
 - c) das ausschließliche Recht, für den Bundesminister für Umwelt, Jugend und Familie Funktion und Aufgaben der Umweltkontrolle gemäß dem ersten Abschnitt dieses Bundesgesetzes wahrzunehmen,
 - d) soweit es im Allgemeininteresse gelegen ist und es die Erfüllung der Aufgaben gemäß lit. a bis c zuläßt, gegenüber Dritten gegen ein zumindest kostendeckendes Entgelt einschlägige Leistungen zu erbringen.
 (2) Insbesondere hat das Umweltbundesamt gemäß Abs. 1 folgende Aufgaben:
-- 1. Erarbeitung fachlicher Grundlagen für die Wahrnehmung der Staatszielbestimmung „Umweltschutz” gemäß Bundesverfassungsgesetz über den umfassenden Umweltschutz, BGBl. Nr. 491/1984;
+- 1. Erarbeitung fachlicher Grundlagen für die Wahrnehmung der Staatszielbestimmung „Umweltschutz“ gemäß Bundesverfassungsgesetz über den umfassenden Umweltschutz, BGBl. Nr. 491/1984;
 - 2. fachliche Stellungnahmen zu umweltbezogenen Richtlinien- oder Verordnungsvorschlägen, Beschlüssen, Empfehlungen oder Mitteilungen der Organe der Europäischen Union (EU), unbeschadet gleicher Rechte anderer Stellen;
 - 3. fachliche Stellungnahmen zu Fragen der Umsetzung, Anwendung und Durchsetzung umweltbezogener Richtlinien oder Verordnungen der EU;
 - 4. fachliche Stellungnahmen zu innerstaatlichen umweltbezogenen Gesetz- oder Verordnungsentwürfen, sowie zu umweltrelevanten Programmen und Planungen der öffentlichen Hand;
@@ -101,7 +101,7 @@ language_status: "official"
 - 26. Mitwirkung an den Aufgaben der Anmeldebehörde im Sinne der §§ 5 bis 15 Chemikaliengesetz 1996 (ChemG 1996), BGBl. I Nr. 53/1997;
 - 27. Mitwirkung an der Vollziehung von § 16 ChemG 1996 gemäß Art. 13 der Verordnung (EWG) Nr. 793/93 und Führung des zentralen Registers gemäß §§ 54 und 55 ChemG 1996 sowie sonstiger Register von Stoffen und Zubereitungen;
 - 28. Beratung des Bundesministers für Umwelt, Jugend und Familie in Fragen der Risikobewertung, des Sicherheitsdatenblattes sowie die Einstufung und Kennzeichnung von Stoffen, Mitwirkung an Inspektionen von Prüfstellen gemäß dem GLP-Inspektionsprogramm;
-- 29. fachliche Stellungnahme zu Anträgen auf Genehmigung der Freisetzung gemäß § 37 Abs. 6 Gentechnikgesetz (GTG), BGBl. Nr. 510/1997, und zu Anträgen auf Freisetzung bzw. Inverkehrbringen von GVO gemäß Richtlinie 90/220/EWG sowie Mitwirkung in Angelegenheiten des § 87 Abs. 3 GTG, Mitarbeit im Komitee „Zuständige Behörde”, gemäß
+- 29. fachliche Stellungnahme zu Anträgen auf Genehmigung der Freisetzung gemäß § 37 Abs. 6 Gentechnikgesetz (GTG), BGBl. Nr. 510/1997, und zu Anträgen auf Freisetzung bzw. Inverkehrbringen von GVO gemäß Richtlinie 90/220/EWG sowie Mitwirkung in Angelegenheiten des § 87 Abs. 3 GTG, Mitarbeit im Komitee „Zuständige Behörde“, gemäß
 Richtlinie 90/220/EWG, Mitwirkung an fachlichen Angelegenheiten betreffend Arbeiten mit GVO im geschlossenen System;
 - 30. Mitwirkung an Kontrollen im Rahmen der Vollzugskompetenzen des Bundesministers für Umwelt, Jugend und Familie im Bereich des Chemikalienwesens und der Gentechnik;
 - 31. Mitwirkung bei der Kontrolle und Überwachung der Einhaltung von Verpflichtungen im Bereich der Abfallwirtschaft und Altlastensanierung im Sinne des § 6 Abs. 1 lit. a;
@@ -256,7 +256,7 @@ zu nominieren sind.
 betraut.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40138087","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 21","id":"NOR40162502","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Inkrafttreten**
 § 21. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1999 in Kraft.
@@ -264,3 +264,4 @@ betraut.
 (3) § 11 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/1999 tritt mit 1. Juli 1999 in Kraft.
 (4) § 11 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2001 tritt mit 1. Jänner 2002 in Kraft.
 (5) § 11 Abs. 2 erster Satz in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Jänner 2013 in Kraft.
+(6) § 6 Abs. 1 lit. a in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
