@@ -995,6 +995,14 @@ fällt die Zuziehung in die Zeit von 20 Uhr bis 6 Uhr oder auf einen Samstag, So
 **(Anm.: aus BGBl. I Nr. 159/2013, zu den §§ 40 und 52, BGBl. Nr. 136/1975)**
 § 12. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
 
+## Art. 13 § 2
+<!-- {"label":"Art. 13 § 2","id":"NOR40162457","since":"2014-06-13"} -->
+
+**Artikel 13**
+**(Anm.: aus BGBl. I Nr. 40/2014, zu den §§ 54 und 58, BGBl. Nr. 136/1975)**
+**Inkrafttreten, Übergangsbestimmungen**
+§ 2. Art. 8 Z 1 bis 3 (§ 54 GebAG) ist auf Tätigkeiten anzuwenden, die nach dem 30. Juni 2014 vorgenommen werden.
+
 ## Art. 14
 <!-- {"label":"Art. 14","id":"NOR40105118","since":"2009-04-01"} -->
 
