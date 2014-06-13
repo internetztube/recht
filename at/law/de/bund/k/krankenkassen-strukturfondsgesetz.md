@@ -78,8 +78,9 @@ Anm. 1: „Gebietskrankenkasse“ ab 1.1.2020 ersetzt durch „Österreichische 
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist, soweit im Folgenden nichts anderes bestimmt ist, der Bundesminister für Gesundheit betraut. Mit der Vollziehung der §§ 3 Abs. 2 und 4 Abs. 2, 5 und 6 Abs. 2 ist der Bundesminister für Gesundheit im Einvernehmen mit dem Bundesminister für Finanzen betraut. Mit der Vollziehung der §§ 7 Abs. 1 und 8 ist der Bundesminister für Finanzen betraut.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40137921","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 10","id":"NOR40162510","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Inkrafttreten**
 § 10. (1) Dieses Bundesgesetz tritt mit 15. Juni 2009 in Kraft.
 (2) § 7 Abs. 1 letzter Satz in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Mai 2012 in Kraft.
+(3) § 7 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, tritt mit 1. Jänner 2015 in Kraft.
