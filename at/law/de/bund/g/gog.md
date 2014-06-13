@@ -996,7 +996,7 @@ Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtige
 (3) Maßnahmen nach Abs. 1 und 2 sind innerhalb von sechs Monaten ab dem Inkrafttreten dieser Bestimmung zulässig.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40160181","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 98","id":"NOR40162392","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 §. 98.
 (1) Die Bestimmungen des gegenwärtigen Gesetzes treten, soweit in demselben nichts anderes angeordnet ist, mit dem Beginne der Wirksamkeit der Civilprocessordnung in Kraft.
@@ -1028,6 +1028,7 @@ Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtige
 - 3. § 47b samt Überschrift mit 1. September 2013 mit der Maßgabe, dass für Bedienstete, die zum Zeitpunkt des Inkrafttretens bereits mit einem bewerteten Arbeitsplatz in einem Justiz-Servicecenter betraut sind, keine Verpflichtung zur Ablegung der Zusatzausbildung besteht, doch bei Bedarf eine Teilnahme und Absolvierung auch von Teilen davon im Rahmen der Fortbildung ermöglicht werden soll;
 - 4. § 89c Abs. 5 mit 1. Jänner 2014, wobei § 89c Abs. 5 Z 5 bis 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2012 nicht in Kraft tritt.
 (18) Die Überschrift des Zweiten Abschnitts in der Fassung des Bundesgesetzes BGBl. I Nr. 210/2013 tritt mit 1. Jänner 2014 in Kraft. § 97a in der Fassung des Bundesgesetzes BGBl. I Nr. 210/2013 tritt mit 1. Jänner 2014 in Kraft. Administrative Vorbereitungsmaßnahmen können bereits vor dem Inkrafttreten dieses Bundesgesetzes getroffen werden.
+(19) § 23, die Überschrift von § 78d sowie § 78d Abs. 4 und 5 in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, treten mit 1. Juli 2014 in Kraft. Administrative Vorbereitungsmaßnahmen können bereits mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes getroffen werden.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12016083","since":"1997-05-01","amended_by":"BGBl. Nr. 760/1996"} -->
