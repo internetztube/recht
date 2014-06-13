@@ -1358,7 +1358,7 @@ Das Verfahren sowie die Bestimmung der Verjährungsfristen im Zusammenhang mit E
 (3) Zur Erfüllung der Aufgaben nach den Abs. 1 und 2 sind die Sicherheitsbehörden ermächtigt, personenbezogene Daten aus offenen Quellen zu ermitteln. Solche Daten sind nach fünf Jahren zu löschen, es sei denn, daß bereits früher erkennbar ist, daß ermittelte Daten zu weiterer Aufgabenerfüllung nicht benötigt werden.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40154467","since":"2013-09-24","amended_by":"BGBl. I Nr. 195/2013"} -->
+<!-- {"label":"§ 94","id":"NOR40162545","since":"2014-06-13","amended_by":"BGBl. I Nr. 43/2014"} -->
 
 **9. Teil**
 **Schlußbestimmungen**
@@ -1399,6 +1399,7 @@ Das Verfahren sowie die Bestimmung der Verjährungsfristen im Zusammenhang mit E
 (34) § 76 Abs. 6 in der Fassung des BGBl. I Nr. 195/2013 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (35) Die §§ 35 Abs. 1 Z 8, 38a samt Überschrift, 45 Abs. 2, 56 Abs. 1 Z 7 und 8, 58c Abs. 2, 84 Abs. 1 Z 2 und § 92 Z 2 und der Eintrag in das Inhaltsverzeichnis zu § 38a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2013 treten mit 1. September 2013 in Kraft.
 (36) § 14a samt Überschrift, § 38a, § 49c Abs. 4, § 53a Abs. 6, § 58b Abs. 2, § 58c Abs. 2, § 58d Abs. 2, § 60 Abs. 2, § 77 Abs. 2, § 85, die Überschrift zu § 86, § 88 Abs. 1 bis 4, § 89 Abs. 1, 2 und 4, § 90, § 91 Abs. 1, 1a und 2 samt Überschrift, § 91d Abs. 3 sowie die Einträge im Inhaltsverzeichnis zu § 14a, § 86 und § 91 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig tritt § 89 Abs. 5 außer Kraft.
+(37) Die §§ 5 Abs. 2, 9 Abs. 1, 16 Abs. 2, 22 Abs. 1, 49a Abs. 1 und Abs. 2 samt Überschrift, 49b, 49c Abs. 1, 55a Abs. 2 Z 3 und Z 3a, 55b Abs. 5, 56 Abs. 1 Z 3a, 57 Abs. 1 Z 11a, 64 Abs. 6, 65 Abs. 1 und Abs. 5, 67 Abs. 1, 73 Abs. 1 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2014 treten mit 1. Juli 2014 in Kraft.
 
 ## § 94a
 <!-- {"label":"§ 94a","id":"NOR40060709","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
