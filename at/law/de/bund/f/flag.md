@@ -196,9 +196,9 @@ gemäß BGBl. II Nr. 314/2024 für 2025: 24,4 €)
 (5) Minderjährige, die das 16. Lebensjahr vollendet haben, bedürfen zur Geltendmachung des Anspruches auf die Familienbeihilfe und zur Empfangnahme der Familienbeihilfe nicht der Einwilligung des gesetzlichen Vertreters.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40093954","since":"2008-06-01","amended_by":"BGBl. I Nr. 103/2007"} -->
+<!-- {"label":"§ 11","id":"NOR40162503","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
 
-§ 11. (1) Die Familienbeihilfe wird, abgesehen von den Fällen des § 4, für jeweils zwei Monate innerhalb des ersten Monats durch das Wohnsitzfinanzamt automationsunterstützt ausgezahlt.
+§ 11. (1) Die Familienbeihilfe wird, abgesehen von den Fällen des § 4, monatlich durch das Wohnsitzfinanzamt automationsunterstützt ausgezahlt.
 (2) Die Auszahlung erfolgt durch Überweisung auf ein Girokonto bei einer inländischen oder ausländischen Kreditunternehmung. Bei berücksichtigungswürdigen Umständen erfolgt die Auszahlung mit Baranweisung.
 (3) Die Gebühren für die Auszahlung der Familienbeihilfe im Inland sind aus allgemeinen Haushaltsmitteln zu tragen.
 
@@ -313,9 +313,9 @@ Die Entfernung ist nach der Wegstrecke des zwischen der Wohnung im Hauptwohnort 
 (4) Die mögliche Inanspruchnahme einer Beförderung im Linienverkehr zum Pauschalpreis schließt den Anspruch auf eine Schulfahrtbeihilfe nach § 30c auf dieser Strecke aus. Für einen allfälligen Restschulweg über 2 km pro Richtung wird die nach Abs. 3 ermittelte Schulfahrtbeihilfe um die zustehende monatliche Pauschalabgeltung nach § 30c Abs. 1 bis 3 aufgestockt. Für Familienheimfahrten auf Reststrecken über 2 km pro Richtung wird die nach Abs. 3 ermittelte Schulfahrtbeihilfe bis zu einer Weglänge von 10 km um monatlich 5 Euro aufgestockt. Übersteigt die Reststrecke 10 km, wird der Auszahlungsbetrag nach Abs. 3 um die zustehende monatliche Pauschalabgeltung nach § 30c Abs. 4 aufgestockt.
 
 ## § 30e
-<!-- {"label":"§ 30e","id":"NOR12111651","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 30e","id":"NOR40162504","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
 
-§ 30e. (1) Die Schulfahrtbeihilfe ist nur auf Antrag zu gewähren. Der Antrag ist bei dem nach Abs. 2 zuständigen Finanzamt bis 30. Juni des Kalenderjahres einzubringen, das dem Kalenderjahr folgt, in dem das Schuljahr endet, für welches die Schulfahrtbeihilfe begehrt wird. Auf gesonderten Antrag kann die Schulfahrtbeihilfe nach § 30c Abs. 3 erster Satz für jeweils zwei Monate innerhalb des ersten Monats, frühestens beginnend mit Beginn des Schuljahres, für das die Schulfahrtbeihilfe begehrt wird, ausgezahlt werden. § 10 Abs. 5 ist sinngemäß anzuwenden.
+§ 30e. (1) Die Schulfahrtbeihilfe ist nur auf Antrag zu gewähren. Der Antrag ist bei dem nach Abs. 2 zuständigen Finanzamt bis 30. Juni des Kalenderjahres einzubringen, das dem Kalenderjahr folgt, in dem das Schuljahr endet, für welches die Schulfahrtbeihilfe begehrt wird. Auf gesonderten Antrag kann die Schulfahrtbeihilfe nach § 30c Abs. 3 erster Satz monatlich, frühestens beginnend mit Beginn des Schuljahres, für das die Schulfahrtbeihilfe begehrt wird, ausgezahlt werden. § 10 Abs. 5 ist sinngemäß anzuwenden.
 (2) Zur Entscheidung über einen Antrag auf Gewährung der Schulfahrtbeihilfe ist das Finanzamt zuständig, das für die Gewährung der Familienbeihilfe zuständig ist (§ 13). Insoweit einem Antrag nicht vollinhaltlich stattzugeben ist, ist ein Bescheid zu erlassen.
 (3) Die Schulfahrtbeihilfe ist nur zu gewähren, wenn der Antragsteller eine Bestätigung der Schule vorlegt, aus der die Staatsbürgerschaft des Schülers, der Schulbesuch und der Wohnort des Schülers, von dem aus die Schule besucht wird, hervorgehen.
 (4) Die Schulfahrtbeihilfe wird für ein Schuljahr nur einmal, nach Ablauf des Unterrichtsjahres gewährt.
@@ -707,10 +707,11 @@ gewährleisten, auf Ansuchen fördern.
 (2) Die erstmalig anfallenden notwendigen Kosten der Hard- und Software für die Einbindung der Schüler- und Lehrlingsfreifahrten in die Verkehrsverbünde sind je zur Hälfte aus Mitteln des Ausgleichsfonds für Familienbeihilfen und aus Mitteln des Bundesministeriums für Verkehr, Innovation und Technologie zu ersetzen. Der Ersatz hat gegen Rechnungslegung innerhalb eines halben Jahres im Nachhinein zu erfolgen.
 
 ## § 39g
-<!-- {"label":"§ 39g","id":"NOR40148903","since":"2013-04-18","amended_by":"BGBl. I Nr. 60/2013"} -->
+<!-- {"label":"§ 39g","id":"NOR40162506","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
 
-§ 39g. (1) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist dem Bund (Bundesminister für Finanzen) in den Jahren 2009 und 2010 jeweils bis zum 1. Juli ein Pauschalbetrag von 20 Millionen € sowie ab dem Jahr 2011 jeweils bis zum 1. Juli ein Pauschalbetrag von 10 Millionen € jährlich zu zahlen, der für den Verwaltungsaufwand bei Vollziehung dieses Bundesgesetzes durch die Finanzverwal¬tung zu verwenden ist.
+§ 39g. (1) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist dem Bund (Bundesminister für Finanzen) in den Jahren 2009 und 2010 jeweils bis zum 1. Juli ein Pauschalbetrag von 20 Millionen € sowie ab dem Jahr 2011 jeweils bis zum 1. Juli ein Pauschalbetrag von 10 Millionen € jährlich zu zahlen, der für den Verwaltungsaufwand bei Vollziehung dieses Bundesgesetzes durch die Finanzverwaltung zu verwenden ist.
 (2) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist dem Bund (Bundesministerium für Finanzen) bis zum 1. September 2013 einmalig ein Pauschalbetrag von 300 000 € für die technische Umsetzung der Direktauszahlung nach § 14 zu zahlen.
+(3) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist dem Bund (Bundesministerium für Finanzen) bis zum 1. Dezember 2014 ein Pauschalbetrag von 250 000 € und ab dem Jahr 2015 jeweils bis zum 1. Juli ein Pauschalbetrag von einer Million € für die zusätzlichen Kosten, die durch die monatliche Auszahlung der Familienbeihilfe gemäß § 11 Abs. 1 entstehen, zu zahlen.
 
 ## § 39i
 <!-- {"label":"§ 39i","id":"NOR40073547","since":"2006-01-01","amended_by":"BGBl. I Nr. 3/2006"} -->
@@ -732,10 +733,10 @@ gewährleisten, auf Ansuchen fördern.
 (9) Der Aufwand für das ab 1. Jänner 2002 vom Bund finanzierte Karenzurlaubsgeld nach dem Karenzurlaubsgeldgesetz, BGBl. Nr. 395/1974 in der Fassung BGBl. I Nr. 103/2001, sowie für gleichartige Leistungen nach den entsprechenden Bundes- und Landesgesetzen für Kinder, die vor dem 1. Jänner 2002 geboren wurden, ist aus Mitteln des Ausgleichsfonds für Familienbeihilfen im Nachhinein zu refundieren. Höchstens hat eine Refundierung im Umfang der Leistungen und Voraussetzungen nach dem Karenzgeldgesetz BGBl. I Nr. 47/1997 in der Fassung BGBl. I Nr. 103/2001, zu erfolgen. In begründeten Ausnahmefällen können darauf auch Vorschüsse geleistet werden. Das Bundesministerium für soziale Sicherheit und Generationen bedient sich bei der Abwicklung dieser Leistungen der Niederösterreichischen Gebietskrankenkasse. Die nach diesem Absatz ausgezahlten Beträge sind bis zum 30. April des Folgejahres bei sonstigem Anspruchsverlust unter Angabe von Datenmaterial der Niederösterreichischen Gebietskrankenkasse in Rechnung zu stellen. Erforderliche Daten im Sinne dieses Absatzes sind Name, Sozialversicherungsnummer und Anspruchszeitraum der Leistungsbezieher sowie Höhe der Auszahlungsbeträge und Anzahl der Fälle.
 
 ## § 39k
-<!-- {"label":"§ 39k","id":"NOR40022128","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 39k","id":"NOR40162507","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 § 39k. (1) Der Aufwand für die Mutter-Kind-Pass-Untersuchungen sowie die Auflage des Mutter-Kind-Passes ist nach Maßgabe des Kinderbetreuungsgeldgesetzes, BGBl. I Nr. 103/2001, aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
-(2) Der Aufwand für Informationsmaßnahmen betreffend das Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz, BGBl. I Nr. 103/2001, sowie Informationsmaßnahmen zur Sicherung der Inanspruchnahme von Mutter-Kind-Pass-Untersuchungen ist aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
+(2) Der Aufwand für Informationsmaßnahmen betreffend Leistungen nach diesem Bundesgesetz und betreffend das Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz, BGBl. I Nr. 103/2001, sowie Informationsmaßnahmen zur Sicherung der Inanspruchnahme von Mutter-Kind-Pass-Untersuchungen ist aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
 
 ## § 39l
 <!-- {"label":"§ 39l","id":"NOR40093951","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
@@ -1110,7 +1111,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40162118","since":"2014-05-27","amended_by":"BGBl. I Nr. 35/2014"} -->
+<!-- {"label":"§ 55","id":"NOR40162508","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 § 55. (1) Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
 (2) §§ 39i und 39m Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2006 treten mit 1. Jänner 2006 in Kraft.
@@ -1168,6 +1169,10 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
   - d) § 8 Abs. 2 Z 1, 3 Z 1 und 4 Z 1 tritt mit 1. Juli 2014 in Kraft und mit 31. Dezember 2015 außer Kraft,
   - e) § 8 Abs. 2 Z 2, 3 Z 2 und 4 Z 2 tritt mit 1. Jänner 2016 in Kraft und mit 31. Dezember 2017 außer Kraft,
   - f) § 8 Abs. 2 Z 3, 3 Z 3 und 4 Z 3 tritt mit 1. Jänner 2018 in Kraft.
+(28) Für das Inkrafttreten der durch das Budgetbegleitgesetz 2014, BGBl. I Nr. 40/2014, neu gefassten, geänderten oder eingefügten Bestimmungen sowie für das Außerkrafttreten der durch das genannte Bundesgesetz entfallenden Bestimmung gilt Folgendes:
+- a) § 11 Abs. 1 und § 30e Abs. 1 dritter Satz sind mit der Maßgabe anzuwenden, dass die monatliche Auszahlung der Familienbeihilfe und der Schulfahrtbeihilfe erstmalig im September 2014 erfolgt.
+- b) § 39 Abs. 2 lit. e tritt mit 31. Dezember 2013 außer Kraft.
+- c) § 39g Abs. 3 und § 39k Abs. 2 treten mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161582","since":"1994-07-13"} -->
