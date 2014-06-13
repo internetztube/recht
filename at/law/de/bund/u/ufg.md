@@ -13,14 +13,14 @@ language_status: "official"
 # Umweltförderungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40151542","since":"2013-06-19","amended_by":"BGBl. I Nr. 98/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40162515","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **1. Abschnitt**
 **ZIELE**
 § 1. Ziele dieses Bundesgesetzes sind:
 - 1. Schutz der Umwelt durch geordnete Abwasserentsorgung einschließlich betrieblicher Abwässer und Gewährleistung einer ausreichenden Wasserversorgung sowie durch Verbesserung des ökologischen Zustandes der Gewässer (Wasserwirtschaft);
 - 2. Schutz der Umwelt durch Vermeidung oder Verringerung der Belastungen in Form von Luftverunreinigungen, klimarelevanten Schadstoffen (insbesondere Kohlendioxid aus fossilen Brennstoffen und andere zur Umsetzung gemeinschafts- und staatsvertragsrechtlicher Reduktionsziele relevante Gase), Lärm (ausgenommen Verkehrslärm) und Abfällen (Umweltförderung im Inland);
-- 3. Schutz der Umwelt durch materielle und immaterielle Leistungen bei Maßnahmen im Ausland, die der Umsetzung nationaler, gemeinschaftsrechtlicher oder internationaler Umwelt- und Klimaschutzziele gemäß § 35 ff dienen.
+- 3. Schutz der Umwelt durch materielle und immaterielle Leistungen bei Maßnahmen im Ausland, die der Umsetzung nationaler, gemeinschaftsrechtlicher oder internationaler Umwelt- und Klimaschutzziele gemäß den §§ 35 ff und dem 5a. Abschnitt dienen;
 - 4. Schutz der Umwelt durch Sicherung und Sanierung von Altlasten (Altlastensanierung).
 
 ## § 2
@@ -53,7 +53,7 @@ language_status: "official"
 - 2. Ansprüche auf Emissionsreduktionseinheiten gemäß § 35ff angekauft werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40153541","since":"2013-08-01","amended_by":"BGBl. I Nr. 146/2013"} -->
+<!-- {"label":"§ 6","id":"NOR40162516","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Mittelaufbringung**
 § 6. (1) Die Mittel für Förderungen und Ankäufe von Ansprüchen auf Emissionsreduktionseinheiten werden aufgebracht:
@@ -61,12 +61,14 @@ language_status: "official"
 - 1a. für Zwecke der Verbesserung des ökologischen Zustandes der Gewässer (§§ 16a ff) einschließlich der Finanzierung von Maßnahmen gemäß § 12 Abs. 9 aus dem Reinvermögen des Umwelt- und Wasserwirtschaftsfonds (§ 51 Abs. 5a);
 - 2. für Zwecke der Umweltförderung im Inland (§ 23ff) aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Förderungsmittel;
 - 3. für Zwecke der Altlastensanierung (§ 29ff) durch Altlastenbeiträge (§ 12 des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989 in der jeweils geltenden Fassung);
-- 4. für Zwecke des österreichischen JI/CDM-Programms (§ 35ff) aus den für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Mitteln.
+- 4. für Zwecke des österreichischen JI/CDM-Programms (§ 35ff) aus den für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Mitteln;
+- 5. für Zwecke der internationalen Klimafinanzierung (§§ 48a bis 48c) aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Mittel.
 (1a) Die Mittel für die Abwicklung der Förderungen und Ankäufe werden aufgebracht:
 - 1. für Zwecke der Wasserwirtschaft (§§ 16 ff) ab dem Jahr 2000 einschließlich der Finanzierung von Maßnahmen gemäß § 12 Abs. 9 aus dem Reinvermögen des Umwelt- und Wasserwirtschaftsfonds (§ 51 Abs. 5a);
 - 2. für Zwecke der Umweltförderung im Inland (§ 23ff) aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Förderungsmittel;
 - 3. für Zwecke der Altlastensanierung (§ 29ff) durch Altlastenbeiträge (§ 12 des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989 in der jeweils geltenden Fassung);
-- 4. für Zwecke des österreichischen JI/CDM-Programms (§ 35ff), einschließlich der Kosten der Registerstelle (§ 47), aus den für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Mitteln.
+- 4. für Zwecke des österreichischen JI/CDM-Programms (§ 35ff), einschließlich der Kosten der Registerstelle (§ 47), aus den für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Mitteln;
+- 5. für Zwecke der internationalen Klimafinanzierung (§§ 48a bis 48c) aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Mittel.
 (2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß
 - 1. in den Jahren 1993 bis 2000 jeweils einem Barwert von insgesamt 283,424 Millionen Euro,
 - 2. im Jahr 2001 einem Barwert von insgesamt 254,355 Millionen Euro,
@@ -87,7 +89,8 @@ entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können als Vorgriff au
 - 1a. Aufträge nach § 17a Z 6 aus dem Reinvermögen des Umwelt- und Wasserwirtschaftsfonds unter Einrechnung in den Zusagerahmen gemäß § 6 Abs. 2e;
 - 2. Aufträge nach § 24 Z 4 und 5 sowie § 27a;
 - 3. Aufträge nach § 30 Z 3 und 4 sowie § 33a;
-- 4. Aufträge nach § 37 unter Einrechnung in den Zusagerahmen gemäß § 6 Abs. 2d.
+- 4. Aufträge nach § 37 unter Einrechnung in den Zusagerahmen gemäß § 6 Abs. 2d;
+- 5. Aufträge im Zusammenhang mit der internationalen Klimafinanzierung (§§ 48a bis 48c).
 (4) Der Bundesminister für Umwelt, Jugend und Familie kann für Förderungen nach diesem Bundesgesetz zusätzlich auch Mittel aus den EU-Strukturfonds heranziehen.
 
 ## § 7
@@ -154,7 +157,7 @@ entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können als Vorgriff au
 (11) (Anm.: aufgehoben durch BGBl. I Nr. 96/1997)
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40151545","since":"2013-06-19","amended_by":"BGBl. I Nr. 98/2013"} -->
+<!-- {"label":"§ 12","id":"NOR40162517","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Förderungsverfahren**
 § 12. (1) Förderungsansuchen sind unter Anschluss der erforderlichen Unterlagen, soweit in anderen Bestimmungen dieses Gesetzes nichts anderes bestimmt, bei der Abwicklungsstelle (§ 11) oder bei einer vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft in deren Vertretung zur Annahme von Ansuchen ermächtigten Stelle einzubringen.
@@ -164,7 +167,7 @@ entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können als Vorgriff au
 (5) Nach stattgebender Entscheidung des Bundesministers für Umwelt, Jugend und Familie hat die Abwicklungsstelle einen Förderungsvertrag mit dem Förderungswerber abzuschließen.
 (6) Bei Ablehnung ist der Förderungswerber von der Abwicklungsstelle unter Angabe der für die Entscheidung maßgeblichen Gründe zu verständigen, sofern der Fördernehmer dies im Rahmen der Verständigung gemäß Abs. 2 schriftlich einfordert.
 (7) Im Förderungsvertrag gemäß Abs. 5 sind Bedingungen, Auflagen und Vorbehalte aufzunehmen, die insbesondere der Einhaltung der Ziele dieses Bundesgesetzes dienen.
-(8) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann, soweit öffentliche Rücksichten das erfordern, Aufträge zur Durchführung von Maßnahmen nach § 17 Abs. 1 Z 6, § 17a Z 6, § 21, § 24 Z 4 und 5, § 27a, § 30 Z 3 und 4, § 33a und von themenspezifischen Aktionsprogrammen im Zusammenhang mit der Umsetzung der österreichischen Klimastrategie oder von sonstigen, im Zusammenhang mit den Förderungen oder Ankäufen nach diesem Bundesgesetz stehenden Maßnahmen, insbesondere zur Optimierung der Förderungen oder Ankäufe, erteilen. Soweit dem keine Unvereinbarkeitsgründe oder sonstige rechtliche Gründe entgegenstehen, kann die Betrauung auch an die Abwicklungsstelle erfolgen.
+(8) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann, soweit öffentliche Rücksichten das erfordern, Aufträge zur Durchführung von Maßnahmen nach § 17 Abs. 1 Z 6, § 17a Z 6, § 21, § 24 Z 4 und 5, § 27a, § 30 Z 3 und 4, § 33a und von themenspezifischen Aktionsprogrammen im Zusammenhang mit der Umsetzung der österreichischen Klimastrategie oder von sonstigen, im Zusammenhang mit den Förderungen oder Ankäufen nach diesem Bundesgesetz stehenden Maßnahmen, insbesondere zur Optimierung der Förderungen oder Ankäufe, erteilen. Soweit dem keine Unvereinbarkeitsgründe oder sonstige rechtliche Gründe entgegenstehen, kann die Betrauung auch an die Abwicklungsstelle erfolgen. Diese Bestimmungen sind sinngemäß auch für Aufträge im Zusammenhang mit der internationalen Klimafinanzierung (§§ 48a bis 48c) anzuwenden.
 (9) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann nach Befassung der Kommission in Angelegenheiten der Wasserwirtschaft Maßnahmen zur Verbesserung des ökologischen Zustandes der Gewässer gemäß § 17a Z 1 und 5 finanzieren, wenn der Bund als Träger eines bestehenden wasserrechtlichen Konsenses verpflichtet ist, diese umzusetzen. Diese Maßnahmen müssen mit der ökologischen Prioritätenreihung des Nationalen Gewässerbewirtschaftungsplanes (§ 55c des Wasserrechtsgesetzes 1959, BGBl. Nr. 29) in Einklang stehen.
 
 ## § 13
@@ -595,6 +598,26 @@ einer Liegenschaft, auf der sich eine Altlast befindet;
 § 48. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat alle drei Jahre, erstmals 2005, der Bundesregierung über die laufenden und abgeschlossenen Projekte, insbesondere über die erwartete oder erzielte Treibhausgasemissionsreduktion und die vertraglich zugesagten oder erworbenen Emissionsreduktionseinheiten und deren Kosten sowie über allfällige soziale und Umweltauswirkungen der Projekte zu berichten.
 (2) Die Berichte gemäß Abs. 1 sind der Öffentlichkeit via Internet zugänglich zu machen.
 
+## § 48a
+<!-- {"label":"§ 48a","id":"NOR40162519","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+
+**5a. Abschnitt**
+**Internationale Klimafinanzierung**
+**Ziel**
+§ 48a. Ziel des österreichischen Beitrags zur internationalen Klimafinanzierung für Entwicklungs- und Schwellenländer ist es, einen Beitrag zur Stabilisierung der Konzentrationen von Treibhausgasen in der Atmosphäre zu leisten, damit gefährliche oder nachteilige Auswirkungen des Klimawandels abzuwenden und hohe Kosten des Nicht-Handelns, die durch notwendige Anpassungs- und Schadensbehebungsmaßnahmen entstehen, zu vermeiden. Dieser Beitrag soll im Einklang mit der Strategie Österreichs zur internationalen Klimafinanzierung effektiv, effizient, transparent und in Kohärenz mit nationalen Maßnahmen erfüllt werden und Vereinbarungen auf internationaler Ebene und auf der Ebene der Europäischen Union umsetzen.
+
+## § 48b
+<!-- {"label":"§ 48b","id":"NOR40162520","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+
+**Abwicklungsstelle**
+§ 48b. Mit der Abwicklung der Beiträge aus Mitteln des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft wird die gemäß § 46 Abs. 1 festgelegte Abwicklungsstelle betraut. Beiträge anderer Stellen können gegen entsprechende Abgeltung ebenfalls von der Abwicklungsstelle abgewickelt werden. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann sich für die nationale Datenerhebung sowie die Vorbereitung von Berichten zur internationalen Klimafinanzierung der Abwicklungsstelle bedienen. § 44 ist sinngemäß anzuwenden.
+
+## § 48c
+<!-- {"label":"§ 48c","id":"NOR40162521","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+
+**Richtlinien**
+§ 48c. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat für Projekte aus Beiträgen gemäß § 48b Richtlinien im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundesminister für Europa, Integration und Äußeres zu erlassen. Diese Richtlinien haben insbesondere Bestimmungen über ökologische, ökonomische, soziale und entwicklungspolitische Kriterien zu enthalten. Die Gültigkeit der Richtlinien wird zunächst auf die Periode 2014 bis 2020 begrenzt. Im Jahr 2018 ist eine Evaluierung der gemäß § 48b abgewickelten Projekte durchzuführen. Die ab dem Jahr 2020 festzulegenden Richtlinien haben auf die Ergebnisse dieser Evaluierung abzustellen.
+
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40151555","since":"2013-06-19","amended_by":"BGBl. I Nr. 98/2013"} -->
 
@@ -651,7 +674,7 @@ zu überweisen, die den Mitteln gemäß § 6 Abs. 1 Z 1 zuzuschlagen sind.
 (2) Die in diesem Bundesgesetz verwendeten Funktionsbezeichnungen sind geschlechtsneutral zu verstehen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40138090","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 53","id":"NOR40162518","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Inkrafttreten**
 § 53. (1) Dieses Bundesgesetz tritt mit 1. April 1993 in Kraft.
@@ -672,3 +695,4 @@ zu überweisen, die den Mitteln gemäß § 6 Abs. 1 Z 1 zuzuschlagen sind.
 (13) § 6 Abs. 1, 1a, 2e und 2f, § 12 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 treten mit 1. Jänner 2009 in Kraft.
 (14) § 6 Abs. 2, 2a und 2f in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
 (15) § 6 Abs. 2d und § 35 erster und zweiter Satz in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(16) Die § 1 Z 3, § 6 Abs. 1 Z 4 und 5, Abs. 1a Z 4 und 5 sowie Abs. 3 Z 4 und 5, § 12 Abs. 8 und der 5a. Abschnitt in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
