@@ -2085,10 +2085,10 @@ Eine Äußerung nach Z 1 ist in jedem Fall zu berücksichtigen, wenn der darin a
 § 428. Durch Erklärung wird die Sache übergeben, wenn der Veräußerer auf eine erweisliche Art seinen Willen an den Tag legt, daß er die Sache künftig im Nahmen des Uebernehmers inne habe; oder, daß der Uebernehmer die Sache, welche er bisher ohne ein dingliches Recht inne hatte, künftig aus einem dinglichen Rechte besitzen solle.
 
 ## § 429
-<!-- {"label":"§ 429","id":"NOR12018156","since":"1812-01-01"} -->
+<!-- {"label":"§ 429","id":"NOR40162130","since":"2014-06-13","amended_by":"BGBl. I Nr. 33/2014"} -->
 
 **Folge in Rücksicht der übersendeten;**
-§ 429. In der Regel werden überschickte Sachen erst dann für übergeben gehalten, wenn sie der Uebernehmer erhält; es wäre denn, daß dieser die Ueberschickungsart selbst bestimmt oder genehmiget hätte.
+§ 429. Wenn die Sache mit Willen des Übernehmers an einen anderen Ort als den Erfüllungsort übersendet wird, ist die Sache bereits mit ihrer Aushändigung an eine mit der Übersendung betraute Person übergeben, sofern die Art der Übersendung der getroffenen Vereinbarung, mangels einer solchen der Verkehrsübung entspricht.
 
 ## § 430
 <!-- {"label":"§ 430","id":"NOR12018157","since":"1812-01-01"} -->
@@ -4624,10 +4624,11 @@ daß jede spätere Anordnung überhaupt, oder, wenn sie nicht mit einem bestimmt
 § 904. Ist keine gewisse Zeit für die Erfüllung des Vertrages bestimmt worden; so kann sie sogleich, nähmlich ohne unnöthigen Aufschub, gefordert werden. Hat der Verpflichtete die Erfüllungszeit seiner Willkühr vorbehalten; so muß man entweder seinen Tod abwarten, und sich an die Erben halten; oder, wenn es um eine bloß persönliche, nicht vererbliche, Pflicht zu thun ist, die Erfüllungszeit von dem Richter nach Billigkeit festsetzen lassen. Letzteres findet auch dann Statt, wenn der Verpflichtete die Erfüllung, nach Möglichkeit, oder Thunlichkeit versprochen hat. Uebrigens müssen die Vorschriften, welche oben (§§ 704 – 706) in Rücksicht der den letzten Anordnungen beygerückten Zeitbestimmung gegeben werden, auch hier angewendet werden.
 
 ## § 905
-<!-- {"label":"§ 905","id":"NOR40148655","since":"2013-03-16","amended_by":"BGBl. I Nr. 50/2013"} -->
+<!-- {"label":"§ 905","id":"NOR40162131","since":"2014-06-13","amended_by":"BGBl. I Nr. 33/2014"} -->
 
 § 905. (1) Kann der Erfüllungsort weder aus der Verabredung noch aus der Natur oder dem Zwecke des Geschäftes bestimmt werden, so ist an dem Orte zu leisten, wo der Schuldner zur Zeit des Vertragsabschlusses seinen Wohnsitz hatte, oder, wenn die Verbindlichkeit im Betriebe des gewerblichen oder geschäftlichen Unternehmens des Schuldners entstand, am Orte der Niederlassung. Für das Maß und das Gewicht ist der Ort der Erfüllung maßgeblich.
 (2) Aus der Übernahme der Kosten der Versendung durch den Schuldner allein folgt noch nicht, dass der Ort, an den die Versendung zu erfolgen hat, für den Schuldner als Erfüllungsort zu gelten hat.
+(3) Die Gefahr für eine mit Willen des Gläubigers an einen anderen Ort als den Erfüllungsort übersendete Sache geht mit dem Zeitpunkt der Übergabe (§ 429) an den Gläubiger über.
 
 ## § 905a
 <!-- {"label":"§ 905a","id":"NOR40148657","since":"2013-03-16","amended_by":"BGBl. I Nr. 50/2013"} -->
@@ -7394,9 +7395,9 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 § 1419. Hat der Gläubiger gezögert, die Zahlung anzunehmen; so fallen die widrigen Folgen auf ihn.
 
 ## § 1420
-<!-- {"label":"§ 1420","id":"NOR40148661","since":"2013-03-16","amended_by":"BGBl. I Nr. 50/2013"} -->
+<!-- {"label":"§ 1420","id":"NOR40162144","since":"2014-06-13","amended_by":"BGBl. I Nr. 33/2014"} -->
 
-§ 1420. Wenn der Ort und die Art der Leistung nicht bestimmt sind, so müssen die oben (§ 905, § 907a Abs. 1) aufgestellten Vorschriften angewendet werden.
+§ 1420. Wenn der Ort und die Art der Leistung nicht bestimmt sind, so müssen die oben (§ 905 Abs. 1 und 2, § 906, § 907a Abs. 1, § 907b) aufgestellten Vorschriften angewendet werden.
 
 ## § 1421
 <!-- {"label":"§ 1421","id":"NOR40013405","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->

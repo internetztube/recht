@@ -34,19 +34,21 @@ language_status: "official"
 (2) Soweit in Vereinbarungen von diesem Hauptstück zum Nachteil des Verbrauchers abgewichen wird, sind sie unwirksam.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40096149","since":"2008-01-10","amended_by":"BGBl. I Nr. 21/2008"} -->
+<!-- {"label":"§ 3","id":"NOR40162132","since":"2014-06-13","amended_by":"BGBl. I Nr. 33/2014"} -->
 
 **Abschnitt II**
 **Allgemeine Regeln**
 **Rücktrittsrecht**
-§ 3. (1) Hat der Verbraucher seine Vertragserklärung weder in den vom Unternehmer für seine geschäftlichen Zwecke dauernd benützten Räumen noch bei einem von diesem dafür auf einer Messe oder einem Markt benützten Stand abgegeben, so kann er von seinem Vertragsantrag oder vom Vertrag zurücktreten. Dieser Rücktritt kann bis zum Zustandekommen des Vertrags oder danach binnen einer Woche erklärt werden; die Frist beginnt mit der Ausfolgung einer Urkunde, die zumindest den Namen und die Anschrift des Unternehmers, die zur Identifizierung des Vertrags notwendigen Angaben sowie eine Belehrung über das Rücktrittsrecht enthält, an den Verbraucher, frühestens jedoch mit dem Zustandekommen des Vertrags zu laufen. Diese Belehrung ist dem Verbraucher anläßlich der Entgegennahme seiner Vertragserklärung auszufolgen. Das Rücktrittsrecht erlischt bei Versicherungsverträgen spätestens einen Monat nach Zustandekommen des Vertrags.
+§ 3. (1) Hat der Verbraucher seine Vertragserklärung weder in den vom Unternehmer für seine geschäftlichen Zwecke dauernd benützten Räumen noch bei einem von diesem dafür auf einer Messe oder einem Markt benützten Stand abgegeben, so kann er von seinem Vertragsantrag oder vom Vertrag zurücktreten. Dieser Rücktritt kann bis zum Zustandekommen des Vertrags oder danach binnen 14 Tagen erklärt werden. Der Lauf dieser Frist beginnt mit der Ausfolgung einer Urkunde, die zumindest den Namen und die Anschrift des Unternehmers, die zur Identifizierung des Vertrags notwendigen Angaben sowie eine Belehrung über das Rücktrittsrecht, die Rücktrittsfrist und die Vorgangsweise für die Ausübung des Rücktrittsrechts enthält, an den Verbraucher, frühestens jedoch mit dem Zustandekommen des Vertrags, bei Kaufverträgen über Waren mit dem Tag, an dem der Verbraucher den Besitz an der Ware erlangt. Ist die Ausfolgung einer solchen Urkunde unterblieben, so steht dem Verbraucher das Rücktrittsrecht für eine Frist von zwölf Monaten und 14 Tagen ab Vertragsabschluss beziehungsweise Warenlieferung zu; wenn der Unternehmer die Urkundenausfolgung innerhalb von zwölf Monaten ab dem Fristbeginn nachholt, so endet die verlängerte Rücktrittsfrist 14 Tage nach dem Zeitpunkt, zu dem der Verbraucher die Urkunde erhält. Bei Versicherungsverträgen endet die Rücktrittsfrist spätestens einen Monat nach Zustandekommen des Vertrags.
 (2) Das Rücktrittsrecht besteht auch dann, wenn der Unternehmer oder ein mit ihm zusammenwirkender Dritter den Verbraucher im Rahmen einer Werbefahrt, einer Ausflugsfahrt oder einer ähnlichen Veranstaltung oder durch persönliches, individuelles Ansprechen auf der Straße in die vom Unternehmer für seine geschäftlichen Zwecke benützten Räume gebracht hat.
 (3) Das Rücktrittsrecht steht dem Verbraucher nicht zu,
 - 1. wenn er selbst die geschäftliche Verbindung mit dem Unternehmer oder dessen Beauftragten zwecks Schließung dieses Vertrages angebahnt hat,
 - 2. wenn dem Zustandekommen des Vertrages keine Besprechungen zwischen den Beteiligten oder ihren Beauftragten vorangegangen sind oder
-- 3. bei Verträgen, bei denen die beiderseitigen Leistungen sofort zu erbringen sind, wenn sie üblicherweise von Unternehmern außerhalb ihrer Geschäftsräume geschlossen werden und das vereinbarte Entgelt 15 Euro, oder wenn das Unternehmen nach seiner Natur nicht in ständigen Geschäftsräumen betrieben wird und das Entgelt 45 Euro nicht übersteigt.
-(4) Der Rücktritt bedarf zu seiner Rechtswirksamkeit der Schriftform. Es genügt, wenn der Verbraucher ein Schriftstück, das seine Vertragserklärung oder die des Unternehmers enthält, dem Unternehmer oder dessen Beauftragten, der an den Vertragshandlungen (Anm.: richtig: Vertragsverhandlungen) mitgewirkt hat, mit einem Vermerk zurückstellt, der erkennen läßt, daß der Verbraucher das Zustandekommen oder die Aufrechterhaltung des Vertrages ablehnt. Es genügt, wenn die Erklärung innerhalb des im Abs. 1 genannten Zeitraumes abgesendet wird.
-(5) Der Verbraucher kann ferner von seinem Vertragsantrag oder vom Vertrag zurücktreten, wenn der Unternehmer gegen die gewerberechtlichen Regelungen über das Sammeln und die Entgegennahme von Dienstleistungen über das Aufsuchen von Privatpersonen sowie Werbeveranstaltungen oder über die Entgegennahme von Bestellungen auf Waren (§§ 54, 57 und 59 GewO 1994) verstoßen hat. Die Bestimmungen des Abs. 1 und 4 sind auch auf dieses Rücktrittsrecht anzuwenden. Es steht dem Verbraucher auch in den Fällen des Abs. 3 zu.
+- 3. bei Verträgen, bei denen die beiderseitigen Leistungen sofort zu erbringen sind, wenn sie üblicherweise von Unternehmern außerhalb ihrer Geschäftsräume geschlossen werden und das vereinbarte Entgelt 25 Euro, oder wenn das Unternehmen nach seiner Natur nicht in ständigen Geschäftsräumen betrieben wird und das Entgelt 50 Euro nicht übersteigt.
+- 4. bei Verträgen, die dem Fern- und Auswärtsgeschäfte-Gesetz unterliegen, oder
+- 5. bei Vertragserklärungen, die der Verbraucher in körperlicher Abwesenheit des Unternehmers abgegeben hat, es sei denn, dass er dazu vom Unternehmer gedrängt worden ist.
+(4) Die Erklärung des Rücktritts ist an keine bestimmte Form gebunden. Die Rücktrittsfrist ist gewahrt, wenn die Rücktrittserklärung innerhalb der Frist abgesendet wird.
+(5) Der Verbraucher kann ferner von seinem Vertragsantrag oder vom Vertrag zurücktreten, wenn der Unternehmer gegen die gewerberechtlichen Regelungen über das Sammeln und die Entgegennahme von Bestellungen auf Dienstleistungen (§ 54 GewO 1994), über das Aufsuchen von Privatpersonen und Werbeveranstaltungen (§ 57 GewO 1994) oder über die Entgegennahme von Bestellungen auf Waren von Privatpersonen (§ 59 GewO 1994) verstoßen hat. Die Bestimmungen des Abs. 1, Abs. 3 Z 4 und 5 und Abs. 4 sind auch auf dieses Rücktrittsrecht anzuwenden. Dieses steht dem Verbraucher auch in den Fällen des Abs. 3 Z 1 bis 3 zu.
 
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR12039267","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
@@ -81,99 +83,46 @@ language_status: "official"
 (2) Wird dem Vertrag ein Kostenvoranschlag des Unternehmers zugrunde gelegt, so gilt dessen Richtigkeit als gewährleistet, wenn nicht das Gegenteil ausdrücklich erklärt ist.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR12041201","since":"2000-06-01","amended_by":"BGBl. I Nr. 185/1999"} -->
+<!-- {"label":"§ 5a","id":"NOR40162133","since":"2014-06-13","amended_by":"BGBl. I Nr. 33/2014"} -->
 
-**Vertragsabschlüsse im Fernabsatz**
-§ 5a. (1) Die §§ 5c bis 5i gelten für Verträge, die unter ausschließlicher Verwendung eines oder mehrerer Fernkommunikationsmittel geschlossen werden, sofern sich der Unternehmer eines für den Fernabsatz organisierten Vertriebs- oder Dienstleistungssystems bedient.
-(2) Fernkommunikationsmittel im Sinn des Abs. 1 sind Kommunikationsmittel, die zum Abschluß eines Vertrages ohne gleichzeitige körperliche Anwesenheit der Parteien verwendet werden können, insbesondere Drucksachen mit oder ohne Anschrift, Kataloge, Pressewerbungen mit Bestellschein, vorgefertigte Standardbriefe, Ferngespräche mit Personen oder Automaten als Gesprächspartnern, Hörfunk, Bildtelefon, Telekopie, Teleshopping sowie öffentlich zugängliche elektronische Medien, die eine individuelle Kommunikation ermöglichen, wie etwa die elektronische Post.
+**Allgemeine Informationspflichten des Unternehmers**
+§ 5a. (1) Bevor der Verbraucher durch einen Vertrag oder seine Vertragserklärung gebunden ist, muss ihn der Unternehmer in klarer und verständlicher Weise über Folgendes informieren, soweit sich diese Informationen nicht bereits unmittelbar aus den Umständen ergeben:
+- 1. die wesentlichen Eigenschaften der Ware oder Dienstleistung in dem für das Kommunikationsmittel und die Ware oder Dienstleistung angemessenen Umfang,
+- 2. den Namen oder die Firma und die Telefonnummer des Unternehmers sowie die Anschrift seiner Niederlassung,
+- 3. den Gesamtpreis der Ware oder Dienstleistung einschließlich aller Steuern und Abgaben, wenn aber der Preis aufgrund der Beschaffenheit der Ware oder Dienstleistung vernünftigerweise nicht im Voraus berechnet werden kann, die Art der Preisberechnung und gegebenenfalls alle zusätzlichen Fracht-, Liefer- oder Versandkosten oder, wenn diese Kosten vernünftigerweise nicht im Voraus berechnet werden können, das allfällige Anfallen solcher zusätzlicher Kosten,
+- 4. gegebenenfalls die Zahlungs-, Liefer- und Leistungsbedingungen, den Zeitraum, innerhalb dessen nach der Zusage des Unternehmers die Ware geliefert oder die Dienstleistung erbracht wird, sowie ein allenfalls vorgesehenes Verfahren beim Umgang des Unternehmers mit Beschwerden,
+- 5. zusätzlich zu dem Hinweis auf das Bestehen eines gesetzlichen Gewährleistungsrechts für die Ware gegebenenfalls das Bestehen und die Bedingungen von Kundendienstleistungen nach dem Verkauf und von gewerblichen Garantien,
+- 6. gegebenenfalls die Laufzeit des Vertrags oder die Bedingungen für die Kündigung unbefristeter Verträge oder sich automatisch verlängernder Verträge,
+- 7. gegebenenfalls die Funktionsweise digitaler Inhalte einschließlich anwendbarer technischer Schutzmaßnahmen für solche Inhalte und
+- 8. gegebenenfalls — soweit wesentlich — die Interoperabilität digitaler Inhalte mit Hard- und Software, soweit diese dem Unternehmer bekannt ist oder vernünftigerweise bekannt sein muss.
+(2) Die in Abs. 1 festgelegten Informationspflichten gelten nicht für Verträge
+- 1. über Geschäfte des täglichen Lebens, die zum Zeitpunkt des Vertragsabschlusses sofort erfüllt werden,
+- 2. die dem Fern- und Auswärtsgeschäfte-Gesetz unterliegen,
+- 3. über soziale Dienstleistungen einschließlich der Bereitstellung und Vermietung von Sozialwohnungen, der Kinderbetreuung oder der Unterstützung von dauerhaft oder vorübergehend hilfsbedürftigen Familien oder Personen einschließlich Langzeitpflege,
+- 4. über Gesundheitsdienstleistungen gemäß Artikel 3 Buchstabe a der Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 4.4.2011 S. 45, unabhängig davon, ob sie von einer Einrichtung des Gesundheitswesens erbracht werden,
+- 5. über Glücksspiele, die einen geldwerten Einsatz verlangen, einschließlich Lotterien, Glücksspiele in Spielkasinos und Wetten,
+- 6. über Finanzdienstleistungen,
+- 7. über die Begründung, den Erwerb oder die Übertragung von Eigentum oder anderen Rechten an unbeweglichen Sachen,
+- 8. über den Bau von neuen Gebäuden, erhebliche Umbaumaßnahmen an bestehenden Gebäuden oder die Vermietung von Wohnraum,
+- 9. die in den Geltungsbereich der Richtlinie 90/314/EWG über Pauschalreisen, ABl. Nr. L 158 vom 23.6.1990 S. 59, fallen,
+- 10. die in den Geltungsbereich der Richtlinie 2008/122/EG über den Schutz der Verbraucher im Hinblick auf bestimmte Aspekte von Teilzeitnutzungsverträgen, Verträgen über langfristige Urlaubsprodukte sowie Wiederverkaufs- und Tauschverträgen, ABl. Nr. L 33 vom 3.2.2009 S. 10, fallen,
+- 11. die vor einem öffentlichen Amtsträger geschlossen werden, der gesetzlich zur Unabhängigkeit und Unparteilichkeit verpflichtet ist und durch umfassende rechtliche Aufklärung sicherzustellen hat, dass der Verbraucher den Vertrag nur aufgrund gründlicher rechtlicher Prüfung und in Kenntnis seiner rechtlichen Tragweite abschließt,
+- 12. über die Lieferung von Lebensmitteln, Getränken oder sonstigen Haushaltsgegenständen des täglichen Bedarfs, die vom Unternehmer im Rahmen häufiger und regelmäßiger Fahrten am Wohnsitz, am Aufenthaltsort oder am Arbeitsplatz des Verbrauchers geliefert werden,
+- 13. über die Beförderung von Personen,
+- 14. die unter Verwendung von Warenautomaten oder automatisierten Geschäftsräumen geschlossen werden,
+- 15. die mit Betreibern von Telekommunikationsmitteln mit Hilfe öffentlicher Fernsprecher zu deren Nutzung geschlossen werden oder die zur Nutzung einer einzelnen von einem Verbraucher hergestellten Telefon-, Internet- oder Faxverbindung geschlossen werden.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR40052485","since":"2004-10-01","amended_by":"BGBl. I Nr. 62/2004"} -->
+<!-- {"label":"§ 5b","id":"NOR40162134","since":"2014-06-13","amended_by":"BGBl. I Nr. 33/2014"} -->
 
-§ 5b. Die §§ 5c bis 5i sind nicht anzuwenden auf
-- 1. Verträge über Finanzdienstleistungen im Sinn des § 1 des Fern-Finanzdienstleistungs-Gesetzes, BGBl. I Nr. 62/2004,
-- 2. Verträge über den Bau und den Verkauf von Immobilien oder über sonstige Rechte an Immobilien mit Ausnahme der Vermietung,
-- 3. Verträge, die unter Verwendung von Warenautomaten oder automatisierten Geschäftsräumen geschlossen werden, und
-- 4. Versteigerungen.
+**Telefonische Vertragsabschlüsse im Zusammenhang mit Gewinnzusagen oder Wett- und Lotteriedienstleistungen**
+§ 5b. Verträge, die während eines vom Unternehmer eingeleiteten Anrufs im Zusammenhang mit Gewinnzusagen oder Wett- und Lotteriedienstleistungen ausgehandelt werden, sind nichtig. Auf die Ungültigkeit des Vertrags kann sich nur der Verbraucher berufen. Für Leistungen, die der Unternehmer trotz der Nichtigkeit derartiger Verträge erbracht hat, kann er weder ein Entgelt noch eine Wertminderung verlangen. Der Verbraucher kann alle Zahlungen und Leistungen, die vom Unternehmer entgegen dieser Bestimmung angenommen wurden, zurückfordern.
 
 ## § 5c
-<!-- {"label":"§ 5c","id":"NOR12041203","since":"2000-06-01","amended_by":"BGBl. I Nr. 185/1999"} -->
+<!-- {"label":"§ 5c","id":"NOR40162146","since":"2014-06-13","amended_by":"BGBl. I Nr. 33/2014"} -->
 
-§ 5c. (1) Der Verbraucher muß rechtzeitig vor Abgabe seiner Vertragserklärung über folgende Informationen verfügen:
-- 1. Name (Firma) und ladungsfähige Anschrift des Unternehmers,
-- 2. die wesentlichen Eigenschaften der Ware oder Dienstleistung,
-- 3. den Preis der Ware oder Dienstleistung einschließlich aller Steuern,
-- 4. allfällige Lieferkosten,
-- 5. die Einzelheiten der Zahlung und der Lieferung oder Erfüllung,
-- 6. das Bestehen eines Rücktrittsrechts, außer in den Fällen des § 5f,
-- 7. die Kosten für den Einsatz des Fernkommunikationsmittels, sofern sie nicht nach dem Grundtarif berechnet werden,
-- 8. die Gültigkeitsdauer des Angebots oder des Preises sowie
-- 9. die Mindestlaufzeit des Vertrages, wenn dieser eine dauernde oder wiederkehrende Leistung zum Inhalt hat.
-(2) Die in Abs. 1 genannten Informationen müssen dem Verbraucher klar und verständlich in einer dem verwendeten Fernkommunikationsmittel angepaßten Art und Weise erteilt werden. Ihr geschäftlicher Zweck muß unzweideutig erkennbar sein.
-(3) Bei Ferngesprächen mit Verbrauchern sind der Name oder die Firma des Unternehmers und der geschäftliche Zweck des Gesprächs zu dessen Beginn klar und verständlich offenzulegen. Die Verwendung eines Automaten als Gesprächspartner eines Verbrauchers bedarf dessen vorheriger - jederzeit widerruflicher - Zustimmung. Andere Regelungen über die Zulässigkeit der Verwendung von Fernkommunikationsmitteln bleiben unberührt.
-(4) Die Abs. 1 und 2 sind nicht anzuwenden auf Verträge
-- 1. über die Lieferung von Lebensmitteln, Getränken oder sonstigen Haushaltsgegenständen des täglichen Bedarfs, die am Wohnsitz, am Aufenthaltsort oder am Arbeitsplatz des Verbrauchers von Unternehmern im Rahmen häufiger und regelmäßiger Fahrten geliefert werden (Hauslieferungen), sowie
-- 2. über Dienstleistungen in den Bereichen Unterbringung, Beförderung, Lieferung von Speisen und Getränken sowie Freizeitgestaltung, wenn sich der Unternehmer bei Vertragsabschluß verpflichtet, die Dienstleistungen zu einem bestimmten Zeitpunkt oder innerhalb eines genau angegebenen Zeitraums zu erbringen (Freizeit-Dienstleistungen).
-
-## § 5d
-<!-- {"label":"§ 5d","id":"NOR12041204","since":"2000-06-01"} -->
-
-§ 5d. (1) Der Verbraucher muß rechtzeitig während der Erfüllung des Vertrags, bei nicht zur Lieferung an Dritte bestimmten Waren spätestens zum Zeitpunkt der Lieferung, eine schriftliche Bestätigung der in § 5c Abs. 1 Z 1 bis 6 genannten Informationen erhalten, soweit ihm diese nicht bereits vor Vertragsabschluß schriftlich erteilt wurden. Der schriftlichen Bestätigung (Informationserteilung) steht eine solche auf einem für den Verbraucher verfügbaren dauerhaften Datenträger gleich.
-(2) Dem Verbraucher sind zudem rechtzeitig folgende Angaben schriftlich oder auf einem für ihn verfügbaren dauerhaften Datenträger zu übermitteln:
-- 1. Informationen über die Bedingungen und die Einzelheiten der Ausübung des Rücktrittsrechts nach § 5e, einschließlich der in § 5f Z 1 genannten Fälle,
-- 2. die geographische Anschrift der Niederlassung des Unternehmers, bei der der Verbraucher allfällige Beanstandungen vorbringen kann,
-- 3. Informationen über den Kundendienst und die geltenden Garantiebedingungen sowie
-- 4. bei unbestimmter oder mehr als einjähriger Vertragsdauer die Kündigungsbedingungen.
-(3) Die Abs. 1 und 2 sind auf Verträge über Hauslieferungen (§ 5c Abs. 4 Z 1) und Freizeit-Dienstleistungen (§ 5c Abs. 4 Z 2) nicht anzuwenden. Sie sind weiters nicht auf Dienstleistungen anzuwenden, die unmittelbar durch den Einsatz eines Fernkommunikationsmittels erbracht werden, sofern sie auf einmal erbracht und über den Betreiber des Kommunikationsmittels abgerechnet werden; der Verbraucher muß jedoch die Möglichkeit haben, die geographische Anschrift der Niederlassung des Unternehmers zu erfahren, bei der er seine Beanstandungen vorbringen kann.
-
-## § 5e
-<!-- {"label":"§ 5e","id":"NOR40127791","since":"2011-05-01"} -->
-
-§ 5e. (1) Der Verbraucher kann von einem im Fernabsatz geschlossenen Vertrag oder einer im Fernabsatz abgegebenen Vertragserklärung bis zum Ablauf der in Abs. 2 und 3 genannten Fristen zurücktreten. Es genügt, wenn die Rücktrittserklärung innerhalb der Frist abgesendet wird.
-(2) Die Rücktrittsfrist beträgt sieben Werktage, wobei der Samstag nicht als Werktag zählt. Sie beginnt bei Verträgen über die Lieferung von Waren mit dem Tag ihres Eingangs beim Verbraucher, bei Verträgen über die Erbringung von Dienstleistungen mit dem Tag des Vertragsabschlusses.
-(3) Ist der Unternehmer seinen Informationspflichten nach § 5d Abs. 1 und 2 nicht nachgekommen, so beträgt die Rücktrittsfrist drei Monate ab den in Abs. 2 genannten Zeitpunkten. Kommt der Unternehmer seinen Informationspflichten innerhalb dieser Frist nach, so beginnt mit dem Zeitpunkt der Übermittlung der Informationen durch den Unternehmer die in Abs. 2 genannte Frist zur Ausübung des Rücktrittsrechts.
-(4) Verträge, die während eines gemäß § 107 Abs. 1 TKG 2003 unzulässigen Anrufs im Zusammenhang mit Gewinnzusagen oder Wett- und Lotteriedienstleistungen ausgehandelt werden, sind nichtig. Auf die Ungültigkeit des Vertrags kann sich nur der Verbraucher berufen. Für Leistungen, die der Unternehmer trotz der Nichtigkeit derartiger Verträge erbracht hat, kann er weder ein Entgelt noch eine Wertminderung verlangen. Der Verbraucher kann alle Zahlungen und Leistungen, die vom Unternehmer entgegen dieser Bestimmung angenommen wurden, zurückfordern.
-(5) Die Rücktrittsfrist nach Abs. 2 und 3 beginnt bei Verträgen über Dienstleistungen, die während eines gemäß § 107 Abs. 1 TKG 2003 unzulässigen Anrufs ausgehandelt werden, sobald der Unternehmer mit der Erbringung der Dienstleistung beginnt oder, wenn er die Dienstleistung erst später in Rechnung stellt, mit der ersten Rechnungslegung.
-
-## § 5f
-<!-- {"label":"§ 5f","id":"NOR40127792","since":"2011-05-01"} -->
-
-§ 5f. (1) Der Verbraucher hat kein Rücktrittsrecht bei Verträgen über
-- 1. Dienstleistungen, mit deren Ausführung dem Verbraucher gegenüber vereinbarungsgemäß innerhalb von sieben Werktagen (§ 5e Abs. 2 erster Satz) ab Vertragsabschluß begonnen wird,
-- 2. Waren oder Dienstleistungen, deren Preis von der Entwicklung der Sätze auf den Finanzmärkten, auf die der Unternehmer keinen Einfluß hat, abhängt,
-- 3. Waren, die nach Kundenspezifikationen angefertigt werden, die eindeutig auf die persönlichen Bedürfnisse zugeschnitten sind, die auf Grund ihrer Beschaffenheit nicht für eine Rücksendung geeignet sind, die schnell verderben können oder deren Verfallsdatum überschritten würde,
-- 4. Audio- oder Videoaufzeichnungen oder Software, sofern die gelieferten Sachen vom Verbraucher entsiegelt worden sind,
-- 5. Zeitungen, Zeitschriften und Illustrierte mit Ausnahme von Verträgen über periodische Druckschriften (§ 26 Abs. 1 Z 1),
-- 6. Wett- und Lotterie-Dienstleistungen sowie
-- 7. Hauslieferungen oder Freizeit-Dienstleistungen (§ 5c Abs. 4 Z 1 und 2).
-(2) In den Fällen des Abs. 1 Z 1, 5 und 7 hat der Verbraucher ein Recht zum Rücktritt vom Vertrag, wenn dieser während eines gemäß § 107 Abs. 1 TKG 2003 unzulässigen Anrufs zustande kommt.
-
-## § 5g
-<!-- {"label":"§ 5g","id":"NOR12041207","since":"2000-06-01"} -->
-
-§ 5g. (1) Tritt der Verbraucher nach § 5e vom Vertrag zurück, so hat Zug um Zug
-- 1. der Unternehmer die vom Verbraucher geleisteten Zahlungen zu erstatten und den vom Verbraucher auf die Sache gemachten notwendigen und nützlichen Aufwand zu ersetzen sowie
-- 2. der Verbraucher die empfangenen Leistungen zurückzustellen und dem Unternehmer ein angemessenes Entgelt für die Benützung, einschließlich einer Entschädigung für eine damit verbundene Minderung des gemeinen Wertes der Leistung, zu zahlen; die Übernahme der Leistungen in die Gewahrsame des Verbrauchers ist für sich allein nicht als Wertminderung anzusehen.
-(2) An Kosten dürfen dem Verbraucher nur die unmittelbaren Kosten der Rücksendung auferlegt werden, sofern die Parteien dies vereinbart haben.
-(3) § 4 Abs. 2 und 3 ist anzuwenden.
-
-## § 5h
-<!-- {"label":"§ 5h","id":"NOR40117763","since":"2010-06-11"} -->
-
-§ 5h. (1) Tritt der Verbraucher nach § 5e von einem im Fernabsatz geschlossenen Vertrag zurück, bei dem das Entgelt für die Ware oder Dienstleistung ganz oder teilweise durch einen vom Unternehmer oder in wirtschaftlicher Einheit von einem Dritten (§ 13 Abs. 1 Z 2 Verbraucherkreditgesetz) gewährten Kredit finanziert wird, so gilt der Rücktritt auch für den Kreditvertrag.
-(2) Nach einem Rücktritt vom Kreditvertrag im Sinn des Abs. 1 hat jeder Teil dem anderen die empfangenen Leistungen zu erstatten. Dem Verbraucher können nur die Kosten einer allenfalls erforderlichen Beglaubigung von Unterschriften sowie der Ersatz der vom Unternehmer oder vom Dritten auf Grund der Kreditgewährung entrichteten Abgaben auferlegt werden, sofern die Parteien dies vereinbart haben. Ansprüche gegen den Verbraucher auf Zahlung sonstiger Kosten und von Zinsen sind ausgeschlossen.
-
-## § 5i
-<!-- {"label":"§ 5i","id":"NOR12041209","since":"2000-06-01"} -->
-
-§ 5i. (1) Sofern die Parteien nicht etwas anderes vereinbart haben, hat der Unternehmer eine Bestellung des Verbrauchers spätestens 30 Tage nach dem auf die Übermittlung der Bestellung durch den Verbraucher folgenden Tag auszuführen, es sei denn, daß er das Anbot des Verbrauchers nicht annimmt.
-(2) Kann der Unternehmer eine Bestellung des Verbrauchers nicht ausführen, weil die bestellte Ware oder Dienstleistung nicht verfügbar ist, so hat er dies dem Verbraucher unverzüglich mitzuteilen und ihm bereits geleistete Zahlungen zu erstatten. Gleiches gilt, wenn der Unternehmer das Anbot des Verbrauchers nicht annimmt.
-(3) Abs. 1 ist auf Verträge über Hauslieferungen (§ 5c Abs. 4 Z 1) und Freizeit-Dienstleistungen (§ 5c Abs. 4 Z 2) nicht anzuwenden.
-
-## § 5j
-<!-- {"label":"§ 5j","id":"NOR12041210","since":"1999-10-01","amended_by":"BGBl. I Nr. 185/1999"} -->
-
-§ 5j. Unternehmer, die Gewinnzusagen oder andere vergleichbare Mitteilungen an bestimmte Verbraucher senden und durch die Gestaltung dieser Zusendungen den Eindruck erwecken, daß der Verbraucher einen bestimmten Preis gewonnen habe, haben dem Verbraucher diesen Preis zu leisten; er kann auch gerichtlich eingefordert werden.
+**Verbindlichkeit von Gewinnzusagen**
+§ 5c. Unternehmer, die Gewinnzusagen oder andere vergleichbare Mitteilungen an bestimmte Verbraucher senden und durch die Gestaltung dieser Zusendungen den Eindruck erwecken, daß der Verbraucher einen bestimmten Preis gewonnen habe, haben dem Verbraucher diesen Preis zu leisten; er kann auch gerichtlich eingefordert werden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40045312","since":"2004-01-01","amended_by":"BGBl. I Nr. 91/2003"} -->
@@ -212,11 +161,38 @@ language_status: "official"
 § 6a. (1) Sofern nicht nach der Natur des Vertragsverhältnisses – wie etwa bei Zug um Zug zu erfüllenden Verträgen – Barzahlung verkehrsüblich ist, hat der Unternehmer dem Verbraucher für die Erfüllung von dessen Geldschuld ein verkehrsübliches Bankkonto bekanntzugeben. Dies gilt nicht, wenn eine bestimmte andere Art der Erfüllung – etwa im Weg der Einziehung oder mittels Kreditkarte – vereinbart wurde.
 (2) Wird die Geldschuld eines Verbrauchers gegenüber einem Unternehmer durch Banküberweisung erfüllt, so reicht es für die Rechtzeitigkeit der Erfüllung – abweichend von § 907a Abs. 2 erster Satz ABGB – auch bei einem im Vorhinein bestimmten Fälligkeitstermin aus, dass der Verbraucher am Tag der Fälligkeit den Überweisungsauftrag erteilt.
 
+## § 6b
+<!-- {"label":"§ 6b","id":"NOR40162140","since":"2014-06-13","amended_by":"BGBl. I Nr. 33/2014"} -->
+
+**Kosten telefonischer Kontaktaufnahme nach Vertragsabschluss**
+§ 6b. Hat der Unternehmer einen Telefonanschluss eingerichtet, um im Zusammenhang mit geschlossenen Verbraucherverträgen seinen Vertragspartnern eine telefonische Kontaktnahme mit ihm zu ermöglichen, so darf er einem Verbraucher, der diese Möglichkeit in Anspruch nimmt, dafür kein Entgelt anlasten. Das Recht von Anbietern von Telekommunikationsdiensten, Entgelte für eigentliche Kommunikationsdienstleistungen zu verlangen, bleibt dadurch unberührt.
+
+## § 6c
+<!-- {"label":"§ 6c","id":"NOR40162141","since":"2014-06-13","amended_by":"BGBl. I Nr. 33/2014"} -->
+
+**Zusätzliche Zahlungen**
+§ 6c. (1) Eine Vereinbarung, mit der sich ein Verbraucher neben dem für die Hauptleistung vereinbarten Entgelt zu weiteren Zahlungen – etwa als Entgelt für eine Zusatzleistung des Unternehmers – verpflichtet, kommt nur wirksam zustande, wenn ihr der Verbraucher ausdrücklich zustimmt. Eine solche Zustimmung liegt insbesondere dann nicht vor, wenn der Verbraucher zur Vermeidung einer Vertragserklärung eine vom Unternehmer vorgenommene Voreinstellung ablehnen müsste, diese Ablehnung jedoch unterlässt.
+(2) Fehlt die nach Abs. 1 erforderliche Zustimmung, so hat der Unternehmer dem Verbraucher geleistete zusätzliche Zahlungen zurückzuerstatten.
+(3) Der Verbraucher kann die Wirksamkeit der Vereinbarung nachträglich herbeiführen, indem er dieser im Sinn des Abs. 1 ausdrücklich zustimmt.
+(4) Die Abs. 1 bis 3 gelten nicht für die in § 5a Abs. 2 Z 3 bis 8, 10 bis 12, 14 und 15 angeführten Verträge.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12039270","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
 
 **Angeld und Reugeld**
 § 7. Ist der Unternehmer zur Einbehaltung oder Rückforderung eines Angeldes (§ 908 ABGB) berechtigt oder der Verbraucher zur Zahlung eines Reugeldes (§ 909 ABGB) verpflichtet, so kann der Richter das Angeld beziehungsweise das Reugeld in sinngemäßer Anwendung des § 1336 Abs. 2 ABGB mäßigen.
+
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40162142","since":"2014-06-13","amended_by":"BGBl. I Nr. 33/2014"} -->
+
+**Leistungsfrist bei Verträgen über Waren**
+§ 7a. Mangels anderer vertraglicher Vereinbarung hat der Unternehmer die Ware ohne unnötigen Aufschub, jedenfalls aber nicht später als 30 Tage nach Vertragsabschluss bereitzustellen oder – wenn die Übersendung der Ware vereinbart ist – beim Verbraucher abzuliefern.
+
+## § 7b
+<!-- {"label":"§ 7b","id":"NOR40162143","since":"2014-06-13","amended_by":"BGBl. I Nr. 33/2014"} -->
+
+**Gefahrenübergang bei Übersendung der Ware**
+§ 7b. Wenn der Unternehmer die Ware übersendet, geht die Gefahr für den Verlust oder die Beschädigung der Ware erst auf den Verbraucher über, sobald die Ware an den Verbraucher oder an einen von diesem bestimmten, vom Beförderer verschiedenen Dritten abgeliefert wird. Hat aber der Verbraucher selbst den Beförderungsvertrag geschlossen, ohne dabei eine vom Unternehmer vorgeschlagene Auswahlmöglichkeit zu nützen, so geht die Gefahr bereits mit der Aushändigung der Ware an den Beförderer über. Mangels anderer Vereinbarung erwirbt der Verbraucher zugleich mit dem Gefahrenübergang das Eigentum an der Ware.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40018136","since":"2002-01-01","amended_by":"BGBl. I Nr. 48/2001"} -->
@@ -335,35 +311,8 @@ insoweit unbeachtlich, als das gewählte Recht für den Verbraucher nachteiliger
 - 3. der Nutzen des Interzedenten aus der Leistung des Gläubigers sowie
 - 4. der Leichtsinn, die Zwangslage, die Unerfahrenheit, die Gemütsaufregung oder die Abhängigkeit des Interzedenten vom Schuldner bei Begründung der Verbindlichkeit.
 
-## § 26
-<!-- {"label":"§ 26","id":"NOR12031508","since":"1985-01-01"} -->
-
-**Lieferungen im Handel mit Druckwerken**
-§ 26. (1) Verträge im Handel mit Druckwerken sind schriftlich zu errichten, wenn sie
-- 1. den Verkäufer zu wiederholten Lieferungen und den Käufer zu wiederholten Geldzahlungen verpflichten sowie
-- 2. unter Umständen geschlossen werden, die den Verbraucher nach § 3 zum Rücktritt berechtigen.
-(2) Die Vertragsurkunde hat zu enthalten
-- 1. den Vor- und den Familiennamen (die Firma), den Beruf (Gegenstand des Unternehmens) und den gewöhnlichen Aufenthalt (Sitz) der Vertragsteile;
-- 2. den Tag und den Ort des Vertragsantrags beziehungsweise der Vertragsannahme des Verbrauchers;
-- 3. den Gegenstand des Vertrags;
-- 4. die Höhe und die Fälligkeit der zu leistenden Zahlungen sowie, wenn sie bereits feststeht, deren Zahl;
-- 5. eine Belehrung über das Rücktrittsrecht nach § 3.
-(3) Der Unternehmer hat auf seine Kosten unverzüglich nach der Unterfertigung der Vertragsurkunde durch den Verbraucher diesem eine Abschrift auszufolgen; die im Abs. 2 genannten Angaben sind darin deutlich lesbar wiederzugeben.
-(4) Die Rechtswirksamkeit eines Vertrags über nichtperiodische Druckschriften ist von der Errichtung der Vertragsurkunde unabhängig.
-
-## § 26a
-<!-- {"label":"§ 26a","id":"NOR12031400","since":"1985-01-01"} -->
-
-§ 26a. (1) Bei Verträgen über periodische Druckschriften, die unter § 26 fallen, hat überdies der Unternehmer, der die Erfüllung des Vertrages als Vertragspartner übernimmt, dem Verbraucher mit der Post eine Urkunde zu übersenden, die deutlich lesbar die in § 26 Abs. 2 angeführten Angaben enthält. Die Frist für den Rücktritt vom Vertrag nach § 3 beginnt jedenfalls erst zu laufen, sobald dem Verbraucher diese Urkunde zugekommen ist. Der Rücktritt kann auch dem Unternehmer gegenüber wirksam erklärt werden, der diese Urkunde zugesandt hat.
-(2) Der Abs. 1 gilt nicht für periodische Druckschriften, die mindestens sechsmal wöchentlich erscheinen.
-
-## § 26b
-<!-- {"label":"§ 26b","id":"NOR40021821","since":"2002-01-01"} -->
-
-§ 26b. Die §§ 26 und 26a gelten nicht für Verträge, in denen der Gesamtpreis oder, wenn ein solcher noch nicht errechenbar ist, der innerhalb eines Jahres zu leistende Kaufpreis mit mehr als 25 000 Euro zahlenmäßig bestimmt ist.
-
 ## § 26d
-<!-- {"label":"§ 26d","id":"NOR12039280","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
+<!-- {"label":"§ 26d","id":"NOR40162136","since":"2014-06-13","amended_by":"BGBl. I Nr. 33/2014"} -->
 
 **Wohnungsverbesserung**
 § 26d. (1) Verträge über Leistungen zur Sanierung von Wohnräumen sind schriftlich zu errichten, wenn der Besteller Verbraucher ist und sie unter solchen Umständen geschlossen werden, die ihn nach § 3 zum Rücktritt berechtigen.
@@ -376,6 +325,7 @@ insoweit unbeachtlich, als das gewählte Recht für den Verbraucher nachteiliger
 - 6. eine Belehrung über das Rücktrittsrecht nach den §§ 3 und 3a.
 (3) Der Unternehmer hat auf seine Kosten unverzüglich nach Unterfertigung der Vertragsurkunde durch den Verbraucher diesem eine Abschrift auszufolgen; darin sind die in Abs. 2 genannten Angaben deutlich lesbar wiederzugeben.
 (4) Die Rechtswirksamkeit eines Vertrags nach Abs. 1 ist von der Errichtung der Vertragsurkunde unabhängig.
+(5) Die Regelungen der Abs. 1 bis 4 gelten nicht für solche Verträge über Leistungen zur Sanierung von Wohnräumen, die dem Fern- und Auswärtsgeschäfte-Gesetz unterliegen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12031509","since":"1979-10-01"} -->
@@ -487,9 +437,9 @@ Wenn und soweit der Heimträger solche Leistungen nicht erbringt, vermittelt ode
 (3) Wer Allgemeine Geschäftsbedingungen oder Formblätter für Verträge verwendet oder empfiehlt, hat diese einer nach § 29 klagebefugten Einrichtung auf deren Verlangen binnen vier Wochen auszufolgen, sofern die Einrichtung glaubhaft macht, dass die Kenntnis der Geschäftsbedingungen oder Formblätter zur Wahrnehmung der Interessen der Verbraucher erforderlich ist.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR40132481","since":"2012-01-01","amended_by":"BGBl. I Nr. 100/2011"} -->
+<!-- {"label":"§ 28a","id":"NOR40162137","since":"2014-06-13","amended_by":"BGBl. I Nr. 33/2014"} -->
 
-§ 28a. (1) Wer im geschäftlichen Verkehr mit Verbrauchern im Zusammenhang mit Haustürgeschäften, Verbraucherkreditverhältnissen, Pauschalreisevereinbarungen, Teilzeitnutzungsrechtsverhältnissen, Abschlüssen im Fernabsatz, der Vereinbarung von missbräuchlichen Vertragsklauseln, der Gewährleistung oder Garantie beim Kauf oder bei der Herstellung beweglicher körperlicher Sachen oder im Zusammenhang mit Diensten der Informationsgesellschaft im elektronischen Geschäftsverkehr oder im Zusammenhang mit Wertpapierdienstleistungen oder Dienstleistungen der Vermögensverwaltung oder Zahlungsdiensten oder der Ausgabe von E-Geld gegen ein gesetzliches Gebot oder Verbot verstößt oder gegen ein gesetzliches Gebot oder Verbot auf Grund der Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27. 12. 2006, S. 36, bei der Erbringung von Dienstleistungen im Binnenmarkt verstößt und dadurch jeweils die allgemeinen Interessen der Verbraucher beeinträchtigt, kann unbeschadet des § 28 Abs. 1 auf Unterlassung geklagt werden.
+§ 28a. (1) Wer im geschäftlichen Verkehr mit Verbrauchern im Zusammenhang mit Haustürgeschäften, außerhalb von Geschäftsräumen geschlossenen Verträgen, den allgemeinen Informationspflichten des Unternehmers (§ 5a), Verbraucherkreditverhältnissen, Pauschalreisevereinbarungen, Teilzeitnutzungsrechtsverhältnissen, Abschlüssen im Fernabsatz, der Vereinbarung von missbräuchlichen Vertragsklauseln, der Gewährleistung oder Garantie beim Kauf oder bei der Herstellung beweglicher körperlicher Sachen, der Forderung von Telefonkosten (§ 6b) oder zusätzlichen Zahlungen (§ 6c), der Leistungsfrist (§ 7a) oder dem Gefahrenübergang (§ 7b), im Zusammenhang mit Diensten der Informationsgesellschaft im elektronischen Geschäftsverkehr, Wertpapierdienstleistungen, Dienstleistungen der Vermögensverwaltung, Zahlungsdiensten oder der Ausgabe von E-Geld gegen ein gesetzliches Gebot oder Verbot verstößt oder gegen ein gesetzliches Gebot oder Verbot auf Grund der Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27. 12. 2006, S. 36, bei der Erbringung von Dienstleistungen im Binnenmarkt verstößt und dadurch jeweils die allgemeinen Interessen der Verbraucher beeinträchtigt, kann unbeschadet des § 28 Abs. 1 auf Unterlassung geklagt werden.
 (1a) Abs. 1 ist auch anzuwenden, wenn ein Unternehmer im geschäftlichen Verkehr mit Verbrauchern im Zusammenhang mit Heimverträgen gegen ein gesetzliches Gebot oder Verbot verstößt und dadurch die allgemeinen Interessen der Verbraucher beeinträchtigt.
 (2) § 28 Abs. 2 ist anzuwenden.
 
@@ -511,14 +461,14 @@ Wenn und soweit der Heimträger solche Leistungen nicht erbringt, vermittelt ode
 (2) Der § 7 Abs. 2 erster Satz und der § 8 Abs. 2 JN sind nicht anzuwenden.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR12038559","since":"1996-07-01","amended_by":"BGBl. Nr. 262/1996"} -->
+<!-- {"label":"§ 30a","id":"NOR40162138","since":"2014-06-13","amended_by":"BGBl. I Nr. 33/2014"} -->
 
 **III. HAUPTSTÜCK**
 **Ergänzende Bestimmungen**
 **Rücktritt von Immobiliengeschäften**
 § 30a. (1) Gibt ein Verbraucher eine Vertragserklärung, die auf den Erwerb eines Bestandrechts, eines sonstigen Gebrauchs- oder Nutzungsrechts oder des Eigentums an einer Wohnung, an einem Einfamilienwohnhaus oder an einer Liegenschaft, die zum Bau eines Einfamilienwohnhauses geeignet ist, am selben Tag ab, an dem er das Vertragsobjekt das erste Mal besichtigt hat, so kann er von seiner Vertragserklärung zurücktreten, sofern der Erwerb der Deckung des dringenden Wohnbedürfnisses des Verbrauchers oder eines nahen Angehörigen dienen soll.
 (2) Der Rücktritt kann binnen einer Woche nach der Vertragserklärung des Verbrauchers erklärt werden. Ist ein Makler eingeschritten und wird die Rücktrittserklärung an diesen gerichtet, so gilt der Rücktritt auch für einen im Zug der Vertragserklärung geschlossenen Maklervertrag. Im übrigen gilt für die Rücktrittserklärung § 3 Abs. 4.
-(3) Die Frist des Abs. 2 beginnt erst zu laufen, sobald der Verbraucher eine Zweitschrift seiner Vertragserklärung und eine schriftliche Belehrung über das Rücktrittsrecht erhalten hat. Das Rücktrittsrecht erlischt jedoch spätestens einen Monat nach dem Tag der erstmaligen Besichtigung.
+(3) Die Frist des Abs. 2 beginnt erst zu laufen, sobald der Verbraucher eine Zweitschrift seiner Vertragserklärung und eine schriftliche Belehrung über das Rücktrittsrecht erhalten hat. Das Rücktrittsrecht erlischt jedoch spätestens einen Monat nach dem Tag der erstmaligen Besichtigung. Rücktrittsrechte, die dem Verbraucher nach anderen Bestimmungen – insbesondere nach §§ 11 ff. FAGG – zustehen, bleiben unberührt.
 (4) Die Zahlung eines Angelds, Reugelds oder einer Anzahlung vor Ablauf der Rücktrittsfrist kann nicht wirksam vereinbart werden.
 
 ## § 30b
@@ -590,22 +540,23 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 (2) Soweit in Vereinbarungen von den §§ 31b bis 31e zum Nachteil des Reisenden abgewichen wird, sind sie unwirksam.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40117766","since":"2010-06-11","amended_by":"BGBl. I Nr. 28/2010"} -->
+<!-- {"label":"§ 32","id":"NOR40162139","since":"2014-06-13","amended_by":"BGBl. I Nr. 33/2014"} -->
 
 **Strafbestimmungen**
 § 32. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht ein Unternehmer oder der für ihn handelnde Vertreter eine Verwaltungsübertretung und ist mit einer Geldstrafe bis 1 450 Euro zu bestrafen, der
 - 1. es unterläßt,
-  - a) eine in den §§ 26 Abs. 1 und 26d Abs. 1 vorgesehene Urkunde zu errichten,
-  - b) in diese die in den §§ 26 Abs. 2 beziehungsweise 26d Abs. 2 vorgeschriebenen Angaben aufzunehmen oder
-  - c) Kreditnehmer oder Interzedenten den §§ 25a bis 25c entsprechend zu belehren oder zu informieren,
-- 2. dem § 26 Abs. 3 oder dem § 26d Abs. 3 zuwiderhandelt,
+  - a) die Informationspflicht nach § 5a vollständig und mit zutreffenden Angaben zu erfüllen,
+  - b) die Ware im Sinn des § 7a rechtzeitig bereitzustellen oder abzuliefern,
+  - c) die in § 26d Abs. 1 vorgesehene Urkunde mit den in § 26d Abs. 2 vorgeschriebenen Angaben zu errichten oder
+  - d) Kreditnehmer oder Interzedenten den §§ 25a bis 25c entsprechend zu belehren oder zu informieren,
+- 2. dem § 26d Abs. 3 zuwiderhandelt,
 - 3. dem § 11 Abs. 1 zuwiderhandelt,
 - 4. dem § 12 Abs. 1 zuwiderhandelt,
 - 5. einem Verbraucher ohne dessen Veranlassung Waren übersendet oder Dienstleistungen erbringt und damit eine Zahlungsaufforderung verbindet,
-- 6. in die dem Verbraucher gemäß § 3 Abs. 1 auszufolgende Urkunde unrichtige Angaben aufnimmt oder
-- 7. ein Ferngespräch beginnt, ohne zu Beginn des Gesprächs den Namen (die Firma) des Unternehmers und den geschäftlichen Zweck des Gesprächs klar und verständlich offenzulegen.
+- 6. in die dem Verbraucher gemäß § 3 Abs. 1 auszufolgende Urkunde unrichtige Angaben aufnimmt.
+(Anm.: Z 7 aufgehoben durch BGBl. I Nr. 33/2014)
 (2) Macht im Fall des Abs. 1 Z 3 ein Dritter gegen den Verbraucher oder dessen Bürgen die Wechselschuld wechselmäßig oder im Fall des Abs. 1 Z 4 der Unternehmer oder ein Dritter die abgetretene Lohn- oder Gehaltsforderung gegen den Dienstgeber geltend, so kann die Obergrenze der Geldstrafe bis zum Betrag der Wechselsumme beziehungsweise dem Betrag, dessen Zahlung vom Dienstgeber verlangt worden ist, jedenfalls aber bis zum Doppelten überschritten werden.
-(3) Die Verjährungsfrist beginnt in den Fällen des Abs. 1 Z 3 und 4 - je nachdem, welcher Zeitpunkt früher liegt - mit der wechselmäßigen Geltendmachung oder mit der Rückstellung oder Vernichtung des Wechsels beziehungsweise mit der Geltendmachung der abgetretenen Lohn- oder Gehaltsforderung gegenüber dem Dienstgeber oder mit dem Zeitpunkt zu laufen, an dem die Abtretung rückgängig gemacht wird.
+(3) Die Verjährungsfrist beginnt in den Fällen des Abs. 1 Z 3 und 4 – je nachdem, welcher Zeitpunkt früher liegt – mit der wechselmäßigen Geltendmachung oder mit der Rückstellung oder Vernichtung des Wechsels beziehungsweise mit der Geltendmachung der abgetretenen Lohn- oder Gehaltsforderung gegenüber dem Dienstgeber oder mit dem Zeitpunkt zu laufen, an dem die Abtretung rückgängig gemacht wird.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12031519","since":"1979-10-01"} -->
@@ -710,12 +661,18 @@ Mit diesem Bundesgesetz werden die Richtlinie 97/7/EG über den Verbraucherschut
 (Anm.: Abs. 2 Zu den §§ 31a und 32 Abs. 1 Z 1 lit. c des Konsumentenschutzgesetzes, BGBl. Nr. 140/1979) Der Art. III ist nur auf Verträge anzuwenden, die nach dem Inkrafttreten dieses Bundesgesetzes geschlossen werden.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR40018143","since":"2001-05-09"} -->
+<!-- {"label":"Art. 5","id":"NOR40162303","since":"2014-06-13"} -->
 
-**Artikel V**
-**Umsetzung**
-**(Anm.: aus BGBl. I Nr. 48/2001, zu BGBl. Nr. 140/1979)**
-Mit diesem Bundesgesetz wird die Richtlinie 1999/44/EG zu bestimmten Aspekten des Verbrauchsgüterkaufs und der Garantien für Verbrauchsgüter, ABl. Nr. L 171 vom 7. Juli 1999, S 12, umgesetzt.
+**Artikel 5**
+**Umsetzungshinweis und Verhältnis zu sektorspezifischen Bestimmungen**
+**(Anm.: aus BGBl. I Nr. 33/2014, zu den §§ 3, 5a, 5b, 5c, 6b, 6c, 7a, 7b, 26d, 28a, 30a und 32, BGBl. Nr. 140/1979)**
+§ 1. Mit Artikel 2 dieses Bundesgesetzes wird die Richtlinie 2011/83/EU über die Rechte der Verbraucher, zur Abänderung der Richtlinie 93/13/EWG und der Richtlinie 1999/44/EG sowie zur Aufhebung der Richtlinie 85/577/EWG und der Richtlinie 97/7/EG, ABl. Nr. L 304 vom 22.11.2011 S. 64, umgesetzt.
+
+## Art. 5 § 2
+<!-- {"label":"Art. 5 § 2","id":"NOR40164065","since":"2014-06-13"} -->
+
+**(Anm.: aus BGBl. I Nr. 33/2014, zu den §§ 3, 5a, 5b, 5c, 6b, 6c, 7a, 7b, 26d, 28a, 30a und 32, BGBl. Nr. 140/1979)**
+§ 2. Soweit eine der mit Artikel 2 eingeführten oder geänderten Bestimmungen zu einer anderen Gesetzesbestimmung, die der Umsetzung eines sektorspezifischen Unionsrechtsakts dient, oder zu einem innerstaatlich unmittelbar anwendbaren Unionsrechtsakt in einem unlösbaren inhaltlichen Widerspruch steht, ist sie auf die von der kollidierenden Vorschrift erfassten Verträge nicht anzuwenden.
 
 ## Art. 9
 <!-- {"label":"Art. 9","id":"NOR40148652","since":"2013-03-21"} -->
