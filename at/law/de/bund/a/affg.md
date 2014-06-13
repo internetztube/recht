@@ -78,6 +78,11 @@ dient.
 (2) Soweit sich die in diesem Bundesgesetz verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter. Bei der Anwendung dieser Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12069159","since":"1978-12-30","amended_by":"BGBl. Nr. 668/1978"} -->
+<!-- {"label":"§ 8","id":"NOR40162427","since":"2014-06-13"} -->
 
-§ 8. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
+§ 8. § 5 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, tritt mit 1. Jänner 2015 in Kraft.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40162426","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+
+§ 9. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
