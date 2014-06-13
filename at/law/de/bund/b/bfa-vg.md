@@ -197,7 +197,7 @@ binnen einer Woche ab Vorlage der Beschwerde durch Beschluss die aufschiebende W
 (4) Ein Ablauf der Frist nach Abs. 1 steht der Zuerkennung der aufschiebenden Wirkung nicht entgegen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40148944","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 18","id":"NOR40162447","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Aberkennung der aufschiebenden Wirkung einer Beschwerde**
 § 18. (1) Einer Beschwerde gegen eine abweisende Entscheidung über einen Antrag auf internationalen Schutz kann das Bundesamt die aufschiebende Wirkung aberkennen, wenn
@@ -216,7 +216,7 @@ Hat das Bundesamt die aufschiebende Wirkung nicht aberkannt, so ist Abs. 2 auf d
 (4) Der Beschwerde gegen eine Ausweisung gemäß § 66 FPG darf die aufschiebende Wirkung nicht aberkannt werden.
 (5) Das Bundesverwaltungsgericht hat der Beschwerde, der die aufschiebende Wirkung vom Bundesamt aberkannt wurde, binnen einer Woche ab Vorlage der Beschwerde die aufschiebende Wirkung zuzuerkennen, wenn anzunehmen ist, dass eine Zurückweisung, Zurückschiebung oder Abschiebung des Fremden in seinen Herkunftsstaat eine reale Gefahr einer Verletzung von Art. 2 EMRK, Art. 3 EMRK, Art. 8 EMRK oder der Protokolle Nr. 6 oder Nr. 13 zur Konvention bedeuten würde oder für ihn als Zivilperson eine ernsthafte Bedrohung des Lebens oder der Unversehrtheit infolge willkürlicher Gewalt im Rahmen eines internationalen oder innerstaatlichen Konfliktes mit sich bringen würde.
 (6) Ein Ablauf der Frist nach Abs. 5 steht der Zuerkennung der aufschiebenden Wirkung nicht entgegen.
-(7) Die §§ 13 Abs. 2 bis 5 und 22 VwGVG sind nicht anwendbar.
+(7) Die §§ 13 Abs. 2 bis 5 und 22 VwGVG sind in den Fällen der Abs. 1 bis 6 nicht anwendbar.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40148945","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
@@ -709,7 +709,7 @@ Bei der Betrauung ist darauf zu achten, dass auszuwählende juristische Personen
 § 55. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40154399","since":"2014-01-01","amended_by":"BGBl. I Nr. 144/2013"} -->
+<!-- {"label":"§ 56","id":"NOR40162448","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Inkrafttreten**
 § 56. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2014 in Kraft.
@@ -717,6 +717,7 @@ Bei der Betrauung ist darauf zu achten, dass auszuwählende juristische Personen
 (3) Die §§ 7, 8, 13 Abs. 6, 15, die Überschrift des 5. Hauptstückes und die §§ 16 bis 22b samt Überschriften, §§ 26 Abs. 1 letzter Satz, 27 Abs. 1 Z 12 und § 58 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2013 treten mit 1. Jänner 2014 in Kraft. Die Überschrift des 5. Hauptstückes in der Fassung vor dem BGBl. I Nr. 68/2013 tritt mit Ablauf des 31. Dezember 2013 außer Kraft.
 (4) Die Anordnungen des Bundesgesetzes BGBl. I Nr. 68/2013 sind so zu verstehen, dass sie sich auf jene Fassung dieses Bundesgesetzes beziehen, die es durch das Fremdenbehördenneustrukturierungsgesetz – FNG, BGBl. I Nr. 87/2012, erhalten würde.
 (5) Die §§ 9 Abs. 5 und 22a Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2013 treten mit 1. Jänner 2014 in Kraft. Die Anordnungen des Bundesgesetzes BGBl. I Nr. 144/2013 sind so zu verstehen, dass sie sich auf jene Fassung dieses Bundesgesetzes beziehen, die es durch das FNG-Anpassungsgesetz, BGBl. I Nr. 68/2013, erhalten würde.
+(6) § 18 Abs. 7 in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, tritt mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40141971","since":"2014-01-01"} -->
