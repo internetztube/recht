@@ -191,7 +191,7 @@ ist als Bemessungsgrundlage das für den Kalendermonat vor dem Beschäftigungsve
 (2) Der Anwartschaftsberechtigte kann die BV-Kasse einmalig anweisen, die Durchführung von Verfügungen nach § 17 Abs. 1 Z 1, 3 oder 4 oder Abs. 2a ein bis sechs ganze Monate nach Fälligkeit vorzunehmen. An eine solche Anweisung ist die BV-Kasse nur dann gebunden, wenn sie spätestens 14 Tage vor Fälligkeit gemäß Abs. 1 bei ihr einlangt. Im Aufschubzeitraum ist die Abfertigung im Rahmen der Veranlagungsgemeinschaft weiter zu veranlagen. Mit dem Ende des letzten vollen Monats des Aufschubzeitraumes ist eine ergänzende Ergebniszuweisung vorzunehmen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40094098","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+<!-- {"label":"§ 17","id":"NOR40162574","since":"2014-06-13","amended_by":"BGBl. I Nr. 42/2014"} -->
 
 **Verfügungsmöglichkeiten des Anwartschaftsberechtigten über die Abfertigung**
 § 17. (1) Nach Beendigung des Arbeitsverhältnisses kann der Anwartschaftsberechtigte, ausgenommen in den in § 14 Abs. 2 genannten Fällen,
@@ -200,7 +200,7 @@ ist als Bemessungsgrundlage das für den Kalendermonat vor dem Beschäftigungsve
 - 3. die Übertragung der gesamten Abfertigung in die BV-Kasse des neuen Arbeitgebers oder in eine für die Selbständigenvorsorge ausgewählte BV-Kasse verlangen;
 - 4. die Überweisung der gesamten Abfertigung
   - a) an ein Versicherungsunternehmen, bei dem der Arbeitnehmer bereits Versicherter im Rahmen einer betrieblichen Kollektivversicherung (§ 18f des Versicherungsaufsichtgesetzes, BGBl. Nr. 569/1978) ist oder an ein Versicherungsunternehmen seiner Wahl als Einmalprämie für eine vom Anwartschaftsberechtigten nachweislich abgeschlossene Pensionszusatzversicherung (§ 108b des Einkommensteuergesetzes 1988 – EStG 1988, BGBl. Nr. 400) oder
-  - b) an eine Pensionskasse oder an eine Einrichtung im Sinne des § 5 Z 4 des Pensionskassengesetzes (PKG), BGBl. Nr. 281/1990, bei der der Anwartschaftsberechtigte bereits Berechtigter im Sinne des § 5 PKG ist, als Beitrag gemäß § 15 Abs. 3 Z 10 PKG,
+  - b) an eine Pensionskasse oder an eine Einrichtung im Sinne des § 5 Z 4 des Pensionskassengesetzes (PKG), BGBl. Nr. 281/1990, bei der der Anwartschaftsberechtigte bereits Berechtigter im Sinne des § 5 PKG ist, als Beitrag gemäß § 15 Abs. 3 Z 10 PKG oder an eine Einrichtung der zusätzlichen Pensionsversicherung nach § 479 ASVG, in der der Anwartschaftsberechtige versichert ist,
 verlangen.
 (2) Gibt der Anwartschaftsberechtigte die Erklärung über die Verwendung des Abfertigungsbetrages nicht binnen sechs Monaten nach Beendigung des Arbeitsverhältnisses oder nach den sich aus § 14 Abs. 4 Z 2 oder 3 ergebenden Zeitpunkten ab, ist der Abfertigungsbetrag weiter zu veranlagen. Im Falle eines innerhalb der Verfügungsfrist eingeleiteten arbeitsgerichtlichen Verfahrens über abfertigungsrelevante Umstände (etwa Entgeltansprüche oder die Art der Beendigung des Arbeitsverhältnisses) kann der Arbeitnehmer entweder innerhalb der Frist nach dem ersten Satz oder innerhalb von sechs Monaten nach dem Eintritt der Rechtskraft des Gerichtsurteils verfügen.
 (2a) Der Anwartschaftsberechtigte kann, auch wenn die Voraussetzungen des § 14 Abs. 2 für eine Verfügung über die Abfertigung nicht vorliegen, sowie nach einer Verfügung im Sinne des Abs. 1 Z 2 (abweichend von Abs. 2) eine Verfügung über die gesamte Abfertigung in der jeweiligen BV-Kasse im Sinne des Abs. 1 Z 3 verlangen, wenn die Abfertigungsanwartschaft seit der Beendigung des Arbeitsverhältnisses mindestens drei Jahre beitragsfrei gestellt ist. Die Verfügung kann frühestens nach dem Ablauf der Dreijahresfrist vorgenommen werden.
@@ -506,7 +506,7 @@ mit einer festen Laufzeit, wenn sie auf Grund einer gesonderten Widmung dazu bes
 (7) Die Rechenschaftsberichte der Veranlagungsgemeinschaften sind den Mitgliedern des Aufsichtsrates der BV-Kasse sowie für die jeweilige Veranlagungsgemeinschaft auf Verlangen den beitragsleistenden Arbeitgebern und den zuständigen Betriebsräten unverzüglich zu übermitteln. Darüber hinaus bestehen keine Verpflichtungen zur Offenlegung oder Veröffentlichung des Rechenschaftsberichtes.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40094123","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+<!-- {"label":"§ 41","id":"NOR40162575","since":"2014-06-13","amended_by":"BGBl. I Nr. 42/2014"} -->
 
 **Übertragung des einer Veranlagungsgemeinschaft zugeordneten Vermögens**
 § 41. (1) Die FMA hat das einer Veranlagungsgemeinschaft zugeordnete Vermögen mittels Bescheid auf eine andere BV-Kasse nach Einholung von deren Zustimmung zu übertragen, wenn
@@ -516,7 +516,7 @@ mit einer festen Laufzeit, wenn sie auf Grund einer gesonderten Widmung dazu bes
 - 4. ein Antrag auf Auflösung der BV-Kasse bewilligt wird.
 (2) Die Zurücklegung der Konzession ist nur dann rechtswirksam möglich, wenn die BV-Kasse hinsichtlich der Übertragung des einer Veranlagungsgemeinschaft zugeordneten Vermögens eine andere BV-Kasse namhaft gemacht hat und deren Zustimmung der FMA nachgewiesen wurde.
 (3) Die Auflösung der BV-Kasse und die Übertragung des der Veranlagungsgemeinschaft zugeordneten Vermögens sind im Amtsblatt zur Wiener Zeitung zu verlautbaren.
-(4) Die Übertragung des einer Veranlagungsgemeinschaft zugeordneten Vermögens auf eine andere BV-Kasse bewirkt deren Eintritt in alle von der früheren BV-Kasse für die Veranlagungsgemeinschaft abgeschlossenen Verträge im Wege der Gesamtrechtsnachfolge.
+(4) Die Übertragung des einer Veranlagungsgemeinschaft zugeordneten Vermögens auf eine andere BV-Kasse bewirkt deren Eintritt in alle von der früheren BV-Kasse für die Veranlagungsgemeinschaft abgeschlossenen Verträge im Wege der Gesamtrechtsnachfolge. Das einer Veranlagungsgemeinschaft zugeordnete Vermögen kann von der anderen BV-Kasse abweichend von § 28 Abs. 1 und 2 in einer eigenen Veranlagungsgemeinschaft verwaltet werden. Für diese Veranlagungsgemeinschaft ist der Abschluss neuer Beitrittsverträge gemäß § 11 Abs. 1 nicht zulässig; für zum Zeitpunkt der Übertragung bereits abgeschlossene Beitrittsverträge ist die Einbeziehung neuer Anwartschaftsberechtigter jedoch weiterhin zulässig.
 (5) Die FMA hat bis zur Durchführung der Übertragung des einer Veranlagungsgemeinschaft zugeordneten Vermögens dessen provisorische Verwaltung durch eine andere BV-Kasse nach Einholung deren Zustimmung anzuordnen.
 
 ## § 42
@@ -886,7 +886,7 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 - 8. des 4. und 5. Teiles der Bundesminister für Wirtschaft und Arbeit und der Bundesminister für Finanzen im Rahmen ihres Wirkungsbereiches betraut.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40155846","since":"2013-08-08","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 73","id":"NOR40162576","since":"2014-06-13","amended_by":"BGBl. I Nr. 42/2014"} -->
 
 **Inkrafttreten**
 § 73. (1) § 30 Abs. 2 Z 6, § 30 Abs. 3 Z 9, § 31 Abs. 1 Z 5 und die Anlagen 1 und 2 zu § 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2003 treten mit 1. September 2003 in Kraft.
@@ -912,6 +912,7 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 (21) § 30 Abs. 1, § 30 Abs. 2 Z 5a, 6, 7 und 8, § 30 Abs. 3 Z 4, 7, 7a und 7b, § 31Abs. 1 Z 3a, § 44 Abs. 2 und § 45 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2013 treten mit dem der Kundmachung folgenden Tag in Kraft. § 40 Abs. 6 und § 45a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2013 treten mit 1. Jänner 2014 in Kraft.
 (22) § 20 Abs. 1, § 30 Abs. 2 Z 2 und Abs. 3 Z 8 lit. b sowie § 31 Abs. 1 Z 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft.
 (23) Die §§ 6 Abs. 4, 7 Abs. 6, 52 Abs. 1a, 52 Abs. 2 dritter Satz und 55 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013 treten mit 1. Jänner 2014 in Kraft. Diese Bestimmungen finden auf Freistellungen gegen Entfall des Entgelts oder Herabsetzungen der Normalarbeitszeit nach den §§ 14a oder 14b AVRAG Anwendung, soweit diese nach dem 31. Dezember 2013 beginnen. Auf zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes laufende Freistellungen gegen Entfall des Entgelts oder Herabsetzungen der Normalarbeitszeit nach den §§ 14a oder 14b AVRAG kommt § 7 Abs. 6 in der Fassung vor dem In-Kraft-Treten dieses Bundesgesetzes zur Anwendung. Personen, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes eine Eigenpension aus der gesetzlichen Pensionsversicherung beziehen und der Selbständigenvorsorge nach dem 4. Teil unterliegen, können bis zum 31. Dezember 2014 schriftlich gegenüber der Sozialversicherungsanstalt der Gewerblichen Wirtschaft erklären, keine Beiträge nach dem 4. Teil mehr zu leisten. Die Beitragspflicht endet mit Ende des Kalendermonats, in dem diese Erklärung bei der Sozialversicherungsanstalt der Gewerblichen Wirtschaft einlangt. Der Verfügungsanspruch entsteht mit dem auf das Ende der Beitragspflicht folgenden Monatsersten.
+(24) § 41 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2014 ist auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2013 beginnen.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40155847","since":"2013-08-08"} -->
