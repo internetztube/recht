@@ -144,7 +144,7 @@ hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiv
 (2) Eine Übermittlung der Meldungen an die FMA ist nur auf deren ausdrückliches Verlangen erforderlich.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40161213","since":"2014-02-20","amended_by":"BGBl. II Nr. 28/2014"} -->
+<!-- {"label":"§ 17","id":"NOR40162792","since":"2014-06-13","amended_by":"BGBl. II Nr. 144/2014"} -->
 
 **Übergangs- und Schlussbestimmungen**
 § 17. (1) Diese Verordnung tritt mit 1. Jänner 2007 in Kraft. § 5 Abs. 1 Z 1 sowie die §§ 7 bis 14, ausgenommen § 9 Abs. 1 Z 4 in Verbindung mit § 10, und § 13 Abs. 1 Z 3 sind erstmalig auf Meldungen zum Stichtag 31. März 2008 anzuwenden.
@@ -156,6 +156,8 @@ hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiv
 (7) § 11a in der Fassung der Verordnung BGBl. II Nr. 218/2012 ist erstmals auf Meldungen zum Meldestichtag 30. Juni 2012 anzuwenden.
 (8) § 5 Abs. 1 Z 5, § 6, § 10a und § 11 sowie die Anlagen A3e, A3f, F3e und F3f in der Fassung der Verordnung BGBl. II Nr. 425/2012 treten mit 31. Dezember 2012 in Kraft.
 (9) § 9 Abs. 2 tritt mit dem der Kundmachung folgenden Tag in Kraft. Die Anlagen A1a, A2, A3d, B1, B3d, C1, C3d, D3d und E3d in der Fassung der Verordnung BGBl. II Nr. 28/2014 sind erstmals auf Meldungen zum Meldestichtag 31. März 2014 anzuwenden.
+(10) § 7 Abs. 1, § 8, § 9, § 10 Abs. 1, § 11 Abs. 1, § 12 Abs. 1, § 13 und § 14 sowie die Anlagen A3b, B3b, C3b, D3b und E3b in der Fassung der Verordnung BGBl. II Nr. 144/2014 treten mit 1. Juli 2014 in Kraft und sind erstmals auf Meldungen zum Meldestichtag 30. September 2014 anzuwenden.
+(11) Die Anlagen C1, C3a, C3c, C3d, E1, E3a und E3d treten mit Ablauf des 30. Juni 2014 außer Kraft; sie sind letztmalig auf Meldungen zum Meldestichtag 30. Juni 2014 anzuwenden.
 
 ## Anl. 1/1a
 <!-- {"label":"Anl. 1/1a","id":"NOR40161215","since":"2014-02-20","amended_by":"BGBl. II Nr. 28/2014"} -->
