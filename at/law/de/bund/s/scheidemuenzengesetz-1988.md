@@ -183,7 +183,7 @@ zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zustän
 § 18. Der Bundesminister für Finanzen hat auf Antrag festzustellen, ob eine Verwechslungsgefahr im Sinne des § 17 Abs. 1 Z 3 besteht.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40064426","since":"2005-06-10","amended_by":"BGBl. I Nr. 38/2005"} -->
+<!-- {"label":"§ 19","id":"NOR40162431","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Übergangs- und Schlußbestimmungen**
 § 19. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1989 in Kraft.
@@ -197,6 +197,7 @@ zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zustän
 (6) § 21 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/1998 tritt mit der Teilnahme Österreichs an der dritten Stufe der Wirtschafts- und Währungsunion (WWU) ohne Ausnahmeregelung im Sinne des Artikels 109k des Vertrages zur Gründung der Europäischen Gemeinschaft (EG-Vertrag) in Kraft.
 (7) § 2, § 3, §§ 8 bis 12, § 17 Abs. 2 und 3, § 19 Abs. 5, § 21 sowie der Entfall von § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2000 treten am 1. Jänner 2002 in Kraft.
 (8) § 17 Abs. 1 Z 3, § 17 Abs. 2 sowie § 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2005 treten mit 1. Juli 2005 in Kraft; § 17 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2005 tritt gleichzeitig außer Kraft. § 17 Abs. 2 Z 2 in der Fassung des Bundesgesetzes 38/2005 ist auf Medaillen und Münzstücke, die vor dem 21. Dezember 2004 hergestellt, eingeführt oder verbreitet wurden, erst ab dem 1. Jänner 2010 anzuwenden. Bis zu diesem Zeitpunkt gilt für solche Erzeugnisse § 17 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2000.
+(9) § 3 Abs. 3 bis 6 in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, tritt mit 1. Juli 2014 in Kraft.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12050039","since":"1989-01-01"} -->
