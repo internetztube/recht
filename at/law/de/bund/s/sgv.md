@@ -52,7 +52,7 @@ language_status: "official"
 - 2. bei Fingerabdrücken insgesamt 30,20 Euro.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40142173","since":"2012-08-31","amended_by":"BGBl. II Nr. 287/2012"} -->
+<!-- {"label":"§ 8","id":"NOR40163117","since":"2014-06-26","amended_by":"BGBl. II Nr. 155/2014"} -->
 
 § 8. (1) Diese Verordnung tritt mit 1. August 1996 in Kraft. Gleichzeitig tritt die Verordnung des Bundesministers für Inneres über die Festsetzung von Pauschalbeträgen als Kostenersatz bei Fehlalarmen (Fehlalarmkostenersatz-Verordnung), BGBl. Nr. 295/1996, außer Kraft.
 (2) § 2 in der Fassung der Verordnung BGBl. II Nr. 230/1998 tritt mit 20. Juli 1998 in Kraft.
@@ -60,3 +60,4 @@ language_status: "official"
 (4) Die §§ 1 Abs. 1 und 2, 2 Abs. 1 und 2, 4 Abs. 1 und 2, sowie § 5 in der Fassung der Verordnung BGBl. II Nr. 399/2001 treten mit 1. Jänner 2002 in Kraft.
 (5) Der Titel der Verordnung und die §§ 6 und 7 in der Fassung der Verordnung, BGBl. II Nr. 358/2002, treten mit 1. Oktober 2002 in Kraft.
 (6) § 4 Abs. 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 287/2012 tritt mit 1. September 2012 in Kraft.
+(7) Die Promulgationsklausel sowie die §§ 1, 2 Abs. 1 und Abs. 2, 4, 5 und 6 in der Fassung der Verordnung BGBl. II Nr. 155/2014 treten mit 1. Juli 2014 in Kraft.
