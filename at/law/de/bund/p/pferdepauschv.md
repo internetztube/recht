@@ -17,6 +17,11 @@ language_status: "official"
 
 § 1. Unternehmer, die weder buchführungspflichtig sind noch freiwillig Bücher führen, können die mit Umsätzen im Sinne des § 2 Abs. 1 zusammenhängenden Vorsteuerbeträge, die gemäß § 12 und Art. 12 des Umsatzsteuergesetzes 1994 abziehbar sind, ausgenommen solcher des § 2 Abs. 2, nach dem Durchschnittssatz gemäß § 3 berechnen.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40163166","since":"2014-06-27","amended_by":"BGBl. II Nr. 159/2014"} -->
+
+§ 1a. Bei Unternehmern, deren Umsätze gemäß § 2 Abs. 1 ertragsteuerlich zu Einkünften gemäß § 21 des Einkommensteuergesetzes 1988, BGBl. Nr. 400/1988 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014, führen, ist die Verordnung nur anwendbar, wenn eine Umsatzgrenze von 400 000 Euro nicht überschritten wird. Für die Ermittlung dieser Umsatzgrenze und für den Zeitpunkt des Eintritts der aus Über- oder Unterschreiten der Umsatzgrenze resultierenden umsatzsteuerlichen Folgen ist § 125 der Bundesabgabenordnung, BGBl. Nr. 194/1961 in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2014, sinngemäß anzuwenden.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40161451","since":"2014-03-11"} -->
 
@@ -34,6 +39,7 @@ language_status: "official"
 § 4. Soweit die abziehbaren Vorsteuerbeträge nach dem Durchschnittssatz berechnet werden, ist der Unternehmer von der Aufzeichnungspflicht gemäß § 18 Abs. 2 Z 5 und 6 Umsatzsteuergesetz 1994 befreit.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40161454","since":"2014-03-11"} -->
+<!-- {"label":"§ 5","id":"NOR40163165","since":"2014-06-27","amended_by":"BGBl. II Nr. 159/2014"} -->
 
-§ 5. Diese Verordnung ist erstmals bei der Veranlagung für das Kalenderjahr 2014 anzuwenden.
+§ 5. (1) Diese Verordnung ist erstmals bei der Veranlagung für das Kalenderjahr 2014 anzuwenden.
+(2) § 1a in der Fassung der Verordnung BGBl. II Nr. 159/2014 ist erstmals bei der Veranlagung für das Kalenderjahr 2015 anzuwenden.
