@@ -13,7 +13,7 @@ language_status: "official"
 # Schaffung eines eigenen Verfahrens für die Erstattung der abziehbaren Vorsteuern an ausländische Unternehmer
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40108593","since":"2009-07-14","amended_by":"BGBl. II Nr. 222/2009"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40163167","since":"2014-06-27","amended_by":"BGBl. II Nr. 158/2014"} -->
 
 **Artikel I**
 **Erstattung der Vorsteuerbeträge in einem besonderen Verfahren**
@@ -21,8 +21,9 @@ language_status: "official"
 § 1. (1) Die Erstattung der abziehbaren Vorsteuerbeträge an nicht im Inland ansässige Unternehmer, das sind solche, die im Inland weder ihren Sitz noch eine Betriebsstätte haben, ist abweichend von den §§ 20 und 21 Abs. 1 bis 5 UStG 1994 nach Maßgabe der §§ 2, 3 und 3a durchzuführen, wenn der Unternehmer im Erstattungszeitraum
 - 1. keine Umsätze im Sinne des § 1 Abs. 1 Z 1 und 2 und Art. 1 UStG 1994 oder
 - 2. nur steuerfreie Umsätze im Sinne des § 6 Abs. 1 Z 3 UStG 1994 oder
-- 3. nur Umsätze, bei denen die Steuerschuld auf den Leistungsempfänger übergeht (§ 19 Abs. 1 zweiter Unterabsatz UStG 1994), ausgeführt hat;
-- 4. weiters, wenn der Unternehmer nur Umsätze gemäß § 3a Abs. 13 lit. b UStG 1994 ausgeführt und von der Regelung des § 25a UStG 1994 oder in einem anderen Mitgliedstaat von der Regelung der Art. 357 bis 369 Richtlinie 2006/112/EG Gebrauch gemacht hat.
+- 3. nur Umsätze, bei denen die Steuerschuld auf den Leistungsempfänger übergeht (§ 19 Abs. 1 zweiter Unterabsatz UStG 1994) oder
+- 4. im Inland nur Umsätze, die unter eine Sonderregelung gemäß § 25a, Art. 25a UStG 1994 oder eine Regelung gemäß Art. 358 bis 369k der Richtlinie 2006/112/EG in einem anderen Mitgliedstaat fallen,
+ausgeführt hat.
 (2) Abs. 1 gilt nicht für Vorsteuerbeträge, die anderen als den in Abs. 1 bezeichneten Umsätzen im Inland zuzurechnen sind.
 
 ## Art. 1 § 2
@@ -65,7 +66,7 @@ Werden weitere zusätzliche Informationen angefordert, so besteht der Anspruch a
 (2) Die abziehbaren Vorsteuerbeträge sind in den Fällen des Abs. 1 durch Vorlage der Rechnungen und zollamtlichen Belege (Einfuhrumsatzsteuer) im Original nachzuweisen.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR40108595","since":"2009-07-14","amended_by":"BGBl. II Nr. 222/2009"} -->
+<!-- {"label":"Art. 2","id":"NOR40163168","since":"2014-06-27","amended_by":"BGBl. II Nr. 158/2014"} -->
 
 **Artikel II**
 (1) Diese Verordnung tritt mit 1. Jänner 1995 in Kraft und ist erstmals auf Vorsteuerbeträge anzuwenden, die in das Kalenderjahr 1995 fallen.
@@ -73,3 +74,4 @@ Werden weitere zusätzliche Informationen angefordert, so besteht der Anspruch a
 (3) Art. 1 § 3 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 416/2001 ist erstmals auf Vorsteuerbeträge anzuwenden, die in das Kalenderjahr 2002 fallen.
 (4) Art. I § 1 Abs. 1 Z 5 ist erstmals auf Vorsteuerbeträge anzuwenden, die in Zeiträume nach dem 30. Juni 2003 fallen.
 (5) Art. I § 1 Abs. 1, § 3 und § 3a, jeweils in der Fassung der Verordnung BGBl. II Nr. 222/2009, sind erstmals auf Vorsteuererstattungsanträge anzuwenden, die nach dem 31. Dezember 2009 gestellt werden.
+(6) Art. I § 1 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 158/2014 ist erstmals auf Vorsteuerbeträge anzuwenden, die in das Kalenderjahr 2015 fallen.
