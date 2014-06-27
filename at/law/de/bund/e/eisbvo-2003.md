@@ -36,47 +36,6 @@ language_status: "official"
 tätig sind. Soweit in dieser Verordnung personenbezogene Bezeichnungen wie zB Betriebsleiter, Triebfahrzeugführer oder Arzt nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise.
 - 6. Betriebsanlagen: alle unmittelbar dem Betrieb dienenden Eisenbahnanlagen (§ 10 Eisenbahngesetz 1957), insbesondere die bau-, maschinen- und elektrotechnischen Anlagen für den Fahrbetrieb, einschließlich der Hilfsbauwerke, und sonstige Anlagen, die den Zu- und Abgang sowie das Be- und Entladen ermöglichen.
 
-## § 3
-<!-- {"label":"§ 3","id":"NOR40040541","since":"2003-03-15"} -->
-
-**Grundsätze**
-§ 3. Betriebsanlagen und Fahrbetriebsmittel müssen so beschaffen sein, dass sie den Anforderungen der Sicherheit und Ordnung genügen. Diese Anforderungen gelten als erfüllt, wenn Betriebsanlagen und Fahrbetriebsmittel gemäß den Bestimmungen dieser Verordnung und den von der Behörde erteilten Genehmigungen gebaut sind und betrieben werden.
-
-## § 4
-<!-- {"label":"§ 4","id":"NOR40063663","since":"2005-04-21"} -->
-
-**Allgemeine Anforderungen an den Bau**
-§ 4. (1) Betriebsanlagen und Fahrbetriebsmittel müssen so gebaut sein, dass ihr verkehrsüblicher Betrieb niemanden schädigt oder vermeidbar gefährdet. Sie müssen insbesondere so gebaut sein, dass
-- 1. die im Betrieb auftretenden Beanspruchungen mechanischer, elektrischer und thermischer Art ohne Betriebsgefährdung aufgenommen werden können,
-- 2. gefährdende Teile und Einrichtungen nicht unabsichtlich berührt werden können,
-- 3. die Entstehung und Ausbreitung von Bränden durch vorbeugende Maßnahmen erschwert werden und im Brandfall die Möglichkeit zur Rettung von Personen sowie zur Brandbekämpfung besteht,
-- 4. bei Gleichstrombahnen mit Energieübertragung über Fahrschienen nachteilige Wirkungen der Streustromkorrosion gering sind,
-- 5. Bauteile und Einrichtungen gegen äußere Einwirkungen geschützt sind, soweit es für die Sicherheit und Ordnung des Betriebes erforderlich ist,
-- 6. das Bestehenbleiben zu hoher Berührungsspannungen durch Schutzmaßnahmen verhindert wird und
-- 7. durch elektrische Beeinflussungen die Betriebssicherheit nicht beeinträchtigt werden kann.
-(2) Einrichtungen in Betriebsanlagen und Fahrbetriebsmitteln, die für die Benützung oder Betätigung durch Fahrgäste bestimmt sind, müssen gut erkennbar sowie leicht erreichbar und bedienbar sein. Ihre Handhabung muss leicht erfassbar sein. Fehlbedienungen dürfen zu keiner Betriebsgefährdung führen.
-(3) Bei Betriebsanlagen und Fahrbetriebsmitteln müssen Maßnahmen getroffen sein, die eine vermeidbare Betriebsgefährdung als Folge unbefugten Betätigens verhindern.
-(4) Ausfälle und Störungen von selbsttätig wirkenden Einrichtungen in Betriebsanlagen und Fahrbetriebsmitteln müssen besetzten Stellen in betriebsnotwendigem Umfang angezeigt werden.
-(5) Zu den baulichen Anforderungen gehören auch Maßnahmen, die behinderten, älteren oder gebrechlichen Personen, werdenden Müttern, Kindern und Fahrgästen mit kleinen Kindern die Benützung der Betriebsanlagen und Fahrbetriebsmittel barrierefrei ermöglichen oder erleichtern. Einrichtungen für diese Personen sind durch Hinweise zu kennzeichnen.
-(Anm.: Abs. 6 aufgehoben durch BGBl. II Nr. 104/2005)
-(7) Die Teilsysteme des österreichischen Hochgeschwindigkeitsbahnsystems müssen den grundlegenden Anforderungen anhand nachstehender technischer Spezifikationen für die Interoperabilität entsprechen:
-- 1. Entscheidung 2002/730/EG über die technische Spezifikation für die Interoperabilität des Teilsystems “Instandhaltung” des transeuropäischen Hochgeschwindigkeitsbahnsystems gemäß Artikel 6 Absatz 1 der Richtlinie 96/48/EG, ABl. Nr. L 245 vom 12. September 2002 S 1 in der Fassung der Berichtigung ABl. Nr. 275 vom 11. Oktober 2002 S 1,
-- 2. Entscheidung 2002/731/EG über die technischen Spezifikationen für die Interoperabilität des Teilsystems “Zugsteuerung, Zugsicherung und Signalgebung” des transeuropäischen Hochgeschwindigkeitsbahnsystems gemäß Artikel 6 Absatz 1 der Richtlinie 96/48/EG, ABl. Nr. L 245 vom 12. September 2002 S 37 in der Fassung der Berichtigung ABl. Nr. 275 vom 11. Oktober 2002 S 3,
-- 3. Entscheidung 2002/732/EG über die technischen Spezifikationen für die Interoperabilität des Teilsystems “Infrastruktur” des transeuropäischen Hochgeschwindigkeitsbahnsystems gemäß Artikel 6 Absatz 1 der Richtlinie 96/48/EG, ABl. Nr. L 245 vom 12. September 2002 S 143 in der Fassung der Berichtigung ABl. Nr. 275 vom 11. Oktober 2002 S 5,
-- 4. Entscheidung 2002/733/EG über die technischen Spezifikationen für die Interoperabilität des Teilsystems “Energie” des transeuropäischen Hochgeschwindigkeitsbahnsystems gemäß Artikel 6 Absatz 1 der Richtlinie 96/48/EG, ABl. Nr. L 245 vom 12. September 2002 S 280 in der Fassung der Berichtigung ABl. Nr. 275 vom 11. Oktober 2002 S 8,
-- 5. Entscheidung 2002/735/EG über die technischen Spezifikationen für die Interoperabilität des Teilsystems “Fahrzeuge” des transeuropäischen Hochgeschwindigkeitsbahnsystems gemäß Artikel 6 Absatz 1 der Richtlinie 96/48/EG, ABl. Nr. L 245 vom 12. September 2002 S 402 in der Fassung der Berichtigung ABl. Nr. 275 vom 11. Oktober 2002 S 13.
-
-## § 5
-<!-- {"label":"§ 5","id":"NOR40040543","since":"2003-03-15"} -->
-
-**Allgemeine Anforderungen an den Betrieb**
-§ 5. (1) Betriebsbedienstete sind in der für einen sicheren und ordnungsgemäßen Betrieb erforderlichen Anzahl einzusetzen.
-(2) Es dürfen nur geeignete Betriebsbedienstete eingesetzt werden.
-(3) Treten an Betriebsanlagen oder Fahrbetriebsmitteln während des Betriebes Mängel auf, die die Betriebssicherheit beeinträchtigen können, sind diese Betriebsanlagen oder Fahrbetriebsmittel ganz oder teilweise außer Betrieb zu nehmen und erforderlichenfalls zu sichern.
-(4) Den Betrieb gefährdende oder störende Umstände sind der zuständigen Betriebsstelle unverzüglich zu melden, sofern sie dieser nicht durch selbsttätige Einrichtungen angezeigt werden.
-(5) Das Eisenbahnunternehmen hat durch betriebliche Vorkehrungen dafür zu sorgen, dass Betriebsstörungen zügig beseitigt werden und dass bei Unfällen und Bränden unverzüglich Hilfe geleistet wird.
-(6) Die Teilsysteme des österreichischen Hochgeschwindigkeitsbahnsystems müssen die grundlegenden Anforderungen anhand der Entscheidung 2002/734/EG über die technischen Spezifikationen für die Interoperabilität des Teilsystems “Betrieb” des transeuropäischen Hochgeschwindigkeitsbahnsystems gemäß Artikel 6 Absatz 1 der Richtlinie 96/48/EG, ABl. Nr. L 245 vom 12. September 2002 S 370 in der Fassung der Berichtigung ABl. Nr. 275 vom 11. Oktober 2002 S 11, erfüllen.
-
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40040544","since":"2003-03-15"} -->
 
@@ -247,18 +206,6 @@ Die Kenntnis der Besonderheiten des Eisenbahnunternehmens ist durch eine entspre
 oder gegebenenfalls
 - 11. Bescheide über vorherige Genehmigungen der Bestellung zum verantwortlichen Betriebsleiter oder dessen Stellvertreter.
 
-## § 20
-<!-- {"label":"§ 20","id":"NOR40040558","since":"2003-03-15"} -->
-
-**4. Hauptstück**
-**Betrieb**
-**Signale**
-§ 20. (1) Signale sind in dem Umfang zu verwenden, den die Sicherheit und die betrieblichen Verhältnisse erfordern. Signale sind so anzuordnen und zu geben, dass sie rechtzeitig und eindeutig wahrgenommen werden können. Den Signalen sind entsprechende Führerstandsanzeigen gleichgestellt.
-(2) Signale werden in hörbare und sichtbare Signale sowie in Tag- und Nachtsignale unterschieden.
-(3) Signale müssen den Formen, Farben und Klangarten der Anlage 1 entsprechen. Für das Aussehen der Signale ist die Beschreibung des Signalbildes maßgebend.
-(4) Signale, die Aufträge optisch übermitteln, müssen rechtzeitig sichtbar und eindeutig erkennbar sein. Sie dürfen nicht Anlass zu Verwechslung geben. Nachtsignale sind zu verwenden, wenn Tagsignale nicht auf mindestens 100 m erkennbar sind.
-(5) Ist ein Signal ausgefallen oder kann es nicht eindeutig wahrgenommen werden, ist die Bedeutung anzunehmen, die die größere Sicherheit gewährleistet.
-
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40040559","since":"2003-03-15"} -->
 
@@ -290,12 +237,11 @@ oder gegebenenfalls
 (4) Die gemäß Abs. 1 bis 3 gewährten Ausnahmen können auch befristet gewährt werden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40040562","since":"2003-03-15"} -->
+<!-- {"label":"§ 24","id":"NOR40163420","since":"2014-06-27","amended_by":"BGBl. II Nr. 156/2014"} -->
 
 **7. Hauptstück**
 **Übergangsbestimmungen**
-§ 24. (1) Bestehende Anlagen und Fahrbetriebsmittel müssen nicht im Sinne der Bestimmungen der §§ 4 und 5 Abs. 6 angepasst werden.
-(2) Eisenbahntechnische Einrichtungen und Fahrbetriebsmittel, für die eine Genehmigung gemäß § 36 Abs. 3 des Eisenbahngesetzes 1957 auf Grund von Typenplänen vorliegt, müssen abweichend von Abs. 1 angepasst werden, wenn mit dem Bau später als zwei Jahre nach dem In-Kraft-Treten dieser Verordnung begonnen wird.
+§ 24. (Anm.: Abs. 1 und 2 aufgehoben durch BGBl. II Nr. 156/2014)
 (3) Das Eisenbahnunternehmen hat Dienstvorschriften nach § 7 Abs. 3 zweiter Satz und § 7 Abs. 4 Z 5 innerhalb von sechs Monaten, die übrigen Dienstvorschriften spätestens innerhalb von fünf Jahren ab In-Kraft-Treten den Bestimmungen dieser Verordnung anzupassen und der Behörde zur Genehmigung vorzulegen.
 (4) Das Eisenbahnunternehmen hat der Behörde für verantwortliche Betriebsleiter und Stellvertreter, deren Bestellung gemäß § 21 Abs. 1 des Eisenbahngesetzes 1957 bereits vor In-Kraft-Treten dieser Verordnung durch die Behörde genehmigt wurde, innerhalb von 24 Monaten nach In-Kraft-Treten der Verordnung Unterlagen gemäß § 14 Z 6 und 7 vorzulegen.
 
@@ -305,9 +251,3 @@ oder gegebenenfalls
 **8. Hauptstück**
 **In-Kraft-Treten**
 § 25. Die §§ 11 und 13 Abs. 3 treten mit 1. Juli 2004, die übrigen Bestimmungen dieser Verordnung mit 15. März 2003 in Kraft.
-
-## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40040564","since":"2003-03-15"} -->
-
-**Anlage 1**
-(Anm.: Anlage 1 ist als PDF dokumentiert.)
