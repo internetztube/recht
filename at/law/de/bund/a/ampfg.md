@@ -250,7 +250,7 @@ für 2014: 115 €, vgl. BGBl. II Nr. 429/2013)
 
 **Finanzielle Bedeckung bestimmter Beihilfen nach dem AMSG**
 § 13. (1) Beihilfen bei Kurzarbeit gemäß § 37b AMSG und Beihilfen bei Kurzarbeit mit Qualifizierung gemäß § 37c AMSG sind in den Jahren 2011 bis 2014 wie Ausgaben nach dem AlVG zu behandeln. Aktivierungsbeihilfen gemäß § 37d AMSG sind im Jahr 2012 bis zu einer Obergrenze von 76 Mio. € und im Jahr 2013 bis zu einer Obergrenze von 56 Mio. € wie Ausgaben nach dem AlVG zu behandeln. Fachkräftestipendien gemäß § 34b AMSG sind in den Jahren 2013 und 2014 bis zu einer Obergrenze von 25 Mio. € jährlich wie Ausgaben nach dem AlVG zu behandeln.
-(2) (Anm.: tritt mit 1.7.2014 in Kraft)
+(2) Die Obergrenze für die Bedeckung von Beihilfen und Maßnahmen für Personen, die das 50. Lebensjahr vollendet haben und länger als 180 Tage beim Arbeitsmarktservice vorgemerkt sind, aus dem für Leistungen nach dem AlVG vorgesehenen Aufwand beträgt im Jahr 2014 100 Mio. €, im Jahr 2015 120 Mio. € und im Jahr 2016 150 Mio. €. Davon sind im Bundesdurchschnitt jeweils bis zu 60 vH für Eingliederungsbeihilfen und Kombilohn sowie bis zu 40 vH für Sozialökonomische Betriebe und Gemeinnützige Beschäftigungsprojekte zu verwenden.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40161700","since":"2014-05-01","amended_by":"BGBl. I Nr. 30/2014"} -->
