@@ -87,7 +87,7 @@ language_status: "official"
 
 **Haftungen**
 § 7. (1) Der Bundesminister für Finanzen wird ermächtigt, sich namens des Bundes vertraglich zu verpflichten, die AWS und die ÖHT schadlos zu halten, wenn diese auf Grund von Förderungsmaßnahmen gemäß § 2 Abs. 2 entweder Ausfälle wegen Uneinbringlichkeit von durch sie selbst eingeräumten Darlehen erleiden oder Zahlungen aus von ihnen übernommenen Haftungen zu leisten haben, soweit diese Ausfälle und Zahlungen nicht im Rahmen jener Mittel Bedeckung finden, die der AWS und der ÖHT für die Abdeckung derartiger Ausfälle oder für die Zahlungen zur Erfüllung von Leistungen aus übernommenen Haftungen zur Verfügung stehen. In dem jeweiligen Vertrag ist jedenfalls auf die Abs. 2 bis 7 Bedacht zu nehmen sowie Aufbau und Verwendung einer Rücklage für Schadensfälle (in der AWS sind dies die Rücklagen gemäß § 1 Abs. 9 des Austria Wirtschaftsservice-Gesetzes, BGBl. I Nr. 130/2002,) zu regeln.
-(2) Der Bundesminister für Finanzen darf Verpflichtungen gemäß Abs. 1 nur bis zu einem jeweils ausstehenden Gesamtobligo von 10,5 Milliarden Schilling, ab 1. Jänner 2002 jedoch 750 Millionen Euro, an Kapital zuzüglich Zinsen und Kosten einerseits für die AWS und 3,5 Milliarden Schilling, ab 1. Jänner 2002 jedoch 500 Millionen Euro, an Kapital zuzüglich Zinsen und Kosten andererseits für die ÖHT übernehmen.
+(2) Der Bundesminister für Finanzen darf Verpflichtungen gemäß Abs. 1 nur bis zu einem jeweils ausstehenden Gesamtobligo von 750 Millionen Euro, an Kapital zuzüglich Zinsen und Kosten einerseits für die AWS und 250 Millionen Euro an Kapital zuzüglich Zinsen und Kosten andererseits für die ÖHT übernehmen.
 (3) Weiters darf der Bundesminister für Finanzen für die AWS Verpflichtungen gemäß Abs. 1 im Einzelfall nur bis zu einem Obligo von 2 Millionen Euro, an Kapital zuzüglich Zinsen und Kosten und für eine maximale Laufzeit von 20 Jahren übernehmen.
 (3a) Der Bundesminister für Finanzen darf für die ÖHT Verpflichtungen gemäß Abs. 1 im Einzelfall bis zu einem Obligo von 4 Millionen Euro an Kapital zuzüglich Zinsen und Kosten und für eine maximale Laufzeit von 20 Jahren übernehmen.
 (4) Der Bundesminister für Finanzen hat zur Wahrung der Rechte und Interessen des Bundes je Abwicklungsstelle einen Beauftragten und einen Stellvertreter des Beauftragten zu bestellen, wobei der Beauftragte (Stellvertreter) gemäß § 5 des Garantiegesetzes 1977, BGBl. Nr. 296/1977, jeweils der Beauftragte (Stellvertreter) des KMU-Förderungsgesetzes hinsichtlich der AWS ist. § 76 Abs. 9 des Bankwesengesetzes (BWG), BGBl. Nr. 532/1993, ist auf den Beauftragten (Stellvertreter) sinngemäß anzuwenden.
@@ -118,13 +118,13 @@ language_status: "official"
 
 **Schlußbestimmungen**
 § 10. (1) Mit der Vollziehung dieses Bundesgesetzes ist, sofern Abs. 2 nicht anderes bestimmt, der Bundesminister für Wissenschaft, Forschung und Wirtschaft, hinsichtlich der Verträge gemäß § 3 und der Richtlinien gemäß § 4 dieser im Einvernehmen mit dem Bundesminister für Finanzen betraut.
-(2) Mit der Vollziehung des § 2 Abs. 2, § 7, des § 8 Abs. 1 und des § 9 ist der Bundesminister für Finanzen, mit der Vollziehung des § 8 Abs. 2 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen betraut.
+(2) Mit der Vollziehung des § 2 Abs. 2, § 7, § 7a, des § 8 Abs. 1 und des § 9 ist der Bundesminister für Finanzen, mit der Vollziehung des § 8 Abs. 2 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 (2a) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nicht ausdrücklich etwas anderes bestimmt ist, in ihrer jeweils geltenden Fassung anzuwenden.
 (3) Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag, § 9 dieses Bundesgesetzes jedoch mit 1. Jänner 1995 in Kraft.
 (4) Der § 2 Abs. 2, der § 5 Abs. 1, der § 7 Abs. 1, 2, 3, 4 und 5 sowie der § 8 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/1999 treten mit 1. Jänner 1999 in Kraft.
-(5) § 2 Abs. 2, § 4 Abs. 2 Z 5, § 5 Abs. 1 und § 7 Abs. 1, 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2000 treten mit 1. September 2000 in Kraft.
+(5) § 2 Abs. 2, § 4 Abs. 2 Z 5, § 5 Abs. 1 und § 7 Abs. 1, 2 und 3 in der Fa ssung des Bundesgesetzes BGBl. I Nr. 82/2000 treten mit 1. September 2000 in Kraft.
 (6) § 2 Abs. 2, § 5 Abs. 1, § 7 Abs. 1, 2, 4 bis 7, § 8 Abs. 1 und 2 und § 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2002 treten mit 1. Oktober 2002 in Kraft.
 (7) § 7 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2008 tritt mit 31. Oktober 2008 in Kraft.
 (8) § 7 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 und § 7 Abs. 3a treten am 1. Juli 2009 in Kraft.
-(9) § 7 Abs. 2, Abs 3 und Abs. 3a in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
+(9) § 7 Abs. 2, Abs. 3 und Abs. 3a in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
 (10) § 2 Abs. 2a und Abs. 3, § 7 Abs. 2, § 7a und § 10 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, treten mit 1. Juli 2014 in Kraft.
