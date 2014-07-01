@@ -29,11 +29,14 @@ language_status: "official"
 § 2. Ausschließlich die Münze Österreich Aktiengesellschaft ist berechtigt, in Österreich Scheidemünzen und Handelsmünzen nach diesem Bundesgesetz zu prägen und Münzgeld in Verkehr zu setzen und einzuziehen. Die Münze Österreich Aktiengesellschaft führt in ihrem Siegel das Wappen der Republik Österreich.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40010247","since":"2002-01-01","amended_by":"BGBl. I Nr. 72/2000"} -->
+<!-- {"label":"§ 3","id":"NOR40162430","since":"2014-07-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 § 3. (1) Der Bundesminister für Finanzen ist ermächtigt, die gegen Sacheinlage gemäß § 1 Abs. 1 gewährten Aktien an die Oesterreichische Nationalbank mit Wirkung vom 1. Jänner 1989 gegen die Entrichtung eines Kaufpreises von mindestens acht Milliarden Schilling zu übertragen. Diese wird ermächtigt, die Aktien zu erwerben und Vorauszahlungen auf den Kaufpreis ab 1. Jänner 1989 zu entrichten. Der Kaufpreis ist bis spätestens 31. Dezember 1989 zu entrichten. Für die Zeit vom 1. Jänner 1989 bis zur Entrichtung des Kaufpreises ist dieser mit den gewichteten durchschnittlichen Gesamtkosten für die erste Bundesanleihe des Jahres 1989 zu verzinsen.
 (2) Jede vermögensrechtliche Verfügung über die Aktien der Münze Österreich Aktiengesellschaft, insbesondere die gänzliche oder teilweise Veräußerung der Aktien der Münze Österreich Aktiengesellschaft durch die Oesterreichische Nationalbank oder durch spätere Erwerber dieser Aktien bedarf zu ihrer Wirksamkeit der Bewilligung des Bundesministers für Finanzen; diese Bewilligung darf nur erteilt werden, wenn ihr volkswirtschaftliche Interessen nicht entgegenstehen.
-(3) Die Münze Österreich Aktiengesellschaft hat für die Verpflichtungen gemäß § 8 Abs. 4 und § 11 keine Rückstellungen zu bilden.
+(3) Die Münze Österreich Aktiengesellschaft hat für die Verpflichtungen gemäß § 8 Abs. 4, § 10 und § 11 keine Rückstellungen zu bilden. Eine Rückstellung für Verpflichtungen gemäß § 14 ist höchstens in Höhe von 4 vH des Münzumlaufs zulässig.
+(4) Der Jahresabschluss ist so zeitgerecht aufzustellen, dass eine phasenkongruente Dividendenaktivierung beim Aktionär möglich ist.
+(5) Die Bildung von Gewinnrücklagen gemäß § 229 Abs. 3 UGB ist nur in jenem Ausmaß zulässig, als diese gesetzlich gefordert oder bei vernünftiger kaufmännischer Beurteilung wirtschaftlich begründet ist und die Höhe der Gewinnrücklagen 30 vH des Münzumlaufs nicht übersteigt; ein übersteigender Betrag ist aufzulösen.
+(6) Ein sich allfällig unter Berücksichtigung von Abs. 3 und 5 ergebender Bilanzgewinn ist zu 90vH dem Aktionär zuzuführen; der Rest ist gemäß Beschluss der Hauptversammlung zu verwenden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12050005","since":"1989-01-01"} -->
