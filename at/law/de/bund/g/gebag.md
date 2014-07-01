@@ -886,13 +886,13 @@ ab 1.1.2024: 32,90 Euro)
 (2) Unter dem Dolmetscher im Sinn dieses Bundesgesetzes ist auch der Übersetzer zu verstehen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40095148","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 54","id":"NOR40162297","since":"2014-07-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Gebühr für Mühewaltung**
 § 54. (1) Die Gebühr der Dolmetscherinnen und Dolmetscher beträgt
 - 1. bei schriftlicher Übersetzung
   - a) für je 1 000 Schriftzeichen (ohne Leerzeichen) 15,20 Euro;
-  - b) wenn das zu übersetzende Schriftstück in anderen als lateinischen oder deutschen Schriftzeichen geschrieben ist, für die Übersetzung andere als lateinische oder deutsche Schriftzeichen zu verwenden sind oder wenn das zu übersetzende Schriftstück schwer lesbar ist, jeweils um 4 Euro mehr als die Grundgebühr;
+  - b) wenn das zu übersetzende Schriftstück schwer lesbar ist, um 3 Euro mehr als die Grundgebühr;
   - c) wenn die Übersetzung wegen besonderer sprachlicher oder fachlicher Schwierigkeiten einen erhöhten Zeitaufwand erfordert oder wenn die Übersetzung auf Anordnung des Gerichts in der Zeit von 20 Uhr bis 6 Uhr oder an einem Samstag, Sonntag oder gesetzlichen Feiertag zu erfolgen hat, jeweils das Eineinhalbfache der Grundgebühr;
 - 2. für eine gesetzmäßige Beurkundung der genauen Übereinstimmung einer schriftlichen Übersetzung mit der Urschrift 3,20 Euro;
 - 3. für die Zuziehung zu einer Vernehmung oder gerichtlichen Verhandlung für die erste, wenn auch nur begonnene halbe Stunde 24,50 Euro;
@@ -900,8 +900,8 @@ für jede weitere, wenn auch nur begonnene halbe Stunde 12,40 Euro;
 handelt es sich um eine besonders schwierige Dolmetschtätigkeit, so erhöhen sich diese Beträge auf 30,70 Euro
 bzw. 15,40 Euro;
 fällt die Zuziehung in die Zeit von 20 Uhr bis 6 Uhr oder auf einen Samstag, Sonntag oder gesetzlichen Feiertag, so beträgt die Gebühr insoweit das Eineinhalbfache dieser Beträge;
-- 4. für jede während einer Vernehmung oder gerichtlichen Verhandlung übersetzte Seite eines Schriftstücks neben der Gebühr nach Z 3 die Gebühr für die Übersetzung eines Schriftstücks;
-- 5. für die Überprüfung einer Übersetzung das Eineinhalbfache der für die Übersetzung festgesetzten Gebühr.
+- 4. für jede während einer Vernehmung oder gerichtlichen Verhandlung übersetzte Seite eines Schriftstücks neben der Gebühr nach Z 3 die Hälfte der Gebühr für die Übersetzung eines Schriftstücks; wurde das zu übersetzende Schriftstück im Rahmen derselben Vernehmung oder gerichtlichen Verhandlung angefertigt, so gebühren für die Übersetzung des gesamten Schriftstücks höchstens 20 Euro;
+- 5. für die Überprüfung einer Übersetzung die für die Übersetzung festgesetzte Gebühr erhöht um 5 Euro.
 (2) Ist zur Vorbereitung für die Zuziehung zu einer Vernehmung oder gerichtlichen Verhandlung das Studium von Akten auf Anordnung des Gerichts oder der Staatsanwaltschaft erforderlich, so haben die Dolmetscherinnen und Dolmetscher Anspruch auf die Gebühr nach § 36.
 (3) Zur Ermittlung der Gebühr ist die Anzahl der Schriftzeichen der Übersetzung (ohne Leerzeichen) durch 1 000 zu dividieren und das Ergebnis mit der Gebühr nach Abs. 1 zu multiplizieren. Bei Übersetzungen von Dokumenten steht die Gebühr nach Abs. 1 ungeachtet der darin enthaltenen Schriftzeichen auch für jede Seite zu, die einer Seite des zu übersetzenden Dokuments entspricht und zur Wahrung der Übersichtlichkeit auf einer eigenen Seite übersetzt wurde.
 
@@ -926,10 +926,10 @@ fällt die Zuziehung in die Zeit von 20 Uhr bis 6 Uhr oder auf einen Samstag, So
 § 57. Kommen Geschworene oder Schöffen ihren Pflichten nicht nach, so haben sie keinen Anspruch auf eine Gebühr.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12037764","since":"1995-01-01","amended_by":"BGBl. Nr. 623/1994"} -->
+<!-- {"label":"§ 58","id":"NOR40162298","since":"2014-07-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Rechtsmittel**
-§ 58. Gegen die Bestimmung der Gebühr kann nur der Geschworene oder Schöffe die Beschwerde an den Präsidenten des Gerichtshofs erheben. Gegen seine Entscheidung ist ein Rechtsmittel nicht zulässig.
+§ 58. Gegen die Bestimmung der Gebühr kann nur der Geschworene oder Schöffe die Beschwerde an das Bundesverwaltungsgericht erheben.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40124523","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
