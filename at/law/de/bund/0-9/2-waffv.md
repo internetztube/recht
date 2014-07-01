@@ -124,11 +124,13 @@ language_status: "official"
 (2) Für die Herstellung von Waffenbesitzkarten und Waffenpässen sind Verfahren zu wählen, wie sie in der Europäischen Union für die fälschungssichere Gestaltung von Dokumenten vorgesehen werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40142345","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
+<!-- {"label":"§ 14","id":"NOR40163178","since":"2014-07-01","amended_by":"BGBl. II Nr. 166/2014"} -->
 
 **Europäischer Feuerwaffenpass**
-§ 14. (1) Der Europäische Feuerwaffenpass (§ 36 WaffG) ist nach dem Muster der Anlage 3 auszustellen. Dieser hat im geöffneten Zustand eine Größe von 210 Millimeter x 148 Millimeter, und im geschlossenen Zustand eine Größe von 105 Millimeter x 148 Millimeter aufzuweisen.
-(2) Für die Herstellung ist ein Sicherheitspapier mit einer Grammatur von 95 g/m2, dem Wasserzeichen „Krawatte“ sowie blauen und gelben UV-fluoreszierenden Melierfasern zu verwenden.
+§ 14. (1) Der Europäische Feuerwaffenpass (§ 36 WaffG) ist nach dem Muster der Anlage 3 im Format A 4 aus dem ZWR auszustellen und zu falten. Dessen zweite Seite (Seite mit Personaldaten und Bild) ist mit einer transparenten Polyester-Kaltklebefolie mit ca. 50 mµ und mit integriertem, demetallisiertem Streifen in 2D-Ausführung zu versehen.
+(2) Für die Ausstellung ist ein Sicherheitspapier aus Zellstoff mit einer Grammatur von 95 g/m2, einem einstufigen Wasserzeichen sowie blauen und gelben UV-fluoreszierenden Melierfasern (zwischen 15 bis maximal 25 Einheiten pro dm² und Farbe) zu verwenden, das bei Einwirkungen von chemischen Reagenzien (Alkali, Säuren, Bleichlaugen und organische Lösungsmittel) die Farbe ändert.
+(3) Nachträgliche Eintragungen, insbesondere Eintragungen von Schusswaffen und die einmalige Verlängerung des Europäischen Feuerwaffenpasses, erfolgen durch Neuausdruck des Europäischen Feuerwaffenpasses nach dem Muster der Anlage 3 aus dem ZWR.
+(4) Europäische Feuerwaffenpässe, die aufgrund der vor dem Inkrafttreten der Verordnung BGBl. II Nr. 166/2014 in Geltung gewesenen Bestimmungen ausgestellt wurden, gelten als Europäische Feuerwaffenpässe gemäß Abs. 1.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40142346","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
@@ -143,13 +145,14 @@ language_status: "official"
 (7) Eine Bescheinigung gemäß §§ 39 und 40 WaffG hat inhaltlich dem Muster der Anlage 10 zu entsprechen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40142338","since":"2012-09-12","amended_by":"BGBl. II Nr. 301/2012"} -->
+<!-- {"label":"§ 16","id":"NOR40163179","since":"2014-07-01","amended_by":"BGBl. II Nr. 166/2014"} -->
 
 **Inkrafttreten**
 § 16. (1) § 1 tritt für Bundespolizeidirektionen mit 1. Jänner 1999 in Kraft.
 (2) Für andere Behörden tritt § 1 in Kraft, sobald der zuständige Landeshauptmann dem Bundesminister für Inneres mitteilt, daß für diese Behörden die technischen Voraussetzungen zur Verarbeitung der Daten gemäß § 1 Abs. 1 im zentralen Waffenregister des Bundesministers für Inneres geschaffen wurden, spätestens jedoch am 1. Jänner 2000.
 (3) § 5 tritt am 1. Jänner 1999 in Kraft.
 (4) Der Zeitpunkt gemäß § 58 Abs. 1 WaffG, ab dem die Registrierungspflicht gemäß § 33 Abs. 1 WaffG eintritt, ist der 1. Oktober 2012; die §§ 3 Abs. 3, 7 Abs. 1 und 8 bis 15 sowie die Anlagen 1 bis 10 in der Fassung der Verordnung BGBl. II Nr. 301/2012, treten zu diesem Zeitpunkt in Kraft.
+(5) § 14 sowie die Anlage 3 in der Fassung der Verordnung BGBl. II Nr. 166/2014 treten am 1. Juli 2014 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40142347","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
@@ -164,11 +167,10 @@ language_status: "official"
 /Dokumente/Bundesnormen/NOR40142348/image001.png
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40142349","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
+<!-- {"label":"Anl. 3","id":"NOR40163180","since":"2014-07-01","amended_by":"BGBl. II Nr. 166/2014"} -->
 
 **Anlage 3**
-/Dokumente/Bundesnormen/NOR40142349/image001.png
-/Dokumente/Bundesnormen/NOR40142349/image002.png
+(Anm.: Anlage 3 – Europäischer Feuerwaffenpass – als PDF dokumentiert)
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR40142350","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
