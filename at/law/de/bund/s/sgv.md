@@ -13,16 +13,16 @@ language_status: "official"
 # Sicherheitsgebühren-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40024981","since":"2002-01-01","amended_by":"BGBl. II Nr. 399/2001"} -->
+<!-- {"label":"§ 1","id":"NOR40163112","since":"2014-07-01","amended_by":"BGBl. II Nr. 155/2014"} -->
 
-§ 1. (1) Die Überwachungsgebühr für Überwachungsdienste beträgt für ein Organ des öffentlichen Sicherheitsdienstes (§ 5 Abs. 2 Z 1 bis 3 und 5 SPG) 14,53 € je angefangene halbe Stunde, an Sonn- und Feiertagen sowie in der Zeit zwischen 22.00 und 6.00 Uhr 21,80 € je in dieser Zeit angefangene halbe Stunde.
-(2) Ist zur Durchführung der Überwachung der Einsatz eines Dienstfahrzeuges erforderlich, gebühren pro Fahrzeug zusätzlich 10,90 € je angefangene halbe Stunde. Die Gebühr für den Einsatz eines Luftfahrzeuges einschließlich des Personalaufwandes beträgt einheitlich 21,80 € je Minute.
+§ 1. (1) Die Überwachungsgebühr für Überwachungsdienste beträgt für ein Organ des öffentlichen Sicherheitsdienstes (§ 5 Abs. 2 Z 1 bis 3 und 5 SPG) 17 Euro je angefangene halbe Stunde, an Sonn- und Feiertagen sowie in der Zeit zwischen 22.00 und 6.00 Uhr 26 Euro je in dieser Zeit angefangene halbe Stunde.
+(2) Ist zur Durchführung der Überwachung der Einsatz eines Dienstfahrzeuges erforderlich, gebühren pro Fahrzeug zusätzlich 13 Euro je angefangene halbe Stunde. Die Gebühr für den Einsatz eines Luftfahrzeuges einschließlich des Personalaufwandes beträgt einheitlich 26 Euro je Minute.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40024982","since":"2002-01-01","amended_by":"BGBl. II Nr. 399/2001"} -->
+<!-- {"label":"§ 2","id":"NOR40163113","since":"2014-07-01","amended_by":"BGBl. II Nr. 155/2014"} -->
 
-§ 2. (1) Sofern an Sportveranstaltungen und anderen Vorhaben ein öffentliches Interesse im Hinblick auf die Gesundheitsvorsorge besteht, beträgt die Gebühr nach § 1 Abs. 1 je angefangene halbe Stunde 10,90 €, an Sonn- und Feiertagen sowie in der Zeit zwischen 22.00 und 6.00 Uhr je in dieser Zeit angefangene halbe Stunde 14,53 €.
-(2) Sofern an Sportveranstaltungen und anderen Vorhaben ein öffentliches Interesse im Hinblick auf die Gesundheitsvorsorge besteht und diese Vorhaben nicht Erwerbsinteressen dessen dienen, der sie durchführt, beträgt die Gebühr nach § 1 Abs. 1 je angefangene halbe Stunde 5,45 €.
+§ 2. (1) Sofern an Sportveranstaltungen und anderen Vorhaben ein öffentliches Interesse im Hinblick auf die Gesundheitsvorsorge besteht, beträgt die Gebühr nach § 1 Abs. 1 je angefangene halbe Stunde 13 Euro, an Sonn- und Feiertagen sowie in der Zeit zwischen 22.00 und 6.00 Uhr je in dieser Zeit angefangene halbe Stunde 17 Euro.
+(2) Sofern an Sportveranstaltungen und anderen Vorhaben ein öffentliches Interesse im Hinblick auf die Gesundheitsvorsorge besteht und diese Vorhaben nicht Erwerbsinteressen dessen dienen, der sie durchführt, beträgt die Gebühr nach § 1 Abs. 1 je angefangene halbe Stunde 7 Euro.
 (3) Ein öffentliches Interesse im Hinblick auf die Gesundheitsvorsorge ist bei Sportveranstaltungen anzunehmen, wenn hiedurch für Zuseher die Anregung zu gleichartiger Betätigung entsteht und diese Betätigung im allgemeinen die Gesundheit der Ausübenden fördert; dies ist insbesondere bei Sportarten anzunehmen, die zuletzt bei Olympischen Spielen ausgeübt wurden.
 
 ## § 3
@@ -31,25 +31,26 @@ language_status: "official"
 § 3. Der Berechnung der Überwachungsgebühr ist nur die Dauer der Überwachung selbst, nicht aber der Zeitaufwand für den Hin- und Rückweg zum Ort des Vorhabens zugrunde zu legen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40142172","since":"2012-09-01","amended_by":"BGBl. II Nr. 287/2012"} -->
+<!-- {"label":"§ 4","id":"NOR40163114","since":"2014-07-01","amended_by":"BGBl. II Nr. 155/2014"} -->
 
-§ 4. (1) Der Ersatz jener Aufwendungen des Bundes, die durch eine technische Alarmanlage zur Sicherung von Eigentum oder Vermögen verursacht wurden, ohne daß eine Gefahr bestanden hat, beträgt bei Tonfrequenzübertragungs- oder vergleichbaren Systemen, die mit einer direkten Verbindung zu einer Polizeidienststelle ausgestattet sind, sowie bei Telefonwählgeräten 181,68 €, bei sonstigen Anlagen 72,67 €.
-(2) Der Aufwandsersatz beträgt bei Tonfrequenzübertragungs- oder vergleichbaren Systemen, die mit einer direkten Verbindung zu einer Polizeidienststelle ausgestattet sind, sowie bei Telefonwählgeräten 109,01 €, sofern die Alarmanlage der nächsten Polizeidienststelle gemeldet wurde und, sofern die Behörde eine automationsunterstützte Verarbeitung personenbezogener Daten für Verständigungen im Alarmfall beabsichtigt, der zu Verständigende und derjenige, dessen Eigentum oder Vermögen geschützt wird, einer solchen Verarbeitung zustimmen.
+§ 4. (1) Der Ersatz jener Aufwendungen des Bundes, die durch eine technische Alarmanlage zur Sicherung von Eigentum oder Vermögen verursacht wurden, ohne daß eine Gefahr bestanden hat, beträgt bei Tonfrequenzübertragungs- oder vergleichbaren Systemen, die mit einer direkten Verbindung zu einer Polizeidienststelle ausgestattet sind, sowie bei Telefonwählgeräten 218 Euro, bei sonstigen Anlagen 87 Euro.
+(2) Der Aufwandsersatz beträgt bei Tonfrequenzübertragungs- oder vergleichbaren Systemen, die mit einer direkten Verbindung zu einer Polizeidienststelle ausgestattet sind, sowie bei Telefonwählgeräten 131 Euro, sofern die Alarmanlage der nächsten Polizeidienststelle gemeldet wurde und, sofern die Behörde eine automationsunterstützte Verarbeitung personenbezogener Daten für Verständigungen im Alarmfall beabsichtigt, der zu Verständigende und derjenige, dessen Eigentum oder Vermögen geschützt wird, einer solchen Verarbeitung zustimmen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40024984","since":"2002-01-01","amended_by":"BGBl. II Nr. 399/2001"} -->
+<!-- {"label":"§ 5","id":"NOR40163115","since":"2014-07-01","amended_by":"BGBl. II Nr. 155/2014"} -->
 
-§ 5. Der Pauschalsatz für die Durchführung einer Sicherheitsüberprüfung auf Ersuchen eines Unternehmens (§ 55a Abs. 2 Z 3 SPG) beträgt
-- 1. bei einer Sicherheitserklärung für den Zugang zu vertraulicher Information (§ 55 Abs. 3 Z 1 SPG) sowie bei einer Sicherheitserklärung einer Bezugsperson 247,09 €;
-- 2. bei einer Sicherheitserklärung für den Zugang zu geheimer Information (§ 55 Abs. 3 Z 2 SPG) 494,18 €;
-- 3. bei einer Sicherheitserklärung für den Zugang zu streng geheimer Information (§ 55 Abs. 3 Z 3 SPG) 741,26 €.
+§ 5. Der Pauschalsatz für die Durchführung einer Sicherheitsüberprüfung auf Ersuchen eines Unternehmens (§ 55a Abs. 2 Z 3 und Z 3a SPG) beträgt
+- 1. bei einer Sicherheitserklärung für den Zugang zu vertraulicher Information (§ 55 Abs. 3 Z 1 SPG) sowie bei einer Sicherheitserklärung einer Bezugsperson 297 Euro;
+- 2. bei einer Sicherheitserklärung für den Zugang zu geheimer Information (§ 55 Abs. 3 Z 2 SPG) 593 Euro;
+- 3. bei einer Sicherheitserklärung für den Zugang zu streng geheimer Information (§ 55 Abs. 3 Z 3 SPG) 890 Euro.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40035849","since":"2002-10-01","amended_by":"BGBl. II Nr. 358/2002"} -->
+<!-- {"label":"§ 6","id":"NOR40163116","since":"2014-07-01"} -->
 
-§ 6. Der Kostenersatz für Erteilung von Auskünften über erkennungsdienstliche Daten beträgt
-- 1. bei Lichtbildern insgesamt 8,20 Euro;
-- 2. bei Fingerabdrücken insgesamt 30,20 Euro.
+§ 6. Der Kostenersatz für die Erteilung von Auskünften über erkennungsdienstliche Daten beträgt
+- 1. bei Lichtbildern insgesamt 10 Euro;
+- 2. bei Fingerabdrücken insgesamt 36 Euro;
+- 3. bei DNA-Profilen insgesamt 36 Euro.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40163117","since":"2014-06-26","amended_by":"BGBl. II Nr. 155/2014"} -->
