@@ -63,31 +63,32 @@ Die Meldung gemäß der Anlage A3c hat ab dem ersten Meldestichtag des auf den B
 (2) Der Risikoausweis gemäß den Anlagen A3e und A3f ist unverzüglich nach Ablauf jenes Kalendervierteljahres zu melden, das sechs Monate nach Abschluss des Geschäftsjahres endet.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40085471","since":"2007-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40162784","since":"2014-07-01","amended_by":"BGBl. II Nr. 144/2014"} -->
 
 **Konsolidierter Vermögens-, Erfolgs- und Risikoausweis**
-§ 7. (1) Übergeordnete Kreditinstitute haben den Vermögens- und Erfolgsausweis gemäß § 74 Abs. 1 BWG für die im Konzernabschluss nach § 59 BWG dargestellte Kreditinstitutsgruppe entsprechend der Anlage B1 zu gliedern. Wird ein Konzernabschluss nach § 59a BWG erstellt, so ist die Gliederung entsprechend der Anlage C1 vorzunehmen.
+§ 7. (1) Übergeordnete Kreditinstitute haben den Vermögens- und Erfolgsausweis gemäß § 74 Abs. 1 BWG für die im Konzernabschluss nach § 59 BWG dargestellte Kreditinstitutsgruppe entsprechend der Anlage B1 zu gliedern.
 (2) Die Daten des Vermögensausweises sind auf Basis des entsprechenden Meldestichtages, jene des Erfolgsausweises sind unterjährig auf kumulierter Basis zu melden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40085472","since":"2007-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40162785","since":"2014-07-01","amended_by":"BGBl. II Nr. 144/2014"} -->
 
-§ 8. Die Vermögens- und Erfolgsausweise gemäß den Anlagen B1 und C1 sind unverzüglich nach Ablauf jeden Kalendervierteljahres, spätestens aber zwei Monate nach dem Meldestichtag zu übermitteln. Die Detailtabellen der Anlage C1 sind in den Quartalen eins bis drei zu übermitteln, im vierten Quartal nur die Detailtabelle 4B.
+§ 8. Der Vermögens- und Erfolgsausweis gemäß der Anlage B1 ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber zwei Monate nach dem Meldestichtag zu übermitteln.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40161212","since":"2014-02-20","amended_by":"BGBl. II Nr. 28/2014"} -->
+<!-- {"label":"§ 9","id":"NOR40162786","since":"2014-07-01","amended_by":"BGBl. II Nr. 144/2014"} -->
 
-§ 9. (1) Übergeordnete Kreditinstitute haben den Risikoausweis gemäß § 74 Abs. 1 BWG entsprechend folgender Anlagen zu gliedern:
-- 1. Anlage B3a bzw. C3a;
-- 2. Anlage B3b bzw. C3b, sofern kein Zinsrisiko vorliegt, ist eine Leermeldung zu erstatten;
-- 3. Anlage B3c bzw. C3c, sofern die Summe der Marktpreise aller Aktien im Konzern den Betrag von 10 Millionen Euro bzw. den entsprechenden Gegenwert in Euro erreicht. Die Meldung gemäß der Anlage B3c bzw. C3c hat ab dem ersten Meldestichtag des auf den Bilanzstichtag, an dem das Überschreiten festgestellt wurde, folgenden Geschäftsjahres zu erfolgen;
-- 4. Anlage B3d bzw. C3d, wobei übergeordnete Kreditinstitute, deren Auslandsaktiva (Aktivposten 1 unter der Bilanz) im geprüften nicht-konsolidierten Jahresabschluss des auf die Meldung vorangegangenen Geschäftsjahres 100 Millionen Euro übersteigen, die Positionen „bis 1 Jahr“, „über 1 bis 2 Jahre“, „über 2 Jahre“, „nicht zuzuordnen“ sowie „Aktiva der ausländischen Geschäftsstellen gegenüber dem Sitzland in Sitzlandwährung“ des Kapitels 1A. (Restlaufzeitenstatistik/Aktiva), die Position „Passiva der ausländischen Geschäftsstellen gegenüber dem Sitzland in Sitzlandwährung“ des Kapitels 1B. (Restlaufzeitenstatistik/Passiva) und Kapitel 2. (Länderrisikostatistik) ab dem ersten Meldestichtag des auf den Bilanzstichtag, an dem das Überschreiten festgestellt wurde, folgenden Geschäftsjahres auf konsolidierter Basis zu melden haben.
-(2) Die Konsolidierung für den Zweck der Meldungen nach Abs. 1 ist nach § 59 oder § 59a BWG vorzunehmen. In die Konsolidierung für den Zweck der Meldungen nach Abs. 1 Z 4 sind ausschließlich Tochterunternehmen (Art. 4 Abs. 1 Nummer 16 der Verordnung (EU) Nr. 575/2013), die inländische Kreditinstitute sind und deren Auslandsaktiva 5 vH ihrer Bilanzsumme und 100 Millionen Euro im geprüften Jahresabschluss des der Meldung vorangegangenen Geschäftsjahres übersteigen, sowie sämtliche Tochterunternehmen (§ 2 Z 12 BWG), die in einem Mitgliedstaat oder Drittland zugelassene Kreditinstitute im Sinne von Art. 4 Abs. 1 Nummer 1 der Verordnung (EU) Nr. 575/2013 sind, mit einzubeziehen.
+§ 9. (1) Übergeordnete Kreditinstitute gemäß § 59 BWG haben den Risikoausweis gemäß § 74 Abs. 1 BWG entsprechend folgender Anlagen zu gliedern:
+- 1. Anlage B3a;
+- 2. Anlage B3b, sofern kein Zinsrisiko vorliegt, ist eine Leermeldung zu erstatten;
+- 3. Anlage B3c, sofern die Summe der Marktpreise aller Aktien im Konzern den Betrag von 10 Millionen Euro bzw. den entsprechenden Gegenwert in Euro erreicht. Die Meldung gemäß der Anlage B3c hat ab dem ersten Meldestichtag des auf den Bilanzstichtag, an dem das Überschreiten festgestellt wurde, folgenden Geschäftsjahres zu erfolgen;
+- 4. Anlage B3d, wobei übergeordnete Kreditinstitute, deren Auslandsaktiva (Aktivposten 1 unter der Bilanz) im geprüften nicht-konsolidierten Jahresabschluss des auf die Meldung vorangegangenen Geschäftsjahres 100 Millionen Euro übersteigen, die Positionen „bis 1 Jahr“, „über 1 bis 2 Jahre“, „über 2 Jahre“, „nicht zuzuordnen“ sowie „Aktiva der ausländischen Geschäftsstellen gegenüber dem Sitzland in Sitzlandwährung“ des Kapitels 1A. (Restlaufzeitenstatistik/Aktiva), die Position „Passiva der ausländischen Geschäftsstellen gegenüber dem Sitzland in Sitzlandwährung“ des Kapitels 1B. (Restlaufzeitenstatistik/Passiva) und Kapitel 2. (Länderrisikostatistik) ab dem ersten Meldestichtag des auf den Bilanzstichtag, an dem das Überschreiten festgestellt wurde, folgenden Geschäftsjahres auf konsolidierter Basis zu melden haben.
+(2) Übergeordnete Kreditinstitute gemäß § 59a BWG haben den Risikoausweis gemäß § 74 Abs. 1 BWG entsprechend der Anlage C3b zu gliedern. Sofern kein Zinsrisiko vorliegt, ist eine Leermeldung zu erstatten.
+(3) Die Konsolidierung für den Zweck der Meldungen gemäß Abs. 1 und 2 ist gemäß § 59 oder § 59a BWG vorzunehmen. In die Konsolidierung für den Zweck der Meldungen gemäß Abs. 1 Z 4 sind ausschließlich Tochterunternehmen (Art. 4 Abs. 1 Nummer 16 der Verordnung (EU) Nr. 575/2013), die inländische Kreditinstitute sind und deren Auslandsaktiva 5 vH ihrer Bilanzsumme und 100 Millionen Euro im geprüften Jahresabschluss des der Meldung vorangegangenen Geschäftsjahres übersteigen, sowie sämtliche Tochterunternehmen (Art. 4 Abs. 1 Nummer 16 der Verordnung (EU) Nr. 575/2013), die in einem Mitgliedstaat oder Drittland zugelassene Kreditinstitute im Sinne von Art. 4 Abs. 1 Nummer 1 der Verordnung (EU) Nr. 575/2013 sind, mit einzubeziehen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40085474","since":"2007-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40162787","since":"2014-07-01","amended_by":"BGBl. II Nr. 144/2014"} -->
 
-§ 10. (1) Übergeordnete Kreditinstitute, die einen Konzernabschluss nach § 59 BWG erstellen, haben den Vermögens-, Erfolgs- und Risikoausweis gemäß §§ 7 bis 9 im laufenden Jahr nicht zu übermitteln, wenn die Differenz zwischen dem Betriebsergebnis des Konzerns und dem gemäß der Anlage 2 zu Art. I § 43 BWG, Teil 2, IV. zusammengesetzten Betriebsergebnis des nicht-konsolidierten Jahresabschlusses des übergeordneten Kreditinstitutes nicht mehr als 5 vH dieses Betriebsergebnisses des übergeordneten Kreditinstituts beträgt, wobei für die Feststellung der Meldebefreiung jeweils die Werte des vorangegangenen Geschäftsjahres heranzuziehen sind. Die Befreiung von der Meldeverpflichtung gilt auch für übergeordnete Kreditinstitute, die einen Konzernabschluss nach § 59a BWG erstellen, wobei als Maßstab für die Freigrenze die Zwischensumme 1 gemäß der Anlage B2 der Verordnung über die elektronischen Meldungen betreffend Jahres- und Konzernabschluss (Jahres- und Konzernabschluss-Verordnung – JKAB-V), BGBl. II Nr. 470/2006, heranzuziehen ist.
+§ 10. (1) Übergeordnete Kreditinstitute, die einen Konzernabschluss gemäß § 59 BWG erstellen, haben den Vermögens-, Erfolgs- und Risikoausweis gemäß §§ 7 bis 9 im laufenden Jahr nicht zu übermitteln, wenn die Differenz zwischen dem Betriebsergebnis des Konzerns und dem gemäß der Anlage 2 zu Art. I § 43 BWG, Teil 2, IV. zusammengesetzten Betriebsergebnis des nicht-konsolidierten Jahresabschlusses des übergeordneten Kreditinstitutes nicht mehr als 5 vH dieses Betriebsergebnisses des übergeordneten Kreditinstituts beträgt, wobei für die Feststellung der Meldebefreiung jeweils die Werte des vorangegangenen Geschäftsjahres heranzuziehen sind. Die Befreiung von der Meldeverpflichtung gilt auch für übergeordnete Kreditinstitute, die einen Konzernabschluss gemäß § 59a BWG erstellen, wobei als Maßstab für die Freigrenze das Betriebsergebnis des Konzerns heranzuziehen ist.
 (2) Wird die in Abs. 1 normierte Grenze überschritten, so hat die Übermittlung des Vermögens-, Erfolgs- und Risikoausweises gemäß §§ 7 bis 9 ab dem ersten Meldestichtag des auf den Bilanzstichtag, an dem das Überschreiten festgestellt wurde, folgenden Geschäftsjahres zu erfolgen.
 
 ## § 10a
@@ -96,9 +97,9 @@ Die Meldung gemäß der Anlage A3c hat ab dem ersten Meldestichtag des auf den B
 § 10a. Übergeordnete Kreditinstitute haben den Risikoausweis für die Kreditinstitutsgruppe gemäß § 30 BWG entsprechend den Anlagen F3e und F3f zu gliedern.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40144439","since":"2012-12-31","amended_by":"BGBl. II Nr. 425/2012"} -->
+<!-- {"label":"§ 11","id":"NOR40162788","since":"2014-07-01","amended_by":"BGBl. II Nr. 144/2014"} -->
 
-§ 11. (1) Der Risikoausweis gemäß den Anlagen B3a, B3b, B3c, B3d, C3a, C3b, C3c und C3d ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber zwei Monate nach dem Meldestichtag zu übermitteln.
+§ 11. (1) Der Risikoausweis gemäß den Anlagen B3a, B3b, B3c, B3d und C3b ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber zwei Monate nach dem Meldestichtag zu übermitteln.
 (2) Der Risikoausweis gemäß den Anlagen F3e und F3f ist unverzüglich nach Ablauf jenes Kalendervierteljahres zu melden, das sechs Monate nach Abschluss des Geschäftsjahres endet.
 
 ## § 11a
@@ -108,27 +109,28 @@ Die Meldung gemäß der Anlage A3c hat ab dem ersten Meldestichtag des auf den B
 § 11a. Den für übergeordnete Kreditinstitute geltenden Meldepflichten dieser Verordnung hat für den Kreditinstitute-Verbund die Zentralorganisation nachzukommen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40116836","since":"2010-03-19","amended_by":"BGBl. II Nr. 88/2010"} -->
+<!-- {"label":"§ 12","id":"NOR40162789","since":"2014-07-01","amended_by":"BGBl. II Nr. 144/2014"} -->
 
 **Vollkonsolidierte ausländische Kreditinstitute**
-§ 12. (1) Übergeordnete Kreditinstitute haben den Vermögens- und Erfolgsausweis gemäß § 74 Abs. 1 BWG für die im geprüften Konzernabschluss gemäß § 59 vollkonsolidierten ausländischen Kreditinstitute entsprechend der Anlage D1 zu gliedern; wird ein Konzernabschluss nach § 59a BWG erstellt, ist die Gliederung entsprechend der Anlage E1 vorzunehmen.
+§ 12. (1) Übergeordnete Kreditinstitute haben den Vermögens- und Erfolgsausweis gemäß § 74 Abs. 1 BWG für die im geprüften Konzernabschluss gemäß § 59 vollkonsolidierten ausländischen Kreditinstitute entsprechend der Anlage D1 zu gliedern.
 (2) Die Daten des Vermögensausweises sind auf Basis des entsprechenden Meldestichtages, jene des Erfolgsausweises sind unterjährig auf kumulierter Basis zu melden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40085477","since":"2007-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40162790","since":"2014-07-01","amended_by":"BGBl. II Nr. 144/2014"} -->
 
-§ 13. (1) Übergeordnete Kreditinstitute haben den Risikoausweis der im geprüften Konzernabschluss gemäß § 59 oder § 59a BWG vollkonsolidierten ausländischen Kreditinstitute gemäß § 74 Abs. 1 BWG entsprechend folgender Anlagen zu gliedern:
-- 1. Anlage D3a bzw. E3a;
-- 2. Anlage D3b bzw. E3b, wenn kein Zinsrisiko vorliegt, ist eine Leermeldung zu erstatten;
-- 3. Anlage D3d bzw. E3d, wobei übergeordnete Kreditinstitute, deren Auslandsaktiva (Aktivposten 1 unter der Bilanz) im geprüften nicht-konsolidierten Jahresabschluss des auf die Meldung vorangegangenen Geschäftsjahres 100 Millionen Euro übersteigen und die Beteiligungen an Tochterunternehmen (§ 2 Z 12 BWG), die ausländische Kreditinstitute (§ 2 Z 20 und 21 BWG) oder Kreditinstitute in Mitgliedstaaten sind, halten,
+§ 13. (1) Übergeordnete Kreditinstitute gemäß § 59 BWG haben den Risikoausweis der im geprüften Konzernabschluss gemäß § 59 BWG vollkonsolidierten ausländischen Kreditinstitute gemäß § 74 Abs. 1 BWG entsprechend folgender Anlagen zu gliedern:
+- 1. Anlage D3a;
+- 2. Anlage D3b, sofern kein Zinsrisiko vorliegt, ist eine Leermeldung zu erstatten;
+- 3. Anlage D3d, wobei übergeordnete Kreditinstitute, deren Auslandsaktiva (Aktivposten 1 unter der Bilanz) im geprüften nicht-konsolidierten Jahresabschluss des auf die Meldung vorangegangenen Geschäftsjahres 100 Millionen Euro übersteigen und die Beteiligungen an Tochterunternehmen (Art. 4 Abs. 1 Nummer 16 der Verordnung (EU) Nr. 575/2013), die ausländische Kreditinstitute oder Kreditinstitute in Mitgliedstaaten sind, halten,
   - a) für jedes dieser Tochterunternehmen die Positionen „bis 1 Jahr“, „über 1 bis 2 Jahre“, „über 2 Jahre“ sowie „nicht zuzuordnen“ und
-  - b) die Position „Aktiva der ausländischen Geschäftsstellen gegenüber dem Sitzland in Sitzlandwährung“ (Restlaufzeitenstatistik/Aktiva) in der Anlage B3d bzw. C3d
+  - b) die Position „Aktiva der ausländischen Geschäftsstellen gegenüber dem Sitzland in Sitzlandwährung“ (Restlaufzeitenstatistik/Aktiva) in der Anlage B3d
 hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiva veranlagt werden.
+(2) Übergeordnete Kreditinstitute gemäß § 59a BWG haben den Risikoausweis der im geprüften Konzernabschluss gemäß § 59a BWG vollkonsolidierten ausländischen Kreditinstitute gemäß § 74 Abs. 1 BWG entsprechend der Anlage E3b zu gliedern. Sofern kein Zinsrisiko vorliegt, ist eine Leermeldung zu erstatten.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40085478","since":"2007-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40162791","since":"2014-07-01","amended_by":"BGBl. II Nr. 144/2014"} -->
 
-§ 14. Der Vermögens-, Erfolgs- und Risikoausweis gemäß den Anlagen D1, E1, D3 und E3 ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum fünfzehnten Kalendertag des zweiten Folgemonats, zum vierten Quartal spätestens innerhalb von zwei Monaten nach Abschluss des Kalenderjahres zu übermitteln.
+§ 14. Der Vermögens-, Erfolgs- und Risikoausweis gemäß den Anlagen D1, D3 und E3b ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum fünfzehnten Kalendertag des zweiten Folgemonats, zum vierten Quartal spätestens innerhalb von zwei Monaten nach Abschluss des Kalenderjahres zu übermitteln.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40085479","since":"2007-01-01"} -->
@@ -196,7 +198,7 @@ hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiv
 (Anm.: Anlage A3a als PDF dokumentiert)
 
 ## Anl. 1/3b
-<!-- {"label":"Anl. 1/3b","id":"NOR40116842","since":"2010-03-19","amended_by":"BGBl. II Nr. 88/2010"} -->
+<!-- {"label":"Anl. 1/3b","id":"NOR40162793","since":"2014-07-01","amended_by":"BGBl. II Nr. 144/2014"} -->
 
 **Anlage A3b**
 **Risikoausweis unkonsolidiert**
@@ -260,13 +262,13 @@ hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiv
 (Anm.: Anlage B3a und C3a als PDF dokumentiert)
 
 ## Anl. 2/3b_u._3_3b
-<!-- {"label":"Anl. 2/3b_u._3_3b","id":"NOR40116874","since":"2010-03-19","amended_by":"BGBl. II Nr. 88/2010"} -->
+<!-- {"label":"Anl. 2/3b_u._3_3b","id":"NOR40162794","since":"2014-07-01","amended_by":"BGBl. II Nr. 144/2014"} -->
 
 **Anlage B3b und C3b**
 **Risikoausweis konsolidiert**
 **Zinsrisiko**
-**gemäß § 9 Abs. 1 Z 2 VERA-V**
-(Anm.: Anlagen B3b und C3b als PDF dokumentiert)
+**gemäß § 9 Abs. 1 Z 2 und Abs. 2 VERA-V**
+(Anm.: Anlage B3b und C3b als PDF dokumentiert)
 
 ## Anl. 2/3c_u._3_3c
 <!-- {"label":"Anl. 2/3c_u._3_3c","id":"NOR40161218","since":"2014-02-20"} -->
@@ -276,15 +278,6 @@ hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiv
 **Länderrisiko**
 **gemäß § 9 Abs. 1 Z 4 VERA-V**
 (Anm.: Anlage B3d und C3d als PDF dokumentiert)
-
-## Anl. 3/1
-<!-- {"label":"Anl. 3/1","id":"NOR40161219","since":"2014-02-20"} -->
-
-**Anlage C1**
-**Vermögens- und Erfolgsausweis der Bankkonzerne nach § 59a BWG**
-**(IFRS/FINREP)**
-**gemäß § 7 Abs. 1 VERA-V**
-(Anm.: Anlage C1 als PDF dokumentiert)
 
 ## Anl. 4/1
 <!-- {"label":"Anl. 4/1","id":"NOR40116878","since":"2010-03-19","amended_by":"BGBl. II Nr. 88/2010"} -->
@@ -304,13 +297,13 @@ hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiv
 (Anm.: Anlage D3a und E3a als PDF dokumentiert)
 
 ## Anl. 4/3b_u._5_3b
-<!-- {"label":"Anl. 4/3b_u._5_3b","id":"NOR40116880","since":"2010-03-19","amended_by":"BGBl. II Nr. 88/2010"} -->
+<!-- {"label":"Anl. 4/3b_u._5_3b","id":"NOR40162795","since":"2014-07-01","amended_by":"BGBl. II Nr. 144/2014"} -->
 
 **Anlage D3b und E3b**
 **Risikoausweis Auslandstöchter**
 **Zinsrisiko**
-**gemäß § 13 Abs. 1 Z 2 VERA-V**
-(Anm.: Anlagen D3b und E3b als PDF dokumentiert)
+**gemäß § 13 Abs. 1 Z 2 und Abs. 2 VERA-V**
+(Anm.: Anlage D3b und E3b als PDF dokumentiert)
 
 ## Anl. 4/3d_u._5_3d
 <!-- {"label":"Anl. 4/3d_u._5_3d","id":"NOR40161220","since":"2014-02-20"} -->
@@ -321,16 +314,6 @@ hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiv
 **Länderrisiko**
 **gemäß § 13 Abs. 1 Z 3 VERA-V**
 (Anm.: Anlage D3d und E3d als PDF dokumentiert)
-
-## Anl. 5/1
-<!-- {"label":"Anl. 5/1","id":"NOR40116882","since":"2010-03-19"} -->
-
-**Anlage E1**
-**Vermögens- und Erfolgsausweis**
-**Auslandstöchter nach § 59a BWG**
-**IAS/FINREP**
-**gemäß § 12 Abs. 1 VERA-V**
-(Anm.: Anlage E1 als PDF dokumentiert)
 
 ## Anl. 6/3e
 <!-- {"label":"Anl. 6/3e","id":"NOR40144444","since":"2012-12-31","amended_by":"BGBl. II Nr. 425/2012"} -->
