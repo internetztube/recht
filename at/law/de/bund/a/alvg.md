@@ -1186,6 +1186,7 @@ nach dem 31. Dezember 2001, ist der gemäß § 21 Abs. 3 in der Fassung des Bund
 (10) Für Personen, die vor dem 1. Jänner 2009 sowohl Versicherungszeiten in der Arbeitslosenversicherung erworben haben als auch Zeiträume einer krankenversicherungspflichtigen Erwerbstätigkeit nach dem GSVG oder BSVG aufweisen, verlängert sich die Rahmenfrist um Zeiträume einer krankenversicherungspflichtigen Erwerbstätigkeit nach dem GSVG oder BSVG.
 (11) Für Personen, die die Voraussetzungen des § 3 Abs. 1 im Jahr 2009 erfüllen und deren Erwerbstätigkeit bereits vor dem 1. Jänner 2009 begonnen hat, endet die Frist gemäß § 3 Abs. 3 erster Satz mit Ablauf des Jahres 2009.
 (12) Die Voraussetzungen des § 26 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013 gelten nicht für Personen, die sich auf Grund einer vor dem 1. Jänner 2017 erfolgten Geburt in einer Karenz nach dem Mutterschutzgesetz 1979, BGBl. Nr. 221, nach dem Väter-Karenzgesetz, BGBl. Nr. 651/1989, oder nach einer gleichartigen anderen Rechtsvorschrift befunden haben und binnen sechs Monaten nach dem Ende einer solchen Karenz eine Bildungskarenz antreten.
+(13) Für Personen, deren Arbeitsverhältnis im Zeitraum vom 1. Juli 2014 bis 31. Oktober 2014 endet, und denen durch die Urlaubs- und Abfertigungskasse auf einen bis 5. November 2014 eingebrachten Antrag eine Urlaubsersatzleistung ausbezahlt wird, beginnt abweichend von § 16 Abs. 4 der Ruhenszeitraum mit 1. November 2014.
 
 ## Art. 7 § 82
 <!-- {"label":"Art. 7 § 82","id":"NOR40138043","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
