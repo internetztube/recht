@@ -246,7 +246,7 @@ für 2014: 115 €, vgl. BGBl. II Nr. 429/2013)
 (3) § 1 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 gilt hinsichtlich der nach dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 82/2008 anfallenden Verpflichtungen auf Grund von Vereinbarungen nach dem Jugendausbildungs-Sicherungsgesetz (JASG), BGBl. I Nr. 91/1998, weiter.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40162455","since":"2014-01-01","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 13","id":"NOR40162550","since":"2014-07-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Finanzielle Bedeckung bestimmter Beihilfen nach dem AMSG**
 § 13. (1) Beihilfen bei Kurzarbeit gemäß § 37b AMSG und Beihilfen bei Kurzarbeit mit Qualifizierung gemäß § 37c AMSG sind in den Jahren 2011 bis 2014 wie Ausgaben nach dem AlVG zu behandeln. Aktivierungsbeihilfen gemäß § 37d AMSG sind im Jahr 2012 bis zu einer Obergrenze von 76 Mio. € und im Jahr 2013 bis zu einer Obergrenze von 56 Mio. € wie Ausgaben nach dem AlVG zu behandeln. Fachkräftestipendien gemäß § 34b AMSG sind in den Jahren 2013 und 2014 bis zu einer Obergrenze von 25 Mio. € jährlich wie Ausgaben nach dem AlVG zu behandeln.
@@ -289,3 +289,9 @@ für 2014: 115 €, vgl. BGBl. II Nr. 429/2013)
 
 **Evaluierung**
 § 18. Das Arbeitsmarktservice Österreich hat die Auswirkungen und die Entwicklung der Beihilfen und Maßnahmen für Personen, die das 50. Lebensjahr vollendet haben und länger als 180 Tage beim Arbeitsmarktservice vorgemerkt sind, im Jahr 2016 zu evaluieren und dem Bundesminister für Arbeit, Soziales und Konsumentenschutz über die Ergebnisse zu berichten.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40162456","since":"2014-07-01"} -->
+
+**Ausgleich von Forderungen mit dem Hauptverband der österreichischen Sozialversicherungsträger**
+§ 19. Die aus einer Überzahlung des Bundes für Versicherungsbeitragsleistungen für Pensionsvorschussbezieher resultierende Forderung des Bundes an den Hauptverband der österreichischen Sozialversicherungsträger in Höhe von 8 845 783,40 € und die aus der nicht erfolgten Abgeltung von Leistungen der Krankenversicherungsträger für Übergangsgeldbezieher resultierende Forderung des Hauptverbandes der österreichischen Sozialversicherungsträger an den Bund in Höhe von 3 236 345,90 € werden durch eine Zahlung des Hauptverbandes der österreichischen Sozialversicherungsträger an den Bund in Höhe von 5 609 437,50 € ausgeglichen. Damit gelten alle wechselseitigen Forderungen aus dem Vollzug des AlVG für die Jahre 2002 bis 2004 als bereinigt, ungeachtet dessen, ob diese schon geltend gemacht wurden oder nicht. Der Ausgleich erfolgt durch Gegenrechnung im Zuge der Anweisung der Einhebungsvergütung gemäß der Einhebungsverordnung, BGBl. II Nr. 17/1998, in der Fassung der Verordnung BGBl. II Nr. 66/1998, am 1. Oktober 2014.
