@@ -13,12 +13,12 @@ language_status: "official"
 # Justizbetreuungsagentur-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40099798","since":"2009-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40162393","since":"2014-07-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **1. Abschnitt**
 **Errichtung**
 **Errichtung**
-§ 1. (1) Durch dieses Bundesgesetz wird eine Justizbetreuungsagentur als Anstalt öffentlichen Rechts errichtet, um die Verfügbarkeit der für die Besorgung von Betreuungsaufgaben des Straf- und Maßnahmenvollzugs im Sinn des Strafvollzugsgesetzes, BGBl. Nr. 144/1969, erforderlichen Personalressourcen zu gewährleisten. Die Justizbetreuungsagentur ist berechtigt, das Bundeswappen zu führen.
+§ 1. (1) Durch dieses Bundesgesetz wird eine Justizbetreuungsagentur als Anstalt öffentlichen Rechts errichtet, um die Verfügbarkeit der für die Besorgung von Betreuungsaufgaben des Straf- und Maßnahmenvollzugs im Sinn des Strafvollzugsgesetzes, BGBl. Nr. 144/1969, sowie der für die Unterstützung der ordentlichen Gerichte erforderlichen Personalressourcen zu gewährleisten. Die Justizbetreuungsagentur ist berechtigt, das Bundeswappen zu führen.
 (2) Die Justizbetreuungsagentur ist nicht auf Gewinn gerichtet.
 (3) Die Justizbetreuungsagentur hat ihren Sitz in Wien und kann bei Bedarf Außenstellen einrichten.
 (4) Die Tätigkeiten der Justizbetreuungsagentur aufgrund dieses Bundesgesetzes unterliegen nicht den Bestimmungen der Gewerbeordnung 1994, BGBl. Nr. 194/1994.
@@ -27,7 +27,7 @@ language_status: "official"
 (7) Eine Außenstelle ist nicht als Zweigniederlassung im Firmenbuch einzutragen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40146995","since":"2014-01-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40162394","since":"2014-07-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **2. Abschnitt**
 **Aufgaben und Grundsätze**
@@ -47,11 +47,11 @@ language_status: "official"
 - 11. die sozialarbeiterische Betreuung der Insassen von Justizanstalten.
 (3) Die Leitungsfunktionen des Betreuungsbereichs der Justizanstalten und die im Zusammenhang mit der Besorgung von Betreuungsaufgaben stehenden exekutiven Aufgaben werden von Beamten und Vertragsbediensteten des Bundes wahrgenommen. Die Wahrnehmung der Dienst- und Fachaufsicht über das von der Justizbetreuungsagentur zur Verfügung gestellte Betreuungspersonal obliegt den Leitungen der Justizanstalten.
 (4) Für die Aufgabe gemäß Abs. 1 besteht Betriebspflicht. Die Justizbetreuungsagentur ist zur Annahme von Aufträgen gemäß Abs. 1 verpflichtet und hat diese in vertretbarem Zeitraum auszuführen. Die Bundesministerin für Justiz schließt mit der Justizbetreuungsagentur eine Rahmenvereinbarung ab, in der Art und Weise der Erfüllung dieser Aufgabe näher bestimmt und Grundsätze für das zu leistende Entgelt und dessen Verrechnung festgelegt werden. Vor Abschluss dieser Rahmenvereinbarung ist die Personalvertretung anzuhören.
-(5) Die Justizbetreuungsagentur ist zu allen Geschäften und Maßnahmen berechtigt, die zur Erreichung ihrer Aufgaben notwendig und nützlich sind. Die Justizbetreuungsagentur ist auch berechtigt, mit Personen, die insbesondere nach ihrem Beruf, ihrer beruflichen Erfahrung im Umgang mit Kindern und Jugendlichen und ihrer Ausbildung für diese Tätigkeit geeignet sind, Verträge über die Bereitstellung von Kinderbeiständen und anderen Experten zur Unterstützung der Gerichte in familienrechtlichen Angelegenheiten abzuschließen; ebenso kann sie Verträge über die Bereitstellung von Dolmetschern (§ 75 Abs. 4 ASGG, § 126 Abs. 2a StPO) abschließen.
-(5a) Die Justizbetreuungsagentur ist überdies berechtigt, Verträge über die Bereitstellung von Experten abzuschließen, deren spezifische Fachkenntnis innerhalb der Justiz nicht verfügbar, aber für die Bearbeitung komplexer oder besonders umfangreicher Ermittlungsverfahren oder gerichtlicher Verfahren zweckmäßig ist, abzuschließen. Für die Erfüllung der Pflichten aus diesen Verträgen besteht Betriebspflicht.
-(5b) Verträge nach Abs. 5a sind befristet abzuschließen.
+(5) Die Justizbetreuungsagentur ist zu allen Geschäften und Maßnahmen berechtigt, die zur Erreichung ihrer Aufgaben notwendig und nützlich sind. Die Justizbetreuungsagentur ist auch berechtigt, mit Personen, die insbesondere nach ihrem Beruf, ihrer beruflichen Erfahrung im Umgang mit Kindern und Jugendlichen und ihrer Ausbildung für diese Tätigkeit geeignet sind, Verträge über die Bereitstellung von Kinderbeiständen und anderen Experten zur Unterstützung der ordentlichen Gerichte in familienrechtlichen Angelegenheiten sowie zur Wahrnehmung von Aufgaben der Jugendgerichtshilfe nach dem sechsten Abschnitt des Jugendgerichtsgesetzes 1988, BGBl. Nr. 599/1988, abzuschließen; ebenso kann sie Verträge über die Bereitstellung von Dolmetschern (§ 75 Abs. 4 ASGG, § 126 Abs. 2a StPO) abschließen.
+(5a) Die Justizbetreuungsagentur ist überdies berechtigt, Verträge über die Bereitstellung von Experten abzuschließen, deren spezifische Fachkenntnis innerhalb der Justiz nicht verfügbar, aber für die Bearbeitung komplexer oder besonders umfangreicher Ermittlungsverfahren oder gerichtlicher Verfahren sowie für Controllingaufgaben im Rahmen des Justiz-Managements außerhalb des Anwendungsbereichs des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896, zweckmäßig ist, abzuschließen. Für die Erfüllung der Pflichten aus diesen Verträgen besteht Betriebspflicht.
+(5b) (Anm.: aufgehoben durch BGBl. I Nr. 40/2014)
 (6) Die Justizbetreuungsagentur ist verpflichtet, für die erforderliche strafvollzugsspezifische Aus- und Fortbildung des eingesetzten Personals zu sorgen. Zu diesem Zweck können Veranstaltungen der Strafvollzugsakademie in Anspruch genommen werden.
-(7) Auf Personal, das Justizanstalten von der Justizbetreuungsagentur überlassen wird, finden § 35 Abs. 2 Z 1 und § 90 Abs. 2 Z 1 Gesundheits- und Krankenpflegegesetz, BGBl. I Nr. 108/1997, der 3. Abschnitt (§§ 10 bis 14) des Arbeitskräfteüberlassungsgesetzes, BGBl. Nr.196/1988, sowie sich aus einer nach § 15 Arbeitskräfteüberlassungsgesetz, BGBl. Nr. 196/1988, erlassenen Verordnung ergebende Einschränkungen keine Anwendung.
+(7) Auf Personal, das von der Justizbetreuungsagentur überlassen wird, finden § 35 Abs. 2 Z 1 und § 90 Abs. 2 Z 1 Gesundheits- und Krankenpflegegesetz, BGBl. I Nr. 108/1997, der 3. Abschnitt (§§ 10 bis 14) des Arbeitskräfteüberlassungsgesetzes, BGBl. Nr.196/1988, sowie sich aus einer nach § 15 Arbeitskräfteüberlassungsgesetz, BGBl. Nr. 196/1988, erlassenen Verordnung ergebende Einschränkungen keine Anwendung.
 (8) Die Justizbetreuungsagentur ist nicht Mitglied der Wirtschaftskammern und Fachorganisationen im Sinne des § 2 Wirtschaftskammergesetz 1998, BGBl. I Nr. 103/1998.
 
 ## § 3
@@ -204,7 +204,7 @@ language_status: "official"
 (4) Im Umlaufverfahren kommt ein Beschluss zustande, wenn alle Mitglieder des Aufsichtsrats zur Stimmabgabe eingeladen wurden und innerhalb der vom/von der Vorsitzenden bestimmten Frist mindestens die Hälfte der Mitglieder, darunter der/die Vorsitzende oder der/die Stellvertreter/in ihre Stimme abgegeben haben. Die Vertretung durch andere Mitglieder des Aufsichtsrats ist im Umlaufverfahren nicht zulässig.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40099815","since":"2009-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40162395","since":"2014-07-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Aufgaben und Befugnisse des Aufsichtsrats**
 § 18. (1) Der Aufsichtsrat hat die Geschäftsführung zu überwachen. Die Mitglieder des Aufsichtsrats sind der Justizbetreuungsagentur gegenüber verpflichtet, bei ihrer Tätigkeit die Sorgfalt eines ordentlichen Unternehmers anzuwenden. Die Weisungs- und Aufsichtsbefugnisse der Bundesministerin für Justiz bleiben unberührt.
@@ -215,8 +215,8 @@ language_status: "official"
 - 1. Prüfung des von der Geschäftsführung erstellten Geschäftsführungskonzepts und Jahresbudgets sowie Empfehlung bezüglich deren Genehmigung an die Bundesministerin für Justiz;
 - 2. Prüfung der Kalkulation der Entgelte für Leistungen gemäß § 2 Abs. 1;
 - 3. Erstattung von Vorschlägen an die Bundesministerin für Justiz zur Bestellung des Abschlussprüfers des Jahresabschlusses;
-- 4. Prüfung des Jahresabschlusses und des Lageberichtes der Justizbetreuungsagentur und Berichterstattung darüber an die Bundesministerin für Justiz;
-- 5. Erstattung eines Vorschlags an die Bundesministerin für Justiz zur Feststellung des Bilanzgewinns oder -verlustes und zur Entlastung der Geschäftsführung;
+- 4. Prüfung des Jahresabschlusses der Justizbetreuungsagentur und Berichterstattung darüber an die Bundesministerin für Justiz;
+- 5. Erstattung eines Vorschlags an die Bundesministerin für Justiz zur Feststellung des Bilanzgewinns oder verlustes und zur Entlastung der Geschäftsführung;
 - 6. Erstattung eines Vorschlags an die Bundesministerin für Justiz über die Verwendung des Bilanzgewinns;
 - 7. Entgegennahme von Jahres-, Quartals- und Sonderberichten der Justizbetreuungsagentur;
 - 8. Genehmigung der Kollektivverträge und von Betriebsvereinbarungen der Justizbetreuungsagentur;
