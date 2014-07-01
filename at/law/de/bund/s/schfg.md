@@ -1543,305 +1543,217 @@ als Sachverständige heranzuziehen.
 § 115. Die nach den bisherigen Rechtsvorschriften ausgestellten Zulassungen gelten als Zulassungen im Sinne dieses Teiles.
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR40064671","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 116","id":"NOR40155148","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **7. Teil**
 **Schiffsführung**
 **1. Hauptstück**
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
-§ 116. (1) Dieser Teil gilt unter der Einschränkung des § 1 Abs. 4 für die Führung und Bedienung von Fahrzeugen auf den im § 1 Abs. 1 genannten Gewässern sowie für die Führung und Bedienung österreichischer Fahrzeuge auf ausländischen Binnengewässern auf Grund zwischenstaatlicher Abkommen oder nach Maßgabe der Gegenseitigkeit.
-(2) Auf sonstigen schiffbaren Privatgewässern gilt dieser Teil nur für die Führung und Bedienung von Fahrzeugen, die der gewerbsmäßigen Schifffahrt, der Vermietung oder Schulungszwecken dienen.
+§ 116. (1) Dieser Teil gilt unter der Einschränkung des § 1 Abs. 4 für die Führung und Bedienung von Fahrzeugen und Schwimmkörpern auf den im § 1 Abs. 1 genannten Gewässern sowie für die Führung und Bedienung österreichischer Fahrzeuge und Schwimmkörper auf ausländischen Binnengewässern auf Grund zwischenstaatlicher Abkommen oder nach Maßgabe der Gegenseitigkeit.
+(2) Auf sonstigen schiffbaren Privatgewässern gilt dieser Teil nur für die Führung und Bedienung von Fahrzeugen und Schwimmkörpern, die der gewerbsmäßigen Schifffahrt, der Vermietung oder anderen gewerblichen Zwecken dienen.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40064672","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 117","id":"NOR40155149","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **Berechtigung zur Schiffsführung**
-§ 117. Zur selbständigen Führung eines Fahrzeuges und zur Ausübung von Tätigkeiten nach § 119 Abs. 4 sind Befähigungsausweise erforderlich.
+§ 117. Zur selbstständigen Führung eines Fahrzeugs oder Schwimmkörpers und zur Ausübung von Tätigkeiten gemäß § 119 Abs. 3 sind Befähigungsausweise erforderlich.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR40125627","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 118","id":"NOR40155150","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
 
-**Ausnahmen**
-§ 118. (1) Einen Befähigungsausweis gemäß § 117 benötigen unter den in den Abs. 2 bis 6 genannten Voraussetzungen nicht:
-- 1. ausländische Führer der von ausländischen Unternehmen betriebenen Fahrzeuge der gewerbsmäßigen Schifffahrt, die Wasserstraßen oder den österreichischen Teil des Neusiedlersees befahren;
-- 2. ausländische Führer von Sportfahrzeugen;
-- 3. Führer von Sportfahrzeugen, die einen entsprechenden Befähigungsausweis für die selbständige Führung von Fahrzeugen auf dem Bodensee besitzen und österreichische Binnengewässer, ausgenommen Wasserstraßen, befahren;
-- 4. Führer von geschleppten und geschobenen Fahrzeugen, insbesondere Schleppsteuermänner, sowie Führer von Beibooten von Fahrzeugen;
-- 5. die Führer von Motorfahrzeugen mit einer Antriebsleistung von weniger als 4,4 kW;
-- 6. Führer von Ruderfahrzeugen;
-- 7. Führer von Flößen;
-- 8. Führer von Fahrzeugen des Bundesheeres nach Maßgabe des Abs. 6;
-- 9. Führer von Segelfahrzeugen;
-- 10. Personen, die Tätigkeiten gemäß § 119 Abs. 4 ausüben und einen entsprechenden ausländischen Befähigungsausweis besitzen.
-(2) Die Ausnahme gemäß Abs. 1 Z 1 gilt nur für Personen, die einen entsprechenden ausländischen Befähigungsausweis besitzen, und nur in dem Ausmaß, als dies in zwischenstaatlichen Abkommen vereinbart ist.
-(3) Die Ausnahme gemäß Abs. 1 Z 2 gilt nur für Personen, die einen entsprechenden ausländischen Befähigungsausweis oder ein nach den Empfehlungen der Europäischen Wirtschaftskommission ausgestelltes Zertifikat für Führer von Sportfahrzeugen besitzen.
-(4) Die Ausnahmen gemäß Abs. 1 Z 5 und 7 gelten nicht für die Führer von Motorfahrzeugen oder Flößen, die der gewerbsmäßigen Schifffahrt oder Schulungszwecken dienen.
-(5) Die Ausnahme gemäß Abs. 1 Z 6 gilt nicht für die Führer von Rafts, die zusätzlich zum Schiffsführer die Beförderung von vier oder mehr Personen zulassen, und nicht für die Führer von Rafts und von sonstigen Ruderfahrzeugen, die der gewerbsmäßigen Schifffahrt dienen. Bei geführten Touren mit Rafts, die zusätzlich zum Schiffsführer die Beförderung von nicht mehr als drei Personen zulassen, und sonstigen Ruderfahrzeugen ist ein Befähigungsausweis nur für den Schiffsführer des Führungsfahrzeugs erforderlich.
-(6) Angehörigen des Bundesheeres und der Heeresverwaltung können Befähigungsausweise zur selbständigen Führung von Fahrzeugen des Bundesheeres mit einer Länge bis zu 30 m auf Grund dessen Dienstvorschriften erteilt werden; diese Berechtigung gilt jedoch nicht für die selbständige Führung anderer Fahrzeuge. Bei Verbänden ist abweichend von § 123 Abs. 2 die Länge des Schub- bzw. Schleppfahrzeuges maßgebend.
+**Ausnahme**
+§ 118. (1) Einen Befähigungsausweis gemäß § 117 benötigen unter den in den Abs. 2 bis 7 genannten Voraussetzungen nicht:
+- 1. ausländische Führerinnen und Führer von Fahrzeugen der gewerbsmäßigen Schifffahrt, die Wasserstraßen oder den österreichischen Teil des Neusiedlersees befahren;
+- 2. ausländische Führerinnen und Führer von Sportfahrzeugen;
+- 3. Führerinnen und Führer von Sportfahrzeugen, die einen entsprechenden Befähigungsausweis für die selbstständige Führung von Fahrzeugen auf dem Bodensee besitzen und österreichische Binnengewässer, ausgenommen Wasserstraßen, befahren;
+- 4. Führerinnen und Führer von geschleppten und geschobenen Fahrzeugen, insbesondere Schleppsteuerfrauen und -männer, sowie Führerinnen und Führer von Beibooten von Fahrzeugen;
+- 5. Führerinnen und Führer von Motorfahrzeugen mit einer Antriebsleistung von weniger als 4,4 kW;
+- 6. Führerinnen und Führer von Ruderfahrzeugen;
+- 7. Führerinnen und Führer von Fahrzeugen des Bundesheeres nach Maßgabe des Abs. 7;
+- 8. Führerinnen und Führer von Segelfahrzeugen;
+- 9. Personen, die Tätigkeiten gemäß § 119 Abs. 3 ausüben und einen entsprechenden ausländischen Befähigungsausweis besitzen.
+(2) Die Ausnahme gemäß Abs. 1 Z 1 gilt nur für Personen, die einen entsprechenden aus-ländischen Befähigungsausweis besitzen, und nur in dem Ausmaß, als dies in zwischenstaatlichen Abkommen vereinbart ist.
+(3) Die Ausnahme gemäß Abs. 1 Z 2 gilt nur für Personen, die einen entsprechenden aus-ländischen Befähigungsausweis oder ein nach den Empfehlungen der Wirtschaftskommission für Europa der Vereinten Nationen ausgestelltes Zertifikat für Führerinnen und Führer von Sportfahrzeugen besitzen.
+(4) Die Ausnahme gemäß Abs. 1 Z 5 gilt nicht für die Führerinnen und Führer von Motorfahrzeugen, die der gewerbsmäßigen Schifffahrt dienen.
+(5) Angehörigen des Bundesheeres und der Heeresverwaltung können Befähigungsausweise zur selbstständigen Führung von Fahrzeugen des Bundesheeres mit einer Länge bis zu 30 m auf Grund dessen Dienstvorschriften erteilt werden; diese Berechtigung gilt jedoch nicht für die selbstständige Führung anderer Fahrzeuge. Bei Verbänden ist abweichend von § 123 Abs. 2 die Länge des Schub- bzw. Schleppfahrzeugs maßgebend.
+(6) Abs. 1 bis 4 gelten sinngemäß für die Führung von Schwimmkörpern.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR40064677","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 119","id":"NOR40155151","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **2. Hauptstück**
 **Befähigungsausweise**
 **Allgemeine Bestimmungen**
-§ 119. (1) Die Befähigung zur selbständigen Führung von Fahrzeugen ist durch Ablegung einer Prüfung nachzuweisen. Auf Grund der bestandenen Prüfung ist ein entsprechender Befähigungsausweis gemäß § 123 auszustellen.
-(2) Der Befähigungsausweis ist bei der Führung eines Fahrzeuges im Original mitzuführen.
-(3) Die Bezeichnung „Kapitän“ dürfen nur Inhaber eines Kapitänspatents (§ 123 Abs. 1 Z 1 und 2) führen.
-(4) Durch Verordnung können für Tätigkeiten an Bord, die im Hinblick auf die Sicherheit des Fahrzeuges und von Personen eine besondere Qualifikation erfordern, insbesondere für die Verwendung von Radar als Navigationsmittel, für die Führung von Fahrgastschiffen, für die Bedienung und Wartung von Schiffsmaschinen sowie für den Transport gefährlicher Güter entsprechende Befähigungsausweise vorgeschrieben werden. Sofern die Erlangung solcher Befähigungsausweise nicht in anderen Vorschriften geregelt ist, sind in dieser Verordnung insbesondere die Voraussetzungen für die Erteilung sowie Art, Form, Inhalt, Berechtigungsumfang und Ausstellung der genannten Befähigungsnachweise sowie im Fall von Befähigungsausweisen für den Transport gefährlicher Güter die dafür erforderliche Schulung unter Bedachtnahme auf von internationalen Organisationen geschaffene Richtlinien zu regeln.
+§ 119. (1) Die Befähigung zur selbstständigen Führung von Fahrzeugen ist durch Ablegung einer Prüfung nachzuweisen. Auf Grund der bestandenen Prüfung ist ein entsprechender Befähigungsausweis auszustellen.
+(2) Durch Verordnung sind Art, Form und Inhalt der Befähigungsausweise unter Bedachtnahme auf die von internationalen Organisationen geschaffenen Richtlinien für die Vereinheitlichung der Anforderungen für Schiffsführerzeugnisse zu regeln. Dabei können für Schiffsführungsaufgaben, die im Hinblick auf die Sicherheit des Fahrzeugs und von Personen eine besondere Qualifikation erfordern, zusätzliche Befähigungsausweise vorgeschrieben werden, insbesondere für die Verwendung von Radar als Navigationsmittel (Radarzeugnis), für die Führung von Fahrgastschiffen und großen Verbänden sowie für die Führung von Fahrzeugen auf Streckenabschnitten, die besondere Kenntnisse erfordern (Streckenzeugnis); weiters ist festzulegen, welche Befähigungsausweise zum Führen der Bezeichnung „Kapitänin“ bzw. „Kapitän“ berechtigen.
+(3) Durch Verordnung können für Tätigkeiten an Bord, die im Hinblick auf die Sicherheit des Fahrzeugs und von Personen eine besondere Qualifikation erfordern, unter Bedachtnahme auf die von internationalen Organisationen geschaffenen Richtlinien für Besatzungsmitglieder entsprechende Befähigungsausweise vorgeschrieben werden; dabei sind insbesondere die Voraussetzungen für die Erteilung sowie Art, Form, Inhalt, Berechtigungsumfang und Ausstellung dieser Befähigungsausweise sowie die dafür erforderliche Schulung unter Bedachtnahme auf von internationalen Organisationen geschaffene Richtlinien zu regeln.
+(4) Befähigungsausweise sind bei der Führung eines Fahrzeugs und bei der Ausübung von Tätigkeiten an Bord gemäß Abs. 3 im Original mitzuführen.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40098858","since":"2008-06-05","amended_by":"BGBl. I Nr. 78/2008"} -->
+<!-- {"label":"§ 120","id":"NOR40155152","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **Befähigungsausweise des Bundesheeres**
-§ 120. Der Bundesminister für Verkehr, Innovation und Technologie hat Inhabern eines Befähigungsausweises zur selbstständigen Führung von Fahrzeugen des Bundesheeres über Antrag ein Schiffsführerpatent – 10 m (§ 123 Abs. 1 Z 5) oder ein Schiffsführerpatent – 10 m – Seen und Flüsse (§ 123 Abs. 1 Z 6) auszustellen, wenn der Befähigungsausweis zur Führung von Fahrzeugen im selben Umfang berechtigt.
+§ 120. Die Bundesministerin bzw. der Bundesminister für Verkehr, Innovation und Technologie hat Inhaberinnen und Inhabern eines Befähigungsausweises zur selbstständigen Führung von Fahrzeugen des Bundesheeres über Antrag einen Befähigungsausweis gemäß diesem Teil auszustellen, wenn der Berechtigungsumfang des Befähigungsausweises des Bundesheeres zumindest dem des Befähigungsausweises gemäß diesem Teil entspricht.
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR40064679","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 121","id":"NOR40155153","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **Anerkennung ausländischer Befähigungsausweise**
-§ 121. (1) Von einem EWR-Staat ausgestellte, zu Recht bestehende Befähigungsausweise entsprechend der Richtlinie des Rates 91/672/EWG vom 16. Dezember 1991 über die gegenseitige Anerkennung der einzelstaatlichen Schifferpatente für den Binnenschiffsgüter- und -personenverkehr (CELEX-Nr. 31991L0672, ABl. Nr. L 373 vom 31. Dezember 1991, S. 29) in der Fassung des EWR-Vertrages sowie von einem EWR-Staat oder einem Vertragsstaat der Revidierten Rheinschifffahrtsakte ausgestellte, zu Recht bestehende Befähigungsausweise entsprechend der Richtlinie 96/50/EG des Rates vom 23. Juli 1996 über die Harmonisierung der Bedingungen für den Erwerb einzelstaatlicher Schifferpatente für den Binnenschiffsgüter- und -personenverkehr in der Gemeinschaft (CELEX-Nr. 31996L0050, ABl. Nr. L 235 vom 17. September 1996, S. 31) sind, sofern der Inhaber das 21. Lebensjahr vollendet hat, hinsichtlich ihres Berechtigungsumfanges einem Kapitänspatent – Seen und Flüsse (§ 123 Abs. 1 Z 2), sofern der Inhaber darüber hinaus eine Fahrpraxis von jeweils acht Fahrten zu Berg und zu Tal auf einem österreichischen Wasserstraßenabschnitt absolviert hat, einem Kapitänspatent – Schifferpatent für die Binnenschifffahrt B (§ 123 Abs. 1 Z 1) für diesen Abschnitt gleichzuhalten. Die Anerkennung eines Befähigungsausweises auf Grund der Absolvierung der erforderlichen Fahrpraxis erfolgt auf Antrag mittels einer Bescheinigung des Bundesministers für Verkehr, Innovation und Technologie.
-(2) Der Bundesminister für Verkehr, Innovation und Technologie hat bei Gewährleistung der Gegenseitigkeit im Einzelfall österreichischen Inhabern eines ausländischen, auf die Berechtigung zur selbständigen Führung von Fahrzeugen lautenden Ausweises einen Befähigungsausweis gemäß § 123 Abs. 1 auszustellen, wenn der Inhaber zum Zeitpunkt des Erwerbes seinen Wohnsitz in dem Staat gehabt hat, der den ausländischen Befähigungsausweis ausgestellt hat, und wenn der ausländische Befähigungsausweis unter Voraussetzungen erlangt wurde, die den Anforderungen der §§ 124 bis 130 entsprechen.
-(3) Die Bestimmungen des Abs. 2 sind auf ausländische Inhaber ausländischer Befähigungsausweise anzuwenden, wenn nachgewiesen wird, dass der Befähigungsausweis für die Führung eines von einem österreichischen Unternehmen betriebenen Fahrzeuges der gewerbsmäßigen Schifffahrt benötigt wird; der Befähigungsausweis ist auf diesen Berechtigungsumfang einzuschränken.
+§ 121. (1) Von einem anderen EU- oder EWR-Staat ausgestellte, zu Recht bestehende Befähigungsausweise entsprechend der Richtlinie 91/672/EWG über die gegenseitige Anerkennung der einzelstaatlichen Schifferpatente für den Binnenschiffsgüter- und -personenverkehr, ABl. Nr. L 373 vom 31.12.1991 S. 29, zuletzt geändert durch Verordnung (EG) Nr. 1137/2008, ABl. Nr. L 311 vom 21.11.2008 S. 1, sowie von einem EU- oder EWR-Staat ausgestellte, zu Recht bestehende Befähigungsausweise entsprechend der Richtlinie 96/50/EG über die Harmonisierung der Bedingungen für den Erwerb einzelstaatlicher Schifferpatente für den Binnenschiffsgüter- und -personenverkehr in der Gemeinschaft, ABl. Nr. L 235 vom 17.09.1996 S. 31, zuletzt geändert durch Verordnung (EG) Nr. 1137/2008, ABl. Nr. L 311 vom 21.11.2008 S. 1, gelten, sofern die Inhaberin bzw. der Inhaber das 21. Lebensjahr vollendet hat, entsprechend dem eingetragenen Berechtigungsumfang als Befähigungsausweis gemäß diesem Teil.
+(2) Die Bundesministerin bzw. der Bundesminister für Verkehr, Innovation und Technologie hat bei Gewährleistung der Gegenseitigkeit im Einzelfall österreichischen Inhaberinnen und Inhabern eines ausländischen, auf die Berechtigung zur selbstständigen Führung von Fahrzeugen lautenden Ausweises auf Antrag einen entsprechenden Befähigungsausweis gemäß diesem Teil auszustellen, wenn die Inhaberin bzw. der Inhaber zum Zeitpunkt des Erwerbs ihren bzw. seinen Hauptwohnsitz gemäß § 1 Abs. 7 Meldegesetz 1991, BGBl. Nr. 9/1992, in dem Staat gehabt hat, der den ausländischen Befähigungsausweis ausgestellt hat, und wenn der ausländische Befähigungsausweis unter Voraussetzungen erlangt wurde, die den Anforderungen gemäß § 123 bis § 125 entsprechen.
+(3) Streckenzeugnisse gemäß den Empfehlungen der Donaukommission über Schiffsführerzeugnisse, die österreichische Streckenabschnitte enthalten, und Befähigungsausweise gemäß Abs. 1, deren eingetragener örtlicher Geltungsbereich österreichische Streckenabschnitte enthält, sind Streckenzeugnissen gemäß den auf Grund dieses Teils erlassenen Verordnungen gleichzuhalten.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40064680","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 122","id":"NOR40155154","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
 
-**Internationales Zertifikat für Führer von Sportfahrzeugen**
-§ 122. (1) Inhabern inländischer Befähigungsausweise ist über Antrag von der Behörde, die diesen Ausweis ausgestellt oder anerkannt hat, ein Internationales Zertifikat für die selbständige Führung von Sportfahrzeugen auszustellen; dieses Zertifikat gilt nicht als Befähigungsausweis für die im § 1 genannten Gewässer.
-(2) Durch Verordnung sind Art, Form und Inhalt des Internationalen Zertifikates gemäß Abs. 1 und 2 festzulegen; dabei sind die von internationalen Organisationen geschaffenen Richtlinien für die Ausstellung internationaler Befähigungsausweise zu berücksichtigen.
+**Internationales Zertifikat für Führerinnen und Führer von Sportfahrzeugen**
+§ 122. (1) Inhaberinnen und Inhabern inländischer Befähigungsausweise ist über Antrag von der Behörde, die diesen Ausweis ausgestellt oder anerkannt hat, ein Internationales Zertifikat für die selbstständige Führung von Sportfahrzeugen auszustellen; dieses Zertifikat gilt nicht als Befähigungsausweis für die im § 1 genannten Gewässer.
+(2) Durch Verordnung sind Art, Form und Inhalt des Internationalen Zertifikates gemäß Abs. 1 festzulegen; dabei sind die von internationalen Organisationen geschaffenen Richtlinien für die Aus-stellung internationaler Befähigungsausweise zu berücksichtigen.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40125628","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
-
-**Arten der Befähigungsausweise**
-§ 123. (1) Folgende Arten von Befähigungsausweisen können ausgestellt werden:
-- 1. Kapitänspatent – Schifferpatent für die Binnenschifffahrt B:
-Berechtigung zur selbständigen Führung von Fahrzeugen jeder Art und Größe auf Wasserstraßen und sonstigen Binnengewässern;
-- 2. Kapitänspatent – Seen und Flüsse: Berechtigung zur selbständigen Führung von Fahrzeugen jeder Art und Größe auf Binnengewässern, ausgenommen Wasserstraßen;
-- 3. Schiffsführerpatent – 20 m: Berechtigung zur selbständigen Führung von Kleinfahrzeugen auf Wasserstraßen und sonstigen Binnengewässern sowie von Fahrgastschiffen, deren Länge, gemessen am Schiffskörper, weniger als 20 m beträgt, auf Binnengewässern, ausgenommen Wasserstraßen;
-- 4. Schiffsführerpatent – 20 m – Seen und Flüsse: Berechtigung zur selbständigen Führung von Kleinfahrzeugen sowie Fahrgastschiffen, deren Länge, gemessen am Schiffskörper, weniger als 20 m beträgt, auf Binnengewässern, ausgenommen Wasserstraßen;
-- 5. Schiffsführerpatent – 10 m: Berechtigung zur selbständigen Führung von Kleinfahrzeugen mit einer Länge bis zu 10 m auf Wasserstraßen und sonstigen Binnengewässern;
-- 6. Schiffsführerpatent – 10 m – Seen und Flüsse: Berechtigung zur selbständigen Führung von Kleinfahrzeugen mit einer Länge bis zu 10 m auf Binnengewässern, ausgenommen Wasserstraßen;
-- 7. Schiffsführerpatent – Raft: Berechtigung zur selbständigen Führung von Rafts auf Binnengewässern, ausgenommen Wasserstraßen.
-(2) Für die Führung von Verbänden ist ein Befähigungsausweis erforderlich, dessen Berechtigungsumfang hinsichtlich der Fahrzeuglänge der Länge des Verbandes entspricht. Abweichend davon ist bei Verbänden, bei denen zur Wahrnehmung der Aufgaben gemäß § 38 Abs. 1 ein Dienstfahrzeug der Schifffahrtsaufsicht als verbandsführendes Fahrzeug eingesetzt wird, die Fahrzeuglänge ausschlaggebend.
-(3) Für die Führung von Ruderfahrzeugen, die der gewerbsmäßigen Schifffahrt dienen, ausgenommen Rafts, und von Flößen, die der gewerbsmäßigen Schifffahrt oder Schulungszwecken dienen, ist entsprechend dem Gewässer ein Befähigungsausweis gemäß Abs. 1 Z 3 oder 4 erforderlich.
-(4) Für die Führung von Waterbikes ist entsprechend dem Gewässer ein Befähigungsausweis gemäß Abs. 1 Z 5 oder 6 erforderlich.
-(5) Form und Inhalt der Befähigungsausweise sind durch Verordnung festzulegen.
-(6) Über Antrag ist nach bestandener Prüfung ein vorläufiger Befähigungsausweis einschließlich der jeweils zutreffenden Befristungen, Beschränkungen und Auflagen auszuhändigen. Der vorläufige Befähigungsausweis gilt in Verbindung mit einem gültigen, amtlichen Lichtbildausweis innerhalb Österreichs ab Aushändigung bis zur Zustellung des Befähigungsausweises, längstens für die Dauer von acht Wochen.
-
-## § 124
-<!-- {"label":"§ 124","id":"NOR40098860","since":"2008-06-05","amended_by":"BGBl. I Nr. 78/2008"} -->
+<!-- {"label":"§ 123","id":"NOR40155155","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **Auflagen, Bedingungen und Einschränkungen**
-§ 124. (1) Der Berechtigungsumfang von Befähigungsausweisen kann über Antrag des Bewerbers eingeschränkt werden, und zwar
-- 1. von Kapitänspatenten
-  - a) auf bestimmte Fahrzeugarten,
-  - b) auf eine bestimmte Antriebsleistung,
-  - c) auf eine bestimmte Tragfähigkeit,
-  - d) auf eine Fahrzeuglänge von weniger als 20 m bei Kapitänspatenten – Schifferpatent für die Binnenschifffahrt B bzw. auf eine Fahrzeuglänge von weniger als 30 m bei Kapitänspatenten – Seen und Flüsse,
-  - e) auf einzelne Gewässer oder Gewässerteile;
-- 2. von Schiffsführerpatenten, ausgenommen das Schiffsführerpatent – Raft,
-  - a) auf bestimmte Fahrzeugarten,
-  - b) auf eine bestimmte Antriebsleistung,
-  - c) auf einzelne Gewässer oder Gewässerteile,
-  - d) bei gemäß § 128 Abs. 4 Z 4 erbrachter Fahrpraxis auf hinsichtlich Länge, Antriebsart und -leistung sowie Steuerungsart baugleiche Fahrzeuge;
-- 3. von Schiffsführerpatenten – Raft auf einzelne Gewässer oder Gewässerteile.
-(2) Bewerbern, deren körperliche Eignung eingeschränkt ist, kann der Befähigungsausweis nur unter Auflagen, Bedingungen oder Befristungen und nur dann erteilt werden, wenn dadurch die mit dem Mangel der Eignung verbundenen Gefahren ausgeglichen werden können; Auflagen und Bedingungen sind im Befähigungsausweis zu vermerken. Tritt nach dem Erwerb des Befähigungsausweises eine Beeinträchtigung der körperlichen Eignung ein, können nachträglich Auflagen oder Bedingungen verfügt werden, soweit dadurch die mit dem Mangel der Eignung verbundenen Gefahren ausgeglichen werden können.
-(3) Die Gültigkeit von Kapitänspatenten ist mit dem Tag zu befristen, der drei Monate nach dem Tag liegt, an dem der Ausweisinhaber das 65. Lebensjahr vollendet, sofern nicht gemäß Abs. 2 eine zeitlich vor diesem Datum gelegene Befristung ausgesprochen wird.
-(4) Inhaber von Kapitänspatenten haben spätestens drei Monate nach Vollendung ihres 65. Lebensjahres und danach in Zeitabständen von einem Jahr ihre geistige und körperliche Eignung durch ein ärztliches Gutachten (§ 126 Abs. 1) nachzuweisen. Bei erfolgtem Nachweis ist von Amts wegen ein neues Patent, befristet auf höchstens ein Jahr, auszustellen.
-(5) Besteht Anlass zur Annahme, dass der Inhaber eines Befähigungsausweises zur Führung von Fahrzeugen geistig oder körperlich nicht mehr voll geeignet ist, so kann die Vorlage eines ärztlichen Gutachtens (§ 126 Abs. 1) verlangt werden.
+§ 123. (1) Über Antrag der Bewerberin bzw. des Bewerbers um einen Befähigungsausweis kann dessen Berechtigungsumfang
+- 1. auf bestimmte Fahrzeugarten,
+- 2. auf eine bestimmte Antriebsleistung,
+- 3. auf eine bestimmte Tragfähigkeit,
+- 4. auf eine bestimmte Fahrzeuglänge,
+- 5. auf einzelne Gewässer oder Gewässerteile
+eingeschränkt werden. Durch Verordnung sind die näheren Bestimmungen zur Einschränkung des Berechtigungsumfangs auf Grundlage des jeweiligen Befähigungsausweises zu regeln.
+(2) Bewerberinnen und Bewerbern, deren körperliche Eignung eingeschränkt ist, kann der Befähigungsausweis unter Auflagen, Bedingungen oder Befristungen erteilt werden, wenn dadurch die mit dem Mangel der Eignung ansonsten verbundenen Gefahren vermieden werden können; Auflagen und Bedingungen sind im Befähigungsausweis zu vermerken. Tritt nach dem Erwerb des Befähigungsausweises eine Beeinträchtigung der körperlichen Eignung ein, können nachträglich Auflagen oder Bedingungen verfügt werden, soweit dadurch die mit dem Mangel der Eignung ansonsten verbundenen Gefahren vermieden werden können.
+(3) Durch Verordnung sind Bestimmungen über die Befristung der Gültigkeit von Befähigungsausweisen auf ein bestimmtes Lebensalter der Inhaberin bzw. des Inhabers und den Nachweis einer weiterhin bestehenden geistigen und körperlichen Eignung unter Bedachtnahme auf von internationalen Organisationen geschaffenen Richtlinien für die Vereinheitlichung der Anforderungen für Schiffsführerzeugnisse zu erlassen.
+(4) Besteht Anlass zur Annahme, dass die Inhaberin bzw. der Inhaber eines Befähigungsausweises zur Führung von Fahrzeugen geistig oder körperlich nicht mehr voll geeignet ist, kann die Vorlage eines ärztlichen Gutachtens verlangt werden.
 
-## § 125
-<!-- {"label":"§ 125","id":"NOR40064683","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+## § 124
+<!-- {"label":"§ 124","id":"NOR40155156","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **3. Hauptstück**
 **Verfahren**
 **Zulassung zur Prüfung**
-§ 125. (1) Der Antrag auf Zulassung zur Prüfung ist mit einem Formblatt zu stellen, dessen Art, Form und Inhalt unter Berücksichtigung der Zulassungsvoraussetzungen (Abs. 2) durch Verordnung festzulegen sind.
-(2) Zur Kapitäns- oder Schiffsführerprüfung ist nur zuzulassen, wer
-- 1. für ein Kapitänspatent das 21. Lebensjahr, für ein Schiffsführerpatent das 18. Lebensjahr vollendet hat;
-- 2. die geistige und körperliche Eignung zur Führung eines Fahrzeuges besitzt;
-- 3. die persönliche Verlässlichkeit besitzt;
-- 4. für ein Kapitänspatent, das Schiffsführerpatent – 20 m, das Schiffsführerpatent – 20 m – Seen und Flüsse oder das Schiffsführerpatent – Raft die erforderliche Fahrpraxis (§ 128 Abs. 1) für die Führung eines Fahrzeuges nachgewiesen hat;
-- 5. für ein Kapitänspatent, das Schiffsführerpatent – 20 m oder das Schiffsführerpatent – 20 m – Seen und Flüsse die Ausbildung für die Leistung Erster Hilfe bzw. für das Schiffsführerpatent – 10 m, das Schiffsführerpatent – 10 m – Seen und Flüsse oder das Schiffsführerpatent – Raft die Unterweisung in lebensrettenden Sofortmaßnahmen gemäß § 3 Abs. 1 Z 5 des Führerscheingesetzes – FSG, BGBl. I Nr. 120/1997 in der jeweils geltenden Fassung, nachgewiesen hat.
+§ 124. (1) Der Antrag auf Zulassung zur Prüfung gemäß § 119 Abs. 1 und 2 ist mit einem Formblatt zu stellen, dessen Art, Form und Inhalt unter Berücksichtigung der Zulassungsvoraussetzungen (Abs. 2) durch Verordnung festzulegen sind.
+(2) Voraussetzungen für die Zulassung zur Prüfung sind
+- 1. ein den Anforderungen an die Schiffsführung entsprechendes Mindestalter;
+- 2. die geistige und körperliche Eignung zur Führung eines Fahrzeugs;
+- 3. die persönliche Verlässlichkeit;
+- 4. die erforderliche Fahrpraxis für die Führung eines Fahrzeugs;
+- 5. die Ausbildung für die Leistung Erster Hilfe bzw. die Unterweisung in lebensrettenden Sofortmaßnahmen gemäß § 3 Abs. 1 Z 5 des Führerscheingesetzes – FSG, BGBl. I Nr. 120/1997.
+Durch Verordnung sind nähere Bestimmungen über diese Voraussetzungen unter Berücksichtigung des angestrebeten Berechtigungsumfanges zu erlassen.
 
-## § 126
-<!-- {"label":"§ 126","id":"NOR40125629","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
-
-**Geistige und körperliche Eignung**
-§ 126. (1) Die geistige und körperliche Eignung (§ 125 Abs. 2 Z 2) hat bei Bewerbern um ein Kapitänspatent, das Schiffsführerpatent – 20 m oder das Schiffsführerpatent – 20 m – Seen und Flüsse der Eignung zum Lenken eines Kraftfahrzeuges der Gruppe C gemäß § 2 des Führerscheingesetzes (FSG), BGBl. I Nr. 120/1997 in der jeweils geltenden Fassung, mit der Maßgabe zu entsprechen, dass darüber hinaus das Farbunterscheidungsvermögen des Bewerbers durch einen anerkannten medizinischen Test (Farnsworth Panel D15 oder aus medizinischer Sicht gleichwertig) nachgewiesen sein muss. Die geistige und körperliche Eignung ist durch ein ärztliches Gutachten nachzuweisen, das zum Zeitpunkt der Antragstellung nicht älter als drei Monate sein darf.
-(2) Bei Bewerbern um ein Schiffsführerpatent – 10 m hat die geistige und körperliche Eignung der Eignung zum Lenken eines Kraftfahrzeuges der Gruppe B gemäß § 2 FSG mit der Maßgabe zu entsprechen, dass darüber hinaus ein ausreichendes Farbunterscheidungsvermögen nachgewiesen sein muss. Der Nachweis gilt als erbracht, wenn sie ein zu Recht bestehendes, von einem EWR-Staat ausgestelltes Befähigungszeugnis für die selbständige Führung von Luft- oder Triebfahrzeugen besitzen. Der Nachweis gilt mit Ausnahme des Farbunterscheidungsvermögens als erbracht, wenn sie ein zu Recht bestehendes, von einem EWR-Staat ausgestelltes Befähigungszeugnis für die selbständige Führung von Kraftfahrzeugen besitzen. In diesem Fall ist das ausreichende Farbunterscheidungsvermögen durch ein ärztliches Gutachten auf Basis eines anerkannten medizinischen Tests nachzuweisen.
-
-## § 127
-<!-- {"label":"§ 127","id":"NOR40064685","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
-
-**Verlässlichkeit**
-§ 127. (1) Als nicht verlässlich (§ 125 Abs. 2 Z 3) ist ein Bewerber insbesondere dann anzusehen, wenn er wegen einer oder mehrerer strafbarer Handlungen zu einer mehr als einjährigen Freiheitsstrafe verurteilt wurde, solange die Verurteilung nicht getilgt ist oder der Beschränkung der Auskunft aus dem Strafregister unterliegt.
-(2) Der Nachweis der Verlässlichkeit ist insbesondere durch Vorlage einer Strafregisterbescheinigung zu führen, die bei Antragstellung nicht älter als drei Monate sein darf.
-(3) Bei Bewerbern um das Schiffsführerpatent – 10 m, das Schiffsführerpatent – 10 m – Seen und Flüsse oder das Schiffsführerpatent – Raft gilt der Nachweis der Verlässlichkeit als erbracht, wenn sie ein zu Recht bestehendes, von einem EWR-Staat ausgestelltes Befähigungszeugnis zur selbständigen Führung von Triebwagen, Kraft- oder Luftfahrzeugen besitzen.
-
-## § 128
-<!-- {"label":"§ 128","id":"NOR40098861","since":"2008-06-05","amended_by":"BGBl. I Nr. 78/2008"} -->
-
-**Fahrpraxis**
-§ 128. (1) Die für eine Zulassung zur Prüfung erforderliche Fahrpraxis beträgt
-- 1. 24 Monate für das Kapitänspatent – Schifferpatent für die Binnenschifffahrt B sowie – vorbehaltlich einer Einschränkung gemäß § 124 Abs. 1 Z 1 lit. e auf bestimmte Gewässerteile – jeweils acht Fahrten zu Berg und zu Tal auf den Streckenabschnitten von Wallsee bis Persenbeug, von Melk bis Altenwörth und von Wien-Freudenau bis zur österreichisch-slowakischen Staatsgrenze;
-- 2. zwölf Monate für das Kapitänspatent – Seen und Flüsse;
-- 3. zwei Monate für das Schiffsführerpatent – 20 m;
-- 4. ein Monat für das Schiffsführerpatent – 20 m – Seen und Flüsse;
-- 5. ein Monat für das Schiffsführerpatent – Raft.
-(2) Beantragt der Bewerber für ein Kapitänspatent eine Einschränkung gemäß § 124 Abs. 1 Z 1 lit. a auf Fahrgastschiffe und gemäß § 124 Abs. 1 Z 1 lit. d auf die entsprechende Fahrzeuglänge, so reduziert sich die gemäß Abs. 1 Z 1 bzw. 2 nachzuweisende Fahrpraxis auf die Hälfte; das Erfordernis von Streckenfahrten gemäß Abs. 1 Z 1 bleibt unberührt.
-(3) Die Fahrpraxis für das Kapitänspatent – Schifferpatent für die Binnenschifffahrt B und für das Schiffsführerpatent – 20 m ist auf Wasserstraßen zu erbringen, von denen zumindest ein Abschnitt auf dem Hoheitsgebiet eines Mitgliedstaates der Europäischen Gemeinschaften liegt; das Erfordernis von Streckenfahrten gemäß Abs. 1 Z 1 bleibt unberührt. Die Fahrpraxis für das Schiffsführerpatent – Raft ist auf Flüssen mit hoher Strömungsgeschwindigkeit (Wildwasser) zu erbringen.
-(4) Die Fahrpraxis ist auf einem Fahrzeug zu erbringen, das in seiner Art dem Berechtigungsumfang des beantragten Befähigungsausweises entspricht und folgende Mindestlänge aufweist:
-- 1. 20 m für Kapitänspatente;
-- 2. 15 m für ein gemäß Abs. 2 eingeschränktes Kapitänspatent – Seen und Flüsse;
-- 3. mehr als 10 m für das Schiffsführerpatent – 20 m und das Schiffsführerpatent – 20 m – Seen und Flüsse sowie für ein gemäß Abs. 2 eingeschränktes Kapitänspatent – Schifferpatent für die Binnenschifffahrt B.
-- 4. Abweichend von Z 3 gilt keine Mindestlänge, wenn die Fahrpraxis auf einem Fahrgastschiff mit weniger als 10 m erbracht wird und das Schiffsführerpatent – 20 m – Seen und Flüsse gemäß § 124 Abs. 1 Z 2 lit. d entsprechend eingeschränkt wird.
-(5) Die Fahrpraxis ist als Besatzungsmitglied zu erbringen, das regelmäßig unter Aufsicht und Anleitung des Schiffsführers als Rudergänger oder Steuermann am Führen eines Fahrzeuges teilgenommen hat (Mitglied einer Decksmannschaft).
-(6) Der Nachweis über die Fahrpraxis ist durch Vorlage eines Schifferdienstbuches zu führen; durch Verordnung sind unter Bedachtnahme auf die von internationalen Organisationen geschaffenen Richtlinien über die Mindesterfordernisse für die Ausstellung von Befähigungsausweisen nähere Bestimmungen, insbesondere über Art, Form, Inhalt und Ausstellung des Schifferdienstbuches, zu erlassen.
-(7) Die Behörde kann einem Bewerber um ein Schiffsführerpatent – 10 m – Seen und Flüsse vom Erfordernis des Lebensalters (§ 125 Abs. 2 Z 1) Nachsicht erteilen, wenn der Bewerber eine ausreichende Fahrpraxis nachweist.
-
-## § 129
-<!-- {"label":"§ 129","id":"NOR40064687","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
-
-**Ausbildung in Erster Hilfe, Unterweisung in lebensrettenden Sofortmaßnahmen**
-§ 129. (1) Der Nachweis über die Ausbildung für die Leistung Erster Hilfe ist durch eine inländische, zu Recht bestehende Lenkberechtigung für Kraftfahrzeuge der Klasse D gemäß § 2 FSG, eine gemäß § 1 Abs. 4 FSG gleichgestellte Lenkberechtigung oder durch eine entsprechende Bescheinigung einer der gemäß § 3 Abs. 3 FSG benannten Institutionen, bei der die Ausbildung vorgenommen wurde, zu führen.
-(2) Der Nachweis über die Unterweisung in lebensrettenden Sofortmaßnahmen ist durch eine inländische, nach dem 1. Jänner 1973 ausgestellte und zu Recht bestehende Lenkberechtigung für Kraftfahrzeuge gemäß § 2 FSG, eine gemäß § 1 Abs. 4 FSG gleichgestellte Lenkberechtigung oder durch eine entsprechende Bescheinigung einer Institution gemäß Abs. 1 zu führen.
-
-## § 130
-<!-- {"label":"§ 130","id":"NOR40064688","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+## § 125
+<!-- {"label":"§ 125","id":"NOR40155157","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **Prüfung**
-§ 130. (1) Nach der Überprüfung des Antrages auf Zulassung zur Prüfung sind dem Bewerber Ort und Zeit der Prüfung in geeigneter Form mitzuteilen.
-(2) Die Prüfung besteht aus einem theoretischen und einem praktischen Teil; sie wird von einer Prüfungskommission abgenommen.
-(3) Die theoretische Prüfung erstreckt sich auf folgende Fachgebietsgruppen:
-- 1. Allgemeine Fachgebiete:
-  - a) Vorschriften; Gewässerkunde,
-  - b) Navigation; Manövrieren und Führen des Fahrzeuges,
-  - c) Bau und Stabilität des Fahrzeuges,
-  - d) Schiffsmaschinen,
-  - e) Laden und Löschen,
-  - f) Verhalten unter besonderen Umständen;
-- 2. Zusätzliche Gegenstände für die Führung von Fahrzeugen unter Radar;
-- 3. Zusätzliche Gegenstände für die Führung von Fahrgastschiffen.
-(4) Die in Abs. 3 genannten Fachgebiete sind durch Verordnung entsprechend den an die Inhalte der einzelnen Fachgebiete zu stellenden Anforderungen in Prüfungsgegenstände aufzugliedern. Mit dieser Verordnung hat unter Berücksichtigung der für die Führung der jeweiligen Fahrzeugkategorie erforderlichen Kenntnisse und Fertigkeiten auch die Festlegung der Prüfungsgegenstände für die einzelnen Befähigungsausweise zu erfolgen.
-(5) Anträge auf Einschränkungen des Berechtigungsumfanges gemäß § 124 Abs. 1 sind spätestens bis zum Beginn der theoretischen Prüfung zulässig.
-(6) Die theoretische Prüfung gilt als „bestanden“, wenn sie von jedem Prüfungskommissär mit „bestanden“ beurteilt wird; die praktische Prüfung darf erst nach erfolgreicher Ablegung der theoretischen abgenommen werden.
-(7) Die praktische Prüfung erstreckt sich auf die Bedienung und Führung von Fahrzeugen sowie die Anwendung der theoretischen Kenntnisse in der Praxis; sie ist für Befähigungsausweise, die zur Schiffsführung auf Wasserstraßen berechtigen, auf Wasserstraßen und in jedem Fall an Bord eines Fahrzeuges abzuhalten, das in seiner Art, Größe und Antriebsleistung dem Berechtigungsumfang des beantragten Befähigungsausweises in einer Weise entspricht, welche die Beurteilung der praktischen Kenntnisse ermöglicht.
-(8) Der Bewerber hat für die Beistellung des gemäß Abs. 7 erforderlichen Fahrzeuges, eines Schiffsführers und einer geeigneten Schifffahrtsanlage zu sorgen und die damit verbundenen Kosten zu tragen.
-(9) Eine nicht bestandene theoretische Prüfung darf frühestens nach zwei Wochen wiederholt werden, eine nicht bestandene praktische Prüfung frühestens nach zwei Wochen, längstens jedoch innerhalb eines Jahres nach erfolgreicher Ablegung der theoretischen Prüfung bei deren sonstiger Ungültigkeit.
-(10) Die Prüfungskommission hat das Ergebnis der theoretischen und praktischen Prüfung in einem Prüfungsprotokoll festzuhalten und der Behörde mitzuteilen.
+§ 125. (1) Nach der Überprüfung des Antrags auf Zulassung zur Prüfung sind der Bewerberin bzw. dem Bewerber Ort und Zeit der Prüfung mitzuteilen.
+(2) Die Prüfung besteht aus theoretischen Teilen und einem praktischen Teil; sie wird in nicht öffentlichen Einzelprüfungen abgenommen. Die Prüfung gilt als bestanden, wenn alle theoretischen Teile als bestanden beurteilt werden und der praktische Teil von der zuständigen Prüferin bzw. dem zuständigen Prüfer als bestanden beurteilt wird.
+(3) Die Inhalte der theoretischen und der praktischen Prüfung sowie die Prüfungsmodalitäten sind unter Berücksichtigung der durch internationale Organisationen geschaffenen Richtlinien durch Verordnung festzulegen.
 
-## § 131
-<!-- {"label":"§ 131","id":"NOR40064689","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+## § 126
+<!-- {"label":"§ 126","id":"NOR40155158","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **Ergänzungsprüfung und Nachprüfung**
-§ 131. (1) Ist der Bewerber bereits Inhaber eines gemäß § 124 Abs. 1 eingeschränkten Befähigungsausweises, so kann eine der Erweiterung des Berechtigungsumfanges dieses Ausweises dienende Prüfung auf die entsprechenden Fachgebiete der theoretischen Prüfung oder auf die praktische Prüfung eingeschränkt werden.
-(2) Begeht der Inhaber eines Befähigungsnachweises eine grobe Verletzung schifffahrtsrechtlicher Vorschriften, die auf mangelnde fachliche Befähigung schließen lässt, kann die Behörde eine Nachprüfung verfügen. Die Nachprüfung erstreckt sich auf jene Fachgebiete bzw. Prüfungsteile, die von der Behörde unter Bedachtnahme auf die aufgetretenen Mängel festgesetzt werden.
+§ 126. (1) Ist die Bewerberin bzw. der Bewerber bereits Inhaberin bzw. Inhaber eines eingeschränkten Befähigungsausweises, kann eine der Erweiterung des Berechtigungsumfangs dieses Ausweises dienende Prüfung auf die entsprechenden Fachgebiete der theoretischen Prüfung oder auf die praktische Prüfung eingeschränkt werden.
+(2) Begeht die Inhaberin bzw. der Inhaber eines Befähigungsnachweises eine grobe Verletzung schifffahrtsrechtlicher Vorschriften, die auf mangelnde fachliche Befähigung schließen lässt, kann die Behörde eine Nachprüfung verfügen. Die Nachprüfung erstreckt sich auf jene Fachgebiete bzw. Prüfungsteile, die von der Behörde unter Bedachtnahme auf die aufgetretenen Mängel festgesetzt werden.
 
-## § 132
-<!-- {"label":"§ 132","id":"NOR40098862","since":"2008-06-05","amended_by":"BGBl. I Nr. 78/2008"} -->
+## § 127
+<!-- {"label":"§ 127","id":"NOR40155159","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
 
-**Prüfungskommission**
-§ 132. (1) Die Prüfungskommission für die Kapitänspatente, das Schiffsführerpatent – 20 m und das Schiffsführerpatent – Raft besteht aus einem rechtskundigen Prüfer, einem technischen Prüfer und einem nautischen Prüfer, welcher auch die praktische Prüfung abnimmt. Steht für die Prüfungskommission für das Schiffsführerpatent – Raft ein nautischer Prüfer nicht zur Verfügung, kann der technische Prüfer bei Abs. 6 entsprechender Eignung zusätzlich als nautischer Prüfer, welcher auch die praktische Prüfung abnimmt, bestellt werden.
-(2) Die Prüfungskommission für das Schiffsführerpatent – 20 m – Seen und Flüsse, das Schiffsführerpatent – 10 m und das Schiffsführerpatent – 10 m – Seen und Flüsse besteht aus einem rechtskundigen Prüfer und einem technischen Prüfer, von denen einer auch die praktische Prüfung abnimmt.
-(3) Die Zuordnung der Prüfungsgegenstände zu den einzelnen Fachprüfern ist entsprechend deren Qualifikation durch Verordnung festzulegen.
-(4) Der Bundesminister für Verkehr, Innovation und Technologie und die Landeshauptmänner haben aus den in ihrem Wirkungsbereich mit Angelegenheiten des Schifffahrtswesens befassten aktiven Bediensteten des rechtskundigen Dienstes und des höheren technischen Dienstes Prüfungskommissäre als rechtskundige und technische Prüfer zu bestellen; reicht die Anzahl der technischen Prüfer des höheren technischen Dienstes nicht aus, so dürfen als technische Prüfer bei Vorliegen der sonstigen Voraussetzungen auch Bedienstete des gehobenen technischen Dienstes bestellt werden.
-(5) Als technische Prüfer gemäß Abs. 1 sind Bedienstete zu bestellen, die zumindest das Schiffsführerpatent – 20 m besitzen.
-(6) Als nautische Prüfer gemäß Abs. 1 sind Inhaber des Kapitänspatents – Schifferpatent für die Binnenschifffahrt B sowie mit einer entsprechenden Erfahrung auf Fahrzeugen gemäß dem angestrebten Berechtigungsumfang zu bestellen. Als nautische Prüfer für das Schiffsführerpatent – Raft sind Inhaber des Schiffsführerpatents – Raft sowie mit einer entsprechenden Erfahrung auf Fahrzeugen gemäß dem angestrebten Berechtigungsumfang zu bestellen.
-(7) Als technische Prüfer und als Prüfer für die praktische Prüfung gemäß Abs. 2 sind für das Schiffsführerpatent – 20 m – Seen und Flüsse, das Schiffsführerpatent – 10 m und das Schiffsführerpatent – 10 m – Seen und Flüsse Bedienstete zu bestellen, die zumindest einen Befähigungsausweis besitzen, welcher der abzuhaltenden Prüfung entspricht.
-(8) Als technische Prüfer für das Schiffsführerpatent – Raft sind Bedienstete zu bestellen, die das Schiffsführerpatent – 10 m – Seen und Flüsse oder das Schiffsführerpatent – Raft besitzen.
-(9) Die Bestellung zum Prüfer darf höchstens für die Dauer von fünf Jahren erfolgen.
-(10) Der Bundesminister für Verkehr, Innovation und Technologie und die Landeshauptmänner haben Verzeichnisse über die von ihnen bestellten Prüfungskommissäre zu führen.
+**Prüfungsorgan**
+§ 127. (1) Das Prüfungsorgan für Befähigungsausweise, deren Berechtigungsumfang
+- a) die Führung von Fahrzeugen mit einer Länge von mehr als 10 m oder zur Beförderung von mehr als 12 Fahrgästen auf Wasserstraßen
+- b) die Führung von Fahrzeugen mit einer Länge von mehr als 20 m oder zur Beförderung von mehr als 12 Fahrgästen auf anderen Gewässern als Wasserstraßen
+einschließt, besteht aus einer rechtskundigen Prüferin bzw. einem rechtskundigen Prüfer, einer technischen Prüferin bzw. einem technischen Prüfer und einer nautischen Prüferin bzw. einem nautischen Prüfer, welche bzw. welcher auch die praktische Prüfung abnimmt.
+(2) Das Prüfungsorgan für andere Befähigungsausweise gemäß § 119 Abs. 1 und 2 besteht aus einer rechtskundigen Prüferin bzw. einem rechtskundigen Prüfer und einer technischen Prüferin bzw. einem technischen Prüfer, von denen eine bzw. einer auch die praktische Prüfung abnimmt.
+(3) Die Zuordnung der Prüfungsgegenstände zu den einzelnen Fachprüferinnen und -prüfern ist entsprechend deren Qualifikation durch Verordnung festzulegen.
+(4) Die Bundesministerin bzw. der Bundesminister für Verkehr, Innovation und Technologie und die Landeshauptfrauen bzw. Landeshauptmänner haben aus den in ihrem Wirkungsbereich mit Angelegenheiten des Schifffahrtswesens befassten aktiven Bediensteten des rechtskundigen Dienstes und des höheren technischen Dienstes rechtskundige und technische Prüferinnen bzw. Prüfer zu bestellen; reicht die Anzahl der technischen Prüferinnen und Prüfer des höheren technischen Dienstes nicht aus, dürfen als technische Prüferinnen und Prüfer bei Vorliegen der sonstigen Voraussetzungen auch Bedienstete des gehobenen technischen Dienstes bestellt werden.
+(5) Als technische Prüferinnen und Prüfer gemäß Abs. 1 sind Bedienstete zu bestellen, die zumindest einen Befähigungsauweis besitzen, der zur selbständigen Führung von Fahrzeugen mit einer Länge von mehr als 10 m berechtigt.
+(6) Als nautische Prüferinnen und Prüfer gemäß Abs. 1 sind Inhaberinnen und Inhaber eines dem angestrebten Berechtigungsumfang entsprechenden Befähigungsausweises mit einer entsprechenden Erfahrung auf Fahrzeugen gemäß dem angestrebten Berechtigungsumfang zu bestellen.
+(7) Als technische Prüferinnen und Prüfer sowie als Prüferinnen und Prüfer für die praktische Prüfung gemäß Abs. 2 sind Bedienstete zu bestellen, die zumindest einen dem angestrebten Berechtigungsumfang entsprechenden Befähigungsausweis besitzen.
+(8) Die Bestellung zur Prüferin bzw. zum Prüfer darf höchstens für die Dauer von fünf Jahren erfolgen. Eine Wiederbestellung ist zulässig.
+(9) Die Bundesministerin bzw. der Bundesminister für Verkehr, Innovation und Technologie und die Landeshauptfrauen bzw. Landeshauptmänner haben Verzeichnisse über die von ihnen bestellten Prüferinnen und Prüfer zu führen.
 
-## § 133
-<!-- {"label":"§ 133","id":"NOR40064691","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+## § 128
+<!-- {"label":"§ 128","id":"NOR40155160","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **Prüfungstaxen**
-§ 133. (1) Der Bewerber hat entsprechend dem angestrebten Befähigungsausweis eine Prüfungstaxe an die Gebietskörperschaft zu entrichten, die den Amtsaufwand der für die Prüfung zuständigen Behörde zu tragen hat; davon gebühren 75 vH den Prüfungskommissären zu gleichen Teilen als Prüferentschädigung.
+§ 128. (1) Bewerberinnen und Bewerber haben entsprechend dem angestrebten Befähigungsausweis eine Prüfungstaxe an die Gebietskörperschaft zu entrichten, die den Amtsaufwand der für die Prüfung zuständigen Behörde zu tragen hat; davon gebühren 75 vH den Prüferinnen bzw. Prüfern zu gleichen Teilen als Prüfungsentschädigung.
 (2) Die Höhe der jeweiligen Prüfungstaxe ist entsprechend dem Berechtigungsumfang des angestrebten Befähigungsausweises und dem damit verbundenen Prüfungsaufwand durch Verordnung festzusetzen.
 
-## § 134
-<!-- {"label":"§ 134","id":"NOR40151215","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
+## § 129
+<!-- {"label":"§ 129","id":"NOR40155161","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **Entziehung des Befähigungsausweises**
-§ 134. (1) Der Befähigungsausweis ist zu entziehen, wenn der Inhaber
-- 1. eines der im § 125 Abs. 2 angeführten Erfordernisse nicht mehr erfüllt;
-- 2. den Nachweis gemäß § 124 Abs. 4 nicht erbringt;
-- 3. den Nachweis gemäß § 124 Abs. 5 nicht erbringt;
-- 4. wiederholt grobe Verletzungen der schifffahrtsrechtlichen Vorschriften begangen hat;
-- 5. sich einer gemäß § 131 Abs. 2 von der Behörde verfügten Nachprüfung nicht unterzieht oder die Nachprüfung nicht bestanden hat.
-(2) Der Inhaber eines Befähigungsausweises ist im Falle der Entziehung des Befähigungsausweises verpflichtet, diesen der Behörde unverzüglich nach Zustellung des ergangenen Entziehungsbescheides zurückzustellen; das Ergreifen von Rechtsmitteln hat keine aufschiebende Wirkung.
-(3) Inhabern ausländischer Befähigungsausweise ist unter den Voraussetzungen des Abs. 1 Z 4 das Recht zur Führung von Fahrzeugen auf österreichischen Gewässern abzuerkennen; die Aberkennung ist im Befähigungsausweis einzutragen, sofern dies ohne Zerstörung oder Beschädigung des Ausweises möglich ist.
-(4) Hat der Inhaber des Befähigungsausweises
+§ 129. (1) Der Befähigungsausweis ist zu entziehen, wenn die Inhaberin bzw. der Inhaber
+- 1. eines der im § 124 Abs. 2 Z 2 und 3 angeführten Erfordernisse nicht mehr erfüllt;
+- 2. wiederholt grobe Verletzungen der schifffahrtsrechtlichen Vorschriften begangen hat;
+- 3. sich einer gemäß § 126 Abs. 2 von der Behörde verfügten Nachprüfung nicht unterzieht oder die Nachprüfung nicht bestanden hat.
+(2) Die Inhaberin bzw. der Inhaber eines Befähigungsausweises ist im Falle der Entziehung des Befähigungsausweises verpflichtet, diesen der Behörde unverzüglich nach Zustellung des Entziehungsbescheids zurückzustellen; das Ergreifen von Rechtsmitteln hat keine aufschiebende Wirkung.
+(3) Inhaberinnen und Inhabern ausländischer Befähigungsausweise ist unter den Voraussetzungen des Abs. 1 Z 2 das Recht zur Führung von Fahrzeugen auf österreichischen Gewässern abzuerkennen; die Aberkennung ist im Befähigungsausweis einzutragen, sofern dies ohne Zerstörung oder Beschädigung des Ausweises möglich ist.
+(4) Hat die Inhaberin bzw. der Inhaber des Befähigungsausweises
 - 1. ein Fahrzeug, einen Schwimmkörper oder einen Verband der gewerbsmäßigen Schifffahrt in einem durch Alkohol beeinträchtigten Zustand mit einem Alkoholgehalt des Blutes von 0,5 g/l (0,5 Promille) oder darüber oder einem Alkoholgehalt der Atemluft von 0,25 mg/l geführt oder
 - 2. ein Fahrzeug, einen Schwimmkörper oder einen Verband der nicht gewerbsmäßigen Schifffahrt in einem durch Alkohol beeinträchtigten Zustand mit einem Alkoholgehalt des Blutes von 0,8 g/l (0,8 Promille) oder darüber oder einem Alkoholgehalt der Atemluft von 0,4 mg/l geführt,
-ist das Erfordernis gemäß § 125 Abs. 2 Z 3 für die Dauer von sechs Monaten, im ersten Wiederholungsfall für die Dauer von einem Jahr, im zweiten Wiederholungsfall unbefristet nicht mehr erfüllt.
-(5) Für Inhaber ausländischer Befähigungsausweise sind unter den Voraussetzungen und für die Dauer gemäß Abs. 4 die Bestimmungen des Abs. 3 sinngemäß anzuwenden.
-(6) Wurde dem Inhaber des Befähigungsausweises ein ihm nach Eisenbahn-, Luftfahrt- oder Kraftfahrrecht ausgestellter Befähigungsausweis wegen Führens eines Fahrzeugs im Sinne dieser Bestimmungen in einem durch Alkohol beeinträchtigten Zustand rechtskräftig entzogen, ist das Erfordernis gemäß § 125 Abs. 2 Z 3 als für die Dauer dieser Entziehung nicht mehr erfüllt anzunehmen.
-(7) Der gemäß Abs. 1 Z 1 entzogene Befähigungsausweis ist unverzüglich wieder auszuhändigen, sobald alle Erfordernisse gemäß § 125 Abs. 2 erfüllt sind.
+ist das Erfordernis der persönlichen Verlässlichkeit gemäß § 124 Abs. 2 Z 3 für die Dauer von sechs Monaten, im ersten Wiederholungsfall für die Dauer von einem Jahr, im zweiten Wiederholungsfall unbefristet nicht mehr erfüllt.
+(5) Für Inhaberinnen und Inhaber ausländischer Befähigungsausweise sind unter den Voraussetzungen und für die Dauer gemäß Abs. 4 die Bestimmungen des Abs. 3 sinngemäß anzuwenden.
+(6) Wurde der Inhaberin bzw. dem Inhaber des Befähigungsausweises ein ihr bzw. ihm nach Eisenbahn-, Luftfahrt- oder Kraftfahrrecht ausgestellter Befähigungsausweis wegen Führens eines Fahrzeugs im Sinne dieser Bestimmungen in einem durch Alkohol beeinträchtigten Zustand rechtskräftig entzogen, ist das Erfordernis der persönlichen Verlässlichkeit gemäß § 124 Abs. 2 Z 3 als für die Dauer dieser Entziehung nicht mehr erfüllt anzunehmen.
+(7) Der gemäß Abs. 1 Z 1 entzogene Befähigungsausweis ist unverzüglich wieder auszuhändigen, sobald alle Erfordernisse gemäß § 124 Abs. 2 erfüllt sind.
 
-## § 135
-<!-- {"label":"§ 135","id":"NOR40064693","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+## § 130
+<!-- {"label":"§ 130","id":"NOR40155162","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **Vorläufige Abnahme des Befähigungsausweises**
-§ 135. (1) Die Organe gemäß § 38 Abs. 2 sind berechtigt, einer Person, die sich offenbar in einem durch Alkohol oder sonstige psychotrope Substanzen oder durch außergewöhnliche Erregung oder Ermüdung beeinträchtigten Zustand befindet, den Befähigungsausweis vorläufig abzunehmen, wenn sie ein Fahrzeug führt, in Betrieb nimmt oder versucht, es in Betrieb zu nehmen. Bei der vorläufigen Abnahme ist eine Bescheinigung auszustellen, in der die Gründe für die Abnahme und eine Belehrung über die zur Wiedererlangung des Befähigungsausweises erforderlichen Schritte enthalten sind.
-(2) Ein vorläufig abgenommener Befähigungsausweis ist unverzüglich der Behörde vorzulegen, die für die Entziehung des Befähigungsausweises (§ 134 Abs. 1) bzw. die Aberkennung des Rechtes zur Führung von Fahrzeugen auf österreichischen Gewässern (§ 134 Abs. 3) zuständig ist; wurde der Befähigungsausweis jedoch wegen eines außergewöhnlichen Erregungs- oder Ermüdungszustandes vorläufig abgenommen, ist er dem Besitzer wieder auszufolgen, wenn dieser die volle Herrschaft über seinen Geist und seinen Körper vor Ablauf von zwei Tagen, gerechnet vom Tag der vorläufigen Abnahme, wieder erlangt hat.
-(3) Die in Abs. 2 angeführte Behörde hat den vorläufig abgenommenen Befähigungsausweis dem Besitzer auf Antrag wieder auszufolgen, sofern nicht das Entziehungs- bzw. das Aberkennungsverfahren eingeleitet wird.
-(4) Vor Wiederausfolgung eines vorläufig abgenommenen Befähigungsausweises ist das selbständige Führen von Fahrzeugen, für die ein Befähigungsausweis vorgeschrieben ist, nicht zulässig.
+§ 130. (1) Die Organe gemäß § 38 Abs. 2 sind berechtigt, einer Person, die sich offenbar in einem durch Alkohol oder sonstige psychotrope Substanzen oder durch außergewöhnliche Erregung oder Ermüdung beeinträchtigten Zustand befindet, den Befähigungsausweis vorläufig abzunehmen, wenn sie ein Fahrzeug führt, in Betrieb nimmt oder in Betrieb zu nehmen versucht. Bei der vorläufigen Abnahme ist eine Bescheinigung auszustellen, in der die Gründe für die Abnahme und eine Belehrung über die zur Wiedererlangung des Befähigungsausweises erforderlichen Schritte enthalten sind.
+(2) Ein vorläufig abgenommener Befähigungsausweis ist unverzüglich der Behörde vorzulegen, die für die Entziehung des Befähigungsausweises (§ 129 Abs. 1) bzw. die Aberkennung des Rechtes zur Führung von Fahrzeugen auf österreichischen Gewässern (§ 129 Abs. 3) zuständig ist; wurde der Befähigungsausweis jedoch wegen eines außergewöhnlichen Erregungs- oder Ermüdungszustandes vorläufig abgenommen, ist er der Besitzerin bzw. dem Besitzer wieder auszufolgen, wenn diese bzw. dieser die volle Herrschaft über ihren bzw. seinen Geist und ihren bzw. seinen Körper vor Ablauf von zwei Tagen, gerechnet vom Tag der vorläufigen Abnahme, wieder erlangt hat.
+(3) Die im Abs. 2 angeführte Behörde hat den vorläufig abgenommenen Befähigungsausweis der Besitzerin bzw. dem Besitzer auf Antrag wieder auszufolgen, sofern nicht das Entziehungs- bzw. das Aberkennungsverfahren eingeleitet wird.
+(4) Vor Wiederausfolgung eines vorläufig abgenommenen Befähigungsausweises ist das selbstständige Führen von Fahrzeugen, für die ein Befähigungsausweis vorgeschrieben ist, nicht zulässig.
 
-## § 136
-<!-- {"label":"§ 136","id":"NOR40064694","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+## § 131
+<!-- {"label":"§ 131","id":"NOR40155163","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **Verzeichnis**
-§ 136. (1) Der Bundesminister für Verkehr, Innovation und Technologie und die Landeshauptmänner haben Verzeichnisse über die von ihnen ausgestellten Befähigungsausweise zu führen.
-(2) Das Verzeichnis gemäß Abs. 1 besteht aus einer nach der Art der Befähigungsausweise getrennten und jeweils nach den Namen der Inhaber alphabetisch geordneten Aufstellung.
+§ 131. (1) Die Bundesministerin bzw. der Bundesminister für Verkehr, Innovation und Technologie und die Landeshauptfrauen bzw. Landeshauptmänner haben Verzeichnisse über die von ihnen ausgestellten Befähigungsausweise zu führen.
+(2) Das Verzeichnis gemäß Abs. 1 besteht aus einer nach der Art der Befähigungsausweise getrennten und jeweils nach den Namen der Inhaberinnen und Inhaber alphabetisch geordneten Aufstellung.
 
-## § 137
-<!-- {"label":"§ 137","id":"NOR40151216","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
+## § 132
+<!-- {"label":"§ 132","id":"NOR40155164","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **4. Hauptstück**
 **Behörden und Organe**
 **Behörden und ihre Zuständigkeit**
-§ 137. (1) Behörden im Sinne dieses Teiles sind
-- 1. der Bundesminister für Verkehr, Innovation und Technologie für die Kapitänspatente und das Schiffsführerpatent – 20 m (§ 123 Abs. 1 Z 1 bis 3);
-- 2. der Landeshauptmann von Niederösterreich, der Landeshauptmann von Oberösterreich oder der Landeshauptmann von Wien nach freier Wahl für das Schiffsführerpatent – 10 m (§ 123 Abs. 1 Z 5);
-- 3. ein Landeshauptmann nach freier Wahl für das Schiffsführerpatent – 20 m – Seen und Flüsse und das Schiffsführerpatent – 10 m – Seen und Flüsse (§ 123 Abs. 1 Z 4 und 6);
-- 4. der Landeshauptmann von Kärnten, der Landeshauptmann von Oberösterreich, der Landeshauptmann von Salzburg, der Landeshauptmann von Steiermark oder der Landeshauptmann von Tirol nach freier Wahl für das Schiffsführerpatent – Raft (§ 123 Abs. 1 Z 7);
-- 5. die Bezirksverwaltungsbehörde für Verwaltungsstrafverfahren.
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 96/2013)
-(3) Für die Erlassung von Verordnungen nach diesem Teil ist der Bundesminister für Verkehr, Innovation und Technologie zuständig.
-(4) Die Überwachung der Einhaltung der Bestimmungen dieses Teiles und der auf Grund dieses Teiles erlassenen Verordnungen obliegt den im § 38 Abs. 2 bestimmten Organen.
+§ 132. (1) Behörden im Sinne dieses Teiles sind
+- 1. die Bundesministerin bzw. der Bundesminister für Verkehr, Innovation und Technologie für Befähigungsausweise, deren Berechtigungsumfang die Führung von Fahrzeugen mit einer Länge von mehr als 10 m oder zur Beförderung von mehr als 12 Fahrgästen auf Wasserstraßen einschließt sowie für Befähigungsausweise gemäß § 119 Abs. 3, § 120 und § 121 Abs 2;
+- 2. die Landeshauptfrau bzw. der Landeshauptmann von Niederösterreich, von Oberösterreich oder von Wien nach freier Wahl für Befähigungsausweise, deren Berechtigungsumfang die Führung von Fahrzeugen mit einer Länge bis zu 10 m auf Wasserstraßen einschließt;
+- 3. eine Landeshauptfrau bzw. ein Landeshauptmann nach freier Wahl für andere Befähigungsausweise;
+- 4. die Bezirksverwaltungsbehörde für Verwaltungsstrafverfahren.
+(2) Für die Erlassung von Verordnungen nach diesem Teil ist die Bundesministerin bzw. der Bundesminister für Verkehr, Innovation und Technologie zuständig.
+(3) Die Überwachung der Einhaltung der Bestimmungen dieses Teils und der auf Grund dieses Teils erlassenen Verordnungen obliegt den im § 38 Abs. 2 bestimmten Organen.
 
-## § 138
-<!-- {"label":"§ 138","id":"NOR40064696","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+## § 133
+<!-- {"label":"§ 133","id":"NOR40155165","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **5. Hauptstück**
 **Schlussbestimmungen**
 **Strafbestimmungen**
-§ 138. (1) Wer gegen die Vorschriften dieses Teiles oder der auf Grund dieses Teiles erlassenen Verordnungen verstößt, begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis zu 3 633 Euro zu bestrafen.
+§ 133. (1) Wer gegen die Vorschriften dieses Teils oder der auf Grund dieses Teils erlassenen Verordnungen verstößt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis zu 3 633 Euro zu bestrafen.
 (2) Eine Verwaltungsübertretung gemäß Abs. 1 begeht insbesondere, wer
-- 1. ein Fahrzeug ohne entsprechenden Befähigungsausweis führt oder eine Tätigkeit nach § 119 Abs. 4 ohne entsprechenden Befähigungsausweis ausübt (§§ 117, 123 und 135);
-- 2. den Befähigungsausweis beim Führen eines Fahrzeuges nicht im Original mitführt (§ 119 Abs. 2);
-- 3. die Bezeichnung „Kapitän“ führt, ohne ein Kapitänspatent (§ 123 Abs. 1 Z 1 oder 2) zu besitzen (§ 119 Abs. 3);
-- 4. als Inhaber eines Befähigungsausweises die von der Behörde vorgeschriebenen Einschränkungen nicht einhält (§ 124 Abs. 1);
-- 5. als Inhaber eines Befähigungsausweises die von der Behörde anlässlich der Erteilung des Befähigungsausweises oder nachträglich erteilten Auflagen oder Bedingungen, die auf Grund einer Beeinträchtigung der körperlichen Eignung erforderlich sind oder geworden sind, nicht einhält (§ 124 Abs. 2).
-(3) Für die Durchführung eines Verwaltungsstrafverfahrens gelten die Bestimmungen des § 43.
+- 1. ein Fahrzeug oder einen Schwimmkörper ohne entsprechenden Befähigungsausweis führt oder eine Tätigkeit gemäß § 119 Abs. 3 ohne entsprechenden Befähigungsausweis ausübt (§§ 117, 119 und 130);
+- 2. den Befähigungsausweis beim Führen eines Fahrzeugs nicht im Original mitführt (§ 119 Abs. 4);
+- 3. die Bezeichnung „Kapitänin“ bzw. „Kapitän“ führt, ohne einen entsprechenden Befähigungsausweis zu besitzen (§ 119 Abs. 2);
+- 4. als Inhaberin bzw. Inhaber eines Befähigungsausweises die von der Behörde vorgeschriebenen Einschränkungen nicht einhält (§ 123 Abs. 1);
+- 5. als Inhaberin bzw. Inhaber eines Befähigungsausweises die von der Behörde anlässlich der Erteilung des Befähigungsausweises oder nachträglich erteilten Auflagen oder Bedingungen, die auf Grund einer Beeinträchtigung der körperlichen Eignung erforderlich sind oder geworden sind, nicht einhält (§ 123 Abs. 2).
+(3) Für die Durchführung eines Verwaltungsstrafverfahrens gegen Personen ohne Zustelladresse im Inland gelten die Bestimmungen des § 43.
 
-## § 139
-<!-- {"label":"§ 139","id":"NOR40064697","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+## § 134
+<!-- {"label":"§ 134","id":"NOR40155166","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **Übergangsbestimmungen**
-§ 139. (1) Die auf Grund der Bestimmungen der mit Bundesgesetz BGBl. Nr. 535/1978 auf Gesetzesstufe gestellten Schiffsführerverordnung, BGBl. Nr. 134/1932, in der Fassung des Bundesgesetzes BGBl. Nr. 90/1971 ausgestellten Patente sowie die auf Grund des Schifffahrtsgesetzes 1990, BGBl. Nr. 87/1989, in der Fassung des Bundesgesetzes BGBl. Nr. 429/1995 ausgestellten Befähigungsausweise gelten weiter; über Antrag des Inhabers können ersetzt werden:
-- 1. das Kapitänspatent A (§ 128 Abs. 1 Z 1 des Schifffahrtsgesetzes 1990) durch das Kapitänspatent – Schifferpatent für die Binnenschifffahrt B (§ 123 Abs. 1 Z 1);
-- 2. das Kapitänspatent B (§ 128 Abs. 1 Z 2 des Schifffahrtsgesetzes 1990) durch das Kapitänspatent – Seen und Flüsse (§ 123 Abs. 1 Z 2);
-- 3. das Schiffsführerpatent A (§ 128 Abs. 1 Z 3 des Schifffahrtsgesetzes 1990) durch das Schiffsführerpatent – 20 m (§ 123 Abs. 1 Z 3);
-- 4. das Schiffsführerpatent B (§ 128 Abs. 1 Z 4 des Schifffahrtsgesetzes 1990) durch das Schiffsführerpatent – 20 m – Seen und Flüsse (§ 123 Abs. 1 Z 4);
-- 5. das auf die Führung von Rafts eingeschränkte Schiffsführerpatent B (§ 128 Abs. 1 Z 4 in Verbindung mit Abs. 2 des Schifffahrtsgesetzes 1990) durch das Schiffsführerpatent – Raft (§ 123 Abs. 1 Z 7);
-- 6. das Schiffsführerpatent D (§ 128 Abs. 1 Z 6 des Schifffahrtsgesetzes 1990) durch das Schiffsführerpatent – 10 m – Seen und Flüsse (§ 123 Abs. 1 Z 6).
-(2) Die Bestimmungen der §§ 131 und 134 Abs. 1 gelten sinngemäß auch für Befähigungsausweise, die gemäß Abs. 1 weiter gelten.
+§ 134. (1) Die auf Grund der Bestimmungen der mit Bundesgesetz BGBl. Nr. 535/1978 auf Gesetzesstufe gestellten Schiffsführerverordnung, BGBl. Nr. 134/1932 in der Fassung des Bundesgesetzes BGBl. Nr. 90/1971, ausgestellten Patente sowie die auf Grund des Schiffahrtsgesetzes1990, BGBl. Nr. 87/1989 in der Fassung des Bundesgesetzes BGBl. Nr. 429/1995, und die nach den Bestimmungen dieses Teils vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 180/2013 ausgestellten Befähigungsausweise gelten weiter.
+(2) Die auf Grund früherer Rechtsvorschriften ausgestellten Befähigungsausweise können entsprechend ihrem Berechtigungsumfang über Antrag der Inhaberin bzw. des Inhabers durch Befähigungsausweise gemäß diesem Teil ersetzt werden. Durch Verordnung sind Bestimmungen zu erlassen, welche Befähigungsausweise durch Befähigungsausweise gemäß diesem Teil ersetzt werden können.
+(3) Die gemäß § 121 Abs. 1 in der vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 180/2013 geltenden Fassung ausgestellten Bescheinigungen über die Anerkennung eines ausländischen Befähigungsausweises gelten weiter.
+(4) Die Bestimmungen gemäß § 126 und § 129 Abs. 1 gelten sinngemäß auch für Befähigungsausweise, die gemäß Abs. 1 weitergelten.
+(5) Über Antrag kann Inhaberinnen und Inhabern eines vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 180/2013 ausgestellten Kapitänspatents für Wasserstraßen vorbehaltlich einer bestehenden geografischen Einschränkung ein Streckenzeugnis für die gesamte Donau mit Ausnahme der Seeschifffahrtsstraßen ausgestellt werden.
+(6) Anträge zur Erlangung des Befähigungsausweises gemäß § 123 Abs. 1 Z 2 in der vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 180/2013 geltenden Fassung sind von der bis dahin zuständigen Behörde zu erledigen.
+(7) Der Befähigungsausweis gemäß § 123 Abs. 1 Z 7 in der vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 180/2013 geltenden Fassung gilt als Nachweis der Voraussetzungen gemäß § 5 Abs. 2d.
 
 ## § 140
 <!-- {"label":"§ 140","id":"NOR40155167","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
