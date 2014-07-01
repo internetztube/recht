@@ -277,7 +277,7 @@ language_status: "official"
 § 41. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40141154","since":"2012-08-15","amended_by":"BGBl. I Nr. 81/2012"} -->
+<!-- {"label":"§ 42","id":"NOR40162549","since":"2014-07-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Inkrafttreten**
 § 42. (1) Dieses Bundesgesetz tritt mit 1. Juli 1986 in Kraft.
@@ -299,7 +299,7 @@ language_status: "official"
 (14) §§ 2a und 35a in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2010 treten mit 1. September 2011 in Kraft. Ab diesem Zeitpunkt werden die der KStA durch § 2a in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 108/2010 übertragenen Aufgaben durch die WKStA übernommen.
 (15) § 32 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
 (16) § 5 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2011 tritt mit 1. April 2012 in Kraft.
-(17) § 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2012 tritt mit 1. Juli 2014 mit der Maßgabe in Kraft, dass nur für die ab dem 1. Juli 2014 neu angefallenen Strafsachen im Bereich der niederösterreichischen Gemeinden nach § 4 des Bezirksgerichts-Organisationsgesetzes für Wien, BGBl. Nr. 203/1985, die Staatsanwaltschaft Wien bzw. deren Organe nach § 4 zuständig sind.
+(17) § 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2012 tritt mit 1. Juli 2016 mit der Maßgabe in Kraft, dass nur für die ab dem 1. Juli 2016 neu angefallenen Strafsachen im Bereich der niederösterreichischen Gemeinden nach § 4 des Bezirksgerichts-Organisationsgesetzes für Wien, BGBl. Nr. 203/1985, die Staatsanwaltschaft Wien bzw. deren Organe nach § 4 zuständig sind.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12014817","since":"1994-07-09","amended_by":"BGBl. Nr. 507/1994"} -->
