@@ -389,11 +389,11 @@ Eine dieser Voraussetzungen muss ab 1. Jänner 2009 erfüllt sein. Von der Vorau
 (5) § 24 des Bundesbehindertengesetzes ist auf Zuwendungen nach diesem Abschnitt nicht anzuwenden; §§ 25 und 26 des Bundesbehindertengesetzes gelten sinngemäß.
 
 ## § 21c
-<!-- {"label":"§ 21c","id":"NOR40154080","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"§ 21c","id":"NOR40162524","since":"2014-07-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **3b. Abschnitt**
 **Pflegekarenzgeld**
-§ 21c. (1) Personen, die eine Pflegekarenz gemäß § 14c AVRAG vereinbart haben, sowie Personen, die sich zum Zwecke der Pflegekarenz gemäß § 32 Abs. 1 Z 3 AlVG vom Bezug von Arbeitslosengeld oder Notstandshilfe abgemeldet haben, gebührt für die vereinbarte Dauer der Pflegekarenz ein Pflegekarenzgeld. Personen, die eine Pflegeteilzeit gemäß § 14d AVRAG vereinbart haben, gebührt für die vereinbarte Dauer der Pflegeteilzeit ein aliquotes Pflegekarenzgeld. Pro zu betreuender pflegebedürftiger Person gebührt das Pflegekarenzgeld für höchstens sechs Monate. Bei einer neuerlichen Vereinbarung einer Pflegekarenz oder Pflegeteilzeit wegen einer wesentlichen Erhöhung des Pflegebedarfs um zumindest eine Pflegegeldstufe (§ 9 Abs. 4) gebührt das Pflegekarenzgeld für höchstens weitere sechs Monate pro zu betreuender pflegebedürftiger Person. Eine Pflegekarenz oder eine Pflegeteilzeit nach landesgesetzlichen Regelungen in Ausführung des Landarbeitsgesetzes 1984, BGBl. Nr. 287/1984, sowie nach gleichartigen bundes- oder landesgesetzlichen Regelungen sind wie eine Pflegekarenz oder eine Pflegeteilzeit gemäß §§ 14c und 14d AVRAG zu behandeln. Auf das Pflegekarenzgeld besteht ein Rechtsanspruch.
+§ 21c. (1) Personen, die eine Pflegekarenz gemäß § 14c AVRAG vereinbart haben, sowie Personen, die sich zum Zwecke der Pflegekarenz gemäß § 32 Abs. 1 Z 3 AlVG vom Bezug von Arbeitslosengeld oder Notstandshilfe oder von der Vormerkung zur Sozialversicherung nach § 34 AlVG abgemeldet haben, gebührt für die Dauer der Pflegekarenz ein Pflegekarenzgeld nach den Bestimmungen dieses Abschnittes. Personen, die eine Pflegeteilzeit gemäß § 14d AVRAG vereinbart haben, gebührt für die vereinbarte Dauer der Pflegeteilzeit ein aliquotes Pflegekarenzgeld. Pro zu betreuender pflegebedürftiger Person gebührt das Pflegekarenzgeld für höchstens sechs Monate. Bei einer neuerlichen Vereinbarung einer Pflegekarenz oder Pflegeteilzeit wegen einer wesentlichen Erhöhung des Pflegebedarfs um zumindest eine Pflegegeldstufe (§ 9 Abs. 4) gebührt das Pflegekarenzgeld für höchstens weitere sechs Monate pro zu betreuender pflegebedürftiger Person. Eine Pflegekarenz oder eine Pflegeteilzeit nach landesgesetzlichen Regelungen in Ausführung des Landarbeitsgesetzes 1984, BGBl. Nr. 287/1984, sowie nach gleichartigen bundes- oder landesgesetzlichen Regelungen sind wie eine Pflegekarenz oder eine Pflegeteilzeit gemäß §§ 14c und 14d AVRAG zu behandeln. Auf das Pflegekarenzgeld besteht ein Rechtsanspruch.
 (2) Vor Inanspruchnahme des Pflegekarenzgeldes muss die karenzierte Person aus dem nunmehr karenzierten Arbeitsverhältnis ununterbrochen drei Monate nach dem ASVG vollversichert oder ununterbrochen drei Monate nach dem B-KUVG krankenversichert oder nach einer vergleichbaren landesgesetzlichen Regelung gegenüber einer Krankenfürsorgeanstalt anspruchsberechtigt gewesen sein. Das Pflegekarenzgeld gebührt, soweit in diesem Bundesgesetz oder in einer gemäß Abs. 5 erlassenen Verordnung keine abweichende Regelung erfolgt, in der Höhe des nach den Bestimmungen des § 21 AlVG zu ermittelnden Grundbetrages des Arbeitslosengeldes zuzüglich allfälliger Kinderzuschläge. Der Grundbetrag gebührt bei der Pflegekarenz jedoch mindestens in Höhe der monatlichen Geringfügigkeitsgrenze gemäß § 5 Abs. 2 ASVG und bei der Pflegeteilzeit mindestens in Höhe des aliquoten Teiles der monatlichen Geringfügigkeitsgrenze im Ausmaß der Herabsetzung der Arbeitszeit. Im Falle der Pflegeteilzeit ist für die Ermittlung des Grundbetrages die Differenz der monatlichen Bruttoeinkommen als Bemessungsgrundlage heranzuziehen. Das für den ersten Monat der Pflegeteilzeit ermittelte tägliche Pflegekarenzgeld gebührt für die gesamte Dauer der Pflegeteilzeit.
 (3) Personen, die zum Zwecke der Sterbebegleitung eines nahen Angehörigen oder der Begleitung von schwerst erkrankten Kindern eine Familienhospizkarenz
 - 1. gemäß §§ 14a oder 14b AVRAG oder
@@ -401,18 +401,19 @@ Eine dieser Voraussetzungen muss ab 1. Jänner 2009 erfüllt sein. Von der Vorau
 - 3. nach gleichartigen landesgesetzlichen Regelungen in Ausführung des Landarbeitsgesetzes 1984 oder
 - 4. nach gleichartigen bundes- oder landesgesetzlichen Regelungen
 in Anspruch nehmen, gebührt für die Dauer der Familienhospizkarenz ein Pflegekarenzgeld nach den Bestimmungen dieses Abschnittes. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen nach dem Familienlastenausgleichsgesetz 1967 sind dem Bund, bis jeweils 31. März eines jeden Jahres, 800.000 € zu den Aufwendungen für das Pflegekarenzgeld zu überweisen. Die Höhe der Mittelzuwendung ist im Jahr 2016 zu evaluieren. Dabei ist insbesondere zu prüfen, inwieweit dieser Überweisungsbetrag angepasst werden muss oder ob die für den Familienhospizkarenz-Härteausgleich budgetierten Mittel eine weitere Überweisung rechtfertigen.
+(3a) Für Personen, die sich gemäß § 32 Abs. 1 AlVG vom Bezug von Arbeitslosengeld oder Notstandshilfe oder von der Vormerkung zur Sozialversicherung nach § 34 AlVG abmelden, gilt eine von Abs. 2 zweiter Satz und Abs. 4 abweichende Regelung. Diese Personen haben Anspruch auf ein tägliches Pflegekarenzgeld in der Höhe des täglichen Arbeitslosengeldes oder der täglichen Notstandshilfe, welche vor Antritt der Pflegekarenz oder der Familienhospizkarenz bezogen wurde oder gebühren würde, jedoch mindestens in Höhe der monatlichen Geringfügigkeitsgrenze gemäß § 5 Abs. 2 ASVG.
 (4) Kinderzuschläge sind für Kinder, Stief-, Wahl- und Pflegekinder zu gewähren, wenn für diese ein Anspruch auf Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967 besteht und die in Abs. 1 genannten Personen zu deren Unterhalt wesentlich beitragen. Der Kinderzuschlag beträgt für jedes Kind täglich ein Dreißigstel des Kinderzuschusses gemäß § 262 Abs. 2 ASVG, kaufmännisch gerundet auf einen Cent.
 (5) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann durch Verordnung nähere Bestimmungen über die Höhe des Pflegekarenzgeldes festlegen. Dabei kann für die Ermittlung der Bemessungsgrundlage eine andere Anzahl von Kalendermonaten bestimmt und das Ausmaß des Grundbetrages abweichend von dem gemäß § 21 AlVG geltenden Prozentsatz festgelegt werden. Ebenso können zur Berechnung des aliquoten Pflegekarenzgeldes sowie über die zum erforderlichen Nachweis über das Vorliegen einer demenziellen Erkrankung zu erbringenden Unterlagen nähere Bestimmungen getroffen werden.
 (6) Die Aufwendungen für das Pflegekarenzgeld und die sozialrechtliche Absicherung für die Bediensteten, für die bundes- oder landesgesetzliche dienstrechtliche Regelungen im Sinne des Art. 10 Abs. 1 Z 16, Art. 14, Art. 14a oder Art. 21 des B-VG gelten, werden vom Bundesministerium für Arbeit, Soziales und Konsumentenschutz vorfinanziert. Das Bundesministerium für Finanzen ist verpflichtet, dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz die vorfinanzierten Aufwendungen auf Basis einer halbjährlichen Abrechnung (erstmalig im August 2014) jährlich zu ersetzen (erstmalig im Februar 2015). Ergeben sich nachträgliche Änderungen in den jeweiligen Auszahlungsbeträgen für die Bediensteten im Sinne des ersten Satzes, werden diese im Rahmen der nächsten Abrechnung berücksichtigt und entsprechend gegengerechnet.
 
 ## § 21d
-<!-- {"label":"§ 21d","id":"NOR40154081","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"§ 21d","id":"NOR40162525","since":"2014-07-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 § 21d. (1) Über die Gewährung, Entziehung oder Neubemessung eines Pflegekarenzgeldes entscheidet das Bundesamt für Soziales und Behindertenwesen mittels Mitteilung. Der Antragsteller hat das Recht, binnen vier Wochen nach Zustellung dieser Mitteilung darüber einen Bescheid zu verlangen.
 (2) Anträge auf Gewährung eines Pflegekarenzgeldes sind unter Anschluss
 - 1. der Vereinbarung über die Pflegekarenz oder Pflegeteilzeit,
 - 2. eines Nachweises über die Inanspruchnahme einer Familienhospizkarenz,
-- 3. einer Bestätigung des Arbeitsmarktservices über die Abmeldung gemäß § 32 Abs. 1 AlVG,
+- 3. einer Bestätigung des Arbeitsmarktservices über die Abmeldung gemäß § 32 Abs. 1 AlVG und über die Höhe der Leistung aus der Arbeitslosenversicherung oder über die Abmeldung von der Vormerkung zur Sozialversicherung nach § 34 AlVG,
 - 4. einer Erklärung des Antragstellers, dass die Pflege und Betreuung für die Dauer der Pflegekarenz oder Pflegeteilzeit überwiegend erbracht wird,
 - 5. eines Nachweises über die Höhe des reduzierten Entgelts im ersten Monat der Pflegeteilzeit,
 - 6. eines Nachweises über den Anspruch auf Kinderzuschläge
@@ -421,7 +422,7 @@ beim Bundesamt für Soziales und Behindertenwesen einzubringen. Wird der Antrag 
 (4) § 9 Abs. 4 ist sinngemäß anzuwenden; die Entziehung oder Neubemessung des Pflegekarenzgeldes sowie der Kinderzuschläge wird mit dem Tag wirksam, an dem diese Änderung eingetreten ist.
 
 ## § 21e
-<!-- {"label":"§ 21e","id":"NOR40154082","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"§ 21e","id":"NOR40162526","since":"2014-07-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 § 21e. (1) Wenn ein Angehöriger erklärt, eine Pflegekarenz oder Pflegeteilzeit in Anspruch nehmen zu wollen, und das Verfahren auf Gewährung oder Erhöhung des Pflegegeldes noch nicht abgeschlossen ist, hat der Entscheidungsträger (§ 22) dieses Verfahren grundsätzlich binnen zwei Wochen ab Einlangen der Erklärung abzuschließen.
 (2) Die Auszahlung des Pflegekarenzgeldes sowie der Kinderzuschläge erfolgt jeweils an einem bestimmten Tag im Monat für einen Monat im Nachhinein. Diese Geldleistungen sind bargeldlos zu erbringen, wenn und solange der Anspruchsberechtigte nicht ausdrücklich Barzahlung verlangt.
@@ -440,8 +441,9 @@ beim Bundesamt für Soziales und Behindertenwesen einzubringen. Wird der Antrag 
   - a) unterhaltsberechtigte Kinder,
   - b) ausgeübte (geringfügige) Erwerbstätigkeiten,
   - c) Einkommen,
-  - d) Versicherungszeiten und
-  - e) Bemessungsgrundlagen
+  - d) Versicherungszeiten,
+  - e) Bemessungsgrundlagen und
+  - f) Höhe der Leistung aus der Arbeitslosenversicherung;
 - 3. Daten der pflegebedürftigen Personen:
   - a) Namen (Vornamen, Familiennamen),
   - b) Sozialversicherungsnummer und Geburtsdatum,
