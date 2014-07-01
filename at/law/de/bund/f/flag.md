@@ -135,27 +135,31 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 § 7. Für ein Kind wird Familienbeihilfe nur einer Person gewährt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40148899","since":"2013-09-01","amended_by":"BGBl. I Nr. 60/2013"} -->
+<!-- {"label":"§ 8","id":"NOR40162117","since":"2014-07-01","amended_by":"BGBl. I Nr. 35/2014"} -->
 
 § 8. (1) Der einer Person zustehende Betrag an Familienbeihilfe bestimmt sich nach der Anzahl und dem Alter der Kinder, für die ihr Familienbeihilfe gewährt wird.
-(2) Ab 1. Jänner 2003 beträgt die Familienbeihilfe für jedes Kind monatlich 105,4 €; sie erhöht sich für jedes Kind ab Beginn des Kalendermonats, in dem dieses das 3. Lebensjahr vollendet, um monatlich 7,3 €; sie erhöht sich weiters für jedes Kind ab Beginn des Kalendermonats, in dem dieses das 10. Lebensjahr vollendet, um monatlich 18,2 €; sie erhöht sich weiters ab Beginn des Kalendermonats, in dem das Kind das 19. Lebensjahr vollendet, um monatlich 21,8 €. Diese Beträge gelten für eine Vollwaise (§ 6) entsprechend.
-(3) Ab 1. September 2013 erhöht sich die Familienbeihilfe monatlich für jedes Kind, wenn sie
-  - a) für zwei Kinder gewährt wird, um 6,4 € für jedes Kind,
-  - b) für drei Kinder gewährt wird, um 15,94 € für jedes Kind,
-  - c) für vier Kinder gewährt wird, um 24,45 € für jedes Kind,
-  - d) für fünf Kinder gewährt wird, um 29,56 € für jedes Kind,
-  - e) für sechs Kinder gewährt wird, um 32,97 € für jedes Kind,
-  - f) für sieben Kinder gewährt wird, um 35,4 € für jedes Kind,
-  - g) für acht Kinder gewährt wird, um 37,23 € für jedes Kind,
-  - h) für neun Kinder gewährt wird, um 38,65 € für jedes Kind,
-  - i) für zehn Kinder gewährt wird, um 39,78 € für jedes Kind,
-  - j) für elf Kinder gewährt wird, um 40,71 € für jedes Kind,
-  - k) für zwölf Kinder gewährt wird, um 41,49 € für jedes Kind,
-  - l) für dreizehn Kinder gewährt wird, um 42,14 € für jedes Kind,
-  - m) für vierzehn Kinder gewährt wird, um 42,7 € für jedes Kind,
-  - n) für fünfzehn Kinder gewährt wird, um 43,19 € für jedes Kind und
-  - o) für sechzehn und mehr Kinder gewährt wird, um 50 € für jedes Kind.
-(4) Ab 1. Jänner 2003 erhöht sich die Familienbeihilfe für jedes Kind, das erheblich behindert ist, monatlich um 138,3 €.
+(2) Die Familienbeihilfe beträgt monatlich
+- 1. ab 1. Juli 2014
+  - a) 109,7 € für jedes Kind ab Beginn des Kalendermonats der Geburt,
+  - b) 117,3 € für jedes Kind ab Beginn des Kalendermonats, in dem es das 3. Lebensjahr vollendet,
+  - c) 136,2 € für jedes Kind ab Beginn des Kalendermonats, in dem es das 10. Lebensjahr vollendet,
+  - d) 158,9 € für jedes Kind ab Beginn des Kalendermonats, in dem es das 19. Lebensjahr vollendet;
+- 2. (Anm.: tritt mit 1.1.2016 in Kraft)
+- 3. (Anm.: tritt mit 1.1.2018 in Kraft)
+(3) Die Familienbeihilfe erhöht sich monatlich für jedes Kind
+- 1. ab 1. Juli 2014, wenn sie
+  - a) für zwei Kinder gewährt wird, um 6,7 €,
+  - b) für drei Kinder gewährt wird, um 16,6 €,
+  - c) für vier Kinder gewährt wird, um 25,5 €,
+  - d) für fünf Kinder gewährt wird, um 30,8 €,
+  - e) für sechs Kinder gewährt wird, um 34,3 €,
+  - f) für sieben und mehr Kinder gewährt wird, um 50 €;
+- 2. (Anm.: tritt mit 1.1.2016 in Kraft)
+- 3. (Anm.: tritt mit 1.1.2018 in Kraft)
+(4) Die Familienbeihilfe erhöht sich monatlich für jedes Kind, das erheblich behindert ist,
+- 1. ab 1. Juli 2014 um 150 €;
+- 2. (Anm.: tritt mit 1.1.2016 in Kraft)
+- 3. (Anm.: tritt mit 1.1.2018 in Kraft)
 (5) Als erheblich behindert gilt ein Kind, bei dem eine nicht nur vorübergehende Funktionsbeeinträchtigung im körperlichen, geistigen oder psychischen Bereich oder in der Sinneswahrnehmung besteht. Als nicht nur vorübergehend gilt ein Zeitraum von voraussichtlich mehr als drei Jahren. Der Grad der Behinderung muß mindestens 50 vH betragen, soweit es sich nicht um ein Kind handelt, das voraussichtlich dauernd außerstande ist, sich selbst den Unterhalt zu verschaffen. Für die Einschätzung des Grades der Behinderung sind § 14 Abs. 3 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, in der jeweils geltenden Fassung, und die Verordnung des Bundesministers für Arbeit, Soziales und Konsumentenschutz betreffend nähere Bestimmungen über die Feststellung des Grades der Behinderung (Einschätzungsverordnung) vom 18. August 2010, BGBl. II Nr. 261/2010, in der jeweils geltenden Fassung anzuwenden. Die erhebliche Behinderung ist spätestens nach fünf Jahren neu festzustellen, soweit nicht Art und Umfang eine Änderung ausschließen.
 (6) Der Grad der Behinderung oder die voraussichtlich dauernde Unfähigkeit, sich selbst den Unterhalt zu verschaffen, ist durch eine Bescheinigung des Bundesamtes für Soziales und Behindertenwesen auf Grund eines ärztlichen Sachverständigengutachtens nachzuweisen. Die diesbezüglichen Kosten sind aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu ersetzen.
 (7) Die Abs. 4 bis 6 gelten sinngemäß für Vollwaisen, die gemäß § 6 Anspruch auf Familienbeihilfe haben.
