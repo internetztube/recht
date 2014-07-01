@@ -20,7 +20,7 @@ language_status: "official"
 (2) Die Förderungsmaßnahmen haben mit dem Ziel, durch eine verstärkte Förderung der KMU das Beschäftigungsvolumen, die Innovationskraft und die Dynamik der Wirtschaft zu erhöhen der Sicherung oder Hebung der Ertragsfähigkeit (Strukturverbesserung) von bestehenden KMU durch Erleichterung von Marktanpassungsmaßnahmen und von Maßnahmen zur Verbesserung der Wettbewerbsfähigkeit sowie der Gründung von wettbewerbsfähigen KMU zu dienen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40034403","since":"2002-10-01","amended_by":"BGBl. I Nr. 130/2002"} -->
+<!-- {"label":"§ 2","id":"NOR40162724","since":"2014-07-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Förderungsarten**
 § 2. (1) Die Förderung kann gewährt werden durch:
@@ -28,7 +28,8 @@ language_status: "official"
 - 2. sonstige Geldzuwendungen;
 - 3. sonstige geldwerte Leistungen, wie Beratungen oder Serviceleistungen.
 (2) Als weitere Förderungsmaßnahme stehen die Übernahme von Haftungen (Bürgschaften, Garantien) durch die im Bundeseigentum stehende Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung, im Folgenden AWS genannt, und die Übernahme von Haftungen und die Einräumung von Darlehen durch die Österreichische Hotel- und Tourismusbank Gesellschaft m.b.H., im Folgenden kurz ÖHT genannt, nach Maßgabe ihrer rechtlichen und finanziellen Möglichkeiten zur Verfügung.
-(3) Die Gewährung einer Förderung durch mehr als eine der Maßnahmen nach Abs. 1 und Abs. 2 für dasselbe Vorhaben sowie durch gemeinsame, den Zielsetzungen dieses Gesetzes entsprechende Förderungsmaßnahmen mit anderen Rechtsträgern ist zulässig.
+(2a) Als weitere Förderungsmaßnahme stehen Kredite der ÖHT, die diese mittels Kreditoperationen bei der Europäischen Investitionsbank oder anderen supranationalen Banken des Euroraums finanziert, für Investitionen der Tourismus- und Freizeitwirtschaft zur Verfügung. Diese Kredite dürfen nur in Entsprechung der jeweils geltenden EU-beihilfenrechtlichen Bestimmungen und nur im Rahmen der gemäß § 4 erlassenen Richtlinien vergeben werden.
+(3) Die Gewährung einer Förderung durch mehr als eine der Maßnahmen nach Abs. 1, Abs. 2 und Abs. 2a für dasselbe Vorhaben sowie durch gemeinsame, den Zielsetzungen dieses Gesetzes entsprechende Förderungsmaßnahmen mit anderen Rechtsträgern ist zulässig.
 (4) Ein Rechtsanspruch des Förderungswerbers auf Gewährung einer Förderung wird durch dieses Bundesgesetz unmittelbar nicht begründet.
 
 ## § 3
@@ -82,7 +83,7 @@ language_status: "official"
 § 6. Die Mittel für Förderungen nach diesem Bundesgesetz werden nach Maßgabe der jeweiligen bundesfinanzgesetzlichen Ermächtigung aufgebracht.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40162726","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 7","id":"NOR40162729","since":"2014-07-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Haftungen**
 § 7. (1) Der Bundesminister für Finanzen wird ermächtigt, sich namens des Bundes vertraglich zu verpflichten, die AWS und die ÖHT schadlos zu halten, wenn diese auf Grund von Förderungsmaßnahmen gemäß § 2 Abs. 2 entweder Ausfälle wegen Uneinbringlichkeit von durch sie selbst eingeräumten Darlehen erleiden oder Zahlungen aus von ihnen übernommenen Haftungen zu leisten haben, soweit diese Ausfälle und Zahlungen nicht im Rahmen jener Mittel Bedeckung finden, die der AWS und der ÖHT für die Abdeckung derartiger Ausfälle oder für die Zahlungen zur Erfüllung von Leistungen aus übernommenen Haftungen zur Verfügung stehen. In dem jeweiligen Vertrag ist jedenfalls auf die Abs. 2 bis 7 Bedacht zu nehmen sowie Aufbau und Verwendung einer Rücklage für Schadensfälle (in der AWS sind dies die Rücklagen gemäß § 1 Abs. 9 des Austria Wirtschaftsservice-Gesetzes, BGBl. I Nr. 130/2002,) zu regeln.
@@ -94,6 +95,11 @@ language_status: "official"
 (6) Die Gesellschaft hat die Zustimmung des Beauftragten (Stellvertreters) zu beantragen und anzugeben, ob die gesetzlichen, satzungsmäßigen und sonstigen Voraussetzungen für die Übernahme der Verpflichtung des Bundes vorliegen. Der Beauftragte (Stellvertreter) hat die Plausibilität der Angaben der Gesellschaft zu prüfen und kann sich hiebei, sofern dies auf Grund der Vielzahl oder des Umfanges der Fälle erforderlich ist, auf die Vornahme von Stichproben beschränken. Verweigert der Beauftragte (Stellvertreter) die Zustimmung, so kann die Abwicklungsstelle binnen acht Tagen, gerechnet vom Zeitpunkt der Verweigerung der Zustimmung an, beim Bundesminister für Finanzen die Erteilung der Zustimmung beantragen. Wird ein solcher Antrag nicht fristgerecht gestellt oder bestätigt der Bundesminister für Finanzen die Verweigerung der Zustimmung, so darf die Abwicklungsstelle eine solche Haftung nicht übernehmen. Die Zustimmung gilt als erteilt, wenn der Bundesminister für Finanzen nicht binnen zwei Wochen nach Einlangen des Antrages der Gesellschaft eine Entscheidung trifft.
 (7) Dem Beauftragten und seinem Stellvertreter steht das Recht zu, in die Schriftstücke und Datenträger der Gesellschaft Einsicht zu nehmen, soweit es für die Erfüllung ihrer Aufgaben gemäß Abs. 5 und 6 erforderlich ist.
 (8) Auf Haftungen gemäß Abs. 1 ist § 82 Abs. 2 des Bundeshaushaltsgesetzes 2013 (BHG 2013), BGBl. I Nr. 139/2009, nicht anzuwenden.
+
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40162730","since":"2014-07-01"} -->
+
+§ 7a. Der Bundesminister für Finanzen darf nach Maßgabe der im jeweiligen Bundesfinanzgesetz oder in einem besonderen Bundesgesetz gemäß Art. 42 Abs. 5 BVG vorgesehenen Ermächtigung für Kreditoperationen der ÖHT gemäß § 2 Abs. 2a namens des Bundes Haftungen gemäß § 82 BHG 2013 übernehmen. Der Bundesminister für Finanzen darf von dieser Ermächtigung nur Gebrauch machen, wenn der jeweils ausstehende Gesamtbetrag (Gegenwert) dieser Haftungen 250 Millionen Euro an Kapital zuzüglich Zinsen und Kosten nicht übersteigt.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40162727","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
@@ -108,7 +114,7 @@ language_status: "official"
 § 9. Die Verpflichtung zur Schadloshaltung gemäß § 7 Abs. 1 gilt im Rahmen des in § 7 Abs. 2 vorgesehenen Gesamtobligos für Haftungen, die die AWS vor dem Inkrafttreten dieses Bundesgesetzes übernommen hat, kraft Gesetzes als übernommen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40162728","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 10","id":"NOR40162731","since":"2014-07-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Schlußbestimmungen**
 § 10. (1) Mit der Vollziehung dieses Bundesgesetzes ist, sofern Abs. 2 nicht anderes bestimmt, der Bundesminister für Wissenschaft, Forschung und Wirtschaft, hinsichtlich der Verträge gemäß § 3 und der Richtlinien gemäß § 4 dieser im Einvernehmen mit dem Bundesminister für Finanzen betraut.
