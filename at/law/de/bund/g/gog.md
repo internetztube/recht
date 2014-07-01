@@ -197,10 +197,10 @@ Die Bestimmungen über die Ernennung der richterlichen und staatsanwaltschaftlic
 (3) Infolge einer solchen Mittheilung ist eine gerichtliche Entscheidung über das Vorhandensein des Ausschließungs- oder Befangenheitsgrundes (§§ 44 und 45 StPO; §§. 23 bis 25 der Jurisdictionsnorm) zu erwirken.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12014770","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 23","id":"NOR40162390","since":"2014-07-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
-**Systemisierungsübersicht**
-§ 23. Die Übersicht über die Aufteilung der Richterplanstellen auf die einzelnen Gerichte (Systemisierungsübersicht) ist jährlich einmal bis 30. Juni im „Amtsblatt der österreichischen Justizverwaltung“ zu veröffentlichen.
+**Systemisierungsübersichten**
+§ 23. Die Übersichten über die Aufteilung der Planstellen für Richterinnen und Richter sowie für Staatsanwältinnen und Staatsanwälte auf die einzelnen Gerichte bzw. Staatsanwaltschaften (Systemisierungsübersichten) sind jährlich einmal, nach Möglichkeit jeweils bis 30. Juni, im Justiz-Intranet zu veröffentlichen (§ 78d).
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40160180","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
@@ -671,12 +671,14 @@ Der Vorsteher des Bezirksgerichtes hat jedoch, soweit dies für die Wahrnehmung 
 (4) Berichtsaufträge und Berichte in Angelegenheiten der Justizverwaltung sind unter Nutzung der Möglichkeiten moderner Kommunikationstechnologie zu erstellen und weiterzuleiten.
 
 ## § 78d
-<!-- {"label":"§ 78d","id":"NOR40152369","since":"2013-09-01","amended_by":"BGBl. I Nr. 119/2013"} -->
+<!-- {"label":"§ 78d","id":"NOR40162391","since":"2014-07-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
-**Kundmachung von allgemeinen Erlässen der Justizbehörden**
+**Kundmachungen im Bereich der Justizbehörden**
 § 78d. (1) Allgemeine Erlässe der Justizbehörden werden durch Veröffentlichung im Justiz-Intranet verlautbart. Die darüber hinaus bestehende Möglichkeit einer zusätzlichen Veröffentlichung im Rechtsinformationssystem des Bundes (RIS) bleibt davon unberührt.
 (2) Gegenüber Mitarbeiterinnen und Mitarbeitern, die über keinen Zugang zum Justiz-Intranet verfügen, sind Erlässe im Sinne des Abs. 1 auf andere, geeignete Weise zu verlautbaren.
 (3) Sobald ein Erlass im Sinne der Abs. 1 und 2 verlautbart wurde, kann niemand sich darauf berufen, dass ihr oder ihm derselbe nicht bekannt geworden sei.
+(4) Das „Amtsblatt der österreichischen Justizverwaltung“ ist nicht mehr zu führen. Soweit in Gesetzen, Verordnungen oder Erlässen Veröffentlichungen im „Amtsblatt der österreichischen Justizverwaltung“ vorgesehen sind, haben stattdessen jeweils entsprechende Veröffentlichungen im Justiz-Intranet nach Abs. 1 oder in sonst geeigneter Weise (zB RIS oder Justiz-Homepage) zu erfolgen.
+(5) In gleicher Weise wird Anordnungen, wonach Geschäftsverteilungen, Geschäftseinteilungen und Geschäftsverteilungsübersichten dem Bundesministerium für Justiz vorzulegen sind, durch entsprechende Veröffentlichung im Justiz-Intranet (Abs. 1) entsprochen.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR40152365","since":"2013-09-01","amended_by":"BGBl. I Nr. 119/2013"} -->
