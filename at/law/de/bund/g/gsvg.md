@@ -2116,7 +2116,7 @@ jeweils aufgewertet mit dem der zeitlichen Lagerung entsprechenden Aufwertungsfa
 (2) Die sich gemäß Abs. 1 ergebende Beitragsgrundlage darf jedoch 36,34 € nicht unterschreiten und, soweit es sich um Beitragsgrundlagen gemäß Abs. 1 Z 2 und 4 handelt, den Betrag von 261,62 € nicht überschreiten.
 
 ## § 128
-<!-- {"label":"§ 128","id":"NOR40151033","since":"2013-02-01","amended_by":"BGBl. I Nr. 86/2013"} -->
+<!-- {"label":"§ 128","id":"NOR40164106","since":"2014-07-01","amended_by":"BGBl. I Nr. 56/2014"} -->
 
 **Kinder**
 § 128. (1) Als Kinder gelten bis zum vollendeten 18. Lebensjahr:
@@ -2131,6 +2131,7 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
   - b) zwar keine Familienbeihilfe bezogen wird, sie jedoch ein ordentliches Studium ernsthaft und zielstrebig im Sinne des § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes 1967 in der Fassung des Bundesgesetzes BGBl. Nr. 311/1992 betreiben;
 - 2. als Teilnehmer/in des Freiwilligen Sozialjahres, des Freiwilligen Umweltschutzjahres, des Gedenkdienstes oder des Friedens- und Sozialdienstes im Ausland nach dem Freiwilligengesetz, BGBl. I Nr. 17/2012, tätig ist, längstens bis zur Vollendung des 27. Lebensjahres;
 - 3. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z 1 oder des in Z 2 genannten Zeitraumes infolge Krankheit oder Gebrechens erwerbsunfähig ist.
+(3) Die Kindeseigenschaft nach Abs. 2 Z 3, die wegen Ausübung einer die Pflichtversicherung begründenden Erwerbstätigkeit weggefallen ist, lebt mit Beendigung dieser Erwerbstätigkeit wieder auf, wenn Erwerbsunfähigkeit infolge Krankheit oder Gebrechens weiterhin vorliegt.
 
 ## § 129
 <!-- {"label":"§ 129","id":"NOR40134324","since":"2011-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
