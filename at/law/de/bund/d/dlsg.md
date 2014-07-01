@@ -43,7 +43,7 @@ language_status: "official"
 (4) Verfügt der Arbeitnehmer noch nicht über eine ecard, so hat er auf dem Beiblatt auch weitere zur Vergabe einer ecard durch den Hauptverband der österreichischen Sozialversicherungsträger erforderliche Daten, insbesondere sein Geburtsdatum, anzugeben.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40064825","since":"2006-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40161706","since":"2014-07-01","amended_by":"BGBl. I Nr. 30/2014"} -->
 
 **Dienstleistungsscheck**
 § 4. (1) Der Dienstleistungsscheck hat insbesondere folgende Merkmale zu enthalten:
@@ -53,7 +53,7 @@ language_status: "official"
 - 4. ein Feld für den Namen und die Sozialversicherungsnummer des Arbeitnehmers,
 - 5. ein Feld für den Beschäftigungstag.
 (2) Der Wert des Dienstleistungsschecks entspricht dem Entgelt (§ 49 ASVG).
-(3) Der Preis des Dienstleistungsschecks besteht aus dem Entgelt, dem Unfallversicherungsbeitrag und dem Verwaltungskostenanteil. Der Verwaltungskostenanteil beträgt 0,6 vH des Entgelts und ist vom Arbeitgeber zu tragen.
+(3) Der Preis des Dienstleistungsschecks besteht aus dem Entgelt, dem Unfallversicherungsbeitrag und dem Verwaltungskostenanteil. Der Unfallversicherungsbeitrag und der Verwaltungskostenanteil betragen zusammen 2 vH des Entgelts, wobei der Verwaltungskostenanteil in jener Höhe zu leisten ist, welche der Differenz zwischen dem Prozentsatz des Unfallversicherungsbeitrages und 2 vH entspricht. Der Verwaltungskostenanteil ist vom Dienstgeber zu tragen.
 (4) Der Dienstleistungsscheck kann nur eingelöst werden, wenn die erforderlichen Angaben auf dem Dienstleistungsscheck oder auf einem Beiblatt vorliegen.
 (5) Die zuständige Gebietskrankenkasse hat dem Arbeitnehmer das Entgelt jeweils auf ein Girokonto des Arbeitnehmers bei einer Kreditunternehmung auszuzahlen. Ist die Überweisung auf ein Konto nicht möglich, so hat die Auszahlung der Leistungen jeweils durch Postanweisung zu erfolgen.
 (6) Der Dienstleistungsscheck ist auch gültig, wenn der Arbeitnehmer nicht arbeitsberechtigt im Sinne des § 1 Abs. 2 ist.
