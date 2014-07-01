@@ -35,7 +35,7 @@ umfasst den im Folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
 - 9. Arbeitsmarktservice Wien in Wien für das Bundesland Wien.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40160173","since":"2014-01-01","amended_by":"BGBl. II Nr. 464/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40160176","since":"2014-07-01","amended_by":"BGBl. II Nr. 464/2013"} -->
 
 § 3. Die regionalen Geschäftsstellen (RGS) des Arbeitsmarktservice sind für folgende Bereiche zuständig:
 - 1. im Bereich der LGS Burgenland
@@ -73,7 +73,7 @@ umfasst den im Folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
   - o) Arbeitsmarktservice St. Pölten in St. Pölten für die Stadt St. Pölten und den Verwaltungsbezirk St. Pölten
   - p) Arbeitsmarktservice Scheibbs in Scheibbs für den Verwaltungsbezirk Scheibbs
   - q) Arbeitsmarktservice Schwechat in Schwechat für den Gerichtsbezirk Schwechat
-  - r) Arbeitsmarktservice Tulln in Tulln für den Verwaltungsbezirk Tulln, den Gerichtsbezirk Purkersdorf und die Gemeinde Klosterneuburg
+  - r) Arbeitsmarktservice Tulln in Tulln für den Verwaltungsbezirk Tulln und die Gemeinden Gablitz, Klosterneuburg, Mauerbach, Pressbaum, Purkersdorf, Tullnerbach, Wolfsgraben
   - s) Arbeitsmarktservice Waidhofen an der Thaya in Waidhofen an der Thaya für den Verwaltungsbezirk Waidhofen an der Thaya
   - t) Arbeitsmarktservice Waidhofen an der Ybbs in Waidhofen an der Ybbs für die Gemeinden Allhartsberg, Biberbach, Ertl, Hollenstein an der Ybbs, Kematen an der Ybbs, Opponitz, Sankt Georgen am Reith, Sonntagberg, Ybbsitz und Waidhofen an der Ybbs
   - u) Arbeitsmarktservice Wiener Neustadt in Wiener Neustadt für die Stadt Wiener Neustadt und den Verwaltungsbezirk Wiener Neustadt
@@ -103,8 +103,9 @@ umfasst den im Folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
 - 6. im Bereich der LGS Steiermark
   - a) Arbeitsmarktservice Bruck an der Mur in Bruck an der Mur für den Gerichtsbezirk Bruck an der Mur
   - b) Arbeitsmarktservice Deutschlandsberg in Deutschlandsberg für den politischen Bezirk Deutschlandsberg
-  - c) Arbeitsmarktservice Feldbach in Feldbach für den Gerichtsbezirk Feldbach
+  - c) Arbeitsmarktservice Feldbach in Feldbach für die Gemeinden Auersbach, Aug-Radisch, Bad Gleichenberg, Bairisch Kölldorf, Baumgarten bei Gnas, Breitenfeld an der Rittschein, Edelsbach bei Feldbach, Edelstauden, Eichkögl, Fehring, Feldbach, Fladnitz im Raabtal, Frannach, Frutten-Gießelsdorf, Glojach, Gnas, Gniebing-Weißenbach, Gossendorf, Grabersdorf, Hatzendorf, Hohenbrugg-Weinberg, Jagerberg, Johnsdorf-Brunn, Kapfenstein, Kirchbach in Steiermark, Kirchberg an der Raab, Kohlberg, Kornberg bei Riegersburg, Krusdorf, Leitersdorf im Raabtal, Lödersdorf, Maierdorf, Merkendorf, Mitterlabill, Mühldorf bei Feldbach, Oberdorf am Hochegg, Oberstorcha, Paldau, Perlsdorf, Pertlstein, Petersdorf II, Pirching am Traubenberg, Poppendorf, Raabau, Raning, Riegersburg, Sankt Anna am Aigen, Sankt Stefan im Rosental, Schwarzau im Schwarzautal, Stainz bei Straden, Studenzen, Trautmannsdorf in Oststeiermark, Unterauersbach, Unterlamm, Zerlach
   - d) Arbeitsmarktservice Fürstenfeld in Fürstenfeld für die Gemeinden Altenmarkt bei Fürstenfeld, Blumau in Steiermark, Burgau, Fürstenfeld, Großsteinbach, Großwilfersdorf, Hainersdorf, Ilz, Loipersdorf bei Fürstenfeld, Nestelbach im Ilztal, Ottendorf an der Rittschein, Söchau, Stein, Übersbach e) Arbeitsmarktservice Gleisdorf in Gleisdorf für den Gerichtsbezirk Gleisdorf und die Gemeinden Sankt Ruprecht an der Raab und Unterfladnitz
+  - e) Arbeitsmarktservice Gleisdorf in Gleisdorf für die Gemeinden Albersdorf-Prebuch, Gersdorf an der Feistritz, Gleisdorf, Hirnsdorf, Hofstätten an der Raab, Ilztal, Kulm bei Weiz, Labuch, Laßnitzthal, Ludersdorf-Wilfersdorf, Markt Hartmannsdorf, Nitscha, Oberrettenbach, Pischelsdorf in der Steiermark, Preßguts, Reichendorf, Sankt Margarethen an der Raab, Sankt Ruprecht an der Raab, Sinabelkirchen, Ungerdorf, Unterfladnitz
   - f) Arbeitsmarktservice Graz-Ost für die Grazer Stadtbezirke 1 (Innere Stadt), 2 (St. Leonhard), 3 (Geidorf), 6 (Jakomini), 7 (Liebenau), 8 (St. Peter), 9 (Waltendorf), 10 (Ries), 11 (Mariatrost), 12 (Andritz)
   - g) Arbeitsmarktservice Graz-West und Umgebung für die Grazer Stadtbezirke 4 (Lend), 5 (Gries), 13 (Gösting), 14 (Eggenberg), 15 (Wetzelsdorf), 16 (Straßgang), 17 (Puntigam) sowie den politischen Bezirk Graz-Umgebung
   - h) Arbeitsmarktservice Gröbming in Gröbming für die politische Expositur Gröbming mit Ausnahme der Gemeinde Niederöblarn
@@ -116,9 +117,9 @@ umfasst den im Folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
   - n) Arbeitsmarktservice Liezen in Liezen für den politischen Bezirk Liezen einschließlich der Gemeinde Niederöblarn mit Ausnahme der politischen Expositur Gröbming
   - o) Arbeitsmarktservice Mürzzuschlag in Mürzzuschlag für den Gerichtsbezirk Mürzzuschlag
   - p) Arbeitsmarktservice Murau in Murau für den politischen Bezirk Murau
-  - q) Arbeitsmarktservice Mureck in Mureck für den Gerichtsbezirk Bad Radkersburg
+  - q) Arbeitsmarktservice Mureck in Mureck für die Gemeinden Bad Radkersburg, Bierbaum am Auersbach, Deutsch Goritz, Dietersdorf am Gnasbach, Eichfeld, Gosdorf, Halbenrain, Hof bei Straden, Klöch, Mettersdorf am Saßbach, Mureck, Murfeld, Radkerburg Umgebung, Ratschendorf, Sankt Peter am Ottersbach, Straden, Tieschen, Trössing, Weinburg am Saßbach
   - r) Arbeitsmarktservice Voitsberg in Voitsberg für den politischen Bezirk Voitsberg
-  - s) Arbeitsmarktservice Weiz in Weiz für den politischen Bezirk Weiz mit Ausnahme des Gerichtsbezirkes Gleisdorf und der Gemeinden Sankt Ruprecht an der Raab und Unterfladnitz
+  - s) Arbeitsmarktservice Weiz in Weiz für die Gemeinden Anger, Arzberg, Baierdorf bei Anger, Birkfeld, Etzersdorf-Rollsdorf, Feistritz bei Anger, Fischbach, Fladnitz an der Teichalm, Floing, Gasen, Gschaid bei Birkfeld, Gutenberg an der Raabklamm, Haslau bei Birkfeld, Hohenau an der Raab, Koglhof, Krottendorf, Miesenbach bei Birkfeld, Mitterdorf an der Raab, Mortantsch, Naas, Naintsch, Neudorf bei Passail, Passail, Puch bei Weiz, Ratten, Rettenegg, Sankt Kathrein am Hauenstein, Sankt Kathrein am Offenegg, Stenzengreith, Strallegg, Thannhausen, Waisenegg, Weiz
 - 7. im Bereich der LGS Tirol:
   - a) Arbeitsmarktservice Imst in Imst für den politischen Bezirk Imst
   - b) Arbeitsmarktservice Innsbruck in Innsbruck für die Stadt Innsbruck und den politischen Bezirk Innsbruck-Land
