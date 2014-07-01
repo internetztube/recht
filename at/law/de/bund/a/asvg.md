@@ -269,7 +269,7 @@ sind; ferner die Gesellschafter/Gesellschafterinnen einer offenen Gesellschaft, 
 § 9. Das Bundesministerium für soziale Verwaltung kann nach Anhörung der in Betracht kommenden Interessenvertretungen und des Hauptverbandes (§ 31) Gruppen von Personen, die keinem Erwerbe nachgehen oder als Grenzgänger in einem benachbarten Staat unselbständig erwerbstätig sind und einer gesetzlichen Pflichtversicherung für den Fall der Krankheit nicht unterliegen, aber eines Versicherungsschutzes bedürfen, durch Verordnung in die Krankenversicherung nach diesem Bundesgesetz einbeziehen, wenn der Einbeziehung nicht öffentliche Rücksichten vom Gesichtspunkt der Sozialversicherung entgegenstehen. Die Verordnung bedarf der Zustimmung des Hauptausschusses des Nationalrates.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40154268","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"§ 10","id":"NOR40164378","since":"2014-07-01","amended_by":"BGBl. I Nr. 68/2014"} -->
 
 **Beginn der Pflichtversicherung.**
 § 10. (1) Die Pflichtversicherung der Dienstnehmer, der Personen hinsichtlich einer geringfügigen Beschäftigung nach § 5 Abs. 2, der in § 4 Abs. 4 bezeichneten Personen, ferner der gemäß § 4 Abs. 1 Z 9, 10 und 13 Pflichtversicherten, der gemäß § 4 Abs. 1 Z. 3 pflichtversicherten, nicht als Dienstnehmer beschäftigten Personen, der in einem Lehr- oder Ausbildungsverhältnis stehenden Personen, der Personen, denen eine Leistung der beruflichen Ausbildung gewährt wird, sowie der Heimarbeiter und der diesen gleichgestellten Personen beginnt unabhängig von der Erstattung einer Anmeldung mit dem Tag des Beginnes der Beschäftigung bzw. des Lehr- oder Ausbildungsverhältnisses. Für das Ausscheiden aus einem öffentlich-rechtlichen Dienstverhältnis, ohne daß dem Ausgeschiedenen ein Ruhegenuß und seinen Hinterbliebenen ein Versorgungsgenuß aus dem Dienstverhältnis zusteht, gilt hinsichtlich des Beginnes der Pflichtversicherung nach diesem Bundesgesetz die Bestimmung des § 11 Abs. 5 entsprechend.
@@ -296,7 +296,7 @@ sind; ferner die Gesellschafter/Gesellschafterinnen einer offenen Gesellschaft, 
 (7) Wurde ein Antrag auf Zuerkennung einer Pension gestellt, deren Bezug die Krankenversicherung nach § 8 Abs. 1 Z. 1 lit. a, b oder d dieses Bundesgesetzes oder nach § 1 Abs. 1 Z 18 B-KUVG begründet, so hat der in Betracht kommende Pensionsversicherungsträger bzw. Träger der zusätzlichen Pensionsversicherung zu prüfen, ob die Zuerkennung der Pension wahrscheinlich ist. Trifft dies zu, so hat er eine Bescheinigung darüber auszustellen, daß die Krankenversicherung vorläufig mit dem Tage des voraussichtlichen Pensionsanfalles beginnt. Eine solche Bescheinigung ist mit der gleichen Rechtswirkung und unter der gleichen Voraussetzung auch auszustellen, wenn der Pensionswerber ein Verfahren in Sozialrechtssachen anhängig gemacht hat. Die Bescheinigung ist sowohl dem Antragsteller als auch dem zuständigen Träger der Krankenversicherung zuzustellen. Die Ausstellung oder die Ablehnung der Bescheinigung kann durch ein Rechtsmittel nicht angefochten werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40134251","since":"2011-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
+<!-- {"label":"§ 11","id":"NOR40164379","since":"2014-07-01","amended_by":"BGBl. I Nr. 68/2014"} -->
 
 **Ende der Pflichtversicherung.**
 § 11. (1) Die Pflichtversicherung der im § 10 Abs. 1 bezeichneten Personen erlischt, soweit in den Abs. 2 bis 6 nichts anderes bestimmt wird, mit dem Ende des Beschäftigungs-, Lehr- oder Ausbildungsverhältnisses. Fällt jedoch der Zeitpunkt, an dem der Anspruch auf Entgelt endet, nicht mit dem Zeitpunkt des Endes des Beschäftigungsverhältnisses zusammen, so erlischt die Pflichtversicherung mit dem Ende des Entgeltanspruches.
@@ -313,7 +313,7 @@ sind; ferner die Gesellschafter/Gesellschafterinnen einer offenen Gesellschaft, 
 (6) Treten bei Fortbestand des Beschäftigungsverhältnisses, das die Vollversicherung begründet, die Voraussetzungen für die Teilversicherung nach § 7 ein, so gelten bezüglich des Endes der Vollversicherung die Bestimmungen des Abs. 4 entsprechend.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40147002","since":"2014-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
+<!-- {"label":"§ 12","id":"NOR40164380","since":"2014-07-01","amended_by":"BGBl. I Nr. 68/2014"} -->
 
 § 12. (1) Die Pflichtversicherung der in § 10 Abs. 2 bezeichneten Personen erlischt mit dem Letzten des Kalendermonats, in dem die die Pflichtversicherung begründende Tätigkeit aufgegeben wird, bei den nach § 2 Abs. 1 Z 4 GSVG oder nach § 3 Abs. 1 Z 2 GSVG pflichtversicherten Personen mit dem Tag, an dem die Pflichtversicherung in der Kranken- bzw. Pensionsversicherung endet.
 (2) Die Pflichtversicherung der im § 10 Abs. 3 bezeichneten Personen endet mit der Entziehung der amtlichen Bewilligung zur Ausübung der versicherungspflichtigen Tätigkeit, mit der Enthebung als öffentlicher Verwalter bzw. mit dem Ausscheiden des Vorstandsmitgliedes (Geschäftsleiters), Kommissions- oder Beiratsmitgliedes bzw. mit dem Ende der Funktionsausübung eines Versicherungsvertreters.
@@ -327,7 +327,7 @@ sind; ferner die Gesellschafter/Gesellschafterinnen einer offenen Gesellschaft, 
 (7) Die Pflichtversicherung von Personen, die mit Dienstleistungsscheck entlohnt werden, endet bezüglich dieses Beschäftigungsverhältnisses mit Ablauf des Kalendermonates, für den ein Dienstleistungsscheck bei der örtlich zuständigen Gebietskrankenkasse eingelöst wurde.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40060002","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 13","id":"NOR40164381","since":"2014-07-01","amended_by":"BGBl. I Nr. 68/2014"} -->
 
 **2. UNTERABSCHNITT.**
 **Versicherungszugehörigkeit der Pflichtversicherten zu den einzelnen Arten der Pensionsversicherung.**
@@ -683,7 +683,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
   - b) für die Bezieher(innen) einer Sonderunterstützung nach § 1 Abs. 1 oder Art. V Abs. 7 des Sonderunterstützungsgesetzes, BGBl. Nr. 642/1973, in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40080741","since":"2006-01-01","amended_by":"BGBl. I Nr. 131/2006"} -->
+<!-- {"label":"§ 30","id":"NOR40164382","since":"2014-07-01","amended_by":"BGBl. I Nr. 68/2014"} -->
 
 **Örtliche Zuständigkeit der Gebietskrankenkassen**
 § 30. (1) Die örtliche Zuständigkeit der Gebietskrankenkassen richtet sich, soweit in den Abs. 3 bis 5, im § 11 Abs. 2 und im § 16 Abs. 5 nichts anderes bestimmt wird, nach dem Beschäftigungsort des Versicherten, bei selbständig Erwerbstätigen nach dem Standort des Betriebes bzw. in Ermangelung eines solchen nach dem Wohnsitz.
@@ -1250,7 +1250,7 @@ Sofern § 1 Z 10 der Ausländerbeschäftigungsverordnung, BGBl. Nr. 609/1990, an
 § 50. Für die Bewertung der Sachbezüge gilt die Bewertung für Zwecke der Lohnsteuer.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40136861","since":"2012-06-01","amended_by":"BGBl. I Nr. 17/2012"} -->
+<!-- {"label":"§ 51","id":"NOR40161658","since":"2014-07-01","amended_by":"BGBl. I Nr. 30/2014"} -->
 
 **Allgemeine Beiträge für Vollversicherte.**
 § 51. (1) Für vollversicherte Dienstnehmer (Lehrlinge) sowie für die gemäß § 4 Abs. 1 Z 3, 8 und 10 und Abs. 4 pflichtversicherten, nicht als Dienstnehmer beschäftigten Personen ist, sofern im folgenden nichts anderes bestimmt wird, als allgemeiner Beitrag zu leisten:
@@ -1262,7 +1262,7 @@ Sofern § 1 Z 10 der Ausländerbeschäftigungsverordnung, BGBl. Nr. 609/1990, an
   - e) für Vollversicherte gemäß § 4 Abs. 4 7,05%
   - f) für die übrigen Vollversicherten 7,05%
 der allgemeinen Beitragsgrundlage;
-- 2. in der Unfallversicherung 1,4 vH
+- 2. in der Unfallversicherung 1,3 %
 der allgemeinen Beitragsgrundlage;
 - 3. in der Pensionsversicherung 22,8%
 der allgemeinen Beitragsgrundlage.
@@ -1357,10 +1357,10 @@ der allgemeinen Beitragsgrundlage.
 (4) Im Falle des § 47 lit. c hat der Dienstgeber den Beitrag zur Gänze zu entrichten. Er ist berechtigt, unbeschadet der Bestimmungen des § 60 Abs. 1 auch den Unterschiedsbetrag zwischen dem Beitrag, der sich auf Grund der Beitragsgrundlage nach § 47 lit. c und der allgemeinen Beitragsgrundlage nach § 44 ergibt, vom Entgelt in barem abzuziehen.
 
 ## § 53a
-<!-- {"label":"§ 53a","id":"NOR40066281","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"§ 53a","id":"NOR40161661","since":"2014-07-01","amended_by":"BGBl. I Nr. 30/2014"} -->
 
 **Beiträge für Versicherte, die in geringfügigen Beschäftigungsverhältnissen stehen**
-§ 53a. (1) Der Dienstgeber hat für alle bei ihm nach § 5 Abs. 2 beschäftigten Personen einen Beitrag zur Unfallversicherung in der Höhe von 1,4% der allgemeinen Beitragsgrundlage zu leisten.
+§ 53a. (1) Der Dienstgeber hat für alle bei ihm nach § 5 Abs. 2 beschäftigten Personen einen Beitrag zur Unfallversicherung in der Höhe von 1,3 % der allgemeinen Beitragsgrundlage zu leisten.
 (Anm.: Abs. 2 aufgehoben durch VfGH, BGBl. I Nr. 74/2002)
 (3) Vollversicherte, die in einem oder mehreren geringfügigen Beschäftigungsverhältnissen nach diesem Bundesgesetz oder dem Dienstleistungsscheckgesetz stehen, haben hinsichtlich dieser geringfügigen Beschäftigungsverhältnisse einen Pauschalbeitrag zu leisten. Für jeden Kalendermonat beträgt dieser Pauschalbeitrag für die im § 51 Abs. 1 Z 1 lit. a genannten Personen 13,65%, für alle anderen Personen 14,2% der allgemeinen Beitragsgrundlage. Davon entfallen
 - a) auf die Krankenversicherung als allgemeiner Beitrag
@@ -4412,7 +4412,7 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
 (Anm.: Z 3 aufgehoben durch BGBl. I Nr. 101/2000)
 
 ## § 252
-<!-- {"label":"§ 252","id":"NOR40150991","since":"2013-02-01","amended_by":"BGBl. I Nr. 86/2013"} -->
+<!-- {"label":"§ 252","id":"NOR40164104","since":"2014-07-01","amended_by":"BGBl. I Nr. 56/2014"} -->
 
 **Kinder**
 § 252. (1) Als Kinder gelten bis zum vollendeten 18. Lebensjahr:
