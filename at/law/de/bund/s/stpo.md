@@ -1489,7 +1489,7 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 (4) Nach Beendigung der Observation nach § 130 Abs. 3 und der verdeckten Ermittlung nach § 131 Abs. 2 und nach Abschluss des Scheingeschäfts sind dem Beschuldigten und den Betroffenen, sofern ihre Identität bekannt oder ohne besonderen Verfahrensaufwand feststellbar ist, die Anordnungen und Genehmigungen nach Abs. 1 und 2 zuzustellen. Diese Zustellung kann jedoch aufgeschoben werden, solange durch sie der Zweck der Ermittlungen in diesem oder in einem anderen Verfahren gefährdet wäre.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR40128450","since":"2012-04-01","amended_by":"BGBl. I Nr. 33/2011"} -->
+<!-- {"label":"§ 134","id":"NOR40163161","since":"2014-07-01","amended_by":"BGBl. I Nr. 44/2014"} -->
 
 **5. Abschnitt**
 **Beschlagnahme von Briefen, Auskunft über Daten einer Nachrichtenübermittlung, Auskunft über Vorratsdaten sowie Überwachung von Nachrichten und von Personen**
@@ -1497,13 +1497,13 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 § 134. Im Sinne dieses Bundesgesetzes ist
 - 1. „Beschlagnahme von Briefen“ das Öffnen und Zurückbehalten von Telegrammen, Briefen oder anderen Sendungen, die der Beschuldigte abschickt oder die an ihn gerichtet werden,
 - 2. „Auskunft über Daten einer Nachrichtenübermittlung“ die Erteilung einer Auskunft über Verkehrsdaten (§ 92 Abs. 3 Z 4 TKG), Zugangsdaten (§ 92 Abs. 3 Z 4a TKG), die nicht einer Anordnung gemäß § 76a Abs. 2 unterliegen, und Standortdaten (§ 92 Abs. 3 Z 6 TKG) eines Telekommunikationsdienstes oder eines Dienstes der Informationsgesellschaft (§ 1 Abs. 1 Z 2 des Notifikationsgesetzes),
-- 2a. „Auskunft über Vorratsdaten“ die Erteilung einer Auskunft über Daten, die Anbieter von öffentlichen Kommunikationsdiensten nach Maßgabe des § 102a Abs. 2 bis 4 TKG zu speichern haben und die nicht nach § 99 Abs. 2 TKG einer Auskunft nach Z 2 unterliegen,
+(Anm.: Z 2a aufgehoben durch VfGH, BGBl. I Nr. 44/2014)
 - 3. „Überwachung von Nachrichten“ das Ermitteln des Inhalts von Nachrichten (§ 92 Abs. 3 Z 7 TKG), die über ein Kommunikationsnetz (§ 3 Z 11 TKG) oder einen Dienst der Informationsgesellschaft (§ 1 Abs. 1 Z 2 des Notifikationsgesetzes) ausgetauscht oder weitergeleitet werden,
 - 4. „optische und akustische Überwachung von Personen“ die Überwachung des Verhaltens von Personen unter Durchbrechung ihrer Privatsphäre und der Äußerungen von Personen, die nicht zur unmittelbaren Kenntnisnahme Dritter bestimmt sind, unter Verwendung technischer Mittel zur Bild- oder Tonübertragung und zur Bild- oder Tonaufnahme ohne Kenntnis der Betroffenen,
 - 5. „Ergebnis“ (der unter Z 1 bis 4 angeführten Beschlagnahme, Auskunft oder Überwachung) der Inhalt von Briefen (Z 1), die Daten einer Nachrichtenübermittlung, Vorratsdaten oder des Inhalts übertragener Nachrichten (Z 2 bis 3) und die Bild- oder Tonaufnahme einer Überwachung (Z 4).
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR40128451","since":"2012-04-01","amended_by":"BGBl. I Nr. 33/2011"} -->
+<!-- {"label":"§ 135","id":"NOR40163162","since":"2014-07-01","amended_by":"BGBl. I Nr. 44/2014"} -->
 
 **Beschlagnahme von Briefen, Auskunft über Daten einer Nachrichtenübermittlung, Auskunft über Vorratsdaten sowie Überwachung von Nachrichten**
 § 135. (1) Beschlagnahme von Briefen ist zulässig, wenn sie zur Aufklärung einer vorsätzlich begangenen Straftat, die mit mehr als einjähriger Freiheitsstrafe bedroht ist, erforderlich ist und sich der Beschuldigte wegen einer solchen Tat in Haft befindet oder seine Vorführung oder Festnahme deswegen angeordnet wurde.
@@ -1512,7 +1512,7 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 - 2. wenn zu erwarten ist, dass dadurch die Aufklärung einer vorsätzlich begangenen Straftat, die mit einer Freiheitsstrafe von mehr als sechs Monaten bedroht ist, gefördert werden kann und der Inhaber der technischen Einrichtung, die Ursprung oder Ziel einer Übertragung von Nachrichten war oder sein wird, der Auskunft ausdrücklich zustimmt, oder
 - 3. wenn zu erwarten ist, dass dadurch die Aufklärung einer vorsätzlich begangenen Straftat, die mit Freiheitsstrafe von mehr als einem Jahr bedroht ist, gefördert werden kann und auf Grund bestimmter Tatsachen anzunehmen ist, dass dadurch Daten des Beschuldigten ermittelt werden können.
 - 4. wenn auf Grund bestimmter Tatsachen zu erwarten ist, dass dadurch der Aufenthalt eines flüchtigen oder abwesenden Beschuldigten, der einer vorsätzlich begangenen, mit mehr als einjähriger Freiheitsstrafe bedrohten strafbaren Handlung dringend verdächtig ist, ermittelt werden kann.
-(2a) Auskunft über Vorratsdaten (§§ 102a und 102b TKG) ist in den Fällen des Abs. 2 Z 2 bis 4 zulässig.
+(Anm.: Abs. 2a aufgehoben durch VfGH, BGBl. I Nr. 44/2014)
 (3) Überwachung von Nachrichten ist zulässig,
 - 1. in den Fällen des Abs. 2 Z 1,
 - 2. in den Fällen des Abs. 2 Z 2, sofern der Inhaber der technischen Einrichtung, die Ursprung oder Ziel einer Übertragung von Nachrichten war oder sein wird, der Überwachung zustimmt,
