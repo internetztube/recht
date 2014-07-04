@@ -13,7 +13,7 @@ language_status: "official"
 # Gewebeentnahmeeinrichtungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40162042","since":"2014-04-23","amended_by":"BGBl. II Nr. 87/2014"} -->
+<!-- {"label":"§ 1","id":"NOR40163269","since":"2014-07-04","amended_by":"BGBl. II Nr. 168/2014"} -->
 
 **Anwendungsbereich und Begriffsbestimmungen**
 § 1. (1) Diese Verordnung findet Anwendung auf den Betrieb von Entnahmeeinrichtungen gemäß § 2 Z 14 des Gewebesicherheitsgesetzes (GSG), BGBl. I Nr. 49/2008, in der jeweils geltenden Fassung.
@@ -23,7 +23,9 @@ language_status: "official"
 - 2. Keimzellen: alle Gewebe und Zellen, die für die Verwendung zur medizinisch unterstützten Fortpflanzung bestimmt sind;
 - 3. entwicklungsfähige Zellen: befruchtete Eizellen und daraus entwickelte Zellen;
 - 4. Partnerspende: die Spende von Keimzellen von Personen verschiedenen Geschlechts, die in einer Ehe oder Lebensgemeinschaft leben;
-- 5. Standardarbeitsanweisung (SOP): eine schriftliche Anweisung zur Beschreibung der einzelnen Schritte eines spezifischen Verfahrens, einschließlich der zu verwendenden Materialien und Methoden sowie des erwarteten Endprodukts.
+- 5. Standardarbeitsanweisung (SOP): eine schriftliche Anweisung zur Beschreibung der einzelnen Schritte eines spezifischen Verfahrens, einschließlich der zu verwendenden Materialien und Methoden sowie des erwarteten Endprodukts;
+- 6. Quarantäne: den Status von entnommenen Geweben oder Zellen oder von physikalisch oder durch sonstige effektive Mittel isoliertem Gewebe in Erwartung einer Entscheidung über die Annahme oder Ablehnung;
+- 7. kritisch: mit möglichem Einfluss auf Qualität und/oder Sicherheit oder mit den Zellen und Geweben in Berührung kommend.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40162043","since":"2014-04-23","amended_by":"BGBl. II Nr. 87/2014"} -->
@@ -33,7 +35,7 @@ language_status: "official"
 (2) Die Entnahmeeinrichtungen haben über alle Schulungsmaßnahmen Aufzeichnungen zu führen, in denen insbesondere Datum, Dauer, Ort, Inhalt sowie sämtliche Vortragenden und Teilnehmenden angeführt sind. Die Durchführung jeder Schulungsveranstaltung ist durch die Unterschrift der/des Vortragenden sowie der Teilnehmerinnen/Teilnehmer zu bestätigen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40099014","since":"2008-06-14"} -->
+<!-- {"label":"§ 3","id":"NOR40163270","since":"2014-07-04","amended_by":"BGBl. II Nr. 168/2014"} -->
 
 **Auswahlkriterien für Spender**
 § 3. (1) Die Auswahlkriterien für Spender haben auf einer Risikoanalyse im Zusammenhang mit der Verwendung der spezifischen Zell- oder Gewebeart zu beruhen. Die Anzeichen für solche Risiken sind durch körperliche Untersuchung, Anamnese, Laboruntersuchungen, gegebenenfalls postmortale Untersuchung und sonstige geeignete Untersuchungen zu ermitteln.
@@ -56,6 +58,8 @@ language_status: "official"
 - 11. Impfung mit Lebendimpfstoff innerhalb der letzten vier Wochen, bei der ein Übertragungsrisiko für möglich gehalten wird, und
 - 12. Empfänger eines Xenotransplantats.
 (3) Verstorbene Spender sind bei unbekannter Todesursache von der Spende auszuschließen, sofern die Todesursache nicht nach der Entnahme durch Obduktion festgestellt wird.
+(3a) Verstorbene Kinder, deren Mütter mit HIV, Hepatitis-B, Hepatitis-C oder HTLV infiziert sind oder bei denen das Risiko einer solchen Infektion besteht, sind von der Spende auszuschließen, wenn sie während der vorangegangenen zwölf Monate von der Mutter gestillt wurden.
+(3b) Verstorbene Kinder, deren Mütter mit HIV infiziert sind, sind von der Spende auszuschließen, wenn das Risiko einer Infektionsübertragung nicht endgültig ausgeschlossen werden kann.
 (4) Allogene lebende Spender sind anhand ihres Gesundheitszustands und ihrer Anamnese auszuwählen, die gemäß Abs. 2 mittels eines Fragebogens und einer persönlichen Befragung durch einen Arzt erhoben werden. Diese Prüfung muss relevante Faktoren enthalten, die zur Identifizierung und zum Ausschluss von Personen beitragen können, deren Spende mit einem Gesundheitsrisiko für sie selbst oder für andere, z. B. durch das Risiko einer Krankheitsübertragung, verbunden sein könnte. Bei keiner Spende darf das Entnahmeverfahren ein ernstes Risiko für das Leben oder die Gesundheit des Spenders mit sich bringen noch darf das Entnahmeverfahren die medizinische Versorgung des Spenders beeinflussen oder beeinträchtigen. Bei der Spende von Nabelschnurblut oder Amnionmembran gilt dies sowohl für die Mutter als auch für das Kind.
 (5) Die Auswahlkriterien für allogene lebende Spender sind von der Gewebebank oder im Falle der Direktverwendung vom Anwender festzulegen und zu dokumentieren, und zwar auf der Grundlage der spezifischen zu spendenden Zellen oder Gewebe, zusammen mit dem körperlichen Zustand des Spenders, der Anamnese und den Ergebnissen der klinischen Untersuchungen und Labortests zur Ermittlung des Gesundheitszustands des Spenders. Je nach Art der zu spendenden Gewebe oder Zellen kann die Ergänzung um weitere spezifische Ausschlusskriterien notwendig sein.
 (6) Bei autologen lebenden Spendern sind die gleichen Auswahlkriterien und Mindestanforderungen an Laboruntersuchungen zu erfüllen wie bei einem allogenen lebenden Spender. Bei positiven Testergebnissen können die Gewebe bzw. Zellen oder daraus gewonnene Produkte gelagert, verarbeitet und reimplantiert werden, sofern geeignete isolierte Lagereinrichtungen vorhanden sind, um jegliches Risiko einer Kreuzkontamination mit anderen Transplantaten und/oder einer Kontamination mit Adventiv-Agenzien und/oder einer Verwechslung zu vermeiden.
@@ -188,7 +192,7 @@ zu verfügen.
 (2) Die Entnahmeeinrichtung muss weiters über SOPs für die Entnahme, Verpackung, Kennzeichnung und Weitergabe von Geweben und Zellen an die Gewebebank oder, im Falle der Direktverwendung von Geweben und Zellen, an die/den für ihre Verwendung verantwortliche/verantwortlichen Anwenderin/Anwender oder, im Falle von Gewebe- bzw. Zellproben, an das Labor für die Testdurchführung verfügen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40162047","since":"2014-04-23","amended_by":"BGBl. II Nr. 87/2014"} -->
+<!-- {"label":"§ 11","id":"NOR40163271","since":"2014-07-04","amended_by":"BGBl. II Nr. 168/2014"} -->
 
 **Auswahlkriterien für die Spender von Keimzellen**
 § 11. (1) Die Auswahlkriterien gemäß § 3 und Laboruntersuchungen gemäß § 4 gelten nicht für Spender bei der Partnerspende von Keimzellen zur Direktverwendung.
@@ -211,6 +215,7 @@ Darüber hinaus haben Urinproben bei Spenderinnen/Spendern von Keimzellen beim T
 - 3. HTLV-I-Antikörpertests sind bei Spendern vorzunehmen, die in Gebieten mit hoher Prävalenz leben oder aus solchen Gebieten stammen oder deren Sexualpartner oder Eltern aus solchen Gebieten stammen.
 - 4. Je nach der Vorgeschichte des Spenders und den Merkmalen der gespendeten Gewebe bzw. Zellen sind auf Grundlage einer Risikobewertung zusätzliche Tests durchzuführen.
 - 5. Die Serum- oder Plasmaproben sind zum Zeitpunkt jeder Spende zu entnehmen.
+- 6. Personen mit einem Übertragungsrisiko für in der Familie bekannte Erbkrankheiten sind von der Spende auszuschließen.
 
 ## § 11a
 <!-- {"label":"§ 11a","id":"NOR40162049","since":"2014-04-23","amended_by":"BGBl. II Nr. 87/2014"} -->
@@ -218,9 +223,11 @@ Darüber hinaus haben Urinproben bei Spenderinnen/Spendern von Keimzellen beim T
 § 11a. Für den Umgang mit entwicklungsfähigen Zellen gilt § 9 des Fortpflanzungsmedizingesetzes (FMedG), BGBl. Nr. 275/1992, in der jeweils geltenden Fassung.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40162048","since":"2014-04-23","amended_by":"BGBl. II Nr. 87/2014"} -->
+<!-- {"label":"§ 12","id":"NOR40163272","since":"2014-07-04","amended_by":"BGBl. II Nr. 168/2014"} -->
 
 **Bezugnahme auf Rechtsakte der Europäischen Union**
-§ 12. Durch diese Verordnung werden folgende Rechtsakte der Europäischen Union umgesetzt:
-- 1. die Richtlinie 2006/17/EG zur Durchführung der Richtlinie 2004/23/EG hinsichtlich technischer Vorschriften für die Spende, Beschaffung und Testung von menschlichen Geweben und Zellen, ABl. Nr. L 38 vom 09.02.2006 S. 40,
-- 2. die Richtlinie 2012/39/EU zur Änderung der Richtlinie 2006/17/EG hinsichtlich bestimmter technischer Vorschriften für die Testung menschlicher Gewebe und Zellen, ABl. Nr. L 327 vom 26.11.2012 S. 24.
+§ 12. Durch diese Verordnung werden folgende Richtlinien umgesetzt:
+- 1. die Richtlinie 2004/23/EG zur Festlegung von Qualitäts- und Sicherheitsstandards für die Spende, Beschaffung, Testung, Verarbeitung, Konservierung, Lagerung und Verteilung von menschlichen Geweben und Zellen, ABl. Nr. L 102 vom 07.04.2004 S. 48,
+- 2. die Richtlinie 2006/17/EG zur Durchführung der Richtlinie 2004/23/EG des Europäischen Parlaments und des Rates hinsichtlich technischer Vorschriften für die Spende, Beschaffung und Testung von menschlichen Geweben und Zellen, ABl. Nr. L 38 vom 09.02.2006 S. 40,
+- 3. die Richtlinie 2006/86/EG zur Umsetzung der Richtlinie 2004/23/EG des Europäischen Parlaments und des Rates hinsichtlich der Anforderungen an die Rückverfolgbarkeit, der Meldung schwerwiegender Zwischenfälle und unerwünschter Reaktionen sowie bestimmter technischer Anforderungen an die Kodierung, Verarbeitung, Konservierung, Lagerung und Verteilung von menschlichen Geweben und Zellen, ABl. Nr. L 294 vom 25.10.2006 S. 32, und
+- 4. die Richtlinie 2012/39/EU zur Änderung der Richtlinie 2006/17/EG hinsichtlich bestimmter technischer Vorschriften für die Testung menschlicher Gewebe und Zellen, ABl. Nr. L 327 vom 26.11.2012 S. 24.
