@@ -873,7 +873,7 @@ Im Fall der Z 4 hat der Bundesminister für Gesundheit einen Regierungskommissä
 § 80. Der Schriftwechsel der Apothekerkammer sowie ihrer Organe mit öffentlichen Behörden und Ämtern ist von den Stempel- und Rechtsgebühren befreit.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40150129","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 81","id":"NOR40163062","since":"2014-07-10","amended_by":"BGBl. I Nr. 46/2014"} -->
 
 **8. Abschnitt**
 **Schluss- und Übergangsbestimmungen**
@@ -891,9 +891,10 @@ Im Fall der Z 4 hat der Bundesminister für Gesundheit einen Regierungskommissä
 (8) Im Zeitpunkt des In-Kraft-Tretens dieses Gesetzes bestehende Verträge zwischen Apothekerkammer und Arbeitnehmern sowie Verträge mit sonstigen Vertragspartnern bleiben in Geltung.
 (9) Soweit dieses Bundesgesetz auf andere Bundesgesetzes verweist, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden. Soweit dieses Bundesgesetz auf Rechtsakte der Europäischen Union verweist, sind diese in ihrer im Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes geltenden Fassung anzuwenden.
 (10) Die §§ 40, 45, 46, 47, 56, 60 und 61 in der Fassung des Bundesgesetzes, BGBl. I Nr. 112/2007 treten mit 1. Jänner 2008 in Kraft.
-(11) Die §§ 2 und 2a samt Überschriften, § 10 Abs. 1(Anm.: richtig: Abs. 2) Z 3a, 4a und 4b, § 28 samt Überschrift, die Änderungen in den §§ 71, 76 und 77, die §§ 79 bis 79d samt Überschriften und 81 Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2009 treten mit 1. Jänner 2010 in Kraft.
+(11) Die §§ 2 und 2a samt Überschriften, § 10 Abs. 1 (Anm.: richtig: Abs. 2) Z 3a, 4a und 4b, § 28 samt Überschrift, die Änderungen in den §§ 71, 76 und 77, die §§ 79 bis 79d samt Überschriften und 81 Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2009 treten mit 1. Jänner 2010 in Kraft.
 (12) Die §§ 23 Abs. 1 und 2, 37 Abs. 2, 38 Abs. 2, § 81 Abs. 5a und Abs. 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2010 treten mit 1. Jänner 2011 in Kraft.
 (13) § 7 Abs. 7, § 9 Abs. 1, § 13 Abs. 1 Z 1, § 17 Abs. 4, § 32 Abs. 6, § 43 Abs. 2, § 45 Abs. 4, § 47 Abs. 3, § 48 Abs. 2 und 3, § 50, § 57 samt Überschrift, § 66 Abs. 2 und 3, § 68 Abs. 1, 3 und 4, § 69, § 70 Abs. 2 und 3, § 74 Abs. 4, § 79b Abs. 2, § 79c Abs. 7 und § 82 Z 2 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 treten mit 1. Jänner 2014 in Kraft. Die §§ 58 bis 65 samt Überschrift und § 75 samt Überschrift treten mit Ablauf des 31.12.2013 außer Kraft.
+(14) § 73 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 tritt mit 1. Jänner 2015 in Kraft.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40150130","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
