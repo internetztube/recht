@@ -117,7 +117,7 @@ language_status: "official"
 § 10. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40120557","since":"2010-08-19","amended_by":"BGBl. I Nr. 67/2010"} -->
+<!-- {"label":"§ 11","id":"NOR40163092","since":"2014-07-10","amended_by":"BGBl. I Nr. 46/2014"} -->
 
 § 11. (1) § 2 tritt mit 1. Jänner 1993 in Kraft.
 (2) § 2 in der Fassung des Bundesgesetzes BGBl. Nr. 185/1993 tritt mit 1. Jänner 1993 in Kraft.
@@ -127,6 +127,7 @@ language_status: "official"
 (6) § 2 Abs. 2 und 5, § 4 Abs. 2 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft.
 (7) § 1 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2009 tritt mit 1. April 2009 in Kraft.
 (8) § 1 Abs. 2 und 3, § 4 Abs. 1 und 1a sowie § 4 Abs. 2 Z 6 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2010 treten mit 1. Oktober 2010 in Kraft.
+(9) § 1 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl I Nr. 46/2014 tritt mit 1. Jänner 2015 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40123869","since":"2010-12-24"} -->
