@@ -401,21 +401,17 @@ language_status: "official"
 (4) Um Studierenden einen Studienabschluss gemäß Abs. 3 zu ermöglichen, kann das Board eine einmalig befristete Programmakkreditierung für die betroffenen Studien erteilen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40130549","since":"2012-03-01"} -->
+<!-- {"label":"§ 27","id":"NOR40163008","since":"2014-07-10","amended_by":"BGBl. I Nr. 45/2014"} -->
 
 **5. Abschnitt**
-**Registrierung grenzüberschreitender Studien**
-§ 27. (1) Bildungseinrichtungen, die in ihrem jeweiligen Herkunfts- bzw. Sitzstaat als postsekundär im Sinne des § 51 Abs. 2 Z 1 UG anerkannt sind, dürfen in Österreich ihre Studien durchführen, soweit diese in ihrem Herkunfts- bzw. Sitzstaat anerkannte Ausbildungen im Sinne des § 51 Abs. 2 Z 1 UG darstellen und diese Studien und akademischen Grade mit österreichischen Studien und akademischen Graden vergleichbar sind. Die Studien an Universitäten nach UG und der Universität für Weiterbildung Krems nach DUK-Gesetz 2004, am Institute of Science and Technology - Austria gemäß dem Bundesgesetz über das Institute of Science and Technology - Austria, BGBl. I Nr. 69/2006, und die Studien an öffentlichen und privaten Pädagogischen Hochschulen oder private Studienangebote nach Hochschulgesetz 2005, BGBl. I Nr. 30/2006 sowie Lehrgänge zur Weiterbildung nach FHStG, gelten auf Grund der genannten Bundesgesetze, die Studien an Privatuniversitäten und die Fachhochschul-Studiengänge aufgrund der Akkreditierung nach §§ 23 und 24 als registriert.
-(2) Eine Antrag stellende Bildungseinrichtung hat der Registrierungsstelle Folgendes vorzulegen:
-- 1. Urkunde über die Anerkennung als postsekundäre Bildungseinrichtung gemäß den Bestimmungen des Herkunfts- bzw. Sitzstaates;
-- 2. Nachweis über das Recht auf Durchführung von Studien im Ausmaß von mindestens sechs Semestern, bei denen die Zulassung die allgemeine Universitätsreife oder den Nachweis der künstlerischen Eignung voraussetzt, bzw. darauf aufbauende Studien sowie auf Verleihung akademischer Grade gemäß den Bestimmungen des Herkunfts- bzw. Sitzstaates;
-- 3. Anführung der in Österreich oder in Zusammenarbeit mit österreichischen Einrichtungen geplanten Studien samt den Studienplänen und den akademischen Graden;
-- 4. Bestätigung der für Hochschulwesen zuständigen Behörde des Herkunfts- bzw. Sitzstaates, dass die in Österreich angebotenen Studien und die entsprechenden akademischen Grade gemäß Z 3 im Herkunfts- bzw. Sitzstaat volle rechtliche Wirkung entfalten.
-(3) Registrierungsstelle ist die zuständige Bundesministerin oder der zuständige Bundesminister. Auf das Verfahren sind das AVG und das Zustellgesetz anzuwenden. § 25 Abs. 6 gilt sinngemäß.
-(4) Die Registrierungsstelle hat die vorgelegten Unterlagen zu überprüfen. Sind die Nachweise vollständig, echt und richtig, ist die ausländische postsekundäre Bildungseinrichtung zu registrieren. Registrierte Bildungseinrichtungen dürfen den Studienbetrieb in Österreich aufnehmen und durchführen.
-(5) Soferne die im Abs. 1 und 2 angeführten Nachweise nicht vorgelegt werden oder die dort genannten Voraussetzungen nicht erfüllt sind, ist die Aufnahme des Studienbetriebs zu untersagen. Das Anbieten der betreffenden Studien in Österreich ist in diesem Fall nicht zulässig.
-(6) Die Registrierungsstelle hat ein Verzeichnis der registrierten Bildungseinrichtungen und Studien zu führen und auf dem neuesten Stand zu halten. Dieses Verzeichnis ist von der Registrierungsstelle in geeigneter Weise zu veröffentlichen.
-(7) Mit der Registrierung der Studien durch die Registrierungsstelle ist keine Feststellung der Gleichwertigkeit mit österreichischen Studien und entsprechenden österreichischen akademischen Graden verbunden. Die Studien und akademischen Grade gelten als solche des Herkunfts- bzw. Sitzstaates der Bildungseinrichtung.
+**Grenzüberschreitende Studien**
+§ 27. (1) Bildungseinrichtungen, die in ihrem jeweiligen Herkunfts- bzw. Sitzstaat als postsekundär im Sinne des § 51 Abs. 2 Z 1 UG anerkannt sind, dürfen in Österreich ihre Studien durchführen, soweit diese in ihrem Herkunfts- bzw. Sitzstaat anerkannte Ausbildungen im Sinne des § 51 Abs. 2 Z 1 UG darstellen und diese Studien und akademischen Grade mit österreichischen Studien und akademischen Graden vergleichbar sind. Die Durchführung der Studien ist zu melden. Die Studien an Universitäten nach UG und der Universität für Weiterbildung Krems nach DUK-Gesetz 2004, am Institute of Science and Technology Austria gemäß dem Bundesgesetz über das Institute of Science and Technology Austria, BGBl. I Nr. 69/2006, und die Studien an öffentlichen und privaten Pädagogischen Hochschulen oder private Studienangebote nach Hochschulgesetz 2005, BGBl. I Nr. 30/2006 sowie Lehrgänge zur Weiterbildung nach FHStG, unterliegen auf Grund der genannten Bundesgesetze, die Studien an Privatuniversitäten und die Fachhochschul-Studiengänge aufgrund der Akkreditierung nach §§ 23 und 24 keiner Meldepflicht. Das Anbieten von Studien, welche mit österreichischen Studien nicht vergleichbar sind, ist unzulässig. Bildungseinrichtungen, die in ihrem jeweiligen Herkunfts- bzw. Sitzstaat nicht als postsekundär im Sinne des § 51 Abs. 2 Z 1 UG anerkannt sind, dürfen Studien in Österreich nicht anbieten.
+(2) Mit der Meldung sind Urkunden vorzulegen, aus denen hervorgeht, dass die Bildungseinrichtung in ihrem jeweiligen Herkunfts- bzw. Sitzstaat als postsekundär im Sinne des § 51 Abs. 2 Z 1 UG anerkannt ist sowie die Rechtsgrundlage dieser Anerkennung und der Anerkennung des jeweiligen Studiums im Herkunfts- bzw. Sitzstaat.
+(3) Meldestelle ist die Agentur für Qualitätssicherung und Akkreditierung Austria.
+(4) Soferne die in Abs. 1 und 2 angeführten Nachweise nicht vorgelegt werden oder die dort genannten Voraussetzungen nicht erfüllt sind, ist die Aufnahme des Studienbetriebs bzw. das Anbieten der betreffenden Studien in Österreich nicht zulässig.
+(5) Sofern ausländische Studien in Zusammenarbeit mit österreichischen Bildungseinrichtungen angeboten werden sollen, benötigen diese vor Aufnahme des Studienbetriebs eine Bestätigung der Agentur für Qualitätssicherung und Akkreditierung Austria, mit der sichergestellt wird, dass die an der österreichischen Bildungseinrichtung angebotenen Leistungen bzw. Anteile an den ausländischen Studien internationalen akademischen Standards entsprechen. Die Bestätigung wird auf der Grundlage einer externen Evaluierung durch die Agentur für Qualitätssicherung und Akkreditierung Austria gemäß internationaler Standards erteilt. § 20 findet auf das Verfahren zur Ausstellung der Bestätigung sinngemäß Anwendung.
+(6) Die Meldestelle hat ein Verzeichnis der gemeldeten Bildungseinrichtungen und Studien zu führen und auf dem neuesten Stand zu halten. Die Bundesministerin oder der Bundesminister ist darüber regelmäßig zu informieren.
+(7) Mit der Aufnahme in das Verzeichnis gemäß Abs. 6 ist keine Feststellung der Gleichwertigkeit mit österreichischen Studien und entsprechenden österreichischen akademischen Graden verbunden. Die Studien und akademischen Grade gelten als solche des Herkunfts- bzw. Sitzstaates der Bildungseinrichtung.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40130550","since":"2012-03-01"} -->
@@ -484,11 +480,11 @@ language_status: "official"
 (7) Die Ombudsstelle hat jährlich einen Bericht über ihre Tätigkeit zu erstellen. Der Bericht für das jeweils vorangegangene Studienjahr ist bis spätestens 15. Dezember eines jeden Jahres der zuständigen Bundesministerin oder dem zuständigen Bundesminister und dem Nationalrat vorzulegen. Dieser Bericht ist zu veröffentlichen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40130554","since":"2012-03-01"} -->
+<!-- {"label":"§ 32","id":"NOR40163009","since":"2014-07-10","amended_by":"BGBl. I Nr. 45/2014"} -->
 
 **9. Abschnitt**
 **Strafbestimmung**
-§ 32. Wer vorsätzlich oder grob fahrlässig einen Studiengang oder eine Bildungseinrichtung, die nach den Bestimmungen dieses Bundesgesetzes zu akkreditieren oder zu registrieren ist, ohne Vorliegen einer entsprechenden Akkreditierung oder Registrierung betreibt oder dem Hochschulwesen eigentümliche Bezeichnungen oder akademische Grade, ohne nach den Bestimmungen dieses Bundesgesetzes dazu berechtigt zu sein, verleiht, vermittelt oder führt, begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung, die von der örtlich zuständigen Bezirksverwaltungsbehörde mit einer Geldstrafe von bis zu 25.000 Euro zu bestrafen ist.
+§ 32. Wer vorsätzlich oder grob fahrlässig einen Studiengang oder eine Bildungseinrichtung, die nach den Bestimmungen dieses Bundesgesetzes zu akkreditieren ist oder in das Verzeichnis gemäß § 27 Abs. 6 aufgenommen sein muss, ohne Vorliegen einer entsprechenden Akkreditierung oder Aufnahme in das entsprechende Verzeichnis betreibt oder dem Hochschulwesen eigentümliche Bezeichnungen oder akademische Grade, ohne nach den Bestimmungen dieses Bundesgesetzes dazu berechtigt zu sein, verleiht, vermittelt oder führt, begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung, die von der örtlich zuständigen Bezirksverwaltungsbehörde mit einer Geldstrafe von bis zu 25.000 Euro zu bestrafen ist.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40130555","since":"2012-03-01"} -->
@@ -527,12 +523,13 @@ language_status: "official"
 (6) Bildungseinrichtungen, die am 1. Juli 2014 Studien im Sinne des § 27 Abs. 5 anbieten, haben bis längstens 31. Dezember 2015 die Bestätigung gemäß § 27 Abs. 5 beizubringen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40150660","since":"2013-05-24","amended_by":"BGBl. I Nr. 79/2013"} -->
+<!-- {"label":"§ 37","id":"NOR40163011","since":"2014-07-10","amended_by":"BGBl. I Nr. 45/2014"} -->
 
 **Inkrafttreten**
 § 37. (1) Die §§ 4 bis 13 und § 36 Abs. 1 dieses Bundesgesetzes treten mit Ablauf des Tages der Freigabe zur Abfrage im Rechtsinformationssystem des Bundes in Kraft.
 (2) Alle anderen Bestimmungen dieses Bundesgesetzes treten mit 1. März 2012 in Kraft.
 (3) § 25 und § 30 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
+(4) § 11 Abs. 1 in der Fassung des Bundesgesetzes BGBl I Nr. 45/2014 tritt mit 1. Juli 2015 in Kraft.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40153060","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
