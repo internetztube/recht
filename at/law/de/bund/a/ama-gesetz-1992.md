@@ -663,7 +663,7 @@ zu bedecken.
 (3) Die AMA ist nach Maßgabe ihrer Zuständigkeit von den Verwaltungsbehörden und Gerichten über den Ausgang der bei ihnen auf Grund dieser Bestimmung anhängigen Strafverfahren zu verständigen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40153607","since":"2013-08-07","amended_by":"BGBl. I Nr. 177/2013"} -->
+<!-- {"label":"§ 43","id":"NOR40163080","since":"2014-07-10","amended_by":"BGBl. I Nr. 46/2014"} -->
 
 **Inkrafttreten**
 § 43. (1) Dieses Bundesgesetz tritt
@@ -687,7 +687,8 @@ zu bedecken.
 - 18. (Verfassungsbestimmung) hinsichtlich des § 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2013 mit dem der Kundmachung folgenden Tag,
 - 19. hinsichtlich der § 14 Abs. 5, § 21d Abs. 4 und 6, § 21j Abs. 3, § 31 Abs. 2, § 40 Abs. 9, § 42a Abs. 1 und § 43 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2013 mit dem der Kundmachung folgenden Tag,
 - 20. hinsichtlich der § 21b Z 14 bis 17, § 21c Abs. 1 Z 8 und 9, § 21c Abs. 3, § 21d Abs. 1, § 21d Abs. 2 Z 18, § 21d Abs. 3 und 5, § 21e Abs. 1 Z 9, § 21f Abs. 1 Z 5 und 6, § 21f Abs. 2, § 21g Abs. 1 und 1a, § 21h Abs. 1 und § 21k Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2013 mit 1. August 2013 und
-- 21. hinsichtlich der § 21b Z 8, § 21d Abs. 2 Z 7, 9 und 10, § 21f Abs. 1 Z 4, § 21i Abs. 2 und 3 und § 29 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2013 mit 1. Jänner 2014 in Kraft.
+- 21. hinsichtlich der § 21b Z 8, § 21d Abs. 2 Z 7, 9 und 10, § 21f Abs. 1 Z 4, § 21i Abs. 2 und 3 und § 29 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2013 mit 1. Jänner 2014 in Kraft,
+- 22. hinsichtlich § 22 Abs. 8 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 mit 1. Jänner 2015 in Kraft.
 in Kraft.
 (2) Die für die Errichtung erforderlichen Maßnahmen können bereits ab der Verlautbarung dieses Bundesgesetzes getroffen werden. Die für die ordnungsgemäße Abwicklung der Aufgaben der AMA notwendigen Verordnungen können ab der Verlautbarung dieses Bundesgesetzes erlassen werden, sie treten jedoch mit Ausnahme der Geschäftsordnung frühestens mit 1. Juli 1993 in Kraft. Die Geschäftsordnung kann bereits ab 1. Oktober 1992 in Kraft treten.
 (3) Verordnungen gemäß § 21d können ab dem Tag der Verlautbarung dieses Bundesgesetzes erlassen werden. Sie treten jedoch frühestens mit 1. November 1994 in Kraft.
