@@ -2992,6 +2992,12 @@ in Kraft.
 **Schlussbestimmung zu Art. 14 des Bundesgesetzes BGBl. I Nr. 81/2013**
 § 233. Die Berichterstattung durch die Österreichische Ärztekammer gemäß § 117b Abs. 1 Z 21 lit. e in der Fassung BGBl. I Nr. 81/2013 hat erstmals spätestens zum 31. März 2015 zu erfolgen.
 
+## § 234
+<!-- {"label":"§ 234","id":"NOR40163053","since":"2014-07-10","amended_by":"BGBl. I Nr. 46/2014"} -->
+
+**Schlussbestimmungen zu Art. 13 des Bundesgesetzes BGBl. I Nr. 46/2014**
+§ 234. Die §§ 87 Abs. 4 und 130 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 treten mit 1. Jänner 2015 in Kraft.
+
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40094009","since":"2007-12-29"} -->
 
