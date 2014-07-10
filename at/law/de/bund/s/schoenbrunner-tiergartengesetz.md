@@ -66,6 +66,11 @@ language_status: "official"
 § 6. (1) Das Bundesrechenamt hat die ihm obliegenden Aufgaben für die im § 5 Abs. 1 Z 1 bis 3 genannten Bundesbediensteten auf Verlangen der Gesellschaft weiterhin, längstens jedoch bis zum 31. Dezember 1995, wahrzunehmen. Die Haushaltsverrechnung des Bundes für das Schönbrunner Tiergartenamt sowie die Besoldung der Beamten sind vom Bundesrechenamt mitzubesorgen.
 (2) Pensionsbehörde für die im § 5 Abs. 1 Z 2 genannten Beamten, welche in den Ruhestand treten, ist das Bundesrechenamt.
 
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40163072","since":"2014-07-10","amended_by":"BGBl. I Nr. 46/2014"} -->
+
+§ 6a. § 1 Abs. 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 tritt mit 1. Jänner 2015 in Kraft.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12082196","since":"1994-02-18","amended_by":"BGBl. Nr. 117/1994"} -->
 
