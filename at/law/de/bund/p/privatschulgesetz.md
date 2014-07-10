@@ -142,7 +142,7 @@ Werden die im § 11 Abs. 2 genannten Voraussetzungen nicht mehr voll erfüllt, s
 - c) auf die Schule finden die für die entsprechenden öffentlichen Schulen geltenden schulrechtlichen Vorschriften Anwendung, soweit gesetzlich nicht anderes bestimmt ist und soweit sie nicht die Errichtung, Erhaltung und Auflassung, die Sprengel und das Schulgeld betreffen. Bei der Anwendung von landesgesetzlichen Vorschriften betreffend die äußere Organisation der öffentlichen Pflichtschulen treten an die Stelle der dort vorgesehenen Behördenzuständigkeiten jene des § 23.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40098892","since":"2008-06-05","amended_by":"BGBl. I Nr. 71/2008"} -->
+<!-- {"label":"§ 14","id":"NOR40163036","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **§ 14. Verleihung des Öffentlichkeitsrechtes.**
 (1) Privatschulen, die gemäß § 11 eine gesetzlich geregelte Schulartbezeichnung führen, ist das Öffentlichkeitsrecht zu verleihen, wenn
@@ -150,7 +150,7 @@ Werden die im § 11 Abs. 2 genannten Voraussetzungen nicht mehr voll erfüllt, s
 - b) der Unterrichtserfolg jenem an einer gleichartigen öffentlichen Schule entspricht.
 (2) Privatschulen, die keiner öffentlichen Schulart entsprechen, ist das Öffentlichkeitsrecht zu verleihen, wenn
 - a) die Voraussetzungen nach Abs. 1 lit. a vorliegen,
-- b) die Organisation, der Lehrplan und die Ausstattung der Schule sowie die Lehrbefähigung des Leiters und der Lehrer mit einem vom Bundesminister für Unterricht, Kunst und Kultur erlassenen oder genehmigten Organisationsstatut übereinstimmen und
+- b) die Organisation, der Lehrplan und die Ausstattung der Schule sowie die Lehrbefähigung des Leiters und der Lehrer mit einem vom zuständigen Bundesminister erlassenen oder genehmigten Organisationsstatut übereinstimmen und
 - c) die Privatschule sich hinsichtlich ihrer Unterrichtserfolge bewährt hat.
 (3) Bei Gebietskörperschaften, gesetzlich anerkannten Kirchen und Religionsgesellschaften und sonstigen Körperschaften des öffentlichen Rechts wird die Erfüllung der Voraussetzungen des Abs. 1 lit. a und des Abs. 2 lit. a von Gesetzes wegen angenommen.
 
@@ -233,11 +233,11 @@ ist sie hinsichtlich der Subventionierung auf Antrag der betreffenden gesetzlich
 (2) Die Aufsicht über private Schülerheime erstreckt sich auf die im § 10 Abs. 2 vorgesehenen Maßnahmen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40150807","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 23","id":"NOR40163037","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **§ 23. Behördenzuständigkeit.**
-(1) Zuständige Schulbehörde im Sinne dieses Bundesgesetzes ist, soweit Abs. 2 nicht anderes bestimmt, der örtlich zuständige Landesschulrat. Sachlich in Betracht kommende Oberbehörde ist der Bundesminister für Unterricht, Kunst und Kultur.
-(2) Der Bundesminister für Unterricht, Kunst und Kultur ist zuständig
+(1) Zuständige Schulbehörde im Sinne dieses Bundesgesetzes ist, soweit Abs. 2 nicht anderes bestimmt, der örtlich zuständige Landesschulrat. Sachlich in Betracht kommende Oberbehörde ist der zuständige Bundesminister.
+(2) Der zuständige Bundesminister ist zuständig
 - a) für die Angelegenheiten der in private Pädagogische Hochschulen eingegliederten Praxisschulen,
 - b) für die Verleihung und den Entzug des Öffentlichkeitsrechtes,
 - c) für die Subventionierung von Privatschulen gemäß § 21 mit Ausnahme der nach Abs. 5 zu beurteilenden Zuständigkeiten für die einzelne Zuweisung von Lehrern.
@@ -300,7 +300,7 @@ Im Zeitpunkte des Inkrafttretens dieses Bundesgesetzes bestehende Privatschulen,
 - c) die §§ 187 bis 203 der Verordnung des Ministeriums für Kultus und Unterricht vom 29. September 1905, RGBl. Nr. 159 (Schul- und Unterrichtsordnung für allgemeine Volksschulen und für Bürgerschulen).
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40150808","since":"2013-05-24","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 29","id":"NOR40163038","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **§ 29.**
 (1) Dieses Bundesgesetz tritt am 1. November 1962 in Kraft.
@@ -311,9 +311,12 @@ Im Zeitpunkte des Inkrafttretens dieses Bundesgesetzes bestehende Privatschulen,
 (4) § 14 Abs. 2 lit. b, § 23 Abs. 2 und 4 sowie § 30 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2008 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (5) § 19 Abs. 1 lit. b, § 21 Abs. 2, § 23 Abs. 3 und § 27 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2012 tritt mit 1. September 2012 in Kraft.
 (6) § 23 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2013 tritt mit 1. Jänner 2014 in Kraft.
+(7) Die nachstehend genannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2014 treten wie folgt in bzw. außer Kraft:
+- 1. § 14 Abs. 2 lit. b, § 23 Abs. 1 und 2 sowie § 30 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. § 23 Abs. 3 tritt mit 1. August 2014 in Kraft; gleichzeitig tritt § 23 Abs. 4 außer Kraft.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40098898","since":"2008-06-05","amended_by":"BGBl. I Nr. 71/2008"} -->
+<!-- {"label":"§ 30","id":"NOR40163039","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **§ 30.**
-Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Unterricht, Kunst und Kultur betraut.
+Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Bildung und Frauen betraut.
