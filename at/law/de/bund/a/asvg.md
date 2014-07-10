@@ -10545,6 +10545,14 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 **Schlussbestimmung zu Art. 34 des Bundesgesetzes BGBl. I Nr. 40/2014**
 § 683. § 8 Abs. 1 Z 2 lit. j in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2014 tritt rückwirkend mit 1. Jänner 2014 in Kraft.
 
+## § 684
+<!-- {"label":"§ 684","id":"NOR40163075","since":"2014-07-10","amended_by":"BGBl. I Nr. 46/2014"} -->
+
+**Schlussbestimmungen zu Art. 7 des Bundesgesetzes BGBl. I Nr. 46/2014**
+§ 684. (1) Die §§ 31 Abs. 3 Z 9, 460b Abs. 1 und 460c zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 treten mit 1. Jänner 2015 in Kraft.
+(2) § 669 Abs. 7 tritt mit Ablauf des 31. Dezember 2014 außer Kraft.
+(3) § 460c zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 ist auf BezieherInnen von Leistungen, für die nach dem Pensionsrecht der Dienstordnungen keine kollektivvertragliche Pensionseinkommensgrenze gilt, so anzuwenden, dass an die Stelle der Prozentsätze von 50% und 80% die Prozentsätze von 35% und 70% sowie an die Stelle der Prozentsätze von 3,3%, 4,5% und 9,0% die Prozentsätze von 3,5%, 5,0% und 10% treten.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 

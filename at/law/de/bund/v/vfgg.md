@@ -843,7 +843,7 @@ Es dürfen nur solche Handlungen vorgenommen oder Anordnungen und Entscheidungen
 - 2. zwischen einem Landesvolksanwalt und der Landesregierung oder einem Mitglied der Landesregierung über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Landesvolksanwalts regeln (Art. 148i Abs. 2 B-VG).
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40153315","since":"2013-08-01","amended_by":"BGBl. I Nr. 122/2013"} -->
+<!-- {"label":"§ 94","id":"NOR40163055","since":"2014-07-10","amended_by":"BGBl. I Nr. 46/2014"} -->
 
 **3. Teil**
 **Schlussbestimmungen**
@@ -882,6 +882,7 @@ Es dürfen nur solche Handlungen vorgenommen oder Anordnungen und Entscheidungen
 (27) In der Fassung des Art. 5 des Bundesgesetzes BGBl. I Nr. 122/2013 treten in Kraft:
 - 1. § 12 Abs. 5, § 66 Z 1 und § 87 Abs. 1 mit 1. Jänner 2014;
 - 2. die sonstigen Bestimmungen mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes.
+(28) § 5h Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 tritt am 1. Jänner 2015 in Kraft und ist auch auf Personen anzuwenden, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits Ruhe(Versorgungs)bezüge nach den §§ 5b bis 5g dieses Bundesgesetzes bezogen haben.
 
 ## § 94a
 <!-- {"label":"§ 94a","id":"NOR40139463","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
