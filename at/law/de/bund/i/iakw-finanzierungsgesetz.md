@@ -121,3 +121,8 @@ language_status: "official"
 <!-- {"label":"§ 15","id":"NOR12007547","since":"1985-07-01","amended_by":"BGBl. Nr. 223/1985"} -->
 
 § 15. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 3 lit. d der Bundesminister für Bauten und Technik, hinsichtlich des § 1 der Bundesminister für Bauten und Technik im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen betraut.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40163084","since":"2014-07-10","amended_by":"BGBl. I Nr. 46/2014"} -->
+
+§ 16. § 2 Abs. 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 tritt mit 1. Jänner 2015 in Kraft.
