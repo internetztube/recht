@@ -168,7 +168,7 @@ einzurichten.
 (2) (Grundsatzbestimmung) Soweit § 7 des Burgenländischen Landesschulgesetzes 1937 Bestimmungen der äußeren Schulorganisation enthält, ist er außer Kraft zu setzen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40138436","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 19","id":"NOR40163019","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 § 19. (Anm.: Abs. 1 durch Art. 2 § 2 Abs. 2 Z 53, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (2) Der § 2 Abs. 1, die §§ 3 bis 5, 8, 9, 12 bis 17 und der § 18 Abs. 1 treten mit 1. September 1994 in Kraft.
@@ -179,10 +179,13 @@ einzurichten.
 (5) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2012 treten wie folgt in Kraft:
 - 1. Die Überschrift des 3. Abschnitts, § 8 Abs. 1 und 2, § 9 Abs. 1 sowie § 13 Abs. 2 treten mit 1. September 2012 in Kraft,
 - 2. (Grundsatzbestimmung) §§ 10 und 11 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2012 in Kraft zu setzen.
+(6) Die nachstehend genannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2014 treten wie folgt in Kraft:
+- 1. § 20 Abs. 2 und 3 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. § 16 Abs. 3 tritt mit 1. August 2014 in Kraft.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12127960","since":"1998-08-19","amended_by":"BGBl. I Nr. 136/1998"} -->
+<!-- {"label":"§ 20","id":"NOR40163020","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 § 20. (1) (Verfassungsbestimmung) Mit der Vollziehung des § 1 und des § 19 Abs. 1 dieses Bundesgesetzes ist die Bundesregierung betraut.
-(2) Mit der Vollziehung des § 2 Abs. 1, der §§ 3 bis 5, 8, 9, 12 bis 17 und des § 18 Abs. 1 dieses Bundesgesetzes ist der Bundesminister für Unterricht und kulturelle Angelegenheiten betraut.
-(3) Mit der Wahrnehmung der dem Bund gemäß Art. 14 Abs. 8 des Bundes-Verfassungsgesetzes zustehenden Rechte ist der Bundesminister für Unterricht und kulturelle Angelegenheiten betraut.
+(2) Mit der Vollziehung des § 2 Abs. 1, der §§ 3 bis 5, 8, 9, 12 bis 17 und des § 18 Abs. 1 dieses Bundesgesetzes ist der Bundesminister für Bildung und Frauen betraut.
+(3) Mit der Wahrnehmung der dem Bund gemäß Art. 14 Abs. 8 des Bundes-Verfassungsgesetzes zustehenden Rechte ist der Bundesminister für Bildung und Frauen betraut.
