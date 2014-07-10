@@ -79,18 +79,18 @@ Die jungen Menschen sollen zu gesunden, arbeitstüchtigen, pflichttreuen und ver
 (4) (Grundsatzbestimmung) Die Bestimmungen des Abs. 1 und 2 gelten für öffentliche Pflichtschulen, die keine Praxisschulen gemäß § 33a Abs. 1 sind, als Grundsatzbestimmungen. Die nach dem Ausführungsgesetz zuständige Behörde hat vor der Festlegung der Geschlechtertrennung den Schulerhalter und die zuständige Schulbehörde (Kollegium) zu hören.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12118550","since":"1994-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
+<!-- {"label":"§ 5","id":"NOR40163181","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **§ 5. Schulgeldfreiheit.**
 (1) Außer der durch andere gesetzliche Vorschriften vorgesehenen Schulgeldfreiheit an öffentlichen Pflichtschulen ist auch der Besuch der sonstigen unter dieses Bundesgesetz fallenden öffentlichen Schulen unentgeltlich.
 (2) Von der Schulgeldfreiheit gemäß Abs. 1 sind ausgenommen:
 - 1. Lern- und Arbeitsmittelbeiträge und
-- 2. Beiträge für die Unterbringung, Verpflegung und Betreuung in öffentlichen Schülerheimen sowie im Betreuungsteil (ausgenommen die Lernzeiten gemäß § 8 lit. i sublit. aa und bb) öffentlicher ganztägiger Schulformen.
+- 2. Beiträge für die Unterbringung, Verpflegung und Betreuung in öffentlichen Schülerheimen sowie im Betreuungsteil (ausgenommen die Lernzeiten gemäß § 8 lit. j sublit. aa und bb) öffentlicher ganztägiger Schulformen.
 Sonstige Schulgebühren dürfen nicht eingehoben werden.
 (3) Die Beiträge für Schülerheime und den Betreuungsteil ganztägiger Schulformen gemäß Abs. 2 Z 2 sind durch Verordnung festzulegen, wobei diese höchstens kostendeckend sein dürfen, auf die finanzielle Leistungsfähigkeit der Schüler und der Unterhaltspflichtigen Bedacht zu nehmen ist und eine Durchschnittsberechnung für alle in Betracht kommenden Schularten zulässig ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40150838","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 6","id":"NOR40163200","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **Lehrpläne**
 § 6. (1) Der zuständige Bundesminister hat für die in diesem Bundesgesetz geregelten Schulen, Lehrpläne (einschließlich der Betreuungspläne für ganztägige Schulformen) durch Verordnung festzusetzen. Die Landesschulräte sind vor Erlassung solcher Verordnungen zu hören. Der zuständige Bundesminister hat die einzelnen Schulen zu ermächtigen, in einem vorzugebenden Rahmen Lehrplanbestimmungen nach den örtlichen Erfordernissen sowie im Rahmen von Schulkooperationen auf Grund dieses Bundesgesetzes zu erlassen (schulautonome Lehrplanbestimmungen), soweit dies unter Bedachtnahme auf die Bildungsaufgabe der einzelnen Schularten (Schulformen, Fachrichtungen), auf deren Berechtigungen sowie auf die Erhaltung der Übertrittsmöglichkeiten im Rahmen derselben Schulart (Schulform, Fachrichtung) und der Übertrittsmöglichkeiten im Sinne des § 3 Abs. 1 vertretbar ist. Sofern Schulen schulautonome Lehrplanbestimmungen erlassen haben, bei denen über die einzelne Schule hinausgehende Interessen der Schüler und Erziehungsberechtigten nicht in ausreichendem Maße berücksichtigt worden sind, haben die zuständigen Schulbehörden die schulautonomen Lehrplanbestimmungen im erforderlichen Ausmaß aufzuheben und erforderlichenfalls entsprechende zusätzliche Lehrplanbestimmungen zu erlassen. Für Berufsschulen können bei Bedarf die zusätzlichen Lehrplanbestimmungen statt von den einzelnen Schulen von den Landesschulräten erlassen werden. Der Bundesminister kann bei Bedarf bestimmen, dass zusätzliche Lehrplanbestimmungen statt von den einzelnen Schulen von den Landesschulräten zu erlassen sind; für Berufsschulen kann diese Ermächtigung generell, für die anderen Schularten nur in bestimmten Angelegenheiten erfolgen.
@@ -101,7 +101,7 @@ Sonstige Schulgebühren dürfen nicht eingehoben werden.
 - d) die Aufteilung des Lehrstoffes auf die einzelnen Schulstufen, soweit dies im Hinblick auf die Bildungsaufgabe der betreffenden Schulart (Schulform, Fachrichtung) sowie die Übertrittsmöglichkeiten erforderlich ist und
 - e) die Gesamtstundenzahl und das Stundenausmaß der einzelnen Unterrichtsgegenstände (Stundentafel),
 - f) soweit es schulautonome Lehrplanbestimmungen erfordern, sind Kernanliegen in den Bildungs- und Lehraufgaben oder den didaktischen Grundsätzen oder im Lehrstoff zu umschreiben.
-(3) Die Erlassung schulautonomer Lehrplanbestimmungen obliegt dem Schulforum bzw. dem Schulgemeinschaftsausschuss. Die schulautonomen Lehrplanbestimmungen sind durch Anschlag an der betreffenden Schule auf die Dauer eines Monats kundzumachen; nach Ablauf des Monats sind sie bei der Schulleitung zu hinterlegen. Auf Verlangen ist Schülern und Erziehungsberechtigten, an Berufsschulen auch den Lehrberechtigten Einsicht zu gewähren. Schulautonome Lehrplanbestimmungen sind der zuständige Schulbehörde zur Kenntnis zu bringen. Die zuständigen Schulbehörde hat die schulautonomen Lehrplanbestimmungen aufzuheben, wenn sie nicht der Ermächtigung (Abs. 1) entsprechen. Der zuständige Bundesminister hat in den Lehrplänen gemäß Abs. 1 Lehrplanbestimmungen für die Fälle der Aufhebung von schulautonomen Lehrplanbestimmungen und den Fall der Nichterlassung schulautonomer Lehrplanbestimmungen vorzusehen.
+(3) Die Erlassung schulautonomer Lehrplanbestimmungen obliegt dem Schulforum bzw. dem Schulgemeinschaftsausschuss. Die schulautonomen Lehrplanbestimmungen sind durch Anschlag an der betreffenden Schule auf die Dauer eines Monats kundzumachen; nach Ablauf des Monats sind sie bei der Schulleitung zu hinterlegen. Auf Verlangen ist Schülern und Erziehungsberechtigten, an Berufsschulen auch den Lehrberechtigten Einsicht zu gewähren. Schulautonome Lehrplanbestimmungen sind der zuständigen Schulbehörde zur Kenntnis zu bringen. Die zuständige Schulbehörde hat die schulautonomen Lehrplanbestimmungen aufzuheben, wenn sie nicht der Ermächtigung (Abs. 1) entsprechen. Der zuständige Bundesminister hat in den Lehrplänen gemäß Abs. 1 Lehrplanbestimmungen für die Fälle der Aufhebung von schulautonomen Lehrplanbestimmungen und den Fall der Nichterlassung schulautonomer Lehrplanbestimmungen vorzusehen.
 (4) Welche Unterrichtsgegenstände (Pflichtgegenstände, alternative Pflichtgegenstände, verbindliche Übungen, Freigegenstände, unverbindliche Übungen) in den Lehrplänen vorzusehen sind, wird im II. Hauptstück für die einzelnen Schularten festgesetzt. Im Lehrplan kann bestimmt werden, daß zwei oder mehrere der im II. Hauptstück angeführten Pflichtgegenstände als alternative oder als zusammengefaßte Pflichtgegenstände zu führen sind. Überdies können bei Unterrichtsgegenständen, die eine zusammengesetzte Bezeichnung haben, die Teile gesondert oder in Verbindung mit anderen solchen Teilen geführt werden. Darüber hinaus können in den Lehrplänen auch weitere Unterrichtsgegenstände als Freigegenstände (auch Freigegenstände für besonders begabte und interessierte Schüler mit entsprechenden Anforderungen) und unverbindliche Übungen sowie ein Förderunterricht vorgesehen werden. Ferner kann in den Lehrplänen für Schulen für Berufstätige die Einbeziehung von Formen des Fernunterrichtes insoweit vorgesehen werden, als dies zur Erleichterung des Besuches dieser Schulen ohne Einschränkung des Bildungszieles zweckmäßig ist. Weiters können auf Grund der Aufgaben der einzelnen Schularten sowie der österreichischen Schule (§ 2) durch schulautonome Lehrplanbestimmungen im Rahmen der Ermächtigung (Abs. 1) zusätzlich zu den im II. Hauptstück genannten Unterrichtsgegenständen weitere Pflichtgegenstände und verbindliche Übungen festgelegt werden.
 (4a) Betreuungspläne sind für die gegenstandsbezogene und individuelle Lernzeit ganztägiger Schulformen festzusetzen. Hiebei ist festzulegen, daß die Lernzeit der Festigung und Förderung der Unterrichtsarbeit im Unterrichtsteil, nicht jedoch der Erarbeitung neuer Lehrinhalte zu dienen hat. Die gegenstandsbezogene Lernzeit hat wöchentlich zwei bis vier Stunden zu umfassen. Die Bestimmungen über schulautonome Lehrplanbestimmungen finden Anwendung.
 (5) Bei der Erlassung der Lehrpläne für den Religionsunterricht ist auf das Religionsunterrichtsgesetz, BGBl. Nr. 190/1949, in seiner jeweils geltenden Fassung Bedacht zu nehmen.
@@ -188,7 +188,7 @@ Sofern die Zahl der Schüler die für die Führung von Unterrichtsveranstaltunge
 - 2. dass an den übrigen öffentlichen Pflichtschulen der Unterricht in Bewegung und Sport getrennt nach Geschlechtern zu erteilen ist, wobei dem Abs. 2 entsprechende Regelungen getroffen werden können.
 
 ## § 8c
-<!-- {"label":"§ 8c","id":"NOR40019370","since":"2001-07-13","amended_by":"BGBl. I Nr. 77/2001"} -->
+<!-- {"label":"§ 8c","id":"NOR40163182","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **Ersatz der Reifeprüfung als Aufnahmsvoraussetzung**
 § 8c. (1) Sofern im II. Hauptstück dieses Bundesgesetzes die erfolgreiche Ablegung der Reifeprüfung einer höheren Schule als Aufnahmsvoraussetzung festgelegt wird, wird diese ersetzt durch
@@ -201,7 +201,7 @@ Sofern die Zahl der Schüler die für die Führung von Unterrichtsveranstaltunge
 (3) Die Studienberechtigungsprüfung hat folgende Prüfungsgebiete zu umfassen:
 - 1. einen Aufsatz über ein allgemeines Thema,
 - 2. höchstens drei weitere Fächer, die im Hinblick auf Vorkenntnisse oder Fertigkeiten für die angestrebte Schulart (Form, Fachrichtung) erforderlich sind (Pflichtfächer) und
-- 3. weitere Prüfungsgebiete nach Wahl des Aufnahmsbewerbers aus dem Bereich der angestrebten Schulart (Fachrichtung, Lehramtsausbildung, Studiengang), seiner fachlichen Voraussetzungen oder der angestrebten Schulart (Fachrichtung) entsprechenden beruflichen Tätigkeitsfelder (Wahlfächer).
+- 3. weitere Prüfungsgebiete nach Wahl des Aufnahmsbewerbers aus dem Bereich der angestrebten Schulart (Fachrichtung, Lehramtsausbildung, Studiengang), seiner fachlichen Voraussetzungen oder der der angestrebten Schulart (Fachrichtung) entsprechenden beruflichen Tätigkeitsfelder (Wahlfächer).
 Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu betragen.
 (4) Der zuständige Bundesminister hat durch Verordnung unter Bedachtnahme auf die Aufgabe der Studienberechtigungsprüfung und die einzelnen Schularten nähere Bestimmungen betreffend den Aufsatz zu erlassen sowie die Pflichtfächer und die Art der Durchführung der Prüfung (schriftlich, mündlich oder praktisch) festzulegen. Hiebei können für die einzelnen Prüfungsfächer Kurse zur Ergänzung des Selbststudiums vorgesehen werden.
 (5) Für die Zulassung und Durchführung der Studienberechtigungsprüfung ist § 42 des Schulunterrichtsgesetzes anzuwenden, soweit in den vorstehenden Absätzen nicht anderes bestimmt wird.
@@ -218,7 +218,7 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 (3) (Grundsatzbestimmung) Öffentliche allgemein bildende Pflichtschulen, die keine Praxisschulen gemäß § 33a Abs. 1 sind, können als ganztägige Schulformen (Schulen mit Tagesbetreuung) geführt werden. Die Festlegung der Standorte solcher ganztägiger Schulformen hat auf Grund der Vorschriften über die Schulerhaltung zu erfolgen, wobei auf die Zahl der Anmeldungen von Schülern zur Tagesbetreuung abzustellen ist, die Schulerhalter zu befassen sind und – unbeschadet des § 8a Abs. 3 sowie unter Bedachtnahme auf die räumlichen Voraussetzungen und auf andere regionale Betreuungsangebote – eine klassen-, schulstufen-, schul- oder schulartenübergreifende Tagesbetreuung jedenfalls ab 15, bei sonstigem Nichtzustandekommen einer schulischen Tagesbetreuung auch bei schulartenübergreifender Führung jedenfalls ab 12 angemeldeten Schülern zu führen ist.
 
 ## § 8e
-<!-- {"label":"§ 8e","id":"NOR40140979","since":"2012-09-02","amended_by":"BGBl. I Nr. 79/2012"} -->
+<!-- {"label":"§ 8e","id":"NOR40163230","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **Sprachförderkurse**
 § 8e. (1) In den Schuljahren 2012/13 und 2013/14 können Sprachförderkurse eingerichtet werden, die die Aufgabe haben, Schülern von Volksschulen, Hauptschulen, Neuen Mittelschulen, Polytechnischen Schulen sowie der Unterstufe der allgemein bildenden höheren Schulen, die gemäß § 4 Abs. 2 lit. a des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, wegen mangelnder Kenntnis der Unterrichtssprache als außerordentliche Schüler aufgenommen wurden, jene Sprachkenntnisse zu vermitteln, die sie befähigen, dem Unterricht der betreffenden Schulstufe zu folgen. Sie dauern ein oder höchstens zwei Unterrichtsjahre und können nach Erreichen der erforderlichen Sprachkompetenz durch einzelne Schüler auch nach kürzerer Dauer beendet werden.
@@ -226,7 +226,7 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 - 1. in der Volksschule an Stelle der in § 10 Abs. 1, Abs. 2 lit. a und Abs. 3 Z 1 genannten Pflichtgegenstände der Lehrplan-Zusatz „Deutsch für Schülerinnen und Schüler mit nichtdeutscher Muttersprache“,
 - 2. in der Hauptschule an Stelle der in § 16 Abs. 1 Z 1, in der Neuen Mittelschule an Stelle der in § 21b Abs. 1 Z 1 genannten Pflichtgegenstände der Pflichtgegenstand „Deutsch“ unter Zugrundelegung der für Deutsch als Zweitsprache vorgesehenen besonderen didaktischen Grundsätze und
 - 3. in der Polytechnischen Schule an Stelle der in § 29 Abs. 1 lit. a und b genannten Pflichtgegenstände der Lehrplan-Zusatz „Deutsch für Schüler mit nichtdeutscher Muttersprache“ Anwendung. Sprachförderkurse können auch integrativ im Unterricht der in Z 1 bis 3 genannten Pflichtgegenstände stattfinden.
-(3) (Grundsatzbestimmung) An öffentlichen Volksschulen, Hauptschulen, Neuen Mittelschulen und Polytechnischen Schulen, die keine Praxisschulen gemäß § 33a sind, können in den Schuljahren 2012/13 und 2013/14 jedenfalls ab einer Schülerzahl von acht Schülern eingerichtet werden. Sie dauern höchstens zwei Unterrichtsjahre und können auch schulstufen-, schul- oder schulartübergreifend geführt werden. Über die Einrichtung von Sprachförderkursen entscheidet die nach dem Ausführungsgesetz zuständige Behörde. Für Sprachförderkurse sind die erforderlichen Lehrer zu bestellen.
+(3) (Grundsatzbestimmung) An öffentlichen Volksschulen, Hauptschulen, Neuen Mittelschulen und Polytechnischen Schulen, die keine Praxisschulen gemäß § 33a sind, können in den Schuljahren 2014/15 und 2015/16 jedenfalls ab einer Schülerzahl von acht Schülern eingerichtet werden. Sie dauern höchstens zwei Unterrichtsjahre und können auch schulstufen-, schul- oder schulartübergreifend geführt werden. Über die Einrichtung von Sprachförderkursen entscheidet die nach dem Ausführungsgesetz zuständige Behörde. Für Sprachförderkurse sind die erforderlichen Lehrer zu bestellen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40100878","since":"2008-09-01","amended_by":"BGBl. I Nr. 116/2008"} -->
@@ -278,7 +278,7 @@ Die Bildungs- und Lehraufgaben sowie der Lehrstoff haben sich je nach den örtli
 (7) Volksschulen können als ganztägige Volksschulen geführt werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40138323","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 12","id":"NOR40163183","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **Organisationsformen der Volksschule**
 § 12. (1) Volksschulen sind
@@ -290,7 +290,7 @@ zu führen.
 - 1. als selbständige Volksschulen oder
 - 2. als Volksschulklassen, die einer Hauptschule, einer Neuen Mittelschule oder einer Sonderschule angeschlossen sind, oder
 - 3. als Expositurklassen einer selbständigen Volksschule.
-(3) Über die Organisationsform gemäß Abs. 1 bis 2a entscheidet nach den örtlichen Gegebenheiten die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulforums, des Schulerhalters und des Bezirksschulrates (Kollegium).
+(3) Über die Organisationsform gemäß Abs. 1 bis 2a entscheidet nach den örtlichen Gegebenheiten die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulforums, des Schulerhalters und des Landesschulrates.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40130077","since":"2011-07-30","amended_by":"BGBl. I Nr. 73/2011"} -->
@@ -302,10 +302,10 @@ zu führen.
 (3) Hiedurch werden die Vorschriften des Lehrerdienstrechtes, bei Religionslehrern auch jene des Religionsunterrichtsrechtes, nicht berührt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40100881","since":"2008-08-09","amended_by":"BGBl. I Nr. 116/2008"} -->
+<!-- {"label":"§ 14","id":"NOR40163184","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **Klassenschülerzahl**
-§ 14. (1) Die Zahl der Schüler in einer Volksschulklasse – ausgenommen die Vorschulklasse – hat 25 als Richtwert zu betragen und darf 10 nicht unterschreiten. Sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten oder der höheren Schulorganisation) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters, des Bezirksschulrates und des Landesschulrates zu entscheiden. Die Ausführungsgesetzgebung hat zu bestimmen, unter welchen Voraussetzungen und in welchem Ausmaß die Klassenschülerhöchstzahl für Klassen, in denen sich Kinder mit sonderpädagogischem Förderbedarf befinden, niedriger als der Richtwert ist. Dabei ist auf die Anzahl der Schüler mit sonderpädagogischem Förderbedarf, die Art und das Ausmaß der Behinderung sowie das Ausmaß des zusätzlichen Lehrereinsatzes Rücksicht zu nehmen.
+§ 14. (1) Die Zahl der Schüler in einer Volksschulklasse – ausgenommen die Vorschulklasse – hat 25 als Richtwert zu betragen und darf 10 nicht unterschreiten. Sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten oder der höheren Schulorganisation) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters und des Landesschulrates zu entscheiden. Die Ausführungsgesetzgebung hat zu bestimmen, unter welchen Voraussetzungen und in welchem Ausmaß die Klassenschülerhöchstzahl für Klassen, in denen sich Kinder mit sonderpädagogischem Förderbedarf befinden, niedriger als der Richtwert ist. Dabei ist auf die Anzahl der Schüler mit sonderpädagogischem Förderbedarf, die Art und das Ausmaß der Behinderung sowie das Ausmaß des zusätzlichen Lehrereinsatzes Rücksicht zu nehmen.
 (2) Die Zahl der Schüler in einer Vorschulklasse darf 10 nicht unterschreiten und 20 nicht überschreiten.
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 323/1993)
 
@@ -350,14 +350,14 @@ zu führen.
 (4) Hauptschulen können als ganztägige Hauptschulen geführt werden.
 
 ## § 18a
-<!-- {"label":"§ 18a","id":"NOR40136102","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
+<!-- {"label":"§ 18a","id":"NOR40163185","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **Organisationsformen der Hauptschule**
 § 18a. Hauptschulen sind je nach den örtlichen Erfordernissen zu führen
 - 1. als selbständige Hauptschulen oder
 - 2. als Hauptschulklassen, die einer Volksschule, einer Sonderschule oder einer Polytechnischen Schule angeschlossen sind, oder
 - 3. als Expositurklassen einer selbständigen Hauptschule.
-Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulforums, des Schulerhalters und des Bezirksschulrates (Kollegium) zu entscheiden.
+Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulforums, des Schulerhalters und des Landesschulrates zu entscheiden.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12118427","since":"1982-07-23","amended_by":"BGBl. Nr. 365/1982"} -->
@@ -374,10 +374,10 @@ Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörun
 (3) § 13 Abs. 2a und 3 ist anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40100884","since":"2008-08-09","amended_by":"BGBl. I Nr. 116/2008"} -->
+<!-- {"label":"§ 21","id":"NOR40163186","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **Klassenschülerzahl**
-§ 21. Die Klassenschülerzahl an der Hauptschule hat 25 als Richtwert zu betragen und soll 20 nicht unterschreiten. Sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters, des Bezirksschulrates und des Landesschulrates zu entscheiden. Die Ausführungsgesetzgebung hat zu bestimmen, unter welchen Voraussetzungen und in welchem Ausmaß die Klassenschülerhöchstzahl für Klassen, in denen sich Schüler mit sonderpädagogischem Förderbedarf befinden, niedriger als der Richtwert ist. Dabei ist auf die Anzahl der Schüler mit sonderpädagogischem Förderbedarf, die Art und das Ausmaß der Behinderung sowie das Ausmaß des zusätzlichen Lehrereinsatzes Rücksicht zu nehmen.
+§ 21. Die Klassenschülerzahl an der Hauptschule hat 25 als Richtwert zu betragen und soll 20 nicht unterschreiten. Sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters und des Landesschulrates zu entscheiden. Die Ausführungsgesetzgebung hat zu bestimmen, unter welchen Voraussetzungen und in welchem Ausmaß die Klassenschülerhöchstzahl für Klassen, in denen sich Schüler mit sonderpädagogischem Förderbedarf befinden, niedriger als der Richtwert ist. Dabei ist auf die Anzahl der Schüler mit sonderpädagogischem Förderbedarf, die Art und das Ausmaß der Behinderung sowie das Ausmaß des zusätzlichen Lehrereinsatzes Rücksicht zu nehmen.
 
 ## § 21a
 <!-- {"label":"§ 21a","id":"NOR40138324","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
@@ -422,14 +422,14 @@ Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörun
 (4) Neue Mittelschulen können als ganztägige Schulen geführt werden.
 
 ## § 21e
-<!-- {"label":"§ 21e","id":"NOR40138328","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 21e","id":"NOR40163187","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **Organisationsformen der Neuen Mittelschule**
 § 21e. Neue Mittelschulen sind je nach den örtlichen Erfordernissen zu führen
 - 1. als selbstständige Neue Mittelschulen oder
 - 2. als Klassen einer Neuen Mittelschule, die einer Volksschule, einer Sonderschule oder einer Polytechnischen Schule angeschlossen sind, oder
 - 3. als Expositurklassen einer selbstständigen Neuen Mittelschule.
-Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulforums, des Schulerhalters und des Bezirksschulrates (Kollegium) zu entscheiden.
+Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulforums, des Schulerhalters und des Landesschulrates zu entscheiden.
 
 ## § 21f
 <!-- {"label":"§ 21f","id":"NOR40138329","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
@@ -446,10 +446,10 @@ Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörun
 (3) § 13 Abs. 2a und 3 ist anzuwenden.
 
 ## § 21h
-<!-- {"label":"§ 21h","id":"NOR40138331","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 21h","id":"NOR40163188","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **Klassenschülerzahl**
-§ 21h. Die Klassenschülerzahl an der Neuen Mittelschule hat 25 als Richtwert zu betragen und soll 20 nicht unterschreiten. Sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters, des Bezirksschulrates und des Landesschulrates zu entscheiden. Die Ausführungsgesetzgebung hat zu bestimmen, unter welchen Voraussetzungen und in welchem Ausmaß die Klassenschülerhöchstzahl für Klassen, in denen sich Schüler mit sonderpädagogischem Förderbedarf befinden, niedriger als der Richtwert ist. Dabei ist auf die Anzahl der Schüler mit sonderpädagogischem Förderbedarf, die Art und das Ausmaß der Behinderung sowie das Ausmaß des zusätzlichen Lehrereinsatzes Rücksicht zu nehmen.
+§ 21h. Die Klassenschülerzahl an der Neuen Mittelschule hat 25 als Richtwert zu betragen und soll 20 nicht unterschreiten. Sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters und des Landesschulrates zu entscheiden. Die Ausführungsgesetzgebung hat zu bestimmen, unter welchen Voraussetzungen und in welchem Ausmaß die Klassenschülerhöchstzahl für Klassen, in denen sich Schüler mit sonderpädagogischem Förderbedarf befinden, niedriger als der Richtwert ist. Dabei ist auf die Anzahl der Schüler mit sonderpädagogischem Förderbedarf, die Art und das Ausmaß der Behinderung sowie das Ausmaß des zusätzlichen Lehrereinsatzes Rücksicht zu nehmen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40138332","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
@@ -559,14 +559,14 @@ die im Hinblick auf die Berufsgrundbildung sowie zur Erweiterung und Vertiefung 
 (4) Polytechnische Schulen können als ganztägige Polytechnische Schulen geführt werden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40138336","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 31","id":"NOR40163190","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **Organisationsformen der Polytechnischen Schule**
 § 31. Polytechnische Schulen sind je nach den örtlichen Erfordernissen zu führen
 - 1. als selbständige Polytechnische Schulen oder
 - 2. als Klassen von Polytechnischen Schulen, die einer Volksschule, einer Hauptschule, einer Neuen Mittelschule oder einer Sonderschule angeschlossen sind, oder
 - 3. als Expositurklassen einer selbständigen Polytechnischen Schule.
-Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulgemeinschaftsausschusses, des Schulerhalters und des Bezirksschulrates (Kollegium) zu entscheiden.
+Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulgemeinschaftsausschusses, des Schulerhalters und des Landesschulrates zu entscheiden.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40136107","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
@@ -577,10 +577,10 @@ Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörun
 (3) § 13 Abs. 2a und 3 ist anzuwenden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40136108","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
+<!-- {"label":"§ 33","id":"NOR40163191","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **§ 33. Klassenschülerzahl**
-Die Klassenschülerzahl an der Polytechnischen Schule hat 25 als Richtwert zu betragen und soll 20 nicht unterschreiten. Sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters, des Bezirksschulrates und des Landesschulrates zu entscheiden. Für Polytechnische Schulen, die einer Sonderschule angeschlossen sind, gelten die im § 27 genannten Klassenschülerzahlen entsprechend der Behinderungsart. Die Ausführungsgesetzgebung hat zu bestimmen, unter welchen Voraussetzungen und in welchem Ausmaß die Klassenschülerhöchstzahl für Klassen, in denen sich Schüler mit sonderpädagogischem Förderbedarf befinden, niedriger als der Richtwert ist. Dabei ist auf die Anzahl der Schüler mit sonderpädagogischem Förderbedarf, die Art und das Ausmaß der Behinderung sowie das Ausmaß des zusätzlichen Lehrereinsatzes Rücksicht zu nehmen.
+Die Klassenschülerzahl an der Polytechnischen Schule hat 25 als Richtwert zu betragen und soll 20 nicht unterschreiten. Sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters und des Landesschulrates zu entscheiden. Für Polytechnische Schulen, die einer Sonderschule angeschlossen sind, gelten die im § 27 genannten Klassenschülerzahlen entsprechend der Behinderungsart. Die Ausführungsgesetzgebung hat zu bestimmen, unter welchen Voraussetzungen und in welchem Ausmaß die Klassenschülerhöchstzahl für Klassen, in denen sich Schüler mit sonderpädagogischem Förderbedarf befinden, niedriger als der Richtwert ist. Dabei ist auf die Anzahl der Schüler mit sonderpädagogischem Förderbedarf, die Art und das Ausmaß der Behinderung sowie das Ausmaß des zusätzlichen Lehrereinsatzes Rücksicht zu nehmen.
 
 ## § 33a
 <!-- {"label":"§ 33a","id":"NOR40138337","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
@@ -623,7 +623,7 @@ Die Klassenschülerzahl an der Polytechnischen Schule hat 25 als Richtwert zu be
 - 2. nur mit Oberstufe: das Oberstufenrealgymnasium – mit besonderer Berücksichtigung von sprachlichen, naturwissenschaftlichen und musisch-kreativen Bildungsinhalten.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40100889","since":"2009-09-01","amended_by":"BGBl. I Nr. 116/2008"} -->
+<!-- {"label":"§ 37","id":"NOR40163192","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **§ 37. Sonderformen der allgemeinbildenden höheren Schulen**
 (1) Sonderformen der allgemeinbildenden höheren Schulen sind:
@@ -633,7 +633,7 @@ Die Klassenschülerzahl an der Polytechnischen Schule hat 25 als Richtwert zu be
 - 4. das Werkschulheim.
 (2) Das Aufbaugymnasium und das Aufbaurealgymnasium umfassen eine vierjährige Oberstufe; eine einjährige Übergangsstufe kann eingerichtet werden. Sie sind vornehmlich für Schüler bestimmt, die nach erfolgreichem Abschluß der acht Schulstufen der Volksschule das Bildungsziel einer allgemeinbildenden höheren Schule erreichen wollen. Bei größeren Altersunterschieden sind gesonderte Klassen zu führen.
 (3) Das Gymnasium für Berufstätige, das Realgymnasium für Berufstätige und das Wirtschaftskundliche Realgymnasium für Berufstätige umfassen acht Semester. Sie haben die Aufgabe, Personen, die die achte Schulstufe erfolgreich abgeschlossen haben und das 17. Lebensjahr spätestens im Kalenderjahr der Aufnahme vollenden sowie eine Berufsausbildung abgeschlossen haben oder in das Berufsleben eingetreten sind, zum Bildungsziel einer allgemeinbildenden höheren Schule zu führen.
-(4) Für Militärpersonen, für Beamte und Vertragsbedienstete in Unteroffiziersfunktion sowie für Wehrpflichtige, die den Wehrdienst als Zeitsoldat leisten, kann an der Theresianischen Militärakademie ein Realgymnasium für Berufstätige in einer gegenüber dem Abs. 3 genannten Ausmaß verringerten Dauer geführt werden.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 48/2014)
 (5) Unter Berücksichtigung der musischen oder der sportlichen Ausbildung können allgemeinbildende höhere Schulen oder einzelne ihrer Klassen als Sonderformen geführt werden. Der Ausbildungsgang umfaßt dieselbe Anzahl von Schulstufen wie die entsprechenden im § 36 genannten Formen, sofern nicht eine Verlängerung zur Erreichung des angestrebten Bildungszieles erforderlich ist.
 (6) Das Werkschulheim umfasst eine fünfjährige Oberstufe, in der neben der höheren Allgemeinbildung eine Handwerksausbildung zu vermitteln ist.
 
@@ -650,7 +650,7 @@ Religion, Deutsch, eine lebende Fremdsprache, Latein (im Gymnasium, in den ander
 (5) Der Lehrplan des Werkschulheims hat sich nach dem Lehrplan einer der in den § 36 genannten Formen zu richten, wobei zur Erfüllung der Aufgaben des Werkschulheims im Sinne des § 37 Abs. 6 in einem ergänzenden Lehrplan die schulmäßige Ausbildung in einem Handwerk vorzusehen ist; dabei sind die Vorschriften über den Lehrplan der entsprechenden berufsbildenden mittleren Schulen (Teil B Abschnitt II) sinngemäß anzuwenden.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40138339","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 40","id":"NOR40163193","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **Aufnahmsvoraussetzungen**
 § 40. (1) Die Aufnahme in die 1. Klasse einer allgemeinbildenden höheren Schule setzt voraus, daß die vierte Stufe der Volksschule erfolgreich abgeschlossen wurde und die Beurteilung in Deutsch, Lesen, Schreiben sowie Mathematik für die vierte Schulstufe mit „Sehr gut“ oder „Gut“ erfolgte; die Beurteilung mit „Befriedigend“ in diesen Pflichtgegenständen steht der Aufnahme nicht entgegen, sofern die Schulkonferenz der Volksschule feststellt, daß der Schüler auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der allgemeinbildenden höheren Schule genügen wird. Aufnahmsbewerber, die diese Voraussetzung nicht erfüllen, haben eine Aufnahmsprüfung abzulegen. Abweichend von den vorstehenden Bestimmungen setzt die Aufnahme von Schülern mit sonderpädagogischem Förderbedarf den Besuch der 4. Stufe der Volksschule oder der entsprechenden Stufe der Sonderschule für die Aufnahme in die 1. Klasse einer allgemeinbildenden höheren Schule voraus.
@@ -663,7 +663,7 @@ Haben Aufnahmsbewerber einen Gegenstand, der in der angestrebten Klasse der allg
 (3a) Schüler der Neuen Mittelschule sind berechtigt, bei erfolgreichem Abschluss der 4. Klasse zu Beginn des folgenden Schuljahres in eine höhere Klasse einer allgemein bildenden höheren Schule überzutreten, sofern die Berechtigung zum Übertritt in eine höhere Schule vorliegt. Diese liegt vor, wenn der Schüler in allen differenzierten Pflichtgegenständen das Bildungsziel der Vertiefung erreicht hat, oder – sofern dies auf (nur) einen differenzierten Pflichtgegenstand nicht zutrifft – die Klassenkonferenz der Neuen Mittelschule feststellt, dass der Schüler auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen einer höheren Schule genügen wird. Dabei hat die Klassenkonferenz die Beurteilungen in den übrigen Unterrichtsgegenständen sowie die ergänzende differenzierende Leistungsbeschreibung (gemäß § 22 Abs. 1a des Schulunterrichtsgesetzes) zu berücksichtigen. Liegt die Berechtigung zum Übertritt in eine höhere Schule nicht vor, ist aus jenen differenzierten Pflichtgegenständen, in denen die Voraussetzungen nicht erfüllt werden, eine Aufnahmsprüfung abzulegen. Eine Aufnahmsprüfung ist jedenfalls in der Fremdsprache abzulegen, die der Schüler bisher nicht besucht hat, wenn diese in der angestrebten Klasse der allgemein bildenden höheren Schule weiterführend unterrichtet wird.
 (4) Schüler der Volksschuloberstufe haben vor Aufnahme in die allgemeinbildende höhere Schule eine Aufnahmsprüfung abzulegen.
 (5) Die Aufnahme in die Übergangsstufe eines Oberstufenrealgymnasiums setzt die erfolgreiche Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht voraus. Bei erfolgreichem Abschluß der Übergangsstufe entfällt die Ablegung einer Aufnahmsprüfung in die 5. Klasse des Oberstufenrealgymnasiums.
-(6) Die Aufnahme in das Aufbaugymnasium oder Aufbaurealgymnasium erfordert die Erfüllung der in den Abs. 3 und 4 und im § 37 Abs. 2 genannten Voraussetzungen; die Ablegung einer Aufnahmsprüfung entfällt bei erfolgreichem Abschluß der Übergangsstufe. Die Aufnahme in ein Gymnasium für Berufstätige oder Realgymnasium für Berufstätige oder Wirtschaftskundliches Realgymnasium für Berufstätige gemäß § 37 Abs. 3 erfordert die Erfüllung der dort genannten Voraussetzungen. Für die Aufnahme in das Realgymnasium für Berufstätige an der Theresianischen Militärakademie gemäß § 37 Abs. 4 gelten neben den dort genannten Voraussetzungen die Voraussetzungen für die Aufnahme in ein Oberstufenrealgymnasium sinngemäß. Für die Aufnahme in eine Sonderform gemäß § 37 Abs. 1 Z 3 und 4 gelten die Bestimmungen der Abs. 1 bis 4 sinngemäß, wobei die Aufnahme in Schulen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung die im Hinblick auf die besondere Aufgabe der Sonderform erforderliche Eignung, welche durch eine Eignungsprüfung festzustellen ist, voraussetzt.
+(6) Die Aufnahme in das Aufbaugymnasium oder Aufbaurealgymnasium erfordert die Erfüllung der in den Abs. 3 und 4 und im § 37 Abs. 2 genannten Voraussetzungen; die Ablegung einer Aufnahmsprüfung entfällt bei erfolgreichem Abschluß der Übergangsstufe. Die Aufnahme in ein Gymnasium für Berufstätige oder Realgymnasium für Berufstätige oder Wirtschaftskundliches Realgymnasium für Berufstätige gemäß § 37 Abs. 3 erfordert die Erfüllung der dort genannten Voraussetzungen. Für die Aufnahme in eine Sonderform gemäß § 37 Abs. 1 Z 3 und 4 gelten die Bestimmungen der Abs. 1 bis 4 sinngemäß, wobei die Aufnahme in Schulen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung die im Hinblick auf die besondere Aufgabe der Sonderform erforderliche Eignung, welche durch eine Eignungsprüfung festzustellen ist, voraussetzt.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40019375","since":"2001-07-13","amended_by":"BGBl. I Nr. 77/2001"} -->
@@ -1225,31 +1225,31 @@ Höhere Bundeslehranstalt für wirtschaftliche Berufe.
 (2) Bundes-Bildungsanstalten für Sozialpädagogik im Sinne des § 103 Abs. 4 führen die Bezeichnung „Bundesinstitut für Sozialpädagogik“.
 
 ## § 128a
-<!-- {"label":"§ 128a","id":"NOR40079540","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
+<!-- {"label":"§ 128a","id":"NOR40163194","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **IIa. HAUPTSTÜCK**
 **Zweckgebundene Gebarung, Teilrechtsfähigkeit**
 **Schulraumüberlassung**
-§ 128a. (1) Die Leiter von Schulen oder Schülerheimen, die vom Bund erhalten werden, sind ermächtigt, Teile der Schul- bzw. der Heimliegenschaft samt Inventar für nichtschulische Zwecke an Dritte zu überlassen, sofern dadurch die Erfüllung der Aufgaben der österreichischen Schule (§ 2) nicht beeinträchtigt wird. Dabei sind Überlassungen für sportliche und künstlerische Zwecke sowie für Zwecke der Erwachsenenbildung und des Volksbüchereiwesens im Sinne des Bundes-Sportförderungsgesetzes 2005, BGBl. I Nr. 143, des Kunstförderungsgesetzes, BGBl. Nr. 146/1988, und des Bundesgesetzes über die Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln, BGBl. Nr. 171/1973, jeweils in der geltenden Fassung, sowie Überlassungen für Zwecke im Rahmen der Teilrechtsfähigkeit gemäß § 128c vorrangig zu behandeln.
+§ 128a. (1) Die Leiter von Schulen oder Schülerheimen, die vom Bund erhalten werden, sind ermächtigt, Teile der Schul- bzw. der Heimliegenschaft samt Inventar für nichtschulische Zwecke an Dritte zu überlassen, sofern dadurch die Erfüllung der Aufgaben der österreichischen Schule (§ 2) nicht beeinträchtigt wird. Dabei sind Überlassungen für sportliche und künstlerische Zwecke sowie für Zwecke der Erwachsenenbildung und des Volksbüchereiwesens im Sinne des Bundes-Sportförderungsgesetzes 2013, BGBl. I Nr. 100/2013, des Kunstförderungsgesetzes, BGBl. Nr. 146/1988, und des Bundesgesetzes über die Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln, BGBl. Nr. 171/1973, jeweils in der geltenden Fassung, sowie Überlassungen für Zwecke im Rahmen der Teilrechtsfähigkeit gemäß § 128c vorrangig zu behandeln.
 (2) Für die Überlassung von Teilen der Liegenschaft gemäß Abs. 1 ist ein mindestens angemessenes Entgelt (insbesondere Mietzins, Beiträge für den Betriebsaufwand, Umsatzsteuer) einzuheben.
-(3) Abweichend von Abs. 2 ist bei Überlassung von Teilen der Schulliegenschaft für Zwecke gemäß Abs. 1 zweiter Satz ein Beitrag in der Höhe des durch die Überlassung entstandenen Mehraufwandes einzuheben.
+(3) Abweichend von Abs. 2 ist bei Überlassung von Teilen der Schulliegenschaft für Zwecke gemäß Abs. 1 zweiter Satz ein Beitrag in der Höhe des durch die Überlassung entstandenen Mehraufwandes einzuheben. § 22 des Bundes-Sportförderungsgesetzes 2013 betreffend die Überlassung gegen jederzeitigen Widerruf bleibt unberührt.
 (4) Abweichend von Abs. 2 und 3 kann bei Überlassung von Teilen der Schulliegenschaft für Zwecke, die im Interesse der Schule oder des Schülerheimes gelegen sind, ein Beitrag eingehoben werden, der den Betriebsaufwand nicht übersteigen darf.
-(5) Gemäß Abs. 2 bis 4 eingehobene Entgelte bzw. Beiträge sind im Sinne des § 17 Abs. 5 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, in der geltenden Fassung, zweckgebunden vorrangig für die Bedeckung der durch die Überlassung entstandenen Mehrausgaben sowie weiters für andere Zwecke der Schule oder des Schülerheimes zu verwenden.
+(5) Gemäß Abs. 2 bis 4 eingehobene Entgelte bzw. Beiträge sind im Sinne des § 36 des Bundeshaushaltsgesetzes 2013, BGBl. I Nr. 139/2009, in der geltenden Fassung, zweckgebunden vorrangig für die Bedeckung der durch die Überlassung entstandenen Mehrausgaben sowie weiters für andere Zwecke der Schule oder des Schülerheimes zu verwenden.
 (6) Sofern durch die Überlassung von Teilen der Schulliegenschaft gemäß Abs. 1 Mietverhältnisse begründet werden, unterliegen diese nicht den Bestimmungen des Mietrechtsgesetzes.
 
 ## § 128b
-<!-- {"label":"§ 128b","id":"NOR12126279","since":"1996-09-01","amended_by":"BGBl. Nr. 330/1996"} -->
+<!-- {"label":"§ 128b","id":"NOR40163195","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **Sonstige Drittmittel**
-§ 128b. Andere als durch Schulraumüberlassung (§ 128a) oder für die Unterbringung und Betreuung in öffentlichen Schülerheimen sowie im Betreuungsteil öffentlicher ganztägiger Schulformen (§ 5 Abs. 2 Z 2) vereinnahmte Drittmittel sind durch die Leiter von Schulen oder Schülerheimen, die vom Bund erhalten werden, im Sinne des § 17 Abs. 5 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, in der geltenden Fassung, zweckgebunden im Sinne einer allfälligen speziellen Widmung, ansonsten für andere Zwecke der Schule oder des Schülerheimes zu verausgaben.
+§ 128b. Andere als durch Schulraumüberlassung (§ 128a) oder für die Unterbringung und Betreuung in öffentlichen Schülerheimen sowie im Betreuungsteil öffentlicher ganztägiger Schulformen (§ 5 Abs. 2 Z 2) vereinnahmte Drittmittel sind durch die Leiter von Schulen oder Schülerheimen, die vom Bund erhalten werden, im Sinne des § 36 des Bundeshaushaltsgesetzes 2013, BGBl. I Nr. 139/2009, in der geltenden Fassung, zweckgebunden im Sinne einer allfälligen speziellen Widmung, ansonsten für andere Zwecke der Schule oder des Schülerheimes zu verausgaben.
 
 ## § 128c
-<!-- {"label":"§ 128c","id":"NOR40150852","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 128c","id":"NOR40163196","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **Teilrechtsfähigkeit**
 § 128c. (1) An den Schulen des Bundes können im Rahmen der Teilrechtsfähigkeit Einrichtungen mit eigener Rechtspersönlichkeit geschaffen werden. Diese Einrichtungen haben eine Bezeichnung zu führen, der die eigene Rechtspersönlichkeit zu entnehmen ist und die einen Hinweis auf die Schule zu enthalten hat, an der sie eingerichtet ist.
 (2) Die Einrichtung mit Rechtspersönlichkeit wird durch den Schulleiter oder im Einvernehmen mit diesem durch eine andere geeignete Person als Geschäftsführer nach außen vertreten.
-(3) Der Schulleiter hat nach Beratung mit dem Schulgemeinschaftsausschuß bei der zuständige Schulbehörde die Kundmachung der beabsichtigten Gründung bzw. Auflassung einer Einrichtung mit Rechtspersönlichkeit im Verordnungsblatt zu beantragen.
+(3) Der Schulleiter hat nach Beratung mit dem Schulgemeinschaftsausschuß bei der zuständigen Schulbehörde die Kundmachung der beabsichtigten Gründung bzw. Auflassung einer Einrichtung mit Rechtspersönlichkeit im Verordnungsblatt zu beantragen.
 (4) Die zuständige Schulbehörde hat im jeweiligen Verordnungsblatt
 - 1. die Schulen, an denen Einrichtungen mit Rechtspersönlichkeit bestehen,
 - 2. die Namen der Geschäftsführer und
@@ -1264,8 +1264,8 @@ kundzumachen, wenn hinsichtlich der Person des Geschäftsführers (insbesondere 
 Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadurch die Erfüllung der Aufgaben der österreichischen Schule gemäß § 2 sowie die Erfüllung des Lehrplanes nicht beeinträchtigt werden. Der Abschluß von Verträgen gemäß Z 4 bedarf der vorherigen Genehmigung der Schulbehörde, wenn die zu vereinbarende Tätigkeit voraussichtlich länger als ein Jahr dauern wird oder das zu vereinbarende Gesamtentgelt eines derartigen Vertrages 363 364 Euro übersteigt; erfolgt binnen einem Monat keine diesbezügliche Entscheidung der Schulbehörde, gilt die Genehmigung als erteilt.
 (6) Auf Dienst- und Werkverträge, die im Rahmen des Abs. 1 abgeschlossen werden, findet das auf die Art der Tätigkeit jeweils zutreffende Gesetz Anwendung. Ein Dienstverhältnis zum Bund wird nicht begründet.
 (7) Für Verbindlichkeiten, die im Rahmen der Teilrechtsfähigkeit entstehen, trifft den Bund keine Haftung.
-(8) Im Rahmen der Tätigkeiten der Einrichtung mit Rechtspersönlichkeit ist nach den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit sowie weiters nach den Grundsätzen eines ordentlichen Kaufmannes zu gebaren; die Bestimmungen des Handelsgesetzbuches, RGBl. S 219/1897 in der geltenden Fassung, betreffend die für Vollkaufleute geltenden Vorschriften über die Rechnungslegung finden sinngemäß Anwendung. Der zuständigen Schulbehörde ist bis 30. März eines jeden Jahres ein Jahresabschluß über das vorangegangene Kalenderjahr vorzulegen und jederzeit Einsicht in die Gebarungsunterlagen zu gewähren sowie Auskünfte zu erteilen.
-(9) Erbringt der Bund im Rahmen der Tätigkeiten gemäß Abs. 5 Leistungen, so ist hiefür ein Entgelt zu leisten, welches zweckgebunden für die Bedeckung der durch die Leistung des Bundes entstandenen Mehrausgaben zu verwenden ist. § 17 Abs. 5 und § 49a des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, in der geltenden Fassung, finden Anwendung.
+(8) Im Rahmen der Tätigkeiten der Einrichtung mit Rechtspersönlichkeit ist nach den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit sowie weiters nach den für Unternehmer geltenden Grundsätzen zu gebaren; die Bestimmungen des Dritten Buches des Unternehmensgesetzbuches, dRGBl. S 219/1897, in der geltenden Fassung, betreffend die für Unternehmer geltenden Vorschriften über die Rechnungslegung finden sinngemäß Anwendung. Der zuständigen Schulbehörde ist bis 30. März eines jeden Jahres ein Jahresabschluß über das vorangegangene Kalenderjahr vorzulegen und jederzeit Einsicht in die Gebarungsunterlagen zu gewähren sowie Auskünfte zu erteilen.
+(9) Erbringt der Bund im Rahmen der Tätigkeiten gemäß Abs. 5 Leistungen, so ist hiefür ein Entgelt zu leisten, welches zweckgebunden für die Bedeckung der durch die Leistung des Bundes entstandenen Mehrausgaben zu verwenden ist. § 36 und § 64 des Bundeshaushaltsgesetzes 2013, BGBl. I Nr. 139/2009, in der geltenden Fassung, finden Anwendung.
 (10) Im Falle der Auflösung einer Einrichtung mit Rechtspersönlichkeit geht ihr Vermögen auf den Bund über. Der Bund hat als Träger von Privatrechten Verpflichtungen aus noch offenen Verbindlichkeiten der Einrichtung mit Rechtspersönlichkeit bis zur Höhe des übernommenen Vermögens zu erfüllen.
 (11) Die Einrichtungen mit Rechtspersönlichkeit unterliegen der Aufsicht der Schulbehörden und der Kontrolle durch den Rechnungshof.
 
@@ -1294,7 +1294,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 (3) Die Anzahl der Klassen an öffentlichen Hauptschulen und an privaten Hauptschulen mit Öffentlichkeitsrecht, die als Neue Mittelschule geführt werden, darf ab den Schuljahren 2012/13 660 zusätzliche erste Klassen, 2013/2014 496 zusätzliche erste Klassen und 2014/15 314 zusätzliche erste Klassen im Bundesgebiet nicht überschreiten. Im Schuljahr 2015/16 ist die Neue Mittelschule an den restlichen ersten Klassen der Hauptschule zu führen, sodass mit Beginn des Schuljahres 2018/19 die Hauptschule durch die Neue Mittelschule ersetzt wird.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40150949","since":"2013-05-24","amended_by":"BGBl. II Nr. 75/2013"} -->
+<!-- {"label":"§ 131","id":"NOR40163197","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 131. (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1418,6 +1418,11 @@ Verordnungen auf Grund der in Z 1, 2, 3, 5 und 6 genannten Bestimmungen können 
 (27) (Grundsatzbestimmung hinsichtlich § 8e Abs. 3) § 8e Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2012 tritt mit 2. September 2012 in Kraft. § 8e Abs. 3 in der Fassung des genannten Bundesgesetzes tritt gegenüber den Ländern mit Ablauf des der Kundmachung folgenden Tages in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 2. September 2012 in Kraft zu setzen.
 (28) (Grundsatzbestimmung hinsichtlich des zweiten Satzes) § 46 Abs. 1 und § 47 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2013 treten mit 1. September 2013 in Kraft. § 48 Abs. 1 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2013 in Kraft zu setzen.
 (29) § 4 Abs. 4, § 6 Abs. 3 vierter Satz, § 8a Abs. 2 zweiter Satz, § 16 Abs. 5, § 21b Abs. 4, § 29 Abs. 2, § 43 Abs. 1, § 55a Abs. 2, § 57 Abs. 1, § 68a Abs. 2, § 71 Abs. 1, § 100 Abs. 1, § 108 Abs. 1, § 128c Abs. 3 und 4, § 6 Abs. 1, § 8a Abs. 2 erster Halbsatz, § 6 Abs. 3, § 8a Abs. 2 zweiter Halbsatz, § 8b Abs. 2, § 128c Abs. 8 und § 7 Abs. 6 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2013 treten mit 1. Jänner 2014 in Kraft.
+(30) Die nachstehend genannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2014 treten wie folgt in bzw. außer Kraft:
+- 1. § 5 Abs. 2 Z 2, § 6 Abs. 3, § 8c Abs. 3 Z 3, § 40 Abs. 6, § 128a Abs. 1, 3 und 5, § 128b, § 128c Abs. 3, 8 und 9 sowie § 133 Abs. 1 und 2 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig tritt § 37 Abs. 4 außer Kraft,
+- 2. § 8e Abs. 1 tritt mit 1. August 2014 in Kraft,
+- 3. (Verfassungsbestimmung) § 27a samt Überschrift tritt mit 1. August 2014 in Kraft,
+- 4. (Grundsatzbestimmung) § 8e Abs. 3, § 12 Abs. 3, § 14 Abs. 1, § 18a, § 21, § 21e, § 21h, § 31 und § 33 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. August 2014 in Kraft zu setzen.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR40136134","since":"2013-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
@@ -1426,11 +1431,11 @@ Verordnungen auf Grund der in Z 1, 2, 3, 5 und 6 genannten Bestimmungen können 
 § 132. An zumindest dreijährigen mittleren und höheren Schulen können die Bestimmungen zur neuen Oberstufe (§§ 8a, 43, 57, 71, 100, 108) dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2012 in den Schuljahren 2013/14 bis 2016/17 im Wege von Schulversuchen probeweise angewendet werden. Auf solche Schulversuche findet § 7 mit der Maßgabe Anwendung, dass keine zahlenmäßige Beschränkung besteht.
 
 ## § 133
-<!-- {"label":"§ 133","id":"NOR40136135","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
+<!-- {"label":"§ 133","id":"NOR40163198","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **Vollziehung**
-§ 133. (1) Mit der Vollziehung des Bundesgesetzes, soweit sie in die Zuständigkeit des Bundes fällt, ist der Bundesminister für Unterricht, Kunst und Kultur, hinsichtlich der Vorbereitung und Erlassung der Verordnungen auf Grund des § 5 Abs. 2 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
-(2) Mit der Wahrnehmung der dem Bund gemäß Art. 14 Abs. 8 des Bundes-Verfassungsgesetzes zustehenden Rechte ist der Bundesminister für Unterricht, Kunst und Kultur betraut.
+§ 133. (1) Mit der Vollziehung des Bundesgesetzes, soweit sie in die Zuständigkeit des Bundes fällt, ist der Bundesminister für Bildung und Frauen, hinsichtlich der Vorbereitung und Erlassung der Verordnungen auf Grund des § 5 Abs. 2 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
+(2) Mit der Wahrnehmung der dem Bund gemäß Art. 14 Abs. 8 des Bundes-Verfassungsgesetzes zustehenden Rechte ist der Bundesminister für Bildung und Frauen betraut.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161643","since":"1990-09-01"} -->
@@ -1440,7 +1445,7 @@ Verordnungen auf Grund der in Z 1, 2, 3, 5 und 6 genannten Bestimmungen können 
 Am Öffentlichen Gymnasium der Stiftung Theresianische Akademie in Wien darf in der 6. bis 8. Klasse eine dritte lebende Fremdsprache als Pflichtgegenstand geführt werden.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR40067222","since":"2006-09-01","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"Art. 5","id":"NOR40163232","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **Artikel V**
 **(Anm.: aus BGBl. Nr. 323/1975, zu BGBl. Nr. 242/1962)**
@@ -1450,14 +1455,14 @@ Für das Bundes-Blindenerziehungsinstitut in Wien, das Bundesinstitut für Gehö
   - b) Diese Sonderschulen umfassen 8 Schulstufen; der Anschluß der 9. Schulstufe in der Form des Polytechnischen Lehrganges ist möglich. Die Einteilung in Klassen hat sich nach dem Alter und der Bildungsfähigkeit der Schüler zu richten. Insoweit der Unterricht nach dem Lehrplan der Volksschule oder der Hauptschule oder des Polytechnischen Lehrganges erfolgt, hat jeder Schulstufe eine Klasse zu entsprechen. Sofern hiefür nicht genügend Schüler zur Verfügung stehen, kann der Unterricht nach dem Lehrplan der Volksschule für mehrere Schulstufen jeweils in einer Klasse erfolgen; wird der Unterricht für mehrere Schulstufen in einer Klasse zusammengefaßt, so sind solche Klassen in Abteilungen zu gliedern, wobei eine Abteilung eine oder mehrere – in der Regel aufeinanderfolgende – Schulstufen zu umfassen hat.
   - c) Der Unterricht nach dem Lehrplan der Hauptschule und des Polytechnischen Lehrganges ist durch Fachlehrer, der übrige Unterricht – abgesehen von einzelnen Unterrichtsgegenständen und einzelnen Unterrichtsstunden – durch einen Klassenlehrer zu erteilen. Vorschriften des Lehrerdienstrechtes, bei Religionslehrern auch jene des Religionsunterrichtsrechtes, werden hiedurch nicht berührt.
   - d) Für das Bundes-Blindenerziehungsinstitut und das Bundes-Taubstummeninstitut sind je ein Leiter und die erforderlichen weiteren Lehrer zu bestellen.
-  - e) Die Zahl der Schüler in einer Klasse darf 8 nicht übersteigen. Soweit der Unterricht nach dem Lehrplan der Hauptschule oder des Polytechnischen Lehrganges erfolgt, sind in Pflichtgegenständen mit Leistungsgruppen Schülergruppen einzurichten, deren Zahl die Anzahl der Klassen der betreffenden Behinderungsart auf einer Schulstufe um 1 überschreiten darf. Die durchschnittliche Mindestzahl der Schüler für die Einrichtung von Schülergruppen hat der Bundesminister für Unterricht, Kunst und Sport unter Bedachtnahme auf die Behinderungsart und die Anforderungen im betreffenden Pflichtgegenstand sowie die regionalen Verhältnisse durch Verordnung festzulegen. Die Höchstzahl der Schüler in einer Schülergruppe darf die Zahl 8 nicht übersteigen.
+  - e) Die Zahl der Schüler in einer Klasse darf 8 nicht übersteigen. Soweit der Unterricht nach dem Lehrplan der Hauptschule oder des Polytechnischen Lehrganges erfolgt, sind in Pflichtgegenständen mit Leistungsgruppen Schülergruppen einzurichten, deren Zahl die Anzahl der Klassen der betreffenden Behinderungsart auf einer Schulstufe um 1 überschreiten darf. Die durchschnittliche Mindestzahl der Schüler für die Einrichtung von Schülergruppen hat der zuständige Bundesminister unter Bedachtnahme auf die Behinderungsart und die Anforderungen im betreffenden Pflichtgegenstand sowie die regionalen Verhältnisse durch Verordnung festzulegen. Die Höchstzahl der Schüler in einer Schülergruppe darf die Zahl 8 nicht übersteigen.
   - f) Insoweit die Ausführungsgesetzgebung keine Trennung des Unterrichtes in Bewegung und Sport nach Geschlechtern an Sonderschulen vorsieht (§ 8b des Schulorganisationsgesetzes), kann der Leiter den gemeinsamen Unterricht von Knaben und Mädchen in Bewegung und Sport anordnen.
 - 2. Für die Bundes-Berufsschule für Uhrmacher in Karlstein:
   - a) Die Bundes-Berufsschule für Uhrmacher umfaßt so viele Schulstufen wie es der Dauer des Lehrverhältnisses für den Lehrberuf „Uhrmacher“ entspricht, wobei jeder Schulstufe, soweit es die Schülerzahl zuläßt, eine Klasse zu entsprechen hat. Bei zu geringer Schülerzahl können mehrere Schulstufen in einer Klasse zusammengefaßt werden; solche Klassen sind in Abteilungen zu gliedern, wobei eine Abteilung eine oder mehrere – in der Regel aufeinanderfolgende – Schulstufen zu umfassen hat.
   - b) Die Bundes-Berufsschule für Uhrmacher ist als lehrgangsmäßige Berufsschule unter Bedachtnahme auf die Lehrplanerfordernisse mit einem in jeder Schulstufe mindestens acht zusammenhängende Wochen dauernden Unterricht zu führen, wobei eine einmalige Unterbrechung eines Lehrganges zu Weihnachten, aus Anlaß von Semesterferien und zu Ostern (ohne Anrechnung auf die Lehrgangsdauer) zulässig ist.
   - c) Die Leitung der Bundes-Berufsschule für Uhrmacher hat gemeinsam mit der Bundesfachschule für Uhrmacher in Karlstein zu erfolgen. Für die Berufsschule sind die erforderlichen Fachlehrer zu bestellen. Die Vorschriften des Lehrerdienstrechtes, bei Religionslehrern auch jene des Religionsunterrichtsrechtes werden hiedurch nicht berührt.
   - d) Die Klassenschülerzahl darf 30 nicht übersteigen und soll 20 nicht unterschreiten. § 43 Abs. 3 und 4 des Schulorganisationsgesetzes finden sinngemäß Anwendung.
-  - e) Die Schüler sind im betriebswirtschaftlichen und fachtheoretischen Unterricht durch die Einrichtung von Leistungsgruppen zu fördern, sofern hiefür eigene Schülergruppen eingerichtet werden. Die Voraussetzungen für die Einrichtung von Schülergruppen hat der Bundesminister für Unterricht, Kunst und Sport unter Bedachtnahme auf die im § 51 Abs. 3 des Schulorganisationsgesetzes genannten Mindestvoraussetzungen sowie die regionalen Verhältnisse durch Verordnung festzulegen.
+  - e) Die Schüler sind im betriebswirtschaftlichen und fachtheoretischen Unterricht durch die Einrichtung von Leistungsgruppen zu fördern, sofern hiefür eigene Schülergruppen eingerichtet werden. Die Voraussetzungen für die Einrichtung von Schülergruppen hat der zuständige Bundesminister unter Bedachtnahme auf die im § 51 Abs. 3 des Schulorganisationsgesetzes genannten Mindestvoraussetzungen sowie die regionalen Verhältnisse durch Verordnung festzulegen.
 - 3. § 4 Abs. 4 und § 8a Abs. 3 des Schulorganisationsgesetzes finden keine Anwendung.
 
 ## Art. 6
@@ -1472,7 +1477,7 @@ Für das Bundes-Blindenerziehungsinstitut in Wien, das Bundesinstitut für Gehö
 - c) der Ausbildungsgang um eine Schulstufe gegenüber der Normalform verlängert ist.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR40212098","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"Art. 7","id":"NOR40212100","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **Artikel VII**
 **(Anm.: aus BGBl. Nr. 323/1975 zu BGBl. Nr. 242/1962)**
@@ -1482,5 +1487,6 @@ Für das Bundes-Blindenerziehungsinstitut in Wien, das Bundesinstitut für Gehö
   - c) Artikel I Z. 71, soweit sie die Regelung der Studiengänge für das Lehramt an Hauptschulen, für das Lehramt an Sonderschulen und für das Lehramt an Polytechnischen Lehrgängen zum Gegenstand hat, hinsichtlich des dritten und vierten Semesters mit 1. September 1977, hinsichtlich des fünften und sechsten Semesters mit 1. September 1978;
   - d) im übrigen mit 1. September 1976.
 (1a) Artikel V Z 1 lit. f dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2005 tritt mit 1. September 2006 in Kraft.
-(2) Mit der Vollziehung dieses Bundesgesetzes, soweit sie in die Zuständigkeit des Bundes fällt, sowie mit der Wahrnehmung der dem Bund gemäß Artikel 14 Abs. 8 des Bundes-Verfassungsgesetzes in der Fassung von 1929 zustehenden Rechte auf dem durch dieses Bundesgesetz geregelten Gebiet ist der Bundesminister für Unterricht und Kunst betraut, soweit Abs. 3 nicht anderes bestimmt.
+(1b) Artikel V Z 1 lit. d und e sowie Z 2 lit. e in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2014 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(2) Mit der Vollziehung dieses Bundesgesetzes, soweit sie in die Zuständigkeit des Bundes fällt, sowie mit der Wahrnehmung der dem Bund gemäß Artikel 14 Abs. 8 des Bundes-Verfassungsgesetzes in der Fassung von 1929 zustehenden Rechte auf dem durch dieses Bundesgesetz geregelten Gebiet ist der Bundesminister für Bildung und Frauen betraut, soweit Abs. 3 nicht anderes bestimmt.
 (3) Mit der Vollziehung des Art. I Z. 23 und 41, soweit diese die Vorbereitung und Erlassung von Verordnungen auf Grund der §§ 41 Abs. 2 und 69 Abs. 2 betreffen, ist der Bundesminister für Unterricht und Kunst im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung betraut.
