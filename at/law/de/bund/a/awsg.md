@@ -144,11 +144,12 @@ language_status: "official"
 (3) Mit dem In-Kraft-Treten dieses Bundesgesetzes BGBl. I Nr. 36/2007 ist unverzüglich eine Neubestellung des Aufsichtsrates gem. § 3 Abs. 1 Austria Wirtschaftsservice-Gesetz vorzunehmen, wobei die Mitglieder des bestehenden Aufsichtsrates gleichzeitig aus ihrem Amt scheiden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40102408","since":"2008-11-11","amended_by":"BGBl. I Nr. 137/2008"} -->
+<!-- {"label":"§ 13","id":"NOR40163090","since":"2014-07-10","amended_by":"BGBl. I Nr. 46/2014"} -->
 
 **In-Kraft-Treten und Vollziehung**
 § 13. (1) Dieses Bundesgesetz tritt mit dem Tag nach seiner Kundmachung in Kraft.
 (2) § 1 Abs. 11, § 2 Abs. 2 lit. g bis j und § 9 Abs. 2 und Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2008 treten mit 31. Oktober 2008 in Kraft.
+(3) § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 tritt mit 1. Jänner 2015 in Kraft.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40088313","since":"2007-06-30","amended_by":"BGBl. I Nr. 36/2007"} -->

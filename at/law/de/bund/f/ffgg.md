@@ -161,10 +161,11 @@ language_status: "official"
 § 16. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf beide Geschlechter in gleicher Weise.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40053640","since":"2004-09-01"} -->
+<!-- {"label":"§ 17","id":"NOR40163082","since":"2014-07-10","amended_by":"BGBl. I Nr. 46/2014"} -->
 
 **In-Kraft-Treten und Vollziehung**
-§ 17. Dieses Bundesgesetz tritt mit 1. September 2004 in Kraft.
+§ 17. (1) Dieses Bundesgesetz tritt mit 1. September 2004 in Kraft.
+(2) § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 tritt mit 1. Jänner 2015 in Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40088297","since":"2007-06-30","amended_by":"BGBl. I Nr. 36/2007"} -->
