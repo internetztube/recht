@@ -124,7 +124,7 @@ language_status: "official"
 Der Bundesminister für Finanzen wird ermächtigt, das Eigentum an Liegenschaften, an denen ein Fruchtgenussrecht gemäß § 2 des ASFINAG-Ermächtigungsgesetzes 1997, BGBl. I Nr. 113, in der jeweils geltenden Fassung besteht, entgeltlich der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft unter Anrechnung des von ihr geleisteten Fruchtgenussentgeltes vertraglich zu übertragen, sofern es sich nicht um unmittelbar dem Verkehr dienende Flächen handelt. Diese Erwerbsvorgänge sind von der Grunderwerbsteuer befreit. Grundlage der Verbücherung sind vom Bundesminister für Finanzen auszustellende Amtsbestätigungen über die übertragenen Eigentumsrechte. Diese Amtsbestätigungen sind öffentliche Urkunden im Sinne des § 33 des Allgemeinen Grundbuchsgesetzes 1955, BGBl. Nr. 39/1955, in der jeweils geltenden Fassung, auf Grund welcher die Einverleibung ob der darin bezeichneten Objekte ohne Vorlage weiterer Urkunden stattfinden kann.
 
 ## Art. 11 § 1
-<!-- {"label":"Art. 11 § 1","id":"NOR40061702","since":"2005-01-01","amended_by":"BGBl. I Nr. 174/2004"} -->
+<!-- {"label":"Art. 11 § 1","id":"NOR40163093","since":"2014-07-10","amended_by":"BGBl. I Nr. 46/2014"} -->
 
 **Artikel XI**
 **Inkrafttreten**
@@ -132,6 +132,7 @@ Der Bundesminister für Finanzen wird ermächtigt, das Eigentum an Liegenschafte
 § 1. (1) Dieses Bundesgesetz tritt mit 1. November 1982 in Kraft. Die mit dem Infrastrukturfinanzierungsgesetz 1997 bewirkten Änderungen dieses Bundesgesetzes treten mit 1. Jänner 1997 in Kraft.
 (2) Dieses Bundesgesetz in der Fassung BGBl. I Nr. 174/2004 tritt am 1. Jänner 2005 in Kraft.
 (3) Die Bestimmungen der Art. II §§ 3 und 13, der Art. IV und VIII treten mit Ablauf des 31. Dezember 2004 außer Kraft.
+(4) Art. II § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 tritt mit 1. Jänner 2015 in Kraft.
 
 ## Art. 11 § 2
 <!-- {"label":"Art. 11 § 2","id":"NOR40091938","since":"2007-11-14","amended_by":"BGBl. I Nr. 82/2007"} -->
