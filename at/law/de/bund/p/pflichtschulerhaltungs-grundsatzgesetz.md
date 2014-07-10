@@ -90,16 +90,16 @@ Für die Gesetzgebung der Länder auf dem Gebiete der Errichtung, Erhaltung, Auf
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 69/1971.)
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12127949","since":"1998-08-19","amended_by":"BGBl. I Nr. 135/1998"} -->
+<!-- {"label":"§ 12","id":"NOR40163027","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
-§ 12. (1) Gebäude, einzelne Räume oder sonstige Liegenschaften oder Liegenschaftsteile dürfen für Schulzwecke nur in Verwendung genommen werden, wenn - unbeschadet der baurechtlichen Vorschriften - der Bauplan der Herstellung sowie jeder baulichen Umgestaltung von der nach dem Ausführungsgesetz zuständigen Behörde unter Mitwirkung des Landes- oder Bezirksschulrates bewilligt wurde.
-(2) Kommt eine Bewilligung des Bauplanes gemäß Abs. 1 nicht in Betracht, so bedarf die Verwendung von Gebäuden, einzelnen Räumen oder sonstigen Liegenschaften oder Liegenschaftsteilen für Schulzwecke einer Bewilligung der nach dem Ausführungsgesetz zuständigen Behörde unter Mitwirkung des Landes- oder Bezirksschulrates.
-(3) Nach rechtskräftig gewordener Bewilligung gemäß Absatz 1 dürfen die in Betracht kommenden Baulichkeiten und Liegenschaften - soweit sich aus den Absätzen 4 und 5 nichts anderes ergibt - nur mehr für Schulzwecke verwendet werden.
-(4) Baulichkeiten und Liegenschaften, die gemäß Abs. 3 Schulzwecken gewidmet sind, darf der Schulerhalter - von Katastrophenfällen abgesehen - einer, wenn auch nur vorübergehenden Mitverwendung für andere Zwecke nur zuführen, wenn dadurch die Verwendung für Schulzwecke nicht beeinträchtigt wird.
+§ 12. (1) Gebäude, einzelne Räume oder sonstige Liegenschaften oder Liegenschaftsteile dürfen für Schulzwecke nur in Verwendung genommen werden, wenn – unbeschadet der baurechtlichen Vorschriften – der Bauplan der Herstellung sowie jeder baulichen Umgestaltung von der nach dem Ausführungsgesetz zuständigen Behörde unter Mitwirkung des Landesschulrates bewilligt wurde.
+(2) Kommt eine Bewilligung des Bauplanes gemäß Abs. 1 nicht in Betracht, so bedarf die Verwendung von Gebäuden, einzelnen Räumen oder sonstigen Liegenschaften oder Liegenschaftsteilen für Schulzwecke einer Bewilligung der nach dem Ausführungsgesetz zuständigen Behörde unter Mitwirkung des Landesschulrates.
+(3) Nach rechtskräftig gewordener Bewilligung gemäß Absatz 1 dürfen die in Betracht kommenden Baulichkeiten und Liegenschaften – soweit sich aus den Absätzen 4 und 5 nichts anderes ergibt – nur mehr für Schulzwecke verwendet werden.
+(4) Baulichkeiten und Liegenschaften, die gemäß Abs. 3 Schulzwecken gewidmet sind, darf der Schulerhalter – von Katastrophenfällen abgesehen – einer, wenn auch nur vorübergehenden Mitverwendung für andere Zwecke nur zuführen, wenn dadurch die Verwendung für Schulzwecke nicht beeinträchtigt wird.
 (5) Die Widmung von Baulichkeiten und Liegenschaften für Schulzwecke kann vom gesetzlichen Schulerhalter nur mit Bewilligung der nach dem Ausführungsgesetz zuständigen Behörde unter Mitwirkung des Landesschulrates aufgehoben werden. Die nach dem Ausführungsgesetz zuständige Behörde kann nach Anhörung des Landesschulrates die Aufhebung der Widmung von Amts wegen anordnen, wenn die Baulichkeiten oder Liegenschaften für Schulzwecke nicht mehr geeignet sind.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40150681","since":"2013-05-24","amended_by":"BGBl. I Nr. 74/2013"} -->
+<!-- {"label":"§ 13","id":"NOR40163028","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 § 13. (1) Für jede öffentliche Pflichtschule hat ein Schulsprengel zu bestehen. Für Vorschulklassen an Volksschulen können von den anderen Stufen der Volksschule abweichende Schulsprengel festgelegt werden.
 (2) Der Schulsprengel kann für Haupt- und Sonderschulen sowie für Neue Mittelschulen - unbeschadet der die Schulpflicht regelnden Vorschriften - in einen Pflichtsprengel und einen Berechtigungssprengel geteilt werden.
@@ -108,7 +108,7 @@ Für die Gesetzgebung der Länder auf dem Gebiete der Errichtung, Erhaltung, Auf
 (3b) Für Hauptschulen und Hauptschulklassen sowie für Neue Mittelschulen und Klassen von Neuen Mittelschulen mit besonderer Berücksichtigung der musischen oder sportlichen Ausbildung können eigene Schulsprengel (Berechtigungssprengel) vorgesehen werden, für die Abs. 3 nicht gilt.
 (3c) Um Schülern der Polytechnischen Schulen die Wahlmöglichkeit für verschiedene Fachbereiche einzuräumen, können für Polytechnische Schulen eigene Schulsprengel (Berechtigungssprengel) vorgesehen werden, für die Abs. 3 nicht gilt.
 (4) Soferne sich ein Schulsprengel auf zwei oder mehrere Bundesländer oder auf das gesamte Bundesgebiet erstrecken soll, haben die Bundesländer einvernehmlich vorzugehen.
-(5) Die Festsetzung (Bildung, Änderung und Aufhebung) der Schulsprengel erfolgt durch die nach dem Ausführungsgesetz zuständige Behörde unter Mitwirkung des Landes- oder Bezirksschulrates nach Anhörung aller betroffenen gesetzlichen Schulerhalter und Gebietskörperschaften.
+(5) Die Festsetzung (Bildung, Änderung und Aufhebung) der Schulsprengel erfolgt durch die nach dem Ausführungsgesetz zuständige Behörde unter Mitwirkung des Landesschulrates nach Anhörung aller betroffenen gesetzlichen Schulerhalter und Gebietskörperschaften.
 (6) Jeder Schulpflichtige ist in die für ihn nach der Schulart in Betracht kommende Schule, deren Schulsprengel er angehört, aufzunehmen. Die Aufnahme eines dem Schulsprengel nicht angehörigen Schulpflichtigen kann vom gesetzlichen Schulerhalter der um die Aufnahme ersuchten Schule verweigert werden.
 (7) Sprengelangehörig sind jene Schulpflichtigen, die im Schulsprengel, wenn auch nur zum Zwecke des Schulbesuches, wohnen. Bei Lehrlingen ist statt des Wohnortes der Betriebsstandort, bei mehreren Betriebsstätten die im Lehrvertrag als Hauptbetriebsstätte genannte Betriebsstätte maßgeblich; bei berufsschulpflichtigen Personen in Ausbildungsverhältnissen sowie bei Personen, die gemäß § 20 Abs. 2 und § 21 Abs. 2 des Schulpflichtgesetzes 1985, BGBl. Nr. 76, zum Besuch der Berufsschule berechtigt sind, kann die Ausführungsgesetzgebung den Standort der Ausbildungseinrichtung oder den Wohnort als maßgeblich festlegen.
 (8) Den Schulpflichtigen sind jene Personen gleichzuhalten, die nach den die Schulpflicht regelnden Vorschriften zum freiwilligen Besuch einer Pflichtschule berechtigt sind.
@@ -152,7 +152,7 @@ Für die Gesetzgebung des Landes Salzburg wird abweichend von den Bestimmungen d
 § 18. Das Wirksamwerden der Aufhebung der auf dem Gesetz vom 24. November 1863, Landes-Gesetz- und Verordnungsblatt für das Herzogtum Salzburg Nr. 18/1864, beruhenden Patronatspflicht des Bundes gegenüber Gemeinden des Landes Salzburg bleibt einem gesonderten Bundesgesetz und einem Ausführungsgesetz des Landes Salzburg vorbehalten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40150682","since":"2013-05-24","amended_by":"BGBl. I Nr. 74/2013"} -->
+<!-- {"label":"§ 19","id":"NOR40163029","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **Abschnitt IV.**
 **Gemeinsame Bestimmungen.**
@@ -170,6 +170,7 @@ mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt. Die Ausführungsgeset
 (9) § 10 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2011 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2011 in Kraft zu setzen.
 (10) § 1 Abs. 1 und 2, §§ 3 bis 4a, § 7 Abs. 3, § 13 Abs. 2, 3 und 3b, § 15 und § 16a dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2012 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2012 in Kraft zu setzen.
 (11) § 13 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2013 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2013 in Kraft zu setzen.
+(12) § 12 Abs. 1 und 2, § 13 Abs. 5 sowie § 21 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2014 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze zu § 12 Abs. 1 und 2 sowie § 13 Abs. 5 sind binnen einem Jahr zu erlassen und mit 1. August 2014 in Kraft zu setzen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12118191","since":"1955-08-06"} -->
@@ -188,10 +189,10 @@ mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt. Die Ausführungsgeset
 - j) § 22 Abs. 3 des Behörden-Überleitungsgesetzes, StGBl. Nr. 94/1945.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40067226","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"§ 21","id":"NOR40163030","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
-§ 21. (1) Mit der Wahrnehmung der dem Bund gemäß Artikel 14 Abs. 8 des Bundes-Verfassungsgesetzes zustehenden Rechte auf dem durch dieses Bundesgesetz geregelten Gebiet ist der Bundesminister für Bildung, Wissenschaft und Kultur betraut.
-(2) Mit der Vollziehung des § 17 Abs. 1 dieses Bundesgesetzes ist der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Unterricht und kulturelle Angelegenheiten, mit der Vollziehung des § 17 Abs. 2 dieses Bundesgesetzes der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen betraut.
+§ 21. (1) Mit der Wahrnehmung der dem Bund gemäß Artikel 14 Abs. 8 des Bundes-Verfassungsgesetzes zustehenden Rechte auf dem durch dieses Bundesgesetz geregelten Gebiet ist der Bundesminister für Bildung und Frauen betraut.
+(2) Mit der Vollziehung des § 17 Abs. 1 dieses Bundesgesetzes ist der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Bildung und Frauen, mit der Vollziehung des § 17 Abs. 2 dieses Bundesgesetzes der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161634","since":"1963-04-26","amended_by":"BGBl. Nr. 325/1975"} -->
