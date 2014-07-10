@@ -26,10 +26,10 @@ language_status: "official"
 (2) Die achtsemestrigen Lehrgänge schließen an die 8. Schulstufe an.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40067446","since":"2006-09-01","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"§ 3","id":"NOR40163012","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **Lehrplan**
-§ 3. (1) Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat die Lehrpläne für die schulmäßige Ausbildung von Leibeserziehern und Sportlehrern durch Verordnung festzusetzen.
+§ 3. (1) Der zuständige Bundesminister hat die Lehrpläne für die schulmäßige Ausbildung von Leibeserziehern und Sportlehrern durch Verordnung festzusetzen.
 (2) Die Lehrpläne haben zu enthalten:
 - a) die allgemeinen Bildungsziele der betreffenden Art der Leibeserzieher- bzw. Sportlehrerausbildung, wobei sich letztere auf eine oder mehrere Sportarten beziehen kann;
 - b) die Bildungs- und Lehraufgaben der einzelnen Unterrichtsgegenstände und die didaktischen Grundsätze;
@@ -65,12 +65,12 @@ language_status: "official"
 (2) Von der Wiederholung eines Semesters gemäß Abs. 1 kann abgesehen werden, wenn trotz des Mangels in einem Unterrichtsgegenstand erwartet werden kann, daß der Schüler bis zum Ende der Ausbildung das für die Berufsausübung notwendige Wissen und Können erwirbt; hiebei ist insbesondere auf die Erfordernisse bei der Abschlußprüfung Bedacht zu nehmen. Die diesbezügliche Entscheidung auf Grund eines Antrages des Schülers obliegt dem Schulleiter unter Anwendung der Bestimmungen des AVG.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12119561","since":"1998-01-10","amended_by":"BGBl. I Nr. 24/1998"} -->
+<!-- {"label":"§ 7","id":"NOR40163013","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **Abschlußprüfung**
 § 7. (1) Die Ausbildung zum Leibeserzieher an Schulen ist durch eine Befähigungsprüfung, die übrigen Ausbildungen sind durch Abschlußprüfungen abzuschließen.
-(2) Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat durch Verordnung unter Bedachtnahme auf den Lehrplan der betreffenden Art der Sportlehrerausbildung, insbesondere auf das Bildungsziel dieser Ausbildung, die Prüfungsgegenstände festzulegen.
-(3) Die Prüfung ist vor einer Kommission abzulegen. Der Vorsitzende dieser Kommission ist vom Bundesminister für Unterricht und kulturelle Angelegenheiten zu bestellen. Der Vorsitzende muß Fachmann auf dem Gebiet des Sportwesens sein und eine entsprechende pädagogische Ausbildung besitzen. Die weiteren Mitglieder haben die betreffenden Unterrichtsgegenstände unterrichtende Lehrer zu sein.
+(2) Der zuständige Bundesminister hat durch Verordnung unter Bedachtnahme auf den Lehrplan der betreffenden Art der Sportlehrerausbildung, insbesondere auf das Bildungsziel dieser Ausbildung, die Prüfungsgegenstände festzulegen.
+(3) Die Prüfung ist vor einer Kommission abzulegen. Der Vorsitzende dieser Kommission ist vom zuständigen Bundesminister zu bestellen. Der Vorsitzende muß Fachmann auf dem Gebiet des Sportwesens sein und eine entsprechende pädagogische Ausbildung besitzen. Die weiteren Mitglieder haben die betreffenden Unterrichtsgegenstände unterrichtende Lehrer zu sein.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12119562","since":"1974-09-01"} -->
@@ -88,20 +88,20 @@ language_status: "official"
 (3) Der Unterricht an den Bundesanstalten für Leibeserziehung ist unentgeltlich.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12119564","since":"1998-01-10","amended_by":"BGBl. I Nr. 24/1998"} -->
+<!-- {"label":"§ 10","id":"NOR40163014","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **Anwendung sonstiger schulrechtlicher Vorschriften**
 § 10. (1) Die Bestimmungen des Bundes-Schulaufsichtsgesetzes, BGBl. Nr. 240/1962, des Privatschulgesetzes, BGBl. Nr. 244/1962, und des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, alle in der jeweils geltenden Fassung, bleiben durch dieses Bundesgesetz unberührt.
 (2) Soweit dieses Bundesgesetz bezüglich der inneren Ordnung nicht anderes bestimmt, finden die für die Anstalten der Lehrerbildung und der Erzieherbildung auf der Sekundarstufe (§ 3 Abs. 2 Z 1 lit. c und Abs. 4 Z 7 des Schulorganisationsgesetzes) geltenden Bestimmungen des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, Anwendung.
-(3) Hinsichtlich der Unterrichtszeit gelten die Bestimmungen des Schulzeitgesetzes 1985, BGBl. Nr. 77, für die mittleren Anstalten der Lehrerbildung und der Erzieherbildung. Der Bundesminister darf durch Verordnung eine abweichende Regelung insoweit treffen, als dies im Hinblick auf die besonderen Erfordernisse der in diesem Bundesgesetz geregelten Lehrgänge unter Bedachtnahme auf den jeweiligen Lehrplan erforderlich ist.
+(3) Hinsichtlich der Unterrichtszeit gelten die Bestimmungen des Schulzeitgesetzes 1985, BGBl. Nr. 77, für die höheren Anstalten der Lehrerbildung und der Erzieherbildung. Der Bundesminister darf durch Verordnung eine abweichende Regelung insoweit treffen, als dies im Hinblick auf die besonderen Erfordernisse der in diesem Bundesgesetz geregelten Lehrgänge unter Bedachtnahme auf den jeweiligen Lehrplan erforderlich ist.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR12119565","since":"1998-01-01","amended_by":"BGBl. I Nr. 24/1998"} -->
+<!-- {"label":"§ 10a","id":"NOR40163015","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **Zweckgebundene Gebarung**
-§ 10a. (1) Die Leiter von Bundesanstalten für Leibeserziehung sind ermächtigt, Teile der Schulliegenschaft samt Inventar für nichtschulische Zwecke an Dritte zu überlassen, sofern dadurch die Erfüllung der Aufgaben der Schulen zur Ausbildung von Leibeserziehern und Sportlehrern (§ 1) nicht beeinträchtigt wird. Dabei sind Überlassungen für sportliche und künstlerische Zwecke sowie für Zwecke der Erwachsenenbildung und des Volksbüchereiwesens im Sinne des Bundes-Sportförderungsgesetzes, BGBl. Nr. 2/1970, des Kunstförderungsgesetzes, BGBl. Nr. 146/1988, sowie des Bundesgesetzes über die Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln, BGBl. Nr. 171/1973, jeweils in der geltenden Fassung, sowie Überlassungen für Zwecke im Rahmen der Teilrechtsfähigkeit gemäß § 10b vorrangig zu behandeln.
+§ 10a. (1) Die Leiter von Bundesanstalten für Leibeserziehung sind ermächtigt, Teile der Schulliegenschaft samt Inventar für nichtschulische Zwecke an Dritte zu überlassen, sofern dadurch die Erfüllung der Aufgaben der Schulen zur Ausbildung von Leibeserziehern und Sportlehrern (§ 1) nicht beeinträchtigt wird. Dabei sind Überlassungen für sportliche und künstlerische Zwecke sowie für Zwecke der Erwachsenenbildung und des Volksbüchereiwesens im Sinne des Bundes-Sportförderungsgesetzes 2013, BGBl. I Nr. 100/2013, des Kunstförderungsgesetzes, BGBl. Nr. 146/1988, sowie des Bundesgesetzes über die Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln, BGBl. Nr. 171/1973, jeweils in der geltenden Fassung, sowie Überlassungen für Zwecke im Rahmen der Teilrechtsfähigkeit gemäß § 10b vorrangig zu behandeln.
 (2) Für die Überlassung von Teilen der Liegenschaft gemäß Abs. 1 ist ein mindestens angemessenes Entgelt (insbesondere Mietzins, Beiträge für den Betriebsaufwand, Umsatzsteuer) einzuheben.
-(3) Abweichend von Abs. 2 ist bei Überlassung von Teilen der Schulliegenschaft für Zwecke gemäß Abs. 1 zweiter Satz ein Beitrag in der Höhe des durch die Überlassung entstandenen Mehraufwandes einzuheben.
+(3) Abweichend von Abs. 2 ist bei Überlassung von Teilen der Schulliegenschaft für Zwecke gemäß Abs. 1 zweiter Satz ein Beitrag in der Höhe des durch die Überlassung entstandenen Mehraufwandes einzuheben. § 22 des Bundes-Sportförderungsgesetzes 2013 betreffend die Überlassung gegen jederzeitigen Widerruf bleibt unberührt.
 (4) Abweichend von Abs. 2 und 3 kann bei Überlassung von Teilen der Schulliegenschaft für Zwecke, die im Interesse der Schule gelegen sind, ein Beitrag eingehoben werden, der den Betriebsaufwand nicht übersteigen darf.
 (5) Gemäß Abs. 2 bis 4 eingehobene Entgelte bzw. Beiträge sind im Sinne des § 17 Abs. 5 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, in der geltenden Fassung, zweckgebunden vorrangig für die Bedeckung der durch die Überlassung entstandenen Mehrausgaben sowie weiters für andere Zwecke der Schule zu verwenden.
 (6) Sofern durch die Überlassung von Teilen der Schulliegenschaft gemäß Abs. 1 Mietverhältnisse begründet werden, unterliegen diese nicht den Bestimmungen des Mietrechtsgesetzes.
@@ -141,7 +141,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 (2) Lehrgänge an Bundesanstalten für Leibeserziehung, die vor dem Inkrafttreten dieses Bundesgesetzes begonnen wurden, sind nach den bisherigen Vorschriften zum Abschluß zu führen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40067448","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"§ 12","id":"NOR40163016","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **Inkrafttreten**
 § 12. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
@@ -153,9 +153,10 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 (5) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2005 treten wie folgt in Kraft:
 - 1. § 10b Abs. 5 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
 - 2. § 3 Abs. 3 lit. a und b tritt mit 1. September 2006 in Kraft.
+(6) § 3 Abs. 1, § 7 Abs. 2 und 3, § 10 Abs. 3, § 10a Abs. 1 und 3 sowie § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2014 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12119569","since":"1998-01-10","amended_by":"BGBl. I Nr. 24/1998"} -->
+<!-- {"label":"§ 13","id":"NOR40163017","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **Vollziehung**
-§ 13. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Unterricht und kulturelle Angelegenheiten, hinsichtlich des § 9 Abs. 2 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
+§ 13. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Bildung und Frauen, hinsichtlich des § 9 Abs. 2 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
