@@ -181,7 +181,7 @@ Verschmelzungsstichtag ist der 31. Dezember 1999. Der Verschmelzung sind die Jah
 § 17. Auf die Vorgänge gemäß Artikel II und III sind die Bestimmungen gemäß Artikel I § 10 Abs. 2 bis 7 anzuwenden. Sofern in diesem Bundesgesetz nichts Abweichendes bestimmt ist, gelten die Vorschriften des Umgründungssteuergesetzes.
 
 ## Art. 5 § 18
-<!-- {"label":"Art. 5 § 18","id":"NOR40007575","since":"2000-05-17"} -->
+<!-- {"label":"Art. 5 § 18","id":"NOR40163088","since":"2014-07-10","amended_by":"BGBl. I Nr. 46/2014"} -->
 
 **Artikel V**
 **Übergangsvorschriften**
@@ -195,6 +195,7 @@ Verschmelzungsstichtag ist der 31. Dezember 1999. Der Verschmelzung sind die Jah
 Die §§ 4, 5, 6, 7, 8, 9, 11, 11a, 11b, 12, 13, 13a, 14, 15 Abs. 1 und Abs. 2 erster und zweiter Satz, 16 mit Ausnahme von Abs. 4 erster Satz und 24 des Poststrukturgesetzes, BGBl. Nr. 201/1996, in der Fassung der Bundesgesetze BGBl. Nr. 742/1996 und 797/1996 sowie BGBl. I Nr. 97/1997, 138/1997, 79/1998, 6/1999, 31/1999 und 161/1999.
 (3) Verweise auf das ÖIAG-Gesetz 1986 in der zuletzt geltenden Fassung in den anderen Gesetzen beziehen sich auf das ÖIAG-Gesetz 2000.
 (4) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in ihrer jeweils geltenden Fassung anzuwenden.
+(5) § 1 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl I Nr. 46/2014 tritt mit 1. Jänner 2015 in Kraft.
 
 ## Art. 5 § 19
 <!-- {"label":"Art. 5 § 19","id":"NOR40007576","since":"2000-05-17"} -->
