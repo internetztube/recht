@@ -426,7 +426,7 @@ erteilt.
 § 55. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 42 Abs. 3, § 47 Abs. 1 und § 48 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 47 Abs. 2, § 50, § 50a, und § 52 Abs. 1a bis 1c der Bundesminister für Finanzen, hinsichtlich § 52 Abs. 2 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz, hinsichtlich der übrigen Bestimmungen der Bundesminister für Verkehr, Innovation und Technologie betraut.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40137740","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 56","id":"NOR40163050","since":"2014-07-10","amended_by":"BGBl. I Nr. 46/2014"} -->
 
 **Inkrafttreten**
 § 56. (1) Dieses Bundesgesetz tritt hinsichtlich der §§ 1, 4 bis 12, 14, 15, 18, 19 Abs. 1 und Abs. 3 bis 6, 20, 21 Abs. 1, 22 sowie 23 mit 1. Jänner 1993, hinsichtlich der §§ 2, 3, 13, 16, 17, 19 Abs. 2 sowie 21 Abs. 2 und 3 mit 1. Jänner 1994 in Kraft.
@@ -447,3 +447,4 @@ erteilt.
 (13) § 52a samt Überschrift in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2012 in Kraft.
 (14) § 53a in der Fassung des Bundesgesetzes, BGBl. I Nr. 129/2011 tritt mit 1. Jänner 2004 in Kraft.
 (15) § 52 Abs. 5 Z 5 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Jänner 2014 in Kraft.
+(16) § 52 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 tritt am 1. Jänner 2015 in Kraft und ist auch auf Personen anzuwenden, die im Zeitpunkt des Inkrafttretens dieser Bestimmung Anspruch auf wiederkehrende Leistungen nach dem BB-PG haben.
