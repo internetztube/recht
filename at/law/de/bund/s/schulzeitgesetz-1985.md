@@ -20,7 +20,7 @@ language_status: "official"
 § 1. Der Abschnitt I gilt für die im Schulorganisationsgesetz, BGBl. Nr. 242/1962, geregelten öffentlichen mittleren Schulen und höheren Schulen, für die im Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr. 175/1966, geregelten öffentlichen höheren land- und forstwirtschaftlichen Lehranstalten, für die land- und forstwirtschaftlichen Fachschulen des Bundes im Sinne des Art. 14a Abs. 2 lit. c B-VG sowie für die im Forstgesetz 1975, BGBl. Nr. 440, geregelte Forstfachschule. Ferner gilt der Abschnitt I für öffentliche Praxisschulen gemäß § 33a Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, für das Bundes-Blindenerziehungsinstitut in Wien, das Bundesinstitut für Gehörlosenbildung in Wien sowie für die Bundes-Berufsschule für Uhrmacher in Karlstein in Niederösterreich.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40150827","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40163031","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **Schuljahr**
 § 2. (1) Das Schuljahr beginnt in den Bundesländern Burgenland, Niederösterreich und Wien am ersten Montag, in den Bundesländern Kärnten, Oberösterreich, Salzburg, Steiermark, Tirol und Vorarlberg am zweiten Montag im September und dauert bis zum Beginn des nächsten Schuljahres.
@@ -41,11 +41,10 @@ language_status: "official"
 - 6. die Tage vom Samstag vor dem Palmsonntag bis einschließlich Dienstag nach Ostern (Osterferien);
 - 7. die Tage vom Samstag vor bis einschließlich Dienstag nach Pfingsten (Pfingstferien).
 (5) Aus Anlässen des schulischen oder sonstigen öffentlichen Lebens kann das Klassen- oder Schulforum bzw. der Schulgemeinschaftsausschuß höchstens fünf Tage in jedem Unterrichtsjahr schulfrei erklären. Ferner kann die zuständige Schulbehörde in besonderen Fällen des schulischen oder sonstigen öffentlichen Lebens einen weiteren Tag durch Verordnung schulfrei erklären. Für öffentliche Praxisschulen sowie für jene mit Unter- und Oberstufe geführten allgemein bildenden höheren Schulen, an denen für alle Klassen und Schulstufen der Samstag schulfrei ist, hat die zuständige Schulbehörde zwei zwischen unterrichtsfreie Tage fallende Schultage in jedem Unterrichtsjahr durch Verordnung schulfrei zu erklären. Diese schulfrei erklärten Tage vermindern die im ersten Satz für die Schulfreierklärung durch das Klassen- oder Schulforum bzw. den Schulgemeinschaftsausschuss vorgesehenen Tage. Verordnungen gemäß dem dritten Satz sind bis spätestens 30. September des vorangehenden Schuljahres zu erlassen.
-(6) Wenn die für die Durchführung von kommissionellen Prüfungen notwendige Anzahl von aufeinanderfolgenden Schultagen in der in Betracht kommenden Zeit des Unterrichtsjahres nicht zur Verfügung steht oder die Durchführung solcher Prüfungen den Unterrichtsbetrieb wesentlich erschwert, können diese Prüfungen auch an sonst schulfreien Tagen - ausgenommen die in Abs. 4 Z 2 genannten Tage, der 24. und der 31. Dezember und die letzten drei Tage der Karwoche - abgehalten werden.
-(7) Bei Unbenützbarkeit des Schulgebäudes, in Katastrophenfällen und aus sonstigen zwingenden oder aus im öffentlichen Interesse gelegenen Gründen kann die zuständige Schulbehörde höchstens drei Tage oder der zuständige Bundesminister die unumgänglich notwendige Zeit durch Verordnung schulfrei erklären. Hiebei ist zu verordnen, daß die über sechs hinausgehenden schulfreien Tage durch Verringerung der in den Abs. 2, 4, 5 und 8 vorgesehenen schulfreien Tage - ausgenommen die im Abs. 4 Z 1 genannten Tage, der 24. und 31. Dezember und die letzten drei Tage der Karwoche - einzubringen sind, wobei die ersten sechs Tage in die Einbringung einbezogen werden können; die Hauptferien dürfen jedoch zu diesem Zweck um nicht mehr als zwei Wochen verkürzt werden. Ist die Zahl der schulfrei erklärten Tage sechs oder weniger, so kann die nach dem ersten Satz dieses Absatzes zuständige Behörde eine derartige Verfügung treffen.
+(6) Wenn die für die Durchführung von kommissionellen Prüfungen notwendige Anzahl von aufeinanderfolgenden Schultagen in der in Betracht kommenden Zeit des Unterrichtsjahres nicht zur Verfügung steht oder die Durchführung solcher Prüfungen den Unterrichtsbetrieb wesentlich erschwert, können diese Prüfungen auch an sonst schulfreien Tagen – ausgenommen die in Abs. 4 Z 2 genannten Tage, der 24. und der 31. Dezember und die letzten drei Tage der Karwoche – abgehalten werden.
+(7) Bei Unbenützbarkeit des Schulgebäudes, in Katastrophenfällen und aus sonstigen zwingenden oder aus im öffentlichen Interesse gelegenen Gründen kann die zuständige Schulbehörde höchstens drei Tage oder der zuständige Bundesminister die unumgänglich notwendige Zeit durch Verordnung schulfrei erklären. Hiebei ist zu verordnen, daß die über sechs hinausgehenden schulfreien Tage durch Verringerung der in den Abs. 2, 4, 5 und 8 vorgesehenen schulfreien Tage – ausgenommen die im Abs. 4 Z 2 genannten Tage, der 24. und 31. Dezember und die letzten drei Tage der Karwoche – einzubringen sind, wobei die ersten sechs Tage in die Einbringung einbezogen werden können; die Hauptferien dürfen jedoch zu diesem Zweck um nicht mehr als zwei Wochen verkürzt werden. Ist die Zahl der schulfrei erklärten Tage sechs oder weniger, so kann die nach dem ersten Satz dieses Absatzes zuständige Behörde eine derartige Verfügung treffen.
 (8) Das Klassen- oder Schulforum bzw. der Schulgemeinschaftsausschuss kann auf Grund besonderer regionaler Erfordernisse den Samstag für die gesamte Schule, einzelne Schulstufen oder einzelne Klassen zum Schultag erklären. An Schulen, an denen der Samstag ein Schultag ist, kann der Schulgemeinschaftsausschuss auf Grund regionaler Erfordernisse den Samstag für die gesamte Schule, einzelne Schulstufen oder einzelne Klassen schulfrei erklären.
-(9) (Anm.: aufgehoben durch BGBl. Nr. 467/1995)
-(10) (Anm.: aufgehoben durch BGBl. Nr. 467/1995)
+(Anm.: Abs. 9 und 10 aufgehoben durch BGBl. Nr. 467/1995)
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40074669","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
@@ -75,10 +74,10 @@ language_status: "official"
 (6) An ganztägigen Schulformen ist der Betreuungsteil an allen Schultagen mit Ausnahme des Samstags bis mindestens 16.00 Uhr und längstens 18.00 Uhr anzubieten; während der Unterrichtsstunden (einschließlich der dazugehörigen Pausen) für die zum Betreuungsteil angemeldeten Schüler entfällt die Betreuung. Eine Stunde des Betreuungsteiles umfaßt 50 Minuten und die Dauer einer allenfalls vorangehenden Pause.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12125975","since":"1995-07-22","amended_by":"BGBl. Nr. 467/1995"} -->
+<!-- {"label":"§ 6","id":"NOR40163032","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **Schulversuche**
-§ 6. Der Bundesminister für Unterricht und kulturelle Angelegenheiten oder mit dessen Zustimmung der Landesschulrat (Kollegium) können, wenn dies zur Erprobung besonderer pädagogischer oder schulorganisatorischer Maßnahmen erforderlich ist, an Schulen der im § 1 genannten Arten Schulversuche durchführen, bei denen vom Abschnitt I abgewichen wird. Die Anzahl der Klassen, an denen solche Schulversuche durchgeführt werden, darf 5 vH der Anzahl der Klassen an gleichartigen Schulen im Bundesgebiet nicht übersteigen.
+§ 6. Der zuständige Bundesminister oder mit dessen Zustimmung der Landesschulrat (Kollegium) können, wenn dies zur Erprobung besonderer pädagogischer oder schulorganisatorischer Maßnahmen erforderlich ist, an Schulen der im § 1 genannten Arten Schulversuche durchführen, bei denen vom Abschnitt I abgewichen wird. Die Anzahl der Klassen, an denen solche Schulversuche durchgeführt werden, darf 5 vH der Anzahl der Klassen an gleichartigen Schulen im Bundesgebiet nicht übersteigen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12121563","since":"1989-01-01","amended_by":"BGBl. Nr. 144/1988"} -->
@@ -144,9 +143,9 @@ soweit sie nicht gemäß den folgenden Absätzen schulfrei sind.
 § 11. Die Ausführungsgesetzgebung hat vorzusehen, daß die nach dem Ausführungsgesetz zuständige Behörde zur Erprobung von Schulzeitregelungen an Pflichtschulen (ausgenommen die im § 1 zweiter Satz genannten Schulen) Schulversuche durchführen kann, bei denen von den ausführungsgesetzlichen Bestimmungen über die Unterrichtszeit abgewichen wird. Die Anzahl der Klassen an Pflichtschulen, an denen solche Schulversuche durchgeführt werden, darf 5 vH der Anzahl der Klassen an gleichartigen Pflichtschulen im betreffenden Bundesland nicht übersteigen. Derartige Schulversuche dürfen nur soweit durchgeführt werden, als dadurch in die Vollziehung des Bundes fallende Angelegenheiten nicht berührt werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12121557","since":"1985-02-22"} -->
+<!-- {"label":"§ 12","id":"NOR40163033","since":"2014-07-10"} -->
 
-§ 12. Vor der Erlassung von Verordnungen auf Grund der Ausführungsgesetze ist der Landesschulrat zu hören.
+§ 12. Vor der Erlassung von Verordnungen auf Grund der Ausführungsgesetze ist der Landesschulrat zu hören. Für die Fälle der §§ 8 Abs. 8 und 10 Abs. 10 kann, wenn die Schulfreierklärung wegen Gefahr in Verzug ohne Aufschub geboten ist, in den Ausführungsgesetzen an Stelle der Anhörung des Landesschulrates auch eine nachträgliche Information des Landesschulrates vorgesehen werden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40074672","since":"2006-02-17","amended_by":"BGBl. I Nr. 20/2006"} -->
@@ -182,7 +181,7 @@ soweit sie nicht gemäß den folgenden Absätzen schulfrei sind.
 (3) (Grundsatzbestimmung) Die Abs. 1 und 2 gelten bezüglich der öffentlichen Pflichtschulen (ausgenommen die im § 1 zweiter Satz genannten Schulen) als Grundsatzbestimmungen.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40150947","since":"2013-05-24","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 16a","id":"NOR40163034","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 § 16a. (1) Die folgenden Paragraphen in der Fassung des Bundesgesetzes BGBl. Nr. 516/1993 treten wie folgt in Kraft:
 - 1. § 2 Abs. 5 und 7 bis 10, § 5 Abs. 1, 2 und 3, § 6, § 13 Abs. 3, § 15 Abs. 2 und § 17 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt,
@@ -210,6 +209,9 @@ soweit sie nicht gemäß den folgenden Absätzen schulfrei sind.
 - 1. § 4 Abs. 4 tritt mit 1. September 2012 in Kraft;
 - 2. (Grundsatzbestimmung) die Überschrift des Unterabschnitts A in Abschnitt II tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2012 in Kraft zu setzen.
 (9) § 2 Abs. 4 Z 3, Abs. 5 und 7 sowie § 4 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2013 treten mit 1. Jänner 2014 in Kraft.
+(10) Die nachstehend genannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2014 treten wie folgt in bzw. außer Kraft:
+- 1. § 2 Abs. 7, § 6 und § 17 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. (Grundsatzbestimmung) § 12 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 16b
 <!-- {"label":"§ 16b","id":"NOR40096114","since":"2008-01-01","amended_by":"BGBl. I Nr. 29/2008"} -->
@@ -224,9 +226,9 @@ soweit sie nicht gemäß den folgenden Absätzen schulfrei sind.
 § 16c. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40074677","since":"2006-02-17","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 17","id":"NOR40163035","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
 
-§ 17. Mit der Vollziehung dieses Bundesgesetzes, soweit sie in die Zuständigkeit des Bundes fällt, sowie mit der Wahrnehmung der dem Bund gemäß Art. 14 Abs. 8 B-VG zustehenden Rechte auf dem durch dieses Bundesgesetz geregelten Gebiet ist der Bundesminister für Bildung, Wissenschaft und Kultur betraut.
+§ 17. Mit der Vollziehung dieses Bundesgesetzes, soweit sie in die Zuständigkeit des Bundes fällt, sowie mit der Wahrnehmung der dem Bund gemäß Art. 14 Abs. 8 B-VG zustehenden Rechte auf dem durch dieses Bundesgesetz geregelten Gebiet ist der Bundesminister für Bildung und Frauen betraut.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161663","since":"1991-06-12"} -->
