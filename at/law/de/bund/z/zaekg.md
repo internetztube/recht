@@ -1388,7 +1388,7 @@ sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzusch
 § 125. Für Disziplinarvergehen von Angehörigen des zahnärztlichen Berufs, hinsichtlich derer mit Ablauf des 31. Dezember 2005 keine Verfolgungshandlung gesetzt oder kein Einleitungsbeschluss gefasst wurde, wird der Fortlauf der Verjährungsfrist gemäß § 56 Abs. 1 vom 1. Jänner 2006 bis zur Konstituierung der Disziplinarorgane erster Instanz nach den Bestimmungen dieses Bundesgesetzes, spätestens bis 30. Juni 2006, gehemmt.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40150256","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 126","id":"NOR40163058","since":"2014-07-10","amended_by":"BGBl. I Nr. 46/2014"} -->
 
 **2. Abschnitt**
 **Schlussbestimmungen**
@@ -1401,10 +1401,11 @@ sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzusch
 - 2. § 21 samt Überschrift außer Kraft.
 (5) § 19 Abs. 1 Z 5 und § 35 Abs. 2 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2012 treten mit 1. Jänner 2013 in Kraft.
 (6) Die erstmalige Wahl des/der zweiten Vizepräsidenten/Vizepräsidentin in Bundesländern mit mehr als 1000 Kammermitgliedern sowie des/der Sukzessors/Sukzessorin des/der Landesfinanzreferenten/Landesfinanzreferentin hat durch den Landesausschuss aus dem Kreis seiner Mitglieder und Sukzessoren/Sukzessorinnen innerhalb von drei Monaten nach Kundmachung des Bundesgesetzes BGBl. I Nr. 38/2012 zu erfolgen.
-(7) § 7 Abs 4 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2012 tritt mit 25. Oktober 2013 in Kraft.
+(7) § 7 Abs. 4 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2012 tritt mit 25. Oktober 2013 in Kraft.
 (8) Mit 1. Jänner 2014 treten
 - 1. das Inhaltsverzeichnis, § 35 Abs. 3, § 53 Abs. 1, § 57 Abs. 5, § 61 samt Überschrift, § 62 Abs. 1, § 63 samt Überschrift, § 68 samt Überschrift, §§ 69 bis 77, § 79 Abs. 2, § 79a samt Überschrift, § 80, § 81, § 83, 85a samt Überschrift, die Überschrift des 5. Abschnitts des 5. Hauptstücks, § 86 samt Überschrift, § 96 Abs. 3 und 5, § 97 Abs. 2, § 98, § 98a samt Überschrift, § 100 Abs. 3, § 105 Abs. 5 bis 7 und § 109 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 in Kraft sowie
 - 2. § 13 Abs. 5 zweiter Satz, §§ 65 bis 67 samt Überschriften, §§ 87 bis 94 samt Überschriften und der 8. Abschnitt der 5. Hauptstücks außer Kraft.
+(9) Die §§ 32 und 49 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 treten mit 1. Jänner 2015 in Kraft.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR40097463","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
