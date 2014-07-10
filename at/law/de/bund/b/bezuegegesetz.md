@@ -692,9 +692,9 @@ des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Europ�
   - b) für die ab dem Betrag von 4 230 Euro liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen um jeweils 11,7 Prozentpunkte.
 
 ## Art. 7 § 45
-<!-- {"label":"Art. 7 § 45","id":"NOR40137742","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"Art. 7 § 45","id":"NOR40163045","since":"2014-07-10","amended_by":"BGBl. I Nr. 46/2014"} -->
 
-ABSCHNITT III
+**ABSCHNITT III**
 **Artikel VII**
 **Übergangsbestimmungen**
 § 45. (1) Dieses Bundesgesetz tritt am 1. Juli 1972 in Kraft. In diesem Zeitpunkt treten die Bundesgesetze vom 29. Feber 1956, BGBl. Nr. 57, über die Bezüge der Mitglieder des Nationalrates und des Bundesrates, bestimmter oberster Organe der Vollziehung und des Präsidenten des Rechnungshofes und vom 15. Dezember 1961, BGBl. Nr. 16/1962, mit dem bestimmten obersten Organen der Vollziehung und des Rechnungshofes Ruhebezüge gewährt werden und das Bundesgesetz vom 29. Feber 1956, BGBl. Nr. 57, über die Bezüge der Mitglieder des Nationalrates und des Bundesrates, bestimmter oberster Organe der Vollziehung und des Präsidenten des Rechnungshofes abgeändert und ergänzt wird, außer Kraft.
@@ -705,7 +705,7 @@ ABSCHNITT III
 (4) Es treten in Kraft:
 - 1. § 28 Abs. 2 in der Fassung des Art. VI Z 1 lit. a des Bundesgesetzes BGBl. Nr. 665/1994, § 31 in der Fassung des Art. VI Z 2 lit. a des Bundesgesetzes BGBl. Nr. 665/1994 und § 44 Abs. 1 in der Fassung des Art. VI Z 4 lit. a des Bundesgesetzes BGBl. Nr. 665/1994 mit 1. Jänner 1994,
 - 2. § 28 Abs. 2 in der Fassung des Art. VI Z 1 lit. b des Bundesgesetzes BGBl. Nr. 665/1994, § 31 in der Fassung des Art. VI Z 2 lit. b des Bundesgesetzes BGBl. Nr. 665/1994, § 34 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 665/1994 und § 44 Abs. 1 in der Fassung des Art. VI Z 4 lit. b des Bundesgesetzes BGBl. Nr. 665/1994 mit 1. Juli 1994.
-(5) (Anm.: Durch Art. 2 § 2 Abs. 2 Z 10, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
+(Anm.: Abs. 5 wurde durch Art. 2 § 2 Abs. 2 Z 10, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (6) Es treten in Kraft:
 - 1. hinsichtlich der obersten Organe nach § 1: § 14 Abs. 1 bis 3 und 5 bis 10 in der Fassung des Bundesgesetzes BGBl. Nr. 19/1995 mit 9. Oktober 1994,
 - 2. der Titel, § 1 Abs. 1, § 6, § 7 Abs. 2 bis 4, § 9 Abs. 2, § 10 Abs. 1 bis 3, § 16 Abs. 3, § 17 Abs. 2, § 18 Abs. 1, § 19 Abs. 1, § 19a, Art. IIIa (§§ 23a bis 23i), § 25 Abs. 2 lit. a, § 25 Abs. 4 und 5, § 29, § 29a Abs. 3 und 6, § 35 Abs. 1 und 4, § 38, § 41 Abs. 3 Art. VIa (§§ 44a bis 44l), Art. VIb, § 44m und § 47a in der Fassung des Bundesgesetzes BGBl. Nr. 19/1995 mit 1. Jänner 1995,
@@ -727,7 +727,7 @@ ABSCHNITT III
 - 1. § 26 Abs. 1 und 3, § 37, § 44c Abs. 1 und 3 und § 49 mit 1. Mai 1996,
 - 2. § 44m mit 1. Juni 1996.
 (12) Die §§ 29a Abs. 2, 29b, 36 Abs. 2, 44g Abs. 2 und 44h in der Fassung des Bundesgesetzes BGBl. Nr. 375/1996 treten mit 1. Mai 1996 in Kraft.
-(13) (Anm.: Durch Art. 2 § 2 Abs. 2 Z 10, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
+(Anm.: Abs. 13 wurde durch Art. 2 § 2 Abs. 2 Z 10, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (14) Es treten in Kraft:
 - 1. § 10 Abs. 1, § 12 Abs. 1, § 23g Abs. 1, Art. IIIb (§ 23j) samt Überschrift, § 31, § 34, § 44 Abs. 1, § 44j und § 49c in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 mit 1. Jänner 1997,
 - 2. § 2 Abs. 5 und § 18 in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 und die Aufhebung des § 23c Abs. 5, des § 23h Abs. 2 und 3 und des § 23i durch das Bundesgesetz BGBl. Nr. 392/1996 mit 1. April 1997.
@@ -748,6 +748,7 @@ ABSCHNITT III
 (24) § 49e Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2009 tritt mit 14. Juli 2009 in Kraft.
 (25) Die §§ 28 Abs. 2 und 44e Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
 (26) § 44n Z 2 lit. a und b in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Juli 2012 in Kraft.
+(27) § 44n in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 tritt mit 1. Jänner 2015 in Kraft.
 
 ## Art. 7 § 45a
 <!-- {"label":"Art. 7 § 45a","id":"NOR12015427","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
