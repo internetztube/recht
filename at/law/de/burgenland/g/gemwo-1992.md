@@ -79,7 +79,7 @@ language_status: "official"
 (3) Das Amt des Mitgliedes einer örtlichen Wahlbehörde ist ein öffentliches Ehrenamt, zu dessen Annahme jeder Wahlberechtigte verpflichtet ist, der im Amtsbereich der Gemeindewahlbehörde seinen Wohnsitz (§ 17) hat.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG12004388","since":"1992-07-01"} -->
+<!-- {"label":"§ 6","id":"LBG40016217","since":"2014-07-18","amended_by":"LGBl. Nr. 31/2014"} -->
 
 **§ 6**
 **Gemeindewahlbehörden**
@@ -196,7 +196,7 @@ oder
 - 2. die Person in der Gemeinde nach melderechtlichen Vorschriften nicht gemeldet ist.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40013007","since":"2012-01-01","amended_by":"LGBl. Nr. 1/2012"} -->
+<!-- {"label":"§ 18","id":"LBG40016218","since":"2014-07-18","amended_by":"LGBl. Nr. 31/2014"} -->
 
 **§ 18**
 **Ausschluss vom Wahlrecht**
@@ -239,7 +239,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (4) Die Wählerverzeichnisse sind in Gemeinden, die nicht in Wahlsprengel eingeteilt sind, nach dem Namensalphabet der Wahlberechtigten, wenn aber eine Gemeinde in Wahlsprengel eingeteilt ist, nach Wahlsprengeln und gegebenenfalls nach Ortschaften, Straßen und Hausnummern anzulegen und haben die aus dem Muster in Anlage 1 ersichtlichen Angaben zu enthalten.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40015855","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 21","id":"LBG40016219","since":"2014-07-18","amended_by":"LGBl. Nr. 31/2014"} -->
 
 **§ 21**
 **Auflegung des Wählerverzeichnisses**
@@ -257,7 +257,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (3) Unter denselben Voraussetzungen sind auch allfällige Nachträge zum Wählerverzeichnis auszufolgen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40013010","since":"2012-01-01","amended_by":"LGBl. Nr. 1/2012"} -->
+<!-- {"label":"§ 23","id":"LBG40016220","since":"2014-07-18","amended_by":"LGBl. Nr. 31/2014"} -->
 
 **§ 23**
 **Einsprüche**
@@ -268,7 +268,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (5) Die Namen der Einspruchswerber unterliegen dem Amtsgeheimnis.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40013011","since":"2012-01-01","amended_by":"LGBl. Nr. 1/2012"} -->
+<!-- {"label":"§ 24","id":"LBG40016221","since":"2014-07-18","amended_by":"LGBl. Nr. 31/2014"} -->
 
 **§ 24**
 **Entscheidung über Einsprüche**
@@ -276,7 +276,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (2) Verspätet eingelangte Einsprüche sind von der Gemeindewahlbehörde zurückzuweisen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40015856","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 25","id":"LBG40016222","since":"2014-07-18","amended_by":"LGBl. Nr. 31/2014"} -->
 
 **§ 25**
 **Beschwerde an das Landesverwaltungsgericht**
@@ -293,7 +293,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 Erfordert die Entscheidung (§§ 24 und 25 Abs. 3) eine Richtigstellung des Wählerverzeichnisses, so hat die Gemeinde nach Eintritt der Rechtskraft der Entscheidung sofort die Richtigstellung des Wählerverzeichnisses unter Anführung der Entscheidungsdaten durchzuführen. Handelt es sich um die Aufnahme eines vorher im Wählerverzeichnis nicht enthaltenen Wahlberechtigten, ist sein Name am Schluß des betreffenden Wählerverzeichnisses mit der dort folgenden fortlaufenden Zahl anzuführen. An der Stelle des Wählerverzeichnisses, an der er ursprünglich einzutragen gewesen wäre, ist auf die fortlaufende Zahl der neuen Eintragung hinzuweisen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG40015857","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 27","id":"LBG40016223","since":"2014-07-18","amended_by":"LGBl. Nr. 31/2014"} -->
 
 **§ 27**
 **Abschluß des Wählerverzeichnisses**
@@ -323,21 +323,8 @@ An der Wahl des Gemeinderates und des Bürgermeisters dürfen nur Wahlberechtigt
 (1) Jeder Wahlberechtigte übt sein Wahlrecht grundsätzlich an dem Ort (Gemeinde, Wahlsprengel) aus, in dessen Wählerverzeichnis er eingetragen ist.
 (2) Wahlberechtigte, die im Besitz einer Wahlkarte sind, können ihr Wahlrecht auch außerhalb dieses Ortes ausüben.
 
-## § 30a
-<!-- {"label":"§ 30a","id":"LBG40008241","since":"2008-01-01","amended_by":"LGBl. Nr. 14/2008"} -->
-
-**4a. Abschnitt**
-**Wahlkarten**
-**§ 30a**
-**Anspruch auf Ausstellung einer Wahlkarte und Ausübung des Wahlrechts vor der Sonderwahlbehörde**
-(1) Wahlberechtigte, die voraussichtlich am Wahltag verhindert sein werden, ihre Stimme vor der zuständigen Wahlbehörde abzugeben, etwa wegen Ortsabwesenheit, aus gesundheitlichen Gründen oder wegen Aufenthalts im Ausland, haben Anspruch auf Ausstellung einer Wahlkarte für die Wahl des Gemeinderats und des Bürgermeisters.
-(2) Anspruch auf Ausstellung einer Wahlkarte für die Ausübung des Wahlrechts haben ferner Personen, denen der Besuch des zuständigen Wahllokals am Wahltag infolge mangelnder Geh- und Transportfähigkeit oder Bettlägerigkeit, sei es aus Krankheits-, Alters- oder sonstigen Gründen, oder wegen ihrer Unterbringung in gerichtlichen Gefangenenhäusern, Strafvollzugsanstalten, im Maßnahmenvollzug oder in Hafträumen unmöglich ist. Diese Personen können gleichzeitig die Erteilung der Bewilligung zur Ausübung des Wahlrechts vor einer Sonderwahlbehörde beantragen. Dieser Antrag hat die genaue Angabe des Aufenthaltsortes des Antragstellers unter genauer Bezeichnung der Aufenthaltsräumlichkeiten zu enthalten.
-(3) Bei Vorliegen der Voraussetzungen gemäß Abs. 2 hat die Gemeinde die Bewilligung zur Ausübung des Wahlrechts vor der Sonderwahlbehörde zu erteilen.
-(4) Die Gemeinde hat spätestens zwei Tage vor dem Wahltag sämtliche gemäß Abs. 3 erteilten Bewilligungen in ein besonderes Verzeichnis (Muster Anlage 2) unter genauer Angabe des Aufenthaltsortes und der Aufenthaltsräumlichkeiten des Wahlberechtigten einzutragen und der Sonderwahlbehörde zu übermitteln.
-(5) Fallen bei einem Wahlberechtigten nachträglich die Voraussetzungen für die Inanspruchnahme einer Wahlkarte aus Gründen des Abs. 2 weg, so hat er die Gemeinde, in deren Bereich er sich aufgehalten hat, rechtzeitig vor dem Wahltag zu verständigen, dass er auf einen Besuch durch eine Sonderwahlbehörde verzichtet.
-
 ## § 30b
-<!-- {"label":"§ 30b","id":"LBG40013013","since":"2012-01-01","amended_by":"LGBl. Nr. 1/2012"} -->
+<!-- {"label":"§ 30b","id":"LBG40016225","since":"2014-07-18","amended_by":"LGBl. Nr. 31/2014"} -->
 
 **§ 30b**
 **Ausstellung der Wahlkarte**
@@ -349,7 +336,7 @@ An der Wahl des Gemeinderates und des Bürgermeisters dürfen nur Wahlberechtigt
 (6) Die Ausstellung der Wahlkarte ist im Wählerverzeichnis für die Wahl des Gemeinderats und des Bürgermeisters in der Rubrik „Anmerkung“ bei dem betreffenden Wähler mit dem Wort „Wahlkarte“ in auffälliger Weise zu vermerken. Wurde gleichzeitig die Bewilligung zur Ausübung des Wahlrechts vor einer Sonderwahlbehörde erteilt, ist dies in der Rubrik „Anmerkungen“ bei dem betreffenden Wähler mit den Worten „Wahlkarte und Bewilligung gemäß § 30a Abs. 2“ in auffälliger Weise zu vermerken.
 
 ## § 30c
-<!-- {"label":"§ 30c","id":"LBG40013083","since":"2012-01-01","amended_by":"LGBl. Nr. 1/2012"} -->
+<!-- {"label":"§ 30c","id":"LBG40016226","since":"2014-07-18","amended_by":"LGBl. Nr. 31/2014"} -->
 
 **§ 30c**
 **Ausfolgung oder Übermittlung der Wahlkarten**
@@ -559,7 +546,7 @@ Die Gemeindewahlbehörde hat den Wahltag für die Wahl des Gemeinderates und des
 (3) Die Wahlzeit der Sonderwahlbehörde endet eine Stunde vor der Wahlzeit der gemäß § 45 Abs. 2 bestimmten Wahlbehörde. Die Wahlzeit der Sprengelwahlbehörde mit weniger als 50 Wahlberechtigten endet eine Stunde vor der Wahlzeit der gemäß § 45 Abs. 3 bestimmten Wahlbehörde.
 
 ## § 50
-<!-- {"label":"§ 50","id":"LBG12004424","since":"1992-07-01"} -->
+<!-- {"label":"§ 50","id":"LBG40016227","since":"2014-07-18","amended_by":"LGBl. Nr. 31/2014"} -->
 
 **§ 50**
 **Wahlzeugen**
@@ -620,7 +607,7 @@ Die Gemeindewahlbehörde hat den Wahltag für die Wahl des Gemeinderates und des
 (6) Erscheint ein Wahlkartenwähler vor der nach seiner ursprünglichen Eintragung im Wählerverzeichnis zuständigen Wahlbehörde, um sein Wahlrecht auszuüben, so hat er unter Verwendung der ihm bereits mit der Wahlkarte ausgefolgten Stimmzettel für die Wahl des Gemeinderats und des Bürgermeisters seine Stimme abzugeben, nachdem er die Wahlkarte der Wahlbehörde übergeben hat. Hat ein Wahlkartenwähler einen Stimmzettel nicht mehr zur Verfügung, so ist ihm vom Wahlleiter ein weiterer Stimmzettel auszufolgen. Im Übrigen sind auch in diesem Fall die Bestimmungen dieses Landesgesetzes zu beachten.
 
 ## § 55a
-<!-- {"label":"§ 55a","id":"LBG40013016","since":"2012-01-01","amended_by":"LGBl. Nr. 1/2012"} -->
+<!-- {"label":"§ 55a","id":"LBG40016228","since":"2014-07-18","amended_by":"LGBl. Nr. 31/2014"} -->
 
 **§ 55a**
 **Stimmabgabe im Wege der Briefwahl**
@@ -750,7 +737,7 @@ Die Reihung der wahlwerbenden Parteien auf dem amtlichen Stimmzettel richtet sic
 Enthält ein Wahlkuvert mehrere amtliche Stimmzettel für die Wahl des Gemeinderates, so sind sämtliche Eintragungen auf diesen amtlichen Stimmzetteln als auf einem von ihnen erfolgt anzusehen. Dies gilt sinngemäß für den Fall, daß ein Wahlkuvert mehrere amtliche Stimmzettel für die Wahl des Bürgermeisters enthält. Die Gültigkeit ist nach den §§ 61 bis 64 zu beurteilen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"LBG40008259","since":"2008-01-01","amended_by":"LGBl. Nr. 14/2008"} -->
+<!-- {"label":"§ 66","id":"LBG40016229","since":"2014-07-18","amended_by":"LGBl. Nr. 31/2014"} -->
 
 **9. Abschnitt**
 **Ermittlungsverfahren zur Feststellung des Wahlergebnisses**
@@ -780,7 +767,7 @@ Enthält ein Wahlkuvert mehrere amtliche Stimmzettel für die Wahl des Gemeinder
 (9) Die Sprengelwahlbehörden mit weniger als 50 Wahlberechtigten haben vor Entleerung der Wahlurne die Summe der im Abstimmungsverzeichnis eingetragenen Wähler und der von Wahlkartenwählern einbezogenen Wahlkuverts festzustellen. Ist diese Summe kleiner als 30, findet eine Auszählung der Stimmen vor dieser Wahlbehörde nicht statt. Die nicht zur Ausgabe bzw. zur Verwendung gelangten amtlichen Stimmzettel sind zu verpacken, mit einer entsprechenden Aufschrift zu versehen und sodann sämtliche in der Wahlurne befindlichen Wahlkuverts in der Wahlurne der gemäß § 45 Abs. 3 bestimmten Wahlbehörde zu geben. Hiebei ist eine Niederschrift unter sinngemäßer Anwendung des § 67 Abs. 1 Z 1 bis 7 abzufassen. Der Niederschrift sind die Unterlagen gemäß § 67 Abs. 2 Z 1 bis 3 und 6 anzuschließen. § 67 Abs. 3 und 4 ist anzuwenden.
 
 ## § 67
-<!-- {"label":"§ 67","id":"LBG12004439","since":"1992-07-01"} -->
+<!-- {"label":"§ 67","id":"LBG40016230","since":"2014-07-18","amended_by":"LGBl. Nr. 31/2014"} -->
 
 **§ 67**
 **Niederschrift über die Stimmenzählung**
