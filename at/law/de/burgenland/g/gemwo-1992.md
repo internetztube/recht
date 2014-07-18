@@ -85,7 +85,7 @@ language_status: "official"
 **Gemeindewahlbehörden**
 (1) Für jede Gemeinde ist eine Gemeindewahlbehörde zu bilden.
 (2) Die Gemeindewahlbehörde besteht aus dem Bürgermeister oder einem von ihm zu bestellenden ständigen Vertreter als Vorsitzenden und Gemeindewahlleiter sowie aus sechs Beisitzern.
-(3) Die Mitglieder (Ersatzmitglieder) der Gemeindewahlbehörde müssen in der Gemeinde wahlberechtigt sein. Dies gilt nicht für den Regierungskommissär (§ 86 Burgenländische Gemeindeordnung) als Vorsitzenden und Gemeindewahlleiter.
+(3) Die Mitglieder (Ersatzmitglieder) der Gemeindewahlbehörde müssen in der Gemeinde wahlberechtigt sein. Dies gilt nicht für den Regierungskommissär (§ 93 Burgenländische Gemeindeordnung 2003) als Vorsitzenden und Gemeindewahlleiter.
 (4) Der Bürgermeister hat für den Fall der vorübergehenden Verhinderung des Gemeindewahlleiters einen Stellvertreter zu bestellen.
 
 ## § 7
@@ -201,11 +201,11 @@ oder
 **§ 18**
 **Ausschluss vom Wahlrecht**
 (1) Wer durch ein inländisches Gericht wegen einer
-- 1. nach dem 14., 15., 16., 17., 18., 24. oder 25. Abschnitt des Besonderen Teils des Strafgesetzbuches - StGB, BGBl. Nr. 60/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010, strafbaren Handlung,
+- 1. nach dem 14., 15., 16., 17., 18., 24. oder 25. Abschnitt des Besonderen Teils des Strafgesetzbuches - StGB, BGBl. Nr. 60/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2013, strafbaren Handlung,
 - 2. strafbaren Handlung gemäß §§ 278a bis 278e StGB,
 - 3. strafbaren Handlung gemäß dem Verbotsgesetz 1947, StGBl. Nr. 13/1945, in der Fassung des Bundesgesetzes BGBl. Nr. 148/1992,
 - 4. in Zusammenhang mit einer Wahl, einer Volksabstimmung, einer Volksbefragung, einem Volksbegehren oder einer Europäischen Bürgerinitiative begangenen strafbaren Handlung nach dem 22. Abschnitt des Besonderen Teils des StGB
-zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr oder wegen einer sonstigen mit Vorsatz begangenen strafbaren Handlung zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mehr als fünf Jahren rechtskräftig verurteilt wird, kann vom Gericht (§ 446a Strafprozeßordnung 1975, BGBl. Nr. 631/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2011) unter Zugrundelegung der Umstände des Einzelfalls vom Wahlrecht zum Gemeinderat und zum Bürgermeister ausgeschlossen werden.
+zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr oder wegen einer sonstigen mit Vorsatz begangenen strafbaren Handlung zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mehr als fünf Jahren rechtskräftig verurteilt wird, kann vom Gericht (§ 446a Strafprozeßordnung 1975, BGBl. Nr. 631/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2013 und der Kundmachung BGBl. I Nr. 204/2013) unter Zugrundelegung der Umstände des Einzelfalls vom Wahlrecht zum Gemeinderat und zum Bürgermeister ausgeschlossen werden.
 (2) Der Ausschluss beginnt mit Rechtskraft des Urteils und endet, sobald die Strafe vollstreckt und die mit Freiheitsentziehung verbundenen vorbeugenden Maßnahmen vollzogen oder weggefallen sind; ist die Strafe nur durch Anrechnung einer Vorhaft verbüßt worden, so endet der Ausschluss mit der Rechtskraft des Urteils. Fällt das Ende des Ausschlusses vom Wahlrecht in die Zeit nach dem Stichtag, so kann bis zum Ende des Einsichtszeitraumes (§ 21 Abs. 1) die Aufnahme in das Wählerverzeichnis begehrt werden.
 
 ## § 19
@@ -245,7 +245,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 **Auflegung des Wählerverzeichnisses**
 (1) Am 14. Tag nach dem Stichtag hat die Gemeinde das Wählerverzeichnis in einem allgemein zugänglichen Amtsraum während eines Zeitraums von zehn Tagen während der Amtsstunden zur allgemeinen Einsichtnahme aufzulegen, wobei auch an Samstagen für mindestens zwei Stunden Gelegenheit zur Einsichtnahme geboten werden muss. An Sonn- und Feiertagen kann die Ermöglichung der Einsichtnahme unterbleiben.
 (2) Die Auflegung des Wählerverzeichnisses ist von der Gemeinde vor Beginn der Einsichtsfrist durch Anschlag an der Amtstafel kundzumachen sowie ortsüblich bekanntzumachen, wenn dies notwendig oder zweckmäßig ist. Die Kundmachung hat Beginn und Ende der Einsichtsfrist, die für die Einsichtnahme bestimmten Stunden, die Bezeichnung der Amtsräume, in denen das Wählerverzeichnis aufliegt und Einsprüche eingebracht werden können, und die Bestimmungen des § 23 Abs. 1 und 2 zu enthalten.
-(3) Vom ersten Tag der Auflegung an dürfen Änderungen im Wählerverzeichnis nur mehr aufgrund des Einspruchsverfahrens oder einer Entscheidung des Landesverwaltungsgerichtes (§§ 23 ff) vorgenommen werden. Ausgenommen hievon ist die Behebung von offenbar ausschließlich auf technisch mangelhaftem Betrieb einer automationsunterstützten Datenverarbeitungsanlage beruhenden Unrichtigkeiten in den Eintragungen von Wahlberechtigten, die Behebung von Formgebrechen und die Berichtigung von Schreibfehlern und dergleichen.
+(3) Vom ersten Tag der Auflegung an dürfen Änderungen im Wählerverzeichnis nur mehr aufgrund des Berichtigungsverfahrens oder einer Entscheidung des Landesverwaltungsgerichtes (§§ 23 ff) vorgenommen werden. Ausgenommen hievon ist die Behebung von offenbar ausschließlich auf technisch mangelhaftem Betrieb einer automationsunterstützten Datenverarbeitungsanlage beruhenden Unrichtigkeiten in den Eintragungen von Wahlberechtigten, die Behebung von Formgebrechen und die Berichtigung von Schreibfehlern und dergleichen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"LBG12004400","since":"1992-07-01"} -->
@@ -260,27 +260,27 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 <!-- {"label":"§ 23","id":"LBG40016220","since":"2014-07-18","amended_by":"LGBl. Nr. 31/2014"} -->
 
 **§ 23**
-**Einsprüche**
-(1) Innerhalb der Einsichtsfrist (§ 21 Abs. 1) kann jeder österreichische Staatsbürger und jeder Angehörige eines anderen Mitgliedsstaates der Europäischen Union, der entweder im Wählerverzeichnis eingetragen ist oder für sich das Wahlrecht in der Gemeinde in Anspruch nimmt, unter Angabe seines Namens und der Wohnadresse gegen das Wählerverzeichnis wegen Aufnahme vermeintlich Nichtwahlberechtigter oder wegen Nichtaufnahme vermeintlich Wahlberechtigter mündlich durch persönliches Erscheinen oder schriftlich Einspruch erheben.
-(2) Einsprüche gegen das Wählerverzeichnis sind, falls sie schriftlich eingebracht werden, für jeden Einzelfall gesondert einzubringen. Einsprüche müssen beim Gemeindeamt (Magistrat) vor Ablauf der Einsichtsfrist erhoben werden oder einlangen.
-(3) Hat der Einspruch das Aufnahmebegehren eines vermeintlichen Wahlberechtigten zum Gegenstand, sind auch die zur Begründung notwendigen Belege, insbesondere ein vom vermeintlich Wahlberechtigten ausgefülltes Wähleranlageblatt (Muster Anlage 1 Burgenländisches Wählerevidenz-Gesetz, LGBl. Nr. 5/1996, in der jeweils geltenden Fassung) anzuschließen. Wird im Einspruch die Streichung eines vermeintlich Nichtwahlberechtigten begehrt, ist der Grund hiefür anzugeben. Alle Einsprüche, auch mangelhaft belegte, sind von der Gemeinde entgegenzunehmen und weiterzuleiten.
-(4) Die Gemeinde hat die Personen, gegen deren Aufnahme in das Wählerverzeichnis Einspruch erhoben wurde, hievon spätestens am Tage nach dem Einlangen des Einspruches unter gleichzeitiger Bekanntgabe der Gründe nachweislich zu verständigen. Den Betroffenen steht es frei, mündlich oder schriftlich Einwendungen an die Gemeindewahlbehörde zu erheben. Einwendungen können nur berücksichtigt werden, wenn sie binnen vier Tagen nach Zustellung der Verständigung beim Gemeindeamt (Magistrat) einlangen oder vorgebracht werden.
-(5) Die Namen der Einspruchswerber unterliegen dem Amtsgeheimnis.
+**Berichtigungsverfahren**
+(1) Innerhalb der Einsichtsfrist (§ 21 Abs. 1) kann jeder österreichische Staatsbürger und jeder Angehörige eines anderen Mitgliedstaates der Europäischen Union, der entweder im Wählerverzeichnis eingetragen ist oder für sich das Wahlrecht in der Gemeinde in Anspruch nimmt, unter Angabe seines Namens und der Wohnadresse gegen das Wählerverzeichnis wegen Aufnahme vermeintlich Nichtwahlberechtigter oder wegen Nichtaufnahme vermeintlich Wahlberechtigter mündlich durch persönliches Erscheinen oder schriftlich einen Antrag auf Berichtigung des Wählerverzeichnisses einbringen.
+(2) Berichtigungsanträge sind, falls sie schriftlich eingebracht werden, für jeden Einzelfall gesondert einzubringen. Berichtigungsanträge müssen beim Gemeindeamt (Magistrat) vor Ablauf der Einsichtsfrist eingebracht werden oder einlangen.
+(3) Hat der Berichtigungsantrag das Aufnahmebegehren eines vermeintlich Wahlberechtigten zum Gegenstand, sind auch die zur Begründung notwendigen Belege, insbesondere ein vom vermeintlich Wahlberechtigten ausgefülltes Wähleranlageblatt (Muster Anlage 1 Burgenländisches Wählerevidenz-Gesetz, LGBl. Nr. 5/1996, in der jeweils geltenden Fassung) anzuschließen. Wird im Berichtigungsantrag die Streichung eines vermeintlich Nichtwahlberechtigten begehrt, ist der Grund hiefür anzugeben. Alle Berichtigungsanträge, auch mangelhaft belegte, sind von der Gemeinde entgegenzunehmen und weiterzuleiten.
+(4) Die Gemeinde hat die Personen, gegen deren Aufnahme in das Wählerverzeichnis ein Berichtigungsantrag eingebracht wurde, hievon spätestens am Tag nach dem Einlangen des Antrags unter gleichzeitiger Bekanntgabe der Gründe nachweislich zu verständigen. Den Betroffenen steht es frei, mündlich oder schriftlich Einwendungen an die Gemeindewahlbehörde zu erheben. Einwendungen können nur berücksichtigt werden, wenn sie binnen vier Tagen nach Zustellung der Verständigung beim Gemeindeamt (Magistrat) einlangen oder vorgebracht werden.
+(5) Die Namen der Antragsteller unterliegen dem Amtsgeheimnis.
 
 ## § 24
 <!-- {"label":"§ 24","id":"LBG40016221","since":"2014-07-18","amended_by":"LGBl. Nr. 31/2014"} -->
 
 **§ 24**
-**Entscheidung über Einsprüche**
-(1) Über Einsprüche hat die Gemeindewahlbehörde binnen sechs Tagen nach Ende der Einsichtsfrist (§ 21 Abs. 1) mit Bescheid zu entscheiden. § 7 des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, zuletzt geändert mit Bundesgesetz BGBl. I Nr. 111/2010, findet Anwendung. Der Bescheid ist dem Einspruchswerber sowie dem durch die Entscheidung Betroffenen nachweislich zuzustellen.
-(2) Verspätet eingelangte Einsprüche sind von der Gemeindewahlbehörde zurückzuweisen.
+**Entscheidung über Berichtigungsanträge**
+(1) Über Berichtigungsanträge hat die Gemeindewahlbehörde binnen sechs Tagen nach Ende der Einsichtsfrist (§ 21 Abs. 1) mit Bescheid zu entscheiden. § 7 des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013, findet Anwendung. Der Bescheid ist dem Antragsteller sowie dem durch die Entscheidung Betroffenen unverzüglich nachweislich zuzustellen.
+(2) Verspätet eingelangte Anträge sind von der Gemeindewahlbehörde zurückzuweisen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"LBG40016222","since":"2014-07-18","amended_by":"LGBl. Nr. 31/2014"} -->
 
 **§ 25**
 **Beschwerde an das Landesverwaltungsgericht**
-(1) Gegen die Entscheidung der Gemeindewahlbehörde kann die Einspruchswerberin oder der Einspruchswerber sowie die oder der von der Entscheidung Betroffene binnen zwei Tagen nach Zustellung der Entscheidung schriftlich eine Beschwerde an das Landesverwaltungsgericht erheben. Diese Beschwerde ist bei der Gemeindewahlbehörde einbringen.
+(1) Gegen die Entscheidung der Gemeindewahlbehörde kann die Antragstellerin oder der Antragsteller sowie die oder der von der Entscheidung Betroffene binnen zwei Tagen nach Zustellung der Entscheidung schriftlich eine Beschwerde an das Landesverwaltungsgericht erheben. Diese Beschwerde ist bei der Gemeindewahlbehörde einbringen.
 (2) Die Gemeinde hat die Beschwerdegegnerin oder den Beschwerdegegner von der eingebrachten Beschwerde unverzüglich nachweislich mit dem Beifügen zu verständigen, dass es ihr oder ihm freisteht, innerhalb von zwei Tagen nach Zustellung der Verständigung in die Beschwerde Einsicht und zu den Beschwerdegründen Stellung zu nehmen.
 (3) Die Gemeinde hat sodann die Beschwerde samt allen Unterlagen unverzüglich dem Landesverwaltungsgericht vorzulegen; dieses hat binnen elf Tagen nach Einlagen der Beschwerde zu entscheiden. Die Entscheidung ist der Gemeindewahlbehörde, der Beschwerdeführerin oder dem Beschwerdeführer und der oder dem von der Entscheidung Betroffenen unverzüglich schriftlich mitzuteilen.
 (4) § 23 Abs. 2 und 3 sowie § 24 Abs. 2 sind sinngemäß anzuwenden.
@@ -297,7 +297,7 @@ Erfordert die Entscheidung (§§ 24 und 25 Abs. 3) eine Richtigstellung des Wäh
 
 **§ 27**
 **Abschluß des Wählerverzeichnisses**
-(1) Nach Beendigung des Einspruchsverfahrens oder Beschwerdeverfahrens vor dem Landesverwaltungsgericht hat die Gemeinde das Wählerverzeichnis abzuschließen.
+(1) Nach Beendigung der Berichtigungs- und Beschwerdeverfahren hat die Gemeinde das Wählerverzeichnis abzuschließen.
 (2) Das abgeschlossene Wählerverzeichnis ist der Wahl zugrundezulegen.
 
 ## § 28
@@ -333,16 +333,30 @@ An der Wahl des Gemeinderates und des Bürgermeisters dürfen nur Wahlberechtigt
 (3) Wird dem Antrag auf Ausstellung einer Wahlkarte stattgegeben, so ist neben der Wahlkarte auch je ein amtlicher Stimmzettel für die Wahl des Gemeinderats und des Bürgermeisters und ein Wahlkuvert für die Wahl des Gemeinderats und des Bürgermeisters auszufolgen. Letztere sind in den im Abs. 2 genannten Briefumschlag zu legen. Gleichzeitig ist dem Antragsteller ein Überkuvert für die Rücksendung der Wahlkarte auszufolgen. Nähere Bestimmungen über die Form und Größe des Überkuverts sowie die Gestaltung der Aufdrucke sind durch Verordnung der Landesregierung zu regeln. Der Briefumschlag ist dem Antragsteller unverzüglich auszufolgen. Der Antragsteller hat den Briefumschlag bis zur Stimmabgabe sorgfältig zu verwahren.
 (4) Duplikate für abhanden gekommene oder unbrauchbar gewordene Wahlkarten oder weitere amtliche Stimmzettel dürfen von der Gemeinde nicht ausgefolgt werden.
 (5) Ein Wahlberechtigter ist von der Gemeinde ehest möglich in Kenntnis zu setzen, wenn seinem Antrag auf Ausstellung einer Wahlkarte nicht Folge gegeben wurde.
-(6) Die Ausstellung der Wahlkarte ist im Wählerverzeichnis für die Wahl des Gemeinderats und des Bürgermeisters in der Rubrik „Anmerkung“ bei dem betreffenden Wähler mit dem Wort „Wahlkarte“ in auffälliger Weise zu vermerken. Wurde gleichzeitig die Bewilligung zur Ausübung des Wahlrechts vor einer Sonderwahlbehörde erteilt, ist dies in der Rubrik „Anmerkungen“ bei dem betreffenden Wähler mit den Worten „Wahlkarte und Bewilligung gemäß § 30a Abs. 2“ in auffälliger Weise zu vermerken.
+(6) Die Ausstellung der Wahlkarte ist im Wählerverzeichnis für die Wahl des Gemeinderats und des Bürgermeisters in der Rubrik „Anmerkung“ bei dem betreffenden Wähler mit dem Wort „Wahlkarte“ in auffälliger Weise zu vermerken.
 
 ## § 30c
 <!-- {"label":"§ 30c","id":"LBG40016226","since":"2014-07-18","amended_by":"LGBl. Nr. 31/2014"} -->
 
 **§ 30c**
 **Ausfolgung oder Übermittlung der Wahlkarten**
-(1) Wahlkarten können vom Antragsteller oder einer von ihm bevollmächtigten Person persönlich abgeholt werden. Bevollmächtigte haben sich durch eine schriftliche, auf ihren Namen lautende Vollmacht auszuweisen. Im Fall der persönlichen Übernahme der Wahlkarte hat der Übernehmer eine Übernahmebestätigung zu unterfertigen. Ist er dazu nicht in der Lage, so ist hierüber ein Aktenvermerk anzufertigen. Eine vorgelegte Vollmacht ist in Kopie der Übernahmebestätigung oder dem Aktenvermerk anzuschließen. Der Antragsteller ist über die persönliche Ausfolgung der Wahlkarte schriftlich zu verständigen. Die Verständigung hat zu beinhalten, wann und an wen die Wahlkarte ausgefolgt wurde und diese ist auf dem Postweg zu eigenen Handen zuzustellen.
+(1) Wahlkarten können vom Antragsteller oder einer von ihm bevollmächtigten Person persönlich abgeholt werden. Bevollmächtigte haben sich durch eine schriftliche, auf ihren Namen lautende Vollmacht auszuweisen. Im Fall der persönlichen Übernahme der Wahlkarte hat der Übernehmer eine Übernahmebestätigung zu unterfertigen. Ist er dazu nicht in der Lage, so ist hierüber ein Aktenvermerk anzufertigen. Eine vorgelegte Vollmacht ist in Kopie der Übernahmebestätigung oder dem Aktenvermerk anzuschließen. Im Fall der Ausfolgung der Wahlkarte an eine bevollmächtigte Person ist der Antragsteller über die Ausfolgung schriftlich zu verständigen. Die Verständigung hat zu beinhalten, wann und an wen die Wahlkarte ausgefolgt wurde und diese ist auf dem Postweg zuzustellen.
 (2) Wird die Wahlkarte nicht persönlich ausgefolgt, so ist sie durch Boten oder auf dem Postweg ausschließlich zu eigenen Handen zuzustellen. Als Boten dürfen ausschließlich Bedienstete der Gemeinde oder des Gemeindeverbands eingesetzt werden. Im Fall der Übermittlung der Wahlkarte durch Boten hat der Übernehmer eine Übernahmebestätigung zu unterfertigen. Ist er dazu nicht in der Lage, so ist hierüber ein Aktenvermerk anzufertigen. Bei Pfleglingen in Heil- und Pflegeanstalten ist die Wahlkarte mit dem Vermerk „Nicht an Postbevollmächtigte“ zu versehen.
 (3) Aktenvermerke, Übernahmebestätigungen, Kopien von Vollmachten und Zustellnachweise gemäß den § 30b Abs. 1 und § 30c Abs. 1 und 2 sind von der Gemeinde bis zur Unanfechtbarkeit der Wahlen unter Verschluss zu verwahren.
+
+## § 30d
+<!-- {"label":"§ 30d","id":"LBG40016215","since":"2014-07-18","amended_by":"LGBl. Nr. 31/2014"} -->
+
+**§ 30d**
+**Ausübung des Wahlrechts vor der Sonderwahlbehörde**
+(1) Personen, die gemäß § 30a Abs. 2 Anspruch auf Ausstellung einer Wahlkarte hätten, können stattdessen die Erteilung der Bewilligung zur Ausübung des Wahlrechts vor einer Sonderwahlbehörde beantragen. Dieser Antrag hat die genaue Angabe des Aufenthaltsortes des Antragstellers unter genauer Bezeichnung der Aufenthaltsräumlichkeiten zu enthalten. Diese Personen erhalten keine Wahlkarte.
+(2) Der Antrag auf Erteilung der Bewilligung zur Ausübung des Wahlrechts vor einer Sonderwahlbehörde für die Wahl des Gemeinderats und des Bürgermeisters ist bei der Gemeinde, von der der Wahlberechtigte aufgrund seines Wohnsitzes (§ 17) in das Wählerverzeichnis eingetragen wurde, beginnend mit dem Tag der Wahlausschreibung bis spätestens am zweiten Tag vor dem Wahltag, 12 Uhr, unter Angabe des Grundes gemäß § 30a schriftlich oder mündlich durch persönliches Erscheinen zu stellen. Die mündliche Antragstellung ist in einem Aktenvermerk zu dokumentieren. Beim mündlichen Antrag ist die Identität durch ein Dokument nachzuweisen, beim schriftlichen Antrag kann die Identität, sofern der Antragsteller nicht amtsbekannt ist oder der Antrag im Fall der elektronischen Einbringung nicht digital signiert ist, auch auf andere Weise, insbesondere durch Angabe der Passnummer, durch Vorlage oder Ablichtung eines Lichtbildausweises oder einer anderen Urkunde glaubhaft gemacht werden.
+(3) Ist eine Person nicht in der Lage selbst einen Antrag auf Erteilung der Bewilligung zur Ausübung des Wahlrechts vor einer Sonderwahlbehörde zu stellen, kann dieser Antrag auch von einer anderen wahlberechtigten Person gestellt werden. In diesem Fall hat der Antragsteller neben der Identität des Wahlberechtigten auch seine Identität nachzuweisen, wobei Abs. 2 sinngemäß anzuwenden ist.
+(4) Bei Vorliegen der Voraussetzungen gemäß Abs. 1 hat die Gemeinde die Bewilligung zur Ausübung des Wahlrechts vor der Sonderwahlbehörde zu erteilen. Wurde die Bewilligung zur Ausübung des Wahlrechts vor einer Sonderwahlbehörde erteilt, ist dies in der Rubrik „Anmerkungen“ bei dem betreffenden Wähler mit den Worten „Bewilligung gemäß § 30d“ oder „Sonderwahlbehörde“ in auffälliger Weise zu vermerken.
+(5) Ein Wahlberechtigter ist von der Gemeinde ehest möglich in Kenntnis zu setzen, wenn seinem Antrag auf Erteilung der Bewilligung zur Ausübung des Wahlrechts vor einer Sonderwahlbehörde nicht Folge gegeben wurde.
+(6) Wird dem Antrag stattgegeben, ist der Wähler hierüber schriftlich zu verständigen. Die Verständigung hat zu beinhalten, wann und von wem der Antrag gestellt wurde sowie in welchem Zeitraum am Wahltag der Besuch der Sonderwahlbehörde erfolgen wird und diese ist auf dem Postweg zuzustellen.
+(7) Die Gemeinde hat spätestens zwei Tage vor dem Wahltag sämtliche gemäß Abs. 4 erteilten Bewilligungen in ein besonderes Verzeichnis (Muster Anlage 2) unter genauer Angabe des Aufenthaltsortes und der Aufenthaltsräumlichkeiten des Wahlberechtigten einzutragen und der Sonderwahlbehörde zu übermitteln.
+(8) Fallen bei einem Wahlberechtigten nachträglich die Voraussetzungen für die Inanspruchnahme einer Wahlkarte aus Gründen des Abs. 1 weg, so hat er die Gemeinde, in deren Bereich er sich aufgehalten hat, spätestens am zweiten Tag vor dem Wahltag, 14 Uhr, persönlich zu verständigen, dass er auf einen Besuch durch eine Sonderwahlbehörde verzichtet, wobei die Identität in sinngemäßer Anwendung des Abs. 2 nachzuweisen ist. Die Anmerkung im Wählerverzeichnis gemäß Abs. 4 ist in diesem Fall zu streichen.
 
 ## § 31
 <!-- {"label":"§ 31","id":"LBG40013014","since":"2012-01-01","amended_by":"LGBl. Nr. 1/2012"} -->
@@ -551,7 +565,7 @@ Die Gemeindewahlbehörde hat den Wahltag für die Wahl des Gemeinderates und des
 **§ 50**
 **Wahlzeugen**
 (1) Die Zustellungsbevollmächtigten jeder wahlwerbenden Partei, deren Wahlvorschlag veröffentlicht wurde, haben das Recht, zur Abstimmungshandlung und zum Ermittlungsverfahren der Wahlbehörden je zwei in der Gemeinde wahlberechtigte Vertrauenspersonen als Wahlzeugen zu entsenden.
-(2) Die Wahlzeugen sind der Bezirkswahlbehörde spätestens am zehnten Tag vor dem Wahltag durch den Zustellungsbevollmächtigten der wahlwerbenden Partei schriftlich namhaft zu machen. Jeder Wahlzeuge erhält von der Bezirkswahlbehörde einen Eintrittschein, der ihn zum Eintritt in das Wahllokal ermächtigt und bei Betreten des Wahllokales der Wahlbehörde vorzuweisen ist.
+(2) Die Wahlzeugen sind der Bezirkswahlbehörde spätestens am zehnten Tag vor dem Wahltag durch den Zustellungsbevollmächtigten der wahlwerbenden Partei schriftlich namhaft zu machen. Jeder Wahlzeuge erhält vom Gemeindewahlleiter einen Eintrittschein, der ihn zum Eintritt in das Wahllokal ermächtigt und bei Betreten des Wahllokales der Wahlbehörde vorzuweisen ist.
 (3) Die Wahlzeugen sind berechtigt, während der Wahlzeit im Wahllokal sowie bei den Sitzungen der Wahlbehörden im Rahmen des Ermittlungsverfahrens anwesend zu sein. Ein Einfluß auf das Verfahren steht ihnen nicht zu. Den Wahlzeugen ist keine Verpflichtung zur Verschwiegenheit über ihnen aus ihrer Tätigkeit bekanntgewordenen Tatsachen auferlegt.
 (4) Die Abs. 1 bis 3 sind sinngemäß auf die Sonderwahlbehörden anzuwenden.
 
@@ -611,13 +625,18 @@ Die Gemeindewahlbehörde hat den Wahltag für die Wahl des Gemeinderates und des
 
 **§ 55a**
 **Stimmabgabe im Wege der Briefwahl**
-(1) Das Wahlrecht kann von denjenigen Wahlberechtigten, denen entsprechend den § 30a Abs. 1 und 2 Wahlkarten ausgestellt wurden, innerhalb der Fristen des Abs. 2 auch im Weg der Übersendung der verschlossenen Wahlkarte an die zuständige Gemeinde oder durch persönliche Übergabe der verschlossenen Wahlkarte beim zuständigen Gemeindeamt (Stadtamt, Magistrat) ausgeübt werden (Briefwahl).
-(2) Hiezu hat der Wähler den von ihm ausgefüllten amtlichen Stimmzettel für die Wahl des Gemeinderates und des Bürgermeisters in das Wahlkuvert zu legen und dieses unverschlossen in die Wahlkarte zu legen. Sodann hat er auf der Wahlkarte durch eigenhändige Unterschrift eidesstattlich zu erklären, dass er den amtlichen Stimmzettel persönlich, unbeobachtet und unbeeinflusst ausgefüllt hat. Anschließend ist die Wahlkarte zu verschließen und so rechtzeitig an die zuständige Gemeinde zu übermitteln, dass die Wahlkarte dort spätestens am zweiten Tag vor dem Wahltag bis 14 Uhr einlangt. Aus der Wahlkarte mit der eidesstattlichen Erklärung hat die Identität des Wählers hervorzugehen. Die Kosten für eine Übermittlung der Wahlkarte mittels des ausgefolgten Überkuverts an die zuständige Gemeinde im Postweg hat das Land zu tragen.
+(1) Das Wahlrecht kann von denjenigen Wahlberechtigten, denen gemäß § 30b eine Wahlkarte ausgestellt wurde, innerhalb der Fristen des Abs. 2 im Weg der Übermittlung der verschlossenen Wahlkarte an die zuständige Gemeinde oder am Wahltag durch persönliche Abgabe der Wahlkarte bei jener Wahlbehörde, in deren Wählerverzeichnis die Person eingetragen ist, ausgeübt werden (Briefwahl).
+(2) Hiezu hat der Wähler den von ihm ausgefüllten amtlichen Stimmzettel für die Wahl des Gemeinderats und des Bürgermeisters in das Wahlkuvert zu legen und dieses unverschlossen in die Wahlkarte zu legen. Sodann hat er auf der Wahlkarte durch eigenhändige Unterschrift eidesstattlich zu erklären, dass er den amtlichen Stimmzettel persönlich, unbeobachtet und unbeeinflusst ausgefüllt hat. Anschließend ist die Wahlkarte zu verschließen und so rechtzeitig an die zuständige Gemeinde zu übermitteln, dass die Wahlkarte dort spätestens am zweiten Tag vor dem Wahltag bis 14 Uhr einlangt. Weiters kann der Wähler die ausgefüllte Wahlkarte am Wahltag während der Öffnungszeiten des Wahllokals bei jener Wahlbehörde, in deren Wählerverzeichnis er eingetragen ist, persönlich abgeben. Diese Wahlkarten sind zu den bereits gemäß Abs. 4 vom Bürgermeister übernommenen Wahlkarten zu legen. In diesem Fall ist das vom Bürgermeister gemäß Abs. 4 übergebene Verzeichnis von der Wahlbehörde entsprechend zu ergänzen, wobei ausdrücklich zu vermerken ist, von wem die Wahlkarte übergeben wurde. Aus der Wahlkarte mit der eidesstattlichen Erklärung hat die Identität des Wählers hervorzugehen. Die Kosten für eine Übermittlung der Wahlkarte mittels des ausgefolgten Überkuverts an die zuständige Gemeinde im Postweg hat das Land zu tragen.
 (3) Die Stimmabgabe im Wege der Briefwahl ist nichtig, wenn
-- 1. die eidesstattliche Erklärung nicht abgegeben oder nachweislich nicht vom Wahlberechtigten abgegeben wurde,
-- 2. die Prüfung auf Unversehrtheit ergeben hat, dass die Wahlkarte derart beschädigt ist, dass ein vorangegangenes missbräuchliches Entnehmen oder Zurücklegen des inliegenden Wahlkuverts nicht ausgeschlossen werden kann, oder
-- 3. die Wahlkarte nicht spätestens am zweiten Tag vor dem Wahltag bis 14 Uhr bei der zuständigen Gemeinde eingelangt ist.
-(4) Der Bürgermeister hat die eingelangten Wahlkarten mit dem Datum des Einlangens, am zweiten Tag vor der Wahl auch mit der Uhrzeit, gesondert für jeden Wahlsprengel mit einer fortlaufenden Nummer zu versehen und amtlich unter Verschluss zu verwahren. Über die eingelangten Wahlkarten ist für jeden Wahlsprengel ein Verzeichnis zu führen, in dem vermerkt wird, ob die Wahlkarte im Wege der Post, persönlich oder auf andere Weise eingelangt ist. Die bis zum zweiten Tag vor dem Wahltag, 14 Uhr, eingelangten Wahlkarten sind am Wahltag vor Beginn der Wahlhandlung ungeöffnet gemeinsam mit dem Verzeichnis der Sprengelwahlbehörde, bei Gemeinden ohne Wahlsprengel der Gemeindewahlbehörde, zu übergeben.
+- 1. die Wahlkarte nicht spätestens am zweiten Tag vor dem Wahltag bis 14 Uhr bei der zuständigen Gemeindewahlbehörde eingelangt ist,
+- 2. die Wahlkarte nicht am Wahltag persönlich während der Öffnungszeiten des Wahllokals bei jener Wahlbehörde abgegeben wurde, in deren Wählerverzeichnis der Wahlberechtigte eingetragen ist,
+- 3. die Prüfung auf Unversehrtheit ergeben hat, dass die Wahlkarte derart beschädigt ist, dass ein vorangegangenes missbräuchliches Entnehmen oder Zurücklegen des inliegenden Wahlkuverts nicht ausgeschlossen werden kann,
+- 4. die Wahlkarte unverschlossen ist,
+- 5. die eidesstattliche Erklärung auf der Wahlkarte nicht oder nachweislich nicht durch den Wahlberechtigten abgegeben wurde,
+- 6. die Wahlkarte kein Wahlkuvert enthält,
+- 7. die Wahlkarte zwei oder mehrere Wahlkuverts enthält oder
+- 8. das Wahlkuvert zugeklebt ist.
+(4) Der Bürgermeister hat die bis zum zweiten Tag vor dem Wahltag eingelangten Wahlkarten mit dem Datum des Einlangens, am zweiten Tag vor der Wahl auch mit der Uhrzeit, gesondert für jeden Wahlsprengel mit einer fortlaufenden Nummer zu versehen und amtlich unter Verschluss zu verwahren. Über die eingelangten Wahlkarten ist für jeden Wahlsprengel ein Verzeichnis zu führen, in dem vermerkt wird, von welchem Wähler und wann die Wahlkarte eingelangt ist. Die bis zum zweiten Tag vor dem Wahltag, 14 Uhr, eingelangten Wahlkarten sind am Wahltag vor Beginn der Wahlhandlung ungeöffnet gemeinsam mit dem Verzeichnis der Sprengelwahlbehörde, bei Gemeinden ohne Wahlsprengel der Gemeindewahlbehörde, zu übergeben.
 
 ## § 56
 <!-- {"label":"§ 56","id":"LBG12004430","since":"1992-07-01"} -->
@@ -745,7 +764,7 @@ Enthält ein Wahlkuvert mehrere amtliche Stimmzettel für die Wahl des Gemeinder
 **Stimmzettelprüfung, Stimmenzählung**
 (1) Wenn die für die Wahlhandlung festgesetzte Wahlzeit abgelaufen ist und alle bis dahin im Wahllokal oder in dem von der Wahlbehörde bestimmten Warteraum erschienenen Wähler gestimmt haben, erklärt die Wahlbehörde die Stimmabgabe für geschlossen. Nach Abschluß der Stimmabgabe ist das Wahllokal, in dem nur die Mitglieder und Ersatzmitglieder der Wahlbehörde, deren Hilfsorgane und die Wahlzeugen verbleiben dürfen, zu schließen.
 (2) Nach Schließung des Wahllokales nach Abs. 1 hat die Wahlbehörde zunächst die nicht zur Ausgabe gelangten amtlichen Stimmzettel zu verpacken und mit einer entsprechenden Aufschrift zu versehen.
-(2a) Die Sprengelwahlbehörde, in Gemeinden ohne Wahlsprengel die Gemeindewahlbehörde, hat die vom Bürgermeister übernommenen Wahlkarten auf die Unversehrtheit des Verschlusses zu prüfen. Die Anzahl der übernommenen Wahlkarten ist in der Niederschrift festzuhalten. Anschließend prüft sie, ob ein Nichtigkeitsgrund gemäß § 55a Abs. 3 vorliegt. Wahlkarten, bei denen ein Nichtigkeitsgrund vorliegt, dürfen in die Ergebnisermittlung nicht einbezogen werden. Sie sind ungeöffnet dem Wahlakt unter Verschluss beizufügen. Die Gründe für das Versagen der Miteinbeziehung sind ebenfalls in der Niederschrift festzuhalten. Danach werden die einzubeziehenden Wahlkarten geöffnet, die darin enthaltenen Wahlkuverts entnommen, in die Wahlurne gelegt und von der Wahlbehörde in ihre eigenen Feststellungen gemäß Abs. 4 ununterscheidbar einbezogen. Wahlkarten, die kein oder mehr als ein Wahlkuvert enthalten, sind nicht einzubeziehen. Die geöffneten Wahlkarten sind der Niederschrift unter Verschluss anzuschließen.
+(2a) Die Sprengelwahlbehörde, in Gemeinden ohne Wahlsprengel die Gemeindewahlbehörde, hat die Anzahl der vom Bürgermeister gemäß § 55a Abs. 4 übernommenen Wahlkarten und die am Wahltag abgegebenen Wahlkarten zu überprüfen und die Anzahl in der Niederschrift festzuhalten. Anschließend prüft sie, ob bei den übernommenen Wahlkarten ein Nichtigkeitsgrund gemäß § 55a Abs. 3 Z 1 bis 5 vorliegt. Danach öffnet der Wahlleiter jene Wahlkarten, bei denen kein Nichtigkeitsgrund gemäß § 55a Abs. 3 Z 1 bis 5 vorliegt und entnimmt den Inhalt. Sodann prüft die Sprengelwahlbehörde, in Gemeinden ohne Wahlsprengel die Gemeindewahlbehörde, ob ein Nichtigkeitsgrund gemäß § 55a Abs. 3 Z 6 bis 8 vorliegt. Wahlkarten, bei denen ein Nichtigkeitsgrund vorliegt, dürfen in die Ergebnisermittlung nicht einbezogen werden. Sie sind samt allfälligem Inhalt dem Wahlakt unter Verschluss beizufügen. Die Gründe für das Versagen der Einbeziehung sind ebenfalls in der Niederschrift festzuhalten. Aus den einzubeziehenden Wahlkarten werden die darin enthaltenen Wahlkuverts vom Wahlleiter in die Wahlurne gelegt und von der Wahlbehörde in ihre eigenen Feststellungen gemäß Abs. 4 ununterscheidbar einbezogen.
 (3) Die Wahlbehörde hat sodann - ausgenommen in den Fällen der Abs. 8 und 9 - die in der Wahlurne befindlichen Wahlkuverts gründlich zu mischen, die Wahlurne zu entleeren und festzustellen:
 - 1. die Zahl der abgegebenen Wahlkuverts,
 - 2. die Zahl der im Abstimmungsverzeichnis eingetragenen Wähler,
@@ -777,6 +796,7 @@ Enthält ein Wahlkuvert mehrere amtliche Stimmzettel für die Wahl des Gemeinder
 - 3. die Namen der anwesenden Wahlzeugen,
 - 4. Beginn und Ende der Wahlhandlung,
 - 5. die Anzahl der übernommenen amtlichen Stimmzettel,
+- 5a. die Namen der Wahlkartenwähler, deren Wahlkarten wegen Nichtigkeit nicht in die Ergebnisermittlung einbezogen wurden, unter Angabe des Nichtigkeitsgrundes,
 - 6. die Beschlüsse der Wahlbehörden über die Zulassung oder Nichtzulassung von Personen zur Stimmabgabe,
 - 7. sonstige Beschlüsse der Wahlbehörde, die während der Wahlhandlung gefaßt wurden (z. B. Unterbrechung der Wahlhandlung),
 - 8. die Feststellungen der Wahlbehörde nach dem § 66 Abs. 3 bis 5, wobei bei festgestellten ungültigen Stimmen auch der Grund der Ungültigkeit anzuführen ist,
@@ -786,6 +806,8 @@ Enthält ein Wahlkuvert mehrere amtliche Stimmzettel für die Wahl des Gemeinder
 - 1. das Wählerverzeichnis,
 - 2. das Abstimmungsverzeichnis,
 - 3. die Empfangsbestätigung über die Anzahl der übernommenen amtlichen Stimmzettel,
+- 3a. das vom Bürgermeister gemäß § 55a Abs. 4 und allenfalls gemäß § 55a Abs. 2 ergänzte Verzeichnis mit den Namen der Wahlkartenwähler,
+- 3b. die Wahlkarten,
 - 4. die ungültigen Stimmzettel, die gesondert zu verpacken und mit einer entsprechenden Aufschrift zu versehen sind,
 - 5. die gültigen Stimmzettel, wobei jene für die Wahl des Gemeinderates nach Parteien und innerhalb dieser nach Stimmzettel mit und ohne Vorzugsstimmen für einen Wahlwerber und jene für die Wahl des Bürgermeisters nach Wahlwerbern geordnet gesondert zu verpacken und mit einer entsprechenden Aufschrift zu versehen sind,
 - 6. die nicht zur Ausgabe gelangten amtlichen Stimmzettel (§ 66 Abs. 2),
