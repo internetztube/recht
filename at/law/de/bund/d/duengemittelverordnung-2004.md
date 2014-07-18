@@ -13,41 +13,40 @@ language_status: "official"
 # Düngemittelverordnung 2004
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40118366","since":"2010-06-10","amended_by":"BGBl. II Nr. 162/2010"} -->
+<!-- {"label":"§ 1","id":"NOR40163843","since":"2014-07-18","amended_by":"BGBl. II Nr. 181/2014"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Begriffsbestimmungen**
 § 1. Im Sinne dieser Verordnung sind:
-- 1. “Produkte”: Düngemittel (Dünger), Bodenhilfsstoffe, Kultursubstrate und Pflanzenhilfsmittel;
-- 2. “Typenbezeichnung”: gemeinsame Bezeichnung für Produkte im Sinne der Anlage 1;
-- 3. “EG-Düngemittel”: Düngemittel, das einem in der Verordnung (EG) Nr. 2003/2003 des Europäischen Parlaments und des Rates über Düngemittel (ABl. Nr. L 304 vom 21.11.2003, S 1) angeführten Düngemitteltyp entspricht;
-- 4. “Primärnährstoff”: die Elemente Stickstoff, Phosphor und Kalium;
-- 5. “Sekundärnährstoff”: die Elemente Calcium, Magnesium, Natrium und Schwefel;
-- 6. “Spurennährstoff”: die Elemente Bor, Kobalt, Kupfer, Eisen, Mangan, Molybdän und Zink;
-- 7. “Nährstoffe”: Primärnährstoffe, Sekundärnährstoffe und Spurennährstoffe;
-- 8. “Mineralischer Dünger”: Dünger, der Nährstoffe in anorganischer Form enthält, welche durch physikalische oder industrielle chemische Verfahren gewonnen werden; dazu zählen auch Kalkstickstoff, Harnstoff sowie seine Kondensate und Anlagerungsverbindungen;
-- 9. “Einnährstoffdünger”: Dünger, der nur einen Primärnährstoff enthält;
-- 10. “Mehrnährstoffdünger”: Dünger, der mindestens zwei Primärnährstoffe enthält;
-- 11. “Volldünger”: Dünger, der alle Primärnährstoffe enthält;
-- 12. “Langzeitdünger”: auf chemischem oder physikalischem Weg hergestellter Dünger mit besonders langsamer Nährstofffreisetzung;
-- 13. “Langzeitstickstoff”: auf chemischem oder physikalischem Weg hergestellter Stickstoff-Dünger mit besonders langsamer Stickstofffreisetzung;
-- 14. “Gesteinsmehl”: feingemahlenes Gestein mit sehr geringem Nährstoffgehalt (zB Basalt, Diabas);
-- 15. “Erde”: natürliche oberste Bodenschicht, bestehend aus Mineralen und Humus ohne Zusatz von anderen Stoffen, die für das Wachstum von Pflanzen geeignet ist;
-- 16. “Grüngutkompost”: kompostiertes pflanzliches Material aus dem landwirtschaftlichen Bereich sowie Garten- und Grünflächenbereich;
-- 17. “Hersteller”: natürliche oder juristische Person mit Sitz in der Europäischen Gemeinschaft, die für das In-Verkehr-Bringen als
+- 1. „Produkte“: Düngemittel (Dünger), Bodenhilfsstoffe, Kultursubstrate und Pflanzenhilfsmittel;
+- 2. „Typenbezeichnung“: gemeinsame Bezeichnung für Produkte im Sinne der Anlage 1;
+- 3. „EG-Düngemittel“: Düngemittel, das einem in der Verordnung (EG) Nr. 2003/2003 des Europäischen Parlaments und des Rates über Düngemittel (ABl. Nr. L 304 vom 21.11.2003, S 1) angeführten Düngemitteltyp entspricht;
+- 4. „Primärnährstoff“: die Elemente Stickstoff, Phosphor und Kalium;
+- 5. „Sekundärnährstoff“: die Elemente Calcium, Magnesium, Natrium und Schwefel;
+- 6. „Spurennährstoff“: die Elemente Bor, Kobalt, Kupfer, Eisen, Mangan, Molybdän und Zink;
+- 7. „Nährstoffe“: Primärnährstoffe, Sekundärnährstoffe und Spurennährstoffe;
+- 8. „Mineralischer Dünger“: Dünger, der Nährstoffe in anorganischer Form enthält, welche durch physikalische oder industrielle chemische Verfahren gewonnen werden; dazu zählen auch Kalkstickstoff, Harnstoff sowie seine Kondensate und Anlagerungsverbindungen;
+- 9. „Einnährstoffdünger“: Dünger, der nur einen Primärnährstoff enthält;
+- 10. „Mehrnährstoffdünger“: Dünger, der mindestens zwei Primärnährstoffe enthält;
+- 11. „Volldünger“: Dünger, der alle Primärnährstoffe enthält;
+- 12. „Langzeitdünger“: auf chemischem oder physikalischem Weg hergestellter Dünger mit besonders langsamer Nährstofffreisetzung;
+- 13. „Langzeitstickstoff“: auf chemischem oder physikalischem Weg hergestellter Stickstoff-Dünger mit besonders langsamer Stickstofffreisetzung;
+- 14. „Gesteinsmehl“: feingemahlenes Gestein mit sehr geringem Nährstoffgehalt (zB Basalt, Diabas);
+- 15. „Qualitätskompost“: Qualitätskompost gemäß Kompostverordnung, BGBl. II Nr. 292/2001, mit den Anforderungen für den Anwendungsbereich Landwirtschaft/Hobbygartenbau;
+- 16. „Hersteller“: natürliche oder juristische Person mit Sitz in der Europäischen Gemeinschaft, die für das In-Verkehr-Bringen als
   - a. Erzeuger,
   - b. Importeur,
   - c. ein für eigene Rechnung tätiger Verpacker oder
   - d. sonstige Person, welche die Merkmale eines Produkts hinsichtlich Kennzeichnung, Verpackung, Zusammensetzung oder auf andere Weise verändert,
 verantwortlich ist;
-- 18. “Verpackung”: verschlossenes Behältnis für Verwahrung, Schutz, Handhabung und Vermarktung von Produkten mit einem Fassungsvermögen von höchstens 1 000 kg;
-- 19. “harmonisierte europäische Norm”: von der Gemeinschaft anerkannte CEN (Europäisches Komitee für Normung)-Norm, deren Bezeichnung im Amtsblatt der Europäischen Gemeinschaften veröffentlicht wurde;
-- 20. “Toleranz”: erlaubte Abweichung des gemessenen Wertes vom angegebenen Nährstoffgehalt;
-- 21. “Grenzwert”: zulässiger Höchstgehalt an Schadstoffen.
-- 22. „Charge“: Menge eines Produktes aus gleichem Produktionsprozess;
-- 23. „Partie“: die räumlich zuordenbare Einheit einer Charge, von der angenommen wird, dass sie die gleichen Merkmale besitzt;
-- 24. „Wirtschaftsdünger“: tierische Ausscheidungen, Stallmist, Gülle und Jauche sowie Stroh und ähnliche Reststoffe aus der pflanzlichen Produktion, denen keine Nährstoffe zugesetzt wurden und welche Pflanzennährstoffe enthalten und dazu bestimmt sind, unmittelbar oder mittelbar Pflanzen zugeführt zu werden, um deren Wachstum zu fördern, deren Qualität zu verbessern oder deren Ertrag zu erhöhen.
+- 17. „Verpackung“: verschlossenes Behältnis für Verwahrung, Schutz, Handhabung und Vermarktung von Produkten mit einem Fassungsvermögen von höchstens 1 000 kg;
+- 18. „harmonisierte europäische Norm“: von der Gemeinschaft anerkannte CEN (Europäisches Komitee für Normung)-Norm, deren Bezeichnung im Amtsblatt der Europäischen Gemeinschaften veröffentlicht wurde;
+- 19. „Toleranz“: erlaubte Abweichung des gemessenen Wertes vom angegebenen Nährstoffgehalt;
+- 20. „Grenzwert“: zulässiger Höchstgehalt an Schadstoffen.
+- 21. „Charge“: Menge eines Produktes aus gleichem Produktionsprozess;
+- 22. „Partie“: die räumlich zuordenbare Einheit einer Charge, von der angenommen wird, dass sie die gleichen Merkmale besitzt;
+- 23. „Wirtschaftsdünger“: tierische Ausscheidungen, Stallmist, Gülle und Jauche sowie Stroh und ähnliche Reststoffe aus der pflanzlichen Produktion, denen keine Nährstoffe zugesetzt wurden und welche Pflanzennährstoffe enthalten und dazu bestimmt sind, unmittelbar oder mittelbar Pflanzen zugeführt zu werden, um deren Wachstum zu fördern, deren Qualität zu verbessern oder deren Ertrag zu erhöhen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40118367","since":"2010-06-10","amended_by":"BGBl. II Nr. 162/2010"} -->
@@ -85,7 +84,7 @@ verantwortlich ist;
 - 3. diesen Anforderungen auch nach wiederholtem Gebrauch entsprechen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40118368","since":"2010-06-10","amended_by":"BGBl. II Nr. 162/2010"} -->
+<!-- {"label":"§ 5","id":"NOR40163844","since":"2014-07-18","amended_by":"BGBl. II Nr. 181/2014"} -->
 
 **2. Abschnitt**
 **Besondere Kennzeichnungsbestimmungen**
@@ -98,17 +97,19 @@ verantwortlich ist;
 - 5. Korngröße, Mahlfeinheit und Siebdurchgang, wenn diese produktspezifisch sind;
 - 6. bei mechanisch gemischten mineralischen Düngern die eingesetzten Komponenten;
 - 7. Gewicht in kg oder Volumen in l oder m3; bei Angabe des Bruttogewichtes ist im unmittelbaren Zusammenhang das Gewicht der Verpackung anzugeben;
-- 8. Hinweise zum Anwendungsbereich und zur sachgerechten Anwendung, Lagerung und Behandlung sowie zu Aufwandmengen in Übereinstimmung mit den Richtlinien des Fachbeirates für Bodenfruchtbarkeit gemäß § 11 des Gesundheits- und Ernährungssicherheitsgesetzes;
-- 9. die in Anlage 1 und 2 vorgeschriebenen weiteren Angaben.
+- 8. bei flüssigen organischen und organisch-mineralischen Düngemitteln der Trockensubstanzgehalt, sofern die Angaben der Nährstoffgehalte auf die Trockensubstanz bezogen sind;
+- 9. Hinweise zum Anwendungsbereich und zur sachgerechten Anwendung, Lagerung und Behandlung sowie zu Aufwandmengen in Übereinstimmung mit den Richtlinien des Fachbeirates für Bodenfruchtbarkeit gemäß § 11 des Gesundheits- und Ernährungssicherheitsgesetzes;
+- 10. die in Anlage 1 und 2 vorgeschriebenen weiteren Angaben.
 (2) Bei Wirtschaftsdüngern hat die Kennzeichnung folgende Angaben zu enthalten:
 - 1. Name (Firma) und Anschrift des Herstellers mit Sitz in der Europäischen Gemeinschaft;
 - 2. Bezeichnung;
 - 3. Angabe des Gesamtstickstoffgehaltes in Prozent;
 - 4. Gewicht in kg oder Volumen in l oder m3;
 - 5. Hinweise zum Anwendungsbereich und zur sachgerechten Anwendung, Lagerung und Behandlung.
+(3) Bei mechanisch gemischten mineralischen Düngemitteln ist die Bezeichnung „Mischdünger“ anzugeben.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40050190","since":"2004-02-01"} -->
+<!-- {"label":"§ 6","id":"NOR40163845","since":"2014-07-18","amended_by":"BGBl. II Nr. 181/2014"} -->
 
 **Kultursubstrate**
 § 6. Bei Kultursubstraten hat die Kennzeichnung folgende Angaben zu enthalten:
@@ -116,7 +117,7 @@ verantwortlich ist;
 - 2. Bezeichnung als Kultursubstrat;
 - 3. Bezeichnung der Ausgangsstoffe gemäß Anlage 1;
 - 4. bei Einmischung von Langzeitdüngemitteln: Ablaufdatum oder Haltbarkeitsdauer und Wirkungsdauer;
-- 5. Angabe der verfügbaren Primärnährstoffe, Leitfähigkeit in mS/cm (oder Salzgehalte in g/l Kaliumchlorid) und pH-Wert in Bereichen;
+- 5. Angabe der verfügbaren Primärnährstoffe, Salzgehalt in g/l Kaliumchlorid und pH-Wert in Bereichen;
 - 6. Gewicht in kg oder Volumen in l oder m3; bei Angabe des Bruttogewichtes ist im unmittelbaren Zusammenhang das Gewicht der Verpackung anzugeben;
 - 7. Hinweise zum Anwendungsbereich und zur sachgerechten Anwendung, Lagerung und Behandlung sowie zu Aufwandmengen;
 - 8. die in Anlage 1 und 2 vorgeschriebenen weiteren Angaben.
@@ -156,13 +157,13 @@ verantwortlich ist;
 § 10. Für die Tätigkeit der Kontrollorgane im Rahmen der Nachschau und Probenahme im Sinne des § 18 Abs. 1 Düngemittelgesetz 1994 ist eine Gebühr gemäß § 6 Abs. 6 Gesundheits- und Ernährungssicherheitsgesetz, BGBl. I Nr. 63/2002, zu entrichten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40086663","since":"2007-03-07","amended_by":"BGBl. II Nr. 53/2007"} -->
+<!-- {"label":"§ 11","id":"NOR40163846","since":"2014-07-18","amended_by":"BGBl. II Nr. 181/2014"} -->
 
 **4. Abschnitt**
 **Schlussbestimmungen**
 **In-Kraft-Treten**
 § 11. (1) Diese Verordnung tritt mit 1. Februar 2004 in Kraft.
-(2) Verpackte Produkte, die nicht den Anforderungen dieser Verordnung, jedoch der Düngemittelverordnung 1994, BGBl. Nr. 1007/1994, in der Fassung der Verordnungen BGBl. II Nr. 240/1998 und 277/1998, entsprechen, dürfen zwei Jahre nach Kundmachung dieser Verordnung in Verkehr gebracht werden.
+(2) Verpackte Produkte, die nicht den Anforderungen dieser Verordnung, jedoch der Düngemittelverordnung 1994, BGBl. Nr. 1007/1994, in der Fassung der Verordnungen BGBl. II Nr. 240/1998 und 277/1998, entsprechen, dürfen zwei Jahre nach Kundmachung dieser Verordnung in Verkehr gebracht werden. Produkte, die nicht den Kennzeichnungsanforderungen dieser Verordnung, jedoch denen der Düngemittelverordnung 2004 in der Fassung BGBl. II Nr. 162/2010 entsprechen, dürfen bis zwei Jahre nach Kundmachung der Verordnung BGBl. II Nr. 181/2014 erstmals in Verkehr gebracht werden.
 (3) Soweit in dieser Verordnung auf andere Rechtsvorschriften verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden. Produkte, die nicht den Kennzeichnungsanforderungen dieser Verordnung, jedoch denen dieser Verordnung in der vorher geltenden Fassung BGBl. II Nr. 100/2004 entsprechen, dürfen – ausgenommen im internationalen Handel – bis zwei Jahre nach Kundmachung der Verordnung BGBl. II Nr. 53/2007 in Verkehr gebracht werden.
 
 ## § 12
@@ -175,11 +176,11 @@ verantwortlich ist;
 - 3. der Düngemittelgebührentarif, BGBl. II Nr. 35/1999.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40118372","since":"2010-06-10","amended_by":"BGBl. II Nr. 162/2010"} -->
+<!-- {"label":"Anl. 1","id":"NOR40163847","since":"2014-07-18","amended_by":"BGBl. II Nr. 181/2014"} -->
 
 **Anlage 1**
 **Typen**
-I. Typenbezeichnungen
+**I. Typenbezeichnungen**
 - 1. Mineralische Stickstoffdünger
 - 2. Mineralische Phosphatdünger
 - 3. Mineralische Kalidünger
@@ -201,7 +202,7 @@ Die Angabe der Nährstoffgehalte hat in Gewichtsprozenten bezogen auf das Nettog
 Zahlen oder gegebenenfalls mit einer Dezimalstelle zu erfolgen; bei
 Spurennährstoffen sind bis zu vier
 Dezimalstellen zulässig.
-Nährstoffe sind in Worten und in chemischen Symbolen anzugeben.
+Nährstoffe sind in Worten und in chemischen Symbolen anzugeben und können bei der Typenbezeichnung hinzugefügt werden.
 **b) Angabe in Elementform bei Phosphor und Kalium sowie Sekundärnährstoffen:**
 Bei Phosphor und Kalium sowie Sekundärnährstoffen darf außer der Oxid- oder Carbonatform zusätzlich
 auch die Elementform angegeben werden. Dabei sind die Gehalte wie folgt umzurechnen:
@@ -230,49 +231,49 @@ Der Gehalt an Sekundärnährstoffen (Calcium als CaO, Schwefel als S, Magnesium 
 Das Granulieren und Beschichten der Granulate mit gesundheitlich und ökologisch unbedenklichen, im Boden abbaubaren Stoffen ist zulässig.
 **3. Ausgangsstoffe**
 Die für die Verwendung in den Produkten zulässigen Ausgangsstoffe sind im jeweiligen Typ abschließend geregelt. Austauschbare Ausgangsstoffe sind als solche zu kennzeichnen.
-Andere Ausgangsstoffe - ausgenommen Wasser - dürfen nur verwendet werden, wenn die Produkte gemäß § 9a Düngemittelgesetz 1994 zugelassen sind, wobei Stoffe, Rückstände und Nebenprodukte aus der Nahrungs-, Genuss- und Futtermittelindustrie und der pharmazeutischen Industrie sowie gleichzuhaltender Bereiche nur verwendet werden dürfen, wenn sie in Produktionsverfahren mit getrennter Prozesswassererfassung hergestellt wurden.
+Andere Ausgangsstoffe – ausgenommen Wasser – dürfen nur verwendet werden, wenn die Produkte gemäß § 9a Düngemittelgesetz 1994 zugelassen sind, wobei Stoffe, Rückstände und Nebenprodukte aus der Nahrungs-, Genuss- und Futtermittelindustrie und der pharmazeutischen Industrie sowie gleichzuhaltender Bereiche nur verwendet werden dürfen, wenn sie in Produktionsverfahren mit getrennter Prozesswassererfassung hergestellt wurden.
 **4. Farbstoffe**
 Zur Färbung der Produkte dürfen nur lebens- oder futtermittelrechtlich zugelassene Farbstoffe verwendet werden; diesfalls sind sie in der Kennzeichnung mit der chemischen oder einer anerkannten verkehrsüblichen Bezeichnung, oder EG-Nummer anzuführen.
 **5. Pflanzenverträglichkeit**
 Produkte müssen so beschaffen sein, dass sie sich bei Prüfung mit gängigen Testverfahren (zB Linzer Substrattest) als pflanzenverträglich erweisen.
 **6. Hygiene**
-Die Produkte haben allgemeinen hygienischen Anforderungen zu entsprechen.
+Die Produkte haben allgemeinen hygienischen Anforderungen zu entsprechen. Bei der amtlichen Untersuchung im Hinblick auf die Gesundheit von Menschen und Haustieren können auch nicht in Anlage 2 angeführte pathogene Keime sowie Toxine untersucht werden.
 **III. Typenliste**
 **1. Mineralische Stickstoffdünger**
 **1. Mindestgehalt: 10% N**
 **2. Typenbestimmende Bestandteile, Nährstoffformen und -löslichkeiten:**
-Gesamtstickstoff, Acetylendiharnstoff, 3-Methylpyrazol, 1H-1,2,4-Triazol, Nitratstickstoff, Ammoniumstickstoff, Carbamidstickstoff, Calciumcyanamid, Dicynamid, Crotonylidendiharnstoff, Isobutylidendiharnstoff, Formaldehydharnstoff, Oxamid Stickstoff bewertet als Gesamtstickstoff.
+Gesamtstickstoff, Acetylendiharnstoff, 3-Methylpyrazol, 1H-1,2,4-Triazol, Nitratstickstoff, Ammoniumstickstoff, Carbamidstickstoff, Calciumcyanamid, Dicyandiamid, Crotonylidendiharnstoff, Isobutylidendiharnstoff, Formaldehydharnstoff, Oxamid Stickstoff bewertet als Gesamtstickstoff.
 **3. Ausgangsstoffe:**
-Calciumnitrat, Magnesiumnitrat, Natriumnitrat, Ammoniumnitrat, Ammoniumsulfat, Ammonsulfatsalpeter, Dicyandiamid, Dimethylpyrazolphosphat (DMPP), Acetylendiharnstoff, 3-Methylpyrazol 1H-1,2,4-Triazol, Calciumcyanamid, Harnstoff, Crotonylidendiharnstoff, Isobutylidendiharnstoff, Formaldehydharnstoff, Oxamid, Calciumsulfat, Calciumcarbonat, Calciumchlorid, Magnesiumcarbonat, Dolomit, Calciumoxid, Magnesiumsulfat sowie sämtliche für den Typ “Mineralischer Spurennährstoffdünger” erlaubte Ausgangsstoffe.
+Calciumnitrat, Magnesiumnitrat, Natriumnitrat, Ammoniumnitrat, Ammoniumsulfat, Ammonsulfatsalpeter, Dicyandiamid, Dimethylpyrazolphosphat (DMPP), Acetylendiharnstoff, 3-Methylpyrazol 1H-1,2,4-Triazol, Calciumcyanamid, Harnstoff, Crotonylidendiharnstoff, Isobutylidendiharnstoff, Formaldehydharnstoff, Oxamid, Calciumsulfat, Calciumcarbonat, Calciumchlorid, Magnesiumcarbonat, Dolomit, Calciumoxid, Magnesiumsulfat sowie sämtliche für den Typ „Mineralischer Spurennährstoffdünger“ erlaubte Ausgangsstoffe.
 **4. Besondere Bestimmungen:**
-  - - Bei einem Gehalt von mehr als 1% einer zur Herstellung erlaubten Stickstoffform ist diese ihrem Stickstoffgehalt nach anzugeben.
-  - - Höchstgehalt an Ammoniumnitrat-N: 28% bei Abgabe an Landwirte, Gewerbetreibende und sonstige Berechtigte gemäß Nr. 57 Abs. 2 der Entscheidung Nr. 1348/2008/EG, ABl. Nr. L 348 vom 24.12.2008 S. 108; ansonsten ein Höchstgehalt an Ammoniumnitrat-N von 20%
-  - - Bei kalkammonsalpeter(KAS)-hältigen Düngemitteln beträgt der Mindestgehalt an Calciumcarbonat oder Dolomit 20%, wobei diese Carbonate einen Reinheitsgrad von mindestens 90% aufweisen müssen. Die Mindestgehalte der angegebenen Gehalte an CaO oder CaCO3 gelten auch dann als erreicht, wenn das Düngemittel anstelle eines Teiles basischen CaO einen Teil basischen MgO und anstelle eines Teiles CaCO3 einen Teil MgCO3 enthält.
-  - - Biurethöchstgehalt: Gesamt-Stickstoff x 0,03.
-  - - Bei flüssigen Stickstoffdüngern ist ein Hinweis über die richtige Anwendung, Lagerung und Sicherheitsbestimmungen zu geben.
-  - - Der Gehalt von 46% Gesamt-N darf nicht überschritten werden.
-  - - Übersteigt der Gehalt an Isobutylidendiharnstoff, Crotonylidendiharnstoff, Oxamid oder Formaldehydharnstoff und Acetylendiharnstoff ein Drittel des Gehaltes an Gesamtstickstoff, ist der Kennzeichnungshinweis “enthält Langzeitstickstoff” unter Angabe des Gehaltes anzubringen.
-  - - Gemisch aus Dicyandiamid und 3-Methylpyrazol im Verhältnis 15:1. Der Gehalt an 3- Methylpyrazol im Dünger darf 0,5 % nicht übersteigen.
-  - - Gemisch aus Dicyandiamid und 1H-1,2,4-Triazol im Verhältnis 10:1;
-  - - Gemisch aus 1H-1,2,4-Triazol und 3-Methylpyrazol.
+- – Bei einem Gehalt von mehr als 1% einer zur Herstellung erlaubten Stickstoffform ist diese ihrem Stickstoffgehalt nach anzugeben.
+- – Höchstgehalt an Ammoniumnitrat-N: 28% bei Abgabe an Landwirte, Gewerbetreibende und sonstige Berechtigte gemäß Nr. 57 Abs. 2 der Entscheidung Nr. 1348/2008/EG, ABl. Nr. L 348 vom 24.12.2008 S. 108; ansonsten ein Höchstgehalt an Ammoniumnitrat-N von 20%
+- – Bei kalkammonsalpeter(KAS)-hältigen Düngemitteln beträgt der Mindestgehalt an Calciumcarbonat oder Dolomit 20%, wobei diese Carbonate einen Reinheitsgrad von mindestens 90% aufweisen müssen. Die Mindestgehalte der angegebenen Gehalte an CaO oder CaCO3 gelten auch dann als erreicht, wenn das Düngemittel anstelle eines Teiles basischen CaO einen Teil basischen MgO und anstelle eines Teiles CaCO3 einen Teil MgCO3 enthält.
+- – Biurethöchstgehalt: Gesamt-Stickstoff x 0,03.
+- – Bei flüssigen Stickstoffdüngern ist ein Hinweis über die richtige Anwendung, Lagerung und Sicherheitsbestimmungen zu geben.
+- – Der Gehalt von 46% Gesamt-N darf nicht überschritten werden.
+- – Übersteigt der Gehalt an Isobutylidendiharnstoff, Crotonylidendiharnstoff, Oxamid oder Formaldehydharnstoff und Acetylendiharnstoff ein Drittel des Gehaltes an Gesamtstickstoff, ist der Kennzeichnungshinweis „enthält Langzeitstickstoff“ unter Angabe des Gehaltes anzubringen.
+- – Gemisch aus Dicyandiamid und 3-Methylpyrazol im Verhältnis 15:1. Der Gehalt an 3- Methylpyrazol im Dünger darf 0,5 % nicht übersteigen.
+- – Gemisch aus Dicyandiamid und 1H-1,2,4-Triazol im Verhältnis 10:1;
+- – Gemisch aus 1H-1,2,4-Triazol und 3-Methylpyrazol.
 **2. Mineralische Phosphatdünger**
 **1. Mindestgehalt: 10% P2 O5**
 **2. Typenbestimmende Bestandteile, Nährstoffformen und -löslichkeiten:**
 Mineralsäurelösliches oder neutralammon-citratlösliches Phosphat, wasserlösliches Phosphat, in 2%iger Ameisensäure lösliches Phosphat, alkalisch-ammoncitratlösliches Phosphat.
 Phosphat bewertet als mineralsäurelösliches, neutral-ammoncitratlösliches oder alkalisch-ammoncitratlösliches Phosphat, mindestens 35% des angegebenen Gehaltes an mineralsäurelöslichem P2 O5 in 2%iger Ameisensäure löslich.
 **3. Ausgangsstoffe:**
-Gemahlene, teil- oder vollaufgeschlossene Rohphosphate, Phosphorsäure, Kalk, Schwefelsäure, Magnesiumcarbonat, Magnesiumsulfat, Magnesiumphosphat, Calciumsulfat, Calciumcarbonat, Monocalciumphosphat, mineralisches Dicalciumphosphat, Tricalciumphosphat, Alkalicalciumphosphat, Calciumsilicat, Calciumsilicophosphate, Aluminium-Calciumphosphat sowie sämtliche für den Typ “Mineralischer Spurennährstoffdünger” erlaubte Ausgangsstoffe.
+Gemahlene, teil- oder vollaufgeschlossene Rohphosphate, Phosphorsäure, Kalk, Schwefelsäure, Magnesiumcarbonat, Magnesiumsulfat, Magnesiumphosphat, Calciumsulfat, Calciumcarbonat, Monocalciumphosphat, mineralisches Dicalciumphosphat, Tricalciumphosphat, Alkalicalciumphosphat, Calciumsilicat, Calciumsilicophosphate, Aluminium-Calciumphosphat sowie sämtliche für den Typ „Mineralischer Spurennährstoffdünger“ erlaubte Ausgangsstoffe.
 **4. Besondere Bestimmungen:**
-  - - Ab einem Anteil von mehr als 35% wasserlöslichem
-P2 O5 am Gesamtgehalt ist dieser Gehalt anzugeben.
-  - - Bei weicherdigen Rohphosphaten muss der Siebdurchgang mindestens 99% bei 0,125 mm und 90% bei 0,063 mm lichter Maschenweite betragen.
+- – Ab einem Anteil von mehr als 35% wasserlöslichem
+  - P2 O5 am Gesamtgehalt ist dieser Gehalt anzugeben.
+- – Bei weicherdigen Rohphosphaten muss der Siebdurchgang mindestens 99% bei 0,125 mm und 90% bei 0,063 mm lichter Maschenweite betragen.
 **3. Mineralische Kalidünger**
 **1. Mindestgehalt:**
 10% K2 O.
 **2. Typenbestimmende Bestandteile, Nährstoffformen und -löslichkeiten:**
 Wasserlösliches Kaliumoxid.
 **3. Ausgangsstoffe:**
-Kalirohsalz, Kaliumchlorid, Magnesiumsalze, Kaliumsulfat, Kieserit sowie sämtliche für den Typ “Mineralischer Spurennährstoffdünger” erlaubte Ausgangsstoffe.
+Kalirohsalz, Kaliumchlorid, Magnesiumsalze, Kaliumsulfat, Kieserit sowie sämtliche für den Typ „Mineralischer Spurennährstoffdünger“ erlaubte Ausgangsstoffe.
 **4. Mineralische Kalk- und Magnesiumdünger**
 **1 Mindestgehalt:**
 65% CaCO3 + MgCO3 bzw. 30% CaO + MgO bezogen auf das Produkt; bei Carbokalken oder Feuchtkalken gelten diese Werte für das Produkt und der Gehalt an Trockenmasse ist anzugeben.
@@ -282,26 +283,26 @@ Die Reaktivität von Calcium- und Magnesiumcarbonaten, bewertet nach Umsetzung i
 **3. Ausgangsstoffe:**
 Calciumhydroxid, Calciumoxid, Magnesiumhydroxid, Magnesiumsulfat, Silicate von Calcium und Magnesium, Magnesiumoxid, Kalkstein, Kreide, Dolomit, Magnesit, Branntkalk, Magnesiumcarbonat, Löschkalk, Algenkalk, Geflügelkotkalk, Kalk aus der Kalkstickstoffherstellung, Carbonatationskalk aus der Zuckerindustrie, Konverterkalk, Hüttenkalk, Gesteinsmehle, Rohphosphate, aufgeschlossene Phosphate, Kaliumchlorid, Kaliumsulfat, Kaliumcarbonate.
 **4. Besondere Bestimmungen:**
-  - - Die Mindestgehalte der angegebenen Gehalte an CaO oder CaCO3 gelten auch dann als erreicht, wenn das Düngemittel anstelle eines Teiles basischen CaO einen Teil basischen MgO und anstelle eines Teiles CaCO3 einen Teil MgCO3 enthält. Auf Gehalte an Magnesiumcarbonat von mehr als 5% CaCO3 bzw. mehr als 3% MgO, Mg(OH2 (Magnesiumoxid bzw. Magnesiumhydroxid) darf mit Angaben der Bindungsform hingewiesen werden.
-  - - Die Bezeichnung “Branntkalk”, “Branntkalk körnig” bzw. “Magnesium Branntkalk” ist dann erlaubt, wenn mindestens 90% CaO + MgO (Calciumoxid + Magnesiumoxid) aus gebranntem Kalkstein, Dolomit oder Kreide und weniger als 10% CaO gebunden an CO2 enthalten sind. Die Bezeichnung “Magnesium Branntkalk” ist zulässig, wenn der Gesamtgehalt (aus MgO, MgCO3 und Mg(OH)2) rechnerisch mindestens 10% MgO beträgt.
-  - - Die Bezeichnung “Kohlensaurer Kalk” bzw. “Kohlensaurer Magnesiumkalk” ist zulässig für vermahlenes Kalk- oder Dolomitgestein oder Kreidemehle natürlichen Ursprungs mit einem Mindestcarbonatgehalt von 90% CaCO3 + MgCO3 (Calcium- und Magnesiumcarbonaten), bewertet als CaO + MgO mindestens 50%.
-  - - Die Bezeichnung “Kohlensaurer Magnesiumkalk” ist zulässig, wenn der Magnesiumcarbonatgehalt mindestens 15% MgCO3 erreicht.
-  - - Die Bezeichnung “Mischkalk” bzw. “Magnesium Mischkalk” ist erlaubt für Mischungen aus kohlensaurem Kalk bzw. kohlensaurem Magnesiumkalk, Dolomit- oder Kreidemehl mit Branntkalk bzw. Magnesium Branntkalk oder Löschkalk, sowie für Produkte, die durch teilweises Brennen von Kalkstein oder Dolomit hergestellt werden und einen rechnerischen Mindestgehalt an CaO + MgO von 60% aus den Mischverbindungen (CaO, MgO, CaCO3, MgCO3, Ca(OH)2, Mg(OH)2) erreichen.
-  - - Die Bezeichnung “Magnesium Mischkalk” ist zulässig, wenn der rechnerische MgO-Gehalt (aus MgO, MgCO3, Mg(OH)2) mindestens 10% MgO beträgt.
-  - - Bei Zusatz von Phosphat ist der Gehalt in % P2 O5 mineralsäurelöslich bzw. alkalisch ammoncitratlöslich bzw. in 2%iger Ameisensäure löslich anzugeben.
-  - - Bei Zusatz von Kalidüngern ist der Gehalt in % K2 O wasserlöslich anzugeben.
-  - - 100% Siebdurchgang bei 1 mm lichter Maschenweite, mindestens 80% bei 0,3 mm, bei gekörnten Produkten 97% bei 8 mm.
-  - - Bei Feuchtkalken ist der errechnete CaO + MgO bzw. CaCO3 + MgCO3-Gehalt im Produkt anzugeben.
+- – Die Mindestgehalte der angegebenen Gehalte an CaO oder CaCO3 gelten auch dann als erreicht, wenn das Düngemittel anstelle eines Teiles basischen CaO einen Teil basischen MgO und anstelle eines Teiles CaCO3 einen Teil MgCO3 enthält. Auf Gehalte an Magnesiumcarbonat von mehr als 5% CaCO3 bzw. mehr als 3% MgO, Mg(OH2 (Magnesiumoxid bzw. Magnesiumhydroxid) darf mit Angaben der Bindungsform hingewiesen werden.
+- – Die Bezeichnung „Branntkalk“, „Branntkalk körnig“ bzw. „Magnesium Branntkalk“ ist dann erlaubt, wenn mindestens 90% CaO + MgO (Calciumoxid + Magnesiumoxid) aus gebranntem Kalkstein, Dolomit oder Kreide und weniger als 10% CaO gebunden an CO2 enthalten sind. Die Bezeichnung „Magnesium Branntkalk“ ist zulässig, wenn der Gesamtgehalt (aus MgO, MgCO3 und Mg(OH)2) rechnerisch mindestens 10% MgO beträgt.
+- – Die Bezeichnung „Kohlensaurer Kalk“ bzw. „Kohlensaurer Magnesiumkalk“ ist zulässig für vermahlenes Kalk- oder Dolomitgestein oder Kreidemehle natürlichen Ursprungs mit einem Mindestcarbonatgehalt von 90% CaCO3 + MgCO3 (Calcium- und Magnesiumcarbonaten), bewertet als CaO + MgO mindestens 50%.
+- – Die Bezeichnung „Kohlensaurer Magnesiumkalk“ ist zulässig, wenn der Magnesiumcarbonatgehalt mindestens 15% MgCO3 erreicht.
+- – Die Bezeichnung „Mischkalk“ bzw. „Magnesium Mischkalk“ ist erlaubt für Mischungen aus kohlensaurem Kalk bzw. kohlensaurem Magnesiumkalk, Dolomit- oder Kreidemehl mit Branntkalk bzw. Magnesium Branntkalk oder Löschkalk, sowie für Produkte, die durch teilweises Brennen von Kalkstein oder Dolomit hergestellt werden und einen rechnerischen Mindestgehalt an CaO + MgO von 60% aus den Mischverbindungen (CaO, MgO, CaCO3, MgCO3, Ca(OH)2, Mg(OH)2) erreichen.
+- – Die Bezeichnung „Magnesium Mischkalk“ ist zulässig, wenn der rechnerische MgO-Gehalt (aus MgO, MgCO3, Mg(OH)2) mindestens 10% MgO beträgt.
+- – Bei Zusatz von Phosphat ist der Gehalt in % P2 O5 mineralsäurelöslich bzw. alkalisch ammoncitratlöslich bzw. in 2%iger Ameisensäure löslich anzugeben.
+- – Bei Zusatz von Kalidüngern ist der Gehalt in % K2 O wasserlöslich anzugeben.
+- – 100% Siebdurchgang bei 1 mm lichter Maschenweite, mindestens 80% bei 0,3 mm, bei gekörnten Produkten 97% bei 8 mm.
+- – Bei Feuchtkalken ist der errechnete CaO + MgO bzw. CaCO3 + MgCO3-Gehalt im Produkt anzugeben.
 **5. Mineralische Calcium-, Magnesium- und Schwefeldünger**
 **1. Mindestgehalt: einer der nachgenannten Gehalte:**
 10% CaO, 10% MgO, 10% S.
 **2. Typenbestimmende Bestandteile, Nährstoffformen und -löslichkeiten:**
 Gesamt-Calcium, Gesamt-Calciumoxid, Gesamt-Magnesiumoxid, wasserlösliches Magnesiumoxid, Schwefel, Gesamtschwefel. Calcium bewertet als Gesamt-Calciumoxid oder als wasserlösliches Calciumoxid, Magnesium bewertet als Gesamt-Magnesiumoxid oder als wasserlösliches Magnesiumoxid, Schwefel bewertet als Gesamtschwefel, als wasserlöslicher Schwefel oder als Schwefelsäureanhydrid.
 **3. Ausgangsstoffe:**
-Ca-Salze und Mg-Salze (Chloride, Sulfate, Sulfite, Carbonate, Oxide), Schwefel, Kaliumsulfat sowie sämtliche für den Typ “Mineralischer Spurennährstoffdünger” erlaubte Ausgangsstoffe.
+Ca-Salze und Mg-Salze (Chloride, Sulfate, Sulfite, Carbonate, Oxide), Schwefel, Kaliumsulfat sowie sämtliche für den Typ „Mineralischer Spurennährstoffdünger“ erlaubte Ausgangsstoffe.
 **4. Besondere Bestimmungen:**
-  - - Ist mehr als 50% des angeführten Gesamtgehaltes wasserlöslich, so ist der wasserlösliche Anteil anzugeben.
-  - - Kalium bewertet als K2 O wasserlöslich darf ab einem Gehalt von 5% angegeben werden. Bei Zusatz von Kalidünger ist der Gehalt in % K2 O wasserlöslich anzugeben.
+- – Ist mehr als 50% des angeführten Gesamtgehaltes wasserlöslich, so ist der wasserlösliche Anteil anzugeben.
+- – Kalium bewertet als K2 O wasserlöslich darf ab einem Gehalt von 5% angegeben werden. Bei Zusatz von Kalidünger ist der Gehalt in % K2 O wasserlöslich anzugeben.
 **6. Mineralische Spurennährstoffdünger**
 **1. Mindestgehalt: einer der nachgenannten Gehalte:**
 0,2% Bor; 0,02% Kobalt; 0,1% Kupfer; 1% Eisen; 0,5% Mangan; 0,01% Molybdän; 0,1% Zink.
@@ -310,24 +311,24 @@ Spurennährstoffe bewertet als wasserlösliche Gehalte oder als Gesamtgehalte.
 **3. Herstellungsart, zur Herstellung erlaubte Ausgangsstoffe:**
 Borsäure, Natriumborat, Boräthanolamin, Calciumborat, Kobaltchelat, Kobaltsalze, Kupferchelat, Kupferhydroxid, Kupfersalz, Kupferoxychlorid, Kupferoxid, Eisenchelat, Eisen II-Salz, Manganchelat, Manganoxide, Mangan II-Salze, Natriummolybdat, Ammoniummolybdat, Zinkchelat, Zinksalze, Zinkoxid, Monoethanolamin.
 **4. Besondere Bestimmungen:**
-  - - Bei Verwendung von Spurennährstoffchelaten ist der Komplexbildner anzugeben.
-    - i) Chelatbildner:
-DTPA - Diäthylentriaminpentaessigsäure
+- – Bei Verwendung von Spurennährstoffchelaten ist der Komplexbildner anzugeben.
+  - i) Chelatbildner:
+DTPA – Diäthylentriaminpentaessigsäure
 C14 H23 O10 N3
-EDDCHA - Äthylendiamin-di-(5-carboxy-2-hydroxyphenyl)essigsäure C20 H20 O10 N2
-EDDHA - Äthylendiamin-di-(o-hydroxyphenyl)essigsäure C18 H20 O6 N2
-EDDHMA - Äthylendiamin-di-(o-hydroxy-p-methylphenyl)essigsäure C20 H24 O 6 N2
-EDTA - Äthylendiamintetraessigsäure
+EDDCHA – Äthylendiamin-di-(5-carboxy-2-hydroxyphenyl)essigsäure C20 H20 O10 N2
+EDDHA – Äthylendiamin-di-(o-hydroxyphenyl)essigsäure C18 H20 O6 N2
+EDDHMA – Äthylendiamin-di-(o-hydroxy-p-methylphenyl)essigsäure C20 H24 O 6 N2
+EDTA – Äthylendiamintetraessigsäure
 C10 H16 O8 N2
-HEDTA - Hydroxy-2-äthylendiamintriessigsäure
+HEDTA – Hydroxy-2-äthylendiamintriessigsäure
 C10 H18 O7 N2
-TMHBED - Trimethylendiamin-N, N-bis-(O-hydroxybenzyl)-N, N-diessigsäure C21 H26 O6 N2 oder deren Natrium-, Kalium- oder Ammoniumsalze
-    - ii) Sonstige Komplexbildner:
-HEDPA - Organophosphonsäure (1-Hydroxyäthan-1, 1-diphosphonsäure) C2 H8 O7 P2 Zitronensäure
+TMHBED – Trimethylendiamin-N, N-bis-(O-hydroxybenzyl)-N, N-diessigsäure C21 H26 O6 N2 oder deren Natrium-, Kalium- oder Ammoniumsalze
+  - ii) Sonstige Komplexbildner:
+HEDPA – Organophosphonsäure (1-Hydroxyäthan-1, 1-diphosphonsäure) C2 H8 O7 P2 Zitronensäure
 Cyanidin-Fe-Komplex
-  - - Das Anion des Salzes ist anzugeben.
-  - - Bei Spurennährstoffdüngern in Chelatform müssen mindestens 80% des angegebenen Gehaltes an den jeweiligen Spurennährstoff in Chelatform vorliegen. Bei diesen Düngemitteln ist der für eine gute Chelatstabilität maßgebliche pH-Bereich anzugeben.
-  - - Kennzeichnungshinweis für eine Anwendung ausschließlich im Bedarfsfall unter Einhaltung der Aufwandmenge.
+- – Das Anion des Salzes ist anzugeben.
+- – Bei Spurennährstoffdüngern in Chelatform müssen mindestens 80% des angegebenen Gehaltes an den jeweiligen Spurennährstoff in Chelatform vorliegen. Bei diesen Düngemitteln ist der für eine gute Chelatstabilität maßgebliche pH-Bereich anzugeben.
+- – Kennzeichnungshinweis für eine Anwendung ausschließlich im Bedarfsfall unter Einhaltung der Aufwandmenge.
 **7. Mineralische Mehrnährstoffdünger**
 **1. Mindestgehalt: zwei der nachgenannten Gehalte:**
 3% N; 5% P2 O5; 5% K2 O
@@ -338,33 +339,32 @@ der nachgenannten Gehalte:
 **2. Typenbestimmende Bestandteile, Nährstoffformen und -löslichkeiten:**
 Nährstoffe bewertet als Gesamtgehalte oder wasserlöslicher Gehalt entsprechend den Vorgaben in den jeweiligen Typen 1 bis 6.
 **3. Ausgangsstoffe:**
-Sämtliche mineralische Düngemitteltypen bzw. auch Colemanit und Pandermit (Ca-Borat), Monoammonium- und Diammoniumphosphat, Kalium- und Magnesiumnitrat, Monokaliumphosphat sowie sämtliche für den Typ “Mineralischer Spurennährstoffdünger” erlaubte Ausgangsstoffe.
+Sämtliche mineralische Düngemitteltypen bzw. auch Colemanit und Pandermit (Ca-Borat), Monoammonium- und Diammoniumphosphat, Kalium- und Magnesiumnitrat, Monokaliumphosphat sowie sämtliche für den Typ „Mineralischer Spurennährstoffdünger“ erlaubte Ausgangsstoffe.
 **4. Besondere Bestimmungen:**
-  - - Ab einem Gehalt von mehr als 1% einer zur Herstellung erlaubten Stickstoffform ist diese ihrem Stickstoffgehalt nach anzugeben.
-  - - Mindestens 35% des angegebenen mineralsäurelöslichen
-P2 O5-Gehaltes müssen in 2%iger Ameisensäure löslich sein. Ab einem Anteil am Gesamtgehalt von mehr als 35% wasserlöslichem P2 O5 ist dieser anzugeben.
-  - - Die besonderen Bestimmungen der sonstigen mineralischen Düngemitteltypen gelten sinngemäß.
-  - - Ein mineralischer Mehrnährstoffdünger darf nur dann als Volldünger bezeichnet werden, wenn er mindestens 5% N, 5% P2 O5 und 5% K2 O enthält.
-  - - Übersteigt der Gehalt an Isobutylidendiharnstoff, Crotonylidendiharnstoff, Oxamid oder Formaldehydharnstoff ein Drittel des Gehaltes an Gesamtstickstoff, ist der Kennzeichnungshinweis “enthält Langzeitstickstoff” unter Angabe des Gehaltes anzubringen.
-  - - Dünger für den Hobby- und Gartenbereich sind als solche zu kennzeichnen.
+- – Ab einem Gehalt von mehr als 1% einer zur Herstellung erlaubten Stickstoffform ist diese ihrem Stickstoffgehalt nach anzugeben.
+- – Mindestens 35% des angegebenen mineralsäurelöslichen P2 O5-Gehaltes müssen in 2%iger Ameisensäure löslich sein. Ab einem Anteil am Gesamtgehalt von mehr als 35% wasserlöslichem P2 O5 ist dieser anzugeben.
+- – Die besonderen Bestimmungen der sonstigen mineralischen Düngemitteltypen gelten sinngemäß.
+- – Ein mineralischer Mehrnährstoffdünger darf nur dann als Volldünger bezeichnet werden, wenn er mindestens 5% N, 5% P2 O5 und 5% K2 O enthält.
+- – Übersteigt der Gehalt an Isobutylidendiharnstoff, Crotonylidendiharnstoff, Oxamid oder Formaldehydharnstoff ein Drittel des Gehaltes an Gesamtstickstoff, ist der Kennzeichnungshinweis „enthält Langzeitstickstoff“ unter Angabe des Gehaltes anzubringen.
+- – Dünger für den Hobby- und Gartenbereich sind als solche zu kennzeichnen.
 **8. Organische Dünger**
-1. Mindestgehalt: mindestens 50% organische Substanz i.d. TS und einer der nachgenannten Gehalte:
-  - - 1% N; 1 - 1% P2O5;
-  - - 1% K2O
+**1. Mindestgehalt: mindestens 20% organische Substanz i.d. TS und einer der nachgenannten Gehalte:**
+1% N; 1% P2O5; 1% K2O.
 **2. Typenbestimmende Bestandteile, Nährstoffformen und -löslichkeiten:**
 Organische Substanz, Gesamtstickstoff oder organisch gebundener Stickstoff, Gesamtphosphat, Gesamtkaliumoxid oder wasserlösliches Kaliumoxid.
-Stickstoff bewertet als Gesamt-Stickstoff, Phosphat bewertet als Gesamt-P2 O5, Kali bewertet als Gesamt-K2 O, Kali bewertet als wasserlösliches Kaliumoxid.
+Stickstoff bewertet als Gesamt-Stickstoff, Phosphat bewertet als Gesamt-P2O5, Kali bewertet als Gesamt-K2O, Kali bewertet als wasserlösliches Kaliumoxid.
+85% des Stickstoffs müssen als organischer Stickstoff vorliegen.
 **3. Ausgangsstoffe:**
 Organische Dünger bestehen aus einem oder mehreren Ausgangsstoffen (organische Mischdünger).
 **a) tierische Ausgangsstoffe:**
-Dicalciumphosphat und Tricalciumphosphat tierischen Ursprungs, Fischmehl, Guano, Hufmehl (-späne, -grieß), Hornmehl (-späne, -grieß), hydrolysierte Proteine aus tierischen Nebenprodukten, Wolle, Walkhaare, Haarmehl, Haare, Borsten, (pelletierter oder auf sonstige Weise aufbereiteter) Geflügel-, Pferde-, Schweine- und Rindermist, Wurmhumus, Biogasgülle und andere tierische Ausgangsstoffe, soweit sie den Anforderungen der Verordnung (EG) Nr. 1774/2002 (ABl.Nr. L 273 vom 10.10.2002, S 1) entsprechen und keine veterinär- oder seuchenrechtlichen Bestimmungen entgegenstehen. 85% des Stickstoffes müssen als organischer Stickstoff vorliegen.
+Dicalciumphosphat und Tricalciumphosphat tierischen Ursprungs, Fischmehl, Guano, Hufmehl (-späne, -grieß), Hornmehl (-späne, -grieß), hydrolysierte Proteine aus tierischen Nebenprodukten, Wolle, Walkhaare, Haarmehl, Haare, Borsten, (pelletierter oder auf sonstige Weise aufbereiteter) Geflügel-, Pferde-, Schweine- und Rindermist, Wurmhumus, Qualitätskompost gemäß Kompostverordnung für den Anwendungsbereich Hobbygartenbau, Biogasgülle und andere tierische Ausgangsstoffe, die aus Material der Kategorie 3 gemäß Art. 10 der Verordnung (EG) Nr. 1069/2009 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte, ABl. Nr. L 300 vom 14.11.2009 S. 1, gewonnen wurden.
 **b) pflanzliche Ausgangsstoffe:**
-Press- und Extraktionsrückstände von Ölsaaten (Rizinus, Soja, Raps, Senf, Sonnenblume, Kürbis), Vinasse, Melasse, Trester aus der Obstverarbeitung, Treber aus der Biererzeugung, Bier- und Obstfiltrationsrückstände, Kartoffelrestfruchtwasser, Schlempe aus der Alkoholerzeugung, frische Holzfasern (physikalisch behandelt), Algen, Torf, Pflanzenreste aus der landwirtschaftlichen Erzeugung, Reisspelzen, Aspirationsabfälle aus der Getreideaufbereitung, Kokosnussabfälle, Kakaoschalen, Röstkaffeeabfälle, Rindenhumus, Grüngutkompost, Biogasgülle. Rizinusschrot darf nur nach ausreichendem Erhitzen und in dauerhaft staubgebundener Form verwendet werden.
+Press- und Extraktionsrückstände von Ölsaaten (Rizinus, Soja, Raps, Senf, Sonnenblume, Kürbis), Vinasse, Melasse, Trester aus der Obstverarbeitung, Treber aus der Biererzeugung, Bier- und Obstfiltrationsrückstände, Kartoffelrestfruchtwasser, Schlempe aus der Alkoholerzeugung, frische Holzfasern (physikalisch behandelt), Algen, Torf, Pflanzenreste aus der landwirtschaftlichen Erzeugung, Reisspelzen, Aspirationsabfälle aus der Getreideaufbereitung, Kokosnussabfälle, Kakaoschalen, Röstkaffeeabfälle, Rindenhumus, Qualitätskompost gemäß Kompostverordnung für den Anwendungsbereich Hobbygartenbau, Biogasgülle. Rizinusschrot darf nur nach ausreichendem Erhitzen und in dauerhaft staubgebundener Form verwendet werden.
 **4. Besondere Bestimmungen:**
-  - - Das Produkt darf nicht mehr als drei keimfähige Samen und austriebsfähige Pflanzenteile je Liter enthalten, sofern diese nicht produktspezifisch sind.
-  - - Auf die für die Beständigkeit zweckmäßige Art der Lagerung und auf eventuelle Sicherheitsbestimmungen ist hinzuweisen.
-  - - Ein organischer Dünger darf nur dann als organischer Volldünger bezeichnet werden, wenn er mindestens 1% N, 1% P2 O5 und 1% K2 O enthält.
-  - - Herstellung, Verpackung, Kennzeichnung und Beförderung von organischem Dünger mit tierischen Ausgangsstoffen haben den Anforderungen der Verordnung (EG) Nr. 181/2006, ABl. Nr. L 29 vom 2.2.2006 S 31, zu entsprechen; der Kennzeichnungshinweis „Zugang (Beweidung, Futtergewinnung) für Nutztiere zu den behandelten Flächen während eines Zeitraumes von mindestens 21 Tagen nach der Ausbringung verboten“ ist – ausgenommen für den Hobby- und Gartenbereich – anzugeben.
+- – Das Produkt darf nicht mehr als drei keimfähige Samen und austriebsfähige Pflanzenteile je Liter enthalten, sofern diese nicht produktspezifisch sind.
+- – Auf die für die Beständigkeit zweckmäßige Art der Lagerung und auf eventuelle Sicherheitsbestimmungen ist hinzuweisen.
+- – Ein organischer Dünger darf nur dann als organischer Volldünger bezeichnet werden, wenn er mindestens 1% N, 1% P2 O5 und 1% K2 O enthält.
+- – Die Herstellung, Aufmachung und Kennzeichnung von Düngemitteln mit tierischen Ausgangsstoffen haben den Anforderungen der Verordnung (EG) Nr. 1069/2009 und der darauf beruhenden Verordnung (EU) Nr. 142/2011, ABl. Nr. L 54 vom 26.02.2011, zu entsprechen. Insbesondere dürfen solche Düngemittel nicht zu Verwechslungen mit Futtermitteln führen und haben entsprechende Hinweise bezüglich ihrer sachgerechten Verwendung zu enthalten; die Anforderungen an die Zumischung von Beistoffen sowie die festgelegten Anwendungsbeschränkungen sind einzuhalten. Herstellungsbetriebe bedürfen einer Registrierung oder Zulassung nach dem Tiermaterialiengesetz, BGBl. I Nr. 141/2003.
 **9. Biogasgülle**
 **1. Mindestgehalt:**
 mindestens 50% organische Substanz i.d. TS und einer der nachgenannten Gehalte in der Frischmasse:
@@ -399,26 +399,25 @@ Stickstoff bewertet als Gesamt-Stickstoff, Phosphat bewertet als Gesamt-P2 O5, K
 **3. Ausgangsstoffe:**
 Sämtliche bei organischen und mineralischen Düngemitteln angeführte Ausgangsstoffe sowie Lehm und Gesteinsmehl.
 **4. Besondere Bestimmungen:**
-  - - Das Produkt darf nicht mehr als drei keimfähige Samen und austriebsfähige Pflanzenteile je Liter enthalten, sofern diese nicht produktspezifisch sind.
-  - - Auf die für die Beständigkeit zweckmäßige Art der Lagerung und auf eventuelle Sicherheitsbestimmungen ist hinzuweisen.
-  - - Ein organisch-mineralisches Düngemittel darf nur dann als organisch-mineralischer Volldünger bezeichnet werden, wenn es mindestens 1% N, 1% P2 O5 und 1% K2 O enthält.
-  - - Übersteigt der Gehalt an Isobutylidendiharnstoff, Crotonylidendiharnstoff, Oxamid oder Formaldehydharnstoff ein Drittel des Gehaltes an Gesamtstickstoff, ist der Kennzeichnungshinweis “enthält Langzeitstickstoff” unter Angabe des Gehaltes anzubringen.
-  - - Herstellung, Verpackung, Kennzeichnung und Beförderung von organisch-mineralischem Dünger mit tierischen Ausgangsstoffen haben den Anforderungen der Verordnung (EG) Nr. 181/2006, ABl. Nr. L 29 vom 2.2.2006 S 31, zu entsprechen; der Kennzeichnungshinweis „Zugang (Beweidung, Futtergewinnung) für Nutztiere zu den behandelten Flächen während eines Zeitraumes von mindestens 21 Tagen nach der Ausbringung verboten“ ist – ausgenommen für den Hobby- und Gartenbereich - anzugeben.
+- – Das Produkt darf nicht mehr als drei keimfähige Samen und austriebsfähige Pflanzenteile je Liter enthalten, sofern diese nicht produktspezifisch sind.
+- – Auf die für die Beständigkeit zweckmäßige Art der Lagerung und auf eventuelle Sicherheitsbestimmungen ist hinzuweisen.
+- – Ein organisch-mineralisches Düngemittel darf nur dann als organisch-mineralischer Volldünger bezeichnet werden, wenn es mindestens 1% N, 1% P2 O5 und 1% K2 O enthält.
+- – Übersteigt der Gehalt an Isobutylidendiharnstoff, Crotonylidendiharnstoff, Oxamid oder Formaldehydharnstoff ein Drittel des Gehaltes an Gesamtstickstoff, ist der Kennzeichnungshinweis „enthält Langzeitstickstoff“ unter Angabe des Gehaltes anzubringen.
+- – Die Herstellung, Aufmachung und Kennzeichnung von Düngemitteln mit tierischen Ausgangsstoffen haben den Anforderungen der Verordnung (EG) Nr. 1069/2009 und der darauf beruhenden Verordnung (EU) Nr. 142/2011, ABl. Nr. L 54 vom 26.02.2011, zu entsprechen. Insbesondere dürfen solche Düngemittel nicht zu Verwechslungen mit Futtermitteln führen und haben entsprechende Hinweise bezüglich ihrer sachgerechten Verwendung zu enthalten; die Anforderungen an die Zumischung von Beistoffen sowie die festgelegten Anwendungsbeschränkungen sind einzuhalten. Herstellungsbetriebe bedürfen einer Registrierung oder Zulassung nach dem Tiermaterialiengesetz, BGBl. I Nr. 141/2003.
 **11. Kultursubstrate**
 **1. Typenbestimmende Bestandteile, Nährstoffformen und -löslichkeiten:**
 | Parameter | Anforderungen |
-| pH-Bereich (CaCl2) | 4 - 7 |
+| pH-Bereich (CaCl2) | 4 – 7 |
 | Salzgehalt (g/l FM) | 3 |
-| Pflanzenverträglichkeitstest mit | Pflanzenfrischmasse ≥ 80% der |
-| Kresse | Kontrolle |
+| Pflanzenverträglichkeitstest mit Kresse | Pflanzenfrischmasse /Dokumente/Bundesnormen/NOR40163847/image001.png 80% der Kontrolle |
 | Keimrate in % | 100 |
 | Keimverzögerung in Tagen | 0 im Vergleich zur Kontrolle |
-| Keimfähige Samen und austriebsfähige Pflanzenteile | ≤ 3 je Liter |
-| Trockendichte in g TM/l FM | ≤ 750 |
-| Korngröße in mm | ≤ 50 |
-pH-Wert (0,01 mol/l CaCl2), Salzgehalt (als KCl) in g/l Frischmasse oder Leitfähigkeit in mS/cm, Stickstoff bewertet als verfügbarer Stickstoff (Summe von Nitrat- und Ammonium-Stickstoff), Phosphor bewertet als verfügbares Phosphat (angegeben als P2 O5 oder P), Kalium bewertet als verfügbares Kalium (angegeben als K2 O oder K).
+| Keimfähige Samen und austriebsfähige Pflanzenteile | /Dokumente/Bundesnormen/NOR40163847/image002.png 3 je Liter |
+| Korngröße in mm | /Dokumente/Bundesnormen/NOR40163847/image002.png 50 |
+pH-Wert (0,01 mol/l CaCl2), Salzgehalt (als KCl) in g/l Frischmasse oder Leitfähigkeit in mS/cm, Stickstoff bewertet als verfügbarer Stickstoff (Summe von Nitrat- und Ammonium-Stickstoff), Phosphor bewertet als verfügbares Phosphat (angegeben als P2O5 oder P), Kalium bewertet als verfügbares Kalium (angegeben als K2O oder K).
 **2. Ausgangsstoffe:**
-Torf, frische Holzfasern (physikalisch behandelt), Reisspelzen, Kokosfasern, Röstkaffeeabfälle, Ton und Tonminerale, Blähton und Blähschiefer, Perlite, Bims, Ziegelsplit, Schaumlava, Steinwolle, Lehm, Sand, Gesteinsmehl, Erde, Rinde und Rindenhumus, Grüngutkompost, Stroh, Jute-, Hanf- und Flachsfasern, Nadelstreu. Zur Einstellung des Nährstoffgehalts sind alle Düngemitteltypen zulässig.
+Torf, frische Holzfasern (physikalisch behandelt), Reisspelzen, Kokosfasern, Röstkaffeeabfälle, Ton und Tonminerale, Blähton und Blähschiefer, Perlite, Bims, Ziegelsplit, Schaumlava, Steinwolle, Lehm, Sand, Gesteinsmehl, Xylit, Rinde und Rindenhumus, Qualitätskompost gemäß Kompostverordnung für den Anwendungsbereich Hobbygartenbau, Stroh, Jute-, Hanf- und Flachsfasern, Nadelstreu.
+Zur Einstellung des Nährstoffgehalts sind alle Düngemitteltypen zulässig.
 **3. Besondere Bestimmungen:**
   - - Die Substratgruppe und der Einsatzbereich des Kultursubstrates sind anzugeben:
 | Substratgruppe | Einsatzbereich |
@@ -430,25 +429,25 @@ Torf, frische Holzfasern (physikalisch behandelt), Reisspelzen, Kokosfasern, Rö
 | Kultursubstrate für Sonderkulturen | trockenheitsliebende Pflanzen |
 | Kakteen |
 | Epiphyten |
-  - - Die typenbestimmenden Bestandteile, Nährstoffformen und -löslichkeiten für Sonderkulturen sind kulturspezifisch anzugeben.
-  - - Angabe der verfügbaren Nährstoffe in Bereichen (in mg/l) unter Hinzufügung des Extraktionsmittels (zB: P2 O5 verfügbar (CAL): 200-500 mg/l).
-  - - Folgende Abkürzungen der Extraktionsmittel sind zu verwenden:
+- – Die typenbestimmenden Bestandteile, Nährstoffformen und -löslichkeiten für Sonderkulturen sind kulturspezifisch anzugeben.
+- – Angabe der verfügbaren Nährstoffe in Bereichen (in mg/l) unter Hinzufügung des Extraktionsmittels (zB: P2 O5 verfügbar (CAL): 200-500 mg/l).
+- – Folgende Abkürzungen der Extraktionsmittel sind zu verwenden:
 CAL = Calciumlactat/Calciumacetat/Essigsäure-Extrakt zB für verfügbares P2 O5 und K2 O;
 CaCl2 = Calciumchloridextrakt für verfügbaren Stickstoff;
 CAT = Calciumchlorid/DTPA-Extrakt zB für die verfügbaren Gehalte von Stickstoff, Phosphat und Kalium.
-  - - Das Produkt darf nicht mehr als 3 keimfähige Samen und austriebsfähige Pflanzenteile je Liter enthalten, sofern diese nicht produktspezifisch sind.
-  - - Im Boden nicht- oder nur schwer abbaubare Kunststoffe dürfen, außer in Topf- und Containersubstraten, nicht zugesetzt werden.
-  - - Für säureliebende Pflanzen ist beim Pflanzenverträglichkeitstest mit Kresse eine Pflanzenfrischmasse ab ≥ 70% der Kontrolle einzuhalten. Für Sonderkulturen sind die Vorgaben des Pflanzenverträglichkeitstestes nicht anzuwenden.
-  - - Bei lediglich haltbietenden Substraten ohne Nährstoffgehalt entfallen Nährstoffgehaltsangaben.
-  - - Als Graberde deklarierte Kultursubstrate dürfen auch mit Ruß, Eisensulfat oder Eisenoxid eingefärbt werden.
+- – Das Produkt darf nicht mehr als 3 keimfähige Samen und austriebsfähige Pflanzenteile je Liter enthalten, sofern diese nicht produktspezifisch sind.
+- – Im Boden nicht- oder nur schwer abbaubare Kunststoffe dürfen, außer in Topf- und Containersubstraten, nicht zugesetzt werden.
+- – Für säureliebende Pflanzen ist beim Pflanzenverträglichkeitstest mit Kresse eine Pflanzenfrischmasse ab ≥ 70% der Kontrolle einzuhalten. Für Sonderkulturen sind die Vorgaben des Pflanzenverträglichkeitstestes nicht anzuwenden.
+- – Bei lediglich haltbietenden Substraten ohne Nährstoffgehalt entfallen Nährstoffgehaltsangaben.
+- – Als Graberde deklarierte Kultursubstrate dürfen auch mit Ruß, Eisensulfat oder Eisenoxid eingefärbt werden.
 **12. Bodenhilfsstoffe**
 **1. Typenbestimmende Bestandteile:**
 Jene Bestandteile oder Wirkstoffe, durch die der Boden biotisch, chemisch oder physikalisch beeinflusst wird, sind anzugeben.
 **2. Ausgangsstoffe:**
-  - - Bodenkrümler: Silikatkolloide;
-  - - Nitrifikationshemmstoff: Dicyandiamid, Dimethylpyrazolphosphat;
-  - - pflanzliche Stoffe, soweit sie wegen ihres Nährstoffgehaltes nicht unter Düngemittel fallen (insbesondere frische Holzfasern, Torf, Rinden und Rindenprodukte);
-  - - Mineralische Stoffe, wie Blähton und -schiefer, Perlite, Bims, Schaumlava, Ton und Tonminerale, Steinmehl.
+- – Bodenkrümler: Silikatkolloide;
+- – Nitrifikationshemmstoff: Dicyandiamid, Dimethylpyrazolphosphat;
+- – pflanzliche Stoffe, soweit sie wegen ihres Nährstoffgehaltes nicht unter Düngemittel fallen (insbesondere frische Holzfasern, Torf, Rinden und Rindenprodukte);
+- – Mineralische Stoffe, wie Blähton und -schiefer, Perlite, Bims, Schaumlava, Ton und Tonminerale, Steinmehl.
 **3. Besondere Bestimmungen:**
 Das Produkt darf nicht mehr als drei keimfähige Samen und austriebsfähige Pflanzenteile je Liter enthalten.
 **13. Pflanzenhilfsmittel**
@@ -458,12 +457,12 @@ Jene Bestandteile oder Wirkstoffe, durch die organische Stoffe aufbereitet werde
 Pflanzliche Stoffe, insbesondere Extrakte daraus, mit geringem Nährstoffgehalt sowie sonstige homöopathische Zubereitungen; alle für organisch-mineralische Düngemittel erlaubte Ausgangsstoffe, soweit sie wegen ihres Nährstoffgehaltes nicht unter Düngemittel fallen, Huminstoffe; Rhizobien zur Beimpfung von Fabaceen (Hülsenfrüchtlern).
 Als Pflanzenhilfsmittel gelten auch Produkte, die in der Bundesrepublik Deutschland als Pflanzenstärkungsmittel in Verkehr gebracht werden dürfen.
 **3. Besondere Bestimmungen:**
-  - - Für Rhizobiumpräparate gelten folgende Mindesterfordernisse:
+- – Für Rhizobiumpräparate gelten folgende Mindesterfordernisse:
 mindestens 109 lebensfähige und kulturartspezifische Rhizobien pro Gramm Produkt, maximal 105 kontaminierende Pilze und andere Bakterien pro Gramm Produkt.
-  - - Bei der Verwendung von pflanzlichen Stoffen ist die Art der Pflanze anzugeben.
+- – Bei der Verwendung von pflanzlichen Stoffen ist die Art der Pflanze anzugeben.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40118373","since":"2010-06-10","amended_by":"BGBl. II Nr. 162/2010"} -->
+<!-- {"label":"Anl. 2","id":"NOR40163848","since":"2014-07-18","amended_by":"BGBl. II Nr. 181/2014"} -->
 
 **Anlage 2**
 **Besondere Anforderungen**
@@ -483,61 +482,57 @@ Düngemittel, Bodenhilfsstoffe und Pflanzenhilfsmittel dürfen nur dann in Verke
 | Quecksilber | 10 |
 | Zink * | 3000 |
 * Ausgenommen mineralische Spurennährstoffdünger. Sofern die mit der empfohlenen Aufwandmenge an Düngemitteln, Bodenhilfsstoffen oder Pflanzenhilfsmitteln ausgebrachten Kupfer- und Zinkfrachten ausdrücklich in der Kennzeichnung angegeben sind, dürfen die Werte für diese Elemente maximal das Doppelte der angeführten Werte betragen.
-II. Grenzwerte
+**II. Grenzwerte**
 **1. Schwermetalle**
-| wermetall | Einheit | Grenzwert |
-| Düngemittel*, Bodenhilfsstoffe, Pflanzenhilfsmittel | Mineralische Düngemittel mit mehr als 5% P2O5 | Kultursubstrate |
+| Schwermetall | Einheit | Grenzwert |
+| Düngemittel *, Bodenhilfs-stoffe, Pflanzenhilfsmittel | Mineralische Düngemittel mit mehr als 5% P2O5 | Kultursubstrate |
 | Blei | mg/kg TM | 100 | 100 | 50 |
 | Cadmium | mg/kg TM | 3 | 75 mg/kg P2O5 | 1 |
-| Chrom | mg/kg TM | 100 | 2500 | 70 |
+| Chrom VI | mg/kg TM | 2 | 2 | 2 |
 | Nickel | mg/kg TM | 100 | 100 | 70 |
 | Quecksilber | mg/kg TM | 1 | 1 | 0,5 |
-| Vanadium | mg/kg TM | - | 4000 | - |
-* ausgenommen mineralische Düngemittel mit mehr als 5% P2 O5
-**2. Organische Schadstoffe und Radioaktivität**
+| Vanadium | mg/kg TM | - | 1500 | - |
+| Arsen | mg/kg TM | 40 | 40 | 40 |
+* ausgenommen mineralische Düngemittel mit mehr als 5 % P2O5
+**2. Organische Schadstoffe, Radioaktivität und Rückstände**
 | Parameter | Einheit | Grenzwert |
 | Polycyklische aromatische Kohlenwasserstoffe: Summe von Benzo(a)pyren Benzo(b)fluoranthen, Benzo(k)fluoranthen, Benzo(g,h,i)perylen, Fluoranthen, Indeno-(1,2,3-c,d)pyren | mg/kg TM | 6 |
-| Organochlorpestizide: Summe von Aldrin, Dieldrin, Endrin, Heptachlor, Produkt Heptachlorepoxid, Summe Hexachlorhexan (alpha-, beta-, gamma-, delta-HCH), DDT, DDE, Chlordan und Hexachlorbenzol | mg/kg | 0,5 |
-| Polychlorierte Biphenyle Summe der Kongenere 28, 52, 101, 138, 153 und 180 | mg/kg TM | 0,2 |
-| Polychlorierte Dibenzodioxine/Dibenzofurane Toxizitätsäquivalent des 2-,3-,7-,8-TCDD | ng TE/kg | 20 |
+| Organochlorpestizide: Summe von Aldrin, Dieldrin, Endrin, Heptachlor, Heptachlorepoxid, Summe Hexachlorhexan (alpha-, beta-, gamma-, delta-HCH), DDT, DDE, Chlordan und Hexachlorbenzol | mg/kg Produkt | 0,5 |
+| Polychlorierte Biphenyle: Summe der Kongenere 28, 52, 101, 138, 153 und 180 | mg/kg TM | 0,2 |
+| Polychlorierte Dibenzodioxine/Dibenzofurane Toxizitätsäquivalent des 2-,3-, 7-,8-TCDD | ng TE/kg TM | 20 |
 | Aktivität der Summe von Cäsium-134 und Cäsium-137 | Bq/g Produkt | 0,5 |
 | AOX Adsorbierbare organisch gebundene Halogene | mg/kg TM | 500 |
-3. Rückstände von Desinfektionsmitteln
-| Parameter | Einheit | Grenzwert |
 | Perfluorierte Tenside (PFT) als Summe aus Perfluoroctansäure (PFOA) und Perfluoroctansulfonat (PFOS) | mg/kg TM | 0,1 |
-4. Hygienische Parameter
+**3. Hygienische Parameter**
 | Escherichia coli O157:H7 (EHEC) | nicht nachweisbar in 50g Probe |
 | Salmonella sp. | nicht nachweisbar in 50g Probe |
 | Campylobacter sp. | nicht nachweisbar in 50g Probe |
-| Yersinien sp. | nicht nachweisbar in 50g Probe |
 | Listeria monocytogenes | nicht nachweisbar in 50g Probe |
-| Clostridium perfringens | nicht nachweisbar in 50g Probe |
 **III. Besondere Kennzeichnungsbestimmungen für Chlorid, Bor und Molybdän**
 | Produkt | Gehalt | Kennzeichnung |
-| Düngemittel, Bodenhilfsstoffe und Pflanzenhilfsmittel | Chlorid zwischen 2% und 10% | “minderchloridhältig” |
-| Chlorid unter 2% | “chloridarm” |
-| Chlorid unter 0,5% | “chloridfrei” |
-| Düngemittel, Bodenhilfsstoffe und Pflanzenhilfsmittel ausgenommen Bordünger und borhältige Spurennährstoff-Dünger | Boreintrag mehr als 50 g/ha bezogen auf die maximale jährliche Aufwandmenge | Angabe des Borgehalts sowie des Hinweises “Borgehalt des Produktes beachten” |
-| Düngemittel, Bodenhilfsstoffe und Pflanzenhilfsmittel ausgenommen Molybdändünger und molybdänhältige Spurennährstoff-Dünger | Molybdäneintrag mehr als 25 g/ha bezogen auf die maximale jährliche Aufwandmenge | Angabe des Molybdängehalts sowie des Hinweises “Molybdängehalt des Produktes beachten” |
-IV. Sicherheitskennzeichnungen
-- - Mit dem Hinweis “Für Kinder und Haustiere unerreichbar aufbewahren” sind zu kennzeichnen:
+| Düngemittel, Bodenhilfsstoffe und Pflanzenhilfsmittel | Chlorid zwischen 2% und 10% | „minderchloridhältig“ |
+| Chlorid unter 2% | „chloridarm“ |
+| Chlorid unter 0,5% | „chloridfrei“ |
+| Düngemittel, Bodenhilfsstoffe und Pflanzenhilfsmittel ausgenommen Bordünger und borhältige Spurennährstoff-Dünger | Boreintrag mehr als 50 g/ha bezogen auf die maximale jährliche Aufwandmenge | Angabe des Borgehalts sowie des Hinweises „Borgehalt des Produktes beachten“ |
+| Düngemittel, Bodenhilfsstoffe und Pflanzenhilfsmittel ausgenommen Molybdändünger und molybdänhältige Spurennährstoff-Dünger | Molybdäneintrag mehr als 25 g/ha bezogen auf die maximale jährliche Aufwandmenge | Angabe des Molybdängehalts sowie des Hinweises „Molybdängehalt des Produktes beachten“ |
+**IV. Sicherheitskennzeichnungen**
+- – Mit dem Hinweis „Für Kinder und Haustiere unerreichbar aufbewahren“ sind zu kennzeichnen:
   - i) flüssige Produkte;
   - ii) Produkte in Form von Tabletten oder Presslingen, insbesondere Stäbchen oder Keile;
   - iii) Produkte, die als gefährlich im Sinne des § 3 Abs. 1 Z 8, 9, 10 und 11 ChemG 1996 und der darauf beruhenden Verordnungen einzustufen sind;
   - iv) Produkte, die aus Magnesiumsulfat bestehen.
-- - Bei Produkten, die zur Aufbringung auf das Blatt bestimmt sind, ausgenommen Düngemittel für Zierpflanzen und Nadelbäume, ist die Wartezeit zwischen der letzten Applikation und der Ernte in Tagen anzugeben.
-- - Produkte, die einen Siebdurchgang von 10 Gewichtsprozent bei 0,063 mm aufweisen, sind mit dem Hinweis “Bei der Anwendung ist filtrierende Halbmaske/Feinstaubfilter erforderlich” zu versehen.
-- - Produkte, die bestimmungsgemäß mittels Spritz- oder Sprühverfahren ausgebracht werden, sind mit dem Hinweis “Spritz-/Sprühnebel nicht einatmen” zu kennzeichnen.
-- - Bei flüssigen Produkten ist ein Hinweis auf die Art der Lagerung und die Lagertemperatur zu geben.
-- - Produkte, die Rizinusschrot enthalten, dürfen nur in Verpackungen in Verkehr gebracht werden, die mit dem Hinweis “Vorsicht beim Ausstreuen, Reizwirkungen bei empfindlichen Personen sind möglich!” gekennzeichnet sind.
+- – Bei Produkten, die zur Aufbringung auf das Blatt bestimmt sind, ausgenommen Düngemittel für Zierpflanzen und Nadelbäume, ist die Wartezeit zwischen der letzten Applikation und der Ernte in Tagen anzugeben.
+- – Produkte, die einen Siebdurchgang von 10 Gewichtsprozent bei 0,063 mm aufweisen, sind mit dem Hinweis „Bei der Anwendung ist filtrierende Halbmaske/Feinstaubfilter erforderlich“ zu versehen.
+- – Produkte, die bestimmungsgemäß mittels Spritz- oder Sprühverfahren ausgebracht werden, sind mit dem Hinweis „Spritz-/Sprühnebel nicht einatmen“ zu kennzeichnen.
+- – Bei flüssigen Produkten ist ein Hinweis auf die Art der Lagerung und die Lagertemperatur zu geben.
+- – Produkte, die Rizinusschrot enthalten, dürfen nur in Verpackungen in Verkehr gebracht werden, die mit dem Hinweis „Vorsicht beim Ausstreuen, Reizwirkungen bei empfindlichen Personen sind möglich!“ gekennzeichnet sind.
 V. Verbote
-- - Nicht zugelassen sind Düngemittel, Bodenhilfsstoffe, Kultursubstrate und Pflanzenhilfsmittel, die als gefährlich im Sinne des § 3 Abs. 1 Z 1 bis 7 und 12 bis 15 des Chemikaliengesetzes 1996, BGBl. I Nr. 53/1997, und der darauf beruhenden Verordnungen einzustufen sind.
-- - Folgende Stoffe dürfen in Produkten nicht enthalten sein:
+- – Nicht zugelassen sind Düngemittel, Bodenhilfsstoffe, Kultursubstrate und Pflanzenhilfsmittel, die als gefährlich im Sinne des § 3 Abs. 1 Z 1 bis 7 und 12 bis 15 des Chemikaliengesetzes 1996, BGBl. I Nr. 53/1997, und der darauf beruhenden Verordnungen einzustufen sind.
+- – Folgende Stoffe dürfen in Produkten nicht enthalten sein:
   - i) Stoffe, die als krebserzeugend, fortpflanzungsgefährdend oder erbgutverändernd im Sinne des § 3 Abs. 1 Z 12 bis 14 des Chemikaliengesetzes 1996, BGBl. I Nr. 53/1997, und der darauf beruhenden Verordnungen einzustufen sind;
-  - ii) Material der Kategorien 1 und 2 gemäß Art. 4 und 5 der Verordnung (EG) 1774/2002 des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte (ABl. Nr. L 273 vom 10.10.2002, S 1), ausgenommen Gülle und Magen- und Darminhalt gemäß Art. 5 Abs. 1 lit. a der Verordnung (EG) 1774/2002;
-  - iii) Stoffe, die in einer Verordnung gemäß § 17 des Pflanzenschutzmittelgesetzes 1997 angeführt sind;
-- - chemisch behandeltes Holz;
-- - Glas, Keramik oder Metall sowie schwer abbaubare Kunststoffe, ausgenommen Topf- und Containersubstrate.
+  - ii) Material der Kategorie 1 gemäß Art. 8 der Verordnung (EG) Nr. 1069/2009 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte, ABl. Nr. L 300 vom 14.11.2009 S. 1;
+- – chemisch behandeltes Holz;
+- – Glas, Keramik oder Metall sowie schwer abbaubare Kunststoffe, ausgenommen Topf- und Containersubstrate.
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40118374","since":"2010-06-10","amended_by":"BGBl. II Nr. 162/2010"} -->
