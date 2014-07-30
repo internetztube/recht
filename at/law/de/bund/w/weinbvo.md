@@ -141,10 +141,15 @@ language_status: "official"
 (4) Die Angabe der Herkunft im Sinn von Artikel 55 der Verordnung (EG) 607/2009 (Österreich) kann mit der Verkehrsbezeichnung verbunden werden. Zulässig sind Angaben wie „österreichischer Wein“, „österreichischer Landwein“, „österreichischer Qualitätswein“, „österreichischer Schaumwein“ oder „österreichischer Sekt“ (auch z. B. „Wein aus Österreich“). Beinhaltet die Verkehrsbezeichnung nicht die Wortbestandteile „Wein“ oder „Sekt“, so ist diese Verbindung nicht zulässig.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40127843","since":"2011-04-02"} -->
+<!-- {"label":"§ 7","id":"NOR40164101","since":"2014-07-30","amended_by":"BGBl. II Nr. 189/2014"} -->
 
 **Restzuckergehalt**
-§ 7. Bei weinhaltigen Getränken, aromatisierten Getränken sowie entalkoholisierten und alkoholarmen Weinen dürfen ausschließlich die Geschmacksangaben gemäß Art. 64 in Zusammenhang mit Anhang XIV Teil B der Verordnung (EG) Nr. 607/2009 verwendet werden.
+§ 7. (1) Bei weinhaltigen Getränken, aromatisierten Getränken sowie entalkoholisierten und alkoholarmen Weinen dürfen ausschließlich die Geschmacksangaben gemäß Art. 64 in Zusammenhang mit Anhang XIV Teil B der Verordnung (EG) Nr. 607/2009 verwendet werden.
+(2) Bei Perlwein sind folgende Geschmacksangaben zulässig:
+- 1. trocken: Restzuckergehalt zwischen 0 und 35 g/l;
+- 2. halbtrocken: Restzuckergehalt zwischen 35 und 50 g/l;
+- 3. mild: Restzuckergehalt mehr als 50 g/l.
+Die Geschmacksangaben bei Perlwein können freiwillig und in den entsprechenden Übersetzungen angegeben werden. Zulässig ist auch die Angabe des Restsüßegehaltes in Gramm pro Liter.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40127844","since":"2011-04-02"} -->
@@ -182,10 +187,10 @@ hoch sein müssen.
 hoch sein müssen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40127847","since":"2011-04-02"} -->
+<!-- {"label":"§ 11","id":"NOR40164102","since":"2014-07-30","amended_by":"BGBl. II Nr. 189/2014"} -->
 
-**Herstellung von Qualitätswein und Landwein sowie Prädikatsweinen**
-§ 11. Prädikatswein, Qualitätswein und Landwein dürfen im Sinn von Artikel 6 Abs. 4 der Verordnung (EG) Nr. 607/2009 in der Weinbauregion des betreffenden Weinbaugebiets und in daran angrenzenden Weinbauregionen hergestellt werden. Der Gehalt an flüchtiger Säure darf im Sinn von Anhang I C Z 3 lit. a zweiter Anstrich der Verordnung (EG) Nr. 606/2009 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 479/2008 hinsichtlich der Weinbauerzeugniskategorien, der önologischen Verfahren und der diesbezüglichen Einschränkungen, ABl. Nr. L 193 vom 24.7.2009 S. 1, bei Beerenauslese und Eiswein 1,8 g/l sowie bei Ausbruch, Trockenbeerenauslese und Strohwein 2,4 g/l nicht überschreiten.
+**Herstellung von Qualitätswein und Landwein sowie Prädikatswein**
+§ 11. Prädikatswein, Qualitätswein und Landwein dürfen im Sinn von Artikel 6 Abs. 4 der Verordnung (EG) Nr. 607/2009 in der Weinbauregion des betreffenden Weinbaugebiets und in daran angrenzenden Weinbauregionen hergestellt werden. Der Gehalt an unvergorenem Zucker darf bei aufgebessertem bzw. gesüßtem Qualitäts- und Landwein den Gehalt von 15 g je Liter nicht überschreiten, wobei eine Abweichung von 3 g je Liter zu tolerieren ist. Der Gehalt an flüchtiger Säure darf im Sinn von Anhang I C Z 3 lit. a zweiter Anstrich der Verordnung (EG) Nr. 606/2009 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 479/2008 hinsichtlich der Weinbauerzeugniskategorien, der önologischen Verfahren und der diesbezüglichen Einschränkungen, ABl. Nr. L 193 vom 24.7.2009 S. 1, bei Beerenauslese 1,8 g/l, sowie bei Eiswein, Ausbruch, Trockenbeerenauslese und Strohwein 2,4 g/l nicht überschreiten.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40127848","since":"2011-04-02"} -->
