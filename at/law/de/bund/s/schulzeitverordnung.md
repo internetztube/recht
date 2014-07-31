@@ -125,11 +125,11 @@ vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
 (3) Eine Unterrichtsstunde hat 45 Minuten zu dauern.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40087001","since":"2007-04-03","amended_by":"BGBl. II Nr. 81/2007"} -->
+<!-- {"label":"§ 12","id":"NOR40164228","since":"2014-07-31","amended_by":"BGBl. II Nr. 190/2014"} -->
 
 **In-Kraft-Treten, Außer-Kraft-Treten**
 § 12. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
-(2) Mit dem Inkrafttreten dieser Verordnung tritt die Schulzeitverordnung, BGBL. Nr. 262/1965, in der Fassung der Verordnungen BGBl. Nr. 155/1970, 57/1975, 566/1975, 638/1976 und 451/1978 außer Kraft.
+(2) Mit dem Inkrafttreten dieser Verordnung tritt die Schulzeitverordnung, BGBl. Nr. 262/1965, in der Fassung der Verordnungen BGBl. Nr. 155/1970, 57/1975, 566/1975, 638/1976 und 451/1978 außer Kraft.
 (3) § 8 Z 1 und 2 sowie § 11 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 347/1994 treten wie folgt in Kraft:
 - 1. § 8 Z 1 und 2 hinsichtlich der 1. Klasse und des I. Jahrganges mit dem Ablauf des Tages der Kundmachung dieser Verordnung im Bundesgesetzblatt, hinsichtlich der 2. Klasse und des II. Jahrganges mit 1. September 1994, hinsichtlich der 3. Klasse und des III. Jahrganges mit 1. September 1995, hinsichtlich des IV. Jahrganges mit 1. September 1996 und hinsichtlich des V. Jahrganges mit 1. September 1997 sowie
 - 2. § 11 samt Überschrift mit Ablauf des Tages der Kundmachung dieser Verordnung im Bundesgesetzblatt.
@@ -141,3 +141,4 @@ vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
 - 4. § 10 Abs. 1 Z 3 tritt mit 1. September 2006 in Kraft und
 - 5. § 10 Abs. 1 Z 4 und 5 treten mit 1. September 2007 in Kraft.
 (6) § 1 Abs. 1 Z 1 und 6, § 1 Abs. 2, § 2 samt Überschrift, § 4 samt Überschrift, die Überschrift des § 7, § 7 Abs. 4, § 9 sowie die Überschrift des § 12 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 81/2007 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. Zugleich treten § 7 Abs. 2 sowie § 11 samt Überschrift in der zum genannten Zeitpunkt geltenden Fassung außer Kraft.
+(7) § 1 Z 7, § 2, die Überschrift des § 8 sowie § 8 Z 1 und 3 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 190/2014 treten mit 1. August 2014 in Kraft.
