@@ -128,7 +128,7 @@ language_status: "official"
 (2) Sofern die Beiträge gemäß § 7a Abs. 1 Z 1 bis 3 auf Grund dieser Verordnung den vorgeschriebenen Beitrag für bereits im Schuljahr 2000/2001 angemeldete Schüler um mehr als 10 vH übersteigen, ist für das Schuljahr 2001/2002 ein gegenüber dem Schuljahr 2000/2001 um 10 vH erhöhter und für das Schuljahr 2002/2003 ein gegenüber dem Schuljahr 2001/2002 um 10 vH erhöhter Beitrag zu entrichten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40090827","since":"2007-08-28","amended_by":"BGBl. II Nr. 218/2007"} -->
+<!-- {"label":"§ 9","id":"NOR40164231","since":"2014-07-31","amended_by":"BGBl. II Nr. 190/2014"} -->
 
 **4. ABSCHNITT**
 **Schlussbestimmungen**
@@ -142,3 +142,4 @@ language_status: "official"
 (4) Die nachstehend genannten Bestimmungen dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 218/2007 treten wie folgt in Kraft:
 - 1. § 1 Abs. 1 Z 2 hinsichtlich der Beiträge an den genannten Einrichtungen mit Ausnahme der in öffentliche Pädagogische Hochschulen eingegliederten Praxisschulen, § 1 Abs. 2, § 5 Abs. 1 Z 1, 2, 3 und 4, § 5 Abs. 2, § 6 Abs. 2 sowie § 7a Abs. 1 Z 1, 2, 3 und 4 treten mit 1. September 2007 in Kraft,
 - 2. § 1 Abs. 1 Z 2 hinsichtlich der Beiträge an den in öffentliche Pädagogische Hochschulen eingegliederten Praxisschulen tritt mit 1. Oktober 2007 in Kraft.
+(5) § 6 Abs. 2 sowie § 7a Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 190/2014 treten mit 1. August 2014 in Kraft.
