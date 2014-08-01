@@ -908,7 +908,7 @@ der Stiftung 45 vH beträgt.
 § 30p. Die Stiftung hat jährlich jeweils zum Stichtag 31. Oktober eine statistische Auswertung ihrer Personalstruktur zu erstellen und der Gleichstellungskommission sowie der Arbeitsgruppe für Gleichstellungsfragen zu übermitteln. Dabei sind insbesondere die Anteile der Geschlechter in Bezug auf Funktionen, Verwendungen, Entlohnung, Teilzeit, Verwendungsdauer und Bewerbungen darzustellen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40134284","since":"2012-01-01","amended_by":"BGBl. I Nr. 126/2011"} -->
+<!-- {"label":"§ 31","id":"NOR40164076","since":"2014-08-01","amended_by":"BGBl. I Nr. 55/2014"} -->
 
 **6. Abschnitt**
 **Programmentgelt**
@@ -927,7 +927,7 @@ der Stiftung 45 vH beträgt.
 - 2. Die Abgeltung gebührt in den Jahren 2011 bis 2013 jedenfalls nur dann, wenn im Vorjahr folgende allgemeine Voraussetzungen erfüllt sind:
   - a. Fortbestand des Film-Fernsehabkommens und Erfüllung der daraus resultierenden Verpflichtungen durch den Österreichischen Rundfunk und
   - b. Fortbestand des Radiosymphonieorchesters und
-  - c. kontinuierlicher Ausbau des Anteils der österreichspezifischen Fernsehfilme, -serien und dokumentationen sowie der Kindersendungen in Form von Eigen-, Ko- und Auftragsproduktionen des Österreichischen Rundfunks am Gesamtprogramm und
+  - c. kontinuierlicher Ausbau des Anteils der österreichspezifischen Fernsehfilme, serien und dokumentationen sowie der Kindersendungen in Form von Eigen-, Ko- und Auftragsproduktionen des Österreichischen Rundfunks am Gesamtprogramm und
   - d. Erhöhung des Anteils barrierefrei zugänglicher Sendungen.
 Als Basis für die Berechnung der Anteile gemäß lit. c und d gilt der jeweils im Durchschnitt des Jahres 2009 errechnete Anteil am Gesamtinhaltsangebot des Österreichischen Rundfunks.
 (12) Zusätzlich zu den allgemeinen Voraussetzungen nach Abs. 11 ist die Abgeltung jeweils von folgenden besonderen Voraussetzungen abhängig:
@@ -944,6 +944,7 @@ Die Strukturmaßnahmen sind vom Generaldirektor so festzulegen, dass mittelfrist
 (15) Die Regulierungsbehörde hat festzustellen, ob die Bedingungen für die Abgeltung nach Abs. 14 im vorangegangenen Jahr erfüllt wurden. Ist dies nicht der Fall, hat die Regulierungsbehörde die im vorangegangenen Jahr nach Abs. 11 Z 1 überwiesene Abgeltung mit Bescheid zurückzufordern und die Mittel an den Bundesminister für Finanzen abzuführen. Eine Aufrechnung mit der für das laufende Jahr zustehenden Abgeltung (Abs. 11 Z 1) ist zulässig.
 (16) Die im Wege derartiger Abgeltungen ausgezahlten Mittel gelten im Sinne dieses Gesetzes als Mittel aus Programmentgelt.
 (17) Das Programmentgelt ist gleichzeitig mit den Rundfunkgebühren und in gleicher Weise wie diese einzuheben; eine andere Art der Zahlung tilgt die Schuld nicht.
+(17a) Für den Fall, dass der Österreichische Rundfunk in einem Kalenderjahr weniger als 8 Mio Euro zur Erreichung des Ziels des zwischen dem Österreichischen Filminstitut und dem Österreichischen Rundfunk abgeschlossenen Film/Fernseh-Abkommens zur Verfügung stellt, hat die GIS Gebühren Info Service GmbH den vom Österreichischen Filminstitut bis jeweils zum 31. Jänner des Folgejahres bekanntgegebenen Differenzbetrag in diesem Folgejahr von den für den Österreichischen Rundfunk als Programmentgelt eingehobenen Beträgen einzubehalten und bis zum 30. April dem Sperrkonto (§ 39c) zuzuführen. Die Verwendung dieser Mittel bestimmt sich nach Abs. 5. Die Prüfungskommission (§ 40) hat die Einhaltung dieser Bestimmung gesondert zu prüfen und der Regulierungsbehörde zu berichten.
 (18) Rückständige Programmentgelte können zu Gunsten des Österreichischen Rundfunks von dem mit der Einbringung der Rundfunkgebühren beauftragten Rechtsträger in gleicher Weise wie rückständige Rundfunkgebühren im Verwaltungsweg hereingebracht werden.
 (19) Tarifwerke zur kommerziellen Kommunikation sind auf der Website des Österreichischen Rundfunks leicht, unmittelbar und ständig zugänglich zu machen. Die Tarifwerke haben Bestimmungen über Preis, Leistung, Form, Skonti und Rabatte für die kommerzielle Kommunikation zu enthalten. Die Vergabe anderer als der im Tarifwerk geregelten kommerziellen Kommunikation ist unzulässig. Entgeltliche oder tauschähnliche Gegengeschäfte sind nur unter genauen Bedingungen zulässig und gesondert auszuweisen. Die Tarifwerke sind der Regulierungsbehörde anzuzeigen. Die Höhe der Programmentgelte ist im „Amtsblatt zur Wiener Zeitung“ sowie auf der Website des Österreichischen Rundfunks bekannt zu machen.
 
@@ -1033,7 +1034,7 @@ Die Strukturmaßnahmen sind vom Generaldirektor so festzulegen, dass mittelfrist
 (3) Regulierungsbehörde im Sinne dieses Bundesgesetzes ist, soweit nicht Abweichendes bestimmt wird, die KommAustria.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40119475","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 36","id":"NOR40164077","since":"2014-08-01","amended_by":"BGBl. I Nr. 55/2014"} -->
 
 **Rechtsaufsicht**
 § 36. (1) Die Regulierungsbehörde entscheidet neben den anderen in diesem Bundesgesetz und im KommAustria-Gesetz genannten Fällen – soweit dafür nicht eine andere Verwaltungsbehörde oder ein Gericht zuständig ist – über die Verletzung von Bestimmungen dieses Bundesgesetzes mit Ausnahme der Bestimmungen des 5a. Abschnittes oder über die Verletzung des Umfangs eines Angebotskonzepts einschließlich allfälliger nach § 6b Abs. 2 erteilten Auflagen
@@ -1051,7 +1052,7 @@ Die Strukturmaßnahmen sind vom Generaldirektor so festzulegen, dass mittelfrist
     - 2. der in der Veröffentlichung angegebene Zweck der Einrichtung die Antragstellung rechtfertigt.
 - 3. von Amts wegen
   - a. soweit der begründete Verdacht besteht, dass gemäß § 3 Abs. 5 Z 2 bereitgestellte Angebote oder gemäß § 3 Abs. 8 veranstaltete Programme nicht dem durch die §§ 4b bis 4f und die Angebotskonzepte (§ 5a), einschließlich allfälliger nach § 6b Abs. 2 erteilter Auflagen, gezogenen Rahmen entsprechen;
-  - b. auf Grundlage von Prüfungsberichten gemäß § 40 Abs. 6, soweit der begründete Verdacht einer Verletzung der Bestimmungen der §§ 8a, 31c und 39 bis 39b besteht.
+  - b. auf Grundlage von Prüfungsberichten gemäß § 40 Abs. 6, soweit der begründete Verdacht einer Verletzung der Bestimmungen der §§ 8a, 31 Abs. 17a, 31c und 39 bis 39b besteht.
 (2) Die Unterstützung einer Beschwerde gemäß Abs. 1 Z 1 lit. b ist durch eine Unterschriftenliste nachzuweisen, aus der die Identität der Personen, die die Beschwerde unterstützen, festgestellt werden kann.
 (3) Beschwerden sind innerhalb von sechs Wochen, Anträge sind innerhalb von sechs Monaten, gerechnet vom Zeitpunkt der behaupteten Verletzung dieses Bundesgesetzes, einzubringen. Offensichtlich unbegründete Beschwerden und Anträge sind ohne weiteres Verfahren zurückzuweisen.
 (4) Der Österreichische Rundfunk hat von allen seinen Sendungen und Online-Angeboten Aufzeichnungen herzustellen und diese mindestens zehn Wochen aufzubewahren. Im Falle einer Aufforderung der Regulierungsbehörde hat er dieser die gewünschten Aufzeichnungen zur Verfügung zu stellen. Überdies hat er jeder Person, die daran ein rechtliches Interesse darzutun vermag, Einsicht in die Aufzeichnungen zu gewähren.
@@ -1156,10 +1157,10 @@ Alle Vorhaben müssen solche sein, die sich deutlich von Vorhaben im Rahmen des 
 (5) Die Maßnahmen zur Eigenkapitalsicherung nach Abs. 4 Z 1 bis 3 sind vom Stiftungsrat zu genehmigen. Weiters ist in den Fällen des Abs. 4 Z 1 die geplante Heranziehung von Mitteln der Widmungsrücklage der Prüfungskommission und der Regulierungsbehörde zur Kenntnis zu bringen, sobald sich eine solche im Vorfeld der Erstellung des Jahresabschlusses abzeichnet. Im Zuge der Jahresprüfung ist die Maßnahme gesondert zu prüfen. In den Fällen des Abs. 4 Z 2 und 3 ist die Durchführung der Maßnahme vorab bei der Regulierungsbehörde zu beantragen. Die Regulierungsbehörde hat auf Grundlage einer Stellungnahme der Prüfungskommission festzustellen, ob und in welchem Ausmaß eine Erhöhung zulässig ist und die Maßnahme bei Vorliegen der gesetzlichen Voraussetzungen zu genehmigen.
 
 ## § 39c
-<!-- {"label":"§ 39c","id":"NOR40119520","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 39c","id":"NOR40164078","since":"2014-08-01","amended_by":"BGBl. I Nr. 55/2014"} -->
 
 **Sperrkonto**
-§ 39c. Der Österreichische Rundfunk hat ein Sperrkonto zur Erfassung der gemäß § 31 Abs. 6, § 38a, § 39 Abs. 2a sowie § 39a Abs. 5 zufließenden Mittel zu führen und diese jeweils gesondert auszuweisen. Die Verwendung der Mittel des Sperrkontos erfolgt nach Maßgabe der Bestimmungen der § 31 Abs. 5, § 38a Abs. 2 und § 39b Abs. 4.
+§ 39c. Der Österreichische Rundfunk hat ein Sperrkonto zur Erfassung der gemäß § 31 Abs. 6, § 31 Abs. 17a, § 38a, § 39 Abs. 2a sowie § 39a Abs. 5 zufließenden Mittel zu führen und diese jeweils gesondert auszuweisen. Die Verwendung der Mittel des Sperrkontos erfolgt nach Maßgabe der Bestimmungen der § 31 Abs. 5, § 38a Abs. 2 und § 39b Abs. 4.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40119479","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
