@@ -57,14 +57,13 @@ language_status: "official"
 - 2. die Anlage in der Fassung der Z 8 mit Ablauf des 31. Juli 2014.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40158716","since":"2014-01-01","amended_by":"BGBl. II Nr. 403/2013"} -->
+<!-- {"label":"Anl. 1","id":"NOR40158718","since":"2014-08-01","amended_by":"BGBl. II Nr. 403/2013"} -->
 
 **Anlage**
 **Tarif**
 | Behörde | Pauschalbetrag für jede angefangene halbe Stunde und für jedes teilnehmende Amtsorgan in Euro |
 | Bundesministerium | 13,80 |
 | Landesschulrat | 9,40 |
-| Bezirksschulrat | 5,40 |
 | Militärkommando | 9,40 |
 | Postbüro | 9,40 |
 | Fernmeldebüro | 9,40 |
