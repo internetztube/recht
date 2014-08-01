@@ -26,11 +26,10 @@ language_status: "official"
 (2) Die Bestimmungen des § 3 Abs. 2 letzter Satz des Finanz-Verfassungsgesetzes 1948, BGBl. Nr. 45, stehen der Umlegung des Bedarfes der im Abs. 1 angeführten Gemeindeverbände nicht entgegen. Die Zuständigkeit zur Regelung der Umlegung des Bedarfes solcher Gemeindeverbände richtet sich je nach dem Zweck des Gemeindeverbandes nach Artikel 14 Abs. 3 lit. b oder c oder nach Artikel 14 Abs. 4 lit. b des Bundes-Verfassungsgesetzes in der Fassung von 1929 und in der Fassung dieses Bundesverfassungsgesetzes.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR40154586","since":"2013-08-03","amended_by":"BGBl. I Nr. 164/2013"} -->
+<!-- {"label":"Art. 3","id":"NOR40154589","since":"2014-08-01","amended_by":"BGBl. I Nr. 164/2013"} -->
 
 **Artikel III.**
-(1) Abweichend von den Bestimmungen des Artikels 14 Abs. 2 bis 4 des Bundes-Verfassungsgesetzes in der Fassung von 1929 und in der Fassung dieses Bundesverfassungsgesetzes ist Bundessache die Gesetzgebung und die Vollziehung in den Angelegenheiten des Bundes-Blindenerziehungsinstitutes in Wien, des Bundesinstitutes für Gehörlosenbildung in Wien und der Bundes-Berufsschule für Uhrmacher in Karlstein in Niederösterreich.
-(2) Abweichend von den Bestimmungen des Artikels 81a Abs. 2 des Bundes-Verfassungsgesetzes in der Fassung von 1929 und in der Fassung des Artikels I des vorliegenden Bundesverfassungsgesetzes kann durch Bundesgesetz bestimmt werden, daß im politischen Bezirk Liezen, Bundesland Steiermark, für den örtlichen Bereich eines Teiles dieses politischen Bezirkes ein weiterer Bezirksschulrat eingerichtet wird.
+Abweichend von den Bestimmungen des Artikels 14 Abs. 2 bis 4 des Bundes-Verfassungsgesetzes in der Fassung von 1929 und in der Fassung dieses Bundesverfassungsgesetzes ist Bundessache die Gesetzgebung und die Vollziehung in den Angelegenheiten des Bundes-Blindenerziehungsinstitutes in Wien, des Bundesinstitutes für Gehörlosenbildung in Wien und der Bundes-Berufsschule für Uhrmacher in Karlstein in Niederösterreich.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR40154587","since":"2013-08-03","amended_by":"BGBl. I Nr. 164/2013"} -->
