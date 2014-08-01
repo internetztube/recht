@@ -218,7 +218,7 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 (3) (Grundsatzbestimmung) Öffentliche allgemein bildende Pflichtschulen, die keine Praxisschulen gemäß § 33a Abs. 1 sind, können als ganztägige Schulformen (Schulen mit Tagesbetreuung) geführt werden. Die Festlegung der Standorte solcher ganztägiger Schulformen hat auf Grund der Vorschriften über die Schulerhaltung zu erfolgen, wobei auf die Zahl der Anmeldungen von Schülern zur Tagesbetreuung abzustellen ist, die Schulerhalter zu befassen sind und – unbeschadet des § 8a Abs. 3 sowie unter Bedachtnahme auf die räumlichen Voraussetzungen und auf andere regionale Betreuungsangebote – eine klassen-, schulstufen-, schul- oder schulartenübergreifende Tagesbetreuung jedenfalls ab 15, bei sonstigem Nichtzustandekommen einer schulischen Tagesbetreuung auch bei schulartenübergreifender Führung jedenfalls ab 12 angemeldeten Schülern zu führen ist.
 
 ## § 8e
-<!-- {"label":"§ 8e","id":"NOR40163230","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 8e","id":"NOR40163231","since":"2014-08-01","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **Sprachförderkurse**
 § 8e. (1) In den Schuljahren 2012/13 und 2013/14 können Sprachförderkurse eingerichtet werden, die die Aufgabe haben, Schülern von Volksschulen, Hauptschulen, Neuen Mittelschulen, Polytechnischen Schulen sowie der Unterstufe der allgemein bildenden höheren Schulen, die gemäß § 4 Abs. 2 lit. a des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, wegen mangelnder Kenntnis der Unterrichtssprache als außerordentliche Schüler aufgenommen wurden, jene Sprachkenntnisse zu vermitteln, die sie befähigen, dem Unterricht der betreffenden Schulstufe zu folgen. Sie dauern ein oder höchstens zwei Unterrichtsjahre und können nach Erreichen der erforderlichen Sprachkompetenz durch einzelne Schüler auch nach kürzerer Dauer beendet werden.
@@ -517,13 +517,13 @@ Die Vorschriften der §§ 13 und 20 finden unter Bedachtnahme auf die Organisati
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 323/1993)
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR12126500","since":"1997-09-01","amended_by":"BGBl. Nr. 766/1996"} -->
+<!-- {"label":"§ 27a","id":"NOR40163189","since":"2014-08-01"} -->
 
 **c) Verfassungsbestimmungen**
-**Sonderpädagogische Zentren**
-§ 27a. (1) Sonderpädagogische Zentren sind Sonderschulen, die die Aufgabe haben, durch Bereitstellung und Koordination sonderpädagogischer Maßnahmen in anderen Schularten dazu beizutragen, daß Kinder mit sonderpädagogischem Förderbedarf in bestmöglicher Weise auch in allgemeinen Schulen unterrichtet werden können.
-(2) Der Landesschulrat (Kollegium) hat auf Antrag des Bezirksschulrates bestimmte Sonderschulen als Sonderpädagogische Zentren festzulegen. Vor der Festlegung ist das Einvernehmen mit dem Schulerhalter herzustellen. Sollte in einem Schulbezirk keine geeignete Sonderschule bestehen, so sind die Aufgaben des Sonderpädagogischen Zentrums vom Bezirksschulrat wahrzunehmen.
-(3) Landeslehrer, die an allgemeinbildenden Schulen für Kinder mit sonderpädagogischem Förderbedarf zusätzlich eingesetzt werden, sind durch Sonderpädagogische Zentren zu betreuen.
+**Zentren für Inklusiv- und Sonderpädagogik**
+§ 27a. (1) Zentren für Inklusiv- und Sonderpädagogik sind Sonderschulen, die die Aufgabe haben, durch Bereitstellung und Koordination sonderpädagogischer Maßnahmen in anderen Schularten dazu beizutragen, dass Kinder mit sonderpädagogischem Förderbedarf in bestmöglicher Weise auch in allgemeinen Schulen unterrichtet werden können.
+(2) Der Landesschulrat (Kollegium) hat bestimmte Sonderschulen als Zentren für Inklusiv- und Sonderpädagogik festzulegen oder, wenn geeignete Sonderschulen nicht in ausreichender Zahl und an geeigneten Orten bestehen, die Aufgaben des Zentrums für Inklusiv- und Sonderpädagogik Pädagogik selbst wahrzunehmen. Vor der Festlegung einer Sonderschule als Zentrum für Inklusiv- und Sonderpädagogik ist das Einvernehmen mit dem Schulerhalter herzustellen.
+(3) Landeslehrer, die an allgemein bildenden Schulen für Kinder mit sonderpädagogischem Förderbedarf zusätzlich eingesetzt werden, sind durch Zentren für Inklusiv- und Sonderpädagogik zu betreuen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40136104","since":"2012-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
