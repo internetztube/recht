@@ -1,0 +1,129 @@
+---
+title: "Bundesgesetz zur Schaffung einer Abbaueinheit"
+short: "GSA"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 51/2014"
+source_id: "20008905"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Bundesgesetz zur Schaffung einer Abbaueinheit
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40164111","since":"2014-08-01"} -->
+
+**Allgemeine Bestimmungen**
+**Übertragungsanordnung**
+§ 1. (1) Der Bundesminister für Finanzen kann durch Verordnung zum Zweck der Schaffung einer Abbaueinheit gemäß § 2 durch eine Übertragungsanordnung Teile der Hypo Alpe-Adria-Bank International AG („HBInt“) auf den Bund oder einen anderen, aufnehmenden Rechtsträger gegen angemessenes Entgelt ausgliedern.
+(2) Eine Übertragungsanordnung kann erfolgen in Bezug auf:
+- 1. Vermögenswerte, Rechte oder Verbindlichkeiten, der HBInt oder
+- 2. Anteile oder andere Eigentumstitel, die von der HBInt an anderen Rechtsträgern gehalten werden.
+(3) Die Übertragungsanordnung hat den aufnehmenden Rechtsträger zu bestimmen. Dieser hat folgende Voraussetzungen zu erfüllen:
+- 1. Der Rechtsträger ist im Besitz aller nötigen Berechtigungen und
+- 2. ist im Stande, die Verwaltung der ihm übertragenen Vermögenswerte zu bewerkstelligen,
+(4) Soweit Gläubigern der HBInt aufgrund gesetzlicher oder vertraglicher Bestimmungen Kündigungs-, Zustimmungs- oder andere Gestaltungsrechte oder Rechte auf Sicherstellung ihrer Forderungen zukommen, sind diese im Falle einer Übertragungsanordnung gemäß Abs. 1 oder einer Übertragung gemäß Abs. 5 oder gemäß § 2 Abs. 5 nicht anzuwenden und nicht ausübbar.
+(5) Unbeschadet Abs. 1 ist der Bundesminister für Finanzen ermächtigt, die in Abs. 2 genannten Vermögenswerte auch rechtsgeschäftlich zu erwerben.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40164112","since":"2014-08-01"} -->
+
+**Abbaueinheit**
+**Schaffung einer Abbaueinheit**
+§ 2. (1) Die FMA hat unverzüglich jenen Zeitpunkt durch Bescheid festzustellen, ab dem die HBInt kein Einlagengeschäft gemäß § 1 Abs. 1 Z 1 BWG mehr betreibt und keine qualifizierte Beteiligung an einem Kreditinstitut oder an einer Wertpapierfirma hält. Der Bescheid ist jedoch längstens binnen zwei Wochen ab Einlagen der Anzeigen gemäß Abs. 2 und § 20 BWG zu erlassen.
+(2) Die Geschäftsleiter der HBInt haben der FMA unverzüglich anzuzeigen und zu bescheinigen, wenn kein Einlagengeschäft gemäß § 1 Abs. 1 Z 1 BWG mehr betrieben wird. Der Bankprüfer hat dies zu bestätigen.
+(3) Mit Eintritt der Rechtskraft eines gemäß Abs. 1 erlassenen Bescheides endet eine gemäß BWG erteilte Konzession zum Betrieb von Bankgeschäften und die HBInt wird als Abbaueinheit gemäß § 3 fortgeführt.
+(4) Die Berechtigung, Tätigkeiten gemäß § 1 Abs. 2 Z 1 BWG zu erbringen, bleibt von Abs. 3 unberührt. Ebenso ist Abs. 3 in seiner Auswirkung auf gesetzliche oder vertragliche Bestimmungen über Kündigungs-, Zustimmungs- oder andere Gestaltungsrechte oder Rechte auf Sicherstellung von Forderungen nicht dem Erlöschen der Konzession gemäß § 7 BWG gleichzuhalten und begründet für sich allein keine der genannten Rechte.
+(5) Der Bundesminister für Finanzen ist ermächtigt, die Anteile an der Abbaueinheit auf die gemäß dem Bundesgesetz über die Einrichtung einer Abbaubeteiligungsaktiengesellschaft des Bundes, BGBl. I Nr. 51/2014, errichtete ABBAG – Abbaubeteiligungsaktiengesellschaft des Bundes zu übertragen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40164113","since":"2014-08-01"} -->
+
+**Aufgabe und zulässige Tätigkeiten der Abbaueinheit**
+§ 3. (1) Der Abbaueinheit obliegt die Aufgabe, ihre Vermögenswerte mit dem Ziel zu verwalten, eine geordnete, aktive und bestmögliche Verwertung sicherzustellen (Portfolioabbau). Der Portfolioabbau hat nach dem Abbauplan gemäß § 5 zu erfolgen und ist im Rahmen der Abbauziele so rasch wie möglich zu bewerkstelligen. Die Abbaueinheit hat auf die Einhaltung der Abs. 1 bis 5 durch die Rechtsträger, an denen sie direkt oder indirekt mit der Mehrheit der Stimmrechte beteiligt ist, hinzuwirken.
+(2) Zur Aufgabe der Abbaueinheit zählt es auch, Übergangsdienstleistungen an solche Dritte zu erbringen, die am 31. Dezember 2013 in den Konzernabschluss der HBInt einbezogen waren oder nach diesem Zeitpunkt bis zur Rechtskraft des Bescheids gemäß § 2 Abs. 1 als Konzerngesellschaften der HBInt gegründet wurden. Übergangsdienstleistungen sind solche Dienstleistungen, die zum Zeitpunkt der Rechtskraft des Bescheids gemäß § 2 Abs 1 auf vertraglicher Grundlage erbracht wurden und zu deren Fortführung eine Rechtspflicht besteht. Übergangsdienstleistungen dürfen bis längestens zwei Jahre nach dem Zeitpunkt erbracht werden, ab dem der Bund weder direkt noch indirekt am Dienstleistungsempfänger beteiligt ist.
+(3) Die Abbaueinheit darf ausschließlich solche Geschäfte betreiben, die der Erfüllung ihrer Aufgabe dienen. Die Abbaueinheit darf weiters Vermögenswerte von in Abs. 2 genannten Rechtsträgern erwerben und diese dem Portfolioabbau zuführen; von sonstigen Dritten darf die Abbaueinheit Vermögenswerte nur im Rahmen von Restrukturierungen ihrer Vermögenswerte erwerben. Ist der Bund weder direkt noch indirekt an einem in Abs. 2 genannten Rechtsträger beteiligt, darf ein solcher Erwerb nur bis 31. März 2016 erfolgen.
+(4) Zur Erfüllung ihrer Aufgabe kann die Abbaueinheit Bank- und Leasinggeschäfte betreiben, Beteiligungsankäufe- und -verkäufe vornehmen sowie Hilfsgeschäfte erbringen, sofern die Erbringung dieser Geschäfte der Aufgabenerfüllung unmittelbar oder mittelbar dient. Die Bestimmungen des BWG, mit Ausnahme von § 3 Abs. 9, § 5 Abs. 1 Z 6-13, § 28a, § 38, §§ 40 bis 41, § 42 Abs. 1 bis 5, §§ 43 bis 59a, § 65, §§ 66 und 67, 70 Abs. 1, Abs. 4 Z 1 und 2 und Abs. 7 bis 9, § 73 Abs. 1 Z 2, 3, 6 hinsichtlich des Eintritts der Zahlungsunfähigkeit und 8, § 73a, § 75, § 76, §§ 77 und 77a, § 79, §§ 98 bis 99e, § 99g und §§ 101 und 101a BWG, sind auf die Abbaueinheit nicht anzuwenden. Die Bestimmungen des Pfandbriefgesetzes – PfandbriefG, dRGBl. I 492/1927, sind anzuwenden.
+(5) Soweit Wertpapierdienstleistungen gemäß § 3 Abs. 2 Z 1 bis 3 Wertpapieraufsichtsgesetz 2007 – WAG 2007, BGBl. I Nr. 60/2007, erbracht werden, sind diese unverzüglich auf Abbau zu stellen. Bestehende Kundenkonten sind innerhalb einer angemessenen Frist auf ein anderes Kreditinstitut zu übertragen, das zum Betrieb des Einlagengeschäftes gemäß § 1 Abs. 1 Z 1 und des Depotgeschäfts gemäß § 1 Abs. 1 Z 5 BWG berechtigt ist, sofern nicht der Kunde die Übertragung auf ein anderes Kreditinstitut vornimmt. Die Bestimmungen des WAG 2007, mit Ausnahme des zweiten Hauptstücks, der §§ 64 bis 66 und der §§ 94 bis 96, sind auf die Abbaueinheit nicht anzuwenden.
+(6) Die Aufnahme von Geldern vom Publikum durch die Abbaueinheit sowie die Erbringung von Wertpapierdienstleistungen und von Anlagetätigkeiten gemäß § 1 Z 2 WAG 2007 sind unzulässig. Geschäfte in Finanzinstrumenten für eigene Rechnung der Abbaueinheit zwecks Steuerung von Zins-, Währungs-, Kredit- und Liquiditätsrisiken im Rahmen der Abbautätigkeit sind zulässig, sofern damit keine Marketmaking-Tätigkeiten und keine Einräumung von Zugängen zu Handelssystemen für Dritte verbunden sind.
+(7) Sobald die Abbaueinheit den Portfolioabbau bewerkstelligt hat, ist ein Auflösungsbeschluss zu fassen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40164114","since":"2014-08-01"} -->
+
+**Anforderungen an die Geschäftsleiter**
+§ 4. (1) Die Geschäftsleiter der Abbaueinheit müssen zuverlässig und fachlich geeignet sein. Es darf kein Umstand vorliegen, der geeignet scheint, ihre volle Unbefangenheit in Zweifel zu ziehen oder der das Entstehen von Interessenkonflikten befürchten lässt.
+(2) Die Geschäftsleiter haben beim Portfolioabbau ehrlich, redlich und professionell im Interesse einer bestmöglichen Vermögensverwertung vorzugehen. Interessenkonflikte im Rahmen der Maßnahmen der Geschäftsführung sind zu vermeiden. Ist ein Interessenkonflikt unvermeidbar, ist dies unverzüglich an den Aufsichtsrat zu berichten. Eine Maßnahme der Geschäftsführung, die mit einem Interessenkonflikt behaftet ist, darf nur mit Zustimmung des Aufsichtsrats erfolgen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40164115","since":"2014-08-01"} -->
+
+**Abbauplan**
+§ 5. (1) Der Portfolioabbau gemäß § 3 Abs. 1 hat nach Maßgabe eines Abbauplans zu erfolgen, der von den Geschäftsleitern der Abbaueinheit zu erstellen und vom Aufsichtsrat zu genehmigen ist. Ein genehmigter Abbauplan ist dem Bundesminister für Finanzen und dem Bundeskanzler unverzüglich zu übermitteln.
+(2) Der Abbauplan hat folgendes in umfassender Weise zu enthalten:
+- 1. Eine Darstellung der Geschäfte und Verwertungsmaßnahmen die zum Portfolioabbau geplant sind,
+- 2. einen Zeitplan für die vollständige Verwertung der Vermögenswerte,
+- 3. periodische Aufstellungen zur Vermögens- Finanz- und Ertragslage; einschließlich Kapitalflussrechnungen, Planbilanzen, Planerfolgsrechnungen und Liquiditätspläne und
+- 4. Angaben hinsichtlich des Risikomanagements, das den Abbauzielen Rechnung trägt.
+(3) Die Abbaueinheit und ihre Organe sind an den Abbauplan in seiner jeweils gültigen Fassung gebunden. Soweit die im Rahmen des Abbauplans erstellten Liquiditätspläne Maßnahmen gemäß § 1 Abs. 2 Finanzmarktstabilitätsgesetz –FinStaG, BGBl. I Nr. 136/2008, beinhalten, besteht eine Bindung nur nach Maßgabe von § 1 Abs. 3 FinStaG. Rechtsgeschäfte und Maßnahmen, die dem Abbauplan entgegenstehen, wesentlich von der Planung abweichen oder in dieser nicht vorgesehen sind, dürfen nur aus wichtigem Grund und mit Zustimmung des Aufsichtsrates vorgenommen werden.
+(4) Ändern sich Umstände, die für den Abbauplan erheblich sind, ist der Abbauplan von den Geschäftsleitern an die veränderten Umstände anzupassen und dem Aufsichtsrat zur neuerlichen Genehmigung vorzulegen. Der Aufsichtsrat kann von sich aus Änderungen im Abbauplan verlangen, wenn er dies für erforderlich hält.
+(5) Der Abbauplan ist von den Geschäftsleitern jedenfalls zum Ende jedes Kalendervierteljahres zu prüfen und auf Änderungsbedarf zu untersuchen. Gegebenenfalls ist gemäß Abs. 4 vorzugehen. Der Aufsichtsrat ist über das Ergebnis der Prüfung zu unterrichten.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40164116","since":"2014-08-01"} -->
+
+**Berichte und Rechenschaftspflichten**
+§ 6. (1) Die Geschäftsleiter der Abbaueinheit haben dem Aufsichtsrat regelmäßig, mindestens jedoch vierteljährlich, über den Gang der Verwertung und die Lage im Vergleich zum Abbauplan unter Berücksichtigung der künftigen Entwicklung zu berichten (Quartalsbericht).
+(2) Die Geschäftsleiter der Abbaueinheit sind verpflichtet, dem Aufsichtsrat mindestens einmal jährlich in umfassender Weise über grundsätzliche Fragen des Portfolioabbaus zu berichten, indem die tatsächlichen Verwertungserlöse dem Abbauplan gegenüber gestellt werden; weiters ist die künftige Wertentwicklung anhand einer Vorschaurechnung darzustellen (Verwertungsbericht).
+(3) Bei wichtigem Anlass sowie auf Verlangen ist dem Aufsichtsrat unverzüglich zu berichten; ferner ist über Umstände, die für die finanzielle Lage oder Liquidität der Abbaueinheit von erheblicher Bedeutung ist, unverzüglich zu berichten (Sonderbericht).
+(4) Der Verwertungsbericht und die Quartalsberichte sind schriftlich zu erstatten und auf Verlangen des Aufsichtsrats mündlich zu erläutern. Die Sonderberichte sind schriftlich zu erstatten. In dringenden Fällen kann der Sonderberichtspflicht mündlich entsprochen werden. Eine schriftliche Ausfertigung ist unverzüglich nachzureichen
+(5) Für bestehende Maßnahmen gemäß dem FinStaG haben die Geschäftsleiter der Abbaueinheit dem Bundesminister für Finanzen und dem Bundeskanzler jene Informationen zu übermitteln, die der Berichtspflicht gemäß § 6 FinStaG unterliegen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40164117","since":"2014-08-01"} -->
+
+**Insolvenz- und gesellschaftsrechtliche Bestimmungen**
+§ 7. (1) Ein Antrag auf Eröffnung eines Insolvenzverfahrens kann nur von der FMA gestellt werden. Ihr steht im Sanierungs- oder Konkursverfahren Parteistellung zu. Die Geschäftsleiter der Abbaueinheit sind gegenüber der FMA zur Vorbereitung und Mitwirkung bei der Stellung des Insolvenzantrags verpflichtet. § 67 Insolvenzordnung – IO, RGBl. Nr. 337/1914, ist nicht anzuwenden.
+(2) Ab Schaffung der Abbaueinheit neu gewährte Kredite sind nicht Eigenkapital ersetzend im Sinn des Eigenkapitalgesetzes (EKEG), BGBl. I Nr. 92/2003.
+(3) Eine Sanierung der Abbaueinheit im Sinne des § 14 EKEG kann nicht eintreten, solange die Verbindlichkeiten die im Jahresabschluss unter Z 1 bis 3, 5, 6 und 13 der Anlage 2 zu § 43 BWG auszuweisenden Aktiva übersteigen, wobei zu Z 3 lit b der Anlage 2 zu § 43 BWG nur solche sonstigen Forderungen an Kreditinstitute, deren Restlaufzeit ein Jahr nicht übersteigt und zu Z 6 der Anlage 2 zu § 43 BWG nur solche Aktien und andere nicht festverzinsliche Wertpapiere, die an einem geregelten Markt gehandelt werden, zu berücksichtigen sind.
+(4) Die Bestimmungen des Unternehmensreorganisationsgesetzes – URG, BGBl. I Nr. 114/1997 sind auf die Abbaueinheit nicht anzuwenden.
+(5) Eine Haftung der Gesellschafter der Abbaueinheit oder ihrer Beteiligungsgesellschaften für Verbindlichkeiten der Abbaueinheit ist ausgeschlossen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40164118","since":"2014-08-01"} -->
+
+**Beaufsichtigung der Abbaueinheit**
+§ 8. Die FMA hat die Einhaltung der §§ 5 Abs. 1 Z 6 bis 13, 28a, 38, 40 bis 41 und 73 Abs. 1 Z 2, Z 3, Z 6 hinsichtlich des Eintritts der Zahlungsunfähigkeit und Z 8 BWG zu überwachen; zu diesem Zweck sind die §§ 3 Abs. 9 und 70 Abs. 1, Abs. 4 Z 1 und 2 und Abs. 7 bis 9 sowie die §§ 79, 98 bis 99e, 99g und § 101a BWG sinngemäß anzuwenden.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40164119","since":"2014-08-01"} -->
+
+**Schlussbestimmungen**
+**Sprachliche Gleichbehandlung**
+§ 9. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40164120","since":"2014-08-01"} -->
+
+**Verweise**
+§ 10. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40164121","since":"2014-08-01"} -->
+
+**Gebühren und Abgaben**
+§ 11. Die zur Durchführung dieses Bundesgesetzes erforderlichen Rechtsgeschäfte, Schriften und Amtshandlungen sind von den bundesgesetzlich geregelten Abgaben, den Bundesverwaltungsabgaben sowie den im Gerichts- und Justizverwaltungsgebührengesetz – GGG 1984, BGBl. Nr. 501/1984, geregelten Gebühren befreit.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40164122","since":"2014-08-01"} -->
+
+**Vollziehung**
+§ 12. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 11 bezüglich der Befreiung von Gebühren nach dem GGG 1984 der Bundesminister für Justiz und hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40164123","since":"2014-08-01"} -->
+
+**Inkrafttreten**
+§ 13. Dieses Bundesgesetz tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
