@@ -13,17 +13,17 @@ language_status: "official"
 # Finanzmarktstabilitätsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40102174","since":"2008-10-27"} -->
+<!-- {"label":"§ 1","id":"NOR40163506","since":"2014-08-01","amended_by":"BGBl. I Nr. 51/2014"} -->
 
 **Grundlagen für Stabilisierungsmaßnahmen**
-§ 1. Der Bundesminister für Finanzen ist ermächtigt, zur Behebung einer beträchtlichen Störung im Wirtschaftsleben Österreichs, zur Sicherstellung des gesamtwirtschaftlichen Gleichgewichts sowie zum Zweck des Schutzes der österreichischen Volkswirtschaft Maßnahmen zur Rekapitalisierung von betroffenen Rechtsträgern zu ergreifen.
-Betroffene Rechtsträger im Sinne dieses Gesetzes sind:
+§ 1. (1) Der Bundesminister für Finanzen ist ermächtigt, zur Behebung einer beträchtlichen Störung im Wirtschaftsleben Österreichs, zur Sicherstellung des gesamtwirtschaftlichen Gleichgewichts sowie zum Zweck des Schutzes der österreichischen Volkswirtschaft Maßnahmen zur Rekapitalisierung von betroffenen Rechtsträgern zu ergreifen. Betroffene Rechtsträger im Sinne dieses Gesetzes sind:
 - 1. Kreditinstitute gemäß § 1 Abs. 1 Bankwesengesetz (BWG), BGBl. Nr. 532/1993, und
 - 2. inländische Versicherungsunternehmen im Sinne des Versicherungsaufsichtsgesetzes (VAG), BGBl. Nr. 569/1978.
-Auf Maßnahmen nach diesem Bundesgesetz besteht kein Rechtsanspruch.
+(2) Der Bundesminister für Finanzen ist ermächtigt, Maßnahmen gemäß § 2 Abs. 1 Z 1 bis 6 für eine Abbaueinheit gemäß § 3 des Bundesgesetzes zur Schaffung einer Abbaueinheit (GSA), BGBl. I Nr. 51/2014, zu ergreifen, wenn dies zur Erreichung der Abbauziele erforderlich ist. Er ist unter dieser Voraussetzung weiters zur Übernahme von Haftungen für vertragliche Zusagen der Hypo Alpe-Adria-Bank International AG ermächtigt.
+(3) Auf Maßnahmen nach diesem Bundesgesetz besteht kein Rechtsanspruch.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40155657","since":"2013-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40163507","since":"2014-08-01","amended_by":"BGBl. I Nr. 51/2014"} -->
 
 **Instrumente**
 § 2. (1) Dem Bundesminister für Finanzen stehen nachstehende Instrumente zum Zwecke der Rekapitalisierung zur Verfügung:
@@ -36,7 +36,7 @@ Auf Maßnahmen nach diesem Bundesgesetz besteht kein Rechtsanspruch.
 Für Maßnahmen gemäß Z 1 bis 6 sind ein marktkonformes Entgelt und Zinsen vorzusehen. Bei der Ausübung der Instrumente gemäß Z 1 bis 6 ist mit dem Bundeskanzler das Einvernehmen herzustellen.
 (2) Bei Gefahr für die Erfüllung der Verpflichtungen eines Kreditinstitutes oder eines Versicherungsunternehmens gegenüber ihren Gläubigern steht dem Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler, sofern mit den Instrumenten des Abs. 1 nicht das Auslangen gefunden werden kann oder diese nicht oder nicht rechtzeitig eingesetzt werden können, zur Abwendung eines schweren volkswirtschaftlichen Schadens weiters das Instrument der Übernahme von Eigentumsrechten des betroffenen Rechtsträgers zur Verfügung. Die Übernahme von Eigentumsrechten erfolgt durch Verordnung des Bundesministers für Finanzen. Mit Inkrafttreten dieser Verordnung werden die Eigentümerrechte verbriefende Wertpapiere gegenstandslos. Die Verordnung hat die näheren Einzelheiten für die Geltendmachung von Entschädigungsansprüchen zu bestimmen. Für die Anteilseigner ist über Antrag durch Bescheid des Bundesministers für Finanzen eine angemessene Entschädigung festzusetzen. Gegen diesen Bescheid ist kein Rechtsmittel zulässig. Er tritt jedoch außer Kraft, wenn binnen vier Wochen ab Zustellung beim zuständigen Gericht ein Antrag auf Neufestsetzung der Entschädigung gestellt wird. Auf das Neufestsetzungsverfahren sind die diesbezüglichen verfahrensrechtlichen Bestimmungen des Eisenbahn-Enteignungsentschädigungsgesetzes (EisbEG), BGBl. Nr. 71/1954, sinngemäß anzuwenden.
 (3) Die nach den Bestimmungen dieses Bundesgesetzes erworbenen Gesellschaftsanteile sind nach Erreichen des Zwecks der Maßnahme nach § 1 unter Bedachtnahme auf die Kapitalmarktsituation zu privatisieren. Für Privatisierungen durch die Österreichische Industrieholding Aktiengesellschaft (ÖIAG) oder eine andere Gesellschaft gemäß § 3 Abs. 5 gelten §§ 7 und 8 ÖIAG-Gesetz 2000, BGBl. I Nr. 24/2000; hinsichtlich der Privatisierungserlöse gilt für die ÖIAG § 13 ÖIAG-Gesetz 2000. Für eine andere Gesellschaft gemäß § 3 Abs. 5 sind Regelungen hinsichtlich der Privatisierungserlöse im Privatisierungsauftrag der Bundesregierung vorzusehen.
-(4) Maßnahmen nach diesem Bundesgesetz dürfen den jeweils ausstehenden Gesamtbetrag von 15 Milliarden Euro nicht übersteigen. Zinsen und Kosten sind auf den Höchstbetrag nicht anzurechnen. Der Betrag von 15 Milliarden Euro kann insoweit überschritten werden, als Maßnahmen nach Abs. 1 erforderlich sind und die nach § 3 Interbankmarktstärkungsgesetz (IBSG), BGBl. I Nr. 136/2008, bestehende Ermächtigung noch nicht ausgeschöpft ist. Die für diese Maßnahmen erforderlichen Budgetmittel werden im Wege von Überschreitungsermächtigungen zur Verfügung gestellt (Artikel VII Abs. 1 Z 13 und Z 15 Bundesfinanzgesetz 2008) und dürfen auch durch Mehreinnahmen aus Kreditoperationen bedeckt werden; in diesem Fall ist § 41 Abs. 6 Bundeshaushaltsgesetz (BHG), BGBl. Nr. 213/1986, in der Fassung BGBl. I Nr. 20/2008 nicht anzuwenden.
+(4) Maßnahmen nach diesem Bundesgesetz dürfen den jeweils ausstehenden Gesamtbetrag von 22 Milliarden Euro nicht übersteigen. Zinsen und Kosten sind auf den Höchstbetrag nicht anzurechnen.
 (5) Der Bundesminister für Finanzen ist im Einvernehmen mit dem Bundeskanzler ermächtigt, durch Verordnung nähere Bestimmungen über die Bedingungen und Auflagen für Maßnahmen nach diesem Bundesgesetz festzulegen. Dabei können insbesondere Regelungen vorgesehen werden, die
 - 1. die geschäftspolitische Ausrichtung – bei Kreditinstituten insbesondere die Versorgung kleiner und mittlerer Unternehmen mit Krediten – und die Nachhaltigkeit des verfolgten Geschäftsmodells;
 - 2. die Verwendung der zugeführten Mittel;
