@@ -148,11 +148,11 @@ Ferner sind die im Schuljahr 1993/94 im Rahmen von Schulversuchen zweisprachig g
 einzurichten.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12125559","since":"1994-09-01"} -->
+<!-- {"label":"§ 16","id":"NOR40163018","since":"2014-08-01","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 § 16. (1) Für die Inspektion der im § 15 Z 1 genannten Schulen und des im § 15 Z 2 genannten Unterrichts sind ein Fachinspektor, der die Lehrbefähigung für den Unterricht in deutscher und kroatischer Unterrichtssprache an Volks- oder Hauptschulen besitzt, und ein Fachinspektor, der die Lehrbefähigung für den Unterricht in deutscher und ungarischer Unterrichtssprache an Volks- oder Hauptschulen besitzt, zu bestellen, denen auch die Inspektion des sonstigen Unterrichts in Kroatisch bzw. Ungarisch an sonstigen Pflichtschulen im Burgenland obliegt.
 (2) Für die Inspektion der im § 15 Z 3 genannten Schule sind ein Fachinspektor, der die Befähigung für den Unterricht in Kroatisch an höheren Schulen besitzt, und ein Fachinspektor, der die Befähigung für den Unterricht in Ungarisch an höheren Schulen besitzt, zu bestellen, denen auch die Inspektion des Unterrichtes in Kroatisch bzw. Ungarisch an sonstigen mittleren und höheren Schulen des Burgenlands obliegt.
-(3) An Stelle der in Abs. 1 und 2 genannten Fachinspektoren können Bezirksschulinspektoren oder Landesschulinspektoren, die die entsprechende Sprachkompetenz besitzen, mit den im Abs. 1 bzw. 2 umschriebenen Aufgaben betraut werden.
+(3) An Stelle der in Abs. 1 und 2 genannten Fachinspektoren können Organe der Schulaufsicht, die die entsprechende Sprachkompetenz besitzen, mit den im Abs. 1 bzw. 2 umschriebenen Aufgaben betraut werden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12125560","since":"1994-09-01"} -->
