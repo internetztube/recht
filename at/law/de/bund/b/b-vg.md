@@ -163,7 +163,7 @@ Artikel 13. (1) Die Zuständigkeiten des Bundes und der Länder auf dem Gebiet d
 (3) Bund, Länder und Gemeinden haben bei der Haushaltsführung die tatsächliche Gleichstellung von Frauen und Männern anzustreben.
 
 ## Art. 14
-<!-- {"label":"Art. 14","id":"NOR40154560","since":"2013-08-03","amended_by":"BGBl. I Nr. 164/2013"} -->
+<!-- {"label":"Art. 14","id":"NOR40154561","since":"2014-08-01","amended_by":"BGBl. I Nr. 164/2013"} -->
 
 Artikel 14. (1) Bundessache ist die Gesetzgebung und die Vollziehung auf dem Gebiet des Schulwesens sowie auf dem Gebiet des Erziehungswesens in den Angelegenheiten der Schüler- und Studentenheime, soweit in den folgenden Absätzen nicht anderes bestimmt ist. Zum Schul- und Erziehungswesen im Sinne dieses Artikels zählen nicht die im Art. 14a geregelten Angelegenheiten.
 (2) Bundessache ist die Gesetzgebung, Landessache die Vollziehung in den Angelegenheiten des Dienstrechtes und des Personalvertretungsrechtes der Lehrer für öffentliche Pflichtschulen, soweit im Abs. 4 lit. a nicht anderes bestimmt ist. In diesen Bundesgesetzen kann die Landesgesetzgebung ermächtigt werden, zu genau zu bezeichnenden einzelnen Bestimmungen Ausführungsbestimmungen zu erlassen; hiebei finden die Bestimmungen des Art. 15 Abs. 6 sinngemäß Anwendung. Durchführungsverordnungen zu diesen Bundesgesetzen sind, soweit darin nicht anderes bestimmt ist, vom Bund zu erlassen.
@@ -1056,27 +1056,27 @@ Artikel 80. (1) Den Oberbefehl über das Bundesheer führt der Bundespräsident.
 Artikel 81. Durch Bundesgesetz wird geregelt, inwieweit die Länder bei der Ergänzung, Verpflegung und Unterbringung des Heeres und der Beistellung seiner sonstigen Erfordernisse mitwirken.
 
 ## Art. 81a
-<!-- {"label":"Art. 81a","id":"NOR40155551","since":"2014-01-01","amended_by":"BGBl. I Nr. 164/2013"} -->
+<!-- {"label":"Art. 81a","id":"NOR40154563","since":"2014-08-01"} -->
 
 **5. Schulbehörden des Bundes**
 Artikel 81a. (1) Die Verwaltung des Bundes auf dem Gebiet des Schulwesens und auf dem Gebiet des Erziehungswesens in den Angelegenheiten der Schülerheime ist vom zuständigen Bundesminister und – soweit es sich nicht um das Universitäts- und Hochschulwesen, um das land- und forstwirtschaftliche Schulwesen einschließlich des land- und forstwirtschaftlichen Erziehungswesens in den Angelegenheiten der Schülerheime sowie um Zentrallehranstalten handelt – von den dem zuständigen Bundesminister unterstehenden Schulbehörden des Bundes zu besorgen. Zur Führung von Verzeichnissen der Schulpflichtigen können im übertragenen Wirkungsbereich des Bundes die Gemeinden herangezogen werden.
-(2) Für den Bereich jedes Landes ist eine als Landesschulrat und für den Bereich jedes politischen Bezirkes eine als Bezirksschulrat zu bezeichnende Schulbehörde einzurichten. Im Land Wien hat der Landesschulrat auch die Aufgaben des Bezirksschulrates zu besorgen und die Bezeichnung Stadtschulrat für Wien zu führen. Der sachliche Wirkungsbereich der Landes- und Bezirksschulräte ist durch Bundesgesetz zu regeln.
+(2) Für den Bereich jedes Landes ist eine als Landesschulrat zu bezeichnende Schulbehörde einzurichten. Im Land Wien hat der Landesschulrat die Bezeichnung „Stadtschulrat für Wien“ zu führen. Der sachliche Wirkungsbereich der Landesschulräte ist durch Bundesgesetz zu regeln.
 (3) Für die durch Gesetz zu regelnde Einrichtung der Schulbehörden des Bundes gelten folgende Richtlinien:
-  - a) Im Rahmen der Schulbehörden des Bundes sind Kollegien einzurichten. Die stimmberechtigten Mitglieder der Kollegien der Landesschulräte sind nach dem Stärkeverhältnis der Parteien im Landtag, die stimmberechtigten Mitglieder der Kollegien der Bezirksschulräte nach dem Verhältnis der für die im Landtag vertretenen Parteien bei der letzten Landtagswahl im Bezirk abgegebenen Stimmen zu bestellen. Die Bestellung aller oder eines Teiles der Mitglieder der Kollegien durch den Landtag ist zulässig.
-  - b) Präsident des Landesschulrates ist der Landeshauptmann, Vorsitzender des Bezirksschulrates der Leiter der Bezirksverwaltungsbehörde. Wird die Bestellung eines Amtsführenden Präsidenten des Landesschulrates gesetzlich vorgesehen, so tritt dieser in allen Angelegenheiten, die sich der Präsident nicht selbst vorbehält, an dessen Stelle. Wird die Bestellung eines Vizepräsidenten gesetzlich vorgesehen, so steht diesem das Recht der Akteneinsicht und Beratung zu; ein solcher Vizepräsident ist jedenfalls in jenen fünf Ländern zu bestellen, die nach dem Ergebnis der letzten vor dem Inkrafttreten dieses Bundesverfassungsgesetzes durchgeführten amtlichen Volkszählung die meisten Einwohner haben.
-  - c) Die Aufgabenbereiche der Kollegien und der Präsidenten (Vorsitzenden) der Landes- und Bezirksschulräte sind durch Gesetz zu bestimmen. Zur Erlassung von Verordnungen und allgemeinen Weisungen, zur Bestellung von Funktionären und zur Erstattung von Ernennungsvorschlägen sowie zur Erstattung von Gutachten zu Gesetz- und Verordnungsentwürfen sind die Kollegien zu berufen.
-  - d) In dringenden Fällen, die einen Aufschub bis zur nächsten Sitzung des Kollegiums nicht zulassen, hat der Präsident (der Vorsitzende) auch in den dem Wirkungsbereich des Kollegiums zugewiesenen Angelegenheiten Erledigungen zu treffen und hierüber ohne Verzug dem Kollegium zu berichten.
-  - e) Ist ein Kollegium durch mehr als zwei Monate beschlussunfähig, so gehen die Aufgaben des Kollegiums für die weitere Dauer der Beschlussunfähigkeit auf den Präsidenten (Vorsitzenden) über. Der Präsident (Vorsitzende) tritt in diesen Fällen an die Stelle des Kollegiums.
+- a) Im Rahmen der Landesschulräte sind Kollegien einzurichten, deren stimmberechtigte Mitglieder nach dem Stärkeverhältnis der Parteien im Landtag zu bestellen sind. Die Bestellung aller oder eines Teiles der Mitglieder der Kollegien durch den Landtag ist zulässig.
+- b) Präsident des Landesschulrates ist der Landeshauptmann. Wird die Bestellung eines Amtsführenden Präsidenten des Landesschulrates gesetzlich vorgesehen, so tritt dieser in allen Angelegenheiten, die sich der Präsident nicht selbst vorbehält, an dessen Stelle. Wird die Bestellung eines Vizepräsidenten gesetzlich vorgesehen, so steht diesem das Recht der Akteneinsicht und Beratung zu; ein solcher Vizepräsident ist jedenfalls in jenen fünf Ländern zu bestellen, die nach dem Ergebnis der letzten vor dem Inkrafttreten dieses Bundesverfassungsgesetzes durchgeführten amtlichen Volkszählung die meisten Einwohner haben.
+- c) Die Aufgabenbereiche der Kollegien und der Präsidenten der Landesschulräte sind durch Gesetz zu bestimmen. Zur Erlassung von Verordnungen und allgemeinen Weisungen, zur Bestellung von Funktionären und zur Erstattung von Ernennungsvorschlägen sowie zur Erstattung von Gutachten zu Gesetz- und Verordnungsentwürfen sind die Kollegien zu berufen.
+- d) In dringenden Fällen, die einen Aufschub bis zur nächsten Sitzung des Kollegiums nicht zulassen, hat der Präsident auch in den dem Wirkungsbereich des Kollegiums zugewiesenen Angelegenheiten Erledigungen zu treffen und hierüber ohne Verzug dem Kollegium zu berichten.
+- e) Ist ein Kollegium durch mehr als zwei Monate beschlussunfähig, so gehen die Aufgaben des Kollegiums für die weitere Dauer der Beschlussunfähigkeit auf den Präsidenten über. Der Präsident tritt in diesen Fällen an die Stelle des Kollegiums.
 (4) In den Angelegenheiten, die in den Wirkungsbereich der Kollegien fallen, können Weisungen (Art. 20 Abs. 1) nicht erteilt werden. Dies gilt nicht für Weisungen, mit denen wegen Gesetzwidrigkeit die Durchführung des Beschlusses eines Kollegiums untersagt oder die Aufhebung einer vom Kollegium erlassenen Verordnung angeordnet wird. Solche Weisungen sind zu begründen.
 (5) Der zuständige Bundesminister kann sich persönlich oder durch Organe des von ihm geleiteten Bundesministeriums vom Zustand und von den Leistungen auch jener Schulen und Schülerheime überzeugen, die dem Bundesministerium im Wege der Landesschulräte unterstehen. Festgestellte Mängel – soweit es sich nicht um solche im Sinne des Art. 14 Abs. 8 handelt – sind dem Landesschulrat zum Zweck ihrer Abstellung bekanntzugeben.
 
 ## Art. 81b
-<!-- {"label":"Art. 81b","id":"NOR40154861","since":"2014-01-01","amended_by":"BGBl. I Nr. 164/2013"} -->
+<!-- {"label":"Art. 81b","id":"NOR40154582","since":"2014-08-01"} -->
 
 Artikel 81b. (1) Die Landesschulräte haben gereihte Dreiervorschläge zu erstatten
-  - a) für die Besetzung der Dienstposten des Bundes für Schulleiter, sonstige Lehrer und Erzieher an den den Landesschulräten unterstehenden Schulen und Schülerheimen,
-  - b) für die Besetzung der Dienstposten des Bundes für die bei den Landes- und Bezirksschulräten tätigen Schulaufsichtsbeamten sowie für die Betrauung von Lehrern mit Schulaufsichtsfunktionen,
-  - c) für die Bestellung der Vorsitzenden und der Mitglieder der Prüfungskommissionen für das Lehramt an Hauptschulen und an Sonderschulen.
+- a) für die Besetzung der Dienstposten des Bundes für Schulleiter, sonstige Lehrer und Erzieher an den den Landesschulräten unterstehenden Schulen und Schülerheimen,
+- b) für die Besetzung der Dienstposten des Bundes für die bei den Landesschulräten tätigen Schulaufsichtsbeamten sowie für die Betrauung von Lehrern mit Schulaufsichtsfunktionen.
+(Anm.: lit. c aufgehoben durch BGBl. I Nr. 164/2013)
 (2) Die Vorschläge nach Abs. 1 sind an den gemäß Art. 66 Abs. 1 oder Art. 67 Abs. 1 oder auf Grund sonstiger Bestimmungen zuständigen Bundesminister zu erstatten. Die Auswahl unter den vorgeschlagenen Personen obliegt dem Bundesminister.
 (3) Bei jedem Landesschulrat sind Qualifikations- und Disziplinarkommissionen für Schulleiter und sonstige Lehrer sowie für Erzieher einzurichten, die in einem öffentlich-rechtlichen Dienstverhältnis zum Bund stehen und an einer dem Landesschulrat unterstehenden Schule (Schülerheim) verwendet werden. Das Nähere ist durch Bundesgesetz zu regeln.
 
@@ -1583,19 +1583,19 @@ Bundesgesetze gemäß Z 1 und Z 2 lit. b dürfen nur mit Zustimmung der Länder 
 (6) Über Beschwerden in Rechtssachen, in denen ein Gesetz gemäß Art. 130 Abs. 2 Z 1 eine Zuständigkeit der Verwaltungsgerichte vorsieht, erkennen die in dieser Angelegenheit gemäß den Abs. 1 bis 4 dieses Artikels zuständigen Verwaltungsgerichte. Ist gemäß dem ersten Satz keine Zuständigkeit gegeben, erkennen über solche Beschwerden die Verwaltungsgerichte der Länder.
 
 ## Art. 132
-<!-- {"label":"Art. 132","id":"NOR40139694","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"Art. 132","id":"NOR40154583","since":"2014-08-01","amended_by":"BGBl. I Nr. 164/2013"} -->
 
 Artikel 132. (1) Gegen den Bescheid einer Verwaltungsbehörde kann wegen Rechtswidrigkeit Beschwerde erheben:
 - 1. wer durch den Bescheid in seinen Rechten verletzt zu sein behauptet;
-- 2. der zuständige Bundesminister in Rechtssachen in einer Angelegenheit der Art. 11, 12, 14 Abs. 2 und 3 und 14a Abs. 3 und 4 oder in Rechtssachen, in denen dem Bescheid eines Landes- oder Bezirksschulrates ein kollegialer Beschluss zugrunde liegt.
+- 2. der zuständige Bundesminister in Rechtssachen in einer Angelegenheit der Art. 11, 12, 14 Abs. 2 und 3 und 14a Abs. 3 und 4 oder in Rechtssachen, in denen dem Bescheid eines Landesschulrates ein kollegialer Beschluss zugrunde liegt.
 (2) Gegen die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt kann wegen Rechtswidrigkeit Beschwerde erheben, wer durch sie in seinen Rechten verletzt zu sein behauptet.
 (3) Wegen Verletzung der Entscheidungspflicht kann Beschwerde erheben, wer im Verwaltungsverfahren als Partei zur Geltendmachung der Entscheidungspflicht berechtigt zu sein behauptet.
-(4) Gegen Weisungen gemäß Art. 81a Abs. 4 kann die Schulbehörde auf Grund eines Beschlusses des Kollegiums Beschwerde erheben.
+(4) Gegen Weisungen gemäß Art. 81a Abs. 4 kann der Landesschulrat auf Grund eines Beschlusses des Kollegiums Beschwerde erheben.
 (5) Wer in anderen als den in Abs. 1 und 2 genannten Fällen und in den Fällen, in denen ein Gesetz gemäß Art. 130 Abs. 2 eine Zuständigkeit der Verwaltungsgerichte vorsieht, wegen Rechtswidrigkeit Beschwerde erheben kann, bestimmen die Bundes- oder Landesgesetze.
 (6) In den Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde kann Beschwerde beim Verwaltungsgericht erst nach Erschöpfung des Instanzenzuges erhoben werden.
 
 ## Art. 133
-<!-- {"label":"Art. 133","id":"NOR40139695","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"Art. 133","id":"NOR40154584","since":"2014-08-01","amended_by":"BGBl. I Nr. 164/2013"} -->
 
 Artikel 133. (1) Der Verwaltungsgerichtshof erkennt über
 - 1. Revisionen gegen das Erkenntnis eines Verwaltungsgerichtes wegen Rechtswidrigkeit;
@@ -1609,7 +1609,7 @@ Artikel 133. (1) Der Verwaltungsgerichtshof erkennt über
 - 1. wer durch das Erkenntnis in seinen Rechten verletzt zu sein behauptet;
 - 2. die belangte Behörde des Verfahrens vor dem Verwaltungsgericht;
 - 3. der zuständige Bundesminister in den im Art. 132 Abs. 1 Z 2 genannten Rechtssachen;
-- 4. die Schulbehörde auf Grund eines Beschlusses des Kollegiums in den im Art. 132 Abs. 4 genannten Rechtssachen.
+- 4. der Landesschulrat auf Grund eines Beschlusses des Kollegiums in den im Art. 132 Abs. 4 genannten Rechtssachen.
 (7) Wegen Verletzung der Entscheidungspflicht kann einen Antrag auf Fristsetzung stellen, wer im Verfahren vor dem Verwaltungsgericht als Partei zur Geltendmachung der Entscheidungspflicht berechtigt zu sein behauptet.
 (8) Wer in anderen als den in Abs. 6 genannten Fällen wegen Rechtswidrigkeit Revision erheben kann, bestimmen die Bundes- oder Landesgesetze.
 (9) Auf die Beschlüsse der Verwaltungsgerichte sind die für ihre Erkenntnisse geltenden Bestimmungen dieses Artikels sinngemäß anzuwenden. Inwieweit gegen Beschlüsse der Verwaltungsgerichte Revision erhoben werden kann, bestimmt das die Organisation und das Verfahren des Verwaltungsgerichtshofes regelnde besondere Bundesgesetz.
