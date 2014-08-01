@@ -13,14 +13,20 @@ language_status: "official"
 # Burgenländisches Landeslehrer-Dienstrechtsausführungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40003674","since":"2003-07-09"} -->
+<!-- {"label":"§ 1","id":"LBG40016256","since":"2014-08-01","amended_by":"LGBl. Nr. 32/2014"} -->
 
 **§ 1**
-(1) Für den Fall, dass der Leiter einer allgemein bildenden Pflichtschule an der Ausübung seiner Dienstpflichten verhindert ist, kann er nach Beratung in der Schulkonferenz und im Einvernehmen mit dem zuständigen Bezirksschulinspektor und dem Dienststellenausschuss für einen längstens zweimonatigen Zeitraum einen geeigneten Landeslehrer mit der Leitervertretung beauftragen. Er hat den Bezirksschulrat und den Dienststellenausschuss von einer derartigen Beauftragung unverzüglich schriftlich in Kenntnis zu setzen.
-(2) Falls kein Vertreter nach Abs. 1 beauftragt wird sowie im Falle der Verhinderung eines nach Abs. 1 beauftragten Vertreters erfolgt die Vertretung des Schulleiters durch den gemäß § 27 Abs. 1 Landeslehrer-Dienstrechtsgesetz 1984, BGBl. Nr. 302, zuletzt geändert mit Gesetz BGBl. I Nr. 7/2003, vorgesehenen Landeslehrer.
+(1) Für den Fall, dass der Leiter einer allgemein bildenden Pflichtschule an der Ausübung seiner Dienstpflichten verhindert ist, kann er nach Beratung in der Schulkonferenz und im Einvernehmen mit der zuständigen Pflichtschulinspektorin oder dem zuständigen Pflichtschulinspektor für allgemein bildende Pflichtschulen und dem Dienststellenausschuss für einen längstens zweimonatigen Zeitraum einen geeigneten Landeslehrer mit der Leitervertretung beauftragen. Er hat den Landesschulrat und den Dienststellenausschuss von einer derartigen Beauftragung unverzüglich schriftlich in Kenntnis zu setzen.
+(2) Falls kein Vertreter nach Abs. 1 beauftragt wird sowie im Falle der Verhinderung eines nach Abs. 1 beauftragten Vertreters erfolgt die Vertretung des Schulleiters durch den gemäß § 27 Abs. 1 Landeslehrer-Dienstrechtsgesetz 1984, BGBl. Nr. 302/1984, zuletzt geändert mit Gesetz BGBl. I Nr. 8/2014, vorgesehenen Landeslehrer.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40003675","since":"2003-07-09"} -->
+<!-- {"label":"§ 2","id":"LBG40016257","since":"2014-08-01","amended_by":"LGBl. Nr. 32/2014"} -->
 
 **§ 2**
-§ 1 gilt auch für Berufsschulen, an denen kein ständiger Stellvertreter des Leiters gemäß § 52 Abs. 11 Landeslehrer-Dienstrechtsgesetz 1984, BGBl. Nr. 302, zuletzt geändert mit Gesetz BGBl. I Nr. 7/2003, bestellt ist; dies mit der Maßgabe, dass an die Stelle des Bezirksschulinspektors der zuständige Landesschulinspektor und an die Stelle des Bezirksschulrates der Landesschulrat für Burgenland tritt.
+§ 1 gilt auch für Berufsschulen, an denen kein ständiger Stellvertreter des Leiters gemäß § 52 Abs. 11 Landeslehrer-Dienstrechtsgesetz 1984, BGBl. Nr. 302/1984, zuletzt geändert mit Gesetz BGBl. I Nr. 8/2014, bestellt ist.
+
+## § 3
+<!-- {"label":"§ 3","id":"LBG40016270","since":"2014-08-01","amended_by":"LGBl. Nr. 32/2014"} -->
+
+**§ 3**
+Die Promulgationsklausel, §§1 und 2 in der Fassung des Gesetzes LGBl. Nr. 32/2014 treten mit 1. August 2014 in Kraft.
