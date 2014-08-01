@@ -13,7 +13,7 @@ language_status: "official"
 # Schulzeitverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40086996","since":"2007-04-03","amended_by":"BGBl. II Nr. 81/2007"} -->
+<!-- {"label":"§ 1","id":"NOR40164225","since":"2014-08-01","amended_by":"BGBl. II Nr. 190/2014"} -->
 
 **Allgemeine Bestimmungen**
 § 1. (1) Diese Verordnung gilt für die
@@ -23,17 +23,17 @@ language_status: "official"
 - 4. Fachschulen für Sozialberufe,
 - 5. berufsbildenden mittleren und höheren Schulen für Berufstätige,
 - 6. Bauhandwerkerschulen,
-- 7. Schulen für Fremdenverkehrsberufe,
+- 7. Schulen für Tourismus,
 - 8. Höhere Lehranstalten für wirtschaftliche Berufe,
 - 9. Höhere land- und forstwirtschaftliche Lehranstalten,
 - 10. Für als Schulen für Berufstätige geführte Kollegs und Lehrgänge an Bildungsanstalten für Kindergartenpädagogik sowie an Bildungsanstalten für Sozialpädagogik.
 (2) Soweit nicht in den folgenden Paragraphen im Hinblick auf die besonderen Erfordernisse der betreffenden Schulart Sonderbestimmungen getroffen werden, gelten die §§ 2 bis 4 des Schulzeitgesetzes 1985 einschließlich der darin enthaltenen Verordnungsermächtigungen für die im Abs. 1 genannten Schularten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40086997","since":"2007-04-03","amended_by":"BGBl. II Nr. 81/2007"} -->
+<!-- {"label":"§ 2","id":"NOR40164226","since":"2014-08-01","amended_by":"BGBl. II Nr. 190/2014"} -->
 
 **Sonderbestimmungen für die Werkschulheime**
-§ 2. (1) Für die Werkschulheime gelten folgende Sonderbestimmungen:
+§ 2. Für die Werkschulheime gelten folgende Sonderbestimmungen:
 - 1. Der Unterricht darf in der Regel nicht vor 7.30 Uhr beginnen;
 - 2. hinsichtlich des Unterrichtsendes können, wenn es aus pädagogischen Gründen zweckmäßig erscheint, höchstens zwei Unterrichtsstunden nach dem Abendessen abgehalten werden (Abendunterricht);
 - 3. eine Unterrichtsstunde hat 45 Minuten zu dauern.
@@ -79,15 +79,13 @@ language_status: "official"
 (4) Für die in Abs. 1 genannten Schulen gelten die Bestimmungen des § 2 Abs. 2 Z 1 lit. b, Abs. 2a und Abs. 4 Z 5 des Schulzeitgesetzes 1985.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12125430","since":"1994-05-11","amended_by":"BGBl. Nr. 347/1994"} -->
+<!-- {"label":"§ 8","id":"NOR40164227","since":"2014-08-01","amended_by":"BGBl. II Nr. 190/2014"} -->
 
-**Sonderbestimmungen für die Schulen für Fremdenverkehrsberufe**
+**Sonderbestimmungen für die Schulen für Tourismus**
 § 8.
-- 1. Für die Höheren Lehranstalten für Tourismus und die Aufbaulehrgänge für Tourismus beginnt das Schuljahr frühestens am 2. Montag, spätestens am letzten Montag im September. Die Festlegung des jeweiligen Beginns des Schuljahres erfolgt durch die Schulbehörde erster Instanz. Die Hauptferien dauern 13 Wochen und umfassen auch den vorangehenden Samstag.
+- 1. Für die Höheren Lehranstalten für Tourismus und die Aufbaulehrgänge für Tourismus beginnt das Schuljahr frühestens am 2. Montag, spätestens am letzten Montag im September. Die Festlegung des jeweiligen Beginns des Schuljahres erfolgt durch die zuständige Schulbehörde. Die Hauptferien dauern 13 Wochen und umfassen auch den vorangehenden Samstag.
 - 2. Für die Hotelfachschulen und die Kollegs für Tourismus beginnt das Schuljahr frühestens am 2. Montag im September und spätestens am 1. Montag im Oktober. Die Hauptferien dauern 17 Wochen und umfassen auch den vorangehenden Samstag.
-- 3. Soweit die Durchführung servierkundlicher Übungen oder die praktische Tätigkeit in der Küche ein Abweichen vom § 3 Abs. 2 des Schulzeitgesetzes 1985 erfordern, ist dies mit Zustimmung der Schulbehörde erster Instanz zulässig. Die Zustimmung darf für Schüler bis zum vollendeten
-- 15. Lebensjahr nur bis 20.00 Uhr und für Schüler bis zum
-vollendeten 18. Lebensjahr nur bis 22.00 Uhr erteilt werden. Für ältere Schüler darf die Zustimmung nach 22.00 Uhr nur ausnahmsweise und unter gleichzeitiger Festlegung eines entsprechend späteren Unterrichtsbeginnes am nächsten Tag erteilt werden.
+- 3. Soweit die Durchführung servierkundlicher Übungen oder die praktische Tätigkeit in der Küche ein Abweichen vom § 3 Abs. 2 des Schulzeitgesetzes 1985 erfordern, ist dies mit Zustimmung der zuständigen Schulbehörde zulässig. Die Zustimmung darf für Schüler bis zum vollendeten 15. Lebensjahr nur bis 20.00 Uhr und für Schüler bis zum vollendeten 18. Lebensjahr nur bis 22.00 Uhr erteilt werden. Für ältere Schüler darf die Zustimmung nach 22.00 Uhr nur ausnahmsweise und unter gleichzeitiger Festlegung eines entsprechend späteren Unterrichtsbeginnes am nächsten Tag erteilt werden.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40087000","since":"2007-04-03","amended_by":"BGBl. II Nr. 81/2007"} -->
