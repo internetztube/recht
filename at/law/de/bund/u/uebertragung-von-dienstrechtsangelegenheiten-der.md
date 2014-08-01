@@ -1,0 +1,49 @@
+---
+title: "Übertragung von Dienstrechtsangelegenheiten der Beamten an Bundesmuseen"
+short: "Übertragung von Dienstrechtsangelegenheiten der Beamten an Bundesmuseen"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 186/2014"
+source_id: "20008904"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Übertragung von Dienstrechtsangelegenheiten der Beamten an Bundesmuseen
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40164000","since":"2014-08-01"} -->
+
+§ 1. (1) Den für die Personalangelegenheiten zuständigen Geschäftsführungsmitgliedern der in § 1 des Bundesmuseen-Gesetzes angeführten Einrichtungen werden folgende Dienstrechtsangelegenheiten der diesen Einrichtungen zur dauernden Dienstleistung zugewiesenen Bundesbeamten übertragen:
+- 1. Verfügungen im Zusammenhang mit Namens-, Standes- und Wohnsitzänderungen;
+- 2. Zuweisung von Arbeitsplätzen innerhalb des Zuständigkeitsbereiches der Einrichtung;
+- 3. Feststellung, ob die Befolgung eines bestimmten Dienstauftrages zu den Dienstpflichten zählt;
+- 4. Entbindung von der Amtsverschwiegenheit;
+- 5. Feststellung der Unzulässigkeit einer Nebenbeschäftigung;
+- 6. Erteilung und Verweigerung der Genehmigung zur außergerichtlichen Abgabe eines Sachverständigengutachtens;
+- 7. Verfügungen im Zusammenhang mit Geschenkannahmen;
+- 8. Verfügungen im Zusammenhang mit dem Erholungsurlaub;
+- 9. Gewährung von Sonderurlauben;
+- 10. Feststellungen und Verfügungen im Zusammenhang mit Karenzurlauben, die kraft Gesetzes eintreten;
+- 11. Feststellungen und Verfügungen im Zusammenhang mit Pflege- und Familienhospizfreistellungen;
+- 12. Feststellungen und Verfügungen im Zusammenhang mit gerechtfertigten oder ungerechtfertigten Abwesenheiten vom Dienst;
+- 13. Feststellungen und Verfügungen im Zusammenhang mit Kuraufenthalten und Unterbringung in Genesungsheimen;
+- 14. Feststellung des Arbeitserfolges;
+- 15. Verfügungen gemäß §§ 109 und 110 BDG 1979 und Erlassung von Disziplinarverfügungen gemäß § 131 BDG 1979;
+- 16. Feststellungen und Verfügungen im Zusammenhang mit Geldbezügen, Nebengebühren, Sachleistungen und Lohnpfändungen;
+- 17. Feststellungen und Verfügungen im Zusammenhang mit Reisegebührenangelegenheiten;
+- 18. Zulassung und Zuweisung zu Ausbildungslehrgängen an der Verwaltungsakademie des Bundes oder anderen Einrichtungen;
+- 19. Feststellungen und Verfügungen im Zusammenhang mit der Gewährung von Sabbaticals.
+(2) Die Regelung des Abs. 1 gilt nicht für Dienstrechtsangelegenheiten eines Beamten, der die Einrichtung leitet oder der Zentralstelle ununterbrochen mehr als zwei Monate zur Dienstleistung zugeteilt ist.
+(3) Die Zuständigkeit zur Erlassung von Bescheiden in den in Abs. 1 Z 1 bis 3 und 12 angeführten Angelegenheiten verbleibt beim Amt der Bundesmuseen und der Österreichischen Nationalbibliothek gemäß § 12a des Bundesmuseen-Gesetzes 2002.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40164001","since":"2014-08-01"} -->
+
+§ 2. Verweise auf das Bundesmuseen-Gesetz beziehen sich auf die Fassung BGBl. I Nr. 40/2014.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40164002","since":"2014-08-01"} -->
+
+§ 3. Die Verordnung tritt mit 1. August 2014 in Kraft. In der Zuständigkeit in den zum Zeitpunkt des Inkrafttretens dieser Verordnung bereits anhängigen Angelegenheiten gemäß § 1 Abs. 1 tritt keine Änderung ein.
