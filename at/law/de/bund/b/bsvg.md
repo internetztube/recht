@@ -5699,6 +5699,12 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 **Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 28/2014**
 § 346. Die §§ 80 Abs. 3 lit. h und 95a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2014 treten mit 1. Juli 2015 in Kraft.
 
+## § 347
+<!-- {"label":"§ 347","id":"NOR40164109","since":"2014-08-02","amended_by":"BGBl. I Nr. 56/2014"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 56/2014**
+§ 347. § 119 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2014 tritt mit 1. Juli 2014 in Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
