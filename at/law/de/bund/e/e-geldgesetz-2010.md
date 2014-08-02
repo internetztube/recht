@@ -421,11 +421,11 @@ begeht, eine Verwaltungsübertretung und ist von der FMA in den Fällen nach Z 1
 (13) Eine Verwaltungsübertretung nach den Abs. 1 bis 11 wird nur dann verwirklicht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40149094","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
+<!-- {"label":"§ 30","id":"NOR40163765","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
 
-§ 30. (1) Für die Verhängung von Verwaltungsstrafen gemäß §§ 28 und 29 ist in erster Instanz die FMA zuständig.
-(2) Bei Verwaltungsübertretungen gemäß den §§ 28 bis 29 gilt anstelle der Verjährungsfrist des § 31 Abs. 1 VStG eine Verjährungsfrist von 18 Monaten.
-(3) Bei der Ermittlung in Verwaltungsstrafverfahren gemäß § 28 und gemäß § 29 Abs. 1 bis 11 kommen der FMA alle Kompetenzen gemäß § 25 Abs. 2 zu.
+§ 30. (1) Für die Verhängung von Verwaltungsstrafen gemäß § 29 ist in erster Instanz die FMA zuständig.
+(2) Bei Verwaltungsübertretungen gemäß § 29 gilt anstelle der Verjährungsfrist des § 31 Abs. 1 VStG eine Verjährungsfrist von 18 Monaten.
+(3) Bei der Ermittlung in Verwaltungsstrafverfahren gemäß § 29 Abs. 1 bis 11 kommen der FMA alle Kompetenzen gemäß § 25 Abs. 2 zu.
 (4) Die FMA hat E-Geld-Inhaber, die eine Beschwerde gegen einen Verstoß eines E-Geld-Institutes gegen § 12 oder eines E-Geld-Emittenten gegen das 3. Hauptstück zur Anzeige bringen, auf die Möglichkeit einer Beschwerde bei der außergerichtlichen FIN-NET Schlichtungsstelle (§ 3 Z 9 ZaDiG) unter Angabe von deren Sitz und Adresse zu verweisen.
 
 ## § 31
