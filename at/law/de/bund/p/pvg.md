@@ -516,7 +516,7 @@ Als Inlandsreisen im Sinne des ersten Satzes gelten auch Reisen vom Inland zu vo
 (2) Anlässlich der erstmaligen Wahl der Personalvertretungen obliegt die Bestellung der Wahlausschüsse den Leiterinnen oder den Leitern der Dienststellen, bei denen diese Ausschüsse zu bilden sind. Bei der erstmaligen Zusammensetzung der Wahlausschüsse ist davon auszugehen, dass jede für den betreffenden Ausschuss wahlwerbende Gruppe mindestens eine Vertreterin oder einen Vertreter entsenden kann, und zwar auch dann, wenn dadurch die in den §§ 16 Abs. 2, 17 Abs. 1 und 18 Abs. 1 festgelegten Zahlen der Mitglieder der Wahlausschüsse überschritten werden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40109113","since":"2009-08-19","amended_by":"BGBl. I Nr. 77/2009"} -->
+<!-- {"label":"§ 35","id":"NOR40164085","since":"2014-08-02","amended_by":"BGBl. I Nr. 58/2014"} -->
 
 **ABSCHNITT II**
 **Sonderbestimmungen für Bundeslehrerinnen oder Bundeslehrer**
@@ -524,15 +524,15 @@ Als Inlandsreisen im Sinne des ersten Satzes gelten auch Reisen vom Inland zu vo
 (2) Bundeslehrerinnen oder Bundeslehrer, die am Stichtag gemäß § 15 Abs. 2 nicht an einer Dienststelle des Bundes verwendet werden, sind nur für folgende Organe der Personalvertretung wahlberechtigt:
 - 1. für den Zentralausschuss und
 - 2. für den nach ihrem Dienstort zuständigen Fachausschuss, wenn ein solcher für Bundeslehrerinnen oder Bundeslehrer an vergleichbaren Bundesschulen besteht.
-(3) Wenn der betreffende Rechtsträger zustimmt, können diese Bundeslehrerinnen oder Bundeslehrer auch Vertrauenspersonen an der Schule oder der Einrichtung gemäß § 4 Hochschulgesetz 2005 wählen, der sie zur Dienstleistung zugeteilt sind. Für die Anzahl und die Aufgaben der Vertrauenspersonen gelten die Bestimmungen über den Dienststellenausschuss, für die Wahl der Vertrauenspersonen die Bestimmungen über den Dienststellenwahlausschuss.
+(3) Wenn der betreffende Rechtsträger zustimmt, können diese Bundeslehrerinnen oder Bundeslehrer oder Hochschullehrpersonen auch Vertrauenspersonen an der Schule oder der Einrichtung gemäß § 4 Hochschulgesetz 2005 wählen, der sie zur Dienstleistung zugeteilt sind. Für die Anzahl und die Aufgaben der Vertrauenspersonen gelten die Bestimmungen über den Dienststellenausschuss, für die Wahl der Vertrauenspersonen die Bestimmungen über den Dienststellenwahlausschuss.
 (4) Hat der Rechtsträger der Wahl von Vertrauenspersonen nicht zugestimmt und besteht daher kein Wahlausschuss nach Abs. 3, so obliegen die Aufgaben des Dienststellenwahlausschusses
-- 1. für die Bundeslehrerinnen oder Bundeslehrer an Einrichtungen gemäß § 4 Hochschulgesetz 2005 dem entsprechenden Zentralwahlausschuss beim Bundesministerium für Unterricht, Kunst und Kultur und
+- 1. für die Hochschullehrpersonen an Einrichtungen gemäß § 4 Hochschulgesetz 2005 dem entsprechenden Zentralwahlausschuss beim Bundesministerium für Bildung und Frauen und
 - 2. für die Bundeslehrerinnen oder Bundeslehrer an Privatschulen dem zuständigen Fachwahlausschuss beim Landesschulrat.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40109114","since":"2009-08-19","amended_by":"BGBl. I Nr. 77/2009"} -->
+<!-- {"label":"§ 36","id":"NOR40164086","since":"2014-08-02","amended_by":"BGBl. I Nr. 58/2014"} -->
 
-§ 36. (1) Der Wirkungsbereich des Zentralausschusses beim Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft erstreckt sich hinsichtlich jener Bundeslehrerinnen oder Bundeslehrer an den diesem Bundesministerium unterstellten Schulen insoweit auf das Bundesministerium für Unterricht, Kunst und Kultur, als letzteres Bundesministerium für Angelegenheiten dieser Bundeslehrerinnen oder Bundeslehrer zuständig ist.
+§ 36. (1) Der Wirkungsbereich des Zentralausschusses beim Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft erstreckt sich hinsichtlich jener Bundeslehrerinnen oder Bundeslehrer an den diesem Bundesministerium unterstellten Schulen insoweit auf das Bundesministerium für Bildung und Frauen, als letzteres Bundesministerium für Angelegenheiten dieser Bundeslehrerinnen oder Bundeslehrer zuständig ist.
 (2) § 9 Abs. 1 lit. h findet auf Lehrerinnen oder Lehrer keine Anwendung, wenn es sich um Mehrdienstleistungen handelt, zu deren Übernahme sie auf Grund dienstrechtlicher Vorschriften verpflichtet sind.
 
 ## § 37
@@ -585,19 +585,19 @@ im Ausland verwendet, so ruht ihre oder seine Funktion für die Dauer ihrer oder
 (6) Scheiden Mitglieder der Aufsichtsbehörde während der Bestellungsdauer aus, so sind, soweit erforderlich, für den Rest der Bestellungsdauer andere Aufsichtsbehördenmitglieder zu bestellen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40149951","since":"2014-01-01","amended_by":"BGBl. I Nr. 82/2013"} -->
+<!-- {"label":"§ 41","id":"NOR40164087","since":"2014-08-02","amended_by":"BGBl. I Nr. 58/2014"} -->
 
-§ 41. (1) Der Aufsichtsbehörde obliegt die Aufsicht über die Personalvertretungsorgane, welche insbesondere die Sorge um die Gesetzmäßigkeit der Geschäftsführung der Organe der Personalvertretung umfasst. Die Aufsicht erfolgt von Amts wegen oder auf Antrag einer Person, die eine Rechtswidrigkeit der Geschäftsführung behauptet. Bescheide und Verordnungen der Organe der Personalvertretung unterliegen nicht der Aufsicht.
+§ 41. (1) Der Aufsichtsbehörde obliegt die Aufsicht über die Personalvertretungsorgane, welche insbesondere die Sorge um die Gesetzmäßigkeit der Geschäftsführung der Organe der Personalvertretung umfasst. Die Aufsicht erfolgt von Amts wegen oder auf Antrag einer Person oder eines Organs der Personalvertretung, die oder das die Verletzung ihrer oder seiner Rechte durch rechtswidrige Geschäftsführung behauptet. Bescheide und Verordnungen der Organe der Personalvertretung unterliegen nicht der Aufsicht.
 (2) Die Aufsichtsbehörde ist bei Handhabung ihres Aufsichtsrechts insbesondere berechtigt, erforderliche Auskünfte von den betroffenen Personalvertretungsorganen einzuholen, rechtswidrige Beschlüsse der Personalvertretungsorgane aufzuheben und ein Personalvertretungsorgan aufzulösen, wenn es seine Pflichten dauernd verletzt. Die Aufhebung von Beschlüssen und die Auflösung eines Personalvertretungsorgans erfolgt durch Bescheid.
 (3) Die betroffenen Personalvertretungsorgane haben der Aufsichtsbehörde die verlangten Auskünfte umgehend zu erteilen. Bei diesen Auskünften gilt die Verschwiegenheitspflicht gemäß § 26 nicht.
-(4) Ein Organ der Personalvertretung kann sich bei der Aufsichtsbehörde wegen behaupteter wiederholter Verletzungen von Bestimmungen dieses Bundesgesetzes innerhalb des letzten Jahres durch ein Organ des Dienstgebers beschweren. Jede solche Beschwerde ist von der Aufsichtsbehörde zu prüfen.
+(4) Ein Organ der Personalvertretung kann sich bei der Aufsichtsbehörde wegen behaupteter Verletzung dieses Bundesgesetzes innerhalb des letzten Jahres durch ein Organ des Dienstgebers beschweren. Jede solche Beschwerde ist von der Aufsichtsbehörde zu prüfen.
 (5) Beschwerden nach Abs. 4 sind im Wege des Zentralausschusses einzubringen. Gelangt der Zentralausschuss zu der Ansicht, dass die Beschwerde unbegründet ist, so hat er sich mit dem Dienststellen(Fach)ausschuss zu beraten. Kommt ein Einvernehmen nicht zustande, so hat der Zentralausschuss die Beschwerde an die Aufsichtsbehörde weiterzuleiten.
 (6) Das Ergebnis der Prüfung gemäß Abs. 4 ist mitzuteilen:
 - 1. den betroffenen Organen der Personalvertretung,
 - 2. dem Organ des Dienstgebers, dessen Verhalten den Gegenstand der Beschwerde bildete,
 - 3. der Leiterin oder dem Leiter der zuständigen Dienstbehörde (Personalstelle) und
 - 4. der zuständigen Bundesministerin oder dem zuständigen Bundesminister.
-(7) Kommt die Aufsichtsbehörde zu der Ansicht, dass das Organ des Dienstgebers Bestimmungen dieses Bundesgesetzes innerhalb des letzten Jahres wiederholt verletzt hat, kann der Zentralausschuss binnen sechs Wochen nach Mitteilung des Ergebnisses der Prüfung von der Leiterin oder dem Leiter der zur Dienstaufsicht über das Organ des Dienstgebers zuständigen Dienstbehörde (Personalstelle) eine schriftliche Stellungnahme über die gegenüber dem Organ des Dienstgebers, dessen Verhalten den Gegenstand der Prüfung bildete, getroffenen Maßnahmen verlangen. In dieser ist darzulegen,
+(7) Kommt die Aufsichtsbehörde zu der Ansicht, dass das Organ des Dienstgebers dieses Bundesgesetz innerhalb des letzten Jahres verletzt hat, kann der Zentralausschuss binnen sechs Wochen nach Mitteilung des Ergebnisses der Prüfung von der Leiterin oder dem Leiter der zur Dienstaufsicht über das Organ des Dienstgebers zuständigen Dienstbehörde (Personalstelle) eine schriftliche Stellungnahme über die gegenüber dem Organ des Dienstgebers, dessen Verhalten den Gegenstand der Prüfung bildete, getroffenen Maßnahmen verlangen. In dieser ist darzulegen,
 - 1. welche Maßnahmen ergriffen wurden, um künftig eine Verletzung von Vorschriften dieses Bundesgesetzes in dem im Ergebnis der Prüfung bezeichneten Bereich zu vermeiden,
 - 2. ob und welche dienstrechtlichen Maßnahmen gegenüber dem verantwortlichen Organ des Dienstgebers ergriffen wurden und
 - 3. – wenn keine Maßnahmen gemäß Z 1 oder 2 getroffen wurden – die Gründe dafür.
@@ -618,12 +618,13 @@ im Ausland verwendet, so ruht ihre oder seine Funktion für die Dauer ihrer oder
 (3) Die Mitglieder der Aufsichtsbehörde haben Anspruch auf Ersatz der Reise(Fahrt)auslagen nach Maßgabe der Reisegebührenvorschriften des Bundes. Sie haben ferner Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Vergütung, die von der Bundeskanzlerin oder vom Bundeskanzler festzusetzen ist.
 
 ## § 41c
-<!-- {"label":"§ 41c","id":"NOR40149954","since":"2014-01-01","amended_by":"BGBl. I Nr. 82/2013"} -->
+<!-- {"label":"§ 41c","id":"NOR40164088","since":"2014-08-02","amended_by":"BGBl. I Nr. 58/2014"} -->
 
 **Verfahrensvorschriften**
 § 41c. (1) Auf das aufsichtsbehördliche Verfahren gemäß § 41 Abs. 1 bis 3 ist das AVG anzuwenden.
 (2) Die Aufsichtsbehörde kann in den Fällen des § 10 Abs. 7 und des § 41 Abs. 4 zur Ermittlung des dem Gutachten oder der Beschwerde zugrunde zu legenden Sachverhaltes Auskünfte von den sachlich für die Behandlung der Angelegenheit berufenen Organen der Zentralstellen und dem zuständigen Zentralausschuss einholen und zu diesem Zweck auch Auskunftspersonen gemäß dem AVG laden.
 (3) Die Aufsichtsbehörde fasst ihre Beschlüsse mit Stimmenmehrheit. Eine Stimmenthaltung ist unzulässig.
+(4) Verfahrensleitende Anordnungen und Anordnungen, die nur zur Vorbereitung der Entscheidung dienen, trifft die oder der Vorsitzende ohne Senatsbeschluss.
 
 ## § 41d
 <!-- {"label":"§ 41d","id":"NOR40149955","since":"2014-01-01","amended_by":"BGBl. I Nr. 82/2013"} -->
@@ -650,6 +651,18 @@ im Ausland verwendet, so ruht ihre oder seine Funktion für die Dauer ihrer oder
 - 1. die Gesetzmäßigkeit der Geschäftsführung der Organe der Personalvertretung und
 - 2. die Einhaltung der Bestimmungen dieses Bundesgesetzes durch die Organe des Dienstgebers
 zu erstatten. Dieser Bericht ist von der Bundeskanzlerin oder dem Bundeskanzler im Wege der Bundesregierung dem Nationalrat vorzulegen.
+
+## § 41g
+<!-- {"label":"§ 41g","id":"NOR40164089","since":"2014-08-02","amended_by":"BGBl. I Nr. 58/2014"} -->
+
+**Eingaben an die Aufsichtsbehörde**
+§ 41g. Eingaben an die Aufsichtsbehörde unterliegen keiner Gebühr.
+
+## § 41h
+<!-- {"label":"§ 41h","id":"NOR40164090","since":"2014-08-02","amended_by":"BGBl. I Nr. 58/2014"} -->
+
+**Eingaben an das Bundesverwaltungsgericht**
+§ 41h. Beschwerden und Anträge einschließlich der Beilagen an das Bundesverwaltungsgericht in Personalvertretungsangelegenheiten nach diesem Bundesgesetz sind von der Entrichtung der Eingabengebühr gemäß § 14 Tarifpost 6 Abs. 5 Z 1 lit. b Gebührengesetz 1957, BGBl. Nr. 267/1957, in der jeweils geltenden Fassung befreit.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40149956","since":"2014-01-01","amended_by":"BGBl. I Nr. 82/2013"} -->
@@ -781,6 +794,18 @@ ist.
 **Organisatorische Maßnahmen anlässlich der Einrichtung der Personalvertretungsaufsichtsbehörde**
 § 42l. Die Maßnahmen, die für eine unverzügliche Aufnahme der Tätigkeit der Aufsichtsbehörde erforderlich sind (wie insbesondere die für die Bestellung der Mitglieder der Aufsichtsbehörde notwendigen organisatorischen und personellen Maßnahmen), können bereits mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 82/2013 getroffen werden.
 
+## § 42m
+<!-- {"label":"§ 42m","id":"NOR40164093","since":"2014-08-02","amended_by":"BGBl. I Nr. 58/2014"} -->
+
+**Übergangsbestimmungen zur Novelle BGBl. I Nr. 58/2014**
+**Weiterführung der Geschäfte**
+§ 42m. Für den Rest der gesetzlichen Tätigkeitsdauer der Personalvertretungsorgane
+- 1. bleiben die gemäß § 11 Abs. 1 Z 8 in der bis zum 31. August 2014 geltenden Fassung beim Bundesministerium für Wirtschaft, Familie und Jugend eingerichteten Fachausschüsse in ihrem bisherigen Wirkungsbereich aufrecht,
+- 2. bleibt der gemäß § 13 Abs. 1 Z 3 lit. d in der bis zum 31. August 2014 geltenden Fassung bestehende Wirkungsbereich des beim Bundesministerium für Unterricht, Kunst und Kultur eingerichteten Zentralausschusses für Beamtinnen und Beamte an den Bundesmuseen und der Österreichischen Nationalbibliothek aufrecht,
+- 3. bleiben die gemäß § 13 Abs. 1 Z 4 in der bis zum 31. August 2014 geltenden Fassung beim Bundesministerium für Wissenschaft und Forschung eingerichteten Zentralausschüsse in ihrem bisherigen Wirkungsbereich aufrecht,
+- 4. nehmen die gemäß § 13 Abs. 1 Z 6 in der bis zum 31. August 2014 geltenden Fassung beim Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft eingerichteten Zentralausschüsse die ihnen zukommenden Aufgaben weiter wahr,
+- 5. bleibt der gemäß § 13 Abs. 1 Z 7 in der bis zum 31. August 2014 geltenden Fassung beim Bundesministerium für Wirtschaft, Familie und Jugend eingerichtete Zentralausschuss in seinem bisherigen Wirkungsbereich aufrecht.
+
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40109125","since":"2009-08-19","amended_by":"BGBl. I Nr. 77/2009"} -->
 
@@ -795,7 +820,7 @@ ist.
 (2) Mit der Vollziehung des Abschnittes V ist, soweit sie nicht den Ländern obliegt, die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Kultur, sofern aber Landeslehrerinnen oder Landeslehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen betroffen sind, die Bundesministerin oder der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40160133","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 45","id":"NOR40164092","since":"2014-08-02","amended_by":"BGBl. I Nr. 58/2014"} -->
 
 **Inkrafttreten**
 § 45. (1) § 1 Abs. 2 und § 11 Abs. 1 Z 15 und 16 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
@@ -856,6 +881,7 @@ Der nach § 11 Abs. 1 Z 4 lit. b in der bisherigen Fassung eingerichtete Fachaus
 (36) In der Fassung des Bundesgesetzes BGBl. I Nr. 210/2013 treten in Kraft:
 - 1. § 42l samt Überschrift mit 24. Mai 2013,
 - 2. § 13 Abs. 1 Z 1 lit. a und die §§ 41b, 42j, 42k samt Überschriften mit 1. Jänner 2014.
+(37) § 11 Abs. 1 Z 8, § 13 Abs. 1 Z 3, 4 und 6, § 13 Abs. 2, § 15 Abs. 5 Z 1, § 15 Abs. 5a, § 20 Abs. 2, § 22 Abs. 9, § 43 und der Entfall des § 42c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2014 sowie der Entfall des § 13 Abs. 1 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 210/2013 treten mit 1. September 2014 in Kraft.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40053727","since":"2004-07-15","amended_by":"BGBl. I Nr. 76/2004"} -->
