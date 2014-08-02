@@ -176,7 +176,7 @@ nach Maßgabe von § 69 mit Ausnahme der in § 73 genannten Techniken und Instru
 § 9. Der Bundesminister für Finanzen hat bei jeder Verwaltungsgesellschaft einen Staatskommissär und dessen Stellvertreter für eine Funktionsperiode von längstens fünf Jahren zu bestellen; die Wiederbestellung ist zulässig. Die Staatskommissäre und deren Stellvertreter handeln als Organe der FMA und sind in dieser Funktion ausschließlich deren Weisungen unterworfen. § 76 Abs. 2 bis 9 BWG ist anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40155677","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 10","id":"NOR40163789","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
 
 **Allgemeine organisatorische Anforderungen**
 § 10. (1) Eine Verwaltungsgesellschaft hat
@@ -193,7 +193,8 @@ Dabei ist der Art, dem Umfang und der Komplexität der Geschäftstätigkeit der 
 (3) Die Verwaltungsgesellschaft hat angemessene Vorkehrungen zu treffen, um die Kontinuität und Regelmäßigkeit der Geschäftstätigkeit zu gewährleisten. Zu diesem Zweck hat sie geeignete und angemessene Systeme, Ressourcen und Verfahren einzurichten und sonstige angemessene Vorkehrungen zu treffen, die bei einer Unterbrechung ihrer Systeme und Verfahren gewährleisten, dass wesentliche Daten und Funktionen erhalten bleiben und Dienstleistungen und Tätigkeiten fortgeführt werden können. Sollte dies nicht möglich sein, müssen diese Daten und Funktionen rechtzeitig wieder hergestellt werden können, damit die Dienstleistungen und Tätigkeiten rechtzeitig wieder aufgenommen werden können.
 (4) Die Angemessenheit und Wirksamkeit der nach Abs. 1 bis 3 geschaffenen Systeme, internen Kontrollmechanismen und Vorkehrungen sind zu überwachen, regelmäßig zu bewerten und die zur Behebung etwaiger Mängel erforderlichen Maßnahmen sind zu ergreifen.
 (5) Verwaltungsgesellschaften, die auch zur Erbringungen von Dienstleistungen gemäß § 5 Abs. 2 Z 3 oder 4 berechtigt sind, haben weiters hinsichtlich dieser Tätigkeiten die Bestimmungen gemäß §§ 16 bis 26 und 29 bis 51, 52 Abs. 2 bis 4, 54 Abs. 1 und 94 bis 96 WAG 2007 einzuhalten. Verwaltungsgesellschaften, die auch Anteile vertreiben, die nicht von ihnen selbst verwaltet werden, haben weiters hinsichtlich dieser Tätigkeit die §§ 36, 38 bis 59 sowie 61 bis 66 WAG 2007 einzuhalten.
-(6) Verwaltungsgesellschaften haben die §§ 2, 20 bis 21, 25, 28 bis 28b, 29 bis 30, 35 bis 39, 39b, 40 bis 41, 43 bis 68, 70a, 74 bis 76, 81 bis 91, und 93 bis 93c BWG sowie Teil 2, 4 und 6 der Verordnung (EU) Nr. 575/2013 einzuhalten.
+(6) Verwaltungsgesellschaften haben die §§ 2, 20 bis 21, 28 bis 28b, 29 bis 30, 35 bis 39, 39b, 40 bis 41, 43 bis 68, 70a, 74 bis 76, 81 bis 91, und 93 bis 93c BWG sowie Teil 1, 2 und 4 der Verordnung (EU) Nr. 575/2013 einzuhalten. Die §§ 39 Abs. 3 und Abs. 4, 57 Abs. 5 und 74 Abs. 1 in Verbindung mit 74 Abs. 6 Z 3 lit. a BWG finden keine Anwendung.
+(7) (Anm.: aufgehoben durch BGBl. I Nr. 59/2014)
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40130760","since":"2011-07-01"} -->
@@ -2555,7 +2556,7 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 - 3. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR40155686","since":"2013-08-08","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 200","id":"NOR40164110","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
 
 **Inkrafttreten**
 § 200. (1) Dieses Bundesgesetz tritt mit 1. September 2011 in Kraft.
@@ -2568,7 +2569,7 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 (6) § 193 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2013 tritt mit 1. Jänner 2014 in Kraft.
 (7) § 1, § 2 Abs. 3, § 3Abs. 2 Z 19, 30 und Z 31, § 5 Abs. 2 Z 2, § 5 Abs. 5, § 6 Abs. 3, § 130, § 134 Abs. 1, § 162a, und § 195 Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2013 treten mit 22. Juli 2013 in Kraft. § 27, § 30 Abs. 5, § 46 Abs. 3, § 60 Abs. 1, § 64, § 71 Abs. 1, § 166 Abs. 1 Z 4, § 167 Abs. 1 und 6 bis 9, § 168, § 173 samt Überschrift, § 190 Abs. 1 Z 2 und 6, Abs. 2 Z 11 bis 13, Abs. 3 Z 2, Abs. 4 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2013 treten mit dem der Kundmachung folgenden Tag in Kraft. § 144 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2013 tritt mit 1. Jänner 2014 in Kraft. § 175 bis § 185 samt Überschriften und § 189 Abs. 1 Z 1 und 2 treten mit Ablauf des 21. Juli 2013 außer Kraft.
 (8) §§ 186 und 188 in der Fassung BGBl. I Nr. 135/2013 gelten erstmals für Geschäftsjahre von Kapitalanlagefonds, die nach dem 21. Juli 2013 beginnen. § 186 Abs. 1 zweiter und dritter Satz in der Fassung BGBl. I Nr. 135/2013 dürfen bereits in Geschäftsjahren angewendet werden, die nach dem 31. Dezember 2012 beginnen.
-(9) § 3 Abs. 1, § 6 Abs. 2 Z 5, § 8 Abs. 2, § 10 Abs. 6, § 74 Abs. 1, § 145 Abs. 4, § 148 Abs. 5, § 150 Abs. 1, § 151 Z 3a und 11, § 190 Abs. 7, § 191 samt Überschrift und § 196 Abs. 2 Z 2 und 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft. § 10 Abs. 7 und § 151 Z 11a in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2015 in Kraft. § 10 Abs. 6 und § 151 Z 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit Ablauf des 31. Dezember 2014 außer Kraft.
+(9) § 3 Abs. 1, § 6 Abs. 2 Z 5, § 8 Abs. 2, § 10 Abs. 6, § 74 Abs. 1, § 145 Abs. 4, § 148 Abs. 5, § 150 Abs. 1, § 151 Z 3a und 11, § 190 Abs. 7, § 191 samt Überschrift und § 196 Abs. 2 Z 2 und 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft. § 151 Z 11a in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 tritt mit 1. Jänner 2015 in Kraft. § 151 Z 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 tritt mit Ablauf des 31. Dezember 2014 außer Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40155689","since":"2013-08-08"} -->
