@@ -30,7 +30,7 @@ language_status: "official"
 (5) Wenn die FMA erkennt, dass im Bezug auf einen Rechtsträger gemäß § 1 Finanzmarktstabilitätsgesetz (FinStaG), BGBl. I Nr. 136/2008, die Voraussetzungen des § 1 FinStaG vorliegen könnten, hat sie dies dem Bundesminister für Finanzen umgehend mitzuteilen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40102194","since":"2008-10-27","amended_by":"BGBl. I Nr. 136/2008"} -->
+<!-- {"label":"§ 3","id":"NOR40163771","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
 
 **Haftung für die Tätigkeit der FMA**
 § 3. (1) Für die von Organen und Bediensteten der FMA in Vollziehung der in § 2 genannten Bundesgesetze zugefügten Schäden haftet der Bund nach den Bestimmungen des Amtshaftungsgesetzes – AHG, BGBl. Nr. 20/1949. Schäden im Sinne dieser Bestimmung sind solche, die Rechtsträgern unmittelbar zugefügt wurden, die der Aufsicht nach diesem Bundesgesetz unterliegen. Die FMA sowie deren Bedienstete und Organe haften dem Geschädigten nicht.
@@ -38,6 +38,10 @@ language_status: "official"
 (3) Hat der Bund einem Geschädigten den Schaden gemäß Abs. 1 ersetzt, so kann er von den Organen oder Bediensteten der FMA Rückersatz nach den Bestimmungen des AHG begehren.
 (4) Die FMA hat den Bund im Amtshaftungs- und Rückersatzverfahren nach den Abs. 1 und 2 in jeder zweckdienlichen Weise zu unterstützen. Sie hat insbesondere alle Informationen und Unterlagen, die das Amtshaftungs- oder Rückersatzverfahren betreffen, zur Verfügung zu stellen sowie dafür zu sorgen, dass der Bund das Wissen und die Kenntnisse der Organe und Bediensteten der FMA über die verfahrensgegenständlichen Aufsichtmaßnahmen in Anspruch nehmen kann.
 (5) Die von den der Aufsicht unterliegenden Unternehmen bestellten Abschlussprüfer sind nicht Organe im Sinne des § 1 Abs. 1 AHG, es sei denn, dass sie im gesonderten Auftrag der FMA für diese Prüfungen nach den in § 2 genannten Bundesgesetzen durchführen. Gleiches gilt für die Prüfungsorgane gesetzlich zuständiger Prüfungseinrichtungen.
+(6) Ein auf bundesgesetzlicher Regelung beruhender Ersatzanspruch aus Handlungen der FMA, ihrer Bediensteten oder ihrer Organe, die im Rahmen der Verordnung (EU) Nr. 1024/2013 zur Übertragung besonderer Aufgaben im Zusammenhang mit der Aufsicht über Kreditinstitute auf die Europäische Zentralbank, ABl. Nr. L 287 vom 29.10.2013 S. 63, tätig werden, ist in folgenden Fällen ausgeschlossen:
+- 1. Handlungen in Vollziehung einer Weisung oder Erfüllung eines Auftrages der Europäischen Zentralbank;
+- 2. Handlungen in Vorbereitung oder Durchführung von Entscheidungen der Europäischen Zentralbank;
+- 3. Zusammenarbeit, Informationsaustausch oder sonstige Unterstützung der Europäischen Zentralbank.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40020489","since":"2001-08-08"} -->
@@ -140,11 +144,11 @@ Der Bundesminister für Finanzen hat vor der Abberufung eines von der Oesterreic
 § 12. Der Aufsichtsrat hat sich eine Geschäftsordnung zu geben, die der Genehmigung des Bundesministers für Finanzen bedarf. Der Aufsichtsrat hat die Dienstverträge mit den Vorstandsmitgliedern abzuschließen und den Abschlussprüfer zu bestellen. Der Aufsichtsrat ist weiters für die Entlastung der Mitglieder des Vorstandes im Zusammenhang mit der Genehmigung des Jahresabschlusses (§ 10 Abs. 2 Z 4) zuständig.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40155644","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 13","id":"NOR40163772","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
 
 **Finanzmarktstabilitätsgremium**
 § 13. (1) Zur Stärkung der Finanzmarktstabilität, Minderung von Systemgefährdung und Reduzierung des systemischen und prozyklisch wirkenden Risikos wird beim Bundesministerium für Finanzen ein Finanzmarktstabilitätsgremium eingerichtet. Die Mitglieder und deren Stellvertreter sind durch die Bundesregierung auf Vorschlag des Bundesministers für Finanzen zu bestellen. Der Bundesminister für Finanzen hat dabei die Nominierungsrechte gemäß Abs. 4 zu beachten.
-(2) Für die Zwecke der §§ 13 bis 13b und des § 44c Nationalbankgesetzes – NBG, BGBl. Nr. 184/2013 gilt als:
+(2) Für die Zwecke der §§ 13 bis 13b dieses Bundesgesetzes und des § 44c des Nationalbankgesetzes 1984, BGBl. Nr. 50/1984, gilt als:
 - 1. systemisches Risiko: Risiko gemäß § 2 Z 41 BWG;
 - 2. prozyklisch wirkendes Risiko: Risiko im Sinne von Art. 136 der Richtlinie 2013/36/EU;
 - 3. Bestandsgefährdung: Risiko gemäß § 22 Abs. 1 BWG;
@@ -364,9 +368,9 @@ nicht rechtzeitig nach, so kann die FMA dem Unternehmen oder der sonstigen Perso
 (2) Nach anderen als in Abs. 1 genannten Bundesgesetzen bestehende Vorschriften über das Berufsgeheimnis bleiben von den Bestimmungen dieses Bundesgesetzes unberührt.
 
 ## § 22c
-<!-- {"label":"§ 22c","id":"NOR40155650","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 22c","id":"NOR40163773","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
 
-§ 22c. (1) Die FMA kann Maßnahmen oder Sanktionen, die wegen Verstößen gegen § 66 Abs. 1 ZaDiG, § 67 Abs. 11 ZaDiG, § 29 Abs. 1, 3, 4 Z 3 und Abs. 11 E-Geldgesetz 2010, § 60 Abs. 1 Z 1 AIFMG, § 94 Abs. 1 WAG 2007 und § 95 Abs. 10 WAG 2007, § 48 Abs. 1 Z 1 und Abs. 6 BörseG, § 47 PKG, § 108a Abs. 3 VAG und § 110 VAG gesetzt wurden, nur nach Maßgabe der Z 1 bis 3 beauskunften oder öffentlich bekannt geben.
+§ 22c. (1) Die FMA kann Maßnahmen oder Sanktionen, die wegen Verstößen gemäß § 98 Abs. 1a BWG, § 66 Abs. 1 ZaDiG, § 67 Abs. 11 ZaDiG, § 29 Abs. 1, 3, 4 Z 3 und Abs. 11 E-Geldgesetz 2010, § 60 Abs. 1 Z 1 AIFMG, § 94 Abs. 1 WAG 2007 und § 95 Abs. 10 WAG 2007, § 48 Abs. 1 Z 1 und Abs. 6 BörseG, § 47 PKG, § 108a Abs. 3 VAG und § 110 VAG gesetzt wurden, nur nach Maßgabe der Z 1 bis 3 beauskunften oder öffentlich bekannt geben.
 - 1. Im Falle einer Amtshandlung in einem laufenden Verfahren hat die FMA die Nennung der Namen der betroffenen Beteiligten zu unterlassen, es sei denn, diese sind bereits öffentlich bekannt oder es besteht ein überwiegendes Interesse der Öffentlichkeit an der Kenntnis dieser Namen.
 - 2. Im Falle der Verhängung einer Sanktion kann die FMA die Namen der Personen oder Unternehmen, gegen die die Sanktion verhängt wurde, die Namen der Unternehmen, für die Personen verantwortlich sind, gegen die eine Sanktion verhängt wurde, sowie die verhängte Sanktion beauskunften oder veröffentlichen. Als Sanktionen im Sinne dieser Bestimmung gelten alle von der FMA nach Abschluss eines Verfahrens mit Bescheid gesetzten Rechtsakte.
 - 3. Die FMA hat von der Erteilung einer Auskunft über Amtshandlungen oder einer diesbezüglichen Veröffentlichung abzusehen, wenn
