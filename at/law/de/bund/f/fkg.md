@@ -238,6 +238,12 @@ Die nicht konsolidierten Unternehmen des Finanzkonglomerates sind auf Grund eine
 (7) Benötigt die FMA Informationen, die im Einklang mit den Branchenvorschriften bereits einer anderen zuständigen Behörde eines anderen Vertragsstaates erteilt wurden, so hat sie sich – soweit möglich – an diese Behörde zu wenden, um die mehrfache Anforderung von Auskünften durch die an der Beaufsichtigung beteiligten Behörden zu vermeiden.
 (8) Die FMA hat für die Zwecke der zusätzlichen Beaufsichtigung mit dem Gemeinsamen Ausschuss der Europäischen Aufsichtsbehörden zusammenzuarbeiten und dem Gemeinsamen Ausschuss der Europäischen Aufsichtsbehörden gemäß dem in Art. 35 der Verordnung (EU) Nr. 1093/2010, der Verordnung (EU) Nr. 1094/2010 und der Verordnung (EU) Nr. 1095/2010 vorgesehenen Verfahren alle für die Ausführung ihrer Aufgaben erforderlichen Informationen zur Verfügung zu stellen. Die FMA hat als die für die zusätzliche Beaufsichtigung zuständige Behörde dem Gemeinsamen Ausschuss der Europäischen Aufsichtsbehörden die in § 11 Abs. 4 und § 12 Abs. 3 Z 1 genannten Informationen mitzuteilen.
 
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR40163769","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
+
+**Aufsicht durch die Europäische Zentralbank – einheitlicher Aufsichtsmechanismus**
+§ 12a. Die FMA hat die ihr mit diesem Bundesgesetz übertragenen Aufgaben, Befugnisse und Pflichten nur soweit wahrzunehmen, als deren Ausübung aufgrund der Bestimmungen der Verordnung (EU) Nr. 1024/2013 zur Übertragung besonderer Aufgaben im Zusammenhang mit der Aufsicht über Kreditinstitute auf die Europäische Zentralbank, ABl. Nr. L 287 vom 29.10.2013 S. 63, nicht der Europäischen Zentralbank vorbehalten ist.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40119908","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
@@ -304,9 +310,10 @@ Die nicht konsolidierten Unternehmen des Finanzkonglomerates sind auf Grund eine
 § 19. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 13 Abs. 3 zweiter bis fünfter Satz und Abs. 4 der Bundesminister für Justiz, hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40053608","since":"2005-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40163768","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
 
-§ 20. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes bestimmt ist, in ihrer jeweils geltenden Fassung anzuwenden.
+§ 20. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nicht anderes bestimmt ist, in ihrer jeweils geltenden Fassung anzuwenden.
+(2) Soweit in diesem Bundesgesetz auf die Richtlinie 2002/87/EG verwiesen wird, so ist, sofern nicht Anderes angeordnet ist, die Richtlinie 2002/87/EG über die zusätzliche Beaufsichtigung der Kreditinstitute, Versicherungsunternehmen und Wertpapierfirmen eines Finanzkonglomerats und zur Änderung der Richtlinien 73/239/EWG, 79/267/EWG, 92/49/EWG, 92/96/EWG, 93/6/EWG und 93/22/EWG des Rates und der Richtlinien 98/78/EG und 2000/12/EG, ABl. Nr. L 35 vom 11.02.2003 S. 1, zuletzt geändert durch die Richtlinie 2013/36/EU, ABl. Nr. L 176 vom 27.06.2013 S. 338, anzuwenden.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40155639","since":"2013-08-08"} -->
