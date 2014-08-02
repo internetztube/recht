@@ -5312,6 +5312,12 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 **Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 28/2014**
 § 354. Die §§ 86 Abs. 5 lit. e und 94a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2014 treten mit 1. Juli 2015 in Kraft.
 
+## § 355
+<!-- {"label":"§ 355","id":"NOR40164107","since":"2014-08-02","amended_by":"BGBl. I Nr. 56/2014"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 56/2014**
+§ 355. § 128 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2014 tritt mit 1. Juli 2014 in Kraft.
+
 ## § 356
 <!-- {"label":"§ 356","id":"NOR40167798","since":"2014-01-14","amended_by":"BGBl. I Nr. 2/2015"} -->
 
