@@ -1252,7 +1252,7 @@ Alle Vorhaben müssen solche sein, die sich deutlich von Vorhaben im Rahmen des 
 (6) Soweit in diesem Bundesgesetz nicht Anderes bestimmt ist, bleiben das Mediengesetz, BGBl. Nr. 314/1981, und das E-Commerce-Gesetz, BGBl. I Nr. 152/2001, sowie die Werbebestimmungen des Arzneimittelgesetzes, BGBl. Nr. 185/1983, des Medizinproduktegesetzes, BGBl. Nr. 657/1996, und die in den Rechtsvorschriften für die Ausübung von Gesundheitsberufen bestehenden Werbebeschränkungen unberührt.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40163063","since":"2014-07-10","amended_by":"BGBl. I Nr. 46/2014"} -->
+<!-- {"label":"§ 49","id":"NOR40164079","since":"2014-08-02","amended_by":"BGBl. I Nr. 55/2014"} -->
 
 **In-Kraft-Treten**
 § 49. (1) Der Titel und die Bestimmungen des § 20a, § 21 Abs. 1 Z 2, 3 und 5, § 22 Abs. 1 erster Satz und Abs. 2, § 23 Abs. 2 Z 2, 3 und 10, § 24, § 26, § 28, § 29b, § 30 Abs. 1 Z 2, § 44 und § 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2001 treten mit 1. August 2001 in Kraft.
@@ -1269,6 +1269,7 @@ Alle Vorhaben müssen solche sein, die sich deutlich von Vorhaben im Rahmen des 
 (12) § 4b, § 6b, § 12, § 20, § 26, § 28 und § 29 in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2013 treten mit 1. Jänner 2014 in Kraft.
 (13) § 28 Abs. 6, § 29 Abs. 6 und § 30 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2014 treten am 15. April 2014 in Kraft.
 (14) § 50 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 tritt am 1. Jänner 2015 in Kraft.
+(15) § 31 Abs. 17a, § 36 Abs. 1 Z 3 lit. b und § 39c in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2014 treten mit 1. August 2014 in Kraft und sind erstmals auf das Kalenderjahr 2014 anzuwenden.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40119521","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
