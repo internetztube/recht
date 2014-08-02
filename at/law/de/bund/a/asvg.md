@@ -10553,6 +10553,12 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 (2) § 669 Abs. 7 tritt mit Ablauf des 31. Dezember 2014 außer Kraft.
 (3) § 460c zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 ist auf BezieherInnen von Leistungen, für die nach dem Pensionsrecht der Dienstordnungen keine kollektivvertragliche Pensionseinkommensgrenze gilt, so anzuwenden, dass an die Stelle der Prozentsätze von 50% und 80% die Prozentsätze von 35% und 70% sowie an die Stelle der Prozentsätze von 3,3%, 4,5% und 9,0% die Prozentsätze von 3,5%, 5,0% und 10% treten.
 
+## § 686
+<!-- {"label":"§ 686","id":"NOR40164105","since":"2014-08-02","amended_by":"BGBl. I Nr. 56/2014"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 56/2014**
+§ 686. § 252 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2014 tritt mit 1. Juli 2014 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
