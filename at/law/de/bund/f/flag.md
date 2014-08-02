@@ -135,7 +135,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 § 7. Für ein Kind wird Familienbeihilfe nur einer Person gewährt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40162117","since":"2014-07-01","amended_by":"BGBl. I Nr. 35/2014"} -->
+<!-- {"label":"§ 8","id":"NOR40163691","since":"2014-08-02","amended_by":"BGBl. I Nr. 53/2014"} -->
 
 § 8. (1) Der einer Person zustehende Betrag an Familienbeihilfe bestimmt sich nach der Anzahl und dem Alter der Kinder, für die ihr Familienbeihilfe gewährt wird.
 (2) Die Familienbeihilfe beträgt monatlich
@@ -162,6 +162,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 - 3. (Anm.: tritt mit 1.1.2018 in Kraft)
 (5) Als erheblich behindert gilt ein Kind, bei dem eine nicht nur vorübergehende Funktionsbeeinträchtigung im körperlichen, geistigen oder psychischen Bereich oder in der Sinneswahrnehmung besteht. Als nicht nur vorübergehend gilt ein Zeitraum von voraussichtlich mehr als drei Jahren. Der Grad der Behinderung muß mindestens 50 vH betragen, soweit es sich nicht um ein Kind handelt, das voraussichtlich dauernd außerstande ist, sich selbst den Unterhalt zu verschaffen. Für die Einschätzung des Grades der Behinderung sind § 14 Abs. 3 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, in der jeweils geltenden Fassung, und die Verordnung des Bundesministers für Arbeit, Soziales und Konsumentenschutz betreffend nähere Bestimmungen über die Feststellung des Grades der Behinderung (Einschätzungsverordnung) vom 18. August 2010, BGBl. II Nr. 261/2010, in der jeweils geltenden Fassung anzuwenden. Die erhebliche Behinderung ist spätestens nach fünf Jahren neu festzustellen, soweit nicht Art und Umfang eine Änderung ausschließen.
 (6) Der Grad der Behinderung oder die voraussichtlich dauernde Unfähigkeit, sich selbst den Unterhalt zu verschaffen, ist durch eine Bescheinigung des Bundesamtes für Soziales und Behindertenwesen auf Grund eines ärztlichen Sachverständigengutachtens nachzuweisen. Die diesbezüglichen Kosten sind aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu ersetzen.
+(6a) Für eine Person, bei der eine dauernde Erwerbsunfähigkeit nach § 2 Abs. 1 lit. c festgestellt wurde, besteht kein Anspruch auf die erhöhte Familienbeihilfe, wenn sie in einem Kalenderjahr ein Einkommen bezieht, das die in § 5 Abs. 1 festgelegte Grenze übersteigt. Wenn das Einkommen in einem nachfolgenden Kalenderjahr unter der in § 5 Abs. 1 festgelegten Grenze liegt, lebt der Anspruch auf die erhöhte Familienbeihilfe wieder auf. Wenn die Erwerbsunfähigkeit nach § 2 Abs. 1 lit. c als Dauerzustand festgestellt wurde, ist kein weiteres Sachverständigengutachten erforderlich.
 (7) Die Abs. 4 bis 6 gelten sinngemäß für Vollwaisen, die gemäß § 6 Anspruch auf Familienbeihilfe haben.
 (8) Für jedes Kind, das in einem Kalenderjahr das 6. Lebensjahr bereits vollendet hat oder vollendet und das 16. Lebensjahr noch nicht vollendet hat, erhöht sich die Familienbeihilfe für den September dieses Kalenderjahres um 100 €.
 
@@ -1115,7 +1116,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40162508","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 55","id":"NOR40163690","since":"2014-08-02","amended_by":"BGBl. I Nr. 53/2014"} -->
 
 § 55. (1) Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
 (2) §§ 39i und 39m Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2006 treten mit 1. Jänner 2006 in Kraft.
@@ -1177,6 +1178,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 - a) § 11 Abs. 1 und § 30e Abs. 1 dritter Satz sind mit der Maßgabe anzuwenden, dass die monatliche Auszahlung der Familienbeihilfe und der Schulfahrtbeihilfe erstmalig im September 2014 erfolgt.
 - b) § 39 Abs. 2 lit. e tritt mit 31. Dezember 2013 außer Kraft.
 - c) § 39g Abs. 3 und § 39k Abs. 2 treten mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft.
+(29) § 8 Abs. 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2014 tritt mit dem der Veröffentlichung dieses Bundesgesetzes folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161582","since":"1994-07-13"} -->
