@@ -13,12 +13,12 @@ language_status: "official"
 # Erstellung von Indizes der Preisentwicklung von Importen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40085182","since":"2007-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40164182","since":"2014-08-05","amended_by":"BGBl. II Nr. 191/2014"} -->
 
 **Anordnung zur Erstellung von Preisindizes**
 § 1. Die Bundesanstalt Statistik Österreich (Bundesanstalt) hat zur Erfüllung der Verpflichtungen Österreichs auf Grund
 - 1. der Verordnung (EG) Nr. 1165/98 über Konjunkturstatistiken und
-- 2. der Verordnung (EG) Nr. 2223/96 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Gemeinschaft
+- 2. der Verordnung (EU) Nr. 549/2013 zum Europäischen System Volkswirtschaftlicher Gesamt-rechnungen auf nationaler und regionaler Ebene in der Europäischen Union
 Preiserhebungen durchzuführen und Indizes der Importpreise zu erstellen.
 
 ## § 2
@@ -115,24 +115,11 @@ die Tätigkeiten gemäß Abs. 2 verrichten.
 (6) Die Veröffentlichungstermine für den Importpreisindex sind bis 31. Dezember des der Veröffentlichung des Indizes vorangehenden Jahres der Öffentlichkeit bekannt zu geben.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40109676","since":"2009-09-01","amended_by":"BGBl. II Nr. 276/2009"} -->
+<!-- {"label":"§ 12","id":"NOR40164183","since":"2014-08-05","amended_by":"BGBl. II Nr. 191/2014"} -->
 
 **Kostenersatz**
-§ 12. (1) Der Bundesanstalt gebührt ein zusätzlicher jährlicher Kostenersatz in folgender Höhe:
-- 1. im Jahr 2009: 263 099 Euro;
-- 2. im Jahr 2010: 270 992 Euro;
-- 3. im Jahr 2011: 279 122 Euro;
-- 4. im Jahr 2012: 287 495 Euro;
-- 5. im Jahr 2013: 296 120 Euro.
-(2) Im Jahr 2013 sind die Kosten für die Durchführung der Statistik nach dieser Verordnung einer Evaluierung zu unterziehen und für die Erhebungsjahre ab 2014 neu festzulegen. Erfolgt bis zum Jahr 2014 keine Neufestlegung, gilt für das Jahr 2014 und die Folgejahre der Kostenersatz gemäß Abs. 1 Z 5. Dementsprechend gilt auch die Regelung gemäß Abs. 4 weiter.
-(3) Die Bundesanstalt ist verpflichtet, bei der Europäischen Union alle möglichen Zuwendungen für die Durchführung der Statistiken nach dieser Verordnung in Anspruch zu nehmen. Der Kostenersatz reduziert sich jeweils um den Betrag, den die Bundesanstalt von der Europäischen Union erhält.
-(4) Der Anspruch auf Kostenersatz besteht gegenüber dem Bundesminister für Wirtschaft, Familie und Jugend sowie dem Bundesminister für Finanzen in folgender Höhe:
-| BMWFJ | BMF |
-| 2009 | 88 230 Euro | 174 869 Euro |
-| 2010 | 90 877 Euro | 180 115 Euro |
-| 2011 | 93 603 Euro | 185 519 Euro |
-| 2012 | 96 411 Euro | 191 084 Euro |
-| 2013 | 99 304 Euro | 196 816 Euro |
+§ 12. (1) Der Bundesanstalt gebührt ein zusätzlicher jährlicher Kostenersatz für das Jahr 2014 in der Höhe von 305.003 Euro. Der Anspruch auf Kostenersatz besteht gegenüber dem Bundesministerium für Wissenschaft, Forschung und Wirtschaft in der Höhe von 102.283 Euro und gegenüber dem Bundesministerium für Finanzen in der Höhe von 202.720 Euro. Die Beträge für das Jahr 2014 sind für die Folgejahre bis zum Jahr 2017 jährlich mit 3% zu valorisieren und gegebenenfalls auf volle Euro zu runden. Im Jahr 2017 sind die Kosten für die Durchführung der Statistik nach dieser Verordnung einer Evaluierung zu unterziehen und für die Erhebungsjahre ab 2018 neu festzulegen.
+(2) Die Bundesanstalt ist verpflichtet, bei der Europäischen Union alle möglichen Zuwendungen für die Durchführung der Statistiken nach dieser Verordnung in Anspruch zu nehmen. Der Kostenersatz reduziert sich jeweils um den Betrag, den die Bundesanstalt von der Europäischen Union erhält.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40085194","since":"2007-01-01"} -->
@@ -141,18 +128,17 @@ die Tätigkeiten gemäß Abs. 2 verrichten.
 § 13. Soweit in dieser Verordnung personenbezogene Bezeichnungen verwendet werden, gilt die gewählte Form für beide Geschlechter.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40109677","since":"2009-09-01","amended_by":"BGBl. II Nr. 276/2009"} -->
+<!-- {"label":"§ 14","id":"NOR40164184","since":"2014-08-05","amended_by":"BGBl. II Nr. 191/2014"} -->
 
 **Verweisungen**
-§ 14. Soweit in dieser Verordnung auf andere Rechtvorschriften verwiesen wird, sind diese in folgenden Fassungen anzuwenden:
-- 1. Verordnung (EG) Nr. 1165/98 über Konjunkturstatistiken, ABl. Nr. L 162 vom 05.06.1998 S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 1178/2008, ABl. Nr. L 319 vom 29.11.2008 S. 16;
-- 2. Verordnung (EG) Nr. 2223/96 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Gemeinschaft, ABl. Nr. L 310 vom 30.11.1996 S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 1392/2007, ABl. Nr. L 324 vom 10.12.2007 S. 1;
-- 3. Verordnung (EWG) Nr. 696/93 betreffend die statistischen Einheiten für die Beobachtung und Analyse der Wirtschaft in der Gemeinschaft, ABl. Nr. L 76 vom 30.03.1993 S. 1, in der Fassung der Verordnung (EG) Nr. 1137/2008, ABl. Nr. L 311 vom 21.11.2008 S. 1;
-- 4. Verordnung (EWG) Nr. 2658/87 über die zolltarifliche und statistische Nomenklatur sowie den Gemeinsamen Zolltarif, ABl. Nr. L 256 vom 07.09.1987 S. 1, in der Fassung der Verordnung (EG) Nr. 1138/2008, ABl. Nr. L 308 vom 19.11.2008 S. 1;
-- 5. Verordnung (EG) Nr. 1503/2006 zur Durchführung und Änderung der Verordnung (EG) Nr. 1165/98 über Konjunkturstatistiken im Hinblick auf die Definition der Variablen, die Liste der Variablen und die Häufigkeit der Datenerstellung, ABl. Nr. L 281 vom 12.10.2006 S. 15, in der Fassung der Verordnung (EG) Nr. 1178/2008, ABl. Nr. L 319 vom 29.11.2008 S. 16;
-- 6. Bundesstatistikgesetz 2000, BGBl. I Nr. 163/1999, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 92/2007;
-- 7. Körperschaftsteuergesetz 1988 – KStG 1988, BGBl. Nr. 401, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 52/2009;
-- 8. Handelsstatistisches Gesetz 1995 – HStG 1995, BGBl. Nr. 173, in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2004.
+§ 14. Soweit in dieser Verordnung auf andere Rechtvorschriften verwiesen wird, sind diese in folgender Fassung anzuwenden:
+- 1. Verordnung (EG) Nr. 1165/98 über Konjunkturstatistiken, ABl. Nr. L 162 vom 05.06.1998 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 461/2012, ABl. Nr. L 142 vom 01.06.2012 S. 26;
+- 2. Verordnung (EU) Nr. 549/2013 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Union, ABl. Nr. L 174 vom 26.06.2013 S. 1;
+- 3. Verordnung (EWG) Nr. 696/93 betreffend die statistischen Einheiten für die Beobachtung und Analyse der Wirtschaft in der Gemeinschaft, ABl. Nr. L 76 vom 30.03.1993 S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 1137/2008, ABl. Nr. L 311 vom 21.11.2008 S. 1;
+- 4. Verordnung (EWG) Nr. 2658/87 über die zolltarifliche und statistische Nomenklatur sowie den Gemeinsamen Zolltarif, ABl. Nr. L 256 vom 07.09.1987 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 1326/2013, ABl. Nr. L 334 vom 13.12.2013 S. 4;
+- 5. Verordnung (EG) Nr. 1503/2006 zur Durchführung und Änderung der Verordnung (EG) Nr. 1165/98 des Rates über Konjunkturstatistiken im Hinblick auf die Definition der Variablen, die Liste der Variablen und die Häufigkeit der Datenerstellung, ABl. Nr. L 281 vom 12.10.2006 S. 15, zuletzt geändert durch die Verordnung (EU) Nr. 461/2012, ABl. Nr. L 142 vom 01.06.2012 S. 26;
+- 6. Körperschaftsteuergesetz 1988, BGBl. Nr. 401/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014;
+- 7. Handelsstatistisches Gesetz 1995 – HStG 1995, BGBl. Nr. 173, in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2004.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40109678","since":"2009-09-01","amended_by":"BGBl. II Nr. 276/2009"} -->
