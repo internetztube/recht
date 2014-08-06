@@ -54,14 +54,14 @@ Die Leistung von Einsätzen nach dieser Verordnung erfolgt
 - 3. Unterstützung der Einsatzleitung.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG12005530","since":"1995-12-29"} -->
+<!-- {"label":"§ 4","id":"LBG40016286","since":"2014-08-06","amended_by":"LGBl. Nr. 34/2014"} -->
 
 **Alarmplan, Alarmierungsordnung**
 **§ 4**
 (1) Für jede Gemeinde (für jeden Ortsverwaltungsteil und jeden Stadtbezirk) sind vom Orts-(Stadt-)feuerwehrkommandanten ein Alarmplan und eine Alarmierungsordnung auszuarbeiten.
 (2) Durch den Alarmplan ist sicherzustellen, daß im Einsatzfall außer der Feuerwehr auch Behörden, Hilfs- und Rettungsdienste, Unternehmen sowie Einzelpersonen, die im Einsatzfall benötigt werden, rasch alarmiert werden können.
 (3) In der Alarmierungsordnung ist festzulegen, welche Feuerwehren, Behörden, Hilfs- und Rettungsdienste, Unternehmen und Einzelpersonen entsprechend der Einsatzart und Alarmstufe zu alarmieren sind.
-(4) Für Einsätze, bei denen besonders große Gefahren für Menschen, Tiere oder Sachwerte zu erwarten sind oder bei denen die Tätigkeit der Einsatzkräfte besonders schwierig ist (z. B. Objekte der Risikogruppe [§ 7 Feuerbeschauordnung, LGBl. Nr. 87/1995], gefährliche Substanzen) sind vom örtlich zuständigen Orts-(Stadt-)feuerwehrkommandanten Sonderalarmpläne und Sonderalarmierungsordnungen zu erstellen.
+(4) Für Einsätze, bei denen besonders große Gefahren für Menschen, Tiere oder Sachwerte zu erwarten sind oder bei denen die Tätigkeit der Einsatzkräfte besonders schwierig ist (zB Objekte mit hohem brandschutztechnischem Risiko gemäß § 9 Abs. 5 Z 3 Burgenländisches Kehrgesetz, LGBl. Nr. 15/2007, in der Fassung des Gesetzes LGBl. Nr. 24/2014, gefährliche Substanzen) sind vom örtlich zuständigen Orts-(Stadt-)feuerwehrkommandanten Sonderalarmpläne und Sonderalarmierungsordnungen zu erstellen.
 (5) Für Einsätze, die über das Gemeindegebiet hinausgehen (z. B. Autobahnen, Gewässer) und für die die Erstellung von Sonderalarmplänen und Sonderalarmierungsordnungen nach Abs. 4 notwendig ist, sind diese vom nächsthöheren, örtlich zuständigen Feuerwehrkommandanten (Abschnitts-, Bezirks-, Landesfeuerwehrkommandant) zu erstellen.
 
 ## § 5
@@ -282,11 +282,12 @@ im Anlaßfall
 Wenn Funktionen nach dieser Verordnung von Frauen ausgeübt werden, so kann die weibliche Form der Bezeichnung, die für die jeweilige Funktion vorgesehen ist, verwendet werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG12005552","since":"1995-12-29"} -->
+<!-- {"label":"§ 26","id":"LBG40016287","since":"2014-08-06","amended_by":"LGBl. Nr. 34/2014"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 **§ 26**
-Mit Inkrafttreten dieser Verordnung treten außer Kraft:
+(1) Mit Inkrafttreten dieser Verordnung treten außer Kraft:
 - 1. die Feuerschutzverordnung, LGBl. Nr. 66/1935;
 - 2. die Feuerwehrorganisationsverordnung, LGBl. Nr. 65/1935;
 - 3. die Verordnung der Burgenländischen Landesregierung über die Verwendung der Ortsfeuerwehren, LGBl. Nr. 5/1937.
+(2) § 4 Abs. 4 in der Fassung der Verordnung LGBl. Nr. 34/2014 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
