@@ -43,7 +43,7 @@ language_status: "official"
 § 5. Die Gebühr ist auch dann zu entrichten, wenn die bei der in Betracht kommenden Tarifpost angegebenen Rechtsvorschriften zwar geändert wurden, die gebührenpflichtige Tätigkeit jedoch ihrem Wesen und Inhalt nach unverändert geblieben ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40160303","since":"2013-12-21","amended_by":"BGBl. II Nr. 486/2013"} -->
+<!-- {"label":"§ 6","id":"NOR40173506","since":"2014-08-06","amended_by":"BGBl. II Nr. 219/2015"} -->
 
 § 6. (1) Diese Verordnung tritt mit 1. Juli 2004 in Kraft. Sie ist auf zum Zeitpunkt ihres In-Kraft-Tretens anhängige Verwaltungsverfahren nicht anzuwenden.
 (2) Z 9, Z 51a, Z 52, Z 52a sowie die Z 73 bis 76 im 2. Teil 2. Abschnitt in der Fassung der Verordnung BGBl. II Nr. 234/2005 treten mit 10. August 2005 in Kraft.
@@ -55,6 +55,7 @@ language_status: "official"
 (8) Teil 2 Abschnitt 2 Z 9y, Z 9z und Z 10a in der Fassung der Verordnung BGBl. II Nr. 211/2012 treten mit 30. Juni 2012 in Kraft. Teil 2 Abschnitt 2 Z 73 bis 75 in der Fassung der Verordnung BGBl. II Nr. 211/2012 treten mit 1. September 2012 in Kraft.
 (9) Teil 2 Abschnitt 2 Z 21 bis 23, Z 25, Z 30a bis 30c, Z 31b, Z 32f, Z 32g, Z 33l bis 33v und Z 64 in der Fassung der Verordnung BGBl. II Nr. 225/2013 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. Teil 2 Abschnitt 2 Z 14 bis 16 im treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
 (10) Teil 2 Abschnitt 2 in der Fassung der Verordnung BGBl. II Nr. 486/2013 tritt am 1. Jänner 2014 in Kraft.
+(12) 1. Teil § 3 Abs. 1 sowie 2. Teil 2. Abschnitt TP I.B.1., I.C.1., I.F.1. und I.G.1., TP 1.H.1. und I.H.2. samt Überschrift, TP III.A.1., III.B.1., III.C.1., III.D.1., III.F.1. und III.H.1., TP III.J.1. bis III.J.14. samt Überschrift und schließlich TP IV.A.1. in der Fassung der Verordnung BGBl. II Nr. 219/2015 treten mit 1. August 2015 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40160304","since":"2014-01-01","amended_by":"BGBl. II Nr. 486/2013"} -->
