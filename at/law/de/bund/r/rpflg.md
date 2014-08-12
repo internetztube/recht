@@ -471,7 +471,7 @@ language_status: "official"
 § 44. (Anm.: Änderung des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896)
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40147070","since":"2013-01-12","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 45","id":"NOR40163895","since":"2014-08-12","amended_by":"BGBl. I Nr. 69/2014"} -->
 
 **Inkrafttreten**
 § 45. (1) Dieses Bundesgesetz tritt am 1. Jänner 1986 in Kraft.
@@ -482,6 +482,7 @@ language_status: "official"
 (6) Die §§ 2, 16, 19 und 46 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2009 treten mit 1. April 2009 in Kraft. § 19 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2009 ist anzuwenden, wenn der Antrag auf Erlassung der einstweiligen Verfügung nach dem 31. März 2009 bei Gericht eingelangt ist.
 (7) § 5 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft. Die §§ 11 und 20 Abs. 2 in der Fassung des genannten Bundesgesetzes treten mit 1. Mai 2011 in Kraft. § 11 ist in der Fassung des Budgetbegleitgesetzes 2011 anzuwenden, wenn das Datum der Entscheidung erster Instanz nach dem 30. April 2011 liegt. § 20 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2011 ist in Einziehungsverfahren anzuwenden, die nach dem 30. April 2011 eingeleitet werden.
 (8) § 19 Abs. 2 Z 2 in der Fassung des Kindschafts- und Namensrechts-Änderungsgesetzes 2013, BGBl. I Nr. 15/2013, tritt mit 1. Februar 2013 in Kraft.
+(9) § 19 in der Fassung der EO-Nov. 2014, BGBl. I Nr. 69/2014 tritt mit 1. Jänner 2015 in Kraft; die Bestimmung ist anzuwenden, wenn der verfahrenseinleitende Schriftsatz nach dem 31. Dezember 2014 bei Gericht einlangt.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40105093","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
