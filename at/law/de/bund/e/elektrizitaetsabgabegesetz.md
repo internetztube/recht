@@ -13,32 +13,33 @@ language_status: "official"
 # Elektrizitätsabgabegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40043786","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 1","id":"NOR40163386","since":"2014-08-12","amended_by":"BGBl. I Nr. 64/2014"} -->
 
 **Steuerbare Vorgänge, Steuergebiet**
 § 1. (1) Der Elektrizitätsabgabe unterliegen
-- 1. die Lieferung von elektrischer Energie im Steuergebiet, ausgenommen an Elektrizitätsunternehmen im Sinne des § 7 Z 8 des Elektrizitätswirtschafts- und -organisationsgesetzes (ElWOG) und an sonstige Wiederverkäufer, soweit die elektrische Energie zur Weiterlieferung bestimmt ist,
+- 1. die Lieferung von elektrischer Energie im Steuergebiet, ausgenommen an Elektrizitätsunternehmen im Sinne des § 7 Abs. 1 Z 11 des Elektrizitätswirtschafts- und-organisationsgesetzes 2010 – ElWOG 2010, BGBl. I Nr. 110/2010 in der jeweils geltenden Fassung, und an sonstige Wiederverkäufer, soweit die elektrische Energie zur Weiterlieferung bestimmt ist,
 - 2. der Verbrauch von elektrischer Energie durch Elektrizitätsunternehmen sowie der Verbrauch von selbst hergestellter oder in das Steuergebiet verbrachter elektrischer Energie im Steuergebiet.
 (2) Die Lieferung im Sinne des Abs. 1 Z 1 erfolgt an dem Ort, an dem der Empfänger über die elektrische Energie verfügen kann.
 (3) Steuergebiet im Sinne dieses Bundesgesetzes ist das Bundesgebiet, ausgenommen das Gebiet der Ortsgemeinden Jungholz (Tirol) und Mittelberg (Vorarlberg).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40072286","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
+<!-- {"label":"§ 2","id":"NOR40163387","since":"2014-08-12","amended_by":"BGBl. I Nr. 64/2014"} -->
 
 **Steuerbefreiungen**
 § 2. Von der Abgabe sind befreit:
-- 1. Elektrizitätserzeuger, die die elektrische Energie für den Eigenbedarf erzeugen, wenn die Erzeugung pro Jahr nicht größer als 5 000 kWh ist,
-- 2. elektrische Energie, soweit sie für die Erzeugung und Fortleitung von elektrischer Energie, von Erdgas oder von Mineralöl verwendet wird.
+  - 1. a) Elektrizitätserzeuger, wenn die selbst erzeugte Menge elektrischer Energie, die nicht in das Netz eingespeist, sondern selbst verbraucht wird, nicht größer als 5 000 kWh pro Jahr ist;
+  - b) Elektrizitätserzeuger, soweit die aus erneuerbaren Primärenergieträgern selbst erzeugte elektrische Energie nicht in das Netz eingespeist, sondern selbst verbraucht wird, für die jährlich nachweisbar selbst verbrauchte elektrische Energie bis zu einer Menge von 25 000 kWh pro Jahr;
+- 2. elektrische Energie, soweit sie für die Erzeugung und Fortleitung von elektrischer Energie, von Erdgas oder von Mineralöl verwendet wird;
 - 3. elektrische Energie, soweit sie für nichtenergetische Zwecke verwendet wird. Die Befreiung erfolgt im Wege einer Vergütung an denjenigen, der die elektrische Energie verwendet. Für das Vergütungsverfahren sind die Regelungen des Energieabgabenvergütungsgesetzes anzuwenden, wobei die Vergütung auch monatlich erfolgen kann.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40043789","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 3","id":"NOR40163388","since":"2014-08-12","amended_by":"BGBl. I Nr. 64/2014"} -->
 
 **Abgabenschuldner**
 § 3. (1) Abgabenschuldner ist
 - 1. im Falle des § 1 Abs. 1 Z 1 der Lieferer der elektrischen Energie,
 - 2. im Falle des § 1 Abs. 1 Z 2 derjenige, der die elektrische Energie verbraucht.
-(2) Wird bei der Lieferung von elektrischer Energie im Steuergebiet (§ 1 Abs. 1 Z 1), beim Verbrauch von selbst hergestellter elektrischer Energie oder bei der Verbringung der elektrischen Energie in das Steuergebiet (§ 1 Abs. 1 Z 2) das Leitungsnetz eines oder mehrerer Netzbetreiber im Sinne des § 7 Z 28 ElWOG gegen Entgelt verwendet, so hat jener Netzbetreiber, aus dessen Leitungsnetz die elektrische Energie vom Empfänger der Lieferung oder vom Verbraucher entnommen wird, die auf diese Lieferung bzw. den Verbrauch entfallende Elektrizitätsabgabe als Haftender für Rechnung des Abgabenschuldners zu entrichten.
+(2) Wird bei der Lieferung von elektrischer Energie im Steuergebiet (§ 1 Abs. 1 Z 1), beim Verbrauch von selbst hergestellter elektrischer Energie oder bei der Verbringung der elektrischen Energie in das Steuergebiet (§ 1 Abs. 1 Z 2) das Leitungsnetz eines oder mehrerer Netzbetreiber im Sinne des § 7 Abs. 1 Z 51 ElWOG 2010 gegen Entgelt verwendet, so hat jener Netzbetreiber, aus dessen Leitungsnetz die elektrische Energie vom Empfänger der Lieferung oder vom Verbraucher entnommen wird, die auf diese Lieferung bzw. den Verbrauch entfallende Elektrizitätsabgabe als Haftender für Rechnung des Abgabenschuldners zu entrichten.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40007722","since":"2000-05-20","amended_by":"BGBl. I Nr. 26/2000"} -->
@@ -50,7 +51,7 @@ language_status: "official"
 (2) Die Abgabe beträgt 0,015 Euro je kWh.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12057922","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"§ 5","id":"NOR40163389","since":"2014-08-12","amended_by":"BGBl. I Nr. 64/2014"} -->
 
 **Erhebung der Abgabe**
 § 5. (1) Der Abgabenschuldner gemäß § 3 Abs. 1 sowie der Netzbetreiber gemäß § 3 Abs. 2 hat bis zum 15. des auf den Kalendermonat zweitfolgenden Monates (Fälligkeitstag) die Abgabe für die im Kalendermonat gelieferte oder verbrauchte bzw. weitergeleitete Menge elektrischer Energie selbst zu berechnen und zu entrichten. Soweit die tatsächlich gelieferte oder verbrauchte bzw. weitergeleitete Menge elektrischer Energie nicht bis zum Fälligkeitstag festgestellt wird, ist der Abgabenschuldner bzw. der Netzbetreiber (§ 3 Abs. 2) verpflichtet, die Abgabe für ein Zwölftel der voraussichtlich in diesem Jahr gelieferten oder verbrauchten bzw. weitergeleiteten Menge elektrischer Energie bis zum Fälligkeitstag selbst zu berechnen und zu entrichten.
@@ -58,6 +59,8 @@ language_status: "official"
 (3) Wird die Abgabe nicht oder in offensichtlich unrichtiger Höhe entrichtet, dann hat das Finanzamt die Abgabe festzusetzen. Die festgesetzte Abgabe hat die im Abs. 1 genannte Fälligkeit.
 (4) Der Abgabenschuldner sowie der Netzbetreiber werden nach Ablauf des Kalenderjahres (Wirtschaftsjahres) zur Abgabe veranlagt. Bis zum 31. März eines jeden Jahres hat der Abgabenschuldner bzw. der Netzbetreiber dem Finanzamt eine Jahresabgabenerklärung für das vorangegangene Jahr zu übermitteln. In diese sind die Gesamtmenge der im vergangenen Jahr gelieferten oder verbrauchten bzw. weitergeleiteten Menge elektrischer Energie aufzunehmen.
 (5) Die Erhebung der Abgabe obliegt dem für die Erhebung der Umsatzsteuer des Abgabenschuldners sowie des Netzbetreibers zuständigen Finanzamt.
+(6) Beträgt die monatliche Steuerschuld nicht mehr als 50 Euro, so ist sie jahresweise nur einmal für das gesamte Jahr zu entrichten.
+(7) Ist die gesamte Steuerschuld eines Jahres nicht höher als 50 Euro, so wird die Abgabe nicht erhoben.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40043791","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -69,7 +72,7 @@ language_status: "official"
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 71/2003)
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40043793","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 7","id":"NOR40163390","since":"2014-08-12","amended_by":"BGBl. I Nr. 64/2014"} -->
 
 **Inkrafttreten**
 § 7. (1) Dieses Bundesgesetz ist auf Vorgänge nach dem 31. Mai 1996 anzuwenden.
@@ -77,6 +80,8 @@ language_status: "official"
 (3) § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/1999 ist erstmalig bei der Veranlagung für das Kalenderjahr 1999 anzuwenden; § 3, § 5 und § 6, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 106/1999, sind auf Vorgänge nach dem 31. Juli 1999 anzuwenden.
 (4) § 4 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 ist auf Vorgänge nach dem 31. Mai 2000 anzuwenden.
 (5) § 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 tritt mit Ablauf des 31. Dezember 2003 in Kraft.
+(6) § 2 Z 1 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2014 ist auf Vorgänge nach dem 30. Juni 2014 anzuwenden. § 2 Z 1 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2014 ist erstmalig bei der Veranlagung für das Kalenderjahr 2014 anzuwenden.
+(7) § 5 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2014 ist auf Vorgänge nach dem 30. Juni 2014 anzuwenden. § 5 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2014 ist erstmalig bei der Veranlagung für das Kalenderjahr 2014 anzuwenden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12054997","since":"1996-06-01"} -->
