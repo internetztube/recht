@@ -13,14 +13,14 @@ language_status: "official"
 # Pensionskassengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40108494","since":"2009-01-01","amended_by":"BGBl. I Nr. 73/2009"} -->
+<!-- {"label":"§ 1","id":"NOR40163776","since":"2014-08-12","amended_by":"BGBl. I Nr. 70/2014"} -->
 
 **Allgemeine Bestimmungen**
 § 1. (1) Eine Pensionskasse ist ein Unternehmen, das nach diesem Bundesgesetz berechtigt ist, Pensionskassengeschäfte zu betreiben.
 (2) Pensionskassengeschäfte bestehen in der rechtsverbindlichen Zusage von Pensionen an Anwartschaftsberechtigte und in der Erbringung von Pensionen an Leistungsberechtigte und Hinterbliebene sowie in der damit verbundenen Hereinnahme und Veranlagung von Pensionskassenbeiträgen (§ 16). Jede Pensionskasse hat Zusagen auf Alters- und Hinterbliebenenversorgung zu gewähren; zusätzlich können Zusagen auf Invaliditätsversorgung gewährt werden. Alterspensionen sind lebenslang, Invaliditätspensionen auf die Dauer der Invalidität und Hinterbliebenenpensionen entsprechend dem Pensionskassenvertrag zu leisten. Die von einer Pensionskasse auszuzahlenden Pensionen dürfen nur dann abgefunden werden, wenn
 - 1. bei Eintritt des Leistungsfalles der Barwert des Auszahlungsbetrages 9 300 Euro nicht übersteigt oder
 - 2. sich eine Person, die einen Anspruch im Sinne dieses Bundesgesetzes auf eine Hinterbliebenenpension hat, wiederverehelicht hat. Die Betragsgrenze der Z 1 gilt in diesem Falle nicht.
-(2a) Der in Abs. 2 genannte Abfindungsgrenzbetrag von 9 300 Euro vermindert oder erhöht sich jeweils dann in Schritten zu 300 Euro, wenn seine Veränderung auf Grund Valorisierung mit dem entsprechend dem von der Bundesanstalt „Statistik Österreich“ für den Monat Juli eines Kalenderjahres verlautbarten Verbraucherpreisindex 1996 oder des an seine Stelle tretenden Indexes gegenüber dem für den Monat Jänner 2002 verlautbarten Verbraucherpreisindex 1996 den Betrag von 300 Euro übersteigt oder unterschreitet. Der neue Abfindungsgrenzbetrag gilt ab 1. Jänner des auf die Anpassung folgenden Kalenderjahres. Die Finanzmarktaufsichtsbehörde (FMA) hat den neuen Abfindungsgrenzbetrag sowie den Zeitpunkt, ab dem dieser wirksam wird, im Amtsblatt der Österreichischen Finanzverwaltung kundzumachen.
+(2a) Der in Abs. 2 genannte Abfindungsgrenzbetrag von 9 300 Euro vermindert oder erhöht sich jeweils dann in Schritten zu 300 Euro, wenn seine Veränderung auf Grund Valorisierung mit dem entsprechend dem von der Bundesanstalt „Statistik Österreich“ für den Monat Juli eines Kalenderjahres verlautbarten Verbraucherpreisindex 1996 oder des an seine Stelle tretenden Indexes gegenüber dem für den Monat Jänner 2002 verlautbarten Verbraucherpreisindex 1996 den Betrag von 300 Euro übersteigt oder unterschreitet. Der neue Abfindungsgrenzbetrag gilt ab 1. Jänner des auf die Anpassung folgenden Kalenderjahres. Die Finanzmarktaufsichtsbehörde (FMA) hat den neuen Abfindungsgrenzbetrag sowie den Zeitpunkt, ab dem dieser wirksam wird, im Internet kundzumachen.
 (3) Pensionskassen dürfen keine Geschäfte betreiben, die nicht mit der Verwaltung von Pensionskassen zusammenhängen.
 (4) Die Bestimmungen dieses Bundesgesetzes finden für Unternehmen der Vertragsversicherung mit Ausnahme des § 43 insoweit keine Anwendung, als sie den Pensionskassengeschäften ähnliche Geschäfte betreiben, die zu den ihnen eigentümlichen Geschäften gehören.
 (5) Für Pensionszusagen an Personen, die dem Bundesbezügegesetz (BBG) oder gleichartigen landesgesetzlichen Vorschriften unterliegen, ist das PKG mit folgenden Abweichungen anzuwenden:
@@ -558,7 +558,7 @@ für verletzt erkennen lassen, so hat er diese Tatsachen mit den erforderlichen 
 (4) Die Ansprüche aus diesen Vorschriften verjähren in fünf Jahren.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40155836","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 23","id":"NOR40163778","since":"2014-08-12","amended_by":"BGBl. I Nr. 70/2014"} -->
 
 **Bewertungsregeln**
 § 23. (1) Die den Veranlagungs- und Risikogemeinschaften zugeordneten Vermögenswerte sind mit folgenden Werten anzusetzen:
@@ -574,6 +574,7 @@ für verletzt erkennen lassen, so hat er diese Tatsachen mit den erforderlichen 
 mit einer festen Laufzeit, wenn sie auf Grund einer gesonderten Widmung dazu bestimmt sind bis zur Endfälligkeit gehalten zu werden, mit ihren fortgeführten Anschaffungskosten oder ihrem fortgeführten Tageswert zum Zeitpunkt der Widmung unter Verwendung der Effektivzinsmethode zu bewerten, wenn dies im Geschäftsplan für zulässig erklärt wurde. Für die direkt oder indirekt über Spezialfonds gewidmeten Wertpapiere ist anhand eines vorsichtigen Liquiditätsplans die Fähigkeit als Daueranlage darzulegen; es dürfen aber höchstens 25 vH gemäß lit. c und insgesamt höchstens 60 vH des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens gewidmet werden. Der FMA ist auf Verlangen nachzuweisen, dass die Fondsbestimmungen von Spezialfonds Regelungen über die gesonderte Widmung von bestimmten Schuldverschreibungen und über den laufenden Ausweis eines weiteren Rechenwertes unter Berücksichtigung der besonderen Bewertung enthalten. Über ein von der Pensionskasse als Daueranlage gewidmetes Wertpapier darf vor Endfälligkeit nur bei Vorliegen besonderer Umstände und mit Bewilligung der FMA verfügt werden. Verliert ein als Daueranlage gewidmetes Wertpapier den Status investment grade, so ist seine Widmung als Daueranlage aufzuheben und gemäß Z 3 zu bewerten; dies bedarf keiner Bewilligung der FMA. Eine Veräußerung von über Spezialfonds gesondert gewidmeten Schuldverschreibungen ist nur bei Vorliegen besonderer Umstände und mit Bewilligung der FMA zulässig. Die FMA hat in der Verordnung gemäß § 36 Abs. 2 den Ausweis der durch die HTM-Bewertung entstehenden stillen Lasten und stillen Reserven vorzuschreiben;
 - 4. Anteilscheine von Investmentfonds gemäß § 3 Abs. 2 Z 30 InvFG 2011 sind mit dem Rückgabepreis im Sinne des § 55 Abs. 2 InvFG 2011 oder vergleichbarer Regelungen in den OECD-Mitgliedstaaten anzusetzen;
 - 4a. Anteilscheine von Immobilienfonds gemäß § 1 Abs. 1 und Immobilienspezialfonds gemäß § 1 Abs. 3 Immobilien-Investmentfondsgesetz, BGBl. I Nr. 80/2003 (ImmoInvFG) sowie von Immobilienfonds, die von einer Kapitalanlagegesellschaft mit Sitz im EWR verwaltet werden, sind mit dem Rückgabepreis im Sinne des § 11 Abs. 1 ImmoInvFG anzusetzen;
+- 4b. Anteile an einem Alternative Investmentfonds (AIF) sind mit dem Nettoinventarwert gemäß § 17 Alternative Investmentfonds Manager-Gesetz – AIFMG, BGBl. I Nr. 135/2013, anzusetzen;
 - 5. andere Sachwerte, insbesondere Liegenschaften, sind mit dem Verkehrswert anzusetzen; die Feststellung der Verkehrswerte ist mindestens alle drei Jahre durch geeignete Prüfer vorzunehmen;
 insbesondere Auf- und Abwertungen sind zu begründen;
 - 6. der Wert von Veranlagungen in derivative Produkte gemäß § 73 InvFG 2011 ist mit der gebotenen Vorsicht unter Berücksichtigung des Basiswertes anzusetzen und hat in die Bewertung der der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögenswerte einzufließen.
@@ -628,7 +629,7 @@ Bedacht zu nehmen.
 nicht zulässig.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40155837","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 25","id":"NOR40163779","since":"2014-08-12","amended_by":"BGBl. I Nr. 70/2014"} -->
 
 **Veranlagungsvorschriften**
 § 25. (1) Der Vorstand der Pensionskasse hat dafür Sorge zu tragen, dass die Veranlagung des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens durch Personen erfolgt, die dafür fachlich geeignet sind und die insbesondere in den Bereichen Portfoliomanagement, Risikomanagement sowie Asset-Liability-Management eine entsprechende Berufserfahrung nachweisen können und dass angemessene technische Ressourcen für das Risikomanagement zur Verfügung stehen. Die Veranlagung des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens hat nach dem allgemeinen Vorsichtsprinzip und unter Berücksichtigung der sonstigen Bestimmungen dieses Bundesgesetzes zu erfolgen und es ist dabei insbesondere Folgendes zu beachten:
@@ -659,7 +660,7 @@ Veranlagungen in Vermögenswerte, die nicht zum Handel an geregelten Märkten zu
 (5) Die Rückveranlagung bei Arbeitgebern, die Beiträge zur Veranlagungs- und Risikogemeinschaft leisten, ist mit Ausnahme von Veranlagungen in Schuldverschreibungen des Bundes, eines Bundeslandes, eines anderen Mitgliedstaates oder eines Gliedstaates eines anderen Mitgliedstaates mit höchstens 5 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt.
 (6) Veranlagungen in Schuldverschreibungen, Aktien und aktienähnlichen Wertpapieren, die nicht zum Handel an einem geregelten Markt zugelassen sind, sind mit höchstens 30 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt.
 (7) Veranlagungen in Vermögenswerten desselben Ausstellers, mit Ausnahme von Veranlagungen in Schuldverschreibungen und Darlehen, die vom Bund, einem Bundesland, einem anderen Mitgliedstaat, einem Gliedstaat eines anderen Mitgliedstaates oder einer internationalen Organisation öffentlich rechtlichen Charakters, der ein oder mehrere Mitgliedstaaten angehören, begeben oder garantiert werden, sind mit höchstens 5 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt; Veranlagungen in Vermögenswerten von Ausstellern, die einer einzigen Unternehmensgruppe im Sinne des § 74 Abs. 7 InvFG 2011 angehören, sind mit höchstens 10 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt.
-(8) Veranlagungen in Anteilscheine von Investmentfonds und Immobilienfonds sind entsprechend der tatsächlichen Gestionierung auf die Veranlagungskategorien gemäß Abs. 2 Z 1 bis 6 aufzuteilen. Abweichend von § 14 Abs. 1 sind § 80 Abs. 1 InvFG 2011 und § 4 Abs. 3 ImmoInvFG anwendbar. Für Vermögenswerte eines OGAW (§ 2 InvFG 2011), kann eine Durchrechnung in Bezug auf Abs. 7 unterbleiben, wenn
+(8) Veranlagungen in Anteilscheine von Investmentfonds, Immobilienfonds und AIF sind entsprechend der tatsächlichen Gestionierung auf die Veranlagungskategorien gemäß Abs. 2 Z 1 bis 6 aufzuteilen. Abweichend von § 14 Abs. 1 sind § 80 Abs. 1 InvFG 2011 und § 4 Abs. 3 ImmoInvFG anwendbar. Für Vermögenswerte eines OGAW (§ 2 InvFG 2011), kann eine Durchrechnung in Bezug auf Abs. 7 unterbleiben, wenn
 - 1. in Anteilscheine dieses Investmentfonds im Ausmaß von höchstens 5 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens veranlagt wird oder
 - 2. Anteilscheine dieses Investmentfonds von einem anderen Investmentfonds im Ausmaß von höchstens 5 vH des Fondsvermögens dieses anderen Investmentfonds gehalten werden.
 (9) Die Pensionskasse hat für die Erfassung, Beurteilung, Steuerung und Überwachung der Risiken aus der Veranlagung ein Risikomanagement einzurichten, das der Art, dem Umfang und der Komplexität der Veranlagung angemessen ist. Die FMA hat durch Verordnung Mindeststandards für das Risikomanagement festzulegen; bei der Erlassung dieser Verordnung hat sie auf das volkswirtschaftliche Interesse an einem funktionierenden Pensionskassenwesen sowie auf die Interessen der Anwartschafts- und Leistungsberechtigten Bedacht zu nehmen. Mindeststandards sind insbesondere hinsichtlich
@@ -698,10 +699,10 @@ zu umfassen.
 (4) Die Erklärung über die Grundsätze der Veranlagungspolitik ist für die jeweilige Veranlagungs- und Risikogemeinschaft auf Verlangen den beitragleistenden Arbeitgebern, den Anwartschafts- und Leistungsberechtigten und den zuständigen Betriebsräten unverzüglich zu übermitteln.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40139492","since":"2013-01-01","amended_by":"BGBl. I Nr. 54/2012"} -->
+<!-- {"label":"§ 26","id":"NOR40163780","since":"2014-08-12","amended_by":"BGBl. I Nr. 70/2014"} -->
 
 **Depotbank**
-§ 26. (1) Mit der Verwahrung der zu einer Veranlagungs- und Risikogemeinschaft gehörigen Wertpapiere und Anteilscheine von Kapitalanlagefonds hat die Pensionskasse eine oder mehrere Depotbanken zu beauftragen. Als Depotbank kann nur ein Kreditinstitut, das gemäß der Richtlinie 2004/39/EG oder 2006/48/EG zur Ausübung dieser Tätigkeit ordnungsgemäß zugelassen oder als Verwahrstelle im Sinne der Richtlinie 2009/65/EG anerkannt ist, beauftragt werden. Die Pensionskasse hat der FMA zusammen mit der Anzeige der Beauftragung eine Erklärung des Kreditinstituts oder der Verwahrstelle vorzulegen, in der die Rechte und Pflichten des Abs. 2 zur Kenntnis genommen werden und auf jedes Aufrechnungs- und Zurückbehaltungsrecht verzichtet wird.
+§ 26. (1) Mit der Verwahrung der zu einer Veranlagungs- und Risikogemeinschaft gehörigen Wertpapiere und Anteilscheine von Kapitalanlagefonds hat die Pensionskasse eine oder mehrere Depotbanken zu beauftragen. Als Depotbank kann nur ein Kreditinstitut, das gemäß der Richtlinie 2004/39/EG oder 2013/36/EU zur Ausübung dieser Tätigkeit ordnungsgemäß zugelassen oder als Verwahrstelle im Sinne der Richtlinie 2009/65/EG anerkannt ist, beauftragt werden. Die Pensionskasse hat der FMA zusammen mit der Anzeige der Beauftragung eine Erklärung des Kreditinstituts oder der Verwahrstelle vorzulegen, in der die Rechte und Pflichten des Abs. 2 zur Kenntnis genommen werden und auf jedes Aufrechnungs- und Zurückbehaltungsrecht verzichtet wird.
 (1a) Für jede VRG, jede Sub-VG und die Sicherheits-VRG ist jeweils ein eigenes Wertpapierdepot zu führen. Im Depotnamen sind jedenfalls die Pensionskasse und eine Bezeichnung der VRG, Sub-VG oder Sicherheits-VRG anzuführen.
 (2) Die Depotbank ist berechtigt und verpflichtet, im eigenen Namen gemäß § 37 der Exekutionsordnung durch Klage Widerspruch zu erheben, wenn auf einen zu einer Veranlagungs- und Risikogemeinschaft gehörigen Vermögenswert Exekution geführt wird, sofern es sich nicht um eine gemäß § 13 begründete Forderung gegen eine Veranlagungs- und Risikogemeinschaft handelt. Die die betreffende Veranlagungs- und Risikogemeinschaft verwaltende Pensionskasse ist von der Depotbank über alle notwendigen Schritte unverzüglich zu informieren.
 (3) Untersagt die zuständige Behörde des Herkunftsmitgliedstaates einer Einrichtung die freie Verfügung über die Vermögenswerte, so hat die FMA auf Antrag dieser Behörde der mit der Verwahrung der Vermögenswerte dieser Einrichtung beauftragten inländischen Depotbank gemäß Abs. 1 die freie Verfügung über diese Vermögenswerte zu untersagen.
@@ -1233,7 +1234,7 @@ Für zum 1. Jänner 2013 beauftragte Depotbanken ist die Erklärung des Kreditin
 - 4. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40155841","since":"2013-08-08","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 51","id":"NOR40163781","since":"2014-08-12","amended_by":"BGBl. I Nr. 70/2014"} -->
 
 **Inkrafttreten; Außerkrafttreten**
 § 51. (1) Dieses Bundesgesetz tritt mit 1. Juli 1990 in Kraft, die §§ 2 Abs. 2, 24 Abs. 1, 3, 4, 6 und 7 sowie 48 in der Fassung des Bundesgesetzes BGBl. Nr. 20/1992 treten mit 1. Jänner 1991 in Kraft.
@@ -1274,13 +1275,14 @@ Für zum 1. Jänner 2013 beauftragte Depotbanken ist die Erklärung des Kreditin
 (36) § 3 Abs. 3, § 5 Z 4a, § 7 Abs. 2a, § 12 Abs. 1, 6 und 7, § 12a samt Überschrift, § 15 Abs. 3 Z 7a und 15a und Abs. 3a, § 16 Abs. 4, § 16a Abs. 4a, 4b und 6, § 17 Abs. 1, 3 und 4, § 19 Abs. 2, 5a bis 5c und 7, § 19b, § 20 Abs. 2a, § 20a Abs. 1, § 23 Abs. 1 Z 3a, § 24 Abs. 2, § 24a Abs. 3, § 25 Abs. 1 Z 5 lit. b, Abs. 2 Z 1, Abs. 5, 7 bis 10, § 25a Abs. 1a und 3, § 26 Abs. 1 und 1a, § 27 Abs. 1a und 5 Z 2a, 2b und 3a, § 29 Abs. 1 und 2, § 31 Abs. 4 Z 3a, § 36 Abs. 1 Z 8 und 10a und Abs. 2, § 36a samt Überschrift, § 46a Abs. 1 sowie § 49 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2012 treten mit 1. Jänner 2013 in Kraft. § 9 Z 12, § 25 Abs. 11 sowie die Verordnung der Finanzmarktaufsichtsbehörde vom 22. September 2006 über die besonderen Veranlagungsvorschriften für Pensionskassen, BGBl. II Nr. 361, treten mit Ablauf des 31. Dezember 2012 außer Kraft.
 (37) § 47a in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2013 tritt mit 1. Jänner 2014 in Kraft.
 (38) § 23 Abs. 1 Z 3a, § 25 Abs. 1 Z 5 lit. a, § 27 Abs. 5 Z 2b und § 33 Abs. 8 bis 8b in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft.
+(39) § 23 Abs. 1 Z 3a, § 25 Abs. 3 Z 2 und Abs. 11 und § 46a Abs. 1 Z 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2014 treten mit 21. Dezember 2014 in Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40155842","since":"2013-08-08"} -->
+<!-- {"label":"Art. 1","id":"NOR40163777","since":"2014-08-12"} -->
 
-**Artikel 1**
-**(Anm.: aus BGBl. I Nr. 184/2013, zu den §§ 12, 12a, 19b, 23, 25, 27, 33 und 49, BGBl. Nr. 281/1990)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.6.2013 S. 338, und zur Anpassung des Aufsichtsrechts an die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.6.2013 S. 1, sowie der Umsetzung der Richtlinie 2011/89/EU zur Änderung der Richtlinien 98/78/EG, 2002/87/EG, 2006/48/EG und 2009/138/EG hinsichtlich der zusätzlichen Beaufsichtigung der Finanzunternehmen eines Finanzkonglomerats, ABl. Nr. L 326 vom 8.12.2011 S. 113.
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 70/2014 zu den §§ 1, 23, 25, 26 und 46a, BGBl. Nr. 281/1990)**
+Mit diesem Bundesgesetz wird die Richtlinie 2013/14/EU zur Änderung der Richtlinie 2003/41/EG über die Tätigkeiten und die Beaufsichtigung von Einrichtungen der betrieblichen Altersvorsorge, der Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) und der Richtlinie 2011/61/EU über die Verwalter alternativer Investmentfonds im Hinblick auf übermäßigen Rückgriff auf Ratings, ABl. Nr. L 145 vom 31.05.2013 S. 1, umgesetzt.
 
 ## Art. 8 § 1
 <!-- {"label":"Art. 8 § 1","id":"NOR40061643","since":"2004-12-31"} -->
