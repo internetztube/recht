@@ -1504,10 +1504,10 @@ Beitritt.
 § 145. Spätestens nach Ablauf der Frist zur Erstattung von Einwendungen gegen den Schätzwert hat das Exekutionsgericht alle nötigen Ergänzungen, Richtigstellungen und Verbesserungen des Schätzungsgutachtens von Amts wegen zu veranlassen.
 
 ## § 146
-<!-- {"label":"§ 146","id":"NOR40096453","since":"2008-03-01","amended_by":"BGBl. I Nr. 37/2008"} -->
+<!-- {"label":"§ 146","id":"NOR40163859","since":"2014-08-12","amended_by":"BGBl. I Nr. 69/2014"} -->
 
 **Änderung der gesetzlichen Versteigerungsbedingungen**
-§ 146. (1) Das Gericht hat, wenn dadurch voraussichtlich ein höherer Erlös zu erzielen sein wird, auf Antrag oder, wenn dies in den Fällen der Z 1 bis 3 offenkundig ist, auch von Amts wegen nach Einvernahme des Verpflichteten, des betreibenden Gläubigers und aller Personen, für die nach Inhalt der dem Gericht darüber vorliegenden Urkunden auf der Liegenschaft oder dem Superädifikat dingliche Rechte begründet sind, festzulegen, dass
+§ 146. (1) Das Gericht hat, wenn dadurch voraussichtlich ein höherer Erlös zu erzielen sein wird, auf Antrag oder, wenn dies in den Fällen der Z 1 bis 3a offenkundig ist, auch von Amts wegen nach Einvernahme des Verpflichteten, des betreibenden Gläubigers und aller Personen, für die nach Inhalt der dem Gericht darüber vorliegenden Urkunden auf der Liegenschaft oder dem Superädifikat dingliche Rechte begründet sind, festzulegen, dass
 - 1. mehrere Grundstücke eines Grundbuchskörpers einzeln oder in Gruppen zu versteigern sind und dass der Grundbuchskörper vor der Erteilung des Zuschlags zweimal, und zwar einmal als Ganzes und dann die einzelnen Grundstücke, ausgeboten werden soll;
 - 2. mehrere ein wirtschaftliches Ganzes bildende Grundbuchskörper gemeinsam ausgeboten werden sollen;
 - 3. wenn mit den Miteigentumsanteilen des Verpflichteten Wohnungseigentum an mehr als einer Wohnung verbunden ist, eine gemeinsame Versteigerung der einzelnen Eigentumswohnungen erfolgen soll;
@@ -1934,11 +1934,11 @@ Das Gericht hat sich spätestens vierzehn Tage vor dem Versteigerungstermine dur
 Von dem höchsten Überbot, für das eine Sicherheit erlegt wurde, ist der Ersteher zu verständigen. Er kann die angebrachten Überbote dadurch entkräften, dass er innerhalb dreier Tage, nachdem ihm das letzte rechtzeitig eingelangte Überbot mitgetheilt wurde, sein Meistbot auf den Betrag des höchsten Überbots erhöht. Die Erklärung darüber ist beim Executionsgerichte mittels Schriftsatz oder zu Protokoll abzugeben; sobald der Schriftsatz beim Executionsgerichte eingelangt oder das Protokoll geschlossen ist, kann die Erklärung nicht mehr zurückgezogen werden.
 
 ## § 198
-<!-- {"label":"§ 198","id":"NOR40009567","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+<!-- {"label":"§ 198","id":"NOR40163865","since":"2014-08-12","amended_by":"BGBl. I Nr. 69/2014"} -->
 
 **Annahme des Überbots**
 **§. 198.**
-(1) Nach Ablauf der für die Erklärung des Erstehers bestimmten Frist hat das Exekutionsgericht den Überbieter, dessen Angebot angenommen werden soll, zum Erlag der angebotenen Sicherheitsleistung (§ 196 Abs. 1) oder Nachweis des notariellen Erlags aufzufordern und nach dem Einlangen über die Annahme der eingelangten Überbote Beschluss zu fassen. Wenn der Ersteher das Meistbot gemäß §. 197 erhöht, sind sämmtliche Überbote zurückzuweisen. Sonst ist unter mehreren Überbietern derjenige zuzulassen, welcher den höchsten Preis angeboten hat; bei Gleichheit der Überbote gibt das Zuvorkommen den Ausschlag.
+(1) Wenn der Ersteher das Meistbot gemäß §. 197 erhöht, sind sämmtliche Überbote zurückzuweisen. Sonst ist unter mehreren Überbietern derjenige zuzulassen, welcher den höchsten Preis angeboten hat; bei Gleichheit der Überbote gibt das Zuvorkommen den Ausschlag.
 (2) Der Ersteher, die Überbieter, der betreibende Gläubiger, der Verpflichtete, sowie alle Personen, welche gegen die dem Überbote vorausgegangene Zuschlagsertheilung Recurs erhoben haben, sind von der Entscheidung zu verständigen und können sie mittels Recurs anfechten. Das Unterlassen der Anfechtung der gerichtlichen Überbotsannahme seitens derjenigen, welche gegen die Zuschlagsertheilung Recurs erhoben haben, gilt als Zurücknahme dieses Recurses.
 
 ## § 199
@@ -2218,10 +2218,10 @@ Bücherliche Vormerkungen sind nur dann zu berücksichtigen, wenn spätestens be
 (3) Der Vertheilungsbeschluss ist allen zur Tagsatzung geladenen Personen zuzustellen.
 
 ## § 230
-<!-- {"label":"§ 230","id":"NOR40009599","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+<!-- {"label":"§ 230","id":"NOR40163866","since":"2014-08-12","amended_by":"BGBl. I Nr. 69/2014"} -->
 
 **Gläubiger unbekannten Aufenthalts**
-§ 230. (1) Ist der Gläubiger einer auf der Liegenschaft pfandrechtlich sichergestellten Forderung unbekannten Aufenthalts, so ist für ihn ein Abwesenheitskurator nach § 276 ABGB zu bestellen. Der auf diese Forderung entfallende Betrag kann nicht durch Übernahme der Schuld durch den Ersteher beglichen werden, sondern nur durch Barzahlung. Gibt der Kurator nicht binnen fünf Jahren ab Rechtskraft des Meistbotverteilungsbeschlusses den Gläubiger oder dessen Rechtsnachfolger dem Gericht bekannt, so ist der Betrag in einer Nachtragsverteilung an die Gläubiger zu verteilen.
+§ 230. (1) Ist der Gläubiger einer auf der Liegenschaft pfandrechtlich sichergestellten Forderung unbekannten Aufenthalts, so ist für ihn ein Abwesenheitskurator nach § 270 ABGB zu bestellen. Der auf diese Forderung entfallende Betrag kann nicht durch Übernahme der Schuld durch den Ersteher beglichen werden, sondern nur durch Barzahlung. Gibt der Kurator nicht binnen fünf Jahren ab Rechtskraft des Meistbotverteilungsbeschlusses den Gläubiger oder dessen Rechtsnachfolger dem Gericht bekannt, so ist der Betrag in einer Nachtragsverteilung an die Gläubiger zu verteilen.
 (2) Die Bestellung des Kurators obliegt dem Exekutionsgericht. Das Verfahren richtet sich nach den Bestimmungen dieses Bundesgesetzes. § 174 Abs. 1 zweiter Satz und Abs. 2 sind anzuwenden. Die Kosten des Kurators hat zunächst der betreibende Gläubiger zu tragen, unbeschadet seines Ersatzanspruchs nach § 74.
 (3) Die Daten über die Bestellung eines Kurators nach Abs. 1 sind in der Ediktsdatei zu löschen, sobald der Kurator rechtskräftig seines Amtes enthoben wurde oder der Beschluss über die Nachtragsverteilung in Rechtskraft erwachsen ist oder die Kuratel sonst erloschen ist.
 
@@ -4055,13 +4055,13 @@ Selbst ohne solche Bescheinigung ist die Vornahme von Executionshandlungen zur S
 (2) In den unter Z 1, 3 und 4 bezeichneten Fällen hat der betreibende Gläubiger alle durch die Bewilligung, den Vollzug und die Wiederaufhebung der Executionshandlungen entstandenen Kosten zu tragen und den dem Verpflichteten verursachten Schaden zu ersetzen. Ist die Exekution auf Grund eines Versäumungsurteils, gegen das Widerspruch erhoben ist, bewilligt worden, so tritt die Schadenersatzpflicht nicht ein, wenn dem betreibenden Gläubiger bei der Einleitung und der Fortsetzung der Exekution keine grobe Fahrlässigkeit zur Last fällt.
 
 ## § 377
-<!-- {"label":"§ 377","id":"NOR12021329","since":"1925-07-03","amended_by":"BGBl. Nr. 183/1925"} -->
+<!-- {"label":"§ 377","id":"NOR40163872","since":"2014-08-12","amended_by":"BGBl. I Nr. 69/2014"} -->
 
 **§. 377.**
 (1) Wenn der Verpflichtete zu bescheinigen vermag, dass zur Sicherung einer Geldforderung Executionshandlungen in weiterem Umfange bewilligt oder vollzogen wurden, als zur vollständigen Sicherstellung der Forderung sammt Nebengebüren nothwendig ist, so hat das Gericht auf seinen Antrag eine verhältnismäßige Einschränkung der Executionshandlungen anzuordnen.
 (2) Nach Ablauf des Zeitraumes, für dessen Dauer die Sicherung gewährt wurde, sind die vollzogenen Executionshandlungen auf Antrag des Verpflichteten aufzuheben, falls die Vollstreckbarkeit der sichergestellten Geldforderung bis dahin noch nicht eingetreten ist.
 (3) Der Antrag auf Unterlassung des Vollzuges bewilligter Executionshandlungen oder auf Aufhebung oder Einschränkung derselben ist bei dem Gerichte, das gemäß §. 375 zur Bewilligung berufen war, oder bei dem Executionsgerichte anzubringen, je nachdem der Antrag vor oder nach Beginn des Vollzuges der Executionshandlungen (§. 33) gestellt wird. Der Entscheidung über diese Anträge hat eine Einvernehmung des betreibenden Gläubigers vorauszugehen.
-(4) Eine zur Deckung der Schadenersatzansprüche des Verpflichteten von dem betreibenden Gläubiger erlegte Sicherheit (§ 371a) darf diesem erst nach Ablauf von 14 Tagen seit Eintritt der Rechtskraft des Beschlusses ausgefolgt werden, womit dem Antrage auf Unterlassung des Vollzuges bewilligter Exekutionshandlungen oder auf deren Aufhebung aus den im § 376 Abs. 1 Z 1 bis 3, bezeichneten Gründen stattgegeben wurde.
+(4) Eine zur Deckung der Schadenersatzansprüche des Verpflichteten von dem betreibenden Gläubiger erlegte Sicherheit (§ 371a) darf diesem erst nach Ablauf von 14 Tagen seit Eintritt der Rechtskraft des Beschlusses ausgefolgt werden, womit dem Antrage auf Unterlassung des Vollzuges bewilligter Exekutionshandlungen oder auf deren Aufhebung aus den im § 376 Abs. 1 Z 1 oder 3 bezeichneten Gründen stattgegeben wurde.
 
 ## § 378
 <!-- {"label":"§ 378","id":"NOR12021330","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -4150,14 +4150,14 @@ wenn die Wohnung der Befriedigung des dringenden Wohnbedürfnisses des Antragste
 (3) Verfahren in der Hauptsache im Sinne des § 391 Abs. 2 können Verfahren auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe, Verfahren über die Aufteilung des ehelichen Gebrauchsvermögens und der ehelichen Ersparnisse und Verfahren zur Klärung der Benützungsberechtigung an der Wohnung sein.
 
 ## § 382c
-<!-- {"label":"§ 382c","id":"NOR40138953","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 382c","id":"NOR40163875","since":"2014-08-12","amended_by":"BGBl. I Nr. 69/2014"} -->
 
 **Verfahren und Anordnung**
 § 382c. (1) Von der Anhörung des Antragsgegners vor Erlassung der einstweiligen Verfügung nach § 382b Abs. 1 ist insbesondere abzusehen, wenn eine weitere Gefährdung durch den Antragsgegner unmittelbar droht. Dies kann sich vor allem aus einem Bericht der Sicherheitsbehörde ergeben, den das Gericht von Amts wegen beizuschaffen hat; die Sicherheitsbehörden sind verpflichtet, solche Berichte den Gerichten unverzüglich zu übersenden. Wird jedoch der Antrag ohne unnötigen Aufschub nach einem Betretungsverbot gestellt (§ 38a Abs. 7 SPG), ist dieser dem Antragsgegner unverzüglich zuzustellen.
 (2) Der Auftrag zum Verlassen der Wohnung ist, wenn der Antragsteller nichts anderes beantragt, dem Antragsgegner durch das Vollstreckungsorgan beim Vollzug zuzustellen. Dieser Zeitpunkt ist dem Antragsteller mitzuteilen.
 (3) Vom Inhalt des Beschlusses, mit dem über einen Antrag auf Erlassung einer einstweiligen Verfügung nach § 382b entschieden wird, und von einem Beschluß, mit dem die einstweilige Verfügung aufgehoben wird, sind auch
 - 1. im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion, sonst die örtlich zuständige Bezirksverwaltungsbehörde als Sicherheitsbehörde,
-- 2. ist eine der Parteien minderjährig, auch der örtlich zuständige Jugendwohlfahrtsträger
+- 2. ist eine der Parteien minderjährig, auch der örtlich zuständige Kinder- und Jugendhilfeträger
 unverzüglich zu verständigen.
 (4) Hat der Antragsgegner gegenüber Organen des öffentlichen Sicherheitsdienstes aus Anlaß einer Wegweisung nach § 38a Abs. 3 SPG eine Abgabestelle bekanntgegeben, so gilt diese als Abgabestelle für das gerichtliche Verfahren. Hat der Antragsgegner eine solche Bekanntgabe trotz Hinweises auf die Rechtsfolgen unterlassen, so können die Zustellungen im Verfahren über die einstweilige Verfügung durch Hinterlegung so lange ohne vorausgehenden Zustellversuch vorgenommen werden (§§ 8 und 23 Zustellgesetz), bis dem Gericht eine Abgabestelle bekanntgegeben wird.
 
@@ -4295,12 +4295,12 @@ soweit dem nicht schwerwiegende Interessen des Antragsgegners zuwiderlaufen.
 (2) Unter mehreren im einzelnen Falle gleich anwendbaren Verfügungen ist diejenige zu bewilligen, die zur Hintanhaltung der nach den besonderen Verhältnissen zu besorgenden Gefährdung am geeignetsten ist, bei gleicher Eignung aber die den Gegner der gefährdeten Partei am wenigsten beschwerende Verfügung.
 
 ## § 393
-<!-- {"label":"§ 393","id":"NOR40105215","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 393","id":"NOR40163876","since":"2014-08-12","amended_by":"BGBl. I Nr. 69/2014"} -->
 
 **§. 393.**
 (1) Einstweilige Verfügungen werden stets auf Kosten der antragstellenden Partei getroffen, unbeschadet eines ihr zustehenden Anspruches auf Ersatz dieser Kosten. Dies gilt insbesondere auch von den Kosten des Erlages, der Verwahrung oder Verwaltung mit Verbot belegter Sachen (§. 385). Ein allfälliger Kostenersatzanspruch des Gegners der gefährdeten Partei richtet sich nach den Kostenersatzbestimmungen des Verfahrens in der Hauptsache.
 (2) Im Verfahren über einstweilige Verfügungen nach §§ 382b, 382e und 382g richtet sich die Kostenersatzpflicht nach den Bestimmungen der ZPO.
-(3) Bei Bewilligung einer einstweiligen Verfügung kann, auch außer dem Falle der Anordnung einer Haft, der antragstellenden Partei aufgetragen werden, den zur Vollziehung der erlassenen Verfügung erforderlichen Geldbetrag im vorhinein in der Gerichtskanzlei zu erlegen. Vor Nachweis dieses Erlages darf mit der Vollziehung der Verfügung nicht begonnen werden.
+(3) Bei Bewilligung einer einstweiligen Verfügung kann der antragstellenden Partei aufgetragen werden, den zur Vollziehung der erlassenen Verfügung erforderlichen Geldbetrag im Vorhinein gerichtlich zu erlegen. Vor Nachweis dieses Erlages darf mit der Vollziehung der Verfügung nicht begonnen werden.
 
 ## § 394
 <!-- {"label":"§ 394","id":"NOR12021347","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -4393,16 +4393,18 @@ Eine zur Deckung der Kosten oder der Schadenersatzansprüche von der gefährdete
 (4) Im übrigen sind die Bestimmungen über das Exekutionsverfahren sinngemäß anzuwenden, sofern nicht in diesem Teil etwas anderes bestimmt ist.
 
 ## § 403
-<!-- {"label":"§ 403","id":"NOR40058041","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 403","id":"NOR40163878","since":"2014-08-12","amended_by":"BGBl. I Nr. 69/2014"} -->
 
 **Dritter Teil**
-**In-Kraft-Treten, Schluss- und Übergangsbestimmungen**
+**Begleitregelungen**
 **Strafbestimmung**
 § 403. Wer gegen § 73a verstößt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 1 500 Euro zu bestrafen. Neben der Verhängung einer Geldstrafe kann auch über den Entzug der Abfrageberechtigung erkannt werden, wenn dies erforderlich erscheint, um den Betroffenen von weiteren gleichartigen Verwaltungsübertretungen abzuhalten.
 
 ## § 404
-<!-- {"label":"§ 404","id":"NOR40058042","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 404","id":"NOR40163880","since":"2014-08-12","amended_by":"BGBl. I Nr. 69/2014"} -->
 
+**Vierter Teil**
+**Inkrafttreten, Schluss- und Übergangsbestimmungen**
 **Inkrafttreten**
 § 404. (1) Die §§ 290 Abs. 1 Z 3 und 290a Abs. 1 Z 8 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft.
 (2) § 382c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 146/1999 tritt mit 1. Jänner 2000 in Kraft.
@@ -4513,6 +4515,24 @@ Eine zur Deckung der Kosten oder der Schadenersatzansprüche von der gefährdete
 <!-- {"label":"§ 416","id":"NOR40134796","since":"2011-12-29","amended_by":"BGBl. I Nr. 139/2011"} -->
 
 § 416. § 290 Abs. 1 Z 10 und § 290a Abs. 1 Z 6 in der Fassung BGBl. I Nr. 139/2011 treten mit 1. Jänner 2012 in Kraft.
+
+## § 417
+<!-- {"label":"§ 417","id":"NOR40163882","since":"2014-08-12","amended_by":"BGBl. I Nr. 69/2014"} -->
+
+**Inkrafttreten und Übergangsbestimmungen zur EO-Novelle 2014**
+§ 417. (1) §§ 1, 18, 45, 65, 150, 177, 177a, 187a, 196, 249, 278, 292l, 312, 370, 379, 381 und 397 in der Fassung der EO-Nov. 2014, BGBl. I Nr. 69/2014, treten mit 1. Oktober 2014 in Kraft. Sie sind, soweit im Folgenden nichts anderes bestimmt ist, auf Exekutionsverfahren anzuwenden, in denen der Exekutionsantrag nach dem 30. September 2014 bei Gericht einlangt.
+(2) § 1 Z 8 in der Fassung der EO-Nov. 2014, BGBl. I Nr. 69/2014, ist anzuwenden, wenn die gerichtliche Entscheidung betreffend die vermögensrechtliche Anordnung nach dem 30. September 2014 ergangen ist.
+(3) §§ 35, 36, 38 und 403a in der Fassung der EO-Nov. 2014, BGBl. I Nr. 69/2014, treten mit 1. Jänner 2015 in Kraft; sie sind anzuwenden, wenn der verfahrenseinleitende Schriftsatz nach dem 31. Dezember 2014 bei Gericht einlangt.
+(4) § 42 in der Fassung der EO-Nov. 2014, BGBl. I Nr. 69/2014, tritt mit 1. Jänner 2015 in Kraft und ist anzuwenden, wenn der Antrag auf Aufschiebung nach dem 31. Dezember 2014 bei Gericht einlangt.
+(5) § 45 Abs. 3 in der Fassung der EO-Nov. 2014, BGBl. I Nr. 69/2014, ist anzuwenden, wenn der Antrag auf Einstellung, Einschränkung oder Aufschiebung nach dem 30. September 2014 bei Gericht einlangt.
+(6) § 65 in der Fassung der EO-Nov. 2014, BGBl. I Nr. 69/2014, ist anzuwenden, wenn die Entscheidung der ersten Instanz nach dem 30. September 2014 liegt.
+(7) §§ 86b und 86c in der Fassung der EO-Nov. 2014, BGBl. I Nr. 69/2014, treten mit 11. Jänner 2015 in Kraft.
+(8) § 150 Abs. 1a in der Fassung der EO-Nov. 2014, BGBl. I Nr. 69/2014, ist anzuwenden, wenn die Schätzung nach dem 30. September 2014 angeordnet wird.
+(9) §§ 177, 177a und § 278 in der Fassung der EO-Nov. 2014, BGBl. I Nr. 69/2014, sind anzuwenden, wenn die Vereinbarung nach § 177a Abs. 1 nach dem 30. September 2014 abgeschlossen oder abzuschließen versucht wurde.
+(10) § 187a in der Fassung der EO-Nov. 2014, BGBl. I Nr. 69/2014, ist anzuwenden, wenn der Zuschlag nach dem 30. September 2014 erteilt wird.
+(11) § 196 in der Fassung der EO-Nov. 2014, BGBl. I Nr. 69/2014, ist anzuwenden, wenn das Überbot nach dem 30. September 2014 bei Gericht einlangt.
+(12) § 292l Abs. 1 und § 312 Abs. 4 in der Fassung der EO-Nov. 2014, BGBl. I Nr. 69/2014, sind anzuwenden, wenn der Antrag auf Einstellung nach dem 30. September 2014 bei Gericht einlangt.
+(13) § 397 in der Fassung der EO-Nov. 2014, BGBl. I Nr. 69/2014, ist anzuwenden, wenn die einstweilige Verfügung nach dem 30. September 2014 bewilligt wird.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40009628","since":"2000-10-01"} -->
