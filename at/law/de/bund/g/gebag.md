@@ -989,6 +989,14 @@ fällt die Zuziehung in die Zeit von 20 Uhr bis 6 Uhr oder auf einen Samstag, So
 - 4. Maßnahmen zur Vollziehung dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an getroffen werden. Sie dürfen frühestens mit dem Inkrafttreten der betreffenden Bestimmung in Wirksamkeit gesetzt werden.
 - 5. Verweisungen in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen. Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
+## Art. 7 § 1
+<!-- {"label":"Art. 7 § 1","id":"NOR40164074","since":"2014-08-12"} -->
+
+**Artikel 7**
+**Inkrafttreten und Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 71/2014, zu § 25, BGBl. Nr. 136/1975)**
+§ 1. Art. 7 (Anm.: richtig: Art. 6) (§ 25 Abs. 1a und 3 GebAG) in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 tritt mit 1. Jänner 2015 in Kraft und ist auf Aufträge anzuwenden, die nach seinem Inkrafttreten erteilt werden.
+
 ## Art. 11 § 12
 <!-- {"label":"Art. 11 § 12","id":"NOR40154447","since":"2013-08-01"} -->
 
