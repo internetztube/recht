@@ -82,32 +82,33 @@ language_status: "official"
 (3) Maßnahmen zur beruflichen Rehabilitation und damit zusammenhängende Maßnahmen der sozialen Rehabilitation sind unbeschadet der noch abzuschließenden Vereinbarungen gemäß Artikel 15a B-VG durch die Sozialversicherungsträger, das Bundesamt für Soziales und Behindertenwesen und das Arbeitsmarktservice einvernehmlich zu erbringen. Das Ausmaß der Kostentragung richtet sich nach den gemäß § 2 abgeschlossenen Vereinbarungen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40100639","since":"2008-10-26","amended_by":"BGBl. I Nr. 109/2008"} -->
+<!-- {"label":"§ 8","id":"NOR40163647","since":"2014-08-12","amended_by":"BGBl. I Nr. 66/2014"} -->
 
-| ABSCHNITT II |
-| BUNDESBEHINDERTENBEIRAT |
+**ABSCHNITT II**
+**BUNDESBEHINDERTENBEIRAT**
 § 8. (1) Beim Bundesministerium für Arbeit und Soziales ist ein Bundesbehindertenbeirat zu errichten.
 (2) Dem Bundesbehindertenbeirat obliegen
 - 1. die Beratung des Bundesministers für Arbeit und Soziales in allen grundsätzlichen Fragen der Behindertenpolitik;
 - 2. die Abgabe von Gutachten und Stellungnahmen sowie die Erstattung von Empfehlungen in allen wichtigen, die Interessen behinderter Menschen berührenden Angelegenheiten;
-- 3. die Unterstützung des Bundesministers für Arbeit und Soziales bei der Koordinierung der gesetzlichen und sonstigen Maßnahmen auf dem Gebiete der Behindertenhilfe;
+- 3. die Unterstützung des Bundesministers für Arbeit und Soziales bei der Koordinierung der gesetzlichen und sonstigen Maßnahmen auf dem Gebiete der Behindertenhilfe insbesondere im Zusammenhang mit dem Nationalen Aktionsplan Behinderung 2012-2020;
 - 4. die Überwachung der Einhaltung der UN-Konvention „Übereinkommen über die Rechte von Menschen mit Behinderungen“ vom 13. Dezember 2006 in Angelegenheiten, die in Gesetzgebung und Vollziehung Bundessache sind, durch einen unabhängigen und weisungsfreien Monitoringausschuss (§ 13).
 (3) Der Bundesbehindertenbeirat ist in allen wichtigen Fragen der Behindertenhilfe vom Bundesminister für Arbeit und Soziales zu hören. Er kann zur Vorbereitung und Behandlung bestimmter Aufgaben Ausschüsse einsetzen.
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 60/2001)
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 60/2001)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40124746","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 9","id":"NOR40163648","since":"2014-08-12","amended_by":"BGBl. I Nr. 66/2014"} -->
 
 § 9. (1) Dem Beirat gehören als stimmberechtigte Mitglieder an:
 - 1. der Vorsitzende,
 - 2. je ein Vertreter der im Nationalrat vertretenen Parteien,
-- 3. je ein Vertreter des Bundesministeriums für Soziales und Konsumentenschutz, des Bundesministeriums für Finanzen, des Bundesministeriums für Gesundheit, Familie und Jugend, des Bundesministeriums für Wirtschaft und Arbeit sowie das Bundeskanzleramt,
+- 3. je ein Vertreter/eine Vertreterin des Bundesministeriums für Arbeit, Soziales und Konsumentenschutz, des Bundesministeriums für Gesundheit, des Bundesministeriums für Familie und Jugend, des Bundesministeriums für Wissenschaft, Forschung und Wirtschaft sowie des Bundesministeriums für Bildung und Frauen,
 - 4. zwei Vertreter der Bundesländer,
 - 5. ein Vertreter des Hauptverbandes der österreichischen Sozialversicherungsträger,
 - 6. je drei Vertreter der Dienstgeber- und Dienstnehmerorganisationen,
-- 7. sieben Vertreter der organisierten Behinderten und der organisierten Kriegsopfer,
+- 7. acht Vertreter/Vertreterinnen der organisierten Menschen mit Behinderung, der organisierten Selbstvertreter und der organisierten Kriegsopfer,
 - 8. der Behindertenanwalt (§ 13b),
-- 9. ein Vertreter des Österreichischen Seniorenrates.
+- 9. ein Vertreter des Österreichischen Seniorenrates,
+- 10. der/die Vorsitzende des Monitoringausschusses (§13).
 (2) Den Vorsitz führt der Bundesminister für Arbeit und Soziales oder ein von ihm aus dem Stande der Bediensteten des Bundesministeriums für Arbeit und Soziales bestellter Vertreter.
 (3) Der Vorsitzende ist berechtigt, Fachleute mit beratender Stimme beizuziehen. Sind Fragen zu behandeln, durch welche die Zuständigkeit eines Bundesministeriums berührt wird, das nicht im Abs. 1 Z 3 angeführt ist, so hat der Vorsitzende auch einen Vertreter dieses Bundesministeriums als stimmberechtigtes Mitglied beizuziehen.
 (4) Die Funktionsperiode des Beirates beträgt vier Jahre. Nach Ablauf der Funktionsperiode hat der alte Beirat die Geschäfte so lange weiterzuführen, bis der neue Beirat zusammentritt. Die Zeit der Weiterführung der Geschäfte durch den alten Beirat zählt auf die vierjährige Funktionsperiode des neuen Beirates.
@@ -169,7 +170,7 @@ als stimmberechtigte Mitglieder sowie je ein Vertreter des Bundesministeriums f�
 (9) In Angelegenheiten, die in Gesetzgebung Bundessache und in Vollziehung Landessache sind, sind die Aufgaben gemäß Abs. 2 von den in Ausführung des Abs. 8 geschaffenen oder benannten Stellen wahrzunehmen.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40066877","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"§ 13a","id":"NOR40163649","since":"2014-08-12","amended_by":"BGBl. I Nr. 66/2014"} -->
 
 **ABSCHNITT IIa**
 **BERICHT ÜBER DIE LAGE DER BEHINDERTEN MENSCHEN**
@@ -177,7 +178,8 @@ als stimmberechtigte Mitglieder sowie je ein Vertreter des Bundesministeriums f�
 (2) Im Sinne des § 1 ist insbesondere zu berichten über
 - 1. die Maßnahmen zur Sicherung der bestmöglichen Teilnahme von Menschen mit Behinderung an allen Bereichen des gesellschaftlichen Lebens und deren Auswirkungen,
 - 2. die Auswirkungen des Bundes-Behindertengleichstellungsgesetzes (BGBl. I Nr. 82/2005),
-- 3. die Tätigkeit des Behindertenanwalts (Abschnitt IIb).
+- 3. die Tätigkeit des Behindertenanwalts (Abschnitt IIb),
+- 4. die in Umsetzung der UN-Konvention „Übereinkommen über die Rechte von Menschen mit Behinderungen“ getroffenen Maßnahmen.
 (3) Die Bundesregierung hat den Bericht dem Nationalrat vorzulegen.
 
 ## § 13b
@@ -196,28 +198,28 @@ als stimmberechtigte Mitglieder sowie je ein Vertreter des Bundesministeriums f�
 (3) Der Behindertenanwalt hat jährlich einen Tätigkeitsbericht an den Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz zu legen sowie dem Bundesbehindertenbeirat (§ 8) mündlich zu berichten.
 
 ## § 13d
-<!-- {"label":"§ 13d","id":"NOR40130123","since":"2011-08-01","amended_by":"BGBl. I Nr. 58/2011"} -->
+<!-- {"label":"§ 13d","id":"NOR40163650","since":"2014-08-12","amended_by":"BGBl. I Nr. 66/2014"} -->
 
 **Bestellung des Behindertenanwalts**
 § 13d. (1) Der Behindertenanwalt ist auf die Dauer von vier Jahren zu bestellen. Eine Wiederbestellung ist zulässig. Nach Ablauf der vierjährigen Funktionsperiode hat der amtierende Behindertenanwalt die Geschäfte so lange weiterzuführen, bis ein neuer Behindertenanwalt bestellt ist. Die Zeit der Weiterführung der Geschäfte durch den amtierenden Behindertenanwalt zählt auf die Funktionsperiode des neu bestellten Behindertenanwalts.
-(2) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat vor Bestellung eines Behindertenanwalts die Funktion öffentlich auszuschreiben. Menschen mit Behinderung sind ausdrücklich zur Bewerbung einzuladen.
+(2) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat vor Bestellung (vor der Wiederbestellung) eines Behindertenanwalts die Funktion öffentlich auszuschreiben. Menschen mit Behinderung sind ausdrücklich zur Bewerbung einzuladen.
 (3) Zum Behindertenanwalt kann nur bestellt werden, wer eigenberechtigt ist und folgende Voraussetzungen aufweist:
 - 1. besondere Erfahrungen und Kenntnisse auf den Gebieten der Belange von Menschen mit Behinderung, der Gleichbehandlung und der entsprechenden Rechtsvorschriften,
 - 2. Kenntnisse des Arbeits- und Sozialrechts,
 - 3. praktische Erfahrungen im Hinblick auf die Aufgabengebiete des Behindertenanwalts.
 Bei gleicher sonstiger Eignung ist einem Menschen mit Behinderung bei der Bestellung der Vorzug zu geben.
-(4) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat nach Einlangen der Bewerbungen und vor der Bestellung den Bundesbehindertenbeirat (§ 8) anzuhören. Die im § 10 Abs. 1 Z 6 genannte Vereinigung hat ein Hearing mit den in die engere Wahl gezogenen Bewerbern durchzuführen.
+(4) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat nach Einlangen der Bewerbungen und vor der Bestellung (vor der Wiederbestellung) des Behindertenanwalts den Bundesbehindertenbeirat (§8) anzuhören. Die im § 10 Abs. 1 Z 6 genannte Vereinigung hat mit den in die engere Wahl gezogenen Bewerbern/Bewerberinnen ein öffentliches Hearing durchzuführen.
 (5) Der Behindertenanwalt ist zur gewissenhaften Ausübung seiner Funktion und – sofern er nicht der Amtsverschwiegenheit gemäß Art. 20 BVG unterliegt – zur Verschwiegenheit über alle ihm in Ausübung seiner Tätigkeit bekannt gewordenen Geschäfts- und Betriebsgeheimnisse sowie privaten Daten und Familienverhältnisse verpflichtet.
 (6) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat den Behindertenanwalt von seiner Funktion zu entheben, wenn dieser die Enthebung beantragt oder die Pflichten seiner Funktion vernachlässigt.
 (7) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat einen Bediensteten seines Ressorts als Stellvertreter des Behindertenanwalts zu bestellen, der diesen im Fall einer aus einem wichtigen Grund eingetretenen vorübergehenden Verhinderung für die Dauer von höchstens 12 Monaten vertritt. Der Behindertenanwalt hat seine Verhinderung dem Bundesminister für Arbeit, Soziales und Konsumentenschutz mitzuteilen. Die Abs. 3 bis 6, § 13c und § 13e Abs. 2 sind anzuwenden.
 
 ## § 13e
-<!-- {"label":"§ 13e","id":"NOR40066884","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"§ 13e","id":"NOR40163651","since":"2014-08-12","amended_by":"BGBl. I Nr. 66/2014"} -->
 
 **Geschäftsführung und Kosten**
 § 13e. (1) Zur Führung der laufenden Geschäfte ist beim Bundesministerium für soziale Sicherheit, Generationen und Konsumentenschutz ein Büro einzurichten. Für die sachlichen und personellen Erfordernisse hat das Bundesministerium für soziale Sicherheit, Generationen und Konsumentenschutz aufzukommen. Die Landesstellen des Bundesamtes für Soziales und Behindertenwesen haben den Behindertenanwalt bei der Erfüllung seiner Aufgaben, insbesondere bei der Abhaltung von Sprechtagen, nach Bedarf zu unterstützen.
 (2) Steht der Behindertenanwalt im aktiven Bundesdienst, steht ihm unter Fortzahlung seiner Dienstbezüge die zur Erfüllung seiner Aufgaben notwendige freie Zeit zu; die Inanspruchnahme ist dem Dienstvorgesetzten mitzuteilen. Er hat Anspruch auf den Ersatz der Reisegebühren nach den für ihn geltenden Vorschriften.
-(3) In allen anderen Fällen gebührt ihm eine Vergütung für seine Tätigkeit sowie der Ersatz der Reise- und Aufenthaltskosten unter sinngemäßer Anwendung der für Schöffen und Geschworene geltenden Bestimmungen des Gebührenanspruchsgesetzes 1975, BGBl. Nr. 136. Die Höhe der Vergütung hat der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen.
+(3) In allen anderen Fällen gebührt ihm neben dem Ersatz der Reise- und Aufenthaltskosten unter sinngemäßer Anwendung der für Schöffen und Geschworene geltenden Bestimmungen des Gebührenanspruchsgesetzes 1975, BGBl. Nr. 136, für seine Tätigkeit eine Aufwandsentschädigung in Höhe von 70% des Ausgangsbetrages gemäß § 2 des Bundesgesetzes über die Bezüge der obersten Organe des Bundes, der Mitglieder des Nationalrates und des Bundesrates und die von Österreich entsandten Mitglieder des Europäischen Parlaments (Bundesbezügegesetz-BBezG), BGBl. I Nr. 64/1997.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40035666","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
@@ -353,39 +355,6 @@ Bei gleicher sonstiger Eignung ist einem Menschen mit Behinderung bei der Bestel
 **Kostentragung**
 § 32. Der aus der Vollziehung der Bestimmungen über den Unterstützungsfonds für Menschen mit Behinderung erwachsende Verwaltungsaufwand ist vom Bund zu tragen.
 
-## § 33
-<!-- {"label":"§ 33","id":"NOR40018838","since":"2001-07-01"} -->
-
-**ABSCHNITT IVa**
-**ZUWENDUNGEN ZUR UNTERSTÜTZUNG FÜR BEZIEHER VON RENTEN AUS DER**
-**UNFALLVERSICHERUNG**
-§ 33. (1) Zuwendungen aus dem Unterstützungsfonds für Menschen mit Behinderung können nach Maßgabe der für diesen Zweck verfügbaren Mittel außerdem jenen Personen gewährt werden, denen auf Grund der seit 1. Jänner 2001 geltenden Besteuerung ihrer Bezüge aus der gesetzlichen Unfallversicherung oder aus einer gesetzlichen Unfallversorgung Mehrbelastungen entstehen.
-(2) Die Mehrbelastung wird bis zu dem sich aus Abs. 3 ergebenden Betrag abgegolten, wenn das zu versteuernde Einkommen (§ 33 des Einkommensteuergesetzes 1988, BGBl. Nr. 400) eines Beziehers einer Dauerleistung aus der gesetzlichen Unfallversicherung oder aus einer gesetzlichen Unfallversorgung den Betrag von 230 000 S (16 714,75 Euro) jährlich nicht übersteigt.
-(3) Die Mehrbelastung ist der Unterschiedsbetrag zwischen jener Einkommensteuer, die bei Einbeziehung der Dauerleistung in das steuerpflichtige Einkommen anfällt, und jener Einkommensteuer, die sich ergibt, wenn die Dauerleistung nicht in das steuerpflichtige Einkommen einbezogen wird.
-(4) Übersteigt das zu versteuernde Einkommen den Betrag von 230 000 S (16 714,75 Euro) jährlich, wird die Mehrbelastung teilweise abgegolten, sofern der übersteigende Betrag nicht höher ist als der Unterschiedsbetrag im Sinne des Abs. 3. Bei einer teilweisen Abgeltung ist der Unterschiedsbetrag im Sinne des Abs. 3 um den übersteigenden Betrag zu kürzen.
-(5) Über die Abgeltung nach Abs. 4 hinaus kann die Mehrbelastung nach Maßgabe der Richtlinien gemäß § 34 Abs. 2 teilweise abgegolten werden.
-
-## § 34
-<!-- {"label":"§ 34","id":"NOR40035672","since":"2003-01-01"} -->
-
-§ 34. (1) Ansuchen auf Gewährung einer Zuwendung können innerhalb von drei Jahren nach Ablauf des Jahres, für das die Abgeltung der Mehrbelastung begehrt wird, beim Bundesamt für Soziales und Behindertenwesen eingebracht werden.
-(2) Die Entscheidung über die Gewährung von Zuwendungen nach diesem Abschnitt hat nach den vom Bundesminister für soziale Sicherheit und Generationen als Verwalter des Fonds erlassenen Richtlinien zu erfolgen. Die Richtlinien haben für Fälle einer teilweisen Abgeltung nach § 33 Abs. 5 vorzusehen, dass eine solche insoweit erfolgt, als durch die Mehrbelastung eine unvermeidliche besondere Härte durch Entfall eines den Umständen nach erheblichen Einkommensteils oder eine Gefährdung des angemessenen Unterhalts bewirkt wird. Dabei ist auf
-- a) die seit dem Eintritt des Versicherungsfalles und dem Inkrafttreten der Steuerpflicht vergangene Zeit,
-- b) das Gesamteinkommen,
-- c) die Familienverhältnisse und Unterhaltspflichten,
-- d) den Anteil der Unfallrente am Gesamteinkommen und den durch die Steuerpflicht eingetretenen Einkommensentfall im Verhältnis zu dem zur Verfügung stehenden Gesamteinkommen,
-- e) sonstige im Vertrauen auf die bisherige Rechtslage eingegangene Zahlungsverpflichtungen im Zusammenhang mit Wohnraumbeschaffung oder Wohnraumadaptierung im notwendigen Ausmaß sowie mit der Aufrechterhaltung der eigenen Mobilität und
-- f) eine allfällige Erhöhung der Zusatzrente gemäß § 205a Abs. 1 Z 2 ASVG in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 bzw. gleichartiger Bestimmungen
-Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann auch in entsprechenden Pauschalbeträgen festgesetzt werden. Die Richtlinien haben weiters Bestimmungen über das Verfahren und die Vorschüsse zu enthalten.
-(3) § 24 ist auf Zuwendungen nach diesem Abschnitt nicht anzuwenden; §§ 25 und 26 sind sinngemäß anzuwenden. Die Auszahlung der Zuwendung erfolgt einmal pro Kalenderjahr; Vorschüsse können gewährt werden.
-(4) Die Abgabenbehörden haben dem Fonds jene Daten, die eine wesentliche Voraussetzung zur Wahrnehmung der ihnen durch dieses Bundesgesetz übertragenen Aufgaben darstellen, elektronisch zu übermitteln. Der Bundesminister für Finanzen wird ermächtigt, im Einvernehmen mit dem Bundesminister für soziale Sicherheit und Generationen den Inhalt und das Verfahren der elektronischen Übermittlung durch Verordnung festzulegen. In dieser Verordnung kann auch ein Verfahren festgelegt werden, das die Gewährung einer Zuwendung nach § 33 Abs. 1 bis 4 und die auf Grund einer Veranlagung zur Einkommensteuer anfallende Abgabenschuld zeitlich abstimmt.
-
-## § 35
-<!-- {"label":"§ 35","id":"NOR40059704","since":"2004-01-01"} -->
-
-§ 35. (1) Der Aufwand, der dem Fonds für die Abgeltung der Mehrbelastungen nach diesem Abschnitt erwächst, ist vom Bund insoweit zu ersetzen, als er den von der Allgemeinen Unfallversicherungsanstalt für Zwecke der Abgeltung von Aufwendungen nach diesem Abschnitt bis zum 31. Dezember 2003 geleisteten Beitrag übersteigt, wobei bedarfsgerechte Vorschüsse zu leisten sind.
-(2) Der Fonds ist verpflichtet, die Mittel für die Abgeltung der Mehrbelastungen nach diesem Abschnitt von den übrigen Fondsmitteln zu trennen und in einem gesonderten Verrechnungskreis darzustellen. Die Abrechnung hat mit dem Rechnungsabschluss zu erfolgen.
-
 ## § 39a
 <!-- {"label":"§ 39a","id":"NOR12116489","since":"1999-09-01","amended_by":"BGBl. I Nr. 177/1999"} -->
 
@@ -410,9 +379,9 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 (2) Behinderten Menschen, die nicht dem im Abs. 1 angeführten Personenkreis angehören, ist ein Behindertenpaß auszustellen, wenn und insoweit das Bundesamt für Soziales und Behindertenwesen auf Grund von Vereinbarungen des Bundes mit dem jeweiligen Land oder auf Grund anderer Rechtsvorschriften hiezu ermächtigt ist.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40120871","since":"2010-09-01","amended_by":"BGBl. I Nr. 81/2010"} -->
+<!-- {"label":"§ 41","id":"NOR40163653","since":"2014-08-12","amended_by":"BGBl. I Nr. 66/2014"} -->
 
-§ 41. (1) Als Nachweis für das Vorliegen der im § 40 genannten Voraussetzungen gilt der letzte rechtskräftige Bescheid eines Rehabilitationsträgers (§ 3) oder ein rechtskräftiges Urteil eines Gerichtes nach dem Arbeits- und Sozialgerichtsgesetz, BGBl. Nr. 104/1985. Das Bundesamt für Soziales und Behindertenwesen hat den Grad der Behinderung nach der Einschätzungsverordnung (BGBl. II Nr. 261/2010) unter Mitwirkung von ärztlichen Sachverständigen einzuschätzen, wenn
+§ 41. (1) Als Nachweis für das Vorliegen der im § 40 genannten Voraussetzungen gilt der letzte rechtskräftige Bescheid eines Rehabilitationsträgers (§ 3), ein rechtskräftiges Urteil eines Gerichtes nach dem Arbeits- und Sozialgerichtsgesetz, BGBl. Nr. 104/1985, ein rechtskräftiges Erkenntnis des Bundesverwaltungsgerichtes oder die Mitteilung über die Gewährung der erhöhten Familienbeihilfe gemäß § 8 Abs. 5 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376. Das Bundesamt für Soziales und Behindertenwesen hat den Grad der Behinderung nach der Einschätzungsverordnung (BGBl. II Nr. 261/2010) unter Mitwirkung von ärztlichen Sachverständigen einzuschätzen, wenn
 - 1. nach bundesgesetzlichen Vorschriften Leistungen wegen einer Behinderung erbracht werden und die hiefür maßgebenden Vorschriften keine Einschätzung vorsehen oder
 - 2. zwei oder mehr Einschätzungen nach bundesgesetzlichen Vorschriften vorliegen und keine Gesamteinschätzung vorgenommen wurde oder
 - 3. ein Fall des § 40 Abs. 2 vorliegt.
@@ -420,9 +389,9 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 (3) Entspricht ein Behindertenpasswerber oder der Inhaber eines Behindertenpasses ohne triftigen Grund einer schriftlichen Aufforderung zum Erscheinen zu einer zumutbaren ärztlichen Untersuchung nicht, verweigert er eine für die Entscheidungsfindung unerlässliche ärztliche Untersuchung oder weigert er sich, die zur Durchführung des Verfahrens unerlässlichen Angaben zu machen, ist das Verfahren einzustellen. Er ist nachweislich auf die Folgen seines Verhaltens hinzuweisen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40035677","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
+<!-- {"label":"§ 42","id":"NOR40163654","since":"2014-08-12","amended_by":"BGBl. I Nr. 66/2014"} -->
 
-§ 42. (1) Der Behindertenpaß hat den Vor- und Familiennamen, das Geburtsdatum, eine allfällige Versicherungsnummer, den Wohnort und einen festgestellten Grad der Behinderung oder der Minderung der Erwerbsfähigkeit zu enthalten und ist mit einem Lichtbild auszustatten. Zusätzliche Eintragungen, die dem Nachweis von Rechten und Vergünstigungen dienen, sind auf Antrag des behinderten Menschen zulässig. Die Eintragung ist vom Bundesamt für Soziales und Behindertenwesen vorzunehmen.
+§ 42. (1) Der Behindertenpass hat den Vornamen sowie den Familien- oder Nachnamen, das Geburtsdatum eine allfällige Versicherungsnummer und den festgestellten Grad der Behinderung oder der Minderung der Erwerbsfähigkeit zu enthalten und ist mit einem Lichtbild auszustatten. Zusätzliche Eintragungen, die dem Nachweis von Rechten und Vergünstigungen dienen, sind auf Antrag des behinderten Menschen zulässig. Die Eintragung ist vom Bundesamt für Soziales und Behindertenwesen vorzunehmen.
 (2) Der Behindertenpaß ist unbefristet auszustellen, wenn keine Änderung in den Voraussetzungen zu erwarten ist.
 
 ## § 43
@@ -438,10 +407,10 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 (2) Wenn der Behindertenpaß gemäß Abs. 1 ungültig ist oder der Verlust des Behindertenpasses glaubhaft gemacht wurde, ist ein neuer Behindertenpaß auszustellen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40157309","since":"2014-06-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"§ 45","id":"NOR40163655","since":"2014-08-12","amended_by":"BGBl. I Nr. 66/2014"} -->
 
 § 45. (1) Anträge auf Ausstellung eines Behindertenpasses, auf Vornahme einer Zusatzeintragung oder auf Einschätzung des Grades der Behinderung sind unter Anschluß der erforderlichen Nachweise bei dem Bundesamt für Soziales und Behindertenwesen einzubringen.
-(2) Ein Bescheid ist nur dann zu erteilen, wenn einem Antrag gemäß Abs. 1 nicht stattgegeben oder der Paß eingezogen wird.
+(2) Ein Bescheid ist nur dann zu erteilen, wenn einem Antrag gemäß Abs. 1 nicht stattgegeben, das Verfahren eingestellt (§ 41 Abs. 3) oder der Pass eingezogen wird. Dem ausgestellten Behindertenpass kommt Bescheidcharakter zu.
 (3) In Verfahren auf Ausstellung eines Behindertenpasses, auf Vornahme von Zusatzeintragungen oder auf Einschätzung des Grades der Behinderung hat die Entscheidung des Bundesverwaltungsgerichts durch den Senat zu erfolgen.
 (4) Bei Senatsentscheidungen in Verfahren gemäß Abs. 3 hat eine Vertreterin oder ein Vertreter der Interessenvertretung der Menschen mit Behinderung als fachkundige Laienrichterin oder fachkundiger Laienrichter mitzuwirken. Die fachkundigen Laienrichterinnen oder Laienrichter (Ersatzmitglieder) haben für die jeweiligen Agenden die erforderliche Qualifikation (insbesondere Fachkunde im Bereich des Sozialrechts) aufzuweisen.
 (5) Die im § 10 Abs. 1 Z 6 des Bundesbehindertengesetzes genannte Vereinigung entsendet die Vertreterin oder den Vertreter der Interessenvertretung der Menschen mit Behinderung. Hinsichtlich der Aufteilung des Nominierungsrechtes auf gleichartige Vereinigungen ist § 10 Abs. 2 des Bundesbehindertengesetzes anzuwenden. Für jede Vertreterin und jeden Vertreter ist jeweils auch die erforderliche Anzahl von Ersatzmitgliedern zu entsenden.
@@ -521,7 +490,7 @@ Die in Frage kommenden Datenarten sind:
 (3a) Die Datenanwendungen für die Besorgung der Aufgaben nach Abs. 3 haben Datenschutz und Datensicherheit zu gewährleisten. Insbesondere sind bei der Verwendung der Daten dem Stand der Technik entsprechende Datensicherungsmaßnahmen gemäß § 14 des Datenschutzgesetzes 2000 zu treffen. Die getroffenen Datensicherheitsmaßnahmen sind zu dokumentieren.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40149404","since":"2013-04-18","amended_by":"BGBl. I Nr. 71/2013"} -->
+<!-- {"label":"§ 54","id":"NOR40163656","since":"2014-08-12","amended_by":"BGBl. I Nr. 66/2014"} -->
 
 **Inkrafttreten**
 § 54. (1) Dieses Bundesgesetz tritt mit 1. Juli 1990 in Kraft.
@@ -542,6 +511,8 @@ Die in Frage kommenden Datenarten sind:
 (13) § 9 Abs. 1, § 10 Abs. 1, § 45 Abs. 4 und § 55 Abs. 6 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft. Der Abschnitt V samt Überschriften tritt mit Ablauf des 31. Dezember 2010 außer Kraft.
 (14) § 13d in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2011 tritt mit 1. August 2011 in Kraft.
 (15) Die §§ 45 Abs. 3 bis 6, § 46, § 51, § 52 Abs. 2 und § 53 Abs. 3 und 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 treten mit 1. Jänner 2014 in Kraft.
+(16) § 8 Abs. 2 Z 3, § 9 Abs. 1 Z 3,7 und 10, § 13a Abs. 2 Z 4, § 13d Abs. 2 und 4, § 13e Abs.3, § 41 Abs. 1, § 42 Abs.1 und § 45 Abs. 2 sowie die Aufhebung des Abschnittes IVa samt Überschrift in der Fassung des Bundesgesetzes, BGBl. I Nr. 66/2014, treten mit Ablauf des Tages ihrer Kundmachung in Kraft.
+(17) Abschnitt Va samt Überschrift tritt mit 1. Jänner 2015 in Kraft.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40157310","since":"2014-06-01","amended_by":"BGBl. I Nr. 138/2013"} -->
