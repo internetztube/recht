@@ -1462,13 +1462,14 @@ als strafbestimmender Wertbetrag hat der auf die Ware entfallende Abgabenbetrag 
 § 155. Rechtsmittel können ganz oder teilweise zurückgenommen werden. Die Zurücknahme ist bis zur Unterzeichnung der Rechtsmittelentscheidung, falls aber mündlich verhandelt wird, bis zum Schluß der mündlichen Verhandlung zulässig. Die Zurücknahme ist schriftlich bekanntzugeben oder zu Protokoll zu erklären. Sie hat für den Rechtsmittelwerber im Umfang der Zurücknahme den Verlust des Rechtsmittels zur Folge.
 
 ## Art. 1 § 156
-<!-- {"label":"Art. 1 § 156","id":"NOR40144933","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"Art. 1 § 156","id":"NOR40163384","since":"2014-08-12","amended_by":"BGBl. I Nr. 65/2014"} -->
 
 **2. Beschwerdeverfahren.**
 § 156. (1) Die Finanzstrafbehörde hat eine Beschwerde, die gegen ein von ihr erlassenes Erkenntnis (einen Bescheid) oder gegen die Ausübung unmittelbarer finanzstrafbehördlicher Befehls- und Zwangsgewalt oder wegen Verletzung der Entscheidungspflicht eingebracht worden ist, durch Bescheid zurückzuweisen, wenn die Beschwerde nicht zulässig ist oder nicht fristgerecht eingebracht wurde.
 (2) Wenn eine Beschwerde nicht den im § 153 umschriebenen Erfordernissen entspricht oder wenn sie ein Formgebrechen aufweist, so hat die Finanzstrafbehörde dem Beschwerdeführer die Behebung der Mängel mit dem Hinweis aufzutragen, dass die Beschwerde nach fruchtlosem Ablauf einer gleichzeitig zu bestimmenden angemessenen Frist als zurückgenommen gilt.
 (3) Liegt ein Anlass zur Zurückweisung nach Abs. 1 oder zur Erteilung eines Auftrages nach Abs. 2 nicht vor oder sind etwaige Formgebrechen oder inhaltliche Mängel behoben, so ist die Beschwerde ungesäumt dem Bundesfinanzgericht unter Anschluss eines Vorlageberichtes vorzulegen. Der Vorlagebericht hat jedenfalls eine Stellungnahme zu den im Beschwerdeverfahren strittigen Tat- und Rechtsfragen sowie allfällige Anträge der Finanzstrafbehörde zu enthalten. Ausfertigungen der Beschwerde des Amtsbeauftragten (§ 153 Abs. 2) sind dem Beschuldigten und den gemäß § 122 dem Verfahren zugezogenen Nebenbeteiligten zuzustellen.
 (4) Das Bundesfinanzgericht hat zunächst zu prüfen, ob ein von der Finanzstrafbehörde nicht aufgegriffener Grund zur Zurückweisung oder für einen Auftrag zur Mängelbehebung vorliegt, und hat erforderlichenfalls selbst sinngemäß nach den Abs. 1 und 2 mit Beschluss vorzugehen.
+(5) Die Bestimmungen der Abs. 1 bis 4 gelten sinngemäß für Beschwerden gegen Bescheide des Bundesministeriums für Finanzen.
 
 ## Art. 1 § 157
 <!-- {"label":"Art. 1 § 157","id":"NOR40161303","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
@@ -2288,7 +2289,7 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 - 6. § 34 Abs. 3 des Gebührengesetzes 1957, BGBl. Nr. 267.
 
 ## Art. 4 § 265
-<!-- {"label":"Art. 4 § 265","id":"NOR40154159","since":"2013-08-01","amended_by":"BGBl. I Nr. 155/2013"} -->
+<!-- {"label":"Art. 4 § 265","id":"NOR40163385","since":"2014-08-12","amended_by":"BGBl. I Nr. 65/2014"} -->
 
 § 265. (1) Dieses Bundesgesetz tritt am 1. Jänner 1959, die Regelung der Abs. 3 und 6 jedoch am 30. Juni 1958 in Kraft.
 (1a) § 176 Abs. 4 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -2315,7 +2316,8 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 - c) Bis zum 31. Dezember 2013 vorgenommene Bestellungen gemäß § 67 in der vor dem Bundesgesetz BGBl. I Nr. 14/2013 geltenden Fassung gelten als für das Bundesfinanzgericht bis 31. Dezember 2017 erfolgt.
 (1t) § 254 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2013 tritt mit 1. Jänner 2014 in Kraft.
 (1u) Die §§ 67 Abs. 2, 70 Abs. 1, 71a Abs. 1 (Anm.: richtig: Abs. 2) und 73 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2013 treten mit 1. Jänner 2014 in Kraft.
-(1u) Wurde eine Erklärung über die Bereitschaft zur Erbringung von gemeinnützigen Leistungen vor Inkrafttreten des § 179 Abs. 3 FinStrG in der Fassung BGBl. I Nr. 155/2013 gegenüber der Finanzstrafbehörde abgegeben, so beginnt die Monatsfrist gemäß § 3a Abs. 2 StVG zur Erreichung eines Einvernehmens mit einer geeigneten Einrichtung erst ab der Kontaktaufnahme mit einem Vermittler gemäß § 3a Abs. 1 StVG, spätestens jedoch mit Inkrafttreten dieses Bundesgesetzes zu laufen.
+(1v) Wurde eine Erklärung über die Bereitschaft zur Erbringung von gemeinnützigen Leistungen vor Inkrafttreten des § 179 Abs. 3 FinStrG in der Fassung BGBl. I Nr. 155/2013 gegenüber der Finanzstrafbehörde abgegeben, so beginnt die Monatsfrist gemäß § 3a Abs. 2 StVG zur Erreichung eines Einvernehmens mit einer geeigneten Einrichtung erst ab der Kontaktaufnahme mit einem Vermittler gemäß § 3a Abs. 1 StVG, spätestens jedoch mit Inkrafttreten dieses Bundesgesetzes zu laufen.
+(1w) § 29 Abs. 3 und 6 treten mit 1. Oktober 2014 in Kraft. § 29 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2014 ist auf Selbstanzeigen, die nach dem 30. September 2014 erstattet werden, anzuwenden.
 (2) Das Bundesministerium für Finanzen kann die zur Vollziehung diese Bundesgesetzes erforderlichen Verordnungen schon vor den im Abs. 1 genannten Zeitpunkten erlassen. Solche Verordnungen treten jedoch frühestens mit dem gemäß Abs. 1 in Betracht kommenden Wirksamkeitsbeginn ihrer gesetzlichen Grundlage in Kraft.
 (3) Im Art. I des Bundesgesetzes vom 17. Dezember 1957, BGBl. Nr. 286, betreffend die Verlängerung der Geltungsdauer des Bundesgesetzes, womit der Dritte Teil der Abgabenordnung abgeändert und das gerichtliche Steuerstrafverfahren geregelt wird, treten an die Stelle der Worte „30. Juni 1958“ die Worte „31. Dezember 1958“.
 (Anm.: Abs. 4 wurde durch Art. 2 § 2 Abs. 2 Z 2, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
