@@ -3135,6 +3135,12 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 82 bis 
 **Inkrafttretensbestimmung zum GesRÄG 2013**
 § 276. § 69 Abs. 3a in der Fassung des Gesellschaftsrechts-Änderungsgesetzes 2013, BGBl. I Nr. 109/2013, tritt mit 1. Juli 2013 in Kraft.
 
+## § 277
+<!-- {"label":"§ 277","id":"NOR40163907","since":"2014-08-12","amended_by":"BGBl. I Nr. 69/2014"} -->
+
+**Inkrafttretensbestimmung zur Exekutionsordnungs-Novelle 2014**
+§ 277. § 20 Abs. 4 in der Fassung der Exekutionsordnungs-Novelle 2014, BGBl. I Nr. 69/2014, tritt mit 1. Jänner 2014 in Kraft.
+
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160380","since":"1999-05-01"} -->
 
