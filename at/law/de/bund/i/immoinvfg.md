@@ -407,7 +407,7 @@ Erträge des Immobilienfonds dürfen insoweit nicht ausgeschüttet werden, als s
 § 39. Verletzt eine Depotbank Bestimmungen dieses Bundesgesetzes oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung oder eines Bescheides, so sind die §§ 70 Abs. 4 und 96 BWG mit der Maßgabe anzuwenden, dass an die Stelle des Konzessionsentzuges gemäß § 70 Abs. 4 Z 3 BWG, die Rücknahme der Bewilligung gemäß § 35 tritt.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40153750","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
+<!-- {"label":"§ 40","id":"NOR40163796","since":"2014-08-12","amended_by":"BGBl. I Nr. 70/2014"} -->
 
 **Steuern**
 § 40. (1) Mit Auszahlung der Kapitalertragsteuer (§ 14 zweiter Satz) gelten
@@ -419,6 +419,7 @@ an die Anteilinhaber in dem aus dem Anteilrecht sich ergebenden Ausmaß als ausg
 - 3. Wurde Kapitalertragsteuer abgezogen, ist der Nachweis gemäß Z 2 gegenüber dem Abzugsverpflichteten zu erbringen. Dieser hat, wenn noch keine Realisierung im Sinne des Abs. 3 erfolgt ist, die Kapitalertragsteuer zu erstatten oder nachzubelasten und die Anschaffungskosten gemäß Abs. 3 zu korrigieren.
 (3) Die realisierte Wertsteigerung bei Veräußerung des Anteilscheines oder des Anteils an einem AIF in Immobilien unterliegt der Besteuerung gemäß § 27 Abs. 3 des Einkommensteuergesetzes 1988. Ausschüttungsgleiche Erträge erhöhen, steuerfreie Ausschüttungen und die Auszahlung der Kapitalertragsteuer (§ 14 zweiter Satz) vermindern beim Anteilinhaber die Anschaffungskosten des Anteilscheines oder des Anteils an einem AIF in Immobilien im Sinne des § 27a Abs. 3 Z 2 des Einkommensteuergesetzes 1988. Als Veräußerung gilt auch die Auszahlung von Anteilscheinen gemäß § 11 Abs. 1. Der Umtausch von Anteilen an einem Kapitalanlagefonds auf Grund der Zusammenlegung von Fondsvermögen gemäß § 3 Abs. 2 oder eines Anteilserwerbs gemäß § 15 Abs. 4 gilt nicht als Realisierung und die bisherigen Anschaffungskosten sind fortzuführen.
 (4) Werden Anteilscheine oder Anteile an einem AIF in Immobilien nicht in tatsächlicher und rechtlicher Hinsicht an einen unbestimmten Personenkreis angeboten, und erfolgt eine Veranlagung, sind die Ausschüttungen oder als ausgeschüttet geltende Gewinne gemäß 14 Abs. 4 um ein Viertel zu erhöhen.
+(5) Bei der erstmaligen Anwendung der Abs. 1 bis 4 auf bereits bestehende Organismen sind der Ermittlung der dem § 14 Abs. 4 entsprechenden Aufwertungsgewinne die steuerlichen Anschaffungskosten der Immobilien zu Grunde zu legen, wobei § 30 Abs. 3 zweiter und dritter Satz des Einkommensteuergesetzes 1988 sinngemäß anzuwenden sind. Die bis zur erstmaligen Anwendung der Abs. 1 bis 4 entstandenen Aufwertungsgewinne können gleichmäßig auf das Jahr der erstmaligen Anwendung und die vier nächsten Geschäftsjahre verteilt werden.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40153751","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
@@ -429,10 +430,10 @@ an die Anteilinhaber in dem aus dem Anteilrecht sich ergebenden Ausmaß als ausg
 (4) Werden durch die Einbringung von Vermögensgegenständen im Sinne des § 21 von mit eigenem Rechnungskreis eingerichtetem Sondervermögen von Aktiengesellschaften, für welche Genussrechte im Sinne des § 174 Aktiengesetz begeben sind, sowie von Aktiengesellschaften, deren nahezu ausschließlicher Zweck die Verwaltung von Immobilienvermögen ist, gegen Erwerb von Anteilscheinen in einen Immobilienfonds, Erwerbsvorgänge nach § 1 des Grunderwerbsteuergesetzes 1987 verwirklicht, so ist die Grunderwerbsteuer vom Zweifachen des Einheitswertes zu berechnen. Dies gilt nur dann, wenn das Sondervermögen und die Aktiengesellschaft zum 1. September 2003 bestanden hat, und die Anteilscheine an den Immobilienfonds im Zuge einer unmittelbar daran anschließenden Liquidation des Sondervermögens oder der Aktiengesellschaft an die Genussrechts- oder Aktieninhaber durchgereicht werden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40153752","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
+<!-- {"label":"§ 42","id":"NOR40163797","since":"2014-08-12","amended_by":"BGBl. I Nr. 70/2014"} -->
 
 § 42. Die Bestimmungen des § 40 sind auch auf ausländische Immobilienfonds anzuwenden. Als solche gelten:
-- 1. AIF in Immobilien im Sinne des AIFMG, deren Herkunftsmitgliedstaat nicht Österreich ist, ausgenommen Körperschaften, die mit einer inländischen unter § 7 Abs. 3 des Körperschaftsteuergesetzes fallenden Körperschaft vergleichbar sind.
+- 1. AIF in Immobilien im Sinne des AIFMG, deren Herkunftsstaat nicht Österreich ist, ausgenommen Körperschaften, die mit einer inländischen unter § 7 Abs. 3 des Körperschaftsteuergesetzes fallenden Körperschaft vergleichbar sind.
 - 2. Jede einem ausländischen Recht unterstehende Veranlagungsgemeinschaft in Immobilien, unabhängig von ihrer Rechtsform, deren Vermögen nach dem Gesetz, der Satzung oder tatsächlichen Übung nach den Grundsätzen der Risikostreuung angelegt ist, wenn sie nicht unter Z 1 fällt und eine der folgenden Voraussetzungen erfüllt:
   - a) Die Veranlagungsgemeinschaft unterliegt im Ausland tatsächlich direkt oder indirekt keiner der österreichischen Körperschaftsteuer vergleichbaren Steuer.
   - b) Die Gewinne der Veranlagungsgemeinschaft unterliegen im Ausland einer der österreichischen Körperschaftsteuer vergleichbaren Steuer, deren anzuwendender Steuersatz um mehr als 10 Prozentpunkte niedriger als die österreichische Körperschaftsteuer gemäß § 22 Abs. 1 KStG 1988 ist.
@@ -452,7 +453,7 @@ Bei AIF in Immobilien im Sinne des AIFMG gilt das Vermögen stets als nach den G
 § 43a. Kapitalanlagegesellschaften für Immobilien, die vor dem 22. Juli 2013 Tätigkeiten nach diesem Bundesgesetz ausüben, haben alle erforderlichen Maßnahmen zu setzen, um den aufgrund des AIFM-Gesetzes erlassenen Vorschriften nachzukommen und haben binnen eines Jahres nach Ablauf dieses Datums einen Antrag auf Konzession als AIFM zu stellen. Ansonsten entfällt die Berechtigung zur Verwaltung der Immobilienfonds.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40155667","since":"2013-08-08","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 44","id":"NOR40163798","since":"2014-08-12","amended_by":"BGBl. I Nr. 70/2014"} -->
 
 **In-Kraft-Treten**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. September 2003 in Kraft.
@@ -466,15 +467,16 @@ Bei AIF in Immobilien im Sinne des AIFMG gilt das Vermögen stets als nach den G
 (9) § 35 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2012 tritt mit 1. Juli 2012 in Kraft.
 (10) § 38 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2013 tritt mit 1. Jänner 2014 in Kraft.
 (11) § 1 Abs. 1, 1a und 1b, § 2 Abs. 1 und 2 und § 43a mit Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2013 treten mit 22. Juli 2013 in Kraft. § 2 Abs. 12 und 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2013 tritt mit 1. Jänner 2014 in Kraft.
-(12) § 40 bis § 42 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2013 gelten erstmals für Geschäftsjahre von Immobilienfonds und AIF in Immobilien im Sinne des AIFMG, die nach dem 21. Juli 2013 beginnen.
+(12) § 40 bis § 42 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2013 gelten erstmals für Geschäftsjahre von Immobilienfonds und AIF in Immobilien im Sinne des AIFMG, die nach dem 21. Juli 2013 beginnen. AIF des geschlossenen Typs, die nach dem 22. Juli 2013 keine zusätzlichen Anlagen tätigen (§ 67 Abs. 5 AIFMG) und keine neuen Anteile begeben, stellen für Zwecke der §§ 40 Abs. 1 Z 2 und 42 Z 1 keine AIF in Immobilien dar. Dies gilt nur, wenn nicht bereits im letzten Geschäftsjahr, das vor dem 22. Juli 2013 beginnt, § 40 oder § 42 in der Fassung vor dem BGBl. I Nr. 135/2013 auf den Organismus anzuwenden war.
+§ 124b Z 185 lit. c des Einkommensteuergesetzes 1988 und § 6b des Körperschaftsteuergesetzes 1988 gehen der Anwendung der §§ 40 und 42 vor.
 (13) § 33 Abs. 1 und § 35 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40155668","since":"2013-08-08"} -->
+<!-- {"label":"Art. 1","id":"NOR40163785","since":"2014-08-12"} -->
 
-**Artikel 1**
-**(Anm.: aus BGBl. I Nr. 184/2013, zu den §§ 33 und 35, BGBl. I Nr. 80/2003)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.6.2013 S. 338, und zur Anpassung des Aufsichtsrechts an die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.6.2013 S. 1, sowie der Umsetzung der Richtlinie 2011/89/EU zur Änderung der Richtlinien 98/78/EG, 2002/87/EG, 2006/48/EG und 2009/138/EG hinsichtlich der zusätzlichen Beaufsichtigung der Finanzunternehmen eines Finanzkonglomerats, ABl. Nr. L 326 vom 8.12.2011 S. 113.
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 70/2014, zu den §§ 40, 42 und 44, BGBl. I Nr. 80/2003)**
+Mit diesem Bundesgesetz wird die Richtlinie 2013/14/EU zur Änderung der Richtlinie 2003/41/EG über die Tätigkeiten und die Beaufsichtigung von Einrichtungen der betrieblichen Altersvorsorge, der Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) und der Richtlinie 2011/61/EU über die Verwalter alternativer Investmentfonds im Hinblick auf übermäßigen Rückgriff auf Ratings, ABl. Nr. L 145 vom 31.05.2013 S. 1, umgesetzt.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40043720","since":"2003-09-01"} -->
