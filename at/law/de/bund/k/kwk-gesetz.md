@@ -13,10 +13,10 @@ language_status: "official"
 # KWK-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40100647","since":"2009-02-23"} -->
+<!-- {"label":"§ 1","id":"NOR40164185","since":"2014-08-12","amended_by":"BGBl. I Nr. 72/2014"} -->
 
 **Verfassungsbestimmung**
-§ 1. (Verfassungsbestimmung) Die Erlassung, Aufhebung und Vollziehung von Vorschriften, wie sie in diesem Bundesgesetz enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich derer das B-VG etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können unmittelbar von den in diesem Bundesgesetz vorgesehenen Einrichtungen versehen werden.
+§ 1. (Verfassungsbestimmung) Die Erlassung, Aufhebung und Vollziehung von Vorschriften, wie sie in diesem Bundesgesetz enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich derer das B-VG etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können in unmittelbarer Bundesverwaltung besorgt werden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40100648","since":"2009-02-23"} -->
@@ -111,10 +111,12 @@ Die Berechnung des Effizienzkriteriums hat auf monatlicher Basis pro Anlage oder
 § 10. Die für die Gewährung von Förderungen nach diesem Bundesgesetz erforderlichen Mittel, werden durch das Zählpunktpauschale (§ 22 ÖSG) aufgebracht.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40100657","since":"2008-08-09"} -->
+<!-- {"label":"§ 11","id":"NOR40164195","since":"2014-08-12","amended_by":"BGBl. I Nr. 72/2014"} -->
 
 **Übergangsbestimmungen**
 § 11. Die zum Zeitpunkt der Kundmachung dieses Bundesgesetzes anhängigen Verfahren sind nach den Bestimmungen des Ökostromgesetzes, BGBl. I Nr. 149/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2008, weiterzuführen.
+(2) und (3) (Anm.: Treten mit 1.2.2015 in Kraft.)
+(4) Bei Anlagen, die gemäß § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2009 eine Zusicherung des Investitionszuschusses erhalten haben, gilt der Antrag auf Investitionszuschuss als zurückgezogen und die Zusicherung des Investitionszuschusses als verfallen, wenn die Anlage nicht innerhalb von vier Jahren nach Zusicherung des Investitionszuschusses durch den Bundesminister für Wissenschaft, Forschung und Wirtschaft in Betrieb genommen wird. Diese Frist kann von der Abwicklungsstelle für die Gewährung von Investitionszuschüssen einmal um weitere zwei Jahre verlängert werden, wenn besonders berücksichtigungswürdige Gründe vorliegen. Die Inbetriebnahme ist durch eine Bestätigung des Netzbetreibers der Abwicklungsstelle für Investitionszuschüsse nachzuweisen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40100658","since":"2009-02-23"} -->
