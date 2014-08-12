@@ -41,10 +41,10 @@ language_status: "official"
 - 7. Personen, die keinen Hauptwohnsitz im Inland haben.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12035407","since":"1991-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40164067","since":"2014-08-12","amended_by":"BGBl. I Nr. 71/2014"} -->
 
 **Befreiungsgründe**
-§ 4. Vom Amt eines Geschworenen oder Schöffen sind auf Antrag für einen Zeitraum von höchstens zwei Jahren (Geltungsdauer der Jahreslisten nach § 12 Abs. 2) zu befreien:
+§ 4. Vom Amt eines Geschworenen oder Schöffen sind auf Antrag für einen Zeitraum von höchstens zwei Jahren (Geltungsdauer der Jahreslisten nach § 12) zu befreien:
 - 1. Personen, die während der Geltungsdauer der vorangegangenen Jahreslisten ihrer Berufung als Geschworene oder Schöffen nachgekommen sind;
 - 2. Personen, bei denen die Erfüllung ihrer Pflicht als Geschworene oder Schöffen mit einer unverhältnismäßigen persönlichen oder wirtschaftlichen Belastung für sie selbst oder Dritte oder mit einer schwerwiegenden und nicht anders abwendbaren Gefährdung öffentlicher Interessen verbunden wäre.
 
@@ -77,17 +77,19 @@ language_status: "official"
 § 8. Nach Einholung von Strafregisterauskünften streicht die Bezirksverwaltungsbehörde ohne weiteres Verfahren diejenigen Personen in den Verzeichnissen, die nach § 2 Z 3 vom Amt eines Geschworenen oder Schöffen ausgeschlossen sind, und unterrichtet die übrigen allgemein über die mit dem Amt eines Geschworenen oder Schöffen verbundenen Rechte und Pflichten sowie über die Vorschriften der §§ 1 bis 4.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12035412","since":"1991-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40164068","since":"2014-08-12","amended_by":"BGBl. I Nr. 71/2014"} -->
 
 § 9. (1) Die Bezirksverwaltungsbehörde entscheidet über Einsprüche und Befreiungsanträge. Hat der Bürgermeister bei einer ausgelosten Person Bemerkungen angebracht (§ 5 Abs. 5), so hat die Bezirksverwaltungsbehörde gegebenenfalls mit Bescheid festzustellen, daß eine persönliche Voraussetzung der Berufung zum Geschworenen oder Schöffen fehlt.
 (2) Ist ein Einspruch oder Befreiungsantrag einer eingetragenen Person ausreichend bescheinigt, so ist diese Person ohne weiteres Verfahren im Verzeichnis zu streichen.
-(3) Gegen einen Bescheid nach Abs. 1 steht dem Betroffenen und dem Einspruchswerber das Rechtsmittel der Berufung an den Präsidenten des örtlich zuständigen in Strafsachen tätigen Gerichtshofes erster Instanz zu. Die Berufung ist binnen zwei Wochen nach Zustellung bei der Bezirksverwaltungsbehörde einzubringen.
-(4) Die auf Grund rechtskräftiger Bescheide ausgeschlossenen oder befreiten Personen sind im Verzeichnis zu streichen.
+(3) Gegen den Bescheid nach Abs. 1 steht dem Betroffenen und dem Einspruchswerber das Rechtsmittel der Beschwerde an das örtlich zuständige Verwaltungsgericht des Landes zu.
+(4) Die auf Grund rechtskräftiger Bescheide oder rechtskräftiger Erkenntnisse der Verwaltungsgerichte ausgeschlossenen oder befreiten Personen sind im Verzeichnis zu streichen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12035413","since":"1991-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40164069","since":"2014-08-12","amended_by":"BGBl. I Nr. 71/2014"} -->
 
-§ 10. Die Bezirksverwaltungsbehörde übersendet die Verzeichnisse samt erhobenen Berufungen dem Präsidenten des örtlich zuständigen in Strafsachen tätigen Gerichtshofes erster Instanz.
+§ 10. (1) Die Bezirksverwaltungsbehörde übersendet die erhobenen Beschwerden dem zuständigen Verwaltungsgericht des Landes. Die Bezirksverwaltungsbehörde übersendet das Verzeichnis dem Präsidenten des für die jeweilige Gemeinde örtlich zuständigen in Strafsachen tätigen Gerichtshofs erster Instanz und teilt diesem gleichzeitig mit, von welchen im Verzeichnis angeführten Personen gegen einen Bescheid gemäß § 9 Abs. 1 Beschwerde an das Verwaltungsgericht erhoben wurde.
+(2) Das Verwaltungsgericht entscheidet über die übermittelten Beschwerden spätestens bis zum 15. November des Jahres, in welchem das Verfahren gemäß § 5 Abs. 1 begonnen wurde. Fällt der 15. November auf einen Samstag oder Sonntag, so endet die Entscheidungsfrist am letzten Freitag vor dem 15. November.
+(3) Das Verwaltungsgericht teilt dem Präsidenten des für die jeweilige Gemeinde örtlich zuständigen in Strafsachen tätigen Gerichtshofs erster Instanz seine Entscheidungen über die eingelangten Beschwerden bis zu dem in Abs. 2 genannten Zeitpunkt mit.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12035414","since":"1991-01-01"} -->
@@ -96,11 +98,10 @@ language_status: "official"
 § 11. Für Städte mit eigenem Statut gilt § 5 Abs. 1 bis 5, wobei in Wien die ausgelosten Personen nach ihrer Wohnanschrift in Bezirksverzeichnisse aufzunehmen und diese im jeweiligen Gemeindebezirk zur Einsicht aufzulegen sind. Im übrigen sind in allen Städten mit eigenem Statut die Vorschriften der §§ 8 bis 10 sinngemäß mit der Maßgabe anzuwenden, daß die Aufgaben der Bezirksverwaltungsbehörde dem Bürgermeister obliegen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40095563","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 12","id":"NOR40164070","since":"2014-08-12","amended_by":"BGBl. I Nr. 71/2014"} -->
 
 **Verfahren bei Gericht**
-§ 12. (1) Der Präsident des in Strafsachen tätigen Landesgerichts entscheidet über Berufungen (§ 9 Abs. 3) endgültig und veranlaßt eine allenfalls erforderliche Berichtigung der Verzeichnisse.
-(2) Für eine Geltungsdauer von zwei Jahren bilden die Verzeichnisse der Gemeinden (Gemeindebezirke) der Umgebung des Amtsgebäudes des Gerichtshofes die Jahresergänzungsliste, die übrigen Verzeichnisse die Jahreshauptliste. Näheres hat der Bundesminister für Justiz durch Verordnung in der Weise zu bestimmen, daß die Zahl der in die Ergänzungsliste eingetragenen Personen annähernd einem Drittel der Zahl der in die Hauptliste aufgenommenen entspricht.
+§ 12. Für eine Geltungsdauer von zwei Jahren bilden die Verzeichnisse der Gemeinden (Gemeindebezirke) der Umgebung des Amtsgebäudes des Gerichtshofes die Jahresergänzungsliste, die übrigen Verzeichnisse die Jahreshauptliste. Näheres hat der Bundesminister für Justiz durch Verordnung in der Weise zu bestimmen, daß die Zahl der in die Ergänzungsliste eingetragenen Personen annähernd einem Drittel der Zahl der in die Hauptliste aufgenommenen entspricht.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40095564","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
@@ -141,13 +142,13 @@ language_status: "official"
 § 17. Die Ansprüche der Geschworenen und Schöffen auf Gebühren sind im Gebührenanspruchsgesetz 1975 geregelt.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40095566","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 18","id":"NOR40164071","since":"2014-08-12","amended_by":"BGBl. I Nr. 71/2014"} -->
 
 **Sonderbestimmungen für Jugendstrafsachen**
 § 18. (1) Geschworene und Schöffen in Jugendstrafsachen müssen die Voraussetzungen der §§ 1 bis 3 erfüllen und sollen im Lehrberuf, als Erzieher oder in der öffentlichen oder freien Jugendwohlfahrt oder Jugendbetreuung tätig sein oder tätig gewesen sein (§ 28 JGG).
 (2) Zur Bildung der Jahreslisten für Jugendstrafsachen holen die Präsidenten der mit Jugendstrafsachen befaßten Landesgerichte spätestens im September eines jeden zweiten Jahres Vorschläge des Landesschulrates (des Stadtschulrates für Wien) und des mit Angelegenheiten der Jugendwohlfahrt betrauten Mitgliedes der Landesregierung ein.
 (3) Die Vorschläge sollen insgesamt annähernd dreimal so viele Personen enthalten, wie nach der voraussichtlichen Anzahl der Verhandlungstage erforderlich sind, wenn jeder Geschworene und Schöffe an fünf Verhandlungstagen im Jahr zum Dienst herangezogen wird. Die Vorschläge haben Vor- und Familiennamen, Geburtsdatum, Berufsbezeichnung und Wohnanschrift der namhaft gemachten Personen anzuführen.
-(4) Für das weitere Verfahren gelten die Bestimmungen der §§ 12 Abs. 2 und 13 bis 17 sinngemäß mit der Maßgabe, daß die Vorschläge wie Verzeichnisse zu behandeln sind und daß gemeinsame Dienstlisten für Geschworene und Schöffen zu bilden sind.
+(4) Für das weitere Verfahren gelten die Bestimmungen der §§ 12 bis 17 sinngemäß mit der Maßgabe, daß die Vorschläge wie Verzeichnisse zu behandeln sind und daß gemeinsame Dienstlisten für Geschworene und Schöffen zu bilden sind.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12035422","since":"1991-01-01"} -->
@@ -156,12 +157,13 @@ language_status: "official"
 § 19. Soweit in diesem Bundesgesetz nichts anderes bestimmt ist, sind auf das Verfahren der Verwaltungsbehörden nach diesem Bundesgesetz die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1950, auf das gerichtliche Verfahren die Bestimmungen der Strafprozeßordnung 1975 anzuwenden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40095567","since":"2007-12-29","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 20","id":"NOR40164072","since":"2014-08-12","amended_by":"BGBl. I Nr. 71/2014"} -->
 
 **Schluß- und Übergangsbestimmungen**
 § 20. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1991 in Kraft. Seine Bestimmungen treten jedoch insoweit schon mit 1. Juli 1990 in Kraft, als sie auf die Erstellung der Verzeichnisse und Listen für die Jahre 1991 und 1992 sowie auf die Berufung der Geschworenen und Schöffen, die in diesen Jahren tätig sein sollen, anzuwenden sind.
 (1a) § 16 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 tritt mit 1. Jänner 2005 in Kraft.
-(1b) Die Bestimmungen der §§ 12 Abs. 1, 13 Abs. 1 und Abs. 6, 14 Abs. 2 und 18 Abs. 1 (Anm.: richtig: Abs. 2)in der Fassung des Bundesgesetzes, BGBl. I Nr. 112/2007 treten mit 1. Jänner 2008 in Kraft.
+(1b) Die Bestimmungen der §§ 12 Abs. 1, 13 Abs. 1 und Abs. 6, 14 Abs. 2 und 18 Abs. 1 (Anm.: richtig: Abs. 2) in der Fassung des Bundesgesetzes, BGBl. I Nr. 112/2007 treten mit 1. Jänner 2008 in Kraft.
+(1c) §§ 4, 9 Abs. 3 und 4, 10,12 und 18 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 tritt mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 71/2014 folgenden Tag in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Bundesgesetz vom 13. Juni 1946, BGBl. Nr. 135, über die Bildung der Geschwornen- und Schöffenlisten (Geschwornen- und Schöffenlistengesetz) in seiner geltenden Fassung außer Kraft.
 (3) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie dürfen frühestens mit 1. Jänner 1991, soweit sie sich aber auf die Erstellung der Verzeichnisse und Listen beziehen, frühestens mit 1. Juli 1990 in Kraft treten.
 (4) Verweisungen in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen. Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
