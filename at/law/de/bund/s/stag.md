@@ -216,11 +216,12 @@ language_status: "official"
 - 2. bei Daten, die von der Staatsanwaltschaft zu übermitteln sind, bis zu ihrem Einlangen im Verfügungsbereich des Empfängers.
 
 ## § 34c
-<!-- {"label":"§ 34c","id":"NOR40105177","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 34c","id":"NOR40164060","since":"2014-08-12","amended_by":"BGBl. I Nr. 71/2014"} -->
 
 **Ermittlungsakt**
 § 34c. (1) Sobald in einem Ermittlungsverfahren der Staatsanwaltschaft gemäß § 100 StPO berichtet wurde, hat die Staatsanwaltschaft einen Ermittlungsakt nach den Bestimmungen der DV-StAG anzulegen, es sei denn, dass ein Verfahren ohne weitere Ermittlungen unverzüglich gemäß § 197 Abs. 2 oder 2a StPO abgebrochen oder gemäß §§ 190 bis 192 StPO eingestellt wird. Dieser Ermittlungsakt ist im Fall von Anträgen gemäß § 101 Abs. 2 StPO, von Stellungnahmen im Verfahren über Beschwerden (§§ 88 und 89 StPO), auf Grund eines Einspruchs wegen Rechtsverletzung (§ 106 StPO), auf Einstellung des Verfahrens (§ 108 StPO) oder auf Fortführung des Verfahrens (§ 195 StPO) sowie mit Einbringen der Anklage dem Gericht zu übermitteln.
 (2) Im Ermittlungsverfahren wegen Straftaten, für die im Hauptverfahren das Bezirksgericht zuständig wäre, kann von der Führung eines Ermittlungsaktes abgesehen werden. Ein Ermittlungsakt ist jedoch jedenfalls anzulegen, sobald ein Antrag an das Gericht oder Anklage (Strafantrag) eingebracht wird.
+(3) Die näheren Vorschriften zur Einstufung von Ermittlungsakten und der zugehörigen Tagebücher (§ 16 DV-StAG) als Verschlusssache sowie deren Behandlung hat der Bundesminister für Justiz durch Verordnung zu bestimmen.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40093891","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
@@ -277,7 +278,7 @@ language_status: "official"
 § 41. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40162549","since":"2014-07-01","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 42","id":"NOR40164062","since":"2014-08-12","amended_by":"BGBl. I Nr. 71/2014"} -->
 
 **Inkrafttreten**
 § 42. (1) Dieses Bundesgesetz tritt mit 1. Juli 1986 in Kraft.
@@ -289,7 +290,7 @@ language_status: "official"
 (4) § 5 Abs. 1 bis 5, § 6 Abs. 1 und 2, § 12 und § 13 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/1999 treten mit 1. Jänner 1999 in Kraft.
 (5) § 35 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2004, tritt mit 1. Jänner 2005 in Kraft.
 (6) Die §§ 13 Abs. 2, 34a und 34b in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2005 treten mit 1. Jänner 2006 in Kraft. § 13 Abs. 2 tritt mit 31. Dezember 2007 wieder außer Kraft.
-(7) (Anm.: aufgehoben durch BGBl. I Nr. 96/2007)
+(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 96/2007)
 (8) § 3, in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2007, § 42 Abs. 6 letzter Satz, der Entfall des § 42 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2007 und der Abschnitte IV und IX jeweils samt Überschrift treten mit 1. Jänner 2008 in Kraft.
 (9) Die Überschriften der Abschnitte I bis III und VIII und die Bestimmungen der §§ 1 bis 2, 3 bis 8a, 10 Abs. 2, 10a, 29 bis 32, 34, 34a, 34c, 35 und 38 sowie der Entfall der Bestimmungen der §§ 10 Abs. 1 und 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2007, treten mit 1. Jänner 2008 in Kraft.
 (10) Die Bestimmungen des § 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2007, treten mit 1. Jänner 2009 in Kraft. Administrative Vorbereitungsmaßnahmen für die Einrichtung der KStA können bereits mit Kundmachung dieses Bundesgesetzes getroffen werden.
@@ -300,6 +301,7 @@ language_status: "official"
 (15) § 32 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
 (16) § 5 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2011 tritt mit 1. April 2012 in Kraft.
 (17) § 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2012 tritt mit 1. Juli 2016 mit der Maßgabe in Kraft, dass nur für die ab dem 1. Juli 2016 neu angefallenen Strafsachen im Bereich der niederösterreichischen Gemeinden nach § 4 des Bezirksgerichts-Organisationsgesetzes für Wien, BGBl. Nr. 203/1985, die Staatsanwaltschaft Wien bzw. deren Organe nach § 4 zuständig sind.
+(18) § 34c Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 tritt mit dem der Kundmachung folgenden Tag, die §§ 5 Abs. 5, 6 Abs. 2, 8a Abs. 4, 35a Abs. 1 und 2, 35b und 35c in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 treten mit 1. Jänner 2015 in Kraft.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12014817","since":"1994-07-09","amended_by":"BGBl. Nr. 507/1994"} -->
