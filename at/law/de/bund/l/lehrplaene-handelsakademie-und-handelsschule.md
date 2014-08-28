@@ -37,7 +37,7 @@ language_status: "official"
 § 3. Soweit an einer Schule die erforderlichen schulautonomen Lehrplanbestimmungen nicht getroffen werden, sind diese von der Schulbehörde erster Instanz zu erlassen.
 
 ## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"NOR40080517","since":"2006-07-29","amended_by":"BGBl. II Nr. 283/2006"} -->
+<!-- {"label":"Art. 1 § 4","id":"NOR40164672","since":"2014-08-28","amended_by":"BGBl. II Nr. 209/2014"} -->
 
 § 4. (1) Diese Verordnung tritt wie folgt in Kraft:
 - 1. Artikel I § 2 Z 1 sowie die Anlage B 1 treten mit 1. September 1994 in Kraft,
@@ -69,6 +69,7 @@ in Kraft.
 - 2. die Änderungen der Anlagen A1, A2 und B1 treten mit 1. September 2006 in Kraft;
 - 3. die Anlagen A1B, A4 und A4B treten (mit Ausnahme der Lehrpläne für den Religionsunterricht) jeweils hinsichtlich des 1. Semesters mit 1. September 2006, hinsichtlich des 2. Semesters mit Beginn des 2. Semesters des Schuljahres 2006/07 und hinsichtlich der weiteren Klassen semesterweise aufsteigend in Kraft;
 - 4. die Anlage A3 tritt (mit Ausnahme der Lehrpläne für den Religionsunterricht) hinsichtlich des I. Jahrganges mit 1. September 2006 und hinsichtlich der weiteren Jahrgänge jahrgangsweise aufsteigend in Kraft.
+(7) Die Anlagen A1, A2 und A3 sowie die Anlage B1 in der Fassung der Verordnung BGBl. II Nr. 209/2014 treten (mit Ausnahme der Lehrpläne für den Religionsunterricht sowie weiters mit Ausnahme der Festlegung der Bildungs- und Lehraufgaben, der Lehrstoffe und der didaktischen Grundsätze ab der 10. Schulstufe als Kompetenzmodule und deren Aufteilung auf der 10. bis zur vorletzten Schulstufe auf die einzelnen Semester) jeweils hinsichtlich der I. Jahrgänge der Handelsakademie, der zweisprachigen Handelsakademie, des Aufbaulehrganges der Handelsakademie und hinsichtlich der 1. Klasse der Handelsschule mit 1. September 2014 sowie hinsichtlich der weiteren Jahrgänge und Klassen jeweils mit 1. September der Folgejahre aufsteigend in Kraft. Die Festlegung der Bildungs- und Lehraufgaben, der Lehrstoffe und der didaktischen Grundsätze ab der 10. Schulstufe als Kompetenzmodule und deren Aufteilung auf der 10. bis zur vorletzten Schulstufe auf die einzelnen Semester treten hinsichtlich der II. Jahrgänge der Handelsakademie, der zweisprachigen Handelsakademie, des Aufbaulehrganges der Handelsakademie und hinsichtlich der 2. Klasse der Handelsschule mit 1. September 2017 sowie hinsichtlich der weiteren Jahrgänge und Klassen jeweils mit 1. September der Folgejahre aufsteigend in Kraft.
 
 ## Art. 1 § 5
 <!-- {"label":"Art. 1 § 5","id":"NOR40012100","since":"2000-10-04","amended_by":"BGBl. II Nr. 325/2000"} -->
