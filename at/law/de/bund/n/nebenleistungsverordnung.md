@@ -137,10 +137,10 @@ der Lehrverpflichtungsgruppe II. § 6 Abs. 3 dritter Satz findet sinngemäß Anw
 
 § 10. Werden dieselben IT-Arbeitsplätze von mehreren Schulen gemeinsam benutzt, so darf die Gesamteinrechnung gemäß den §§ 6 bis 8 nur einmal erfolgen, wobei im Falle der §§ 6 und 7 die Schüler und Lehrkräfte der betreffenden Schulen zusammenzuzählen sind.
 
-## § 14
-<!-- {"label":"§ 14","id":"NOR40155328","since":"2013-08-27","amended_by":"BGBl. II Nr. 251/2013"} -->
+## § 11
+<!-- {"label":"§ 11","id":"NOR40164780","since":"2014-08-30","amended_by":"BGBl. II Nr. 212/2014"} -->
 
-§ 14. (1) Diese Verordnung tritt mit 1. Dezember 2004 in Kraft.
+§ 11. (1) Diese Verordnung tritt mit 1. Dezember 2004 in Kraft.
 (2) Die Verordnung des Bundesministers für Unterricht und Kunst vom 29. Juni 1973 über die Einrechnung von Nebenleistungen in die Lehrverpflichtung der Bundeslehrer, BGBl. Nr. 346/1973 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000, und die Verordnung des Bundesministers für Unterricht, Kunst und Sport über das Ausmaß der Lehrverpflichtung der Bundeslehrer an Pädagogischen Akademien, Berufspädagogischen Akademien und Pädagogischen Instituten, BGBl. Nr. 688/1990 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000, treten mit Ablauf des 30. November 2004 außer Kraft.
 (3) Die nachstehend genannten Bestimmungen dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 294/2007 treten wie folgt in Kraft:
 - 1. Der Titel mit 1. März 2007,
@@ -148,3 +148,4 @@ der Lehrverpflichtungsgruppe II. § 6 Abs. 3 dritter Satz findet sinngemäß Anw
 (4) § 3 Abs. 1 Z 3, § 4 Abs. 1 und §§ 6, 7 und 10 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 358/2009 treten mit 1. September 2009 in Kraft. §§ 6, 7 und 10 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 358/2009 treten mit Ablauf des 31. August 2014 außer Kraft. §§ 6, 7 und 10 in der Fassung der Verordnung BGBl. II Nr. 481/2004 treten mit 1. September 2014 wieder in Kraft.
 (5) § 3 Abs. 2 sowie § 14 Abs. 4 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 288/2011 treten mit 31. August 2011 in Kraft.
 (6) § 14 Abs. 4 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 251/2013 tritt mit dem der Kundmachung folgenden Tag in Kraft; §§ 11, 12 und 13 dieser Verordnung treten mit Ablauf des 30. September 2013 außer Kraft.
+(7) Der Titel, §§ 6, 6a, 7 und 10 in der Fassung der Verordnung BGBl. II Nr. 212/2014 treten mit 1. September 2014 in Kraft. § 6a in der Fassung der Verordnung BGBl. II Nr. 212/2014 tritt mit Ablauf des 31. August 2015 außer Kraft.
