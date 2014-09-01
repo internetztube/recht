@@ -79,11 +79,11 @@ schließlich die Mindestzahl der Unterschriften von Wahlberechtigten der Diensts
 (2) Auf Grund der Feststellungen nach Abs. 1 und allfällig notwendiger Ergänzungen hat der Dienststellenwahlausschuß die Wählerliste zu verfassen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12095295","since":"1967-07-12"} -->
+<!-- {"label":"§ 8","id":"NOR40162764","since":"2014-09-01","amended_by":"BGBl. II Nr. 143/2014"} -->
 
 § 8. (1) Die Wählerliste ist spätestens vier Wochen vor dem (ersten) Wahltage aufzulegen (§ 20 Abs. 2 zweiter Satz des Bundes-Personalvertretungsgesetzes). Einwendungen gegen die Wählerliste sind beim Vorsitzenden des Dienststellenwahlausschusses einzubringen. Verspätet eingebrachte Einwendungen haben unberücksichtigt zu bleiben.
 (2) Der Dienststellenwahlausschuß hat seine Entscheidung über Einwendungen dem Bediensteten, der die Einwendungen erhoben hat, und dem Bediensteten, auf den sich die Einwendung bezieht, schriftlich zuzustellen. Erachtet der Dienststellenwahlausschuß die Einwendung als begründet, so hat er die Wählerliste unter Beisetzung des Datums der Entscheidung unverzüglich richtigzustellen.
-(3) Das Recht der Berufung gegen die Entscheidung des Dienststellenwahlausschusses steht dem Bediensteten, der die Einwendung erhoben hat, und dem Bediensteten, der durch die Entscheidung betroffen ist, innerhalb von drei Arbeitstagen ab der Zustellung der Entscheidung zu. Das Rechtsmittel ist schriftlich oder telegraphisch einzubringen, zu begründen und an den Dienststellenwahlausschuß zu richten. Der Dienststellenwahlausschuß hat die Berufung unverzüglich dem Zentralwahlausschuß, in dessen Wirkungsbereich die Dienststelle fällt, vorzulegen, welcher über die Berufung so rechtzeitig vor dem (ersten) Wahltage zu entscheiden hat, daß die Entscheidung vom Dienststellenwahlausschuß noch beachtet werden kann.
+(3) Das Recht der Beschwerde gegen die Entscheidung des Dienststellenwahlausschusses steht dem Bediensteten, der die Einwendung erhoben hat, und dem Bediensteten, der durch die Entscheidung betroffen ist, innerhalb von drei Arbeitstagen ab der Zustellung der Entscheidung zu. Das Rechtsmittel ist schriftlich oder telegraphisch einzubringen, zu begründen und an den Dienststellenwahlausschuß zu richten. Der Dienststellenwahlausschuss hat die Beschwerde unverzüglich dem zuständigen Verwaltungsgericht vorzulegen.
 (4) Der Dienststellenwahlausschuß ist berechtigt, offensichtliche Irrtümer in der Wählerliste bis zum Wahltage auch ohne Antrag zu berichtigen.
 
 ## § 9
@@ -96,14 +96,15 @@ schließlich die Mindestzahl der Unterschriften von Wahlberechtigten der Diensts
 (4) Die Verbindung (Koppelung) von Wahlvorschlägen ist unzulässig.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12097707","since":"1975-10-17","amended_by":"BGBl. Nr. 525/1975"} -->
+<!-- {"label":"§ 10","id":"NOR40162765","since":"2014-09-01","amended_by":"BGBl. II Nr. 143/2014"} -->
 
 § 10. (1) Der Dienststellenwahlausschuß hat die innerhalb der Einreichungsfrist (§ 20 Abs. 3 des Bundes-Personalvertretungsgesetzes) überreichten Wahlvorschläge zu prüfen und festgestellte Mängel umgehend dem Vertreter des Wahlvorschlages mit der Aufforderung mitzuteilen, diese innerhalb von drei Arbeitstagen zu beheben. Wahlwerber, deren Unterschrift im Wahlvorschlag fehlt oder denen die Wählbarkeit (§ 15 Abs. 5 und 6 des Bundes-Personalvertretungsgesetzes) fehlt, sind vom Dienststellenwahlausschuß aus dem Wahlvorschlag zu streichen.
 (2) Der Dienststellenwahlausschuß hat über die Zulassung der Wahlvorschläge jeweils innerhalb von drei Arbeitstagen nach Überreichung der Wahlvorschläge oder nach Ablauf der Frist zur Behebung von Mängeln zu entscheiden.
 (3) Der Dienststellenwahlausschuß darf einem Wahlvorschlag nur dann die Zulassung verweigern, wenn er
 - a) nicht innerhalb der Einreichungsfrist (§ 20 Abs. 3 des Bundes-Personalvertretungsgesetzes) überreicht wurde;
 - b) nicht die erforderliche Anzahl von Unterschriften (§ 20 Abs. 3 des Bundes-Personalvertretungsgesetzes) trägt;
-- c) nicht mindestens einen wählbaren Wahlwerber (§ 15 Abs. 5 und 6 des Bundes-Personalvertretungsgesetzes) enthält.
+- c) nicht mindestens einen wählbaren Wahlwerber (§ 15 Abs. 5 und 6 des Bundes-Personalvertretungsgesetzes) enthält;
+- d) die vom Dienststellenwahlausschuss festgestellten Mängel im Sinne des Abs. 2 trotz Aufforderung zur Behebung innerhalb von drei Arbeitstagen nach wie vor aufweist.
 (4) Die Wählergruppe (§ 20 Abs. 5 des Bundes-Personalvertretungsgesetzes) ist berechtigt, innerhalb der Einreichungsfrist Änderungen am Wahlvorschlag vorzunehmen oder den Wahlvorschlag zurückzuziehen, jedoch muß eine solche Änderung oder Zurückziehung von sämtlichen Bediensteten unterschrieben sein, die den seinerzeitigen Wahlvorschlag unterfertigt haben.
 (5) Eine Zurückziehung einzelner Unterschriften auf dem Wahlvorschlag nach dessen Einlangen beim Dienststellenwahlausschuß ist vom Dienststellenwahlausschuß nicht zur Kenntnis zu nehmen, es sei denn, daß dem Dienststellenwahlausschuß glaubhaft gemacht wird, daß ein Unterzeichner des Wahlvorschlages durch einen wesentlichen Irrtum oder durch arglistige Täuschung oder Drohung zur Leistung der Unterschrift bestimmt worden ist und die Zurückziehung der Unterschrift spätestens am zehnten Tage vor dem (ersten) Wahltage erfolgt ist.
 (6) Die Entscheidung des Dienststellenwahlausschusses über die Zulassung des Wahlvorschlages kann nur im Zuge der Wahlanfechtung (§ 20 Abs. 13 des Bundes-Personalvertretungsgesetzes) bekämpft werden.
@@ -311,10 +312,10 @@ schließlich die Mindestzahl der Unterschriften von Wahlberechtigten der Diensts
 (5) Ist ein Bediensteter nur für die Wahl des Fachausschusses und nicht auch für die Wahl eines Dienststellenausschusses oder von Vertrauenspersonen (§§ 30 und 31 des Bundes-Personalvertretungsgesetzes) wahlberechtigt, so hat er sein Wahlrecht bei dem Dienststellenwahlausschuß auszuüben, der bei jener Dienststelle gebildet ist, an deren Sitz der Fachausschuß errichtet ist. Diesem Bediensteten ist außer dem amtlichen Stimmzettel für die Wahl des Fachausschusses kein sonstiger Stimmzettel zu übermitteln oder zu übergeben.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40105921","since":"2009-06-17","amended_by":"BGBl. II Nr. 176/2009"} -->
+<!-- {"label":"§ 35","id":"NOR40162766","since":"2014-09-01","amended_by":"BGBl. II Nr. 143/2014"} -->
 
 § 35. (1) Der Vorsitzende des Dienststellenwahlausschusses hat die für die Wahl zum Fachausschuß abgegebenen Stimmzettel im Sinne des § 23 Abs. 2 gesondert zu ordnen und die für die einzelnen Wählergruppen gültig abgegebenen Stimmen festzustellen.
-(2) Das in der Dienststelle erzielte Ergebnis der Wahl zum Fachausschuss ist vom Vorsitzenden des Dienststellenwahlausschusses dem Fachwahlausschuss ohne Verzug sowohl telefonisch, per Telefax oder per E-Mail als auch schriftlich mitzuteilen. Eine Verlautbarung dieses Teilwahlergebnisses ist unstatthaft.
+(2) Das in der Dienststelle erzielte Ergebnis der Wahl zum Fachausschuss ist vom Vorsitzenden des Dienststellenwahlausschusses dem Fachwahlausschuss ohne Verzug sowohl telefonisch, per Telefax oder per E-Mail als auch schriftlich mitzuteilen.
 (3) Die gemäß § 25 Abs. 2 dem Dienststellenwahlausschuß obliegenden Aufgaben hat der Fachwahlausschuß zu erfüllen.
 
 ## § 36
@@ -367,10 +368,10 @@ schließlich die Mindestzahl der Unterschriften von Wahlberechtigten der Diensts
 (6) Ist ein Bediensteter für die Wahl des Fach- und des Zentralausschusses und nicht auch für die Wahl eines Dienststellenausschusses oder von Vertrauenspersonen (§§ 30 und 31 des Bundes-Personalvertretungsgesetzes) wahlberechtigt, so hat er sein Wahlrecht bei dem Dienststellenwahlausschuß auszuüben, der bei jener Dienststelle gebildet ist, an deren Sitz der Fachausschuß errichtet ist. Diesem Bediensteten sind amtliche Stimmzettel für die Wahl des Zentral- und des Fachausschusses, nicht jedoch für die Wahl des Dienststellenausschusses (der Vertrauenspersonen) zu übermitteln (auszuhändigen).
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40105923","since":"2009-06-17","amended_by":"BGBl. II Nr. 176/2009"} -->
+<!-- {"label":"§ 44","id":"NOR40162767","since":"2014-09-01","amended_by":"BGBl. II Nr. 143/2014"} -->
 
 § 44. (1) Der Vorsitzende des Dienststellenwahlausschusses hat die für die Wahl des Zentralausschusses abgegebenen Stimmzettel im Sinne des § 23 Abs. 2 gesondert zu ordnen und die für die einzelnen Wählergruppen gültig abgegebenen Stimmen festzustellen.
-(2) Das in der Dienststelle erzielte Ergebnis der Wahl zum Zentralausschuss ist dem Zentralwahlausschuss vom Vorsitzenden des Dienststellenwahlausschusses ohne Verzug sowohl telefonisch, per Telefax oder per E-Mail als auch schriftlich mitzuteilen. Eine Verlautbarung dieses Teilwahlergebnisses ist unstatthaft.
+(2) Das in der Dienststelle erzielte Ergebnis der Wahl zum Zentralausschuss ist dem Zentralwahlausschuss vom Vorsitzenden des Dienststellenwahlausschusses ohne Verzug sowohl telefonisch, per Telefax oder per E-Mail als auch schriftlich mitzuteilen.
 (3) Die gemäß § 25 Abs. 2 dem Dienststellenwahlausschuß obliegenden Aufgaben hat der Zentralwahlausschuß zu erfüllen.
 
 ## § 45
