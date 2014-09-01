@@ -13,12 +13,12 @@ language_status: "official"
 # Bundes-Personalvertretungs-Geschäftsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12095688","since":"1968-01-27"} -->
+<!-- {"label":"§ 1","id":"NOR40162763","since":"2014-09-01","amended_by":"BGBl. II Nr. 143/2014"} -->
 
 **ABSCHNITT I**
 **Geschäftsführung der Personalvertretungsausschüsse**
 **Einberufung der Sitzungen**
-§ 1. (1) Die Personalvertretungsausschüsse (Dienststellen-Fach- und Zentralausschüsse) sind unter Angabe von Zeit und Ort sowie der Tagesordnung schriftlich und so rechtzeitig einzuberufen (§ 22 Abs. 2 des Bundes-Personalvertretungsgesetzes), daß die Mitglieder der Personalvertretungsausschüsse die Verständigung spätestens 48 Stunden vor der Sitzung erhalten.
+§ 1. (1) Die Personalvertretungsausschüsse (Dienststellen-Fach- und Zentralausschüsse) sind unter Angabe von Zeit und Ort sowie der Tagesordnung schriftlich und so rechtzeitig einzuberufen (§ 22 Abs. 2 des Bundes-Personalvertretungsgesetzes), daß die Mitglieder der Personalvertretungsausschüsse die Verständigung spätestens 48 Stunden vor der Sitzung erhalten. Die Einberufung auf elektronischem Weg ist einer schriftlichen Einberufung gleichzuhalten.
 (2) Ohne Einhaltung der im Abs. 1 genannten Frist oder mündlich (telefonisch) einberufene Sitzungen des Personalvertretungsausschusses gelten als ordnungsgemäß einberufen, wenn der Einberufung sämtliche Ausschußmitglieder Folge leisten oder die Abwesenden die Zustimmung zur Abhaltung der Sitzung nachweisbar erklärt haben.
 
 ## § 2
