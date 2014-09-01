@@ -36,13 +36,13 @@ Dieses Bundesgesetz gilt nicht für die gewerbsmäßige Beförderung von Persone
 (3) Wer ein Gewerbe gemäß § 3 Abs. 1 ausüben will, hat einen Antrag auf Erteilung einer Konzession bei der Behörde, die für den beabsichtigten Standort zuständig ist, einzubringen. Dem Antrag sind die Belege gemäß § 339 Abs. 3 Z 1 bis 3 GewO 1994 und, die Nachweise der Konzessionsvoraussetzungen gemäß § 5 anzuschließen. Die Frist für die Bearbeitung des Antrags auf Erteilung einer Konzession richtet sich nach § 73 Allgemeines Verwaltungsverfahrensgesetz 1991 (AVG), BGBl.Nr 51, mit der Maßgabe, dass ab dem Zeitpunkt, zu dem alle erforderlichen Belege bei der Behörde eingelangt sind, für das Ausflugswagen-Gewerbe, das Stadtrundfahrten-Gewerbe und das Mietwagen-Gewerbe mit Omnibussen eine Frist von drei Monaten gemäß Art. 11 Abs. 3 Verordnung (EG) Nr. 1071/09 nicht überschritten werden darf.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40073490","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
+<!-- {"label":"§ 3","id":"NOR40163578","since":"2014-09-01","amended_by":"BGBl. I Nr. 63/2014"} -->
 
 **Arten der Konzessionen für die gewerbsmäßige Beförderung von Personen mit Kraftfahrzeugen**
 § 3. (1) Konzessionen für die gewerbsmäßige Beförderung von Personen mit Kraftfahrzeugen (§ 2 Abs. 1) dürfen nur für folgende Arten des gewerbsmäßigen Gelegenheitsverkehrs erteilt werden:
 - 1. für die Personenbeförderung mit Omnibussen, die zu jedermanns Gebrauch unter Einzelvergebung der Sitzplätze an öffentlichen Orten bereitgehalten oder angeboten werden (Ausflugswagen-Gewerbe; ein auf das Gebiet einer Gemeinde beschränktes Ausflugswagen-Gewerbe heißt Stadtrundfahrten-Gewerbe); oder
 - 2. für die Beförderung eines geschlossenen Teilnehmerkreises mit Kraftfahrzeugen (Omnibussen oder Personenkraftwagen), unter Beistellung des Lenkers auf Grund besonderer Aufträge (Bestellungen) (Mietwagen-Gewerbe); oder
-- 3. für die Personenbeförderung mit Personenkraftwagen, die zu jedermanns Gebrauch an öffentlichen Orten bereitgehalten werden oder durch Zuhilfenahme von Fernmeldeeinrichtungen angefordert werden (mit Kraftfahrzeugen betriebenes Platzfuhrwerks-Gewerbe [Taxi-Gewerbe]); diese Gewerbeberechtigung umfaßt auch die alleinige Beförderung von Sachen, die von einer Person ohne Zuhilfenahme technischer Hilfsmittel getragen werden können; oder
+- 3. für die Personenbeförderung mit Personenkraftwagen, die zu jedermanns Gebrauch an öffentlichen Orten bereitgehalten werden oder durch Zuhilfenahme von Fernmeldeeinrichtungen angefordert werden (mit Kraftfahrzeugen betriebenes Platzfuhrwerks-Gewerbe (Taxi-Gewerbe)); diese Gewerbeberechtigung umfasst auch die alleinige Beförderung von Sachen, die von einer Person ohne Zuhilfenahme technischer Hilfsmittel getragen werden können, sowie die Beförderung eines geschlossenen Teilnehmerkreises aufgrund besonderer Aufträge; oder
 - 4. für die Beförderung der Wohngäste (Pfleglinge) und der Bediensteten von Gastgewerbebetrieben mit Beherbergung von Gästen, von Heilanstalten, von Erholungsheimen u. dgl. durch die Kraftfahrzeuge dieser Unternehmen vom eigenen Betrieb zu Aufnahmestellen des öffentlichen Verkehrs und umgekehrt sowie für die Beförderung der nicht in Beherbergung genommenen Gäste von Gastgewerbebetrieben gemäß § 111 GewO 1994 durch Kraftfahrzeuge dieser Unternehmen vom eigenen Betrieb zu Aufnahmestellen des öffentlichen Verkehrs und umgekehrt oder von ihrer Unterkunft und umgekehrt (Gästewagen-Gewerbe).
 (2) Eine Konzession für das mit Omnibussen ausgeübte Mietwagen-Gewerbe oder Ausflugswagen-Gewerbe berechtigt nach Maßgabe des Umfanges dieser Konzession auch zur Durchführung von Fahrten im Auftrag eines Unternehmers, der eine Kraftfahrlinie betreibt, im Rahmen der diesem Unternehmer erteilten Kraftfahrlinien-Konzession.
 (3) Kombinationskraftwagen (§ 2 Z 6 KFG 1967, BGBl. Nr. 267) gelten als Personenkraftwagen im Sinne dieses Bundesgesetzes.
@@ -258,7 +258,7 @@ Werden die Vorschläge nach Z 2 nicht innerhalb einer Frist von vier Wochen erst
 (3) Lenker, die ihren Hauptwohnsitz in Österreich haben oder bei einem in Österreich niedergelassenen Unternehmen arbeiten, können die Weiterbildung in Österreich durchlaufen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40147513","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 15","id":"NOR40163579","since":"2014-09-01","amended_by":"BGBl. I Nr. 63/2014"} -->
 
 **ABSCHNITT III**
 **Schlußbestimmungen**
@@ -289,6 +289,7 @@ Werden die Vorschläge nach Z 2 nicht innerhalb einer Frist von vier Wochen erst
 - 4. geleistete Nachtarbeit nicht gemäß § 18e Abs. 2 ausgleicht,
 begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis 1 815 Euro, im Wiederholungsfall von 145 Euro bis 1 815 Euro zu bestrafen.
 (8) Wer als selbstständiger Kraftfahrer die Aufzeichnungs- oder Aufbewahrungspflicht gemäß § 18f verletzt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis 1 000 Euro, im Wiederholungsfall von 145 Euro bis 1 500 Euro zu bestrafen.
+(9) Wer als Lenker einen Schülertransport (§ 106 Abs. 10 KFG) durchführt, obwohl der Alkoholgehalt seines Blutes mehr als 0,1 g/l (0,1 Promille) oder der Alkoholgehalt seiner Atemluft mehr als 0,05 mg/l beträgt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 363 Euro bis zu 2180 Euro zu bestrafen, sofern nicht auch ein Verstoß gegen die §§ 37 Abs. 3 Z 3 oder 37a FSG oder gegen § 99 Abs. 1 bis 1b StVO 1960 vorliegt.
 
 ## § 15a
 <!-- {"label":"§ 15a","id":"NOR40073501","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
