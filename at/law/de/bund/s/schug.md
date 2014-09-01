@@ -392,7 +392,7 @@ an Berufsschulen ist ein „Befriedigend“ in einem Pflichtgegenstand mit erwei
 (11) Schulpflichtigen außerordentlichen Schülern ist im Zeitpunkt ihres Ausscheidens bzw. am Ende eines jeden Unterrichtsjahres eine Schulbesuchsbestätigung über die Dauer ihres Schulbesuches bzw. über das Unterrichtsjahr auszustellen, die die Beurteilung ihrer Leistungen in den einzelnen Pflichtgegenständen enthält. Hiebei ist eine Leistungsbeurteilung in den Fällen des § 4 Abs. 2 lit. a insoweit nicht aufzunehmen, als der Schüler wegen mangelnder Kenntnis der Unterrichtssprache im Sinne des § 3 Abs. 1 lit. b die erforderlichen Leistungen nicht erbringt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40138354","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 23","id":"NOR40138355","since":"2014-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 **Wiederholungsprüfung**
 § 23. (1) Ein Schüler darf - ausgenommen in der Grundschule sowie in Sonderschulen mit Klassenlehrersystem - in einem Pflichtgegenstand oder in zwei Pflichtgegenständen eine Wiederholungsprüfung ablegen, wenn im Jahreszeugnis
@@ -400,7 +400,7 @@ an Berufsschulen ist ein „Befriedigend“ in einem Pflichtgegenstand mit erwei
 - 2. der Schüler in der niedrigsten Leistungsgruppe eingestuft war und mit “Nicht genügend” beurteilt worden ist, oder
 - 3. der Schüler in der letzten Stufe einer Schulart in einer höheren Leistungsgruppe eingestuft war und mit “Nicht genügend” beurteilt worden ist;
 hiebei darf die Gesamtanzahl der Beurteilungen mit “Nicht genügend” gemäß Z 1 bis 3 zwei nicht übersteigen.
-(1a) Die Wiederholungsprüfungen finden – soweit die nachstehenden Absätze nicht anderes anordnen – an den ersten beiden Unterrichtstagen der ersten Woche des folgenden Schuljahres statt.
+(1a) Die Wiederholungsprüfungen finden – soweit nachstehend nicht anderes angeordnet wird – an den ersten beiden Unterrichtstagen der ersten Woche des folgenden Schuljahres statt. In der letzten Stufe von Schulen mit abschließender Prüfung findet die Wiederholungsprüfung in höchstens einem Pflichtgegenstand auf Antrag des Schülers zwischen der Beurteilungskonferenz (§ 20 Abs. 6) und dem Beginn der Klausurprüfung statt; eine einmalige Wiederholung dieser Prüfungen ist auf Antrag des Schülers zum Prüfungstermin gemäß dem ersten Satz und Abs. 1c zulässig.
 (1b) An ganzjährigen Berufsschulen dürfen die Wiederholungsprüfungen auch zwischen Mittwoch und Freitag der ersten Woche des Schuljahres abgelegt werden. An lehrgangs- und saisonmäßigen Berufsschulen sowie an über kein ganzes Unterrichtsjahr dauernden Berufsschulstufen dürfen die Wiederholungsprüfungen frühestens zwei Wochen nach Abschluss des Lehrganges und spätestens zu Beginn des folgenden, für den Schüler in Betracht kommenden Lehrganges abgelegt werden.
 (1c) Wenn der Beginn des Unterrichts an den ersten beiden Tagen des Schuljahres (§ 10 Abs. 1) durch die Abhaltung der Wiederholungsprüfungen beeinträchtigt wäre oder es aus anderen organisatorischen Gründen, wie insbesondere der Gewährleistung einer ordnungsgemäßen und schülerorientierten Durchführung der Wiederholungsprüfungen, zweckmäßig ist, kann das Schulforum (§ 63a) bzw. der Schulgemeinschaftsausschuss (§ 64) beschließen, dass die Wiederholungsprüfungen abweichend von Abs. 1a auch oder nur am Donnerstag und bzw. oder Freitag der letzten Woche des Schuljahres durchzuführen sind. Ein solcher Beschluss unterliegt den Beschlusserfordernissen des § 63a Abs. 12 bzw. des § 64 Abs. 11, jeweils vierter Satz.
 (1d) Macht ein Schüler, der gemäß § 25 Abs. 1 letzter Satz sowie Abs. 2 trotz der Note “Nicht genügend” zum Aufsteigen in die nächsthöhere Schulstufe berechtigt ist, von dieser Befugnis Gebrauch, so bleibt die Berechtigung zum Aufsteigen ohne Rücksicht auf die Beurteilung seiner Leistungen bei der Wiederholungsprüfung erhalten. Eine Wiederholungsprüfung ist nicht zulässig, wenn die Note auf dem Ergebnis einer Nachtragsprüfung (§ 20 Abs. 3) beruht.
@@ -1239,17 +1239,17 @@ Angelegenheiten, die nur einzelne Klassen (oder Abteilungen) betreffen, dürfen 
 § 69. Macht der nichteigenberechtigte Schüler von der ihm eingeräumten Befugnis zum selbständigen Handeln in den im § 68 angeführten Angelegenheiten keinen Gebrauch, so sind die Erziehungsberechtigten zum Handeln befugt. In den Fällen des § 68, in denen Handlungen des nichteigenberechtigten Schülers an Fristen gebunden sind, erlischt die Befugnis der Erziehungsberechtigten zum Handeln nach Ablauf von drei Werktagen, gerechnet vom Zeitpunkt des Fristablaufes. Im Falle eines Tätigwerdens der Erziehungsberechtigten gemäß der ihnen im ersten Satz eingeräumten Befugnis sind deren Handlungen ausschlaggebend; dies gilt nicht für die Anmeldung zur Teilnahme am Freigegenstand Religion an Berufsschulen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40150923","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 70","id":"NOR40150924","since":"2014-09-01","amended_by":"BGBl. I Nr. 75/2013"} -->
 
 **Verfahren**
 § 70. (1) Soweit zur Durchführung von Verfahren andere Organe als die Schulbehörden des Bundes berufen sind, finden die allgemeinen Verfahrensbestimmungen des AVG keine Anwendung und sind in den nachstehend angeführten Angelegenheiten die Absätze 2 bis 4 anzuwenden:
 - a) Aufnahme in die Schule und Übertritt in eine andere Schulart oder eine andere Form oder Fachrichtung einer Schulart (§§ 3 bis 5, 29 bis 31),
 - b) Zulassung zu Aufnahms- und Eignungsprüfungen (§ 6),
-- c) Besuch von Pflichtgegenständen, Freigegenständen, verbindlichen und unverbindlichen Übungen, des Förderunterrichtes sowie des Betreuungsteiles an ganztägigen Schulen (§§ 11, 12, 12a),
+- c) Besuch von Pflichtgegenständen, Freigegenständen, verbindlichen und unverbindlichen Übungen, des Förderunterrichtes, des Betreuungsteils an ganztägigen Schulen, das Überspringen einzelner Unterrichtsgegenstände sowie die zeitweise Teilnahme am Unterricht in einem höheren Semester (§§ 11, 12, 12a, 26b, 26c),
 - d) Festlegung besonderer Lehrplanmaßnahmen für Schüler mit sonderpädagogischem Förderbedarf (§ 17 Abs. 4 lit. b),
 - e) Bestimmung von Beurteilungsgrundlagen gemäß § 18 Abs. 12,
 - f) Stundung von Feststellungsprüfungen (§ 20 Abs. 3),
-- g) (Anm.: tritt mit 1.9.2017 in Kraft)
+- g) Maßnahmen der Begabungsförderung (§§ 26, 26a, 26b, 26c),
 - h) Verlängerung der Höchstdauer des Schulbesuches (§ 32 Abs. 8),
 - i) Zulassung zu abschließenden Prüfungen einschließlich Vorprüfungen und Zusatzprüfungen in einer anderen als der beantragten Form und Nichtzulassung zu diesen Prüfungen sowie Zulassung zu Externistenprüfungen (§§ 36a, 40 bis 42),
 - j) Fernbleiben von der Schule (§ 45),
