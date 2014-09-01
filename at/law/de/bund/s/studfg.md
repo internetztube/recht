@@ -763,9 +763,8 @@ Studierende haben
 § 56d. (1) Mobilitätsstipendien dienen der Unterstützung von Studien, die zur Gänze an anerkannten Universitäten, Fachhochschulen und Pädagogischen Hochschulen außerhalb Österreichs in Ländern des Europäischen Wirtschaftsraumes oder in der Schweiz betrieben werden.
 (2) Mobilitätsstipendien werden von der Studienbeihilfenbehörde nach Richtlinien der Bundesministerin oder des Bundesministers für Wissenschaft, Forschung und Wirtschaft zuerkannt.
 (3) Voraussetzung für die Gewährung ist, dass die Studierenden, die ein Mobilitätsstipendium beantragen,
-- 1. die Hochschulreife in Österreich erworben haben,
-- 2. den Wohnsitz und den Mittelpunkt der Lebensinteressen mindestens fünf Jahre vor Aufnahme des Studiums, für das ein Mobilitätsstipendium beantragt wird, in Österreich hatten und
-- 3. noch keine andere Förderung nach diesem Bundesgesetz beantragt haben.
+- 1. den Wohnsitz und den Mittelpunkt der Lebensinteressen mindestens fünf Jahre vor Aufnahme des Studiums, für das ein Mobilitätsstipendium beantragt wird, in Österreich hatten und
+- 2. noch keine andere Förderung nach diesem Bundesgesetz beantragt haben.
 (4) Die sonstigen Voraussetzungen entsprechen jenen für die Studienbeihilfe (§§ 6 bis 25).
 (5) Die Berechnung und die Zuerkennung der Mobilitätsstipendien erfolgt nach den Bestimmungen der §§ 26 bis 51 mit der Maßgabe, dass generell von einem Höchststipendium gemäß § 26 Abs. 2 Z 4 (Studienbeihilfe für auswärtige Studierende) auszugehen ist und andere Ausbildungsförderungen anzurechnen sind. Die Zuerkennung erfolgt im Wege der Privatwirtschaftsverwaltung.
 
@@ -782,7 +781,7 @@ Studierende haben
 
 **Zuweisung der Förderungsmittel**
 § 58. (1) Pro Studienjahr ist für Leistungsstipendien und Förderungsstipendien (§§ 63 ff.) an Universitäten, Privatuniversitäten, Theologischen Lehranstalten und Fachhochschul-Studiengängen insgesamt ein Betrag von 5 % der im Bereich des Bundesministeriums für Wissenschaft, Forschung und Wirtschaft im letzten Kalenderjahr für die Studienförderung aufgewendeten Mittel zur Verfügung zu stellen.
-(2) Die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft hat durch Verordnung diese Budgetmittel auf die einzelnen Universitäten, Privatuniversitäten, Theologischen Lehranstalten und Fachhochschul-Studiengänge nach der Zahl der im abgelaufenen Studienjahr erfolgten Studienabschlüsse österreichischer Studierender aufzuteilen. Bei im Aufbau befindlichen Ausbildungen ist die voraussichtliche Zahl von Absolventinnen und Absolventen zu berücksichtigen. Der Betrag darf je Zuweisung 700 Euro nicht unterschreiten.
+(2) Die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft hat durch Verordnung diese Budgetmittel auf die einzelnen Universitäten, Privatuniversitäten, Theologischen Lehranstalten und Erhalter von Fachhochschul-Studiengängen nach der Zahl der im abgelaufenen Studienjahr erfolgten Studienabschlüsse österreichischer Studierender aufzuteilen. Der Betrag darf je Zuweisung 750 Euro nicht unterschreiten.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR40162485","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
@@ -807,7 +806,7 @@ Studierende haben
 <!-- {"label":"§ 61","id":"NOR40162498","since":"2014-09-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Zuerkennung**
-§ 61. (1) Ein Leistungsstipendium darf die Höhe des Studienbeitrages gemäß § 91 Abs. 1 des Universitätsgesetzes 2002 für zwei Semester nicht unterschreiten und 1 500 Euro nicht überschreiten.
+§ 61. (1) Ein Leistungsstipendium darf 750 Euro nicht unterschreiten und 1 500 Euro für zwei Semester nicht überschreiten.
 (2) Die Zuerkennung der Leistungsstipendien erfolgt im Rahmen der Privatwirtschaftsverwaltung auf Grund von Bewerbungen der Studierenden. Auf die Zuerkennung besteht kein Rechtsanspruch.
 (3) Die Zuerkennung der Leistungsstipendien erfolgt durch das für studienrechtliche Angelegenheiten zuständige Organ der Universität, sonst durch den Leiter der Bildungseinrichtung nach Anhörung der an der Einrichtung bestehenden Vertretung der Studierenden. Bei Förderung wissenschaftlicher Arbeiten ist § 66 sinngemäß anzuwenden.
 (4) Die Bildungseinrichtungen haben eine Reihung der Bewerbungen zu veröffentlichen. Den Bewerberinnen und Bewerbern ist eine begründete Entscheidung über den Erfolg ihrer Bewerbung zu übermitteln.
@@ -823,7 +822,7 @@ Studierende haben
 - 2. zur Unterstützung von Studierenden ordentlicher Studien bei der Anfertigung wissenschaftlicher oder künstlerischer Arbeiten.
 (2) Die Budgetmittel sind durch Verordnung auf die einzelnen Hochschulen nach der Zahl der im abgelaufenen Studienjahr erfolgten Studienabschlüsse österreichischer Studierender aufzuteilen.
 (3) Die Zuerkennung der Leistungsstipendien erfolgt durch den Leiter der jeweiligen Anstalt nach Anhörung der an der Anstalt bestehenden Vertretung der Studierenden.
-(4) Ein Leistungsstipendium darf 700 Euro nicht unterschreiten und 1 500 Euro nicht überschreiten.
+(4) Ein Leistungsstipendium darf 750 Euro nicht unterschreiten und 1 500 Euro nicht überschreiten.
 (5) Im übrigen sind die §§ 59 bis 61 sinngemäß anzuwenden.
 
 ## § 63
@@ -861,7 +860,7 @@ Studierende haben
 <!-- {"label":"§ 67","id":"NOR40162500","since":"2014-09-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Zuerkennung**
-§ 67. (1) Ein Förderungsstipendium darf für ein Studienjahr 700 Euro nicht unterschreiten und 3 600 Euro nicht überschreiten. Die Zuerkennung der Förderungsstipendien erfolgt im Rahmen der Privatwirtschaftsverwaltung. Auf die Zuerkennung besteht kein Rechtsanspruch.
+§ 67. (1) Ein Förderungsstipendium darf für ein Studienjahr 750 Euro nicht unterschreiten und 3 600 Euro nicht überschreiten. Die Zuerkennung der Förderungsstipendien erfolgt im Rahmen der Privatwirtschaftsverwaltung. Auf die Zuerkennung besteht kein Rechtsanspruch.
 (2) Die Zuerkennung der Förderungsstipendien erfolgt durch das für studienrechtliche Angelegenheiten zuständige Organ der Universität, sonst durch den Leiter der Bildungseinrichtung nach Anhörung der an der Einrichtung bestehenden Vertretung der Studierenden.
 (3) Den Studierenden ist bei Zuerkennung des Förderungsstipendiums aufzutragen, nach Abschluß der geförderten Arbeit dem zuerkennenden Kollegialorgan einen Bericht über die widmungsgemäße Verwendung des Förderungsstipendiums vorzulegen. In der Ausschreibung (§ 65) kann vorgesehen werden, daß bis zu 25% des Förderungsstipendiums erst nach Vorlage des Berichts ausbezahlt werden.
 (4) Die Bewerber sind von der Entscheidung über ihre Bewerbung unverzüglich zu verständigen.
@@ -889,7 +888,7 @@ Studienunterstützungen (Kostenzuschüsse, Sachzuwendungen) gewähren. Für zwei
 <!-- {"label":"§ 68a","id":"NOR40162722","since":"2014-09-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **7. Abschnitt**
-**Psychologische Studentenberatung**
+**Psychologische Studierendenberatung**
 § 68a. (1) Zur Unterstützung der Studienwahl und der Studientätigkeit können von der Bundesministerin oder vom Bundesminister für Wissenschaft, Forschung und Wirtschaft an jedem Hochschulstandort Psychologische Beratungsstellen für Studierende an Universitäten, Kunsthochschulen, Theologischen Lehranstalten und Fachhochschul-Studiengängen geschaffen werden.
 (2) Die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft kann durch Verordnung im Einvernehmen mit dem Bundesminister für soziale Sicherheit und Generationen die Zuständigkeit dieser Stellen auch auf Studierende an medizinisch-technischen Akademien und Hebammenakademien ausdehnen.
 
