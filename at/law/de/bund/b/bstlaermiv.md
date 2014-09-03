@@ -1,0 +1,191 @@
+---
+title: "Bundesstraßen-Lärmimmissionsschutzverordnung"
+short: "BStLärmIV"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 215/2014"
+source_id: "20008929"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Bundesstraßen-Lärmimmissionsschutzverordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40164626","since":"2014-09-03"} -->
+
+**1. Abschnitt**
+**Allgemeine Bestimmungen**
+**Anwendungsbereich**
+§ 1. Diese Verordnung gilt für betriebsbedingte und baubedingte Schallimmissionen von Bundesstraßenvorhaben, welche gemäß § 4 Abs. 1 oder § 4a des Bundesstraßengesetzes 1971 (BStG 1971), BGBl. Nr. 286, in der jeweils geltenden Fassung, oder nach den Bestimmungen des Umweltverträglichkeitsprüfungsgesetzes 2000 (UVP-G 2000), BGBl. Nr. 697/1993, in der jeweils geltenden Fassung, zu genehmigen sind.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40164627","since":"2014-09-03"} -->
+
+**Begriffsbestimmungen**
+§ 2. Im Sinne dieser Verordnung sind
+- 1. „Nachbarn“ Personen im Sinne des § 7a Abs. 2 BStG 1971 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2013 und im Fall UVP-pflichtiger Vorhaben jene im Sinne des § 19 Abs. 1 Z 1 UVP-G 2000 in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2014,
+- 2. „Aufenthaltsräume“ jene Räume, die zum länger dauernden Aufenthalt von Personen bestimmt sind,
+- 3. „Werktage“ Wochentage von Montag bis Freitag,
+- 4. „Regelmonate“ Monate nach dem vorgesehenen Bauzeitplan ohne Zuordnung zu einem bestimmten Kalendermonat und ohne Berücksichtigung von konkreten Feiertagen. Ein Regelmonat hat 20 Werktage.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40164628","since":"2014-09-03"} -->
+
+**Lärmindizes**
+§ 3. (1) Für den betriebsbedingten Schall gelten der TagAbendNachtLärmindex Lden und der Nachtlärmindex Lnight gemäß Definition in Anhang 1 der Richtlinie 2002/49/EG über die Bewertung und Bekämpfung von Umgebungslärm, ABl. Nr. L 189 vom 18.07.2002 S. 12.
+(2) Für den baubedingten Schall gelten nachstehende Lärmindizes:
+- 1. Lr,Bau,Tag,W: der über die Werktage über den Zeitraum Tag über einen Regelmonat energetisch gemittelte Beurteilungspegel des Baulärms;
+- 2. Lr,Bau,Abend,W: der über die Werktage über den Zeitraum Abend über einen Regelmonat energetisch gemittelte Beurteilungspegel des Baulärms;
+- 3. Lr,Bau,Tag,Sa: der an einem Samstag im Zeitraum Tag auftretende Beurteilungspegel des Baulärms;
+- 4. Lr,Bau,Abend,Sa: der an einem Samstag im Zeitraum Abend auftretende Beurteilungspegel des Baulärms;
+- 5. Lr,Bau,Tag,So: der an einem Sonntag im Zeitraum Tag auftretende Beurteilungspegel des Baulärms;
+- 6. Lr,Bau,Abend,So: der an einem Sonntag im Zeitraum Abend auftretende Beurteilungspegel des Baulärms;
+- 7. Lr,Bau,Nacht: der im Zeitraum Nacht auftretende Beurteilungspegel des Baulärms.
+Basis für den baubedingten Schall ist der Abewertete energieäquivalente Dauerschallpegel LAeq gemäß Punkt 3.1 der ÖNORM ISO 96132:20080701.
+(3) Für die Berechnung der Lärmindizes gemäß Abs. 1 und 2 gelten folgende Zeiträume:
+- 1. Tag: 06:00 – 19:00 Uhr,
+- 2. Abend: 19:00 – 22:00 Uhr und
+- 3. Nacht: 22:00 – 06:00 Uhr.
+(4) In die in Abs. 2 und § 11 Abs. 1 erwähnte ÖNORM ISO 96132:20080701 kann über das Portal http://ibr.austrian-standards.at unentgeltlich Einsicht genommen werden.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40164629","since":"2014-09-03"} -->
+
+**Maßgebender Immissionsort**
+§ 4. Der maßgebende Immissionsort für die Berechnung der Lärmindizes gemäß § 3 Abs. 1 und 2 liegt bei Nachbarn auf der Fassade in der Höhe der jeweiligen Geschoße des Objektes. Dieser Immissionsort ist auch maßgeblich für die Beurteilung der Lärmauswirkungen und die Ermittlung allenfalls erforderlicher straßenseitiger oder objektseitiger Lärmschutzmaßnahmen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40164630","since":"2014-09-03"} -->
+
+**Beurteilungsmaßstab**
+§ 5. Die Gesundheitsgefährdung und die unzumutbare Belästigung sind danach zu beurteilen, wie sich die Schallimmissionen auf ein gesundes, normal empfindendes Kind und auf einen gesunden, normal empfindenden Erwachsenen auswirken.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40164631","since":"2014-09-03"} -->
+
+**2. Abschnitt**
+**Regelungen für den betriebsbedingten Schall**
+**Grenzwerte**
+§ 6. (1) Bei vorhabensbedingten Immissionserhöhungen aus dem Straßenverkehr ist der zulässige vorhabensbedingte, vom Verkehr auf der Bundesstraßentrasse ausgehende, Immissionseintrag bis zum Erreichen eines Immissionsgrenzwertes gemäß Abs. 2 bei Nachbarn wie folgt begrenzt:
+| Lden | = | 55,0 dB |
+| Lnight | = | 45,0 dB |
+(2) Für die Beurteilung unzumutbarer Belästigungen von Nachbarn durch Straßenverkehrslärm gelten folgende Immissionsgrenzwerte:
+| Lden | = | 60,0 dB |
+| Lnight | = | 50,0 dB |
+Immissionen aus dem Straßenverkehr gelten auch dann als zumutbar, wenn die vorhabensbedingten Immissionserhöhungen, bezogen auf die Immissionen im Nullplanfall, irrelevant sind. Im Bereich von 60,0 dB Lden ≤ 65,0 dB sowie im Bereich von 50,0 dB Lnight ≤ 55,0 dB sind vorhabensbedingte Immissionserhöhungen von bis zu 1,0 dB irrelevant.
+(3) Für die Beurteilung der Gesundheitsgefährdung von Nachbarn durch Straßenverkehrslärm gelten folgende Immissionsgrenzwerte:
+| Lden | = | 65,0 dB |
+| Lnight | = | 55,0 dB |
+Bei Überschreitung dieser Immissionsgrenzwerte sind vorhabensbedingte Immissionserhöhungen aus dem Straßenverkehr im Einzelfall zu beurteilen. Vorhabensbedingte Immissionserhöhungen von mehr als 1,0 dB, bezogen auf die Immissionen im Nullplanfall, sind jedenfalls unzulässig.
+(4) Für Arbeitnehmer benachbarter Betriebe und Inhaber von Einrichtungen, in denen sich regelmäßig Personen vorübergehend aufhalten, hinsichtlich des Schutzes dieser Personen, gelten die Abs. 1 bis 3 nicht; für sie sind der zulässige vorhabensbedingte Immissionseintrag und die Immissionsgrenzwerte im Einzelfall festzulegen.
+(5) Vorhabensbedingte Immissionserhöhungen, die vom Betrieb anderer Schallemittenten als der Straße ausgehen, sind zu berechnen und im Einzelfall zu beurteilen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40164632","since":"2014-09-03"} -->
+
+**Ermittlung und Beurteilung**
+§ 7. (1) Die Lärmemissionen und -immissionen sind nach dem für Straßenverkehrslärm einschlägigen Stand der Technik zu berechnen, wobei bei der Ermittlung der Emissionen Punkt 4.1 (Maßgebende Verkehrsstärken) der RVS 04.02.11 Lärmschutz, Stand 1. März 2006, und Punkt 5.1 (Emissionsschallpegel) der RVS 04.02.11, Stand 31. März 2009, anzuwenden sind (Anlage).
+(2) Für die Beurteilung der durch den Betrieb des Bundesstraßenvorhabens bedingten Lärmimmissionen sind der Zustand zum Prognosezeitpunkt ohne das Vorhaben (Nullplanfall) und der durch das Vorhaben geänderte Zustand zum Prognosezeitpunkt (Vorhabensplanfall) heranzuziehen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40164633","since":"2014-09-03"} -->
+
+**Straßenseitige Maßnahmen**
+§ 8. (1) Bei Lärmimmissionen, ausgehend vom Verkehr auf der Bundesstraßentrasse, ist der zur Einhaltung des zulässigen vorhabensbedingten Immissionseintrages und der Immissionsgrenzwerte gemäß § 6 erforderliche Lärmschutz für Nachbarn, mit Ausnahme der Arbeitnehmer benachbarter Betriebe im Sinne des § 6 Abs. 4, vorrangig durch straßenseitige (aktive) Lärmschutzmaßnahmen sicherzustellen. Als straßenseitige Maßnahmen gelten insbesondere Lärmschutzwände, Lärmschutzwälle, Trassierungen im Einschnitt und eine Kombination daraus.
+(2) Abs. 1 gilt nicht für Objekte oder Objektteile, deren Bestand, Neu-, Zu- oder Umbau zum Zeitpunkt der Bescheiderlassung unzulässig ist.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40164634","since":"2014-09-03"} -->
+
+**Objektseitige Maßnahmen**
+§ 9. (1) Wenn bei Lärmimmissionen, ausgehend vom Verkehr auf der Bundesstraßentrasse, aktive Lärmschutzmaßnahmen zur Einhaltung des zulässigen vorhabensbedingten Immissionseintrages und der Immissionsgrenzwerte gemäß § 6 technisch nicht realisierbar oder im Hinblick auf den erzielbaren Zweck nur unter einem unverhältnismäßigen wirtschaftlichen Aufwand umsetzbar sind, ist in Ergänzung zu oder anstelle von aktiven Lärmschutzmaßnahmen der Schutz für Räumlichkeiten mittels objektseitiger Maßnahmen zulässig.
+(2) Wird bei Nachbarn, mit Ausnahme jener gemäß § 6 Abs. 4, bei vorhabensbedingten Lärmzunahmen, ausgehend vom Verkehr auf der Bundesstraßentrasse, der zulässige vorhabensbedingte Immissionseintrag für Lnight gemäß § 6 Abs. 1 überschritten und sind straßenseitige Maßnahmen nicht zu ergreifen, haben sie Anspruch auf den Einbau von Schalldämmlüftern in Aufenthaltsräumen an den betroffenen Fassaden ohne Austausch bestehender Fenster.
+(3) Wird bei Nachbarn, mit Ausnahme jener gemäß § 6 Abs. 4, bei relevanten vorhabensbedingten Lärmzunahmen der Immissionsgrenzwert für Lden gemäß § 6 Abs. 2 überschritten und sind straßenseitige Maßnahmen nicht zu ergreifen, haben sie Anspruch auf den Austausch bestehender Fenster und Türen gegen Schallschutzfenster und -türen in Aufenthaltsräumen an den betroffenen Fassaden, soweit bestehende Fenster und Türen nicht ausreichenden Schutz gewähren. Wird bei Nachbarn, mit Ausnahme jener gemäß § 6 Abs. 4, bei relevanten vorhabensbedingten Lärmzunahmen der Immissionsgrenzwert für Lnight gemäß § 6 Abs. 2 überschritten und sind straßenseitige Maßnahmen nicht zu ergreifen, haben sie Anspruch auf den Einbau von Schalldämmlüftern und den Austausch bestehender Fenster und Türen gegen Schallschutzfenster und -türen in Aufenthaltsräumen an den betroffenen Fassaden, soweit bestehende Fenster und Türen nicht ausreichenden Schutz gewähren.
+(4) Wird bei Nachbarn gemäß § 6 Abs. 4 der im Einzelfall festgelegte zulässige vorhabensbedingte Immissionseintrag oder einer der im Einzelfall festgelegten Immissionsgrenzwerte überschritten und sind straßenseitige Maßnahmen nicht zu ergreifen, haben sie Anspruch auf objektseitige Maßnahmen in Aufenthaltsräumen an den betroffenen Fassaden, soweit bestehende Fenster und Türen nicht ausreichenden Schutz gewähren.
+(5) Im Bereich von Zulaufstrecken im untergeordneten Straßennetz sowie im Fall des § 6 Abs. 5 ist es zulässig, den Lärmschutz ausschließlich durch objektseitige Maßnahmen sicherzustellen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40164635","since":"2014-09-03"} -->
+
+**3. Abschnitt**
+**Regelungen für den baubedingten Schall**
+**Schwellenwerte und Grenzwerte**
+§ 10. (1) Wenn die Beurteilungspegel des Baulärms folgende Schwellenwerte nicht überschreiten, sind die Schallimmissionen jedenfalls zulässig:
+| Lr,Bau,Tag,W | = | 55,0 dB |
+| Lr,Bau,Abend,W | = | 50,0 dB |
+| Lr,Bau,Tag,Sa | = | 55,0 dB |
+| Lr,Bau,Abend,Sa | = | 50,0 dB |
+| Lr,Bau,Tag,So | = | 55,0 dB |
+| Lr,Bau,Abend,So | = | 50,0 dB |
+| Lr,Bau,Nacht | = | 45,0 dB |
+(2) Baubedingte Schallimmissionen sind, solange die Grenzwerte gemäß Abs. 4 eingehalten werden, auch dann zulässig, wenn der Beurteilungspegel des Baulärms die in der nachstehenden Tabelle festgelegten Schwellenwerte in Abhängigkeit von der Gebietsnutzung nicht überschreitet.
+| Gebietsnutzung | Schwellenwerte in dB |
+| Tag | Abend | Nacht |
+| Mischgebiet mit z. B. Büros, Geschäften, Handel, Verwaltungsgebäuden ohne wesentliche störende Schallemission, Wohnungen, Krankenhäuser sowie Gebiet für Betriebe ohne Schallemission | Lr,Bau,Tag,W ≤ 60,0 | Lr,Bau,Abend,W ≤ 55,0 | Lr,Bau,Nacht ≤ 50,0 |
+| Lr,Bau,Tag,Sa ≤ 60,0 | Lr,Bau,Abend,Sa ≤ 55,0 |
+| Lr,Bau,Tag,So ≤ 55,0 | Lr,Bau,Abend,So ≤ 55,0 |
+| Gebiet für Betriebe mit gewerblichen und industriellen Gütererzeugungs- und Dienstleistungsstätten | Lr,Bau,Tag,W ≤ 65,0 | Lr,Bau,Abend,W ≤ 60,0 | Lr,Bau,Nacht ≤ 55,0 |
+| Lr,Bau,Tag,Sa ≤ 60,0 | Lr,Bau,Abend,Sa ≤ 55,0 |
+| Lr,Bau,Tag,So ≤ 55,0 | Lr,Bau,Abend,So ≤ 55,0 |
+(3) Baubedingte Schallimmissionen sind, solange die Grenzwerte gemäß Abs. 4 eingehalten werden, weiters auch dann zulässig, wenn der Beurteilungspegel des Baulärms den Umgebungslärmpegel als Schwellenwert nicht überschreitet.
+(4) Zur Beurteilung der Gesundheitsgefährdung gelten für die Beurteilungspegel des Baulärms folgende Grenzwerte:
+| Tag | Abend | Nacht |
+| Werktag | Lr,Bau,Tag,W ≤ 67,0 dB | Lr,Bau,Abend,W ≤ 60,0 dB | Lr,Bau,Nacht ≤ 55,0 dB |
+| Samstag | Lr,Bau,Tag,Sa ≤ 60,0 dB | Lr,Bau,Abend,Sa ≤ 55,0 dB |
+| Sonntag | Lr,Bau,Tag,So ≤ 55,0 dB | Lr,Bau,Abend,So ≤ 55,0 dB |
+Bei Überschreitung dieser Grenzwerte ist der Baulärm im Einzelfall zu beurteilen.
+(5) Für die Arbeitnehmer benachbarter Betriebe und die Inhaber von Einrichtungen, in denen sich regelmäßig Personen vorübergehend aufhalten, hinsichtlich des Schutzes dieser Personen, gelten die Abs. 1 bis 4 nicht; für sie ist der zulässige Baulärm im Einzelfall festzulegen.
+(6) Wenn die Emissionen aus dem Baustellenverkehr im öffentlichen Verkehrsnetz die gegebenen Verkehrslärmemissionen im öffentlichen Verkehrsnetz nicht überschreiten und die baubedingten Verkehrslärmimmissionen die in Abs. 4 festgelegten Grenzwerte nicht überschreiten, sind sie jedenfalls zulässig.
+(7) Feiertage sind wie Sonntage zu beurteilen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40164636","since":"2014-09-03"} -->
+
+**Ermittlung und Beurteilung**
+§ 11. (1) Die Beurteilungspegel gemäß § 3 Abs. 2 sind nach ÖNORM ISO 9613-2:2008-07-01 zu berechnen und der Ermittlung des Beurteilungspegels sind Einwirkzeiten einzelner Bauvorgänge und die Verkehrszahlen für den Baustellenverkehr zugrunde zu legen.
+(2) Bei der Ermittlung des Beurteilungspegels gemäß § 3 Abs. 2 sind die Schallimmissionen des Baulärms grundsätzlich mit einem Anpassungswert von + 5,0 dB zu versehen. Dies gilt jedoch nicht für den Baustellenverkehr, soweit er mit dem Verkehrslärm von öffentlichen Straßen vergleichbar ist.
+(3) Überschreiten die baubedingten Immissionen an Werktagen am Tag die Schwellenwerte gemäß § 10 Abs. 1 nicht länger als einen Monat pro Baujahr, so darf der Beurteilungspegel Lr,Bau,Tag,W um 3,0 dB vermindert werden. Werden Schwellenwerte gemäß § 10 Abs. 2 oder 3 der Beurteilung zugrunde gelegt, gilt Satz 1 ab Überschreitung dieser Schwellenwerte.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40164637","since":"2014-09-03"} -->
+
+**Minderungsmaßnahmen**
+§ 12. Wird ein Schwellenwert gemäß § 10 Abs. 1 überschritten, sind baubedingte Schallimmissionen auch dann zumutbar, wenn Minderungsmaßnahmen geprüft, und soweit diese in Hinblick auf den erzielbaren Zweck nicht mit unverhältnismäßigem Aufwand verbunden sind, tatsächlich umgesetzt werden. Zu den Minderungsmaßnahmen zählen je nach Erfordernis der Einsatz lärmarmer Geräte, Maschinen und Baumethoden, bauseitige (aktive) Lärmschutzmaßnahmen, örtliche und zeitliche Optimierung des Bauablaufes, Lärmmonitoring und Öffentlichkeitsarbeit. Werden Schwellenwerte gemäß § 10 Abs. 2 oder 3 der Beurteilung zugrunde gelegt, gelten die Sätze 1 und 2 ab Überschreitung dieser Schwellenwerte.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40164638","since":"2014-09-03"} -->
+
+**Objektseitige Maßnahmen**
+§ 13. (1) Überschreitet der Beurteilungspegel trotz verhältnismäßiger Minderungsmaßnahmen gemäß § 12
+- 1. die Grenzwerte für den Tag oder Abend gemäß § 10 Abs. 4 oder 5, haben die Nachbarn Anspruch auf den Austausch bestehender Fenster und Türen gegen Schallschutzfenster und -türen in Aufenthaltsräumen an den betroffenen Fassaden, soweit bestehende Fenster und Türen nicht ausreichenden Schutz gewähren;
+- 2. die Grenzwerte für die Nacht gemäß § 10 Abs. 4 oder 5, haben Nachbarn Anspruch auf den Einbau von Schalldämmlüftern und den Austausch bestehender Fenster und Türen gegen Schallschutzfenster und -türen in Aufenthaltsräumen an den betroffenen Fassaden, soweit bestehende Fenster und Türen nicht ausreichenden Schutz gewähren.
+(2) Überschreiten die jeweiligen Beurteilungspegel die Grenzwerte gemäß § 10 Abs. 4, kann die Bundesstraßenverwaltung Nachbarn, alternativ zu den objektseitigen Maßnahmen, durch Lärm nicht belastete Aufenthaltsräume über die Dauer jenes Zeitraums anbieten, der zur Grenzwertüberschreitung gemäß § 10 Abs. 4 geführt hat. Stimmt der Nachbar diesem Angebot zu, so entfällt der Anspruch auf objektseitige Maßnahmen. Dies gilt sinngemäß auch für Nachbarn gemäß § 10 Abs. 5.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40164639","since":"2014-09-03"} -->
+
+**4. Abschnitt**
+**Gemeinsame Bestimmungen für betriebs- und baubedingten Schall**
+**Durchführung von objektseitigen Maßnahmen**
+§ 14. Im Genehmigungsbescheid sind die Qualitätsanforderungen an Lärmschutzmaßnahmen gemäß § 9 und § 13 und die Bereiche, in denen diese Maßnahmen zu ergreifen sind, festzulegen. Zur näheren Konkretisierung der Maßnahmen kann die Behörde der Bundesstraßenverwaltung im Genehmigungsbescheid auftragen, Detailuntersuchungen vorzunehmen. Die Kosten für objektseitige Maßnahmen sind von der Bundesstraßenverwaltung zu tragen. Wenn zum Zeitpunkt der Bescheiderlassung der Bestand, Neu-, Zu- oder Umbau des Objektes oder eines Objektteils unzulässig ist, besteht kein Anspruch auf objektseitigen Lärmschutz.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40164640","since":"2014-09-03"} -->
+
+**Sprachliche Gleichbehandlung**
+§ 15. Soweit sich die in dieser Verordnung verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter. Bei der Anwendung dieser Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40164641","since":"2014-09-03"} -->
+
+**Übergangsbestimmungen**
+§ 16. (1) Bei Bundesstraßenvorhaben, die vor Inkrafttreten dieser Verordnung bei der Behörde zur Genehmigung eingereicht wurden, ist es zulässig, anstelle des Anpassungswertes gemäß § 11 Abs. 2 auch andere dem Stand der Technik entsprechende Anpassungswerte zu verwenden.
+(2) Auf Bundesstraßenvorhaben, die vor Inkrafttreten dieser Verordnung bei der Behörde zur Genehmigung eingereicht wurden und keiner UVP-Pflicht unterliegen, ist der 3. Abschnitt nicht anzuwenden.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40164642","since":"2014-09-03"} -->
+
+**LÄRMSCHUTZ Auszug aus RVS 04.02.11**
+(Anm.: Anlage als PDF dokumentiert)
