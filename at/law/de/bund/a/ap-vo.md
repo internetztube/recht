@@ -13,18 +13,16 @@ language_status: "official"
 # Anlage zum Prüfungsbericht
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40118982","since":"2010-07-01","amended_by":"BGBl. II Nr. 183/2010"} -->
+<!-- {"label":"§ 1","id":"NOR40164867","since":"2014-09-25","amended_by":"BGBl. II Nr. 239/2014"} -->
 
-§ 1. Das Ergebnis der Prüfung gemäß § 63 Abs. 4 und 6 BWG ist in einer Anlage zum Prüfungsbericht über den Jahresabschluss beziehungsweise in einer Anlage zum Prüfungsbericht gemäß § 63 Abs. 7 BWG nach Maßgabe der Anlage zu dieser Verordnung darzustellen und die Richtigkeit mittels Unterschrift des Prüfers zu bestätigen. Die Übermittlung ist unbeschadet der Vorlagepflicht an die FMA gemäß § 44 Abs. 1 BWG in standardisierter Form im Wege einer elektronischen Datenübertragung an die Oesterreichische Nationalbank durchzuführen. Die Vorlage an die FMA hat unter Zugrundelegung der FMA-Incoming-Plattformverordnung – FMA-IPV zu erfolgen.
+§ 1. Das Ergebnis der Prüfung gemäß § 63 Abs. 4, 4a und 6 BWG ist in einer Anlage zum Prüfungsbericht über den Jahresabschluss beziehungsweise in einer Anlage zum Prüfungsbericht gemäß § 63 Abs. 7 BWG nach Maßgabe der Anlage zu dieser Verordnung darzustellen und die Richtigkeit mittels Unterschrift des Prüfers zu bestätigen. Die Übermittlung ist unbeschadet der Vorlagepflicht an die FMA gemäß § 44 Abs. 1 BWG in standardisierter Form im Wege einer elektronischen Datenübertragung an die Oesterreichische Nationalbank durchzuführen. Die Vorlage an die FMA hat unter Zugrundelegung der FMA-Incoming-Plattformverordnung – FMA-IPV zu erfolgen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40121854","since":"2010-09-16","amended_by":"BGBl. II Nr. 298/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40164868","since":"2014-09-25","amended_by":"BGBl. II Nr. 239/2014"} -->
 
 **Darstellung**
-§ 3. (1) Negative Feststellungen, unabhängig davon, ob die Mängel und Verletzungen von Vorschriften vor Abschluss der Prüfung behoben wurden, sind in Teil I der Anlage entsprechend zu kennzeichnen und in Teil II (Punkt 1a) gesondert darzustellen und zu erläutern.
-(2) Soweit in Teil I der Anlage enthaltene Fragestellungen auf ein Kreditinstitut, eine Zweigstelle eines Kreditinstitutes gemäß § 9 Abs. 1 BWG oder eines Finanzinstitutes gemäß § 11 Abs. 1 BWG oder § 13 Abs. 1 BWG zufolge von Ausnahmebestimmungen der in Teil I angeführten Bundesgesetze oder infolge fehlender Geschäftsvorfälle nicht zutreffen, ist die Frage mit „nicht anwendbar“ oder „keine Geschäftsfälle“ zu beantworten. Die Antwort „nicht anwendbar“ ist in Teil II der Anlage (Punkt 1b) zu erläutern.
-(3) Ist eines der in Teil I Punkte 2 bis 13 der Anlage genannten Bundesgesetze für ein Kreditinstitut, eine Zweigstelle eines Kreditinstitutes gemäß § 9 Abs. 1 BWG oder eines Finanzinstitutes gemäß § 11 Abs. 1 BWG oder § 13 Abs. 1 BWG nicht anwendbar, so ist dies nur einmal durch Ankreuzen des vorgesehenen Feldes unter der Überschrift des entsprechenden Gesetzes anzumerken.
-(4) Mängel und Verletzungen von Vorschriften sind in Teil I der Anlage nicht als aufrechte Gesetzesverletzungen („nein – nicht behoben“), sondern als behobene Gesetzesverletzungen („nein – behoben“) anzuführen, wenn sie vor Abschluss der Prüfung behoben wurden.
+§ 3. (1) Feststellungen, unabhängig davon, ob die Mängel und Verletzungen von Vorschriften vor Abschluss der Prüfung behoben wurden, sind in der Anlage jeweils unter Angabe der einschlägigen Gesetzesreferenzen in den dafür gekennzeichneten Feldern darzustellen. Dies gilt ebenso für die Darstellung wesentlicher Wahrnehmungen, sofern diese mit einer einschlägigen gesetzlichen Bestimmung in Verbindung gebracht werden können.
+(2) Soweit in der Anlage enthaltene Prüfmodule auf ein Kreditinstitut, eine Zweigstelle eines Kreditinstitutes gemäß § 9 Abs. 1 BWG oder eines CRR-Finanzinstitutes gemäß § 11 Abs. 1 BWG oder § 13 Abs. 1 BWG zufolge von Ausnahmebestimmungen der in der Anlage angeführten Gesetzesbestimmungen oder infolge fehlender Geschäftsvorfälle nicht zutreffen, ist dieser Umstand im betroffenen Prüfmodul mit „nicht anwendbar“, „keine Geschäftsfälle“ oder einer gleichwertigen Kennzeichnung darzustellen und zu erläutern.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40091319","since":"2007-11-01","amended_by":"BGBl. II Nr. 269/2007"} -->
@@ -33,7 +31,7 @@ language_status: "official"
 § 4. Die Anlage zum Prüfungsbericht über den Jahresabschluss gem. § 63 Abs. 5 BWG bzw. die Anlage zum Prüfungsbericht gemäß § 63 Abs. 7 BWG als Ergebnis der Prüfung gemäß § 63 Abs. 6 BWG ist der FMA und der Oesterreichischen Nationalbank innerhalb der Fristen des § 44 Abs. 1 und 4 BWG vorzulegen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40132448","since":"2011-10-29","amended_by":"BGBl. II Nr. 344/2011"} -->
+<!-- {"label":"§ 5","id":"NOR40164869","since":"2014-09-25","amended_by":"BGBl. II Nr. 239/2014"} -->
 
 **In-Kraft-Treten**
 § 5. (1) Diese Verordnung tritt mit 29. September 2005 in Kraft und ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 29. September 2005 enden.
@@ -54,6 +52,7 @@ zu beantworten.
 (8) § 1 letzter Satz tritt mit 1. Juli 2010 in Kraft und ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Juni 2010 enden. Das Deckblatt der Anlage ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2010 enden.
 (9) § 3 und die Anlage in der Fassung der Verordnung BGBl. II Nr. 298/2010 sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2010 enden.
 (10) Die Anlage in der Fassung der Verordnung BGBl. II Nr. 344/2011 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2011 enden.
+(11) § 1 Abs. 1, § 3 sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 239/2014 sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2014 enden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40069361","since":"2005-09-29"} -->
@@ -62,7 +61,7 @@ zu beantworten.
 § 6. Die Verordnung des Bundesministers für Finanzen über den bankaufsichtlichen Prüfungsbericht, BGBl. Nr. 119/1994, zuletzt geändert durch BGBl. II Nr. 410/2004, tritt mit 30. September 2005 außer Kraft; sie ist aber auf Geschäftsjahre, die vor dem 30. September 2005 enden, weiterhin anzuwenden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40132450","since":"2011-10-29","amended_by":"BGBl. II Nr. 344/2011"} -->
+<!-- {"label":"Anl. 1","id":"NOR40164870","since":"2014-09-25","amended_by":"BGBl. II Nr. 239/2014"} -->
 
-**Anlage gemäß § 63 Abs. 5 und 7 BWG zum Prüfungsbericht**
+**Anlage gemäß § 63 Abs. 5 und 7 BWG zum Prüfungsbericht (AzP)**
 (Anm.: Die Anlage ist als PDF dokumentiert.)
