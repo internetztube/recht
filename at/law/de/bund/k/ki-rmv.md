@@ -164,9 +164,10 @@ language_status: "official"
 (4) Kreditinstitute haben die Ergebnisse der Beurteilungen nach Abs. 3 in geeigneter Weise in ihre institutsinternen Szenario-Analysen einfließen zu lassen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40160094","since":"2014-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40164852","since":"2014-09-25","amended_by":"BGBl. II Nr. 235/2014"} -->
 
 **3. Abschnitt**
 **Schlussbestimmungen**
 **Inkrafttreten**
-§ 15. Diese Verordnung tritt mit 1. Jänner 2014 in Kraft.
+§ 15. (1) Diese Verordnung tritt mit 1. Jänner 2014 in Kraft.
+(2) § 2 Abs. 1, § 3 Abs. 1, § 5 Abs. 1 und 2, § 6, § 10, § 12 Abs. 1 und § 14 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 235/2014 treten mit 1. Oktober 2014 in Kraft.
