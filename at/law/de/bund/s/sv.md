@@ -589,7 +589,7 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (2) Erzeuger und Arzneimittelgroßhändler, denen für das Jahr 1997 eine Bewilligung gemäß § 2 der Suchtgiftverordnung, BGBl. Nr. 390/1979, erteilt worden ist, haben dem Bundesministerium für Arbeit, Gesundheit und Soziales bis 31. Jänner 1998 in dreifacher Ausfertigung Nachweisungen über den Verkehr mit Suchtgift sowie die Erzeugung, Verarbeitung oder Umwandlung von Suchtgift im Jahr 1997 gemäß § 6 der Verordnung BGBl. Nr. 390/1979 vorzulegen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40143102","since":"2012-10-31","amended_by":"BGBl. II Nr. 357/2012"} -->
+<!-- {"label":"§ 35","id":"NOR40164909","since":"2014-09-30","amended_by":"BGBl. II Nr. 242/2014"} -->
 
 § 35. (1) Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung BGBl. Nr. 390/1979, zuletzt geändert durch die Verordnung BGBl. II Nr. 177/1997, außer Kraft.
@@ -600,6 +600,7 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (7) Diese Verordnung in der Fassung BGBl. II Nr. 50/2007 tritt mit 1. März 2007 in Kraft.
 (8) Die vom Bundesministerium für Gesundheit, Familie und Jugend gemäß § 22 in der Fassung der Verordnung BGBl. II Nr. 314/2005 in fortlaufender Nummerierung aufgelegten Vignetten für die Suchtgift-Einzelverschreibung und für die Suchtgift-Dauerverschreibung behalten auch nach Inkrafttreten dieser Verordnung in der Fassung BGBl. II Nr. 166/2008 bis zum Ablauf des 30. Juni 2009 ihre Gültigkeit und können unterschiedslos zur Kennzeichnung eines Rezepts als Suchtgift-Einzelverschreibung oder Suchtgift-Dauerverschreibung verwendet werden. Restbestände der nicht zur Verwendung gelangenden Vignetten sind bis zum Ablauf des 15. Juli 2009 zu vernichten.
 (9) § 22 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 357/2012 tritt mit 1. November 2012 in Kraft
+(10) § 21 Abs. 1 zweiter Satz, § 22 Abs. 1 und § 35 Abs. 11 in der Fassung der Verordnung BGBl. II Nr. 242/2014 treten mit 1. Oktober 2014 in Kraft. Der Anhang IV.1. in der Fassung der Verordnung BGBl. II Nr. 242/2014 tritt mit 1. Jänner 2015 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40143105","since":"2012-10-31","amended_by":"BGBl. II Nr. 357/2012"} -->
