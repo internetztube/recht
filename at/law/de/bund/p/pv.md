@@ -267,10 +267,11 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 § 20. Für das Jahr 1998 sind Anträge auf Erteilung einer Bewilligung gemäß § 2 Abs. 2 oder 3 beim Bundesministerium für Arbeit, Gesundheit und Soziales mit dem hiefür aufgelegten Formblatt bis längstens 31. März 1998 zu stellen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40143151","since":"2012-10-31","amended_by":"BGBl. II Nr. 358/2012"} -->
+<!-- {"label":"§ 21","id":"NOR40164912","since":"2014-09-30","amended_by":"BGBl. II Nr. 243/2014"} -->
 
 § 21. (1) Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 (2) § 10 Abs. 3 und 4 in der Fassung der Verordnung BGBl. II Nr. 358/2012 tritt mit 15. Dezember 2012 in Kraft und ist auf alle Verschreibungen anzuwenden, die nach dem 14. Dezember 2012 ausgestellt werden.
+(3) Die Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 243/2014 tritt mit 1. Jänner 2015 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40143155","since":"2012-10-31","amended_by":"BGBl. II Nr. 358/2012"} -->
