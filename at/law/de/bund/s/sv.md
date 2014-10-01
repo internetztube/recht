@@ -601,6 +601,7 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (8) Die vom Bundesministerium für Gesundheit, Familie und Jugend gemäß § 22 in der Fassung der Verordnung BGBl. II Nr. 314/2005 in fortlaufender Nummerierung aufgelegten Vignetten für die Suchtgift-Einzelverschreibung und für die Suchtgift-Dauerverschreibung behalten auch nach Inkrafttreten dieser Verordnung in der Fassung BGBl. II Nr. 166/2008 bis zum Ablauf des 30. Juni 2009 ihre Gültigkeit und können unterschiedslos zur Kennzeichnung eines Rezepts als Suchtgift-Einzelverschreibung oder Suchtgift-Dauerverschreibung verwendet werden. Restbestände der nicht zur Verwendung gelangenden Vignetten sind bis zum Ablauf des 15. Juli 2009 zu vernichten.
 (9) § 22 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 357/2012 tritt mit 1. November 2012 in Kraft
 (10) § 21 Abs. 1 zweiter Satz, § 22 Abs. 1 und § 35 Abs. 11 in der Fassung der Verordnung BGBl. II Nr. 242/2014 treten mit 1. Oktober 2014 in Kraft. Der Anhang IV.1. in der Fassung der Verordnung BGBl. II Nr. 242/2014 tritt mit 1. Jänner 2015 in Kraft.
+(11) Das vom Bundesministerium für Gesundheit gemäß § 22 in der Fassung der Verordnung BGBl. II Nr. 357/2012 aufgelegte Formblatt für die Substitutionsverschreibung behält auch nach Inkrafttreten dieser Verordnung bis zum Ablauf des 31. März 2015 seine Gültigkeit und kann bis zu diesem Zeitpunkt für Verschreibung gemäß § 21 verwendet werden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40143105","since":"2012-10-31","amended_by":"BGBl. II Nr. 357/2012"} -->
