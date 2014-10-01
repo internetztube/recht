@@ -18,19 +18,19 @@ language_status: "official"
 **1. Abschnitt**
 **Allgemeines**
 **Geltungsbereich**
-§ 1. (1) Diese Verordnung gilt für den Bau und Betrieb von Eisenbahnen und für den Betrieb von Schienenfahrzeugen auf Eisenbahnen auf normalspurigen Haupt- und Nebenbahnen im Sinne des § 4 Abs. 1 und 2 des Eisenbahngesetzes 1957. Die Bestimmungen des 5. Abschnitts gelten darüber hinaus für Betriebsbedienstete im Bereich aller Haupt- und Nebenbahnen im Sinne des § 4 Abs. 1 und 2 des Eisenbahngesetzes 1957.
-(2) Die in voller Breite einer Seite gedruckten Bestimmungen dieser Verordnung gelten für Haupt- und Nebenbahnen,
-| die auf der linken Hälfte einer Seite nur für Hauptbahnen. | die auf der rechten Hälfte einer Seite nur für Nebenbahnen. |
+§ 1. (1) Diese Verordnung richtet sich an Eisenbahnunternehmen und gilt für den Bau und Betrieb von Eisenbahnen und für den Betrieb von Schienenfahrzeugen auf Eisenbahnen auf normalspurigen Haupt- und Nebenbahnen im Sinne des § 4 Abs. 1 und 2 des Eisenbahngesetzes 1957 (EisbG), BGBl. Nr. 60/1957, in der Fassung BGBl. I Nr. 205/2013.
 (2) Zusätzlich gelten die Bestimmungen
 - 1. des 1. Abschnitts (Allgemeines),
 - 2. der §§ 52 (Hand – Verschubsignale), 54 (Bremsprobesignale), 55 (Abfertigungssignale), 58 (Gefahrsignal) und
 - 3. des 6. Abschnitts (Betriebsbedienstete)
 für den Bau und Betrieb von Eisenbahnen und für den Betrieb von Schienenfahrzeugen auf Eisenbahnen auf allen Haupt- und Nebenbahnen im Sinne des § 4 Abs. 1 und 2 EisbG, in der Fassung BGBl. I Nr. 205/2013.
-(3) Die Bestimmungen für Neubauten gelten auch für umfassende Umbauten.
-(4) Die Bestimmungen für Neubauten sind bei der Instandhaltung so weit zu berücksichtigen, als die hiedurch bedingten Änderungen keine unverhältnismäßig hohen Kosten verursachen.
-(5) Die Bestimmungen dieser Verordnung gelten, soweit nicht durch Technische Spezifikationen für die Interoperabilität (TSI) im Sinne der §§ 90 und 106 des Eisenbahngesetzes 1957 einschränkend oder ergänzend etwas anderes bestimmt ist.
-(6) Soweit in dieser Verordnung personenbezogene Bezeichnungen wie beispielsweise Betriebsleiter, Triebfahrzeugführer oder Arzt nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise.
-(7) Im Sinne dieser Verordnung bedeutet “Sicherheit und Ordnung” “Sicherheit und Ordnung des Betriebes der Eisenbahn, des Betriebes von Schienenfahrzeugen auf der Eisenbahn und des Verkehrs auf Eisenbahnen”.
+(3) Die in voller Breite einer Seite gedruckten Bestimmungen dieser Verordnung gelten für Haupt- und Nebenbahnen,
+| die auf der linken Hälfte einer Seite nur für Hauptbahnen. | die auf der rechten Hälfte einer Seite nur für Nebenbahnen. |
+(4) Die Bestimmungen für Neubauten gelten auch für umfassende Umbauten.
+(5) Die Bestimmungen für Neubauten sind bei der Instandhaltung und Erneuerung so weit zu berücksichtigen, als die hiedurch bedingten Änderungen keine unverhältnismäßig hohen Kosten verursachen.
+(6) Die Bestimmungen dieser Verordnung gelten, soweit nicht durch eine einschlägige anzuwendende Technische Spezifikationen für die Interoperabilität (TSI) im Sinne des § 101 EisbG, in der Fassung BGBl. I Nr. 205/2013, etwas anderes bestimmt ist.
+(7) Soweit in dieser Verordnung personenbezogene Bezeichnungen wie beispielsweise Betriebsleiter, Triebfahrzeugführer oder Arzt nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise.
+(8) Im Sinne dieser Verordnung bedeutet „Sicherheit und Ordnung“ „Sicherheit und Ordnung des Betriebes der Eisenbahn, des Betriebes von Schienenfahrzeugen auf der Eisenbahn und des Verkehrs auf Eisenbahnen“.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40163424","since":"2014-10-01","amended_by":"BGBl. II Nr. 156/2014"} -->
@@ -334,19 +334,13 @@ sind durch Sprachspeicher aufzuzeichnen.
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40163449","since":"2014-10-01","amended_by":"BGBl. II Nr. 156/2014"} -->
 
-**5. Abschnitt**
-**Eisenbahnbetrieb**
-**1. Unterabschnitt**
-**Allgemeine Bestimmungen**
-**Begriffsbestimmungen – Art und Länge von Zügen**
-§ 27. (1) Züge sind die in der Regel auf die freie Strecke übergehenden, aus Regelfahrzeugen bestehenden, durch Maschinenkraft bewegten Einheiten und einzeln fahrende Triebfahrzeuge. Züge dürfen auch innerhalb eines Bahnhofes verkehren. Geeignete Nebenfahrzeuge dürfen wie Züge behandelt oder in Züge eingestellt werden.
-(2) Wendezüge sind vom Führerstand an der Spitze aus gesteuerte Züge, deren Leistung abgebende Triebfahrzeuge beim Wechsel der Fahrtrichtung den Platz im Zug beibehalten.
-(3) Geschobene Züge sind Züge, deren Leistung abgebende Triebfahrzeuge nicht an der Spitze laufen und die nicht von der Spitze aus gesteuert werden.
-(4) Nachgeschobene Züge sind Züge, deren Leistung abgebende Triebfahrzeuge an der Spitze laufen oder die von der Spitze aus gesteuert werden und die ein weiteres Leistung abgebendes Triebfahrzeug nachschiebt.
-(5) Nachschiebende Triebfahrzeuge müssen untereinander und mit dem Zug gekuppelt sein.
-(6) Züge müssen Signale führen, die den Schluss sowie die Spitze erkennen lassen. Die Spitze geschobener Züge muss nur bei Dunkelheit oder wenn Tagsignale nicht auf mindestens 100 m eindeutig erkennbar sind gekennzeichnet sein.
-(7) Züge werden in Reisezüge und Güterzüge eingeteilt. Güterzüge in denen Reisende befördert werden gehören im Sinne dieser Verordnung zu den Reisezügen.
-(8) Ein Zug darf nicht länger sein, als es seine Bremsverhältnisse, Zug- und Stoßeinrichtungen, die im Zug auftretenden Längs- und Querkräfte und die Betriebsanlagen zulassen. Reisezüge dürfen nur dann länger als die Bahnsteige sein, wenn die Sicherheit der Reisenden durch betriebliche Anweisungen gewährleistet ist.
+**3. Abschnitt**
+**Signale**
+**Erforderliche Sichtweite auf ortsfeste Signale**
+§ 27. (1) Ortsfeste Signale sind so zu errichten, dass die erforderliche Sichtweite gewahrt ist. Die erforderliche Sichtweite bezieht sich auf den Standort des jeweiligen Signals sowie die Spitze einer Fahrt. Für die Ermittlung der erforderlichen Sichtweite bleiben Witterungseinflüsse unberücksichtigt.
+(2) Sofern in den Bestimmungen zu den einzelnen Signalen nichts anderes angeführt ist, beträgt die erforderliche Sichtweite auf ortsfeste Signale mindestens 100 m.
+(3) Richtet sich die erforderliche Sichtweite auf ortsfeste Signale nach der Geschwindigkeit, muss die Sichtweite (angegeben in Metern) mindestens dem zweieinhalbfachen Wert der am Standort des Signals zulässigen Geschwindigkeit (angegeben in km/h) entsprechen, jedoch mindestens 100 m betragen. Als zulässige Geschwindigkeit dürfen höchstens 160 km/h zugrunde gelegt werden.
+(4) Die Sichtbarkeit von Signalen muss grundsätzlich im gesamten Bereich gemäß Abs. 2 und 3 gegeben sein, wobei kurze Unterbrechungen der Sichtbarkeit, etwa durch Oberleitungsmaste, zulässig sind.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40163450","since":"2014-10-01","amended_by":"BGBl. II Nr. 156/2014"} -->
@@ -529,18 +523,21 @@ Geschwindigkeitsvoranzeiger am Standort eines Hauptsignals sind unmittelbar übe
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40163458","since":"2014-10-01","amended_by":"BGBl. II Nr. 156/2014"} -->
 
-**6. Abschnitt**
-**Betriebsbedienstete**
-**Begriffsbestimmung**
-§ 36. (1) Betriebsbedienstete sind Bedienstete, die ständig, vorübergehend oder vertretungsweise
-- 1. beim Einstellen und Sichern der Fahrwege, beim Abfertigen, Begleiten und Führen der Züge sowie beim Verschieben (Fahrbedienstete),
-- 2. bei der Steuerung und Überwachung des Betriebsablaufes oder
-- 3. als Leitende oder Aufsichtsführende über Bedienstete gemäß Z 1 und 2
-tätig sind.
-(2) Die Betriebsbediensteten sind zur sicheren und ordnungsgemäßen Durchführung des Eisenbahnbetriebs zu verpflichten, wobei der Sicherheit der Vorzug zu geben ist.
-(3) Die Betriebsbediensteten sind in der für einen sicheren und ordnungsgemäßen Betrieb erforderlichen Anzahl einzusetzen.
-(4) Den Betriebsbediensteten sind die Anweisungen über ihre dienstlichen Pflichten zur Kenntnis zu bringen und zugänglich zu machen.
-(5) Über Betriebsbedienstete sind Aufzeichnungen zu führen, aus denen insbesondere ihre Art der Verwendung, Tauglichkeit, Ausbildung, Ergebnisse von Prüfungen, Beaufsichtigungen, Unterweisungen und Nachschulungen ersichtlich sein muss.
+**Abstandstafel**
+§ 36. (1) Bei örtlich zulässigen Geschwindigkeiten bis einschließlich 60 km/h ist eine Abstandstafel zu errichten. Abweichend davon entfällt die Errichtung der Abstandtafel, wenn gemäß § 30 Abs. 3 Z 4 die gelben Lichtpunkte des Vorsignals durch gelbe Rückstrahlflächen ersetzt sind.
+(2) Bei örtlich zulässigen Geschwindigkeiten über 60 km/h sind drei Abstandstafeln zu errichten.
+(3) Abweichend von Abs. 1 und 2 sind bis zu fünf Abstandstafeln zu errichten, wenn
+- 1. die erforderliche Sicht auf das Vorsignal nicht gegeben ist (§ 30 Abs. 8) oder
+- 2. die Sicht auf die Abstandstafeln eingeschränkt ist (Abs. 10).
+(4) Abweichend von Abs. 1 bis 3 sind Abstandstafeln zu Vorsignalen am Standort von Hauptsignalen nicht zu errichten.
+(5) Abweichend von Abs. 1 und 2 sind Abstandstafeln zu Vorsignalen im Bahnhof, die sich nicht am Standort von Hauptsignalen befinden, nur dann zu errichten, wenn die erforderliche Sichtweite auf das Vorsignal nicht gegeben ist.
+(6) Abweichend von Abs. 2 ist mindestens eine Abstandstafel zu errichten, wenn auf Grund der örtlichen Verhältnisse eine Abstandstafel mit zwei oder drei Balken an oder vor einem Hauptsignal zur Aufstellung kommen würde.
+(7) Die Abstandstafeln sind so zu errichten, dass kein Zug an einer Abstandstafel vorbeifahren muss, auf die kein zugehöriges Vorsignal folgt.
+(8) Lässt es sich nicht vermeiden, dass zwischen dem Vorsignal und der am weitesten entfernten Abstandstafel eine Fahrwegverzweigung liegt, so darf die Aufstellung von Abstandstafeln vor der Fahrwegverzweigung unterbleiben, wenn die für das Vorsignal erforderliche Sichtweite gewährleistet ist, dass entweder das Vorsignal oder die in Fahrtrichtung erste Abstandstafel gesehen werden kann. Zwischen der Fahrwegverzweigung und dem Vorsignal sind jedoch so viele Abstandstafeln wie möglich zu errichten.
+(9) Der Abstand zwischen den Abstandstafeln untereinander sowie zwischen der letzten Abstandstafel und dem Vorsignal beträgt grundsätzlich 80 m. Wenn es die örtlichen Verhältnisse erfordern, darf davon abgewichen werden; in diesem Fall darf der Abstand zwischen der letzten Abstandstafel und dem Vorsignal sowie der Abstand zwischen den Abstandstafeln zwischen 50 m und 140 m betragen.
+(10) Abstandstafeln sind so zu errichten, dass vom Standort einer Abstandstafel mindestens die nächste Abstandstafel oder das zugehörige Vorsignal gesehen werden kann. Wenn es die örtlichen Verhältnisse erfordern, darf dazu die erforderliche Sichtweite gemäß § 27 Abs. 2 sowie der Mindestabstand vom 50 m gemäß Abs. 9 unterschritten werden.
+(11) Auf Strecken mit elektrischem Betrieb sind die Abstandstafeln möglichst an den Oberleitungsmasten anzubringen.
+(12) Werden zu einem Vorsignal mehrere Abstandstafeln errichtet, sind zusätzlich zu den Bestimmungen des § 28 (Aufstellung von ortsfesten Signalen) alle Abstandstafeln auf derselben Seite zu errichten.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40163459","since":"2014-10-01","amended_by":"BGBl. II Nr. 156/2014"} -->
@@ -580,20 +577,13 @@ ist vor dem Signal anzuhalten und Kontakt mit der betriebssteuernden Stelle aufz
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40163463","since":"2014-10-01","amended_by":"BGBl. II Nr. 156/2014"} -->
 
-**7. Abschnitt**
-**Schlussbestimmungen**
-**Übergangsbestimmungen**
-§ 41. (1) Die Bestimmungen der folgenden Absätze gelten für Betriebsanlagen und Schienenfahrzeuge, für die vor in Kraft treten dieser Verordnung
-- 1. eine eisenbahnrechtliche Baugenehmigung oder Bauartgenehmigung vorliegt oder beantragt worden ist, oder
-- 2. die auf Grund des § 36 Abs. 1 des Eisenbahngesetzes 1957 genehmigungsfrei errichtet worden sind, oder
-- 3. auf die § 36 Abs. 1 des Eisenbahngesetzes 1957 gemäß § 133a Abs. 18 des Eisenbahngesetzes 1957 anzuwenden ist.
-(2) Betriebsanlagen und Schienenfahrzeuge, die den § 13 Abs. 1, 2 und 6, § 14 Abs. 2 bis 14 und § 22 Abs. 1 nicht entsprechen, müssen nicht an diese Bestimmungen angepasst werden
-(3) Betriebsanlagen, die § 11 Abs. 2 nicht entsprechen, müssen nicht an diese Bestimmung angepasst werden, wenn es sich dabei um Übergänge handelt, die nur dem innerdienstlichen Verkehr dienen und geeignete Vorkehrungen getroffen sind.
-(4) Betriebsanlagen und Schienenfahrzeuge, die den § 13 Abs. 3, § 16 Abs. 2 und 3 und § 25 Abs. 1 Z 7 nicht entsprechen, müssen diesen Bestimmungen spätestens bis zum Ablauf des 31. Dezember 2013 entsprechen.
-(5) Schienenfahrzeuge, die § 21 Abs. 1 nicht entsprechen, müssen nicht an diese Bestimmung angepasst werden, wenn es sich dabei um Außenspiegel an führenden Schienenfahrzeugen handelt.
-(6) Schienenfahrzeuge, die § 25 Abs. 1 Z 1 nicht entsprechen, müssen nicht an diese Bestimmung angepasst werden, wenn sie mit Einrichtungen zum Geben hörbarer Signale mit einem Ton ausgerüstet sind.
-(7) Schienenfahrzeuge, bei denen ein museales oder ein anderes fachlich begründetes Interesse an der Beibehaltung oder Herstellung eines historischen Zustandes besteht (Nostalgieschienenfahrzeuge), die § 25 Abs. 1 Z 3, Abs. 2, 7 und 8 nicht entsprechen, müssen nicht an diese Bestimmungen angepasst werden.
-(8) Schienenfahrzeuge, die § 25 Abs. 1 Z 4 lit. b nicht entsprechen, müssen nicht an diese Bestimmung angepasst werden, wenn sie mit einem zweiten Triebfahrzeugführer besetzt sind oder die Geschwindigkeit auf 40 km/h begrenzt wird.
+**Kennzeichnung**
+§ 41. (1) Das Signal „Kennzeichnung“ ist am Standort von Haupt- und Schutzsignalen zu errichten. Das Signal „Kennzeichnung“ ist am Signalmast, bei Signalbrücken oder Auslegern am seitlichen Rand des Signalschildes anzubringen.
+(2) Zur Ankündigung des Standortes von Hauptsignalen dürfen zusätzlich nicht rückstrahlende weiß-rot-weiße Tafeln errichtet werden. In diesem Fall
+- 1. ist bei örtlich zulässiger Geschwindigkeit bis einschließlich 60 km/h eine Ankündigung und
+- 2. sind bei örtlich zulässiger Geschwindigkeit von mehr als 60 km/h drei Ankündigungen zu errichten.
+(3) Wird der Standort von Hauptsignalen gemäß Abs. 2 angekündigt, hat der Abstand zwischen der letzten weiß-rot-weißen Tafel und dem Hauptsignal sowie der Abstand zwischen den weiß-rot-weißen Tafeln grundsätzlich 80 m zu betragen. Wenn es die örtlichen Verhältnisse erfordern, darf davon abgewichen werden, in diesem Fall darf dieser Abstand zwischen 30 m und 140 m betragen.
+(4) Wird auf Strecken mit elektrischem Betrieb der Standort von Hauptsignalen gemäß Abs. 2 angekündigt, sind die weiß-rot-weißen Tafeln möglichst an den Oberleitungsmasten anzubringen.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40163464","since":"2014-10-01","amended_by":"BGBl. II Nr. 156/2014"} -->
