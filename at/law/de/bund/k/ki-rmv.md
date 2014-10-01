@@ -21,19 +21,19 @@ language_status: "official"
 § 1. Diese Verordnung dient der Umsetzung der Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.06.2013 S. 338, in das österreichische Recht. Sie regelt die Mindestanforderungen zum Zwecke der ordnungsgemäßen Erfassung, Steuerung, Überwachung und Begrenzung der Risikoarten gemäß § 39 Abs. 2b BWG.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40160081","since":"2014-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40164845","since":"2014-10-01","amended_by":"BGBl. II Nr. 235/2014"} -->
 
 **Anwendungsbereich**
-§ 2. (1) Diese Verordnung ist insoweit auf Kreditinstitute gemäß § 1 Abs. 1 BWG anzuwenden, sofern diese nicht gemäß § 3 BWG oder § 30a Abs. 6 BWG in Verbindung mit Art. 10 der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, von der Einhaltung des § 39 Abs. 2 BWG auf Einzelbasis befreit wurden.
+§ 2. (1) Diese Verordnung ist insoweit auf Kreditinstitute gemäß § 1 Abs. 1 BWG anzuwenden, sofern diese nicht gemäß § 3 BWG oder § 30a Abs. 6 BWG in Verbindung mit Art. 10 der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1 (in der Fassung der Berichtigung ABl. Nr. L 321 vom 30.11.2013 S. 6), oder gemäß § 10 Abs. 6 InvFG 2011 von der Einhaltung des § 39 Abs. 4 BWG auf Einzelbasis befreit wurden.
 (2) Kreditinstitutsgruppen gemäß § 30 BWG, institutsbezogene Sicherungssysteme gemäß Art. 113 Abs. 7 der Verordnung (EU) Nr. 575/2013 sowie die Zentralorganisation eines Kreditinstitute-Verbundes gemäß § 30a BWG haben die Anforderungen dieser Verordnung auf konsolidierter Basis zu erfüllen.
 (3) § 12 (Liquiditätsrisiko) gilt ebenso für das Zentralinstitut eines Liquiditätsverbundes gemäß § 27a BWG. Zentralinstitute haben dabei sämtliche Risiken, die sich aus dem System des gemeinsamen Liquiditätsausgleichs ergeben können, in das Liquiditätsrisikomanagement einzubeziehen.
 (4) Diese Verordnung gilt ebenso für CRR-Wertpapierfirmen im Sinne von Art. 4 Abs. 1 Nr. 2 der Verordnung (EU) Nr. 575/2013.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40160082","since":"2014-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40164846","since":"2014-10-01","amended_by":"BGBl. II Nr. 235/2014"} -->
 
 **Allgemeine Prinzipien zum Risikomanagement**
-§ 3. (1) Kreditinstitute haben die im Abschnitt 2 (Bestimmungen zu den einzelnen Risikoarten) festgelegten Mindestanforderungen bei der Erfassung, Beurteilung, Steuerung und Überwachung der bankgeschäftlichen und bankbetrieblichen Risiken gemäß § 39 Abs. 2 BWG angemessen zu berücksichtigen. Kreditinstitute haben hierzu auf die Art, den Umfang und die Komplexität der betriebenen Bankgeschäfte sowie auf die aktuellen europäischen Gepflogenheiten Rücksicht zu nehmen.
+§ 3. (1) Kreditinstitute haben die im Abschnitt 2 (Bestimmungen zu den einzelnen Risikoarten) festgelegten Mindestanforderungen bei der Erfassung, Beurteilung, Steuerung, Überwachung und Begrenzung der bankgeschäftlichen und bankbetrieblichen Risiken gemäß § 39 Abs. 2 BWG angemessen zu berücksichtigen. Kreditinstitute haben hierzu auf die Art, den Umfang und die Komplexität der betriebenen Bankgeschäfte sowie auf die aktuellen europäischen Gepflogenheiten, wie insbesondere Leitlinien und Empfehlungen der Europäischen Aufsichtsbehörden sowie Empfehlungen und Warnungen des Europäischen Ausschusses für Systemrisiken (ESRB), Rücksicht zu nehmen.
 (2) Kreditinstitute haben innerhalb ihrer Organisationsstruktur über transparente Aufgaben- und Verantwortlichkeitsabgrenzungen zu verfügen, die geeignet sind, Interessen- und Kompetenzkonflikte zu vermeiden.
 (3) Kreditinstitute haben über schriftlich dokumentierte und kohärente Risikostrategien und Limit-Systeme zu verfügen, die aus der allgemeinen Geschäftsstrategie des Kreditinstitutes nachvollziehbar abgeleitet werden können.
 (4) Die Verfahren zur Erfassung, Beurteilung, Steuerung und Überwachung der bankgeschäftlichen und bankbetrieblichen Risiken sind regelmäßig zu evaluieren und zu aktualisieren. Kreditinstitute haben insbesondere bei Erfassung der Risiken die Konsistenz und Validität der hierzu verwendeten Daten sicherzustellen.
@@ -68,13 +68,13 @@ language_status: "official"
 - 12. Risiko einer übermäßigen Verschuldung: das Risiko einer übermäßigen Verschuldung im Sinne des Art. 4 Abs. 1 Nr. 94 der Verordnung (EU) Nr. 575/2013.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40160084","since":"2014-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40164847","since":"2014-10-01","amended_by":"BGBl. II Nr. 235/2014"} -->
 
 **2. Abschnitt**
 **Bestimmungen zu den einzelnen Risikoarten**
 **Kredit- und Gegenparteiausfallrisiko**
-§ 5. (1) Kreditinstitute haben dafür zu sorgen, dass die Kreditvergabe nach soliden, klar definierten Kriterien erfolgt. Die Verfahren für die Genehmigung, Änderung, Verlängerung und Refinanzierung von Krediten sind nachvollziehbar zu regeln.
-(2) Kreditinstitute haben über interne Methoden zu verfügen, anhand derer sie das Kreditrisiko sowohl für einzelne Schuldner, Wertpapiere oder Verbriefungspositionen als auch für das gesamte Portfolio bewerten können. Diese internen Methoden dürfen sich insbesondere nicht ausschließlich oder automatisch auf externe Bonitätsbeurteilungen stützen. Beruhen Eigenmittelanforderungen auf der Bonitätsbeurteilung einer externen Ratingagentur oder der Tatsache, dass für eine Risikoposition kein Rating besteht, so befreit dies die Kreditinstitute nicht von der Pflicht, darüber hinaus andere einschlägige Informationen zur Bewertung der Allokation ihres internen Kapitals in Betracht zu ziehen.
+§ 5. (1) Kreditinstitute haben dafür zu sorgen, dass die Kreditvergabe nach soliden, klar definierten Kriterien erfolgt. Die Verfahren für die Genehmigung, Änderung, Verlängerung und Refinanzierung von Krediten sind nachvollziehbar zu regeln und schriftlich zu dokumentieren.
+(2) Kreditinstitute haben über interne Methoden zu verfügen, anhand derer sie das Kreditrisiko sowohl für einzelne Schuldner, Wertpapiere oder Verbriefungspositionen als auch für das gesamte Portfolio und für Gruppen verbundener Kunden bewerten können. Diese internen Methoden dürfen sich insbesondere nicht ausschließlich oder automatisch auf externe Bonitätsbeurteilungen stützen. Beruhen Eigenmittelanforderungen auf der Bonitätsbeurteilung einer externen Ratingagentur oder der Tatsache, dass für eine Risikoposition kein Rating besteht, so befreit dies die Kreditinstitute nicht von der Pflicht, darüber hinaus andere einschlägige Informationen zur Bewertung der Allokation ihres internen Kapitals in Betracht zu ziehen.
 (3) Kreditinstitute haben wirksame Systeme einzurichten:
 - 1. für die laufende Verwaltung und Überwachung der verschiedenen kreditrisikobehafteten Portfolios und Positionen;
 - 2. für die Erkennung und Verwaltung von Problemkrediten;
@@ -82,10 +82,10 @@ language_status: "official"
 (4) Kreditinstitute haben ihre Kreditportfolios unter Berücksichtigung ihrer allgemeinen Kreditstrategie angemessen zu diversifizieren. Hierbei haben sie insbesondere auf ihre Zielmärkte abzustellen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40160085","since":"2014-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40164848","since":"2014-10-01","amended_by":"BGBl. II Nr. 235/2014"} -->
 
 **Restrisiko aus kreditrisikomindernden Techniken**
-§ 6. Kreditinstitute haben mittels schriftlicher Grundsätze und Verfahren das Risiko, dass die eingesetzten anerkannten Kreditrisikominderungstechniken sich als weniger wirksam erweisen als erwartet, zu erfassen und zu steuern.
+§ 6. Kreditinstitute haben mittels schriftlicher Grundsätze und Verfahren das Risiko, dass die eingesetzten anerkannten Kreditrisikominderungstechniken sich als weniger wirksam erweisen könnten als erwartet, zu erfassen und zu steuern.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40160086","since":"2014-01-01"} -->
@@ -117,10 +117,10 @@ language_status: "official"
 (5) Kreditinstitute, die das Verfahren nach Art. 345 der Verordnung (EU) Nr. 575/2013 nutzen, haben sicherzustellen, dass sie über ausreichend internes Kapital zur Deckung des Verlustrisikos verfügen, das zwischen dem Zeitpunkt, zu dem die Verpflichtung eingegangen wird, und dem nächsten Arbeitstag besteht.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40160089","since":"2014-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40164849","since":"2014-10-01"} -->
 
 **Zinsänderungsrisiko bei Geschäften des Anlagebuchs**
-§ 10. Kreditinstitute haben über geeignete Systeme zu verfügen, um das Risiko möglicher Zinsänderungen, die sich auf die im Anlagebuch erfassten Geschäfte auswirken, ermitteln, messen und steuern zu können.
+§ 10. Kreditinstitute haben über geeignete Systeme zu verfügen, um das Risiko möglicher Zinsänderungen, die sich auf die im Anlagebuch erfassten Geschäfte auswirken, ermitteln, messen, steuern, überwachen und begrenzen zu können.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40160090","since":"2014-01-01"} -->
@@ -130,10 +130,10 @@ language_status: "official"
 (2) Kreditinstitute haben über Notfall- und Betriebskontinuitätspläne zu verfügen, die bei einer schwerwiegenden Betriebsunterbrechung die Fortführung der Geschäftstätigkeit und die Begrenzung von Verlusten sicherstellen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40160091","since":"2014-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40164850","since":"2014-10-01","amended_by":"BGBl. II Nr. 235/2014"} -->
 
 **Liquiditätsrisiko**
-§ 12. (1) Kreditinstitute haben über geeignete Strategien, Grundsätze, Verfahren und Systeme für die Identifizierung, Messung, Steuerung und Überwachung des Liquiditätsrisikos über eine angemessene Zahl von Zeiträumen, einschließlich innerhalb eines Geschäftstages, zu verfügen, um sicherzustellen, dass sie über angemessene Liquiditätspuffer verfügen. Die Strategien, Grundsätze, Verfahren und Systeme sind auf die betreffenden Geschäftsfelder, Währungen, Zweigstellen und Rechtssubjekte anzupassen.
+§ 12. (1) Kreditinstitute haben über geeignete Strategien, Grundsätze, Verfahren und Systeme für die Identifizierung, Messung, Steuerung, Überwachung und Begrenzung des Liquiditätsrisikos über eine angemessene Zahl von Zeiträumen, einschließlich innerhalb eines Geschäftstages, zu verfügen, um sicherzustellen, dass sie über angemessene Liquiditätspuffer verfügen. Die Strategien, Grundsätze, Verfahren und Systeme sind auf die betreffenden Geschäftsfelder, Währungen, Zweigstellen und Rechtssubjekte anzupassen.
 (2) Die Strategien, Grundsätze, Verfahren und Systeme nach Abs. 1 umfassen unter anderem Mechanismen für eine angemessene Allokation der Liquiditätskosten, -vorteile und -risiken.
 (3) Die Strategien, Grundsätze, Verfahren und Systeme nach Abs. 1 haben der Komplexität, dem Risikoprofil und dem Tätigkeitsbereich des Instituts sowie der vom Leitungsorgan festgelegten Risikotoleranz angemessen zu entsprechen und die Bedeutung des Kreditinstituts in jedem Mitgliedstaat, in dem es tätig ist, widerzuspiegeln. Das Leitungsorgan hat alle relevanten Geschäftsbereiche des Instituts über die Risikotoleranz zu informieren.
 (4) Kreditinstitute haben unter Berücksichtigung der Art, des Umfangs und der Komplexität ihrer Geschäfte die Angemessenheit ihrer Liquiditätsrisikoprofile laufend sicherzustellen und darauf zu achten, dass das jeweilige Risikoprofil für das Funktionieren und die Solidität des Finanzsystems erforderlich ist, nicht aber darüber hinausgeht und dadurch unangemessene Systemrisiken (§ 2 Z 41 BWG) generiert.
@@ -155,10 +155,10 @@ language_status: "official"
 (3) Kreditinstitute haben das Risiko einer übermäßigen Verschuldung präventiv zu überwachen und zu diesem Zweck der potenziellen Erhöhung dieses Risikos, zu der es durch erwartete oder realisierte Verluste und der dadurch bedingten Verringerung der Eigenmittel je nach geltenden Rechnungslegungsvorschriften kommen kann, gebührend Rechnung zu tragen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40160093","since":"2014-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40164851","since":"2014-10-01","amended_by":"BGBl. II Nr. 235/2014"} -->
 
 **Risiken, die aus dem makroökonomischen Umfeld erwachsen**
-§ 14. (1) Kreditinstitute haben über geeignete Grundsätze und Verfahren zur Ermittlung, Steuerung und Überwachung des Risikos, das sich aus Veränderungen des makroökonomischen Umfelds ergeben kann, zu verfügen. Kreditinstitute haben hierbei jene Risiken zu erfassen, die aus wesentlichen Verschlechterungen der realen BIP-Wachstumsrate, einem wesentlichen Anstieg der Arbeitslosigkeit, der signifikanten Veränderung der Inflationsrate sowie signifikanten Verschlechterungen der Leistungs- und Kapitalverkehrsbilanz in Staaten, in denen das Kreditinstitut Risikopositionen hält, resultieren können.
+§ 14. (1) Kreditinstitute haben über geeignete Grundsätze und Verfahren zur Ermittlung, Steuerung, Überwachung und Begrenzung des Risikos, das sich aus Veränderungen des makroökonomischen Umfelds ergeben kann, zu verfügen. Kreditinstitute haben hierbei jene Risiken zu erfassen, die aus wesentlichen Verschlechterungen der realen BIP-Wachstumsrate, einem wesentlichen Anstieg der Arbeitslosigkeit, der signifikanten Veränderung der Inflationsrate, der Immobilienpreise und des Wechselkurses sowie signifikanten Verschlechterungen der Leistungs- und Kapitalverkehrsbilanz in Staaten, in denen das Kreditinstitut Risikopositionen hält, resultieren können.
 (2) Kreditinstitute haben makroökonomische Risiken für all jene Staaten zu ermitteln, zu steuern und zu überwachen, gegenüber denen das Kreditinstitut direkte oder indirekte Risikopositionen hält.
 (3) Kreditinstitute haben im Rahmen der in Abs. 1 genannten Verfahren die Volatilität der institutsinternen Kennzahlen zu berücksichtigen und deren potentielle Auswirkungen auf die Solvenz- und die Liquiditätslage des Kreditinstitutes zu beurteilen. Im Rahmen dieser Beurteilungen sind auch Korrelationen zwischen makroökonomischen Kennzahlen, der Entwicklung von Finanzmärkten und Vermögenswerten des Kreditinstitutes angemessen zu berücksichtigen. Die Berechnungen haben nach anerkannten wissenschaftlichen Methoden zu erfolgen.
 (4) Kreditinstitute haben die Ergebnisse der Beurteilungen nach Abs. 3 in geeigneter Weise in ihre institutsinternen Szenario-Analysen einfließen zu lassen.
