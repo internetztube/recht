@@ -13,7 +13,7 @@ language_status: "official"
 # Zahlungs- und E-Geld-Institute-Meldeverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40159444","since":"2014-01-01","amended_by":"BGBl. II Nr. 459/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40159446","since":"2014-10-01","amended_by":"BGBl. II Nr. 459/2013"} -->
 
 **Vermögens-, Erfolgs- und Risikodaten**
 § 1. (1) Zahlungsinstitute und E-Geld-Institute haben entsprechend der Anlage A1 insbesondere Informationen zur Bilanz, zu Posten unter der Bilanz, zur Gewinn- und Verlustrechnung und zu Pflichtangaben des Anhangs und ebenso zusätzlich Informationen über Kreditgewährungen (§ 5 Abs. 5 ZaDiG bzw. § 3 Abs. 3 Z 2 E-Geldgesetz 2010), die Sicherung der Kundengelder (§ 17 ZaDiG bzw. § 12 E-Geldgesetz 2010) und über die organisatorischen Anforderungen (§ 19 ZaDiG bzw. § 13 E-Geldgesetz 2010) zu übermitteln.
@@ -67,14 +67,6 @@ language_status: "official"
 **Anlage A1**
 **Bilanz und Gewinn- und Verlustrechnung gemäß § 1 ZEIMV**
 (Anm.: Anlage A1 ist als PDF dokumentiert.)
-
-## Anl. 1a
-<!-- {"label":"Anl. 1a","id":"NOR40135185","since":"2011-12-30"} -->
-
-**Anlage A1a**
-**Beurteilung und Überwachung der Risken:**
-**Transaktionen und Funktionalitäten gemäß § 1 ZEIMV**
-(Anm.: Anlage A1a ist als PDF dokumentiert.)
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40159449","since":"2013-12-18","amended_by":"BGBl. II Nr. 459/2013"} -->
