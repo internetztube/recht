@@ -13,7 +13,7 @@ language_status: "official"
 # Exekutionsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40148270","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40163849","since":"2014-10-01","amended_by":"BGBl. I Nr. 69/2014"} -->
 
 **Erster Theil.**
 **Execution.**
@@ -31,7 +31,7 @@ Executionstitel im Sinne des gegenwärtigen Gesetzes sind die nachfolgenden im G
 - 5. Vergleiche, welche über privatrechtliche Ansprüche vor Civil- oder Strafgerichten abgeschlossen wurden;
 - 6. in Verfahren außer Streitsachen ergangene Beschlüsse, soweit sie nach den dafür geltenden Vorschriften vollstreckbar sind;
 - 7. die im Insolvenzverfahren ergangenen rechtskräftigen gerichtlichen Beschlüsse und die amtlichen Eintragungen in das im Insolvenzverfahren angelegte Anmeldungsverzeichnis, soweit sie nach § 61 IO vollstreckbar sind;
-- 8. rechtskräftige Erkenntnisse der Strafgerichte, welche über die Kosten des Strafverfahrens oder über die privatrechtlichen Ansprüche ergehen oder eine bestellte Sicherheit für verfallen erklären;
+- 8. rechtskräftige Erkenntnisse der Strafgerichte, welche den Verfall, den erweiterten Verfall, die Konfiskation oder die Einziehung von Vermögenswerten oder Gegenständen aussprechen oder über die Einziehung oder die Verwertung sichergestellter oder beschlagnahmter Vermögenswerte (§ 115a StPO), über die Vollstreckung einer ausländischen Entscheidung in Strafsachen betreffend vermögensrechtliche Anordnungen (§ 65 ARHG, § 52d EU-JZG), über die Kosten des Strafverfahrens oder über die privatrechtlichen Ansprüche ergehen oder eine bestellte Sicherheit für verfallen erklären;
 - 9. rechtskräftige Beschlüsse und Entscheidungen der Civil- und Strafgerichte, wodurch gegen Parteien oder deren Vertreter Geldstrafen oder Geldbußen verhängt werden;
 - 10. Entscheidungen der Verwaltungsbehörden über privatrechtliche Ansprüche, soweit sie nach den dafür geltenden Vorschriften vollstreckbar sind und die Exekution durch gesetzliche Bestimmungen den ordentlichen Gerichten überwiesen ist;
 - 11. Bescheide der Versicherungsträger (§ 66 ASGG), mit denen Leistungen zuerkannt oder zurückgefordert werden;
@@ -41,7 +41,7 @@ Executionstitel im Sinne des gegenwärtigen Gesetzes sind die nachfolgenden im G
 - 15. Vergleiche, welche vor einem Gemeindevermittlungsamte, vor Polizeibehörden oder vor anderen zur Aufnahme von Vergleichen berufenen öffentlichen Organen abgeschlossen wurden, falls denselben durch die bestehenden Vorschriften die Wirkung eines gerichtlichen Vergleiches beigelegt ist;
 - 16. die einer Anfechtung vor einer höheren schiedsgerichtlichen Instanz nicht mehr unterliegenden Sprüche von Schiedsrichtern und Schiedsgerichten und die vor diesen abgeschlossenen Vergleiche;
 - 17. die im §. 3 des Gesetzes vom 25. Juli 1871, R. G. Bl. Nr. 75, bezeichneten Notariatsacte;
-- 18. (Anm.: aufgehoben durch Art. V, Z 1, lit. c, BGBl. Nr. 135/1983)
+(Anm.: Z 18 aufgehoben durch Art. V, Z 1, lit. c, BGBl. Nr. 135/1983)
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40066123","since":"2005-07-06","amended_by":"BGBl. I Nr. 68/2005"} -->
@@ -171,13 +171,13 @@ Gegen eine Gemeinde oder gegen eine durch Ausspruch einer Verwaltungsbehörde al
 (2) Dem Executionsgerichte steht auch die Verhandlung und Entscheidung über alle im Laufe eines Executionsverfahrens und aus Anlass desselben sich ergebenden Streitigkeiten zu, sofern nicht im gegenwärtigen Gesetze ein anderes Gericht dafür zuständig erklärt wird.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12020940","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
+<!-- {"label":"§ 18","id":"NOR40163850","since":"2014-10-01","amended_by":"BGBl. I Nr. 69/2014"} -->
 
 **§. 18.**
 Sofern im gegenwärtigen Gesetze nichts anderes angeordnet wird, ist als Executionsgericht einzuschreiten berufen:
-- 1. wenn die Exekution auf ein im Inlande gelegenes und in einem öffentlichen Buche eingetragenes unbewegliches Gut durch Zwangsverwaltung oder durch Zwangsversteigerung oder auf bücherlich eingetragene Rechte an einem solchen Gut geführt wird, das Bezirksgericht, bei dem sich die Einlage des betreffenden unbeweglichen Gutes befindet, wenn jedoch die Exekution durch zwangsweise Pfandrechtsbegründung geführt wird, stets das Bezirksgericht, bei welchem sich die Einlage oder die Haupteinlage befindet (§§ 106 bis 114 des Allgemeinen Grundbuchsgesetzes 1955);
+- 1. wenn die Exekution auf ein im Inland gelegenes und in einem öffentlichen Buch eingetragenes unbewegliches Vermögen oder auf daran bücherlich eingetragene Rechte geführt wird, das Bezirksgericht, bei dem sich die Einlage des unbeweglichen Vermögens befindet;
 - 2. wenn die Execution auf im Inlande gelegene, jedoch in einem öffentlichen Buche nicht eingetragene, unbewegliche oder gesetzlich für unbeweglich erklärte Sachen, auf eben daselbst befindliche Schiffmühlen oder auf Schiffen errichtete Bauwerke geführt wird, das Bezirksgericht, in dessen Sprengel die Sache, und zwar bei Schiffmühlen und auf Schiffen errichteten Bauwerken bei Beginn des Executionsvollzuges, gelegen ist;
-- 3. bei der Exekution auf Forderungen, sofern sie nicht bücherlich sichergestellt sind (Z. 1), das Bezirksgericht, bei welchem der Verpflichtete seinen allgemeinen Gerichtsstand in Streitsachen hat, und, wenn ein solcher im Inlande nicht begründet ist, das Bezirksgericht, in dessen Sprengel sich der Wohnsitz, Sitz oder Aufenthalt des Drittschuldners oder, wenn dieser unbekannt oder nicht im Inlande gelegen wäre, das für die Forderung eingeräumte Pfand befindet;
+- 3. bei der Exekution auf Forderungen, sofern sie nicht bücherlich sichergestellt sind (Z 1), das Bezirksgericht, bei welchem der Verpflichtete seinen allgemeinen Gerichtsstand in Streitsachen hat, und, wenn ein solcher im Inlande nicht begründet ist, das Bezirksgericht, in dessen Sprengel sich der Wohnsitz, Sitz oder Aufenthalt des Drittschuldners oder, wenn dieser unbekannt oder nicht im Inlande gelegen wäre, das für die Forderung eingeräumte Pfand befindet;
 - 4. in allen übrigen Fällen dasjenige inländische Bezirksgericht, in dessen Sprengel sich bei Beginn des Executionsvollzuges die Sachen befinden, auf welche Execution geführt wird, oder in Ermangelung solcher Sachen das Bezirksgericht, in dessen Sprengel die erste Executionshandlung thatsächlich vorzunehmen ist.
 
 ## § 19
@@ -465,12 +465,12 @@ so hat er seine bezüglichen Einwendungen, falls sie nicht mittels Recurs gegen 
 (5) Ein aufgeschobenes Executionsverfahren wird, sofern nicht für einzelne Fälle etwas anderes angeordnet ist, nur auf Antrag wieder aufgenommen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12038083","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 45","id":"NOR40163855","since":"2014-10-01","amended_by":"BGBl. I Nr. 69/2014"} -->
 
 **§. 45.**
 (1) Durch die Bestimmungen der §§. 39 bis 44 wird die Anwendung der besonderen Vorschriften nicht ausgeschlossen, welche das gegenwärtige Gesetz in Ansehung einzelner Vollstreckungsarten über die Einstellung, Einschränkung oder Aufschiebung der Execution oder gewisser Acte derselben enthält.
 (2) Sofern nicht für einzelne Fälle etwas anderes angeordnet ist, sind Anträge auf Einstellung, Einschränkung oder Aufschiebung der Execution, sowie Anträge auf Wiederaufnahme einer aufgeschobenen Execution bei dem Gerichte, bei dem die Bewilligung der Execution in erster Instanz beantragt wurde, oder beim Executionsgerichte anzubringen, je nachdem der Antrag vor oder nach Beginn des Executionsvollzuges gestellt wird.
-(3) Sofern nicht für einzelne Fälle etwas anderes angeordnet ist oder schon eine rechtskräftige Entscheidung über die Einstellung oder Einschränkung der Exekution vorliegt, sind die Parteien vor der Entscheidung über Anträge auf Einstellung oder Einschränkung der Exekution, die nicht vom betreibenden Gläubiger selbst gestellt werden, einzuvernehmen (§ 55 Abs. 1).
+(3) Sofern nicht für einzelne Fälle etwas anderes angeordnet ist oder schon eine rechtskräftige Entscheidung über die Einstellung, Einschränkung oder Aufschiebung des Exekutionsverfahrens vorliegt oder der Antrag offenkundig unberechtigt ist, sind die Parteien vor der Entscheidung über Anträge auf Einstellung, Einschränkung oder Aufschiebung des Exekutionsverfahrens, die nicht vom betreibenden Gläubiger selbst gestellt werden, einzuvernehmen (§ 55 Abs. 1).
 
 ## § 45a
 <!-- {"label":"§ 45a","id":"NOR40041559","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
@@ -708,13 +708,17 @@ Der Beschluss, durch welchen die Execution bewilligt wird, hat insbesondere zu e
 (3) Wenn hienach die Zustellung einer schriftlichen Ausfertigung nicht zu erfolgen hat, begründet die mündliche Verkündung die Wirkung der Zustellung.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40105067","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+<!-- {"label":"§ 65","id":"NOR40163856","since":"2014-10-01","amended_by":"BGBl. I Nr. 69/2014"} -->
 
 **Recurs.**
 **§. 65.**
 (1) Wider die im Executionsverfahren ergehenden gerichtlichen Beschlüsse ist das Rechtsmittel des Recurses zulässig, soweit das gegenwärtige Gesetz dieselben weder für unanfechtbar erklärt, noch ein abgesondertes Rechtsmittel wider sie versagt.
 (2) § 517 ZPO gilt nicht für die Exekution auf das unbewegliche Vermögen, für Beschlüsse, mit denen über die Bewilligung, Einstellung, Aufschiebung oder Fortsetzung der Exekution, eine Geldstrafe oder eine Haft entschieden wird, sowie für die im § 402 aufgezählten Beschlüsse.
-(3) § 521a ZPO ist – soweit es sich nicht um Entscheidungen über die Kosten des Exekutionsverfahrens handelt oder soweit in diesem Gesetz nichts anderes angeordnet ist – nicht anzuwenden.
+(3) § 521a ZPO ist nur anzuwenden, wenn
+- 1. es sich um Entscheidungen über die Kosten des Exekutionsverfahrens handelt oder
+- 2. es sich um Entscheidungen über den Antrag auf Einstellung, Einschränkung oder Aufschiebung der Exekution handelt oder
+- 3. dies sonst in diesem Gesetz angeordnet ist.
+(4) Schreitet der Kinder- und Jugendhilfeträger als Partei oder Parteienvertreter ein, so besteht für ihn keine Vertretungspflicht. Er ist anwaltlich vertretenen Parteien gleichzuhalten.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40106041","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
@@ -1550,12 +1554,12 @@ Die Zustellung des Beschlusses kann unterbleiben, wenn das Versteigerungsedikt u
 (2) Jede als Sicherheitsleistung des Erstehers bei Gericht verwahrte Sache haftet von der Zeit ihrer Übergabe als Pfand für alle aus der Versteigerung wider den Ersteher sich ergebenden Ansprüche.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40096457","since":"2008-03-01","amended_by":"BGBl. I Nr. 37/2008"} -->
+<!-- {"label":"§ 150","id":"NOR40163860","since":"2014-10-01","amended_by":"BGBl. I Nr. 69/2014"} -->
 
 **Übernahme von Lasten.**
 **§. 150.**
 (1) Dienstbarkeiten, Ausgedinge und andere Reallasten, denen der Vorrang vor dem Befriedigungsrecht eines betreibenden Gläubigers oder einem eingetragenen Pfandrecht zukommt, sind vom Ersteher ohne Anrechnung auf das Meistbot zu übernehmen. Nachfolgende Lasten sind nur insoweit zu übernehmen, als sie nach der ihnen zukommenden Rangordnung in der Verteilungsmasse Deckung finden.
-(1a) Dienstbarkeiten, die der leitungsgebundenen Energieversorgung dienen, sind auch dann ohne Anrechnung auf das Meistbot zu übernehmen, wenn der aus der Dienstbarkeit Berechtigte unwiderruflich erklärt hat, den vom Sachverständigen ermittelten Wert der Dienstbarkeit zu zahlen.
+(1a) Dienstbarkeiten, die der leitungsgebundenen Energieversorgung dienen und nicht nach anderen Bestimmungen ohne Anrechnung auf das Meistbot zu übernehmen sind, sind dann ohne Anrechnung auf das Meistbot zu übernehmen, wenn der aus der Dienstbarkeit Berechtigte unwiderruflich erklärt hat, den vom Sachverständigen ermittelten Wert der Dienstbarkeit zu zahlen.
 (2) Nicht rechtzeitig ausgeübte Wiederkaufsrechte sind nach Durchführung des Versteigerungsverfahrens ohne Anspruch auf Entschädigung aus dem Meistbote zu löschen.
 (3) Für bücherlich eingetragene Bestandrechte bleiben die Vorschriften des §. 1121 des a. b. G. B. maßgebend.
 
@@ -1764,14 +1768,23 @@ Das Gericht hat sich spätestens vierzehn Tage vor dem Versteigerungstermine dur
 (3) Verschlossene Haus- und Wohnungstüren dürfen auch dann geöffnet werden, wenn die Liegenschaft von einem Dritten bewohnt wird und die Türen zum Zeitpunkt der Besichtigung, der dem Dritten bekannt gegebenen wurde, verschlossen sind. § 26 und § 26a Abs. 2 und 3 sind sinngemäß anzuwenden.
 
 ## § 177
-<!-- {"label":"§ 177","id":"NOR40009548","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+<!-- {"label":"§ 177","id":"NOR40163861","since":"2014-10-01","amended_by":"BGBl. I Nr. 69/2014"} -->
 
 **Versteigerungstermin**
 **§. 177.**
 (1) Der Versteigerungstermin ist öffentlich; er ist in der Regel an der Gerichtsstelle abzuhalten. Aus wichtigen Gründen kann die Versteigerung auf Antrag an dem Orte vorgenommen werden, an dem sich die Liegenschaft befindet.
 (2) Bei dem Termin sind alle das Versteigerungsverfahren betreffenden Urkunden, insbesondere der Katasterauszug, das Schätzungsgutachten und die zum Nachweis der geschehenen Bekanntmachungen und Zustellungen dienenden Urkunden zur Einsicht aufzulegen.
 (3) Die Leitung des Termins und der Versteigerung obliegt dem Richter. Er ist befugt, alle zur Wahrung der Ruhe und Ordnung, sowie zur Hintanhaltung unerlaubter Verabredungen, Einschüchterungen und sonstiger Verhinderungen von Anboten nöthigen Verfügungen zu treffen und sie zwangsweise, erforderlichenfalls mit Unterstützung der den Sicherheitsbehörden zur Verfügung stehenden Organe des öffentlichen Sicherheitsdienstes, durchzuführen. Er hat über alle während der Versteigerung von einzelnen Betheiligten vorgebrachten Einwendungen und Anträge zu entscheiden, unbeschadet der Befugnis dieser Personen, gegen die Ertheilung des Zuschlages später Widerspruch zu erheben.
-(4) Vereinbarungen, wonach jemand verspricht, bei einer Versteigerung als Mitbieter nicht zu erscheinen oder nur bis zu einem bestimmten Preis oder sonst nur nach einem gegebenen Maßstab oder gar nicht mitzubieten, sind ungültig. Die für die Erfüllung dieses Versprechens zugesicherten Beträge, Geschenke oder andere Vorteile können nicht eingeklagt werden. Was dafür wirklich gezahlt oder übergeben worden ist, kann zurückgefordert werden.
+(Anm.: Abs. 4 jetzt § 177a)
+
+## § 177a
+<!-- {"label":"§ 177a","id":"NOR40163863","since":"2014-10-01"} -->
+
+**Unzulässige Bieterabsprachen**
+**§. 177a.**
+(1) Vereinbarungen, wonach jemand verspricht, bei einer Versteigerung als Mitbieter nicht zu erscheinen oder nur bis zu einem bestimmten Preis oder sonst nur nach einem gegebenen Maßstab oder gar nicht mitzubieten, sind ungültig. Die für die Erfüllung dieses Versprechens zugesicherten Beträge, Geschenke oder andere Vorteile können nicht eingeklagt werden. Was dafür wirklich gezahlt oder übergeben worden ist, kann zurückgefordert werden.
+(2) Der Richter kann über eine Person, die während des Versteigerungsverfahrens Vereinbarungen im Sinn des Abs. 1 schließt oder zu schließen versucht, eine Ordnungsstrafe bis zu 10 000 Euro verhängen.
+(3) Der Richter kann eine Person vom Bieten ausschließen, die vor oder während des Versteigerungstermins Vereinbarungen im Sinn des Abs. 1 schließt oder zu schließen versucht.
 
 ## § 178
 <!-- {"label":"§ 178","id":"NOR40009549","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
@@ -1877,6 +1890,21 @@ Das Gericht hat sich spätestens vierzehn Tage vor dem Versteigerungstermine dur
 (4) Von der Erledigung des Recurses sind der Meistbietende, der betreibende Gläubiger und der Verpflichtete in Kenntnis zu setzen, wenngleich sie nicht Beschwerdeführer sind.
 (5) Die nach der Recursentscheidung erforderlichen weiteren Verfügungen hat das Gericht erster Instanz von amtswegen zu treffen.
 
+## § 187a
+<!-- {"label":"§ 187a","id":"NOR40163864","since":"2014-10-01","amended_by":"BGBl. I Nr. 69/2014"} -->
+
+**Aufhebung des Zuschlags**
+§ 187a. (1) Auf Antrag der verpflichteten Partei ist der Zuschlag einer Liegenschaft aufzuheben und bis zur Entscheidung darüber das Exekutionsverfahren aufzuschieben, wenn sie
+- 1. während des Exekutionsverfahrens einer gesetzlichen Vertretung bedurfte, nicht gesetzlich vertreten war und die Verfahrensführung auch nicht nachträglich genehmigt wurde,
+- 2. bescheinigt, dass die versteigerte Liegenschaft der Befriedigung ihres dringenden Wohnbedürfnisses dient, und
+- 3. bescheinigt, dass sie die hereinzubringende Forderung erfüllt hat.
+(2) Der Zuschlag ist bei Vorliegen der Voraussetzungen des Abs. 1 Z 1 und 2 auch dann aufzuheben, wenn die verpflichtete Partei die Nichtigkeit nach Abs. 1 Z 1 des dem Exekutionsverfahren zugrunde liegenden Exekutionstitels gerichtlich geltend gemacht hat und bescheinigt, dass
+- 1. sie in diesem Verfahren einer gesetzlichen Vertretung bedurfte und nicht gesetzlich vertreten war und
+- 2. die der Zwangsversteigerung zugrunde liegende Forderung nicht besteht.
+(3) Der Zuschlag ist nicht aufzuheben, wenn der Umstand, dass die verpflichtete Partei einer gesetzlichen Vertretung bedurfte und nicht gesetzlich vertreten war, bereits im Verfahren hätte geltend gemacht werden können oder ohne Erfolg geltend gemacht wurde.
+(4) Der Aufhebungsantrag ist binnen vier Wochen ab dem Tag anzubringen, an dem der Beschluss über die Erteilung des Zuschlags der verpflichteten Partei wirksam zugestellt wurde. Die Frist beginnt jedenfalls nicht vor Rechtskraft des Zuschlags. Der Antrag kann längstens binnen drei Monaten nach dem Versteigerungstermin gestellt werden. Vor der Entscheidung über die Aufhebung des Zuschlags sind der betreibende Gläubiger und der Ersteher einzuvernehmen (§ 55 Abs. 1).
+(5) Vor Eintritt der Rechtskraft des Beschlusses über die Aufhebung des Zuschlags findet keine Rückabwicklung statt.
+
 ## § 188
 <!-- {"label":"§ 188","id":"NOR40009561","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
@@ -1919,11 +1947,11 @@ Das Gericht hat sich spätestens vierzehn Tage vor dem Versteigerungstermine dur
 (2) Ein solches Überbot ist zu berücksichtigen, wenn dem Überbieter kein ihn vom Bieten im Versteigerungstermin ausschließendes Hindernis entgegensteht und wenn er sich bereit erklärt, einen das frühere Meistbot mindestens um ein Viertel übersteigenden Preis zu entrichten und die für die frühere Versteigerung geltenden Versteigerungsbedingungen zu erfüllen. Unterliegt die Übertragung des Eigentums landesgesetzlichen Grundverkehrsgesetzen, so sind die entsprechenden Vorschriften zu beachten.
 
 ## § 196
-<!-- {"label":"§ 196","id":"NOR40096461","since":"2008-03-01","amended_by":"BGBl. I Nr. 37/2008"} -->
+<!-- {"label":"§ 196","id":"NOR40163862","since":"2014-10-01","amended_by":"BGBl. I Nr. 69/2014"} -->
 
 **Anbringung des Überbots**
 **§. 196.**
-(1) Das Überbot ist innerhalb von 14 Tagen nach öffentlicher Bekanntmachung der Zuschlagserteilung beim Exekutionsgericht anzubringen. Gleichzeitig ist dem Gericht anzubieten, dass ein Viertel des angebotenen Kaufpreises durch gerichtlichen oder notariellen Erlag von Bargeld oder Sparurkunden binnen sieben Tagen nach gerichtlicher Aufforderung sichergestellt werden wird. Das Überbot wird wirksam, wenn die angebotene Sicherheit geleistet wird. Dies ist dem Gericht nachzuweisen. Erlegt der Überbieter die Sicherheitsleistung nicht, so ist über ihn eine Ordnungsstrafe bis zu 10.000 Euro zu verhängen.
+(1) Das Überbot ist innerhalb von 14 Tagen nach öffentlicher Bekanntmachung der Zuschlagserteilung beim Exekutionsgericht anzubringen. Gleichzeitig ist dem Gericht anzubieten, dass ein Viertel des angebotenen Kaufpreises durch gerichtlichen oder notariellen Erlag von Bargeld oder Sparurkunden binnen sieben Tagen nach gerichtlicher Aufforderung sichergestellt werden wird. Das Überbot wird wirksam, wenn die angebotene Sicherheit geleistet wird. Dies ist dem Gericht nachzuweisen. Erlegt der Überbieter die Sicherheitsleistung nicht oder kommt er einem Verbesserungsauftrag nicht nach, so ist über ihn eine Ordnungsstrafe bis zu 10 000 Euro zu verhängen. Ist das Überbot unbestimmt, so ist es ohne Verbesserungsauftrag zurückzuweisen.
 (2) Ein Zurückziehen des Überbots ist unzulässig.
 
 ## § 197
@@ -2384,7 +2412,7 @@ Betrifft der Versteigerungsantrag das Recht zur Gewinnung von Erdharzen oder weg
 Nebst den im §. 133, Z. 1 und 2 geforderten Bescheinigungen ist in diesem Falle ein mit dem Datum seiner Ausfertigung versehener amtlicher Auszug aus dem Naphthabuche beizubringen, aus dem sich der letzte Stand dieses Buches in Ansehung des zu verssteigernden Gewinnungsrechtes ergibt.
 
 ## § 249
-<!-- {"label":"§ 249","id":"NOR40124512","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 249","id":"NOR40163867","since":"2014-10-01","amended_by":"BGBl. I Nr. 69/2014"} -->
 
 **Zweiter Titel.**
 **Execution auf das bewegliche Vermögen.**
@@ -2394,7 +2422,7 @@ Nebst den im §. 133, Z. 1 und 2 geforderten Bescheinigungen ist in diesem Falle
 (1) Die Execution auf bewegliche körperliche Sachen erfolgt durch Pfändung und Verkauf derselben.
 (2) Der Vollzugsauftrag umfasst auch den Auftrag zur Aufnahme eines Vermögensverzeichnisses.
 (2a) Werden Gegenstände außerhalb des Sprengels des Exekutionsgerichts gepfändet oder wird dort ein Vermögensverzeichnis aufgenommen, so hat das Gericht seine Unzuständigkeit auszusprechen und das Verfahren dem zuständigen Exekutionsgericht zu überweisen.
-(3) Im vereinfachten Bewilligungsverfahren dürfen Vollzugshandlungen frühestens 14 Tage nach Zustellung der Bewilligung der Exekution vorgenommen werden. Übersteigt die im vereinfachten Bewilligungsverfahren hereinzubringende Forderung an Kapital nicht 500 Euro und ist die Zahlung der hereinzubringenden Forderung aufgrund der Zustellung der Exekutionsbewilligung nicht zu erwarten, so kann der Beschluss, durch welchen die Pfändung bewilligt wurde, dem Verpflichteten bei Vornahme der Pfändung zugestellt werden; Vollzugshandlungen können zugleich mit Zustellung der Bewilligung der Exekution vorgenommen werden. Ist die Exekution nicht im vereinfachten Bewilligungsverfahren bewilligt worden, so ist der Beschluss, durch welchen die Pfändung bewilligt wurde, dem Verpflichteten erst bei Vornahme der Pfändung zuzustellen.
+(3) Im vereinfachten Bewilligungsverfahren dürfen Vollzugshandlungen frühestens 14 Tage nach Zustellung der Bewilligung der Exekution vorgenommen werden. Ist die Exekution nicht im vereinfachten Bewilligungsverfahren bewilligt worden, so ist der Beschluss, durch welchen die Pfändung bewilligt wurde, dem Verpflichteten erst bei Vornahme der Pfändung zuzustellen.
 
 ## § 250
 <!-- {"label":"§ 250","id":"NOR40021412","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
@@ -2840,11 +2868,11 @@ Hat der betreibende Gläubiger eine bewegliche körperliche Sache des Verpflicht
 § 277c. Bei einer Versteigerung im Internet hat der Versteigerer einem Ersuchen des Gerichts oder Vollstreckungsorgans auf Abbruch der Versteigerung zu entsprechen, solange noch kein Gebot abgegeben wurde.
 
 ## § 278
-<!-- {"label":"§ 278","id":"NOR40096477","since":"2008-03-01","amended_by":"BGBl. I Nr. 37/2008"} -->
+<!-- {"label":"§ 278","id":"NOR40163868","since":"2014-10-01","amended_by":"BGBl. I Nr. 69/2014"} -->
 
 **Erteilung des Zuschlags**
 **§. 278.**
-(1) Der Zuschlag an den Meistbietenden erfolgt, wenn ungeachtet einer zweimaligen an die Bieter gerichteten Aufforderung ein höheres Anbot nicht mehr abgegeben wird. Im übrigen sind § 179, § 180 Abs. 1, 3 und 5 sowie § 181 Abs. 1 und 3 anzuwenden.
+(1) Der Zuschlag an den Meistbietenden erfolgt, wenn ungeachtet einer zweimaligen an die Bieter gerichteten Aufforderung ein höheres Anbot nicht mehr abgegeben wird. Im übrigen sind §§ 177a, 179, § 180 Abs. 1, 3 und 5 sowie § 181 Abs. 1 und 3 anzuwenden.
 (2) Dem Meistbietenden kann bei Gegenständen nach § 274 Abs. 1, die im Versteigerungshaus oder in der Auktionshalle verkauft werden, eine Zahlungsfrist von acht Tagen eingeräumt werden. Sonstige Gegenstände werden nur gegen Barzahlung verkauft. Dem Ersteher ist auf sein Verlangen eine Bestätigung über den Kauf auszustellen.
 (3) Dem Meistbietenden sind die Gegenstände erst nach Bezahlung zu übergeben. Er hat sie sofort danach oder bei der Versteigerung in der Auktionshalle oder einem Versteigerungshaus spätestens am folgenden Tag zu übernehmen und wegzubringen. Hat der Ersteher oder Käufer die Sachen nicht binnen drei Monaten weggebracht, so sind sie auf Beschluss des Gerichts, bei dem die Auktionshalle eingerichtet ist, zu verwerten. Mit dem dabei erzielten Erlös sind die Gerichtskosten und der Lagerzins zu decken. Ein Mehrerlös ist gerichtlich zu erlegen. Der Ersteher hat wegen eines Mangels der veräußerten Sachen keinen Anspruch auf Gewährleistung.
 (4) Hat der Meistbietende den in bar zu zahlenden Kaufpreis nicht über Aufforderung unverzüglich, sonst bis zum Schluss der Versteigerung erlegt, so kann die Versteigerung ausgehend von dem dem Bietgebot des Meistbietenden vorangehenden Bietgebot weitergeführt werden, wenn dies nach den Umständen tunlich ist; sonst ist die ihm zugeschlagene Sache bei einem neuen Termin neuerlich auszubieten. Der Meistbietende wird bei der neuerlichen Versteigerung zu einem Anbot nicht zugelassen; er haftet für einen etwaigen Ausfall, ohne den Mehrerlös beanspruchen zu können. In bezug auf die Hereinbringung des Ausfalls vom Kaufpreis gilt § 155 Abs. 2.
@@ -3251,10 +3279,10 @@ In diesen Fällen hat jede Partei ihre Kosten selbst zu tragen.
 (4) Vor der Entscheidung über Anträge nach Abs. 1, auf Zusammenrechnung und Festlegung des Werts der Sachleistungen nach § 292, auf Erhöhung des unpfändbaren Betrags nach § 292a, auf Herabsetzung des unpfändbaren Betrags nach § 292b und auf Änderung der Beschlüsse, die den unpfändbaren Freibetrag festlegen, nach § 292c sind die Parteien einzuvernehmen (§ 55 Abs. 1). In diesen Verfahren kann der betreibende Gläubiger den Ersatz seiner Kosten nur nach den Bestimmungen der ZPO und nur insoweit beanspruchen, als der Verpflichtete dem Antrag nicht zustimmt. Dies gilt auch sinngemäß für einen Anspruch des Verpflichteten auf Kostenersatz.
 
 ## § 292l
-<!-- {"label":"§ 292l","id":"NOR12021238","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 292l","id":"NOR40163869","since":"2014-10-01","amended_by":"BGBl. I Nr. 69/2014"} -->
 
 **Aufstellung über die offene Forderung**
-§ 292l. (1) Der Drittschuldner ist berechtigt, bei Gehaltsforderungen oder anderen in fortlaufenden Bezügen bestehenden Forderungen nach vollständiger Zahlung der in der Exekutionsbewilligung genannten festen Beträge das Zahlungsverbot nicht weiter zu berücksichtigen, bis er vom betreibenden Gläubiger eine Aufstellung über die offene Forderung gegen den Verpflichteten erhält; diese Aufstellung ist auch dem Verpflichteten zu übersenden. Der Drittschuldner hat dem betreibenden Gläubiger mindestens vier Wochen vorher schriftlich anzukündigen, daß er von diesem Recht Gebrauch machen wird.
+§ 292l. (1) Der Drittschuldner ist berechtigt, bei Gehaltsforderungen oder anderen in fortlaufenden Bezügen bestehenden Forderungen nach vollständiger Zahlung der in der Exekutionsbewilligung genannten festen Beträge das Zahlungsverbot nicht weiter zu berücksichtigen, bis er vom betreibenden Gläubiger eine Aufstellung über die offene Forderung gegen den Verpflichteten erhält; diese Aufstellung ist auch dem Verpflichteten zu übersenden. Der Drittschuldner hat dem betreibenden Gläubiger mindestens vier Wochen vorher schriftlich anzukündigen, daß er von diesem Recht Gebrauch machen wird. Kommt dem Drittschuldner eine Aufstellung über die offene Forderung nicht zu, so ist auf seinen Antrag die Exekution einzustellen. Vor der Entscheidung ist der betreibende Gläubiger einzuvernehmen (§ 55 Abs. 1).
 (2) Der betreibende Gläubiger hat dem Verpflichteten binnen vier Wochen nach dessen schriftlicher Aufforderung eine Quittung über die erhaltenen Beträge zu übersenden und die Höhe der offenen Forderung bekanntzugeben. Die Aufstellung über die Höhe der offenen Forderung ist auch dem Drittschuldner zu übersenden. Eine neuerliche Abrechnung darf der Verpflichtete erst nach Ablauf eines Jahres oder nach Tilgung der festen Beträge verlangen. Kommt der betreibende Gläubiger der Aufforderung nicht nach, so hat das Exekutionsgericht auf Antrag des Verpflichteten die Exekution einzustellen. Vor der Entscheidung ist der betreibende Gläubiger einzuvernehmen (§ 55 Abs. 1).
 (3) Der Drittschuldner kann in den Fällen der Abs. 1 und 2 entsprechend der Aufstellung über die Höhe der offenen Forderung schuldbefreiend zahlen.
 (4) Die Verpflichtung des betreibenden Gläubigers, eine Quittung und eine Aufstellung über die Höhe der offenen Forderung nach Abs. 1 und 2 zu übersenden, besteht nicht, wenn die Exekution nur zur Hereinbringung des laufenden gesetzlichen Unterhalts oder anderer wiederkehrender Leistungen geführt wird.
@@ -3492,13 +3520,14 @@ Ein Zahlungsbefehl darf bereits davor erlassen werden. Nach der Zustellung der S
 § 311a. Bei Aufschiebung einer Exekution zur Hereinbringung einer Forderung auf wiederkehrende Leistungen wegen einer Zahlungsvereinbarung nach § 45a werden bereits vollzogene Exekutionsakte aufgehoben; der Pfandrang bleibt erhalten.
 
 ## § 312
-<!-- {"label":"§ 312","id":"NOR12021261","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 312","id":"NOR40163870","since":"2014-10-01","amended_by":"BGBl. I Nr. 69/2014"} -->
 
 **Zahlung des Drittschuldners**
 **§. 312.**
 (1) Durch die Zahlung des Drittschuldners wird die Forderung des betreibenden Gläubigers bis zur Höhe des ihm nach Maßgabe seines Pfandrechtes gebürenden Betrages getilgt.
 (2) Das Mehrempfangene hat der betreibende Gläubiger gegen Rückstellung der von ihm geleisteten Sicherheit entweder unmittelbar den bezugsberechtigten Pfandgläubigern auszufolgen oder zu Gericht zu erlegen oder dem Verpflichteten zu übergeben, soweit diesem wegen theilweiser Befreiung der Forderung von der Execution ein Theil der Zahlung gebürt oder der eingegangene Betrag von niemand anderem in Anspruch genommen wird.
 (3) Die Verwendung des dem betreibenden Gläubiger nicht gebürenden Einganges ist auf Antrag schon bei Bewilligung der Überweisung vom Executionsgerichte zu bestimmen. Wird der Antrag abgesondert gestellt, so sind vor der Entscheidung alle Betheiligten einzuvernehmen.
+(4) Hat der Drittschuldner sämtliche Forderungen samt Nebengebühren getilgt, so ist auf Antrag der verpflichteten Partei oder des Drittschuldners das Exekutionsverfahren einzustellen.
 
 ## § 313
 <!-- {"label":"§ 313","id":"NOR12021262","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
@@ -3994,14 +4023,13 @@ Die Haft kann nicht vollzogen werden, so lange durch sie die Gesundheit des Verp
 (2) Der betreibende Gläubiger hat das zur Deckung der Kosten zu verwendende Vermögen des Verpflichteten sowie die deshalb anzuwendenden Executionsmittel im Sinne des §. 54 schon in dem ersten Antrage auf Executionsbewilligung zu bezeichnen.
 
 ## § 370
-<!-- {"label":"§ 370","id":"NOR12038178","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 370","id":"NOR40163871","since":"2014-10-01","amended_by":"BGBl. I Nr. 69/2014"} -->
 
 **Zweiter Theil.**
 **Sicherung.**
 **Erster Abschnitt.**
 **Executionshandlungen zur Sicherung von Geldforderungen (Execution zur Sicherstellung.)**
-**§. 370.**
-Zur Sicherung von Geldforderungen kann auf Grund der von inländischen Civilgerichten in nicht streitigen Rechtsangelegenheiten erlassenen, einstweilen noch nicht vollziehbaren Verfügungen, sowie auf Grund von Endurtheilen und Zahlungsaufträgen inländischer Civilgerichte schon vor Eintritt ihrer Rechtskraft oder vor Ablauf der für die Leistung bestimmten Frist auf Antrag die Vornahme von Executionshandlungen bewilligt werden, wenn dem Gerichte glaubhaft gemacht wird, dass ohne diese die Einbringung der gerichtlich zuerkannten Geldforderung vereitelt oder erheblich erschwert werden würde oder daß zum Zweck ihrer Einbringung das Urteil in Staaten vollstreckt werden müßte, die weder das Übereinkommen vom 27. September 1968 über die gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und Handelssachen noch das Übereinkommen vom 16. September 1988 über die gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und Handelssachen ratifiziert haben.
+§ 370. Zur Sicherung von Geldforderungen kann auf Grund der von inländischen Zivilgerichten in nicht streitigen Rechtsangelegenheiten erlassenen, einstweilen noch nicht vollziehbaren Verfügungen, sowie auf Grund von Endurteilen und Zahlungsaufträgen inländischer Zivilgerichte schon vor Eintritt ihrer Rechtskraft oder vor Ablauf der für die Leistung bestimmten Frist auf Antrag die Vornahme von Exekutionshandlungen bewilligt werden, wenn dem Gericht glaubhaft gemacht wird, dass ohne diese die Einbringung der gerichtlich zuerkannten Geldforderung vereitelt oder erheblich erschwert werden würde oder dass zum Zweck ihrer Einbringung die Entscheidung in Staaten vollstreckt werden müsste, in denen die Vollstreckung des Anspruchs weder durch völkerrechtliche Verträge noch durch Unionsrecht gesichert ist.
 
 ## § 371
 <!-- {"label":"§ 371","id":"NOR40096487","since":"2008-03-01","amended_by":"BGBl. I Nr. 37/2008"} -->
@@ -4080,14 +4108,14 @@ Selbst ohne solche Bescheinigung ist die Vornahme von Executionshandlungen zur S
 § 378a. In Verfahren außer Streitsachen, die von Amts wegen eingeleitet werden können, kann das Gericht einstweilige Verfügungen auch von Amts wegen erlassen, einschränken oder aufheben.
 
 ## § 379
-<!-- {"label":"§ 379","id":"NOR40009625","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+<!-- {"label":"§ 379","id":"NOR40163873","since":"2014-10-01","amended_by":"BGBl. I Nr. 69/2014"} -->
 
 **1. Zur Sicherung von Geldforderungen.**
 **§. 379.**
 (1) Zur Sicherung von Geldforderungen sind einstweilige Verfügungen unstatthaft, soweit die Partei zu gleichem Zwecke die Vornahme von Executionshandlungen auf das Vermögen des Gegners erwirken kann (§. 370 ff.).
 (2) Sonst können zur Sicherung von Geldforderungen einstweilige Verfügungen getroffen werden:
 - 1. wenn wahrscheinlich ist, daß ohne sie der Gegner der gefährdeten Partei durch Beschädigen, Zerstören, Verheimlichen oder Verbringen von Vermögensstücken, durch Veräußerung oder andere Verfügungen über Gegenstände seines Vermögens, insbesondere durch darüber mit dritten Personen getroffene Vereinbarungen die Hereinbringung der Geldforderung vereiteln oder erheblich erschweren würde;
-- 2. wenn das Urteil in Staaten vollstreckt werden müßte, die weder das Übereinkommen vom 27. September 1968 über die gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und Handelssachen noch das Übereinkommen vom 16. September 1988 über die gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und Handelssachen ratifiziert haben.
+- 2. wenn die Entscheidung in Staaten vollstreckt werden müsste, in denen die Vollstreckung des Anspruchs weder durch völkerrechtliche Verträge noch durch Unionsrecht gesichert ist.
 (3) Zur Sicherung von Geldforderungen kann angeordnet werden:
 - 1. die Verwahrung und Verwaltung von beweglichen körperlichen Sachen des Gegners der gefährdeten Partei (§. 259 ff.), einschließlich der Hinterlegung von Geld;
 - 2. das gerichtliche Verbot der Veräußerung oder Verpfändung beweglicher körperlicher Sachen mit der Wirkung, dass eine verbotswidrige Veräußerung oder Verpfändung ungiltig ist, dafern nicht der Erwerber infolge sinngemäßer Anwendung der §§. 367 und 456 a. b. G. B. oder durch die Vorschriften der Artikel 306 und 307 des Handelsgesetzbuches geschützt ist;
@@ -4104,12 +4132,12 @@ Selbst ohne solche Bescheinigung ist die Vornahme von Executionshandlungen zur S
 Soweit Ansprüche und Rechte der Exekution entzogen sind, können sie durch ein gerichtliches Verbot oder durch eine andere einstweilige, zur Sicherung einer Geldforderung angeordnete Verfügung nicht getroffen werden.
 
 ## § 381
-<!-- {"label":"§ 381","id":"NOR12038181","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 381","id":"NOR40163874","since":"2014-10-01","amended_by":"BGBl. I Nr. 69/2014"} -->
 
 **2. Zur Sicherung anderer Ansprüche.**
 **§. 381.**
 Zur Sicherung anderer Ansprüche können einstweilige Verfügungen getroffen werden:
-- 1. wenn zu besorgen ist, dass sonst die gerichtliche Verfolgung oder Verwirklichung des fraglichen Anspruches, insbesondere durch eine Veränderung des bestehenden Zustandes, vereitelt oder erheblich erschwert werden würde; als solche Erschwerung ist es anzusehen, wenn das Urteil in Staaten vollstreckt werden müßte, die weder das Übereinkommen vom 27. September 1968 über die gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und Handelssachen noch das Übereinkommen vom 16. September 1988 über die gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und Handelssachen ratifiziert haben;
+- 1. wenn zu besorgen ist, dass sonst die gerichtliche Verfolgung oder Verwirklichung des fraglichen Anspruches, insbesondere durch eine Veränderung des bestehenden Zustandes, vereitelt oder erheblich erschwert werden würde; als solche Erschwerung ist es anzusehen, wenn die Entscheidung in Staaten vollstreckt werden müsste, in denen die Vollstreckung des Anspruchs weder durch völkerrechtliche Verträge noch durch Unionsrecht gesichert ist;
 - 2. wenn derartige Verfügungen zur Verhütung drohender Gewalt oder zur Abwendung eines drohenden unwiederbringlichen Schadens nöthig erscheinen.
 
 ## § 382
@@ -4324,11 +4352,11 @@ soweit dem nicht schwerwiegende Interessen des Antragsgegners zuwiderlaufen.
 Die Vollziehung einer bewilligten Verfügung ist, soferne sie nicht wegen eines angebrachten Recurses aufgeschoben wurde, unstatthaft, wenn seit dem Tage, an welchem die Bewilligung verkündet oder der antragstellenden Partei durch Zustellung des Beschlusses bekannt gegeben wurde, mehr als ein Monat verstrichen ist.
 
 ## § 397
-<!-- {"label":"§ 397","id":"NOR12021350","since":"1988-01-01","amended_by":"BGBl. Nr. 645/1987"} -->
+<!-- {"label":"§ 397","id":"NOR40163877","since":"2014-10-01","amended_by":"BGBl. I Nr. 69/2014"} -->
 
 **Widerspruch.**
 **§. 397.**
-(1) Gegen die Bewilligung einer einstweiligen Verfügung kann der Gegner der gefährdeten Partei, falls er nicht bereits vor der Beschlussfassung einvernommen wurde, Widerspruch erheben. Gegen eine einstweilige Verfügung nach § 382a ist ein Widerspruch unzulässig.
+(1) Gegen die Bewilligung einer einstweiligen Verfügung können der Gegner der gefährdeten Partei und der Drittschuldner Widerspruch erheben, falls diese nicht bereits vor Beschlussfassung einvernommen wurden. Gegen eine einstweilige Verfügung nach § 382a ist ein Widerspruch unzulässig.
 (2) Der Widerspruch muss innerhalb vierzehn Tagen nach Zustellung des Beschlusses bei dem Gerichte erhoben werden, bei welchem der Antrag auf Bewilligung der einstweiligen Verfügung angebracht wurde.
 (3) Durch die Erhebung des Widerspruches wird die Vollziehung der getroffenen Verfügung nicht gehemmt.
 
