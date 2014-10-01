@@ -502,7 +502,7 @@ Soll durch die Depotbestätigung der Nachweis der gegenwärtigen Eigenschaft als
 § 60. Die Aktionäre und ihre Vormänner können von ihren Leistungspflichten nach den §§ 49 und 59 nicht befreit werden, sie können gegen diese Pflichten eine Forderung an die Gesellschaft nicht aufrechnen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40130134","since":"2011-08-01","amended_by":"BGBl. I Nr. 53/2011"} -->
+<!-- {"label":"§ 61","id":"NOR40162300","since":"2014-10-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Eintragung von Namensaktien im Aktienbuch**
 § 61. (1) Alle Aktien, die nach Gesetz oder Satzung Namensaktien sind, sind mit folgenden Angaben in das Aktienbuch der Gesellschaft einzutragen:
@@ -513,7 +513,7 @@ Soll durch die Depotbestätigung der Nachweis der gegenwärtigen Eigenschaft als
 (2) Im Verhältnis zur Gesellschaft gilt als Aktionär nur, wer als solcher im Aktienbuch eingetragen ist. Ein im Aktienbuch eingetragenes Kreditinstitut, dem die Aktien nicht gehören (Abs. 1 Z 4), benötigt zur Ausübung des Stimmrechts eine in Textform erteilte Ermächtigung der Person, der die Aktien gehören. Das Fehlen einer Ermächtigung lässt die Gültigkeit der Stimmabgabe unberührt.
 (3) Geht die Namensaktie auf einen anderen über, so erfolgen Löschung und Neueintragung im Aktienbuch auf Mitteilung und Nachweis.
 (4) Wurde jemand nach Ansicht der Gesellschaft zu Unrecht als Aktionär in das Aktienbuch eingetragen, so kann die Gesellschaft die Eintragung nur löschen, wenn sie vorher die Beteiligten von der beabsichtigten Löschung nachweislich benachrichtigt und ihnen eine angemessene Frist zur Erhebung eines Widerspruchs gesetzt hat. Widerspricht ein Beteiligter innerhalb der Frist, so hat die Löschung zu unterbleiben.
-(5) (Anm.: aufgehoben durch BGBl. I Nr. 53/2011)
+(5) Dividendenansprüche aus Namensaktien, für die niemand als Aktionär im Aktienbuch eingetragen ist, verfallen mit Ablauf des Geschäftsjahres, in dem der betreffende Gewinnverwendungsbeschluss gefasst wurde.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40130135","since":"2011-08-01","amended_by":"BGBl. I Nr. 53/2011"} -->
@@ -2438,10 +2438,10 @@ die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erh
 (3) Das Strafverfahren obliegt den Gerichtshöfen erster Instanz.
 
 ## § 258
-<!-- {"label":"§ 258","id":"NOR40124831","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 258","id":"NOR40162301","since":"2014-10-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Zwangsstrafen**
-§ 258. (1) Die Vorstandsmitglieder oder die Abwickler, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen unternehmensrechtlichen Vorschriften, zur Befolgung der §§ 33 Abs. 3, 65a Abs. 3, 81, 89 Abs. 1, 95 Abs. 2 und 3, 96 Abs. 1 und 3, 104 Abs. 1, 2 und 4, 105 Abs. 2, 108 Abs. 3 bis 5, 110 Abs. 1, 118 Abs. 1, 128 Abs. 2, 133 Abs. 1 bis 3, 174 Abs. 2, 197 Abs. 5, 207 Abs. 1, 211 Abs. 1 und 2, 214 Abs. 2, 225k Abs. 1 dieses Bundesgesetzes sowie der §§ 222 Abs. 1 und 281 UGB vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten. § 24 Abs. 2 bis 5 FBG ist anzuwenden.
+§ 258. (1) Die Vorstandsmitglieder oder die Abwickler, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen unternehmensrechtlichen Vorschriften, zur Befolgung der §§ 33 Abs. 3, 61 Abs. 1, 65a Abs. 3, 81, 89 Abs. 1, 95 Abs. 2 und 3, 96 Abs. 1 und 3, 104 Abs. 1, 2 und 4, 105 Abs. 2, 108 Abs. 3 bis 5, 110 Abs. 1, 118 Abs. 1, 128 Abs. 2, 133 Abs. 1 bis 3, 174 Abs. 2, 197 Abs. 5, 207 Abs. 1, 211 Abs. 1 und 2, 214 Abs. 2, 225k Abs. 1 dieses Bundesgesetzes sowie der §§ 222 Abs. 1 und 281 UGB vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten. § 24 Abs. 2 bis 5 FBG ist anzuwenden.
 (2) Die Anmeldungen zum Firmenbuch nach den §§ 28, 45, 46, 148 Abs. 1, §§ 151, 155, 162, 176, 192 Abs. 4, §§ 215, 225 Abs. 1 erster Satz, § 233 Abs. 5, §§ 240, 248 werden nicht erzwungen.
 
 ## § 259
