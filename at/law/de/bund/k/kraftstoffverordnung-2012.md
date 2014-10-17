@@ -20,7 +20,7 @@ language_status: "official"
 (2) Die Spezifikationen und Prüfverfahren für Otto- und Dieselkraftstoffe werden gemäß den Anhängen I bis IV der Richtlinie 98/70/EG über die Qualität von Otto- und Dieselkraftstoffen und zur Änderung der Richtlinie 93/12/EWG des Rates, ABl. Nr. L 350 vom 28.12.1998 S. 58, zuletzt geändert durch die Richtlinie 2011/63/EU, ABl. Nr. L 147 vom 02.06.2011 S. 15, festgelegt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40143978","since":"2012-12-04"} -->
+<!-- {"label":"§ 2","id":"NOR40165065","since":"2014-10-17","amended_by":"BGBl. II Nr. 259/2014"} -->
 
 **Begriffsbestimmungen**
 § 2. Für diese Verordnung gelten die folgenden Begriffsbestimmungen:
@@ -43,7 +43,7 @@ language_status: "official"
   - h) „Synthetische Biokraftstoffe“ sind aus Biomasse in industriellen Verfahren gewonnene Kohlenwasserstoffe oder Kohlenwasserstoffgemische.
   - i) „Biowasserstoff“ ist ein aus Biomasse hergestellter Wasserstoff.
   - j) „Reines Pflanzenöl“ ist ein durch Auspressen, Extraktion oder vergleichbare Verfahren aus Ölsaaten gewonnenes, chemisch unverändertes Öl in roher oder raffinierter Form.
-  - k) „Superethanol E 85“ sind in einem Steuerlager gemäß § 25 Abs. 2 des Mineralölsteuergesetzes 1995, BGBl. Nr. 630/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010, hergestellte Gemische, die im Zeitraum vom 1. Oktober bis zum 31. März (Winterhalbjahr) einen Gehalt an Bioethanol von mindestens 65% und höchstens 75% v/v und im Zeitraum vom 1. April bis zum 30. September (Sommerhalbjahr) von mindestens 75% und höchstens 85% v/v aufweisen.
+  - k) „Superethanol E 85“ sind in einem Steuerlager gemäß § 25 Abs. 2 des Mineralölsteuergesetzes 1995, BGBl. Nr. 630/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2012, hergestellte Gemische, die einen Gehalt an Bioethanol von mindestens 70 % und höchstens 85 % v/v aufweisen.
   - l) „Hydrierte pflanzliche oder tierische Öle“ (Hydrotreated Vegetable Oil – HVO) sind in Hydrieranlagen bzw. in Co-Hydrieranlagen aus pflanzlichen oder tierischen Ölen oder Fetten hergestellte Kohlenwasserstoffe.
 - 10. „Substitutionsverpflichteter“ ist der jeweilige Steuerschuldner nach dem Mineralölsteuergesetz 1995, der Otto- oder Dieselkraftstoffe gemäß Z 1 und 2 erstmals im Bundesgebiet in den freien Verkehr bringt oder in das Bundesgebiet in den freien Verkehr verbringt oder verwendet, außer im Kraftstoffbehälter des Fahrzeugs.
 - 11. „Meldepflichtiger“ ist, wer Kraftstoffe gemäß § 3 Abs. 1 oder andere Energieträger für den Einsatz im Verkehrsbereich erstmals im Bundesgebiet in den freien Verkehr bringt oder in das Bundesgebiet in den freien Verkehr verbringt oder verwendet, außer im Kraftstoffbehälter des Fahrzeuges. Ausgenommen davon sind Hersteller von Biokraftstoffen in Anlagen, die der Selbstversorgung landwirtschaftlicher Betriebe dienen, soweit diese Kraftstoffe ausschließlich in landwirtschaftlichen Betrieben im Steuergebiet verwendet werden.
@@ -52,25 +52,26 @@ language_status: "official"
 - 14. „Anbieter“ ist, wer für die Abgabe von Kraftstoff oder Energie an einer Verbrauchssteuerstelle zuständig ist.
 - 15. „Abfälle“ sind alle Abfälle biogenen Ursprungs.
 - 16. „Verarbeitungsrückstand“ ist ein Stoff, der nicht eines der Endprodukte oder das Endprodukt darstellt, das in einem Produktionsprozess unmittelbar erzeugt werden soll, nicht das primäre Ziel des Produktionsprozesses ist und der Prozess nicht absichtlich geändert wurde, um diesen Verarbeitungsrückstand zu erzeugen.
-- 17. „Tatsächlicher Wert“ ist gemäß Anhang V der Richtlinie 2009/28/EG zur Förderung der Nutzung von Energie aus erneuerbaren Quellen und zur Änderung und anschließenden Aufhebung der Richtlinie 2001/77/EG und 2003/30/EG, ABl. Nr. L 140 vom 05.06.2009 S. 16, und Anhang IV der Richtlinie 98/70/EG, zuletzt geändert durch die Richtlinie 2011/63/EU, die Einsparung an Treibhausgasemissionen bei einigen oder allen Schritten eines speziellen Biokraftstoff-Herstellungsverfahrens, berechnet gemäß der im Anhang X dargestellten Methode.
-- 18. „Standardwert“ ist gemäß Anhang V der Richtlinie 2009/28/EG und Anhang IV der Richtlinie 98/70/EG, zuletzt geändert durch die Richtlinie 2011/63/EU, der von einem typischen Wert gemäß Anhang V der Richtlinie 2009/28/EG und Anhang IV der Richtlinie 98/70/EG, zuletzt geändert durch die Richtlinie 2011/63/EU, durch Anwendung vorab festgelegter Faktoren abgeleitete Wert, der unter festgelegten Bedingungen anstelle eines tatsächlichen Werts verwendet werden kann.
-- 19. „Zertifizierungssysteme“ sind Strukturen, welche die Erfüllung der Anforderungen zur Einhaltung der Nachhaltigkeitskriterien sowohl inhaltlich als auch organisatorisch sicherstellen und überprüfen können.
-- 20. „Kontrollstelle“ ist eine unabhängige Stelle in einem Drittstaat, die eine Bestätigung über die fachliche Eignung und Zulassung als Kontrollstelle von der nationalen Akkreditierungsstelle in diesem Drittstaat erhalten hat, um bestimmte Kontrollaufgaben wahrzunehmen.
-- 21. „Betriebszustand“ ist ein von den Betrieben im Rahmen der Registrierung eingebrachter definierter Satz an Variablen für einen Produktionsprozess von Biokraftstoffen, der insbesondere auch die Art der Energieversorgung der Produktionsanlage, den eingesetzten Rohstoff sowie anlagen- und prozessspezifische Parameter wie Energieverbrauch und Energie- und Stoffströme umfasst. Ein Betrieb kann im Rahmen der Registrierung mehrere Betriebszustände definieren.
+- 17. „Tatsächlicher Wert“ ist die Einsparung an Treibhausgasemissionen bei einigen oder allen Schritten eines speziellen Biokraftstoff-Herstellungsverfahrens, berechnet gemäß der im Anhang X Teil C dargestellten Methode.
+- 18. „Typischer Wert“ ist der Schätzwert der repräsentativen Einsparung an Treibhausgasemissionen bei einem bestimmten Biokraftstoff-Herstellungsweg.
+- 19. „Standardwert“ ist der von einem typischen Wert durch Anwendung vorab festgelegter Faktoren abgeleitete Wert, der unter den in § 19 festgelegten Bedingungen anstelle eines tatsächlichen Werts verwendet werden kann.
+- 20. „Zertifizierungssysteme“ sind Strukturen, welche die Erfüllung der Anforderungen zur Einhaltung der Nachhaltigkeitskriterien sowohl inhaltlich als auch organisatorisch sicherstellen und überprüfen können.
+- 21. „Kontrollstelle“ ist eine unabhängige Stelle in einem Drittstaat, die eine Bestätigung über die fachliche Eignung und Zulassung als Kontrollstelle von der nationalen Akkreditierungsstelle in diesem Drittstaat erhalten hat, um bestimmte Kontrollaufgaben wahrzunehmen.
+- 22. „Betriebszustand“ ist ein von den Betrieben im Rahmen der Registrierung eingebrachter definierter Satz an Variablen für einen Produktionsprozess von Biokraftstoffen, der insbesondere auch die Art der Energieversorgung der Produktionsanlage, den eingesetzten Rohstoff sowie anlagen- und prozessspezifische Parameter wie Energieverbrauch und Energie- und Stoffströme umfasst. Ein Betrieb kann im Rahmen der Registrierung mehrere Betriebszustände definieren.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40143979","since":"2012-12-04"} -->
+<!-- {"label":"§ 3","id":"NOR40165066","since":"2014-10-17","amended_by":"BGBl. II Nr. 259/2014"} -->
 
 **Kraftstoffspezifikationen**
 § 3. (1) Die im Großhandel oder Kleinverkauf feilgebotenen Kraftstoffe haben folgenden Spezifikationen zu entsprechen:
-- 1. Ottokraftstoffe mit einem Bioethanolgehalt von maximal 5% v/v den Spezifikationen gemäß Anhang I sowie ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“ vom 1. Jänner 2009;
-- 2. Ottokraftstoffe mit einem Bioethanolgehalt von maximal 10% v/v den Spezifikationen gemäß Anhang II;
-- 3. Dieselkraftstoffe den Spezifikationen gemäß Anhang III sowie ÖNORM EN 590 „Kraftstoffe für Kraftfahrzeuge – Dieselkraftstoff – Anforderungen und Prüfverfahren“ vom 1. Mai 2010;
+- 1. Ottokraftstoffe mit einem Bioethanolgehalt von maximal 5% v/v den Spezifikationen gemäß Anhang I sowie ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“ vom 1. Jänner 2013;
+- 2. Ottokraftstoffe mit einem Bioethanolgehalt von maximal 10 % v/v den Spezifikationen gemäß Anhang II sowie ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“ vom 1. Jänner 2013;
+- 3. Dieselkraftstoffe den Spezifikationen gemäß Anhang III sowie ÖNORM EN 590 „Kraftstoffe für Kraftfahrzeuge – Dieselkraftstoff – Anforderungen und Prüfverfahren“ vom 1. Dezember 2013;
 - 4. Flüssiggas den Spezifikationen gemäß Anhang IV sowie ÖNORM EN 589 „Kraftstoffe für Kraftfahrzeuge – Flüssiggas – Anforderungen und Prüfverfahren“ vom 1. November 2012;
 - 5. Erdgas und Biomethan und Mischprodukte aus Erdgas und Biomethan den Spezifikationen gemäß Anhang V;
-- 6. Fettsäuremethylester den Spezifikationen gemäß Anhang VI sowie ÖNORM EN 14214 „Kraftstoffe für Kraftfahrzeuge – Fettsäure-Methylester (FAME) für Dieselmotoren – Anforderungen und Prüfverfahren“ vom 1. November 2012;
+- 6. Fettsäuremethylester den Spezifikationen gemäß Anhang VI sowie ÖNORM EN 14214 „Kraftstoffe für Kraftfahrzeuge – Fettsäure-Methylester (FAME) für Dieselmotoren – Anforderungen und Prüfverfahren“ vom 1. April 2014;
 - 7. Reines Pflanzenöl den Spezifikationen gemäß Anhang VII;
-- 8. Superethanol E 85 Kraftstoff den Spezifikationen gemäß Anhang VIII sowie ÖNORM C 1114 „Kraftstoffe für Kraftfahrzeuge – Ottokraftstoff Superethanol E 85 – Anforderungen und Prüfverfahren“ vom 1. Juli 2007.
+- 8. Superethanol E 85 Kraftstoff den Spezifikationen gemäß Anhang VIII sowie ÖNORM C 1114 „Kraftstoffe für Kraftfahrzeuge – Ottokraftstoff Superethanol E 85 – Anforderungen und Prüfverfahren“ vom 1. Juli 2007 gilt bis 30. April 2014. Die ONR CEN/TS 15293:2014 „Kraftstoff für Kraftfahrzeuge – Ethanolkraftstoff (E 85) für Kraftfahrzeuge – Anforderungen und Prüfverfahren“ gilt ab 1. Mai 2014.
 Ottokraftstoffe und Dieselkraftstoffe mit einem höheren als dem sich aus den Z 2 bzw. 3 ergebenden Anteil von Bioethanol bzw. Fettsäuremethylester dürfen nur feilgeboten werden, wenn die Kraftstoffentnahmestelle mit einer Kennzeichnung und einem Warnhinweis gemäß § 6 Abs. 3 versehen ist.
 (2) An allen Tankstellen, Versorgungsanlagen und Tankautomaten an denen Ottokraftstoffe gemäß Abs. 1 Z 2 in Verkehr gebracht werden, haben die Anbieter jedenfalls bis zum 31. Dezember 2020 sicherzustellen, dass zumindest eine Sorte Ottokraftstoff gemäß Abs. 1 Z 1 mit einem maximalen Sauerstoffgehalt von 2,7% m/m und einem maximalen Bioethanolgehalt von 5% v/v angeboten wird.
 - 1. Für Abgabestellen, an denen im Durchschnitt der zwei jeweils vorangegangenen Kalenderjahre weniger als 500 Kubikmeter Ottokraftstoffe in Verkehr gebracht wurden, endet diese Verpflichtung mit 31. Dezember 2015.
@@ -133,10 +134,10 @@ Ottokraftstoffe und Dieselkraftstoffe mit einem höheren als dem sich aus den Z 
 (3) Die Treibhausgas-Minderungsquote eines Gemisches von Biokraftstoffen ist als gewichteter Mittelwert der jeweiligen Treibhausgas-Minderungsquoten der einzelnen Biokraftstoffe zu berechnen. Die Treibhausgas-Minderungsquoten dürfen nur dann saldiert werden, wenn alle Mengen an Biokraftstoffen, die dem Gemisch beigefügt wurden, vor der Vermischung die Erfordernisse nach § 12 erfüllt haben.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40143986","since":"2012-12-04"} -->
+<!-- {"label":"§ 10","id":"NOR40165067","since":"2014-10-17","amended_by":"BGBl. II Nr. 259/2014"} -->
 
 **Verwendung eines Massenbilanzsystems**
-§ 10. Betriebe, die Biokraftstoffe herstellen, die auf die Ziele gemäß §§ 5 und 7 angerechnet werden sollen, sind verpflichtet, den lückenlosen Nachweis der Einhaltung der Nachhaltigkeitskriterien durch die Verwendung eines Massenbilanzsystems zu gewährleisten. Das Massenbilanzsystem hat insbesondere folgende Angaben zu enthalten:
+§ 10. Betriebe, die Biokraftstoffe herstellen, die auf die Ziele gemäß §§ 5 und 7 angerechnet werden sollen, oder mit solchen handeln, sind verpflichtet, den lückenlosen Nachweis der Einhaltung der Nachhaltigkeitskriterien durch die Verwendung eines Massenbilanzsystems zu gewährleisten. Das Massenbilanzsystem hat insbesondere folgende Angaben zu enthalten:
 - 1. eindeutige Angaben zur Zuordnung von eingekauften Ausgangsstoffen bzw. gehandelten und verkauften Biokraftstoffen zu Verkäufer bzw. Käufer, die eine eindeutige Identifizierung von Käufern und Verkäufern ermöglichen;
 - 2. Datum des Ankaufs und des Verkaufs von Biokraftstoffen bzw. Ausgangsstoffen zur Biokraftstoffherstellung;
 - 3. Daten zur Art und Menge, zum Erntejahr und zu den Anbauländern der Ausgangsstoffe;
@@ -145,21 +146,21 @@ Ottokraftstoffe und Dieselkraftstoffe mit einem höheren als dem sich aus den Z 
 - 6. im Fall der Verwendung von Standardwerten gemäß § 19 Abs. 5 eine eindeutige Beschreibung des verwendeten Ausgangsstoffs.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40143987","since":"2012-12-04"} -->
+<!-- {"label":"§ 11","id":"NOR40165068","since":"2014-10-17","amended_by":"BGBl. II Nr. 259/2014"} -->
 
 **Anrechenbarkeit des Beitrags von Elektrizität aus erneuerbaren Energiequellen**
 § 11. Für die Anrechnung von Elektrizität, die als Antrieb für Straßenfahrzeuge eingesetzt wird, auf die Treibhausgas-Minderungsverpflichtung nach § 7 gilt Folgendes:
 - 1. Anrechenbar ist die Menge an Elektrizität aus erneuerbaren Energiequellen als Teilmenge des Gesamtverbrauchs an Elektrizität durch Straßenfahrzeuge. Für den prozentuellen Anteil an Elektrizität aus erneuerbaren Energiequellen ist
   - a) der für Österreich spezifische durchschnittliche Anteil von Elektrizität aus erneuerbaren Energiequellen zu verwenden oder,
   - b) wenn tatsächlich ein höherer Anteil an Elektrizität aus erneuerbaren Energiequellen für Straßenfahrzeuge verwendet wird, kann dieser höhere Anteil nach einer entsprechenden Bestätigung verwendet werden.
-- 2. Zur Berechnung der Anrechnung der Elektrizität aus erneuerbaren Energiequellen, die von Straßenfahrzeugen verbraucht wird, werden die von der Europäischen Kommission gemäß Art. 7a Abs. 5 lit. a und b in Verbindung mit Art. 11 Abs. 4 der Richtlinie 98/70/EG, zuletzt geändert durch die Richtlinie 2011/63/EU, festgelegten Verfahren herangezogen.
-- 3. Die Menge an Elektrizität aus erneuerbaren Energiequellen für Straßenfahrzeuge kann nur dann angerechnet werden, wenn zumindest die in § 12 Abs. 3 genannten Treibhausgas-Minderungsquoten erreicht werden.
+- 2. Die Menge an Elektrizität aus erneuerbaren Energiequellen für Straßenfahrzeuge kann nur dann angerechnet werden, wenn zumindest die in § 12 Abs. 3 genannten Treibhausgas-Minderungsquoten erreicht werden.
+- 3. (Anm.: aufgehoben durch BGBl. II Nr. 259/2014)
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40143988","since":"2012-12-04"} -->
+<!-- {"label":"§ 12","id":"NOR40165069","since":"2014-10-17","amended_by":"BGBl. II Nr. 259/2014"} -->
 
 **Nachhaltigkeitskriterien**
-§ 12. (1) Die Nachhaltigkeitskriterien sind die in Art. 17 der Richtlinie 2009/28/EG und in Art. 7b der Richtlinie 98/70/EG, zuletzt geändert durch die Richtlinie 2011/63/EU, angeführten Inhalte, welche sowohl die Nachhaltigkeitskriterien für Ausgangsstoffe als auch die Kriterien für die Treibhausgasemissionsminderungen festlegen.
+§ 12. (1) Für Ausgangsstoffe von Biokraftstoffen, die auf die Erfüllung der Substitutionsverpflichtungen nach § 5 und der Treibhausgas-Minderungsverpflichtungen nach § 7 angerechnet werden sollen, sind die in Anhang XI angeführten Nachhaltigkeitskriterien einzuhalten.
 (2) Bei Verwendung landwirtschaftlicher Ausgangsstoffe für nachhaltige Biokraftstoffe gelten die Anforderungen der Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über landwirtschaftliche Ausgangsstoffe für Biokraftstoffe und flüssige Biobrennstoffe, BGBl. II Nr. 250/2010. Bei Verwendung forstwirtschaftlicher Ausgangsstoffe für die Produktion nachhaltiger Biokraftstoffe ist die Erfüllung der Rechtsvorschriften über forstwirtschaftliche Ausgangsstoffe Voraussetzung.
 (3) Für Biokraftstoffe und andere erneuerbare Kraftstoffe, die auf die Ziele gemäß §§ 5 und 7 angerechnet werden sollen, gilt Folgendes:
 - 1. Für Biokraftstoffe, die in Anlagen erzeugt werden, die nach dem 23. Jänner 2008 in Betrieb gegangen sind, gilt eine Minderungsquote an Lebenszyklustreibhausgasemissionen von mindestens 35%.
@@ -169,7 +170,7 @@ Ottokraftstoffe und Dieselkraftstoffe mit einem höheren als dem sich aus den Z 
 - 5. Die Berechnung der durch die Verwendung von Biokraftstoffen erzielten Einsparung bei den Lebenszyklustreibhausgasemissionen erfolgt gemäß § 19.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40143989","since":"2012-12-04"} -->
+<!-- {"label":"§ 13","id":"NOR40165070","since":"2014-10-17","amended_by":"BGBl. II Nr. 259/2014"} -->
 
 **Nachhaltigkeitsnachweis**
 § 13. (1) Die Nachhaltigkeit von Biokraftstoffen ist mittels Nachhaltigkeitsnachweis nachzuweisen und zu dokumentieren.
@@ -195,10 +196,9 @@ Ottokraftstoffe und Dieselkraftstoffe mit einem höheren als dem sich aus den Z 
   - b) die Lebenszyklustreibhausgasemissionen in Gramm CO2-Äquivalent pro Megajoule Biokraftstoff (g CO2eq/MJ) in Form eines Standardwerts oder eines tatsächlichen Werts,
   - c) für Biokraftstoffe, die nicht in Anhang IX angeführt sind, den Energiegehalt in Megajoule,
   - d) den Namen und die Anschrift des Käufers der Biokraftstoffe,
-  - e) Emissionen aus Kohlenstoffbestandsänderungen in Folge geänderter Landnutzung gemäß Anhang X Z 7: el kleiner oder gleich null,
-  - f) Angaben dazu, ob der Bonus gemäß Anhang V Teil C Z 7 und 8 der Richtlinie 2009/28/EG und Anhang IV Teil C Z 7 und 8 der Richtlinie 98/70/EG, zuletzt geändert durch die Richtlinie 2011/63/EU, bei der Berechnung der Treibhausgasemissionen nach Anhang V Teil C Z 1 der Richtlinie 2009/28/EG und Anhang IV Teil C Z 1 der Richtlinie 98/70/EG, zuletzt geändert durch die Richtlinie 2011/63/EU, geltend gemacht wurde,
-  - g) Angaben dazu, ob der in Anhang V Teil C Z 1 der Richtlinie 2009/28/EG und Anhang IV Teil C Z 1 der Richtlinie 98/70/EG, zuletzt geändert durch die Richtlinie 2011/63/EU, genannte Faktor für Emissionseinsparungen durch Akkumulierung von Kohlenstoff im Boden infolge besserer landwirtschaftlicher Bewirtschaftungspraktiken geltend gemacht wurde,
-sowie
+  - e) Emissionen aus Kohlenstoffbestandsänderungen in Folge geänderter Landnutzung gemäß Anhang X Teil C Z 7: el kleiner oder gleich null,
+  - f) Angaben dazu, ob der Bonus gemäß Anhang X Teil C Z 7 und 8 bei der Berechnung der Treibhausgasemissionen nach Anhang X Teil C Z 1 geltend gemacht wurde,
+  - g) Angaben dazu, ob der in Anhang X Teil C Z 1 genannte Faktor für Emissionseinsparungen durch Akkumulierung von Kohlenstoff im Boden infolge besserer landwirtschaftlicher Bewirtschaftungspraktiken geltend gemacht wurde, sowie
 - 9. im Fall einer doppelten Anrechenbarkeit von Biokraftstoffen gemäß § 8 Abs. 2
   - a) Angaben über Art, Menge und Herkunftsländer der eingesetzten Ausgangsstoffe und
   - b) die Bestätigung der Registrierung bei der Umweltbundesamt GmbH gemäß § 8 Abs. 2.
@@ -275,22 +275,22 @@ sowie
 (5) Die zu kontrollierenden Substitutions- und Berichtspflichtigen haben die für die Kontrolltätigkeit notwendigen Auskünfte zu erteilen, Einsichtnahme in die Aufzeichnungen zu gewähren, auf Verlangen unentgeltlich Ausdrucke, Kopien oder Datensätze zur Verfügung zu stellen sowie Zutritt zu den Betriebsstätten zu gestatten. Die Überwachungstätigkeit ist während der Betriebszeiten in angemessener Weise durchzuführen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40143995","since":"2012-12-04"} -->
+<!-- {"label":"§ 19","id":"NOR40165071","since":"2014-10-17","amended_by":"BGBl. II Nr. 259/2014"} -->
 
 **Berechnung der Lebenszyklustreibhausgasemissionen von Biokraftstoffen**
 § 19. (1) Die durch die Verwendung von Biokraftstoffen erzielte Einsparung bei den Lebenszyklustreibhausgasemissionen wird berechnet
 - 1. unter Verwendung eines Standardwerts sofern
-  - a) ein solcher Wert gemäß Anhang V Teil A oder Teil B der Richtlinie 2009/28/EG und Anhang IV Teil A oder Teil B der Richtlinie 98/70/EG, zuletzt geändert durch die Richtlinie 2011/63/EU, für die Treibhausgasemissionseinsparung für den Herstellungsweg festgelegt ist und
-  - b) der gemäß Anhang X Nr. 7 errechnete Wert für diese Biokraftstoffe kleiner oder gleich null ist,
-- 2. unter Verwendung eines gemäß der in Anhang X festgelegten Methodologie errechneten tatsächlichen Wertes oder
-- 3. unter Verwendung eines als Summe der in der Formel in Anhang X Nr. 1 genannten Faktoren berechneten Wertes, wobei zum Teil die disaggregierten Standardwerte gemäß Anhang V Teil D der Richtlinie 2009/28/EG und Anhang IV Teil D der Richtlinie 98/70/EG, zuletzt geändert durch die Richtlinie 2011/63/EU, zum Teil die nach der Methodologie in Anhang X errechneten tatsächlichen Werte verwendet werden können.
+  - a) ein solcher Wert gemäß Anhang X Teil A oder Teil B für die Treibhausgasemissionseinsparung für den Herstellungsweg festgelegt ist und
+  - b) der gemäß Anhang X Ziffer 7 errechnete Wert für diese Biokraftstoffe kleiner oder gleich null ist,
+- 2. unter Verwendung eines gemäß der in Anhang X Teil C festgelegten Methodologie errechneten tatsächlichen Wertes oder
+- 3. unter Verwendung eines als Summe der in der Formel in Anhang X Teil C Ziffer 1 genannten Faktoren berechneten Wertes, wobei zum Teil die disaggregierten Standardwerte gemäß Anhang X Teil D und E, zum Teil die nach der Methodologie in Anhang X Teil C errechneten tatsächlichen Werte verwendet werden können.
 (2) Für die zur Berechnung von tatsächlichen Werten von Lebenszyklustreibhausgasemissionen notwendigen grundlegenden spezifischen Annahmen und Faktoren sind die von der Umweltbundesamt GmbH veröffentlichten Werte zu verwenden.
-(3) Die Standardwerte gemäß Anhang V Teil A und Teil D der Richtlinie 2009/28/EG und Anhang IV Teil A und Teil D der Richtlinie 98/70/EG, zuletzt geändert durch die Richtlinie 2011/63/EU, gelten nur, wenn der Wert el der festgelegten Berechnungsmethode gemäß Anhang X kleiner oder gleich null ist und die entsprechenden Ausgangsstoffe
+(3) Die Standardwerte gemäß Anhang X Teil A und die disaggregierten Standardwerte für den Anbau gemäß Anhang X Teil D gelten nur, wenn die entsprechenden Ausgangsstoffe
 - 1. außerhalb der Europäischen Union angebaut werden oder
-- 2. in der Europäischen Union in Gebieten angebaut werden, für die für Regionen auf zumindest der Ebene 2 der „Systematik der Gebietseinheiten für die Statistik (NUTS)“ nachgewiesenermaßen die typischen Treibhausgasemissionen aus dem Anbau von landwirtschaftlichen Ausgangsstoffen höchstens den Standardwerten für den Anbau gemäß Anhang V Teil D der Richtlinie 2009/28/EG und Anhang IV Teil D der Richtlinie 98/70/EG, zuletzt geändert durch die Richtlinie 2011/63/EU, entsprechen oder
+- 2. in der Europäischen Union in Gebieten angebaut werden, für die für Regionen auf zumindest der Ebene 2 der „Systematik der Gebietseinheiten für die Statistik (NUTS)“ nachgewiesenermaßen die typischen Treibhausgasemissionen aus dem Anbau von landwirtschaftlichen Ausgangsstoffen höchstens den Standardwerten für den Anbau gemäß Anhang X Teil D entsprechen oder
 - 3. Abfälle oder Reststoffe mit Ausnahme von landwirtschaftlichen Reststoffen und Reststoffen aus der Aquakultur oder der Fischerei sind.
 (4) Für Biokraftstoffe, die nicht unter Abs. 3 fallen, sind für die Emissionsberechnungen tatsächliche Werte oder die im Verlautbarungsblatt der Agrarmarkt Austria oder die durch die Umweltbundesamt GmbH veröffentlichten Werte heranzuziehen.
-(5) Die jeweils gültige Liste der Standardwerte gemäß Anhang V Teil A, Teil B und Teil D der Richtlinie 2009/28/EG und Anhang IV Teil A, Teil B und Teil D der Richtlinie 98/70/EG, zuletzt geändert durch die Richtlinie 2011/63/EU, ist durch die Umweltbundesamt GmbH zu veröffentlichen.
+(5) (Anm.: aufgehoben durch BGBl. II Nr. 259/2014)
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40143996","since":"2012-12-04"} -->
@@ -331,10 +331,11 @@ sowie
 (2) Für die Anrechenbarkeit von Biokraftstoffen auf die Ziele gemäß §§ 5 und 7 sind die Anforderungen gemäß der §§ 8 Abs. 1 und 2, 10, 12 Abs. 3, 13 Abs. 3 und 4, 20 Abs. 2 Z 1 lit. c und d ein Monate nach Inkrafttreten der Verordnung einzuhalten.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40143999","since":"2012-12-04"} -->
+<!-- {"label":"§ 23","id":"NOR40165072","since":"2014-10-17","amended_by":"BGBl. II Nr. 259/2014"} -->
 
 **Inkrafttreten und Außerkrafttreten**
-§ 23. Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung in Kraft; gleichzeitig tritt die Kraftstoffverordnung 1999, BGBl. II Nr. 418, in der Fassung der Verordnung BGBl. II Nr. 168/2009, außer Kraft. Ausgenommen davon ist § 6a Abs. 5, Z 1 und 2, welcher bis 31. Dezember 2012 in Kraft bleibt.
+§ 23. (1) Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung in Kraft; gleichzeitig tritt die Kraftstoffverordnung 1999, BGBl. II Nr. 418, in der Fassung der Verordnung BGBl. II Nr. 168/2009, außer Kraft. Ausgenommen davon ist § 6a Abs. 5, Z 1 und 2, welcher bis 31. Dezember 2012 in Kraft bleibt.
+(2) § 2 Z9, § 2 Z 17-22, § 3 Abs. 1 Z 1, 2, 3, 6, 8, § 10 Satz 1, § 11 Z 2, § 12 Abs. 1, § 13 Abs. 6 Z 8, § 19 Abs. 1 und Abs. 3, Anhang I (1), (2), (3), (5), Anhang II (1), (2), (3), (5), Anhang III (1), (2) (3), Anhang IV, Anhang VIII, Anhang X und Anhang XI in der Fassung des BGBl. II Nr. 259/2014 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40144000","since":"2012-12-04"} -->
@@ -347,15 +348,15 @@ sowie
 umgesetzt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40144025","since":"2012-12-04"} -->
+<!-- {"label":"Anl. 1","id":"NOR40165073","since":"2014-10-17","amended_by":"BGBl. II Nr. 259/2014"} -->
 
 **Anhang I**
 **Umweltbezogene Spezifikationen für handelsübliche Kraftstoffe zur Verwendung in Fahrzeugen mit Fremdzündungsmotor**
 | Typ: | Ottokraftstoff |
 | Grenzwerte (2) |
 | Merkmal (1) | Einheit | Mindestwert | Höchstwert |
-| Research - Oktanzahl | 95 (3) | -- |
-| Motor - Oktanzahl | 85 | -- |
+| Research Oktanzahl | 95 (3) | -- |
+| Motor Oktanzahl | 85 | -- |
 | Dampfdruck, |
 | Sommerhalbjahr (4) | kPa | -- | 60,0 |
 | Siedeverlauf: | % v/v |
@@ -377,14 +378,14 @@ umgesetzt.
 | - Sonstige sauerstoffhaltige Komponenten (5) | % v/v | 10 |
 | Schwefelgehalt | mg/kg | -- | 10 |
 | Bleigehalt | g/l | -- | 0,005 |
-(1) Die Prüfverfahren sind die in ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“, ausgegeben am 1. Jänner 2009, genannten Verfahren.
-(2) Die in der Spezifikation angegebenen Werte sind „tatsächliche Werte“. Bei der Festlegung ihrer Grenzwerte wurden die Bestimmungen der ISO-Norm 4259 „Mineralölerzeugnisse – Bestimmung und Anwendung der Werte für die Präzision von Prüfverfahren“ vom 1. April 2007 angewendet, und bei der Festlegung eines Mindestwerts wurde eine Mindestdifferenz von 2 R über Null berücksichtigt (R = Reproduzierbarkeit). Die Ergebnisse der einzelnen Messungen werden auf Grundlage der in ISO 4259 beschriebenen Kriterien ausgewertet.
-(3) Unverbleites Normalbenzin darf mit einer Mindest-Motor-Oktanzahl (MOZ) und Mindest-Research-Oktanzahl (ROZ) nach ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“, ausgegeben am 1. Jänner 2009, in Verkehr gebracht werden.
+(1) Die Prüfverfahren sind die in ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“, ausgegeben am 1. Jänner 2013, genannten Verfahren.
+(2) Die in der Spezifikation angegebenen Werte sind „tatsächliche Werte“. Bei der Festlegung ihrer Grenzwerte wurden die Bestimmungen der ÖNORM EN ISO 4259 „Mineralölerzeugnisse – Bestimmung und Anwendung der Werte für die Präzision von Prüfverfahren“ vom 1. April 2007 angewendet, und bei der Festlegung eines Mindestwerts wurde eine Mindestdifferenz von 2 R über Null berücksichtigt (R = Reproduzierbarkeit). Die Ergebnisse der einzelnen Messungen werden auf Grundlage der in ISO 4259 beschriebenen Kriterien ausgewertet.
+(3) Unverbleites Normalbenzin darf mit einer Mindest-Motor-Oktanzahl (MOZ) und Mindest-Research-Oktanzahl (ROZ) nach ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“, ausgegeben am 1. Jänner 2013, in Verkehr gebracht werden.
 (4) Das Sommerhalbjahr beginnt spätestens am 1. Mai und endet nicht vor dem 30. September.
-(5) Andere Monoalkohole und Ether, deren Siedepunkt nicht höher liegt als in ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“, ausgegeben am 1. Jänner 2009, angegeben.
+(5) Andere Monoalkohole und Ether, deren Siedepunkt nicht höher liegt als in ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“, ausgegeben am 1. Jänner 2013, angegeben.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40144026","since":"2012-12-04"} -->
+<!-- {"label":"Anl. 2","id":"NOR40165074","since":"2014-10-17","amended_by":"BGBl. II Nr. 259/2014"} -->
 
 **Anhang II**
 **Umweltbezogene Spezifikationen für handelsübliche Kraftstoffe zur Verwendung in Fahrzeugen mit Fremdzündungsmotor**
@@ -412,14 +413,14 @@ Typ: Ottokraftstoff
 | - sonstige sauerstoffhaltige Komponenten5 | % v/v | - | 15,0 |
 | Schwefelgehalt | mg/kg | - | 10,0 |
 | Bleigehalt | g/l | - | 0,005 |
-(1) Die Prüfverfahren sind die in ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“, ausgegeben am 1. Jänner 2009, genannten Verfahren. Die Mitgliedstaaten können gegebenenfalls die Analysemethoden verwenden, die in ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“, ausgegeben am 1. Jänner 2009, ersetzenden Normen genannt sind, wenn diese nachweislich mindestens den gleichen Genauigkeitsgrad wie die ersetzten Analysemethoden aufweisen.
-(2) Die in der Spezifikation angegebenen Werte sind „tatsächliche Werte“. Bei der Festlegung ihrer Grenzwerte wurden die Bestimmungen der ISO-Norm 4259:2007 „Mineralölerzeugnisse – Bestimmung und Anwendung der Werte für die Präzision von Prüfverfahren“ vom 1. April 2007 angewendet, und bei der Festlegung eines Mindestwerts wurde eine Mindestdifferenz von 2 R über Null berücksichtigt (R = Reproduzierbarkeit). Die Ergebnisse der einzelnen Messungen werden auf Grundlage der in EN ISO 4259:2007 beschriebenen Kriterien ausgewertet.
-(3) Unverbleites Normalbenzin darf mit einer Mindest-Motor-Oktanzahl (MOZ) und Mindest-Research-Oktanzahl (ROZ) nach ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“, ausgegeben am 1. Jänner 2009, in Verkehr gebracht werden.
+(1) Die Prüfverfahren sind die in ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“, ausgegeben am 1. Jänner 2013, genannten Verfahren. Es können gegebenenfalls die Analysemethoden verwenden, die in ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“, ausgegeben am 1. Jänner 2013, ersetzenden Normen genannt sind, wenn diese nachweislich mindestens den gleichen Genauigkeitsgrad wie die ersetzten Analysemethoden aufweisen.
+(2) Die in der Spezifikation angegebenen Werte sind „tatsächliche Werte“. Bei der Festlegung ihrer Grenzwerte wurden die Bestimmungen der ÖNORM EN ISO 4249 „Mineralölerzeugnisse – Bestimmung und Anwendung der Werte für die Präzision von Prüfverfahren“ vom 1. April 2007 angewendet, und bei der Festlegung eines Mindestwerts wurde eine Mindestdifferenz von 2 R über Null berücksichtigt (R= Reproduzierbarkeit). Die Ergebnisse der einzelnen Messungen werden auf Grundlage der in ÖNORM EN ISO 4259 vom 1. April 2007 beschriebenen Kriterien ausgewertet.
+(3) Unverbleites Normalbenzin darf mit einer Mindest-Motor-Oktanzahl (MOZ) und Mindest-Research-Oktanzahl (ROZ) nach ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“, ausgegeben am 1. Jänner 2013, in Verkehr gebracht werden.
 (4) Die Sommerperiode beginnt spätestens am 1. Mai und endet nicht vor dem 30. September.
-(5) Andere Monoalkohole und Ether, deren Siedepunkt nicht höher liegt als in ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“, ausgegeben am 1. Jänner 2009, angegeben.
+(5) Andere Monoalkohole und Ether, deren Siedepunkt nicht höher liegt als in ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“, ausgegeben am 1. Jänner 2013, angegeben.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40144027","since":"2012-12-04"} -->
+<!-- {"label":"Anl. 3","id":"NOR40165075","since":"2014-10-17","amended_by":"BGBl. II Nr. 259/2014"} -->
 
 **Anhang III**
 **Umweltbezogene Spezifikationen für handelsübliche Kraftstoffe zur Verwendung in Fahrzeugen mit Kompressionszündungsmotor**
@@ -433,9 +434,9 @@ Typ: Ottokraftstoff
 | Polyzyklische aromatische Kohlenwasserstoffe | % m/m | - | 8,0 |
 | Schwefelgehalt | mg/kg | - | 10,0 |
 | FAME-Gehalt – EN 14078 | % v/v | - | 7,0 (3) |
-(1) Die Prüfverfahren sind die in ÖNORM EN 590 „Kraftstoffe für Kraftfahrzeuge – Dieselkraftstoff – Anforderungen und Prüfverfahren“ vom 1. Mai 2010 genannten Verfahren.
-(2) Die in den Spezifikationen angegebenen Werte sind „tatsächliche Werte“. Bei der Festlegung ihrer Grenzwerte wurden die Bestimmungen der ISO-Norm 4259 „Mineralölerzeugnisse – Bestimmung und Anwendung der Werte für die Präzision von Prüfverfahren“ vom 1. April 2007 angewendet, und bei der Festlegung eines Mindestwerts wurde eine Mindestdifferenz von 2 R über Null berücksichtigt (R = Reproduzierbarkeit). Die Ergebnisse der einzelnen Messungen werden auf der Grundlage der in ISO 4259 beschriebenen Kriterien ausgewertet.
-(3) FAME erfüllt die Anforderungen der ÖNORM 14214 „Kraftstoffe für Kraftfahrzeuge – Fettsäure-Methylester (FAME) für Dieselmotoren – Anforderungen und Prüfverfahren“ vom 1. November 2012.
+(1) Die Prüfverfahren sind die in ÖNORM EN 590 „Kraftstoffe für Kraftfahrzeuge – Dieselkraftstoff – Anforderungen und Prüfverfahren“ vom 1. Dezember 2013 genannten Verfahren.
+(2) Die in den Spezifikationen angegebenen Werte sind „tatsächliche Werte“. Bei der Festlegung ihrer Grenzwerte wurden die Bestimmungen der ÖNORM EN ISO 4259 „Mineralölerzeugnisse – Bestimmung und Anwendung der Werte für die Präzision von Prüfverfahren“ vom 1. April 2007 angewendet, und bei der Festlegung eines Mindestwerts wurde eine Mindestdifferenz von 2 R über Null berücksichtigt (R = Reproduzierbarkeit). Die Ergebnisse der einzelnen Messungen werden auf der Grundlage der in ISO 4259 beschriebenen Kriterien ausgewertet.
+(3) FAME erfüllt die Anforderungen der ÖNORM 14214 „Kraftstoffe für Kraftfahrzeuge – Fettsäure-Methylester (FAME) für Dieselmotoren – Anforderungen und Prüfverfahren“ vom 1. April 2014.
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR40144028","since":"2012-12-04"} -->
@@ -483,7 +484,7 @@ c) Anhang A der ÖNORM EN 589 „Kraftstoffe für Kraftfahrzeuge – Flüssiggas
 (2) Bei 1,01325 bar und 0°C.
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40144030","since":"2012-12-04"} -->
+<!-- {"label":"Anl. 6","id":"NOR40165076","since":"2014-10-17","amended_by":"BGBl. II Nr. 259/2014"} -->
 
 **Anhang VI**
 **Spezifikation für Fettsäuremethylester gemäß der ÖNORM EN 14214 „Kraftstoffe für Kraftfahrzeuge – Fettsäure-Methylester (FAME) für Dieselmotoren – Anforderungen und Prüfverfahren“ vom 1. November 2012**
@@ -493,16 +494,15 @@ c) Anhang A der ÖNORM EN 589 „Kraftstoffe für Kraftfahrzeuge – Flüssiggas
 | Dichte bei 15°Cb | kg/m3 | 860 | 900 | ÖNORM EN ISO 3675c | 1. Oktober 1999 |
 | ÖNORM EN ISO 12185 | 1. Dezember 1997 |
 | Viskosität bei 40°Cd | mm2/s | 3,50 | 5,00 | ÖNORM EN ISO 3104 | 1. Mai 1997 |
-| Flammpunktk | °C | 101 | - | ÖNORM EN ISO 2719c,f | 1. August 2003 |
-| ÖNORM EN ISO 3679c,g | 1. Oktober 2004 |
+| Flammpunktj | °C | 101 | - | ÖNORM EN ISO 2719c,e | 1. August 2003 |
+| ÖNORM EN ISO 3679c,f | 1. Oktober 2004 |
 | Schwefel-Gehalt | mg/kg | - | 10,0 | ÖNORM EN ISO 20846 c | 1. Februar 2012 |
 | ÖNORM EN ISO 20884 | 1. Juli 2011 |
 | ÖNORM EN ISO 13032 | 1. August 2012 |
-| Koksrückstand (von 10% Destillationsrückstand)f | % (m/m) | - | 0,30 | ÖNORM EN ISO 10370 | 1. März 1996 |
-| Cetanzahl h,k | - | 51,0 | - | ÖNORM EN ISO 5165 | 1. April 1999 |
+| Cetanzahlg,,j | - | 51,0 | - | ÖNORM EN ISO 5165 | 1. April 1999 |
 | Asche-Gehalt (Sulfat-Asche) | % (m/m) | - | 0,02 | ÖNORM ISO 3987 | 15. November 2010 |
 | Wassergehalt | mg/kg | - | 500 | ÖNORM EN ISO 12937 | 1. Februar 2003 |
-| Gesamtverschmutzung | mg/kg | - | 24 | ÖNORM EN 12662i | 1. August 2008 |
+| Gesamtverschmutzung | mg/kg | - | 24 | ÖNORM EN 12662h | 1. August 2008 |
 | Korrosionswirkung auf Kupfer (3 h bei 50°C) | Korrosionsgrad | Klasse 1 | ÖNORM EN ISO 2160 | 1. März 1999 |
 | Oxidationsstabilität, 110°C | h | 8,0 | - | ÖNORM EN 15751 | 1. Juni 2010 |
 | ÖNORM EN 14112 c | 1. Oktober 2003 |
@@ -517,21 +517,22 @@ c) Anhang A der ÖNORM EN 589 „Kraftstoffe für Kraftfahrzeuge – Flüssiggas
 | Gehalt an freiem Glycerin | % (m/m) | - | 0,02 | ÖNORM EN 14105 c | 1. Juni 2011 |
 | ÖNORM EN 14106 | 1. Oktober 2003 |
 | Gehalt an Gesamt-Glycerin | % (m/m) | - | 0,25 | ÖNORM EN 14105 | 1. Juni 2011 |
-| Gehalt an Alkali-Metallen (Na+K) | mg/kg | - | 5,0 | ÖNORM EN 14108 c,k | 1. Oktober 2003 |
+| Gehalt an Alkali-Metallen (Na+K) | mg/kg | - | 5,0 | ÖNORM EN 14108c,j | 1. Oktober 2003 |
 | ÖNORM EN 14109 | 1. November 2003 |
 | ÖNORM EN 14538 | 1. September 2006 |
 | Gehalt an Erdalkali-Metallen (Ca+Mg) | mg/kg | - | 5,0 | ÖNORM EN 14538 | 1. September 2006 |
 | Phosphor-Gehalt | mg/kg | - | 4,0 | ÖNORM EN 14107 c | 1. Oktober 2003 |
-a) Für alle genannten Prüfverfahren sind die im Streitfall die in Abschnitt 5.5.1 der ÖNORM EN 14214 „Kraftstoffe für Kraftfahrzeuge – Fettsäure-Methylester (FAME) für Dieselmotoren – Anforderungen und Prüfverfahren“ vom 1. November 2012 angegebenen Verfahren anzuwenden.
-b) Die Dichte kann im Temperaturbereich von 20 °C bis 60 °C gemessen werden. Dabei ist die Umrechnung der Dichte auf 15°C mit der in Anhang B der ÖNORM EN 14214 „Kraftstoffe für Kraftfahrzeuge – Fettsäure-Methylester (FAME) für Dieselmotoren – Anforderungen und Prüfverfahren“ vom 1. November 2012, angegebenen Gleichung durchzuführen.
-c) Bei einem Streitfall sind die unter 5.5.2. der ÖNORM EN 14214 „Kraftstoffe für Kraftfahrzeuge – Fettsäure-Methylester (FAME) für Dieselmotoren – Anforderungen und Prüfverfahren“ vom 1. November 2012 angegebenen Normen anzuwenden.
-d) Falls der CFPP -20°C oder weniger beträgt, muss die Viskosität bei -20°C gemessen werden und darf nicht 48 mm2/s überschreiten. In diesem Fall ist EN ISO 3104 „Mineralölerzeugnisse – Durchsichtige und undurchsichtige Flüssigkeiten – Bestimmung der kinematischen Viskosität und Berechnung der dynamischen Viskosität“ vom 1. Mai 1997 wegen des nicht-Newton’schen Verhaltens in einem zwei-Phasen-System nur ohne die zugehörigen Präzisionswerte anwendbar.
-f) Es ist Verfahren A der ÖNORM EN 14214 „Kraftstoffe für Kraftfahrzeuge – Fettsäure-Methylester (FAME) für Dieselmotoren – Anforderungen und Prüfverfahren“ vom 1. November 2012 anzuwenden. Es darf nur eine Flammpunkt-Apparatur mit geeignetem Detektor (thermischer oder Ionisationsdetektor) verwendet werden.
-g) Eine 2-ml-Probe und eine Apparatur mit einem thermischen Detektor sind zu verwenden.
-h) Für die Bestimmung der Cetanzahl dürfen im Streitfall auch alternative Prüfverfahren eingesetzt werden, vorausgesetzt, sie stammen aus einer anerkannten Verfahrensreihe mit gültigen Präzisionsangaben, die in Übereinstimmung mit EN ISO 4259 „Mineralölerzeugnisse - Bestimmung und Anwendung der Werte für die Präzision von Prüfverfahren“ vom 1. April 2007 ermittelt wurden. Eingesetzte Prüfverfahren müssen mindestens die Präzision des Referenzverfahrens besitzen. Ebenso muss das Prüfergebnis nach dem alternativen Prüfverfahren eine nachweisbare Relation zum Ergebnis des Referenzverfahrens besitzen
-i) Das für Dieselkraftstoff entwickelte Prüfverfahren kann bei der Bestimmung von FAME zu analytischen Problemen führen. Ein für Schiedsverfahren eher geeignetes Prüfverfahren ist derzeit bei CEN in Entwicklung.
-j) Bei Verwendung als Blendkomponente ist für Dieselkraftstoff Tabelle 3 der ÖNORM EN 14214 „Kraftstoffe für Kraftfahrzeuge – Fettsäure-Methylester (FAME) für Dieselmotoren – Anforderungen und Prüfverfahren“ vom 1. November 2012 zu verwenden.
-k) Siehe Anhang A der ÖNORM EN 14214 „Kraftstoffe für Kraftfahrzeuge – Fettsäure-Methylester (FAME) für Dieselmotoren – Anforderungen und Prüfverfahren“ vom 1. November 2012, für Präzisionsangaben.
+a) Für alle genannten Prüfverfahren sind die im Streitfall die in Abschnitt 5.5.1 der ÖNORM EN 14214 „Kraftstoffe für Kraftfahrzeuge – Fettsäure-Methylester (FAME) für Dieselmotoren – Anforderungen und Prüfverfahren“ vom 1. April 2014 angegebenen Verfahren anzuwenden.
+b) Die Dichte kann im Temperaturbereich von 20 °C bis 60 °C gemessen werden. Dabei ist die Umrechnung der Dichte auf 15°C mit der in Anhang B der ÖNORM EN 14214 „Kraftstoffe für Kraftfahrzeuge – Fettsäure-Methylester (FAME) für Dieselmotoren – Anforderungen und Prüfverfahren“ vom 1. April 2014, angegebenen Gleichung durchzuführen.
+c) Bei einem Streitfall sind die unter 5.5.2. der ÖNORM EN 14214 „Kraftstoffe für Kraftfahrzeuge – Fettsäure-Methylester (FAME) für Dieselmotoren – Anforderungen und Prüfverfahren“ vom 1. April 2014 angegebenen Normen anzuwenden.
+d) Falls der CFPP 20°C oder weniger beträgt, muss die Viskosität bei 20°C gemessen werden und darf nicht 48 mm2/s überschreiten. In diesem Fall ist ÖNORM EN ISO 3104 „Mineralölerzeugnisse – Durchsichtige und undurchsichtige Flüssigkeiten – Bestimmung der kinematischen Viskosität und Berechnung der dynamischen Viskosität“ vom 1. Mai 1997 wegen des nicht-Newton’schen Verhaltens in einem zwei-Phasen-System nur ohne die zugehörigen Präzisionswerte anwendbar.
+e) Es ist Verfahren A der ÖNORM EN 14214 „Kraftstoffe für Kraftfahrzeuge – Fettsäure-Methylester (FAME) für Dieselmotoren – Anforderungen und Prüfverfahren“ vom 1. April 2014 anzuwenden. Es darf nur eine Flammpunkt-Apparatur mit geeignetem Detektor (thermischer oder Ionisationsdetektor) verwendet werden.
+f) Eine 2-ml-Probe und eine Apparatur mit einem thermischen Detektor sind zu verwenden.
+g) Für die Bestimmung der Cetanzahl dürfen im Streitfall auch alternative Prüfverfahren eingesetzt werden, vorausgesetzt, sie stammen aus einer anerkannten Verfahrensreihe mit gültigen Präzisionsangaben, die in Übereinstimmung mit ÖNORM EN ISO 4259 „Mineralölerzeugnisse – Bestimmung und Anwendung der Werte für die Präzision von Prüfverfahren“ vom 1. April 2007 ermittelt wurden. Eingesetzte Prüfverfahren müssen mindestens die Präzision des Referenzverfahrens besitzen. Ebenso muss das Prüfergebnis nach dem alternativen Prüfverfahren eine nachweisbare Relation zum Ergebnis des Referenzverfahrens besitzen.
+h) Das für Dieselkraftstoff entwickelte Prüfverfahren kann bei der Bestimmung von FAME zu analytischen Problemen führen. Ein für Schiedsverfahren eher geeignetes Prüfverfahren ist derzeit bei CEN in Entwicklung.
+i) Bei Verwendung als Blendkomponente ist für Dieselkraftstoff Tabelle 3 der ÖNORM EN 14214 „Kraftstoffe für Kraftfahrzeuge – Fettsäure-Methylester (FAME) für Dieselmotoren – Anforderungen und Prüfverfahren“ vom 1. April 2014 zu verwenden.
+j) Siehe Anhang A der ÖNORM EN 14214 „Kraftstoffe für Kraftfahrzeuge – Fettsäure-Methylester (FAME) für Dieselmotoren – Anforderungen und Prüfverfahren“ vom 1. April 2014, für Präzisionsangaben.
+k) (Anm.: aufgehoben durch BGBl. II Nr. 259/2014)
 
 ## Anl. 7
 <!-- {"label":"Anl. 7","id":"NOR40144031","since":"2012-12-04"} -->
@@ -562,47 +563,40 @@ k) Siehe Anhang A der ÖNORM EN 14214 „Kraftstoffe für Kraftfahrzeuge – Fet
 Die Spezifikationen werden nach Vorliegen einer europäischen Standardisierung angepasst bzw. ergänzt.
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR40144032","since":"2012-12-04"} -->
+<!-- {"label":"Anl. 8","id":"NOR40165077","since":"2014-10-17","amended_by":"BGBl. II Nr. 259/2014"} -->
 
 **Anhang VIII**
 **Kraftstoffspezifikationen für Superethanol E 85**
-Tabelle 1: Anforderungen und Prüfverfahren für Superethanol E85
-| Eigenschaft | Einheit | Grenzwerte | Prüfverfahren gemäß |
-| min. | max. | Verfahren | Veröffentlichung |
-| Research-Octanzahl, RON | 95,0 | - | ÖNORM EN ISO 5164 | 1. August 2012 |
-| Motor-Octanzahl, MON | 85,0 | - | ÖNORM EN ISO 5163 | 1. August 2012 |
-| Schwefelgehalt | Mg/kg | - | 10 | ÖNORM EN ISO 20846 | 1. Februar 2012 |
-| ÖNORM EN ISO 20884 | 1. Juli 2011 |
-| Oxidationsstabilität | Minuten | 360 | - | ÖNORM EN ISO 7536 | 1. Juli 1996 |
-| Abdampfrückstand, (gewaschen) | mg/100 ml | - | 5 | ÖNORM EN ISO 6246 | 1. April 1998 |
-| Aussehen | klar und trübungsfrei | visuell |
-| Höhere Alkohole (C3 bis C8) | % (v/v) | - | 2,0 | ÖNORM EN 1601 | 1. September 2012 |
-| ÖNORM EN 13132 | 1. Mai 2002 |
-| Methanol | % (v/v) | - | 1,0 |
-| Ether (5 oder mehr C-Atome) | % (v/v) | - | 5,2 |
-| Phosphor | mg/l | nicht nachweisbar | ASTM D 3231 | 2011 |
-| Wassergehalt | % (v/v) | - | 0,3 | ASTM E 1064 | 2012 |
-| Anorganisches Chlor | mg/l | - | 1 | ISO 6227 | 1. September 1982 |
-| pHe | - | 6,5 | 9,0 | ASTM D 6423 | 2008 |
-| Korrisionswirkung auf Kupfer (3 h bei 50°C) | Korrosionsgrad | Klasse 1 | ÖNORM EN ISO 2160 | 1. März 1999 |
-| Säure (als Essigsäure) | % (m/m) | - | 0,005 | ASTM D 1613 | 2006 |
-| (mg/l) | - | (40) |
-**Flüchtigkeitsanforderungen**
+Tabelle 1 – Anforderungen und Prüfverfahren für Superethanol E 85
+| Eigenschaft | Einheit | Grenz-werte | Grenz-werte | Prüfverfahren a | Veröffentlichung |
+| min. | max. |
+| Dichte (bei 15°C) | kg/m3 | 760,0 | 800,0 | ÖNORM EN ISO 12185 | 1. Dezember 1997 |
+| Oxidationsstabilität | min | 360 | - | ÖNORM EN ISO 7536 | 1. Juli 1996 |
+| Abdampfrückstand (gewaschen) | mg/100ml | - | 5 | ÖNORM EN ISO 6246 | 1. April 1998 |
+| Korrosionswirkung auf Kupfer (3h bei 50°C) | Korrosions-grad | Klasse 1 | Klasse 1 | ÖNORM EN ISO 2160 | 1. März 1999 |
+| Gesamtsäurezahl (angegeben als Essigsäure) | %(m/m) | - | 0,005 | ÖNORM EN 15491 | 1. Dezember 2007 |
+| elektrische Leitfähigkeitb | µS/cm | - | 1,5 | ÖNORM EN 15938 | 1. November 2010 |
+| Methanolgehalt | % (V/V) | - | 1,0 | ÖNORM EN 1601 | 1. September 2012 |
+| Höhere gesättigte Monoalkohole (C3-C5) | % (V/V) | - | 6,0 | ÖNORM EN 1601 | 1. September 2012 |
+| Ether (5 oder mehr C-Atome) | % (V/V) | - | 11,0 | ÖNORM EN 1601 | 1. September 2012 |
+| Wassergehaltc | % (m/m) | - | 0,400 | ÖNORM EN 15489 ÖNORM EN 15692 | 1. Dezember 2007 1. Juli 2009 |
+| Anorganisches Chlor | mg/kg | - | 1,2 | ÖNORM EN 15492 | 1. März 2012 |
+| Kupferc | mg/kg | - | 0,10 | ÖNORM EN 15488 ÖNORM EN 15837 | 1. Dezember 2007 1. März 2010 |
+| Phosphorc | mg/l | - | 0,15 | ÖNORM EN 15487 ÖNORM EN 15837 | 1. Dezember 2007 1. März 2010 |
+| Schwefelc | mg/kg | - | 10,0 | ÖNORM EN 15485 ÖNORM EN 15486 | 1. Dezember 2007 1. Dezember 2007 |
+| Sulfat | mg/kg | - | 4,0 | ÖNORM EN 15492 | 1. März 2012 |
+| a) Für alle genannten Prüfverfahren sind die im Streitfall die in Abschnitt 5.7.1 der ONR CEN/TS 15293:2014 „Kraftstoff für Kraftfahrzeuge ―Ethanolkraftstoff (E 85) für Kraftfahrzeuge ― Anforderungen und Prüfverfahren“ vom 1. Mai 2014 angegebenen Verfahren anzuwenden. b) Wenn der geforderte Grenzwert überschritten wird, dann soll geprüft werden, ob Korrosionsinhibitoren die Leitfähigkeit beeinflusst haben. In einem solchen Fall kann der Probe die Einhaltung des Grenzwertes bescheinigt werden, wenn durch Messungen nach EN 15490 oder ASTM D 6423 ein pHe-Wert der Probe zwischen 6,5 und 0,9 ermittelt wird. c) Bei einem Streitfall sind die unter 5.7.2. ONR CEN/TS 15293:2014 „Kraftstoff für Kraftfahrzeuge ―Ethanolkraftstoff (E85) für Kraftfahrzeuge ― Anforderungen und Prüfverfahren“ vom 1. Mai 2014 angegebenen Verfahren anzuwenden. |
+Flüchtigkeitsanforderungen:
 Vom 1. Mai bis 30. September sind bei der Überprüfung die Werte der Klasse A (Sommerware) heranzuziehen.
 Vom 1. November bis 28. Februar (in einem Schaltjahr bis 29. Februar) sind bei der Überprüfung die Werte für Klasse B (Winterware) heranzuziehen.
-Vom 1. Oktober bis 31. Oktober und vom 1. März bis 30. April sind bei der Überprüfung ausgenommen Ethanol und höheren Alkohole die Werte der Tabelle 2 heranzuziehen, wobei die unteren Grenzwerte der Klasse A nicht unterschritten und die oberen Grenzwerte der Klasse B nicht überschritten werden dürfen. Der Gehalt an Ethanol und höhere Alkohole darf den unteren Grenzwert der Klasse B nicht unterschreiten und den oberen Grenzwert der Klasse A nicht überschreiten.
-Tabelle 2: Flüchtigkeitsklassen und Prüfmethoden
-| Eigenschaften | Einheit | Klasse A | Klasse B | Prüfverfahren |
+Vom 1. Oktober bis 31. Oktober und vom 1. März bis 30. April sind bei der Überprüfung die Werte der Tabelle 2 heranzuziehen, wobei die unteren Grenzwerte der Klasse A nicht unterschritten und die oberen Grenzwerte der Klasse B nicht überschritten werden dürfen.
+Tabelle 2 – Flüchtigkeitsklassen und Prüfmethoden
+| Eigenschaften | Einheit | Klasse A | Klasse B | Prüfverfahrena) |
 | Verfahren | Veröffentlichung |
-| Ethanol und höhere Alkohole | % (v/v), min. | 75 | 65 | ÖNORM EN 1601 | 1. September 2012 |
-| % (v/v), max. | 85 | 75 | ÖNORM EN 13132 | 1. Mai 2002 |
-| Unverbleiter Ottokraftstoff nach ÖNORM EN 228 | % (v/v) | 15 bis 25 | 25 bis 35 | a) |
-| Dampfdruck | kPa, min. | 35,0 | 50,0 | ÖNORM EN 13016-1 b) | 1. Februar 2008 |
-| kPa, max. | 60,0 | 90,0 |
-| Siedeende | °C, max. | 210 | 210 | ÖNORM EN ISO 3405 | 1. Mai 2011 |
-| Destillationsrückstand | % (v/v), max. | 2 | 2 | ÖNORM EB ISO 3405 | 1. Mai 2011 |
-a) Der Gehalt an unverbleiten Ottokraftstoff kann auch als 100 minus der Summe aus dem Prozentgehalt von Wasser und den Alkoholen bestimmt werden.
-b) Dry Vapour Pressure Equivalent (DVPE) ist anzugeben.
+| Ethanol und höhere Alkohole | % (v/v), min. % (v/v), max. | 70 85 | 70 85 | ÖNORM EN 1601 | 1. September 2012 |
+| Dampfdruck | kPa, min kPa, max. | 35,0 60,0 | 50,0 80,0 | ÖNORM EN 13016-1b) | 1. Februar 2008 |
+a): Für alle genannten Prüfverfahren sind die im Streitfall die in Abschnitt 5.7.1 der ONR CEN/TS 15293:2014 „Kraftstoff für Kraftfahrzeuge ―Ethanolkraftstoff (E 85) für Kraftfahrzeuge ― Anforderungen und Prüfverfahren“ vom 1. Mai 2014 angegebenen Verfahren anzuwenden.
+b): Dry Vapour Pressure Equivalent (DVPE) ist anzugeben.
 
 ## Anl. 9
 <!-- {"label":"Anl. 9","id":"NOR40144033","since":"2012-12-04"} -->
@@ -628,77 +622,268 @@ b) Dry Vapour Pressure Equivalent (DVPE) ist anzugeben.
 | Erdgas | 50 | - | 0,730 | kg/Nm3 |
 
 ## Anl. 10
-<!-- {"label":"Anl. 10","id":"NOR40144034","since":"2012-12-04"} -->
+<!-- {"label":"Anl. 10","id":"NOR40165078","since":"2014-10-17","amended_by":"BGBl. II Nr. 259/2014"} -->
 
 **Anhang X**
-**Regeln für die Berechnung des Beitrags von Biokraftstoffen, flüssigen Biobrennstoffen und des entsprechenden Vergleichswerten für fossilen Brennstoffen zum Treibhauseffekt (gemäß Richtlinie 2009/28/EG zur Förderung der Nutzung von Energie aus erneuerbaren Quellen und zur Änderung und anschließenden Aufhebung der RL 2001/77/EG und 2003/30/EG, ABl. Nr. L 140 vom 05.06.2009 S. 16)**
-Methodologie
-- 1. Die Treibhausgasemissionen bei der Herstellung und Verwendung von Kraftstoffen, Biokraftstoffen und flüssigen Biobrennstoffen werden wie folgt berechnet
-E = eec + el + ep + etd + eu – esca – eccs – eccr – eee
-wobei:
-| E | = | Gesamtemissionen bei der Verwendung des Kraftstoffs; |
-| eec | = | Emissionen bei der Gewinnung oder beim Anbau der Rohstoffe; |
-| el | = | auf das Jahr umgerechnete Emissionen aufgrund von Kohlenstoffbestandsänderungen infolge von Landnutzungsänderungen; |
-| ep | = | Emissionen bei der Verarbeitung; |
-| etd | = | Emissionen bei Transport und Vertrieb; |
-| eu | = | Emissionen bei der Nutzung des Kraftstoffs; |
-| esca | = | Emissionseinsparung durch Akkumulierung von Kohlenstoff im Boden infolge besserer landwirtschaftlicher Bewirtschaftungspraktiken; |
-| eccs | = | Emissionseinsparung durch Abscheidung und geologische Speicherung von Kohlendioxid; |
-| eccr | = | Emissionseinsparung durch Abscheidung und Ersetzung von Kohlendioxid und |
-| eee | = | Emissionseinsparung durch überschüssige Elektrizität aus Kraft-Wärme-Kopplung. |
-Die mit der Herstellung der Anlagen und Ausrüstungen verbundenen Emissionen werden nicht berücksichtigt.
-- 2. Die durch Kraftstoffe verursachten Treibhausgasemissionen .(E) werden in gCO2jMJ (Gramm CO2Äquivalent pro Megajoule Kraftstoff) angegeben.
+Regeln für die Berechnung des Beitrags von Biokraftstoffen und des entsprechenden Vergleichswerts für fossile Brennstoffe zum Treibhauseffekt
+- A. Typische Werte und Standardwerte für Biokraftstoffe bei Herstellung ohne Netto
+- – CO 2-Emissionen infolge von Landnutzungsänderungen;
+| Herstellungsweg des Biokraftstoffs | Typische Werte für die Minderung von Treibhausgasemissionen | Standardwerte für die Minderung von Treibhausgasemissionen |
+| Ethanol aus Zuckerrüben | 61% | 52% |
+| Ethanol aus Weizen (Prozessbrennstoff nicht spezifiziert) | 32% | 16% |
+| Ethanol aus Weizen (Braunkohle als Prozessbrennstoff in KWK-Anlage) | 32% | 16% |
+| Ethanol aus Weizen (Erdgas als Prozessbrennstoff in konventioneller Anlage) | 45% | 34% |
+| Ethanol aus Weizen (Erdgas als Prozessbrennstoff in KWK-Anlage) | 53% | 47% |
+| Ethanol aus Weizen (Stroh als Prozessbrennstoff in KWK-Anlage) | 69% | 69% |
+| Ethanol aus Mais, in der Gemeinschaft erzeugt (Erdgas als Prozessbrennstoff in KWK-Anlage) | 56% | 49% |
+| Ethanol aus Zuckerrohr | 71% | 71% |
+| Ethyl-Tertiär-Butylether /ETBE), Anteil aus erneuerbaren Quellen | Wie beim Herstellungsweg für Ethanol | Wie beim Herstellungsweg für Ethanol |
+| Tertiär-Amyl-Ethyl-Ether /TAEE) Anteil aus erneuerbaren Quellen | Wie beim Herstellungsweg für Ethanol | Wie beim Herstellungsweg für Ethanol |
+| Biodiesel aus Raps | 45% | 38% |
+| Biodiesel aus Sonnenblumen | 58% | 51% |
+| Biodiesel aus Sojabohnen | 40% | 31% |
+| Biodiesel aus Palmöl (Prozessbrennstoff nicht spezifiziert) | 36% | 19% |
+| Biodiesel aus Palmöl (Verarbeitung mit Methanbindung an der Ölmühle) | 62% | 56% |
+| Biodiesel aus pflanzlichen oder tierischem Abfallöl (*) | 88% | 83% |
+| Hydriertes Rapsöl | 51% | 47% |
+| Hydriertes Sonnenblumenöl | 65% | 62% |
+| Hydriertes Palmöl (Prozess nicht spezifiziert) | 40% | 26% |
+| Hydriertes Palmöl (Verarbeitung mit Methanbindung an der Ölmühle) | 68% | 65% |
+| Reines Rapsöl | 58% | 57% |
+| Biogas aus organischen Siedlungsabfällen als komprimiertes Erdgas | 80% | 73% |
+| Biogas aus Gülle als komprimiertes Erdgas | 84% | 81% |
+| Biogas aus Trockenmist als komprimiertes Erdgas | 86% | 82% |
+(*) Mit Ausnahme von tierischen Ölen aus tierischen Nebenprodukten, die in der Verordnung (EG) Nr. 1069/2009 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte und zur Aufhebung der Verordnung (EG) Nr. 1774/2002, ABl. Nr. 300 vom 14.11.2009 S. 1, zuletzt geändert durch Richtlinie 201/63/EU, ABl. Nr. 276 vom 20.10.2010 S. 33 als Material der Kategorie 3 eingestuft werden.
+- B. Geschätzte typische Werte und Standardwerte für künftige Biokraftstoffe, die im Januar 2008 nicht oder nur in vernachlässigbaren Mengen auf dem Markt waren, bei Herstellung ohne Netto-CO2-Emission infolge von Landnutzungsänderungen
+| Herstellungsweg des Biokraftstoffs | Typische Werte für die Minderung von Treibhausgasemissionen | Standardwerte für die Minderung von Treibhausgasemissionen |
+| Ethanol aus Weizenstroh | 87% | 85% |
+| Ethanol aus Abfallholz | 80% | 74% |
+| Ethanol aus Kulturholz | 76% | 70% |
+| Fischer-Tropsch-Diesel aus Abfallholz | 95% | 95% |
+| Fischer-Tropsch-Diesel aus Kulturholz | 93% | 93% |
+| Dimethylether (DME) aus Abfallholz | 95% | 95% |
+| DME aus Kulturholz | 92% | 92% |
+| Methanol aus Abfallholz | 94% | 94% |
+| Methanol aus Kulturholz | 91% | 91% |
+| Methyl-Tertiär-Butylether (MTBE), Anteil aus erneuerbaren Quellen | Wie beim Herstellungsweg für Methanol | Wie beim Herstellungsweg für Methanol |
+- C. Methodologie
+- 1. Die Treibhausgasemissionen bei der Herstellung und Verwendung von Kraftstoffen, Biokraftstoffen und flüssigen Biobrennstoffen werden wie folgt berechnet:
+E = eec + el + ep + etd + eu – esca – eccs – eccr – eee,
+| wobei |
+| E | = Gesamtemissionen bei der Verwendung des Kraftstoffs |
+| eec | = Emissionen bei der Gewinnung oder beim Anbau der Rohstoffe; |
+| el | = auf das Jahr umgerechnete Emissionen aufgrund von Kohlenstoffbestandsänderungen infolge von Landnutzungsänderungen; |
+| ep | = Emissionen bei der Verarbeitung; |
+| etd | = Emissionen bei Transport und Vertrieb; |
+| eu | = Emissionen bei der Nutzung des Kraftstoffs; |
+| esca | = Emissionseinsparung durch Akkumulierung von Kohlenstoff im Boden infolge besserer landwirtschaftlicher Bewirtschaftungspraktiken; |
+| eccs | = Emissionseinsparung durch Abscheidung und geologische Speicherung von Kohlendioxid; |
+| eccr | =.Emissionseinsparung durch Abscheidung und Ersetzung von Kohlendioxid und |
+| eee | = Emissionseinsparung durch überschüssige Elektrizität aus Kraft-Wärme-Kopplung. |
+| Die mit der Herstellung der Anlagen und Ausrüstungen verbundenen Emissionen werden nicht berücksichtigt. |
+- 2. Die durch Kraftstoffe verursachten Treibhausgasemissionen E werden in gCO2jMJ (Gramm CO2-Äquivalent pro Megajoule Kraftstoff) angegeben.
 - 3. Abweichend von Nummer 2 können für Kraftstoffe die in gCO2eq/MJ berechneten Werte so angepasst werden, dass Unterschiede zwischen Kraftstoffen bei der in km/MJ ausgedrückten geleisteten Nutzarbeit berücksichtigt werden. Derartige Anpassungen sind nur zulässig, wenn Belege für die Unterschiede bei der geleisteten Nutzarbeit angeführt werden.
 - 4. Die durch die Verwendung von Biokraftstoffen und flüssigen Biobrennstoffen erzielte Einsparung bei den Treibhausgasemissionen wird wie folgt berechnet:
 EINSPARUNG = (EF – EB)/EF
 dabei sind:
 EB = Gesamtemissionen bei der Verwendung des Biokraftstoffs oder flüssigen Biobrennstoffs;
 EF = Gesamtemissionen des Komparators für Fossilbrennstoffe.
-- 5. Die für die unter Nummer 1 genannten Zwecke berücksichtigten Treibhausgase sind CO2, N20 und CH4. Zur Berechnung der CO2-Äquivalenz werden diese Gase wie folgt gewichtet:
+- 5. Die für die unter Nummer 1 genannten Zwecke berücksichtigten Treibhausgase sind CO2, N2O und CH4. Zur Berechnung der CO2-Äquivalenz werden diese Gase wie folgt gewichtet:
 | CO2: | 1 |
 | N2O: | 296 |
 | CH4: | 23 |
 - 6. Die Emissionen bei der Gewinnung oder beim Anbau der Rohstoffe (eec) schließen die Emissionen des Gewinnungs-oder Anbauprozesses selbst, beim Sammeln der Rohstoffe, aus Abfällen und Leckagen sowie bei der Herstellung der zur Gewinnung oder zum Anbau verwendeten Chemikalien ein. Die CO2-Bindung beim Anbau der Rohstoffe wird nicht berücksichtigt. Zertifizierte Reduktionen von Treibhausgasemissionen aus dem Abfackeln an Ölförderstätten in allen Teilen der Welt werden abgezogen. Alternativ zu den tatsächlichen Werten können für die Emissionen beim Anbau Schätzungen aus den Durchschnittswerten abgeleitet werden, die für kleinere als die bei der Berechnung der Standardwerte herangezogenen geografischen Gebiete berechnet wurden.
 - 7. Die auf Jahresbasis umgerechneten Emissionen aus Kohlenstoffbestandsänderungen infolge geänderter Landnutzung (el) werden durch gleichmäßige Verteilung der Gesamtemissionen über 20 Jahre berechnet. Diese Emissionen werden wie folgt berechnet:
-el = (CSR – CSA)
-/Dokumente/Bundesnormen/NOR40144034/image001.png
-3,664
-/Dokumente/Bundesnormen/NOR40144034/image001.png
-1/20
-/Dokumente/Bundesnormen/NOR40144034/image001.png
-l/P eB (1)
+el = (CSR – CSA) × 3,664 × 1/20 × 1/P – eB(1)
+________________
+1 Der durch Division des Molekulargewichts von CO2 (44,010 g/mol) durch das Molekulargewicht von Kohlenstoff (12,011 g/mol) gewonnene Quotient ist gleich 3,664.
 dabei sind:
-| el | = | auf das Jahr umgerechnete Treibhausgasemissionen aus Kohlenstoffbestandsänderungen infolge von Landnutzungsänderungen (gemessen als Masse an CO2-Äquivalent pro Biokraftstoff-Energieeinheit); |
-| CSR | = | der mit der Bezugsfläche verbundene Kohlenstoffbestand pro Flächeneinheit (gemessen als Masse an Kohlenstoff pro Flächeneinheit einschließlich Boden und Vegetation). Die Landnutzung der Bezugsflächen ist die Landnutzung im Januar 2008 oder 20 Jahre vor der Gewinnung des Rohstoffs, je nachdem, welcher Zeitpunkt der spätere ist; |
-| CSA | = | der mit der tatsächlichen Landnutzung verbundene Kohlenstoffbestand pro Flächeneinheit (gemessen als Masse an Kohlenstoff pro Flächeneinheit einschließlich Boden und Vegetation). Wenn sich der Kohlenstoffbestand über mehr als ein Jahr akkumuliert, gilt als CSA-Wert der geschätzte Kohlenstoff-bestand pro Flächeneinheit nach 20 Jahren oder zum Zeitpunkt der Reife der Pflanzen, je nachdem, welcher Zeitpunkt der frühere ist; |
-| P | = | die Pflanzenproduktivität (gemessen als Energie des Biokraftstoffs oder flüssigen Biobrennstoffs pro Flächeneinheit pro Jahr) und |
-| eB | = | Bonus von 29 g CO2eq/MJ Biokraftstoff oder flüssiger Biobrennstoff, wenn die Biomasse unter den in Nummer 8 genannten Bedingungen auf wiederhergestellten degradierten Flächen gewonnen wird. |
+el = auf das Jahr umgerechnete Treibhausgasemissionen aus Kohlenstoffbestandsänderungen infolge von Landnutzungsänderungen (gemessen als Masse an CO2-Äquivalent pro Biokraftstoff-Energieeinheit);
+CSR= der mit der Bezugsfläche verbundene Kohlenstoffbestand pro Flächeneinheit (gemessen als Masse an Kohlenstoff pro Flächeneinheit einschließlich Boden und Vegetation). Die Landnutzung der Bezugsflächen ist die Landnutzung im Januar 2008 oder 20 Jahre vor der Gewinnung des Rohstoffs, je nachdem, welcher Zeitpunkt der spätere ist;
+CSA =.der mit der tatsächlichen Landnutzung verbundene Kohlenstoffbestand pro Flächeneinheit (gemessen als Masse an Kohlenstoff pro Flächeneinheit einschließlich Boden und Vegetation). Wenn sich der Kohlenstoffbestand über mehr als ein Jahr akkumuliert, gilt als CSA-Wert der geschätzte Kohlenstoffbestand pro Flächeneinheit nach 20 Jahren oder zum Zeitpunkt der Reife der Pflanzen, je nachdem, welcher Zeitpunkt der frühere ist;
+P = die Pflanzenproduktivität (gemessen als Energie des Biokraftstoffs oder flüssigen Biobrennstoffs pro Flächeneinheit pro Jahr) und
+eB = Bonus von 29 g CO2eq/MJ Biokraftstoff oder flüssiger Biobrennstoff, wenn die Biomasse unter den in Nummer 8 genannten Bedingungen auf wiederhergestellten degradierten Flächen gewonnen wird
 - 8. Der Bonus von 29 gCO2eq/MJ wird gewährt, wenn der Nachweis erbracht wird, dass die betreffende Fläche
-- a) im Januar 2008 nicht landwirtschaftlich oder zu einem anderen Zweck genutzt wurde und
-- b) unter eine der folgenden zwei Kategorien fällt:
+  - a) im Januar 2008 nicht landwirtschaftlich oder zu einem anderen Zweck genutzt wurde und
+  - b) unter eine der folgenden zwei Kategorien fällt:
   - i) stark degradierte Flächen einschließlich früherer landwirtschaftlicher Nutzflächen,
   - ii) stark verschmutzte Flächen.
 Der Bonus von 29 gCO2eq/MJ gilt für einen Zeitraum von bis zu 10 Jahren ab dem Zeitpunkt der Umwandlung der Fläche in eine landwirtschaftliche Nutzfläche, sofern ein kontinuierlicher Anstieg des Kohlenstoffbestands und ein nennenswerter Rückgang der Erosion auf unter Ziffer i fallenden Flächen gewährleistet werden und die Bodenverschmutzung auf unter Ziffer ii fallenden Flächen gesenkt wird.
 - 9. Die in Nummer 8 Buchstabe b genannten Kategorien werden wie folgt definiert:
-- a) „stark degradierte Flächen" sind Flächen, die während eines längeren Zeitraums entweder in hohem Maße versalzt wurden oder die einen besonders niedrigen Gehalt an organischen Stoffen aufweisen und stark erodiert sind;
-- b) „stark verschmutzte Flächen" sind Flächen, die aufgrund der Bodenverschmutzung ungeeignet für den Anbau von Lebens- und Futtermitteln sind.
+  - a) „stark degradierte Flächen“ sind Flächen, die während eines längeren Zeitraums entweder in hohem Maße versalzt wurden oder die einen besonders niedrigen Gehalt an organischen Stoffen aufweisen und stark erodiert sind;
+  - b) „stark verschmutzte Flächen“ sind Flächen, die aufgrund der Bodenverschmutzung ungeeignet für den Anbau von Lebens- und Futtermitteln sind.
 Dazu gehören auch Flächen, die Gegenstand eines Beschlusses der Kommission gemäß Artikel 18 Absatz 4 Unterabsatz 4 sind.
-- 10. Die Kommission erstellt auf der Basis von Band 4 der IPCC-Leitlinien für nationale Treibhausgasinventare aus dem Jahr 2006 bis spätestens 31. Dezember 2009 Leitlinien für die Berechnung des Bodenkohlenstoffbestands. Die Leitlinien der Kommission werden Grundlage der Berechnung des Bodenkohlenstoffbestands für die Zwecke dieser Richtlinie sein.
-- 11. Die Emissionen bei der Verarbeitung (eP) schließen die Emissionen bei der Verarbeitung selbst, aus Abfällen und Leckagen sowie bei der Herstellung der zur Verarbeitung verwendeten Chemikalien oder sonstigen Produkte ein.
+- 10. Für die Zwecke dieser Verordnung erfolgt die Berechnung des Bodenkohlenstoffbestands auf der Grundlage der von der Kommission auf der Basis von Band 4 der IPPC-Leitlinien für nationale Treibhausgasinventare aus dem Jahr 2006 erstellten Leitlinien für die Berechnung des Bodenkohlenstoffbestands (Beschluss der Kommission 2010/335/EU über Leitlinien für die Berechnung des Kohlenstoffbestands im Boden für die Zwecke des Anhangs V der Richtlinie 2009/28/EG, ABl. Nr. L 151 vom 17.06.2010 S.19).
+- 11. Die Emissionen bei der Verarbeitung (ep) schließen die Emissionen bei der Verarbeitung selbst, aus Abfällen und Leckagen sowie bei der Herstellung der zur Verarbeitung verwendeten Chemikalien oder sonstigen Produkte ein.
 Bei der Berücksichtigung des Verbrauchs an nicht in der Anlage zur Kraftstoffherstellung erzeugter Elektrizität wird angenommen, dass die Treibhausgasemissionsintensität bei Erzeugung und Verteilung dieser Elektrizität der durchschnittlichen Emissionsintensität bei der Produktion und Verteilung von Elektrizität in einer bestimmten Region entspricht. Abweichend von dieser Regel gilt: Die Produzenten können für die von einer einzelnen Elektrizitätserzeugungsanlage erzeugte Elektrizität einen Durchschnittswert verwenden, falls diese Anlage nicht an das Elektrizitätsnetz angeschlossen ist.
-- 12. Die Emissionen beim Transport und Vertrieb (ed) schließen die beim Transport und der Lagerung von Rohstoffen und Halbfertigerzeugnissen sowie bei der Lagerung und dem Vertrieb von Fertigerzeugnissen anfallenden Emissionen ein. Die Emissionen beim Transport und Vertrieb, die unter Nummer 6 berücksichtigt werden, fallen nicht unter diese Nummer.
+- 12. Die Emissionen beim Transport und Vertrieb (etd) schließen die beim Transport und der Lagerung von Rohstoffen und Halbfertigerzeugnissen sowie bei der Lagerung und dem Vertrieb von Fertigerzeugnissen anfallenden Emissionen ein. Die Emissionen beim Transport und Vertrieb, die unter Nummer 6 berücksichtigt werden, fallen nicht unter diese Nummer.
 - 13. Die Emissionen bei der Nutzung des Kraftstoffs (eu) werden für Biokraftstoffe und flüssige Biobrennstoffe mit null angesetzt.
 - 14. Die Emissionseinsparung durch Abscheidung und geologische Speicherung von Kohlendioxid (eccs), die nicht bereits in ep berücksichtigt wurde, wird auf die durch Abscheidung und Sequestrierung von emittiertem CO2 vermiedenen Emissionen begrenzt, die unmittelbar mit der Gewinnung, dem Transport, der Verarbeitung und dem Vertrieb von Kraftstoff verbunden sind.
-- 15. Die Emissionseinsparung durch CO2-Abscheidung und -ersetzung (eccr) wird begrenzt auf die durch Abscheidung von CO2 vermiedenen Emissionen, wobei der Kohlenstoff aus Biomasse stammt und anstelle des auf fossile Brennstoffe zurückgehenden Kohlendioxids für gewerbliche Erzeugnisse und Dienstleistungen verwendet wird.
+- 15. Die Emissionseinsparung durch CO2-Abscheidung und ersetzung (eccr) wird begrenzt auf die durch Abscheidung von CO2 vermiedenen Emissionen, wobei der Kohlenstoff aus Biomasse stammt und anstelle des auf fossile Brennstoffe zurückgehenden Kohlendioxids für gewerbliche Erzeugnisse und Dienstleistungen verwendet wird.
 - 16. Die Emissionseinsparung durch überschüssige Elektrizität aus Kraft-Wärme-Kopplung (eee) wird im Verhältnis zu dem von Kraftstoffherstellungssystemen mit Kraft-Wärme-Kopplung, welche als Brennstoff andere Nebenerzeugnisse als Ernterückstände einsetzen, erzeugten Elektrizitätsüberschuss berücksichtigt. Für die Berücksichtigung dieses Elektrizitätsüberschusses wird davon ausgegangen, dass die Größe der KWK-Anlage der Mindestgröße entspricht, die erforderlich ist, um die für die Kraftstoffherstellung benötigte Wärme zu liefern. Die mit diesem Elektrizitätsüberschuss verbundene Minderung an Treibhausgasemissionen werden der Treibhausgasmenge gleichgesetzt, die bei der Erzeugung einer entsprechenden Elektrizitätsmenge in einem Kraftwerk emittiert würde, das den gleichen Brennstoff einsetzt wie die KWK-Anlage.
-- 17. Werden bei einem Kraftstoffherstellungsverfahren neben dem Kraftstoff, für den die Emissionen berechnet werden, weitere Erzeugnisse („Nebenerzeugnisse) hergestellt, so werden die anfallenden Treibhausgasemissionen zwischen dem Kraftstoff oder dessen Zwischenerzeugnis und den Nebenerzeugnissen nach Maßgabe ihres Energiegehalts (der bei anderen Nebenerzeugnissen als Elektrizität durch den unteren Heizwert bestimmt wird) aufgeteilt.
-- 18. Für die Zwecke der Berechnung nach Nummer 17 sind die aufzuteilenden Emissionen eec + el die Anteile von ep, etd und eee die bis einschließlich zu dem Verfahrensschritt anfallen, bei dem ein Nebenerzeugnis erzeugt wird. Wurden in einem früheren Verfahrensschritt Emissionen Nebenerzeugnissen zugewiesen, so wird für diesen Zweck anstelle der Gesamtemissionen der Bruchteil dieser Emissionen verwendet, der im letzten Verfahrensschritt dem Zwischenerzeugnis zugeordnet wird.
+- 17. Werden bei einem Kraftstoffherstellungsverfahren neben dem Kraftstoff, für den die Emissionen berechnet werden, weitere Erzeugnisse („Nebenerzeugnisse“) hergestellt, so werden die anfallenden Treibhausgasemissionen zwischen dem Kraftstoff oder dessen Zwischenerzeugnis und den Nebenerzeugnissen nach Maßgabe ihres Energiegehalts (der bei anderen Nebenerzeugnissen als Elektrizität durch den unteren Heizwert bestimmt wird) aufgeteilt.
+- 18. Für die Zwecke der Berechnung nach Nummer 17 sind die aufzuteilenden Emissionen eec + el + die Anteile von ep, etd und eee, die bis einschließlich zu dem Verfahrensschritt anfallen, bei dem ein Nebenerzeugnis erzeugt wird. Wurden in einem früheren Verfahrensschritt Emissionen Nebenerzeugnissen zugewiesen, so wird für diesen Zweck anstelle der Gesamtemissionen der Bruchteil dieser Emissionen verwendet, der im letzten Verfahrensschritt dem Zwischenerzeugnis zugeordnet wird.
 Im Falle von Biokraftstoffen und flüssigen Brennstoffen werden sämtliche Nebenerzeugnisse, einschließlich nicht unter Nummer 16 fallender Elektrizität, für die Zwecke der Berechnung berücksichtigt, mit Ausnahme von Ernterückständen wie Stroh, Bagasse, Hülsen, Maiskolben und Nussschalen. Für die Zwecke der Berechnung wird der Energiegehalt von Nebenerzeugnissen mit negativem Energiegehalt auf null festgesetzt.
-Die Lebenszyklus-Treibhausgasemissionen von Abfällen, Emterückständen wie Stroh, Bagasse, Hülsen, Maiskolben und Nussschalen sowie Produktionsrückständen einschließlich Rohglycerin (nicht raffiniertes Glycerin) werden bis zur Sammlung dieser Materialien auf null angesetzt.
+Die Lebenszyklus-Treibhausgasemissionen von Abfällen, Ernterückständen wie Stroh, Bagasse, Hülsen, Maiskolben und Nussschalen sowie Produktionsrückständen einschließlich Rohglycerin (nicht raffiniertes Glycerin) werden bis zur Sammlung dieser Materialien auf null angesetzt.
 Bei Kraft- und Brennstoffen, die in Raffinerien hergestellt werden, ist die Analyseeinheit für die Zwecke der Berechnung nach Nummer 17 die Raffinerie.
-- 19. Bei Biokraftstoffen ist für die Zwecke der Berechnung nach Nummer 4 die fossile Vergleichsgröße EF der gemäß Richtlinie 98/70/EG gemeldete letzte verfügbare tatsächliche Durchschnitt der Emissionen aus dem fossilen Otto- und Dieselkraftstoffverbrauch in der Gemeinschaft. Liegen diese Daten nicht vor, so ist der Wert 83,8 gCO2eq/MJ zu verwenden.
+- 19. Bei Biokraftstoffen ist für die Zwecke der Berechnung nach Nummer 4 die fossile Vergleichsgröße EF der gemäß Richtlinie 98/70/EG gemeldete letzte verfügbare tatsächliche Durchschnitt der Emissionen aus dem fossilen Otto-und Dieselkraftstoffverbrauch in der Gemeinschaft. Liegen diese Daten nicht vor, so ist der Wert 83,8 gCO2eq/MJ zu verwenden.
 Bei flüssigen Biobrennstoffen, die zur Elektrizitätserzeugung verwendet werden, ist für die Zwecke der Berechnung nach Nummer 4 der Vergleichswert für fossile Brennstoffe EF 91 gCO2eq/MJ.
 Bei flüssigen Biobrennstoffen, die zur Wärmeerzeugung verwendet werden, ist für die Zwecke der Berechnung nach Nummer 4 der Vergleichswert für fossile Brennstoffe EF 77 gCO2eq/MJ.
 Bei flüssigen Biobrennstoffen, die für die KWK verwendet werden, ist für die Zwecke der Berechnung nach Absatz 4 der Vergleichswert für fossile Brennstoffe EF 85 gCO2eq/MJ.
-______________
-- (1) Der durch Division des Molekulargewichts von CO2 (44,010 g/mol) durch das Molekulargewicht von Kohlenstoff (12,011 g/rnol) gewonnene Quotient ist gleich 3,664.
+- D. Disaggregierte Standardwerte für Biokraftstoffe und flüssige Biobrennstoffe
+Disaggregierte Standardwerte für den Anbau: „eec“ gemäß Definition in Teil C dieses Anhangs
+| Herstellungsweg der Biokraftstoffe und flüssigen Biobrennstoffe | Typische Treibhausgasemissionen (gCO2eq/MJ) | Standardtreibhaus- gasemissionen (gCO2eq/MJ) |
+| Ethanol aus Zuckerrüben | 12 | 12 |
+| Ethanol aus Weizen | 23 | 23 |
+| Ethanol aus Mais, in der Gemeinschaft erzeugt | 20 | 20 |
+| Ethanol aus Zuckerrohr | 14 | 14 |
+| ETBE, Anteil aus erneuerbaren Quellen | Wie beim Herstellungsweg für Ethanol |
+| TAEE, Anteil aus erneuerbaren Quellen | Wie beim Herstellungsweg für Ethanol |
+| Biodiesel aus Raps | 29 | 29 |
+| Biodiesel aus Sonnenblumen | 18 | 18 |
+| Biodiesel aus Sojabohnen | 19 | 19 |
+| Biodiesel aus Palmöl | 14 | 14 |
+| Biodiesel aus pflanzlichem oder tierischem (*) Abfallöl | 0 | 0 |
+| Hydriertes Rapsöl | 30 | 30 |
+| Hydriertes Sonnenblumenöl | 18 | 18 |
+| Hydriertes Palmöl | 15 | 15 |
+| Reines Rapsöl | 30 | 30 |
+| Biogas aus organischen Siedlungsabfällen als komprimiertes Erdgas | 0 | 0 |
+| Biogas aus Gülle als komprimiertes Erdgas | 0 | 0 |
+| Biogas aus Trockenmist als komprimiertes Erdgas | 0 | 0 |
+(*)Mit Ausnahme von tierischen Ölen aus tierischen Nebenprodukten, die in der Verordnung (EG) Nr. 1069/2009 als Material der Kategorie 3 eingestuft werden.
+Disaggregierte Standardwerte für die Verarbeitung (einschl. Elektrizitätsüberschuss):„ep – eee“ gemäß Definition in Teil C dieses Anhangs
+| Herstellungsweg der Biokraftstoffe und flüssigen Biobrennstoffe | Typische Treibhausgasemissionen (gCO2eq/MJ) | Standardtreibhausgas- emissionen (gCO2eq/MJ) |
+| Ethanol aus Zuckerrüben | 19 | 26 |
+| Ethanol aus Weizen (Prozessbrennstoff nicht spezifiziert) | 32 | 45 |
+| Ethanol aus Weizen (Braunkohle als Prozessbrennstoff in KWK-Anlage) | 32 | 45 |
+| Ethanol aus Weizen (Erdgas als Prozessbrennstoff in konventioneller Anlage) | 21 | 30 |
+| Ethanol aus Weizen (Erdgas als Prozessbrennstoff in KWK-Anlage) | 14 | 19 |
+| Ethanol aus Weizen (Stroh als Prozessbrennstoff in KWK-Anlage) | 1 | 1 |
+| Ethanol aus Mais, in der Gemeinschaft erzeugt (Erdgas als Prozessbrennstoff in KWK-Anlage) | 15 | 21 |
+| Ethanol aus Zuckerrohr | 1 | 1 |
+| ETBE, Anteil aus erneuerbaren Quellen | Wie beim Herstellungsweg für Ethanol |
+| TAEE, Anteil aus erneuerbaren Quellen | Wie beim Herstellungsweg für Ethanol |
+| Biodiesel aus Raps | 16 | 22 |
+| Biodiesel aus Sonnenblumen | 16 | 22 |
+| Biodiesel aus Sojabohnen | 18 | 26 |
+| Biodiesel aus Palmöl (Prozessbrennstoff nicht spezifiziert) | 35 | 49 |
+| Biodiesel aus Palmöl (Verarbeitung mit Methanbindung an der Ölmühle) | 13 | 18 |
+| Biodiesel aus pflanzlichem oder tierischem Abfallöl | 9 | 13 |
+| Hydriertes Rapsöl | 10 | 13 |
+| Hydriertes Sonnenblumenöl | 10 | 13 |
+| Hydriertes Palmöl (Prozess nicht spezifiziert) | 30 | 42 |
+| Hydriertes Palmöl (Verarbeitung mit Methanbindung an der Ölmühle) | 7 | 9 |
+| Reines Rapsöl | 4 | 5 |
+| Biogas aus organischen Siedlungsabfällen als komprimiertes Erdgas | 14 | 20 |
+| Biogas aus Gülle als komprimiertes Erdgas | 8 | 11 |
+| Biogas aus Trockenmist als komprimiertes Erdgas | 8 | 11 |
+Disaggregierte Standardwerte für Transport und Vertrieb: „etd“ gemäß Definition in Teil C dieses Anhangs
+| Herstellungsweg der Biokraftstoffe und flüssigen Biobrennstoffe | Typische Treibhausgasemissionen (gCO2eq/MJ) | Standardtreibhausgasemissionen (gCO2eq/MJ) |
+| Ethanol aus Zuckerrüben | 2 | 2 |
+| Ethanol aus Weizen | 2 | 2 |
+| Ethanol aus Mais, in der Gemeinschaft erzeugt | 2 | 2 |
+| Ethanol aus Zuckerrohr | 9 | 9 |
+| ETBE, Anteil aus erneuerbaren Quellen | Wie beim Herstellungsweg für Ethanol |
+| TAEE, Anteil aus erneuerbaren Quellen | Wie beim Herstellungsweg für Ethanol |
+| Biodiesel aus Raps | 1 | 1 |
+| Biodiesel aus Sonnenblumen | 1 | 1 |
+| Biodiesel aus Sojabohnen | 13 | 13 |
+| Biodiesel aus Palmöl | 5 | 5 |
+| Biodiesel aus pflanzlichem oder tierischem Abfallöl | 1 | 1 |
+| Hydriertes Rapsöl | 1 | 1 |
+| Hydriertes Sonnenblumenöl | 1 | 1 |
+| Hydriertes Palmöl | 5 | 5 |
+| Reines Rapsöl | 1 | 1 |
+| Biogas aus organischen Siedlungsabfällen als komprimiertes Erdgas | 3 | 3 |
+| Biogas aus Gülle als komprimiertes Erdgas | 5 | 5 |
+| Biogas aus Trockenmist als komprimiertes Erdgas | 4 | 4 |
+Insgesamt für Anbau, Verarbeitung, Transport und Vertrieb
+| Herstellungsweg der Biokraftstoffe und flüssigen Biobrennstoffe | Typische Treibhausgasemissionen (gCO2eq/MJ) | Standardtreibhausgas- emissionen (gCO2eq/MJ) |
+| Ethanol aus Zuckerrüben | 33 | 40 |
+| Ethanol aus Weizen (Prozessbrennstoff nicht spezifiziert) | 57 | 70 |
+| Ethanol aus Weizen (Braunkohle als Prozessbrennstoff in KWK-Anlage) | 57 | 70 |
+| Ethanol aus Weizen (Erdgas als Prozessbrennstoff in konventioneller Anlage) | 46 | 55 |
+| Ethanol aus Weizen (Erdgas als Prozessbrennstoff in KWK-Anlage) | 39 | 44 |
+| Ethanol aus Weizen (Stroh als Prozessbrennstoff in KWK-Anlage) | 26 | 26 |
+| Ethanol aus Mais, in der Gemeinschaft erzeugt (Erdgas als Prozessbrennstoff in KWK-Anlage) | 37 | 43 |
+| Ethanol aus Zuckerrohr | 24 | 24 |
+| ETBE, Anteil aus erneuerbaren Quellen | Wie beim Herstellungsweg für Ethanol |
+| TAEE, Anteil aus erneuerbaren Quellen | Wie beim Herstellungsweg für Ethanol |
+| Biodiesel aus Raps | 46 | 52 |
+| Biodiesel aus Sonnenblumen | 35 | 41 |
+| Biodiesel aus Sojabohnen | 50 | 58 |
+| Biodiesel aus Palmöl (Prozessbrennstoff nicht spezifiziert) | 54 | 68 |
+| Biodiesel aus Palmöl (Verarbeitung mit Methanbindung an der Ölmühle) | 32 | 37 |
+| Biodiesel aus pflanzlichem oder tierischem Abfallöl | 10 | 14 |
+| Hydriertes Rapsöl | 41 | 44 |
+| Hydriertes Sonnenblumenöl | 29 | 32 |
+| Hydriertes Palmöl (Prozess nicht spezifiziert) | 50 | 62 |
+| Hydriertes Palmöl (Verarbeitung mit Methanbindung an der Ölmühle) | 27 | 29 |
+| Reines Rapsöl | 35 | 36 |
+| Biogas aus organischen Siedlungsabfällen als komprimiertes Erdgas | 17 | 23 |
+| Biogas aus Gülle als komprimiertes Erdgas | 13 | 16 |
+| Biogas aus Trockenmist als komprimiertes Erdgas | 12 | 15 |
+- E. Geschätzte disaggregierte Standardwerte für künftige Biokraftstoffe und flüssige Biobrennstoffe, die im Januar 2008 nicht oder nur in vernachlässigbaren Mengen auf dem Markt waren
+Disaggregierte Standardwerte für den Anbau: „eec“ gemäß Definition in Teil C dieses Anhangs
+| Herstellungsweg der Biokraftstoffe und flüssigen Biobrennstoffe | Typische Treibhausgasemissionen (gCO2eq/MJ) | Standardtreibhausgasemissionen (gCO2eq/MJ) |
+| Ethanol aus Weizenstroh | 3 | 3 |
+| Ethanol aus Holz | 1 | 1 |
+| Ethanol aus Kulturholz | 6 | 6 |
+| Fischer-Tropsch-Diesel aus Abfallholz | 1 | 1 |
+| Fischer-Tropsch-Diesel aus Kulturholz | 4 | 4 |
+| DME aus Abfallholz | 1 | 1 |
+| DME aus Kulturholz | 5 | 5 |
+| Methanol aus Abfallholz | 1 | 1 |
+| Methanol aus Kulturholz | 5 | 5 |
+| MTBE, Anteil aus erneuerbaren Quellen | Wie beim Herstellungsweg für Methanol |
+Disaggregierte Standardwerte für die Verarbeitung (einschl. Elektrizitätsüberschuss):„ep – eee“ gemäß Definition in Teil C dieses Anhangs
+| Herstellungsweg der Biokraftstoffe und flüssigen Biobrennstoffe | Typische Treibhausgasemissionen (gCO2eq/MJ) | Standardtreibhausgas- emissionen (gCO2eq/MJ) |
+| Ethanol aus Weizenstroh | 5 | 7 |
+| Ethanol aus Holz | 12 | 17 |
+| Fischer-Tropsch-Diesel aus Holz | 0 | 0 |
+| DME aus Holz | 0 | 0 |
+| Methanol aus Holz | 0 | 0 |
+| MTBE, Anteil aus erneuerbaren Quellen | Wie beim Herstellungsweg für Methanol |
+Disaggregierte Standardwerte für den Transport und Vertrieb: „etd“ gemäß Definition in Teil C dieses Anhangs
+| Herstellungsweg der Biokraftstoffe und flüssigen Biobrennstoffe | Typische Treibhausgasemissionen (gCO2eq/MJ) | Standardtreibhausgasemissionen (gCO2eq/MJ) |
+| Ethanol aus Weizenstroh | 2 | 2 |
+| Ethanol aus Abfallholz | 4 | 4 |
+| Ethanol aus Kulturholz | 2 | 2 |
+| Fischer-Tropsch-Diesel aus Abfallholz | 3 | 3 |
+| Fischer-Tropsch-Diesel aus Kulturholz | 2 | 2 |
+| DME aus Abfallholz | 4 | 4 |
+| DME aus Kulturholz | 2 | 2 |
+| Methanol aus Abfallholz | 4 | 4 |
+| Methanol aus Kulturholz | 2 | 2 |
+| MTBE, Anteil aus erneuerbaren Quellen | Wie beim Herstellungsweg für Methanol |
+Insgesamt für Anbau, Verarbeitung, Transport und Vertrieb
+| Herstellungsweg der Biokraftstoffe und flüssigen Biobrennstoffe | Typische Treibhausgasemissionen (gCO2eq/MJ) | Standardtreibhausgas- emissionen (gCO2eq/MJ) |
+| Ethanol aus Weizenstroh | 11 | 13 |
+| Ethanol aus Abfallholz | 17 | 22 |
+| Ethanol aus Kulturholz | 20 | 25 |
+| Fischer-Tropsch-Diesel aus Abfallholz | 4 | 4 |
+| Fischer-Tropsch-Diesel aus Kulturholz | 6 | 6 |
+| DME aus Abfallholz | 5 | 5 |
+| DME aus Kulturholz | 7 | 7 |
+| Methanol aus Abfallholz | 5 | 5 |
+| Methanol aus Kulturholz | 7 | 7 |
+| MTBE, Anteil aus erneuerbaren Quellen | Wie beim Herstellungsweg für Methanol“ |
+
+## Anl. 11
+<!-- {"label":"Anl. 11","id":"NOR40165079","since":"2014-10-17","amended_by":"BGBl. II Nr. 259/2014"} -->
+
+**Anhang XI**
+Nachhaltigkeitskriterien für Ausgangsstoffe zur Herstellung von Biokraftstoffen
+Ausgangsstoffe zur Herstellung von Biokraftstoffen dürfen nicht von folgenden Flächen mit hohem Wert hinsichtlich der biologischen Vielfalt stammen, das heißt von Flächen, die im oder nach Januar 2008 folgenden Status hatten, unabhängig davon, ob die Flächen noch diesen Status haben:
+- 1.) Primärwald und andere bewaldete Flächen, das heißt Wald und andere bewaldete Flächen mit einheimischen Arten, in denen es kein deutlich sichtbares Anzeichen für menschliche Aktivität gibt und die ökologischen Prozesse nicht wesentlich gestört sind;
+- 2.) Folgende ausgewiesene Flächen, sofern nicht nachgewiesen wird, dass die Gewinnung des Rohstoffs den genannten Naturschutzzwecken nicht zuwiderläuft;
+  - a) durch gesetzliche Bestimmungen oder von der zuständigen Behörde ausgewiesene Flächen für Naturschutzzwecke,
+  - b) Flächen für den Schutz seltener, bedrohter oder gefährdeter Ökosysteme oder Arten, die in internationalen Übereinkünften anerkannt werden oder in den Verzeichnissen zwischenstaatlicher Organisationen oder der Internationalen Union für die Erhaltung der Natur aufgeführt sind, vorbehaltlich ihrer Anerkennung gemäß dem Verfahren des Artikels 18 Absatz 4 Unterabsatz 2 der Richtlinie 2009/28/EG.
+- 3.) Grünland mit großer biologischer Vielfalt, das heißt:
+  - a) natürliches Grünland, das ohne Eingriffe von Menschenhand Grünland bleiben würde und dessen natürliche Artenzusammensetzung sowie ökologische Merkmale und Prozesse intakt sind, oder
+  - b) künstlich geschaffenes Grünland, das heißt Grünland, das ohne Eingriffe von Menschenhand kein Grünland bleiben würde und das artenreich und nicht degradiert ist, sofern nicht nachgewiesen wird, dass die Ernte des Rohstoffs zur Erhaltung des Grünlandstatus erforderlich ist.
+- 4.) Flächen mit hohem Kohlenstoffbestand, die im Januar 2008 einen der folgenden Stati hatten, diesen Status aber nicht mehr haben. Dieser Absatz findet keine Anwendung, wenn zum Zeitpunkt der Gewinnung des Ausgangsstoffes zur Herstellung von Biokraftstoffen die Flächen denselben Status hatten wie im Januar 2008:
+  - a) Feuchtgebiete, d. h. Flächen, die ständig oder für einen beträchtlichen Teil des Jahres von Wasser bedeckt oder durchtränkt sind;
+  - b) kontinuierlich bewaldete Gebiete, d. h. Flächen von mehr als einem Hektar mit über fünf Meter hohen Bäumen und einem Überschirmungsgrad von mehr als 30 % oder mit Bäumen, die auf dem jeweiligen Standort diese Werte erreichen können;
+  - c) Flächen von mehr als einem Hektar mit über fünf Meter hohen Bäumen und einem Überschirmungsgrad von 10 bis 30 % oder mit Bäumen, die auf dem jeweiligen Standort diese Werte erreichen können, sofern nicht nachgewiesen wird, dass die Fläche vor und nach der Umwandlung einen solchen Kohlenstoffbestand hat, dass unter Anwendung der in Anhang X Teil C beschriebenen Methode die in §12 Absatz 3 genannten Bedingungen erfüllt wäre.
