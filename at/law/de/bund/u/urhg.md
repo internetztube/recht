@@ -672,8 +672,35 @@ gilt nicht als neue Rundfunksendung. Im übrigen gilt die gleichzeitige, vollst�
 - 3. die Zuschauer ohne Entgelt zugelassen werden.
 (2) Für die öffentliche Aufführung nach Abs. 1 steht dem Urheber ein Anspruch auf angemessene Vergütung zu. Solche Ansprüche können nur von Verwertungsgesellschaften geltend gemacht werden.
 
+## § 56e
+<!-- {"label":"§ 56e","id":"NOR40167956","since":"2014-10-29","amended_by":"BGBl. I Nr. 11/2015"} -->
+
+**Verwaiste Werke**
+§ 56e. (1) Öffentlich zugängliche Einrichtungen, die Werkstücke sammeln, dürfen von Werken, für die keine zur Gestattung der Vervielfältigung und der Zurverfügungstellung berechtigte Person bekannt ist (verwaiste Werke), Vervielfältigungstücke von eigenen Werkstücken herstellen und der Öffentlichkeit zur Verfügung stellen,
+- 1. wenn dies der Erfüllung ihrer im Gemeinwohl liegenden Aufgaben dient, insbesondere der Bewahrung, der Restaurierung sowie der Bereitstellung des kulturellen und bildungspolitischen Zwecken dienenden Zugangs zu ihrem Werkbestand, und unentgeltlich oder nur gegen ein die Kosten der Digitalisierung und Zurverfügungstellung deckendes Entgelt erfolgt, und
+- 2. wenn das Werk in die Sammlung einer berechtigten Einrichtung aufgenommen wurde und entweder
+  - a) in Form von Büchern, Fachzeitschriften, Zeitungen, Zeitschriften oder in sonstiger Schriftform veröffentlicht wurde, wobei auch Werke oder Schutzgegenstände umfasst sind, die in solche schriftlichen Werke eingebettet oder eingebunden sind, oder
+  - b) auf einem Schallträger oder in Laufbildern festgehalten ist, und
+- 3. wenn das Werk in einem Mitgliedstaat der Europäischen Union oder einem Vertragsstaat des Europäischen Wirtschaftsraums
+  - a) erschienen (§ 9) ist oder,
+  - b) wenn es nicht erschienen ist, mit Einwilligung des Berechtigten erstmals gesendet wurde, oder,
+  - c) wenn es weder erschienen ist noch gesendet wurde, mit Einwilligung des Berechtigten durch die Einrichtung der Öffentlichkeit zugänglich gemacht wurde und anzunehmen ist, dass sich der Rechteinhaber der Vervielfältigung und Zurverfügungstellung nicht widersetzen würde, und
+- 4. soweit und solange
+  - a) in Österreich nach sorgfältiger Suche keine zur Gestattung der Vervielfältigung und Zurverfügungstellung berechtigte Person festgestellt oder ausfindig gemacht werden konnte und die Ergebnisse dieser Suche dokumentiert und an die Aufsichtsbehörde für Verwertungsgesellschaften weitergeleitet wurden, oder
+  - b) in einem anderen Mitgliedstaat der Europäischen Union oder einem Vertragsstaat des EWR das Ergebnis der sorgfältigen Suche im Sinn der Richtlinie 2012/28/EG in der vom Harmonisierungsamt für den Binnenmarkt eingerichteten Datenbank erfasst ist.
+(2) Öffentlich-rechtliche Rundfunkunternehmer dürfen Vervielfältigungstücke von einem auf einem Schallträger oder in Laufbildern festgehaltenen Werk unter den Voraussetzungen des Abs. 1 Z 1, 3 und 4 herstellen und diese der Öffentlichkeit zur Verfügung stellen, wenn das Werk im Auftrag dieses oder eines anderen öffentlich-rechtlichen Rundfunkunternehmers vor dem 1. Januar 2003 hergestellt und in das Archiv einer dieser Rundfunkunternehmer aufgenommen wurde.
+(3) Zur Feststellung, ob ein Werk verwaist ist, haben die berechtigten Einrichtungen vor dessen Nutzung sorgfältig nach der zur Gestattung der Vervielfältigung und Zurverfügungstellung des Werks berechtigten Person zu suchen. Dabei haben sie geeignete Quellen nach Treu und Glauben zu konsultieren. Geeignet sind zumindest die im Anhang der Richtlinie 2012/28/EU angeführten Quellen. Der Bundesminister für Justiz kann durch Verordnung die Quellen für die einzelnen Kategorien von Werken bestimmen, die im Rahmen der Suche zu konsultieren sind.
+(4) Die Suche ist in Österreich durchzuführen, wenn das Werk in Österreich erschienen ist oder zuerst gesendet wurde. Bei Filmwerken ist die Suche in Österreich durchzuführen, wenn deren Hersteller seine Hauptniederlassung oder seinen gewöhnlichen Aufenthalt in Österreich hat. Bei nicht erschienenen oder gesendeten Werken ist die Suche in Österreich durchzuführen, wenn die Einrichtung, die das Werk mit Zustimmung des Rechteinhabers öffentlich zugänglich gemacht hat, in Österreich belegen ist. Bei Hinweisen auf relevante Informationen zu Rechteinhabern in anderen Ländern sind auch verfügbare Informationsquellen in diesen anderen Ländern zu konsultieren.
+(5) Die Suche nach Abs. 4 ist in einem Protokoll zu dokumentieren. Dieses Protokoll ist für die Dauer der Nutzung und für einen Zeitraum von sieben Jahren nach deren Beendigung aufzubewahren. Folgende Informationen sind an die Aufsichtsbehörde für Verwertungsgesellschaften weiterzuleiten:
+- 1. die genaue Bezeichnung jener Werke, die nach den Ergebnissen der Suche als verwaist anzusehen sind;
+- 2. die Art der Nutzung dieser Werke durch die Einrichtung;
+- 3. den Umstand, dass eine Person nachträglich festgestellt oder ausfindig gemacht werden konnte, die zur Gestattung der Vervielfältigung und Zurverfügungstellung berechtigt ist;
+- 4. die jeweiligen Kontaktangaben der betreffenden Einrichtung.
+Die Aufsichtsbehörde für Verwertungsgesellschaften hat diese Informationen unverzüglich nach deren Erhalt an das Harmonisierungsamt für den Binnenmarkt zur Veröffentlichung in der von diesem geführten Online-Datenbank weiterzuleiten.
+(6) Sobald eine Einrichtung Kenntnis von der Identität und dem Aufenthaltsort einer zur Gestattung der Vervielfältigung und Zurverfügungstellung berechtigten Person erlangt, hat sie jede weitere Nutzung des verwaisten Werks ohne deren Zustimmung unverzüglich einzustellen. Für die vorherige Nutzung hat die Einrichtung auf Verlangen des Berechtigten eine angemessene Vergütung zu leisten. Bei Bemessung der Höhe der Vergütung ist davon auszugehen, dass das Werk in demjenigen Mitgliedstaat der Europäischen Union oder Vertragsstaat des EWR genutzt worden ist, in dem die das Werk nutzende Einrichtung belegen ist. Der Anspruch auf die Vergütung verjährt in zehn Jahren ab der Nutzung des Werks.
+
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40041632","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
+<!-- {"label":"§ 57","id":"NOR40167949","since":"2014-10-29","amended_by":"BGBl. I Nr. 11/2015"} -->
 
 **Schutz geistiger Interessen bei freien Werknutzungen.**
 § 57. (1) Die Zulässigkeit von Kürzungen, Zusätzen und anderen Änderungen an dem Werke selbst, an dessen Titel oder an der Urheberbezeichnung ist auch bei freien Werknutzungen nach § 21 zu beurteilen. Sinn und Wesen des benutzten Werkes dürfen in keinem Fall enstellt werden.
@@ -682,7 +709,8 @@ gilt nicht als neue Rundfunksendung. Im übrigen gilt die gleichzeitige, vollst�
 (3a) Darüber hinaus ist in den folgenden Fällen die Quelle, einschließlich des Namens des Urhebers, anzugeben, es sei denn, dies erweist sich als unmöglich:
 - 1. wenn Werke ganz oder zum Teil auf Grund des § 42c vervielfältigt werden, es sei denn, sie werden in die Berichterstattung nur beiläufig einbezogen;
 - 2. wenn Werke ganz oder zum Teil auf Grund der §§ 43, 54 Abs. 1 Z 4 oder des § 56a vervielfältigt werden;
-- 3. wenn Stellen eines Werkes nach § 46 Z 1 oder § 52 Z 1 auf Schallträgern vervielfältigt werden.
+- 3. wenn Stellen eines Werkes nach § 46 Z 1 oder § 52 Z 1 auf Schallträgern vervielfältigt werden;
+- 4. wenn ein Werk nach § 56e vervielfältigt wird.
 (4) Ob und inwieweit bei anderen als den in den Abs. 2, 3 und 3a bezeichneten freien Werknutzungen eine Quellenangabe unterbleiben kann, ist nach den im redlichen Verkehr geltenden Gewohnheiten und Gebräuchen zu beurteilen.
 
 ## § 58
@@ -837,11 +865,11 @@ gilt nicht als neue Rundfunksendung. Im übrigen gilt die gleichzeitige, vollst�
 § 71a. Der Vortrag oder die Aufführung eines Werkes der Literatur oder Tonkunst darf nur mit Einwilligung der Personen, deren Einwilligung nach § 66 Abs. 1 und 5 zur Festhaltung auf Bild- oder Schallträgern erforderlich ist, der Öffentlichkeit zur Verfügung gestellt werden; § 66 Abs. 6 gilt entsprechend.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40041638","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
+<!-- {"label":"§ 72","id":"NOR40167950","since":"2014-10-29","amended_by":"BGBl. I Nr. 11/2015"} -->
 
 **4. Gemeinsame Vorschriften.**
 § 72. (1) Die §§ 66 bis 71a gelten auch dann, wenn die vorgetragenen oder aufgeführten Werke der Literatur oder Tonkunst den urheberrechtlichen Schutz dieses Gesetzes nicht genießen.
-(2) Die §§ 41 und 41a gelten für die an Vorträgen und Aufführungen bestehenden Schutzrechte entsprechend.
+(2) Die §§ 41, 41a und 56e gelten für die an Vorträgen und Aufführungen bestehenden Schutzrechte entsprechend.
 (3) Zur Berichterstattung über Tagesereignisse dürfen Vorträge und Aufführungen, die bei Vorgängen, über die berichtet wird, öffentlich wahrnehmbar werden, in einem durch den Informationszweck gerechtfertigten Umfang auf Bild- oder Schallträgern festgehalten, durch Rundfunk gesendet, öffentlich wiedergegeben und der Öffentlichkeit zur Verfügung gestellt werden; solche Bild- oder Schallträger dürfen in diesem Umfang vervielfältigt und verbreitet werden. In diesen Fällen ist die Quelle anzugeben, es sei denn, dies erweist sich als unmöglich, oder die Vorträge und Aufführungen sind nur beiläufig in die Berichterstattung einbezogen worden.
 (4) Die Benutzung einzelner Vorträge oder Aufführungen von Werken der Literatur oder Tonkunst zu Zwecken der Wissenschaft oder des Unterrichts in einem durch den nicht kommerziellen Zweck gerechtfertigten Umfang ist zulässig. In diesen Fällen ist die Quelle anzugeben, es sei denn, dies erweist sich als unmöglich.
 (5) Vorträge oder Aufführungen von Werken der Literatur oder Tonkunst dürfen durch den Veranstalter auf einem Bild- oder Schallträger festgehalten und mit Hilfe eines solchen Bild- oder Schallträgers oder einer anderen technischen Einrichtung innerhalb des Gebäudes, in dem die Veranstaltung stattfindet, zu dem Zweck wiedergegeben werden, die Veranstaltung in einem anderen Raume wahrnehmbar zu machen.
@@ -857,7 +885,7 @@ gilt nicht als neue Rundfunksendung. Im übrigen gilt die gleichzeitige, vollst�
 (2) Derart hergestellte Laufbilder (kinematographische Erzeugnisse) unterliegen, unbeschadet der urheberrechtlichen Vorschriften zum Schutze von Filmwerken, den für Lichtbilder geltenden Vorschriften.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40041642","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
+<!-- {"label":"§ 74","id":"NOR40167951","since":"2014-10-29","amended_by":"BGBl. I Nr. 11/2015"} -->
 
 **Schutzrecht.**
 § 74. (1) Wer ein Lichtbild aufnimmt (Hersteller), hat mit den vom Gesetz bestimmten Beschränkungen das ausschließliche Recht, das Lichtbild zu vervielfältigen, zu verbreiten, durch optische Einrichtungen öffentlich vorzuführen, durch Rundfunk zu senden und der Öffentlichkeit zur Verfügung zu stellen. Bei gewerbsmäßig hergestellten Lichtbildern gilt der Inhaber des Unternehmens als Hersteller.
@@ -866,7 +894,7 @@ gilt nicht als neue Rundfunksendung. Im übrigen gilt die gleichzeitige, vollst�
 (4) Bei den mit einer Herstellerbezeichnung versehenen Vervielfältigungsstücken darf auch die Gegenstandsbezeichnung von der vom Hersteller angegebenen nur so weit abweichen, als es der Übung des redlichen Verkehrs entspricht.
 (5) Nach dem Tode des Herstellers kommt der ihm durch die Absätze 3 und 4 gewährte Schutz den Personen zu, auf die die Verwertungsrechte übergehen. Werden die Verwertungsrechte auf einen anderen übertragen, so kann dem Erwerber auch das Recht eingeräumt werden, sich als Hersteller des Lichtbildes zu bezeichnen. In diesem Falle gilt der Erwerber fortan als Hersteller und genießt, wenn er als solcher auf den Lichtbildstücken genannt ist, auch Schutz nach den Vorschriften der Absätze 3 und 4.
 (6) Das Schutzrecht an Lichtbildern erlischt fünfzig Jahre nach der Aufnahme, wenn aber das Lichtbild vor dem Ablauf dieser Frist veröffentlicht wird, fünfzig Jahre nach der Veröffentlichung. Die Fristen sind nach § 64 zu berechnen.
-(7) Die §§ 5, 7 bis 9, 11 bis 13, 14 Abs. 2, § 15 Abs. 1, §§ 16, 16a, 17, 17a, 17b, 18 Abs. 3, § 23 Abs. 2 und 4, §§ 24, 25 Abs. 2 bis 6, §§ 26, 27 Abs. 1, 3, 4 und 5, § 31 Abs. 1, § 32 Abs. 1, § 33 Abs. 2, §§ 36, 37, 41, 41a, 42, 42a, 42b, 42c, 54 Abs. 1 Z 3, 3a und 4 und Abs. 2, §§ 56, 56a, 56b, 57 Abs. 3a Z 1 und 2, 59a und 59b gelten für Lichtbilder, die §§ 56c und 56d für kinematographische Erzeugnisse entsprechend; § 42a zweiter Satz Z 1 gilt jedoch nicht für die Vervielfältigung von gewerbsmäßig hergestellten Lichtbildern nach einer Vorlage, die in einem photographischen Verfahren hergestellt worden ist.
+(7) Die §§ 5, 7 bis 9, 11 bis 13, 14 Abs. 2, § 15 Abs. 1, §§ 16, 16a, 17, 17a, 17b, 18 Abs. 3, § 23 Abs. 2 und 4, §§ 24, 25 Abs. 2 bis 6, §§ 26, 27 Abs. 1, 3, 4 und 5, § 31 Abs. 1, § 32 Abs. 1, § 33 Abs. 2, §§ 36, 37, 41, 41a, 42, 42a, 42b, 42c, 54 Abs. 1 Z 3, 3a und 4 und Abs. 2, §§ 56, 56a, 56b und 56e, § 57 Abs. 3a Z 1, 2 und 4 sowie §§ 59a und 59b gelten für Lichtbilder, die §§ 56c und 56d für kinematographische Erzeugnisse entsprechend; § 42a zweiter Satz Z 1 gilt jedoch nicht für die Vervielfältigung von gewerbsmäßig hergestellten Lichtbildern nach einer Vorlage, die in einem photographischen Verfahren hergestellt worden ist.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR40108952","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
@@ -876,7 +904,7 @@ gilt nicht als neue Rundfunksendung. Im übrigen gilt die gleichzeitige, vollst�
 (2) Vervielfältigungsstücke, deren Herstellung nach Absatz 1 zulässig ist, dürfen unentgeltlich verbreitet werden.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40153686","since":"2013-11-01","amended_by":"BGBl. I Nr. 150/2013"} -->
+<!-- {"label":"§ 76","id":"NOR40167952","since":"2014-10-29","amended_by":"BGBl. I Nr. 11/2015"} -->
 
 **2. Schallträger.**
 § 76. (1) Wer akustische Vorgänge zu ihrer wiederholbaren Wiedergabe auf einem Schallträger festhält (Hersteller), hat mit den vom Gesetz bestimmten Beschränkungen das ausschließliche Recht, den Schallträger zu vervielfältigen, zu verbreiten und der Öffentlichkeit zur Verfügung zu stellen. Unter der Vervielfältigung wird auch die Benutzung einer mit Hilfe eines Schallträgers bewirkten Wiedergabe zur Übertragung auf einen anderen verstanden. Bei gewerbsmäßig hergestellten Schallträgern gilt der Inhaber des Unternehmens als Hersteller.
@@ -884,20 +912,20 @@ gilt nicht als neue Rundfunksendung. Im übrigen gilt die gleichzeitige, vollst�
 (3) Wird ein zu Handelszwecken hergestellter oder ein der Öffentlichkeit zur Verfügung gestellter Schallträger zu einer Rundfunksendung (§ 17) oder öffentlichen Wiedergabe benutzt, so hat der Benutzer dem Hersteller (Abs. 1), vorbehaltlich des § 66 Abs. 7 und des vorstehenden Abs. 2, eine angemessene Vergütung zu entrichten. Die im § 66 Abs. 1 bezeichneten Personen haben gegen den Hersteller einen Anspruch auf einen Anteil an dieser Vergütung. Dieser Anteil beträgt mangels Einigung der Berechtigten die Hälfte der dem Hersteller nach Abzug der Einhebungskosten verbleibenden Vergütung. Die Ansprüche des Herstellers und der im § 66 Abs. 1 bezeichneten Personen können nur von Verwertungsgesellschaften oder durch eine einzige Verwertungsgesellschaft geltend gemacht werden.
 (4) Zum privaten Gebrauch und weder für unmittelbare noch mittelbare kommerzielle Zwecke darf jede natürliche Person eine mit Hilfe eines Schallträgers bewirkte Wiedergabe auf einem Schallträger festhalten und von diesem einzelne Vervielfältigungsstücke herstellen. § 42 Abs. 2 und 3 sowie 5 bis 7, § 42a, § 42b Abs. 1 und 3 bis 6 und § 56a gelten entsprechend.
 (5) Das Schutzrecht an Schallträgern erlischt 70 Jahre nach dem Erscheinen des Schallträgers. Ist der Schallträger innerhalb von 50 Jahren nach der Aufnahme nicht erschienen, aber rechtmäßig zur öffentlichen Wiedergabe (§§ 17, 18 und 18a) benutzt worden, so erlischt das Schutzrecht 70 Jahre nach dieser. Ist der Schallträger innerhalb dieser Frist weder erschienen noch rechtmäßig zur öffentlichen Wiedergabe benutzt worden, so erlischt das Schutzrecht 50 Jahre nach der Aufnahme. Die Fristen sind nach § 64 zu berechnen.
-(6) Die §§ 5, 7, 8, 9, 11, 12, 13, 14 Abs. 2, § 15 Abs. 1, § 16 Abs. 1 und 3, §§ 16a, 23 Abs. 2 und 4, §§ 24, 25 Abs. 2, 3 und 5, §§ 26, 27 Abs. 1, 3, 4 und 5, § 31 Abs. 1, § 32 Abs. 1, § 33 Abs. 2, §§ 41, 41a, 42c, 56, 57 Abs. 3a Z 1, 72 Abs. 4 und § 74 Abs. 2 bis 5 gelten entsprechend.
+(6) Die §§ 5, 7, 8, 9, 11, 12, 13, 14 Abs. 2, § 15 Abs. 1, § 16 Abs. 1 und 3, §§ 16a, 23 Abs. 2 und 4, §§ 24, 25 Abs. 2, 3 und 5, §§ 26, 27 Abs. 1, 3, 4 und 5, § 31 Abs. 1, § 32 Abs. 1, § 33 Abs. 2, §§ 41, 41a, 42c, 56, 56e, 57 Abs. 3a Z 1 und 4, § 72 Abs. 4 und § 74 Abs. 2 bis 5 gelten entsprechend.
 (7) Bietet der Hersteller nach Ablauf von fünfzig Jahren nach dem Beginn des Laufs der Schutzfrist den Schallträger nicht in ausreichender Menge zum Verkauf an (§ 9) oder stellt er ihn nicht der Öffentlichkeit zur Verfügung (§ 18a), so hat die im § 66 Abs. 1 bezeichnete Person das unverzichtbare Recht, den Vertrag, mit dem sie ausschließliche Rechte an der Aufzeichnung ihrer Darbietung dem Hersteller eingeräumt hat, vorzeitig zu lösen. Die Auflösung wird wirksam, wenn der Hersteller nicht innerhalb eines Jahres ab dem Zugang der Auflösungserklärung den Schallträger in ausreichender Menge zum Verkauf anbietet und der Öffentlichkeit zur Verfügung stellt. In den Fällen des § 70 ist das Auflösungsrecht durch den gemeinsamen Vertreter wahrzunehmen. Wird der Vertrag nach diesem Absatz aufgelöst, so erlöschen die Rechte des Herstellers am Schallträger.
 (8) Eine im § 66 Abs. 1 bezeichnete Person, die ihre ausschließlichen Rechte dem Hersteller gegen ein pauschales Entgelt eingeräumt hat, hat einen unverzichtbaren Anspruch auf eine zusätzliche, jährlich vom Hersteller zu zahlende Vergütung für jedes vollständige Jahr ab dem 51. Jahr nach dem Beginn des Laufs der Schutzfrist. Der Hersteller hat für die Vergütung aller betroffenen Personen insgesamt 20% der Einnahmen aus der Vervielfältigung, der Verbreitung und der öffentlichen Zurverfügungstellung des betreffenden Schallträgers bereit zu stellen, die der Hersteller während des Vorjahres erzielt hat. Hersteller, die Schallträger ab dem 51. Jahr nach dem Beginn des Laufs der Schutzfrist vervielfältigen, verbreiten oder öffentlich zur Verfügung stellen, haben dem Berechtigten auf Verlangen richtig und vollständig alle Auskünfte zu geben, die für die Sicherung der Zahlung der Vergütung erforderlich sein können. Der Anspruch kann nur von einer Verwertungsgesellschaft geltend gemacht werden.
 (9) Hat eine im § 66 Abs. 1 bezeichnete Person ihre ausschließlichen Rechte dem Hersteller gegen ein nutzungsabhängiges Entgelt eingeräumt, so darf ein solches Entgelt ab dem 50. Jahr nach dem Beginn des Laufs der Schutzfrist weder durch den Abzug von Vorschüssen noch durch andere vertraglich vereinbarte Abzüge geschmälert werden.
 
 ## § 76a
-<!-- {"label":"§ 76a","id":"NOR40041644","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
+<!-- {"label":"§ 76a","id":"NOR40167953","since":"2014-10-29","amended_by":"BGBl. I Nr. 11/2015"} -->
 
 **3. Rundfunksendungen**
 § 76a. (1) Wer Töne oder Bilder durch Rundfunk oder auf eine ähnliche Art sendet (§ 17, Rundfunkunternehmer), hat mit den vom Gesetz bestimmten Beschränkungen das ausschließliche Recht, die Sendung gleichzeitig über eine andere Sendeanlage zu senden und zu einer öffentlichen Wiedergabe im Sinne des § 18 Abs. 3 an Orten zu benutzen, die der Öffentlichkeit gegen Zahlung eines Eintrittsgeldes zugänglich sind; der Rundfunkunternehmer hat weiter das ausschließliche Recht, die Sendung auf einem Bild- oder Schallträger (insbesondere auch in Form eines Lichtbildes) festzuhalten, diesen zu vervielfältigen, zu verbreiten und zur öffentlichen Zurverfügungstellung zu benutzen. Unter der Vervielfältigung wird auch die Benutzung einer mit Hilfe eines Bild- oder Schallträgers bewirkten Wiedergabe zur Übertragung auf einen anderen verstanden.
 (2) Dem Abs. 1 zuwider vervielfältigte oder verbreitete Bild- oder Schallträger dürfen zu einer Rundfunksendung (§ 17) oder zu einer öffentlichen Wiedergabe nicht benutzt werden.
 (3) Zum privaten Gebrauch und weder für unmittelbare noch mittelbare kommerzielle Zwecke darf jede natürliche Person eine Rundfunksendung auf einem Bild- oder Schallträger festhalten und von diesem einzelne Vervielfältigungsstücke herstellen. § 42 Abs. 2 und 3 sowie 5 bis 7 und § 42a gelten entsprechend.
 (4) Das Schutzrecht an Rundfunksendungen erlischt fünfzig Jahre nach der Sendung. Die Frist ist nach § 64 zu berechnen.
-(5) Die §§ 5, 7, 8, 9, 11, 12, 13, 14 Abs. 2, § 15 Abs. 1, § 16 Abs. 1 und 3, §§ 16a, 18 Abs. 2, § 23 Abs. 2 und 4, §§ 24, 25 Abs. 2, 3 und 5, §§ 26, 27 Abs. 1, 3, 4 und 5, § 31 Abs. 1, § 32 Abs. 1, § 33 Abs. 2, §§ 41, 41a, 42c, 56, 56a, 57 Abs. 3a Z 1, § 72 Abs. 4 und § 74 Abs. 2 bis 5 gelten entsprechend.
+(5) Die §§ 5, 7, 8, 9, 11, 12, 13, 14 Abs. 2, § 15 Abs. 1, § 16 Abs. 1 und 3, §§ 16a, 18 Abs. 2, § 23 Abs. 2 und 4, §§ 24, 25 Abs. 2, 3 und 5, §§ 26, 27 Abs. 1, 3, 4 und 5, § 31 Abs. 1, § 32 Abs. 1, § 33 Abs. 2, §§ 41, 41a, 42c, 56, 56e, 57 Abs. 3a Z 1 und 4, § 72 Abs. 4, § 72 Abs. 4 und § 74 Abs. 2 bis 5 gelten entsprechend.
 
 ## § 76b
 <!-- {"label":"§ 76b","id":"NOR12038423","since":"1996-04-01","amended_by":"BGBl. Nr. 151/1996"} -->
