@@ -25,7 +25,8 @@ language_status: "official"
 § 2. Zusätzlich zu den nach § 1 angerechneten Unterrichtseinheiten ist ein Modul „militärische Basisausbildung“ im Rahmen der Polizeigrundausbildung zu absolvieren.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40137648","since":"2012-03-30"} -->
+<!-- {"label":"§ 3","id":"NOR40165370","since":"2014-10-30","amended_by":"BGBl. II Nr. 268/2014"} -->
 
-**Inkrafttreten**
-§ 3. Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung in Kraft.
+**Inkrafttreten und Außerkrafttreten**
+§ 3. (1) Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung in Kraft.
+(2) § 2 dieser Verordnung tritt mit Ablauf des 31. Oktober 2014 außer Kraft.
