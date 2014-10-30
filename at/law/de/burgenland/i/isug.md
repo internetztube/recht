@@ -26,7 +26,7 @@ language_status: "official"
 - 2. die Sicherstellung, dass Umweltinformationen selbstverständlich zunehmend öffentlich zugänglich gemacht und verbreitet werden, um eine möglichst umfassende und systematische Verfügbarkeit und Verbreitung von Umweltinformationen in der Öffentlichkeit zu erreichen. Dafür wird die Verwendung insbesondere von Computer-Telekommunikation und elektronischer Technologien gefördert, soweit diese verfügbar sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40007520","since":"2007-03-01"} -->
+<!-- {"label":"§ 2","id":"LBG40016344","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
 
 **§ 2**
 **Geltungsbereich**
@@ -39,37 +39,58 @@ language_status: "official"
 - 3. Anlagen zur Behandlung und Verarbeitung von Milch, wenn die eingehende Milchmenge 200 t pro Tag übersteigt (Jahresdurchschnittswert);
 - 4. Anlagen zum Schlachten mit einer Schlachtkapazität (Tierkörper) von mehr als 50 Tonnen pro Tag;
 - 5. Anlagen zur Beseitigung oder Verwertung von Tierkörpern und tierischen Abfällen mit einer Verarbeitungskapazität von mehr als 10 Tonnen pro Tag;
-- 6. alle sonstigen Anlagen, die im Anhang I der IPPC-Richtlinie angeführt sind.
+- 6. alle sonstigen Anlagen, die im Anhang I der Industrieemissions-Richtlinie angeführt sind (IPPC-Anlagen).
 (2) Der 3. Abschnitt dieses Gesetzes gilt für Betriebe, in denen im Anhang 2 genannte gefährliche Stoffe mindestens in einer
 - 1. im Anhang 2 Teil 1 Spalte 2 und Teil 2 Spalte 2 oder
 - 2. im Anhang 2 Teil 1 Spalte 3 und Teil 2 Spalte 3
 angegebenen Menge vorhanden sind.
 (3) Die Anforderungen des 3. Abschnitts dieses Gesetzes müssen zusätzlich zu den sonstigen Anforderungen nach diesem Landesgesetz oder nach anderen bundes- oder landesgesetzlichen Bestimmungen erfüllt sein. Sie sind keine Voraussetzungen zur Genehmigung der den Betrieb umfassenden Anlage und begründen keine Parteistellung.
 (4) Der 4. Abschnitt dieses Gesetzes gilt für Umweltinformationen, die sich auf Angelegenheiten beziehen, die in Gesetzgebung Landessache sind.
-(5) Soweit durch Bestimmungen dieses Landesgesetzes der Zuständigkeitsbereich des Bundes berührt wird, sind sie so auszulegen, dass sich keine über die Zuständigkeit des Landes hinausgehende rechtliche Wirkung ergibt. Dieses Gesetz gilt daher jedenfalls nicht für Angelegenheiten, in denen die Gesetzgebung Bundessache ist. Dieses Gesetz gilt jedenfalls nicht für Anlagen (§ 2 Abs. 1) und Betriebe (§ 2 Abs. 2), die der Gewerbeordnung 1994 (GewO 1994), BGBl. Nr. 194, zuletzt geändert durch das Gesetz BGBl. I Nr. 84/2006, dem Emissionsschutzgesetz für Kesselanlagen, BGBl. I Nr. 150/2004, zuletzt geändert durch das Gesetz BGBl. I Nr. 84/2006, oder dem Abfallwirtschaftsgesetz 2002 (AWG 2002), BGBl. I Nr. 102, zuletzt geändert durch das Gesetz BGBl. I Nr. 34/2006, oder dem Mineralrohstoffgesetz (MinroG), BGBl. I Nr. 38/1999, zuletzt geändert durch das Gesetz BGBl. I Nr. 113/2006, unterliegen. Dieses Gesetz gilt auch nicht hinsichtlich jener Umweltauswirkungen, für die eine Genehmigung gemäß § 21a des Immissionsschutzgesetzes-Luft, BGBl. I Nr. 115/1997, zuletzt geändert durch das Gesetz BGBl. I Nr. 34/2006, erforderlich ist.
+
+## § 2a
+<!-- {"label":"§ 2a","id":"LBG40016340","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
+
+**§ 2a**
+**Ausnahmen**
+(1) Soweit durch Bestimmungen dieses Landesgesetzes der Zuständigkeitsbereich des Bundes berührt wird, sind sie so auszulegen, dass sich keine über die Zuständigkeit des Landes hinausgehende rechtliche Wirkung ergibt.
+(2) Dieses Gesetz gilt jedenfalls nicht für Angelegenheiten, in denen die Gesetzgebung Bundessache ist.
+(3) Dieses Gesetz gilt daher jedenfalls nicht für Anlagen (§ 2 Abs. 1) und Betriebe (§ 2 Abs. 2), die
+- 1. der Gewerbeordnung 1994 (GewO 1994), BGBl. Nr. 194/1994, in der Fassung des Gesetzes BGBl. I Nr. 212/2013,
+- 2. dem Emissionsschutzgesetz für Kesselanlagen (EG-K 2013), BGBl. I Nr. 217/2013,
+- 3. dem Abfallwirtschaftsgesetz 2002 (AWG 2002), BGBl. I Nr. 102/2002, in der Fassung des Gesetzes BGBl. I Nr. 193/2013, oder
+- 4. dem Mineralrohstoffgesetz (MinroG), BGBl. I Nr. 38/1999, in der Fassung des Gesetzes BGBl. I Nr. 40/2014,
+unterliegen.
+(4) Dieses Gesetz gilt auch nicht hinsichtlich jener Umweltauswirkungen, für die eine Genehmigung gemäß § 21a des Immissionsschutzgesetzes-Luft (IG-L), BGBl. I Nr. 115/1997, in der Fassung des Gesetzes BGBl. I Nr. 77/2010, erforderlich ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40007521","since":"2007-03-01"} -->
+<!-- {"label":"§ 3","id":"LBG40016345","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
 
 **§ 3**
 **Begriffsbestimmungen**
 (1) Im Sinne des 2. und 3. Abschnitts dieses Gesetzes bedeutet:
-Stand der Technik: der auf den einschlägigen wissenschaftlichen Erkenntnissen beruhende Entwicklungstand fortschrittlicher Verfahren, Einrichtungen, Bau- oder Betriebsweisen, deren Funktionstüchtigkeit erprobt und erwiesen ist. Bei der Bestimmung des Standes der Technik sind insbesondere jene vergleichbaren Verfahren, Einrichtungen, Bau- oder Betriebsweisen heranzuziehen, welche am wirksamsten zur Erreichung eines allgemein hohen Schutzniveaus für die Umwelt insgesamt sind. Bei der Festlegung des Standes der Technik sind unter Beachtung der sich aus einer bestimmten Maßnahme ergebenden Kosten und ihres Nutzens und des Grundsatzes der Vorsorge und der Vorbeugung im Allgemeinen wie auch im Einzelfall die Kriterien des Anhang 3 zu berücksichtigen.
+Stand der Technik (beste verfügbare Techniken - BVT): der auf den einschlägigen wissenschaftlichen Erkenntnissen beruhende Entwicklungstand fortschrittlicher Verfahren, Einrichtungen, Bau- oder Betriebsweisen, deren Funktionstüchtigkeit erprobt und erwiesen ist. Bei der Bestimmung des Standes der Technik sind insbesondere jene vergleichbaren Verfahren, Einrichtungen, Bau- oder Betriebsweisen heranzuziehen, welche am wirksamsten zur Erreichung eines allgemein hohen Schutzniveaus für die Umwelt insgesamt sind. Bei der Festlegung des Standes der Technik sind unter Beachtung der sich aus einer bestimmten Maßnahme ergebenden Kosten und ihres Nutzens und des Grundsatzes der Vorsorge und der Vorbeugung im Allgemeinen wie auch im Einzelfall die Kriterien des Anhang 3 zu berücksichtigen.
 (2) Im Sinne des 2. Abschnitts dieses Gesetzes bedeutet:
-- 1. IPPC-Richtlinie: Richtlinie 96/61/EG des Rates vom 24. September 1996 über die integrierte Vermeidung und Verminderung der Umweltverschmutzung, ABl. Nr. L 257 vom 10. 10. 1996 S. 26;
+- 1. Industrieemissions-Richtlinie: Richtlinie 2010/75/EU des Europäischen Parlaments und des Rates vom 24. November 2010 über Industrieemissionen (integrierte Vermeidung und Verminderung der Umweltverschmutzung), ABl. Nr. L 334 vom 17.12.2010 S. 17;
 - 2. Umweltverschmutzung: die durch menschliche Tätigkeiten direkt oder indirekt bewirkte Freisetzung von Stoffen, Erschütterungen, Wärme oder Lärm in die Luft, das Wasser oder den Boden, die der menschlichen Gesundheit oder der Umweltqualität schaden oder zu einer Schädigung von Sachwerten oder zu einer unzumutbaren Beeinträchtigung oder Störung des durch die Umwelt bedingten Wohlbefindens eines gesunden, normal empfindenden Menschen oder von anderen zulässigen Nutzungen der Umwelt führen können;
-- 3. Anlage: eine ortsfeste technische Einheit, in der eine oder mehrere der in Anhang I der IPPC-Richtlinie genannten Tätigkeiten sowie andere unmittelbar damit verbundene Tätigkeiten durchgeführt werden, die mit den an diesem Standort durchgeführten Tätigkeiten in einem technischen Zusammenhang stehen und die Auswirkungen auf die Emissionen und die Umweltverschmutzung haben können;
-- 4. Änderung: eine Änderung der Beschaffenheit oder der Funktionsweise oder eine Erweiterung der Anlage, die Auswirkungen auf die Umwelt haben kann;
-- 5. Wesentliche Änderung: eine Änderung der Anlage, die erhebliche nachteilige Auswirkungen auf den Menschen oder auf die Umwelt haben kann oder für sich genommen einen Schwellenwert nach § 2 Abs. 1 erreicht;
+- 3. Anlage: eine ortsfeste technische Einheit, in der eine oder mehrere der in Anhang I der Industrieemissions-Richtlinie genannten Tätigkeiten sowie andere unmittelbar damit verbundene Tätigkeiten durchgeführt werden, die mit den an diesem Standort durchgeführten Tätigkeiten in einem technischen Zusammenhang stehen und die Auswirkungen auf die Emissionen und die Umweltverschmutzung haben können;
+- 4. (Anm: entfallen mit LGBl. Nr. 41/2014)
+- 5. Wesentliche Änderung: eine Änderung der Beschaffenheit oder der Funktionsweise oder eine Erweiterung einer Anlage, die erhebliche nachteilige Auswirkungen auf den Menschen oder auf die Umwelt haben kann oder für sich genommen einen Schwellenwert nach § 2 Abs. 1 erreicht;
 - 6. Emission: die von Punktquellen oder diffusen Quellen der Anlage ausgehende direkte oder indirekte Freisetzung von Stoffen, Erschütterungen, Wärme oder Lärm in die Luft, das Wasser oder den Boden;
 - 7. Emissionsgrenzwert: die im Verhältnis zu bestimmten spezifischen Parametern ausgedrückte Masse, die Konzentration und/oder das Niveau einer Emission, die in einem oder mehreren Zeiträumen nicht überschritten werden darf;
 - 8. Nachbarinnen und Nachbarn: alle Personen, die durch die Errichtung, den Bestand oder den Betrieb einer Anlage gefährdet oder belästigt oder deren Eigentum oder sonstige dingliche Rechte gefährdet werden könnten. Als Nachbarn gelten nicht Personen, die sich vorübergehend in der Nähe der Anlage aufhalten und nicht im Sinn des vorherigen Satzes dinglich berechtigt sind. Als Nachbarn gelten jedoch die Inhaber von Einrichtungen, in denen sich, wie etwa in Beherbergungsbetrieben, Krankenanstalten und Heimen, regelmäßig Personen vorübergehend aufhalten, hinsichtlich des Schutzes dieser Personen und die Erhalter von Schulen hinsichtlich des Schutzes der Schüler, der Lehrer und der sonst in Schulen ständig beschäftigten Personen;
 - 9. Öffentlichkeit: eine oder mehrere natürliche oder juristische Personen und deren Vereinigungen, Organisationen oder Gruppen;
-- 10. Betroffene Öffentlichkeit: die von einer Entscheidung über die Erteilung oder die Aktualisierung einer Genehmigung oder von Genehmigungsauflagen betroffene oder wahrscheinlich betroffene Öffentlichkeit oder die Öffentlichkeit mit einem Interesse daran; Umweltorganisationen im Sinne der Z 9 haben ein derartiges Interesse;
+- 10. Betroffene Öffentlichkeit: die von einer Entscheidung über die Erteilung oder die Aktualisierung einer Genehmigung oder von Genehmigungsauflagen betroffene oder wahrscheinlich betroffene Öffentlichkeit oder die Öffentlichkeit mit einem Interesse daran; Umweltorganisationen im Sinne der Z 11 haben ein derartiges Interesse;
 - 11. Umweltorganisation: ein gemeinnütziger Verein oder eine gemeinnützige Stiftung, die als vorrangigen Zweck gemäß Vereinsstatuten oder Stiftungserklärung den Schutz der Umwelt haben und seit mindestens drei Jahren mit diesem Zweck bestehen und gemäß § 19 Abs. 7 des Umweltverträglichkeitsprüfungsgesetzes 2000 (UVP-G 2000) anerkannt sind, soweit sie im Burgenland zur Ausübung der Parteienrechte befugt sind;
 - 12. Umgebungslärm: jene zu unzumutbaren Belastungen beitragenden Geräusche im Freien, die von menschlichen Aktivitäten verursacht werden und vom Straßenverkehr, vom Eisenbahnverkehr, vom zivilen Luftverkehr oder von Geländen für industrielle Tätigkeit ausgehen. Lärm, der von betroffenen Personen selbst verursacht wird, sowie Lärm innerhalb von Wohnungen, Nachbarschaftslärm, Lärm am Arbeitsplatz, Lärm in Verkehrsmitteln oder Lärm, der auf militärische Tätigkeiten in militärischen Gebieten zurückzuführen ist, ist kein Umgebungslärm;
 - 13. Aktionsplan: ein Plan zur Regelung von Lärmproblemen und von Lärmauswirkungen, erforderlichenfalls einschließlich der Lärmminderung;
-- 14. Strategische Lärmkarte: eine Karte zur Gesamtbewertung der auf verschiedene Lärmquellen zurückzuführenden Lärmbelastung in einem bestimmten Gebiet oder für die Gesamtprognosen für ein solches Gebiet.
+- 14. Strategische Lärmkarte: eine Karte zur Gesamtbewertung der auf verschiedene Lärmquellen zurückzuführenden Lärmbelastung in einem bestimmten Gebiet oder für die Gesamtprognosen für ein solches Gebiet;
+- 15. BVT-Merkblatt: ein aus dem gemäß Art. 13 der Industrieemissions-Richtlinie organisierten Informationsaustausch hervorgehendes Dokument, das für bestimmte Tätigkeiten erstellt wird und insbesondere die angewandten Techniken, die derzeitigen Emissions- und Verbrauchswerte, die für die Festlegung des Standes der Technik sowie der BVT-Schlussfolgerungen berücksichtigten Techniken sowie alle Zukunftstechniken beschreibt, wobei den Kriterien in Anhang III der Industrieemissions-Richtlinie besonders Rechnung getragen wird;
+- 16. BVT-Schlussfolgerungen: ein Dokument, das die Teile eines BVT-Merkblatts mit den Schlussfolgerungen zum Stand der Technik, ihrer Beschreibung, Informationen zur Bewertung ihrer Anwendbarkeit, den mit den besten verfügbaren Techniken assoziierten Emissionswerten, den dazugehörigen Überwachungsmaßnahmen, den dazugehörigen Verbrauchswerten sowie gegebenenfalls einschlägigen Standortsanierungsmaßnahmen enthält;
+- 17. Zukunftstechnik: eine neue Technik für eine industrielle Tätigkeit, die bei gewerblicher Nutzung entweder ein höheres allgemeines Umweltschutzniveau oder zumindest das gleiche Umweltschutzniveau und größere Kostenersparnisse bieten könnte als bestehende beste verfügbare Techniken;
+- 18. Bericht über den Ausgangszustand: Informationen über den Stand der Verschmutzung des Bodens und des Grundwassers durch die relevanten gefährlichen Stoffe; der Bericht enthält die Informationen, die erforderlich sind, um den Stand der Boden- und Grundwasserverschmutzung zu ermitteln, damit ein quantifizierter Vergleich mit dem Zustand bei der Auflassung oder endgültigen Schließung der Anlage vorgenommen werden kann. Der Bericht enthält mindestens:
+  - a) Informationen über die derzeitige Nutzung und - falls verfügbar - über die frühere Nutzung des Anlagengeländes sowie
+  - b) falls verfügbar - bestehende Informationen über Boden- und Grundwassermessungen, die den Zustand zum Zeitpunkt der Erstellung des Berichts widerspiegeln, oder alternativ dazu neue Boden- und Grundwassermessungen bezüglich der Möglichkeit einer Verschmutzung des Bodens und des Grundwassers durch gefährliche Stoffe, die durch die betreffende Anlage verwendet, erzeugt oder freigesetzt werden sollen;
+- 19. Umweltinspektionen: alle Maßnahmen, einschließlich Besichtigung vor Ort, Überwachung der Emissionen und Überprüfung interner Berichte und Folgedokumente, Überprüfung der Eigenüberwachung, Prüfung der angewandten Techniken und der Eignung des Umweltmanagements der Anlage, die von der zuständigen Behörde zur Prüfung und Förderung der Einhaltung der Genehmigung durch die Anlage und gegebenenfalls zur Überwachung ihrer Auswirkungen auf die Umwelt getroffen werden.
 (3) Im Sinne des 3. Abschnitts dieses Gesetzes bedeutet:
 - 1. Betrieb: der gesamte unter der Aufsicht einer Betriebsinhaberin oder eines Betriebsinhabers (Z 2) stehende Bereich, in dem gefährliche Stoffe in einer oder in mehreren technischen Einheiten des Betriebs einschließlich gemeinsamer oder verbundener Infrastrukturen und Tätigkeiten vorhanden sind;
 - 2. Betriebsinhaberin oder Betriebsinhaber: jede natürliche oder juristische Person, die den Betrieb besitzt oder betreibt oder der die ausschlaggebende wirtschaftliche Verfügungsmacht über den technischen Betrieb des Betriebs übertragen worden ist;
@@ -82,7 +103,7 @@ Stand der Technik: der auf den einschlägigen wissenschaftlichen Erkenntnissen b
 - 9. Technische Anlage: eine technische Einheit innerhalb eines Betriebs, in der gefährliche Stoffe hergestellt, verwendet, gehandhabt oder gelagert werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40007522","since":"2007-03-01"} -->
+<!-- {"label":"§ 4","id":"LBG40016346","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
 
 **2. Abschnitt**
 **IPPC-Anlagen**
@@ -99,8 +120,10 @@ Stand der Technik: der auf den einschlägigen wissenschaftlichen Erkenntnissen b
 - 7. Maßnahmen zur Vermeidung oder, sofern dies nicht möglich ist, zur Verminderung der Emissionen;
 - 8. Maßnahmen zur Überwachung der Emissionen;
 - 9. sonstige erforderliche Angaben zur Beurteilung der Voraussetzungen gemäß § 7 Abs. 1;
-- 10. eine Beschreibung der beim Betrieb der Anlage zu erwartenden anfallenden Abfälle und der betrieblichen Vorkehrungen zu deren Vermeidung, Verwertung oder Entsorgung (Abfallwirtschaftskonzept) und
-- 11. die wichtigsten von der Antragstellerin oder dem Antragsteller geprüften Alternativen in einer Übersicht.
+- 10. eine Beschreibung der beim Betrieb der Anlage zu erwartenden Abfälle und der betrieblichen Vorkehrungen zu deren Vermeidung, Vorbereitung, Wiederverwendung, Recycling, Verwertung oder Entsorgung (Abfallwirtschaftskonzept);
+- 11. die wichtigsten von der Antragstellerin oder dem Antragsteller geprüften Alternativen in einer Übersicht;
+- 12. einen Bericht über den Ausgangszustand des Bodens und des Grundwassers, wenn im Rahmen des Betriebs der Anlage relevante gefährliche Stoffe verwendet, erzeugt oder freigesetzt werden und
+- 13. eine allgemein verständliche Zusammenfassung der Angaben gemäß Z 1 bis 12.
 (3) Nicht von Abs. 1 erfasste Änderungen einer vom Geltungsbereich dieses Gesetzes erfassten Anlage, die Auswirkungen auf die Umwelt haben können, sind der Behörde spätestens vier Wochen vor ihrer Ausführung anzuzeigen.
 
 ## § 5
@@ -140,40 +163,53 @@ Stand der Technik: der auf den einschlägigen wissenschaftlichen Erkenntnissen b
 (6) Besondere staatsvertragliche Regelungen bleiben unberührt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40007525","since":"2007-03-01"} -->
+<!-- {"label":"§ 7","id":"LBG40016347","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
 
 **§ 7**
 **Bewilligung, Anzeige der Änderung, Fertigstellung der Anlage**
 (1) Die Bewilligung darf unter Berücksichtigung von § 2 Abs. 5 nur dann erteilt werden, wenn die Anlage so errichtet, betrieben und aufgelassen wird, dass
 - 1. alle geeigneten Vorsorgemaßnahmen gegen Umweltverschmutzungen, insbesondere durch den Einsatz von dem Stand der Technik entsprechenden technologischen Verfahren, Einrichtungen und Betriebsweisen getroffen werden;
 - 2. keine erheblichen Umweltverschmutzungen verursacht werden;
-- 3. der Anfall von Abfällen vermieden oder diese verwertet werden oder, wenn dies aus technischen oder wirtschaftlichen Gründen nicht möglich ist, entsorgt werden, wobei nachteilige Auswirkungen auf die Umwelt nach Möglichkeit zu vermeiden oder zu vermindern sind;
+- 3. der Anfall von Abfällen vermieden wird, andernfalls diese nach dem Stand der Technik zur Wiederverwendung vorbereitet, recycelt oder sonst verwertet werden oder, wenn dies aus technischen oder wirtschaftlichen Gründen nicht möglich ist, entsorgt werden, wobei nachteilige Auswirkungen auf die Umwelt nach Möglichkeit zu vermeiden oder zu vermindern sind;
 - 4. die Energie effizient verwendet wird;
 - 5. die notwendigen Maßnahmen ergriffen werden, um Unfälle zu verhindern und deren Folgen zu begrenzen, und
-- 6. die erforderlichen Maßnahmen getroffen werden, um bei der Auflassung der Anlage die Gefahr einer Umweltverschmutzung zu vermeiden und um einen zufriedenstellenden Zustand des Anlagengeländes herzustellen.
+- 6. die erforderlichen Maßnahmen getroffen werden, um bei der Auflassung der Anlage die Gefahr einer Umweltverschmutzung zu vermeiden und um einen zufriedenstellenden Zustand des Anlagengeländes im Sinne des § 12 herzustellen.
 (2) Der Bewilligungsbescheid hat, wenn dies zur Erreichung der nach Abs. 1 geschützten Interessen erforderlich ist, insbesondere zu enthalten:
-- 1. Emissionsgrenzwerte für Schadstoffe des Anhanges III der IPPC-Richtlinie, die von der Anlage in relevanter Menge emittiert werden können; dabei ist die mögliche Verlagerung der Verschmutzung von einem Medium (Wasser, Luft, Boden) in ein anderes Medium zu berücksichtigen, um so zu einem hohen Schutzniveau der Umwelt insgesamt beizutragen. Gegebenenfalls können diese Emissionsgrenzwerte durch äquivalente Parameter und äquivalente technische Maßnahmen erweitert oder ersetzt werden; die im Bewilligungsbescheid festgelegten Emissionsgrenzwerte und die äquivalenten Parameter und Maßnahmen haben dem Stand der Technik zu entsprechen; hierbei sind die technische Beschaffenheit der betreffenden Behandlungsanlage, ihr Standort und die jeweiligen örtlichen Umweltbedingungen zu berücksichtigen;
-- 2. vorübergehende Ausnahmen von den Anforderungen nach Z 1, sofern ein entsprechender Sanierungsplan vorliegt und durch das Vorhaben insgesamt eine Verminderung der Umweltverschmutzung erreicht wird; der Sanierungsplan hat die Einhaltung der Anforderungen nach Z 1 binnen sechs Monaten sicherzustellen;
-- 3. Anforderungen an die Überwachung der Emissionen (einschließlich der Messmethode, der Messhäufigkeit, der Bewertungsverfahren und der Information der Behörde);
-- 4. geeignete Auflagen zum Schutz des Bodens;
-- 5. Maßnahmen für andere als normale Betriebsbedingungen (wie etwa das Anfahren der Anlage, das unbeabsichtigte Austreten von Stoffen, Störungen oder das Abfahren der Anlage), wenn damit eine Gefahr für die Umwelt verbunden sein könnte;
-- 6. über den Stand der Technik hinausgehende geeignete Auflagen, wenn und soweit dies zur Verhinderung des Überschreitens eines gemeinschaftsrechtlich festgelegten Immissionsgrenzwertes erforderlich ist;
-- 7. geeignete Auflagen zur weitestgehenden Verminderung der weiträumigen oder grenzüberschreitenden Umweltverschmutzung.
-(3) Verfügt der Betreiber einer Anlage über eine Genehmigung zur Emission von Treibhausgasen nach § 4 Emissionszertifikategesetz, BGBl. I Nr. 46/2004, zuletzt geändert durch das Gesetz BGBl. I Nr. 34/2006, entfällt die Festlegung von Emissionsgrenzwerten für direkte Emissionen dieses Gases, es sei denn, dies ist erforderlich um sicherzustellen, dass keine erhebliche lokale Umweltverschmutzung bewirkt wird. Die Behörde hat die Bewilligung zur allgemeinen Einsicht während der Amtsstunden aufzulegen und im Internet auf ihrer Homepage für die Allgemeinheit abrufbar zu halten. Im Amtsblatt für das Land Burgenland ist auf die Auflage bei der Behörde und die Fundstelle im Internet hinzuweisen. Die Kundmachung im Amtsblatt hat auch einen Hinweis auf die erfolgte Beteiligung der Öffentlichkeit nach § 5 zu enthalten.
+- 1. dem Stand der Technik entsprechende Emissionsgrenzwerte für Schadstoffe des Anhanges II der Industrieemissions-Richtlinie und für sonstige Schadstoffe, die von der betreffenden Anlage in relevanter Menge emittiert werden können, wobei die mögliche Verlagerung der Verschmutzung von einem Medium (Wasser, Luft, Boden) in ein anderes zu berücksichtigen ist, um so zu einem hohen Schutzniveau für die Umwelt insgesamt beizutragen. Gegebenenfalls können diese Emissionsgrenzwerte durch dem Stand der Technik entsprechende äquivalente Parameter und äquivalente technische Maßnahmen, die ein gleichwertiges Umweltschutzniveau gewährleisten, erweitert oder ersetzt werden; hierbei sind die technische Beschaffenheit der betreffenden Anlage, ihr Standort und die jeweiligen örtlichen Umweltbedingungen zu berücksichtigen;
+- 2. Anforderungen an die Überwachung der Emissionen (einschließlich der Messmethode, der Messhäufigkeit, der Bewertungsverfahren und des Messortes) und die Vorgabe, dass in den Fällen, in denen § 8 Abs. 3 angewendet wurde, die Ergebnisse der genannten Emissionsüberwachung für die gleichen Zeiträume und Referenzbedingungen verfügbar sind wie für die mit den besten verfügbaren Techniken assoziierten Emissionswerte; die Überwachungsauflagen sind gegebenenfalls auf die in den BVT-Schlussfolgerungen beschriebenen Überwachungsanforderungen zu stützen;
+- 3. angemessene Auflagen zum Schutz des Bodens und des Grundwassers sowie angemessene Anforderungen an die regelmäßige Wartung und die Überwachung der Maßnahmen zur Vermeidung der Verschmutzung des Bodens und des Grundwassers im Sinne des § 134a Wasserrechtsgesetz 1959 - WRG 1959, BGBl. Nr. 215/1959, in der Fassung des Gesetzes BGBl. I Nr. 98/2013;
+- 4. angemessene Anforderungen betreffend die wiederkehrende Überwachung des Bodens und des Grundwassers auf die relevanten gefährlichen Stoffe, die wahrscheinlich vor Ort anzutreffen sind, unter Berücksichtigung möglicher Boden- und Grundwasserverschmutzungen auf dem Gelände der Anlage im Sinne des § 134a Wasserrechtsgesetz 1959 - WRG 1959, BGBl. Nr. 215/1959, in der Fassung des Gesetzes BGBl. I Nr. 98/2013; die wiederkehrende Überwachung hat mindestens alle fünf Jahre für das Grundwasser und mindestens alle zehn Jahre für den Boden zu erfolgen, es sei denn, die Überwachung erfolgt anhand einer systematischen Beurteilung des Verschmutzungsrisikos;
+- 5. Maßnahmen zur Überwachung und Behandlung der in der Anlage anfallenden Abfälle;
+- 6. Maßnahmen für andere als normale Betriebsbedingungen (wie etwa das Anfahren der Anlage, das unbeabsichtigte Austreten von Stoffen, Störungen oder das Abfahren der Anlage), wenn damit eine Gefahr für die Umwelt verbunden sein könnte;
+- 7. über den Stand der Technik hinausgehende geeignete Auflagen, wenn und soweit dies zur Verhinderung des Überschreitens eines unionsrechtlich festgelegten Immissionsgrenzwertes erforderlich ist;
+- 8. geeignete Auflagen zur weitest gehenden Verminderung der weiträumigen oder grenzüberschreitenden Umweltverschmutzung;
+- 9. Bedingungen für die Überprüfung der Einhaltung der Emissionsgrenzwerte, insbesondere eine mindestens jährliche Meldung, oder einen Verweis auf die geltenden anderweitig genannten Anforderungen.
+(3) Verfügt der Betreiber einer Anlage über eine Genehmigung zur Emission von Treibhausgasen nach § 4 Emissionszertifikategesetz, BGBl. I Nr. 46/2004, zuletzt geändert durch das Gesetz BGBl. I Nr. 34/2006, entfällt die Festlegung von Emissionsgrenzwerten für direkte Emissionen dieses Gases, es sei denn, dies ist erforderlich um sicherzustellen, dass keine erhebliche lokale Umweltverschmutzung verursacht wird. Die Behörde hat die Bewilligung zur allgemeinen Einsicht während der Amtsstunden aufzulegen und im Internet auf ihrer Homepage für die Allgemeinheit abrufbar zu halten. Im Amtsblatt für das Land Burgenland ist auf die Auflage bei der Behörde und die Fundstelle im Internet hinzuweisen. Die Kundmachung im Amtsblatt hat auch einen Hinweis auf die erfolgte Beteiligung der Öffentlichkeit nach § 5 zu enthalten.
 (4) Die Anzeige der Änderung einer Anlage nach § 4 Abs. 3 ist, wenn dies zur Erreichung der nach Abs. 1 geschützten Interessen erforderlich ist, von der Behörde unter gleichzeitiger Vorschreibung geeigneter Auflagen zur Wahrung dieser Interessen innerhalb von sechs Wochen mit Bescheid zur Kenntnis zu nehmen. Bedarf das angezeigte Vorhaben jedoch einer Bewilligung nach § 4 Abs. 1, hat die Behörde das Vorhaben innerhalb von sechs Wochen ab Einlangen der vollständigen und ordnungsgemäß belegten Anzeige mit Bescheid zu untersagen. Das angezeigte Vorhaben gilt jedenfalls als genehmigt, wenn nicht binnen sechs Wochen der Bescheid zur Kenntnisnahme oder zur Untersagung erlassen wird.
 (5) Die Fertigstellung der Anlage ist der Behörde vor der Inbetriebnahme von der Betreiberin oder dem Betreiber anzuzeigen. Die Behörde hat die Anlage darauf zu prüfen, ob sie der Bewilligung entspricht, und darüber einen Bescheid zu erlassen. Im Überprüfungsbescheid ist die Beseitigung festgestellter Abweichungen aufzutragen. Geringfügige Abweichungen, die den Anforderungen des § 7 nicht widersprechen, können jedoch mit Bescheid genehmigt werden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40007526","since":"2007-03-01"} -->
+<!-- {"label":"§ 8","id":"LBG40016348","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
 
 **§ 8**
 **Emissionsgrenzwerte für Schadstoffe**
 (1) Emissionsgrenzwerte sind jedenfalls für jene in der Anlage angeführten Schadstoffe festzulegen, die von der Anlage in relevanter Menge emittiert werden können. Diese Emissionsgrenzwerte dürfen auch für bestimmte Gruppen oder Kategorien von Schadstoffen festgelegt werden.
 (2) Die Emissionsgrenzwerte für Schadstoffe gelten an jenem Punkt der Anlage, an dem die Emissionen die Anlage verlassen, wobei eine etwaige Verdünnung bei der Festsetzung der Grenzwerte nicht zu berücksichtigen ist.
+(2a) Die Behörde hat gemäß § 7 Abs. 2 Z 1 Emissionsgrenzwerte in Genehmigungen festzulegen, mit denen sichergestellt wird, dass die Emissionen unter normalen Betriebsbedingungen die mit den besten verfügbaren Techniken assoziierten Emissionswerte der BVT-Schlussfolgerungen gemäß § 8a nicht überschreiten. Diese Emissionsgrenzwerte werden für die gleichen oder kürzeren Zeiträume und unter denselben Referenzbedingungen ausgedrückt wie die mit den besten verfügbaren Techniken assoziierten Emissionswerte. Die Behörde kann Emissionsgrenzwerte festlegen, die in Bezug auf Werte, Zeiträume und Referenzbedingungen abweichen. Werden Abweichungen festgelegt, so hat die Behörde mindestens jährlich die Ergebnisse der Emissionsüberwachung zu bewerten, um sicherzustellen, dass die Emissionen unter normalen Betriebsbedingungen die mit den besten verfügbaren Techniken assoziierten Emissionswerte nicht überschritten haben.
+(2b) Abweichend von Abs. 2a kann die Behörde unbeschadet der anzuwendenden Vorschriften auf Antrag der Inhaberin oder des Inhabers einer Anlage in besonderen Fällen weniger strenge Grenzwerte festlegen, wenn eine Bewertung ergibt, dass die Erreichung der mit den besten verfügbaren Techniken assoziierten Emissionswerte entsprechend der Beschreibung in den BVT-Schlussfolgerungen auf Grund des geografischen Standortes und der lokalen Umweltbedingungen der betroffenen Anlage oder der technischen Merkmale der betroffenen Anlage gemessen am Umweltnutzen zu unverhältnismäßig höheren Kosten führen würde. Das Vorliegen dieser Voraussetzung ist im Antrag darzulegen. Im Bewilligungsbescheid sind die Ergebnisse der Bewertung sowie die Festlegung bestimmter Auflagen zu begründen. Die Behörde führt als Teil jeder Prüfung gemäß § 9 Abs. 5 eine erneute Bewertung durch.
 (3) Bei der indirekten Einleitung von Schadstoffen in das Wasser darf die Wirkung einer Kläranlage bei der Festsetzung der Emissionsgrenzwerte der Anlage berücksichtigt werden, wenn ein insgesamt gleichwertiges Umweltschutzniveau sichergestellt wird und es dadurch nicht zu einer höheren Belastung der Umwelt kommt.
+(4) Die Behörde kann auf Antrag der Inhaberin oder des Inhabers für einen Gesamtzeitraum von höchstens 9 Monaten vorübergehende Abweichungen von den Auflagen gemäß Abs. 2a sowie gemäß § 7 Abs. 1 Z 1 für die Erprobung und Anwendung von Zukunftstechniken genehmigen, sofern nach dem festgelegten Zeitraum die Anwendung der betreffenden Technik beendet wird oder im Rahmen der Tätigkeit mindestens die mit den besten verfügbaren Techniken assoziierten Emissionswerte erreicht werden.
+
+## § 8a
+<!-- {"label":"§ 8a","id":"LBG40016341","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
+
+**§ 8a**
+**Anwendung von BVT-Schlussfolgerungen**
+(1) BVT-Schlussfolgerungen sind als Referenzdokumente für die Erteilung der Bewilligung für Anlagen gemäß § 4 Abs. 1 mit dem Tag der Veröffentlichung im Amtsblatt der Europäischen Union anzuwenden.
+(2) Bis zum Vorliegen von BVT-Schlussfolgerungen gemäß Abs. 1 gelten Schlussfolgerungen zu den besten verfügbaren Techniken aus BVT-Merkblättern, die von der Europäischen Kommission vor dem 6. Jänner 2011 angenommen worden sind, als Referenzdokumente für die Erteilung der Genehmigung für eine Anlage gemäß § 4. Davon ausgenommen sind BVT-Schlussfolgerungen zur Festlegung von Grenzwerten gemäß § 8 Abs. 2a und 2b.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40007527","since":"2007-03-01"} -->
+<!-- {"label":"§ 9","id":"LBG40016349","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
 
 **§ 9**
 **Pflichten der Betreiberin oder des Betreibers, Anpassungsmaßnahmen**
@@ -181,14 +217,50 @@ Stand der Technik: der auf den einschlägigen wissenschaftlichen Erkenntnissen b
 (2) Wer nach diesem Gesetz oder auf Grund darauf beruhender behördlicher Anordnungen verpflichtet ist, Messungen oder andere geeignete Verfahren zur Bestimmung von Emissionen aus seiner Anlage durchzuführen und darüber Aufzeichnungen zu führen, hat diese Aufzeichnungen auf Aufforderung der Behörde in geeigneter Form zu übermitteln, soweit dies zur Erfüllung gemeinschaftsrechtlicher Berichtspflichten erforderlich ist. Betriebs- und Geschäftsgeheimnisse sind zu wahren. Die näheren Anforderungen an die erforderlichen Messungen oder andere geeignete Verfahren zur Bestimmung von Emissionen entsprechend den jeweiligen Arten von Anlagen oder Schadstoffen, an die Art, den Aufbau und die Führung von Aufzeichnungen, an die Berichtszeiträume sowie die Form der Übermittlung sind von der Landesregierung unter Bedachtnahme auf vergleichbare bundesrechtliche Vorschriften durch Verordnung festzulegen.
 (3) Die Betreiberin oder der Betreiber hat ihre oder seine Anlage in Abständen von höchstens fünf Jahren durch akkreditierte Prüf- und/oder Überwachungsstellen oder Ziviltechniker oder Gewerbetreibende, jeweils im Rahmen ihrer Befugnisse, auf die Übereinstimmung mit dem Genehmigungsbescheid und den zugrunde liegenden Rechtsvorschriften überprüfen zu lassen. Das Gutachten über die Durchführung dieser Überprüfung und die Ergebnisse der Überwachung der Emission der Anlage sind der Behörde unaufgefordert vorzulegen. Die Fristen für die Überprüfungen können im Genehmigungsbescheid durch die Behörde verkürzt oder verlängert werden.
 (4) Die Anlagenbetreiberin oder der Anlagenbetreiber hat der Behörde unverzüglich alle Störungen und Unfälle mit erheblichen Umweltauswirkungen zu melden.
-(5) Die Anlagenbetreiberin oder der Anlagenbetreiber hat innerhalb einer Frist von jeweils zehn Jahren ab Errichtung der Anlage zu überprüfen, ob sich der Stand der Technik wesentlich geändert hat und gegebenenfalls unverzüglich die erforderlichen, wirtschaftlich verhältnismäßigen Anpassungsmaßnahmen zu treffen.
-(6) Die im Zuge der Durchführung der Anpassungsmaßnahmen vorzunehmenden Änderungen an der Anlage sind der Behörde zu melden. Stellen diese Änderungen eine wesentliche Änderung dar, ist eine Bewilligung gemäß § 4 Abs. 1 unverzüglich zu beantragen. Bis zum rechtskräftigen Abschluss dieses Verfahrens kann die Anlage entsprechend dem bisherigen Konsens weiter betrieben werden.
-(7) Hat die Anlageninhaberin oder der Anlageninhaber Maßnahmen nach Abs. 5 nicht in ausreichendem Maß getroffen, so hat die Behörde entsprechende Maßnahmen mit Bescheid vorzuschreiben. Zu diesem Zweck hat die Behörde regelmäßig die Bewilligungsauflagen auf ihre Einhaltung und ihre Anpassung an den Stand der Technik zu überprüfen.
-(8) Vor Ablauf der Zehn-Jahres-Frist hat die Behörde entsprechende Maßnahmen mit Bescheid anzuordnen, wenn
-- 1. sich der Stand der Technik wesentlich verändert hat und dadurch eine erhebliche Verminderung der Emissionen ermöglicht wird, ohne unverhältnismäßig hohe Kosten zu verursachen,
-- 2. die Betriebssicherheit des Verfahrens oder der Tätigkeit die Anwendung anderer Techniken erfordert oder
-- 3. die durch die Anlage verursachte Umweltverschmutzung so stark ist, dass neue Emissionsgrenzwerte festgelegt werden müssen.
+(5) Die Inhaberin oder der Inhaber hat innerhalb eines Jahres nach Veröffentlichung von BVT-Schlussfolgerungen zur Haupttätigkeit einer Anlage der Behörde mitzuteilen, ob
+- 1. zur Anpassung der Anlage an den Stand der Technik insbesondere dieser BVT-Schlussfolgerungen eine genehmigungs- oder anzeigepflichtige Änderung nach § 4 und
+- 2. eine Aktualisierung der Genehmigung
+erforderlich sind. Stellt die Anpassung eine genehmigungs- oder anzeigepflichtige Änderung nach § 4 dar, ist an die Behörde der Antrag oder die Anzeige gemäß § 4 mit den erforderlichen Unterlagen und einer Darstellung der Entwicklung des Standes der Technik unverzüglich nach dieser Mitteilung an die Behörde zu übermitteln. Bis zum rechtskräftigen Abschluss eines allfälligen Verfahrens gemäß § 4 Abs. 1 oder 3 kann die Anlage entsprechend dem bisherigen Konsens weiter betrieben werden. In diesem Verfahren gilt § 8 Abs. 4 sinngemäß.
+(6) Auf Verlangen der Behörde hat die Inhaberin oder der Inhaber einer Anlage alle für die Überprüfung der Bewilligungsauflagen erforderlichen Informationen, insbesondere die Ergebnisse der Emissionsüberwachung und sonstige Daten, die einen Vergleich des Betriebs der Anlage mit dem Stand der Technik gemäß den geltenden BVT-Schlussfolgerungen und mit den mit den besten verfügbaren Techniken assoziierten Emissionswerten ermöglichen, zu übermitteln.
+(7) Ergibt die Überprüfung der Behörde, dass die Inhaberin oder der Inhaber einer Anlage Maßnahmen im Sinne des Abs. 5 nicht in ausreichendem Maß getroffen hat oder ist dies im Hinblick auf die Vorschreibung von Emissionsgrenzwerten im Sinne des § 8 erforderlich, so hat die Behörde entsprechende Maßnahmen mit Bescheid vorzuschreiben.
+(7a) Durch die Maßnahmen im Sinne der Abs. 5 bis 7 muss sichergestellt sein, dass die Anlage innerhalb von vier Jahren nach der Veröffentlichung der BVT-Schlussfolgerungen zur Haupttätigkeit der Anlage den Anforderungen im Sinne der Abs. 5 bis 7 entspricht. Wenn die Behörde bei der Anpassung von Bewilligungsauflagen im Sinne dieser Bestimmungen in begründeten Fällen feststellt, dass mehr als vier Jahre ab der Veröffentlichung von BVT-Schlussfolgerungen zur Einführung des Standes der Technik notwendig sind, kann im Genehmigungs- oder Aktualisierungsbescheid ein längerer Zeitraum festgelegt werden, sofern die Voraussetzungen des § 8 Abs. 2b erfüllt sind.
+(7b) Die Inhaberin oder der Inhaber hat regelmäßig, jedenfalls innerhalb von vier Jahren nach der Veröffentlichung der BVT-Schlussfolgerungen zur Haupttätigkeit einer Anlage oder falls durch die Behörde ein anderer Zeitraum festgelegt wurde, innerhalb dieses Zeitraums, die erforderlichen Anpassungsmaßnahmen an den Stand der Technik zu treffen.
+(8) Die Behörde hat zusätzlich entsprechende Maßnahmen mit Bescheid anzuordnen, wenn
+- 1. die Anlage von keinen BVT-Schlussfolgerungen erfasst ist und Entwicklungen des Standes der Technik eine erhebliche Verminderung der Emissionen ermöglichen,
+- 2. die Betriebssicherheit die Anwendung anderer Techniken erfordert,
+- 3. die durch die Anlage verursachte Umweltverschmutzung so stark ist, dass festgelegte Emissionsgrenzwerte überprüft oder neue Emissionsgrenzwerte festgelegt werden müssen oder
+- 4. dies zur Verhinderung des Überschreitens eines neuen oder geänderten unionsrechtlich festgelegten Immissionsgrenzwertes erforderlich ist.
 (9) Würden die nach Abs. 7 oder Abs. 8 vorzuschreibenden Maßnahmen eine Anlage in ihrem Wesen verändern, so hat die Behörde der Anlageninhaberin oder dem Anlageninhaber mit Bescheid aufzutragen, zur Erreichung des hinreichenden Interessenschutzes und der Verminderung der Emissionen nach dem Stand der Technik innerhalb einer dem hiefür erforderlichen Zeitaufwand angemessenen Frist einen Sanierungsplan für die Anlage zur Genehmigung vorzulegen; für diesen Sanierungsplan ist der Grundsatz der wirtschaftlichen Verhältnismäßigkeit (Abs. 1) maßgebend. Im Bescheid, mit dem die Sanierung genehmigt wird, hat die Behörde, erforderlichenfalls unter Vorschreibung bestimmter Auflagen, eine dem Zeitaufwand für die vorgesehenen Sanierungsmaßnahmen entsprechende Frist zur Durchführung der Sanierung festzulegen.
+(10) Hat die Inhaberin oder der Inhaber einer Anlage nach Ablauf der Fristen keine Anpassung an den Stand der Technik gemäß oben genannter Bestimmungen durchgeführt, so hat die Behörde die Schließung der Anlage oder der Anlagenteile, von der oder denen eine Umweltverschmutzung ausgeht, zu verfügen. Die Verfügung ist auf Antrag aufzuheben, wenn die erforderlichen Umsetzungsmaßnahmen abgeschlossen sind.
+
+## § 9a
+<!-- {"label":"§ 9a","id":"LBG40016342","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
+
+**§ 9a**
+**Umweltinspektionen**
+(1) Unbeschadet des § 7 sind Anlagen gemäß § 4 regelmäßigen Umweltinspektionen zu unterziehen.
+(2) Die Landesregierung hat einen Umweltinspektionsplan zu erstellen, der alle in den Anwendungsbereich dieses Gesetzes fallenden Anlagen enthält. Der Umweltinspektionsplan ist regelmäßig zu überprüfen und gegebenenfalls zu aktualisieren.
+(3) Der Umweltinspektionsplan hat zu umfassen:
+- 1. eine allgemeine Bewertung der wichtigen Umweltprobleme,
+- 2. den räumlichen Geltungsbereich des Inspektionsplans,
+- 3. ein Verzeichnis der in den Geltungsbereich des Plans fallenden Anlagen,
+- 4. Verfahren für die Aufstellung von Programmen für routinemäßige Umweltinspektionen gemäß Abs. 4,
+- 5. Verfahren für nicht routinemäßige Umweltinspektionen gemäß Abs. 6 und
+- 6. gegebenenfalls Bestimmungen für die Zusammenarbeit zwischen verschiedenen Inspektionsbehörden.
+(4) Auf Grundlage des Umweltinspektionsplans hat die Behörde regelmäßig Programme für routinemäßige Umweltinspektionen zu erstellen, in denen auch die Häufigkeit der Vor-Ort-Besichtigungen für die verschiedenen Arten von Anlagen angegeben ist. Der Zeitraum zwischen zwei Vor-Ort-Besichtigungen hat sich nach einer systematischen Beurteilung der mit der Anlage verbundenen Umweltrisiken zu richten und darf ein Jahr bei Anlagen der höchsten Risikostufe und drei Jahre bei Anlagen der niedrigsten Risikostufe nicht überschreiten. Wird bei einer Inspektion festgestellt, dass eine Anlage in schwerwiegender Weise gegen den Bewilligungskonsens verstößt, so hat innerhalb der nächsten sechs Monate nach dieser Inspektion eine zusätzliche Vor-Ort-Besichtigung zu erfolgen.
+(5) Die systematische Beurteilung der Umweltrisiken hat sich mindestens auf folgende Kriterien zu stützen:
+- 1. mögliche und tatsächliche Auswirkungen der betreffenden Anlage auf die menschliche Gesundheit und auf die Umwelt unter Berücksichtigung der Emissionswerte und -typen, der Empfindlichkeit der örtlichen Umgebung und des Unfallrisikos,
+- 2. bisherige Einhaltung des Bewilligungskonsenses und
+- 3. Teilnahme der Inhaberin oder des Inhabers einer Anlage am Unionssystem für das Umweltmanagement und die Umweltbetriebsprüfung (EMAS) gemäß der Verordnung (EG) Nr. 1221/2009.
+(6) Nicht routinemäßige Umweltinspektionen müssen durchgeführt werden, um bei Beschwerden wegen ernsthaften Umweltbeeinträchtigungen, bei ernsthaften umweltbezogenen Unfällen und Vorfällen und bei Verstößen gegen die einschlägigen Rechtsvorschriften sobald wie möglich und gegebenenfalls vor Erteilung oder Änderung einer Genehmigung Untersuchungen vorzunehmen sind.
+(7) Nach jeder Vor-Ort-Besichtigung hat die Behörde einen Bericht mit den relevanten Feststellungen bezüglich der Einhaltung des Bewilligungskonsenses durch die betreffende Anlage und Schlussfolgerungen zur etwaigen Notwendigkeit weiterer Maßnahmen zu erstellen. Der Bericht einschließlich einer Zusammenfassung des Berichts ist der betreffenden Inhaberin oder dem betreffenden Inhaber der Anlage binnen zwei Monaten nach der Vor-Ort-Besichtigung zu übermitteln. Gleichzeitig mit der Übermittlung des Berichts ist eine angemessenen Frist zu setzen, innerhalb derer die Inhaberin oder der Inhaber eine Stellungnahme erstatten kann. Die zuständige Behörde hat die Zusammenfassung des Berichts binnen vier Monaten nach der Vor-Ort-Besichtigung im Internet unter www.burgenland.at zu veröffentlichen.
+
+## § 9b
+<!-- {"label":"§ 9b","id":"LBG40016343","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
+
+**§ 9b**
+**Sondervorschriften für Feuerungsanlagen**
+Auf Feuerungsanlagen sind die Bestimmungen des Kapitel III und des Anhangs V der Industrieemissions-Richtlinie anzuwenden.
 
 ## § 10
 <!-- {"label":"§ 10","id":"LBG40007528","since":"2007-03-01"} -->
@@ -213,14 +285,18 @@ Stand der Technik: der auf den einschlägigen wissenschaftlichen Erkenntnissen b
 (4) Durch Abs. 1 bis 3 werden keine subjektiv-öffentlichen Rechte begründet. Die Bestimmungen des 4. Abschnitts werden dadurch nicht berührt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40007530","since":"2007-03-01"} -->
+<!-- {"label":"§ 12","id":"LBG40016350","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
 
 **§ 12**
 **Auflassung**
 (1) Beabsichtigt die Inhaberin oder der Inhaber einer Anlage die Auflassung dieser Anlage oder eines Teiles dieser Anlage, so hat sie oder er die notwendigen Vorkehrungen zur Vermeidung einer von der in Auflassung begriffenen oder aufgelassenen Anlage oder von dem in Auflassung begriffenen oder aufgelassenen Anlagenteil ausgehenden Gefahr einer Umweltverschmutzung zu treffen und Maßnahmen zur Wiederherstellung des vorschriftsmäßigen Zustandes des Anlagengeländes zu setzen.
-(2) Die Anlageninhaberin oder der Anlageninhaber hat den Beginn der Auflassung und die Vorkehrungen anlässlich der Auflassung der Behörde vorher anzuzeigen.
-(3) Reichen die von der Anlageninhaberin oder vom Anlageninhaber angezeigten Vorkehrungen und Maßnahmen nicht aus, um die Gefahr einer Umweltverschmutzung zu vermeiden und den vorschriftsmäßigen Zustand des Anlagengeländes wiederherzustellen oder hat die jeweilige Inhaberin oder der jeweilige Inhaber der in Auflassung begriffenen Anlage oder der Anlage mit dem in Auflassung begriffenen Anlagenteil (auflassende Anlageninhaberin oder auflassender Anlageninhaber) die zur Erreichung dieser Ziele notwendigen Vorkehrungen und Maßnahmen nicht oder nur unvollständig getroffen, so hat die Behörde ihr oder ihm die notwendigen Vorkehrungen und Maßnahmen mit Bescheid aufzutragen.
-(4) Durch einen Wechsel in der Person der auflassenden Anlageninhaberin oder des auflassenden Anlageninhabers wird die Wirksamkeit des bescheidmäßigen Auftrags gemäß Abs. 3 nicht berührt.
+(2) Die Anlageninhaberin oder der Anlageninhaber hat den Beginn der Auflassung und die Vorkehrungen anlässlich der Auflassung der Behörde vorher anzuzeigen. Dieser Anzeige sind anzuschließen:
+- 1. Bei Vorliegen eines Berichts über den Ausgangszustand gemäß § 3 Z 18 eine Bewertung des Standes der Boden- und Grundwasserverschmutzung durch relevante gefährliche Stoffe, die durch die Anlage verwendet, erzeugt oder freigesetzt werden. Wurden durch die Anlage erhebliche Boden- und Grundwasserverschmutzungen mit relevanten gefährlichen Stoffen im Vergleich zu dem im Bericht über den Ausgangszustand angegebenen Zustand verursacht, eine Darstellung der erforderlichen Maßnahmen zur Beseitigung dieser Verschmutzung, um das Gelände in jenen Zustand zurückzuführen.
+- 2. Liegt ein Bericht über den Ausgangszustand gemäß § 3 Z 18 nicht vor, weil die Genehmigung noch nicht gemäß § 10 aktualisiert worden ist oder keine Verpflichtung zur Erstellung besteht, eine Bewertung, ob die Verschmutzung von Boden und Grundwasser auf dem Gelände eine erhebliche Gefährdung der menschlichen Gesundheit oder der Umwelt als Folge der genehmigten Tätigkeiten darstellt. Bei Vorhandensein einer Gefährdung eine Darstellung der erforderlichen Maßnahmen zur Beseitigung, Verhütung, Eindämmung oder Verringerung relevanter gefährlicher Stoffe, damit das Gelände unter Berücksichtigung seiner derzeitigen oder genehmigten künftigen Nutzung keine solche Gefährdung mehr darstellt.
+(2a) Wird eine endgültige Schließung einer Anlage verfügt, trifft die Inhaberin oder den Inhaber der Anlage ebenfalls die Verpflichtung, der Behörde eine Bewertung und erforderlichen falls eine Darstellung der Maßnahmen vorzulegen und diese Maßnahmen durchzuführen.
+(3) Werden von der Inhaberin oder vom Inhaber der Anlage bei der Auflassung oder endgültigen Schließung der Anlage oder eines Anlagenteiles die gemäß Abs. 2 Z 1 erforderliche Bewertung und allenfalls die Darstellung notwendiger Maßnahmen nicht vorgelegt oder die Maßnahmen nicht durchgeführt, so hat die zuständige Behörde bei durch die Tätigkeiten verursachten erheblichen Boden- und Grundwasserverschmutzungen mit relevanten gefährlichen Stoffen im Vergleich zu dem im Bericht über den Ausgangszustand angegebenen Zustand die erforderlichen Maßnahmen zur Beseitigung, dieser Verschmutzung mit Bescheid aufzutragen, um das Gelände in jenen Zustand zurückzuführen. Der Bescheid ist sofort vollstreckbar.
+(3a) Werden von der Inhaberin oder vom Inhaber der Anlage bei der Auflassung oder endgültigen Schließung der Anlage oder eines Anlagenteiles die gemäß Abs. 2 Z 2 erforderliche Bewertung und allenfalls die Darstellung notwendiger Maßnahmen nicht vorgelegt oder die Maßnahmen nicht durchgeführt, so hat die zuständige Behörde bei einer durch die Tätigkeiten verursachten erheblichen Gefährdung der menschlichen Gesundheit oder der Umwelt die erforderlichen Maßnahmen zur Beseitigung, Verhütung, Eindämmung oder Verringerung relevanter gefährlicher Stoffe mit Bescheid aufzutragen, damit das Gelände unter Berücksichtigung seiner derzeitigen oder genehmigten künftigen Nutzung keine solche Gefährdung mehr darstellt. Der Bescheid ist sofort vollstreckbar.
+(4) Durch einen Wechsel in der Person der auflassenden Anlageninhaberin oder des auflassenden Anlageninhabers wird die Wirksamkeit des bescheidmäßigen Auftrags gemäß Abs. 3 oder 3a nicht berührt.
 
 ## § 13
 <!-- {"label":"§ 13","id":"LBG40007531","since":"2007-03-01"} -->
@@ -456,13 +532,13 @@ Begehren auf Mitteilungen und Mitteilungen von Umweltinformationen nach diesem L
 Die Umweltinformationen nach diesem Landesgesetz sind soweit im eigenen Wirkungsbereich der Gemeinden zu besorgen, als diese landesgesetzlich übertragene Aufgaben im Bereich des Umweltschutzes im Rahmen des eigenen Wirkungsbereiches wahrnehmen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG40015614","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 27","id":"LBG40016351","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
 
 **5. Abschnitt**
 **Gemeinsame Bestimmungen für den 2. und 3. Abschnitt**
 **§ 27**
 **Behörde**
-(1) Die zuständige Behörde im Sinne des 2. und 3. Abschnitts dieses Gesetzes ist die Bezirksverwaltungsbehörde.
+(1) Die zuständige Behörde im Sinne des 2. und 3. Abschnitts dieses Gesetzes ist, soweit dieses Gesetz nichts anderes bestimmt, die Bezirksverwaltungsbehörde.
 (2) Bedarf eine Anlage oder ein Betrieb auch einer Bewilligung nach Burgenländischen Landesgesetzen, in denen die Landesregierung als sachlich und örtlich zuständige Behörde normiert ist, ist die Behörde im Sinne des 2. und 3. Abschnitts dieses Gesetzes die Landesregierung.
 (3) Die Behörde hat das Verfahren sowie die Vorschreibung von Auflagen, Befristungen und Bedingungen mit den anderen zuständigen Behörden zu koordinieren, wenn nach anderen Rechtsvorschriften für die Errichtung, den Betrieb oder die Auflassung einer Anlage im Sinne des § 3 Abs. 2 Z 3 oder eines Betriebs im Sinne des § 3 Abs. 3 Z 1 eine Genehmigung, eine Bewilligung oder ein sonstiger Bescheid oder eine Anzeige erforderlich ist.
 
@@ -476,7 +552,7 @@ Die Umweltinformationen nach diesem Landesgesetz sind soweit im eigenen Wirkungs
 (3) Die Inhaberin oder der Inhaber einer Anlage im Sinne des § 3 Abs. 2 Z 3 oder eines Betriebs im Sinne des § 3 Abs. 3 Z 1 hat der Behörde unverzüglich alle Störungen und Unfälle mit erheblichen Umweltauswirkungen zu melden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG40015616","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 29","id":"LBG40016352","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
 
 **§ 29**
 **Strafbestimmungen**
@@ -486,7 +562,7 @@ Die Umweltinformationen nach diesem Landesgesetz sind soweit im eigenen Wirkungs
 - 3. Vorhaben abweichend von Bewilligungen gemäß § 7 Abs. 1 oder behördlichen Kenntnisnahmen gemäß § 7 Abs. 4, die auf Grund dieses Gesetzes erteilt worden sind, ausführt;
 - 4. die in Entscheidungen, die auf Grund des 2. Abschnitts dieses Gesetzes ergangen sind, enthaltenen Aufträge nicht befolgt;
 - 5. entgegen § 12 Abs. 2 der Behörde die Auflassung einer Anlage nicht entsprechend anzeigt;
-- 6. gegen die Pflichten aus § 9 Abs. 1 und § 28 Abs. 1 und 3 verstößt;
+- 6. gegen die Pflichten aus § 9 Abs. 1, 5 und 7 und § 28 Abs. 1 und 3 verstößt;
 - 7. entgegen § 13 Abs. 1 nicht alle nach dem Stand der Technik notwendigen Maßnahmen ergreift, um schwere Unfälle zu verhüten und deren Folgen für Mensch und Umwelt zu begrenzen;
 - 8. entgegen § 13 Abs. 2 der Behörde nicht fristgerecht Mitteilung macht;
 - 9. entgegen § 13 Abs. 3 Mitteilungen an die Behörde unterlässt oder diese nicht aktualisiert;
@@ -499,36 +575,39 @@ Die Umweltinformationen nach diesem Landesgesetz sind soweit im eigenen Wirkungs
 (2) Für den Fall der Uneinbringlichkeit einer verhängten Geldstrafe ist eine Ersatzfreiheitsstrafe von bis zu vier Wochen zu verhängen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG40007548","since":"2007-03-01"} -->
+<!-- {"label":"§ 30","id":"LBG40016353","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
 
 **6. Abschnitt**
 **Übergangsbestimmungen, Umsetzungshinweise**
 **§ 30**
 **Übergangsbestimmungen für Anlagen nach dem 2. Abschnitt**
-(1) Die vor In-Kraft-Treten des Bgld. IAG, LGBl. Nr. 65/2005, bestehenden Anlagen müssen den Anforderungen des § 7 bis spätestens 31. Oktober 2007 entsprechen. Die Betreiberin oder der Betreiber einer solchen Anlage hat der Behörde bis spätestens 31. Mai 2007 jene Maßnahmen mitzuteilen, die sie oder er getroffen hat oder spätestens bis 31. Oktober 2007 treffen wird, um die Anforderungen des § 7 zu erfüllen.
+(1) Die vor Inkrafttreten des Bgld. IAG, LGBl. Nr. 65/2005, bestehenden Anlagen müssen den Anforderungen des § 7 bis spätestens 31. Oktober 2007 entsprechen. Die Betreiberin oder der Betreiber einer solchen Anlage hat der Behörde bis spätestens 31. Mai 2007 jene Maßnahmen mitzuteilen, die sie oder er getroffen hat oder spätestens bis 31. Oktober 2007 treffen wird, um die Anforderungen des § 7 zu erfüllen.
 (2) Reichen die von der Betreiberin oder vom Betreiber der Anlage mitgeteilten Anpassungsmaßnahmen zur Erfüllung der Anforderungen des § 7 aus, so hat dies die Behörde mit Bescheid festzustellen. Entsprechen die mitgeteilten Anpassungsmaßnahmen nicht den Anforderungen des § 7, so hat die Behörde die entsprechenden Maßnahmen mit Bescheid anzuordnen. § 9 gilt sinngemäß.
 (3) Sollte eine entsprechende Mitteilung gemäß Abs. 1 nach § 5 des Bgld. IAG, LGBl. Nr. 65/2005, erfolgt sein und noch kein diesbezüglicher Bescheid ergangen sein, so hat die Betreiberin oder der Betreiber einer Anlage eine Ergänzung der Mitteilung entsprechend den Anforderungen des § 7 dieses Gesetzes vorzunehmen.
+(4) Anlagen gemäß § 2 Abs. 1, die vor Ablauf des 7. Jänner 2013 rechtskräftig bewilligt worden sind oder für die am 7. Jänner 2013 ein Bewilligungsverfahren anhängig war und die spätestens am 7. Jänner 2014 in Betrieb genommen wurden, sind im Rahmen der dem 7. Jänner 2014 folgenden nächsten Anpassung der Anlage im Sinne des § 9 erforderlichenfalls an den in den BVT-Schlussfolgerungen enthaltenen Stand der Technik anzupassen.
+(5) Werden in einer Anlage im Sinne der Z 1 relevante gefährliche Stoffe verwendet, erzeugt oder freigesetzt, hat die Inhaberin oder der Inhaber der Anlage im Hinblick auf eine mögliche Verschmutzung des Bodens und des Grundwassers auf dem Gelände der Anlage mit der dem 7. Jänner 2014 folgenden nächsten Anpassung der Anlage im Sinne des § 9 einen Bericht über den Ausgangszustand zu erstellen und diesen der Behörde vorzulegen.
+(6) Hinsichtlich zum Zeitpunkt des Inkrafttretens der Novelle LGBl. Nr. 41/2014 bereits veröffentlichter BVT-Schlussfolgerungen beginnt die Jahresfrist im Sinne des § 9 Abs. 5 mit dem Tag des Inkrafttretens dieses Gesetzes zu laufen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40007549","since":"2007-03-01"} -->
+<!-- {"label":"§ 31","id":"LBG40016354","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
 
 **§ 31**
 **Übergangsbestimmungen für Betriebe nach dem 3. Abschnitt**
-(1) Die Inhaberin oder der Inhaber eines zum Zeitpunkt des In-Kraft-Tretens dieses Gesetzes nach den bisher geltenden Rechtsvorschriften bestehenden, unter § 2 Abs. 2 fallenden Betriebs hat der Behörde bis spätestens drei Monate nach dem In-Kraft-Treten dieses Gesetzes die zur Erfüllung des § 13 Abs. 2 erforderlichen Angaben zu übermitteln.
-(2) Die Inhaberin oder der Inhaber eines zum Zeitpunkt des In-Kraft-Tretens dieses Gesetzes nach den bisher geltenden Rechtsvorschriften bestehenden, unter § 2 Abs. 2 Z 1 fallenden Betriebs hat innerhalb von sechs Monaten nach In-Kraft-Treten dieses Gesetzes der Behörde ein Sicherheitskonzept (§ 14 Abs. 1 und 2) zu übermitteln.
-(3) Die Inhaberin oder der Inhaber eines zum Zeitpunkt des In-Kraft-Tretens dieses Gesetzes nach den bisher geltenden Rechtsvorschriften bestehenden, unter § 2 Abs. 2 Z 2 fallenden Betriebs hat innerhalb von sechs Monaten nach In-Kraft-Treten dieses Gesetzes der Behörde einen Sicherheitsbericht (§ 14 Abs. 3) zu übermitteln.
-(4) Die Inhaberin oder der Inhaber eines zum Zeitpunkt des In-Kraft-Tretens dieses Gesetzes nach den bisher geltenden Rechtsvorschriften bestehenden, unter § 2 Abs. 2 Z 2 fallenden Betriebs hat innerhalb von sechs Monaten nach In-Kraft-Treten dieses Gesetzes der Behörde einen internen Notfallplan im Sinn des § 14 Abs. 6 anzuzeigen und auf Verlangen vorzulegen.
-(5) Bis zum In-Kraft-Treten einer Verordnung auf Grund des § 14 Abs. 9 Z 1 hat das Sicherheitskonzept (§ 14 Abs. 2) aus einer Darstellung der Gesamtziele und allgemeinen Grundsätze der Betriebsinhaberin oder des Betriebsinhabers zur Verhütung schwerer Unfälle und zur Begrenzung der Folgen schwerer Unfälle zu bestehen. Diese Unterlagen hat die Inhaberin oder der Inhaber eines vom ersten Satz erfassten Betriebs gemäß § 2 Abs. 2 Z 1 innerhalb von sechs Monaten nach In-Kraft-Treten der Verordnung auf Grund des § 14 Abs. 9 Z 1 um jene Angaben zu ergänzen, die nach dieser Verordnung für das Sicherheitskonzept notwendig sind, aber von der Darstellung im Sinne des ersten Satzes nicht erfasst sind.
-(6) Bis zum In-Kraft-Treten einer Verordnung auf Grund des § 14 Abs. 9 Z 2 hat der Sicherheitsbericht (§ 14 Abs. 3) aus einem Sicherheitskonzept im Sinne des § 14 Abs. 2 sowie einer Beschreibung der wichtigsten Tätigkeiten und Produktionen, der sicherheitsrelevanten Betriebsteile, der Ursachen möglicher schwerer Unfälle sowie der Voraussetzungen, unter denen ein schwerer Unfall eintreten kann, sowie der zur Verhütung eines schweren Unfalls vorgesehenen Maßnahmen zu bestehen. Diese Unterlagen hat die Inhaberin oder der Inhaber eines vom ersten Satz erfassten Betriebs gemäß § 2 Abs. 2 Z 2 innerhalb eines Jahres nach In-Kraft-Treten der Verordnung auf Grund des § 14 Abs. 9 Z 2 um jene Angaben zu ergänzen, die nach dieser Verordnung für den Sicherheitsbericht notwendig sind, aber von der Darstellung im Sinne des ersten Satzes nicht erfasst sind.
+(1) Die Inhaberin oder der Inhaber eines zum Zeitpunkt des In-Kraft-Tretens dieses Gesetzes nach den bisher geltenden Rechtsvorschriften bestehenden, unter § 2 Abs. 2 fallenden Betriebs hat der Behörde bis spätestens drei Monate nach dem Inkrafttreten dieses Gesetzes die zur Erfüllung des § 13 Abs. 2 erforderlichen Angaben zu übermitteln.
+(2) Die Inhaberin oder der Inhaber eines zum Zeitpunkt des In-Kraft-Tretens dieses Gesetzes nach den bisher geltenden Rechtsvorschriften bestehenden, unter § 2 Abs. 2 Z 1 fallenden Betriebs hat innerhalb von sechs Monaten nach Inkrafttreten dieses Gesetzes der Behörde ein Sicherheitskonzept (§ 14 Abs. 1 und 2) zu übermitteln.
+(3) Die Inhaberin oder der Inhaber eines zum Zeitpunkt des In-Kraft-Tretens dieses Gesetzes nach den bisher geltenden Rechtsvorschriften bestehenden, unter § 2 Abs. 2 Z 2 fallenden Betriebs hat innerhalb von sechs Monaten nach Inkrafttreten dieses Gesetzes der Behörde einen Sicherheitsbericht (§ 14 Abs. 3) zu übermitteln.
+(4) Die Inhaberin oder der Inhaber eines zum Zeitpunkt des In-Kraft-Tretens dieses Gesetzes nach den bisher geltenden Rechtsvorschriften bestehenden, unter § 2 Abs. 2 Z 2 fallenden Betriebs hat innerhalb von sechs Monaten nach Inkrafttreten dieses Gesetzes der Behörde einen internen Notfallplan im Sinn des § 14 Abs. 6 anzuzeigen und auf Verlangen vorzulegen.
+(5) Bis zum Inkrafttreten einer Verordnung auf Grund des § 14 Abs. 9 Z 1 hat das Sicherheitskonzept (§ 14 Abs. 2) aus einer Darstellung der Gesamtziele und allgemeinen Grundsätze der Betriebsinhaberin oder des Betriebsinhabers zur Verhütung schwerer Unfälle und zur Begrenzung der Folgen schwerer Unfälle zu bestehen. Diese Unterlagen hat die Inhaberin oder der Inhaber eines vom ersten Satz erfassten Betriebs gemäß § 2 Abs. 2 Z 1 innerhalb von sechs Monaten nach Inkrafttreten der Verordnung auf Grund des § 14 Abs. 9 Z 1 um jene Angaben zu ergänzen, die nach dieser Verordnung für das Sicherheitskonzept notwendig sind, aber von der Darstellung im Sinne des ersten Satzes nicht erfasst sind.
+(6) Bis zum Inkrafttreten einer Verordnung auf Grund des § 14 Abs. 9 Z 2 hat der Sicherheitsbericht (§ 14 Abs. 3) aus einem Sicherheitskonzept im Sinne des § 14 Abs. 2 sowie einer Beschreibung der wichtigsten Tätigkeiten und Produktionen, der sicherheitsrelevanten Betriebsteile, der Ursachen möglicher schwerer Unfälle sowie der Voraussetzungen, unter denen ein schwerer Unfall eintreten kann, sowie der zur Verhütung eines schweren Unfalls vorgesehenen Maßnahmen zu bestehen. Diese Unterlagen hat die Inhaberin oder der Inhaber eines vom ersten Satz erfassten Betriebs gemäß § 2 Abs. 2 Z 2 innerhalb eines Jahres nach Inkrafttreten der Verordnung auf Grund des § 14 Abs. 9 Z 2 um jene Angaben zu ergänzen, die nach dieser Verordnung für den Sicherheitsbericht notwendig sind, aber von der Darstellung im Sinne des ersten Satzes nicht erfasst sind.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40007550","since":"2007-03-01"} -->
+<!-- {"label":"§ 32","id":"LBG40016355","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
 
 **§ 32**
 **Umsetzungshinweise**
 Durch dieses Gesetz werden folgende Richtlinien der Europäischen Gemeinschaften umgesetzt:
-- 1. Richtlinie 1996/61/EG über die integrierte Vermeidung und Verminderung der Umweltverschmutzung, ABl. Nr. L 257 vom 10. 10. 1996 S. 26, zuletzt geändert durch die Verordnung (EG) Nr. 166/2006 vom 18. 01. 2006, ABl. Nr. L 033 vom 04. 02. 2006 S. 1;
-- 2. Richtlinie 1996/82/EG zur Beherrschung der Gefahren bei schweren Unfällen mit gefährlichen Stoffen, ABl. Nr. L 010 vom 14. 01. 1997 S. 13;
+- 1. Richtlinie 2010/75/EU über Industrieemissionen, ABl. Nr. L 334 vom 17.12.2010 S. 17;
+- 2. Richtlinie 1996/82/EG zur Beherrschung der Gefahren bei schweren Unfällen mit gefährlichen Stoffen, ABl. Nr. L 010 vom 14. 01. 1997 S. 13, in der Fassung der Richtlinie 2012/18/EU, ABl. Nr. L 197 vom 27.07.2012;
 - 3. Richtlinie 2003/35/EG über die Beteiligung der Öffentlichkeit bei der Ausarbeitung bestimmter umweltbezogener Pläne und Programme und zur Änderung der Richtlinien 85/337/EWG und 96/61/EG des Rates in Bezug auf die Öffentlichkeitsbeteiligung und den Zugang zu Gerichten, ABl. Nr. L 156 vom 25. 06. 2003 S. 17, zuletzt geändert durch die Verordnung (EG) Nr. 166/2006 vom 18. 01. 2006, ABl. Nr. L 033 vom 04. 02. 2006 S. 1;
 - 4. Richtlinie 2003/87/EG über ein System für den Handel mit Treibhausgasemissionszertifikaten in der Gemeinschaft und zur Änderung der Richtlinie 96/61/EG des Rates, ABl. Nr. L 275 vom 25. 10. 2003 S. 32, zuletzt geändert durch die Verordnung (EG) Nr. 166/2006 vom 18. 01. 2006, ABl. Nr. L 033 vom 04. 02. 2006 S. 1;
 - 5. Richtlinie 2002/49/EG über die Bewertung und Bekämpfung von Umgebungslärm, ABl. Nr. L 189 vom 18. 07. 2002 S. 12;
@@ -538,23 +617,22 @@ Durch dieses Gesetz werden folgende Richtlinien der Europäischen Gemeinschaften
 S. 26.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40015617","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 33","id":"LBG40016356","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
 
 **§ 33**
-**In-Kraft-Treten, Außer-Kraft-Treten**
+**Inkrafttreten, Außerkrafttreten**
 (1) Dieses Gesetz tritt mit dem der Kundmachung folgenden Monatsersten in Kraft.
-(2) Mit In-Kraft-Treten dieses Gesetzes treten folgende landesgesetzliche Rechtsvorschriften außer Kraft:
+(2) Mit Inkrafttreten dieses Gesetzes treten folgende landesgesetzliche Rechtsvorschriften außer Kraft:
 - 1. Gesetz über integrierte Vermeidung und Verminderung der Umweltverschmutzung (Burgenländisches IPPC-Anlagengesetz - Bgld. IAG), LGBl. Nr. 65/2005;
 - 2. Gesetz über den Zugang zu Informationen über die Umwelt (Burgenländisches Umweltinformationsgesetz 2001 - Bgld. UIG - 2001), LGBl. Nr. 30.
 (3) § 22 Abs. 2 und 3, § 28 Abs. 1 und § 29 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfallen § 22 Abs. 4 bis 6 sowie § 27 Abs. 4.
+(4) Das Inhaltsverzeichnis, §§ 2, 2a, 3 Abs. 1 und 2, § 4 Abs. 2, § 7 Abs. 1, 2 und 3, § 8 Abs. 2a, 2b und 4, §§ 8a, 9 Abs. 10, §§ 9a, 9b, 12 Abs. 2 bis 4, § 27 Abs. 1, § 29 Abs. 1, § 30 Abs. 1 und 4 bis 6, §§ 31, 32, die Überschrift zu § 33, § 33 Abs. 2 sowie die Anhänge 1, 2 und 3 in der Fassung des Gesetzes LGBl. Nr. 41/2014 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen § 2 Abs. 5 und § 3 Abs. 2 Z 4.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40007552","since":"2007-03-01"} -->
+<!-- {"label":"Anl. 1","id":"LBG40016357","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
 
 **Anhang 1**
-Verzeichnis der jedenfalls zu berücksichtigenden Schadstoffe,
-sofern sie für die Festlegung der Emissionsgrenzwerte
-von Bedeutung sind
+**Verzeichnis der jedenfalls zu berücksichtigenden Schadstoffe, sofern sie für die Festlegung der Emissionsgrenzwerte von Bedeutung sind**
 **LUFT**
 - 1. Schwefeloxide und sonstige Schwefelverbindungen
 - 2. Stickoxide und sonstige Stickstoffverbindungen
@@ -582,9 +660,10 @@ von Bedeutung sind
 - 10. Schwebestoffe
 - 11. Stoffe, die zur Eutrophierung beitragen (insbesondere Nitrate und Phosphate)
 - 12. Stoffe, die sich ungünstig auf den Sauerstoffgehalt auswirken (und sich mittels Parametern wie BSB und CSB messen lassen)
+- 13. Stoffe die in Anhang X der Richtlinie 2000/60/EG aufgeführt sind
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"LBG40007553","since":"2007-03-01"} -->
+<!-- {"label":"Anl. 2","id":"LBG40016358","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
 
 **Anhang 2**
 **Stoffliste zum 3. Abschnitt**
@@ -642,7 +721,7 @@ Fällt ein in Teil 1 genannter Stoff oder eine in Teil 1 genannte Zubereitung od
 | 27 | Schwefeltrioxid | 15 | 75 |
 | 28 | Polychlordibenzofurane und Polychlordibenzodioxine (einschließlich TCDD), in TCDD-Äquivalenten berechnet | 0,001 |
 | 29 | Folgende krebserzeugende Stoffe bei einer Konzentration von über 5 Gewichtsprozent: 4Aminobiphenyl und/oder seine Salze, Benzotrichlorid, Benzidin und/oder seine Salze, Bis(chlormethyl)ether, Chlormethylmethylether, 1,2Dibromethan, Diethylsulfat, Diemethylsulfat, Dimethyl-carbamoylchlorid, 1,2Dibrom3chlorpropan, 1,2Dimethylhydrazin, Dimethylnitrosamin, Hexamethylphosphortriamid, Hydrazin, 2Naphthylamin und/oder seine Salze, 4Nitrodiphenyl und 1,3Propan-sulton | 0,5 | 2 |
-| 30 | Erdölerzeugnisse: a) Ottokraftstoffe und Naphtha, b) Kerosin (einschließlich Flugturbinen- kraftstoffe), c) Gasöle (einschließlich Dieselkraftstoffe, leichtes Heizöl und Gasölmischströme) | 2 500 | 25 000 |
+| 30 | Erdölerzeugnisse: a) Ottokraftstoffe und Naphtha, b) Kerosin (einschließlich Flugturbinen- kraftstoffe), c) Gasöle (einschließlich Dieselkraftstoffe, leichtes Heizöl und Gasölmischströme) d) Schweröle | 2 500 | 25 000 |
 **Anmerkungen zu Teil 1:**
 **Zu Z 1.1:**
 Gilt für Düngemittel, die zu einer selbstunterhaltenden Zersetzung fähig sind; dies sind Ammoniumnitrat-Mischdünger/Volldünger, bei denen der von Ammoniumnitrat abgeleitete Stickstoffgehalt
@@ -706,11 +785,10 @@ Leicht entzündliche Stoffe und Zubereitungen im Sinne der Z 8 sind leicht entz�
 Hochentzündliche Stoffe und Zubereitungen im Sinne der Z 9 sind Gase und Flüssigkeiten, die einen Flammpunkt unter 0° C haben und deren Siedepunkt (bzw. Anfangssiedepunkt im Falle eines Siedebereichs) bei Normaldruck höchstens 35° C beträgt (Gefahrenhinweis R 12 erster Gedankenstrich) und Gase, die bei Normaldruck in Kontakt mit Luft und Umgebungstemperatur entzündlich sind (Gefahrenhinweis R 12 zweiter Gedankenstrich) und die sich in einem gasförmigen oder überkritischen Zustand befinden, und entzündliche und leicht entzündliche flüssige Stoffe und Zubereitungen, die auf einer Temperatur oberhalb ihres jeweiligen Siedepunkts gehalten werden.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"LBG40007554","since":"2007-03-01"} -->
+<!-- {"label":"Anl. 3","id":"LBG40016359","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
 
 **Anhang 3**
-**Kriterien für die Festlegung des Standes der Technik**
-Bei der Festlegung des Standes der Technik ist unter Beachtung der sich aus einer bestimmten Maßnahme ergebenden Kosten und ihres Nutzens und des Grundsatzes der Vorbeugung im Allgemeinen wie auch im Einzelfall Folgendes zu berücksichtigen:
+**Kriterien für die Ermittlung der besten verfügbaren Technik**
 - 1. der Einsatz abfallarmer Technologien;
 - 2. der Einsatz weniger gefährlicher Stoffe;
 - 3. die Förderung der Rückgewinnung und Wiederverwertung der bei den einzelnen Verfahren erzeugten und verwendeten Stoffe und gegebenenfalls der Abfälle;
@@ -718,8 +796,8 @@ Bei der Festlegung des Standes der Technik ist unter Beachtung der sich aus eine
 - 5. Fortschritte in der Technologie und in den wissenschaftlichen Erkenntnissen;
 - 6. die Art, die Auswirkungen und die Menge der jeweiligen Emissionen;
 - 7. die Zeitpunkte der Inbetriebnahme der neuen oder der bestehenden Anlagen;
-- 8. die für die Einführung eines besseren Standes der Technik erforderliche Zeit;
+- 8. die für die Einführung einer besseren verfügbaren Technik erforderliche Zeit;
 - 9. der Verbrauch an Rohstoffen, die Art der bei den einzelnen Verfahren verwendeten Rohstoffe (einschließlich Wasser) sowie die Energieeffizienz;
 - 10. die Notwendigkeit, die nachteiligen Gesamtwirkungen der Emissionen und die Gefahren für die Umwelt soweit wie möglich zu vermeiden oder zu verringern;
 - 11. die Notwendigkeit, Unfällen vorzubeugen und deren Folgen für die Umwelt zu verringern;
-- 12. die von der Kommission nach Art. 16 Abs. 2 der IPPC-Richtlinie sowie die von internationalen Organisationen veröffentlichten Informationen.
+- 12. die von internationalen Organisationen veröffentlichten Informationen.
