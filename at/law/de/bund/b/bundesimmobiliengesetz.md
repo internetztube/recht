@@ -418,7 +418,7 @@ betraut.
 § 48. Die §§ 4 Abs. 4, 16, 17, 19 Abs. 1 und 22 samt Anlagen in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit Ablauf des 31. Dezember 2002 in Kraft.
 
 ## Anl. 1/1
-<!-- {"label":"Anl. 1/1","id":"NOR40071118","since":"2005-12-15","amended_by":"BGBl. I Nr. 144/2005"} -->
+<!-- {"label":"Anl. 1/1","id":"NOR40165366","since":"2014-10-31","amended_by":"BGBl. I Nr. 75/2014"} -->
 
 **ANLAGE A zu Art. 1**
 **IMMOBILIENVERMÖGEN DES BUNDES, DAS IN DAS EIGENTUM DER BUNDESIMMOBILIENGESELLSCHAFT ÜBERTRAGEN WIRD**
@@ -444,7 +444,7 @@ betraut.
 | B | 30012 | Mörbisch am See | 3407 | 610.268 |
 | B | 30014 | Neufeld an der Leitha | 83 | 610.242 |
 | B | 30014 | Neufeld an der Leitha | 291 | 610.142 |
-| B | 30015 | Oggau | 922 | 617.700 | 1 – Gst 4240/6 |
+| B | 30015 | Oggau | 922 | 617.700 | 1 Gst 4240/6 |
 | B | 30018 | Rust | 862 | 610.080 |
 | B | 30027 | Wulkaprodersdorf | 1908 | 610.306 |
 | B | 30109 | Mattersburg | 5 | 610.243 |
@@ -1181,7 +1181,7 @@ betraut.
 | O | 45203 | Linz | 3337 | 647.014 |
 | O | 45203 | Linz | 3342 | 640.060 |
 | O | 45204 | Lustenau | 140 | 647.006 |
-| O | 45204 | Lustenau | 570 | 647.025 | 1 – SF |
+| O | 45204 | Lustenau | 570 | 647.025 | 1 SF |
 | O | 45204 | Lustenau | 1152 | 640.065 |
 | O | 45204 | Lustenau | 1358 | 640.113 |
 | O | 45204 | Lustenau | 1372 | 640.085 |
@@ -1614,7 +1614,7 @@ betraut.
 | St | 63128 | Wetzelsdorf | 2218 | 667.014 |
 | St | 63223 | Gratwein | 822 | 660.276 |
 | St | 63243 | Kirchenviertel | 931 | 667.106 |
-| St | 63262 | Oberpremstätten | 508 | 660.849 |
+| St | 63262 | Oberpremstätten | 508 | 660.849 | 2 |
 | St | 63262 | Oberpremstätten | 534 | 660.849 |
 | St | 63274 | St. Marein am Pickelbach | 591 | 660.418 | WE 64/579 |
 | St | 63286 | Thalerhof | 43 | 667.155 |
@@ -2236,9 +2236,9 @@ betraut.
 | W | 01209 | Ober St. Veit | 510 | 690.191 |
 | W | 01209 | Ober St. Veit | 983 | 690.666 |
 | W | 01209 | Ober St. Veit | 984 | 690.666 |
-| W | 01210 | Penzing | 586 | 690.977 | 9 – AB |
+| W | 01210 | Penzing | 586 | 690.977 | 9 AB |
 | W | 01210 | Penzing | 872 | 690.782 | WE 72/21573 |
-| W | 01210 | Penzing | 1984 | 690.977 | 9 – AB |
+| W | 01210 | Penzing | 1984 | 690.977 | 9 AB |
 | W | 01212 | Schönbrunn | 8 | 698.360 | 1 |
 | W | 01213 | Speising | 544 | 690.175 | 1 |
 | W | 01213 | Speising | 582 | 690.662 | WE 67/2043 |
@@ -2255,7 +2255,7 @@ betraut.
 | W | 01304 | Hetzendorf | 1 | 690.016 |
 | W | 01304 | Hetzendorf | 80 | 690.628 | WE 94/1520 |
 | W | 01305 | Meidling | 1070 | 698.250 | 1 |
-| W | 01306 | Rudolfsheim | 1601 | 690.977 | 9 – AB |
+| W | 01306 | Rudolfsheim | 1601 | 690.977 | 9 AB |
 | W | 01307 | Sechshaus | 43 | 690.199 |
 | W | 01307 | Sechshaus | 350 | 690.736 |
 | W | 01402 | Hernals | 220 | 690.295 |
@@ -2386,7 +2386,7 @@ betraut.
 | W | 01806 | Mauer | 5560 | 690.242 |
 | W | 01806 | Mauer | 5601 | 690.242 |
 | W | 01806 | Mauer | 5973 | 690.242 |
-| W | 02001 | Eisenbahnbuch | 4901 | 690.146 | 8 – S |
+| W | 02001 | Eisenbahnbuch | 4901 | 690.146 | 8 S |
 | W | 11029 | Langenzersdorf | 908 | 690.606 |
 **Anmerkung**
 | 1 | soweit nicht militärisch genutzt (0% bis 100%) |
@@ -2692,13 +2692,12 @@ betraut.
 2 mit Ausnahme jener Teilfläche des Grundstückes Nr. 1086/2 der als „Alpengarten“ bezeichnet wird.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40071120","since":"2005-12-15","amended_by":"BGBl. I Nr. 144/2005"} -->
+<!-- {"label":"Anl. 2","id":"NOR40165367","since":"2014-10-31","amended_by":"BGBl. I Nr. 75/2014"} -->
 
 **ANLAGE B zu Art. 1**
 **HISTORISCHE OBJEKTE**
 **Anlage B**
-(Anm.: Anlage B und Änderungen BGBl. I Nr. 71/2003, BGBl. I Nr. 86/2004 und BGBl. I Nr. 144/2005
-als PDF dokumentiert)
+(Anm.: Anlage B und Änderungen BGBl. I Nr. 71/2003, BGBl. I Nr. 86/2004, BGBl. I Nr. 144/2005 und BGBl. I Nr. 75/2014 als PDF dokumentiert)
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40044046","since":"2003-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
