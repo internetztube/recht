@@ -50,20 +50,20 @@ language_status: "official"
 § 3. Bei Ausübung des Dienstes in einer öffentlichen oder Anstaltsapotheke haben der verantwortliche Leiter und die pharmazeutischen Fachkräfte deutlich sichtbar ein Dienstabzeichen zu tragen; das Dienstabzeichen hat aus einem rot-weiß-roten Emailschild in Wappenform mit abgerundeter Unterseite, von etwa 2 1/2 cm Breite und 3 1/2 cm Länge, verziert durch eine verchromte Äskulap-Schlange im weißen Feld und mit der Aufschrift „Apotheker-Dienstabzeichen“ zu bestehen. Das Dienstabzeichen darf anderen als den im ersten Satz genannten Personen nicht überlassen und von solchen Personen nicht getragen werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40132753","since":"2011-11-11","amended_by":"BGBl. II Nr. 360/2011"} -->
+<!-- {"label":"§ 4","id":"NOR40165374","since":"2014-10-31","amended_by":"BGBl. II Nr. 270/2014"} -->
 
 **Fachliche Ausbildung**
 § 4. (1) Die vorgeschriebene fachliche Ausbildung (§ 5 Abs. 1) hat in geeigneten öffentlichen Apotheken oder Anstaltsapotheken zu erfolgen.
 (2) Ausbildungsverantwortliche/Ausbildungsverantwortlicher ist die/der Apothekenleiterin/ Apothekenleiter. Sie/Er kann mit dieser Aufgabe aber auch eine/einen andere/anderen in dieser Apotheke tätige/tätigen allgemein berufsberechtigte/berufsberechtigten Apothekerin/Apotheker betrauen.
-(3) In einem Betrieb darf jeweils nur eine/ein Aspirantin/Aspirant ausgebildet werden. Die Ausbildung einer/eines zweiten Aspirantin/Aspiranten ist jedoch zulässig, wenn eine/ein Aspirantin/Aspirant ihre/seine Ausbildung unterbrochen hat oder die Ausbildungszeit von der Prüfungskommission gemäß § 15 Abs. 1 verlängert wurde. Zulässig ist auch die Ausbildung von zwei Aspirantinnen/Aspiranten im Halbdienst gemäß § 5 Abs. 2.
+(3) In einem Betrieb darf jeweils nur eine/ein Aspirantin/Aspirant ausgebildet werden. Die Ausbildung einer/eines zweiten Aspirantin/Aspiranten ist jedoch zulässig, wenn eine/ein Aspirantin/Aspirant ihre/seine Ausbildung unterbrochen hat oder die Ausbildungszeit von der Prüfungskommission gemäß § 15 Abs. 1 verlängert wurde. Zulässig ist die Ausbildung von zwei Aspirantinnen/Aspiranten auch dann, wenn mindestens eine/einer von ihnen im Halbdienst gemäß § 5 Abs. 2 ausgebildet wird.
 (4) Die/Der Apothekenleiterin/Apothekenleiter hat die beabsichtigte Aufnahme einer/eines Aspirantin/Aspiranten eine Woche vor Beginn des Ausbildungsverhältnisses der zuständigen Landesgeschäftsstelle der Österreichischen Apothekerkammer unter Bekanntgabe der/des Ausbildungsverantwortlichen zu melden. Die Landesgeschäftsstelle hat binnen einer Woche ab Anmeldung zu prüfen, ob die Apotheke und die/der Ausbildungsverantwortliche zur Ausbildung von Aspirantinnen/Aspiranten geeignet sind und die/den Apothekenleiterin/Apothekenleiter vom Ergebnis ihrer Prüfung in Kenntnis zu setzen. Wenn die Apotheke oder die/der Ausbildungsverantwortliche zur Ausbildung von Aspirantinnen/Aspiranten nicht geeignet ist, hat die Landesgeschäftsstelle dies der Bezirksverwaltungsbehörde und der/dem Apothekenleiterin/Apothekenleiter mitzuteilen. Die Bezirksverwaltungsbehörde hat die Ausbildung zu untersagen, wenn die Apotheke oder die/der in Aussicht genommene Ausbildungsverantwortliche zur Ausbildung nicht geeignet ist.
 (5) Die/Der Apothekenleiterin/Apothekenleiter hat die Aufnahme und den Austritt einer/eines Aspirantin/Aspiranten binnen drei Tagen der Pharmazeutischen Gehaltskasse für Österreich zu melden. Der Meldung der Aufnahme sind die Geburtsurkunde, die Nachweise über die Staatsbürgerschaft und die Erlangung des akademischen Grades einer/eines Magistra/Magisters der Pharmazie bzw. der Bescheid über die Nostrifikation eines entsprechenden ausländischen Studienabschlusses anzuschließen. Die Pharmazeutische Gehaltskasse hat die Daten der zuständigen Landesgeschäftsstelle und der Österreichischen Apothekerkammer zu übermitteln.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40132754","since":"2011-11-11","amended_by":"BGBl. II Nr. 360/2011"} -->
+<!-- {"label":"§ 5","id":"NOR40165375","since":"2014-10-31","amended_by":"BGBl. II Nr. 270/2014"} -->
 
 § 5. (1) Die Ausbildungszeit dauert ein Jahr.
-(2) Der Bundesminister für Gesundheit kann nach Anhörung der Österreichischen Apothekerkammer aus besonders berücksichtigungswürdigen Gründen, wie beispielsweise Betreuung eines Kleinkindes oder längerfristige Pflege eines nahen Angehörigen, die Ausbildung im Halbdienst in der Dauer von zwei Jahren bewilligen. Ein einmaliger Wechsel des Ausbildungsdienstausmaßes ist zulässig.
+(2) Der Bundesminister/Die Bundesministerin für Gesundheit kann nach Anhörung der Österreichischen Apothekerkammer aus besonders berücksichtigungswürdigen Gründen, wie beispielsweise der Betreuung eines Kleinkindes, der längerfristigen Pflege einer/eines nahen Angehörigen oder der Verfassung einer Dissertation, die Ausbildung im Halbdienst in der Dauer von zwei Jahren bewilligen. Ein einmaliger Wechsel des Ausbildungsdienstausmaßes ist zulässig.
 (3) Auf die Ausbildungszeit sind nur Zeiten
 - 1. des gesetzlichen bzw. des kollektivvertraglichen Urlaubs und
 - 2. von Dienstverhinderungen infolge Krankheit oder Unfall bis zu einer Gesamtdauer von vier Wochen
@@ -111,20 +111,20 @@ zulässig.
 (2) Die zuständige Landesgeschäftsstelle der Österreichischen Apothekerkammer hat die/den Aspirantin/Aspiranten und die/den Ausbildungsverantwortliche/Ausbildungsverantwortlichen längstens innerhalb einer Woche schriftlich zu verständigen, ob der Antrag zustimmend zur Kenntnis genommen wird, andernfalls ist der Antrag innerhalb dieser Frist von der Österreichischen Apothekerkammer bescheidmäßig abzuweisen. Ein abweisender Bescheid der Österreichischen Apothekerkammer kann von der/vom Aspirantin/Aspiranten mittels Berufung angefochten werden, über die die Bezirksverwaltungsbehörde entscheidet.(3) Das der Landesgesschäftsstelle der Apothekerkammer kann dem Aspiranten über sein Ansuchen aus besonders berücksichtigungswürdigen Gründen noch vor Ablauf seiner Ausbildungszeit die vorzeitige Ablegung der Prüfung bewilligen; durch diese Bewilligung darf eine Verkürzung der Ausbildungszeit nicht eintreten. Wurde von der Landesgeschäftsstelle der Apothekerkammer die Zulassung zur Prüfung bewilligt, so ist ohne Verzug gleichzeitig mit der dahingehenden Erledigung dem Aspiranten und der/dem Ausbildungsverantwortlichen Zeit und Ort der abzuhaltenden Prüfung mitzuteilen. Keinesfalls darf die Prüfung später als 30 Tage nach Vollendung der Ausbildungszeit angesetzt werden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40132759","since":"2011-11-11","amended_by":"BGBl. II Nr. 360/2011"} -->
+<!-- {"label":"§ 10","id":"NOR40165376","since":"2014-10-31","amended_by":"BGBl. II Nr. 270/2014"} -->
 
 **Prüfungskommission**
 § 10. (1) Die Prüfungskommission besteht aus einer/einem selbständigen oder angestellten Apothekerin/Apotheker als Vorsitzender/Vorsitzendem und aus je einer/einem selbständigen und angestellten Apothekerin/Apotheker als Prüferin/Prüfer. Für jede Landesgeschäftsstelle der Österreichischen Apothekerkammer ist eine ausreichende Zahl an Vorsitzenden und Prüferinnen/Prüfern zu bestellen.
 (2) Die/Der leitende Sanitätsbeamtin/Sanitätsbeamte des Landes oder deren/dessen von ihr/ihm nominierte/r Stellvertreterin/Stellvertreter können der Prüfung zur Überwachung der Ordnungsmäßigkeit des Prüfungsvorgangs beiwohnen.
-(3) Als Ort des praktischen Teiles der Prüfung ist eine öffentliche oder Anstaltsapotheke von der Landesgeschäftsstelle der Apothekerkammer zu bestimmen. Als Ort des mündlichen Teiles der Prüfung kann auch eine andere geeignete Räumlichkeit von der Landesgeschäftsstelle der Apothekerkammer bestimmt werden.
+(3) Als Ort des praktischen Teiles der Prüfung ist eine öffentliche oder Anstaltsapotheke von der Landesgeschäftsstelle der Apothekerkammer zu bestimmen. Als Ort des theoretischen Teiles der Prüfung kann auch eine andere geeignete Räumlichkeit von der Landesgeschäftsstelle der Apothekerkammer bestimmt werden.
 (4) Die Landesgeschäftsstelle der Österreichischen Apothekerkammer ist berechtigt, eine/einen Aspirantin/Aspiranten der Prüfungskommission einer anderen Landesgeschäftsstelle zuzuweisen, falls die/der Aspirantin/Aspirant und die zur Prüfung in Aussicht genommene Landesgeschäftsstelle einer solchen Zuweisung zustimmen. In diesem Fall ist das Ansuchen der Aspirantin/des Aspiranten um Zulassung zur Prüfung der Landesgeschäftsstelle, bei welcher die Prüfung stattfinden soll, zu übermitteln.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12129290","since":"1971-07-01","amended_by":"BGBl. Nr. 221/1971"} -->
+<!-- {"label":"§ 11","id":"NOR40165377","since":"2014-10-31","amended_by":"BGBl. II Nr. 270/2014"} -->
 
-§ 11. (1) Die Fachprüfung für den Apothekerberuf umfaßt einen praktischen und einen mündlichen Teil.
+§ 11. (1) Die Fachprüfung für den Apothekerberuf umfaßt einen praktischen und einen theoretischen Teil.
 (2) Gegenstand des praktischen Teils der Prüfung bildet die pharmazeutische Technik bei der Rezeptur, Defektur, Elaboration und bei der Warenprüfung sowie die Arzneimittelabgabe.
-(3) Gegenstand des mündlichen Teils der Prüfung bilden
+(3) Gegenstand des theoretischen Teils der Prüfung bilden
 - a) das Arzneibuch,
 - b) Kenntnisse der Arzneifertigpräparate und Apothekenwaren,
 - c) die Benützung fachwissenschaftlicher Nachschlagwerke,
@@ -133,12 +133,12 @@ zulässig.
 - f) Grundzüge der Betriebswirtschafts- und Steuerlehre.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12129291","since":"1971-07-01","amended_by":"BGBl. Nr. 221/1971"} -->
+<!-- {"label":"§ 12","id":"NOR40165378","since":"2014-10-31","amended_by":"BGBl. II Nr. 270/2014"} -->
 
 § 12. (1) Bei dem praktischen Teil der Prüfung ist folgender Vorgang einzuhalten:
 - a) der Aspirant hat unter Aufsicht eines Mitgliedes der Prüfungskommission nach vorgelegten Rezepten mindestens eine Arznei herzustellen.
 - b) Der Aspirant hat mindestens ein pharmazeutisches Präparat, welches in der vorgeschriebenen Prüfungsdauer hergestellt werden kann, im Laboratorium zuzubereiten. Hiebei ist auch festzustellen, ob der Aspirant mit den Einrichtungen eines Apothekenlaboratoriums vertraut ist und ob er insbesondere die im Arzneibuch angeordneten Verfahren sowie die darin zur Anwendung vorgeschriebenen Apparate, Einrichtungen und Vorrichtungen ordnungsgemäß zu benützen versteht.
-(2) Beim mündlichen Teil der Prüfung ist folgender Vorgang einzuhalten:
+(2) Beim theoretischen Teil der Prüfung ist folgender Vorgang einzuhalten:
 - a) Der Aspirant hat die Kenntnis der im Arzneibuch enthaltenen Bestimmungen nachzuweisen und darzutun, daß er in der Lage ist, sich des Arzneibuches als Nachschlagewerk zu bedienen.
 - b) Der Aspirant hat an Hand vorgelegter Präparate oder Verschreibungen gegebenenfalls unter Benützung fachwissenschaftlicher Literatur, über deren Zusammensetzung und Wirkungsweise unter Berücksichtigung der Nebenwirkungen, Auskunft zu geben.
 - c) Der Aspirant hat die Fähigkeit nachzuweisen, sich fachwissenschaftlicher Werke zu bedienen.
@@ -147,10 +147,10 @@ zulässig.
 - f) Der Aspirant hat Übersichtskenntnisse über die Grundzüge der Betriebswirtschafts- und Steuerlehre, soweit diese für die ordnungsgemäße Betriebsführung einer Apotheke von Bedeutung sind, nachzuweisen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12129292","since":"1971-07-01","amended_by":"BGBl. Nr. 221/1971"} -->
+<!-- {"label":"§ 13","id":"NOR40165379","since":"2014-10-31","amended_by":"BGBl. II Nr. 270/2014"} -->
 
 § 13. (1) Die praktische Prüfung eines Aspiranten darf in ihrer Gesamtheit nicht mehr als vier Stunden in Anspruch nehmen. Eine Unterbrechung ist zulässig, darf jedoch nicht mehr als eine Stunde betragen.
-(2) Die Gesamtdauer der mündlichen Prüfung eines Aspiranten darf zwei Stunden nicht überschreiten.
+(2) Die Gesamtdauer der theoretischen Prüfung einer/eines Aspirantin/Aspiranten darf drei Stunden nicht überschreiten.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40132760","since":"2011-11-11","amended_by":"BGBl. II Nr. 360/2011"} -->
@@ -187,12 +187,13 @@ zulässig.
 (2) In österreichischen Apotheken tätige allgemein berufsberechtigte Apothekerinnen/Apotheker und auf Grundlage des § 18 tätige Apothekerinnen/Apotheker sind bei der Österreichischen Apothekerkammer und bei der Pharmazeutischen Gehaltskasse in Evidenz zu halten.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40132762","since":"2011-11-11","amended_by":"BGBl. II Nr. 360/2011"} -->
+<!-- {"label":"§ 17","id":"NOR40165380","since":"2014-10-31","amended_by":"BGBl. II Nr. 270/2014"} -->
 
 **Leitungsberechtigung**
 § 17. (1) Für die Berechnung der Dauer der für die Berechtigung zur Leitung einer Apotheke (Leitungsberechtigung) erforderlichen fünfjährigen pharmazeutischen Tätigkeit in einer Apotheke ist eine im Volldienst tatsächlich zurückgelegte Dienstverwendung zu Grunde zu legen. Im Teildienst zurückgelegte Zeiten sind nur mit ihrem verhältnismäßigen Anteil anzurechnen. Außer dem gesetzlich oder kollektivvertraglich festgesetzten Urlaub wird eine sechs Monate nicht überschreitende und durch ärztliches Zeugnis nachgewiesene Dienstverhinderung durch Erkrankung oder Unfall angerechnet.
 (2) Die Leitungsberechtigung verliert, wer länger als drei Jahre in keiner öffentlichen Apotheke oder Anstaltsapotheke tätig war. Der Verlust tritt nicht ein, wenn eine pharmazeutische Tätigkeit in einer öffentlichen Apotheke oder Anstaltsapotheke von insgesamt mindestens vier Wochen im Volldienst bzw. bei geringerem Dienstausmaß eine verhältnismäßig längere Dauer innerhalb von drei Jahren vorliegt. Die pharmazeutische Tätigkeit kann so auf den Zeitraum von drei Jahren verteilt sein, dass die Summe der Zeiten in drei Jahren mindestens vier Wochen im Volldienst ergibt.
-(3) Nach Verlust der Leitungsberechtigung ist zu deren Wiedererlangung eine mindestens sechs Monate dauernde Tätigkeit im Volldienst zu absolvieren.
+(3) Nach Verlust der Leitungsberechtigung ist zu deren Wiedererlangung eine mindestens sechs Monate dauernde Tätigkeit im Volldienst zu absolvieren. Im Teildienst zurückgelegte Zeiten sind nur mit ihrem verhältnismäßigen Anteil anzurechnen. Außer dem gesetzlich oder kollektivvertraglich festgesetzten Urlaub wird eine zwei Wochen nicht überschreitende und durch ärztliches Zeugnis nachgewiesene Dienstverhinderung durch Erkrankung oder Unfall angerechnet.
+(4) Unterbrechungen der Tätigkeit, die nicht gemäß Abs. 1 oder Abs. 3 angerechnet werden, bleiben bei der Berechnung der Dauer der für die Erlangung oder Wiedererlangung der Leitungsberechtigung erforderlichen pharmazeutischen Tätigkeit gemäß Abs. 1 oder Abs. 3 unberücksichtigt. Zeiten der tatsächlich zurückgelegten Dienstverwendung sind unbeachtlich solcher Unterbrechungen zusammen zu rechnen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40132763","since":"2011-11-11","amended_by":"BGBl. II Nr. 360/2011"} -->
