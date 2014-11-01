@@ -59,25 +59,10 @@ Jede Einrichtung hat in dem von ihr auszustellenden Sprachdiplom oder Kurszeugni
 **Zu § 34 StbG**
 § 5. Die Landesregierung hat die Personen, bei denen nach § 34 StbG eine Entziehung der Staatsbürgerschaft in Betracht kommen könnte, in Evidenz zu halten und hievon im Fall eines Wechsels in der örtlichen Zuständigkeit die nunmehr zuständige Landesregierung zu verständigen.
 
-## § 6
-<!-- {"label":"§ 6","id":"NOR40116120","since":"2010-01-02"} -->
-
-**Zu § 44 StbG**
-§ 6. (1) Die Änderung oder Berichtigung des Familien- oder Vornamens ist auf Verlangen des Berechtigten (§ 43 Abs. 1 StbG) von der nach § 41 StbG zuständigen Behörde auf dem Staatsbürgerschaftsnachweis anzumerken; die Anmerkung kann auch von Amts wegen vorgenommen werden.
-(2) Wird ein Staatsbürgerschaftsnachweis lediglich zum Amtsgebrauch einer Behörde oder einer anderen öffentlichen Dienststelle ausgestellt, so ist dies auf dem Staatsbürgerschaftsnachweis anzumerken.
-
-## § 7
-<!-- {"label":"§ 7","id":"NOR40116121","since":"2010-01-02"} -->
-
-**Zu § 45 StbG**
-§ 7. (1) Sind in einer Bestätigung staatsbürgerschaftsrechtliche Verhältnisse unrichtig beurkundet, so hat, falls keine Einziehung derselben durch die Behörde (§§ 39 und 41 StbG) erfolgt, die Evidenzstelle den Inhaber dieser Bestätigung unter Setzung einer angemessenen, zwei Monate nicht übersteigenden Frist aufzufordern, die Bestätigung bei ihr abzuliefern. Wenn er der Aufforderung nicht fristgerecht nachkommt, hat die Evidenzstelle hievon die nach § 27 VStG 1950 zuständige Bezirksverwaltungsbehörde unter Hinweis auf § 63c Abs. 2 StbG zu verständigen.
-(2) Kommt der Betreffende einer weiteren Aufforderung trotz erfolgter Bestrafung nicht nach, ist wiederum nach Abs. 1 vorzugehen.
-(3) Die Evidenzstelle hat die Ablieferung oder Übersendung einer unrichtigen Bestätigung in der Staatsbürgerschaftsevidenz anzumerken.
-
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40157336","since":"2014-01-01","amended_by":"BGBl. II Nr. 307/2013"} -->
+<!-- {"label":"§ 8","id":"NOR40157573","since":"2014-11-01","amended_by":"BGBl. II Nr. 323/2013"} -->
 
-Zu § 46 StbG
+**Zu § 46 StbG**
 § 8. (1) Die angeführten staatsbürgerschaftsrechtlichen Urkunden sind nach den Mustern der folgenden Anlagen auszufertigen:
 - 1. Anlage 1: Bescheid über die Verleihung der Staatsbürgerschaft ohne Erstreckung der Verleihung (§ 23 Abs. 1 StbG);
 - 2. Anlage 2: Bescheid über die Verleihung der Staatsbürgerschaft mit Erstreckung der Verleihung (§ 23 Abs. 1 StbG);
@@ -87,7 +72,7 @@ Zu § 46 StbG
 - 6. Anlage 6: Staatsbürgerschaftsnachweis (§ 44 StbG);
 - 7. Anlage 8: Bescheid über den Wiedererwerb der Staatsbürgerschaft durch Anzeige (§ 58c Abs. 2 StbG);
 - 8. Anlage 8a: Bescheid über den Erwerb der Staatsbürgerschaft durch Anzeige, sofern nicht ein anderes Bescheidmuster gemäß dieser Verordnung anwendbar ist;
-(2) Für die Ausfertigung der im Abs. 1 genannten Urkunden dürfen nur in der Österreichischen Staatsdruckerei hergestellte Vordrucke auf Sicherheitspapier (Anlage 13) verwendet werden. Die Vordrucke sind von den Behörden streng zu verrechnen.
+(2) Für die Ausfertigung der Urkunden nach dem Muster der Anlagen 1, 2, 3, 5, 7, 8 und 8a dürfen nur durch einen Dienstleister hergestellte Vordrucke auf Sicherheitspapier (Anlage 13) verwendet werden. Die Vordrucke sind von den Behörden streng zu verrechnen. Die Anlagen 4 und 6 sind auf weißem Papier mit Mindestgewicht 100g/m2 auszustellen.
 (3) Umfaßt die Ausfertigung auch den Text einer Anlage, so kann die Behörde bei Bescheiden über die Verleihung der Staatsbürgerschaft (mit Erstreckung der Verleihung) sowie bei Bestätigungen über das Ausscheiden aus dem Staatsverband abweichend von den Anlagen 2 und 4 wie folgt vorgehen:
 - 1. bei Erstreckung der Verleihung nur auf den Ehegatten oder eingetragenen Partner: Entfall der Wortfolge „und gemäß § 17 auf folgende(s) Kind(er):“ und der für die Kinder vorgesehenen Zeilen;
 - 2. bei Erstreckung der Verleihung auf den Ehegatten oder eingetragenen Partner und ein Kind:
@@ -99,13 +84,6 @@ Z ... auf das Kind:“ und Entfall der nachfolgenden Ziffer „1.“ sowie der f
 - 4. bei Erstreckung des Ausscheidens aus dem Staatsverband auf ein Kind: Verwendung der einleitenden Wortfolge „Der Verlust erstreckt sich nach § 29 auf das minderjährige Kind:“ und Entfall der nachfolgenden Ziffer „1.“ sowie der für weitere Kinder vorgesehenen Zeilen.
 (4) Bei Ausfertigungen gemäß Abs. 3 müssen bei Bescheiden über die Verleihung der Staatsbürgerschaft (mit Erstreckung der Verleihung) die Rechtsmittelbelehrung und bei Bestätigungen über das Ausscheiden aus dem Staatsverband die Ausstellungsdaten so angeordnet werden, daß kein Raum für unbefugte Eintragungen frei bleibt.
 
-## § 9
-<!-- {"label":"§ 9","id":"NOR40116147","since":"2010-01-02"} -->
-
-**Zu § 50 StbG**
-§ 9. (1) Für jede in der Staatsbürgerschaftsevidenz zu verzeichnende Person ist ein Karteiblatt anzulegen. Darauf sind einzutragen: die Personaldaten (§ 10 lit. a), der Geschlechtsname, die Änderung oder Berichtigung des Familiennamens samt dem Zeitpunkt und den hiefür maßgeblichen Gründen. Wird die Staatsbürgerschaftsevidenz von einem Gemeindeverband (§ 47 Abs. 1 StbG) geführt, ist die Evidenzgemeinde (§ 10 lit. b) einzutragen. Bei verstorbenen Personen ist auch jene Gemeinde einzutragen, in der diese Person im Zeitpunkt ihres Todes den Hauptwohnsitz hatte.
-(2) Wird die Staatsbürgerschaftsevidenz automationsunterstützt geführt, sind die im Abs. 1 angeführten Angaben auf den Datenträgern zu speichern.
-
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40116148","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
 
@@ -113,44 +91,15 @@ Z ... auf das Kind:“ und Entfall der nachfolgenden Ziffer „1.“ sowie der f
 - a) Personaldaten: die Vornamen, den Familiennamen, das Geburtsdatum und den Geburtsort der betreffenden Person sowie jene Stelle, bei der ihre Geburt eingetragen wurde;
 - b) Evidenzgemeinde: diejenige Gemeinde, die nach § 49 Abs. 2 StbG Evidenzstelle ist oder dies wäre, wenn sie nicht nach § 47 Abs. 1 StbG einem Gemeindeverband angehörte.
 
-## § 11
-<!-- {"label":"§ 11","id":"NOR40116149","since":"2010-01-02"} -->
-
-§ 11. (1) Die Gemeinden mit Ausnahme der Städte mit eigenem Statut und die Gemeindeverbände haben Karteiblätter nach dem Muster der Anlage 9 zu verwenden.
-(2) In besonderen Fällen kann die Landesregierung aus Gründen der Zweckmäßigkeit oder Kostenersparnis eine Gemeinde oder einen Gemeindeverband von der Verpflichtung befreien, Karteiblätter nach dem Muster der Anlage 9 zu verwenden.
-
-## § 12
-<!-- {"label":"§ 12","id":"NOR40116150","since":"2010-01-02"} -->
-
-§ 12. (1) Das Karteiblatt ist nach dem geltenden Familiennamen der verzeichneten Person in die Kartei einzuordnen.
-(2) Ist der geltende Familienname nicht auch der Geschlechtsname beziehungsweise der Familienname im Zeitpunkt der Geburt, so ist über die früheren Namen ein Hinweisblatt anzulegen und in die Kartei einzuordnen. Dieses hat dem Muster der Anlage 10 zu entsprechen, soweit das Karteiblatt selbst an das Muster der Anlage 9 gebunden ist.
-
-## § 13
-<!-- {"label":"§ 13","id":"NOR40116151","since":"2010-01-02"} -->
-
-§ 13. (1) Die Eintragungen auf dem Karteiblatt dürfen nur auf Grund öffentlicher Urkunden oder auf Grund amtlicher Erhebungen oder Mitteilungen vorgenommen werden.
-(2) Die Eintragungen auf dem Karteiblatt sind mit Schreibmaschine, Tinte oder anderen die Schriftbeständigkeit gewährleistenden Mitteln durchzuführen. Für häufig wiederkehrende Anmerkungen dürfen Stempel verwendet werden.
-(3) Jede Eintragung ist mit dem Datum der Eintragung und der Unterschrift oder dem Handzeichen des Eintragenden zu versehen. Gleiches gilt für die Berichtigung einer Eintragung. Radierungen sind nicht zulässig.
-
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40116152","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
+<!-- {"label":"§ 14","id":"NOR40157574","since":"2014-11-01","amended_by":"BGBl. II Nr. 323/2013"} -->
 
-§ 14. Die Anmerkungen auf dem Karteiblatt haben in knapper und möglichst schlagwortartiger Darstellung zu erfolgen. Allgemein verständliche Abkürzungen sind zulässig.
-
-## § 15
-<!-- {"label":"§ 15","id":"NOR40116153","since":"2010-01-02"} -->
-
-§ 15. Für die Eintragungen und Anmerkungen auf einem dem Muster der Anlage 9 entsprechenden Karteiblatt gilt noch folgendes:
-- 1. Der geltende Familienname ist in die unterste Zeile der hiefür bestimmten Rubrik zu setzen. Ist jedoch vor der Anlegung des Karteiblattes eine Änderung des Familiennamens eingetreten, so ist der Familienname im Zeitpunkt der Geburt in die unterste Zeile und sind die späteren Familiennamen entsprechend ihrer zeitlichen Reihenfolge jeweils eine Zeile höher zu setzen. Reicht der Platz aus, so können in einer Zeile zwei Familiennamen eingetragen werden, wobei der frühere an die erste Stelle gesetzt werden muß. Der geltende Familienname hat jedoch stets allein in einer Zeile und zuoberst zu stehen.
-- 2. Stellt sich nachträglich heraus, daß der geltende Familienname zu Unrecht in die unterste Zeile gesetzt worden ist, so sind die früheren Familiennamen auf der Rückseite des Karteiblattes nachzutragen und ist in der Rubrik „Familienname“ ein entsprechender Hinweis anzubringen.
-- 3. Die Vornamen sind in die untere Zeile der hiefür bestimmten Rubrik zu setzen.
-- 4. Anmerkungen, die sich auf den Erwerb oder den Besitz der Staatsbürgerschaft beziehen, sind in der Rubrik „Erwerb der Staatsbürgerschaft“ vorzunehmen. Eintragungen, welche die Ausstellung, Berichtigung, Ablieferung oder Übersendung eines Staatsbürgerschaftsnachweises betreffen, sind in der Rubrik „Staatsbürgerschaftsnachweise“ vorzunehmen, und zwar ohne Rücksicht darauf, ob der Staatsbürgerschaftsnachweis von der Evidenzstelle selbst oder einer anderen Behörde ausgestellt worden ist. Alle übrigen Anmerkungen sind auf der Rückseite vorzunehmen (wie zB Anmerkungen über die Ausstellung sonstiger Bestätigungen in Angelegenheiten der Staatsbürgerschaft, Erlassung von Feststellungsbescheiden, Hinweise auf den Verlust der Staatsbürgerschaft, der Grund einer Änderung des Familiennamens oder des Vornamens).
-- 5. Reicht die Rubrik „Erwerb der Staatsbürgerschaft“ oder die Rubrik „Staatsbürgerschaftsnachweise“ für weitere Eintragungen nicht aus, so ist sie mit dem Hinweis „Fortsetzung“ abzuschließen. Auf der unteren Hälfte der Rückseite ist eine neue Rubrik mit der entsprechenden Überschrift zu eröffnen und darin die Eintragung fortzusetzen. Reicht auch die untere Hälfte der Rückseite oder diese an sich nicht aus, so ist sie ebenfalls mit dem Hinweis „Fortsetzung“ abzuschließen, ein neues Karteiblatt mit der Überschrift „Anschlußblatt“ und den unbedingt notwendigen Daten anzulegen und unter Bedachtnahme auf die in der Z 4 getroffene Einteilung für die weiteren Anmerkungen zu verwenden. Die vorstehenden Bestimmungen gelten auch, wenn das Anschlußblatt selbst nicht ausreicht. Liegen bereits zwei Anschlußblätter vor, so ist den Überschriften die jeweils entsprechende Ordnungszahl beizufügen (1. Anschlußblatt, 2. Anschlußblatt usw.). Karteiblatt und Anschlußblätter sind miteinander zu verbinden.
+§ 14. Die Anmerkungen im ZSR haben in knapper und möglichst schlagwortartiger Darstellung zu erfolgen. Allgemein verständliche Abkürzungen sind zulässig.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40116154","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
+<!-- {"label":"§ 16","id":"NOR40157575","since":"2014-11-01","amended_by":"BGBl. II Nr. 323/2013"} -->
 
-§ 16. Die Kartei ist unter Verschluß zu halten.
+§ 16. Karteikarten, Hinweisblätter und Anschlußblätter sind bis zum Abschluss der Nacherfassung (§ 64a Abs. 16 StbG) unter Verschluss zu halten. Danach sind sie entweder von Amts wegen zu vernichten oder unter Verschluss zu archivieren.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40116155","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
@@ -306,9 +255,9 @@ der Tag des rückwirkenden Erwerbes der Staatsbürgerschaft;
 (2) Ist ein Erkenntnis des Landesverwaltungsgerichtes für den Erwerb der Staatsbürgerschaft relevant, so hat die Evidenzstelle das Landesverwaltungsgericht, welches das Erkenntnis erlassen hat, sowie das Datum und die Geschäftszahl in der Staatsbürgerschaftsevidenz festzuhalten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40116157","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
+<!-- {"label":"§ 19","id":"NOR40157576","since":"2014-11-01","amended_by":"BGBl. II Nr. 323/2013"} -->
 
-§ 19. Soweit es sich bei den im § 18 genannten Unterlagen um Personenstandsurkunden handelt, sind auch die Stelle, welche die Urkunde ausgefertigt hat, sowie die Nummer der Eintragung, soweit es sich um andere öffentliche Urkunden handelt, die Stelle, welche die Urkunde ausgefertigt hat, sowie das Datum und die Geschäftszahl der Urkunde anzumerken.
+§ 19. Soweit eine Personenstandsurkunde als Grundlage für eine Eintragung nach § 18 herangezogen wurde, sind auch die Stelle, welche die Urkunde ausgefertigt hat, sowie die Nummer der Eintragung, soweit es sich um andere öffentliche Urkunden handelt, die Stelle, welche die Urkunde ausgefertigt hat, sowie das Datum und die Geschäftszahl der Urkunde anzumerken.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40116158","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
@@ -332,15 +281,15 @@ der Tag des rückwirkenden Erwerbes der Staatsbürgerschaft;
 (2) Die Evidenzstelle hat der Landesregierung die Verzeichnung einer Person nach Abs. 1 samt den maßgebenden Umständen bekanntzugeben.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40116162","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
+<!-- {"label":"§ 24","id":"NOR40157577","since":"2014-11-01","amended_by":"BGBl. II Nr. 323/2013"} -->
 
-§ 24. Erhält die Evidenzstelle Kenntnis von einem Bescheid, mit dem der Erwerb oder Besitz der Staatsbürgerschaft festgestellt worden ist, oder von einem Bescheid, mit dem nach § 8 Abs. 1 oder § 9 des Staatsbürgerschaftsgesetzes 1949 oder § 28 StbG die Beibehaltung der Staatsbürgerschaft bewilligt worden ist, so hat sie die Behörde, die den Bescheid erlassen hat, sowie das Datum, die Geschäftszahl und den wesentlichen Inhalt des Bescheides in der Staatsbürgerschaftsevidenz anzumerken. Gleiches gilt für Bestätigungen über den Erwerb oder den Besitz der Staatsbürgerschaft.
+§ 24. Erhält die Evidenzstelle Kenntnis von einem Bescheid, mit dem der Erwerb oder Besitz der Staatsbürgerschaft festgestellt worden ist, oder von einem Bescheid, mit dem nach § 8 Abs. 1 oder § 9 des Staatsbürgerschaftsgesetzes 1949 oder § 28 StbG die Beibehaltung der Staatsbürgerschaft bewilligt worden ist und sind die Daten nicht bereits im ZSR erfasst, so hat sie die Behörde, die den Bescheid erlassen hat, sowie das Datum, die Geschäftszahl und den wesentlichen Inhalt des Bescheides in der Staatsbürgerschaftsevidenz anzumerken. Gleiches gilt für Bestätigungen über den Erwerb oder den Besitz der Staatsbürgerschaft.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40157330","since":"2013-10-19","amended_by":"BGBl. II Nr. 307/2013"} -->
+<!-- {"label":"§ 25","id":"NOR40157578","since":"2014-11-01","amended_by":"BGBl. II Nr. 323/2013"} -->
 
 **Zu § 52 lit. a StbG**
-§ 25. (1) Die Evidenzstelle hat in der Staatsbürgerschaftsevidenz festzuhalten, wodurch die betroffene Person die Staatsbürgerschaft verloren hat oder doch verloren haben könnte. Insbesondere ist bei folgenden Verlustgründen anzumerken:
+§ 25. (1) Die Evidenzstelle hat, soweit die Daten nicht bereits im ZSR erfasst sind, in der Staatsbürgerschaftsevidenz festzuhalten, wodurch die betroffene Person die Staatsbürgerschaft verloren hat oder doch verloren haben könnte. Insbesondere ist bei folgenden Verlustgründen anzumerken:
 1. Erwerb einer fremden Staatsangehörigkeit:
 die fremde Staatsangehörigkeit und womöglich der Erwerbsgrund und der Erwerbstag;
 gegebenenfalls die Umstände, auf Grund deren die Evidenzstelle als erwiesen angenommen hat, daß der Minderjährige, der das 14. Lebensjahr vollendet hat, vor dem Erwerb der fremden Staatsangehörigkeit diesem ausdrücklich zugestimmt hat;
@@ -359,9 +308,9 @@ der Tag der Eheschließung und die Eintragungsstelle;
 6. Entziehung und Verzicht:
 die Landesregierung, die den Bescheid erlassen hat, sowie das Datum und die Geschäftszahl des Bescheides;
 der Tag des Staatsbürgerschaftsverlustes;
-- 7. Erstreckung des Verlustes der Staatsbürgerschaft gemäß § 29 Abs. 1 und 2 des Staatsbürgerschaftsgesetzes 1985 in der Fassung BGBl. I Nr. 136/2013: die Landesregierung, welche die Bestätigung über das Ausscheiden aus dem Staatsverband ausgestellt hat, sowie das Datum und die Geschäftszahl der Bestätigung; der Tag des Ausscheidens aus dem Staatsverband.
+7. Erstreckung des Verlustes der Staatsbürgerschaft gemäß § 29 Abs. 1 und 2 des Staatsbürgerschaftsgesetzes 1985 in der Fassung BGBl. I Nr. 136/2013: die Landesregierung, welche die Bestätigung über das Ausscheiden aus dem Staatsverband ausgestellt hat, sowie das Datum und die Geschäftszahl der Bestätigung; der Tag des Ausscheidens aus dem Staatsverband.
 (2) Bei Eintragungen nach Abs. 1 Z 1 bis 5 ist weiters festzuhalten, auf Grund welcher Unterlagen die Anmerkung über die fremde Staatsangehörigkeit oder über den öffentlichen Dienst oder Militärdienst eines fremden Staates vorgenommen worden ist. § 19 gilt sinngemäß.
-(3) Wird eine Eintragung nach Abs. 1 durchgeführt, so ist bei der Anmerkung über den Erwerb der Staatsbürgerschaft ein deutlich erkennbarer Hinweis anzubringen.
+(3) Wird eine Eintragung nach Abs. 1 durchgeführt, so ist bei der Anmerkung über den Erwerb der Staatsbürgerschaft der Datensatz deutlich erkennbar zu kennzeichnen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40116164","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
@@ -409,27 +358,20 @@ der Zeitpunkt der Wirksamkeit;
 der Zeitpunkt der Wirksamkeit.
 (2) Ist der Staatsbürger noch nicht in der Staatsbürgerschaftsevidenz verzeichnet, so sind überdies die nach den §§ 18 bis 21 sowie 23 erforderlichen Anmerkungen vorzunehmen.
 
-## § 31
-<!-- {"label":"§ 31","id":"NOR40116169","since":"2010-01-02"} -->
-
-§ 31. (1) Ist der Betroffene bereits in der Staatsbürgerschaftsevidenz verzeichnet, so ist ein Hinweisblatt (§ 12 Abs. 2) mit dem früheren Familiennamen anzulegen und an Stelle des Karteiblattes einzuordnen. Auf dem Karteiblatt selbst ist der geänderte, als anders lautend festgestellte, festgesetzte oder berichtigte Familienname oberhalb des bisherigen Familiennamens anzumerken. Das Karteiblatt ist nach dem nunmehr geltenden Familiennamen in die Kartei neu einzuordnen.
-(2) Reicht bei einem Karteiblatt nach dem Muster der Anlage 9 die Rubrik „Familienname“ für weitere Eintragungen nicht aus, so ist ein neues Karteiblatt anzulegen und dem alten vorzusetzen. In der Rubrik „Familienname“ des neuen Karteiblattes ist jedoch lediglich der nunmehr geltende Familienname einzutragen, und zwar in der untersten Zeile. Anmerkungen (§ 15 Z 4) sind weiterhin auf dem alten Karteiblatt oder auf dem Anschlussblatt (§ 15 Z 5) vorzunehmen. Das neue und das alte Karteiblatt sind miteinander zu verbinden.
-(3) Abs. 1 und 2 sind sinngemäß bei einer Änderung des Vornamens anzuwenden.
-
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40157334","since":"2013-10-19","amended_by":"BGBl. II Nr. 307/2013"} -->
+<!-- {"label":"§ 32","id":"NOR40157579","since":"2014-11-01","amended_by":"BGBl. II Nr. 323/2013"} -->
 
 **Zu § 52 lit. f StbG**
 § 32. (1) In der Staatsbürgerschaftsevidenz sind der Todestag des Staatsbürgers oder der bereits verzeichneten Person und die Eintragungsstelle anzumerken. Liegt ein Gerichtsbeschluß vor, mit dem die betreffende Person für tot erklärt oder der Beweis ihres Todes als hergestellt erkannt worden ist, so sind das Gericht, welches den Beschluß gefaßt hat, das Datum und die Geschäftszahl des Beschlusses sowie der vom Gericht festgestellte Todestag anzumerken.
 (2) Ist der verstorbene Staatsbürger noch nicht in der Staatsbürgerschaftsevidenz verzeichnet und gemäß § 51 letzter Satz StbG in diese aufzunehmen, so sind überdies die nach den §§ 18 bis 21 sowie 23 erforderlichen Anmerkungen vorzunehmen.
-(3) Vom Karteiblatt der verstorbenen oder für tot erklärten Person ist die rechte obere Ecke abzutrennen. Solche Karteiblätter sind in der Kartei zu belassen. Sie können jedoch bei größeren Evidenzgemeinden, falls dies der Übersicht dienlich ist, mit Zustimmung der Landesregierung in einer gesonderten Ablage der Staatsbürgerschaftsevidenz geführt werden. Ihr Ausscheiden aus der Staatsbürgerschaftsevidenz bleibt einer späteren Regelung vorbehalten. Gleiches gilt für das Anschlußblatt und das Hinweisblatt.
+(Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 323/2013)
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40116172","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
+<!-- {"label":"§ 34","id":"NOR40157580","since":"2014-11-01","amended_by":"BGBl. II Nr. 323/2013"} -->
 
 **Zu § 53 Z 1 StbG**
-§ 34. (1) Die Landesregierung hat das Datum, die Geschäftszahl und den wesentlichen Inhalt jedes von der Landesregierung in einer Angelegenheit der Staatsbürgerschaft erlassenen Bescheides sowie die nach § 9 erforderlichen Angaben über die betreffende Person der Evidenzstelle zur Eintragung in der Staatsbürgerschaftsevidenz mitzuteilen. Bei Bescheiden, mit denen die Beibehaltung der Staatsbürgerschaft bewilligt oder die Staatsbürgerschaft entzogen wird, ist überdies der Tag der Zustellung oder Aushändigung des Bescheides bekanntzugeben. Betrifft der Bescheid mehrere Personen, so hat gegebenenfalls die Mitteilung an jede der Evidenzstellen zu ergehen.
-(2) Die Mitteilung nach Abs. 1 kann auch in der Weise erfolgen, daß der Evidenzstelle eine Ausfertigung oder Abschrift des Bescheides samt den nach § 9 erforderlichen Angaben übersendet wird.
+§ 34. (1) Sofern das Amt der Landesregierung keine Eintragung nach § 56b Abs. 7 StbG vornimmt, hat sie das Datum, die Geschäftszahl und den wesentlichen Inhalt jedes von der Landesregierung in einer Angelegenheit der Staatsbürgerschaft erlassenen Bescheides sowie die nach § 39a Abs. 1 Z 1 bis 3 erforderlichen Angaben über die betreffende Person der Evidenzstelle zur Eintragung in der Staatsbürgerschaftsevidenz mitzuteilen. Bei Bescheiden, mit denen die Beibehaltung der Staatsbürgerschaft bewilligt oder die Staatsbürgerschaft entzogen wird, ist überdies der Tag der Zustellung oder Aushändigung des Bescheides bekanntzugeben. Betrifft der Bescheid mehrere Personen, so hat gegebenenfalls die Mitteilung an jede der Evidenzstellen zu ergehen.
+(2) Die Mitteilung nach Abs. 1 kann auch in der Weise erfolgen, daß der Evidenzstelle eine Ausfertigung oder Abschrift des Bescheides samt den nach § 39a Abs. 1 Z 1 bis 3 erforderlichen Angaben übersendet wird.
 (3) Wird ein Bescheid vom Verfassungsgerichtshof oder vom Verwaltungsgerichtshof aufgehoben oder auf sonstigem Wege aus dem Rechtsbestand entfernt, so hat dies die Landesregierung der Evidenzstelle mitzuteilen, wenn kein neuer Bescheid erlassen wird.
 
 ## § 35
@@ -439,30 +381,22 @@ der Zeitpunkt der Wirksamkeit.
 § 35. Die Mitteilung über die Legitimation eines minderjährigen ledigen Fremden hat, falls dieser das 14. Lebensjahr bereits vollendet hat, die Anschrift des Legitimierten und seines gesetzlichen Vertreters zu enthalten.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40116174","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
+<!-- {"label":"§ 36","id":"NOR40157581","since":"2014-11-01","amended_by":"BGBl. II Nr. 323/2013"} -->
 
-**Zu § 53 Z 4 und Z 5 lit. b StbG**
-§ 36. (1) Wird ein Staatsbürgerschaftsnachweis oder eine sonstige Bestätigung über den Erwerb oder den Besitz der Staatsbürgerschaft ausgestellt, so ist der Evidenzstelle eine Mitteilung nach dem Muster der Anlage 12 zu übersenden und hiebei überdies das Datum und die Geschäftszahl der Bestätigung anzugeben. Handelt es sich hiebei nicht um einen Staatsbürgerschaftsnachweis, so ist entweder der wesentliche Inhalt der Bestätigung in die Mitteilung aufzunehmen oder eine Abschrift der Bestätigung der Mitteilung anzuschließen. Ist der ausstellenden Behörde bekannt, daß die betreffende Person in der Staatsbürgerschaftsevidenz bereits verzeichnet ist, können die Angaben nach dem Muster der Anlage 12 durch einen Hinweis auf die in der Evidenzstelle vorhandenen Unterlagen ersetzt werden.
-(2) Die Mitteilung nach Abs. 1 kann auch in der Weise erfolgen, daß der Evidenzstelle eine Abschrift oder ein Durchschlag des Antrages auf Ausstellung der Bestätigung, der hierüber aufgenommenen Niederschrift oder des diesbezüglichen Aktenvermerkes übersendet wird, vorausgesetzt, daß diese Schriftstücke in ihrem für die Mitteilung wesentlichen Teil dem Muster der Anlage 12 entsprechen.
-(3) Bei der Ausfüllung eines dem Muster der Anlage 12 entsprechenden Vordruckes ist folgendes zu beachten:
-- a) In der Rubrik „frühere Familiennamen“ sind gegebenenfalls der Familienname im Zeitpunkt der Geburt an erster Stelle und sodann die anderen Familiennamen entsprechend ihrer zeitlichen Reihenfolge anzuführen und soweit wie möglich die nach § 30 jeweils erforderlichen Angaben zu machen.
-- b) Die Rubriken, die den maßgebenden ehelichen Elternteil beziehungsweise die uneheliche Mutter oder die Eheschließung betreffen, sind nur für diejenigen Fälle bestimmt, in denen die diesbezüglichen Angaben für die Staatsbürgerschaftsevidenz von Bedeutung sind.
-- c) Bei den „Nachweisen“ über den Erwerb und den Besitz der Staatsbürgerschaft sind die Art der Urkunde, die Behörde, die sie ausgestellt hat, sowie das Datum und die Geschäftszahl der Urkunde anzugeben.
-- d) In den im § 21 dieser Verordnung geregelten Fällen unterbleibt die Anführung des Erwerbsgrundes. Es sind jedoch die Umstände und Unterlagen anzuführen, durch welche der Besitz der Staatsbürgerschaft erwiesen ist.
-(4) Wird eine andere Bestätigung als die im Abs. 1 genannten ausgestellt, so ist der Evidenzstelle das Datum und die Geschäftszahl dieser Bestätigung sowie ihr wesentlicher Inhalt bekanntzugeben oder eine Abschrift der Bestätigung samt den nach § 9 erforderlichen Angaben zu übersenden.
-(5) Betrifft eine Bestätigung mehrere Personen, so hat die Mitteilung gegebenenfalls an jede der Evidenzstellen zu ergehen.
+**Zu § 53 StbG**
+§ 36. Wird ein Staatsbürgerschaftsnachweis oder eine sonstige Bestätigung über den Erwerb oder den Besitz der Staatsbürgerschaft ausgestellt, sind die Daten gemäß § 39a Abs. 1, sofern nicht bereits im ZSR vorhanden, der Evidenzstelle mitzuteilen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40129216","since":"2011-07-01","amended_by":"BGBl. II Nr. 184/2011"} -->
+<!-- {"label":"§ 37","id":"NOR40157582","since":"2014-11-01","amended_by":"BGBl. II Nr. 323/2013"} -->
 
-**Zu § 53 Z 5 lit. a und lit. c bis e StbG**
-§ 37. Die Mitteilung hat soweit wie möglich alle Angaben zu enthalten, welche die Evidenzstelle nach § 9 und – je nach der Art der Mitteilung – nach den im Folgenden genannten Verordnungsstellen benötigt, und zwar bei einer Mitteilung gemäß § 53 Z 5 lit. a StbG nach § 18 Z 7 lit. a oder lit. b beziehungsweise § 23; § 53 Z 5 lit. c StbG nach § 18 Z 8 lit. a oder lit. b; die Angaben nach § 18 Z 8 lit. b haben außerdem die Anschrift des Legitimierten und seines gesetzlichen Vertreters zu enthalten; § 53 Z 5 lit. d StbG nach § 30 Abs. 1 Z 1 bis 4 und Abs. 2; § 53 Z 5 lit. e StbG nach § 32.
+**Zu § 53 Z 5 lit. c bis f StbG**
+§ 37. Die Mitteilung hat soweit wie möglich alle Angaben zu enthalten, welche die Evidenzstelle nach § 39a Abs. 1 und – je nach der Art der Mitteilung – nach den im Folgenden genannten Verordnungsstellen benötigt, und zwar bei einer Mitteilung gemäß § 53 Z 5 lit. c StbG nach § 18 Z 8 lit. a oder lit. b; die Angaben nach § 18 Z 8 lit. b haben außerdem die Anschrift des Legitimierten und seines gesetzlichen Vertreters zu enthalten; § 53 Z 5 lit. d StbG nach § 30 Abs. 1 Z 1 bis 4 und Abs. 2; § 53 Z 5 lit. e StbG nach § 32.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40116176","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
+<!-- {"label":"§ 38","id":"NOR40157583","since":"2014-11-01","amended_by":"BGBl. II Nr. 323/2013"} -->
 
-**Zu den §§ 54 und 55 StbG**
-§ 38. Die Mitteilung hat soweit wie möglich alle Angaben zu enthalten, welche die Evidenzstelle nach § 9 und den §§ 18 bis 32 jeweils für die Anmerkung benötigt.
+**Zu § 55 StbG**
+§ 38. Die Mitteilung hat soweit wie möglich alle Angaben zu enthalten, welche die Evidenzstelle nach § 39a Abs. 1 und den §§ 18 bis 32 jeweils für die Anmerkung benötigt.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40116177","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
@@ -470,6 +404,25 @@ der Zeitpunkt der Wirksamkeit.
 **Zu § 56 StbG**
 § 39. (1) Kommt eine natürliche Person oder der für die wirtschaftlichen, administrativen und technischen Angelegenheiten verantwortliche Leiter einer inländischen Krankenanstalt, der nicht Organ einer Gebietskörperschaft ist, der im § 56 StbG festgelegten Verpflichtung nicht nach, so hat die Gemeinde (der Gemeindeverband) die nach § 27 VStG 1950 zuständige Bezirksverwaltungsbehörde unter Hinweis auf § 64 StbG zu verständigen.
 (2) Verweigert der Verpflichtete die Auskunft trotz erfolgter Bestrafung wiederum, ist neuerlich nach Abs. 1 vorzugehen.
+
+## § 39a
+<!-- {"label":"§ 39a","id":"NOR40157587","since":"2014-11-01","amended_by":"BGBl. II Nr. 323/2013"} -->
+
+**Zu § 56a StbG**
+§ 39a. (1) In das Zentrale Staatsbürgerschaftsregister (ZSR, § 56a StbG) sind jedenfalls einzutragen:
+- 1. Personaldaten gemäß § 10;
+- 2. frühere Namen und Namen, die bei Vorliegen anderer Staatsbürgerschaften aufgrund ausländischer Rechtsvorschriften rechtmäßig geführt werden;
+- 3. Anmerkungen, die sich auf den Erwerb, Verlust, Besitz oder Nichtbesitz der Staatsbürgerschaft beziehen und
+- 4. Eintragungen, welche die Ausstellung, Berichtigung, Ablieferung oder Übersendung eines Staatsbürgerschaftsnachweises betreffen.
+(2) Eine Eintragung darf nur auf Grund des Zentralen Personenstandsregisters (ZPR; § 44 Personenstandsgesetz 2013 – PStG 2013, BGBl. I Nr. 16/2013), öffentlicher Urkunden oder auf Grund amtlicher Erhebungen oder Mitteilungen vorgenommen werden.
+(3) Die Eintragung ist durch Freigabe im ZSR abzuschließen.
+
+## § 39b
+<!-- {"label":"§ 39b","id":"NOR40157588","since":"2014-11-01","amended_by":"BGBl. II Nr. 323/2013"} -->
+
+**Zu § 64a Abs. 16 StbG**
+§ 39b. (1) Sofern die Person im ZPR erfasst ist, sind Daten gemäß § 39a Abs. 1 in das ZSR zu übernehmen und sind der Erwerbs- und Verlustgrund sowie früher ausgestellte Staatsbürgerschaftsnachweise zu ergänzen. Ist die Person nicht im ZPR erfasst, sind die in § 39a Abs. 1 genannten Daten im ZSR nachzuerfassen.
+(2) Nachzuerfassen ist jedenfalls anlässlich des Erwerbs und Verlusts der Staatsbürgerschaft, sowie der Ausstellung von Staatsbürgerschaftsnachweisen und staatsbürgerschaftsrechtlichen Bestätigungen.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40157584","since":"2013-10-30","amended_by":"BGBl. II Nr. 323/2013"} -->
@@ -516,10 +469,11 @@ Restbestände an Drucksorten, die auf Grund der Bestimmungen der Verordnung BGBl
 (Anm.: Anlage 3 als PDF dokumentiert.)
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40116183","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
+<!-- {"label":"Anl. 4","id":"NOR40157585","since":"2014-11-01","amended_by":"BGBl. II Nr. 323/2013"} -->
 
 **Anlage 4**
-(Anm.: Anlage ist als PDF dokumentiert.)
+**Bestätigung über das Ausscheiden aus dem Staatsverband**
+(Anm.: Anlage 4 ist als PDF dokumentiert)
 
 ## Anl. 5
 <!-- {"label":"Anl. 5","id":"NOR40157344","since":"2013-01-01","amended_by":"BGBl. II Nr. 307/2013"} -->
@@ -529,10 +483,11 @@ Restbestände an Drucksorten, die auf Grund der Bestimmungen der Verordnung BGBl
 (Anm.: Anlage 5 als PDF dokumentiert.)
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40116185","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
+<!-- {"label":"Anl. 6","id":"NOR40157586","since":"2014-11-01","amended_by":"BGBl. II Nr. 323/2013"} -->
 
 **Anlage 6**
-(Anm.: Anlage ist als PDF dokumentiert.)
+**Staatsbürgerschaftsnachweis**
+(Anm.: Anlage 6 ist als PDF dokumentiert)
 
 ## Anl. 8
 <!-- {"label":"Anl. 8","id":"NOR40157345","since":"2014-01-01"} -->
@@ -547,20 +502,6 @@ Restbestände an Drucksorten, die auf Grund der Bestimmungen der Verordnung BGBl
 **Anlage 8a**
 **Bescheid über den Erwerb der Staatsbürgerschaft durch Anzeige gemäß dem Staatsbürgerschaftsgesetz 1985**
 (Anm.: Anlage 8a als PDF dokumentiert.)
-
-## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR12061539","since":"1985-08-10"} -->
-
-**Anlage 9**
-**zu § 7**
-/Dokumente/Bundesnormen/NOR12061539/image001.png
-
-## Anl. 10
-<!-- {"label":"Anl. 10","id":"NOR12061540","since":"1985-08-10"} -->
-
-**Anlage 10**
-**zu § 8**
-/Dokumente/Bundesnormen/NOR12061540/image001.png
 
 ## Anl. 12
 <!-- {"label":"Anl. 12","id":"NOR12061542","since":"1985-08-10"} -->
