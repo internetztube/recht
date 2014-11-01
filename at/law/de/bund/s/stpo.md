@@ -801,7 +801,7 @@ aufzuheben.
 (2) Kriminalpolizei, Staatsanwaltschaft und Gericht haben beim Verwenden (Verarbeiten und Übermitteln) personenbezogener Daten den Grundsatz der Gesetz- und Verhältnismäßigkeit (§ 5) zu beachten. Jedenfalls haben sie schutzwürdige Interessen der Betroffenen an der Geheimhaltung zu wahren und vertraulicher Behandlung der Daten Vorrang einzuräumen. Beim Verwenden sensibler und strafrechtlich relevanter Daten haben sie angemessene Vorkehrungen zur Wahrung der Geheimhaltungsinteressen der Betroffenen zu treffen.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40105981","since":"2009-06-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 75","id":"NOR40164016","since":"2014-11-01","amended_by":"BGBl. I Nr. 71/2014"} -->
 
 **Berichtigen, Löschen und Sperren von Daten**
 § 75. (1) Unrichtige oder entgegen den Bestimmungen dieses Gesetzes ermittelte Daten sind unverzüglich richtig zu stellen oder zu löschen.
@@ -813,7 +813,7 @@ aufzuheben.
 (5) Soweit Daten, die durch eine Überwachung von Nachrichten, eine optische oder akustische Überwachung oder einen automationsunterstützten Datenabgleich ermittelt worden sind, in einem Strafverfahren als Beweis verwendet werden dürfen, ist ihre Verwendung auch in einem damit in Zusammenhang stehenden Zivil- oder Verwaltungsverfahren und zur Abwehr mit beträchtlicher Strafe bedrohter Handlungen (§ 17 SPG) sowie zur Abwehr erheblicher Gefahren für Leben, Leib oder Freiheit einer Person oder für erhebliche Sach- und Vermögenswerte zulässig.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40092923","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 76","id":"NOR40164017","since":"2014-11-01","amended_by":"BGBl. I Nr. 71/2014"} -->
 
 **2. Abschnitt**
 **Amts- und Rechtshilfe, Akteneinsicht**
@@ -1569,7 +1569,7 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 (4) Auf Antrag des Beschuldigten oder von Amts wegen sind Ergebnisse der Ermittlungsmaßnahme zu vernichten, wenn diese für ein Strafverfahren nicht von Bedeutung sein können oder als Beweismittel nicht verwendet werden dürfen. Dieses Antragsrecht steht auch den von der Ermittlungsmaßnahme Betroffenen zu, insoweit für sie bestimmte oder von ihnen ausgehende Nachrichten oder Bilder, auf denen sie dargestellt sind, oder von ihnen geführte Gespräche betroffen sind.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR40128443","since":"2012-04-01","amended_by":"BGBl. I Nr. 33/2011"} -->
+<!-- {"label":"§ 140","id":"NOR40158383","since":"2014-11-01","amended_by":"BGBl. I Nr. 204/2013"} -->
 
 § 140. (1) Als Beweismittel dürfen Ergebnisse (§ 134 Z 5), bei sonstiger Nichtigkeit nur verwendet werden,
 - 1. wenn die Voraussetzungen für die Ermittlungsmaßnahme nach § 136 Abs. 1 Z 1 vorlagen,
@@ -1577,7 +1577,7 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 - 3. in den Fällen des § 136 Abs. 1 Z 2 und 3 nur zum Nachweis eines Verbrechens (§ 17 Abs. 1 StGB),
 - 4. in den Fällen der §§ 135 Abs. 1, Abs. 2 Z 2 bis 4, Abs. 2a, Abs. 3 Z 2 bis 4 nur zum Nachweis einer vorsätzlich begangenen strafbaren Handlung, deretwegen die Ermittlungsmaßnahme angeordnet wurde oder hätte angeordnet werden können.
 (2) Ergeben sich bei Prüfung der Ergebnisse Hinweise auf die Begehung einer anderen strafbaren Handlung als derjenigen, die Anlass zur Überwachung gegeben hat, so ist mit diesem Teil der Ergebnisse ein gesonderter Akt anzulegen, soweit die Verwendung als Beweismittel zulässig ist (Abs. 1, § 144, § 157 Abs. 2).
-(3) In anderen gerichtlichen und in verwaltungsbehördlichen Verfahren dürfen Ergebnisse nur insoweit als Beweismittel verwendet werden, als ihre Verwendung in einem Strafverfahren zulässig war oder wäre.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 204/2013)
 
 ## § 141
 <!-- {"label":"§ 141","id":"NOR40050600","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
