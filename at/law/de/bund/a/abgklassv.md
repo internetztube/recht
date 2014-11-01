@@ -13,43 +13,48 @@ language_status: "official"
 # IG-L – Abgasklassen-Kennzeichnungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40138151","since":"2012-09-01"} -->
+<!-- {"label":"§ 1","id":"NOR40165415","since":"2014-11-01","amended_by":"BGBl. II Nr. 272/2014"} -->
 
 **Abgasklassen-Kennzeichnung**
-§ 1. (1) Eine Kennzeichnung gemäß § 14a Abs. 1 IG-L mit einer Abgasklassen-Kennzeichnungsplakette ist für alle zum Verkehr zugelassenen mehrspurigen Kraftfahrzeuge der Klassen N und M im Sinne des § 3 Abs. 1 Z 2.1 und Z 2.2 des Kraftfahrgesetzes 1967 (KFG 1967), BGBl. Nr. 267, dann notwendig, wenn diese
-- 1. in eine Abgasklasse fallen, für die die Maßnahmen einer Verordnung gemäß § 14 Abs. 1 Z 1 IG-L nicht gelten oder für die von diesen Maßnahmen Ausnahmen festgelegt sind und
+§ 1. (1) Eine Kennzeichnung gemäß § 14a Abs. 1 IG-L mit einer Abgasklassen-Kennzeichnungsplakette ist für alle zum Verkehr zugelassenen mehrspurigen Kraftfahrzeuge der Klassen N und M im Sinne des § 3 Abs. 1 Z 2.1 und Z 2.2 des Kraftfahrgesetzes 1967 (KFG 1967), BGBl. Nr. 267, dann notwendig, wenn diese Kraftfahrzeuge
+- 1. in eine Abgasklasse fallen, für die die Maßnahmen einer Verordnung gemäß § 14 Abs. 1 Z 1 IG-L nicht gelten oder für die Ausnahmen von diesen Maßnahmen festgelegt sind, und
 - 2. im örtlichen Geltungsbereich einer Verordnung gemäß § 14 Abs. 1 Z 1 IG-L betrieben werden.
+(1a) In einer Verordnung gemäß § 14 Abs. 1 IG-L kann eine Übergangsfrist von höchstens sechs Monaten ab Inkrafttreten der Verordnung für die Anbringung der Kennzeichnungsplakette vorgesehen werden, wenn dies notwendig ist, um die Erlangung der Kennzeichnungsplakette zu ermöglichen.
 (2) Die Kennzeichnung gemäß § 14a Abs. 1 IG-L hat durch die Anbringung der gemäß dieser Verordnung zutreffenden Abgasklassen-Kennzeichnungsplakette zu erfolgen.
 (3) Die Anbringung einer die tatsächliche Abgasklasse eines Kraftfahrzeuges ausweisende Abgasklassen-Kennzeichnungsplakette im Sinne dieser Verordnung ist auch dann gestattet, wenn diese Plakette nicht zum Zweck der Inanspruchnahme einer Ausnahme von mit Verordnung gemäß § 14 Abs. 1 Z 1 IG-L erlassenen zeitlichen und räumlichen Beschränkungen angebracht wird.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40140933","since":"2012-09-01","amended_by":"BGBl. II Nr. 248/2012"} -->
+<!-- {"label":"§ 2","id":"NOR40165416","since":"2014-11-01","amended_by":"BGBl. II Nr. 272/2014"} -->
 
 **Identifizierung und Zuordnung von Kraftfahrzeugen zu Abgasklassen**
-§ 2. (1) Wenn eine Identifizierung und Zuordnung eines Kraftfahrzeuges im Hinblick auf die Kennzeichnung mit einer Abgasklassen-Kennzeichnungsplakette durchgeführt wird, so ist zu überprüfen, welcher Fahrzeugklasse im Sinne des KFG 1967 und welcher Abgasklasse ein bestimmtes Kraftfahrzeug zuzuordnen ist und welcher Antriebsart der Motor, mit dem das jeweilige Kraftfahrzeug betrieben wird, entspricht. Als Grundlage für diese Feststellungen sind in der Regel die einschlägigen Datenbanken („Abgasklassifizierungsdatenbank“) sowie
-- a) die in der Zulassungsbescheinigung oder die in den jeweiligen Genehmigungsdokumenten (Typenschein, Einzelgenehmigung, Datenauszug aus der Genehmigungsdatenbank) eingetragene Fahrzeugklasse und Antriebsart sowie die unter der Rubrik „V Abgasverhalten“ oder „V9 Abgasklasse“ vermerkten Angaben,
-- b) eine Übereinstimmungsbescheinigung gemäß der Richtlinie 2007/46/EG COC (Certificates of Conformity) oder
-- c) ein von einer hierzu autorisierten Stelle ausgestellter CEMT-Nachweis der Übereinstimmung mit den technischen Anforderungen und Sicherheitsanforderungen für ein Kraftfahrzeug
-heranzuziehen.
+§ 2. (1) Wenn eine Identifizierung und Zuordnung eines Kraftfahrzeuges im Hinblick auf die Kennzeichnung mit einer Abgasklassen-Kennzeichnungsplakette durchgeführt wird, so ist zu überprüfen, welcher Fahrzeugklasse im Sinne des KFG 1967 und welcher Abgasklasse ein bestimmtes Kraftfahrzeug zuzuordnen ist und welcher Antriebsart der Motor, mit dem das jeweilige Kraftfahrzeug betrieben wird, entspricht. Für diese Feststellungen sind die entsprechenden Eintragungen in den vorgelegten Dokumenten in folgender Reihenfolge heranzuziehen:
+- a) die Zulassungsbescheinigung,
+- b) der jeweilige Genehmigungsnachweis (EG-Übereinstimmungsbescheinigung gemäß Richtlinie 2007/46/EG, Typenschein gemäß § 30 KFG 1967, Einzelgenehmigungsbescheid gemäß § 31 oder § 34 KFG 1967),
+- c) der Datenauszug aus der Genehmigungsdatenbank gemäß § 28a oder § 28b KFG 1967 oder der Datenausdruck gemäß § 33 oder § 39 KFG 1967, oder
+- d) ein von einer hierzu autorisierten Stelle ausgestellter CEMT-Nachweis der Übereinstimmung mit den technischen Anforderungen und Sicherheitsanforderungen für ein Kraftfahrzeug.
+Wenn in diesen Dokumenten keine Abgasklasse angegeben ist, dann ist die Identifizierung und Zuordnung nach den Bestimmungen der Anlage 1 durchzuführen.
 (2) Ist das Abgasverhalten eines Kraftfahrzeuges nicht gemäß Abs. 1 bestimmbar oder weicht es beispielsweise durch nachträgliche Änderungen von den allgemeinen Daten oder Eintragungen ab, so kann eine Identifizierung und Zuordnung eines Kraftfahrzeuges nach Abgasklasse anhand einer Bescheinigung des Erzeugers des Fahrzeuges oder eines inländischen Bevollmächtigten gemäß § 29 Abs. 2 KFG 1967 vorgenommen werden, mit der zumindest die Fahrzeugidentifizierungsnummer, die Fahrzeugklasse, die Antriebsart des Fahrzeugs, der Erzeuger und die jeweilige Abgasklasse zweifelsfrei und fachlich richtig bestätigt wird. Wenn keine Unterlagen verfügbar sind oder die vorhandenen Unterlagen keine verlässlichen Feststellungen hinsichtlich der Abgasklasse ermöglichen, so ist gemäß § 14a Abs. 2 IG-L vorzugehen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40138153","since":"2012-09-01"} -->
+<!-- {"label":"§ 3","id":"NOR40165417","since":"2014-11-01","amended_by":"BGBl. II Nr. 272/2014"} -->
 
 **Aussehen, Abmessung und Beschaffenheit der Abgasklassen-Kennzeichnungsplakette**
-§ 3. (1) Die Abgasklassen-Kennzeichnungsplaketten sind gemäß der Anlage dieser Verordnung auszuführen und mit einer fortlaufenden Nummerierung zu versehen. Sie haben die Zuordnung zur Abgasklasse, die Antriebsart (Benzin, Diesel oder alternative Antriebe im Sinne des § 14 Abs. 2 Z 5 IG-L), die Fahrzeugklasse gemäß dem KFG 1967, das Vorhandensein eines funktionierenden Partikelfilters und weitere Informationen gemäß der Anlage ersichtlich zu machen. Das Vorhandensein eines funktionierenden Partikelfilters ist jedenfalls mittels Vorlage eines Teilegutachtens und eines Nachweises über den fachgerechten Einbau nachzuweisen.
-(2) Für die Kennzeichnung von Fahrzeugen, die in die im KFG 1967 beschriebene Abgasklasse mit der Bezeichnung „Euro 1“ fallen, ist die Abgasklassen-Kennzeichnungsplakette gemäß der Abbildung 1 der Anlage zu verwenden.
-(3) Für die Kennzeichnung von Fahrzeugen, die in die Abgasklasse „Euro 2“ fallen, ist die Abgasklassen-Kennzeichnungsplakette gemäß der Abbildung 2 der Anlage zu verwenden.
-(4) Für die Kennzeichnung von Fahrzeugen, die in die Abgasklasse „Euro 3“ fallen, ist die Abgasklassen-Kennzeichnungsplakette gemäß der Abbildung 3 der Anlage zu verwenden.
-(5) Für die Kennzeichnung von Fahrzeugen, die in die Abgasklasse „Euro 4“ fallen, ist die Abgasklassen-Kennzeichnungsplakette gemäß der Abbildung 4 der Anlage zu verwenden.
-(6) Für die Kennzeichnung von Fahrzeugen, die in die Abgasklasse „Euro 5“ oder höher fallen, ist die Abgasklassen-Kennzeichnungsplakette gemäß der Abbildung 5 der Anlage zu verwenden.
+§ 3. (1) Die Abgasklassen-Kennzeichnungsplaketten sind gemäß der Anlage 2 dieser Verordnung auszuführen und mit einer fortlaufenden Nummerierung zu versehen. Sie haben die Zuordnung zur Abgasklasse, die Antriebsart (Benzin, Diesel oder alternative Antriebe im Sinne des § 14 Abs. 2 Z 5 IG-L), die Fahrzeugklasse gemäß dem KFG 1967, das Vorhandensein eines funktionierenden Partikelfilters und weitere Informationen gemäß der Anlage 2 ersichtlich zu machen. Das Vorhandensein eines funktionierenden Partikelfilters ist jedenfalls mittels Vorlage eines Teilegutachtens und eines Nachweises über den fachgerechten Einbau nachzuweisen.
+(2) Für die Kennzeichnung von Fahrzeugen, die in die im KFG 1967 und in der Anlage 1 beschriebene Abgasklasse mit der Bezeichnung „Euro 1“ fallen, ist die Abgasklassen-Kennzeichnungsplakette gemäß der Abbildung 1 der Anlage 2 zu verwenden.
+(3) Für die Kennzeichnung von Fahrzeugen, die in die Abgasklasse „Euro 2“ fallen, ist die Abgasklassen-Kennzeichnungsplakette gemäß der Abbildung 2 der Anlage 2 zu verwenden.
+(4) Für die Kennzeichnung von Fahrzeugen, die in die Abgasklasse „Euro 3“ fallen, ist die Abgasklassen-Kennzeichnungsplakette gemäß der Abbildung 3 der Anlage 2 zu verwenden.
+(5) Für die Kennzeichnung von Fahrzeugen, die in die Abgasklasse „Euro 4“ fallen, ist die Abgasklassen-Kennzeichnungsplakette gemäß der Abbildung 4 der Anlage 2 zu verwenden.
+(6) Für die Kennzeichnung von Fahrzeugen, die in die Abgasklasse „Euro 5“ fallen, ist die Abgasklassen-Kennzeichnungsplakette gemäß der Abbildung 5 der Anlage 2 zu verwenden.
+(7) Für die Kennzeichnung von Fahrzeugen, die in die Abgasklasse „Euro 6“ oder höher fallen, ist die Abgasklassen-Kennzeichnungsplakette gemäß der Abbildung 6 der Anlage 2 zu verwenden.
+(8) Für die Kennzeichnung von Fahrzeugen mit einem Alternativantrieb gemäß § 14 Abs. 2 Z 5 ist die Abgasklassen-Kennzeichnungsplakette gemäß der Abbildung 6 der Anlage 2 zu verwenden und der Buchstabe „A“ zu stanzen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40140934","since":"2012-09-01","amended_by":"BGBl. II Nr. 248/2012"} -->
+<!-- {"label":"§ 4","id":"NOR40165418","since":"2014-11-01","amended_by":"BGBl. II Nr. 272/2014"} -->
 
 **Anbringung der Abgasklassen-Kennzeichnungsplakette am Kraftfahrzeug**
-§ 4. (1) Die Anbringung der jeweils zugeordneten Abgasklassen-Kennzeichnungsplakette hat durch die Befugten im Sinne des § 5 zu erfolgen, soweit nicht Abs. 4 anzuwenden ist. Die Befugten haben die zutreffende Abgasklassen-Kennzeichnungsplakette zu verwenden, die zutreffenden Lochungen anzubringen und die als fahrzeugspezifische Information vorgesehenen letzten sechs Stellen der Fahrzeugidentifizierungsnummer in die jeweilige Abgasklassen-Kennzeichnungsplakette einzustanzen. Dabei ist gemäß der Anlage dieser Verordnung vorzugehen.
-(2) Die Abgasklassen-Kennzeichnungsplakette muss so am Fahrzeug angebracht sein, dass die Abgasklasse, die Antriebsart, die Fahrzeugidentifizierungsnummer und die weiteren vorgesehenen Informationen über das Fahrzeug durch die in den entsprechenden Feldern der Abgasklassen-Kennzeichnungsplakette angebrachte Lochmarkierung nach dem Anbringen der Abgasklassen-Kennzeichnungsplakette auf dem Fahrzeug deutlich sichtbar sind.
+§ 4. (1) Die Anbringung der jeweils zugeordneten Abgasklassen-Kennzeichnungsplakette hat durch die Befugten im Sinne des § 5 zu erfolgen, soweit nicht Abs. 4 anzuwenden ist. Die Befugten haben die zutreffende Abgasklassen-Kennzeichnungsplakette zu verwenden, die zutreffenden Lochungen anzubringen und die als fahrzeugspezifische Information vorgesehenen letzten sechs Stellen der Fahrzeugidentifizierungsnummer in die jeweilige Abgasklassen-Kennzeichnungsplakette einzustanzen. Dabei ist gemäß der Anlage 2 dieser Verordnung vorzugehen.
+(1a) Wenn ein fachgerechtes Einstanzen der letzten sechs Stellen der Fahrzeugidentifizierungsnummer mit außerordentlich großem Aufwand für die Befugten im Sinne des § 5 verbunden ist, können bei Abgasklassen-Kennzeichnungsplaketten gemäß § 3 Abs. 3 bis 8 an derselben Stelle die letzten sechs Stellen der Fahrzeugidentifizierungsnummer auch mit Hilfe eines schwarzen, permanenten, wasserfesten und lichtbeständigen Stiftes auf der Abgasklassen-Kennzeichnungsplakette handschriftlich angebracht werden.
+(2) Die Abgasklassen-Kennzeichnungsplakette muss so am Fahrzeug angebracht sein, dass die Abgasklasse, die Antriebsart, die Fahrzeugidentifizierungsnummer und die weiteren vorgesehenen Informationen über das Fahrzeug durch die in den entsprechenden Feldern der Abgasklassen-Kennzeichnungsplakette angebrachte Lochmarkierung oder Beschriftung nach dem Anbringen der Abgasklassen-Kennzeichnungsplakette auf dem Fahrzeug deutlich sichtbar sind.
 (3) Die Abgasklassen-Kennzeichnungsplakette muss innen am Fahrzeug angebracht sein; bei Fahrzeugen mit karosserieartigem Aufbau im rechten Seitenbereich der Windschutzscheibe, unmittelbar neben oder unter der Begutachtungsplakette gemäß § 57a KFG 1967; bei Fahrzeugen mit klappbaren Windschutzscheiben, mit Windschutzscheiben, die eine Anbringung der Abgasklassen-Kennzeichnungsplakette innerhalb der oben angeführten Maße nicht gestatten, sowie bei Fahrzeugen ohne Windschutzscheibe gilt das Mitführen der Abgasklassen-Kennzeichnungsplaketten mit den Fahrzeugpapieren als ordnungsgemäße Anbringung im Sinne des § 14a Abs. 1 IG-L.
 (4) Für Lastkraftwagen und Omnibusse mit einem höchstzulässigen Gesamtgewicht von über 3,5 Tonnen gilt, dass die Befugten im Sinne des § 5 nicht verpflichtet sind, die Abgasklassen-Kennzeichnungsplakette jeweils am Fahrzeug anzubringen. Nach der Identifizierung und Zuordnung des Fahrzeugs im Sinne des § 2 und der Durchführung der Lochungen im Sinne des Abs. 1 dürfen die Befugten im Sinne des § 5 die Abgasklassen-Kennzeichnungsplaketten für solche Fahrzeuge zur eigenverantwortlichen Anbringung am jeweiligen Kraftfahrzeug an den Fahrzeughalter oder seinen Bevollmächtigten ausfolgen.
 (5) Das Anbringen mehrerer Abgasklassen-Kennzeichnungsplaketten gemäß dieser Verordnung an einem Fahrzeug nebeneinander oder übereinander ist verboten.
@@ -78,35 +83,44 @@ heranzuziehen.
 § 7. Der Abgasklassen-Kennzeichnungsplakette gemäß dieser Verordnung gleichwertige, durch Gesetz oder behördlich festgelegte und klar erkennbare Kennzeichnungen von nicht im Inland zugelassenen Kraftfahrzeugen gemäß den Vorschriften anderer Mitgliedstaaten des Europäischen Wirtschaftsraumes gelten als Kennzeichnung gemäß dieser Verordnung, wenn aus der jeweiligen Kennzeichnung zumindest die Abgasklasse oder die maßgeblichen Abgaswerte des Fahrzeuges und weitere für den Vollzug einer Maßnahme gemäß §14 IG-L notwendigen Informationen eindeutig ersichtlich sind. Kennzeichnungen, die dieser Gleichwertigkeitsklausel entsprechen, werden auf der Internetseite des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft veröffentlicht.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40138158","since":"2012-09-01"} -->
+<!-- {"label":"§ 8","id":"NOR40165419","since":"2014-11-01","amended_by":"BGBl. II Nr. 272/2014"} -->
 
 **Inkrafttreten**
 § 8. Diese Verordnung tritt am 1. September 2012 in Kraft.
+(2) § 1 Abs. 1 und 1a, § 2 Abs. 1, § 3, § 4 Abs. 1, 1a und 2, § 8 Abs. 2 sowie die Anlagen 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 272/2014 treten mit Ablauf des Tages der Kundmachung der genannten Verordnung in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40140936","since":"2012-09-01","amended_by":"BGBl. II Nr. 248/2012"} -->
+<!-- {"label":"Anl. 1","id":"NOR40165421","since":"2014-11-01","amended_by":"BGBl. II Nr. 272/2014"} -->
 
-**Anlage**
-Die Abgasklassen-Kennzeichnungsplakette muss nach den unten dargestellten Mustern ausgeführt sein und aus einer lichtechten, wetterfesten, widerstandsfähigen Folie bestehen. Sie muss mit einem festgesetzten Schutzzeichen (Ensure) versehen sein, das unter den Außenschichten der Folie angebracht ist. Sie muss an ihrer Oberseite ein Feld aufweisen, in das die letzten sechs Stellen der Fahrzeugidentifizierungsnummer einzustanzen sind.
+**Anlage 1**
+(Anm.: Anlage als PDF dokumentiert)
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40165420","since":"2014-11-01","amended_by":"BGBl. II Nr. 272/2014"} -->
+
+**Anlage 2**
+Die Abgasklassen-Kennzeichnungsplakette muss nach den unten dargestellten Mustern ausgeführt sein und aus einer lichtechten, wetterfesten, widerstandsfähigen Folie bestehen. Sie muss mit einem festgesetzten Schutzzeichen (Ensure) versehen sein, das unter den Außenschichten der Folie angebracht ist. Sie muss an ihrer Oberseite ein Feld aufweisen, in das die letzten sechs Stellen der Fahrzeugidentifizierungsnummer einzustanzen oder gemäß § 4 Abs. 1a einzutragen sind.
 Die Folie muss folgende Voraussetzungen erfüllen:
 - 1. sie muss aus einem im Licht eines Scheinwerfers weiß oder gelb rückstrahlenden Stoff bestehen;
 - 2. ihre rückstrahlenden Teile müssen hinsichtlich ihrer Rückstrahlwirkung den Anforderungen entsprechen;
 - 3. sie muss im Siebdruckverfahren mittels lichtechten, lasierenden UV-beständigen Farben bedruckt sein;
-- 4. sie muss auf der Vorderseite mit einer bis zur Anbringung am Fahrzeug geschützten, vorbeschichteten, transparenten, zur Anbringung an der Innenseite von Scheiben des Fahrzeuges bei Temperaturen von nicht weniger als -5° C geeigneten Klebeschicht verstehen sein; die Haftung am Fahrzeug muss innerhalb eines Temperaturbereiches von -35 °C bis +70°C gewährleistetet sein;
+- 4. sie muss auf der Vorderseite mit einer bis zur Anbringung am Fahrzeug geschützten, vorbeschichteten, transparenten, zur Anbringung an der Innenseite von Scheiben des Fahrzeuges bei Temperaturen von nicht weniger als 5° C geeigneten Klebeschicht verstehen sein; die Haftung am Fahrzeug muss innerhalb eines Temperaturbereiches von 35 °C bis +70°C gewährleistetet sein;
 - 5. sie muss mit einem festgesetzten Schutzzeichen (Ensure) versehen sein, das unter den Außenschichten der Folie angebracht ist und einen integralen Bestandteil der retro-reflektierenden Folie bildet, der weder durch chemische noch durch mechanische Einwirkungen geändert, eliminiert oder verändert werden kann;
 - 6. sie muss auf dem an ihrem Kopf befindlichen Feld eine aus lateinischen Großbuchstaben und arabischen Ziffern bestehende fortlaufende Nummerierung tragen, die zur nachträglichen Ermittlung des Erzeugers der Plakette geeignet ist;
 - 7. sie muss die unten angeführten Prüfvorschriften erfüllen.
 Abgasklassen-Kennzeichnungsplaketten:
-/Dokumente/Bundesnormen/NOR40140936/image001.png
+/Dokumente/Bundesnormen/NOR40165420/image001.png
 Abbildung 1
-/Dokumente/Bundesnormen/NOR40140936/image002.png
+/Dokumente/Bundesnormen/NOR40165420/image002.png
 Abbildung 2
-/Dokumente/Bundesnormen/NOR40140936/image003.png
+/Dokumente/Bundesnormen/NOR40165420/image003.png
 Abbildung 3
-/Dokumente/Bundesnormen/NOR40140936/image004.png
+/Dokumente/Bundesnormen/NOR40165420/image004.png
 Abbildung 4
-/Dokumente/Bundesnormen/NOR40140936/image005.png
+/Dokumente/Bundesnormen/NOR40165420/image005.png
 Abbildung 5
+/Dokumente/Bundesnormen/NOR40165420/image006.jpg
+Abbildung 6
 P = Partikelfilter (Vorlage eines Teilegutachtens und eines Nachweises des fachkundigen Einbaus)
 M = Fahrzeugklasse M
 N = Fahrzeugklasse N
