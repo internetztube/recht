@@ -68,7 +68,7 @@ language_status: "official"
 (12) Nicht berufliche Verwenderinnen oder nicht berufliche Verwender dürfen ausschließlich Pflanzenschutzmittel verwenden, die gemäß § 11 der Pflanzenschutzmittelverordnung 2011 für den Haus- und Kleingartenbereich zugelassen sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40015734","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 5","id":"LBG40016524","since":"2014-11-05","amended_by":"LGBl. Nr. 45/2014"} -->
 
 **§ 5**
 **Ausbildungsbescheinigung**
@@ -85,6 +85,7 @@ language_status: "official"
 (7) Die Bezirksverwaltungsbehörde hat die Ausbildungsbescheinigung mit Bescheid zu entziehen, wenn die Voraussetzungen für ihre Erteilung nicht mehr gegeben sind. Entzogene Ausbildungsbescheinigungen sind der Behörde zurückzustellen.
 (8) Beraterinnen oder Berater gemäß § 2 Abs. 1 Z 1 unterliegen ebenfalls der Fortbildungsverpflichtung gemäß Abs. 6.
 (9) Die Aufgaben der Burgenländischen Landwirtschaftskammer nach den Abs. 5 und 6 sind solche des übertragenen Wirkungsbereichs. Die Burgenländische Landwirtschaftskammer ist bei der Besorgung dieser Aufgaben an die Weisungen der Landesregierung gebunden.
+(10) Gültige Ausbildungsbescheinigungen anderer Bundesländer gemäß Art. 5 der Richtlinie 2009/128/EG sowie Bescheinigungen gemäß § 3 Abs. 1 der Pflanzenschutzmittelverordnung 2011 des Bundes sind einer Ausbildungsbescheinigung gemäß dieser Bestimmung gleichwertig.
 
 ## § 6
 <!-- {"label":"§ 6","id":"LBG40013477","since":"2012-06-19"} -->
@@ -103,14 +104,14 @@ language_status: "official"
 (3) Die Landesregierung hat mit Verordnung nähere Vorschriften, insbesondere über das Aussehen und die Beschaffenheit der Ausbildungsbescheinigung, zu erlassen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40013478","since":"2012-06-19"} -->
+<!-- {"label":"§ 7","id":"LBG40016525","since":"2014-11-05","amended_by":"LGBl. Nr. 45/2014"} -->
 
 **§ 7**
 **Anerkennung von Berufsqualifikationen**
 (1) Die Landesregierung hat auf schriftlichen Antrag
 - 1. eines österreichischen Staatsbürgers, eines Staatsangehörigen eines EU-Mitgliedstaates oder EWR-Vertragsstaates oder der Schweizerischen Eidgenossenschaft oder
-- 2. eines langfristig aufenthaltsberechtigten Drittstaatsangehörigen im Sinne der Richtlinie 2003/109/EG oder
-- 3. eines Familienangehörigen im Sinne des Art. 24 der Richtlinie 2004/38/EG auszusprechen, ob und inwieweit seine Qualifikation mit jener nach § 3 gleichwertig ist, wenn diese Person Befähigungs- oder Ausbildungsnachweise eines EU-Mitgliedstaates oder EWR-Vertragsstaates oder der Schweizerischen Eidgenossenschaft vorlegt, die Art. 13 Abs. 1 oder 2 der Richtlinie 2005/36/EG entsprechen. Das in diesem Gesetz festgelegte Berufsausbildungsniveau entspricht dem Art. 11 lit. a der Richtlinie.
+- 2. eines Staatsangehörigen eines Drittstaates, soweit diese hinsichtlich der Anerkennung von Berufsqualifikationen nach dem Recht der Europäischen Union oder auf Grund eines Staatsvertrages gleichzustellen sind,
+auszusprechen, ob und inwieweit seine Qualifikation mit jener nach § 3 gleichwertig ist, wenn diese Person Befähigungs- oder Ausbildungsnachweise eines EU-Mitgliedstaates oder EWR-Vertragsstaates oder der Schweizerischen Eidgenossenschaft vorlegt, die Art. 13 Abs. 1 oder 2 der Richtlinie 2005/36/EG entsprechen. Das in diesem Gesetz festgelegte Berufsausbildungsniveau entspricht dem Art. 11 lit. a der Richtlinie.
 (2) Sämtliche Unterlagen sind in deutscher Sprache oder in beglaubigter Übersetzung vorzulegen. Hat die Landesregierung berechtigte Zweifel an der Echtheit der Unterlagen, kann sie von den zuständigen Behörden des Ausstellungsstaates eine Bestätigung der Authentizität verlangen.
 (3) Die Landesregierung hat der antragstellenden Person binnen eines Monats den Empfang der Unterlagen gemäß Abs. 2 zu bestätigen und ihr gegebenenfalls mitzuteilen, welche Unterlagen fehlen (§ 13 Abs. 3 AVG).
 (4) Die Landesregierung hat über einen Antrag gemäß Abs. 1 ohne unnötigen Aufschub, längstens jedoch binnen vier Monaten, zu entscheiden. Die Anerkennung gilt von Gesetzes wegen als erteilt, wenn der Bescheid nicht innerhalb von vier Monaten erlassen wurde.
@@ -260,19 +261,19 @@ Die Landesregierung hat den Behörden des Bundes die zur Erfüllung unionsrechtl
 - c) die Kontrolle der Verwendung von Pflanzenschutzmitteln gemäß Art. 68 erster Unterabsatz der Verordnung (EG) Nr. 1107/2009 bis zum 31. Mai nach Abschluss des Jahres, auf das sich der Bericht bezieht.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40013488","since":"2012-06-19"} -->
+<!-- {"label":"§ 17","id":"LBG40016526","since":"2014-11-05","amended_by":"LGBl. Nr. 45/2014"} -->
 
 **§ 17**
 **Verweise**
 (1) Verweise in diesem Gesetz auf andere Landesgesetze sind als Verweise auf die jeweils geltende Fassung zu verstehen.
 (2) Verweise in diesem Gesetz auf Rechtsvorschriften des Bundes sind als Verweise auf folgende Fassungen zu verstehen:
-- 1. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51, in der Fassung des Gesetzes BGBl. I Nr. 100/2011;
-- 2. Chemikaliengesetz 1996 - ChemG 1996, BGBl. I Nr. 53/1997, in der Fassung des Gesetzes BGBl. I Nr. 7/2012;
-- 3. Gewerbeordnung 1994 - GewO 1994, BGBl. Nr. 194, in der Fassung des Gesetzes BGBl. I Nr. 144/2011;
-- 4. Pflanzenschutzmittelgesetz 1997 - PMG 1997, BGBl. I Nr. 60, in der Fassung des Gesetzes BGBl. I Nr. 86/2009;
-- 5. Pflanzenschutzmittelgesetz 2011, BGBl. I Nr. 10;
-- 6. Pflanzenschutzmittelverordnung 2011, BGBl. II Nr. 233;
-- 7. Verwaltungsstrafgesetz 1991 - VStG, BGBl. Nr. 52, in der Fassung des Gesetzes BGBl. I Nr. 100/2011.
+- 1. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Gesetzes BGBl. I Nr. 161/2013;
+- 2. Chemikaliengesetz 1996 - ChemG 1996, BGBl. I Nr. 53/1997, in der Fassung des Gesetzes BGBl. I Nr. 97/2013;
+- 3. Gewerbeordnung 1994 - GewO 1994, BGBl. Nr. 194/1994, in der Fassung des Gesetzes BGBl. I Nr. 212/2013;
+- 4. Pflanzenschutzmittelgesetz 1997 - PMG 1997, BGBl. I Nr. 60/1997, in der Fassung des Gesetzes BGBl. I Nr. 86/2009;
+- 5. Pflanzenschutzmittelgesetz 2011, BGBl. I Nr. 10/2011, in der Fassung des Gesetzes BGBl. I Nr. 189/2013;
+- 6. Pflanzenschutzmittelverordnung 2011, BGBl. II Nr. 233/2011, in der Fassung der Verordnung BGBl. II Nr. 198/2013;
+- 7. Verwaltungsstrafgesetz 1991 - VStG, BGBl. Nr. 52/1991, in der Fassung des Gesetzes BGBl. I Nr. 33/2013.
 (3) Verweise in diesem Gesetz auf Rechtsvorschriften der Europäischen Union sind als Verweise auf folgende Fassungen zu verstehen:
 - 1. Richtlinie 91/414/EWG über das Inverkehrbringen von Pflanzenschutzmitteln, ABl. Nr. L 230 vom 19.08.1991 S. 1, in der Fassung der Änderung durch die Richtlinie 2011/60/EU, ABl. Nr. L 136 vom 24.05.2011 S. 58;
 - 2. Richtlinie 2000/60/EG zur Schaffung eines Ordnungsrahmens für Maßnahmen der Gemeinschaft im Bereich der Wasserpolitik, ABl. Nr. L 327 vom 22.12.2000 S. 1, in der Fassung der Änderung durch die Richtlinie 2009/31/EG, ABl. Nr. L 140 vom 05.06.2009 S. 114;
@@ -282,7 +283,10 @@ Die Landesregierung hat den Behörden des Bundes die zur Erfüllung unionsrechtl
 - 6. Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, in der Fassung der Änderung durch die Verordnung (EU) Nr. 213/2011, ABl. Nr. L 59 vom 04.03.2011 S. 4, und der Berichtigung ABl. Nr. L 33 vom 03.02.2009 S. 49;
 - 7. Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27.12.2006 S. 36;
 - 8. Richtlinie 2009/128/EG über einen Aktionsrahmen der Gemeinschaft für die nachhaltige Verwendung von Pestiziden, ABl. Nr. L 309 vom 24.11.2009 S. 71, in der Fassung der Berichtigung ABl. Nr. L 161 vom 29.06.2010 S. 11;
-- 9. Verordnung (EG) Nr. 1107/2009 über das Inverkehrbringen von Pflanzenschutzmitteln und zur Aufhebung der Richtlinien 79/117/EWG und 91/414/EWG des Rates, ABl. Nr. L 309 vom 24.11.2009 S. 1.
+- 9. Verordnung (EG) Nr. 1107/2009 über das Inverkehrbringen von Pflanzenschutzmitteln und zur Aufhebung der Richtlinien 79/117/EWG und 91/414/EWG des Rates, ABl. Nr. L 309 vom 24.11.2009 S. 1;
+- 10. Richtlinie 2009/50/EG über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hochqualifizierten Beschäftigung, ABl. Nr. L 155 vom 18.06.2009 S. 17;
+- 11. Richtlinie 2011/95/EU über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Personen mit Anspruch auf internationalen Schutz, für einen einheitlichen Status für Flüchtlinge oder für Personen mit Anrecht auf subsidiären Schutz und für den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 337 vom 20.12.2011 S. 9;
+- 12. Richtlinie 2011/98/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaates aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. Nr. L 343 vom 23.12.2011 S. 1.
 
 ## § 18
 <!-- {"label":"§ 18","id":"LBG40015738","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
@@ -304,7 +308,7 @@ Die Landesregierung hat den Behörden des Bundes die zur Erfüllung unionsrechtl
 (4) Die Frist für die Verfolgungsverjährung beträgt ein Jahr.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40013490","since":"2012-06-19"} -->
+<!-- {"label":"§ 19","id":"LBG40016527","since":"2014-11-05","amended_by":"LGBl. Nr. 45/2014"} -->
 
 **§ 19**
 **Umsetzungshinweise**
@@ -316,7 +320,10 @@ Die Landesregierung hat den Behörden des Bundes die zur Erfüllung unionsrechtl
 - 5. Richtlinie 2005/36/EG;
 - 6. Richtlinie 2006/123/EG;
 - 7. Richtlinie 2009/128/EG;
-- 8. Richtlinie 2011/51/EU.
+- 8. Richtlinie 2011/51/EU;
+- 9. Richtlinie 2009/50/EG;
+- 10. Richtlinie 2011/95/EU;
+- 11. Richtlinie 2011/98/EU.
 (2) Dieses Gesetz dient der Vollziehung der Verordnung (EG) Nr. 1107/2009.
 
 ## § 20
@@ -328,10 +335,11 @@ Die Landesregierung hat den Behörden des Bundes die zur Erfüllung unionsrechtl
 (2) Bis 25. November 2015 dürfen Pflanzenschutzmittel von Verwenderinnen oder Verwendern, die sachkundig im Sinne des § 3 Abs. 2 und 3 und § 11 Abs. 1 und 2 des Burgenländischen Pflanzenschutzmittelgesetzes, LGBl. Nr. 32/1995, in der Fassung des Gesetzes LGBl. Nr. 57/2006, sind, ohne Ausbildungsbescheinigung gemäß § 5 verwendet werden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40015739","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 21","id":"LBG40016528","since":"2014-11-05","amended_by":"LGBl. Nr. 45/2014"} -->
 
 **§ 21**
 **Inkrafttreten, Außerkrafttreten**
 (1) Dieses Gesetz tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (2) Mit Inkrafttreten dieses Gesetzes tritt das Gesetz über die Verwendung von Pflanzenschutzmitteln in der Landwirtschaft (Burgenländisches Pflanzenschutzmittelgesetz), LGBl. Nr. 32/1995, in der Fassung des Gesetzes LGBl. Nr. 57/2006, außer Kraft.
 (3) § 5 Abs. 3 und 7, § 10 Abs. 1, § 11 Abs. 4, § 12 Abs. 4 und § 18 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
+(4) § 5 Abs. 10, § 7 Abs. 1, § 17 Abs. 2 und 3 und § 19 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 45/2014 treten mit der Kundmachung folgenden Tag in Kraft.
