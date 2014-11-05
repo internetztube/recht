@@ -25,78 +25,81 @@ Ziel dieses Gesetzes ist es,
 - 3. Festlegungen im Rahmen der Bestimmungen der Europäischen Union zu treffen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40002768","since":"2002-06-18"} -->
+<!-- {"label":"§ 2","id":"LBG40016529","since":"2014-11-05","amended_by":"LGBl. Nr. 46/2014"} -->
 
 **§ 2**
 **Begriffsbestimmungen**
-(1) In diesem Gesetz wird die Verordnung (EG) Nr. 1493/1999 des Rates vom 17. Mai 1999 über die gemeinsame Marktorganisation für Wein (ABl. Nr. L 179 vom 14. Juli 1999, S 1) als Gemeinsame Marktordnung für Wein bezeichnet.
-(2) Weinbaufluren sind Grundflächen, die zur Erzeugung von Qualitätswein gemäß §§ 10 und 11 Weingesetz 1999, BGBl. I Nr. 141, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 108/2001, geeignet sind. Es sind dies
+(1) In diesem Gesetz wird die Verordnung (EU) Nr. 1308/2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 922/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007, ABl. Nr. L 347 vom 20.12.2013 S. 671, in Verbindung mit den Artikeln 85f bis 85n der Verordnung (EG) Nr. 1234/2007 über die einheitliche GMO, ABl. Nr. L 299 vom 16.11.2007 S. 1, als Gemeinsame Marktordnung für Wein bezeichnet.
+(2) Weinbaufluren sind Grundflächen, die zur Erzeugung von Qualitätswein gemäß §§ 10 und 11 des Weingesetzes 2009, BGBl. I Nr. 111/2009, in der Fassung des Gesetzes BGBl. I Nr. 189/2013, geeignet sind. Es sind dies
 - 1. die auf Grund des § 1 Abs. 2 oder 3 Weinbaugesetz 1980, LGBl. Nr. 38/1980 in der jeweils geltenden Fassung;
 - 2. die gemäß § 4 Weinbaugesetz 1998, LGBl. Nr. 69,
 - 3. die gemäß § 4
 festgesetzten Weinbaufluren.
+(2a) Weinbaurieden sind Weinbaufluren oder Teil einer Weinbauflur, die oder der sich durch natürliche oder künstliche Grenzen oder infolge der weinbaulichen Nutzung als selbstständiger Gebietsteil darstellt und entweder schon bisher als Weinbauriede bezeichnet wurde oder infolge der Lage und Bodenbeschaffenheit die Hervorbringung gleichartiger und gleichwertiger Weine erwarten lässt.
 (3) Als Weingarten gilt
 - 1. eine Pflanzfläche von mehr als 500 m2, die zur Erzeugung von Kelter- oder Tafeltrauben (Ertragsweingarten) mit mindestens einer Weinrebe je 6 m2 bepflanzt ist;
-- 2. eine Pflanzfläche von weniger als 500 m2, wenn ein Weinbautreibender (Abs. 5) mehr als eine Anpflanzung in geringfügigem Ausmaß (Abs. 4) mit zusammen mehr als 500 m2 bewirtschaftet.
+- 2. eine Pflanzfläche von weniger als 500 m2, wenn eine Weinbautreibende oder ein Weinbautreibender (Abs. 5) mehr als eine Anpflanzung in geringfügigem Ausmaß (Abs. 4) mit zusammen mehr als 500 m2 bewirtschaftet.
 (4) Als Pflanzfläche in geringfügigem Ausmaß gilt eine Anpflanzung von weniger als 500 m2, sofern die Trauben oder der Wein zur Selbstversorgung bestimmt sind.
-(5) Weinbautreibender ist jede Person, die im Burgenland einen oder mehrere Weingärten auf eigene Rechnung und Gefahr bewirtschaftet.
-(6) Im Sinne des Artikel 7 Abs. 1 der Gemeinsamen Marktordnung für Wein gelten folgende Begriffsbestimmungen:
+(5) Weinbautreibende oder Weinbautreibender ist jede Person, die im Burgenland einen oder mehrere Weingärten auf eigene Rechnung und Gefahr bewirtschaftet.
+(6) Im Sinne dieses Gesetzes gelten folgende Begriffsbestimmungen:
 - 1. „Roden”: die vollständige Beseitigung der Rebstöcke, die sich auf einem mit Reben bepflanzten Grundstück befinden;
 - 2. „Pflanzen”: das endgültige Auspflanzen veredelter oder unveredelter Reben oder Rebenteile zum Zwecke der Erzeugung von Trauben oder zum Anlegen eines Bestandes für die Erzeugung von Edelreisern;
-- 3. „Pflanzungsrecht”: das Recht, aufgrund eines Neuanpflanzungsrechts, eines Wiederbepflanzungsrechts, eines aus einer Reserve erteilten Pflanzungsrechts oder eines neu geschaffenen Pflanzungsrechts gemäß den Bestimmungen der Artikel 3, 4, 5 und 6 der Gemeinsamen Marktordnung für Wein Reben anzupflanzen;
-- 4. „Wiederbepflanzungsrecht”: das Recht, auf einer Fläche, die hinsichtlich der Reinkultur der Fläche entspricht, auf der gemäß den Bestimmungen von Artikel 4 und Artikel 5 Absatz 8 der Gemeinsamen Marktordnung für Wein Rebstöcke gerodet wurden, Reben anzupflanzen;
+- 3. „Pflanzungsrecht“: das Recht, auf Grund eines Neuanpflanzungsrechts, eines Wiederbepflanzungsrechts oder eines aus einer Reserve erteilten Pflanzungsrechts gemäß den Bestimmungen der Artikel 85h, 85i, 85j und 85k der Gemeinsamen Marktordnung für Wein Reben anzupflanzen;
+- 4. „Wiederbepflanzungsrecht”: das Recht, auf einer Fläche, die hinsichtlich der Reinkultur der Fläche entspricht, auf der gemäß den Bestimmungen der Artikel 85i und 85j Abs. 5 der Gemeinsamen Marktordnung für Wein Rebstöcke gerodet wurden, Reben anzupflanzen;
 - 5. „Umveredelung”: die Veredelung eines Rebstocks, an dem schon vorher eine Veredelung vorgenommen wurde.
 (7) „Nachpflanzen” ist das Pflanzen von Reben auf demselben Standort, wenn Reben ausgefallen sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40002769","since":"2002-06-18"} -->
+<!-- {"label":"§ 3","id":"LBG40016530","since":"2014-11-05","amended_by":"LGBl. Nr. 46/2014"} -->
 
 **2. Abschnitt**
 **Beschränkungen des Weinbaus**
 **§ 3**
 **Flächen- und sortenmäßige Anpflanzbeschränkungen; Bewässerung**
-(1) Jeder Eigentümer, Pächter oder Fruchtnießer darf eine Pflanzfläche in geringfügigem Ausmaß (§ 2 Abs. 4) zum Zwecke der Selbstversorgung mit Wein und Weinbauerzeugnissen pflanzen.
+(1) Jede Eigentümerin oder jeder Eigentümer, Pächterin oder Pächter oder Fruchtnießerin oder Fruchtnießer darf eine Pflanzfläche in geringfügigem Ausmaß (§ 2 Abs. 4) zum Zwecke der Selbstversorgung mit Wein und Weinbauerzeugnissen pflanzen.
 (2) Das Wiederbepflanzen oder das Pflanzen aufgrund eines Pflanzungsrechtes aus der regionalen Reserve (§ 13) ist nur in Weinbaufluren (§ 2 Abs. 2) gestattet. Außerhalb von Weinbaufluren ist das Pflanzen gemäß Abs. 1 sowie das Pflanzen für Weinbauversuche oder zur Gewinnung von Vorstufen-, Basis- oder zertifiziertem Vermehrungsgut gestattet.
 (3) Das Nachpflanzen ist gestattet.
 (4) Das Bewässern von Weingärten zur Qualitätssicherung und Qualitätssteigerung ist zulässig.
-(5) Die Bezirksverwaltungsbehörde hat die Rodung der Weinbauflächen, die entgegen Artikel 2 der Gemeinsamen Marktordnung für Wein bepflanzt wurden, zu veranlassen.
+(5) Die Bezirksverwaltungsbehörde hat die Rodung der Weinbauflächen, die entgegen Artikel 85g der Gemeinsamen Marktordnung für Wein bepflanzt wurden, zu veranlassen.
 (6) In Ertragsweingärten (§ 2 Abs. 3 Z 1) dürfen nur solche Rebsorten gepflanzt werden, die aufgrund des Klimas sowie der Bodenbeschaffenheit geeignet sind, im Durchschnitt der Jahre hochwertige Trauben hervorzubringen.
 (7) Die Landesregierung hat die nach Abs. 6 in Betracht kommenden Rebsorten durch Verordnung zu bestimmen (zu klassifizieren).
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40002770","since":"2002-06-18"} -->
+<!-- {"label":"§ 4","id":"LBG40016531","since":"2014-11-05","amended_by":"LGBl. Nr. 46/2014"} -->
 
 **§ 4**
 **Weinbaufluren**
-(1) Die Bezirksverwaltungsbehörden können die von ihnen erlassenen Verordnungen über die Festsetzung der Weinbaufluren ändern, wenn Gebietsteile, die die Voraussetzungen für die Erklärung zu Weinbaufluren gemäß § 1 des Weinbaugesetzes 1969 aufgewiesen hatten, nicht berücksichtigt wurden. Weiters können die Bezirksverwaltungsbehörden ihre nach dem Weinbaugesetz 1980 und dem Weinbaugesetz 1998 erlassenen Verordnungen ändern, wenn durch unklare Formulierungen, falsche Zeichensetzung oder offensichtliche Unrichtigkeiten Gebietsteile, die die Voraussetzungen für die Erklärung zu Weinbaufluren nicht aufwiesen, in diese Verordnungen aufgenommen wurden.
-(2) Die Bezirksverwaltungsbehörden können ferner, wenn die Verminderung oder Auflassung von Weingartenflächen in bestehenden Weinbaufluren oder Teilen davon („alten Fluren”) im Interesse des Nationalparks Neusiedlersee - Seewinkel oder des Naturschutzes liegt oder wenn es aus weinbaulichen Gründen sinnvoll ist (zB Frostgefahr), diese alten Fluren auflassen und ihnen in der Größe entsprechende Gebietsteile als Weinbaufluren festsetzen, wenn diese Gebietsteile nach Lage und Beschaffenheit geeignet sind, im Durchschnitt der Jahre hochwertige Kelter- oder Tafeltrauben in natürlicher Reife hervorzubringen.
-(3) Voraussetzung für die Neufestsetzung von Weinbaufluren gemäß Abs. 2 ist ein vom Gemeinderat zu beschließender Antrag der Gemeinde. Dieser Antrag muss den Nachweis enthalten, dass die Eigentümer von zwei Dritteln der als Weinbaufluren aufzulassenden und der neu festzusetzenden Flächen mit der Auflassung bzw. Neufestsetzung einverstanden sind. Bei neu festzusetzenden Weinbaufluren muss überdies die Zustimmung von zwei Dritteln der Eigentümer der landwirtschaftlich genutzten Grundstücke im Abstand von 50 m von den in Aussicht genommenen Grenzen der neuen Fluren vorliegen. Die neu festgesetzte Weinbauflur muss mindestens 25 ha umfassen. Sie kann kleiner sein, wenn sie an eine bestehende Flur angrenzt; ein Angrenzen ist auch dann anzunehmen, wenn sich dazwischen Flächen in geringfügigem Ausmaß befinden, die nicht landwirtschaftlich genutzt sind (Waldfläche, Bachläufe u. dgl.). Die im ersten Satz vorgesehene Antragstellung ist eine Angelegenheit des eigenen Wirkungsbereiches der Gemeinde.
-(4) In einer alten Flur bestehende Weingärten dürfen weiter bewirtschaftet werden. Wird ein Weingarten in einer alten Flur gerodet, so darf das Recht auf Wiederbepflanzung auf der gerodeten Fläche nur in dem Ausmaß beansprucht werden, in welchem dem Weinbautreibenden in der neu festgesetzten Flur eine Fläche zum Pflanzen nicht zur Verfügung steht. Das Recht auf Wiederbepflanzung darf auf der gerodeten Fläche weiters dann nicht beansprucht werden, wenn und insoweit der Weinbautreibende seine Fläche in der neu festgesetzten Flur aufgrund eines anderen Rechtes auf Wiederbepflanzung bepflanzt hat.
-(5) Flächen außerhalb einer Weinbauflur, die vor dem 1.1.1995 bepflanzt wurden, können in eine bestehende Weinbauflur einbezogen werden, wenn sie
-- 1. nach Lage und Beschaffenheit geeignet sind, im Durchschnitt der Jahre hochwertige Kelter- oder Tafeltrauben in natürlicher Reife hervorzubringen und
-- 2. in einem solchen räumlichen Zusammenhang zur bestehenden Weinbauflur stehen, dass sie als Fortsetzung einer bestehenden Weinbauflur betrachtet werden können.
-Hiebei darf eine Auspflanzungsdichte von 50 % der einbezogenen Flächen nicht unterschritten werden.
-(6) Weingärten außerhalb einer Weinbauflur, die vor dem 1.1.1995 bepflanzt wurden und in keinem unmittelbaren räumlichen Zusammenhang zu einer bestehenden Weinbauflur (Abs. 5) stehen, können zu einer Weinbauflur erklärt werden, wenn die Voraussetzungen des Abs. 5 Z 1 vorliegen.
-(7) Die Bezirksverwaltungsbehörde kann in den Bezirken Oberwart, Güssing und Jennersdorf in jenen Katastralgemeinden, in denen keine Weinbaufluren nach Abs. 1 bestehen, Gebietsteile als Weinbauflur festsetzen, wenn diese nach Lage und Beschaffenheit geeignet sind, im Durchschnitt der Jahre hochwertige Trauben in natürlicher Reife hervorzubringen. Diese Gebietsteile müssen eine Hanglage aufweisen.
-(8) Wird eine Änderung von Weinbaufluren durch die neue Flureinteilung im Zuge eines Verfahrens zur Zusammenlegung landwirtschaftlicher Grundstücke erforderlich, so hat die Bezirksverwaltungsbehörde die erforderliche Änderung spätestens zwei Jahre nach Anordnung der vorläufigen Übernahme der Grundabfindungen gemäß § 26 Flurverfassungs-Landesgesetz, LGBl. Nr. 40/1970 idF des Gesetzes LGBl. Nr. 32/2001, mit Verordnung festzusetzen.
-(9) Haben Weinbaufluren eine wesentliche Verminderung ihrer Fläche erfahren (zB durch Verbauung), dürfen die Weinbaufluren ohne Flächenvergrößerung geändert werden.
-(10) Vor Erlassung von Verordnungen gemäß Abs. 1 bis 9 ist die Burgenländische Landwirtschaftskammer zu hören.
-(11) Verordnungen gemäß Abs. 1 bis 9 sind im Landesamtsblatt für das Burgenland kundzumachen.
+(1) Die Bezirksverwaltungsbehörde kann mit Verordnung Weinbaufluren festlegen, wenn die Grundflächen nach Lage und Beschaffenheit zur Erzeugung von Qualitätswein geeignet sind. Die Abgrenzung hat nach Gemeinden und nach Grundstücken zu erfolgen.
+(2) Bestehende Weinbaufluren dürfen geändert werden, wenn eine Verminderung der weinbaulich nutzbaren Fläche (zB durch Verbauung) erfolgt ist.
+(3) Eine neue Weinbauflur muss mindestens 10 ha umfassen. Sie kann kleiner sein, wenn
+- 1. sie unmittelbar an eine bestehende Flur angrenzt oder
+- 2. die Festlegung im öffentlichen Interesse (zB für touristische Zwecke) liegt oder
+- 3. wenn nach Anhörung der Höheren Bundeslehranstalt und Bundesamt für Wein- und Obstbau in Klosterneuburg festgestellt wird, dass die Weinbauflur auf Grund ihrer besonders hochwertigen Lage geeignet ist, hohe Weinqualitäten zu erbringen.
+(4) Vor Erlassung einer Verordnung gemäß Abs. 1 und 2 sind die betroffenen Gemeinden, das Regionale Weinkomitee Burgenland, die Burgenländische Landwirtschaftskammer und die Agrarbehörde, sofern im betroffenen Gebiet ein Agrarverfahren anhängig ist, zu hören.
+(5) Verordnungen gemäß Abs. 1 und 2 sind im Landesamtsblatt für das Burgenland kundzumachen.
+
+## § 4a
+<!-- {"label":"§ 4a","id":"LBG40016538","since":"2014-11-05","amended_by":"LGBl. Nr. 46/2014"} -->
+
+**§ 4a**
+**Weinbaurieden**
+(1) Die Bezirksverwaltungsbehörde hat mit Verordnung Weinbaurieden, welche in Riede und Subriede unterteilt werden können, zu bezeichnen. Die Abgrenzung der Weinbaurieden hat nach Gemeinden und nach Grundstücken anhand eines Planes zu erfolgen.
+(2) Das Regionale Weinkomitee Burgenland kann der Bezirksverwaltungsbehörde einen Vorschlag unter Anschluss einer planlichen Darstellung vorlegen.
+(3) Vor Erlassung der Verordnung sind die betroffenen Gemeinden, das Regionale Weinkomitee Burgenland, die Burgenländische Landwirtschaftskammer und die Agrarbehörde, sofern im betroffenen Gebiet ein Agrarverfahren anhängig ist, zu hören.
+(4) Verordnungen gemäß Abs. 1 sind im Landesamtsblatt für das Burgenland kundzumachen.
+(5) Die Bezirksverwaltungsbehörde hat die Verordnung gemäß Abs. 1 alle fünf Jahre, beginnend mit der erstmaligen Erlassung dieser, nach topografischen und wirtschaftlichen Gesichtspunkten zu prüfen. Ist eine Änderung erforderlich, so hat die Änderung unter Einhaltung des Verfahrens gemäß der Abs. 2 bis 4 zu erfolgen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40002771","since":"2002-06-18"} -->
+<!-- {"label":"§ 5","id":"LBG40016532","since":"2014-11-05","amended_by":"LGBl. Nr. 46/2014"} -->
 
 **§ 5**
 **Wiederbepflanzung**
-(1) Dem Weinbautreibenden, der
-- 1. eine in seiner Bewirtschaftung stehende Weingartenfläche rodet oder in der Zeit zwischen dem 1. August 2000 und dem Inkrafttreten dieses Gesetzes gerodet hat;
-- 2. ein Wiederbepflanzungsrecht gemäß § 15 Weinbaugesetz 1998, LGBl. Nr. 69, erworben hat,
-steht innerhalb seines Betriebes, sofern keine andere zivilrechtliche Regelung besteht und die Rodung nach Z 1 keine gesetzwidrige Rebpflanzung umfasst, ein Wiederbepflanzungsrecht gemäß Artikel 4 Abs. 1 der Gemeinsamen Marktordnung für Wein zu. Die Auspflanzfläche darf das Ausmaß der gerodeten Weingartenfläche nicht überschreiten.
-(2) Weiters darf das Recht auf Wiederbepflanzung von einem Weinbautreibenden dann ganz oder teilweise auf einen anderen Weinbautreibenden für Anpflanzungen im Land übertragen werden, sofern die Rodung keine gesetzwidrige Rebpflanzung umfasst und eine Zustimmungserklärung des übertragenden Weinbautreibenden vorliegt. Die übertragene Fläche darf das Ausmaß der gerodeten Weingartenfläche nicht überschreiten.
-(3) Die Übertragung des Rechtes auf Wiederbepflanzung ist vom Rechtserwerber der Bezirksverwaltungsbehörde, in deren Bereich die Hauptbetriebsstätte des Übertragenden liegt, zu melden (§ 11 Abs. 5). Hauptbetriebsstätte ist die Stelle, von der aus die Weingärten als landwirtschaftliche Einheit bewirtschaftet werden.
+(1) Weinbautreibenden, die eine in ihrer Bewirtschaftung stehende Weingartenfläche roden oder ein Wiederbepflanzungsrecht nach dem Weinbaugesetz 2001, LGBl. Nr. 61/2002, erworben haben, steht innerhalb ihres Betriebes, sofern keine andere zivilrechtliche Regelung besteht und die Rodung keine gesetzwidrige Rebpflanzung umfasst, ein Wiederbepflanzungsrecht gemäß Artikel 85i der Gemeinsamen Marktordnung für Wein zu. Die Auspflanzfläche darf das Ausmaß der gerodeten Weingartenfläche nicht überschreiten
+(2) Weiters darf das Recht auf Wiederbepflanzung von einer oder einem Weinbautreibenden dann ganz oder teilweise auf eine andere Weinbautreibende oder einen anderen Weinbautreibenden für Anpflanzungen im Land übertragen werden, sofern die Rodung keine gesetzwidrige Rebpflanzung umfasst und eine Zustimmungserklärung der oder des übertragenden Weinbautreibenden vorliegt. Die übertragene Fläche darf das Ausmaß der gerodeten Weingartenfläche nicht überschreiten.
+(3) Die Übertragung des Rechtes auf Wiederbepflanzung ist von der Rechtserwerberin oder dem Rechtserwerber der Bezirksverwaltungsbehörde, in deren Bereich die Hauptbetriebsstätte der oder des Übertragenden liegt, zu melden (§ 11 Abs. 5). Hauptbetriebsstätte ist die Stelle, von der aus die Weingärten als landwirtschaftliche Einheit bewirtschaftet werden.
 (4) Die Landesregierung hat ein Formblatt für die Übertragung von Wiederbepflanzungsrechten mit Verordnung kundzumachen.
 (5) Wiederbepflanzungsrechte sind spätestens vor Ende des achten auf das Jahr der Rodung folgenden Weinjahres auszuüben.
-(6) Durch die Rodung eines in einer Weinbauflur gemäß § 4 Abs. 5 oder 6 liegenden Weingartens entsteht kein Recht auf Wiederbepflanzung, es sei denn, es handelt sich bei dem gerodeten Weingarten um einen auslaufenden Weingarten gemäß dem Weinbaugesetz 1969 oder es wurde für diesen Weingarten ein Recht auf Wiederbepflanzung erworben.
+(6) (Anm.: entfallen mit LGBl. Nr. 46/2014)
 
 ## § 6
 <!-- {"label":"§ 6","id":"LBG40002772","since":"2002-06-18"} -->
@@ -108,13 +111,13 @@ Neuanpflanzungen sind nur für folgende Zwecke zulässig:
 - 2. für Flächen, die für Weinbauversuche bestimmt sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40002773","since":"2002-06-18"} -->
+<!-- {"label":"§ 7","id":"LBG40016533","since":"2014-11-05","amended_by":"LGBl. Nr. 46/2014"} -->
 
 **3. Abschnitt**
 **Sonderanlagen**
 **§ 7**
 **Vorstufen- oder Basisanlagen zur Gewinnung von Rebvermehrungsgut**
-(1) In Vorstufen- oder Basisanlagen im Sinne des § 2 Z 10 und 11 Rebenverkehrsgesetz 1996, BGBl. Nr. 418/1996, in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2001, dürfen solche Reben angepflanzt werden, die in einem Mitgliedstaat der Gemeinschaft für die Weinherstellung klassifiziert sind. Solche Anlagen bedürfen der Bewilligung der Landesregierung. Die Bewilligung ist zu erteilen, wenn das Grundstück nach Lage und Beschaffenheit geeignet ist, hochwertiges Vorstufen-, Basis- oder zertifiziertes Vermehrungsgut von Ertragsreben hervorzubringen. Ist beabsichtigt, die Trauben aus diesen Anlagen zu Wein zu verarbeiten, müssen zusätzlich die Voraussetzungen des § 5 vorliegen.
+(1) In Vorstufen- oder Basisanlagen im Sinne des § 2 Z 10 und 11 Rebenverkehrsgesetz 1996, BGBl. Nr. 418/1996, in der Fassung des Gesetzes BGBl. I Nr. 189/2013, dürfen solche Reben angepflanzt werden, die in einem Mitgliedstaat der Gemeinschaft für die Weinherstellung klassifiziert sind. Solche Anlagen bedürfen der Bewilligung der Landesregierung. Die Bewilligung ist zu erteilen, wenn das Grundstück nach Lage und Beschaffenheit geeignet ist, hochwertiges Vorstufen-, Basis- oder zertifiziertes Vermehrungsgut von Ertragsreben hervorzubringen. Ist beabsichtigt, die Trauben aus diesen Anlagen zu Wein zu verarbeiten, müssen zusätzlich die Voraussetzungen des § 5 vorliegen.
 (2) Vorstufen- oder Basisanlagen zur Gewinnung von Rebvermehrungsgut dürfen auch außerhalb von Weinbaufluren angelegt werden. Trauben aus diesen Anlagen dürfen nicht zu Wein verarbeitet werden.
 (3) Wenn der Verwendungszweck als Vorstufen- oder Basisanlage weggefallen ist, ist die Anlage, sofern sie außerhalb einer Weinbauflur liegt oder die Voraussetzungen für ein Wiederbepflanzen oder für ein Pflanzen aufgrund eines Pflanzungsrechtes aus der regionalen Reserve (§§ 5 und 13) nicht vorliegen, bis zum Ende des laufenden Jahres zu roden.
 
@@ -153,14 +156,14 @@ Neuanpflanzungen sind nur für folgende Zwecke zulässig:
 Werden auf Grund von Vereinbarungen der Länder nach Artikel 15a B-VG in Angelegenheiten des Weinbaues Kommissionen mit Kontrollaufgaben betraut, so haben die Behörden und die Weinbautreibenden diesen Kommissionen, aber auch den einzelnen von den Vertragspartner bestellten Kommissionsmitgliedern, alle erforderlichen Auskünfte zu erteilen und Beweise vorzulegen oder zugänglich zu machen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40002777","since":"2002-06-18"} -->
+<!-- {"label":"§ 11","id":"LBG40016534","since":"2014-11-05","amended_by":"LGBl. Nr. 46/2014"} -->
 
 **§ 11**
 **Weinbaukataster**
 (1) Die Bezirksverwaltungsbehörden haben ein Verzeichnis über alle im Verwaltungsbezirke liegenden Weinbaubetriebe, Weingärten und Sonderanlagen zu führen (Bezirksweinbaukataster).
 (2) Im Bezirksweinbaukataster sind die Weinbaubetriebe und Weingärten (Sonderanlagen) nach folgenden Merkmalen zu verzeichnen:
 - 1. Für den Weinbaubetrieb
-  - a) Name des Betriebsinhabers, Anschrift der Hauptbetriebsstätte und Art seines Rechtes am Betrieb (Eigentümer, Pächter, Fruchtnießer oder sonst Nutzungsberechtigter);
+  - a) Name der Betriebsinhaberin oder des Betriebsinhabers, Anschrift der Hauptbetriebsstätte und Art ihres oder seines Rechts am Betrieb (Eigentümerin oder Eigentümer, Pächterin oder Pächter, Fruchtnießerin oder Fruchtnießer oder sonst Nutzungsberechtigte oder Nutzungsberechtigter);
   - b) Zahl, Fläche und genaue Bezeichnung der zum Betrieb gehörenden Weingärten einschließlich der außerhalb des Verwaltungsbereiches liegenden;
   - c) Betriebsnummer;
   - d) Rechte auf Wiederbepflanzung und deren Erlöschen;
@@ -168,8 +171,8 @@ Werden auf Grund von Vereinbarungen der Länder nach Artikel 15a B-VG in Angeleg
 - 2. Für jedes Weingartengrundstück
   - a) Katastralgemeinde und Riedbezeichnung;
   - b) Grundstücknummer und Flächenausmaß; Ausmaß der Auspflanzung;
-  - c) Name und Anschrift des Weinbautreibenden und Art seines Rechtes am Weingarten (Eigentümer, Pächter, Fruchtnießer oder sonst Nutzungsberechtigter);
-  - d) Name und Anschrift des Grundstückseigentümers;
+  - c) Name und Anschrift der oder des Weinbautreibenden und Art ihres oder seines Rechts am Weingarten (Eigentümerin oder Eigentümer, Pächterin oder Pächter, Fruchtnießerin oder Fruchtnießer oder sonst Nutzungsberechtigte oder Nutzungsberechtigter);
+  - d) Name und Anschrift der Grundstückseigentümerin oder des Grundstückseigentümers;
   - e) Zweck der Auspflanzung (Ertragsweingarten, Schnittweingarten; Vorstufen- oder Basisanlagen zur Gewinnung von Rebvermehrungsgut);
   - f) Art des Anbaues (Nieder-, Mittel- oder Hochkultur);
   - g) Rebsorten;
@@ -184,24 +187,24 @@ Werden auf Grund von Vereinbarungen der Länder nach Artikel 15a B-VG in Angeleg
 Höhere Neigungsklassen, die auf Teilflächen in einer Länge von unter 30 m auftreten, sind der angrenzenden niedrigeren Neigungsklasse zuzuzählen.
 (4) Die Bezirksverwaltungsbehörde hat sich bei der Führung des Bezirksweinbaukatasters der automationsunterstützten Datenverarbeitung zu bedienen.
 (5) Die Weinbautreibenden haben bei der nach Lage der Weingarten- oder Rodungsflächen zuständigen Bezirksverwaltungsbehörde mittels Meldebogens die für die Fortführung des Bezirksweinbaukatasters erforderlichen Angaben gemäß Abs. 2 binnen dreier Monate nach Eintritt einer Änderung in den Weinbau-, Besitz- oder Bewirtschaftungsverhältnissen zu machen.
-Bei Änderung in den Besitz- oder Bewirtschaftungsverhältnissen ist die Meldung von demjenigen zu erstatten, der den Weingarten in Hinkunft bewirtschaften wird. Ist er nicht Eigentümer des Weingartens, ist die Meldung vom Eigentümer mit zu unterfertigen.
-(6) Die Betreiber von Schnittweingärten zur Gewinnung von Unterlagsreben haben der Bezirksverwaltungsbehörde binnen dreier Monate nach dem Pflanzen Ort, Größe (und Rebsorten) des Schnittweingartens zu melden.
+Bei Änderung in den Besitz- oder Bewirtschaftungsverhältnissen ist die Meldung von jener Person zu erstatten, die den Weingarten in Hinkunft bewirtschaften wird. Ist sie nicht Eigentümerin des Weingartens, ist die Meldung von der Eigentümerin oder dem Eigentümer mit zu unterfertigen.
+(6) Die Betreiberinnen und Betreiber von Schnittweingärten zur Gewinnung von Unterlagsreben haben der Bezirksverwaltungsbehörde binnen dreier Monate nach dem Pflanzen Ort, Größe (und Rebsorten) des Schnittweingartens zu melden.
 (7) Unbeschadet einer allfälligen Bestrafung gemäß § 14 Abs. 1 Z 4 gilt eine Rodung als ordnungsgemäß gemeldet, wenn sie spätestens mit der Meldung der Wiederbepflanzung erstattet wird und an der Richtigkeit der gemachten Angaben keine Zweifel obwalten.
 (8) Die Landesregierung hat ein Muster des Meldebogens mit Verordnung kundzumachen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40002778","since":"2002-06-18"} -->
+<!-- {"label":"§ 12","id":"LBG40016535","since":"2014-11-05","amended_by":"LGBl. Nr. 46/2014"} -->
 
 **§ 12**
 **Übermittlung von Daten**
 (1) Die Daten des Bezirksweinbaukatasters können
-- 1. zum Zwecke des Vollzuges des Weingesetzes 1999, BGBl. I Nr. 141/1999 in der Fassung BGBl. I Nr. 108/2001, an die für den Vollzug des Weingesetzes zuständige Bezirksverwaltungsbehörde beziehungsweise Bundeskellereiinspektion sowie
+- 1. zum Zwecke des Vollzuges des Weingesetzes 2009, BGBl. I Nr. 111/2009, in der Fassung des Gesetzes BGBl. I Nr. 189/2013, an die für den Vollzug des Weingesetzes zuständige Bezirksverwaltungsbehörde beziehungsweise Bundeskellereiinspektion sowie
 - 2. an andere Dienststellen, soweit dies zur Erfüllung der ihnen übertragenen Aufgaben eine wesentliche Voraussetzung bildet, übermittelt werden.
 (2) Die Bezirksverwaltungsbehörde hat auf Antrag dem zuständigen Vermessungsamt Auskunft über jede Änderung der Benützungsart der Grundstücke des Bezirksweinbaukatasters zu erteilen.
 (4) Gesamtauswertungen können amtlich veröffentlicht werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40002779","since":"2002-06-18"} -->
+<!-- {"label":"§ 13","id":"LBG40016536","since":"2014-11-05","amended_by":"LGBl. Nr. 46/2014"} -->
 
 **5. Abschnitt**
 **Regionale Reserve; Straf- und Übergangsbestimmungen**
@@ -210,15 +213,15 @@ Bei Änderung in den Besitz- oder Bewirtschaftungsverhältnissen ist die Meldung
 (1) Beim Amt der Landesregierung ist eine regionale Reserve von Pflanzungsrechten einzurichten. Verwalterin dieser Reserve ist die Landesregierung.
 (2) Der regionalen Reserve werden folgende Rechte zugeführt:
 - 1. Wiederbepflanzungsrechte, die nicht vor Ende des achten auf das Jahr der Rodung folgenden Weinjahres (§ 5 Abs. 5) oder zu dem in § 15 Abs. 1 genannten Zeitpunkt verwendet wurden;
-- 2. aus der regionalen Reserve gewährte Pflanzungsrechte, die nicht gemäß Artikel 5 Abs. 6 der Gemeinsamen Marktordnung für Wein bis zum Ende des zweiten auf das Jahr der Gewährung folgenden Weinjahres ausgeschöpft wurden;
-- 3. die nach Artikel 6 der gemeinsamen Marktordnung für Wein neu geschaffenen Pflanzungsrechte, die dem Burgenland zustehen;
+- 2. aus der regionalen Reserve gewährte Pflanzungsrechte, die nicht gemäß Artikel 85k Abs. 3 der Gemeinsamen Marktordnung für Wein bis zum Ende des zweiten auf das Jahr der Gewährung folgenden Weinjahres ausgeschöpft wurden;
+- 3. die gemäß Artikel 85h der Gemeinsamen Marktordnung für Wein neu geschaffenen Pflanzungsrechte, die dem Burgenland zustehen;
 - 4. weitere Pflanzungsrechte, die auf Grund von anderen Bestimmungen der EU geschaffen werden;
-- 5. Wiederbepflanzungsrechte, die von ihren Inhabern der regionalen Reserve abgetreten werden (Abs. 3).
-(3) Inhabern von Wiederbepflanzungsrechten steht es frei, mit einer schriftlichen Erklärung gegenüber der Landesregierung als Verwalterin der regionalen Reserve ein ihnen zustehendes Wiederbepflanzungsrecht der regionalen Reserve abzutreten. Die Landesregierung hat die katasterführende Bezirksverwaltungsbehörde von der Abtretung zu verständigen.
+- 5. Wiederbepflanzungsrechte, die von ihren Inhaberinnen und Inhabern der regionalen Reserve abgetreten werden (Abs. 3).
+(3) Inhaberinnen und Inhabern von Wiederbepflanzungsrechten steht es frei, mit einer schriftlichen Erklärung gegenüber der Landesregierung als Verwalterin der regionalen Reserve ein ihnen zustehendes Wiederbepflanzungsrecht der regionalen Reserve abzutreten. Die Landesregierung hat die katasterführende Bezirksverwaltungsbehörde von der Abtretung zu verständigen.
 (4) Wenn es zur Aufstockung der regionalen Reserve mit Pflanzungsrechten erforderlich ist, hat die Landesregierung mit Verordnung einen vom Land zu bezahlenden Betrag für die Abtretung von Wiederbepflanzungsrechten an die regionale Reserve festzusetzen. Hiebei ist auf den Marktwert solcher Rechte Bedacht zu nehmen.
 (5) Die Rechte aus der regionalen Reserve werden über Antrag wie folgt zugeteilt:
-- 1. Der Antragsteller hat glaubhaft zu machen, dass er die beantragten Pflanzungsrechte vor Ende des auf die Zuteilung folgenden Weinwirtschaftsjahres auf einer geeigneten Fläche pflanzen kann;
-- 2. die Zuteilung an Weinbau- und Kellerfacharbeiter sowie Weinbau- und Kellermeister unter 40 Jahren erfolgt unentgeltlich;
+- 1. Die Antragstellerin oder der Antragsteller hat glaubhaft zu machen, dass sie oder er die beantragten Pflanzungsrechte vor Ende des auf die Zuteilung folgenden Weinwirtschaftsjahres auf einer geeigneten Fläche pflanzen kann;
+- 2. die Zuteilung an Weinbau- und Kellerfacharbeiterinnen und -facharbeiter sowie Weinbau- und Kellermeisterinnen und -meister unter 40 Jahren erfolgt unentgeltlich;
 - 3. die Zuteilung an andere Personen hat so lange unentgeltlich zu erfolgen, als eine ausreichende Ausstattung der regionalen Reserve mit Pflanzungsrechten gesichert ist. Zur Verhinderung einer übermäßigen Ausschöpfung von Pflanzungsrechten kann die Landesregierung ein Entgelt für die Gewährung von Pflanzungsrechten festsetzen. Hiebei ist auf den Marktwert solcher Rechte Bedacht zu nehmen;
 - 4. die Landesregierung kann, wenn es zur Verhinderung einer übermäßigen Ausschöpfung von Pflanzungsrechten aus der regionalen Reserve zweckmäßig ist, für Zuteilungen gemäß Z 2 und 3 mit Verordnung überdies Höchstgrenzen der Zuteilung festlegen. Diese Höchstgrenzen können zur Erreichung einer regionalen Ausgewogenheit der Zuteilungen regional verschieden hoch sein.
 - 5. eine Weitergabe zugeteilter Pflanzungsrechte aus der regionalen Reserve ist nicht zulässig.
@@ -246,12 +249,24 @@ begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde m
 (5) Die Strafgelder fließen dem Land Burgenland zu.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40002781","since":"2002-06-18"} -->
+<!-- {"label":"§ 15","id":"LBG40016537","since":"2014-11-05","amended_by":"LGBl. Nr. 46/2014"} -->
 
 **§ 15**
-**Übergangsbestimmungen**
-(1) Die gemäß § 15 Abs. 1 Weinbaugesetz 1998, LGBl. Nr. 69, erworbenen Wiederbepflanzungsrechte können ausgeübt werden
-- 1. bis zum Ende des 14. Wirtschaftsjahres nach dem Jahr der Rodung, sofern diese vor dem 1. September 1988 stattgefunden hat;
-- 2. bis zum 31. August 2003, sofern die Rodung zwischen dem 1. September 1988 und dem 31. Dezember 1994 stattgefunden hat.
-(2) Die Verordnung der Landesregierung LGBl. Nr. 54/1982, mit der ein Muster des Meldebogens nach dem Weinbaugesetz 1980 festgelegt wurde, gilt als Verordnung im Sinne dieses Gesetzes.
-(3) Mit Inkrafttreten dieses Gesetzes tritt das Weinbaugesetz 1998, LGBl. Nr. 69 in der Fassung des Gesetzes LGBl. Nr. 32/2001 außer Kraft.
+**EU-Rechtsakte**
+Durch dieses Gesetz werden folgende Verordnungen der Europäischen Union ausgeführt:
+- 1. Verordnung (EG) Nr. 1234/2007 über eine gemeinsame Organisation der Agrarmärkte und mit Sondervorschriften für bestimmte landwirtschaftliche Erzeugnisse (Verordnung über die einheitliche GMO), ABl. Nr. L 299 vom 16.11.2007 S. 1, zuletzt geändert mit Verordnung (EU) Nr. 517/2013, ABl. Nr. L 158 vom 10.06.2013 S. 1;
+- 2. Verordnung (EU) Nr. 1308/2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 922/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007, ABl. Nr. L 347 vom 20.12.2013 S. 671, zuletzt geändert mit Verordnung (EU) Nr. 1310/2013, ABl. Nr. L 347 vom 20.12.2013 S. 865.
+
+## § 16
+<!-- {"label":"§ 16","id":"LBG40016539","since":"2014-11-05","amended_by":"LGBl. Nr. 46/2014"} -->
+
+**§ 16**
+**Übergangsbestimmung**
+Die Verordnung der Landesregierung LGBl. Nr. 54/1982, mit der ein Muster des Meldebogens nach dem Weinbaugesetz 1980 festgelegt wurde, gilt als Verordnung im Sinne dieses Gesetzes.
+
+## § 17
+<!-- {"label":"§ 17","id":"LBG40016540","since":"2014-11-05","amended_by":"LGBl. Nr. 46/2014"} -->
+
+**§ 17**
+**Inkrafttreten, Außerkrafttreten**
+§ 2 Abs. 1, 2, 2a, 3, 5 und 6, § 3 Abs. 1 und 5, §§ 4 und 4a, § 5 Abs. 1 bis 3, § 7 Abs. 1, § 11 Abs. 2, 5 und 6, § 12 Abs. 1, § 13 Abs. 2, 3 und 5, §§ 15 und 16 in der Fassung des Gesetzes LGBl. Nr. 46/2014 treten mit dem auf die Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 5 Abs. 6.
