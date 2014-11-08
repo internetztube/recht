@@ -83,10 +83,11 @@ language_status: "official"
 - 3. von der Verpflichtung zur manuellen Eingabe gemäß § 17a Abs. 1 Z 1 AZG in Verbindung mit § 102a Abs. 6 und 8 KFG und Anhang I B Kapitel III Punkt 6.2. der Verordnung (EWG) Nr. 3821/85, wenn ein Lenkerwechsel erfolgt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40154328","since":"2013-08-07","amended_by":"BGBl. II Nr. 231/2013"} -->
+<!-- {"label":"§ 8","id":"NOR40165525","since":"2014-11-08","amended_by":"BGBl. II Nr. 280/2014"} -->
 
 **ABSCHNITT 4**
 **Schlussbestimmungen**
 § 8. (1) Diese Verordnung tritt mit 1. Jänner 2010 in Kraft.
 (2) Die Lenker/innen-Ausnahmeverordnung (L-AVO), BGBl. II Nr. 23/2008, tritt mit Ablauf des 31. Dezember 2009 außer Kraft.
-(3) § 7a tritt mit Ablauf des 31. Dezember 2014 außer Kraft. Er ist jedoch weiterhin auf Sachverhalte anzuwenden, die sich bis zu diesem Zeitpunkt ergeben haben.
+(3) § 7a in der Fassung der Verordnung BGBl. II Nr. 280/2014 tritt am 1. Jänner 2015 in Kraft.
+(4) Die §§ 2 und 3 in der Fassung der Verordnung BGBl. II Nr. 280/2014 treten am 2. März 2015 in Kraft.
