@@ -3035,7 +3035,7 @@ gilt § 4a Abs. 4 mit der Maßgabe, daß Zeiten, die vor dem Beginn des Jahres 1
 § 81a. § 25 Abs. 1 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 ist auf Vorschüsse anzuwenden, um die ab dem 1. Jänner 2003 angesucht wird. Auf Vorschüsse, um die vor diesem Zeitpunkt angesucht wurde, ist § 25 in der bis zum 31. Dezember 2002 geltenden Fassung weiterhin anzuwenden.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40125783","since":"2010-08-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 82","id":"NOR40167561","since":"2014-11-11"} -->
 
 **Übergangsbestimmungen zu § 26**
 § 82. (1) Sofern in diesem Bundesgesetz von höheren Lehranstalten gesprochen wird, sind darunter für die Zeit vor dem Wirksamwerden des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, mittlere Lehranstalten bzw. Mittelschulen, wie Gymnasien, Realgymnasien, Realschulen, Frauenoberschulen, Arbeitermittelschulen, Aufbaumittelschulen, Bundeserziehungsanstalten, Lehrer- und Lehrerinnenbildungsanstalten, Bildungsanstalten für Lehrer für den hauswirtschaftlichen oder für den gewerblichen Fachunterricht, Handelsakademien, höhere Abteilungen an den technischen und gewerblichen Lehranstalten, Lehranstalten für Frauenberufe und höhere land- und forstwirtschaftliche Lehranstalten zu verstehen.
@@ -3074,6 +3074,7 @@ in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft gestanden
 (14) Auf Vertragsbedienstete, deren Vorrückungsstichtag gemäß Abs. 5 weiterhin nach § 26 in der am 30. April 1995 geltenden Fassung festgesetzt ist, ist im Fall korrekter Antragstellung nach Abs. 10 und 12
 - 1. § 26 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2010 mit der Maßgabe anzuwenden, dass bei der Anwendung der lit. b sublit. bb die Obergrenze von drei Jahren entfällt, und
 - 2. ist § 26 Abs. 1a anzuwenden.
+(15) Für entgeltrechtliche Ansprüche, die aus einer Verbesserung der besoldungsrechtlichen Stellung wegen einer zusätzlichen Berücksichtigung von Zeiten vor Vollendung des 18. Lebensjahres erwachsen, ist der Zeitraum ab 11. November 2014 nicht auf die dreijährige Verjährungsfrist gemäß § 18a anzurechnen.
 
 ## § 82a
 <!-- {"label":"§ 82a","id":"NOR40103778","since":"2008-12-30"} -->
