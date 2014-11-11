@@ -3477,7 +3477,7 @@ vorgesehene Wertsicherung.
 (2) Wird der Antrag bis spätestens 30. Juni 2008 gestellt, ist die besoldungsrechtliche Stellung mit Wirksamkeit vom 1. Juli 2007 zu verbessern. Wird der Antrag nach Ablauf des 30. Juni 2008 gestellt, wird die Verbesserung der besoldungsrechtlichen Stellung mit dem Monatsersten wirksam, der dem Tag der Antragstellung folgt.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40125737","since":"2010-08-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 113","id":"NOR40167559","since":"2014-11-11"} -->
 
 **Vorrückungsstichtag**
 § 113. (1) Ist ein früheres Bundesdienstverhältnis des Beamten beendet worden, weil die Einrichtung, in der er tätig war, aus dem Bund ausgegliedert worden ist, und hat der Beamte im Rahmen eines Dienstverhältnisses weiterhin an derselben Einrichtung Dienst versehen, so ist die Zeit dieses späteren Dienstverhältnisses bei der Festsetzung des Vorrückungsstichtages bis zum Höchstausmaß von drei Jahren wie eine Dienstzeit zu einer inländischen Gebietskörperschaft zu behandeln.
@@ -3522,6 +3522,7 @@ sinngemäß anzuwenden. Dies gilt auch für Personen, die sowohl im Schuljahr 20
 (15) Bei der Berechnung der Dienstzeit gemäß § 20c Abs. 2 Z 2 ist bei Beamtinnen und Beamten, die am Tag der Kundmachung des Bundesgesetzes BGBl. I Nr. 82/2010 in einem Dienstverhältnis zum Bund stehen,
 - 1. § 12 Abs. 1 weiterhin in der am 31. Dezember 2003 geltenden Fassung und
 - 2. § 12 Abs. 1a nicht anzuwenden.
+(16) Für besoldungs- und pensionsrechtliche Ansprüche, die aus einer Verbesserung der besoldungsrechtlichen Stellung wegen einer zusätzlichen Berücksichtigung von Zeiten vor Vollendung des 18. Lebensjahres erwachsen, ist der Zeitraum ab 11. November 2014 nicht auf die dreijährige Verjährungsfrist gemäß § 13b oder gemäß § 40 des Pensionsgesetzes 1965 anzurechnen.
 
 ## § 113a
 <!-- {"label":"§ 113a","id":"NOR40103695","since":"2007-12-30"} -->
