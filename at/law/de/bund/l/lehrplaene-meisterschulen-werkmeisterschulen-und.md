@@ -72,7 +72,7 @@ Auf Grund des § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, 
 Die in den Anlagen A, B und C jeweils unter Abschnitt IV enthaltenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 256/1993, bekannt gemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40105268","since":"2009-05-05","amended_by":"BGBl. II Nr. 130/2009"} -->
+<!-- {"label":"Anl. 1","id":"NOR40165893","since":"2014-11-12","amended_by":"BGBl. II Nr. 284/2014"} -->
 
 **Anlage A**
 **ALLGEMEINES BILDUNGSZIEL, SCHULAUTONOME LEHRPLANBESTIMMUNGEN, DIDAKTISCHE GRUNDSÄTZE UND GEMEINSAME UNTERRICHTSGEGENSTÄNDE IN DER MEISTERSCHULE**
@@ -133,7 +133,7 @@ Das in der Stundentafel vorgesehene Stundenausmaß kann ganz oder teilweise in F
 Aus pädagogischen und organisatorischen Gründen können zur Konzentration des Unterrichtes einzelne Unterrichtsgegenstände gemäß § 4 Abs. 2 Schulzeitgesetz 1985, BGBl. Nr. 77, zuletzt geändert durch Bundesgesetz BGBl. I Nr. 113/2006, aneinander anschließen.
 **IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 a) Katholischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 571/2003 id. Fassung der Bekanntmachung BGBl. II Nr. 283/2004.
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004 und BGBl. II Nr. 284/2014.
 b) Evangelischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
 c) Altkatholischer Religionsunterricht
@@ -1891,7 +1891,7 @@ C. Freigegenstände
 Siehe Anlage A.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40105269","since":"2009-05-05","amended_by":"BGBl. II Nr. 130/2009"} -->
+<!-- {"label":"Anl. 2","id":"NOR40165894","since":"2014-11-12","amended_by":"BGBl. II Nr. 284/2014"} -->
 
 **Anlage B**
 **ALLGEMEINES BILDUNGSZIEL, SCHULAUTONOME LEHRPLANBESTIMMUNGEN, DIDAKTISCHE GRUNDSÄTZE UND GEMEINSAME UNTERRICHTSGEGENSTÄNDE IN DER WERKMEISTERSCHULE**
@@ -1923,7 +1923,7 @@ Siehe Anlage A, Abschnitt II d.
 Siehe Anlage A, Abschnitt III.
 **IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 a) Katholischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 571/2003 id. Fassung der Bekanntmachung BGBl. Nr. 283/2004.
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004 und BGBl. II Nr. 284/2014.
 b) Evangelischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
 c) Altkatholischer Religionsunterricht
@@ -6966,7 +6966,7 @@ C. Freigegenstände
 Siehe Anlage B.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40105270","since":"2009-05-05","amended_by":"BGBl. II Nr. 130/2009"} -->
+<!-- {"label":"Anl. 3","id":"NOR40165895","since":"2014-11-12","amended_by":"BGBl. II Nr. 284/2014"} -->
 
 **Anlage C**
 **LEHRPLAN DER BAUHANDWERKERSCHULE**
@@ -6981,7 +6981,7 @@ Siehe Anlage B.
 | 5. | Naturwissenschaftliche Grundlagen | 78 | – | – | 78 | II |
 | 6. | Angewandte darstellende Geometrie | 39 | 39 | – | 78 | I |
 | 7. | Angewandte Informatik | 26 | 26 | – | 52 | I |
-| 8. | Mitarbeiterführung und –ausbildung | – | – | 65 | 65 | III |
+| 8. | Mitarbeiterführung und -ausbildung | – | – | 65 | 65 | III |
 | 9. | Baukonstruktion | 78 | 78 | 78 | 234 | I |
 | 10. | Statik | – | 52 | 52 | 104 | I |
 | 11. | Baubetrieb | 39 | 39 | 26 | 104 | I |
@@ -7015,6 +7015,7 @@ Siehe Anlage B.
 | Englisch | 26 | 26 | 26 | 78 | (I) |
 | Zweitsprache Deutsch | 26 | – | – | 26 | I |
 | CAD | 26 | – | – | 26 | I |
+__________________________
 1 Durch schulautonome Lehrplanbestimmungen kann von der Stundentafel gemäß Abschnitt III abgewichen werden.
 2 Mit Übungen im Ausmaß von 13 Jahresstunden in der 3. Klasse.
 **II. ALLGEMEINES BILDUNGSZIEL**
@@ -7057,7 +7058,7 @@ Siehe Anlage A, Abschnitt II:
 Siehe Anlage A, Abschnitt III.
 **IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 a) Katholischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 571/2003 id. Fassung der Bekanntmachung BGBl. II Nr. 283/2004
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004 und BGBl. II Nr. 284/2014.
 b) Evangelischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
 c) Altkatholischer Religionsunterricht
