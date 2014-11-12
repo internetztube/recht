@@ -181,7 +181,7 @@ Wirkerei und Strickerei (Anlage 1.5.2),
 Die in der Anlage 1 unter Abschnitt II wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 324/1975, bekanntgemacht.
 
 ## Anl. 1/7
-<!-- {"label":"Anl. 1/7","id":"NOR40111142","since":"2009-09-01","amended_by":"BGBl. II Nr. 324/2009"} -->
+<!-- {"label":"Anl. 1/7","id":"NOR40166262","since":"2014-11-12"} -->
 
 **Anlage 1.7**
 | HÖHERE LEHRANSTALT FÜR TOURISMUS Stundentafel 1 (Gesamtstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände) |
@@ -231,7 +231,7 @@ Die in der Anlage 1 unter Abschnitt II wiedergegebenen Lehrpläne für den Relig
 | Gesamtwochenstundenzahl | 175 |
 | A.2. | Schulautonomer Erweiterungsbereich 5 |
 | (Schulautonome Pflichtgegenstände) |
-| 1. | Ausbildungsschwerpunkte: 6 | – | – | 2-5 | 3-6 | 3-6 |
+| 1. | Ausbildungsschwerpunkte: 6 | – | – | 2–5 | 3–6 | 3–6 |
 | 1.1. Ausbildungsschwerpunkte mit |
 | vorgegebenen Inhalten: |
 | Tourismus- und |
@@ -243,7 +243,7 @@ Die in der Anlage 1 unter Abschnitt II wiedergegebenen Lehrpläne für den Relig
 | IT-Schwerpunkt | I |
 | Fachtheoretischer Schwerpunkt | III |
 | Wochenstundenzahl Ausbildungsschwerpunkte |
-| – | – | 2-5 | 3-6 | 3-6 | 8-17 |
+| – | – | 2–5 | 3–6 | 3–6 | 8–17 |
 | Seminare: 7 |
 | Fremdsprachenseminar | I |
 | Betriebsorganisatorisches Seminar | I |
@@ -253,7 +253,7 @@ Die in der Anlage 1 unter Abschnitt II wiedergegebenen Lehrpläne für den Relig
 | Persönlichkeitsbildendes Seminar | III |
 | Fachtheoretisches Seminar | III |
 | Praxisseminar | IV |
-| Wochenstundenzahl Seminare | 0-9 |
+| Wochenstundenzahl Seminare | 0–9 |
 | Wochenstundenzahl Erweiterungsbereich | 17 |
 | B. Pflichtpraktikum |
 | Insgesamt 32 Wochen vor Eintritt in den V. Jahrgang. |
@@ -334,10 +334,11 @@ Im Betriebspraktikum sind dem Ausbildungsschwerpunkt entsprechende betriebsprakt
 Das Pflichtpraktikum ist in den entsprechenden Unterrichtsgegenständen ausführlich vor- und nachzubereiten.
 Auslandspraktika sind in Hinblick auf sprachliche Kompetenzen empfehlenswert, wobei v.a. die Eignung ausländischer Praxisstellen zu überprüfen ist.
 Die Schülerinnen und Schüler sind von der Schule zu veranlassen, in geeigneter Weise Aufzeichnungen über ihre Tätigkeit als Praktikantinnen und Praktikanten zu führen, die in den facheinschlägigen Unterrichtsgegenständen des folgenden Semesters ausgewertet werden können.
-Die Schülerinnen und Schüler sind vor dem Beginn des Praktikums über ihre Rechte und Pflichten als Praktikantinnen und Praktikanten und auch darüber zu informieren, welche Schritte sie bei gravierenden Problemen während des Praktikums setzen sollen. Es empfiehlt sich für die Schule, mit den Betrieben, an denen die Schülerinnen und Schüler ihre Praxis ableisten, ebenso wie mit Arbeitgeber- und Arbeitnehmervertretungen im zumutbaren Rahmen Kontakt zu halten.
+Die Schülerinnen und Schüler sind vor dem Beginn des Praktikums über ihre Rechte und Pflichten als Praktikantinnen und Praktikanten und auch darüber zu informieren, welche Schritte sie bei gravierenden Problemen während des Praktikums setzen sollen.
+Es empfiehlt sich für die Schule, mit den Betrieben, an denen die Schülerinnen und Schüler ihre Praxis ableisten, ebenso wie mit Arbeitgeber- und Arbeitnehmervertretungen im zumutbaren Rahmen Kontakt zu halten.
 **V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 a) Katholischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004.
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 b) Evangelischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
 c) Altkatholischer Religionsunterricht
@@ -446,7 +447,7 @@ Allgemeine Themen:
 Kulturelle, wirtschaftliche, soziale, politische und ökologische Gegebenheiten und Besonderheiten Österreichs und des englischsprachigen Raums;
 Wesentliche Inhalte aus anspruchsvollen Medienberichten.
 Schularbeiten:
-I.-IV. Jahrgang: je zwei ein- oder zweistündige Schularbeiten;
+I. – IV. Jahrgang: je zwei ein- oder zweistündige Schularbeiten;
 V. Jahrgang: zwei zwei- oder dreistündige Schularbeiten.
 | 2.2. WEITERE LEBENDE FREMDSPRACHE(N) |
 **Bildungs- und Lehraufgabe:**
@@ -549,13 +550,13 @@ Kulturelle, wirtschaftliche, soziale, politische und ökologische Gegebenheiten 
 Medienberichte über aktuelle, insbesondere interkulturelle Themen;
 Statistiken.
 Schularbeiten:
-I.–IV. Jahrgang: je zwei ein- oder zweistündige Schularbeiten;
+I. – IV. Jahrgang: je zwei ein- oder zweistündige Schularbeiten;
 V. Jahrgang: zwei zwei- oder dreistündige Schularbeiten.
 Zwei weitere lebende Fremdsprachen:
 **Lehrstoff:**
 Wie bei einer weiteren lebenden Fremdsprache unter Anpassung an das Sprachniveau und das zur Verfügung stehende Stundenausmaß.
 Schularbeiten:
-I.-IV. Jahrgang: je zwei ein- oder zweistündige Schularbeiten;
+I. – IV. Jahrgang: je zwei ein- oder zweistündige Schularbeiten;
 V. Jahrgang: zwei zwei- oder dreistündige Schularbeiten.
 **2.3. Informations- und Officemanagement**
 **Bildungs- und Lehraufgabe:**
@@ -760,7 +761,7 @@ Kreatives Schreiben.
 Gesellschaft und Politik:
 Aktuelle gesellschaftsrelevante Themenkreise.
 Schularbeiten:
-I.-IV. Jahrgang: je zwei ein- oder zweistündige Schularbeiten;
+I. – IV. Jahrgang: je zwei ein- oder zweistündige Schularbeiten;
 V. Jahrgang: zwei dreistündige Schularbeiten.
 | 3.2. GESCHICHTE UND KULTUR |
 **Bildungs- und Lehraufgabe:**
@@ -871,7 +872,7 @@ Wahrscheinlichkeitsrechnung;
 Beurteilende Statistik.
 Anwendungsbeispiele und Projekte in funktionalen Zusammenhängen mit Wirtschaft und Naturwissenschaft (unter Einsatz moderner Technologien).
 Schularbeiten:
-II.-V. Jahrgang: je zwei ein- oder zweistündige Schularbeiten.
+II. – V. Jahrgang: je zwei ein- oder zweistündige Schularbeiten.
 **4. TOURISMUS, WIRTSCHAFT UND RECHT**
 | 4.1. TOURISMUSGEOGRAFIE UND REISEWIRTSCHAFT |
 **Bildungs- und Lehraufgabe:**
@@ -1053,7 +1054,7 @@ Analyse des Jahresabschlusses;
 Kennzahlen; Benchmarking.
 Controlling im Reisebüro.
 Schularbeiten:
-I.-IV. Jahrgang: je zwei ein- oder zweistündige Schularbeiten;
+I. – IV. Jahrgang: je zwei ein- oder zweistündige Schularbeiten;
 V. Jahrgang: zwei zwei- oder dreistündige Schularbeiten.
 | 4.5. POLITISCHE BILDUNG UND RECHT |
 **Bildungs- und Lehraufgabe:**
@@ -1382,7 +1383,7 @@ Ständige Kontaktnahme mit den Lehrenden des betreffenden Pflichtgegenstandes is
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes in dem betreffenden Pflichtgegenstand verwendet werden.
 
 ## Anl. 1/8
-<!-- {"label":"Anl. 1/8","id":"NOR40111147","since":"2009-09-01","amended_by":"BGBl. II Nr. 324/2009"} -->
+<!-- {"label":"Anl. 1/8","id":"NOR40166263","since":"2014-11-12"} -->
 
 **Anlage 1.8**
 **HÖHERE LEHRANSTALT FÜR MODE**
@@ -1542,7 +1543,7 @@ Die Schülerinnen und Schüler sind vor dem Beginn des Praktikums über ihre Rec
 Es empfiehlt sich für die Schule, mit den Betrieben, an denen die Schülerinnen und Schüler ihre Praxis ableisten, ebenso wie mit Arbeitgeber- und Arbeitnehmervertretungen, Kontakt zu halten.
 **V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 a) Katholischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004.
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 b) Evangelischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 130/2009
 c) Altkatholischer Religionsunterricht
@@ -2548,7 +2549,7 @@ Ständige Kontaktnahme mit dem Lehrenden des betreffenden Pflichtgegenstandes is
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes in dem betreffenden Pflichtgegenstand verwendet werden.
 
 ## Anl. 1/9
-<!-- {"label":"Anl. 1/9","id":"NOR40132186","since":"2011-10-07","amended_by":"BGBl. II Nr. 326/2011"} -->
+<!-- {"label":"Anl. 1/9","id":"NOR40166264","since":"2014-11-12"} -->
 
 **Anlage 1.9**
 **HÖHERE LEHRANSTALT FÜR KÜNSTLERISCHE GESTALTUNG**
@@ -2623,8 +2624,6 @@ ________________________________
 4 Mit computerunterstützter Textverarbeitung.
 5 Im Verlauf der gesamten Ausbildung ist ein Ausbildungsschwerpunkt im Gesamtausmaß von 42 Wochenstunden zu führen.
 6 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
-7 Gemeinsamer europäischer Referenzrahmen für Sprachen, Kapitel 3, Gemeinsame Referenzniveaus: Globalskala; Europarat, Straßburg 2001, ISBN 3-46849469-6.
-8 Gemeinsamer europäischer Referenzrahmen für Sprachen, Kapitel 3, Gemeinsame Referenzniveaus: Globalskala; Europarat, Straßburg 2001, ISBN 3-46849469-6.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Die Höhere Lehranstalt für künstlerische Gestaltung dient im Sinne der §§ 65 und 72 unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes dem Erwerb einer umfassenden Allgemeinbildung als Voraussetzung für ein Studium an Fachhochschulen, Hochschulen und Universitäten und vermittelt in einem ganzheitlich ausgerichteten Curriculum Kenntnisse und Fertigkeiten, die zur Ausübung von – auch selbständigen – Tätigkeiten in der Wirtschaft, insbesondere in gestalterischen und künstlerischen Bereichen/der Kreativwirtschaft befähigen.
 Zentrales Qualitätsmerkmal ist es, die Schülerinnen und Schüler mit Vertrauen in die eigene Kreativität auszustatten und sie zu befähigen, im Wirtschaftsleben innovativ tätig zu sein. Insbesondere sollen sich die Schülerinnen und Schüler mit Kunst, Kultur, Gesellschaft und der Wirtschaft des nationalen und internationalen Raumes auseinandersetzen. Sie sollen über innovative Problemlösungsstrategien verfügen können. Die Schülerinnen und Schüler sollen befähigt werden, konstruktiv mit Kritik umzugehen und diese für ihre weitere Entwicklung zu nutzen.
@@ -2705,7 +2704,7 @@ Die Schülerinnen und Schüler sind vor dem Beginn des Praktikums über ihre Rec
 Es empfiehlt sich für die Schule, mit den Betrieben, an denen die Schülerinnen und Schüler ihre Praxis ableisten, ebenso wie mit Arbeitgeber- und Arbeitnehmervertretungen im zumutbaren Rahmen Kontakt zu halten.
 **V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 a) Katholischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004.
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 b) Evangelischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 130/2009
 c) Altkatholischer Religionsunterricht
@@ -2825,9 +2824,9 @@ Die Schülerinnen und Schüler sollen folgende Lernziele erreichen:
 - – über allgemeine Strategien des Spracherwerbs sowie vernetztes Denken verfügen;
 - – Strategien entwickeln, die befähigen, nach Abschluss der Schule die Fremdsprachenkenntnisse weiter auszubauen;
 - – das Niveau des Independent Users B27 erreichen. Das heißt, die Schülerinnen und Schüler können (insbesondere zu branchenbezogenen Inhalten und in entsprechenden berufsrelevanten Situationen) zumindest
-    - – die Hauptinhalte komplexer Texte zu konkreten und abstrakten Themen verstehen; verstehen im eigenen Spezialgebiet auch Fachdiskussionen;
-    - – sich spontan und fließend verständigen, sodass ein Gespräch mit Muttersprachlerinnen und Muttersprachlern ohne größere Anstrengung auf beiden Seiten gut möglich ist;
-    - – sich zu einem breiten Themenspektrum klar ausdrücken, einen Standpunkt zu einer aktuellen Frage erläutern und die Vor- und Nachteile verschiedener Möglichkeiten angeben.
+  - – die Hauptinhalte komplexer Texte zu konkreten und abstrakten Themen verstehen; verstehen im eigenen Spezialgebiet auch Fachdiskussionen;
+  - – sich spontan und fließend verständigen, sodass ein Gespräch mit Muttersprachlerinnen und Muttersprachlern ohne größere Anstrengung auf beiden Seiten gut möglich ist;
+  - – sich zu einem breiten Themenspektrum klar ausdrücken, einen Standpunkt zu einer aktuellen Frage erläutern und die Vor- und Nachteile verschiedener Möglichkeiten angeben.
 **Lehrstoff:**
 I. Jahrgang:
 Integration der Vorkenntnisse. Themen aus dem persönlichen Umfeld und Situationen des täglichen Lebens. Aktuelle Themen.
@@ -2854,6 +2853,8 @@ Schularbeiten:
 I. bis III. Jahrgang: je zwei einstündige Schularbeiten;
 IV. Jahrgang: zwei ein- oder zweistündige Schularbeiten;
 V. Jahrgang: zwei zwei- oder dreistündige Schularbeiten.
+___________________________
+7 Gemeinsamer europäischer Referenzrahmen für Sprachen, Kapitel 3, Gemeinsame Referenzniveaus: Globalskala; Europarat, Straßburg 2001, ISBN 3-46849469-6.
 **2.4. Zweite lebende Fremdsprache**
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler sollen folgende Lernziele erreichen:
@@ -2870,9 +2871,9 @@ Die Schülerinnen und Schüler sollen folgende Lernziele erreichen:
 - – über allgemeine Strategien des Spracherwerbs sowie vernetztes Denken verfügen;
 - – Strategien entwickeln, die befähigen, nach Abschluss der Schule die Fremdsprachenkenntnisse weiter auszubauen;
 - – zumindest das Niveau des Elementary Users A28 erreichen. Das heißt, die Schülerinnen und Schüler können zumindest
-    - – Sätze und häufig gebrauchte Ausdrücke verstehen, die mit Bereichen von ganz unmittelbarer Bedeutung zusammenhängen (zB Informationen zur Person, Familie, Arbeit)
-    - – sich in einfachen, routinemäßigen Situationen verständigen, in denen es um einen einfachen und direkten Austausch von Informationen über vertraute und geläufige Dinge geht
-    - – mit einfachen Mitteln die eigene Herkunft und Ausbildung, die direkte Umgebung und Dinge im Zusammenhang mit unmittelbaren Bedürfnissen beschreiben.
+  - – Sätze und häufig gebrauchte Ausdrücke verstehen, die mit Bereichen von ganz unmittelbarer Bedeutung zusammenhängen (zB Informationen zur Person, Familie, Arbeit)
+  - – sich in einfachen, routinemäßigen Situationen verständigen, in denen es um einen einfachen und direkten Austausch von Informationen über vertraute und geläufige Dinge geht
+  - – mit einfachen Mitteln die eigene Herkunft und Ausbildung, die direkte Umgebung und Dinge im Zusammenhang mit unmittelbaren Bedürfnissen beschreiben.
 **Lehrstoff:**
 III. Jahrgang:
 Kommunikationsthemen:
@@ -2896,6 +2897,8 @@ Die für die kommunikative Kompetenz erforderlichen Strukturen.
 Schularbeiten:
 III. und IV. Jahrgang: je zwei einstündige Schularbeiten;
 V. Jahrgang: zwei ein- oder zweistündige Schularbeiten.
+__________________________
+8 Gemeinsamer europäischer Referenzrahmen für Sprachen, Kapitel 3, Gemeinsame Referenzniveaus: Globalskala; Europarat, Straßburg 2001, ISBN 3-46849469-6.
 **3. NATURWISSENSCHAFTEN**
 **3.1. Naturwissenschaften (Chemie, Physik, Biologie und Ökologie)**
 **Bildungs- und Lehraufgabe:**
@@ -4141,7 +4144,7 @@ Screenlayout. (Blicksteuerung durch optische Signale; Zusammenwirken von Bild, S
 Planung, Realisierung und Management von Websites.
 Gestaltungsprojekt:
 V. Jahrgang:
-Kreativitätstheorien und –modelle.
+Kreativitätstheorien und -modelle.
 Ästhetik und Kunsttheorie:
 Problem des Schönen, Stereotype und Klischees, Kitsch, Kunstfälschung, Original – Reproduktion, Unikat – Serie, Formen und Mechanismen der visuellen Kommunikation.
 Rechercheverfahren (Themenaufarbeitung. Themeninterpretation).
@@ -5851,7 +5854,7 @@ Ständige Kontaktnahme mit den Lehrenden des betreffenden Pflichtgegenstandes is
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes in dem betreffenden Pflichtgegenstand verwendet werden.
 
 ## Anl. 7/7
-<!-- {"label":"Anl. 7/7","id":"NOR40111149","since":"2009-09-01","amended_by":"BGBl. II Nr. 324/2009"} -->
+<!-- {"label":"Anl. 7/7","id":"NOR40166265","since":"2014-11-12"} -->
 
 **Anlage 7.7**
 **AUFBAULEHRGANG FÜR TOURISMUS**
@@ -5889,7 +5892,7 @@ Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder 
 | 16 |
 | Gesamtwochenstundenzahl | 106 |
 | A.2. | Schulautonomer Erweiterungsbereich4 (Schulautonome Pflichtgegenstände) |
-| 1. | Ausbildungsschwerpunkte:5 | 2-5 | 3-5 | 3-6 |
+| 1. | Ausbildungsschwerpunkte:5 | 2 – 5 | 3 – 5 | 3 – 6 |
 | 1.1. | Ausbildungsschwerpunkte mit vorgegebenen Inhalten: |
 | Tourismus- und Freizeitmanagement | II |
 | Hotel- und Gastronomiemanagement | II |
@@ -5897,7 +5900,7 @@ Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder 
 | Fremdsprachenschwerpunkt | I |
 | IT-Schwerpunkt | I |
 | Fachtheoretischer Schwerpunkt | II |
-| Wochenstundenzahl Ausbildungsschwerpunkte | 2-5 | 3-5 | 3-6 | 8-16 |
+| Wochenstundenzahl Ausbildungsschwerpunkte | 2 – 5 | 3 – 5 | 3 – 6 | 8 – 16 |
 | 2. | Seminare: 6 Fremdsprachenseminar Betriebsorganisatorisches Seminar IT-Seminar Allgemein bildendes Seminar Naturwissenschaftliches Seminar Persönlichkeitsbildendes Seminar Fachtheoretisches Seminar Praxisseminar |
 | I |
 | I |
@@ -5907,7 +5910,7 @@ Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder 
 | III |
 | III |
 | IV |
-| Wochenstundenzahl Seminare | 0-8 |
+| Wochenstundenzahl Seminare | 0 – 8 |
 | Wochenstundenzahl Erweiterungsbereich | 16 |
 | B. Pflichtpraktikum Insgesamt 16 Wochen vor Eintritt in den III. Jahrgang |
 | C. Freigegenstände und unverbindliche Übungen4 |
@@ -5993,7 +5996,7 @@ Die Schülerinnen und Schüler sind vor dem Beginn des Praktikums über ihre Rec
 Es empfiehlt sich für die Schule, mit den Betrieben, an denen die Schülerinnen und Schüler ihre Praxis ableisten, ebenso wie mit Arbeitgeber- und Arbeitnehmervertretungen im zumutbaren Rahmen Kontakt zu halten.
 **V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 a) Katholischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004.
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 b) Evangelischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
 c) Altkatholischer Religionsunterricht
@@ -6085,7 +6088,7 @@ Die wichtigsten Informationen aus Vorträgen über vertraute Themen wiedergeben;
 Statistiken;
 Kulturelle, wirtschaftliche, soziale, politische und ökologische Gegebenheiten und Besonderheiten Österreichs und des englischsprachigen Raums.
 Schularbeiten:
-I.-II. Jahrgang: je zwei ein- oder zweistündige Schularbeiten;
+I. – II. Jahrgang: je zwei ein- oder zweistündige Schularbeiten;
 III. Jahrgang: zwei zwei- oder dreistündige Schularbeiten.
 | 2.2. WEITERE LEBENDE FREMDSPRACHE |
 **Bildungs- und Lehraufgabe:**
@@ -6148,7 +6151,7 @@ Kulturelle, wirtschaftliche, soziale, politische und ökologische Gegebenheiten 
 Interkulturelle Themen;
 Aktuelle Themen.
 Schularbeiten:
-I.-III. Jahrgang: je zwei ein- oder zweistündige Schularbeiten.
+I. - III. Jahrgang: je zwei ein- oder zweistündige Schularbeiten.
 | 2.3. KOMMUNIKATION UND PRÄSENTATION |
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler sollen
@@ -6243,7 +6246,7 @@ Kreatives Schreiben.
 Gesellschaft und Politik:
 Aktuelle gesellschaftsrelevante Themenkreise.
 Schularbeiten:
-I.-II. Jahrgang: je zwei zweistündige Schularbeiten;
+I. - II. Jahrgang: je zwei zweistündige Schularbeiten;
 III. Jahrgang: zwei dreistündige Schularbeiten.
 | 3.2. GESCHICHTE UND KULTUR |
 **Bildungs- und Lehraufgabe:**
@@ -6341,7 +6344,7 @@ Wahrscheinlichkeitsrechnung;
 Beurteilende Statistik.
 Anwendungsbeispiele und Projekte in funktionalen Zusammenhängen mit Wirtschaft und Naturwissenschaft (unter Einsatz moderner Technologien).
 Schularbeiten:
-I.-III. Jahrgang: je zwei ein- oder zweistündige Schularbeiten.
+I. – III. Jahrgang: je zwei ein- oder zweistündige Schularbeiten.
 **4. TOURISMUS, WIRTSCHAFT UND RECHT**
 | 4.1. TOURISMUSGEOGRAFIE UND REISEWIRTSCHAFT |
 **Bildungs- und Lehraufgabe:**
@@ -6503,7 +6506,7 @@ Analyse des Jahresabschlusses;
 Kennzahlen; Benchmarking;
 Controlling im Reisebüro.
 Schularbeiten:
-I.-II. Jahrgang: je zwei ein- oder zweistündige Schularbeiten;
+I. – II. Jahrgang: je zwei ein- oder zweistündige Schularbeiten;
 III. Jahrgang: zwei zwei- oder dreistündige Schularbeiten.
 | 4.5. POLITISCHE BILDUNG UND RECHT |
 **Bildungs- und Lehraufgabe:**
@@ -6815,7 +6818,7 @@ Ständige Kontaktnahme mit den Lehrenden des betreffenden Pflichtgegenstandes is
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes in dem betreffenden Pflichtgegenstand verwendet werden.
 
 ## Anl. 7/8
-<!-- {"label":"Anl. 7/8","id":"NOR40132190","since":"2011-10-07","amended_by":"BGBl. II Nr. 326/2011"} -->
+<!-- {"label":"Anl. 7/8","id":"NOR40166266","since":"2014-11-12"} -->
 
 **Anlage 7.8**
 **AUFBAULEHRGANG FÜR MODE**
@@ -6889,8 +6892,6 @@ ___________________________
 3 Mit Computerunterstützung.
 4 Im Verlauf der gesamten Ausbildung ist ein Ausbildungsschwerpunkt im Gesamtausmaß von 42 Wochenstunden zu führen.
 5 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
-6 Gemeinsamer europäischer Referenzrahmen für Sprachen, Kapitel 3, Gemeinsame Referenzniveaus: Globalskala; Europarat, Straßburg 2001, ISBN 3-46849469-6.
-7 Gemeinsamer europäischer Referenzrahmen für Sprachen, Kapitel 3, Gemeinsame Referenzniveaus: Globalskala; Europarat, Straßburg 2001, ISBN 3-46849469-6.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Der Aufbaulehrgang für Mode dient im Sinne der §§ 65 und 72 unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes. der Aufgabe, in einem dreijährigen Bildungsgang Personen, die die dreijährige Fachschule für Mode (bzw. Mode und Bekleidungstechnik) erfolgreich abgeschlossen haben, zum Bildungsziel der fünfjährigen Höheren Lehranstalt für Mode zu führen.
 Auf Grundlage des ganzheitlich ausgerichteten Curriculums sind insbesondere Arbeitshaltungen und Denkmethoden sowie Fertigkeiten und Kompetenzen zu vermitteln, die Schülerinnen und Schüler sowohl zur unmittelbaren Ausübung eines gehobenen Berufes oder einer selbstständigen Tätigkeit in der Wirtschaft, insbesondere in der Mode und Textilwirtschaft, als auch zur Aufnahme eines Studiums befähigen.
@@ -6966,7 +6967,7 @@ Unterrichtsgegenstände können alternierend auch von mehreren Lehrenden entspre
 Das in der Stundentafel vorgesehene Stundenausmaß kann ganz oder teilweise in Form eines Blockunterrichtes erfüllt werden, um eine vertiefte Behandlung der Lehrstoffinhalte zu ermöglichen. Die Einhaltung des in der Stundentafel vorgesehenen Gesamtstundenausmaßes ist sicherzustellen. Der Blockunterricht ist so zu organisieren, dass bei allfälligem Fernbleiben von Schülerinnen und Schülern jedenfalls eine sichere Beurteilung getroffen werden kann.
 **V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 a) Katholischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004.
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 b) Evangelischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
 c) Altkatholischer Religionsunterricht
@@ -7070,6 +7071,8 @@ Schularbeiten:
 I. Jahrgang: zwei einstündige Schularbeiten;
 II. Jahrgang: zwei ein- oder zweistündige Schularbeiten;
 III. Jahrgang: zwei zwei- oder dreistündige Schularbeiten.
+__________________________
+6 Gemeinsamer europäischer Referenzrahmen für Sprachen, Kapitel 3, Gemeinsame Referenzniveaus: Globalskala; Europarat, Straßburg 2001, ISBN 3-46849469-6.
 **2.3. Zweite lebende Fremdsprache**
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler sollen folgende Lernziele erreichen:
@@ -7112,6 +7115,8 @@ Die für die kommunikative Kompetenz erforderlichen Strukturen.
 Schularbeiten:
 I. und II. Jahrgang: je zwei einstündige Schularbeiten;
 III. Jahrgang: zwei ein- oder zweistündige Schularbeiten.
+________________________
+7 Gemeinsamer europäischer Referenzrahmen für Sprachen, Kapitel 3, Gemeinsame Referenzniveaus: Globalskala; Europarat, Straßburg 2001, ISBN 3-46849469-6.
 **3. HUMAN- UND NATURWISSENSCHAFTEN**
 **3.1. Geschichte, Kultur und politische Bildung**
 **Bildungs- und Lehraufgabe:**
