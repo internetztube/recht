@@ -53,7 +53,13 @@ Innerhalb des Grundwasserschongebietes sind die Errichtung, Erweiterung oder wes
 Die Grenzen des im § 2 umschriebenen Gebietes sind in der Anlage dieser Verordnung (Karte 1:25.000) planlich dargestellt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG12002769","since":"1983-09-07"} -->
+<!-- {"label":"§ 6","id":"LBG40016638","since":"2014-11-13","amended_by":"LGBl. Nr. 50/2014"} -->
 
 **§ 6**
-Zuwiderhandlungen gegen die Bestimmungen der §§ 3 und 4 dieser Verordnung werden gemäß § 137 Wasserrechtsgesetz 1959 als Verwaltungsübertretung mit einer Geldstrafe bis 20.000 Schilling bestraft.
+Übertretungen der §§ 3 und 4 dieser Verordnung werden gemäß § 137 Wasserrechtsgesetz 1959 - WRG 1959, BGBl. Nr. 215/1959, in der Fassung des Gesetzes BGBl. I Nr. 54/2014, bestraft..
+
+## § 7
+<!-- {"label":"§ 7","id":"LBG40016639","since":"2014-11-13","amended_by":"LGBl. Nr. 50/2014"} -->
+
+**§ 7**
+§ 6 in der Fassung der Novelle LGBl. Nr. 50/2014 tritt mit dem der Verlautbarung folgenden Tag in Kraft.
