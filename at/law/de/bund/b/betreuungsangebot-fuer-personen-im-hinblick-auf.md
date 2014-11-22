@@ -13,7 +13,7 @@ language_status: "official"
 # Betreuungsangebot für Personen im Hinblick auf Suchtgiftmissbrauch
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40158428","since":"2013-11-20","amended_by":"BGBl. II Nr. 352/2013"} -->
+<!-- {"label":"Art. 1","id":"NOR40165971","since":"2014-11-22","amended_by":"BGBl. II Nr. 301/2014"} -->
 
 - 1. im Burgenland:
 | Ambulantes Betreuungsangebot |
@@ -48,19 +48,19 @@ language_status: "official"
 | 7350 Oberpullendorf |
 - 2. in Kärnten:
 | Ambulantes Betreuungsangebot |
-| AVS - Arbeitsvereinigung der Sozialhilfe Kärntens |
+| AVS – Arbeitsvereinigung der Sozialhilfe Kärntens |
 | Psychosoziales Beratungszentrum |
 | Fischlstraße 40 |
 | 9024 Klagenfurt am Wörthersee |
-| AVS - Arbeitsvereinigung der Sozialhilfe Kärntens |
+| AVS – Arbeitsvereinigung der Sozialhilfe Kärntens |
 | Psychosozialer Dienst |
 | Bräuhausgasse 23 |
 | 9300 St. Veit/Glan |
-| AVS - Arbeitsvereinigung der Sozialhilfe Kärntens |
+| AVS – Arbeitsvereinigung der Sozialhilfe Kärntens |
 | Psychosozialer Dienst – Roots Spittal/Drau |
 | Bahnhofstraße 6 |
 | 9800 Spittal/Drau |
-| AVS - Arbeitsvereinigung der Sozialhilfe Kärntens |
+| AVS – Arbeitsvereinigung der Sozialhilfe Kärntens |
 | Psychosozialer Dienst – Roots Völkermarkt |
 | Herzog-Bernhard-Platz 6 |
 | 9100 Völkermarkt |
@@ -69,7 +69,8 @@ language_status: "official"
 | Rudolfsbahngürtel 30 |
 | 9020 Klagenfurt am Wörthersee |
 | Oikos |
-| Verein für Suchtkranke - Beratungsstelle |
+| Verein für Suchtkranke |
+| Cannabisambulatorium und Beratungsstelle |
 | Pischeldorferstraße 7 |
 | 9020 Klagenfurt am Wörthersee |
 | Roots – Ambulatorium für Drogenkranke der |
@@ -240,7 +241,7 @@ language_status: "official"
 | Amtes der Salzburger Landesregierung |
 | Fanny-von-Lehnert-Straße 1 |
 | 5020 Salzburg |
-6. der Steiermark:
+- 6. in der Steiermark:
 | Ambulantes Betreuungsangebot |
 | Avalon – Verein für soziales Engagement |
 | Zentrum für soziale Integration und Wohnen |
@@ -302,7 +303,7 @@ language_status: "official"
 | 8850 Murau |
 | Sozialmedizinisches Zentrum Liebenau |
 | Verein für praktische Sozialmedizin |
-| Liebenauer Hauptstraße 102 – 104a |
+| Liebenauer Hauptstraße 141 |
 | 8041 Graz |
 | Suchtberatung – Obersteiermark |
 | Krottendorfergasse 1 |
@@ -329,6 +330,10 @@ language_status: "official"
 | Bürgergarten |
 | Ing.-Etzel-Straße 5/3. St. |
 | 6020 Innsbruck |
+| Drogenambulanz Wörgl |
+| Ambulanz der Abteilung für Psychiatrie des A. ö. Bezirkskrankenhauses Kufstein |
+| Steinbacherstraße 1 |
+| 6300 Wörgl |
 | Drogenberatungsstelle des |
 | Jugendzentrums Z 6 |
 | Dreiheiligenstraße 9 |
@@ -344,7 +349,7 @@ language_status: "official"
 | 6020 Innsbruck |
 | Verein Suchtberatung Tirol |
 | Beratungsstelle Schwaz |
-| Swarovskistraße 15/1 |
+| Innsbruckerstraße 5/II |
 | 6130 Schwaz |
 | Verein Suchtberatung Tirol |
 | Beratungsstelle Wörgl |
@@ -386,7 +391,7 @@ language_status: "official"
 | 6812 Meiningen |
 - 9. in Wien:
 | Ambulantes Betreuungsangebot |
-| Allgemeines Krankenhaus der Stadt Wien - |
+| Allgemeines Krankenhaus der Stadt Wien |
 | Universitätsklinik für Psychiatrie |
 | Klinische Abteilung für Allgemeine Psychiatrie |
 | Drogenambulanz |
@@ -399,16 +404,16 @@ language_status: "official"
 | Betreuungszentrum Wien |
 | Hermanngasse 12 |
 | 1070 Wien |
-| Kolping Österreich - Drogenberatungsstelle |
-| für Kinder und Jugendliche |
+| Kolping – Sucht- und Drogenberatung |
+| für Jugendliche und Angehörige |
 | Paulanergasse 11 |
 | 1040 Wien |
 | Kriseninterventionszentrum Wien |
 | Lazarettgasse 14A, Ebene 02 |
 | 1090 Wien |
 | P.A.S.S. – Hilfe bei Suchtproblemen |
-| Lerchenfelder Straße 144-146/3 |
-| 1080 Wien |
+| Alserstraße 24/11A |
+| 1090 Wien |
 | Suchthilfe Wien gemeinnützige GmbH |
 | Ambulatorium Suchthilfe Wien |
 | Gumpendorfer Gürtel 8 |
@@ -428,13 +433,13 @@ language_status: "official"
 | Modecenterstraße 16/Döblerhofstraße 10A |
 | 1030 Wien |
 | Verein Dialog |
+| Integrative Suchtberatung Döblerhofstraße |
+| Döblerhofstraße 10A |
+| 1030 Wien |
+| Verein Dialog |
 | Integrative Suchtberatung Gudrunstraße |
 | Gudrunstraße 184/3 |
 | 1100 Wien |
-| Verein Dialog |
-| Integrative Suchtberatung Hegelgasse |
-| Hegelgasse 8 |
-| 1010 Wien |
 | Verein Dialog |
 | Integrative Suchtberatung Wassermanngasse |
 | Wassermanngasse 7 |
@@ -454,6 +459,6 @@ language_status: "official"
 | Baumgartner Höhe 1 |
 | 1140 Wien |
 | SHH Schweizer Haus Hadersdorf |
-| Evangelisches Haus Hadersdorf - WOBES |
+| Evangelisches Haus Hadersdorf – WOBES |
 | Mauerbachstraße 34 |
 | 1140 Wien |
