@@ -10565,6 +10565,12 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 **Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 56/2014**
 § 686. § 252 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2014 tritt mit 1. Juli 2014 in Kraft.
 
+## § 687
+<!-- {"label":"§ 687","id":"NOR40165608","since":"2014-11-22","amended_by":"BGBl. I Nr. 82/2014"} -->
+
+**Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 82/2014**
+§ 687. Die §§ 81 Abs. 2b, 342b, 343d Abs. 1 Z 4 und 460 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2014 treten mit 1. Jänner 2015 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
