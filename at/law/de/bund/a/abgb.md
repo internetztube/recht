@@ -7844,7 +7844,7 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 § 1502. Der Verjährung kann weder im voraus entsagt, noch kann eine längere Verjährungsfrist, als durch die Gesetze bestimmt ist, bedungen werden.
 
 ## § 1503
-<!-- {"label":"§ 1503","id":"NOR40162145","since":"2014-05-27","amended_by":"BGBl. I Nr. 33/2014"} -->
+<!-- {"label":"§ 1503","id":"NOR40165269","since":"2014-11-22","amended_by":"BGBl. I Nr. 83/2014"} -->
 
 **Fünftes Hauptstück**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Februar 2013**
@@ -7862,6 +7862,10 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
   - 2. § 1100 in der Fassung des Zahlungsverzugsgesetzes, BGBl. I Nr. 50/2013, tritt mit 16. März 2013 in Kraft und ist in dieser Fassung auch auf Verträge anzuwenden, die vor diesem Zeitpunkt geschlossen wurden.
 (3) §§ 197, 199 und 201 in der Fassung des Adoptionsrechts-Änderungsgesetzes 2013, BGBl. I Nr. 179/2013, treten mit 1. August 2013 in Kraft. Sie sind in dieser Fassung auch auf Annahmen an Kindes statt anzuwenden, bei denen der schriftliche Vertrag vor dem 31. Juli 2013 geschlossen wurde.
 (4) Die §§ 429, 905 und 1420 in der Fassung des Verbraucherrechte-Richtlinie-Umsetzungsgesetzes, BGBl. I Nr. 33/2014, treten mit 13. Juni 2014 in Kraft.
+(5) Für das Inkrafttreten des GesbR-Reformgesetzes, BGBl. I Nr. 83/2014, gilt Folgendes:
+- 1. § 826 und die§§ 1175 bis 1216e in der Fassung des GesbR-Reformgesetzes treten mit 1. Jänner 2015 in Kraft. Soweit im Folgenden nichts anderes bestimmt ist, sind auf Sachverhalte, die sich vor diesem Zeitpunkt ereignet haben, die bisher geltenden Bestimmungen des 27. Hauptstücks des zweiten Teils weiter anzuwenden.
+- 2. Unbeschadet des Vorrangs gesellschaftsvertraglicher Vereinbarungen (§ 1181 in der Fassung des GesbR-Reformgesetzes) gelten die §§ 1182 bis 1196, die §§ 1203 bis 1205, die §§ 1208 bis 1211, § 1213 und § 1214 Abs. 1 in der Fassung des GesbR-Reformgesetzes ab 1. Juli 2016 für Gesellschaften bürgerlichen Rechts, die vor dem 1. Jänner 2015 gebildet wurden, wenn bis zum Ablauf des 30. Juni 2016 keiner der Gesellschafter gegenüber den übrigen Gesellschaftern erklärt, die Anwendung des zuvor geltenden Rechts beibehalten zu wollen.
+- 3. Ab 1. Jänner 2022 gelten die §§ 1182 bis 1196, die §§ 1203 bis 1205, die §§ 1208 bis 1211, § 1213 und § 1214 Abs. 1 in der Fassung des GesbR-Reformgesetzes unbeschadet des Vorrangs gesellschaftsvertraglicher Vereinbarungen (§ 1181 in der Fassung des GesbR-Reformgesetzes) jedenfalls auch für Gesellschaften bürgerlichen Rechts, die vor dem 1. Jänner 2015 gebildet wurden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40065249","since":"2005-06-10"} -->
