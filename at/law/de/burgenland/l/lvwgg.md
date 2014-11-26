@@ -501,7 +501,7 @@ Für die Mitglieder des Landesverwaltungsgerichtes sind folgende Verwendungsbeze
 (2) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der in § 197 Abs. 3 LBDG 1997 zitierten Fassung anzuwenden.
 
 ## § 39
-<!-- {"label":"§ 39","id":"LBG40014699","since":"2014-01-01"} -->
+<!-- {"label":"§ 39","id":"LBG40016652","since":"2014-11-26","amended_by":"LGBl. Nr. 57/2014"} -->
 
 **§ 39**
 **Inkrafttreten, Außerkrafttreten**
@@ -509,3 +509,6 @@ Für die Mitglieder des Landesverwaltungsgerichtes sind folgende Verwendungsbeze
 (2) Mit dem Inkrafttreten dieses Gesetzes treten außer Kraft:
 - 1. das Gesetz über den Unabhängigen Verwaltungssenat Burgenland, LGBl. Nr. 84/1990;
 - 2. der zweite Abschnitt des 2. Hauptstücks des LBDG 1997.
+(3) In der Fassung des Gesetzes LGBl. Nr. 57/2014 treten in Kraft:
+- 1. das Inhaltsverzeichnis, § 6 Abs. 2, § 11 Z 7, § 25 Abs. 1 und 2 und § 26 Abs. 3 mit 1. Jänner 2014,
+- 2. § 24 Abs. 4, 7, 8 und 9 mit 1. März 2014.
