@@ -13,14 +13,14 @@ language_status: "official"
 # Gesetz über den Wasserleitungsverband Nördliches Burgenland
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40007997","since":"2007-12-01"} -->
+<!-- {"label":"§ 1","id":"LBG40016645","since":"2014-11-26","amended_by":"LGBl. Nr. 59/2014"} -->
 
 **1. ABSCHNITT**
 **§ 1**
 **Mitglieder, Rechtsform und Aufgaben**
 (1) Die im Abs. 3 genannten Gemeinden bilden einen Gemeindeverband im Sinne des Art. 116a Abs. 2 B-VG.
 (2) Der Gemeindeverband führt den Namen „Wasserleitungsverband Nördliches Burgenland“. Er ist eine Körperschaft öffentlichen Rechts und hat seinen Sitz in Eisenstadt. Im folgenden wird er kurz „Verband“ bezeichnet.
-(3) Mitglieder des Verbandes sind die Freistädte Eisenstadt und Rust sowie die Gemeinden Donnerskirchen, Großhöflein, Hornstein, Klingenbach, Mörbisch, Müllendorf, Neufeld an der Leitha, Oggau am Neusiedler See, Oslip, Purbach am Neusiedler See, St. Margarethen im Burgenland, Schützen am Gebirge, Siegendorf, Steinbrunn, Trausdorf an der Wulka, Wimpassing an der Leitha, Wulkaprodersdorf, Zagersdorf, Zillingtal, Neusiedl am See, Andau, Apetlon, Breitenbrunn, Bruckneudorf, Deutsch Jahrndorf, Edelstal, Frauenkirchen, Gattendorf, Gols, Halbturn, Illmitz, Jois, Kittsee, Neudorf bei Parndorf, Nickelsdorf, Pama, Pamhagen, Parndorf, Podersdorf am See, St. Andrä am Zicksee, Tadten, Wallern, Weiden am See, Winden am See, Zurndorf, Mattersburg, Antau, Baumgarten, Draßburg, Forchtenstein, Hirm, Krensdorf, Loipersbach im Burgenland, Marz, Neudörfl, Pöttelsdorf, Pöttsching, Rohrbach bei Mattersburg, Bad Sauerbrunn, Schattendorf, Sigleß, Wiesen und Zemendorf-Stöttera.
+(3) Mitglieder des Verbandes sind die Freistädte Eisenstadt und Rust sowie die Gemeinden Donnerskirchen, Großhöflein, Hornstein, Klingenbach, Mörbisch, Müllendorf, Neufeld an der Leitha, Oggau am Neusiedler See, Oslip, Purbach am Neusiedler See, St. Margarethen im Burgenland, Schützen am Gebirge, Siegendorf, Steinbrunn, Trausdorf an der Wulka, Wimpassing an der Leitha, Wulkaprodersdorf, Zagersdorf, Zillingtal, Neusiedl am See, Andau, Apetlon, Breitenbrunn, Bruckneudorf, Deutsch Jahrndorf, Edelstal, Frauenkirchen, Gattendorf, Gols, Halbturn, Illmitz, Jois, Kittsee, Neudorf bei Parndorf, Nickelsdorf, Pama, Pamhagen, Parndorf, Podersdorf am See, Potzneusiedl, St. Andrä am Zicksee, Tadten, Wallern, Weiden am See, Winden am See, Zurndorf, Mattersburg, Antau, Baumgarten, Draßburg, Forchtenstein, Hirm, Krensdorf, Loipersbach im Burgenland, Marz, Neudörfl, Pöttelsdorf, Pöttsching, Rohrbach bei Mattersburg, Bad Sauerbrunn, Schattendorf, Sigleß, Wiesen und Zemendorf-Stöttera.
 (4) Der Verband hat die Aufgabe der öffentlichen Wasserversorgung einschließlich der Erhebung der Wasserabgaben. Der Verband ist berechtigt, auch andere gemeinnützige Aufgaben, insbesondere im Bereich der Wasserwirtschaft und im Interesse der Versorgungssicherheit auch über das Verbandsgebiet hinaus wahrzunehmen. Der Verband und seine wirtschaftlichen Unternehmungen sind nach kaufmännischen Grundsätzen zu führen.
 (5) Weitere Gemeinden können über ihren Antrag in den Verband aufgenommen werden, wenn dies die Verbandsversammlung mit einer Mehrheit von zwei Drittel der Stimmberechtigten beschließt. Dasselbe gilt für das Ausscheiden von Gemeinden.
 
@@ -398,11 +398,12 @@ Die in diesem Gesetz geregelten Aufgaben der Gemeinden und des Verbandes sind so
 Der „Wasserleitungsverband Nördliches Burgenland“ im Sinne dieses Gesetzes ist Gesamtrechtsnachfolger des mit Landesgesetz vom 12. 7. 1956, LGBl. 10/1956, gebildeten Verbandes.
 
 ## § 40
-<!-- {"label":"§ 40","id":"LBG40015873","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 40","id":"LBG40016646","since":"2014-11-26","amended_by":"LGBl. Nr. 59/2014"} -->
 
 **§ 40**
-**Inkrafttreten**
+**Inkrafttreten, Außerkrafttreten**
 (1) Dieses Gesetz tritt am 1. Dezember 2007 in Kraft.
 (2) Mit Inkrafttreten dieses Gesetzes tritt das Gesetz vom 13. Juli 1956, über die Bildung eines Verbandes zur Errichtung und zum Betrieb einer öffentlichen Wasserleitung für die Gemeinden des nördlichen Burgenlandes, LGBl. 10/1956, außer Kraft.
 (3) Die Änderung des § 33 Abs. 3, in der Fassung des Gesetzes LGBl. Nr. 10/2010, tritt mit 1. Jänner 2010 in Kraft.
 (4) §§ 36 und 37 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
+(5) § 1 Abs. 3 und § 40 in der Fassung des Gesetzes LGBl. Nr. 59/2014 treten mit dem der Kundmachung folgenden Tag in Kraft.
