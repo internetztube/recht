@@ -38,7 +38,7 @@ language_status: "official"
 § 3. Der 2. Abschnitt ist auf Beamte des Allgemeinen Verwaltungsdienstes (§ 136 BDG 1979) anzuwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12111264","since":"1996-07-01"} -->
+<!-- {"label":"§ 4","id":"NOR40166118","since":"2014-12-01","amended_by":"BGBl. II Nr. 322/2014"} -->
 
 **1. Unterabschnitt**
 **VERWENDUNG IM HÖHEREN AUSWÄRTIGEN DIENST IM INLAND**
@@ -52,9 +52,20 @@ language_status: "official"
   - e) der Leiter des Generalinspektorates,
   - f) der Leiter der Gruppe „Völkerrechtsbüro“ und
   - g) der Leiter der Abteilung „Protokoll“;
+  - h) der Leiter der Stabstelle für Strategie und Planung;
 - 2. die in der Folge genannten Beamten der Verwendungsgruppe A 1, wenn ihnen zumindest das Gehalt der Gehaltsstufe 13 dieser Verwendungsgruppe gebührt:
   - a) die Stellvertreter von Sektionsleitern und
   - b) die Gruppenleiter, auf die Z 1 lit. b oder f nicht anzuwenden ist.
+
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40166120","since":"2014-12-01","amended_by":"BGBl. II Nr. 322/2014"} -->
+
+§ 4a. Leiter von Abteilungen, die nicht den in § 27 Abs. 1 umschriebenen Tatbestand erfüllen, können unbeschadet ihrer Funktionsgruppe und Gehaltsstufe die Verwendungsbezeichnung „Botschafter“ führen, wenn ihre dienstliche Tätigkeit primär auf die Zusammenarbeit mit globalen Internationalen Organisationen gerichtet ist. Dies gilt etwa für
+- a) den Leiter der Abteilung für internationale Konferenzen und Organisationen in Österreich,
+- b) den Leiter der Abteilung für Internationale Organisationen,
+- c) den Leiter der Abteilung für Abrüstung, Rüstungskontrolle, Non-Proliferation,
+- d) den Leiter der Abteilung für Angelegenheiten der multilateralen Kulturpolitik,
+- e) den Leiter der Abteilung für Multilaterale Entwicklungszusammenarbeit.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12111265","since":"1996-07-01"} -->
@@ -205,7 +216,7 @@ A 1 zugeordnet ist und denen höchstens das Gehalt der Gehaltsstufe 10 der Verwe
 (3) Die Verwendungsbezeichnung „Kulturattaché“ oder „Sozialattaché“ oder „Presseattaché“ oder eine ähnliche, auf die jeweilige Dienstverwendung als Spezialattaché hinweisende Verwendungsbezeichnung haben Beamte des höheren oder des gehobenen Dienstes zu führen, die an einem Kulturinstitut am Sitz einer Botschaft oder als Spezialattaché an einer Botschaft oder einer Ständigen Vertretung Österreichs verwendet werden und die die im Abs. 1 jeweils für ihre Verwendungsgruppe vorgeschriebenen besoldungsrechtlichen Voraussetzungen für die Führung einer Verwendungsbezeichnung mit der Endsilbe „-rat“ nicht erfüllen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12111283","since":"1996-07-01"} -->
+<!-- {"label":"§ 23","id":"NOR40166119","since":"2014-12-01","amended_by":"BGBl. II Nr. 322/2014"} -->
 
 **Konsularische Verwendungsbezeichnungen zugeteilter Beamter**
 § 23. Die Verwendungsbezeichnung „Konsul“ haben während ihrer Verwendung an einer konsularischen Vertretungsbehörde oder in der Konsularabteilung einer Botschaft zu führen:
@@ -214,6 +225,7 @@ A 1 zugeordnet ist und denen höchstens das Gehalt der Gehaltsstufe 10 der Verwe
   - b) denen zumindest das Gehalt der Gehaltsstufe 7 der Verwendungsgruppe A 1 gebührt;
 - 2. Beamte des gehobenen Dienstes, denen zumindest das Gehalt der Gehaltsstufe 10 der Verwendungsgruppe A 2 gebührt, sowie
 - 3. Beamte des Fachdienstes, die als Stellvertreter des Leiters der betreffenden konsularischen Vertretungsbehörde oder der Konsularabteilung der betreffenden Botschaft verwendet werden und denen zumindest das Gehalt der Gehaltsstufe 15 der Verwendungsgruppe A 3 gebührt.
+- 4. An mit konsularischen Aufgaben betrauten Berufsvertretungsbehörden kann, in Ermangelung eines gemäß Z 1 bis Z 3 anspruchsberechtigten Beamten, hinsichtlich Beamter des gehobenen Dienstes – unbeschadet ihrer Gehaltsstufe – nach Maßgabe ihrer dienstlichen Erfahrung die Z 2 zur Anwendung gelangen.
 (2) Die Verwendungsbezeichnung „Vizekonsul“ haben während ihrer Verwendung an einer konsularischen Vertetungsbehörde oder in der Konsularabteilung einer Botschaft Beamte des höheren oder des gehobenen Dienstes oder des Fachdienstes zu führen, auf die Abs. 1 nicht anzuwenden ist; Beamte des Fachdienstes aber nur dann, wenn sie als Stellvertreter des Leiters der betreffenden konsularischen Vertretungsbehörde oder des Leiters der Konsularabteilung der betreffenden Botschaft verwendet werden und wenn ihnen zumindest das Gehalt der Gehaltsstufe 10 der Verwendungsgruppe A 3 gebührt.
 
 ## § 24
