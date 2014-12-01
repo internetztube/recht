@@ -32,7 +32,7 @@ language_status: "official"
 (3) Die Katastrophenvorsorge umfaßt alle Maßnahmen, die zur Vorbereitung der Abwehr einer Katastrophe dienen (II. Abschnitt).
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40009841","since":"2009-12-18","amended_by":"LGBl. Nr. 83/2009"} -->
+<!-- {"label":"§ 3","id":"LBG40016541","since":"2014-12-01","amended_by":"LGBl. Nr. 47/2014"} -->
 
 **§ 3**
 **Pflichten der Gemeinden, Gemeindeverbände und des Landes**
@@ -53,6 +53,7 @@ Nähere Bestimmungen über Umfang und Qualität der Daten hat die Landesregierun
 (6) Die Verwendung dieser Daten kann in Form eines Informationsverbundsystems im Sinne des § 50 Datenschutzgesetz 2000, BGBl. I Nr. 165/1999, zuletzt geändert durch das Gesetz BGBl. I Nr. 2/2008, erfolgen. Teilnehmerinnen an diesem Informationsverbundsystem - und zugleich auch dessen Auftraggeberinnen - sind die Landesregierung, die Bezirksverwaltungsbehörden und die Gemeinden im Rahmen ihrer Zuständigkeit als Katastrophenhilfebehörden.
 (7) Daten aus dem Informationsverbundsystem dürfen nach Maßgabe des § 7 Abs. 2 Datenschutzgesetz 2000, BGBl. I Nr. 165/1999, zuletzt geändert durch das Gesetz BGBl. I Nr. 2/2008, nur zur Abwehr und Bekämpfung von Katastrophen sowie im Rahmen von Einsatzübungen gemäß § 15 Abs. 2 verwendet und an Katastrophenhilfsdienste übermittelt werden. Die Übermittlung von Daten aus dem Informationsverbundsystem ist zu dokumentieren.
 (8) Die Landesregierung, die Bezirksverwaltungsbehörden und die Gemeinden haben organisatorische Vorkehrungen zu treffen, die den Schutz der Geheimhaltungsinteressen der Betroffenen im Sinne des § 1 Abs. 2 Datenschutzgesetz 2000, BGBl. I Nr. 165/1999, zuletzt geändert durch das Gesetz BGBl. I Nr. 2/2008, garantieren. Als Vorkehrungen sind insbesondere der Schutz der Daten vor unbefugtem Zugriff und die Verschlüsselung der Daten bei deren Übermittlung in öffentlichen Netzen vorzusehen.
+(9) Neben den zuständigen Behörden ist den Katastrophenhilfsdiensten zur Einsatzvorbereitung und Einsatzplanung ein Zugriffsrecht auf die gemäß Abs. 4 Z 1 bis 4 sowie Z 8 erfassten Daten einzuräumen.
 
 ## § 3a
 <!-- {"label":"§ 3a","id":"LBG40009850","since":"2009-12-18","amended_by":"LGBl. Nr. 83/2009"} -->
@@ -447,7 +448,7 @@ dieses Gesetzes betrauten Organen die zur Katastrophenbekämpfung erforderlichen
 (3) Bei erschwerenden Umständen kann eine Geldstrafe bis zu 7.300 Euro verhängt werden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG40015888","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 36","id":"LBG40016542","since":"2014-12-01","amended_by":"LGBl. Nr. 47/2014"} -->
 
 **§ 36**
 **Inkrafttreten**
@@ -455,6 +456,7 @@ dieses Gesetzes betrauten Organen die zur Katastrophenbekämpfung erforderlichen
 (2) Verordnungen auf Grund dieses Gesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie dürfen aber frühestens mit dem im Abs. 1 genannten Zeitpunkt in Kraft gesetzt werden.
 (3) § 9 Abs. 3, die Überschrift zu § 11b, § 11b Abs. 6, §§ 11c, 11d, 33 Abs. 2, § 35 Abs. 1 und § 37 in der Fassung des Gesetzes LGBl. Nr. 48/2013 treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
 (4) § 25 Abs. 4, § 26 Abs. 2, § 29 Abs. 3 und § 35 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
+(5) § 3 Abs. 9 in der Fassung des Gesetzes LGBl. Nr. 47/2014 tritt mit dem der Kundmachung folgenden Monatsersten in Kraft.
 
 ## § 37
 <!-- {"label":"§ 37","id":"LBG40014749","since":"2013-11-01","amended_by":"LGBl. Nr. 48/2013"} -->
