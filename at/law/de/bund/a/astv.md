@@ -907,10 +907,10 @@ language_status: "official"
 (8) Bescheide, durch die weitergehende Maßnahmen zum Schutz der Arbeitnehmer/innen gemäß § 94 Abs. 3 oder 4 ASchG vorgeschrieben wurden, bleiben unberührt.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40109330","since":"2009-08-08","amended_by":"BGBl. II Nr. 256/2009"} -->
+<!-- {"label":"§ 48","id":"NOR40166318","since":"2014-12-03","amended_by":"BGBl. II Nr. 324/2014"} -->
 
 **Schlußbestimmungen**
-§ 48. (1) § 1 Abs. 4 der Bauarbeiterschutzverordnung - BauV, BGBl. Nr. 340/1994, zuletzt geändert durch BGBl. II Nr. 121/1998, tritt außer Kraft.
+§ 48. (1) § 1 Abs. 4 der Bauarbeiterschutzverordnung BauV, BGBl. Nr. 340/1994, zuletzt geändert durch BGBl. II Nr. 121/1998, tritt außer Kraft.
 (2) Gemäß § 95 Abs. 2 ASchG wird festgestellt, daß in § 25 Abs. 2 Z 2, Abs. 4 Z 3 und Abs. 7 sowie in § 46 Abs. 2 dieser Verordnung Abweichungen von § 22 Abs. 6 und § 118 Abs. 1 ASchG festgelegt werden.
 (3) Gemäß § 106 Abs. 2, § 107 Abs. 2 und 3 sowie § 108 Abs. 1 ASchG wird festgestellt, daß gleichzeitig mit dieser Verordnung § 21 Abs. 5 ASchG, § 25 Abs. 4 erster Satz und Abs. 5 ASchG sowie § 28 Abs. 3 ASchG in Kraft treten.
 (4) Gemäß § 125 Abs. 8 ASchG wird festgestellt, daß mit Inkrafttreten dieser Verordnung außer Kraft treten:
@@ -930,3 +930,4 @@ language_status: "official"
 - 2. § 74; § 75; § 76 Abs. 6 und Abs. 8; § 81 in Abs. 2 der letzte Satz; § 81 Abs. 8;
 - 3. § 84 in Abs. 4 der zweite Satz; § 86 Abs. 6; § 87 in Abs. 1 der letzte Satz.
 (6) Diese Verordnung tritt am 1. Jänner 1999 in Kraft. § 40 und § 44a in der Fassung der Verordnung BGBl. II Nr. 256/2009 treten am 1.Jänner 2010 in Kraft.
+(7) Das Inhaltsverzeichnis sowie § 43 Abs. 1 in der Fassung BGBl. II Nr. 324/2014 treten mit 1. Jänner 2015 in Kraft. § 44 samt Überschrift tritt mit Ablauf des 31. Dezember 2014 außer Kraft.
