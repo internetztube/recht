@@ -13,11 +13,11 @@ language_status: "official"
 # Intelligente Messgeräte-Einführungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40138672","since":"2012-04-25"} -->
+<!-- {"label":"§ 1","id":"NOR40166315","since":"2014-12-03","amended_by":"BGBl. II Nr. 323/2014"} -->
 
 **Einführung intelligenter Messgeräte („smart meters“)**
 § 1. (1) Jeder Netzbetreiber gemäß § 7 Abs. 1 Z 51 ElWOG 2010 hat
-- 1. bis Ende 2015 mindestens 10 vH,
+- 1. bis Ende 2015 einen Projektplan über die stufenweise Einführung von intelligenten Messgeräten samt Angabe eines Zielerreichungspfades vorzulegen,
 - 2. bis Ende 2017 mindestens 70 vH und,
 - 3. im Rahmen der technischen Machbarkeit, bis Ende 2019 mindestens 95 vH
 der an sein Netz angeschlossenen Zählpunkte als intelligente Messgeräte (§ 7 Abs. 1 Z 31 ElWOG 2010) gemäß den Vorgaben der Verordnung der E-Control, mit der die Anforderungen an intelligente Messgeräte bestimmt werden (Intelligente Messgeräte-AnforderungsVO 2011), auszustatten, wobei eine leitungsgebundene Übertragung in Betracht zu ziehen ist.
