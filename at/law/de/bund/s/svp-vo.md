@@ -93,7 +93,7 @@ language_status: "official"
 (3) Alle im Wirkungsbereich der Sicherheitsvertrauensperson beschäftigten Arbeitnehmer/innen sind über die Bestellung der Sicherheitsvertrauensperson zu informieren. Die Information hat die in Abs. 1 vorgesehenen Angaben zu enthalten. Diese Information kann auch durch einen Aushang der Mitteilung an das Arbeitsinspektorat an einer für alle Arbeitnehmer/innen leicht zugänglichen Stelle erfolgen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12111412","since":"1996-07-01"} -->
+<!-- {"label":"§ 10","id":"NOR40166320","since":"2014-12-03","amended_by":"BGBl. II Nr. 324/2014"} -->
 
 **Schlußbestimmungen**
 § 10. (1) Bei Arbeitnehmer/innen, die vor dem 1. Juli 1996 eine Ausbildung auf dem Gebiet des Arbeitnehmerschutzes im Ausmaß von mindestens 24 Unterrichtseinheiten zu jeweils mindestens 50 Minuten absolviert haben, ist davon auszugehen, daß sie die notwendigen fachlichen Voraussetzungen im Sinne des § 4 Abs. 2 erfüllen.
@@ -104,6 +104,7 @@ language_status: "official"
 - 3. spätestens aber mit 1. Jänner 1997.
 (4) Soweit sich aus Abs. 1 und 2 nicht anderes ergibt, tritt diese Verordnung mit 1. Juli 1996 in Kraft.
 (5) Gemäß § 125 Abs. 8 ASchG wird festgestellt, daß der gemäß § 104 Z 3 ASchG als Bundesgesetz geltende § 3 der Verordnung über Einrichtungen in den Betrieben für die Durchführung des Arbeitnehmerschutzes, BGBl. Nr. 2/1984, in der Fassung BGBl. Nr. 450/1994, mit 30. Juni 1996 außer Kraft tritt.
+(6) § 4 Abs. 2a in der Fassung BGBl. II Nr. 324/2014 tritt mit 1. Jänner 2015 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12111413","since":"1996-07-01"} -->
