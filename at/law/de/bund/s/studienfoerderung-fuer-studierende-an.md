@@ -34,7 +34,7 @@ language_status: "official"
 § 3. Auf Anträge von Studierenden, die am Prayner Konservatorium für Musik und Dramatische Kunst spätestens im Studienjahr 2008/09 den Hauptstudiengang „Schauspiel“ oder am Vienna Konservatorium spätestens im Studienjahr 2009/10 die Hauptstudiengänge „Modern Dance“ oder „Schauspiel“ begonnen haben, ist die Verordnung BGBl. II Nr. 390/2004 in der Fassung BGBl. II Nr. 415/2008 weiterhin anzuwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40162200","since":"2014-05-15","amended_by":"BGBl. II Nr. 105/2014"} -->
+<!-- {"label":"§ 4","id":"NOR40166496","since":"2014-12-11","amended_by":"BGBl. II Nr. 338/2014"} -->
 
 **In-Kraft-Treten**
 § 4. (1) Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt in Kraft und ist auf Anträge betreffend Studienbeihilfe ab dem Studienjahr 2004/05 anzuwenden.
@@ -49,15 +49,17 @@ language_status: "official"
 (10) Z 8 und Z 14 der Anlage in der Fassung der Verordnung BGBl. II Nr. 36/2013 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und sind auf Anträge betreffend Studienbeihilfe ab dem Studienjahr 2012/13 anzuwenden.
 (11) Z 15 der Anlage in der Fassung der Verordnung BGBl. II Nr. 50/2014 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und ist auf Anträge betreffend Studienbeihilfe ab dem Studienjahr 2013/14 anzuwenden.
 (12) Z 14 der Anlage in der Fassung der Verordnung BGBl. II Nr. 105/2014 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und ist auf Anträge betreffend Studienbeihilfe ab dem Studienjahr 2013/14 anzuwenden.
+(13) Z 10 der Anlage in der Fassung der Verordnung BGBl. II Nr. 338/2014 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und ist auf Anträge betreffend Studienbeihilfe ab dem Studienjahr 2014/15 anzuwenden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40126015","since":"2011-01-15","amended_by":"BGBl. II Nr. 9/2011"} -->
+<!-- {"label":"§ 5","id":"NOR40166497","since":"2014-12-11","amended_by":"BGBl. II Nr. 338/2014"} -->
 
 **Außer-Kraft-Treten bisheriger Rechtsvorschriften**
-§ 5. Z 7 der Anlage in der Fassung der Z 9 der Verordnung BGBl. II Nr. 9/2011 tritt mit Ablauf des Schuljahres 2011/12 außer Kraft. Z 8 der Anlage in der Fassung der Z 11 der Verordnung BGBl. II Nr. 9/2011 tritt mit Ablauf des Schuljahres 2012/13 außer Kraft.
+§ 5. (1) Z 7 der Anlage in der Fassung der Z 9 der Verordnung BGBl. II Nr. 9/2011 tritt mit Ablauf des Schuljahres 2011/12 außer Kraft. Z 8 der Anlage in der Fassung der Z 11 der Verordnung BGBl. II Nr. 9/2011 tritt mit Ablauf des Schuljahres 2012/13 außer Kraft.
+(2) Z 15 der Anlage in der Fassung der Verordnung BGBl. II Nr. 338/2014 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40162201","since":"2014-05-15","amended_by":"BGBl. II Nr. 105/2014"} -->
+<!-- {"label":"Anl. 1","id":"NOR40166498","since":"2014-12-11","amended_by":"BGBl. II Nr. 338/2014"} -->
 
 **Anlage**
 **Hauptstudiengänge an Konservatorien, die die Voraussetzungen gemäß § 5 Abs. 3 des Studienförderungsgesetzes 1992 erfüllen:**
@@ -280,38 +282,29 @@ language_status: "official"
 | Popularmusik-Pädagogik | 8 |
 | Konzertfach-Diplom | 12 |
 | Alte Musik-Diplom | 12 |
-**10. Gustav Mahler Konservatorium**
-| Hauptstudiengang | Studiendauer (in Semestern) |
-| Tonsatz | 8 |
-| Komposition | 8 |
+**10. Richard Wagner Konservatorium des Herrn Mirza Kapetanovic**
+| Hauptstudiengang | Studiendauer (in Semester) |
+| Tonsatz und Komposition | 12 |
+| Dirigieren | 12 |
+| Sologesang | 12 |
 | Klavier | 12 |
-| Korrepetition | 8 |
 | Orgel | 12 |
-| Cembalo | 12 |
 | Akkordeon | 12 |
 | Violine | 12 |
 | Viola | 12 |
-| Violinchello | 12 |
+| Violoncello | 12 |
 | Kontrabass | 12 |
 | Gitarre | 12 |
-| Fagott | 12 |
-| Klarinette | 12 |
-| Oboe | 12 |
 | Querflöte | 12 |
+| Blockflöte | 12 |
+| Fagott | 12 |
+| Saxophon | 12 |
+| Klarinette | 12 |
+| Trompete | 12 |
 | Horn | 12 |
 | Posaune | 12 |
-| Saxophon | 12 |
 | Tuba | 12 |
-| Trompete | 12 |
-| Blockflöte | 12 |
-| Schlagwerk | 8 |
-| Sologesang | 12 |
-| Lied und Oratorium | 8 |
-| Oper | 8 |
-| Schauspiel | 8 |
-| Jazz-Intrumental | 8 |
-| Jazz-Gesang | 8 |
-| Jazztheorie/Arrangement | 8 |
+| Instrumental- und Gesangspädagogik/IGP | 8 |
 **11. Vienna Music Institute des Herrn Mag. Ernst Ritsch**
 | Hauptstudiengang | Studiendauer (in Semestern) |
 | Jazz- und Popularmusik | 8 |
@@ -363,22 +356,5 @@ language_status: "official"
 | Akkordeon | 8 |
 | Harfe | 8 |
 | Improvisation | 8 |
-| lnstrumental(Gesangs)pädagogik - Improvisation | 8 |
-**15. Richard Wagner Konservatorium des Herrn Mirza Kapetanovic**
-| Hauptstudiengang | Studiendauer (in Semestern) |
-| Tonsatz und Komposition | 12 |
-| Sologesang | 12 |
-| Klavier | 12 |
-| Orgel | 12 |
-| Akkordeon | 12 |
-| Violine | 12 |
-| Viola | 12 |
-| Violoncello | 12 |
-| Gitarre | 12 |
-| Querflöte | 12 |
-| Blockflöte | 12 |
-| Fagott | 12 |
-| Saxophon | 12 |
-| Klarinette | 12 |
-| Tuba | 12 |
-| Instrumental- und Gesangspädagogik/IGP | 8 |
+| lnstrumental(Gesangs)pädagogik Improvisation | 8 |
+15. (Anm.: aufgehoben durch BGBl. II Nr. 338/2014)
