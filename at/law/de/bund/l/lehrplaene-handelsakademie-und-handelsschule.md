@@ -12246,7 +12246,7 @@ Sinngemäß wie im Lehrplan der Handelsakademie (Anlage A1).
 Sinngemäß wie im Lehrplan der Handelsakademie (Anlage A1).
 
 ## Anl. 1/1B
-<!-- {"label":"Anl. 1/1B","id":"NOR40105252","since":"2009-05-05","amended_by":"BGBl. II Nr. 130/2009"} -->
+<!-- {"label":"Anl. 1/1B","id":"NOR40166674","since":"2014-12-12","amended_by":"BGBl. II Nr. 284/2014"} -->
 
 **Anlage A1B**
 **LEHRPLAN DER HANDELSAKADEMIE FÜR BERUFSTÄTIGE**
@@ -12347,7 +12347,7 @@ Ferner können durch schulautonome Lehrplanbestimmungen weitere Freigegenstände
 **V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 **(Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)**
 - 1. Katholischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 571/2003 in der Fassung der Bekanntmachung BGBl. II Nr. 283/2004.
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 - 2. Evangelischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
 - 3. Altkatholischer Religionsunterricht
