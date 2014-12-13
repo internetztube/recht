@@ -876,11 +876,11 @@ begeht, sofern die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe
 § 70. Durch dieses Bundesgesetz wird das Bundesgesetz gegen den unlauteren Wettbewerb, BGBI. Nr. 448/1984, nicht berührt.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40152215","since":"2013-06-21","amended_by":"BGBl. I Nr. 104/2013"} -->
+<!-- {"label":"§ 71","id":"NOR40152216","since":"2014-12-13","amended_by":"BGBl. I Nr. 104/2013"} -->
 
 **Bezugnahme auf Rechtsvorschriften**
 § 71. (1) Durch dieses Bundesgesetz werden folgende Rechtsvorschriften der Europäischen Gemeinschaft umgesetzt oder durchgeführt:
-- 1. Richtlinie 2000/13/EG zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Etikettierung und Aufmachung von Lebensmitteln sowie die Werbung hierfür, ABl. Nr. L 109 vom 6.5.2000 S. 29;
+- 1. Verordnung (EU) Nr. 1169/2011 betreffend die Information der Verbraucher über Lebensmittel und zur Änderung der Verordnungen (EG) Nr. 1924/2006 und (EG) Nr. 1925/2006 und zur Aufhebung der Richtlinien 87/250/EWG, 90/496/EWG, 1999/10/EG, 2000/13/EG, 2002/67/EG und 2008/5/EG und der Verordnung (EG) Nr. 608/2004, ABl. Nr. L 304 vom 22.11.2011 S. 18;
 - 2. Richtlinie 94/36/EG über Farbstoffe, die in Lebensmitteln verwendet werden dürfen, ABl. Nr. L 237 vom 10.9.1994 S. 13;
 - 3. Richtlinie 94/35/EG über Süßungsmittel, die in Lebensmitteln verwendet werden dürfen, ABl. Nr. L 237 vom 10.9.1994 S. 3;
 - 4. Verordnung (EG) Nr. 1234/2007 über eine gemeinsame Organisation der Agrarmärkte und mit Sondervorschriften für bestimmte landwirtschaftliche Erzeugnisse (Verordnung über die einheitliche GMO), ABl. Nr. L 299 vom 16.11.2007 S. 1;
