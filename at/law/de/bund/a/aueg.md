@@ -456,7 +456,7 @@ des Betriebes zulässig ist;
 (2) Bei grenzüberschreitender Überlassung gilt die Verwaltungsübertretung als in dem Sprengel der Bezirksverwaltungsbehörde begangen, in dem der Arbeits(Einsatz)ort der nach Österreich entsandten Arbeitnehmer liegt, bei wechselnden Arbeits(Einsatz)orten am Ort der Kontrolle.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40142961","since":"2013-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
+<!-- {"label":"§ 23","id":"NOR40166390","since":"2014-12-17","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **Abschnitt VI**
 **Schlussbestimmungen**
@@ -478,6 +478,9 @@ des Betriebes zulässig ist;
 (15) § 1 Abs. 2, Abs. 2a, Abs. 4a und Abs. 5, § 5 Abs. 1, § 6a samt Überschrift, § 7 Abs. 2, § 10 Abs. 1, Abs. 3 und Abs. 6, § 10a samt Überschrift, § 11, § 12, § 12a, § 14 Abs. 1, § 15 Abs. 1, die Überschrift vor § 17, § 17 Abs. 3 bis Abs. 5 und Abs. 7, § 18, § 20 Abs. 1 und Abs. 4, § 21 Abs. 1 und Abs. 2 Z 3, § 26 sowie Abschnitt V und VI in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2012 treten mit 1. Jänner 2013 in Kraft. Die Entsendung und Bestellung der Organmitglieder sowie die Konstituierung der Organe des Sozial- und Weiterbildungsfonds mit Wirkung zum 1. Jänner 2013 kann bereits ab dem auf die Kundmachung des Bundesgesetzes BGBl. I Nr. 98/2012 folgenden Tag erfolgen. Die Verpflichtung zur Beitragsleistung gemäß § 22d Abs. 1 und 2 tritt hinsichtlich überlassener Arbeiter mit 1. Jänner 2013 und hinsichtlich überlassener Angestellter mit 1. Jänner 2017 in Kraft.
 (16) § 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2012 tritt mit 1. Jänner 2013 in Kraft und ist auf Sachverhalte, die sich nach Ablauf des 31. Dezember 2012 ereignen, anzuwenden. Auf Sachverhalte, die sich vor Ablauf des 31. Dezember 2012 ereignet haben, ist § 22 weiterhin in der Fassung vor dem Inkrafttreten dieses Bundesgesetzes anzuwenden.
 (17) § 10 Abs. 1a und § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2012 treten mit 1. Jänner 2014 in Kraft.
+(18) § 22a Abs. 1 und § 22c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2014 treten rückwirkend mit 1. Jänner 2014 in Kraft.
+(19) § 13 Abs. 2 Z 2 und Abs. 4 Z 2, § 17 Abs. 2 bis 4, 6 und 7, § 22c Abs. 6 und § 22d Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2014 treten mit 1. Jänner 2015 in Kraft.
+(20) § 22 Abs. 1 Z 2 und Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2014 tritt mit 1. Jänner 2015 in Kraft und ist auf Sachverhalte, die sich nach Ablauf des 31. Dezember 2014 ereignen, anzuwenden.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40032730","since":"2002-08-01","amended_by":"BGBl. I Nr. 111/2002"} -->
