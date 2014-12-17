@@ -499,7 +499,7 @@ zu bestrafen.
 - 8. Richtlinie 2006/22/EG des Europäischen Parlaments und des Rates vom 15. März 2006 über die Mindestbedingungen für die Durchführung der Verordnungen (EWG) Nr. 3820/85 und (EWG) Nr. 3821/85 des Rates über Sozialvorschriften für Tätigkeiten im Kraftverkehr sowie zur Aufhebung der Richtlinie 88/599/EWG des Rates (ABl. Nr. L 102 vom 11.4.2006, S. 35), zuletzt geändert durch die Richtlinie 2009/5/EG der Kommission vom 30. Jänner 2009 (ABl. Nr. L 29 vom 31.1.2009, S. 45).
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40149438","since":"2013-04-18","amended_by":"BGBl. I Nr. 71/2013"} -->
+<!-- {"label":"§ 33","id":"NOR40166252","since":"2014-12-17","amended_by":"BGBl. I Nr. 91/2014"} -->
 
 **Inkrafttreten**
 § 33. (1) Dieses Bundesgesetz tritt mit 1. Juli 1984 in Kraft.
@@ -522,6 +522,8 @@ zu bestrafen.
 (1q) § 1 Abs. 2 Z 8 in der Fassung des Bundesgesetzes BGBl. I. Nr. 100/2010 tritt mit 1. Jänner 2011 in Kraft.
 (1r) § 34 Abs. 1 Z 2 in der Fassung vor dem 2. Stabilitätsgesetz 2012, BGBl. I Nr. 35/2012, tritt mit Ablauf des 30. Juni 2012 außer Kraft.
 (1s) § 26 und § 34 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 treten mit 1. Jänner 2014 in Kraft.
+(1t) § 25 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2014 tritt mit 1. Jänner 2015 in Kraft.
+(1u) § 22c Z 1 und 2 und § 34 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2014 treten am Tag des Inkrafttretens der Durchführungsrechtsakte der Kommission der Europäischen Union gemäß Art. 4 Abs. 8, 6 Abs. 5, 11 Abs. 1, 12 Abs. 7, 14, 21 Abs. 3, 22 Abs. 5, 31 Abs. 5 sowie 39 Abs. 3 der Verordnung (EU) Nr. 165/2014 in Kraft, frühestens jedoch mit 2. März 2016. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat den Zeitpunkt des Inkrafttretens der genannten Durchführungsrechtsakte im Bundesgesetzblatt I kundzumachen.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 bezeichneten Tag in Kraft gesetzt werden.
 
 ## § 34
