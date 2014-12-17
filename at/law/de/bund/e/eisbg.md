@@ -973,7 +973,7 @@ Voraussetzung ist, dass diese Bauten, Veränderungen, Inbetriebnahmen und Abtrag
 - 2. für Eisenbahnverkehrsunternehmen mit Sitz in einem anderen Mitgliedstaat der Europäischen Union, in einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweizerischen Eidgenossenschaft neben einer in ihrem Sitzstaat ausgestellten Sicherheitsbescheinigung – Teil A eine Sicherheitsbescheinigung – Teil B erforderlich, die sich auf die Art der zu erbringenden Eisenbahnverkehrsleistung und die Eisenbahn beziehen muss, auf der dieser Zugang ausgeübt wird.
 
 ## § 37a
-<!-- {"label":"§ 37a","id":"NOR40151277","since":"2013-06-19","amended_by":"BGBl. I Nr. 96/2013"} -->
+<!-- {"label":"§ 37a","id":"NOR40166273","since":"2014-12-17","amended_by":"BGBl. I Nr. 89/2014"} -->
 
 **Vorkehrungen des Eisenbahnverkehrsunternehmens**
 § 37a. (1) Ein Eisenbahnverkehrsunternehmen hat Vorkehrungen zur Gewährleistung der Sicherheit des Betriebes von Schienenfahrzeugen auf und des Verkehrs auf den Haupt- oder vernetzten Nebenbahnen, die Gegenstand eines Begehrens auf Zuweisung von Zugtrassen sein sollen, zu treffen. Diese Vorkehrungen bedürfen der Genehmigung des Bundesministers für Verkehr, Innovation und Technologie.
@@ -983,8 +983,9 @@ Voraussetzung ist, dass diese Bauten, Veränderungen, Inbetriebnahmen und Abtrag
 - 3. Angaben zu den Arten und der Wartung der verwendeten Schienenfahrzeuge einschließlich der Nachweise, dass diese Schienenfahrzeuge die Anforderungen der Technischen Spezifikationen für die Interoperabilität, soweit solche existieren, erfüllen und den auf Schienenfahrzeuge bezughabenden Bundesgesetzen und auf Grund von Bundesgesetzen ergangenen Verordnungen und einer Bauartgenehmigung entsprechen.
 (3) Die Genehmigung ist zu erteilen, wenn die getroffenen Vorkehrungen geeignet sind, einen sicheren Betrieb von Schienenfahrzeugen auf und einen sicheren Verkehr auf den im Abs. 1 angeführten Eisenbahnen, die Gegenstand eines Begehrens auf Zuweisung von Zugtrassen sein sollen, zu gewährleisten.
 (4) Das Eisenbahnverkehrsunternehmen hat dem Bundesminister für Verkehr, Innovation und Technologie alle Änderungen des für die erteilte Genehmigung entscheidungsrelevanten Sachverhaltes, insbesondere die Einführung neuer Kategorien von Eisenbahnbediensteten und den Einsatz anderer Schienenfahrzeugarten, bekannt zu geben. Diesfalls sind die gemäß Abs. 1 getroffenen Vorkehrungen zu aktualisieren und dem Bundesminister für Verkehr, Innovation und Technologie zur Genehmigung vorzulegen.
-(5) Im Ermittlungsverfahren können auch Anstalten des Bundes oder eines Bundeslandes, akkreditierte Konformitätsbewertungsstellen oder benannte Stellen im Rahmen des fachlichen Umfanges ihrer Akkreditierung sowie staatlich autorisierte Anstalten als Sachverständige bestellt werden.
-(6) Werden die gemäß Abs. 1 genehmigten Vorkehrungen vom Eisenbahnverkehrsunternehmen nicht oder nicht vollständig getroffen, hat der Bundesminister für Verkehr, Innovation und Technologie diese Genehmigung mit Bescheid zu entziehen.
+(5) Der Bundesminister für Verkehr, Innovation und Technologie kann vom Eisenbahnverkehrsunternehmen eine Überprüfung verlangen, wenn eine Änderung in unmittelbar anzuwendenden Rechtsvorschriften zu einer wesentlichen Änderung der Anforderungen zur Gewährleistung der Sicherheit führt, wie sie für den Betrieb von Schienenfahrzeugen auf und den Verkehr auf Haupt- und vernetzten Nebenbahnen bestehen. Die Überprüfung durch das Eisenbahnverkehrsunternehmen hat sich darauf zu richten, ob die gemäß Abs. 1 getroffenen und genehmigten Vorkehrungen weiterhin geeignet sind. Der Bundesminister für Verkehr, Innovation und Technologie hat dem Eisenbahnverkehrsunternehmen zur Überprüfung eine ihrer Art und ihrem Umfang angemessene Frist zu setzen. Das Eisenbahnverkehrsunternehmen hat dem Bundesminister für Verkehr, Innovation und Technologie das Ergebnis seiner Überprüfung mitzuteilen. Ist die Eignung der Vorkehrungen nicht mehr gegeben, hat das Eisenbahnverkehrsunternehmen geeignete Vorkehrungen zu treffen und dem Bundesminister für Verkehr, Innovation und Technologie zur Genehmigung vorzulegen.
+(6) Im Ermittlungsverfahren können auch Anstalten des Bundes oder eines Bundeslandes, akkreditierte Konformitätsbewertungsstellen oder benannte Stellen im Rahmen des fachlichen Umfanges ihrer Akkreditierung sowie staatlich autorisierte Anstalten als Sachverständige bestellt werden.
+(7) Werden die gemäß Abs. 1 genehmigten Vorkehrungen vom Eisenbahnverkehrsunternehmen nicht oder nicht vollständig getroffen, hat der Bundesminister für Verkehr, Innovation und Technologie diese Genehmigung mit Bescheid zu entziehen.
 
 ## § 37b
 <!-- {"label":"§ 37b","id":"NOR40134561","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
@@ -1024,7 +1025,7 @@ Voraussetzung ist, dass diese Bauten, Veränderungen, Inbetriebnahmen und Abtrag
 § 38. Zum Betrieb von Hauptbahnen und von vernetzten Nebenbahnen, einschließlich des zum Betrieb solcher Eisenbahnen erforderlichen Betriebes von Schienenfahrzeugen auf solchen Eisenbahnen, ist eine Sicherheitsgenehmigung erforderlich.
 
 ## § 38a
-<!-- {"label":"§ 38a","id":"NOR40078985","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+<!-- {"label":"§ 38a","id":"NOR40166274","since":"2014-12-17"} -->
 
 **Nachweis getroffener Vorkehrungen des Eisenbahninfrastrukturunternehmens**
 § 38a. (1) Ein Eisenbahninfrastrukturunternehmen hat der Behörde in einem Zeitraum von jeweils fünf Jahren regelmäßig wiederkehrend den Nachweis zu erbringen, dass es die gemäß § 19 Abs. 1 und 2 zu treffenden Vorkehrungen getroffen hat.
@@ -2629,15 +2630,15 @@ begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde m
 § 169. Die Aufgaben und Befugnisse der Arbeitsinspektion nach dem Arbeitsinspektionsgesetz 1993, BGBl. Nr. 27/1993, insbesondere die Überwachung der Einhaltung der zum Schutz der Arbeitnehmer erlassenen Rechtsvorschriften und behördlichen Verfügungen, erstrecken sich auch auf Zugangsberechtigte mit Sitz im Ausland, insoweit Tätigkeiten nach diesem Bundesgesetz in Österreich ausgeübt werden.
 
 ## § 170
-<!-- {"label":"§ 170","id":"NOR40134621","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
+<!-- {"label":"§ 170","id":"NOR40166275","since":"2014-12-17","amended_by":"BGBl. I Nr. 89/2014"} -->
 
 **Bezugnahme auf Rechtsakte der Europäischen Gemeinschaft**
 § 170. Durch dieses Bundesgesetz werden folgende Rechtsakte der Europäischen Gemeinschaft umgesetzt:
 - 1. Richtlinie 91/440/EWG zur Entwicklung der Eisenbahnunternehmen der Gemeinschaft, ABl. Nr. L 237 vom 24.08.1991 S. 25, zuletzt geändert durch die Richtlinie 2007/58/EG, ABl. Nr. L 315 vom 3.12.2007 S. 44;
 - 2. Richtlinie 95/18/EG über die Erteilung von Genehmigungen an Eisenbahnunternehmen, ABl. Nr. L 143 vom 27.06.1995 S. 70, zuletzt geändert durch die Richtlinie 2004/49/EG, ABl. Nr. L 164 vom 30.04.2004 S. 44;
 - 3. Richtlinie 2001/14/EG über die Zuweisung von Fahrwegkapazität der Eisenbahn und die Erhebung von Entgelten für die Nutzung von Eisenbahninfrastruktur, ABl. Nr. L 75 vom 15.03.2001 S. 29, zuletzt geändert durch die Richtlinie 2007/58/EG, ABl. Nr. L 315 vom 3.12.2007 S. 44;
-- 4. Richtlinie 2008/57/EG über die Interoperabilität des Eisenbahnsystems in der Gemeinschaft, ABl. Nr. L 191 vom 18.07.2008 S. 01, zuletzt geändert durch die Richtlinie 2011/18/EU zur Änderung der Anhänge II, V und VI der Richtlinie 2008/57/EG über die Interoperabilität des Eisenbahnsystems in der Gemeinschaft, ABl. Nr. L 57 vom 2.03.2011 S. 21;
-- 5. Richtlinie 2004/49/EG über Eisenbahnsicherheit in der Gemeinschaft und zur Änderung der Richtlinie 95/18/EG des Rates über die Erteilung von Genehmigungen an Eisenbahnunternehmen und der Richtlinie 2001/14/EG über die Zuweisung von Fahrwegkapazität der Eisenbahn, die Erhebung von Entgelten für die Nutzung von Eisenbahninfrastruktur und die Sicherheitsbescheinigung, ABl. Nr. L 164 vom 30.04.2004 S. 44, zuletzt geändert durch die Richtlinie 2009/149/EG, ABl. Nr. L 313 vom 28.11.2009 S. 65;
+- 4. Richtlinie 2008/57/EG über die Interoperabilität des Eisenbahnsystems in der Gemeinschaft, ABl. Nr. L 191 vom 18.07.2008 S. 01, zuletzt geändert durch die Richtlinie 2014/38/EU, ABl. Nr. L 70 vom 11.03.2014 S. 20;
+- 5. Richtlinie 2004/49/EG über Eisenbahnsicherheit in der Gemeinschaft und zur Änderung der Richtlinie 95/18/EG des Rates über die Erteilung von Genehmigungen an Eisenbahnunternehmen und der Richtlinie 2001/14/EG über die Zuweisung von Fahrwegkapazität der Eisenbahn, die Erhebung von Entgelten für die Nutzung von Eisenbahninfrastruktur und die Sicherheitsbescheinigung, ABl. Nr. L 164 vom 30.04.2004 S. 44, zuletzt geändert durch die Richtlinie 2014/88/EU, ABl. Nr. L 201 vom 10.07.2014 S. 9;
 - 6. Richtlinie 2007/59/EG über die Zertifizierung von Triebfahrzeugführern, die Züge und Lokomotiven im Eisenbahnsystem in der Gemeinschaft führen, ABl. Nr. L 315 vom 3.12.2007 S. 51;
 - 7. Richtlinie 96/82/EG zur Beherrschung von Gefahren mit gefährlichen Stoffen, ABl. Nr. L 10 vom 14. Jänner 1997 S. 13, zuletzt geändert durch die Richtlinie 2003/105/EG, ABl. Nr. L 345 vom 31.12.2003 S. 97.
 
