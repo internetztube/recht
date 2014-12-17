@@ -1030,6 +1030,7 @@ Voraussetzung ist, dass diese Bauten, Veränderungen, Inbetriebnahmen und Abtrag
 **Nachweis getroffener Vorkehrungen des Eisenbahninfrastrukturunternehmens**
 § 38a. (1) Ein Eisenbahninfrastrukturunternehmen hat der Behörde in einem Zeitraum von jeweils fünf Jahren regelmäßig wiederkehrend den Nachweis zu erbringen, dass es die gemäß § 19 Abs. 1 und 2 zu treffenden Vorkehrungen getroffen hat.
 (2) Treten bei der Behörde begründete Zweifel darüber auf, dass die gemäß Abs. 1 nachgewiesenen, vom Eisenbahninfrastrukturunternehmen zu treffenden Vorkehrungen vom Eisenbahninfrastrukturunternehmen nicht oder nicht vollständig getroffen wurden, hat die Behörde das Eisenbahninfrastrukturunternehmen zur Erbringung eines neuerlichen Nachweises innerhalb einer Frist von sechs Wochen aufzufordern.
+(3) Die Behörde kann vom Eisenbahninfrastrukturunternehmen eine Überprüfung verlangen, wenn eine Änderung in unmittelbar anzuwendenden Rechtsvorschriften zu einer wesentlichen Änderung der Anforderungen zur Gewährleistung der Sicherheit führt, wie sie für den Betrieb von Haupt- und vernetzten Nebenbahnen, einschließlich des zum Betrieb solcher Eisenbahnen erforderlichen Betriebes von Schienenfahrzeugen auf solchen Eisenbahnen, bestehen. Die Behörde hat dem Eisenbahninfrastrukturunternehmen zur Überprüfung eine ihrer Art und ihrem Umfang angemessene Frist zu setzen. Die Überprüfung durch das Eisenbahninfrastrukturunternehmen hat sich darauf zu richten, ob die von ihm gemäß Abs. 1 nachgewiesenen Vorkehrungen weiterhin geeignet sind. Das Eisenbahninfrastrukturunternehmen hat der Behörde das Ergebnis seiner Überprüfung mitzuteilen. Ist die Eignung der Vorkehrungen nicht mehr gegeben, hat das Eisenbahninfrastrukturunternehmen geeignete Vorkehrungen zu treffen und der Behörde nachzuweisen.
 
 ## § 38b
 <!-- {"label":"§ 38b","id":"NOR40078986","since":"2006-07-27"} -->
@@ -1143,6 +1144,17 @@ Voraussetzung ist, dass diese Bauten, Veränderungen, Inbetriebnahmen und Abtrag
 
 **Ausländische Rechtsakte**
 § 41. In anderen Mitgliedstaaten der Europäischen Union, in anderen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweizer Eidgenossenschaft erteilte Genehmigungen, Bewilligungen oder sonstige für die Ausübung der Zugangsrechte erforderliche Rechtsakte, die inhaltlich den nach diesem Bundesgesetz erforderlichen entsprechen, werden letzteren gleichgehalten; ausgenommen davon sind einer Sicherheitsbescheinigung Teil B entsprechende Genehmigungen, Bewilligungen oder sonstige Rechtsakte. Darüber hinaus können ausländische Genehmigungen, Bewilligungen oder sonstige für die Ausübung der Zugangsrechte erforderliche Rechtsakte, soweit hiefür nicht staatsvertragliche Regelungen bestehen, auf Antrag mit Bescheid der Behörde anerkannt werden, wenn der Antragsteller einen zugrunde liegenden gleichwertigen Sicherheitsstandard belegt. Demgemäß gleichzuhaltende oder mit Bescheid anerkannte ausländische Genehmigungen, Bewilligungen oder sonstige Rechtsakte ersetzen die inhaltlich entsprechenden nach diesem Bundesgesetz erforderlichen Genehmigungen, Bewilligungen oder sonstigen Rechtsakte.
+
+## § 41a
+<!-- {"label":"§ 41a","id":"NOR40166276","since":"2014-12-17"} -->
+
+**Entscheidungspflicht**
+§ 41a. Die Behörde hat über folgende Anträge ohne unnötigen Aufschub, spätestens aber vier Monate nach Vorliegen aller angeforderten und entscheidungsrelevanten Angaben zu entscheiden:
+- 1. Anträge auf Erteilung einer Betriebsbewilligung für Eisenbahnanlagen, veränderte Eisenbahnanlagen, nicht ortsfeste eisenbahntechnische Einrichtungen oder veränderte nicht ortsfeste eisenbahntechnische Einrichtungen solcher Eisenbahnen, auf die der 8. Teil anzuwenden ist und wenn ein Teilsystem struktureller Art oder die Veränderung eines Teilsystems struktureller Art betroffen ist;
+- 2. Anträge auf Erteilung einer Betriebsbewilligung für Schienenfahrzeuge oder veränderte Schienenfahrzeuge, auf die der 8. Teil anzuwenden ist und wenn ein Teilsystem struktureller Art oder die Veränderung eines Teilsystems struktureller Art betroffen ist;
+- 3. Anträge auf Erteilung einer Genehmigung nach § 37a;
+- 4. Anträge auf Ausstellung einer Sicherheitsbescheinigung ~ Teil A, einer neuen Sicherheitsbescheinigung ~ Teil A, einer Sicherheitsbescheinigung ~ Teil B oder einer neuen Sicherheitsbescheinigung ~ Teil B;
+- 5. Anträge auf Ausstellung einer Sicherheitsgenehmigung oder einer neuen Sicherheitsgenehmigung.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40078999","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
