@@ -471,7 +471,7 @@ begründet ist.
 § 18a. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen noch nicht geschlechtsneutral formuliert sind, gilt die gewählte Form für beide Geschlechter.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40153992","since":"2013-07-31","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"§ 19","id":"NOR40166411","since":"2014-12-17","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **Inkrafttreten und Vollziehung**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum 1) in Kraft.
@@ -506,6 +506,7 @@ begründet ist.
 - 28. § 11 Abs. 3a, § 11a samt Überschrift und § 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2013 treten mit 1. Juli 2013 in Kraft.
 - 29. § 7e Abs. 6, § 7i Abs. 6 bis 8, § 7k Abs. 5, § 7l Abs. 1 erster Satz, § 7l Abs. 2 und Abs. 3 sowie Abs. 4 dritter und vierter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 treten mit 1. Jänner 2014 in Kraft.
 - 30. Die §§ 1 Abs. 4, 11 Abs. 3, 14c und 14d samt Überschriften sowie § 15 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013 treten mit 1. Jänner 2014 in Kraft.
+- 31. Die §§ 7a, 7b und 7d bis 7o samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2014 treten mit 1. Jänner 2015 in Kraft. In Verwaltungs(straf)verfahren nach den §§ 7b Abs. 8, 7i und 7k sind auf Sachverhalte, die sich vor dem 1. Jänner 2015 ereignet haben, die vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 94/2014 geltenden Bestimmungen weiterhin anzuwenden. § 7i Abs. 8 und § 7k Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2014 sind auf Verwaltungsstrafverfahren anzuwenden, deren zugrunde liegendes Anbringen nach dem 31. Dezember 2014 bei der Behörde einlangt.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 1 letzter Satz, § 7b Abs. 3 und 6 sowie des § 7f der/die Bundesminister/in für Finanzen;
 - 2. hinsichtlich der übrigen Bestimmungen
