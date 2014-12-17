@@ -720,6 +720,14 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 **Exekution**
 § 80. Soweit nicht anderes angeordnet ist, sind Entscheidungen nach der Exekutionsordnung zu vollstrecken.
 
+## § 80a
+<!-- {"label":"§ 80a","id":"NOR40166314","since":"2014-12-17","amended_by":"BGBl. I Nr. 92/2014"} -->
+
+**9. Abschnitt**
+**Parteiantrag auf Prüfung der Gesetzmäßigkeit von Verordnungen und Kundmachungen über die Wiederverlautbarung eines Gesetzes (Staatsvertrages), der Verfassungsmäßigkeit von Gesetzen und der Rechtmäßigkeit von Staatsverträgen**
+§ 80a. (1) § 528b ZPO ist sinngemäß anzuwenden.
+(2) Das Gericht zweiter Instanz hat in dem bei ihm anhängigen Verfahren über pflegschaftsgerichtliche Entscheidungen nach § 283 ABGB sowie nach den §§ 28, 29 und 38 UbG und nach den §§ 16 und 17 HeimAufG auch im Fall der Einbringung des Parteiantrages zu entscheiden.
+
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40046709","since":"2005-01-01"} -->
 
