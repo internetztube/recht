@@ -837,7 +837,7 @@ zu übermitteln.
 - 2. Die Durchführungsverordnung zum Bauarbeiter-Urlaubsgesetz vom 26. Mai 1946, BGBl. Nr. 114, in der Fassung der Verordnungen BGBl. Nr. 192/1946, 260/1956 und 445/1971.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40163640","since":"2014-08-12","amended_by":"BGBl. I Nr. 68/2014"} -->
+<!-- {"label":"§ 40","id":"NOR40166376","since":"2014-12-17","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **Wirksamkeitsbeginn**
 § 40. (1) Dieses Bundesgesetz tritt am 1. Jänner 1973 in Kraft. §§ 13a Abs. 1 Z 5 und 5a, 13e Abs. 1 erster Satz und Abs. 3, 13f Abs. 2, 25a Abs. 7 und 29 Abs. 1 lit. a in der Fassung des Bundesgesetzes BGBl. Nr. 835/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -883,6 +883,7 @@ zu übermitteln.
 - 3. § 7 Abs. 2 und 6, § 8 Abs. 2, § 10 Abs. 1 und 1a, § 11, § 13j Abs. 2, § 24 Z 5 sowie § 33f Abs. 2 mit 1. Jänner 2015; gleichzeitig treten § 7 Abs. 5 und 5a außer Kraft.
 (27) § 17 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 tritt mit 1. Jänner 2015 in Kraft.
 (28) § 2 Abs. 1 und 3, § 4a Abs. 1 und 2, § 8 Abs. 7, § 9 Abs. 1, 2, 5 und 6, § 13a Abs. 1 und 1a, § 13c Abs. 5, § 13l Abs. 1 bis 4, 7 und 8, § 13m Abs. 1 und 2, 13n Abs. 2, § 13o, die Überschrift des § 19, § 19 Abs. 2a und 6, § 25 Abs. 1b, § 25a Abs. 7, § 31 Abs. 4 und § 40 Abs. 26 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2014 treten mit 1. Juli 2014 in Kraft. Endet das Arbeitsverhältnis im Zeitraum vom 1. Juli 2014 und 31. Oktober 2014 kann der Antrag auf Urlaubsersatzleistung jedenfalls bis 5. November 2014 bei der Urlaubs- und Abfertigungskasse eingebracht werden. Die Verrechnung der Urlaubsersatzleistung hat durch die Urlaubs- und Abfertigungskasse mit 10. November 2014 zu erfolgen; die Sozialversicherung beginnt abweichend von § 11 Abs. 2 ASVG mit 1. November 2014. Der Zuschlag gemäß § 13o beträgt im Jahr 2014 für eine Kalenderwoche (Beschäftigungswoche) das 0,8fache des kollektivvertraglichen Stundenlohns.
+(29) § 24 Z 3, § 31 Abs. 3, § 32, § 33d Abs. 1, § 33g Abs. 1, 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2014 treten mit 1. Jänner. 2015 in Kraft. § 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2014 ist auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2014 ereignen.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40040313","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
