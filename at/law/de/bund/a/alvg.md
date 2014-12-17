@@ -1001,7 +1001,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40163671","since":"2014-08-12","amended_by":"BGBl. I Nr. 68/2014"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40166380","since":"2014-12-17","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1147,6 +1147,8 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (141) § 23 Abs. 6 und 8, § 30 Abs. 1, § 31 Abs. 1, § 81 und § 83 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2014 treten rückwirkend mit 1. Jänner 2014 in Kraft.
 (142) § 16 Abs. 1 lit. l und Abs. 4 sowie § 81 Abs. 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2014 treten mit 1. Juli 2014 in Kraft.
 (143) § 18 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2014 tritt mit 1. Jänner 2015 in Kraft.
+(144) § 12 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2014 tritt rückwirkend mit 1. Jänner 2014 in Kraft.
+(145) § 14 Abs. 4 lit. b und § 18 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2014 treten mit 1. Jänner 2015 in Kraft.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR40150342","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
