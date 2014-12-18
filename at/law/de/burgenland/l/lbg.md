@@ -242,7 +242,7 @@ Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der nach
 - 5. Gewerbliches Sozialversicherungsgesetz - GSVG, BGBl. Nr. 560/1978, in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2013 und der Kundmachung BGBl. II Nr. 434/2013.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40016035","since":"2014-01-01","amended_by":"LGBl. Nr. 6/2014"} -->
+<!-- {"label":"§ 18","id":"LBG40016851","since":"2014-12-18","amended_by":"LGBl. Nr. 64/2014"} -->
 
 **§ 18**
 **Inkrafttreten**
@@ -255,6 +255,7 @@ Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der nach
 (5) § 19 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 66/2013 tritt mit 1. Jänner 2014 in Kraft.
 (6) Die in § 2 Abs. 2 vorgesehene Anpassung des Ausgangsbetrags gemäß § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre richtet sich für das Kalenderjahr 2014 nach § 11 Abs. 21 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre.
 (7) § 17 Z 1 bis 5 und § 18 Abs. 6 in der Fassung des Gesetzes LGBl. Nr. 6/2014 treten mit 1. Jänner 2014 in Kraft.
+(8) § 1 Abs. 1 und 3 und § 11 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 64/2014 treten mit Beginn der XXI. Gesetzgebungsperiode des Landtages in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"LBG40015016","since":"2013-11-30","amended_by":"LGBl. Nr. 66/2013"} -->

@@ -241,11 +241,12 @@ Die Bestimmungen der §§ 88 und 90 LTWO 1995 über die Fristen und die Wahlkost
 Sofern in diesem Gesetz auf andere Landesgesetze verwiesen wird, so sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG12002562","since":"1982-10-04"} -->
+<!-- {"label":"§ 25","id":"LBG40016848","since":"2014-12-18","amended_by":"LGBl. Nr. 64/2014"} -->
 
 **§ 25**
 **Inkrafttreten**
-Dieses Gesetz tritt am 4. Oktober 1982 in Kraft.
+(1) Dieses Gesetz tritt am 4. Oktober 1982 in Kraft.
+(2) § 1 Abs. 3 und 4 in der Fassung des Gesetzes LGBl. Nr. 64/2014 treten mit Beginn der XXI. Gesetzgebungsperiode des Landtages in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40011974","since":"2005-07-27","amended_by":"LGBl. Nr. 59/2005"} -->
