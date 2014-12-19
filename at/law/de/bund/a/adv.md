@@ -19,7 +19,7 @@ language_status: "official"
 § 1. Die Allgemeinen Dienstvorschriften gelten für alle Soldaten. Für Soldaten, die dem Bundesheer auf Grund eines Dienstverhältnisses angehören, gelten die Allgemeinen Dienstvorschriften jedoch nur insoweit, als in den dienstrechtlichen Vorschriften nicht anderes bestimmt ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40017539","since":"2001-07-01","amended_by":"BGBl. II Nr. 134/2001"} -->
+<!-- {"label":"§ 2","id":"NOR40034607","since":"2002-08-07","amended_by":"BGBl. II Nr. 310/2002"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung gelten als
@@ -579,11 +579,12 @@ Beendigung der Assistenz
 (2) An anderen Veranstaltungen dürfen Soldaten in Uniform mit Bewilligung des zuständigen Militärkommandanten teilnehmen. Diese Bewilligung darf nur erteilt werden, wenn die Veranstaltung keinen parteipolitischen Charakter trägt und erwartet werden kann, daß sie einen solchen auch nicht durch die Veranstalter erhält.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40017545","since":"2001-03-31","amended_by":"BGBl. II Nr. 134/2001"} -->
+<!-- {"label":"§ 35","id":"NOR40167521","since":"2014-12-19","amended_by":"BGBl. II Nr. 362/2014"} -->
 
 **Schlußbestimmungen**
 § 35. (1) Diese Verordnung tritt mit 1. März 1979 in Kraft.
 (2) Die Promulgationsklausel, § 2 Z 6, § 2a samt Überschrift, § 8 Abs. 5, § 10 Abs. 1, 2, 3, 8 und 10, § 20 Abs. 2, § 29 Abs. 1, § 30 Abs. 5 sowie § 31 Abs. 2, jeweils in der Fassung der Verordnung BGBl. II Nr. 7/1998, sind mit 16. Jänner 1998 in Kraft getreten.
 (3) Die Promulgationsklausel, das Inhaltsverzeichnis, § 2 Z 3, § 12 Abs. 2, § 14 Abs. 3, § 22 Abs. 1 und 2, § 24 Abs. 6 sowie § 28, jeweils in der Fassung der Verordnung BGBl. II Nr. 134/2001, treten mit 1. Juli 2001 in Kraft.
+(3a) Die Promulgationsklausel und § 21 Abs. 1, jeweils in der Fassung der Verordnung BGBl. II Nr. 362/2014, treten mit 1. Jänner 2015 in Kraft.
 (4) Mit Ablauf des 28. Februar 1979 tritt die Verordnung der Bundesregierung vom 2. Juni 1970, BGBl. Nr. 193, womit die Allgemeinen Dienstvorschriften für das Bundesheer erlassen werden, außer Kraft.
 (5) Mit Ablauf des 30. Juni 2001 treten § 22 Abs. 12 sowie § 25 samt Überschrift außer Kraft.
