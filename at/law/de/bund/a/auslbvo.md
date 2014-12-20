@@ -32,9 +32,10 @@ language_status: "official"
 - 14. Staatsangehörige von Australien, der Republik Korea und von Neuseeland, die das 18. Lebensjahr vollendet und das 31. Lebensjahr nicht überschritten haben, hinsichtlich ihrer Beschäftigung während eines längstens sechsmonatigen Ferienaufenthalts im Bundesgebiet, sofern österreichische StaatsbürgerInnen in diesen Staaten jeweils auf Basis der Gegenseitigkeit unter den gleichen Voraussetzungen eine Beschäftigung aufnehmen dürfen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40083753","since":"2006-10-26","amended_by":"BGBl. II Nr. 405/2006"} -->
+<!-- {"label":"§ 2","id":"NOR40167533","since":"2014-12-20","amended_by":"BGBl. II Nr. 367/2014"} -->
 
 § 2. (1) Diese Verordnung tritt mit 1. Oktober 1990 in Kraft.
 (2) § 1 Z 4, 7 und 8 in der Fassung der Verordnung BGBl. Nr. 729/1993 treten mit 1. November 1993 in Kraft.
 (3) § 1 Z 12 in der Fassung der Verordnung BGBl. II Nr. 124/2001 tritt mit 1. April 2001 in Kraft.
 (4) § 1 Z 6 in der Fassung der Verordnung BGBl. II Nr. 405/2006 tritt mit 1. November 2006 in Kraft.
+(5) § 1 Z 14 in der Fassung der Verordnung BGBl. II Nr. 367/2014 tritt mit 1. Jänner 2015 in Kraft.
