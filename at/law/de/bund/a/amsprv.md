@@ -227,3 +227,12 @@ und örtlich für ganz Wien zuständig.
 § 16. (1) § 1, § 3 Z 3 lit. a, f und t sowie Z 6 lit. k und § 4 Abs. 2 Z 5a sowie Z 6 in der Fassung der Verordnung BGBl. II Nr. 464/2013 treten mit 1. Jänner 2014 in Kraft.
 (2) § 4 Abs. 3 und Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 464/2013 treten mit 1. April 2014 in Kraft.
 (3) § 3 Z 3 lit. r sowie Z 6 lit. c, e, q und s in der Fassung der Verordnung BGBl. II Nr. 464/2013 treten mit 1. Juli 2014 in Kraft.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40167527","since":"2014-12-20","amended_by":"BGBl. II Nr. 365/2014"} -->
+
+§ 17. (1) § 3 Z 6 in der Fassung der Verordnung BGBl. II Nr. 365/2014 tritt, soweit Abs. 2 nicht Abweichendes bestimmt, mit 1. Jänner 2015 in Kraft.
+(2) Vom 1. Jänner 2015 bis zum Ablauf des 30. Juni 2015 sind noch die folgenden regionalen Geschäftsstellen eingerichtet und die Geschäftsstellen gemäß § 3 Z 6 lit. c, g und l nur für jene Gemeinden des politischen Bezirkes, die nicht einer dieser Geschäftsstellen zugeordnet sind, zuständig:
+- 1. Arbeitsmarktservice Fürstenfeld in Fürstenfeld für die Gemeinden Bad Blumau, Burgau, Fürstenfeld, Großsteinbach, Großwilfersdorf, Ilz, Loipersdorf bei Fürstenfeld, Ottendorf an der Rittschein, Söchau
+- 2. Arbeitsmarktservice Gröbming in Gröbming für die Gemeinden Aich, Gröbming, Haus, Michaelerberg-Pruggern, Mitterberg-Sankt Martin, Öblarn, Ramsau am Dachstein, Schladming, Sölk
+- 3. Arbeitsmarktservice Mureck in Mureck für die Gemeinden Bad Radkersburg, Deutsch Goritz, Halbenrain, Klöch, Mettersdorf am Saßbach, Mureck, Murfeld, Sankt Peter am Ottersbach, Straden, Tieschen
