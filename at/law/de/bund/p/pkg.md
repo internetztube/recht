@@ -558,7 +558,7 @@ für verletzt erkennen lassen, so hat er diese Tatsachen mit den erforderlichen 
 (4) Die Ansprüche aus diesen Vorschriften verjähren in fünf Jahren.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40163778","since":"2014-08-12","amended_by":"BGBl. I Nr. 70/2014"} -->
+<!-- {"label":"§ 23","id":"NOR40163782","since":"2014-12-21","amended_by":"BGBl. I Nr. 70/2014"} -->
 
 **Bewertungsregeln**
 § 23. (1) Die den Veranlagungs- und Risikogemeinschaften zugeordneten Vermögenswerte sind mit folgenden Werten anzusetzen:
@@ -629,7 +629,7 @@ Bedacht zu nehmen.
 nicht zulässig.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40163779","since":"2014-08-12","amended_by":"BGBl. I Nr. 70/2014"} -->
+<!-- {"label":"§ 25","id":"NOR40163783","since":"2014-12-21","amended_by":"BGBl. I Nr. 70/2014"} -->
 
 **Veranlagungsvorschriften**
 § 25. (1) Der Vorstand der Pensionskasse hat dafür Sorge zu tragen, dass die Veranlagung des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens durch Personen erfolgt, die dafür fachlich geeignet sind und die insbesondere in den Bereichen Portfoliomanagement, Risikomanagement sowie Asset-Liability-Management eine entsprechende Berufserfahrung nachweisen können und dass angemessene technische Ressourcen für das Risikomanagement zur Verfügung stehen. Die Veranlagung des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens hat nach dem allgemeinen Vorsichtsprinzip und unter Berücksichtigung der sonstigen Bestimmungen dieses Bundesgesetzes zu erfolgen und es ist dabei insbesondere Folgendes zu beachten:
@@ -1064,7 +1064,7 @@ entsprechend der in der Verordnung gemäß Abs. 4 vorgesehenen Gliederung elektr
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 8/2005)
 
 ## § 46a
-<!-- {"label":"§ 46a","id":"NOR40139497","since":"2013-01-01","amended_by":"BGBl. I Nr. 54/2012"} -->
+<!-- {"label":"§ 46a","id":"NOR40163784","since":"2014-12-21","amended_by":"BGBl. I Nr. 70/2014"} -->
 
 § 46a. (1) Wer als Verantwortlicher (§ 9 VStG) einer Pensionskasse
 - 1. die Anzeige der beabsichtigten Tätigkeit im Hoheitsgebiet eines anderen Mitgliedstaates nach § 11a Abs. 2 und 3 unterlässt;
@@ -1072,7 +1072,7 @@ entsprechend der in der Verordnung gemäß Abs. 4 vorgesehenen Gliederung elektr
 - 3. dem Auskunftsbegehren eines Anwartschafts- oder Leistungsberechtigten gemäß § 19 Abs. 2 auch nach Mahnung nicht nachkommt;
 - 4. gegenüber den Anwartschafts- und Leistungsberechtigten der Informationspflicht gemäß § 19 Abs. 3, 4 und 5 nicht nachkommt;
 - 5. die Anzeige der Bestellung des Prüfaktuars nach § 21 Abs. 3 unterlässt;
-- 5a. (Anm.: aufgehoben durch BGBl. I Nr. 48/2006)
+- 5a. die Anzeige der Entwidmung eines Wertpapiers gemäß § 23 Abs. 1 Z 3a unterlässt;
 - 6. den Nachweis gemäß § 25 Abs. 9, dass das Risikomanagement den Mindeststandards entspricht, der FMA nicht fristgerecht vorlegt;
 - 7. der Vorlagepflicht gemäß § 25a Abs. 3 nicht unverzüglich nachkommt;
 - 8. dem Auskunftsbegehren eines beitragleistenden Arbeitgebers, eines Anwartschafts- oder Leistungsberechtigten oder eines zuständigen Betriebsrates gemäß § 25a Abs. 4 auch nach Mahnung nicht nachkommt;
