@@ -23,9 +23,10 @@ language_status: "official"
 § 2. Sofern hinsichtlich der im Anhang angeführten psychotropen Stoffe das Bestehen von Salzen möglich ist, beziehen sich die Grenzmengen auf die Base des jeweiligen psychotropen Stoffes.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12140552","since":"1998-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40167428","since":"2014-12-23","amended_by":"BGBl. II Nr. 373/2014"} -->
 
-§ 3. Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
+§ 3. (1) Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
+(2) Der Anhang in der Fassung der Verordnung BGBl. II Nr. 373/2014 tritt mit 1. Jänner 2015 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40062275","since":"2005-02-18","amended_by":"BGBl. II Nr. 41/2005"} -->
