@@ -27,9 +27,10 @@ language_status: "official"
 § 2. Der Auszahlungsrahmen ändert sich in dem Ausmaß, in dem sich der Wert des Parameters ändert.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40163284","since":"2014-07-08","amended_by":"BGBl. II Nr. 170/2014"} -->
+<!-- {"label":"§ 3","id":"NOR40167208","since":"2014-12-24","amended_by":"BGBl. II Nr. 382/2014"} -->
 
 § 3. (1) Diese Verordnung tritt mit 1. Jänner 2013 in Kraft; sie ist erstmals bei der Erstellung des Bundesfinanzrahmengesetzes für die Finanzjahre 2013 bis 2016 anzuwenden.
 (2) Die Verordnung BGBl. II Nr. 205/2008, zuletzt geändert durch BGBl. II Nr. 322/2012, tritt mit Ablauf des 31. Dezember 2012 mit der Maßgabe außer Kraft, dass sie noch bei Vollziehung des § 122 Abs. 3 BHG 2013 anzuwenden ist.
 (3) § 1 Abs. 4, in der Fassung BGBl. II Nr. 207/2013, tritt mit 1. Juli 2013 in Kraft.
 (4) § 1 Abs. 3 in der Fassung BGBl. II Nr. 170/2014 tritt rückwirkend mit 1.1.2014 in Kraft. § 1 Abs. 5 tritt mit 1.5.2014 in Kraft.
+(5) § 1 Abs. 2 in der Fassung BGBl. II Nr. 382/2014 tritt mit 1.1.2015 in Kraft.
