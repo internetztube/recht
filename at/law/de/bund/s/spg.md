@@ -1143,11 +1143,11 @@ Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschri
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 13/2012)
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40154254","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 77","id":"NOR40167391","since":"2014-12-24","amended_by":"BGBl. I Nr. 97/2014"} -->
 
 **Verfahren**
 § 77. (1) Die Behörde hat einen Menschen, den sie einer erkennungsdienstlichen Behandlung zu unterziehen hat, unter Bekanntgabe des maßgeblichen Grundes formlos hiezu aufzufordern.
-(2) Kommt der Betroffene der Aufforderung gemäß Abs. 1 nicht nach, so ist ihm die Verpflichtung gemäß § 65 Abs. 4 bescheidmäßig aufzuerlegen; einer dagegen erhobenen Beschwerde kommt keine aufschiebende Wirkung zu. Eines Bescheides bedarf es dann nicht, wenn der Betroffene auch aus dem für die erkennungsdienstliche Behandlung maßgeblichen Grunde angehalten wird.
+(2) Kommt der Betroffene der Aufforderung gemäß Abs. 1 nicht nach, so ist ihm die Verpflichtung gemäß § 65 Abs. 4 bescheidmäßig aufzuerlegen. Eines Bescheides bedarf es dann nicht, wenn der Betroffene auch aus dem für die erkennungsdienstliche Behandlung maßgeblichen Grunde angehalten wird.
 (3) Wurde wegen des für die erkennungsdienstliche Behandlung maßgeblichen Verdachtes eine Anzeige an die Staatsanwaltschaft erstattet, so gelten die im Dienste der Strafjustiz geführten Erhebungen als Ermittlungsverfahren (§ 39 AVG) zur Erlassung des Bescheides. Dieser kann in solchen Fällen mit einer Ladung (§ 19 AVG) zur erkennungsdienstlichen Behandlung verbunden werden.
 (4) Steht die Verpflichtung zur Mitwirkung gemäß § 65 Abs. 4 fest, so kann der Betroffene, wenn er angehalten wird, zur erkennungsdienstlichen Behandlung vorgeführt werden.
 
