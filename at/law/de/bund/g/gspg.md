@@ -201,7 +201,7 @@ Die Einwohnerzahl der Gemeinden richtet sich dabei nach dem von der Bundesanstal
 (2) Die Ausspielungen nach den §§ 6 bis 12 können ein- oder mehrstufig durchgeführt werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40143642","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 14","id":"NOR40166780","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 **Übertragung bestimmter Lotterien**
 **Konzession**
@@ -222,7 +222,7 @@ Die Errichtung einer inländischen Kapitalgesellschaft zur Ausübung der Konzess
 - 3. eine Höchstzahl bewilligbarer Video Lotterie Terminals im Sinne des § 12a Abs. 2.
 (5) Der Konzessionär ist verpflichtet, die übertragenen Glücksspiele ununterbrochen durchzuführen. Bei Verzicht auf die erteilte Konzession nach Beginn der Betriebsaufnahme hat der Konzessionär die Glücksspiele während einer vom Bundesminister für Finanzen mit längstens einem Jahr festzusetzenden Frist weiter zu betreiben. Bei nachträglichem Wegfall des Konzessionsbescheides hat der Konzessionär die Glücksspiele während einer vom Bundesminister für Finanzen mit längstens 18 Monaten festzusetzenden Frist weiter zu betreiben. Diese Fristen sind so zu bestimmen, daß mit ihrem Ablauf der Bund oder ein neuer Konzessionär die Glücksspiele durchführen können.
 (6) Über alle fristgerecht eingebrachten Anträge ist im Zuge der Prüfung der Interessensbekundung bescheidmäßig zu entscheiden. Treten mehrere Konzessionswerber gleichzeitig auf, die die Voraussetzungen des Abs. 2 Z 1 bis 6 erfüllen, so hat der Bundesminister für Finanzen auf Grund des Abs. 2 Z 7 zu entscheiden. Solange eine nach Abs. 1 erteilte Konzession aufrecht ist, dürfen weitere Konzessionen nach Abs. 1 nicht erteilt werden. Wird über fristgerecht eingebrachte Anträge nach § 14 nicht vor Ablauf der Konzessionsdauer entschieden, hat der zuletzt berechtigte Konzessionär die Glücksspiele während einer vom Bundesminister für Finanzen mit längstens einem Jahr festzusetzenden Frist weiter zu betreiben. Diese Frist ist so zu bestimmen, dass mit ihrem Ablauf der Bund oder ein neuer Konzessionär die Glücksspiele durchführen können.
-(7) Liegen nach Erteilung der Konzession die Voraussetzungen gemäß Abs. 2 nicht mehr vor oder sind diese nachträglich weggefallen oder verletzt der Konzessionär Bestimmungen dieses Bundesgesetzes oder eines auf Grund dieses Bundesgesetzes erlassenen Bescheides, so hat der Bundesminister für Finanzen
+(7) Liegen nach Erteilung der Konzession die Voraussetzungen gemäß Abs. 2 nicht mehr vor oder sind diese nachträglich weggefallen oder verletzt der Konzessionär Bestimmungen dieses Bundesgesetzes oder des Konzessionsbescheides oder sonstiger Bescheide oder Verordnungen, die auf Grund dieses Bundesgesetzes erlassen worden sind, so hat der Bundesminister für Finanzen
 - 1. dem Konzessionär unter Androhung einer Zwangsstrafe aufzutragen, den entsprechenden Zustand binnen jener Frist herzustellen, die im Hinblick auf die Erfüllung seiner Aufgaben und im Interesse der Spielteilnehmer angemessen ist;
 - 2. im Wiederholungsfall den Geschäftsleitern des Konzessionärs die Geschäftsführung ganz oder teilweise zu untersagen;
 - 3. die Konzession zurückzunehmen, wenn andere Maßnahmen nach diesem Bundesgesetz die Funktionsfähigkeit der Spieldurchführung nicht sicherstellen können.
@@ -320,14 +320,15 @@ Bei der Vergabe ist insbesondere auf die für einen befriedigenden Vertrieb erfo
 (2) Treten Umstände auf, die darauf schließen lassen, daß die in § 14 Abs. 2 Z 4 verlangte Zuverlässigkeit dieser Personen nicht mehr gegeben ist, so kann der Bundesminister für Finanzen die Ausübung des Stimmrechtes im Zusammenhang mit Aktien oder Anteilen, die von einer dieser Personen gehalten werden, durch Bescheid aussetzen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40119835","since":"2010-07-20","amended_by":"BGBl. I Nr. 54/2010"} -->
+<!-- {"label":"§ 19","id":"NOR40166781","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 **Aufsicht**
-§ 19. (1) Der Bundesminister für Finanzen hat den Konzessionär auf die Einhaltung der Bestimmungen dieses Bundesgesetzes, des Konzessionsbescheides sowie sonstiger, auf Grund dieses Bundesgesetzes erlassener Bescheide des Bundesministers für Finanzen zu überwachen. Zu diesem Zweck kann der Bundesminister für Finanzen in die Bücher und Schriften des Konzessionärs Einsicht nehmen; er kann Überprüfungen an Ort und Stelle vornehmen oder durch Abschlußprüfer oder sonstige sachverständige Personen vornehmen lassen und vom Konzessionär Auskünfte über Geschäftsvorfälle, die Vorlage von Zwischenabschlüssen und von Ausweisen in bestimmter Form und Gliederung verlangen; solchen Verlangen hat der Konzessionär unverzüglich nachzukommen. Organe und Personen, deren sich der Bundesminister für Finanzen zur Ausübung seines Aufsichtsrechtes bedient, dürfen die Geschäftsräume des Konzessionärs betreten und haben sich zu Beginn der Amtshandlung unaufgefordert durch Vorlage eines schriftlichen Prüfungsauftrages auszuweisen. Die Kosten der Überwachung trägt der Konzessionär; der Bundesminister für Finanzen hat den jährlichen Personal- und Sachaufwand für die Überwachung des Konzessionärs gemäß den Richtlinien zu § 14 Abs. 5 BHG mit Bescheid zu bemessen und dem Konzessionär innerhalb von drei Monaten nach Ablauf jedes Quartals zur Zahlung innerhalb von 14 Tagen vorzuschreiben.
+§ 19. (1) Der Bundesminister für Finanzen hat den Konzessionär auf die Einhaltung der Bestimmungen dieses Bundesgesetzes oder des Konzessionsbescheides oder sonstiger Bescheide oder Verordnungen, die auf Grund dieses Bundesgesetzes erlassen worden sind, zu überwachen. Zu diesem Zweck kann der Bundesminister für Finanzen in die Bücher und Schriften des Konzessionärs Einsicht nehmen; er kann Überprüfungen an Ort und Stelle vornehmen oder durch Abschlußprüfer oder sonstige sachverständige Personen vornehmen lassen und vom Konzessionär Auskünfte über Geschäftsvorfälle, die Vorlage von Zwischenabschlüssen und von Ausweisen in bestimmter Form und Gliederung verlangen; solchen Verlangen hat der Konzessionär unverzüglich nachzukommen. Organe und Personen, deren sich der Bundesminister für Finanzen zur Ausübung seines Aufsichtsrechtes bedient, dürfen die Geschäftsräume des Konzessionärs betreten und haben sich zu Beginn der Amtshandlung unaufgefordert durch Vorlage eines schriftlichen Prüfungsauftrages auszuweisen. Die Kosten der Überwachung trägt der Konzessionär; der Bundesminister für Finanzen hat den jährlichen Personal- und Sachaufwand für die Überwachung des Konzessionärs gemäß den Richtlinien zu § 14 Abs. 5 BHG mit Bescheid zu bemessen und dem Konzessionär innerhalb von drei Monaten nach Ablauf jedes Quartals zur Zahlung innerhalb von 14 Tagen vorzuschreiben.
 (2) Zur Ausübung seines Aufsichtsrechtes hat der Bundesminister für Finanzen unbeschadet des Abs. 1 beim Konzessionär einen Staatskommissär und dessen Stellvertreter zu bestellen. § 26 des Kreditwesengesetzes, BGBl. Nr. 63/1979, in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
 (3) Ein Mitglied des Aufsichtsrates der Gesellschaft des Konzessionärs ist über Vorschlag des Bundesministers für Finanzen zu bestellen. Ein weiteres Mitglied des Aufsichtsrates der Gesellschaft des Konzessionärs ist über Vorschlag der Österreichischen Bundes-Sportorganisation zu bestellen.
 (4) Der geprüfte Jahresabschluß, Lagebericht, Konzernabschluß und Konzernlagebericht sowie der Prüfungsbericht über den Jahresabschluß, Lagebericht, Konzernabschluß und Konzernlagebericht sind vom Konzessionär längstens innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres dem Bundesminister für Finanzen vorzulegen.
 (5) Der Konzessionär hat den öffentlichen Notar nach § 16 Abs. 10 und 11 spätestens zwei Monate vor Ablauf eines Kalenderjahres nach vorheriger Anzeige der beabsichtigten Bestellung an den Bundesminister für Finanzen für das folgende Kalenderjahr zu bestellen. Der bestellte öffentliche Notar hat dem Bundesminister für Finanzen bis spätestens zwei Monate nach Ablauf des Kalenderjahres, für das er bestellt wurde, über die Ergebnisse seiner Überprüfungen zu berichten. Der Bundesminister für Finanzen kann die Bestellung nach dem ersten Satz untersagen, wenn eine ordnungsgemäße Aufsicht und Überwachung durch den zur Bestellung vorgesehenen öffentlichen Notar nicht gewährleistet erscheint.
+(6) Der Bundesminister für Finanzen kann im Rahmen seines Aufsichtsrechtes Bescheide erlassen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40119836","since":"2010-07-20","amended_by":"BGBl. I Nr. 54/2010"} -->
@@ -336,7 +337,7 @@ Bei der Vergabe ist insbesondere auf die für einen befriedigenden Vertrieb erfo
 § 20. Der Bund stellt für Zwecke der besonderen Sportförderung nach den §§ 8 bis 10 des Bundes-Sportförderungsgesetzes, BGBl. Nr. 2/1970, in der jeweils geltenden Fassung, jährlich einen Betrag von 80 Millionen Euro aus den Abgabenmitteln des Konzessionärs nach § 14 zur Verfügung. Dieser Betrag erhöht sich jährlich, erstmals im Jahr 2013, in dem Ausmaß, in dem die glückspielrechtlichen Bundesabgaben des Konzessionärs nach § 14 im Vorjahr gegenüber dem vorletzten Jahr gestiegen sind.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40143643","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 21","id":"NOR40166782","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 **Spielbanken**
 **Konzession**
@@ -354,7 +355,7 @@ Die Errichtung einer inländischen Kapitalgesellschaft zur Ausübung der Konzess
 (4) Vor der Entscheidung über den Antrag ist dem Bundesland und der Gemeinde, in deren Bereich eine Spielbank errichtet werden soll, Gelegenheit zur Stellungnahme zu geben.
 (5) Insgesamt dürfen höchstens fünfzehn Konzessionen im Sinne des Abs. 1 erteilt werden.
 (6) Über alle fristgerecht eingebrachten Anträge ist im Zuge der Prüfung der Interessensbekundung bescheidmäßig zu entscheiden. Treten mehrere Konzessionswerber gleichzeitig auf, die die Voraussetzungen des Abs. 2 Z 1 bis 6 erfüllen, so hat der Bundesminister für Finanzen auf Grund des Abs. 2 Z 7 zu entscheiden.
-(7) Im Konzessionsbescheid ist insbesondere festzusetzen:
+(7) Die Konzession ist bei sonstiger Nichtigkeit schriftlich zu erteilen; sie kann mit Nebenbestimmungen versehen sein, wenn dies im öffentlichen Interesse, insbesondere der Sicherung der Entrichtung der Konzessionsabgaben und der Glücksspielabgabe liegt. Im Konzessionsbescheid ist insbesondere festzusetzen:
 - 1. Die Dauer der Konzession; sie darf 15 Jahre nicht überschreiten;
 - 2. die Höhe und die Art der zu leistenden Sicherstellung;
 diese ist mit mindestens 10 vH des Grundkapitals des Konzessionärs festzusetzen; die finanziellen Verpflichtungen des Konzessionärs gegenüber dem Bund und den Spielern sind hiebei zu berücksichtigen;
@@ -374,9 +375,9 @@ diese ist mit mindestens 10 vH des Grundkapitals des Konzessionärs festzusetzen
 § 22. Der Bundesminister für Finanzen kann das Recht zum Betrieb weiterer drei Spielbanken durch Erteilung von Konzessionen gemäß § 21 übertragen, wenn er diese zum ausschließlichen Betrieb jeweils eines Pokersalons für Pokerspiele ohne Bankhalter im Lebendspiel beschränkt. Dabei reduziert sich das erforderliche eingezahlte Grundkapital auf mindestens 5 Millionen Euro.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40143644","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 23","id":"NOR40166783","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
 
-§ 23. Treten nach Erteilung der Konzession Umstände auf, die den Voraussetzungen des § 21 Abs. 2 widersprechen oder verletzt der Konzessionär Bestimmungen dieses Bundesgesetzes oder eines Bescheides des Bundesministers für Finanzen, so hat dieser
+§ 23. Treten nach Erteilung der Konzession Umstände auf, die den Voraussetzungen des § 21 Abs. 2 widersprechen oder verletzt der Konzessionär Bestimmungen dieses Bundesgesetzes oder des Konzessionsbescheides oder sonstiger Bescheide oder Verordnungen, die auf Grund dieses Bundesgesetzes erlassen worden sind, so hat dieser
 - 1. dem Konzessionär unter Androhung einer Zwangsstrafe aufzutragen, den entsprechenden Zustand binnen jener Frist herzustellen, die im Hinblick auf die Erfüllung seiner Aufgaben und im Interesse der Spielteilnehmer angemessen ist;
 - 2. im Wiederholungsfall den Geschäftsleitern des Konzessionärs die Geschäftsführung ganz oder teilweise zu untersagen;
 - 3. die Konzession zurückzunehmen, wenn andere Maßnahmen nach diesem Bundesgesetz die Einhaltung dieses Bundesgesetzes nicht sicherstellen können.
@@ -468,12 +469,13 @@ so hat der Konzessionär unverzüglich die Behörde (Geldwäschemeldestelle (§ 
 (2) Treten Umstände auf, die darauf schließen lassen, daß die in § 21 Abs. 2 Z 4 verlangte Zuverlässigkeit dieser Personen nicht gegeben ist, so kann der Bundesminister für Finanzen die Ausübung des Stimmrechts im Zusammenhang mit Aktien, die von dieser Person gehalten werden, durch Bescheid aussetzen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12055888","since":"1997-10-01","amended_by":"BGBl. I Nr. 69/1997"} -->
+<!-- {"label":"§ 31","id":"NOR40166784","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 **Aufsicht**
-§ 31. (1) Der Bundesminister für Finanzen hat den Konzessionär auf die Einhaltung der Bestimmungen dieses Bundesgesetzes, des Konzessionsbescheides sowie sonstiger, auf Grund dieses Bundesgesetzes erlassener Bescheide des Bundesministers für Finanzen zu überwachen. Zu diesem Zweck kann der Bundesminister für Finanzen auch in die Bücher und Schriften des Konzessionärs Einschau nehmen; er kann Überprüfungen an Ort und Stelle vornehmen oder durch Abschlußprüfer oder sonstige sachverständige Personen vornehmen lassen und vom Konzessionär Auskünfte über Geschäftsvorfälle, die Vorlage von Zwischenabschlüssen und von Ausweisen in bestimmter Form und Gliederung verlangen; solchen Verlangen hat der Konzessionär unverzüglich zu entsprechen. Organe und Personen, deren sich der Bundesminister für Finanzen zur Ausübung seines Aufsichtsrechtes bedient, dürfen die Geschäftsräume des Konzessionärs betreten und haben sich zu Beginn der Amtshandlung unaufgefordert durch Vorlage eines schriftlichen Prüfungsauftrages auszuweisen. Die Kosten der Überwachung trägt der Konzessionär; der Bundesminister für Finanzen hat den jährlichen Personal- und Sachaufwand für die Überwachung des Konzessionärs gemäß den Richtlinien zu § 14 Abs. 5 BHG mit Bescheid zu bemessen und dem Konzessionär innerhalb von drei Monaten nach Ablauf jedes Kalenderjahres zur Zahlung innerhalb von 14 Tagen vorzuschreiben.
+§ 31. (1) Der Bundesminister für Finanzen hat den Konzessionär auf die Einhaltung der Bestimmungen dieses Bundesgesetzes oder des Konzessionsbescheides oder sonstiger Bescheide oder Verordnungen, die auf Grund dieses Bundesgesetzes erlassen worden sind, zu überwachen. Zu diesem Zweck kann der Bundesminister für Finanzen auch in die Bücher und Schriften des Konzessionärs Einschau nehmen; er kann Überprüfungen an Ort und Stelle vornehmen oder durch Abschlußprüfer oder sonstige sachverständige Personen vornehmen lassen und vom Konzessionär Auskünfte über Geschäftsvorfälle, die Vorlage von Zwischenabschlüssen und von Ausweisen in bestimmter Form und Gliederung verlangen; solchen Verlangen hat der Konzessionär unverzüglich zu entsprechen. Organe und Personen, deren sich der Bundesminister für Finanzen zur Ausübung seines Aufsichtsrechtes bedient, dürfen die Geschäftsräume des Konzessionärs betreten und haben sich zu Beginn der Amtshandlung unaufgefordert durch Vorlage eines schriftlichen Prüfungsauftrages auszuweisen. Die Kosten der Überwachung trägt der Konzessionär; der Bundesminister für Finanzen hat den jährlichen Personal- und Sachaufwand für die Überwachung des Konzessionärs gemäß den Richtlinien zu § 14 Abs. 5 BHG mit Bescheid zu bemessen und dem Konzessionär innerhalb von drei Monaten nach Ablauf jedes Kalenderjahres zur Zahlung innerhalb von 14 Tagen vorzuschreiben.
 (2) Der Bundesminister für Finanzen hat zur Ausübung seines Aufsichtsrechtes unbeschadet des Abs. 1 bei der Spielbankunternehmung einen Staatskommissär und dessen Stellvertreter zu bestellen. § 26 des Kreditwesengesetzes, BGBl. Nr. 63/1979, in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
 (3) Der geprüfte Jahresabschluß, Lagebericht, Konzernabschluß und Konzernlagebericht sowie der Prüfungsbericht über den Jahresabschluß, Lagebericht, Konzernabschluß und Konzernlagebericht sind vom Konzessionär längstens innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres dem Bundesminister für Finanzen vorzulegen.
+(4) Der Bundesminister für Finanzen kann im Rahmen seines Aufsichtsrechtes Bescheide erlassen.
 
 ## § 31a
 <!-- {"label":"§ 31a","id":"NOR40120814","since":"2010-08-19","amended_by":"BGBl. I Nr. 73/2010"} -->
@@ -653,7 +655,7 @@ so hat der Konzessionär unverzüglich die Behörde (Geldwäschemeldestelle (§ 
 - 7. in Ermittlungs- und Verwaltungsverfahren nach §§ 52 bis 54.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40161342","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"§ 52","id":"NOR40166785","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 **Verwaltungsstrafbestimmungen**
 § 52. (1) Es begeht eine Verwaltungsübertretung und ist von der Behörde in den Fällen der Z 1 mit einer Geldstrafe von bis zu 60 000 Euro und in den Fällen der Z 2 bis 11 mit bis zu 22 000 Euro zu bestrafen,
@@ -661,7 +663,7 @@ so hat der Konzessionär unverzüglich die Behörde (Geldwäschemeldestelle (§ 
 - 2. wer gewerbsmäßig ohne Berechtigung Spielanteile eines von diesem Bundesgesetz erfassten Glücksspieles oder Urkunden, durch welche solche Spielanteile zum Eigentum oder zum Gewinnbezug übertragen werden, veräußert oder an andere überlässt;
 - 3. wer die Bewilligungsbedingungen eines genehmigten Glücksspieles nicht einhält;
 - 4. wer die Auflagen des § 5 nicht einhält oder ein Glücksspiel trotz Untersagung oder nach Zurücknahme der Spielbewilligung durchführt;
-- 5. wer gegen eine Bestimmung der in § 2 Abs. 3 vorgesehenen Verordnung, gegen die Auflageverpflichtung von Spielbeschreibungen, die Anzeigeverpflichtung gemäß § 4 Abs. 6 oder eine Duldungs- oder Mitwirkungspflicht nach § 50 Abs. 4 verstößt;
+- 5. wer gegen eine Bestimmung der in § 2 Abs. 3, § 12a Abs. 4 und § 21 Abs. 10 vorgesehenen Verordnung, gegen die Auflageverpflichtung von Spielbeschreibungen, die Anzeigeverpflichtung gemäß § 4 Abs. 6 oder eine Duldungs- oder Mitwirkungspflicht nach § 50 Abs. 4 verstößt;
 - 6. wer die Teilnahme an verbotenen Ausspielungen im Sinne des § 2 Abs. 4 – insbesondere durch die Vermittlung der Spielteilnahme, das Bereithalten von anderen Eingriffsgegenständen als Glücksspielautomaten oder die unternehmerische Schaltung von Internet-Links – fördert oder ermöglicht;
 - 7. wer technische Hilfsmittel (z. B. eine entsprechend geeignete Fernbedienung) bereit hält, mit sich führt oder einsetzt, die geeignet sind, sich selbst oder anderen einen unlauteren Spielvorteil zu verschaffen oder den Spielablauf zu beeinflussen;
 - 8. wer die Pflichten der Geldwäschevorbeugung gemäß § 25 Abs. 6 und 7 oder § 25a verletzt;
@@ -711,7 +713,7 @@ so hat der Konzessionär unverzüglich die Behörde (Geldwäschemeldestelle (§ 
 (3) Geld, das sich in beschlagnahmten Gegenständen befindet, ist zunächst zur Tilgung von allfälligen Abgabenforderungen des Bundes und sodann von offenen Geldstrafen des wirtschaftlichen Eigentümers der beschlagnahmten Gegenstände zu verwenden, ansonsten auszufolgen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40120821","since":"2010-08-19","amended_by":"BGBl. I Nr. 73/2010"} -->
+<!-- {"label":"§ 56","id":"NOR40166786","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 **Zulässige Werbung**
 § 56. (1) Die Konzessionäre und Bewilligungsinhaber nach diesem Bundesgesetz haben bei ihren Werbeauftritten einen verantwortungsvollen Maßstab zu wahren. Die Einhaltung dieses verantwortungsvollen Maßstabes ist ausschließlich im Aufsichtswege zu überwachen und nicht dem Klagswege nach §§ 1 ff UWG zugänglich. Abs. 1 Satz 1 stellt kein Schutzgesetz im Sinne des § 1311 ABGB dar.
@@ -719,6 +721,7 @@ so hat der Konzessionär unverzüglich die Behörde (Geldwäschemeldestelle (§ 
 - 1. die für den Betrieb der Spielbank erteilte Konzession § 21 entspricht und im Konzessionserteilungsland, das ein Mitgliedstaat der Europäischen Union oder ein Staat des Europäischen Wirtschaftsraumes ist, ausgeübt wird, und
 - 2. die gesetzlichen Spielerschutzbestimmungen dieses Mitgliedstaates der Europäischen Union oder Staates des Europäischen Wirtschaftsraumes den inländischen zumindest entsprechen.
 Entsprechen die Werbemaßnahmen nicht den Anforderungen nach Abs. 1, kann dem Betreiber der ausländischen Spielbank die Werbung durch den Bundesminister für Finanzen untersagt werden.
+(3) Der Bundesminister für Finanzen ist ermächtigt, durch Verordnung den Maßstab für verantwortungsvolle Werbung festzulegen.
 
 ## § 56a
 <!-- {"label":"§ 56a","id":"NOR40143649","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
@@ -802,7 +805,7 @@ Der Bundesminister für Finanzen hat die Höhe des aktuellen Steuersatzes dem Ko
 (6) Für die Erhebung der Gebühren ist das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel zuständig. Die Gebühren fließen dem Bund zu.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40161343","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"§ 60","id":"NOR40166787","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 § 60. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1990 in Kraft.
 (2) Die §§ 16, 17, 19, 22, 29, 31, 36, 38, 40, 42, 44, 46, 48 bis 50, 52, 57 und 58 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 344/1991 sowie der Entfall des § 5 treten mit 1. April 1991 in Kraft.
@@ -844,6 +847,7 @@ Der Bundesminister für Finanzen hat die Höhe des aktuellen Steuersatzes dem Ko
 (32) § 50 Abs. 1, 5 und 7, § 54 Abs. 2, § 56b und § 59a Abs. 6, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2013 treten mit 1. Jänner 2014 in Kraft. § 52 Abs. 5 tritt mit Ablauf des 30. Juni 2013 außer Kraft.
 (33) § 2 Abs. 4 ist auf Pokerangebote auf Grundlage einer gewerberechtlichen Bewilligung, die zum 31. Dezember 2012 aufrecht war, ab 1. Jänner 2017 anzuwenden.
 (34) § 1 Abs. 2, § 22 samt Überschrift, § 25 Abs. 3 und § 52, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014, treten am Tag nach der Kundmachung im Bundesgesetzblatt in Kraft.
+(35) § 14 Abs. 7, § 19 Abs. 1 und 6, § 21 Abs. 7, § 31 Abs. 1 und 4, § 52 Abs. 1 Z 5 und § 56 Abs. 3, jeweils in der Fassung des BGBl. I Nr. 105/2014, treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40119852","since":"2010-07-20","amended_by":"BGBl. I Nr. 54/2010"} -->
