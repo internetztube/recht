@@ -2590,7 +2590,7 @@ nicht berührt.
 § 220a. Im Anwendungsbereich der EU-Insolvenzverordnung hat das Gericht in der Entscheidung über die Eröffnung des Insolvenzverfahrens auszusprechen, ob es sich um ein Haupt-, Partikular- oder Sekundärverfahren im Sinne der EU-Insolvenzverordnung handelt. Dies ist im Insolvenzverfahrensedikt öffentlich bekannt zu machen.
 
 ## § 221
-<!-- {"label":"§ 221","id":"NOR40041865","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+<!-- {"label":"§ 221","id":"NOR40166908","since":"2014-12-30","amended_by":"BGBl. I Nr. 98/2014"} -->
 
 **Zweites Hauptstück**
 **Allgemeine Vorschriften**
@@ -2609,7 +2609,7 @@ ausgenommen sind die Wirkungen auf anhängige Rechtsstreitigkeiten gemäß § 23
 - 7. welche Forderungen als Insolvenzforderungen anzumelden sind und wie Forderungen im Insolvenzverfahren zu behandeln sind, die nach der Eröffnung des Insolvenzverfahrens entstehen;
 - 8. die Anmeldung, die Prüfung und die Feststellung der Forderungen im Insolvenzverfahren;
 - 9. die Verteilung des Erlöses aus der Verwertung des Vermögens, der Rang der Forderungen und die Rechte der Gläubiger, die nach der Eröffnung des Insolvenzverfahrens auf Grund eines dinglichen Rechts oder infolge einer Aufrechnung teilweise befriedigt wurden;
-- 10. die Voraussetzungen und Wirkungen der Beendigung des Insolvenzverfahrens, insbesondere durch Ausgleich;
+- 10. die Voraussetzungen und Wirkungen der Beendigung des Insolvenzverfahrens, insbesondere durch Abschluss eines Sanierungsplans;
 - 11. die Rechte der Gläubiger nach Beendigung des Insolvenzverfahrens;
 - 12. wer die Kosten des Insolvenzverfahrens einschließlich der Auslagen zu tragen hat;
 - 13. welche Rechtshandlungen nichtig, anfechtbar oder relativ unwirksam sind, weil sie die Gesamtheit der Gläubiger benachteiligen.
@@ -2735,10 +2735,10 @@ so richtet sich die Wirksamkeit dieser Rechtshandlung nach dem Recht des Staates
 (3) Erlangt ein Gläubiger nach Eröffnung des Insolvenzverfahrens durch Verwertung von im Ausland gelegenem Vermögen Befriedigung, so hat er vorbehaltlich der §§ 222 und 224 das Erlangte abzüglich seiner zur zweckentsprechenden Rechtsverfolgung notwendigen Aufwändungen an die Insolvenzmasse herauszugeben.
 
 ## § 238
-<!-- {"label":"§ 238","id":"NOR40118539","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 238","id":"NOR40166914","since":"2014-12-30","amended_by":"BGBl. I Nr. 98/2014"} -->
 
 **Vertreter des Insolvenzverwalters**
-§ 238. Der Insolvenzverwalter kann Personen bestellen, die ihn bei der Konkursabwicklung im Ausland vertreten.
+§ 238. Der Insolvenzverwalter kann Personen bestellen, die ihn bei der Abwicklung des Insolvenzverfahrens im Ausland vertreten.
 
 ## § 239
 <!-- {"label":"§ 239","id":"NOR40118540","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
@@ -2806,18 +2806,18 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 82 bis 
 § 245. Wird sowohl in Österreich das Insolvenzverfahren als auch in einem anderen EWR-Staat ein Liquidationsverfahren über das Vermögen eines Kreditinstitutes oder Versicherungsunternehmens mit Sitz außerhalb des EWR eröffnet, von dem in beiden EWR-Staaten Zweigstellen oder Zweigniederlassungen bestehen, so haben das österreichische Insolvenzgericht und der Insolvenzverwalter ihr Vorgehen mit den ausländischen Behörden, Gerichten und Liquidatoren abzustimmen.
 
 ## § 246
-<!-- {"label":"§ 246","id":"NOR40118544","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 246","id":"NOR40166916","since":"2014-12-30","amended_by":"BGBl. I Nr. 98/2014"} -->
 
 **Zustellung des Insolvenzediktes**
 § 246. (1) Eine Ausfertigung des Insolvenzediktes ist unverzüglich auch der Finanzmarktaufsichtsbehörde (FMA) zuzustellen. Die FMA hat bei einem Insolvenzverfahren über das Vermögen eines Versicherungsunternehmens unverzüglich die Aufsichtsbehörden (Art. 2 lit. h der Richtlinie 2001/17/EG) aller anderen EWR-Staaten, bei einem Insolvenzverfahren über das Vermögen eines Kreditinstitutes unverzüglich die zuständigen Behörden (Art. 2 4. Teilstrich der Richtlinie 2001/24/EG) jener EWR-Staaten, in denen das Kreditinstitut eine Zweigstelle hat oder eine Dienstleistung erbringt, von der Eröffnung des Insolvenzverfahrens und den Wirkungen des Insolvenzverfahrens zu unterrichten. Bei einem Insolvenzverfahren über das Vermögen eines Kreditinstituts mit Sitz außerhalb des EWR sind jedoch nur die zuständigen Behörden jener EWR-Staaten, in denen das Kreditinstitut eine Zweigstelle hat, zu verständigen.
-(2) Den bekannten Gläubigern, die ihren gewöhnlichen Aufenthalt, ihren Wohnsitz oder ihren Sitz in einem anderen EWR-Staat haben, ist – selbst wenn die Voraussetzungen des § 174 Abs. 3 vorliegen – eine Ausfertigung des Insolvenzedikts zuzustellen. Dem Insolvenzedikt ist eine Belehrung anzuschließen, die in sämtlichen Amtssprachen des EWR mit den Worten “Aufforderung zur Anmeldung einer Forderung. Fristen beachten!” überschrieben sein muss und in der anzugeben ist, ob die bevorrechteten oder dinglich gesicherten Gläubiger ihre Forderungen anmelden müssen. Die Belehrung hat weiters einen Hinweis auf die Insolvenzdatei zu enthalten.
-(3) Ist der Gläubiger Inhaber einer Versicherungsforderung, so hat die Belehrung in der Amtssprache des EWR-Staats zu erfolgen, in dem der Gläubiger seinen gewöhnlichen Aufenthalt, seinen Wohnsitz oder seinen Sitz hat, und auch Angaben zu den allgemeinen Wirkungen des Insolvenzverfahrens auf die Versicherungsverträge zu enthalten. Insbesondere hat sie den Zeitpunkt anzugeben, ab dem Versicherungsverträge oder -geschäfte keine Rechtswirkung mehr entfalten, und die Rechte und Pflichten des Versicherten in Bezug auf den betreffenden Vertrag bzw. das betreffende Geschäft zu nennen.
+(2) Den bekannten Gläubigern, die ihren gewöhnlichen Aufenthalt, ihren Wohnsitz oder ihren Sitz in einem anderen EWR-Staat haben, ist – selbst wenn die Voraussetzungen des § 257 Abs. 3 vorliegen – eine Ausfertigung des Insolvenzedikts zuzustellen. Dem Insolvenzedikt ist eine Belehrung anzuschließen, die in sämtlichen Amtssprachen des EWR mit den Worten „Aufforderung zur Anmeldung einer Forderung. Fristen beachten!“ überschrieben sein muss und in der anzugeben ist, ob die bevorrechteten oder dinglich gesicherten Gläubiger ihre Forderungen anmelden müssen. Die Belehrung hat weiters einen Hinweis auf die Insolvenzdatei zu enthalten.
+(3) Ist der Gläubiger Inhaber einer Versicherungsforderung, so hat die Belehrung in der Amtssprache des EWR-Staats zu erfolgen, in dem der Gläubiger seinen gewöhnlichen Aufenthalt, seinen Wohnsitz oder seinen Sitz hat, und auch Angaben zu den allgemeinen Wirkungen des Insolvenzverfahrens auf die Versicherungsverträge zu enthalten. Insbesondere hat sie den Zeitpunkt anzugeben, ab dem Versicherungsverträge oder geschäfte keine Rechtswirkung mehr entfalten, und die Rechte und Pflichten des Versicherten in Bezug auf den betreffenden Vertrag bzw. das betreffende Geschäft zu nennen.
 
 ## § 247
-<!-- {"label":"§ 247","id":"NOR40118020","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 247","id":"NOR40166917","since":"2014-12-30","amended_by":"BGBl. I Nr. 98/2014"} -->
 
 **Bekanntmachungen im Ausland**
-§ 247. Der Insolvenzverwalter hat das Insolvenzedikt im Amtsblatt der Europäische Union und bei Insolvenzverfahren über das Vermögen von Kreditinstituten auch in mindestens jeweils zwei überregionalen Zeitungen jener Staaten bekannt zu machen, in denen das Kreditinstitut eine Zweigstelle hat oder Dienstleistungen erbringt. Bei Insolvenzverfahren über das Vermögen von Kreditinstituten mit Sitz außerhalb des EWR ist das Insolvenzedikt nur im Amtsblatt der Europäische Union bekannt zu machen. Bei Insolvenzverfahren über das Vermögen von Versicherungsunternehmen ist in der Bekanntmachung darauf hinzuweisen, dass österreichisches Recht anwendbar ist.
+§ 247. Der Insolvenzverwalter hat das Insolvenzedikt im Amtsblatt der Europäischen Union und bei Insolvenzverfahren über das Vermögen von Kreditinstituten auch in mindestens jeweils zwei überregionalen Zeitungen jener Staaten bekannt zu machen, in denen das Kreditinstitut eine Zweigstelle hat oder Dienstleistungen erbringt. Bei Insolvenzverfahren über das Vermögen von Kreditinstituten mit Sitz außerhalb des EWR ist das Insolvenzedikt nur im Amtsblatt der Europäischen Union bekannt zu machen. Bei Insolvenzverfahren über das Vermögen von Versicherungsunternehmen ist in der Bekanntmachung darauf hinzuweisen, dass österreichisches Recht anwendbar ist.
 
 ## § 248
 <!-- {"label":"§ 248","id":"NOR40118545","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
@@ -3064,7 +3064,7 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 82 bis 
 § 271. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 272
-<!-- {"label":"§ 272","id":"NOR40124531","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 272","id":"NOR40166918","since":"2014-12-30","amended_by":"BGBl. I Nr. 98/2014"} -->
 
 **Inkrafttreten**
 § 272. (1) Die §§ 72 Abs. 3, 75 Abs. 3 Z 6 und 7, 76 und 104 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft.
@@ -3076,6 +3076,7 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 82 bis 
 (7) § 176 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2009 tritt mit 1. April 2009 in Kraft. Die Bestimmung ist in dieser Fassung anzuwenden, wenn das Datum der Entscheidung erster Instanz nach dem 31. März 2009 liegt.
 (8) Die Aufhebungen des § 29 Z 3 und des § 55 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2009 treten mit 1. Jänner 2010 in Kraft; § 29 Z 3 ist auf Rechtshandlungen weiterhin anzuwenden, die vor dem 1. Jänner 2010 vorgenommen werden, § 55 auf davor gewährte Heiratsgüter.
 (9) § 70 Abs. 2 erster Satz und § 254 Abs. 1 Z 4 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Mai 2011 in Kraft. § 70 Abs. 2 erster Satz ist in dieser Fassung anzuwenden, wenn das zuzustellende Schriftstück nach dem 30. April 2011 abgefertigt wird.
+(11) §§ 226, 230, 232 bis 234 und 243 in der Fassung des Bundesgesetzes über die Sanierung und Abwicklung von Banken, BGBl. I Nr. 98/2014, treten mit 1. Jänner 2015 in Kraft.
 
 ## § 273
 <!-- {"label":"§ 273","id":"NOR40118062","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
@@ -3140,6 +3141,17 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 82 bis 
 
 **Inkrafttretensbestimmung zur Exekutionsordnungs-Novelle 2014**
 § 277. § 20 Abs. 4 in der Fassung der Exekutionsordnungs-Novelle 2014, BGBl. I Nr. 69/2014, tritt mit 1. Jänner 2014 in Kraft.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40166919","since":"2014-12-30"} -->
+
+**Artikel 1**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 98/2014, zu den §§ 221, 226, 230, 232, 233, 234, 238, 243 und 246, RGBl. Nr. 337/1914)**
+Mit diesem Bundesgesetz werden
+- 1. die Richtlinie 2014/59/EU zur Festlegung eines Rahmens für die Sanierung und Abwicklung von Kreditinstituten und Wertpapierfirmen und zur Änderung der Richtlinie 82/891/EWG, der Richtlinien 2001/24/EG, 2002/47/EG, 2004/25/EG, 2005/56/EG, 2007/36/EG, 2011/35/EU, 2012/30/EU und 2013/36/EU sowie der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.6.2014 S. 190, und
+- 2. Artikel 92 der Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.6.2014 S. 349,
+umgesetzt.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160380","since":"1999-05-01"} -->
