@@ -1167,19 +1167,24 @@ Die FMA als zuständige Behörde hat die ersuchenden zuständigen Behörden übe
 § 73. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Finanzen betraut.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40163826","since":"2014-08-12","amended_by":"BGBl. I Nr. 70/2014"} -->
+<!-- {"label":"§ 74","id":"NOR40167403","since":"2014-12-30","amended_by":"BGBl. I Nr. 98/2014"} -->
 
 **Inkrafttreten**
 § 74. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 35 bis 37, §§ 39 bis 46, § 56 Abs. 5 und 6 und § 60 mit 22. Juli 2013 in Kraft. § 60 tritt mit dem der Kundmachung folgenden Tag in Kraft. §§ 35 bis 37 und §§ 39 bis 46 gelten gemäß dem von der Europäischen Kommission nach Artikel 67 Abs. 6 der Richtlinie 2011/61/EU erlassenen delegierten Rechtsakte und erst ab dem darin bestimmten Zeitpunkt.
 (2) § 56 Abs. 5 und 6 tritt mit 1. Jänner 2014 in Kraft und ist auf Geschäftsjahre der FMA anzuwenden, die nach dem 31. Dezember 2013 beginnen.
 (3) § 13 Abs. 2 und 3a und § 71 Abs. 2 Z 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2014 treten mit 21. Dezember 2014 in Kraft. § 48 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2014 ist auf Neugeschäft anzuwenden, das nach dem 1. August 2014 abgeschlossen wurde.
+(4) Das Inhaltsverzeichnis zu §§ 32 und 33, § 2 Abs. 1 Z 18, die Überschriften vor §§ 32 und 33, § 32 Abs. 1 und 2 und § 33 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2014 treten mit 3. Juli 2015 in Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40163800","since":"2014-08-12"} -->
+<!-- {"label":"Art. 1","id":"NOR40167399","since":"2014-12-30"} -->
 
+**Artikel 1**
 **Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 70/2014, zu den §§ 2, 4, 7, 13, 15, 19, 21, 27, 29, 31, 33, 38, 45, 46, 47, 48, 49, 50, 54, 56, 58, 60, 67 und 71, BGBl. I Nr. 135/2013)**
-Mit diesem Bundesgesetz wird die Richtlinie 2013/14/EU zur Änderung der Richtlinie 2003/41/EG über die Tätigkeiten und die Beaufsichtigung von Einrichtungen der betrieblichen Altersvorsorge, der Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) und der Richtlinie 2011/61/EU über die Verwalter alternativer Investmentfonds im Hinblick auf übermäßigen Rückgriff auf Ratings, ABl. Nr. L 145 vom 31.05.2013 S. 1, umgesetzt.
+**(Anm.: aus BGBl. I Nr. 98/2014, zu den §§ 2, 32 und 33, BGBl. I Nr. 135/2013)**
+Mit diesem Bundesgesetz werden
+- 1. die Richtlinie 2014/59/EU zur Festlegung eines Rahmens für die Sanierung und Abwicklung von Kreditinstituten und Wertpapierfirmen und zur Änderung der Richtlinie 82/891/EWG, der Richtlinien 2001/24/EG, 2002/47/EG, 2004/25/EG, 2005/56/EG, 2007/36/EG, 2011/35/EU, 2012/30/EU und 2013/36/EU sowie der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.6.2014 S. 190, und
+- 2. Artikel 92 der Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.6.2014 S. 349,
+umgesetzt.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40153920","since":"2013-07-22"} -->
