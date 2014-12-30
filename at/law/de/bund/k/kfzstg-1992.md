@@ -106,14 +106,13 @@ Bei Sattelanhängern ist das kraftfahrrechtlich höchste zulässige Gesamtgewich
 (Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 13/2014)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12053090","since":"1994-08-20","amended_by":"BGBl. Nr. 629/1994"} -->
+<!-- {"label":"§ 6","id":"NOR40166801","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
 
-**Anzeige-, Aufzeichnungs- und Erklärungspflicht,**
-**Entrichtung der Steuer**
+**Anzeige-, Aufzeichnungs- und Erklärungspflicht, Entrichtung der Steuer**
 § 6. (1) Der Steuerschuldner hat dem Finanzamt (§ 7) die Umstände anzuzeigen, die die Abgabepflicht nach diesem Bundesgesetz begründen; diese Anzeige ist binnen einem Monat, gerechnet vom Eintritt des anzeigepflichtigen Ereignisses, zu erstatten.
 (2) Aus im Inland vom Steuerschuldner fortlaufend zu führenden Aufzeichnungen muß sich für nach diesem Bundesgesetz steuerpflichtige Kraftfahrzeuge deren Art und Kennzeichen, die Dauer der Steuerpflicht und die Steuerbemessungsgrundlage ergeben.
-(3) Der Steuerschuldner hat jeweils für ein Kalendervierteljahr die Steuer selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des auf das Kalendervierteljahr zweitfolgenden Kalendermonats an das Finanzamt zu entrichten.
-(4) Der Steuerschuldner hat für jedes abgelaufene Kalenderjahr bis zum 31. März des darauffolgenden Kalenderjahres dem Finanzamt eine Steuererklärung über die steuerpflichtigen Kraftfahrzeuge abzugeben. Ein gemäß § 201 BAO festgesetzter Abgabenbetrag hat den im Abs. 3 genannten Fälligkeitstag`
+(3) Der Steuerschuldner hat jeweils für ein Kalendervierteljahr die Steuer selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des auf das Kalendervierteljahr zweitfolgenden Kalendermonats an das Finanzamt zu entrichten. Ein gemäß § 201 BAO festgesetzter Abgabenbetrag hat den im ersten Satz genannten Fälligkeitstag.
+(4) Der Steuerschuldner hat für jedes abgelaufene Kalenderjahr bis zum 31. März des darauffolgenden Kalenderjahres dem Finanzamt eine Steuererklärung über die steuerpflichtigen Kraftfahrzeuge abzugeben.
 (5) Für ein in einem ausländischen Zulassungsverfahren zugelassenes Kraftfahrzeug hat der Steuerschuldner den Beginn der inländischen Steuerpflicht beim Grenzübertritt dem Zollamt, wenn ein Zollamt nicht vorhanden ist, innerhalb von 24 Stunden nach Grenzübertritt einem anderen Zollamt bekanntzugeben. Das Zollamt hat die Steuer nach den für den Zoll geltenden Rechtsvorschriften zu erheben. Der Steuerschuldner hat den Bescheid über die Festsetzung der Steuer im Inland mitzuführen und den Organen der Zollbehörde oder der Abgabenbehörde sowie dem Austrittszollamt auf Verlangen zur Überprüfung auszuhändigen. Das Austrittszollamt hat, soweit erforderlich, eine Neufestsetzung unter Anrechnung der vom Eintrittszollamt festgesetzten Steuer vorzunehmen.
 
 ## § 7
