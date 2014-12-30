@@ -97,11 +97,11 @@ Auf den Sonderbeitrag zur Stabilitätsabgabe sind die §§ 6, 7 und 8 sinngemä�
 (4) § 6 Abs. 4 tritt mit der Veranlagung 2013 in Kraft.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40137517","since":"2012-04-01","amended_by":"BGBl. I Nr. 22/2012"} -->
+<!-- {"label":"§ 10","id":"NOR40167397","since":"2014-12-30","amended_by":"BGBl. I Nr. 98/2014"} -->
 
 **Schlussbestimmungen**
 § 10. (1) Die Stabilitätsabgabe und der Sonderbeitrag zur Stabilitätsabgabe sind Betriebsausgaben (§ 4 Abs. 4 des Einkommensteuergesetzes 1988, BGBl. Nr. 400).
-(2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
+(2) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Finanzen betraut.
 (3) Der Bundesminister für Finanzen hat im Hinblick auf die Entwicklungen in der Europäischen Union die Stabilitätsabgabe unter Einbeziehung der Oesterreichischen Nationalbank spätestens bis 30. September 2012 und im Hinblick auf die Wirkungsweise des Fonds gemäß § 7a Abs. 3 spätestens bis 30. September 2013 zu evaluieren.
 (4) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
