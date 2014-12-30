@@ -290,7 +290,7 @@ Bei den Tatbeständen gemäß Z 1 bis 5 sind dem Rechtsträger die mit ihm gemei
 - 4. bei Abschluss oder Auflösung eines Stimmbindungsvertrags die Willensbildung in der Zielgesellschaft nicht von einem anderen Rechtsträger oder einer anderen Gruppe von Rechtsträgern beherrscht werden kann.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40118804","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 25","id":"NOR40166921","since":"2014-12-30","amended_by":"BGBl. I Nr. 98/2014"} -->
 
 **Anzeigepflicht bei kontrollierender Beteiligung**
 § 25. (1) Keine Angebotspflicht, aber eine Pflicht zur Anzeige des Sachverhalts an die Übernahmekommission besteht, wenn
@@ -301,7 +301,7 @@ Bei den Tatbeständen gemäß Z 1 bis 5 sind dem Rechtsträger die mit ihm gemei
 - 5. Aktien auf einen anderen Rechtsträger übertragen werden, an dem mittelbar oder unmittelbar neben den bisherigen Gesellschaftern ausschließlich deren Angehörige (§ 32 Abs. 1 IO) beteiligt sind; dasselbe gilt für die Übertragung auf eine Privatstiftung, auf deren Geschäftsführung die Angehörigen einen beherrschenden Einfluss ausüben können;
 - 6. der Beteiligte innerhalb von fünf Monaten ab Erlangen der kontrollierenden Beteiligung die übrigen Aktionäre nach dem GesAusG aus der Gesellschaft ausschließt, wenn die Abfindung nicht niedriger als der nach § 26 zu bietende Angebotspreis ist und auch dem höchsten Preis entspricht, der bis zur Eintragung dieses Beschlusses in das Firmenbuch vom Beteiligten für die entsprechenden Aktien bezahlt oder vereinbart wurde.
 Die Anzeige hat unverzüglich, spätestens aber innerhalb von 20 Börsetagen ab Erlangen der kontrollierenden Beteiligung zu erfolgen.
-(2) Die Übernahmekommission kann in den in Abs. 1 Z 1 und 2 genannten Fällen innerhalb eines Monats ab Anzeige auch die Stellung eines Pflichtangebots an die Inhaber von Beteiligungspapieren der Zielgesellschaft anordnen, wenn dies erforderlich ist, um nach den tatsächlichen Verhältnissen des Einzelfalls eine Gefährdung der Vermögensinteressen der Inhaber von Beteiligungspapieren der Zielgesellschaft zu vermeiden. Sieht die Übernahmekommission von der Anordnung eines Pflichtangebots ab, so kann sie ihre Entscheidung von Bedingungen oder Auflagen abhängig machen; dafür kommen insbesondere das Verbot des Hinzuerwerbs von Anteilen, der Verkauf von Anteilen, das Ruhen von Stimmrechten, die Wahl einer Mehrheit unabhängiger Aufsichtsratsmitglieder oder Berichtspflichten gegenüber der Hauptversammlung beziehungsweise der Übernahmekommission in Betracht.
+(2) Die Übernahmekommission kann in den in Abs. 1 Z 1 und 2 genannten Fällen innerhalb eines Monats ab Anzeige auch die Stellung eines Pflichtangebots an die Inhaber von Beteiligungspapieren der Zielgesellschaft anordnen, wenn dies erforderlich ist, um nach den tatsächlichen Verhältnissen des Einzelfalls eine Gefährdung der Vermögensinteressen der Inhaber von Beteiligungspapieren der Zielgesellschaft zu vermeiden. Sieht die Übernahmekommission von der Anordnung eines Pflichtangebots ab, so kann sie ihre Entscheidung von Bedingungen oder Auflagen abhängig machen; dafür kommen insbesondere das Verbot des Hinzuerwerbs von Anteilen, der Verkauf von Anteilen, das Ruhen von Stimmrechten, die Wahl einer Mehrheit unabhängiger Aufsichtsratsmitglieder oder Berichtspflichten gegenüber der Hauptversammlung beziehungsweise der Übernahmekommission in Betracht. Im Fall eines Aktienerwerbs durch die Anwendung von Abwicklungsinstrumenten, befugnissen oder mechanismen gemäß den §§ 48 ff des Bundesgesetzes über die Sanierung und Abwicklung von Banken kann die Übernahmekommission kein Pflichtangebot anordnen; sie kann aber Auflagen aussprechen.
 (3) Die Übernahmekommission kann in den in Abs. 1 Z 3 bis 6 genannten Fällen diejenigen Auflagen aussprechen, die erforderlich sind, um nach den tatsächlichen Verhältnissen des Einzelfalls eine Gefährdung der Vermögensinteressen der Inhaber von Beteiligungspapieren der Zielgesellschaft zu vermeiden. Als Auflagen kommen insbesondere die in Abs. 2 genannten Maßnahmen in Betracht.
 (4) Bei Entscheidungen nach Abs. 2 und 3 hat die Übernahmekommission insbesondere darauf Bedacht zu nehmen, ob die Möglichkeit, einen beherrschenden Einfluss auf die Zielgesellschaft auszuüben, in zuverlässiger und dauerhafter Weise abgesichert ist, ob der Erwerbsvorgang vorrangig auf die Erlangung eines beherrschenden Einflusses über die Zielgesellschaft gerichtet war, ob der Erwerber oder ein konzernmäßig mit ihm verbundener Rechtsträger eine unmittelbare oder mittelbare Beteiligung an einem Unternehmen mit gleichem oder verwandtem Unternehmensgegenstand hält, ob eine einheitliche Leitung besteht oder angestrebt wird, ob für die Kontrollerlangung eine Prämie im Vergleich zum durchschnittlichen Börsenkurs (§ 26 Abs. 1) bezahlt wurde und ob im Fall des Abs. 1 Z 1 die Beteiligung an der Zielgesellschaft einen wesentlichen Teil des Betriebsvermögens des unmittelbar beherrschenden Rechtsträgers darstellt.
 
@@ -556,6 +556,17 @@ Für diese Verfahren gelten die Bestimmungen der Abs. 2 bis 7.
 
 **Übergangsbestimmungen**
 § 39. Ist am 20. Mai 2006 eine Aktiengesellschaft an einer österreichischen Börse zum amtlichen Handel oder zum geregelten Freiverkehr sowie in einem oder mehreren anderen Mitgliedstaaten der Europäischen Gemeinschaft oder in einem Vertragsstaat des EWR zum Handel auf einem geregelten Markt zugelassen, erfolgten diese Zulassungen gleichzeitig und ist keiner dieser Staaten der Sitzstaat der Gesellschaft, so hat die Übernahmekommission gemeinsam mit den Aufsichtsstellen der anderen betroffenen Mitgliedstaaten binnen vier Wochen festzulegen, welche Aufsichtsstelle für die Beaufsichtigung von öffentlichen Angeboten für diese Zielgesellschaft zuständig ist. Wird innerhalb dieser Frist keine Aufsichtsstelle benannt, so hat die Aktiengesellschaft am ersten Handelstag nach Ablauf dieser Frist mitzuteilen, welche der Aufsichtsstellen zuständig sein soll. Die Festlegung oder Mitteilung ist durch Bekanntmachung im Amtsblatt zur Wiener Zeitung zu veröffentlichen.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40166920","since":"2014-12-30"} -->
+
+**Artikel 1**
+**Umsetzungshinweis**
+(Anm.: aus BGBl. I Nr. 98/2014, zu § 25, BGBl. I Nr. 127/1998)
+Mit diesem Bundesgesetz werden
+- 1. die Richtlinie 2014/59/EU zur Festlegung eines Rahmens für die Sanierung und Abwicklung von Kreditinstituten und Wertpapierfirmen und zur Änderung der Richtlinie 82/891/EWG, der Richtlinien 2001/24/EG, 2002/47/EG, 2004/25/EG, 2005/56/EG, 2007/36/EG, 2011/35/EU, 2012/30/EU und 2013/36/EU sowie der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.6.2014 S. 190, und
+- 2. Artikel 92 der Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.6.2014 S. 349,
+umgesetzt.
 
 ## Art. 4 § 1
 <!-- {"label":"Art. 4 § 1","id":"NOR40022155","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
