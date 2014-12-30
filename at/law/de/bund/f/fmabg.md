@@ -480,7 +480,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 § 27. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40163774","since":"2014-08-01","amended_by":"BGBl. I Nr. 51/2014"} -->
+<!-- {"label":"§ 28","id":"NOR40166906","since":"2014-12-30","amended_by":"BGBl. I Nr. 98/2014"} -->
 
 **In-Kraft-Treten und Vollziehung**
 § 28. (1) Die Bestimmungen der § 2, § 12, § 13, § 15 Abs. 1 Z 1 und Abs. 2 bis 9, § 18, § 19, § 20, § 21, § 22 und § 23 dieses Bundesgesetzes samt Überschriften treten mit 1. April 2002 in Kraft.
@@ -508,6 +508,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 (24) § 26c in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2013 tritt mit 22. Juli 2013 in Kraft. § 22b Abs. 1, § 22c und § 22d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2013 treten mit dem der Kundmachung folgenden Tag in Kraft. § 2 Abs. 1 und 3 und § 19 Abs. 4 und 10 treten mit 1. Jänner 2014 in Kraft und sind auf Geschäftsjahre der FMA anzuwenden, die nach dem 31. Dezember 2013 beginnen. Die Wortfolgen in § 2 Abs. 1 entfallen mit Ablauf des 31. Dezember 2013.
 (25) §§ 13 bis 13b samt Überschriften, § 14 Abs. 4, § 16 Abs. 2a, § 18 Abs. 1 und 2, § 22 Abs. 5, § 22b Abs. 1, § 22c Abs. 1, § 22d Abs. 1 und § 26d in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft.
 (26) § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2014 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(27) § 2 Abs. 1, § 18 Abs. 1 und § 19 Abs. 1, 5 und 5c in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2014 treten mit 1. Jänner 2015 in Kraft.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40020515","since":"2001-08-08"} -->
@@ -518,8 +519,12 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 betraut.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40155656","since":"2013-08-08"} -->
+<!-- {"label":"Art. 1","id":"NOR40166907","since":"2014-12-30"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 184/2013, zu den §§ 13 – 14, 16, 18, 22, 22b – 22d und 26b, BGBl. I Nr. 97/2001)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.6.2013 S. 338, und zur Anpassung des Aufsichtsrechts an die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.6.2013 S. 1, sowie der Umsetzung der Richtlinie 2011/89/EU zur Änderung der Richtlinien 98/78/EG, 2002/87/EG, 2006/48/EG und 2009/138/EG hinsichtlich der zusätzlichen Beaufsichtigung der Finanzunternehmen eines Finanzkonglomerats, ABl. Nr. L 326 vom 8.12.2011 S. 113.
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 98/2014, zu den §§ 2, 18 und 19, BGBl. I Nr. 97/2001)**
+Mit diesem Bundesgesetz werden
+- 1. die Richtlinie 2014/59/EU zur Festlegung eines Rahmens für die Sanierung und Abwicklung von Kreditinstituten und Wertpapierfirmen und zur Änderung der Richtlinie 82/891/EWG, der Richtlinien 2001/24/EG, 2002/47/EG, 2004/25/EG, 2005/56/EG, 2007/36/EG, 2011/35/EU, 2012/30/EU und 2013/36/EU sowie der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.6.2014 S. 190, und
+- 2. Artikel 92 der Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.6.2014 S. 349,
+umgesetzt.
