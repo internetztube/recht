@@ -597,13 +597,13 @@ oder nur mit Geldstrafe bedroht ist.
 (4) Mit dem Eintritt der Verjährung werden auch der Verfall und vorbeugende Maßnahmen unzulässig.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40114231","since":"2010-01-01","amended_by":"BGBl. I Nr. 142/2009"} -->
+<!-- {"label":"§ 58","id":"NOR40166556","since":"2014-12-30","amended_by":"BGBl. I Nr. 101/2014"} -->
 
 **Verlängerung der Verjährungsfrist**
 § 58. (1) Tritt ein zum Tatbild gehörender Erfolg erst ein, nachdem die mit Strafe bedrohte Tätigkeit abgeschlossen worden ist oder das mit Strafe bedrohte Verhalten aufgehört hat, so endet die Verjährungsfrist nicht, bevor sie entweder auch vom Eintritt des Erfolges ab verstrichen ist oder seit dem im § 57 Abs. 2 bezeichneten Zeitpunkt ihr Eineinhalbfaches, mindestens aber drei Jahre abgelaufen sind.
 (2) Begeht der Täter während der Verjährungsfrist neuerlich eine mit Strafe bedrohte Handlung, die auf der gleichen schädlichen Neigung beruht, so tritt die Verjährung nicht ein, bevor auch für diese Tat die Verjährungsfrist abgelaufen ist.
 (3) In die Verjährungsfrist werden nicht eingerechnet:
-- 1. die Zeit, während der nach einer gesetzlichen Vorschrift die Verfolgung nicht eingeleitet oder fortgesetzt werden kann, soweit das Bundes-Verfassungsgesetz in der Fassung von 1929 und Abs. 4 nichts anderes bestimmen;
+- 1. die Zeit, während der nach einer gesetzlichen Vorschrift die Verfolgung nicht eingeleitet oder fortgesetzt werden kann, soweit das Bundes-Verfassungsgesetz, BGBl. Nr. 1/1930, und Abs. 4 nichts anderes bestimmen;
 - 2. die Zeit zwischen der erstmaligen Vernehmung als Beschuldigter, der erstmaligen Androhung oder Ausübung von Zwang gegen den Täter wegen der Tat (§§ 93 Abs. 1, 105 Abs. 1 StPO), der ersten staatsanwaltlichen Anordnung oder Antragstellung auf Durchführung oder Bewilligung von im 8. Hauptstück der StPO geregelten Ermittlungsmaßnahmen und Beweisaufnahmen zur Aufklärung des gegen den Täter gerichteten Verdachts, der Anordnung der Fahndung oder Festnahme, des Antrags auf Verhängung der Untersuchungshaft oder der Einbringung der Anklage und der rechtskräftigen Beendigung des Verfahrens;
 - 3. die Zeit bis zur Vollendung des 28. Lebensjahres des Opfers einer strafbaren Handlung gegen Leib und Leben, gegen die Freiheit oder gegen die sexuelle Integrität und Selbstbestimmung, wenn das Opfer zur Zeit der Tatbegehung minderjährig war;
 - 4. die Probezeit nach § 203 Abs. 1 StPO, die Fristen zur Zahlung eines Geldbetrages samt allfälliger Schadensgutmachung und zur Erbringung gemeinnütziger Leistungen samt allfälligem Tatfolgenausgleich (§§ 200 Abs. 2 und 3, 201 Abs. 1 und 3 StPO), sowie die Zeit von der Stellung eines Ersuchens der Staatsanwaltschaft gemäß § 204 Abs. 3 StPO bis zur Mitteilung des Konfliktreglers über die Ausgleichsvereinbarungen und ihre Erfüllung (§ 204 Abs. 4 StPO).
@@ -2958,14 +2958,14 @@ bereitstellt oder sammelt.
 (2) Der Täter ist nur auf Verlangen oder mit Ermächtigung zu verfolgen, wenn die im Rausch begangene mit Strafe bedrohte Handlung nur auf Verlangen, auf Antrag oder mit Ermächtigung zu verfolgen ist.
 
 ## § 288
-<!-- {"label":"§ 288","id":"NOR40093009","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 288","id":"NOR40166560","since":"2014-12-30","amended_by":"BGBl. I Nr. 101/2014"} -->
 
 **Einundzwanzigster Abschnitt**
 **Strafbare Handlungen gegen die Rechtspflege**
 **Falsche Beweisaussage**
 § 288. (1) Wer vor Gericht als Zeuge oder, soweit er nicht zugleich Partei ist, als Auskunftsperson bei seiner förmlichen Vernehmung zur Sache falsch aussagt oder als Sachverständiger einen falschen Befund oder ein falsches Gutachten erstattet, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (2) Wer vor Gericht eine falsche Beweisaussage (Abs. 1) unter Eid ablegt oder mit einem Eid bekräftigt oder sonst einen in den Gesetzen vorgesehenen Eid vor Gericht falsch schwört, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. Einem Eid steht die Berufung auf einen früher abgelegten Eid und bei Personen, die von der Pflicht zur Eidesleistung befreit sind, die anstelle des Eides vorgesehene Beteuerung gleich.
-(3) Nach den Abs. 1 und 2 ist auch zu bestrafen, wer eine der dort genannten Handlungen im Verfahren vor einem nach Art. 53 des Bundes-Verfassungsgesetzes in der Fassung von 1929 eingesetzten Ausschuß oder einer Disziplinarbehörde des Bundes, eines Landes oder einer Gemeinde begeht.
+(3) Nach den Abs. 1 und 2 ist auch zu bestrafen, wer eine der dort genannten Handlungen im Verfahren vor einem Untersuchungsausschuss des Nationalrates oder einer Disziplinarbehörde des Bundes, eines Landes oder einer Gemeinde begeht.
 (4) Nach Abs. 1 ist auch zu bestrafen, wer als Zeuge oder Sachverständiger eine der dort genannten Handlungen in einem Ermittlungsverfahren nach der Strafprozessordnung vor Kriminalpolizei oder Staatsanwaltschaft begeht.
 
 ## § 289
@@ -3012,11 +3012,11 @@ bereitstellt oder sammelt.
 § 292b. Wegen falschen Vermögensverzeichnisses (§ 292a) ist nicht zu bestrafen, wer freiwillig und bevor die Behörde (§ 151 Abs. 3) von seinem Verschulden erfahren hat, die falschen Angaben richtigstellt oder die unvollständigen ergänzt, sofern nicht bereits die Befriedigung eines Gläubigers vereitelt oder geschmälert wurde.
 
 ## § 293
-<!-- {"label":"§ 293","id":"NOR40114233","since":"2010-01-01","amended_by":"BGBl. I Nr. 142/2009"} -->
+<!-- {"label":"§ 293","id":"NOR40166561","since":"2014-12-30","amended_by":"BGBl. I Nr. 101/2014"} -->
 
 **Fälschung eines Beweismittels**
-§ 293. (1) Wer ein falsches Beweismittel herstellt oder ein echtes Beweismittel verfälscht, ist, wenn er mit dem Vorsatz handelt, daß das Beweismittel in einem gerichtlichen oder verwaltungsbehördlichen Verfahren oder in einem Ermittlungsverfahren nach der Strafprozessordnung gebraucht werde, mit Freiheitsstrafe bis zu einem Jahr zu bestrafen, wenn die Tat nicht nach den §§ 223, 224, 225 oder 230 mit Strafe bedroht ist.
-(2) Ebenso ist zu bestrafen, wer ein falsches oder verfälschtes Beweismittel in einem gerichtlichen oder verwaltungsbehördlichen Verfahren oder in einem Ermittlungsverfahren nach der Strafprozessordnung gebraucht.
+§ 293. (1) Wer ein falsches Beweismittel herstellt oder ein echtes Beweismittel verfälscht, ist, wenn er mit dem Vorsatz handelt, daß das Beweismittel in einem gerichtlichen oder verwaltungsbehördlichen Verfahren, in einem Ermittlungsverfahren nach der Strafprozessordnung oder im Verfahren vor einem Untersuchungsausschuss des Nationalrates gebraucht werde, mit Freiheitsstrafe bis zu einem Jahr zu bestrafen, wenn die Tat nicht nach den §§ 223, 224, 225 oder 230 mit Strafe bedroht ist.
+(2) Ebenso ist zu bestrafen, wer ein falsches oder verfälschtes Beweismittel in einem gerichtlichen oder verwaltungsbehördlichen Verfahren, in einem Ermittlungsverfahren nach der Strafprozessordnung oder im Verfahren vor einem Untersuchungsausschuss des Nationalrates gebraucht.
 
 ## § 294
 <!-- {"label":"§ 294","id":"NOR12029843","since":"1975-01-01"} -->
@@ -3157,12 +3157,12 @@ bereitstellt oder sammelt.
 (3) Wer die Tat in Bezug auf einen 3 000 Euro übersteigenden Vorteil begeht, ist mit Freiheitsstrafe bis zu drei Jahren, übersteigt der Vorteil jedoch 50 000 Euro mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 
 ## § 310
-<!-- {"label":"§ 310","id":"NOR12040607","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
+<!-- {"label":"§ 310","id":"NOR40166562","since":"2014-12-30","amended_by":"BGBl. I Nr. 101/2014"} -->
 
 **Verletzung des Amtsgeheimnisses**
 § 310. (1) Ein Beamter oder ehemaliger Beamter, der ein ihm ausschließlich kraft seines Amtes anvertrautes oder zugänglich gewordenes Geheimnis offenbart oder verwertet, dessen Offenbarung oder Verwertung geeignet ist, ein öffentliches oder ein berechtigtes privates Interesse zu verletzen, ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(2) Ebenso ist zu bestrafen, wer als Mitglied eines Ausschusses gemäß Art. 53 B-VG bzw. eines nach Art. 52a B-VG eingesetzten ständigen Unterausschusses oder als zur Anwesenheit bei deren Verhandlungen Berechtigter ein ihm in vertraulicher Sitzung zugänglich gewordenes Geheimnis offenbart oder verwertet, dessen Offenbarung oder Verwertung geeignet ist, ein öffentliches oder ein berechtigtes privates Interesse zu verletzen.
-(2a) Ebenso ist zu bestrafen, wer - sei es auch nach seinem Ausscheiden aus dem Amt oder Dienstverhältnis - als Organwalter oder Bediensteter des Europäischen Polizeiamtes (Europol), als Verbindungsbeamter oder als zur Geheimhaltung besonders Verpflichteter (Art. 32 Abs. 2 des Europol-Übereinkommens, BGBl. III Nr. 123/1998) eine Tatsache oder Angelegenheit offenbart oder verwertet, die ihm ausschließlich kraft seines Amtes oder seiner Tätigkeit zugänglich geworden ist und deren Offenbarung oder Verwertung geeignet ist, ein öffentliches oder ein berechtigtes privates Interesse zu verletzen.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 101/2014)
+(2a) Ebenso ist zu bestrafen, wer sei es auch nach seinem Ausscheiden aus dem Amt oder Dienstverhältnis als Organwalter oder Bediensteter des Europäischen Polizeiamtes (Europol), als Verbindungsbeamter oder als zur Geheimhaltung besonders Verpflichteter (Art. 32 Abs. 2 des Europol-Übereinkommens, BGBl. III Nr. 123/1998) eine Tatsache oder Angelegenheit offenbart oder verwertet, die ihm ausschließlich kraft seines Amtes oder seiner Tätigkeit zugänglich geworden ist und deren Offenbarung oder Verwertung geeignet ist, ein öffentliches oder ein berechtigtes privates Interesse zu verletzen.
 (3) Offenbart der Täter ein Amtsgeheimnis, das verfassungsgefährdende Tatsachen (§ 252 Abs. 3) betrifft, so ist er nur zu bestrafen, wenn er in der Absicht handelt, private Interessen zu verletzen oder der Republik Österreich einen Nachteil zuzufügen. Die irrtümliche Annahme verfassungsgefährdender Tatsachen befreit den Täter nicht von Strafe.
 
 ## § 311
@@ -3310,7 +3310,7 @@ C. Die durch lit. A dieses Artikels geänderten Strafbestimmungen sind in Strafs
 (2) Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR40152333","since":"2013-07-12"} -->
+<!-- {"label":"Art. 3","id":"NOR40166583","since":"2014-12-30"} -->
 
 **Artikel 3**
 **Umsetzung von Richtlinien der Europäischen Union**
