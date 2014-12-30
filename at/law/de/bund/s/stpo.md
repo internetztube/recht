@@ -4444,7 +4444,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 § 513. Bei den Erhebungen im Gnadenverfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sinngemäß anzuwenden. Dem Verurteilten ist auf Verlangen Einsicht in die Ergebnisse der Erhebungen zu gewähren.
 
 ## § 514
-<!-- {"label":"§ 514","id":"NOR40166311","since":"2014-12-17","amended_by":"BGBl. I Nr. 92/2014"} -->
+<!-- {"label":"§ 514","id":"NOR40167136","since":"2014-12-30","amended_by":"BGBl. I Nr. 106/2014"} -->
 
 **6. TEIL**
 **Schlussbestimmungen**
@@ -4477,6 +4477,8 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 (24) Die §§ 18, 20a Abs. 1 Z 6, 50, 52 Abs. 1, 56, 66 Abs. 1 Z 5, 106 Abs. 1, Abs. 3 und Abs. 5, 107 Abs. 1, 126 Abs. 2a und 2b, 164 Abs. 1, 171 Abs. 3 und Abs. 4, 198 Abs. 3, 381 Abs. 6 und § 393 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2013 treten mit 1. Jänner 2014 in Kraft.
 (25) § 76 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 tritt mit 1. November 2014, die §§ 1 Abs. 2 und 3, 2 Abs. 1, 26 Abs. 2, 31 Abs. 1, 32 Abs. 1 und 1a, 37 Abs. 2, 41 Abs. 1 bis 3, 42 Abs. 2 und 3, 48 Abs. 1 und 2, 91 Abs. 2, 100 Abs. 3a, 104 Abs. 1, 108 Abs. 2, 108a, 110 Abs. 1 und 3, 115 Abs. 1, 126 Abs. 3, 4 und 5, 175 Abs. 5, 178 Abs. 3, 194 Abs. 2, 204 Abs. 1 und 3, 205 Abs. 2 und 5, 222 Abs. 3, 232 Abs. 2, 249 Abs. 3, 266 Abs. 1, 393 Abs. 1a, 393a Abs. 1, 395 Abs. 5, 438, 451 Abs. 1, 489 Abs. 1 und 491 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 treten mit 1. Jänner 2015 in Kraft. § 75 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 tritt mit 31. Oktober 2014 außer Kraft.
 (26) §§ 285j, 294 Abs. 4, 467 Abs. 5 und 470 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2014 treten mit 1. Jänner 2015 in Kraft.
+(26) § 155 Abs. 1 Z 3 und § 157 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2014 treten mit 1. Jänner 2015 in Kraft.
+(26) § 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2014 tritt mit 1. Jänner 2015 in Kraft.
 
 ## § 515
 <!-- {"label":"§ 515","id":"NOR40050676","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
