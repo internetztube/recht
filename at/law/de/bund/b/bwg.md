@@ -2635,10 +2635,11 @@ berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die d
 (10) Kredit- und Finanzinstitute im Sinne der §§ 9 Abs. 1, 11 oder 13, die in Österreich über eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs tätig werden, dürfen ihre Firma unbeschadet der Abs. 1 bis 9 führen; wenn sie ihre Firma in einer in die deutsche Sprache übersetzten Fassung führen, so ist die Firma in der Originalsprache beizufügen.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40163747","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
+<!-- {"label":"§ 95","id":"NOR40166936","since":"2014-12-30","amended_by":"BGBl. I Nr. 98/2014"} -->
 
 **XXI. Sparvereine und Werkssparkassen**
 § 95. (1) Vereine im Sinne des Vereinsgesetzes 2002 (VerG), BGBl. I Nr. 66/2002, und des Vereinspatentes 1852 dürfen unbeschadet der Bestimmung des Abs. 2 keine Bankgeschäfte betreiben. Sparvereine dürfen von ihren Mitgliedern Gelder nur dann annehmen, wenn diese auf Rechnung der Sparvereinsmitglieder bei einem Kreditinstitut unverzüglich angelegt werden. Die Identifizierung der Sparvereinsmitglieder kann gemäß § 40 Abs. 2 durch ein Organ des Vereins erfolgen.
+(1a) Abweichend von Abs. 1 kann die FMA durch Verordnung festlegen, dass geringere Maßnahmen als die in § 40 Abs. 2 festgelegten Pflichten in Bezug auf die Festellung und Überprüfung der Identität der Mitglieder von Sparvereinen angewendet werden können, wenn die FMA aufgrund einer von ihr durchgeführten Risikoanalyse zu dem Ergebnis kommt, dass Sparvereine als Kunden von Kreditinstituten ein geringes Risiko der Geldwäscherei und Terrorismusfinanzierung darstellen; die FMA hat im Rahmen einer solchen Verordnung sicherzustellen, dass die geringeren Maßnahmen nur vorbehaltlich einer Beurteilung des Kreditinstituts als geringes Risiko der Geldwäscherei und Terrorismusfinanzierung und nur in Bezug auf jene Sparvereinsmitglieder angewendet werden dürfen, deren jährliche Sparsumme jeweils nicht den Betrag von 1 500 Euro übersteigt.
 (2) Vereine, deren Bestand sich auf das Vereinspatent 1852 gründet und die bei Inkrafttreten dieses Bundesgesetzes nach den bisherigen gesetzlichen Bestimmungen und ihren Statuten Bankgeschäfte betreiben durften, dürfen diese Geschäfte abweichend von der Bestimmung des Abs. 1 weiter betreiben. Auf diese Vereine sind die für Kreditgenossenschaften geltenden Bestimmungen dieses Bundesgesetzes anzuwenden.
 (3) Besondere im Rahmen eines Unternehmens geschaffene Spareinrichtungen, die Einlagen eigener Arbeitnehmer entgegennehmen und aus denen der Unternehmer als solcher verpflichtet ist (Werkssparkasse), sind verboten. Unternehmer dürfen von ihren Arbeitnehmern Gelder nur annehmen, wenn diese Gelder im Namen und auf Rechnung der einzelnen Arbeitnehmer bei einem Kreditinstitut unverzüglich angelegt werden.
 (4) Der Betrieb des Einlagengeschäftes ist verboten, wenn der überwiegende Teil der Einleger einen Rechtsanspruch darauf hat, daß ihm aus diesen Einlagen Darlehen gewährt oder Gegenstände auf Kredit verschafft werden (Zwecksparunternehmen); das gilt nicht für Bausparkassen hinsichtlich des von ihnen betriebenen Bauspargeschäftes.
@@ -3277,7 +3278,7 @@ Haben die zuständigen Behörden eines Mitgliedstaats eine mit diesem Absatz ver
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40163754","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
+<!-- {"label":"§ 107","id":"NOR40166939","since":"2014-12-30","amended_by":"BGBl. I Nr. 98/2014"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3375,6 +3376,7 @@ Haben die zuständigen Behörden eines Mitgliedstaats eine mit diesem Absatz ver
 (81) § 98 Abs. 1, § 98 Abs. 5 und § 99d Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft.
 (82) § 41 Abs. 6 tritt mit Ablauf des 28. Februar 2014 außer Kraft.
 (83) § 30 Abs. 4 Z 3 in der Fassung des BGBl. I Nr. 59/2014 tritt mit 1. Jänner 2014 in Kraft. § 5 Abs. 1 Z 9a, § 5 Abs. 4, § 28a Abs. 5 Z 5 und § 103q Z 10a in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2014 treten mit 1. Juli 2014 in Kraft.
+(84) § 3 Abs. 2, Abs. 2a, Abs. 4a und Abs. 7 lit. c, § 9 Abs. 7, § 15 Abs. 1, § 27a, § 30a Abs. 5, 5a, 6, 8 und 10, § 57 Abs. 5, § 63 Abs. 4 Z 2, § 69a Abs. 1, Abs. 2 und Abs. 4a, § 70 Abs. 4, Abs. 4b Z 2, Abs. 4c und Abs. 4d Z 2, § 73a, § 74 Abs. 4, § 82 Abs. 7, § 98 Abs. 5 Z 3 und § 103q Z 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2014 treten mit 1. Jänner 2015 in Kraft. Das Inhaltsverzeichnis hinsichtlich der §§ 71a und § 71b, sowie die §§ 22 Abs. 1 Z 3, 71a samt Überschrift und 71b treten mit Ablauf des 31. Dezember 2014 außer Kraft.
 ______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
@@ -3392,11 +3394,15 @@ ______________
 - 6. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40156219","since":"2013-08-08"} -->
+<!-- {"label":"Art. 1","id":"NOR40166940","since":"2014-12-30"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 184/2013, zu den §§ 1a – 6, 8 – 11, 13, 15 – 18, 20 – 21b, 22, 22a, 23 – 24a, 25 – 29, 30 – 30d, 39, 39c – 40, 42, 43, 57, 59 – 63, 64 – 65a, 69 – 75, 77 – 77c, 79, 81, 93, 98, 99, 99c – 99g, 101a 103, 103q, 105 und Anlage 4 – 6, BGBl. Nr. 532/1993)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.6.2013 S. 338, und zur Anpassung des Aufsichtsrechts an die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.6.2013 S. 1, sowie der Umsetzung der Richtlinie 2011/89/EU zur Änderung der Richtlinien 98/78/EG, 2002/87/EG, 2006/48/EG und 2009/138/EG hinsichtlich der zusätzlichen Beaufsichtigung der Finanzunternehmen eines Finanzkonglomerats, ABl. Nr. L 326 vom 8.12.2011 S. 113.
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 98/2014, zu den §§ 3, 9, 15, 22, 27a, 30a, 57, 63, 69a, 70, 73a, 74, 82, 95, 98 und 103q, BGBl. Nr. 532/1993)**
+Mit diesem Bundesgesetz werden
+- 1. die Richtlinie 2014/59/EU zur Festlegung eines Rahmens für die Sanierung und Abwicklung von Kreditinstituten und Wertpapierfirmen und zur Änderung der Richtlinie 82/891/EWG, der Richtlinien 2001/24/EG, 2002/47/EG, 2004/25/EG, 2005/56/EG, 2007/36/EG, 2011/35/EU, 2012/30/EU und 2013/36/EU sowie der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.6.2014 S. 190, und
+- 2. Artikel 92 der Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.6.2014 S. 349,
+umgesetzt.
 
 ## Art. 6 § 1
 <!-- {"label":"Art. 6 § 1","id":"NOR12160752","since":"1999-03-27"} -->
