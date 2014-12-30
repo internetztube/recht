@@ -844,7 +844,7 @@ Es dürfen nur solche Handlungen vorgenommen oder Anordnungen und Entscheidungen
 - 2. zwischen einem Landesvolksanwalt und der Landesregierung oder einem Mitglied der Landesregierung über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Landesvolksanwalts regeln (Art. 148i Abs. 2 B-VG).
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40189036","since":"2014-12-17","amended_by":"BGBl. I Nr. 24/2017"} -->
+<!-- {"label":"§ 94","id":"NOR40189037","since":"2014-12-30","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 **3. Teil**
 **Schlussbestimmungen**
@@ -886,7 +886,9 @@ Es dürfen nur solche Handlungen vorgenommen oder Anordnungen und Entscheidungen
 (28) § 5h Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 tritt am 1. Jänner 2015 in Kraft und ist auch auf Personen anzuwenden, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits Ruhe(Versorgungs)bezüge nach den §§ 5b bis 5g dieses Bundesgesetzes bezogen haben.
 (29) In der Fassung des Bundesgesetzes BGBl. I Nr. 92/2014 treten in bzw. außer Kraft:
 - 1. die Überschrift zu Abschnitt I des 2. Hauptstückes des 2. Teiles, § 67 Abs. 3 und 4, § 68 Abs. 1, § 71a Abs. 1 und 4, § 82 Abs. 1 zweiter Satz und § 83 Abs. 3 mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes;
-- 2. § 7 Abs. 2, § 11, § 12 Abs. 2 und 5, § 17 Abs. 1 und 2, § 18, § 19 Abs. 3 bis 5, § 20 Abs. 1a bis 5, § 20a, § 31, § 35 Abs. 1, § 57 Abs. 2 bis 4, § 57a, § 58 Abs. 1 letzter Satz, § 62 Abs. 3 bis 5, § 62a, § 63 Abs. 1 letzter Satz und § 66 Z 1 letzter Satz mit 1. Jänner 2015.
+- 2. § 11, § 12 Abs. 2 und 5, § 17 Abs. 1, § 18, § 19 Abs. 3 bis 5, § 20 Abs. 1a bis 5, § 20a, § 31, § 35 Abs. 1, § 57 Abs. 2 bis 4, § 57a, § 58 Abs. 1 letzter Satz, § 62a, § 63 Abs. 1 letzter Satz und § 66 Z 1 letzter Satz mit 1. Jänner 2015.
+Art. 1 Z 1, Z 1e und Z 4a dieses Bundesgesetzes entfallen, § 7 Abs. 2, § 17 Abs. 2 und § 62 Abs. 3 bis 5 treten also nicht in Kraft.
+(30) § 7 Abs. 2, § 17 Abs. 2 und 3, § 17a Z 2, § 24 Abs. 4 bis 7, Abschnitt E samt Überschrift, die Abschnittsbezeichnungen der Abschnitte F bis M des 2. Hauptstückes des 2. Teils, § 61b, § 62 Abs. 2 und § 66 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2014 treten mit 1. Jänner 2015 in Kraft.
 
 ## § 94a
 <!-- {"label":"§ 94a","id":"NOR40139463","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
