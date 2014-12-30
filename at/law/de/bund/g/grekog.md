@@ -213,7 +213,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (3) Die im Abs. 2 genannten und die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes auf Grund zwischenstaatlicher Vereinbarungen bestehenden Grenzübergänge sind, soweit dies gemäß § 5 in Betracht kommt, innerhalb von zwei Jahren ab dem Inkrafttreten dieses Bundesgesetzes mit den hiefür vorgesehenen Tafeln zu kennzeichnen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40149071","since":"2013-04-18","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 18","id":"NOR40166520","since":"2014-12-30","amended_by":"BGBl. I Nr. 104/2014"} -->
 
 **Inkrafttreten**
 § 18. (1) Dieses Bundesgesetz tritt am 1. September 1996 in Kraft.
@@ -225,6 +225,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (5) § 12 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 114/2007 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (6) § 3 Abs. 1, 3 und 4, § 8 Abs. 1, 2 und 3, § 9 Abs. 2, § 13 Abs. 4 sowie § 16 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 (7) Die §§ 1 Abs. 1 bis 4 und 6, 3 Abs. 1 bis 4 und 6, 4 Abs. 1, 5 Abs. 1 und 2, 6 Abs. 1 und 2, 7 Abs. 2 und 3, 8 Abs. 1, 9 Abs. 2 und 3, 10 Abs. 3, 11 Abs. 2 und 3, 12, 12a samt Überschrift, 13 Abs. 1 und 2, 14 Abs. 1, 15 Abs. 1 und 2, 16 Abs. 1 Z 6 und § 21 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2013 treten mit 1. Jänner 2014 in Kraft. Die §§ 1 Abs. 5, 6 Abs. 3, 8 Abs. 2, 9 Abs. 2 und 13 Abs. 4 sowie 15 Abs. 2 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 68/2013 treten mit Ablauf des 31. Dezember 2013 außer Kraft.
+(8) § 12a Abs. 1a und 6 sowie § 16 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2014 treten mit 1. Jänner 2015 in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12065631","since":"1996-09-01"} -->
@@ -241,12 +242,12 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 2. das Bundesgesetz betreffend die Übertragung der durch Sicherheitsorgane zu versehenden Grenzüberwachung und Grenzkontrolle auf Zollorgane, BGBl. Nr. 220/1967.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40149072","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 21","id":"NOR40166521","since":"2014-12-30","amended_by":"BGBl. I Nr. 104/2014"} -->
 
 **Vollziehung**
 § 21. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. soweit Angelegenheiten der Betrauung von Zollorganen berührt werden, der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen;
-- 2. soweit Angelegenheiten des Völkerrechtes oder internationale Gepflogenheiten berührt werden, der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten;
+- 2. soweit Angelegenheiten des Völkerrechtes oder internationale Gepflogenheiten berührt werden, der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Europa, Integration und Äußeres;
 - 3. soweit Angelegenheiten der militärischen Landesverteidigung berührt werden, der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Landesverteidigung und Sport;
 - 4. soweit auf das an der Eröffnung oder Schließung einer Grenzübergangsstelle im Eisenbahn-, Schiffs- oder Luftverkehr bestehende öffentliche Interesse Bedacht zu nehmen ist, der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister Verkehr, Innovation und Technologie;
 - 5. in Angelegenheiten der Durchlieferung der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Justiz;
