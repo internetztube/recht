@@ -109,7 +109,7 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40161374","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"§ 14","id":"NOR40166763","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -177,8 +177,8 @@ Tarifpost
 (5) Der Eingabengebühr unterliegen nicht
 - 1. Eingaben an die Gerichte nach Maßgabe der folgenden Bestimmungen:
   - a) Eingaben in Justizverwaltungsangelegenheiten sind nur dann von der Eingabengebühr befreit, wenn hiefür eine Justizverwaltungsgebühr vorgesehen ist;
-  - b) von der Befreiung ausgenommen sind Eingaben an die Verwaltungsgerichte der Länder, das Bundesverwaltungsgericht und das Bundesfinanzgericht im Sinne des Art. 129 B-VG; für Eingaben einschließlich Beilagen an das Bundesverwaltungsgericht kann die Bundesregierung durch Verordnung Pauschalgebühren, den Zeitpunkt des Entstehens der Gebührenschuld und die Art der Entrichtung der Pauschalgebühren festlegen;
-- 2. Gesuche um Erteilung von Unterstützungen und
+  - b) von der Befreiung ausgenommen sind Eingaben an die Verwaltungsgerichte der Länder, das Bundesverwaltungsgericht und das Bundesfinanzgericht im Sinne des Art. 129 B-VG; der Bundesminister für Finanzen wird ermächtigt, für Eingaben einschließlich Beilagen an das Bundesverwaltungsgericht sowie an die Verwaltungsgerichte der Länder durch Verordnung Pauschalgebühren festzulegen, sowie den Zeitpunkt des Entstehens der Gebührenschuld und die Art der Entrichtung der Pauschalgebühren zu regeln;
+  - 2. Gesuche um Erteilung von Unterstützungen und
 sonstige Eingaben im öffentlichen Fürsorgewesen;
 - 3. Gesuche um die Verleihung eines Stipendiums sowie Eingaben in Unterrichtsangelegenheiten (einschließlich Begründung und Beendigung des Schulverhältnisses) und in Prüfungsangelegenheiten öffentlicher oder mit dem Öffentlichkeitsrecht ausgestatteter Schulen, der Schulen im Sinne des Gesundheits- und Krankenpflegegesetzes, des Bundesgesetzes über die Regelung des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste, sowie der Akademien im Sinne des Bundesgesetzes über die Regelung der gehobenen medizinisch-technischen Dienste und der Hebammenakademien im Sinne des Hebammengesetzes, mit Ausnahme von Eingaben im Verfahren betreffend Eignungserklärung von Unterrichtsmitteln, Externistenprüfungen, Nostrifikation ausländischer Zeugnisse und Ersatzbestätigungen für verlorene Zeugnisse;
 - 4. Eingaben an Verwaltungsbehörden, außer an Zollbehörden in den Fällen der Z 4a, und an die Verwaltungsgerichte der Länder, das Bundesverwaltungsgericht und das Bundesfinanzgericht in Abgabensachen;
@@ -547,7 +547,7 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 32. Sind die Gebühren bescheidmäßig festzusetzen, so kann das Finanzamt nach der bei ihm erfolgten Gebührenanzeige auf Grund eines Antrages und nach Rechtsmittelverzicht des Gebührenschuldners den Bescheid mündlich erlassen; die Gebühr wird mit der Bekanntgabe des Bescheides fällig.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40143951","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 33","id":"NOR40166764","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 § 33. Tarif der Gebühren für Rechtsgeschäfte.
 Tarifpost
@@ -650,7 +650,7 @@ Tarifpost 21
 (1) Zessionen oder Abtretungen von Schuldforderungen oder anderen Rechten vom Entgelt . 0,8 v.H.
 (2) Der Gebühr unterliegen nicht:
 - 1. Zessionen an Gebietskörperschaften zur Sicherung rückständiger öffentlicher Abgaben;
-- 2. Zessionen von Forderungen zwischen Kreditinstituten, der Oesterreichischen Nationalbank und den Bausparkassen sowie Zessionen von Forderungen gegen Gebietskörperschaften zwischen den genannten Instituten einerseits und Versicherungsunternehmen oder Pensionskassen im Sinne des Pensionskassengesetzes andererseits;
+- 2. Zessionen von Forderungen zwischen Kreditinstituten, der Oesterreichischen Nationalbank und den Bausparkassen sowie Zessionen von Forderungen gegen Gebietskörperschaften zwischen den genannten Instituten einerseits und Versicherungsunternehmen oder Pensionskassen im Sinne des Pensionskassengesetzes andererseits; den Kreditinstituten stehen ausländische Kreditinstitute und Finanzinstitute gleich, die zur Erbringung von Bankgeschäften im Sinne des § 1 Abs. 1 BWG berechtigt sind.
 - 3. Zessionen von Forderungen zur Erfüllung eines Factoringvertrages;
 - 4. Zessionen der Exporteure von Forderungen aus Ausfuhrgeschäften, soweit dafür der Bundesminister für Finanzen namens des Bundes eine Haftung nach dem Ausfuhrförderungsgesetz 1981 übernommen hat;
 - 5. Zessionen von Forderungen, für die der Bundesminister für Finanzen namens des Bundes eine Haftung nach dem Ausfuhrförderungsgesetz 1981 übernommen hat, an den Bund nach Eintritt eines Haftungsfalles;
@@ -700,7 +700,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 (6) Schriften, die unmittelbar durch die Geburt eines Kindes veranlasst sind (insbesondere Geburtsurkunde, Staatsbürgerschaftsnachweis, Reisedokument), sofern sie innerhalb von zwei Jahren ab der Geburt ausgestellt werden, sind von den Stempelgebühren und den Verwaltungsabgaben des Bundes befreit; dies gilt auch für jene ausländischen Schriften, die in diesem Zusammenhang zum amtlichen Gebrauch vorgelegt werden. Die Befreiung ist auf Schriften gemäß § 14 Tarifpost 2 Abs. 1 Z 3 sowie auf Reisedokumente gemäß § 14 Tarifpost 9 Abs. 1 Z 4 und 4a nicht anzuwenden. Den Städten mit eigenem Statut (einschließlich Wien) sowie den Gemeinden Leoben und Schwechat steht für die Ausstellung von gebührenfreien Reisedokumenten und Aufenthaltstiteln ein Pauschalbetrag zu, der für die Städte mit eigenem Statut 0,12 Euro jährlich je Einwohner und für die Gemeinden Leoben und Schwechat 0,20 Euro jährlich je Einwohner (§ 9 Abs. 9 des Finanzausgleichsgesetzes 2008, BGBl. I Nr. 103/2007, in der jeweils geltenden Fassung) beträgt.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40161371","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"§ 37","id":"NOR40166765","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 § 37. (1) § 14 TP 6 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 tritt am 1. September 1997 in Kraft.
 (2) Die festen Gebührensätze, § 2 Z 3, § 4, § 5 Abs. 2, § 14 Tarifpost 1 Abs. 1 Z 1 und Abs. 3, Tarifpost 6 Abs. 3, Tarifpost 6 Abs. 5 Z 3, Z 4, Z 4a, Z 8, Z 14, Z 17, Z 19, Tarifpost 11 und Tarifpost 14 Abs. 2 Z 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997, treten mit 1. Dezember 1997 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 30. November 1997 verwirklicht werden. § 14 Tarifpost 1 Abs. 4 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 130/1997 ist auf Sachverhalte anzuwenden, die vor dem 1. Dezember 1997 verwirklicht wurden. Abweichend vom ersten Satz treten die Gebührensätze des § 14 Tarifpost 15 (Anm.: idF BGBl. I Nr. 103/1997) mit 1. März 1998 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 28. Februar 1998 verwirklicht werden. § 14 Tarifpost 6 Abs. 5 Z 22 tritt mit 1. März 1998 in Kraft und ersetzt Art. IV Z 1 des Bundesgesetzes, mit dem das Kraftfahrgesetz 1967 (19. KFG-Novelle), die 4. Kraftfahrgesetz-Novelle und das Gebührengesetz 1957 geändert werden, BGBl. I Nr. 103/1997.
@@ -745,6 +745,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 § 33 Tarifpost 5 Abs. 5 Z 3 in der Fassung des Bundesgesetzes BGBI. I Nr. 112/2012 tritt mit 1. Jänner 2013 in Kraft und ist auf alle Bestandverträge anzuwenden, die nach dem 31. Dezember 2012 abgeschlossen werden.
 (32) § 14 Tarifpost 6 Abs. 5 Z 1, 4 und 4a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2013, tritt mit 1. Jänner 2014 in Kraft. § 14 Tarifpost 10 Abs. 1 Z 4 und Z 6 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 70/2013 tritt mit 1. Jänner 2014 außer Kraft und ist letztmalig auf alle Sachverhalte anzuwenden, für die die Gebührenschuld vor dem 1. Jänner 2014 entsteht.
 (33) § 14 Tarifpost 2 Abs. 1 Z 3 lit. b und c in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014 tritt mit 1. August 2013 in Kraft und ist auf alle Sachverhalte anzuwenden, für die die Gebührenschuld nach dem 31. Juli 2013 entstanden ist.
+(34) § 14 Tarifpost 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2014 tritt mit 1. Jänner 2015 in Kraft und ist auf alle Anträge anzuwenden, die nach dem 31. Dezember 2014 eingebracht werden. § 14 Tarifpost 8 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 105/2014 ist auf die Erteilung jener Einreisetitel anzuwenden, für die ein Ansuchen auf Erteilung vor dem 1. Jänner 2015 eingebracht wird.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12042983","since":"1957-12-20"} -->
