@@ -81,17 +81,20 @@ language_status: "official"
 § 10. Auf Verfahren zur Registrierung von Ratingagenturen, bei denen der Registrierungsantrag bis zum 7. September 2010 bei den zuständigen Behörden des Herkunftsmitgliedstaats oder dem betreffenden Kollegium eingegangen ist und die nicht nach Art. 40a Abs. 1 der EG-Verordnung an ESMA abzugeben sind, findet dieses Gesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2010 Anwendung.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40149163","since":"2013-04-18","amended_by":"BGBl. I Nr. 70/2013"} -->
+<!-- {"label":"§ 11","id":"NOR40166946","since":"2014-12-30","amended_by":"BGBl. I Nr. 98/2014"} -->
 
 **Inkrafttreten**
 § 11. (1) § 5 Abs. 1 und 2 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Mai 2012 in Kraft.
 (2) § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2013 tritt mit 1. Jänner 2014 in Kraft.
+(3) § 1 Abs. 1, § 2 dritter Satz, § 3 Abs. 1 dritter Satz und § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2014 treten am 1. Jänner 2015 in Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40135170","since":"2011-12-29"} -->
+<!-- {"label":"Art. 1","id":"NOR40166941","since":"2014-12-30"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 145/2011, zu den §§ 0 bis 7 und 10, BGBl. I Nr. 68/2010)**
-Dieses Bundesgesetz dient der Umsetzung der
-- 1. Richtlinie 2010/76/EU zur Änderung der Richtlinien 2006/48/EG, 2006/49/EG im Hinblick auf die Eigenkapitalanforderungen für Handelsbuch und Wiederverbriefungen und im Hinblick auf die aufsichtliche Überprüfung der Vergütungspolitik (ABl. Nr. L 329/ vom 14.12.2010, S. 3) sowie
-- 2. Richtlinie 2010/78/EU zur Änderung der Richtlinien 98/26/EG, 2002/87/EG, 2003/6/EG, 2003/41/EG, 2003/71/EG, 2004/39/EG, 2004/109/EG, 2005/60/EG, 2006/48/EG, 2006/49/EG und 2009/65/EG im Hinblick auf die Befugnisse der Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), der Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung) und der Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde) (ABl. Nr. L 331 vom 15.12.2010, S. 120).
+**Umsetzungshinwei**
+**(Anm.: aus BGBl. I Nr. 98/2014, zu den §§ 1, 2, 3 und 5, BGBl. I Nr. 68/2010)**
+Mit diesem Bundesgesetz werden
+- 1. die Richtlinie 2014/59/EU zur Festlegung eines Rahmens für die Sanierung und Abwicklung von Kreditinstituten und Wertpapierfirmen und zur Änderung der Richtlinie 82/891/EWG, der Richtlinien 2001/24/EG, 2002/47/EG, 2004/25/EG, 2005/56/EG, 2007/36/EG, 2011/35/EU, 2012/30/EU und 2013/36/EU sowie der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.6.2014 S. 190, und
+- 2. Artikel 92 der Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.6.2014 S. 349,
+umgesetzt.
