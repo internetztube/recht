@@ -215,7 +215,7 @@ vorgenommen werden.
 (2) Ist der Abgabenschuldner blind oder hochgradig sehbehindert und nicht vertreten (§§ 80 ff BAO), so ist ihm auf Verlangen der Inhalt von Akten oder Aktenteilen durch Verlesung oder nach Maßgabe der vorhandenen technischen Möglichkeiten in sonst geeigneter Weise zur Kenntnis zu bringen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40115170","since":"2010-01-01","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 26","id":"NOR40166777","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 **Gebühren und Auslagenersätze.**
 § 26. (1) Der Abgabenschuldner hat für Amtshandlungen des Vollstreckungsverfahrens nachstehende Gebühren zu entrichten:
@@ -226,11 +226,9 @@ Das Mindestmaß dieser Gebühren beträgt 10 Euro.
 (3) Außer den gemäß Abs. 1 zu entrichtenden Gebühren hat der Abgabenschuldner auch die durch die Vollstreckungsmaßnahmen verursachten Barauslagen zu ersetzen. Zu diesen zählen auch die Entlohnung der bei der Durchführung des Vollstreckungsverfahrens verwendeten Hilfspersonen, wie Schätzleute und Verwahrer, ferner bei Durchführung der Versteigerung durch einen Versteigerer dessen Kosten sowie die Kosten der Überstellung.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 161/2005)
 (5) Gebühren und Auslagenersätze werden mit Beginn der jeweiligen Amtshandlung fällig und können gleichzeitig mit dem einzubringenden Abgabenbetrag vollstreckt werden; sie sind mit Bescheid festzusetzen, wenn sie nicht unmittelbar aus einem Verkaufserlös beglichen werden (§ 51).
-(6) Im Falle einer Abänderung oder Aufhebung eines Abgaben- oder Haftungsbescheides sind die nach Abs. 1 festgesetzten Gebühren über Antrag des Abgabepflichtigen insoweit herabzusetzen, als sie bei Erlassung des den Abgaben- oder Haftungsbescheid abändernden oder aufhebenden Bescheides vor Beginn der jeweiligen Amtshandlung (Abs. 5) nicht angefallen wären; hätten die Gebühren zur Gänze wegzufallen, so ist der Bescheid, mit dem sie festgesetzt wurden, aufzuheben. Dem Antrag ist nur stattzugeben, wenn er folgende Angaben enthält:
-- a) Bezeichnung des abgeänderten oder aufgehobenen Abgaben- oder Haftungsbescheides,
-- b) Bezeichnung des Bescheides, mit dem die Gebühren festgesetzt wurden, und
-- c) Bezeichnung des abändernden oder aufhebenden Bescheides.
-(7) Der Abs. 6 findet auf nach Abs. 1 festgesetzte Gebühren, die abgeschrieben wurden (§§ 235 und 236 BAO), keine Anwendung.
+(6) Im Falle der nachträglichen Herabsetzung der Abgabenschuld sind die nach Abs. 1 festgesetzten Gebühren auf Antrag des Abgabepflichtigen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu berechnen; fällt die Abgabenschuld nachträglich zur Gänze weg, so sind die Bescheide, mit denen die Gebühren nach Abs. 1 festgesetzt wurden, auf Antrag aufzuheben.
+(7) Abs. 6 zweiter Halbsatz gilt sinngemäß für den Ersatz von Barauslagen nach Abs. 3, es sei denn, die Barauslagen sind dem Vermögen des Abgabepflichtigen zugutegekommen oder der Abgabepflichtige hat durch sein Verhalten maßgebend zum Entstehen dieser Kosten beigetragen.
+(8) Anträge nach Abs. 6 und 7 haben die Bezeichnung der Festsetzungsbescheide nach Abs. 5 und allenfalls der Bescheide nach § 51 zu enthalten und sind nur innerhalb eines Jahres nach Ablauf des Jahres, in dem die Abgabenschuld herabgesetzt wurde oder weggefallen ist, zulässig. Die Abs. 6 und 7 finden keine Anwendung auf abgeschriebene (§§ 235, 236 BAO) Nebengebühren.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12042263","since":"1950-01-01"} -->
@@ -500,12 +498,12 @@ Das Mindestmaß dieser Gebühren beträgt 10 Euro.
 § 49. Über die Versteigerung ist ein Protokoll aufzunehmen; es hat insbesondere die Zeit des Beginnes des Termins, der Aufforderung zur Abgabe von Anboten und des Schlusses der Versteigerung zu enthalten. Außerdem sind nebst den Ausrufpreisen die erzielten Meistbote und die Käufer anzugeben.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40072314","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
+<!-- {"label":"§ 50","id":"NOR40166778","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 § 50. (1) Das Finanzamt kann, wenn dies allen Beteiligten offenbar zum Vorteile gereicht, auf Antrag des Abgabenschuldners oder von Amts wegen anordnen, daß die gepfändeten Sachen, die nicht zu den im § 38 bezeichneten Gegenständen gehören und hinsichtlich deren auch kein Übernahmsantrag nach § 40 vorliegt, in anderer Weise als durch öffentliche Versteigerung verwertet werden; doch muß der Antrag spätestens drei Tage vor dem Versteigerungstermin gestellt werden. Der Verkauf aus freier Hand darf überdies nur gegen entsprechende Sicherheitsleistung und bei Zusicherung des namhaft gemachten Käufers, den bestimmten Kaufpreis zu bezahlen, angeordnet werden. Wird die Sicherheit erlegt, so ist der Versteigerungstermin abzusetzen. Hinsichtlich der Sicherheitsleistung sind die Bestimmungen des § 40 sinngemäß anzuwenden.
 (2) Das Finanzamt kann weiters von Amts wegen oder auf Antrag anordnen, daß Sachen, für die bei der Versteigerung das geringste Gebot nicht erreicht wurde, in anderer Weise als durch öffentliche Versteigerung verwertet werden. Jedoch darf bei dieser Verwertung nicht unter die Hälfte des Schätzungswertes und bei Gold- und Silbersachen, falls der Metallwert höher ist, nicht unter diesen herabgegangen werden.
 (3) Können Gegenstände nicht verkauft werden, so ist der Abgabenschuldner schriftlich aufzufordern, diese binnen zwei Wochen abzuholen. Die Gegenstände sind ihm auszufolgen, wenn er die entstandenen Kosten bezahlt.
-(4) Wenn der Abgabenschuldner die Sachen nicht innerhalb der Frist des Abs. 3 abholt oder die Kosten nach Abs. 3 nicht bezahlt, können die Gegenstände auch zu einem die Hälfte des Schätzwertes nicht erreichenden Preis verkauft werden.
+(4) Wenn der Abgabenschuldner die Sachen nicht innerhalb der Frist des Abs. 3 abholt oder die Kosten nach Abs. 3 nicht bezahlt, können die Gegenstände auch zu einem die Hälfte des Schätzwertes nicht erreichenden Preis verkauft werden. Scheitert auch dieser Verwertungsversuch, so ist der Abgabenschuldner nochmals schriftlich aufzufordern, die Gegenstände binnen zwei Wochen abzuholen. Kommt er auch dieser Aufforderung nicht nach, so können die Gegenstände vernichtet werden. Auf diese Rechtsfolge ist in der Aufforderung hinzuweisen.
 (5) Das Finanzamt kann auf Antrag oder von Amts wegen verfügen, daß Pfandgegenstände geringeren Wertes ohne vorausgegangene besondere Bekanntmachung ihrer Versteigerung bei einer gegen einen anderen Abgabenschuldner anberaumten und bekanntgemachten Versteigerung versteigert werden.
 
 ## § 51
@@ -701,12 +699,12 @@ ob der Arbeitnehmer Anspruch auf einen Teil des Entgelts gegen einen Dritten hat
 (2) In betreff der Beschlüsse, durch welche die Verwahrung von Gegenständen angeordnet oder ein Verwahrer ernannt wird, gelten die Bestimmungen des § 52.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40072318","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
+<!-- {"label":"§ 78","id":"NOR40166779","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 **II. TEIL.**
 **Sicherung.**
 § 78. (1) Auf Grund eines Sicherstellungsauftrages (§ 232 der Bundesabgabenordnung) kann zur Sicherung von Abgaben und Abgabenstrafen schon vor Eintritt der Rechtskraft oder vor Ablauf der für die Leistung bestimmten Frist die Vornahme von Vollstreckungshandlungen angeordnet werden.
-(2) Zur Sicherung kann nur die Pfändung und Verwahrung beweglicher körperlicher Sachen und die Pfändung grundbücherlich nicht sichergestellter Geldforderungen und von Ansprüchen auf Herausgabe und Leistung beweglicher körperlicher Sachen vorgenommen werden.
+(2) Zur Sicherung kann nur die Pfändung und Verwahrung beweglicher körperlicher Sachen und die Pfändung grundbücherlich nicht sichergestellter Geldforderungen und von Ansprüchen auf Herausgabe und Leistung beweglicher körperlicher Sachen vorgenommen werden. Wäre mit der Verzögerung der Geltendmachung der gepfändeten Forderung oder des gepfändeten Anspruches eine Gefährdung der Einbringlichkeit oder der Verlust von Regressrechten gegen dritte Personen verbunden, so kann die Überweisung zur Einziehung ausgesprochen werden. Auf Grund der verfügten Einziehung eingehende Beträge oder herausgegebene oder geleistete Sachen sind vom Finanzamt in Verwahrung zu nehmen. Eine Verrechnung auf die Abgabenschulden und eine Verwertung der Sachen ist erst nach Eintritt der Vollstreckbarkeit und Wegfall von Einbringungshemmnissen (§ 230 BAO) zulässig. § 41a bleibt unberührt.
 (3) Im übrigen sind die Bestimmungen des I. Teiles sinngemäß anzuwenden. Das Bundesministerium für Finanzen kann hinsichtlich der Gebühren und Kosten des Sicherstellungsverfahrens von den Grundsätzen des § 26 abweichende Anordnungen über die Voraussetzungen des Eintrittes der Zahlungspflicht treffen.
 
 ## § 79
