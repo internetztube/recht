@@ -889,7 +889,7 @@ Das Körperschaftsteuergesetz 1988, zuletzt geändert durch BGBl. Nr. 699/1991, 
   - b) Eigenkapital im Sinne des § 7 Abs. 6 des Wohnungsgemeinnützigkeitsgesetzes, das zu Beginn des ersten Wirtschaftsjahres, das nach dem 31. Dezember 1992 endet, vorhanden ist, gilt am Schluß des unmittelbar vorangegangenen Wirtschaftsjahres als gebildet.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR40113157","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"Art. 4","id":"NOR40167126","since":"2014-12-30","amended_by":"BGBl. I Nr. 100/2014"} -->
 
 **ARTIKEL IV**
 **Inkrafttreten und Vollziehung**
@@ -919,13 +919,14 @@ Das Körperschaftsteuergesetz 1988, zuletzt geändert durch BGBl. Nr. 699/1991, 
 (1m) § 7 Abs. 5, § 11 Abs. 2, § 13 Abs. 7, § 14 Abs. 1a, 2b und 3b, § 14a Abs. 1 und 2, § 14c Abs. 1a, § 14d Abs. 1a, 4 und 8a, § 14e, § 14f, § 15 Abs. 1, § 15e Abs. 3a, § 15f, § 17b, § 18 Abs. 2 und 4, §§ 19a bis19d, § 20 Abs. 1 Z 2 bis 2b, § 20 Abs. 3a, § 20 Abs. 5 Z 2, 4 und 4a, § 22, § 23 Abs. 4c und 4d, § 27 Z 1, § 28 Abs. 7, § 33 Abs. 2, § 34 Abs. 1, § 35 Abs. 1, § 36, § 37 Abs. 3 und § 39 Abs. 29 bis 31 in der Fassung der Wohnrechtsnovelle 2006, BGBl. I Nr. 124, treten mit 1. Oktober 2006 in Kraft.
 (1n) § 7 Abs. 1 und § 14d Abs. 1a in der Fassung BGBl. I Nr. 25/2009 treten mit 1. Jänner 2009 in Kraft.
 (1o) § 9a in der Fassung des Bundesgesetzes, BGBl. I Nr. 135/2009, tritt mit 1. Jänner 2010 in Kraft.
+(1p) § 14a Abs. 2 Z 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2014 tritt mit 1. Jänner 2015 in Kraft. Die Bestimmung ist in dieser Fassung auch in gerichtlichen Verfahren anzuwenden, die am 1. Jänner 2015 bereits anhängig geworden, aber noch nicht rechtskräftig entschieden worden sind. Im Übrigen ist sie in dieser Fassung ab ihrem Inkrafttreten auch auf Mietverträge anzuwenden, die vor dem 1. Jänner 2015 geschlossen wurden.
 (2) Mit der Vollziehung sind betraut:
 - 1. der Bundesminister für Justiz hinsichtlich des § 9a Abs. 1, des § 10a, soweit er die Rechtsunwirksamkeit von Vereinbarungen betrifft, des § 13 Abs. 4, 5 und 6, des § 14 Abs. 1 bis 6, der §§ 14a, 14b, 14c und 14d, des § 15 Abs. 1, der §§ 15a und 15b, des § 15c Abs. 2 und 3, der §§ 16 bis 22, des § 37 Abs. 1 und 2, des § 39 Abs. 4, 8 bis 13, 16, 18 Z 1 bis 4 und 10 sowie Abs. 19;
 - 2. der Bundesminister für Finanzen hinsichtlich des § 36a;
 - 3. der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen hinsichtlich des § 30;
 - 4. die Landesregierungen, unbeschadet des Abs. 3, hinsichtlich der übrigen Bestimmungen.
 (3) Die Erlassung von Durchführungsverordnungen – ausgenommen die Verordnungen gemäß § 7 Abs. 6a und § 39 Abs. 18 Z 6 – und die Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG obliegt dem Bundesminister für wirtschaftliche Angelegenheiten, wobei die Verordnungen gemäß § 19 Abs. 3 und § 23 Abs. 4 im Einvernehmen mit dem Bundesminister für Justiz zu erlassen sind.
-_________________________
+__________________________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## Art. 5
