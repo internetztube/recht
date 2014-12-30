@@ -1,0 +1,324 @@
+---
+title: "Finanzstrafzusammenarbeitsgesetz"
+short: "FinStrZG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 105/2014"
+source_id: "20009041"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Finanzstrafzusammenarbeitsgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40167174","since":"2014-12-30"} -->
+
+**1. Abschnitt**
+**Allgemeine Bestimmungen**
+**Anwendungsbereich**
+§ 1. (1) Dieses Bundesgesetz regelt
+- 1. die internationale Amts- und Rechtshilfe mit anderen Mitgliedstaaten der Europäischen Union in Finanzstrafsachen durch Finanzstrafbehörden;
+- 2. die Zusammenarbeit
+  - a) zwischen den Finanzstrafbehörden und den Strafverfolgungsbehörden der anderen Mitgliedstaaten der Europäischen Union in Finanzstrafverfahren gegen natürliche Personen und gegen Verbände im Sinne des § 1 Abs. 2 und 3 des Verbandsverantwortlichkeitsgesetzes (VbVG), BGBl. I Nr. 151/2005, sowie
+  - b) zwischen den Abgabenbehörden und den Strafverfolgungsbehörden der anderen Mitgliedstaaten der Europäischen Union in Angelegenheiten der Betrugsbekämpfung;
+- 3. die Vollstreckung
+  - a) von Entscheidungen der Finanz- und Zollbehörden anderer Mitgliedstaaten der Europäischen Union in Österreich und
+  - b) von Entscheidungen österreichischer Finanzstrafbehörden in einem anderen Mitgliedstaat der Europäischen Union,
+soweit sie nicht die in die Zuständigkeit der ordentlichen Gerichte fallenden Finanzvergehen betreffen oder in bilateralen oder multilateralen Übereinkünften oder Vereinbarungen zwischen der Republik Österreich und anderen Mitgliedstaaten der Europäischen Union im Sinne des § 22 geregelt sind.
+(2) Mit diesem Bundesgesetz werden folgende Rechtsakte der Europäischen Union umgesetzt:
+- 1. Rahmenbeschluss 2005/214/JI über die Anwendung des Grundsatzes der gegenseitigen Anerkennung von Geldstrafen und Geldbußen, ABl. Nr. L 76 vom 22.03.2005 S. 16, zuletzt geändert durch den Rahmenbeschluss 2009/299/JI, ABl. Nr. L 81 vom 27.03.2009 S. 24;
+- 2. Rahmenbeschluss 2006/960/JI über die Vereinfachung des Austauschs von Informationen und Erkenntnissen zwischen den Strafverfolgungsbehörden der Mitgliedstaaten der Europäischen Union, ABl. Nr. L 386 vom 29.12.2006 S. 89, in der Fassung der Berichtigung ABl. Nr. L 75 vom 15.03.2007 S. 26.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40167175","since":"2014-12-30"} -->
+
+**Begriffsbestimmungen**
+§ 2. Im Sinne dieses Bundesgesetzes bedeutet
+- 1. „Betrugsbekämpfung“ alle Maßnahmen zur Verhinderung, Aufdeckung und Verfolgung von Zuwiderhandlungen gegen die von den Abgabenbehörden zu vollziehenden Rechtsvorschriften;
+- 2. „zuständige Strafverfolgungsbehörde“ eine nationale Polizei-, Zoll- oder sonstige Behörde eines anderen Mitgliedstaates der Europäischen Union, die nach nationalem Recht befugt ist, Straftaten oder kriminelle Aktivitäten aufzudecken, zu verhüten und aufzuklären und in Verbindung mit diesen Tätigkeiten öffentliche Gewalt auszuüben und Zwangsmaßnahmen zu ergreifen. Behörden oder Stellen, die sich speziell mit Fragen der nationalen Sicherheit befassen, sind davon nicht umfasst.
+- 3. „Entscheidung“
+  - a) eine rechtskräftige Entscheidung gegen eine natürliche Person oder einen Verband im Sinne des § 1 Abs. 2 und 3 VbVG über die Zahlung einer Geldstrafe oder Geldbuße, die
+    - aa) von einer nicht gerichtlichen Behörde des Entscheidungsstaats in Bezug auf eine nach dessen Recht strafbare Handlung getroffen wurde, vorausgesetzt, dass die betreffende Person die Möglichkeit hatte, die Sache vor ein auch in Strafsachen zuständiges Gericht zu bringen, oder
+    - bb) von einer nicht gerichtlichen Behörde des Entscheidungsstaats in Bezug auf Handlungen getroffen wurde, die nach dessen Recht als Zuwiderhandlung gegen Rechtsvorschriften geahndet wurden, vorausgesetzt, dass die betreffende Person die Möglichkeit hatte, die Sache vor ein auch in Strafsachen zuständiges Gericht zu bringen;
+  - b) im Anwendungsbereich des 2. Unterabschnitts auch eine rechtskräftige Entscheidung über die Zahlung einer Geldstrafe oder Geldbuße durch eine natürliche Person oder einen Verband, die getroffen wurde
+    - aa) von einem Spruchsenat, oder
+    - bb) von einem auch in Strafsachen zuständigen Gericht und sich auf eine unter lit. a oder lit. b, sublit. aa) fallende Entscheidung bezieht;
+- 4. „Geldstrafe oder Geldbuße“ die Verpflichtung zur Zahlung
+  - a) eines in einer Entscheidung festgesetzten Geldbetrags;
+  - b) einer in derselben Entscheidung festgesetzten Entschädigung für die Opfer, wenn das Opfer im Rahmen des Verfahrens keine zivilrechtlichen Ansprüche geltend machen konnte und das Gericht in Ausübung seiner strafrechtlichen Zuständigkeit tätig wurde;
+  - c) von Geldbeträgen für die Kosten der zu der Entscheidung führenden Gerichts- und Verwaltungsverfahren;
+  - d) von in derselben Entscheidung festgesetzten Geldbeträgen an eine öffentliche Kasse oder eine Organisation zur Unterstützung von Opfern.
+Der Begriff „Geldstrafen oder Geldbuße“ umfasst weder Anordnungen über die Einziehung, den Verfall oder die Konfiskation von Tatwerkzeugen oder Erträgen aus Straftaten noch Anordnungen zivilrechtlicher Natur, die sich aus Schadenersatzansprüchen und Klagen auf Wiederherstellung des früheren Zustands ergeben und gemäß der Verordnung (EU) Nr. 1215/2012 über die gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen, ABl. Nr. L 351 vom 20.12.2012 S. 1, geändert durch die Verordnung (EU) Nr. 566/2013, ABl. Nr. L 167 vom 19.06.2013 S. 29, vollstreckbar sind;
+- 5. „Bestrafter“ die natürliche Person oder den Verband, gegen die oder gegen den die Entscheidung ergangen ist;
+- 7. „Mitgliedstaat“ einen Mitgliedstaat der Europäischen Union;
+- 8. „Entscheidungsstaat“ den Mitgliedstaat, in dem eine Entscheidung ergangen ist;
+- 9. „Vollstreckungsstaat“ den Mitgliedstaat, dem eine Entscheidung zum Zweck der Vollstreckung übermittelt wurde;
+- 10. „Bescheinigung“ die Bescheinigung nach Art. 4 des Rahmenbeschlusses 2005/214/JI;
+- 11. „Zentrale Behörde“ das zentrale Verbindungsbüro für internationale Zusammenarbeit (CLO) als zentrale Behörde im Sinne des Art. 2 Abs. 2 des Rahmenbeschlusses 2005/214/JI.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40167176","since":"2014-12-30"} -->
+
+**2. Abschnitt**
+**Grundsätze**
+**Amts- und Rechtshilfe**
+§ 3. (1) Die Finanzstrafbehörden sind berechtigt, zur Durchführung der Finanzstrafrechtspflege zwischenstaatliche Amts- und Rechtshilfe auf Grund gesetzlicher Vorschriften, völkerrechtlicher Vereinbarungen sowie unmittelbar wirksamer Rechtsvorschriften der Europäischen Union zu leisten.
+(2) Amtshilfe im Sinne des Abs. 1 ist jede Unterstützung, die für ein ausländisches Abgaben- oder Abgabenstrafverfahren zwischen Finanzstrafbehörden und ausländischen Abgabenbehörden aufgrund der in Abs. 1 genannten Rechtsgrundlagen gewährt wird. Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, ist bei der Leistung von Amtshilfe das Amtshilfe-Durchführungsgesetz – ADG, BGBl. I Nr. 102/2009 anzuwenden.
+(3) Rechtshilfe im Sinne des Abs. 1 ist jede Unterstützung, die für ein ausländisches Verfahren in einer finanzstrafrechtlichen Angelegenheit zwischen Finanzstrafbehörden und anderen als in Abs. 2 genannten ausländischen Behörden aufgrund der in Abs. 1 genannten Rechtsgrundlagen gewährt wird. Als eine solche ausländische Behörde ist ein Gericht, eine Staatsanwaltschaft oder eine Verwaltungsbehörde, gegen deren Entscheidung ein auch in Strafsachen zuständiges Gericht angerufen werden kann, zu verstehen.
+(4) Dieses Bundesgesetz steht der Anwendung günstigerer Bestimmungen in bilateralen oder multilateralen Übereinkünften oder Verwaltungsübereinkommen mit anderen Mitgliedstaaten sowie in anderen Bundesgesetzen nicht entgegen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40167177","since":"2014-12-30"} -->
+
+**Zuständigkeit**
+§ 4. Die Zuständigkeit für die Erledigung eines Amts- oder Rechtshilfeersuchens richtet sich nach § 58 Abs. 3 des Finanzstrafgesetzes (FinStrG), BGBl. Nr. 129/1958.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40167178","since":"2014-12-30"} -->
+
+**3. Abschnitt**
+**Informationsaustausch zwischen Strafverfolgungsbehörden in Umsetzung des Rahmenbeschlusses 2006/960/JI des Rates**
+**Übermittlung von Informationen und Ergebnissen einer Ermittlung**
+§ 5. (1) Die Finanzstrafbehörden sind berechtigt, auf Ersuchen einer zuständigen Strafverfolgungsbehörde eines anderen Mitgliedstaats der Europäischen Union Informationen und sonstige Ergebnisse aus einem inländischen Finanzstrafverfahren ohne Vorliegen eines Rechtshilfeersuchens zu übermitteln,
+- 1. wenn sich das Ersuchen auf eine strafbare Handlung bezieht, die in Österreich nach den §§ 33, 35, 37, 38 oder 38a FinStrG strafbar und gemäß § 53 FinStrG von den Finanzstrafbehörden zu ahnden wäre und
+- 2. gemäß § 58 Abs. 2 lit. a FinStrG die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses einem Spruchsenat als Organ der Finanzstrafbehörde obliegen würde.
+(2) In die Erledigung des Auskunftsersuchens hat die Finanzstrafbehörde eine Erklärung über die Zustimmung zur Verwendung der übermittelten Informationen und Ergebnisse einer Ermittlung als Beweismittel in einem Strafverfahren im ersuchenden Mitgliedstaat aufzunehmen. Informationen oder sonstige Ergebnisse aus einem inländischen Finanzstrafverfahren, die durch Ermittlungshandlungen und Beweisaufnahmen erlangt wurden, die einen Bescheid oder eine Anordnung des Vorsitzenden des Spruchsenates, dem gemäß § 58 Abs. 2 die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegen würde, erfordern, dürfen nur aufgrund eines Rechtshilfeersuchens übermittelt werden, wenn sie als Beweismittel in einem Strafverfahren verwendet werden sollen.
+(3) Die Abs. 1 und 2 sind auch auf die Übermittlung von Informationen und Ergebnissen einer Ermittlung an zuständige Strafverfolgungsbehörden jener Staaten anzuwenden, welche die Bestimmungen des Schengen-Besitzstandes auf Grund eines Assoziierungsübereinkommens mit der Europäischen Union über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstandes anwenden.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40167179","since":"2014-12-30"} -->
+
+**Verweigerung der Datenübermittlung**
+§ 6. Die Datenübermittlung nach § 5 hat zu unterbleiben, wenn
+- 1. dadurch der Zweck laufender Ermittlungen oder die Sicherheit von Personen gefährdet erscheint oder
+- 2. die Zurverfügungstellung der Daten unverhältnismäßig wäre oder die Daten für die Zwecke, für die sie übermittelt werden sollen, nicht erforderlich sind oder
+- 3. wesentliche nationale Sicherheitsinteressen beeinträchtigt wären.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40167180","since":"2014-12-30"} -->
+
+**Verwendung der übermittelten Daten**
+§ 7. (1) Daten, die von einer ausländischen Strafverfolgungsbehörde an eine Finanzstraf- oder Abgabenbehörde übermittelt wurden, dürfen nur für die Zwecke, für die sie übermittelt wurden, verwendet werden. Für einen anderen Zweck oder als Beweismittel in einem Finanzstrafverfahren dürfen sie nur verwendet werden, wenn der übermittelnde Staat zugestimmt hat. Bedingungen des übermittelnden Staates in Bezug auf die Verwendung der Daten sind zu beachten. Die übermittelten Daten unterliegen denselben datenschutzrechtlichen Vorschriften wie Daten, die im Inland erlangt wurden.
+(2) Auf Ersuchen des übermittelnden Mitgliedstaates hat die Finanzstrafbehörde über die Verwendung der übermittelten Daten Auskunft zu erteilen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40167181","since":"2014-12-30"} -->
+
+**Befugnisse der Abgabenbehörde**
+§ 8. Die Abgabenbehörde kann im Einvernehmen mit der Finanzstrafbehörde für Zwecke der Betrugsbekämpfung die zuständigen Strafverfolgungsbehörden anderer Mitgliedstaaten der Europäischen Union um die Übermittlung von Daten und Ergebnissen einer Ermittlung im Sinne des § 5 Abs. 1 ersuchen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40167182","since":"2014-12-30"} -->
+
+**4. Abschnitt**
+**Vollstreckung finanzstrafrechtlicher Entscheidungen**
+**1. Unterabschnitt**
+**Vollstreckung von Entscheidungen anderer Mitgliedstaaten in Österreich**
+**Anzuwendendes Verfahrensrecht und Zuständigkeit**
+§ 9. (1) Soweit sich aus den Bestimmungen dieses Unterabschnitts nicht anderes ergibt, ist auf das Verfahren zur Vollstreckung von Entscheidungen anderer Mitgliedstaaten in Österreich das FinStrG anzuwenden.
+(2) Zur Entgegennahme von Vollstreckungsersuchen ist die zentrale Behörde berufen.
+(3) Die Durchführung der Vollstreckung obliegt für Strafentscheidungen betreffend Zoll- oder Verbrauchsteuerdelikte sowie sonstige Vergehen in Zusammenhang mit von den Zollämtern zu vollziehenden Rechtsvorschriften den Zollämtern als Finanzstrafbehörden, sonst den Finanzämtern als Finanzstrafbehörden.
+(4) Die örtliche Zuständigkeit der Finanzstrafbehörden richtet sich nach dem inländischen Wohnsitz oder Aufenthalt der Person, gegen die die Geldsanktion ausgesprochen worden ist; handelt es sich um einen Verband (§ 1 Abs. 2 und 3 VbVG), nach dessen Sitz oder nach dem Ort dessen Betriebes oder dessen Niederlassung im Inland. Können diese Orte nicht festgestellt werden, so ist der Ort maßgebend, an dem sich Vermögen befindet, in das die Entscheidung vollstreckt werden soll. Ist nach diesen Bestimmungen die Zuständigkeit einer bestimmten Finanzstrafbehörde nicht feststellbar, so ist die Vollstreckung durch die zuerst mit der Sache befasste sachlich zuständige Finanzstrafbehörde vorzunehmen.
+(5) Ist eine österreichische Finanzstrafbehörde, die eine zur Vollstreckung übermittelte Entscheidung erhält, nicht zuständig, die erforderlichen Maßnahmen für deren Vollstreckung zu treffen, so ist diese Entscheidung von Amts wegen der zuständigen Behörde oder dem gemäß § 53b Abs. 1 und 2 EU-JZG zuständigen Gericht zu übermitteln.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40167183","since":"2014-12-30"} -->
+
+**Unzulässigkeit der Vollstreckung**
+§ 10. (1) Die Finanzstrafbehörde (Vollstreckungsbehörde) hat die Vollstreckung der Entscheidung zu verweigern, wenn die Bescheinigung nicht vorliegt, unvollständig ist oder der Entscheidung offensichtlich nicht entspricht. Als Unvollständigkeit gilt auch, wenn nicht zusammen mit der Bescheinigung die Entscheidung oder eine beglaubigte Abschrift der Entscheidung übermittelt wird oder wenn eine Übersetzung der Bescheinigung in die deutsche Sprache fehlt, es sei denn der Entscheidungsstaat hat die Erklärung abgegeben, als Vollstreckungsstaat Bescheinigungen auch in deutscher Sprache zu akzeptieren.
+(2) Die Vollstreckungsbehörde hat die Vollstreckung der Entscheidung auch dann zu verweigern, wenn
+- 1. der Bestrafte im Inland weder über Vermögen verfügt noch Einkommen bezieht, noch sich in der Regel im Inland aufhält oder dort einen Sitz hat,
+- 2. gegen den Bestraften wegen derselben Tat eine rechtskräftige Entscheidung im Inland ergangen oder eine in einem anderen Staat als dem Entscheidungsstaat oder Österreich ergangene Entscheidung bereits vollstreckt worden ist,
+- 3. sich die Entscheidung auf eine Tat bezieht, die nach österreichischem Recht keine strafbare Handlung darstellen würde, sofern es sich nicht um einen in der Liste in Anlage 1 aufgezählten Fall handelt,
+- 4. die Vollstreckbarkeit der Entscheidung nach österreichischem Recht verjährt ist und die Entscheidung sich auf eine Tat bezieht, für die österreichisches Strafrecht gilt,
+- 5. sich die Entscheidung auf eine Tat bezieht,
+  - a) die im Inland oder an Bord eines österreichischen Schiffes oder Luftfahrzeuges begangen worden ist oder
+  - b) die nicht im Hoheitsgebiet des Entscheidungsstaats begangen worden ist, sofern nach österreichischem Recht im Ausland begangene Taten gleicher Art nicht strafbar sind,
+- 6. nach österreichischem Recht Immunitäten bestehen, die einer Vollstreckung entgegenstehen,
+- 7. die Entscheidung gegen eine natürliche Person ergangen ist, die nach österreichischem Recht zur Zeit der Tat unmündig war,
+- 8. dem Bestraften im Entscheidungsstaat oder im Inland Amnestie oder Begnadigung gewährt worden ist,
+- 9. laut Bescheinigung der Bestrafte
+  - a) im Fall eines schriftlichen Verfahrens nicht persönlich oder über einen nach dem Recht des Entscheidungsstaats befugten Vertreter von seinem Recht, die Entscheidung anzufechten, und von den Fristen, die für dieses Rechtsmittel gelten, gemäß den Rechtsvorschriften des Entscheidungsstaats unterrichtet worden ist, oder
+  - b) nicht persönlich zu der Verhandlung, die zu der Entscheidung geführt hat, erschienen ist, es sei denn, aus der Bescheinigung geht hervor, dass der Bestrafte im Einklang mit den Verfahrensvorschriften des Entscheidungsstaates
+    - aa) fristgerecht durch persönliche Ladung oder auf andere Weise von Zeit und Ort der Verhandlung, die zu der Entscheidung geführt hat, tatsächlich Kenntnis erlangt hat und darüber belehrt worden ist, dass die Entscheidung in seiner Abwesenheit ergehen kann; oder
+    - bb) in Kenntnis der anberaumten Verhandlung einen selbst gewählten oder beigegebenen Verteidiger mit seiner Vertretung in der Verhandlung betraut hat und von diesem in der Verhandlung tatsächlich vertreten wurde; oder
+    - cc) nach Zustellung der in Abwesenheit ergangenen Entscheidung und nach Belehrung über das Recht, die Neudurchführung der Verhandlung zu beantragen oder ein Rechtsmittel zu ergreifen und auf diesem Weg eine neuerliche Prüfung des Sachverhalts, auch unter Berücksichtigung neuer Beweise, in seiner Anwesenheit und eine Aufhebung der ursprünglich ergangenen Entscheidung zu erreichen, ausdrücklich erklärt hat, keine Neudurchführung der Verhandlung zu beantragen oder kein Rechtsmittel zu ergreifen, oder innerhalb der bestehenden Fristen keine Neudurchführung der Verhandlung beantragt oder kein Rechtsmittel ergriffen hat; oder
+  - c) im Verfahren nicht persönlich erschienen ist, es sei denn, aus der Bescheinigung geht hervor, dass er nach ausdrücklicher Unterrichtung über das Verfahren und die Möglichkeit, bei der Verhandlung persönlich zu erscheinen, ausdrücklich erklärt hat, auf das Recht auf mündliche Anhörung zu verzichten und die Entscheidung nicht anzufechten.
+- 10. die verhängte Geldstrafe oder Geldbuße unter 70 Euro oder dem Gegenwert dieses Betrags liegt oder
+- 11. wenn objektive Anhaltspunkte dafür vorliegen, dass die Entscheidung unter Verletzung von Grundrechten oder allgemeinen Rechtsgrundsätzen gemäß Art. 6 des Vertrags über die Europäische Union zustande gekommen ist.
+(3) Die Vollstreckungsbehörde hat die Vollstreckung der Entscheidung zu verweigern, soweit
+- 1. die Republik Österreich den Anwendungsbereich des Rahmenbeschlusses 2005/214/JI in einer gemäß Art. 20 Abs. 2 dieses Rahmenbeschlusses abgegebenen Erklärung beschränkt hat oder
+- 2. im Hinblick auf eine vom Entscheidungsstaat gemäß dieser Bestimmung abgegebene Erklärung Gegenseitigkeit fehlt.
+(4) Bevor die Vollstreckungsbehörde in den in Abs. 1 und Abs. 2 Z 4, 9 und 11 genannten Fällen die Vollstreckung einer Entscheidung ganz oder teilweise verweigert, hat sie sich auf geeignete Art und Weise mit der zuständigen Behörde des Entscheidungsstaats ins Einvernehmen zu setzen und diese gegebenenfalls unter Setzung einer angemessenen Frist um die unverzügliche Übermittlung aller erforderlichen zusätzlichen Angaben zu ersuchen.
+(5) Alle Fälle der Unzulässigkeit gemäß Abs. 2 Z 11 sind dem Bundesminister für Finanzen zu berichten.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40167184","since":"2014-12-30"} -->
+
+**Vollstreckung**
+§ 11. (1) Liegt keiner der in § 10 Abs. 1 bis 3 genannten Unzulässigkeitsgründe vor, ist die Übernahme der Vollstreckung mit Bescheid festzustellen. Dieser Bescheid hat die Bezeichnung der Behörde, deren Entscheidung vollstreckt wird, deren Aktenzeichen, die Bezeichnung der strafbaren Handlung, die angewendeten Rechtsvorschriften des Entscheidungsstaates sowie eine Vollstreckbarkeitserklärung zu enthalten und den zu vollstreckende Betrag anzuführen. Dieser Bescheid ist Exekutionstitel für das finanzstrafbehördliche und gerichtliche Exekutionsverfahren.
+(2) Der zu vollstreckende Geldbetrag ist von der Vollstreckungsbehörde in Euro anzugeben. Ist die zu zahlende Geldstrafe oder Geldbuße in der zu vollstreckenden Entscheidung nicht in Euro angegeben, so ist der zu vollstreckende Geldbetrag zu dem am Tag der Verhängung der Geldstrafe oder Geldbuße geltenden Wechselkurs in Euro umzurechnen.
+(3) Bezieht sich die Entscheidung nachweislich auf Taten, die nicht im Hoheitsgebiet des Entscheidungsstaats begangen worden sind, und unterliegen diese Taten dem Geltungsbereich der österreichischen Strafgesetze, so ist der zu vollstreckende Betrag auf das nach österreichischem Recht zulässige Höchstmaß herabzusetzen.
+(4) Einer gegen diesen Bescheid eingebrachten Beschwerde (§ 152 FinStrG) kommt aufschiebende Wirkung insoweit zu, als bis zur rechtskräftigen Entscheidung darüber nur Maßnahmen zur Sicherung der zu vollstreckenden Geldstrafe vorgenommen werden dürfen.
+(5) Die Vollstreckung einer Entscheidung kann für die Zeit ausgesetzt werden, die für die Anfertigung ihrer Übersetzung benötigt wird.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40167185","since":"2014-12-30"} -->
+
+**Anrechnung geleisteter Zahlungen**
+§ 12. Kann der Verpflichtete den Nachweis für eine teilweise oder vollständig geleistete Zahlung in einem Staat erbringen, so hat sich die Vollstreckungsbehörde nach dem Verfahren des § 10 Abs. 4 mit der zuständigen Behörde des Entscheidungsstaats ins Einvernehmen zu setzen. Jeder in einem Staat in welcher Weise auch immer eingetriebene Teil der Geldstrafe oder Geldbuße ist voll auf den einzutreibenden Geldbetrag anzurechnen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40167186","since":"2014-12-30"} -->
+
+**Ersatzfreiheitsstrafe**
+§ 13. (1) Hat der Entscheidungsstaat in der Bescheinigung die Anordnung einer Ersatzfreiheitsstrafe zugelassen, so ist dies als Grundlage für deren Vollzug in dem gemäß § 11 zu erlassenden Bescheid unter der Voraussetzung der Gegenseitigkeit festzustellen.
+(2) Hat eine Feststellung nach Abs. 1 zu erfolgen und ist in einer zu vollstreckenden Entscheidung, mit der eine Geldstrafe oder Geldbuße ausgesprochen wurde, nicht bereits eine Ersatzfreiheitsstrafe festgesetzt, so ist gleichzeitig für den Fall der Uneinbringlichkeit der Geldstrafe oder Geldbuße eine Ersatzfreiheitsstrafe festzusetzen. Die Höhe der Ersatzfreiheitsstrafe darf ein in der Bescheinigung angegebenes Höchstmaß nicht überschreiten. Im Übrigen ist § 20 FinStrG mit der Maßgabe sinngemäß anzuwenden, dass eine Ersatzfreiheitsstrafe die Dauer von sechs Wochen nicht überschreiten darf. Wurde in der zu vollstreckenden Entscheidung eine höhere Ersatzfreiheitsstrafe festgesetzt, so ist deren Dauer auf sechs Wochen herabzusetzen.
+(3) § 179 FinStrG ist sinngemäß anzuwenden.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40167187","since":"2014-12-30"} -->
+
+**Beendigung der Vollstreckung**
+§ 14. Unterrichtet die zuständige Behörde des Entscheidungsstaats die Vollstreckungsbehörde über eine Entscheidung oder Maßnahme, auf Grund deren die Vollstreckbarkeit der Entscheidung erlischt oder darüber, dass die Vollstreckung Österreich aus anderen Gründen wieder entzogen wird, so ist die Vollstreckung zu beenden.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40167188","since":"2014-12-30"} -->
+
+**Erlös aus der Vollstreckung**
+§ 15. Sofern nicht eine anders lautende Vereinbarung mit dem Entscheidungsstaat getroffen worden ist, fließt der Erlös aus der Vollstreckung dem Bund zu.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40167189","since":"2014-12-30"} -->
+
+**Unterrichtung des Entscheidungsstaats**
+§ 16. Die Finanzstrafbehörde hat die zuständige Behörde des Entscheidungsstaats unverzüglich in einer Form, die einen schriftlichen Nachweis ermöglicht,
+- 1. über die Übermittlung der Entscheidung an die zuständige Behörde oder an das zuständige Gericht gemäß § 9 Abs. 5,
+- 2. über die Verweigerung der Vollstreckung einer Entscheidung gemäß § 10 zusammen mit einer Begründung,
+- 3. über die in ihrer Gesamtheit oder in Teilen aus den in § 11 Abs. 3, § 12 oder in sonstigen Rechtsvorschriften genannten Gründen nicht erfolgte Vollstreckung der Entscheidung,
+- 4. über die Vollstreckung der Entscheidung, sobald sie abgeschlossen ist, und
+- 5. über die Anordnung (Festsetzung) einer Ersatzfreiheitsstrafe gemäß § 13 zu unterrichten.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40167190","since":"2014-12-30"} -->
+
+**Kosten**
+§ 17. Ein Ersatz für entstehende Kosten darf von anderen Mitgliedstaaten nicht gefordert werden.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40167191","since":"2014-12-30"} -->
+
+**2. Unterabschnitt**
+**Vollstreckung von österreichischen Entscheidungen in einem anderen Mitgliedstaat**
+**Voraussetzungen**
+§ 18. Entscheidungen österreichischer Finanzstrafbehörden können in einem anderen Mitgliedstaat vollstreckt werden, wenn eine Vollstreckung im Inland nicht möglich ist oder mit einem unverhältnismäßigen Aufwand verbunden wäre.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40167192","since":"2014-12-30"} -->
+
+**Übermittlung der Entscheidung**
+§ 19. (1) Die Finanzstrafbehörde (Vollstreckungsbehörde) hat die Entscheidung oder eine beglaubigte Abschrift der Entscheidung zusammen mit einer Bescheinigung der zuständigen Behörde eines Mitgliedstaats zu übermitteln, in dem die mit dieser Entscheidung bestrafte natürliche Person oder der Verband, über Vermögen verfügt, Einkommen bezieht oder sich in der Regel aufhält bzw. seinen eingetragenen Sitz hat. Die Übermittlung sowie sämtliche offiziellen Mitteilungen erfolgen im Wege der zentralen Behörde.
+(2) Für die Bescheinigung ist das Formblatt in Anlage 2 zu verwenden; sie ist von der Vollstreckungsbehörde zur Bestätigung der Richtigkeit ihres Inhalts zu unterzeichnen. Sofern der Vollstreckungsstaat nicht die Erklärung abgegeben hat, Bescheinigungen auch in deutscher Sprache zu akzeptieren, ist die Bescheinigung in die Amtssprache oder eine der Amtssprachen des Vollstreckungsstaats oder, wenn der Vollstreckungsstaat die Erklärung abgegeben hat, eine Übersetzung in eine oder mehrere andere Amtssprachen der Europäischen Union zu akzeptieren, in eine dieser Amtssprachen zu übersetzen.
+(3) Die Übermittlung gemäß Abs. 1 hat in einer Form zu erfolgen, die einen schriftlichen Nachweis unter Bedingungen ermöglicht, die dem Vollstreckungsstaat die Feststellung der Echtheit gestattet. Das Original oder eine beglaubigte Abschrift der Entscheidung und das Original der Bescheinigung sind dem Vollstreckungsstaat auf Wunsch im Postweg zuzusenden, es sei denn, es handelt sich dabei um ein elektronisch gefertigtes Dokument.
+(4) Die Vollstreckungsbehörde darf die Entscheidung jeweils nur einem Vollstreckungsstaat übermitteln.
+(5) Ist weder der Vollstreckungsbehörde noch der zentralen Behörde bekannt, welche Behörde im Vollstreckungsstaat zuständig ist, so haben sie zu versuchen, diese beim Vollstreckungsstaat mit allen zur Verfügung stehenden Mitteln – auch über die Kontaktstellen des Europäischen Justiziellen Netzes – in Erfahrung zu bringen.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40167193","since":"2014-12-30"} -->
+
+**Beendigung der Vollstreckung**
+§ 20. (1) Die Vollstreckungsbehörde hat die zuständige Behörde des Vollstreckungsstaats unverzüglich über jede Entscheidung oder Maßnahme zu unterrichten, auf Grund deren die Vollstreckbarkeit der Entscheidung erlischt.
+(2) Die Vollstreckungsbehörde hat dem Vollstreckungsstaat die Vollstreckung wieder zu entziehen, wenn die Voraussetzungen nach § 18 weggefallen sind.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40167194","since":"2014-12-30"} -->
+
+**Folgen der Übermittlung**
+§ 21. (1) Vorbehaltlich des Abs. 2 darf die Vollstreckungsbehörde keine Vollstreckung einer gemäß § 19 übermittelten Entscheidung vornehmen.
+(2) Die Vollstreckungsbehörde ist erst wieder vollstreckungsberechtigt,
+- 1. wenn im Vollstreckungsstaat eine Begnadigung oder Amnestie dazu geführt hat, dass die Vollstreckung unterbleibt,
+- 2. wenn die Vollstreckung im Vollstreckungsstaat nicht möglich ist, ab Erhalt der diesbezüglichen Verständigung,
+- 3. wenn der Vollstreckungsstaat die Vollstreckung verweigert, es sei denn die Verweigerung ist auf den in § 10 Abs. 2 Z 2 genannten Grund gestützt worden, oder
+- 4. wenn sie den Vollstreckungsstaat davon unterrichtet hat, dass sie ihm die Vollstreckung der Entscheidung gemäß § 20 Abs. 2 wieder entzogen hat.
+(3) Erhält nach Übermittlung einer Entscheidung gemäß § 19 eine österreichische Behörde einen Geldbetrag, den der Bestrafte freiwillig auf Grund der Entscheidung gezahlt hat, so teilt sie dies der zuständigen Behörde im Vollstreckungsstaat unverzüglich mit. § 12 ist sinngemäß anzuwenden.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40167195","since":"2014-12-30"} -->
+
+**5. Abschnitt**
+**Schlussbestimmungen**
+**Verhältnis zu anderen Übereinkünften und Vereinbarungen**
+§ 22. Hinsichtlich des 4. Abschnitts ist die Anwendung von bilateralen oder multilateralen Übereinkünften oder Vereinbarungen zwischen der Republik Österreich und anderen Mitgliedstaaten der Europäischen Union nicht ausgeschlossen, sofern sie die Möglichkeit bieten, über die Bestimmungen dieses Bundesgesetzes hinauszugehen und zu einer weiteren Vereinfachung oder Erleichterung der Verfahren zur Vollstreckung von Geldstrafen oder Geldbußen beizutragen.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR40167196","since":"2014-12-30"} -->
+
+**Verweisungen**
+§ 23. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR40167197","since":"2014-12-30"} -->
+
+**Aufhebung des EU-FinStrVG**
+§ 24. Mit Inkrafttreten dieses Bundesgesetzes wird das EU-Finanzstrafvollstreckungsgesetz (EU-FinStrVG), BGBl. I Nr. 19/2009, aufgehoben.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40167198","since":"2014-12-30"} -->
+
+**Vollziehung**
+§ 25. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. hinsichtlich des 4. Abschnitts der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz;
+- 2. der Bundesminister für Finanzen.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40167199","since":"2014-12-30"} -->
+
+**Anlage 1**
+**Liste von Straftaten, bei denen die beiderseitige Strafbarkeit nicht geprüft wird**
+- – Beteiligung an einer kriminellen Vereinigung,
+- – Terrorismus,
+- – Menschenhandel,
+- – sexuelle Ausbeutung von Kindern und Kinderpornografie,
+- – illegaler Handel mit Drogen und psychotropen Stoffen,
+- – illegaler Handel mit Waffen, Munition und Sprengstoffen,
+- – Korruption,
+- – Betrugsdelikte, einschließlich Betrug zum Nachteil der finanziellen Interessen der Europäischen Union im Sinne des Übereinkommens vom 26. Juli 1995 über den Schutz der finanziellen Interessen der Europäischen Gemeinschaften,
+- – Wäsche von Erträgen aus Straftaten,
+- – Geldfälschung, einschließlich der Euro-Fälschung,
+- – Cyberkriminalität,
+- – Umweltkriminalität, einschließlich des illegalen Handels mit bedrohten Tierarten oder mit bedrohten Pflanzen- und Baumarten,
+- – Beihilfe zur illegalen Einreise und zum illegalen Aufenthalt,
+- – vorsätzliche Tötung, schwere Körperverletzung,
+- – illegaler Handel mit Organen und menschlichem Gewebe,
+- – Entführung, Freiheitsberaubung und Geiselnahme,
+- – Rassismus und Fremdenfeindlichkeit,
+- – Diebstahl in organisierter Form oder mit Waffen,
+- – illegaler Handel mit Kulturgütern, einschließlich Antiquitäten und Kunstgegenstände,
+- – Betrug,
+- – Erpressung und Schutzgelderpressung,
+- – Nachahmung und Produktpiraterie,
+- – Fälschung von amtlichen Dokumenten und Handel damit,
+- – Fälschung von Zahlungsmitteln,
+- – illegaler Handel mit Hormonen und anderen Wachstumsförderern,
+- – illegaler Handel mit nuklearen und radioaktiven Substanzen,
+- – Handel mit gestohlenen Kraftfahrzeugen,
+- – Vergewaltigung,
+- – Brandstiftung,
+- – Verbrechen, die in die Zuständigkeit des Internationalen Strafgerichtshofs fallen,
+- – Flugzeug- und Schiffsentführung,
+- – Sabotage,
+- – gegen die den Straßenverkehr regelnden Vorschriften verstoßende Verhaltensweise, einschließlich Verstößen gegen Vorschriften über Lenk- und Ruhezeiten und des Gefahrgutrechts,
+- – Warenschmuggel,
+- – Verletzung von Rechten an geistigem Eigentum,
+- – Bedrohungen von Personen und Gewalttaten gegen sie, einschließlich Gewalttätigkeit bei Sportveranstaltungen,
+- – Sachbeschädigung,
+- – Diebstahl,
+- – Straftatbestände, die in Erfüllung unionsrechtlicher Verpflichtungen vom Entscheidungsstaat festgelegt wurden.
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40167201","since":"2014-12-30"} -->
+
+**Anlage 2**
+(Anm.: Anlage 2 als PDF dokumentiert)
