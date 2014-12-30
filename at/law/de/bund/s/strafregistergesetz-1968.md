@@ -233,7 +233,7 @@ Auskunft über die gemäß § 2 Abs. 1a gekennzeichnete Verurteilungen sowie Dat
 § 13c. Über Beschwerden gegen Bescheide nach diesem Bundesgesetz entscheidet das Landesverwaltungsgericht.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40153729","since":"2013-09-24","amended_by":"BGBl. I Nr. 195/2013"} -->
+<!-- {"label":"§ 14","id":"NOR40166672","since":"2014-12-30","amended_by":"BGBl. I Nr. 107/2014"} -->
 
 **Schlußbestimmungen**
 § 14. (1) Dieses Bundesgesetz tritt mit 1. Oktober 1968 in Kraft.
@@ -253,6 +253,7 @@ Auskunft über die gemäß § 2 Abs. 1a gekennzeichnete Verurteilungen sowie Dat
 (11) § 1 Abs. 2, § 3 Abs. 1, 2a und 4a, § 4 Abs. 1 bis 5, § 5 Abs. 1 und 3, §§ 6 und 7, § 9 Abs. 1, § 9a Abs. 1 und 2, § 10 Abs. 1 und 4, § 11 Abs. 3, §§ 13 und 13a sowie § 13b Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 (12) § 2 Abs. 1 Z 4 und Abs. 3, § 3 Abs. 1, 2a und 4a, § 4 Abs. 1, 2 und 5, § 5 Abs. 2, § 6 Z 1 und 2, § 7, § 9a Abs. 1 Z 1, § 11a, § 12, § 13b Abs. 1, 2 und 3 sowie § 13c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig tritt § 10 Abs. 4 außer Kraft.
 (12) Die §§ 10 Abs. 1a und 1b, sowie 11 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2013 treten mit 1. Jänner 2014 in Kraft.
+(13) Die §§ 10a, 10b Abs. 1 und 2, 11 Abs. 5 und 14b in der Fassung des Bundesgesetzes, BGBl. I Nr. 107/2014, treten mit 1. April 2015 in Kraft.
 
 ## § 14a
 <!-- {"label":"§ 14a","id":"NOR40138139","since":"2012-04-27","amended_by":"BGBl. I Nr. 29/2012"} -->
