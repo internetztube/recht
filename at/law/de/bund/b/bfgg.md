@@ -13,17 +13,21 @@ language_status: "official"
 # Bundesfinanzgerichtsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40146297","since":"2014-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40166761","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
 
-**1. Teil Organisation des Bundesfinanzgerichtes**
-**1. Abschnitt Zuständigkeit, Sitz und Zusammensetzung des Bundesfinanzgerichtes**
+**1. Teil**
+**Organisation des Bundesfinanzgerichtes**
+**1. Abschnitt**
+**Zuständigkeit, Sitz und Zusammensetzung des Bundesfinanzgerichtes**
 **Zuständigkeit des Bundesfinanzgerichtes**
 § 1. (1) Dem Verwaltungsgericht des Bundes für Finanzen (Bundesfinanzgericht – BFG) obliegen Entscheidungen über Beschwerden gemäß Art. 130 Abs. 1 Z 1 bis 3 B-VG in Rechtssachen in Angelegenheiten der öffentlichen Abgaben (mit Ausnahme der Verwaltungsabgaben des Bundes, der Länder und Gemeinden) und des Finanzstrafrechts sowie in sonstigen gesetzlich festgelegten Angelegenheiten, soweit die genannten Angelegenheiten unmittelbar von den Abgaben- oder Finanzstrafbehörden des Bundes besorgt werden.
 (2) Abgabenbehörden des Bundes sind ausschließlich:
 - 1. Bundesministerium für Finanzen,
 - 2. Finanzämter und
 - 3. Zollämter.
-(3) Zu den sonstigen Angelegenheiten (Abs. 1) gehören Angelegenheiten der Beiträge an öffentliche Fonds oder an Körperschaften des öffentlichen Rechts, die nicht Gebietskörperschaften sind, soweit diese Beiträge durch Abgabenbehörden des Bundes (Abs. 2) zu erheben sind.
+(3) Zu den sonstigen Angelegenheiten (Abs. 1) gehören
+- 1. Angelegenheiten der Beiträge an öffentliche Fonds oder an Körperschaften des öffentlichen Rechts, die nicht Gebietskörperschaften sind, soweit diese Beiträge durch Abgabenbehörden des Bundes (Abs. 2) zu erheben sind,
+- 2. Entscheidungen über Beschwerden gemäß Art. 130 Abs. 1 Z 2 B-VG gegen Abgabenbehörden des Bundes, soweit nicht Angelegenheiten der öffentlichen Abgaben (Abs. 1) oder der Beiträge (Z 1) betroffen sind.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40146298","since":"2013-01-12"} -->
@@ -291,12 +295,12 @@ language_status: "official"
 (6) Die Bundesministerin oder der Bundesminister für Finanzen ist ermächtigt, durch Verordnung nähere Bestimmungen im Hinblick auf technische Standards der Entscheidungsdokumentation festzulegen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40161315","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"§ 24","id":"NOR40166762","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 **2. Teil**
 **Verfahren und Vollstreckung**
 **Verfahren**
-§ 24. (1) Das Verfahren vor dem Bundesfinanzgericht ist in der BAO, im Zollrechts-Durchführungsgesetz (ZollR-DG), BGBl. Nr. 659/1994, und im Finanzstrafgesetz (FinStrG), BGBl. Nr. 129/1958, geregelt. Für gemäß Art. 131 Abs. 5 B-VG dem Bundesfinanzgericht übertragene Rechtsmittel betreffend Verwaltungsübertretungen ist das Verfahren im Verwaltungsgerichtsverfahrensgesetz (VwGVG), BGBl. I Nr. 33/2013, geregelt, wobei jedoch die Frist gemäß § 43 Abs. 1 VwGVG 24 Monate beträgt. Die Vollstreckung diesbezüglicher Erkenntnisse und Beschlüsse hat nach den Bestimmungen des Verwaltungsvollstreckungsgesetzes 1991 zu erfolgen.
+§ 24. (1) Das Verfahren vor dem Bundesfinanzgericht ist in der BAO, im Zollrechts-Durchführungsgesetz (ZollR-DG), BGBl. Nr. 659/1994, und im Finanzstrafgesetz (FinStrG), BGBl. Nr. 129/1958, geregelt. Für gemäß Art. 131 Abs. 5 B-VG dem Bundesfinanzgericht übertragene Rechtsmittel betreffend Verwaltungsübertretungen ist das Verfahren im Verwaltungsgerichtsverfahrensgesetz (VwGVG), BGBl. I Nr. 33/2013, geregelt, wobei jedoch die Frist gemäß § 43 Abs. 1 VwGVG 24 Monate beträgt. Die Vollstreckung diesbezüglicher Erkenntnisse und Beschlüsse hat nach den Bestimmungen des Verwaltungsvollstreckungsgesetzes 1991 zu erfolgen. Für Beschwerden nach § 1 Abs. 3 Z 2 ist das Verfahren im VwGVG geregelt.
 (2) Die von den Richterinnen und Richtern im Verfahren zu verwendenden elektronischen Formulare sind in der Geschäftsordnung zu regeln.
 (3) Wer im Senatsverfahren die Ausfertigung der Entscheidung auszuarbeiten hat, ist in der Geschäftsordnung zu regeln.
 (4) Die Erkenntnisse sind im Namen der Republik zu verkünden und auszufertigen.
