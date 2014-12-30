@@ -226,7 +226,7 @@ verwendet werden, sofern diese Verwendung gemäß § 8 bewilligt wurde (Tabakwar
 (8) Als Betriebsinhaber gilt die Person oder Personenvereinigung, auf deren Namen oder Firma die Bewilligung lautet.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12055373","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 15","id":"NOR40166789","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 **Herstellungsbetriebe, Erlöschen der Bewilligung**
 § 15. (1) Das Recht zur Führung eines Herstellungsbetriebes erlischt:
@@ -237,6 +237,8 @@ verwendet werden, sofern diese Verwendung gemäß § 8 bewilligt wurde (Tabakwar
 - 5. durch die Eröffnung des Konkurses über das Vermögen des Inhabers des Herstellungsbetriebes oder durch die Ablehnung der Eröffnung des Konkurses mangels Masse.
 (2) Die Bewilligung ist zu widerrufen:
 - 1. wenn nachträglich Tatsachen eingetreten sind, bei deren Vorliegen im Zeitpunkt der Erteilung der Bewilligung der Antrag abzuweisen gewesen wäre, und das Recht zur Führung des Herstellungsbetriebes nicht bereits kraft Gesetzes erloschen ist;
+- 1a. wenn nachträglich Tatsachen hervorkommen, bei deren Kenntnis vor der Erteilung der Bewilligung der Antrag abzuweisen gewesen wäre;
+- 1b. wenn der Inhaber des Herstellungsbetriebes Verpflichtungen, die sich aus der Bewilligung ergeben, nicht binnen einer vom Zollamt gesetzten Frist erfüllt;
 - 2. wenn im Betrieb während eines ununterbrochenen Zeitraumes von mehr als sechs Monaten keine Tabakwaren hergestellt, gelagert, bearbeitet oder verarbeitet wurden;
 - 3. wenn eine vom Inhaber des Herstellungsbetriebes bestellte Sicherheit, die unzureichend geworden ist, nicht binnen einer vom Zollamt gesetzten Frist ergänzt oder durch eine anderweitige Sicherheit ersetzt wurde;
 - 4. wenn Tatsachen die Annahme rechtfertigen, daß der Eingang der Tabaksteuer für die hergestellten, gelagerten, bearbeiteten oder verarbeiteten Tabakwaren gefährdet ist, es sei denn, es wird eine entsprechende Sicherheit geleistet.
@@ -313,7 +315,7 @@ zu beziehen. Der Bezug durch eine Einrichtung des öffentlichen Rechts steht dem
 (4) Der Antrag ist bei dem Zollamt schriftlich einzubringen, in dessen Bereich der Antragsteller seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet bei dem Zollamt, in dessen Bereich sich der Betrieb des Antragstellers befindet oder der erstmalige Bezug erfolgen soll. Für das Erlöschen der Bewilligung gilt § 15 sinngemäß.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40143733","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 20","id":"NOR40166790","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 **Registrierte Versender**
 § 20. (1) Registrierte Versender im Sinne dieses Bundesgesetzes sind natürliche oder juristische Personen oder Personenvereinigungen ohne eigene Rechtspersönlichkeit, denen von einem anderen Mitgliedstaat oder nach Abs. 2 die Bewilligung erteilt worden ist, Tabakwaren vom Ort der Einfuhr unter Steueraussetzung zu versenden.
@@ -323,7 +325,7 @@ zu beziehen. Der Bezug durch eine Einrichtung des öffentlichen Rechts steht dem
 - 2. alle Angaben über die für die Erteilung der Bewilligung geforderten persönlichen und sachlichen Voraussetzungen;
 - 3. die Orte der Einfuhr, von denen Tabakwaren voraussichtlich unter Steueraussetzung versendet werden;
 - 4. die Art und die Menge der zu versendenden Tabakwaren.
-Die Unterlagen für den Nachweis oder die Glaubhaftmachung der Angaben sind dem Antrag beizufügen. Für das Erlöschen der Bewilligung gelten § 15 Abs. 1, Abs. 2 Z 1, 3 und 4, Abs. 3 und 4 sinngemäß.
+Die Unterlagen für den Nachweis oder die Glaubhaftmachung der Angaben sind dem Antrag beizufügen. Für das Erlöschen der Bewilligung gelten § 15 Abs. 1, Abs. 2 mit Ausnahme der Z 2, Abs. 3 und 4 sinngemäß.
 (4) Der Antrag ist bei dem Zollamt schriftlich einzubringen, in dessen Bereich der Antragsteller seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet bei dem Zollamt, in dessen Bereich sich der Betrieb des Antragstellers oder der Ort der erstmaligen Einfuhr befindet.
 
 ## § 22
@@ -686,6 +688,12 @@ Diese Verpflichtungen gelten vorbehaltlich des Abs. 7 nicht, wenn die technische
 § 44m. (1) § 4 Abs. 1 Z 1 und 3 sowie § 4 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014, treten mit 1. März 2014 in Kraft.
 (2) § 4 Abs. 1 Z 1 und 3 sowie § 4 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2012, sind weiterhin auf Waren anzuwenden, für welche die Steuerschuld vor dem 1. März 2014 entstanden ist.
 (3) § 29a in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014 tritt mit 1. März 2014 in Kraft und gilt für die dort angeführten Mitgliedstaaten jeweils bis zu dem Zeitpunkt, zu dem diese Mitgliedstaaten erstmals eine globale Verbrauchsteuer gemäß Artikel 10 Absatz 2 der Richtlinie 2011/64/EU des Rates vom 21. Juni 2011 über die Struktur und die Sätze der Verbrauchsteuern auf Tabakwaren (ABl. Nr. L 176 vom 5.7.2011, S. 24) anwenden.
+
+## § 44n
+<!-- {"label":"§ 44n","id":"NOR40166791","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
+
+§ 44n. (1) § 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2014 tritt mit 1. April 2015 in Kraft.
+(2) § 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014 ist weiterhin auf Waren anzuwenden, für welche die Steuerschuld vor dem 1. April 2015 entstanden ist.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12053490","since":"1995-01-01"} -->
