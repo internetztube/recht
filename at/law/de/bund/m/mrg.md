@@ -961,6 +961,14 @@ gemäß BGBl. II Nr. 170/2023 ab 1.7.2023: 4,47 Euro)
 (2) Die Wohnrechtsnovelle 2009 ist ab dem 1. April 2009 auch auf Mietverträge anzuwenden, die vor dem 1. April 2009 geschlossen worden sind. Hat im Fall eines vor dem 1. April 2009 geschlossenen Mietvertrags der Vermieter die von ihm entgegengenommene Kaution nicht in der in § 16b Abs. 1 vorgesehenen Weise veranlagt, so hat er dies bis 30. September 2009 nachzuholen.
 (3) § 16b Abs. 4 und § 37 Abs. 1 in der Fassung der Wohnrechtsnovelle 2009, BGBl. I Nr. 25/2009, sind anzuwenden, wenn die Sache nach dem 31. März 2009 anhängig geworden ist. Alle vorher anhängig gewordenen Verfahren sind im streitigen Verfahren weiterzuführen.
 
+## § 49g
+<!-- {"label":"§ 49g","id":"NOR40167130","since":"2014-12-30","amended_by":"BGBl. I Nr. 100/2014"} -->
+
+**Übergangsregelung zur Wohnrechtsnovelle 2015**
+§ 49g. (1) Die Änderungen der §§ 3, 8, und 16 durch die Wohnrechtsnovelle 2015, BGBl. I Nr. 100/2014, treten mit 1. Jänner 2015 in Kraft.
+(2) § 3 Abs. 2 und § 8 Abs. 2 jeweils in der Fassung der Wohnrechtsnovelle 2015 sind auch in gerichtlichen Verfahren anzuwenden, die am 1. Jänner 2015 bereits anhängig geworden, aber noch nicht rechtskräftig entschieden worden sind.
+(3) Im Übrigen ist die Wohnrechtsnovelle 2015 ab ihrem Inkrafttreten auch auf Mietverträge anzuwenden, die vor dem 1. Jänner 2015 geschlossen wurden.
+
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12032540","since":"1982-01-01"} -->
 
