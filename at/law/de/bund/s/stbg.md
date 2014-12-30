@@ -712,7 +712,7 @@ in einem Informationsverbundsystem (§ 4 Z 13 des Datenschutzgesetzes 2000 – D
 § 64. Wer sich unter Berufung auf eine gemäß § 63c Abs. 1 erschlichene Staatsbürgerschaft, Bestätigung oder Urkunde soziale Leistungen, insbesondere Leistungen einer Kranken-, Unfall- oder Pensionsversicherung oder Leistungen aus dem Titel der Sozialhilfe, in Anspruch genommen hat, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Wer soziale Leistungen in Anspruch genommen hat, deren Wert 3 000 Euro übersteigt, ist vom Gericht mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 
 ## § 64a
-<!-- {"label":"§ 64a","id":"NOR40165217","since":"2014-11-01","amended_by":"BGBl. I Nr. 80/2014"} -->
+<!-- {"label":"§ 64a","id":"NOR40166525","since":"2014-12-30","amended_by":"BGBl. I Nr. 104/2014"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 64a. (1) § 37 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -742,16 +742,17 @@ Die Anzeige ist binnen neun Monaten ab Inkrafttreten dieser Bestimmung schriftli
 (21) Die Anordnungen des Bundesgesetzes BGBl. I Nr. 136/2013 sind so zu verstehen, dass sie sich auf jene Fassung dieses Bundesgesetzes beziehen, die es durch das Bundesgesetz BGBl. I Nr. 16/2013 erhalten würde.
 (22) Steht das ZSR in der Zeit bis 1. Juni 2015 aus technischen Gründen bundesweit nicht nur kurzfristig nicht zur Verfügung und können auf Grund der den Behörden zur Verfügung stehenden Informationen Verfahren nach diesem Bundesgesetz nicht mehr ordnungsgemäß bearbeitet oder Bestätigungen in Angelegenheiten der Staatsbürgerschaft nicht ausgestellt werden, kann der Bundesminister für Inneres durch Verordnung anordnen, dass die Staatsbürgerschaftsevidenzen nach den Bestimmungen des Staatsbürgerschaftsgesetzes, BGBL. Nr. 311/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2012 zu führen sind. Diese Verordnung ist aufzuheben, sobald die volle Betriebsfähigkeit des ZSR wieder hergestellt ist. Die in der Zeit der Geltung einer solchen Verordnung entstandenen Daten zu Staatsbürgerschaften sind danach dem Betreiber zur weiteren Verarbeitung im ZSR zu überlassen. Soweit Daten vor der Geltung der Verordnung dem Betreiber überlassen wurden und für die Erledigung eines aktuellen Verfahrens benötigt werden, können diese im Anlassfall vom Betreiber angefordert werden.
 (23) Abs. 22 tritt am 1. November 2014 in Kraft.
+(22) § 33 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2014 tritt mit 1. Jänner 2015 in Kraft.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40154283","since":"2013-11-01","amended_by":"BGBl. I Nr. 136/2013"} -->
+<!-- {"label":"§ 66","id":"NOR40166526","since":"2014-12-30","amended_by":"BGBl. I Nr. 104/2014"} -->
 
 **Vollziehung**
 § 66. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. soweit sie dem Bund zukommt, hinsichtlich
   - a) des § 10 Abs. 6 die Bundesregierung;
   - b) des § 7a Abs. 3, § 19 Abs. 3, § 27 Abs. 2 letzter Satz, § 28 Abs. 4 letzter Satz, § 29 Abs. 2 letzter Satz sowie § 53 Z 2 und 3 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Inneres;
-  - c) der §§ 39a Abs. 2, 41 Abs. 2, 53 Z 4, 56b Abs. 1 zweiter Satz sowie § 58c Abs. 3 der Bundesminister für europäische und internationale Angelegenheiten im Einvernehmen mit dem Bundesminister für Inneres;
+  - c) der §§ 39a Abs. 2, 41 Abs. 2, 53 Z 4, 56b Abs. 1 zweiter Satz sowie § 58c Abs. 3 der Bundesminister für Europa, Integration und Äußeres im Einvernehmen mit dem Bundesminister für Inneres;
   - d) (Anm.: aufgehoben durch BGBl. I Nr. 136/2013)
   - e) des § 58c Abs. 4 der Bundesminister für Finanzen;
   - f) der übrigen Bestimmungen dieses Bundesgesetzes der Bundesminister für Inneres;
