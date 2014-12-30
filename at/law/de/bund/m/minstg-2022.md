@@ -994,6 +994,11 @@ Diese Verpflichtungen gelten vorbehaltlich des Abs. 7 nicht, wenn die technische
 § 64n. (1) § 5 Abs. 3 und § 5 Abs. 4 erster Satz, jeweils in der Fassung des 1. Stabilitätsgesetzes 2012, BGBl. I Nr. 22/2012, treten mit 1. Jänner 2013 in Kraft. § 4 Abs. 1 Z 6, § 7 einschließlich der Überschrift und § 7a einschließlich der Überschrift, jeweils in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010 treten mit Ablauf des 31. Dezember 2012 außer Kraft.
 (2) § 4 Abs. 1 Z 6, § 5 Abs. 3, § 5 Abs. 4 erster Satz und § 7, jeweils in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, sind weiterhin auf Waren anzuwenden, für welche die Steuerschuld vor dem 1. Jänner 2013 entstanden ist. Sofern der Vergütungsberechtigte für das Jahr 2011 eine Vergütung gemäß § 7a Abs. 3 Z 1 beantragt hat, sind § 7a Abs. 1 bis 6, in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010 weiterhin, und § 7a Abs. 7, in der Fassung des Bundesgesetzes, BGBl. I Nr. 112/2012, anzuwenden, wenn der Vergütungsberechtigte für das Jahr 2012 eine Vergütung gemäß § 7a Abs. 3 Z 1 beantragt und der tatsächliche Verbrauch vor dem 1. Jänner 2013 erfolgt.
 
+## § 64o
+<!-- {"label":"§ 64o","id":"NOR40166800","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
+
+§ 64o. § 5 Abs. 5 Z 1a, § 9 Abs. 4, § 17 Abs. 1, § 21 Abs. 3 und Abs. 4 Z 6, § 22 Abs. 1 Z 3, 3a, 5 und 6, § 28 Abs. 2 Z 1a und 1b und § 33 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2014 treten mit 1. Jänner 2015 in Kraft.
+
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12053747","since":"1995-01-01"} -->
 
