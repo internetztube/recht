@@ -1200,7 +1200,7 @@ Weiters muss gewährleistet sein, dass die ausländische Zollbehörde im Falle e
 § 119. Nach Maßgabe des Artikels 229 ZK und des § 78 kann die ersuchte Behörde mit Zustimmung der ersuchenden Behörde der Person, auf die sich das Ersuchen bezieht, eine sonstige Zahlungserleichterung gewähren, sofern nicht die Voraussetzungen der Richtlinie dafür gegeben sind, die Unterstützung nicht zu gewähren. Die von der ersuchten Behörde wegen dieser Zahlungserleichterung erhobenen Zinsen sind an den Staat zu überweisen, in dem die ersuchende Behörde ihren Sitz hat. An den Staat, in dem die ersuchende Behörde ihren Sitz hat, sind ferner alle sonstigen Zinsen zu überweisen, die gemäß den innerstaatlichen Rechts- und Verwaltungsvorschriften für Zahlungsverzug erhoben werden.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40145174","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 120","id":"NOR40166823","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 **Abschnitt H**
 **Inkrafttreten, Übergangs- und Schlußbestimmungen**
@@ -1225,6 +1225,7 @@ Weiters muss gewährleistet sein, dass die ausländische Zollbehörde im Falle e
 (1r) Die §§ 117 Abs. 1 lit. b, 118 Abs. 3 und 119, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2011, treten mit 1. Jänner 2012 in Kraft. Für Amtshilfeersuchen, die vor dem 1. Jänner 2012 gestellt wurden, ist die Bestimmung des § 119 Abs. 1 in der zuvor geltenden Fassung jedoch weiter anzuwenden.
 (1s) § 29 Abs. 1 und § 35 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 (1t) Die §§ 85a bis 85f in der Fassung des BGBl. I Nr. 14/2013 treten mit 1. Jänner 2014 in Kraft.
+(1u) Die §§ 6a, 54a, 55, 85b, 98, 101 und 119a bis 119q in der Fassung des BGBl. I Nr. 105/2014 und die Aufhebung des § 15a treten mit 1. Jänner 2015 in Kraft.
 (2) Gleichzeitig treten außer Kraft:
 - 1. das Zollgesetz 1988, BGBl. Nr. 644, in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993,
 - 2. das Wertzollgesetz 1980, BGBl. Nr. 221/1980, in der Fassung des Bundesgesetzes BGBl. Nr. 377/1989,
@@ -1251,7 +1252,7 @@ samt den zu diesen Bundesgesetzen jeweils ergangenen Verordnungen. Diese Rechtsv
 - – Wachebediensteten-Hilfeleistungsgesetz, BGBl. Nr. 177/1992,
 - – Bundes-Personalvertretungsgesetz.
 _________________________________
-*) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
+*) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen. (Anm.: Das Neapel II-Übereinkommen ist mit 23.6.2009 in Kraft getreten (vgl. BGBl. III Nr. 80/2009).)
 
 ## § 121
 <!-- {"label":"§ 121","id":"NOR12053925","since":"1995-01-01"} -->
