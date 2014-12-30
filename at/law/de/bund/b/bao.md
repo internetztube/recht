@@ -1162,7 +1162,7 @@ Die gemäß den §§ 124 oder 125 zu führenden Bücher und Aufzeichnungen sowie
 § 157. In Abgabenvorschriften enthaltene Bestimmungen über besondere Überwachungsmaßnahmen bleiben unberührt.
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR40145060","since":"2013-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 158","id":"NOR40166802","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 **E. Beistandspflicht.**
 § 158. (1) Die Abgabenbehörden sind für Zwecke der Abgabenerhebung berechtigt, mit allen Dienststellen der Körperschaften des öffentlichen Rechtes (soweit sie nicht als gesetzliche Berufsvertretungen tätig sind) und mit der Oesterreichischen Nationalbank (in ihrer Eigenschaft als Überwachungsstelle für die Devisenbewirtschaftung) unmittelbares Einvernehmen durch Ersuchschreiben zu pflegen. Derartigen Ersuchschreiben ist mit möglichster Beschleunigung zu entsprechen oder es sind die entgegenstehenden Hindernisse sogleich bekanntzugeben; erforderlichenfalls ist Akteneinsicht zu gewähren.
@@ -1172,6 +1172,7 @@ Die gemäß den §§ 124 oder 125 zu führenden Bücher und Aufzeichnungen sowie
 (4a) Das Bundesministerium für Inneres ist verpflichtet, dem Bundesministerium für Finanzen in geeigneter elektronischer Form aus dem Zentralen Melderegister einmal die Identitätsdaten sowie die Daten zur Unterkunft aller im Bundesgebiet Angemeldeten und danach periodisch die Änderungen dieser Daten zu übermitteln. Daten, die nicht mehr die aktuelle Wohnsitzsituation eines Menschen wiedergeben oder für die Vollziehung dieses Bundesgesetzes nicht mehr benötigt werden, sind im Datenbestand des Bundesministeriums für Finanzen sofort zu löschen.
 (4b) Das Bundesministerium für Inneres ist verpflichtet, in geeigneter elektronischer Form die im Kraftfahrzeugzentralregister nach Kraftfahrgesetz 1967 gespeicherten Daten über die Zulassung von Kraftfahrzeugen im Bundesgebiet dem Bundesministerium für Finanzen vierteljährlich zum Zwecke der Erhebung von Abgaben zu übermitteln.
 (4c) Der Verband der Versicherungsunternehmen Österreichs ist verpflichtet, in geeigneter elektronischer Form die in der Genehmigungsdatenbank und der Zulassungsevidenzdatenbank nach Kraftfahrgesetz 1967 geführten Daten über die Zulassung von Kraftfahrzeugen im Bundesgebiet dem Bundesministerium für Finanzen zum Zwecke der Erhebung von Abgaben vierteljährlich zu übermitteln.
+(4d) Zum Zweck der Durchführung von Abgaben- oder Monopolverfahren sind die Kriminalpolizei, die Staatsanwaltschaften und die Gerichte ermächtigt, nach der Strafprozeßordnung 1975 – StPO ermittelte personenbezogene Daten, die für solche Verfahren bedeutsam sind, an die Abgabenbehörde zu übermitteln, wenn Grund zur Annahme besteht, dass Abgabenvorschriften oder Monopolvorschriften verletzt worden sind oder sein können.
 (5) Die Vorschriften zum Schutz des Brief-, Post- und Fernmeldegeheimnisses bleiben unberührt.
 
 ## § 159
@@ -1363,7 +1364,7 @@ Die gemäß den §§ 124 oder 125 zu führenden Bücher und Aufzeichnungen sowie
 (4) Die Gemeinden sind für Zwecke der Erhebung der Grundsteuer berechtigt, nach Maßgabe der technischen Möglichkeiten auf automationsunterstütztem Weg Einsicht in die Berechnungsgrundlagen des Einheitswertes zu nehmen.
 
 ## § 188
-<!-- {"label":"§ 188","id":"NOR40149204","since":"2013-04-18","amended_by":"BGBl. I Nr. 70/2013"} -->
+<!-- {"label":"§ 188","id":"NOR40166803","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 § 188. (1) Festgestellt werden die Einkünfte (der Gewinn oder der Überschuß der Einnahmen über die Werbungskosten)
 - a) aus Land- und Forstwirtschaft,
@@ -1371,13 +1372,13 @@ Die gemäß den §§ 124 oder 125 zu führenden Bücher und Aufzeichnungen sowie
 - c) aus selbständiger Arbeit,
 - d) aus Vermietung und Verpachtung unbeweglichen Vermögens,
 wenn an den Einkünften derselben Einkunftsart mehrere Personen beteiligt sind.
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 144/2001)
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 144/2001)
 (3) Gegenstand der Feststellung gemäß Abs. 1 ist auch die Verteilung des festgestellten Betrages auf die Teilhaber.
 (4) Die Vorschriften des Abs. 1 finden keine Anwendung, wenn
 - a) das unbewegliche Vermögen (Abs. 1 lit. a und d) nicht im Inland gelegen ist,
 - b) in den Fällen des Abs. 1 lit. b und lit. c die Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit weder ihre Geschäftsleitung, noch ihren Sitz, noch eine Betriebsstätte im Inland hat.
 - c) im Falle des Abs. 1 lit. d hinsichtlich aller Grundstücksanteile Wohnungseigentum besteht, sofern die Feststellung nur allgemeine Teile der Liegenschaft (§ 2 Abs. 4 Wohnungseigentumsgesetz 2002) betreffen würde, oder
-- d) sich der alleinige Zweck bei einer nach bürgerlichem Recht nicht rechtsfähigen Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit auf die Erfüllung eines einzigen Werkvertrages oder Werklieferungsvertrages beschränkt.
+- d) sich der alleinige Zweck bei einer nach bürgerlichem Recht nicht rechtsfähigen Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit auf die Erfüllung eines einzigen Werkvertrages oder Werklieferungsvertrages beschränkt, es sei denn, der mit dem Auftraggeber bei Auftragsvergabe vereinbarte Auftragswert übersteigt 700 000 Euro (ohne Umsatzsteuer).
 (5) Werden in einem Dokument, das Form und Inhalt eines Feststellungsbescheides hat, gemeinschaftliche Einkünfte auch Personen oder Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit zugerechnet, die nicht oder nicht mehr rechtlich existent sind (insbesondere infolge Todes, Beendigung der Gesellschaft, Gesamtrechtsnachfolge) oder die nicht oder nicht mehr handlungsfähig sind (zB infolge Sachwalterbestellung), so gilt dies als Feststellung (Abs. 1) und steht der Wirksamkeit als Feststellungsbescheid nicht entgegen. Ein solcher Bescheid wirkt lediglich gegenüber den Übrigen, denen im Spruch des Bescheides Einkünfte zugerechnet bzw. nicht zugerechnet werden.
 
 ## § 190
@@ -1926,6 +1927,11 @@ wenn dies zu einer ungerechtfertigten Bereicherung des Abgabepflichtigen führen
 Der Antrag kann bis zum Ablauf des fünften Kalenderjahres, das auf das Jahr der Einbehaltung folgt, gestellt werden. Für das Verfahren über die Rückzahlung ist die Abgabenbehörde zuständig, der die Erhebung der betroffenen Abgabe obliegt. Betrifft der Antrag im Einkommensteuerrecht geregelte Abzugsteuern, so ist das Finanzamt für das Verfahren über die Rückzahlung örtlich zuständig, dem die Erhebung der Einkommensteuer oder Körperschaftsteuer des Antragstellers obliegt.
 (Anm.: Abs. 4 bis 6 aufgehoben durch BGBl. I Nr. 142/2000)
 
+## § 240a
+<!-- {"label":"§ 240a","id":"NOR40166807","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
+
+§ 240a. Anträge beschränkt Steuerpflichtiger auf Rückzahlung (Zurückzahlung) oder Erstattung (Rückerstattung) der von Abfuhrpflichtigen einbehaltenen Kapitalertragsteuer sind erst nach Ablauf des Jahres der Einbehaltung zulässig, wenn ihre Rechtsgrundlage § 240 Abs. 3, § 94 Z 2 EStG 1988, § 21 Abs. 1 Z 1a KStG 1988 oder eine Bestimmung eines Doppelbesteuerungsabkommens ist. Dies gilt auch für wegen Vorliegens der Voraussetzungen für die Steuerbefreiung nach § 6 Abs. 1 KStG 1988 gestellte Anträge auf Rückzahlungen an ausländische Einrichtungen im Sinn des § 5 Z 4 des Pensionskassengesetzes – PKG, BGBl. Nr. 281/1990.
+
 ## § 241
 <!-- {"label":"§ 241","id":"NOR12044017","since":"1962-01-01"} -->
 
@@ -2098,10 +2104,10 @@ so ist der angefochtene Bescheid nach jeder Richtung abzuändern, aufzuheben ode
 (4) § 281 gilt sinngemäß für Beschwerdevorentscheidungen; § 281 Abs. 2 allerdings nur, soweit sich aus der in § 278 Abs. 3 oder in § 279 Abs. 3 angeordneten Bindung nicht anderes ergibt.
 
 ## § 264
-<!-- {"label":"§ 264","id":"NOR40161289","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"§ 264","id":"NOR40166804","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 **10. Vorlageantrag**
-§ 264. (1) Gegen eine Beschwerdevorentscheidung kann innerhalb eines Monats ab Bekanntgabe (§ 97) der Antrag auf Entscheidung über die Bescheidbeschwerde durch das Verwaltungsgericht gestellt werden (Vorlageantrag).
+§ 264. (1) Gegen eine Beschwerdevorentscheidung kann innerhalb eines Monats ab Bekanntgabe (§ 97) der Antrag auf Entscheidung über die Bescheidbeschwerde durch das Verwaltungsgericht gestellt werden (Vorlageantrag). Der Vorlageantrag hat die Bezeichnung der Beschwerdevorentscheidung zu enthalten.
 (2) Zur Einbringung eines Vorlageantrages ist befugt
 - a) der Beschwerdeführer, ferner
 - b) jeder, dem gegenüber die Beschwerdevorentscheidung wirkt.
@@ -2111,7 +2117,8 @@ so ist der angefochtene Bescheid nach jeder Richtung abzuändern, aufzuheben ode
 - b) § 93 Abs. 6 und § 249 Abs. 1 (Einbringung),
 - c) § 255 (Verzicht),
 - d) § 256 (Zurücknahme),
-- e) § 260 Abs. 1 (Unzulässigkeit, nicht fristgerechte Einbringung).
+- e) § 260 Abs. 1 (Unzulässigkeit, nicht fristgerechte Einbringung),
+- f) § 274 Abs. 3 Z 1 und 2 sowie Abs. 5 (Unterbleiben einer mündlichen Verhandlung).
 (5) Die Zurückweisung nicht zulässiger oder nicht fristgerecht eingebrachter Vorlageanträge obliegt dem Verwaltungsgericht.
 
 ## § 265
@@ -2321,11 +2328,11 @@ so kann das Verwaltungsgericht mit Beschluss die Beschwerde durch Aufhebung des 
 - j) § 280 (Inhalt des Erkenntnisses oder des Beschlusses).
 
 ## § 284
-<!-- {"label":"§ 284","id":"NOR40145118","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 284","id":"NOR40166805","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 **21. Säumnisbeschwerde**
 § 284. (1) Wegen Verletzung der Entscheidungspflicht kann die Partei Beschwerde (Säumnisbeschwerde) beim Verwaltungsgericht erheben, wenn ihr Bescheide der Abgabenbehörden nicht innerhalb von sechs Monaten nach Einlangen der Anbringen oder nach dem Eintritt zur Verpflichtung zu ihrer amtswegigen Erlassung bekanntgegeben (§ 97) werden. Hiezu ist jede Partei befugt, der gegenüber der Bescheid zu ergehen hat.
-(2) Das Verwaltungsgericht hat der Abgabenbehörde aufzutragen, innerhalb einer Frist von bis zu drei Monaten ab Einlangen der Säumnisbeschwerde zu entscheiden und gegebenenfalls eine Abschrift des Bescheides vorzulegen oder anzugeben, warum eine Verletzung der Entscheidungspflicht nicht oder nicht mehr vorliegt. Die Frist kann einmal verlängert werden, wenn die Abgabenbehörde das Vorliegen von in der Sache gelegenen Gründen nachzuweisen vermag, die eine fristgerechte Entscheidung unmöglich machen.
+(2) Das Verwaltungsgericht hat der Abgabenbehörde aufzutragen, innerhalb einer Frist von bis zu drei Monaten ab Einlangen der Säumnisbeschwerde zu entscheiden und gegebenenfalls eine Abschrift des Bescheides vorzulegen oder anzugeben, warum eine Verletzung der Entscheidungspflicht nicht oder nicht mehr vorliegt. Die Frist kann einmal verlängert werden, wenn die Abgabenbehörde das Vorliegen von in der Sache gelegenen Gründen nachzuweisen vermag, die eine fristgerechte Entscheidung unmöglich machen. Wird der Bescheid erlassen oder wurde er vor Einleitung des Verfahrens erlassen, so ist das Verfahren einzustellen.
 (3) Die Zuständigkeit zur Entscheidung geht erst dann auf das Verwaltungsgericht über, wenn die Frist (Abs. 2) abgelaufen ist oder wenn die Abgabenbehörde vor Ablauf der Frist mitteilt, dass keine Verletzung der Entscheidungspflicht vorliegt.
 (4) Säumnisbeschwerden sind mit Erkenntnis abzuweisen, wenn die Verspätung nicht auf ein überwiegendes Verschulden der Abgabenbehörde zurückzuführen ist.
 (5) Das Verwaltungsgericht kann sein Erkenntnis vorerst auf die Entscheidung einzelner maßgeblicher Rechtsfragen beschränken und der Abgabenbehörde auftragen, den versäumten Bescheid unter Zugrundelegung der hiermit festgelegten Rechtsanschauung binnen bestimmter, acht Wochen nicht übersteigender Frist zu erlassen. Kommt die Abgabenbehörde dem Auftrag nicht nach, so entscheidet das Verwaltungsgericht über die Beschwerde durch Erkenntnis in der Sache selbst.
@@ -2641,7 +2648,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40162355","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 323","id":"NOR40166806","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 § 323. (1) Dieses Bundesgesetz tritt am 1. Jänner 1962 in Kraft.
 (2) § 44 Abs. 2 und die Bezeichnung des früheren § 323 Abs. 2 als § 324 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -2658,7 +2665,7 @@ S. 489;
 (11) § 201 und § 214 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2002 sind erstmals auf Abgaben anzuwenden, für die der Abgabenanspruch nach dem 31. Dezember 2002 entsteht. Die Bindungswirkung gemäß § 289 Abs. 3 und § 290 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2002 kommt erstmals am 1. Jänner 2003 erlassenen Berufungsentscheidungen zu. § 292 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 97/2002, ist für von Berufungssenaten im Sinne des § 260 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 97/2002, erlassene Entscheidungen auch nach In-Kraft-Treten des § 292 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2002, anzuwenden.
 (12) Anträge auf Entscheidung durch den gesamten Berufungssenat können abweichend von § 282 Abs. 1 Z 1 bis 31. Jänner 2003 bei den im § 249 genannten Abgabenbehörden für am 1. Jänner 2003 noch unerledigte Berufungen gestellt werden; solche Anträge können weiters in Fällen, in denen nach der vor 1. Jänner 2003 geltenden Rechtslage durch den Berufungssenat zu entscheiden war und diese Entscheidung durch den Verfassungsgerichtshof oder den Verwaltungsgerichtshof aufgehoben wird, innerhalb eines Monates ab Zustellung der Aufhebung gestellt werden. Anträge auf Durchführung einer mündlichen Berufungsverhandlung können abweichend von § 284 Abs. 1 Z 1 bis 31. Jänner 2003 bei den im § 249 genannten Abgabenbehörden für Berufungen, über die nach der vor 1. Jänner 2003 geltenden Rechtslage nicht durch den Berufungssenat zu entscheiden war, gestellt werden. Nach § 284 Abs. 1 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 97/2002, gestellte Anträge auf mündliche Verhandlung gelten ab 1. Jänner 2003 als auf Grund des § 284 Abs. 1 Z 1 gestellt.
 (13) Die Maßnahmen, die für eine unverzügliche Aufnahme der Tätigkeit des unabhängigen Finanzsenates erforderlich sind, dürfen bereits ab dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 97/2002 folgenden Tag getroffen werden. Entsendungen nach den §§ 263 ff in der Fassung vor dem Bundesgesetz BGBl. I Nr. 97/2002, gelten als für den unabhängigen Finanzsenat bis 1. Jänner 2005 erfolgt; dies gilt nicht für von den Berufsvertretungen der Notare, Rechtsanwälte und Wirtschaftstreuhänder entsendete Mitglieder sowie für entsendete Notare, Rechtsanwälte und Wirtschaftstreuhänder.
-(14) (Anm.: Durch Art. 2 § 2 Abs. 2 Z 5, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
+(Anm.: Abs. 14 wurde durch Art. 2 § 2 Abs. 2 Z 5, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (15) Die §§ 59, 61, 148, 149, 150, 151 und 240 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2003 treten mit 1. März 2004 in Kraft. Von sich aus der Neufassung der §§ 59 und 61 ergebenden Übergängen der Zuständigkeit ist der Abgabepflichtige in Kenntnis zu setzen. Solange eine solche Verständigung nicht erfolgt ist, können Anbringen auch noch bei der vor dem In-Kraft-Treten der Neufassungen zuständig gewesenen Abgabenbehörde eingebracht werden. Delegierungsbescheide (§ 71), die den §§ 59 oder 61 in der Fassung der Neufassung entgegenstehen, verlieren insoweit mit 1. März 2004 ihre Wirkung.
 (16) Die §§ 207, 209, 209a und 304 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2004 treten mit 1. Jänner 2005 in Kraft. § 209 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2004 tritt für Nachforderungen bzw. Gutschriften als Folge einer Außenprüfung (§ 147 Abs. 1), wenn der Beginn der Amtshandlung vor dem 1. Jänner 2005 gelegen ist, erst mit 1. Jänner 2006 in Kraft.
 (17) § 57 in der Fassung des Bundesgesetzes BGBl. I Nr. 180/2004 ist ab 1. Februar 2005 anzuwenden. Von sich aus der Neufassung des § 57 ergebenden Übergängen der Zuständigkeit ist der Abgabepflichtige in Kenntnis zu setzen. Solange eine solche Verständigung nicht erfolgt ist, können Anbringen auch noch bei der vor dem In-Kraft-Treten der Neufassungen zuständig gewesenen Abgabenbehörde eingebracht werden. Delegierungsbescheide (§ 71), die dem § 57 in der Fassung der Neufassung entgegenstehen, verlieren insoweit mit 1. Februar 2005 ihre Wirkung.
@@ -2692,6 +2699,7 @@ Die §§ 212 Abs. 2 und 212a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr
 (41) Die §§ 81 Abs. 10, 86a, 185, 207 Abs. 2, 261 Abs. 2, 264 Abs. 5, 272 Abs. 2 und 4, 274 Abs. 1, 280 und 288 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014 treten mit 1. März 2014 in Kraft.
 (42) Wurde eine Berufung vor dem 1. Jänner 2014, ohne vorher eine Berufungsvorentscheidung zu erlassen, der Abgabenbehörde zweiter Instanz vorgelegt, so ist § 262 (Erlassung einer Beschwerdevorentscheidung) nicht anwendbar.
 (43) § 125 Abs. 1 lit. a in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, ist erstmals auf in den Jahren 2013 und 2014 ausgeführte Umsätze anzuwenden.
+(44) § 188 Abs. 4 lit. d in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2014 ist erstmals auf Feststellungen anzuwenden, die Wirtschaftsjahre betreffen, die nach dem 31. Dezember 2014 beginnen, wenn die Vereinbarung des Auftragswertes bei Auftragsvergabe nach dem 31. Dezember 2014 erfolgt. § 240a in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2014 ist erstmals für nach dem 31. Dezember 2014 erfolgte Einbehaltungen anzuwenden.
 
 ## § 323a
 <!-- {"label":"§ 323a","id":"NOR40118966","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
