@@ -32,20 +32,10 @@ language_status: "official"
 
 § 4. Übergeordnete Kreditinstitute, die einen Konzernabschluss gemäß § 59 BWG erstellen, haben die Daten des geprüften Konzernabschlusses gemäß § 44 Abs. 1 BWG und die sonstigen Vermögens und Erfolgsdaten entsprechend Anlage B1 zu gliedern.
 
-## § 5
-<!-- {"label":"§ 5","id":"NOR40085425","since":"2007-01-01"} -->
-
-§ 5. Übergeordnete Kreditinstitute, die einen Konzernabschluss gemäß § 59a BWG erstellen, haben die Daten des geprüften Konzernabschlusses gemäß § 44 Abs. 1 BWG und die sonstigen Vermögens- und Erfolgsdaten entsprechend Anlage B2 zu gliedern.
-
 ## § 5a
 <!-- {"label":"§ 5a","id":"NOR40166504","since":"2014-12-12"} -->
 
 § 5a. Bei Kreditinstitutsgruppen, deren übergeordnetes Institut eine FinanzHoldinggesellschaft oder eine MutterfinanzHoldinggesellschaft oder eine EWRMutterfinanzHoldinggesellschaft mit Sitz in einem anderen Mitgliedstaat gemäß § 30 Abs. 2 BWG ist, hat das übergeordnete Kreditinstitut die Meldung gemäß § 4 sowohl unter Einbeziehung als auch unter Ausklammerung dieser FinanzHoldinggesellschaft oder MutterfinanzHoldinggesellschaft oder EWRMutterfinanzHoldinggesellschaft mit Sitz in einem anderen Mitgliedstaat (mehrfache Konsolidierung) vorzunehmen.
-
-## § 5b
-<!-- {"label":"§ 5b","id":"NOR40140815","since":"2012-06-30"} -->
-
-§ 5b. Den für übergeordnete Kreditinstitute geltenden Meldepflichten dieser Verordnung hat für den Kreditinstitute-Verbund die Zentralorganisation nachzukommen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40166505","since":"2014-12-12","amended_by":"BGBl. II Nr. 342/2014"} -->
@@ -105,12 +95,3 @@ language_status: "official"
 **(§ 59 BWG)**
 **gemäß § 4 JKABV**
 (Anm.: Anlage B1 ist als PDF dokumentiert)
-
-## Anl. 2/2
-<!-- {"label":"Anl. 2/2","id":"NOR40116900","since":"2010-03-19"} -->
-
-**Anlage B2**
-**Konzernabschluss**
-**(§ 59a BWG)**
-**gemäß § 5 JKAB-V**
-(Anm.: Anlage B2 ist als PDF dokumentiert)
