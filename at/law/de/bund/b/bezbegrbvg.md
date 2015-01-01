@@ -109,17 +109,34 @@ des im § 5 Abs. 2 vorgesehenen Betrages zu Grunde zu legen ist.
 (4) Abs. 1 und 3 gelten für Mitglieder der Landtage mit der Maßgabe, dass die Veröffentlichung durch den Präsidenten des jeweiligen Landtages zu erfolgen hat. Die Form der Veröffentlichung bleibt diesem überlassen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12016205","since":"1997-08-01"} -->
+<!-- {"label":"§ 10","id":"NOR40163042","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
 
-**Obergrenzen für sonstige Funktionäre**
+**Sonstige Regelungen**
 § 10. (1) Die Obergrenzen für die monatlichen Bezüge von nach dem Inkrafttreten dieses Bundesverfassungsgesetzes bestellten Funktionären betragen
 - 1. für das höchste Organ der Oesterreichischen Nationalbank 250%,
   - 2. a) für die obersten Funktionäre der gesetzlichen beruflichen Vertretungen auf Bundesebene 140%,
   - b) für die obersten Funktionäre der gesetzlichen beruflichen Vertretungen auf Landesebene 130%,
 - 3. für die Präsidenten und Obleute der Sozialversicherungsträger 40%
 des Ausgangsbetrages nach § 1.
-(2) Die Bezüge von Funktionären der Oesterreichischen Nationalbank, der gesetzlichen beruflichen Vertretungen und der Sozialversicherungsträger sind im Rahmen der Obergrenzen des Abs. 1 festzulegen, wobei der Bezug für die einzelnen Funktionen unter Berücksichtigung des jeweiligen Verantwortungs- und Aufgabenbereiches und Unterschieden in der Funktion, bei Funktionen auf Landesebene auch unter Berücksichtigung der flächenmäßigen Größe und der Einwohnerzahl des Landes festzulegen ist. Eine Pensionsregelung für erstmals bestellte Funktionäre hat den Grundsätzen der entsprechenden bezügerechtlichen Regelung des Bundes zu folgen.
-(3) Eine Pensionsregelung für neu oder weiter bestellte Funktionäre der Oesterreichischen Nationalbank hat den Grundsätzen der entsprechenden bezügerechtlichen Regelung des Bundes zu folgen, wobei früher erworbene Anwartschaften auf Pensionsansprüche gegenüber der Oesterreichischen Nationalbank unter Zugrundelegung der Bemessungsgrundlage des nach der Wiederbestellung gebührenden Bezuges gewahrt bleiben.
+(2) Die Bezüge von Funktionären und Bediensteten der Oesterreichischen Nationalbank und von Funktionären der gesetzlichen beruflichen Vertretungen und der Sozialversicherungsträger sind im Rahmen der Obergrenzen des Abs. 1 festzulegen, wobei der Bezug für die einzelnen Funktionen bzw. Tätigkeiten unter Berücksichtigung des jeweiligen Verantwortungs- und Aufgabenbereiches und Unterschieden in der Funktion bzw. Tätigkeit, bei Funktionen bzw. Tätigkeiten auf Landesebene auch unter Berücksichtigung der flächenmäßigen Größe und der Einwohnerzahl des Landes festzulegen ist. Eine Pensionsregelung für diese Funktionäre hat den Grundsätzen der entsprechenden bezügerechtlichen Regelung des Bundes zu folgen.
+(3) Die Obergrenze
+- 1. für Ruhebezüge und Versorgungsbezüge von Funktionären und Bediensteten von Rechtsträgern, die der Kontrolle des Rechnungshofes unterliegen, sowie deren Angehörigen und Hinterbliebenen sowie
+- 2. für die gesetzliche Pensionsversicherung oder ihr entsprechende Alterssicherungssysteme ergänzende leistungsorientierte Alters-, Invaliditäts- oder Hinterbliebenenversorgungsleistungen des Arbeitgebers an die in Z 1 genannten Funktionäre und Bediensteten
+beträgt das Zweifache der jeweils geltenden monatlichen Höchstbeitragsgrundlage nach § 45 des Allgemeinen Sozialversicherungsgesetzes – ASVG, BGBl. Nr. 189/1955. Ansprüche auf eine Pensionsleistung aus der gesetzlichen Pensionsversicherung oder aus einem ihr entsprechenden Alterssicherungssystem sind nicht zu berücksichtigen.
+(4) Die Bundesgesetzgebung ist befugt, für
+- 1. Funktionäre und Bedienstete von Rechtsträgern, die der Kontrolle des Rechnungshofes unterliegen, einen – dem Dienstrecht der Bundesbeamten grundsätzlich entsprechenden – Beitrag von den Bezügen,
+- 2. ehemalige Funktionäre und Bedienstete von Rechtsträgern, die der Kontrolle des Rechnungshofes unterliegen, ihre Angehörigen und Hinterbliebenen einen angemessenen Sicherungsbeitrag von den Leistungen gemäß Abs. 3
+festzulegen, der an jenen Rechtsträger zu leisten ist, von dem sie die Bezüge oder Leistungen beziehen.
+(5) Ein Sicherungsbeitrag gemäß Abs. 4 Z 2 von Leistungen, die die jeweils geltende monatliche Höchstbeitragsgrundlage nach § 45 ASVG übersteigen, darf höchstens
+- 1. 10% für jenen Teil, der 100% der monatlichen Höchstbeitragsgrundlage übersteigt,
+- 2. 20% für jenen Teil, der 200% der monatlichen Höchstbeitragsgrundlage übersteigt, sowie
+- 3. 25% für jenen Teil, der 300% der monatlichen Höchstbeitragsgrundlage übersteigt,
+betragen.
+(6) Unbeschadet des § 2 Abs. 3 ist die Landesgesetzgebung befugt, dem Abs. 4 vergleichbare Regelungen für
+- 1. Funktionäre und Bedienstete von Rechtsträgern im Sinne des Art. 14b Abs. 2 Z 2 BVG, die der Kontrolle des Rechnungshofes unterliegen,
+- 2. ehemalige Funktionäre und Bedienstete von Rechtsträgern gemäß Z 1 sowie deren Angehörige und Hinterbliebene
+zu treffen. Abs. 5 gilt sinngemäß.
+(7) Für Funktionäre und Bedienstete von Rechtsträgern, die der Kontrolle des Rechnungshofes unterliegen, sowie deren Angehörige und Hinterbliebene können, soweit sie nicht von Abs. 6 erfasst sind, den Bestimmungen des Dienstrechts der Bundesbeamten betreffend die Versetzung in den Ruhestand sowie die Bemessung und Anpassung der Ruhe- und Versorgungsbezüge vergleichbare Regelungen getroffen werden. Dies gilt nicht, wenn die genannten Personen auf Grund dieser Tätigkeit den Bestimmungen der gesetzlichen Pensionsversicherung oder Bestimmungen, die in ihren Grundsätzen jenen der gesetzlichen Pensionsversicherung entsprechen, unterliegen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40163043","since":"2014-07-10","amended_by":"BGBl. I Nr. 46/2014"} -->
