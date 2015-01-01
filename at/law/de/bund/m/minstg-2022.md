@@ -196,15 +196,14 @@ wenn es auf Grund eines Freischeines (§ 12 Abs. 1) eingeführt, abgegeben oder 
 - 4. die Mineralölsteuer von der Eingangsabgabenfreiheit nach § 2 Abs. 1 des Zollrechts-Durchführungsgesetzes auszunehmen, soweit dies zur Umsetzung der von der Europäischen Gemeinschaft erlassenen Rechtsvorschriften oder zur Gewährleistung der Gleichmäßigkeit der Besteuerung erforderlich ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40137488","since":"2013-01-01","amended_by":"BGBl. I Nr. 22/2012"} -->
+<!-- {"label":"§ 5","id":"NOR40166793","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 **Steuererstattung oder Steuervergütung im Steuergebiet**
 § 5. (1) Die entrichtete Steuer wird auf Antrag erstattet oder vergütet
 - 1. für nachweislich im Steuergebiet versteuertes, nicht gebrauchtes Mineralöl, das in ein Steuerlager aufgenommen worden ist,
 - 2. für nachweislich im Steuergebiet versteuerte Mineralöle der im § 2 Abs. 8 Z 5 lit. a bis c und Z 6 bezeichneten Art, Kraftstoffe oder Heizstoffe, die nachweislich auf andere Art als zum Antrieb von Motoren, zur Herstellung von Treibstoffen oder zum Verheizen im Steuergebiet verwendet worden sind;
 - 3. für nachweislich im Steuergebiet versteuerte Kraftstoffe, Heizstoffe, Heizöle oder Flüssiggase, die im Steuergebiet zu einem Zweck verwendet worden sind, für den ein niedrigerer als der der Besteuerung zugrunde gelegte Steuersatz vorgesehen ist. In diesen Fällen ist nur die Steuerdifferenz zu erstatten oder zu vergüten.
-- 4. (Anm.: aufgehoben durch BGBl. Nr. 297/1995)
-- 5. (Anm.: aufgehoben durch BGBl. Nr. 297/1995)
+- 4. und 5. (Anm.: aufgehoben durch BGBl. Nr. 297/1995)
 (2) Erstattungs- oder vergütungsberechtigt ist
 - 1. in den Fällen des Abs. 1 Z 1 der Inhaber des Steuerlagers,
 - 2. im übrigen derjenige, für dessen Rechnung die Mineralöle, Kraftstoffe oder Heizstoffe verwendet wurden.
@@ -212,6 +211,7 @@ wenn es auf Grund eines Freischeines (§ 12 Abs. 1) eingeführt, abgegeben oder 
 (4) Wurde für Mineralöle, Kraftstoffe oder Heizstoffe, die nach § 4 Abs. 1 Z 5, 7 und 9 steuerfrei sind, die Mineralölsteuer entrichtet, so ist sie auf Antrag des Verwenders zu erstatten oder zu vergüten. Im Falle der nach § 4 Abs. 1 Z 5 steuerfreien Waren hat die Inanspruchnahme durch die betreffende Vertretung und im Falle einer Begünstigung des Personals einer internationalen Einrichtung durch diese Einrichtung unter Anschluss der Belege zu erfolgen.
 (5) Die Erstattung oder Vergütung der Mineralölsteuer obliegt
 - 1. in den Fällen des Abs. 1 Z 1 dem Zollamt, in dessen Bereich sich das Steuerlager befindet,
+- 1a. in den Fällen des Abs. 3 in Verbindung mit § 4 Abs. 1 Z 1 oder 2 dem Zollamt, in dessen Bereich sich das Steuerlager oder Zolllager befindet, aus welchem das Mineralöl abgegeben wurde,
 - 2. in den Fällen des Abs. 4 in Verbindung mit § 4 Abs. 1 Z 5 dem Zollamt Wien,
 - 3. in den übrigen Fällen dem Zollamt, in dessen Bereich sich der Betrieb oder der Geschäfts- oder Wohnsitz des Verwenders befindet, in Ermangelung eines solchen, dem Zollamt Innsbruck.
 (6) Erstattungs- und Vergütungsanträge sind nur für volle Kalendermonate zulässig. Sie sind bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Aufnahme oder die Verwendung des Mineralöls, Kraftstoffs oder Heizstoffs folgenden Kalenderjahres zu stellen.
@@ -243,14 +243,14 @@ wenn die Antriebsenergie des mit Gasöl betriebenen Motors ausschließlich für 
 (4) Der Antrag auf Mineralölsteuervergütung ist bei dem Zollamt, in dessen Bereich sich die begünstigte Anlage befindet, schriftlich einzubringen. Der Antrag ist nur für volle Kalendermonate zulässig und bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Verwendung des Gasöls folgenden Kalenderjahres zu stellen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40115200","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 9","id":"NOR40166794","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 **3. Gekennzeichnetes Gasöl**
 **Begriff, Verwendung**
 § 9. (1) Gasöl der Unterpositionen 2710 19 41 bis 2710 19 49 der Kombinierten Nomenklatur, das zu dem im § 3 Abs. 1 Z 5 angeführten Steuersatz abgegeben werden soll, ist besonders zu kennzeichnen (gekennzeichnetes Gasöl). Im Steuergebiet darf die Kennzeichnung nur in einem Steuerlager erfolgen, das über eine Bewilligung nach Abs. 3 verfügt, andernfalls gilt das Gasöl nicht als gekennzeichnet.
 (2) Zur besonderen Kennzeichnung ist das Gasöl zu färben und mit einem Zusatz zu versehen, der auch in starken Verdünnungen nachweisbar ist. Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung die Art der Kennzeichnungsstoffe und die Mengen, welche in dem zum Verheizen bestimmten Gasöl enthalten sein müssen, zu bestimmen. Sind EG-rechtlich Kennzeichnungen vorgesehen, ist dabei auf diese Bedacht zu nehmen.
 (3) Dem Inhaber eines Steuerlagers ist auf Antrag die Bewilligung zur Kennzeichnung von Gasöl zu erteilen, wenn in seinem Betrieb geeignete Dosiereinrichtungen, Rührwerke oder vergleichbare Einrichtungen vorhanden sind, mit deren Hilfe eine ordnungsgemäße Kennzeichnung gewährleistet ist. Der Antrag ist bei dem für die Erteilung der Bewilligung für das Steuerlager zuständigen Zollamt schriftlich einzubringen. Der Antrag muß alle Angaben über die für die Erteilung der Bewilligung geforderten Voraussetzungen enthalten; beizufügen sind die Unterlagen über den Nachweis oder die Glaubhaftmachung der Angaben. Die Bewilligung ist zu widerrufen, wenn Gasöl nicht ordnungsgemäß gekennzeichnet wird oder die Einrichtungen, die zur Kennzeichnung verwendet werden, eine ordnungsgemäße Kennzeichnung nicht mehr gewährleisten.
-(4) In das Steuergebiet eingebrachtes Gasöl gilt vorbehaltlich gegenteiliger Feststellung als gekennzeichnet, wenn eine Bescheinigung der für den Lieferer zuständigen Verbrauchsteuerverwaltung, des Herstellers oder des ausländischen Kennzeichners darüber vorgelegt wird, daß das Gasöl außerhalb des Steuergebiets gekennzeichnet worden ist und nach Art und Menge mindestens die in der nach Abs. 2 erlassenen Verordnung genannten Kennzeichnungsstoffe enthält.
+(4) In das Steuergebiet eingebrachtes Gasöl gilt vorbehaltlich gegenteiliger Feststellung als gekennzeichnet, wenn eine Bescheinigung der für den Lieferer zuständigen Verbrauchsteuerverwaltung, des Herstellers oder des ausländischen Kennzeichners darüber vorgelegt wird, daß das Gasöl außerhalb des Steuergebiets gekennzeichnet worden ist und nach Art und Menge die in der nach Abs. 2 erlassenen Verordnung genannten Kennzeichnungsstoffe enthält.
 (5) Mineralöle der im § 3 Abs. 1 Z 4 bezeichneten Art, ausgenommen das im Abs. 1 angeführte Gasöl, dürfen nicht
 - 1. mit der für gekennzeichnetes Gasöl vorgesehenen Kennzeichnung versehen werden oder
 - 2. in das Steuergebiet eingebracht oder im Steuergebiet in den Verkehr gebracht werden, wenn sie die nach Abs. 2 vorgesehene Kennzeichnung aufweisen.
@@ -333,10 +333,10 @@ ist verboten.
 (3) Der Inhaber des Freischeins ist verpflichtet, den Freischein und die amtlichen Abschriften des Freischeins binnen zwei Wochen nach dem Ende des darin angegebenen Zeitraumes dem Zollamt zurückzugeben. Wenn das Recht, Mineralöl auf Grund eines Freischeins steuerfrei zu beziehen, schon vor dem Ende des im Freischein angegebenen Zeitraumes erloschen ist, so ist dieser binnen zwei Wochen, gerechnet vom Zeitpunkt des Erlöschens, zurückzugeben.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40014012","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 17","id":"NOR40166795","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 **Freischein, Erlöschen**
-§ 17. (1) Für das Erlöschen des Freischeins gilt § 28 Abs. 1 und Abs. 2 Z 1 und 4 sinngemäß. Weiters ist der Freischein zu widerrufen, wenn innerhalb eines Zeitraumes von zwei Jahren kein Mineralöl bezogen wurde.
+§ 17. (1) Für das Erlöschen des Freischeins gelten § 28 Abs. 1 und Abs. 2 Z 1, 1a, 1b und 4 sinngemäß. Weiters ist der Freischein zu widerrufen, wenn innerhalb eines Zeitraumes von zwei Jahren kein Mineralöl bezogen wurde.
 (2) Wenn ein Freischein auf Grund anderer Abgabenvorschriften zurückgenommen oder aufgehoben wird, sind die Bestimmungen dieses Bundesgesetzes über den Widerruf eines Herstellungsbetriebes (§ 28) sinngemäß anzuwenden. Wird die Zurücknahme oder Aufhebung mit rückwirkender Kraft ausgesprochen, dann gilt das Mineralöl, welches ab dem Zeitpunkt der Rückwirkung auf Grund dieses Freischeins bezogen wurde, als im Zeitpunkt des Bezuges bestimmungswidrig verwendet.
 (3) Liegt im Zeitpunkt der Abgabe kein gültiger Freischein des Empfängers mehr vor, entsteht die Steuerschuld auch für den Inhaber des erloschenen Freischeins.
 
@@ -363,7 +363,7 @@ ist verboten.
 (2) Die Bestimmungen des § 19 Abs. 2 und 3 gelten sinngemäß.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40115201","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 21","id":"NOR40166796","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 **6. Entstehung, Anmeldung und Fälligkeit der Steuer**
 **Steuerschuld**
@@ -379,30 +379,32 @@ ist verboten.
 durch eine Verwendung nach dieser Abgabe und in jenen Fällen, in denen der Kraftstoff oder Heizstoff in einem Steuerlager zur Herstellung von Mineralöl einem solchen beigemischt wird, entsteht keine Steuerschuld;
 - 6. daß ein Kraftstoff oder ein Heizstoff, für den noch keine Steuerschuld entstanden ist, im Steuergebiet als Treibstoff oder zum Verheizen verwendet wird, es sei denn, diese Verwendung ist steuerfrei.
 (2) Ist für Mineralöle die Steuerschuld nicht auf Grund einer sonstigen Bestimmung dieses Bundesgesetzes entstanden, so entsteht sie dadurch, daß die Mineralöle im Steuergebiet als Treibstoff oder zum Verheizen verwendet werden, es sei denn, diese Verwendung ist steuerfrei.
-(3) Wird Mineralöl ohne Bewilligung gewerblich hergestellt, entsteht die Steuerschuld mit der Herstellung des Mineralöls.
+(3) Wird Mineralöl ohne Bewilligung gewonnen oder bearbeitet (hergestellt), entsteht die Steuerschuld mit der Herstellung des Mineralöls.
 (3a) Die Steuerschuld entsteht nicht, wenn das Mineralöl auf Grund seiner Beschaffenheit oder in Folge unvorhersehbarer Ereignisse oder höherer Gewalt vollständig zerstört oder unwiederbringlich verloren gegangen ist. Mineralöl gilt dann als vollständig zerstört oder unwiederbringlich verloren gegangen, wenn es als solches nicht mehr genutzt werden kann. Die vollständige Zerstörung sowie der unwiederbringliche Verlust des Mineralöls sind dem Zollamt nachzuweisen.
 (4) Die Steuerschuld entsteht
 - 1. in den Fällen des Abs. 1 Z 1 im Zeitpunkt der Entnahme in den freien Verkehr;
 - 2. in den Fällen des Abs. 1 Z 2 lit. a und der Z 3 im Zeitpunkt des Bezuges;
 - 3. in den Fällen des Abs. 1 Z 2 lit. b und der Z 3a, 4 und 6 und des Abs. 2 im Zeitpunkt der Unregelmäßigkeit, Verwendung oder Abgabe;
 - 4. in den Fällen des Abs. 1 Z 5 im Zeitpunkt der Abgabe;
-- 5. in den Fällen des Abs. 3 im Zeitpunkt der Herstellung.
+- 5. in den Fällen des Abs. 3 im Zeitpunkt der Herstellung;
+- 6. zum Zeitpunkt der Überführung des Mineralöls in den steuerrechtlich freien Verkehr durch die Einfuhr (§ 39), es sei denn, das Mineralöl wird unmittelbar am Ort der Einfuhr in ein Verfahren der Steueraussetzung überführt.
 (5) Eine Wegbringung von Mineralöl liegt vor, wenn es aus einem Steuerlager oder einem Verwendungsbetrieb entfernt oder in einem Steuerlager in den Kraftstoffbehälter eines Fahrzeuges gefüllt wird.
 (6) Eine Verwendung von Mineralöl oder Kraftstoff als Treibstoff liegt vor, wenn das Mineralöl oder der Kraftstoff als Treibstoff verwendet oder in einen Behälter eingefüllt wird, der mit einem Motor in Verbindung steht, oder wenn ein Behälter, in dem sich ein Mineralöl oder ein Kraftstoff befindet, mit einem Motor verbunden wird. Als Verwender gilt im ersten Fall, wer das Mineralöl oder den Kraftstoff verwendet, im zweiten Fall, wer das Mineralöl oder den Kraftstoff in den Behälter einfüllt, und im dritten Fall, wer die Verbindung des Behälters mit dem Motor herstellt.
 (7) Eine Verwendung von Mineralöl oder Heizstoff zum Verheizen liegt vor, wenn das Mineralöl oder der Heizstoff verheizt oder in einen Behälter eingefüllt wird, der mit der Anlage, die zum Heizen dient, in Verbindung steht, oder wenn ein Behälter, in dem sich ein Mineralöl oder ein Heizstoff befindet, mit einer Anlage, die zum Heizen dient, verbunden wird. Als Verwender gilt im ersten Fall, wer das Mineralöl oder den Heizstoff verwendet, im zweiten Fall, wer das Mineralöl oder den Heizstoff in den Behälter einfüllt, und im dritten Fall, wer die Verbindung des Behälters mit der Anlage herstellt.
 (8) Die Steuerschuld entsteht nicht, wenn das Mineralöl unter Steueraussetzung aus dem Steuergebiet oder einem anderen Mitgliedstaat über Drittländer oder Drittgebiete in das Steuergebiet befördert wird.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40115202","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 22","id":"NOR40166797","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 **Steuerschuldner**
 § 22. (1) Steuerschuldner ist oder sind
 - 1. in den Fällen des § 21 Abs. 1 Z 1 der Inhaber des Steuerlagers, daneben bei einer unrechtmäßigen Wegbringung oder Entnahme die Person, die das Mineralöl weggebracht oder entnommen hat oder in deren Namen das Mineralöl weggebracht oder entnommen wurde, sowie jede Person, die an der unrechtmäßigen Wegbringung oder Entnahme beteiligt war;
 - 2. in den Fällen des § 21 Abs. 1 Z 2 und 3 der Inhaber des Freischeins, wenn er vor Entstehung der Steuerschuld die Verfügungsmacht am Mineralöl erlangt hat, sonst der Lieferer;
-- 3. in den Fällen des § 21 Abs. 1 Z 3a, 4 und 6 sowie des Abs. 2 der Verwender, der Lieferer oder derjenige, der das steuerfrei bezogene Mineralöl oder die steuerfrei bezogenen Kraftstoffe oder Heizstoffe zu einem nicht begünstigten Zweck abgibt oder verwendet;
+- 3. in den Fällen des § 21 Abs. 1 Z 3a der Steuerlagerinhaber als Versender oder der registrierte Versender (§ 33) und daneben jede andere Person, die Sicherheit geleistet hat, die Person, die das Mineralöl aus der Beförderung entnommen hat oder in deren Namen das Mineralöl entnommen wurde, sowie jede Person, die an der unrechtmäßigen Entnahme beteiligt war oder wusste oder hätte wissen müssen, dass die Entnahme unrechtmäßig war;
+- 3a. in den Fällen des § 21 Abs. 1 Z 4 und 6 sowie des § 21 Abs. 2 der Verwender, der Lieferer oder derjenige, der das steuerfrei bezogene Mineralöl oder die steuerfrei bezogenen Kraftstoffe oder Heizstoffe zu einem nicht begünstigten Zweck abgibt oder verwendet;
 - 4. in den Fällen des § 21 Abs. 1 Z 5, wenn der Kraftstoff oder der Heizstoff im Rahmen eines Betriebes abgegeben wird, dessen Geschäftsleitung sich im Steuergebiet befindet, der Inhaber dieses Betriebes; ist dies nicht der Fall, der Verwender;
-- 5. in den Fällen des § 21 Abs. 3 der Hersteller sowie jede an der Herstellung beteiligte Person;
-- 6. in den Fällen des § 21 Abs. 8
+- 5. in den Fällen des § 21 Abs. 3 der Hersteller, jede an der Herstellung beteiligte Person, sowie jede Person, in deren Gewahrsame sich das ohne Bewilligung hergestellte Mineralöl befindet;
+- 6. in den Fällen des § 21 Abs. 4 Z 6
   - a) die Person, die nach den Zollvorschriften verpflichtet ist, das Mineralöl anzumelden oder in deren Namen das Mineralöl angemeldet wird,
   - b) jede andere Person, die an einer unrechtmäßigen Einfuhr beteiligt ist.
 (2) Schulden mehrere Personen die Steuer, so sind diese gesamtschuldnerisch zur Erfüllung dieser Schuld verpflichtet.
@@ -475,7 +477,7 @@ wenn das Mineralöl nicht weiter bearbeitet und nicht zum Antrieb von Motoren od
 (7) Als Betriebsinhaber gilt die Person oder Personenvereinigung, auf deren Namen oder Firma die Bewilligung lautet.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12055280","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 28","id":"NOR40166798","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 **Herstellungsbetriebe, Erlöschen der Bewilligung**
 § 28. (1) Das Recht zur Führung eines Herstellungsbetriebes erlischt:
@@ -486,6 +488,8 @@ wenn das Mineralöl nicht weiter bearbeitet und nicht zum Antrieb von Motoren od
 - 5. durch die Eröffnung des Konkurses über das Vermögen des Inhabers des Herstellungsbetriebes oder durch die Ablehnung der Eröffnung des Konkurses mangels Masse.
 (2) Die Bewilligung ist zu widerrufen:
 - 1. wenn nachträglich Tatsachen eingetreten sind, bei deren Vorliegen im Zeitpunkt der Erteilung der Bewilligung der Antrag abzuweisen gewesen wäre, und das Recht zur Führung des Herstellungsbetriebes nicht bereits kraft Gesetzes erloschen ist;
+- 1a. wenn nachträglich Tatsachen hervorkommen, bei deren Kenntnis vor der Erteilung der Bewilligung der Antrag abzuweisen gewesen wäre;
+- 1b. wenn der Inhaber des Herstellungsbetriebes Verpflichtungen, die sich aus der Bewilligung ergeben, nicht binnen einer vom Zollamt gesetzten Frist erfüllt;
 - 2. wenn im Betrieb während eines ununterbrochenen Zeitraumes von mehr als sechs Monaten kein Mineralöl hergestellt oder gelagert wurde;
 - 3. wenn eine vom Inhaber des Herstellungsbetriebes bestellte Sicherheit, die unzureichend geworden ist, nicht binnen einer vom Zollamt gesetzten Frist ergänzt oder durch eine anderweitige Sicherheit ersetzt wurde;
 - 4. wenn Tatsachen die Annahme rechtfertigen, daß der Eingang der Mineralölsteuer für das hergestellte oder gelagerte Mineralöl gefährdet ist, es sei denn, es wird eine entsprechende Sicherheit geleistet.
@@ -561,7 +565,7 @@ zu beziehen. Der Bezug durch eine Einrichtung des öffentlichen Rechts steht dem
 (4) Der Antrag ist bei dem Zollamt schriftlich einzubringen, in dessen Bereich der Antragsteller seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet bei dem Zollamt, in dessen Bereich sich der Betrieb des Antragstellers befindet oder der erstmalige Bezug erfolgen soll. Für das Erlöschen der Bewilligung gilt § 28 sinngemäß.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40143936","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 33","id":"NOR40166799","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 **Registrierter Versender**
 § 33. (1) Registrierte Versender im Sinne dieses Bundesgesetzes sind natürliche oder juristische Personen oder Personenvereinigungen ohne eigene Rechtspersönlichkeit, denen von einem anderen Mitgliedstaat oder nach Abs. 2 die Bewilligung erteilt worden ist, Mineralöl vom Ort der Einfuhr unter Steueraussetzung zu versenden.
@@ -573,7 +577,7 @@ zu beziehen. Der Bezug durch eine Einrichtung des öffentlichen Rechts steht dem
 - 4. die Art und die Menge der zu versendenden Waren.
 Die Unterlagen für den Nachweis oder die Glaubhaftmachung der Angaben sind dem Antrag beizufügen.
 (4) Der Antrag ist bei dem Zollamt schriftlich einzubringen, in dessen Bereich der Antragsteller seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet bei dem Zollamt, in dessen Bereich sich der Betrieb des Antragstellers oder der Ort der erstmaligen Einfuhr befindet.
-(5) Für das Erlöschen der Bewilligung gelten § 28 Abs. 1, Abs. 2 Z 1, 3 und 4, Abs. 3 und 4 sinngemäß.
+(5) Für das Erlöschen der Bewilligung gelten § 28 Abs. 1, Abs. 2 mit Ausnahme der Z 2, Abs. 3 und 4 sinngemäß.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40014049","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
