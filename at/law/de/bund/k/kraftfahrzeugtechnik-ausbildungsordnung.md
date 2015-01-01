@@ -13,7 +13,7 @@ language_status: "official"
 # Kraftfahrzeugtechnik-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40102717","since":"2009-05-01"} -->
+<!-- {"label":"§ 1","id":"NOR40151336","since":"2015-01-01","amended_by":"BGBl. II Nr. 141/2013"} -->
 
 **Lehrberuf Kraftfahrzeugtechnik**
 § 1. (1) Der Lehrberuf Kraftfahrzeugtechnik ist als Modullehrberuf eingerichtet.
@@ -23,21 +23,23 @@ language_status: "official"
 - 3. Motorradtechnik (H3)
 (3) Zur Vertiefung und Spezialisierung der Ausbildung kann folgendes Spezialmodul gewählt werden:
 - 1. Systemelektronik (S1)
+- 2. Hochvolt-Antriebe (S2)
+(3a) Das Spezialmodul Hochvolt-Antriebe ist als Ausbildungsversuch eingerichtet. Dieses Spezialmodul kann nur bis zum Ablauf des 30. Juni 2020 absolviert werden.
 (4) Folgende Kombinationen von Haupt- und Spezialmodulen sind möglich:
 | Hauptmodule | können kombiniert werden mit |
-| H1 | H2 | H3 | S1 |
-| H1 | x | x | x |
-| Dauer | 4 Jahre | 4 Jahre | 4 Jahre |
-| H2 | x | x | x |
-| Dauer | 4 Jahre | 4 Jahre | 4 Jahre |
-| H3 | x | x | x |
-| Dauer | 4 Jahre | 4 Jahre | 4 Jahre |
+| H1 | H2 | H3 | S1 | S2 |
+| H1 | x | x | x | x |
+| Dauer | 4 Jahre | 4 Jahre | 4 Jahre | 4 Jahre |
+| H2 | x | x | x | x |
+| Dauer | 4 Jahre | 4 Jahre | 4 Jahre | 4 Jahre |
+| H3 | x | x | x | x |
+| Dauer | 4 Jahre | 4 Jahre | 4 Jahre | 4 Jahre |
 (5) In den ersten zwei Lehrjahren ist das Grundmodul zu vermitteln. Die Ausbildung im Grundmodul und im gewählten Hauptmodul dauert dreieinhalb Jahre. Wird ein weiteres Hauptmodul oder das Spezialmodul absolviert, dauert die Lehrzeit vier Jahre. Die Ausbildung im Modullehrberuf Kraftfahrzeugtechnik dauert höchstens vier Jahre.
 (6) Die in dieser Verordnung gewählten Begriffe schließen jeweils die männliche und weibliche Form ein. Im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Kraftfahrzeugtechniker, Kraftfahrzeugtechnikerin) zu bezeichnen.
 (7) Alle auszubildenden bzw. absolvierten Hauptmodule und Spezialmodule sind im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis durch einen entsprechenden Hinweis neben der Bezeichnung des Lehrberufs zu vermerken.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40102718","since":"2009-05-01"} -->
+<!-- {"label":"§ 2","id":"NOR40151337","since":"2015-01-01"} -->
 
 **Berufsprofil**
 § 2. (1) Im Grundmodul und Hauptmodul Personenkraftwagentechnik ausgebildete Lehrlinge sind nach der Berufsausbildung im Lehrbetrieb und in der Berufsschule in der Lage, folgende Tätigkeiten auszuführen:
@@ -68,9 +70,14 @@ language_status: "official"
 - 1. Durchführen von Prüf-, Ausbau-, Montage-, Instandsetzungs-, Wartungs- und Programmierarbeiten an der Komfortelektronik und an Diebstahlschutzsystemen,
 - 2. Durchführen von Prüf-, Ausbau-, Montage-, Instandsetzungs-, Wartungs- und Programmierarbeiten an der audiovisuellen Telekommunikations- und Unterhaltungselektronik,
 - 3. Beraten von Kunden über die Bedienung, Einstellung und Programmierung von Diebstahlschutzsystemen und Gerten der Komfort- und Kommunikationselektronik.
+(5) Im Spezialmodul Hochvolt-Antriebe ausgebildete Lehrlinge sind nach der Berufsausbildung im Lehrbetrieb und in der Berufsschule in der Lage, folgende Tätigkeiten auszuführen:
+- 1. Diagnostizieren von Fehlern an alternativen Antrieben wie zB Elektromotoren, Hybridmotoren, Brennstoffzellenantrieben usw. sowie an den dafür benötigten Aggregaten mittels computergestützter Diagnosemethoden,
+- 2. Durchführen von Prüf-, Ausbau-, Montage-, Instandsetzungs- und Wartungsarbeiten an alternativen Antrieben wie zB Elektromotoren, Hybridmotoren, Brennstoffzellenantrieben usw. sowie an den dafür benötigten Aggregaten und Einzelbaugruppen,
+- 3. Diagnostizieren von Fehlern an Hochvolt-Komponenten mittels computergestützter Diagnosemethoden,
+- 4. Durchführen von Prüf-, Ausbau-, Montage-, Instandsetzungs- und Wartungsarbeiten an Hochvolt-Komponente unter Anwendung der Sicherheitskonzepte.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40102719","since":"2009-05-01"} -->
+<!-- {"label":"§ 3","id":"NOR40151338","since":"2015-01-01","amended_by":"BGBl. II Nr. 141/2013"} -->
 
 **Berufsbild**
 § 3. (1) Zum Erwerb der Kompetenzen im Sinne des Berufsprofils ist der Lehrling bis zum Ende des Grundmoduls in folgenden Kenntnissen und Fertigkeiten auszubilden:
@@ -209,6 +216,20 @@ language_status: "official"
 | 8. | Kenntnis der elektronischen On-Board-, Motormanagement- und BUS-Systeme |
 | 9. | Auswerten und Beurteilen der Anzeigen der elektronischen On-Board- und Motormanagementsysteme sowie Durchführen von daraus resultierenden Reparaturen |
 | 10. | Beraten von Kunden über die Bedienung, Einstellung und Programmierung von Diebstahlschutzsystemen und Geräten der Komfort- und Kommunikationselektronik |
+| Pos. | Spezialmodul Hochvolt-Antriebe |
+| 1. | Kenntnis der Mess-, Steuer- und Regeltechnik |
+| 2. | Kenntnis des Aufbaus (Komponenten) und der Funktionsweise von Kraftfahrzeugen mit alternativen Antrieben |
+| 3. | Kenntnis des Aufbaus und der Funktionsweise von alternativen Antrieben wie zB Elektromotoren, Hybridmotoren, Brennstoffzellenantrieben usw. sowie der dafür benötigten Aggregate sowie des Aufbaus und der Funktion der Einzelbaugruppen |
+| 4. | Kenntnis der technischen Zusammenhänge, Abläufe, Wirkungsweisen und Einsatzmöglichkeiten von Energiespeichermöglichkeiten für alternative Antriebe |
+| 5. | Diagnostizieren von Fehlern an alternativen Antrieben wie zB Elektromotoren, Hybridmotoren, Brennstoffzellenantrieben usw. sowie an den dafür benötigten Aggregaten und Einzelbaugruppen mittels computergestützter Diagnosemethoden |
+| 6. | Mitarbeiten bei Prüf-, Ausbau-, Montage-, Instandsetzungs- und Wartungsarbeiten an alternativen Antrieben wie zB Elektromotoren, Hybridmotoren, Brennstoffzellenantrieben usw. sowie an den dafür benötigten Aggregaten und Einzelbaugruppen |
+| 7. | Kenntnis der Sicherheitskonzepte von Hochvolt-eigensicheren Fahrzeugen wie Trennung der Spannungsnetze, farbliche Kennzeichnung der Hochvolt-Kabel, Kennzeichnung der Hochvolt-Komponenten und –bauteile sowie der Hochvolt-Batterie und des Service-Steckers (Service Disconnect) |
+| 8. | Kenntnis des Umgangs mit Hochvolt-Komponenten an Kraftfahrzeugen nach SoP (Start of Production) wie Spannungsfreischalten des Kraftfahrzeuges, Feststellen der Spanungsfreiheit, Sichern gegen Widerstand |
+| 9. | Diagnostizieren von Fehlern an Hochvolt-Komponenten mittels computergestützter Diagnosemethoden |
+| 10. | Mitarbeiten bei Prüf-, Ausbau-, Montage-, Instandsetzungs- und Wartungsarbeiten an Hochvolt-Komponenten unter Anwendung der Sicherheitskonzepte |
+| 11. | Kenntnis der einschlägigen Normen sowie der berufsspezifischen technischen und rechtlichen Bestimmungen |
+| 12. | Kenntnis der einschlägigen Sicherheitsvorschriften |
+(6) Bei der Vermittlung sämtlicher Berufsbildpositionen ist den Bestimmungen des Kinder- und Jugendlichen-Beschäftigungsgesetzes, BGBl. Nr. 599/1987, (KJBG) zu entsprechen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40102720","since":"2011-01-01"} -->
@@ -331,6 +352,12 @@ Einen betrieblichen Arbeitsauftrag, welcher Kenntnisse und Fertigkeiten umfasst,
 (7) Gleichzeitig mit dem Vorschlag des für die Vorsitzführung in Aussicht genommenen fachkundigen Experten sind dem Landesschulrat die Aufgabenstellungen der schriftlichen Klausurarbeiten zu übermitteln. Die Aufgabenstellungen der mündlichen Prüfung sind dem Vorsitzenden spätestens am Prüfungstag vor Beginn der Prüfung zur Genehmigung vorzulegen.
 (8) Die Beurteilung der Prüfung gemäß Abs. 2 erfolgt durch die Prüfer im Einvernehmen mit dem Vorsitzenden. Im Zweifel gibt die Stimme des Vorsitzenden den Ausschlag.
 (9) Die Prüfung gemäß Abs. 2 kann anlässlich der Lehrabschlussprüfung nicht wiederholt werden. Bei Nichtbestehen erfolgt die Zulassung zur Berufsreifeprüfung nach den Bestimmungen des Bundesgesetzes über die Berufsreifeprüfung.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40151353","since":"2015-01-01","amended_by":"BGBl. II Nr. 141/2013"} -->
+
+**Evaluierung**
+§ 16. Die Zweckmäßigkeit der Ausbildung im Spezialmodul Hochvolt-Antriebe ist unter Heranziehung eines Berufsforschungsinstitutes zu evaluieren. Der Bundes-Berufsausbildungsbeirat hat bis zum 30. Juni 2019 ein Gutachten (Befund, Motivenbericht und Schlussfolgerungen) über die Überführung des Spezialmoduls Hochvolt-Antriebe in die Regelausbildung an den Bundesminister für Wirtschaft, Familie und Jugend zu erstatten. Sofern bei der Erarbeitung eines Gutachtens keine Stimmeneinhelligkeit zustande kommt, ist gemäß § 31 Abs. 7 BAG vorzugehen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40151352","since":"2013-05-28","amended_by":"BGBl. II Nr. 141/2013"} -->
