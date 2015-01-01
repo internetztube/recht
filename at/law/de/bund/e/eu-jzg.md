@@ -26,6 +26,7 @@ language_status: "official"
   - d) Vollstreckung von Geldsanktionen;
   - e) Überwachung von Entscheidungen, in denen Bewährungsmaßnahmen angeordnet oder alternative Sanktionen verhängt wurden;
   - f) Überwachung von Entscheidungen über die Anwendung gelinderer Mittel; und
+  - g) Anerkennung Europäischer Schutzanordnungen und Erteilung nationaler Anordnungen.
 - 2. die Rechtshilfe in Strafsachen, einschließlich der Bildung gemeinsamer Ermittlungsgruppen, der Zusammenarbeit mit Eurojust und dem Europäischen Justiziellen Netz (EJN) sowie der Zustellung von Urkunden;
 - 3. die Übertragung der Strafverfolgung und die Übertragung der Strafvollstreckung.
 (2) Soweit sich aus den Bestimmungen dieses Bundesgesetzes nichts anderes ergibt, gilt das Auslieferungs- und Rechtshilfegesetz (ARHG), BGBl. Nr. 529/1979, sinngemäß.
@@ -41,7 +42,7 @@ language_status: "official"
   - a) dessen Justizbehörde den Europäischen Haftbefehl erlassen hat;
   - b) in dem ein Urteil ergangen ist, mit dem eine Freiheitsstrafe oder eine mit Freiheitsentziehung verbundene vorbeugende Maßnahme verhängt wurde; oder
   - c) in dem eine Entscheidung getroffen wurde, in der Bewährungsmaßnahmen angeordnet oder alternative Sanktionen verhängt wurden;
-- 3a. „Anordnungsstaat“ der Staat, in dem eine Entscheidung über die Anwendung gelinderer Mittel getroffen wurde;
+- 3a. „Anordnungsstaat“ der Staat, in dem eine Entscheidung über die Anwendung gelinderer Mittel getroffen oder der Staat, in dem eine Schutzmaßnahme angeordnet wurde, auf deren Grundlage eine Europäische Schutzanordnung erlassen wurde;
 - 4. „ausstellende Justizbehörde“ die Justizbehörde
   - a) des Ausstellungsstaats, die nach dessen Recht für die Ausstellung eines Europäischen Haftbefehls zuständig ist, oder
   - b) des Entscheidungsstaats, die eine Sicherstellungsentscheidung erlassen, für vollstreckbar erklärt oder auf andere Weise bestätigt hat;
@@ -58,10 +59,13 @@ language_status: "official"
   - e) dem ein Urteil, mit dem eine Freiheitsstrafe oder eine mit Freiheitsentziehung verbundene vorbeugende Maßnahme verhängt wurde, zum Zweck der Vollstreckung übermittelt worden ist;
   - f) in dem Entscheidungen, in denen Bewährungsmaßnahmen angeordnet oder alternative Sanktionen verhängt wurden, überwacht und Folgeentscheidungen getroffen werden;
   - g) in dem Entscheidungen über die Anwendung gelinderer Mittel überwacht werden;
+  - h) dem eine Europäische Schutzanordnung zum Zwecke der Anerkennung und Erteilung nationaler Anordnungen übermittelt wurde;
 - 8. „Mitgliedstaat“ ein Staat, der Mitglied der Europäischen Union ist;
 - 9. „Drittstaat“ ein Staat, der kein Mitglied der Europäischen Union ist;
 - 10. „Eurojust“ die durch Beschluss des Rates der Europäischen Union vom 28. Februar 2002 zur Verstärkung der Bekämpfung der schweren Kriminalität eingerichtete Stelle mit eigener Rechtspersönlichkeit;
 - 11. „Vermögensrechtliche Anordnung“ Konfiskation (§ 19a StGB), Verfall (§§ 20, 20b StGB), Einziehung (§ 26 StGB) und jede andere im Entzug eines Vermögenswertes oder Gegenstandes bestehende Strafe, vorbeugende Maßnahme oder Rechtsfolge, die nach Durchführung eines strafgerichtlichen Verfahrens im In- oder Ausland ausgesprochen wird, mit Ausnahme von Geldstrafen, Geldbußen, Opferentschädigungen und Verfahrenskosten;
+- 12. „Europäische Schutzanordnung“ eine von einer Justizbehörde oder sonstigen zuständigen Behörde eines Mitgliedstaats im Zusammenhang mit einer Schutzmaßnahme (Z 13) erteilte Anordnung, auf deren Grundlage die zuständige Behörde eines anderen Mitgliedstaats nach nationalem Recht Anordnungen zur Fortsetzung des Schutzes der geschützten Person in diesem Mitgliedstaat erteilt;
+- 13. „Schutzmaßnahme“ eine im anordnenden Staat in einem Strafverfahren ergangene Entscheidung, mit der einer natürlichen Person („gefährdende Person“) eine oder mehrere Anordnungen erteilt werden, um eine andere Person („geschützte Person“) vor einer strafbaren Handlung gegen ihr Leben, ihre körperliche oder seelische Integrität, ihre Würde, ihre persönliche Freiheit oder ihre sexuelle Integrität zu schützen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40095336","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
