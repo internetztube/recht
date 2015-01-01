@@ -305,17 +305,20 @@ Zeiten, während welcher eine im Artikel 58 L-VG genannte Person mit der Fortfü
 (2) Auf die Versorgungsbezüge des überlebenden Ehegatten und der Waisen ist § 31 mit der Maßgabe anzuwenden, daß bei der im § 31 vorgesehenen Vergleichsberechnung jener Hundertsatz des Bezuges nach § 28 Abs. 2 zugrunde zu legen ist, der dem Hundertsatz des nach Abs. 1 bemessenen Versorgungsbezuges entspricht.
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG40014060","since":"2013-01-01","amended_by":"LGBl. Nr. 80/2012"} -->
+<!-- {"label":"§ 37","id":"LBG40016736","since":"2015-01-01","amended_by":"LGBl. Nr. 55/2014"} -->
 
 **§ 37**
-(1) Auf die in diesem Artikel geregelte Versorgung sind die die §§ 13, 14, 15, 21, 22, 23 Abs. 1, und die §§ 27, 28, 34, 39 bis 47 und 49 LBPG 2002 in der jeweils geltenden Fassung anzuwenden. Die Bestimmungen über den Beitrag gemäß § 15 LBPG 2002 sind mit folgenden Maßgaben anzuwenden:
-- 1. An die Stelle des Ausdrucks „monatlich wiederkehrende Geldleistungen nach diesem Gesetz“ tritt der Ausdruck „monatlich wiederkehrende Geldleistungen nach diesem Artikel“.
-- 2. Der für Ansprüche nach Z 1 zu leistende Beitrag beträgt im Fall des § 15 Abs. 2 Z 1 LBPG 2002 in der jeweils geltenden Fassung
-  - a) für die unter dem Betrag von 4 230 Euro liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 7,8 % und
-  - b) für die über den Betrag von 4 230 Euro liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 14,8 %.
-- 3. Der für Ansprüche nach Z 1 zu leistende Beitrag beträgt im Fall des § 15 Abs. 2 Z 2 LBPG 2002 in der jeweils geltenden Fassung
-  - a) für die unter dem Betrag von 4 230 Euro liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 8 % und
-  - b) für die über den Betrag von 4 230 Euro liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 15 %.
+Auf die in diesem Artikel geregelte Versorgung sind die §§ 13, 15, 21, 22, 23 Abs. 1 und die §§ 27, 28, 34 und 39 bis 47 LBPG 2002 in der jeweils geltenden Fassung anzuwenden. Die Bestimmungen über den Beitrag gemäß § 15 LBPG 2002 sind mit folgenden Maßgaben anzuwenden:
+- 1. An die Stelle des Ausdrucks ‚monatlich wiederkehrende Geldleistungen nach diesem Gesetz‘ tritt der Ausdruck ‚monatlich wiederkehrende Geldleistungen nach diesem Artikel‘.
+- 2. Der für monatlich wiederkehrende Geldleistungen nach Z 1 zu leistende Beitrag beträgt
+  - a) im Fall des § 15 Abs. 2 Z 1 LBPG 2002 in der jeweils geltenden Fassung
+    - aa) für die unter dem Betrag von 4 230 Euro liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 7,8%,
+    - bb) für jene Teile der wiederkehrenden Leistung ab dem Betrag von 4 230 Euro bis zu jenem Betrag, der dem Zweifachen der jeweils geltenden monatlichen Höchstbeitragsgrundlage nach § 19 Abs. 4 LBPG 2002 entspricht, sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 14,8%;
+  - b) im Fall des § 15 Abs. 2 Z 2 LBPG 2002 in der jeweils geltenden Fassung
+    - aa) für die unter dem Betrag von 4 230 Euro liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 8%,
+    - bb) für jene Teile der wiederkehrenden Leistung ab dem Betrag von 4 230 Euro bis zu jenem Betrag, der dem Zweifachen der jeweils geltenden monatlichen Höchstbeitragsgrundlage nach § 19 Abs. 4 LBPG 2002 entspricht, sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 15%;
+  - c) für die Teile der wiederkehrenden Leistung, die das Zweifache der jeweils geltenden monatlichen Höchstbeitragsgrundlage nach § 19 Abs. 4 LBPG 2002 übersteigen bis zu jenem Betrag, der dem Dreifachen der jeweils geltenden monatlichen Höchstbeitragsgrundlage nach § 19 Abs. 4 LBPG 2002 entspricht, sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 20% und
+  - d) für die Teile der wiederkehrenden Leistung, die das Dreifache der jeweils geltenden monatlichen Höchstbeitragsgrundlage nach § 19 Abs. 4 LBPG 2002 übersteigen, sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 25%.
 
 ## § 37a
 <!-- {"label":"§ 37a","id":"LBG40012136","since":"2011-05-27","amended_by":"LGBl. Nr. 37/2011"} -->
@@ -483,11 +486,11 @@ Für Personen, die die Funktion des Landeshauptmannes am 1. Juli 1998 ausüben o
 (Anm.: entfallen mit LGBl. Nr. 15/2004)
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"LBG40014077","since":"2013-01-01","amended_by":"LGBl. Nr. 80/2012"} -->
+<!-- {"label":"Art. 2","id":"LBG40016735","since":"2015-01-01","amended_by":"LGBl. Nr. 55/2014"} -->
 
 **Änderungen des Burgenländischen Bezügegesetzes**
 **A**
-Gesetz vom 16. Juni 1988, LGBl. Nr. 52, mit dem das Burgenländische Bezügegesetz geändert wird.
+**Gesetz vom 16. Juni 1988, LGBl. Nr. 52, mit dem das Burgenländische Bezügegesetz geändert wird.**
 **Artikel I**
 Das Burgenländische Bezügegesetz, LGBl. Nr. 14/1973, zuletzt geändert durch das Landesgesetz LGBl. Nr. 6/1986, wird wie folgt geändert:
 - 1. (1) Die Bezüge, die den im § 1 Abs. 1 des Burgenländischen Bezügegesetzes genannten obersten Organen gebühren, sind für die Zeit vom 1. Juli 1988 bis zum 31. Dezember 1988 auf der Bemessungsgrundlage des Gehaltes eines Landesbeamten des Dienstandes der Allgemeinen Verwaltung, Dienstklasse IX im Jahre 1987 zu ermitteln.
@@ -496,15 +499,15 @@ Das Burgenländische Bezügegesetz, LGBl. Nr. 14/1973, zuletzt geändert durch d
 **Artikel II**
 Dieses Gesetz tritt mit 1. Juli 1988 in Kraft.
 **B**
-Gesetz vom 14. Dezember 1990, LGBl. Nr. 33/1991, mit dem das Burgenländische Bezügegesetz geändert wird.
+**Gesetz vom 14. Dezember 1990, LGBl. Nr. 33/1991, mit dem das Burgenländische Bezügegesetz geändert wird.**
 **Artikel I**
-**(Im Text des Gesetzes bereits eingearbeitet)**
+(Im Text des Gesetzes bereits eingearbeitet)
 **Artikel II**
 Im Falle des Zusammentreffens von zwei oder mehreren Ruhebezügen (Versorgungsbezügen) ist der Art. I Z 6 nur anzuwenden, wenn mindestens einer dieser Ruhebezüge (Versorgungsbezüge) nach dem Zeitpunkt des Inkrafttretens dieses Gesetzes anfällt.
 **C**
-Gesetz vom 22. Oktober 1992, LGBl. Nr. 93, mit dem das Burgenländische Bezügegesetz geändert wird, in der Fassung des Gesetzes LGBl. Nr. 22/1994 und LGBl. Nr. 13/1998 (Art. II), LGBl. Nr. 15/2004 (Art. II), LGBl. Nr. 47/2005 (Art. II), LGBl. Nr. 37/2011 (Art. II), LGBl. Nr. 80/2012 (Art. II)
+**Gesetz vom 22. Oktober 1992, LGBl. Nr. 93, mit dem das Burgenländische Bezügegesetz geändert wird, in der Fassung des Gesetzes LGBl. Nr. 22/1994 und LGBl. Nr. 13/1998 (Art. II), LGBl. Nr. 15/2004 (Art. II), LGBl. Nr. 47/2005 (Art. II), LGBl. Nr. 37/2011 (Art. II), LGBl. Nr. 80/2012 (Art. II), LGBl. Nr. 55/2014 (Art. II)**
 **Artikel 1**
-**(Im Text des Gesetzes bereits eingearbeitet)**
+(Im Text des Gesetzes bereits eingearbeitet)
 **Artikel 2**
 **Übergangsbestimmungen**
 (1) Die §§ 9 sowie 18 bis 26 des Burgenländischen Bezügegesetzes in der bis zum Inkrafttreten dieses Gesetzes geltenden Fassung sind nach Maßgabe der folgenden Absätze weiterhin anzuwenden auf:
@@ -556,26 +559,29 @@ Der Waisenversorgungsbezug beträgt
   - 2. für jede Vollwaise 36 %
 des Ruhebezuges, der der ruhebezugsfähigen Gesamtzeit des Mitgliedes des Landtages und dem Bezug nach § 19 Abs. 1 entspricht.“
 - 11. § 25 lautet:
-**„§ 25**
-Die §§ 13, 14, 15, 21, 22, 23 Abs. 1, und die §§ 27, 28, 34, 39 bis 47 und 49 LBPG 2002 in der jeweils geltenden Fassung sind anzuwenden. Die Bestimmungen über den Beitrag gemäß § 15 LBPG 2002 sind mit folgenden Maßgaben anzuwenden:
-  - 1. An die Stelle des Ausdrucks ‚monatlich wiederkehrende Geldleistungen nach diesem Gesetz, tritt der Ausdruck ‚monatlich wiederkehrende Geldleistungen nach diesem Artikel,.
-  - 2. Der für Ansprüche nach Z 1 zu leistende Beitrag beträgt im Fall des § 15 Abs. 2 Z 1 LBPG 2002 in der jeweils geltenden Fassung
-    - a) für die unter dem Betrag von 4 320 Euro liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 7,8 % und
-    - b) für die über dem Betrag von 4 320 Euro liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 14,8 %.
-  - 3. Der für Ansprüche nach Z 1 zu leistende Beitrag beträgt im Fall des § 15 Abs. 2 Z 2 LBPG 2002 in der jeweils geltenden Fassung
-    - a) für die unter dem Betrag von 4 320 Euro liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 8 % und
-    - b) für die über dem Betrag von 4 320 Euro liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 15 %.,“
+**‚§ 25**
+Die §§ 13, 15, 21, 22, 23 Abs. 1 und die §§ 27, 28, 34 und 39 bis 47 LBPG 2002 in der jeweils geltenden Fassung sind anzuwenden. Die Bestimmungen über den Beitrag gemäß § 15 LBPG 2002 sind mit folgenden Maßgaben anzuwenden:
+- 1. An die Stelle des Ausdrucks ‚monatlich wiederkehrende Geldleistungen nach diesem Gesetz‘ tritt der Ausdruck ‚monatlich wiederkehrende Geldleistungen nach diesem Artikel‘.
+- 2. Der für monatlich wiederkehrende Geldleistungen nach Z 1 zu leistende Beitrag beträgt
+  - a) im Fall des § 15 Abs. 2 Z 1 LBPG 2002 in der jeweils geltenden Fassung
+    - aa) für die unter dem Betrag von 4 230 Euro liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 7,8%,
+    - bb) für jene Teile der wiederkehrenden Leistung ab dem Betrag von 4 230 Euro bis zu jenem Betrag, der dem Zweifachen der jeweils geltenden monatlichen Höchstbeitragsgrundlage nach § 19 Abs. 4 LBPG 2002 entspricht, sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 14,8%;
+  - b) im Fall des § 15 Abs. 2 Z 2 LBPG 2002 in der jeweils geltenden Fassung
+    - aa) für die unter dem Betrag von 4 230 Euro liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 8%,
+    - bb) für jene Teile der wiederkehrenden Leistung ab dem Betrag von 4 230 Euro bis zu jenem Betrag, der dem Zweifachen der jeweils geltenden monatlichen Höchstbeitragsgrundlage nach § 19 Abs. 4 LBPG 2002 entspricht, sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 15%;
+  - c) für die Teile der wiederkehrenden Leistung, die das Zweifache der jeweils geltenden monatlichen Höchstbeitragsgrundlage nach § 19 Abs. 4 LBPG 2002 übersteigen bis zu jenem Betrag, der dem Dreifachen der jeweils geltenden monatlichen Höchstbeitragsgrundlage nach § 19 Abs. 4 LBPG 2002 entspricht, sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 20% und
+  - d) für die Teile der wiederkehrenden Leistung, die das Dreifache der jeweils geltenden monatlichen Höchstbeitragsgrundlage nach § 19 Abs. 4 LBPG 2002 übersteigen, sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 25%.‘
 (11) Folgende Bestimmungen in der jeweils geltenden Fassung sind auf nach dem Eingetragene Partnerschaft-Gesetz eingetragene Partnerinnen und Partner von Mitgliedern des Landtages sinngemäß anzuwenden:
 - 1. §§ 22, 23, 24, 24a und 25 des Burgenländischen Bezügegesetzes,
 - 2. § 16 Abs. 2 bis 4, §§ 17 bis 22 und 26 mit Ausnahme des Abs. 6 Z 3 lit. b und § 28 LBPG 2002,
 jeweils mit den in den Abs. 1 bis 10 in der jeweils geltenden Fassung genannten Maßgaben.
 (Hinweis: Z 11 wurde laut LGBl. Nr. 15/2004 entfernt und laut LGBl. Nr. 37/2011 angefügt)
 **D**
-Gesetz vom 27. Jänner 1994, LGBl. Nr. 22/1994, mit dem das Burgenländische Bezügegesetz geändert wird.
+**Gesetz vom 27. Jänner 1994, LGBl. Nr. 22/1994, mit dem das Burgenländische Bezügegesetz geändert wird.**
 **Artikel I**
-**(Im Text des Gesetzes bereits eingearbeitet)**
+(Im Text des Gesetzes bereits eingearbeitet)
 **Artikel II**
-**(Im Text des Gesetzes, mit dem das Bgld. Bezügegesetz geändert wird, LGBl. Nr. 93/1992, bereits eingearbeitet)**
+(Im Text des Gesetzes, mit dem das Bgld. Bezügegesetz geändert wird, LGBl. Nr. 93/1992, bereits eingearbeitet)
 **Artikel III**
 (1) Die Bezüge, die den im § 1 Abs. 1 des Burgenländischen Bezügegesetzes genannten obersten Organen gebühren, sind für die Zeit vom 1. Jänner 1994 bis 31. Dezember 1994 auf der Bemessungsgrundlage des Gehaltes eines Landesbeamten des Dienststandes der jeweiligen Gehaltsstufe der Dienstklasse IX in der am 31. Dezember 1993 geltenden Höhe zu ermittlen.
 (2) Abs. 1 ist bei der Ermittlung der Amtszulage gemäß § 5 Abs. 2 des Burgenländischen Bezügegesetzes, bei der Ermittlung der Vergütungen für den Reiseaufwand gemäß § 14 Abs. 1 des Burgenländischen Bezügegesetzes und bei der Ermittlung der Ruhe- und Versorgungsbezüge, die aufgrund des Burgenländischen Bezügegesetzes gebühren, sinngemäß anzuwenden.
@@ -587,7 +593,7 @@ Es treten in Kraft:
 - 4. Artikel III mit 1. Jänner 1994 und
 - 5. die übrigen Bestimmungen mit dem auf die Kundmachung dieses Gesetzes folgenden Tag.
 **E**
-Auf Grund des Artikels 2 des Gesetzes LGBl. Nr. 93/1992 weiterhin anzuwendende §§ 9 sowie 18 bis 26 des Burgenländischen Bezügegesetzes in der gem. Artikel II des Gesetzes LGBl. Nr. 22/1994 und LGBl. Nr. 15/2004 geänderten Fassung:
+**Auf Grund des Artikels 2 des Gesetzes LGBl. Nr. 93/1992 weiterhin anzuwendende §§ 9 sowie 18 bis 26 des Burgenländischen Bezügegesetzes in der gem. Artikel II des Gesetzes LGBl. Nr. 22/1994 und LGBl. Nr. 15/2004 geänderten Fassung:**
 **§ 9*1**
 (1) Die Mitglieder des Landtages, der Landeshauptmannstellvertreter und die Landesräte haben einen monatlichen Pensionsbeitrag sowie einen monatlichen Pensionsbeitrag von jeder Sonderzahlung zu entrichten.
 (2)*2 Der monatliche Pensionsbeitrag beträgt für Mitglieder des Landtages 13 v.H., für den Landeshauptmann-Stellvertreter und die Landesräte 16 v.H. des Bezuges bzw. des gemäß § 7 Abs. 2 oder § 8*3 verringerten Bezuges und der Sonderzahlungen.
@@ -687,11 +693,11 @@ Die §§ 13, 14, 15, 21, 22, 23 Abs. 1, 27, 28, 29, 34, 39 bis 47 und 49 bis 52 
 (3) In Fällen, in denen die sonstigen Voraussetzungen des Abs. 1 zutreffen, jedoch die Leistungen des Landes Burgenland und eines anderen Rechtsträgers in gleicher Höhe gebühren, gebühren die nach diesem Artikel in Betracht kommenden Leistungen nur dann, wenn die zuletzt ausgeübte Funktion die eines Mitgliedes des Burgenländischen Landtages war. Ist eine dieser Bestimmungen entsprechende Einschränkung in den in Betracht kommenden bunds- und landesgesetzlichen Vorschriften nicht vorgesehen, so gebühren in solchen Fällen nach diesem Artikel keine Leistungen.
 * Fassung gem. Art. I Z 5 des Gesetzes LGBl. Nr. 21/1979
 **F**
-Gesetz vom 13. November 2003, mit dem das Burgenländische Bezügegesetz und das Gesetz Nr. 93/1992 geändert werden, LGBl. Nr. 15/2004
+**Gesetz vom 13. November 2003, mit dem das Burgenländische Bezügegesetz und das Gesetz Nr. 93/1992 geändert werden, LGBl. Nr. 15/2004**
 **Artikel I**
-**(Im Text des Gesetzes bereits eingearbeitet)**
+(Im Text des Gesetzes bereits eingearbeitet)
 **Artikel II**
-**(Im Text des Gesetzes bereits eingearbeitet)**
+(Im Text des Gesetzes bereits eingearbeitet)
 **Artikel III**
 (1) An die Stelle des in Art. I Z 5 (§ 32 Abs. 1 des Burgenländischen Bezügegesetzes, LGBl. Nr. 14/1973, in der Fassung dieses Gesetzes) und in Art. II (Art. 2 Abs. 10 Z 8 des Gesetzes LGBl. Nr. 93/1992, in der Fassung dieses Gesetzes) jeweils angeführten 65. Lebensjahres tritt für Personen, die in den in der folgenden Tabelle angegebenen Zeiträumen geboren sind, der jeweils in der rechten Tabellenspalte angeführte Lebensmonat:
 bis einschließlich 01.07.1949 ................ 660.
@@ -742,12 +748,35 @@ bis einschließlich 01.07.1949 ................ 660.
 (1) Soweit im Folgenden nichts anderes bestimmt ist, tritt dieses Gesetz mit 1. Juli 2004 in Kraft.
 (2) Art. I Z 8 und Art. 2 Abs. 10 Z 11 des Gesetzes LGBl. Nr. 93/1992 in der Fassung dieses Gesetzes treten mit dem der Verlautbarung dieses Gesetzes im Landesgesetzblatt nachfolgenden Monatsersten in Kraft.
 **G**
-Gesetz vom 6. Dezember 2012, mit dem das Burgenländische Bezügegesetz und das Gesetz LGBl. Nr. 93/1992 geändert werden
+**Gesetz vom 6. Dezember 2012, mit dem das Burgenländische Bezügegesetz und das Gesetz LGBl. Nr. 93/1992 geändert werden**
 Der Landtag hat beschlossen:
 **Artikel I**
-**(Im Text des Gesetzes bereits eingearbeitet)**
+(Im Text des Gesetzes bereits eingearbeitet)
 **Artikel II**
 Das Gesetz, mit dem das Burgenländische Bezügegesetz geändert wird, LGBl. Nr. 93/1992, in der Fassung des Gesetzes LGBl. Nr. 37/2011, wird wie folgt geändert:
 In Art. 2 Abs. 10 Z 11 wird jeweils die Wortfolge „für die unter der monatlichen Höchstbeitragsgrundlage nach § 20 Abs. 5 LBPG 2002 in der jeweils geltenden Fassung“ durch die Wortfolge „für die unter dem Betrag von 4 230 Euro“ und die Wortfolge „für die darüber liegenden Teile“ jeweils durch die Wortfolge „für die über dem Betrag von 4 230 Euro liegenden Teile“ ersetzt.
 **Artikel III**
 Dieses Gesetz tritt mit 1. Jänner 2013 in Kraft.
+**H**
+**Gesetz vom 13. November 2014, mit dem das Burgenländische Bezügegesetz und das Gesetz LGBl. Nr. 93/1992 geändert werden**
+Der Landtag hat beschlossen:
+**Artikel I**
+(Im Text des Gesetzes bereits eingearbeitet)
+**Artikel II**
+Das Gesetz, mit dem das Burgenländische Bezügegesetz geändert wird, LGBl. Nr. 93/1992, in der Fassung des Gesetzes LGBl. Nr. 80/2012, wird wie folgt geändert:
+Art. 2 Abs. 10 Z 11 lautet:
+„11. § 25 lautet:
+**‚§ 25**
+Die §§ 13, 15, 21, 22, 23 Abs. 1 und die §§ 27, 28, 34 und 39 bis 47 LBPG 2002 in der jeweils geltenden Fassung sind anzuwenden. Die Bestimmungen über den Beitrag gemäß § 15 LBPG 2002 sind mit folgenden Maßgaben anzuwenden:
+- 1. An die Stelle des Ausdrucks ‚monatlich wiederkehrende Geldleistungen nach diesem Gesetz‘ tritt der Ausdruck ‚monatlich wiederkehrende Geldleistungen nach diesem Artikel‘.
+- 2. Der für monatlich wiederkehrende Geldleistungen nach Z 1 zu leistende Beitrag beträgt
+  - a) im Fall des § 15 Abs. 2 Z 1 LBPG 2002 in der jeweils geltenden Fassung
+    - aa) für die unter dem Betrag von 4 230 Euro liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 7,8%,
+    - bb) für jene Teile der wiederkehrenden Leistung ab dem Betrag von 4 230 Euro bis zu jenem Betrag, der dem Zweifachen der jeweils geltenden monatlichen Höchstbeitragsgrundlage nach § 19 Abs. 4 LBPG 2002 entspricht, sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 14,8%;
+  - b) im Fall des § 15 Abs. 2 Z 2 LBPG 2002 in der jeweils geltenden Fassung
+    - aa) für die unter dem Betrag von 4 230 Euro liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 8%,
+    - bb) für jene Teile der wiederkehrenden Leistung ab dem Betrag von 4 230 Euro bis zu jenem Betrag, der dem Zweifachen der jeweils geltenden monatlichen Höchstbeitragsgrundlage nach § 19 Abs. 4 LBPG 2002 entspricht, sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 15%;
+  - c) für die Teile der wiederkehrenden Leistung, die das Zweifache der jeweils geltenden monatlichen Höchstbeitragsgrundlage nach § 19 Abs. 4 LBPG 2002 übersteigen bis zu jenem Betrag, der dem Dreifachen der jeweils geltenden monatlichen Höchstbeitragsgrundlage nach § 19 Abs. 4 LBPG 2002 entspricht, sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 20% und
+  - d) für die Teile der wiederkehrenden Leistung, die das Dreifache der jeweils geltenden monatlichen Höchstbeitragsgrundlage nach § 19 Abs. 4 LBPG 2002 übersteigen, sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 25%.‘“
+**Artikel III**
+Dieses Gesetz tritt mit 1. Jänner 2015 in Kraft.
