@@ -793,7 +793,7 @@ Artikel 52b. (1) Zur Überprüfung eines bestimmten Vorganges in einer der Kontr
 (2) Nähere Bestimmungen trifft das Bundesgesetz über die Geschäftsordnung des Nationalrates.
 
 ## Art. 53
-<!-- {"label":"Art. 53","id":"NOR40045778","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 53","id":"NOR40166546","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
 Artikel 53. (1) Der Nationalrat kann durch Beschluss Untersuchungsausschüsse einsetzen.
 (2) Die nähere Regelung hinsichtlich der Einsetzung und des Verfahrens von Untersuchungsausschüssen wird durch das Bundesgesetz über die Geschäftsordnung des Nationalrates getroffen.
@@ -818,7 +818,7 @@ Artikel 56. (1) Die Mitglieder des Nationalrates und die Mitglieder des Bundesra
 (4) Abs. 2 und 3 gelten auch, wenn ein Mitglied der Bundesregierung oder ein Staatssekretär die Wahl zum Mitglied des Nationalrates nicht angenommen hat.
 
 ## Art. 57
-<!-- {"label":"Art. 57","id":"NOR40045781","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 57","id":"NOR40166547","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
 Artikel 57. (1) Die Mitglieder des Nationalrates dürfen wegen der in Ausübung ihres Berufes geschehenen Abstimmungen niemals, wegen der in diesem Beruf gemachten mündlichen oder schriftlichen Äußerungen nur vom Nationalrat verantwortlich gemacht werden.
 (2) Die Mitglieder des Nationalrates dürfen wegen einer strafbaren Handlung den Fall der Ergreifung auf frischer Tat bei Verübung eines Verbrechens ausgenommen nur mit Zustimmung des Nationalrates verhaftet werden. Desgleichen bedürfen Hausdurchsuchungen bei Mitgliedern des Nationalrates der Zustimmung des Nationalrates.
@@ -1145,13 +1145,12 @@ Artikel 88. (1) Durch Bundesgesetz wird eine Altersgrenze bestimmt, mit deren Er
 Artikel 88a. Durch Bundesgesetz kann bestimmt werden, dass bei einem übergeordneten ordentlichen Gericht Stellen für Sprengelrichter vorgesehen werden können. Die Zahl der Sprengelrichterstellen darf 3 vH der bei den nachgeordneten ordentlichen Gerichten bestehenden Richterstellen nicht übersteigen. Die Verwendung der Sprengelrichter bei den nachgeordneten ordentlichen Gerichten und gegebenenfalls bei dem übergeordneten ordentlichen Gericht selbst wird von dem durch Bundesgesetz hiezu berufenen Senat des übergeordneten ordentlichen Gerichtes bestimmt. Sprengelrichter dürfen nur mit der Vertretung von Richtern nachgeordneter ordentlicher Gerichte beziehungsweise von Richtern des übergeordneten ordentlichen Gerichtes selbst und nur im Falle der Verhinderung dieser Richter oder dann betraut werden, wenn diese Richter wegen des Umfangs ihrer Aufgaben an deren Erledigung innerhalb einer angemessenen Frist gehindert sind.
 
 ## Art. 89
-<!-- {"label":"Art. 89","id":"NOR40139677","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"Art. 89","id":"NOR40152506","since":"2015-01-01","amended_by":"BGBl. I Nr. 114/2013"} -->
 
 Artikel 89. (1) Die Prüfung der Gültigkeit gehörig kundgemachter Verordnungen, Kundmachungen über die Wiederverlautbarung eines Gesetzes (Staatsvertrages), Gesetze und Staatsverträge steht, soweit in den folgenden Absätzen nicht anderes bestimmt ist, den ordentlichen Gerichten nicht zu.
-(2) Hat ein ordentliches Gericht gegen die Anwendung einer Verordnung aus dem Grund der Gesetzwidrigkeit Bedenken, so hat es den Antrag auf Aufhebung dieser Verordnung beim Verfassungsgerichtshof zu stellen. Hat der Oberste Gerichtshof oder ein zur Entscheidung in zweiter Instanz zuständiges ordentliches Gericht gegen die Anwendung eines Gesetzes aus dem Grund der Verfassungswidrigkeit Bedenken, so hat es den Antrag auf Aufhebung dieses Gesetzes beim Verfassungsgerichtshof zu stellen.
-(3) Ist die vom ordentlichen Gericht anzuwendende Rechtsvorschrift bereits außer Kraft getreten, so hat der Antrag des ordentlichen Gerichtes an den Verfassungsgerichtshof die Entscheidung zu begehren, dass die Rechtsvorschrift gesetzwidrig oder verfassungswidrig war.
-(4) Für Kundmachungen über die Wiederverlautbarung eines Gesetzes (Staatsvertrages) gelten Abs. 2 erster Satz und Abs. 3, für Staatsverträge nach Maßgabe des Art. 140a die Abs. 2 und 3 sinngemäß.
-(5) Durch Bundesgesetz ist zu bestimmen, welche Wirkungen ein Antrag gemäß Abs. 2, Abs. 3 oder Abs. 4 für das beim ordentlichen Gericht anhängige Verfahren hat.
+(2) Hat ein ordentliches Gericht gegen die Anwendung einer Verordnung aus dem Grund der Gesetzwidrigkeit, einer Kundmachung über die Wiederverlautbarung eines Gesetzes (Staatsvertrages) aus dem Grund der Gesetzwidrigkeit, eines Gesetzes aus dem Grund der Verfassungswidrigkeit oder eines Staatsvertrages aus dem Grund der Rechtswidrigkeit Bedenken, so hat es den Antrag auf Aufhebung dieser Rechtsvorschrift beim Verfassungsgerichtshof zu stellen.
+(3) Ist die vom ordentlichen Gericht anzuwendende Rechtsvorschrift bereits außer Kraft getreten, so hat der Antrag des ordentlichen Gerichtes an den Verfassungsgerichtshof die Entscheidung zu begehren, dass die Rechtsvorschrift gesetzwidrig, verfassungswidrig oder rechtswidrig war.
+(4) Durch Bundesgesetz ist zu bestimmen, welche Wirkungen ein Antrag gemäß Abs. 2 oder 3 für das beim ordentlichen Gericht anhängige Verfahren hat.
 
 ## Art. 90
 <!-- {"label":"Art. 90","id":"NOR40139643","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
@@ -1549,7 +1548,7 @@ Artikel 128. Die näheren Bestimmungen über die Einrichtung und Tätigkeit des 
 Artikel 129. Für jedes Land besteht ein Verwaltungsgericht des Landes. Für den Bund bestehen ein als Bundesverwaltungsgericht zu bezeichnendes Verwaltungsgericht des Bundes und ein als Bundesfinanzgericht zu bezeichnendes Verwaltungsgericht des Bundes für Finanzen.
 
 ## Art. 130
-<!-- {"label":"Art. 130","id":"NOR40152554","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"Art. 130","id":"NOR40166548","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
 Artikel 130. (1) Die Verwaltungsgerichte erkennen über Beschwerden
 - 1. gegen den Bescheid einer Verwaltungsbehörde wegen Rechtswidrigkeit;
@@ -1642,7 +1641,7 @@ Artikel 135a. (1) Im Gesetz über die Organisation des Verwaltungsgerichtes kann
 (3) Bei der Besorgung der im Abs. 1 bezeichneten Geschäfte sind die nichtrichterlichen Bediensteten nur an die Weisungen des nach der Geschäftsverteilung zuständigen Mitgliedes des Verwaltungsgerichtes gebunden. Art. 20 Abs. 1 dritter Satz ist anzuwenden.
 
 ## Art. 136
-<!-- {"label":"Art. 136","id":"NOR40139698","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"Art. 136","id":"NOR40166549","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
 Artikel 136. (1) Die Organisation der Verwaltungsgerichte der Länder wird durch Landesgesetz geregelt, die Organisation der Verwaltungsgerichte des Bundes durch Bundesgesetz.
 (2) Das Verfahren der Verwaltungsgerichte mit Ausnahme des Verwaltungsgerichtes des Bundes für Finanzen wird durch ein besonderes Bundesgesetz einheitlich geregelt. Der Bund hat den Ländern Gelegenheit zu geben, an der Vorbereitung solcher Gesetzesvorhaben mitzuwirken. Durch Bundes- oder Landesgesetz können Regelungen über das Verfahren der Verwaltungsgerichte getroffen werden, wenn sie zur Regelung des Gegenstandes erforderlich sind oder soweit das im ersten Satz genannte besondere Bundesgesetz dazu ermächtigt.
@@ -1672,25 +1671,29 @@ Artikel 138a. (1) Auf Antrag der Bundesregierung oder einer beteiligten Landesre
 (2) Wenn es in einer Vereinbarung im Sinne des Art. 15a Abs. 2 vorgesehen ist, stellt der Verfassungsgerichtshof ferner auf Antrag einer beteiligten Landesregierung fest, ob eine solche Vereinbarung vorliegt und ob die aus einer solchen Vereinbarung folgenden Verpflichtungen, soweit es sich nicht um vermögensrechtliche Ansprüche handelt, erfüllt worden sind.
 
 ## Art. 139
-<!-- {"label":"Art. 139","id":"NOR40139701","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"Art. 139","id":"NOR40152547","since":"2015-01-01","amended_by":"BGBl. I Nr. 114/2013"} -->
 
 Artikel 139. (1) Der Verfassungsgerichtshof erkennt über Gesetzwidrigkeit von Verordnungen
 - 1. auf Antrag eines Gerichtes;
 - 2. von Amts wegen, wenn er die Verordnung in einer bei ihm anhängigen Rechtssache anzuwenden hätte;
 - 3. auf Antrag einer Person, die unmittelbar durch diese Gesetzwidrigkeit in ihren Rechten verletzt zu sein behauptet, wenn die Verordnung ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für diese Person wirksam geworden ist;
-- 4. einer Bundesbehörde auch auf Antrag einer Landesregierung oder der Volksanwaltschaft;
-- 5. einer Landesbehörde auch auf Antrag der Bundesregierung oder, wenn landesverfassungsgesetzlich die Volksanwaltschaft auch für den Bereich der Verwaltung des betreffenden Landes für zuständig erklärt wurde, der Volksanwaltschaft oder einer Einrichtung gemäß Art. 148i Abs. 2;
-- 6. einer Aufsichtsbehörde nach Art. 119a Abs. 6 auch auf Antrag der Gemeinde, deren Verordnung aufgehoben wurde.
-Auf Anträge gemäß Z 3 ist Art. 89 Abs. 3 sinngemäß anzuwenden.
+- 4. auf Antrag einer Person, die als Partei einer von einem ordentlichen Gericht in erster Instanz entschiedenen Rechtssache wegen Anwendung einer gesetzwidrigen Verordnung in ihren Rechten verletzt zu sein behauptet, aus Anlass eines gegen diese Entscheidung erhobenen Rechtsmittels;
+- 5. einer Bundesbehörde auch auf Antrag einer Landesregierung oder der Volksanwaltschaft;
+- 6. einer Landesbehörde auch auf Antrag der Bundesregierung oder, wenn landesverfassungsgesetzlich die Volksanwaltschaft auch für den Bereich der Verwaltung des betreffenden Landes für zuständig erklärt wurde, der Volksanwaltschaft oder einer Einrichtung gemäß Art. 148i Abs. 2;
+- 7. einer Aufsichtsbehörde nach Art. 119a Abs. 6 auch auf Antrag der Gemeinde, deren Verordnung aufgehoben wurde.
+Auf Anträge gemäß Z 3 und 4 ist Art. 89 Abs. 3 sinngemäß anzuwenden.
+(1a) Wenn dies zur Sicherung des Zwecks des Verfahrens vor dem ordentlichen Gericht erforderlich ist, kann die Stellung eines Antrages gemäß Abs. 1 Z 4 durch Bundesgesetz für unzulässig erklärt werden. Durch Bundesgesetz ist zu bestimmen, welche Wirkung ein Antrag gemäß Abs. 1 Z 4 hat.
+(1b) Der Verfassungsgerichtshof kann die Behandlung eines Antrages gemäß Abs. 1 Z 3 oder 4 bis zur Verhandlung durch Beschluss ablehnen, wenn er keine hinreichende Aussicht auf Erfolg hat.
 (2) Wird in einer beim Verfassungsgerichtshof anhängigen Rechtssache, in der der Verfassungsgerichtshof eine Verordnung anzuwenden hat, die Partei klaglos gestellt, so ist ein bereits eingeleitetes Verfahren zur Prüfung der Gesetzmäßigkeit der Verordnung dennoch fortzusetzen.
 (3) Der Verfassungsgerichtshof darf eine Verordnung nur insoweit als gesetzwidrig aufheben, als ihre Aufhebung ausdrücklich beantragt wurde oder als er sie in der bei ihm anhängigen Rechtssache anzuwenden hätte. Gelangt der Verfassungsgerichtshof jedoch zur Auffassung, dass die ganze Verordnung
 - 1. der gesetzlichen Grundlage entbehrt,
 - 2. von einer unzuständigen Behörde erlassen wurde oder
 - 3. in gesetzwidriger Weise kundgemacht wurde,
-so hat er die ganze Verordnung als gesetzwidrig aufzuheben. Dies gilt nicht, wenn die Aufhebung der ganzen Verordnung offensichtlich den rechtlichen Interessen der Partei zuwiderläuft, die einen Antrag gemäß Abs. 1 Z 3 gestellt hat oder deren Rechtssache Anlass für die amtswegige Einleitung des Verordnungsprüfungsverfahrens gegeben hat.
-(4) Ist die Verordnung im Zeitpunkt der Fällung des Erkenntnisses des Verfassungsgerichtshofes bereits außer Kraft getreten und wurde das Verfahren von Amts wegen eingeleitet oder der Antrag von einem Gericht oder von einer Person gestellt, die unmittelbar durch die Gesetzwidrigkeit der Verordnung in ihren Rechten verletzt zu sein behauptet, so hat der Verfassungsgerichtshof auszusprechen, ob die Verordnung gesetzwidrig war. Abs. 3 gilt sinngemäß.
+so hat er die ganze Verordnung als gesetzwidrig aufzuheben. Dies gilt nicht, wenn die Aufhebung der ganzen Verordnung offensichtlich den rechtlichen Interessen der Partei zuwiderläuft, die einen Antrag gemäß Abs. 1 Z 3 oder 4 gestellt hat oder deren Rechtssache Anlass für die amtswegige Einleitung des Verordnungsprüfungsverfahrens gegeben hat.
+(4) Ist die Verordnung im Zeitpunkt der Fällung des Erkenntnisses des Verfassungsgerichtshofes bereits außer Kraft getreten und wurde das Verfahren von Amts wegen eingeleitet oder der Antrag von einem Gericht oder von einer Person gestellt, die durch die Gesetzwidrigkeit der Verordnung in ihren Rechten verletzt zu sein behauptet, so hat der Verfassungsgerichtshof auszusprechen, ob die Verordnung gesetzwidrig war. Abs. 3 gilt sinngemäß.
 (5) Das Erkenntnis des Verfassungsgerichtshofes, mit dem eine Verordnung als gesetzwidrig aufgehoben wird, verpflichtet die zuständige oberste Behörde des Bundes oder des Landes zur unverzüglichen Kundmachung der Aufhebung. Dies gilt sinngemäß für den Fall eines Ausspruches gemäß Abs. 4. Die Aufhebung tritt mit Ablauf des Tages der Kundmachung in Kraft, wenn nicht der Verfassungsgerichtshof für das Außerkrafttreten eine Frist bestimmt, die sechs Monate, wenn aber gesetzliche Vorkehrungen erforderlich sind, 18 Monate nicht überschreiten darf.
 (6) Ist eine Verordnung wegen Gesetzwidrigkeit aufgehoben worden oder hat der Verfassungsgerichtshof gemäß Abs. 4 ausgesprochen, dass eine Verordnung gesetzwidrig war, so sind alle Gerichte und Verwaltungsbehörden an den Spruch des Verfassungsgerichtshofes gebunden. Auf die vor der Aufhebung verwirklichten Tatbestände mit Ausnahme des Anlassfalles ist jedoch die Verordnung weiterhin anzuwenden, sofern der Verfassungsgerichtshof nicht in seinem aufhebenden Erkenntnis anderes ausspricht. Hat der Verfassungsgerichtshof in seinem aufhebenden Erkenntnis eine Frist gemäß Abs. 5 gesetzt, so ist die Verordnung auf alle bis zum Ablauf dieser Frist verwirklichten Tatbestände mit Ausnahme des Anlassfalles anzuwenden.
+(7) Für Rechtssachen, die zur Stellung eines Antrages gemäß Abs. 1 Z 4 Anlass gegeben haben, ist durch Bundesgesetz zu bestimmen, dass das Erkenntnis des Verfassungsgerichtshofes, mit dem die Verordnung als gesetzwidrig aufgehoben wird, eine neuerliche Entscheidung dieser Rechtssache ermöglicht. Dies gilt sinngemäß für den Fall eines Ausspruches gemäß Abs. 4.
 
 ## Art. 139a
 <!-- {"label":"Art. 139a","id":"NOR40139702","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
@@ -1698,22 +1701,26 @@ so hat er die ganze Verordnung als gesetzwidrig aufzuheben. Dies gilt nicht, wen
 Artikel 139a. Der Verfassungsgerichtshof erkennt über Gesetzwidrigkeit von Kundmachungen über die Wiederverlautbarung eines Gesetzes (Staatsvertrages). Art. 139 ist sinngemäß anzuwenden.
 
 ## Art. 140
-<!-- {"label":"Art. 140","id":"NOR40139703","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"Art. 140","id":"NOR40152548","since":"2015-01-01","amended_by":"BGBl. I Nr. 114/2013"} -->
 
 Artikel 140. (1) Der Verfassungsgerichtshof erkennt über Verfassungswidrigkeit
 - 1. von Gesetzen
-  - a) auf Antrag des Obersten Gerichtshofes, eines in zweiter Instanz zuständigen ordentlichen Gerichtes, eines Verwaltungsgerichtes oder des Verwaltungsgerichtshofes;
+  - a) auf Antrag eines Gerichtes;
   - b) von Amts wegen, wenn er das Gesetz in einer bei ihm anhängigen Rechtssache anzuwenden hätte;
   - c) auf Antrag einer Person, die unmittelbar durch diese Verfassungswidrigkeit in ihren Rechten verletzt zu sein behauptet, wenn das Gesetz ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für diese Person wirksam geworden ist;
+  - d) auf Antrag einer Person, die als Partei einer von einem ordentlichen Gericht in erster Instanz entschiedenen Rechtssache wegen Anwendung eines verfassungswidrigen Gesetzes in ihren Rechten verletzt zu sein behauptet, aus Anlass eines gegen diese Entscheidung erhobenen Rechtsmittels;
 - 2. von Bundesgesetzen auch auf Antrag einer Landesregierung, eines Drittels der Mitglieder des Nationalrates oder eines Drittels der Mitglieder des Bundesrates;
 - 3. von Landesgesetzen auch auf Antrag der Bundesregierung oder, wenn dies landesverfassungsgesetzlich vorgesehen ist, auf Antrag eines Drittels der Mitglieder des Landtages.
-Auf Anträge gemäß Z 1 lit. c ist Art. 89 Abs. 3 sinngemäß anzuwenden.
+Auf Anträge gemäß Z 1 lit. c und d ist Art. 89 Abs. 3 sinngemäß anzuwenden.
+(1a) Wenn dies zur Sicherung des Zwecks des Verfahrens vor dem ordentlichen Gericht erforderlich ist, kann die Stellung eines Antrages gemäß Abs. 1 Z 1 lit. d durch Bundesgesetz für unzulässig erklärt werden. Durch Bundesgesetz ist zu bestimmen, welche Wirkung ein Antrag gemäß Abs. 1 Z 1 lit. d hat.
+(1b) Der Verfassungsgerichtshof kann die Behandlung eines Antrages gemäß Abs. 1 Z 1 lit. c oder d bis zur Verhandlung durch Beschluss ablehnen, wenn er keine hinreichende Aussicht auf Erfolg hat.
 (2) Wird in einer beim Verfassungsgerichtshof anhängigen Rechtssache, in der der Verfassungsgerichtshof ein Gesetz anzuwenden hat, die Partei klaglos gestellt, so ist ein bereits eingeleitetes Verfahren zur Prüfung der Verfassungsmäßigkeit des Gesetzes dennoch fortzusetzen.
-(3) Der Verfassungsgerichtshof darf ein Gesetz nur insoweit als verfassungswidrig aufheben, als seine Aufhebung ausdrücklich beantragt wurde oder als der Verfassungsgerichtshof das Gesetz in der bei ihm anhängigen Rechtssache anzuwenden hätte. Gelangt der Verfassungsgerichtshof jedoch zu der Auffassung, dass das ganze Gesetz von einem nach der Kompetenzverteilung nicht berufenen Gesetzgebungsorgan erlassen oder in verfassungswidriger Weise kundgemacht wurde, so hat er das ganze Gesetz als verfassungswidrig aufzuheben. Dies gilt nicht, wenn die Aufhebung des ganzen Gesetzes offensichtlich den rechtlichen Interessen der Partei zuwiderläuft, die einen Antrag gemäß Abs. 1 Z 1 lit. c gestellt hat oder deren Rechtssache Anlass für die amtswegige Einleitung des Gesetzesprüfungsverfahrens gegeben hat.
-(4) Ist das Gesetz im Zeitpunkt der Fällung des Erkenntnisses des Verfassungsgerichtshofes bereits außer Kraft getreten und wurde das Verfahren von Amts wegen eingeleitet oder der Antrag von einem Gericht oder von einer Person gestellt, die unmittelbar durch die Verfassungswidrigkeit des Gesetzes in ihren Rechten verletzt zu sein behauptet, so hat der Verfassungsgerichtshof auszusprechen, ob das Gesetz verfassungswidrig war. Abs. 3 gilt sinngemäß.
+(3) Der Verfassungsgerichtshof darf ein Gesetz nur insoweit als verfassungswidrig aufheben, als seine Aufhebung ausdrücklich beantragt wurde oder als der Verfassungsgerichtshof das Gesetz in der bei ihm anhängigen Rechtssache anzuwenden hätte. Gelangt der Verfassungsgerichtshof jedoch zu der Auffassung, dass das ganze Gesetz von einem nach der Kompetenzverteilung nicht berufenen Gesetzgebungsorgan erlassen oder in verfassungswidriger Weise kundgemacht wurde, so hat er das ganze Gesetz als verfassungswidrig aufzuheben. Dies gilt nicht, wenn die Aufhebung des ganzen Gesetzes offensichtlich den rechtlichen Interessen der Partei zuwiderläuft, die einen Antrag gemäß Abs. 1 Z 1 lit. c oder d gestellt hat oder deren Rechtssache Anlass für die amtswegige Einleitung des Gesetzesprüfungsverfahrens gegeben hat.
+(4) Ist das Gesetz im Zeitpunkt der Fällung des Erkenntnisses des Verfassungsgerichtshofes bereits außer Kraft getreten und wurde das Verfahren von Amts wegen eingeleitet oder der Antrag von einem Gericht oder von einer Person gestellt, die durch die Verfassungswidrigkeit des Gesetzes in ihren Rechten verletzt zu sein behauptet, so hat der Verfassungsgerichtshof auszusprechen, ob das Gesetz verfassungswidrig war. Abs. 3 gilt sinngemäß.
 (5) Das Erkenntnis des Verfassungsgerichtshofes, mit dem ein Gesetz als verfassungswidrig aufgehoben wird, verpflichtet den Bundeskanzler oder den zuständigen Landeshauptmann zur unverzüglichen Kundmachung der Aufhebung. Dies gilt sinngemäß für den Fall eines Ausspruches gemäß Abs. 4. Die Aufhebung tritt mit Ablauf des Tages der Kundmachung in Kraft, wenn nicht der Verfassungsgerichtshof für das Außerkrafttreten eine Frist bestimmt. Diese Frist darf 18 Monate nicht überschreiten.
 (6) Wird durch ein Erkenntnis des Verfassungsgerichtshofes ein Gesetz als verfassungswidrig aufgehoben, so treten mit dem Tag des Inkrafttretens der Aufhebung, falls das Erkenntnis nicht anderes ausspricht, die gesetzlichen Bestimmungen wieder in Kraft, die durch das vom Verfassungsgerichtshof als verfassungswidrig erkannte Gesetz aufgehoben worden waren. In der Kundmachung über die Aufhebung des Gesetzes ist auch zu verlautbaren, ob und welche gesetzlichen Bestimmungen wieder in Kraft treten.
 (7) Ist ein Gesetz wegen Verfassungswidrigkeit aufgehoben worden oder hat der Verfassungsgerichtshof gemäß Abs. 4 ausgesprochen, dass ein Gesetz verfassungswidrig war, so sind alle Gerichte und Verwaltungsbehörden an den Spruch des Verfassungsgerichtshofes gebunden. Auf die vor der Aufhebung verwirklichten Tatbestände mit Ausnahme des Anlassfalles ist jedoch das Gesetz weiterhin anzuwenden, sofern der Verfassungsgerichtshof nicht in seinem aufhebenden Erkenntnis anderes ausspricht. Hat der Verfassungsgerichtshof in seinem aufhebenden Erkenntnis eine Frist gemäß Abs. 5 gesetzt, so ist das Gesetz auf alle bis zum Ablauf dieser Frist verwirklichten Tatbestände mit Ausnahme des Anlassfalles anzuwenden.
+(8) Für Rechtssachen, die zur Stellung eines Antrages gemäß Abs. 1 Z 1 lit. d Anlass gegeben haben, ist durch Bundesgesetz zu bestimmen, dass das Erkenntnis des Verfassungsgerichtshofes, mit dem das Gesetz als verfassungswidrig aufgehoben wird, eine neuerliche Entscheidung dieser Rechtssache ermöglicht. Dies gilt sinngemäß für den Fall eines Ausspruches gemäß Abs. 4.
 
 ## Art. 140a
 <!-- {"label":"Art. 140a","id":"NOR40139704","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
