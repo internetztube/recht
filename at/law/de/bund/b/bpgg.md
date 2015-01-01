@@ -27,7 +27,7 @@ language_status: "official"
 § 2. Soweit im folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40144591","since":"2014-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40168005","since":"2015-01-01","amended_by":"BGBl. I Nr. 12/2015"} -->
 
 **2. ABSCHNITT**
 **Anspruchsberechtigte Personen**
@@ -41,7 +41,7 @@ language_status: "official"
   - e) Notarversicherungsgesetz 1972 (NVG 1972), BGBl. Nr. 66;
   - f) Beamten-Kranken- und Unfallversicherungsgesetz (B-KUVG), BGBl. Nr. 200/1967;
   - g) § 80 des Strafvollzugsgesetzes (StVG), BGBl. Nr. 144/1969;
-- 2. die nach § 8 Abs. 1 Z 3 lit. h und i ASVG teilversicherten Schüler und Studenten, deren Pflegebedarf durch den Arbeitsunfall oder die Berufskrankheit verursacht wurde, in der Zeit vom Tag nach Abschluß der Heilbehandlung bis zu dem Zeitpunkt, in dem der Schulbesuch voraussichtlich abgeschlossen gewesen und der Eintritt in das Erwerbsleben erfolgt wäre;
+- 2. die nach § 8 Abs.1 Z 3 lit. h, i und l ASVG teilversicherten Kinder, Schüler und Studenten, deren Pflegebedarf durch den Arbeitsunfall oder die Berufskrankheit verursacht wurde, in der Zeit vom Tag nach Abschluss der Heilbehandlung bis zu dem Zeitpunkt, in dem der Schulbesuch voraussichtlich abgeschlossen gewesen und der Eintritt in das Erwerbsleben erfolgt wäre;
 - 3. Personen, deren Rente nach den sozialversicherungsrechtlichen Vorschriften abgefunden worden ist, wenn deren Pflegebedarf durch den Arbeits(Dienst)unfall oder die Berufskrankheit verursacht wurde;
 - 4. Bezieher eines Ruhe- oder Versorgungsgenusses, Übergangsbeitrages, Versorgungsgeldes, Unterhaltsbeitrages oder Emeritierungsbezuges nach
   - a) dem Pensionsgesetz 1965 (PG 1965), BGBl. Nr. 340;
@@ -79,9 +79,9 @@ language_status: "official"
 (6) In der gemäß Abs. 3 oder 4 erlassenen Verordnung ist der Entscheidungsträger (§ 22) zu bezeichnen, dem die Durchführung des Bundespflegegeldgesetzes hinsichtlich der einbezogenen Personengruppen obliegt.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40144592","since":"2014-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
+<!-- {"label":"§ 3a","id":"NOR40168006","since":"2015-01-01","amended_by":"BGBl. I Nr. 12/2015"} -->
 
-§ 3a. (1) Anspruch auf Pflegegeld nach Maßgabe der Bestimmungen dieses Bundesgesetzes besteht auch ohne Grundleistung gemäß § 3 Abs. 1 und 2 für österreichische Staatsbürger, die ihren gewöhnlichen Aufenthalt im Inland haben.
+§ 3a. (1) Anspruch auf Pflegegeld nach Maßgabe der Bestimmungen dieses Bundesgesetzes besteht auch ohne Grundleistung gemäß § 3 Abs. 1 und 2 für österreichische Staatsbürger, die ihren gewöhnlichen Aufenthalt im Inland haben, sofern nach der Verordnung (EG) Nr. 883/2004 zur Koordinierung der Systeme der sozialen Sicherheit, ABl. Nr. L 166 vom 30.04.2004 S. 1, zuletzt berichtigt ABl. Nr. L 204 vom 04.08.2007 S. 30, zuletzt geändert durch die Verordnung (EU) Nr. 1372/2013, ABl. Nr. L 346 vom 20.12.2013 S. 27 nicht ein anderer Mitgliedstaat für Pflegeleistungen zuständig ist.
 (2) Den österreichischen Staatsbürgern sind gleichgestellt:
 - 1. Fremde, die nicht unter eine der folgenden Ziffern fallen, insoweit sich eine Gleichstellung aus Staatsverträgen oder Unionsrecht ergibt, oder
 - 2. Fremde, denen gemäß § 3 des Asylgesetzes 2005, BGBl. I Nr. 100/2005, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 38/2011, Asyl gewährt wurde, oder
@@ -104,15 +104,15 @@ language_status: "official"
 § 3b. Von der Anspruchsvoraussetzung des gewöhnlichen Aufenthaltes im Inland gemäß § 3 Abs. 1 bis 4 und § 3a Abs. 1 ist abzusehen, wenn der Aufenthalt im Ausland im Interesse einer erforderlichen Ausbildung gelegen ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40124692","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 4","id":"NOR40168007","since":"2015-01-01","amended_by":"BGBl. I Nr. 12/2015"} -->
 
 **Anspruchsvoraussetzungen**
 § 4. (1) Das Pflegegeld gebührt bei Zutreffen der übrigen Anspruchsvoraussetzungen, wenn auf Grund einer körperlichen, geistigen oder psychischen Behinderung oder einer Sinnesbehinderung der ständige Betreuungs- und Hilfsbedarf (Pflegebedarf) voraussichtlich mindestens sechs Monate andauern wird oder würde.
 (2) Anspruch auf Pflegegeld besteht in Höhe der
 Stufe 1:
-für Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 60 Stunden monatlich beträgt;
+für Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 65 Stunden monatlich beträgt;
 Stufe 2:
-für Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 85 Stunden monatlich beträgt;
+für Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 95 Stunden monatlich beträgt;
 Stufe 3:
 für Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 120 Stunden monatlich beträgt;
 Stufe 4:
@@ -371,7 +371,7 @@ Liegt ein Überwiegen im Sinne der Z 1 oder 2 nicht vor, besteht die Bezugsberec
 (4) § 24 des Bundesbehindertengesetzes ist auf Zuwendungen nach diesem Abschnitt nicht anzuwenden; §§ 25 und 26 des Bundesbehindertengesetzes gelten sinngemäß.
 
 ## § 21b
-<!-- {"label":"§ 21b","id":"NOR40097469","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 21b","id":"NOR40168009","since":"2015-01-01","amended_by":"BGBl. I Nr. 12/2015"} -->
 
 § 21b. (1) Zum Zweck der Unterstützung der 24-Stunden-Betreuung pflegebedürftiger Personen im Sinne des HBeG können nach Maßgabe der dafür zur Verfügung stehenden Mittel aus dem Unterstützungsfonds für Menschen mit Behinderung (§ 22 des Bundesbehindertengesetzes) Zuwendungen an pflegebedürftige Personen oder deren Angehörige gewährt werden.
 (2) Voraussetzungen für die Gewährung einer Zuwendung sind:
@@ -387,9 +387,35 @@ Eine dieser Voraussetzungen muss ab 1. Jänner 2009 erfüllt sein. Von der Vorau
 (3) Aus verwaltungsökonomischen Gründen können die Zuwendungen auf der Basis einer entsprechenden Vereinbarung an Gebietskörperschaften, Körperschaften öffentlichen Rechts oder Sozialversicherungsträger ausbezahlt werden, sofern damit der Zweck der Zuwendung erreicht wird.
 (4) Der Bundesminister für Soziales und Konsumentenschutz hat nähere Bestimmungen über die Voraussetzungen, unter denen eine Zuwendung im Sinne des Abs. 1 gewährt werden kann (wie die Höhe der Zuwendung, besonders berücksichtigungswürdige Umstände, Abwicklung, Maßnahmen der Qualitätssicherung), in Form von Richtlinien zu erlassen. Vor Erlassung dieser Richtlinien ist der Bundesbehindertenbeirat (§ 8 des Bundesbehindertengesetzes) zu hören. Diese Richtlinien haben im Bundesministerium für Soziales und Konsumentenschutz zur Einsichtnahme aufzuliegen.
 (5) § 24 des Bundesbehindertengesetzes ist auf Zuwendungen nach diesem Abschnitt nicht anzuwenden; §§ 25 und 26 des Bundesbehindertengesetzes gelten sinngemäß.
+(6) Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, die für die Durchführung der nach Abs. 1 gewährten Förderungen und die für die Kostenabrechnung mit den Ländern notwendigen, in Abs. 7 angeführten, personenbezogenen Daten zu verarbeiten.
+(7) Im Zuge der Förderabwicklung werden folgende Datenarten verarbeitet:
+- 1. Daten der pflegebedürftigen Person:
+  - a) Namen,
+  - b) Pflegegeldstufe,
+  - c) Sozialversicherungsnummer,
+  - d) Geburtsdatum,
+  - e) Adresse (Hauptwohnsitz),
+  - f) Kontodaten,
+  - g) Höhe des Nettoeinkommens,
+  - h) Angabe etwaiger Unterhaltsverpflichtungen.
+- 2. Daten des Förderwerbers, sofern er nicht mit der Person des Pflegebedürftigen ident ist:
+  - a) Namen,
+  - b) Adresse (Hauptwohnsitz),
+  - c) Kontodaten,
+  - d) Verwandtschaftsverhältnis und/oder Vertretungsbefugnis.
+- 3. Daten betreffend die selbstständige Personenbetreuungskraft:
+  - a) Name,
+  - b) Sozialversicherungsnummer,
+  - c) Geburtsdatum,
+  - d) Gesetzliches Ausmaß der (Voll)Versicherung liegt vor/liegt nicht vor.
+(8) Zur Feststellung, ob eine selbstständige Personenbetreuungskraft im gesetzlichen Ausmaß (voll)versichert ist, wird das Bundesamt für Soziales und Behindertenwesen ermächtigt, die in Abs. 7 Z 3 lit. a bis d genannten Daten an die Sozialversicherung der gewerblichen Wirtschaft elektronisch zu übermitteln.
+(9) Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, zur Erfüllung der ihm obliegenden Aufgaben im Zusammenhang mit der Kostenabrechnung und zur Information, personenbezogene Daten an die Länder, an den Fonds Soziales Wien und an die Pensionsversicherungsanstalt elektronisch zu übermitteln.
+(10) Das Bundesamt für Soziales und Behindertenwesen hat Aufzeichnungen über die tatsächlich durchgeführten Datenverwendungen zu führen, sodass deren Zulässigkeit im notwendigen Ausmaß nachvollzogen werden kann. Die Zugriffsberechtigung auf die nach Abs. 7 im Rahmen der Vollziehung der Förderabwicklung verarbeiteten und nach Abs. 8 an die Sozialversicherungsanstalt der gewerblichen Wirtschaft und nach Abs. 9 an die Länder, den Fonds Soziales Wien und an die Pensionsversicherungsanstalt übermittelten Daten wird ausschließlich Bediensteten des Bundesamtes für Soziales und Behindertenwesen eingeräumt.
+(11) Das Bundesamt für Soziales und Behindertenwesen hat die im Rahmen der Förderabwicklung und im Zuge der Kostenabrechnung verwendeten Daten unverzüglich zu löschen, wenn sie zur Erfüllung der gesetzlichen Aufgaben nicht mehr erforderlich sind.
+(12) Der Auftraggeber der Daten hat für die Datenanwendungen im Sinne dieser Bestimmung Maßnahmen zur Gewährleistung der Datensicherheit gemäß § 14 Abs. 1 des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, zu treffen. Die getroffenen Datensicherheitsmaßnahmen sind zu dokumentieren. Die Datenübermittlung nach den Abs. 8 und Abs. 9 erfolgen unter Einhaltung der Pflicht zur Verschlüsselung auf elektronischem Weg.
 
 ## § 21c
-<!-- {"label":"§ 21c","id":"NOR40162524","since":"2014-07-01","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 21c","id":"NOR40168010","since":"2015-01-01","amended_by":"BGBl. I Nr. 12/2015"} -->
 
 **3b. Abschnitt**
 **Pflegekarenzgeld**
@@ -402,7 +428,7 @@ Eine dieser Voraussetzungen muss ab 1. Jänner 2009 erfüllt sein. Von der Vorau
 - 4. nach gleichartigen bundes- oder landesgesetzlichen Regelungen
 in Anspruch nehmen, gebührt für die Dauer der Familienhospizkarenz ein Pflegekarenzgeld nach den Bestimmungen dieses Abschnittes. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen nach dem Familienlastenausgleichsgesetz 1967 sind dem Bund, bis jeweils 31. März eines jeden Jahres, 800.000 € zu den Aufwendungen für das Pflegekarenzgeld zu überweisen. Die Höhe der Mittelzuwendung ist im Jahr 2016 zu evaluieren. Dabei ist insbesondere zu prüfen, inwieweit dieser Überweisungsbetrag angepasst werden muss oder ob die für den Familienhospizkarenz-Härteausgleich budgetierten Mittel eine weitere Überweisung rechtfertigen.
 (3a) Für Personen, die sich gemäß § 32 Abs. 1 AlVG vom Bezug von Arbeitslosengeld oder Notstandshilfe oder von der Vormerkung zur Sozialversicherung nach § 34 AlVG abmelden, gilt eine von Abs. 2 zweiter Satz und Abs. 4 abweichende Regelung. Diese Personen haben Anspruch auf ein tägliches Pflegekarenzgeld in der Höhe des täglichen Arbeitslosengeldes oder der täglichen Notstandshilfe, welche vor Antritt der Pflegekarenz oder der Familienhospizkarenz bezogen wurde oder gebühren würde, jedoch mindestens in Höhe der monatlichen Geringfügigkeitsgrenze gemäß § 5 Abs. 2 ASVG.
-(4) Kinderzuschläge sind für Kinder, Stief-, Wahl- und Pflegekinder zu gewähren, wenn für diese ein Anspruch auf Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967 besteht und die in Abs. 1 genannten Personen zu deren Unterhalt wesentlich beitragen. Der Kinderzuschlag beträgt für jedes Kind täglich ein Dreißigstel des Kinderzuschusses gemäß § 262 Abs. 2 ASVG, kaufmännisch gerundet auf einen Cent.
+(4) Kinderzuschläge sind für Kinder, Stief-, Wahl- und Pflegekinder zu gewähren, wenn für diese ein Anspruch auf Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967 besteht und die in Abs. 1 genannten Personen zu deren Unterhalt wesentlich beitragen. Der Kinderzuschlag beträgt für jedes Kind täglich ein Dreißigstel des Kinderzuschusses gemäß § 262 Abs. 2 ASVG, kaufmännisch gerundet auf einen Cent. Beziehen mehrere Personen zeitgleich für denselben nahen Angehörigen ein Pflegekarenzgeld, so gebührt der Kinderzuschlag für dasselbe Kind nur einmal. Der Kinderzuschlag gebührt jener Person, deren Anspruch auf ein Pflegekarenzgeld zuzüglich Kinderzuschlag zuerst festgestellt wurde, bei zeitgleicher Feststellung jener Person, die für die zuschlagsberechtigte Person die Familienbeihilfe bezieht.
 (5) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann durch Verordnung nähere Bestimmungen über die Höhe des Pflegekarenzgeldes festlegen. Dabei kann für die Ermittlung der Bemessungsgrundlage eine andere Anzahl von Kalendermonaten bestimmt und das Ausmaß des Grundbetrages abweichend von dem gemäß § 21 AlVG geltenden Prozentsatz festgelegt werden. Ebenso können zur Berechnung des aliquoten Pflegekarenzgeldes sowie über die zum erforderlichen Nachweis über das Vorliegen einer demenziellen Erkrankung zu erbringenden Unterlagen nähere Bestimmungen getroffen werden.
 (6) Die Aufwendungen für das Pflegekarenzgeld und die sozialrechtliche Absicherung für die Bediensteten, für die bundes- oder landesgesetzliche dienstrechtliche Regelungen im Sinne des Art. 10 Abs. 1 Z 16, Art. 14, Art. 14a oder Art. 21 des B-VG gelten, werden vom Bundesministerium für Arbeit, Soziales und Konsumentenschutz vorfinanziert. Das Bundesministerium für Finanzen ist verpflichtet, dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz die vorfinanzierten Aufwendungen auf Basis einer halbjährlichen Abrechnung (erstmalig im August 2014) jährlich zu ersetzen (erstmalig im Februar 2015). Ergeben sich nachträgliche Änderungen in den jeweiligen Auszahlungsbeträgen für die Bediensteten im Sinne des ersten Satzes, werden diese im Rahmen der nächsten Abrechnung berücksichtigt und entsprechend gegengerechnet.
 
@@ -515,13 +541,14 @@ Für Personen nach
 (5) Für die Ausbildung von Personen, die zur Erstellung von Gutachten in Angelegenheiten des Pflegegeldes herangezogen werden dürfen, haben die Pensionsversicherungsträger nach dem ASVG – gemeinsam mit den Trägern der Pensionsversicherung nach dem GSVG und dem BSVG, der Versicherungsanstalt öffentlich Bediensteter und dem Bundesamt für Soziales und Behindertenwesen – im Rahmen eines gemeinnützigen Vereines eine Akademie für ärztliche und pflegerische Begutachtung aufzubauen und zu betreiben.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12107021","since":"1993-07-01"} -->
+<!-- {"label":"§ 26","id":"NOR40168011","since":"2015-01-01","amended_by":"BGBl. I Nr. 12/2015"} -->
 
 **Mitwirkungspflicht**
 § 26. (1) Die Leistung des Pflegegeldes kann abgelehnt, gemindert oder entzogen werden, wenn und solange der Anspruchsberechtigte oder Anspruchswerber ohne triftigen Grund
 - 1. einer schriftlichen Aufforderung zum Erscheinen zu einer ärztlichen Untersuchung nicht entspricht oder
 - 2. eine für die Entscheidungsfindung unerläßliche ärztliche Untersuchung verweigert oder
-- 3. sich weigert, die zur Durchführung des Verfahrens unerläßlichen Angaben zu machen.
+- 3. sich weigert, die zur Durchführung des Verfahrens unerläßlichen Angaben zu machen oder
+- 4. Ansprüche auf anrechenbare Geldleistungen nach ausländischen Vorschriften gemäß § 7 trotz schriftlicher Aufforderung nicht nachweislich geltend macht.
 (2) Voraussetzung für eine bescheidmäßige Verfügung nach Abs. 1 ist jedoch, daß der Anspruchsberechtigte oder Anspruchswerber auf die Folgen seines Verhaltens nachweislich aufmerksam gemacht worden ist. Eine Nachzahlung für die Zeit der Ablehnung, Minderung oder Entziehung des Pflegegeldes hat zu unterbleiben.
 
 ## § 27
@@ -591,12 +618,13 @@ Für Personen nach
 Die beim Hauptverband der österreichischen Sozialversicherungsträger dafür anfallenden Kosten sind von den Ländern zu ersetzen.
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"NOR40019294","since":"2001-07-01","amended_by":"BGBl. I Nr. 69/2001"} -->
+<!-- {"label":"§ 33a","id":"NOR40168012","since":"2015-01-01","amended_by":"BGBl. I Nr. 12/2015"} -->
 
 **6a. Abschnitt**
 **Qualitätssicherung**
 **Qualitätssicherung**
-§ 33a. Die Entscheidungsträger (§ 22) können Maßnahmen zur Qualitätssicherung durchführen. Insbesondere können sie in Form von Hausbesuchen überprüfen, ob eine den Bedürfnissen der pflegebedürftigen Person entsprechende Pflege gegeben ist, und erforderlichenfalls durch Information und Beratung zu deren Verbesserung beitragen. Dabei sollen nach Möglichkeit auch die an der konkreten Pflegesituation beteiligten Personen einbezogen werden.
+§ 33a. (1) Die Entscheidungsträger (§ 22) können Maßnahmen zur Qualitätssicherung durchführen. Insbesondere können sie in Form von Hausbesuchen überprüfen, ob eine den Bedürfnissen der pflegebedürftigen Person entsprechende Pflege gegeben ist und erforderlichenfalls durch Information und Beratung zu deren Verbesserung beitragen. Dabei sollen nach Möglichkeit auch die an der konkreten Pflegesituation beteiligten Personen einbezogen werden. Solche Hausbesuche können auch auf Wunsch der pflegebedürftigen Person oder der Angehörigen durchgeführt werden.
+(2) Die Entscheidungsträger (§ 22) können pflegenden Angehörigen, die im Rahmen eines Hausbesuches gemäß Abs. 1 psychische Belastungen angegeben haben, als Beitrag zur Prävention und als weitere qualitätssichernde Maßnahme Unterstützungsgespräche anbieten.
 
 ## § 33b
 <!-- {"label":"§ 33b","id":"NOR40019295","since":"2001-07-01","amended_by":"BGBl. I Nr. 69/2001"} -->
@@ -617,6 +645,22 @@ Solche Projekte sind insbesondere:
 - 3. Herausgabe fachspezifischer Informationen.
 (2) Auf die Gewährung von Förderungen gemäß Abs. 1 besteht kein Rechtsanspruch. Sie erfolgen in Form von Zuschüssen im Rahmen der jeweils im Bundesfinanzgesetz für diesen Zweck verfügbaren Mittel.
 (3) Vor der Gewährung eines Zuschusses hat sich der Förderungswerber dem Bund gegenüber zu verpflichten, über die widmungsgemäße Verwendung Bericht zu erstatten, Rechnung zu legen und zum Zweck der Überprüfung der widmungsgemäßen Verwendung des Zuschusses Organen des Bundes die erforderlichen Auskünfte zu erteilen sowie Einsicht in die Bücher und Belege und Besichtigungen an Ort und Stelle zu gestatten. Ferner hat sich der Förderungswerber zu verpflichten, bei widmungswidriger Verwendung von Zuschüssen oder Nichteinhaltung der erwähnten Verpflichtungen die Zuschüsse an den Bund zurückzuzahlen, wobei der zurückzuzahlende Betrag für die Zeit von der Auszahlung bis zur Rückzahlung mit einem Zinsfuß zu verzinsen ist, der 3 vH über dem Basiszinssatz (Art. I § 1 des 1. Euro-Justiz-Begleitgesetzes, BGBl. I Nr. 125/1998) liegt.
+
+## § 33d
+<!-- {"label":"§ 33d","id":"NOR40168016","since":"2015-01-01","amended_by":"BGBl. I Nr. 12/2015"} -->
+
+**Online Informationsangebote**
+§ 33d. (1) Für einen verbesserten Zugang zu Informationen besteht beim Bundesministerium für Arbeit, Soziales und Konsumentenschutz die online Informationswebsite www.pflegedaheim.at. Die zentrale Aufgabe der Website besteht darin, pflegebedürftigen Personen und deren Angehörigen zielgerichtete Auskünfte und Informationen zu Themen der Pflege und Betreuung zur Verfügung zu stellen.
+(2) Das Informationsangebot ist für den interessierten Personenkreis kostenlos zugänglich zu machen.
+(3) Die Aufbereitung und laufende Aktualisierung der angebotenen Inhalte obliegt dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz. Die Zugriffszahlen auf die online Informationswebsite sind im jährlich erscheinenden österreichischen Pflegevorsorgebericht zu veröffentlichen.
+
+## § 33e
+<!-- {"label":"§ 33e","id":"NOR40168017","since":"2015-01-01","amended_by":"BGBl. I Nr. 12/2015"} -->
+
+§ 33e. (1) Als Teil des Serviceangebots des Bundesministeriums für Arbeit, Soziales und Konsumentenschutz besteht eine online abzurufende Servicedatenbank. Die zentrale Aufgabe dieser Servicedatenbank besteht darin, Bürgern umfassende Informationen zu Alten- und Pflegeheimen in Österreich, zu den bestehenden Angeboten mobiler sozialer Dienste und zu zahlreichen anderen Einrichtungen der sozialen Landschaft Österreichs zu geben.
+(2) Die barrierefrei angebotenen Informationen sind sowohl für die eingetragenen Unternehmen, Vereine und Organisationen als auch für den abfragenden Personenkreis kostenlos zugänglich zu machen.
+(3) Anbieter mobiler sozialer Dienste, teilstationärer sozialer Dienste sowie Betreiber von Alten- und Pflegeheimen, Pflegeplätzen und Angeboten betreuter Wohnformen haben die Möglichkeit, sich kostenfrei in diese Datenbank einzutragen, um ihr Angebot einem möglichst großen Personenkreis bekannt zu machen.
+(4) Die technische Bereitstellung des Online-Angebots sowie die laufende Unterstützung bei der Eintragung durch die in Abs. 3 genannten Unternehmen erfolgt durch das Bundesministerium für Arbeit, Soziales und Konsumentenschutz.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40154078","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
@@ -716,13 +760,21 @@ Der Vervielfachung sind die für das Jahr 2008 gebührenden Beträge zugrunde zu
 (3) Für einen Zeitraum, in dem Ansprüche auf eine Leistung gemäß Abs. 1 und ein Pflegegeld nach diesem Bundesgesetz bestehen, gebührt nur die höhere Leistung.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40102040","since":"2009-01-01","amended_by":"BGBl. I Nr. 128/2008"} -->
+<!-- {"label":"§ 47","id":"NOR40168014","since":"2015-01-01","amended_by":"BGBl. I Nr. 12/2015"} -->
 
-§ 47. (1) § 5 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 ist nicht anzuwenden, wenn die Antragstellung oder die Einleitung des amtswegigen Verfahrens vor dem 1. Mai 1996 erfolgt ist und das Verfahren noch nicht rechtskräftig abgeschlossen ist. Dies gilt auch für gerichtliche Verfahren. Personen, denen vor dem 1. Mai 1996 ein Pflegegeld in Höhe der Stufe 1 bereits rechtskräftig zuerkannt wurde, ist dieses weiterhin im Betrag von monatlich 203,10 Euro zu erbringen.
+§ 47. (1) § 5 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 ist nicht anzuwenden, wenn die Antragstellung oder die Einleitung des amtswegigen Verfahrens vor dem 1. Mai 1996 erfolgt ist und das Verfahren noch nicht rechtskräftig abgeschlossen ist. Dies gilt auch für gerichtliche Verfahren. Personen, denen vor dem 1. Mai 1996 ein Pflegegeld in Höhe der Stufe 1 bereits rechtskräftig zuerkannt wurde, ist dieses weiterhin im Betrag von monatlich 207,20 Euro (Anm. 1) zu erbringen.
 (2) § 9 Abs. 1 erster Satz und Abs. 3 Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 sind nicht anzuwenden, wenn die Antragstellung oder die Einleitung des amtswegigen Verfahrens vor dem 1. Mai 1996 erfolgt ist und das Verfahren noch nicht rechtskräftig abgeschlossen ist. Dies gilt auch für gerichtliche Verfahren.
 (3) § 12 Abs. 6 und § 13 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 sind nicht anzuwenden, wenn die Rentenumwandlung, die Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher oder der Anspruchsübergang bereits vor dem 1. Mai 1996 erfolgt sind.
 (4) Ist in den in Vollziehung der im § 3 genannten Normen eine Vorschußzahlung zur Pension (Rente) gesetzlich angeordnet, so ist Personen, die im Dezember 1996 ein Pflegegeld beziehen und bei denen der Leistungsanspruch am 31. Dezember 1996 aufrecht ist, auch ein Vorschuß an Pflegegeld zu leisten. Dieser Vorschuß gebührt anstelle des verhältnismäßigen Teiles des Pflegegeldes gemäß § 9 Abs. 1 letzter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 für den Kalendermonat, in dem der Anspruch auf Pflegegeld erlischt. Die Vorschußzahlung ist in der Höhe des für Dezember 1996 ausgezahlten Pflegegeldes spätestens am 1. Jänner 1997 flüssig zu machen. Alle auf das Pflegegeld anzuwendenden Bestimmungen gelten auch für die Vorschußzahlung.
 (5) § 22 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2008 ist nicht anzuwenden, wenn die Antragstellung oder die Einleitung des amtswegigen Verfahrens vor dem 1. Jänner 2009 erfolgt ist und das Verfahren noch nicht rechtskräftig abgeschlossen ist. Das Verfahren ist von jenem Entscheidungsträger zu Ende zu führen, der bis zum 31. Dezember 2008 zuständig war.
+(________________
+Anm.: 1: gemäß BGBl. II Nr. 348/2019 für 2020: 210,90 €
+gemäß BGBl. II Nr. 576/2020 für 2021: 214,10 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 218,00 €
+gemäß BGBl. II Nr. 459/2022 für 2023: 230,60 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 253,00 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 264,60 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 271,70 €)
 
 ## § 47a
 <!-- {"label":"§ 47a","id":"NOR40019300","since":"2002-01-01","amended_by":"BGBl. I Nr. 69/2001"} -->
@@ -785,6 +837,15 @@ Der Vervielfachung sind die für das Jahr 2008 gebührenden Beträge zugrunde zu
 
 **Übergangsbestimmung zur Novelle BGBl. I Nr. 40/2014**
 § 48e. § 21c Abs. 3a in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, ist nur dann anzuwenden, wenn die Pflegekarenz oder die Familienhospizkarenz ab dem 1. Juli 2014 beginnt.
+
+## § 48f
+<!-- {"label":"§ 48f","id":"NOR40168019","since":"2015-01-01","amended_by":"BGBl. I Nr. 12/2015"} -->
+
+**Übergangsbestimmungen zur Novelle BGBl. I Nr. 12/2015**
+§ 48f. (1) Allen am 1. Jänner 2015 noch nicht rechtskräftig abgeschlossenen Verfahren auf Zuerkennung oder Erhöhung des Pflegegeldes sind die bis zum 31. Dezember 2014 jeweils für die Beurteilung des Anspruches geltenden Bestimmungen dieses Bundesgesetzes zugrunde zu legen.
+(2) Eine Minderung oder Entziehung eines rechtskräftig zuerkannten Pflegegeldes wegen der gesetzlichen Änderungen der Anspruchsvoraussetzungen gemäß § 4 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2015 ist nur dann zulässig, wenn auch eine wesentliche Veränderung im Ausmaß des Pflegebedarfes eingetreten ist. Eine Veränderung im Ausmaß des Pflegebedarfs ist wesentlich, wenn diese so ein Ausmaß erreicht, dass auch nach der Rechtslage zum 31. Dezember 2014 eine Minderung oder Entziehung zulässig gewesen wäre. Dies gilt auch in den Fällen einer Befristung gemäß § 9 Abs. 2.
+(3) Die Bestimmungen der Abs. 1 und 2 gelten auch für gerichtliche Verfahren.
+(4) § 3a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2015 ist anzuwenden, wenn der Antrag auf Zuerkennung des Pflegegeldes ab dem 1. Jänner 2015 einlangt.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161597","since":"1995-07-01"} -->
