@@ -57,7 +57,7 @@ language_status: "official"
 (4) Die Staatsanwälte und die Bezirksanwälte sind berechtigt, zur Durchführung ihrer dienstlichen Verrichtungen bei den Bezirksgerichten deren Geschäftsstellen in Anspruch zu nehmen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40129907","since":"2012-04-01","amended_by":"BGBl. I Nr. 66/2011"} -->
+<!-- {"label":"§ 5","id":"NOR40164057","since":"2015-01-01","amended_by":"BGBl. I Nr. 71/2014"} -->
 
 **Abschnitt III**
 **Innere Einrichtung der Staatsanwaltschaften. Berichte**
@@ -66,15 +66,15 @@ language_status: "official"
 (2) Referate dürfen nur nach Maßgabe der systemisierten Staatsanwaltsplanstellen (abzüglich der Planstellen mit besonderer gesetzlicher Zweckwidmung) eröffnet werden. Weder für die Sprengelstaatsanwälte noch für die auf Ersatzplanstellen nach dem Allgemeinen Teil des jährlichen Stellenplans ernannten Staatsanwälte dürfen eigene Referate eröffnet werden.
 (3) Bei Staatsanwaltschaften mit vier oder mehr systemisierten Staatsanwaltsplanstellen sind die Referate zu Gruppen zusammenzufassen, die vom Behördenleiter oder von einem Ersten Stellvertreter oder von einem allfälligen Gruppenleiter geleitet werden. Jedes Referat darf nur einer Gruppe zugeordnet werden. Die Zahl der Gruppen darf die Zahl der bei der Staatsanwaltschaft systemisierten Planstellen für den Leiter, für den (die) Ersten Stellvertreter und für den (die) Gruppenleiter nicht übersteigen.
 (4) Dem Leiter einer staatsanwaltlichen Gruppe obliegt im Rahmen der Aufsicht über die unterstellten Staatsanwälte insbesondere auch die Revision ihrer Erledigungen. Der Leiter einer Staatsanwaltschaft kann Staatsanwälten, die über die entsprechende Eignung verfügen und mindestens ein Jahr als Staatsanwalt oder als Richter tätig waren, die Leitung des Ermittlungsverfahrens mit Ausnahme der Einbringung der Anklage beim Landesgericht als Schöffen- oder Geschworenengericht zur selbständigen Behandlung übertragen. Staatsanwälten, die insgesamt fünf Jahre als Staatsanwalt oder als Richter tätig waren, kann der Leiter nach Maßgabe ihrer persönlichen und fachlichen Eignung darüber hinaus bestimmte allgemein umschriebene Aufgaben und Befugnisse zur gänzlich selbständigen Behandlung übertragen. Dabei ist auf die Bedeutung dieser Aufgaben und Befugnisse Bedacht zu nehmen.
-(5) Die Einstellung des Verfahrens wegen einer Straftat, für die das Landesgericht als Geschworenen- oder Schöffengericht im Hauptverfahren zuständig wäre, und die Behandlung darauf gerichteter Anträge (§ 108 StPO) oder eines Antrags auf Fortführung des Verfahrens wegen solcher Straftaten ist jedenfalls einer Revision vorzubehalten. Gleiches gilt für Anordnungen gemäß § 76a Abs. 2 StPO.
+(5) Die Einstellung des Verfahrens wegen einer Straftat, für die das Landesgericht als Geschworenen- oder Schöffengericht im Hauptverfahren zuständig wäre, und die Behandlung darauf gerichteter Anträge (§ 108 StPO) oder eines Antrags auf Fortführung des Verfahrens wegen solcher Straftaten ist jedenfalls einer Revision vorzubehalten. Gleiches gilt für Anordnungen gemäß § 76a Abs. 2 StPO sowie jene Fälle, in denen die Kostenschätzung des im Ermittlungsverfahren in Aussicht genommenen oder bereits bestellten (§ 25 Abs. 1a GebAG) Sachverständigen einen Betrag von 10 000 Euro übersteigt.
 (6) Die Zusammenfassung von Referaten in Gruppen und die Übertragung bestimmter Geschäfte zur selbständigen Behandlung entbinden den Behördenleiter nicht von seinen Aufsichtspflichten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40093876","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 6","id":"NOR40164058","since":"2015-01-01","amended_by":"BGBl. I Nr. 71/2014"} -->
 
 **Geschäftsverteilung**
 § 6. (1) Die Leiter der Staatsanwaltschaften haben die Einteilung der Staatsanwälte auf die einzelnen Referate und deren erforderliche Zusammenfassung zu Gruppen alljährlich so vorzunehmen, daß eine möglichst gleichmäßige Auslastung aller Staatsanwälte erreicht wird. Zu diesem Zweck haben erforderlichenfalls auch der Behördenleiter, der (die) Erste(n) Stellvertreter und allfällige Gruppenleiter ein eigenes Referat zu führen.
-(2) Die Leiter der Staatsanwaltschaften können im Rahmen der Geschäftsverteilung einen Teil ihrer Befugnisse (§ 2 Abs. 2) dem Ersten Stellvertreter übertragen, soweit dies zum Auslastungsausgleich notwendig ist.
+(2) Die Leiter der Staatsanwaltschaften können im Rahmen der Geschäftsverteilung einen Teil ihrer Befugnisse (§ 2 Abs. 2) dem Ersten Stellvertreter übertragen, soweit dies zum Auslastungsausgleich notwendig ist. Die Leiter der Medienstellen (Mediensprecher) und deren Vertreter sind in der Geschäftsverteilung für Justizverwaltungssachen gesondert auszuweisen.
 (3) Die Geschäftsverteilungen der Staatsanwaltschaften sind ehestens – tunlichst vor ihrem Wirksamwerden – der Oberstaatsanwaltschaft zur Kenntnis zu bringen; aus wichtigen Gründen kann der Leiter der Oberstaatsanwaltschaft anordnen, daß die Geschäftsverteilung geändert wird.
 (4) Die Oberstaatsanwaltschaften und die Generalprokuratur haben ihre Geschäftsverteilung dem Bundesministerium für Justiz zur Kenntnis zu bringen.
 (5) Während des Kalenderjahres darf die Geschäftsverteilung nur aus schwerwiegenden Gründen geändert werden.
@@ -104,12 +104,13 @@ language_status: "official"
 (4) Der Pflicht zur Berichterstattung über eine beabsichtige Verfügung oder Erledigung stehen Anordnungen und Anträge, die wegen Gefahr im Verzug sofort gestellt werden müssen, nicht entgegen.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40110139","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
+<!-- {"label":"§ 8a","id":"NOR40164059","since":"2015-01-01","amended_by":"BGBl. I Nr. 71/2014"} -->
 
 **Erlässe und Berichte der Oberstaatsanwaltschaften**
 § 8a. (1) Die Oberstaatsanwaltschaften haben Berichte gemäß § 8 zu prüfen und gegebenenfalls die erforderlichen Anordnungen zu erteilen.
 (2) Soweit nicht bloß Strafsachen mit räumlich begrenzter Bedeutung betroffen sind, haben die Oberstaatsanwaltschaften Berichte gemäß § 8 Abs. 1 mit einer Stellungnahme, ob gegen das beabsichtigte Vorgehen oder die Art der zur Genehmigung vorgelegten Erledigung ein Einwand besteht, dem Bundesminister für Justiz vorzulegen, der sodann gegenüber der berichtenden Oberstaatsanwaltschaft gemäß Abs. 1 vorzugehen hat.
 (3) In Wahrnehmung seiner Aufsichts- und Weisungsbefugnisse (§ 29a), zur Förderung einer einheitlichen Rechtsanwendung sowie zur Berichterstattung gegenüber gesetzgebenden Körperschaften, ihren Organen und internationalen Organisationen kann der Bundesminister für Justiz gemäß § 8 Abs. 2 vorgehen. Er kann in diesen Fällen von den Oberstaatsanwaltschaften auch Berichte über die Sachbehandlung in einzelnen Verfahren anfordern. Dies ist im Tagebuch ersichtlich zu machen.
+(4) Formlose Auskünfte und Informationen an das Bundesministerium für Justiz über den Gegenstand und Stand eines Verfahrens zur Beantwortung von medialen Anfragen stellen keine Berichte im Sinne des Abs. 3 dar.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12011465","since":"1986-07-01"} -->
@@ -234,9 +235,25 @@ language_status: "official"
 (5) Die vorstehenden Bestimmungen stehen den Verständigungspflichten nach § 195 StPO nicht entgegen, sofern ein begründetes rechtliches Interesse an der Auskunft besteht.
 
 ## § 35a
-<!-- {"label":"§ 35a","id":"NOR40123735","since":"2011-09-01","amended_by":"BGBl. I Nr. 108/2010"} -->
+<!-- {"label":"§ 35a","id":"NOR40164061","since":"2015-01-01","amended_by":"BGBl. I Nr. 71/2014"} -->
 
-§ 35a. Nach Maßgabe der personellen und technischen Voraussetzungen sind die Bestimmungen des Bundesgesetzes über den Obersten Gerichtshof, BGBl. Nr. 328/1968, und des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896, über die allgemeine Zugänglichkeit von Entscheidungen auch auf Entscheidungen der Staatsanwaltschaften über die Einstellung des Ermittlungsverfahrens nach dem 10. und 11. Hauptstück der StPO, soweit sie von besonderem öffentlichen Interesse sind oder besondere für die Beurteilung gleichgelagerter Verfahren bedeutsame rechtliche Ausführungen beinhalten, sinngemäß anzuwenden. Eine Veröffentlichung hat in der Ediktsdatei zu erfolgen und ist durch die Oberstaatsanwaltschaft anzuordnen.
+§ 35a. (1) Nach Maßgabe der personellen und technischen Voraussetzungen sind die Bestimmungen des Bundesgesetzes über den Obersten Gerichtshof, BGBl. Nr. 328/1968, und des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896, über die allgemeine Zugänglichkeit von Entscheidungen auch auf Entscheidungen der Staatsanwaltschaften über die Einstellung des Ermittlungsverfahrens nach dem 10. und 11. Hauptstück der StPO, soweit sie von besonderem öffentlichen Interesse sind oder besondere für die Beurteilung gleichgelagerter Verfahren bedeutsame rechtliche Ausführungen beinhalten, sinngemäß anzuwenden. Eine Veröffentlichung hat in der Ediktsdatei zu erfolgen und ist durch die Oberstaatsanwaltschaft anzuordnen.
+(2) Nach drei Jahren ab Veröffentlichung sind die Entscheidungen aus der Ediktsdatei zu löschen.
+
+## § 35b
+<!-- {"label":"§ 35b","id":"NOR40164063","since":"2015-01-01","amended_by":"BGBl. I Nr. 71/2014"} -->
+
+**Information der Medien**
+§ 35b. (1) Den Staatsanwaltschaften obliegt die Information der Medien (§ 1 MedienG) über die von ihnen geführten Ermittlungsverfahren nach Maßgabe der nachstehenden Absätze unter Berücksichtigung des Interesses der Öffentlichkeit an sachlicher Information über Verfahren von öffentlicher Bedeutung im Wege der bei ihnen eingerichteten Medienstellen.
+(2) Eine Information der Medien ist nur zulässig, wenn durch ihren Zeitpunkt und Inhalt die Persönlichkeitsrechte der betroffenen Personen, der Grundsatz der Unschuldsvermutung sowie der Anspruch auf ein faires Verfahren nicht verletzt werden.
+(3) Auskünfte sind nicht zu erteilen, soweit schutzwürdige Geheimhaltungsinteressen, insbesondere die Interessen und Rechte der Opfer von Straftaten und ihr Anspruch auf staatlichen Schutz vor weiterer Beeinträchtigung sowie der Schutz vor Bekanntgabe der Identität nach Maßgabe der Bestimmungen der §§ 7 bis 7b MedienG und des Verbots der Veröffentlichung nach § 54 StPO entgegenstehen oder ihr Inhalt als verbotene Veröffentlichung im Sinne des § 301 StGB zu würdigen wäre. Gleiches gilt, wenn durch die Auskunft der Zweck des Ermittlungsverfahrens gefährdet wäre.
+(4) Die Bestimmungen der vorstehenden Absätze sind auch auf Auskünfte über das Verhalten oder Anträge der Staatsanwaltschaften im Haupt- und Rechtsmittelverfahren anzuwenden.
+
+## § 35c
+<!-- {"label":"§ 35c","id":"NOR40164064","since":"2015-01-01"} -->
+
+**Absehen von der Einleitung eines Ermittlungsverfahrens**
+§ 35c. Die Staatsanwaltschaft hat von der Einleitung eines Ermittlungsverfahrens abzusehen, sofern kein Anfangsverdacht (§ 1 Abs. 3 StPO) besteht. Davon ist der Anzeiger zu verständigen, wobei er darauf hinzuweisen ist, dass ein Antrag auf Fortführung gemäß § 195 StPO nicht zusteht. Die Bestimmungen des § 5 Abs. 4 und 5 sowie §§ 8 f und §§ 25 bis 27 StPO gelten sinngemäß.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12011492","since":"1986-07-01"} -->
