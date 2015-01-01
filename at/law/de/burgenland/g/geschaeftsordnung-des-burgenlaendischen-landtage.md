@@ -28,11 +28,11 @@ Der Landtag übt die Gesetzgebung des Landes aus und wirkt an der Vollziehung na
 Die deutsche Sprache ist die Verhandlungssprache des Landtages und seiner Ausschüsse.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG12002426","since":"1982-10-04"} -->
+<!-- {"label":"§ 3","id":"LBG40016934","since":"2015-01-01","amended_by":"LGBl. Nr. 5/2015"} -->
 
 **§ 3**
 **Einberufung zur ersten Sitzung**
-(1) Der neue Landtag ist vom Präsidenten des alten Landtages schriftlich so einzuberufen, daß die Abhaltung seiner ersten Sitzung innerhalb von vier Wochen nach der Wahl möglich ist.
+(1) Der neue Landtag ist vom Präsidenten des alten Landtages schriftlich so einzuberufen, daß die Abhaltung seiner ersten Sitzung innerhalb von acht Wochen - im Falle des Art. 100 B-VG innerhalb von vier Wochen - nach der Wahl möglich ist.
 (2) Die Landtagsabgeordneten haben sich zu der in der Einladung festgesetzten Stunde im angegebenen Sitzungssaal zu versammeln.
 (3) Der Präsident des alten Landtages eröffnet die Sitzung und führt bis zur Wahl des neuen Präsidenten den Vorsitz.
 (4) Er hat zwei Landtagsabgeordnete zur vorläufigen Besorgung der Geschäfte der Schriftführer zu berufen. Diese dürfen nicht derselben politischen Partei angehören.
@@ -46,7 +46,7 @@ Die deutsche Sprache ist die Verhandlungssprache des Landtages und seiner Aussch
 (2) Später eintretende Landtagsabgeordnete leisten über Aufforderung des Präsidenten des Landtages die Angelobung bei ihrem Eintritt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG12006033","since":"1996-07-27","amended_by":"LGBl. Nr. 44/1996"} -->
+<!-- {"label":"§ 5","id":"LBG40016935","since":"2015-01-01","amended_by":"LGBl. Nr. 5/2015"} -->
 
 **§ 5**
 **Wahl der Präsidenten des Landtages**
@@ -56,7 +56,7 @@ Die deutsche Sprache ist die Verhandlungssprache des Landtages und seiner Aussch
 (4) Der Präsident wird vom Landtag mit einfacher Stimmenmehrheit gewählt. Wahlvorschlagsberechtigt sind dabei - bis zur Erzielung der erforderlichen Stimmenanzahl - diejenigen Parteien, denen nach dem Grundsatz der Verhältniswahl (Methode nach d`Hondt) ein Präsident zukommt, in der Reihenfolge absteigender Mandatsstärke; bei gleicher Mandatsstärke ist die Stimmenanzahl nach dem Ergebnis der letzten Landtagswahl maßgeblich. Dieses Verfahren ist im Falle der Nichterzielung der erforderlichen Stimmenanzahl einmal zu wiederholen. Erhält auch keiner dieser Wahlvorschläge die erforderliche Stimmenanzahl, dann wird der Präsident in einem weiteren Wahlgang aufgrund eines Wahlvorschlages der mandatsstärksten, bei gleicher Mandatsstärke von der nach dem Ergebnis der letzten Landtagwahl an Stimmen stärksten Partei mit einfacher Stimmenmehrheit gewählt.
 (5) Der Zweite Präsident wird auf Grund eines Wahlvorschlages der an Mandaten zweitstärksten, bei gleicher Mandatsstärke von der nach dem Ergebnis der letzten Landtagswahl an Stimmen zweitstärksten Partei gewählt. Der Zweite Präsident ist gewählt, wenn der Wahlvorschlag mindestens zwei Drittel der Anzahl an Stimmen, bezogen auf die Zahl der Landtagsabgeordneten jener Partei, die den Wahlvorschlag eingebracht hat, erhält. Erhält dieser Wahlvorschlag nicht die erforderliche Stimmenanzahl, dann wird der Zweite Präsident in einem gesonderten Wahlgang ohne Bindung an diesen Wahlvorschlag mit einfacher Stimmenmehrheit gewählt.
 (6) Die Erstattung des Wahlvorschlages für den Zweiten Präsidenten obliegt jedoch der an Mandaten stärksten, bei gleicher Mandatsstärke der nach dem Ergebnis der letzten Landtagswahl an Stimmen stärksten Partei, sofern sie nicht den Präsidenten stellt. Für das Wahlverfahren ist Absatz 5 anzuwenden.
-(7) Der Dritte Präsident wird in sinngemäßer Anwendung des § 8 Absatz 7 gewählt.
+(7) Der Dritte Präsident wird in sinngemäßer Anwendung des § 8 Absatz 7 der Geschäftsordnung des Burgenländischen Landtages LGBl. Nr. 47/1981 in der Fassung LGBl. Nr. 76/2013 gewählt.
 (8) Erstattet eine Partei, der nach den Bestimmungen der vorhergehenden Absätze ein Präsident zukommt, keinen oder nur einen ungültigen Wahlvorschlag, dann wird der betreffende Präsident auf Vorschlag der übrigen anspruchsberechtigten Parteien in der Reihenfolge absteigender Mandatsstärke (bei gleicher Mandatsstärke in der Reihenfolge absteigender Stimmenanzahl nach dem Ergebnis der letzten Landtagswahl) mit einfacher Stimmenmehrheit gewählt.
 (9) Gehört ein nach den Bestimmungen der vorhergehenden Absätze gewählter Präsident nicht derjenigen Partei an, aufgrund deren Wahlvorschlag er gewählt wurde, so wird sein Amt dieser Partei zugerechnet.
 
