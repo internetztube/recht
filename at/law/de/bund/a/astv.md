@@ -786,10 +786,10 @@ language_status: "official"
 (6) Besondere Brandschutzeinrichtungen im Sinne des Abs. 5 dürfen nur außer Betrieb gesetzt werden, wenn andere geeignete Brandschutzmaßnahmen getroffen sind.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12115165","since":"1999-01-01"} -->
+<!-- {"label":"§ 43","id":"NOR40166317","since":"2015-01-01","amended_by":"BGBl. II Nr. 324/2014"} -->
 
 **Brandschutzbeauftragte und Brandschutzwarte**
-§ 43. (1) Die Behörde hat die Bestellung eines/einer Brandschutzbeauftragten und erforderlichenfalls einer Ersatzperson vorzuschreiben, wenn dies auf Grund besonderer Verhältnisse im Sinne des § 12 Abs. 1 Z 1 bis 5 für einen wirksamen Schutz der Arbeitnehmer/innen erforderlich ist.
+§ 43. (1) Die Behörde hat die Bestellung eines/einer Brandschutzbeauftragten und erforderlichenfalls einer Ersatzperson sowie, falls dies nicht ausreicht, weitere geeignete Maßnahmen vorzuschreiben, wenn dies auf Grund besonderer Verhältnisse im Sinne des § 12 Abs. 1 Z 1 bis 5 für einen wirksamen Schutz der Arbeitnehmer/innen erforderlich ist.
 (2) Als Brandschutzbeauftragte nach Abs. 1 dürfen nur Personen bestellt werden, die eine mindestens 16stündige Ausbildung auf dem Gebiet des Brandschutzes nach den Richtlinien der Feuerwehrverbände oder Brandverhütungsstellen oder eine andere, zumindest gleichwertige einschlägige Ausbildung nachweisen können.
 (3) Brandschutzbeauftragte nach Abs. 1 sind zu folgenden Aufgaben heranzuziehen:
 - 1. Maßnahmen nach § 45 Abs. 2 bis 6,
@@ -804,26 +804,6 @@ language_status: "official"
 (7) Abs. 1 bis 6 gelten nicht, wenn
 - 1. der/die Arbeitgeber/in auf Grund landesgesetzlicher Vorschriften eine/n Brandschutzbeauftragte/n bestellt oder eine Betriebsfeuerwehr eingerichtet hat oder
 - 2. in der Arbeitsstätte eine freiwillige Betriebsfeuerwehr nach den Richtlinien der Landesfeuerwehrverbände eingerichtet ist.
-
-## § 44
-<!-- {"label":"§ 44","id":"NOR12115166","since":"1999-01-01"} -->
-
-**Brandschutzgruppe**
-§ 44. (1) Wenn es über § 43 hinausgehend für einen wirksamen Schutz der Arbeitnehmer/innen erforderlich ist, hat die Behörde zusätzlich die Aufstellung einer Brandschutzgruppe vorzuschreiben, wobei auch deren Stärke und Ausrüstung entsprechend den betrieblichen Erfordernissen festzulegen sind.
-(2) Die Aufgaben der Brandschutzgruppe umfassen die Unterstützung des/der Brandschutzbeauftragten insbesondere bei
-- 1. der Evakuierung der Arbeitsstätte,
-- 2. der Bekämpfung von Entstehungsbränden mit Mitteln der ersten und erweiterten Löschhilfe und
-- 3. der Vorbereitung eines allfälligen Feuerwehreinsatzes.
-(3) Für jedes Mitglied der Brandschutzgruppe muß ein Ersatzmitglied bestellt werden. Die Auswahl ist so vorzunehmen, daß während der gesamten Betriebszeit eine ausreichende Anzahl an Mitgliedern oder Ersatzmitgliedern der Brandschutzgruppe in der Arbeitsstätte anwesend ist.
-(4) Als Mitglied oder Ersatzmitglied von Brandschutzgruppen dürfen nur Personen bestellt werden, die eine einschlägige mindestens zwölfstündige Ausbildung auf dem Gebiet des Brandschutzes nach den Richtlinien der Feuerwehrverbände oder Brandverhütungsstellen oder eine andere, zumindest gleichwertige einschlägige Ausbildung nachweisen können. Mitglieder und Ersatzmitglieder von Brandschutzgruppen müssen auf Grund des Brandschutzplanes mit örtlichen und betrieblichen Verhältnissen vertraut gemacht werden.
-(5) Die Brandschutzgruppe muß mindestens einmal vierteljährlich eine Einsatzübung durchführen. Einsätze der Brandschutzgruppe gelten als Einsatzübung. Über Einsätze und Einsatzübungen sind im Brandschutzbuch Vormerke zu führen, die zu enthalten haben:
-- 1. Datum des Einsatz- oder Übungstages;
-- 2. Umfang des Einsatzes oder der Übung;
-- 3. Namen der Arbeitnehmer/innen, die teilgenommen haben.
-(6) Abs. 1 bis 5 gelten nicht, wenn
-- 1. der/die Arbeitgeber/in auf Grund landesgesetzlicher Vorschriften eine Betriebsfeuerwehr eingerichtet hat oder
-- 2. in der Arbeitsstätte eine freiwillige Betriebsfeuerwehr nach den Richtlinien der Feuerwehrverbände eingerichtet ist.
-(7) Abs. 4 erster Satz gilt nicht für Mitglieder und Ersatzmitglieder von Brandschutzgruppen, die bei Inkrafttreten dieser Verordnung bereits bestellt waren.
 
 ## § 44a
 <!-- {"label":"§ 44a","id":"NOR40109331","since":"2010-01-01","amended_by":"BGBl. II Nr. 256/2009"} -->
