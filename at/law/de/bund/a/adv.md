@@ -369,11 +369,11 @@ Einsatzbestimmung
 (11) Im Einsatz, bei der Vorbereitung eines Einsatzes sowie bei einsatzähnlichen Übungen sind die Abs. 1 bis 10 nur insoweit anzuwenden, als die Einhaltung dieser Bestimmungen mit dem Einsatz- oder Übungszweck vereinbar ist.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12060369","since":"1979-03-01"} -->
+<!-- {"label":"§ 21","id":"NOR40167520","since":"2015-01-01","amended_by":"BGBl. II Nr. 362/2014"} -->
 
 **Bereitschaftsdienst**
 Einteilung
-§ 21. (1) In jeder Kaserne ist vom Kasernkommandanten eine Bereitschaft einzuteilen.
+§ 21. (1) In Kasernen ist vom Kasernkommandanten nach den jeweiligen militärischen Erfordernissen eine Bereitschaft im unbedingt notwendigen Ausmaß einzuteilen.
 Unterstellung, Ablösung
 (2) Die Bereitschaft untersteht im Wege des Kasernkommandanten dem Garnisonskommandanten sowie den von diesen mit der Dienstaufsicht beauftragten Soldaten vom Tag. Die Ablösung der Bereitschaft hat zum Zeitpunkt der Wachablösung zu erfolgen.
 Grad
