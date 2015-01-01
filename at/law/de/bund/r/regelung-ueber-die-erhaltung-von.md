@@ -12,6 +12,11 @@ language_status: "official"
 
 # Regelung über die Erhaltung von Wärmebereitungsgeräten im Teilanwendungsbereich des § 1 Abs. 4 MRG
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR40167121","since":"2015-01-01"} -->
+
+§ 1. Bei Wohnungsmietverträgen, die dem Teilanwendungsbereich des § 1 Abs. 4 MRG unterliegen, kann die Erhaltungspflicht des Vermieters nach § 1096 Abs. 1 ABGB durch vertragliche Vereinbarungen nicht ausgeschlossen oder eingeschränkt werden, soweit es sich um die Erhaltung einer mitvermieteten Heiztherme, eines mitvermieteten Warmwasserboilers oder eines sonstigen mitvermieteten Wärmebereitungsgeräts in der Wohnung handelt.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40167122","since":"2014-12-30"} -->
 
