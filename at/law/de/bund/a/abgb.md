@@ -375,7 +375,7 @@ language_status: "official"
 § 143. Mutter ist die Frau, die das Kind geboren hat.
 
 ## § 144
-<!-- {"label":"§ 144","id":"NOR40146731","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 144","id":"NOR40168340","since":"2015-01-01"} -->
 
 **c) Abstammung vom Vater**
 § 144. (1) Vater des Kindes ist der Mann,
@@ -385,7 +385,7 @@ language_status: "official"
 (2) Würden nach Abs. 1 Z 1 mehrere Männer als Vater in Betracht kommen, so ist derjenige von ihnen Vater, der mit der Mutter zuletzt die Ehe geschlossen hat.
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR40146732","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 145","id":"NOR40168341","since":"2015-01-01","amended_by":"BGBl. I Nr. 35/2015"} -->
 
 **Anerkenntnis des Vaters**
 § 145. (1) Die Vaterschaft wird durch persönliche Erklärung in inländischer öffentlicher oder öffentlich-beglaubigter Urkunde anerkannt. Das Anerkenntnis wirkt ab dem Zeitpunkt der Erklärung, sofern die Urkunde oder ihre öffentlich-beglaubigte Abschrift dem Standesbeamten zukommt.
@@ -4158,9 +4158,9 @@ daß jede spätere Anordnung überhaupt, oder, wenn sie nicht mit einem bestimmt
 § 825. So oft das Eigenthum der nähmlichen Sache, oder ein und dasselbe Recht mehreren Personen ungetheilt zukommt; besteht eine Gemeinschaft. Sie gründet sich auf eine zufällige Ereignung; auf ein Gesetz; auf eine letzte Willenserklärung; oder auf einen Vertrag.
 
 ## § 826
-<!-- {"label":"§ 826","id":"NOR12018550","since":"1812-01-01"} -->
+<!-- {"label":"§ 826","id":"NOR40165221","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-§ 826. Nach Verschiedenheit der Quellen, aus denen eine Gemeinschaft entspringt, erhalten auch die Rechte und Pflichten der Theilhaber ihre nähere Bestimmung. Die besondern Vorschriften über eine durch Vertrag entstehende Gemeinschaft der Güter sind in dem sieben und zwanzigsten Hauptstücke enthalten.
+§ 826. Nach Verschiedenheit der Quellen, aus denen eine Gemeinschaft entspringt, erhalten auch die Rechte und Pflichten der Theilhaber ihre nähere Bestimmung. Für eine bloße Miteigentumsgemeinschaft gelten die Bestimmungen des siebenundzwanzigsten Hauptstücks nur dann, wenn die Miteigentümer ausdrücklich vereinbaren, als Gesellschafter einer Gesellschaft bürgerlichen Rechts zusammenwirken zu wollen.
 
 ## § 827
 <!-- {"label":"§ 827","id":"NOR12018551","since":"1812-01-01"} -->
@@ -6147,228 +6147,371 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 (2) Ein zum Zweck eines verbotenen Spieles gegebenes Darlehen kann nicht zurückgefordert werden.
 
 ## § 1175
-<!-- {"label":"§ 1175","id":"NOR12018917","since":"1812-01-01"} -->
+<!-- {"label":"§ 1175","id":"NOR40165222","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-**Sieben u. zwanzigst. Hauptstück.**
-**Von dem Vertrage über eine Gemeinschaft der Güter.**
-**Entstehung einer Erwerbsgesellschaft. Begriff.**
-§ 1175. Durch einen Vertrag, vermöge dessen zwey oder mehrere Personen einwilligen, ihre Mühe allein, oder auch ihre Sachen zum gemeinschaftlichen Nutzen zu vereinigen, wird eine Gesellschaft zu einem gemeinschaftlichen Erwerbe errichtet.
+**Siebenundzwanzigstes Hauptstück**
+**Von der Gesellschaft bürgerlichen Rechts**
+**1. Abschnitt**
+**Allgemeine Bestimmungen**
+**Begriff und Rechtsnatur der Gesellschaft bürgerlichen Rechts**
+§ 1175. (1) Schließen sich zwei oder mehrere Personen durch einen Vertrag zusammen, um durch eine bestimmte Tätigkeit einen gemeinsamen Zweck zu verfolgen, so bilden sie eine Gesellschaft. Sofern sie keine andere Gesellschaftsform wählen, bilden sie eine Gesellschaft bürgerlichen Rechts im Sinn dieses Hauptstücks.
+(2) Die Gesellschaft bürgerlichen Rechts ist nicht rechtsfähig.
+(3) Sie kann jeden erlaubten Zweck verfolgen und jede erlaubte Tätigkeit zum Gegenstand haben.
+(4) Die Bestimmungen dieses Hauptstücks sind auch auf andere Gesellschaften anzuwenden, soweit für diese keine besonderen Vorschriften bestehen und die Anwendung dieser Bestimmungen auch unter Berücksichtigung der für die jeweilige Gesellschaft geltenden Grundsätze angemessen ist.
 
 ## § 1176
-<!-- {"label":"§ 1176","id":"NOR12018918","since":"1812-01-01"} -->
+<!-- {"label":"§ 1176","id":"NOR40165223","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-**Eintheilung.**
-§ 1176. Je nachdem die Mitglieder einer Gesellschaft nur einzelne Sachen, oder Summen; oder eine ganze Gattung von Sachen, z. B. alle Waaren, alle Früchte, alle liegende Gründe, oder endlich ihr ganzes Vermögen ohne Ausnahme der Gemeinschaft widmen, sind auch die Arten der Gesellschaft verschieden, und die Gesellschaftsrechte mehr oder weniger ausgedehnt.
+**Innen- und Außengesellschaft**
+§ 1176. (1) Die Gesellschafter können die Gesellschaft auf ihr Verhältnis untereinander beschränken (Innengesellschaft) oder gemeinschaftlich im Rechtsverkehr auftreten (Außengesellschaft). Ist der Gegenstand der Gesellschaft der Betrieb eines Unternehmens oder führen die Gesellschafter einen gemeinsamen Gesellschaftsnamen (§ 1177), so wird vermutet, dass die Gesellschafter eine Außengesellschaft vereinbaren wollten.
+(2) Haben die Gesellschafter in den Fällen des Abs. 1 zweiter Satz eine Außengesellschaft vertraglich ausgeschlossen, so kann dieser Umstand einem Dritten nur entgegengehalten werden, wenn dieser wusste oder hätte wissen müssen, dass es sich bloß um eine Innengesellschaft handelt.
 
 ## § 1177
-<!-- {"label":"§ 1177","id":"NOR12018919","since":"1812-01-01"} -->
+<!-- {"label":"§ 1177","id":"NOR40165224","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-§ 1177. Wenn ein Gesellschaftsvertrag auf das ganze Vermögen lautet; so wird doch nur das gegenwärtige darunter verstanden. Wird aber auch das künftige Vermögen mit begriffen; so versteht man darunter nur das erworbene, nicht das ererbte; außer es wäre beydes ausdrücklich bedungen worden.
+**Gesellschaftsname**
+§ 1177. (1) Wenn die Gesellschafter unter einem gemeinsamen Namen auftreten, muss dieser auf das Bestehen einer solchen Gesellschaft hindeuten, zur Kennzeichnung der Gesellschaft geeignet sein und Unterscheidungskraft besitzen. Er darf über die Verhältnisse der Gesellschaft nicht in die Irre führen.
+(2) Wer in Angelegenheiten der Gesellschaft für alle Gesellschafter gemeinsam auftritt, hat jedem, der ein rechtliches Interesse daran hat, die Identität und die Anschrift der Gesellschafter offenzulegen.
 
 ## § 1178
-<!-- {"label":"§ 1178","id":"NOR12018920","since":"1812-01-01"} -->
+<!-- {"label":"§ 1178","id":"NOR40165225","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-**Form der Errichtung.**
-§ 1178. Gesellschaftsverträge, welche sich nur auf das gegenwärtige, oder nur auf das zukünftige Vermögen beziehen, sind ungültig, wenn das von dem einen und dem andern Theile eingebrachte Gut nicht ordentlich beschrieben, und verzeichnet worden ist.
+**Gesellschaftsvermögen**
+§ 1178. (1) Zum Gesellschaftsvermögen gehören das der Gesellschaft gewidmete Eigentum, die sonstigen gesellschaftsbezogenen Sachenrechte, die gesellschaftsbezogenen Vertragsverhältnisse, Forderungen und Verbindlichkeiten und die gesellschaftsbezogenen Immaterialgüterrechte sowie der jeweils daraus verschaffte Nutzen, die daraus gewonnenen Früchte und alles, was an Stelle bestehender Vermögenswerte zufließt.
+(2) Vom Gesellschaftsvermögen zu unterscheiden ist das sonstige Vermögen der einzelnen Gesellschafter. Gegen eine Forderung, die zum Gesellschaftsvermögen gehört, kann der Schuldner nicht mit einer ihm gegen einen einzelnen Gesellschafter zustehenden Forderung aufrechnen.
 
 ## § 1179
-<!-- {"label":"§ 1179","id":"NOR12018921","since":"1812-01-01"} -->
+<!-- {"label":"§ 1179","id":"NOR40165226","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-§ 1179. Wie der gesellschaftliche Vertrag unter Handelsleuten zu errichten, in die gehörigen Register einzutragen und öffentlich bekannt zu machen sey, bestimmen die besondern Handels- und politischen Gesetze. Werden nur einzelne Geschäfte gemeinschaftlich betrieben; so ist genug, wenn der darüber errichtete Vertrag in den Handlungsbüchern erscheint.
+**Einbringung des Gesellschaftsvermögens**
+§ 1179. (1) Der Gesellschaftsvertrag ist ein Titel für die Bildung und den Erwerb von Gesellschaftsvermögen. Dessen Einbringung bedarf der jeweils allgemein erforderlichen Übergabe oder Verfügung.
+(2) Wenn nach dem Gesellschaftsvertrag das ganze Vermögen einzubringen ist, so ist darunter nur das gegenwärtige zu verstehen. Soll aber auch das künftige Vermögen eingebracht werden, so ist darunter nicht das geerbte oder das geschenkte zu verstehen.
 
 ## § 1180
-<!-- {"label":"§ 1180","id":"NOR12018922","since":"1812-01-01"} -->
+<!-- {"label":"§ 1180","id":"NOR40165227","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-§ 1180. Der Vertrag über eine Gemeinschaft des ganzen sowohl gegenwärtigen als künftigen Vermögens, welcher gewöhnlich nur zwischen Ehegatten errichtet zu werden pflegt, ist nach den in dem Hauptstücke von den Ehe-Pacten hierüber ertheilten Vorschriften zu beurtheilen. Die gegenwärtigen Vorschriften beziehen sich auf die übrigen Arten der durch Vertrag errichteten Gütergemeinschaft.
+**Vermögensordnung**
+§ 1180. (1) Soweit nichts anderes vereinbart ist, stehen körperliche Sachen, die von Gesellschaftern in das Gesellschaftsvermögen übertragen oder für das Gesellschaftsvermögen (§ 1178 Abs. 1) erworben worden sind, im Miteigentum der Gesellschafter; unkörperliche Sachen, insbesondere schuldrechtliche Forderungen, sind den Gesellschaftern zur gesamten Hand zugeordnet.
+(2) Im Gesellschaftsvertrag können der Gesellschaft Sachen auch bloß zum Gebrauch zur Verfügung gestellt oder im Innenverhältnis so behandelt werden, als ob sie allen gemeinsam gehörten.
 
 ## § 1181
-<!-- {"label":"§ 1181","id":"NOR12018923","since":"1812-01-01"} -->
+<!-- {"label":"§ 1181","id":"NOR40165228","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-**Wirkung des Vertrages und des wirklichen Beytrages.**
-§ 1181. Der Gesellschaftsvertrag gehört zwar unter die Titel, ein Eigenthum zu erwerben; die Erwerbung selbst aber, und die Gemeinschaft der Güter oder Sachen kommt nur durch die Uebergabe derselben zu Stande.
+**2. Abschnitt**
+**Rechtsverhältnisse der Gesellschafter untereinander**
+**Gestaltungsfreiheit**
+§ 1181. Die Rechtsverhältnisse der Gesellschafter untereinander richten sich nach dem Gesellschaftsvertrag; die Vorschriften dieses Abschnitts finden nur insoweit Anwendung, als nicht durch den Gesellschaftsvertrag anderes bestimmt ist.
 
 ## § 1182
-<!-- {"label":"§ 1182","id":"NOR12018924","since":"1812-01-01"} -->
+<!-- {"label":"§ 1182","id":"NOR40165229","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-**Hauptstamm.**
-§ 1182. Alles, was ausdrücklich zum Betriebe des gemeinschaftlichen Geschäftes bestimmt worden ist, macht das Capital, oder den Hauptstamm der Gesellschaft aus. Das Uebrige, was jedes Mitglied besitzt, wird als ein abgesondertes Gut betrachtet.
+**Gesellschaftsanteil und Beiträge der Gesellschafter**
+§ 1182. (1) Der Gesellschaftsanteil ist die Summe der gesellschaftsvertraglichen Rechte und Pflichten eines Gesellschafters gegenüber allen übrigen Gesellschaftern. Ein Gesellschafter kann nicht ohne Zustimmung aller Gesellschafter über seinen Gesellschaftsanteil verfügen.
+(2) Das Ausmaß der Kapitalbeteiligung der Gesellschafter an der Gesellschaft bestimmt sich nach dem Verhältnis des Wertes der vereinbarten Einlagen (Kapitalanteil). Im Zweifel sind die Gesellschafter zu gleichen Teilen beteiligt. Soweit nichts anderes vereinbart ist, sind die Gesellschafter im gleichen Ausmaß zur Mitwirkung an der Förderung des Gesellschaftszwecks verpflichtet.
+(3) Der Beitrag eines Gesellschafters kann sich auch auf die Leistung von Diensten beschränken (Arbeitsgesellschafter). Einem solchen Gesellschafter kann im Gesellschaftsvertrag eine Beteiligungsquote zuerkannt werden, so als ob er einen Kapitalanteil geleistet hätte. Andernfalls steht ihm für seine Mitwirkung bloß ein angemessener Betrag des Jahresgewinns zu (§ 1195 Abs. 4).
 
 ## § 1183
-<!-- {"label":"§ 1183","id":"NOR12018925","since":"1812-01-01"} -->
+<!-- {"label":"§ 1183","id":"NOR40165230","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-§ 1183. Wenn Geld, verbrauchbare, oder zwar unverbrauchbare, jedoch in Geldwerth angeschlagene Sachen eingelegt werden; so ist nicht nur der daraus verschaffte Nutzen, sondern auch der Hauptstamm in Rücksicht der Mitglieder, welche hierzu beygetragen haben, als ein gemeinschaftliches Eigenthum anzusehen. Wer nur seine Mühe zum gemeinschaftlichen Nutzen zu verwenden verspricht, hat zwar auf den Gewinn, nicht aber auf den Hauptstamm einen Anspruch (§. 1192).
+**Verzinsungspflicht**
+§ 1183. (1) Ein Gesellschafter, der seine Geldeinlage nicht zur rechten Zeit einzahlt, eingenommenes Gesellschaftsgeld nicht zur rechten Zeit an das Gesellschaftsvermögen abführt oder unbefugt Geld aus dem Gesellschaftsvermögen entnimmt, hat Zinsen von dem Tag an zu entrichten, an dem die Zahlung oder die Ablieferung hätte geschehen sollen oder die Herausnahme des Geldes erfolgt ist.
+(2) Die Geltendmachung eines weiteren Schadens ist nicht ausgeschlossen.
 
 ## § 1184
-<!-- {"label":"§ 1184","id":"NOR12018926","since":"1812-01-01"} -->
+<!-- {"label":"§ 1184","id":"NOR40165231","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-**Rechte und Pflichten der Mitglieder;**
-**Beytrag zum Hauptstamme; (Fond)**
-§ 1184. Jedes Mitglied ist außer dem Fall einer besondern Verabredung, verbunden, einen gleichen Antheil zum gemeinschaftlichen Hauptstamme beyzutragen.
+**Nachschuss**
+§ 1184. (1) Die Gesellschafter sind nicht verpflichtet, Nachschüsse zur vertraglich zugesagten Einlage zu leisten.
+(2) Auch ohne Vereinbarung im Gesellschaftsvertrag können die Gesellschafter mit Stimmenmehrheit (§ 1192 Abs. 2) die Leistung von Nachschüssen im Verhältnis ihrer Kapitalanteile beschließen, wenn die Fortführung der Gesellschaft sonst nicht möglich wäre. Ein Gesellschafter, der dem Beschluss nicht zugestimmt hat und den Nachschuss nicht leistet, kann innerhalb angemessener Frist aus der Gesellschaft austreten oder aufgrund einer Klage der übrigen Gesellschafter vom Gericht aus der Gesellschaft ausgeschlossen werden. Auf das Austrittsrecht kann im Vorhinein nicht verzichtet werden. Für die Auseinandersetzung mit dem ausgetretenen oder ausgeschlossenen Gesellschafter und für die Ermittlung seiner Beteiligung an schwebenden Geschäften ist der Zeitpunkt der Beschlussfassung über die Nachschusspflicht maßgeblich.
 
 ## § 1185
-<!-- {"label":"§ 1185","id":"NOR12018927","since":"1812-01-01"} -->
+<!-- {"label":"§ 1185","id":"NOR40165232","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-**Mitwirkung;**
-§ 1185. In der Regel sind alle Mitglieder verbunden, ohne Rücksicht auf ihren größern oder geringern Antheil, zu dem gemeinschaftlichen Nutzen gleich mitzuwirken.
+**Ersatz für Aufwendungen und Verluste, Herausgabepflicht**
+§ 1185. (1) Macht der Gesellschafter in den Gesellschaftsangelegenheiten Aufwendungen, die er den Umständen nach für erforderlich halten darf, oder erleidet er unmittelbar durch seine Geschäftsführung oder aus Gefahren, die mit ihr untrennbar verbunden sind, Verluste in seinem sonstigen Vermögen, so sind ihm, wenn er nicht sogleich Ersatz aus dem Gesellschaftsvermögen erhält, die übrigen Gesellschafter entsprechend ihrem Anteil zum Ersatz verpflichtet. Aufgewendetes Geld ist von der Zeit der Aufwendungen an zu verzinsen.
+(2) Für die Aufwendungen, die zur Erledigung der Gesellschaftsangelegenheiten nötig sind und nicht aus dem Gesellschaftsvermögen getragen werden können, kann ein Gesellschafter von den übrigen Gesellschaftern entsprechend ihrem Anteil verhältnismäßig einen Vorschuss verlangen.
+(3) Ein Gesellschafter hat alles, was er zur Führung der Geschäfte erhält und was er aus der Geschäftsführung erlangt, an das Gesellschaftsvermögen abzuführen.
 
 ## § 1186
-<!-- {"label":"§ 1186","id":"NOR12018928","since":"1812-01-01"} -->
+<!-- {"label":"§ 1186","id":"NOR40165233","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-§ 1186. Kein Mitglied ist befugt, die Mitwirkung einem Dritten anzuvertrauen; oder jemanden in die Gesellschaft aufzunehmen; oder ein der Gesellschaft schädliches Nebengeschäft zu unternehmen.
+**Mitwirkung, Interessenwahrung und Gleichbehandlung**
+§ 1186. (1) Die Gesellschafter haben an der gesellschaftlichen Willensbildung und den zu treffenden Maßnahmen nach Kräften und mit gebotener Sorgfalt mitzuwirken, den Gesellschaftszweck redlich zu fördern und alles zu unterlassen, was den Gesellschaftsinteressen schadet.
+(2) Die Gesellschafter sind unter gleichen Voraussetzungen gleich zu behandeln.
 
 ## § 1187
-<!-- {"label":"§ 1187","id":"NOR12018929","since":"1812-01-01"} -->
+<!-- {"label":"§ 1187","id":"NOR40165234","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-§ 1187. Die Pflichten der Mitglieder werden durch den Vertrag genauer bestimmt. Wer sich bloß zur Arbeit verbunden hat, der ist keinen Beytrag schuldig. Wer lediglich einen Geld- oder andern Beytrag verheißen hat, der hat weder die Verbindlichkeit, noch das Recht, auf eine andere Art zu dem gemeinschaftlichen Erwerbe mitzuwirken.
+**Verbot schädlicher Nebengeschäfte**
+§ 1187. Die Gesellschafter dürfen kein der Gesellschaft schädliches Nebengeschäft unternehmen. Für unternehmerisch tätige Gesellschaften gelten überdies die unternehmensrechtlichen Vorschriften über Wettbewerbsverbote und deren Rechtsfolgen.
 
 ## § 1188
-<!-- {"label":"§ 1188","id":"NOR12018930","since":"1812-01-01"} -->
+<!-- {"label":"§ 1188","id":"NOR40165235","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-§ 1188. Bey der Berathschlagung und Entscheidung über die gesellschaftlichen Angelegenheiten sind, wenn keine andere Verabredung besteht, die in dem Hauptstücke von der Gemeinschaft des Eigenthumes gegebenen Vorschriften anzuwenden (§§. 833 – 842).
+**Durchsetzung von Gesellschaftsansprüchen**
+§ 1188. Die Erfüllung gesellschaftsbezogener Verpflichtungen eines Gesellschafters kann von jedem Gesellschafter zugunsten aller Gesellschafter gemeinsam eingefordert werden. Davon abweichende Vereinbarungen sind unwirksam.
 
 ## § 1189
-<!-- {"label":"§ 1189","id":"NOR12018931","since":"1812-01-01"} -->
+<!-- {"label":"§ 1189","id":"NOR40165236","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-**Nachschuß zum Hauptstamme;**
-§ 1189. Die Mitglieder können zu einem mehreren Beytrage, als wozu sie sich verpflichtet haben, nicht gezwungen werden. Fände jedoch bey veränderten Umständen ohne Vermehrung des Beytrages die Erreichung des gesellschaftlichen Zweckes gar nicht Statt; so kann das sich weigernde Mitglied austreten, oder zum Austritte verhalten werden.
+**Geschäftsführung**
+§ 1189. (1) Zur Führung der Geschäfte der Gesellschaft sind alle Gesellschafter berechtigt und verpflichtet.
+(2) Überträgt der Gesellschaftsvertrag die Geschäftsführung einem einzelnen Gesellschafter oder mehreren Gesellschaftern, so sind die übrigen Gesellschafter von der Geschäftsführung ausgeschlossen.
+(3) Die Geschäfte sind so sorgfältig zu führen, wie es Art und Umfang der Gesellschaft erfordern. Die geschäftsführenden Gesellschafter sind verpflichtet, über das Gesellschaftsvermögen, insbesondere über die Einnahmen und Ausgaben, die notwendigen Aufzeichnungen zu führen und soweit erforderlich ein Rechnungswesen einzurichten.
+(4) Ein Gesellschafter darf im Zweifel die Führung der Geschäfte nicht einem Dritten übertragen. Ist die Übertragung gestattet, so hat er nur ein ihm bei der Übertragung zur Last fallendes Verschulden zu vertreten. Das Verschulden eines Gehilfen hat er in gleichem Umfang zu vertreten wie eigenes Verschulden.
 
 ## § 1190
-<!-- {"label":"§ 1190","id":"NOR12018932","since":"1812-01-01"} -->
+<!-- {"label":"§ 1190","id":"NOR40165237","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-**Betrieb der anvertrauten Geschäfte;**
-§ 1190. Wird Einem oder einigen Mitgliedern der Betrieb der Geschäfte anvertraut; so sind sie als Bevollmächtigte zu betrachten. Auf ihre Berathschlagungen und Entscheidungen über gesellschaftliche Angelegenheiten sind ebenfalls, die oben (§. 833 – 842) erwähnten Vorschriften anzuwenden.
+**Geschäftsführung durch mehrere Gesellschafter, Weisungsgebundenheit**
+§ 1190. (1) Steht die Geschäftsführung allen oder mehreren Gesellschaftern zu, so ist im Rahmen der gewöhnlichen Geschäfte jeder von ihnen allein zu handeln berechtigt; widerspricht jedoch ein anderer geschäftsführender Gesellschafter der Vornahme einer Handlung, so muss diese unterbleiben.
+(2) Ist im Gesellschaftsvertrag bestimmt, dass die Gesellschafter, denen die Geschäftsführung zusteht, nur zusammen handeln können, so bedarf es für jedes Geschäft der Zustimmung aller geschäftsführenden Gesellschafter, es sei denn, dass Gefahr im Verzug ist.
+(3) Ist ein Gesellschafter an die Weisungen der übrigen Gesellschafter gebunden, so kann er von den ihm erteilten Weisungen abweichen, wenn er den Umständen nach annehmen darf, dass die übrigen Gesellschafter bei Kenntnis der Sachlage die Abweichung billigen würden. Er hat die Abweichung den übrigen Gesellschaftern anzuzeigen und ihre Entscheidung abzuwarten, wenn nicht Gefahr im Verzug ist.
 
 ## § 1191
-<!-- {"label":"§ 1191","id":"NOR12018933","since":"1812-01-01"} -->
+<!-- {"label":"§ 1191","id":"NOR40165238","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-**Haftung für den Schaden;**
-§ 1191. Jedes Mitglied haftet für den Schaden, den es der Gesellschaft durch sein Verschulden zugefügt hat. Dieser Schaden läßt sich mit dem Nutzen, den es der Gesellschaft sonst verschaffte, nicht ausgleichen. Hat aber ein Mitglied durch ein eigenmächtig unternommenes neues Geschäft der Gesellschaft von einer Seite Schaden, und von der andern Nutzen verursacht; so soll eine verhältnißmäßige Ausgleichung Statt finden.
+**Umfang der Geschäftsführungsbefugnis**
+§ 1191. (1) Die Befugnis zur Geschäftsführung erstreckt sich auf alle Handlungen, die der gewöhnliche Geschäftsbetrieb der Gesellschaft mit sich bringt.
+(2) Zur Vornahme von Handlungen, die darüber hinausgehen (außergewöhnliche Geschäfte), ist ein einstimmiger Beschluss aller Gesellschafter erforderlich.
+(3) Zur Einräumung einer Vollmacht gemäß § 1008 bedarf es der Zustimmung aller geschäftsführenden Gesellschafter, es sei denn, dass Gefahr im Verzug ist. Der Widerruf einer solchen Vollmacht kann von jedem der zur Erteilung oder zur Mitwirkung bei der Erteilung befugten Gesellschafter erfolgen.
 
 ## § 1192
-<!-- {"label":"§ 1192","id":"NOR12018934","since":"1812-01-01"} -->
+<!-- {"label":"§ 1192","id":"NOR40165239","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-**Vertheilung des Gewinnes;**
-§ 1192. Das Vermögen, welches nach Abzug aller Kosten und erlittenen Nachtheile über den Hauptstamm zurück bleibt, ist der Gewinn. Der Hauptstamm selbst bleibt ein Eigenthum derjenigen, welche dazu beygetragen haben; außer es wäre der Werth der Arbeiten zum Capitale geschlagen und alles als ein gemeinschaftliches Gut erklärt worden.
+**Gesellschafterbeschlüsse**
+§ 1192. (1) Gesellschafterbeschlüsse erfordern die Zustimmung aller zur Mitwirkung bei der Beschlussfassung berufenen Gesellschafter.
+(2) Hat nach dem Gesellschaftsvertrag die Mehrheit der Stimmen zu entscheiden, so bestimmt sie sich nach den abgegebenen gültigen Stimmen. Das Stimmgewicht entspricht den Beteiligungsverhältnissen. Sind nicht alle Gesellschafter am Kapital beteiligt, wird die Mehrheit nach Köpfen berechnet. Arbeitsgesellschafter, denen der Gesellschaftsvertrag einen am Wert ihrer Arbeit orientierten Kapitalanteil zubilligt, gelten als am Kapital beteiligt.
 
 ## § 1193
-<!-- {"label":"§ 1193","id":"NOR12018935","since":"1812-01-01"} -->
+<!-- {"label":"§ 1193","id":"NOR40165240","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-§ 1193. Der Gewinn wird nach Verhältniß der Capitals-Beyträge vertheilt, und die von allen Mitgliedern geleisteten Arbeiten heben sich gegen einander auf. Wenn ein oder einige Mitglieder bloß arbeiten, oder nebst dem Capitals-Beytrage zugleich Arbeiten leisten; so wird für die Bemühungen, wenn keine Verabredung besteht, und die Gesellschafter sich nicht vereinigen können, der Betrag mit Rücksicht auf die Wichtigkeit des Geschäftes, die angewendete Mühe und den verschafften Nutzen vom Gerichte bestimmt.
+**Entziehung und Kündigung der Geschäftsführungsbefugnis**
+§ 1193. (1) Die Befugnis eines Gesellschafters zur Geschäftsführung kann einem Gesellschafter aufgrund einer Klage aller übrigen Gesellschafter durch gerichtliche Entscheidung entzogen werden, wenn ein wichtiger Grund vorliegt; ein solcher Grund ist insbesondere grobe Pflichtverletzung oder Unfähigkeit zur ordnungsgemäßen Geschäftsführung.
+(2) Ein Gesellschafter kann seine Befugnis zur Geschäftsführung kündigen, wenn ein wichtiger Grund vorliegt. Auf dieses Recht kann nicht verzichtet werden. Die Geschäftsführung darf nur in der Art gekündigt werden, dass die Gesellschafter für die Führung der Geschäfte anderweitig Vorsorge treffen können, es sei denn, dass der wichtige Grund auch die unzeitige Kündigung rechtfertigt.
 
 ## § 1194
-<!-- {"label":"§ 1194","id":"NOR12018936","since":"1812-01-01"} -->
+<!-- {"label":"§ 1194","id":"NOR40165241","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-§ 1194. Besteht der Gewinn nicht in barem Gelde, sondern in andern Arten der Nutzungen; so geschieht die Theilung nach der in dem Hauptstücke von der Gemeinschaft des Eigenthums enthaltenen Vorschrift (§§. 840 – 843).
+**Kontrollrechte der Gesellschafter**
+§ 1194. (1) Ein geschäftsführender Gesellschafter ist verpflichtet, jedem anderen Gesellschafter die erforderlichen Nachrichten zu geben, auf Verlangen über den Stand der Geschäfte Auskunft zu erteilen und Rechenschaft abzulegen. Ein Gesellschafter kann sich, auch wenn er von der Geschäftsführung ausgeschlossen ist, von den Angelegenheiten der Gesellschaft persönlich unterrichten, die Aufzeichnungen der Gesellschaft einsehen und sich aus ihnen eine Abrechnung anfertigen oder die Vorlage einer solchen Abrechnung fordern.
+(2) Eine Vereinbarung, durch die dieses Recht ausgeschlossen oder beschränkt wird, ist unwirksam.
 
 ## § 1195
-<!-- {"label":"§ 1195","id":"NOR12018937","since":"1812-01-01"} -->
+<!-- {"label":"§ 1195","id":"NOR40165242","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-§ 1195. Die Gesellschaft kann einem Mitgliede, seiner vorzüglichen Eigenschaften oder Bemühungen wegen, einen größern Gewinn bewilligen, als ihm nach seinem Antheile zukäme; nur dürfen dergleichen Ausnahmen nicht in gesetzwidrige Verabredungen oder Verkürzungen ausarten.
+**Gewinn und Verlust**
+§ 1195. (1) Am Schluss jedes Geschäftsjahres wird auf Grund einer Jahresabrechnung der Gewinn oder Verlust ermittelt und der Anteil jedes Gesellschafters daran berechnet.
+(2) Sofern alle Gesellschafter in gleichem Ausmaß zur Mitwirkung verpflichtet sind, wird der Gewinn und Verlust eines Geschäftsjahres den Gesellschaftern im Verhältnis ihrer Kapitalanteile zugewiesen (§ 1182 Abs. 2). Enthält der Gesellschaftsvertrag eine abweichende Bestimmung nur über den Anteil am Gewinn oder über den Anteil am Verlust, so gilt sie im Zweifel für Gewinn und Verlust.
+(3) Sind die Gesellschafter nicht in gleichem Ausmaß zur Mitwirkung verpflichtet, so ist dies bei der Zuweisung des Gewinns angemessen zu berücksichtigen.
+(4) Einem Arbeitsgesellschafter, dem für seine Dienste keine Beteiligung an der Gesellschaft gewährt wird, ist ein den Umständen nach angemessener Betrag des Jahresgewinns zuzuweisen. Der diesen Betrag übersteigende Teil des Jahresgewinns wird sodann den Gesellschaftern im Verhältnis ihrer Beteiligung zugewiesen.
+(5) Die Gesellschafterstellung steht der Vereinbarung eines Entgelts für der Gesellschaft geleistete Dienste nicht entgegen.
+
+## § 1196
+<!-- {"label":"§ 1196","id":"NOR40165263","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
+
+**Gewinnausschüttung und Entnahmen**
+§ 1196. (1) Jeder Gesellschafter hat Anspruch auf Auszahlung seines Gewinnanteils. Der Anspruch kann nicht geltend gemacht werden, soweit die Auszahlung zum offenbaren Schaden der Gesellschaft gereicht, die Gesellschafter etwas anderes beschließen oder der Gesellschafter vereinbarungswidrig seine Einlage nicht geleistet hat.
+(2) Im Übrigen ist ein Gesellschafter nicht befugt, ohne Einwilligung der anderen Gesellschafter Entnahmen zu tätigen.
 
 ## § 1197
-<!-- {"label":"§ 1197","id":"NOR12018939","since":"1812-01-01"} -->
+<!-- {"label":"§ 1197","id":"NOR40165243","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-**Vertheilung des Verlustes;**
-§ 1197. Hat die Gesellschaft ihre Einlage ganz oder zum Theile verloren; so wird der Verlust in dem Verhältnisse vertheilet, wie im entgegengesetzten Falle der Gewinn vertheilt worden wäre. Wer kein Capital gegeben hat, büßt seine Bemühungen ein.
+**3. Abschnitt**
+**Rechtsverhältnisse zu Dritten**
+**Vertretung**
+§ 1197. (1) Wenn der Gesellschaftsvertrag einer Außengesellschaft nichts anderes vorsieht, deckt sich die Befugnis zur Vertretung aller Gesellschafter in Gesellschaftsangelegenheiten mit der Befugnis zur Geschäftsführung.
+(2) Bei einer unternehmerisch tätigen Außengesellschaft werden alle Gesellschafter aus dem Handeln eines Gesellschafters im Namen der Gesellschaft auch dann berechtigt und verpflichtet, wenn dieser Gesellschafter nicht, nicht allein oder nur beschränkt vertretungsbefugt war, der Dritte den Mangel der Vertretungsbefugnis aber weder kannte noch kennen musste. Dasselbe gilt für nicht unternehmerisch tätige Außengesellschaften, wenn sich die Gesellschafter als Unternehmer an der Gesellschaft beteiligen.
+(3) Bei Gesamtvertretung genügt die Abgabe einer gesellschaftsbezogenen Willenserklärung gegenüber einem der zur Mitwirkung an der Vertretung befugten Gesellschafter (passive Einzelvertretung).
+(4) Wer, ohne Gesellschafter zu sein, mit der Vertretung in Gesellschaftsangelegenheiten betraut wird, vertritt die Gesellschafter nach Maßgabe der erteilten Vollmacht.
 
 ## § 1198
-<!-- {"label":"§ 1198","id":"NOR12018940","since":"1812-01-01"} -->
+<!-- {"label":"§ 1198","id":"NOR40165244","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-**Rechnungslegung;**
-§ 1198. Die Mitglieder, denen die Verwaltung anvertraut ist, sind verbunden, über den gemeinschaftlichen Hauptstamm und über die dahin gehörigen Einnahmen und Ausgaben ordentlich Rechnung zu führen und abzulegen.
+**Entziehung der Vertretungsmacht**
+§ 1198. Die Vertretungsmacht kann einem Gesellschafter aufgrund einer Klage aller übrigen Gesellschafter durch gerichtliche Entscheidung entzogen werden, wenn ein wichtiger Grund vorliegt; ein solcher Grund ist insbesondere grobe Pflichtverletzung oder Unfähigkeit zur ordnungsgemäßen Vertretung der Gesellschaft.
 
 ## § 1199
-<!-- {"label":"§ 1199","id":"NOR12018941","since":"1812-01-01"} -->
+<!-- {"label":"§ 1199","id":"NOR40165245","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-§ 1199. Die Schlußrechnung und Theilung des Gewinnes oder Verlustes kann vor Vollendung des Geschäftes nicht gefordert werden. Wenn aber Geschäfte betrieben werden, die durch mehrere Jahre fortdauern und einen jährlichen Nutzen abwerfen sollen; so können die Mitglieder, wenn anders das Hauptgeschäft nicht darunter leidet, jährlich sowohl die Rechnung, als die Vertheilung des Gewinnes verlangen. Uebrigens kann jedes Mitglied zu jeder Zeit auf seine Kosten die Rechnungen einsehen.
+**Haftung der Gesellschafter**
+§ 1199. (1) Für gesellschaftsbezogene Verbindlichkeiten gegenüber Dritten haften die Gesellschafter als Gesamtschuldner, wenn mit diesen nichts anderes vereinbart ist.
+(2) Aus Rechtsgeschäften, die ein Gesellschafter auf Rechnung der Gesellschaft, aber im eigenen Namen abschließt, wird er allein dem Dritten gegenüber berechtigt und verpflichtet.
 
 ## § 1200
-<!-- {"label":"§ 1200","id":"NOR12018942","since":"1812-01-01"} -->
+<!-- {"label":"§ 1200","id":"NOR40165246","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-§ 1200. Wer sich mit der bloßen Vorlegung des Abschlusses (Bilanz) begnügt, oder auch seinem Rechte, Rechnung zu fordern, entsagt hat, kann, wenn er einen Betrug auch nur in Einem Theile der Verwaltung beweiset, sowohl für den vergangenen Fall, als für alle künftige Fälle auf eine vollständige Rechnung dringen.
+**Einwendungen des Gesellschafters**
+§ 1200. (1) Wird ein Gesellschafter wegen einer gesellschaftsbezogenen Verbindlichkeit in Anspruch genommen, so kann er Einwendungen, die nicht in seiner Person begründet sind, nur insoweit geltend machen, als sie von den Gesellschaftern gemeinsam erhoben werden können.
+(2) Der Gesellschafter kann die Befriedigung des Gläubigers verweigern, solange den Gesellschaftern gemeinsam das Recht zusteht, das ihrer Verbindlichkeit zugrunde liegende Rechtsgeschäft anzufechten oder ihre Verbindlichkeit durch Aufrechnung mit einer fälligen Forderung zu erfüllen.
 
 ## § 1201
-<!-- {"label":"§ 1201","id":"NOR12018943","since":"1812-01-01"} -->
+<!-- {"label":"§ 1201","id":"NOR40165247","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-**Verhältnis gegen Nichtmitglieder.**
-§ 1201. Ohne die ausdrückliche oder stillschweigende, rechtliche Einwilligung der Mitglieder oder ihrer Bevollmächtigten kann die Gesellschaft einem Dritten nicht verbindlich gemacht werden. Bey Handelsleuten begreift das kund gemachte, Einem oder mehreren Mitgliedern ertheilte Recht, die Firma zu führen, nähmlich alle Urkunden und Schriften im Nahmen der Gesellschaft zu unterschreiben, schon eine allseitige Vollmacht in sich (§. 1028).
+**4. Abschnitt**
+**Gesellschafternachfolge**
+**Rechtsübergang**
+§ 1201. (1) Sofern nichts anderes vereinbart wurde, gehen zum Zeitpunkt des Eintritts oder Ausscheidens eines Gesellschafters sowie zum Zeitpunkt des Gesellschafterwechsels durch Rechtsgeschäft unter Lebenden die gesellschaftsbezogenen, nicht höchstpersönlichen Rechtsverhältnisse im Verhältnis der Beteiligungen von den bisherigen Gesellschaftern auf den eintretenden Gesellschafter, vom ausscheidenden auf die verbleibenden Gesellschafter oder beim Gesellschafterwechsel vom ausscheidenden auf den eintretenden Gesellschafter über (Gesellschafternachfolge). Für gesellschaftsbezogene Verbindlichkeiten bestellte Sicherheiten bleiben für diese Verbindlichkeiten aufrecht. Der ausscheidende Gesellschafter haftet nach Maßgabe des § 1202 Abs. 2 für die gesellschaftsbezogenen Verbindlichkeiten weiter.
+(2) Bei Sachen des Gesellschaftsvermögens, die im Miteigentum der Gesellschafter stehen, gilt die Übergabe als vollzogen, sobald der Eintritt, Austritt oder Wechsel wirksam geworden ist. Bücherliche Rechte sind nach den dafür geltenden Vorschriften zu übertragen.
+(3) Ein Dritter kann der im Zuge einer Gesellschafternachfolge von Gesetzes wegen eintretenden Übernahme seines Vertragsverhältnisses binnen dreier Monate nach Verständigung davon durch einen Gesellschafter gegenüber dem ausscheidenden, dem eintretenden oder einem anderen vom Vertragsverhältnis erfassten Gesellschafter widersprechen; in der Verständigung ist auf das Widerspruchsrecht hinzuweisen. Dies gilt auch für den Besteller einer für gesellschaftsbezogene Verbindlichkeiten gewährten Sicherheit. Im Fall eines wirksamen Widerspruchs besteht das Vertragsverhältnis auch noch mit dem ausgeschiedenen Gesellschafter fort.
+(4) Wurde dem Dritten nicht nachweislich mitgeteilt, ob das Vertragsverhältnis vom Erwerber übernommen wurde, oder kann der Dritte dieser Übernahme noch widersprechen, so kann er sowohl gegenüber dem ausscheidenden als auch gegenüber dem nachfolgenden Gesellschafter auf das Vertragsverhältnis bezogene Erklärungen abgeben und seine Verbindlichkeiten erfüllen. Dies gilt auch für den Besteller einer für gesellschaftsbezogene Verbindlichkeiten gewährten Sicherheit.
 
 ## § 1202
-<!-- {"label":"§ 1202","id":"NOR12018944","since":"1812-01-01"} -->
+<!-- {"label":"§ 1202","id":"NOR40165248","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-§ 1202. Ein Mitglied, welches nur mit einem Theile seines Vermögens in der Gesellschaft steht, kann ein von dem gemeinschaftlichen abgesondertes Vermögen besitzen, worüber es nach Belieben zu verfügen berechtiget ist. Rechte und Verbindlichkeiten, die ein Dritter gegen die Gesellschaft hat, müssen also von den Rechten und Verbindlichkeiten gegen einzelne Mitglieder unterschieden werden.
+**Haftung des eintretenden und des ausscheidenden Gesellschafters**
+§ 1202. (1) Der eintretende Gesellschafter haftet nur insofern für vor seinem Eintritt begründete gesellschaftsbezogene Verbindlichkeiten, als er jenen gesellschaftsbezogenen Rechtsverhältnissen beitritt, auf denen die Verbindlichkeiten beruhen.
+(2) Der ausscheidende Gesellschafter haftet für gesellschaftsbezogene Verbindlichkeiten gegenüber Dritten, die vor seinem Ausscheiden aus der Gesellschaft begründet wurden, auch dann weiter, wenn er aus dem Rechtsverhältnis ausgeschieden ist (§ 1201 Abs. 3). Soweit der Dritte einer Entlassung des Ausscheidenden aus der Haftung nicht zustimmt, haftet dieser für die Verbindlichkeiten nur, soweit sie innerhalb von fünf Jahren nach seinem Ausscheiden fällig werden. Ansprüche daraus verjähren innerhalb der für die jeweilige Verbindlichkeit geltenden Verjährungsfrist, längstens jedoch innerhalb von drei Jahren.
 
 ## § 1203
-<!-- {"label":"§ 1203","id":"NOR12018945","since":"1812-01-01"} -->
+<!-- {"label":"§ 1203","id":"NOR40165249","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-§ 1203. Was also jemand an ein einzelnes Mitglied, und nicht an die Gesellschaft zu fordern oder zu zahlen hat, kann er auch nur an das einzelne Mitglied, und nicht an die Gesellschaft fordern oder bezahlen. Eben so hat aber bey gesellschaftlichen Forderungen oder Schulden jedes Mitglied nur für seinen Antheil ein Recht oder eine Verbindlichkeit zur Zahlung, außer in dem Falle, welcher bey Handelsleuten vermuthet wird, daß alle für Einen und Einer für Alle etwas zugesagt oder angenommen haben.
+**Auseinandersetzung mit dem ausscheidenden Gesellschafter**
+§ 1203. (1) Dem ausscheidenden Gesellschafter sind die Sachen, die er den Gesellschaftern zur Benutzung überlassen hat, zurückzugeben. Für eine durch Zufall abhanden gekommene oder verschlechterte Sache kann er keinen Ersatz verlangen.
+(2) Dem ausscheidenden Gesellschafter ist in Geld auszuzahlen, was er bei der Auseinandersetzung erhielte, wenn die Gesellschaft zur Zeit seines Ausscheidens aufgelöst worden wäre. Der Wert des Gesellschaftsvermögens ist, soweit erforderlich, durch Schätzung zu ermitteln.
+(3) Der ausscheidende Gesellschafter ist von den gesellschaftsbezogenen Verbindlichkeiten zu befreien, für die er den Gläubigern haftet. Ist eine Schuld noch nicht fällig, so können ihm die anderen Gesellschafter Sicherheit leisten, statt ihn zu befreien.
+(4) Verbleibt dem ausscheidenden Gesellschafter eine Verbindlichkeit aus dem Gesellschaftsverhältnis, so ist er verpflichtet, einen Ausgleich in entsprechender Höhe an die Gesellschafter zu zahlen.
 
 ## § 1204
-<!-- {"label":"§ 1204","id":"NOR12018946","since":"1812-01-01"} -->
+<!-- {"label":"§ 1204","id":"NOR40165250","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-§ 1204. Die geheimen Mitglieder einer Handlungsgesellschaft, solche nähmlich, welche ihr einen Theil des Fonds auf Gewinn und Verlust dargeliehen haben, aber nicht als Mitglieder angekündiget worden sind, haften in keinen Falle mit mehr als mit dem dargeliehenen Capitale. Die kund gemachten Mitglieder haften mit ihrem ganzen Vermögen.
+**Beteiligung des Ausscheidenden an schwebenden Geschäften**
+§ 1204. (1) Der ausgeschiedene Gesellschafter nimmt am Gewinn und am Verlust teil, der sich aus den zur Zeit seines Ausscheidens schwebenden Geschäften ergibt. Die übrigen Gesellschafter sind berechtigt, diese Geschäfte so zu beenden, wie es ihnen am vorteilhaftesten erscheint.
+(2) Der ausgeschiedene Gesellschafter kann am Schluss jedes Geschäftsjahres Rechenschaft über die inzwischen beendeten Geschäfte, Auszahlung des ihm gebührenden Betrags und Auskunft über den Stand der noch schwebenden Geschäfte verlangen.
 
 ## § 1205
-<!-- {"label":"§ 1205","id":"NOR12018947","since":"1812-01-01"} -->
+<!-- {"label":"§ 1205","id":"NOR40165251","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-**Auflösung der Gesellschaft, und Austritt aus derselben.**
-§ 1205. Die Gesellschaft löset sich von selbst auf, wenn das unternommene Geschäft vollendet; oder nicht mehr fortzuführen; wenn der ganze gemeinschaftliche Hauptstamm zu Grunde gegangen; oder wenn die zur Dauer der Gesellschaft festgesetzte Zeit verflossen ist.
+**Fortsetzung mit den Erben**
+§ 1205. (1) Ist im Gesellschaftsvertrag bestimmt, dass im Fall des Todes eines Gesellschafters die Gesellschaft mit seinen Erben fortgesetzt werden soll, so besteht sie nach dem Tod dieses Gesellschafters mit seiner Verlassenschaft und nach deren Einantwortung mit den Erben fort. Jeder Erbe kann sein Verbleiben in der Gesellschaft davon abhängig machen, dass ihm unter Belassung des bisherigen Gewinnanteils die Stellung eines Kommanditisten in einer neu zu gründenden Kommanditgesellschaft (§ 1206) eingeräumt und der auf ihn fallende Teil der Einlage des Erblassers als seine Kommanditeinlage anerkannt wird.
+(2) Nehmen die übrigen Gesellschafter einen dahingehenden Antrag des Erben nicht an, so ist dieser befugt, ohne Einhaltung einer Kündigungsfrist sein Ausscheiden aus der Gesellschaft zu erklären.
+(3) Die in Abs. 1 und 2 bezeichneten Rechte können von den Erben nur innerhalb einer Frist von drei Monaten nach der Einantwortung der Verlassenschaft geltend gemacht werden. Ist ein Erbe geschäftsunfähig und ist für ihn kein gesetzlicher Vertreter bestellt, so läuft diese Frist erst ab der Bestellung eines solchen oder ab dem Eintritt der Geschäftsfähigkeit des Erben.
+(4) Scheidet innerhalb der Frist des Abs. 3 der Erbe aus der Gesellschaft aus oder wird innerhalb der Frist die Gesellschaft aufgelöst oder dem Erben die Stellung eines Kommanditisten eingeräumt, so haftet er für die bis dahin entstandenen gesellschaftsbezogenen Verbindlichkeiten nur nach Maßgabe der die Haftung des Erben für Nachlassverbindlichkeiten betreffenden Vorschriften.
+(5) Der Gesellschaftsvertrag kann die Anwendung der Vorschriften der Abs. 1 bis 4 nicht ausschließen; es kann jedoch für den Fall, dass der Erbe sein Verbleiben von der Einräumung der Stellung eines Kommanditisten abhängig macht, sein Gewinnanteil anders als der des Erblassers bestimmt werden.
 
 ## § 1206
-<!-- {"label":"§ 1206","id":"NOR12018948","since":"1812-01-01"} -->
+<!-- {"label":"§ 1206","id":"NOR40165252","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-§ 1206. Die gesellschaftlichen Rechte und Verbindlichkeiten gehen in der Regel nicht auf die Erben eines Mitgliedes über. Doch sind diese, wenn mit ihnen die Gesellschaft nicht fortgesetzt wird, berechtiget, die Rechnungen bis auf den Tod des Erblassers zu fordern und berichtigen zu lassen. Sie sind aber im entgegengesetzten Falle auch verbunden, Rechnungen zu legen, und zu berichtigen.
+**5. Abschnitt**
+**Umwandlung**
+**Umwandlung in eine offene Gesellschaft oder Kommanditgesellschaft**
+§ 1206. (1) Die Gesellschafter können die Errichtung einer offenen Gesellschaft oder einer Kommanditgesellschaft und zugleich die Einbringung des der Gesellschaft gewidmeten Vermögens in die offene Gesellschaft oder Kommanditgesellschaft beschließen. In diesem Fall geht das der Gesellschaft gewidmete Vermögen einschließlich aller Rechte und Pflichten mit der Eintragung der offenen Gesellschaft oder Kommanditgesellschaft im Firmenbuch im Weg der Gesamtrechtsnachfolge auf diese Gesellschaft über. Bücherliche Rechte sind nach den dafür geltenden Vorschriften zu übertragen.
+(2) Die Umwandlung erfordert einen einstimmigen Gesellschafterbeschluss. Die Gesellschafter legen fest, ob die Gesellschaft in eine offene Gesellschaft oder in eine Kommanditgesellschaft umgewandelt werden soll. Sie bestimmen die für die Eintragung erforderlichen Merkmale der neuen Gesellschaft.
+(3) Der Umwandlungsbeschluss enthält das von den geschäftsführenden Gesellschaftern aufgestellte Verzeichnis des Gesellschaftsvermögens (§ 1178 Abs. 1). Was im Vermögensverzeichnis nicht angeführt ist, verbleibt den Gesellschaftern wie bisher.
 
 ## § 1207
-<!-- {"label":"§ 1207","id":"NOR12018949","since":"1812-01-01"} -->
+<!-- {"label":"§ 1207","id":"NOR40165253","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-§ 1207. Besteht die Gesellschaft nur aus zwey Personen; so erlischt sie durch das Absterben der Einen. Besteht sie aus mehreren, so wird von den übrigen Mitgliedern vermuthet, daß sie die Gesellschaft noch unter sich fortsetzen wollen. Diese Vermuthung gilt auch überhaupt von den Erben der Handelsleute.
+**Wirkung gegenüber Dritten**
+§ 1207. (1) Die Gesellschafter haften nach der Umwandlung für die vorher begründeten Verbindlichkeiten auch als Gesellschafter bürgerlichen Rechts weiter.
+(2) Solange ein Dritter von der Umwandlung nicht verständigt wurde und sie ihm auch sonst nicht bekannt geworden ist, kann er seine Leistung mit schuldbefreiender Wirkung so erbringen, als würde die Gesellschaft bürgerlichen Rechts noch bestehen.
 
 ## § 1208
-<!-- {"label":"§ 1208","id":"NOR12018950","since":"1812-01-01"} -->
+<!-- {"label":"§ 1208","id":"NOR40165254","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-§ 1208. Lautet der von Personen, die keine Handelsleute sind, errichtete Gesellschaftsvertrag ausdrücklich auch auf ihre Erben; so sind diese, wenn sie die Erbschaft antreten, verpflichtet, sich nach dem Willen des Erblassers zu fügen; allein auf die Erbeserben erstreckt sich dieser Wille nicht; noch weniger vermag er eine immerwährende Gesellschaft zu begründen (§. 832).
+**6. Abschnitt**
+**Auflösung**
+**Auflösungsgründe**
+§ 1208. Die Gesellschaft wird aufgelöst:
+- 1. durch den Ablauf der Zeit, für die sie eingegangen ist;
+- 2. durch Beschluss der Gesellschafter;
+- 3. durch die rechtskräftige Eröffnung des Konkursverfahrens über das Vermögen eines Gesellschafters, durch die Abänderung der Bezeichnung Sanierungsverfahren in Konkursverfahren oder durch die rechtskräftige Nichteröffnung oder Aufhebung des Insolvenzverfahrens mangels kostendeckenden Vermögens;
+- 4. durch Kündigung oder durch gerichtliche Entscheidung;
+- 5. durch den Tod eines Gesellschafters, sofern sich aus dem Gesellschaftsvertrag nichts anderes ergibt.
 
 ## § 1209
-<!-- {"label":"§ 1209","id":"NOR12018951","since":"1812-01-01"} -->
+<!-- {"label":"§ 1209","id":"NOR40165255","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-§ 1209. Wenn der Erbe die von dem Verstorbenen für die Gesellschaft übernommenen Dienste zu erfüllen nicht im Stande ist; so muß er sich einem verhältnißmäßigen Abzuge an dem ausgemessenen Antheile unterziehen.
+**Kündigung durch einen Gesellschafter**
+§ 1209. (1) Die Kündigung der Gesellschaft durch einen Gesellschafter kann, wenn die Gesellschaft für unbestimmte Zeit eingegangen ist, nur für den Schluss eines Geschäftsjahres erfolgen; sie muss mindestens sechs Monate vor diesem Zeitpunkt stattfinden.
+(2) Eine Vereinbarung, durch die das Kündigungsrecht ausgeschlossen oder in anderer Weise als durch angemessene Verlängerung der Kündigungsfrist erschwert wird, ist nichtig.
 
 ## § 1210
-<!-- {"label":"§ 1210","id":"NOR12018952","since":"1984-07-01","amended_by":"BGBl. Nr. 136/1983"} -->
+<!-- {"label":"§ 1210","id":"NOR40165256","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-§ 1210. Wenn ein Mitglied die wesentlichen Bedingungen des Vertrages nicht erfüllet; wenn es in Concurs verfällt; wenn es durch eine oder mehrere gerichtlich strafbare Handlungen, die nur vorsätzlich begangen werden können und mit mehr als einjähriger Freiheitsstrafe bedroht sind, das Vertrauen verliert; so kann es vor Verlauf der Zeit von der Gesellschaft ausgeschlossen werden.
+**Auflösung durch gerichtliche Entscheidung**
+§ 1210. (1) Aufgrund der Klage eines Gesellschafters kann die Auflösung der Gesellschaft vor dem Ablauf der für ihre Dauer bestimmten Zeit oder bei einer für unbestimmte Zeit eingegangenen Gesellschaft ohne Kündigung durch gerichtliche Entscheidung ausgesprochen werden, wenn ein wichtiger Grund vorliegt.
+(2) Ein solcher Grund ist insbesondere vorhanden, wenn ein anderer Gesellschafter eine ihm nach dem Gesellschaftsvertrag obliegende wesentliche Verpflichtung vorsätzlich oder aus grober Fahrlässigkeit verletzt oder wenn die Erfüllung einer solchen Verpflichtung unmöglich wird.
+(3) Eine Vereinbarung, durch die das Recht des Gesellschafters, die Auflösung der Gesellschaft zu verlangen, ausgeschlossen oder diesen Vorschriften zuwider beschränkt wird, ist nichtig.
 
 ## § 1211
-<!-- {"label":"§ 1211","id":"NOR12018953","since":"1812-01-01"} -->
+<!-- {"label":"§ 1211","id":"NOR40165257","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-§ 1211. Man kann den Gesellschaftsvertrag vor Verlauf der Zeit aufkündigen, wenn dasjenige Mitglied, von welchem der Betrieb des Geschäftes vorzüglich abhing, gestorben oder ausgetreten ist.
+**Gesellschaft auf Lebenszeit, Befristung**
+§ 1211. Eine Gesellschaft, die für die Lebenszeit eines Gesellschafters eingegangen ist oder nach dem Ablauf der für ihre Dauer bestimmten Zeit stillschweigend fortgesetzt wird, steht im Sinn der §§ 1209 und 1210 einer für unbestimmte Zeit eingegangen Gesellschaft gleich.
 
 ## § 1212
-<!-- {"label":"§ 1212","id":"NOR12018954","since":"1812-01-01"} -->
+<!-- {"label":"§ 1212","id":"NOR40165258","since":"2015-01-01"} -->
 
 § 1212. Wenn die Zeit zur Dauer der Gesellschaft weder ausdrücklich bestimmt worden ist, noch aus der Natur des Geschäftes bestimmt werden kann; so mag jedes Mitglied den Vertrag nach Willkühr aufkündigen; nur darf es nicht mit Arglist oder zur Unzeit geschehen (§. 830).
 
 ## § 1213
-<!-- {"label":"§ 1213","id":"NOR12018955","since":"1812-01-01"} -->
+<!-- {"label":"§ 1213","id":"NOR40165259","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-§ 1213. Die Wirkungen einer zwar bestrittenen, aber in der Folge für rechtmäßig erklärten Ausschließung oder Aufkündung werden auf den Tag, wo sie geschehen sind, zurück gezogen.
+**Ausschluss statt Auflösung**
+§ 1213. (1) Tritt in der Person eines Gesellschafters ein Umstand ein, der nach § 1210 für jeden der übrigen Gesellschafter das Recht begründet, die Auflösung der Gesellschaft zu verlangen, so kann vom Gericht aufgrund einer Klage aller übrigen Gesellschafter anstatt der Auflösung der Ausschluss dieses Gesellschafters aus der Gesellschaft ausgesprochen werden. Der Ausschließungsklage steht nicht entgegen, dass nach dem Ausschluss nur ein Gesellschafter verbleibt.
+(2) Für die Auseinandersetzung zwischen den verbleibenden Gesellschaftern und dem ausgeschlossenen Gesellschafter ist die Vermögenslage der Gesellschaft in dem Zeitpunkt maßgeblich, in dem die Klage auf Ausschließung erhoben wird.
 
 ## § 1214
-<!-- {"label":"§ 1214","id":"NOR12018956","since":"1812-01-01"} -->
+<!-- {"label":"§ 1214","id":"NOR40165260","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-§ 1214. Die Aufhebung einer Handlungsgesellschaft; die Aufnahme und der Austritt ihrer öffentlichen Mitglieder, muß eben so, wie die Errichtung, öffentlich bekannt gemacht werden. Aus dieser Bekanntmachung wird auch die Kraft und die Dauer der Vollmachten beurtheilt.
+**Fortsetzungsbeschluss**
+§ 1214. (1) Die Gesellschafter können bei Auflösung der Gesellschaft deren Fortsetzung beschließen. In den Fällen des § 1208 Z 3, 4 oder 5, der Kündigung der Gesellschaft durch einen Privatgläubiger (§ 1212) und der Auflösung der Gesellschaft durch das Gericht (§ 1210 Abs. 1) steht dieses Recht den übrigen Gesellschaftern zu. In diesen Fällen scheidet der Gesellschafter, in dessen Person der Auflösungsgrund eingetreten ist, infolge des Fortsetzungsbeschlusses aus der Gesellschaft aus.
+(2) Im Fall der Kündigung durch einen Privatgläubiger scheidet der betreffende Gesellschafter mit dem Ende des Geschäftsjahres aus der Gesellschaft aus; in den übrigen Fällen mit dem Wirksamwerden des Beschlusses.
+(3) Im Fall der Eröffnung des Konkursverfahrens über das Vermögen eines Gesellschafters ist Abs. 1 mit der Maßgabe anzuwenden, dass eine Erklärung gegenüber dem Masseverwalter zu erfolgen hat und der Schuldner mit dem Zeitpunkt der Konkurseröffnung als aus der Gesellschaft ausgeschieden gilt.
 
 ## § 1215
-<!-- {"label":"§ 1215","id":"NOR12018957","since":"1812-01-01"} -->
+<!-- {"label":"§ 1215","id":"NOR40165261","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-**Theilung des gesellschaftlichen Vermögens.**
-§ 1215. Bey der nach Auflösung einer Gesellschaft vorzunehmenden Theilung des gesellschaftlichen Vermögens sind nebst den obigen Bestimmungen die nähmlichen Vorschriften zu beobachten, welche in dem Hauptstücke von der Gemeinschaft des Eigenthumes über die Theilung einer gemeinschaftlichen Sache überhaupt aufgestellet worden sind.
+**Übergang des Gesellschaftsvermögens**
+§ 1215. (1) Verbleibt nur noch ein Gesellschafter, so erlischt die Gesellschaft ohne Liquidation. Das Gesellschaftsvermögen geht im Weg der Gesamtrechtsnachfolge auf diesen über. Bücherliche Rechte sind nach den dafür geltenden Vorschriften zu übertragen.
+(2) Der ausscheidende Gesellschafter ist gemäß §§ 1203 und 1204 abzufinden.
 
 ## § 1216
-<!-- {"label":"§ 1216","id":"NOR12018958","since":"1812-01-01"} -->
+<!-- {"label":"§ 1216","id":"NOR40165262","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-§ 1216. Die in diesem Hauptstücke enthaltenen Anordnungen sind auch auf die Handlungsgesellschaften anzuwenden; in so fern hierüber nicht besondere Vorschriften bestehen.
+**Bekanntgabe der Auflösung der Außengesellschaft**
+§ 1216. Die Auflösung einer Außengesellschaft ist, soweit möglich, den Vertragspartnern, Gläubigern und Schuldnern mitzuteilen sowie auf verkehrsübliche Weise bekannt zu machen.
+
+## § 1216a
+<!-- {"label":"§ 1216a","id":"NOR40165264","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
+
+**7. Abschnitt**
+**Liquidation**
+**Nachwirkung des Gesellschaftsvertrages**
+§ 1216a. (1) Trotz Auflösung der Gesellschaft bestehen die gesellschaftsvertraglichen Rechte und Pflichten der Gesellschafter zueinander soweit fort, als dies für die Liquidation erforderlich ist und sich aus den folgenden Bestimmungen nichts anderes ergibt. Gesellschaftsbezogene Rechtsverhältnisse der Gesellschafter zu Dritten werden in ihrem Fortbestand durch die Auflösung und Liquidation der Gesellschaft nur dann berührt, wenn dies mit dem Dritten vereinbart wurde.
+(2) Die Gesellschafter können anstelle der Liquidation eine andere Art der Auseinandersetzung vereinbaren. Ist die Gesellschaft durch Kündigung eines Privatgläubigers eines Gesellschafters oder durch die Eröffnung des Konkursverfahrens über das Vermögen eines Gesellschafters aufgelöst, so kann die Liquidation nur mit Zustimmung des Gläubigers oder des Masseverwalters unterbleiben.
+
+## § 1216b
+<!-- {"label":"§ 1216b","id":"NOR40165265","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
+
+**Bestellung der Liquidatoren**
+§ 1216b. (1) Nach der Auflösung der Gesellschaft haben, sofern der Gesellschaftsvertrag nicht anderes bestimmt, die Gesellschafter als Liquidatoren das Gesellschaftsvermögen abzuwickeln. Mehrere Erben eines Gesellschafters haben einen gemeinsamen Vertreter zu bestellen. Ist über das Vermögen eines Gesellschafters das Konkursverfahren oder das Sanierungsverfahren eröffnet und dem Gesellschafter die Eigenverwaltung entzogen, so tritt der Insolvenzverwalter an die Stelle des Gesellschafters.
+(2) Auf Antrag eines Beteiligten kann aus wichtigen Gründen die Ernennung von Liquidatoren durch das Gericht erfolgen, in dessen Sprengel einer der Gesellschafter seinen Wohnsitz oder Sitz hat. Das Gericht kann in einem solchen Fall Personen zu Liquidatoren ernennen, die nicht zu den Gesellschaftern gehören. Als Beteiligter gilt außer den Gesellschaftern auch der Gläubiger, durch den die Kündigung der Gesellschaft erfolgt ist.
+(3) Die Abberufung von Liquidatoren geschieht durch einstimmigen Beschluss der Beteiligten; sie kann auf Antrag eines Beteiligten aus wichtigen Gründen auch durch das Gericht erfolgen.
+(4) Die Gesellschafter sind verpflichtet, die Liquidation und die Liquidatoren soweit möglich den Vertragspartnern, Gläubigern und Schuldnern mitzuteilen sowie auf ortsübliche Weise bekannt zu machen.
+
+## § 1216c
+<!-- {"label":"§ 1216c","id":"NOR40165266","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
+
+**Rechte und Pflichten der Liquidatoren**
+§ 1216c. (1) Die Liquidatoren haben die laufenden Geschäfte zu beenden, die gesellschaftsbezogenen Forderungen einzuziehen und die Gesellschaftsgläubiger zu befriedigen. Zur Beendigung schwebender Geschäfte können die Liquidatoren auch neue Geschäfte eingehen.
+(2) Den Gesellschaftern sind die Gegenstände, die sie der Gesellschaft zur Benutzung überlassen haben, zurückzugeben. Für einen durch Zufall abhanden gekommenen oder verschlechterten Gegenstand gebührt ihnen gegenüber den anderen Gesellschaftern kein Ersatz.
+
+## § 1216d
+<!-- {"label":"§ 1216d","id":"NOR40165267","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
+
+**Handeln der Liquidatoren**
+§ 1216d. Die Liquidatoren vertreten die Gesellschafter gerichtlich und außergerichtlich als Gesamtvertreter, sofern die Gesellschafter nicht einvernehmlich etwas anderes vereinbaren. Die Liquidatoren können einzelne von ihnen zur Vornahme bestimmter Geschäfte oder bestimmter Arten von Geschäften ermächtigen. Jeder Liquidator ist alleine befugt, gesellschaftsbezogene Erklärungen entgegenzunehmen.
+
+## § 1216e
+<!-- {"label":"§ 1216e","id":"NOR40165268","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
+
+**Aufteilung und Ausgleich unter den Gesellschaftern**
+§ 1216e. (1) Das nach Berücksichtigung der Schulden verbleibende Gesellschaftsvermögen ist nach dem Verhältnis der Beteiligung der Gesellschafter unter Berücksichtigung ihrer Guthaben und Verbindlichkeiten aus dem Gesellschaftsverhältnis unter die Gesellschafter zu verteilen.
+(2) Das während der Liquidation entbehrliche Geld wird vorläufig verteilt. Zur Deckung noch nicht fälliger oder streitiger Verbindlichkeiten sowie zur Sicherung der den Gesellschaftern bei der Schlussverteilung zukommenden Beträge ist das Erforderliche zurückzubehalten. § 1196 Abs. 1 ist während der Liquidation nicht anzuwenden.
+(3) Entsteht über die Verteilung des Gesellschaftsvermögens Streit unter den Gesellschaftern, so haben die Liquidatoren die Verteilung bis zur Entscheidung des Streites auszusetzen.
+(4) Reicht das Gesellschaftsvermögen zur Deckung der Guthaben von Gesellschaftern aus dem Gesellschaftsverhältnis nicht aus, so sind die übrigen Gesellschafter ihnen gegenüber verpflichtet, für den Betrag im Verhältnis ihrer Verbindlichkeiten aus dem Gesellschaftsverhältnis aufzukommen. Kann von einem Gesellschafter der auf ihn entfallende Betrag nicht erlangt werden, so wird der Ausfall auf die übrigen Gesellschafter wie ein Verlust verteilt.
 
 ## § 1217
 <!-- {"label":"§ 1217","id":"NOR40112787","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->

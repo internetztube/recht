@@ -277,12 +277,12 @@ language_status: "official"
 § 37. Wer in seinen Rechten dadurch verletzt wird, daß ein anderer eine Firma unbefugt gebraucht, kann von diesem die Unterlassung des Gebrauchs der Firma verlangen. Ein nach sonstigen Vorschriften begründeter Anspruch auf Schadensersatz bleibt unberührt.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40120175","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 38","id":"NOR40165275","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
 **Vierter Abschnitt**
 **Unternehmensübergang**
 **Übernahme der Rechtsverhältnisse des Veräußerers durch den Erwerber, Haftung von Veräußerer und Erwerber**
-§ 38. (1) Wer ein unter Lebenden erworbenes Unternehmen fortführt, übernimmt, sofern nichts anderes vereinbart ist, zum Zeitpunkt des Unternehmensübergangs die unternehmensbezogenen, nicht höchstpersönlichen Rechtsverhältnisse des Veräußerers mit den bis dahin entstandenen Rechten und Verbindlichkeiten. Für unternehmensbezogene Verbindlichkeiten des Veräußerers bestellte Sicherheiten bleiben für diese Verbindlichkeiten aufrecht. Der Veräußerer haftet nach Maßgabe des § 39 für die unternehmensbezogenen Verbindlichkeiten fort.
+§ 38. (1) Wer ein unter Lebenden erworbenes Unternehmen fortführt, übernimmt, sofern nichts anderes vereinbart ist, zum Zeitpunkt des Unternehmensübergangs die unternehmensbezogenen, nicht höchstpersönlichen Rechtsverhältnisse des Veräußerers mit den bis dahin begründeten Rechten und Verbindlichkeiten. Für unternehmensbezogene Verbindlichkeiten des Veräußerers bestellte Sicherheiten bleiben für diese Verbindlichkeiten aufrecht. Der Veräußerer haftet nach Maßgabe des § 39 für die unternehmensbezogenen Verbindlichkeiten fort.
 (2) Der Dritte kann der Übernahme seines Vertragsverhältnisses binnen dreier Monate nach Mitteilung davon sowohl gegenüber dem Veräußerer als auch gegenüber dem Erwerber widersprechen; in der Mitteilung ist er auf das Widerspruchsrecht hinzuweisen. Dies gilt auch für den Besteller einer für unternehmensbezogene Verbindlichkeiten des Veräußerers gewährten Sicherheit. Im Falle eines wirksamen Widerspruchs besteht das Vertragsverhältnis mit dem Veräußerer fort.
 (3) Wurde dem Dritten nicht nachweislich mitgeteilt, ob das Vertragsverhältnis vom Erwerber übernommen wurde, oder kann dieser Übernahme noch widersprochen werden, so kann er sowohl gegenüber dem Veräußerer als auch gegenüber dem Erwerber auf das Vertragsverhältnis bezogene Erklärungen abgeben und seine Verbindlichkeiten erfüllen. Dies gilt auch für den Besteller einer für unternehmensbezogene Verbindlichkeiten des Veräußerers gewährten Sicherheit.
 (4) Werden unternehmensbezogene Rechtsverhältnisse des Veräußerers vom Erwerber nicht übernommen, so haftet er dennoch für die damit verbundenen Verbindlichkeiten. Dies gilt auch, wenn der Erwerber nur einzelne Verbindlichkeiten des Veräußerers nicht übernimmt. Eine davon abweichende Vereinbarung über die Haftung ist einem Dritten gegenüber nur wirksam, wenn sie beim Unternehmensübergang in das Firmenbuch eingetragen, auf verkehrsübliche Weise bekannt gemacht oder dem Dritten vom Veräußerer oder vom Erwerber mitgeteilt wurde.
@@ -291,10 +291,10 @@ language_status: "official"
 (6) Eine durch andere Bestimmungen begründete Haftung oder Übernahme von Rechtsverhältnissen durch den Erwerber bleibt unberührt.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40069808","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 39","id":"NOR40165276","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
 **Begrenzung der Haftung des Veräußerers, Frist**
-§ 39. Übernimmt der Erwerber des Unternehmens unternehmensbezogene Rechtsverhältnisse des Veräußerers mit den bis zum Unternehmensübergang entstandenen Rechten und Verbindlichkeiten, so haftet der Veräußerer für diese Verbindlichkeiten nur, soweit sie vor Ablauf von fünf Jahren nach dem Unternehmensübergang fällig werden. Ansprüche daraus verjähren innerhalb der für die jeweilige Verbindlichkeit geltenden Verjährungsfrist, längstens jedoch in drei Jahren.
+§ 39. Übernimmt der Erwerber des Unternehmens unternehmensbezogene Rechtsverhältnisse des Veräußerers mit den bis zum Unternehmensübergang begründeten Rechten und Verbindlichkeiten, so haftet der Veräußerer für diese Verbindlichkeiten nur, soweit sie vor Ablauf von fünf Jahren nach dem Unternehmensübergang fällig werden. Ansprüche daraus verjähren innerhalb der für die jeweilige Verbindlichkeit geltenden Verjährungsfrist, längstens jedoch in drei Jahren.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40069809","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
@@ -408,19 +408,21 @@ language_status: "official"
 (2) Die Gesellschafter, welche die Gesellschaft vertreten sollen, haben ihre Namensunterschrift zur Aufbewahrung bei Gericht zu zeichnen.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40069824","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 108","id":"NOR40165277","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
 **Zweiter Titel.**
 **Rechtsverhältnis der Gesellschafter unter einander.**
 **Gestaltungsfreiheit**
-§ 108. Das Rechtsverhältnis der Gesellschafter untereinander richtet sich zunächst nach dem Gesellschaftsvertrage; die Vorschriften der §§ 109 bis 122 finden nur insoweit Anwendung, als nicht durch den Gesellschaftsvertrag ein anderes bestimmt ist.
+§ 108. Die Rechtsverhältnisse der Gesellschafter untereinander richten sich nach dem Gesellschaftsvertrag; die Vorschriften der §§ 109 bis 122 finden nur insoweit Anwendung, als nicht durch den Gesellschaftsvertrag anderes bestimmt ist.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40069825","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 109","id":"NOR40165296","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-**Beteiligungsverhältnisse der Gesellschafter; Einlagen**
+**Beteiligungsverhältnisse und Beiträge der Gesellschafter, Nachschüsse**
 § 109. (1) Soweit die Gesellschafter nichts anderes vereinbart haben, bestimmt sich ihre Beteiligung an der Gesellschaft nach dem Verhältnis des Wertes der vereinbarten Einlagen (Kapitalanteil). Im Zweifel sind die Gesellschafter zu gleichen Teilen beteiligt.
-(2) Die Einlage eines Gesellschafters kann auch in der Leistung von Diensten bestehen. Ist ein Gesellschafter zur Leistung von Diensten verpflichtet, so ist im Zweifel aber nicht anzunehmen, dass ihm dafür eine Beteiligung an der Gesellschaft gewährt wird; er hat nur einen Anspruch auf den Gewinn (§ 121 Abs. 1).
+(2) Soweit nichts anderes vereinbart ist, sind die Gesellschafter im gleichen Ausmaß zur Mitwirkung an der Förderung des Gesellschaftszwecks verpflichtet. Der Beitrag eines Gesellschafters kann sich auch auf die Leistung von Diensten beschränken (Arbeitsgesellschafter).
+(3) Die Gesellschafter sind nicht verpflichtet, Nachschüsse zur vertraglich zugesagten Einlage zu leisten.
+(4) Auch ohne Vereinbarung im Gesellschaftsvertrag können die Gesellschafter mit Stimmenmehrheit die Leistung von Nachschüssen im Verhältnis ihrer Kapitalanteile beschließen, wenn die Fortführung der Gesellschaft sonst nicht möglich wäre. Ein Gesellschafter, der dem Beschluss nicht zugestimmt hat und den Nachschuss nicht leistet, kann innerhalb angemessener Frist aus der Gesellschaft austreten oder aufgrund einer Klage der übrigen Gesellschafter vom Gericht ausgeschlossen werden. Auf das Austrittsrecht kann im Vorhinein nicht verzichtet werden. Für die Auseinandersetzung mit dem ausgetretenen oder ausgeschlossenen Gesellschafter und für die Ermittlung seiner Beteiligung an schwebenden Geschäften ist der Zeitpunkt der Beschlussfassung über die Nachschusspflicht maßgeblich.
 
 ## § 110
 <!-- {"label":"§ 110","id":"NOR40069826","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
@@ -439,17 +441,18 @@ language_status: "official"
 (2) Die Geltendmachung eines weiteren Schadens ist nicht ausgeschlossen.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR40069828","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 112","id":"NOR40165278","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-**Wettbewerbsverbot**
-§ 112. (1) Ein Gesellschafter darf ohne Einwilligung der anderen Gesellschafter weder im Geschäftszweig der Gesellschaft Geschäfte machen noch an einer anderen gleichartigen Gesellschaft als unbeschränkt haftender Gesellschafter teilnehmen.
-(2) Die Einwilligung zur Teilnahme an einer anderen Gesellschaft gilt als erteilt, wenn den übrigen Gesellschaftern bei Eingehung der Gesellschaft bekannt ist, daß der Gesellschafter an einer anderen Gesellschaft als unbeschränkt haftender Gesellschafter teilnimmt, und gleichwohl die Aufgabe dieser Beteiligung nicht ausdrücklich bedungen wird.
+**Mitwirkung, Interessenwahrung, Gleichbehandlung, Wettbewerbsverbot**
+§ 112. (1) Die Gesellschafter haben unter Wahrung ihrer Rechte an der gesellschaftlichen Willensbildung und den zu treffenden Maßnahmen nach Kräften und mit gebotener Sorgfalt mitzuwirken, den Zweck und den Gegenstand der Gesellschaft redlich zu fördern und alles zu unterlassen, was den Gesellschaftsinteressen schadet. Die Gesellschafter sind unter gleichen Voraussetzungen gleich zu behandeln.
+(2) Ein Gesellschafter darf ohne Einwilligung der anderen Gesellschafter weder im Geschäftszweig der Gesellschaft Geschäfte machen noch an einer anderen gleichartigen Gesellschaft als unbeschränkt haftender Gesellschafter teilnehmen.
+(3) Die Einwilligung zur Teilnahme an einer anderen Gesellschaft gilt als erteilt, wenn den übrigen Gesellschaftern bei Eingehung der Gesellschaft bekannt ist, daß der Gesellschafter an einer anderen Gesellschaft als unbeschränkt haftender Gesellschafter teilnimmt, und gleichwohl die Aufgabe dieser Beteiligung nicht ausdrücklich bedungen wird.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40069829","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 113","id":"NOR40165279","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
 **Verletzung des Wettbewerbsverbots**
-§ 113. (1) Verletzt ein Gesellschafter die ihm nach § 112 obliegende Verpflichtung, so kann die Gesellschaft Schadensersatz fordern; sie kann statt dessen von dem Gesellschafter verlangen, daß er die für eigene Rechnung gemachten Geschäfte als für Rechnung der Gesellschaft eingegangen gelten lasse und die aus Geschäften für fremde Rechnung bezogene Vergütung herausgebe oder seinen Anspruch auf die Vergütung abtrete.
+§ 113. (1) Verletzt ein Gesellschafter die ihm nach § 112 Abs. 2 obliegende Verpflichtung, so kann die Gesellschaft Schadensersatz fordern; sie kann statt dessen von dem Gesellschafter verlangen, daß er die für eigene Rechnung gemachten Geschäfte als für Rechnung der Gesellschaft eingegangen gelten lasse und die aus Geschäften für fremde Rechnung bezogene Vergütung herausgebe oder seinen Anspruch auf die Vergütung abtrete.
 (2) Über die Geltendmachung dieser Ansprüche beschließen die übrigen Gesellschafter.
 (3) Die Ansprüche verjähren in drei Monaten von dem Zeitpunkt an, in welchem die übrigen Gesellschafter von dem Abschlusse des Geschäfts oder von der Teilnahme des Gesellschafters an der anderen Gesellschaft Kenntnis erlangen; sie verjähren ohne Rücksicht auf diese Kenntnis in fünf Jahren von ihrer Entstehung an.
 (4) Das Recht der Gesellschafter, die Auflösung der Gesellschaft zu verlangen, wird durch diese Vorschriften nicht berührt.
@@ -473,34 +476,34 @@ language_status: "official"
 (3) Ist ein Gesellschafter an die Weisungen der übrigen Gesellschafter gebunden, so kann er von den ihm erteilten Weisungen abweichen, wenn er den Umständen nach annehmen darf, dass die übrigen Gesellschafter bei Kenntnis der Sachlage die Abweichung billigen würden. Er hat die Abweichung den übrigen Gesellschaftern anzuzeigen und ihre Entscheidung abzuwarten, wenn nicht Gefahr im Verzug ist.
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR40069832","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 116","id":"NOR40165280","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
 **Umfang der Geschäftsführungsbefugnis**
-§ 116. (1) Die Befugnis zur Geschäftsführung erstreckt sich auf alle Handlungen, die der gewöhnliche Betrieb des Unternehmens der Gesellschaft mit sich bringt.
-(2) Zur Vornahme von Handlungen, die darüber hinausgehen, ist ein Beschluß sämtlicher Gesellschafter erforderlich.
+§ 116. (1) Die Befugnis zur Geschäftsführung erstreckt sich auf alle Handlungen, die der gewöhnliche Geschäftsbetrieb der Gesellschaft mit sich bringt.
+(2) Zur Vornahme von Handlungen, die darüber hinausgehen, ist ein einstimmiger Beschluss aller Gesellschafter erforderlich.
 (3) Zur Bestellung eines Prokuristen bedarf es der Zustimmung aller geschäftsführenden Gesellschafter, es sei denn, daß Gefahr im Verzug ist. Der Widerruf der Prokura kann von jedem der zur Erteilung oder zur Mitwirkung bei der Erteilung befugten Gesellschafter erfolgen.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40069833","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 117","id":"NOR40165281","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
 **Entzug und Kündigung der Geschäftsführungsbefugnis**
-§ 117. (1) Die Befugnis zur Geschäftsführung kann einem Gesellschafter auf Antrag der übrigen Gesellschafter durch gerichtliche Entscheidung entzogen werden, wenn ein wichtiger Grund vorliegt; ein solcher Grund ist insbesondere grobe Pflichtverletzung oder Unfähigkeit zur ordnungsmäßigen Geschäftsführung.
+§ 117. (1) Die Befugnis zur Geschäftsführung kann einem Gesellschafter aufgrund einer Klage aller übrigen Gesellschafter durch gerichtliche Entscheidung entzogen werden, wenn ein wichtiger Grund vorliegt; ein solcher Grund ist insbesondere grobe Pflichtverletzung oder Unfähigkeit zur ordnungsmäßigen Geschäftsführung.
 (2) Ein Gesellschafter kann die Geschäftsführung kündigen, wenn ein wichtiger Grund vorliegt. Auf dieses Recht kann nicht verzichtet werden.
 (3) Die Geschäftsführung darf nur in der Art gekündigt werden, dass die Gesellschafter für die Führung der Geschäfte anderweitig Vorsorge treffen können, es sei denn, dass ein wichtiger Grund für die unzeitige Kündigung vorliegt. Kündigt der Gesellschafter ohne solchen Grund zur Unzeit, so hat er der Gesellschaft den daraus entstehenden Schaden zu ersetzen.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR40069834","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 118","id":"NOR40165282","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
 **Kontrollrecht der Gesellschafter**
 § 118. (1) Ein Gesellschafter kann sich, auch wenn er von der Geschäftsführung ausgeschlossen ist, von den Angelegenheiten der Gesellschaft persönlich unterrichten, die Bücher und Schriften der Gesellschaft einsehen und sich aus ihnen einen Jahresabschluss oder, wenn nach den Vorschriften des Dritten Buches keine Pflicht zur Rechnungslegung besteht, eine sonstige Abrechnung anfertigen oder die Vorlage eines solchen Abschlusses oder einer solchen Abrechnung fordern.
-(2) Eine dieses Recht ausschließende oder beschränkende Vereinbarung steht der Geltendmachung des Rechtes nicht entgegen, wenn Grund zu der Annahme unredlicher Geschäftsführung besteht.
+(2) Eine Vereinbarung, durch die dieses Recht ausgeschlossen oder beschränkt wird, ist unwirksam.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR40069835","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 119","id":"NOR40165283","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
 **Beschlussfassung**
-§ 119. (1) Für die von den Gesellschaftern zu fassenden Beschlüsse bedarf es der Zustimmung aller zur Mitwirkung bei der Beschlußfassung berufenen Gesellschafter.
-(2) Hat nach dem Gesellschaftsvertrag die Mehrheit der Stimmen zu entscheiden, so bestimmt sie sich im Zweifel nach den Beteiligungsverhältnissen der Gesellschafter (§ 109 Abs. 1). Sind nicht alle Gesellschafter am Kapital beteiligt, wird sie nach Köpfen berechnet.
+§ 119. (1) Gesellschafterbeschlüsse erfordern die Zustimmung aller zur Mitwirkung bei der Beschlussfassung berufenen Gesellschafter.
+(2) Hat nach dem Gesellschaftsvertrag die Mehrheit der Stimmen zu entscheiden, so bestimmt sie sich nach den abgegebenen gültigen Stimmen. Das Stimmgewicht entspricht den Beteiligungsverhältnissen. Sind nicht alle Gesellschafter am Kapital beteiligt, wird die Mehrheit nach Köpfen berechnet. Arbeitsgesellschafter, denen der Gesellschaftsvertrag einen am Wert ihrer Arbeit orientierten Kapitalanteil zubilligt, gelten als am Kapital beteiligt.
 
 ## § 120
 <!-- {"label":"§ 120","id":"NOR40069836","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
@@ -509,12 +512,13 @@ language_status: "official"
 § 120. Am Schluß jedes Geschäftsjahrs wird auf Grund des Jahresabschlusses oder, wenn nach den Vorschriften des Dritten Buches keine Pflicht zur Rechnungslegung besteht, nach den Ergebnissen einer sonstigen Abrechnung der Gewinn oder der Verlust des Jahres ermittelt und für jeden Gesellschafter sein Anteil daran berechnet.
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR40069837","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 121","id":"NOR40165284","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-**Berechnung von Gewinn und Verlust**
-§ 121. (1) Sind Gesellschafter zur Leistung von Diensten verpflichtet, so ist ihnen, sofern ihnen für die Dienste nicht eine Beteiligung an der Gesellschaft gewährt wird, mangels anderer Vereinbarung ein den Umständen nach angemessener Betrag des Jahresgewinns zuzuweisen.
-(2) Der diesen Betrag übersteigende Teil des Jahresgewinns oder der Verlust eines Geschäftsjahrs wird sodann den Gesellschaftern im Verhältnis ihrer Beteiligung (§ 109 Abs. 1) zugewiesen.
-(3) Enthält der Gesellschaftsvertrag eine von Abs. 2 abweichende Bestimmung nur über den Anteil am Gewinn oder über den Anteil am Verlust, so gilt sie im Zweifel für Gewinn und Verlust.
+**Verteilung von Gewinn und Verlust**
+§ 121. (1) Sofern alle Gesellschafter in gleichem Ausmaß zur Mitwirkung verpflichtet sind, wird der Gewinn und Verlust eines Geschäftsjahres den Gesellschaftern im Verhältnis ihrer Kapitalanteile zugewiesen (§ 109 Abs. 1). Enthält der Gesellschaftsvertrag eine abweichende Bestimmung nur über den Anteil am Gewinn oder über den Anteil am Verlust, so gilt sie im Zweifel für Gewinn und Verlust.
+(2) Sind die Gesellschafter nicht in gleichem Ausmaß zur Mitwirkung verpflichtet, so ist dies bei der Zuweisung des Gewinns angemessen zu berücksichtigen.
+(3) Arbeitsgesellschaftern ohne Kapitalanteil ist ein den Umständen nach angemessener Betrag des Jahresgewinns zuzuweisen. Der diesen Betrag übersteigende Teil des Jahresgewinns wird sodann den Gesellschaftern im Verhältnis ihrer Beteiligung zugewiesen.
+(4) Die Gesellschafterstellung steht der Vereinbarung eines Entgelts für der Gesellschaft geleistete Dienste nicht entgegen.
 
 ## § 122
 <!-- {"label":"§ 122","id":"NOR40069838","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
@@ -558,10 +562,10 @@ language_status: "official"
 (3) In Betreff der Beschränkung auf den Betrieb einer von mehreren Niederlassungen der Gesellschaft finden die Vorschriften des § 50 Abs. 3 entsprechende Anwendung.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40069843","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 127","id":"NOR40165285","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
 **Entziehung der Vertretungsmacht**
-§ 127. Die Vertretungsmacht kann einem Gesellschafter auf Antrag der übrigen Gesellschafter durch gerichtliche Entscheidung entzogen werden, wenn ein wichtiger Grund vorliegt; ein solcher Grund ist insbesondere grobe Pflichtverletzung oder Unfähigkeit zur ordnungsmäßigen Vertretung der Gesellschaft.
+§ 127. Die Vertretungsmacht kann einem Gesellschafter aufgrund einer Klage aller übrigen Gesellschafter durch gerichtliche Entscheidung entzogen werden, wenn ein wichtiger Grund vorliegt; ein solcher Grund ist insbesondere grobe Pflichtverletzung oder Unfähigkeit zur ordnungsmäßigen Vertretung der Gesellschaft.
 
 ## § 128
 <!-- {"label":"§ 128","id":"NOR40069844","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
@@ -570,12 +574,12 @@ language_status: "official"
 § 128. Die Gesellschafter haften für die Verbindlichkeiten der Gesellschaft den Gläubigern als Gesamtschuldner unbeschränkt. Eine entgegenstehende Vereinbarung ist Dritten gegenüber unwirksam.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR40069845","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 129","id":"NOR40165286","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
 **Einwendungen des Gesellschafters**
 § 129. (1) Wird ein Gesellschafter wegen einer Verbindlichkeit der Gesellschaft in Anspruch genommen, so kann er Einwendungen, die nicht in seiner Person begründet sind, nur insoweit geltend machen, als sie von der Gesellschaft erhoben werden können.
-(2) Der Gesellschafter kann die Befriedigung des Gläubigers verweigern, solange der Gesellschaft das Recht zusteht, das ihrer Verbindlichkeit zu Grunde liegende Rechtsgeschäft anzufechten.
-(3) Die gleiche Befugnis hat der Gesellschafter, solange sich der Gläubiger durch Aufrechnung gegen eine fällige Forderung der Gesellschaft befriedigen kann.
+(2) Der Gesellschafter kann die Befriedigung des Gläubigers verweigern, solange der Gesellschaft das Recht zusteht, das ihrer Verbindlichkeit zu Grunde liegende Rechtsgeschäft anzufechten oder ihre Verbindlichkeit durch Aufrechnung mit einer fälligen Forderung zu erfüllen.
+(3)(Anm.: aufgehoben durch BGBl. I Nr. 83/2014)
 (4) Aus einem gegen die Gesellschaft gerichteten vollstreckbaren Schuldtitel findet die Zwangsvollstreckung gegen die Gesellschafter nicht statt.
 
 ## § 130
@@ -586,7 +590,7 @@ language_status: "official"
 (2) Eine entgegenstehende Vereinbarung ist Dritten gegenüber unwirksam.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40120176","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 131","id":"NOR40167589","since":"2015-01-01","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Vierter Titel.**
 **Auflösung der Gesellschaft und Ausscheiden von Gesellschaftern.**
@@ -607,10 +611,10 @@ language_status: "official"
 (2) Eine Vereinbarung, durch die das Kündigungsrecht ausgeschlossen oder in anderer Weise als durch angemessene Verlängerung der Kündigungsfrist erschwert wird, ist nichtig.
 
 ## § 133
-<!-- {"label":"§ 133","id":"NOR40069849","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 133","id":"NOR40165288","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
 **Auflösung durch gerichtliche Entscheidung**
-§ 133. (1) Auf Antrag eines Gesellschafters kann die Auflösung der Gesellschaft vor dem Ablaufe der für ihre Dauer bestimmten Zeit oder bei einer für unbestimmte Zeit eingegangenen Gesellschaft ohne Kündigung durch gerichtliche Entscheidung ausgesprochen werden, wenn ein wichtiger Grund vorliegt.
+§ 133. (1) Aufgrund der Klage eines Gesellschafters kann die Auflösung der Gesellschaft vor dem Ablaufe der für ihre Dauer bestimmten Zeit oder bei einer für unbestimmte Zeit eingegangenen Gesellschaft ohne Kündigung durch gerichtliche Entscheidung ausgesprochen werden, wenn ein wichtiger Grund vorliegt.
 (2) Ein solcher Grund ist insbesondere vorhanden, wenn ein anderer Gesellschafter eine ihm nach dem Gesellschaftsvertrag obliegende wesentliche Verpflichtung vorsätzlich oder aus grober Fahrlässigkeit verletzt oder wenn die Erfüllung einer solchen Verpflichtung unmöglich wird.
 (3) Eine Vereinbarung, durch welche das Recht des Gesellschafters, die Auflösung der Gesellschaft zu verlangen, ausgeschlossen oder diesen Vorschriften zuwider beschränkt wird, ist nichtig.
 
@@ -621,17 +625,10 @@ language_status: "official"
 § 134. Eine Gesellschaft, die für die Lebenszeit eines Gesellschafters eingegangen ist oder nach dem Ablaufe der für ihre Dauer bestimmten Zeit stillschweigend fortgesetzt wird, steht im Sinne der Vorschriften der §§ 132, 133 einer für unbestimmte Zeit eingegangenen Gesellschaft gleich.
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR40069851","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 135","id":"NOR40165289","since":"2015-01-01"} -->
 
 **Kündigung durch den Privatgläubiger**
 § 135. Hat ein Privatgläubiger eines Gesellschafters, nachdem innerhalb der letzten sechs Monate eine Zwangsvollstreckung in das bewegliche Vermögen des Gesellschafters ohne Erfolg versucht ist, auf Grund eines nicht bloß vorläufig vollstreckbaren Schuldtitels die Pfändung und Überweisung des Anspruchs auf dasjenige erwirkt, was dem Gesellschafter bei der Auseinandersetzung zukommt, so kann er die Gesellschaft ohne Rücksicht darauf, ob sie für bestimmte oder unbestimmte Zeit eingegangen ist, sechs Monate vor dem Ende des Geschäftsjahrs für diesen Zeitpunkt kündigen.
-
-## § 136
-<!-- {"label":"§ 136","id":"NOR40120177","since":"2010-08-01"} -->
-
-**Einstweilige Fortführung**
-§ 136. (1) Wird die Gesellschaft durch den Tod eines Gesellschafters aufgelöst, so sind die übrigen Gesellschafter bei Gefahr im Verzug zur einstweiligen Fortführung der zu besorgenden Geschäfte verpflichtet, bis anderweitig Vorsorge getroffen werden kann. Die Gesellschaft gilt insoweit als fortbestehend.
-(2) Dies gilt auch im Fall der Auflösung der Gesellschaft durch die Eröffnung des Konkursverfahrens über das Vermögen eines Gesellschafters oder durch die rechtskräftige Nichteröffnung oder Aufhebung des Insolvenzverfahrens mangels kostendeckenden Vermögens.
 
 ## § 137
 <!-- {"label":"§ 137","id":"NOR40069853","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
@@ -660,18 +657,18 @@ language_status: "official"
 (5) Der Gesellschaftsvertrag kann die Anwendung der Vorschriften der Abs. 1 bis 4 nicht ausschließen; es kann jedoch für den Fall, daß der Erbe sein Verbleiben in der Gesellschaft von der Einräumung der Stellung eines Kommanditisten abhängig macht, sein Gewinnanteil anders als der des Erblassers bestimmt werden.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR40069856","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 140","id":"NOR40165290","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
 **Ausschluss statt Auflösung**
-§ 140. (1) Tritt in der Person eines Gesellschafters ein Umstand ein, der nach § 133 für die übrigen Gesellschafter das Recht begründet, die Auflösung der Gesellschaft zu verlangen, so kann vom Gericht anstatt der Auflösung die Ausschließung dieses Gesellschafters aus der Gesellschaft ausgesprochen werden, sofern die übrigen Gesellschafter dies beantragen. Der Ausschließungsklage steht nicht entgegen, dass nach der Ausschließung nur ein Gesellschafter verbleibt.
+§ 140. (1) Tritt in der Person eines Gesellschafters ein Umstand ein, der nach § 133 für jeden der übrigen Gesellschafter das Recht begründet, die Auflösung der Gesellschaft zu verlangen, so kann vom Gericht aufgrund einer Klage aller übrigen Gesellschafter anstatt der Auflösung der Gesellschaft der Ausschluss dieses Gesellschafters aus der Gesellschaft ausgesprochen werden. Der Ausschließungsklage steht nicht entgegen, dass nach der Ausschließung nur ein Gesellschafter verbleibt.
 (2) Für die Auseinandersetzung zwischen der Gesellschaft oder dem allein verbleibenden Gesellschafter (Abs. 1 letzter Satz) und dem ausgeschlossenen Gesellschafter ist die Vermögenslage der Gesellschaft in dem Zeitpunkt maßgebend, in dem die Klage auf Ausschließung erhoben wird.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40120178","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 141","id":"NOR40165291","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
 **Fortsetzungsbeschluss**
-§ 141. (1) Die Gesellschafter können bei Auflösung der Gesellschaft, wenn sie nicht in Folge der Eröffnung des Konkursverfahrens über das Vermögen der Gesellschaft eintritt (§ 144), deren Fortbestand beschließen. In den Fällen des § 131 Z 4, 5 oder 6 erster Fall steht dieses Recht den verbleibenden Gesellschaftern zu.
-(2) Im Fall der Kündigung durch einen Privatgläubiger (§ 135) scheidet der betreffende Gesellschafter mit dem Ende des Geschäftsjahrs aus der Gesellschaft aus.
+§ 141. (1) Die Gesellschafter können bei Auflösung der Gesellschaft, wenn sie nicht in Folge der Eröffnung des Konkursverfahrens über das Vermögen der Gesellschaft eintritt (§ 144), deren Fortbestand beschließen. In den Fällen des § 131 Z 4, 5 oder 6 erster Fall steht dieses Recht den verbleibenden Gesellschaftern zu. In diesen Fällen scheidet der Gesellschafter, in dessen Person der Auflösungsgrund eingetreten ist, infolge des Fortsetzungsbeschlusses aus der Gesellschaft aus.
+(2) Im Fall der Kündigung durch einen Privatgläubiger (§ 135) scheidet der betreffende Gesellschafter mit dem Ende des Geschäftsjahrs aus der Gesellschaft aus, in den übrigen Fällen mit dem Wirksamwerden des Beschlusses.
 (3) Im Fall der Eröffnung des Konkursverfahrens über das Vermögen eines Gesellschafters ist Abs. 1 mit der Maßgabe anzuwenden, dass eine Erklärung gegenüber dem Masseverwalter zu erfolgen hat und der Schuldner mit dem Zeitpunkt der Konkurseröffnung als aus der Gesellschaft ausgeschieden gilt.
 
 ## § 142
@@ -808,10 +805,10 @@ language_status: "official"
 (4) Die Unterbrechung der Verjährung gegenüber der aufgelösten Gesellschaft wirkt auch gegenüber den Gesellschaftern, die der Gesellschaft zur Zeit der Auflösung angehört haben.
 
 ## § 160
-<!-- {"label":"§ 160","id":"NOR40069900","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 160","id":"NOR40165292","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
 **Begrenzung der Haftung des ausscheidenden Gesellschafters, Frist**
-§ 160. (1) Scheidet ein Gesellschafter aus der Gesellschaft aus, so haftet er für ihre bis dahin entstandenen Verbindlichkeiten nur, soweit sie vor Ablauf von fünf Jahren nach dem Ausscheiden fällig sind. Ansprüche daraus verjähren innerhalb der für die jeweilige Verbindlichkeit geltenden Verjährungsfrist, längstens jedoch in drei Jahren.
+§ 160. (1) Scheidet ein Gesellschafter aus der Gesellschaft aus, so haftet er für ihre bis dahin begründeten Verbindlichkeiten nur, soweit sie vor Ablauf von fünf Jahren nach dem Ausscheiden fällig sind. Ansprüche daraus verjähren innerhalb der für die jeweilige Verbindlichkeit geltenden Verjährungsfrist, längstens jedoch in drei Jahren.
 (2) Die Frist beginnt mit dem Ende des Tages, an dem das Ausscheiden des Gesellschafters in das Firmenbuch eingetragen wird.
 (3) Werden Forderungen eines Gläubigers für Leistungen, die er noch vor Ausscheiden des Gesellschafters erbracht hat, erst nach Ablauf von fünf Jahren fällig, so ist der Gläubiger vom Ausscheiden des Gesellschafters zu verständigen. Bei Vorliegen eines wichtigen Grundes kann der Gläubiger vom ausscheidenden Gesellschafter die Sicherstellung seiner Ansprüche verlangen; auf dieses Recht ist er in der Verständigung hinzuweisen. Wird seinem Verlangen nicht entsprochen, so findet Abs. 1 keine Anwendung.
 (4) Wird ein Gesellschafter Kommanditist, so sind für die Begrenzung seiner Haftung für die im Zeitpunkt der Eintragung der Änderung in das Firmenbuch entstandenen Verbindlichkeiten die Abs. 1 bis 3 entsprechend anzuwenden. Dies gilt auch, wenn er in der Gesellschaft oder einem ihr als Gesellschafter angehörenden Unternehmen geschäftsführend tätig wird. Seine Haftung als Kommanditist bleibt unberührt.
@@ -933,20 +930,19 @@ language_status: "official"
 § 177. Der Tod eines Kommanditisten hat die Auflösung der Gesellschaft nicht zur Folge.
 
 ## § 178
-<!-- {"label":"§ 178","id":"NOR40069918","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 178","id":"NOR40165293","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
-**Dritter Abschnitt**
-**Ergänzende Bestimmung zur Gesellschaft bürgerlichen Rechts;**
-**Stille Gesellschaft**
-**Rechtsgeschäftliches Handeln für eine unternehmerisch tätige Gesellschaft bürgerlichen Rechts**
-§ 178. Handeln Gesellschafter einer unternehmerisch tätigen Gesellschaft bürgerlichen Rechts, die im Geschäftsverkehr unter einem eigenen Namen auftritt, oder zur Vertretung der Gesellschaft bestellte Personen in deren Namen, so werden alle Gesellschafter daraus berechtigt und verpflichtet. Dies gilt auch dann, wenn ein handelnder Gesellschafter nicht, nicht allein oder nur beschränkt vertretungsbefugt ist, der Dritte den Mangel der Vertretungsmacht aber weder kannte noch kennen musste.
+**Ausscheiden des einzigen Komplementärs**
+§ 178. Würde der einzige Komplementär aufgrund einer Bestimmung des Gesellschaftsvertrags oder durch die Ausübung eines ihm im Gesellschaftsvertrag eingeräumten Kündigungsrechts aus der Gesellschaft ausscheiden, so tritt diese Rechtsfolge nur ein, wenn die verbleibenden Kommanditisten vereinbaren, dass sie die Gesellschaft fortsetzen und wenigstens einer von ihnen die Stellung eines Komplementärs übernimmt, oder wenn der einzige verbleibende Kommanditist erklärt, das Gesellschaftsvermögen im Weg der Gesamtrechtsnachfolge (§ 142) zu übernehmen. Ansonsten ist die Gesellschaft stattdessen aufgelöst und wird unter Beteiligung des Komplementärs abgewickelt.
 
 ## § 179
-<!-- {"label":"§ 179","id":"NOR40069919","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 179","id":"NOR40165294","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
+**Dritter Abschnitt**
+**Stille Gesellschaft**
 **Begriff und Wesen der stillen Gesellschaft**
-§ 179. (1) Wer sich als stiller Gesellschafter an dem Unternehmen, das ein anderer betreibt, mit einer Vermögenseinlage beteiligt, hat die Einlage so zu leisten, daß sie in das Vermögen des Inhabers des Unternehmens übergeht.
-(2) Der Inhaber wird aus den in dem Betrieb geschlossenen Geschäften allein berechtigt und verpflichtet.
+§ 179. (1) Wer sich als stiller Gesellschafter am Unternehmen oder Vermögen eines anderen mit einer Vermögenseinlage beteiligt, hat die Einlage so zu leisten, dass sie in das Vermögen des anderen übergeht.
+(2) Aus den Geschäften, die im Betrieb des Unternehmens geschlossen werden oder das Vermögen betreffen, an dem die Beteiligung besteht, wird allein der Inhaber berechtigt und verpflichtet.
 
 ## § 180
 <!-- {"label":"§ 180","id":"NOR40069920","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
@@ -2955,11 +2951,11 @@ Aktiengesellschaften haben die Angabe gemäß § 225 Abs. 5 zu machen.
 § 451. Auf die Beförderung von Briefen und briefähnlichen Sendungen sind nicht die Bestimmungen des sechsten Abschnitts (Frachtgeschäft), sondern jene des allgemeinen Zivil- und Unternehmensrechts anzuwenden.
 
 ## § 454
-<!-- {"label":"§ 454","id":"NOR40148641","since":"2013-03-16","amended_by":"BGBl. I Nr. 50/2013"} -->
+<!-- {"label":"§ 454","id":"NOR40165295","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
 **Siebenter Abschnitt**
 **Investitionsersatz**
-§ 454. (1) Ein Unternehmer, der an einem vertikalen Vertriebsbindungssystem als gebundener Unternehmer im Sinne des § 30a KartG oder als selbständiger Handelsvertreter (§ 1 HVertrG) teilnimmt, hat bei Beendigung des Vertragsverhältnisses mit dem bindenden Unternehmer Anspruch auf Ersatz von Investitionen, die er nach dem Vertriebsbindungsvertrag für einen einheitlichen Vertrieb zu tätigen verpflichtet war, soweit sie bei der Vertragsbeendigung weder amortisiert noch angemessen verwertbar sind.
+§ 454. (1) Ein Unternehmer, der an einem vertikalen Vertriebsbindungssystem als gebundener Unternehmer oder als selbständiger Handelsvertreter (§ 1 HVertrG) teilnimmt, hat bei Beendigung des Vertragsverhältnisses mit dem bindenden Unternehmer Anspruch auf Ersatz von Investitionen, die er nach dem Vertriebsbindungsvertrag für einen einheitlichen Vertrieb zu tätigen verpflichtet war, soweit sie bei der Vertragsbeendigung weder amortisiert noch angemessen verwertbar sind.
 (2) Der Anspruch besteht nicht, wenn
 - a) der gebundene Unternehmer das Vertragsverhältnis gekündigt oder vorzeitig aufgelöst hat, es sei denn, dass dafür ein dem bindenden Unternehmer zurechenbarer wichtiger Grund vorlag,
 - b) der bindende Unternehmer das Vertragsverhältnis aus einem dem gebundenen Unternehmer zurechenbaren wichtigen Grund gekündigt oder vorzeitig aufgelöst hat oder
