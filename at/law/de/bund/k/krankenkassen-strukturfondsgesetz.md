@@ -59,10 +59,10 @@ Anm. 1: „Gebietskrankenkasse“ ab 1.1.2020 ersetzt durch „Österreichische 
 (3) Die Zuordnung der genehmigten Mittel auf die erreichten und im Zielsteuerungssystem abgebildeten Maßnahmen und die sich daraus ergebende Aufteilung auf die Gebietskrankenkassen erfolgt durch Beschluss des Verbandsvorstands. Der Hauptverband hat die gewährten Zuschüsse auf Basis der Beschlussfassung des Verbandsvorstandes an die Gebietskrankenkassen zu überweisen. Mangels Zielerreichung nicht ausgeschüttete Mittel verbleiben beim Hauptverband und werden ins nächste Jahr vorgetragen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40137920","since":"2012-05-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 7","id":"NOR40162509","since":"2015-01-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Mittel des Kassenstrukturfonds**
-§ 7. (1) Der Fonds ist vom Bund jährlich zum 1. Jänner zu dotieren. Für das Jahr 2010 ist der Fonds per 1. Jänner dieses Jahres mit 100 Millionen Euro zu dotieren. In den Jahren 2011 bis 2015 ist der Fonds per 1. Jänner des jeweiligen Jahres mit 40 Millionen Euro zu dotieren.
+§ 7. (1) Der Fonds ist vom Bund jährlich zum 1. Jänner zu dotieren. Für das Jahr 2010 ist der Fonds per 1. Jänner dieses Jahres mit 100 Millionen Euro zu dotieren. In den Jahren 2011 bis 2014 ist der Fonds per 1. Jänner des jeweiligen Jahres mit 40 Millionen Euro zu dotieren.
 (2) Das Vermögen des Fonds ist getrennt vom sonstigen Vermögen des Bundesministers für Gesundheit zu verwalten. Für jedes Jahr ist bis spätestens 1. Juli des Folgejahres ein Rechnungsabschluss zu erstellen, der jedenfalls aus einer Erfolgsrechnung und einer Schlussbilanz zum Ende des Jahres bestehen muss.
 
 ## § 8
