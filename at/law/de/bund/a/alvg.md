@@ -214,7 +214,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 § 13. Wenn die Arbeitslosigkeit die unmittelbare Folge eines durch Streik verursachten Betriebsstillstandes ist, gebührt während dessen Dauer kein Arbeitslosengeld; das gleiche gilt für den Fall einer Aussperrung in einem Betrieb, sofern sie als Abwehrmaßnahme gegen einen Teilstreik, eine passive Resistenz oder eine sonstige die Fortführung der Arbeiten in diesem Betrieb vereitelnde Kampfmaßnahmen erfolgt.
 
 ## Art. 2 § 14
-<!-- {"label":"Art. 2 § 14","id":"NOR40149258","since":"2014-01-01","amended_by":"BGBl. I Nr. 67/2013"} -->
+<!-- {"label":"Art. 2 § 14","id":"NOR40166378","since":"2015-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **Anwartschaft**
 § 14. (1) Bei der erstmaligen Inanspruchnahme von Arbeitslosengeld ist die Anwartschaft erfüllt, wenn der Arbeitslose in den letzten 24 Monaten vor Geltendmachung des Anspruches (Rahmenfrist) insgesamt 52 Wochen im Inland arbeitslosenversicherungspflichtig beschäftigt war. Handelt es sich jedoch um einen Arbeitslosen, der das Arbeitslosengeld vor Vollendung des 25. Lebensjahres beantragt, ist die Anwartschaft auf Arbeitslosengeld auch dann erfüllt, wenn der Arbeitslose in den letzten zwölf Monaten vor Geltendmachung des Anspruches (Rahmenfrist) insgesamt 26 Wochen im Inland arbeitslosenversicherungspflichtig beschäftigt war.
@@ -222,7 +222,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 (3) In Zeiten empfindlicher Arbeitslosigkeit kann durch Verordnung des Bundesministers für soziale Verwaltung für einzelne Berufsgruppen, in denen die Beschäftigungslage besonders ungünstig ist, bestimmt werden, daß die Anwartschaft auch dann erfüllt ist, wenn der Arbeitslose in den letzten 24 Monaten vor Geltendmachung des Anspruches auf Arbeitslosengeld im Inland insgesamt 26 Wochen arbeitslosenversicherungspflichtig beschäftigt war.
 (4) Auf die Anwartschaft sind folgende im Inland zurückgelegte oder auf Grund inländischer Rechtsvorschriften erworbene Zeiten anzurechnen:
 - a) Zeiten, die der Arbeitslosenversicherungspflicht unterlagen, sowie sonstige Zeiten der Versicherung in der Arbeitslosenversicherung;
-- b) die Zeit des Präsenz- oder Ausbildungs- oder Zivildienstes, wenn innerhalb der Rahmenfrist mindestens 13 Wochen sonstige Anwartschaftszeiten liegen;
+- b) die Zeit des Präsenz- oder Ausbildungs- oder Zivildienstes oder Bezuges von Kinderbetreuungsgeld, wenn innerhalb der für die Anwartschaft maßgeblichen Rahmenfrist mindestens 14 Wochen sonstige Anwartschaftszeiten liegen;
 - c) Zeiten des Bezuges von Wochengeld oder Krankengeld aus einer Krankenversicherung auf Grund eines arbeitslosenversicherungspflichtigen Beschäftigungsverhältnisses;
 - d) Zeiten einer krankenversicherungspflichtigen Beschäftigung als Lehrling;
 - e) Zeiten, für die ein Sicherungsbeitrag gemäß § 5d AMPFG in der Fassung des Bundesgesetzes BGBl. I Nr. 148/1998 entrichtet wurde;
@@ -267,7 +267,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 (9) Die Rahmenfrist verlängert sich um Zeiträume der Ausübung einer öffentlichen Funktion und um Zeiträume einer Bezugsfortzahlung nach dem Ende einer öffentlichen Funktion.
 
 ## Art. 2 § 16
-<!-- {"label":"Art. 2 § 16","id":"NOR40163665","since":"2014-07-01","amended_by":"BGBl. I Nr. 68/2014"} -->
+<!-- {"label":"Art. 2 § 16","id":"NOR40163666","since":"2015-01-01","amended_by":"BGBl. I Nr. 68/2014"} -->
 
 **Ruhen des Arbeitslosengeldes**
 § 16. (1) Der Anspruch auf Arbeitslosengeld ruht während
@@ -304,10 +304,10 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 (4) Ist die Unterlassung einer rechtzeitigen Antragstellung auf einen Fehler der Behörde, der Amtshaftungsfolgen auslösen kann, wie zum Beispiel eine mangelnde oder unrichtige Auskunft, zurück zu führen, so kann die zuständige Landesgeschäftsstelle die regionale Geschäftsstelle amtswegig unter Berücksichtigung der Zweckmäßigkeit und der Erfolgsaussichten in einem Amtshaftungsverfahren zu einer Zuerkennung des Arbeitslosengeldes ab einem früheren Zeitpunkt, ab dem die übrigen Voraussetzungen für die Gewährung der Leistung vorliegen, ermächtigen.
 
 ## Art. 2 § 18
-<!-- {"label":"Art. 2 § 18","id":"NOR40124833","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"Art. 2 § 18","id":"NOR40166379","since":"2015-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **Dauer des Bezuges**
-§ 18. (1) Das Arbeitslosengeld wird für 20 Wochen gewährt. Es wird für 30 Wochen gewährt, wenn in den letzten fünf Jahren vor Geltendmachung des Anspruches arbeitslosenversicherungspflichtige Beschäftigungen in der Dauer von 156 Wochen nachgewiesen werden.
+§ 18. (1) Das Arbeitslosengeld wird für 20 Wochen gewährt. Es wird für 30 Wochen gewährt, wenn vor Geltendmachung des Anspruches arbeitslosenversicherungspflichtige Beschäftigungen in der Dauer von 156 Wochen nachgewiesen werden.
 (2) Die Bezugsdauer erhöht sich
 - a) auf 39 Wochen, wenn in den letzten zehn Jahren vor Geltendmachung des Anspruches arbeitslosenversicherungspflichtige Beschäftigungen von 312 Wochen nachgewiesen werden und der Arbeitslose bei Geltendmachung des Anspruches das 40. Lebensjahr vollendet hat,
 - b) auf 52 Wochen, wenn in den letzten 15 Jahren vor der Geltendmachung des Anspruches arbeitslosenversicherungspflichtige Beschäftigungen von 468 Wochen nachgewiesen werden und der Arbeitslose bei Geltendmachung des Anspruches das 50. Lebensjahr vollendet hat,
