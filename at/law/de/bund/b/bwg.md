@@ -725,6 +725,7 @@ Die FMA kann Maßnahmen nach Z 1 und 2 auch kumulativ anwenden.
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40156198","since":"2015-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
+**VI. Abschnitt: Ordnungsnormen**
 **2. Unterabschnitt: Gesellschaftsrecht**
 **Bedingte Pflichtwandelschuldverschreibungen**
 § 26. (1) Kreditinstitute in der Rechtsform einer Aktiengesellschaft dürfen Schuldverschreibungen ausgeben, die in ihren vertraglichen Bedingungen die Wandlung in harte Kernkapitalinstrumente bei einem im Vorhinein bestimmten Auslöseereignis vorsehen und deren Wandlungsverhältnis bei Begebung bestimmt oder bestimmbar ist (bedingte Pflichtwandelschuldverschreibungen). Im Übrigen sind auf diese bedingten Pflichtwandelschuldverschreibungen die Bestimmungen der §§ 159 und 174 AktG anzuwenden.
