@@ -432,7 +432,7 @@ Wird die Gewährung der Rechtshilfe von dem ersuchten Gerichte verweigert, oder 
 (4) Das zur Entscheidung berufene höhere Gericht kann alle Verfügungen treffen, welche sich in der Zwischenzeit zur Wahrung öffentlicher Interessen oder zur Sicherung der Parteien oder des Zweckes des Verfahrens nöthig erweisen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40137591","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 49","id":"NOR40165311","since":"2015-01-01","amended_by":"BGBl. I Nr. 78/2014"} -->
 
 **Zweiter Theil.**
 **Von der Gerichtsbarkeit in Streitsachen.**
@@ -450,12 +450,12 @@ Wird die Gewährung der Rechtshilfe von dem ersuchten Gerichte verweigert, oder 
 - 3. Streitigkeiten über die Bestimmung oder Berichtungen von Grenzen unbeweglicher Güter, sowie Streitigkeiten über die Dienstbarkeit der Wohnung und über Ausgedinge;
 - 4. Streitigkeiten wegen Besitzstörung, wenn das Klagebegehren nur auf den Schutz und die Wiederherstellung des letzten thatsächlichen Besitzstandes gerichtet ist;
 - 5. alle Streitigkeiten aus Bestandverträgen über die im § 560 ZPO bezeichneten Sachen und mit ihnen in Bestand genommene bewegliche Sachen sowie aus genossenschaftlichen Nutzungsverträgen (§ 1 Abs. 1 Mietrechtsgesetz) und aus dem im § 1103 ABGB bezeichneten Vertrag über solche Sachen einschließlich der Streitigkeiten über die Eingehung, das Bestehen und die Auflösung solcher Verträge, die Nachwirkungen hieraus und wegen Zurückhaltung der vom Mieter oder Pächter eingebrachten oder der sonstigen dem Verpächter zur Sicherstellung des Pachtzinses haftenden Fahrnisse, schließlich Streitigkeiten zwischen wem immer über verbotene Ablösen (§ 27 Mietrechtsgesetz);
-- 6. (Anm.: Aufgehoben durch § 99 Z 2 lit. a, BGBl. Nr. 104/1985)
+(Anm.: Z 6 aufgehoben durch § 99 Z 2 lit. a, BGBl. Nr. 104/1985)
 - 7. Streitigkeiten zwischen Reedern, Schiffern, Flößern, Fuhrleuten oder Wirten und ihren Auftraggebern, Reisenden und Gästen über die aus diesen Verhältnissen entspringenden Verpflichtungen;
 - 8. Streitigkeiten wegen Viehmängel.
 (3) Die im Abs. 2 Z 1 bis 2d begründete Zuständigkeit besteht auch in Fällen, in denen der Rechtsstreit vom Rechtsnachfolger einer Partei oder von einer Person geführt wird, die kraft Gesetzes anstelle der ursprünglichen Person hiezu befugt ist.
 (4) Zum Wirkungskreise der Bezirksgerichte gehören auch die Verfügungen über gerichtliche Aufkündigungen von Bestandverträgen über die in Z 5 bezeichneten Gegenstände, die Erlassung von Aufträgen zur Übernahme solcher Bestandgegenstände und die Aufnahme der Seeverklarung.
-(5) (Anm.: idF des Art. IV Z 3 BGBl. Nr. 280/1978 aufgehoben durch Art. I, Z 1, lit. e, BGBl. Nr. 70/1985.)
+(Anm.: Abs. 5 idF des Art. IV Z 3 BGBl. Nr. 280/1978 aufgehoben durch Art. I, Z 1, lit. e, BGBl. Nr. 70/1985.)
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12020829","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
@@ -465,7 +465,7 @@ Wird die Gewährung der Rechtshilfe von dem ersuchten Gerichte verweigert, oder 
 Vor die Gerichtshöfe erster Instanz gehören alle bürgerlichen Rechtsstreitigkeiten, welche nicht den Bezirksgerichten zugewiesen sind.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40137592","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 51","id":"NOR40165312","since":"2015-01-01","amended_by":"BGBl. I Nr. 78/2014"} -->
 
 **Handelsgerichte.**
 § 51. (1) Vor die selbständigen Handelsgerichte gehören, falls der Streitgegenstand an Geld oder Geldeswert den Betrag von 15 000 Euro übersteigt:
@@ -486,7 +486,7 @@ Vor die Gerichtshöfe erster Instanz gehören alle bürgerlichen Rechtsstreitigk
 (3) Wo ein selbständiges Handelsgericht nicht besteht, wird die Gerichtsbarkeit in allen vorgenannten Rechtsstreitigkeiten durch die Handelssenate der Landesgerichte ausgeübt.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40137593","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 52","id":"NOR40165313","since":"2015-01-01","amended_by":"BGBl. I Nr. 78/2014"} -->
 
 **§ 52.**
 (1) An Orten, an denen ein selbständiges Handelsgericht und Bezirksgerichte für Handelssachen bestehen, gehören die im § 51 Abs. 1 angeführten Streitigkeiten, bei denen der Streitgegenstand an Geld oder Geldeswert die Summe von 15 000 Euro nicht übersteigt, vor die Bezirksgerichte für Handelssachen.
