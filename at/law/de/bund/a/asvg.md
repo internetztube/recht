@@ -717,7 +717,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 6. die Durchführung von Erhebungen, Umfragen, Enqueten und dergleichen in Angelegenheiten der Sozialversicherung, ferner die Veranstaltung von Tagungen (Kongressen) und Fachausstellungen und die Vertretung der Sozialversicherung gegenüber ausländischen Einrichtungen;
 - 7. die Herausgabe der Fachzeitschrift „Soziale Sicherheit“ und weitere Initiativen auf dem Gebiet der Öffentlichkeitsarbeit unter Bedachtnahme auf die Richtlinien nach Abs. 5 Z 5;
 - 8. die Gewährung von Rechtsschutz durch dazu befugte Personen in Streitfällen, die für die Sozialversicherung von grundsätzlichem Interesse sind;
-- 9. die Erstellung von Richtlinien zur Regelung der dienst-, besoldungs- und pensionsrechtlichen Verhältnisse der Bediensteten der Versicherungsträger und des Hauptverbandes und der Abschluß der Kollektivverträge für die Versicherungsträger mit Ausnahme der Festsetzung der Mittel für Dienstordnungs-Pensionen nach § 460b und des Sicherungsbeitrages nach § 460c und § 669 Abs. 7. In diesen Richtlinien bzw. Kollektivverträgen ist ein Zusatzbeitrag zum Sicherungsbeitrag nach § 460c und § 669 Abs. 7 festzusetzen; bei der Festlegung der Höhe dieses Zusatzbeitrages ist Bedacht zu nehmen
+- 9. die Erstellung von Richtlinien zur Regelung der dienst-, besoldungs- und pensionsrechtlichen Verhältnisse der Bediensteten der Versicherungsträger und des Hauptverbandes und der Abschluß der Kollektivverträge für die Versicherungsträger mit Ausnahme der Festsetzung der Mittel für Dienstordnungs-Pensionen nach § 460b und des Sicherungsbeitrages nach § 460c und § 684 Abs. 3. In diesen Richtlinien bzw. Kollektivverträgen ist ein Zusatzbeitrag zum Sicherungsbeitrag nach § 460c und § 684 Abs. 3 festzusetzen; bei der Festlegung der Höhe dieses Zusatzbeitrages ist Bedacht zu nehmen
   - a) auf § 13a des Pensionsgesetzes 1965;
   - b) auf die Beitragssätze für die Dienstordnungs-Pension in den letzten sechs Monaten vor dem Stichtag für die Eigen- oder Hinterbliebenenpension oder für die Eigenpension, von der die Hinterbliebenenpension abgeleitet wird, wenn der jeweilige Stichtag vor dem 1. Jänner 2005 liegt und in diesem Zeitraum Anspruch auf einen monatlichen Bezug bestand, der die damals geltende monatliche Höchstbeitragsgrundlage überschritten hat.
 Des Weiteren sind darin besondere Fördermaßnahmen für Frauen im Sinne der §§ 11 bis 11d des Bundes-Gleichbehandlungsgesetzes (B-GlBG), BGBl. Nr. 100/1993, vorzusehen. § 12 Abs. 1 und 2 B-GlBG ist mit der Maßgabe anzuwenden, dass der Hauptverband für sich und jeweils für die Versicherungsträger berichtet. Die Richtlinien dürfen den öffentlichen Interessen vom Gesichtspunkt des Sozialversicherungsrechtes nicht entgegenstehen und die wirtschaftliche Leistungsfähigkeit der Versicherungsträger nicht gefährden;
@@ -7265,13 +7265,12 @@ Name (Familien- oder Nachname und Vorname), Versicherungsnummer und Anschrift
 <!-- {"label":"§ 460b","id":"NOR40163069","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
 
 **Mittel für Pensionen nach den Dienstordnungen**
-§ 460b. (1) Zur Deckung des Aufwandes für Leistungen auf Grund des Pensionsrechts nach der Dienstordnung A für die Angestellten bei den Sozialversicherungsträgern Österreichs (DO. A), nach der Dienstordnung B für die Ärzte und Dentisten bei den Sozialversicherungsträgern Österreichs (DO. B) und nach der Dienstordnung C für die Arbeiter bei den Sozialversicherungsträgern Österreichs (DO. C) haben die Bediensteten sowohl von den monatlich fällig werdenden Bezügen als auch vom Urlaubszuschuss und von der Weihnachtsremuneration außer ihrem Beitrag zur gesetzlichen Pensionsversicherung einen Pensionsbeitrag zu leisten; dieser beträgt
+§ 460b. (1) Zur Deckung des Aufwandes für Leistungen auf Grund des Pensionsrechts nach der Dienstordnung A für die Angestellten bei den Sozialversicherungsträgern Österreichs (DO. A), nach der Dienstordnung B für die Ärzte und Dentisten bei den Sozialversicherungsträgern Österreichs (DO. B) und nach der Dienstordnung C für die Arbeiter bei den Sozialversicherungsträgern Österreichs (DO. C) haben die Bediensteten sowohl von den monatlich fällig werdenden Bezügen als auch vom Urlaubszuschuss und von der Weihnachtsremuneration einen Pensionsbeitrag zu leisten; dieser beträgt
 - 1. von den Bezügen bis zur Höchstbeitragsgrundlage (§ 45)
-(Anm.: lit. a aufgehoben durch BGBl. I Nr. 142/2004)
-  - b) für Bedienstete, die zuletzt vor dem 1. Jänner 1996 in den Dienst eingetreten sind und – unter Bedachtnahme auf das Bundesverfassungsgesetz über unterschiedliche Altersgrenzen von männlichen und weiblichen Sozialversicherten, BGBl. Nr. 832/1992 – das für den Anspruch auf Alterspension nach § 253 Abs. 1 maßgebende Lebensalter nach dem 31. Dezember 2024 erreichen werden 1,3%,
-  - c) für alle übrigen Bediensteten 2,3%;
-- 2. von den den Höchstbetrag nach Z 1 übersteigenden Bezügen bis zum Zweifachen dieses Höchstbetrages 10,55%,
-- 3. von den den Höchstbetrag nach Z 2 übersteigenden Bezügen 10,8%.
+  - a) für Bedienstete, die zuletzt vor dem 1. Jänner 1996 in den Dienst eingetreten sind und – unter Bedachtnahme auf das Bundesverfassungsgesetz über unterschiedliche Altersgrenzen von männlichen und weiblichen Sozialversicherten, BGBl. Nr. 832/1992 – das für den Anspruch auf Alterspension nach § 253 Abs. 1 maßgebende Lebensalter nach dem 31. Dezember 2024 erreichen werden, zusätzlich zum Beitrag zur gesetzlichen Pensionsversicherung weitere 1,3%,
+  - b) für alle übrigen Bediensteten zusätzlich zum Beitrag zur gesetzlichen Pensionsversicherung weitere 2,3%;
+- 2. von den den Höchstbetrag nach Z 1 übersteigenden Bezugsteilen bis zum Zweifachen dieses Höchstbetrages die Summe der Prozentsätze nach Z 1 lit. a;
+- 3. von den den Höchstbetrag nach Z 2 übersteigenden Bezugsteilen die Summe der Prozentsätze nach Z 1 lit. a zuzüglich 1,45 Prozentpunkten.
 (2) In eine Pensionskassenregelung einbezogene Dienstnehmer(innen) haben Beiträge zur Pensionskasse im kollektivvertraglich festgesetzten Ausmaß zu entrichten. § 25 Abs. 1 Z 2 lit. a zweiter Satz EStG 1988 ist nicht anzuwenden.
 
 ## § 460c
@@ -7279,9 +7278,9 @@ Name (Familien- oder Nachname und Vorname), Versicherungsnummer und Anschrift
 
 **Sicherungsbeitrag für Pensionen nach den Dienstordnungen**
 § 460c. BezieherInnen von Leistungen auf Grund des Pensionsrechts nach den Dienstordnungen haben von diesen Leistungen jeweils einen Sicherungsbeitrag zu leisten. Dieser beläuft sich für Leistungen (Leistungsteile)
-- 1. bis zur Höhe von 35 % der monatlichen Höchstbeitragsgrundlage auf 3,3 %,
-- 2. über 35 % der monatlichen Höchstbeitragsgrundlage bis zur Höhe von 70 % der monatlichen Höchstbeitragsgrundlage auf 4,5 % und
-- 3. über 70 % der monatlichen Höchstbeitragsgrundlage auf 6,0 %.
+- 1. bis zur Höhe von 50% der monatlichen Höchstbeitragsgrundlage auf 3,3%,
+- 2. über 50% der monatlichen Höchstbeitragsgrundlage bis zur Höhe von 80% der monatlichen Höchstbeitragsgrundlage auf 4,5% und
+- 3. über 80% der monatlichen Höchstbeitragsgrundlage auf 9,0%.
 Zu diesem Sicherungsbeitrag ist ein Zusatzbeitrag nach § 31 Abs. 3 Z 9 zu leisten.
 
 ## § 460d
@@ -10441,7 +10440,7 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 (5) Auf Personen, die am 1. Jänner 2014 das 50. Lebensjahr bereits vollendet haben, sind die §§ 222 Abs. 1 und 2, 251a Abs. 1, 253e, 254 Abs. 1 Z 1 und 2, 256, 270a, 271 Abs. 1 Z 1 und 2 sowie Abs. 3, 276e, 277 Abs. 2, 279 Abs. 1 Z 1 und 2 sowie Abs. 3, 301 Abs. 1, 306 Abs. 1, 362 Abs. 2 und 367 Abs. 1 in der am 31. Dezember 2013 geltenden Fassung weiterhin anzuwenden.
 (6) Auf Personen, die am 31. Dezember 2013 eine zeitlich befristet zuerkannte Pension aus dem Versicherungsfall der geminderten Arbeitsfähigkeit beziehen, ist § 256 in der am 31. Dezember 2013 geltenden Fassung bis zum Ablauf der jeweiligen Befristung weiterhin anzuwenden.
 (6a) Hat eine Person nach Abs. 6 unmittelbar nach dem Ende der befristet zuerkannten Pension aus dem Versicherungsfall der geminderten Arbeitsfähigkeit Anspruch auf Rehabilitationsgeld, so ist § 143a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2013 so anzuwenden, dass das Rehabilitationsgeld im Ausmaß der zuletzt bezogenen, um 11,5 % erhöhten Invaliditäts- oder Berufsunfähigkeitspension gebührt, und zwar einschließlich der dazu geleisteten Ausgleichszulage (§ 293 Abs. 1) und der dazu geleisteten Kinderzuschüsse (§ 262). Der Pensionsversicherungsträger hat die Höhe des Rehabilitationsgeldes rückwirkend von Amts wegen neu festzusetzen, wenn das bereits zuerkannte Rehabilitationsgeld niedriger ist als die zuletzt bezogene Invaliditäts- oder Berufsunfähigkeitspension im Sinne des ersten Satzes.
-(7) § 460c zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2013 ist auf BezieherInnen von Leistungen, für die nach dem Pensionsrecht der Dienstordnungen keine kollektivvertragliche Pensionseinkommensgrenze gilt, so anzuwenden, dass an die Stelle der Prozentsätze von 3,3 %, 4,5 % und 6,0 % die Prozentsätze von 3,5 %, 5,0 % und 7,1 % treten.
+(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 46/2014)
 (8) § 25 Abs. 3 APG ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 2013 liegt.
 
 ## § 670

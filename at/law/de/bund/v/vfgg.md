@@ -92,11 +92,11 @@ Der Ruhebezug darf 40% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 § 5g. Die §§ 5b bis 5f sind auch auf ehemalige Mitglieder des Verfassungsgerichtshofes und auf deren Hinterbliebene anzuwenden.
 
 ## § 5h
-<!-- {"label":"§ 5h","id":"NOR40043219","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 5h","id":"NOR40163054","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
 
 § 5h. Die Bestimmungen über den Beitrag gemäß § 13a des Pensionsgesetzes 1965, BGBl. Nr. 340/1965, sind mit folgenden Maßgaben anzuwenden:
 - 1. An die Stelle des Ausdrucks „monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz“ tritt der Ausdruck „Ruhe(Versorgungs)bezüge nach den §§ 5b bis 5g dieses Bundesgesetzes“.
-- 2. Der für Ansprüche nach Z 1 zu leistende Beitrag erhöht sich um jeweils 5,7 Prozentpunkte.
+- 2. Für jene Teile der Ansprüche nach Z 1, die bis 150% der jeweils geltenden monatlichen Höchstbeitragsgrundlage des § 45 ASVG betragen, sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen ist ein um 5,7 Prozentpunkte erhöhter Beitrag zu entrichten.
 
 ## § 5i
 <!-- {"label":"§ 5i","id":"NOR12016256","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
@@ -115,7 +115,7 @@ Der Ruhebezug darf 40% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 (2) Im Fall der Verhinderung eines Mitgliedes ist ein Ersatzmitglied zu laden. Dabei ist tunlichst darauf Rücksicht zu nehmen, ob das verhinderte Mitglied auf Vorschlag der Bundesregierung, auf Vorschlag des Nationalrates oder auf Vorschlag des Bundesrates ernannt worden ist. Das Gleiche gilt, falls die Stelle eines Mitgliedes frei geworden ist, bis zu ihrer Besetzung.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40147800","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 7","id":"NOR40166677","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
 § 7. (1) Der Verfassungsgerichtshof ist beschlussfähig, wenn der Vorsitzende und wenigstens acht Stimmführer anwesend sind.
 (2) Bei der Verhandlung über folgende Angelegenheiten genügt zur Beschlussfähigkeit die Anwesenheit des Vorsitzenden und von vier Stimmführern:
@@ -149,7 +149,7 @@ Der Ruhebezug darf 40% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 (4) Ein Erkenntnis des Verfassungsgerichtshofes nach Abs. 1 kann nur mit einer Mehrheit von wenigstens zwei Dritteln der Mitglieder beschlossen werden und hat auf Enthebung des Mitgliedes (Ersatzmitgliedes) vom Amt zu lauten. Im Fall des Abs. 1 lit. b hat sich der Verfassungsgerichtshof auf die Feststellung zu beschränken, dass das Mitglied (Ersatzmitglied) drei aufeinanderfolgenden Einladungen zu einer Verhandlung des Verfassungsgerichtshofes ohne genügende Entschuldigung keine Folge geleistet hat; diese Feststellung steht einem Erkenntnis auf Enthebung vom Amt gleich.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40153310","since":"2014-01-01","amended_by":"BGBl. I Nr. 122/2013"} -->
+<!-- {"label":"§ 12","id":"NOR40166286","since":"2015-01-01","amended_by":"BGBl. I Nr. 92/2014"} -->
 
 § 12. (1) Die Ablehnung eines Mitgliedes (Ersatzmitgliedes) in einer vor dem Verfassungsgerichtshof zur Verhandlung gelangenden Angelegenheit ist nicht zulässig.
 (2) Mitglieder (Ersatzmitglieder) des Verfassungsgerichtshofes sind von der Ausübung ihres Amtes ausgeschlossen:
@@ -207,7 +207,7 @@ Der Ruhebezug darf 40% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 § 16. Der Präsident weist jede anfallende Rechtssache einem ständigen Referenten zu. Er kann aber ausnahmsweise auch ein anderes Mitglied des Verfassungsgerichtshofes mit einem Referat betrauen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40147881","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 17","id":"NOR40166678","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
 § 17. (1) Jedem Schriftsatz sind so viele Ausfertigungen des Schriftsatzes und jeder Beilage anzuschließen, dass jeder nach dem Gesetz zur Verhandlung zu ladenden Partei (Behörde) ein Exemplar zugestellt werden kann. Für Schriftsätze, die elektronisch eingebracht werden, genügt eine einfache Einbringung. Soweit mehrere Ausfertigungen benötigt werden, hat der Verfassungsgerichtshof die entsprechenden Ausdrucke herzustellen.
 (2) Klagen nach § 37, Anträge nach den §§ 46, 48, 50, 57, 62 und 66 sowie Beschwerden sind, wenn sie nicht unter die Bestimmung des § 24 Abs. 2 fallen, durch einen bevollmächtigten Rechtsanwalt abzufassen und einzubringen (Anwaltspflicht).
@@ -215,7 +215,7 @@ Der Ruhebezug darf 40% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 (4) Die Schriftsätze können auch Rechtsausführungen enthalten.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR40147882","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 17a","id":"NOR40166679","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
 § 17a. Für Anträge gemäß § 15 Abs. 1 einschließlich der Beilagen ist nach Maßgabe der folgenden Bestimmungen eine Eingabengebühr zu entrichten:
 - 1. Die Gebühr beträgt 240 Euro. Der Bundeskanzler und der Bundesminister für Finanzen sind ermächtigt, die Eingabengebühr durch Verordnung neu festzusetzen, sobald und soweit sich der von der Bundesanstalt „Statistik Österreich“ verlautbarte Verbraucherpreisindex 2010 oder ein an dessen Stelle tretender Index gegenüber der für Jänner 2013 verlautbarten und in der Folge gegenüber der der letzten Festsetzung zugrunde gelegten Indexzahl um mehr als 10% geändert hat. Der neue Betrag ist aus dem im ersten Satz genannten Betrag im Verhältnis der Veränderung der für Jänner 2013 verlautbarten Indexzahl zu der für die Neufestsetzung maßgebenden Indexzahl zu berechnen, jedoch auf ganze zehn Euro kaufmännisch auf- oder abzurunden.
@@ -227,12 +227,12 @@ Der Ruhebezug darf 40% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 - 7. Im Übrigen sind auf die Gebühr die Bestimmungen des Gebührengesetzes 1957, BGBl. Nr. 267/1957, über Eingaben mit Ausnahme der §§ 11 Z 1 und 14 anzuwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40147807","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 18","id":"NOR40166288","since":"2015-01-01","amended_by":"BGBl. I Nr. 92/2014"} -->
 
 § 18. Schriftsätze, die den Anforderungen der §§ 15 und 17 oder anderen durch dieses Gesetz aufgestellten Formerfordernissen nicht entsprechen, sind, sofern die Mängel voraussichtlich zu beheben sind, vom Referenten dem Einbringer zur Verbesserung innerhalb einer Frist zurückzustellen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40147883","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 19","id":"NOR40166289","since":"2015-01-01","amended_by":"BGBl. I Nr. 92/2014"} -->
 
 § 19. (1) Die Erkenntnisse des Verfassungsgerichtshofes werden mit Ausnahme der Erkenntnisse nach § 10, § 36d, § 92 und § 93 in Verbindung mit § 92 nach einer öffentlichen mündlichen Verhandlung geschöpft, zu der der Antragsteller, die Gegenpartei und die etwa sonst Beteiligten zu laden sind.
 (2) Die Erkenntnisse werden im Namen der Republik verkündet und ausgefertigt.
@@ -258,7 +258,7 @@ Der Ruhebezug darf 40% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 (2) Ist die beantragte Vorabentscheidung noch nicht ergangen und hat der Verfassungsgerichtshof die Bestimmung, die Gegenstand seines Vorabentscheidungsantrages war, nicht mehr anzuwenden, so hat er diesen unverzüglich zurückzuziehen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40166539","since":"2014-12-17","amended_by":"BGBl. I Nr. 92/2014"} -->
+<!-- {"label":"§ 20","id":"NOR40166290","since":"2015-01-01","amended_by":"BGBl. I Nr. 92/2014"} -->
 
 § 20. (1) Verfahrensleitende Anordnungen im Vorverfahren und verfahrensleitende Anordnungen, die nur zur Vorbereitung der Entscheidung dienen, trifft der Referent ohne Gerichtsbeschluss.
 (2) Insbesondere kann der Referent zur Vorbereitung der Verhandlung die Vernehmung von Beteiligten, Zeugen, Sachverständigen und Auskunftspersonen, die Vornahme eines Augenscheines, die Herbeischaffung von Urkunden sowie Amts- und Gerichtsakten anordnen sowie Auskünfte von Verwaltungsbehörden und Gerichten einholen.
@@ -284,7 +284,7 @@ Der Ruhebezug darf 40% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 § 23. Das Ausbleiben der Geladenen steht der Verhandlung und Entscheidung nicht entgegen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40147812","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 24","id":"NOR40166680","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
 § 24. (1) Die Parteien können unbeschadet des § 17 Abs. 2 ihre Sache vor dem Verfassungsgerichtshof selbst führen oder sich durch einen Rechtsanwalt vertreten lassen.
 (2) Der Bund, die Länder, die Gemeinden und die Gemeindeverbände, die Stiftungen, Fonds und Anstalten, die von Organen dieser Körperschaften oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von diesen Körperschaften bestellt sind, und die sonstigen Selbstverwaltungskörperschaften sowie deren Behörden werden durch ihre vertretungsbefugten oder bevollmächtigten Organe vertreten.
@@ -331,7 +331,7 @@ Der Ruhebezug darf 40% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 (3) Der Vorsitzende stellt fest, in welcher Ordnung über die gestellten Anträge abgestimmt werden soll. Auf Antrag eines Stimmführers ist hierüber vom Gerichtshof ein Beschluss einzuholen. Die Stimmführer haben ihre Stimmen nach dem Lebensalter vom ältesten angefangen, abzugeben.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40147817","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 31","id":"NOR40166291","since":"2015-01-01","amended_by":"BGBl. I Nr. 92/2014"} -->
 
 § 31. Die Beschlüsse werden mit unbedingter Stimmenmehrheit gefasst. Der Vorsitzende stimmt nicht mit. Hat aber von mehreren Meinungen wenigstens eine die Hälfte aller Stimmen auf sich vereinigt, ist auch der Vorsitzende verpflichtet, seine Stimme abzugeben. Tritt er in diesem Fall einer Meinung bei, die die Hälfte der Stimmen auf sich vereinigt hat, ist sie zum Beschluss erhoben. Besteht zwischen zwei gleichgeteilten Meinungen der Unterschied nur über Summen, kann der Vorsitzende auch eine mittlere Summe bestimmen. Beschlüsse gemäß § 19 Abs. 3 Z 1 und Abs. 4 Z 1 bedürfen der Einstimmigkeit.
 
@@ -353,7 +353,7 @@ Der Ruhebezug darf 40% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 § 34. Eine Wiederaufnahme des Verfahrens kann nur in den Fällen der Art. 137, 143 und 144 B-VG stattfinden. Über ihre Zulässigkeit entscheidet der Verfassungsgerichtshof in nichtöffentlicher Sitzung.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40147821","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 35","id":"NOR40166292","since":"2015-01-01","amended_by":"BGBl. I Nr. 92/2014"} -->
 
 § 35. (1) Soweit in diesem Gesetz nicht anderes bestimmt ist, ist auf das Verfahren vor dem Verfassungsgerichtshof die Zivilprozessordnung – ZPO, RGBl. Nr. 113/1895, anzuwenden.
 (2) Insbesondere finden die Bestimmungen dieses Gesetzes auch auf die Berechnung von Fristen Anwendung; die Tage des Postlaufs werden in die Fristen nicht eingerechnet.
@@ -543,7 +543,7 @@ die Zuständigkeit abgelehnt haben (verneinender Kompetenzkonflikt), kann nur vo
 (2) Zugleich mit der Anberaumung der Verhandlung werden die an der Sache beteiligten Regierungen aufgefordert, eine schriftliche Äußerung dem Verfassungsgerichtshof so rechtzeitig vorzulegen, dass sie spätestens eine Woche vor der Verhandlung dem Gerichtshof vorliegt. Der Verfassungsgerichtshof kann auch die anderen an der Vereinbarung beteiligten Regierungen zur Abgabe von Äußerungen auffordern.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40157768","since":"2014-01-01","amended_by":"BGBl. I Nr. 122/2013"} -->
+<!-- {"label":"§ 57","id":"NOR40166681","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
 **E. Bei Prüfung der Gesetzmäßigkeit von Verordnungen (Art. 139 B-VG)**
 § 57. (1) Der Antrag, eine Verordnung als gesetzwidrig aufzuheben, muss begehren, dass entweder die Verordnung ihrem ganzen Inhalt nach oder dass bestimmte Stellen der Verordnung als gesetzwidrig aufgehoben werden. Der Antrag hat die gegen die Gesetzmäßigkeit der Verordnung sprechenden Bedenken im Einzelnen darzulegen. Wird ein solcher Antrag von einer Person gestellt, die unmittelbar durch die Gesetzwidrigkeit der Verordnung in ihren Rechten verletzt zu sein behauptet (Art. 139 Abs. 1 Z 3 B-VG), so ist auch darzutun, inwieweit die Verordnung ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für sie wirksam geworden ist.
@@ -551,7 +551,7 @@ die Zuständigkeit abgelehnt haben (verneinender Kompetenzkonflikt), kann nur vo
 (3) Hat das Gericht (Art. 139 Abs. 1 Z 1 B-VG) die Verordnung, deren Aufhebung beantragt wurde, nicht mehr anzuwenden, so ist der Antrag unverzüglich zurückzuziehen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40147846","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 58","id":"NOR40166294","since":"2015-01-01","amended_by":"BGBl. I Nr. 92/2014"} -->
 
 § 58. (1) Der Präsident ordnet ohne Verzug die Verhandlung an. Zu dieser sind der Antragsteller, die Verwaltungsbehörde, die die Verordnung erlassen hat, und die zuständige oberste Verwaltungsbehörde des Bundes oder des Landes, die zur Vertretung der angefochtenen Verordnung berufen ist, zu laden. Ist der Antrag von einem Gericht (Art. 139 Abs. 1 Z 1 B-VG) gestellt worden, so sind auch die Parteien des bei ihm anhängigen Verfahrens zu laden.
 (2) Die Verwaltungsbehörde, die die Verordnung erlassen hat, und die zuständige oberste Verwaltungsbehörde des Bundes oder des Landes haben binnen zwei Wochen nach Empfang der Ladung eine schriftliche Äußerung über den Gegenstand zu erstatten.
@@ -575,13 +575,13 @@ die Zuständigkeit abgelehnt haben (verneinender Kompetenzkonflikt), kann nur vo
 § 61a. Wurde das Verordnungsprüfungsverfahren auf Antrag einer Person, die unmittelbar durch die Gesetzwidrigkeit der Verordnung in ihren Rechten verletzt zu sein behauptet (Art. 139 Abs. 1 Z 3 B-VG), eingeleitet, so sind ihr im Fall des Obsiegens die erwachsenen Prozesskosten von dem Rechtsträger zu ersetzen, für den die Behörde bei Erlassung der Verordnung gehandelt hat.
 
 ## § 61b
-<!-- {"label":"§ 61b","id":"NOR40147850","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 61b","id":"NOR40166682","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
 **F. Bei Prüfung der Gesetzmäßigkeit von Kundmachungen über die Wiederverlautbarung eines Gesetzes (Staatsvertrages) (Art. 139a B-VG)**
 § 61b. Bei Prüfung der Gesetzmäßigkeit von Kundmachungen über die Wiederverlautbarung eines Gesetzes (Staatsvertrages) sind die Bestimmungen des Abschnittes E sinngemäß anzuwenden.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40157769","since":"2014-01-01","amended_by":"BGBl. I Nr. 122/2013"} -->
+<!-- {"label":"§ 62","id":"NOR40166683","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
 **G. Bei Prüfung der Verfassungsmäßigkeit von Gesetzen (Art. 140 B-VG)**
 § 62. (1) Der Antrag, ein Gesetz als verfassungswidrig aufzuheben, muss begehren, dass entweder das Gesetz seinem ganzen Inhalt nach oder dass bestimmte Stellen des Gesetzes als verfassungswidrig aufgehoben werden. Der Antrag hat die gegen die Verfassungsmäßigkeit des Gesetzes sprechenden Bedenken im Einzelnen darzulegen. Wird ein solcher Antrag von einer Person gestellt, die unmittelbar durch die Verfassungswidrigkeit des Gesetzes in ihren Rechten verletzt zu sein behauptet (Art. 140 Abs. 1 Z 1 lit. c B-VG), so ist auch darzutun, inwieweit das Gesetz ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für sie wirksam geworden ist.
@@ -590,7 +590,7 @@ die Zuständigkeit abgelehnt haben (verneinender Kompetenzkonflikt), kann nur vo
 (4) Hat das Gericht (Art. 140 Abs. 1 Z 1 lit. a B-VG) das Gesetz, dessen Aufhebung beantragt wurde, nicht mehr anzuwenden, so ist der Antrag unverzüglich zurückzuziehen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40147890","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 63","id":"NOR40166296","since":"2015-01-01","amended_by":"BGBl. I Nr. 92/2014"} -->
 
 § 63. (1) Der Präsident ordnet ohne Verzug die Verhandlung an. Zu dieser sind der Antragsteller und die zur Vertretung des angefochtenen Gesetzes berufene Regierung zu laden. Zur Vertretung eines angefochtenen Bundesgesetzes ist die Bundesregierung, eines angefochtenen Landesgesetzes die Landesregierung berufen. Ist der Antrag von einem Gericht (Art. 140 Abs. 1 Z 1 lit. a B-VG) gestellt worden, so sind auch die Parteien des bei ihm anhängigen Verfahrens zu laden.
 (2) Zugleich mit der Anberaumung der Verhandlung wird die berufene Regierung aufgefordert, eine schriftliche Äußerung über den Gegenstand dem Verfassungsgerichtshof so rechtzeitig vorzulegen, dass die Äußerung spätestens eine Woche vor der Verhandlung dem Gerichtshof vorliegt.
@@ -615,7 +615,7 @@ die Zuständigkeit abgelehnt haben (verneinender Kompetenzkonflikt), kann nur vo
 § 65a. Wurde das Gesetzesprüfungsverfahren auf Antrag einer Person, die unmittelbar durch die Verfassungswidrigkeit des Gesetzes in ihren Rechten verletzt zu sein behauptet (Art. 140 Abs. 1 Z 1 lit. c B-VG), eingeleitet, so sind ihr im Fall des Obsiegens die erwachsenen Prozesskosten im Fall eines Bundesgesetzes vom Bund, im Fall eines Landesgesetzes vom betreffenden Land zu ersetzen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40153311","since":"2014-01-01","amended_by":"BGBl. I Nr. 122/2013"} -->
+<!-- {"label":"§ 66","id":"NOR40166684","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
 **H. Bei Prüfung der Rechtmäßigkeit von Staatsverträgen (Art. 140a B-VG)**
 § 66. Bei Prüfung der Rechtmäßigkeit von Staatsverträgen sind auf die politischen, gesetzändernden und gesetzesergänzenden Staatsverträge und auf die Staatsverträge, durch die die vertraglichen Grundlagen der Europäischen Union geändert werden, die Bestimmungen des Abschnittes G, auf alle anderen Staatsverträge die Bestimmungen des Abschnittes E sinngemäß mit folgenden Maßgaben anzuwenden:
@@ -625,7 +625,7 @@ die Zuständigkeit abgelehnt haben (verneinender Kompetenzkonflikt), kann nur vo
 - 4. Wird in dem Erkenntnis des Verfassungsgerichtshofes die Rechtswidrigkeit festgestellt, so muss in der nach Art. 140a B-VG im Zusammenhang mit Art. 139 Abs. 5 oder Art. 140 Abs. 5 B-VG zu erlassenden Kundmachung zum Ausdruck gebracht werden, dass der Staatsvertrag nach dem genau zu bezeichnenden Erkenntnis des Verfassungsgerichtshofes von den zu seiner Vollziehung berufenen Organen nicht anzuwenden und die Wirksamkeit eines allfälligen, diesen Staatsvertrag betreffenden Genehmigungsbeschlusses oder einer allfälligen Anordnung, den Staatsvertrag durch Verordnung zu erfüllen, erloschen ist.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40166298","since":"2014-12-17","amended_by":"BGBl. I Nr. 92/2014"} -->
+<!-- {"label":"§ 67","id":"NOR40166685","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
 **I. Bei Anfechtungen von Wahlen, bei Anträgen auf Mandatsverlust, bei Anfechtungen des Ergebnisses von Volksbegehren, Volksabstimmungen, Volksbefragungen und Europäischen Bürgerinitiativen, bei der Aufnahme von Personen in Wählerevidenzen und der Streichung von Personen aus Wählerevidenzen und bei der Anfechtung von selbstständig anfechtbaren Bescheiden und Entscheidungen der Verwaltungsbehörden und Erkenntnissen und Beschlüssen der Verwaltungsgerichte in allen diesen Fällen (Art. 141 B-VG)**
 § 67. (1) Die Wahl des Bundespräsidenten, die Wahlen zu den allgemeinen Vertretungskörpern, zum Europäischen Parlament und zu den satzungsgebenden Organen (Vertretungskörpern) der gesetzlichen beruflichen Vertretungen, die Wahlen in die Landesregierung und in die mit der Vollziehung betrauten Organe einer Gemeinde (im Folgenden Gemeindevorstand genannt) und die Ergebnisse von Volksbegehren, Volksabstimmungen, Volksbefragungen und Europäischen Bürgerinitiativen können wegen jeder behaupteten Rechtswidrigkeit des Verfahrens (im Folgenden Wahlverfahren genannt) angefochten werden. Eine solche Anfechtung (im Folgenden Wahlanfechtung genannt) hat den begründeten Antrag auf Nichtigerklärung des Wahlverfahrens oder eines bestimmten Teiles desselben zu enthalten.
@@ -672,7 +672,7 @@ die Zuständigkeit abgelehnt haben (verneinender Kompetenzkonflikt), kann nur vo
 (5) Auf das Verfahren sind im Übrigen die §§ 82 Abs. 2 und 3, 83, 84 Abs. 1, 86 und 88 sinngemäß anzuwenden. Zur öffentlichen mündlichen Verhandlung sind der Anfechtungswerber sowie die Behörde zu laden.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40147863","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 72","id":"NOR40166686","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
 **J. Bei Anklagen, mit denen die verfassungsmäßige Verantwortlichkeit der obersten Bundes- und Landesorgane für die durch ihre Amtstätigkeit erfolgten schuldhaften Rechtsverletzungen geltend gemacht wird (Art. 142 und 143 B-VG)**
 § 72. (1) Die von der Bundesversammlung, von dem Nationalrat oder von einem Landtag beschlossenen Anklagen werden beim Verfassungsgerichtshof durch Übermittlung einer beglaubigten Abschrift des Protokolls über die Sitzung erhoben, in der der Anklagebeschluss gefasst worden ist.
@@ -734,7 +734,7 @@ die Zuständigkeit abgelehnt haben (verneinender Kompetenzkonflikt), kann nur vo
 § 81. Auf das Verfahren über die gemäß den Art. 142 und 143 B-VG erhobenen Anklagen ist, soweit in diesem Gesetz nicht anderes bestimmt ist, die Strafprozeßordnung 1975 – StPO, BGBl. Nr. 631/1975, sinngemäß anzuwenden.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40166301","since":"2014-12-17","amended_by":"BGBl. I Nr. 92/2014"} -->
+<!-- {"label":"§ 82","id":"NOR40166687","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
 **K. Bei Beschwerden wegen Verletzung in verfassungsgesetzlich gewährleisteten Rechten oder Verletzung in Rechten wegen Anwendung einer gesetzwidrigen Verordnung, einer gesetzwidrigen Kundmachung über die Wiederverlautbarung eines Gesetzes (Staatsvertrages), eines verfassungswidrigen Gesetzes oder eines rechtswidrigen Staatsvertrages (Art. 144 B-VG)**
 § 82. (1) Die Frist zur Erhebung einer Beschwerde gegen ein Erkenntnis eines Verwaltungsgerichtes gemäß Art. 144 B-VG (Beschwerdefrist) beträgt sechs Wochen. Sie beginnt mit dem Tag der Zustellung des Erkenntnisses.
@@ -814,7 +814,7 @@ Es dürfen nur solche Handlungen vorgenommen oder Anordnungen und Entscheidungen
 (3) Gegen verfahrensleitende Beschlüsse ist eine abgesonderte Beschwerde nicht zulässig. Sie können erst in der Beschwerde gegen das die Rechtssache erledigende Erkenntnis angefochten werden.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40147878","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 89","id":"NOR40166688","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
 **L. Bei Meinungsverschiedenheiten über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit der Volksanwaltschaft oder eines Landesvolksanwalts regeln (Art. 148f und Art. 148i Abs. 1 und 2 B-VG)**
 § 89. (1) Bei Meinungsverschiedenheiten zwischen der Volksanwaltschaft und der Bundesregierung oder einem Bundesminister über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit der Volksanwaltschaft regeln, kann die Bundesregierung oder die Volksanwaltschaft den Antrag auf Entscheidung durch den Verfassungsgerichtshof stellen.
