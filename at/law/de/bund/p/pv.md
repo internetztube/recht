@@ -274,10 +274,10 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (3) Die Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 243/2014 tritt mit 1. Jänner 2015 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40143155","since":"2012-10-31","amended_by":"BGBl. II Nr. 358/2012"} -->
+<!-- {"label":"Anl. 1","id":"NOR40164913","since":"2015-01-01","amended_by":"BGBl. II Nr. 243/2014"} -->
 
 **Anlage 1**
-1.Stoffe und Zubereitungen des Anhanges III des Übereinkommens der Vereinten Nationen über Psychotrope Stoffe (§ 3 Abs. 1 Suchtmittelgesetz):
+**1. Stoffe und Zubereitungen des Anhanges III des Übereinkommens der Vereinten Nationen über Psychotrope Stoffe (§ 3 Abs. 1 Suchtmittelgesetz):**
 Amobarbital
 Butalbital
 Cathin; (+)-Norpseudoephedrin
@@ -287,7 +287,7 @@ Glutethimid
 Pentobarbital
 die Salze der unter 1. angeführten Stoffe, falls das Bestehen solcher Salze möglich ist sämtliche Zubereitungen der in diesem Anhang angeführten psychotropen Stoffe, wenn sie nicht, ohne am menschlichen oder tierischen Körper angewendet zu werden, ausschließlich diagnostischen oder analytischen Zwecken dienen und ihr Gehalt an einem oder mehreren dieser Verordnung unterliegenden psychotropen Stoffen jeweils den Prozentsatz von 0,01 nicht übersteigt
 * Verschreibung nur auf Suchtgiftrezept (§ 10 Abs. 3)
-2.Stoffe und Zubereitungen des Anhanges IV des Übereinkommens der Vereinten Nationen über Psychotrope Stoffe (§ 3 Abs. 1 Suchtmittelgesetz):
+**2. Stoffe und Zubereitungen des Anhanges IV des Übereinkommens der Vereinten Nationen über Psychotrope Stoffe (§ 3 Abs. 1 Suchtmittelgesetz):**
 Allobarbital
 Alprazolam
 Amfepramon
@@ -315,7 +315,6 @@ Fencamfamin
 Fenproporex
 Fludiazepam
 Flurazepam
-GHB
 Halazepam
 Haloxazolam
 Ketazolam
