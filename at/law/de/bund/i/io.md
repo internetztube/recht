@@ -2646,10 +2646,10 @@ ausgenommen sind die Wirkungen auf anhängige Rechtsstreitigkeiten gemäß § 23
 § 225. Für die Wirkungen eines Insolvenzverfahrens auf einen Vertrag, der zum Erwerb oder zur Nutzung einer unbeweglichen Sache berechtigt, ist ausschließlich das Recht des Staates maßgebend, in dessen Gebiet diese unbewegliche Sache gelegen ist.
 
 ## § 226
-<!-- {"label":"§ 226","id":"NOR40041870","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+<!-- {"label":"§ 226","id":"NOR40166909","since":"2015-01-01","amended_by":"BGBl. I Nr. 98/2014"} -->
 
 **Geregelte Märkte**
-§ 226. (1) Für die Wirkungen der Eröffnung eines Insolvenzverfahrens auf die Rechte und Pflichten der Teilnehmer an einem geregelten Markt und für Transaktionen im Rahmen eines geregelten Marktes im Sinne des Art. 1 Nr. 13 der Richtlinie 93/22/EWG ist das Recht des Staates maßgebend, das für den betreffenden Markt gilt bzw. das auf derartige Transaktionen anzuwenden ist. §§ 222 und 232 werden dadurch nicht berührt.
+§ 226. (1) Für die Wirkungen der Eröffnung eines Insolvenzverfahrens auf die Rechte und Pflichten der Teilnehmer an einem geregelten Markt und für Transaktionen im Rahmen eines geregelten Marktes im Sinne des Art. 4 Abs. 1 Nr. 21 der Richtlinie 2014/65/EU ist das Recht des Staates maßgebend, das für den betreffenden Markt gilt bzw. das auf derartige Transaktionen anzuwenden ist. §§ 222 und 232 werden dadurch nicht berührt.
 (2) Abs. 1 steht einer Nichtigkeit, Anfechtbarkeit oder relativen Unwirksamkeit nach § 221 Abs. 2 Z 13 von Zahlungen oder Transaktionen gemäß dem für den betreffenden Markt geltenden Recht nicht entgegen.
 
 ## § 227
@@ -2675,13 +2675,13 @@ ist § 221 Abs. 2 Z 13 nicht anzuwenden.
 (2) Hingegen stehen § 222 Abs. 1, §§ 223 und 224 der Geltendmachung der Nichtigkeit, Anfechtbarkeit oder relativen Unwirksamkeit einer Rechtshandlung nach § 221 Abs. 2 Z 13 nicht entgegen.
 
 ## § 230
-<!-- {"label":"§ 230","id":"NOR40041874","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+<!-- {"label":"§ 230","id":"NOR40166910","since":"2015-01-01","amended_by":"BGBl. I Nr. 98/2014"} -->
 
 **Schutz des Dritterwerbers**
 § 230. Verfügt der Schuldner durch eine nach Eröffnung des Insolvenzverfahrens vorgenommene Rechtshandlung gegen Entgelt über
 - 1. eine unbewegliche Sache oder
 - 2. ein Schiff oder ein Luftfahrzeug, das der Eintragung in ein öffentliches Register unterliegt, oder
-- 3. Wertpapiere oder andere in Abschnitt B des Anhangs der Richtlinie 93/22/EWG genannte Instrumente, deren Existenz oder Übertragung die Eintragung in ein gesetzlich vorgeschriebenes Register oder Konto oder bei einer zentralen Verwahrstelle voraussetzt,
+- 3. Wertpapiere oder andere Finanzinstrumente im Sinne des Art. 4 Abs. 1 Nr. 50 lit. b der Verordnung (EU) Nr. 575/2013 genannte Instrumente, deren Existenz oder Übertragung die Eintragung in ein gesetzlich vorgeschriebenes Register oder Konto oder bei einer zentralen Verwahrstelle voraussetzt,
 so richtet sich die Wirksamkeit dieser Rechtshandlung nach dem Recht des Staates, in dem diese unbewegliche Sache gelegen ist oder unter dessen Aufsicht das Register, das Konto oder die Verwahrstelle steht.
 
 ## § 231
@@ -2691,22 +2691,22 @@ so richtet sich die Wirksamkeit dieser Rechtshandlung nach dem Recht des Staates
 § 231. Für die Wirkungen des Insolvenzverfahrens auf einen anhängigen Rechtsstreit über eine Sache oder ein Recht der Masse ist das Recht des Staates maßgebend, in dem der Rechtsstreit anhängig ist.
 
 ## § 232
-<!-- {"label":"§ 232","id":"NOR40041876","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+<!-- {"label":"§ 232","id":"NOR40166911","since":"2015-01-01","amended_by":"BGBl. I Nr. 98/2014"} -->
 
 **Recht der gelegenen Sache**
-§ 232. Für die Ausübung von Eigentumsrechten oder anderen Rechten an den in Abschnitt B des Anhangs der Richtlinie 93/22/EG genannten Instrumenten, deren Existenz oder Übertragung ihre Eintragung in ein Register oder Konto oder bei einer zentralen Verwahrstelle voraussetzt, ist das Recht des Staates maßgebend, in dem sich das Register, das Konto bzw. die zentrale Verwahrstelle befindet, in dem bzw. bei der die betreffenden Rechte eingetragen wurden.
+§ 232. Für die Ausübung von Eigentumsrechten oder anderen Rechten an Finanzinstrumenten im Sinne des Art. 4 Abs. 1 Nr. 50 lit. b der Verordnung (EU) Nr. 575/2013, deren Existenz oder Übertragung ihre Eintragung in ein Register oder Konto oder bei einer zentralen Verwahrstelle voraussetzt, ist das Recht des Staates maßgebend, in dem sich das Register, das Konto bzw. die zentrale Verwahrstelle befindet, in dem bzw. bei der die betreffenden Rechte eingetragen wurden.
 
 ## § 233
-<!-- {"label":"§ 233","id":"NOR40041877","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+<!-- {"label":"§ 233","id":"NOR40166912","since":"2015-01-01","amended_by":"BGBl. I Nr. 98/2014"} -->
 
-**Aufrechnungs- und Schuldumwandlungsvereinbarungen**
-§ 233. Für Aufrechnungs- und Schuldumwandlungsvereinbarungen (“netting agreements”) ist ausschließlich das Recht maßgebend, das auf derartige Vereinbarungen anzuwenden ist.
+**Saldierungsvereinbarungen**
+§ 233. Für Saldierungsvereinbarungen gilt ausschließlich das Recht, das für den Vertrag über derartige Vereinbarungen maßgebend ist.
 
 ## § 234
-<!-- {"label":"§ 234","id":"NOR40041878","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+<!-- {"label":"§ 234","id":"NOR40166913","since":"2015-01-01","amended_by":"BGBl. I Nr. 98/2014"} -->
 
-**Pensionsgeschäfte (“Repurchase agreements”)**
-§ 234. Unbeschadet § 232 ist für Pensionsgeschäfte (“repurchase agreements”) ausschließlich das Recht maßgebend, das auf derartige Vereinbarungen anzuwenden ist.
+**Wertpapierpensionsgeschäfte**
+§ 234. Für Wertpapierpensionsgeschäfte gilt ausschließlich das Recht, das für den Vertrag über derartige Geschäfte maßgebend ist.
 
 ## § 235
 <!-- {"label":"§ 235","id":"NOR40041879","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
@@ -2782,14 +2782,14 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 82 bis 
 (2) Auf Antrag des ausländischen Insolvenzverwalters ist vom Handelsgericht Wien die Fortführung des Unternehmens öffentlich bekannt zu machen.
 
 ## § 243
-<!-- {"label":"§ 243","id":"NOR40121824","since":"2003-04-19","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 243","id":"NOR40166915","since":"2015-01-01","amended_by":"BGBl. I Nr. 98/2014"} -->
 
 **Drittes Hauptstück**
 **Sonderbestimmungen für Kreditinstitute und Versicherungsunternehmen**
 **Erster Abschnitt**
 **Grenzüberschreitende österreichische Insolvenzverfahren**
 **Anwendungsbereich**
-§ 243. (1) §§ 244 und 246 bis 251 sind auf Kreditinstitute, die in einem Vertragsstaat des Europäischen Wirtschaftsraums (EWR-Staat) gemäß Art. 4 bis 11 der Richtlinie 2000/12/EG, und Versicherungsunternehmen, die in einem EWR-Staat gemäß Art. 6 der Richtlinie 73/239/EWG oder Art. 4 der Richtlinie 2002/83/EG zugelassen wurden, anzuwenden.
+§ 243. (1) §§ 244 und 246 bis 251 sind auf Kreditinstitute, die in einem Vertragsstaat des Europäischen Wirtschaftsraums (EWR-Staat) gemäß Art. 4 bis 11 der Richtlinie 2000/12/EG, und Versicherungsunternehmen, die in einem EWR-Staat gemäß Art. 6 der Richtlinie 73/239/EWG oder Art. 4 der Richtlinie 2002/83/EG zugelassen wurden, anzuwenden. Unter den Begriff des Kreditinstitutes fallen auch die Wertpapierfirmen im Sinne von Art. 4 Abs. 1 Nr. 2 der Verordnung (EU) Nr. 575/2013 und deren in einem anderen Mitgliedstaat als ihrem Sitz-Mitgliedstaat errichteten Zweigstellen.
 (2) Auf Kreditinstitute und Versicherungsunternehmen mit Sitz außerhalb des EWR sind §§ 244 bis 251 dann anzuwenden, wenn in zumindest einem EWR-Staat eine Zweigstelle oder eine Zweigniederlassung besteht.
 
 ## § 244
