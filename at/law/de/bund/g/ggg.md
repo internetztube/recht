@@ -23,7 +23,7 @@ language_status: "official"
 (2) Die Gebühren sind entweder feste Gebühren oder Hundert(Tausend)satzgebühren. Als feste Gebühren gelten auch die mit einem bestimmten Betrag festgesetzten Pauschalgebühren. Die Gebühren für Abfragen aus öffentlichen Büchern, Urkundensammlungen sowie einsichtsfähigen Registern und anderen IT-Anwendungen aus dem Tarif sind so zu bemessen, dass sie wenigstens die laufenden Kosten sowie einen angemessenen Zuschlag zu den Wartungs-, Sicherungs- und Weiterentwicklungskosten decken.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40155719","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40167904","since":"2015-01-01","amended_by":"BGBl. I Nr. 19/2015"} -->
 
 **Entstehung der Gebührenpflicht**
 § 2. Der Anspruch des Bundes auf die Gebühr wird, soweit im folgenden nichts anderes bestimmt wird, begründet:
@@ -64,7 +64,7 @@ language_status: "official"
 (3) Die im Tarif „für jede Seite“ festgesetzte Gebühr ist im vollen Betrag zu bezahlen, auch wenn die Seite nur teilweise beschrieben ist. Unbeschriebene Seiten sind bei der Berechnung der Gebühr nicht zu berücksichtigen.
 
 ## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"NOR40155720","since":"2013-09-03","amended_by":"BGBl. I Nr. 190/2013"} -->
+<!-- {"label":"Art. 1 § 4","id":"NOR40167905","since":"2015-01-01","amended_by":"BGBl. I Nr. 19/2015"} -->
 
 **II. Art der Gebührenentrichtung**
 § 4. (1) Die Gebühren nach diesem Bundesgesetz und sonstige nach dem GEG einzubringende Beträge können durch Verwendung von Bankkarten mit Bankomatfunktion oder Kreditkarten, durch Einzahlung oder Überweisung auf das Konto des zuständigen Gerichts oder durch Bareinzahlung bei diesem Gericht entrichtet werden.
@@ -83,16 +83,8 @@ language_status: "official"
 (2) Nicht in vollen Euro bestehende Bemessungsgrundlagen sowie die Hundertsatz- und Tausendsatzgebühren sind auf den nächsthöheren Eurobetrag aufzurunden.
 (3) Wenn ein Betrag in anderer Währung als Euro die Grundlage für die Gebührenermittlung bildet, so ist der entsprechende Eurobetrag nach den für den Bereich der Verkehrsteuern vom Bundesminister für Finanzen verlautbarten Umrechnungswerten zu ermitteln.
 
-## Art. 1 § 6a
-<!-- {"label":"Art. 1 § 6a","id":"NOR40156507","since":"2013-10-01"} -->
-
-**Elektronische Einsicht**
-§ 6a. (1) Für die Inanspruchnahme automationsunterstützter Datenübermittlung ist bei einer Einsicht in Geschäftsbehelfe des Exekutionsverfahrens (§ 73a der Exekutionsordnung) eine Justizverwaltungsgebühr von 0,04 Cent je dem Einsichtnehmenden übermitteltem Zeichen, bei einer Einsicht in die Geschäftsregister der Verfahrensautomation Justiz eine Justizverwaltungsgebühr von 21 Cent je abgefragtem Geschäftsfall zu entrichten. Wird zur Einsicht eine Übermittlungsstelle in Anspruch genommen, so ist die Justizverwaltungsgebühr dem Gebührenschuldner von der Übermittlungsstelle (gemeinsam mit deren Kosten) in Rechnung zu stellen und dem Bund gutzuschreiben.
-(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 112/2011)
-(3) Die Einsicht in die Ediktsdatei sowie kurze Mitteilungen daraus (§ 89k Abs. 1, 3 und 4 GOG) sind gebührenfrei.
-
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"NOR40155721","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+<!-- {"label":"Art. 1 § 7","id":"NOR40163899","since":"2015-01-01","amended_by":"BGBl. I Nr. 69/2014"} -->
 
 **IV. Zahlungspflicht**
 § 7. (1) Zahlungspflichtig sind, soweit für die einzelnen Verfahrensarten nicht besondere Bestimmungen bestehen:
@@ -103,6 +95,7 @@ bei prätorischen Vergleichen (§ 433 ZPO) und Vereinbarungen nach § 55a Abs. 2
 - 2a. bei Eintragungen der Zugehörigkeit einer Genossenschaft zu einem Revisionsverband oder zu einer sonstigen Revisionseinrichtung oder der Befreiung einer Genossenschaft von der Verbandspflicht sowie der Durchführung der Revision, die betroffene Gesellschaft;
 - 2b. bei Eingaben und den die Eingaben vertretenden Protokollen, mit denen eine in Z 2a angeführte Eintragung begehrt wird, die betroffene Genossenschaft;
 - 3. bei Abschriften (Kopien, Ablichtungen, Auszügen und Ausdrucken), Amtsbestätigungen (Zeugnissen), Registerauskünften sowie Jahresabschlüssen und Schiffsregisterauszügen derjenige, der diese bestellt, veranlasst beziehungsweise selbst herstellt oder in dessen Interesse die Ausstellung erfolgt;
+- 3a. bei elektronischen Abfragen die mit dem Zugang beauftragten Übermittlungs- oder Verrechnungsstellen, die über Auftrag der Endnutzer Abfragen durchführen;
 - 4. bei anderen Amtshandlungen derjenige, der die Amtshandlung veranlaßt hat oder in dessen Interesse sie stattfindet;
 - 5. bei Bekanntmachung der freiwilligen Feilbietung in der Ediktsdatei (TP 14 Z 6) jener Notar, der die Bekanntmachung vornimmt;
 - 6. bei Veröffentlichungen von Rechtsträgern in der Ediktsdatei (TP 14 Z 12) der Rechtsträger sowie die vertretungsbefugten Organe.
@@ -257,11 +250,11 @@ bei prätorischen Vergleichen (§ 433 ZPO) und Vereinbarungen nach § 55a Abs. 2
 (5) Im Falle der Aufhebung oder Einstellung des Reorganisationsverfahrens (§§ 12 und 13 URG) ist der Unternehmer, der die Einleitung des Reorganisationsverfahrens beantragt hat (§ 1 Abs. 1 URG), zur Zahlung der Pauschalgebühr verpflichtet.
 
 ## Art. 1 § 23
-<!-- {"label":"Art. 1 § 23","id":"NOR40106532","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"Art. 1 § 23","id":"NOR40163897","since":"2015-01-01","amended_by":"BGBl. I Nr. 69/2014"} -->
 
 **II. Gebühren für Entscheidungen über Unterhaltsansprüche in außerstreitigen Verfahren**
 § 23. (1) Bemessungsgrundlage für den für die Vergangenheit zuerkannten Unterhaltsanspruch ist der zugesprochene Betrag. Für die Zuerkennung künftigen Unterhalts ist das Einfache der Jahresleistung als Bemessungsgrundlage anzunehmen; wird der Anspruch aber auf eine kürzere Zeit als ein Jahr zuerkannt, so dient der Gesamtbetrag der zugesprochenen Leistungen als Bemessungsgrundlage. Bei gemeinsamer Zuerkennung von künftigem und bereits fällig gewordenem Unterhalt sind der sich nach dem vorstehenden Satz ergebende Betrag für den künftigen Unterhalt und der für die Vergangenheit zugesprochene Betrag zusammenzurechnen.
-(2) Die Entscheidungsgebühr oder Vergleichsgebühr ist von demjenigen zu entrichten, dem die Unterhaltsleistung auferlegt wurde. Die Gebühr für Entscheidungen nach Tarifpost 7 lit. c ist von der Person zu tragen, in deren Interesse die Prüfung durch das Gericht erfolgt.
+(2) Die Entscheidungsgebühr oder Vergleichsgebühr sowie die Pauschalgebühr für Einwendungen nach § 35 Abs. 2 und § 36 Abs. 2 EO gegen Exekutionstitel in Unterhaltssachen und Unterhaltsvorschusssachen ist von demjenigen zu entrichten, dem die Unterhaltsleistung auferlegt wurde. Die Gebühr für Entscheidungen nach Tarifpost 7 lit. c ist von der Person zu tragen, in deren Interesse die Prüfung durch das Gericht erfolgt.
 (3) In den Fällen, in denen ein Unterhaltsherabsetzungsantrag auch nur zum Teil erfolglos geblieben ist, trifft die Zahlungspflicht den Antragsteller. Ist hingegen der Antragsteller mit seinem Begehren auf Unterhaltsherabsetzung zur Gänze durchgedrungen, entfällt eine Zahlungspflicht nach Tarifpost 7 lit. b.
 
 ## Art. 1 § 24
@@ -284,7 +277,7 @@ bei prätorischen Vergleichen (§ 433 ZPO) und Vereinbarungen nach § 55a Abs. 2
 (3) Die Zahlungspflicht für die Eintragungsgebühr erlischt, wenn die Grundbuchseintragung auf Grund eines Rekurses gegen den Bewilligungsbeschluß gelöscht wird. Bereits entrichtete Gerichtsgebühren sind zurückzuzahlen; bei teilweiser Löschung sind entrichtete Gerichtsgebühren verhältnismäßig zurückzuzahlen.
 
 ## Art. 1 § 26
-<!-- {"label":"Art. 1 § 26","id":"NOR40156508","since":"2013-10-01","amended_by":"BGBl. II Nr. 280/2013"} -->
+<!-- {"label":"Art. 1 § 26","id":"NOR40167908","since":"2015-01-01","amended_by":"BGBl. I Nr. 19/2015"} -->
 
 **Wertberechnung für die Eintragungsgebühr**
 § 26. (1) Die Eintragungsgebühr ist bei der Eintragung des Eigentumsrechts und des Baurechts – ausgenommen in den Fällen der Vormerkung – sowie bei der Anmerkung der Rechtfertigung der Vormerkung zum Erwerb des Eigentums und des Baurechts vom Wert des jeweils einzutragenden Rechts zu berechnen. Der Wert wird durch den Preis bestimmt, der im gewöhnlichen Geschäftsverkehr bei einer Veräußerung üblicherweise zu erzielen wäre.
@@ -360,7 +353,7 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 § 29a. Die Tarifpost 15 ist auch in Strafverfahren, die von Amts wegen zu verfolgende Straftaten zum Gegenstand haben, auf die bei Gericht, bei der Staatsanwaltschaft oder bei der Kriminalpolizei im Rahmen der Gewährung von Akteneinsicht hergestellten Abschriften, Ablichtungen, Kopien oder Ausdrucke anzuwenden; § 52 Abs. 2 und 3 StPO bleibt unberührt.
 
 ## Art. 1 § 30
-<!-- {"label":"Art. 1 § 30","id":"NOR40155723","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+<!-- {"label":"Art. 1 § 30","id":"NOR40167912","since":"2015-01-01","amended_by":"BGBl. I Nr. 19/2015"} -->
 
 **D. ÄNDERUNG DER GEBÜHRENPFLICHT. RÜCKZAHLUNG VON GEBÜHREN**
 § 30. (1) Ist in diesem Bundesgesetz nichts anderes bestimmt, erlischt die Gebührenpflicht, wenn sie durch eine nachfolgende Entscheidung berührt wird.
@@ -390,7 +383,7 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sind bei der Neufestsetzung der Gebühren zusätzlich zu den Änderungen nach Abs. 1 jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40163902","since":"2014-08-12","amended_by":"BGBl. I Nr. 69/2014"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40163900","since":"2015-01-01","amended_by":"BGBl. I Nr. 69/2014"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes.
