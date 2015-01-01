@@ -434,7 +434,7 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 | über | 280 000 Euro bis | 350 000 Euro | 10 220 Euro |
 | über | 350 000 Euro | 1,8% vom jeweiligen Beru- fungsinteresse zuzüglich 4 295 Euro |
 **Anmerkungen**
-1. Der Pauschalgebühr nach Tarifpost 2 unterliegen folgende Rechtsmittelverfahren: Berufungsverfahren, Verfahren über Rekurse gegen Endbeschlüsse in Besitzstörungsverfahren (§ 459 ZPO) , über Rekurse in Beweissicherungsverfahren und über Rekurse gegen Beschlüsse, mit denen über Nichtigkeitsbeschwerden gegen Erkenntnisse der Börsenschiedsgerichte (Artikel XXIII EGZPO) entschieden wird.
+1. Der Pauschalgebühr nach Tarifpost 2 unterliegen folgende Rechtsmittelverfahren: Berufungsverfahren, Verfahren über Rekurse gegen Endbeschlüsse in Besitzstörungsverfahren (§ 459 ZPO), über Rekurse in Beweissicherungsverfahren und über Rekurse gegen Beschlüsse, mit denen über Nichtigkeitsbeschwerden gegen Erkenntnisse der Börsenschiedsgerichte (Artikel XXIII EGZPO) entschieden wird.
 1a. Die Pauschalgebühr nach Tarifpost 2 ist auch für Verfahren zweiter Instanz über die Erlassung einstweiliger Verfügungen zu entrichten; in diesem Fall ermäßigt sich die Pauschalgebühr nach Tarifpost 2 auf die Hälfte. Für Verfahren zur Erlassung einstweiliger Verfügungen nach den §§ 382b, 382e und 382g EO fallen keine Gebühren nach Tarifpost 2 an.
 2. Neben den Pauschalgebühren nach Tarifpost 2 sind in Verfahren zweiter Instanz keine weiteren Gerichtsgebühren zu entrichten. In den Fällen, in denen eine Partei mehr als zwei Protokollabschriften begehrt, sind für die weiteren Protokollabschriften Gerichtsgebühren nach Tarifpost 15 zu entrichten.
 3. Die Pflicht zur Entrichtung der Pauschalgebühr nach Tarifpost 2 wird dadurch nicht berührt, daß eine im Verfahren zweiter Instanz ergangene Entscheidung aufgehoben oder abgeändert wird. Die Gebührenpflicht erlischt auch dann nicht, wenn über das Rechtsmittel nicht entschieden wird.
@@ -535,6 +535,7 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 5. Die Gebührenpflicht wird dadurch nicht berührt, daß die Entscheidung aufgehoben wird. Die Entscheidungsgebühr ist nur einmal zu entrichten; dies gilt auch dann, wenn infolge Aufhebung der Entscheidung eine neue Entscheidung gefällt wird.
 6. Wird ein rechtskräftig zuerkannter (verglichener) Unterhaltsbetrag später herabgesetzt oder aberkannt, so findet eine Rückzahlung der Gebühren für die Entscheidungen, mit denen der Unterhalt früher festgesetzt wurde, nicht statt.
 7. Neben den Entscheidungs- und Vergleichsgebühren nach Tarifpost 7 sind in Pflegschafts-, Sachwalterschafts- und Unterhaltssachen mit Ausnahme der in Anmerkung 3a zur Tarifpost 12 sowie der in Tarifpost 12a angeführten Gebühren keine weiteren Gerichtsgebühren zu entrichten. Tarifpost 12a ist auch auf Unterhaltsvorschusssachen anzuwenden.
+7a. Für Einwendungen nach den §§ 35 Abs. 2 und 36 Abs. 2 EO in Verfahren außer Streitsachen gegen Exekutionstitel in Unterhaltssachen und Unterhaltsvorschusssachen beträgt die Pauschalgebühr 102 Euro.
 8. Entscheidungen über die Bestätigung der Pflegschaftsrechnung nach der Tarifpost 7 lit. c Z 2 sind auf Antrag der Partei gebührenfrei, wenn aus der Pflegschaftsrechnung als einziges Vermögen Sparguthaben bis zu 4 414 Euro ersichtlich sind und die ausgewiesenen jährlichen Einkünfte (§§ 229, 276) 13 244 Euro nicht übersteigen.
 | Tarif-post | Gegenstand | Höhe der Gebühren |
 | 8 | B. Verlassenschaftsabhandlungen |
@@ -636,7 +637,7 @@ erworben werden.
 | 3. Geschäftsanschrift | 8,40 Euro |
 | 3a. Adresse der Internetseite eines Rechtsträgers | 8,40 Euro |
 | 3b. Umstand der Börsenotierung | 8,40 Euro |
-| 4. Kapital (auch Kapitalerhöhung und -herabsetzung) | 152 Euro |
+| 4. Kapital (auch Kapitalerhöhung und herabsetzung) | 152 Euro |
 | 5. Durchführung der Revision | 8,40 Euro |
 | 5a. Einreichung des Jahresabschlusses und des Konzernabschlusses | 20 Euro |
 | 6. Einbringung | 90 Euro |
@@ -854,7 +855,7 @@ Zu Z IV:
 | 4. (Anm.: aufgehoben durch BGBl. I Nr. 1/2013) |
 | 5. (Anm.: aufgehoben durch BGBl. I Nr. 59/2005) |
 | 6. für die Bekanntmachung der freiwilligen Feilbietung einer Liegenschaft, eines Superädifikats oder Baurechts (§§ 87a, 87b und 87e NO) in der Ediktsdatei | 117 Euro |
-| 7. für Veröffentlichungen in der Insolvenzverwalterliste (§ 15 des Insolvenzrechtseinführungsgesetzes) oder Zwangsverwalterliste (§ 107a EO) |
+| 7. für Veröffentlichungen in der Insolvenzverwalterliste (§ 269 Abs. 2 IO) oder Zwangsverwalterliste (§ 107a EO) |
 | a) für die Eintragung während des ersten Kalenderjahres ……… | 192 Euro |
 | b) für jede Verlängerung der Eintragung um ein Kalenderjahr … | 39 Euro |
 | 8. für Anträge auf Eintragung in die Liste der Mediatoren (§§ 8 und 11 Abs. 1 des Zivilrechts-Mediations-Gesetzes), sowie für Anträge auf Aufrechterhaltung dieser Eintragung (§ 13 Abs. 2 des Zivilrechts-Mediations-Gesetzes) | 308 Euro |
@@ -867,6 +868,7 @@ Zu Z IV:
 | 13. für Eingaben zur Ersteintragung von Lobbying-Unternehmen in das Lobbying-und Interessenvertretungs-Register Abteilung A1 | 630 Euro |
 | 14. für Eingaben zur Ersteintragung von Unternehmen in das Lobbying- und Interessenvertretungs-Register Abteilung B | 210 Euro |
 | 15. für Eingaben zur Ersteintragung in das Lobbying- und Interessenvertretungs-Register Abteilung C und D | 105 Euro |
+| 16. für die elektronische Einsicht in die Geschäftsregister der Verfahrensautomation Justiz je abgefragtem Geschäftsfall | 21 Cent |
 **Anmerkungen**
 1. Die in der Tarifpost 14 Z 2 und 11 angeführten Amtshandlungen werden erst vorgenommen, wenn die Gebühr hierfür beigebracht oder die Ermächtigung zum Gebühreneinzug erteilt ist.
 2. Die Gebühr nach Tarifpost 14 Z 2 ist nur einmal zu entrichten, auch wenn eine weitere Beglaubigung durch eine vorgesetzte Behörde erforderlich ist.
@@ -875,7 +877,8 @@ Zu Z IV:
 4. Für Rechtsmittel gegen Entscheidungen in Justizverwaltungsangelegenheiten ist keine Gebühr zu entrichten.
 5. Neben den Gebühren nach Tarifpost 14 sind keine weiteren Justizverwaltungsgebühren zu entrichten.
 6. Die Gebühr nach Tarifpost 14 Z 12 ist für die erste Veröffentlichung eines Rechtsträgers im Kalenderjahr zu entrichten. Bei jeder weiteren Veröffentlichung hat der Rechtsträger darauf hinzuweisen, dass in diesem Kalenderjahr bereits eine Veröffentlichung vorgenommen und dafür die Gebühr entrichtet wurde, und dabei die für die Zuordnung dieser Zahlung maßgeblichen Angaben anzuführen.
-7. (Anm.: aufgehoben durch BGBl. I Nr. 112/2011)
+7. Die Einsicht in die Ediktsdatei sowie kurze Mitteilungen daraus (§ 89k Abs. 1, 3 und 4 GOG) sind gebührenfrei.
+8. Wird zur Abfrage nach Tarifpost 14 Z 16 eine Übermittlungs- oder Verrechnungsstelle in Anspruch genommen, so kann diese dem Abfragenden einen vom Bundesminister für Justiz zu genehmigenden für die eigene Tätigkeit angemessenen Zuschlag zu den von ihr zu entrichtenden Pauschalgebühren in Rechnung stellen.
 **VII. Gemeinsame Bestimmungen zu I bis VI**
 | Tarif-post | Gegenstand | Maßstab für die Gebührenbemessung | Höhe der Gebühren |
 | 15 | Pauschalgebühren |
@@ -894,7 +897,7 @@ Zu Z IV:
   - g) Amtsbestätigungen, die in Pflegschafts- und Sachwalterschaftssachen sowie in Verlassenschaftssachen, in denen von Amts wegen keine Verlassenschaftsabhandlung stattfindet, ausgestellt werden.
 4. Für gerichtlich beglaubigte oder nicht beglaubigte Abschriften, die für einen bestimmten Zweck gebührenfrei erteilt werden, sind die Gebühren nachträglich zu entrichten, wenn die Abschrift zu einem anderen Zweck verwendet wird. Die Befreiung und ihr Grund sind auf der Abschrift zu vermerken. Dies gilt sinngemäß für Auszüge aus den öffentlichen Büchern und Registern.
 - 5. Wenn in Grundbuchsachen eine Urkundenabschrift für die Urkundensammlung herzustellen ist, ohne daß die Partei die Gebühr beigebracht hat, ist im Falle einer von Amts wegen stattfindenden Eintragung sowie in den Fällen, in denen eine Eintragung bei mehreren Grundbuchsgerichten erbeten wird (§ 90 letzter Satz GBG 1955) das Doppelte, wenn aber die Abschrift nur aus Anlaß des Einbindens der Urkundensammlung hergestellt werden muß, das Einfache der Gebühr nach Tarifpost 15 zu entrichten.
-6. Für unbeglaubigte Aktenabschriften oder -ablichtungen und sonstige Kopien sowie Ausdrucke ist eine Gebühr in Höhe von 63 Cent für jede Seite zu entrichten, werden sie von der Partei unter Inanspruchnahme gerichtlicher Infrastruktur zur Herstellung solcher Abschriften, Ablichtungen, Kopien oder Ausdrucke selbst angefertigt, eine Gebühr in Höhe von 32 Cent für jede Seite. Dies gilt für die einer Partei ausgestellte Kopie einer elektronischen Datei – unter der Voraussetzung, dass die Datei nicht auf Betreiben der Partei erstellt wurde – mit der Maßgabe, dass die Datei einer Seite gleichzuhalten ist.
+6. Für unbeglaubigte Aktenabschriften oder ablichtungen und sonstige Kopien sowie Ausdrucke ist eine Gebühr in Höhe von 63 Cent für jede Seite zu entrichten, werden sie von der Partei unter Inanspruchnahme gerichtlicher Infrastruktur zur Herstellung solcher Abschriften, Ablichtungen, Kopien oder Ausdrucke selbst angefertigt, eine Gebühr in Höhe von 32 Cent für jede Seite. Dies gilt für die einer Partei ausgestellte Kopie einer elektronischen Datei – unter der Voraussetzung, dass die Datei nicht auf Betreiben der Partei erstellt wurde – mit der Maßgabe, dass die Datei einer Seite gleichzuhalten ist.
 6a. Für Ausdrucke aus der Ediktsdatei, die im Weg der automationsunterstützten Datenverarbeitung bei Gericht hergestellt werden, betragen die Gerichtsgebühren 11,60 Euro.
 6b. Für die Ausstellung einer Apostille nach dem Bundesgesetz BGBl. Nr. 28/1968 ist eine Gebühr von 13,70 Euro zu entrichten.
 7. Sämtliche gebührenpflichtige Abschriften, Ausdrucke, Dateien und Vervielfältigungen sowie Amtsbestätigungen, Zeugnisse und Apostillen nach der Tarifpost 15 (einschließlich deren Anmerkungen) werden der Partei erst überlassen, wenn die Gebühr hierfür beigebracht oder die Ermächtigung zum Gebühreneinzug erteilt ist.
