@@ -44,7 +44,7 @@ language_status: "official"
 - 3. die Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 04.04.2011 S. 45.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40120826","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 2","id":"NOR40167811","since":"2015-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **ABSCHNITT II**
 **Umfang der Versicherung**
@@ -59,9 +59,9 @@ language_status: "official"
   - d) Tätigkeiten nach § 5 Abs. 5 lit. g des Landarbeitsgesetzes 1984,
 soweit diese neben einer die Pflichtversicherung begründenden Betriebsführung ausgeübt werden;
 - 1a. die GesellschafterInnen einer offenen Gesellschaft und die unbeschränkt haftenden GesellschafterInnen einer Kommanditgesellschaft, sofern die Führung eines land(forst)wirtschaftlichen Betriebes im Sinne des Landarbeitsgesetzes 1984 zum Unternehmensgegenstand der Gesellschaft zählt; Z 1 zweiter bis vierter Satz sind entsprechend anzuwenden;
-- 2. die Kinder, Enkel, Wahl- und Stiefkinder sowie die Schwiegerkinder einer in Z. 1 genannten Person, alle diese, wenn sie hauptberuflich in diesem Betrieb beschäftigt sind;
+- 2. die Kinder, Enkel, Wahl- und Stiefkinder sowie die Schwiegerkinder einer in Z. 1 genannten Person, alle diese, wenn sie hauptberuflich in diesem Betrieb beschäftigt sind (Abs. 7);
 - 3. der/die im land(forst)wirtschaftlichen Betrieb seiner Ehegattin/ihres Ehegatten oder seines eingetragenen Partners/ihrer eingetragenen Partnerin hauptberuflich beschäftigte Ehegatte/Ehegattin oder eingetragener Partner/eingetragene Partnerin, sofern keine Betriebsführung auf gemeinsame Rechnung und Gefahr der Eheleute oder eingetragenen PartnerInnen vorliegt und er/sie nicht auf Grund dieser Beschäftigung nach § 4 ASVG pflichtversichert ist;
-- 4. die (der) nach erfolgter Übergabe im land-(forst-)wirtschaftlichen Betrieb des Betriebsführers verbleibenden (verbleibende) Eltern(teil), Großeltern(teil), Wahl-, Stief- und Schwiegereltern(teil), wenn sie (er) hauptberuflich in diesem Betrieb beschäftigt sind (ist) und nicht bereits auf Grund dieser oder einer anderen Tätigkeit der Pflichtversicherung in der Pensionsversicherung nach diesem oder einem anderen Bundesgesetz unterliegen (unterliegt).
+- 4. die (der) nach erfolgter Übergabe im land-(forst-)wirtschaftlichen Betrieb des Betriebsführers verbleibenden (verbleibende) Eltern(teil), Großeltern(teil), Wahl-, Stief- und Schwiegereltern(teil), wenn sie (er) hauptberuflich in diesem Betrieb beschäftigt sind (ist) und nicht bereits auf Grund dieser oder einer anderen Tätigkeit der Pflichtversicherung in der Pensionsversicherung nach diesem oder einem anderen Bundesgesetz unterliegen (unterliegt); für Zwecke der Sozialversicherung nach diesem Bundesgesetz bleibt das Verhältnis der Schwägerschaft auch nach dem Tod jener Person, die dieses Verhältnis begründet hat, bestehen.
 (2) Die Pflichtversicherung besteht für die im Abs. 1 Z 1 genannten Personen nur, wenn der nach dem Bewertungsgesetz 1955 festgestellte Einheitswert des land(forst)wirtschaftlichen Betriebes den Betrag von 1 500 € erreicht oder übersteigt. Handelt es sich jedoch um einen land(forst)wirtschaftlichen Betrieb, dessen Einheitswert den Betrag von 1 500 € nicht erreicht oder für den von den Finanzbehörden ein Einheitswert des land(forst)wirtschaftlichen Vermögens gemäß den §§ 29 bis 50 BewG 1955 nicht festgestellt wird, so besteht die Pflichtversicherung für die betreffenden Personen, vorausgesetzt, dass sie aus dem Ertrag des Betriebes überwiegend ihren Lebensunterhalt bestreiten. § 23 Abs. 3 und 5 ist entsprechend anzuwenden. Für die Pflichtversicherung der in den §§ 2a und 2b angeführten Eheleute oder eingetragenen PartnerInnen ist jeweils der gesamte Einheitswert des Betriebes maßgeblich.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 139/1997)
 (4) Die Pflichtversicherung besteht
@@ -70,10 +70,15 @@ soweit diese neben einer die Pflichtversicherung begründenden Betriebsführung 
 genannten Personen nur, wenn sie das 15. Lebensjahr vollendet haben.
 (5) Im Falle des Todes einer gemäß Abs. 1 Z. 1 pflichtversicherten Person gelten für die Dauer des Verlassenschaftsverfahrens
 - 1. in der Kranken- und Pensionsversicherung
-  - a) die im Zeitpunkt des Todes im Sinne des Abs. 1 Z 2 oder Z 3 vorhandenen Pflichtversicherten weiter als nach dieser Bestimmung pflichtversichert;
-  - b) Personen, bei denen die Voraussetzungen für die Pflichtversicherung gemäß Abs. 1 Z 2 oder Z 3 erst während des Verlassenschaftsverfahrens eintreten, als nach dieser Bestimmung pflichtversichert, und zwar ab Erfüllung der Voraussetzungen hiefür;
+  - a) die im Zeitpunkt des Todes im Sinne des Abs. 1 Z 2, 3 oder 4 vorhandenen Pflichtversicherten weiter als nach dieser Bestimmung pflichtversichert;
+  - b) Personen, bei denen die Voraussetzungen für die Pflichtversicherung gemäß Abs. 1 Z 2, 3 oder 4 erst während des Verlassenschaftsverfahrens eintreten, als nach dieser Bestimmung pflichtversichert, und zwar ab Erfüllung der Voraussetzungen hiefür;
 - 2. in der Krankenversicherung überdies die im Zeitpunkt des Todes vorhandenen Angehörigen im Sinne des § 78 als gemäß Abs. 1 Z. 1 pflichtversichert.
 (6) Soweit es sich nicht um einen Pflichtversicherten im Sinne der Abs. 1 bis 5 handelt, stehen diesen in der Krankenversicherung bzw. Pensionsversicherung Pflichtversicherten Personen gleich, denen im Rahmen beruflicher Maßnahmen der Rehabilitation gemäß § 153 berufliche Ausbildung gewährt wird, wenn die Ausbildung nicht auf Grund eines Dienst- oder Lehrverhältnisses erfolgt.
+(7) Ob eine Beschäftigung hauptberuflich ausgeübt wird, hängt von ihrem wirtschaftlichen und zeitlichen Umfang ab; sie wird als hauptberuflich ausgeübt vermutet, wenn sie
+- 1. der Bestreitung des Lebensunterhaltes dient oder
+- 2. länger als 20 Stunden pro Woche erfolgt oder
+- 3. mehr Zeitaufwand erfordert als eine weitere gleichzeitig ausgeübte Beschäftigung.
+Für die Dauer einer Schul- oder Berufsausbildung – mit Ausnahme einer land(forst)wirtschaftlichen Heimpraxis und Heimlehre – ist die Hauptberuflichkeit jedenfalls ausgeschlossen.
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR40114605","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
@@ -245,12 +250,17 @@ sowie Personen, die aus der Versicherung gemäß lit. a einen bescheidmäßig zu
 (3) Die Dauer der Selbstversicherung darf die in § 107 Abs. 7 jeweils angegebenen Höchstgrenzen für die Berücksichtigung als Ersatzzeiten nicht überschreiten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40114610","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 11","id":"NOR40167812","since":"2015-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Selbstversicherung in der Unfallversicherung**
 § 11. (1) In der Unfallversicherung können der Selbstversicherung beitreten:
 - 1. selbständig Erwerbstätige in der Land- und Forstwirtschaft, wenn der Sitz ihres Betriebes im Inland ist,
-- 2. mit Zustimmung des/der selbständig Erwerbstätigen dessen/deren Ehegatte/Ehegattin oder dessen/deren eingetragene Partner/Partnerin, Kinder, Enkel, Wahl-, Stief- und Schwiegerkinder sowie die Eltern, Großeltern, Wahl-, Stief- und Schwiegereltern, wenn diese in seinem/ihrem Betrieb tätig sind.
+- 2. mit Zustimmung einer selbständig erwerbstätigen, nach Z 1 oder § 3 unfallversicherten Person die in ihrem Betrieb unentgeltlich tätigen Personen, wenn es sich dabei handelt
+  - a) um ihren Ehegatten/ihre Ehegattin oder ihren eingetragenen Partner/ihre eingetragene Partnerin, ihre Kinder, Enkel, Wahl-, Stief- oder Schwiegerkinder, ihre Eltern, Großeltern, Wahl-, Stief- oder Schwiegereltern oder ihre Geschwister,
+  - b) um Personen, für die ein Anspruch auf Leistungen der Krankenversicherung nach § 78 Abs. 2 Z 6 in Verbindung mit Abs. 10 oder nach § 78 Abs. 6a oder Abs. 6b oder Abs. 7 besteht.
+(1a) Den Personen nach Abs. 1 Z 2 sind Personen für die Zeit ihrer Lebensgemeinschaft gleichgestellt, wenn sie diese führen
+- 1. mit dem Betriebsführer/der Betriebsführerin oder einem seiner/ihrer Kinder oder
+- 2. mit einer anderen nach § 3 Abs. 1 Z 2 unfallversicherten Person, ausgenommen Geschwister, bei gleichzeitiger Hausgemeinschaft mit dem Betriebsführer/der Betriebsführerin.
 (2) Die Selbstversicherung gemäß Abs. 1 beginnt mit dem auf den Beitritt folgenden Tag.
 (3) Die Selbstversicherung endet
 - 1. mit dem Wegfall ihrer Voraussetzungen;
@@ -394,7 +404,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 aufzubringen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40146704","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
+<!-- {"label":"§ 23","id":"NOR40168001","since":"2015-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Beitragsgrundlage**
 § 23. (1) Grundlage für die Bemessung der Beiträge in der Kranken- und Pensionsversicherung ist für die gemäß § 2 Abs. 1 Z 1 und 1a Pflichtversicherten nach Maßgabe der folgenden Bestimmungen
@@ -402,7 +412,7 @@ aufzubringen.
 - 2. bei einem land(forst)wirtschaftlichen Betrieb, für den ein Einheitswert des land(forst)wirtschaftlichen Vermögens gemäß den §§ 29 bis 50 BewG 1955 nicht festgestellt wird, die gemäß Abs. 4 ermittelte Beitragsgrundlage,
 - 3. bei Ausübung von betrieblichen Tätigkeiten nach § 2 Abs. 1 Z 1 letzter Satz die nach Abs. 4b ermittelte Beitragsgrundlage, wenn ein Antrag nach Abs. 1b vorliegt, die nach den Abs. 4c bis 4e ermittelte Beitragsgrundlage. Werden diese Tätigkeiten im Falle einer Beitragsgrundlagenoption nach Abs. 1a ausgeübt, so ist für solche betrieblichen Tätigkeiten die Beitragsgrundlage nach den Abs. 4 und 4a zu ermitteln,
 - 4. bei Gesellschaftern und Gesellschafterinnen einer offenen Gesellschaft und bei unbeschränkt haftenden Gesellschaftern und Gesellschafterinnen einer Kommanditgesellschaft die nach Abs. 4 oder Abs. 4a Z 1 ermittelte Beitragsgrundlage.
-Treffen mehrere dieser Beitragsgrundlagen zusammen, so ist deren Summe für die Ermittlung der Beitragsgrundlage des Pflichtversicherten maßgebend (monatliche Beitragsgrundlage).
+Treffen mehrere dieser Beitragsgrundlagen zusammen, so ist deren Summe – unter der Voraussetzung der Identität der beitragsschuldenden Person – für die Ermittlung der Beitragsgrundlage der Pflichtversicherung maßgebend (monatliche Beitragsgrundlage).
 (1a) Wird bei einem land(forst)wirtschaftlichen Betrieb ein Einheitswert des land(forst)wirtschaftlichen Vermögens nach den §§ 29 bis 50 BewG 1955 festgestellt, so kann der Betriebsführer (§ 2 Abs. 1 Z 1) beantragen, dass an Stelle des Versicherungswertes (Abs. 2) als Beitragsgrundlage die im Einkommensteuerbescheid ausgewiesenen Einkünfte heranzuziehen sind (Beitragsgrundlagenoption). Der Antrag ist bis zum 30. April des dem Beitragsjahr folgenden Jahres zu stellen, ab dem die Beitragsgrundlagenoption wirksam werden soll. Ein solcher Antrag kann nur widerrufen werden, wenn eine Änderung in der Führung des land(forst)wirtschaftlichen Betriebes eintritt. Der Widerruf ist bis längstens 30. April des der Änderung folgenden Beitragsjahres zu stellen. Führen mehrere Personen ein und denselben land(forst)wirtschaftlichen Betrieb auf gemeinsame Rechnung und Gefahr, bedarf der Optionsantrag der Zustimmung aller Betriebsführer.
 (1b) Werden Einkünfte auf Grund von betrieblichen Tätigkeiten nach § 2 Abs. 1 Z 1 letzter Satz erzielt, so sind auf Antrag des Betriebsführers (§ 2 Abs. 1 Z 1) für mindestens ein Beitragsjahr an Stelle der Beitragsgrundlage nach Abs. 4b als Beitragsgrundlage die im Einkommensteuerbescheid enthaltenen Einkünfte heranzuziehen. Der Antrag ist bis zum 30. April des dem Beitragsjahr folgenden Jahres zu stellen, ab dem diese Beitragsgrundlage wirksam werden soll. Der Widerruf eines solchen Antrages ist bis zum 30. April des dem Beitragsjahr folgenden Jahres zu stellen, ab dem er wirksam werden soll. Führen mehrere Personen ein und denselben land(forst)land(forst)wirtschaftlichen Betrieb auf gemeinsame Rechnung und Gefahr, bedürfen sowohl der Antrag als auch der Widerruf der Zustimmung aller Betriebsführer.
 (2) Der Versicherungswert ist ein Hundertsatz des Einheitswertes des land(forst)wirtschaftlichen Betriebes. Hiebei ist von dem zuletzt im Sinne des § 25 des Bewertungsgesetzes festgestellten Einheitswert des land(forst)wirtschaftlichen Betriebes auszugehen. Der Versicherungswert ist jeweils zum 1. Jänner eines jeden Kalenderjahres neu festzustellen und auf Cent zu runden.
@@ -418,7 +428,7 @@ von 21 900 € bis 29 000 € 5,00291
 von 29 100 € bis 36 300 € 3,70588
 von 36 400 € bis 43 600 € 2,77940
 ab 43 700 € 2,13087. (Anm. 1)
-Diese Hundertsätze sind mit Wirksamkeit ab 1. Jänner eines jeden Jahres, mit Ausnahme der Jahre 2000 und 2001, unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) mit der Maßgabe zu vervielfachen, daß die sich ergebenden Hundertsätze auf fünf Dezimalstellen zu runden sind. Die sich hienach ergebenden Hundertsätze sind durch Verordnung des Bundesministers für soziale Verwaltung festzustellen.
+Diese Hundertsätze sind mit Wirksamkeit ab 1. Jänner eines jeden Jahres, mit Ausnahme der Jahre 2000 und 2001, unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) mit der Maßgabe zu vervielfachen, daß die sich ergebenden Hundertsätze auf fünf Dezimalstellen zu runden sind.
 (3) Bei Bildung des Versicherungswertes gemäß Abs. 2 sind in den nachstehenden Fällen folgende Werte als Einheitswerte zugrunde zu legen:
 - a) wenn der Pflichtversicherte mehrere land(forst)wirtschaftliche Betriebe führt, die Summe der Einheitswerte aller Betriebe;
 - b) wenn der Pflichtversicherte Miteigentümer eines auf gemeinsame Rechnung und Gefahr geführten land(forst)wirtschaftlichen Betriebes ist, der im Verhältnis seines Eigentumsanteiles geteilte Einheitswert;
@@ -462,6 +472,7 @@ Liegt für eine der in den Z 1 bis 4 genannten Personen ein rechtsgültiger Antr
 - a) für die gemäß § 2 Abs. 1 Z 1 und 1a und § 2 Abs. 1 Z 3 Pflichtversicherten der gemäß § 48 und § 53a des Gewerblichen Sozialversicherungsgesetzes jeweils festgesetzte Betrag;
 - b) für die gemäß § 2 Abs. 1 Z 2 Pflichtversicherten ein Drittel des in lit. a genannten Betrages, gerundet auf Cent;
 - c) für die gemäß § 2 Abs. 1 Z 4 Pflichtversicherten die Hälfte des in lit. a genannten Betrages, gerundet auf Cent.
+Weist eine nach § 2 Abs. 1 Z 2 oder 3 pflichtversicherte Person auch Beitragsgrundlagen aus einer oder mehreren die Pflichtversicherung nach § 2 Abs. 1 Z 1 oder 1a begründenden Erwerbstätigkeiten auf, so ist bei der Bemessung der Beiträge die Höchstbeitragsgrundlage für das Beschäftigungsverhältnis (§ 2 Abs. 1 Z 2 oder 3) sowie für die Erwerbstätigkeit(en) nach § 2 Abs. 1 Z 1 oder 1a gesondert in Ansatz zu bringen.
 (10) Die Beitragsgrundlage beträgt mindestens
 - a) für die nach § 2 Abs. 1 Z 1 und 1a oder 3 Pflichtversicherten mit Ausnahme der in lit. c genannten Versicherten monatlich
   - aa) in der Pensionsversicherung den Betrag nach § 5 Abs. 2 Z 2 ASVG (Mindestbeitragsgrundlage),
@@ -474,15 +485,14 @@ An die Stelle der in den sublit. aa und ba genannten Beträge treten ab 1. Jänn
 - c) für die gemäß §§ 2a Abs. 1 und 2b Abs. 1 gemeinsam mit ihrem/ihrer Ehegatten/Ehegattin oder ihrem/ihrer eingetragene PartnerIn Pflichtversicherten in der Pensionsversicherung und Krankenversicherung jeweils die Hälfte des in lit. a genannten Betrages gerundet auf Cent;
 - d) für die gemäß §§ 2a Abs. 2 und 2b Abs. 2 gemeinsam als Ehegatten oder eingetragene PartnerInnen auf Grund einer Beschäftigung im selben land(forst)wirtschaftlichen Betrieb Pflichtversicherten in der Pensionsversicherung und Krankenversicherung jeweils die Hälfte des in lit. b genannten Betrages gerundet auf Cent;
 - e) für die gemäß § 2 Abs. 1 Z 4 Pflichtversicherten die Hälfte des in lit. a genannten Betrages, gerundet auf Cent (Mindestbeitragsgrundlage).
+Weist eine pflichtversicherte Person mit Beitragsgrundlagenoption nach Abs. 1a weitere Beitragsgrundlagen im Sinne des Abs. 1 auf, so ist die höhere der in Betracht kommenden Mindestbeitragsgrundlagen maßgeblich. Besteht für einen Beitragsmonat Pflichtversicherung nach § 2 Abs. 1 Z 1 oder 1a und nach § 2 Abs. 1 Z 2 oder 3, so ist die Mindestbeitragsgrundlage für die Pflichtversicherung nach § 2 Abs. 1 Z 1 oder 1a und für das Beschäftigungsverhältnis nach § 2 Abs. 1 Z 2 oder 3 gesondert in Ansatz zu bringen.
 (10a) Für Einkünfte auf Grund von betrieblichen Tätigkeiten nach § 2 Abs. 1 Z 1 letzter Satz, für die die Beitragsgrundlage nach den Abs. 4c bis 4e zu bilden ist, ist der jeweiligen Beitragsgrundlage nach § 23 Abs. 1 Z 1 oder 2 mindestens ein Betrag von 556,45 € (Anm. 2) monatlich hinzuzurechnen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag.
 (11) Als Beitragsmonat gilt jeweils der Kalendermonat, für den Beiträge zu entrichten sind.
 (12) Die vorläufigen Beitragsgrundlagen nach den Abs. 4a und 4d, die zum Stichtag (§ 104 Abs. 2) noch nicht nachbemessen sind, gelten als endgültig.
 (______________________
-Anm. 1: zu den Prozentsätzen vgl. BGBl. II Nr. 392/2012 und BGBl. II Nr. 498/2013
-Anm. 2: gemäß BGBl. II Nr. 441/2012 für 2013: 713,77 €
-gemäß BGBl. II Nr. 434/2013 für 2014: 729,47 €
-Anm. 3: für 2013: 1 341,25 €
-für 2014: 1 370,76 €)
+Anm. 1: zu den Prozentsätzen vgl. BGBl. II Nr. 289/2014
+Anm. 2: gemäß BGBl. II Nr. 288/2014 für 2015: 749,17 €
+Anm. 3: für 2015: 1 407,77 €)
 
 ## § 23a
 <!-- {"label":"§ 23a","id":"NOR40135017","since":"2011-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
@@ -722,10 +732,10 @@ gemäß BGBl. II Nr. 348/2019 für 2020: 19,08 €)
 (4) Ergibt sich nach Feststellung der endgültigen Differenzbeitragsgrundlage nach Abs. 3, dass noch Beiträge zur Krankenversicherung nach diesem Bundesgesetz zu entrichten sind, so sind diese Beiträge mit dem Ablauf des auf die Vorschreibung folgenden Monates fällig. Übersteigt die vorläufige Differenzbeitragsgrundlage die endgültige Differenzbeitragsgrundlage, so sind die auf diesen Differenzbetrag entfallenden Beitragsteile dem/der Versicherten zu vergüten.
 
 ## § 33c
-<!-- {"label":"§ 33c","id":"NOR40071171","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 33c","id":"NOR40167814","since":"2015-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Erstattung von Beiträgen in der Krankenversicherung**
-§ 33c. (1) Überschreitet bei in der Krankenversicherung Pflichtversicherten nach diesem oder einem anderen Bundesgesetz in einem Kalenderjahr die Summe aller Beitragsgrundlagen der Pflichtversicherung und beitragspflichtigen Pensionen, einschließlich der Sonderzahlungen, die Summe der monatlichen Höchstbeitragsgrundlagen gemäß § 48 für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung (Abs. 2), wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, so ist der Beitrag zur Krankenversicherung, der auf den Überschreitungsbetrag entfällt, dem Versicherten vom leistungszuständigen Versicherungsträger mit 4%, soweit jedoch ein Zusatzbeitrag nach § 24b geleistet wurde, mit 7,4% zu erstatten.
+§ 33c. (1) Überschreitet bei in der Krankenversicherung Pflichtversicherten nach diesem oder einem anderen Bundesgesetz in einem Kalenderjahr die Summe aller Beitragsgrundlagen der Pflichtversicherung und beitragspflichtigen Pensionen, einschließlich der Sonderzahlungen, die Summe der monatlichen Höchstbeitragsgrundlagen gemäß § 48 für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung (Abs. 2), wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, so ist der Beitrag zur Krankenversicherung, der auf den Überschreitungsbetrag entfällt, dem Versicherten vom leistungszuständigen Versicherungsträger mit 4%, soweit jedoch ein Zusatzbeitrag nach § 24b geleistet wurde, mit 7,4% zu erstatten, vorausgesetzt, die versicherte Person war nach diesem Bundesgesetz zur Beitragszahlung verpflichtet.
 (2) Als Monate der Pflichtversicherung in der Krankenversicherung gemäß Abs. 1 sind alle Kalendermonate zu zählen, in denen der (die) Versicherte zumindest für einen Tag in der Krankenversicherung pflichtversichert war.
 (3) Der (die) Versicherte kann bei sonstigem Ausschluß bis zum Ablauf des dem Beitragsjahr drittfolgenden Kalenderjahres für die im Beitragsjahr fällig gewordenen Beiträge bei der Sozialversicherungsanstalt der Bauern den Antrag auf Erstattung stellen. Ein Antrag kann auch für die folgenden Beitragsjahre gestellt werden.
 (4) Der dem/der Versicherten zu erstattende Betrag ist nach dem Verhältnis der Summen aller Beitragsgrundlagen der Pflichtversicherung und beitragspflichtigen Pensionen (einschließlich der Sonderzahlungen) nach diesem Bundesgesetz, dem ASVG, GSVG und B KUVG aufzuteilen. Die Sozialversicherungsanstalt der Bauern hat Anspruch auf Ersatz des Anteils des Krankenversicherungsträgers nach dem ASVG, der Sozialversicherungsanstalt der gewerblichen Wirtschaft und der Versicherungsanstalt öffentlich Bediensteter.
@@ -806,12 +816,13 @@ Bei der Festsetzung des Beitragszuschlages hat der Versicherungsträger insbeson
 (4) Sind fällige Beiträge durch eine grundbücherliche Eintragung gesichert, so kann innerhalb von 30 Jahren nach erfolgter Eintragung gegen die Geltendmachung des dadurch erworbenen Pfandrechtes die seither eingetretene Verjährung des Rechtes auf Einforderung der Beiträge nicht geltend gemacht werden.
 
 ## § 39a
-<!-- {"label":"§ 39a","id":"NOR40110653","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 39a","id":"NOR40167815","since":"2015-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Nachentrichtung verjährter Beiträge zur Pensionsversicherung**
-§ 39a. (1) Beiträge zur Pensionsversicherung, die nach § 39 bereits verjährt sind, können auf Antrag der versicherten Person von dieser nachentrichtet werden, von Pflichtversicherten nach § 2 Abs. 1 Z 1 jedoch nur soweit nicht Beiträge im Sinne des § 33 rückständig sind. Der Antrag ist bis längstens zum Stichtag (§ 104 Abs. 2) beim Versicherungsträger zu stellen, der das Vorliegen der Zeiten der Pflichtversicherung festzustellen und die nachzuentrichtenden Beiträge vorzuschreiben hat. BeitragsschuldnerIn ist die versicherte Person.
-(2) Die nach Abs. 1 vorzuschreibenden Beiträge sind für den Zeitraum ab der ursprünglichen Fälligkeit bis zur Vorschreibung zu vervielfachen, und zwar mit dem Produkt der Aufwertungszahlen nach Anlage 2 zum APG; ab dem Jahr 2006 ist die Reihe dieser Aufwertungszahlen um die Aufwertungszahlen nach § 45 zu ergänzen.
-(3) Alle für die Entrichtung von Beiträgen geltenden Bestimmungen gelten auch für die Nachentrichtung verjährter Beiträge, soweit in den Abs. 1 und 2 nichts anderes bestimmt ist; Einbringungsmaßnahmen bei Nichtzahlung der verjährten Beiträge sind ausgeschlossen.
+§ 39a. (1) Beiträge zur Pensionsversicherung, die nach § 39 bereits verjährt sind, können nach Maßgabe des Abs. 2 auf Antrag der versicherten Person von dieser nachentrichtet werden, von Pflichtversicherten nach § 2 Abs. 1 Z 1 jedoch nur soweit nicht Beiträge im Sinne des § 33 rückständig sind. Der Antrag ist bis längstens zum Stichtag (§ 104 Abs. 2) beim Versicherungsträger zu stellen, der das Vorliegen der Zeiten der Pflichtversicherung festzustellen und die nachzuentrichtenden Beiträge vorzuschreiben hat. BeitragsschuldnerIn ist die versicherte Person.
+(2) Die Nachentrichtung für Zeiten einer Pflichtversicherung als hauptberuflich beschäftigtes Kind, Enkel-, Wahl-, Stief- oder Schwiegerkind in einem land- oder forstwirtschaftlichen oder gleichgestellten Betrieb (§ 27 Abs. 2 ASVG) ist ausgeschlossen, wenn sich diese Zeiten mit Zeiten einer Schul- oder Berufsausbildung decken, die ab dem 1. Jänner 1971 oder später als Ersatzzeiten gegolten haben. Dies gilt nicht, wenn die versicherte Person nachweist, dass ihre persönliche Mitarbeit wegen außergewöhnlicher Umstände zur Aufrechterhaltung des Betriebes während der laufenden Betriebsführung durch die gesetzlich meldepflichtige Person unerlässlich war.
+(3) Die nach Abs. 1 vorzuschreibenden Beiträge sind für den Zeitraum ab der ursprünglichen Fälligkeit bis zur Vorschreibung zu vervielfachen, und zwar mit dem Produkt der Aufwertungszahlen nach Anlage 2 zum APG; ab dem Jahr 2006 ist die Reihe dieser Aufwertungszahlen um die Aufwertungszahlen nach § 45 zu ergänzen.
+(4) Alle für die Entrichtung von Beiträgen geltenden Bestimmungen gelten auch für die Nachentrichtung verjährter Beiträge, soweit in den Abs. 1 und 2 nichts anderes bestimmt ist; Einbringungsmaßnahmen bei Nichtzahlung der verjährten Beiträge sind ausgeschlossen.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40120834","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
@@ -955,16 +966,16 @@ mit dem Anpassungsfaktor (§ 45) zu vervielfachen. Lit. b ist nicht anzuwenden, 
 (3) Das Erfordernis eines rechtskräftigen Strafurteils entfällt, wenn ein solches wegen des Todes, der Abwesenheit oder eines anderen, in der betreffenden Person liegenden Grundes nicht gefällt werden kann.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40120836","since":"2010-09-01","amended_by":"BGBl. I Nr. 64/2010"} -->
+<!-- {"label":"§ 54","id":"NOR40167816","since":"2015-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Ruhen der Leistungsansprüche bei Haft und Auslandsaufenthalt**
 § 54. (1) Die Leistungsansprüche ruhen
 - 1. in der Kranken-, Unfall- und Pensionsversicherung, solange der Anspruchsberechtigte oder sein Angehöriger (§ 78), für den die Leistung gewährt wird, eine Freiheitsstrafe verbüßt oder in den Fällen der §§ 21 Abs. 2, 22 und 23 des Strafgesetzbuches in einer der dort genannten Anstalten angehalten wird;
 - 2. in der Krankenversicherung überdies für die Dauer der Untersuchungshaft;
-- 3. in der Unfall- und Pensionsversicherung hinsichtlich der Geldleistungen, solange sich der Anspruchsberechtigte im Ausland aufhält.
-(2) Das Ruhen von Renten(Pensions)ansprüchen gemäß Abs. 1 tritt nicht ein, wenn die Freiheitsstrafe oder die Anhaltung nicht länger als einen Monat währt oder der Auslandsaufenthalt in einem Kalenderjahr nicht zwei Monate überschreitet.
+- 3. in der Unfallversicherung hinsichtlich der Geldleistungen mit Ausnahme der Betriebsrenten (§§ 149d bis 149f und 149l) und der Hinterbliebenenrenten (§§ 149o bis 149t), solange sich die anspruchsberechtigte Person im Ausland aufhält.
+(2) Das Ruhen von Renten(Pensions)ansprüchen gemäß Abs. 1 tritt nicht ein, wenn die Freiheitsstrafe oder die Anhaltung nicht länger als einen Monat währt.
 (2a) Das Ruhen von Leistungsansprüchen tritt ferner in den Fällen des Abs. 1 Z 1 und 2 nicht ein, wenn die Freiheitsstrafe durch Anhaltung im elektronisch überwachten Hausarrest nach dem Fünften Abschnitt des Strafvollzugsgesetzes oder die Untersuchungshaft durch Hausarrest nach § 173a der Strafprozessordnung 1975 vollzogen wird.
-(3) Das Ruhen von Renten(Pensions)ansprüchen tritt ferner im Falle des Abs. 1 Z. 3 nicht ein,
+(3) Das Ruhen von Leistungsansprüchen tritt ferner im Falle des Abs. 1 Z. 3 nicht ein,
 - 1. wenn durch ein zwischenstaatliches Übereinkommen oder durch eine Verordnung, die der Zustimmung des Hauptausschusses des Nationalrates bedarf, zur Wahrung der Gegenseitigkeit anderes bestimmt wird;
 - 2. wenn der Versicherungsträger dem Anspruchsberechtigten die Zustimmung zum Auslandsaufenthalt erteilt;
 - 3. wenn der Berechtigte in der Zeit vom 4. März 1933 bis 9. Mai 1945 aus politischen oder religiösen Gründen oder aus Gründen der Abstammung ausgewandert ist.
@@ -2239,7 +2250,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 - 2. durch Berücksichtigung der Grundlagen dieser Beiträge zur freiwilligen Versicherung bei der Ermittlung der Teilgutschrift nach § 12 Abs. 1 APG das 420fache der täglichen Höchstbeitragsgrundlage im jeweiligen Kalenderjahr nicht überschritten wird.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR40130044","since":"2012-01-01","amended_by":"BGBl. I Nr. 52/2011"} -->
+<!-- {"label":"§ 134","id":"NOR40167819","since":"2015-01-01"} -->
 
 **Besondere Höherversicherung für erwerbstätige PensionsbezieherInnen**
 § 134. (1) Wird neben dem Bezug einer Alterspension ab dem Monatsersten nach Erreichung des Regelpensionsalters eine die Pflichtversicherung nach diesem Bundesgesetz oder dem ASVG oder dem GSVG begründende Erwerbstätigkeit ausgeübt oder ein Anrechnungsbetrag nach § 13 des Bundesbezügegesetzes geleistet, so gebührt dem (der) Versicherten oder dem Organ nach § 12 Abs. 1 des Bundesbezügegesetzes ein besonderer Höherversicherungsbetrag, der nach Abs. 2 zu berechnen ist. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
@@ -2358,7 +2369,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 2 616,70 €)
 (3) Die Witwe (Der Witwer) oder der/die hinterbliebene eingetragene PartnerIn hat keinen Anspruch auf Abfindung, wenn für sie (ihn) ein Witwen(Witwer)pensionsanspruch aus früherer Ehe oder früherer eingetragener Partnerschaft nach § 137 Abs. 2 wieder auflebt.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR40146712","since":"2012-06-01","amended_by":"BGBl. I Nr. 3/2013"} -->
+<!-- {"label":"§ 140","id":"NOR40146884","since":"2015-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **3. Unterabschnitt**
 **Ausgleichszulage**
@@ -3945,7 +3956,7 @@ Name (Familien- oder Nachname und Vorname), Versicherungsnummer und Anschrift
 (3) Das Verfahren der Übermittlung sowie der Zeitpunkt der erstmaligen Übermittlung der in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz nach Maßgabe der technisch-organisatorischen Möglichkeiten festzulegen. Die Datenübermittlungen sind vollständig in elektronischer Form im Wege des Hauptverbandes vorzunehmen.
 
 ## § 218
-<!-- {"label":"§ 218","id":"NOR40080826","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
+<!-- {"label":"§ 218","id":"NOR40178528","since":"2015-01-01"} -->
 
 **ABSCHNITT VIII**
 **Bedienstete**
