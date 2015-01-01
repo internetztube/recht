@@ -563,10 +563,11 @@ enthalten, sofern es sich nicht um eine die Grenzmenge (§ 31b) übersteigende M
 § 33. Hat der Täter durch dieselbe Tat eine Straftat nach den §§ 27, 28, 28a, 30, 31 oder 31a dieses Bundesgesetzes und ein Finanzvergehen begangen, so entfällt mit dem Schuldspruch oder mit dem vorläufigen Rücktritt von der Verfolgung oder mit der vorläufigen Verfahrenseinstellung nach den §§ 35 und 37 dieses Bundesgesetzes die Strafbarkeit wegen des Finanzvergehens.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12141043","since":"1998-01-01"} -->
+<!-- {"label":"§ 34","id":"NOR40164053","since":"2015-01-01","amended_by":"BGBl. I Nr. 71/2014"} -->
 
 **Einziehung**
-§ 34. Ein Suchtmittel, das den Gegenstand einer mit Strafe bedrohten Handlung nach diesem Bundesgesetz bildet, ist nach Maßgabe des § 26 StGB einzuziehen.
+§ 34. (1) Suchtmittel und in § 27 Abs. 1 Z 2 und 3 genannte Pflanzen und Pilze, die den Gegenstand einer mit Strafe bedrohten Handlung nach diesem Bundesgesetz bilden, sind nach Maßgabe des § 26 StGB einzuziehen.
+(2) Über Suchtmittel und in § 27 Abs. 1 Z 2 und 3 genannte Pflanzen und Pilze, die sichergestellt wurden und nicht für Beweiszwecke benötigt werden, kann die Staatsanwaltschaft nach Durchführung des in § 445a Abs. 1 der Strafprozessordnung, BGBl. 631/1975, vorgesehenen Verfahrens die Einziehung anordnen. Verlangt der Beschuldigte oder ein Haftungsbeteiligter die Entscheidung des Gerichts, so hat der Ankläger einen selbständigen Antrag auf Einziehung zu stellen, über den der Einzelrichter des Landesgerichts im Ermittlungsverfahren mit Beschluss zu entscheiden hat.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40124589","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
