@@ -13,7 +13,7 @@ language_status: "official"
 # Justizielle Zusammenarbeit in Strafsachen mit den Mitgliedstaaten der Europäischen Union
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40167172","since":"2014-12-30","amended_by":"BGBl. I Nr. 107/2014"} -->
+<!-- {"label":"§ 1","id":"NOR40166626","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
 
 **I. Hauptstück**
 **Allgemeine Bestimmungen**
@@ -31,7 +31,7 @@ language_status: "official"
 (2) Soweit sich aus den Bestimmungen dieses Bundesgesetzes nichts anderes ergibt, gilt das Auslieferungs- und Rechtshilfegesetz (ARHG), BGBl. Nr. 529/1979, sinngemäß.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40167173","since":"2014-12-30","amended_by":"BGBl. I Nr. 107/2014"} -->
+<!-- {"label":"§ 2","id":"NOR40166627","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetz bedeutet
@@ -101,10 +101,10 @@ language_status: "official"
 (6) Befindet sich der betroffene österreichische Staatsbürger in Untersuchungs- oder Übergabehaft, so kann er auf Ablehnungsgründe und Bedingungen nach diesem Bundesgesetz nur ausdrücklich und frühestens in der in § 20 Abs. 1 (§§ 32 Abs. 1 ARHG, 175 Abs. 2 Z 1 StPO) bezeichneten Haftverhandlung verzichten. Ein solcher Verzicht wird jedenfalls nur dann wirksam, wenn er gerichtlich zu Protokoll gegeben wird.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40154899","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 5a","id":"NOR40166628","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
 
 **Vollstreckung eines Europäischen Haftbefehls gegen Unionsbürger**
-§ 5a. Nach § 5 Abs. 4 ist auch vorzugehen, wenn der europäische Haftbefehl gegen einen Unionsbürger ausgestellt ist, der nach fünf Jahren rechtmäßigem und ununterbrochenem Aufenthalt im Bundesgebiet das Recht auf Daueraufenthalt erworben (§ 53a Abs. 1 und 2 Niederlassungs- und Aufenthaltsgesetz – NAG, BGBl. I Nr. 100/2005) und dieses Recht nicht aus schwerwiegenden Gründen der öffentlichen Ordnung oder Sicherheit verwirkt hat.
+§ 5a. Nach § 5 Abs. 4 ist auch vorzugehen, wenn der europäische Haftbefehl gegen einen Unionsbürger ausgestellt ist, der nach fünf Jahren rechtmäßigem und ununterbrochenem Aufenthalt im Bundesgebiet das Recht auf Daueraufenthalt erworben (§ 53a Abs. 1 und 2 Niederlassungs- und Aufenthaltsgesetz – NAG, BGBl. I Nr. 100/2005) und dieses Recht nicht aus schwerwiegenden Gründen der öffentlichen Ordnung oder Sicherheit verwirkt hat. § 5 Abs. 6 ist anzuwenden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40051981","since":"2004-05-01"} -->
@@ -413,7 +413,7 @@ language_status: "official"
 (2) Die Verpflichtungen der Republik Österreich zur Beachtung des Grundsatzes der Spezialität sowie anderer völkerrechtlicher Bedingungen, die ein Drittstaat anlässlich der Auslieferung der betroffenen Person an Österreich gestellt hat, bleiben unberührt. Stehen solche Gründe der Vollstreckung eines Europäischen Haftbefehls entgegen, so hat der Untersuchungsrichter unverzüglich dem Bundesministerium für Justiz jene Unterlagen vorzulegen, die zur Erwirkung der Zustimmung des Drittstaats zur Übergabe erforderlich sind. Die in den §§ 20 und 21 vorgesehenen Fristen beginnen erst an dem Tag zu laufen, an dem der Grundsatz der Spezialität oder andere völkerrechtliche Bedingungen der Übergabe nicht mehr entgegen stehen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40134701","since":"2012-01-01","amended_by":"BGBl. I Nr. 134/2011"} -->
+<!-- {"label":"§ 39","id":"NOR40166629","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
 
 **III. Hauptstück**
 **Anerkennung und Vollstreckung justizieller Entscheidungen**
@@ -423,11 +423,12 @@ language_status: "official"
 **Vollstreckung von Entscheidungen anderer Mitgliedstaaten**
 **Voraussetzungen**
 § 39. (1) Eine über eine natürliche Person, die sich entweder im Ausstellungsstaat oder im Inland befindet, von einem Gericht eines anderen Mitgliedstaats nach Durchführung eines Strafverfahrens rechtskräftig verhängte lebenslange oder zeitliche Freiheitsstrafe oder mit Freiheitsentziehung verbundene vorbeugende Maßnahme wird unter folgenden Voraussetzungen nach den Bestimmungen dieses Unterabschnitts vollstreckt:
-- 1. unabhängig von der Zustimmung des Verurteilten, wenn dieser die österreichische Staatsbürgerschaft besitzt und er
-  - a) seinen Wohnsitz oder ständigen Aufenthalt im Inland hat, einschließlich des Falls, dass er an den Ort dieses Wohnsitzes oder ständigen Aufenthalts im Hinblick auf das gegen ihn im Ausstellungsstaat anhängige Strafverfahren oder das in diesem Staat ergangene Urteil geflohen oder sonst zurückgekehrt ist, oder
-  - b) aufgrund eines Ausweisungsbescheides, einer Abschiebungsanordnung oder eines Aufenthaltsverbots, unabhängig davon, ob diese Entscheidung im Urteil oder in einer infolge des Urteils getroffenen gerichtlichen oder verwaltungsbehördlichen Entscheidung enthalten ist, nach Beendigung des Straf- oder Maßnahmenvollzuges nach Österreich abgeschoben würde; oder
+- 1. unabhängig von der Zustimmung des Verurteilten, wenn dieser
+  - a) die österreichische Staatsbürgerschaft besitzt und seinen Wohnsitz oder ständigen Aufenthalt im Inland hat;
+  - b) seinen Wohnsitz oder ständigen Aufenthalt im Inland hat und dorthin im Hinblick auf das gegen ihn im Ausstellungsstaat anhängige Strafverfahren oder das in diesem Staat ergangene Urteil geflohen oder sonst zurückgekehrt ist;
+  - c) aufgrund eines Ausweisungsbescheides, einer Abschiebungsanordnung oder eines Aufenthaltsverbotes, unabhängig davon, ob diese Entscheidung im Urteil oder einer infolge des Urteils getroffenen gerichtlichen oder verwaltungsbehördlichen Entscheidung enthalten ist, nach Beendigung des Straf- oder Maßnahmenvollzuges nach Österreich abgeschoben würde;
 - 2. mit Zustimmung des Verurteilten und nur im Verhältnis zu jenen Mitgliedstaaten, die eine entsprechende Erklärung abgegeben haben, wenn der Verurteilte nicht die österreichische Staatsbürgerschaft besitzt, jedoch seit mindestens fünf Jahren ununterbrochen seinen rechtmäßigen Aufenthalt im Inland hat und sein Recht auf Daueraufenthalt oder auf langfristigen Aufenthalt in Österreich aufgrund der Verurteilung nicht verliert; oder
-- 3. mit Zustimmung des Verurteilten, wenn aufgrund bestimmter Umstände Bindungen des Verurteilten zu Österreich von solcher Intensität bestehen, dass davon auszugehen ist, dass die Vollstreckung im Inland der Erleichterung der Resozialisierung und der Wiedereingliederung des Verurteilten in die Gesellschaft dient, selbst wenn die Voraussetzungen nach Z 1 und 2 nicht vorliegen.
+- 3. mit Zustimmung des Verurteilten, wenn aufgrund bestimmter Umstände Bindungen des Verurteilten zu Österreich von solcher Intensität bestehen, dass davon auszugehen ist, dass die Vollstreckung im Inland der Erleichterung der Resozialisierung und der Wiedereingliederung des Verurteilten in die Gesellschaft dient, selbst wenn die Voraussetzungen nach Z 1 und 2 nicht vorliegen, sofern der Verurteilte sein Aufenthaltsrecht in Österreich aufgrund der Verurteilung nicht verliert.
 (2) Die Bundesministerin für Justiz hat durch Verordnung zu verlautbaren, welche Mitgliedstaaten eine Erklärung nach Abs. 1 Z 2 abgegeben haben.
 
 ## § 40
@@ -563,35 +564,36 @@ ist die zuständige Behörde des Ausstellungsstaats um Nachreichung, Vervollstä
 § 41h. Die durch die Vollstreckung eines ausländischen Urteils entstandenen Kosten sind mit Ausnahme der Kosten der Überstellung des Verurteilten nach Österreich und der ausschließlich im Hoheitsgebiet des Ausstellungsstaats entstandenen Kosten vom Bund zu tragen.
 
 ## § 41i
-<!-- {"label":"§ 41i","id":"NOR40134728","since":"2012-01-01","amended_by":"BGBl. I Nr. 134/2011"} -->
+<!-- {"label":"§ 41i","id":"NOR40166630","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
 
 **Durchbeförderung**
 § 41i. (1) Die Durchbeförderung eines Verurteilten durch das Gebiet der Republik Österreich an einen anderen Mitgliedstaat wird auf Grund eines zuvor gestellten Ersuchens, dem eine Kopie der Bescheinigung (Anhang VII) anzuschließen ist und das auf die in § 14 Abs. 3 angeführte Weise übermittelt werden kann, bewilligt.
 (2) Ist der Bescheinigung keine Übersetzung in die deutsche Sprache angeschlossen, so kann der um Durchbeförderung ersuchende Mitgliedstaat um Nachreichung einer Übersetzung der Bescheinigung in die deutsche oder englische Sprache ersucht werden.
-(3) Die Durchbeförderung bedarf keiner Bewilligung, wenn der Luftweg benützt wird und eine Zwischenlandung auf dem Gebiet der Republik Österreich nicht vorgesehen ist. Im Fall einer außerplanmäßigen Zwischenlandung wird die Durchbeförderung auf Grund eines vom Ausstellungsstaat innerhalb von 72 Stunden zu übermittelnden Ersuchens, dem eine Kopie der Bescheinigung (Anhang VIII) anzuschließen ist, bewilligt; Abs. 2 findet Anwendung.
+(3) Die Durchbeförderung bedarf keiner Bewilligung, wenn der Luftweg benützt wird und eine Zwischenlandung auf dem Gebiet der Republik Österreich nicht vorgesehen ist. Im Fall einer außerplanmäßigen Zwischenlandung wird die Durchbeförderung auf Grund eines vom Ausstellungsstaat innerhalb von 72 Stunden zu übermittelnden Ersuchens, dem eine Kopie der Bescheinigung (Anhang VII) anzuschließen ist, bewilligt; Abs. 2 findet Anwendung.
 (4) Ein inländischer Strafanspruch gegen die durchzubefördernde Person steht einer Durchbeförderung nicht entgegen. Die Staatsanwaltschaft hat jedoch in diesem Fall zu prüfen, ob Anlass besteht, die Übergabe der durchzubefördernden Person zu begehren oder den Vollstreckungsstaat um Übernahme der Strafverfolgung oder um Vollstreckung der im Inland verhängten Freiheitsstrafe oder mit Freiheitsentziehung verhängten vorbeugenden Maßnahme zu ersuchen.
 (5) Über die Durchbeförderung entscheidet die Bundesministerin für Justiz im Einvernehmen mit der Bundesministerin für Inneres binnen 7 Tagen nach Einlangen des Ersuchens. Die Entscheidung ist bis zum Einlangen der nach Abs. 2 begehrten Übersetzung aufzuschieben. Sie ist der zuständigen Behörde des ersuchenden Staats unmittelbar auf die in § 14 Abs. 3 angeführte Weise zu übermitteln.
 (6) Für die Dauer der Durchbeförderung ist die verurteilte Person in Haft zu halten. Auf die Durchführung der Durchbeförderung findet § 49 ARHG sinngemäß Anwendung.
 (7) Der ersuchende Mitgliedstaat ist um Ersatz der Kosten der Durchbeförderung durch das Gebiet der Republik Österreich zu ersuchen, es sei denn, dass er die Kosten eines gleichartigen österreichischen Ersuchens selbst tragen würde. Über die Gegenseitigkeit ist im Zweifelsfall eine Auskunft der Bundesministerin für Justiz einzuholen.
 
 ## § 41j
-<!-- {"label":"§ 41j","id":"NOR40154866","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 41j","id":"NOR40166631","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
 
 **Fälle des Europäischen Haftbefehls**
 § 41j. Die Bestimmungen dieses Unterabschnitts mit Ausnahme der §§ 39, 40, 41 Abs. 1 Z 1 und 3, 41a Abs. 1 Z 3 und Abs. 2 bis 8, hinsichtlich der Fälle nach Z 2 auch mit Ausnahme des § 41e, finden mit der Maßgabe ebenfalls Anwendung, dass die Vollstreckung für den Fall der nicht fristgerechten Nachreichung, Ergänzung oder Berichtigung der Bescheinigung (Anhang VII) nicht verweigert werden darf:
-- 1. wenn eine österreichische Justizbehörde um Vollstreckung eines Europäischen Haftbefehls gegen einen österreichischen Staatsbürger oder gegen einen Unionsbürger, hinsichtlich dessen die Voraussetzungen nach § 5a vorliegen, zum Vollzug einer Freiheitsstrafe oder einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme ersucht wird und alle sonstigen Voraussetzungen für eine Übergabe des Betroffenen nach dem II. Hauptstück dieses Bundesgesetzes vorliegen, oder
+- 1. wenn eine österreichische Justizbehörde um Vollstreckung eines Europäischen Haftbefehls gegen einen österreichischen Staatsbürger oder gegen einen Unionsbürger, hinsichtlich dessen die Voraussetzungen nach § 5a vorliegen, zum Vollzug einer Freiheitsstrafe oder einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme ersucht wird und alle sonstigen Voraussetzungen für eine Übergabe des Betroffenen nach dem II. Hauptstück dieses Bundesgesetzes vorliegen (§ 5 Abs. 4), oder
 - 2. wenn die Vollstreckung eines Europäischen Haftbefehls gegen einen österreichischen Staatsbürger unter der Bedingung der Rücküberstellung zum Vollzug der vom Gericht des Ausstellungsstaats verhängten Freiheitsstrafe oder der mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme bewilligt wurde (§ 5 Abs. 5).
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40134704","since":"2012-01-01","amended_by":"BGBl. I Nr. 134/2011"} -->
+<!-- {"label":"§ 42","id":"NOR40166632","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
 
 **Zweiter Unterabschnitt**
 **Erwirkung der Vollstreckung in einem anderen Mitgliedstaat**
 **Voraussetzungen**
 § 42. (1) Die Vollstreckung einer von einem inländischen Gericht nach Durchführung eines Strafverfahrens über eine natürliche Person, die sich entweder im Inland oder im Vollstreckungsstaat befindet, rechtskräftig verhängten lebenslangen oder zeitlichen Freiheitsstrafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme, in einem anderen Mitgliedstaat ist unter folgenden Voraussetzungen nach den Bestimmungen dieses Unterabschnitts zu erwirken:
-- 1. unabhängig von der Zustimmung des Verurteilten und des Vollstreckungsstaats, wenn der Verurteilte die Staatsangehörigkeit des Vollstreckungsstaats besitzt und
-  - a) im Vollstreckungsstaat seinen Wohnsitz oder ständigen Aufenthalt hat, einschließlich des Falls, dass er zu diesem Wohnsitz oder ständigen Aufenthalt im Hinblick auf das gegen ihn im Inland anhängige Strafverfahren oder das im Inland ergangene Urteil geflohen oder sonst zurückgekehrt ist, oder
-  - b) aufgrund eines Ausweisungsbescheides, einer Abschiebungsanordnung oder eines Aufenthaltsverbots, unabhängig davon, ob diese Entscheidung im Urteil oder in einer infolge des Urteils getroffenen gerichtlichen oder verwaltungsbehördlichen Entscheidung enthalten ist, nach Beendigung des Strafvollzuges in den Vollstreckungsstaat abgeschoben würde;
+- 1. unabhängig von der Zustimmung des Verurteilten, wenn dieser
+  - a) die Staatsangehörigkeit des Vollstreckungsstaats besitzt und in diesem Staat seinen Wohnsitz oder ständigen Aufenthalt hat;
+  - b) seinen Wohnsitz oder ständigen Aufenthalt im Vollstreckungsstaat hat und dorthin im Hinblick auf das gegen ihn im Inland anhängige Strafverfahren oder das in Österreich ergangene Urteil geflohen oder sonst zurückgekehrt ist;
+  - c) aufgrund eines Ausweisungsbescheides, einer Abschiebungsanordnung oder eines Aufenthaltsverbotes, unabhängig davon, ob diese Entscheidung im Urteil oder einer infolge des Urteils getroffenen gerichtlichen oder verwaltungsbehördlichen Entscheidung enthalten ist, nach Beendigung des Straf- oder Maßnahmenvollzuges in den Vollstreckungsstaat abgeschoben würde;
 - 2. mit Zustimmung des Verurteilten und sofern der Vollstreckungsstaat eine entsprechende Erklärung abgegeben hat, wenn der Verurteilte nicht die Staatsangehörigkeit des Vollstreckungsstaats besitzt, jedoch seit mindestens fünf Jahren ununterbrochen seinen rechtmäßigen Aufenthalt in diesem Staat hat und sein Recht auf Daueraufenthalt bzw. auf langfristigen Aufenthalt im Vollstreckungsstaat aufgrund der Verurteilung nicht verliert; oder
 - 3. mit Zustimmung des Verurteilten und der zuständigen Behörde des Vollstreckungsstaats, wenn ungeachtet des Nichtvorliegens der Voraussetzungen nach Z 1 und 2 aufgrund bestimmter Umstände Bindungen des Verurteilten zum Vollstreckungsstaat von solcher Intensität bestehen, dass davon auszugehen ist, dass die Vollstreckung in diesem Staat der Erleichterung der sozialen Wiedereingliederung des Verurteilten dient.
 (2) Die Bundesministerin für Justiz hat durch Verordnung zu verlautbaren, welche Mitgliedstaaten eine Erklärung nach Abs. 1 Z 2 abgegeben haben.
@@ -603,7 +605,7 @@ ist die zuständige Behörde des Ausstellungsstaats um Nachreichung, Vervollstä
 § 42a. Der Anstaltsleiter hat mit einem Verurteilten, bei dem die Voraussetzungen nach § 42 vorliegen oder voraussichtlich vorliegen werden, ohne unnötigen Aufschub nach seiner Einlieferung eine Niederschrift über dessen Erklärung zur Erwirkung der Vollstreckung der verhängten Freiheitsstrafe oder der mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme im Vollstreckungsstaat aufzunehmen. In der Niederschrift ist der genaue Wohnsitz oder der ständige Aufenthalt des Verurteilten im Vollstreckungsstaat festzuhalten und gegebenenfalls anzugeben, ob gegen den Verurteilten aufgrund des inländischen Urteils bereits ein Ausweisungsbescheid oder eine Abschiebungsanordnung erlassen oder ein Aufenthaltsverbot verhängt wurde. Die Niederschrift ist dem Bundesministerium für Justiz zwecks Prüfung der Erwirkung der Vollstreckung vorzulegen.
 
 ## § 42b
-<!-- {"label":"§ 42b","id":"NOR40154867","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 42b","id":"NOR40166633","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
 
 **Befassung eines anderen Mitgliedstaats**
 § 42b. (1) Nach Vorlage der in § 42a angeführten Unterlage durch den Anstaltsleiter hat das Bundesministerium für Justiz zu prüfen, ob die Voraussetzungen nach § 42 vorliegen oder voraussichtlich vorliegen werden. Gegebenenfalls ist die Veranlassung der Vollstreckung der verhängten Freiheitsstrafe oder der mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme durch die zuständige Behörde des Vollstreckungsstaats zu erwirken.
@@ -613,8 +615,8 @@ ist die zuständige Behörde des Ausstellungsstaats um Nachreichung, Vervollstä
 - 1. das Urteil samt Übersetzung, sofern eine solche für den ausländischen Verurteilten im Inlandsverfahren bereits angefertigt wurde;
 - 2. eine ausgefüllte und unterzeichnete Bescheinigung (Anhang VII) mit dem Ersuchen um Bekanntgabe der anwendbaren Bestimmungen des Vollstreckungsstaats über die bedingte oder vorzeitige Entlassung und, sofern der Vollstreckungsstaat nicht erklärt hat, Bescheinigungen auch in deutscher Sprache zu akzeptieren, deren Übersetzung in eine Amtssprache des Vollstreckungsstaats oder in eine andere von diesem akzeptierte Sprache;
 - 3. die Niederschrift über die Erklärung des Verurteilten nach § 42a; und
-- 4. für den Fall, dass sich der Verurteilte bereits im Vollstreckungsstaat befindet,
-das ausgefüllte Formblatt zur Unterrichtung der verurteilten Person (Anhang VIII) zu übermitteln.
+- 4. für den Fall, dass sich der Verurteilte bereits im Vollstreckungsstaat befindet, das ausgefüllte Formblatt zur Unterrichtung der verurteilten Person (Anhang VIII)
+zu übermitteln.
 (5) Wenn die zuständige Behörde des Vollstreckungsstaats die Bescheinigung nicht als ausreichend für die Entscheidung über die Vollstreckung erachtet, so ist ihr über entsprechendes Ersuchen eine Übersetzung des Urteils oder der wesentlichen Teile desselben in die Amtssprache oder eine der Amtssprachen des Vollstreckungsstaats oder in eine andere von diesem akzeptierte Amtssprache der Organe der Europäischen Union zu übermitteln; die gegebenenfalls zu übersetzenden wesentlichen Teile des Urteils werden dabei im Rahmen von Konsultationen durch die zuständige Behörde des Vollstreckungsstaats bekannt gegeben. Ein Ersuchen um Übersetzung des Urteils oder der wesentlichen Teile desselben kommt nur in Betracht, wenn vom Vollstreckungsstaat eine entsprechende Erklärung abgegeben wurde.
 (6) Ein Ersuchen der zuständigen Behörde des Vollstreckungsstaats oder des Verurteilten um Übermittlung der in Abs. 4 angeführten Unterlagen begründet keine Verpflichtung zu deren Übermittlung.
 (7) Wenn die zuständige Behörde des Vollstreckungsstaats nach Übermittlung der in Abs. 4 angeführten Unterlagen eine begründete Stellungnahme übermittelt, wonach die Vollstreckung der verhängten Freiheitsstrafe oder der mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme im Vollstreckungsstaat in den Fällen nach § 42 Abs. 1 Z 1 und 2 nicht der Erleichterung der Resozialisierung und der Wiedereingliederung des Verurteilten in die Gesellschaft dient, so hat das Bundesministerium für Justiz zu prüfen, ob Anlass zur Zurückziehung der Bescheinigung (Anhang VII) besteht. Vom Ergebnis der Prüfung ist die zuständige Behörde des Vollstreckungsstaats unter Angabe der Gründe in Kenntnis zu setzen.
@@ -625,12 +627,12 @@ das ausgefüllte Formblatt zur Unterrichtung der verurteilten Person (Anhang VII
 (11) Die Bundesministerin für Justiz hat durch Verordnung zu verlautbaren, welche Mitgliedstaaten welche Amtssprachen akzeptieren (Abs. 4 Z 2) und welche Mitgliedstaaten die in Abs. 5 angeführte Erklärung abgegeben haben.
 
 ## § 42c
-<!-- {"label":"§ 42c","id":"NOR40134732","since":"2012-01-01","amended_by":"BGBl. I Nr. 134/2011"} -->
+<!-- {"label":"§ 42c","id":"NOR40166634","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
 
 **Widerruf der Befassung**
 § 42c. Das Bundesministerium für Justiz hat die zuständige Behörde des Vollstreckungsstaats unverzüglich davon in Kenntnis zu setzen, wenn
 - 1. das Urteil, mit dem die Freiheitsstrafe oder die mit Freiheitsentziehung verbundene vorbeugende Maßnahme verhängt worden ist, oder seine Vollstreckbarkeit nachträglich aufgehoben, abgeändert oder das Ausmaß der Freiheitsstrafe oder der mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme herabgesetzt worden ist;
-- 2. die Vollstreckung aus anderen Gründen, etwa weil der Verurteilte nach den anwendbaren Bestimmungen des Vollstreckungsstaats über die bedingte oder vorzeitige Entlassung vor Verbüßung von zwei Dritteln der verhängten Freiheitsstrafe entlassen würde, nicht mehr begehrt und daher die Bescheinigung zurückgezogen wird.
+- 2. die Vollstreckung aus anderen Gründen, etwa weil der Verurteilte nach den anwendbaren Bestimmungen des Vollstreckungsstaats über die bedingte oder vorzeitige Entlassung vor Verbüßung von der Hälfte der verhängten Freiheitsstrafe entlassen würde, nicht mehr begehrt und daher die Bescheinigung zurückgezogen wird.
 
 ## § 42d
 <!-- {"label":"§ 42d","id":"NOR40134733","since":"2012-01-01","amended_by":"BGBl. I Nr. 134/2011"} -->
@@ -1073,11 +1075,12 @@ zu übermitteln. Die Bundesministerin für Justiz hat durch Verordnung zu verlau
 (3) Rechtshilfe im Sinn des Abs. 1 ist jede Unterstützung, die für ein ausländisches Verfahren in einer strafrechtlichen Angelegenheit gewährt wird. Sie umfasst auch die Genehmigung von Tätigkeiten im Rahmen von grenzüberschreitenden Observationen auf Grund zwischenstaatlicher Vereinbarungen, von gemeinsamen Ermittlungsgruppen und von verdeckten Ermittlungen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40052032","since":"2004-05-01"} -->
+<!-- {"label":"§ 57","id":"NOR40166635","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
 
 **Zuständigkeit zur Erledigung eines Rechtshilfeersuchens**
 § 57. (1) Die Zuständigkeit zur Erledigung eines Rechtshilfeersuchens richtet sich nach § 55 ARHG.
 (2) Betrifft das Rechtshilfeersuchen Handlungen nach § 56 Abs. 1 Z 2, die nach dem Recht des ersuchenden Mitgliedstaats als Verwaltungsübertretungen oder Ordnungswidrigkeiten geahndet werden, wird Rechtshilfe durch die österreichischen Justizbehörden auch dann geleistet, wenn das Ersuchen von einer Verwaltungsbehörde des ersuchenden Mitgliedstaats ausgeht.
+(3) Betrifft das Rechtshilfeersuchen jedoch eine Handlung, die nach österreichischem Recht als ein in die Zuständigkeit der Finanzstrafbehörden fallendes Finanzvergehen zu beurteilen wäre, so ist das Ersuchen der zuständigen Finanzstrafbehörde abzutreten, und die ersuchende Behörde davon zu verständigen.
 
 ## § 57a
 <!-- {"label":"§ 57a","id":"NOR40154882","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
@@ -1109,7 +1112,7 @@ zu übermitteln. Die Bundesministerin für Justiz hat durch Verordnung zu verlau
 (5) Unbeschadet der Ausübung ihrer Rechte gegenüber Dritten und mit Ausnahme von Abs. 4 verzichten der andere Mitgliedstaat und die Republik Österreich in dem Fall des Abs. 2 darauf, den Betrag des erlittenen Schadens anderen Mitgliedstaaten gegenüber geltend zu machen.
 
 ## § 59a
-<!-- {"label":"§ 59a","id":"NOR40154901","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 59a","id":"NOR40166636","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
 
 **Zweiter Abschnitt**
 **Vermeidung paralleler Verfahren**
@@ -1121,16 +1124,17 @@ zu übermitteln. Die Bundesministerin für Justiz hat durch Verordnung zu verlau
 - 3. Stand des Verfahrens,
 - 4. gegebenenfalls der Umstand, dass sich der Beschuldigte in Haft befindet, und
 - 5. Bezeichnung der Staatsanwaltschaft.
+(3) Die Mitteilung hat in einer der Amtssprachen des anderen Mitgliedstaats zu erfolgen, sofern dieser nicht erklärt hat, Mitteilungen auch in deutscher Sprache zu akzeptieren.
 
 ## § 59b
-<!-- {"label":"§ 59b","id":"NOR40154902","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 59b","id":"NOR40166637","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
 
 **Beantwortung einer Mitteilung einer Justizbehörde eines anderen Mitgliedstaates**
-§ 59b. Langt bei der Staatsanwaltschaft eine Mitteilung einer Justizbehörde eines anderen Mitgliedstaates über ein dort geführtes Verfahren ein, so hat sie unverzüglich oder binnen der angegebenen Frist zu antworten, ob ein paralleles Verfahren geführt wird oder wurde, und gegebenenfalls zumindest folgende weitere Angaben zu machen:
+§ 59b. Langt bei der Staatsanwaltschaft eine Mitteilung einer Justizbehörde eines anderen Mitgliedstaats – die in die deutsche Sprache übersetzt sein muss, sofern dieser Mitgliedstaat nicht erklärt hat, Mitteilungen auch in deutscher Sprache zu akzeptieren – über ein dort geführtes Verfahren ein, so hat sie unverzüglich oder binnen der angegebenen Frist zu antworten, ob ein paralleles Verfahren geführt wird oder wurde, und gegebenenfalls zumindest folgende weitere Angaben zu machen:
 - 1. Zeit, Ort und die näheren Umstände der Tat, die zum Teil oder zur Gänze Gegenstand des parallelen Verfahrens im Inland ist,
 - 2. Angaben zum Stand des Verfahrens und
 - 3. Bezeichnung der Staatsanwaltschaft.
-Kann eine unverzügliche oder fristgerechte Antwort nicht erteilt werden, so sind der ersuchenden Behörde die Gründe der Verzögerung und die Frist, innerhalb derer die Verständigung erfolgen wird, mitzuteilen.
+Kann eine unverzügliche oder fristgerechte Antwort nicht erteilt werden, so sind der ersuchenden Behörde die Gründe der Verzögerung und die Frist, innerhalb derer die Verständigung erfolgen wird, mitzuteilen; § 59a Abs. 3 ist anzuwenden.
 
 ## § 59c
 <!-- {"label":"§ 59c","id":"NOR40154903","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
@@ -1806,6 +1810,160 @@ zu übermitteln. Die Bundesministerin für Justiz hat durch Verordnung zu verlau
 - 1. für welchen zusätzlichen Zeitraum es die Überwachung für erforderlich erachtet, wobei die entsprechende Mitteilung vor Ablauf des von der zuständigen Behörde des Vollstreckungsstaats mitgeteilten höchstzulässigen Zeitraums für die Überwachung erfolgt;
 - 2. von jeder Entscheidung entsprechend § 109 Abs. 1 und der allfälligen Einlegung eines Rechtsmittels gegen eine solche Entscheidung.
 
+## § 122
+<!-- {"label":"§ 122","id":"NOR40166642","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
+
+**VI. Hauptstück**
+**Anerkennung Europäischer Schutzanordnungen in Strafsachen**
+**Erster Abschnitt**
+**Anerkennung von Entscheidungen anderer Mitgliedstaaten**
+**Voraussetzungen**
+§ 122. (1) Wurde im Zuge eines in einem anderen Mitgliedstaat anhängigen Strafverfahrens von einer Justizbehörde oder sonstigen zuständigen Behörde zum Schutz einer natürlichen Person, die ihren Wohnsitz oder Aufenthalt im Inland hat oder in das Inland verlegen will, eine Schutzmaßnahme angeordnet und auf deren Grundlage eine Europäische Schutzanordnung erlassen, so wird diese über entsprechendes Ersuchen des Anordnungsstaates nach den Bestimmungen dieses Abschnitts im Inland anerkannt, und es werden die nach österreichischem Recht in einem vergleichbaren Fall zulässigen Anordnungen zur Fortsetzung des Schutzes der geschützten Person erteilt.
+(2) Schutzmaßnahmen im Sinne von Abs. 1 sind:
+- 1. das Verbot des Betretens bestimmter Räumlichkeiten, Orte oder festgelegter Gebiete in bzw. an denen sich die geschützte Person aufhält oder die sie aufsucht;
+- 2. das Verbot oder die Regelung der jeglicher Form der Kontaktaufnahme – auch telefonisch, auf elektronischem Weg, per Post, Telefax oder mit anderen Mitteln – mit der geschützten Person; und
+- 3. das Verbot, sich der geschützten Person auf eine geringere als die festgelegte Entfernung zu nähern, oder eine Weisung ähnlichen Inhalts.
+
+## § 123
+<!-- {"label":"§ 123","id":"NOR40166643","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
+
+**Antrag der geschützten Person im Inland**
+§ 123. Ein von der geschützten Person bei einem österreichischen Gericht gestellter Antrag auf Erlass einer Europäischen Schutzanordnung im Zusammenhang mit einer in einem anderen Mitgliedstaat angeordneten Schutzmaßnahme ist so rasch wie möglich an die zuständige Behörde des Anordnungsstaats zu übermitteln.
+
+## § 124
+<!-- {"label":"§ 124","id":"NOR40166644","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
+
+**Unzulässigkeit der Anerkennung**
+§ 124. Die Anerkennung einer Europäischen Schutzanordnung ist unzulässig,
+- 1. wenn die Voraussetzungen für eine Anerkennung und Überwachung im Inland nach dem V. Hauptstück oder für eine Anerkennung und Vollstreckung nach
+  - a. der Verordnung (EG) Nr. 44/2001 über die gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen, ABl. L 2001/12, 1,
+  - b. der Verordnung (EG) Nr. 2201/2003 über die Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Ehesachen und in Verfahren betreffend die elterliche Verantwortung und zur Aufhebung der Verordnung (EG) Nr. 1347/2000, ABl. L 2003/338, 1,
+  - c. dem Haager Übereinkommen vom 19. Oktober 1996 über die Zuständigkeit, das anzuwendende Recht, die Anerkennung, Vollstreckung und Zusammenarbeit auf dem Gebiet der elterlichen Verantwortung und der Maßnahmen zum Schutz von Kindern, BGBl. III Nr. 49/2011, oder
+  - d. dem Haager Übereinkommen vom 25. Oktober 1980 über die zivilrechtlichen Aspekte internationaler Kindesentführung, BGBl Nr. 512/1988,
+vorliegen;
+- 2. wenn die geschützte Person im Inland keinen Wohnsitz oder Aufenthalt hat und diesen auch nicht in das Inland verlegen will;
+- 3. wenn der Europäischen Schutzanordnung keine der in § 122 Abs. 2 angeführten Schutzmaßnahmen zugrunde liegt;
+- 4. wenn die Schutzmaßnahme im Zusammenhang mit einer Handlung angeordnet wurde, die nach österreichischem Recht nicht gerichtlich strafbar ist;
+- 5. wenn die Schutzmaßnahme in einem Urteil angeordnet wurde, dem eine Handlung zugrunde liegt, die dem Geltungsbereich der österreichischen Strafgesetze unterliegt, und das im Inland unter eine Amnestie fällt;
+- 6. soweit die Anerkennung der Europäischen Schutzanordnung und die Erteilung nationaler Anordnungen gegen Bestimmungen über Immunität verstoßen würde;
+- 7. wenn die Verfolgung der gefährdenden Person wegen der Handlung, aufgrund derer die Schutzmaßnahme angeordnet wurde, nach österreichischem Recht verjährt ist, sofern die Handlung dem Geltungsbereich der österreichischen Strafgesetze unterliegt;
+- 8. wenn die Anerkennung der Europäischen Schutzanordnung dem Verbot der Doppelbestrafung („ne bis in idem“) zuwiderlaufen würde;
+- 9. wenn die der Schutzmaßnahme zugrunde liegende Handlung von einer Person begangen wurde, die nach österreichischem Recht zur Zeit der Tat strafunmündig war; oder
+- 10. wenn objektive Anhaltspunkte dafür vorliegen, dass die Entscheidung, in der die Schutzmaßnahme angeordnet wurde, unter Verletzung von Grundrechten oder wesentlichen Rechtsgrundsätzen im Sinne von Art. 6 des Vertrags über die Europäische Union zustande gekommen ist, und die gefährdende Person keine Möglichkeit hatte, diese Umstände vor den zuständigen Behörden des Anordnungsstaats, vor dem Europäischen Gerichtshof für Menschenrechte oder vor dem Gerichtshof der Europäischen Union geltend zu machen.
+
+## § 125
+<!-- {"label":"§ 125","id":"NOR40166645","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
+
+**Zuständigkeit**
+§ 125. (1) Zur Entscheidung über die Anerkennung einer Europäischen Schutzanordnung und die Erteilung nationaler Anordnungen ist das Landesgericht sachlich zuständig.
+(2) Die örtliche Zuständigkeit richtet sich nach dem Ort, an dem die geschützte Person ihren Wohnsitz oder Aufenthalt genommen hat oder nehmen wird.
+(3) Ist das Gericht, das mit der Anerkennung befasst worden ist, nicht zuständig, so tritt es die Sache an das zuständige Gericht ab und verständigt die zuständige Behörde des anordnenden Staates davon.
+
+## § 126
+<!-- {"label":"§ 126","id":"NOR40166646","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
+
+**Verfahren**
+§ 126. (1) Die Anerkennung setzt voraus, dass dem inländischen Gericht die Europäische Schutzanordnung (Anhang XV) und, sofern der Anordnungsstaat nicht die Erklärung abgegeben hat, als Vollstreckungsstaat Europäische Schutzanordnungen auch in deutscher Sprache zu akzeptieren (§ 135 Abs. 1), deren Übersetzung in die deutsche Sprache übermittelt wird.
+(2) Wenn die Europäische Schutzanordnung in wesentlichen Teilen unvollständig ist oder Anhaltspunkte dafür vorliegen, dass der in § 124 Z 10 angeführte Grund für die Unzulässigkeit der Anerkennung der Europäischen Schutzanordnung vorliegt, ist die zuständige Behörde des Anordnungsstaates auf die in § 14 Abs. 3 vorgesehene Weise um Vervollständigung binnen einer festzusetzenden angemessenen Frist mit dem Hinweis zu ersuchen, dass bei fruchtlosem Ablauf der Frist die Anerkennung verweigert werden wird. Die Entscheidung über die Anerkennung der Europäischen Schutzanordnung ist bis zum Einlangen der begehrten ergänzenden Informationen aufzuschieben.
+(3) Auf den Geschäftsweg ist § 14 Abs. 1 bis 5 sinngemäß anzuwenden.
+(4) Zu den Voraussetzungen der Anerkennung (§ 124) ist die geschützte Person und, sofern sie im Inland geladen werden kann, auch die gefährdende Person zu hören. Auf die Anhörung der gefährdenden Person kann verzichtet werden, wenn dadurch der Schutzzweck gefährdet wäre.
+
+## § 127
+<!-- {"label":"§ 127","id":"NOR40166647","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
+
+**Entscheidung**
+§ 127. (1) Über die Anerkennung ist mit Beschluss zu entscheiden. Der Beschluss hat die Bezeichnung der Behörde, deren Entscheidung anerkannt wird, deren Aktenzeichen, eine kurze Darstellung des Sachverhalts einschließlich Ort und Zeit der Tat, soweit bekannt, und der angeordneten Schutzmaßnahme, die Bezeichnung der strafbaren Handlung sowie die bekannt gegebenen angewendeten Rechtsvorschriften des Anordnungsstaates zu enthalten. Die Entscheidung ist unter Berücksichtigung der Dringlichkeit der Angelegenheit, des vorgesehenen Zeitpunkts der Ankunft der geschützten Person in Österreich, sofern diese nicht bereits im Inland wohnhaft oder aufhältig ist, und, soweit möglich, der Gefahrenlage der geschützten Person zu treffen.
+(2) Soweit dies in einem vergleichbaren inländischen Verfahren zulässig wäre, hat das Gericht nach erfolgter Anerkennung der Europäischen Schutzanordnung unverzüglich für einen angemessenen Zeitraum der gefährdenden Person Weisungen zu erteilen (§ 51 Abs. 2 StGB) oder gelindere Mittel anzuwenden (§ 173 Abs. 5 Z 3 bis 5 StPO), die so weit wie möglich den im anordnenden Staat angeordneten Schutzmaßnahmen zu entsprechen haben.
+(3) Gegen den Beschluss steht der Staatsanwaltschaft, der geschützten und der gefährdenden Person die binnen 14 Tagen einzubringende Beschwerde an das Oberlandesgericht offen.
+(4) Die Überwachung der Befolgung der Weisungen oder gelinderen Mitteln sowie die Rechtsfolgen der Nichtbefolgung richten sich vorbehaltlich § 130 nach österreichischem Recht.
+
+## § 128
+<!-- {"label":"§ 128","id":"NOR40166648","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
+
+**Verständigungspflichten des Vollstreckungsstaates**
+§ 128. (1) Das Gericht hat die zuständige Behörde des Anordnungsstaates auf die in § 14 Abs. 3 vorgesehene Weise in Kenntnis zu setzen
+- 1. von der Ablehnung der Anerkennung der Europäischen Schutzanordnung, unter Angabe der Gründe;
+- 2. von Anordnungen gemäß § 127 Abs. 2 und den inländischen Rechtsfolgen eines Verstoßes (§ 129);
+- 3. von jedem Verstoß gegen Anordnungen gemäß § 127 Abs. 2 unter Verwendung des Formblatts nach Anhang XVI. Sofern der Anordnungsstaat nicht die Erklärung abgegeben hat, Formblätter auch in deutscher Sprache zu akzeptieren, ist dem Formblatt eine Übersetzung in eine Amtssprache des Anordnungsstaates anzuschließen. Der Bundesminister für Justiz hat durch Verordnung zu verlautbaren, welche Mitgliedstaaten welche Amtssprachen akzeptieren;
+- 4. von jedem Verstoß gegen die in der Europäischen Schutzanordnung enthaltene Schutzmaßnahme, von dem das Gericht Kenntnis erlangt, sofern in einem vergleichbaren inländischen Verfahren keine Anordnung gemäß § 127 Abs. 2 in Betracht kommt, weshalb eine solche nicht erteilt werden konnte;
+- 5. von der Entscheidung über die Aufhebung der aufgrund der Europäischen Schutzanordnung erteilten Anordnungen (§ 132).
+(2) Die geschützte Person ist in den Fällen des Abs. 1 Z 1, 2 und 5 zu verständigen, im Falle der Ablehnung der Anerkennung der Europäischen Schutzanordnung unter Belehrung über die Beschwerdemöglichkeit nach § 127 Abs. 3 und gegebenenfalls über die Möglichkeit, die Anordnung einer Schutzmaßnahme nach österreichischem Recht zu beantragen. In den Fällen des Abs. 1 Z 2 ist auch die gefährdende Person in Kenntnis zu setzen, wobei eine Mitteilung der Anschrift oder sonstiger Kontaktdaten der geschützten Person an die gefährdende Person dabei zu unterbleiben hat, es sei denn, dass diese Daten zur Entsprechung der erteilten Anordnung erforderlich sind. In den Fällen des Abs. 1 Z 3 ist gegebenenfalls auch die zuständige Behörde des vollstreckenden Staates im Sinn von § 2 Z 7 lit. f zu unterrichten.
+
+## § 129
+<!-- {"label":"§ 129","id":"NOR40166649","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
+
+**Rechtsfolgen eines Verstoßes im Vollstreckungsstaat**
+§ 129. Im Falle eines Verstoßes gegen eine oder mehrere Anordnungen gemäß § 127 Abs. 2 hat das Gericht
+- 1. umgehend vorläufige Maßnahmen zu veranlassen, um den Verstoß zu beenden, bis der Anordnungsstaat gegebenenfalls eine Entscheidung gemäß § 130 getroffen hat, und
+- 2. bei Verdacht auf eine strafbare Handlung im Inland Anzeige an die zuständige Staatsanwaltschaft zu erstatten.
+
+## § 130
+<!-- {"label":"§ 130","id":"NOR40166650","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
+
+**Zuständigkeit des Anordnungsstaates**
+§ 130. Die zuständige Behörde des Anordnungsstaates ist ausschließlich zuständig für folgende Entscheidungen:
+- 1. die Überprüfung, die Verlängerung, die Abänderung, den Widerruf und die Aufhebung der Schutzmaßnahme und dementsprechend der Europäischen Schutzanordnung; und
+- 2. die Anordnung einer Freiheitsstrafe oder einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme als Folge des Widerrufs der Schutzmaßnahme.
+
+## § 131
+<!-- {"label":"§ 131","id":"NOR40166651","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
+
+**Folgen einer Änderung der Europäischen Schutzanordnung**
+§ 131. Übermittelt die zuständige Behörde des Anordnungsstaates eine geänderte Europäische Schutzanordnung, so hat das Gericht
+- 1. die auf der Grundlage der Europäischen Schutzmaßnahme erteilten Anordnungen entsprechend zu ändern,
+- 2. die Anerkennung der geänderten Europäischen Schutzmaßnahme abzulehnen, wenn dieser keine der in § 122 Abs. 2 angeführten Schutzmaßnahmen mehr zugrunde liegt, oder
+- 3. nach § 126 Abs. 2 vorzugehen.
+
+## § 132
+<!-- {"label":"§ 132","id":"NOR40166652","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
+
+**Aufhebung der erteilten Anordnungen**
+§ 132. (1) Das Gericht hat die aufgrund der Europäischen Schutzanordnung erteilten Anordnungen aufzuheben, wenn
+- 1. klare Hinweise darauf vorliegen, dass die geschützte Person nicht im Inland wohnhaft oder aufhältig ist oder das österreichische Hoheitsgebiet verlassen hat,
+- 2. die Aufrechterhaltung der Weisung oder des gelinderen Mittels in einem vergleichbaren inländischen Verfahren nicht mehr zulässig wäre,
+- 3. der Fall des § 131 Z 2 vorliegt,
+- 4. einem inländischen Gericht nach erfolgter Anerkennung der Europäischen Schutzanordnung eine Entscheidung nach dem V. Hauptstück oder ein Ersuchen um Anerkennung und Vollstreckung nach einer der in § 124 Z 1 lit. a oder b genannten Verordnung oder nach einem der in § 124 Z 1 lit. c oder d genannten Übereinkommen übermittelt wird, oder
+- 5. die zuständige Behörde des Anordnungsstaates die Europäische Schutzanordnung widerruft (§ 130 Z 1).
+(2) In den Fällen nach Abs. 1 Z 2 kann das Gericht die zuständige Behörde des Anordnungsstaates vor Aufhebung der erteilten Anordnungen um Mitteilung ersuchen, ob der aufgrund der Europäischen Schutzanordnung vorgesehene Schutz der geschützten Person noch erforderlich ist.
+
+## § 133
+<!-- {"label":"§ 133","id":"NOR40166653","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
+
+**Kosten**
+§ 133. Die durch die Anerkennung einer Europäischen Schutzanordnung und die Erteilung von Anordnungen entstandenen Kosten mit Ausnahme jener, die ausschließlich im Hoheitsgebiet des Anordnungsstaates entstehen, sind vom Bund zu tragen.
+
+## § 134
+<!-- {"label":"§ 134","id":"NOR40166654","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
+
+**Zweiter Abschnitt**
+**Erwirkung der Anerkennung in einem anderen Mitgliedstaat**
+**Erlass einer Europäischen Schutzanordnung**
+§ 134. (1) Wurden einer natürlichen Person („gefährdende Person“) in einem Strafverfahren zum Schutz einer anderen Person („geschützte Person“) vor einer strafbaren Handlung gegen ihr Leben, ihre körperliche oder seelische Integrität, ihre Würde, ihre persönliche Freiheit oder ihre sexuelle Integrität Weisungen nach § 51 Abs. 2 StGB erteilt oder gelindere Mittel nach 173 Abs. 5 Z 3 bis 5 StPO angewendet, die den in § 122 Abs. 2 angeführten entsprechen, so hat das Gericht, das in erster Instanz erkannt hat, auf Antrag der geschützten Person, die ihren Wohnsitz oder Aufenthalt in einen anderen Mitgliedstaat verlegt hat oder verlegen will, eine Europäische Schutzanordnung zu erlassen, sofern dies zur Fortsetzung des Schutzes der geschützten Person im betreffenden Mitgliedstaat erforderlich ist.
+(2) Bei der Entscheidung über den Erlass einer Europäischen Schutzanordnung ist insbesondere die voraussichtliche Dauer des Aufenthalts der geschützten Person im Vollstreckungsstaat und deren Gefahrenlage zu berücksichtigen.
+(3) Vor dem Erlass einer Europäischen Schutzanordnung ist der Staatsanwaltschaft Gelegenheit zur Äußerung zu geben; es sind, sofern dies nicht bereits im Zuge der Antragstellung erfolgt ist, die geschützte Person und, sofern sie bisher zur Schutzmaßnahme nicht gehört wurde, die gefährdende Person zu hören.
+(4) Der Erlass einer Europäischen Schutzanordnung kommt nicht in Betracht, wenn die Voraussetzungen für die Erwirkung der Anerkennung und Überwachung nach dem V. Hauptstück oder für ein Ersuchen um Anerkennung und Vollstreckung nach einer der in § 124 Z 1 lit. a oder b genannten Verordnung oder nach einem der in § 124 Z 1 lit. c oder d genannten Übereinkommen vorliegen.
+(5) Gegen die Erlassung oder Nichterlassung einer Europäischen Schutzanordnung steht der Staatsanwaltschaft, der geschützten und, sofern sie bisher zur Schutzmaßnahme nicht gehört wurde, der gefährdenden Person die binnen 14 Tagen einzubringende Beschwerde an das Oberlandesgericht offen. Darüber sind die geschützte Person und gegebenenfalls auch die gefährdende Person zu belehren.
+
+## § 135
+<!-- {"label":"§ 135","id":"NOR40166655","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
+
+**Befassung eines anderen Mitgliedstaats**
+§ 135. (1) Das Gericht hat der zuständigen Behörde des Vollstreckungsstaates die ausgefüllte und unterzeichnete Europäische Schutzanordnung (Anhang XV) und, sofern dieser Staat nicht erklärt hat, Europäische Schutzanordnungen auch in deutscher Sprache zu akzeptieren, deren Übersetzung in eine Amtssprache des vollstreckenden Staates oder in eine andere von diesem akzeptierte Sprache zu übermitteln. Der Bundesminister für Justiz hat durch Verordnung zu verlautbaren, welche Mitgliedstaaten welche Amtssprachen akzeptieren.
+(2) Auf den Geschäftsverkehr ist § 14 Abs. 1 bis 5 sinngemäß anzuwenden. Ist die Europäische Schutzanordnung nicht auf dem Postweg übermittelt worden, so ist der zuständigen Behörde des Vollstreckungsstaats auf ihr Ersuchen das Original der Europäischen Schutzanordnung auf dem Postweg nachzureichen.
+
+## § 136
+<!-- {"label":"§ 136","id":"NOR40166656","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
+
+**Änderung oder Zurückziehung der Europäischen Schutzanordnung**
+§ 136. (1) Nach Verständigung durch die zuständige Behörde des Vollstreckungsstaats über einen Verstoß gegen die nach Anerkennung der Europäischen Schutzanordnung von dieser angeordneten Schutzmaßnahmen hat das Gericht zu prüfen, ob Anlass zur Verlängerung der Probezeit, zur Änderung der Anordnung, zum Widerruf der bedingten Strafnachsicht oder der bedingten Entlassung, zu einem nachträglichen Strafausspruch oder zur Verhängung der Untersuchungshaft und dementsprechend zur Änderung oder Aufhebung der Anordnung und zum Widerruf der Europäischen Schutzanordnung besteht. Vom Ergebnis der Prüfung ist die zuständige Behörde des Vollstreckungsstaates, gegebenenfalls unter Anschluss einer entsprechend geänderten Europäischen Schutzanordnung, so rasch wie möglich in Kenntnis zu setzen.
+(2) Ist die Anordnung in einer Entscheidung nach dem V. Hauptstück enthalten, die einem anderen Mitgliedstaat übermittelt wurde oder nach Erlass der Europäischen Schutzanordnung übermittelt wird, und hat die zuständige Behörde des vollstreckenden Staates im Sinn von § 2 Z 7 lit. f Folgeentscheidungen nach § 90 Abs. 1 getroffen, die sich auf die der Europäischen Schutzanordnung zugrunde liegende Schutzmaßnahme auswirken, so hat das Gericht die Europäische Schutzanordnung unverzüglich entsprechend zu ändern oder zu widerrufen.
+
+## § 137
+<!-- {"label":"§ 137","id":"NOR40166657","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
+
+**Beantwortung von Ersuchen**
+§ 137. Ein Ersuchen der zuständigen Behörde des Vollstreckungsstaats um Mitteilung, ob der aufgrund der Europäischen Schutzanordnung vorgesehene Schutz noch erforderlich ist, ist unverzüglich zu beantworten.
+
 ## § 138
 <!-- {"label":"§ 138","id":"NOR40166638","since":"2014-12-30","amended_by":"BGBl. I Nr. 107/2014"} -->
 
@@ -2137,3 +2295,17 @@ Liste des Mindestinhalts der Verständigungen Eurojusts (§ 67 Abs. 3)
   - a) ersuchender oder ausstellender Staat,
   - b) ersuchter oder erledigender Staat,
   - c) Beschreibung der Schwierigkeiten.
+
+## Anl. 15
+<!-- {"label":"Anl. 15","id":"NOR40166659","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
+
+**Anhang XV**
+Europäische Schutzanordnung nach Artikel 7 der Richtlinie 2011/99/EU des Europäischen Parlaments und des Rates vom 13. Dezember 2011 über die Europäische Schutzanordnung
+(Anm.: Anhang XV ist als PDF dokumentiert)
+
+## Anl. 16
+<!-- {"label":"Anl. 16","id":"NOR40166660","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
+
+**Anhang XVI**
+Formblatt nach Artikel 12 der Richtlinie 2011/99/EU des Europäischen Parlaments und des Rates vom 13. Dezember 2011 über die Europäische Schutzanordnung (Meldung eines Verstoßes gegen die aufgrund der Europäischen Schutzanordnung erlassene Maßnahme)
+(Anm.: Anhang XVI ist als PDF dokumentiert)
