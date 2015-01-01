@@ -213,23 +213,24 @@ Für die Informationspflichten im Zusammenhang mit Sicherheit und Gesundheitssch
 § 12a. Der Beschäftiger ist verpflichtet, den Überlasser über die für die Überlassung wesentlichen Umstände vor deren Beginn in Kenntnis zu setzen, insbesondere über die benötigte Qualifikation der überlassenen Arbeitskraft und die damit verbundene kollektivvertragliche Einstufung in den im Beschäftigerbetrieb für vergleichbare Arbeitnehmer für vergleichbare Tätigkeiten anzuwendenden Kollektivvertrag sowie über die im Beschäftigerbetrieb geltenden wesentlichen Arbeits- und Beschäftigungsbedingungen, welche in verbindlichen Bestimmungen allgemeiner Art festgelegt sind und sich auf Aspekte der Arbeitszeit und des Urlaubs beziehen. Gleiches gilt im Fall des § 10 Abs. 1 letzter Satz auch für verbindliche Bestimmungen allgemeiner Art das Entgelt betreffend.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40142953","since":"2014-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
+<!-- {"label":"§ 13","id":"NOR40166383","since":"2015-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **Aufzeichnungen**
 § 13. (1) Der Überlasser hat ab Aufnahme der Überlassungstätigkeit laufend Aufzeichnungen über die Überlassung von Arbeitskräften zu führen.
 (2) Die Aufzeichnungen haben zu enthalten:
 - 1. Vor- und Nach- oder Familiennamen, Sozialversicherungsnummer, Geburtsdatum, Geschlecht und Staatsangehörigkeit sowie Art der Verwendung (Arbeiter oder Angestellte) der überlassenen Arbeitskräfte,
-- 2. Namen der Beschäftiger und deren gesetzliche Interessenvertretung, bei Zugehörigkeit zu einer Wirtschaftskammer auch den zuständigen Fachverband der Wirtschaftskammer Österreich, mangels einer gesetzlichen Interessenvertretung jene freiwillige Berufsvereinigung, die den Kollektivvertrag abgeschlossen hat, der oder dessen Satzung für vergleichbare Arbeitnehmer des Beschäftigers wirksam ist (Berufsvereinigung),
+- 2. Namen und Anschrift der Beschäftiger sowie deren Umsatzsteueridentifikationsnummer und deren gesetzliche Interessenvertretung, bei Zugehörigkeit zu einer Wirtschaftskammer auch den zuständigen Fachverband der Wirtschaftskammer Österreich, mangels einer gesetzlichen Interessenvertretung jene freiwillige Berufsvereinigung, die den Kollektivvertrag abgeschlossen hat, der oder dessen Satzung für vergleichbare Arbeitnehmer des Beschäftigers wirksam ist (Berufsvereinigung),
 - 3. Beginn und Ende der Überlassungen für jede überlassene Arbeitskraft.
 (3) Der Überlasser hat die Aufzeichnungen gemäß Abs. 2 sowie die Ausfertigungen der Dienstzettel gemäß § 11 Abs. 4 und der Mitteilungen gemäß § 12 bis zum Ablauf von fünf Jahren nach der letzten Eintragung aufzubewahren.
 (4) Der Überlasser hat dem vom Bundesminister für Arbeit, Soziales und Konsumentenschutz beauftragten Dienstleister auf elektronischem Weg in einem leicht verarbeitbaren Format jährlich mit Ende Juli für das jeweils vorangegangene Jahr folgende Daten zu übermitteln:
 - 1. Vor- und Nach- oder Familiennamen, Geburtsdatum, Geschlecht, Staatsangehörigkeit und Arbeiter- oder Angestelltenverhältnis der von ihm beschäftigten überlassenen Arbeitskräfte und
 - 2. je beschäftigter Arbeitskraft jeweils Beginn und Ende der einzelnen Überlassungen sowie
-  - a) bei Zugehörigkeit des Beschäftigers zu einer Wirtschaftskammer den jeweiligen Fachverband oder
-  - b) bei Nichtzugehörigkeit des Beschäftigers zu einer Wirtschaftskammer die sonstige gesetzliche Interessenvertretung oder die Berufsvereinigung und deren allfällige fachliche Untergliederung, der der Beschäftiger angehört, und
+  - a) Namen und Anschrift des Beschäftigers sowie dessen Umsatzsteueridentifikationsnummer und
+  - b) bei Zugehörigkeit des Beschäftigers zu einer Wirtschaftskammer den jeweiligen Fachverband oder
+  - c) bei Nichtzugehörigkeit des Beschäftigers zu einer Wirtschaftskammer die sonstige gesetzliche Interessenvertretung oder die Berufsvereinigung und deren allfällige fachliche Untergliederung, der der Beschäftiger angehört, und
 - 3. das Bundesland (bei Überlassungen außerhalb Österreichs den Staat), in dem der Betrieb des Beschäftigers liegt.
 (5) Werden die Daten gemäß Abs. 4 nicht innerhalb von zwei Monaten ab Fälligkeit vollständig übermittelt, gilt dies als Nichtmeldung im Sinne des § 22 Abs. 1 Z 3 lit. c.
-(6) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann geeignete Unternehmen und Einrichtungen mit der Durchführung, Überprüfung und Auswertung der Erhebung gemäß Abs. 4 beauftragen. Datenschutzrechtlicher Auftraggeber bei derartigen Aufträgen ist der Bundesminister für Arbeit, Soziales und Konsumentenschutz. Der direkte Personenbezug (Vor- und Nach- oder Familiennamen, Geburtsmonat und tag) ist vom Bundesminister für Arbeit, Soziales und Konsumentenschutz oder vom beauftragten Dienstleister unmittelbar nach Erzeugung und Zuordnung des bereichsspezifischen Personenkennzeichens zu löschen.
+(6) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann geeignete Unternehmen und Einrichtungen mit der Durchführung, Überprüfung und Auswertung der Erhebung gemäß Abs. 4 beauftragen. Datenschutzrechtlicher Auftraggeber bei derartigen Aufträgen ist der Bundesminister für Arbeit, Soziales und Konsumentenschutz. Der direkte Personenbezug (Vor- und Nach- oder Familiennamen, Geburtsmonat und -tag) ist vom Bundesminister für Arbeit, Soziales und Konsumentenschutz oder vom beauftragten Dienstleister unmittelbar nach Erzeugung und Zuordnung des bereichsspezifischen Personenkennzeichens zu löschen.
 (7) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat jährlich eine Statistik zur Arbeitskräfteüberlassung zu erstellen. Darüber hinaus dürfen Verlaufsstatistiken erstellt werden.
 - 1. In der jährlichen Statistik zur Arbeitskräfteüberlassung sind folgende Daten zu veröffentlichen:
   - a) Gesamtzahl der unselbständig Beschäftigten;
@@ -238,7 +239,7 @@ Für die Informationspflichten im Zusammenhang mit Sicherheit und Gesundheitssch
   - d) Anzahl der im Inland und der aus dem Ausland überlassenen Arbeitskräfte, gegliedert nach Arbeitern, Angestellten, Geschlecht, Staatsangehörigkeit, dem Bundesland (Staat), in dem die überlassene Arbeitskraft beschäftigt wird, und der jeweiligen fachlichen Zugehörigkeit des Beschäftigers;
   - e) Dauer der jeweiligen Überlassungen (bis zu einem Monat, ein bis drei Monate, drei bis sechs Monate, sechs bis zwölf Monate, zwölf bis 36 Monate und über 36 Monate) sowie
   - f) Durchschnittliche Anzahl und Dauer der Dienstverhältnisse.
-- 2. Für den Zweck der Erstellung von Verlaufsstatistiken überlassener Arbeitskräfte darf der Bundesminister für Arbeit, Soziales und Konsumentenschutz zusätzlich die selbst ermittelten Daten gemäß § 25 Abs. 1 des Arbeitsmarktservicegesetzes (AMSG), BGBl. Nr. 313/1994, ausgenommen Gesundheitsdaten gemäß § 25 Abs. 1 Z 4 AMSG, und die vom Hauptverband der österreichischen Sozialversicherungsträger gemäß § 25 Abs. 2 AMSG übermittelten Daten indirekt personenbezogen (bPK) verwenden. Der indirekte Personenbezug ist zu beseitigen, sobald er für die statistische oder wissenschaftliche Arbeit nicht mehr benötigt wird. Soweit dies für mehrjährige Verlaufsstatistiken und analysen erforderlich ist, darf der indirekte Personenbezug (bPK) verschlüsselt bis zu 30 Jahre aufbewahrt werden. Die Wiederherstellung eines direkten Personenbezuges ist in jedem Fall unzulässig.
+- 2. Für den Zweck der Erstellung von Verlaufsstatistiken überlassener Arbeitskräfte darf der Bundesminister für Arbeit, Soziales und Konsumentenschutz zusätzlich die selbst ermittelten Daten gemäß § 25 Abs. 1 des Arbeitsmarktservicegesetzes (AMSG), BGBl. Nr. 313/1994, ausgenommen Gesundheitsdaten gemäß § 25 Abs. 1 Z 4 AMSG, und die vom Hauptverband der österreichischen Sozialversicherungsträger gemäß § 25 Abs. 2 AMSG übermittelten Daten indirekt personenbezogen (bPK) verwenden. Der indirekte Personenbezug ist zu beseitigen, sobald er für die statistische oder wissenschaftliche Arbeit nicht mehr benötigt wird. Soweit dies für mehrjährige Verlaufsstatistiken und -analysen erforderlich ist, darf der indirekte Personenbezug (bPK) verschlüsselt bis zu 30 Jahre aufbewahrt werden. Die Wiederherstellung eines direkten Personenbezuges ist in jedem Fall unzulässig.
 (8) Der Beschäftiger von aus dem EWR überlassenen Arbeitskräften hat Aufzeichnungen gemäß Abs. 2 Z 1 und 3 sowie über die jeweiligen Überlasser (insbesondere Namen und Sitz) zu führen, diese Aufzeichnungen sowie Ausfertigungen der Mitteilungen gemäß § 12 Abs. 3 bis zum Ablauf von fünf Jahren nach der letzten Eintragung aufzubewahren und die Verpflichtungen gemäß Abs. 4 zu erfüllen, wobei an Stelle der fachlichen Zugehörigkeit des Beschäftigers und des Bundeslandes, in dem der Beschäftigerbetrieb liegt, der Staat, in dem der Überlasser seinen Sitz hat, anzugeben ist.
 (9) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann, wenn ein Bedarf nach zeitnäherer Ermittlung der Daten besteht, nach Anhörung der gesetzlichen Interessenvertretungen durch Verordnung eine häufigere Übermittlung der Daten gemäß Abs. 4 anordnen.
 
@@ -293,23 +294,26 @@ des Betriebes zulässig ist;
 § 16a. Auf Überlassungen innerhalb des Europäischen Wirtschaftsraumes (EWR) ist § 16 nicht anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40142956","since":"2013-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
+<!-- {"label":"§ 17","id":"NOR40166384","since":"2015-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **Meldepflichten**
 § 17. (1) Der Überlasser, der gemäß § 135 Abs. 2 Z 1 der Gewerbeordnung 1994 (GewO) kein reglementiertes Gewerbe gemäß § 94 Z 72 GewO ausübt, hat die Überlassung von Arbeitskräften spätestens bis zum Ablauf des auf die erstmalige Überlassung folgenden Monates der zuständigen Gewerbebehörde zu melden.
-(2) Der Überlasser hat bei bewilligungsfreier Überlassung von Arbeitskräften vom Ausland nach Österreich die grenzüberschreitende Überlassung spätestens eine Woche vor der Arbeitsaufnahme in Österreich der Zentralen Koordinationsstelle für die Kontrolle der illegalen Beschäftigung (nach dem AuslBG und dem AVRAG) des Bundesministeriums für Finanzen zu melden. In Katastrophenfällen, bei unaufschiebbaren Arbeiten und bei kurzfristig zu erledigenden Aufträgen ist die Meldung unverzüglich vor Arbeitsaufnahme zu erstatten.
-(3) Die Meldung gemäß Abs. 2 hat folgende Angaben zu enthalten:
+((2) Der Überlasser hat bei bewilligungsfreier Überlassung von Arbeitskräften vom Ausland nach Österreich die grenzüberschreitende Überlassung der Zentralen Koordinationsstelle für die Kontrolle der illegalen Beschäftigung (nach dem AuslBG und dem AVRAG) des Bundesministeriums für Finanzen zu melden. Die Meldung ist jeweils spätestens eine Woche vor der Arbeitsaufnahme in Österreich zu erstatten; in Katastrophenfällen, bei unaufschiebbaren Arbeiten und bei kurzfristig zu erledigenden Aufträgen genügt die Meldung unverzüglich vor Arbeitsaufnahme. Änderungen der gemeldeten Daten sind unverzüglich zu erstatten. Die Übermittlung der Meldungen hat ausschließlich automationsunterstützt über die elektronischen Formulare des Bundesministeriums für Finanzen zu erfolgen.
+(3) Die Meldung gemäß Abs. 2 hat folgende Daten zu enthalten:
 - 1. Namen und Anschrift des Überlassers,
-- 2. Namen und Anschrift des Beschäftigers,
-- 3. Namen, Geburtsdaten, Sozialversicherungsnummern und Staatsangehörigkeit der überlassenen Arbeitskräfte,
-- 4. Beginn und voraussichtliche Dauer der Beschäftigung beim Beschäftiger,
-- 5. Höhe des jeder einzelnen Arbeitskraft gebührenden Entgelts,
-- 6. Orte der Beschäftigung,
-- 7. Art der Tätigkeit und Verwendung der einzelnen Arbeitskräfte.
-(4) Die Zentrale Koordinationsstelle für die Kontrolle der illegalen Beschäftigung hat die Meldungen gemäß Abs. 2 der zuständigen Gewerbebehörde zu übermitteln. Die Zentrale Koordinationsstelle hat eine Abschrift der Meldungen an den zuständigen Krankenversicherungsträger (§§ 26 und 30 ASVG), an die Bauarbeiter-Urlaubs- und Abfertigungskasse (BUAK) und an den Bundesminister für Arbeit, Soziales und Konsumentenschutz zu übermitteln.
+- 2. Namen und Anschrift der zur Vertretung nach außen Berufenen des Überlassers,
+- 3. Namen und Anschrift des Beschäftigers sowie dessen Umsatzsteueridentifikationsnummer und dessen Gewerbebefugnis oder Unternehmensgegenstand,
+- 4. Namen, Anschriften, Geburtsdaten, Sozialversicherungsnummern und Sozialversicherungsträger sowie Staatsangehörigkeit der überlassenen Arbeitskräfte,
+- 5. Beginn und voraussichtliche Dauer der Beschäftigung der einzelnen überlassenen Arbeitskräfte beim Beschäftiger,
+- 6. Orte der Beschäftigung, jeweils unter genauer Angabe der Anschrift, in Österreich,
+- 7. Höhe des jeder einzelnen Arbeitskraft nach den österreichischen Rechtsvorschriften gebührenden Entgelts,
+- 8. Art der Tätigkeit und Verwendung der einzelnen Arbeitskräfte unter Berücksichtigung des maßgeblichen österreichischen Kollektivvertrages,
+- 9. sofern für die Beschäftigung der überlassenen Arbeitskräfte im Sitzstaat des Überlassers eine behördliche Genehmigung erforderlich ist, jeweils die ausstellende Behörde sowie die Geschäftszahl, das Ausstellungsdatum und die Geltungsdauer oder eine Abschrift der Genehmigung,
+- 10. sofern die überlassenen Arbeitskräfte im Sitzstaat des Überlassers eine Aufenthaltsgenehmigung benötigen, jeweils die ausstellende Behörde sowie die Geschäftszahl, das Ausstellungsdatum und die Geltungsdauer oder eine Abschrift der Genehmigung.
+(4) Die Zentrale Koordinationsstelle für die Kontrolle der illegalen Beschäftigung hat die Meldungen gemäß Abs. 2 der zuständigen Gewerbebehörde zu übermitteln. Die Zentrale Koordinationsstelle hat die Meldungen an den zuständigen Krankenversicherungsträger (§§ 26 und 30 ASVG), an die Bauarbeiter-Urlaubs- und Abfertigungskasse (BUAK) und an den Bundesminister für Arbeit, Soziales und Konsumentenschutz zu übermitteln.
 (5) Die gemäß Abs. 1 zuständige Behörde hat, sofern es sich um Bautätigkeiten handelt, die Meldungen der Bauarbeiter- Urlaubs- und Abfertigungskasse zu übermitteln.
-(6) Sofern dies technisch möglich ist, haben die Meldungen elektronisch zu erfolgen.
-(7) Der Beschäftiger hat für jede nicht in Österreich sozialversicherungspflichtige überlassene Arbeitskraft Unterlagen über die Anmeldung der Arbeitskraft zur Sozialversicherung (Sozialversicherungsdokument A 1 nach der Verordnung (EG) Nr. 883/04 zur Koordinierung der Systeme der sozialen Sicherheit, ABl. Nr. L 166 vom 30.04.2004 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 465/2012, ABl. Nr. L 149 vom 8.6.2012 S. 4) sowie eine Abschrift der Meldung gemäß den Abs. 2 und 3 am Arbeits(Einsatz)ort bereitzuhalten.
+(6) Die zu übermittelnden Meldungen sind elektronisch zur Verfügung zu stellen.
+(7) Der Beschäftiger hat für jede nicht in Österreich sozialversicherungspflichtige überlassene Arbeitskraft Unterlagen über die Anmeldung der Arbeitskraft zur Sozialversicherung (Sozialversicherungsdokument A 1 nach der Verordnung (EG) Nr. 883/04 zur Koordinierung der Systeme der sozialen Sicherheit, ABl. Nr. L 166 vom 30.04.2004 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 465/2012, ABl. Nr. L 149 vom 8.6.2012 S. 4) sowie die Meldung gemäß den Abs. 2 und 3 am Arbeits(Einsatz)Ort in geeigneter Form zur Überprüfung bereitzuhalten oder zugänglich zu machen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40142957","since":"2013-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
@@ -349,7 +353,7 @@ des Betriebes zulässig ist;
 übermitteln.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40142960","since":"2013-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
+<!-- {"label":"§ 22","id":"NOR40166385","since":"2015-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **Strafbestimmungen**
 § 22. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde zu bestrafen
@@ -358,7 +362,7 @@ des Betriebes zulässig ist;
   - b) Arbeitskräfte in von Streik oder Aussperrung betroffene Betriebe überlässt (§ 9),
   - c) als Überlasser oder Beschäftiger an einer unzulässigen grenzüberschreitenden Überlassung (§ 16) beteiligt ist,
   - d) trotz Untersagung der Überlassungstätigkeit (§ 18) Arbeitskräfte überlässt;
-- 2. mit Geldstrafe von 500 € bis zu 5 000 €, im Wiederholungsfall von 1 000 € bis zu 10 000 €, wer die Meldungen gemäß § 17 Abs. 2 nicht rechtzeitig erstattet oder die erforderlichen Unterlagen entgegen § 17 Abs. 7 nicht bereit hält;
+- 2. mit Geldstrafe von 500 € bis zu 5 000 €, im Wiederholungsfall von 1 000 € bis zu 10 000 €, wer die Meldungen gemäß § 17 Abs. 2 nicht oder nicht rechtzeitig oder nicht vollständig oder wissentlich unrichtig erstattet oder die erforderlichen Unterlagen entgegen § 17 Abs. 7 nicht zur Überprüfung bereithält oder nicht zugänglich macht;
 - 3. mit Geldstrafe bis zu 1 000 €, im Wiederholungsfall von 500 € bis zu 2 000 €, wer
   - a) eine Arbeitskraft ohne Ausstellung eines Dienstzettels, der den Vorschriften des § 11 entspricht, überlässt,
   - b) die Mitteilungspflichten (§ 12 Abs. 1 bis 5 und § 12a) nicht einhält, wenn dadurch die Gefahr eines Schadens für die Arbeitskraft besteht,
@@ -372,6 +376,7 @@ des Betriebes zulässig ist;
 (2) Bei der Bemessung der Höhe der Geldstrafe nach Abs. 1 ist insbesondere auf den durch die Überlassung erzielten Ertrag oder sonstigen wirtschaftlichen Vorteil Bedacht zu nehmen.
 (3) Die Eingänge aus den gemäß Abs. 1 verhängten Geldstrafen fließen dem Arbeitsmarktservice zu.
 (4) Bei grenzüberschreitender Arbeitskräfteüberlassung gilt die Verwaltungsübertretung als in jenem Sprengel der Bezirksverwaltungsbehörde begangen, in dem der Arbeits(Einsatz)ort der nach Österreich überlassenen Arbeitnehmer/innen liegt, bei wechselnden Arbeits(Einsatz)orten am Ort der Kontrolle.
+(5) Die Abgabenbehörden und deren Prüforgane (Finanzpolizei) haben Parteistellung in Verwaltungsstrafverfahren nach Abs. 1.
 
 ## § 22a
 <!-- {"label":"§ 22a","id":"NOR40166386","since":"2014-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
@@ -397,7 +402,7 @@ des Betriebes zulässig ist;
 (9) Vorstand und Kontrollausschuss fassen ihre Beschlüsse mit einfacher Mehrheit der Stimmen. Bei Stimmengleichheit entscheidet der Vorsitzende. Für die Beschlussfassung der Geschäftsordnung ist eine Zweidrittel-Mehrheit erforderlich. In der Geschäftsordnung können weitere Angelegenheiten festgelegt werden, in denen eine Zweidrittel-Mehrheit erforderlich ist.
 
 ## § 22c
-<!-- {"label":"§ 22c","id":"NOR40166387","since":"2014-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
+<!-- {"label":"§ 22c","id":"NOR40166388","since":"2015-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **Aufgaben**
 § 22c. (1) Aufgabe des Fonds ist es, (ehemalige) Arbeitnehmer von Überlassungsbetrieben bei der Verstetigung ihrer Arbeitsverhältnisse, (Zusatz-)Qualifizierung und Verbesserung ihrer Chancen am Arbeitsmarkt sowie auch während Zeiten der Arbeitslosigkeit im Sinne des § 12 des Arbeitslosenversicherungsgesetzes 1977 (AlVG) zu unterstützen.
@@ -417,13 +422,13 @@ des Betriebes zulässig ist;
 (8) Die Zentrale Koordinationsstelle für die Kontrolle der illegalen Beschäftigung nach dem Ausländerbeschäftigungsgesetz und dem Arbeitsvertragsrechts-Anpassungsgesetz des Bundesministeriums für Finanzen hat dem Fonds oder einem von diesem beauftragten Dienstleister für die Einhebung von Beiträgen nach § 22d Abs. 2 und 4 und für die Erbringung von Leistungen für vom Ausland überlassene Arbeitnehmer die Daten gemäß § 17 Abs. 3 zur Verfügung zu stellen.
 
 ## § 22d
-<!-- {"label":"§ 22d","id":"NOR40142965","since":"2013-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
+<!-- {"label":"§ 22d","id":"NOR40166389","since":"2015-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **Aufbringung der Mittel**
 § 22d. (1) Die Überlasser haben für die von ihnen zum Zweck der Überlassung an Dritte beschäftigten Arbeitnehmer einen Beitrag an den Fonds zu entrichten. Der Beitragssatz beträgt im Jahr 2013 0,25 vH, im Jahr 2014 0,35 vH, im Jahr 2015 0,6 vH und ab 2016 0,8 vH der Beitragsgrundlage. Die Beitragsgrundlage ist die nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, geltende allgemeine Beitragsgrundlage bis zur Höhe der gemäß § 45 ASVG festgelegten Höchstbeitragsgrundlage. Von Sonderzahlungen (§ 49 Abs. 2 ASVG) sind Sonderbeiträge an den Fonds mit dem jeweils gleichen Hundertsatz zu entrichten.
 (2) Die Beiträge gemäß Abs. 1 sind auch von Überlassern ohne Sitz in Österreich für nach Österreich überlassene Arbeitnehmer an den Fonds zu entrichten. Beitragsgrundlage ist das Entgelt des Arbeitnehmers (§ 17 Abs. 3 Z 5), jedoch höchstens bis zu einem Betrag, der der gemäß § 45 ASVG festgelegten Höchstbeitragsgrundlage entspricht.
 (3) Für die Einhebung der Beiträge und Sonderbeiträge gemäß Abs. 1 gelten die Vorschriften der gesetzlichen Krankenversicherung über den Abzug des Versicherungsbeitrages vom Entgelt. Die Beiträge sind zusammen mit den Beiträgen zur Sozialversicherung vom zuständigen Sozialversicherungsträger einzuheben und an den Fonds weiterzuleiten.
-(4) Die Beiträge für vom Ausland überlassene Arbeitnehmer sind vom Überlasser an den Fonds zu entrichten. Der Fonds kann mit der Beitragseinhebung einen Dienstleister beauftragen. Kommt der Überlasser der Verpflichtung zur Beitragsentrichtung nicht nach, hat der Fonds bzw. der Dienstleister die offenen Beiträge im Gerichtsweg einzuklagen. Zuständiges Gericht ist das Arbeits- und Sozialgericht Wien.
+(4) Die Beiträge für vom Ausland überlassene Arbeitnehmer, die nicht der Sozialversicherungspflicht in Österreich unterliegen, sind vom Überlasser an den Fonds zu entrichten. Der Fonds kann mit der Beitragseinhebung einen Dienstleister beauftragen. Kommt der Überlasser der Verpflichtung zur Beitragsentrichtung nicht nach, hat der Fonds bzw. der Dienstleister die offenen Beiträge im Gerichtsweg einzuklagen. Zuständiges Gericht ist das Arbeits- und Sozialgericht Wien.
 (5) Die zuständigen Sozialversicherungsträger sind berechtigt, als Abgeltung für deren Aufwendungen eine Vergütung von den eingehobenen (überwiesenen) Beiträgen (Sonderbeiträgen) in Höhe von 0,5 vH einzubehalten.
 (6) Die einem Dienstleister (§ 22c Abs. 5) aus der Einhebung der Beiträge nach Abs. 4 und aus der Abwicklung der übertragenen Tätigkeiten entstehenden Aufwendungen sind aus Mitteln des Fonds nach folgenden Grundsätzen zu erstatten: Aufwendungen für vom Dienstleister beauftragte Leistungen sind nach Anfall zu ersetzen. Für die Erbringung von Leistungen durch den Dienstleister gebührt diesem eine einmalige Vergütung für die Ersteinrichtung sowie eine jährliche Vergütung, die durch Verordnung des Bundesministers für Arbeit, Soziales und Konsumentenschutz nach Anhörung des Fonds und des Dienstleisters festzulegen sind. Diese Vergütungen unterliegen nicht der Umsatzsteuer.
 (7) Vom Bund nach Maßgabe des § 6a des Arbeitsmarktpolitik-Finanzierungsgesetzes (AMPFG), BGBl. Nr. 315/1994, an den Fonds überwiesene Mittel sind für Zwecke der Weiterbildung zu verwenden und können bis Ende 2016 auch für andere Aufgaben des Fonds verwendet werden.
