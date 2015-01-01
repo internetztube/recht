@@ -12,6 +12,32 @@ language_status: "official"
 
 # Land- und Forstwirtschaft-Pauschalierungsverordnung 2015
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR40163171","since":"2015-01-01","amended_by":"BGBl. II Nr. 164/2014"} -->
+
+**1. Abschnitt**
+**Anwendungsbereich**
+§ 1. (1) Der Gewinn eines land- und forstwirtschaftlichen Betriebes, kann nach den Bestimmungen dieser Verordnung ermittelt werden, wenn
+- 1. dessen Einheitswert 130 000 Euro nicht übersteigt und
+- 2. dessen Inhaber hinsichtlich dieses Betriebes nicht freiwillig Bücher führt und
+- 3. die Anwendung der Verordnung nicht gemäß Abs. 1a ausgeschlossen ist.
+Die Anwendung der Verordnung ist nur auf den gesamten land- und forstwirtschaftlichen Betrieb zulässig. Eine Anwendung auf bloß einzelne Betriebszweige oder einzelne betriebliche Teiltätigkeiten ist unzulässig.
+(1a) Wurden in zwei aufeinander folgenden Kalenderjahren Umsätze iSd § 125 BAO von jeweils mehr als 400 000 Euro erzielt, kann mit Beginn des darauf zweitfolgenden Kalenderjahres der Gewinn des land- und forstwirtschaftlichen Betriebes nicht mehr nach den Bestimmungen dieser Verordnung ermittelt werden, es sei denn der Inhaber macht glaubhaft, dass die Umsatzgrenze nur vorübergehend und auf Grund besonderer Umstände überschritten worden ist und beantragt die weitere Anwendung dieser Verordnung. Der Gewinn eines land- und forstwirtschaftlichen Betriebes kann mit Beginn des darauf folgenden Kalenderjahres wieder nach den Bestimmungen dieser Verordnung ermittelt werden, wenn diese Umsatzgrenze in zwei aufeinanderfolgenden Kalenderjahren nicht überschritten wird.
+(2) Als maßgebender Einheitswert des land- und forstwirtschaftlichen Betriebes gilt der Einheitswert für das während des Veranlagungsjahres bewirtschaftete land- und forstwirtschaftliche Vermögen zuzüglich der Einheitswertanteile der während des Veranlagungsjahres bewirtschafteten Zupachtungen, Zukäufe und zur Nutzung übernommenen Flächen und abzüglich der Einheitswertanteile der während des Veranlagungsjahres nicht selbst bewirtschafteten Verpachtungen, Verkäufe und zur Nutzung überlassenen Flächen. Für die Ermittlung der Einheitswertanteile der Zu- und Verpachtungen, der Zu- und Verkäufe bzw. der zur Nutzung übernommenen und überlassenen Flächen ist hinsichtlich des Hektarsatzes § 125 Abs. 1 lit. b der Bundesabgabenordnung – BAO, BGBl. Nr. 194/1961, in der jeweils geltenden Fassung maßgebend.
+(3) Für die Anwendung der Voll- oder Teilpauschalierung gilt Folgendes:
+- 1. Wird am 31. Dezember eines Jahres eine der in § 2 Abs. 1 Z 1, 2 oder 3 genannten Grenzen überschritten, sind im Folgejahr die §§ 9 bis 14 anzuwenden.
+- 2. Wird am 31. Dezember eines Jahres der maßgebende Teileinheitswert gemäß § 3 Abs. 2 überschritten, ist im Folgejahr § 3 Abs. 2 anzuwenden.
+- 3. Wird am 31. Dezember eines Jahres die selbst bewirtschaftete weinbaulich genutzte Grundfläche von 60 Ar überschritten, ist im Folgejahr § 4 Abs. 2 anzuwenden.
+- 4. Wird am 31. Dezember eines Jahres die selbst bewirtschaftete Grundfläche für Intensivobstanlagen zur Produktion von Tafelobst von zehn Hektar überschritten, ist im Folgejahr § 6 Abs. 2 anzuwenden.
+- 5. Werden am 31. Dezember eines Jahres die in § 2 Abs. 1 Z 1, 2 oder 3 genannten Grenzen unterschritten und wird die sozialversicherungsrechtliche Beitragsgrundlagenoption gemäß § 23 Abs. 1a des Bauern-Sozialversicherungsgesetzes – BSVG, BGBl. Nr. 559/1978, in der jeweils geltenden Fassung oder die Option nach § 2 Abs. 3 nicht ausgeübt, sind im Folgejahr die §§ 9 bis 14 nicht mehr anzuwenden.
+- 6. Wird am 31. Dezember eines Jahres der maßgebende Teileinheitswert gemäß § 3 Abs. 2 unterschritten, ist im Folgejahr § 3 Abs. 2 nicht mehr anzuwenden, es sei denn die §§ 9 bis 14 sind für den gesamten land- und forstwirtschaftlichen Betrieb anzuwenden.
+- 7. Wird am 31. Dezember eines Jahres die selbst bewirtschaftete weinbaulich genutzte Grundfläche von mehr als 60 Ar unterschritten, ist im Folgejahr § 4 Abs. 2 nicht mehr anzuwenden, es sei denn die §§ 9 bis 14 sind für den gesamten land- und forstwirtschaftlichen Betrieb anzuwenden.
+- 8. Wird am 31. Dezember eines Jahres die selbst bewirtschaftete Grundfläche für Intensivobstanlagen zur Produktion von Tafelobst von mehr als zehn Hektar unterschritten, ist im Folgejahr § 6 Abs. 2 nicht mehr anzuwenden, es sei denn die §§ 9 bis 14 sind für den gesamten land- und forstwirtschaftlichen Betrieb anzuwenden.
+- 9. Bei der Ermittlung des maßgebenden Einheitswertes gemäß § 2 bzw. des maßgebenden Teileinheitswertes gemäß § 3 Abs. 2 ist § 125 Abs. 1 lit. b BAO sinngemäß anzuwenden, wobei der Steuerpflichtige zum 31. Dezember jenen Hektarsatz zugrunde zu legen hat, der im zuletzt vor diesem Stichtag ergangenen Einheitswertbescheid festgestellt wurde.
+- 10. Wird vom Steuerpflichtigen glaubhaft gemacht, dass die Grenze des § 2 Abs. 1 Z 3 nur vorübergehend überschritten worden ist, kann auf Antrag die Gewinnermittlung mittels Vollpauschalierung beibehalten werden.
+(4) Durch diese Verordnung werden nur die regelmäßig in den Betrieben anfallenden Rechtsgeschäfte und Vorgänge pauschal berücksichtigt. Nicht regelmäßig in den Betrieben anfallende Vorgänge (zB die Veräußerung von Grundstücken nach § 30 EStG 1988 oder von Kapitalvermögen gemäß § 27 Abs. 3 und 4 EStG 1988) sind daher gesondert zu erfassen.
+(5) Abweichend von den Abs. 1 bis 4 können aus der Veräußerung von forstwirtschaftlich genutzten Flächen entstehende Gewinne mit 35% des auf Grund und Boden, stehendes Holz und Jagdrecht entfallenden Veräußerungserlöses angenommen werden, sofern dieser 250 000 Euro im Kalenderjahr nicht überschreitet. Dies gilt abweichend von Abs. 1 auch für Betriebe, für die der Gewinn durch Buchführung gemäß § 4 Abs. 1 EStG 1988 oder vollständige Einnahmen-Ausgaben-Rechnung gemäß § 4 Abs. 3 EStG 1988 ermittelt wird.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40150558","since":"2015-01-01"} -->
 
@@ -50,6 +76,28 @@ Liegt dem Einheitswert einer forstwirtschaftlich genutzten Grundfläche keine Mi
 (2) Die Betriebsausgaben betragen 70% der Betriebseinnahmen (einschließlich Umsatzsteuer), mindestens aber 5 000 Euro je Hektar weinbaulich genutzter Grundflächen, höchstens jedoch die Höhe der Betriebseinnahmen.
 (3) Ist der Gewinn aus Weinbau gemäß Abs. 1 erster Satz gesondert zu ermitteln, ist der auf die weinbaulich genutzten Grundflächen entfallende Teil des Einheitswertes bei der Berechnung des Grundbetrages (§ 2) auszuscheiden.
 (4) Übersteigt die selbst bewirtschaftete weinbaulich genutzte Grundfläche nicht 60 Ar, sind abweichend von Abs. 1 zweiter Satz die Gewinne aus dem Buschenschank und Bouteillenweinverkauf durch Einnahmen-Ausgaben-Rechnung gesondert zu ermitteln, wobei Abs. 2 anzuwenden ist.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40163172","since":"2015-01-01","amended_by":"BGBl. II Nr. 164/2014"} -->
+
+**Gartenbau**
+§ 5. (1) Der Gewinn aus Gartenbau (§ 49 BewG. 1955) ist durch Einnahmen-Ausgaben-Rechnung zu ermitteln.
+(2) Die Betriebsausgaben sind mit einem Durchschnittssatz von 70% der Betriebseinnahmen (einschließlich Umsatzsteuer) anzusetzen. Neben diesem Durchschnittssatz sind die Ausgaben für Löhne (einschließlich Lohnnebenkosten) als zusätzliche Betriebsausgaben zu berücksichtigen. Der Abzug der Betriebsausgaben darf nur bis zur Höhe der Betriebseinnahmen erfolgen.
+(3) Abweichend von den Bestimmungen der Abs. 1 und 2 sind für die Ermittlung des Gewinnes aus Gartenbau flächenabhängige Durchschnittssätze anzuwenden. Voraussetzung dafür ist, dass der ausschließliche Betriebsgegenstand in der Lieferung eigener gärtnerischer Erzeugnisse an Wiederverkäufer besteht. Diese Voraussetzung ist auch erfüllt, wenn die Einnahmen aus anderen Lieferungen – ausgenommen aus Anlagenverkäufen – und aus anderen Leistungen nachhaltig insgesamt nicht mehr als 2 000 Euro (einschließlich Umsatzsteuer) jährlich betragen. Als Wiederverkäufer gelten Betriebe, die gewerbsmäßig die ihnen gelieferten Erzeugnisse entweder unverändert oder nach Bearbeitung oder Verarbeitung weiterveräußern. Die Durchschnittssätze betragen:
+| Gärtnerisch genutzte Fläche | Euro/m² |
+| Freiland für Schnittblumen, Gemüse, Bauflächen, Hof, Wege, Folientunnel kleiner 3,5m Basisbreite, Rasenerzeugung | 0,13 |
+| Freiland für Beeren- Obst- und Ziergehölze, Stauden; Rebschulen | 0,25 |
+| Freiland für Forstgehölze | 0,10 |
+| Folientunnel mit 3,5m bis 7,5m Basisbreite; Folientunnel einfach für Feldgemüse und Obstbau mit mindestens 3,5m Basisbreite | 0,34 |
+| Folientunnel größer 7,5m Basisbreite | 0,45 |
+| Foliengewächshaus einfach | 0,67 |
+| Foliengewächshaus normal | 1,50 |
+| Foliengewächshaus gut | 2,17 |
+| Gewächshaus älter als 30 Jahre | 1,64 |
+| Gewächshaus über 20 bis 30 Jahre | 2,17 |
+| Gewächshaus bis 20 Jahre alt | 2,43 |
+(4) Das Ausmaß der überdachten Kulturflächen bestimmt sich nach dem Flächenausmaß, das die Innenseiten der überdachten Flächen umschließt.
+(5) Bei der Ermittlung des Grundbetrages (§ 2) scheidet der auf die gärtnerisch genutzten Grundflächen entfallende Anteil des Einheitswertes aus.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40150562","since":"2015-01-01"} -->
@@ -135,3 +183,12 @@ Liegt dem Einheitswert einer forstwirtschaftlich genutzten Grundfläche keine Mi
 **5. Abschnitt**
 **Wechsel der Gewinnermittlungsart**
 § 16. Geht der Steuerpflichtige von der pauschalen Gewinnermittlung auf Grund dieser Verordnung zur Gewinnermittlung nach § 4 Abs. 1 oder zur Gewinnermittlung nach § 4 Abs. 3 EStG 1988 über, so ist eine erneute pauschale Ermittlung der Einkünfte aus Land- und Forstwirtschaft auf Grund dieser oder einer dieser Verordnung nachfolgenden Pauschalierungsverordnung frühestens nach Ablauf von fünf Wirtschaftsjahren zulässig.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40163173","since":"2015-01-01","amended_by":"BGBl. II Nr. 164/2014"} -->
+
+**6. Abschnitt**
+**Zeitlicher Anwendungsbereich**
+§ 17. (1) Diese Verordnung in der Fassung der Verordnung BGBl. II Nr. 164/2014, tritt mit 1. Jänner 2015 in Kraft und ist erstmals für Veranlagungszeiträume anzuwenden, für die gemäß § 20c BewG 1955 festgestellte Einheitswerte gemäß § 20 Abs. 3 BewG. 1955 erstmalig anzuwenden sind.
+(2) § 8 ist auf den Wechsel von der pauschalen Gewinnermittlung in Anwendung der LuF-PauschVO 2011, BGBl. II Nr. 471/2010 in der Fassung der Verordnung BGBl. II Nr. 164/2014, zur pauschalen Gewinnermittlung in Anwendung dieser Verordnung entsprechend anzuwenden.
+(3) Die LuF-PauschVO 2011, BGBl. II Nr. 471/2010 in der Fassung der Verordnung BGBl. II Nr. 4/2011, ist auf Veranlagungen für das Kalenderjahr 2015 und die folgenden Kalenderjahre weiterhin anzuwenden, wenn die Anwendungsvorausetzungen gemäß Abs. 1 nicht erfüllt sind.
