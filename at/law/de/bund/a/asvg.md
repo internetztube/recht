@@ -3961,7 +3961,7 @@ besteht die Vermutung, daß er das Kind tatsächlich und überwiegend erzogen ha
 Hinsichtlich der in Z 2 genannten Personen kann der Elternteil, der im maßgeblichen Zeitraum der Pflichtversicherung in der Pensionsversicherung unterlegen ist, diese Vermutung widerlegen.
 (6) Waren beide Elternteile in der Pensionsversicherung pflichtversichert oder lag bei keinem der Elternteile eine Pflichtversicherung in der Pensionsversicherung bzw. ein Kinderbetreuungsgeldbezug oder Karenzgeldbezug vor oder bezogen beide Elternteile Karenzgeld (Karenzgeld bei Teilzeitbeschäftigung), besteht die Vermutung, daß die weibliche Versicherte das Kind tatsächlich und überwiegend erzogen hat. Diese Vermutung kann widerlegt werden.
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 145/2003)
-(8) Für jeden Ersatzmonat auf Grund der Erziehung eines Wahl- oder Pflegekindes (Abs. 2 Z 5 und 6) ist aus Mitteln des Ausgleichsfonds für Familienbeihilfen ein Beitrag in der Höhe von 22,8% der Beitragsgrundlage zu entrichten. Beitragsgrundlage für den Kalendertag ist der Betrag nach § 76b Abs. 4.
+(8) Für jeden Ersatzmonat auf Grund der Erziehung eines Wahl- oder Pflegekindes (Abs. 2 Z 5 und 6) ist aus Mitteln des Ausgleichsfonds für Familienbeihilfen ein Beitrag in der Höhe von 22,8% der Beitragsgrundlage zu entrichten. Beitragsgrundlage für den Kalendertag ist der Betrag nach § 76b Abs. 4 in der am 31. Dezember 2014 geltenden Fassung.
 
 ## § 228
 <!-- {"label":"§ 228","id":"NOR40066986","since":"2005-08-11","amended_by":"BGBl. I Nr. 88/2005"} -->
