@@ -73,7 +73,7 @@ des Ausgangsbetrages nach § 2.
 § 5. Außer den Bezügen gebührt dem Organ für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von einem Sechstel der Summe der Bezüge, die ihm nach diesem Bundesgesetz für das betreffende Kalendervierteljahr tatsächlich zustehen (13. und 14. Monatsbezug).
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40042207","since":"2003-07-01","amended_by":"BGBl. I Nr. 38/2003"} -->
+<!-- {"label":"§ 6","id":"NOR40166616","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
 **Bezugsfortzahlung**
 § 6. (1) Haben Organe keinen Anspruch auf die Fortsetzung einer Erwerbstätigkeit, gebührt ihnen bei Beendigung ihrer Funktionsausübung auf Antrag eine Fortzahlung von 75% der monatlichen Bezüge unter anteilsmäßiger Berücksichtigung der Sonderzahlungen.
@@ -84,7 +84,7 @@ des Ausgangsbetrages nach § 2.
 - 3. aus einer Pension
 besteht.
 (3) Die Bezugsfortzahlung gebührt
-- 1. Anspruchsberechtigten, die nach dem § 2 des Unvereinbarkeitsgesetzes 1983 keinen anderen Beruf ausüben dürfen, für die Dauer von höchstens 6 Monaten,
+- 1. Anspruchsberechtigten, die nach dem § 2 des Unvereinbarkeits- und Transparenz-Gesetzes 1983, BGBl. Nr. 330/1983, keinen anderen Beruf ausüben dürfen, für die Dauer von höchstens 6 Monaten,
 - 2. sonstigen Anspruchsberechtigten für die Dauer von höchstens 3 Monaten.
 (4) Der Anspruch auf Bezugsfortzahlung besteht nicht, wenn ein Anspruch
 - 1. auf eine Geldleistung nach Abs. 2 Z 1 bis 3 deswegen nicht besteht, weil das Organ darauf verzichtet hat, oder
@@ -99,6 +99,12 @@ besteht.
 § 7. (1) Die Bezüge sind im voraus am Anfang eines jeden Monats auszuzahlen. Ist der Auszahlungstag kein Arbeitstag, sind die Bezüge und die Sonderzahlung am vorhergehenden Arbeitstag auszuzahlen.
 (2) Die für das erste Kalendervierteljahr gebührende Sonderzahlung ist am 1. März, die für das zweite Kalendervierteljahr gebührende Sonderzahlung am 1. Juni, die für das dritte Kalendervierteljahr gebührende Sonderzahlung am 1. September und die für das vierte Kalendervierteljahr gebührende Sonderzahlung am 1. Dezember auszuzahlen.
 (3) Das Organ hat dafür zu sorgen, daß die ihm gebührenden Geldleistungen unbar auf ein Konto überwiesen werden können. Ist der auszuzahlende Nettobetrag nicht durch 10 Cent teilbar, sind Restbeträge von weniger als 5 Cent zu vernachlässigen und Restbeträge von 5 Cent und mehr auf volle 10 Cent aufzurunden („kaufmännische Rundung“).
+
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40166621","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
+
+**Einbehaltung von Ordnungsgeldern bei Mitgliedern des Nationalrates**
+§ 7a. Die gemäß den Bestimmungen des Bundesgesetzes über die Geschäftsordnung des Nationalrates festgesetzten Ordnungsgelder für Mitglieder des Nationalrates sind im Auftrag des Präsidenten des Nationalrates von den nach diesem Bundesgesetz bestehenden Ansprüchen der Mitglieder des Nationalrates in Abzug zu bringen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12016215","since":"1997-08-01"} -->
@@ -117,10 +123,10 @@ besteht.
 (3) Mit Einverständnis des Präsidenten des Bundesrates ist dessen Dienstwagen auch seinen Stellvertretern für Dienstfahrten in der Bundeshauptstadt zur Verfügung zu stellen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40163694","since":"2014-08-01","amended_by":"BGBl. I Nr. 57/2014"} -->
+<!-- {"label":"§ 10","id":"NOR40166617","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
 **Vergütung der Aufwendungen von Mitgliedern des Nationalrates und des Bundesrates**
-§ 10. (1) Den Mitgliedern des Nationalrates und des Bundesrates gebührt für alle Aufwendungen, die ihnen durch die Ausübung des Mandates entstehen (Fahrtkosten, Aufenthaltskosten, Bürokosten einschließlich der Betriebsausgaben und Ausgaben für Mitarbeiter, soweit sie nicht nach dem Parlamentsmitarbeitergesetz, BGBl. Nr. 288/1992, vergütet werden, alle sonstigen Aufwendungen mit Ausnahme allfälliger Bewirtungskosten), eine Vergütung in der Höhe der tatsächlichen Kosten, höchstens aber bis zu 12% des Ausgangsbetrags eines monatlichen Gehalts eines Bundesbeamten des Allgemeinen Verwaltungsdienstes, Verwendungsgruppe A1, Gehaltsstufe 16 je Monat.
+§ 10. (1) Den Mitgliedern des Nationalrates und des Bundesrates gebührt für alle Aufwendungen, die ihnen durch die Ausübung des Mandates entstehen (Fahrtkosten, Aufenthaltskosten, Bürokosten einschließlich der Betriebsausgaben und Ausgaben für Mitarbeiter, soweit sie nicht nach dem Parlamentsmitarbeiterinnen- und Parlamentsmitarbeitergesetz, BGBl. Nr. 288/1992, vergütet werden, alle sonstigen Aufwendungen mit Ausnahme allfälliger Bewirtungskosten), eine Vergütung in der Höhe der tatsächlichen Kosten, höchstens aber bis zu 12% des Ausgangsbetrags eines monatlichen Gehalts eines Bundesbeamten des Allgemeinen Verwaltungsdienstes, Verwendungsgruppe A1, Gehaltsstufe 16 je Monat.
 (2) Für Mitglieder des Nationalrates und des Bundesrates, deren Wohnsitz vom Parlament so weit entfernt ist, daß die Anreise zum Parlament unter Berücksichtigung der tatsächlichen Verkehrsverhältnisse länger als eine Stunde dauert, erhöht sich der Betrag nach Abs. 1 um je 6 % des Ausgangsbetrages nach Abs. 1 für jede angefangene halbe Stunde der nach den Abs. 3 und 4 ermittelten zusätzlichen Anreisedauer.
 (3) Nach der Angelobung des Mitgliedes ist mit Bescheid festzustellen, wie lange es nach den tatsächlichen Verkehrsverhältnissen im Durchschnitt zur Anreise von seinem Wohnsitz zum Parlament benötigt. An die Stelle des Wohnsitzes tritt der Ort des Mittelpunktes der politischen Tätigkeit des Mitgliedes, wenn es üblicherweise von diesem anreist.
 (4) Der Ermittlung der Anreisedauer ist das für das Mitglied zeitlich günstigste Verkehrsmittel zugrunde zu legen. Hiefür kann auch ein Flugzeug in Betracht kommen, wenn der nach Abs. 3 maßgebende Wohnsitz oder Ort des Mittelpunktes der politischen Tätigkeit in Vorarlberg, Tirol oder Kärnten liegt.
@@ -216,11 +222,11 @@ der Beitragsgrundlage gemäß § 12 für jeden Monat des Anspruches auf Bezug od
 § 14a. Für Organe gemäß § 12 Abs. 1a sind Pensionskonten unter sinngemäßer Anwendung der §§ 49m bis 49o des Bezügegesetzes, BGBl. Nr. 273/1972, zu führen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12016222","since":"1997-08-01"} -->
+<!-- {"label":"§ 15","id":"NOR40166618","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
 **5. Abschnitt**
 **Freiwillige Pensionsvorsorge**
-§ 15. (1) Für ein Organ, das nach dem § 2 des Unvereinbarkeitsgesetzes 1983 keinen anderen Beruf ausüben darf, ist ein Betrag von 10%
+§ 15. (1) Für ein Organ, das nach dem § 2 des Unvereinbarkeits- und Transparenz-Gesetzes 1983, BGBl. Nr. 330/1983, keinen anderen Beruf ausüben darf, ist ein Betrag von 10%
 - 1. der ihm nach den §§ 3 und 4 gebührenden Bezüge und
 - 2. der Sonderzahlungen
 in die vom Organ ausgewählte Pensionskasse oder an ein von ihm ausgewähltes Versicherungsunternehmen für einen Versicherungsvertrag für eine Rentenversicherung ohne Rückkaufsrecht zu leisten.
@@ -298,8 +304,8 @@ in die vom Organ ausgewählte Pensionskasse oder an ein von ihm ausgewähltes Ve
 § 23. Auf Mitglieder des Europäischen Parlaments, die vor dem Inkrafttreten des Abgeordnetenstatuts des Europäischen Parlaments diesem bereits angehörten und wiedergewählt wurden und dem Präsidenten des Europäischen Parlaments bis zum 13. August 2009 schriftlich erklärt haben, dass auf sie weiterhin die Bestimmungen dieses Bundesgesetzes anzuwenden sind, sind § 1 Abs. 1, § 3 Abs. 1 Z 13 und Abs. 3, die Überschrift zu § 10, § 10 Abs. 9 und § 20 Z 1 in der bis zum Ablauf des 13. Juli 2009 geltenden Fassung weiter anzuwenden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40130033","since":"2012-01-01","amended_by":"BGBl. I Nr. 52/2011"} -->
+<!-- {"label":"§ 24","id":"NOR40166620","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
 **Übergangsbestimmung zur Novelle BGBl. I Nr. 52/2011**
 § 24. (1) Abweichend von § 13 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2011 ist bis zum 31. März 2012 ein Anrechnungsbetrag für alle Kalenderjahre vor dem Jahr 2012 zu leisten, wenn in diesen Jahren Pensionsversicherungsbeiträge nach § 12 Abs. 1 entrichtet worden sind und für diese Zeiten noch kein Anrechnungsbetrag nach § 13 Abs. 3 geleistet wurde.
-(2) Für Aufwendungen parlamentarischer Mitarbeiter im Sinne des Parlamentsmitarbeiterinnen- und Parlamentsmitarbeitergesetzes, die im Jahr 2011 entstehen, gelten abweichend von dem in § 10 Abs. 10 vorgesehenen Prozentsatz von höchstens 2 % bzw. 1 % des Ausgangsbetrages 1 % bzw. 0,5 % des Ausgangsbeitrages
+(2) Für Aufwendungen parlamentarischer Mitarbeiter im Sinne des Parlamentsmitarbeiterinnen- und Parlamentsmitarbeitergesetzes, die im Jahr 2011 entstehen, gelten abweichend von dem in § 10 Abs. 10 vorgesehenen Prozentsatz von höchstens 2 % bzw. 1 % des Ausgangsbetrages 1 % bzw. 0,5 % des Ausgangsbeitrages.
