@@ -120,7 +120,7 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 39/1997)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40159242","since":"2014-01-01","amended_by":"BGBl. II Nr. 434/2013"} -->
+<!-- {"label":"§ 5","id":"NOR40165773","since":"2015-01-01","amended_by":"BGBl. II Nr. 288/2014"} -->
 
 **Ausnahmen von der Vollversicherung.**
 § 5. (1) Von der Vollversicherung nach § 4 sind – unbeschadet einer nach § 7 oder nach § 8 eintretenden Teilversicherung – ausgenommen:
@@ -456,7 +456,7 @@ In den Fällen, in denen gemäß § 410 Abs. 1 Z 1 oder 2 ein Bescheid zu erlass
 (3) Die Dauer der Selbstversicherung darf die in § 227 Abs. 1 Z 1 jeweils angegebenen Höchstgrenzen für die Berücksichtigung als Ersatzzeiten nicht überschreiten.
 
 ## § 18a
-<!-- {"label":"§ 18a","id":"NOR40070785","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 18a","id":"NOR40167609","since":"2015-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Selbstversicherung in der Pensionsversicherung für Zeiten der Pflege eines behinderten Kindes**
 § 18a. (1) Personen, die sich der Pflege eines im gemeinsamen Haushalt lebenden behinderten Kindes, für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, gewährt wird, widmen und deren Arbeitskraft aus diesem Grund gänzlich beansprucht wird (Abs. 3), können sich, solange sie während dieses Zeitraumes ihren Wohnsitz im Inland haben, längstens jedoch bis zur Vollendung des 40. Lebensjahres des Kindes, in der Pensionsversicherung selbstversichern. Der gemeinsame Haushalt besteht weiter, wenn sich das behinderte Kind nur zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält. Eine Selbstversicherung in der Pensionsversicherung für Zeiten der Pflege eines behinderten Kindes kann jeweils nur für eine Person bestehen.
@@ -696,7 +696,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (5) Die für das Land Wien bestehende Gebietskrankenkasse ist ausschließliche Trägerin der Krankenversicherung aller im § 3 Abs. 2 lit. f genannten Personen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40150934","since":"2014-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
+<!-- {"label":"§ 31","id":"NOR40163068","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
 
 **3. UNTERABSCHNITT.**
 **Hauptverband der österreichischen Sozialversicherungsträger**
@@ -858,7 +858,7 @@ Ebenso kann die Trägerkonferenz mit einer Mehrheit von drei Vierteln seiner Mit
 (4) Näheres über die Organisation und Technik des ELSY sowie über seine Verwendung ist durch Verordnung des Hauptverbandes nach Maßgabe der technischen Entwicklung und der volkswirtschaftlichen Zweckmäßigkeit von Chipkartensystemen zu regeln. Diese Verordnung bedarf der Zustimmung des Bundesministers für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Sie ist im Internet zu verlautbaren (§ 31 Abs. 9).
 
 ## § 31c
-<!-- {"label":"§ 31c","id":"NOR40159243","since":"2014-01-01","amended_by":"BGBl. II Nr. 434/2013"} -->
+<!-- {"label":"§ 31c","id":"NOR40165774","since":"2015-01-01","amended_by":"BGBl. II Nr. 288/2014"} -->
 
 **Service-Entgelt**
 § 31c. (1) Eine innerhalb des ELSY zu verwendende Chipkarte (insbesondere die ecard) hat alle Arten von Krankenscheinen (Krankenkassenschecks, Behandlungsscheine, Patientenscheine, Arzthilfescheine) zu ersetzen. Sie ist zu diesem Zweck ab dem Zeitpunkt ihrer Verfügbarkeit bei jeder Inanspruchnahme eines/einer mit der entsprechenden technischen Infrastruktur ausgestatteten Vertragspartners/Vertragspartnerin (§§ 338 ff.) vorzulegen. Die Bundesministerin für Gesundheit und Frauen ist ermächtigt, im Einführungszeitraum regional jeweils den Zeitpunkt festzulegen, ab dem von der Vorlage des Krankenscheines wegen der gesicherten Verfügbarkeit der technischen Infrastruktur der ecard abzusehen ist.
@@ -1109,7 +1109,7 @@ längstens binnen 14 Tagen wahrheitsgemäß Auskunft über alle für das Versich
 § 43a. Der zuständige Krankenversicherungsträger (§ 23 Abs. 1) hat auf Anfrage der Beteiligten im Sinne des § 42 Abs. 1 Z 1 bis 4 schriftlich darüber Auskunft zu geben, ob und inwieweit im einzelnen Fall die Vorschriften über das Melde-, Versicherungs- und Beitragswesen anzuwenden sind. Die Auskunft hat mit Rücksicht auf die Auswirkungen für den Versicherten tunlichst innerhalb der in § 42 Abs. 1 genannten Frist zu erfolgen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40167613","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
+<!-- {"label":"§ 44","id":"NOR40167877","since":"2015-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **ABSCHNITT V.**
 **Mittel der Sozialversicherung.**
@@ -1185,7 +1185,7 @@ der Höchstbeitragsgrundlage nach Abs. 1.
 - c) einer Minderung der Beitragsgrundlage infolge Ausübung eines öffentlichen Mandates der Betrag, der auf den letzten Beitragszeitraum unmittelbar vor der Minderung der Beitragsgrundlage entfiel.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40159245","since":"2014-01-01","amended_by":"BGBl. II Nr. 434/2013"} -->
+<!-- {"label":"§ 48","id":"NOR40165776","since":"2015-01-01","amended_by":"BGBl. II Nr. 288/2014"} -->
 
 **Mindestbeitragsgrundlage in der Pensionsversicherung für Personen nach § 4 Abs. 1 Z 9**
 § 48. Die allgemeine Beitragsgrundlage in der Pensionsversicherung für Fachkräfte der Entwicklungshilfe nach § 4 Abs. 1 Z 9 beträgt mindestens 1 649,84 € monatlich (Mindestbeitragsgrundlage). An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2014, der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
@@ -1431,7 +1431,7 @@ wenn eine entsprechende Vereinbarung mit dem den Beitrag einhebenden Versicherun
 (4) Die Verlängerung der Beitragspflicht bewirkt keine Formalversicherung (§ 21).
 
 ## § 56a
-<!-- {"label":"§ 56a","id":"NOR40159246","since":"2014-01-01","amended_by":"BGBl. II Nr. 434/2013"} -->
+<!-- {"label":"§ 56a","id":"NOR40165777","since":"2015-01-01","amended_by":"BGBl. II Nr. 288/2014"} -->
 
 **Beiträge während der Leistung des Präsenz- oder Ausbildungsdienstes**
 § 56a. (1) Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund des Wehrgesetzes 2001 ruht die Beitragspflicht des Versicherten und seines Dienstgebers in der Krankenversicherung.
@@ -1571,7 +1571,7 @@ eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß §
 (10) Die zur Vertretung juristischer Personen oder Personenhandelsgesellschaften (offene Gesellschaft, Kommanditgesellschaft) berufenen Personen und die gesetzlichen Vertreter natürlicher Personen haften im Rahmen ihrer Vertretungsmacht neben den durch sie vertretenen Beitragsschuldnern für die von diesen zu entrichtenden Beiträge insoweit, als die Beiträge infolge schuldhafter Verletzung der den Vertretern auferlegten Pflichten nicht eingebracht werden können. Vermögensverwalter haften, soweit ihre Verwaltung reicht, entsprechend.
 
 ## § 67a
-<!-- {"label":"§ 67a","id":"NOR40154290","since":"2013-07-31","amended_by":"BGBl. I Nr. 139/2013"} -->
+<!-- {"label":"§ 67a","id":"NOR40154291","since":"2015-01-01","amended_by":"BGBl. I Nr. 139/2013"} -->
 
 **Haftung bei Beauftragung zur Erbringung von Bauleistungen**
 § 67a. (1) Wird die Erbringung von Bauleistungen nach § 19 Abs. 1a des Umsatzsteuergesetzes 1994 von einem Unternehmen (Auftrag gebendes Unternehmen) an ein anderes Unternehmen (beauftragtes Unternehmen) ganz oder teilweise weitergegeben, so haftet das Auftrag gebende Unternehmen für alle Beiträge und Umlagen (§ 58 Abs. 6), die das beauftragte Unternehmen an österreichische Krankenversicherungsträger abzuführen hat oder für die es nach dieser Bestimmung haftet, bis zum Höchstausmaß von 20 % des geleisteten Werklohnes, wenn kein Befreiungsgrund nach Abs. 3 vorliegt.
@@ -1619,23 +1619,33 @@ Handelt es sich beim betreffenden Unternehmen um eine juristische Person oder Pe
 (6) Die von den Krankenversicherungsträgern geführten HFU-Listen sind vom Dienstleistungszentrum (§ 67c) zu einer Gesamtliste der haftungsfreistellenden Unternehmen (HFU-Gesamtliste) tagesaktuell zusammenzuführen. Es ist dafür zu sorgen, dass die betroffenen Unternehmen in die HFU-Gesamtliste auf elektronischem Weg kostenlos Einsicht nehmen können. Unternehmen, deren Aufnahme in eine HFU-Liste versagt wurde oder die aus einer HFU-Liste gestrichen wurden, sind nicht in die HFU-Gesamtliste aufzunehmen.
 
 ## § 67c
-<!-- {"label":"§ 67c","id":"NOR40099734","since":"2009-09-01","amended_by":"BGBl. I Nr. 91/2008"} -->
+<!-- {"label":"§ 67c","id":"NOR40154293","since":"2015-01-01","amended_by":"BGBl. I Nr. 139/2013"} -->
 
 **Dienstleistungszentrum**
-§ 67c. Für das Zusammenwirken der Krankenversicherungsträger zur Geltendmachung der Haftung nach § 67a ist bei der Wiener Gebietskrankenkasse ein Dienstleistungszentrum einzurichten, das folgende Aufgaben hat:
+§ 67c. (1) Für das Zusammenwirken der Krankenversicherungsträger zur Geltendmachung der Haftung nach § 67a ist bei der Wiener Gebietskrankenkasse ein Dienstleistungszentrum einzurichten, das folgende Aufgaben hat:
 - 1. Entgegennahme, Aufteilung und Weiterleitung des Haftungsbetrages an die beteiligten Krankenversicherungsträger;
 - 2. Entgegennahme, Prüfung und Weiterleitung der Auszahlungsanträge;
 - 3. technische Einrichtung und Führung der HFU-Gesamtliste nach § 67b Abs. 6;
 - 4. Entgegennahme und Prüfung der Anträge nach § 67b Abs. 1 im Zusammenwirken mit allen beteiligten Krankenversicherungsträgern;
 - 5. Verständigung aller beteiligten Krankenversicherungsträger über eingelangte Anträge nach § 67b Abs. 1;
 - 6. Vertretung der Krankenversicherungsträger in Angelegenheiten der Haftung nach § 67a vor Verwaltungsbehörden und Gerichten gegen Kostenersatz, wobei die Berufung des Dienstleistungszentrums auf die Bevollmächtigung bei allen Verwaltungsbehörden und Gerichten deren urkundlichen Nachweis ersetzt.
-Die Verwaltungsbehörden des Bundes, der Länder und der Gemeinden sind verpflichtet, dem Dienstleistungszentrum und den Krankenversicherungsträgern alle zur Vollziehung des § 67b notwendigen Daten auf Anfrage möglichst auf elektronischem Weg zu übermitteln. Die Beteiligung der Krankenversicherungsträger an der Finanzierung des Dienstleistungszentrums einschließlich der Höhe des Kostenersatzes nach Z 6 ist durch Richtlinien des Hauptverbandes zu regeln. Abweichend von Z 6 bleibt es dem zuständigen Krankenversicherungsträger unbenommen, die Haftung nach § 67a selbst geltend zu machen.
+Die Verwaltungsbehörden des Bundes, der Länder und der Gemeinden sind verpflichtet, dem Dienstleistungszentrum und den Krankenversicherungsträgern alle zur Vollziehung der §§ 67b und 67e notwendigen Daten auf Anfrage möglichst auf elektronischem Weg zu übermitteln. Die Beteiligung der Krankenversicherungsträger an der Finanzierung des Dienstleistungszentrums einschließlich der Höhe des Kostenersatzes nach Z 6 ist durch Richtlinien des Hauptverbandes zu regeln. Abweichend von Z 6 bleibt es dem zuständigen Krankenversicherungsträger unbenommen, die Haftung nach § 67a selbst geltend zu machen.
+(2) Das Bundesministerium für Finanzen hat dem Dienstleistungszentrum und den Krankenversicherungsträgern zur Vollziehung der §§ 67b und 67e die Umsatzsteuer-Identifikationsnummern, die Namen sowie den Sitz der UnternehmerInnen im Wege der automationsunterstützten Datenübermittlung auf Anfrage gesammelt zu übermitteln, sofern diese Daten verfügbar sind.
 
 ## § 67d
 <!-- {"label":"§ 67d","id":"NOR40099735","since":"2009-09-01"} -->
 
 **Höhe des Haftungsbetrages**
 § 67d. Der Bundesminister für Soziales und Konsumentenschutz hat bis zum 31. Oktober jedes Jahres erstmals im Jahr 2010, wenn die AuftraggeberInnenhaftung nach § 635 Abs. 1 bis spätestens 1. April 2009 in Kraft tritt, sonst erstmals im Jahr 2011 zu prüfen, ob die im vorangegangenen Kalenderjahr eingegangenen Haftungsbeträge in ihrer Gesamtheit unter Berücksichtigung der Auszahlungen nach § 67a Abs. 6 annähernd den in diesem Kalenderjahr uneinbringlichen Beiträgen nach § 67a Abs. 1 entsprechen, wobei Beitragsrückstände von Unternehmen, die mehr als die Hälfte des vorangegangenen Kalenderjahres in der HFU-Liste geführt wurden, außer Betracht bleiben. Liegt keine annähernde Entsprechung vor, so hat der Bundesminister für Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit den in § 67a Abs. 1 und 3 genannten Prozentsatz durch Verordnung bis zum Ablauf des 31. Dezember des jeweiligen Kalenderjahres so zu ändern, dass die Haftungsbeträge den uneinbringlichen Beiträgen nach § 67a Abs. 1 entsprechen. Zu diesem Zweck hat das Dienstleistungszentrum (§ 67c) dem Bundesminister für Soziales und Konsumentenschutz bis zum 31. Juli jedes Jahres eine Aufstellung der im vorangegangenen Kalenderjahr eingegangenen Haftungsbeträge, erfolgten Auszahlungen nach § 67a Abs. 6 und uneinbringlichen Beiträge nach § 67a Abs. 2 sowie der Beitragsrückstände von Unternehmen, die mehr als die Hälfte des vorangegangenen Kalenderjahres in der HFU-Liste geführt wurden, zu übermitteln. Vor der Herstellung des Einvernehmens zu dieser Verordnung ist der Bundesministerin für Gesundheit, Familie und Jugend Gelegenheit zur Stellungnahme zu geben. Eine Änderung des Prozentsatzes wird erst mit dem ersten Beitragszeitraum des folgenden Kalenderjahres wirksam.
+
+## § 67e
+<!-- {"label":"§ 67e","id":"NOR40154294","since":"2015-01-01","amended_by":"BGBl. I Nr. 139/2013"} -->
+
+**Sondervorschriften für natürliche Personen ohne DienstnehmerInnen**
+§ 67e. Handelt es sich bei dem Unternehmen um eine natürliche Person ohne DienstnehmerInnen, so gelten die §§ 67a bis 67d mit folgenden Besonderheiten:
+- 1. UnternehmerInnen, die nur deshalb nach § 67b nicht in die HFUListe aufgenommen werden, weil sie als DienstgeberInnen keine DienstnehmerInnen nach diesem Bundesgesetz angemeldet haben, sind für die Dauer ihrer Pflichtversicherung nach dem GSVG auf Grund ihrer selbständigen Erwerbstätigkeit auf schriftlichen Antrag an das Dienstleistungszentrum von jenem Krankenversicherungsträger, in dessen örtlichem Zuständigkeitsbereich der Sitz des Unternehmens liegt, in die HFUListe aufzunehmen, wenn sie zum Antragszeitpunkt die fälligen Beiträge bis zum 15. jenes Kalendermonats, der dem Quartal folgt, entrichtet haben;
+- 2. ein derartiges, in die HFUListe aufgenommenes Unternehmen ist unverzüglich aus dieser Liste zu streichen, wenn die nach dem GSVG fälligen Beiträge bis zum 15. jenes Kalendermonats, der dem Quartal folgt, nicht gezahlt wurden.
+Außer Betracht bleiben dabei jeweils Beitragsrückstände bis zu 500 €.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40119801","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
@@ -1646,7 +1656,7 @@ Die Verwaltungsbehörden des Bundes, der Länder und der Gemeinden sind verpflic
 (3) Sind fällige Beiträge durch eine grundbücherliche Eintragung gesichert, so kann innerhalb von 30 Jahren nach erfolgter Eintragung gegen die Geltendmachung des dadurch erworbenen Pfandrechtes die seither eingetretene Verjährung des Rechtes auf Einforderung der Beiträge nicht geltend gemacht werden.
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR40110528","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 68a","id":"NOR40167615","since":"2015-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Nachentrichtung verjährter Beiträge zur Pensionsversicherung**
 § 68a. (1) Beiträge zur Pensionsversicherung, die nach § 68 bereits verjährt sind, können auf Antrag der versicherten Person von dieser nachentrichtet werden. Der Antrag ist bis längstens zum Stichtag (§ 223 Abs. 2) beim zuständigen Träger der Krankenversicherung zu stellen, der das Vorliegen der Zeiten der Pflichtversicherung festzustellen und die nachzuentrichtenden Beiträge vorzuschreiben hat. BeitragsschuldnerIn ist die versicherte Person.
@@ -1694,7 +1704,7 @@ die Summe aller Beitragsgrundlagen der Pflichtversicherung – einschließlich d
 (3) Die Beiträge sind entsprechend ihrer zeitlichen Lagerung mit den Aufwertungsfaktoren (§ 108 Abs. 4) zum Stichtag der zuerkannten Leistung aufzuwerten. Mit der Erstattung erlöschen alle Ansprüche und Berechtigungen, die auf der Beitragsentrichtung beruhen.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40061147","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
+<!-- {"label":"§ 71","id":"NOR40178755","since":"2015-01-01"} -->
 
 **2. UNTERABSCHNITT.**
 **Sonstige Beiträge zur Pflichtversicherung.**
@@ -1739,7 +1749,7 @@ erfasst ist, so ist, wenn ein Anspruch des Beziehers/der Bezieherin der ausländ
 (5) Wird neben der ausländischen Rente keine inländische Pension bezogen, so ist der Krankenversicherungsträger zur Vorschreibung des von der ausländischen Rente zu entrichtenden Krankenversicherungsbeitrages nach Abs. 1 und zur Einhebung vom/von der Versicherten verpflichtet. Der Krankenversicherungsträger ist berechtigt, zur Vereinfachung der Verwaltung, insbesondere bei geringfügigen Beträgen, die Vorschreibung in längeren Abständen, mindestens jedoch einmal jährlich, vorzunehmen. Die für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, soweit nichts anderes bestimmt wird, auf die Krankenversicherungsbeiträge nach Abs. 1 anzuwenden.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40159247","since":"2014-01-01","amended_by":"BGBl. II Nr. 434/2013"} -->
+<!-- {"label":"§ 74","id":"NOR40165778","since":"2015-01-01","amended_by":"BGBl. II Nr. 288/2014"} -->
 
 **Beiträge für Teilversicherte in der Unfallversicherung.**
 § 74. (1) Der Beitrag beläuft sich für den Kalendermonat
@@ -1782,7 +1792,7 @@ An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter 
 (3) Krankenversicherungsträger, deren Beitragseinnahmen die Leistungsaufwendungen nach Abs. 1 übersteigen, haben diese Mehreinnahmen soweit an den Hauptverband abzuführen, als es notwendig ist, bei anderen Krankenversicherungsträgern eine ausgeglichene Gebarung im Sinn des Abs. 1 herzustellen. Der Hauptverband hat diese Beträge auf die in Betracht kommenden Krankenversicherungsträger, bei denen die Aufwendungen die Beitragseinnahmen überstiegen haben, aufzuteilen.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40159248","since":"2014-01-01","amended_by":"BGBl. II Nr. 434/2013"} -->
+<!-- {"label":"§ 76","id":"NOR40165779","since":"2015-01-01","amended_by":"BGBl. II Nr. 288/2014"} -->
 
 **3. UNTERABSCHNITT.**
 **Beiträge zur freiwilligen Versicherung.**
@@ -1809,7 +1819,7 @@ von einer niedrigeren als der im Abs. 1 Z 1 genannten Beitragsgrundlage zu bemes
 (6) Beitragszeitraum ist der Kalendermonat; er ist einheitlich mit 30 Kalendertagen anzunehmen.
 
 ## § 76a
-<!-- {"label":"§ 76a","id":"NOR40159249","since":"2014-01-01","amended_by":"BGBl. II Nr. 434/2013"} -->
+<!-- {"label":"§ 76a","id":"NOR40165780","since":"2015-01-01","amended_by":"BGBl. II Nr. 288/2014"} -->
 
 **Beitragsgrundlage für Weiterversicherte in der Pensionsversicherung**
 § 76a. (1) Beitragsgrundlage für den Kalendertag für Weiterversicherte in der Pensionsversicherung ist der 360. Teil der Summe der Beitragsgrundlagen des letzten Kalenderjahres vor dem Ausscheiden aus der Pflichtversicherung, wenn die Pflichtversicherung das gesamte Kalenderjahr hindurch bestanden hat; ist dies nicht der Fall, so ist anstelle des 360. Teiles die Anzahl der Tage der Pflichtversicherung in diesem Kalenderjahr heranzuziehen. Hat der Versicherte Beitragszeiten der Pflichtversicherung nur im Beitragsjahr des Ausscheidens aus der Pflichtversicherung erworben, so ist dieses Beitragsjahr heranzuziehen. Die demnach in Betracht kommende Beitragsgrundlage ist mit dem sich gemäß Abs. 2 ergebenden Faktor zu vervielfachen. Hat der (die) Versicherte vor der Weiterversicherung Beitragszeiten einer Selbstversicherung gemäß § 16a erworben, gilt als Beitragsgrundlage für die Weiterversicherung die Beitragsgrundlage gemäß § 76b Abs. 5; hat der (die) Versicherte vor der Weiterversicherung Beitragszeiten einer Selbstversicherung gemäß § 18a erworben, gilt als Beitragsgrundlage für die Weiterversicherung die Beitragsgrundlage gemäß § 76b Abs. 4.
@@ -1821,7 +1831,7 @@ von einer niedrigeren als der im Abs. 1 Z 1 genannten Beitragsgrundlage zu bemes
 (7) Beitragszeitraum ist der Kalendermonat, er ist einheitlich mit 30 Kalendertagen anzunehmen.
 
 ## § 76b
-<!-- {"label":"§ 76b","id":"NOR40159250","since":"2014-01-01","amended_by":"BGBl. II Nr. 434/2013"} -->
+<!-- {"label":"§ 76b","id":"NOR40167616","since":"2015-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 Beitragsgrundlage für Selbstversicherte
 § 76b. (1) Beitragsgrundlage für den Kalendertag ist für Selbstversicherte in der Unfallversicherung ein durch die Satzung des Versicherungsträgers festzusetzender Betrag, der sich mindestens auf 16,39 € belaufen muss und die Höchstbeitragsgrundlage (§ 45 Abs. 1) nicht überschreiten darf. An die Stelle des Betrages von 16,39 € tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
@@ -1844,7 +1854,7 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 51,36 €
 gemäß BGBl. II Nr. 263/2025 für 2026: 55,11 €)
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40159251","since":"2014-01-01","amended_by":"BGBl. II Nr. 434/2013"} -->
+<!-- {"label":"§ 77","id":"NOR40167617","since":"2015-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Ausmaß und Entrichtung.**
 § 77. (1) In der Krankenversicherung ist für Selbstversicherte, ausgenommen für Selbstversicherte nach § 19a, als Beitragssatz der gleiche Hundertsatz der Beitragsgrundlage wie im § 51 Abs. 1 Z 1 lit. a heranzuziehen sowie ein Ergänzungsbeitrag nach § 51e zu entrichten. Die §§ 51b Abs. 1 erster Satz und 51d sind anzuwenden. Zahlungen, die für Gruppen von Selbstversicherten von einer Einrichtung zur wirtschaftlichen Selbsthilfe auf Grund einer Vereinbarung mit dem den Beitrag einziehenden Versicherungsträger geleistet werden, sind auf den Beitrag anzurechnen.
@@ -1940,7 +1950,7 @@ zu überweisen.
 (4) Wird die Sachleistung nach den §§ 153a dieses Bundesgesetzes, 94a GSVG, 95a BSVG und 69a B-KUVG auf Grund von Verträgen nach § 343e Abs. 2 erbracht, so hat der Bund die Mittel für diese Leistungen in der Höhe des voraussichtlich anfallenden Aufwandes, höchstens jedoch in der Höhe nach Abs. 1, an den beim Hauptverband eingerichteten Zahngesundheitsfonds (§ 447i) zu überweisen.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40144711","since":"2012-12-15","amended_by":"BGBl. I Nr. 111/2012"} -->
+<!-- {"label":"§ 81","id":"NOR40165604","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **5. UNTERABSCHNITT.**
 **Gemeinsame Bestimmungen.**
@@ -2039,7 +2049,7 @@ Der Hauptverband und die Sozialversicherungsträger sind verpflichtet, die Daten
 (2) Bei Personen, die mit Dienstleistungsscheck entlohnt werden, entsteht ein Anspruch auf Leistungen der Krankenversicherung nur dann, wenn die für das Bestehen der Pflichtversicherung maßgeblichen Dienstleistungsschecks spätestens bis zum Ablauf des nächsten Kalendermonates an die zuständige Gebietskrankenkasse übermittelt wurden, es sei denn, dass der Dienstnehmer/die Dienstnehmerin schwer wiegende Gründe für die verspätete Übermittlung nachweist.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40167618","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
+<!-- {"label":"§ 86","id":"NOR40167701","since":"2015-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Anfall der Leistungen.**
 § 86. (1) Soweit nichts anderes bestimmt ist, fallen die sich aus den Leistungsansprüchen ergebenden Leistungen mit dem Entstehen des Anspruches (§ 85) an.
@@ -2072,7 +2082,7 @@ Der Hauptverband und die Sozialversicherungsträger sind verpflichtet, die Daten
 (3) Das Erfordernis eines rechtskräftigen Strafurteiles entfällt, wenn ein solches wegen des Todes, der Abwesenheit oder eines anderen in der betreffenden Person liegenden Grundes nicht gefällt werden kann.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40121005","since":"2010-09-01","amended_by":"BGBl. I Nr. 64/2010"} -->
+<!-- {"label":"§ 89","id":"NOR40167619","since":"2015-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Ruhen der Leistungsansprüche bei Haft und Auslandsaufenthalt**
 § 89. (1) Die Leistungsansprüche ruhen
@@ -2347,7 +2357,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 1,073)
 | 1968 | 3,469 |
 
 ## § 108e
-<!-- {"label":"§ 108e","id":"NOR40147161","since":"2014-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
+<!-- {"label":"§ 108e","id":"NOR40167623","since":"2015-01-01"} -->
 
 **Kommission zur langfristigen Pensionssicherung**
 § 108e. (1) Beim Bundesministerium für soziale Sicherheit und Generationen ist eine Kommission zur langfristigen Pensionssicherung (im Folgenden kurz „Kommission“ genannt) einzurichten.
@@ -2484,10 +2494,10 @@ sofern die Tat weder den Tatbestand einer in die Zuständigkeit der Gerichte fal
 (3) Für Geldstrafen, die über einen Bevollmächtigten verhängt werden, haftet der Dienstgeber zur ungeteilten Hand mit dem Bestraften.
 
 ## § 112a
-<!-- {"label":"§ 112a","id":"NOR40099736","since":"2009-09-01","amended_by":"BGBl. I Nr. 91/2008"} -->
+<!-- {"label":"§ 112a","id":"NOR40154295","since":"2015-01-01","amended_by":"BGBl. I Nr. 139/2013"} -->
 
 **Verstöße gegen besondere Auskunfts- und Einsichtsgewährungspflichten**
-§ 112a. Wer die Auskunfts- oder Einsichtsgewährungspflichten nach § 67a Abs. 8 oder 9 verletzt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe von 1 000 bis 10 000 €, im Wiederholungsfall von 2 000 € bis 20 000 €, zu bestrafen, sofern die Tat weder den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet noch nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist.
+§ 112a. Wer die Auskunfts- oder Einsichtsgewährungspflichten nach § 67a Abs. 8, 8a oder 9 verletzt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe von 1 000 bis 10 000 €, im Wiederholungsfall von 2 000 € bis 20 000 €, zu bestrafen, sofern die Tat weder den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet noch nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist.
 
 ## § 113
 <!-- {"label":"§ 113","id":"NOR40088159","since":"2008-01-01","amended_by":"BGBl. I Nr. 31/2007"} -->
@@ -2594,7 +2604,7 @@ die Selbstversicherung aufgenommen wird, die in Z. 1 bis 3 bezeichneten Zeiten, 
 Zeiten der in der Z. 1 bis 7 genannten Art, die sich zeitlich decken, sind nur einfach zu zählen.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40159253","since":"2014-01-01","amended_by":"BGBl. II Nr. 434/2013"} -->
+<!-- {"label":"§ 122","id":"NOR40165783","since":"2015-01-01","amended_by":"BGBl. II Nr. 288/2014"} -->
 
 **Anspruchsberechtigung während der Dauer der Versicherung und nach dem Ausscheiden aus der Versicherung.**
 § 122. (1) Der Versicherte hat nach Maßgabe der folgenden Bestimmungen Anspruch auf die Leistungen der Krankenversicherung für sich und seine Angehörigen (§ 123), wenn der Versicherungsfall
@@ -2832,7 +2842,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 (6) In den Fällen der Inanspruchnahme einer Leistung eines Psychotherapeuten (Abs. 1 Z 3) hat der (die) Versicherte an den Vertragspartner für Rechnung des Versicherungsträgers einen Behandlungsbeitrag in der Höhe von 20% des jeweiligen Vertragshonorares zu zahlen, wenn Gesamtverträge nach § 349 Abs. 2 bestehen.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR40159254","since":"2014-01-01","amended_by":"BGBl. II Nr. 434/2013"} -->
+<!-- {"label":"§ 136","id":"NOR40165784","since":"2015-01-01","amended_by":"BGBl. II Nr. 288/2014"} -->
 
 **Heilmittel.**
 § 136. (1) Die Heilmittel umfassen
@@ -2897,7 +2907,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 § 140. Zeiten, für die der Anspruch auf Krankengeld gemäß § 89 oder gemäß § 143 Abs. 1 Z 1, Z 3 zweiter Halbsatz und Z 4 sowie Abs. 6 ruht, sind auf die Höchstdauer gemäß § 139 anzurechnen.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40159255","since":"2014-01-01","amended_by":"BGBl. II Nr. 434/2013"} -->
+<!-- {"label":"§ 141","id":"NOR40165785","since":"2015-01-01","amended_by":"BGBl. II Nr. 288/2014"} -->
 
 **Höhe des Krankengeldes.**
 § 141. (1) Als gesetzliche Mindestleistung wird das Krankengeld im Ausmaß von 50 v. H. der Bemessungsgrundlage für den Kalendertag gewährt.
@@ -2941,7 +2951,7 @@ In den Fällen des Abs. 1 Z. 3 hat eine Erhöhung der Geld- und Sachbezüge, die
 in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verhaltens schriftlich hingewiesen worden ist.
 
 ## § 143a
-<!-- {"label":"§ 143a","id":"NOR40206237","since":"2014-01-01","amended_by":"BGBl. I Nr. 59/2018"} -->
+<!-- {"label":"§ 143a","id":"NOR40206238","since":"2015-01-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **3a. Unterabschnitt**
 **Rehabilitationsgeld**
@@ -3095,7 +3105,7 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 (4) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten, die im Zusammenhang mit der körpergerechten Anpassung von Hilfsmitteln erwachsen, gilt § 135 Abs. 4 und 5 entsprechend.
 
 ## § 154a
-<!-- {"label":"§ 154a","id":"NOR40159256","since":"2014-01-01","amended_by":"BGBl. II Nr. 434/2013"} -->
+<!-- {"label":"§ 154a","id":"NOR40165786","since":"2015-01-01","amended_by":"BGBl. II Nr. 288/2014"} -->
 
 **Medizinische Maßnahmen der Rehabilitation in der Krankenversicherung**
 § 154a. (1) Die Krankenversicherungsträger gewähren, um den Erfolg der Krankenbehandlung zu sichern oder die Folgen der Krankheit zu erleichtern, im Anschluß an die Krankenbehandlung nach pflichtgemäßem Ermessen und nach Maßgabe des § 133 Abs. 2 medizinische Maßnahmen der Rehabilitation mit dem Ziel, den Gesundheitszustand der Versicherten und ihrer Angehörigen so weit wiederherzustellen, daß sie in der Lage sind, in der Gemeinschaft einen ihnen angemessenen Platz möglichst dauernd und ohne Betreuung und Hilfe einzunehmen.
@@ -3192,7 +3202,7 @@ An die Stelle dieser Zuzahlungsbeträge treten ab 1. Jänner eines jeden Jahres,
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 13/1962)
 
 ## § 162
-<!-- {"label":"§ 162","id":"NOR40159257","since":"2014-01-01","amended_by":"BGBl. II Nr. 434/2013"} -->
+<!-- {"label":"§ 162","id":"NOR40165787","since":"2015-01-01","amended_by":"BGBl. II Nr. 288/2014"} -->
 
 **Wochengeld.**
 § 162. (1) Weiblichen Versicherten gebührt für die letzten acht Wochen vor der voraussichtlichen Entbindung, für den Tag der Entbindung und für die ersten acht Wochen nach der Entbindung ein tägliches Wochengeld. Weibliche Versicherte nach Frühgeburten, Mehrlingsgeburten oder Kaiserschnittentbindungen erhalten das Wochengeld nach der Entbindung durch zwölf Wochen. Über die vorstehenden Fristen vor und nach der Entbindung hinaus gebührt das Wochengeld ferner für jenen Zeitraum, während dessen Dienstnehmerinnen und Bezieherinnen einer Leistung nach dem AlVG oder KBGG im Einzelfall bei Dienstnehmerinnen nach § 4 Abs. 2 auf Grund eines arbeitsinspektions- oder amtsärztlichen, bei Dienstnehmerinnen nach § 4 Abs. 4 auf Grund eines amtsärztlichen Zeugnisses nachgewiesen wird, dass das Leben oder die Gesundheit von Mutter oder Kind bei Fortdauer der Beschäftigung oder Aufnahme einer Beschäftigung gefährdet wäre. Dienstnehmerinnen nach § 4 Abs. 2 und 4 haben weiters für den Zeitraum eines Beschäftigungsverbotes für werdende Mütter nach § 13a Abs. 5 Tabakgesetz Anspruch auf Wochengeld.
@@ -3369,7 +3379,7 @@ Zuschüsse zur teilweisen Vergütung des Aufwandes für die Entgeltfortzahlung n
 (2) Die Bestimmung des Abs. 1 ist entsprechend für Versicherte anzuwenden, die zur Zeit des Eintrittes des Versicherungsfalles noch nicht 30 Jahre alt waren, sofern die Errechnung der Bemessungsgrundlage auf diese Art für den Versicherten günstiger ist.
 
 ## § 181
-<!-- {"label":"§ 181","id":"NOR40159258","since":"2014-01-01","amended_by":"BGBl. II Nr. 434/2013"} -->
+<!-- {"label":"§ 181","id":"NOR40165788","since":"2015-01-01","amended_by":"BGBl. II Nr. 288/2014"} -->
 
 **Bemessungsgrundlage nach festen Beträgen.**
 § 181. (1) Für die gemäß § 8 Abs. 1 Z 3 lit. a Teilversicherten, die selbständig erwerbstätig sind, gilt als Bemessungsgrundlage ein Betrag von 19 042,98 € im Kalenderjahr. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag. Hat ein gemäß § 8 Abs. 1 Z 3 lit. a Teilversicherter die Höherversicherung gemäß § 20 Abs. 1 in Anspruch genommen, so erhöht sich die Bemessungsgrundlage um die der Beitragszahlung gemäß § 77 Abs. 4 zugrunde gelegten Beträge.
@@ -3390,7 +3400,7 @@ An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter 
 (2) Abs. 1 gilt entsprechend für die Ermittlung der Bemessungsgrundlage in den Fällen des § 176, wenn der Verletzte oder Getötete zur Zeit des Eintrittes des Versicherungsfalles in der Unfallversicherung versichert war. Wenn der Versicherungsfall in Ausübung der den Mitgliedern der im § 176 Abs. 1 Z. 7 genannten Körperschaften (Vereinigungen) obliegenden Pflichten eingetreten ist, gilt im Falle einer zu diesem Zeitpunkt bestehenden Zusatzversicherung gemäß § 22a als Bemessungsgrundlage das 1½-fache des sich nach § 181 Abs. 1 jeweils ergebenden Betrages, sofern sich nicht aus der Anwendung der §§ 178 bis 181 eine höhere Bemessungsgrundlage ergibt.
 
 ## § 181b
-<!-- {"label":"§ 181b","id":"NOR40159259","since":"2014-01-01","amended_by":"BGBl. II Nr. 434/2013"} -->
+<!-- {"label":"§ 181b","id":"NOR40165789","since":"2015-01-01","amended_by":"BGBl. II Nr. 288/2014"} -->
 
 **Bemessungsgrundlage in der Unfallversicherung nach § 8 Abs. 1 Z 3 lit. h, i und l**
 § 181b. Für die nach § 8 Abs. 1 Z 3 lit. h, i und l in der Unfallversicherung Teilversicherten gilt als Bemessungsgrundlage für Barleistungen,
@@ -3693,7 +3703,7 @@ erreicht, so sind solche Versicherungsfälle nach diesem Bundesgesetz auf Antrag
 (3) In den Fällen des Abs. 1 können außerdem berufliche und soziale Maßnahmen der Rehabilitation gewährt werden. Die §§ 198 bis 201a sind entsprechend anzuwenden.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40159260","since":"2014-01-01","amended_by":"BGBl. II Nr. 434/2013"} -->
+<!-- {"label":"§ 212","id":"NOR40165790","since":"2015-01-01","amended_by":"BGBl. II Nr. 288/2014"} -->
 
 **Versehrtengeld aus der Unfallversicherung.**
 § 212. (1) Der Träger der Unfallversicherung kann bis zum Ablauf eines Jahres nach dem Eintritt des Versicherungsfalles an Stelle der Versehrtenrente Versehrtengeld gewähren, wenn zu erwarten ist, daß über diese Zeit hinaus eine Versehrtenrente nicht gebührt. Besteht kein Anspruch auf Versehrtenrente, kann der Träger der Unfallversicherung für die Dauer der durch den Arbeitsunfall oder die Berufskrankheit verursachten Arbeitsunfähigkeit Versehrtengeld gewähren, wenn und solange der Versehrte keinen Anspruch auf Krankengeld aus der Krankenversicherung hat und keinen Arbeitsverdienst oder keine Einkünfte aus der die Versicherung begründenden Beschäftigung bezieht.
@@ -3941,7 +3951,7 @@ Die dem eingezahlten Betrag entsprechenden Versicherungszeiten werden mit seinem
 (Anm.: Abs. 6 aufgehoben durch BGBl. Nr. 20/1994)
 
 ## § 227a
-<!-- {"label":"§ 227a","id":"NOR40150990","since":"2013-02-01","amended_by":"BGBl. I Nr. 86/2013"} -->
+<!-- {"label":"§ 227a","id":"NOR40192729","since":"2015-01-01","amended_by":"BGBl. I Nr. 49/2017"} -->
 
 **Ersatzzeiten für Zeiten der Kindererziehung aus der Zeit nach dem 31. Dezember 1955 und vor dem 1. Jänner 2005**
 § 227a. (1) Als Ersatzzeiten aus der Zeit nach dem 31. Dezember 1955 und vor dem 1. Jänner 2005 gelten überdies in dem Zweig der Pensionsversicherung, in dem die letzte vorangegangene Beitragszeit bzw. beim Fehlen einer solchen, in dem die erste nachfolgende Beitragszeit vorliegt, bei einer (einem) Versicherten, die (der) ihr (sein) Kind (Abs. 2) tatsächlich und überwiegend erzogen hat, die Zeit dieser Erziehung im Inland im Ausmaß von höchstens 48 Kalendermonaten, gezählt ab der Geburt des Kindes. Im Fall einer Mehrlingsgeburt verlängert sich diese Frist auf 60 Kalendermonate.
@@ -4344,7 +4354,7 @@ Die Beträge der Anlagen 3 und 4 sind, soweit sie die Zeiten vor dem 1. Jänner 
 § 248b. Für Versicherte, die am Stichtag (§ 223 Abs. 2) wegen Einschränkung oder Stillegung eines knappschaftlichen Betriebes (Zeche, Grube, Revier) oder eines einem solchen gleichgestellten Betriebes (§ 15) nicht der knappschaftlichen Pensionsversicherung leistungszugehörig sind und die Beiträge auf Grund von wesentlich bergmännischen oder ihnen gleichgestellten Arbeiten (§ 236 Abs. 6) entrichtet haben, gelten diese Beiträge im Ausmaß von 5,5 vH der allgemeinen Beitragsgrundlage auf Antrag als zur Höherversicherung entrichtet.
 
 ## § 248c
-<!-- {"label":"§ 248c","id":"NOR40130036","since":"2012-01-01","amended_by":"BGBl. I Nr. 52/2011"} -->
+<!-- {"label":"§ 248c","id":"NOR40167627","since":"2015-01-01"} -->
 
 **Besondere Höherversicherung für erwerbstätige PensionsbezieherInnen**
 § 248c. (1) Wird neben dem Bezug einer Alterspension (Knappschaftsalterspension) ab dem Monatsersten nach Erreichung des Regelpensionsalters eine die Pflichtversicherung nach diesem Bundesgesetz oder dem GSVG oder dem BSVG begründende Erwerbstätigkeit ausgeübt oder ein Anrechnungsbetrag nach § 13 des Bundesbezügegesetzes geleistet, so gebührt dem (der) Versicherten oder dem Organ nach § 12 Abs. 1 des Bundesbezügegesetzes ein besonderer Höherversicherungsbetrag, der nach Abs. 2 zu berechnen ist. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
@@ -4451,7 +4461,7 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 (3) Werden die Maßnahmen nach Abs. 1 durch Unterbringung in Krankenanstalten, die vorwiegend der Rehabilitation dienen, erbracht, so ist § 302 Abs. 4 anzuwenden.
 
 ## § 254
-<!-- {"label":"§ 254","id":"NOR40167628","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
+<!-- {"label":"§ 254","id":"NOR40167878","since":"2015-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Invaliditätsrente.**
 § 254. (1) Anspruch auf Invaliditätspension hat der (die) Versicherte, wenn
@@ -4592,7 +4602,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 (2) Der Kinderzuschuß beträgt 29,07 € monatlich.
 
 ## § 264
-<!-- {"label":"§ 264","id":"NOR40159262","since":"2014-01-01","amended_by":"BGBl. II Nr. 434/2013"} -->
+<!-- {"label":"§ 264","id":"NOR40165792","since":"2015-01-01","amended_by":"BGBl. II Nr. 288/2014"} -->
 
 **Witwen(Witwer)pension, Ausmaß**
 § 264. (1) Das Ausmaß der Witwen(Witwer)pension ergibt sich aus einem Hundertsatz der Pension des (der) Versicherten. Als Pension gilt, wenn der (die) Versicherte im Zeitpunkt des Todes
@@ -4815,7 +4825,7 @@ das 60fache der Höchstbeitragsgrundlage für das Kalenderjahr 2012 (§ 45), so 
 § 282. Anspruch auf Hinterbliebenenrenten besteht nach Maßgabe der entsprechend anzuwendenden §§ 257 bis 260.
 
 ## § 283
-<!-- {"label":"§ 283","id":"NOR40159263","since":"2014-01-01","amended_by":"BGBl. II Nr. 434/2013"} -->
+<!-- {"label":"§ 283","id":"NOR40165793","since":"2015-01-01","amended_by":"BGBl. II Nr. 288/2014"} -->
 
 **Knappschaftssold, Ausmaß**
 § 283. Der Knappschaftssold beträgt monatlich 101,52 €. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag.
@@ -4854,7 +4864,7 @@ das 60fache der Höchstbeitragsgrundlage für das Kalenderjahr 2012 (§ 45), so 
 § 286. Zu den Leistungen aus den Versicherungsfällen des Alters, ausgenommen den Knappschaftssold, und zur Knappschaftsvollrente werden Kinderzuschüsse gewährt. Für sie gilt § 262 entsprechend.
 
 ## § 288
-<!-- {"label":"§ 288","id":"NOR40159264","since":"2014-01-01","amended_by":"BGBl. II Nr. 434/2013"} -->
+<!-- {"label":"§ 288","id":"NOR40165794","since":"2015-01-01","amended_by":"BGBl. II Nr. 288/2014"} -->
 
 **Bergmannstreuegeld, Ausmaß.**
 § 288. (1) Das Bergmannstreuegeld beträgt für jedes volle Jahr einer Gewinnungshauertätigkeit oder ihr gleichgestellten Tätigkeit (§ 281 Abs. 3), während dessen Knappschaftssold bezogen wurde oder hätte bezogen werden können, 1 523,05 €, insgesamt jedoch höchstens das 10fache dieses Betrages. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag.
@@ -4873,7 +4883,7 @@ das 60fache der Höchstbeitragsgrundlage für das Kalenderjahr 2012 (§ 45), so 
 § 291. § 269 ist entsprechend anzuwenden.
 
 ## § 292
-<!-- {"label":"§ 292","id":"NOR40159265","since":"2014-01-01","amended_by":"BGBl. II Nr. 434/2013"} -->
+<!-- {"label":"§ 292","id":"NOR40165795","since":"2015-01-01","amended_by":"BGBl. II Nr. 288/2014"} -->
 
 **ABSCHNITT V**
 **Ausgleichszulage zu Pensionen aus der Pensionsversicherung**
@@ -4914,7 +4924,7 @@ gerundet auf Cent. Diese Beträge vermindern sich für Einheitswerte unter 5 600
 (14) Bestehen begründete Zweifel am gewöhnlichen Aufenthalt im Inland nach Abs. 1, so ist ein Verfahren zur Entziehung der Ausgleichszulage einzuleiten. In diesem Verfahren ist der Beweis für den gewöhnlichen Aufenthalt im Inland von der pensionsbeziehenden Person zu erbringen.
 
 ## § 293
-<!-- {"label":"§ 293","id":"NOR40159266","since":"2014-01-01","amended_by":"BGBl. II Nr. 434/2013"} -->
+<!-- {"label":"§ 293","id":"NOR40165796","since":"2015-01-01","amended_by":"BGBl. II Nr. 288/2014"} -->
 
 Richtsätze
 § 293. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
@@ -5298,7 +5308,7 @@ gelten als Versicherungsmonate im Sinne dieses Bundesgesetzes, wenn sie im Über
 (6) Die Bestimmungen der Abs. 1 und 2 sind auf die Versicherungsanstalt für Eisenbahnen und Bergbau, soweit diese Anstalt sowohl Träger der Krankenversicherung als auch Träger der Unfallversicherung für Personen nach § 28 Z 3 lit. a bis c ist, mit der Maßgabe entsprechend anzuwenden, daß der aus Mitteln der Unfallversicherung für Personen nach § 28 Z 3 lit. a bis c zu leistende jährliche Pauschbetrag für das Kalenderjahr 1975 10,7 Millionen Schilling zu betragen hat. Bei der Festsetzung des Pauschbetrages für die folgenden Kalenderjahre sind die Aufwendungen der von der Versicherungsanstalt durchgeführten Krankenversicherung zu berücksichtigen.
 
 ## § 319b
-<!-- {"label":"§ 319b","id":"NOR40159267","since":"2014-01-01","amended_by":"BGBl. II Nr. 434/2013"} -->
+<!-- {"label":"§ 319b","id":"NOR40165797","since":"2015-01-01","amended_by":"BGBl. II Nr. 288/2014"} -->
 
 **Ersatzanspruch der Sozialversicherungsanstalt der gewerblichen Wirtschaft**
 § 319b. (1) Die Allgemeine Unfallversicherungsanstalt hat der Sozialversicherungsanstalt der gewerblichen Wirtschaft den Aufwand für eine Unterstützungsleistung nach § 104a GSVG bis zum Höchstausmaß von 19,418 Mio. € jährlich zu ersetzen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2014, der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a) vervielfachte Betrag.
@@ -5365,7 +5375,7 @@ gelten als Versicherungsmonate im Sinne dieses Bundesgesetzes, wenn sie im Über
 § 323. Die gesetzlichen Pflichten der Träger der Sozialhilfe zur Unterstützung Hilfsbedürftiger werden durch dieses Bundesgesetz nicht berührt.
 
 ## § 324
-<!-- {"label":"§ 324","id":"NOR40134263","since":"2012-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
+<!-- {"label":"§ 324","id":"NOR40167635","since":"2015-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Ersatzanspruch des Trägers der Sozialhilfe**
 § 324. (1) Unterstützt ein Träger der Sozialhilfe auf Grund einer gesetzlichen Verpflichtung bzw. eine Dienststelle des Bundes oder eines Landes auf Grund der Vereinbarung gemäß Art. 15a B-VG über die Grundversorgung für hilfs- und schutzbedürftige Fremde einen Hilfsbedürftigen für eine Zeit, für die er einen Anspruch auf eine Versicherungsleistung nach diesem Bundesgesetz hat, so hat der Versicherungsträger dem Träger der Sozialhilfe bzw. dem Bund oder Land die von diesem geleisteten Unterstützungen gemäß den Bestimmungen der §§ 325 bis 328 zu ersetzen, jedoch bei Geldleistungen nur bis zur Höhe der Versicherungsleistung, auf die der Unterstützte während dieser Zeit Anspruch hat; für Sachleistungen sind, soweit nicht eine Abgeltung nach § 328 Platz greift, dem Träger der Sozialhilfe bzw. dem Bund oder Land die erwachsenen Kosten soweit zu ersetzen, als dem Versicherungsträger selbst Kosten für derartige Sachleistungen erwachsen wären. Das gleiche gilt, wenn Angehörige des Berechtigten unterstützt werden, für solche Ansprüche, die dem Berechtigten mit Rücksicht auf diese Angehörigen zustehen.
@@ -5621,7 +5631,7 @@ In den Fällen der Z 4 bis 7 kann eine Vertrags-Gruppenpraxis das Erlöschen des
 (2) Die gemäß Abs. 1 festgesetzten Richttarife sind für alle in einem Vertragsverhältnis stehenden freiberuflich tätigen Zahnärzte/Zahnärztinnen und Dentisten/Dentistinnen oder Vertrags-Gruppenpraxen verbindlich.
 
 ## § 343d
-<!-- {"label":"§ 343d","id":"NOR40153356","since":"2014-01-01","amended_by":"BGBl. I Nr. 130/2013"} -->
+<!-- {"label":"§ 343d","id":"NOR40165605","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Zahnärzte/Zahnärztinnen**
 § 343d. (1) Auf die Beziehungen zwischen den Trägern der Krankenversicherung und den Angehörigen des zahnärztlichen Berufs nach dem Zahnärztegesetz finden die Bestimmungen dieses Abschnittes mit der Maßgabe Anwendung, dass
@@ -6244,7 +6254,7 @@ Die unter den Z 1 und 2 genannten Feststellungen hat der Versicherungsträger vo
 (3) Durch die Einleitung eines Verfahrens nach Abs. 1 zur Entscheidung über Zahlungsverpflichtungen werden diese Verpflichtungen nicht gehemmt.
 
 ## § 414
-<!-- {"label":"§ 414","id":"NOR40154338","since":"2014-01-01","amended_by":"BGBl. I Nr. 139/2013"} -->
+<!-- {"label":"§ 414","id":"NOR40167645","since":"2015-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Beschwerde an das Bundesverwaltungsgericht**
 § 414. (1) Gegen Bescheide der Versicherungsträger oder des Bundesministers für Arbeit, Soziales und Konsumentenschutz oder des Bundesministers für Gesundheit in Verwaltungssachen und wegen Verletzung ihrer (seiner) Entscheidungspflicht in Verwaltungssachen kann Beschwerde an das Bundesverwaltungsgericht erhoben werden.
@@ -7228,7 +7238,7 @@ Name (Familien- oder Nachname und Vorname), Versicherungsnummer und Anschrift
 (5) Die nach den Abs. 1 bis 4 übermittelten Daten dürfen nur zur Feststellung des Bestandes und Umfanges von Leistungen der Krankenversicherung bzw. der Krankenfürsorge verwendet werden.
 
 ## § 460
-<!-- {"label":"§ 460","id":"NOR40080734","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
+<!-- {"label":"§ 460","id":"NOR40165606","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **ABSCHNITT IX**
 **Bedienstete**
@@ -7252,7 +7262,7 @@ Name (Familien- oder Nachname und Vorname), Versicherungsnummer und Anschrift
 (5) Die im Abs. 1, 3 und 4 bezeichneten Bediensteten sind an die Verschwiegenheitspflicht auch im Verhältnis außer Dienst, im Ruhestand sowie nach Auflösung des Dienstverhältnisses gebunden.
 
 ## § 460b
-<!-- {"label":"§ 460b","id":"NOR40060067","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 460b","id":"NOR40163069","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
 
 **Mittel für Pensionen nach den Dienstordnungen**
 § 460b. (1) Zur Deckung des Aufwandes für Leistungen auf Grund des Pensionsrechts nach der Dienstordnung A für die Angestellten bei den Sozialversicherungsträgern Österreichs (DO. A), nach der Dienstordnung B für die Ärzte und Dentisten bei den Sozialversicherungsträgern Österreichs (DO. B) und nach der Dienstordnung C für die Arbeiter bei den Sozialversicherungsträgern Österreichs (DO. C) haben die Bediensteten sowohl von den monatlich fällig werdenden Bezügen als auch vom Urlaubszuschuss und von der Weihnachtsremuneration außer ihrem Beitrag zur gesetzlichen Pensionsversicherung einen Pensionsbeitrag zu leisten; dieser beträgt
@@ -7265,7 +7275,7 @@ Name (Familien- oder Nachname und Vorname), Versicherungsnummer und Anschrift
 (2) In eine Pensionskassenregelung einbezogene Dienstnehmer(innen) haben Beiträge zur Pensionskasse im kollektivvertraglich festgesetzten Ausmaß zu entrichten. § 25 Abs. 1 Z 2 lit. a zweiter Satz EStG 1988 ist nicht anzuwenden.
 
 ## § 460c
-<!-- {"label":"§ 460c","id":"NOR40147035","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
+<!-- {"label":"§ 460c","id":"NOR40163070","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
 
 **Sicherungsbeitrag für Pensionen nach den Dienstordnungen**
 § 460c. BezieherInnen von Leistungen auf Grund des Pensionsrechts nach den Dienstordnungen haben von diesen Leistungen jeweils einen Sicherungsbeitrag zu leisten. Dieser beläuft sich für Leistungen (Leistungsteile)
@@ -7709,7 +7719,7 @@ die vom ehemaligen Dienstgeber bis zum Ablauf des 31. Oktober 2013 ausgewählt w
 (2) Renten und Pensionen, auf die der Anspruch nach Abs. 1 wieder auflebt, sind, soweit sie nicht nach den bezogenen Vorschriften Angehörigen des Berechtigten überwiesen worden sind, ab dem Zeitpunkt, in dem sie aberkannt oder zum Ruhen gebracht worden sind, frühestens jedoch ab dem 4. März 1933, nachzuzahlen. Zu den Rentennachzahlungen für die Zeit vor dem 10. April 1945 kann der Versicherungsträger, wenn der Rentenberechtigte bedürftig ist, aus den Mitteln des Unterstützungsfonds (§ 84) einen Zuschlag bis zu 500 v. H. der nachzuzahlenden Rente gewähren.
 
 ## § 502
-<!-- {"label":"§ 502","id":"NOR40159268","since":"2014-01-01","amended_by":"BGBl. II Nr. 434/2013"} -->
+<!-- {"label":"§ 502","id":"NOR40165798","since":"2015-01-01","amended_by":"BGBl. II Nr. 288/2014"} -->
 
 **Begünstigte Erwerbung von Anwartschaften und Ansprüchen.**
 § 502. (1) Zeiten einer aus den Gründen des § 500 veranlaßten Untersuchungshaft, Verbüßung einer Freiheitsstrafe, Anhaltung oder Arbeitslosigkeit, ferner Zeiten der Ausbürgerung (§ 501 Abs. 1) gelten für Personen, die vorher in der Zeit seit dem 1. Juli 1927 Beitragszeiten gemäß § 226, Ersatzzeiten gemäß §§ 228 oder 229 oder Zeiten nach dem Auslandsrenten-Übernahmegesetz, BGBl. Nr. 290/1961, erworben haben, als Pflichtbeitragszeiten mit der höchstzulässigen Beitragsgrundlage, und zwar in der Pensions(renten)versicherung, in der der Versicherte vor der Haft, Strafe, Anhaltung, Arbeitslosigkeit oder Ausbürgerung zuletzt Beitrags- oder Ersatzzeiten nachweist; lassen sich auf Grund dieser Bestimmung die Pflichtbeitragszeiten keinem Zweig der Pensionsversicherung zuordnen, gelten sie als Beitragszeiten der Pensionsversicherung der Angestellten. Als Zeiten der Arbeitslosigkeit gelten auch Zeiten einer nachweisbaren Arbeitslosigkeit im Ausland bis zum ersten Antritt einer Beschäftigung im Ausland, soweit sie nicht das Ausmaß von zwei Jahren übersteigen. Solche als Pflichtbeitragszeiten geltende Zeiten sind beitragsfrei zu berücksichtigen. Amtlich bestätigte Zeiten des Militärdienstes in der bewaffneten Macht einer der alliierten Armeen in der Zeit vom 26. August 1939 bis 31. Dezember 1948 sind in sozialversicherungsrechtlicher Hinsicht geleistetem Wehrdienst gleichzustellen. § 228 Abs. 1 Z. 1 ist mit der Maßgabe anzuwenden, daß für begünstigte Personen (§ 500) das Erfordernis der österreichischen Staatsbürgerschaft entfällt. Zeiten der Auswanderung gemäß Abs. 4 bis 31. März 1959 gelten ab Vollendung des 15. Lebensjahres der in Betracht kommenden Person als Ersatzzeiten, wenn ihnen eine Beitrags- oder Ersatzzeit vorangeht oder nachfolgt, und zwar in dem Zweig der Pensionsversicherung, in dem die letzte vorangegangene Beitrags- oder Ersatzzeit vorliegt, bzw. beim Fehlen einer solchen in dem Zweig der Pensionsversicherung, in dem die erste nachfolgende Beitrags- oder Ersatzzeit vorliegt.
@@ -8036,7 +8046,7 @@ Witwenprovisionen sind, wenn ihnen weniger als 25 Versicherungsjahre zugrunde li
 (6) Auf Grund der Neubemessung beziehungsweise Neuberechnung der Renten aus der Pensionsversicherung gemäß den §§ 522f und 522g sowie der Neubemessung von Renten aus der Unfallversicherung gemäß § 522h ist eine Neufeststellung der Ausgleichszulage im Sinne des § 296 nicht vorzunehmen. Die sich gemäß Abs. 2 und § 522h ergebenden Mehrbeträge vermindern jedoch eine zu der Rente aus der Pensionsversicherung gebührende Ausgleichszulage.
 
 ## § 522k
-<!-- {"label":"§ 522k","id":"NOR40159269","since":"2014-01-01","amended_by":"BGBl. II Nr. 434/2013"} -->
+<!-- {"label":"§ 522k","id":"NOR40165799","since":"2015-01-01","amended_by":"BGBl. II Nr. 288/2014"} -->
 
 **Witwenrente aus der Pensionsversicherung bei Eintritt des Versicherungsfalles vor dem 1. Jänner 1939.**
 § 522k. (1) Anspruch auf Witwenrente aus der Pensionsversicherung hat auch die Witwe, deren Ehegatte vor dem 1. Jänner 1939 verstorben ist und die nicht schon nach den bisher in Geltung gestandenen Bestimmungen Anspruch auf Witwenrente hat, wenn für den Verstorbenen Beitragszeiten im Sinne des § 226 Abs. 1 oder Ersatzzeiten im Sinne des § 229 in der Mindestdauer von 60 Monaten nachgewiesen werden; hiebei sind die vor dem 1. Juli 1927 liegenden Zeiten mit der vollen zurückgelegten Dauer zu zählen.
@@ -10417,7 +10427,7 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 (2) Bis 31. Dezember 2016 ist § 4 Abs. 1 Z 5 auch auf Schülerinnen und Schüler, die in Ausbildung zum medizinisch-technischen Fachdienst im Sinne des Bundesgesetzes über die Regelung des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste, BGBl. Nr. 102/1961, stehen, anzuwenden.
 
 ## § 669
-<!-- {"label":"§ 669","id":"NOR40161659","since":"2014-01-01","amended_by":"BGBl. I Nr. 30/2014"} -->
+<!-- {"label":"§ 669","id":"NOR40163073","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
 
 **Schlussbestimmungen zu Art. 5 des Bundesgesetzes BGBl. I Nr. 3/2013 (78. Novelle)**
 § 669. (1) Es treten in Kraft:
