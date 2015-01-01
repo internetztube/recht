@@ -428,16 +428,21 @@ so hat der Bundesausschuss ehest möglich aus dem Kreis seiner Mitglieder einen/
 (2) Die Delegiertenversammlung ist beschlussfähig, wenn mehr als zwei Drittel ihrer Mitglieder anwesend sind. Nach Ablauf einer Wartezeit von 30 Minuten ist die Delegiertenversammlung jedenfalls ohne Berücksichtigung der anwesenden Mitgliederzahl beschlussfähig. Nähere Bestimmungen über die Beschlussfassung in der Delegiertenversammlung sind in der Satzung festzulegen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40071864","since":"2006-01-01"} -->
+<!-- {"label":"§ 32","id":"NOR40163056","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
 
 **3. Abschnitt**
 **Kammeramt**
 **Kammeramt**
-§ 32. Das Kammeramt hat die zur Erfüllung der Aufgaben der Österreichischen Zahnärztekammer notwendigen fachlichen und administrativen Aufgaben zu erbringen. Das Kammeramt hat insbesondere
+§ 32. (1) Das Kammeramt hat die zur Erfüllung der Aufgaben der Österreichischen Zahnärztekammer notwendigen fachlichen und administrativen Aufgaben zu erbringen. Das Kammeramt hat insbesondere
 - 1. die Beschlüsse der Organe der Österreichischen Zahnärztekammer unparteiisch durchzuführen,
 - 2. die von den Organen der Österreichischen Zahnärztekammer angeforderten Stellungnahmen auszuarbeiten,
 - 3. den Organen der Österreichischen Zahnärztekammer zweckdienliche Vorschläge zu unterbreiten und
 - 4. für Information und Beratung der Kammermitglieder und der Landeszahnärztekammern zu sorgen.
+(2) Bezieher einer Leistung aufgrund einer direkten Leistungszusage nach dem Pensionsrecht der Dienstordnung gemäß § 19 Abs. 2 Z 14 haben, soweit diese Leistung die Höhe der jeweils geltenden monatlichen Höchstbeitragsgrundlage gemäß § 108 Abs. 1 und 3 des Allgemeinen Sozialversicherungsgesetzes – ASVG, BGBl. Nr. 189/1955, überschreitet, für jene Anteile, welche den aus dem ASVG stammenden Teil übersteigen, einen Pensionssicherungsbeitrag an die Österreichische Zahnärztekammer zu leisten, der von der auszahlenden Stelle einzubehalten ist. Dies gilt auch für Sonderzahlungen. Der Pensionssicherungsbeitrag beträgt
+- 1. 5% für jenen Teil dieser Leistung, der über 100% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 150% der monatlichen Höchstbeitragsgrundlage beträgt,
+- 2. 10% für jenen Teil dieser Leistung, der über 150% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 200% der monatlichen Höchstbeitragsgrundlage beträgt,
+- 3. 20% für jenen Teil dieser Leistung, der über 200% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 300% der monatlichen Höchstbeitragsgrundlage beträgt und
+- 4. 25% für jenen Teil dieser Leistung, der über 300% der monatlichen Höchstbeitragsgrundlage liegt.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40071865","since":"2006-01-01"} -->
@@ -643,11 +648,16 @@ der Landeszahnärztekammer gewählt wurden.
 (3) Dem Erweiterten Landesausschuss obliegt die Beratung des Landesausschusses. Nähere Bestimmungen über die Aufgaben und die Beschlussfassung des Erweiterten Landesausschusses sind in der Satzung festzulegen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40071881","since":"2006-01-01"} -->
+<!-- {"label":"§ 49","id":"NOR40163057","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
 
 **Landessekretariat**
 § 49. (1) Die Landeszahnärztekammern können, soweit es zur Durchführung ihrer Aufgaben erforderlich ist, ein Sekretariat mit dem erforderlichen Personal einrichten.
 (2) Die Kosten für die Beschäftigung von Arbeitnehmern/Arbeitnehmerinnen in den Landeszahnärztekammern sind von diesen aufzubringen. Wird ein/eine Arbeitnehmer/Arbeitnehmerin für mehrere Landeszahnärztekammern oder auch für die Österreichische Zahnärztekammer tätig, so sind die anfallenden Kosten aliquot von diesen zu tragen.
+(3) Bezieher einer Leistung aufgrund einer direkten Leistungszusage nach dem Pensionsrecht der Dienstordnung gemäß § 19 Abs. 2 Z 14 haben, soweit diese Leistung die Höhe der monatlichen Höchstbeitragsgrundlage gemäß § 108 Abs. 1 und 3 ASVG überschreitet, für jene Anteile, welche den aus dem ASVG stammenden Teil übersteigen, einen Pensionssicherungsbeitrag an die Österreichische Zahnärztekammer zu leisten, der von der auszahlenden Stelle einzubehalten ist. Dies gilt auch für Sonderzahlungen. Der Pensionssicherungsbeitrag beträgt
+- 1. 5% für jenen Teil dieser Leistung, der über 100% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 150% der monatlichen Höchstbeitragsgrundlage beträgt,
+- 2. 10% für jenen Teil dieser Leistung, der über 150% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 200% der monatlichen Höchstbeitragsgrundlage beträgt,
+- 3. 20% für jenen Teil dieser Leistung, der über 200% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 300% der monatlichen Höchstbeitragsgrundlage beträgt und
+- 4. 25% für jenen Teil dieser Leistung, der über 300% der monatlichen Höchstbeitragsgrundlage liegt.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40071882","since":"2006-01-01"} -->
