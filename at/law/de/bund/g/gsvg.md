@@ -866,16 +866,6 @@ nicht übersteigen.
 - 1. für Unterstützungen nach Maßgabe der hiefür vom Vorstand zu erlassenden Richtlinien;
 - 2. für Überbrückungshilfe in Form von Zuschüssen zu den Beiträgen zur Pensions- und Krankenversicherung nach Maßgabe der hiefür vom Vorstand zu erlassenden Richtlinien, die zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit der Bundesministerin für Gesundheit bedürfen.
 
-## § 44a
-<!-- {"label":"§ 44a","id":"NOR40151034","since":"2014-01-01","amended_by":"BGBl. I Nr. 86/2013"} -->
-
-**Überbrückungshilfefonds**
-§ 44a. (1) Der Versicherungsträger hat einen Überbrückungshilfefonds anzulegen. Aus den Mitteln dieses Fonds ist die Überbrückungshilfe nach Abs. 3 zu gewähren.
-(2) Dem Überbrückungshilfefonds sind am 1. Jänner 2014 folgende Mittel zu überweisen:
-- 1. 760 000 € aus dem Unterstützungsfonds nach § 44, wobei 532 000 € dem Bereich der Pensionsversicherung und 228 000 € dem Bereich der Krankenversicherung zu entnehmen sind;
-- 2. 760 000 € aus dem Härteausgleichsfonds in der Pensionsversicherung nach § 291a ASVG.
-(3) Die Mittel des Überbrückungshilfefonds können in besonders berücksichtigungswürdigen Fällen, insbesondere in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse der zu unterstützenden Person, für Überbrückungshilfe in Form von Zuschüssen zu den Beiträgen zur Pensions- und Krankenversicherung nach Maßgabe der vom Vorstand hiezu erlassenen Richtlinien verwendet werden. Diese Richtlinien bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Gesundheit.
-
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12098520","since":"1990-07-01"} -->
 
@@ -3604,7 +3594,7 @@ Name (Familien- oder Nachname und Vorname), Versicherungsnummer und Anschrift
 **ABSCHNITT VIII**
 **Bedienstete**
 § 230. (1) Die dienst-, besoldungs- und pensionsrechtlichen Verhältnisse sind für die Bediensteten des Versicherungsträgers durch privatrechtliche Verträge zu regeln. In begründeten Fällen können im Dienstvertrag von den Dienstordnungen (§ 31 Abs. 3 Z 9 des Allgemeinen Sozialversicherungsgesetzes) abweichende Vereinbarungen, ausgenommen solche über die Höhe einer Leitungszulage, getroffen werden. Der Abschluß solcher Vereinbarungen obliegt dem Vorstand; eine Übertragung dieser Obliegenheit ist nicht zulässig. Dienstverträge mit solchen Vereinbarungen sind als Sonderverträge zu bezeichnen und nur dann gültig, wenn sie schriftlich abgeschlossen werden und der Hauptverband vor dem Abschluß schriftlich zugestimmt hat. Der Versicherungsträger hat unter Rücksichtnahme auf seine wirtschaftliche Lage die Zahl der Dienstposten auf das unumgängliche Maß einzuschränken und darnach für seinen Bereich einen Dienstpostenplan zu erstellen.
-(2) Am 31. Dezember 1993 bereits bestehende Sonderverträge über die Höhe einer Leitungszulage bleiben unberührt.
+(1a) Der Versicherungsträger ist berechtigt, zur Unterstützung der Ausbildung von Turnusärztinnen und –ärzten nach den §§ 12 und 12a des Ärztegesetzes 1988 befristete Ausbildungsverhältnisse im Rahmen eines Dienstverhältnisses einzugehen. Diese Dienstverhältnisse sind im Dienstpostenplan nicht zu berücksichtigen.(2) Am 31. Dezember 1993 bereits bestehende Sonderverträge über die Höhe einer Leitungszulage bleiben unberührt.
 (3) Die Bediensteten des Versicherungsträgers unterstehen dienstlich dem Vorstand. Der Obmann ist berechtigt, nach Maßgabe der dienstrechtlichen Bestimmungen eine einstweilige Enthebung vom Dienste zu verfügen.
 (3a) Der (die) leitende Angestellte und der leitende Arzt (die leitende Ärztin) des Versicherungsträgers sowie deren ständige StellvertreterInnen sind im Wege einer öffentlichen Ausschreibung für jeweils fünf Jahre zu bestellen; Wiederbestellungen sind zulässig. Davon abweichende Vereinbarungen sind rechtsunwirksam.
 (3b) Ist ein Bediensteter (eine Bedienstete) des Versicherungsträgers mit einer Funktion nach Abs. 3a betraut worden, so darf er (sie) nach Ablauf der Befristung mit einem Dienstposten betraut werden, der mit einer Verschlechterung der Entgelt- oder sonstigen Arbeitsbedingungen verbunden ist.
