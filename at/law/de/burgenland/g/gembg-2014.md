@@ -2249,3 +2249,14 @@ Die in diesem Gesetz geregelten Aufgaben der Gemeinden sind solche des eigenen W
 - 1. § 155 Abs. 13 mit 11. November 2014,
 - 2. § 57 Abs. 1 und § 155 Abs. 7 mit 1. Jänner 2015.
 Auf § 57 Abs. 1 in der Fassung LGBl. Nr. 42/2014 beruhenden Rückforderungsansprüchen der Gemeinde kann die Einrede des gutgläubigen Verbrauchs nicht entgegengehalten werden.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"LBG40016522","since":"2015-01-01"} -->
+
+**Anlage zu § 67 Abs. 4 Z 6**
+Das Höchstausmaß für die Berücksichtigung der Zeit des Hochschulstudiums nach § 67 Abs. 4 Z 6 des Gemeindebedienstetengesetzes 2014 beträgt:
+- a) sieben Jahre für die Studienrichtungen Chemie, Nachrichtentechnik und Elektrotechnik;
+- b) sechs Jahre für die Studienrichtungen Bauingenieurwesen, Medizin, Schiffstechnik und Technische Chemie;
+- c) fünfeinhalb Jahre für die Studienrichtungen Physik, Architektur, Maschinenbau, Technische Physik, Wirtschaftsingenieurwesen, Kulturtechnik, Bergwesen, Hüttenwesen, Erdölwesen und Markscheidewesen;
+- d) fünf Jahre für die Studienrichtungen Theologie, Psychologie, Tierheilkunde, Feuerungs- und Gastechnik, Papier- und Zellstofftechnik, Vermessungswesen und Forstwirtschaft;
+- e) viereinhalb Jahre für alle übrigen Studienrichtungen.
