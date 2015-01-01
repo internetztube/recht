@@ -13,7 +13,7 @@ language_status: "official"
 # Krankenanstalten-Arbeitszeitgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40141381","since":"2013-01-01","amended_by":"BGBl. I Nr. 89/2012"} -->
+<!-- {"label":"§ 1","id":"NOR40165326","since":"2015-01-01","amended_by":"BGBl. I Nr. 76/2014"} -->
 
 **ABSCHNITT 1**
 **Geltungsbereich**
@@ -42,7 +42,7 @@ als Angehörige von Gesundheitsberufen tätig sind oder deren Tätigkeit sonst z
 - 7. Angehörige des kardiotechnischen Dienstes sowie Kardiotechniker/innen in Ausbildung gemäß Kardiotechnikergesetz, BGBl. I Nr. 96/1998,
 - 8. Gesundheitspsychologen/Gesundheitspsychologinnen und klinische Psychologen/Psychologinnen sowie Psychologen/Psychologinnen im Rahmen des Erwerbs praktischer fachlicher Kompetenz gemäß Psychologengesetz, BGBl. Nr. 360/1990,
 - 9. Psychotherapeuten/Psychotherapeutinnen sowie Psychotherapeuten/Psychotherapeutinnen in Ausbildung gemäß Psychotherapiegesetz, BGBl. Nr. 361/1990,
-- 10. Apothekenleiter/innen gemäß § 37 des Apothekengesetzes, RGBl. Nr. 5/1907, sowie andere vertretungsberechtigte Apotheker/innen in Anstaltsapotheken gemäß § 3a des Apothekengesetzes,
+- 10. Apothekenleiter/Apothekenleiterinnen gemäß § 37 des Apothekengesetzes, RGBl. Nr. 5/1907 sowie andere allgemein berufsberechtigte Apotheker/Apothekerinnen in Anstaltsapotheken im Sinn des § 3b Apothekengesetz,
 - 11. Sanitäter/Sanitäterinnen sowie Sanitäter/Sanitäterinnen in Ausbildung gemäß Sanitätergesetz, BGBl. I Nr. 30/2002,
 - 12. medizinische Masseure/Masseurinnen sowie medizinische Masseure/Masseurinnen in Ausbildung und Heilmasseure/Heilmasseurinnen sowie Heilmasseure/Heilmasseurinnen in Ausbildung gemäß Medizinischer Masseur- und Heilmasseurgesetz, BGBl. I Nr. 169/2002,
 - 13. Zahnärztliche Assistentinnen/Zahnärztliche Assistenten sowie Zahnärztliche Assistentinnen/Zahnärztliche Assistenten in Ausbildung gemäß Zahnärztegesetz,
@@ -61,7 +61,7 @@ als Angehörige von Gesundheitsberufen tätig sind oder deren Tätigkeit sonst z
 - 3. Wochenarbeitszeit die Arbeitszeit innerhalb des Zeitraumes von Montag bis einschließlich Sonntag.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40135838","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+<!-- {"label":"§ 3","id":"NOR40165327","since":"2015-01-01","amended_by":"BGBl. I Nr. 76/2014"} -->
 
 **Arbeitszeit**
 § 3. (1) Die Tagesarbeitszeit darf 13 Stunden nicht überschreiten, soweit im folgenden nicht anderes bestimmt wird.
@@ -70,31 +70,42 @@ als Angehörige von Gesundheitsberufen tätig sind oder deren Tätigkeit sonst z
 - 2. in den einzelnen Wochen des Durchrechnungszeitraumes 60 Stunden
 nicht überschreiten, soweit im folgenden nicht anderes bestimmt wird.
 (3) Im Rahmen seiner Mitwirkungsbefugnis bei der Arbeitszeitgestaltung hat das jeweils zuständige betriebliche Vertretungsorgan das Einvernehmen mit Vertreter/innen der betroffenen Dienstnehmer/innen (§ 1 Abs. 2 Z 1 und 1a bzw. Z 2 bis 13), die den Verhandlungen beizuziehen sind, herzustellen.
-(4) Der Durchrechnungszeitraum gemäß § 4 Abs. 1, 4 und 5 kann durch Betriebsvereinbarung (Abs. 3) auf bis zu 26 Wochen ausgedehnt werden.
+(4) Durch Betriebsvereinbarung (Abs. 3) kann
+- 1. der Durchrechnungszeitraum nach § 4 Abs. 1, 4 und 5 auf bis zu 26 Wochen;
+- 2. für Dienstnehmer/Dienstnehmerinnen iSd § 4 Abs. 4a Z 1 und 2 bei Vorliegen von objektiven Gründen technischer oder arbeitsorganisatorischer Art der Durchrechnungszeitraum nach § 4 Abs. 4 Z 2 auf bis zu 52 Wochen,
+  - a) wenn die Betriebsvereinbarung keine Arbeitszeitverlängerung nach § 4 Abs. 4b zulässt, oder
+  - b) im Falle des § 8 Abs. 3
+ausgedehnt werden.
+(4a) Fallen in einen Durchrechnungszeitraum nach § 3 Abs. 2 oder § 4 Abs. 1 und 4 gerechtfertigte Abwesenheitszeiten, sind für die Berechnung der durchschnittlichen Wochenarbeitszeit
+- 1. wenn die Diensteinteilung zum Zeitpunkt der Kenntnisnahme durch den Dienstgeber/die Dienstgeberin bereits getroffen wurde, die in der Diensteinteilung vorgesehene Arbeitszeiten heranzuziehen;
+- 2. wenn die Diensteinteilung zum Zeitpunkt der Kenntnisnahme durch den Dienstgeber/die Dienstgeberin noch nicht getroffen wurde, die tatsächlich geleisteten Arbeitszeiten zu addieren und durch die um die Ausfallstage reduzierte Wochenanzahl zu dividieren.
 (5) In Krankenanstalten, deren Rechtsträger eine Gebietskörperschaft ist und in denen eine Personalvertretung eingerichtet ist, können Regelungen gemäß Abs. 4 im Einvernehmen mit der Personalvertretung getroffen werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40048283","since":"2004-01-01","amended_by":"BGBl. I Nr. 146/2003"} -->
+<!-- {"label":"§ 4","id":"NOR40165328","since":"2015-01-01","amended_by":"BGBl. I Nr. 76/2014"} -->
 
 **Verlängerter Dienst**
 § 4. (1) Werden Dienstnehmer/innen während der Arbeitszeit nicht durchgehend in Anspruch genommen, können durch Betriebsvereinbarung längere Arbeitszeiten zugelassen werden, wenn dies aus wichtigen organisatorischen Gründen unbedingt notwendig ist (verlängerte Dienste). Eine Verlängerung ist nur insoweit zulässig, als die zu erwartende Inanspruchnahme innerhalb eines Durchrechnungszeitraumes von 17 Wochen im Durchschnitt 48 Stunden pro Woche nicht überschreitet.
+(1a) Wird von einer Arbeitszeitverlängerung nach Abs. 4b nicht Gebrauch gemacht, ist Abs. 1 zweiter Satz nicht anzuwenden. In diesem Fall sind verlängerte Dienste nur zulässig, wenn durch entsprechende organisatorische Maßnahmen dafür gesorgt wird, dass den Dienstnehmern/Dienstnehmerinnen während der verlängerten Dienste ausreichende Erholungsmöglichkeiten zur Verfügung stehen.
+(1b) Bis zum Ablauf von drei Monaten nach der erstmaligen Betriebsaufnahme einer neu errichteten Krankenanstalt nach § 1 Abs. 1 Z 2 oder 3, in der noch kein Betriebsrat errichtet ist, sind verlängerte Dienste nach Abs. 1 und 1a auch zulässig, wenn dies zunächst mit den Vertretern/Vertreterinnen nach § 3 Abs. 3 und danach zusätzlich mit den einzelnen Dienstnehmern/Dienstnehmerinnen schriftlich vereinbart wurde. Die Vereinbarung mit den Vertretern/Vertreterinnen nach § 3 Abs. 3 ist den in § 7 Abs. 4 des Arbeitszeitgesetzes, BGBl. Nr. 461/1969, genannten Einrichtungen zu übermitteln. Abs. 4a ist nicht anzuwenden. Diese Vereinbarungen werden mit Inkraftreten einer Betriebsvereinbarung nach Abs. 1 und 1a unwirksam, spätestens aber mit Auslaufen der Frist von drei Monaten ab erstmaliger Betriebsaufnahme.
+(1c) Dienstgeber/Dienstgeberinnen dürfen Dienstnehmer/Dienstnehmerinnen, die verlängerten Diensten nach Abs. 1b nicht zustimmen, gegenüber anderen Dienstnehmern/Dienstnehmerinnen nicht benachteiligen. Dieses Diskriminierungsverbot betrifft insbesondere die Begründung des Dienstverhältnisses, sämtliche Arbeitsbedingungen, die Verlängerung von Dienstverhältnissen, Entgeltbedingungen, Aus- und Weiterbildungsmaßnahmen, Aufstiegschancen und Beendigung des Dienstverhältnisses.
 (2) In Krankenanstalten, deren Rechtsträger eine Gebietskörperschaft ist und in denen eine Personalvertretung eingerichtet ist, können verlängerte Dienste unter den Voraussetzungen des Abs. 1 im Einvernehmen mit der Personalvertretung zugelassen werden.
 (3) Wurden in einer Krankenanstalt, deren Rechtsträger eine Gebietskörperschaft ist und in denen ein Betriebsrat eingerichtet ist, verlängerte Dienste gemäß Abs. 1 für Dienstnehmer/innen zugelassen, die in einem privatrechtlichen Dienstverhältnis stehen, sind verlängerte Dienste im selben Ausmaß auch für Dienstnehmer/innen zulässig, die in einem öffentlich-rechtlichen Dienstverhältnis stehen.
-(4) Bei verlängerten Diensten darf
-- 1. die Arbeitszeit der
-  - a) Ärzte/Ärztinnen,
-  - b) Apotheker/innen gemäß § 1 Abs. 2 Z 10 und
-  - c) pharmazeutische Hilfskräfte gemäß § 5 Abs. 2 des Apothekengesetzes, soweit diese unter § 1 Abs. 1 letzter Halbsatz fallen,
-32 Stunden, bei einem verlängerten Dienst, der am Vormittag eines Samstages oder eines Tages vor einem Feiertag beginnt, 49 Stunden,
-- 2. die Arbeitszeit der übrigen Dienstnehmer/innen 25 Stunden,
-- 3. die Wochenarbeitszeit innerhalb eines Durchrechnungszeitraumes von 17 Wochen im Durchschnitt 60 Stunden und
-- 4. die Arbeitszeit in den einzelnen Wochen des Durchrechnungszeitraumes 72 Stunden
+(4) Wurden verlängerte Dienste nach Abs. 1 bis 3 zugelassen, darf
+- 1. die Dauer eines verlängerten Dienstes 25 Stunden,
+- 2. die Wochenarbeitszeit innerhalb eines Durchrechnungszeitraumes von 17 Wochen im Durchschnitt 48 Stunden,
+- 3. die Arbeitszeit in den einzelnen Wochen des Durchrechnungszeitraumes 72 Stunden
 nicht überschreiten.
+(4a) Abweichend von Abs. 4 Z 1 darf die Dauer eines verlängerten Dienstes von
+- 1. Ärzten/Ärztinnen,
+- 2. Apothekern/Apothekerinnen gemäß § 1 Abs. 2 Z 10
+bis zum 31. Dezember 2017 32 Stunden, bei einem verlängerten Dienst, der am Vormittag eines Samstages oder eines Tages vor einem Feiertag beginnt, 49 Stunden, und bis zum 31. Dezember 2020 für alle verlängerten Dienste 29 Stunden nicht überschreiten.
+(4b) Abweichend von Abs. 4 Z 2 kann durch Betriebsvereinbarung oder im Einvernehmen mit der Personalvertretung zugelassen werden, dass die durchschnittliche Wochenarbeitszeit bis zum 31. Dezember 2017 60 Stunden und bis zum 30. Juni 2021 55 Stunden betragen kann. Abs. 1b ist nicht anzuwenden. Eine solche Arbeitszeitverlängerung ist darüber hinaus nur zulässig, wenn auch der einzelne Dienstnehmer/die einzelne Dienstnehmerin im Vorhinein schriftlich zugestimmt hat.
 (5) Ab 1. Jänner 1998 dürfen innerhalb eines Durchrechnungszeitraumes von 17 Wochen im Durchschnitt höchstens zehn verlängerte Dienste pro Monat gemäß Abs. 1 geleistet werden. Diese Höchstanzahl vermindert sich
 - 1. ab dem 1. Jänner 2001 auf acht verlängerte Dienste und
-- 2. ab dem 1. Jänner 2004 auf sechs verlängerte Dienste. Durch Betriebsvereinbarung oder im Einvernehmen mit der Personalvertretung kann festgelegt werden, dass bis zu acht verlängerte Dienste zulässig sind. Abs. 3 ist anzuwenden.
+- 2. ab dem 1. Jänner 2004 auf sechs verlängerte Dienste. Durch Betriebsvereinbarung oder im Einvernehmen mit der Personalvertretung kann festgelegt werden, dass bis zu acht verlängerte Dienste zulässig sind. Abs. 3 ist anzuwenden. Abs. 1b ist nicht anzuwenden.
 Für die Berechnung zählt eine durchgehende Arbeitszeit von mehr als 32 Stunden als zwei verlängerte Dienste.
-(6) Durch Betriebsvereinbarung oder im Einvernehmen mit der Personalvertretung kann festgelegt werden, dass abweichend von § 2 Z 3 als Wochenarbeitszeit die Arbeitszeit innerhalb eines anderen Zeitraumes von 168 aufeinander folgenden Stunden gilt. Eine solche Regelung muss einheitlich für sämtliche Dienstnehmer/innen einer Organisationseinheit, die verlängerte Dienste leisten, getroffen werden. Abs. 3 ist anzuwenden.
+(6) Durch Betriebsvereinbarung oder im Einvernehmen mit der Personalvertretung kann festgelegt werden, dass abweichend von § 2 Z 3 als Wochenarbeitszeit die Arbeitszeit innerhalb eines anderen Zeitraumes von 168 aufeinander folgenden Stunden gilt. Eine solche Regelung muss einheitlich für sämtliche Dienstnehmer/innen einer Organisationseinheit, die verlängerte Dienste leisten, getroffen werden. Abs. 3 ist anzuwenden. Abs. 1b ist nicht anzuwenden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40101222","since":"2008-09-01","amended_by":"BGBl. I Nr. 125/2008"} -->
@@ -152,15 +163,15 @@ während der Nacht mindestens drei Stunden arbeiten.
 (3) Ist die Gewährung von Ruhepausen aus organisatorischen Gründen nicht möglich, so ist innerhalb der nächsten zehn Kalendertage eine Ruhezeit entsprechend zu verlängern.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12113186","since":"1997-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40165329","since":"2015-01-01","amended_by":"BGBl. I Nr. 76/2014"} -->
 
 **Tägliche Ruhezeit**
 § 7. (1) Nach Beendigung der Tagesarbeitszeit oder nach Beendigung eines verlängerten Dienstes gemäß § 4 ist den Dienstnehmer/innen eine ununterbrochene Ruhezeit von mindestens elf Stunden zu gewähren.
 (2) Beträgt die Tagesarbeitszeit zwischen acht und 13 Stunden, ist jeweils innerhalb der nächsten zehn Kalendertage eine Ruhezeit um vier Stunden zu verlängern.
-(3) Bei verlängerten Diensten gemäß § 4 ist innerhalb der nächsten 17 Kalenderwochen eine Ruhezeit um jenes Ausmaß, um das der verlängerte Dienst 13 Stunden überstiegen hat, mindestens jedoch jeweils um elf Stunden zu verlängern.
+(3) Nach verlängerten Diensten gemäß § 4 ist die folgende Ruhezeit um jenes Ausmaß zu verlängern, um das der verlängerte Dienst 13 Stunden überstiegen hat, mindestens jedoch um elf Stunden.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40122546","since":"2010-11-01","amended_by":"BGBl. I Nr. 93/2010"} -->
+<!-- {"label":"§ 7a","id":"NOR40165330","since":"2015-01-01","amended_by":"BGBl. I Nr. 76/2014"} -->
 
 **Wöchentliche Ruhezeit und Feiertagsruhe**
 § 7a. (1) Für Dienstnehmer/innen, die unter das Arbeitsruhegesetz (ARG), BGBl. Nr. 144/1983 fallen, kann der Kollektivvertrag die wöchentliche Ruhezeit und die Ruhezeit an Feiertagen nach Maßgabe des Abs. 3 abweichend von den §§ 3, 4, 6 und 7 ARG regeln.
@@ -171,12 +182,12 @@ während der Nacht mindestens drei Stunden arbeiten.
 (3) Im Rahmen der Abweichungsmöglichkeiten nach Abs. 1 und 2 kann
 - 1. die wöchentliche Ruhezeit in einzelnen Wochen 36 Stunden unterschreiten oder ganz unterbleiben, wenn in einem kollektivvertraglich, durch Betriebsvereinbarung oder im Einvernehmen mit der Personalvertretung festgelegten Zeitraum eine durchschnittliche Ruhezeit von 36 Stunden erreicht wird, wobei zur Berechnung nur mindestens 24stündige Ruhezeiten herangezogen werden dürfen;
 - 2. die Lage der Ersatzruhe abweichend von § 6 ARG festgelegt werden;
-- 3. die Lage der Feiertagsruhe abweichend von § 7 ARG festgelegt werden;
-- 4. in Ausnahmefällen zur Aufrechterhaltung des Anstaltsbetriebes eine finanzielle Abgeltung der Ersatzruhe vorgesehen werden.
+- 3. die Lage der Feiertagsruhe abweichend von § 7 ARG festgelegt werden.
+(Anm.: Z 4 aufgehoben durch BGBl. I Nr. 76/2014)
 (4) Wurde nach § 4 Abs. 6 ein abweichender Wochenzeitraum festgelegt, kann durch Betriebsvereinbarung, in Krankenanstalten, deren Rechtsträger eine Gebietskörperschaft ist und in denen eine Personalvertretung eingerichtet ist, im Einvernehmen mit der Personalvertretung, festgesetzt werden, dass der selbe Wochenzeitraum abweichend von § 3 Abs. 1 ARG an die Stelle der Kalenderwoche tritt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40122543","since":"2010-11-30","amended_by":"BGBl. I Nr. 93/2010"} -->
+<!-- {"label":"§ 8","id":"NOR40165331","since":"2015-01-01","amended_by":"BGBl. I Nr. 76/2014"} -->
 
 **Abschnitt 4**
 **Ausnahmen**
@@ -184,16 +195,16 @@ während der Nacht mindestens drei Stunden arbeiten.
 § 8. (1) In außergewöhnlichen und unvorhersehbaren Fällen finden die Bestimmungen der §§ 3, 4, 6 und 7 keine Anwendung, wenn
 - 1. die Betreuung von Patienten/Patientinnen nicht unterbrochen werden kann oder
 - 2. eine sofortige Betreuung von Patienten/Patientinnen unbedingt erforderlich wird
-und durch andere organisatorische Maßnahmen nicht Abhilfe geschaffen werden kann.
+und durch andere organisatorische Maßnahmen nicht Abhilfe geschaffen werden kann. Eine Verlängerung der durchschnittlichen Wochenarbeitszeit ist nur zulässig, wenn der einzelne Dienstnehmer/die einzelne Dienstnehmerin schriftlich zugestimmt hat.
 (2) Weiters finden die §§ 3, 4, 6 und 7 keine Anwendung auf Dienstnehmer/innen im Bereich des Bundesministeriums für Landesverteidigung und Sport, die
 - 1. Tätigkeiten in einem Einsatz gemäß § 2 Abs. 1 lit. a bis c des Wehrgesetzes 2001, BGBl. I Nr. 146/2001, der unmittelbaren Vorbereitung eines solchen Einsatzes oder im Rahmen einsatzähnlicher Übungen oder
 - 2. Tätigkeiten, die im Hinblick auf die in Z 1 genannten Fälle zur Aufrechterhaltung des Dienstbetriebes unbedingt erforderlich sind,
 verrichten.
-(3) Durch Betriebsvereinbarung oder im Einvernehmen mit der Personalvertretung können vorübergehende Ausnahmen von § 4 festgelegt werden, wenn
+(3) Durch Betriebsvereinbarung oder im Einvernehmen mit der Personalvertretung können vorübergehende Ausnahmen von § 4 Abs. 4 Z 1 und 3 sowie Abs. 5 festgelegt werden, wenn
 - 1. die Wahrung von Interessen der Patienten oder die Aufrechterhaltung des Krankenanstaltenbetriebes dies notwendig macht,
 - 2. die allgemeinen Grundsätze der Sicherheit und des Gesundheitsschutzes der Dienstnehmer/innen eingehalten werden und
 - 3. durch die erforderlichen Maßnahmen sichergestellt wird, daß keinem/r Dienstnehmer/in Nachteile daraus entstehen, daß er/sie generell oder im Einzelfall nicht bereit ist, solche zusätzliche Arbeitszeit zu leisten.
-(4) Der/die Dienstgeber/in hat eine Arbeitszeitverlängerung nach Abs. 3 ehestens, längstens aber binnen vier Tagen nach Beginn der Arbeiten dem zuständigen Arbeitsinspektorat schriftlich anzuzeigen. Diese Anzeige muß eine aktuelle Liste der von der Arbeitszeitverlängerung betroffenen Dienstnehmer/innen und das Ausmaß der vorgesehenen Arbeitszeit enthalten.
+(4) Der/die Dienstgeber/in hat eine Arbeitszeitverlängerung nach Abs. 1 und 3 ehestens, längstens aber binnen vier Tagen nach Beginn der Arbeiten dem zuständigen Arbeitsinspektorat schriftlich anzuzeigen. Diese Anzeige muß eine aktuelle Liste der von der Arbeitszeitverlängerung betroffenen Dienstnehmer/innen und das Ausmaß der vorgesehenen Arbeitszeit enthalten.
 (5) Das Arbeitsinspektorat hat auf Antrag eines/r Dienstnehmers/in, des/der Dienstgebers/in oder von Amts wegen durch Bescheid die nach Abs. 3 vorgesehene Arbeitszeitverlängerung gänzlich oder teilweise zu verbieten, wenn
 - 1. die Voraussetzungen nach Abs. 3 Z 2 und 3 nicht vorliegen oder
 - 2. dies zum Schutz der Sicherheit oder Gesundheit der Dienstnehmer/innen erforderlich ist.
@@ -233,8 +244,19 @@ verrichten.
 § 11a. (1) Eine Überlassung im Sinne dieses Bundesgesetzes liegt vor, wenn Dienstnehmer/innen Dritten zur Verfügung gestellt werden, um für sie unter deren Kontrolle zu arbeiten. Überlasser/in ist, wer als Dienstgeber/in Dienstnehmer/innen zur Arbeitsleistung an Dritte verpflichtet. Beschäftiger/in ist, wer diese Dienstnehmer/innen zur Arbeitsleistung einsetzt.
 (2) Für die Dauer der Überlassung gelten die Beschäftiger/innen als Dienstgeber/innen im Sinne dieses Bundesgesetzes.
 
+## § 11b
+<!-- {"label":"§ 11b","id":"NOR40165334","since":"2015-01-01","amended_by":"BGBl. I Nr. 76/2014"} -->
+
+**Zustimmung**
+§ 11b. (1) Eine schriftliche Zustimmung des einzelnen Dienstnehmers/der einzelnen Dienstnehmerin im Rahmen des § 4 Abs. 4b oder § 8 Abs. 1 letzter Satz darf nicht im Zusammenhang mit der Begründung des Dienstverhältnisses stehen. Diese Zustimmung kann mit einer Vorankündigungsfrist von acht Wochen
+- 1. für den nächsten Durchrechnungszeitraum,
+- 2. bei einem Durchrechnungszeitraum von mehr als 17 Wochen auch für den nächsten 17Wochen-Zeitraum oder verbleibenden kürzeren Zeitraum
+schriftlich widerrufen werden.
+(2) Dienstgeber/Dienstgeberinnen dürfen Dienstnehmer/Dienstnehmerinnen, die einer Verlängerung der durchschnittlichen Wochenarbeitszeit im Rahmen des § 4 Abs. 4b und § 8 Abs. 1 letzter Satz nicht zustimmen oder ihre Zustimmung widerrufen haben, gegenüber anderen Dienstnehmern/Dienstnehmerinnen nicht benachteiligen. Dieses Diskriminierungsverbot betrifft insbesondere sämtliche Arbeitsbedingungen, die Verlängerung von Dienstverhältnissen, Entgeltbedingungen, Aus- und Weiterbildungsmaßnahmen, Aufstiegschancen und Beendigung des Dienstverhältnisses.
+(3) Dienstgeber/Dienstgeberinnen haben ein aktuelles Verzeichnis der Dienstnehmer/Dienstnehmerinnen zu führen, die einer Verlängerung der durchschnittlichen Wochenarbeitszeit im Rahmen des § 4 Abs. 4b oder § 8 Abs. 1 letzter Satz schriftlich zugestimmt haben. Bei Widerruf ist der Dienstnehmer/die Dienstnehmerin aus dem Verzeichnis zu streichen. Diesem Verzeichnis sind Ablichtungen der Zustimmungserklärungen beizulegen.
+
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40122544","since":"2010-11-01","amended_by":"BGBl. I Nr. 93/2010"} -->
+<!-- {"label":"§ 12","id":"NOR40165332","since":"2015-01-01","amended_by":"BGBl. I Nr. 76/2014"} -->
 
 **Strafbestimmungen**
 § 12. (1) Dienstgeber/innen, die
@@ -243,6 +265,7 @@ verrichten.
 - 3. die Ruhezeit gemäß § 7 nicht gewähren,
 - 4. die Aufzeichnungspflicht gemäß § 11 verletzen,
 - 5. die Verpflichtungen betreffend besondere Untersuchungen gemäß § 5b Abs. 1 verletzt,
+- 6. die Anzeigepflicht gemäß § 8 Abs. 4 verletzen,
 sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 218 Euro bis 2 180 Euro, im Wiederholungsfall von 360 Euro bis 3 600 Euro zu bestrafen.
 (1a) Verstöße gegen die Aufzeichnungspflichten gemäß § 11 sind hinsichtlich jedes/jeder einzelnen Dienstnehmer/in gesondert zu bestrafen, wenn durch das Fehlen der Aufzeichnungen die Feststellung der tatsächlich geleisteten Arbeitszeit unmöglich oder unzumutbar wird.
 (1b) Übertretungen des § 7a sind nach § 27 Abs. 1, 2b, 3 und 6 ARG zu bestrafen.
