@@ -29,7 +29,7 @@ language_status: "official"
 (2) Der Anhang in der Fassung der Verordnung BGBl. II Nr. 371/2014 tritt mit 1. Jänner 2015 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40143132","since":"2012-10-31","amended_by":"BGBl. II Nr. 361/2012"} -->
+<!-- {"label":"Anl. 1","id":"NOR40167421","since":"2015-01-01","amended_by":"BGBl. II Nr. 371/2014"} -->
 
 **Anhang**
 | 1. Suchtgifte gemäß Anhang I der Suchtgiftverordnung, BGBl. II Nr. 374/1997: |
@@ -163,6 +163,7 @@ language_status: "official"
 | Dexamphetamin | 10,0 |
 | Delta-9-Tetrahydrocannabinol und dessen stereochemischen Varianten | 20,0 |
 | Fenetyllin | 25,0 |
+| Gamma-Hydroxybuttersäure (GHB) | 200,0 |
 | Levamfetamin | 10,0 |
 | Levomethamphetamin | 10,0 |
 | Mecloqualon | 40,0 |
