@@ -388,7 +388,7 @@ language_status: "official"
 <!-- {"label":"§ 145","id":"NOR40168341","since":"2015-01-01","amended_by":"BGBl. I Nr. 35/2015"} -->
 
 **Anerkenntnis des Vaters**
-§ 145. (1) Die Vaterschaft wird durch persönliche Erklärung in inländischer öffentlicher oder öffentlich-beglaubigter Urkunde anerkannt. Das Anerkenntnis wirkt ab dem Zeitpunkt der Erklärung, sofern die Urkunde oder ihre öffentlich-beglaubigte Abschrift dem Standesbeamten zukommt.
+§ 145. (1) Die Vaterschaft oder Elternschaft wird durch persönliche Erklärung in inländischer öffentlicher oder öffentlich-beglaubigter Urkunde anerkannt. Dem Anerkenntnis der Elternschaft ist ein Nachweis über die an der Mutter durchgeführte medizinisch unterstützte Fortpflanzung (§ 144 Abs. 2) beizulegen. Das Anerkenntnis wirkt ab dem Zeitpunkt der Erklärung, sofern die Urkunde oder ihre öffentlich-beglaubigte Abschrift mit den nötigen Nachweisen dem Standesbeamten zukommt.
 (2) Das Anerkenntnis soll eine genaue Bezeichnung des Anerkennenden, der Mutter und des Kindes, sofern es bereits geboren ist, enthalten.
 (3) Für Zustimmungen zum Anerkenntnis gelten die Abs. 1 und 2 entsprechend.
 
