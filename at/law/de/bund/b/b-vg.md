@@ -502,6 +502,11 @@ Artikel 30. (1) Der Nationalrat wählt aus seiner Mitte den Präsidenten, den zw
 (5) Der Präsident des Nationalrates kann den parlamentarischen Klubs zur Erfüllung parlamentarischer Aufgaben Bedienstete der Parlamentsdirektion zur Dienstleistung zuweisen.
 (6) Bei der Vollziehung der nach diesem Artikel dem Präsidenten des Nationalrates zustehenden Verwaltungsangelegenheiten ist dieser oberstes Verwaltungsorgan und übt diese Befugnisse allein aus. Die Erlassung von Verordnungen steht dem Präsidenten des Nationalrates insoweit zu, als diese ausschließlich in diesem Artikel geregelte Verwaltungsangelegenheiten betreffen.
 
+## Art. 30a
+<!-- {"label":"Art. 30a","id":"NOR40166550","since":"2015-01-01","amended_by":"BGBl. I Nr. 102/2014"} -->
+
+Artikel 30a. Der besondere Schutz und die Geheimhaltung von Informationen im Bereich des Nationalrates und des Bundesrates werden auf Grund eines besonderen Bundesgesetzes geregelt. Das Bundesgesetz über die Informationsordnung des Nationalrates und des Bundesrates kann vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden. Es bedarf überdies der in Anwesenheit von mindestens der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen zu erteilenden Zustimmung des Bundesrates.
+
 ## Art. 31
 <!-- {"label":"Art. 31","id":"NOR40045758","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
