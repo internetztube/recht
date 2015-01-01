@@ -1,0 +1,238 @@
+---
+title: "Informationsordnungsgesetz"
+short: "InfOG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 102/2014"
+source_id: "20009039"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Informationsordnungsgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40167137","since":"2015-01-01"} -->
+
+**Gegenstand und Grundsatz der Öffentlichkeit**
+§ 1. (1) Dieses Bundesgesetz regelt den Umgang mit klassifizierten Informationen und nicht-öffentlichen Informationen im Bereich des Nationalrates und des Bundesrates.
+(2) Informationen im Bereich des Nationalrates und des Bundesrates sind öffentlich zugänglich, soweit es sich nicht um klassifizierte Informationen oder nicht-öffentliche Informationen gemäß § 3 handelt.
+(3) Solange Informationen klassifiziert sind, werden sie nicht archiviert.
+(4) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40167138","since":"2015-01-01"} -->
+
+**Geheimhaltungsverpflichtung**
+§ 2. Jede Person, der aufgrund dieses Bundesgesetzes Zugang zu klassifizierten Informationen gewährt wird, ist zur Verschwiegenheit über die ihr dadurch zur Kenntnis gelangten Informationen verpflichtet und hat durch Einhaltung der vorgesehenen Schutzstandards dafür Sorge zu tragen, dass kein Unbefugter Kenntnis von den klassifizierten Informationen erlangt.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40167139","since":"2015-01-01"} -->
+
+**Begriffsbestimmungen**
+§ 3. (1) Klassifizierte Informationen sind materielle und immaterielle Informationen, unabhängig von Darstellungsform und Datenträger, die aufgrund ihres Inhalts eines besonderen Schutzes bedürfen und die daher nur einem begrenzten Personenkreis zugänglich gemacht werden sollen.
+(2) Nicht-öffentliche Informationen sind Informationen, die nicht zur Veröffentlichung geeignet sind, jedoch nicht unter Abs. 1 fallen.
+(3) EU-Verschlusssachen sind alle mit einer EU-Klassifizierungsstufe versehenen Informationen zu Vorhaben im Rahmen der Europäischen Union, deren unbefugte Weitergabe den Interessen der Europäischen Union oder eines oder mehrerer ihrer Mitgliedstaaten in unterschiedlichem Maße schaden könnte.
+(4) ESM-Verschlusssachen sind alle mit einer Sicherheitseinstufung durch Organe des Europäischen Stabilitätsmechanismus versehenen Informationen für Beschlüsse im Rahmen des Europäischen Stabilitätsmechanismus.
+(5) Urheber ist das Organ, unter dessen Aufsicht und Verantwortung klassifizierte Informationen erstellt oder dem Nationalrat zugeleitet wurden.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40167140","since":"2015-01-01"} -->
+
+**Klassifizierungsstufen**
+§ 4. (1) Klassifizierte Informationen, die von österreichischen Organen erstellt oder gemäß § 2 Abs. 1 des Informationssicherheitsgesetzes, BGBl. I Nr. 23/2002, erhalten wurden, sind folgenden Klassifizierungsstufen zuzuordnen:
+- 1. Eingeschränkt, wenn die unbefugte Weitergabe der Informationen Interessen der Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit, der umfassenden Landesverteidigung, der auswärtigen Beziehungen, den wirtschaftlichen Interessen einer Körperschaft des öffentlichen Rechts, der Vorbereitung einer Entscheidung oder dem überwiegenden berechtigten Interesse der Parteien zuwiderlaufen würde und die Informationen eines besonderen organisatorischen Schutzes bedürfen (Stufe 1).
+- 2. Vertraulich, wenn die Preisgabe der Informationen die Gefahr einer Schädigung der in Z 1 genannten Interessen schaffen würde (Stufe 2).
+- 3. Geheim, wenn die Preisgabe der Informationen die Gefahr einer erheblichen Schädigung der in Z 1 genannten Interessen schaffen würde (Stufe 3).
+- 4. Streng Geheim, wenn das Bekanntwerden der Informationen eine schwere Schädigung der in Z 1 genannten Interessen wahrscheinlich machen würde (Stufe 4).
+(2) EU-Verschlusssachen werden einer der folgenden Klassifizierungsstufen zugeordnet:
+- 1. Restreint UE/EU Restricted: Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union, deren unbefugte Weitergabe für die wesentlichen Interessen der Europäischen Union oder eines oder mehrerer ihrer Mitgliedstaaten nachteilig sein könnte (Stufe 1).
+- 2. Confidentiel UE/EU Confidential: Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union, deren unbefugte Weitergabe den wesentlichen Interessen der Europäischen Union oder eines oder mehrerer ihrer Mitgliedstaaten Schaden zufügen könnte (Stufe 2).
+- 3. Secret UE/EU Secret: Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union, deren unbefugte Weitergabe den wesentlichen Interessen der Europäischen Union oder eines oder mehrerer ihrer Mitgliedstaaten schweren Schaden zufügen könnte (Stufe 3).
+- 4. Très Secret UE/EU Top Secret: Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union, deren unbefugte Weitergabe den wesentlichen Interessen der Europäischen Union oder eines oder mehrerer ihrer Mitgliedstaaten äußerst schweren Schaden zufügen könnte (Stufe 4).
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40167141","since":"2015-01-01"} -->
+
+**Zuleitung von Informationen an den Nationalrat und den Bundesrat**
+§ 5. (1) Der Nationalrat und der Bundesrat beachten die Klassifizierung oder Sicherheitseinstufung von ihnen zugeleiteten Informationen und sorgen für einen sicheren Umgang mit klassifizierten und nicht-öffentlichen Informationen.
+(2) Die Klassifizierung einer dem Nationalrat oder dem Bundesrat zugeleiteten Information soll nur in dem Ausmaß und Umfang erfolgen, als dies unbedingt notwendig ist. Der Urheber soll nach Möglichkeit eine klassifizierte Information auch in einer Form übermitteln, die zur Veröffentlichung geeignet ist.
+(3) Eine dem Nationalrat oder dem Bundesrat zugeleitete Information ist vom Urheber freizugeben oder herabzustufen, wenn die Gründe für die ursprüngliche Klassifizierung oder Sicherheitseinstufung wegfallen oder eine Herabstufung erforderlich machen. Der Urheber hat den Nationalrat bzw. den Bundesrat unverzüglich schriftlich von der Freigabe oder Herabstufung zu informieren.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40167142","since":"2015-01-01"} -->
+
+**Freigabe oder Umstufung von dem Nationalrat zugeleiteten Informationen**
+§ 6. (1) Ein Mitglied oder ein Ausschuss des Nationalrates kann dem Präsidenten des Nationalrates die Freigabe oder Umstufung einer dem Nationalrat zugeleiteten Information vorschlagen. Der Vorschlag ist schriftlich zu begründen. EU-Verschlusssachen, ESM-Verschlusssachen und Informationen im Sinne des § 2 Abs. 1 des Informationssicherheitsgesetzes sind davon ausgenommen.
+(2) Der Präsident des Nationalrates hat den Urheber über den Vorschlag zu informieren und ihm Gelegenheit zur Stellungnahme zu geben. Er entscheidet über den Vorschlag nach Beratung in der Präsidialkonferenz. Dabei sind schutzbedürftige Geheimhaltungsinteressen gegenüber dem öffentlichen Interesse an der Verwendung in den Verhandlungen des Nationalrates und seiner Ausschüsse abzuwägen.
+(3) Der Präsident hat seine Entscheidung gemäß Abs. 2 unverzüglich an den Urheber zu übermitteln.
+(4) Der Urheber kann die Entscheidung beim Verfassungsgerichtshof gemäß Art. 138b Abs. 2 B-VG wegen Rechtswidrigkeit anfechten.
+(5) Bis zum Ablauf der Anfechtungsfrist gemäß § 56j Abs. 1 des Verfassungsgerichtshofgesetzes 1953, BGBl. Nr. 85/1953, wird die Entscheidung des Präsidenten nicht wirksam.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40167143","since":"2015-01-01"} -->
+
+**Vorgangsweise bei dem Nationalrat und dem Bundesrat zugeleiteten Informationen**
+§ 7. Wurde eine Information auch dem Bundesrat zugeleitet, hat der Präsident des Nationalrates die Präsidialkonferenz des Bundesrates über einen Vorschlag gemäß § 6 Abs. 1 zu informieren und ihr Gelegenheit zur Stellungnahme zu geben. Nach Möglichkeit ist eine einvernehmliche Vorgangsweise von Nationalrat und Bundesrat herzustellen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40167144","since":"2015-01-01"} -->
+
+**Freigabe oder Umstufung von dem Bundesrat zugeleiteten Informationen**
+§ 8. (1) Ein Mitglied oder ein Ausschuss des Bundesrates kann dem Vorsitzenden des Bundesrates die Freigabe oder Umstufung einer dem Bundesrat zugeleiteten Information vorschlagen. Der Vorschlag ist schriftlich zu begründen. EU-Verschlusssachen und Informationen im Sinne des § 2 Abs. 1 des Informationssicherheitsgesetzes sind davon ausgenommen.
+(2) § 6 Abs. 2 bis 5 und § 7 gelten sinngemäß.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40167145","since":"2015-01-01"} -->
+
+**Klassifizierung von im Nationalrat oder Bundesrat entstandenen Informationen**
+§ 9. (1) Informationen, die im Nationalrat oder Bundesrat entstehen, werden je nach dem Schutz, dessen sie bedürfen, einer Klassifizierungsstufe gemäß § 4 Abs. 1 zugeordnet. Bei der Zuordnung ist auf die Klassifizierung Bezug habender Informationen zu achten. Die Klassifizierung darf nur in dem Ausmaß und Umfang erfolgen, als dies unbedingt notwendig ist.
+(2) Die Klassifizierung einer Information erfolgt durch ihren Urheber. Die Klassifizierungsstufe ist eindeutig und gut erkennbar zu vermerken.
+(3) Der Urheber gibt eine Information frei oder stuft sie herab, wenn die Gründe für die ursprüngliche Klassifizierung wegfallen oder eine Herabstufung erforderlich machen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40167146","since":"2015-01-01"} -->
+
+**Freigabe oder Umstufung von im Nationalrat oder Bundesrat entstandenen Informationen**
+§ 10. (1) Ein Mitglied oder ein Ausschuss des Nationalrates kann beim Urheber die Freigabe oder Umstufung einer gemäß § 9 im Nationalrat entstandenen Information beantragen. Der Antrag ist schriftlich zu begründen. Darüber entscheidet der Urheber ohne unnötigen Aufschub. § 42 Abs. 2 des Geschäftsordnungsgesetzes 1975, BGBl. Nr. 410/1975, kommt nicht zur Anwendung. Ist der Präsident Urheber, entscheidet er nach Beratung in der Präsidialkonferenz.
+(2) Ein Mitglied oder ein Ausschuss des Nationalrates kann dem Präsidenten des Nationalrates die Freigabe oder Umstufung einer gemäß § 9 im Nationalrat entstandenen Information vorschlagen. Der Vorschlag ist schriftlich zu begründen. Der Präsident ist dazu auch aus eigenem berechtigt.
+(3) Der Präsident hat den Urheber über den Vorschlag gemäß Abs. 2 zu informieren und ihm Gelegenheit zur Stellungnahme zu geben. Er entscheidet über den Vorschlag nach Beratung in der Präsidialkonferenz. Dabei sind schutzbedürftige Geheimhaltungsinteressen gegenüber dem öffentlichen Interesse an der Verwendung in den Verhandlungen des Nationalrates bzw. Bundesrates und seiner Ausschüsse abzuwägen.
+(4) Die Abs. 1 bis 3 gelten für den Bundesrat sinngemäß.
+(5) Wurde eine Information gemäß § 9 in einer vorangegangenen Gesetzgebungsperiode oder von einem Ausschuss, der seine Tätigkeit beendet hat, einer Klassifizierungsstufe zugeordnet, ist keine Stellungnahme gemäß Abs. 3 erforderlich.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40167147","since":"2015-01-01"} -->
+
+**Unterausschüsse**
+§ 11. Die für Ausschüsse des Nationalrates geltenden Bestimmungen dieses Bundesgesetzes sind für Unterausschüsse sinngemäß anzuwenden.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40167148","since":"2015-01-01"} -->
+
+**Zugangsberechtigung zu nicht-öffentlichen Informationen des Nationalrates**
+§ 12. (1) Nicht-öffentliche Informationen des Nationalrates sind für die Mitglieder des Nationalrates, für von den Klubs namhaft gemachte Personen und für Bedienstete der Parlamentsdirektion, soweit dies zur Erfüllung ihrer dienstlichen Aufgaben erforderlich ist, zugänglich und werden gemäß den Bestimmungen des Geschäftsordnungsgesetzes 1975 verteilt.
+(2) Der Verfahrensrichter und sein Stellvertreter sowie der Verfahrensanwalt und sein Stellvertreter haben Zugang zu allen dem Untersuchungsausschuss vorgelegten oder im Untersuchungsausschuss entstandenen nicht-öffentlichen Akten und Unterlagen. Der Ermittlungsbeauftragte hat Zugang zu diesen Akten und Unterlagen, soweit dies gemäß seinem Auftrag erforderlich ist.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40167149","since":"2015-01-01"} -->
+
+**Zugangsberechtigung zu klassifizierten Informationen des Nationalrates**
+§ 13. (1) Für die Einsichtnahme in klassifizierte Informationen des Nationalrates sowie die Verteilung dieser gelten die folgenden Bestimmungen:
+- 1. Klassifizierte Informationen der Stufe 1 sind für die Mitglieder des Nationalrates und für von den Klubs namhaft gemachte Personen zugänglich.
+- 2. Klassifizierte Informationen der Stufe 2 werden an die Mitglieder der Präsidialkonferenz und an von den Klubs namhaft gemachte Personen übermittelt. Darüber hinaus liegen solche Informationen für die Mitglieder des Nationalrates zur Einsichtnahme in der Parlamentsdirektion auf.
+- 3. Klassifizierte Informationen der Stufe 3 werden an die Mitglieder der Präsidialkonferenz übermittelt. Darüber hinaus liegen solche Informationen für von den Klubs namhaft gemachte Personen zur Einsichtnahme in der Parlamentsdirektion auf.
+- 4. Klassifizierte Informationen der Stufe 4 sind für die Mitglieder der Präsidialkonferenz zugänglich. Der Präsident hat sie über die Zuleitung solcher Informationen zu unterrichten.
+- 5. Bedienstete der Parlamentsdirektion haben Zugang zu klassifizierten Informationen, soweit dies zur Erfüllung ihrer dienstlichen Aufgaben erforderlich ist. Darüber entscheidet der Präsident nach Rücksprache mit den Mitgliedern der Präsidialkonferenz.
+- 6. Die Klubs haben bei der Namhaftmachung von Personen gemäß den Z 1 bis Z 3 darauf Bedacht zu nehmen, dass der Zugang jeweils zur Wahrnehmung der parlamentarischen Aufgaben erforderlich ist. Der Präsident legt nach Beratung in der Präsidialkonferenz die Anzahl der von den Klubs namhaft zu machenden Personen fest.
+- 7. Der Verfahrensrichter und sein Stellvertreter sowie der Verfahrensanwalt und sein Stellvertreter haben Zugang zu allen dem Untersuchungsausschuss vorgelegten oder im Untersuchungsausschuss entstandenen klassifizierten Akten und Unterlagen. Der Ermittlungsbeauftragte hat Zugang zu diesen Akten und Unterlagen, soweit dies gemäß seinem Auftrag erforderlich ist.
+(2) Für die Behandlung klassifizierter Informationen des Nationalrates in einem Ausschuss gelten die folgenden Bestimmungen:
+- 1. Werden klassifizierte Informationen der Stufe 2 einem Ausschuss zugeleitet, sind sie an die Mitglieder des Ausschusses zu verteilen.
+- 2. Werden klassifizierte Informationen der Stufen 3 oder 4 einem Ausschuss zugeleitet, dürfen sie nur in der Sitzung und längstens für deren Dauer verteilt werden. Der Präsident kann nach Beratung in der Präsidialkonferenz eine weitergehende Verwendung verfügen.
+- 3. Wird ein Vorhaben im Rahmen der Europäischen Union auf die Tagesordnung des Hauptausschusses gesetzt, sind darauf Bezug habende klassifizierte Informationen der Stufen 1 und 2 an die Mitglieder des Hauptausschusses zu verteilen. Klassifizierte Informationen der Stufen 3 und 4 dürfen nur in der Sitzung und längstens für deren Dauer verteilt werden.
+(3) Die Einsichtnahme in Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen im Rahmen des Europäischen Stabilitätsmechanismus und deren Verteilung erfolgt gemäß den §§ 5, 7 und 8 der Anlage 2 zum Geschäftsordnungsgesetz 1975.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40167150","since":"2015-01-01"} -->
+
+**Beschränkung des Kreises der Berechtigten**
+§ 14. Für die Einsichtnahme in nicht-öffentliche und klassifizierte Informationen des Nationalrates und deren Verteilung können die Ausschüsse des Nationalrates in Bezug auf ihnen zugeleitete Informationen den Kreis der Berechtigten gemäß § 13 Abs. 1 Z 1 bis 4 auf jene Personen beschränken, für die der Zugang zur Wahrnehmung ihrer Aufgaben im Zusammenhang mit dem jeweiligen Ausschuss unerlässlich ist.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40167151","since":"2015-01-01"} -->
+
+**Zugangsberechtigung zu nicht-öffentlichen Informationen des Bundesrates**
+§ 15. Nicht-öffentliche Informationen des Bundesrates sind für die Mitglieder des Bundesrates, für von den Fraktionen namhaft gemachte Personen und für Bedienstete der Parlamentsdirektion, soweit dies zur Erfüllung ihrer dienstlichen Aufgaben erforderlich ist, zugänglich und werden gemäß den Bestimmungen der Geschäftsordnung des Bundesrates, BGBl. Nr. 361/1988, in der jeweils geltenden Fassung, verteilt.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40167152","since":"2015-01-01"} -->
+
+**Zugangsberechtigung zu klassifizierten Informationen des Bundesrates**
+§ 16. (1) Für die Einsichtnahme in klassifizierte Informationen des Bundesrates sowie die Verteilung dieser gelten die folgenden Bestimmungen:
+- 1. Klassifizierte Informationen der Stufe 1 sind für die Mitglieder des Bundesrates und für von den Fraktionen namhaft gemachte Personen zugänglich.
+- 2. Klassifizierte Informationen der Stufe 2 werden an die Mitglieder der Präsidialkonferenz und an von den Fraktionen namhaft gemachte Personen übermittelt. Darüber hinaus liegen solche Informationen für die Mitglieder des Bundesrates zur Einsichtnahme in der Parlamentsdirektion auf.
+- 3. Klassifizierte Informationen der Stufe 3 werden an die Mitglieder der Präsidialkonferenz übermittelt. Darüber hinaus liegen solche Informationen für von den Fraktionen namhaft gemachte Personen zur Einsichtnahme in der Parlamentsdirektion auf.
+- 4. Klassifizierte Informationen der Stufe 4 sind für die Mitglieder der Präsidialkonferenz zugänglich. Der Vorsitzende hat sie über die Zuleitung solcher Informationen zu unterrichten.
+- 5. Bedienstete der Parlamentsdirektion haben Zugang zu klassifizierten Informationen, soweit dies zur Erfüllung ihrer dienstlichen Aufgaben erforderlich ist. Darüber entscheidet der Vorsitzende nach Rücksprache mit den Mitgliedern der Präsidialkonferenz.
+- 6. Die Fraktionen haben bei der Namhaftmachung von Personen gemäß den Z 1 bis Z 3 darauf Bedacht zu nehmen, dass der Zugang jeweils zur Wahrnehmung der parlamentarischen Aufgaben erforderlich ist. Der Vorsitzende legt nach Beratung in der Präsidialkonferenz die Anzahl der von den Fraktionen namhaft zu machenden Personen fest.
+(2) Für die Behandlung klassifizierter Informationen des Bundesrates in einem Ausschuss gelten die folgenden Bestimmungen:
+- 1. Werden klassifizierte Informationen der Stufe 2 einem Ausschuss zugeleitet, sind sie an die Mitglieder des Ausschusses zu verteilen.
+- 2. Werden klassifizierte Informationen der Stufen 3 oder 4 einem Ausschuss zugeleitet, dürfen sie nur in der Sitzung und längstens für deren Dauer verteilt werden. Der Vorsitzende kann nach Beratung in der Präsidialkonferenz eine weitergehende Verwendung verfügen.
+- 3. Wird ein Vorhaben im Rahmen der Europäischen Union auf die Tagesordnung des EU-Ausschusses gesetzt, sind darauf Bezug habende klassifizierte Informationen der Stufen 1 und 2 an die Mitglieder des EU-Ausschusses zu verteilen. Klassifizierte Informationen der Stufen 3 und 4 dürfen nur in der Sitzung und längstens für deren Dauer verteilt werden.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40167153","since":"2015-01-01"} -->
+
+**Sicherheitsbelehrung**
+§ 17. Jede Person, der aufgrund dieses Bundesgesetzes Zugang zu klassifizierten Informationen gewährt wird, ist nachweislich über den Umgang mit klassifizierten Informationen zu belehren und für Bedrohungen der Sicherheit von klassifizierten Informationen zu sensibilisieren.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40167154","since":"2015-01-01"} -->
+
+**Gerichtlich strafbare Handlungen**
+§ 18. (1) Wer entgegen den Bestimmungen dieses Bundesgesetzes eine ihm aufgrund dieses Bundesgesetzes zugänglich gewordene, nicht allgemein zugängliche klassifizierte Information der Stufe 3 oder 4 offenbart oder verwertet, deren Offenbarung oder Verwertung geeignet ist, die öffentliche Sicherheit, die Strafrechtspflege, die umfassende Landesverteidigung, die auswärtigen Beziehungen oder ein berechtigtes privates Interesse zu verletzen, ist vom Gericht mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(2) Medieninhaber, Herausgeber, Medienmitarbeiter und Arbeitnehmer eines Medienunternehmens oder Mediendienstes sind nicht als Beteiligte im Sinne von § 12 Strafgesetzbuch, BGBl. Nr. 60/1974, zu behandeln, soweit sich ihre Handlung auf die Entgegennahme, Auswertung oder Veröffentlichung der Information beschränkt.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40167155","since":"2015-01-01"} -->
+
+**Zivilrechtliche Ansprüche**
+§ 19. Aus einer Verletzung dieses Bundesgesetzes können keine zivilrechtlichen Ansprüche abgeleitet werden.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40167156","since":"2015-01-01"} -->
+
+**Einrichtung geschützter Bereiche**
+§ 20. Zum physischen Schutz klassifizierter Informationen sind folgende entsprechend geschützte Bereiche einzurichten:
+- 1. Verwaltungsbereiche: Bereiche mit sichtbarer äußerer Abgrenzung zur Ermöglichung der Kontrolle von Personen, die nur von jenen Personen unbegleitet betreten werden dürfen, die eine Ermächtigung erhalten haben. Bei allen anderen Personen ist eine ständige Begleitung durch eine ermächtigte Person oder eine gleichwertige Kontrolle sicherzustellen.
+- 2. Besonders geschützte Bereiche: Bereiche mit sichtbarer und geschützter Abgrenzung mit vollständiger Eingangs- und Ausgangskontrolle, die nur von speziell ermächtigten Personen unbegleitet betreten werden dürfen. Bei allen anderen Personen ist eine ständige Begleitung durch eine speziell ermächtigte Person sicherzustellen.
+- 3. Besonders geschützter Bereich mit Abhörschutz: Bereich, der zusätzlich technisch abgesichert ist. Nicht zugelassene Kommunikationsverbindungen oder elektronische Ausrüstung oder Kommunikationsgeräte sind verboten. Regelmäßige Inspektionen und technische Überprüfungen sind durchzuführen.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40167157","since":"2015-01-01"} -->
+
+**Registrierung**
+§ 21. (1) Klassifizierte Informationen der Klassifizierungsstufen 2, 3 und 4 sind zu registrieren. Hierfür sind, jeweils gemeinsam für Nationalrat und Bundesrat, eine Registratur für EU-Verschlusssachen und eine Registratur für sonstige klassifizierte Informationen im Sinne dieses Bundegesetzes einzurichten.
+(2) Die Registraturen sind als voneinander getrennte besonders geschützte Bereiche einzurichten.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40167158","since":"2015-01-01"} -->
+
+**Elektronische Verarbeitung**
+§ 22. Klassifizierte Informationen dürfen nur mit IKT-Systemen, Algorithmen und in Arbeitsprozessen verarbeitet, gespeichert und übermittelt werden, welche für die jeweiligen Klassifizierungsstufen geeignet sind. Die Beurteilung der Eignung ist in Abstimmung mit den Vorgaben der Informationssicherheitskommission gemäß § 8 des Informationssicherheitsgesetzes durch einen vom Präsidenten des Nationalrates im Einvernehmen mit dem Vorsitzenden des Bundesrates beauftragten unabhängigen Sachverständigen zu treffen, wobei eine regelmäßige Überprüfung in Bezug auf geänderte Rahmenbedingungen zu vereinbaren ist.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR40167159","since":"2015-01-01"} -->
+
+**Ungewöhnliche Vorfälle**
+§ 23. Ungewöhnliche Vorfälle, wie Verlust, das Nichtauffinden oder die Verfälschung von klassifizierten Informationen, sind unverzüglich der zuständigen Registratur zu melden. Diese hat alle erforderlichen Maßnahmen zur Auffindung der Information, zur Vermeidung allfälliger weiterer Nachteile und zur Aufklärung des Vorfalls zu treffen. Diese Maßnahmen sind in geeigneter Weise in den Geschäftsbüchern festzuhalten. Der Präsident des Nationalrates und der Vorsitzende des Bundesrates sind über solche Vorfälle unverzüglich zu informieren. Vom Verlust ist auch jene Stelle zu verständigen, von der die Information ursprünglich übermittelt wurde.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR40167160","since":"2015-01-01"} -->
+
+**Kontrolle**
+§ 24. Das System der Informationssicherheit ist jedenfalls einmal im Kalenderjahr nachweislich von den Registraturverantwortlichen zu überprüfen. Bei einem Wechsel des Registraturverantwortlichen ist eine vollständige Bestandsaufnahme der Registratur durchzuführen.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40167161","since":"2015-01-01"} -->
+
+**Amtshilfe**
+§ 25. Im Rahmen der Leistung von Amtshilfe dürfen nicht-öffentliche Informationen und gemäß § 9 klassifizierte Informationen des Nationalrates oder des Bundesrates nur weitergegeben werden, wenn das ersuchende Organ dies ausdrücklich begehrt und den erforderlichen Schutzstandard zu gewährleisten vermag. Im Begehren ist anzugeben, bis zu welcher Klassifizierungsstufe für einen ausreichenden Schutzstandard vorgesorgt ist.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR40167162","since":"2015-01-01"} -->
+
+**Verordnungsermächtigung**
+§ 26. Der Präsident des Nationalrates kann im Einvernehmen mit dem Vorsitzenden des Bundesrates nach Beratung in der jeweiligen Präsidialkonferenz ergänzende Vorschriften über die Sicherheitsbelehrung sowie die Kennzeichnung, Registrierung, Aufbewahrung und Bearbeitung, Verteilung und Beförderung, elektronische Verarbeitung und Vernichtung von klassifizierten Informationen im Sinne dieses Bundesgesetzes erlassen.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR40167163","since":"2015-01-01"} -->
+
+**Abweichende Regelungen**
+§ 27. Der Präsident des Nationalrates kann im Einzelfall nach Beratung in der Präsidialkonferenz von § 13 abweichende Regelungen hinsichtlich des Umganges mit und der Verteilung von klassifizierten Informationen des Nationalrates erlassen. Der Vorsitzende des Bundesrates kann im Einzelfall nach Beratung in der Präsidialkonferenz von § 16 abweichende Regelungen hinsichtlich des Umganges mit und der Verteilung von klassifizierten Informationen des Bundesrates erlassen.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR40167164","since":"2015-01-01"} -->
+
+**Inkrafttreten**
+§ 28. Dieses Bundesgesetz tritt mit 1. Jänner 2015 in Kraft.
