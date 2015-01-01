@@ -572,28 +572,24 @@ zu einer Freiheitsstrafe verurteilt oder gegen den wegen einer solchen Handlung 
 § 56. Die in den §§ 53 bis 55 vorgesehenen Verfügungen kann das Gericht nur in der Probezeit, wegen einer während dieser Zeit begangenen strafbaren Handlung jedoch auch innerhalb von sechs Monaten nach Ablauf der Probezeit oder nach Beendigung eines bei deren Ablauf gegen den Rechtsbrecher anhängigen Strafverfahrens treffen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40123661","since":"2011-01-01","amended_by":"BGBl. I Nr. 108/2010"} -->
+<!-- {"label":"§ 57","id":"NOR40166555","since":"2015-01-01","amended_by":"BGBl. I Nr. 106/2014"} -->
 
 **Sechster Abschnitt**
 **Verjährung**
 **Verjährung der Strafbarkeit**
-§ 57. (1) Strafbare Handlungen, die mit lebenslanger Freiheitsstrafe bedroht sind oder die mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe bedroht sind, verjähren nicht. Nach Ablauf einer Frist von zwanzig Jahren tritt jedoch an die Stelle der angedrohten lebenslangen Freiheitsstrafe eine Freiheitsstrafe von zehn bis zu zwanzig Jahren. Für die Frist gelten Abs. 2 und § 58 entsprechend.
+§ 57. (1) Strafbare Handlungen, die mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe bedroht sind, sowie strafbare Handlungen nach dem fünfundzwanzigsten Abschnitt verjähren nicht. Nach Ablauf einer Frist von zwanzig Jahren tritt jedoch an die Stelle der angedrohten lebenslangen Freiheitsstrafe eine Freiheitsstrafe von zehn bis zu zwanzig Jahren. Für die Frist gelten Abs. 2 und § 58 entsprechend.
 (2) Die Strafbarkeit anderer Taten erlischt durch Verjährung. Die Verjährungsfrist beginnt, sobald die mit Strafe bedrohte Tätigkeit abgeschlossen ist oder das mit Strafe bedrohte Verhalten aufhört.
 (3) Die Verjährungsfrist beträgt
 zwanzig Jahre,
 wenn die Handlung zwar nicht mit lebenslanger Freiheitsstrafe, aber mit mehr als zehnjähriger Freiheitsstrafe bedroht ist;
 zehn Jahre,
-wenn die Handlung mit mehr als fünfjähriger, aber höchstens
-zehnjähriger Freiheitsstrafe bedroht ist;
+wenn die Handlung mit mehr als fünfjähriger, aber höchstens zehnjähriger Freiheitsstrafe bedroht ist;
 fünf Jahre,
-wenn die Handlung mit mehr als einjähriger, aber höchstens
-fünfjähriger Freiheitsstrafe bedroht ist;
+wenn die Handlung mit mehr als einjähriger, aber höchstens fünfjähriger Freiheitsstrafe bedroht ist;
 drei Jahre,
-wenn die Handlung mit mehr als sechsmonatiger, aber höchstens
-einjähriger Freiheitsstrafe bedroht ist;
+wenn die Handlung mit mehr als sechsmonatiger, aber höchstens einjähriger Freiheitsstrafe bedroht ist;
 ein Jahr,
-wenn die Handlung mit nicht mehr als sechsmonatiger Freiheitsstrafe
-oder nur mit Geldstrafe bedroht ist.
+wenn die Handlung mit nicht mehr als sechsmonatiger Freiheitsstrafe oder nur mit Geldstrafe bedroht ist.
 (4) Mit dem Eintritt der Verjährung werden auch der Verfall und vorbeugende Maßnahmen unzulässig.
 
 ## § 58
@@ -610,15 +606,14 @@ oder nur mit Geldstrafe bedroht ist.
 (4) Wird die Tat nur auf Verlangen oder mit Ermächtigung eines dazu Berechtigten verfolgt, so wird der Lauf der Verjährung nicht dadurch gehemmt, daß die Verfolgung nicht verlangt oder beantragt oder die Ermächtigung nicht erteilt wird.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40123662","since":"2011-01-01","amended_by":"BGBl. I Nr. 108/2010"} -->
+<!-- {"label":"§ 59","id":"NOR40166557","since":"2015-01-01","amended_by":"BGBl. I Nr. 106/2014"} -->
 
 **Verjährung der Vollstreckbarkeit**
-§ 59. (1) Die Vollstreckbarkeit einer lebenslangen Freiheitsstrafe, einer Freiheitsstrafe von mehr als zehn Jahren und einer Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher oder für gefährliche Rückfallstäter verjährt nicht.
+§ 59. (1) Die Vollstreckbarkeit einer lebenslangen Freiheitsstrafe, einer Freiheitsstrafe von mehr als zehn Jahren, einer wegen einer strafbaren Handlung nach dem fünfundzwanzigsten Abschnitt verhängten Strafe und einer Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher oder für gefährliche Rückfallstäter verjährt nicht.
 (2) Die Vollstreckbarkeit anderer Strafen, einer Abschöpfung der Bereicherung, eines Verfalls und vorbeugender Maßnahmen erlischt durch Verjährung. Die Frist für die Verjährung beginnt mit der Rechtskraft der Entscheidung, in der auf die Strafe, den Verfall oder die vorbeugende Maßnahme erkannt worden ist.
 (3) Die Frist beträgt
 fünfzehn Jahre,
-wenn auf Freiheitsstrafe von mehr als einem Jahr, aber nicht mehr
-als zehn Jahren erkannt worden ist;
+wenn auf Freiheitsstrafe von mehr als einem Jahr, aber nicht mehr als zehn Jahren erkannt worden ist;
 zehn Jahre,
 wenn auf Freiheitsstrafe von mehr als drei Monaten, aber nicht mehr als einem Jahr oder auf eine Geldstrafe unter Festsetzung einer Ersatzfreiheitsstrafe von mehr als drei Monaten erkannt worden ist;
 fünf Jahre
@@ -658,7 +653,7 @@ in allen übrigen Fällen.
 § 63. Die österreichischen Strafgesetze gelten auch für Taten, die auf einem österreichischen Schiff oder Luftfahrzeug begangen worden sind, unabhängig davon, wo sich dieses befindet.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40152316","since":"2013-08-01","amended_by":"BGBl. I Nr. 116/2013"} -->
+<!-- {"label":"§ 64","id":"NOR40166558","since":"2015-01-01","amended_by":"BGBl. I Nr. 106/2014"} -->
 
 **Strafbare Handlungen im Ausland, die ohne Rücksicht auf die Gesetze des Tatorts bestraft werden**
 § 64. (1) Die österreichischen Strafgesetze gelten unabhängig von den Strafgesetzen des Tatorts für folgende im Ausland begangene Taten:
@@ -668,12 +663,16 @@ in allen übrigen Fällen.
   - a) der Täter zur Zeit der Tat Österreicher war oder
   - b) die Tat zugunsten eines österreichischen Amtsträgers oder österreichischen Schiedsrichters begangen wurde;
 - 3. falsche Beweisaussage (§ 288) und unter Eid abgelegte oder mit einem Eid bekräftigte falsche Beweisaussage vor einer Verwaltungsbehörde (§ 289) in einem Ermittlungsverfahren nach der Strafprozessordnung oder in einem Verfahren, das bei einem österreichischen Gericht oder einer österreichischen Verwaltungsbehörde anhängig ist;
-- 4. Geldfälschung (§ 232), die nach § 232 strafbare Fälschung besonders geschützter Wertpapiere (§ 237), kriminelle Organisation (§ 278a), Folter (§ 312a) und die nach den §§ 28a, 31a sowie 32 Abs. 3 des Suchtmittelgesetzes strafbaren Handlungen, wenn durch die Tat österreichische Interessen verletzt worden sind oder der Täter nicht ausgeliefert werden kann;
+- 4. Geldfälschung (§ 232), die nach § 232 strafbare Fälschung besonders geschützter Wertpapiere (§ 237), kriminelle Organisation (§ 278a) und die nach den §§ 28a, 31a sowie 32 Abs. 3 des Suchtmittelgesetzes strafbaren Handlungen, wenn durch die Tat österreichische Interessen verletzt worden sind oder der Täter nicht ausgeliefert werden kann;
 - 4a. Genitalverstümmelung im Sinne von § 90 Abs. 3, erpresserische Entführung (§ 102), Überlieferung an eine ausländische Macht (§ 103), Sklavenhandel (§ 104), Menschenhandel (§ 104a), schwere Nötigung nach § 106 Abs. 1 Z 3, verbotene Adoptionsvermittlung (§ 194), Vergewaltigung (§ 201), geschlechtliche Nötigung (§ 202), sexueller Missbrauch einer wehrlosen oder psychisch beeinträchtigten Person (§ 205), schwerer sexueller Missbrauch von Unmündigen (§ 206), sexueller Missbrauch von Unmündigen (§ 207), pornographische Darstellungen Minderjähriger nach § 207a Abs. 1 und 2, sexueller Missbrauch von Jugendlichen (§ 207b), Missbrauch eines Autoritätsverhältnisses nach § 212 Abs. 1, Förderung der Prostitution und pornographischer Darbietungen Minderjähriger (§ 215a), grenzüberschreitender Prostitutionshandel (§ 217), wenn
   - a) der Täter oder das Opfer Österreicher ist oder seinen gewöhnlichen Aufenthalt im Inland hat,
   - b) durch die Tat sonstige österreichische Interessen verletzt worden sind oder
   - c) der Täter zur Zeit der Tat Ausländer war, sich in Österreich aufhält und nicht ausgeliefert werden kann;
 - 4b. Herstellung und Verbreitung von Massenvernichtungswaffen (§ 177a), wenn der Täter Österreicher ist, in bezug auf die Entwicklung atomarer Kampfmittel jedoch nur, soweit die Tat nicht im Auftrag oder unter der Verantwortung einer Vertragspartei des Vertrages über die Nichtweiterverbreitung von Atomwaffen, BGBl. Nr. 258/1970, die Atomwaffenstaat ist, begangen worden ist;
+- 4c. Folter (§ 312a), Verschwindenlassen einer Person (§ 312b) und strafbare Handlungen nach dem fünfundzwanzigsten Abschnitt, wenn
+  - a) der Täter oder das Opfer Österreicher ist,
+  - b) durch die Tat sonstige österreichische Interessen verletzt worden sind oder
+  - c) der Täter zur Zeit der Tat Ausländer war und entweder seinen gewöhnlichen Aufenthalt im Inland hat oder sich in Österreich aufhält und nicht ausgeliefert werden kann.
 - 5. Luftpiraterie (§ 185), damit im Zusammenhang begangene strafbare Handlungen gegen Leib und Leben oder gegen die Freiheit und vorsätzliche Gefährdung der Sicherheit der Luftfahrt (§ 186), wenn
   - a) die strafbare Handlung gegen ein österreichisches Luftfahrzeug gerichtet ist,
   - b) das Luftfahrzeug in Österreich landet und der Täter sich noch an Bord befindet,
@@ -1915,10 +1914,10 @@ entstehen kann, ist mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe b
 (2) Wird durch die Tat der Tier- oder Pflanzenbestand erheblich geschädigt, eine lange Zeit andauernde Verschlechterung des Zustands eines Gewässers, des Bodens oder der Luft oder ein Beseitigungsaufwand, der 50 000 Euro übersteigt, bewirkt, so ist der Täter mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Hat die Tat eine der im § 170 Abs. 2 genannten Folgen, so sind die dort angedrohten Strafen zu verhängen.
 
 ## § 181f
-<!-- {"label":"§ 181f","id":"NOR40132530","since":"2012-01-01","amended_by":"BGBl. I Nr. 103/2011"} -->
+<!-- {"label":"§ 181f","id":"NOR40166559","since":"2015-01-01","amended_by":"BGBl. I Nr. 106/2014"} -->
 
 **Vorsätzliche Schädigung des Tier- oder Pflanzenbestandes**
-§ 181f. (1) Wer eine erhebliche Menge von Exemplaren einer geschützten wildlebenden Tierart entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag tötet, besitzt oder deren Entwicklungsformen zerstört oder aus der Natur entnimmt oder eine erhebliche Menge von Exemplaren einer geschützten wildlebenden Pflanzenart zerstört, besitzt oder aus der Natur entnimmt und dadurch eine erhebliche Auswirkung auf den Erhaltungszustand der Art bewirkt, ist mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+§ 181f. (1) Wer Exemplare einer geschützten wildlebenden Tierart entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag tötet, besitzt oder deren Entwicklungsformen zerstört oder aus der Natur entnimmt oder Exemplare einer geschützten wildlebenden Pflanzenart zerstört, besitzt oder aus der Natur entnimmt, ist mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstraße bis zu 360 Tagessätzen zu betrafen, es sei denn, dass die Handlung eine nur unerhebliche Menge der Exemplare betrifft und auf den Erhaltungszustand der Art nur unerhebliche Auswirkungen hat.
 (2) Geschützte wildlebende Tierarten sind die in Anhang IV lit. a) der Richtlinie 92/43/EWG zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen oder des Anhangs I der Richtlinie 2009/147/EG über die Erhaltung der wildlebenden Vogelarten aufgezählten Arten; geschützte wildlebende Pflanzenarten sind die in Anhang IV lit. b) der Richtlinie 92/43/EWG zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen aufgezählten Arten.
 
 ## § 181g
@@ -3187,6 +3186,12 @@ bereitstellt oder sammelt.
 (2) Hat die Tat eine Körperverletzung mit schweren Dauerfolgen (§ 85) zur Folge, so ist der Täter mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren, hat die Tat den Tod des Geschädigten zur Folge, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe zu bestrafen.
 (3) Amtsträger im Sinne dieser Bestimmung ist auch, wer im Falle der Abwesenheit oder des Ausfalls der staatlichen Stellen faktisch als Amtsträger handelt.
 
+## § 312b
+<!-- {"label":"§ 312b","id":"NOR40166564","since":"2015-01-01","amended_by":"BGBl. I Nr. 106/2014"} -->
+
+**Verschwindenlassen einer Person**
+§ 312b. Wer eine Person im Auftrag oder mit Billigung eines Staates oder einer politischen Organisation entführt oder ihr sonst die persönliche Freiheit entzieht und das Schicksal oder den Verbleib der verschwundenen Person verschleiert, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+
 ## § 313
 <!-- {"label":"§ 313","id":"NOR12029863","since":"1975-01-01"} -->
 
@@ -3254,13 +3259,140 @@ bereitstellt oder sammelt.
 durchgeführt wird.
 
 ## § 321
-<!-- {"label":"§ 321","id":"NOR12029871","since":"1975-01-01"} -->
+<!-- {"label":"§ 321","id":"NOR40166563","since":"2015-01-01","amended_by":"BGBl. I Nr. 106/2014"} -->
 
 **Fünfundzwanzigster Abschnitt**
-**Völkermord**
+**Völkermord, Verbrechen gegen die Menschlichkeit, Kriegsverbrechen**
 **Völkermord**
 § 321. (1) Wer in der Absicht, eine durch ihre Zugehörigkeit zu einer Kirche oder Religionsgesellschaft, zu einer Rasse, einem Volk, einem Volksstamm oder einem Staat bestimmte Gruppe als solche ganz oder teilweise zu vernichten, Mitglieder der Gruppe tötet, ihnen schwere körperliche (§ 84 Abs. 1) oder seelische Schäden zufügt, die Gruppe Lebensbedingungen unterwirft, die geeignet sind, den Tod aller Mitglieder oder eines Teiles der Gruppe herbeizuführen, Maßnahmen verhängt, die auf die Geburtenverhinderung innerhalb der Gruppe gerichtet sind, oder Kinder der Gruppe mit Gewalt oder durch Drohung mit Gewalt in eine andere Gruppe überführt, ist mit lebenslanger Freiheitsstrafe zu bestrafen.
 (2) Wer mit einem anderen die gemeinsame Ausführung einer der im Abs. 1 bezeichneten strafbaren Handlungen verabredet, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+
+## § 321a
+<!-- {"label":"§ 321a","id":"NOR40166565","since":"2015-01-01","amended_by":"BGBl. I Nr. 106/2014"} -->
+
+**Verbrechen gegen die Menschlichkeit**
+§ 321a. (1) Wer im Rahmen eines ausgedehnten oder systematischen Angriffs gegen eine Zivilbevölkerung
+- 1. eine Person tötet (§ 75) oder
+- 2. in der Absicht, eine Bevölkerung ganz oder teilweise zu vernichten, diese oder Teile hiervon unter Lebensbedingungen stellt, die geeignet sind, deren Vernichtung ganz oder teilweise herbeizuführen,
+ist mit lebenslanger Freiheitsstrafe zu bestrafen.
+(2) Wer im Rahmen eines in Abs. 1 bezeichneten Angriffs Sklaverei (§ 104) treibt, ist mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe, hat die Tat den Tod einer Person zur Folge, mit lebenslanger Freiheitsstrafe zu bestrafen.
+(3) Wer im Rahmen eines in Abs.1 bezeichneten Angriffs
+- 1. Menschenhandel (§ 104a) ausübt,
+- 2. die Bevölkerung unter Verstoß gegen das Völkerrecht aus dem Gebiet, in dem sie sich rechtmäßig aufhält, vertreibt oder zwangsweise in ein anderes Gebiet überführt,
+- 3. einer Person, die sich in seinem Gewahrsam oder in sonstiger Weise unter seiner Kontrolle befindet, große körperliche oder seelische Schmerzen oder Leiden zufügt, sofern sich diese nicht lediglich aus einer rechtlich zulässigen Sanktion ergeben, dazu gehören oder damit verbunden sind,
+- 4. eine Person vergewaltigt (§ 201) oder geschlechtlich nötigt (§ 202), sie zur Prostitution nötigt (§ 106 Abs. 3), der Fortpflanzungsfähigkeit beraubt (§ 85 Z 1) oder in der Absicht, die ethnische Zusammensetzung einer Bevölkerung zu beeinflussen oder andere schwere Verstöße gegen das Völkerrecht zu begehen, eine unter Anwendung von Zwang geschwängerte Frau gefangen hält oder
+- 5. eine Person verschwinden lässt (§ 312b)
+ist mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren, hat die Tat den Tod einer Person zur Folge, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe zu bestrafen.
+(4) Wer im Rahmen eines in Abs. 1 bezeichneten Angriffs
+- 1. einer Person eine schwere Körperverletzung (§ 84 Abs. 1) zufügt,
+- 2. einer Person unter Verstoß gegen das Völkerrecht in schwerwiegender Weise die persönliche Freiheit entzieht oder
+- 3. eine identifizierbare Gruppe oder Gemeinschaft verfolgt, indem er ihr aus politischen, rassischen, nationalen, ethnischen, kulturellen oder religiösen Gründen, aus Gründen des Geschlechts oder aus anderen nach dem Völkerrecht als unzulässig anerkannten Gründen grundlegende Menschenrechte entzieht oder diese wesentlich einschränkt,
+ist mit Freiheitsstrafe von einem bis zu zehn Jahren, hat die Tat den Tod einer Person zur Folge oder wird sie in der Absicht begangen, ein institutionalisiertes Regime der systematischen Unterdrückung und Beherrschung einer rassischen Gruppe durch eine andere aufrechtzuerhalten, mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren zu bestrafen.
+
+## § 321b
+<!-- {"label":"§ 321b","id":"NOR40166566","since":"2015-01-01","amended_by":"BGBl. I Nr. 106/2014"} -->
+
+**Kriegsverbrechen gegen Personen**
+§ 321b. (1) Wer im Zusammenhang mit einem bewaffneten Konflikt eine nach dem humanitären Völkerrecht zu schützende Person tötet (§ 75), ist mit lebenslanger Freiheitsstrafe zu bestrafen.
+(2) Wer im Zusammenhang mit einem bewaffneten Konflikt eine nach dem humanitären Völkerrecht zu schützende Person als Geisel nimmt, ist mit Freiheitsstrafe von zehn bis zu zwanzig Jahren zu bestrafen, hat die Tat den Tod des Opfers zur Folge, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe.
+(3) Wer im Zusammenhang mit einem bewaffneten Konflikt
+- 1. einer nach dem humanitären Völkerrecht zu schützenden Person, die sich in seinem Gewahrsam oder in sonstiger Weise unter seiner Kontrolle befindet, große körperliche oder seelische Schmerzen oder Leiden zufügt, sofern sich diese nicht lediglich aus einer rechtlich zulässigen Sanktion ergeben, dazu gehören oder damit verbunden sind, oder
+- 2. eine nach dem humanitären Völkerrecht zu schützende Person vergewaltigt (§ 201) oder geschlechtlich nötigt (§ 202), sie zur Prostitution nötigt (§ 106 Abs. 3), der Fortpflanzungsfähigkeit beraubt (§ 85 Z 1) oder in der Absicht, die ethnische Zusammensetzung einer Bevölkerung zu beeinflussen, eine unter Anwendung von Zwang geschwängerte Frau gefangen hält,
+ist mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren, hat die Tat den Tod des Opfers zur Folge, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe zu bestrafen.
+(4) Wer im Zusammenhang mit einem bewaffneten Konflikt
+- 1. einer nach dem humanitären Völkerrecht zu schützenden Person große körperliche oder seelische Qualen oder eine schwere Körperverletzung (§ 84 Abs. 1) zufügt,
+- 2. Personen unter 15 Jahren für Streitkräfte zwangsverpflichtet oder in diese eingliedert oder Personen unter 18 Jahren für bewaffnete Gruppen zwangsverpflichtet oder in diese eingliedert oder Personen unter 18 Jahren zur aktiven Teilnahme an Feindseligkeiten verwendet,
+- 3. die Gesamtheit oder einen Teil der Zivilbevölkerung vertreibt oder zwangsweise in ein anderes Gebiet überführt oder diese Vertreibung oder Überführung anordnet, sofern es sich nicht um eine vorübergehende Verlegung handelt, die im Hinblick auf die Sicherheit der betreffenden Zivilpersonen oder aus zwingenden militärischen Gründen geboten ist,
+- 4. gegen eine nach dem humanitären Völkerrecht zu schützende Person eine erhebliche Strafe verhängt oder vollstreckt, ohne dass diese Person in einem unparteiischen ordentlichen Gerichtsverfahren, das die völkerrechtlich erforderlichen Rechtsgarantien bietet, abgeurteilt worden ist,
+- 5. eine nach dem humanitären Völkerrecht zu schützende Person, die sich in der Gewalt einer anderen Konfliktpartei befindet, in die Gefahr des Todes oder einer schweren Gesundheitsschädigung bringt, indem er selbst mit deren Einwilligung
+  - a) an einer solchen Person Versuche vornimmt, die weder medizinisch notwendig sind noch in ihrem Interesse durchgeführt werden,
+  - b) einer solchen Person Gewebe oder Organe für Übertragungszwecke entnimmt, sofern es sich nicht um die Entnahme von Blut oder Haut zu therapeutischen Zwecken im Einklang mit den allgemein anerkannten medizinischen Grundsätzen handelt, in welche die Person zuvor freiwillig und ausdrücklich eingewilligt hat, oder
+  - c) eine solche Person auf sonstige Weise einem medizinischen Verfahren unterzieht, das nicht durch ihren Gesundheitszustand geboten ist und das nicht mit den allgemein anerkannten medizinischen Grundsätzen im Einklang steht, oder
+- 6. eine nach dem humanitären Völkerrecht zu schützende Person in schwerwiegender Weise entwürdigend oder erniedrigend behandelt,
+ist mit Freiheitsstrafe von einem bis zu zehn Jahren, hat die Tat den Tod des Opfers zur Folge, mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren zu bestrafen.
+(5) Wer im Zusammenhang mit einem internationalen bewaffneten Konflikt
+- 1. eine nach dem humanitären Völkerrecht zu schützende Person widerrechtlich verschleppt oder gefangenhält (§ 99) oder ihre Heimschaffung ungerechtfertigt verzögert,
+- 2. als Angehöriger einer Besatzungsmacht einen Teil der eigenen Zivilbevölkerung in das besetzte Gebiet überführt oder die Gesamtheit oder einen Teil der Bevölkerung des besetzten Gebiets innerhalb desselben oder aus diesem Gebiet vertreibt oder überführt,
+- 3. eine nach dem humanitären Völkerrecht zu schützende Person zum Dienst in den Streitkräften einer feindlichen Macht nötigt (§ 105) oder
+- 4. einen Angehörigen der gegnerischen Partei nötigt (§ 105), an Kriegshandlungen gegen sein eigenes Land teilzunehmen,
+ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+(6) Nach dem humanitären Völkerrecht zu schützende Personen sind geschützte Personen im Sinne der Genfer Abkommen zum Schutze der Opfer des Krieges, BGBl. Nr. 155/1953, und deren Zusatzprotokolle I und II (Zusatzprotokoll zu den Genfer Abkommen über den Schutz der Opfer internationaler bewaffneter Konflikte (Protokoll I) samt Anhängen und Zusatzprotokoll zu den Genfer Abkommen über den Schutz der Opfer nicht internationaler bewaffneter Konflikte (Protokoll II) samt Erklärung und Vorbehalten, BGBl. Nr. 527/1982) insbesondere Verwundete, Kranke, Schiffbrüchige, Angehörige der Streitkräfte und Kämpfer der gegnerischen Partei, die sich bedingungslos ergeben haben oder sonst außer Gefecht sind, Kriegsgefangene und Zivilpersonen, sofern und solange letztere nicht unmittelbar an Feindseligkeiten teilnehmen.
+
+## § 321c
+<!-- {"label":"§ 321c","id":"NOR40166567","since":"2015-01-01","amended_by":"BGBl. I Nr. 106/2014"} -->
+
+**Kriegsverbrechen gegen Eigentum und sonstige Rechte**
+§ 321c. Wer im Zusammenhang mit einem bewaffneten Konflikt
+- 1. plündert oder, ohne dass dies durch die Erfordernisse des bewaffneten Konflikts geboten ist, sonst in erheblichem Umfang völkerrechtswidrig Sachen der gegnerischen Partei oder von deren Angehörigen zerstört, sich aneignet oder beschlagnahmt,
+- 2. Kulturgut im Sinne der Konvention zum Schutz von Kulturgut bei bewaffneten Konflikten, BGBl. Nr. 58/1964, in großem Ausmaß zerstört oder sich aneignet, oder
+- 3. völkerrechtswidrig anordnet, dass Rechte und Forderungen aller oder eines Teils der Angehörigen der gegnerischen Partei aufgehoben oder ausgesetzt werden oder vor Gericht nicht einklagbar sind,
+ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+
+## § 321d
+<!-- {"label":"§ 321d","id":"NOR40166568","since":"2015-01-01","amended_by":"BGBl. I Nr. 106/2014"} -->
+
+**Kriegsverbrechen gegen internationale Missionen und Missbrauch von Schutz- und Nationalitätszeichen**
+§ 321d. (1) Wer im Zusammenhang mit einem bewaffneten Konflikt
+- 1. einen Angriff gegen Personen, Einrichtungen, Material, Einheiten oder Fahrzeuge richtet, die an einer humanitären Hilfsmission oder an einer friedenssichernden Mission in Übereinstimmung mit der Satzung der Vereinten Nationen beteiligt sind, solange sie Anspruch auf den Schutz haben, der Zivilpersonen oder zivilen Objekten nach dem humanitären Völkerrecht gewährt wird, oder
+- 2. einen Angriff gegen Personen, Gebäude, Material, Sanitätseinheiten oder Sanitätstransportmittel richtet, die in Übereinstimmung mit dem humanitären Völkerrecht mit den Schutzzeichen der Genfer Abkommen zum Schutze der Opfer des Krieges oder deren Zusatzprotokolle I und II (Zusatzprotokoll zu den Genfer Abkommen über den Schutz der Opfer internationaler bewaffneter Konflikte Protokoll I samt Anhängen und Zusatzprotokoll zu den Genfer Abkommen über den Schutz der Opfer nicht internationaler bewaffneter Konflikte Protokoll II samt Erklärung und Vorbehalten) sowie des Zusatzprotokolls zu den Genfer Abkommen vom 12. August 1949 über die Annahme eines zusätzlichen Schutzzeichens (Protokoll III), BGBl. III Nr. 137/2009, gekennzeichnet sind,
+ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+(2) Wer im Zusammenhang mit einem bewaffneten Konflikt die durch die Genfer Abkommen zum Schutze der Opfer des Krieges oder deren Protokoll III anerkannten Schutzzeichen, die Parlamentärflagge oder die Flagge, die militärischen Abzeichen oder die Uniform des Feindes, neutraler oder anderer nicht am Konflikt beteiligter Staaten, oder der Vereinten Nationen missbraucht und dadurch die schwere Verletzung einer Person (§ 84 Abs. 1) verursacht, ist mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren, hat die Tat den Tod einer Person zu Folge, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren zu bestrafen.
+
+## § 321e
+<!-- {"label":"§ 321e","id":"NOR40166569","since":"2015-01-01","amended_by":"BGBl. I Nr. 106/2014"} -->
+
+**Kriegsverbrechen des Einsatzes verbotener Methoden der Kriegsführung**
+§ 321e. (1) Wer im Zusammenhang mit einem bewaffneten Konflikt
+- 1. einen Angriff gegen die Zivilbevölkerung als solche oder gegen einzelne Zivilpersonen richtet, die an den Feindseligkeiten nicht unmittelbar teilnehmen,
+- 2. einen Angriff gegen zivile Objekte, einschließlich Kulturgut, richtet, solange sie durch das humanitäre Völkerrecht als solche geschützt sind,
+- 3. einen Angriff auf unverteidigte Orte oder entmilitarisierte Zonen durchführt,
+- 4. Kulturgut unter verstärktem Schutz oder dessen unmittelbare Umgebung zur Unterstützung militärischer Handlungen verwendet,
+- 5. einen Angriff durchführt, wobei er weiß (§ 5 Abs. 3), dass der Angriff die Tötung oder Verletzung von Zivilpersonen oder die Beschädigung ziviler Objekte in einem Ausmaß verursachen wird, das in keinem Verhältnis zu dem insgesamt erwarteten konkreten und unmittelbaren militärischen Vorteil steht,
+- 6. einen Angriff gegen Staudämme, Deiche und Kernkraftwerke richtet, sofern sie nicht zivile Objekte im Sinne der Z 2 sind, in Kenntnis davon, dass der Angriff die Tötung oder Verletzung von Zivilpersonen oder die Beschädigung ziviler Objekte in einem Ausmaß verursachen wird, das in keinem Verhältnis zu dem insgesamt erwarteten konkreten und unmittelbaren militärischen Vorteil steht,
+- 7. einen Angriff durchführt, in Kenntnis davon, dass der Angriff weitreichende, langfristige und schwere Schäden an der natürlichen Umwelt verursachen wird,
+- 8. eine nach dem humanitären Völkerrecht zu schützende Person (§ 321b Abs. 6) als Schutzschild benutzt, um den Gegner von Kriegshandlungen gegen bestimmte Ziele abzuhalten,
+- 9. das Aushungern von Zivilpersonen als Methode der Kriegsführung einsetzt, indem er ihnen die für sie lebensnotwendigen Gegenstände vorenthält oder Hilfslieferungen unter Verstoß gegen das humanitäre Völkerrecht behindert,
+- 10. als Vorgesetzter (§ 321g Abs. 2) einem Untergebenen, der seiner tatsächlichen Befehls- oder Führungsgewalt und Kontrolle untersteht, anordnet oder erklärt, dass kein Pardon gegeben wird, oder
+- 11. einen Angehörigen der gegnerischen Streitkräfte oder einen Kämpfer der gegnerischen Partei heimtückisch tötet oder verwundet,
+ist in den Fällen der Z 1 bis 10 mit Freiheitsstrafe von einem bis zu zehn Jahren und im Fall der Z 11 mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren zu bestrafen.
+(2) Hat eine Tat nach Abs. 1 Z 1 bis 10 die schwere Verletzung (§ 84 Abs. 1) einer nach dem humanitären Völkerrecht zu schützenden Person (§ 321b Abs. 6) zur Folge, so ist der Täter mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren, hat sie den Tod einer solchen Person zur Folge, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren zu bestrafen.
+
+## § 321f
+<!-- {"label":"§ 321f","id":"NOR40166570","since":"2015-01-01","amended_by":"BGBl. I Nr. 106/2014"} -->
+
+**Kriegsverbrechen des Einsatzes verbotener Mittel der Kriegsführung**
+§ 321f. (1) Wer im Zusammenhang mit einem bewaffneten Konflikt
+- 1. Gift oder vergiftete Kampfmittel verwendet,
+- 2. biologische oder chemische Kampfmittel verwendet oder
+- 3. Geschosse verwendet, die sich leicht im Körper des Menschen ausdehnen oder flachdrücken, insbesondere Geschosse mit einem harten Mantel, der den Kern nicht ganz umschließt oder mit Einschnitten versehen ist,
+ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+(2) Hat die Tat die schwere Körperverletzung einer Person (§ 84 Abs. 1) zur Folge, so ist der Täter mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren, hat sie den Tod einer Person zur Folge oder sind die verwendeten Mittel (Abs. 1) zur Massenvernichtung bestimmt und geeignet, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren zu bestrafen.
+
+## § 321g
+<!-- {"label":"§ 321g","id":"NOR40166571","since":"2015-01-01","amended_by":"BGBl. I Nr. 106/2014"} -->
+
+**Verantwortlichkeit als Vorgesetzter**
+§ 321g. (1) Wer es als Vorgesetzter (Abs. 2) unterlässt, einen Untergebenen, der seiner tatsächlichen Befehls- oder Führungsgewalt und Kontrolle untersteht, daran zu hindern, eine Tat nach diesem Abschnitt zu begehen, ist wie ein Täter der von dem Untergebenen begangenen Tat zu bestrafen.
+(2) Vorgesetzte sind militärische oder zivile Vorgesetzte sowie Personen, die ohne militärischer oder ziviler Vorgesetzter zu sein, in einer Truppe, in einer zivilen Organisation oder in einem Unternehmen tatsächliche Führungsgewalt und Kontrolle ausüben.
+
+## § 321h
+<!-- {"label":"§ 321h","id":"NOR40166572","since":"2015-01-01","amended_by":"BGBl. I Nr. 106/2014"} -->
+
+**Verletzung der Aufsichtspflicht**
+§ 321h. (1) Ein Vorgesetzter (§ 321g Abs. 2), der es unterlässt, einen Untergebenen, der seiner tatsächlichen Befehls- oder Führungsgewalt und Kontrolle untersteht, gehörig zu beaufsichtigen, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen, wenn der Untergebene eine Tat nach diesem Abschnitt begeht, deren Bevorstehen dem Vorgesetzten erkennbar war und die er hätte verhindern können.
+(2) Wer als Vorgesetzter (§ 321g Abs. 2) eine im Abs. 1 mit Strafe bedrohte Handlung fahrlässig begeht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+
+## § 321i
+<!-- {"label":"§ 321i","id":"NOR40166573","since":"2015-01-01","amended_by":"BGBl. I Nr. 106/2014"} -->
+
+**Unterlassen der Meldung einer Straftat**
+§ 321i. Ein Vorgesetzter (§ 321g Abs. 2), der es unterlässt, eine Tat nach diesem Abschnitt, die ein Untergebener begangen hat, unverzüglich den für die Untersuchung oder Verfolgung solcher Taten zuständigen Stellen zur Kenntnis zu bringen, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+
+## § 321j
+<!-- {"label":"§ 321j","id":"NOR40166574","since":"2015-01-01","amended_by":"BGBl. I Nr. 106/2014"} -->
+
+**Handeln auf Befehl oder sonstige Anordnung**
+§ 321j. Der Täter ist wegen einer Tat nach den §§ 321b bis 321i nicht zu bestrafen, wenn er die Tat in Ausführung eines militärischen Befehls oder einer sonstigen Anordnung von vergleichbarer Bindungswirkung begeht, sofern der Täter nicht erkennt, dass der Befehl oder die Anordnung rechtswidrig ist und deren Rechtswidrigkeit auch nicht offensichtlich ist.
 
 ## § 322
 <!-- {"label":"§ 322","id":"NOR12029872","since":"1975-01-01"} -->
