@@ -34,6 +34,17 @@ language_status: "official"
 (4) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft ist keine Kreditunternehmung im Sinne des Kreditwesengesetzes, BGBl. Nr. 63/1979.
 (5) Die Bestimmungen des Wertpapier-Emissionsgesetzes, BGBl. Nr. 65/1979, werden durch dieses Bundesgesetz nicht berührt.
 
+## Art. 2 § 3
+<!-- {"label":"Art. 2 § 3","id":"NOR40163094","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
+
+§ 3. (1) Von Ruhe- und Versorgungsgenüssen aus direkten Leistungszusagen der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft, der ehemaligen Österreichischen Autobahnen- und Schnellstraßen-Aktiengesellschaft und der ehemaligen Alpen Straßen Aktiengesellschaft, soweit diese Ruhe- und Versorgungsgenüsse die Höhe der jeweils geltenden monatlichen Höchstbeitragsgrundlage gemäß §§ 45 und 108 Abs. 1 und 3 des Allgemeinen Sozialversicherungsgesetzes – ASVG, BGBl. Nr. 189/1955, überschreiten, ist von der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft für jene Anteile, welchen den aus dem ASVG stammenden Teil übersteigen, ein Pensionssicherungsbeitrag nach Maßgabe folgender Bestimmungen einzubehalten:
+- 1. 5% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 100% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 150% der monatlichen Höchstbeitragsgrundlage beträgt,
+- 2. 10% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 150% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 200% der monatlichen Höchstbeitragsgrundlage beträgt,
+- 3. 20% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 200% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 300% der monatlichen Höchstbeitragsgrundlage beträgt und
+- 4. 25% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 300% der monatlichen Höchstbeitragsgrundlage liegt.
+Dies gilt auch für Sonderzahlungen.
+(2) Bezugsberechtigte von Ruhe- und Versorgungsgenüssen aus direkten Leistungszusagen von Tochtergesellschaften der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft, die der Kontrolle des Rechnungshofs unterliegen, haben, soweit ihre Ruhe- und Versorgungsgenüsse die Höhe der monatlichen Höchstbeitragsgrundlage gemäß §§ 45 und 108 Abs. 1 und 3 ASVG überschreiten, für jene Anteile, welchen den aus dem ASVG stammenden Teil übersteigen, einen Pensionssicherungsbeitrag an jene Tochtergesellschaft zu leisten, von der sie die Ruhe- und Versorgungsbezüge beziehen. Dieser Pensionssicherungsbeitrag ist von der auszahlenden Tochtergesellschaft einzubehalten, seine Höhe bestimmt sich nach Abs. 1.
+
 ## Art. 2 § 4
 <!-- {"label":"Art. 2 § 4","id":"NOR40061698","since":"2005-01-01","amended_by":"BGBl. I Nr. 174/2004"} -->
 
