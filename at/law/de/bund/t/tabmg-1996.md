@@ -503,13 +503,12 @@ des Nettopreises.
 (7) Abweichend von Abs. 5 darf für Zigaretten die Handelsspanne je Stück ab dem 1. Juli 2010 nicht niedriger sein als 0,0224 € für Inhaber von Tabakfachgeschäften und 0,0122 € für Inhaber von Tabakverkaufsstellen. Für Feinschnitt darf die Handelsspanne je Gramm ab dem 1. Juli 2010 nicht niedriger sein als 0,01665 € für Inhaber von Tabakfachgeschäften und 0,01 € für Inhaber von Tabakverkaufsstellen.
 
 ## § 38a
-<!-- {"label":"§ 38a","id":"NOR40143745","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 38a","id":"NOR40166815","since":"2015-01-01"} -->
 
 § 38a. (1) Für Tabakwareneinkäufe der Tabaktrafikanten beim Großhandel im Zeitraum vom 1. Jänner 2008 bis zum 31. Dezember 2009 hat der Großhändler einen Zuschlag, der 10% der auf diese Einkäufe entfallenden Handelsspannen gemäß § 38 entspricht, abzuführen.
-Für Einkäufe der Tabaktrafikanten beim Großhandel im Zeitraum vom 1. Jänner 2013 bis zum 31. Dezember 2015 hat der Großhändler für Zigaretten folgende Zuschläge abzuführen:
-- - vom 1. Jänner 2013 bis 31. Dezember 2013 einen Zuschlag von 50 Eurocent je 1 000 Stück
-- - vom 1. Jänner 2014 bis zum 31. Dezember 2014 einen Zuschlag von 30 Eurocent je 1 000 Stück
-- - vom 1. Jänner 2015 bis zum 31. Dezember 2015 einen Zuschlag von 10 Eurocent je 1 000 Stück.
+Für Einkäufe der Tabaktrafikanten beim Großhandel im Zeitraum von 1. Jänner 2013 bis zum 31. Dezember 2014 hat der Großhändler für Zigaretten folgende Zuschläge abzuführen:
+- – vom 1. Jänner 2013 bis 31. Dezember 2013 einen Zuschlag von 50 Eurocent je 1 000 Stück
+- – vom 1. Jänner 2014 bis zum 31. Dezember 2014 einen Zuschlag von 30 Eurocent je 1 000 Stück.
 Dieser Zuschlag ist jeweils dem Solidaritäts- und Strukturfonds für Tabaktrafikanten (§ 14a) gewidmet und spätestens bis zum 25. des Kalendermonats, der dem Monat der Lieferung folgt, an diesen abzuführen.
 (2) Die Einhebung, die Verwaltung und die Ausschüttung des Solidaritätszuschlags sowie die Aufgaben des Beirats gemäß § 14a Abs. 3 sind in einer vom Solidaritäts- und Strukturfonds mit Zustimmung des Bundesministers für Finanzen zu erlassenden Solidaritäts- und Strukturfondsordnung so festzulegen, dass der Fonds seine gesetzlichen Aufgaben erfüllen kann. Die Solidaritäts- und Strukturfondsordnung und jede Änderung sind vom Solidaritäts- und Strukturfonds im Amtsblatt zur Wiener Zeitung zu veröffentlichen. Darin sind auch die für den Großhändler verbindlichen Bestimmungen über die Form der Abfuhr des Solidaritäts- und Strukturfondszuschlags zu regeln.
 (3) Auf Zuwendungen aus dem Solidaritäts- und Strukturfonds besteht kein Rechtsanspruch.
