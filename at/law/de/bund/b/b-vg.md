@@ -795,9 +795,11 @@ Artikel 52b. (1) Zur Überprüfung eines bestimmten Vorganges in einer der Kontr
 ## Art. 53
 <!-- {"label":"Art. 53","id":"NOR40166546","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
-Artikel 53. (1) Der Nationalrat kann durch Beschluss Untersuchungsausschüsse einsetzen.
-(2) Die nähere Regelung hinsichtlich der Einsetzung und des Verfahrens von Untersuchungsausschüssen wird durch das Bundesgesetz über die Geschäftsordnung des Nationalrates getroffen.
-(3) Die Gerichte und alle anderen Behörden sind verpflichtet, dem Ersuchen dieser Ausschüsse um Beweiserhebungen Folge zu leisten; alle öffentlichen Ämter haben auf Verlangen ihre Akten vorzulegen.
+Artikel 53. (1) Der Nationalrat kann durch Beschluss Untersuchungsausschüsse einsetzen. Darüber hinaus ist auf Verlangen eines Viertels seiner Mitglieder ein Untersuchungsausschuss einzusetzen.
+(2) Gegenstand der Untersuchung ist ein bestimmter abgeschlossener Vorgang im Bereich der Vollziehung des Bundes. Das schließt alle Tätigkeiten von Organen des Bundes, durch die der Bund, unabhängig von der Höhe der Beteiligung, wirtschaftliche Beteiligungs- und Aufsichtsrechte wahrnimmt, ein. Eine Überprüfung der Rechtsprechung ist ausgeschlossen.
+(3) Alle Organe des Bundes, der Länder, der Gemeinden und der Gemeindeverbände sowie der sonstigen Selbstverwaltungskörper haben einem Untersuchungsausschuss auf Verlangen im Umfang des Gegenstandes der Untersuchung ihre Akten und Unterlagen vorzulegen und dem Ersuchen eines Untersuchungsausschusses um Beweiserhebungen im Zusammenhang mit dem Gegenstand der Untersuchung Folge zu leisten. Dies gilt nicht für die Vorlage von Akten und Unterlagen, deren Bekanntwerden Quellen im Sinne des Art. 52a Abs. 2 gefährden würde.
+(4) Die Verpflichtung gemäß Abs. 3 besteht nicht, soweit die rechtmäßige Willensbildung der Bundesregierung oder von einzelnen ihrer Mitglieder oder ihre unmittelbare Vorbereitung beeinträchtigt wird.
+(5) Nähere Bestimmungen trifft das Bundesgesetz über die Geschäftsordnung des Nationalrates. In diesem können eine Mitwirkung der Mitglieder der Volksanwaltschaft sowie besondere Bestimmungen über die Vertretung des Vorsitzenden und die Vorsitzführung vorgesehen werden. Es hat auch vorzusehen, in welchem Umfang der Untersuchungsausschuss Zwangsmaßnahmen beschließen und um deren Anordnung oder Durchführung ersuchen kann.
 
 ## Art. 55
 <!-- {"label":"Art. 55","id":"NOR40045779","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
@@ -820,7 +822,7 @@ Artikel 56. (1) Die Mitglieder des Nationalrates und die Mitglieder des Bundesra
 ## Art. 57
 <!-- {"label":"Art. 57","id":"NOR40166547","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
-Artikel 57. (1) Die Mitglieder des Nationalrates dürfen wegen der in Ausübung ihres Berufes geschehenen Abstimmungen niemals, wegen der in diesem Beruf gemachten mündlichen oder schriftlichen Äußerungen nur vom Nationalrat verantwortlich gemacht werden.
+Artikel 57. (1) Die Mitglieder des Nationalrates dürfen wegen der in Ausübung ihres Berufes geschehenen Abstimmungen niemals verantwortlich gemacht werden. Wegen der in diesem Beruf gemachten mündlichen oder schriftlichen Äußerungen dürfen sie nur vom Nationalrat verantwortlich gemacht werden; dies gilt nicht bei behördlicher Verfolgung wegen Verleumdung oder wegen einer nach dem Bundesgesetz über die Informationsordnung des Nationalrates und des Bundesrates strafbaren Handlung.
 (2) Die Mitglieder des Nationalrates dürfen wegen einer strafbaren Handlung den Fall der Ergreifung auf frischer Tat bei Verübung eines Verbrechens ausgenommen nur mit Zustimmung des Nationalrates verhaftet werden. Desgleichen bedürfen Hausdurchsuchungen bei Mitgliedern des Nationalrates der Zustimmung des Nationalrates.
 (3) Ansonsten dürfen Mitglieder des Nationalrates ohne Zustimmung des Nationalrates wegen einer strafbaren Handlung nur dann behördlich verfolgt werden, wenn diese offensichtlich in keinem Zusammenhang mit der politischen Tätigkeit des betreffenden Abgeordneten steht. Die Behörde hat jedoch eine Entscheidung des Nationalrates über das Vorliegen eines solchen Zusammenhanges einzuholen, wenn dies der betreffende Abgeordnete oder ein Drittel der Mitglieder des mit diesen Angelegenheiten betrauten ständigen Ausschusses verlangt. Im Falle eines solchen Verlangens hat jede behördliche Verfolgungshandlung sofort zu unterbleiben oder ist eine solche abzubrechen.
 (4) Die Zustimmung des Nationalrates gilt in allen diesen Fällen als erteilt, wenn der Nationalrat über ein entsprechendes Ersuchen der zur Verfolgung berufenen Behörde nicht innerhalb von acht Wochen entschieden hat; zum Zweck der rechtzeitigen Beschlussfassung des Nationalrates hat der Präsident ein solches Ersuchen spätestens am vorletzten Tag dieser Frist zur Abstimmung zu stellen. Die tagungsfreie Zeit wird in diese Frist nicht eingerechnet.
@@ -1555,6 +1557,7 @@ Artikel 130. (1) Die Verwaltungsgerichte erkennen über Beschwerden
 - 2. gegen die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt wegen Rechtswidrigkeit;
 - 3. wegen Verletzung der Entscheidungspflicht durch eine Verwaltungsbehörde;
 - 4. gegen Weisungen gemäß Art. 81a Abs. 4.
+(1a) Das Verwaltungsgericht des Bundes erkennt über die Anwendung von Zwangsmitteln gegenüber Auskunftspersonen eines Untersuchungsausschusses des Nationalrates nach Maßgabe des Bundesgesetzes über die Geschäftsordnung des Nationalrates.
 (2) Durch Bundes- oder Landesgesetz können sonstige Zuständigkeiten der Verwaltungsgerichte zur Entscheidung über
 - 1. Beschwerden wegen Rechtswidrigkeit eines Verhaltens einer Verwaltungsbehörde in Vollziehung der Gesetze oder
 - 2. Beschwerden wegen Rechtswidrigkeit eines Verhaltens eines Auftraggebers in den Angelegenheiten des öffentlichen Auftragswesens oder
@@ -1646,6 +1649,7 @@ Artikel 135a. (1) Im Gesetz über die Organisation des Verwaltungsgerichtes kann
 Artikel 136. (1) Die Organisation der Verwaltungsgerichte der Länder wird durch Landesgesetz geregelt, die Organisation der Verwaltungsgerichte des Bundes durch Bundesgesetz.
 (2) Das Verfahren der Verwaltungsgerichte mit Ausnahme des Verwaltungsgerichtes des Bundes für Finanzen wird durch ein besonderes Bundesgesetz einheitlich geregelt. Der Bund hat den Ländern Gelegenheit zu geben, an der Vorbereitung solcher Gesetzesvorhaben mitzuwirken. Durch Bundes- oder Landesgesetz können Regelungen über das Verfahren der Verwaltungsgerichte getroffen werden, wenn sie zur Regelung des Gegenstandes erforderlich sind oder soweit das im ersten Satz genannte besondere Bundesgesetz dazu ermächtigt.
 (3) Das Verfahren des Verwaltungsgerichtes des Bundes für Finanzen wird durch Bundesgesetz geregelt. Durch Bundesgesetz kann auch das Abgabenverfahren vor den Verwaltungsgerichten der Länder geregelt werden.
+(3a) Das Bundesgesetz über die Geschäftsordnung des Nationalrates kann für das Verfahren des Verwaltungsgerichtes des Bundes gemäß Art. 130 Abs. 1a besondere Bestimmungen treffen.
 (4) Die Organisation und das Verfahren des Verwaltungsgerichtshofes werden durch ein besonderes Bundesgesetz geregelt.
 (5) Die Vollversammlungen der Verwaltungsgerichte und des Verwaltungsgerichtshofes beschließen auf Grund der nach den vorstehenden Absätzen erlassenen Gesetze Geschäftsordnungen.
 
@@ -1669,6 +1673,23 @@ Artikel 138. (1) Der Verfassungsgerichtshof erkennt über Kompetenzkonflikte
 
 Artikel 138a. (1) Auf Antrag der Bundesregierung oder einer beteiligten Landesregierung stellt der Verfassungsgerichtshof fest, ob eine Vereinbarung im Sinne des Art. 15a Abs. 1 vorliegt und ob von einem Land oder dem Bund die aus einer solchen Vereinbarung folgenden Verpflichtungen, soweit es sich nicht um vermögensrechtliche Ansprüche handelt, erfüllt worden sind.
 (2) Wenn es in einer Vereinbarung im Sinne des Art. 15a Abs. 2 vorgesehen ist, stellt der Verfassungsgerichtshof ferner auf Antrag einer beteiligten Landesregierung fest, ob eine solche Vereinbarung vorliegt und ob die aus einer solchen Vereinbarung folgenden Verpflichtungen, soweit es sich nicht um vermögensrechtliche Ansprüche handelt, erfüllt worden sind.
+
+## Art. 138b
+<!-- {"label":"Art. 138b","id":"NOR40166551","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
+
+Artikel 138b. (1) Der Verfassungsgerichtshof erkennt über
+- 1. die Anfechtung von Beschlüssen des Geschäftsordnungsausschusses des Nationalrates, mit denen ein Verlangen eines Viertels der Mitglieder des Nationalrates, einen Untersuchungsausschuss einzusetzen, für ganz oder teilweise unzulässig erklärt wird, durch ein dieses Verlangen unterstützendes Viertel seiner Mitglieder wegen Rechtswidrigkeit;
+- 2. den hinreichenden Umfang von grundsätzlichen Beweisbeschlüssen des Geschäftsordnungsausschusses des Nationalrates auf Antrag eines Viertels seiner Mitglieder gemäß Z 1;
+- 3. die Rechtmäßigkeit des Beschlusses eines Untersuchungsausschusses des Nationalrates, mit dem das Bestehen eines sachlichen Zusammenhanges eines Verlangens eines Viertels seiner Mitglieder betreffend die Erhebung weiterer Beweise mit dem Untersuchungsgegenstand bestritten wird, auf Antrag des dieses Verlangen unterstützenden Viertels seiner Mitglieder;
+- 4. Meinungsverschiedenheiten zwischen einem Untersuchungsausschuss des Nationalrates, einem Viertel seiner Mitglieder und informationspflichtigen Organen über die Verpflichtung, dem Untersuchungsausschuss Informationen zur Verfügung zu stellen, auf Antrag des Untersuchungsausschusses, eines Viertels seiner Mitglieder oder des informationspflichtigen Organs;
+- 5. die Rechtmäßigkeit des Beschlusses eines Untersuchungsausschusses des Nationalrates, mit dem das Bestehen eines sachlichen Zusammenhanges eines Verlangens eines Viertels seiner Mitglieder betreffend die Ladung einer Auskunftsperson mit dem Untersuchungsgegenstand bestritten wird, auf Antrag des dieses Verlangen unterstützenden Viertels seiner Mitglieder;
+- 6. Meinungsverschiedenheiten zwischen einem Untersuchungsausschuss des Nationalrates und dem Bundesminister für Justiz über das Erfordernis und die Auslegung einer Vereinbarung über die Rücksichtnahme auf die Tätigkeit der Strafverfolgungsbehörden auf Antrag des Untersuchungsausschusses oder des Bundesministers für Justiz;
+- 7. Beschwerden einer Person, die durch ein Verhalten
+  - a) eines Untersuchungsausschusses des Nationalrates,
+  - b) eines Mitgliedes eines solchen Ausschusses in Ausübung seines Berufes als Mitglied des Nationalrates oder
+  - c) gesetzlich zu bestimmender Personen in Ausübung ihrer Funktion im Verfahren vor dem Untersuchungsausschuss
+in ihren Persönlichkeitsrechten verletzt zu sein behauptet.
+(2) Der Verfassungsgerichtshof erkennt ferner über die Anfechtung von Entscheidungen des Präsidenten des Nationalrates und des Vorsitzenden des Bundesrates betreffend die Klassifizierung von Informationen, die dem Nationalrat beziehungsweise dem Bundesrat zur Verfügung stehen, durch das informationspflichtige Organ wegen Rechtswidrigkeit.
 
 ## Art. 139
 <!-- {"label":"Art. 139","id":"NOR40152547","since":"2015-01-01","amended_by":"BGBl. I Nr. 114/2013"} -->
