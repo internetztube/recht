@@ -36,17 +36,16 @@ language_status: "official"
   - 3. unter „Eignung“ das Vorliegen jener Dispositionen und Kompetenzen, die es erwarten lassen, dass die Aufnahmewerberin bzw. der Aufnahmewerber die Ausbildung erfolgreich durchlaufen, auf Grundlage dieser Ausbildung den Lehrberuf kompetent und berufszufrieden ausüben und sich kontinuierlich im Beruf weiter entwickeln wird;
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40158228","since":"2013-11-08","amended_by":"BGBl. II Nr. 336/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40158232","since":"2015-01-01","amended_by":"BGBl. II Nr. 336/2013"} -->
 
 **2. Abschnitt**
 **Eignung**
 **Eignung zum Bachelorstudium**
-§ 3. (1) Die allgemeine Eignung zum Bachelorstudium umfasst:
-- 1. Die grundsätzliche persönliche Eignung für die Ausübung des Lehrberufes;
-- 2. die für die Ausübung des Lehrberufes erforderliche Kenntnis der deutschen Sprache in Wort und Schrift sowie die erforderliche Sprech- und Stimmleistung;
-- 3. die im Curriculum für den jeweiligen Studiengang festgelegte fachliche Eignung, wie insbesondere
-  - a) die musikalisch-rhythmische Eignung für die Bachelorstudien zur Erlangung des Lehramtes für Volksschulen und für Sonderschulen sowie für die Lehrbefähigung „Musikerziehung“ im Rahmen des Lehramtes für Hauptschulen und
-  - b) die körperlich-motorische Eignung für die Bachelorstudien zur Erlangung des Lehramtes für Volksschulen und für Sonderschulen sowie für die Lehrbefähigung „Bewegung und Sport“ im Rahmen des Lehramtes für Hauptschulen und für Polytechnische Schulen.
+§ 3. (1) Die allgemeine Eignung zum Bachelorstudium umfasst Eignungsfeststellungen in den folgenden Bereichen:
+- 1. persönliche und leistungsbezogene Eignung insbesondere nach den Kriterien der Studien- und Berufsmotivation, Kontakt- und Kommunikationsfähigkeit (in deutscher Sprache sowie gegebenenfalls in anderen Sprachen oder Kommunikationsformen), psychischen Belastbarkeit, Selbstorganisationsfähigkeit und Reflexionsfähigkeit;
+- 2. fachliche und künstlerische Eignung wie im Curriculum für das jeweilige Studium nach alters-, fach- oder schwerpunktspezifischen Kriterien festgelegt;
+- 3. pädagogische Eignung nach professionsorientierten Kompetenzen wie den didaktischen, sozialen, inklusiven und interkulturellen Kompetenzen, Diversitäts- und Genderkompetenzen sowie Beratungskompetenzen.
+Die Feststellung der Eignung gemäß Abs. 1 hat sich auf wissenschaftlich fundierte diagnostische Verfahren zu stützen. Diese müssen einen klaren Bezug zu den genannten Kriterien der Eignung aufweisen. Das Eignungsfeststellungsverfahren ist laufenden wissenschaftlichen Evaluierungen zu unterziehen.
 (2) Neben der allgemeinen Universitätsreife (§ 51 Abs. 1 bis 2a des Hochschulgesetzes 2005) und der allgemeinen Eignung zum Bachelorstudium gemäß Abs. 1 umfasst die besondere Eignung zum Bachelorstudium für Lehrämter im Bereich der Berufsbildung:
 - 1. Für das Lehramt für Berufsschulen:
   - a) für die Fachgruppe I (allgemein bildende und betriebswirtschaftliche Unterrichtsgegenstände) und die Fachgruppe II (fachtheoretische Unterrichtsgegenstände) die erfolgreiche Ablegung der Reife- und Diplomprüfung einer einschlägigen berufsbildenden höheren Schule oder die erfolgreiche Ablegung einer Reifeprüfung und eine einschlägige Ausbildung,
@@ -79,10 +78,9 @@ language_status: "official"
     - bb) der erfolgreiche Abschluss einer mindestens dreijährigen land- und forstwirtschaftlichen Fachschule oder
     - cc) der erfolgreiche Abschluss eines einschlägigen Universitätsstudiums oder
     - dd) der erfolgreiche Abschluss eines einschlägigen Fachhochschulstudiums.
-(3) Die Studienkommissionen haben durch Verordnung die erforderlichen näheren Festlegungen zu Abs. 1 und 2 zu treffen. Dabei sind insbesondere
-- 1. die Anforderungen an die grundsätzliche persönliche Eignung für die Ausübung des Lehrberufes gemäß Abs. 1 Z 1 in der Weise zu konkretisieren, dass keine in der Person der Zulassungsbewerberin oder des Zulassungsbewerbers gelegenen Gründe vorliegen, die der Ausübung des angestrebten Lehrberufes auch nach dem erfolgreichen Abschluss der Lehramtsausbildung, um deren Zulassung angesucht wurde, entgegenstehen;
-- 2. die Anforderungen an die für die Ausübung des Lehrberufes erforderlichen Kenntnisse der deutschen Sprache in Wort und Schrift sowie an die für die Ausübung des Lehrberufes erforderliche Sprech- und Stimmleistung gemäß Abs. 1 Z 2 in der Weise zu konkretisieren, dass – auch entsprechend den Festlegungen der Curricula sowie unter Bedachtnahme auf die Lehrplanverordnungen der betreffenden Schularten – sämtliche für die Unterrichtsarbeit notwendigen (schrift)sprachlichen und stimmlichen Qualitätskriterien erfüllt sind;
-- 3. die Anforderungen an die fachliche Eignung, insbesondere an die musikalisch-rhythmische und die körperlich-motorische Eignung gemäß Abs. 1 Z 3 entsprechend den Festlegungen der Curricula sowie unter Bedachtnahme auf die Lehrplanverordnungen der betreffenden Schularten zu konkretisieren;
+(3) Die Studienkommissionen haben durch Verordnungen festzulegen:
+- 1. die Anforderungen an die persönliche, leistungsbezogene, fachliche, künstlerische und pädagogische Eignung gemäß Abs. 1 Z 1 bis 3,
+- 2. und 3. (Anm.: aufgehoben durch BGBl. II Nr. 336/2013)
 - 4. die Unterrichtsgegenstände den Fachgruppen gemäß Abs. 2 Z 1 bis 2 zuzuordnen;
 - 5. die Mindestdauer und Art der Berufspraxis gemäß Abs. 2 Z 1 und 2 festzulegen, wobei auf die besondere Situation von Studierenden in der Übergangsphase Bedacht zu nehmen ist
 - 6. die höheren Schulen, Ausbildungen, Meisterprüfungen, Befähigungen sowie Universitäts- und Fachhochschulstudien, die im Sinne der Z 1 bis 7 einschlägig bzw. gleichwertig sind, festzulegen.
@@ -126,16 +124,16 @@ language_status: "official"
 (2) Als Nachweis der Eignung gilt jedenfalls eine Bestätigung über eine anlässlich der Begründung eines Lehrer-Dienstverhältnisses nach dienstrechtlichen Bestimmungen geführte Eignungsfeststellung, sofern das Vorliegen der in dieser Verordnung festgelegten Eignungsanforderungen überprüft und in dieser bescheinigt wird.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR40158237","since":"2013-11-08","amended_by":"BGBl. II Nr. 336/2013"} -->
+<!-- {"label":"§ 11a","id":"NOR40158238","since":"2015-01-01","amended_by":"BGBl. II Nr. 336/2013"} -->
 
 **3a. Abschnitt**
 **Hochschullehrgang für Freizeitpädagogik**
 **Festlegung der Zulassungsvoraussetzungen**
 § 11a. (1) Zum Hochschullehrgang für Freizeitpädagogik sind Personen zuzulassen, die
 - 1. das 18. Lebensjahr vollendet haben und
-- 2. die Anforderungen gemäß § 3 Abs. 1 Z 1 und 2 mit der Maßgabe, dass an die Stelle des Lehrberufes die Ausübung der Freizeitbetreuung an ganztägigen Schulformen tritt, erfüllen.
+- 2. die Anforderungen gemäß § 3 Abs. 1 Z 1 mit der Maßgabe, dass an die Stelle des Lehrberufes die Ausübung der Freizeitbetreuung an ganztägigen Schulformen tritt, erfüllen.
 (2) § 5 gilt sinngemäß.
-(3) Die Studienkommissionen haben nach den Anforderungen des Curriculums durch Verordnung die erforderlichen näheren Festlegungen zu Abs. 1 Z 2 sowie zum Aufnahmeverfahren zu treffen. § 3 Abs. 3 Z 1 und 2 finden mit der Maßgabe Anwendung, dass an die Stelle des Lehrberufes die Ausübung der Freizeitbetreuung an ganztägigen Schulformen tritt.
+(3) Die Studienkommissionen haben nach den Anforderungen des Curriculums durch Verordnung die erforderlichen näheren Festlegungen zu Abs. 1 Z 2 sowie zum Aufnahmeverfahren zu treffen. § 3 Abs. 3 Z 1 findet hinsichtlich der Anforderungen an die persönliche und leistungsbezogene Eignung mit der Maßgabe Anwendung, dass an die Stelle des Lehrberufes die Ausübung der Freizeitbetreuung an ganztägigen Schulformen tritt.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40087496","since":"2007-10-01"} -->
