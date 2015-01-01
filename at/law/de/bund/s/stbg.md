@@ -391,10 +391,11 @@ die Staatsbürgerschaft verliert, es sei denn der andere Elternteil ist weiterhi
 § 32. Einem Staatsbürger, der freiwillig in den Militärdienst eines fremden Staates tritt, ist die Staatsbürgerschaft zu entziehen. § 27 Abs. 2 ist sinngemäß anzuwenden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12061381","since":"1985-07-31"} -->
+<!-- {"label":"§ 33","id":"NOR40166524","since":"2015-01-01","amended_by":"BGBl. I Nr. 104/2014"} -->
 
 **Entziehung**
-§ 33. Einem Staatsbürger, der im Dienst eines fremden Staates steht, ist, sofern nicht schon § 32 anzuwenden ist, die Staatsbürgerschaft zu entziehen, wenn er durch sein Verhalten die Interessen oder das Ansehen der Republik erheblich schädigt.
+§ 33. (1) Einem Staatsbürger, der im Dienst eines fremden Staates steht, ist, sofern nicht schon § 32 anzuwenden ist, die Staatsbürgerschaft zu entziehen, wenn er durch sein Verhalten die Interessen oder das Ansehen der Republik erheblich schädigt.
+(2) Einem Staatsbürger, der freiwillig für eine organisierte bewaffnete Gruppe aktiv an Kampfhandlungen im Ausland im Rahmen eines bewaffneten Konfliktes teilnimmt, ist die Staatsbürgerschaft zu entziehen, wenn er dadurch nicht staatenlos wird.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12066957","since":"1999-01-01","amended_by":"BGBl. I Nr. 124/1998"} -->
