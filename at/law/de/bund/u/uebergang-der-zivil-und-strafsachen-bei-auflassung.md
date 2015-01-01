@@ -24,19 +24,27 @@ language_status: "official"
 § 2. (1) Wird der Sprengel eines aufgelassenen Bezirksgerichts auf mehrere aufnehmende Bezirksgerichte aufgeteilt, so richtet sich die Überweisung (§ 1 Abs. 1) oder die Zuständigkeit (§ 1 Abs. 2) danach, welches der aufnehmenden Bezirksgerichte zuständig wäre, wenn die neue Sprengeleinteilung schon vor der Auflassung bestanden hätte. Die Urkundensammlung eines aufgelassenen Bezirksgerichts fällt dem Bezirksgericht zu, in dessen Sprengel das aufgelassene Bezirksgericht seinen Sitz gehabt hat.
 (2) Ergibt sich aus der Anwendung des Abs. 1 nicht, an welches der aufnehmenden Bezirksgerichte die Sache als überwiesen gilt oder welches von ihnen für sie zuständig ist, so fällt sie dem Bezirksgericht zu, in dessen Sprengel das aufgelassene Bezirksgericht seinen Sitz gehabt hat.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40167786","since":"2015-01-01","amended_by":"BGBl. I Nr. 9/2015"} -->
+
+§ 2a. Hinsichtlich der in Graz auf Grund der Bezirksgerichte-Verordnung Steiermark, BGBl. II Nr. 82/2002, in der Fassung der Verordnung BGBl. II Nr. 295/2006, mit Wirksamkeit vom 1. Jänner 2007 erfolgten Errichtung eines weiteren Bezirksgerichts (mit der Amtsbezeichnung ‚Bezirksgericht Graz-West‘) neben dem Bezirksgericht Graz (mit der neuen Amtsbezeichnung ‚Bezirksgericht Graz-Ost‘) gilt überdies Folgendes:
+- 1. Auf Verfahren, die beim Bezirksgericht Graz vor dem 1. Jänner 2007 anhängig geworden sind, ist die durch die Verordnung BGBl. II Nr. 295/2006 erfolgte Anpassung auch nach dem 31. Dezember 2006 nicht anzuwenden; dies gilt auch für Verfahrenshandlungen, Entscheidungen oder Verfügungen, die nach der rechtskräftigen Beendigung dieser Verfahren etwa auch infolge einer Nichtigkeits- oder Wiederaufnahmsklage (§§ 529, 530 f ZPO) oder einer Wiederaufnahme von Strafverfahren vorzunehmen sind oder vorgenommen werden.
+- 2. Auf Exekutionsverfahren ist jedoch die Verordnung BGBl. II Nr. 295/2006 auch dann anzuwenden, wenn diese mit dem Ablauf des 31. Dezember 2006 bereits anhängig waren.
+- 3. Weiters ist die Verordnung BGBl. II Nr. 295/2006 auf Unterbringungs-, Pflegschafts- und Sachwalterschaftsverfahren auch dann anzuwenden, wenn sie bereits vor dem 1. Jänner 2007 anhängig geworden sind. Ist damit eine Änderung der Zuständigkeit verbunden, so bleibt das bisher zuständige Gericht jedoch so lange weiter zuständig, bis alle vor dem 1. Jänner 2007 gestellten Anträge rechtskräftig erledigt worden sind; danach sind diese Verfahren dem zuständigen Gericht zu übertragen.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12007431","since":"1972-03-11"} -->
 
 § 3. Wird der Sprengel eines aufgelassenen Bezirksgerichts einem Bezirksgericht zugewiesen, das zum Sprengel eines anderen im selben Land gelegenen Gerichtshofs erster Instanz gehört, so scheidet er aus dem Sprengel des Gerichtshofs erster Instanz, dem er bisher zugehört hat, aus. Er wird Teil des Sprengels des Gerichtshofs erster Instanz, dem das aufnehmende Bezirksgericht zugehört.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12013401","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 4","id":"NOR40167785","since":"2015-01-01","amended_by":"BGBl. I Nr. 9/2015"} -->
 
 § 4. Für den Fall des Ausscheidens des Sprengels eines aufgelassenen Bezirksgerichts aus dem Sprengel seines bisher übergeordneten Gerichtshofs erster Instanz gilt folgendes:
-1. Sind beim Gerichtshof erster Instanz Zivilsachen mit Beziehung auf den Sprengel des aufgelassenen Bezirksgerichts in Übereinstimmung mit der bisherigen Rechtslage anhängig, so verbleiben sie bei ihm.
-2. Die Zuständigkeit des bisher übergeordneten Gerichtshofs erster Instanz für anhängige Sachen des Firmenbuchs und des die Unternehmen mit dem Sitz im Sprengel des aufgelassenen Bezirksgerichts betreffen, geht auf den Gerichtshof erster Instanz über, dem der Sprengel des aufgelassenen Bezirksgerichts nunmehr zugehört. Der bisher übergeordnete Gerichtshof erster Instanz hat solche Registersachen dem anderen Gerichtshof erster Instanz zu überweisen und die Eintragungen im Firmenbuch die solche Unternehmen betreffen, dem anderen Gerichtshof erster Instanz zur Bildung der Register mitzuteilen.
-3. Strafverfahren erster Instanz, die im Zeitpunkt der Auflassung beim bisher übergeordneten Gerichtshof erster Instanz anhängig sind, hat dieser Gerichtshof, ungeachtet des Ausscheidens des Sprengels des aufgelassenen Bezirksgerichts, weiterzuführen. Dem bisher übergeordneten Gerichtshof erster Instanz stehen auch alle Entscheidungen oder Verfügungen nach rechtskräftiger Beendigung solcher Verfahren und in allen Strafverfahren zu, die vor der Auflassung von ihm rechtskräftig beendet worden sind. Wird jedoch ein beendetes Verfahren des bisher übergeordneten Gerichtshofs erster Instanz nach der Auflassung erneuert (§§ 292, 359, 362, 363 der Strafprozeßordnung 1960, BGBl. Nr. 98), so richtet sich die Zuständigkeit für das erneuerte Verfahren nach dem § 3. In den Fällen des § 470 Z 3 und des § 475 Abs. 1 der Strafprozeßordnung 1960 kann der Gerichtshof erster Instanz die Sache auch an das nach dem § 3 aufnehmende Bezirksgericht verweisen. Unter dem Gerichtshof erster Instanz im Sinn dieser Zahl ist auch das Geschwornengericht am Sitz dieses Gerichtshofs zu verstehen.
-4. Der bisher übergeordnete Gerichtshof erster Instanz bleibt zur Entscheidung über Rechtsmittel zuständig, die sich gegen eine Entscheidung eines aufgelassenen Bezirksgerichts richten, wenn die Akten vor der Auflassung bei ihm eingelangt sind.
+- 1. Sind beim Gerichtshof erster Instanz Zivilsachen mit Beziehung auf den Sprengel des aufgelassenen Bezirksgerichts in Übereinstimmung mit der bisherigen Rechtslage anhängig, so verbleiben sie bei ihm.
+- 2. Die Zuständigkeit des bisher übergeordneten Gerichtshofs erster Instanz für anhängige Sachen des Firmenbuchs und des die Unternehmen mit dem Sitz im Sprengel des aufgelassenen Bezirksgerichts betreffen, geht auf den Gerichtshof erster Instanz über, dem der Sprengel des aufgelassenen Bezirksgerichts nunmehr zugehört. Der bisher übergeordnete Gerichtshof erster Instanz hat solche Registersachen dem anderen Gerichtshof erster Instanz zu überweisen und die Eintragungen im Firmenbuch die solche Unternehmen betreffen, dem anderen Gerichtshof erster Instanz zur Bildung der Register mitzuteilen.
+- 3. Strafverfahren erster Instanz, die im Zeitpunkt der Auflassung beim bisher übergeordneten Landesgericht anhängig sind, hat dieses Gericht, ungeachtet des Ausscheidens des Sprengels des aufgelassenen Bezirksgerichts, weiterzuführen. Dem bisher übergeordneten Landesgericht stehen auch alle Entscheidungen oder Verfügungen nach rechtskräftiger Beendigung solcher Verfahren und in allen Strafverfahren zu, die vor der Auflassung von ihm rechtskräftig beendet worden sind. Wird jedoch ein beendetes Verfahren des bisher übergeordneten Landesgerichts nach der Auflassung erneuert (§§ 292, 359, 362, 363 und 363a der Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975), so richtet sich die Zuständigkeit für das erneuerte Verfahren nach dem § 3. In den Fällen des § 470 Z 3 und des § 475 Abs. 1 StPO kann das Landesgericht die Sache auch an das nach dem § 3 aufnehmende Bezirksgericht verweisen.
+- 4. Der bisher übergeordnete Gerichtshof erster Instanz bleibt zur Entscheidung über Rechtsmittel zuständig, die sich gegen eine Entscheidung eines aufgelassenen Bezirksgerichts richten, wenn die Akten vor der Auflassung bei ihm eingelangt sind.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12007433","since":"1972-03-11"} -->
@@ -47,6 +55,12 @@ language_status: "official"
 <!-- {"label":"§ 6","id":"NOR12007434","since":"1972-03-11"} -->
 
 § 6. Bei der Zusammenlegung von Bezirksgerichten sind die §§ 1 bis 5 sinngemäß anzuwenden.
+
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40167787","since":"2015-01-01","amended_by":"BGBl. I Nr. 9/2015"} -->
+
+§ 6a. (1) Soweit Angelegenheiten nach einem Gesetz dem Bezirksgericht am Sitz eines Gerichtshofs I. Instanz in Graz oder namentlich dem Bezirksgericht für Zivilrechtssachen Graz zugewiesen sind, ist das Bezirksgericht Graz-Ost zuständig.
+(2) Soweit Angelegenheiten nach einem Gesetz dem Bezirksgericht am Sitz des Gerichtshofs I. Instanz in Linz zugewiesen sind, ist das Bezirksgericht Linz zuständig.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12007435","since":"1972-03-11"} -->
