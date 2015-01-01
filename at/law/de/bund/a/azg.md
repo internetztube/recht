@@ -204,9 +204,9 @@ im Durchschnitt 40 Stunden bzw. die durch Kollektivvertrag festgelegte Normalarb
 (3) Der Berechnung des Zuschlages ist der auf die einzelne Arbeitsstunde entfallende Normallohn zugrunde zu legen. Bei Akkord-, Stück- und Gedinglöhnen ist dieser nach dem Durchschnitt der letzten 13 Wochen zu bemessen. Durch Kollektivvertrag kann auch eine andere Berechnungsart vereinbart werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40144625","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
+<!-- {"label":"§ 11","id":"NOR40166321","since":"2015-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
 
-**Abschnitt 3**
+**ABSCHNITT 3**
 **Ruhepausen und Ruhezeiten**
 **Ruhepausen**
 § 11. (1) Beträgt die Gesamtdauer der Tagesarbeitszeit mehr als sechs Stunden, so ist die Arbeitszeit durch eine Ruhepause von mindestens einer halben Stunde zu unterbrechen. Wenn es im Interesse der Arbeitnehmer des Betriebes gelegen oder aus betrieblichen Gründen notwendig ist, können anstelle einer halbstündigen Ruhepause zwei Ruhepausen von je einer Viertelstunde oder drei Ruhepausen von je zehn Minuten gewährt werden. Eine andere Teilung der Ruhepause kann aus diesen Gründen durch Betriebsvereinbarung, in Betrieben, in denen kein Betriebsrat errichtet ist, durch das Arbeitsinspektorat, zugelassen werden. Ein Teil der Ruhepause muß mindestens zehn Minuten betragen.
@@ -216,9 +216,7 @@ im Durchschnitt 40 Stunden bzw. die durch Kollektivvertrag festgelegte Normalarb
 (5) Die Betriebsvereinbarung, in Betrieben, in denen kein Betriebsrat errichtet ist, das Arbeitsinspektorat, kann eine Verkürzung der Ruhepause auf mindestens 15 Minuten zulassen, wenn es im Interesse der Arbeitnehmer gelegen oder aus betrieblichen Gründen notwendig ist. Wird die Ruhepause gemäß Abs. 1 geteilt, muß ein Teil mindestens 15 Minuten betragen.
 (6) Das Arbeitsinspektorat kann ferner für Betriebe, Betriebsabteilungen oder für bestimmte Arbeiten (zum Beispiel Fließbandarbeiten) über die Bestimmungen des Abs. 1 hinausgehende Ruhepausen anordnen, wenn die Schwere der Arbeit oder der sonstige Einfluß der Arbeit auf die Gesundheit der Arbeitnehmer dies erfordert.
 (7) Kurzpausen im Sinne der Abs. 3 und 4 sowie Ruhepausen im Sinne des Abs. 6 gelten als Arbeitszeit.
-(8) Der Arbeitgeber hat das Arbeitsinspektorat unter Anschluß eines Schichtplanes von der Einführung der durchlaufenden mehrschichtigen Arbeitsweise sowie von der erstmaligen Heranziehung von Arbeitnehmern zu Arbeiten im Sinne des Art. VII NSchG binnen 14 Tagen zu verständigen.
-(9) Das Arbeitsinspektorat hat Meldungen gemäß Abs. 8 den gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer auf Verlangen zugänglich zu machen.
-(10) Der Arbeitgeber hat dem Arbeitsinspektorat auf Verlangen eine Abschrift der Regelung über die Kurzpausen zu übermitteln.
+(Anm.: Abs. 8 bis 10 aufgehoben durch BGBl. I Nr. 94/2014)
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12113701","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
@@ -807,24 +805,25 @@ aufzulegen oder den Arbeitnehmern mittels eines sonstigen Datenträgers samt Abl
 (3) Ist die Lage der Ruhepausen generell festgesetzt, ist diese in den Aushang aufzunehmen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40090343","since":"2008-01-01","amended_by":"BGBl. I Nr. 61/2007"} -->
+<!-- {"label":"§ 26","id":"NOR40166349","since":"2015-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **Aufzeichnungs- und Auskunftspflicht**
 § 26. (1) Der Arbeitgeber hat zur Überwachung der Einhaltung der in diesem Bundesgesetz geregelten Angelegenheiten in der Betriebsstätte Aufzeichnungen über die geleisteten Arbeitsstunden zu führen. Der Beginn und die Dauer eines Durchrechnungszeitraumes sind festzuhalten.
 (2) Ist insbesondere bei gleitender Arbeitszeit vereinbart, daß die Arbeitszeitaufzeichnungen vom Arbeitnehmer zu führen sind, so hat der Arbeitgeber den Arbeitnehmer zur ordnungsgemäßen Führung dieser Aufzeichnungen anzuleiten. Nach Ende der Gleitzeitperiode hat der Arbeitgeber sich diese Aufzeichnungen aushändigen zu lassen und zu kontrollieren. Werden die Aufzeichnungen vom Arbeitgeber durch Zeiterfassungssystem geführt, so ist dem Arbeitnehmer nach Ende der Gleitzeitperiode auf Verlangen eine Abschrift der Arbeitszeitaufzeichnungen zu übermitteln, andernfalls ist ihm Einsicht zu gewähren.
-(3) Für Arbeitnehmer, die
-- 1. ihre Arbeitszeit überwiegend außerhalb der Arbeitsstätte verbringen und
-- 2. die Lage ihrer Arbeitszeit und ihren Arbeitsort weitgehend selbst bestimmen können, sind ausschließlich Aufzeichnungen über die Dauer der Tagesarbeitszeit zu führen.
+(3) Für Arbeitnehmerinnen/Arbeitnehmer, die die Lage ihrer Arbeitszeit und ihren Arbeitsort weitgehend selbst bestimmen können oder ihre Tätigkeit überwiegend in ihrer Wohnung ausüben, sind ausschließlich Aufzeichnungen über die Dauer der Tagesarbeitszeit zu führen.
 (4) Durch Betriebsvereinbarungen kann festgesetzt werden, daß Arbeitnehmer gemäß Abs. 3 die Aufzeichnungen selbst zu führen haben. In diesem Fall hat der Arbeitgeber den Arbeitnehmer zur ordnungsgemäßen Führung der Aufzeichnungen anzuleiten, sich die Aufzeichnungen regelmäßig aushändigen zu lassen und zu kontrollieren.
 (5) Die Verpflichtung zur Führung von Aufzeichnungen über die Ruhepausen gemäß § 11 entfällt, wenn
-- 1. durch Betriebsvereinbarung
+- 1. durch Betriebsvereinbarung, in Betrieben ohne Betriebsrat durch schriftliche Einzelvereinbarung
   - a) Beginn und Ende der Ruhepausen festgelegt werden oder
-  - b) es dem Arbeitnehmer überlassen wird, innerhalb eines festgelegten Zeitraumes die Ruhepausen zu nehmen, und
-- 2. die Betriebsvereinbarung keine längeren Ruhepausen als das Mindestausmaß gemäß § 11 vorsieht und
-- 3. von dieser Vereinbarung nicht abgewichen wird.
+  - b) es den Arbeitnehmern/Arbeitnehmerinnen überlassen wird, innerhalb eines festgelegten Zeitraumes die Ruhepausen zu nehmen, und
+- 2. von dieser Vereinbarung nicht abgewichen wird.
+(5a) Bei Arbeitnehmerinnen/Arbeitnehmern mit einer schriftlich festgehaltenen fixen Arbeitszeiteinteilung haben die Arbeitgeberinnen/Arbeitgeber lediglich deren Einhaltung zumindest am Ende jeder Entgeltzahlungsperiode sowie auf Verlangen des Arbeitsinspektorates zu bestätigen und sind nur Abweichungen von dieser Einteilung laufend aufzuzeichnen.
 (6) Die Arbeitgeber haben dem Arbeitsinspektorat die erforderlichen Auskünfte zu erteilen und auf Verlangen Einsicht in die Aufzeichnungen über die geleisteten Arbeitsstunden zu geben.
 (7) In der Abrechnung gemäß § 78 Abs. 5 EStG 1988 sind die geleisteten Überstunden auszuweisen.
-(8) Ist wegen Fehlens von Aufzeichnungen über die geleisteten Arbeitsstunden die Feststellung der tatsächlich geleisteten Arbeitszeit unzumutbar, werden Verfallsfristen gehemmt.
+(8) Arbeitnehmerinnen/Arbeitnehmer haben einmal monatlich Anspruch auf kostenfreie Übermittlung ihrer Arbeitszeitaufzeichnungen, wenn sie nachweislich verlangt werden.
+(9) Verfallsfristen werden gehemmt,
+- 1. solange den Arbeitnehmerinnen/Arbeitnehmern die Übermittlung gemäß Abs. 8 verwehrt wird, oder
+- 2. wenn wegen des Fehlens von Aufzeichnungen über die geleisteten Arbeitsstunden die Feststellung der tatsächlich geleisteten Arbeitszeit unzumutbar ist.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40149440","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->

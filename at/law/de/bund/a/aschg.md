@@ -146,13 +146,13 @@ language_status: "official"
 (5) Eine Überlassung zu Tätigkeiten, für die Eignungs- und Folgeuntersuchungen vorgeschrieben sind, darf nur erfolgen, wenn diese Untersuchungen durchgeführt wurden und keine Feststellung der gesundheitlichen Nichteignung gemäß § 54 erfolgt ist. Die Beschäftiger sind verpflichtet sich nachweislich davon zu überzeugen, daß die Untersuchungen durchgeführt wurden und keine Feststellung der gesundheitlichen Nichteignung gemäß § 54 erfolgt ist. Die Pflichten nach § 57 Abs. 1 sowie § 58 Abs. 4 bis 7 sind von den Überlassern zu erfüllen, die Beschäftiger haben ihnen die erforderlichen Informationen und Unterlagen zur Verfügung zu stellen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40144394","since":"2013-01-01","amended_by":"BGBl. I Nr. 118/2012"} -->
+<!-- {"label":"§ 10","id":"NOR40166425","since":"2015-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **Bestellung von Sicherheitsvertrauenspersonen**
 § 10. (1) Arbeitgeber haben nach Maßgabe der Abs. 2 bis 6 Sicherheitsvertrauenspersonen in ausreichender Anzahl zu bestellen. Die Mindestanzahl der Sicherheitsvertrauenspersonen ist unter Berücksichtigung der Anzahl der Arbeitnehmer festzulegen. Sicherheitsvertrauenspersonen sind Arbeitnehmervertreter/innen mit einer besonderen Funktion bei der Sicherheit und beim Gesundheitsschutz der Arbeitnehmer/innen.
 (2) Für Betriebe im Sinne des § 34 des Arbeitsverfassungsgesetzes sowie gleichgestellte Arbeitsstätten im Sinne des § 35 des Arbeitsverfassungsgesetzes, für die Belegschaftsorgane bestehen, gilt folgendes:
 - 1. Sicherheitsvertrauenspersonen sind zu bestellen, wenn in einem Betrieb regelmäßig mehr als 10 Arbeitnehmer beschäftigt werden.
-- 2. (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 159/2001)
 - 3. Die Bestellung bedarf der Zustimmung der zuständigen Belegschaftsorgane. Dies gilt auch dann, wenn ein Betriebsratsmitglied die Aufgaben einer Sicherheitsvertrauensperson übernimmt.
 - 4. Für einzelne zum Betrieb gehörende Arbeitsstätten, Baustellen und auswärtige Arbeitsstellen ist eine gesonderte Bestellung von Sicherheitsvertrauenspersonen zulässig, wenn dies auf Grund der betrieblichen Verhältnisse zweckmäßig ist. Für jene Arbeitsstätten des Betriebes, in denen regelmäßig mehr als 50 Arbeitnehmer beschäftigt werden, muß eine gesonderte Bestellung von Sicherheitsvertrauenspersonen erfolgen.
 (3) Abs. 2 gilt sinngemäß für jene nicht unter den II. Teil des Arbeitsverfassungsgesetzes fallenden Betriebe, in denen Organe der Personalvertretung nach bundes- oder landesgesetzlichen Vorschriften bestehen.
@@ -165,6 +165,7 @@ language_status: "official"
 (7) Arbeitgeber haben sicherzustellen, daß den Sicherheitsvertrauenspersonen die zur Erfüllung ihrer Aufgaben erforderliche Zeit unter Anrechnung auf ihre Arbeitszeit zur Verfügung steht. Den Sicherheitsvertrauenspersonen sind die für die Erfüllung ihrer Aufgaben erforderlichen Behelfe und Mittel zur Verfügung zu stellen. Die Sicherheitsvertrauenspersonen sind angemessen zu unterweisen.
 (8) Arbeitgeber sind verpflichtet, die Namen der Sicherheitsvertrauenspersonen dem Arbeitsinspektorat schriftlich mitzuteilen. Das Arbeitsinspektorat hat diese Mitteilungen den zuständigen gesetzlichen Interessenvertretungen der Arbeitnehmer zur Kenntnis zu bringen.
 (9) Die Bestellung von Sicherheitsvertrauenspersonen berührt nicht die Verantwortlichkeit des Arbeitgebers für die Einhaltung der Arbeitnehmerschutzvorschriften. Den Sicherheitsvertrauenspersonen kann die Verantwortlichkeit für die Einhaltung von Arbeitnehmerschutzvorschriften nicht rechtswirksam übertragen werden. §§ 15 und 130 Abs. 4 gelten auch für Sicherheitsvertrauenspersonen.
+(10) Sicherheitsfachkräfte oder Arbeitsmediziner/innen dürfen, sofern sie Arbeitnehmer/innen sind, gleichzeitig auch als Sicherheitsvertrauenspersonen bestellt sein.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40079663","since":"2006-08-12","amended_by":"BGBl. I Nr. 147/2006"} -->
@@ -345,14 +346,14 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 (4) Für Gebäude auf Baustellen, in denen Arbeitsplätze eingerichtet sind, gilt § 21 Abs. 1 bis 5. Für Räume auf Baustellen, in denen ständige Arbeitsplätze eingerichtet sind, wie Büros und Werkstätten, gilt § 22 Abs. 2 bis 7 und Abs. 8 erster und zweiter Satz. Für Räume auf Baustellen, in denen zwar keine ständigen Arbeitsplätze eingerichtet sind, in denen aber vorübergehend Arbeiten verrichtet werden, gilt § 23 Abs. 1 bis 5.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40079665","since":"2006-08-12","amended_by":"BGBl. I Nr. 147/2006"} -->
+<!-- {"label":"§ 25","id":"NOR40166426","since":"2015-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **Brandschutz und Explosionsschutz**
 § 25. (1) Arbeitgeber müssen geeignete Vorkehrungen treffen, um das Entstehen eines Brandes und im Falle eines Brandes eine Gefährdung des Lebens und der Gesundheit der Arbeitnehmer zu vermeiden.
 (2) Arbeitgeber müssen geeignete Maßnahmen treffen, die zur Brandbekämpfung und Evakuierung der Arbeitnehmer erforderlich sind.
 (3) Es müssen ausreichende und geeignete Feuerlöscheinrichtungen und erforderlichenfalls Brandmelder und Alarmanlagen vorhanden sein. Die Feuerlöscheinrichtungen müssen gut sichtbar und dauerhaft gekennzeichnet sein.
 (4) Arbeitgeber haben Personen zu bestellen, die für die Brandbekämpfung und Evakuierung der Arbeitnehmer zuständig sind. Eine ausreichende Anzahl von Arbeitnehmern muß mit der Handhabung der Feuerlöscheinrichtungen vertraut sein.
-(5) Wenn es wegen der besonderen Verhältnisse für einen wirksamen Schutz der Arbeitnehmer erforderlich ist, hat die zuständige Behörde die Aufstellung einer besonders ausgebildeten und entsprechend ausgerüsteten Brandschutzgruppe vorzuschreiben. Dies gilt nicht, wenn der Arbeitgeber auf Grund landesgesetzlicher Vorschriften eine Betriebsfeuerwehr eingerichtet hat.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 94/2014)
 (6) Arbeitgeber müssen geeignete Vorkehrungen treffen, um Explosionen zu verhindern und die Folgen einer Explosion zu begrenzen.
 (7) Arbeitsstätten müssen erforderlichenfalls mit Blitzschutzanlagen versehen sein.
 (8) Bei Vorkehrungen und Maßnahmen gemäß Abs. 1 bis 7 sind die Art der Arbeitsvorgänge und Arbeitsverfahren, die Art und Menge der vorhandenen Arbeitsstoffe, die vorhandenen Einrichtungen und Arbeitsmittel, die Lage, Abmessungen und Nutzung der Arbeitsstätte sowie die höchstmögliche Anzahl der anwesenden Personen zu berücksichtigen.
@@ -432,12 +433,12 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 (5) Einrichtungen nach Abs. 1 und 2 sind gegebenenfalls behindertengerecht zu gestalten, soweit die Art und Zweckbestimmung der Einrichtung dem nicht entgegenstehen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40144397","since":"2012-12-29","amended_by":"BGBl. I Nr. 118/2012"} -->
+<!-- {"label":"§ 32","id":"NOR40166427","since":"2015-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **Verordnungen über Arbeitsstätten und Baustellen**
 § 32. (1) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat in Durchführung des 2. Abschnittes durch Verordnung näher zu regeln:
 - 1. die behindertengerechte Gestaltung von Arbeitsstätten in Gebäuden,
-- 2. die Bestellung von für Brandbekämpfung und Evakuierung zuständigen Personen sowie die Brandschutzgruppe und
+- 2. die Bestellung von für Brandbekämpfung und Evakuierung zuständigen Personen und
 - 3. die Bereitschaftsräume.
 (2) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann durch Verordnung nähere Durchführungsbestimmungen zu § 31 erlassen.
 
@@ -1338,7 +1339,7 @@ Bei der Berechnung der jährlichen Präventionszeit für die jeweilige Arbeitsst
 (4) Wenn kein Arbeitsschutzausschuß besteht, hat der Arbeitgeber im Falle einer Mitteilung nach Abs. 2 gegenüber dem Arbeitsinspektorat binnen vier Wochen zu den Beanstandungen schriftlich Stellung zu nehmen.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40144436","since":"2013-01-01","amended_by":"BGBl. I Nr. 118/2012"} -->
+<!-- {"label":"§ 88","id":"NOR40166428","since":"2015-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **Arbeitsschutzausschuss**
 § 88. (1) Arbeitgeber sind verpflichtet, für Arbeitsstätten, in denen sie regelmäßig mindestens 100 Arbeitnehmer beschäftigen, einen Arbeitsschutzausschuss einzurichten. Diese Verpflichtung gilt für Arbeitsstätten, in denen mindestens drei Viertel der Arbeitsplätze Büroarbeitsplätze oder Arbeitsplätze mit Büroarbeitsplätzen vergleichbaren Gefährdungen und Belastungen sind, erst ab der regelmäßigen Beschäftigung von mindestens 250 Arbeitnehmern. Die auf Baustellen oder auswärtigen Arbeitsstellen beschäftigten Arbeitnehmer sind einzurechnen.
@@ -1351,7 +1352,7 @@ Bei der Berechnung der jährlichen Präventionszeit für die jeweilige Arbeitsst
 - 5. die Sicherheitsvertrauenspersonen;
 - 6. je ein Vertreter der zuständigen Belegschaftsorgane.
 (4) Den Vorsitz im Arbeitsschutzausschuss führt der Arbeitgeber oder eine von ihm beauftragte Person.
-(5) Der Arbeitgeber oder die von ihm beauftragte Person hat den Arbeitsschutzausschuss nach Erfordernis, mindestens aber zweimal pro Kalenderjahr, einzuberufen. Eine Einberufung hat jedenfalls zu erfolgen, wenn es die besonderen Verhältnisse auf dem Gebiet des Arbeitnehmerschutzes im Betrieb erfordern oder wenn ein Drittel der Mitglieder des Arbeitsschutzausschusses eine Einberufung verlangt. Die Einladung zu den Sitzungen des Arbeitsschutzausschusses ist mindestens drei Wochen vor dem Sitzungstermin abzusenden und hat zu enthalten:
+(5) Der Arbeitgeber oder die von ihm beauftragte Person hat den Arbeitsschutzausschuss nach Erfordernis, mindestens aber einmal pro Kalenderjahr, einzuberufen. Eine Einberufung hat jedenfalls zu erfolgen, wenn es die besonderen Verhältnisse auf dem Gebiet des Arbeitnehmerschutzes im Betrieb erfordern oder wenn ein Drittel der Mitglieder des Arbeitsschutzausschusses eine Einberufung verlangt. Die Einladung zu den Sitzungen des Arbeitsschutzausschusses ist mindestens drei Wochen vor dem Sitzungstermin abzusenden und hat zu enthalten:
 - 1. Ort und Zeit der Sitzung;
 - 2. die Tagesordnung, die jedenfalls Berichte der Sicherheitsvertrauenspersonen und der Präventivfachkräfte vorzusehen hat;
 - 3. die Unterlagen zu den Beratungsgegenständen.
@@ -1610,12 +1611,12 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter von Österreichs Ener
 (7) (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40144450","since":"2013-01-01","amended_by":"BGBl. I Nr. 118/2012"} -->
+<!-- {"label":"§ 107","id":"NOR40166429","since":"2015-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **Brandschutz und Erste Hilfe**
 § 107. (1) Bis zum In-Kraft-Treten einer Verordnung nach diesem Bundesgesetz, die den entsprechenden Gegenstand regelt, gelten die §§ 74 mit der Maßgabe, dass in Abs. 1 die Wortfolge „und in explosionsgefährdeten Räumen“ und in Abs. 2 der erste Satz entfällt, 75, 76 Abs. 6 und 8 sowie § 81 Abs. 2 letzter Satz und Abs. 8 AAV als Bundesgesetz. § 81 Abs. 8 AAV gilt mit der Maßgabe, dass der erste Halbsatz lautet: „In Räumen, in denen giftige oder ätzende Arbeitsstoffe verwendet werden,“
 (2) § 25 Abs. 4 erster Satz tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die die Bestellung von Personen für die Brandbekämpfung und Evakuierung regelt, in Kraft.
-(3) Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die die Brandschutzgruppe regelt, gilt anstelle des § 25 Abs. 5 dieses Bundesgesetzes § 79 AAV als Bundesgesetz.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 94/2014)
 (4) und (5) (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
 
 ## § 108
