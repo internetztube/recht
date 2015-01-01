@@ -13,7 +13,7 @@ language_status: "official"
 # Schönbrunner Tiergartengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12077423","since":"1991-08-03"} -->
+<!-- {"label":"§ 1","id":"NOR40163071","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
 
 § 1. (1) Der Bundesminister für wirtschaftliche Angelegenheiten wird ermächtigt, zur Fortführung der betriebsähnlichen Einrichtung des Bundes „Tiergarten Schönbrunn“ eine Gesellschaft m.b.H. mit dem Firmenwortlaut „Schönbrunner Tiergarten-Gesellschaft m.b.H.“, im folgenden Gesellschaft bezeichnet, und dem Sitz in Wien zu gründen. Die Verwaltung der Anteilsrechte namens des Bundes obliegt dem Bundesminister für wirtschaftliche Angelegenheiten.
 (2) Sofern in diesem Bundesgesetz nichts anderes bestimmt ist, sind die Bestimmungen des Gesetzes über Gesellschaften mit beschränkter Haftung, RGBl. Nr. 58/1906, in der geltenden Fassung auch für diese Gesellschaft anzuwenden.
@@ -21,6 +21,13 @@ language_status: "official"
 (4) Soweit dies für den Betrieb und eine angemessene Kapitalausstattung der Gesellschaft erforderlich ist, wird der Bundesminister für wirtschaftliche Angelegenheiten weiters ermächtigt, auch als Sacheinlage Tiere und sonstiges Zubehör des Tiergartens Schönbrunn sowie die damit zusammenhängenden bestehenden Forderungen und Verbindlichkeiten sowie eine Bareinlage in die Gesellschaft einzubringen.
 (5) Der Bundesminister für wirtschaftliche Angelegenheiten hat einen beeideten Wirtschaftsprüfer als Gründungsprüfer zu bestellen.
 (6) Die Gründungsvorgänge gemäß Abs. 1 bis 5 sind von allen bundesgesetzlich geregelten Abgaben befreit. Die Verpachtung des Betriebes des Tiergartens Schönbrunn (Abs. 3) löst keinen steuerbaren Eigenverbrauch im Sinne des Umsatzsteuergesetzes 1972, BGBl. Nr. 223, aus.
+(7) Von Ruhe- und Versorgungsgenüssen aus direkten Leistungszusagen der Gesellschaft, soweit diese Ruhe- und Versorgungsgenüsse die jeweils geltende Höhe der monatlichen Höchstbeitragsgrundlage (§ 45 ASVG) überschreiten, ist von der Gesellschaft, für jene Anteile, welchen den aus dem ASVG stammenden Teil übersteigen, ein Pensionssicherungsbeitrag nach Maßgabe folgender Bestimmungen einzubehalten:
+- 1. 5% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 100% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 150% der monatlichen Höchstbeitragsgrundlage beträgt,
+- 2. 10% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 150% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 200% der monatlichen Höchstbeitragsgrundlage beträgt,
+- 3. 20% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 200% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 300% der monatlichen Höchstbeitragsgrundlage beträgt und
+- 4. 25% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 300% der monatlichen Höchstbeitragsgrundlage liegt.
+Dies gilt auch für Sonderzahlungen.
+(8) Bezugsberechtigte von Ruhe- und Versorgungsgenüssen aus direkten Leistungszusagen von Tochtergesellschaften der Gesellschaft, die der Kontrolle des Rechnungshofs unterliegen, haben, soweit diese Ruhe- und Versorgungsgenüsse die jeweils geltende Höhe der monatlichen Höchstbeitragsgrundlage (§ 45 ASVG) überschreiten, für jene Anteile, welchen den aus dem ASVG stammenden Teil übersteigen, einen Pensionssicherungsbeitrag an jene Tochtergesellschaft zu leisten, von der sie diese Bezüge beziehen. Dieser Pensionssicherungsbeitrag ist von der auszahlenden Tochtergesellschaft einzubehalten, seine Höhe bestimmt sich nach Abs. 7.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12077424","since":"1991-08-03"} -->
