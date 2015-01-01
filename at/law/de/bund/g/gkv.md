@@ -219,7 +219,7 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (3) Für Absauganlagen und Absauggeräte ist die Luftrückführung bei Verwendung von eindeutig krebserzeugenden Schwebstoffen erlaubt, wenn die Voraussetzungen nach Abs. 2 Z 1 oder 2 erfüllt sind. Abweichend von Abs. 2 Z 1 und 2 können Industriestaubsauger zum Zwecke der Abreinigung oder zur Absaugung von Holzbearbeitungsmaschinen gemäß § 16a Abs. 5 eingesetzt werden, wenn die Konzentration des Schwebstoffes in der rückgeführten Luft ein Zehntel des TRK-Wertes nicht überschreitet.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40135101","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
+<!-- {"label":"§ 16","id":"NOR40135115","since":"2015-01-01","amended_by":"BGBl. II Nr. 429/2011"} -->
 
 **3. Abschnitt**
 **Sonderbestimmungen für Holzstaub**
@@ -238,7 +238,7 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 - 6. Schleif- und Schwabbelböcke,
 - 7. Rundstabschleifmaschinen,
 - 8. Parkettschleifmaschinen und
-- 9. Handschleifmaschinen, sofern nicht Absaugung von Maschine und Schleiftisch erfolgt.
+(Anm.: Z 9 mit 1.1.2015 außer Kraft getreten)
 (4) Auf Wunsch der Arbeitnehmer/innen ist ihnen auch bei Einhaltung des TRK-Wertes von 2 mg/m³ persönliche Schutzausrüstung (Atemschutz, Schutzbrille) zur Verfügung zu stellen.
 
 ## § 16a
