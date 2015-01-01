@@ -628,7 +628,7 @@ language_status: "official"
 <!-- {"label":"§ 135","id":"NOR40165289","since":"2015-01-01"} -->
 
 **Kündigung durch den Privatgläubiger**
-§ 135. Hat ein Privatgläubiger eines Gesellschafters, nachdem innerhalb der letzten sechs Monate eine Zwangsvollstreckung in das bewegliche Vermögen des Gesellschafters ohne Erfolg versucht ist, auf Grund eines nicht bloß vorläufig vollstreckbaren Schuldtitels die Pfändung und Überweisung des Anspruchs auf dasjenige erwirkt, was dem Gesellschafter bei der Auseinandersetzung zukommt, so kann er die Gesellschaft ohne Rücksicht darauf, ob sie für bestimmte oder unbestimmte Zeit eingegangen ist, sechs Monate vor dem Ende des Geschäftsjahrs für diesen Zeitpunkt kündigen.
+§ 135. Hat ein Privatgläubiger eines Gesellschafters, nachdem innerhalb der letzten sechs Monate eine Zwangsvollstreckung in das bewegliche Vermögen des Gesellschafters ohne Erfolg versucht worden war, auf Grund eines nicht bloß vorläufig vollstreckbaren Exekutionstitels die Pfändung und Überweisung des Anspruchs auf dasjenige erwirkt, was dem Gesellschafter bei der Auseinandersetzung zukommt, so kann er die Gesellschaft ohne Rücksicht darauf, ob sie für bestimmte oder unbestimmte Zeit eingegangen ist, sechs Monate vor dem Ende des Geschäftsjahrs für diesen Zeitpunkt kündigen.
 
 ## § 137
 <!-- {"label":"§ 137","id":"NOR40069853","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
