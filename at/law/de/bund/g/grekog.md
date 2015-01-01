@@ -138,10 +138,11 @@ einzusetzen. Die Behörde hat vom beabsichtigten Einsatz dieser Mittel unverzüg
 (5) An Grenzübergangsstellen, die nicht dem allgemeinen Grenzverkehr, sondern ausschließlich oder überwiegend den Interessen weniger dienen, ist die Grenzkontrolle von der Behörde mit Bescheid anzuordnen. Im Übrigen gelten die §§ 5a und 5b SPG mit der Maßgabe, dass die Verpflichtung zur Entrichtung der Überwachungsgebühren jene trifft, deren Interessen die Grenzübergangsstelle dient.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40149075","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 12a","id":"NOR40166518","since":"2015-01-01","amended_by":"BGBl. I Nr. 104/2014"} -->
 
 **Befugnisse der Organe des öffentlichen Sicherheitsdienstes**
 § 12a. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, Personen einer Grenzkontrolle zu unterziehen, sofern Grund zur Annahme besteht, dass diese grenzkontrollpflichtig sind oder dass sie den Grenzübertritt unbefugt außerhalb von Grenzübergangsstellen vornehmen wollen oder vorgenommen haben. Diese Ermächtigung besteht bei Grenzübertritten an Grenzübergangsstellen innerhalb des Grenzkontrollbereiches, sonst an jener Stelle, an der ein Grenzkontrollpflichtiger angetroffen wird; sie besteht auch an jener Stelle, an der eine Person, die den Grenzübertritt unbefugt außerhalb einer Grenzübergangsstelle vornehmen will oder vorgenommen hat, auf frischer Tat betreten wird.
+(1a) Die Organe des öffentlichen Sicherheitsdienstes sind im Rahmen der Grenzkontrolle ermächtigt, bei Minderjährigen zu überprüfen, ob das Einverständnis der Person zum Grenzübertritt vorliegt, die mit der gesetzlichen Vertretung bei Pflege und Erziehung betraut ist, sofern begründete Zweifel am Vorliegen des Einverständnisses dieser Person oder Hinweise bestehen, dass der Minderjährige beabsichtigt, sich im Ausland an Kampfhandlungen zu beteiligen oder diese zu unterstützen. Bis zur Ausräumung dieser Zweifel sind die Organe ermächtigt, dem Minderjährigen die Ausreise zu verwehren und dessen Reisedokument einzubehalten. Abs. 2 letzter Satz gilt.
 (2) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, zum Zwecke der Grenzkontrolle die Identität der Betroffenen festzustellen, sowie deren Fahrzeuge und sonst mitgeführte Behältnisse von außen und innen zu besichtigen; sofern ein Zollorgan anwesend ist, haben die Organe des öffentlichen Sicherheitsdienstes diesem die Möglichkeit einzuräumen, eine Zollkontrolle gemeinsam vorzunehmen. Jeder Betroffene ist verpflichtet, an der Identitätsfeststellung (§ 35 SPG) mitzuwirken und die unmittelbare Durchsetzung dieser Maßnahme zu dulden; er hat außerdem dafür zu sorgen, dass die Fahrzeuge und Behältnisse für die Besichtigung zugänglich sind. Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, die von ihnen getroffenen Anordnungen nach Maßgabe des § 50 Abs. 2 und 3 SPG mit unmittelbarer Befehls- und Zwangsgewalt durchzusetzen.
 (3) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, zum Zwecke der Grenzkontrolle
 - 1. die Authentizität der Reisedokumente mit Hilfe der der Behörde nach Maßgabe des § 22d Abs. 1 des Passgesetzes 1992 (PassG, BGBl. Nr. 839) zur Verfügung gestellten Zertifikate und
@@ -152,6 +153,10 @@ zu überprüfen. Jeder Betroffene ist verpflichtet, an dieser Identitätsüberpr
 - 2. dass sie dafür bestimmt seien, falsche Angaben über eine Person zu bekräftigen.
 Die Organe des öffentlichen Sicherheitsdienstes sind dabei ermächtigt, die von ihnen getroffenen Anordnungen nach Maßgabe des § 50 Abs. 2 und 3 SPG mit unmittelbarer Befehls- und Zwangsgewalt durchzusetzen. Die sichergestellten Dokumente sind, sofern sie nicht einer Maßnahme nach der Strafprozessordnung (StPO, BGBl. Nr. 631/1975) unterliegen, der Behörde zu übergeben und von dieser, sobald ihre Sicherstellung nicht mehr erforderlich ist, jenem Staat zu übermitteln, dem sie zuzurechnen sind.
 (5) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, im Rahmen der Überwachung der Einhaltung der Bestimmungen des 4. Abschnittes und zur Durchführung der Grenzkontrolle Grundstücke zu betreten sowie vorhandene und dafür geeignete Wege zu befahren, sofern dies für die Durchführung dieser Maßnahmen erforderlich ist.
+(6) Die Organe des öffentlichen Sicherheitsdienstes sind im Rahmen der Grenzkontrolle ermächtigt, Personen, denen
+- 1. der Reisepass gemäß § 15 PassG, Personalausweis gemäß § 19 Abs. 2 PassG iVm § 15 PassG, Fremdenpass gemäß § 93 Fremdenpolizeigesetz 2005 – FPG, BGBl. I Nr.100 oder Konventionsreisepass gemäß § 94 Abs. 5 FPG iVm § 93 FPG vollstreckbar entzogen oder
+- 2. die Ausstellung eines in Z 1 genannten Dokumentes gemäß § 14 PassG, § 19 Abs. 2 PassG iVm § 14 PassG, § 92 FPG oder § 94 Abs. 5 iVm § 92 FPG versagt wurde,
+den Grenzübertritt zu verwehren. Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, die von ihnen getroffenen Anordnungen nach Maßgabe des § 50 Abs. 2 und 3 SPG mit unmittelbarer Befehls- und Zwangsgewalt durchzusetzen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40149076","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
@@ -189,7 +194,7 @@ Die Organe des öffentlichen Sicherheitsdienstes sind dabei ermächtigt, die von
 (2) Unbeschadet des Abs. 1 sind personenbezogene Daten, die gemäß § 12 Abs. 2 ermittelt wurden, längstens nach 48 Stunden zu löschen. Im Übrigen sind die Daten gemäß Abs. 1 Z 1 und 2 zu löschen, sobald sie für Zwecke der Grenzkontrolle nicht mehr benötigt werden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40149070","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 16","id":"NOR40166519","since":"2015-01-01","amended_by":"BGBl. I Nr. 104/2014"} -->
 
 **5. ABSCHNITT**
 **Straf-, Übergangs- und Schlußbestimmungen**
@@ -200,8 +205,9 @@ Die Organe des öffentlichen Sicherheitsdienstes sind dabei ermächtigt, die von
 - 3. sich als Grenzkontrollpflichtiger der Grenzkontrolle nicht stellt oder
 - 4. einen der Grenzkontrolle unterliegenden Grenzübertritt vornehmen will oder vorgenommen hat und die für den Grenzübertritt vorgesehenen Verkehrswege nicht einhält oder
 - 5. sich trotz Abmahnung weigert, darüber Auskunft zu erteilen, ob er einen Grenzübertritt vorgenommen hat oder vornehmen will oder diese Auskunft wahrheitswidrig erteilt oder
-- 6. eine gemäß § 11 Abs. 3 Z 3 getroffene Anordnung trotz Abmahnung missachtet und hierdurch eine Störung der Grenzkontrolle oder eine Verspätung eines nach Fahrplan verkehrenden Verkehrsmittels verschuldet,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach einer anderen Rechtsvorschrift mit einer strengeren oder gleich strengen Strafe bedroht ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit Geldstrafe bis zu 2 180 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen. Der Versuch ist außer in den Fällen der Z 5 und 6 strafbar.
+- 6. eine gemäß § 11 Abs. 3 Z 3 getroffene Anordnung trotz Abmahnung missachtet und hierdurch eine Störung der Grenzkontrolle oder eine Verspätung eines nach Fahrplan verkehrenden Verkehrsmittels verschuldet oder
+- 7. trotz Vorliegen der Voraussetzungen des § 12a Abs. 6 Z 1 oder 2 den Grenzübertritt vornimmt,
+begeht, sofern die Tat nicht nach einer anderen Rechtsvorschrift mit einer strengeren oder gleich strengen Strafe bedroht ist, eine Verwaltungsübertretung und ist von der Landespolizeidirektion mit Geldstrafe bis zu 2 180 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen. Der Versuch ist außer in den Fällen der Z 5 und 6 strafbar.
 (2) Abs. 1 Z 5 gilt nicht, wenn der Auskunftspflichtige deswegen die Auskunft verweigert oder wahrheitswidrig erteilt, weil er sich sonst selbst einer strafbaren Handlung beschuldigen würde.
 
 ## § 17
