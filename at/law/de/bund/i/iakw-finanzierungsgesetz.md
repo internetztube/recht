@@ -21,7 +21,7 @@ language_status: "official"
 (3) Der Bund kann weiters die Planung, Errichtung und Finanzierung eines als Bundesgebäude zu errichtenden und in den Bereich des Internationalen Zentrums Wien zu integrierenden Konferenzgebäudes mit Errichtungskosten von höchstens 50 Millionen Euro (exklusive Umsatzsteuer) der Aktiengesellschaft gemäß Absatz 1 gegen Kostenersatz, soweit diese Kosten nicht durch eigene Einnahmen abgedeckt werden können, übertragen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40101035","since":"2008-08-12","amended_by":"BGBl. I Nr. 122/2008"} -->
+<!-- {"label":"§ 2","id":"NOR40163083","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
 
 § 2. (1) Der Bund hat der Aktiengesellschaft gemäß § 1 die Kosten der in § 1 bezeichneten Aufgaben in Jahresraten zu ersetzen, soweit diese Kosten nicht durch eigene Einnahmen abgedeckt werden können.
 (2) Der vom Bund höchstens zu leistende gesamte Kostenersatz gemäß § 2 Abs. 1 und § 7 beträgt in den Jahren
@@ -33,6 +33,13 @@ language_status: "official"
 (4) Die Zuweisung des Kostenersatzes gemäß Abs. 2 an die Aktiengesellschaft gemäß § 1 und die Aktiengesellschaft gemäß § 6 erfolgt nach Maßgabe der dem Bundesminister für Finanzen zur Genehmigung vorzulegenden jährlichen Finanz- und Wirtschaftspläne.
 (5) Die Forderung der Aktiengesellschaft gemäß § 1 Abs. 1 gegen den Bund auf Kostenersatz gemäß Abs. 1 ist höchstens mit jenem Betrag in die Jahresabschlüsse der Aktiengesellschaft einzusetzen, der sich nach Abzug eigener Einnahmen von den Kosten der in § 1 Abs. 1 und 2 bezeichneten Aufgaben ergibt.
 (6) Die Stadt Wien hat dem Bund zu den Kosten der Planung, Errichtung einschließlich Erweiterung um die Konferenzhalle (Gebäude M) mit Gesamtkosten von maximal 50 Millionen Euro und der Asbestsanierung des Internationalen Amtssitzzentrums (§ 1) einen Kostenbeitrag in Höhe von 35 vH der jeweiligen Gesamtkosten zu leisten. Der Kostenbeitrag ist in jährlichen Teilbeträgen entsprechend den im jeweils vorangegangenen Jahr angefallenen Aufwendungen der IAKW AG an den Bund zu leisten.
+(7) Von Ruhe- und Versorgungsgenüssen aus direkten Leistungszusagen der Gesellschaft, soweit diese die Höhe der jeweils geltenden monatlichen Höchstbeitragsgrundlage (§ 45 ASVG) überschreiten, ist von der Gesellschaft, für jene Anteile, welchen den aus dem ASVG stammenden Teil übersteigen, ein Pensionssicherungsbeitrag nach Maßgabe folgender Bestimmungen einzubehalten:
+- 1. 5% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 100% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 150% der monatlichen Höchstbeitragsgrundlage beträgt,
+- 2. 10% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 150% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 200% der monatlichen Höchstbeitragsgrundlage beträgt,
+- 3. 20% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 200% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 300% der monatlichen Höchstbeitragsgrundlage beträgt und
+- 4. 25% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 300% der monatlichen Höchstbeitragsgrundlage liegt.
+Dies gilt auch für Sonderzahlungen.
+(8) Bezugsberechtigte von Ruhe- und Versorgungsgenüssen aus direkten Leistungszusagen von Tochtergesellschaften der Gesellschaft, die der Kontrolle des Rechnungshofs unterliegen, haben, soweit ihre Ruhe- und Versorgungsgenüsse die Höhe der monatlichen Höchstbeitragsgrundlage (§ 45 ASVG) überschreiten, für jene Anteile, welchen den aus dem ASVG stammenden Teil übersteigen, einen Pensionssicherungsbeitrag an jene Tochtergesellschaft zu leisten, von der sie diese Bezüge beziehen. Dieser Pensionssicherungsbeitrag ist von der auszahlenden Tochtergesellschaft einzubehalten, seine Höhe bestimmt sich nach Abs. 7.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12007535","since":"1985-07-01","amended_by":"BGBl. Nr. 223/1985"} -->
