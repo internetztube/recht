@@ -350,17 +350,17 @@ Der Vollzug der Execution ist als begonnen anzusehen, sobald das Ersuchen um den
 (2) Eine bei Lebzeiten des Verpflichteten begonnene Execution auf Liegenschaften kann ohne vorherige Bestellung eines einstweiligen Nachlassvertreters fortgeführt werden, wenn die zur Einleitung der Zwangsverwaltung oder Zwangsversteigerung nothwendige bücherliche Anmerkung noch vor dem Tode des Verpflichteten erfolgt ist.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12037738","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+<!-- {"label":"§ 35","id":"NOR40163851","since":"2015-01-01","amended_by":"BGBl. I Nr. 69/2014"} -->
 
 **Einwendungen gegen den Anspruch.**
 **§. 35.**
 (1) Gegen den Anspruch, zu dessen Gunsten Execution bewilligt wurde, können im Zuge des Executionsverfahrens nur insofern Einwendungen erhoben werden, als diese auf den Anspruch aufhebenden oder hemmenden Thatsachen beruhen, die erst nach Entstehung des diesem Verfahren zugrunde liegenden Executionstitels eingetreten sind. Falls jedoch dieser Executionstitel in einer gerichtlichen Entscheidung besteht, ist der Zeitpunkt maßgebend, bis zu welchem der Verpflichtete von den bezüglichen Thatsachen im vorausgegangenen gerichtlichen Verfahren wirksam Gebrauch machen konnte.
-(2) Diese Einwendungen sind, unbeschadet eines allfälligen Recurses gegen die Executionsbewilligung, im Wege der Klage bei dem Gerichte geltend zu machen, bei dem die Bewilligung der Execution in erster Instanz beantragt wurde. Ist der Exekutionstitel in einer Arbeitsrechtssache nach § 50 ASGG ergangen, so sind die Einwendungen bei dem Gericht geltend zu machen, bei dem der Prozeß in erster Instanz anhängig war. Einwendungen gegen einen Anspruch, der sich auf einen der im §. 1 Z 10 und 12 bis 14 angeführten Executionstitel stützt, sind bei jener Behörde anzubringen, von welcher der Executionstitel ausgegangen ist.
-(3) Alle Einwendungen, die der Verpflichtete zur Zeit der Erhebung der Klage oder zur Zeit des Einschreitens bei einer der im vorigen Absatze bezeichneten Behörden vorzubringen imstande war, müssen bei sonstigem Ausschlusse gleichzeitig geltend gemacht werden.
+(2) Diese Einwendungen sind, unbeschadet eines allfälligen Rekurses gegen die Exekutionsbewilligung, im Wege der Klage bei dem Gericht geltend zu machen, das die Exekution in erster Instanz bewilligt hat. Ist der Exekutionstitel in einer Arbeitsrechtssache nach § 50 ASGG ergangen, so sind die Einwendungen bei dem Gericht geltend zu machen, bei dem der Prozeß in erster Instanz anhängig war. Ist der Exekutionstitel in einer Unterhaltssache ergangen, so sind die Einwendungen bei dem für diese Sache zuständigen Gericht in der dafür vorgesehenen Verfahrensart geltend zu machen. Ist für die Unterhaltssache kein österreichisches Gericht zuständig, so ist für solche Einwendungen, wenn sich aus Unions- oder Völkerrecht nichts Abweichendes ergibt, das Gericht zuständig, das die Exekution in erster Instanz bewilligt hat. Einwendungen gegen einen Anspruch, der sich auf einen der im §. 1 Z 10 und 12 bis 14 angeführten Executionstitel stützt, sind bei jener Behörde anzubringen, von welcher der Executionstitel ausgegangen ist.
+(3) Alle Einwendungen, die die verpflichtete Partei zur Zeit der Geltendmachung bei Gericht oder zur Zeit des Einschreitens bei einer der in Abs. 2 bezeichneten Behörden vorzubringen imstande war, müssen bei sonstigem Ausschluss gleichzeitig geltend gemacht werden. Dies gilt nicht für Unterhaltssachen, soweit die zum Unterhalt verpflichtete Person eine Änderung der Verhältnisse einwendet, aufgrund derer der Anspruch ganz oder teilweise erloschen oder gehemmt ist.
 (4) Wenn den Einwendungen rechtskräftig stattgegeben wird, ist die Execution einzustellen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12037739","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+<!-- {"label":"§ 36","id":"NOR40163852","since":"2015-01-01","amended_by":"BGBl. I Nr. 69/2014"} -->
 
 **Einwendungen gegen die Executionsbewilligung.**
 **§. 36.**
@@ -369,8 +369,8 @@ Der Vollzug der Execution ist als begonnen anzusehen, sobald das Ersuchen um den
 - 2. daß sich der Anspruch, zu dessen Hereinbringung die Exekution bewilligt wurde, auf Grund einer Wertsicherungsklausel ergibt;
 - 3. wenn er behauptet, dass der betreibende Gläubiger auf die Einleitung der Execution überhaupt oder für eine einstweilen noch nicht abgelaufene Frist verzichtet hat,
 so hat er seine bezüglichen Einwendungen, falls sie nicht mittels Recurs gegen die Executionsbewilligung angebracht werden können, im Wege der Klage geltend zu machen.
-(2) Die Klage ist bei dem Gericht anzubringen, bei dem die Bewilligung der Exekution in erster Instanz beantragt wurde. Ist der Exekutionstitel in einer Arbeitsrechtssache nach § 50 ASGG ergangen, so ist die Klage bei dem Gericht anzubringen, bei dem der Prozeß in erster Instanz anhängig war. Die Bestimmungen des § 35 vorletzter Absatz über die Verbindung aller Einwendungen, die der Verpflichtete zur Zeit der Erhebung der Klage vorzubringen imstande war, sind sinngemäß anzuwenden.
-(3) Wenn der Klage rechtskräftig stattgegeben wird, ist die Execution einzustellen.
+(2) Die Klage ist bei dem Gericht anzubringen, das die Exekution in erster Instanz bewilligt hat. Ist der Exekutionstitel in einer Arbeitsrechtssache nach § 50 ASGG ergangen, so ist die Klage bei dem Gericht anzubringen, bei dem der Prozess in erster Instanz anhängig war. Ist der Exekutionstitel in einer Unterhaltssache ergangen, so sind die Einwendungen bei dem für diese Sache zuständigen Gericht in der dafür vorgesehenen Verfahrensart geltend zu machen. § 35 Abs. 3 erster Satz über die Verbindung aller Einwendungen, die die verpflichtete Partei zur Zeit der Geltendmachung vorzubringen imstande war, ist anzuwenden.
+(3) Wenn den Einwendungen rechtskräftig stattgegeben wird, ist die Exekution einzustellen.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12020959","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -383,11 +383,11 @@ so hat er seine bezüglichen Einwendungen, falls sie nicht mittels Recurs gegen 
 (4) Wenn der Klage rechtskräftig stattgegeben wird, ist die Execution einzustellen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12039835","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 38","id":"NOR40163853","since":"2015-01-01","amended_by":"BGBl. I Nr. 69/2014"} -->
 
 **§. 38.**
 (1) Muss eine der in den §§. 35, 36 und 37 bezeichneten Klagen im Sinne der vorstehenden Bestimmungen bei einem Bezirksgerichte angebracht werden, so ist dieses Gericht zur Verhandlung und Entscheidung über die Klage zuständig, wenngleich die Streitsache sonst zur sachlichen Zuständigkeit eines Gerichtshofes gehören würde.
-(2) Für die in den §§ 35, 36 und 37 bezeichneten Klagen kann die inländische Gerichtsbarkeit nach dem § 104 Abs. 1 oder 3 JN nicht begründet werden.
+(2) Für Verfahren nach den §§ 35, 36 und 37 kann die inländische Gerichtsbarkeit nach § 104 Abs. 1 oder 3 JN nicht begründet werden.
 (3) Der Abs. 2 ist insoweit zur Gänze oder zum Teil nicht anzuwenden, als nach Völkerrecht oder besonderen gesetzlichen Anordnungen ausdrücklich anderes bestimmt ist.
 
 ## § 39
@@ -426,7 +426,7 @@ so hat er seine bezüglichen Einwendungen, falls sie nicht mittels Recurs gegen 
 (2) Außerdem ist die Execution einzuschränken, wenn sie in größerem Umfange vollzogen wurde, als zur Erzielung vollständiger Befriedigung des Gläubigers nothwendig ist. Der Entscheidung über einen darauf gerichteten Antrag hat eine Einvernehmung des betreibenden Gläubigers voranzugehen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40066127","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
+<!-- {"label":"§ 42","id":"NOR40163854","since":"2015-01-01","amended_by":"BGBl. I Nr. 69/2014"} -->
 
 **§. 42.**
 (1) Die Aufschiebung (Hemmung) der Execution kann auf Antrag angeordnet werden:
@@ -435,7 +435,7 @@ so hat er seine bezüglichen Einwendungen, falls sie nicht mittels Recurs gegen 
 - 2a. wenn gegen das der Exekution zu Grunde liegende Berufungsurteil außerordentliche Revision (§ 505 Abs. 4 ZPO) erhoben worden ist;
 - 3. wenn gemäß § 39 Abs. 1 Z 2 bis 4, 6, 8 und 10 oder § 40 die Einstellung der Exekution beantragt wird;
 - 4. wenn die Execution wegen eines Anspruches stattfindet, der von einer Zug um Zug zu bewirkenden Gegenleistung des betreibenden Gläubigers abhängig ist, und der Gläubiger weder die ihm obliegende Gegenleistung bewirkt hat, noch dieselbe zu bewirken oder sicherzustellen bereit ist;
-- 5. wenn eine der in den §§. 35, 36 und 37 erwähnten Klagen erhoben wird, wenn aus anderen Gründen auf Unzulässigerklärung der Execution geklagt wird (§. 39 Z 5) oder wenn gemäß §. 35 Absatz 2, Einwendungen gegen den Anspruch bei der Behörde erhoben werden, von welcher einer der im §. 1 Z 10 und 12 bis 14 angeführten Executionstitel ausgegangen ist;
+- 5. wenn Einwendungen nach den §§ 35 oder 36 gerichtlich geltend gemacht werden oder Klage nach § 37 erhoben wird, wenn aus anderen Gründen auf Unzulässigerklärung der Exekution geklagt wird (§ 39 Abs. 1 Z 5) oder wenn Einwendungen gegen den Anspruch bei der Behörde erhoben werden, von welcher einer der in § 1 Z 10 und 12 bis 14 angeführten Exekutionstitel ausgegangen ist;
 - 6. wenn eine Einberufung der Verlassenschaftsgläubiger (§. 813 a. b. G. B.) bewilligt wird;
 - 7. wenn der die Execution bewilligende Beschluss des Gerichtes mittels Recurs angefochten wird;
 - 8. wenn gegen einen Vorgang des Executionsvollzuges Beschwerde geführt wird und die für die Entscheidung darüber erforderliche Einvernehmung der Parteien oder sonstigen Betheiligten nicht unverzüglich stattfinden kann (§. 68);
@@ -4427,6 +4427,13 @@ Eine zur Deckung der Kosten oder der Schadenersatzansprüche von der gefährdete
 **Begleitregelungen**
 **Strafbestimmung**
 § 403. Wer gegen § 73a verstößt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 1 500 Euro zu bestrafen. Neben der Verhängung einer Geldstrafe kann auch über den Entzug der Abfrageberechtigung erkannt werden, wenn dies erforderlich erscheint, um den Betroffenen von weiteren gleichartigen Verwaltungsübertretungen abzuhalten.
+
+## § 403a
+<!-- {"label":"§ 403a","id":"NOR40163879","since":"2015-01-01","amended_by":"BGBl. I Nr. 69/2014"} -->
+
+**Geschäftsverteilung bei exekutionsrechtlichen Klagen und Anträgen**
+§ 403a. (1) Klagen und Anträge nach den §§ 35 und 36 zwischen Ehegatten aus dem Eheverhältnis sowohl während als auch nach Auflösung der Ehe, zwischen eingetragenen Partnern aus dem Partnerschaftsverhältnis sowohl während als auch nach Auflösung der Partnerschaft sowie zwischen Eltern und Kindern aus dem Eltern-Kind-Verhältnis gehören in die für die Familienrechtssache zuständige Abteilung.
+(2) Alle sonstigen Klagen nach den §§ 17, 35, 36 und 37 sind von der mit Exekutionssachen befassten Abteilung zu bearbeiten.
 
 ## § 404
 <!-- {"label":"§ 404","id":"NOR40163880","since":"2014-08-12","amended_by":"BGBl. I Nr. 69/2014"} -->
