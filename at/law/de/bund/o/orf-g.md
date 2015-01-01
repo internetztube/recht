@@ -1272,7 +1272,7 @@ Alle Vorhaben müssen solche sein, die sich deutlich von Vorhaben im Rahmen des 
 (15) § 31 Abs. 17a, § 36 Abs. 1 Z 3 lit. b und § 39c in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2014 treten mit 1. August 2014 in Kraft und sind erstmals auf das Kalenderjahr 2014 anzuwenden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40119521","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 50","id":"NOR40163064","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
 
 **Übergangsbestimmungen**
 § 50. (1) Für das Sport-Spartenprogramm gemäß § 4b hat der Österreichische Rundfunk der Regulierungsbehörde ein Angebotskonzept (§ 5a) erstmals bis spätestens sechs Monate nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 50/2010 zu übermitteln. Bis zu diesem Zeitpunkt sowie bis zum Ablauf der in § 5a Abs. 2 genannten Frist nach Übermittlung des Angebotskonzeptes darf das Sport-Spartenprogramm jedenfalls bereitgestellt werden. Das Sport-Spartenprogramm ist im Rahmen von § 4b keiner Auftragsvorprüfung zu unterziehen.
@@ -1284,6 +1284,12 @@ Alle Vorhaben müssen solche sein, die sich deutlich von Vorhaben im Rahmen des 
 (5) Bei der Erstellung des Jahresabschlusses und des Konzernabschlusses für das Jahr 2010 sind die Bestimmungen des 9. Abschnittes in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 anzuwenden. Beim Maßstab der Prüfung ist auf die Übergangsperiode im Sinne des vorstehenden Absatzes Bedacht zu nehmen.
 (6) Mit Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 ist die zuletzt gemäß § 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2005 bestellte Prüfungskommission aufgelöst.
 (7) Die in den § 3 Abs. 4a, 6 und 7 sowie § 5 Abs. 1 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 vorgesehenen Anzeigen hat der Österreichische Rundfunk bis spätestens sechs Monate nach Kundmachung des Bundesgesetzes BGBl. I Nr. 50/2010 zu erstatten.
+(8) Von Ruhe- und Versorgungsgenüssen aus direkten Leistungszusagen (§ 2 Z 2 Betriebspensionsgesetz, BGBl. Nr. 282/1990) des Österreichischen Rundfunks ist, soweit diese Ruhe- und Versorgungsgenüsse die jeweils geltende Höhe der monatlichen Höchstbeitragsgrundlage gemäß § 108 Abs. 1 und 3 des Allgemeinen Sozialversicherungsgesetzes – ASVG, BGBl. Nr. 189/1955, überschreiten, für jene Anteile, welche den aus dem ASVG stammenden Teil übersteigen, ein Pensionssicherungsbeitrag zu leisten, der vom Österreichischen Rundfunk einzubehalten ist. Dies gilt auch für Sonderzahlungen. Der Pensionssicherungsbeitrag beträgt
+- 1. 5% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 100% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 150% der monatlichen Höchstbeitragsgrundlage beträgt,
+- 2. 10% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 150% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 200% der monatlichen Höchstbeitragsgrundlage beträgt,
+- 3. 20% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 200% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 300% der monatlichen Höchstbeitragsgrundlage beträgt,
+- 4. 25% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 300% der monatlichen Höchstbeitragsgrundlage liegt.
+(9) Bezugsberechtigte von Ruhe- und Versorgungsgenüssen aus direkten Leistungszusagen von Tochtergesellschaften des Österreichischen Rundfunks, die der Kontrolle des Rechnungshofs unterliegen, haben, soweit diese Ruhe- und Versorgungsgenüsse die jeweils geltende Höhe der monatlichen Höchstbeitragsgrundlage gemäß § 108 Abs. 1 und 3 des Allgemeinen Sozialversicherungsgesetzes – ASVG, BGBl. Nr. 189/1955, überschreiten, für jene Anteile, welchen den aus dem ASVG stammenden Teil übersteigen, einen Pensionssicherungsbeitrag an jene Tochtergesellschaft zu leisten, von der sie diese Bezüge beziehen. Dieser Pensionssicherungsbeitrag ist von der auszahlenden Tochtergesellschaft einzubehalten, seine Höhe bestimmt sich nach Abs. 8.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160104","since":"1999-01-06"} -->
