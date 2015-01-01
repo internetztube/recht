@@ -74,13 +74,13 @@ language_status: "official"
 § 7. Abweichend von Art. 7 der Verordnung (EG) Nr. 561/2006 und § 15 AZG kann bei Lenkerinnen und Lenkern an Tagen, an denen sie ausschließlich von Straßenbauämtern für den Winterdienst eingesetzt werden, die Lenkpause entfallen.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40154327","since":"2013-08-07","amended_by":"BGBl. II Nr. 231/2013"} -->
+<!-- {"label":"§ 7a","id":"NOR40165524","since":"2015-01-01","amended_by":"BGBl. II Nr. 280/2014"} -->
 
 **Regionaler Kraftfahrlinienverkehr**
-§ 7a. Abweichend von § 17 Abs. 1 AZG kann bei der Verwendung des Kontrollgerätes im Ortslinienverkehr im Sinne des § 103 Abs. 3b erster Halbsatz KFG unter der Voraussetzung, dass die jeweiligen Aufzeichnungen in der Betriebsstätte aufliegen, bis zum Ablauf des 31. Dezember 2014 von folgenden Bestimmungen des Arbeitszeitgesetzes und der Verordnung (EWG) Nr. 3821/85 abgewichen werden:
+§ 7a. Abweichend von § 17 Abs. 1 AZG kann bei der Verwendung des Kontrollgerätes im Ortslinienverkehr im Sinne des § 103 Abs. 3b erster Halbsatz KFG unter der Voraussetzung, dass die jeweiligen Aufzeichnungen in der Betriebsstätte aufliegen, von folgenden Bestimmungen des Arbeitszeitgesetzes und der Verordnung (EWG) Nr. 3821/85 abgewichen werden:
 - 1. von der Verpflichtung zur Mitführung eines Nachweises über Zeiten während des laufenden Tages und der vergangenen 28 Tage, in denen sich die Lenkerin oder der Lenker in Krankenstand oder Urlaub befunden hat oder ein Fahrzeug gelenkt hat, für das keine Kontrollgerätepflicht besteht;
-- 2. von der Verpflichtung zur Mitführung der Schaublätter gemäß § 17a Abs. 1 Z 2 AZG in Verbindung mit Art. 15 Abs. 7 der Verordnung (EWG) Nr. 3821/85, soweit es sich um Lenkzeiten für den selben Betrieb handelt;
-- 3. von der Verpflichtung zur manuellen Eingabe gemäß § 17a Abs. 1 Z 1 AZG in Verbindung mit § 102a Abs. 6 und 8 KFG und Anhang I B Kapitel III Punkt 6.2. der Verordnung (EWG) Nr. 3821/85, wenn ein Lenkerwechsel erfolgt.
+- 2. bis zum Ablauf des 31. Dezember 2020 von der Verpflichtung zur Mitführung der Schaublätter gemäß § 17a Abs. 1 Z 2 AZG in Verbindung mit Art. 15 Abs. 7 der Verordnung (EWG) Nr. 3821/85, soweit es sich um Lenkzeiten für den selben Betrieb handelt;
+- 3. bis zum Ablauf des 31. Dezember 2020 von der Verpflichtung zur manuellen Eingabe gemäß § 17a Abs. 1 Z 1 AZG in Verbindung mit § 102a Abs. 6 und 8 KFG und Anhang I B Kapitel III Punkt 6.2. der Verordnung (EWG) Nr. 3821/85, wenn ein Lenkerwechsel erfolgt.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40165525","since":"2014-11-08","amended_by":"BGBl. II Nr. 280/2014"} -->
