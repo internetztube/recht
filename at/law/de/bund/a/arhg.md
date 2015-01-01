@@ -155,6 +155,18 @@ ist unzulässig.
 - 2. die im ersuchenden Staat verhängte oder zu erwartende Strafe oder vorbeugende Maßnahme in einer den Erfordernissen des Art. 3 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, nicht entsprechenden Weise vollstreckt werden würde, oder
 - 3. die auszuliefernde Person im ersuchenden Staat wegen ihrer Abstammung, Rasse, Religion, ihrer Zugehörigkeit zu einer bestimmten Volks- oder Gesellschaftsgruppe, ihrer Staatsangehörigkeit oder wegen ihrer politischen Anschauungen einer Verfolgung ausgesetzt wäre oder aus einem dieser Gründe andere schwerwiegende Nachteile zu erwarten hätte (Auslieferungsasyl).
 
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR40166663","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
+
+**Abwesenheitsurteile**
+§ 19a. (1) Die Auslieferung zur Vollstreckung einer in Abwesenheit verhängten Freiheitsstrafe oder zur Vollziehung einer in Abwesenheit angeordneten vorbeugenden Maßnahme, die mit Freiheitsentziehung verbunden ist, ist nur zulässig, wenn die auszuliefernde Person
+- 1. fristgerecht durch persönliche Ladung oder auf andere Weise von Zeit und Ort der Verhandlung, die zu der Entscheidung geführt hat, Kenntnis erlangt hat und darüber belehrt worden ist, dass das Urteil in ihrer Abwesenheit ergehen kann;
+- 2. in Kenntnis der anberaumten Verhandlung einen selbst gewählten oder vom Gericht beigegebenen Verteidiger mit ihrer Vertretung in der Verhandlung betraut hat und von diesem in der Verhandlung tatsächlich vertreten wurde; oder
+- 3. nach Zustellung des in Abwesenheit ergangenen Urteils und nach Belehrung über das Recht, die Neudurchführung der Verhandlung zu beantragen oder ein Rechtsmittel zu ergreifen und auf diesem Weg eine neuerliche Prüfung des Sachverhalts, auch unter Berücksichtigung neuer Beweise, in seiner Anwesenheit und eine Aufhebung der Entscheidung zu erreichen,
+  - a) ausdrücklich erklärt hat, keine Neudurchführung der Verhandlung zu beantragen oder kein Rechtsmittel zu ergreifen; oder
+  - b) innerhalb der bestehenden Fristen keine Neudurchführung der Verhandlung beantragt oder kein Rechtsmittel ergriffen hat.
+(2) Kann das Vorliegen der Voraussetzungen nach Abs. 1 nicht festgestellt werden, hat der Bundesminister für Justiz auf Antrag der Staatsanwaltschaft oder des Gerichts eine ausreichende Zusicherung des ersuchenden Staats einzuholen, wonach die auszuliefernde Person das Recht hat, die Neudurchführung der Verhandlung zu beantragen oder ein Rechtsmittel zu ergreifen und auf diesem Weg eine neuerliche Prüfung des Sachverhalts, auch unter Berücksichtigung neuer Beweise, in ihrer Anwesenheit und eine Aufhebung der Entscheidung zu erreichen.
+
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12031564","since":"1980-07-01"} -->
 
@@ -245,7 +257,7 @@ ist unzulässig.
 § 30. Auslieferungsersuchen sind vom Bundesministerium für Justiz unmittelbar der zuständigen Staatsanwaltschaft unter gleichzeitiger Unterrichtung der Oberstaatsanwaltschaft zur weiteren Verfügung zuzuleiten. Liegen Umstände zutage, die einer Auslieferung aus einem der in den §§ 2 und 3 Abs. 1 angeführten Gründe entgegenstehen, oder ist das Ersuchen zur gesetzmäßigen Behandlung ungeeignet, so hat der Bundesminister für Justiz das Ersuchen sogleich abzulehnen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40095030","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 31","id":"NOR40166661","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
 
 **Verfahren über die Zulässigkeit der Auslieferung**
 § 31. (1) Das Gericht hat die betroffene Person zum Auslieferungsersuchen zu vernehmen; § 29 Abs. 3 gilt sinngemäß. Über die Zulässigkeit der Auslieferung entscheidet das Gericht nach Maßgabe des § 33 mit Beschluss.
@@ -253,15 +265,15 @@ ist unzulässig.
 (3) Die betroffene Person muss in der Verhandlung durch einen Verteidiger vertreten sein (§ 61 Abs. 1 StPO). Ist die betroffene Person verhaftet, so ist ihre Vorführung zu veranlassen, es sei denn, sie hätte durch ihren Verteidiger auf die Anwesenheit ausdrücklich verzichtet. § 172 StPO ist sinngemäß anzuwenden.
 (4) Die Öffentlichkeit der Verhandlung kann außer in den in § 229 StPO angeführten Fällen ausgeschlossen werden, wenn zwischenstaatliche Beziehungen beeinträchtigt werden könnten. In der Verhandlung hat der Einzelrichter zunächst den Inhalt der bei Gericht eingelangten Unterlagen und den bisherigen Gang des Verfahrens zusammen zu fassen. Hierauf erhält der Staatsanwalt das Wort. Danach ist der betroffenen Person und ihrem Verteidiger Gelegenheit zu geben, zum Auslieferungsersuchen und zu den Ausführungen des Staatsanwaltes Stellung zu nehmen. Der betroffenen Person und ihrem Verteidiger gebührt jedenfalls das Recht der letzten Äußerung.
 (5) Der Beschluss über die Zulässigkeit der Auslieferung ist vom Einzelrichter zu verkünden und zu begründen. Er ist schriftlich auszufertigen und hat jedenfalls jene Sachverhalte zu bezeichnen, hinsichtlich deren die Auslieferung für zulässig oder unzulässig erklärt wird.
-(6) Meldet im Fall einer mündlichen Verkündung des Beschlusses die betroffene Person oder die Staatsanwaltschaft binnen drei Tagen eine Beschwerde an, so kann der Beschwerdeführer diese binnen vierzehn Tagen nach Zustellung der schriftlichen Ausfertigung näher ausführen. Die Beschwerde hat aufschiebende Wirkung. Die Bestimmungen über das Verfahren vor dem Rechtsmittelgericht (§ 89 StPO) gelten mit der Maßgabe, dass das Oberlandesgericht über die Beschwerde in einer öffentlichen mündlichen Verhandlung unter sinngemäßer Anwendung des § 294 Abs. 5 StPO zu entscheiden hat, es sei denn, dass sie gemäß § 89 Abs. 2 erster Satz StPO als unzulässig zurückzuweisen ist. Das Oberlandesgericht hat seinen Beschluss unter Anschluss der Akten dem Bundesministerium für Justiz vorzulegen.
+(6) Meldet im Fall einer mündlichen Verkündung des Beschlusses die betroffene Person oder die Staatsanwaltschaft binnen drei Tagen eine Beschwerde an, so kann der Beschwerdeführer diese binnen vierzehn Tagen nach Zustellung der schriftlichen Ausfertigung näher ausführen. Die Beschwerde hat aufschiebende Wirkung. Die Bestimmungen über das Verfahren vor dem Rechtsmittelgericht (§ 89 StPO) gelten mit der Maßgabe, dass das Oberlandesgericht über die Beschwerde in einer öffentlichen mündlichen Verhandlung unter sinngemäßer Anwendung des § 294 Abs. 5 StPO zu entscheiden hat, es sei denn, dass sie gemäß § 89 Abs. 2 StPO als unzulässig zurückzuweisen ist oder dass einer der in § 89 Abs. 2a Z 1 bis 3 StPO genannten Umstände vorliegt. Das Oberlandesgericht hat seinen Beschluss unter Anschluss der Akten dem Bundesministerium für Justiz vorzulegen.
 (7) Wird eine Beschwerde nicht erhoben, so hat das Gericht die Akten unmittelbar dem Bundesministerium für Justiz vorzulegen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40095031","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 32","id":"NOR40166662","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
 
 **Vereinfachte Auslieferung**
-§ 32. (1) Die betroffene Person kann sich auf Grund eines ausländischen Ersuchens um Auslieferung oder um Verhängung der Auslieferungshaft mit der Auslieferung einverstanden erklären und einwilligen, ohne Durchführung eines förmlichen Auslieferungsverfahrens übergeben zu werden. Liegen mehrere Ersuchen vor, so ist die Erklärung der Einwilligung nur wirksam, wenn sie alle Ersuchen umfasst. Befindet sich die betroffene Person in Auslieferungshaft, so kann sie diese Einwilligung jedoch frühestens in der gemäß § 175 Abs. 2 Z 1 StPO durchzuführenden Haftverhandlung wirksam abgeben. Die Einwilligung wird jedenfalls nur dann rechtsgültig, wenn sie gerichtlich zu Protokoll gegeben wird.
-(2) Das Gericht hat die betroffene Person zu belehren, daß sie im Fall einer Auslieferung nach Abs. 1 keinen Anspruch auf den Schutz nach § 23 Abs. 1 und 2 oder nach entsprechenden Bestimmungen in zwischenstaatlichen Vereinbarungen habe, und daß sie ihre Einwilligung nicht widerrufen könne.
+§ 32. (1) Die betroffene Person kann sich auf Grund eines ausländischen Ersuchens um Auslieferung oder um Verhängung der Auslieferungshaft mit der Auslieferung einverstanden erklären und einwilligen, ohne Durchführung eines förmlichen Auslieferungsverfahrens übergeben zu werden. Liegen mehrere Ersuchen vor, so ist die Erklärung der Einwilligung nur wirksam, wenn sie alle Ersuchen umfasst. Die betroffene Person hat das Recht, sich vor Erklärung der Einwilligung mit einem Verteidiger zu beraten. Befindet sich die betroffene Person in Auslieferungshaft, so kann sie diese Einwilligung jedoch frühestens in der gemäß § 175 Abs. 2 Z 1 StPO durchzuführenden Haftverhandlung wirksam abgeben. Die Einwilligung wird jedenfalls nur dann rechtsgültig, wenn sie gerichtlich zu Protokoll gegeben wird.
+(2) Das Gericht hat die betroffene Person zu belehren, dass sie das Recht auf Beratung mit einem Verteidiger habe, daß sie im Fall einer Auslieferung nach Abs. 1 keinen Anspruch auf den Schutz nach § 23 Abs. 1 und 2 oder nach entsprechenden Bestimmungen in zwischenstaatlichen Vereinbarungen habe, und daß sie ihre Einwilligung nicht widerrufen könne.
 (3) Die vereinfachte Auslieferung eines Jugendlichen ist nur zulässig, wenn auch sein gesetzlicher Vertreter zustimmt oder er durch einen Verteidiger vertreten ist.
 (4) Hat sich die betroffene Person mit der vereinfachten Auslieferung einverstanden erklärt, so hat das Gericht die Akten unmittelbar dem Bundesministerium für Justiz vorzulegen.
 
@@ -511,6 +523,29 @@ ist unzulässig.
   - c) sich ergibt, dass die Daten nicht oder nicht mehr zu dem der Übermittlung zugrunde liegenden Zweck benötigt werden;
 - 3. die empfangende Behörde die übermittelnde Behörde unverzüglich über eine von ihr festgestellte Unrichtigkeit übermittelter Daten zu informieren hat.
 
+## § 59b
+<!-- {"label":"§ 59b","id":"NOR40166664","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
+
+**Dritter Abschnitt**
+**Besondere Ermittlungsmaßnahmen**
+**Kontrollierte Lieferung**
+§ 59b. (1) Über ausländisches Ersuchen kann die Staatsanwaltschaft eine kontrollierte Lieferung durch Österreich bewilligen, wenn der kontrollierten Lieferung oder dem ausländischen Strafverfahren eine auslieferungsfähige Straftat zugrunde liegt.
+(2) Eine kontrollierte Lieferung ist zu untersagen, wenn
+- 1. ein Aufschub kriminalpolizeilicher Ermittlungen nicht zulässig ist (§ 99 Abs. 4 StPO), oder
+- 2. die weitere Überwachung des Transports sowie ein Zugriff im anderen Staat nicht sichergestellt erscheint.
+(3) Zur Entscheidung über eine kontrollierte Lieferung durch Österreich ist die Staatsanwaltschaft zuständig, in deren Sprengel die Grenze voraussichtlich überschritten wird oder von deren Sprengel die kontrollierte Lieferung ausgehen soll. Bestehen keine Anhaltspunkte im Hinblick auf den Ort des geplanten Grenzübertritts, so ist die Staatsanwaltschaft Wien zuständig. Die Kriminalpolizei hat die zuständige Staatsanwaltschaft unverzüglich von einer geplanten kontrollierten Lieferung zu verständigen.
+(4) Die kontrollierte Lieferung durch das oder aus dem Bundesgebiet ist von österreichischen Behörden zu übernehmen und zu leiten. Sie ist so zu gestalten, dass ein Zugriff auf die Verdächtigen und die Waren jederzeit möglich ist. Die Durchführung einer kontrollierten Lieferung durch oder in Begleitung ausländischer Organe ist nur unter Beachtung der Grundsätze des § 5 Abs. 3 StPO zu bewilligen.
+(5) Nach Abschluss der kontrollieren Lieferung hat die Staatsanwaltschaft zu prüfen, ob Anlass besteht, jenen Staat, in dem die Verdächtigen betreten wurden, um Übernahme der Strafverfolgung (§ 74) zu ersuchen.
+
+## § 59c
+<!-- {"label":"§ 59c","id":"NOR40166665","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
+
+**Verdeckte Ermittlungen**
+§ 59c. (1) Der Einsatz eines verdeckt oder unter falscher Identität handelnden ausländischen Organes im Inland ist nur auf Grund des Ersuchens einer Justizbehörde eines anderen Staates zulässig, die diesen Einsatz in einem bereits eingeleiteten Straf- oder Ermittlungsverfahren bewilligt hat. Er bedarf vor Beginn des Einsatzes einer Anordnung jener Staatsanwaltschaft, in deren Sprengel der Einsatz voraussichtlich beginnen soll, die eine solche nur unter den Voraussetzungen nach § 131 StPO erteilen darf.
+(2) Der Einsatz darf nur für jenen Zeitraum angeordnet werden, der zur Erreichung seines Zwecks voraussichtlich erforderlich ist, längstens jedoch für einen Monat. Eine neuerliche Anordnung ist nur zulässig, soweit die Voraussetzungen fortbestehen und aufgrund bestimmter Tatsachen anzunehmen ist, dass die weitere Durchführung Erfolg haben werde. Sobald die Voraussetzungen für die weitere Durchführung wegfallen oder der Zweck der Ermittlungshandlungen nicht mehr erreicht wird oder voraussichtlich nicht mehr erreicht werden kann, ist der Einsatz sofort zu beenden.
+(3) Der ausländische verdeckte Ermittler ist ausschließlich durch das Bundesministerium für Inneres zu führen und zu überwachen; sein Einsatz richtet sich nach § 131 Abs. 3 StPO. Die Staatsanwaltschaft hat dieser Behörde die Anordnung einer verdeckten Ermittlung nach den Bestimmungen der Verschlusssachenordnung, BGBl. II Nr. 256/1998, zu übermitteln.
+(4) Für ausländische verdeckte Ermittler, die kriminalpolizeiliche Organe (§ 129 Z 2 StPO) sind, gelten die Bestimmungen der §§ 131 Abs. 2 letzter Satz, Abs. 4 und 132 StPO.
+
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40095048","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
@@ -699,10 +734,28 @@ erwirkt werden, so hat das im inländischen Verfahren zuständige Gericht auf An
 (8) Die Übergabe des Verurteilten an die Behörden des ersuchten Staates hat der Vorsitzende (Abs. 1) in sinngemäßer Anwendung des § 36 Abs. 1 zu veranlassen.
 (9) Vor einem Ersuchen um Übernahme der Vollstreckung ist eine Äußerung der Staatsanwaltschaft einzuholen und der Betroffene zu hören, wenn er sich im Inland befindet. Der Betroffene hat keinen Anspruch auf die Stellung oder das Unterbleiben eines Ersuchens um Übernahme der Vollstreckung. Erteilt er seine Zustimmung zur Übertragung der Vollstreckung zu gerichtlichem Protokoll, so ist er zuvor darüber zu belehren, dass er diese Zustimmung nicht widerrufen kann.
 
-## § 77
-<!-- {"label":"§ 77","id":"NOR12031620","since":"1980-07-01"} -->
+## § 76a
+<!-- {"label":"§ 76a","id":"NOR40166666","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
 
-**VII. HAUPTSTÜCK**
+**VII. Hauptstück**
+**Gemeinsame Ermittlungsgruppen**
+**Bildung einer gemeinsamen Ermittlungsgruppe im Inland**
+§ 76a. (1) Erweist sich in einem inländischen Strafverfahren die Bildung einer gemeinsamen Ermittlungsgruppe (§ 60 EU-JZG) als erforderlich und sollen im Inland Ermittlungen durchgeführt werden, an denen die Beteiligung von Organen anderer Staaten zweckmäßig erscheint, so hat die Staatsanwaltschaft den in Betracht kommenden Justizbehörden dieser Staaten im Wege des Bundesministeriums für Justiz die Bildung einer gemeinsamen Ermittlungsgruppe vorzuschlagen. Dieser Vorschlag hat auch an die zuständige österreichische Sicherheitsbehörde zu ergehen, die weitere Mitglieder vorschlagen kann.
+(2) Über ein Ersuchen eines anderen Staates um Bildung einer gemeinsamen Ermittlungsgruppe entscheidet die Staatsanwaltschaft.
+(3) Eine im Inland tätig werdende gemeinsame Ermittlungsgruppe ist von der Staatsanwaltschaft zu leiten und organisatorisch zu unterstützen. Ihre Befugnisse richten sich nach den im Inland geltenden Vorschriften über das Strafverfahren. § 62 Abs. 1 EU-JZG ist sinngemäß anzuwenden.
+(4) Der Leiter der Ermittlungsgruppe kann ausländische Organe von der Anwesenheit bei bestimmten Ermittlungshandlungen ausschließen, wenn die Durchführung ansonsten erheblich erschwert oder der Erfolg gefährdet wäre.
+
+## § 76b
+<!-- {"label":"§ 76b","id":"NOR40166667","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
+
+**Bildung einer gemeinsamen Ermittlungsgruppe im Ausland**
+§ 76b. (1) Sind im Rahmen eines inländischen Strafverfahrens Ermittlungen in einem oder mehreren anderen Staaten durchzuführen, die Anlass zur Bildung einer gemeinsamen Ermittlungsgruppe geben, so kann die Staatsanwaltschaft die zuständigen Justizbehörden dieser Staaten im Wege des Bundesministeriums für Justiz um Bildung einer gemeinsamen Ermittlungsgruppe ersuchen.
+(2) Eine Beteiligung österreichischer Justizbehörden an einer in einem anderen Staat gebildeten gemeinsamen Ermittlungsgruppe kann stattfinden, wenn die zugrunde liegenden Straftaten auch nach österreichischem Recht mit gerichtlicher Strafe bedroht sind und die Teilnahme auch der Aufklärung einer unter den Geltungsbereich der österreichischen Strafgesetze fallenden Straftat dient. § 62 Abs. 2 und 3 EU-JZG ist sinngemäß anzuwenden.
+
+## § 77
+<!-- {"label":"§ 77","id":"NOR40166668","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
+
+**VIII. HAUPTSTÜCK**
 **Schlußbestimmungen**
 **Inkrafttreten und Übergangsbestimmungen**
 § 77. (1) Dieses Bundesgesetz tritt mit 1. Juli 1980 in Kraft.
