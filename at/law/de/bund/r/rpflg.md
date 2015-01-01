@@ -204,14 +204,15 @@ language_status: "official"
 (3) Die Ermittlung des Wertes nach Abs. 2 Z 1 lit. a hat nach § 167 AußStrG zu erfolgen. Wird eine Bewertung zum Verkehrswert (§ 167 Abs. 1 AußStrG) oder nach dem Liegenschaftsbewertungsgesetz (§ 167 Abs. 2 AußStrG) vorgenommen, ist der so ermittelte Wert zu Grunde zu legen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40147069","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 19","id":"NOR40163894","since":"2015-01-01","amended_by":"BGBl. I Nr. 69/2014"} -->
 
 **Wirkungskreis in Kindschafts- und Sachwalterschaftsangelegenheiten**
 § 19. (1) Der Wirkungskreis in Kindschafts- und Sachwalterschaftsangelegenheiten umfasst:
 - 1. die Geschäfte in Pflegschaftsangelegenheiten;
 - 2. die Entscheidung über Anträge auf Bewilligung einer Exekution zur Sicherstellung nach § 372 EO durch die in § 374 Abs. 1 EO angeführten Exekutionsmittel, ausgenommen die Zwangsverwaltung, auf Grund eines vom Pflegschaftsgericht geschaffenen Exekutionstitels über Unterhaltsbeiträge;
 - 3. die Entscheidung über die Bewilligung, Aufhebung oder Einschränkung einer einstweiligen Verfügung nach § 382a EO sowie einer einstweiligen Verfügung nach § 382 Z 8 lit. a EO, sofern das damit in Zusammenhang stehende Verfahren in der Hauptsache in den Wirkungskreis des Rechtspflegers fällt;
-- 4. Verfahren über den gesetzlichen Unterhaltsanspruch volljähriger Kinder.
+- 4. Verfahren über den gesetzlichen Unterhaltsanspruch volljähriger Kinder;
+- 5. die Entscheidung über Anträge nach den §§ 35 und 36 EO in Unterhaltssachen nach Z 1 und 4.
 (2) Dem Richter bleiben vorbehalten:
 - 1. Verfahren über die Abstammung, Ehelicherklärung, Erklärung der Ehemündigkeit, Entscheidung über das Vorliegen der notwendigen Einsichts- und Urteilsfähigkeit oder Geschäftsfähigkeit, Genehmigung eines Pflegevertrages, Bewilligung der Annahme an Kindes statt sowie deren Widerruf oder Aufhebung;
 - 2. Verfahren zur Regelung und zur Entziehung einzelner oder aller aus den familienrechtlichen Beziehungen erfließenden rein persönlichen Rechte und Pflichten, insbesondere über die Obsorge und die persönlichen Kontakte, sowie Verfahren zur Ersetzung von Einwilligungen und Zustimmungen.
