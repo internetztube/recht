@@ -377,7 +377,7 @@ wenn das überwiegende Ausmaß der Studienzeitüberschreitung auf die genannten 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40162495","since":"2015-01-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
-Zumutbare Unterhalts- und Eigenleistungen
+**Zumutbare Unterhalts- und Eigenleistungen**
 § 31. (1) Die zumutbare Unterhaltsleistung der Eltern beträgt
 bis zu 4 725 Euro...........................................................................0%
 für die nächsten 4 725 Euro (bis 9 450 Euro)..............................10%
@@ -387,7 +387,7 @@ für die nächsten 15 315 Euro (bis 30 960 Euro)..........................20%
 der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 des einen Elternteiles vermindert das Einkommen des anderen Elternteiles nicht. Leben die Eltern nicht im gemeinsamen Haushalt, so beträgt die zumutbare Unterhaltsleistung die Summe der zunächst von jedem Elternteil getrennt zu berechnenden Unterhaltsleistungen.
 (2) Von einer geringeren zumutbaren Unterhaltsleistung ist auszugehen, wenn der Studierende nachweist, daß der ihm von einem Elternteil geleistete Unterhalt nicht die sich aus Abs. 1 ergebende Höhe erreicht, obwohl auf Grund der Eignung des Studierenden für das gewählte Studium grundsätzlich ein Unterhaltsanspruch besteht. Der Nachweis ist nur erbracht, wenn das zuständige Gericht dem Studierenden trotz ausdrücklichem Antrag einen niedrigeren Unterhalt als nach den obigen Sätzen zugesprochen hat oder der Studierende den Unterhalt trotz einer zur Hereinbringung der laufenden Unterhaltsbeträge geführten Exekution auf wiederkehrende Leistungen, die künftig fällig werden (§ 291c der Exekutionsordnung, RGBl. Nr. 79/1896), gegebenenfalls einer Exekution zur Sicherstellung (§ 372 der Exekutionsordnung), nicht erhalten hat.
 (3) Die zumutbare Unterhaltsleistung des Ehegatten oder des eingetragenen Partners beträgt 30% des 8 400 Euro übersteigenden Betrages seiner Bemessungsgrundlage.
-(4) Die zumutbare Eigenleistung für Studierende umfasst den 8 000 Euro übersteigenden Betrag ihrer Bemessungsgrundlage. Bei Berechnung der Studienbeihilfe ist hinsichtlich der zumutbaren Eigenleistung vorerst von den Angaben des Studierenden gemäß § 12 Abs. 3 auszugehen. Nach Vorliegen sämtlicher Nachweise über das Jahreseinkommen ist eine abschließende Berechnung durchzuführen. Die Differenz der ausbezahlten Studienbeihilfe zu einer sich dabei ergebenden höheren Studienbeihilfe ist von der Studienbeihilfenbehörde an den Studierenden auszubezahlen.
+(4) Die zumutbare Eigenleistung für Studierende umfasst den 10 000 Euro übersteigenden Betrag ihrer Bemessungsgrundlage; diese Grenze verringert sich aliquot, wenn nicht während des gesamten Jahres Studienbeihilfe bezogen wird. Bei der Berechnung der Studienbeihilfe ist hinsichtlich der zumutbaren Eigenleistung vorerst von den Angaben des Studierenden gemäß § 12 Abs. 3 auszugehen. Nach Vorliegen sämtlicher Nachweise über das Jahreseinkommen ist eine abschließende Berechnung durchzuführen. Die Differenz der ausbezahlten Studienbeihilfe zu einer sich dabei ergebenden höheren Studienbeihilfe ist von der Studienbeihilfenbehörde an den Studierenden auszubezahlen.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40162472","since":"2014-09-01","amended_by":"BGBl. I Nr. 40/2014"} -->
