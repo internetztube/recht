@@ -118,12 +118,12 @@ Wahlkreis 7: den politischen Bezirk Jennersdorf.
 (4) Die näheren Bestimmungen über die Verteilung der Mitglieder des Landtages auf die Wahlkreise, über die Wahlberechtigten und die Wählbarkeit sowie das Wahlverfahren sind (einschließlich Regelungen über den Wohnsitz und die Briefwahl) durch die Landtagswahlordnung zu treffen.
 
 ## Art. 12
-<!-- {"label":"Art. 12","id":"LBG40008213","since":"2008-01-01","amended_by":"LGBl. Nr. 10/2008"} -->
+<!-- {"label":"Art. 12","id":"LBG40016826","since":"2015-01-01","amended_by":"LGBl. Nr. 64/2014"} -->
 
 **Artikel 12**
 **Gesetzgebungsperiode**
 (1) Die Gesetzgebungsperiode des Landtages dauert fünf Jahre vom Tage seines ersten Zusammentrittes an gerechnet, jedenfalls aber bis zu dem Tage, an dem der neue Landtag zusammentritt. Die Landesregierung hat die Wahl des Landtages so anzuordnen, daß der neue Landtag am Tage nach dem Ablauf des fünften Jahres der Gesetzgebungsperiode zusammentreten kann.
-(2) Der neue Landtag ist so einzuberufen, daß die Abhaltung seiner ersten Sitzung innerhalb von vier Wochen nach der Wahl möglich ist.
+(2) Der neue Landtag ist so einzuberufen, daß die Abhaltung seiner ersten Sitzung innerhalb von acht Wochen - im Falle des Art. 100 B-VG innerhalb von vier Wochen - nach der Wahl möglich ist.
 (3) Den neuen Landtag hat die Präsidentin oder der Präsident des alten Landtages zur ersten Sitzung einzuberufen, in der sie oder er den einstweiligen Vorsitz führt. Für die Vertretung der Präsidentin oder des Präsidenten ist Artikel 18 sinngemäß anzuwenden.
 
 ## Art. 13
@@ -142,7 +142,7 @@ Wahlkreis 7: den politischen Bezirk Jennersdorf.
 Mitglieder des Landtages derselben wahlwerbenden Partei haben das Recht, sich in einem Klub zusammenzuschließen. Die Konstituierung eines Klubs ist der Präsidentin oder dem Präsidenten des Landtages schriftlich mitzuteilen. Die näheren Bestimmungen sind durch die Geschäftsordnung des Landtages zu treffen.
 
 ## Art. 15
-<!-- {"label":"Art. 15","id":"LBG40008215","since":"2008-01-01","amended_by":"LGBl. Nr. 10/2008"} -->
+<!-- {"label":"Art. 15","id":"LBG40016827","since":"2015-01-01","amended_by":"LGBl. Nr. 64/2014"} -->
 
 **Artikel 15**
 **Wahl der Präsidentinnen und der Präsidenten des Landtages**
@@ -152,7 +152,7 @@ Mitglieder des Landtages derselben wahlwerbenden Partei haben das Recht, sich in
 (4) Die Präsidentin oder der Präsident wird vom Landtag mit einfacher Stimmenmehrheit gewählt. Wahlvorschlagsberechtigt sind dabei - bis zur Erzielung der erforderlichen Stimmenanzahl - diejenigen Parteien, denen nach dem Grundsatz der Verhältniswahl (Methode nach d’Hondt) eine Präsidentin oder ein Präsident zukommt, in der Reihenfolge absteigender Mandatsstärke; bei gleicher Mandatsstärke ist die Stimmenanzahl nach dem Ergebnis der letzten Landtagswahl maßgeblich. Dieses Verfahren ist im Falle der Nichterzielung der erforderlichen Stimmenanzahl einmal zu wiederholen. Erhält auch keiner dieser Wahlvorschläge die erforderliche Stimmenanzahl, dann wird die Präsidentin oder der Präsident in einem weiteren Wahlgang aufgrund eines Wahlvorschlags der mandatsstärksten, bei gleicher Mandatsstärke von der nach dem Ergebnis der letzten Landtagswahl an Stimmen stärksten Partei mit einfacher Stimmenmehrheit gewählt.
 (5) Die Zweite Präsidentin oder der Zweite Präsident wird auf Grund eines Wahlvorschlags der an Mandaten zweitstärksten, bei gleicher Mandatsstärke von der nach dem Ergebnis der letzten Landtagswahl an Stimmen zweitstärksten Partei gewählt. Die Zweite Präsidentin oder der Zweite Präsident ist gewählt, wenn der Wahlvorschlag mindestens zwei Drittel der Anzahl an Stimmen, bezogen auf die Zahl der Landtagsabgeordneten jener Partei, die den Wahlvorschlag eingebracht hat, erhält. Erhält dieser Wahlvorschlag nicht die erforderliche Stimmenanzahl, dann wird die Zweite Präsidentin oder der Zweite Präsident in einem gesonderten Wahlgang ohne Bindung an diesen Wahlvorschlag mit einfacher Stimmenmehrheit gewählt.
 (6) Die Erstattung des Wahlvorschlags für die Zweite Präsidentin oder den Zweiten Präsidenten obliegt jedoch der an Mandaten stärksten, bei gleicher Mandatsstärke der nach dem Ergebnis der letzten Landtagswahl an Stimmen stärksten Partei, sofern sie nicht die Präsidentin oder den Präsidenten stellt. Für das Wahlverfahren ist Absatz 5 anzuwenden.
-(7) Die Dritte Präsidentin oder der Dritte Präsident wird in sinngemäßer Anwendung des Artikels 53 Absatz 7 gewählt.
+(7) Die Dritte Präsidentin oder der Dritte Präsident wird in sinngemäßer Anwendung des Artikels 53 Absatz 7 des Landes-Verfassungsgesetzes LGBl. Nr. 42/1981 in der Fassung LGBl. Nr. 75/2013 gewählt.
 (8) Erstattet eine Partei, der nach den Bestimmungen dieses Artikels eine Präsidentin oder ein Präsident zukommt, keinen oder nur einen ungültigen Wahlvorschlag, dann wird die betreffende Präsidentin oder der betreffende Präsident auf Vorschlag der übrigen anspruchsberechtigten Parteien in der Reihenfolge absteigender Mandatsstärke (bei gleicher Mandatsstärke in der Reihenfolge absteigender Stimmenanzahl nach dem Ergebnis der letzten Landtagswahl) mit einfacher Stimmenmehrheit gewählt.
 (9) Gehört eine oder ein nach den Bestimmungen dieses Artikels gewählte Präsidentin oder gewählter Präsident nicht derjenigen Partei an, aufgrund deren Wahlvorschlag sie oder er gewählt wurde, so wird ihr bzw. sein Amt dieser Partei zugerechnet.
 
