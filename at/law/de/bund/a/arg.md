@@ -381,10 +381,10 @@ es sei denn, dass diese Verstöße auf den Eintritt des Schadens oder die Schade
 § 24. Der Arbeitgeber hat an einer für die Arbeitnehmer des Betriebes leicht zugänglichen Stelle einen Aushang über den Beginn und das Ende der wöchentlichen Ruhezeit gut sichtbar anzubringen oder den Arbeitnehmern mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12100013","since":"1984-07-01"} -->
+<!-- {"label":"§ 25","id":"NOR40166251","since":"2015-01-01","amended_by":"BGBl. I Nr. 91/2014"} -->
 
 **Aufzeichnungen und Auskunftspflicht**
-§ 25. (1) Der Arbeitgeber hat zur Überwachung der Einhaltung der Ruhezeiten Aufzeichnungen über Ort, Dauer und Art der Beschäftigung aller während der Wochenend-, Wochen-, Ersatz- oder Feiertagsruhe beschäftigten Arbeitnehmer und deren Entlohnung sowie über die gemäß § 6 gewährte Ersatzruhe zu führen.
+§ 25. (1) Der Arbeitgeber hat zur Überwachung der Einhaltung der Ruhezeiten Aufzeichnungen über Ort, Dauer und Art der Beschäftigung aller während der Wochenend-, Wochen-, Ersatz- oder Feiertagsruhe beschäftigten Arbeitnehmer und deren Entlohnung sowie über die gemäß § 6 gewährte Ersatzruhe zu führen. Bei schriftlich festgehaltener fixer Arbeitszeiteinteilung ist § 26 Abs. 5a des Arbeitszeitgesetzes anzuwenden.
 (2) Der Arbeitgeber hat der Arbeitsinspektion und ihren Organen die erforderlichen Auskünfte zu erteilen und auf Verlangen die gemäß Abs. 1 zu führenden Aufzeichnungen zur Einsicht vorzulegen.
 
 ## § 25a
