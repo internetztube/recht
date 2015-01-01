@@ -25,18 +25,17 @@ language_status: "official"
 (3) Als entwicklungsfähige Zellen sind befruchtete Eizellen und daraus entwickelte Zellen anzusehen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40112797","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 2","id":"NOR40160923","since":"2015-01-01","amended_by":"BGBl. I Nr. 4/2014"} -->
 
 **Zulässigkeit**
-§ 2. (1) Eine medizinisch unterstützte Fortpflanzung ist nur in einer Ehe oder Lebensgemeinschaft von Personen verschiedenen Geschlechts zulässig.
-(2) Sie ist ferner nur zulässig, wenn nach dem Stand der Wissenschaft und Erfahrung alle anderen möglichen und zumutbaren Behandlungen zur Herbeiführung einer Schwangerschaft durch Geschlechtsverkehr erfolglos gewesen oder aussichtslos sind oder ein Geschlechtsverkehr zur Herbeiführung einer Schwangerschaft den Ehegatten oder Lebensgefährten wegen der ernsten Gefahr der Übertragung einer schweren Infektionskrankheit auf Dauer nicht zumutbar ist.
+§ 2. (1) Eine medizinisch unterstützte Fortpflanzung ist nur in einer Ehe oder Lebensgemeinschaft zulässig.
+(2) (Anm.: aufgehoben durch VfGH, BGBl. I Nr. 4/2014)
 (3) Samen, Eizellen, Hoden- oder Eierstockgewebe dürfen auch für eine künftige medizinisch unterstützte Fortpflanzung entnommen und aufbewahrt werden, wenn ein körperliches Leiden oder dessen dem Stand der Wissenschaft entsprechende Behandlung eine ernste Gefahr bewirkt, dass eine Schwangerschaft nicht mehr durch Geschlechtsverkehr herbeigeführt werden kann.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12036050","since":"1992-07-01"} -->
+<!-- {"label":"§ 3","id":"NOR40160924","since":"2015-01-01","amended_by":"BGBl. I Nr. 4/2014"} -->
 
-§ 3. (1) Für eine medizinisch unterstützte Fortpflanzung dürfen nur die Eizellen und der Samen der Ehegatten oder Lebensgefährten verwendet werden.
-(2) Für die Methode nach § 1 Abs. 2 Z 1 darf jedoch der Samen eines Dritten verwendet werden, wenn der des Ehegatten oder Lebensgefährten nicht fortpflanzungsfähig ist.
+§ 3. (1) und (2) (Anm.: aufgehoben durch VfGH, BGBl. I Nr. 4/2014)
 (3) Eizellen und entwicklungsfähige Zellen dürfen nur bei der Frau verwendet werden, von der sie stammen.
 
 ## § 4
