@@ -247,10 +247,10 @@ für 2014: 115 €, vgl. BGBl. II Nr. 429/2013)
 (3) § 1 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 gilt hinsichtlich der nach dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 82/2008 anfallenden Verpflichtungen auf Grund von Vereinbarungen nach dem Jugendausbildungs-Sicherungsgesetz (JASG), BGBl. I Nr. 91/1998, weiter.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40162550","since":"2014-07-01","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 13","id":"NOR40166261","since":"2015-01-01","amended_by":"BGBl. I Nr. 90/2014"} -->
 
 **Finanzielle Bedeckung bestimmter Beihilfen nach dem AMSG**
-§ 13. (1) Beihilfen bei Kurzarbeit gemäß § 37b AMSG und Beihilfen bei Kurzarbeit mit Qualifizierung gemäß § 37c AMSG sind in den Jahren 2011 bis 2014 wie Ausgaben nach dem AlVG zu behandeln. Aktivierungsbeihilfen gemäß § 37d AMSG sind im Jahr 2012 bis zu einer Obergrenze von 76 Mio. € und im Jahr 2013 bis zu einer Obergrenze von 56 Mio. € wie Ausgaben nach dem AlVG zu behandeln. Fachkräftestipendien gemäß § 34b AMSG sind in den Jahren 2013 und 2014 bis zu einer Obergrenze von 25 Mio. € jährlich wie Ausgaben nach dem AlVG zu behandeln.
+§ 13. (1) Beihilfen bei Kurzarbeit gemäß § 37b AMSG und Beihilfen bei Kurzarbeit mit Qualifizierung gemäß § 37c AMSG sind in den Jahren 2011 bis 2015 wie Ausgaben nach dem AlVG zu behandeln, wobei im Jahr 2015 eine Obergrenze von 30 Mio. € jährlich gilt. Fachkräftestipendien gemäß § 34b AMSG sind in den Jahren 2013 und 2014 bis zu einer Obergrenze von 25 Mio. € jährlich wie Ausgaben nach dem AlVG zu behandeln.
 (2) Die Obergrenze für die Bedeckung von Beihilfen und Maßnahmen für Personen, die das 50. Lebensjahr vollendet haben und länger als 180 Tage beim Arbeitsmarktservice vorgemerkt sind, aus dem für Leistungen nach dem AlVG vorgesehenen Aufwand beträgt im Jahr 2014 100 Mio. €, im Jahr 2015 120 Mio. € und im Jahr 2016 150 Mio. €. Davon sind im Bundesdurchschnitt jeweils bis zu 60 vH für Eingliederungsbeihilfen und Kombilohn sowie bis zu 40 vH für Sozialökonomische Betriebe und Gemeinnützige Beschäftigungsprojekte zu verwenden.
 
 ## § 14
