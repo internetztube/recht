@@ -36,7 +36,7 @@ language_status: "official"
 (7) Für Zwecke der Eintragung der Kapitalerhöhung in das Firmenbuch sind die nach handelsrechtlichen Grundsätzen aufgestellten und geprüften Jahresabschlüsse der TIG, des FFF und des BIT vorzulegen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40088294","since":"2007-06-30","amended_by":"BGBl. I Nr. 36/2007"} -->
+<!-- {"label":"§ 3","id":"NOR40163081","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
 
 **Aufgaben der Gesellschaft**
 § 3. (1) Aufgabe der Gesellschaft ist die Förderung von Forschung, Technologie, Entwicklung und Innovation (FTE) zum Nutzen Österreichs.
@@ -50,6 +50,13 @@ language_status: "official"
 - 7. Sensibilisierung der Öffentlichkeit für die Bedeutung von FTE.
 (3) Die Gesellschaft hat bei Erfüllung ihrer Aufgaben die Grundsätze der Wirtschaftlichkeit, Sparsamkeit und Zweckmäßigkeit zu beachten.
 (4) Bei der Bestellung der Organe und Beiräte ist der Frage eines ausgewogenen Geschlechterverhältnisses besondere Beachtung zu schenken.
+(5) Von Ruhe- und Versorgungsgenüssen aus direkten Leistungszusagen der Gesellschaft, soweit diese die Höhe der jeweils geltenden monatlichen Höchstbeitragsgrundlage (§ 45 ASVG) überschreiten, ist von der Gesellschaft, für jene Anteile, welchen den aus dem ASVG stammenden Teil übersteigen, ein Pensionssicherungsbeitrag nach Maßgabe folgender Bestimmungen einzubehalten:
+- 1. 5% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 100% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 150% der monatlichen Höchstbeitragsgrundlage beträgt,
+- 2. 10% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 150% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 200% der monatlichen Höchstbeitragsgrundlage beträgt,
+- 3. 20% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 200% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 300% der monatlichen Höchstbeitragsgrundlage beträgt und
+- 4. 25% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 300% der monatlichen Höchstbeitragsgrundlage liegt.
+Dies gilt auch für Sonderzahlungen.
+(6) Bezugsberechtigte von Ruhe- und Versorgungsbezügen aus direkten Leistungszusagen von Tochtergesellschaften der Gesellschaft, die der Kontrolle des Rechnungshofs unterliegen, haben, soweit diese Ruhe- und Versorgungsbezüge die Höhe der jeweils geltenden monatlichen Höchstbeitragsgrundlage (§ 45 ASVG) überschreiten, für jene Anteile, welchen den aus dem ASVG stammenden Teil übersteigen, einen Pensionssicherungsbeitrag an jene Tochtergesellschaft zu leisten, von der sie diese Bezüge beziehen. Dieser Pensionssicherungsbeitrag ist von der auszahlenden Tochtergesellschaft einzubehalten, seine Höhe bestimmt sich nach Abs. 6.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40053627","since":"2004-09-01"} -->
