@@ -119,18 +119,18 @@ Parkettlegerbetriebe;
 tätig sind, gebührt für je acht Wochen Schichtarbeit innerhalb der Anwartschaftsperiode (§ 4 Abs. 1) ein zusätzlicher Urlaub von einem Arbeitstag. § 4a gilt sinngemäß.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40144371","since":"2013-01-01","amended_by":"BGBl. I Nr. 117/2012"} -->
+<!-- {"label":"§ 5","id":"NOR40153925","since":"2015-01-01","amended_by":"BGBl. I Nr. 137/2013"} -->
 
 **Beschäftigungszeiten**
 § 5. Als Beschäftigungszeiten gemäß § 4 Abs. 1 und § 4b gelten:
 - a) Zeiten einer Beschäftigung in Arbeitsverhältnissen, die den Bestimmungen dieses Bundesgesetzes unterliegen;
-- b) Zeiten eines Urlaubes (Zusatzurlaubes) nach den Bestimmungen dieses Bundesgesetzes;
+- b) Zeiten eines Urlaubes (Zusatzurlaubes) nach den Bestimmungen dieses Bundesgesetzes sowie Zeiten, für die eine Urlaubsersatzleistung gewährt wird;
 - c) Zeiten einer durch Krankheit (Unglücksfall), Arbeitsunfall oder Berufskrankheit verursachten Arbeitsverhinderung für die Dauer des Arbeitsverhältnisses oder, wenn das Arbeitsverhältnis während der Arbeitsverhinderung endet, für die Dauer des gesetzlichen oder kollektivvertraglichen Entgeltanspruches bei diesen Arbeitsverhinderungen;
 - d) Zeiten einer durch sonstige Gründe verursachten Arbeitsverhinderung, für die Anspruch auf Fortzahlung des Entgelts besteht;
 - e) Zeiten eines Arbeitsausfalles wegen Schlechtwetters, für die Schlechtwetterentschädigung gebührt, sowie Zeiten eines Arbeitsausfalles wegen Schlechtwetters, für die ein Anspruch auf Schlechtwetterentschädigung wegen Überschreitung der Höchstzahl entschädigungsfähiger Schlechtwetterstunden nicht besteht;
 - f) Zeiten einer vom Arbeitgeber bzw. von dessen Bevollmächtigten ausdrücklich genehmigten Betriebsabwesenheit bis zum Höchstausmaß eines Arbeitstages;
 - g) Zeiten einer Bildungsfreistellung gemäß §§ 118 und 130 Abs. 3 des Arbeitsverfassungsgesetzes.
-- h) (Anm.: aufgehoben durch BGBl. I Nr. 70/2009)
+(Anm.: lit. h) aufgehoben durch BGBl. I Nr. 70/2009)
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40119892","since":"2011-01-01","amended_by":"BGBl. I Nr. 59/2010"} -->
@@ -142,17 +142,16 @@ tätig sind, gebührt für je acht Wochen Schichtarbeit innerhalb der Anwartscha
 (Anm.: Abs. 4 und 5 aufgehoben durch BGBl. I Nr. 59/2010)
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40119893","since":"2011-01-01","amended_by":"BGBl. I Nr. 59/2010"} -->
+<!-- {"label":"§ 7","id":"NOR40153926","since":"2015-01-01","amended_by":"BGBl. I Nr. 137/2013"} -->
 
 **Urlaubsverbrauch**
 § 7. (1) Der Urlaub kann nur während des Bestandes eines Arbeitsverhältnisses verbraucht werden. Er kann in Teilen verbraucht werden, wobei ein Teil mindestens sechs Werktage oder ein Vielfaches davon betragen muss. Der Urlaub kann nur in ganzen Tagen verbraucht werden.
-(2) Der Zeitpunkt des Urlaubsantrittes ist im Einvernehmen zwischen Arbeitgeber und Arbeitnehmer unter Rücksichtnahme auf die Erfordernisse des Betriebes sowie die Erholungsmöglichkeit des Arbeitnehmers so zu bestimmen, dass der Urlaub innerhalb des Kalenderjahres, in dem er entstanden ist, jedenfalls aber innerhalb des darauffolgenden Kalenderjahres, verbraucht werden kann.
+(2) Der Zeitpunkt des Urlaubsantrittes ist im Einvernehmen zwischen Arbeitgeber und Arbeitnehmer unter Rücksichtnahme auf die Erfordernisse des Betriebes sowie die Erholungsmöglichkeit des Arbeitnehmers so zu bestimmen, dass der Urlaub innerhalb des Kalenderjahres, in dem er entstanden ist, jedenfalls aber bis zum 31. März des drittfolgenden Jahres, verbraucht werden kann.
 (2a) Die Urlaubsvereinbarung kann sich nur auf einen Urlaubsanspruch beziehen, der sich auf Anwartschaftswochen bereits nach § 25 verrechneter Zuschlagszeiträume gründet.
 (3) Für Zeiträume, während deren ein Arbeitnehmer aus einem der im § 2 Entgeltfortzahlungsgesetz 1974, BGBl. Nr. 399, genannten Gründen an der Arbeitsleistung verhindert ist, während deren er Anspruch auf Pflegefreistellung oder während deren er sonst Anspruch auf Entgeltfortzahlung bei Entfall der Arbeitsleistung hat, darf der Urlaubsantritt nicht vereinbart werden, wenn diese Umstände bereits bei Abschluß der Vereinbarung bekannt waren. Geschieht dies dennoch, gilt der Zeitraum der Arbeitsverhinderung nicht als Urlaub.
 (4) Wird über den Urlaubsantritt innerhalb einer Woche keine Einigung erzielt, kann der Urlaub nach Ablauf von weiteren sechs Wochen angetreten werden. Der Tag des Urlaubsbeginns ist in diesem Falle dem Arbeitgeber spätestens zwei Wochen vor Urlaubsantritt bekanntzugeben.
-(5) Hat der Arbeitnehmer zum Zeitpunkt der Kündigung einen Urlaubsanspruch erworben und macht er ihn geltend, so ist ihm der Urlaub zu gewähren. Reicht die Zeit, die zwischen dem Ausspruch der Kündigung und der Beendigung des Arbeitsverhältnisses liegt, zum Verbrauch des Urlaubes nicht aus, so verlängert sich das Arbeitsverhältnis um diesen Zeitraum.
-(5a) Unbeschadet der Vereinbarung über den Urlaub gemäß Abs. 2 gilt in Betrieben gemäß § 2 Abs. 2a: in den Monaten Dezember und Jänner ist ein Urlaub im Ausmaß von zwei Wochen oder eines kürzeren Zeitraumes, wenn der Arbeitnehmer nur einen entsprechend kürzeren Urlaubsanspruch erworben hat, durch Betriebsvereinbarung oder Einzelvereinbarung zu vereinbaren und zu halten. Wird das Arbeitsverhältnis in diesem Zeitraum aufgelöst und hat der Arbeitnehmer zum Zeitpunkt der Auflösung einen Urlaubsanspruch erworben, so sind davon jedenfalls zwei Wochen oder ein kürzerer Zeitraum, wenn der Arbeitnehmer nur einen entsprechend kürzeren Urlaubsanspruch erworben hat, als Urlaub zu halten. Das Arbeitsverhältnis verlängert sich um diesen Zeitraum; für die Haltung eines länger als zwei Wochen dauernden Urlaubs gilt Abs. 5.
-(6) Der Urlaubsanspruch verfällt, wenn der Arbeitnehmer den Urlaub innerhalb des auf das Urlaubsjahr folgenden Kalenderjahres nicht verbraucht hat. Dieser Verfall tritt nicht ein, wenn der Arbeitnehmer aus Gründen, die nicht von ihm zu vertreten sind, den Urlaub nicht verbrauchen konnte. Nach Wegfall des Hinderungsgrundes ist der Urlaub spätestens vor Ablauf von drei Monaten anzutreten und anschließend zur Gänze zu verbrauchen.
+(Anm.: Abs. 5 und 5a aufgehoben durch BGBl. I Nr. 137/2013)
+(6) Der Urlaubsanspruch verfällt, wenn der Arbeitnehmer den Urlaub nicht bis zum 31. März des drittfolgenden Jahres nach dem Kalenderjahr, in dem der Urlaubsanspruch entstanden ist, verbraucht hat. Diese Frist verlängert sich bei Inanspruchnahme einer Karenz gemäß dem Väter-Karenzgesetz (VKG), BGBl. Nr. 651/1989 oder gemäß dem Mutterschutzgesetz 1979, BGBl. Nr. 22/1979.
 (7) Der Arbeitgeber hat Aufzeichnungen zu führen, aus denen für jeden Arbeitnehmer hervorgeht,
 - a) der Beginn des Arbeitsverhältnisses;
 - b) die Zeit, in der der Arbeitnehmer seinen bezahlten Urlaub genommen hat;
@@ -167,7 +166,7 @@ tätig sind, gebührt für je acht Wochen Schichtarbeit innerhalb der Anwartscha
 (3) Der Arbeitnehmer hat dem Arbeitgeber nach dreitägiger Krankheitsdauer die Erkrankung unverzüglich mitzuteilen. Ist dies aus Gründen, die nicht vom Arbeitnehmer zu vertreten sind, nicht möglich, so gilt die Mitteilung als rechtzeitig erfolgt, wenn sie unmittelbar nach Wegfall des Hinderungsgrundes nachgeholt wird. Bei Wiederantritt des Dienstes hat der Arbeitnehmer ohne schuldhafte Verzögerung ein ärztliches Zeugnis oder eine Bestätigung des zuständigen Krankenversicherungsträgers über Beginn, Dauer und Ursache der Arbeitsunfähigkeit vorzulegen. Erkrankt der Arbeitnehmer während eines Urlaubes im Ausland, so muß dem ärztlichen Zeugnis eine behördliche Bestätigung darüber beigefügt sein, daß es von einem zur Ausübung des Arztberufes zugelassenen Arzt ausgestellt wurde. Eine solche behördliche Bestätigung ist nicht erforderlich, wenn die ärztliche Behandlung stationär oder ambulant in einer Krankenanstalt erfolgte und hierüber eine Bestätigung dieser Anstalt vorgelegt wird. Kommt der Arbeitnehmer diesen Verpflichtungen nicht nach, so ist Abs. 1 nicht anzuwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40163619","since":"2014-07-01","amended_by":"BGBl. I Nr. 68/2014"} -->
+<!-- {"label":"§ 8","id":"NOR40163620","since":"2015-01-01","amended_by":"BGBl. I Nr. 68/2014"} -->
 
 **Urlaubsentgelt**
 § 8. (1) Dem Arbeitnehmer gebührt bei Antritt des Urlaubs ein Urlaubsentgelt (Urlaubsgeld zuzüglich Urlaubszuschuss), das den in der Anwartschaftsperiode erworbenen Anwartschaften (§§ 4 Abs. 2 in Verbindung mit 4a Abs. 2) und der Dauer des Urlaubs (§§ 4 Abs. 1 in Verbindung mit 4a Abs. 1 sowie § 4b) entspricht. Dies gilt sinngemäß bei Antritt eines Urlaubs nach § 4 Abs. 1a. Fällt in die Anwartschaftsperiode eine kollektivvertragliche Lohnerhöhung, so sind für die Berechnung aller Anwartschaften dieser Anwartschaftsperiode jene Zuschlagswerte heranzuziehen, die sich auf Grund der Lohnerhöhung ergeben. Der Anspruch auf das Urlaubsentgelt richtet sich gegen die Urlaubs- und Abfertigungskasse.
@@ -197,21 +196,22 @@ tätig sind, gebührt für je acht Wochen Schichtarbeit innerhalb der Anwartscha
 § 9a. Vereinbarungen zwischen Arbeitgeber und Arbeitnehmer, die für den Nichtverbrauch des Urlaubes Geld oder sonstige vermögenswerte Leistungen des Arbeitgebers vorsehen, sind rechtsunwirksam.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40040265","since":"1987-10-01","amended_by":"BGBl. Nr. 618/1987"} -->
+<!-- {"label":"§ 10","id":"NOR40153930","since":"2015-01-01","amended_by":"BGBl. I Nr. 137/2013"} -->
 
 **Abfindung**
-§ 10. (1) Der Arbeitnehmer hat Anspruch auf Abfindung im Ausmaß der bereits erworbenen Anwartschaften, wenn
+§ 10. (1) Der Arbeitnehmer hat Anspruch auf Abfindung im Ausmaß der Anwartschaften, wenn
 - a) er seit mindestens sechs Monaten in keinem Arbeitsverhältnis mehr steht, auf das dieses Bundesgesetz Anwendung findet;
 - b) er eine Pension nach den Bestimmungen des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung, zuerkannt erhalten hat.
+(1a) Die Abfindung gemäß Abs. 1 lit. a kann auch für Teile der Anwartschaften geltend gemacht werden.
 (2) Im Todesfall geht der Anspruch auf die Erben über.
 (3) Der Anspruch auf Abfindung richtet sich gegen die Urlaubs- und Abfertigungskasse.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40040266","since":"1996-01-01","amended_by":"BGBl. Nr. 832/1995"} -->
+<!-- {"label":"§ 11","id":"NOR40153931","since":"2015-01-01","amended_by":"BGBl. I Nr. 137/2013"} -->
 
-**Verfall von Urlaubsentgelt und Abfindung**
-§ 11. (1) Der Anspruch auf Urlaubsentgelt verfällt, wenn der Urlaub nach den Vorschriften des § 7 Abs. 2 und 6 nicht zeitgerecht verbraucht wurde.
-(2) Der Anspruch auf Abfindung verfällt, wenn er nicht innerhalb von drei Jahren nach Beendigung des letzten Arbeitsverhältnisses, auf das dieses Bundesgesetz Anwendung findet, bei der Urlaubs- und Abfertigungskasse geltend gemacht wird. Bei rechtzeitiger Geltendmachung des Anspruches auf Abfindung verjährt der Anspruch auf die Leistung nach einem Zeitraum von dreißig Jahren.
+**Verfall von Urlaubsentgelt, Urlaubsersatzleistung und Abfindung**
+§ 11. (1) Der Anspruch auf Urlaubsentgelt oder Abfindung verfällt mit dem zu Grunde liegenden Urlaubsanspruch gemäß § 7 Abs. 6.
+(2) Der Anspruch auf Auszahlung der Urlaubsersatzleistung gemäß § 9 Abs. 3 verfällt binnen einem Jahr nach Fälligkeit.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40119883","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
@@ -329,7 +329,7 @@ Die Summe der Zahl der Monatsentgelte aus zwei- oder mehrmaliger Geltendmachung 
 (4) Die Urlaubs- und Abfertigungskasse hat auf Grund der Meldungen nach § 22 die Winterfeiertagsvergütung nach Maßgabe des Abs. 3 für alle von einem Arbeitgeber beschäftigten Arbeitnehmer zu errechnen. Als Vergütung für die vom Arbeitgeber für die Feiertagsentgelte zu leistenden Sozialversicherungsbeiträge und gesetzlichen Abgaben (Nebenleistungen) steht diesem ein Pauschbetrag von 17% der überwiesenen Winterfeiertagsvergütung zu. Der errechnete Refundierungsbetrag samt Pauschbetrag ist mit Forderungen der Urlaubs- und Abfertigungskasse zu verrechnen; bestehen keine Forderungen, so ist der Refundierungsbetrag an den Arbeitgeber auszuzahlen.
 
 ## § 13j
-<!-- {"label":"§ 13j","id":"NOR40119895","since":"2011-01-01","amended_by":"BGBl. I Nr. 59/2010"} -->
+<!-- {"label":"§ 13j","id":"NOR40153933","since":"2015-01-01","amended_by":"BGBl. I Nr. 137/2013"} -->
 
 **Ersatzweiser Anspruch des Arbeitnehmers**
 § 13j. (1) Arbeitnehmer, deren Arbeitsverhältnis, das dem Geltungsbereich der Winterfeiertagsregelung unterliegt, vor oder während der Winterfeiertage beendet wird und die keinen Anspruch auf Feiertagsentgelt aus einem anderen, nicht dem Geltungsbereich der Winterfeiertagsregelung unterliegenden Arbeitsverhältnis haben, haben Anspruch auf Abgeltung der Winterfeiertage gegenüber der Urlaubs- und Abfertigungskasse unter folgenden Voraussetzungen:
@@ -338,7 +338,7 @@ Die Summe der Zahl der Monatsentgelte aus zwei- oder mehrmaliger Geltendmachung 
 - 3. Der Arbeitnehmer muß in dem den Winterfeiertagen vorangehenden Kalenderjahr – das ist das Kalenderjahr, in das die Winterfeiertage des Monats Dezember fallen – mindestens 26 Anwartschaftswochen (§ 6) erworben haben.
 - 4. Hat der Arbeitnehmer in dem den Winterfeiertagen vorangehenden Kalenderjahr weniger als 26 Anwartschaftswochen, mindestens aber 14 Anwartschaftswochen erworben, so hat er Anspruch auf aliquote Abgeltung der Winterfeiertage. Der aliquote Anspruch beträgt bei 14 bis 19 Anwartschaftswochen 50% und bei 20 bis 25 Anwartschaftswochen 75% der Vergütung gemäß Z 1 und 2. Der Anspruch auf Winterfeiertagsvergütung in einem Kalenderjahr ist jedenfalls mit dem Anspruch nach Z 1 begrenzt;
 - 5. Anwartschaftswochen (Z 3 oder 4), die im Zeitpunkt ihrer Geltendmachung gegenüber der Urlaubs- und Abfertigungskasse oder sonstigen Feststellung durch die Urlaubs- und Abfertigungskasse länger als acht volle Zuschlagszeiträume zurückliegen, sind nur insoweit zu berücksichtigen, als der Arbeitgeber die dafür gebührenden Zuschläge zum Lohn entrichtet. § 4a Abs. 3 gilt sinngemäß.
-(2) Der ersatzweise Anspruch auf Winterfeiertagsvergütung ist von der Urlaubs- und Abfertigungskasse auf Grund der Meldungen nach § 22 festzustellen und an den Arbeitnehmer auszuzahlen.
+(2) Der ersatzweise Anspruch auf Winterfeiertagsvergütung ist von der Urlaubs- und Abfertigungskasse auf Grund der Meldungen nach § 22 festzustellen und bis 15. März an den Arbeitnehmer auszuzahlen. Der ersatzweise Anspruch auf Winterfeiertagsvergütung verfällt binnen drei Jahren nach dem Auszahlungstermin.
 (3) Die Urlaubs- und Abfertigungskasse, Sachbereich Winterfeiertagsvergütung, hat einen Beitrag an die Gebarung Arbeitsmarktpolitik zu zahlen, der der Summe der Abschläge gemäß Abs. 1 Z 2 in einem Geschäftsjahr entspricht. Der Beitrag ist mit Abschluß des Geschäftsjahres (1. April) zu entrichten.
 
 ## § 13k
@@ -438,7 +438,7 @@ Dies gilt auch für Arbeitnehmer im Sinne des § 33d Abs. 2.
 (5) Den Beiräten obliegt die Mitwirkung bei der Geschäftsführung im Bereich der Organisationseinheiten auf regionaler Ebene. Wenn sich der Wirkungsbereich einer Organisationseinheit auf mehr als ein Bundesland erstreckt, ist der Beirat zu befassen, in dessen Bundesland der Betrieb seinen Sitz hat. Weiters sind die Beiräte über grundsätzliche Angelegenheiten der Geschäftsführung zu informieren. In einer Organisationseinheit mit einem Wirkungsbereich, der sich auf mehr als ein Bundesland erstreckt, können die Sitzungen der Beiräte mehrerer Bundesländer gemeinsam abgehalten werden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40088253","since":"2007-10-01","amended_by":"BGBl. I Nr. 35/2007"} -->
+<!-- {"label":"§ 17","id":"NOR40163059","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
 
 **Bedienstete**
 § 17. (1) Die Geschäfte der Urlaubs- und Abfertigungskasse werden unbeschadet der einzelnen Sachbereiche unter der Leitung der Direktion von Bediensteten besorgt, die dem Vorstand in dienstrechtlicher Hinsicht unterstehen. Die Direktoren werden auf Vorschlag des Vorstandes nach Anhörung des Kontrollausschusses durch den Ausschuss bestellt.
@@ -501,7 +501,7 @@ zu fördern.
 (4) Die Urlaubs- und Abfertigungskasse hat der Betrieblichen Vorsorgekasse nach § 33b von den eingehobenen Zuschlägen nach Abs. 3 binnen zwei Wochen nach deren Fälligkeit die Abfertigungsbeiträge zu überweisen.
 
 ## § 21a
-<!-- {"label":"§ 21a","id":"NOR40153935","since":"2014-01-01","amended_by":"BGBl. I Nr. 137/2013"} -->
+<!-- {"label":"§ 21a","id":"NOR40153942","since":"2015-01-01","amended_by":"BGBl. I Nr. 137/2013"} -->
 
 **Zuschlagsentrichtung**
 § 21a. (1) Der Arbeitgeber hat für jeden Arbeitnehmer die gemäß § 21 festgesetzten Zuschläge nach Maßgabe der Abs. 2 bis 8 zu entrichten.
@@ -564,7 +564,7 @@ erhöhte kollektivvertragliche Stundenlohn zu Grunde zu legen, der sich für den
 (3) Bei der Überlassung von Arbeitskräften im Sinne des § 3 AÜG zur Verrichtung von Bauleistungen im Sinne des § 19 UStG 1994 hat der Beschäftiger der Urlaubs- und Abfertigungskasse auf Verlangen Auskünfte über die Identität der überlassenen Arbeitnehmer, der von diesen im Rahmen der Überlassung ausgeübten Tätigkeit und über den Überlasserbetrieb zu erteilen. Die erteilten Auskünfte haben jedenfalls die vollständige Angabe von Vor- und Zunamen, der Sozialversicherungsnummer und des Sozialversicherungsträgers des überlassenen Arbeitnehmers zu umfassen und die im Beschäftigerbetrieb ausgeübte Tätigkeit zu beschreiben. Auf Verlangen der Urlaubs- und Abfertigungskasse sind die erteilten Auskünfte durch Unterlagen, wie beispielsweise Überlassungsverträge und (Teil)Rechnungen zu belegen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40144375","since":"2013-01-01","amended_by":"BGBl. I Nr. 117/2012"} -->
+<!-- {"label":"§ 24","id":"NOR40166371","since":"2015-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **Arbeitnehmerinformation**
 § 24. Die Urlaubs- und Abfertigungskasse hat jeden Arbeitnehmer insbesondere über folgende Punkte vierteljährlich zu informieren:
@@ -647,7 +647,7 @@ erhöhte kollektivvertragliche Stundenlohn zu Grunde zu legen, der sich für den
 (2) Barauslagen, die der ersuchten Stelle aus der Hilfeleistung erwachsen, mit Ausnahme von Portokosten, sind von der ersuchenden Stelle zu erstatten.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40163639","since":"2014-07-01","amended_by":"BGBl. I Nr. 68/2014"} -->
+<!-- {"label":"§ 31","id":"NOR40166372","since":"2015-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **Zusammenarbeit**
 § 31. (1) Die zuständigen Krankenversicherungsträger sind verpflichtet, der Urlaubs- und Abfertigungskasse zum Zweck der Erbringung von Leistungen, der Feststellung der Zuschlagspflicht und der Einbringung von Zuschlägen folgende Daten im Wege des Hauptverbandes der österreichischen Sozialversicherungsträger (§ 31 Abs. 4 Z 3 lit. b ASVG) zu übermitteln: Namen des Beschäftigten, Geburtsdatum, Sozialversicherungsnummer, Art der Beschäftigung (Beschäftigung als Arbeiter oder Angestellter bzw. Lehrling oder geringfügig beschäftigt als Arbeiter oder Angestellter oder Beschäftigung als freier Dienstnehmer), bei den Krankenversicherungsträgern gemeldete Versicherungszeiten, Bezeichnung des Dienstgebers und dessen Wirtschaftsklassenzuordnung sowie Zeitpunkt der Anmeldung und der Abmeldung des Beschäftigten. Die Urlaubs- und Abfertigungskasse ist in diesem Zusammenhang berechtigt, die Übermittlung dieser Daten nicht nur bezogen auf einen oder mehrere bestimmte Arbeitnehmer zu verlangen, sondern auch bezogen auf einen Dienstgeber dahingehend, dass sämtliche von diesem Dienstgeber gemeldeten Beschäftigten und deren Daten im Sinne des ersten Satzes abgefragt werden können.
@@ -666,7 +666,7 @@ erhöhte kollektivvertragliche Stundenlohn zu Grunde zu legen, der sich für den
 (2) Zum Zweck der Kontrolle von Baustellen sind die Abgabenbehörden des Bundes und die Krankenversicherungsträger berechtigt, in die Baustellendatenbank auf automationsunterstütztem Weg Einsicht zu nehmen. Diese Einsichtsberechtigung kommt auch der Allgemeinen Unfallversicherungsanstalt zum Zwecke der Prävention von Arbeitsunfällen zu.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40144380","since":"2013-01-01","amended_by":"BGBl. I Nr. 117/2012"} -->
+<!-- {"label":"§ 32","id":"NOR40166373","since":"2015-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **Strafbestimmungen**
 § 32. (1) Wer
@@ -717,7 +717,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (2) Der Betrieblichen Vorsorgekasse nach § 33b können auch andere Arbeitgeber bzw. die in Abs. 1 genannten Arbeitgeber bezüglich anderer Arbeitnehmergruppen beitreten, wobei die entsprechenden Bestimmungen des BMSVG anzuwenden sind.
 
 ## § 33d
-<!-- {"label":"§ 33d","id":"NOR40108450","since":"2009-08-01","amended_by":"BGBl. I Nr. 70/2009"} -->
+<!-- {"label":"§ 33d","id":"NOR40166374","since":"2015-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **Abschnitt VIb**
 **Sonderbestimmungen für den Urlaub bei Entsendung**
@@ -735,11 +735,11 @@ nach Österreich entsandt werden.
 § 33e. Ein Arbeitnehmer gemäß § 33d hat unbeschadet des auf das Arbeitsverhältnis anzuwendenden Rechts für die Dauer der Entsendung nach Österreich zwingend Anspruch auf bezahlten Urlaub nach Abschnitt II.
 
 ## § 33f
-<!-- {"label":"§ 33f","id":"NOR40108451","since":"2009-08-01","amended_by":"BGBl. I Nr. 70/2009"} -->
+<!-- {"label":"§ 33f","id":"NOR40153948","since":"2015-01-01","amended_by":"BGBl. I Nr. 137/2013"} -->
 
 **Urlaubsentgelt**
 § 33f. (1) Der Arbeitnehmer hat während des Urlaubs Anspruch auf das Urlaubsentgelt (Urlaubsgeld zuzüglich Urlaubszuschuss). Die Bestimmungen des Abschnittes II sind anzuwenden, soweit im Folgenden nichts anderes bestimmt ist.
-(2) Der Anspruch entsteht im Ausmaß jener Anwartschaften, für die der Arbeitgeber die gemäß § 21 festgesetzten Zuschläge entrichtet. Dieser Anspruch richtet sich gegen die Urlaubs- und Abfertigungskasse.
+(2) Der Anspruch entsteht im Ausmaß jener Anwartschaften, für die der Arbeitgeber die gemäß § 21 festgesetzten Zuschläge entrichtet. Dieser Anspruch richtet sich gegen die Urlaubs- und Abfertigungskasse. Der Anspruch verfällt, wenn der Arbeitnehmer den Urlaub nicht bis zum 31. März des drittfolgenden Jahres nach dem Kalenderjahr, in dem der Urlaubsanspruch entstanden ist, verbraucht hat.
 (3) Im Falle des Urlaubsverbrauchs während der Entsendung hat der Arbeitnehmer unter Nachweis der Urlaubsvereinbarung den Anspruch nach Abs. 2 bei der Urlaubs- und Abfertigungskasse geltend zu machen. Der Arbeitgeber kann unter Nachweis der Urlaubsvereinbarung den Anspruch nach Abs. 2 für den Arbeitnehmer bei der Urlaubs- und Abfertigungskasse geltend machen. Dabei ist der Arbeitgeber verpflichtet, der Urlaubs- und Abfertigungskasse die für die korrekte Abrechnung des Urlaubsentgeltes notwendigen Informationen zu übermitteln. Das Urlaubsentgelt ist dem Arbeitnehmer direkt auszuzahlen. Dies gilt auch für den Fall des Urlaubsverbrauches durch den Arbeitnehmer innerhalb von sechs Monaten nach Beendigung der Entsendung, sofern das Arbeitsverhältnis mit dem entsendenden Arbeitgeber noch aufrecht ist.
 (4) Wird kein Urlaub nach Abs. 3 in Anspruch genommen, so hat der Arbeitnehmer Anspruch auf Abfindung im Ausmaß der bereits erworbenen Anwartschaften, wenn er seit mindestens sechs Monaten in keinem Arbeitsverhältnis mehr steht, auf das dieses Bundesgesetz Anwendung findet. Der Anspruch richtet sich gegen die Urlaubs- und Abfertigungskasse und ist vom Arbeitnehmer geltend zu machen. Wird der Arbeitnehmer vor Fälligkeit des Anspruchs auf Abfindung neuerlich nach Österreich entsendet oder geht er sonst ein Arbeitsverhältnis nach diesem Bundesgesetz ein, so werden die Ansprüche auf Urlaubsentgelt gegenüber der Urlaubs- und Abfertigungskasse zusammengerechnet.
 (5) Für die Geltendmachung eines Anspruchs auf Urlaubsentgelt sind die Ansprüche begründenden Umstände (Vorliegen eines diesem Bundesgesetz unterliegenden Arbeitsverhältnisses, Dauer der Beschäftigung in Österreich) nachzuweisen. Wird das Urlaubsentgelt für einen sechswöchigen Urlaub geltend gemacht, so sind auch die diesen Höheranspruch begründenden Beschäftigungszeiten, auch wenn sie im Ausland erbracht worden sind, nachzuweisen.
@@ -749,7 +749,7 @@ nach Österreich entsandt werden.
 - 3. Anzahl der damit finanzierten Urlaubstage.
 
 ## § 33g
-<!-- {"label":"§ 33g","id":"NOR40130024","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2011"} -->
+<!-- {"label":"§ 33g","id":"NOR40166375","since":"2015-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **Meldepflicht**
 § 33g. (1) Ein Arbeitgeber, der Arbeitnehmer im Sinne des § 33d beschäftigt, unterliegt der Meldepflicht gegenüber der Urlaubs- und Abfertigungskasse nach § 22. Die Erstmeldung gemäß § 22 Abs. 1 hat zu umfassen:
