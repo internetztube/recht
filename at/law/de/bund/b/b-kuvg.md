@@ -334,12 +334,12 @@ Ab 1.1.2015 beträgt die Höchstbeitragsgrundlage 4 650,00 € vgl. BGBl. II Nr.
 (3) Weist der Versicherte/die Versicherte für die geringfügige Tätigkeit bis zum 30. Juni des Kalenderjahres, das dem Jahr der Beitragsgrundlagenbildung gemäß den Abs. 1 und 2 folgt, die tatsächlichen allgemeinen monatlichen Beitragsgrundlagen für die einzelnen Kalendermonate nach, so sind diese für die Feststellung der Vollversicherungspflicht und für die Bemessung der Beiträge maßgeblich.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40161885","since":"2014-01-01","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 20","id":"NOR40165651","since":"2015-01-01","amended_by":"BGBl. II Nr. 288/2014"} -->
 
 **Allgemeine Beiträge**
 § 20. (1) Als allgemeiner Beitrag sind, sofern sich nicht aus Abs. 2 etwas anderes ergibt, 6,72 % der Beitragsgrundlage (§ 19) zu leisten.
 (2) Versicherte gemäß § 1 Abs. 1 Z 7, 12 und 14 lit. b haben zusätzlich 0,8 % der Beitragsgrundlage (Abs. 1) als Beitrag zu leisten.
-(3) Der monatliche Beitrag für Selbstversicherte nach § 7a beträgt hinsichtlich der Krankenversicherung 15,81 €; die §§ 20a und 20c sind nicht anzuwenden. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachte Betrag.
+(3) Der monatliche Beitrag für Selbstversicherte nach § 7a beträgt hinsichtlich der Krankenversicherung 16,24 €; die §§ 20a und 20c sind nicht anzuwenden. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachte Betrag.
 
 ## § 20a
 <!-- {"label":"§ 20a","id":"NOR12095483","since":"1992-01-01"} -->
@@ -612,7 +612,7 @@ Vergütung für die Mitwirkung an fremden Aufgaben gemäß § 82.
 (2) Im Falle des Abs. 1 gebühren den im Inland wohnenden bedürftigen Angehörigen des Versicherten, wenn ihr Unterhalt mangels anderweitiger Versorgung vorwiegend von diesem bestritten wurde und nicht ihre Beteiligung an der in Abs. 1 bezeichneten gerichtlich strafbaren Handlung durch rechtskräftiges Strafurteil festgestellt ist, bei Zutreffen der übrigen Voraussetzungen die Hinterbliebenenrenten; es ist hiebei anzunehmen, daß der Tod des Versehrten als Folge eines Dienstunfalles eingetreten sei, doch dürfen diese Hinterbliebenenrenten bei Lebzeiten des Versehrten zeitlich und der Höhe nach das Ausmaß der verwirkten Leistungen nicht übersteigen. Die Leistungsansprüche der Hinterbliebenen nach dem Ableben des Versehrten werden hiedurch nicht berührt.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40120569","since":"2010-09-01","amended_by":"BGBl. I Nr. 64/2010"} -->
+<!-- {"label":"§ 35","id":"NOR40167914","since":"2015-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Ruhen der Leistungsansprüche bei Haft und Auslandsaufenthalt**
 § 35. (1) Die Leistungsansprüche ruhen, solange der Anspruchsberechtigte eine Freiheitsstrafe verbüßt oder in den Fällen der §§ 21 Abs. 2, 22 und 23 des Strafgesetzbuches in einer der dort genannten Anstalten angehalten wird. Für die Dauer der Untersuchungshaft ruhen die Leistungsansprüche in der Krankenversicherung. Geldleistungen ruhen überdies, solange sich der Anspruchsberechtigte im Ausland aufhält.
