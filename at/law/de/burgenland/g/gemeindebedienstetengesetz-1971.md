@@ -13,7 +13,7 @@ language_status: "official"
 # Gemeindebedienstetengesetz 1971
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40008392","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
+<!-- {"label":"§ 1","id":"LBG40017489","since":"2015-01-01","amended_by":"LGBl. Nr. 49/2015"} -->
 
 **I. Teil**
 **Gemeindebeamtinnen und Gemeindebeamte**
@@ -41,7 +41,7 @@ Die Gemeinden und Gemeindeverbände (III. Teil) haben ihre in diesem Gesetz gere
 (3) § 35a des Landesbeamten-Besoldungsrechtsgesetzes 2001 - LBBG 2001, LGBl. Nr. 67, ist auf Gemeindebeamtinnen und Gemeindebeamte, sowie auf Beamtinnen und Beamte von Gemeindeverbänden mit der Maßgabe anzuwenden, dass zur Erteilung einer Pensionskassenzusage und zum Abschluss einer Vereinbarung im Sinne des § 3 Abs. 2 des Betriebspensionsgesetzes - BPG, BGBl. Nr. 282/1990, der jeweilige Dienstgeber berechtigt aber nicht verpflichtet ist und dass eine solche Vereinbarung mit dem Zentralausschuss, soweit ein solcher nicht eingerichtet ist, dem Personalvertreterausschuss oder der Vertrauensperson, oder, soweit eine Personalvertretung nicht besteht, mit der Beamtin oder dem Beamten abzuschließen ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40008886","since":"2009-01-01","amended_by":"LGBl. Nr. 88/2008"} -->
+<!-- {"label":"§ 4","id":"LBG40017492","since":"2015-01-01","amended_by":"LGBl. Nr. 49/2015"} -->
 
 **§ 4**
 **Anstellungserfordernisse**
@@ -58,33 +58,22 @@ Die Gemeinden und Gemeindeverbände (III. Teil) haben ihre in diesem Gesetz gere
 (3) Zur Leiterin oder zum Leiter eines Gemeindeamtes (§ 47 Abs. 1 der Bgld. GemO 2003) oder des Amtes eines Gemeindeverbandes kann nur bestellt werden, wer die Gemeindeverwaltungsdienstprüfung (3. Abschnitt) mit Erfolg abgelegt hat.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40008395","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
+<!-- {"label":"§ 5","id":"LBG40016544","since":"2015-01-01","amended_by":"LGBl. Nr. 43/2014"} -->
 
 **§ 5**
-**Dienstpostenplan**
-(1) Der Gemeinderat hat einen besonderen Dienstpostenplan für Gemeindebeamtinnen und Gemeindebeamte zu erstellen; in diesem ist unter Bedachtnahme auf den Umfang der Gemeindegeschäfte und die Zahl der Gemeindebediensteten die Zahl der erforderlichen Gemeindebeamtinnen oder Gemeindebeamten und deren dienstrechtliche Stellung festzusetzen. In dem Dienstpostenplan ist mindestens ein Dienstposten für eine Leiterin oder einen Leiter des Gemeindeamtes vorzusehen.
-(2) Hinsichtlich der Erstellung der Dienstpostenpläne für die Gemeindeverbände gilt Abs. 1 sinngemäß.
+(Anm.: entfallen mit LGBl. Nr. 43/2014)
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40008396","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
+<!-- {"label":"§ 6","id":"LBG40016545","since":"2015-01-01","amended_by":"LGBl. Nr. 43/2014"} -->
 
 **§ 6**
-**Vakanz der Gemeindebeamtinnen- oder Gemeindebeamtenstelle, Stellenausschreibung**
-(1) Wird die Stelle einer Gemeindebeamtin oder eines Gemeindebeamten frei, hat die Gemeinde (der Gemeindeverband) die Stelle unverzüglich im Landesamtsblatt derart auszuschreiben, daß den Bewerberinnen und Bewerbern für die an den Gemeinderat (Gemeindeverbandsausschuß) zu richtenden Gesuche eine Frist von mindestens sechs Wochen nach Erscheinen des Landesamtsblattes offensteht.
-(2) Das Gesuch ist mit der Geburtsurkunde, dem Staatsbürgerschaftsnachweis und mit dem Nachweis der Erfüllung des in § 4 Abs. 1 lit. e genannten Anstellungserfordernisses zu belegen. Dem Gesuche ist überdies ein amtsärztliches Zeugnis über den Gesundheitszustand der Bewerberin oder des Bewerbers anzuschließen.
-(3) Jede freie Stelle einer Gemeindebeamtin oder eines Gemeindebeamten ist nach Maßgabe entsprechender Dienstpostenpläne (§ 5) ohne Verzug, spätestens jedoch binnen drei Monaten, zu besetzen.
-(4) Die Bürgermeisterin oder der Bürgermeister (Obfrau oder Obmann des Gemeindeverbandsausschusses) hat über die erfolgte Anstellung einer Gemeindebeamtin oder eines Gemeindebeamten unter Vorlage des Gemeinderatsbeschlusses (Beschlusses des Gemeindeverbandsausschusses), des Bewerbungsgesuches und sämtlicher Beilagen unverzüglich der Landesregierung zu berichten.
+(Anm.: entfallen mit LGBl. Nr. 43/2014)
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40008397","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
+<!-- {"label":"§ 7","id":"LBG40016546","since":"2015-01-01","amended_by":"LGBl. Nr. 43/2014"} -->
 
 **§ 7**
-**Angelobung**
-(1) Die Gemeindebeamtin oder der Gemeindebeamte ist vor Antritt seines Amtes von der Bürgermeisterin oder vom Bürgermeister (Obfrau oder Obmann des Gemeindeverbandsausschusses) mit folgender Gelöbnisformel anzugeloben:
-“Ich gelobe, daß ich die Gesetze der Republik Österreich und des Bundeslandes Burgenland befolgen und alle mit meinem Amte verbundenen Pflichten treu und gewissenhaft erfüllen werde.”
-Die Gemeindebeamtin oder der Gemeindebeamte antwortet unter Leistung eines Handschlages:
-“Ich gelobe.”
-(2) Ein Gelöbnis unter Bedingungen oder mit Zusätzen gilt als verweigert; die Beifügung einer religiösen Eidesformel ist zulässig.
+(Anm.: entfallen mit LGBl. Nr. 43/2014)
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG40008398","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
@@ -123,96 +112,71 @@ Gemeindeoberamtsrätin statt Gemeindeoberamtsrat
 Leiterin des Gemeindeamtes statt Leiter des Gemeindeamtes.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40008401","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
+<!-- {"label":"§ 11","id":"LBG40016547","since":"2015-01-01","amended_by":"LGBl. Nr. 43/2014"} -->
 
 **3. Abschnitt**
-**Gemeindeverwaltungsdienstprüfung**
+**Ausbildung der Gemeindebeamtinnen und Gemeindebeamte**
 **§ 11**
-**Prüfungskommission**
-Die Prüfungskommission für die Gemeindeverwaltungsdienstprüfung wird beim Amt der Landesregierung errichtet. Sie besteht aus einer oder einem rechtskundigen Vorsitzenden oder deren oder dessen rechtskundigen Stellvertreterin oder Stellvertreter und vier weiteren Mitgliedern (Ersatzmitgliedern), die von der Landesregierung auf die Dauer von fünf Jahren bestellt werden. Die oder der Vorsitzende, deren oder dessen Stellvertreterin oder Stellvertreter und zwei Mitglieder (Ersatzmitglieder) sind dem Stand der Landesbeamtinnen und Landesbeamten, die anderen zwei Mitglieder (Ersatzmitglieder) dem Stand der Gemeindebeamtinnen und Gemeindebeamten zu entnehmen. Ein Mitglied muß mindestens vier Jahre als Standesbeamtin oder Standesbeamter in einer Gemeinde des Burgenlandes tätig gewesen sein.
+**Grundausbildung**
+(1) Die dienstliche Ausbildung der Gemeindebeamtinnen und Gemeindebeamten richtet sich nach den sinngemäß anzuwendenden Bestimmungen des 4. Abschnittes des 1. Hauptstückes des Landesbeamten-Dienstrechtsgesetzes 1997 - LBDG 1997, LGBl. Nr. 17/1998, nach Maßgabe der Abs. 2 bis 5 und des § 12.
+(2) Die Gemeindebeamtinnen und -beamten sind verpflichtet, innerhalb von vier Jahren nach Beginn des Dienstverhältnisses eine Grundausbildung zu absolvieren.
+(3) Die Grundausbildung ist durch Verordnung der Landesregierung zu regeln. In dieser Verordnung ist bei der Festlegung der Gegenstände des Ausbildungslehrganges und der Prüfungsgegenstände auf die von der Gemeinde zu vollziehenden Rechtsvorschriften besonders Bedacht zu nehmen. Vor Erlassung dieser Verordnung sind die Interessensvertretungen der Gemeinden und der Gemeindebediensteten zu hören.
+(4) Der Dienstgeber hat dafür zu sorgen, dass den Gemeindebeamtinnen und -beamten die Grundausbildung so rechtzeitig vermittelt wird, dass sie die Dienstprüfung innerhalb der gesetzlichen oder vertraglichen Frist ablegen können.
+(5) Die Frist zur Absolvierung der Grundausbildung nach Abs. 2 verlängert sich um
+- 1. höchstens drei Jahre
+  - a) um Zeiten eines Beschäftigungsverbots nach den §§ 3 bis 5 des Mutterschutzgesetzes 1979 - MSchG oder nach den §§ 4 bis 7 des Burgenländischen Mutterschutz- und Väter-Karenzgesetzes - Bgld. MVKG, LGBl. Nr. 16/2005, und einer Karenz nach dem Bgld. MVKG,
+  - b) beim Zusammentreffen von Zeiten nach lit. a mit Zeiten nach Z 2, wobei Zeiten nach Z 2 bis zu zwei Jahren berücksichtigt werden dürfen;
+- 2. höchstens zwei Jahre
+  - a) um Zeiten der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes,
+  - b) um Zeiten eines Karenzurlaubs nach § 92 LBDG 1997, der zur Ausbildung der Gemeindebeamtinnen und -beamten für ihre dienstliche Verwendung gewährt worden ist.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40015849","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 12","id":"LBG40016548","since":"2015-01-01","amended_by":"LGBl. Nr. 43/2014"} -->
 
 **§ 12**
-**Zulassung zur Gemeindeverwaltungsdienstprüfung**
-(1) Gemeindebeamtinnen und Gemeindebeamte sind zur Ablegung der Gemeindeverwaltungsdienstprüfung zuzulassen, wenn sie den Besuch eines geeigneten Prüfungsvorbereitungskurses nachweisen. Als geeignet gilt ein Kurs, wenn er die Vermittlung von Kenntnissen und Fähigkeiten im Sinne des § 13 zum Ziel hat.
-(2) Die Zulassung zur Prüfung ist im Dienstwege bei der Prüfungskommission schriftlich zu beantragen. Die Bürgermeisterin oder der Bürgermeister (Obfrau oder Obmann des Gemeindeverbandsausschusses) hat den Antrag auf Zulassung zur Prüfung unverzüglich an die Prüfungskommission weiterzuleiten.
-(3) Über die Zulassung zur Prüfung hat die oder der Vorsitzende der Prüfungskommission mit Bescheid zu entscheiden.
+**Gemeindeverwaltungsdienstprüfung**
+(1) Die Gemeindebeamtinnen und Gemeindebeamten haben die Gemeindeverwaltungsdienstprüfung vor der beim Amt der Landesregierung eingerichteten Prüfungskommission für die Gemeindeverwaltungsdienstprüfung abzulegen.
+(2) Die Prüfungskommission besteht aus einer oder einem rechtskundigen Vorsitzenden oder einer rechtskundigen Stellvertreterin oder einem rechtskundigen Stellvertreter und drei weiteren Mitgliedern, die von der Landesregierung auf die Dauer von fünf Jahren zu bestellen sind. Für jedes Mitglied ist in derselben Weise und für dieselbe Dauer ein Ersatzmitglied für den Fall der Verhinderung zu bestellen. Die oder der Vorsitzende, deren oder dessen Stellvertreterin oder Stellvertreter und ein Mitglied sind dem Stand der Landesbediensteten, die zwei anderen Mitglieder dem Stand der Gemeindebediensteten zu entnehmen. Ein Mitglied muss mindestens vier Jahre als Standesbeamtin oder Standesbeamter in einer Gemeinde des Burgenlandes tätig gewesen sein.
+(3) Bei Stimmengleichheit der von der Prüfungskommission gefassten Beschlüsse gilt jene Meinung als angenommen, für die die oder der Vorsitzende gestimmt hat..
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"LBG40010132","since":"1999-04-01","amended_by":"LGBl. Nr. 46/1999"} -->
+<!-- {"label":"§ 12a","id":"LBG40016549","since":"2015-01-01","amended_by":"LGBl. Nr. 43/2014"} -->
 
 **§ 12a**
-**Prüfungsverfahren**
-(1) Die Gemeindeverwaltungsdienstprüfung ist schriftlich und mündlich abzulegen und gliedert sich in drei Abschnitte. Der erste Abschnitt der Prüfung ist vor dem zweiten Abschnitt abzulegen.
-(2) Im übrigen ist § 34 Abs. 1 bis 3 LBDG 1997 sinngemäß anzuwenden.
+(Anm.: entfallen mit LGBl. Nr. 43/2014)
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40008403","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
+<!-- {"label":"§ 13","id":"LBG40016550","since":"2015-01-01","amended_by":"LGBl. Nr. 43/2014"} -->
 
 **§ 13**
-**Prüfungsgegenstände**
-(1) Im ersten Abschnitt der schriftlichen Prüfung hat die Beamtin oder der Beamte nachzuweisen, daß sie oder er in der Lage ist, auf Grund von zur Verfügung gestellten Unterlagen Erledigungen sowohl im behördlichen Bereich als auch im Bereich der Privatwirtschaftsverwaltung der Gemeinde zu entwerfen.
-(2) Der erste Abschnitt der mündlichen Prüfung umfaßt folgende Gegenstände:
-- 1. Bundes- und Landesverfassung,
-- 2. Behördenorganisation,
-- 3. Verwaltungsverfahrensrecht,
-- 4. Dienstrecht der Gemeindebediensteten,
-- 5. Gemeinderecht,
-- 6. Wahl- und Bürgerrechte,
-- 7. Raumordnungs- und Baurecht,
-- 8. Polizei- und Feuerwehrrecht,
-- 9. Grundzüge des Umweltrechtes, insbesondere Gewerberecht, Wasser- und Entsorgungsrecht, Naturschutzrecht,
-- 10. Grundzüge des Agrarrechtes, insbesondere Jagd- und Fischereirecht, Wein- und Weinbaurecht, Forstrecht, Grundverkehrsrecht und Bodenreform, Feldschutzrecht, Veterinärrecht,
-- 11. Grundzüge des Gesundheits- und Sozialrechtes, insbesondere Krankenanstaltenrecht, Leichen- und Bestattungswesen, Sozial- und Behindertenhilfe.
-(3) Im zweiten Abschnitt der schriftlichen Prüfung hat die Beamtin oder der Beamte nachzuweisen, daß er in der Lage ist, auf Grund beigestellter Unterlagen die im Rahmen der Haushaltsführung der Gemeinde anfallenden Aufgaben zu erfüllen.
-(4) Der zweite Abschnitt der mündlichen Prüfung umfaßt folgende Gegenstände:
-- 1. Finanzverfassung und Finanzausgleich,
-- 2. Materielles Abgabenrecht und Abgabeverfahren,
-- 3. Haushaltsrecht, insbesonders Voranschlag und Rechnungsabschluß, Gebarungskontrollen und Vergaberichtlinien,
-- 4. Kassen- und Rechnungswesen.
-(5) Im dritten Abschnitt der schriftlichen Prüfung hat die Beamtin oder der Beamte nachzuweisen, daß er in der Lage ist, die Aufgaben der Personenstandsbehörde und der Staatsbürgerschaftsevidenz zu besorgen.
-(6) Der dritte Abschnitt der mündlichen Prüfung umfaßt folgende Gegenstände:
-- 1. Personenstandsrecht, insbesondere Führung der Personenstandsbücher, Ausstellung von Urkunden aus den Personenstandsbüchern, Altmatrikenvorschriften und Verfahrensrecht,
-- 2. Personenrecht, Familienrecht (Ehe- und Kindschaftsrecht), Vormundschafts- und Pflegeschaftsrecht sowie die Bestimmungen über die Sachwalterschaft,
-- 3. Namensrecht,
-- 4. Einschlägige Bestimmungen des internationalen Privatrechtes einschließlich der Behandlung ausländischer Entscheidungen in Eheangelegenheiten,
-- 5. Staatsbürgerschaftsrecht und Führung der Staatsbürgerschaftsevidenz,
-- 6. Gebühren- und Abgabenrecht auf dem Gebiet des Personenstands- und Staatsbürgerschaftsrechts.
+**Ständige Fortbildung**
+(1) Gemeindebeamtinnen und Gemeindebeamte sollen aus eigenem Bemühen ihre Kenntnisse und Fähigkeiten fortwährend erweitern und vertiefen und jene Fortbildungsveranstaltungen besuchen, die sie in die Lage versetzen, ihre dienstlichen Aufgaben besser und erfolgreicher zu erfüllen.
+(2) Die Gemeinde kann - wenn es die dienstlichen Interessen erfordern - verlangen, dass Gemeindebeamtinnen und Gemeindebeamte während der Dienstzeit an Fortbildungs- und Lehrveranstaltungen, in denen die für die Wahrnehmung ihrer dienstlichen Aufgaben erforderlichen Kenntnisse und Fähigkeiten vermittelt, ergänzt und erweitert werden, teilnehmen und diese Veranstaltungen erforderlichenfalls auch mit einer Prüfung abschließen. Die Gemeindebeamtinnen oder Gemeindebeamten sind verpflichtet, einem derartigen Verlangen zu entsprechen.
+(3) Sofern dem nicht wichtige dienstliche Interessen entgegenstehen, ist seitens der Gemeinde sicherzustellen, dass Gemeindebedienstete des Entlohnungsschemas I an mindestens drei Fortbildungsveranstaltungen pro Jahr teilnehmen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40008404","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
+<!-- {"label":"§ 14","id":"LBG40016551","since":"2015-01-01","amended_by":"LGBl. Nr. 43/2014"} -->
 
 **§ 14**
-**Schriftliche Prüfung**
-(1) Die Themen der schriftlichen Prüfung sind von dem Mitglied der Prüfungskommission, das für die Prüfung des betreffenden Gegenstandes bestimmt ist, im Einvernehmen mit der oder dem Vorsitzenden der Prüfungskommission oder deren oder dessen Stellvertreterin oder Stellvertreter zu bestimmen, wobei gleichzeitig die für die Behandlung der Themen notwendigen Behelfe festzulegen sind. Die Benützung anderer Behelfe als Gesetzestexte ist unzulässig. Für die Bearbeitung der Themen muß der Beamtin oder dem Beamten ein Zeitraum von mindestens sechs Stunden zur Verfügung stehen.
-(2) Die schriftliche Prüfung ist unter Aufsicht abzuhalten. Die aufsichtsführende Beamtin oder der aufsichtsführende Beamte ist von der oder dem Vorsitzenden der Prüfungskommission zu bestimmen. Der Zeitpunkt der Übernahme der Prüfungsaufgabe und der Abgabe der Prüfungsarbeit ist in dem Prüfungsakt zu vermerken.
+(Anm.: entfallen mit LGBl. Nr. 43/2014)
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40008405","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
+<!-- {"label":"§ 15","id":"LBG40016552","since":"2015-01-01","amended_by":"LGBl. Nr. 43/2014"} -->
 
 **§ 15**
-**Mündliche Prüfung**
-Bei der mündlichen Prüfung ist die Beamtin oder der Beamte aus den einzelnen Gegenständen von den von der oder dem Vorsitzenden der Prüfungskommission hiefür bestimmten Kommissionsmitgliedern zu prüfen. Die oder der Vorsitzende der Prüfungskommission ist berechtigt, Fragen aus allen Prüfungsgegenständen zu stellen.
+(Anm.: entfallen mit LGBl. Nr. 43/2014)
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40008416","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
+<!-- {"label":"§ 16","id":"LBG40016553","since":"2015-01-01","amended_by":"LGBl. Nr. 43/2014"} -->
 
 **§ 16**
-**Ergebnis der Gemeindeverwaltungsdienstprüfung**
-(1) Über das Ergebnis eines jeden Abschnittes der Gemeindeverwaltungsdienstprüfung hat die Prüfungskommission in geheimer Beratung mit Stimmenmehrheit zu beschließen. Die oder der Vorsitzende der Prüfungskommission hat seine Stimme zuletzt abzugeben.
-(2) Hat die Mehrheit der Mitglieder der Prüfungskommission die Überzeugung gewonnen, daß die Beamtin oder der Beamte über die erforderlichen Kenntnisse und Fähigkeiten im jeweiligen Prüfungsabschnitt verfügt, so ist die Prüfung über diesen Prüfungsabschnitt bestanden.
-(3) Hat nicht die Mehrheit der Mitglieder der Prüfungskommission ausreichende Beherrschung des Prüfungsstoffes im jeweiligen Prüfungsabschnitt durch die Beamtin oder den Beamten festgestellt, so hat diese oder dieser die Prüfung nicht bestanden. In diesem Falle kann die Prüfung über diesen Prüfungsabschnitt frühestens nach drei Monaten wiederholt werden. Eine mehr als zweimalige Wiederholung jedes Prüfungsabschnittes ist unzulässig.
-(4) Über die bestandene Gesamtprüfung ist der Beamtin oder dem Beamten ein Zeugnis auszustellen, in dem der Prüfungserfolg anzuführen und das von allen Mitgliedern der Prüfungskommission zu unterfertigen ist. Haben alle Mitglieder der Prüfungskommission die Überzeugung gewonnen, daß die Beamtin oder der Beamte die erforderlichen Kenntnisse und Fähigkeiten in dem Prüfungsabschnitt aufweist und ist die Mehrheit der Mitglieder der Prüfungskommission der Auffassung, daß der Prüfungserfolg in einzelnen Gegenständen als ausgezeichnet zu bewerten ist, so sind der Angabe des Prüfungserfolges die Worte “mit Auszeichnung aus ...” beizufügen.
-(5) Hat eine Beamtin oder ein Beamter die Prüfung nicht bestanden, so ist sie oder er von dem Beschluß der Prüfungskommission in Kenntnis zu setzen. Diese Mitteilung ist kein Bescheid.
+(Anm.: entfallen mit LGBl. Nr. 43/2014)
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"LBG40015850","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 16a","id":"LBG40016554","since":"2015-01-01","amended_by":"LGBl. Nr. 43/2014"} -->
 
 **§ 16a**
-**Anrechnung auf die Gemeindeverwaltungsdienstprüfung**
-Hat die Beamtin oder der Beamte bereits eine andere Dienstprüfung erfolgreich abgelegt, kann der Vorsitzende der Prüfungskommission auf Antrag der Beamtin oder des Beamten mit Bescheid bestimmen, daß sich die Prüfung nicht auf jene Gegenstände zu erstrecken hat, die für die bereits abgelegte Prüfung zumindest im gleichen Umfang vorgesehen sind wie in der nunmehrigen Prüfung.
+(Anm.: entfallen mit LGBl. Nr. 43/2014)
 
 ## § 17
 <!-- {"label":"§ 17","id":"LBG40015851","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
@@ -261,7 +225,7 @@ Die Landesregierung hat für die Disziplinarkommission aus dem Stande der rechts
 Die Strafe der Entlassung kann nur dann verhängt werden, wenn sich in der Disziplinarkommission fünf Mitglieder dafür aussprechen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG40008888","since":"2007-01-01","amended_by":"LGBl. Nr. 88/2008"} -->
+<!-- {"label":"§ 22","id":"LBG40016555","since":"2015-01-01","amended_by":"LGBl. Nr. 43/2014"} -->
 
 **5. Abschnitt**
 **Kostentragung**
@@ -269,10 +233,10 @@ Die Strafe der Entlassung kann nur dann verhängt werden, wenn sich in der Diszi
 **Aufwandsersatz des Landes**
 (1) Das Land hat, soferne in Abs. 2 nicht anderes bestimmt wird, den Gemeinden und Gemeindeverbänden den Aufwand zu ersetzen, der durch die Anwendung der für die Landesbeamtinnen und Landesbeamten geltenden pensionsrechtlichen Bestimmungen auf Gemeindebamtinnen und auf Gemeindebeamte und deren Hinterbliebene erwächst.
 (2) Absatz 1 findet auf den Mehraufwand, der durch die Beförderung einer Gemeindebeamtin oder eines Gemeindebeamten in die Dienstklasse VII erwächst, nur dann Anwendung, wenn
-- a) die Gemeindebeamtin oder der Gemeindebeamte Leiterin oder Leiter eines Gemeindeamtes oder des Amtes eines Gemeindeverbandes ist,
+- a) (Anm.: entfallen mit LGBl. Nr. 43/2014),
 - b) die Gemeindebeamtin oder der Gemeindebeamte eine für die Vorrückung in höhere Bezüge berücksichtigte Dienstzeit von mindestens 28 Jahren aufweist und
 - c) die Landesregierung unter Bedachtnahme auf die Fähigkeiten und Leistungen der Gemeindebeamtin oder des Gemeindebeamten und den Umfang der Gemeindegeschäfte die Übernahme dieses Mehraufwandes bewilligt.
-(3) Die Gemeinden und Gemeindeverbände haben dem Land zu dem nach Maßgabe der Abs. 1 und 2 zu tragenden Pensionsaufwand einen Beitrag in der Höhe des dreifachen Pensionsbeitrages, den die Gemeindebeamtin oder der Gemeindebeamte jeweils zu erbringen hat, zu leisten. In den Fällen, in denen Abs. 1 auf Gemeindebeamtinnen und auf Gemeindebeamte der Dienstklasse VII hinsichtlich des Mehraufwandes keine Anwendung findet (Abs. 2), haben die Gemeinden und Gemeindeverbände dem Land einen Beitrag zu leisten, der sich nach dem Pensionsbeitrag bemißt, den die Gemeindebeamtin oder der Gemeindebeamte zu entrichten hätte, wäre sie oder er nicht in die Dienstklasse VII befördert worden.
+(3) Die Gemeinden und Gemeindeverbände haben dem Land zu dem nach Maßgabe der Abs. 1 und 2 zu tragenden Pensionsaufwand einen Beitrag in der Höhe des dreifachen Pensionsbeitrages, den die Gemeindebeamtin oder der Gemeindebeamte jeweils zu erbringen hat, zu leisten.
 (4) Die Beiträge (Abs. 3) sind binnen eines Monates nach Fälligkeit der Bezüge dem Amt der Landesregierung zu überweisen. Rückstände können im Verwaltungswege eingebracht werden (§ 1 Abs. 1 Z 3 VVG).
 
 ## § 23
@@ -291,7 +255,7 @@ Die Strafe der Entlassung kann nur dann verhängt werden, wenn sich in der Diszi
 Neben dem nach Maßgabe des § 22 zu ersetzenden Aufwand haben die Gemeinden (Gemeindeverbände) den übrigen zur Erfüllung ihrer Aufgaben erforderlichen Aufwand, soweit gesetzlich nicht anderes bestimmt wird, selbst zu tragen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40008424","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
+<!-- {"label":"§ 25","id":"LBG40016556","since":"2015-01-01","amended_by":"LGBl. Nr. 43/2014"} -->
 
 **6. Abschnitt**
 **Behörden und deren Wirkungsbereich**
@@ -301,9 +265,10 @@ Neben dem nach Maßgabe des § 22 zu ersetzenden Aufwand haben die Gemeinden (Ge
 (2) Über Berufungen gegen Bescheide der Bürgermeisterin oder des Bürgermeisters, sowie über die nachstehend angeführten Dienstrechtsangelegenheiten hat, unbeschadet der Bestimmungen des Abs. 5, der Gemeinderat zu entscheiden und zu beschließen:
 - 1. Erlassung von Verordnungen
 - 2. Erstellung und Änderung des Dienstpostenplanes (§ 5)
-- 3. Anstellung einer Gemeindebeamtin oder eines Gemeindebeamten
+- 3. (Anm.: entfallen mit LGBl. Nr. 43/2014)
 - 4. Beförderung in eine höhere Dienstklasse
-- 5. Zuerkennung von Nebengebühren im Sinne des § 15 Gehaltsgesetz 1956, mit Ausnahme der Reisegebühren, des Fahrtkostenzuschusses und der Personalzulage
+- 5. Zuerkennung von Nebengebühren im Sinne des § 15 Gehaltsgesetz
+1956, mit Ausnahme der Reisegebühren, des Fahrtkostenzuschusses und der Personalzulage
 - 6. Zuerkennung von Geldzuwendungen, auf die kein Rechtsanspruch besteht
 - 7. Bewilligung eines Sonderurlaubes von mehr als zwei Wochen und eines Karenzurlaubes nach den Bestimmungen des Landesbeamten-Dienstrechtsgesetzes 1997
 - 8. Dienstrechtliche Maßnahmen, die für den Fall des Übertrittes oder der Versetzung in den Ruhestand den Anspruch auf höhere Pension bewirken
@@ -352,17 +317,17 @@ Gemeindeamtfrauen und Gemeindeamtmänner im Sinne des Landesgesetzes vom 4. Deze
 (Anm.: entfallen mit LGBl. Nr. 27/2008)
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40010178","since":"1980-07-01","amended_by":"LGBl. Nr. 25/1980"} -->
+<!-- {"label":"§ 31","id":"LBG40016557","since":"2015-01-01","amended_by":"LGBl. Nr. 43/2014"} -->
 
 **II. Teil**
 **Gemeindevertragsbedienstete**
 **§ 31**
 **Anwendungsbereich**
-(1) Dieser Teil des Gesetzes regelt die Rechtsverhältnisse der in einem privatrechtlichen Dienstverhältnis zu einer Gemeinde oder einem Gemeindeverband (III. Teil) stehenden Personen (Gemeindevertragsbedienstete).
+(1) Dieser Teil des Gesetzes regelt die Rechtsverhältnisse der in einem privatrechtlichen Dienstverhältnis zu einer Gemeinde oder einem Gemeindeverband (§ 46a Abs. 1) stehenden Personen (Gemeindevertragsbedienstete), soweit § 1 des Burgenländischen Gemeindebedienstetengesetzes 2014 - Bgld. GemBG 2014 und § 1 GemBÜG 2014 nicht anderes bestimmen.
 (2) Dieser Teil des Gesetzes findet auf Vertragsbedienstete der Freistädte Eisenstadt und Rust keine Anwendung.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40008429","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
+<!-- {"label":"§ 32","id":"LBG40017490","since":"2015-01-01","amended_by":"LGBl. Nr. 49/2015"} -->
 
 **§ 32**
 **Anwendung anderer landesgesetzlicher Vorschriften**
@@ -438,7 +403,7 @@ zu betragen.
 (4) Für die Haushaltsführung der Gemeindeverbände gelten sinngemäß die Bestimmungen des 4. Hauptstücks der Burenländischen Gemeindeordnung 2003; hiebei tritt an die Stelle des Gemeinderates der Gemeindeverbandsausschuß und an die Stelle der Bürgermeisterin oder des Bürgermeisters die Obfrau oder der Obmann des Gemeindeverbandsausschusses.
 
 ## § 38
-<!-- {"label":"§ 38","id":"LBG40008435","since":"2006-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
+<!-- {"label":"§ 38","id":"LBG40016564","since":"2015-01-01","amended_by":"LGBl. Nr. 43/2014"} -->
 
 **IV. Teil**
 **Bestimmungen für die Bediensteten der Freistädte Eisenstadt und Rust**
@@ -446,18 +411,18 @@ zu betragen.
 **Allgemeine Bestimmungen**
 **§ 38**
 **Beamtinnen und Beamte**
-(1) Auf die in einem öffentlich-rechtlichen (pragmatischen) Dienstverhältnis zur Freistadt Eisenstadt und zur Freistadt Rust stehenden Beamtinnen und Beamten sind, soweit im folgenden nicht anderes bestimmt wird, die für das Dienstrecht, einschließlich des Besoldungs- und Pensionsrechtes der Landesbeamtinnen und Landesbeamten maßgebenden Gesetze in der jeweils geltenden Fassung sinngemäß anzuwenden.
+(1) Auf die in einem öffentlich-rechtlichen Dienstverhältnis zur Freistadt Eisenstadt und zur Freistadt Rust stehenden Personen sind, soweit im Folgenden und in den §§ 1 und 5 GemBÜG 2014 nicht anderes bestimmt wird, die für das Dienst-, Besoldungs- und Pensionsrecht der öffentlich-rechtlichen Bediensteten des Landes maßgebenden Gesetze in der jeweils geltenden Fassung sinngemäß anzuwenden.
 (2) Die Bestimmungen über die Leistungsfeststellung sind nicht anzuwenden.
 (3) § 35a LBBG 2001 ist auf Beamtinnen und Beamte der Freistädte Eisenstadt und Rust mit der Maßgabe anzuwenden, dass zur Erteilung einer Pensionskassenzusage und zum Abschluss einer Vereinbarung im Sinne des § 3 Abs. 2 BPG der jeweilige Dienstgeber berechtigt aber nicht verpflichtet ist und dass eine solche Vereinbarung mit dem Zentralausschuss, soweit ein solcher nicht eingerichtet ist, dem Personalvertreterausschuss oder der Vertrauensperson, oder, soweit eine Personalvertretung nicht besteht, mit der Beamtin oder dem Beamten abzuschließen ist.
 (4) Die Erlassung von Verordnungen über die Mindestsätze für die Bemessung der Ergänzungszulage (§ 33 Abs. 5 des Burgenländischen Landesbeamten-Pensionsgesetzes 2002 - LBPG 2002, LGBl. Nr. 103) sowie die Erlassung von Verordnungen, mit der der Anpassungsfaktor, die Aufwertungsfaktoren und die Höchstbeitragsgrundlage in ruhe- und versorgungsrechtlichen Angelegenheiten festgesetzt werden (§ 7 Abs. 1 Z 2, § 18 Abs. 1, § 19 Abs. 4, § 47 Abs. 3 und § 103 Abs. 5 LBPG 2002), obliegt der Landesregierung.
 
 ## § 39
-<!-- {"label":"§ 39","id":"LBG40010190","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
+<!-- {"label":"§ 39","id":"LBG40016565","since":"2015-01-01","amended_by":"LGBl. Nr. 43/2014"} -->
 
 **§ 39**
 **Vertragsbedienstete**
-(1) Soweit gesetzlich nicht anderes bestimmt wird, sind auf die in einem privatrechtlichen Dienstverhältnis zur Freistadt Eisenstadt und zur Freistadt Rust stehenden Personen die Bestimmungen des Landesvertragsbedienstetengesetz 1985 sinngemäß anzuwenden.
-(2) Die Erlassung von Teuerungszulagenverordnungen zur Anpassung des Monatsentgeltes an geänderte Lebenshaltungskosten auf Grund des nach Abs. 1 anzuwendenden Vertragsbedienstetengesetzes 1948 (§ 53 Abs. 4) obliegt der Landesregierung.
+(1) Auf die in einem privatrechtlichen Dienstverhältnis zur Freistadt Eisenstadt und zur Freistadt Rust stehenden Personen sind das Bgld. LVBG 2013 und § 32 sinngemäß anzuwenden, soweit § 1 Bgld. GemBG 2014 und § 1 GemBÜG 2014 nicht anderes bestimmen.
+(2) Die Erlassung von Teuerungszulagenverordnungen zur Anpassung des Monatsentgeltes an geänderte Lebenshaltungskosten auf Grund des nach Abs. 1 anzuwendenden Bgld. LVBG 2013 (§ 53 Abs. 4) obliegt der Landesregierung.
 
 ## § 40
 <!-- {"label":"§ 40","id":"LBG12001663","since":"1972-01-01"} -->
@@ -499,7 +464,7 @@ Disziplinarbehörden sind
 (5) Der Gesamtaufwand der Gemeindeverbände ist, abweichend von den Bestimmungen des § 37, nach jenem Kostenteilungschlüssel zu tragen, der für die jeweilige Verwaltungsgemeinschaft, in deren Rechtsnachfolge der Gemeindeverband eintritt, im Zeitpunkt des Inkrafttretens dieses Gesetzes in Geltung war. Der Gemeindeverbandsausschuß kann die Aufhebung dieses Kostenteilungsschlüssels beschließen. In diesem Falle erfolgt die Aufbringung der Mittel des Gemeindeverbandes gemäß § 37.
 
 ## § 44
-<!-- {"label":"§ 44","id":"LBG12001666","since":"1972-01-01"} -->
+<!-- {"label":"§ 44","id":"LBG40016566","since":"2015-01-01","amended_by":"LGBl. Nr. 43/2014"} -->
 
 **§ 44**
 **Inkrafttreten des Gesetzes und Aufhebung älteren Rechtes**
@@ -508,6 +473,7 @@ Disziplinarbehörden sind
 (3) Mit dem Inkrafttreten dieses Gesetzes wird, unbeschadet der Regelung des § 30, das Landesgesetz vom 4. Dezember 1926, betreffend die Rechtsverhältnisse der Gemeindebeamten des Verwaltungsdienstes, LGBl. Nr. 96/1926, in der Fassung der Gesetze, LGBl. Nr. 8/1931, LGBl. Nr. 10/1934, LGBl. Nr. 61/1934 und LGBl. Nr. 60/1935, ferner das Landesgesetz, LGBl. Nr. 2/1949, aufgehoben.
 (4) Mit dem Inkrafttreten dieses Gesetzes wird das Landesgesetz vom 20. Oktober 1959 über die Anwendung des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, auf Vertragsbedienstete der Gemeinden, LGBl. Nr. 21, aufgehoben.
 (5) (Verfassungsbestimmung) Der zweite Halbsatz des § 46 Abs. 2 der Bgld. Gemeindeordnung wird aufgehoben; an die Stelle des Strichpunktes ist ein Punkt zu setzen.
+(6) Die Verordnung der Burgenländischen Landesregierung vom 10. September 1975 über den Durchschnitt der von den Gemeindebeamten des Dienststandes im Jahre 1970 bezogenen Nebengebühren, die nach dem Nebengebührenzulagengesetz Anspruch auf eine Nebengebührenzulage zum Ruhegenuss begründen, LGBl. Nr. 29/1975, wird mit Ablauf des 31. Dezember 2014 aufgehoben.
 
 ## § 45
 <!-- {"label":"§ 45","id":"LBG40016130","since":"2014-01-01","amended_by":"LGBl. Nr. 15/2014"} -->
@@ -527,23 +493,28 @@ Disziplinarbehörden sind
 (4) Die Einmalzahlung ist kein Bestandteil des Gehalts und des Monatsentgelts.
 
 ## § 46
-<!-- {"label":"§ 46","id":"LBG40008890","since":"2009-01-01","amended_by":"LGBl. Nr. 88/2008"} -->
+<!-- {"label":"§ 46","id":"LBG40016567","since":"2015-01-01","amended_by":"LGBl. Nr. 43/2014"} -->
 
 **§ 46**
 **Verweisungen auf andere Gesetze**
-Soweit in diesem Gesetz auf andere Gesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Gesetze in der nachstehend angeführten Fassung und mit dem nachstehend angeführten Titel anzuwenden:
-- 1. Burgenländische Gemeindeordnung, LGBl. Nr. 55/2003, in der jeweils geltenden Fassung;
-- 2. Landesvertragsbedienstetengesetz 1985, LGBl. Nr. 49, in der jeweils geltenden Fassung;
-- 3. Landesbeamten-Dienstrechtsgesetz 1997 - LBDG 1997, LGBl. Nr. 17/1998, in der jeweils geltenden Fassung;
-- 4. Landesbeamten-Besoldungsrechtsgesetz 2001 - LBBG 2001, LGBl. Nr. 67, in der jeweils geltenden Fassung;
-- 5. Landesbeamten-Pensionsgesetz 2002 - LBPG 2002, LGBl. Nr. 103, in der jeweils geltenden Fassung;
-- 6. Vertragsbedienstetengesetz 1948, BGBl. Nr. 86, in der für die Landesvertragsbediensteten jeweils geltenden Fassung;
-- 7. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 58/2008;
-- 8. Verwaltungsvollstreckungsgesetz 1991 - VVG, BGBl. Nr. 53, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 3/2008;
-- 9. Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 8/2005.
+(1) Soweit in diesem Gesetz auf andere Landesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese in der jeweils geltenden Fassung anzuwenden.
+(2) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt wird, sind diese in der nachstehend angeführten Fassung und mit folgendem Titel anzuwenden:
+- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014,
+- 2. Verwaltungsvollstreckungsgesetz 1991 - VVG, BGBl. Nr. 53/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2013,
+- 3. Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013,
+- 4. Mutterschutzgesetz 1979 - MSchG, BGBl. Nr. 221/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013.
+
+## § 46a
+<!-- {"label":"§ 46a","id":"LBG40016569","since":"2015-01-01","amended_by":"LGBl. Nr. 43/2014"} -->
+
+**§ 46a**
+**Übergangsbestimmungen zur 8. Novelle, LGBl. Nr. 43/2014**
+(1) Die auf Grund des § 33 in der am 31. Dezember 2015 geltenden Fassung gebildeten Gemeindeverbände sind nach diesem Zeitpunkt Gemeindeverbände im Sinne des Bgld. Gemeindeverbandsgesetzes, LGBl. Nr. 20/1987.
+(2) § 5 in der am 31. Dezember 2015 geltenden Fassung ist auch nach diesem Zeitpunkt auf Gemeinden und Gemeindeverbände anzuwenden, solange deren Dienststand zumindest eine Beamtin oder ein Beamter angehört. Die Zahl der Dienstposten darf gegenüber der am 31. Dezember 2014 systemisierten Zahl nicht erhöht werden. Im Dienstpostenplan ist ein Dienstposten für eine Leiterin oder einen Leiter des Gemeindeamtes nur vorzusehen, wenn eine Beamtin oder ein Beamter zur Leiterin oder zum Leiter des Gemeindeamtes bestellt ist oder bestellt werden soll.
+(3) § 154 Bgld. GemBG 2014 ist auf die dienstliche Ausbildung der Gemeindebeamtinnen und Gemeindebeamten mit der Maßgabe anzuwenden, dass an die Stelle der in § 15 Abs. 3 Bgld. GemBG 2014 vorgesehenen Verordnung die in § 11 Abs. 3 dieses Gesetzes vorgesehene Verordnung und an die Stelle der Entlohnungsgruppe gv2 (§ 154 Abs. 3 Bgld. GemBG 2014) die Verwendungsgruppe B tritt.
 
 ## § 47
-<!-- {"label":"§ 47","id":"LBG40016131","since":"2014-04-15","amended_by":"LGBl. Nr. 15/2014"} -->
+<!-- {"label":"§ 47","id":"LBG40016568","since":"2015-01-01","amended_by":"LGBl. Nr. 43/2014"} -->
 
 **§ 47**
 **In-Kraft-Treten, Außer-Kraft-Treten**
@@ -556,6 +527,9 @@ Soweit in diesem Gesetz auf andere Gesetze verwiesen wird und nicht ausdrücklic
 (3) Die Änderungen von § 33 Abs. 2, § 35 Abs. 2 und § 37 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 76/2009 treten mit 1. Jänner 2009 in Kraft.
 (4) § 12 Abs. 3, §§ 16a, 17 und 41 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfällt § 28.
 (5) § 45 in der Fassung des Gesetzes LGBl. Nr. 15/2014 tritt mit 1. Jänner 2014 in Kraft.
+(6) In der Fassung des Gesetzes LGBl. Nr. 43/2014 treten in Kraft:
+- 1. § 1 Abs. 1, die Überschrift des 3. Abschnittes, §§ 11 bis 13, § 22 Abs. 2 und 3, § 31 Abs. 1, §§ 32, 38 Abs. 1, §§ 39, 46 und 46a Abs. 2 und 3 mit 1. Jänner 2015; gleichzeitig entfallen die §§ 5 bis 7, 14 bis 16a und 25 Abs. 2 Z 3,
+- 2. § 46a Abs. 1 mit 1. Jänner 2016; gleichzeitig entfällt der III Teil mit den §§ 33 bis 37.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG12007431","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
