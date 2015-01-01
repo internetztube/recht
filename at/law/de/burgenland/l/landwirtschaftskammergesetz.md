@@ -283,16 +283,23 @@ Die Organe der Landwirtschaftskammer sind:
 (10) Im Falle der Auflösung der Vollversammlung bleiben der Präsident und der Vizepräsident bis zur Wahl des Präsidenten durch die nächste Vollversammlung im Amt.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40013130","since":"2012-01-01","amended_by":"LGBl. Nr. 8/2012"} -->
+<!-- {"label":"§ 21","id":"LBG40016794","since":"2015-01-01","amended_by":"LGBl. Nr. 68/2014"} -->
 
 **§ 21**
 **Bezüge des Präsidenten (Vizepräsidenten)**
 (1) Der Präsident sowie der Vizepräsident haben nach Maßgabe der folgenden Bestimmungen Anspruch auf Bezüge.
-(2) Der Ausgangsbetrag für den Bezug des Präsidenten ist der monatliche Bezug eines Mitgliedes des Nationalrates und beträgt 7.270 Euro. Einschließlich der Sonderzahlungen entspricht dies einer jährlichen Gesamtsumme von 101.750 Euro. Die Anpassung des Ausgangsbetrages richtet sich nach Art. I § 3 des Bezügebegrenzungsgesetzes, BGBl. I Nr. 64/1997, in der Fassung des Bundesverfassungsgesetzes BGBl. I Nr. 76/2010.
+(2) Der Ausgangsbetrag für den Bezug des Präsidenten ist der monatliche Bezug eines Mitgliedes des Nationalrates und beträgt 7.270 Euro. Einschließlich der Sonderzahlungen entspricht dies einer jährlichen Gesamtsumme von 101.750 Euro. Die Anpassung des Ausgangsbetrages richtet sich nach Art. I § 3 des Bezügebegrenzungsgesetzes, BGBl. I Nr. 64/1997, in der Fassung des Bundesverfassungsgesetzes BGBl. I Nr. 46/2014.
 (3) Die Höhe des Bezuges des Präsidenten wird von der Vollversammlung beschlossen und darf 100 % des Ausgangsbetrages (Abs. 2) nicht überschreiten.
 (4) Die Höhe des Bezuges des Vizepräsidenten wird gleichfalls von der Vollversammlung beschlossen und darf 50 % des Bezuges des Präsidenten nicht überschreiten.
 (5) Auf Verlangen des Präsidenten ist ein Betrag von 10 % des ihm nach Abs. 3 gebührenden Bezuges und der Sonderzahlungen einzubehalten und in die von der Vollversammlung der Landwirtschaftskammer ausgewählte Pensionskasse oder ein von ihr ausgewähltes Versicherungsunternehmen für einen Versicherungsvertrag für eine Rentenversicherung ohne Rückkaufrecht abzuführen.
 (6) Die Bestimmungen des Burgenländischen Pensionskassenvorsorgegesetzes, LGBl. Nr. 15/1998 in der jeweils geltenden Fassung (Bgld. PKVG) gelten sinngemäß mit der Maßgabe, dass der Präsident seine Erklärung hinsichtlich der Finanzierung seiner Pensionskassenvorsorge nur bezüglich jener Pensionskasse abgeben kann, mit der die Landwirtschaftskammer einen Pensionskassenvertrag abgeschlossen hat.
+- (7) 1. Von Ruhegenüssen (Versorgungsgenüssen) aus direkten Leistungszusagen (§ 2 Z 2 Betriebspensionsgesetz, BGBl. Nr. 282/1990) an Präsidenten und Vizepräsidenten, sowie ehemaliger Präsidenten und ehemaliger Vizepräsidenten sowie deren Angehörigen und Hinterbliebenen ist, soweit diese die Höhe der jeweils geltenden monatlichen Höchstbeitragsgrundlage nach § 19 Abs. 4 Burgenländisches Landesbeamten-Pensionsgesetz 2002 (LBPG 2002), LGBl. Nr. 103/2002, in der jeweils geltenden Fassung, überschreiten, für jene Anteile, welchen den aus dem ASVG stammenden Teil übersteigen, ein Pensionssicherungsbeitrag an die Landwirtschaftskammer zu leisten, der von der Landwirtschaftskammer einzubehalten ist.
+- 2. Der Pensionssicherungsbeitrag beträgt:
+  - a) 5% für jenen Teil der Leistung, der über 100% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 150% der monatlichen Höchstbeitragsgrundlage beträgt,
+  - b) 10% für jenen Teil der Leistung, der über 150% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 200% der monatlichen Höchstbeitragsgrundlage beträgt,
+  - c) 20% für jenen Teil der Leistung, der über 200% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 300% der monatlichen Höchstbeitragsgrundlage beträgt und
+  - d) 25% für jenen Teil der Leistung, der über 300% der monatlichen Höchstbeitragsgrundlage liegt.
+- 3. Für den von Sonderzahlungen zu entrichtenden Beitrag gilt der aliquote Teil des Prozentsatzes der Höchstbeitragsgrundlage in Abs. 2.
 
 ## § 22
 <!-- {"label":"§ 22","id":"LBG40005397","since":"2002-07-16"} -->
@@ -305,7 +312,7 @@ Die Organe der Landwirtschaftskammer sind:
 (4) Scheidet ein Mitglied der Vollversammlung während der Funktionsperiode aus, so ist das Ersatzmitglied aus der Liste jener Wählergruppe zu berufen, der das ausgeschiedene Mitglied angehört hat. Für die Berufung ist § 100 maßgebend.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40013131","since":"2012-01-01","amended_by":"LGBl. Nr. 8/2012"} -->
+<!-- {"label":"§ 23","id":"LBG40016795","since":"2015-01-01","amended_by":"LGBl. Nr. 68/2014"} -->
 
 **§ 23**
 **Kammerdirektion**
@@ -314,6 +321,7 @@ Die Organe der Landwirtschaftskammer sind:
 (3) Voraussetzung für die Anstellung als Kammerbediensteter ist die österreichische Staatsbürgerschaft oder die Staatsangehörigkeit eines Mitgliedstaates der Europäischen Union oder die Staatsangehörigkeit einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR). Der Kammerdirektor und sein Stellvertreter müssen österreichische Staatsbürger sein.
 (4) Die dienst- und besoldungsrechtlichen Bestimmungen für Kammerbedienstete sind in einer Dienst- und Besoldungsordnung (§ 13 Abs. 2 Z 7) nach den Grundsätzen der für die öffentlichen Bediensteten des Landes geltenden Gesetze zu regeln.
 (5) Die Landwirtschaftskammer kann Gruppen von Bediensteten auf der Grundlage des Betriebspensionsgesetzes, BGBl. Nr. 282/1990, in der Fassung des Gesetzes BGBl. I Nr. 58/2010, eine freiwillige Pensionskassenvorsorge durch Abschluss von Vereinbarungen nach dem Pensionskassengesetz, BGBl. Nr. 281/1990, in der Fassung des Gesetzes BGBl. I Nr. 77/2011, anbieten.
+(6) § 21 Abs. 7 gilt sinngemäß auch für (sonstige) Bedienstete und ehemalige Bedienstete sowie deren Angehörige und Hinterbliebene.
 
 ## § 24
 <!-- {"label":"§ 24","id":"LBG40005399","since":"2002-07-16"} -->
@@ -1263,7 +1271,7 @@ Der Befragungstag kann mit dem Tag der Wahl der Mitglieder der Vollversammlung z
 (2) Bei Besorgung sonstiger behördlicher Aufgaben ist das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, in der Fassung des Gesetzes BGBl. I Nr. 111/2010, anzuwenden.
 
 ## § 110
-<!-- {"label":"§ 110","id":"LBG40005484","since":"2002-07-16"} -->
+<!-- {"label":"§ 110","id":"LBG40016796","since":"2015-01-01","amended_by":"LGBl. Nr. 68/2014"} -->
 
 **§ 110**
 **Übergangsbestimmungen**
@@ -1272,9 +1280,10 @@ Der Befragungstag kann mit dem Tag der Wahl der Mitglieder der Vollversammlung z
 (3) Die Geschäftsordnung, die Dienst- und Besoldungsordnung gelten als nach diesem Gesetz erlassen, soweit sie mit diesem Gesetz nicht in Widerspruch stehen.
 (4) Soweit die in Abs. 3 genannten Vorschriften mit diesem Gesetz in Widerspruch stehen, sind sie innerhalb eines Jahres nach Inkrafttreten dieses Gesetzes anzupassen.
 (5) Die gemäß § 26 Abs. 2 des Gesetzes über die Errichtung einer Landwirtschaftskammer für das Burgenland, LGBl. Nr. 71/1926, zuletzt geändert mit Gesetz LGBl. Nr. 17/1998, erlassenen Vorschriften über den Pensionsfonds gelten für jene Bediensteten weiter, deren Pensionsansprüche nach diesen Vorschriften bestehen, sofern mit ihnen nicht einvernehmlich andere Regelungen getroffen wurden.
+(6) § 21 Abs. 7 und § 23 Abs. 6 gelten sinngemäß auch für solche Personen, die im Zeitpunkt des Inkrafttretens dieser Bestimmung bereits einen Anspruch auf Leistungen, etwa auch aufgrund einer Vereinbarung gemäß § 23 Abs. 5 oder § 110 Abs. 5, erworben oder solche Leistungen bereits bezogen haben oder daraus eine entsprechende Anwartschaft auf eine künftige Ruhegenussleistung erworben haben.
 
 ## § 111
-<!-- {"label":"§ 111","id":"LBG40015709","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 111","id":"LBG40016797","since":"2015-01-01","amended_by":"LGBl. Nr. 68/2014"} -->
 
 **§ 111**
 **Inkrafttreten, Außerkrafttreten**
@@ -1282,6 +1291,7 @@ Der Befragungstag kann mit dem Tag der Wahl der Mitglieder der Vollversammlung z
 (2) Die Änderung des § 109 Abs. 1, in der Fassung des Gesetzes LGBl. Nr. 10/2010, tritt mit 1. Jänner 2010 in Kraft.
 (3) Die Änderungen des § 21 Abs. 2 dritter Satz, § 23 Abs. 5, § 25 Abs. 3 erster und dritter Satz, § 25 Abs. 4 Z 1 und letzter Halbsatz, § 47 Z 1, §§ 48, 52 Abs. 1 zweiter Satz, § 103 Abs. 2 und § 109 Abs. 1 und 2 in der Fassung des Gesetzes LGBl. Nr. 8/2012 treten mit 1. Jänner 2012 in Kraft.
 (4) § 3 Abs. 1, § 10 Abs. 4, § 25 Abs. 8 und 10 sowie § 26 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
+(5) § 21 Abs. 2 und 7 sowie § 23 Abs. 6 und § 110 Abs. 6 in der Fassung des Gesetzes LGBl. Nr. 68/2014 treten mit 1. Jänner 2015 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40005486","since":"2002-07-16"} -->
