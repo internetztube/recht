@@ -115,6 +115,11 @@ Davon ausgenommen sind Anwendungsfälle des Artikels 215 Abs. 4 ZK.
 (2) Die Organisation der Zollbehörden und Zollstellen sowie ihre sachlichen und örtlichen Zuständigkeiten bestimmen sich nach dem Abgabenverwaltungsorganisationsgesetz 2010, BGBl. I Nr. 9/2010, soweit in diesem Bundesgesetz oder in den Verbrauchsteuergesetzen nicht besondere Regelungen getroffen werden. Ergibt sich nach diesen Bestimmungen keine örtliche Zuständigkeit, so gilt § 2b.
 (3) Für Zwecke der Betrugsbekämpfung haben die Zollbehörden eine regelmäßige Analyse der ihnen im Rahmen ihrer Tätigkeit zur Kenntnis gelangten Daten vorzunehmen, um die Zollkontrollen auf jene Maßnahmen zu beschränken, die notwendig sind, um die Einhaltung des Zollrechts und die Zollaufsicht (Abschnitt C) zu gewährleisten.
 
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40166824","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
+
+§ 6a. Die Zollbehörden können die operationelle Abwicklung bei der Bestätigung des Ausgangs im Sinn des § 7 Abs. 6 Z 1 Umsatzsteuergesetz bescheidmäßig ganz oder teilweise auf Antrag privaten Unternehmen übertragen, sofern diese die entsprechenden Voraussetzungen in Hinblick auf die technischen Anforderungen erfüllen. Die erforderlichen Voraussetzungen werden vom Bundesminister für Finanzen mit Verordnung festgesetzt. Zuständig für die bescheidmäßige Übertragung ist das Zollamt, in dessen Bereich der Antragsteller seinen Sitz hat, in Ermangelung eines Sitzes im Anwendungsgebiet das Zollamt Innsbruck.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40130732","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
 
@@ -221,11 +226,6 @@ wenn der Empfänger der Daten sich diese auf andere Weise nicht, nicht mit ausre
 (6) Im Abs. 3 genannte entsprechend geschulte Organe des öffentlichen Sicherheitsdienstes können vom Zollamt mit Zustimmung ihrer Dienstbehörde die Ermächtigung erhalten, über den Abs. 3 hinaus Amtshandlungen des betreffenden Zollamtes als Organe dieses Zollamtes zu setzen und Entscheidungen, Mitteilungen von Abgabenbeträgen und bestimmte sonstige Erledigungen des betreffenden Zollamtes zu erlassen. Die Ermächtigung ist zurückzunehmen, wenn die Voraussetzungen für ihre Erteilung nicht mehr vorliegen.
 (7) Die nach den vorstehenden Absätzen als Organe eines Zollamtes einschreitenden Organe des öffentlichen Sicherheitsdienstes haben dabei die Befugnisse und Verpflichtungen von Zollorganen nach dem Zollrecht oder nach dem Finanzstrafgesetz.
 (8) Organe des öffentlichen Sicherheitsdienstes, die im grenzüberschreitenden Verkehr tätig werden, haben überdies zollrechtlich bedeutsame Sachverhalte auf Ersuchen der Parteien festzuhalten, wenn kein Zollorgan anwesend ist. Die in Betracht kommende Zollstelle ist von den Feststellungen unverzüglich in Kenntnis zu setzen.
-
-## § 15a
-<!-- {"label":"§ 15a","id":"NOR40051427","since":"2004-05-01"} -->
-
-§ 15a. Während der Dauer von Übergangsfristen im Bereich der Tabaksteuer, die den zum 1. Mai 2004 der Europäischen Union beitretenden neuen Mitgliedstaaten eingeräumt wurden, sind die Organe des öffentlichen Sicherheitsdienstes befugt, bei der Überwachung der Bundesgrenze gegenüber diesen Staaten Anmeldungen gemäß § 29a Abs. 3 des Tabaksteuergesetzes 1995 in der Fassung des BGBl. I Nr. 124/2003 entgegen zu nehmen. Bei Verdacht von Zuwiderhandlungen gegen diese Bestimmung sind die Sicherheitsorgane bei Gefahr im Verzug befugt, Beschlagnahmen vorzunehmen, wobei unverzüglich die nächstgelegene Zollstelle zu verständigen ist; sie gelten dabei als Organe des zuständigen Zollamtes.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40064725","since":"2005-06-10","amended_by":"BGBl. I Nr. 34/2005"} -->
@@ -586,16 +586,15 @@ hat der Bundesminister für Finanzen durch Aufnahme in den Gebrauchszolltarif in
 (3) Wird der Antrag auf Erteilung eines Präferenznachweises erst nach Ausfuhr der Ware, auf die sich dieser Nachweis bezieht, gestellt, so kann das mit der Sache befaßte Zollamt den Antrag an ein anderes dem Wohnsitz (Sitz) des Ausführers oder der Betriebsstätte, aus der die ausgeführte Ware stammt, nähergelegenes sachlich zuständiges Zollamt weiterleiten, sofern dies zur Vereinfachung oder Beschleunigung des Verfahrens zweckdienlich ist und nicht überwiegende Interessen des Antragstellers entgegenstehen. Der Antragsteller ist von der Weiterleitung zu verständigen.
 
 ## § 54a
-<!-- {"label":"§ 54a","id":"NOR40105954","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 54a","id":"NOR40166818","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 **Zu Art. 61 ZK**
 § 54a. (1) Soweit der Inhalt der schriftlich oder mit Mitteln der Datenverarbeitung abgegebenen Anmeldung nicht bereits durch die Durchführungsbestimmungen zum Zollkodex festgelegt ist, hat der Bundesminister für Finanzen diese Festlegung mit Verordnung zu treffen; dabei hat er auch die für eine automationsunterstützte Bearbeitung notwendigen Codes zu bestimmen.
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 52/2009)
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 52/2009)
-(4) Die Verordnung nach Abs. 1 ist über elektronische Medien kundzumachen. Die Kundmachung hat in der Form zu erfolgen, dass die Verordnung im Internet unter der Adresse www.bmf.gv.at zur Abfrage bereit gehalten wird. Außerdem ist die Stammfassung der Verordnung mit geändertem Wortlaut bei den Zollämtern zur Einsichtnahme aufzulegen.
+(Anm.: Abs. 2 und 3 aufgehoben durch BGBl. I Nr. 52/2009)
+(Anm.: Abs.4 aufgehoben durch BGBl. I Nr. 105/2014)
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40087562","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 55","id":"NOR40166819","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 § 55. (1) Der Bundesminister für Finanzen hat unter Anordnung von dem Stand der Datentechnik entsprechenden Maßnahmen zur Wahrung der Sicherheit und des Schutzes der Daten mit Verordnung zu bestimmen, welche schriftlich zu erledigenden Förmlichkeiten auf der Grundlage von Informatikverfahren (Artikel 4a ZK-DVO) durchgeführt werden können. In dieser Verordnung ist weiters zu bestimmen:
 - 1. die Art des Informatikverfahrens (Datenübertragung oder Übergabe von Datenträgern) und
@@ -607,7 +606,7 @@ Der Bundesminister für Finanzen kann mit der in Abs. 1 genannten Verordnung Aus
 (3) Nachrichten im Informatikverfahren bedürfen nicht der eigenhändigen Unterschrift, müssen aber eine Angabe darüber enthalten, wer sie abgefaßt hat.
 (4) Erledigungen von in einem Informatikverfahren übermittelten Schriften erfolgen im selben Verfahren. Sie gelten als zugestellt, sobald ihre Daten in den elektronischen Verfügungsbereich des Empfängers gelangt sind. Die Daten der so bekanntgegebenen Erledigungen dürfen nicht verändert werden. Durch die Teilnehmer am Verfahren hergestellte Ausdrucke solcher Erledigungen gelten als von der Zollstelle ausgestellte schriftliche Ausfertigungen der Erledigung (öffentliche Urkunde).
 (5) Wenn übermittelte Daten wiederholt zur automationsunterstützten Verarbeitung ungeeignet sind, oder die ausgedruckten Daten mit den übermittelten Daten nicht übereinstimmen, ist dies dem Teilnehmer am Verfahren unverzüglich mitzuteilen. Der Teilnehmer hat unverzüglich Maßnahmen zur Behebung des Mangels zu setzen.
-(6) Die Verordnung nach Abs. 1 ist über elektronische Medien kundzumachen. Die Kundmachung hat in der Form zu erfolgen, dass die Verordnung im Internet unter der Adresse www.bmf.gv.at zur Abfrage bereit gehalten wird. Außerdem ist die Stammfassung der Verordnung mit geändertem Wortlaut bei den Zollämtern zur Einsichtnahme aufzulegen.
+(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 105/2014)
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40061877","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
@@ -847,11 +846,11 @@ Artikel 201 ZK, die Festsetzung von Einfuhrumsatzsteuer in Bescheiden gemäß §
 § 85a. Für das Rechtsbehelfsverfahren im Sinn des Art. 243 ZK kommen im Geltungsbereich des § 2 Abs. 1 und 2 nachfolgende besondere Regelungen zur Anwendung.
 
 ## § 85b
-<!-- {"label":"§ 85b","id":"NOR40145169","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 85b","id":"NOR40166820","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 § 85b. (1) Gegen Entscheidungen von Zollbehörden steht als Rechtsbehelf der ersten Stufe (Artikel 243 Abs. 2 Buchstabe a ZK) die Beschwerde zu.
 (2) Die §§ 284 bis 286 BAO gelten mit der Maßgabe, dass an die Stelle der in § 284 Abs. 1 BAO genannten Frist von sechs Monaten eine nach Art. 6 Abs. 2 ZK im geltenden Recht allenfalls festgelegte kürzere Frist für die Entscheidung über einen Antrag tritt.
-(3) Die Beschwerde gegen die Entscheidung eines Zollamtes ist bei diesem einzubringen; bei einer Entscheidung im Zusammenhang mit der Feststellung der Einfuhrabgabenfreiheit gemäß § 87 Abs. 1 Z 1 lit. b ist abweichend davon die Beschwerde bei dem für die Feststellung der Einfuhrabgabenfreiheit zuständigen Zollamt einzubringen.
+(3) Die Beschwerde gegen die Entscheidung eines Zollamtes ist bei diesem einzubringen; bei einer Entscheidung im Zusammenhang mit der Feststellung der Einfuhrabgabenfreiheit gemäß § 87 Abs. 1 Z 1 lit. b ist abweichend davon die Beschwerde bei dem für die Feststellung der Einfuhrabgabenfreiheit zuständigen Zollamt einzubringen. Über die Beschwerde entscheidet das Zollamt, bei dem diese einzubringen ist.
 
 ## § 85c
 <!-- {"label":"§ 85c","id":"NOR40145170","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
@@ -967,7 +966,7 @@ Die Einfuhrabgabenfreiheit für motorgetriebene Beförderungsmittel ist nur zu g
 (2) Sind für die im Hinblick auf Abs. 1 einfuhrabgabepflichtigen Treibstoffe neben dem Zoll auch andere Einfuhrabgaben zu entrichten, so kann das Zollamt zur Vereinfachung des Verfahrens einheitliche Bemessungsgrundlagen und alle Einfuhrabgaben umfassende Pauschalsätze anwenden, wenn der Anmelder keine Festsetzung der einzelnen Einfuhrabgaben verlangt. Die Verrechnung der einzelnen Einfuhrabgaben entsprechend den für sie anzuwendenden finanzgesetzlichen Ansätzen ist sicherzustellen.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40047826","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 98","id":"NOR40166821","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 **Abschnitt F**
 **Kosten und sonstige Nebenansprüche**
@@ -975,13 +974,14 @@ Die Einfuhrabgabenfreiheit für motorgetriebene Beförderungsmittel ist nur zu g
 § 98. (1) An Nebenansprüchen sind im Verfahren der Zollbehörden zu erheben
 - 1. Kosten, und zwar:
   - a) Kommissionsgebühren nach Maßgabe der §§ 99 bis 102,
-  - b) Verwaltungsabgaben nach Maßgabe der §§ 104 und 105,
+  - b) Verwaltungsabgaben nach Maßgabe des § 104,
   - c) Barauslagenersätze nach Maßgabe der §§ 106 und 107;
   - d) Auslagenersätze für Verwahrungs- und Lagerkosten, die dem Bund im Falle der Lagerung beschlagnahmter Waren bei privaten Lagerhaltern entstehen, höchstens jedoch im Ausmaß des § 104. Diese Beschränkung der Höhe der Verwahrungs- und Lagerkosten findet keine Anwendung, wenn eine Lagerung in einem Zolllager des Typs F auf Grund der Natur der betroffenen Waren nicht möglich oder nicht tunlich ist.
   - e) Bereinigungsgebühren im Sinne von Art. 9 des A.T.A.-Abkommens bzw. Art. 11 der Anlage A des Übereinkommens von Istanbul in Höhe des Doppelten der nach § 101 Abs. 2 für Beamte der Verwendungsgruppe A 2 bestimmten Personalkostenersätze, höchstens jedoch 10% der Eingangsabgaben.
 - 2. Kreditzinsen und Säumniszinsen nach Maßgabe des Abschnitts D und Ausgleichszinsen nach Maßgabe der Zollkodex-Durchführungsverordnung;
 - 3. Abgabenerhöhungen nach Maßgabe des § 108;
-- 4. sonstige Nebenansprüche im Sinn des § 3 Abs. 2 BAO, soweit im Abschnitt D nicht anderes bestimmt ist.
+- 4. sonstige Nebenansprüche im Sinn des § 3 Abs. 2 BAO, soweit im Abschnitt D nicht anderes bestimmt ist;
+- 5. Verwaltungsabgaben nach Maßgabe des § 105.
 (2) Als Nebenansprüche gelten auch die von der Behörde nach Artikel 241 ZK und § 85 zu zahlenden Zinsen.
 (3) Die Nebenansprüche sind nach den für die Einfuhr- und Ausfuhrabgaben geltenden Bestimmungen zu erheben. Die Erhebung der Nebenansprüche obliegt jener Zollstelle, bei der das Verfahren anhängig ist.
 (4) Ausgleichszinsen sind für die Einfuhrumsatzsteuer nicht zu erheben. Kreditzinsen sind für die Einfuhrumsatzsteuer nicht zu erheben, soweit der Schuldner oder einer der Gesamtschuldner hinsichtlich dieser Einfuhrumsatzsteuer zum Vorsteuerabzug berechtigt ist.
@@ -1008,11 +1008,11 @@ Die Einfuhrabgabenfreiheit für motorgetriebene Beförderungsmittel ist nur zu g
 § 100. Ein Kostenschuldner, dem kein Zahlungsaufschub zusteht, hat vor Beginn der kostenpflichtigen Amtshandlung für die voraussichtlich entstehenden Kommissionsgebühren Sicherheit zu leisten. Die Zollbehörden können im Einzelfall von der Leistung einer Sicherheit absehen, wenn eine derartige Sicherheitsleistung für den Kostenschuldner mit unverhältnismäßigen Schwierigkeiten verbunden wäre und keine Umstände bekannt sind, die auf Zahlungsschwierigkeiten oder sonstige Gefährdungen der Einbringlichkeit hinweisen.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40064739","since":"2005-06-10","amended_by":"BGBl. I Nr. 34/2005"} -->
+<!-- {"label":"§ 101","id":"NOR40166822","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 **Höhe der Kommissionsgebühren**
 § 101. (1) Die Kommissionsgebühren umfassen die Personalkosten und die Reisekosten.
-(2) Die Höhe der Personalkosten bemisst sich nach den Werten, die der Bundesminister für Finanzen in der auf Grund des § 14 Abs. 5 des Bundeshaushaltsgesetzes erlassenen Verordnung betreffend Richtlinien für die Ermittlung und Darstellung der finanziellen Auswirkungen neuer rechtssetzender Maßnahmen im zweiten Jahr vor der kostenpflichtigen Amtshandlung als durchschnittliche Personalausgaben einschließlich der Pensionstangente für Beamte bekannt gibt. Für Bedienstete der Verwendungsgruppe A 1 und A 2 oder gleichwertiger Verwendungsgruppen ist der Wert für die Verwendungsgruppe A 2/5 und für sonstige Bedienstete der Wert für die Verwendungsgruppe A 3 heranzuziehen. Für Amtshandlungen außerhalb der Nachtzeit ist der einfache Satz dieser Personalkosten, für Amtshandlungen in der Nachtzeit oder an Sonn- und Feiertagen ist der doppelte Satz dieser Personalkosten vorzuschreiben. Als Nachtzeit gilt die Zeit von 22 Uhr bis 6 Uhr. Für die Vorschreibung der Personalkosten ist jede angefangene halbe Stunde als halbe Stunde zu rechnen. Für Amtshandlungen außerhalb des Amtsplatzes ist die für die Zurücklegung des Weges von der Zollstelle bis zum Ort der Amtshandlung und zurück erforderliche Zeit in die Bemessungsgrundlage einzubeziehen.
+(2) Die Höhe der Personalkosten bemisst sich nach den Werten, die der Bundesminister für Finanzen in der auf Grund des § 17 Abs. 4 Z 3 des Bundeshaushaltsgesetzes 2013 erlassenen Verordnung über die Abschätzung der finanziellen Auswirkungen auf die öffentlichen Haushalte im Rahmen der wirkungsorientierten Folgeabschätzung bei Regelungsverfahren und sonstigen Vorhaben im zweiten Jahr vor der kostenpflichtigen Amtshandlung als durchschnittliche Personalausgaben einschließlich der Pensionstangente für Beamte bekannt gibt. Für Bedienstete der Verwendungsgruppe A 1 und A 2 oder gleichwertiger Verwendungsgruppen ist der Wert für die Verwendungsgruppe A 2/5 und für sonstige Bedienstete der Wert für die Verwendungsgruppe A 3 heranzuziehen. Für Amtshandlungen außerhalb der Nachtzeit ist der einfache Satz dieser Personalkosten, für Amtshandlungen in der Nachtzeit oder an Sonn- und Feiertagen ist der doppelte Satz dieser Personalkosten vorzuschreiben. Als Nachtzeit gilt die Zeit von 22 Uhr bis 6 Uhr. Für die Vorschreibung der Personalkosten ist jede angefangene halbe Stunde als halbe Stunde zu rechnen. Für Amtshandlungen außerhalb des Amtsplatzes ist die für die Zurücklegung des Weges von der Zollstelle bis zum Ort der Amtshandlung und zurück erforderliche Zeit in die Bemessungsgrundlage einzubeziehen.
 (3) Die Reisekosten sind vom Kostenpflichtigen in der in den entsprechenden Bestimmungen festgelegten, nicht pauschalierten Höhe zu entrichten, auch wenn für die kostenpflichtigen Amtshandlungen Zollorgane herangezogen werden, die pauschalmäßig entschädigt werden. Wenn der Kostenpflichtige die Beförderung der Zollorgane in angemessener Weise unentgeltlich besorgt, vermindern sich die Reisekosten um die sonst notwendigen Fahrtkosten.
 (4) Zur Vereinfachung der Bemessung der Personalkosten kann der Bundesminister für Finanzen für die gesamte Amtshandlung oder für Teile derselben (Zurücklegung des Weges, Prüfung der Unterlagen und Beschau der Waren, Bemessung der Abgaben) Durchschnittszeiten in Teilen einer Stunde bestimmen. Diese Durchschnittszeiten treten für die Bemessung der Personalkosten oder Kommissionsgebühren an die Stelle der tatsächlichen Dauer der Amtshandlung oder des entsprechenden Teiles derselben.
 
@@ -1198,6 +1198,189 @@ Weiters muss gewährleistet sein, dass die ausländische Zollbehörde im Falle e
 <!-- {"label":"§ 119","id":"NOR40133336","since":"2012-01-01","amended_by":"BGBl. I Nr. 112/2011"} -->
 
 § 119. Nach Maßgabe des Artikels 229 ZK und des § 78 kann die ersuchte Behörde mit Zustimmung der ersuchenden Behörde der Person, auf die sich das Ersuchen bezieht, eine sonstige Zahlungserleichterung gewähren, sofern nicht die Voraussetzungen der Richtlinie dafür gegeben sind, die Unterstützung nicht zu gewähren. Die von der ersuchten Behörde wegen dieser Zahlungserleichterung erhobenen Zinsen sind an den Staat zu überweisen, in dem die ersuchende Behörde ihren Sitz hat. An den Staat, in dem die ersuchende Behörde ihren Sitz hat, sind ferner alle sonstigen Zinsen zu überweisen, die gemäß den innerstaatlichen Rechts- und Verwaltungsvorschriften für Zahlungsverzug erhoben werden.
+
+## § 119a
+<!-- {"label":"§ 119a","id":"NOR40166825","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
+
+**Unterabschnitt 4**
+**Zollinformationssystem**
+**Rechtsgrundlage**
+§ 119a. Nach Maßgabe des Beschlusses 2009/917/JI über den Einsatz der Informationstechnologie im Zollbereich, ABl. Nr. L 323 vom 10.12.2009 S. 20, in der Fassung der Berichtigung ABl. Nr. L 234 vom 04.09.2010 S. 17, wird ein Zollinformationssystem (ZIS) eingerichtet, um die Verhinderung, Ermittlung und Verfolgung schwerer Zuwiderhandlungen gegen einzelstaatliche Rechtsvorschriften zu unterstützen.
+
+## § 119b
+<!-- {"label":"§ 119b","id":"NOR40166826","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
+
+**Begriffsbestimmungen**
+§ 119b. Im Sinne des in § 119a angeführten Beschlusses bezeichnet der Ausdruck
+- 1. „einzelstaatliche Rechtsvorschriften“ alle Rechts- und Verwaltungsvorschriften eines Mitgliedstaats, für deren Durchführung die Zollverwaltung dieses Mitgliedstaats ganz oder teilweise zuständig ist, betreffend:
+  - a) den Verkehr mit Waren, die Verboten, Beschränkungen oder Kontrollen, insbesondere nach den Art. 36 und 346 des Vertrags über die Arbeitsweise der Europäischen Union („AEUV“) unterliegen;
+  - b) Maßnahmen zur Überwachung der Bewegungen von Barmitteln innerhalb der Union, sofern diese Maßnahmen im Einklang mit Art. 65 des AEUV getroffen werden;
+  - c) den Transfer, die Umwandlung, die Verheimlichung oder die Verschleierung von Vermögensgegenständen oder Erlösen, die unmittelbar oder mittelbar erworben oder erzielt worden sind durch illegalen internationalen Drogenhandel oder durch Zuwiderhandlungen gegen:
+    - (i) Rechts- und Verwaltungsvorschriften eines Mitgliedstaats, für deren Anwendung die Zollverwaltung dieses Mitgliedstaats teilweise oder ganz zuständig ist und die den grenzüberschreitenden Verkehr mit Waren, die Verboten und Beschränkungen oder Kontrollen insbesondere aufgrund der Art. 36 und 346 des AEUV unterliegen, sowie die nicht harmonisierten Verbrauchsteuern betreffen;
+    - (ii) die Gesamtheit der auf Unionsebene erlassenen Vorschriften und der Vorschriften zur Durchführung der Unionsregelungen für die Einfuhr, die Ausfuhr, die Durchfuhr und den Verbleib von Waren im Warenverkehr zwischen den Mitgliedstaaten und Drittländern sowie – im Fall von Waren, die nicht den Unionsstatus im Sinne des Art. 28 des AEUV haben oder bei denen der Erwerb des Unionsstatus von zusätzlichen Kontrollen oder Ermittlungen abhängig ist – im Warenverkehr zwischen den Mitgliedstaaten;
+    - (iii) die Gesamtheit der auf Unionsebene im Rahmen der gemeinsamen Agrarpolitik erlassenen Vorschriften und der für landwirtschaftliche Verarbeitungserzeugnisse geltenden besonderen Regelungen; oder
+    - (iv) die Gesamtheit der auf Unionsebene erlassenen Vorschriften über harmonisierte Verbrauchsteuern und über die Einfuhrumsatzsteuer zusammen mit den einzelstaatlichen Rechtsvorschriften zu ihrer Umsetzung oder die in diesem Rahmen verwendeten Vorschriften;
+- 2. „eingebender Mitgliedstaat“ den Mitgliedstaat, der Daten in das Zollinformationssystem eingibt.
+
+## § 119c
+<!-- {"label":"§ 119c","id":"NOR40166827","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
+
+**Betrieb und Nutzung des Zollinformationssystems**
+§ 119c. Das Zollinformationssystem umfasst folgende Kategorien von Daten:
+- 1. Waren;
+- 2. Transportmittel;
+- 3. Unternehmen;
+- 4. Personen;
+- 5. Tendenzen bei Betrugspraktiken;
+- 6. Verfügbarkeit von Sachkenntnis;
+- 7. Zurückhaltung, Beschlagnahme oder Einziehung von Waren;
+- 8. Zurückhaltung, Beschlagnahme oder Einziehung von Barmitteln.
+Die Daten, die in die Kategorien Z 1 bis 8 eingegeben werden, werden mit Verordnung des Bundesministers für Finanzen festgelegt.
+
+## § 119d
+<!-- {"label":"§ 119d","id":"NOR40166828","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
+
+§ 119d. (1) In der in § 119c Z 5 genannten Kategorie dürfen keine Daten zu Personen verarbeitet werden.
+(2) In den in § 119c Z 1 bis 4 genannten Kategorien dürfen nur folgende Daten zu Personen verarbeitet werden:
+- 1. Name, Geburtsname, Vornamen, frühere Nachnamen und angenommene Namen;
+- 2. Geburtsdatum und Geburtsort;
+- 3. Staatsangehörigkeit;
+- 4. Geschlecht;
+- 5. Nummer, Ausstellungsort und Ausstellungsdatum der Identitätsdokumente (Reisepässe, Personalausweise, Führerscheine);
+- 6. Anschrift;
+- 7. besondere objektive und ständige physische Kennzeichen;
+- 8. Grund für die Eingabe der Daten;
+- 9. vorgeschlagene Maßnahmen;
+- 10. Warncode mit Hinweis auf frühere Erkenntnisse hinsichtlich Bewaffnung, Gewalttätigkeit oder Flucht;
+- 11. amtliches Kennzeichen des Transportmittels.
+(3) In der in § 119c Z 6 genannten Kategorie dürfen nur der Nachname und der Vorname des Sachverständigen als personenbezogene Angabe verarbeitet werden.
+(4) In den in § 119c Z 7 und 8 genannten Kategorien dürfen nur folgende Daten zu Personen verarbeitet werden:
+- 1. Name, Geburtsname, Vornamen, frühere Nachnamen und angenommene Namen;
+- 2. Geburtsdatum und Geburtsort;
+- 3. Staatsangehörigkeit;
+- 4. Geschlecht;
+- 5. Anschrift.
+(5) Sensible Daten im Sinne des § 4 Z 2 DSG 2000 dürfen nicht im Zollinformationssystem und nicht im Aktennachweissystem verarbeitet werden.
+
+## § 119e
+<!-- {"label":"§ 119e","id":"NOR40166829","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
+
+§ 119e. (1) Daten der Kategorien gemäß § 119c Z 1 bis 7 dürfen nur zum Zweck der Feststellung und Unterrichtung, der verdeckten Registrierung, der gezielten Kontrolle und der strategischen oder operativen Analyse im Zollinformationssystem verarbeitet werden.
+(2) Daten der Kategorie gemäß § 119c Z 8 dürfen nur zum Zweck der strategischen oder operativen Analyse im Zollinformationssystem verarbeitet werden.
+(3) Personenbezogene Daten der Kategorien gemäß § 119c Z 1 bis 8 dürfen für die in Abs. 1 genannten Maßnahmen nur dann im Zollinformationssystem verarbeitet werden, wenn es – insbesondere aufgrund früherer illegaler Handlungen – tatsächliche Anhaltspunkte dafür gibt, dass die betreffende Person eine schwere Zuwiderhandlung gegen einzelstaatliche Rechtsvorschriften begangen hat, begeht oder begehen wird.
+
+## § 119f
+<!-- {"label":"§ 119f","id":"NOR40166830","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
+
+§ 119f. Die nachfolgend gemäß § 119g ermächtigten Behörden dürfen bei der Durchführung der in § 119e Abs. 1 genannten Maßnahmen folgende Informationen ermitteln und dem eingebenden Mitgliedstaat übermitteln:
+- 1. Auffindung der Ware, des Transportmittels, des Unternehmens oder der Person, die in der Meldung genannt wurden;
+- 2. Ort, Zeit und Grund für die Kontrolle;
+- 3. Fahrtroute und Reiseziel;
+- 4. Personen, die die betreffende Person begleiten oder das von ihr verwendete Transportmittel benutzen;
+- 5. verwendete Transportmittel;
+- 6. beförderte Gegenstände;
+- 7. die näheren Umstände der Auffindung der Ware, des Transportmittels, des Unternehmens oder der Person.
+
+## § 119g
+<!-- {"label":"§ 119g","id":"NOR40166831","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
+
+§ 119g. (1) Das Bundesministerium für Finanzen und die Zollämter sind ermächtigt, Daten in dem mit Beschluss 2009/917/JI über den Einsatz der Informationstechnologie im Zollbereich errichteten Zollinformationssystem und Aktennachweissystem zur Erreichung des Zwecks gemäß § 119a zu verwenden.
+(2) Dem Bundesministerium für Finanzen kommt beim Betrieb des Zollinformationssystems und des Aktennachweissystems die Aufgabe des Auftraggebers gemäß DSG 2000 zu.
+(3) Der Bundesminister für Finanzen kann durch Verordnung im Einvernehmen mit dem jeweils in seinem Wirkungsbereich berührten Bundesminister auch andere Behörden ermächtigen, Daten im Zollinformationssystem und Aktennachweissystem zu verwenden, sofern und in dem Umfang diese im Rahmen ihrer gesetzlichen Aufgaben zur Erreichung des Zwecks gemäß § 119a tätig werden.
+(4) Eine Verwendung für andere als in § 119a genannte Zwecke ist nur mit vorheriger Zustimmung des eingebenden Mitgliedstaates zulässig. Ist die Verwendung der Daten an bestimmte Auflagen gebunden, darf von diesen Auflagen ohne Zustimmung des eingebenden Mitgliedstaates nicht abgegangen werden.
+(5) Die gemäß Abs. 1 und 3 ermächtigten Behörden dürfen Daten aus dem Zollinformationssystem nach vorhergehender Zustimmung des eingebenden Mitgliedstaates an andere nicht gemäß Abs. 3 ermächtigte nationale Behörden, sofern diese Daten zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich sind, sowie an Drittstaaten, internationale oder regionale Organisationen nach den Bestimmungen des Unterabschnitts 1 dieses Abschnitts übermitteln. Ist die Verwendung dieser Daten an bestimmte Auflagen gebunden, darf von diesen Auflagen ohne Zustimmung des eingebenden Mitgliedstaates nicht abgegangen werden.
+(6) Das Bundesministerium für Finanzen kann der Verwendung von Daten, die von einer gemäß Abs. 1 und 3 ermächtigten Behörde im Zollinformationssystem verarbeitet wurden, durch Europol und Eurojust zustimmen. Die Zustimmung kann an Auflagen gebunden werden. Die Zustimmung ist nicht zu erteilen, wenn die Verwendung der Daten durch Europol und Eurojust die öffentliche Ordnung, andere wesentliche Interessen oder eine laufende Ermittlung beeinträchtigen würde.
+
+## § 119h
+<!-- {"label":"§ 119h","id":"NOR40166832","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
+
+**Datenänderung**
+§ 119h. (1) Die in § 119g ermächtigten Behörden haben Änderungen, Ergänzungen, Richtigstellungen und Löschungen von Daten ausschließlich hinsichtlich jener Daten durchzuführen, die von ihnen eingegeben worden sind. Die von anderen Mitgliedstaaten ermächtigten Behörden sowie Europol und Eurojust sind darüber zu informieren.
+(2) Liegen Anhaltspunkte vor, wonach eingegebene Daten unrichtig, unvollständig oder unrechtmäßig verarbeitet worden sind oder sein könnten, haben die in § 119g ermächtigten Behörden die von anderen Mitgliedstaaten ermächtigten Behörden sowie Europol und Eurojust darüber zu informieren.
+(3) Sind im Zollinformationssystem bereits Daten zu einer Kategorie gemäß § 119c gespeichert, so ist die Eingabe weiterer Daten zulässig. Stehen die einzugebenden Daten allerdings im Widerspruch zu den bereits eingegebenen Daten, hat sich die in § 119g ermächtigte Behörde mit jener Stelle, die solche Daten bereits eingegeben hat, abzustimmen. Wird keine Einigung erzielt, so bleibt die erste Dateneingabe bestehen und es werden nur die neuen Daten in das System aufgenommen, die nicht im Widerspruch zur ersten Dateneingabe stehen.
+
+## § 119i
+<!-- {"label":"§ 119i","id":"NOR40166833","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
+
+**Speicherzeit**
+§ 119i. Die im Zollinformationssystem verarbeiteten Daten sind nur so lange aufzubewahren, als dies für die Erreichung der Zwecke, für die sie verarbeitet wurden, erforderlich ist. Die Erforderlichkeit der Aufbewahrung wird einmal jährlich vom Bundesministerium für Finanzen oder den gemäß § 119g Abs. 3 ermächtigten Behörden überprüft. Die Aufbewahrungsdauer der Daten kann verlängert werden, wenn dies für die Erreichung der Zwecke, für die sie verarbeitet wurden, erforderlich ist.
+
+## § 119j
+<!-- {"label":"§ 119j","id":"NOR40166834","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
+
+**Einrichtung eines Aktennachweissystems für Zollzwecke**
+§ 119j. (1) Zweck des Aktennachweissystems für Zollzwecke ist es, den gemäß § 58 Abs. 1 lit. a und b FinStrG zuständigen Zollämtern und den gemäß § 119g Abs. 3 ermächtigten Behörden, die Ermittlungen über eine oder mehrere Personen oder Unternehmen aufnehmen oder durchführen, sowie Europol und Eurojust zu ermöglichen, die zuständigen Behörden anderer Mitgliedstaaten ausfindig zu machen, die mit Ermittlungen über diese Personen oder Unternehmen befasst sind oder waren, um durch Informationen über die Existenz von Ermittlungsakten den in § 119a genannten Zweck zu erreichen.
+(2) Im Aktennachweissystem dürfen nur Daten aus Ermittlungsakten betreffend schwere Zuwiderhandlungen gegen Rechtsvorschriften, die
+- 1. mit einer Freiheitsstrafe oder einer die Freiheit beschränkenden Maßnahme der Sicherung und Besserung mit einem Höchstmaß von mindestens zwölf Monaten oder
+- 2. mit einer Geldstrafe von mindestens 15 000 Euro
+bedroht sind, verarbeitet werden.
+(3) Der Bundesminister für Finanzen legt mit Verordnung ein Verzeichnis schwerer Zuwiderhandlungen gegen Rechtsvorschriften im Sinne von Abs. 2 fest.
+
+## § 119k
+<!-- {"label":"§ 119k","id":"NOR40166835","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
+
+**Betrieb und Nutzung des Aktennachweissystems für Zollzwecke**
+§ 119k. (1) Das Aktennachweissystem umfasst folgende Kategorien von Daten:
+- 1. Personen oder Unternehmen, die Gegenstand einer Ermittlung der gem. § 58 Abs. 1 lit. a und b FinStrG zuständigen Zollämter oder einer gemäß § 119g Abs. 3 ermächtigten Behörde sind oder waren und
+  - a) im Verdacht stehen, eine schwere Zuwiderhandlung gegen die Rechtsvorschriften gemäß § 119j Abs. 2 zu begehen, begangen zu haben oder an der Begehung einer solchen Zuwiderhandlung beteiligt zu sein oder gewesen zu sein;
+  - b) bei denen eine solche Zuwiderhandlung festgestellt worden ist, oder
+  - c) denen wegen einer solchen Zuwiderhandlung eine Verwaltungs- oder gerichtliche Strafe auferlegt wurde;
+- 2. den von der Ermittlung betroffenen Ermittlungsbereich
+- 3. den Namen, die Staatsangehörigkeit, Adresse der aktenführenden Behörde zusammen mit dem Aktenzeichen.
+Die in Z 1 bis 3 genannten Daten werden für jede Person oder jedes Unternehmen in einem gesonderten Datensatz eingegeben. Eine Verknüpfung der Datensätze ist nicht zulässig.
+(2) Im Aktennachweissystem dürfen nur folgende Daten zu Personen und Unternehmen gemäß Abs. 1 Z 1 verarbeitet werden:
+- 1. bei Personen: Nachname, Geburtsname, Vornamen, frühere Nachnamen und angenommene Namen, Geburtsdatum und Geburtsort, Staatsangehörigkeit und Geschlecht;
+- 2. bei Unternehmen: Firma, der im Geschäftsverkehr benutzte Firmenname, Anschrift und Umsatzsteuer-Identifikationsnummer sowie Verbrauchsteuer-Registriernummer.
+(3) Die Verarbeitung von Daten im Aktennachweissystem für Zollzwecke hat nicht zu erfolgen wenn dadurch
+- 1. die öffentliche Ordnung oder andere wesentliche Interessen beeinträchtigt würden
+- 2. Rechte der Betroffenen verletzt werden würden oder
+- 3. eine laufende Ermittlung beeinträchtigt würde.
+
+## § 119l
+<!-- {"label":"§ 119l","id":"NOR40166836","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
+
+§ 119l. (1) Die gemäß § 58 Abs. 1 lit. a und b FinStrG zuständigen Zollämter und die gemäß § 119g Abs. 3 ermächtigten Behörden sind berechtigt, Daten in das Aktennachweissystem für Zollzwecke einzugeben und abzufragen.
+(2) Eine Abfrage im Aktennachweissystem für Zollzwecke enthält folgende personenbezogene Daten:
+- 1. bei Personen: den Vornamen und/oder den Nachnamen und/ oder den Geburtsnamen und/oder frühere Nachnamen und/ oder angenommene Namen und/oder das Geburtsdatum;
+- 2. bei Unternehmen: die Firma und/oder den im Geschäftsverkehr benutzten Firmennamen und/oder die Anschrift und/ oder die Umsatzsteuer-Identifikationsnummer und/oder die Verbrauchsteuer-Registriernummer.
+
+## § 119m
+<!-- {"label":"§ 119m","id":"NOR40166837","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
+
+**Speicherdauer im Aktennachweissystem für Zollzwecke**
+§ 119m. (1) Die im Aktennachweissystem verarbeiteten Daten sind nur so lange aufzubewahren, als dies für die Erreichung der Zwecke, für die sie erfasst wurden, erforderlich ist.
+(2) Die im Aktennachweissystem für Zollzwecke gespeicherten Daten sind, beginnend mit dem Tag der Einleitung der Ermittlungen gemäß § 82 FinStrG oder § 99 StPO, zu löschen nach Ablauf
+- 1. eines Jahres nach der letzten Ermittlungshandlung in Strafverfahren, bei denen die Einstellung des Strafverfahrens noch nicht verfügt ist gemäß § 82 FinStrG oder § 190 StPO,
+- 2. von drei Jahren in Strafverfahren bei denen die Einstellung des Strafverfahrens noch nicht verfügt ist gemäß § 82 FinStrG oder § 190 StPO,
+- 3. von sechs Jahren bei Strafverfahren, die zur Erhebung der Anklage oder Anberaumung der mündlichen Verhandlung, aber noch nicht zu einer rechtskräftigen Verurteilung geführt haben, oder
+- 4. von zehn Jahren bei Strafverfahren, die zu einer rechtskräftigen Verurteilung geführt haben.
+(3) Wird in einem Verfahren nach Abs. 2 der Beschuldigte rechtskräftig freigesprochen oder die Anberaumung der mündlichen Verhandlung gegen ihn unanfechtbar abgelehnt oder das Verfahren nicht nur vorläufig eingestellt, sind seine Daten unverzüglich zu löschen.
+
+## § 119n
+<!-- {"label":"§ 119n","id":"NOR40166838","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
+
+**Datenschutz für personenbezogene Daten**
+§ 119n. Daten zu Personen, die von ermächtigten Behörden anderer Mitgliedstaaten in das Zollinformationssystem eingegeben worden sind, dürfen nicht in nationalen Datenanwendungen vervielfältigt werden. Das Bundesministerium für Finanzen und die Zollämter sind berechtigt, soweit dies für konkrete Fälle oder Ermittlungen erforderlich ist, derartige Daten für das automatisationsunterstützte Risikomanagement oder die operative Analyse zu verwenden. Diese Daten sind nur so lange aufzubewahren, als dies für die Erreichung des Zwecks, für den sie verwendet wurden, erforderlich ist. Die Erforderlichkeit der Aufbewahrung wird einmal jährlich vom Bundesministerium für Finanzen überprüft. Die Speicherdauer darf zehn Jahre nicht überschreiten. Personenbezogene Daten, die für das Risikomanagement oder die operative Analyse nicht mehr benötigt werden, sind unverzüglich zu löschen oder zu anonymisieren.
+
+## § 119o
+<!-- {"label":"§ 119o","id":"NOR40166839","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
+
+**Verantwortung und Haftung**
+§ 119o. (1) Soweit durch unrichtige oder unrechtmäßige Verwendung von Daten im Zollinformationssystem oder im Aktennachweissystem durch seine Organe ein Schaden entstanden ist, haftet der Bund nach den Bestimmungen des Amtshaftungsgesetzes. Gleiches gilt für Schäden, die durch einen dem Bund zuzurechnenden Zugriff auf das Zollinformationssystem oder das Aktennachweissystem verursacht worden sind. Soweit dem Bund aus dem Zugriff eines Mitgliedstaates, oder von Europol, Eurojust, der Europäischen Kommission oder einer internationalen oder regionalen Organisation auf das Zollinformationssystem oder das Aktennachweissystem ein Schaden entstanden ist, hat der Bund bei diesem Mitgliedstaat oder bei Europol, Eurojust, der Europäischen Kommission oder bei der internationalen oder regionalen Organisation Regress zu nehmen.
+(2) Der Bund hat einem Mitgliedstaat auf dessen Verlangen jenen Betrag zu erstatten, den der Mitgliedstaat an die Geschädigten zu leisten hatte, wenn durch die Verwendung von unrichtigen Daten, die von gemäß § 119g ermächtigten Behörden im Zollinformationssystem oder Aktennachweissystem verarbeitet worden, sind ein Schaden entstanden ist. Dabei ist ein etwaiges Verschulden des Empfängermitgliedstaats zu berücksichtigen.
+
+## § 119p
+<!-- {"label":"§ 119p","id":"NOR40166840","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
+
+**Unterabschnitt 5**
+**Durchführung der VO (EG) 515/97 über die gegenseitige Amtshilfe**
+**Zu den Art. 29, 30, 31 und 41a der VO (EG) 515/97**
+§ 119p. Das Bundesministerium für Finanzen und die Zollämter sind ermächtigt, Daten in dem mit der Verordnung (EG) Nr. 515/97 über die gegenseitige Amtshilfe zwischen Verwaltungsbehörden der Mitgliedstaaten und die Zusammenarbeit dieser Behörden mit der Kommission im Hinblick auf die ordnungsgemäße Anwendung der Zoll- und der Agrarregelung, ABl. Nr. L 82 vom 22.03.1997 S. 1, in der Fassung der Berichtigung ABl. Nr. L 123 vom 15.05.1997 S. 25, zuletzt geändert durch die VO (EG) Nr. 766/2008, ABl. Nr. L 218 vom 13.08.2008 S. 48, errichteten Zollinformationssystem und Aktennachweissystem zur Verhinderung, Ermittlung und Verfolgung von Handlungen, die der Zoll- oder Agrarregelung zuwiderlaufen, zu verwenden.
+
+## § 119q
+<!-- {"label":"§ 119q","id":"NOR40166841","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
+
+§ 119q. Der Bundesminister für Finanzen kann durch Verordnung im Einvernehmen mit dem jeweils in seinem Wirkungsbereich berührten Bundesminister auch andere Behörden ermächtigen, Daten im Zollinformationssystem und Aktennachweissystem zu verwenden, sofern und in dem Umfang diese im Rahmen ihrer gesetzlichen Aufgaben zur Verhinderung, Ermittlung und Verfolgung von Handlungen, die der Zoll- oder Agrarregelung zuwiderlaufen, tätig werden.
 
 ## § 120
 <!-- {"label":"§ 120","id":"NOR40166823","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
