@@ -51,7 +51,7 @@ language_status: "official"
 (2) Die besondere Zweckbestimmung jedes einzelnen Bundesmuseums (§ 2) ist in der Museumsordnung (§ 6) zu regeln.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40162287","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 5","id":"NOR40176682","since":"2015-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 § 5. (1) Der Bundesminister für Finanzen ist ermächtigt, im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Wirtschaft, Familie und Jugend die in der Anlage A verzeichneten Immobilien (bzw. Teile von Immobilien) samt Zubehör den Bundesmuseen zum entgeltlichen Gebrauch zu überlassen, wobei sich das Entgelt am Kategoriemietzins D orientiert. Die Überlassung erfolgt auf Grund eines Überlassungsvertrages, der gleichzeitig mit der Erlassung der Museumsordnung des jeweiligen Bundesmuseums abzuschließen ist. Im Überlassungsvertrag ist festzulegen, dass die Erhaltung der Immobilie im Äußeren und in den konstruktiven Teilen vom für den staatlichen Hochbau zuständigen Bundesminister (derzeit Bundesminister für Wirtschaft, Familie und Jugend) wahrgenommen wird; weiters, welche Teile der Liegenschaftsverwaltung vom jeweiligen Museum zu übernehmen sind; weiters Bestimmungen über die Verpflichtungen des jeweiligen Museums zur Erhaltung des betriebsbereiten Zustandes für dessen Zwecke, über das Zustimmungsverfahren des Bundes bei baubewilligungspflichtigen Maßnahmen des Museums und über die Inanspruchnahme technischer Dienstleistungen der Burghauptmannschaft Österreich; weiters unter welchen Bedingungen der Vertrag aufzulösen ist. Weiters ist der Bundesminister für Finanzen ermächtigt, gleichzeitig mit Erlassung der Museumsordnung und im Einvernehmen mit dem Bundeskanzler
 - 1. das bereits vorhandene sowie das vom Bund gemäß § 31a FOG und das gemäß § 4 Abs. 1 erworbene Sammlungsgut dem jeweiligen Bundesmuseum als Leihgabe zu überlassen;
@@ -114,7 +114,7 @@ language_status: "official"
 § 9. Alle Vorgänge gemäß diesem Bundesgesetz im Zusammenhang mit der Erlangung der eigenen Rechtspersönlichkeit, der Vermögensübertragung und der Übertragung bzw. Einräumung von Rechten, Forderungen und Verbindlichkeiten vom Bund an die Bundesmuseen sind von allen bundesgesetzlich geregelten Gebühren, Steuern und Abgaben befreit.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40162291","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 10","id":"NOR40163095","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
 
 § 10. (1) Die Bundesmuseen gemäß § 2 Abs. 1 sind Arbeitgeber ihres Personals; auf Dienstverträge ist das privatrechtlich jeweils erforderliche Gesetz, insbesondere das Angestelltengesetz, anzuwenden.
 (2) Beamte, die am Tag vor Erlangung der Rechtspersönlichkeit einer Einrichtung gemäß § 1 Z 1 bis 7 deren Personalstand angehören, werden mit In-Kraft-Treten der Museumsordnung in das Bundesministerium für Unterricht, Kunst und Kultur Zentralleitung versetzt und gleichzeitig jenem Bundesmuseum, dessen Aufgaben sie überwiegend besorgen, zur dauernden Dienstleistung zugewiesen, solange sie nicht zu einer anderen Bundesdienststelle versetzt werden. Der für die Personalangelegenheiten dieser Beamten zuständige Geschäftsführer ist in dieser Funktion an die Weisungen des Bundeskanzlers gebunden. Der Bundeskanzler ist ermächtigt, diesem Geschäftsführer dienstbehördliche Angelegenheiten durch Verordnung zu übertragen, sofern dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist.
@@ -127,6 +127,13 @@ language_status: "official"
 (9) In aufrechte Dienstverhältnisse gemäß § 31a FOG tritt das Bundesmuseum mit In-Kraft-Treten der Museumsordnung als Arbeitgeber ein.
 (10) Forderungen des Bundes gegenüber Bediensteten, die gemäß Abs. 3 und 5 Arbeitnehmer des Bundesmuseums werden, gehen mit dem Zeitpunkt der Begründung bzw. des Überganges dieses Arbeitsverhältnisses auf das Bundesmuseum über und sind von diesem dem Bund zu refundieren.
 (11) Anwartschaften auf Abfertigungen und Jubiläumszuwendungen von Bediensteten, die gemäß Abs. 3 und 5 Arbeitnehmer des Bundesmuseums werden, werden von dem Bundesmuseum übernommen.
+(12) Von Ruhe- oder Versorgungsgenüssen aus direkten Leistungszusagen eines Bundesmuseums, soweit diese die Höhe der jeweils geltenden monatlichen Höchstbeitragsgrundlage (§ 45 ASVG) überschreiten, ist vom Bundesmuseum ein Pensionssicherungsbeitrag für jene Anteile, welche den aus dem ASVG stammenden Teil übersteigen, nach Maßgabe folgender Bestimmungen einzubehalten:
+- 1. 5% für jenen Teil des Ruhe- oder Versorgungsgenusses, der über 100% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 150% der monatlichen Höchstbeitragsgrundlage beträgt,
+- 2. 10% für jenen Teil des Ruhe- oder Versorgungsgenusses, der über 150% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 200% der monatlichen Höchstbeitragsgrundlage beträgt,
+- 3. 20% für jenen Teil des Ruhe- oder Versorgungsgenusses, der über 200% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 300% der monatlichen Höchstbeitragsgrundlage beträgt und
+- 4. 25% für jenen Teil des Ruhe- oder Versorgungsgenusses, der über 300% der monatlichen Höchstbeitragsgrundlage liegt.
+Ein Pensionssicherungsbeitrag gemäß Z 1 bis 4 ist auch von den entsprechenden Teilen der Sonderzahlungen einzubehalten.
+(13) Bezugsberechtigte von Ruhe- und Versorgungsgenüssen aus direkten Leistungszusagen von Tochtergesellschaften eines Bundesmuseums, die der Kontrolle des Rechnungshofs unterliegen, haben, soweit ihre Ruhe- und Versorgungsgenüsse die Höhe der monatlichen Höchstbeitragsgrundlage (§ 45 ASVG) überschreiten, für jene Anteile, welchen den aus dem ASVG stammenden Teil übersteigen, einen Pensionssicherungsbeitrag an jene Tochtergesellschaft zu leisten, von der sie diese Bezüge beziehen. Dieser Pensionssicherungsbeitrag ist von der auszahlenden Tochtergesellschaft einzubehalten, seine Höhe bestimmt sich nach Abs. 12.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40162292","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
