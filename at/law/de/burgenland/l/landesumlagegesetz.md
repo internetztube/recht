@@ -19,10 +19,10 @@ language_status: "official"
 Von den Gemeinden (einschließlich der Städte mit eigenem Statut) des Landes Burgenland ist an das Land eine Umlage (Landesumlage) zu entrichten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40015028","since":"2014-01-01","amended_by":"LGBl. Nr. 71/2013"} -->
+<!-- {"label":"§ 2","id":"LBG40016915","since":"2015-01-01","amended_by":"LGBl. Nr. 4/2015"} -->
 
 **§ 2**
-Die Höhe der Landesumlage wird für das Jahr 2014 mit 7,6% der ungekürzten rechnungsmäßigen Ertragsanteile der Gemeinden an den gemeinschaftlichen Bundesabgaben mit Ausnahme der Werbeabgabe und des Ausgleichs für die Abschaffung der Selbstträgerschaft festgesetzt.
+Die Höhe der Landesumlage wird für das Jahr 2015 mit 7,6 % der ungekürzten rechnungsmäßigen Ertragsanteile der Gemeinden an den gemeinschaftlichen Bundesabgaben mit Ausnahme der Werbeabgabe und des Ausgleichs für die Abschaffung der Selbstträgerschaft festgesetzt.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG40010011","since":"2010-01-01","amended_by":"LGBl. Nr. 15/2010"} -->
@@ -40,7 +40,7 @@ Die Höhe der Landesumlage wird für das Jahr 2014 mit 7,6% der ungekürzten rec
 (2) Die endgültige Abrechnung der Landesumlage erfolgt anläßlich der Abrechnung der Ertragsanteile der Gemeinden auf Grund des Rechnungsabschlusses des Bundes.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40015029","since":"2014-01-01","amended_by":"LGBl. Nr. 71/2013"} -->
+<!-- {"label":"§ 5","id":"LBG40016916","since":"2015-01-01","amended_by":"LGBl. Nr. 4/2015"} -->
 
 **§ 5**
 (1) Dieses Gesetz tritt am 1. Jänner 1993 in Kraft.
@@ -51,3 +51,4 @@ Die Höhe der Landesumlage wird für das Jahr 2014 mit 7,6% der ungekürzten rec
 (6) § 2 sowie § 3 Abs. 2 in der Fassung der Novelle LGBl. Nr. 15/2010 treten mit 1. Jänner 2010 in Kraft.
 (7) § 2 in der Fassung der Novelle LGBl. Nr. 12/2011 tritt mit 1. Jänner 2011 in Kraft.
 (8) § 2 in der Fassung der Novelle LGBl. Nr. 71/2013 tritt mit 1. Jänner 2014 in Kraft.
+(9) § 2 in der Fassung der Novelle LGBl. Nr. 4/2015 tritt mit 1. Jänner 2015 in Kraft.
