@@ -615,7 +615,7 @@ Vergütung für die Mitwirkung an fremden Aufgaben gemäß § 82.
 <!-- {"label":"§ 35","id":"NOR40167914","since":"2015-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Ruhen der Leistungsansprüche bei Haft und Auslandsaufenthalt**
-§ 35. (1) Die Leistungsansprüche ruhen, solange der Anspruchsberechtigte eine Freiheitsstrafe verbüßt oder in den Fällen der §§ 21 Abs. 2, 22 und 23 des Strafgesetzbuches in einer der dort genannten Anstalten angehalten wird. Für die Dauer der Untersuchungshaft ruhen die Leistungsansprüche in der Krankenversicherung. Geldleistungen ruhen überdies, solange sich der Anspruchsberechtigte im Ausland aufhält.
+§ 35. (1) Die Leistungsansprüche ruhen, solange der Anspruchsberechtigte eine Freiheitsstrafe verbüßt oder in den Fällen der §§ 21 Abs. 2, 22 und 23 des Strafgesetzbuches in einer der dort genannten Anstalten angehalten wird. Für die Dauer der Untersuchungshaft ruhen die Leistungsansprüche in der Krankenversicherung. Geldleistungen mit Ausnahme der Versehrtenrenten (§§ 101 bis 106 und 108) und der Hinterbliebenenrenten (§§ 112 bis 116) ruhen überdies, solange sich die anspruchsberechtigte Person im Ausland aufhält.
 (2) Das Ruhen von Rentenansprüchen nach diesem Bundesgesetz tritt nicht ein, wenn
 - 1. die Freiheitsstrafe oder die Anhaltung nicht länger als einen Monat währt,
 - 2. der Auslandsaufenthalt auf dienstlichem Auftrag beruht oder in einem Kalenderjahr zwei Monate nicht überschreitet.
