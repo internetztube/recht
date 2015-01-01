@@ -29,7 +29,7 @@ language_status: "official"
 (2) Der Anhang in der Fassung der Verordnung BGBl. II Nr. 373/2014 tritt mit 1. Jänner 2015 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40062275","since":"2005-02-18","amended_by":"BGBl. II Nr. 41/2005"} -->
+<!-- {"label":"Anl. 1","id":"NOR40167429","since":"2015-01-01","amended_by":"BGBl. II Nr. 373/2014"} -->
 
 **Anhang**
 1. Stoffe des Anhangs III des Übereinkommens der Vereinten Nationen über psychotrope Stoffe (§ 3 Abs. 1 Suchtmittelgesetz):
@@ -70,7 +70,6 @@ language_status: "official"
 | Fenproporex | 8,0 |
 | Fludiazepam | 0,3 |
 | Flurazepam | 12,0 |
-| GHB | 200,0 |
 | Halazepam | 40,0 |
 | Haloxazolam | 3,0 |
 | Ketazolam | 12,0 |
