@@ -486,7 +486,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 24. Die Mittel der Kranken- und Pensionsversicherung sind durch Beiträge der Versicherten, in der Pensionsversicherung auch durch einen Beitrag des Bundes aufzubringen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40159279","since":"2014-01-01","amended_by":"BGBl. II Nr. 434/2013"} -->
+<!-- {"label":"§ 25","id":"NOR40165819","since":"2015-01-01","amended_by":"BGBl. II Nr. 288/2014"} -->
 
 **Beitragsgrundlage**
 § 25. (1) Für die Ermittlung der Beitragsgrundlage für Pflichtversicherte gemäß § 2 Abs. 1 sind, soweit im folgenden nichts anderes bestimmt wird, die im jeweiligen Kalenderjahr auf einen Kalendermonat der Erwerbstätigkeit im Durchschnitt entfallenden Einkünfte aus einer oder mehreren Erwerbstätigkeiten, die der Pflichtversicherung nach diesem Bundesgesetz, unbeschadet einer Ausnahme gemäß § 4 Abs. 1 Z 5 und 6, unterliegen, heranzuziehen; als Einkünfte gelten die Einkünfte im Sinne des Einkommensteuergesetzes 1988. Als Einkünfte aus einer die Pflichtversicherung begründenden Erwerbstätigkeit gelten auch die Einkünfte als Geschäftsführer und die Einkünfte des zu einem Geschäftsführer bestellten Gesellschafters der Gesellschaft mit beschränkter Haftung.
@@ -496,22 +496,22 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 3. vermindert um die auf einen Sanierungsgewinn oder auf Veräußerungsgewinne nach den Vorschriften des EStG 1988 entfallenden Beträge im Durchschnitt der Monate der Erwerbstätigkeit; diese Minderung tritt jedoch nur dann ein, wenn der Versicherte es beantragt und bezüglich der Berücksichtigung von Veräußerungsgewinnen überdies nur soweit, als der auf derartige Gewinne entfallende Betrag dem Sachanlagevermögen eines Betriebes des Versicherten oder einer Gesellschaft mit beschränkter Haftung, an der der Versicherte mit mehr als 25% beteiligt ist, zugeführt worden ist; diese Minderung ist bei der Feststellung der Ausnahme von der Pflichtversicherung gemäß § 4 Abs. 1 Z 5 und 6 nicht zu berücksichtigen; ein Antrag auf Minderung ist binnen einem Jahr ab dem Zeitpunkt des Eintritts der Fälligkeit des ersten Teilbetrags (§ 35 Abs. 3) der endgültigen Beiträge für jenen Zeitraum, für den eine Verminderung um den Veräußerungsgewinn oder Sanierungsgewinn begehrt wird, zu stellen.
 (3) Hat der Pflichtversicherte Einkünfte aus mehreren die Pflichtversicherung nach diesem Bundesgesetz begründenden Erwerbstätigkeiten, so ist die Summe der Einkünfte aus diesen Erwerbstätigkeiten für die Ermittlung der Beitragsgrundlage heranzuziehen.
 (4) Die Beitragsgrundlage gemäß Abs. 2 beträgt für jeden Beitragsmonat
-- 1. für Pflichtversicherte nach § 2 Abs. 1 Z 1 bis 3 in der Krankenversicherung mindestens 704,99 € und in der Pensionsversicherung mindestens 687,98 €. In der Krankenversicherung tritt in den ersten beiden Kalenderjahren einer Pflichtversicherung nach § 2 Abs. 1 Z 1 bis 3, sofern innerhalb der letzten 120 Kalendermonate vor Beginn dieser Pflichtversicherung keine solche in der Pensions- und/oder Krankenversicherung nach diesem Bundesgesetz bestanden hat, an die Stelle des Betrages von 704,99 € der in Z 2 lit. a genannte Betrag (Neuzugangsgrundlage in der Krankenversicherung). In der Pensionsversicherung tritt im Kalenderjahr des erstmaligen Eintritts einer Pflichtversicherung nach § 2 Abs. 1 Z 1 bis 3 und den darauf folgenden zwei Kalenderjahren an die Stelle des Betrages von 687,98 € der in Z 2 lit. a genannte Betrag. In der Krankenversicherung tritt im dritten Kalenderjahr des erstmaligen Eintrittes einer Pflichtversicherung nach § 2 Abs. 1 Z 1 bis 3 an die Stelle des Betrages von 704,99 € der in Z 2 lit. a genannte Betrag.
+- 1. für Pflichtversicherte nach § 2 Abs. 1 Z 1 bis 3 in der Krankenversicherung mindestens 724,02 € und in der Pensionsversicherung mindestens 706,56 €. In der Krankenversicherung tritt in den ersten beiden Kalenderjahren einer Pflichtversicherung nach § 2 Abs. 1 Z 1 bis 3, sofern innerhalb der letzten 120 Kalendermonate vor Beginn dieser Pflichtversicherung keine solche in der Pensions- und/oder Krankenversicherung nach diesem Bundesgesetz bestanden hat, an die Stelle des Betrages von 724,02 € der in Z 2 lit. a genannte Betrag (Neuzugangsgrundlage in der Krankenversicherung). In der Pensionsversicherung tritt im Kalenderjahr des erstmaligen Eintritts einer Pflichtversicherung nach § 2 Abs. 1 Z 1 bis 3 und den darauf folgenden zwei Kalenderjahren an die Stelle des Betrages von 706,56 € der in Z 2 lit. a genannte Betrag. In der Krankenversicherung tritt im dritten Kalenderjahr des erstmaligen Eintrittes einer Pflichtversicherung nach § 2 Abs. 1 Z 1 bis 3 an die Stelle des Betrages von 724,02 € der in Z 2 lit. a genannte Betrag.
 - 2. für Pflichtversicherte gemäß § 2 Abs. 1 Z 4
   - a) sofern sie ausschließlich eine betriebliche Tätigkeit ausüben, mindestens 537,78 €;
-  - b) sofern sie sonstige Erwerbstätigkeiten ausüben oder Leistungen im Sinne des § 4 Abs. 1 Z 6 lit. b beziehen, mindestens 395,31 €;
+  - b) sofern sie sonstige Erwerbstätigkeiten ausüben oder Leistungen im Sinne des § 4 Abs. 1 Z 6 lit. b beziehen, mindestens 405,98 €;
 - 3. für Pflichtversicherte gemäß § 3 Abs. 1 Z 2 mindestens 537,78 €.
 Besteht für einen Beitragsmonat eine Pflichtversicherung gemäß § 2 Abs. 1 Z 1 bis 3 und § 2 Abs. 1 Z 4, gilt die Mindestbeitragsgrundlage eines Pflichtversicherten gemäß § 2 Abs. 1 Z 1 bis 3. An die Stelle der Beträge gemäß Z 1 und Z 2 lit. b treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachten Beträge.
 (4a) Abweichend von Abs. 4 gelten für die Pflichtversicherten nach § 2 Abs. 1 Z 1 bis 3 ab 1. Jänner 2018 in der Pensionsversicherung folgende Beträge:
-- – ab 1. Jänner 2018 mindestens 590,42 €,
-- – ab 1. Jänner 2020 mindestens 492,88 €,
-- – ab 1. Jänner 2022 mindestens 395,31 €.
+- – ab 1. Jänner 2018 mindestens 606,36 €,
+- – ab 1. Jänner 2020 mindestens 506,19 €,
+- – ab 1. Jänner 2022 mindestens 405,98 €.
 An die Stelle dieser Beträge treten ab 1. Jänner 2018 die mit den für die Jahre 2013, 2014, 2015, 2016, 2017 und 2018 geltenden Aufwertungszahlen (§ 51) vervielfachten Beträge und ab 1. Jänner 2019 sowie ab 1. Jänner eines jeden späteren Jahres – mit Ausnahme der Beträge vorangegangener Jahre – die unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl vervielfachten Beträge. Für Pflichtversicherte nach § 2 Abs. 1 Z 4, die ausschließlich eine betriebliche Tätigkeit ausüben, gelten ab 1. Jänner 2019 in der Pensionsversicherung abweichend von Abs. 4 Z 2 lit. a die für Pflichtversicherte nach § 2 Abs. 1 Z 1 bis 3 geltenden Beträge.
 (5) Die Beitragsgrundlage darf die Höchstbeitragsgrundlage nicht überschreiten. Höchstbeitragsgrundlage für den Beitragsmonat ist der gemäß § 48 jeweils festgesetzte Betrag.
 (6) Die endgültige Beitragsgrundlage tritt an die Stelle der vorläufigen Beitragsgrundlage, sobald die hiefür notwendigen Nachweise vorliegen.
 (6a) Auf Antrag sind die Beitragsgrundlagen in der Pensionsversicherung im Kalenderjahr des erstmaligen Eintrittes einer Pflichtversicherung nach § 2 Abs. 1 Z 1 bis 4 und den darauf folgenden zwei Kalenderjahren auf die für diese Kalenderjahre geltenden Höchstbeitragsgrundlagen zu erhöhen (Höchstbeitragsgrundlagen aus Anlass von Betriebsgründungsinvestitionen). Ein solcher Antrag ist vom/von der Versicherten bzw. Hinterbliebenen spätestens gleichzeitig mit dem Pensionsantrag bzw. innerhalb einer vom Versicherungsträger eingeräumten längeren Frist zu stellen, wobei eine der zeitlichen Lagerung der Beitragszahlung entsprechende Aufwertung (§ 108c ASVG) zu erfolgen hat.
 (7) Vorläufige Beitragsgrundlagen gemäß § 25a, die gemäß Abs. 6 zum Stichtag (§ 113 Abs. 2) noch nicht nachbemessen sind, gelten als Beitragsgrundlagen gemäß Abs. 2.
-(Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 139/1998)
+(Anm.: Abs. 8 aufgehoben.)
 (9) Beitragsgrundlage für die gemäß § 3 Abs. 2 und 5 Pflichtversicherten ist das Dreißigfache des Betrages gemäß § 44 Abs. 6 lit. a des Allgemeinen Sozialversicherungsgesetzes.
 (10) Als Beitragsmonat gilt jeweils der Kalendermonat, für den Beiträge zu entrichten sind.
 
@@ -850,7 +850,7 @@ des jeweiligen Beitrages (Zusatzbeitrages) des Pflichtversicherten. Hiebei sind 
 § 43a. Der Versicherungsträger und das Bundesministerium für soziale Sicherheit und Generationen sowie das Bundesministerium für Gesundheit und Frauen haben die Versicherten (LeistungsbezieherInnen) über ihre Rechte und Pflichten nach diesem Bundesgesetz zu informieren und aufzuklären.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40110408","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 44","id":"NOR40167791","since":"2015-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Unterstützungsfonds**
 § 44. (1) Der Versicherungsträger kann einen Unterstützungsfonds anlegen.
@@ -1020,7 +1020,7 @@ erforderlich, es sei denn, der (die) Versicherte bezieht ein Pflegegeld ab Stufe
 (4) Das Erfordernis eines rechtskräftigen Strafurteiles entfällt, wenn ein solches wegen des Todes, der Abwesenheit oder eines anderen in der betreffenden Person liegenden Grundes nicht gefällt werden kann.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40120887","since":"2010-09-01","amended_by":"BGBl. I Nr. 64/2010"} -->
+<!-- {"label":"§ 58","id":"NOR40167792","since":"2015-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Ruhen der Leistungsansprüche bei Haft und Auslandsaufenthalt**
 § 58. (1) Die Leistungsansprüche ruhen
@@ -2470,7 +2470,7 @@ gemäß BGBl. II Nr. 288/2014 für 2015: 1 887,39 €)
 (3) Die Witwe (Der Witwer) oder der/die hinterbliebene eingetragene PartnerIn hat keinen Anspruch auf Abfindung, wenn für sie (ihn) ein Witwen(Witwer)pensionsanspruch aus früherer Ehe oder früherer eingetragener Partnerschaft nach § 146 Abs. 2 wieder auflebt.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR40146892","since":"2012-06-01","amended_by":"BGBl. I Nr. 3/2013"} -->
+<!-- {"label":"§ 149","id":"NOR40146895","since":"2015-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **3. Unterabschnitt**
 **Ausgleichszulage**
@@ -3600,7 +3600,7 @@ Name (Familien- oder Nachname und Vorname), Versicherungsnummer und Anschrift
 (3) Das Verfahren der Übermittlung sowie der Zeitpunkt der erstmaligen Übermittlung der in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz nach Maßgabe der technisch-organisatorischen Möglichkeiten festzulegen. Die Datenübermittlungen sind vollständig in elektronischer Form im Wege des Hauptverbandes vorzunehmen.
 
 ## § 230
-<!-- {"label":"§ 230","id":"NOR40080779","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
+<!-- {"label":"§ 230","id":"NOR40178475","since":"2015-01-01"} -->
 
 **ABSCHNITT VIII**
 **Bedienstete**
