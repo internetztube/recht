@@ -117,6 +117,14 @@ beinhalten.
 (1) Die Gemeinden sind ermächtigt, die dienstrechtlichen, besoldungsrechtlichen, ausbildungsbezogenen und sonstigen mit dem Dienstverhältnis in unmittelbarem Zusammenhang stehenden personenbezogenen Daten der Gemeindebediensteten und deren Angehörigen, sowie von Personen, die sonst in einem vertraglichen Beschäftigungsverhältnis oder einem Ausbildungsverhältnis zur Gemeinde stehen, automationsunterstützt zu verarbeiten, soweit dies für die Personalverwaltung notwendig ist.
 (2) Die Gemeinden sind ermächtigt, Daten aus den von Abs. 1 erfassten Personaldatensystemen für statistische Auswertungen zu verwenden, soweit dies zur Wahrnehmung der ihnen gesetzlich übertragenen Aufgaben im Bereich der allgemeinen Personalangelegenheiten öffentlich Bediensteter und der finanziellen Angelegenheiten der Dienstverhältnisse öffentlich Bediensteter eine wesentliche Voraussetzung bildet.
 
+## § 10
+<!-- {"label":"§ 10","id":"LBG40018056","since":"2015-01-01","amended_by":"LGBl. Nr. 52/2016"} -->
+
+**§ 10**
+**Verwendungsbeschränkungen**
+(1) Gemeindebedienstete dürfen mit Angehörigen (§ 27 Abs. 2 und 3) nicht in der Verrechnung oder Geld- oder Materialgebarung oder in Dienstbereichen verwendet werden, in denen sie in einem Weisungs- oder Kontrollverhältnis zueinander stehen. Diese Verwendungsbeschränkungen gelten auch im Verhältnis zwischen Gemeindebediensteten und Gemeindevertragsbediensteten oder Beamtinnen und Beamten oder Lehrlingen.
+(2) Der Gemeinderat kann Ausnahmen von den Verwendungsbeschränkungen des Abs. 1 genehmigen, wenn aus besonderen Gründen eine Beeinträchtigung dienstlicher Interessen nicht zu befürchten ist.
+
 ## § 11
 <!-- {"label":"§ 11","id":"LBG40016370","since":"2015-01-01"} -->
 
