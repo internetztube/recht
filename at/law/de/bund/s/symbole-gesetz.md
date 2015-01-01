@@ -1,0 +1,57 @@
+---
+title: "Symbole-Gesetz"
+short: "Symbole-Gesetz"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 103/2014"
+source_id: "20009040"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Symbole-Gesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40167166","since":"2015-01-01"} -->
+
+**Anwendungsbereich**
+§ 1. Dieses Bundesgesetz regelt das Verbot der Verwendung von Symbolen
+- 1. der Gruppierung Islamischer Staat (IS);
+- 2. der Gruppierung Al-Qaida;
+- 3. von Gruppierungen, die Teil- oder Nachfolgeorganisationen der in Z 1 und 2 genannten Gruppierungen oder diesen zuzurechnen sind.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40167167","since":"2015-01-01"} -->
+
+**Verwendungsverbot**
+§ 2. (1) Es ist verboten, Symbole einer in § 1 genannten Gruppierung in der Öffentlichkeit einschließlich unter Zuhilfenahme elektronischer Kommunikationsmittel. darzustellen, zur Schau zu stellen, zu tragen oder zu verbreiten. Als Symbole sind auch Abzeichen und Embleme anzusehen.
+(2) Die Benennung von Gruppierungen nach § 1 Z 3 erfolgt durch Verordnung der Bundesregierung. Der Bundesminister für Inneres bezeichnet durch Verordnung die Symbole im Sinne des Abs. 1.
+(3) Die Verbote des Abs. 1 sind nicht anzuwenden auf
+- 1. Druckwerke und periodische Medien,
+- 2. bildliche Darstellungen,
+- 3. Aufführungen von Bühnen- und Filmwerken sowie
+- 4. Ausstellungen, bei denen Ausstellungsstücke, die unter Abs. 1 fallen, keinen wesentlichen Bestandteil der Ausstellung darstellen,
+wenn nicht das Ideengut einer in § 1 genannten Gruppierung gutgeheißen oder propagiert wird.
+(4) Auf sonstige Ausstellungen finden die Verbote des Abs. 1 dann keine Anwendung, wenn sich die Ausstellung und deren Zweckbestimmung eindeutig gegen das Ideengut der betreffenden Gruppierung richten.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40167168","since":"2015-01-01"} -->
+
+**Strafbestimmung**
+§ 3. (1) Wer vorsätzlich einem Verbot des § 2 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit Geldstrafe bis zu 4 000 Euro oder mit Freiheitsstrafe bis zu einem Monat zu bestrafen. Wer bereits einmal rechtskräftig nach dieser Bestimmung bestraft wurde, ist mit Geldstrafe bis zu 10 000 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen.
+(2) Symbole, die den Gegenstand einer strafbaren Handlung im Sinne des § 2 bilden, sind, soweit dies nach der Beschaffenheit der Symbole oder des damit untrennbar verbundenen Gegenstandes möglich ist, für verfallen zu erklären.
+(3) Der Versuch ist strafbar.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40167169","since":"2015-01-01"} -->
+
+**Vollziehung**
+§ 4. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich des § 2 Abs. 2 erster Satz die Bundesregierung betraut.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40167170","since":"2015-01-01"} -->
+
+**Inkrafttreten**
+§ 5. (1) Dieses Gesetz tritt mit 1. Jänner 2015 in Kraft.
+(2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem seiner Kundmachung folgenden Tag erlassen werden. Sie treten jedoch frühestens gemeinsam mit diesem Bundesgesetz in Kraft.
