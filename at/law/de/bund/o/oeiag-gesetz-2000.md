@@ -13,7 +13,7 @@ language_status: "official"
 # ÖIAG-Gesetz 2000
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40102183","since":"2008-10-27","amended_by":"BGBl. I Nr. 136/2008"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40163087","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
 
 **Artikel I**
 **Organisation/Satzung/Aufgaben der ÖIAG**
@@ -28,6 +28,13 @@ language_status: "official"
 Die genannten Aufgaben sind jedenfalls in die Satzung der Gesellschaft aufzunehmen.
 (2a) Die Aufgaben nach Abs. 1 lit. d und e sind auf die nach § 3 Abs. 5 FinStaG zu gründende Tochtergesellschaft zu übertragen.
 (3) Das Grundkapital beträgt 363 365 000 Euro und ist geteilt in 5 000 Stück Stückaktien.
+(4) Von Ruhe- und Versorgungsgenüssen aus direkten Leistungszusagen der Gesellschaft, soweit diese die Höhe der jeweils geltenden monatlichen Höchstbeitragsgrundlage (§ 45 ASVG) überschreiten, ist von der Gesellschaft, für jene Anteile, welchen den aus dem ASVG stammenden Teil übersteigen, ein Pensionssicherungsbeitrag nach Maßgabe folgender Bestimmungen einzubehalten:
+- 1. 5% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 100% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 150% der monatlichen Höchstbeitragsgrundlage beträgt,
+- 2. 10% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 150% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 200% der monatlichen Höchstbeitragsgrundlage beträgt,
+- 3. 20% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 200% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 300% der monatlichen Höchstbeitragsgrundlage beträgt und
+- 4. 25% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 300% der monatlichen Höchstbeitragsgrundlage liegt.
+Dies gilt auch für Sonderzahlungen.
+(5) Bezugsberechtigte von Ruhe- und Versorgungsgenüssen aus direkten Leistungszusagen von Tochtergesellschaften der Gesellschaft, die der Kontrolle des Rechnungshofs unterliegen, haben, soweit ihre Ruhe- und Versorgungsgenüsse die Höhe der monatlichen Höchstbeitragsgrundlage (§ 45 ASVG) überschreiten, für jene Anteile, welchen den aus dem ASVG stammenden Teil übersteigen, einen Pensionssicherungsbeitrag an jene Tochtergesellschaft zu leisten, von der sie diese Bezüge beziehen. Dieser Pensionssicherungsbeitrag ist von der auszahlenden Tochtergesellschaft einzubehalten, seine Höhe bestimmt sich nach Abs. 4.
 
 ## Art. 1 § 2
 <!-- {"label":"Art. 1 § 2","id":"NOR40007559","since":"2000-05-17"} -->
