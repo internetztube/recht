@@ -375,7 +375,7 @@ wenn das überwiegende Ausmaß der Studienzeitüberschreitung auf die genannten 
 (6) Wenn die so errechnete monatliche Studienbeihilfe fünf Euro unterschreitet, besteht kein Anspruch auf Studienbeihilfe.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40162471","since":"2014-09-01","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 31","id":"NOR40162495","since":"2015-01-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 Zumutbare Unterhalts- und Eigenleistungen
 § 31. (1) Die zumutbare Unterhaltsleistung der Eltern beträgt
@@ -585,12 +585,12 @@ der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 d
 (4) Bezieher von Studienbeihilfe haben der Studienbeihilfenbehörde binnen zwei Wochen nach Kenntnis jeden Sachverhalt zu melden, der ein Ruhen, eine Verminderung oder ein Erlöschen ihres Anspruches auf Studienbeihilfe zur Folge hat.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40096560","since":"2008-09-01","amended_by":"BGBl. I Nr. 47/2008"} -->
+<!-- {"label":"§ 49","id":"NOR40162477","since":"2015-01-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Ruhen des Anspruches**
 § 49. (1) Der Anspruch auf Studienbeihilfe ruht während der Semester, in denen Studierende nicht grundsätzlich im vollen Umfang zum Studien- und Prüfungsbetrieb zugelassen sind (§ 3 Abs. 6), und während der vollen Monate, in denen sie am Studium überwiegend behindert sind oder durch mehr als zwei Wochen den Präsenz- oder Zivildienst leisten. Abweichend davon tritt trotz Nichtvorliegens einer Fortsetzungsmeldung kein Ruhen des Anspruches ein, wenn Studierende innerhalb der allgemeinen Zulassungsfrist oder der Nachfrist für die Fortsetzungsmeldung ihr Studium abschließen.
 (2) Der Anspruch ruht nicht während eines Studiums an einer Universität oder Hochschule künstlerischer Richtung im Ausland in der Dauer von höchstens vier Semestern sowie während eines Studiums an einer Fachhochschule oder an einer der Akademie gleichwertigen Einrichtung im Ausland in der Dauer von höchstens zwei Semestern.
-(3) Der Anspruch auf Studienbeihilfe ruht während eines Kalenderjahres in dem Ausmaß, in dem die Bemessungsgrundlage des Studierenden 8 000 Euro übersteigt. Einkünfte des Studierenden in Monaten, für die keine Studienbeihilfe ausbezahlt wird, bleiben dabei außer Betracht.
+(3) Der Anspruch auf Studienbeihilfe ruht während eines Kalenderjahres in dem Ausmaß, in dem die Bemessungsgrundlage des Studierenden den Betrag gemäß § 31 Abs. 4 übersteigt. Einkünfte des Studierenden in Monaten, für die keine Studienbeihilfe ausbezahlt wird, bleiben dabei außer Betracht. Ein Verzicht auf die weitere Auszahlung der zuerkannten Studienbeihilfe wirkt für den verbleibenden Zeitraum der Zuerkennung.
 (4) und (5) (Anm.: aufgehoben durch BGBl. I Nr. 23/1999)
 
 ## § 50
