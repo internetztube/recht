@@ -2040,7 +2040,8 @@ Die FMA kann bei der Übermittlung der Informationen darauf hinweisen und im Fal
 - 8. jede Herabsetzung des eingezahlten Kapitals (§ 6 Abs. 2 Z 5);
 - 9. den oder die Verantwortlichen für die interne Revision sowie Änderungen in deren Person;
 - 10. das Absinken der anrechenbaren Eigenmittel unter die in § 8 genannten Beträge;
-- 11. jede mehr als einen Monat andauernde Nichteinhaltung von Maßstäben gemäß § 25 BWG und von Art. 89 bis 91 und Teil 2, 4 und 6 der Verordnung (EU) Nr. 575/2013 sowie auf deren Grundlage erlassener Verordnungen oder Bescheide;
+(Anm.: Z 11 tritt mit 31.12.2014 außer Kraft, vgl. § 200 Abs. 9)
+- 11a. jede mehr als einen Monat andauernde Nichteinhaltung von Maßstäben gemäß Art. 89 bis 91 und Teil 2, 4 und 6 der Verordnung (EU) Nr. 575/2013 sowie auf deren Grundlage erlassener Verordnungen oder Bescheide;
 - 12. jede Bestellung eines Abschlussprüfers sowie Änderungen in der Person desselben;
 - 13. jede Übertragung gemäß § 28 sowie jede Beendigung der Übertragung;
 - 14. alle wesentlichen Änderungen am Risikomanagementprozess gemäß § 85 bis 92;
