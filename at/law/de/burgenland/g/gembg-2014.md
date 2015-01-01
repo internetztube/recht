@@ -203,6 +203,31 @@ beinhalten.
 (2) Die Gemeinde kann - wenn es die dienstlichen Interessen erfordern - verlangen, dass Gemeindebedienstete während der Dienstzeit an Fortbildungs - und Lehrveranstaltungen, in denen die für die Wahrnehmung ihrer dienstlichen Aufgaben erforderlichen Kenntnisse und Fähigkeiten vermittelt, ergänzt und erweitert werden, teilnehmen und diese Veranstaltungen erforderlichenfalls auch mit einer Prüfung abschließen. Die Gemeindebediensteten sind verpflichtet, einem derartigen Verlangen zu entsprechen.
 (3) Sofern dem nicht wichtige dienstliche Interessen entgegenstehen, ist seitens der Gemeinde sicherzustellen, dass Gemeindebedienstete des Entlohnungsschemas I an mindestens drei Fortbildungsveranstaltungen pro Jahr teilnehmen.
 
+## § 18
+<!-- {"label":"§ 18","id":"LBG40017420","since":"2015-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+
+**5. Abschnitt**
+**Leiterin oder Leiter des Gemeindeamtes**
+**§ 18**
+**Gemeindeamtsleiterin oder Gemeindeamtsleiter**
+(1) Alle der Gemeinde obliegenden Aufgaben werden durch das Gemeindeamt besorgt. Es besteht aus der Bürgermeisterin oder dem Bürgermeister als Vorstand sowie der Leiterin oder dem Leiter des Gemeindeamtes und den übrigen Bediensteten.
+(2) Die Leiterin oder der Leiter des Gemeindeamtes hat für einen gesetzmäßigen, einheitlichen sowie sparsamen, geregelten, wirtschaftlichen und zweckmäßigen Geschäftsgang in sämtlichen Geschäften der Gemeinde zu sorgen; ihr oder ihm obliegt auch die Führung der Dienst- und Fachaufsicht über alle Gemeindebediensteten. Die Leiterin oder der Leiter des Gemeindeamtes führt die Verwendungsbezeichnung „Amtfrau“ oder „Amtmann“.
+(3) Zur Leiterin oder zum Leiter des Gemeindeamtes kann nur eine Person bestellt werden, die neben der Erfüllung der allgemeinen Anstellungserfordernisse
+- 1. die österreichische Staatsbürgerschaft besitzt,
+- 2. das 18. Lebensjahr vollendet hat,
+- 3. die Reifeprüfung an einer höheren Schule oder die Berufsreifeprüfung erfolgreich abgelegt hat,
+- 4. die Gemeindeverwaltungsdienstprüfung für die Entlohnungsgruppe gv1 oder gv2 erfolgreich abgelegt hat und
+- 5. über jenes Maß an Kenntnissen und Erfahrungen im Bereich der Gemeindeverwaltung und der Mitarbeiterführung verfügt, das erforderlich ist, um die in Abs. 2 genannten Aufgaben erfüllen zu können.
+(4) Die erfolgreiche Ablegung der Reifeprüfung an einer höheren Schule (Abs. 3 Z 3) wird ersetzt
+- 1. durch ein abgeschlossenes ordentliches Universitätsstudium gemäß § 87 Abs. 1 des Universitätsgesetzes 2002 oder
+- 2. durch den Abschluss der für einen Fachhochschul-Studiengang vorgeschriebenen Studien und Prüfungen im Sinne des § 5 des Bundesgesetzes über Fachhochschul-Studiengänge.
+(5) Die Bestellung zur Leiterin oder zum Leiter erfolgt durch den Gemeinderat.
+(6) Der Gemeinderat kann für die Leiterin oder den Leiter des Gemeindeamtes eine Stellvertreterin oder einen Stellvertreter bestellen, wenn dies der Umfang der Gemeindegeschäfte im Hinblick auf die Einwohnerzahl und die wirtschaftliche, touristische und kulturelle Bedeutung der Gemeinde erfordert. Abs. 3 und 4 sind sinngemäß anzuwenden.
+(7) Die Bürgermeisterin oder der Bürgermeister hat für die Dauer der Vakanz der Leiterinnen- oder Leiterstelle oder für die Dauer der Verhinderung der Leiterin oder des Leiters des Gemeindeamtes aus dem Stand der Gemeindebediensteten eine oder einen im Sinne der Abs. 3 und 4 geeignete Stellvertreterin oder geeigneten Stellvertreter zu bestimmen, wenn eine solche oder ein solcher nicht bereits vom Gemeinderat gemäß Abs. 6 bestellt worden und diese Maßnahme im Interesse der ordnungsgemäßen Besorgung der Gemeindegeschäfte geboten ist. Stehen solche qualifizierte Gemeindebedienstete nicht zur Verfügung, können Gemeindebedienstete einer anderen Gemeinde, die die Erfordernisse der Abs. 3 und 4 erfüllen, im Rahmen einer Nebenbeschäftigung oder einer Personalzuweisung (§ 31) von der Bürgermeisterin oder vom Bürgermeister zur Stellvertreterin oder zum Stellvertreter bestellt und darüber hinaus auch zur Einschulung zukünftiger Gemeindeamtsleiterinnen oder -leiter als Mentorin oder Mentor herangezogen werden.
+(8) Wird die Stelle einer Gemeindeamtsleiterin oder eines Gemeindeamtsleiters frei, hat die Bürgermeisterin oder der Bürgermeister die Stelle im Landesamtsblatt für das Burgenland derart auszuschreiben, dass Bewerberinnen und Bewerbern eine Frist von mindestens sechs Wochen nach Ausschreibung offen steht. Das Gesuch ist mit der Geburtsurkunde, dem Staatsbürgerschaftsnachweis und mit dem Nachweis der Erfüllung der Anstellungserfordernisse und der in der Stellenausschreibung darüber hinaus geforderten Kenntnisse und Fähigkeiten zu belegen. Die Bewerberinnen und Bewerber haben ihrem Gesuch überdies ein amtsärztliches Zeugnis über ihren Gesundheitszustand anzuschließen.
+(9) Jede freie Stelle der Leiterin oder des Leiters des Gemeindeamtes ist nach Maßgabe entsprechender Dienstpostenpläne (§ 4) so rasch wie möglich nachzubesetzen.
+(10) Die Nichterfüllung des Bestellungserfordernisses des Abs. 3 Z 5 kann nachgesehen werden, wenn eine Bewerberin oder ein Bewerber, die oder der dieses Erfordernis erfüllt, nicht vorhanden ist. In diesem Fall hat die Gemeinde dafür zu sorgen, dass die oder der zur Leiterin oder zum Leiter des Gemeindeamtes bestellte Bewerberin oder Bewerber von einer Gemeindeamtsleiterin oder einem Gemeindeamtsleiter einer anderen Gemeinde eingeschult und bei der Wahrnehmung ihrer oder seiner Aufgaben entsprechend betreut wird. Abs. 7 zweiter Satz ist sinngemäß anzuwenden.
+
 ## § 19
 <!-- {"label":"§ 19","id":"LBG40016378","since":"2015-01-01"} -->
 
@@ -603,6 +628,17 @@ dürfen eine erwerbsmäßige Nebenbeschäftigung nur ausüben, wenn und insoweit
 **Abgabe eines Gutachtens**
 Die Gemeindebediensteten bedürfen für die außergerichtliche Abgabe eines Sachverständigengutachtens über Angelegenheiten, die mit ihren dienstlichen Aufgaben in einem Zusammenhang stehen, der Genehmigung der Gemeinde. Die Genehmigung ist zu versagen, wenn nach Gegenstand und Zweck des Gutachtens dienstliche Interessen gefährdet werden.
 
+## § 53
+<!-- {"label":"§ 53","id":"LBG40017421","since":"2015-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+
+**§ 53**
+**Geschenkannahme**
+(1) Den Gemeindebediensteten ist es untersagt, im Hinblick auf ihre amtliche Stellung für sich oder einen Dritten ein Geschenk, einen anderen Vermögensvorteil oder sonstigen Vorteil zu fordern, anzunehmen oder sich versprechen zu lassen.
+(2) Orts- oder landesübliche Aufmerksamkeiten von geringem Wert gelten nicht als Geschenke im Sinne des Abs. 1.
+(3) Ehrengeschenke sind Gegenstände, die den Gemeindebediensteten von Staaten, öffentlich-rechtlichen Körperschaften oder Traditionsinstitutionen für Verdienste oder aus Courtoisie übergeben werden.
+(4) Die Gemeindebediensteten dürfen Ehrengeschenke entgegennehmen. Sie haben ihre Gemeinde umgehend davon in Kenntnis zu setzen. Diese hat das Ehrengeschenk zu vereinnahmen. Die eingegangenen Ehrengeschenke sind zu verwerten und deren Erlös für Wohlfahrtszwecke zugunsten der Bediensteten zu verwenden.
+(5) Ehrengeschenke von geringfügigem oder lediglich symbolischem Wert können den Gemeindebediensteten zur persönlichen Nutzung überlassen werden.
+
 ## § 54
 <!-- {"label":"§ 54","id":"LBG40016413","since":"2015-01-01"} -->
 
@@ -742,12 +778,54 @@ angerechnet werden, soweit sie für die Verwendung der Gemeindebediensteten von 
 (4) Dem Haushalt der Gemeindebediensteten gehört ein Kind an, wenn es bei einheitlicher Wirtschaftsführung unter der Leitung der Gemeindebediensteten deren Wohnung teilt oder aus Gründen der Erziehung, Ausbildung, Krankheit oder eines Gebrechens woanders untergebracht ist. Durch die Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes wird die Haushaltszugehörigkeit nicht berührt.
 (5) Die Gemeindebediensteten sind verpflichtet, alle Tatsachen, die für den Anfall, die Änderung oder die Einstellung der Kinderzulage von Bedeutung sind, binnen einem Monat nach dem Eintritt der Tatsache, wenn sie aber nachweisen, dass sie von dieser Tatsache erst später Kenntnis erlangt haben, binnen einem Monat nach Kenntnis, ihrer Gemeinde zu melden.
 
+## § 62
+<!-- {"label":"§ 62","id":"LBG40017422","since":"2015-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+
+**§ 62**
+**Funktionszulage**
+(1) Die Leiterinnen und Leiter der Gemeindeämter beziehen ab dem dem Zeitpunkt des Wirksamwerdens ihrer Bestellung folgenden Monatsersten, wird die Bestellung mit einem Monatsersten wirksam, ab diesem Tag, für die Dauer der Ausübung dieser Funktion eine Funktionszulage; sie beträgt in Euro monatlich:
+| in der Funktionszulagen- gruppe | in Gemeinden | Euro |
+| 1 | bis 2000 Einwohner | 450 |
+| 2 | von 2001 bis 3500 Einwohner | 550 |
+| 3 | von 3501 bis 5000 Einwohner | 650 |
+| 4 | über 5000 Einwohner | 750 |
+Die Ermittlung der Einwohnerzahl richtet sich nach § 25 des Burgenländischen Gemeindebezügegesetzes.
+(2) Eine Zulage gemäß der der Einwohnerzahl der Gemeinde nach nächsthöheren Funktionszulagengruppe beziehen Leiterinnen und Leiter von Gemeindeämtern, die auf Grund des Umfangs der Gemeindegeschäfte im Hinblick auf die wirtschaftliche, touristische oder kulturelle Bedeutung der Gemeinde ein besonderes Maß an Verantwortung für die Führung der Gemeindegeschäfte zu tragen haben und diese Verantwortung über dem Maß an Verantwortung liegt, das Leiterinnen und Leiter von Gemeindeämtern in Gemeinden der gleichen Funktionszulagengruppe zu tragen haben. Dies trifft auf folgende Leiterinnen und Leiter von Gemeindeämtern zu:
+- 1. Leiterinnen und Leiter von Gemeindeämtern jener Gemeinden, die nach der Anlage A zur Verordnung der Burgenländischen Landesregierung, mit der ein Landesentwicklungsprogramm 2011 erlassen wird (LEP 2011), LGBl. Nr. 71/2011, als
+  - a) Zentrale Standorte der Stufen 1 bis 3 (Z 3.1.2.2., 3.1.2.3. und 3.1.2.4. der Anlage A) oder
+  - b) Betriebs-, Gewerbe- und Industriestandorte oder Industriekernzonen (Z 3.1.3.3. und 3.1.3.5. der Anlage A) oder
+  - c) touristische Aufenthaltsstandorte der Stufe 2 (Z 3.1.4.2. der Anlage A)
+gelten;
+- 2. Leiterinnen und Leiter von Gemeindeämtern jener Gemeinden, die gemäß § 1 der Verordnung der Burgenländischen Landesregierung über die Einteilung der Gemeinden in Ortsklassen, LGBl. Nr. 77/2012, in die Ortsklasse I eingestuft sind.
+(3) Eine Zulage gemäß der der Einwohnerzahl des Gemeindeverbandes oder der Verwaltungsgemeinschaft nach nächsthöheren Funktionszulagengruppe beziehen Leiterinnen und Leiter von Ämtern von Gemeindeverbänden und Verwaltungsgemeinschaften. In diesen Fällen ist Abs. 2 nicht anzuwenden.
+(4) Leiterinnen und Leitern von Gemeindeämtern gebührt die Funktionszulage
+- 1. in einem um 50% der Differenz zwischen der Funktionszulage ihrer Funktionszulagengruppe nach Abs. 1 und der Funktionszulage der nächsthöheren Funktionszulagengruppe nach Abs. 1 erhöhten Ausmaß, wenn die Gemeinde aus zwei bis vier Ortsteilen besteht,
+- 2. in einem um 100% der Differenz zwischen der Funktionszulage ihrer Funktionszulagengruppe nach Abs. 1 und der Funktionszulage der nächsthöheren Funktionszulagengruppe nach Abs. 1 erhöhten Ausmaß, wenn die Gemeinde aus mehr als vier Ortsteilen besteht.
+(5) Die Funktionszulage für Stellvertreterinnen und Stellvertreter gemäß § 18 Abs. 6 beträgt 25%, für Stellvertreterinnen und Stellvertreter gemäß § 18 Abs. 7 30% der Zulage gemäß Abs. 1 bis 4.
+(6) Eine Funktionszulage gebührt für die Dauer der Ausübung der jeweiligen Funktion auch den Gemeindebediensteten, die nicht unter die Abs. 1 bis 5 fallen, wenn sie ein besonderes Maß an Verantwortung für die Führung der Geschäfte der Allgemeinen Verwaltung zu tragen haben, wenn diese Verantwortung über dem Ausmaß an Verantwortung liegt, das Gemeindebedienstete in gleicher entgeltrechtlicher Stellung zu tragen haben. Eine Funktionszulage gebührt nicht, wenn die Verantwortung bereits mit dem Monatsentgelt abgegolten wird.
+(7) Die Funktionszulage gemäß Abs. 6 ist in einem Prozentsatz der Zulage gemäß Abs. 1 bis 4 zu bemessen. Sie darf 50% dieser Zulage nicht übersteigen. Innerhalb dieser Grenze ist die Funktionszulage nach dem Grad der höheren Verantwortung zu bemessen.
+(8) Die Abberufung von der einen Anspruch auf Funktionszulage begründenden Funktion bedarf nicht der Zustimmung der Gemeindebediensteten. § 20 Abs. 1 wird hiedurch nicht berührt.
+(9) Durch die Funktionszulage gelten alle Mehraufwendungen (§ 85) der Gemeindebediensteten mit Ausnahme der Mehraufwendungen im Zusammenhang mit auswärtigen Dienstverrichtungen (§ 85 Abs. 2) oder im Zusammenhang mit der Tätigkeit als Standesbeamtin oder -beamter als abgegolten.
+(10) Abs. 4 gilt nicht, wenn Abs. 2 oder 3 anzuwenden ist.
+
 ## § 63
 <!-- {"label":"§ 63","id":"LBG40016422","since":"2015-01-01"} -->
 
 **§ 63**
 **Teuerungszulage**
 Zur Anpassung des Monatsentgelts und der in § 62 angeführten Zulagen an geänderte Lebenshaltungskosten kann die Landesregierung Teuerungszulagen - und zwar in Hundertsätzen - festsetzen. Sie können für das Monatsentgelt und die einzelnen Zulagen verschieden hoch festgesetzt werden.
+
+## § 64
+<!-- {"label":"§ 64","id":"LBG40017423","since":"2015-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+
+**§ 64**
+**Anfall und Einstellung des Monatsentgelts**
+(1) Der Anspruch auf das Monatsentgelt beginnt mit dem Tag des Dienstantritts.
+(2) Bei Änderungen des Monatsentgelts ist, wenn nicht etwas anderes festgelegt wird oder sich aus den Bestimmungen dieses Gesetzes ergibt, der Tag des Wirksamwerdens der bezüglichen Maßnahme bestimmend.
+(3) Der Anspruch auf das Monatsentgelt endet mit der Beendigung des Dienstverhältnisses. Wenn jedoch die Gemeinde ein Verschulden an dem vorzeitigen Austritt der Gemeindebediensteten trifft, so behalten diese ihre vertragsmäßigen Ansprüche auf das Monatsentgelt für den Zeitraum, der bis zur Beendigung des Dienstverhältnisses durch Ablauf der bestimmten Vertragszeit oder durch ordnungsmäßige Kündigung durch die Gemeinde hätte verstreichen müssen, unter Einrechnung dessen, was sie durch anderweitige Verwendung erworben haben. Für die ersten drei Monate dieses Zeitraums hat die Einrechnung zu unterbleiben.
+(4) Gebührt das Monatsentgelt nur für einen Teil des Monats oder ändert sich im Laufe des Monats die Höhe des Monatsentgelts, so entfällt auf jeden Kalendertag der verhältnismäßige Teil des entsprechenden Monatsentgelts.
+(5) Haben die Gemeindebediensteten die Meldung nach § 61 Abs. 5 rechtzeitig erstattet, so gebührt die Kinderzulage schon ab dem Monat, in dem die Voraussetzungen für den Anspruch eintreten.
+(6) Haben die Gemeindebediensteten die Meldung nach § 61 Abs. 5 nicht rechtzeitig erstattet, so gebührt die Kinderzulage erst von dem der Meldung nächstfolgenden Monatsersten oder, wenn die Meldung an einem Monatsersten erstattet wurde, von diesem Tag an.
 
 ## § 65
 <!-- {"label":"§ 65","id":"LBG40016424","since":"2015-01-01"} -->
@@ -984,6 +1062,31 @@ erst nach dem ersten Arbeitstag eines Kalendermonats den Dienst wieder an, so ge
 - 2. die Gemeindebediensteten eine Teilzeitbeschäftigung in Anspruch nehmen,
 gebühren den Gemeindebediensteten abweichend vom § 74 Abs. 2 bis 5 keine pauschalierten Nebengebühren der im § 74 Abs. 1 Z 1 und 3 bis 5 angeführten Art. Laufende pauschalierte Nebengebühren dieser Art erlöschen abweichend vom § 74 Abs. 7 mit dem Wirksamwerden einer Maßnahme nach den Z 1 oder 2.
 (2) Sonstige pauschalierte Nebengebühren gebühren in dem Ausmaß, das sich bei Anwendung des § 74 Abs. 2 bis 5 durch die auf Grund der Herabsetzung der Wochendienstzeit oder der Teilzeitbeschäftigung geänderten Verhältnisse ergibt. Die sich daraus ergebende Verringerung solcher pauschalierter Nebengebühren wird abweichend vom § 74 Abs. 7 für den Zeitraum wirksam, für den die Maßnahme nach Abs. 1 Z 1 oder 2 gilt.
+
+## § 76
+<!-- {"label":"§ 76","id":"LBG40017424","since":"2015-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+
+**§ 76**
+**Überstundenvergütung**
+(1) Den Gemeindebediensteten gebührt für Überstunden, die
+- 1. nicht in Freizeit oder
+- 2. gemäß § 41 Abs. 4 Z 3 oder Abs. 5 Z 3 im Verhältnis 1:1 in Freizeit
+ausgeglichen werden, eine Überstundenvergütung.
+(2) Die Überstundenvergütung umfasst
+- 1. im Falle des § 41 Abs. 4 Z 2 oder Abs. 5 Z 2 die Grundvergütung und den Überstundenzuschlag,
+- 2. im Falle des § 41 Abs. 4 Z 3 oder Abs. 5 Z 3 den Überstundenzuschlag.
+(3) Die Grundvergütung für die Überstunde ist durch die Teilung des die Bemessungsgrundlage bildenden Betrags durch die 4,33 fache Anzahl der für die Gemeindebediensteten gemäß § 33 Abs. 2 geltenden Wochenstundenzahl zu ermitteln. Die Bemessungsgrundlage besteht aus dem Monatsentgelt der Gemeindebediensteten.
+(4) Der Überstundenzuschlag beträgt
+- 1. für Überstunden gemäß § 41 Abs. 4
+  - a) außerhalb der Nachtzeit 50%,
+  - b) während der Nachtzeit (22 Uhr bis 6 Uhr) 100% und
+- 2. für Überstunden gemäß § 41 Abs. 5 25%
+der Grundvergütung.
+(5) Die Überstundenvergütung gebührt bereits vor Ablauf der im § 41 Abs. 8 angeführten Frist, wenn feststeht, dass ein Freizeitausgleich bis zum Ablauf dieser Frist nicht möglich sein wird und eine Fristerstreckung mangels Zustimmung der Gemeindebediensteten nicht in Betracht kommt.
+(6) Abrechnungszeitraum für die Überstundenvergütung ist der Kalendermonat. Die im Kalendermonat geleisteten Überstunden sind zusammenzuzählen. Für Bruchteile von Überstunden, die sich dabei ergeben, gebührt den Gemeindebediensteten der verhältnismäßige Teil der Überstundenvergütung.
+(7) Die Teilnahme an Empfängen und gesellschaftlichen Veranstaltungen begründet, auch wenn sie dienstlich notwendig ist, weder einen Anspruch auf Freizeitausgleich noch einen Anspruch auf Überstundenvergütung.
+(8) Wären zusätzliche Dienstleistungen von teilzeitbeschäftigten Gemeindebediensteten oder zusätzliche Dienstleistungen nach § 45 Abs. 3, mit denen die regelmäßige Wochendienstzeit nach § 33 Abs. 2 oder 7 überschritten wird, mit verschieden hohen Überstundenzuschlägen abzugelten, so sind zunächst jene Dienstleistungen abzugelten, für die die höheren Überstundenzuschläge gebühren.
+(9) Der Zuschlag nach Abs. 4 Z 2 gebührt nicht, wenn bei gleitender Dienstzeit die Wochendienstzeit innerhalb des Kalendermonats im Durchschnitt nicht überschritten wird.
 
 ## § 77
 <!-- {"label":"§ 77","id":"LBG40016436","since":"2015-01-01"} -->
@@ -1402,6 +1505,30 @@ betraut zu werden. Bei der Zuweisung eines Arbeitsplatzes einer anderen Dienstst
 (2) Die Zeit einer Bildungskarenz wird mit dem Tag des Wiederantritts des Dienstes zur Hälfte für die Vorrückung wirksam.
 (3) § 11 Abs. 3 des Arbeitsvertragsrechts-Anpassungsgesetzes und § 110 Abs. 1 sind auf die Bildungskarenz sinngemäß anzuwenden.
 
+## § 112
+<!-- {"label":"§ 112","id":"LBG40017425","since":"2015-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+
+**§ 112**
+**Sonderurlaub**
+(1) Den Gemeindebediensteten kann aus wichtigen persönlichen oder familiären Gründen oder aus einem sonstigen besonderen Anlass ein Sonderurlaub nach Maßgabe der Abs. 4 und 5 gewährt werden.
+(2) Für die Zeit des Sonderurlaubs behalten die Gemeindebediensteten den Anspruch auf die vollen Bezüge.
+(3) Der Sonderurlaub darf nur gewährt werden, wenn keine zwingenden dienstlichen Erfordernisse entgegenstehen, und die dem Anlass angemessene Dauer nicht übersteigen.
+(4) Ein Sonderurlaub kann nach vorheriger Meldung an die Gemeinde insbesondere beansprucht werden
+- 1. im Ausmaß von einem Arbeitstag anlässlich
+  - a) der Niederkunft der Ehegattin oder der Lebensgefährtin,
+  - b) der Eheschließung der Kinder,
+  - c) des Todes von Schwiegereltern, Großeltern und Geschwistern;
+- 2. im Ausmaß von zwei Arbeitstagen anlässlich
+  - a) des Todes der Ehegattin oder des Ehegatten, der Lebensgefährtin oder des Lebensgefährten, eigener Kinder oder eines Elternteils,
+  - b) der Übersiedlung des eigenen Haushalts.
+(5) Ein Sonderurlaub kann mit Genehmigung der Bürgermeisterin oder des Bürgermeisters insbesondere gewährt werden
+- 1. im Ausmaß von fünf Arbeitstagen anlässlich
+  - a) der Verehelichung (bei erster Ehe oder bei Eheschließung nach erfolgtem Ableben des anderen Eheteils),
+  - b) der bevorstehenden Dienstprüfungen;
+- 2. in einem dem Anlass entsprechenden Ausmaß
+  - a) zur Ausübung einer ehrenamtlichen Tätigkeit im öffentlichen Bereich (zB als Mitglied der Freiwilligen Feuerwehr, als Mitarbeiterin oder Mitarbeiter beim Österreichischen Roten Kreuz, Arbeitersamariterbund)
+  - b) zur ehrenamtlichen Mitarbeit in kulturellen und sportlichen Organisationen.
+
 ## § 113
 <!-- {"label":"§ 113","id":"LBG40016472","since":"2015-01-01"} -->
 
@@ -1479,6 +1606,17 @@ Die Kinderzulage gebührt in ungekürzter Höhe.
 (3) Besteht während der Dienstleistungszeit ein unterschiedliches Beschäftigungsausmaß oder ändert sich dieses während der Dienstleistungszeit, ist Abs. 1 mit der Maßgabe anzuwenden, dass das Monatsentgelt während der (restlichen) Dienstleistungszeit bei möglichst gleichmäßiger Aufteilung über die (restliche) Rahmenzeit höchstens in dem Ausmaß gebührt, das dem jeweiligen Beschäftigungsausmaß entspricht. Wird die Freistellung vorzeitig beendet, so sind die Bezüge entsprechend der Dauer der abgelaufenen Rahmenzeit abzurechnen. Gegen eine sich daraus allenfalls ergebende Forderung der Gemeinde kann Empfang in gutem Glauben nicht eingewendet werden.
 (4) Wird das Sabbatical vorzeitig beendet, sind die während des abgelaufenen Teiles der Rahmenzeit gebührenden Bezüge unter Berücksichtigung der bis zur Beendigung tatsächlich erbrachten Dienstleistung neu zu berechnen. Eine sich daraus allenfalls ergebende Forderung der Gemeinde ist, sofern möglich, durch Abzug von den Bezügen der Gemeindebediensteten hereinzubringen; gegen eine solche Forderung kann Verbrauch in gutem Glauben nicht eingewendet werden. Besteht wegen Karenz kein Anspruch auf Bezüge, ist die Forderung der Gemeinde auf Antrag bis zum Wiederantritt des Dienstes zu stunden.
 
+## § 118
+<!-- {"label":"§ 118","id":"LBG40017426","since":"2015-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+
+**§ 118**
+**Dienstbefreiung - Kuraufenthalt**
+(1) Den Gemeindebediensteten ist, sofern nicht zwingende dienstliche Gründe entgegenstehen, auf Antrag für die Dauer eines Kuraufenthaltes Dienstbefreiung zu gewähren, wenn
+- 1. ein Sozialversicherungsträger oder das Bundesamt für Soziales und Behindertenwesen die Kosten der Kur trägt oder einen Kurkostenbeitrag leistet und
+- 2. die Kur in der Benützung einer Mineralquelle oder eines Moorbades oder im Aufenthalt in einem vorgeschriebenen Klima oder in der therapeutischen Anwendung von kaltem Wasser (sogenannte „Kneipp-Kur“) besteht und ärztlich überwacht wird.
+(2) Den Gemeindebediensteten ist, sofern nicht zwingende dienstliche Gründe entgegenstehen, auf Antrag auch für die Dauer der Unterbringung in einem Genesungsheim Dienstbefreiung zu gewähren, wenn die Gemeindebediensteten zur völligen Herstellung der Gesundheit von einem Sozialversicherungsträger oder einem Bundesamt für Soziales und Behindertenwesen nach einem chirurgischen Eingriff oder nach einer schweren Erkrankung in ein Genesungsheim eingewiesen werden und die Kosten des Aufenthaltes im Genesungsheim vom Bundesamt für Soziales und Behindertenwesen oder vom Sozialversicherungsträger satzungsgemäß getragen werden.
+(3) Eine Dienstbefreiung nach Abs. 1 und 2 gilt als eine durch Krankheit verursachte Abwesenheit vom Dienst.
+
 ## § 119
 <!-- {"label":"§ 119","id":"LBG40016478","since":"2015-01-01"} -->
 
@@ -1527,6 +1665,35 @@ Auf Gemeindebedienstete, die zum Ausbildungs- oder Präsenzdienst einberufen ode
 **Eingetragene Partnerschaft**
 Folgende Bestimmungen dieses Gesetzes sind auf eingetragene Partnerinnen und Partner von Gemeindebediensteten nach dem Bundesgesetz über die eingetragene Partnerschaft (Eingetragene Partnerschaft-Gesetz - EPG) sinngemäß anzuwenden: § 112 Abs. 4 und 6, § 113 Abs. 2, § 130 Abs. 3 und 4.
 
+## § 125
+<!-- {"label":"§ 125","id":"LBG40017427","since":"2015-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+
+**IV. HAUPTSTÜCK**
+**Beendigung des Dienstverhältnisses**
+**§ 125**
+**Endigungsgründe**
+(1) Das Dienstverhältnis der Gemeindebediensteten endet
+- 1. durch Tod oder
+- 2. durch einverständliche Lösung oder
+- 3. durch Zeitablauf nach § 71 Abs. 9 oder
+- 4. durch vorzeitige Auflösung oder
+- 5. - wenn es auf bestimmte Zeit eingegangen worden ist - mit dem Ablauf der Zeit, für die es eingegangen wurde, oder mit dem Abschluss der Arbeit, auf die es abgestellt war, oder
+- 6. - wenn es auf unbestimmte Zeit eingegangen worden ist - durch Kündigung mit Ablauf der Kündigungsfrist oder
+- 7. durch Begründung eines Dienstverhältnisses zum Bund als Mitglied des Bundesverwaltungsgerichtes oder des Bundesfinanzgerichtes oder zu einem Land (zur Gemeinde Wien) als Mitglied eines Landesverwaltungsgerichtes.
+(2) Ein Dienstverhältnis auf Probe kann von jedem Vertragsteil jederzeit gelöst werden.
+(3) Eine entgegen den Vorschriften des § 127 ausgesprochene Kündigung ist rechtsunwirksam. Eine entgegen den Vorschriften des § 126 ausgesprochene Entlassung gilt als Kündigung, wenn der angeführte Auflösungsgrund einen Kündigungsgrund im Sinne des § 127 Abs. 2 oder 3 darstellt; liegt auch kein Kündigungsgrund vor, so ist die ausgesprochene Entlassung rechtsunwirksam.
+(4) In den Fällen des Abs. 3 ist § 64 Abs. 3 zweiter und dritter Satz sinngemäß anzuwenden.
+(5) Gemeindebedienstete haben der Gemeinde im Fall des Endens des Dienstverhältnisses durch einverständliche Lösung (Abs. 1 Z 2), durch vorzeitige Auflösung (§ 126) oder durch Kündigung (§ 127) die Ausbildungskosten zu ersetzen. Der Ersatz der Ausbildungskosten reduziert sich pro vollendetem Monat des Dienstverhältnisses nach der Beendigung der Ausbildung um ein Sechzigstel. Der Ersatz der Ausbildungskosten entfällt, wenn
+- 1. das Dienstverhältnis vom Dienstgeber aus den im § 127 Abs. 2 Z 2 und 5 und Abs. 3 angeführten Gründen gekündigt worden ist oder
+- 2. die Gemeindebediensteten aus den im § 126 Abs. 5 angeführten wichtigen Gründen aus dem Dienstverhältnis ausgetreten sind oder
+- 3. die Ausbildungskosten für die betreffende Verwendung das Sechsfache des Gehalts der Gehaltsstufe 2 der Dienstklasse V einer Landesbeamtin oder eines Landesbeamten der Allgemeinen Verwaltung zuzüglich allfälliger Teuerungszulagen nicht übersteigen.
+(6) Bei der Ermittlung der Ausbildungskosten sind
+- 1. die Kosten einer Grundausbildung,
+- 2. die Kosten, die der Gemeinde aus Anlass der Vertretung der Gemeindebediensteten während der Ausbildung erwachsen sind, und
+- 3. die den Gemeindebediensteten während der Ausbildung zugeflossenen Bezüge, mit Ausnahme der durch die Teilnahme an der Ausbildung verursachten Reisegebühren,
+nicht zu berücksichtigen.
+(7) Bei der Reduktion der Ausbildungskosten nach Abs. 5 zweiter Satz sind Zeiten eines Karenzurlaubs, mit Ausnahme einer Karenz nach dem Bgld. MVKG, nicht zu berücksichtigen.
+
 ## § 126
 <!-- {"label":"§ 126","id":"LBG40016485","since":"2015-01-01"} -->
 
@@ -1548,6 +1715,28 @@ so gilt das Dienstverhältnis mit dem Zeitpunkt des Eintritts der Rechtskraft de
 - 1. bei Gemeindebediensteten in einer gemäß § 6 Abs. 2 Inländern vorbehaltenen Verwendung für den Fall des Verlustes der österreichischen Staatsbürgerschaft;
 - 2. bei anderen Gemeindebediensteten bei Wegfall der Erfüllung der Aufnahmeerfordernisse gemäß § 6 Abs. 1 Z 1 lit. b, wenn nicht die Nachsicht nach § 6 Abs. 4 vor dem Wegfall erteilt worden ist.
 (5) Ein wichtiger Grund, der die Gemeindebediensteten zur vorzeitigen Auflösung des Dienstverhältnisses (Austritt) berechtigt, liegt insbesondere vor, wenn die Gemeindebediensteten zur Dienstleistung unfähig werden oder die Dienstleistung ohne Schaden für ihre Gesundheit nicht mehr fortsetzen können.
+
+## § 127
+<!-- {"label":"§ 127","id":"LBG40017428","since":"2015-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+
+**§ 127**
+**Kündigung**
+(1) Die Gemeinde kann ein Dienstverhältnis, das ununterbrochen ein Jahr gedauert hat, nur schriftlich und mit Angabe des Grundes kündigen.
+(2) Ein Grund, der die Gemeinde nach Ablauf der im Abs. 1 genannten Frist zur Kündigung berechtigt, liegt insbesondere vor, wenn die Gemeindebediensteten
+- 1. ihre Dienstpflicht gröblich verletzen, sofern nicht die Entlassung in Frage kommt,
+- 2. sich für die Erfüllung der dienstlichen Aufgaben als gesundheitlich ungeeignet erweisen,
+- 3. den im allgemeinen erzielbaren angemessenen Arbeitserfolg trotz Ermahnungen nicht erreichen, sofern nicht die Entlassung in Frage kommt,
+- 4. aus Gründen, die sie zu vertreten haben oder die in ihrer Person gelegen sind,
+  - a) eine Grundausbildung nach § 15 Abs. 2 nicht innerhalb der in dieser Bestimmung festgelegten Frist erfolgreich absolviert oder
+  - b) eine im Dienstvertrag vereinbarte Fachprüfung nicht rechtzeitig und mit Erfolg ablegt oder
+  - c) eine sonstige durch Ausbildungsvorschriften vorgesehene dienstliche Ausbildung nicht innerhalb einer gesetzten Frist absolviert,
+- 5. handlungsunfähig werden,
+- 6. ein Verhalten setzen oder gesetzt haben, das nicht geeignet ist, das Vertrauen der Allgemeinheit in die sachliche Wahrnehmung ihrer dienstlichen Aufgaben aufrechtzuerhalten, sofern nicht die Entlassung in Frage kommt,
+- 7. vor dem Zeitpunkt der Beendigung des Dienstverhältnisses das für Leistungen aus dem Versicherungsfall des Alters in der gesetzlichen Pensionsversicherung für männliche Versicherte vorgeschriebene Anfallsalter erreicht haben,
+- 8. das 65. Lebensjahr vollendet haben, und einen Anspruch auf einen Ruhegenuss aus einem öffentlichen Dienstverhältnis haben oder mit Erfolg geltend machen können.
+(3) Die Gemeinde kann das Dienstverhältnis der Gemeindebediensteten auch wegen einer Änderung des Arbeitsumfangs, der Organisation des Dienstes oder der Arbeitsbedingungen kündigen, wenn eine Weiterbeschäftigung in einer ihrer Einstufung entsprechenden Verwendung nicht möglich ist, es sei denn, die Kündigungsfrist würde in einem Zeitpunkt enden, in dem sie das 45. Lebensjahr vollendet und bereits fünfzehn Jahre in diesem Dienstverhältnis zugebracht haben.
+(4) Gemeindebedienstete dürfen nicht wegen Bedarfsmangels (Abs. 3) gekündigt werden, wenn sie im Rahmen ihrer Dienstverhältnisse mit einer zeitlich begrenzten Funktion betraut sind oder betraut waren.
+(5) Hinsichtlich der Kündigungsbeschränkungen bei weiblichen Gemeindebediensteten vor und nach ihrer Niederkunft gelten die allgemeinen gesetzlichen Vorschriften.
 
 ## § 128
 <!-- {"label":"§ 128","id":"LBG40016487","since":"2015-01-01"} -->
@@ -1669,6 +1858,32 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 **§ 133**
 **Zeugnis**
 Beim Ausscheiden aus dem Dienstverhältnis ist den Gemeindebediensteten ein schriftliches Zeugnis über die Dauer und die Art ihrer Dienstleistung auszustellen.
+
+## § 134
+<!-- {"label":"§ 134","id":"LBG40017429","since":"2015-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+
+**V. HAUPTSTÜCK**
+**Zuständigkeit**
+**§ 134**
+**Zuständigkeit der Kollegialorgane**
+Zuständiges Organ zur Vertretung der Gemeinde in Dienstrechtsangelegenheiten der Gemeindebediensteten ist, unbeschadet der Bestimmung des § 2,
+- 1. der Gemeindevorstand
+  - a) zur Bewilligung eines Sonderurlaubs von mehr als zwei Wochen und zur Bewilligung eines Karenzurlaubs, auf den kein Rechtsanspruch besteht,
+  - b) zur befristeten Aufnahme von Bediensteten für länger als sechs Monate, jedoch nicht für mehr als ein Jahr, sowie zur Änderung ihrer Dienstverträge,
+  - c) zur befristeten Aufnahme von Bediensteten zur Vertretung, wenn der Vertretungsfall ein Beschäftigungsverbot oder eine Karenz nach dem Bgld. MVKG oder nach gleichartigen bundesgesetzlichen Vorschriften ist, sowie zur Änderung ihrer Dienstverträge,
+  - d) zur befristeten Verlängerung von Dienstverhältnissen, wenn hiedurch eine Gesamtdauer des Dienstverhältnisses von sechs Monaten aber nicht von einem Jahr überschritten wird, sowie in den Fällen der lit. c,
+  - e) zur einverständlichen Lösung des Dienstverhältnisses gemäß § 125 Abs. 1 Z 2, soweit nicht gemäß § 25 Abs. 2 Z 4 der Burgenländischen Gemeindeordnung 2003 – Bgld. GemO 2003, LGBl. Nr. 55/2003, die Bürgermeisterin oder der Bürgermeister zuständig ist, sowie zum Abschluss einer Vereinbarung über eine Abfertigung gemäß § 130 Abs. 2 Z 7,
+  - f) zur vorzeitige Auflösung des Dienstverhältnisses gemäß § 126, soweit nicht gemäß § 25 Abs. 2 Z 4 Bgld. GemO 2003 die Bürgermeisterin oder der Bürgermeister zuständig ist,
+  - g) zur Kündigung des Dienstverhältnisses gemäß § 127,
+  - h) zur Zuerkennung und Bemessung von Erschwerniszulagen (§ 83), Gefahrenzulagen (§ 84) und Aufwandsentschädigungen (§ 85).
+- 2. der Gemeinderat
+  - a) zur Erlassung von Verordnungen,
+  - b) zur Entsendung von Gemeindebediensteten (§ 30),
+  - c) zur unbefristeten oder zur befristeten Aufnahme von Gemeindebediensteten für länger als ein Jahr sowie zur Änderung ihrer Dienstverträge,
+  - d) zur unbefristeten oder zur befristeten Verlängerung von Dienstverhältnissen, wenn hiedurch eine Gesamtdauer des Dienstverhältnisses von einem Jahr überschritten wird,
+  - e) zum Abschluss von Sonderverträgen (§ 14),
+  - f) zur Bestellung und Abberufung von Leiterinnen oder Leitern des Gemeindeamtes (§§ 18 und 20),
+  - g) sowie zur Zuerkennung und Bemessung von Belohnungen (§ 82) und von sonstigen in diesem Gesetz vorgesehenen Leistungen, auf die kein Rechtsanspruch besteht, sowie von freiwilligen Sozialleistungen.
 
 ## § 135
 <!-- {"label":"§ 135","id":"LBG40016494","since":"2015-01-01"} -->
@@ -1881,6 +2096,37 @@ Bei Betreuungspersonen mit einer Gesamtverwendungsdauer von weniger als fünf Ja
 (2) Vor dem Inkrafttreten der in § 15 Abs. 3 vorgesehenen Verordnung der Landesregierung erfolgreich abgelegte Teilprüfungen oder Prüfungsabschnitte sind auf die Grundausbildung anzurechnen. Die begonnene Grundausbildung ist nach den Bestimmungen der von der Landesregierung aufgrund des § 15 Abs. 3 zu erlassenden Verordnung abzuschließen. Erfolgte Anrechnungen behalten ihre Gültigkeit.
 (3) Bis zum Inkrafttreten der in § 15 Abs. 3 vorgesehenen Verordnung der Landesregierung sind auf die Grundausbildung der Gemeindebediensteten die Grundausbildungsverordnungen für die Landesbediensteten, hinsichtlich der Gemeindebediensteten der Entlohnungsgruppe gv2 zusätzlich auch der 3. Abschnitt des I. Teils des Gemeindebedienstetengesetzes 1971, mit der Maßgabe weiterhin sinngemäß anzuwenden, dass die Besonderheiten des Gemeindedienstes, insbesondere bei der Gestaltung der Ausbildungs- und Prüfungsinhalte, der Ausbildungslehrgänge und des Prüfungsverfahrens, zu berücksichtigen sind.
 
+## § 155
+<!-- {"label":"§ 155","id":"LBG40017430","since":"2015-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+
+**§ 155**
+**Vorrückungsstichtag**
+(1) Auf Gemeindebedienstete, die
+- 1. vor dem 1. September 1995 in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft eingetreten und
+- 2. seither ohne Unterbrechung in einem Dienstverhältnis oder in mehreren Dienstverhältnissen zu einer inländischen Gebietskörperschaft oder zu inländischen Gebietskörperschaften gestanden sind,
+sind die Regelungen des § 26 VBG oder des § 12 GehG über die Berücksichtigung sonstiger Zeiten in der bis zum Ablauf des 31. August 1995 nach dem Landesvertragsbedienstetengesetz 1985 oder dem Landesbeamtengesetz 1985, jeweils in Verbindung mit dem Gemeindebedienstetengesetz 1971, für die Gemeindebediensteten geltenden Fassung weiterhin anzuwenden.
+(2) Auf Aufnahmen in das Dienstverhältnis, die vor dem 1. September 2002 erfolgten, ist anstelle des § 67 Abs. 10 und 11 § 26 Abs. 3 VBG, § 12 Abs. 3 GehG oder § 10 Abs. 9 LBBG 2001 in der bis zum 31. August 2002 für die Gemeindebediensteten geltenden Fassung weiterhin anzuwenden.
+(3) Eine Neufestsetzung des Vorrückungsstichtages und der daraus resultierenden besoldungs(entgelt)rechtlichen Stellung aufgrund der §§ 66 und 67 erfolgt nur auf Antrag.
+(4) Auf Personen, die keinen korrekten Antrag nach Abs. 3 und 6 stellen,
+- 1. sind § 3 Abs. 3 sowie §§ 19 und 26 Abs. 1 VBG oder §§ 8 und 10 Abs. 1 LBBG 2001 weiterhin in der am 31. Dezember 2003 für die Gemeindebediensteten geltenden Fassung mit der Maßgabe anzuwenden, dass für nach dem Bgld. GemBÜG übergeleitete Gemeindebedienstete an die Stelle eines zweijährigen Vorrückungszeitraumes ein vierjähriger Vorrückungszeitraum tritt, und
+- 2. ist § 67 Abs. 2 nicht anzuwenden.
+(5) Auf Personen, die am Tag der Kundmachung des Gesetzes LGBl. Nr. 80/2001 (23. Dezember 2011) in einem Dienstverhältnis zur Gemeinde standen, sind die Abs. 3 und 4
+- 1. sowohl bei der erstmaligen Festsetzung ihres Vorrückungsstichtages
+- 2. als auch bei dessen Festsetzung anlässlich ihrer Überleitung aus einem öffentlich-rechtlichen oder privatrechtlichen Dienstverhältnis zur Gemeinde in ein Dienstverhältnis nach diesem Gesetz
+sinngemäß anzuwenden.
+(6) Anträge gemäß Abs. 3 sind unter Verwendung des in der Anlage 2 zu § 113 Abs. 10 LBBG 2001 festgelegten Formulars zu stellen. Vertragsbediensteten, die einen Antrag gemäß Abs. 10 ohne Verwendung des Formulars stellen oder vor dem Tag der Kundmachung des Gesetzes LGBl. Nr. 80/2011 (23. Dezember 2011) die Neufestsetzung ihres Vorrückungsstichtages oder ihrer entgeltrechtlichen Stellung aufgrund von Vordienstzeiten vor dem Tag der Vollendung des 18. Lebensjahres oder die Nachzahlung von Bezügen aus diesem Anlass beantragt haben, ist aufzutragen, den Antrag unter Verwendung des Formulars binnen angemessener Frist erneut einzubringen. Wird der Antrag unter Verwendung des Formulars innerhalb der gesetzten Frist neu eingebracht, gilt er als zum ursprünglichen Zeitpunkt richtig eingebracht, ansonsten als zurückgezogen. Der Antrag kann binnen sechs Wochen nach Erhalt der Mitteilung über die Neufestsetzung der entgeltrechtlichen Stellung widerrufen werden.
+(7) Für besoldungs(entgelt)rechtliche Ansprüche, die sich aus einer Neufestsetzung des Vorrückungsstichtages ergeben, ist der Zeitraum vom 18. Juni 2009 bis zum Tag der Kundmachung des Gesetzes LGBl. Nr. 80/2011 (23. Dezember 2011) nicht auf die dreijährige Verjährungsfrist gemäß § 73 dieses Gesetzes anzurechnen.
+(8) Auf Personen, deren Vorrückungsstichtag gemäß Abs. 1 weiterhin nach § 26 VBG oder § 12 GehG in der am 31. August 1995 für Gemeindebedienstete geltenden Fassung festgesetzt ist, ist im Fall korrekter Antragstellung nach Abs. 3 und 6
+- 1. § 67 Abs. 1 mit der Maßgabe anzuwenden, dass bei der Anwendung der Z 2 lit. b sublit. bb die Obergrenze von elf Jahren entfällt, und
+- 2. § 67 Abs. 2 anzuwenden.
+(9) Für Personen, deren Vorrückungsstichtag nicht gemäß § 3b Abs. 2 des Landesvertragsbedienstetengesetzes 1985 oder gemäß § 113 Abs. 3 LBBG 2001 verbessert wurde, sind sonstige Zeiten nach § 67 Abs. 1 Z 2 lit. b sublit. bb nur bis zu weiteren drei Jahren zur Hälfte anzurechnen.
+(10) Bei der Berechnung der Dienstzeit gemäß § 89 Abs. 2 Z 2 ist bei Personen, die am 23. Dezember 2011 in einem Dienstverhältnis zur Gemeinde standen
+- 1. § 10 Abs. 1 LBBG 2001 weiterhin in der am 31. Dezember 2003 geltenden Fassung und
+- 2. § 10 Abs. 1a nicht anzuwenden.
+(11) Den in Abs. 4 angeführten Personen gebührt das höhere Urlaubsausmaß im Sinne des § 92 Abs. 1 Z 2 bereits bei einem Dienstalter von 25 Jahren. Zum Dienstalter zählt für die Ermittlung des Urlaubsausmaßes auch eine vor dem 18. Lebensjahr in einem Dienstverhältnis zur Gemeinde zurückgelegte Zeit.
+(12) § 117 Bgld. LVBG 2013 ist sinngemäß anzuwenden.
+(13) Für besoldungs(entgelt)rechtliche Ansprüche, die aus einer Verbesserung der besoldungsrechtlichen Stellung wegen einer zusätzlichen Berücksichtigung von Zeiten vor Vollendung des 18. Lebensjahres erwachsen, ist der Zeitraum ab 11. November 2014 nicht auf die dreijährige Verjährungsfrist gemäß § 73 dieses Gesetzes anzurechnen.
+
 ## § 156
 <!-- {"label":"§ 156","id":"LBG40016515","since":"2015-01-01"} -->
 
@@ -1952,9 +2198,46 @@ In Gemeindeverbänden nach dem Gemeindebedienstetengesetz 1971 tritt an die Stel
 (1) Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 Bezug genommen oder verwiesen oder dieses Gesetz für anwendbar erklärt wird, treten an die Stelle der oder zusätzlich zu den bezogenen oder verwiesenen Bestimmungen die Bestimmungen dieses Gesetzes.
 (2) Auf die in einem privatrechtlichen Dienstverhältnis zum Land, zu einer Gemeinde, einem Gemeindeverband oder zu den Freistädten Eisenstadt oder Rust stehenden Personen, die in den Anwendungsbereich des Bgld. Kindergarten- und Hortedienstrechtsgesetzes, LGBl. Nr. 30/1993, fallen, sind - abweichend von § 1 Abs. 2 Z 1 des Bgld. Kindergarten- und Hortedienstrechtsgesetzes - das VII. Hauptstück mit den aus dem Bgld. Kindergarten- und Hortedienstrechtsgesetz sich ergebenden Abweichungen sinngemäß anzuwenden. Anstelle der §§ 142, 143 Abs. 2 und 3, §§ 145, 146, 148 und 149 sind die §§ 39, 42b, 42c, 42d, 42e, 42f, 42g, 43, 44, 44d und 46 des Vertragsbedienstetengesetzes 1948 (VBG) sinngemäß anzuwenden.
 
+## § 160
+<!-- {"label":"§ 160","id":"LBG40017432","since":"2015-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+
+**§ 160**
+**Umsetzungshinweise**
+(1) Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
+- 1. Richtlinie 89/391/EWG über die Durchführung von Maßnahmen zur Verbesserung der Sicherheit und des Gesundheitsschutzes der Arbeitnehmer bei der Arbeit, ABI. Nr. L 183 vom 29.06.1989 S. 1, in der Fassung der Verodnung (EG) Nr. 1137/2008, ABl. Nr. L 311 vom 21.11.2008 S. 1,
+- 2. (entfallen mit LGBl. Nr. 48/2015)
+- 3. Richtlinie 97/81/EG zu der von UNICE, CEEP und EGB geschlossenen Rahmenvereinbarung über Teilzeitarbeit, ABl. Nr. L 014 vom 20.01.1998 S. 9,
+- 4. Richtlinie 1999/70/EG zu der EGB-UNICE-CEEP-Rahmenvereinbarung über befristete Arbeitsverträge, ABl. Nr. L 175 vom 10.07.1999 S. 43,
+- 5. Richtlinie 2000/78/EG zur Festlegung eines allgemeinen Rahmens für die Verwirklichung der Gleichbehandlung in Beschäftigung und Beruf, ABl. Nr. L 303 vom 02.12.2000 S. 16,
+- 6. Richtlinie 2001/23/EG zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Wahrung von Ansprüchen der Arbeitnehmer beim Übergang von Unternehmen, Betrieben oder Unternehmens- oder Betriebsteilen, ABl. Nr. L 082 vom 22.03.2001 S. 16,
+- 7. Richtlinie 2003/88/EG über bestimmte Aspekte der Arbeitszeitgestaltung, ABI. Nr. L 299 vom 18.11.2003 S. 9,
+- 8. Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 016 vom 23.01.2004 S. 44,
+- 9. Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedsstaaten frei zu bewegen und aufzuhalten, ABI. Nr. L 158 vom 30.04.2004 S. 77,
+- 10. Richtlinie 2005/36/EG die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, in der Fassung der Richtlinie 2013/25/EU, ABl. Nr. L 158 vom 10.06.2013 S. 368,
+- 11. Richtlinie 2006/54/EG zur Verwirklichung des Grundsatzes der Chancengleichheit und Gleichbehandlung von Männern und Frauen in Arbeits-und Beschäftigungsfragen, ABl. Nr. L 204 vom 26.07.2006 S. 23,
+- 12. Richtlinie 2009/50/EG über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hochqualifizierten Beschäftigung, ABl. Nr. L 155 vom 18.06.2009 S. 17,
+- 13. Richtlinie 2010/18/EG zur Durchführung der von BUSINESSEUROPE, UEAPME, CEEP und EGB geschlossenen überarbeiteten Rahmenvereinbarung über den Elternurlaub und zur Aufhebung der Richtlinie 96/34/EG, ABl. Nr. L 068 vom 18.03.2010 S. 13,
+- 14. Richtlinie 2011/51/EU zur Änderung der Richtlinie 2003/109/EG zur Erweiterung ihres Anwendungsbereiches auf Personen, die internationalen Schutz genießen, ABl. Nr. L 132 vom 19.05.2011 S. 1,
+- 15. Richtlinie 2011/95/EU über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Personen mit Anspruch auf internationalen Schutz, für einen einheitlichen Status für Flüchtlinge oder für Personen mit Anrecht auf subsidiären Schutz und für den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 337 vom 20.12.2011 S. 9,
+- 16. Richtlinie 2011/98/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaats aufzuhalten und zu arbeiten, sowie ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. Nr. L 343 vom 23.12.2011 S. 1.
+(2) Durch die §§ 66, 67 und 155 Abs. 3 bis 11 dieses Gesetzes wird für den Bereich der Vorrückung im Gemeindedienstverhältnis die Richtlinie 2000/78/EG zur Festlegung eines allgemeinen Rahmens für die Verwirklichung der Gleichbehandlung in Beschäftigung und Beruf, ABl. Nr. L 303 vom 02.12.2000 S. 16, im Landesrecht umgesetzt.
+
 ## § 161
 <!-- {"label":"§ 161","id":"LBG40016520","since":"2015-01-01"} -->
 
 **§ 161**
 **Eigener Wirkungsbereich**
 Die in diesem Gesetz geregelten Aufgaben der Gemeinden sind solche des eigenen Wirkungsbereiches.
+
+## § 162
+<!-- {"label":"§ 162","id":"LBG40017431","since":"2015-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+
+**§ 162**
+**Inkrafttreten, Außerkrafttreten**
+(1) Dieses Gesetz tritt mit 1. Jänner 2015 in Kraft, soweit im Folgenden nicht anderes bestimmt ist.
+(2) § 153 Abs. 2 tritt mit 1. November 2014 in Kraft.
+(3) (Verfassungsbestimmung) § 136 tritt mit 1. Jänner 2015 in Kraft.
+(4) In der Fassung des Gesetzes LGBl. Nr. 22/2015 treten in Kraft:
+- 1. § 155 Abs. 13 mit 11. November 2014,
+- 2. § 57 Abs. 1 und § 155 Abs. 7 mit 1. Jänner 2015.
+Auf § 57 Abs. 1 in der Fassung LGBl. Nr. 42/2014 beruhenden Rückforderungsansprüchen der Gemeinde kann die Einrede des gutgläubigen Verbrauchs nicht entgegengehalten werden.
