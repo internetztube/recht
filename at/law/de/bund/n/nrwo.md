@@ -13,7 +13,7 @@ language_status: "official"
 # Nationalrats-Wahlordnung 1992
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40136991","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
+<!-- {"label":"§ 1","id":"NOR40166613","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
 **I. HAUPTSTÜCK**
 **Wahlausschreibung, Einteilung des Bundesgebietes für Zwecke der Wahl, Wahlbehörden**
@@ -21,7 +21,7 @@ language_status: "official"
 **Mitgliederzahl, Wahlausschreibung, Wahlkreise**
 **Mitgliederzahl, Wahlausschreibung, Wahltag, Stichtag**
 § 1. (1) Der Nationalrat besteht aus 183 Mitgliedern, die nach den Bestimmungen dieses Bundesgesetzes gewählt werden.
-(2) Die Wahl ist von der Bundesregierung durch Verordnung im Bundesgesetzblatt auszuschreiben. Die Verordnung hat den Wahltag zu enthalten, der von der Bundesregierung im Einvernehmen mit dem Hauptausschuß des Nationalrates auf einen Sonntag oder einen gesetzlichen Feiertag festzusetzen ist. Die Verordnung hat weiters den Tag zu bestimmen, der als Stichtag gilt. Dieser darf jedoch nicht vor dem Tag der Wahlausschreibung liegen. Nach dem Stichtag bestimmen sich die in den §§ 13, 14, 16 und 25 dieses Bundesgesetzes festgesetzten Fristen sowie die Voraussetzungen des Wahlrechts (§ 21 Abs. 1) und der Wählbarkeit (§ 41).
+(2) Die Wahl ist von der Bundesregierung durch Verordnung im Bundesgesetzblatt auszuschreiben. Die Verordnung hat den Wahltag zu enthalten, der von der Bundesregierung im Einvernehmen mit dem Hauptausschuss des Nationalrates auf einen Sonntag oder einen gesetzlichen Feiertag festzusetzen ist. Die Verordnung hat weiters den Stichtag zu enthalten. Der Stichtag darf nicht vor dem Tag der Ausschreibung der Wahl und muss am zweiundachtzigsten Tag vor dem Wahltag liegen. Nach dem Stichtag bestimmen sich die in den §§ 13, 14, 16 und 25 dieses Bundesgesetzes festgesetzten Fristen sowie die Voraussetzungen des Wahlrechts (§ 21 Abs. 1) und der Wählbarkeit (§ 41).
 (3) Die Verordnung der Bundesregierung über die Wahlausschreibung ist auch in allen Gemeinden durch öffentlichen Anschlag bekanntzumachen.
 
 ## § 2
