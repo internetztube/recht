@@ -180,13 +180,13 @@ Die Verbote gemäß Z 6, 8 und 10 gelten nicht für Bedienstete der Hafenverwalt
 (11) Sind gefährliche Güter in das Gewässer gelangt, so hat der Verursacher dies unverzüglich den Organen gemäß § 38 Abs. 2 des Schifffahrtsgesetzes und der Hafenverwaltung zu melden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40101374","since":"2008-08-28"} -->
+<!-- {"label":"§ 12","id":"NOR40169286","since":"2015-01-01","amended_by":"BGBl. II Nr. 27/2015"} -->
 
 **Umschlagsanlagen für gefährliche Güter**
 § 12. (1) Der Umschlag von gefährlichen Gütern als Massengut darf nur mit hiefür geeigneten Umschlagsanlagen erfolgen; diese müssen durch eine fachkundige Person gemäß § 5 Abs. 3 des Arbeitnehmer-Innenschutzgesetzes abgenommen und mindestens jährlich durch eine fachkundige Person gemäß des ArbeitnehmerInnenschutzgesetzes überprüft werden, soweit die Arbeitnehmerschutzvorschriften nicht strengere Vorschriften enthalten.
 (2) Umschlagsanlagen für gefährliche Güter müssen so eingerichtet sein und betrieben werden, dass beim Umschlag keine gefährlichen Güter in das Wasser gelangen.
 (3) Anlagen für den Umschlag von entzündbaren gefährlichen Stoffen als Massengut müssen aus nicht brennbaren Baustoffen hergestellt sein.
-(4) Umschlagsanlagen für gefährliche Güter müssen Fluchtwege im Bereich des Vor- und des Hinterschiffes der die Anlage benützenden Schiffe bereitstellen.
+(4) Umschlagsanlagen für gefährliche Güter müssen mit mindestens einem festen Fluchtweg ausgerüstet sein, der den Bestimmungen der Nummern 1.2.1, 7.1.4.7.1, 7.1.4.77, 7.2.4.10.1, 7.2.4.77 und 8.6.3 der dem Europäischen Übereinkommen über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstraßen (ADN), BGBl. III Nr. 67/2008, beigefügten Verordnung in der ab 2015 geltenden Fassung entspricht. Sofern in den genannten Bestimmungen ein zweites Evakuierungsmittel gefordert wird, muss der Bewilligungsinhaber dessen Verfügbarkeit während des Umschlags sicherstellen.
 (5) Auf Anlagen, die für das Laden und Löschen von gefährlichen Gütern oder für das Entgasen der Ladetanks und Laderäume von Fahrzeugen bestimmt sind, dürfen nur im Hinblick auf die Sicherheit geeignete und von der Behörde hiefür zugelassene Maschinen, Einrichtungen und elektrische Betriebsmittel verwendet werden.
 (6) Der Umschlag gefährlicher Güter darf bei Nacht oder verminderter Sicht nur dann erfolgen, wenn die Umschlagsanlage und das am Umschlag beteiligte Fahrzeug durch explosionsgeschützte Leuchten so beleuchtet sind, dass alle Arbeiten sicher durchgeführt und alle Vorgänge beobachtet werden können. Ein Umschlag bei Nacht ist vorher der Hafenverwaltung anzuzeigen.
 (7) Länden für den Umschlag von explosiven Stoffen und Gegenständen mit Explosivstoffen müssen von bewohnten Objekten, öffentlichen Eisenbahnen und Straßen mit öffentlichem Verkehr mindestens 100 m und von geschlossenen Wohngebieten, Kunstbauten und Tanklagern mindestens 500 m entfernt sein. Der Umschlag darf nur bei guter Sicht vorgenommen werden. Während des Umschlages ist der Zutritt bzw. die Zufahrt zur Lände nur Personen gestattet, die mit diesen Arbeiten beschäftigt sind. Auf das Verbot ist an den Zugängen zur Lände durch die Schilder „Feuer, offenes Licht und Rauchen Verboten“, „Zutritt für Unbefugte verboten“ und „Warnung vor explosionsgefährlichen Stoffen“ gemäß Anhang 1 der Kennzeichnungsverordnung hinzuweisen. Beim Be- oder Entladen eines Fahrzeuges dürfen keine weiteren Fahrzeuge an der Lände stilliegen; darüber hinaus ist während des Umschlages auf beiden Seiten der Lände ein Liegeverbot von mindestens 100 m Länge anzuordnen. Die Arbeitsvorgänge und Betriebsmittel für den Umschlag von Explosivstoffen sind so zu gestalten, vorzubereiten bzw. zu benützen, dass eine Gefährdung von Personen vermieden wird.
@@ -593,12 +593,22 @@ heranzuziehen. Für die Verzinsung der Errichtungskosten sind bei Fremdfinanzier
 § 55. Auf den in der Anlage 3 angeführten Teilen der Wasserstraße Donau (Beschränkungsbereiche) ist die Errichtung, Wiederverwendung oder wesentliche Änderung von Sportanlagen mit einer geringeren Aufnahmefähigkeit als für zehn Sportfahrzeuge untersagt.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40140595","since":"2012-07-01","amended_by":"BGBl. II Nr. 215/2012"} -->
+<!-- {"label":"§ 56","id":"NOR40169297","since":"2015-01-01","amended_by":"BGBl. II Nr. 27/2015"} -->
 
 **8. TEIL**
-**Überwachung**
-§ 56. (1) Die Überwachung der Einhaltung der Bestimmungen dieser Verordnung, ausgenommen der 4. Teil, obliegt den Organen gemäß § 38 Abs. 2 des Schifffahrtsgesetzes.
-(2) (Anm.: aufgehoben durch BGBl. II Nr. 215/2012)
+**Überwachung und wiederkehrende Überprüfung von Schifffahrtsanlagen**
+§ 56. (1) Die Überwachung der Einhaltung der Bestimmungen dieser Verordnung obliegt den Organen gemäß § 38 Abs. 2 des Schifffahrtsgesetzes.
+(2) Folgende Schifffahrtsanlagen sind von der Behörde wiederkehrend zu überprüfen (Nachüberprüfung):
+- 1. Umschlagsanlagen für gefährliche Güter;
+- 2. schwimmende Schifffahrtsanlagen zur Lagerung gefährlicher Stoffe oder zur Lagerung entzündbarer gefährlicher Güter;
+- 3. Fähranlagen;
+- 4. Schifffahrtsanlagen, die der Fahrgastschifffahrt dienen;
+- 5. Schifffahrtsanlagen, die der gewerbsmäßigen Schulung von Schiffsführern dienen.
+(3) Die Überprüfungsfristen, die im Fall eines schlechten Erhaltungszustandes der Anlage im Interesse der Sicherheit der Schifffahrt und von Personen diesem Erhaltungszustand angemessen zu verkürzen sind, betragen
+- 1. zwei Jahre bei Umschlagsanlagen für gefährliche Güter;
+- 2. fünf Jahre bei Fähranlagen, bei Schifffahrtsanlagen, die der Fahrgastschifffahrt oder der gewerbsmäßigen Schulung von Schiffsführern dienen, sowie bei schwimmenden Schifffahrtsanlagen zur Lagerung gefährlicher Stoffe oder zur Lagerung entzündbarer gefährlicher Güter.
+(4) Die Behörde kann die Schifffahrtsanlagen jederzeit überprüfen, wenn der Verdacht besteht, dass die Anlage den Erfordernissen des § 49 Abs. 1 des Schifffahrtsgesetzes und dieser Verordnung nicht entspricht (Überprüfung von Amts wegen).
+(5) Überprüfungen gemäß anderen Vorschriften, insbesondere nach der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000 zuletzt geändert durch BGBl. II Nr. 21/2010, und der Schifffahrt-ArbeitnehmerInnenschutzverordnung, BGBl. II Nr. 260/2009 zuletzt geändert durch BGBl. II Nr. 215/2012, bleiben unberührt.“
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40101419","since":"2008-08-28"} -->
