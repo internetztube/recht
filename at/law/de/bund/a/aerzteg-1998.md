@@ -41,7 +41,7 @@ language_status: "official"
 (3) Jeder zur selbständigen Ausübung des Berufes berechtigte Arzt ist befugt, ärztliche Zeugnisse auszustellen und ärztliche Gutachten zu erstatten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40120368","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40165435","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 § 3. (1) Die selbstständige Ausübung des ärztlichen Berufes ist ausschließlich Ärzten für Allgemeinmedizin und approbierten Ärzten sowie Fachärzten vorbehalten.
 (2) Die selbständige Ausübung des ärztlichen Berufes besteht in der eigenverantwortlichen Ausführung der im § 2 Abs. 2 und 3 umschriebenen Tätigkeiten, gleichgültig, ob solche Tätigkeiten freiberuflich oder im Rahmen eines Dienstverhältnisses ausgeübt werden.
@@ -68,7 +68,7 @@ wobei ein gleichzeitiges Tätigwerden für mehr als eine Abteilung oder Organisa
 in österreichisches Recht umgesetzt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40161721","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 4","id":"NOR40165436","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Erfordernisse zur Berufsausübung**
 § 4. (1) Zur selbständigen Ausübung des ärztlichen Berufes als approbierter Arzt, als Arzt für Allgemeinmedizin oder als Facharzt bedarf es, unbeschadet der §§ 32 bis 35, 36, 36a und 37, des Nachweises der Erfüllung der nachfolgend angeführten allgemeinen und besonderen Erfordernisse sowie der Eintragung in die Ärzteliste.
@@ -98,7 +98,7 @@ in österreichisches Recht umgesetzt.
 (6) Ist die Vorlage aller Nachweise hinsichtlich besonderer Erfordernisse durch Personen gemäß § 5b Z 3 nicht möglich, so ist von der Verpflichtung zur Vorlage abzusehen, wenn innerhalb einer angemessenen Frist vom Antragsteller glaubhaft gemacht wird, dass die betreffenden Nachweise nicht beigebracht werden können und diesen Personen Zugang zur Prüfung zum Arzt für Allgemeinmedizin oder zur Facharztprüfung zu gewähren.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40106836","since":"2007-10-20","amended_by":"BGBl. I Nr. 62/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40165437","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Automatische Anerkennung von EWR-Berufsqualifikationen**
 § 5. Folgende Berufsqualifikationen, die einem Staatsangehörigen eines EWR-Vertragsstaates oder der Schweizerischen Eidgenossenschaft sowie Personen gemäß § 5b ausgestellt worden sind, sind als ärztliche Berufsqualifikationen nach den Bestimmungen der Richtlinie 2005/36/EG automatisch anzuerkennen:
@@ -113,7 +113,7 @@ in österreichisches Recht umgesetzt.
   - b) ein ärztlicher Ausbildungsnachweis einschließlich einer im Hinblick auf die angestrebte Berufsberechtigung als Facharzt für ein in Österreich bestehendes Sonderfach entsprechenden Bescheinigung gemäß Artikel 23 oder Artikel 27 Abs. 1 oder 2 der Richtlinie 2005/36/EG.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40114432","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+<!-- {"label":"§ 5a","id":"NOR40165359","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Nicht automatische Anerkennung von EWR-Berufsqualifikationen und Drittlanddiplomen**
 § 5a. (1) Nachfolgende Berufsqualifikationen, die einem Staatsangehörigen eines EWR-Vertragsstaates oder der Schweizerischen Eidgenossenschaft sowie Personen gemäß § 5b ausgestellt und erforderlichenfalls durch den Nachweis der erfolgreich absolvierten Eignungsprüfung gemäß Abs. 2 ergänzt worden sind, sind nach den Bestimmungen der Richtlinie 2005/36/EG als ärztliche Berufsqualifikationen für die Erlangung der Berufsberechtigung als approbierter Arzt, Arzt für Allgemeinmedizin, Facharzt oder Turnusarzt anzuerkennen:
@@ -137,7 +137,7 @@ unterscheidet und der wesentliche Unterschied gemäß Z 1 oder 2 nicht durch die
 - 2. eine Bescheinigung des betreffenden Staates gemäß Z 1 darüber vorlegt, dass er drei Jahre den ärztlichen Beruf im Hoheitsgebiet dieses Staates tatsächlich und rechtmäßig ausgeübt hat.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR40161722","since":"2014-04-25"} -->
+<!-- {"label":"§ 5b","id":"NOR40107076","since":"2007-10-20","amended_by":"BGBl. I Nr. 62/2009"} -->
 
 **Gleichstellung von Drittstaatsangehörigen**
 § 5b. Personen, die nicht Staatsangehörige eines EWR-Vertragsstaates oder der Schweizerischen Eidgenossenschaft sind (Drittstaatsangehörige) und
@@ -147,7 +147,7 @@ unterscheidet und der wesentliche Unterschied gemäß Z 1 oder 2 nicht durch die
 sind Staatsangehörigen eines EWR-Vertragsstaates oder der Schweizerischen Eidgenossenschaft im Bezug auf die Anwendung der Richtlinie 2005/36/EG gleichgestellt. In den Fällen der Z 1 ergibt sich eine allfällige Einschränkung der ärztlichen Berufsberechtigung auf die Ausübung des ärztlichen Berufes im Rahmen eines Dienstverhältnisses aus dem Berechtigungsumfang des Aufenthaltstitels.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40106838","since":"2009-07-16","amended_by":"BGBl. I Nr. 62/2009"} -->
+<!-- {"label":"§ 6","id":"NOR40165438","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Verordnung über Berufsqualifikationen**
 § 6. Der Bundesminister für Gesundheit hat nach Anhörung der Österreichischen Ärztekammer durch Verordnung nähere Bestimmungen über
@@ -156,7 +156,7 @@ sind Staatsangehörigen eines EWR-Vertragsstaates oder der Schweizerischen Eidge
 zu erlassen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40114433","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+<!-- {"label":"§ 7","id":"NOR40165439","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Ausbildung zum Arzt für Allgemeinmedizin**
 § 7. (1) Personen, die die Erfordernisse für die unselbständige Ausübung des ärztlichen Berufes als Turnusarzt erfüllen und beabsichtigen, sich einer selbständigen ärztlichen Betätigung als Arzt für Allgemeinmedizin zuzuwenden, haben sich
@@ -170,7 +170,7 @@ zu unterziehen und den Erfolg der Ausbildung und Prüfung nachzuweisen (§ 26).
 (6) Nach Maßgabe zwischenstaatlicher Übereinkommen können sich auch Personen, die nicht die österreichische Staatsbürgerschaft oder die Staatsangehörigkeit einer der übrigen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum besitzen, aber die im § 4 Abs. 2 Z 2 bis 5 und Abs. 3 Z 1 angeführten Erfordernisse erfüllen, der Ausbildung zum Arzt für Allgemeinmedizin unterziehen. Sie bedürfen hiefür keiner Bewilligung gemäß § 35.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40120369","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 8","id":"NOR40165440","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Ausbildung zum Facharzt und Ausbildung in einem Additivfach**
 § 8. (1) Personen, die die Erfordernisse für die unselbständige Ausübung des ärztlichen Berufes als Turnusarzt erfüllen und beabsichtigen, sich einem Teilgebiet der Medizin als Sonderfach zur selbständigen Betätigung als Facharzt zuzuwenden, haben sich
@@ -192,7 +192,7 @@ besitzen, jedoch die im § 4 Abs. 2 Z 2 bis 5 angeführten allgemeinen Erfordern
 (6) Personen gemäß Abs. 4 und 5 bedürfen für ihre ärztliche Tätigkeit keiner Bewilligung gemäß § 35.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40048995","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
+<!-- {"label":"§ 9","id":"NOR40165441","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Ausbildungsstätten für die Ausbildung zum Arzt für Allgemeinmedizin**
 § 9. (1) Ausbildungsstätten gemäß § 7 Abs. 3 sind Krankenanstalten einschließlich Universitätskliniken und Klinischer Institute sowie sonstige Organisationseinheiten einschließlich allfälliger Untereinheiten von Medizinischen Universitäten, die von der Österreichischen Ärztekammer als Ausbildungsstätten für die Ausbildung zum Arzt für Allgemeinmedizin anerkannt worden sind. Hinsichtlich der Anerkennung von Universitätskliniken, Klinischen Instituten und sonstigen Organisationseinheiten einschließlich allfälliger Untereinheiten von Medizinischen Universitäten hat die Österreichische Ärztekammer das Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur herzustellen. Die anerkannten Ausbildungsstätten sind in das von der Österreichischen Ärztekammer geführte Verzeichnis der anerkannten Ausbildungsstätten für die Ausbildung zum Arzt für Allgemeinmedizin aufzunehmen. Soweit es sich um die Ausbildung in einem Wahlfach handelt, gelten auch die für die Ausbildung zum Facharzt anerkannten Ausbildungsstätten als Ausbildungsstätten für die Ausbildung zum Arzt für Allgemeinmedizin. Als anerkannte Ausbildungsstätten für die Ausbildung im Wahlfach Anästhesiologie und Intensivmedizin gelten alle Krankenanstalten, an denen zumindest ein Facharzt für Anästhesiologie und Intensivmedizin tätig ist.
@@ -210,7 +210,7 @@ besitzen, jedoch die im § 4 Abs. 2 Z 2 bis 5 angeführten allgemeinen Erfordern
 (9) Eine rückwirkende Anerkennung von Ausbildungsstätten für die Ausbildung zum Arzt für Allgemeinmedizin ist nur auf Antrag und nur für einen Zeitraum zulässig, in dem die hiefür geltenden Voraussetzungen ohne Unterbrechung vorgelegen sind. Die Anerkennung als Ausbildungsstätte für die Ausbildung zum Arzt für Allgemeinmedizin ist von der Österreichischen Ärztekammer zurückzunehmen oder einzuschränken, wenn sich die für die Anerkennung als Ausbildungsstätte maßgeblichen Umstände geändert haben oder nachträglich hervorkommt, dass eine für die Anerkennung erforderliche Voraussetzung schon ursprünglich nicht bestanden hat. Betrifft die Entscheidung Universitätskliniken, Klinische Institute oder sonstige Organisationseinheiten einschließlich allfälliger Untereinheiten von Medizinischen Universitäten, so hat die Österreichische Ärztekammer das Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur herzustellen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40106842","since":"2009-07-16","amended_by":"BGBl. I Nr. 62/2009"} -->
+<!-- {"label":"§ 10","id":"NOR40165442","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Ausbildungsstätten für die Ausbildung zum Facharzt**
 § 10. (1) Ausbildungsstätten gemäß § 8 Abs. 1 sind Abteilungen und sonstige Organisationseinheiten von Krankenanstalten einschließlich Universitätskliniken und Klinischer Institute sowie sonstige Organisationseinheiten einschließlich allfälliger Untereinheiten von Medizinischen Universitäten, Untersuchungsanstalten der Gesundheitsverwaltung sowie arbeitsmedizinische Zentren gemäß § 80 des ArbeitnehmerInnenschutzgesetzes (ASchG), BGBl. Nr. 450/1994, die von der Österreichischen Ärztekammer als Ausbildungsstätten für die Ausbildung zum Facharzt eines Sonderfaches anerkannt worden sind. Hinsichtlich der Anerkennung von Universitätskliniken, Klinischen Instituten und sonstigen Organisationseinheiten einschließlich allfälliger Untereinheiten von Medizinischen Universitäten hat die Österreichische Ärztekammer das Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur herzustellen. Die anerkannten Ausbildungsstätten sind in das von der Österreichischen Ärztekammer geführte Verzeichnis der anerkannten Ausbildungsstätten für die Ausbildung zum Facharzt eines Sonderfaches aufzunehmen. Die Ausbildung in einem Nebenfach kann auch an einer für die Ausbildung zum Arzt für Allgemeinmedizin anerkannten Ausbildungsstätte erfolgen.
@@ -235,7 +235,7 @@ berechtigten Facharzt des betreffenden Sonderfaches beschäftigt.
 (13) Die Österreichische Ärztekammer hat zur Qualitätsoptimierung der fachärztlichen Ausbildung unter Mitwirkung der Ärztekammern in den Bundesländern und der Träger von Ausbildungsstätten bis zum 31. Dezember 2006 ein Konzept über die mögliche Ausgestaltung einer Rotation in der Ausbildung zum Facharzt zu erstellen. Das Konzept hat Rotationsmodelle zu enthalten, wobei insbesondere die organisationsrechtlichen, dienstrechtlichen und haftungsrechtlichen Rahmenbedingungen sowie die persönlichen Bedürfnisse der rotierenden Turnusärzte entsprechend zu berücksichtigen sind.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40048998","since":"2005-01-01","amended_by":"BGBl. I Nr. 140/2003"} -->
+<!-- {"label":"§ 11","id":"NOR40165600","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Ausbildungsstätten für die ergänzende spezielle Ausbildung auf einem Teilgebiet eines Sonderfaches**
 § 11. (1) Ausbildungsstätten für die Ausbildung in einem Additivfach sind Abteilungen und sonstige Organisationseinheiten von Krankenanstalten einschließlich Universitätskliniken und Klinischer Institute sowie sonstige Organisationseinheiten einschließlich allfälliger Untereinheiten von Medizinischen Universitäten sowie Untersuchungsanstalten der Gesundheitsverwaltung, die von der Österreichischen Ärztekammer als Ausbildungsstätten für die Ausbildung in einem Additivfach anerkannt worden sind. Hinsichtlich der Anerkennung von Universitätskliniken, Klinischen Instituten und sonstigen Organisationseinheiten einschließlich allfälliger Untereinheiten von Medizinischen Universitäten hat die Österreichische Ärztekammer das Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur herzustellen. Die anerkannten Ausbildungsstätten sind in das von der Österreichischen Ärztekammer geführte Verzeichnis der anerkannten Ausbildungsstätten für die Ausbildung in einem Additivfach aufzunehmen.
@@ -254,7 +254,7 @@ berechtigten Facharzt des betreffenden Sonderfaches beschäftigt.
 (9) Die Österreichische Ärztekammer kann auf Antrag des Trägers einer anerkannten Ausbildungsstätte unter Wahrung der Qualität der Ausbildung sowie hinsichtlich Universitätskliniken, Klinischer Institute und sonstiger Organisationseinheiten einschließlich allfälliger Untereinheiten von Medizinischen Universitäten im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur über Abs. 3 hinaus weitere Ausbildungsstellen festsetzen, die ausschließlich von Personen gemäß § 8 Abs. 5 besetzt werden können, sofern die Ausbildungskosten, einschließlich der Kosten aus Arbeitsverhältnissen, nachweislich aus Mitteln des Herkunftsstaates, der Weltgesundheitsorganisation, von Einrichtungen der Entwicklungshilfe oder anderen vergleichbaren internationalen oder supranationalen Organisationen getragen werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40106844","since":"2009-07-16","amended_by":"BGBl. I Nr. 62/2009"} -->
+<!-- {"label":"§ 12","id":"NOR40165601","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Lehrpraxen**
 § 12. (1) Als anerkannte Lehrpraxen im Sinne der §§ 7 Abs. 4 und 8 Abs. 2 gelten die Ordinationsstätten jener Ärzte für Allgemeinmedizin und Fachärzte, denen von der Österreichischen Ärztekammer die Bewilligung zur Ausbildung von Ärzten zum Arzt für Allgemeinmedizin oder zum Facharzt erteilt worden ist. Solche Ärzte sind in das von der Österreichischen Ärztekammer geführte Verzeichnis der Lehrpraxisinhaber aufzunehmen.
@@ -268,7 +268,7 @@ Die gemäß Z 1 erforderliche Berufserfahrung hat der Lehrpraxisinhaber durch ei
 (6) Der Lehrpraxisinhaber hat den in seiner Lehrpraxis beschäftigten Turnusarzt bis längstens 15. Jänner und 15. Juli eines Jahres schriftlich im Wege der Landesärztekammer der Österreichischen Ärztekammer unter Angabe des Namens und des Geburtsdatums jeweils zum Stichtag 1. Jänner und 1. Juli eines jeden Jahres bekannt zu geben.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40106845","since":"2009-07-16","amended_by":"BGBl. I Nr. 62/2009"} -->
+<!-- {"label":"§ 12a","id":"NOR40165602","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Lehrgruppenpraxen**
 § 12a. (1) Als anerkannte Lehrgruppenpraxen im Sinne der §§ 7 Abs. 4 und 8 Abs. 2 gelten jene Gruppenpraxen (§ 52a), denen von der Österreichischen Ärztekammer die Bewilligung zur Ausbildung von Ärzten zum Arzt für Allgemeinmedizin oder zum Facharzt erteilt worden ist. Solche Lehrgruppenpraxen sind in das von der Österreichischen Ärztekammer geführte Verzeichnis der Lehrgruppenpraxen aufzunehmen.
@@ -286,7 +286,7 @@ Die nach Z 3 erforderliche Berufserfahrung hat die Lehrgruppenpraxis durch eine 
 (8) Die Turnusärzte sind von dem für die jeweilige Ausbildung verantwortlichen Gesellschafter der anerkannten Lehrgruppenpraxis bis längstens 15. Jänner und 15. Juli eines Jahres schriftlich im Wege der Landesärztekammer der Österreichischen Ärztekammer unter Angabe des Namens und des Geburtsdatums jeweils zum Stichtag 1. Jänner und 1. Juli eines jeden Jahres bekannt zu geben.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40049002","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
+<!-- {"label":"§ 13","id":"NOR40165446","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Lehrambulatorien**
 § 13. (1) Lehrambulatorien im Sinne der §§ 7 Abs. 4 und 8 Abs. 2 sind jene Krankenanstalten in der Betriebsform selbstständiger Ambulatorien, die von der Österreichischen Ärztekammer als Lehrambulatorien für die Ausbildung zum Arzt für Allgemeinmedizin oder zum Facharzt eines Sonderfaches anerkannt worden sind. Die anerkannten Lehrambulatorien sind in das von der Österreichischen Ärztekammer geführte Verzeichnis der anerkannten Lehrambulatorien aufzunehmen.
@@ -305,7 +305,7 @@ Die nach Z 3 erforderliche Berufserfahrung hat die Lehrgruppenpraxis durch eine 
 (9) Eine rückwirkende Anerkennung von Lehrambulatorien oder Festsetzung von Ausbildungsstellen ist nur auf Antrag und nur für einen Zeitraum zulässig, in dem die hiefür geltenden Voraussetzungen ohne Unterbrechung vorgelegen sind. Die Anerkennung als Lehrambulatorium oder Festsetzung einer Ausbildungsstelle ist von der Österreichischen Ärztekammer zurückzunehmen, wenn sich die für die Anerkennung als Lehrambulatorium oder für die Festsetzung einer Ausbildungsstelle maßgeblichen Umstände geändert haben oder nachträglich hervorkommt, dass eine hiefür erforderliche Voraussetzung schon ursprünglich nicht bestanden hat.
 
 ## § 13b
-<!-- {"label":"§ 13b","id":"NOR40114436","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+<!-- {"label":"§ 13b","id":"NOR40165447","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Verordnung über die Einhebung einer Bearbeitungsgebühr**
 § 13b. Die Österreichische Ärztekammer kann eine Verordnung über die Einhebung einer Bearbeitungsgebühr für die in den Angelegenheiten der
@@ -315,7 +315,7 @@ Die nach Z 3 erforderliche Berufserfahrung hat die Lehrgruppenpraxis durch eine 
 durchzuführenden Verfahren erlassen. Die Höhe der Bearbeitungsgebühr hat sich nach dem mit der Durchführung der Verfahren durchschnittlich verbundenen Personal- und Sachaufwand zu richten.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40114437","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+<!-- {"label":"§ 14","id":"NOR40165448","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Anrechnung von Zeiten ärztlicher Aus- oder Weiterbildung, Tätigkeiten und Prüfungen**
 § 14. (1) Sofern § 5a nicht zur Anwendung kommt, hat die Österreichische Ärztekammer unter der Voraussetzung der Gleichwertigkeit
@@ -337,7 +337,7 @@ auf die jeweils für die Ausbildung zum approbierten Arzt, Arzt für Allgemeinme
 (7) (Anm.: aufgehoben durch BGBl. I Nr. 144/2009)
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40114438","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+<!-- {"label":"§ 15","id":"NOR40165449","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Diplome und Bescheinigungen**
 § 15. (1) Die Österreichische Ärztekammer hat Personen, die die Ausbildungserfordernisse gemäß § 7 Abs. 1 oder § 8 Abs. 1 erfüllen, auf Antrag ein Diplom über die erfolgreiche Absolvierung einer
@@ -369,7 +369,7 @@ hat die betreffende Person auf Verlangen der Österreichischen Ärztekammer die 
 (Anm.: § 23 aufgehoben durch BGBl. I Nr. 156/2005)
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40106853","since":"2007-10-20","amended_by":"BGBl. I Nr. 62/2009"} -->
+<!-- {"label":"§ 24","id":"NOR40165450","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Verordnung über die Ärzte-Ausbildung**
 § 24. (1) Der Bundesminister für Gesundheit und Frauen hat unter Bedachtnahme auf den jeweiligen Stand der medizinisch-wissenschaftlichen Erkenntnisse nach Anhörung der Österreichischen Ärztekammer durch Verordnung Näheres zu bestimmen über
@@ -388,7 +388,7 @@ Darüber hinaus kann der Bundesminister für Gesundheit hinsichtlich der praktis
 § 25. Die Österreichische Ärztekammer kann unter Beachtung der Bestimmungen über die Ärzteausbildung Näheres über die von den Ausbildungsstätten, Lehrpraxen, Lehrgruppenpraxen und Lehrambulatorien nach Inhalt und Umfang zu erbringenden medizinischen Leistungen bestimmen (Lehr- und Lernzielkatalog).
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40049268","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
+<!-- {"label":"§ 26","id":"NOR40165451","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Erfolgsnachweis**
 § 26. (1) Der Nachweis über die mit Erfolg zurückgelegte Ausbildung zum Arzt für Allgemeinmedizin, zum Facharzt oder in einem Additivfach ist durch ein Rasterzeugnis, in dem auf Inhalt (die vermittelten Kenntnisse, Erfahrungen und Fertigkeiten) und Dauer der jeweiligen Ausbildungsfächer (Sonderfach, Hauptfach, Wahlfach, Pflichtnebenfach, Wahlnebenfach) entsprechend Bedacht genommen wird, sowie, ausgenommen die Ausbildung in einem Additivfach, durch ein Prüfungszertifikat über die mit Erfolg zurückgelegte Arztprüfung (Prüfung zum Arzt für Allgemeinmedizin oder Facharztprüfung) zu erbringen.
@@ -396,7 +396,7 @@ Darüber hinaus kann der Bundesminister für Gesundheit hinsichtlich der praktis
 (3) Die Österreichische Ärztekammer hat eine Verordnung über die Ausgestaltung und Form einschließlich der Einführung von Ausbildungsbüchern als integrative Bestandteile der Rasterzeugnisse sowie über die Ausgestaltung der Prüfungszertifikate zu erlassen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40114439","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+<!-- {"label":"§ 27","id":"NOR40165452","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Ärzteliste und Eintragungsverfahren**
 § 27. (1) Die Österreichische Ärztekammer hat in Zusammenarbeit mit den Ärztekammern in den Bundesländern die Anmeldungen für die Ausübung des ärztlichen Berufes entgegenzunehmen und eine Liste der zur Berufsausübung berechtigten Ärzte und Gruppenpraxen (Ärzteliste) jedenfalls mit folgenden Daten zu führen:
@@ -440,7 +440,7 @@ nach vollständiger Vorlage der Unterlagen zu entscheiden. Diese Frist wird im F
 (12) Die Österreichische Ärztekammer hat jede Eintragung in die Ärzteliste ohne Verzug der nach dem gewählten Berufssitz oder Dienstort oder nach dem Wohnsitz (§ 47) zuständigen Bezirksverwaltungsbehörde sowie dem Landeshauptmann mitzuteilen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40161723","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 29","id":"NOR40165453","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 § 29. (1) Der Österreichischen Ärztekammer sind vom Arzt im Wege der Ärztekammern in den Bundesländern binnen einer Woche ferner folgende schriftliche Meldungen zu erstatten:
 - 1. jede Namensänderung;
@@ -457,7 +457,7 @@ nach vollständiger Vorlage der Unterlagen zu entscheiden. Diese Frist wird im F
 (3) Näheres über die Einrichtung der Ärzteliste, über das Verfahren zur Eintragung und Streichung in diese Liste, über Inhalt und Form des Ärzteausweises und über die nach diesem Bundesgesetz an die Behörden und Ärztekammern ergehenden Meldungen ist von der Österreichischen Ärztekammer durch Verordnung zu bestimmen. Dabei ist sicherzustellen, dass das an einer geordneten Erfassung der Ärzte bestehende öffentliche Interesse gewahrt bleibt. Die Verordnung des Bundesministers für Gesundheit und Konsumentenschutz über die Ärzteliste sowie über Inhalt und Form der Ärzteausweise (Ärzteliste-Verordnung), BGBl. Nr. 392/1995, tritt mit In-Kraft-Treten der Ärzteliste-Verordnung der Österreichischen Ärztekammer außer Kraft.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40161724","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 30","id":"NOR40165454","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Auskünfte mit EWR-Bezug und Disziplinarbescheinigungen**
 § 30. (1) Die Österreichische Ärztekammer hat innerhalb ihres Wirkungsbereichs den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizerischen Eidgenossenschaft auf deren Anfrage die zur Anwendung der Richtlinie 2005/36/EG sowie der Richtlinie 2011/24/EU erforderlichen Auskünfte insbesondere im Wege des Binnenmarktinformationssystems (IMI) gemäß der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, über Personen zu erteilen, die
@@ -479,7 +479,7 @@ nach vollständiger Vorlage der Unterlagen zu entscheiden. Diese Frist wird im F
 (Anm.: Abs. 4 und 5 aufgehoben durch BGBl. I Nr. 156/2005)
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40106861","since":"2007-10-20"} -->
+<!-- {"label":"§ 32","id":"NOR12142670","since":"1998-11-11"} -->
 
 **Selbstständige Berufsausübung auf Grund einer Bewilligung**
 § 32. (1)
@@ -514,7 +514,7 @@ in Abschrift zur Kenntnis zu bringen.
 - 2. das allgemeine Erfordernis gemäß § 4 Abs. 2 erfüllt und eine Eintragung in die Ärzteliste gemäß § 27 als Arzt für Allgemeinmedizin oder Facharzt erfolgt ist.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40106862","since":"2007-10-20"} -->
+<!-- {"label":"§ 33","id":"NOR12142671","since":"1998-11-11"} -->
 
 § 33. (1)
 Die Österreichische Ärztekammer hat Personen, die
@@ -546,13 +546,13 @@ in Abschrift zur Kenntnis zu bringen.
 - 2. das allgemeine Erfordernis gemäß § 4 Abs. 2 erfüllt und eine Eintragung in die Ärzteliste gemäß § 27 als Arzt für Allgemeinmedizin oder Facharzt erfolgt ist.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40071967","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+<!-- {"label":"§ 34","id":"NOR40165455","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Professoren mit ausländischen medizinischen Doktoraten**
 § 34. Die im Ausland erworbenen medizinischen Doktorate der Professoren eines medizinischen Faches, die aus dem Ausland berufen und an einer österreichischen Universität zu Universitätsprofessoren ernannt sind, gelten als in Österreich nostrifizierte Doktorate. Besitzen diese Professoren die venia docendi für das gesamte Gebiet eines medizinischen Sonderfaches, gelten sie als Fachärzte dieses Sonderfaches. Ist ihre venia docendi auf ein Teilgebiet des Sonderfaches beschränkt, so sind sie nur zur selbständigen Ausübung des ärztlichen Berufes in Universitätskliniken, Klinischen Instituten und sonstigen Organisationseinheiten einschließlich allfälliger Untereinheiten von Medizinischen Universitäten auf jenem Gebiet berechtigt, für das sie die venia docendi besitzen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40106864","since":"2007-10-20","amended_by":"BGBl. I Nr. 62/2009"} -->
+<!-- {"label":"§ 35","id":"NOR40165456","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Ärztliche Tätigkeit in unselbstständiger Stellung zu Studienzwecken**
 § 35. (1) Eine ärztliche Tätigkeit nur in unselbständiger Stellung und nur zu Studienzwecken dürfen ausüben:
@@ -596,7 +596,7 @@ sind, jedoch nicht gemäß § 4 zur ärztlichen Berufsausübung berechtigt sind 
 (2) Ärzte gemäß Abs. 1 sind ab dem Tag der Aufnahme der Ausübung des ärztlichen Berufes ordentliche Kammermitglieder jener Ärztekammer, in deren Bereich sie den ärztlichen Beruf ausüben. Sie sind unbeschadet der Nichtanwendung des § 69 verpflichtet, die von der Ärztekammer im Rahmen ihres gesetzlichen Wirkungskreises gefassten Beschlüsse, die das Ansehen der in Österreich tätigen Ärzteschaft oder die Berufspflichten betreffen, zu befolgen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40150140","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 37","id":"NOR40165457","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Freier Dienstleistungsverkehr**
 § 37. (1) Staatsangehörige eines EWR-Vertragsstaates oder der Schweizerischen Eidgenossenschaft, die den ärztlichen Beruf in einem der übrigen EWR-Vertragsstaaten oder der Schweizerischen Eidgenossenschaft rechtmäßig ausüben, dürfen von ihrem ausländischen Berufssitz oder Dienstort aus im Rahmen des Dienstleistungsverkehrs in Österreich unter der entsprechenden Berufsbezeichnung gemäß § 43 Abs. 2 ärztlich tätig werden. Die Erbringung einer Dienstleistung im Sinne der folgenden Absätze liegt vor, wenn die ärztliche Tätigkeit vorübergehend und gelegentlich erfolgt, was im Einzelfall, insbesondere anhand der Dauer, der Häufigkeit, der regelmäßigen Wiederkehr und der Kontinuität der Tätigkeit, zu beurteilen ist.
@@ -695,7 +695,7 @@ aufgenommen werden.
 (2) Die Tätigkeit gemäß Abs. 1 darf sich längstens über sechs Monate erstrecken. Eine Verlängerung ist nicht zulässig. Nach Beendigung einer solchen Tätigkeit kann von einer weiteren Einladung im Sinne des Abs. 1 erst nach Ablauf eines Jahres Gebrauch gemacht werden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40141307","since":"2012-08-15","amended_by":"BGBl. I Nr. 80/2012"} -->
+<!-- {"label":"§ 43","id":"NOR40165458","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Berufsbezeichnungen**
 § 43. (1) Ärztliche Berufsbezeichnungen dürfen unbeschadet der besonderen Vorschriften über die Führung solcher Berufsbezeichnungen als Amtstitel nur nach Maßgabe der nachfolgenden Bestimmungen geführt werden.
@@ -712,7 +712,7 @@ aufgenommen werden.
 (7) (Anm.: aufgehoben durch BGBl. I Nr. 156/2005)
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40106875","since":"2007-10-20","amended_by":"BGBl. I Nr. 62/2009"} -->
+<!-- {"label":"§ 44","id":"NOR40165459","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 § 44. (1) Personen, die gemäß den §§ 4, 32 oder 35 zur Ausübung des ärztlichen Berufes berechtigt sind, haben im Zusammenhang mit der Ausübung des ärztlichen Berufes jene Berufsbezeichnung zu führen, mit der sie in die Ärzteliste eintragen worden sind.
 (2) Unbeschadet des Abs. 1 dürfen Staatsangehörige eines EWR-Vertragsstaates sowie der Schweizerischen Eidgenossenschaft, die zur selbständigen Ausübung des ärztlichen Berufes oder zur Erbringung von ärztlichen Dienstleistungen im Bundesgebiet berechtigt sind, die im Heimat- oder Herkunftsstaat rechtmäßige Ausbildungsbezeichnung und gegebenenfalls deren Abkürzung in der jeweiligen Sprache dieses Staates führen, sofern
@@ -720,7 +720,7 @@ aufgenommen werden.
 - 2. diese nicht mit einer Bezeichnung verwechselt werden kann, die in Österreich eine zusätzliche Ausbildung voraussetzt, die von der betreffenden Person nicht erworben worden ist.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40071974","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+<!-- {"label":"§ 45","id":"NOR40165460","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Berufssitz**
 § 45. (1) Jeder Arzt, mit Ausnahme der Ärzte gemäß den §§ 32, 33, 34 letzter Satz und 35, hat nach Maßgabe dieses Bundesgesetzes das Recht, seinen Beruf im ganzen Bundesgebiet auszuüben.
@@ -749,7 +749,7 @@ aufgenommen werden.
 § 48. Der Arzt darf die Erste Hilfe im Falle drohender Lebensgefahr nicht verweigern.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40150141","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
+<!-- {"label":"§ 49","id":"NOR40165461","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Behandlung der Kranken und Betreuung der Gesunden**
 § 49. (1) Ein Arzt ist verpflichtet, jeden von ihm in ärztliche Beratung oder Behandlung übernommenen Gesunden und Kranken ohne Unterschied der Person gewissenhaft zu betreuen. Er hat sich laufend im Rahmen anerkannter Fortbildungsprogramme der Ärztekammern in den Bundesländern oder der Österreichischen Ärztekammer oder im Rahmen anerkannter ausländischer Fortbildungsprogramme fortzubilden und nach Maßgabe der ärztlichen Wissenschaft und Erfahrung sowie unter Einhaltung der bestehenden Vorschriften und der fachspezifischen Qualitätsstandards, insbesondere aufgrund des Gesundheitsqualitätsgesetzes (GQG), BGBl. I Nr. 179/2004, das Wohl der Kranken und den Schutz der Gesunden zu wahren.
@@ -912,7 +912,7 @@ Die Nichteinhaltung von Auflagen gemäß Z 3 stellt eine Berufspflichtverletzung
 (7) Der Landeshauptmann hat der Österreichischen Ärztekammer die Zurücknahme eines Bescheids gemäß Abs. 6 unverzüglich mitzuteilen. Die Österreichische Ärztekammer hat umgehend die Streichung der Gruppenpraxis aus der Ärzteliste durchzuführen.
 
 ## § 52d
-<!-- {"label":"§ 52d","id":"NOR40161726","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 52d","id":"NOR40165462","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Berufshaftpflichtversicherung**
 § 52d. (1) Eine freiberufliche ärztliche Tätigkeit darf erst nach Abschluss und Nachweis einer Berufshaftpflichtversicherung bei einem zum Geschäftsbetrieb in Österreich berechtigten Versicherer aufgenommen werden.
@@ -936,7 +936,7 @@ eines entsprechenden Versicherungsvertrags nachzuweisen. Die Versicherer sind ve
 (4) Die Österreichische Ärztekammer kann nähere Vorschriften über die Art und Form der im Abs. 1 genannten Informationen erlassen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40080323","since":"2006-07-27","amended_by":"BGBl. I Nr. 122/2006"} -->
+<!-- {"label":"§ 54","id":"NOR40165463","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Verschwiegenheits-, Anzeige- und Meldepflicht**
 § 54. (1) Der Arzt und seine Hilfspersonen sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufes anvertrauten oder bekannt gewordenen Geheimnisse verpflichtet.
@@ -1068,7 +1068,7 @@ unverzüglich bekanntzugeben, soweit Ärzte hievon betroffen sind. Gleiches gilt
 - 2. für die Wahrung des ärztlichen Berufs- und Standesansehens und der ärztlichen Berufs- und Standespflichten zu sorgen.
 
 ## § 66a
-<!-- {"label":"§ 66a","id":"NOR40114464","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+<!-- {"label":"§ 66a","id":"NOR40165464","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Eigener Wirkungsbereich**
 § 66a. (1) Die Ärztekammern in den Bundesländern sind berufen, insbesondere folgende Aufgaben im eigenen Wirkungsbereich wahrzunehmen:
@@ -1130,7 +1130,7 @@ ermächtigt.
 (4) Die Ärztekammern sind im Rahmen der Verwaltungszusammenarbeit gemäß der Richtlinie 2005/36/EG ermächtigt, sämtliche Auskünfte, die für die Mitwirkung bei der Besorgung der nach diesem Bundesgesetz der Österreichischen Ärztekammern übertragenen Verwaltungsangelegenheiten erforderlich sind, einzuholen.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40106904","since":"2007-10-20","amended_by":"BGBl. I Nr. 62/2009"} -->
+<!-- {"label":"§ 68","id":"NOR40165465","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Kammerangehörige**
 § 68. (1) Einer Ärztekammer gehört als ordentlicher Kammerangehöriger jeder Arzt an, der
@@ -1367,7 +1367,7 @@ Der Kammervorstand kann einer Kurienversammlung einzelne Angelegenheiten mit ein
 (11) Der Präsident kann an allen Sitzungen der Kurienversammlungen teilnehmen. Er kann Anträge stellen, hat jedoch nur Stimmrecht in der Kurienversammlung, der er angehört. Der Präsident kann ferner Angelegenheiten auf die Tagesordnung der Kurienversammlungen setzen.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40114450","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+<!-- {"label":"§ 84","id":"NOR40165466","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Kurienversammlungen**
 § 84. (1) Die von den Mitgliedern einer Kurie gewählten Kammerräte bilden die Kurienversammlung. Diese wird erstmals in der Funktionsperiode vom bisherigen Präsidenten einberufen.
@@ -1433,7 +1433,7 @@ Näheres, insbesondere über die Wahl der Mitglieder, hat die Satzung zu bestimm
 (4) Hinsichtlich der Beschlussfassung im Präsidium ist § 79 Abs. 5 sinngemäß anzuwenden. Beschlüsse in dringenden Angelegenheiten sind dem Vorstand ohne Verzug vorzulegen und bedürfen der nachfolgenden Zustimmung des Vorstands, sofern in der Satzung nicht anderes geregelt wird. Alle anderen Beschlüsse des Präsidiums sind dem Vorstand in seiner nächsten Sitzung zur Kenntnis zu bringen. Ein von der Vollversammlung gewählter Vizepräsident hat nur dann ein Stimmrecht, wenn der Präsident an der Sitzung nicht teilnimmt.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR12142725","since":"1998-11-11"} -->
+<!-- {"label":"§ 87","id":"NOR40163051","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
 
 **Kammeramt**
 § 87. (1) Das Kammeramt wird geleitet durch einen Kammeramtsdirektor, der dem Präsidenten gegenüber weisungsgebunden ist. Der Kammeramtsdirektor führt die Dienstaufsicht und ist fachlich und dienstlich Vorgesetzter der Kammerangestellten. Er ist verantwortlich für die innere Organisation des Kammeramtes und hat dabei auf eine möglichst effiziente und sparsame Erfüllung der Aufgaben des Kammeramtes hinzuwirken.
@@ -1443,6 +1443,11 @@ Näheres, insbesondere über die Wahl der Mitglieder, hat die Satzung zu bestimm
 - 3. den Organen der Kammer zweckdienliche Vorschläge zu unterbreiten,
 - 4. für Information und Beratung der Kammerangehörigen Sorge zu tragen.
 (3) Die Vollversammlung hat die dienst-, besoldungs- und pensionsrechtlichen Verhältnisse der Angestellten unter Einhaltung der bestehenden Rechtsvorschriften durch eine Dienstordnung zu regeln; hierbei ist auch Vorsorge für die fachliche Weiterbildung zu treffen. Die Dienstordnung darf den öffentlichen Interessen vom Gesichtspunkt der durch die Ärztekammer zu besorgenden Aufgaben nicht entgegenstehen.
+(4) Bezieher einer Leistung aufgrund einer direkten Leistungszusage nach dem Pensionsrecht der Dienstordnung haben, soweit diese Leistung die Höhe der jeweils geltenden monatlichen Höchstbeitragsgrundlage gemäß § 108 Abs. 1 und 3 des Allgemeinen Sozialversicherungsgesetzes – ASVG, BGBl. Nr. 189/1955, überschreitet, für jene Anteile, welche den aus dem ASVG stammenden Teil übersteigen, einen Pensionssicherungsbeitrag an die Ärztekammer zu leisten, der von der auszahlenden Stelle einzubehalten ist. Dies gilt auch für Sonderzahlungen. Der Pensionssicherungsbeitrag beträgt
+- 1. 5% für jenen Teil dieser Leistung, der über 100% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 150% der monatlichen Höchstbeitragsgrundlage beträgt,
+- 2. 10% für jenen Teil dieser Leistung, der über 150% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 200% der monatlichen Höchstbeitragsgrundlage beträgt,
+- 3. 20% für jenen Teil dieser Leistung, der über 200% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 300% der monatlichen Höchstbeitragsgrundlage beträgt und
+- 4. 25% für jenen Teil dieser Leistung, der über 300% der monatlichen Höchstbeitragsgrundlage liegt.
 
 ## § 88
 <!-- {"label":"§ 88","id":"NOR40022911","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
@@ -1775,7 +1780,7 @@ Für jeden Rechnungsprüfer ist ein Stellvertreter zu wählen.
 (2) Der Wirkungskreis gemäß Abs. 1 gliedert sich in einen eigenen und einen übertragenen Wirkungsbereich.
 
 ## § 117b
-<!-- {"label":"§ 117b","id":"NOR40150152","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
+<!-- {"label":"§ 117b","id":"NOR40165468","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Eigener Wirkungsbereich**
 § 117b. (1) Die Österreichische Ärztekammer ist berufen, im eigenen Wirkungsbereich insbesondere folgende Aufgaben wahrzunehmen:
@@ -1835,7 +1840,7 @@ hiezu kann sich die Österreichische Ärztekammer auch der Österreichischen Aka
 - 14. Rechnungsabschluss.
 
 ## § 117c
-<!-- {"label":"§ 117c","id":"NOR40150153","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
+<!-- {"label":"§ 117c","id":"NOR40165469","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Übertragener Wirkungsbereich**
 § 117c. (1) Die Österreichische Ärztekammer hat im übertragenen Wirkungsbereich folgende Aufgaben wahrzunehmen:
@@ -1898,7 +1903,7 @@ ermächtigt.
 § 118a. Die Österreichische Ärztekammer hat eine Gesellschaft für Qualitätssicherung zu errichten, die in der Rechtsform einer Gesellschaft mit beschränkter Haftung nach dem Gesetz vom 6. März 1906 über Gesellschaften mit beschränlter Haftung (GmbH-Gesetz – GmbHG), RGBl. Nr. 58/1906, zu führen ist. Der Präsident und der Finanzreferent der Österreichischen Ärztekammer haben in der Generalversammlung der Österreichischen Gesellschaft für Qualitätssicherung Qualitätsmanagement in der Medizin GmbH (ÖQMed) die Österreichische Ärztekammer als Alleingesellschafter zu vertreten. Die Generalversammlung hat keine inhaltlichen Kompetenzen im Bereich der Qualitätssicherung. Der Geschäftsführung, die aus einem Geschäftsführer zu bestehen hat und von der Generalversammlung zu bestellen ist, obliegt auch die rechtsgeschäftliche Vertretung der ÖQMed. Die Geschäftsführung hat in allen Organen der ÖQMed Sitz- und Antragsrecht, jedoch kein Stimmrecht.
 
 ## § 118b
-<!-- {"label":"§ 118b","id":"NOR40120381","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 118b","id":"NOR40165470","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Wissenschaftlicher Beirat**
 § 118b. (1) Die ÖQMed hat neben den nach dem GmbHG verpflichtend vorzusehenden Organen auch einen Wissenschaftlichen Beirat einzurichten. Der Wissenschaftliche Beirat hat die Organe der ÖQMed und der Österreichischen Ärztekammer in der Wahrnehmung ihrer gesetzlichen Aufgaben in der Qualitätssicherung zu beraten. Der Wissenschaftliche Beirat hat eine Geschäftsordnung zu beschließen, die die Erfüllung der ihm übertragenen Aufgaben sicherstellt.
@@ -2104,7 +2109,7 @@ Im Falle der Verhinderung des Präsidenten und der Vizepräsidenten geht das Rec
 (14) Der Präsident beruft die Sitzungen der Vollversammlung, des Vorstandes und des Präsidiums ein und führt den Vorsitz.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40114459","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+<!-- {"label":"§ 126","id":"NOR40165471","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Bundeskurien**
 § 126. (1) Die Obmänner und Obmannstellvertreter der Kurienversammlungen der Ärztekammern bilden jeweils die Bundeskurie der angestellten Ärzte und der niedergelassenen Ärzte. Die Bundeskurien werden erstmals in der Funktionsperiode vom Präsidenten einberufen. Jede Bundeskurie wählt in der Eröffnungssitzung für die Dauer der Funktionsperiode der Vollversammlung aus ihrer Mitte in getrennten Wahlgängen mit absoluter Mehrheit der abgegebenen gültigen Stimmen einen Bundeskurienobmann sowie zwei Stellvertreter. In der Bundeskurie der angestellten Ärzte ist im Falle der Wahl eines den ärztlichen Beruf ausschließlich selbständig ausübenden Arztes zum Bundeskurienobmann der erste Stellvertreter aus dem Kreis der Turnusärzte zu wählen und umgekehrt. Sofern nicht bereits der Bundeskurienobmann oder der erste Stellvertreter ein Arzt mit Leitungsfunktion in einer Krankenanstalt ist, ist jedenfalls ein solcher Arzt, sofern ein solcher zur Verfügung steht, zum zweiten Stellvertreter zu wählen. Steht nur ein einziger Arzt mit Leitungsfunktion in einer Krankenanstalt hiefür zur Verfügung, so gilt dieser als zweiter Stellvertreter gewählt, sofern er auf diese Funktion nicht verzichtet. In der Bundeskurie der niedergelassenen Ärzte ist im Falle der Wahl eines Arztes für Allgemeinmedizin oder approbierten Arztes zum Bundeskurienobmann der erste Stellvertreter aus dem Kreis der Fachärzte zu wählen und umgekehrt. Wird bei der ersten Wahl des Bundeskurienobmannes oder seiner Stellvertreter keine absolute Mehrheit der abgegebenen gültigen Stimmen erzielt, so findet eine engere Wahl statt. In diese kommen jene beiden Personen, die bei der ersten Wahl die meisten Stimmen erhalten haben. Soweit bei der ersten Wahl mehrere Personen gleich viele Stimmen erhalten haben, entscheidet das Los, wer von ihnen in die engere Wahl kommt. Ergibt sich auch bei der engeren Wahl Stimmengleichheit, so hat ebenfalls das Los zu entscheiden.
@@ -2162,7 +2167,7 @@ _____________
 Da es keinen Absatz 5 gibt, konnte diese Anweisung nicht eingearbeitet werden.)
 
 ## § 128a
-<!-- {"label":"§ 128a","id":"NOR40161727","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 128a","id":"NOR40165472","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **Ausbildungskommission**
 § 128a. (1) Die Ausbildungskommission besteht aus elf vom Vorstand der Österreichischen Ärztekammer bestellten Mitgliedern, wobei zwei Mitglieder dem Vorstand der Österreichischen Ärztekammer und je ein Mitglied der in den Bundesländern eingerichteten Ärztekammern angehören müssen. Den Ärztekammern in den Bundesländern steht jeweils ein Vorschlagsrecht für die Bestellung eines Mitgliedes zu. Die Ausbildungskommission hat für die Dauer der Funktionsperiode der Vollversammlung in getrennten Wahlgängen mit einfacher Mehrheit der abgegebenen gültigen Stimmen aus ihrer Mitte den Vorsitzenden und seinen Stellvertreter zu wählen. Näheres hat die Österreichische Ärztekammer in der Geschäftsordnung gemäß Abs. 7 festzulegen.
@@ -2198,7 +2203,7 @@ Da es keinen Absatz 5 gibt, konnte diese Anweisung nicht eingearbeitet werden.)
 - 5. die Deckung der Kosten.
 
 ## § 130
-<!-- {"label":"§ 130","id":"NOR40141313","since":"2012-04-01","amended_by":"BGBl. I Nr. 80/2012"} -->
+<!-- {"label":"§ 130","id":"NOR40163052","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
 
 **Kammeramt**
 § 130. (1) Das Kammeramt wird geleitet durch einen Kammeramtsdirektor, der dem Präsidenten gegenüber weisungsgebunden ist. Der Kammeramtsdirektor führt die Dienstaufsicht und ist fachlich und dienstlich Vorgesetzter der Kammerangestellten. Er ist verantwortlich für die innere Organisation des Kammeramtes und hat dabei auf eine möglichst effiziente und sparsame Erfüllung der Aufgaben des Kammeramtes hinzuwirken. Die Bestellung eines zweiten gleichrangigen Kammeramtsdirektors ist zulässig. Wenn ein zweiter Kammeramtsdirektor bestellt wird, hat zumindest ein Kammeramtsdirektor rechtskundig zu sein.
@@ -2208,6 +2213,11 @@ Da es keinen Absatz 5 gibt, konnte diese Anweisung nicht eingearbeitet werden.)
 - 3. den Organen der Österreichischen Ärztekammer zweckdienliche Vorschläge zu unterbreiten,
 - 4. für Information und Beratung der Landesärztekammern und der Bundeskurien Sorge zu tragen.
 (3) Die Vollversammlung der Österreichischen Ärztekammer hat die dienst-, besoldungs- und pensionsrechtlichen Verhältnisse der Angestellten unter Einhaltung der bestehenden Rechtsvorschriften durch eine Dienstordnung zu regeln (§ 122 Z 4); hierbei ist auch Vorsorge für die fachliche Weiterbildung zu treffen. Die Dienstordnung darf den öffentlichen Interessen vom Gesichtspunkt der durch die Österreichische Ärztekammer zu besorgenden Aufgaben nicht entgegenstehen.
+(3a) Bezieher einer Leistung aufgrund einer direkten Leistungszusage nach dem Pensionsrecht der Dienstordnung haben, soweit diese Leistung die Höhe der jeweils geltenden monatlichen Höchstbeitragsgrundlage gemäß § 108 Abs. 1 und 3 ASVG überschreitet, für jene Anteile, welche den aus dem ASVG stammenden Teil übersteigen, einen Pensionssicherungsbeitrag an die Österreichische Ärztekammer zu leisten, der von der auszahlenden Stelle einzubehalten ist. Dies gilt auch für Sonderzahlungen. Der Pensionssicherungsbeitrag beträgt
+- 1. 5% für jenen Teil dieser Leistung, der über 100% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 150% der monatlichen Höchstbeitragsgrundlage beträgt,
+- 2. 10% für jenen Teil dieser Leistung, der über 150% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 200% der monatlichen Höchstbeitragsgrundlage beträgt,
+- 3. 20% für jenen Teil dieser Leistung, der über 200% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 300% der monatlichen Höchstbeitragsgrundlage beträgt und
+- 4. 25% für jenen Teil dieser Leistung, der über 300% der monatlichen Höchstbeitragsgrundlage liegt.
 (4) § 89 über die Verschwiegenheitspflicht ist auf die Organe, Referenten und das Personal der Österreichischen Ärztekammer mit der Maßgabe anzuwenden, daß im gegebenen Fall der Bundesminister für Arbeit, Gesundheit und Soziales von einer solchen Verpflichtung zu entbinden hat.
 
 ## § 131
@@ -2262,7 +2272,7 @@ Die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstg
 (2) Außerordentliche Kammerangehörige sind hinsichtlich der disziplinarrechtlichen Bestimmungen den Ärzten gemäß Abs. 1 gleichgestellt.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR40150158","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 136","id":"NOR40165473","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **2. Abschnitt**
 **Disziplinarvergehen**
@@ -2708,7 +2718,7 @@ und die Österreichische Ärztekammer im Rahmen der gesetzlichen Möglichkeiten 
 (2) Im Fall einer Amtsenthebung aufgrund von Beschlussunfähigkeit gemäß Abs. 1 Z 3 hat der Bundesminister für Gesundheit für die Österreichische Ärztekammer einen Regierungskommissär zu ernennen, der die Geschäfte weiterzuführen und umgehend Neuwahlen anzuordnen hat. Der Regierungskommissär ist aus dem Kreis der Bediensteten des Bundesministeriums für Gesundheit zu bestellen. Ihm ist ein zweigliedriger Beirat aus dem Kreis der Organwalter der Österreichischen Ärztekammer zur Seite zu stellen. Die aus der Bestellung eines Regierungskommissärs dem Bund erwachsenden Kosten sind von der Österreichischen Ärztekammer zu tragen.
 
 ## § 196
-<!-- {"label":"§ 196","id":"NOR12142834","since":"1998-11-11"} -->
+<!-- {"label":"§ 196","id":"NOR40165474","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **5. Hauptstück**
 **Sonstige Bestimmungen**
@@ -2729,7 +2739,7 @@ und die Österreichische Ärztekammer im Rahmen der gesetzlichen Möglichkeiten 
 § 198. Die Ausführungsgesetze zu § 196 sind binnen sechs Monaten zu erlassen (Art. 15 Abs. 6 B-VG).
 
 ## § 199
-<!-- {"label":"§ 199","id":"NOR40107047","since":"2009-07-16","amended_by":"BGBl. I Nr. 62/2009"} -->
+<!-- {"label":"§ 199","id":"NOR40165475","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 **6. Hauptstück**
 **Strafbestimmungen**
@@ -2790,7 +2800,7 @@ sowie die den gewerberechtlichen Vorschriften unterliegenden Tätigkeiten nicht 
 § 207. Auf Turnusärzte, die ihre praktische Ausbildung zum Arzt für Allgemeinmedizin oder Facharzt eines Sonderfaches der Heilkunde vor dem 1. Jänner 1997 begonnen haben und diese vor dem 31. Dezember 2006 beenden, sind die Ausbildungserfordernisse gemäß § 4 Abs. 4 Z 2 und Abs. 5 Z 2 nicht anzuwenden. Dies gilt nicht für Personen, die den ärztlichen Beruf gemäß §§ 4 Abs. 7, 32 und 33 auszuüben beabsichtigen.
 
 ## § 208
-<!-- {"label":"§ 208","id":"NOR40072055","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+<!-- {"label":"§ 208","id":"NOR40165476","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
 § 208. (1) Ausbildungsstätten, die die Voraussetzungen der §§ 6a Abs. 2 Z 5 und Abs. 4 oder 6b Abs. 2 Z 5 und Abs. 4 des Ärztegesetzes 1984 mit Ablauf des 31. Dezember 1997 nicht erfüllt haben, gelten hinsichtlich Ärzten, die ihre Ausbildung auf einer genehmigten Ausbildungsstelle in der betreffenden Einrichtung vor diesem Zeitpunkt begonnen haben, bis zur Beendigung der Ausbildung durch diese Ärzte, unabhängig vom Mangel der Voraussetzungen gemäß § 10 Abs. 2 Z 5 oder Abs. 4 oder § 11 Abs. 2 Z 5 dieses Bundesgesetzes, als anerkannte Ausbildungsstätten weiter.
 (2) §§ 10 Abs. 3 und 11 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2003 (5. Ärztegesetz-Novelle) treten mit 1. Jänner 2005 in Kraft.
@@ -2848,7 +2858,7 @@ sowie die den gewerberechtlichen Vorschriften unterliegenden Tätigkeiten nicht 
 (16) § 41 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 
 ## § 215
-<!-- {"label":"§ 215","id":"NOR40022978","since":"2002-06-01"} -->
+<!-- {"label":"§ 215","id":"NOR12142853","since":"1998-11-11"} -->
 
 § 215. So weit in einer Bestimmung dieses Bundesgesetzes auf die österreichische Staatsbürgerschaft oder die Staatsangehörigkeit einer der übrigen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum Bezug genommen wird, ist diese Bestimmung auch auf Staatsangehörige der Schweizer Eidgenossenschaft anzuwenden.
 
