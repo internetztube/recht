@@ -21,7 +21,7 @@ language_status: "official"
 **Allgemeine Bestimmungen**
 **§ 1**
 **Anwendungsbereich**
-(1) Dieser Teil des Gesetzes regelt das Dienstrecht der auf Grund dieses Gesetzes im öffentlich-rechtlichen (pragmatischen) Dienstverhältnis zu einer Gemeinde oder einem Gemeindeverband (III. Teil) stehenden Gemeindebeamtinnen und Gemeindebeamten.
+(1) Dieser Teil des Gesetzes regelt das Dienstrecht der auf Grund dieses Gesetzes in einem öffentlich-rechtlichen Dienstverhältnis zu einer Gemeinde oder einem Gemeindeverband (§ 46a Abs. 1) stehenden Personen, soweit die §§ 1 und 5 des Gemeindebediensteten-Überleitungsgesetzes 2014 - GemBÜG 2014 nicht anderes bestimmen.
 (2) Dieser Teil des Gesetzes findet auf Beamtinnen und Beamte der Freistädte Eisenstadt und Rust keine Anwendung.
 
 ## § 2
@@ -44,18 +44,8 @@ Die Gemeinden und Gemeindeverbände (III. Teil) haben ihre in diesem Gesetz gere
 <!-- {"label":"§ 4","id":"LBG40017492","since":"2015-01-01","amended_by":"LGBl. Nr. 49/2015"} -->
 
 **§ 4**
-**Anstellungserfordernisse**
-(1) Zur Anstellung einer Gemeindebeamtin oder eines Gemeindebeamten ist erforderlich:
-- a) die österreichische Staatsbürgerschaft,
-- b) ein ehrenhaftes Vorleben,
-- c) volle Eignung zur Erfüllung der Dienstobliegenheiten,
-- d) das zum Zeitpunkt der Anstellung vollendete 18. Lebensjahr,
-- e) der Nachweis der erfolgreichen Ablegung der Reifeprüfung an einer höheren Schule.
-(2) Von der Anstellung als Gemeindebeamtin oder als Gemeindebeamter sind ausgeschlossen:
-- a) Personen, die auf Grund eines Disziplinarerkenntnisses aus einem öffentlichen Dienst entlassen worden sind,
-- b) Personen, deren Handlungsfähigkeit aus einem anderen Grund als dem der Minderjährigkeit beschränkt ist,
-- c) Personen, die das 40. Lebensjahr überschritten haben, soferne sie bei Erreichung dieses Lebensalters und seither bis zur Anstellung als Gemeindebeamter nicht im Dienst einer Gebietskörperschaft, eines Gemeindeverbandes oder einer Verwaltungsgemeinschaft (§ 21 der Burgenländischen Gemeindeordnung 2003 - Bgld. GmO 2003, LGBl. Nr. 55), gestanden sind.
-(3) Zur Leiterin oder zum Leiter eines Gemeindeamtes (§ 47 Abs. 1 der Bgld. GemO 2003) oder des Amtes eines Gemeindeverbandes kann nur bestellt werden, wer die Gemeindeverwaltungsdienstprüfung (3. Abschnitt) mit Erfolg abgelegt hat.
+**Bestellung zur Leiterin oder zum Leiter des Gemeindeamtes**
+Zur Leiterin oder zum Leiter des Gemeindeamtes (§ 47 Abs. 1 Bgld. GemO 2003) oder des Amtes eines Gemeindeverbandes kann eine Gemeindebeamtin oder ein Gemeindebeamter nur dann bestellt werden, wenn sie oder er die Gemeindeverwaltungsdienstprüfung (3. Abschnitt) mit Erfolg abgelegt hat.
 
 ## § 5
 <!-- {"label":"§ 5","id":"LBG40016544","since":"2015-01-01","amended_by":"LGBl. Nr. 43/2014"} -->
@@ -331,20 +321,18 @@ Gemeindeamtfrauen und Gemeindeamtmänner im Sinne des Landesgesetzes vom 4. Deze
 
 **§ 32**
 **Anwendung anderer landesgesetzlicher Vorschriften**
-(1) Soweit gesetzlich nicht anderes bestimmt wird, sind auf die Gemeindevertragsbediensteten die Bestimmungen des Landesvertragsbedienstetengesetz 1985, sinngemäß anzuwenden.
-(1a) Auf Vertragsbedienstete der Gemeinden und Gemeindeverbände ist § 35a LBBG 2001 mit den in § 3 Abs. 3 angeführten Abweichungen anzuwenden.
-(1b) Die §§ 3d bis 3n des Landesvertragsbedienstetengesetzes 1985, LGBl. Nr. 49, sind auf Vertragsbedienstete der Gemeinden und Gemeindeverbände nicht anzuwenden.
-(2) Die im Landesvertragsbedienstetengesetz 1985 der Landesregierung eingeräumten Befugnisse stehen, soweit gesetzlich nicht anderes bestimmt wird, der Bürgermeisterin oder dem Bürgermeister (Obfrau oder Obmann des Gemeindeverbandsausschusses) zu.
-(2a) Dem Gemeindevorstand obliegt die Aufnahme nicht ständiger Bediensteter für länger als sechs Monate, jedoch nicht für mehr als ein Jahr, die einverständliche Lösung und die vorzeitige Auflösung ihres Dienstverhältnisses.
-(3) Über die nachstehend angeführten Angelegenheiten hat, unbeschadet der Bestimmungen des Abs. 4, der Gemeinderat (Gemeindeverbandsausschuß) zu entscheiden und zu beschließen:
-- 1. Erlassung von Verordnungen
-- 2. Aufnahme von Gemeindevertragsbediensteten, ausgenommen die Aufnahme nicht ständiger Bediensteter bis zu einem Jahr
-- 3. Zuerkennung von Nebengebühren im Sinne des § 22 Vertragsbedienstetengesetz 1948 mit Ausnahme der Reisegebühren, des Fahrtkostenzuschusses und der Personalzulage
-- 4. Zuerkennung von Geldzuwendungen, auf die kein Rechtsanspruch besteht
-- 5. Bewilligung eines Sonderurlaubes von mehr als zwei Wochen und eines Karenzurlaubes nach den Bestimmungen des Vertragsbedienstetengesetzes 1948
-- 6. Kündigung, einverständliche Lösung und vorzeitige Auflösung des Dienstverhältnisses, zu dessen Begründung der Gemeinderat (Gemeindeverbandsausschuß) gemäß Z 2 zuständig ist
-- 7. Abschluß von Dienstverträgen mit Gemeindevertragsbediensteten, in denen Regelungen getroffen werden, die von den Bestimmungen des Vertragsbedienstetengesetzes 1948 abweichen.
-(4) Die Erlassung von Teuerungszulagenverordnungen zur Anpassung des Monatsentgeltes an geänderte Lebenshaltungskosten auf Grund des nach dem Landesvertragsbediensteten 1985 anzuwendenden Vertragsbedienstetengesetzes 1948 (§ 70 Abs. 4), obliegt der Landesregierung.
+(1) Soweit im Folgenden nicht anderes bestimmt wird, sind auf die Gemeindevertragsbediensteten (§ 31 Abs. 1) die Bestimmungen des Bgld. GemBG 2014 anzuwenden. § 14 Abs. 2 Bgld. GemBG 2014 ist auf Sonderverträge, die vor dem 1. Jänner 2015 abgeschlossen wurden, nicht anzuwenden. Auf die Gemeindevertragsbediensteten (§ 31 Abs. 1) mit Ausnahme jener, die als Lehrerinnen oder Lehrer, Erzieherinnen oder Erzieher oder Freizeitpädagoginnen oder Freizeitpädagogen im Betreuungsteil ganztägiger Schulformen (Betreuungspersonen) verwendet werden, ist jedoch § 15 Abs. 2, 4 und 5 nicht und § 62 Abs. 5 nur über Antrag der oder des Gemeindevertragsbediensteten anzuwenden. Anstelle der §§ 55 bis 58, 60, 68, 155 Abs. 4 Z 1 und der §§ 157a bis 157f Bgld. GemBG 2014 sind die §§ 20 bis 25, 46 Abs. 2, § 116 Abs. 6 Z 1 und die §§ 121a und 121b des Burgenländischen Landesvertragsbedienstetengesetzes 2013 - Bgld. LVBG 2013, LGBl. Nr. 57/2013, sowie die §§ 33 und 115 LBBG 2001 sinngemäß anzuwenden. Auf Betreuungspersonen ist das VII. Hauptstück des Bgld. GemBG 2014 mit jenen Abweichungen anzuwenden, die für sie dienstvertraglich am 31. Dezember 2014 gegolten haben. § 9 GemBÜG 2014 wird hiedurch nicht berührt.
+(2) Bei der Anwendung des Bgld. GemBG 2014 entsprechen
+der Entlohnungsgruppe a die Entlohnungsgruppe gv1
+der Entlohnungsgruppe b die Entlohnungsgruppe gv2
+der Entlohnungsgruppe c die Entlohnungsgruppe gv3
+der Entlohnungsgruppe d die Entlohnungsgruppe gv4
+der Entlohnungsgruppe e die Entlohnungsgruppe gv5
+der Entlohnungsgruppe p1 die Entlohnungsgruppe gh1
+der Entlohnungsgruppe p2 die Entlohnungsgruppe gh2
+der Entlohnungsgruppe p3 die Entlohnungsgruppe gh3
+der Entlohnungsgruppe p4 die Entlohnungsgruppe gh4
+der Entlohnungsgruppe p5 die Entlohnungsgruppe gh5.
 
 ## § 33
 <!-- {"label":"§ 33","id":"LBG40009720","since":"2009-01-01","amended_by":"LGBl. Nr. 76/2009"} -->
