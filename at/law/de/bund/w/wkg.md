@@ -652,7 +652,7 @@ Hiezu gehören insbesondere:
 (3) Das Wirtschaftsparlament jeder Landeskammer kann für die Dauer der jeweiligen Funktionsperiode die Beiziehung eines Vertreters des Betriebsrates, das Wirtschaftsparlament und das Erweiterte Präsidium der Bundeskammer die Beiziehung eines Vertreters des Betriebsrates und eines Vertreters des Zentralbetriebsrates beschließen. Die näheren Bestimmungen, insbesondere hinsichtlich der Rechte des Zentralbetriebsrates in Angelegenheiten des § 36 Abs. 3 Z 2, 4 und 7, hat die Geschäftsordnung zu treffen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40025912","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 57","id":"NOR40163085","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
 
 **Pensionsfonds**
 § 57. (1) Bei der Bundeskammer ist für das pensionsberechtigte Personal der nach diesem Bundesgesetz errichteten Körperschaften ein mit eigener Rechtspersönlichkeit ausgestatteter Pensionsfonds zu bilden.
@@ -1496,7 +1496,7 @@ Um die Verhältnismäßigkeit der Inanspruchnahme dieser Kammermitglieder im Ver
 (10) Wird ein Rechtsmittel erhoben, mit dem die Umlagepflicht dem Grunde nach bestritten wird, so ist das Verfahren zu unterbrechen und die Frage dem Präsidenten der zuständigen Landeskammer zur Entscheidung vorzulegen. Auf dieses Verfahren ist § 128 Abs. 3 und 5 sinngemäß anzuwenden.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40078108","since":"2010-01-01","amended_by":"BGBl. I Nr. 78/2006"} -->
+<!-- {"label":"§ 123","id":"NOR40152456","since":"2015-01-01","amended_by":"BGBl. I Nr. 120/2013"} -->
 
 **Grundumlagen**
 § 123. (1) Die Mitglieder der Fachgruppen (Fachverbände) haben eine Grundumlage zu entrichten, die
@@ -1518,7 +1518,7 @@ Um die Verhältnismäßigkeit der Inanspruchnahme dieser Kammermitglieder im Ver
 (11) Die Bemessungsgrundlage(n) der Grundumlage je Fachverband und den ihm entsprechenden Fachgruppen oder Fachvertretungen ist (sind) einheitlich. Sie ist vom Fachverbandsausschuss im Einvernehmen mit den Fachgruppen und den Fachvertretern festzusetzen. Kann das Einvernehmen über (eine) einheitliche Bemessungsgrundlage(n) nicht hergestellt werden, entscheidet das Erweiterte Präsidium der Bundeskammer.
 (12) Wird die Grundumlage mit einem festen Betrag festgesetzt, so ist dieser von physischen Personen, offenen Handelsgesellschaften, Kommanditgesellschaften sowie von eingetragenen Erwerbsgesellschaften in einfacher Höhe (Normalsatz), von juristischen Personen in doppelter Höhe zu entrichten.
 (13) Wird die Grundumlage in einem Tausendsatz von der Brutto-Lohn- und Gehaltssumme oder in einem Tausendsatz von der Umsatzsumme festgesetzt, so darf sie nicht mehr als 10 vT der Brutto-Lohn- und Gehaltssumme bzw. nicht mehr als 4 vT der Summe der Gesamtumsätze betragen; bei allen anderen variablen Bemessungsgrundlagen und bei Kombination der Varianten nach Abs. 10 Z 1 und Z 2 darf die Grundumlage nicht mehr als 4 vT der Summe der Gesamtumsätze betragen; eine Überschreitung dieser Höchstgrenzen ist nur in jenen Fällen zulässig, in denen die Grundumlage nicht mehr als 6 500 Euro beträgt. Wird die Grundumlage ausschließlich in einem festen Betrag festgesetzt (Abs. 10 Z 2), darf sie 6 500 Euro, und zwar auch in doppelter Höhe des Normalsatzes, nicht übersteigen. Die in diesem Absatz vorgesehenen Höchstsätze gelten für jede Berechtigung nach § 2.
-(14) Für ruhende Berechtigungen ist, wenn diese Voraussetzung für das ganze Kalenderjahr zutrifft, die Grundumlage höchstens in halber Höhe festzusetzen. Besteht die Mitgliedschaft zu einer Fachgruppe nicht länger als die Hälfte eines Kalenderjahres, ist die Grundumlage für dieses Kalenderjahr nur in halber Höhe zu entrichten.
+(14) Für ruhende Berechtigungen ist, wenn diese Voraussetzung für das ganze Kalenderjahr zutrifft, die Grundumlage höchstens in halber Höhe festzusetzen. Besteht die Mitgliedschaft zu einer Fachgruppe (Fachverband) nicht länger als die Hälfte eines Kalenderjahres, ist die Grundumlage für dieses Kalenderjahr nur in halber Höhe zu entrichten, besteht die Mitgliedschaft aber nicht länger als 31 Tage im ganzen Kalenderjahr, entfällt die Pflicht zur Entrichtung der Grundumlage zur Gänze.
 
 ## § 125
 <!-- {"label":"§ 125","id":"NOR40026001","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
