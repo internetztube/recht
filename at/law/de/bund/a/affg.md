@@ -58,9 +58,9 @@ dient.
 § 4. Ist bei Garantien gemäß § 1 Abs. 2 lit. b der Euro-Gegenwert der Währung der Kreditoperation am Ende des dort genannten Zeitraumes höher als am Anfang dieses Zeitraumes, hat der Bund dem Bevollmächtigten den Differenzbetrag zu vergüten; ist der Euro-Gegenwert der Währung der Kreditoperation am Ende des dort genannten Zeitraumes niedriger als am Anfang dieses Zeitraumes, hat der vom Bund Bevollmächtigte diesem den Differenzbetrag zu vergüten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40067361","since":"2005-08-12","amended_by":"BGBl. I Nr. 94/2005"} -->
+<!-- {"label":"§ 5","id":"NOR40162425","since":"2015-01-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
-§ 5. (1) Beträge, die gemäß § 4 von dem vom Bund Bevollmächtigten zu vergüten sind, sind laufend einem Konto des Bundes bei dem Bevollmächtigten des Bundes unverzinslich gutzuschreiben.
+§ 5. (1) Beträge, die gemäß § 7 für die Übernahme von Haftungen als Entgelt zu entrichten sind sowie jene, die gemäß § 4 von dem vom Bund Bevollmächtigten zu vergüten sind, sind laufend einem Konto des Bundes bei dem Bevollmächtigten gutzuschreiben.
 (2) Wird der Bund aus Garantien gemäß § 1 Abs. 2 lit. b in Anspruch genommen, ist das jeweilige Guthaben auf dem Konto des Bundes gemäß Abs. 1 zu verwenden. Ist kein Guthaben vorhanden, hat der Bund sonstige Budgetmittel für diese Zahlungen zur Verfügung zu stellen.
 (3) Das Guthaben des Bundes gemäß Abs. 1 ist im Exportfinanzierungsverfahren des vom Bund Bevollmächtigten einzusetzen.
 (4) Übersteigt das Guthaben des Bundes gemäß Abs. 1 zum 31. Dezember eines Kalenderjahres 1 v. H. des gemäß § 2 Abs. 1 Z 1 festgesetzten Haftungsrahmens, ist der jeweils übersteigende Betrag bis zum 20. Jänner des folgenden Kalenderjahres an die Bundeskasse abzuführen.
