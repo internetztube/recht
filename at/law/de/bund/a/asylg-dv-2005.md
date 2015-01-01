@@ -179,9 +179,3 @@ language_status: "official"
 
 **Anlage F**
 /Dokumente/Bundesnormen/NOR40160377/image001.png
-
-## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40160378","since":"2014-01-01","amended_by":"BGBl. II Nr. 492/2013"} -->
-
-**Anlage G**
-/Dokumente/Bundesnormen/NOR40160378/image001.png
