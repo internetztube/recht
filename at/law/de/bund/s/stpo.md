@@ -1725,7 +1725,7 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 § 155. (1) Als Zeugen dürfen bei sonstiger Nichtigkeit nicht vernommen werden:
 - 1. Geistliche über das, was ihnen in der Beichte oder sonst unter dem Siegel geistlicher Amtsverschwiegenheit anvertraut wurde,
 - 2. Beamte (§ 74 Abs. 1 Z 4 bis 4c StGB) über Umstände, die der Amtsverschwiegenheit unterliegen, soweit sie nicht von der Verschwiegenheitspflicht entbunden wurden,
-- 3. Mitglieder eines Ausschusses gemäß Art. 53 B-VG und eines nach Art. 52a B-VG eingesetzten ständigen Unterausschusses sowie Personen, die sonst berechtigterweise bei der Sitzung anwesend waren, soweit sie gemäß § 310 Abs. 2 StGB zur Verschwiegenheit verpflichtet sind,
+- 3. Personen, denen Zugang zu klassifizierten Informationen des Nationalrates oder des Bundesrates gewährt wurde, soweit sie gemäß § 18 Abs. 1 des Bundesgesetzes über die Informationsordnung des Nationalrates und des Bundesrates, BGBl. I Nr. 101/2014, zur Verschwiegenheit verpflichtet sind,
 - 4. Personen, die wegen einer psychischen Krankheit, wegen einer geistigen Behinderung oder aus einem anderen Grund unfähig sind, die Wahrheit anzugeben.
 (2) Eine Verpflichtung zur Verschwiegenheit nach Abs. 1 Z 2 besteht jedenfalls nicht, soweit der Zeuge im Dienste der Strafrechtspflege Wahrnehmungen zum Gegenstand des Verfahrens gemacht hat oder Anzeigepflicht (§ 78) besteht.
 
@@ -1745,7 +1745,7 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 **Aussageverweigerung**
 § 157. (1) Zur Verweigerung der Aussage sind berechtigt:
 - 1. Personen, soweit sie ansonsten sich oder einen Angehörigen (§ 156 Abs. 1 Z 1) der Gefahr strafrechtlicher Verfolgung oder im Zusammenhang mit einem gegen sie geführten Strafverfahren der Gefahr aussetzen würden, sich über ihre bisherige Aussage hinaus selbst zu belasten,
-- 2. Verteidiger, Rechtsanwälte, Patentanwälte, Notare und Wirtschaftstreuhänder über das, was ihnen in dieser Eigenschaft bekannt geworden ist,
+- 2. Verteidiger, Rechtsanwälte, Patentanwälte, Verfahrensanwälte in Untersuchungsausschüssen des Nationalrats, Notare und Wirtschaftstreuhänder über das, was ihnen in dieser Eigenschaft bekannt geworden ist,
 - 3. Fachärzte für Psychiatrie, Psychotherapeuten, Psychologen, Bewährungshelfer, eingetragene Mediatoren nach dem Zivilrechts-Mediations-Gesetz, BGBl. I Nr. 29/2003, und Mitarbeiter anerkannter Einrichtungen zur psychosozialen Beratung und Betreuung über das, was ihnen in dieser Eigenschaft bekannt geworden ist,
 - 4. Medieninhaber (Herausgeber), Medienmitarbeiter und Arbeitnehmer eines Medienunternehmens oder Mediendienstes über Fragen, welche die Person des Verfassers, Einsenders oder Gewährsmannes von Beiträgen und Unterlagen betreffen oder die sich auf Mitteilungen beziehen, die ihnen im Hinblick auf ihre Tätigkeit gemacht wurden,
 - 5. Wahlberechtigte darüber, wie sie ein gesetzlich für geheim erklärtes Wahl- oder Stimmrecht ausgeübt haben.

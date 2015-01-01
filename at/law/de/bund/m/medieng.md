@@ -104,13 +104,14 @@ entweder besorgt oder veranlasst werden;
 - 5. es sich um die Abrufbarkeit auf einer Website handelt, ohne dass der Medieninhaber oder einer seiner Mitarbeiter oder Beauftragten die gebotene Sorgfalt außer Acht gelassen hat.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40064957","since":"2005-07-01","amended_by":"BGBl. I Nr. 49/2005"} -->
+<!-- {"label":"§ 7a","id":"NOR40166622","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
 **Schutz vor Bekanntgabe der Identität in besonderen Fällen**
 § 7a. (1) Werden in einem Medium der Name, das Bild oder andere Angaben veröffentlicht, die geeignet sind, in einem nicht unmittelbar informierten größeren Personenkreis zum Bekanntwerden der Identität einer Person zu führen, die
 - 1. Opfer einer gerichtlich strafbaren Handlung geworden ist oder
-- 2. einer gerichtlich strafbaren Handlung verdächtig ist oder wegen einer solchen verurteilt wurde,
-und werden hiedurch schutzwürdige Interessen dieser Person verletzt, ohne daß wegen deren Stellung in der Öffentlichkeit, wegen eines sonstigen Zusammenhanges mit dem öffentlichen Leben oder aus anderen Gründen ein überwiegendes Interesse der Öffentlichkeit an der Veröffentlichung dieser Angaben bestanden hat, so hat der Betroffene gegen den Medieninhaber Anspruch auf Entschädigung für die erlittene Kränkung. Der Entschädigungsbetrag darf 20 000 Euro nicht übersteigen; im übrigen ist § 6 Abs. 1 zweiter Satz anzuwenden.
+- 2. einer gerichtlich strafbaren Handlung verdächtig ist oder wegen einer solchen verurteilt wurde oder
+- 3. als Auskunftsperson vor einem Untersuchungsausschuss des Nationalrates angehört wurde,
+und werden hiedurch schutzwürdige Interessen dieser Person verletzt, ohne dass wegen deren Stellung in der Öffentlichkeit, wegen eines sonstigen Zusammenhanges mit dem öffentlichen Leben oder aus anderen Gründen ein überwiegendes Interesse der Öffentlichkeit an der Veröffentlichung dieser Angaben bestanden hat, so hat der Betroffene gegen den Medieninhaber Anspruch auf Entschädigung für die erlittene Kränkung. Der Entschädigungsbetrag darf 20 000 Euro nicht übersteigen; im Übrigen ist § 6 Abs. 1 zweiter Satz anzuwenden.
 (2) Schutzwürdige Interessen des Betroffenen werden jedenfalls verletzt, wenn die Veröffentlichung
 - 1. im Fall des Abs. 1 Z 1 geeignet ist, einen Eingriff in den höchstpersönlichen Lebensbereich oder eine Bloßstellung des Opfers herbeizuführen,
 - 2. im Fall des Abs. 1 Z 2 sich auf einen Jugendlichen oder bloß auf ein Vergehen bezieht oder das Fortkommen des Betroffenen unverhältnismäßig beeinträchtigen kann.

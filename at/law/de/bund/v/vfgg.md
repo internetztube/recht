@@ -118,11 +118,10 @@ Der Ruhebezug darf 40% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 <!-- {"label":"§ 7","id":"NOR40166677","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
 § 7. (1) Der Verfassungsgerichtshof ist beschlussfähig, wenn der Vorsitzende und wenigstens acht Stimmführer anwesend sind.
-(2) Bei der Verhandlung über folgende Angelegenheiten genügt zur Beschlussfähigkeit die Anwesenheit des Vorsitzenden und von vier Stimmführern:
-- a) über vermögensrechtliche Ansprüche gegen den Bund, die Länder, die Gemeinden und die Gemeindeverbände, die weder im ordentlichen Rechtsweg auszutragen noch durch Bescheid einer Verwaltungsbehörde zu erledigen sind (Art. 137 B-VG);
-- b) über Kompetenzkonflikte zwischen Gerichten und Verwaltungsbehörden (Art. 138 Abs. 1 Z 1 B-VG);
-- c) über alle Fälle, die in nichtöffentlicher Sitzung erledigt werden, mit Ausnahme der Fälle des § 10 Abs. 2 und 4;
-- d) auf Antrag des Referenten mit Zustimmung des Vorsitzenden bei der Behandlung von Beschwerden in Rechtssachen, in denen die Rechtsfrage durch die bisherige Rechtsprechung bereits genügend klargestellt ist.
+(2) Zur Beschlussfähigkeit genügt die Anwesenheit des Vorsitzenden und von vier Stimmführern:
+- 1. bei der Beratung von Rechtssachen, in denen die Rechtsfrage durch die bisherige Rechtsprechung des Verfassungsgerichtshofes bereits genügend klargestellt ist;
+- 2. bei der Beratung von Anträgen gemäß Abschnitt E des 2. Teiles betreffend die Einsetzung und die Tätigkeit von Untersuchungsausschüssen des Nationalrates und bei Anfechtung von Entscheidungen des Präsidenten des Nationalrates und des Vorsitzenden des Bundesrates betreffend die Klassifizierung von Informationen, die dem Nationalrat bzw. dem Bundesrat zur Verfügung stehen.
+Auf Verlangen jedes Mitgliedes hat die (weitere) Beratung nur in Anwesenheit wenigstens der in Abs. 1 genannten Anzahl von Stimmführern stattzufinden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40095746","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
@@ -222,9 +221,11 @@ Wird eine der in den Z 1 und 2 genannten Tätigkeiten nach erfolgter Bestellung 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40166678","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
-§ 17. (1) Jedem Schriftsatz sind so viele Ausfertigungen des Schriftsatzes und jeder Beilage anzuschließen, dass jeder nach dem Gesetz zur Verhandlung zu ladenden Partei (Behörde) ein Exemplar zugestellt werden kann. Für Schriftsätze, die elektronisch eingebracht werden, genügt eine einfache Einbringung. Soweit mehrere Ausfertigungen benötigt werden, hat der Verfassungsgerichtshof die entsprechenden Ausdrucke herzustellen.
-(2) Klagen nach § 37, Anträge nach den §§ 46, 48, 50, 57, 62 und 66 sowie Beschwerden sind, wenn sie nicht unter die Bestimmung des § 24 Abs. 2 fallen, durch einen bevollmächtigten Rechtsanwalt abzufassen und einzubringen (Anwaltspflicht).
-(3) Anträge eines Drittels der Mitglieder des Nationalrates, des Bundesrates oder eines Landtages gemäß Art. 140 Abs. 1 Z 2 und 3 B-VG müssen nicht durch einen bevollmächtigten Rechtsanwalt eingebracht werden.
+§ 17. (1) Alle Schriftsätze und Beilagen können einfach eingebracht werden. Der Referent kann der Partei unter Setzung einer angemessenen Frist die Beibringung so vieler Ausfertigungen in Papierform auftragen, dass jeder nach dem Gesetz zu ladenden Partei (Behörde) ein Exemplar zugestellt werden kann.
+(2) Klagen gemäß § 37, Anträge gemäß den §§ 46, 48, 50, 57, 57a, 62, 62a und 66 und Beschwerden gemäß den §§ 56i und 82 sind durch einen bevollmächtigten Rechtsanwalt abzufassen und einzubringen (Anwaltspflicht).
+(3) Der Anwaltspflicht unterliegen nicht
+- 1. Anträge der in § 24 Abs. 2 genannten Körperschaften sowie deren Behörden;
+- 2. Anträge gemäß § 62, die von Mitgliedern des Nationalrates, des Bundesrates oder eines Landtages gestellt werden.
 (4) Die Schriftsätze können auch Rechtsausführungen enthalten.
 
 ## § 17a
@@ -232,7 +233,7 @@ Wird eine der in den Z 1 und 2 genannten Tätigkeiten nach erfolgter Bestellung 
 
 § 17a. Für Anträge gemäß § 15 Abs. 1 einschließlich der Beilagen ist nach Maßgabe der folgenden Bestimmungen eine Eingabengebühr zu entrichten:
 - 1. Die Gebühr beträgt 240 Euro. Der Bundeskanzler und der Bundesminister für Finanzen sind ermächtigt, die Eingabengebühr durch Verordnung neu festzusetzen, sobald und soweit sich der von der Bundesanstalt „Statistik Österreich“ verlautbarte Verbraucherpreisindex 2010 oder ein an dessen Stelle tretender Index gegenüber der für Jänner 2013 verlautbarten und in der Folge gegenüber der der letzten Festsetzung zugrunde gelegten Indexzahl um mehr als 10% geändert hat. Der neue Betrag ist aus dem im ersten Satz genannten Betrag im Verhältnis der Veränderung der für Jänner 2013 verlautbarten Indexzahl zu der für die Neufestsetzung maßgebenden Indexzahl zu berechnen, jedoch auf ganze zehn Euro kaufmännisch auf- oder abzurunden.
-- 2. Gebietskörperschaften sind von der Entrichtung der Gebühr befreit.
+- 2. Gebietskörperschaften und Mitglieder des Nationalrates in den Angelegenheiten des Art. 138b Abs. 1 Z 1 bis 6 B-VG sind von der Entrichtung der Gebühr befreit.
 - 3. Die Gebührenschuld entsteht im Zeitpunkt der Überreichung der Eingabe; die Gebühr wird mit diesem Zeitpunkt fällig. Bei elektronisch eingebrachten Schriftsätzen ist in den Fällen des § 14a Abs. 1 jener Zeitpunkt maßgeblich, der sich aus den für die jeweilige Form der Einbringung maßgeblichen Bestimmungen des GOG bzw. des ZustG ergibt; soweit eine andere Form der Einbringung für zulässig erklärt ist (§ 14a Abs. 2), ist der Zeitpunkt des Einlangens in den elektronischen Verfügungsbereich des Verfassungsgerichtshofes maßgeblich.
 - 4. Die Gebühr ist unter Angabe des Verwendungszwecks durch Überweisung auf ein entsprechendes Konto des Finanzamtes für Gebühren, Verkehrsteuern und Glücksspiel zu entrichten. Die Entrichtung der Gebühr ist durch einen von einer Post-Geschäftsstelle oder einem Kreditinstitut bestätigten Zahlungsbeleg in Urschrift nachzuweisen. Dieser Beleg ist der Eingabe anzuschließen. Die Einlaufstelle hat den Beleg dem Beschwerdeführer (Antragsteller) auf Verlangen zurückzustellen, zuvor darauf einen deutlichen Sichtvermerk anzubringen und auf der im Akt verbleibenden Ausfertigung der Eingabe zu bestätigen, dass die Gebührenentrichtung durch Vorlage des Zahlungsbeleges nachgewiesen wurde. Für jede Eingabe ist die Vorlage eines gesonderten Beleges erforderlich. Rechtsanwälte können die Entrichtung der Gebühr auch durch einen schriftlichen Beleg des spätestens zugleich mit der Eingabe weiterzuleitenden Überweisungsauftrages nachweisen, wenn sie darauf mit Datum und Unterschrift bestätigen, dass der Überweisungsauftrag unter einem unwiderruflich erteilt wird.
 - 5. Wird der Antrag im Weg des elektronischen Rechtsverkehrs (§ 14a Abs. 1 Z 1) eingebracht, so hat der Gebührenentrichter das Konto, von dem die Eingabengebühr einzuziehen ist, oder einen Anschriftcode, unter dem ein Konto zur Einziehung der Eingabengebühr gespeichert ist, anzugeben. Gibt der Gebührenentrichter sowohl einen Anschriftcode, unter dem ein Konto zur Einziehung der Eingabengebühr gespeichert ist, als auch ein Konto zur Einziehung der Eingabengebühr an, so ist die Eingabengebühr von diesem Konto einzuziehen. Die Abbuchung und die Einziehung der Eingabengebühr sind im Weg der automationsunterstützten Datenverarbeitung durchzuführen.
@@ -305,9 +306,10 @@ Wird eine der in den Z 1 und 2 genannten Tätigkeiten nach erfolgter Bestellung 
 § 24. (1) Die Parteien können unbeschadet des § 17 Abs. 2 ihre Sache vor dem Verfassungsgerichtshof selbst führen oder sich durch einen Rechtsanwalt vertreten lassen.
 (2) Der Bund, die Länder, die Gemeinden und die Gemeindeverbände, die Stiftungen, Fonds und Anstalten, die von Organen dieser Körperschaften oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von diesen Körperschaften bestellt sind, und die sonstigen Selbstverwaltungskörperschaften sowie deren Behörden werden durch ihre vertretungsbefugten oder bevollmächtigten Organe vertreten.
 (3) Mit der Vertretung des Bundes, der Länder und der Stiftungen, Fonds und Anstalten, die von Organen des Bundes oder der Länder oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen dieser Körperschaften bestellt sind, sowie deren Behörden kann auch die Finanzprokuratur, mit der Vertretung der Länder, der Gemeinden und Gemeindeverbände und der Stiftungen, Fonds und Anstalten, die von Organen dieser Körperschaften oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen dieser Körperschaften bestellt sind, sowie deren Behörden können auch Organe der sachlich in Betracht kommenden Bundesministerien betraut werden. Die Finanzprokuratur und die Organe der Bundesministerien dürfen jedoch die Vertretung eines anderen Rechtsträgers als des Bundes nur übernehmen, wenn weder eine Bundesbehörde noch der Bund selbst am Verfahren beteiligt ist und bei der Vertretung von Behörden der sachlich in Betracht kommende Bundesminister, sonst der Bundesminister für Finanzen zustimmt.
-(4) Die Vertretung durch einen Rechtsanwalt oder durch die Finanzprokuratur schließt nicht aus, dass auch die Parteien selbst erscheinen und im eigenen Namen Erklärungen abgeben.
-(5) Die für die Parteien auftretenden Organe und Vertreter haben ihre Bevollmächtigung nachzuweisen.
-(6) Durch Verordnung der Bundesregierung wird bestimmt, ob und für welche in den Abs. 1 und 3 bezeichneten Vertreter das Tragen von Amtskleidern bei den Verhandlungen des Verfassungsgerichtshofes vorgeschrieben oder für zulässig erklärt wird.
+(4) In Anträgen gemäß den §§ 56c bis 56h und in Anträgen gemäß § 62, die von Mitgliedern des Nationalrates, des Bundesrates oder eines Landtages gestellt und nicht von einem bevollmächtigten Rechtsanwalt eingebracht werden, haben die Antragsteller einen oder mehrere Bevollmächtigte namhaft zu machen. Wird ein solcher nicht ausdrücklich namhaft gemacht, so gilt der erstangeführte Antragsteller als Bevollmächtigter.
+(5) Die Vertretung durch einen Rechtsanwalt oder durch die Finanzprokuratur schließt nicht aus, dass auch die Parteien selbst erscheinen und im eigenen Namen Erklärungen abgeben.
+(6) Die für die Parteien auftretenden Organe und Vertreter haben ihre Bevollmächtigung nachzuweisen.
+(7) Durch Verordnung der Bundesregierung wird bestimmt, ob und für welche in den Abs. 1 und 3 bezeichneten Vertreter das Tragen von Amtskleidern bei den Verhandlungen des Verfassungsgerichtshofes vorgeschrieben oder für zulässig erklärt wird.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40147813","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
@@ -558,13 +560,152 @@ die Zuständigkeit abgelehnt haben (verneinender Kompetenzkonflikt), kann nur vo
 § 56b. (1) Der Präsident ordnet ohne Verzug die öffentliche mündliche Verhandlung an. Zu dieser sind die an der Vereinbarung beteiligten Regierungen zu laden. Der Bundesregierung obliegt die Vertretung des Bundes, der jeweiligen Landesregierung die Vertretung des Landes.
 (2) Zugleich mit der Anberaumung der Verhandlung werden die an der Sache beteiligten Regierungen aufgefordert, eine schriftliche Äußerung dem Verfassungsgerichtshof so rechtzeitig vorzulegen, dass sie spätestens eine Woche vor der Verhandlung dem Gerichtshof vorliegt. Der Verfassungsgerichtshof kann auch die anderen an der Vereinbarung beteiligten Regierungen zur Abgabe von Äußerungen auffordern.
 
+## § 56c
+<!-- {"label":"§ 56c","id":"NOR40166690","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
+
+**E. Bei Anträgen betreffend die Einsetzung und die Tätigkeit von Untersuchungsausschüssen des Nationalrates und bei Anfechtung von Entscheidungen des Präsidenten des Nationalrates und des Vorsitzenden des Bundesrates betreffend die Klassifizierung von Informationen, die dem Nationalrat bzw. dem Bundesrat zur Verfügung stehen**
+**a) Bei Anfechtung von Beschlüssen des Geschäftsordnungsausschusses des Nationalrates, mit denen ein Verlangen auf Einsetzung eines Untersuchungsausschusses des Nationalrates für ganz oder teilweise unzulässig erklärt wird**
+§ 56c. (1) Die Frist zur Anfechtung eines Beschlusses des Geschäftsordnungsausschusses des Nationalrates, mit dem ein Verlangen auf Einsetzung eines Untersuchungsausschusses des Nationalrates für ganz oder teilweise unzulässig erklärt wird, beträgt zwei Wochen. Sie beginnt mit dem Zeitpunkt, den der Präsident des Nationalrates gemäß § 4 Abs. 2 der Anlage 1 zum Bundesgesetz über die Geschäftsordnung des Nationalrates: „Verfahrensordnung für parlamentarische Untersuchungsausschüsse“ festgestellt hat. Wurde ein Verlangen für gänzlich unzulässig erklärt, beginnt die Frist mit Beginn der Behandlung des Berichts des Geschäftsordnungsausschusses im Nationalrat.
+(2) Die Anfechtung hat zu enthalten:
+- 1. die Bezeichnung des Beschlusses bzw. Berichts des Geschäftsordnungsausschusses;
+- 2. den Sachverhalt;
+- 3. die Gründe, auf die sich die Behauptung der Rechtswidrigkeit stützt;
+- 4. die erforderlichen Beweise;
+- 5. die Angaben und Unterlagen, die erforderlich sind, um zu beurteilen, ob der Beschluss rechtzeitig angefochten wurde.
+(3) Der Anfechtung ist eine Ausfertigung, Abschrift oder Kopie des Verlangens der Anfechtungswerber sowie des Beschlusses bzw. Berichts des Geschäftsordnungsausschusses anzuschließen.
+(4) Parteien des Verfahrens sind die Anfechtungswerber, die beschlussfassende Mehrheit im Geschäftsordnungsausschuss und die Bundesregierung.
+(5) Eine Ausfertigung der Anfechtung samt Beilagen ist der Bundesregierung mit der Mitteilung zuzustellen, dass es ihr freisteht, innerhalb einer Frist von zwei Wochen eine Äußerung zu erstatten.
+(6) Der Verfassungsgerichtshof entscheidet auf Grund der Aktenlage ohne unnötigen Aufschub, tunlichst aber binnen vier Wochen.
+(7) Der Beschluss des Geschäftsordnungsausschusses ist für rechtswidrig zu erklären, wenn die Anfechtung nicht zurückzuweisen oder als unbegründet abzuweisen ist. Der Untersuchungsausschuss gilt in dem Umfang, in dem der Verfassungsgerichtshof den Beschluss für rechtswidrig erklärt hat, als eingesetzt.
+
+## § 56d
+<!-- {"label":"§ 56d","id":"NOR40166691","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
+
+**b) Bei einem Antrag auf Feststellung des hinreichenden Umfangs von grundsätzlichen Beweisbeschlüssen des Geschäftsordnungsausschusses des Nationalrates**
+§ 56d. (1) Der Antrag im Sinne des Art. 138b Abs. 1 Z 2 B-VG hat die Feststellung zu begehren, dass der Umfang des grundsätzlichen Beweisbeschlusses des Geschäftsordnungsausschusses des Nationalrates nicht hinreichend ist, oder in welchem Umfang die gemäß § 24 Abs. 5 der Anlage 1 zum Bundesgesetz über die Geschäftsordnung des Nationalrates: „Verfahrensordnung für parlamentarische Untersuchungsausschüsse“ beschlossene Ergänzung des grundsätzlichen Beweisbeschlusses zu erweitern ist.
+(2) Der Antrag hat zu enthalten:
+- 1. die Bezeichnung des Beschlusses bzw. Berichts des Geschäftsordnungsausschusses;
+- 2. den Sachverhalt;
+- 3. die Gründe, auf die sich die Behauptung des nicht hinreichenden Umfangs des grundsätzlichen Beweisbeschlusses oder seiner Ergänzung stützt;
+- 4. die erforderlichen Beweise;
+- 5. die Angaben und Unterlagen, die erforderlich sind, um zu beurteilen, ob der Antrag rechtzeitig gestellt wurde.
+(3) Dem Antrag ist eine Ausfertigung, Abschrift oder Kopie des Beschlusses bzw. Berichts des Geschäftsordnungsausschusses anzuschließen.
+(4) Ein Antrag betreffend den grundsätzlichen Beweisbeschluss ist nicht mehr zulässig, wenn seit dem Zeitpunkt, den der Präsident des Nationalrates gemäß § 4 Abs. 2 der Anlage 1 zum Bundesgesetz über die Geschäftsordnung des Nationalrates festgestellt hat, zwei Wochen vergangen sind. Ein Antrag betreffend die Ergänzung des grundsätzlichen Beweisbeschlusses ist nicht mehr zulässig, wenn seit dem Zeitpunkt der Veröffentlichung des grundsätzlichen Beweisbeschlusses samt Ergänzung gemäß § 24 Abs. 5 der Anlage 1 zum Bundesgesetz über die Geschäftsordnung des Nationalrates zwei Wochen vergangen sind.
+(5) Parteien des Verfahrens sind die Antragsteller, die beschlussfassende Mehrheit im Geschäftsordnungsausschuss und die Organe des Bundes, der Länder, der Gemeinden und der Gemeindeverbände sowie der sonstigen Selbstverwaltungskörper, die zur Vorlage der Beweismittel verpflichtet werden.
+(6) Der Verfassungsgerichtshof entscheidet auf Grund der Aktenlage ohne unnötigen Aufschub, tunlichst aber binnen vier Wochen, nachdem der Antrag vollständig eingebracht wurde.
+(7) Mit der Entscheidung über einen Antrag betreffend die Ergänzung des grundsätzlichen Beweisbeschlusses wird diese in dem vom Verfassungsgerichtshof festgestellten erweiterten Umfang wirksam.
+
+## § 56e
+<!-- {"label":"§ 56e","id":"NOR40166692","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
+
+**c) Bei einem Antrag auf Feststellung der Rechtmäßigkeit eines Beschlusses, mit dem das Bestehen eines sachlichen Zusammenhanges eines Verlangens eines Viertels der Mitglieder eines Untersuchungsausschusses des Nationalrates betreffend die Erhebung weiterer Beweise mit dem Untersuchungsgegenstand bestritten wird**
+§ 56e. (1) Der Antrag im Sinne des Art. 138b Abs. 1 Z 3 B-VG hat die Feststellung zu begehren, dass der Beschluss eines Untersuchungsausschusses des Nationalrates, mit dem das Bestehen eines sachlichen Zusammenhanges eines Verlangens eines Viertels seiner Mitglieder betreffend die Erhebung weiterer Beweise mit dem Untersuchungsgegenstand bestritten wird, rechtswidrig ist.
+(2) Der Antrag hat zu enthalten:
+- 1. die Bezeichnung des Verlangens;
+- 2. die Bezeichnung des Beschlusses;
+- 3. den Sachverhalt;
+- 4. die Gründe, auf die sich die Behauptung der Rechtswidrigkeit stützt;
+- 5. die erforderlichen Beweise;
+- 6. die Angaben und Unterlagen, die erforderlich sind, um zu beurteilen, ob der Antrag rechtzeitig gestellt wurde.
+(3) Dem Antrag ist eine Ausfertigung, Abschrift oder Kopie des Verlangens der Antragsteller, der gegenständlichen Teile des Protokolls der Ausschusssitzung sowie des Beschlusses des Untersuchungsausschusses anzuschließen.
+(4) Ein Antrag ist nicht mehr zulässig, wenn seit dem Beschluss des Untersuchungsausschusses zwei Wochen vergangen sind.
+(5) Bis zur Verkündung bzw. Zustellung des Erkenntnisses des Verfassungsgerichtshofes dürfen nur solche Handlungen vorgenommen oder Anordnungen und Entscheidungen getroffen werden, die durch das Erkenntnis des Verfassungsgerichtshofes nicht beeinflusst werden können oder die die Frage nicht abschließend regeln und keinen Aufschub gestatten.
+(6) Der Verfassungsgerichtshof entscheidet auf Grund der Aktenlage ohne unnötigen Aufschub, tunlichst aber binnen vier Wochen, nachdem der Antrag vollständig eingebracht wurde.
+(7) Mit der Feststellung des Verfassungsgerichtshofes über die Rechtswidrigkeit des Beschlusses wird das Verlangen auf Erhebung weiterer Beweise wirksam.
+
+## § 56f
+<!-- {"label":"§ 56f","id":"NOR40166693","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
+
+**d) Bei Meinungsverschiedenheiten zwischen einem Untersuchungsausschuss des Nationalrates, einem Viertel seiner Mitglieder und informationspflichtigen Organen über die Verpflichtung, dem Untersuchungsausschuss Informationen zur Verfügung zu stellen**
+§ 56f. (1) Ein Antrag auf Entscheidung einer Meinungsverschiedenheit zwischen einem Untersuchungsausschuss des Nationalrates, einem Viertel der Mitglieder dieses Untersuchungsausschusses und informationspflichtigen Organen über die Verpflichtung, dem Untersuchungsausschuss Informationen zur Verfügung zu stellen, ist nicht mehr zulässig, wenn seit dem Ablauf der Frist gemäß § 27 Abs. 4 der Anlage 1 zum Bundesgesetz über die Geschäftsordnung des Nationalrates: „Verfahrensordnung für parlamentarische Untersuchungsausschüsse“ zwei Wochen vergangen sind.
+(2) Bis zur Verkündung bzw. Zustellung des Erkenntnisses des Verfassungsgerichtshofes dürfen nur solche Handlungen vorgenommen oder Anordnungen und Entscheidungen getroffen werden, die durch das Erkenntnis des Verfassungsgerichtshofes nicht beeinflusst werden können oder die die Frage nicht abschließend regeln und keinen Aufschub gestatten.
+(3) Der Verfassungsgerichtshof entscheidet auf Grund der Aktenlage ohne unnötigen Aufschub, tunlichst aber binnen vier Wochen, nachdem der Antrag vollständig eingebracht wurde.
+
+## § 56g
+<!-- {"label":"§ 56g","id":"NOR40166694","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
+
+**e) Bei einem Antrag auf Feststellung der Rechtmäßigkeit eines Beschlusses, mit dem das Bestehen eines sachlichen Zusammenhanges eines Verlangens eines Viertels der Mitglieder eines Untersuchungsausschusses des Nationalrates betreffend die Ladung einer Auskunftsperson mit dem Untersuchungsgegenstand bestritten wird**
+§ 56g. (1) Der Antrag im Sinne des Art. 138b Abs. 1 Z 5 B-VG hat die Feststellung zu begehren, dass der Beschluss eines Untersuchungsausschusses des Nationalrates, mit dem das Bestehen eines sachlichen Zusammenhanges eines Verlangens eines Viertels seiner Mitglieder betreffend die Ladung einer Auskunftsperson mit dem Untersuchungsgegenstand bestritten wird, rechtswidrig ist.
+(2) Der Antrag hat zu enthalten:
+- 1. die Bezeichnung des Verlangens;
+- 2. die Bezeichnung des Beschlusses;
+- 3. den Sachverhalt;
+- 4. die Gründe, auf die sich die Behauptung der Rechtswidrigkeit stützt;
+- 5. die erforderlichen Beweise;
+- 6. die Angaben und Unterlagen, die erforderlich sind, um zu beurteilen, ob der Antrag rechtzeitig gestellt wurde.
+(3) Dem Antrag ist eine Ausfertigung, Abschrift oder Kopie des Verlangens der Antragsteller, der gegenständlichen Teile des Protokolls der Ausschusssitzung sowie des Beschlusses des Untersuchungsausschusses anzuschließen.
+(4) Ein Antrag ist nicht mehr zulässig, wenn seit dem Beschluss des Untersuchungsausschusses zwei Wochen vergangen sind.
+(5) Bis zur Verkündung bzw. Zustellung des Erkenntnisses des Verfassungsgerichtshofes dürfen nur solche Handlungen vorgenommen oder Anordnungen und Entscheidungen getroffen werden, die durch das Erkenntnis des Verfassungsgerichtshofes nicht beeinflusst werden können oder die die Frage nicht abschließend regeln und keinen Aufschub gestatten.
+(6) Der Verfassungsgerichtshof entscheidet auf Grund der Aktenlage ohne unnötigen Aufschub, tunlichst aber binnen vier Wochen, nachdem der Antrag vollständig eingebracht wurde.
+(7) Mit der Feststellung des Verfassungsgerichtshofes über die Rechtswidrigkeit des Beschlusses wird das Verlangen auf Ladung einer Auskunftsperson wirksam.
+
+## § 56h
+<!-- {"label":"§ 56h","id":"NOR40166695","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
+
+**f) Bei Meinungsverschiedenheiten zwischen einem Untersuchungsausschuss des Nationalrates und dem Bundesminister für Justiz über das Erfordernis und die Auslegung einer Vereinbarung über die Rücksichtnahme auf die Tätigkeit der Strafverfolgungsbehörden**
+§ 56h. (1) Ein Antrag auf Entscheidung einer Meinungsverschiedenheit zwischen einem Untersuchungsausschuss des Nationalrates und dem Bundesminister für Justiz über das Erfordernis und die Auslegung einer Vereinbarung über die Rücksichtnahme auf die Tätigkeit der Strafverfolgungsbehörden ist nicht mehr zulässig, wenn seit dem Ablauf der Frist gemäß § 58 Abs. 5 der Anlage 1 zum Bundesgesetz über die Geschäftsordnung des Nationalrates: „Verfahrensordnung für parlamentarische Untersuchungsausschüsse“ zwei Wochen vergangen sind.
+(2) Bis zur Verkündung bzw. Zustellung des Erkenntnisses des Verfassungsgerichtshofes dürfen nur solche Handlungen vorgenommen oder Anordnungen und Entscheidungen getroffen werden, die durch das Erkenntnis des Verfassungsgerichtshofes nicht beeinflusst werden können oder die die Frage nicht abschließend regeln und keinen Aufschub gestatten.
+
+## § 56i
+<!-- {"label":"§ 56i","id":"NOR40166696","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
+
+**g) Bei Beschwerden wegen Verletzung in Persönlichkeitsrechten im Zusammenhang mit der Tätigkeit eines Untersuchungsausschusses**
+§ 56i. (1) Personen, wegen deren Verhaltens in Ausübung ihrer Funktionen im Verfahren vor dem Untersuchungsausschuss Beschwerde erhoben werden kann (im Folgenden Funktionäre genannt), sind:
+- 1. der Verfahrensrichter und sein Stellvertreter;
+- 2. der Verfahrensanwalt und sein Stellvertreter;
+- 3. der Ermittlungsbeauftragte;
+- 4. der Vorsitzende und seine Stellvertreter.
+(2) Die Frist zur Erhebung der Beschwerde wegen eines Verhaltens
+- 1. eines Untersuchungsausschusses des Nationalrates,
+- 2. eines Mitgliedes eines solchen Ausschusses in Ausübung seines Berufes als Mitglied des Nationalrates oder
+- 3. eines Funktionärs eines Untersuchungsausschusses
+beträgt sechs Wochen. Sie beginnt mit dem Zeitpunkt, in dem der Betroffene Kenntnis von dem Verhalten erlangt hat, wenn er aber durch dieses Verhalten behindert war, von seinem Beschwerderecht Gebrauch zu machen, mit dem Wegfall dieser Behinderung.
+(3) Die Beschwerde hat zu enthalten:
+- 1. die Bezeichnung des angefochtenen Verhaltens und, soweit dies zumutbar ist, die Angabe, wer es gesetzt hat;
+- 2. den Sachverhalt;
+- 3. die Bezeichnung der Persönlichkeitsrechte, in denen der Beschwerdeführer verletzt zu sein behauptet;
+- 4. die erforderlichen Beweise;
+- 5. die Angaben, die erforderlich sind, um zu beurteilen, ob das Verhalten rechtzeitig angefochten wurde.
+(4) Parteien des Verfahrens sind der Beschwerdeführer und der Präsident des Nationalrates.
+(5) Eine Ausfertigung der Beschwerde ist dem Präsidenten des Nationalrates mit der Aufforderung zuzustellen, dass es ihm freisteht, eine Äußerung zu erstatten. Er hat gegebenenfalls jene Mitglieder oder Funktionäre, wegen deren Verhaltens Beschwerde erhoben worden ist, unter Setzung einer angemessenen Frist aufzufordern, ihm gegenüber zu dieser schriftlich Stellung zu nehmen. Die zur Erstattung der Äußerung gesetzte Frist hat mindestens vier Wochen, wenn sich die Beschwerde jedoch auch gegen ein Verhalten von Mitgliedern des Untersuchungsausschusses oder Funktionären richtet, mindestens sechs Wochen zu betragen.
+(6) Die Äußerung hat zu enthalten:
+- 1. den Sachverhalt;
+- 2. die erforderlichen Beweise;
+- 3. die Stellungnahmen gemäß Abs. 5.
+(7) Der Verfassungsgerichtshof entscheidet ohne unnötigen Aufschub.
+(8) Das angefochtene Verhalten ist für rechtswidrig zu erklären, wenn die Beschwerde nicht zurückzuweisen oder als unbegründet abzuweisen ist.
+
+## § 56j
+<!-- {"label":"§ 56j","id":"NOR40166697","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
+
+**h) Bei Anfechtung von Entscheidungen des Präsidenten des Nationalrates und des Vorsitzenden des Bundesrates betreffend die Klassifizierung von Informationen, die dem Nationalrat bzw. dem Bundesrat zur Verfügung stehen**
+§ 56j. (1) Die Frist zur Anfechtung einer Entscheidung des Präsidenten des Nationalrates oder des Vorsitzenden des Bundesrates betreffend die Klassifizierung von Informationen, die dem Nationalrat bzw. dem Bundesrat zur Verfügung stehen, beträgt zwei Wochen. Sie beginnt mit dem Zeitpunkt, in dem das informationspflichtige Organ von der Entscheidung Kenntnis erlangt hat.
+(2) Die Anfechtung hat zu enthalten:
+- 1. die Bezeichnung der Entscheidung;
+- 2. den Sachverhalt;
+- 3. die Gründe, auf die sich die Behauptung der Rechtswidrigkeit stützt;
+- 4. die erforderlichen Beweise;
+- 5. die Angaben, die erforderlich sind, um zu beurteilen, ob die Entscheidung rechtzeitig angefochten wurde.
+(3) Der Anfechtung ist eine Ausfertigung, Abschrift oder Kopie der Entscheidung des Präsidenten des Nationalrates oder Vorsitzenden des Bundesrates anzuschließen.
+(4) Parteien des Verfahrens sind der Präsident des Nationalrates bzw. der Vorsitzende des Bundesrates und das informationspflichtige Organ.
+(5) Der Verfassungsgerichtshof entscheidet auf Grund der Aktenlage ohne unnötigen Aufschub, tunlichst aber binnen vier Wochen, nachdem die Anfechtung vollständig eingebracht wurde.
+(6) Die Anfechtung hat aufschiebende Wirkung.
+(7) Die Entscheidung des Präsidenten des Nationalrates bzw. des Vorsitzenden des Bundesrates ist für rechtswidrig zu erklären, wenn die Anfechtung nicht zurückzuweisen oder als unbegründet abzuweisen ist.
+
+## § 56k
+<!-- {"label":"§ 56k","id":"NOR40166698","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
+
+**i) Ausfertigungen in den Verfahren gemäß diesem Abschnitt**
+§ 56k. In den Verfahren gemäß den §§ 56c bis 56j sind alle Schriftsätze der Parteien des Verfahrens und Entscheidungen des Verfassungsgerichtshofes auch dem Präsidenten des Nationalrates zuzustellen.
+
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40166681","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
-**E. Bei Prüfung der Gesetzmäßigkeit von Verordnungen (Art. 139 B-VG)**
+**F. Bei Prüfung der Gesetzmäßigkeit von Verordnungen (Art. 139 B-VG)**
 § 57. (1) Der Antrag, eine Verordnung als gesetzwidrig aufzuheben, muss begehren, dass entweder die Verordnung ihrem ganzen Inhalt nach oder dass bestimmte Stellen der Verordnung als gesetzwidrig aufgehoben werden. Der Antrag hat die gegen die Gesetzmäßigkeit der Verordnung sprechenden Bedenken im Einzelnen darzulegen. Wird ein solcher Antrag von einer Person gestellt, die unmittelbar durch die Gesetzwidrigkeit der Verordnung in ihren Rechten verletzt zu sein behauptet (Art. 139 Abs. 1 Z 3 B-VG), so ist auch darzutun, inwieweit die Verordnung ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für sie wirksam geworden ist.
-(2) Hat ein Gericht (Art. 139 Abs. 1 Z 1 B-VG) einen Antrag auf Aufhebung einer Verordnung oder von bestimmten Stellen einer solchen gestellt, so dürfen in dem bei ihm anhängigen Verfahren bis zur Verkündung bzw. Zustellung des Erkenntnisses des Verfassungsgerichtshofes nur solche Handlungen vorgenommen oder Anordnungen und Entscheidungen getroffen werden, die durch das Erkenntnis des Verfassungsgerichtshofes nicht beeinflusst werden können oder die die Frage nicht abschließend regeln und keinen Aufschub gestatten.
-(3) Hat das Gericht (Art. 139 Abs. 1 Z 1 B-VG) die Verordnung, deren Aufhebung beantragt wurde, nicht mehr anzuwenden, so ist der Antrag unverzüglich zurückzuziehen.
+(2) Von einem Gericht und einer Person gemäß § 57a kann der Antrag auf Aufhebung einer Verordnung oder von bestimmten Stellen einer solchen nur dann gestellt werden, wenn die Verordnung vom Gericht in der anhängigen Rechtssache unmittelbar anzuwenden bzw. wenn die Gesetzmäßigkeit der Verordnung eine Vorfrage für die Entscheidung der beim Gericht anhängigen Rechtssache ist oder nach Ansicht der Antragsteller wäre. Der Antrag hat darzulegen, inwiefern das Gericht die Verordnung anzuwenden und welche Auswirkungen die Entscheidung des Verfassungsgerichtshofes auf die beim Gericht anhängige Rechtssache hätte.
+(3) Hat ein Gericht (Art. 139 Abs. 1 Z 1 B-VG) einen Antrag auf Aufhebung einer Verordnung oder von bestimmten Stellen einer solchen gestellt, so dürfen in dem bei ihm anhängigen Verfahren bis zur Verkündung bzw. Zustellung des Erkenntnisses des Verfassungsgerichtshofes nur solche Handlungen vorgenommen oder Anordnungen und Entscheidungen getroffen werden, die durch das Erkenntnis des Verfassungsgerichtshofes nicht beeinflusst werden können oder die die Frage nicht abschließend regeln und keinen Aufschub gestatten.
+(4) Hat das Gericht (Art. 139 Abs. 1 Z 1 B-VG) die Verordnung, deren Aufhebung beantragt wurde, nicht mehr anzuwenden, so ist der Antrag unverzüglich zurückzuziehen.
 
 ## § 57a
 <!-- {"label":"§ 57a","id":"NOR40166306","since":"2015-01-01","amended_by":"BGBl. I Nr. 92/2014"} -->
@@ -615,15 +756,15 @@ die Zuständigkeit abgelehnt haben (verneinender Kompetenzkonflikt), kann nur vo
 ## § 61b
 <!-- {"label":"§ 61b","id":"NOR40166682","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
-**F. Bei Prüfung der Gesetzmäßigkeit von Kundmachungen über die Wiederverlautbarung eines Gesetzes (Staatsvertrages) (Art. 139a B-VG)**
-§ 61b. Bei Prüfung der Gesetzmäßigkeit von Kundmachungen über die Wiederverlautbarung eines Gesetzes (Staatsvertrages) sind die Bestimmungen des Abschnittes E sinngemäß anzuwenden.
+**G. Bei Prüfung der Gesetzmäßigkeit von Kundmachungen über die Wiederverlautbarung eines Gesetzes (Staatsvertrages) (Art. 139a B-VG)**
+§ 61b. Bei Prüfung der Gesetzmäßigkeit von Kundmachungen über die Wiederverlautbarung eines Gesetzes (Staatsvertrages) sind die Bestimmungen des Abschnittes F sinngemäß anzuwenden.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40166683","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
-**G. Bei Prüfung der Verfassungsmäßigkeit von Gesetzen (Art. 140 B-VG)**
+**H. Bei Prüfung der Verfassungsmäßigkeit von Gesetzen (Art. 140 B-VG)**
 § 62. (1) Der Antrag, ein Gesetz als verfassungswidrig aufzuheben, muss begehren, dass entweder das Gesetz seinem ganzen Inhalt nach oder dass bestimmte Stellen des Gesetzes als verfassungswidrig aufgehoben werden. Der Antrag hat die gegen die Verfassungsmäßigkeit des Gesetzes sprechenden Bedenken im Einzelnen darzulegen. Wird ein solcher Antrag von einer Person gestellt, die unmittelbar durch die Verfassungswidrigkeit des Gesetzes in ihren Rechten verletzt zu sein behauptet (Art. 140 Abs. 1 Z 1 lit. c B-VG), so ist auch darzutun, inwieweit das Gesetz ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für sie wirksam geworden ist.
-(2) Anträge gemäß Abs. 1, die von einem Drittel der Mitglieder des Nationalrates, des Bundesrates oder eines Landtages (Art. 140 Abs. 1 Z 2 und 3 B-VG) eingebracht werden und nicht die Unterschrift eines bevollmächtigten Rechtsanwaltes tragen, sind von allen Antragstellern zu unterfertigen. Die Antragsteller haben einen oder mehrere Bevollmächtigte namhaft zu machen. Wird ein solcher nicht ausdrücklich namhaft gemacht, so gilt der erstunterzeichnete Antragsteller als Bevollmächtigter.
+(2) Von einem Gericht oder einer Person gemäß § 62a kann der Antrag auf Aufhebung eines Gesetzes oder von bestimmten Stellen eines solchen nur dann gestellt werden, wenn das Gesetz vom Gericht in der anhängigen Rechtssache unmittelbar anzuwenden bzw. wenn die Verfassungsmäßigkeit des Gesetzes eine Vorfrage für die Entscheidung der beim Gericht anhängigen Rechtssache ist oder nach Ansicht der Antragsteller wäre. Der Antrag hat darzulegen, inwiefern das Gericht das Gesetz anzuwenden und welche Auswirkungen die Entscheidung des Verfassungsgerichtshofes auf die beim Gericht anhängige Rechtssache hätte.
 (3) Hat ein Gericht (Art. 140 Abs. 1 Z 1 lit. a B-VG) einen Antrag auf Aufhebung eines Gesetzes oder von bestimmten Stellen eines solchen gestellt, so dürfen in dem bei ihm anhängigen Verfahren bis zur Verkündung bzw. Zustellung des Erkenntnisses des Verfassungsgerichtshofes nur solche Handlungen vorgenommen oder Anordnungen und Entscheidungen getroffen werden, die durch das Erkenntnis des Verfassungsgerichtshofes nicht beeinflusst werden können oder die die Frage nicht abschließend regeln und keinen Aufschub gestatten.
 (4) Hat das Gericht (Art. 140 Abs. 1 Z 1 lit. a B-VG) das Gesetz, dessen Aufhebung beantragt wurde, nicht mehr anzuwenden, so ist der Antrag unverzüglich zurückzuziehen.
 
@@ -677,9 +818,9 @@ die Zuständigkeit abgelehnt haben (verneinender Kompetenzkonflikt), kann nur vo
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40166684","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
-**H. Bei Prüfung der Rechtmäßigkeit von Staatsverträgen (Art. 140a B-VG)**
-§ 66. Bei Prüfung der Rechtmäßigkeit von Staatsverträgen sind auf die politischen, gesetzändernden und gesetzesergänzenden Staatsverträge und auf die Staatsverträge, durch die die vertraglichen Grundlagen der Europäischen Union geändert werden, die Bestimmungen des Abschnittes G, auf alle anderen Staatsverträge die Bestimmungen des Abschnittes E sinngemäß mit folgenden Maßgaben anzuwenden:
-- 1. Zur Verhandlung sind der Antragsteller und die Verwaltungsbehörde, die den Staatsvertrag abgeschlossen hat, zu laden. Zur Vertretung eines vom Bundespräsidenten abgeschlossenen Staatsvertrages ist die Bundesregierung, handelt es sich jedoch um einen Staatsvertrag gemäß Art. 16 Abs. 1 B-VG, die Landesregierung berufen. Ist der Antrag von einem Gericht gestellt worden, so sind auch die an der Sache beteiligten Parteien zu laden.
+**I. Bei Prüfung der Rechtmäßigkeit von Staatsverträgen (Art. 140a B-VG)**
+§ 66. Bei Prüfung der Rechtmäßigkeit von Staatsverträgen sind auf die politischen, gesetzändernden und gesetzesergänzenden Staatsverträge und auf die Staatsverträge, durch die die vertraglichen Grundlagen der Europäischen Union geändert werden, die Bestimmungen des Abschnittes H, auf alle anderen Staatsverträge die Bestimmungen des Abschnittes F sinngemäß mit folgenden Maßgaben anzuwenden:
+- 1. Zur Verhandlung sind der Antragsteller und die Verwaltungsbehörde, die den Staatsvertrag abgeschlossen hat, zu laden. Zur Vertretung eines vom Bundespräsidenten abgeschlossenen Staatsvertrages ist die Bundesregierung, handelt es sich jedoch um einen Staatsvertrag gemäß Art. 16 Abs. 1 B-VG, die Landesregierung berufen.
 - 2. Das Erkenntnis hat auszusprechen, ob der ganze Inhalt des Staatsvertrages oder bestimmte Stellen wegen Rechtswidrigkeit von den zu seiner Vollziehung berufenen Organen nicht anzuwenden sind.
 - 3. Das Erkenntnis des Verfassungsgerichtshofes ist auch jener Verwaltungsbehörde zuzustellen, die den Staatsvertrag abgeschlossen hat. Hat der Bundespräsident den Staatsvertrag abgeschlossen, so ist das Erkenntnis der Bundesregierung, handelt es sich jedoch um einen Staatsvertrag gemäß Art. 16 Abs. 1 B-VG, der Landesregierung zuzustellen. Betrifft das Erkenntnis einen Staatsvertrag, der mit Genehmigung des Nationalrates abgeschlossen wurde, so ist es überdies dem Bundeskanzler zuzustellen, betrifft das Erkenntnis einen Staatsvertrag, der mit Genehmigung eines Landtages abgeschlossen wurde, so ist es überdies dem Landeshauptmann zuzustellen.
 - 4. Wird in dem Erkenntnis des Verfassungsgerichtshofes die Rechtswidrigkeit festgestellt, so muss in der nach Art. 140a B-VG im Zusammenhang mit Art. 139 Abs. 5 oder Art. 140 Abs. 5 B-VG zu erlassenden Kundmachung zum Ausdruck gebracht werden, dass der Staatsvertrag nach dem genau zu bezeichnenden Erkenntnis des Verfassungsgerichtshofes von den zu seiner Vollziehung berufenen Organen nicht anzuwenden und die Wirksamkeit eines allfälligen, diesen Staatsvertrag betreffenden Genehmigungsbeschlusses oder einer allfälligen Anordnung, den Staatsvertrag durch Verordnung zu erfüllen, erloschen ist.
@@ -687,7 +828,7 @@ die Zuständigkeit abgelehnt haben (verneinender Kompetenzkonflikt), kann nur vo
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40166685","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
-**I. Bei Anfechtungen von Wahlen, bei Anträgen auf Mandatsverlust, bei Anfechtungen des Ergebnisses von Volksbegehren, Volksabstimmungen, Volksbefragungen und Europäischen Bürgerinitiativen, bei der Aufnahme von Personen in Wählerevidenzen und der Streichung von Personen aus Wählerevidenzen und bei der Anfechtung von selbstständig anfechtbaren Bescheiden und Entscheidungen der Verwaltungsbehörden und Erkenntnissen und Beschlüssen der Verwaltungsgerichte in allen diesen Fällen (Art. 141 B-VG)**
+**J. Bei Anfechtungen von Wahlen, bei Anträgen auf Mandatsverlust, bei Anfechtungen des Ergebnisses von Volksbegehren, Volksabstimmungen, Volksbefragungen und Europäischen Bürgerinitiativen, bei der Aufnahme von Personen in Wählerevidenzen und der Streichung von Personen aus Wählerevidenzen und bei der Anfechtung von selbstständig anfechtbaren Bescheiden und Entscheidungen der Verwaltungsbehörden und Erkenntnissen und Beschlüssen der Verwaltungsgerichte in allen diesen Fällen (Art. 141 B-VG)**
 § 67. (1) Die Wahl des Bundespräsidenten, die Wahlen zu den allgemeinen Vertretungskörpern, zum Europäischen Parlament und zu den satzungsgebenden Organen (Vertretungskörpern) der gesetzlichen beruflichen Vertretungen, die Wahlen in die Landesregierung und in die mit der Vollziehung betrauten Organe einer Gemeinde (im Folgenden Gemeindevorstand genannt) und die Ergebnisse von Volksbegehren, Volksabstimmungen, Volksbefragungen und Europäischen Bürgerinitiativen können wegen jeder behaupteten Rechtswidrigkeit des Verfahrens (im Folgenden Wahlverfahren genannt) angefochten werden. Eine solche Anfechtung (im Folgenden Wahlanfechtung genannt) hat den begründeten Antrag auf Nichtigerklärung des Wahlverfahrens oder eines bestimmten Teiles desselben zu enthalten.
 (2) Die Anfechtung der Wahl in die Landesregierung bedarf eines Antrages eines Zehntels der Mitglieder des Landtages, mindestens aber von zwei Mitgliedern, die Anfechtung der Wahl in den Gemeindevorstand des Antrages eines Zehntels der Mitglieder des Gemeinderates, mindestens aber von zwei Mitgliedern. Zur Anfechtung der übrigen im Abs. 1 genannten Wahlen sind Wählergruppen (Parteien) berechtigt, die bei einer durch die Wahlordnung vorgeschriebenen Wahlbehörde Wahlvorschläge für die angefochtene Wahl rechtzeitig vorgelegt haben, und zwar durch ihren zustellungsbevollmächtigten Vertreter. Sieht die Wahlordnung keine derartige Anmeldung von Wahlvorschlägen vor, so richtet sich die Berechtigung zur Anfechtung von Wahlen vor dem Verfassungsgerichtshof nach den besonderen Bestimmungen solcher Wahlordnungen. Eine Wahlanfechtung kann auch der Wahlwerber einbringen, der behauptet, dass ihm die Wählbarkeit im Wahlverfahren rechtswidrig aberkannt wurde.
 (3) Der Verfassungsgerichtshof hat einer auf die Rechtswidrigkeit eines Bescheides oder einer Entscheidung einer Verwaltungsbehörde oder eines Erkenntnisses oder Beschlusses eines Verwaltungsgerichtes gegründeten Wahlanfechtung auf Antrag der anfechtenden Partei in sinngemäßer Anwendung des § 85 Abs. 2 erster Satz die aufschiebende Wirkung zuzuerkennen. § 85 Abs. 2 zweiter Satz, Abs. 3 und Abs. 4 ist sinngemäß anzuwenden.
@@ -734,7 +875,7 @@ die Zuständigkeit abgelehnt haben (verneinender Kompetenzkonflikt), kann nur vo
 ## § 72
 <!-- {"label":"§ 72","id":"NOR40166686","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
-**J. Bei Anklagen, mit denen die verfassungsmäßige Verantwortlichkeit der obersten Bundes- und Landesorgane für die durch ihre Amtstätigkeit erfolgten schuldhaften Rechtsverletzungen geltend gemacht wird (Art. 142 und 143 B-VG)**
+**K. Bei Anklagen, mit denen die verfassungsmäßige Verantwortlichkeit der obersten Bundes- und Landesorgane für die durch ihre Amtstätigkeit erfolgten schuldhaften Rechtsverletzungen geltend gemacht wird (Art. 142 und 143 B-VG)**
 § 72. (1) Die von der Bundesversammlung, von dem Nationalrat oder von einem Landtag beschlossenen Anklagen werden beim Verfassungsgerichtshof durch Übermittlung einer beglaubigten Abschrift des Protokolls über die Sitzung erhoben, in der der Anklagebeschluss gefasst worden ist.
 (2) Der betreffende Vertretungskörper hat zugleich die Mitglieder zu bezeichnen, die mit der Vertretung der Anklage vor dem Verfassungsgerichtshof beauftragt sind.
 (3) Die von der Bundesregierung beschlossenen Anklagen sind vom Bundeskanzler einzubringen. Der Anklage muss die beglaubigte Abschrift der Stellen des Ministerratsprotokolls beigelegt werden, aus denen der Beschluss der Bundesregierung auf Erhebung der Anklage hervorgeht. Dies gilt sinngemäß auch für den Fall der nachträglichen Ausdehnung der Anklage auf ein nach Art. 103 Abs. 2 B-VG mit Angelegenheiten der mittelbaren Bundesverwaltung befasstes Mitglied der Landesregierung.
@@ -796,7 +937,7 @@ die Zuständigkeit abgelehnt haben (verneinender Kompetenzkonflikt), kann nur vo
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40166687","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
-**K. Bei Beschwerden wegen Verletzung in verfassungsgesetzlich gewährleisteten Rechten oder Verletzung in Rechten wegen Anwendung einer gesetzwidrigen Verordnung, einer gesetzwidrigen Kundmachung über die Wiederverlautbarung eines Gesetzes (Staatsvertrages), eines verfassungswidrigen Gesetzes oder eines rechtswidrigen Staatsvertrages (Art. 144 B-VG)**
+**L. Bei Beschwerden wegen Verletzung in verfassungsgesetzlich gewährleisteten Rechten oder Verletzung in Rechten wegen Anwendung einer gesetzwidrigen Verordnung, einer gesetzwidrigen Kundmachung über die Wiederverlautbarung eines Gesetzes (Staatsvertrages), eines verfassungswidrigen Gesetzes oder eines rechtswidrigen Staatsvertrages (Art. 144 B-VG)**
 § 82. (1) Die Frist zur Erhebung einer Beschwerde gegen ein Erkenntnis eines Verwaltungsgerichtes gemäß Art. 144 B-VG (Beschwerdefrist) beträgt sechs Wochen. Sie beginnt mit dem Tag der Zustellung des Erkenntnisses.
 (2) Ist das Erkenntnis bereits einer anderen Partei zugestellt oder verkündet worden, kann die Beschwerde bereits ab dem Zeitpunkt erhoben werden, in dem der Beschwerdeführer von dem Erkenntnis Kenntnis erlangt hat.
 (3) Hat die Partei innerhalb der Beschwerdefrist die Bewilligung der Verfahrenshilfe beantragt (§ 64 ZPO), so beginnt für sie die Beschwerdefrist mit der Zustellung des Bescheides über die Bestellung des Rechtsanwaltes an diesen. Der Bescheid ist durch den Verfassungsgerichtshof zuzustellen. Wird der rechtzeitig gestellte Antrag auf Bewilligung der Verfahrenshilfe abgewiesen, so beginnt die Beschwerdefrist mit der Zustellung des abweisenden Beschlusses an die Partei.
@@ -876,7 +1017,7 @@ Es dürfen nur solche Handlungen vorgenommen oder Anordnungen und Entscheidungen
 ## § 89
 <!-- {"label":"§ 89","id":"NOR40166688","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
-**L. Bei Meinungsverschiedenheiten über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit der Volksanwaltschaft oder eines Landesvolksanwalts regeln (Art. 148f und Art. 148i Abs. 1 und 2 B-VG)**
+**M. Bei Meinungsverschiedenheiten über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit der Volksanwaltschaft oder eines Landesvolksanwalts regeln (Art. 148f und Art. 148i Abs. 1 und 2 B-VG)**
 § 89. (1) Bei Meinungsverschiedenheiten zwischen der Volksanwaltschaft und der Bundesregierung oder einem Bundesminister über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit der Volksanwaltschaft regeln, kann die Bundesregierung oder die Volksanwaltschaft den Antrag auf Entscheidung durch den Verfassungsgerichtshof stellen.
 (2) Der Antrag ist binnen der Frist von vier Wochen zu stellen. Diese Frist beginnt für die Bundesregierung mit Ablauf des Tages, an dem sie amtlich Kenntnis davon erhält, dass die Volksanwaltschaft ihre Zuständigkeit zu einer in Angriff genommenen oder von ihr beabsichtigten Amtshandlung entgegen dem Einspruch der Bundesregierung oder des zuständigen Bundesministers für sich in Anspruch nimmt und auf der Fortsetzung der begonnenen oder auf dem Vollzug der beabsichtigten Amtshandlung besteht; für die Volksanwaltschaft beginnt die Frist mit Ablauf des Tages, an dem sie amtlich Kenntnis von der endgültigen ablehnenden Stellungnahme der Bundesregierung erhält oder an dem sie am Vollzug der strittigen Amtshandlung mit Kenntnis der Bundesregierung behindert wird.
 (3) Die antragstellende Bundesregierung hat den Antrag sofort der Volksanwaltschaft mitzuteilen, die antragstellende Volksanwaltschaft der Bundesregierung.
