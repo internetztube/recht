@@ -181,12 +181,13 @@ nicht geboten erscheint, um den Beschuldigten von der Begehung strafbarer Handlu
 § 31. Soweit sich aus den Bestimmungen dieses Bundesgesetzes nichts anderes ergibt, gelten für Jugendstrafsachen die allgemeinen Vorschriften für das Strafverfahren.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40145197","since":"2013-01-01","amended_by":"BGBl. I Nr. 2/2013"} -->
+<!-- {"label":"§ 32","id":"NOR40164052","since":"2015-01-01","amended_by":"BGBl. I Nr. 71/2014"} -->
 
 **Besondere Verfahrensbestimmungen**
 § 32. (1) Die Bestimmungen über das Abwesenheitsverfahren sind bei jugendlichen Angeklagten bei sonstiger Nichtigkeit nicht anzuwenden. Ist der Angeklagte zur Hauptverhandlung nicht erschienen, so ist diese zu vertagen und gegebenenfalls die Vorführung des Angeklagten anzuordnen. Ist der Angeklagte jedoch flüchtig oder unbekannten Aufenthalts, so ist gemäß § 197 Abs. 1 StPO vorzugehen.
 (2) Ein Protokollsvermerk (§§ 271 Abs. 1a, 271a Abs. 3 StPO) ist im Falle eines Schuldspruchs unter Vorbehalt der Strafe nicht zulässig.
 (3) Die Kriminalpolizei hat der Staatsanwaltschaft auch zu berichten (§ 100 StPO), wenn ein Unmündiger im Verdacht steht, eine strafbare Handlung begangen zu haben.
+(4) Die Bestimmungen über das Mandatsverfahren (§ 491 StPO) sind bei jugendlichen Angeklagten nicht anzuwenden.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40093028","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
