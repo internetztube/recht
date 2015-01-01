@@ -277,7 +277,7 @@ language_status: "official"
 § 51b. Die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH ist berechtigt, einen auf Vorschlag der Geschäftsführung der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH vom Bundesminister für Verkehr, Innovation und Technologie bestellten Bediensteten zu solchen Sitzungen des Aufsichtsrates der ÖBB-Infrastruktur AG zu entsenden, in denen Gegenstände behandelt werden, deren Wahrnehmung in den gesetzlichen Aufgabenbereich der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH fällt.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40137739","since":"2014-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 52","id":"NOR40163049","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
 
 **7. Teil**
 **Bedienstete, Ruhe- und Versorgungsgenussempfänger**
@@ -368,6 +368,11 @@ Von Versorgungsgenüssen, die erstmals ab dem 1. Jänner 2018 gebühren, ist kei
 | 1956 | 7,71% | 3,61% | 2,48% |
 | 1955 | 7,89% | 3,69% | 2,54% |
 Als monatliche Höchstbeitragsgrundlage nach § 45 ASVG gilt jeweils das Dreißigfache der täglichen Höchstbeitragsgrundlage nach § 45 Abs. 1 ASVG. Den Pensionsbeitrag und den Pensionssicherungsbeitrag in der oben angeführten Höhe hat der Beamte auch von den Teilen der Sonderzahlung zu entrichten, die den unter Abs. 3b angeführten Geldleistungen bzw. Beträgen entsprechen. Beträgt die Sonderzahlung höchstens die Hälfte der jeweiligen monatlichen Höchstbeitragsgrundlage nach § 45 ASVG, so gilt für die gesamte Sonderzahlung der für Bezugsteile bis zur monatlichen Höchstbeitragsgrundlage vorgesehene Beitragssatz. Ist die Sonderzahlung höher als die halbe monatliche Höchstbeitragsgrundlage nach § 45 ASVG, so gilt für den Teil der Sonderzahlung bis zur Hälfte der monatlichen Höchstbeitragsgrundlage der für Bezugsteile bis zur monatlichen Höchstbeitragsgrundlage vorgesehene Beitragssatz, für den Rest der Sonderzahlung der für Bezugsteile über der monatlichen Höchstbeitragsgrundlage vorgesehene Beitragssatz.
+(5a) Ab 1. Jänner 2015 ist für Pensionsteile, die in dem in der linken Spalte der folgenden Tabelle genannten Prozentbereich der jeweils geltenden monatlichen Höchstbeitragsgrundlage (HBGL) nach § 45 ASVG liegen, anstelle des Pensionssicherungsbeitrags nach den Abs. 3c und 4 in Verbindung mit Abs. 5, ein Pensionssicherungsbeitrag in Höhe des in der rechten Spalte genannten Prozentsatzes zu entrichten:
+| über 150% bis 200% der HBGL | 10% |
+| über 200% bis 300% der HBGL | 20% |
+| über 300% der HBGL | 25% |
+Für den von der Sonderzahlung zu entrichtenden Pensionssicherungsbeitrag gilt die Tabelle mit der Maßgabe, dass an die Stelle der Prozentsätze der Höchstbeitragsgrundlage in der linken Spalte jeweils der halbierte Prozentsatz zur Anwendung kommt.
 (6) Durch die Vereinbarung vom 9. Dezember 1997 zwischen dem Vorstand der Österreichischen Bundesbahnen und der betrieblichen Interessenvertretung über eine Änderung der Bundesbahn-Pensionsordnung wurde auf privatvertraglicher Basis unter Bedachtnahme auf die Abs. 3, Abs. 4 und Abs. 5 das bisherige Pensionssystem der Bediensteten der Österreichischen Bundesbahnen wie folgt verändert:
 - 1. Einführung eines Durchrechnungszeitraumes bei der Berechnung der Pension und prozentuelle Begrenzung des Durchrechnungsverlustes während des Übergangszeitraumes analog dem 1. Budgetbegleitgesetz,
 - 2. Anpassung der Pensionen nach dem Anpassungssystem des ASVG,
