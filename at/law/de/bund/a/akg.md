@@ -822,7 +822,7 @@ Der Rechnungsabschluß ist mit den erforderlichen Erläuterungen zu versehen.
 (7) Die Richtlinie ist von der Aufsichtsbehörde zu genehmigen, wenn sie die in Abs. 6 genannten Kriterien erfüllt.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12105850","since":"1992-01-01"} -->
+<!-- {"label":"§ 78","id":"NOR40163076","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
 
 **Arbeitnehmer der Arbeiterkammern**
 § 78. (1) Die Arbeitsverhältnisse der Arbeitnehmer der Arbeiterkammern können einheitlich in einem Kollektivvertrag im Sinne des Arbeitsverfassungsgesetzes geregelt werden.
@@ -830,6 +830,12 @@ Der Rechnungsabschluß ist mit den erforderlichen Erläuterungen zu versehen.
 (3) Die Bundesarbeitskammer ist auf Arbeitgeberseite für die Regelung der Arbeitsverhältnisse der Arbeitnehmer der Arbeiterkammern kollektivvertragsfähig.
 (4) Ist eine Pensionszusage Teil des Arbeitsvertrages, so ist die Leistung eines Pensionsbeitrags durch den Arbeitnehmer festzulegen.
 (5) Die Betriebe aller Arbeiterkammern gelten hinsichtlich der Bildung von Organen der Arbeitnehmerschaft durch die Beschäftigten der Arbeiterkammern als ein Unternehmen im Sinne des § 40 Abs. 4 Arbeitsverfassungsgesetz (BGBl. Nr. 22/1974). Die Bestimmungen über die Wahl, die Geschäftsordnung und die Befugnisse eines Zentralbetriebsrates sind anzuwenden.
+(6) Von Ruhegenüssen (Versorgungsgenüssen) aus direkten Leistungszusagen (§ 2 Z 2 Betriebspensionsgesetz, BGBl. Nr. 282/1990) ist, soweit diese die Höhe der jeweils geltenden monatlichen Höchstbeitragsgrundlage (§ 45 ASVG) überschreiten, für jene Anteile, welchen den aus dem ASVG stammenden Teil übersteigen, ein Pensionssicherungsbeitrag an die jeweilige Arbeiterkammer zu leisten, der von der Arbeiterkammer einzubehalten ist. Dies gilt auch für Sonderzahlungen. Der Pensionssicherungsbeitrag beträgt
+- 1. 5% für jenen Teil des Ruhegenusses, der über 100% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 150% der monatlichen Höchstbeitragsgrundlage beträgt,
+- 2. 10% für jenen Teil des Ruhegenusses, der über 150% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 200% der monatlichen Höchstbeitragsgrundlage beträgt,
+- 3. 20% für jenen Teil des Ruhegenusses, der über 200% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 300% der monatlichen Höchstbeitragsgrundlage beträgt,
+- 4. 25% für jenen Teil des Ruhegenusses, der über 300% der monatlichen Höchstbeitragsgrundlage liegt.
+Z 1 gilt nicht, wenn der (ehemalige) Arbeitnehmer infolge der Einführung von Pensionsbeiträgen 1986 in der Dienst-, Bezugs- und Pensionsordnung Pensionsbeiträge geleistet hat oder leistet und die Änderungen der Dienst-, Bezugs- und Pensionsordnung im Bereich des Ruhegenussrechts, die von der Hauptversammlung am 17. Juni 1998 beschlossen worden sind, im vollen Umfang vertraglich vereinbart hat.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR12105851","since":"1992-01-01"} -->
@@ -1058,7 +1064,7 @@ Der Rechnungsabschluß ist mit den erforderlichen Erläuterungen zu versehen.
 (3) Im Zeitpunkt des Inkrafttretens dieses Gesetzes bestehende Verträge zwischen Arbeiterkammern und deren (früheren) Funktionären, aus denen diesen Anwartschaften oder Leistungen auf laufende Bezüge, Abfertigungen oder Pensionen zustehen, bleiben in Geltung.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR12115798","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
+<!-- {"label":"§ 102","id":"NOR40163078","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
 
 **Übergangsvorschriften**
 § 102. (1) Die im Zeitpunkt des Inkrafttretens laufenden Funktionsperioden auf Grund der bis zum 31. Dezember 1991 geltenden Vorschriften werden ausgeschöpft, für die Festlegung des Termines der nächsten Wahlen der Vollversammlungen gilt § 18.
@@ -1070,6 +1076,7 @@ Der Rechnungsabschluß ist mit den erforderlichen Erläuterungen zu versehen.
 (7) Haushaltsordnungen (§ 63 Abs. 1 und 5) sind bis spätestens 30. Juni 1992 zu erlassen, sie gelten erstmals für das Rechnungsjahr 1993.
 (8) Der Rechnungsabschluß 1991 ist, auch wenn die Beschlußfassung sowie die Genehmigung durch die Aufsichtsbehörde erst nach Inkrafttreten dieses Bundesgesetzes erfolgt, noch nach den Grundsätzen zu erstellen und von der Aufsichtsbehörde zu prüfen, die am 31. Dezember 1991 maßgeblich sind.
 (9) Abweichend von § 18 können die im Wahljahr 1999 abzuhaltenden Wahlen so terminisiert werden, daß sie spätestens bis 30. Juni 2000 abgeschlossen werden.
+(10) § 78 Abs. 6 gilt sinngemäß für direkte Leistungszusagen (Hinterbliebenenleistungen) für die Ausübung der Funktion als Präsident einer Arbeiterkammer oder der Bundesarbeitskammer.
 
 ## § 103
 <!-- {"label":"§ 103","id":"NOR12105875","since":"1992-01-01"} -->
