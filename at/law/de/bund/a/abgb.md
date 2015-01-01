@@ -378,11 +378,17 @@ language_status: "official"
 <!-- {"label":"§ 144","id":"NOR40168340","since":"2015-01-01"} -->
 
 **c) Abstammung vom Vater**
+**Abstammung vom Vater und vom anderen Elternteil**
 § 144. (1) Vater des Kindes ist der Mann,
 - 1. der mit der Mutter im Zeitpunkt der Geburt des Kindes verheiratet ist oder als Ehemann der Mutter nicht früher als 300 Tage vor der Geburt des Kindes verstorben ist oder
 - 2. der die Vaterschaft anerkannt hat oder
 - 3. dessen Vaterschaft gerichtlich festgestellt ist.
-(2) Würden nach Abs. 1 Z 1 mehrere Männer als Vater in Betracht kommen, so ist derjenige von ihnen Vater, der mit der Mutter zuletzt die Ehe geschlossen hat.
+- (2) Ist an der Mutter innerhalb von nicht mehr als 300 und nicht weniger als 180 Tagen vor der Geburt eine medizinisch unterstützte Fortpflanzung durchgeführt worden, so ist die Frau Elternteil,
+- 1. die mit der Mutter im Zeitpunkt der Geburt des Kindes in eingetragener Partnerschaft verbunden ist oder als eingetragene Partnerin der Mutter nicht früher als 300 Tage vor der Geburt des Kindes verstorben ist oder
+- 2. die die Elternschaft anerkannt hat oder
+- 3. deren Elternschaft gerichtlich festgestellt ist.
+(3) Auf diese Frau sind die auf den Vater und die Vaterschaft Bezug nehmenden Bestimmungen in diesem Gesetz und anderen bundesgesetzlichen Vorschriften sinngemäß anzuwenden. Gelten im Verhältnis der Eltern zu ihrem Kind und zwischen den Eltern besondere Rechte und Pflichten, so kommen diese gleichermaßen zur Anwendung.
+(4) Würden nach Abs. 1 Z 1 mehrere Männer als Vater in Betracht kommen, so ist derjenige von ihnen Vater, der mit der Mutter zuletzt die Ehe geschlossen hat. Würden nach Abs. 2 Z 1 mehrere Frauen in Betracht kommen, so ist diejenige von ihnen Elternteil, die mit der Mutter zuletzt die eingetragene Partnerschaft begründet hat.
 
 ## § 145
 <!-- {"label":"§ 145","id":"NOR40168341","since":"2015-01-01","amended_by":"BGBl. I Nr. 35/2015"} -->
@@ -6443,7 +6449,8 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 ## § 1212
 <!-- {"label":"§ 1212","id":"NOR40165258","since":"2015-01-01"} -->
 
-§ 1212. Wenn die Zeit zur Dauer der Gesellschaft weder ausdrücklich bestimmt worden ist, noch aus der Natur des Geschäftes bestimmt werden kann; so mag jedes Mitglied den Vertrag nach Willkühr aufkündigen; nur darf es nicht mit Arglist oder zur Unzeit geschehen (§. 830).
+**Kündigung durch einen Privatgläubiger**
+§ 1212. Hat ein Privatgläubiger eines Gesellschafters, nachdem innerhalb der letzten sechs Monate eine Zwangsvollstreckung in das bewegliche Vermögen des Gesellschafters ohne Erfolg versucht worden war, auf Grund eines nicht bloß vorläufig vollstreckbaren Exekutionstitels die Pfändung und Überweisung des Anspruchs auf dasjenige erwirkt, was dem Gesellschafter bei der Auseinandersetzung zukommt, so kann er die Gesellschaft ohne Rücksicht darauf, ob sie für bestimmte oder unbestimmte Zeit eingegangen ist, sechs Monate vor dem Ende des Geschäftsjahres für diesen Zeitpunkt kündigen.
 
 ## § 1213
 <!-- {"label":"§ 1213","id":"NOR40165259","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
