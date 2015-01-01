@@ -13,23 +13,23 @@ language_status: "official"
 # Ratingagenturenvollzugsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40135162","since":"2011-12-29","amended_by":"BGBl. I Nr. 145/2011"} -->
+<!-- {"label":"§ 1","id":"NOR40166942","since":"2015-01-01","amended_by":"BGBl. I Nr. 98/2014"} -->
 
 **Zweck dieses Gesetzes**
-§ 1. (1) Dieses Bundesgesetz dient dem Wirksamwerden der Verordnung (EG) Nr. 1060/2009 des Europäischen Parlaments und des Rates vom 16. September 2009 über Ratingagenturen (ABl. Nr. L 302 vom 17.11.2009, S. 1) in der Fassung der Verordnung (EU) Nr. 513/2011 zur Änderung der Verordnung (EG) Nr. 1060/2009 über Ratingagenturen (ABl. Nr. L 145 vom 31.5.2011, S. 30).
+§ 1. (1) Dieses Bundesgesetz dient dem Wirksamwerden der Verordnung (EG) Nr. 1060/2009 des Europäischen Parlaments und des Rates vom 16. September 2009 über Ratingagenturen (ABl. Nr. L 302 vom 17.11.2009, S. 1) in der Fassung der Verordnung (EU) Nr. 462/2013 zur Änderung der Verordnung (EG) Nr. 1060/2009 über Ratingagenturen (ABl. Nr. L 146 vom 31.5.2013, S. 1).
 (2) Soweit in diesem Bundesgesetz auf die „EG-Verordnung“ verwiesen wird, ist darunter die Verordnung gemäß Abs. 1 zu verstehen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40135163","since":"2011-12-29","amended_by":"BGBl. I Nr. 145/2011"} -->
+<!-- {"label":"§ 2","id":"NOR40166943","since":"2015-01-01","amended_by":"BGBl. I Nr. 98/2014"} -->
 
 **Zuständige und sektoral zuständige Behörde**
-§ 2. Die FMA ist für den EWR-Mitgliedstaat Österreich sowohl die zuständige Behörde als auch die jeweils sektoral zuständige Behörde für die Zwecke der EG-Verordnung. Sie nimmt unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben die einer zuständigen bzw. sektoral zuständigen Behörde gemäß der EG-Verordnung zukommenden Aufgaben und Befugnisse wahr. Im Rahmen ihrer Aufsichtstätigkeit als zuständige oder sektoral zuständige Behörde hat sie insbesondere auch die Leitlinien nach Art. 21 der EG-Verordnung zu berücksichtigen.
+§ 2. Die FMA ist für den EWR-Mitgliedstaat Österreich sowohl die zuständige Behörde als auch die jeweils sektoral zuständige Behörde für die Zwecke der EG-Verordnung. Sie nimmt unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben die einer zuständigen bzw. sektoral zuständigen Behörde gemäß der EG-Verordnung zukommenden Aufgaben und Befugnisse wahr. Im Rahmen ihrer Aufsichtstätigkeit als zuständige oder sektoral zuständige Behörde hat sie insbesondere auch ihre Rolle im Hinblick auf übermäßige Rückgriffe auf Ratings durch Finanzinstitute gemäß Art. 5a und die Leitlinien nach Art. 21 der EG-Verordnung zu berücksichtigen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40135164","since":"2011-12-29","amended_by":"BGBl. I Nr. 145/2011"} -->
+<!-- {"label":"§ 3","id":"NOR40166944","since":"2015-01-01","amended_by":"BGBl. I Nr. 98/2014"} -->
 
 **Aufsicht**
-§ 3. (1) Die FMA als sektoral zuständige Behörde im Sinne der EG-Verordnung hat die Einhaltung der Pflicht aus Art. 4 Abs. 1 UA 1 der EG-Verordnung zu überwachen. Sie nimmt diese Überwachung als Aufsichtsaufgabe nach den für die Adressaten des Art. 4 Abs. 1 der EG-Verordnung einschlägigen Aufsichtsgesetzen wahr. Hierbei stehen ihr in gleicher Art und in gleichem Umfang die Aufsichtsbefugnisse und –mittel aus den jeweils einschlägigen Aufsichtsgesetzen zur Verfügung, derer sie sich auch bei der Durchsetzung sonstiger Pflichten nach den in Art. 4 Abs. 1 der EG-Verordnung genannten europäischen Rechtsakten bedienen kann.
+§ 3. (1) Die FMA als sektoral zuständige Behörde im Sinne der EG-Verordnung hat die Einhaltung der Pflicht aus Art. 4 Abs. 1 UA 1 der EG-Verordnung zu überwachen. Sie nimmt diese Überwachung als Aufsichtsaufgabe nach den für die Adressaten des Art. 4 Abs. 1 der EG-Verordnung einschlägigen Aufsichtsgesetzen wahr. Hierbei stehen ihr in gleicher Art und in gleichem Umfang die Aufsichtsbefugnisse und mittel aus den jeweils einschlägigen Aufsichtsgesetzen zur Verfügung, derer sie sich auch bei der Durchsetzung sonstiger Pflichten nach den sektoralen Rechtsvorschriften gemäß Art. 3 Abs. 1 lit. q der EG-Verordnung bedienen kann.
 (2) Die FMA kann mit Behörden und Zentralbanken aus Drittstaaten zusammenarbeiten, die eine Aufgabe wahrnehmen, die derjenigen einer zuständigen Behörde oder sektoral zuständigen Behörde gemäß Art. 3 Abs. 1 lit. p oder lit. r der EG-Verordnung entspricht. Diese Zusammenarbeit ist zulässig, soweit sie zur Erfüllung einer in Satz 1 bezeichneten Aufgabe erforderlich ist und die im Rahmen dieser Zusammenarbeit weitergeleiteten Informationen bei diesen Behörden und Zentralbanken einem dem Art. 32 der EG-Verordnung gleichwertigen Berufsgeheimnis unterliegen und im Einklang mit Kapitel IV der Richtlinie 95/46/EG stehen. Die FMA kann ausschließlich für die Zwecke der Zusammenarbeit nach diesem Absatz von ihren Befugnissen Gebrauch machen; dies gilt auch dann, wenn der Zusammenarbeit ein Ermittlungsverfahren im Drittstaat wegen eines Verhaltens zugrunde liegt, das keinen Verstoß gegen eine in Österreich geltende Vorschrift darstellt.
 
 ## § 4
@@ -39,11 +39,18 @@ language_status: "official"
 § 4. Die FMA unterstützt die Europäische Wertpapier- und Marktaufsichtsbehörde (European Securities and Markets Authority – ESMA) und deren Bevollmächtigte gemäß den Vorschriften der EG-Verordnung. Die FMA kann dabei auch Hilfeleistungen gemäß § 21 Abs. 1, 2 und 4 FMABG in Anspruch nehmen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40137849","since":"2012-05-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 5","id":"NOR40166945","since":"2015-01-01","amended_by":"BGBl. I Nr. 98/2014"} -->
 
 **Strafbestimmungen**
-§ 5. (1) Wer Ratings entgegen Art. 4 Abs. 1 UA 1 der EG-Verordnung verwendet, begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von bis zu 60 000 Euro zu bestrafen
-(2) Wer gegen die Informationspflicht in Prospekten nach Art. 4 Abs. 1 UA 2 der EG-Verordnung verstößt, begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von bis zu 60 000 Euro zu bestrafen.
+§ 5. (1) Wer als Verantwortlicher (§ 9 VStG) eines Verwenders von Ratings im Sinne von Art. 3 Abs. 1 lit. pa bis pi der EG-Verordnung
+- 1. entgegen Art. 4 Abs. 1 erster Unterabsatz der EG-Verordnung Ratings verwendet oder
+- 2. entgegen Art. 8c der EG-Verordnung Ratings in Auftrag gibt,
+begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe bis zu 100 000 Euro zu bestrafen.
+(2) Wer als Verantwortlicher (§ 9 VStG) eines Verwenders von Ratings im Sinne von Art. 3 Abs. 1 lit. pa bis pi der EG-Verordnung
+- 1. entgegen Art. 4 Abs. 1 zweiter Unterabsatz der EG-Verordnung seiner Informationspflicht,
+- 2. entgegen Art. 8b der EG-Verordnung seiner Pflicht zur Veröffentlichung von Informationen zu strukturierten Finanzinstrumenten oder
+- 3. entgegen Art. 8d Abs. 1 zweiter Satz der EG-Verordnung seiner Dokumentationspflicht unverzüglich
+nicht nachkommt, begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe bis zu 30 000 Euro zu bestrafen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40149162","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
