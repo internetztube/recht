@@ -862,7 +862,9 @@ des jeweiligen Beitrages (Zusatzbeitrages) des Pflichtversicherten. Hiebei sind 
 - 1. im Bereich der Krankenversicherung den Betrag von 15 vT der Erträge an Versicherungsbeiträgen aus dieser Versicherung,
 - 2. im Bereich der Pensionsversicherung den Betrag von 2,5 vT der in Abs. 2 Z 2 bezeichneten Erträge
 nicht übersteigen.
-(4) Die Mittel des Unterstützungsfonds können in besonders berücksichtigungswürdigen Fällen, insbesondere in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des zu Unterstützenden, für Unterstützungen nach Maßgabe der hiefür vom Vorstand zu erlassenden Richtlinien verwendet werden.
+(4) Die Mittel des Unterstützungsfonds können in besonders berücksichtigungswürdigen Fällen, insbesondere in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse der zu unterstützenden Person, verwendet werden
+- 1. für Unterstützungen nach Maßgabe der hiefür vom Vorstand zu erlassenden Richtlinien;
+- 2. für Überbrückungshilfe in Form von Zuschüssen zu den Beiträgen zur Pensions- und Krankenversicherung nach Maßgabe der hiefür vom Vorstand zu erlassenden Richtlinien, die zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit der Bundesministerin für Gesundheit bedürfen.
 
 ## § 44a
 <!-- {"label":"§ 44a","id":"NOR40151034","since":"2014-01-01","amended_by":"BGBl. I Nr. 86/2013"} -->
@@ -1025,14 +1027,11 @@ erforderlich, es sei denn, der (die) Versicherte bezieht ein Pflegegeld ab Stufe
 **Ruhen der Leistungsansprüche bei Haft und Auslandsaufenthalt**
 § 58. (1) Die Leistungsansprüche ruhen
 - 1. in der Kranken- und Pensionsversicherung, solange der Anspruchsberechtigte oder sein Angehöriger (§ 83) bzw. mitversicherter Familienangehöriger (§ 10), für den die Leistung gewährt wird, eine Freiheitsstrafe verbüßt oder in den Fällen der §§ 21 Abs. 2, 22 und 23 des Strafgesetzbuches in einer der dort genannten Anstalten angehalten wird;
-- 2. in der Krankenversicherung überdies für die Dauer der Untersuchungshaft;
-- 3. in der Pensionsversicherung überdies, solange sich der Anspruchsberechtigte im Ausland aufhält.
-(2) Das Ruhen von Pensionsansprüchen gemäß Abs. 1 tritt nicht ein, wenn die Freiheitsstrafe oder die Anhaltung nicht länger als einen Monat währt oder der Auslandsaufenthalt in einem Kalenderjahr nicht zwei Monate überschreitet.
+- 2. in der Krankenversicherung überdies für die Dauer der Untersuchungshaft.
+(Anm.: Z 3 aufgehoben durch BGBl. I Nr. 2/2015)
+(2) Das Ruhen von Pensionsansprüchen gemäß Abs. 1 tritt nicht ein, wenn die Freiheitsstrafe oder die Anhaltung nicht länger als einen Monat währt.
 (2a) Das Ruhen von Leistungsansprüchen tritt ferner in den Fällen des Abs. 1 Z 1 und 2 nicht ein, wenn die Freiheitsstrafe durch Anhaltung im elektronisch überwachten Hausarrest nach dem Fünften Abschnitt des Strafvollzugsgesetzes oder die Untersuchungshaft durch Hausarrest nach § 173a der Strafprozessordnung 1975 vollzogen wird.
-(3) Im Falle des Abs. 1 Z. 3 tritt ferner das Ruhen nicht ein,
-- 1. wenn durch ein zwischenstaatliches Übereinkommen oder durch eine Verordnung, die der Zustimmung des Hauptausschusses des Nationalrates bedarf, zur Wahrung der Gegenseitigkeit anderes bestimmt wird;
-- 2. wenn der Versicherungsträger dem Anspruchsberechtigten die Zustimmung zum Auslandsaufenthalt erteilt;
-- 3. wenn der Berechtigte in der Zeit vom 4. März 1933 bis 9. Mai 1945 aus politischen oder religiösen Gründen oder aus Gründen der Abstammung ausgewandert ist.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 2/2015)
 (4) Hat ein Versicherter, dessen Leistungsanspruch in der Krankenversicherung ruht, im Inland mitversicherte Familienangehörige (§ 10) oder Angehörige gemäß § 83, so sind die für diese Angehörigen vorgesehenen Leistungen zu gewähren.
 (5) Hat ein Versicherter, dessen Leistungsanspruch in der Pensionsversicherung ruht, im Inland einen Ehegatten/eine Ehegattin oder einen eingetragenen Partner/eine eingetragene Partnerin oder Kinder im Sinne des § 128, so gebührt diesen im Inland sich aufhaltenden Angehörigen, die im Falle des Todes des Versicherten Anspruch auf Hinterbliebenenpension hätten, eine Pension in der Höhe der halben ruhenden Pension mit Ausnahme allfälliger Kinderzuschüsse. Zu dieser Pension gebühren allfällige Kinderzuschüsse in der Höhe, wie sie zu der ruhenden Pension gebühren. Der Anspruch steht dem Ehegatten/der Ehegattin oder dem/der eingetragenen PartnerIn vor den Kindern zu.
 (6) Leistungen gemäß Abs. 4 und 5 gebühren Angehörigen nicht, deren Beteiligung an der strafbaren Handlung, die die Freiheitsstrafe oder die Anhaltung (Abs. 1 Z. 1) verursacht hat, durch rechtskräftiges Erkenntnis des Strafgerichtes oder durch rechtskräftigen Bescheid einer Verwaltungsbehörde festgestellt ist. § 57 Abs. 4 gilt entsprechend.
