@@ -58,7 +58,7 @@ Unter einer Kanalisationsanlage ist die Gesamtheit aller Einrichtungen einer Gem
 (4) Zum Bauland gemäß Abs. 1 bis 3 zählt nicht das Aufschließungsgebiet (§ 14 Abs. 2 des Burgenländischen Raumplanungsgesetzes, LGBl. Nr. 18/1969, in der Fassung des Gesetzes LGBl. Nr. 1/2010).
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40015020","since":"2014-01-02","amended_by":"LGBl. Nr. 72/2013"} -->
+<!-- {"label":"§ 5","id":"LBG40016962","since":"2015-01-02","amended_by":"LGBl. Nr. 11/2015"} -->
 
 **§ 5**
 **Anschlußbeitrag**
@@ -66,9 +66,9 @@ Unter einer Kanalisationsanlage ist die Gesamtheit aller Einrichtungen einer Gem
 (2) Die Berechnungsfläche ergibt sich aus der Summe der in Z 1 und Z 2 genannten, mit dem Bewertungsfaktor vervielfachten Flächen.
 | Bewertungsfaktor |
 | 1. Bebaute Fläche: |
-| Als bebaute Fläche gilt die von Gebäuden und überdachten Bauwerken sowie von Schwimmbecken ab einer Kubatur von 10 m³ bedeckte bzw. überdeckte Grundfläche. Nicht einzurechnen sind Eingangsüberdeckungen, Vordächer, Balkone, Erker, Terrassen, Außenstiegen, Außenrampen, Lichtschächte, Dachüberstände, Gesimse. Ausmaß der bebauten Flächen | 0,5 |
+| Als bebaute Fläche gilt die von Gebäuden und überdachten Bauwerken bedeckte bzw. überdeckte Grundfläche. Nicht einzurechnen sind Eingangsüberdeckungen, Vordächer, Balkone, Erker, Terrassen, Außenstiegen, Außenrampen, Lichtschächte, Dachüberstände, Gesimse und Schwimmbecken. Ausmaß der bebauten Flächen | 0,5 |
 | 2. Nutzfläche: |
-| Für die Berechnung dieser Fläche in Gebäuden ist die Grundfläche des Mauerwerks, das die Nutzfläche umgibt, einzubeziehen. Sind in demselben Gebäude in einem Geschoß Nutzflächen mit verschiedenen Bewertungsfaktoren zu berücksichtigen, dann ist die zwischen diesen Nutzflächen liegende Mauerfläche je mit ihrem halben Ausmaß den beiden Flächen zuzuschlagen. Nicht mitzurechnen sind: Lufträume; Keller- und Dachbodenräume, die ihrer Ausstattung nach nicht für die unter lit. a bis lit. m genannten Zwecke geeignet sind; Kellerräume in Wohngebäuden, die nur für Haushaltszwecke genutzt und nicht für die unter lit. a genannten Zwecke verwendet werden, in denen keine Abwässer anfallen und die nicht an die Kanalisationsanlage angeschlossen sind; Gebäude, ausgenommen Wohngebäude, bei denen nur Niederschlagswässer anfallen und die an die Kanalisationsanlage angeschlossen sind. |
+| Für die Berechnung dieser Fläche in Gebäuden ist die Grundfläche des Mauerwerks, das die Nutzfläche umgibt, einzubeziehen. Sind in demselben Gebäude in einem Geschoß Nutzflächen mit verschiedenen Bewertungsfaktoren zu berücksichtigen, dann ist die zwischen diesen Nutzflächen liegende Mauerfläche je mit ihrem halben Ausmaß den beiden Flächen zuzuschlagen. Nicht mitzurechnen sind: Lufträume; Keller- und Dachbodenräume, die ihrer Ausstattung nach nicht für die unter lit. a bis lit. l genannten Zwecke geeignet sind; Kellerräume in Wohngebäuden, die nur für Haushaltszwecke genutzt und nicht für die unter lit. a genannten Zwecke verwendet werden, in denen keine Abwässer anfallen und die nicht an die Kanalisationsanlage angeschlossen sind; Gebäude, ausgenommen Wohngebäude, bei denen nur Niederschlagswässer anfallen und die an die Kanalisationsanlage angeschlossen sind. |
 | a) | Wohnungen: |
 | Ausmaß der der Unterkunft und Haushaltsführung von Menschen dienenden Gebäudefläche. Dazu zählen insbesondere Wohn- und Schlafräume, Küchen, Sanitärräume, Speis, Vorräume, Stiegenhäuser, Bäder, Waschküchen | 1 |
 | b) | Heime aller Art, wie Schülerheime, Lehrlingsheime, Erholungsheime, Sportheime, Jugendherbergen, Internate, Altenheime sowie Kasernen, Klöster: Ausmaß der dem Heimbetrieb dienenden Gebäudefläche | 1 |
@@ -96,10 +96,8 @@ Unter einer Kanalisationsanlage ist die Gesamtheit aller Einrichtungen einer Gem
 | j) | Weinbaubetriebe: |
 | Ausmaß der der Kellereiwirtschaft dienenden Gebäudefläche | 1,5 |
 | k) | Sonstige nicht gesondert angeführte Räumlichkeiten aller Art (Verkaufsräume, Werkstätten, Arbeits-, Amts-, Lager-, Büro- und Kanzleiräume, Garagen, gelegentlich genützte Veranstaltungsräume), Räumlichkeiten land- und forstwirtschaftlicher Betriebe und sonstige dem Aufenthalt von Personen dienende Räumlichkeiten: Ausmaß der Gebäudefläche | 0,5 |
-| l) | Schwimmbecken ab einer Kubatur von 10 m³: |
-| Ausmaß der Grundfläche | 1,5 |
-| m) | Sonderbetriebe: |
-| Dies sind Betriebe oder Einrichtungen, die durch ihre Zweckbestimmung die Kanalisationsanlage in einem wesentlich höheren Maß beanspruchen, als einem nach lit. a - l berechneten Anschlussbeitrag entspricht. Das Ausmaß der dem Sonderbetrieb dienenden Gebäudefläche ist mit einem Bewertungsfaktor zu vervielfachen, der die durch den Betrieb verursachte Gesamtbelastung erfasst. Für die Berechnung dieses Bewertungsfaktors sind die einwohneräquivalenten Belastungsgrundwerte (Hydraulische Belastung 0,004 l/s EGW, Organische Belastung 60 g BSB5/EGW d bzw. 100 g CSB/EGW d) heranzuziehen. Hierüber ist ein Gutachten einzuholen. |
+| l) | Sonderbetriebe: |
+| Dies sind Betriebe oder Einrichtungen, die durch ihre Zweckbestimmung die Kanalisationsanlage in einem wesentlich höheren Maß beanspruchen, als einem nach lit. a - k berechneten Anschlussbeitrag entspricht. Das Ausmaß der dem Sonderbetrieb dienenden Gebäudefläche ist mit einem Bewertungsfaktor zu vervielfachen, der die durch den Betrieb verursachte Gesamtbelastung erfasst. Für die Berechnung dieses Bewertungsfaktors sind die einwohneräquivalenten Belastungsgrundwerte (Hydraulische Belastung 0,004 l/s EGW, Organische Belastung 60 g BSB5/EGW d bzw. 100 g CSB/EGW d) heranzuziehen. Hierüber ist ein Gutachten einzuholen. |
 (3) Der Abgabenanspruch entsteht mit der Rechtskraft des Anschlußbescheides bzw. der Anschlußbewilligung.
 (4) Auf den Anschlußbeitrag sind der Erschließungsbeitrag und der vorläufige Anschlußbeitrag in der Höhe des tatsächlichen geleisteten Betrages anzurechnen. Soweit der Abgabenschuldner oder einer seiner Rechtsvorgänger aufgrund privatrechtlicher Vereinbarungen mit der Gemeinde bereits Beiträge zur Deckung der Errichtungskosten erbracht hat, sind diese mit dem tatsächlich geleisteten Betrag bei der Vorschreibung des Anschlussbeitrages zu berücksichtigen.
 
@@ -209,7 +207,7 @@ Die Gemeinden werden ermächtigt, durch Verordnung eine Anzeigepflicht des Abgab
 (7) Das gesetzliche Pfandrecht und die dingliche Wirkung gelten erst für jene Kanalisationsbeiträge und Kanalbenützungsgebühren, bei denen der Abgabenanspruch nach dem Inkrafttreten dieses Gesetzes entsteht.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40015026","since":"2014-01-02","amended_by":"LGBl. Nr. 72/2013"} -->
+<!-- {"label":"§ 16","id":"LBG40016963","since":"2015-01-02","amended_by":"LGBl. Nr. 11/2015"} -->
 
 **§ 16**
 **Inkrafttreten**
@@ -218,6 +216,7 @@ Die Gemeinden werden ermächtigt, durch Verordnung eine Anzeigepflicht des Abgab
 (3) Die Änderung des § 2 Abs. 8, in der Fassung des Gesetzes LGBl. Nr. 10/2010, tritt mit 1. Jänner 2010 in Kraft.
 (4) Die Änderungen durch das Landesgesetzblatt Nr. 72/2013 treten wie folgt in Kraft:
 § 2 Abs. 8, 10 und 11, § 3 Abs. 1, § 4 Abs. 1, 3 und 4, § 5 Abs. 2 und 4, § 8 Abs. 1, § 11 Abs. 1, § 13, § 14a und § 15 Abs. 7 mit 2. Jänner 2014.
+(5) § 5 Abs. 2 Z 1 und Z 2 in der Fassung des Gesetzes LGBl. Nr. 11/2015 tritt rückwirkend mit 2. Jänner 2014 in Kraft.
 
 ## § 17
 <!-- {"label":"§ 17","id":"LBG12002795","since":"1984-12-01"} -->
