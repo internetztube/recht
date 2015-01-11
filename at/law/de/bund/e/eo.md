@@ -931,6 +931,28 @@ so sind die vorstehenden Bestimmungen sinngemäß anzuwenden.
 **Exekution auf Grund von Akten und Urkunden supranationaler Organisationen**
 § 86a. Akte und Urkunden supranationaler Organisationen, denen Österreich angehört, sind, unabhängig davon, ob sie im Geltungsgebiet oder außerhalb des Geltungsgebiets dieses Gesetzes errichtet worden sind, ausländischen Akten und Urkunden gleichgestellt.
 
+## § 86b
+<!-- {"label":"§ 86b","id":"NOR40163857","since":"2015-01-11","amended_by":"BGBl. I Nr. 69/2014"} -->
+
+**Vierter Titel**
+**Ergänzende Bestimmungen zur Verordnung über die gegenseitige Anerkennung von Schutzmaßnahmen in Zivilsachen**
+**Zuständigkeit**
+§ 86b. (1) Das Bezirksgericht, bei dem die geschützte Person ihren allgemeinen Gerichtsstand in Streitsachen hat, ist zuständig für
+- 1. die Anordnung der Vollstreckung einer ausländischen Schutzmaßnahme nach der Verordnung (EU) Nr. 606/2013 über die gegenseitige Anerkennung von Schutzmaßnahmen in Zivilsachen (EuSchMaVO) und die Entscheidung über den Exekutionsantrag aufgrund einer solchen Schutzmaßnahme sowie
+- 2. die Anpassung nach Art. 11 EuSchMaVO.
+Hat die geschützte Person ihren allgemeinen Gerichtsstand in Streitsachen nicht im Inland, so ist das Bezirksgericht Innere Stadt Wien zuständig.
+(2) Das Bezirksgericht, das die Vollstreckung einer Schutzmaßnahme angeordnet oder das die Exekution bewilligt hat, ist zuständig für
+- 1. die Versagung der Anerkennung oder der Vollstreckung nach Art. 13 EuSchMaVO und
+- 2. die Aufhebung der Anerkennung oder der Vollstreckung nach Art. 14 Abs. 2 EuSchMaVO.
+
+## § 86c
+<!-- {"label":"§ 86c","id":"NOR40163858","since":"2015-01-11","amended_by":"BGBl. I Nr. 69/2014"} -->
+
+**Verfahren bei der Anpassung von Schutzmaßnahmen**
+§ 86c. (1) Die geschützte Person hat im Antrag auf Anpassung der Schutzmaßnahme (Art. 11 EuSchMaVO) die begehrte Anpassung anzugeben.
+(2) Das Gericht hat über den Antrag ohne Anhörung der gefährdenden Person zu entscheiden; diese kann gegen den Beschluss auf Anpassung Widerspruch im Sinne des § 397 Abs. 2 erheben.
+(3) Die Kostenersatzpflicht im Verfahren über die Anpassung der Schutzmaßnahme richtet sich nach den Bestimmungen der ZPO.
+
 ## § 87
 <!-- {"label":"§ 87","id":"NOR40096253","since":"2008-03-01","amended_by":"BGBl. I Nr. 37/2008"} -->
 
