@@ -2519,23 +2519,23 @@ Es beträgt:
 | 4. Leiter einer Oberstaatsanwaltschaft | 28,24 |
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR40161105","since":"2014-03-01","amended_by":"BGBl. I Nr. 8/2014"} -->
+<!-- {"label":"§ 200","id":"NOR40179169","since":"2015-01-12","amended_by":"BGBl. I Nr. 164/2015"} -->
 
 **Leistungsstrukturzulage für bestimmte Staatsanwälte der Gehaltsgruppen I und II**
 § 200. (1) Eine Leistungsstrukturzulage gebührt in folgendem Ausmaß:
-| 1. | den Staatsanwälten der Gehaltsgruppe I |
-| in den Gehaltsstufen 6 bis 10 ………………………………………. | 121,1 €, |
-| in der Gehaltsstufe 11 ……………………………………………… | 111,6 €, |
-| in der Gehaltsstufe 12 ………………………………………………. | 102,0 €, |
-| in der Gehaltsstufe 13 ………………………………………………. | 92,4 €, |
-| in der Gehaltsstufe 14 ………………………………………………. | 82,6 €, |
-| in der Gehaltsstufe 15 ………………………………………………. | 72,7 €, |
-| in der Gehaltsstufe 16 ………………………………………………. | 62,9 €, |
-| 2. | den Staatsanwälten der Gehaltsgruppe II |
-| in den Gehaltsstufen 10 bis 13 ……………………………………... | 87,3 €, |
-| in der Gehaltsstufe 14 ………………………………………………. | 77,8 €, |
-| in der Gehaltsstufe 15 ………………………………………………. | 67,9 €, |
-| in der Gehaltsstufe 16 ………………………………………………. | 58,4 €. |
+- 1. den Staatsanwältinnen und Staatsanwälten der Gehaltsgruppe I
+- a) ab einem Besoldungsdienstalter von 19 Jahren und sechs Monaten 121,1 €,
+- b) ab einem Besoldungsdienstalter von 21 Jahren und sechs Monaten 111,6 €,
+- c) ab einem Besoldungsdienstalter von 23 Jahren und sechs Monaten 102,0 €,
+- d) ab einem Besoldungsdienstalter von 25 Jahren und sechs Monaten 92,4 €,
+- e) ab einem Besoldungsdienstalter von 27 Jahren und sechs Monaten 82,6 €,
+- f) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 72,7 €,
+- g) ab einem Besoldungsdienstalter von 31 Jahren und sechs Monaten 62,9 €,
+- 2. den Staatsanwältinnen und Staatsanwälten der Gehaltsgruppe II
+- a) ab einem Besoldungsdienstalter von 25 Jahren und sechs Monaten 87,3 €,
+- b) ab einem Besoldungsdienstalter von 27 Jahren und sechs Monaten 77,8 €,
+- c) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 67,9 €,
+- d) ab einem Besoldungsdienstalter von 31 Jahren und sechs Monaten 58,4 €.
 (2) Steht dem Staatsanwalt die Dienstalterszulage zu, gebührt keine Leistungsstrukturzulage.
 
 ## § 201
