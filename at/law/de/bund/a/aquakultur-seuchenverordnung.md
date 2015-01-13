@@ -460,10 +460,10 @@ Weiters hat die Bezirksverwaltungsbehörde durch den Amtstierarzt oder andere ge
 (2) Mit Ablauf des 30. September 2009 tritt die Fischseuchenverordnung 2005, BGBl. II Nr. 49/2006, außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40147991","since":"2013-02-16","amended_by":"BGBl. II Nr. 55/2013"} -->
+<!-- {"label":"Anl. 1","id":"NOR40167714","since":"2015-01-13","amended_by":"BGBl. II Nr. 2/2015"} -->
 
 **Anhang 1**
-**Anzeigepflichtige Seuchen und dafür empfänglichen Arten**
+**Anzeigepflichtige Seuchen und dafür empfängliche Arten**
 | 1. Exotische Seuchen |
 | FISCHE | Epizootische Hämatopoetische Nekrose | Regenbogenforelle (Oncorhynchus mykiss) und Flussbarsch (Perca fluviatilis) |
 | WEICHTIERE | Infektion mit Bonamia exitiosa | Australische Flachauster (Crassostrea angasi) und Chilenische Flachauster (Crassostrea chilensis) |
@@ -475,7 +475,7 @@ Weiters hat die Bezirksverwaltungsbehörde durch den Amtstierarzt oder andere ge
 | FISCHE | Virale hämorrhagische Septikämie (VHS) | Hering (Clupea spp.), Fellchen (Coregonus sp.), Hecht (Esox lucius), Schellfisch (Gadus aeglefinus), Pazifischer Kabeljau (G. macrocephalus), Dorsch (G. morhua), Pazifischer Lachs (Oncorhynchus spp.), Regenbogenforelle (O. mykiss), Seequappe (Onos mustelus), Forelle (Salmo trutta), Steinbutt (Scophthalmus maximus), Sprotte (Sprattussprattus), Äsche (Thymallus thymallus) und japanische Flunder (Paralichthys olivaceus) |
 | Infektiöse hämatopoetische Nekrose (IHN) | Keta-Lachs (Oncorhynchus keta), Silberlachs (O. kisutch), Japan-Lachs (O. masou), Regenbogenforelle (O. mykiss), Rotlachs (O. nerka), Biwa-Forelle (O. rhodurus), Königslachs (O. tshawytscha) und Atlantischer Lachs (Salmo salar) |
 | Koi-Herpes-Viruserkrankung | Karpfen (Cyprinus carpio) |
-| Infektiöse Anämie der Lachse | Regenbogenforelle (Oncorhynchus mykiss), Atlantischer Lachs (Salmo salar) und Forelle (Salmo trutta) |
+| Infektiöse Anämie der Lachse (ISA): Infektion mit Genotyp HPR-deletiert der Art Isavirus (ISAV) | Regenbogenforelle (Oncorhynchus mykiss), Atlantischer Lachs (Salmo salar) und Forelle (Salmo trutta) |
 | WEICHTIERE | Infektion mit Marteilia refringens | Australische Flachauster (Crassostrea angasi), Chilenische Flachauster (Crassostrea chilensis), Europäische Auster (Ostrea edulis), Argentinische Auster (Ostrea puelchana), Miesmuschel (Mytilus edulis) und Mittelmeer-Miesmuschel (M. galloprovincialis) |
 | Infektion mit Bonamia ostreae | Australische Flachauster (Crassostrea angasi), Chilenische Flachauster (Crassostrea chilensis), Westamerikanische Auster (Ostrea conchaphila), Asiatische Auster (Ostrea denselammellosa), Europäische Auster (Ostrea edulis), Argentinische Auster (Ostrea puelchana) |
 | KREBSTIERE | White spot disease | Alle Krebse der Ordnung Dekapoda“ |
