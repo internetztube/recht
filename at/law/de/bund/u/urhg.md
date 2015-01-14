@@ -1366,13 +1366,14 @@ Die Aufsichtsbehörde für Verwertungsgesellschaften hat diese Informationen unv
 (3) Auf Grund dieses Bundesgesetzes können Verordnungen von dem auf seine Kundmachung folgenden Tag an erlassen werden; doch treten sie frühestens mit diesem Gesetz in Kraft.
 
 ## § 115
-<!-- {"label":"§ 115","id":"NOR40153687","since":"2013-08-01","amended_by":"BGBl. I Nr. 150/2013"} -->
+<!-- {"label":"§ 115","id":"NOR40167954","since":"2015-01-14","amended_by":"BGBl. I Nr. 11/2015"} -->
 
 **Verhältnis zum Recht der Europäischen Union**
-§ 115. Mit § 60 Abs. 2, § 67 Abs. 1 sowie § 76 Abs. 5 und 7 bis 9 und § 116 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2013 wird die Richtlinie 2011/77/EU zur Änderung der Richtlinie 2006/116/EG über die Schutzdauer des Urheberrechts und bestimmter verwandter Schutzrechte (kodifizierte Fassung) umgesetzt.
+§ 115. (1) Mit § 60 Abs. 2, § 67 Abs. 1 sowie § 76 Abs. 5 und 7 bis 9 und § 116 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2013 wird die Richtlinie 2011/77/EU zur Änderung der Richtlinie 2006/116/EG über die Schutzdauer des Urheberrechts und bestimmter verwandter Schutzrechte (kodifizierte Fassung) umgesetzt.
+(2) Mit § 56e und § 57 Abs. 3a Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2015 und den Verweisen auf diese Bestimmungen in § 72 Abs. 2, § 74 Abs. 7, § 76 Abs. 6 und § 76a Abs. 5 wird die Richtlinie 2012/28/EU über bestimmte zulässige Formen der Nutzung verwaister Werke umgesetzt.
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR40153688","since":"2013-08-01","amended_by":"BGBl. I Nr. 150/2013"} -->
+<!-- {"label":"§ 116","id":"NOR40167955","since":"2015-01-14","amended_by":"BGBl. I Nr. 11/2015"} -->
 
 **Inkrafttreten von Novellen**
 § 116. (1) §§ 60, 67 Abs. 1 und 1a, § 76 Abs. 5 und 7 bis 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2013 treten mit 1. November 2013 in Kraft.
@@ -1382,6 +1383,7 @@ Die Aufsichtsbehörde für Verwertungsgesellschaften hat diese Informationen unv
 (5) § 67 Abs. 1 sowie § 76 Abs. 5 und 7 bis 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2013 gelten für Darbietungen und Schallträger, für die am 1. November 2013 die Schutzfrist nach den bisher geltenden Bestimmungen noch nicht abgelaufen ist.
 (6) Hat eine im § 66 Abs. 1 bezeichnete Person ihre ausschließlichen Rechte dem Hersteller vor dem 1. November 2013 eingeräumt, so erstreckt sich diese Verfügung im Zweifel auf den Zeitraum der durch das Bundesgesetz BGBl. I Nr. 150/2013 bewirkten Verlängerung der Schutzfrist. Im Übrigen ist Abs. 3 sinngemäß anzuwenden.
 (7) Die Verlängerung der Schutzdauer durch das Bundesgesetz BGBl. I Nr. 150/2013 rechtfertigt weder eine Erhöhung der Tarife der Verwertungsgesellschaften für die Vergütungen nach § 42b in Verbindung mit § 76 Abs. 4 oder nach § 76 Abs. 3 noch eine Änderung der Verteilung der Einnahmen aus diesen Vergütungen zwischen verschiedenen Rechteinhabergruppen.
+(8) § 56e, § 57 Abs. 3a Z 4, § 72 Abs. 2, § 74 Abs. 7, § 76 Abs. 6 und 76a Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2015 treten mit 29. Oktober 2014 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40078178","since":"2006-06-22"} -->
