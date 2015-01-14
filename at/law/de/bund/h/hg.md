@@ -179,26 +179,41 @@ zu erstellen.
 **Wissenschaftliche und organisatorische Kooperation mit anderen Bildungseinrichtungen**
 § 10. Die Pädagogischen Hochschulen haben hinsichtlich der Erfüllung ihrer Aufgaben untereinander und mit anderen Bildungs- und Forschungseinrichtungen, insbesondere mit in- und ausländischen Universitäten und Fachhochschulen zu kooperieren. Die Kooperation erstreckt sich neben der wissenschaftlich-berufsfeldbezogenen Forschung und Entwicklung auch auf die Evaluation und insbesondere auf die Erstellung der Curricula und auf die Studienangebote sowie deren Durchführung und soll die Durchlässigkeit von Bildungsangeboten im Sinne einer gegenseitigen Anrechenbarkeit von Studien und Studienteilen im Rahmen der bestehenden Möglichkeiten sicherstellen.
 
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR40168375","since":"2015-01-14"} -->
+
+**Studienrechtliche Bestimmungen bei gemeinsam eingerichteten Studien**
+§ 10a. (1) Bei gemeinsam eingerichteten Studien im Sinne des § 35 Z 4a ist bei Beteiligung von anderen als den in § 1 genannten Bildungseinrichtungen im Curriculum festzulegen, welchen Bestimmungen hinsichtlich der Gestaltung des gemeinsam eingerichteten Studiums die Studierenden unterstellt werden. Dabei können abweichend von den Bestimmungen des 2. Hauptstücks, jedoch mit Ausnahme der in Abs. 2 genannten Bestimmungen, jene studienrechtlichen Gesetzesbestimmungen für anwendbar erklärt werden, die für beteiligte inländische Bildungseinrichtungen gelten. Dies gilt auch für studienrechtliche Ausführungsbestimmungen jener Verordnungen, die aufgrund der betreffenden Gesetzesbestimmungen erlassen wurden. Grundsätzlich sind die in ihren Auswirkungen für die Studienwerberinnen bzw. Studienwerber oder Studierenden günstigeren studienrechtlichen Bestimmungen für anwendbar zu erklären. Sachlich gerechtfertigte Ausnahmen sind im Curriculum darzustellen.
+(2) Folgende Bestimmungen des 2. Hauptstücks sind auf Studierende gemeinsam eingerichteter Studien jedenfalls anzuwenden: § 41 hinsichtlich der verpflichtenden Durchführung der Studieneingangs- und Orientierungsphase im ersten Studiensemester, § 48, § 48a, § 49, § 50 Abs. 1 und Abs. 3 bis 7, § 51 Abs. 1 und Abs. 2a bis 3, § 59 Abs. 1, Abs. 2 Z 1, 2, 6 und 8 und Abs. 3, § 65 sowie die Bestimmungen des 6. Abschnitts.
+(3) Die Bestimmungen des 2. Hauptstücks, welche Begriffsbestimmungen, Art und Struktur der an Pädagogischen Hochschulen eingerichteten Studien, den Nachweis der allgemeinen Universitätsreife, die Verordnung von Curricula, Zulassungsfristen, die Vergabe von Matrikelnummern, Studienevidenz, Studienbuch und Studienausweis, Inskription, den Studierendenstatus als ordentliche oder außerordentliche Studierende, das Studium von Studierenden mit Behinderung, die Aufhebung von Prüfungen und die Nichtigerklärung von Beurteilungen, die Ausstellung von Zeugnissen, der Abgangsbescheinigung und des Diploma Supplement, den akademischen Grad, die akademische Bezeichnung und deren Verleihung, Führung und Widerruf, Nostrifizierung und Qualitätssicherung der Studien betreffen, bleiben unberührt.
+(4) Die Zulassung zu einem gemeinsam eingerichteten Studium darf nur an einer der beteiligten Bildungseinrichtungen erfolgen.
+
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40075782","since":"2007-10-01"} -->
+<!-- {"label":"§ 11","id":"NOR40168217","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **4. Abschnitt**
 **Organe**
 **Organe der Pädagogischen Hochschule**
-§ 11. (1) Die Organe der Pädagogischen Hochschule sind der Hochschulrat, das Rektorat, der Rektor bzw. die Rektorin und die Studienkommission.
+§ 11. (1) Die Organe der Pädagogischen Hochschule sind der Hochschulrat, das Rektorat, der Rektor bzw. die Rektorin und das Hochschulkollegium.
 (2) Eine Person darf in höchstens einem dieser Organe Mitglied sein; dies gilt nicht für die Mitgliedschaft des Rektors bzw. der Rektorin im Rektorat.
+(3) Unter Beachtung der im Ziel- und Leistungsplan festgelegten Ziele und Vorhaben hat
+- 1. der Hochschulrat im Sinne der Beratung und Kontrolle die Aufgaben gemäß § 12 Abs. 9,
+- 2. das Rektorat im Sinne der strategischen Ausrichtung und Planung sowie operativen Leitung der Pädagogischen Hochschule die Aufgaben gemäß § 15 Abs. 3,
+- 3. der Rektor bzw. die Rektorin im Sinne der Leitung der Pädagogischen Hochschule und Vertretung derselben nach außen die Aufgaben gemäß § 13 Abs. 1 und
+- 4. das Hochschulkollegium im Sinne des Zusammenwirkens der Vertreterinnen und Vertreter der Lehrenden und Studierenden sowie des Verwaltungspersonals die Aufgaben gemäß § 17 Abs. 1
+wahrzunehmen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40119315","since":"2010-10-01","amended_by":"BGBl. I Nr. 47/2010"} -->
+<!-- {"label":"§ 12","id":"NOR40168218","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **Hochschulrat**
 § 12. (1) Der Hochschulrat besteht aus fünf Mitgliedern, die in verantwortungsvollen Positionen in der Gesellschaft, insbesondere der Pädagogik, der (Berufs-)bildung und der Wissenschaft tätig sind oder waren und auf Grund ihrer hervorragenden Kenntnisse und Erfahrungen einen Beitrag zur Erreichung der Ziele und Aufgaben der Pädagogischen Hochschule leisten können. Mitglieder des Hochschulrates sind
-- 1. drei von der Bundesministerin bzw. vom Bundesminister für Unterricht, Kunst und Kultur zu bestellende Mitglieder,
+- 1. drei von der Bundesministerin bzw. vom Bundesminister für Bildung und Frauen zu bestellende Mitglieder,
 - 2. der Amtsführende Präsident bzw. die Amtsführende Präsidentin des Landesschulrates, in dessen bzw. in deren örtlichen Wirkungsbereich die Pädagogische Hochschule ihren Sitz hat,
 - 3. ein von der Landesregierung zu bestellendes Mitglied.
 (2) Abweichend von Abs. 1 Z 1 bis 3 sind Mitglieder des Hochschulrates der Hochschule für Agrar- und Umweltpädagogik Wien:
 - 1. drei von der Bundesministerin bzw. vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu bestellende Mitglieder, von denen jedenfalls eines dem land- und forstwirtschaftlichen Schulwesen anzugehören hat,
-- 2. ein von der Bundesministerin bzw. vom Bundesminister für Unterricht, Kunst und Kultur zu bestellendes Mitglied,
+- 2. ein von der Bundesministerin bzw. vom Bundesminister für Bildung und Frauen zu bestellendes Mitglied,
 - 3. ein von der Landwirtschaftskammer Österreich zu bestellendes Mitglied.
 (3) Die Mitgliedschaft im Hochschulrat endet
 - 1. durch Ablauf der Funktionsperiode,
@@ -206,51 +221,63 @@ zu erstellen.
 - 3. durch Abberufung,
 - 4. durch Tod.
 (4) Die Funktionsperiode der Mitglieder gemäß Abs. 1 Z 1 und 3 sowie Abs. 2 beträgt fünf Jahre. Eine Wiederbestellung für die unmittelbar folgende Funktionsperiode ist nur ein Mal zulässig. Bei vorzeitigem Ausscheiden eines Mitglieds des Hochschulrates ist für den Rest der Funktionsperiode ein neues Mitglied auf dieselbe Art wie das ausgeschiedene Mitglied zu bestellen.
-(5) Das zuständige Regierungsmitglied kann ein Mitglied des Hochschulrates wegen einer schweren Pflichtverletzung, einer strafgerichtlichen Verurteilung oder wegen mangelnder körperlicher oder geistiger Eignung mit Bescheid von seiner Funktion abberufen. Eine Abberufung setzt übereinstimmende Beschlüsse der Studienkommission und des Rektorats voraus, die beide einer Zweidrittelmehrheit bedürfen.
+(5) Ein Mitglied des Hochschulrats kann vor Ablauf der Funktionsperiode vom bestellenden Organ mit Bescheid von seiner Funktion abberufen werden wegen
+- 1. einer schweren Pflichtverletzung,
+- 2. einer strafgerichtlichen Verurteilung,
+- 3. mangelnder gesundheitlicher Eignung.
 (6) Der bzw. die Vorsitzende im Hochschulrat wird durch Wahl mit einfacher Mehrheit aus dem Kreis der Mitglieder festgelegt. Bis zur Wahl des bzw. der Vorsitzenden führt das an Lebensjahren älteste Mitglied des Hochschulrates den Vorsitz.
 (7) Der Hochschulrat ist beschlussfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist. Für einen Beschluss ist die unbedingte Mehrheit der abgegebenen gültigen Stimmen erforderlich. Bei Stimmengleichheit entscheidet der oder die Vorsitzende. Die Vertretung eines an einer Beratung oder Beschlussfassung verhinderten Mitgliedes sowie die Übertragung des Stimmrechtes an eine andere Person sind unzulässig. Erforderlichenfalls können andere Personen als Fachleute mit beratender Stimme beigezogen und Ausschüsse eingerichtet werden.
-(8) Das Rektorat, der oder die Vorsitzende der Studienkommission, der oder die Vorsitzende des Arbeitskreises für Gleichbehandlungsfragen und der oder die Vorsitzende der Vertretung der Studierenden an der betreffenden Pädagogischen Hochschule haben das Recht, in den Sitzungen des Hochschulrates zu Tagesordnungspunkten angehört zu werden, die ihren Aufgabenbereich betreffen.
+(8) Das Rektorat, der oder die Vorsitzende des Hochschulkollegiums, der oder die Vorsitzende des Arbeitskreises für Gleichbehandlungsfragen und der oder die Vorsitzende der Hochschülerinnen- und Hochschülerschaft bzw. der Hochschulvertretung an der betreffenden Pädagogischen Hochschule haben das Recht, in den Sitzungen des Hochschulrates zu Tagesordnungspunkten angehört zu werden, die ihren Aufgabenbereich betreffen.
 (9) Der Hochschulrat hat folgende Aufgaben:
-- 1. Ausschreibung der Funktion des Rektors bzw. der Rektorin sowie Durchführung des Auswahlverfahrens und Erstellung eines Dreiervorschlages für die Bestellung durch das zuständige Regierungsmitglied,
-- 2. auf Vorschlag des Rektors bzw. der Rektorin Zuordnung von Aufgabengebieten zu den Funktionen der Vizerektoren bzw. der Vizerektorinnen,
-- 3. Festlegung von Ausbildungsinhalten für die Curricula,
-- 4. Beschlussfassung über den Organisationsplan,
-- 5. Genehmigung der Satzung und der Geschäftsordnung,
-- 6. Stellungnahme zur beabsichtigten Betrauung mit der Leitung eines Institutes der Pädagogischen Hochschule gemäß § 16,
-- 7. Beschlussfassung über den Ziel- und Leistungsplan der Pädagogischen Hochschule und Weiterleitung an das zuständige Regierungsmitglied zur Genehmigung,
-- 8. Beschlussfassung über den jährlichen Ressourcenplan der Pädagogischen Hochschule und Weiterleitung an das zuständige Regierungsmitglied zur Genehmigung,
-- 9. Berichtspflicht an das zuständige Regierungsmitglied bei schwerwiegenden Rechtsverstößen von Hochschulorganen sowie bei Gefahr eines schweren wirtschaftlichen Schadens.
+- 1. Ausschreibung der Funktionen des Rektors bzw. der Rektorin und des Vizerektors bzw. der Vizerektorin sowie Durchführung des Auswahlverfahrens und Erstellung eines Reihungsvorschlages aller Bewerber und Bewerberinnen für die Bestellung durch das zuständige Regierungsmitglied,
+- 2. Beratung des Rektorates in wesentlichen strategischen Angelegenheiten der Hochschulentwicklung,
+- 3. Stellungnahme zu den Entwürfen von Curricula,
+- 4. Beschlussfassung über den Entwurf des Organisationsplanes und Veranlassung der Vorlage an das zuständige Regierungsmitglied,
+- 5. Genehmigung der Satzung und der Geschäftsordnung des Hochschulrates,
+- 6. Beschlussfassung über den Entwurf des Ziel- und Leistungsplanes und Veranlassung der Vorlage an das zuständige Regierungsmitglied,
+- 7. Beschlussfassung über den Entwurf des jährlichen Ressourcenplanes und Veranlassung der Vorlage an das zuständige Regierungsmitglied,
+- 8. Berichtspflicht an das zuständige Regierungsmitglied bei schwerwiegenden Rechtsverstößen von Hochschulorganen sowie bei Gefahr eines schweren wirtschaftlichen Schadens,
+- 9. Stellungnahme bei der Abberufung des Rektors bzw. der Rektorin oder eines Vizerektors bzw. einer Vizerektorin durch das zuständige Regierungsmitglied,
+- 10. Stellungnahme zur beabsichtigten Betrauung mit der Leitung eines Institutes der Pädagogischen Hochschule gemäß § 16,
+- 11. Stellungnahme zum Konzept der Pädagogischen Hochschule zur Qualitätskontrolle hinsichtlich der Erreichung interner Zielsetzungen gemäß § 15 Abs. 3 Z 17.
 (10) Der Hochschulrat ist berechtigt, sich über alle Angelegenheiten der Pädagogischen Hochschule zu informieren. Die Hochschulorgane sind verpflichtet, dem Hochschulrat alle zweckdienlichen Auskünfte zu erteilen, Geschäftsstücke und Unterlagen über die vom Hochschulrat bezeichneten Gegenstände vorzulegen, von ihm angeordnete Erhebungen anzustellen und Überprüfungen an Ort und Stelle vornehmen zu lassen.
 (11) Die Mitglieder des Hochschulrats sind bei ihrer Tätigkeit zu entsprechender Sorgfalt verpflichtet. Sie haben Anspruch auf Ersatz der Aufwendungen, die ihnen aus Anlass der Ausübung ihrer Funktion erwachsen. Die näheren Bestimmungen über den Ersatz sind durch Verordnung des zuständigen Regierungsmitglieds zu treffen, in der auch ein pauschalierter Aufwandsersatz festgelegt werden kann.
 (12) Der Hochschulrat hat eine Geschäftsordnung zu beschließen, die die näheren Bestimmungen über die Geschäftsführung festzulegen hat.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40119316","since":"2010-10-01","amended_by":"BGBl. I Nr. 47/2010"} -->
+<!-- {"label":"§ 13","id":"NOR40168219","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **Rektor, Rektorin**
 § 13. (1) Der Rektor bzw. die Rektorin leitet die Pädagogische Hochschule, ist der oder die Vorgesetzte des an der Pädagogischen Hochschule tätigen Lehr- und Verwaltungspersonals, vertritt die Pädagogische Hochschule nach außen und koordiniert die Tätigkeit der Organe der Pädagogischen Hochschule. Er bzw. sie hat darüber hinaus alle Aufgaben nach diesem Bundesgesetz wahrzunehmen, die nicht einem anderen Hochschulorgan zugewiesen sind.
-(2) Zum Rektor bzw. zur Rektorin darf nur eine Lehrerin oder ein Lehrer einer Pädagogischen Hochschule mit
-- 1. einem abgeschlossenen Universitätsstudium,
+(2) Zum Rektor bzw. zur Rektorin darf nur eine Person mit
+- 1. einem abgeschlossenen Hochschulstudium sowie einer dem Aufgabenprofil entsprechenden wissenschaftlichen Qualifikation,
 - 2. der Fähigkeit zur organisatorischen und wirtschaftlichen Leitung einer Pädagogischen Hochschule,
-- 3. mehrjähriger Erfahrung in der Lehre und
-- 4. mit Erfahrung in der internationalen Bildungskooperation
-oder eine außerhalb einer Pädagogischen Hochschule tätige Person mit gleichzuhaltender Qualifikation bestellt werden.
-(3) Die Ausschreibung der Funktion des Rektors bzw. der Rektorin und die Durchführung des Auswahlverfahrens obliegen dem Hochschulrat. Die einlangenden Bewerbungen sind dem Dienststellenausschuss zu übermitteln; dieser hat das Recht, binnen drei Wochen eine begründete schriftliche Stellungnahme abzugeben. Der Hochschulrat hat dem zuständigen Regierungsmitglied einen Dreiervorschlag für die Bestellung zum Rektor bzw. zur Rektorin vorzulegen. Die Bestellung erfolgt durch das zuständige Regierungsmitglied für eine Funktionsperiode von vier Studienjahren gerechnet ab dem der Bestellung folgenden 1. Oktober.
+- 3. mehrjähriger Erfahrung in Lehre und Forschung sowie Kenntnis der österreichischen und internationalen Forschungs- und Bildungslandschaft und
+- 4. Erfahrung in der internationalen Bildungskooperation
+bestellt werden.
+(3) Die Ausschreibung der Funktion des Rektors bzw. der Rektorin und die Durchführung des Auswahlverfahrens obliegen dem Hochschulrat. Bewerbungen haben ein Konzept zur Weiterentwicklung der Pädagogischen Hochschule zu enthalten. Die einlangenden Bewerbungen sind den nach dem Bundes-Personalvertretungsgesetz, BGBl. Nr. 133/1967, zuständigen Organen der Personalvertretung(en), dem Hochschulkollegium und dem Arbeitskreis für Gleichbehandlungsfragen zu übermitteln. Diese haben das Recht, binnen drei Wochen eine begründete schriftliche Stellungnahme abzugeben. Der Hochschulrat hat dem zuständigen Regierungsmitglied einen Reihungsvorschlag mit allen Bewerbern und Bewerberinnen für die Bestellung zum Rektor bzw. zur Rektorin sowie die eingelangten Stellungnahmen der nach dem Bundes-Personalvertretungsgesetz zuständigen Organen der Personalvertretung(en), des Hochschulkollegiums und des Arbeitskreises für Gleichbehandlungsfragen vorzulegen. Die Bestellung erfolgt durch das zuständige Regierungsmitglied für eine Funktionsperiode von fünf Studienjahren, wobei bei einer Bestellung vor dem 1. Oktober dasjenige Studienjahr, während dessen die Bestellung erfolgt, als erstes Studienjahr gilt.
 (4) Zwölf Monate vor Ablauf der Funktionsperiode hat der Hochschulrat die Funktion auszuschreiben.
 (5) Kommt bis zum Ablauf der Funktionsperiode die Bestellung eines neuen Organs nicht zustande, hat das bis dahin im Amt gewesene Organ seine Funktion bis zur Bestellung eines neuen Organs vorübergehend weiter auszuüben.
-(6) Der Rektor bzw. die Rektorin steht in einem auf die Dauer der Ausübung der Funktion zeitlich befristeten, besonderen vertraglichen Dienstverhältnis zum Bund. Die Aufnahme in dieses Dienstverhältnis erfolgt durch das zuständige Regierungsmitglied. Wird eine Person zum Rektor bzw. zur Rektorin bestellt, die bereits in einem Dienstverhältnis zum Bund steht, so ist sie für die Dauer der Ausübung der Funktion im bereits bestehenden Dienstverhältnis unter Entfall der Bezüge beurlaubt.
+(6) Der Rektor bzw. die Rektorin steht in einem auf die Dauer der Ausübung der Funktion zeitlich befristeten, besonderen vertraglichen Dienstverhältnis zum Bund gemäß § 36 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86/1948. Die Aufnahme in dieses Dienstverhältnis erfolgt durch das zuständige Regierungsmitglied. Wird eine Person zum Rektor bzw. zur Rektorin bestellt, die bereits in einem Dienstverhältnis zum Bund steht, so ist sie für die Dauer der Ausübung der Funktion im bereits bestehenden Dienstverhältnis unter Entfall der Bezüge beurlaubt.
+(7) Das zuständige Regierungsmitglied kann den Rektor bzw. die Rektorin wegen einer schweren Pflichtverletzung, einer strafgerichtlichen Verurteilung oder, wenn der Rektor bzw. die Rektorin sich für die Erfüllung der dienstlichen Aufgaben als gesundheitlich ungeeignet erweist, vorzeitig von seiner bzw. ihrer Funktion abberufen. Dem Hochschulrat, dem Hochschulkollegium, den nach dem Bundes-Personalvertretungsgesetz zuständigen Organen der Personalvertretung(en) und dem Arbeitskreis für Gleichbehandlungsfragen ist die Möglichkeit der Abgabe einer Stellungnahme einzuräumen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40119317","since":"2010-10-01","amended_by":"BGBl. I Nr. 47/2010"} -->
+<!-- {"label":"§ 14","id":"NOR40168220","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **Vizerektoren, Vizerektorinnen**
-§ 14. (1) An der Pädagogischen Hochschule ist ein Vizerektor bzw. eine Vizerektorin oder sind unter Bedachtnahme auf die innere Struktur der Pädagogischen Hochschule auch zwei Vizerektoren bzw. Vizerektorinnen zu bestellen. Der oder die Vizerektor(en) bzw. Vizerektorin(nen) sind Mitglieder des Rektorats und haben den Rektor bzw. die Rektorin im Verhinderungsfall zu vertreten, auf den ihnen vom Hochschulrat zugeordneten Aufgabengebieten zu unterstützen und im Falle eines vorzeitigen Ausscheidens des Rektors bzw. der Rektorin dessen bzw. deren Aufgaben bis zur Bestellung eines neuen Rektors bzw. einer neuen Rektorin wahrzunehmen.
-(2) Die Ausschreibung der Funktion des Vizerektors bzw. der Vizerektorin und die Durchführung des Auswahlverfahrens obliegen dem Hochschulrat. Die einlangenden Bewerbungen sind dem Dienststellenausschuss zu übermitteln; dieser hat das Recht, binnen drei Wochen eine begründete schriftliche Stellungnahme abzugeben. Der Hochschulrat hat dem zuständigen Regierungsmitglied einen Dreiervorschlag für die Bestellung zum Vizerektor bzw. zur Vizerektorin sowie eine diesbezügliche Stellungnahme des Rektors bzw. der Rektorin vorzulegen. Die Bestellung erfolgt durch das zuständige Regierungsmitglied für eine Funktionsperiode von vier Studienjahren gerechnet ab dem der Bestellung folgenden 1. Oktober.
-(3) § 13 Abs. 4 und 5 finden Anwendung.
-(4) Die Vizerektoren bzw. die Vizerektorinnen stehen in einem auf die Dauer der Ausübung der Funktion zeitlich befristeten, besonderen vertraglichen Dienstverhältnis zum Bund. Die Aufnahme in dieses Dienstverhältnis erfolgt durch das zuständige Regierungsmitglied. Wird eine Person zum Vizerektor bzw. zur Vizerektorin bestellt, die bereits in einem Dienstverhältnis zum Bund steht, so ist sie für die Dauer der Ausübung der Funktion im bereits bestehenden Dienstverhältnis unter Entfall der Bezüge beurlaubt.
+§ 14. (1) An der Pädagogischen Hochschule ist ein Vizerektor bzw. eine Vizerektorin oder sind unter Bedachtnahme auf die innere Struktur der Pädagogischen Hochschule auch zwei Vizerektoren bzw. Vizerektorinnen zu bestellen. Der oder die Vizerektor(en) bzw. Vizerektorin(nen) sind Mitglieder des Rektorats und haben den Rektor bzw. die Rektorin im Verhinderungsfall zu vertreten, auf den ihnen im Organisationsplan zugeordneten Aufgabengebieten zu unterstützen und im Falle eines vorzeitigen Ausscheidens des Rektors bzw. der Rektorin dessen bzw. deren Aufgaben bis zur Bestellung eines neuen Rektors bzw. einer neuen Rektorin wahrzunehmen. Dabei haben diese bezüglich jener Aufgabengebiete, die nicht ausdrücklich einem Vizerektor bzw. einer Vizerektorin zugeordnet sind, einvernehmlich vorzugehen.
+(2) Bei der Auswahl der Vizerektoren bzw. der Vizerektorinnen ist darauf zu achten, dass die Kompetenzen im Rektorat folgende Bereiche abdecken:
+- 1. Lehre und Forschung,
+- 2. Studien- und Organisationsrecht,
+- 3. Schulentwicklung und
+- 4. Hochschulentwicklung (Personal- und Organisationsentwicklung).
+(3) Die Ausschreibung der Funktion des Vizerektors bzw. der Vizerektorin und die Durchführung des Auswahlverfahrens obliegen dem Hochschulrat. Die Ausschreibung der Funktion des Vizerektors bzw. der Vizerektorin kann ohne die Angabe der Aufgabengebiete unter Bedachtnahme auf Abs. 2 erfolgen. Die einlangenden Bewerbungen sind den nach dem Bundes-Personalvertretungsgesetz zuständigen Organen der Personalvertretung(en), dem Hochschulkollegium und dem Arbeitskreis für Gleichbehandlungsfragen zu übermitteln. Diese haben das Recht, binnen drei Wochen eine begründete schriftliche Stellungnahme abzugeben. Der Hochschulrat hat dem zuständigen Regierungsmitglied einen Reihungsvorschlag mit allen Bewerbern und Bewerberinnen für die Bestellung zum Vizerektor bzw. zur Vizerektorin sowie die eingelangten Stellungnahmen der nach dem Bundes-Personalvertretungsgesetz zuständigen Organen der Personalvertretung(en), des Hochschulkollegiums und des Arbeitskreises für Gleichbehandlungsfragen vorzulegen. Der (designierte) Rektor bzw. die (designierte) Rektorin ist berechtigt, eine Stellungnahme zur Reihung an das zuständige Regierungsmitglied abzugeben. Die Bestellung erfolgt durch das zuständige Regierungsmitglied für eine Funktionsperiode von fünf Studienjahren, wobei bei einer Bestellung vor dem 1. Oktober dasjenige Studienjahr, während dessen die Bestellung erfolgt, als erstes Studienjahr gilt.
+(4) § 13 Abs. 4 und 5 finden Anwendung.
+(5) Die Vizerektoren bzw. die Vizerektorinnen stehen in einem auf die Dauer der Ausübung der Funktion zeitlich befristeten, besonderen vertraglichen Dienstverhältnis zum Bund gemäß § 36 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86/1948. Die Aufnahme in dieses Dienstverhältnis erfolgt durch das zuständige Regierungsmitglied. Wird eine Person zum Vizerektor bzw. zur Vizerektorin bestellt, die bereits in einem Dienstverhältnis zum Bund steht, so ist sie für die Dauer der Ausübung der Funktion im bereits bestehenden Dienstverhältnis unter Entfall der Bezüge beurlaubt.
+(6) Das zuständige Regierungsmitglied kann einen Vizerektor bzw. eine Vizerektorin wegen einer schweren Pflichtverletzung, einer strafgerichtlichen Verurteilung oder, wenn der Vizerektor bzw. die Vizerektorin sich für die Erfüllung der dienstlichen Aufgaben als gesundheitlich ungeeignet erweist, vorzeitig von seiner bzw. ihrer Funktion abberufen. Dem Rektor bzw. der Rektorin, dem Hochschulrat, dem Hochschulkollegium, den nach dem Bundes-Personalvertretungsgesetz zuständigen Organen der Personalvertretung(en) und dem Arbeitskreis für Gleichbehandlungsfragen ist die Möglichkeit der Abgabe einer Stellungnahme einzuräumen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40119318","since":"2010-10-01","amended_by":"BGBl. I Nr. 47/2010"} -->
+<!-- {"label":"§ 15","id":"NOR40168221","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **Rektorat**
 § 15. (1) Das Rektorat besteht aus dem Rektor bzw. der Rektorin und den ein oder zwei als Vizerektor bzw. Vizerektorin bestellten Personen.
@@ -267,22 +294,26 @@ oder eine außerhalb einer Pädagogischen Hochschule tätige Person mit gleichzu
 - 9. Einhebung der Studienbeiträge in der gesetzlich festgelegten Höhe,
 - 10. Veranlassung von Evaluierungen und Veröffentlichung von Evaluierungsergebnissen,
 - 11. Stellungnahme zu den Entwürfen von Curricula und Genehmigung der Curricula,
-- 12. Erstellung eines Ziel- und Leistungsplanes für die Pädagogische Hochschule und Vorlage an den Hochschulrat zur Beschlussfassung,
-- 13. Erstellung eines jährlichen Ressourcenplanes für die Pädagogische Hochschule und Vorlage an den Hochschulrat zur Beschlussfassung,
-- 14. interne Budgetzuteilung gemäß dem genehmigten Ressourcenplan,
-- 15. Betrauung mit der Leitung eines im Organisationsplan vorgesehenen Institutes.
+- 12. Erstellung eines Entwurfs eines Ziel- und Leistungsplanes für die Pädagogische Hochschule und Vorlage an den Hochschulrat zur Beschlussfassung,
+- 13. Erstellung eines Entwurfs eines jährlichen Ressourcenplanes für die Pädagogische Hochschule und Vorlage an den Hochschulrat zur Beschlussfassung,
+- 14. Budgetplanung und interne Budgetzuteilung gemäß dem genehmigten Ressourcenplan,
+- 15. Betrauung mit der Leitung eines im Organisationsplan vorgesehenen Institutes,
+- 16. Personalplanung und Personalentwicklung an der Pädagogischen Hochschule,
+- 17. Qualitätskontrolle hinsichtlich der Erreichung interner Zielsetzungen,
+- 18. vorläufige Festlegung der Aufgabengebiete der Vizerektoren bzw. Vizerektorinnen bis zum Inkrafttreten eines neuen Organisationsplans und
+- 19. Genehmigung der Geschäftsordnung des Rektorates.
 (4) Das Rektorat kann Entscheidungen anderer Organe mit
 Ausnahme der Beschlüsse des Hochschulrates zurückverweisen, wenn diese Entscheidungen nach Auffassung des Rektorats im Widerspruch zu Gesetzen und Verordnungen einschließlich der Satzung stehen. Der Hochschulrat ist in schwerwiegenden Fällen zu informieren.
-(5) Das Rektorat entscheidet mit Stimmenmehrheit, soweit in der Geschäftsordnung nicht anderes bestimmt ist. Bei Stimmengleichheit gibt die Stimme des Rektors bzw. der Rektorin den Ausschlag.
-(6) Das Rektorat hat eine Geschäftsordnung zu erlassen, die der Genehmigung des Hochschulrates bedarf und im Mitteilungsblatt zu verlautbaren ist. In der Geschäftsordnung ist jedenfalls festzulegen, welche Agenden gemäß Abs. 3 den einzelnen Mitgliedern des Rektorats allein zukommen und welche Agenden von mehreren oder von allen Mitgliedern des Rektorats gemeinsam wahrzunehmen sind. Entscheidungen in wirtschaftlichen Angelegenheiten sind jedenfalls von mindestens zwei Mitgliedern des Rektorats zu treffen. In der Geschäftsordnung ist auch die Vertretungsbefugnis festzulegen.
+(5) Das Rektorat entscheidet mit Stimmenmehrheit, wobei das Zustandekommen eines gültigen Beschlusses der Stimme des Rektors bzw. der Rektorin bedarf. Bei Stimmengleichheit gibt die Stimme des Rektors bzw. der Rektorin den Ausschlag. Die Geschäftsordnung gemäß Abs. 6 kann das Beschlusserfordernis der Einstimmigkeit vorsehen.
+(6) Das Rektorat hat eine Geschäftsordnung zu erlassen, die im Mitteilungsblatt zu verlautbaren ist. In der Geschäftsordnung ist in Übereinstimmung mit dem Organisationsplan jedenfalls festzulegen, welche Agenden gemäß Abs. 3 den einzelnen Mitgliedern des Rektorats allein zukommen und welche Agenden von mehreren oder von allen Mitgliedern des Rektorats gemeinsam wahrzunehmen sind. Entscheidungen in wirtschaftlichen Angelegenheiten sind jedenfalls von mindestens zwei Mitgliedern des Rektorats zu treffen. In der Geschäftsordnung ist auch die Vertretungsbefugnis festzulegen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40119319","since":"2010-10-01","amended_by":"BGBl. I Nr. 47/2010"} -->
+<!-- {"label":"§ 16","id":"NOR40168222","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **Institutsleitung**
-§ 16. (1) Das Rektorat hat auf Vorschlag des Rektors bzw. der Rektorin geeignete Lehrerinnen oder Lehrer gemäß § 18 Abs. 1 Z 1 mit der Leitung der im Organisationsplan vorgesehenen Institute der Pädagogischen Hochschule zu betrauen.
-(1a) Sofern geeignete Lehrende gemäß § 18 Abs. 1 Z 1 nicht zur Verfügung stehen, können auch Lehrende gemäß § 18 Abs. 1 Z 2, die über die entsprechende Qualifikation verfügen, mit der Leitung eines Institutes betraut werden.
-(2) Betrauungen gemäß Abs. 1 erfolgen für einen Zeitraum von fünf Studienjahren. Neuerliche Betrauungen sind zulässig.
+§ 16. (1) Das Rektorat hat auf Vorschlag des Rektors bzw. der Rektorin geeignete Lehrpersonen gemäß § 18 Abs. 1 Z 1 mit der Leitung der im Organisationsplan vorgesehenen Institute der Pädagogischen Hochschule zu betrauen.
+(1a) Sofern geeignete Lehrpersonen gemäß § 18 Abs. 1 Z 1 nicht zur Verfügung stehen, können auch Lehrpersonen gemäß § 18 Abs. 1 Z 2, die über die entsprechende Qualifikation verfügen, mit der Leitung eines Institutes betraut werden.
+(2) Betrauungen gemäß Abs. 1 erfolgen für einen Zeitraum von höchstens fünf Studienjahren. Neuerliche Betrauungen sind zulässig. Im Fall einer Änderung des Organisationsplans, die zu einer Änderung der Institutsgliederung führt, hat eine neue Betrauung der betroffenen Institutsleitungen zu erfolgen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40150425","since":"2014-01-01","amended_by":"BGBl. I Nr. 78/2013"} -->
@@ -304,15 +335,15 @@ Ausnahme der Beschlüsse des Hochschulrates zurückverweisen, wenn diese Entsche
 (8) Die Studienkommission hat eine Geschäftsordnung zu beschließen, die die näheren Bestimmungen über die Geschäftsführung festzulegen hat.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40119320","since":"2010-10-01","amended_by":"BGBl. I Nr. 47/2010"} -->
+<!-- {"label":"§ 18","id":"NOR40168224","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **Lehrpersonal**
 § 18. (1) Die Lehre an Pädagogischen Hochschulen erfolgt durch
-- 1. Bundeslehr- und Bundesvertragslehrpersonal (Stammlehrpersonal),
+- 1. Hochschullehr- und Vertragshochschullehrpersonen (Stammpersonal),
 - 2. vorübergehend zur Dienstleistung zugewiesenes Bundeslehrpersonal, Bundesvertragslehrpersonal, Landeslehrpersonal oder Landesvertragslehrpersonal, land- und forstwirtschaftliches Landeslehr- oder land- und forstwirtschaftliches Landesvertragslehrpersonal (§ 39 BDG 1979, § 6a VBG, § 22 LDG 1984, § 22 LLDG 1985),
 - 3. mitverwendetes Bundeslehr- und Bundesvertragslehrpersonal (§ 210 BDG 1979), mitverwendetes Landeslehr- und Landesvertragslehrpersonal (§ 22 LDG 1984, § 2 Abs. 2 lit. h Landesvertragslehrergesetz 1966), land- und forstwirtschaftliches Landeslehr- oder land- und forstwirtschaftliches Landesvertragslehrpersonal (§ 22 LLDG 1985),
 - 4. Lehrbeauftragte.
-(2) Planstellen für Bundeslehrer bzw. Bundeslehrerinnen und Bundesvertragslehrer bzw. Bundesvertragslehrerinnen sind durch das Rektorat auszuschreiben. Das Rektorat hat ein Auswahlverfahren durchzuführen, die Ergebnisse zu bewerten und dem zuständigen Regierungsmitglied einen begründeten Besetzungsantrag vorzulegen. Die Besetzung erfolgt durch das zuständige Regierungsmitglied gemäß den dienstrechtlichen Bestimmungen.
+(2) Planstellen für Hochschullehr- und Vertragshochschullehrpersonen sind durch das Rektorat auszuschreiben. Das Rektorat hat ein Auswahlverfahren durchzuführen, die Ergebnisse zu bewerten und dem zuständigen Regierungsmitglied einen begründeten Besetzungsantrag vorzulegen. Die Besetzung erfolgt durch das zuständige Regierungsmitglied gemäß den dienstrechtlichen Bestimmungen.
 (3) Die Zuweisung zur vorübergehenden Dienstleistung oder zur Mitverwendung erfolgt durch die zuständige Dienstbehörde oder Personalstelle auf Antrag des Rektorats.
 (4) Die Bestellung von Lehrbeauftragten erfolgt durch das Rektorat. Durch die Erteilung eines Lehrauftrages wird kein Dienstverhältnis begründet. Das Lehrbeauftragtengesetz, BGBl. Nr. 656/1987, findet Anwendung.
 (5) Dem Lehrpersonal gemäß Abs. 1 Z 1 bis 3 obliegt neben den unmittelbar mit der Lehre in der Aus-, Fort- und Weiterbildung verbundenen Pflichten die Mitwirkung an den weiteren Aufgaben der Pädagogischen Hochschule. Es hat überdies seine Lehre mit berufsfeldbezogener Forschung und Entwicklung zu verbinden.
@@ -325,26 +356,26 @@ Ausnahme der Beschlüsse des Hochschulrates zurückverweisen, wenn diese Entsche
 (2) Die Besetzung der Arbeitsplätze für den Verwaltungsdirektor bzw. für die Verwaltungsdirektorin und das sonstige Verwaltungspersonal erfolgt durch das zuständige Regierungsmitglied gemäß den dienstrechtlichen Bestimmungen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40075791","since":"2006-04-01"} -->
+<!-- {"label":"§ 20","id":"NOR40168226","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **Ausschreibung**
-§ 20. (1) Die Funktionen des Rektors bzw. der Rektorin (§ 13) und der Vizerektoren bzw. der Vizerektorinnen (§ 14) sowie die Planstellen für Bundeslehrer bzw. Bundeslehrerinnen und Bundesvertragslehrer bzw. Bundesvertragslehrerinnen (§ 18) sind im Amtsblatt zur Wiener Zeitung auszuschreiben. Die Ausschreibung kann zusätzlich auf andere geeignete Weise erfolgen.
+§ 20. (1) Die Funktionen des Rektors bzw. der Rektorin (§ 13) und der Vizerektoren bzw. der Vizerektorinnen (§ 14) sowie die Planstellen für Hochschullehr- und Vertragshochschullehrpersonen (§ 18) sind im Amtsblatt zur Wiener Zeitung auszuschreiben. Die Ausschreibung kann zusätzlich auf andere geeignete Weise erfolgen.
 (2) Die Ausschreibung hat jedenfalls zu enthalten:
 - 1. die dienstrechtlichen Erfordernisse,
 - 2. die besonderen Kenntnisse und Fähigkeiten, die für die Erfüllung der mit der Funktion, der Planstelle oder des Arbeitsplatzes verbundenen Anforderungen erwartet werden,
 - 3. – im Fall des Rektors bzw. der Rektorin – die Voraussetzungen des § 13 Abs. 2,
-- 4. – im Fall des Vizerektors bzw. der Vizerektorin – das vom Hochschulrat der Funktion zugewiesene Aufgabengebiet,
+- 4. – im Fall des Vizerektors bzw. der Vizerektorin – das im Organisationsplan der Funktion zugewiesene Aufgabengebiet,
 - 5. die Art des Auswahlverfahrens,
 - 6. die Einreichungsstelle für die Bewerbungen und
 - 7. die Bewerbungsfrist, die nicht weniger als einen Monat betragen darf.
 (3) Auf die Ausschreibung der Planstellen des Verwaltungspersonals ist das Ausschreibungsgesetz 1989, BGBl. Nr. 85, anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40075792","since":"2007-10-01"} -->
+<!-- {"label":"§ 21","id":"NOR40168227","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **Frauenfördergebot, Arbeitskreis für Gleichbehandlungsfragen**
-§ 21. (1) Alle Organe der Pädagogischen Hochschule haben darauf hinzuwirken, dass in allen Arbeitsbereichen ein ausgewogenes Zahlenverhältnis zwischen den an der Pädagogischen Hochschule tätigen Frauen und Männern erreicht wird.
-(2) An jeder Pädagogischen Hochschule ist von der Studienkommission ein Arbeitskreis für Gleichbehandlungsfragen einzurichten, dessen Aufgabe es ist, Diskriminierungen durch Organe der Pädagogischen Hochschule auf Grund des Geschlechts entgegenzuwirken und die Angehörigen und Organe der Pädagogischen Hochschule in Fragen der Gleichstellung von Frauen und Männern sowie der Frauenförderung zu beraten und zu unterstützen.
+§ 21. (1) Alle Organe der Pädagogischen Hochschule haben darauf hinzuwirken, dass in allen Arbeitsbereichen ein ausgewogenes Zahlenverhältnis zwischen den an der Pädagogischen Hochschule tätigen Frauen und Männern erreicht wird. Die Erreichung dieses Ziels ist durch geeignete Maßnahmen, insbesondere durch die Erlassung und Umsetzung eines Frauenförderungsplans, anzustreben.
+(2) An jeder Pädagogischen Hochschule ist vom Hochschulkollegium ein Arbeitskreis für Gleichbehandlungsfragen einzurichten, dessen Aufgabe es ist, Diskriminierungen durch Organe der Pädagogischen Hochschule auf Grund des Geschlechts sowie auf Grund der ethnischen Zugehörigkeit, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung entgegenzuwirken und die Angehörigen und Organe der Pädagogischen Hochschule in diesen Angelegenheiten zu beraten und zu unterstützen.
 (3) Die Anzahl der Mitglieder des Arbeitskreises für Gleichbehandlungsfragen sowie deren Funktionsdauer ist in der Satzung festzulegen. Aus dem Kreis der Mitglieder des Arbeitskreises ist ein Vorsitzender oder eine Vorsitzende zu wählen.
 (4) Die Mitglieder des Arbeitskreises für Gleichbehandlungsfragen dürfen bei der Ausübung ihrer Befugnisse nicht behindert und wegen dieser Tätigkeit in ihrem beruflichen Fortkommen nicht benachteiligt werden.
 (5) Den Mitgliedern des Arbeitskreises ist vom Rektorat in allen inneren Angelegenheiten der Pädagogischen Hochschule Auskunft zu erteilen sowie Einsicht in die Geschäftsstücke, Unterlagen und in die automationsunterstützt aufgezeichneten Daten über das Personal der Pädagogischen Hochschule zu geben, deren Kenntnis zur Erfüllung der Aufgaben des Arbeitskreises erforderlich ist. Auf Verlangen ist die Herstellung von Fotokopien dieser Unterlagen zu gestatten. Einsicht in Personalakten ist nur mit Genehmigung des bzw. der Betroffenen zulässig.
@@ -352,9 +383,10 @@ Ausnahme der Beschlüsse des Hochschulrates zurückverweisen, wenn diese Entsche
 (7) Dem Arbeitskreis für Gleichbehandlungsfragen sind insbesondere unverzüglich zur Kenntnis zu bringen:
 - 1. alle Ausschreibungstexte für die Besetzung von Stellen und Funktionen,
 - 2. die Liste der eingelangten Bewerbungen,
-- 3. die Liste der in das Auswahlverfahren einbezogenen Bewerberinnen oder Bewerber.
+- 3. die Liste der in das Auswahlverfahren einbezogenen Bewerberinnen oder Bewerber,
+- 4. Informationen zu einer bevorstehenden Abberufung eines Mitglieds des Rektorates.
 (8) Das Rektorat hat gleichzeitig mit der Information des zuständigen Organs der Personalvertretung den Arbeitskreis für Gleichbehandlungsfragen darüber in Kenntnis zu setzen, mit welcher Bewerberin bzw. mit welchem Bewerber ein Dienstverhältnis eingegangen werden soll.
-(9) Hat der Arbeitskreis für Gleichbehandlungsfragen Grund zur Annahme, dass die Entscheidung eines Hochschulorgans eine Diskriminierung von Personen auf Grund ihres Geschlechts darstellt, ist er berechtigt, innerhalb von zwei Wochen den Hochschulrat oder das zuständige Regierungsmitglied anzurufen.
+(9) Hat der Arbeitskreis für Gleichbehandlungsfragen Grund zur Annahme, dass die Entscheidung eines Hochschulorgans eine Diskriminierung von Personen auf Grund ihres Geschlechts oder auf Grund der ethnischen Zugehörigkeit, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung darstellt, ist er berechtigt, innerhalb von zwei Wochen den Hochschulrat oder das zuständige Regierungsmitglied anzurufen.
 (10) Dem Hochschulrat und dem Rektorat ist jährlich ein Tätigkeitsbericht des Arbeitskreises für Gleichbehandlungsfragen zu übermitteln.
 
 ## § 22
@@ -389,29 +421,29 @@ Ausnahme der Beschlüsse des Hochschulrates zurückverweisen, wenn diese Entsche
 (4) Die Organe der Pädagogischen Hochschule sind verpflichtet, den der Rechtsanschauung des zuständigen Regierungsmitglieds entsprechenden Rechtszustand mit den ihnen rechtlich zu Gebote stehenden Mitteln unverzüglich herzustellen, widrigenfalls die zu erfüllende Aufgabe vom zuständigen Regierungsmitglied wahrzunehmen ist. Allenfalls zwischenzeitig ergangene Entscheidungen, Bescheide bzw. durchgeführte Wahlen leiden im Sinn des § 68 Abs. 4 Z 4 des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, an einem mit Nichtigkeit bedrohten Fehler.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40150426","since":"2014-01-01","amended_by":"BGBl. I Nr. 78/2013"} -->
+<!-- {"label":"§ 25","id":"NOR40168228","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **Verfahrensvorschriften**
 § 25. (1) Für Verfahren der Organe der Pädagogischen Hochschule auf Grund dieses Bundesgesetzes ist das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, anzuwenden.
-(2) Beschwerden in Studienangelegenheiten sind bei dem Organ einzubringen, das den Bescheid erlassen hat. Dieses hat, wenn die Beschwerde nicht unzulässig oder verspätet ist, die Beschwerde mit dem gesamten Akt unverzüglich der Studienkommission vorzulegen, die eine Stellungnahme zur Beschwerde abgeben kann. Liegt eine derartige Stellungnahme vor, so hat die Beschwerdevorentscheidung unter Beachtung dieser Stellungnahme zu erfolgen. Wird die Beschwerde dem Verwaltungsgericht vorgelegt, so ist die Stellungnahme der Studienkommission anzuschließen.
+(2) Beschwerden in Studienangelegenheiten sind bei dem Organ einzubringen, das den Bescheid erlassen hat. Dieses hat, wenn die Beschwerde nicht unzulässig oder verspätet ist, die Beschwerde mit dem gesamten Akt unverzüglich dem Hochschulkollegium vorzulegen, die eine Stellungnahme zur Beschwerde abgeben kann. Liegt eine derartige Stellungnahme vor, so hat die Beschwerdevorentscheidung unter Beachtung dieser Stellungnahme zu erfolgen. Wird die Beschwerde dem Verwaltungsgericht vorgelegt, so ist die Stellungnahme des Hochschulkollegiums anzuschließen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40119321","since":"2010-10-01","amended_by":"BGBl. I Nr. 47/2010"} -->
+<!-- {"label":"§ 27","id":"NOR40168229","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **Säumnis von Organen**
 § 27. (1) Kommt ein anderes als in Abs. 2 genanntes Organ einer Pädagogischen Hochschule einer ihm nach diesem Bundesgesetz oder nach aufgrund dieses Bundesgesetzes erlassenen Rechtsvorschriften obliegenden Aufgabe nicht innerhalb angemessener Zeit nach, hat das Rektorat auf Antrag von davon betroffenen Studierenden der Pädagogischen Hochschule oder von Amts wegen eine Frist von vier Wochen zu setzen, innerhalb der das säumige Organ die zu erfüllende Aufgabe nachzuholen hat. Lässt dieses die Frist verstreichen, ist die zu erfüllende Aufgabe vom Rektorat wahrzunehmen (Ersatzvornahme). Dies gilt nicht im Anwendungsbereich des § 73 des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51.
-(2) Ist die Studienkommission, das Rektorat oder der Rektor bzw. die Rektorin im Sinne des Abs. 1 säumig, hat der Hochschulrat auf Antrag von davon betroffenen Studierenden der Pädagogischen Hochschule oder von Amts wegen die Maßnahmen gemäß Abs. 1 zu setzen.
+(2) Ist das Hochschulkollegium, das Rektorat oder der Rektor bzw. die Rektorin im Sinne des Abs. 1 säumig, hat der Hochschulrat auf Antrag von davon betroffenen Studierenden der Pädagogischen Hochschule oder von Amts wegen die Maßnahmen gemäß Abs. 1 zu setzen.
 (3) Ist der Hochschulrat im Sinne des Abs. 2 oder in einer Angelegenheit des § 12 säumig, hat das zuständige Regierungsmitglied die Ersatzvornahme vorzunehmen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40119322","since":"2010-10-01","amended_by":"BGBl. I Nr. 47/2010"} -->
+<!-- {"label":"§ 28","id":"NOR40168230","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **7. Abschnitt**
 **Innerer Aufbau der Pädagogischen Hochschule**
 **Satzung**
 § 28. (1) Jede Pädagogische Hochschule hat durch Verordnung die zur Erfüllung ihrer Aufgaben erforderlichen Ordnungsvorschriften auf Grund der bestehenden Gesetze und Verordnungen zu erlassen (Satzung).
 (2) In der Satzung sind zu regeln:
-- 1. Wahlordnungen für die Mitglieder des Lehrpersonals in der Studienkommission,
+- 1. Wahlordnungen für die Mitglieder des Lehr- und des Verwaltungspersonals im Hochschulkollegium,
 - 2. Einrichtung von für die Vollziehung studienrechtlicher Bestimmungen in erster Instanz zuständigen monokratischen Organen,
 - 3. Zusammensetzung des Arbeitskreises für Gleichbehandlungsfragen,
 - 4. Erlassung eines Frauenförderungsplanes,
@@ -420,35 +452,35 @@ Ausnahme der Beschlüsse des Hochschulrates zurückverweisen, wenn diese Entsche
 - 7. Richtlinien für akademische Ehrungen,
 - 8. nähere Bestimmungen zur Nostrifizierung,
 - 9. nähere Bestimmungen zur Beurlaubung.
-(3) Die Satzung ist vom Rektorat zu erlassen bzw. abzuändern; die Erlassung sowie jede Änderung der Satzung bedarf zu ihrer Wirksamkeit der Genehmigung durch den Hochschulrat. Die Satzung ist für die Dauer eines Monats ab der Erlassung bzw. einer Änderung auf geeignete Weise in der Pädagogischen Hochschule kundzumachen und sodann beim Rektor bzw. bei der Rektorin aufzulegen; auf Verlangen ist sie Studierenden, Lehrenden sowie sonstigen Bediensteten der Pädagogischen Hochschule zugänglich zu machen.
+(3) Die Satzung ist vom Rektorat zu erlassen bzw. abzuändern, dem Hochschulkollegium ist Gelegenheit zur Stellungnahme zu geben. Die Erlassung sowie jede Änderung der Satzung bedarf zu ihrer Wirksamkeit der Genehmigung durch den Hochschulrat. Die Satzung ist für die Dauer eines Monats ab der Erlassung bzw. einer Änderung auf geeignete Weise in der Pädagogischen Hochschule kundzumachen und sodann beim Rektor bzw. bei der Rektorin aufzulegen; auf Verlangen ist sie Studierenden, Lehrenden sowie sonstigen Bediensteten der Pädagogischen Hochschule zugänglich zu machen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40075800","since":"2007-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR40168231","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **Organisationsplan**
-§ 29. Das Rektorat hat einen Organisationsplan zu erstellen, der nach Anhörung der Studienkommission vom Hochschulrat zu beschließen ist. Der Organisationsplan bedarf zu seiner Wirksamkeit der Genehmigung des zuständigen Regierungsmitglieds. Die Gliederung der Pädagogischen Hochschule in Organisationseinheiten hat unter Berücksichtigung organisatorischer und wirtschaftlicher Gesichtspunkte der bestmöglichen Erfüllung der ihr übertragenen Aufgaben zu dienen. Dabei können Institute vorgesehen werden.
+§ 29. Das Rektorat hat einen Entwurf des Organisationsplanes zu erstellen, der dem Hochschulkollegium zur Stellungnahme vorzulegen ist und vom Hochschulrat zu beschließen ist. Der Entwurf des Organisationsplanes ist dem zuständigen Regierungsmitglied gemeinsam mit einer allfälligen Stellungnahme des Hochschulkollegiums zur Genehmigung vorzulegen. Die Gliederung der Pädagogischen Hochschule in Organisationseinheiten hat unter Berücksichtigung organisatorischer und wirtschaftlicher Gesichtspunkte der bestmöglichen Erfüllung der ihr übertragenen Aufgaben zu dienen. Dabei können Institute vorgesehen werden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40153434","since":"2013-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
+<!-- {"label":"§ 30","id":"NOR40168232","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **Ziel- und Leistungsplan**
-§ 30. (1) Das Rektorat hat unter den Gesichtspunkten der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit sowie im Rahmen der vom zuständigen Regierungsmitglied zu verordnenden Rahmenbedingungen einen Ziel- und Leistungsplan für jeweils drei Jahre zu erstellen und diesen dem Hochschulrat zur Beschlussfassung vorzulegen. Die Aufnahme der Angebote von Bachelor- und Masterstudien zur Erlangung eines Lehramtes in den Ziel- und Leistungsplan setzt die Prüfung und die positive Stellungnahme des Qualitätssicherungsrates gemäß § 74a Abs. 1 Z 3 und 4 voraus.
+§ 30. Das Rektorat hat unter den Gesichtspunkten der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit sowie im Rahmen der vom zuständigen Regierungsmitglied zu verordnenden Rahmenbedingungen einen Entwurf des Ziel- und Leistungsplanes für jeweils drei Jahre zu erstellen und diesen dem Hochschulrat zur Beschlussfassung vorzulegen. Die Aufnahme der Angebote von Bachelor- und Masterstudien zur Erlangung eines Lehramtes in den Ziel- und Leistungsplan setzt die Prüfung und die positive Stellungnahme des Qualitätssicherungsrates gemäß § 74a Abs. 1 Z 3 und 4 voraus.
 (2) Inhalt des Ziel- und Leistungsplans sind insbesondere:
 - 1. strategische Ziele, Schwerpunkte, Profilbildung,
 - 2. die zur Erreichung der Ziele bzw. Schwerpunkte notwendigen Maßnahmen sowie zu erbringenden Leistungen in qualitativer und quantitativer Hinsicht.
-(3) Der Hochschulrat hat den vorgelegten Ziel- und Leistungsplan innerhalb von vier Wochen zu beschließen und an das zuständige Regierungsmitglied zur Genehmigung weiterzuleiten.
+(3) Der Hochschulrat hat den Entwurf des Ziel- und Leistungsplanes innerhalb von vier Wochen zu beschließen und die Vorlage an das zuständige Regierungsmitglied zu veranlassen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40075802","since":"2007-04-01"} -->
+<!-- {"label":"§ 31","id":"NOR40168233","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **Ressourcenplan**
-§ 31. (1) Das Rektorat hat dem Hochschulrat einmal jährlich einen Ressourcenplan für das kommende Jahr zur Beschlussfassung vorzulegen.
+§ 31. (1) Das Rektorat hat dem Hochschulrat einmal jährlich einen Entwurf des Ressourcenplanes für das kommende Jahr zur Beschlussfassung vorzulegen.
 (2) Der Ressourcenplan hat unter Beachtung der Vorgaben des zuständigen Regierungsmitglieds den zur Erreichung der Ziele und Erbringung der Leistungen notwendigen Personal-, Raum-, Anlagen- und Aufwandsbedarf zu enthalten. Zusätzlich sind im Hinblick auf den Ziel- und Leistungsplan Angaben
 - 1. zum Grad der Zielerreichung,
 - 2. zum Erfolg der Maßnahmen bzw. zu notwendigen Anpassungen und
 - 3. zum Leistungsangebot
 aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlich eines Rechnungsabschlusses zur Tätigkeit der Pädagogischen Hochschule im Rahmen der eigenen Rechtspersönlichkeit, zum abgelaufenen Jahr sowie eine Darstellung der erwarteten Entwicklung des Leistungsangebots und der dafür einzusetzenden Ressourcen für die kommenden drei Jahre zu enthalten. In den Ressourcenplan sind darüber hinaus betriebs- und finanztechnische sowie outputorientierte Kennzahlen aufzunehmen.
-(3) Der Hochschulrat hat den Ressourcenplan nach der Beschlussfassung an das zuständige Regierungsmitglied zur Genehmigung weiterzuleiten.
+(3) Der Hochschulrat hat nach Beschlussfassung die Vorlage des Entwurfs an das zuständige Regierungsmitglied zu veranlassen.
 (4) Sämtliche Organe der Pädagogischen Hochschule sind verpflichtet, dem zuständigen Regierungsmitglied alle zweckdienlichen Auskünfte zu erteilen, Unterlagen vorzulegen und von ihm angeordnete Erhebungen durchzuführen.
 
 ## § 32
@@ -502,11 +534,11 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 - 5. Soweit von Studierenden die Rede ist, sind die betreffenden Bestimmungen auf Studierende der Erstausbildung für ein Lehramt für allgemein bildenden Pflichtschulen, auf Studierende der Erstausbildung für ein Lehramt für berufsbildende Schulen, auf Studierende im Rahmen der Fort- und Weiterbildung (unabhängig von einem allenfalls bestehenden Dienstverhältnis) oder auf sonstige Studierende von Studienangeboten in der (wissenschaftlich-berufsfeldbezogenen) Aus-, Fort- und Weiterbildung und in allgemein pädagogischen Angelegenheiten der Betreuung von Kindern und Jugendlichen jeweils sinngemäß anzuwenden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40075807","since":"2007-10-01"} -->
+<!-- {"label":"§ 36","id":"NOR40168234","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **Studienjahr**
-§ 36. (1) Das Studienjahr beginnt am 1. Oktober und endet am 30. September des Folgejahres. Es besteht aus dem Wintersemester, dem Sommersemester und der lehrveranstaltungsfreien Zeit.
-(2) Die näheren Bestimmungen über das Studienjahr, die lehrveranstaltungsfreie Zeit sowie die zeitliche Gestaltung der Studien sind durch Verordnung des zuständigen Regierungsmitglieds und im Rahmen einer allfälligen Ermächtigung durch die Studienkommission festzulegen.
+§ 36. (1) Das Studienjahr beginnt am 1. Oktober und endet am 30. September des Folgejahres. Es besteht aus dem Wintersemester und dem Sommersemester, jeweils einschließlich der lehrveranstaltungsfreien Zeit.
+(2) Die näheren Bestimmungen über das Studienjahr, die lehrveranstaltungsfreie Zeit sowie die zeitliche Gestaltung der Studien sind durch Verordnung des zuständigen Regierungsmitglieds und im Rahmen einer allfälligen Ermächtigung durch das Hochschulkollegium festzulegen.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40075808","since":"2007-10-01"} -->
@@ -526,11 +558,11 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 (4) An Hochschulen für Agrar- und Umweltpädagogik Wien umfasst der akademische Grad des „Bachelor of Education“ auch die „Befähigung für den land- und forstwirtschaftlichen Beratungs- und Förderungsdienst“.
 
 ## § 38a
-<!-- {"label":"§ 38a","id":"NOR40153467","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
+<!-- {"label":"§ 38a","id":"NOR40168235","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **Facheinschlägige Studien ergänzende Studien zu Erlangung eines Lehramtes**
 § 38a. (1) Facheinschlägige Studien ergänzende Studien zur Erlangung eines Lehramtes für die Neue Mittelschule, die Polytechnische Schule oder eines Lehramtes im Bereich der Berufsbildung schließen mit einem „Bachelor of Education“ („BEd“) ab. Sie haben jedenfalls die Bachelorarbeit sowie die jeweils vorgesehenen Studienfachbereiche mit Ausnahme des fachwissenschaftlichen Anteils zu umfassen.
-(1a) Facheinschlägige Studien ergänzende Studien zur Erlangung eines Lehramtes für die Sekundarstufe (Allgemeinbildung) oder eines Lehramtes im Bereich der Sekundarstufe (Berufsbildung) schließen mit einem „Bachelor of Education“ („BEd“) ab. Sie haben jedenfalls die Bachelorarbeit sowie die jeweils vorgesehenen Studienfachbereiche mit Ausnahme des fachwissenschaftlichen Anteils zu umfassen.
+(1a) Facheinschlägige Studien ergänzende Studien zur Erlangung eines Lehramtes für die Sekundarstufe (Allgemeinbildung) oder eines Lehramtes im Bereich der Sekundarstufe (Berufsbildung) schließen mit einem „Bachelor of Education“ („BEd“) ab. Sie haben jedenfalls die Bachelorarbeiten sowie die jeweils vorgesehenen Studienfachbereiche mit Ausnahme des fachwissenschaftlichen Anteils zu umfassen.
 (2) Pädagogische Hochschulen können diese nur für jene Lehrämter anbieten, die sie auch als Bachelorstudien gemäß § 38 Abs. 2 führen.
 (3) Die für Bachelorstudien geltenden Bestimmungen dieses Abschnitts gelten sinngemäß.
 
@@ -561,37 +593,37 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 (3) Zur studienbegleitenden Beratung sind Anfängertutorien einzurichten, welche die Studierenden bei der Bewältigung der leistungsmäßigen, organisatorischen und sozialen Anforderungen des Studiums unterstützen. Es ist zulässig, diese Tutorien im Zusammenwirken mit anderen Rechtsträgern, insbesondere mit der Österreichischen Hochschülerinnen- und Hochschülerschaft zu veranstalten.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40153469","since":"2013-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
+<!-- {"label":"§ 42","id":"NOR40168236","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **Curriculum**
-§ 42. (1) An den Pädagogischen Hochschulen sind für die einzelnen Studien (ausgenommen Fortbildungslehrgänge mit weniger als 30 ECTS-Credits) Curricula durch die Studienkommission zu verordnen.
+§ 42. (1) An den Pädagogischen Hochschulen sind für die einzelnen Studien (ausgenommen Fortbildungslehrgänge mit weniger als 30 ECTS-Credits) Curricula durch das Hochschulkollegium zu verordnen.
 (1a) (Anm.: tritt mit 1.10.2015 in Kraft)
 (1b) Für Studierende mit einer Behinderung im Sinne des § 3 des Bundes-Behindertengleichstellungsgesetzes, BGBl. I Nr. 82/2005, sind die Anforderungen der Curricula – allenfalls unter Bedachtnahme auf gemäß § 63 Abs. 1 Z 7 beantragte abweichende Prüfungsmethoden – zu modifizieren (individuelles Curriculum), wobei das Ausbildungsziel des gewählten Studiums erreichbar sein muss.
 (2) Das zuständige Regierungsmitglied hat durch Verordnung nach den Aufgaben der Pädagogischen Hochschule sowie nach der Dauer der Ausbildung Grundsätze für die nähere Gestaltung der Curricula (einschließlich der Prüfungsordnungen) festzulegen, wenn dies im Hinblick auf eine einheitliche Ausbildung erforderlich ist. Die Verordnung hat insbesondere vorzusehen:
 - 1. die Bildungsziele,
 - 2. (Anm.: aufgehoben durch BGBl. I Nr. 124/2013)
 - 3. den Umfang der jedenfalls verpflichtend vorzusehenden Studienfachbereiche,
-- 4. nähere Bestimmungen über die Bachelorprüfungen.
+- 4. nähere Bestimmungen über die Bachelor- und Masterarbeiten.
 (3) Die Curricula haben unter Bedachtnahme auf die Verordnung gemäß Abs. 2 sowie weiters unter Bedachtnahme auf die Bestimmungen dieses Bundesgesetzes jedenfalls zu enthalten:
 - 1. die verpflichtend vorgesehenen Studienveranstaltungen, deren Art und Ausmaß,
 - 2. die Bildungsziele und inhalte sowie die zu erwerbenden Kompetenzen,
 - 3. die Art der Studienveranstaltungen (zB Vorlesung, Seminar, Übung, Praktika),
 - 4. Art und Umfang sowie die näheren Bestimmungen über die Durchführung von Prüfungen (Prüfungsordnung),
 - 5. die Anzahl der durch die Studien zu erwerbenden ECTS-Credits.
-(4) Curricula sind vor deren Erlassung sowie vor wesentlichen Änderungen durch die Studienkommission einem Begutachtungsverfahren zu unterziehen. Im Rahmen dieses Begutachtungsverfahrens ist dem zu begutachtenden Curriculum ein Qualifikationsprofil anzuschließen, welches eine Beschreibung der Umsetzung der Aufgaben und der leitenden Grundsätze beinhaltet und die Vergleichbarkeit mit Curricula gleichartiger Studien darlegt. Curricula für Studien zur Erlangung eines Lehramtes sind dem Qualitätssicherungsrat für Pädagoginnen- und Pädagogenbildung zur Stellungnahme zuzuleiten. Die Curricula bedürfen der Genehmigung des Rektorats.
+(4) Curricula sind vor deren Erlassung sowie vor wesentlichen Änderungen durch das Hochschulkollegium einem Begutachtungsverfahren zu unterziehen. Im Rahmen dieses Begutachtungsverfahrens ist dem zu begutachtenden Curriculum ein Qualifikationsprofil anzuschließen, welches eine Beschreibung der Umsetzung der Aufgaben und der leitenden Grundsätze beinhaltet und die Vergleichbarkeit mit Curricula gleichartiger Studien darlegt. Curricula für Studien zur Erlangung eines Lehramtes sind dem Qualitätssicherungsrat für Pädagoginnen- und Pädagogenbildung zur Stellungnahme zuzuleiten. Die Curricula bedürfen der Genehmigung des Rektorats.
 (5) In den Curricula kann für die Anmeldung zu einzelnen Studien der Nachweis besonderer Vorkenntnisse vorgesehen werden, wenn diese zur Erfüllung des Curriculums erforderlich sind und der allgemeine Zugang dadurch nicht beeinträchtigt wird.
-(6) Im Sinne des Beschlusses 87/327/EWG über ein gemeinschaftliches Aktionsprogramm zur Förderung der Mobilität von Hochschulstudenten (ERASMUS), ABl. Nr. L 166 vom 25.06.1987 S. 20, hat die Studienkommission den Studien ECTS-Credits zuzuteilen. Mit diesen Credits ist der relative Anteil des mit den einzelnen Studienleistungen verbundenen Arbeitspensums zu bestimmen, wobei das Arbeitspensum eines Jahres 1 500 Echtstunden zu betragen hat und diesem Arbeitspensum 60 Credits zugeteilt werden.
+(6) Im Sinne des Beschlusses 87/327/EWG über ein gemeinschaftliches Aktionsprogramm zur Förderung der Mobilität von Hochschulstudenten (ERASMUS), ABl. Nr. L 166 vom 25.06.1987 S. 20, hat das Hochschulkollegium den Studien ECTS-Credits zuzuteilen. Mit diesen Credits ist der relative Anteil des mit den einzelnen Studienleistungen verbundenen Arbeitspensums zu bestimmen, wobei das Arbeitspensum eines Jahres 1 500 Echtstunden zu betragen hat und diesem Arbeitspensum 60 Credits zugeteilt werden.
 (7) Die Curricula haben auf die zur Verfügung stehenden personellen und finanziellen Ressourcen Bedacht zu nehmen. Die Curricula sind samt den Qualifikationsprofilen dem Hochschulrat und dem zuständigen Regierungsmitglied unter gleichzeitiger Darlegung der personellen und finanziellen Ressourcen zur Kenntnis zu bringen. Das zuständige Regierungsmitglied hat die Curricula aufzuheben, wenn sie gesetzlichen Bestimmungen nicht entsprechen oder wegen ihrer finanziellen Auswirkungen nicht bedeckbar sind.
 (8) Die Curricula sind an der betreffenden Pädagogischen Hochschule rechtzeitig vor deren Wirksamwerden im Mitteilungsblatt kund zu machen. Den Studierenden ist auf Verlangen Einsicht zu gewähren.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40075814","since":"2007-10-01"} -->
+<!-- {"label":"§ 43","id":"NOR40168237","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **Prüfungsordnung**
-§ 43. (1) Die Prüfungsordnung ist Teil des durch die Studienkommission zu verordnenden Curriculums.
+§ 43. (1) Die Prüfungsordnung ist Teil des durch das Hochschulkollegium zu verordnenden Curriculums.
 (2) Die Prüfungsordnung hat unter Bedachtnahme auf die Verordnung gemäß § 42 Abs. 2 sowie weiters unter Bedachtnahme auf bestehende Vorschriften und die nachstehenden Absätze die näheren Bestimmungen über die Durchführung allenfalls im Rahmen eines Studiums abzuhaltender Prüfungen zu regeln; sie hat jedenfalls zu enthalten:
 - 1. die Art und den Umfang der Prüfungen und wissenschaftlich-berufsfeldbezogenen Arbeiten,
-- 2. die Bestellungsweise der mit der Durchführung von Prüfungen betrauten Personen, wobei für Bachelorprüfungen nach den organisatorischen Gegebenheiten Wahlmöglichkeiten für die Studierenden vorzusehen sind,
+- 2. die Bestellungsweise der mit der Durchführung von Prüfungen und der Beurteilung von Masterarbeiten betrauten Personen, wobei für Masterarbeiten nach den organisatorischen Gegebenheiten Wahlmöglichkeiten für die Studierenden vorzusehen sind,
 - 3. die Anmeldeerfordernisse sowie Anmeldeverfahren,
 - 4. generelle Beurteilungskriterien.
 (3) Der positive Erfolg von Prüfungen und wissenschaftlich-berufsfeldbezogenen Arbeiten ist mit „sehr gut“ (1), „gut“ (2), „befriedigend“ (3) oder „genügend“ (4), der negative Erfolg ist mit „nicht genügend“ (5) zu beurteilen. Zwischenbeurteilungen sind unzulässig. Wenn diese Form der Beurteilung unmöglich oder unzweckmäßig ist, hat die positive Beurteilung „mit Erfolg teilgenommen“, die negative Beurteilung „ohne Erfolg teilgenommen“ zu lauten.
@@ -626,24 +658,24 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 (3) Die näheren Bestimmungen über die Gestaltung der (studienabschließenden) Zeugnisse sind durch Verordnung des zuständigen Regierungsmitgliedes festzulegen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40075818","since":"2007-10-01"} -->
+<!-- {"label":"§ 47","id":"NOR40168238","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **Qualitätssicherung**
-§ 47. Die Studienkommission hat zur Sicherung der Qualität der Studien Maßnahmen zur regelmäßigen Überprüfung von Studienveranstaltungen einschließlich der Durchführung von Prüfungen zu treffen und diese dem Rektorat, dem Hochschulrat sowie dem zuständigen Regierungsmitglied zur Kenntnis zu bringen. Die Ergebnisse sind zur Qualitätsentwicklung der Pädagogischen Hochschule sowie für die Fortbildung des Lehrpersonals heranzuziehen.
+§ 47. Das Hochschulkollegium hat zur Sicherung der Qualität der Studien Maßnahmen zur regelmäßigen Überprüfung von Studienveranstaltungen einschließlich der Durchführung von Prüfungen zu treffen und diese dem Rektorat, dem Hochschulrat sowie dem zuständigen Regierungsmitglied zur Kenntnis zu bringen. Die Ergebnisse sind zur Qualitätsentwicklung der Pädagogischen Hochschule sowie für die Fortbildung des Lehrpersonals heranzuziehen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40075819","since":"2007-10-01"} -->
+<!-- {"label":"§ 48","id":"NOR40168239","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **Bachelorarbeit**
-§ 48. (1) Im Bachelorstudium ist eine Bachelorarbeit abzufassen. Nähere Bestimmungen über Bachelorarbeiten sind im jeweiligen Curriculum festzulegen.
+§ 48. (1) Im Bachelorstudium sind im Rahmen von Lehrveranstaltungen eine oder mehrere Bachelorarbeiten abzufassen. Nähere Bestimmungen über Bachelorarbeiten sind im jeweiligen Curriculum festzulegen.
 (2) Bei der Bearbeitung des Themas und der Betreuung der Studierenden sind die Bestimmungen des Urheberrechtsgesetzes, BGBl. Nr. 111/1936, zu beachten.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40153443","since":"2013-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
+<!-- {"label":"§ 49","id":"NOR40168261","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **Veröffentlichungspflicht**
-§ 49. (1) Absolventen und Absolventinnen eines Bachelor- oder Masterstudiums gemäß § 35 Z 1 und 1a haben vor der Verleihung des akademischen Grades die positiv beurteilte Bachelor- oder Masterarbeit durch Übergabe eines vollständigen Exemplars an die Bibliothek der Pädagogischen Hochschule, an welcher der akademische Grad verliehen wird, sowie an die Österreichische Nationalbibliothek zu veröffentlichen. Von der Veröffentlichungspflicht ausgenommen sind die wissenschaftlichen Arbeiten oder deren Teile, die einer Massenvervielfältigung nicht zugänglich sind.
-(2) Anlässlich der verpflichtenden Übergabe einer wissenschaftlichen Arbeit an die Bibliothek der Pädagogischen Hochschule sowie an die Österreichische Nationalbibliothek ist der Verfasser oder die Verfasserin berechtigt, den Ausschluss der Benützung des abgelieferten Exemplars für längstens fünf Jahre nach der Ablieferung zu beantragen. Dem Antrag ist vom für die studienrechtlichen Angelegenheiten zuständigen Organ der Pädagogischen Hochschule stattzugeben, wenn die oder der Studierende glaubhaft macht, dass wichtige rechtliche oder wirtschaftliche Interessen der oder des Studierenden gefährdet sind.
+§ 49. (1) Absolventen und Absolventinnen eines Masterstudiums gemäß § 35 Z 1a haben vor der Verleihung des akademischen Grades die positiv beurteilte Masterarbeit durch Übergabe eines vollständigen Exemplars an die Bibliothek der Pädagogischen Hochschule, an welcher der akademische Grad verliehen wird, zu veröffentlichen. Von der Veröffentlichungspflicht ausgenommen sind die wissenschaftlichen Arbeiten oder deren Teile, die einer Massenvervielfältigung nicht zugänglich sind.
+(2) Anlässlich der verpflichtenden Übergabe einer wissenschaftlichen Arbeit an die Bibliothek der Pädagogischen Hochschule ist der Verfasser oder die Verfasserin berechtigt, den Ausschluss der Benützung des abgelieferten Exemplars für längstens fünf Jahre nach der Ablieferung zu beantragen. Dem Antrag ist vom für die studienrechtlichen Angelegenheiten zuständigen Organ der Pädagogischen Hochschule stattzugeben, wenn die oder der Studierende glaubhaft macht, dass wichtige rechtliche oder wirtschaftliche Interessen der oder des Studierenden gefährdet sind.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40119327","since":"2010-10-01","amended_by":"BGBl. I Nr. 47/2010"} -->
@@ -659,32 +691,32 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 (7) Pädagogische Hochschulen stellen auf Antrag Personen, die zur sichtvermerksfreien Einreise berechtigt sind oder über einen gültigen Aufenthaltstitel verfügen, den Zulassungsbescheid direkt zu. Langen an österreichischen Berufsvertretungsbehörden Anträge anderer ausländischer Personen auf Zulassung zum Studium zur Weiterleitung an die zuständige Pädagogische Hochschule ein, können die Berufsvertretungsbehörden auf die Vollständigkeit und Schlüssigkeit des Antrags sowie darauf hinwirken, dass die Zulassung zum Studium und der Erstaufenthaltstitel zeitgleich zugestellt werden können. Hiebei ist der ausländischen Antragstellerin bzw. dem ausländischen Antragsteller Gelegenheit zu geben, auf ihre oder seine Kosten Ergänzungen und Klarstellungen vorzunehmen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40153444","since":"2013-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
+<!-- {"label":"§ 51","id":"NOR40168241","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **Zulassungsvoraussetzungen**
-§ 51. (1) Voraussetzung zur Zulassung zu einem Bachelorstudium für ein Lehramt ist die allgemeine Universitätsreife sowie die leistungsbezogene, persönliche, fachliche, künstlerische und pädagogische Eignung zum Studium gemäß der für den Beruf der Pädagoginnen und Pädagogen notwendigen Kompetenzen. Die allgemeine Universitätsreife ist für ordentliche Studierende für Lehrämter im Bereich der Berufsbildung bis zum Erlangen von 120 ECTS-Credits nachzuweisen. Zusätzliche Voraussetzungen für die Zulassung zu Bachelorstudien für Lehrämter für die Sekundarstufe (Berufsbildung) sind durch Verordnung der Studienkommission festzulegen.
+§ 51. (1) Voraussetzung zur Zulassung zu einem Bachelorstudium für ein Lehramt ist die allgemeine Universitätsreife sowie die leistungsbezogene, persönliche, fachliche, künstlerische und pädagogische Eignung zum Studium gemäß der für den Beruf der Pädagoginnen und Pädagogen notwendigen Kompetenzen. Die allgemeine Universitätsreife ist für ordentliche Studierende für Lehrämter im Bereich der Berufsbildung bis zum Erlangen von 120 ECTS-Credits nachzuweisen. Zusätzliche Voraussetzungen für die Zulassung zu Bachelorstudien für Lehrämter für die Sekundarstufe (Berufsbildung) sind durch Verordnung des Hochschulkollegiums festzulegen.
 (2) Die allgemeine Universitätsreife ist durch eine der folgenden Urkunden nachzuweisen:
 - 1. österreichisches Reifezeugnis einschließlich eines Zeugnisses über die Berufsreifeprüfung und nach schulrechtlichen Vorschriften nostrifizierte Reifeprüfungszeugnisse,
-- 2. Studienberechtigungsprüfung gemäß Hochschul-Studienberechtigungsgesetz, BGBl. I Nr. 71/2008,
+- 2. Studienberechtigungsprüfung gemäß dem Hochschul-Studienberechtigungsgesetz, BGBl. I Nr. 71/2008, bzw. einschlägige Studienberechtigungsprüfung gemäß § 64a des Universitätsgesetzes 2002, BGBl. I Nr. 120/2002 in der Fassung BGBl. I Nr. 81/2009,
 - 3. ausländisches Zeugnis, das einem österreichischen Zeugnis gemäß Z 1 auf Grund einer völkerrechtlichen Vereinbarung gleichwertig ist,
 - 4. Urkunde über den Abschluss eines mindestens dreijährigen Studiums an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung,
 - 5. Erwerb des Diplomgrades gemäß § 35 AHStG bzw. eines akademischen Grades gemäß Universitätsstudiengesetz, Universitätsgesetz 2002, Fachhochschul-Studiengesetz oder Universitäts-Akkreditierungsgesetz auf Grund eines Studiums von mindestens drei Jahren.
 (2a) Für ein Bachelorstudium für ein Lehramt für die Sekundarstufe (Berufsbildung) kann abweichend von § 51 Abs. 1 die allgemeine Universitätsreife durch einen Meisterbrief oder eine gleichzuhaltende Qualifikation in Verbindung mit einer mindestens dreijährigen Berufspraxis ersetzt werden.
 (2b) (Anm.: tritt mit 1.10.2019 in Kraft)
 (2c) Zum Bachelorstudium an Pädagogischen Hochschulen dürfen nur solche Personen zugelassen werden, die die durch Verordnung näher festzulegenden Voraussetzungen gemäß Abs. 3 erfüllen. Die Anforderungen an die Eignung sind in Orientierung an dem Kompetenzkatalog gemäß § 42 Abs. 1a so zu konkretisieren, dass hinsichtlich der Auswahl der Studierenden den Zielstellungen des Lehrberufs zu Diversität und Inklusion Rechnung getragen wird. Es ist vom Nachweis jener Eignungskriterien Abstand zu nehmen, die bei Erfüllung der wesentlichen Anforderungen für den angestrebten Beruf aufgrund einer anderen Erstsprache als Deutsch oder einer Behinderung im Sinne des Bundes-Behindertengleichstellungsgesetzes nicht erfüllt werden können. Bei Bedarf sind sowohl im Rahmen des Eignungsfeststellungsverfahrens als auch im Verlauf des Studiums geeignete Ausgleichsmaßnahmen (zB im Sinne des § 63 Abs. 1 Z 7) vorzusehen.
-(3) Das Verfahren zur Feststellung der Eignung zum Bachelorstudium hat wissenschaftliche Kriterien zu berücksichtigen. Die Materialien und Informationen sind spätestens sechs Monate vor Durchführung des Verfahrens auf der Homepage zur Verfügung zu stellen. Die näheren Bestimmungen über die Zulassungsvoraussetzungen und das Verfahren zur Feststellung der Eignung zum Bachelorstudium, über die Voraussetzungen zum Studium von (Hochschul)Lehrgängen sowie über das Aufnahmeverfahren sind durch Verordnung des zuständigen Regierungsmitgliedes sowie nach den Anforderungen der Curricula durch Verordnung der Studienkommission festzulegen.
+(3) Die Feststellung der Eignung hat wissenschaftliche Kriterien zu berücksichtigen. Informationen zu den berufsspezifischen Anforderungen und Selbsterkundungsinstrumentarien sind auf der Website zur Verfügung zu halten. Informationen zur Feststellung der Eignung sind spätestens vier Wochen vor Beginn der Registrierung auf der Website zur Verfügung zu stellen, spätestens jedoch sechs Monate vor Beginn des Studienjahres. Die näheren Bestimmungen über die Zulassungsvoraussetzungen, das Aufnahmeverfahren einschließlich der Feststellung der Eignung zum Bachelorstudium sowie über die Voraussetzungen zum Studium von (Hochschul-)Lehrgängen sind durch Verordnung des zuständigen Regierungsmitgliedes sowie nach den Anforderungen der Curricula durch Verordnung des Hochschulkollegiums festzulegen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40153473","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
+<!-- {"label":"§ 52","id":"NOR40168262","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **Zulassungsfristen**
-§ 52. Das Rektorat hat nach Anhörung der Studienkommission für die Zulassung zu Bachelor- und Masterstudien für jedes Semester die allgemeine Zulassungsfrist sowie für (Hochschul)Lehrgänge und für facheinschlägige Studien ergänzende Studien zur Erlangung eines Lehramtes (gemäß § 38a) besondere Zulassungsfristen festzulegen. Die Studierenden haben innerhalb der Zulassungsfristen ihre Anträge auf Zulassung einzubringen, Studierende gemäß § 69 Abs. 2 weiters den Studienbeitrag zu entrichten.
+§ 52. Das Rektorat hat nach Anhörung des Hochschulkollegiums für die Zulassung zu Bachelor- und Masterstudien für jedes Semester die allgemeine Zulassungsfrist sowie für (Hochschul)Lehrgänge und für facheinschlägige Studien ergänzende Studien zur Erlangung eines Lehramtes (gemäß § 38a) besondere Zulassungsfristen festzulegen. Die Studierenden haben innerhalb der Zulassungsfristen ihre Anträge auf Zulassung einzubringen, Studierende gemäß § 69 Abs. 2 weiters den Studienbeitrag zu entrichten.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40075824","since":"2007-10-01"} -->
+<!-- {"label":"§ 53","id":"NOR40168243","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **Matrikelnummer, Studierendenevidenz**
-§ 53. (1) Einem Studierenden bzw. einer Studierenden, der bzw. die noch an keiner Pädagogischen Hochschule zum Studium zugelassen war, ist anlässlich der erstmaligen Zulassung zum Studium eine Matrikelnummer zuzuordnen. Diese ist für allfällige weitere Studienzulassungen beizubehalten. Die näheren Bestimmungen über die Bildung und die Vergabe von Matrikelnummern sind durch Verordnung des zuständigen Regierungsmitglieds zu treffen.
+§ 53. (1) Einem Antragsteller oder einer Antragstellerin, der oder die noch an keiner inländischen Pädagogischen Hochschule oder Universität zugelassen war, hat die Pädagogische Hochschule anlässlich der erstmaligen Zulassung zum Studium eine Matrikelnummer zuzuordnen. Diese ist für alle weiteren Studienzulassungen des oder der betreffenden Studierenden beizubehalten. Die näheren Bestimmungen über Bildung und Vergabe von Matrikelnummern sind durch Verordnung des zuständigen Regierungsmitglieds zu treffen.
 (2) Der Rektor bzw. die Rektorin hat hinsichtlich der zum Studium an der Pädagogischen Hochschule zugelassenen Studierenden eine Evidenz zu führen, die neben der Matrikelnummer als bildungseinrichtungsspezifisches Personenkennzeichen die gemäß dem Bildungsdokumentationsgesetz, BGBl. I Nr. 12/2002, zu erfassenden Daten zu enthalten hat.
 
 ## § 54
@@ -725,20 +757,21 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 (3) Die Beurlaubung ist in der Studierendenevidenz (§ 53) sowie im Studienbuch und im Studienausweis (§ 54) zu vermerken.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40153474","since":"2013-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
+<!-- {"label":"§ 59","id":"NOR40168264","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **Beendigung des Studiums**
 § 59. (1) Das Studium an einer Pädagogischen Hochschule ist erfolgreich beendet, wenn alle Pflichtveranstaltungen inskribiert und alle im Curriculum vorgesehenen Prüfungen erfolgreich abgelegt worden sind.
 (2) Das Studium an einer Pädagogischen Hochschule gilt als vorzeitig beendet, wenn Studierende
 - 1. sich vom weiteren Studium an der Pädagogischen Hochschule schriftlich beim Rektor bzw. bei der Rektorin abmelden,
 - 2. nicht inskribieren, ohne beurlaubt worden zu sein,
-- 3. über einen Zeitraum von zwei aufeinander folgenden Semestern zu keiner Prüfung antreten (allenfalls auch im Rahmen eines anderen Studiums bzw. des Studiums an einer anderen Pädagogischen Hochschule),
-- 4. eine im Curriculum vorgesehene Prüfung über eine Pflichtveranstaltung oder eine im Curriculum vorgesehene abschließende Prüfung bzw. Arbeit auch bei der letzten zulässigen Wiederholung (allenfalls auch im Rahmen eines anderen Studiums bzw. des Studiums an einer anderen Pädagogischen Hochschule) nicht erfolgreich ablegen,
-- 5. die doppelte Mindeststudiendauer überschreiten würden (allenfalls auch im Rahmen eines anderen Studiums bzw. des Studiums an einer anderen Pädagogischen Hochschule), wobei Zeiten des Präsenz-, Ausbildungs- und Zivildienstes oder einer Beurlaubung nicht einzurechnen sind,
-- 6. in der verpflichtend vorzusehenden schulpraktischen Ausbildung im ersten oder zweiten Semester des Studiums, in den folgenden Semestern nach einmaliger Wiederholung (allenfalls auch im Rahmen eines anderen Studiums bzw. des Studiums an einer anderen Pädagogischen Hochschule) – insgesamt jedoch zweimal – negativ beurteilt wurden; ein Verweis von der Praxisschule ist einer negativen Semesterbeurteilung gleichzuhalten,
-- 7. Bei einer vorgeschriebenen Prüfung der Studieneingangs- und Orientierungsphase auch bei der letzten Wiederholung negativ beurteilt wurde,
-- 8. der Lehramtsstudien Berufsschulpädagogik und technisch-gewerbliche Pädagogik aus dem Dienstverhältnis ausscheiden.
-Die vorzeitige Beendigung des Studiums ist bei der vorzeitigen Beendigung von Studiengängen in der Studierendenevidenz (§ 53) zu vermerken und (bei allen Studien) den betroffenen Studierenden schriftlich unter Angabe der Gründe bekannt zu geben. Eine neuerliche Zulassung für das vorzeitig beendete Studium ist durch das Rektorat nur in besonders berücksichtigungswürdigen Fällen zulässig.
+- 3. über einen Zeitraum von zwei aufeinander folgenden Semestern zu keiner Prüfung antreten,
+- 4. eine im Curriculum vorgesehene Prüfung über eine Pflichtveranstaltung oder eine im Curriculum vorgesehene abschließende Prüfung bzw. Arbeit auch bei der letzten zulässigen Wiederholung nicht erfolgreich ablegen,
+- 5. die doppelte Mindeststudiendauer überschreiten würden, wobei Zeiten des Präsenz-, Ausbildungs- und Zivildienstes oder einer Beurlaubung nicht einzurechnen sind,
+- 6. in den semesterweise beurteilten Anteilen der pädagogisch-praktischen Studien nach einmaliger Wiederholung – insgesamt jedoch zweimal – negativ beurteilt wurden; ein Verweis von der Praxisschule ist einer negativen Semesterbeurteilung gleichzuhalten,
+- 7. bei einer vorgeschriebenen Prüfung der Studieneingangs- und Orientierungsphase auch bei der letzten Wiederholung negativ beurteilt wurde,
+- 8. der Bachelorstudien für die Sekundarstufe (Berufsbildung) mit den Fachbereichen der dualen Berufsausbildung sowie Technik und Gewerbe aus dem Dienstverhältnis ausscheiden.
+Die vorzeitige Beendigung des Studiums ist bei der vorzeitigen Beendigung von Studiengängen in der Studierendenevidenz (§ 53) zu vermerken und (bei allen Studien) den betroffenen Studierenden schriftlich unter Angabe der Gründe bekannt zu geben.
+(3) Die neuerliche Zulassung zu einem gemäß Abs. 2 Z 1 oder 2 oder nach vergleichbaren studienrechtlichen Vorschriften anderer postsekundärer Bildungseinrichtungen vorzeitig beendeten Studium ist ohne Angabe von Gründen zulässig. Dabei sind jedoch im vorzeitig beendeten Studium zurückgelegte Studienzeiten sowie erfolglos konsumierte Prüfungsantritte im Sinne des Abs. 2 Z 3 bis 7 insofern zu berücksichtigen, als sie im neuerlich begonnenen Studium nicht mehr zur Verfügung stehen. Die neuerliche Zulassung zu einem gemäß Abs. 2 Z 3 bis 7 oder nach vergleichbaren studienrechtlichen Vorschriften anderer postsekundärer Bildungseinrichtungen vorzeitig beendeten Studium ist durch das Rektorat nur dann auszusprechen, wenn besonders berücksichtigungswürdige und nicht in der Sphäre des Zulassungswerbers oder der Zulassungswerberin gelegene Gründe vorliegen.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40075831","since":"2007-10-01"} -->
@@ -792,7 +825,7 @@ Die vorzeitige Beendigung des Studiums ist bei der vorzeitigen Beendigung von St
 (2) Wenn Abs. 1 nicht zur Anwendung kommt, darf die akademische Bezeichnung „Akademischer bzw. Akademische …“ mit einem die Inhalte des jeweiligen Hochschullehrganges charakterisierenden Zusatz festgelegt werden, die bei Abschluss jener Hochschullehrgänge zu verleihen ist, die mindestens 60 ECTS-Credits umfassen.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40153635","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
+<!-- {"label":"§ 65","id":"NOR40168246","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **Verleihung des akademischen Grades bzw. der akademischen Bezeichnung nach Abschluss von Studiengängen und Hochschullehrgängen**
 § 65. (1) Der Rektor bzw. die Rektorin der Pädagogischen Hochschule hat Studierenden von Lehramtsstudien nach der positiven Beurteilung aller im jeweiligen Curriculum vorgeschriebenen Prüfungen und nach Ablieferung der positiv beurteilten wissenschaftlich-berufsfeldbezogenen Bachelorarbeit den akademischen Grad „Bachelor of Education (BEd)“ durch einen schriftlichen Bescheid unverzüglich, jedoch spätestens einen Monat nach Erfüllung aller Voraussetzungen von Amts wegen zu verleihen. Davon unberührt bleibt die Bestimmung des § 65a.
@@ -805,6 +838,7 @@ Die vorzeitige Beendigung des Studiums ist bei der vorzeitigen Beendigung von St
 - 3. das abgeschlossene Studium,
 - 4. den verliehenen akademischen Grad.
 (5) Wird ein ordentliches Studium aufgrund eines gemeinsamen Studienprogramms abgeschlossen, bei dessen Durchführung bei einem Studienumfang von bis zu 120 ECTS-Credits jeweils mindestens 30 ECTS-Credits, bei einem Studienumfang von mindestens 120 ECTS-Credits jeweils mindestens 60 ECTS-Credits unter der Verantwortung einer ausländischen Partnerinstitution erbracht wurden, ist es zulässig, die Verleihung des akademischen Grades durch eine gemeinsame Urkunde mit dieser Partnereinrichtung oder diesen Partnereinrichtungen vorzunehmen.
+(5a) Bei gemeinsam eingerichteten Studien im Sinne des § 35 Z 4a hat die zulassende postsekundäre Bildungseinrichtung den akademischen Grad zu verleihen, wobei die Ausweisung der weiteren an der Durchführung des Studiums beteiligten Bildungseinrichtungen auf der Verleihungsurkunde zulässig ist.
 (6) Werden die Voraussetzungen für einen akademischen Grad mit demselben Wortlaut mehr als einmal erbracht, so ist derselbe akademische Grad auch mehrfach zu verleihen.
 
 ## § 65a
@@ -842,14 +876,14 @@ nach den vor dem Inkrafttreten dieses Bundesgesetzes geltenden Studienrechtsvors
 (5) Die Taxe für die Nostrifizierung eines ausländischen Studienabschlusses beträgt 150 Euro. Die Taxe ist im Voraus zu entrichten. Sie verfällt, wenn der Antrag auf Nostrifizierung abgewiesen oder zurückgezogen wird.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40153476","since":"2013-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
+<!-- {"label":"§ 69","id":"NOR40168247","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **6. Abschnitt**
 **Studienbeiträge**
 **Studienbeitrag**
 § 69. (1) Studierende von Bachelorstudien und von Masterstudien an Pädagogischen Hochschulen, welche die österreichische Staatsbürgerschaft besitzen, EU-Bürger sind oder denen Österreich auf Grund eines völkerrechtlichen Vertrages dieselben Rechte für den Berufszugang zu gewähren hat wie inländischen Studierenden, haben, wenn sie die vorgesehene Studienzeit um nicht mehr als zwei Semester überschreiten, keinen Studienbeitrag zu entrichten. Zeiten des Präsenz-, Ausbildungs- und Zivildienstes, der während der Studienzeit absolviert wird, und einer Beurlaubung werden auf die vorgesehene Studienzeit nicht angerechnet.
 (2) Studierende von Bachelor- und Masterstudien, die die Voraussetzungen gemäß Abs. 1 nicht erfüllen, haben für jedes Semester eines Erststudiums an einer Pädagogischen Hochschule im Voraus einen Studienbeitrag in der Höhe von 363,36 Euro zu entrichten.
-(3) Bei mehreren Studien, auch an mehreren Pädagogischen Hochschulen, ist der Studienbeitrag nur ein Mal zu entrichten.
+(3) Bei mehreren Studien, auch an mehreren Pädagogischen Hochschulen und Universitäten, ist der Studienbeitrag nur ein Mal zu entrichten. Bei gemeinsam eingerichteten Studien im Sinne des § 35 Z 4a erfolgt die Einhebung des Studienbeitrages durch die zulassende Bildungseinrichtung.
 (4) Die näheren Bestimmungen über die Einhebung des Studienbeitrages sind durch das zuständige Regierungsmitglied durch Verordnung festzulegen.
 (5) Die Studienbeiträge verbleiben der jeweiligen Pädagogischen Hochschule in der zweckgebundenen Gebarung im Sinne des § 17 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986.
 (6) Das den Pädagogischen Hochschulen zur Verfügung stehende Budget darf durch das Außerkrafttreten des Abs. 1 und Abs. 2 in der Fassung BGBl. I Nr. 30/2006 nicht verringert werden. Der Betrag, welcher den Pädagogischen Hochschulen bei Geltung der Abs. 1 und Abs. 2 in der Fassung BGBl. I Nr. 30/2006 in der zweckgebundenen Gebarung im Sinne des § 17 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, verbleiben würde, ist im jährlichen Bundesfinanzgesetz getrennt auszuweisen.
@@ -905,28 +939,28 @@ nach den vor dem Inkrafttreten dieses Bundesgesetzes geltenden Studienrechtsvors
 § 74. Hochschulangehörige haben das Recht, eigene wissenschaftlich-berufsfeldbezogene Arbeiten selbstständig zu veröffentlichen. Bei der Veröffentlichung der Ergebnisse der Forschung sind Hochschulangehörige, die einen eigenen wissenschaftlichen Beitrag zu dieser Arbeit geleistet haben, dem geleisteten Beitrag entsprechend zu nennen.
 
 ## § 74a
-<!-- {"label":"§ 74a","id":"NOR40153477","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
+<!-- {"label":"§ 74a","id":"NOR40168248","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **4a. Hauptstück**
 **Externe Qualitätssicherung der Lehramtsstudien**
 **Qualitätssicherungsrat für Pädagoginnen- und Pädagogenbildung**
-§ 74a. (1) Die Bundesministerin oder der Bundesminister für Unterricht, Kunst und Kultur hat gemeinsam mit der Bundesministerin oder dem Bundesminister für Wissenschaft und Forschung einen Qualitätssicherungsrat für Pädagoginnen- und Pädagogenbildung zur qualitäts- und bedarfsorientierten, wissenschaftlichen Begleitung der Entwicklung der Lehramtsstudien einzurichten. Dieser hat folgende Aufgaben:
+§ 74a. (1) Die Bundesministerin oder der Bundesminister für Bildung und Frauen hat gemeinsam mit der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft einen Qualitätssicherungsrat für Pädagoginnen- und Pädagogenbildung zur qualitäts- und bedarfsorientierten, wissenschaftlichen Begleitung der Entwicklung der Lehramtsstudien einzurichten. Dieser hat folgende Aufgaben:
 - 1. Beobachtung und Analyse der Entwicklung der Pädagoginnen- und Pädagogenbildung in Österreich unter Bedachtnahme auf europäische und internationale Entwicklungen sowie Erarbeitung von Vorschlägen zu deren Weiterentwicklung,
 - 2. Beratung der Bundesministerinnen und der Bundesminister sowie der hochschulischen Bildungseinrichtungen in Angelegenheiten der Qualitätssicherung und Bedarfsfragen,
 - 3. studienangebotsspezifische Prüfung der wissenschaftlichen und professionsorientierten Voraussetzungen für die Leistungserbringung von Pädagogischen Hochschulen allenfalls unter Hinzuziehung einer dafür international anerkannten unabhängigen Hochschul-Qualitätssicherungseinrichtung (zB Agentur für Qualitätssicherung und Akkreditierung Austria, oder eine im European Quality Assurance Register eingetragene Qualitätssicherungseinrichtung),
 - 4. Stellungnahme im Rahmen der Curricula-Begutachtungsverfahren zu den Curricula der Lehramtsstudien gemäß Anlage hinsichtlich der Umsetzung der berufsrechtlichen Vorgaben (insbesondere der für den Beruf der Pädagoginnen und Pädagogen notwendigen Kompetenzen, des Qualifikationsprofils, die entsprechende Berücksichtigung von im Schulorganisationsgesetz 1962 in der jeweils geltenden Fassung genannten Aufgaben der Schularten und der Anstellungserfordernisse) an die anbietende Bildungsinstitution, sowie
 - 5. jährliche Veröffentlichung eines Berichts über den aktuellen Stand der Pädagoginnen- und Pädagogenbildung in Österreich und Vorlage an den Nationalrat.
-(2) Der Qualitätssicherungsrat besteht aus sechs auf fünf Jahre bestellten Mitgliedern, die als Expertinnen und Experten aus dem Bereich des nationalen bzw. internationalen Hochschulwesens über die für die Aufgaben des Qualitätssicherungsrates wesentlichen Kenntnisse, insbesondere auch des österreichischen Schulsystems, verfügen. Eine Wiederbestellung ist möglich. Der Rat soll je zur Hälfte aus Frauen und Männern bestehen. Mindestens zwei Mitglieder müssen über eine einschlägige internationale Berufserfahrung verfügen. Drei Mitglieder sind von der Bundesministerin oder vom Bundesminister für Unterricht, Kunst und Kultur, drei von der Bundesministerin oder vom Bundesminister für Wissenschaft und Forschung zu bestellen.
+(2) Der Qualitätssicherungsrat besteht aus sechs auf fünf Jahre bestellten Mitgliedern, die als Expertinnen und Experten aus dem Bereich des nationalen bzw. internationalen Hochschulwesens über die für die Aufgaben des Qualitätssicherungsrates wesentlichen Kenntnisse, insbesondere auch des österreichischen Schulsystems, verfügen. Eine Wiederbestellung ist möglich. Der Rat soll je zur Hälfte aus Frauen und Männern bestehen. Mindestens zwei Mitglieder müssen über eine einschlägige internationale Berufserfahrung verfügen. Drei Mitglieder sind von der Bundesministerin oder vom Bundesminister für Bildung und Frauen, drei von der Bundesministerin oder vom Bundesminister für Wissenschaft, Forschung und Wirtschaft zu bestellen.
 - (3) Die Mitgliedschaft im Qualitätssicherungsrat endet
 - 1. durch Ablauf der Funktionsperiode;
 - 2. durch Verzicht;
 - 3. durch Abberufung;
 - 4. durch Tod.
 (4) Die Bundesministerin oder der Bundesminister kann ein von ihr oder ihm bestelltes Mitglied des Qualitätssicherungsrates wegen einer schweren Pflichtverletzung, einer strafgerichtlichen Verurteilung oder wegen mangelnder gesundheitlicher Eignung mit Bescheid von seiner Funktion abberufen.
-(5) Dem Qualitätssicherungsrat dürfen Mitglieder der Bundesregierung oder einer Landesregierung, Staatssekretärinnen und Staatssekretäre, Mitglieder des Nationalrats, des Bundesrats, der Landtage und leitende Funktionärinnen und Funktionäre einer politischen Partei auf Bundes- oder Landesebene sowie Personen nicht angehören, die eine derartige Funktion in den letzten zwei Jahren ausgeübt haben. Ebenso ausgeschlossen sind Funktionärinnen und Funktionäre der hochschulischen Bildungseinrichtungen (Mitglieder der Universitäts- und Hochschulräte, Mitglieder der Rektorate sowie die Vorsitzenden der Senate oder Studienkommissionen) sowie Mitarbeiterinnen und Mitarbeiter der für hochschulische Bildungseinrichtungen zuständigen Bundesministerien im aktiven Dienststand.
-(6) Die oder der Vorsitzende des Qualitätssicherungsrates sowie deren oder dessen Stellvertreterin oder Stellvertreter werden von den Mitgliedern mit einfacher Mehrheit aus dem Kreis der Mitglieder gewählt. Sollte es zu keiner Einigung kommen, werden diese Positionen von der Bundesministerin oder dem Bundesminister für Unterricht, Kunst und Kultur im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Wissenschaft und Forschung bestellt.
+(5) Dem Qualitätssicherungsrat dürfen Mitglieder der Bundesregierung oder einer Landesregierung, Staatssekretärinnen und Staatssekretäre, Mitglieder des Nationalrats, des Bundesrats, der Landtage und leitende Funktionärinnen und Funktionäre einer politischen Partei auf Bundes- oder Landesebene sowie Personen nicht angehören, die eine derartige Funktion in den letzten zwei Jahren ausgeübt haben. Ebenso ausgeschlossen sind Funktionärinnen und Funktionäre der hochschulischen Bildungseinrichtungen (Mitglieder der Universitäts- und Hochschulräte, Mitglieder der Rektorate sowie die Vorsitzenden der Senate oder Hochschulkollegien) sowie Mitarbeiterinnen und Mitarbeiter der für hochschulische Bildungseinrichtungen zuständigen Bundesministerien im aktiven Dienststand.
+(6) Die oder der Vorsitzende des Qualitätssicherungsrates sowie deren oder dessen Stellvertreterin oder Stellvertreter werden von den Mitgliedern mit einfacher Mehrheit aus dem Kreis der Mitglieder gewählt. Sollte es zu keiner Einigung kommen, werden diese Positionen von der Bundesministerin oder dem Bundesminister für Bildung und Frauen im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft bestellt.
 (7) Die in Abs. 1 genannten Aufgaben sind von den Mitgliedern des Qualitätssicherungsrats laufend wahrzunehmen, wobei Arbeitsteilung sowie die Beauftragung externer Begutachtungen im Sinn des Abs. 1 Z 3 möglich ist. Fällt der in Abs. 1 Z 4 genannte Aufgabenbereich in den Vollzugsbereich eines anderen Bundesministeriums, kann seitens dieses Bundesministeriums eine Expertin oder ein Experte mit beratender Funktion bestellt werden. Der Qualitätssicherungsrat hat mindestens viermal jährlich zu Beschlussfassungen zusammenzutreten. Die Inhalte jeder Sitzung sind in einem Protokoll zusammenzufassen. Die Beschlüsse, Stellungnahmen und Empfehlungen des Qualitätssicherungsrates sind zu veröffentlichen. Die Sitzungen sind nicht öffentlich und die darin besprochenen Themen vertraulich zu behandeln.
-(8) Der Qualitätssicherungsrat trifft seine Entscheidungen im Abstimmungsweg. Eine Entscheidung des Qualitätssicherungsrates kommt nur zustande, wenn mindestens vier Mitglieder für einen Antrag gestimmt haben. Die Entscheidungen des Qualitätssicherungsrates sind der Bundesministerin oder dem Bundesminister für Unterricht, Kunst und Kultur und der Bundesministerin oder dem Bundesminister für Wissenschaft und Forschung zu übermitteln und zu veröffentlichen. Die näheren Bestimmungen zur Geschäftsführung legt der Qualitätssicherungsrat in seiner Geschäftsordnung fest und erstellt eine Mehrjahresplanung, die der Genehmigung der Bundesministerin oder des Bundesministers für Unterricht, Kunst und Kultur und der Bundesministerin oder des Bundesministers für Wissenschaft und Forschung bedürfen. Die Geschäftsordnung ist zu veröffentlichen. Der Qualitätssicherungsrat wird in seiner Geschäftsführung durch eine Geschäftsstelle unterstützt. Der Personal- und Sachaufwand wird vom Bundesministerium für Wissenschaft und Forschung sowie vom Bundesministerium für Unterricht, Kunst und Kultur je zur Hälfte getragen.
+(8) Der Qualitätssicherungsrat trifft seine Entscheidungen im Abstimmungsweg. Eine Entscheidung des Qualitätssicherungsrates kommt nur zustande, wenn mindestens vier Mitglieder für einen Antrag gestimmt haben. Die Entscheidungen des Qualitätssicherungsrates sind der Bundesministerin oder dem Bundesminister für Bildung und Frauen und der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft zu übermitteln und zu veröffentlichen. Die näheren Bestimmungen zur Geschäftsführung legt der Qualitätssicherungsrat in seiner Geschäftsordnung fest und erstellt eine Mehrjahresplanung, die der Genehmigung der Bundesministerin oder des Bundesministers für Bildung und Frauen und der Bundesministerin oder des Bundesministers für Wissenschaft, Forschung und Wirtschaft bedürfen. Die Geschäftsordnung ist zu veröffentlichen. Der Qualitätssicherungsrat wird in seiner Geschäftsführung durch eine Geschäftsstelle unterstützt. Der Personal- und Sachaufwand wird vom Bundesministerium für Wissenschaft, Forschung und Wirtschaft sowie vom Bundesministerium für Bildung und Frauen je zur Hälfte getragen.
 (9) Die Mitglieder des Qualitätssicherungsrates sind in Ausübung ihrer Funktion unabhängig und an keine Weisungen gebunden.
 (10) Der Qualitätssicherungsrat unterliegt der Aufsicht der Bundesministerin oder des Bundesministers. Die Bundesministerin oder der Bundesminister ist berechtigt von ihr oder ihm angeforderte Unterlagen einzusehen.
 
@@ -962,16 +996,16 @@ nach den vor dem Inkrafttreten dieses Bundesgesetzes geltenden Studienrechtsvors
 § 78. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40153457","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
+<!-- {"label":"§ 79","id":"NOR40168249","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **Vollziehung**
 § 79. Mit der Vollziehung dieses Bundesgesetzes ist betraut:
 - 1. hinsichtlich der Hochschule für Agrar- und Umweltpädagogik Wien gemäß § 1 Abs. 1 Z 9 der Bundesminister bzw. die Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft in den Angelegenheiten der Errichtung, Erhaltung und Auflassung einschließlich der Bestellung von Funktionären und der mit der Finanzgebarung an der Hochschule für Agrar- und Umweltpädagogik Wien im Zusammenhang stehenden Bestimmungen,
-- 1a. hinsichtlich des § 74a die Bundesministerin oder der Bundesminister für Unterricht, Kunst und Kultur und die Bundesministerin oder der Bundesminister für Wissenschaft und Forschung;
-- 2. im Übrigen die Bundesministerin bzw. der Bundesminister für Unterricht, Kunst und Kultur.
+- 1a. hinsichtlich des § 74a die Bundesministerin oder der Bundesminister für Bildung und Frauen und die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft;
+- 2. im Übrigen die Bundesministerin bzw. der Bundesminister für Bildung und Frauen.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40153458","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
+<!-- {"label":"§ 80","id":"NOR40168250","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **In-Kraft-Treten**
 § 80. (1) Dieses Bundesgesetz tritt wie folgt in Kraft:
@@ -997,6 +1031,10 @@ nach den vor dem Inkrafttreten dieses Bundesgesetzes geltenden Studienrechtsvors
 - 2. Das Inhaltsverzeichnis hinsichtlich der die §§ 41, 82a und § 82b betreffenden Zeilen, § 5 Abs. 2, § 8 Abs. 7, § 8 Abs. 2 letzter Satz, § 9 Abs. 9, § 30 Abs. 1, § 39 Abs. 2 hinsichtlich des Studienumfanges, § 40 Abs. 3 hinsichtlich der Bachelorstudien, § 41 samt Überschrift, § 42 Abs. 1b, 2 Z 2 und Abs. 4, § 46 Abs. 1a, § 49 hinsichtlich der Bachelorarbeit, § 51 Abs. 1, 2a, 2c und 3, § 59 Abs. 2 Z 3, 5, 6 und 7, § 69 Abs. 1 hinsichtlich Bachelorstudien und Abs. 2 hinsichtlich der Nachfrist, § 82a samt Überschrift sowie § 82b samt Überschrift treten mit 1. Oktober 2013 in Kraft.
 - 3. Das Inhaltsverzeichnis hinsichtlich der die §§ 4, 38 und 65 betreffenden Zeilen, § 1 Abs. 2 Z 2, die Überschrift zu § 4, § 4 Abs. 1 Z 2 und Abs. 2, § 5 Abs. 1 und Abs. 1 Z 2, § 6 Abs. 1 Z 3, § 7 Abs. 1 bis 3, § 8 Abs. 2 mit Ausnahme des letzten Satzes, § 9 Abs. 1, § 32 Abs. 2 Z 1a, § 35 Z 1 und 5, § 38 samt Überschrift, § 39 Abs. 2, § 42 Abs. 1a, § 49, § 52, § 54 Abs. 1, § 55 Abs. 1, § 56 Abs. 1, die Überschrift zu § 57, § 57, § 58 Abs. 1, § 59 Abs. 2, die Überschrift zu § 65, § 65 Abs. 1, § 68 Abs. 1 sowie § 69 Abs. 2 treten hinsichtlich der neu beginnenden Bachelorstudien für die Primarstufe mit 1. Oktober 2015 in Kraft und finden auf Bachelorstudien für die Sekundarstufe im Bereich der Allgemeinbildung und der Berufsbildung ab 1. Oktober 2016 Anwendung. Pädagogische Hochschulen können die Bachelorstudien auch bereits vor den erwähnten Inkrafttretenszeitpunkten anbieten. Mit Ablauf des 30. Septembers 2016 tritt § 38a Abs. 1 außer Kraft, wobei dieser Absatz im Falle eines früheren Angebotes eines achtsemestrigen Bachelorstudiums an einer Pädagogischen Hochschule bereits entsprechend früher nicht mehr zur Anwendung kommt.
 - 4. Das Inhaltsverzeichnis hinsichtlich der die §§ 4, 38, 48a, 57, 65 und 82c betreffenden Zeilen, § 1 Abs. 2 Z 2, § 4 Abs. 1 Z 2 und Abs. 2, § 5 Abs. 1 und Abs. 1 Z 2, § 6 Abs. 1 Z 3, § 7 Abs. 1 bis 3, § 8 Abs. 2 mit Ausnahme des letzten Satzes, § 9 Abs. 1, § 32 Abs. 2 Z 1a, § 35 Z 1a, 5 und 6, § 38 samt Überschrift, § 39 Abs. 2, § 40 Abs. 3, § 42 Abs. 1a, § 48a samt Überschrift, § 49, § 51 Abs. 2b, § 52, § 54 Abs.1, § 55 Abs. 1, § 56 Abs. 1, Überschrift zu § 57, § 57§ 58 Abs. 1, § 59 Abs. 2, § 62 Abs. 2 Z 5, die Überschrift zu § 65, § 65 Abs. 1, § 68 Abs. 1, § 69 Abs. 1 und 2 sowie § 82c samt Überschrift treten hinsichtlich der Masterstudien mit 1. Oktober 2019 in Kraft. Pädagogische Hochschulen können die Masterstudien auch bereits vor dem erwähnten Inkrafttretenszeitpunkt anbieten.
+(9) Die folgenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2015 treten wie folgt in Kraft:
+- 1. das Inhaltsverzeichnis betreffend § 10a, § 10a samt Überschrift, § 11 Abs. 1 und 3, § 12 Abs. 5, 8 und 9, § 13 Abs. 2, 3, 6 und 7, § 14, § 15 Abs. 3, 5 und 6, § 16, § 18 Abs. 1 Z 1 und Abs. 2, § 20 Abs. 1 und 2, § 21 Abs. 1, 2, 7 und 9, § 25 Abs. 2, § 28 Abs. 2 und 3, §§ 29 bis 31, § 36 Abs. 1, § 38a Abs. 1a, § 42 Abs. 2 Z 4, § 43 Abs. 2 Z 2, § 48 Abs. 1, § 51 Abs. 2 Z 2 und Abs. 3, § 53 Abs. 1, § 59 Abs. 2 Z 3 bis 5 und Abs. 3, § 65 Abs. 5a sowie § 69 Abs. 3 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. das Inhaltsverzeichnis betreffend § 57, § 49, § 52, § 57 samt Überschrift sowie § 59 Abs. 2 Z 6 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2013 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 3. das Inhaltsverzeichnis betreffend die §§ 17 und 19 sowie die §§ 17 und 19 samt Überschriften treten mit 1. Oktober 2015 in Kraft.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40075852","since":"2007-10-01"} -->
