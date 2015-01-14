@@ -13,36 +13,39 @@ language_status: "official"
 # Künstler-Sozialversicherungsfondsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40097132","since":"2008-01-01","amended_by":"BGBl. I Nr. 55/2008"} -->
+<!-- {"label":"§ 1","id":"NOR40168047","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
 
 **1. Abschnitt**
 **Allgemeines**
 **Geltungsbereich**
-§ 1. Dieses Bundesgesetz regelt die Leistung von Zuschüssen zu den Beiträgen zur gesetzlichen Sozialversicherung der im Inland pflichtversicherten selbstständig erwerbstätigen Künstlerinnen/Künstler.
+§ 1. Dieses Bundesgesetz regelt die Leistung von Zuschüssen zu den Beiträgen zur gesetzlichen Sozialversicherung der im Inland pflichtversicherten selbstständig erwerbstätigen Künstlerinnen/Künstler und von sonstigen Beihilfen an Künstlerinnen/Künstler.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40097134","since":"2008-04-10","amended_by":"BGBl. I Nr. 55/2008"} -->
+<!-- {"label":"§ 2","id":"NOR40168048","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
 
 **Begriffsbestimmungen**
-§ 2. (1) Künstlerin/Künstler im Sinne dieses Bundesgesetzes ist, wer in den Bereichen der bildenden Kunst, der darstellenden Kunst, der Musik, der Literatur, der Filmkunst oder in einer der zeitgenössischen Ausformungen der Bereiche der Kunst auf Grund ihrer/seiner künstlerischen Befähigung im Rahmen einer künstlerischen Tätigkeit Werke der Kunst schafft.
-(2) Wer eine künstlerische Hochschulausbildung erfolgreich absolviert hat, weist jedenfalls die künstlerische Befähigung für die Ausübung der von der Hochschulausbildung umfassten künstlerischen
-Tätigkeiten auf.
+§ 2. (1) Künstlerin/Künstler im Sinne dieses Bundesgesetzes ist, wer in den Bereichen der bildenden Kunst, der darstellenden Kunst, der Musik, der Literatur, der Filmkunst oder in einer der zeitgenössischen Ausformungen der Bereiche der Kunst im Rahmen einer künstlerischen Tätigkeit Werke der Kunst schafft.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 15/2015)
 (3) Einkünfte im Sinne dieses Gesetzes sind die in- und ausländischen Einkünfte gemäß § 2 Abs. 3 des Einkommensteuergesetzes – EStG 1988, BGBl. Nr. 400.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40097138","since":"2008-04-10","amended_by":"BGBl. I Nr. 55/2008"} -->
+<!-- {"label":"§ 3","id":"NOR40168049","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
 
 **2. Abschnitt**
 **Künstler-Sozialversicherungsfonds**
 **Errichtung**
-§ 3. (1) Zur Entlastung von selbstständigen Künstlerinnen/Künstlern bei der Beitragsleistung zur gesetzlichen Sozialversicherung wird ein Fonds eingerichtet.
-(2) Der Fonds führt die Bezeichnung “Künstler-Sozialversicherungsfonds”, besitzt eigene Rechtspersönlichkeit und hat seinen Sitz in Wien. Das Geschäftsjahr des Fonds ist das Kalenderjahr. Auf die Bediensteten des Fonds findet das Angestelltengesetz Anwendung.
+§ 3. (1) Zur Entlastung von selbstständigen Künstlerinnen/Künstlern bei der Beitragsleistung zur gesetzlichen Sozialversicherung und zur sonstigen sozialen Unterstützung von Künstlerinnen/Künstlern wird ein Fonds eingerichtet.
+(2) Der Fonds führt die Bezeichnung „Künstler-Sozialversicherungsfonds“, besitzt eigene Rechtspersönlichkeit und hat seinen Sitz in Wien. Das Geschäftsjahr des Fonds ist das Kalenderjahr. Auf die Bediensteten des Fonds findet das Angestelltengesetz Anwendung.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40122580","since":"2011-01-01","amended_by":"BGBl. I Nr. 92/2010"} -->
+<!-- {"label":"§ 4","id":"NOR40168050","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
 
 **Aufgaben**
-§ 4. Aufgaben des Fonds sind die Leistung von Zuschüssen zu den von den Künstlerinnen/Künstlern zu leistenden Beiträgen zur Pflichtversicherung gemäß § 2 Abs. 1 Z 4 und § 273 Abs. 6 des Gewerblichen Sozialversicherungsgesetzes - GSVG, BGBl. Nr. 560/1978, § 8 Abs. 1 Z 3 lit. a und § 572 Abs. 4 in Verbindung mit § 581 Abs. 1a des Allgemeinen Sozialversicherungsgesetzes – ASVG, BGBl. Nr. 189/1955, sowie die Aufbringung der Mittel hiefür und die Entgegennahme der Meldung des Ruhens und der Wiederaufnahme der selbständigen künstlerischen Erwerbstätigkeit gemäß § 22a.
+§ 4. Aufgaben des Fonds sind
+- 1. die Leistung von Zuschüssen zu den von den Künstlerinnen/Künstlern zu leistenden Beiträgen zur Pflichtversicherung gemäß § 2 Abs. 1 Z 4 und § 273 Abs. 6 des Gewerblichen Sozialversicherungsgesetzes – GSVG, BGBl. Nr. 560/1978, § 8 Abs. 1 Z 3 lit. a und § 572 Abs. 4 in Verbindung mit § 581 Abs. 1a des Allgemeinen Sozialversicherungsgesetzes – ASVG, BGBl. Nr. 189/1955;
+- 2. die Entgegennahme der Meldung des Ruhens und der Wiederaufnahme der selbständigen künstlerischen Erwerbstätigkeit gemäß § 22a;
+- 3. die Gewährung von Beihilfen an Künstlerinnen/Künstler gemäß § 25c;
+- 4. die Aufbringung der Mittel für die Aufgaben des Fonds.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40014216","since":"2001-01-01"} -->
@@ -66,50 +69,50 @@ Tätigkeiten auf.
 - 3. die Künstlerkommission (§ 11).
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40097142","since":"2008-04-10","amended_by":"BGBl. I Nr. 55/2008"} -->
+<!-- {"label":"§ 7","id":"NOR40168051","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
 
 **Kuratorium**
 § 7. (1) Das Kuratorium besteht aus neun Mitgliedern. Die Mitglieder
 werden wie folgt bestellt:
-- 1. drei Mitglieder durch die Bundesministerin/den Bundesminister für Unterricht, Kunst und Kultur,
+- 1. drei Mitglieder durch den Bundeskanzler,
 - 2. ein Mitglied durch die Bundesministerin/den Bundesminister für Soziales und Konsumentenschutz,
 - 3. ein Mitglied durch den Bundesminister für Finanzen,
 - 4. ein Mitglied durch die Sozialversicherungsanstalt der gewerblichen Wirtschaft,
 - 5. ein Mitglied durch die Wirtschaftskammer Österreich und
 - 6. zwei Mitglieder durch den Österreichischen Gewerkschaftsbund.
-(2) Den Vorsitzenden und den Stellvertreter des Vorsitzenden des Kuratoriums bestellt die Bundesministerin/der Bundesminister für Unterricht, Kunst und Kultur aus dem Kreis der Mitglieder gemäß Abs. 1 Z 1.
+(2) Den Vorsitzenden und den Stellvertreter des Vorsitzenden des Kuratoriums bestellt der Bundeskanzler aus dem Kreis der Mitglieder gemäß Abs. 1 Z 1.
 (3) Die Mitglieder werden auf die Funktionsdauer von fünf Jahren bestellt. Die Funktionsperiode beginnt mit dem ersten Zusammentreten der Mitglieder des neu bestellten Kuratoriums. Scheidet ein Mitglied vorzeitig aus, ist das Kuratorium durch Neubestellungen zu ergänzen. Nach Ablauf der Funktionsperiode hat das Kuratorium die Geschäfte so lange weiterzuführen, bis das neu bestellte Kuratorium zusammentritt.
 (4) Ein Mitglied kann vor Ablauf der Funktionsperiode vom bestellenden Organ von seiner Funktion abberufen werden, wenn das Mitglied
 - 1. dies beantragt;
 - 2. sich der Vernachlässigung seiner Pflichten schuldig macht;
 - 3. wegen schwerer körperlicher oder geistiger Gebrechen zu einer ordentlichen Funktionsausübung unfähig ist.
-(5) Das Kuratorium gibt sich eine Geschäftsordnung, die der Genehmigung der Bundesministerin/des Bundesministers für Unterricht, Kunst und Kultur bedarf.
-(6) Die Mitglieder des Kuratoriums haben Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Vergütung, die durch die Bundesministerin/den Bundesminister für Unterricht, Kunst und Kultur festzulegen ist.
+(5) Das Kuratorium gibt sich eine Geschäftsordnung, die der Genehmigung des Bundeskanzlers bedarf.
+(6) Die Mitglieder des Kuratoriums haben Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Vergütung, die durch den Bundeskanzler festzulegen ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40097146","since":"2008-04-10","amended_by":"BGBl. I Nr. 55/2008"} -->
+<!-- {"label":"§ 8","id":"NOR40168052","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
 
 **Aufgaben des Kuratoriums**
-§ 8. (1) Das Kuratorium hat den Geschäftsführer des Fonds in seiner wirtschaftlichen Gestion zu überwachen. Die Mitglieder des Kuratoriums sind dem Fonds gegenüber verpflichtet, bei ihrer Tätigkeit die Sorgfalt eines ordentlichen Geschäftsmannes anzuwenden. Die Zuständigkeit der Kurien und die Aufsichtsbefugnisse der Bundesministerin/des Bundesministers für Unterricht, Kunst und Kultur bleiben unberührt.
-(2) Das Kuratorium hat die Bundesministerin/den Bundesminister für Unterricht, Kunst und Kultur zu informieren, wenn es das Wohl des Fonds erfordert.
+§ 8. (1) Das Kuratorium hat den Geschäftsführer des Fonds in seiner wirtschaftlichen Gestion zu überwachen. Die Mitglieder des Kuratoriums sind dem Fonds gegenüber verpflichtet, bei ihrer Tätigkeit die Sorgfalt eines ordentlichen Geschäftsmannes anzuwenden. Die Zuständigkeit der Kurien und die Aufsichtsbefugnisse des Bundeskanzlers bleiben unberührt.
+(2) Das Kuratorium hat den Bundeskanzler zu informieren, wenn es das Wohl des Fonds erfordert.
 (3) Das Kuratorium kann vom Geschäftsführer jederzeit einen Bericht über die Angelegenheiten des Fonds verlangen. Auch ein einzelnes Mitglied kann einen Bericht, jedoch nur an das Kuratorium als solches, verlangen; lehnt der Geschäftsführer die Berichterstattung ab, so kann der Bericht nur dann verlangt werden, wenn insgesamt vier Kuratoriumsmitglieder das Verlangen unterstützen. Der Vorsitzende des Kuratoriums kann einen Bericht auch ohne Unterstützung eines anderen Mitglieds verlangen.
 (4) Das Kuratorium kann die Bücher und Schriften des Fonds, soweit sie nicht dem Datenschutz unterliegen, sowie die Vermögensgegenstände, namentlich die Fondskasse und die Bestände an Wertpapieren, einsehen und prüfen. Das Kuratorium kann damit auch einzelne Mitglieder oder für bestimmte Aufgaben besondere Sachverständige beauftragen.
 (5) Dem Kuratorium obliegen insbesondere folgende Aufgaben:
-- 1. Erstattung von Vorschlägen an die Bundesministerin/den Bundesminister für Unterricht, Kunst und Kultur zur Bestellung des Geschäftsführers;
+- 1. Erstattung von Vorschlägen an den Bundeskanzler zur Bestellung des Geschäftsführers;
 - 2. Abschluss des Anstellungsvertrages mit dem Geschäftsführer;
 - 3. Entlastung des Geschäftsführers;
-- 4. Beschlussfassung über das Jahresbudget für das nächstfolgende Kalenderjahr und Vorlage an die Bundesministerin/den Bundesminister für Unterricht, Kunst und Kultur bis Ende August des laufenden Jahres;
-- 5. Prüfung des Jahresabschlusses und des Lageberichtes des Fonds und Berichterstattung darüber an die Bundesministerin/den Bundesminister für Unterricht, Kunst und Kultur;
+- 4. Beschlussfassung über das Jahresbudget für das nächstfolgende Kalenderjahr und Vorlage an den Bundeskanzler bis Ende August des laufenden Jahres;
+- 5. Prüfung des Jahresabschlusses und des Lageberichtes des Fonds und Berichterstattung darüber an den Bundeskanzler;
 - 6. Entgegennahme von Berichten über die Gestion und die innerbetriebliche Budgetkontrolle des Fonds;
 - 7. Erlassung einer Geschäftsordnung für den Geschäftsführer des Fonds;
 - 8. Erlassung und Änderungen der Geschäftsordnungen für die Kurien (§ 11) nach deren Anhörung;
 - 9. Genehmigung des Abschlusses von unbefristeten Dienstverträgen und von Rechtsgeschäften, die eine dauernde oder mehrjährige finanzielle Belastung des Fonds zum Gegenstand haben, sowie der Veranlagung des Fondsvermögens;
 - 10. Beschlussfassung über
-  - a) die Antragstellung an die Bundesministerin/den Bundesminister für Unterricht, Kunst und Kultur zur Abberufung des Geschäftsführers mit Zweidrittelmehrheit;
-  - b) Beschlussfassung über die Antragstellung an die Bundesministerin/den Bundesminister für Unterricht, Kunst und Kultur auf Genehmigung der Geschäftsordnung des Kuratoriums;
-  - c) die Erstattung von Vorschlägen an die Bundesministerin/den Bundesminister für Unterricht, Kunst und Kultur zur Anpassung des Beitragszuschusses gemäß § 18 Abs. 2 bis spätestens Ende August des laufenden Kalenderjahres.
-(6) Im Bericht des Kuratoriums gemäß Abs. 5 Z 5 an die Bundesministerin/den Bundesminister für Unterricht, Kunst und Kultur ist mitzuteilen, in welcher Art und in welchem Umfang es die Geschäftsführung des Fonds während des Geschäftsjahres geprüft hat und ob diese Prüfungen nach ihrem abschließenden Ergebnis zu wesentlichen Beanstandungen Anlass gegeben haben.
-(7) Das Kuratorium hat der Bundesministerin/dem Bundesminister für Unterricht, Kunst und Kultur unverzüglich über eine notwendige Anpassung des Beitragszuschusses gemäß § 18 zu berichten, wenn dies für eine ausgeglichene Gebarung des Fonds erforderlich ist.
+  - a) die Antragstellung an den Bundeskanzler zur Abberufung des Geschäftsführers mit Zweidrittelmehrheit;
+  - b) Beschlussfassung über die Antragstellung an den Bundeskanzler auf Genehmigung der Geschäftsordnung des Kuratoriums;
+  - c) die Erstattung von Vorschlägen an den Bundeskanzler zur Anpassung des Beitragszuschusses gemäß § 18 Abs. 2 bis spätestens Ende August des laufenden Kalenderjahres.
+(6) Im Bericht des Kuratoriums gemäß Abs. 5 Z 5 an den Bundeskanzler ist mitzuteilen, in welcher Art und in welchem Umfang es die Geschäftsführung des Fonds während des Geschäftsjahres geprüft hat und ob diese Prüfungen nach ihrem abschließenden Ergebnis zu wesentlichen Beanstandungen Anlass gegeben haben.
+(7) Das Kuratorium hat den Bundeskanzler unverzüglich über eine notwendige Anpassung des Beitragszuschusses gemäß § 18 zu berichten, wenn dies für eine ausgeglichene Gebarung des Fonds erforderlich ist.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40097147","since":"2008-04-10","amended_by":"BGBl. I Nr. 55/2008"} -->
@@ -125,18 +128,18 @@ werden wie folgt bestellt:
 (8) Beschlüsse werden mit einfacher Mehrheit der abgegebenen Stimmen gefasst. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40097150","since":"2008-04-10","amended_by":"BGBl. I Nr. 55/2008"} -->
+<!-- {"label":"§ 10","id":"NOR40168053","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
 
 **Geschäftsführer**
-§ 10. (1) Der Geschäftsführer des Fonds wird von der Bundesministerin/vom Bundesminister für Unterricht, Kunst und Kultur auf Vorschlag des Kuratoriums auf die Dauer von fünf Jahren bestellt. Bei der Bestellung und beim Abschluss des Anstellungsvertrages sind das Stellenbesetzungsgesetz, BGBl. I Nr. 26/1998, und die hiezu ergangenen Vertragsschablonen der Bundesregierung anzuwenden.
-(2) Die Bestellung zum Geschäftsführer kann unbeschadet der Entschädigungsansprüche aus bestehenden Verträgen auf Vorschlag des Kuratoriums durch die Bundesministerin/den Bundesminister für Unterricht, Kunst und Kultur aus wichtigen Gründen jederzeit widerrufen werden.
+§ 10. (1) Der Geschäftsführer des Fonds wird vom Bundeskanzler auf Vorschlag des Kuratoriums auf die Dauer von fünf Jahren bestellt. Bei der Bestellung und beim Abschluss des Anstellungsvertrages sind das Stellenbesetzungsgesetz, BGBl. I Nr. 26/1998, und die hiezu ergangenen Vertragsschablonen der Bundesregierung anzuwenden.
+(2) Die Bestellung zum Geschäftsführer kann unbeschadet der Entschädigungsansprüche aus bestehenden Verträgen auf Vorschlag des Kuratoriums durch den Bundeskanzler aus wichtigen Gründen jederzeit widerrufen werden.
 (3) Der Geschäftsführer kann unbeschadet der Entschädigungsansprüche des Fonds aus bestehenden Verträgen seinen Rücktritt gegenüber dem Vorsitzenden des Kuratoriums erklären. Liegt ein wichtiger Grund hiefür vor, kann der Rücktritt mit sofortiger Wirkung erklärt werden.
 (4) Dem Geschäftsführer obliegt außer den ihm nach anderen Bestimmungen dieses Bundesgesetzes übertragenen Aufgaben die Leitung des Fonds. Dabei hat er die Sorgfaltspflichten eines ordentlichen Geschäftsmannes anzuwenden und die kaufmännischen Grundsätze zu beachten. Er vertritt den Fonds nach außen.
 (5) Der Geschäftsführer hat bis Ende Juni des laufenden Kalenderjahres das Jahresbudget für das folgende Kalenderjahr sowie den Jahresbericht und den Jahresabschluss über das vorangegangene Kalenderjahr dem Kuratorium vorzulegen.
 (6) Weiters hat der Geschäftsführer dem Kuratorium regelmäßig, mindestens vierteljährlich, über den Gang der Geschäfte und die Lage des Fonds im Vergleich zur Vorschaurechnung unter Berücksichtigung der künftigen Entwicklung zu berichten (Quartalsbericht). Bei wichtigem Anlass ist dem Vorsitzenden des Kuratoriums unverzüglich zu berichten; ferner ist über Umstände, die für die Liquidität des Fonds von erheblicher Bedeutung sind, dem Kuratorium unverzüglich zu berichten (Sonderbericht).
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40097154","since":"2008-04-10","amended_by":"BGBl. I Nr. 55/2008"} -->
+<!-- {"label":"§ 11","id":"NOR40168054","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
 
 **Künstlerkommission**
 § 11. (1) Die Künstlerkommission besteht aus Kurien, welche die Aufgaben der Künstlerkommission im Rahmen ihrer jeweiligen Zuständigkeit wahrnehmen. Es besteht eine Kurie für Literatur, eine Kurie für Musik, eine Kurie für bildende Kunst, eine Kurie für darstellende Kunst, eine Kurie für Filmkunst, eine allgemeine Kurie für die zeitgenössischen Ausformungen der Bereiche der Kunst sowie je eine Berufungskurie.
@@ -144,8 +147,8 @@ werden wie folgt bestellt:
 - 1. einem Vorsitzenden;
 - 2. einem Stellvertreter des Vorsitzenden;
 - 3. fünf weiteren Mitgliedern.
-(3) Die Vorsitzenden und Stellvertreter werden von der Bundesministerin/vom Bundesminister für Unterricht, Kunst und Kultur aus dem Kreise rechts- und/oder fachkundiger Bediensteter des Bundesministeriums für Unterricht, Kunst und Kultur bestellt.
-(4) Von den Mitgliedern gemäß Abs. 2 Z 3 wird je ein Mitglied von den durch Verordnung der Bundesministerin/des Bundesministers für Unterricht, Kunst und Kultur bestimmten repräsentativen Künstlervertretungen und Verwertungsgesellschaften entsendet. Für jedes dieser Mitglieder ist ein Ersatzmitglied namhaft zu machen, das bei Verhinderung des Mitgliedes dieses in den Sitzungen der Kurie vertritt. Die Mitglieder (Ersatzmitglieder) müssen die für die Erstellung der Gutachten einschlägigen Fachkenntnisse aufweisen. Macht eine Künstlervertretung oder Verwertungsgesellschaft von ihrem Entsenderecht nicht binnen einem Monat nach Aufforderung durch den Geschäftsführer Gebrauch, so kann der Geschäftsführer für die betreffende Funktionsperiode der Kurie die entsprechende Bestellung vornehmen.
+(3) Die Vorsitzenden und Stellvertreter werden vom Bundeskanzler aus dem Kreise rechts- und/oder fachkundiger Bediensteter des Bundeskanzleramtes bestellt.
+(4) Von den Mitgliedern gemäß Abs. 2 Z 3 wird je ein Mitglied von den durch Verordnung des Bundeskanzlers bestimmten repräsentativen Künstlervertretungen und Verwertungsgesellschaften entsendet. Für jedes dieser Mitglieder ist ein Ersatzmitglied namhaft zu machen, das bei Verhinderung des Mitgliedes dieses in den Sitzungen der Kurie vertritt. Die Mitglieder (Ersatzmitglieder) müssen die für die Erstellung der Gutachten einschlägigen Fachkenntnisse aufweisen. Macht eine Künstlervertretung oder Verwertungsgesellschaft von ihrem Entsenderecht nicht binnen einem Monat nach Aufforderung durch den Geschäftsführer Gebrauch, so kann der Geschäftsführer für die betreffende Funktionsperiode der Kurie die entsprechende Bestellung vornehmen.
 (5) Die Mitglieder und Ersatzmitglieder üben ihre Funktion gewissenhaft, unparteiisch und uneigennützig aus. Sie verpflichten sich dazu, bevor sie erstmalig ihre Funktion ausüben, in einer schriftlichen Erklärung, die vom Vorsitzenden und vom Mitglied (Ersatzmitglied) zu unterfertigen ist.
 (6) Die jeweilige Kurie hat in ihrem Zuständigkeitsbereich auf Verlangen des Geschäftsführers des Fonds Gutachten über das Vorliegen der Voraussetzungen gemäß § 2 Abs. 1 zu erstatten.
 (7) Eine Kurie ist beschlussfähig, wenn alle Mitglieder unter Bekanntgabe der Tagesordnung spätestens zwei Wochen vor dem Sitzungstermin eingeladen wurden und mindestens die Hälfte der gemäß Abs. 2 Z 3 entsandten Mitglieder und die/der Vorsitzende oder ihr (e)/sein(e) Stellvertreter/in anwesend sind. Die/der Vorsitzende leitet die Sitzung. Die Kurie fasst ihre Beschlüsse mit einfacher Mehrheit. Die/der Vorsitzende und ihr(e)/sein(e) Stellvertreter/in haben kein Stimmrecht. Eine Stimmenthaltung ist unzulässig. Bei Stimmengleichheit sind die für den/die Antragsteller/in günstigeren Stimmen ausschlaggebend.
@@ -153,15 +156,15 @@ werden wie folgt bestellt:
 (9) § 7 Abs. 3, 4 und 6 sind auf die Kurien anzuwenden. Innerhalb von zwei Wochen nach Einlangen einer Aufforderung des Geschäftsführers des Fonds zur Abgabe eines Gutachtens hat der Vorsitzende der betreffenden Kurie diese zu diesem Zweck einzuberufen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40097157","since":"2008-04-10","amended_by":"BGBl. I Nr. 55/2008"} -->
+<!-- {"label":"§ 12","id":"NOR40168055","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
 
 **Verschwiegenheitspflicht**
 § 12. (1) Der Geschäftsführer, die Mitglieder des Kuratoriums und der Kurien sowie die Mitarbeiter des Fonds sind über alle ihnen in Ausübung ihrer Tätigkeit bekannt gewordenen Tatsachen, deren Geheimhaltung im Interesse des Fonds oder der Antragsteller oder der Bezieher von Zuschüssen gelegen ist oder die ihnen ausdrücklich als vertraulich bezeichnet worden sind, gegenüber jedermann, dem sie über solche Tatsachen nicht eine Mitteilung zu machen haben, zur Verschwiegenheit verpflichtet.
-(2) Eine Ausnahme von der Verschwiegenheitsverpflichtung tritt nur insoweit ein, als eine Entbindung von dieser Verpflichtung erfolgt ist. Die Entbindung der Mitglieder der Kurien und der Bediensteten des Fonds erfolgt durch den Geschäftsführer; die Entbindung des Geschäftsführers und der Mitglieder des Kuratoriums erfolgt durch die Bundesministerin/den Bundesminister für Unterricht, Kunst und Kultur.
+(2) Eine Ausnahme von der Verschwiegenheitsverpflichtung tritt nur insoweit ein, als eine Entbindung von dieser Verpflichtung erfolgt ist. Die Entbindung der Mitglieder der Kurien und der Bediensteten des Fonds erfolgt durch den Geschäftsführer; die Entbindung des Geschäftsführers und der Mitglieder des Kuratoriums erfolgt durch den Bundeskanzler.
 (3) Die Verschwiegenheitspflicht besteht für den Geschäftsführer auch nach Ende seines Anstellungsvertrages, für Bedienstete des Fonds nach Ende des Dienstverhältnisses und für Mitglieder eines Organs nach Ausscheiden aus der Organfunktion.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40097158","since":"2008-04-10","amended_by":"BGBl. I Nr. 55/2008"} -->
+<!-- {"label":"§ 13","id":"NOR40168056","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
 
 **Elektronische Datenverarbeitung, Datenübermittlungen**
 § 13. (1) Der Fonds darf zum Zwecke der Wahrnehmung der Aufgaben nach diesem Gesetz personenbezogen folgende Daten der Zuschusswerber und -berechtigten automationsunterstützt verarbeiten:
@@ -169,14 +172,15 @@ werden wie folgt bestellt:
 - 2. die Ausbildungsdaten,
 - 3. die Sozialversicherungsdaten,
 - 4. die Daten über die Einkünfte und Einnahmen,
-- 5. die Daten der beruflichen Tätigkeit und
-- 6. Angaben über den Anspruch auf Zuschuss nach diesem Gesetz.
+- 5. die Daten der beruflichen Tätigkeit,
+- 6. Angaben über den Anspruch auf Zuschuss nach diesem Gesetz und
+- 7. Angaben über Sorge- und Unterhaltspflichten, Vermögensverhältnisse und Aufwendungen.
 (2) Der Fonds hat im Zusammenhang mit der Auszahlung der Zuschüsse der Sozialversicherungsanstalt der gewerblichen Wirtschaft die Daten gemäß Abs. 1 Z 1 und Z 6 sowie die Sozialversicherungsnummer des Zuschussberechtigten zu übermitteln.
 (3) Nach Bekanntgabe der Personalien der Zuschusswerber und -berechtigten durch den Fonds hat die Sozialversicherungsanstalt der gewerblichen Wirtschaft dem Fonds zum Zwecke der Feststellung des Bestehens eines Anspruches auf Zuschuss die Daten gemäß Abs. 1 Z 3 zu übermitteln.
 (4) Nach Bekanntgabe der Personalien der Zuschusswerber und -berechtigten und der Sozialversicherungsnummer durch den Fonds haben die Abgabenbehörden des Bundes zum Zwecke der Feststellung des Bestehens eines Anspruches auf Zuschuss die Daten gemäß Abs. 1 Z 4 zu übermitteln.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40014225","since":"2001-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40168057","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
 
 **Abgabenbefreiung**
 § 14. (1) Der Fonds ist abgabenrechtlich wie eine Körperschaft öffentlichen Rechts zu behandeln.
@@ -184,31 +188,32 @@ werden wie folgt bestellt:
 - 1. unentgeltliche Zuwendungen an den Fonds von der Erbschafts- und Schenkungssteuer,
 - 2. die zur Durchführung der Aufgaben des Fonds erforderlichen Rechtsgeschäfte von den Rechtsgebühren,
 - 3. Eingaben an den Fonds von den Stempelgebühren.
-(3) Die Beitragszuschüsse sind von der Einkommensteuer befreit.
+(3) Die Beitragszuschüsse und sonstigen Leistungen des Fonds nach diesem Bundesgesetz sind von der Einkommensteuer befreit.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40097159","since":"2008-04-10","amended_by":"BGBl. I Nr. 55/2008"} -->
+<!-- {"label":"§ 15","id":"NOR40168058","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
 
 **Aufsicht**
-§ 15. (1) Der Fonds unterliegt der Aufsicht der Bundesministerin/des Bundesministers für Unterricht, Kunst und Kultur.
+§ 15. (1) Der Fonds unterliegt der Aufsicht des Bundeskanzlers.
 (2) Die Aufsicht erstreckt sich auf
 - 1. die Einhaltung der Gesetze und Verordnungen;
 - 2. die Erfüllung der dem Fonds obliegenden Aufgaben und
 - 3. die Gebarung des Fonds.
-(3) Im Rahmen der Aufsicht obliegt der Bundesministerin/dem Bundesminister für Unterricht, Kunst und Kultur:
+(3) Im Rahmen der Aufsicht obliegt dem Bundeskanzler:
 - 1. die Genehmigung der Geschäftsordnung des Kuratoriums;
 - 2. die Genehmigung des Jahresbudgets;
 - 3. die Feststellung des Jahresabschlusses;
-- 4. die Entlastung des Kuratoriums.
-(4) Die Bundesministerin/der Bundesminister für Unterricht, Kunst und Kultur ist berechtigt, sich über alle Angelegenheiten des Fonds zu informieren. Die Organe des Fonds sind verpflichtet, der Bundesministerin/dem Bundesminister für Unterricht, Kunst und Kultur Auskünfte über alle Angelegenheiten des Fonds zu erteilen, Geschäftsstücke und Unterlagen über die von ihr/ihm bezeichneten Gegenstände vorzulegen, von ihr/ihm angeordnete Erhebungen anzustellen und Überprüfungen an Ort und Stelle vornehmen zu lassen. Die Protokolle über die Sitzungen des Kuratoriums sind der Bundesministerin/dem Bundesminister für Unterricht, Kunst und Kultur unverzüglich vorzulegen.
-(5) Vor Genehmigung der Geschäftsordnung des Kuratoriums und des Jahresbudgets hat die Bundesministerin/der Bundesminister für Unterricht, Kunst und Kultur das Einvernehmen mit dem Bundesminister für Finanzen herzustellen.
+- 4. die Entlastung des Kuratoriums;
+- 5. die Genehmigung der Richtlinien zur Gewährung von Beihilfen an Künstlerinnen/Künstler in besonders berücksichtigungswürdigen Notfällen gemäß § 25b.
+(4) Der Bundeskanzler ist berechtigt, sich über alle Angelegenheiten des Fonds zu informieren. Die Organe des Fonds sind verpflichtet, dem Bundeskanzler Auskünfte über alle Angelegenheiten des Fonds zu erteilen, Geschäftsstücke und Unterlagen über die von ihr/ihm bezeichneten Gegenstände vorzulegen, von ihm angeordnete Erhebungen anzustellen und Überprüfungen an Ort und Stelle vornehmen zu lassen. Die Protokolle über die Sitzungen des Kuratoriums sind dem Bundeskanzler unverzüglich vorzulegen.
+(5) Vor Genehmigung der Geschäftsordnung des Kuratoriums und des Jahresbudgets hat der Bundeskanzler das Einvernehmen mit dem Bundesminister für Finanzen herzustellen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40097160","since":"2008-01-01","amended_by":"BGBl. I Nr. 55/2008"} -->
+<!-- {"label":"§ 16","id":"NOR40168059","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
 
 **3. Abschnitt**
-**Leistungen des Fonds**
-**Beitragszuschüsse**
+**Beitragszuschüsse des Fonds**
+**Zuschüsse zu Beiträgen in die gesetzliche Sozialversicherung**
 § 16. (1) Der Fonds leistet Zuschüsse (Beitragszuschüsse) zu den von den Künstlerinnen/den Künstlern zu leistenden Beiträgen zur Pensionsversicherung und Krankenversicherung gemäß § 2 Abs. 1 Z 4 GSVG, zur Unfallversicherung gemäß § 8 Abs. 1 Z 3 lit. a ASVG und zur Kranken- und Unfallversicherung gemäß § 273 Abs. 6 GSVG und § 572 Abs. 4 in Verbindung mit § 581 Abs. 1a ASVG.
 (2) Solange die Beiträge auf der Basis einer vorläufigen Beitragsgrundlage gemäß § 25a GSVG entrichtet werden, leistet der Fonds vorläufige Beitragszuschüsse.
 
@@ -235,28 +240,26 @@ ASVG.
 (9) Wird die selbständige künstlerische Tätigkeit während des Kalenderjahres begonnen oder beendet, reduziert sich die Untergrenze der Einkünfte (Einnahmen) entsprechend.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40097164","since":"2008-04-10","amended_by":"BGBl. I Nr. 55/2008"} -->
+<!-- {"label":"§ 18","id":"NOR40168061","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
 
 **Höhe des Beitragszuschusses**
-§ 18. (1) Der Beitragszuschuss beträgt 1 026 Euro jährlich.
-(Anm.:
-Ab 1.1.2009 beträgt der Beitragszuschuss 1.230,-- jährlich, vgl. BGBl. II Nr. 488/2008.
-Ab 1.1.2010 beträgt der Beitragszuschuss 1.350,-- jährlich, vgl. BGBl. II Nr. 473/2009.
-Ab 1.1.2012 beträgt der Beitragszuschuss 1.560,-- jährlich, vgl. BGBl. II Nr. 448/2011.)
-(2) Die Bundesministerin/der Bundesminister für Unterricht, Kunst und Kultur hat durch Verordnung den Betrag gemäß Abs. 1 mit Wirksamkeit des jeweils nächstfolgenden Kalenderjahres anzupassen, soweit dies für eine ausgeglichene Bilanzierung des Fonds erforderlich oder möglich ist.
+§ 18. (1) Der Beitragszuschuss beträgt 1 722 Euro jährlich.
+(2) Der Bundeskanzler hat durch Verordnung den Betrag gemäß Abs. 1 mit Wirksamkeit des jeweils nächstfolgenden Kalenderjahres anzupassen, soweit dies für eine ausgeglichene Bilanzierung des Fonds erforderlich oder möglich ist.
 (3) Besteht ein Anspruch auf Beitragszuschuss nicht während eines vollen Kalenderjahres, so gebührt der Betrag gemäß Abs. 1 und 2 nur in aliquoter Höhe.
-(4) Der Beitragszuschuss gebührt unter Beachtung der Bestimmungen gemäß Abs. 1 bis 3 maximal nur in der Höhe, in der die Künstlerin/der Künstler auf Grund ihrer/seiner Tätigkeit gemäß § 2 Abs. 1 wie folgt Beiträge zur Pflichtversicherung zu leisten hat:
+(4) Der Beitragszuschuss gebührt unter Beachtung der Bestimmungen gemäß Abs. 1 bis 3 maximal nur in der Höhe, in der die Künstlerin/der Künstler wie folgt Beiträge zur Pflichtversicherung zu leisten hat:
 - 1. zur Pensionsversicherung,
 - 2. zur Krankenversicherung, soweit der Zuschuss für Beiträge gemäß Z 1 nicht ausgeschöpft wurde und
 - 3. zur Unfallversicherung, soweit der Zuschuss für Beiträge gemäß Z 1 und 2 nicht ausgeschöpft wurde.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40097165","since":"2008-04-10","amended_by":"BGBl. I Nr. 55/2008"} -->
+<!-- {"label":"§ 19","id":"NOR40168062","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
 
 **Entstehen und Ende des Anspruches auf Beitragszuschuss**
 § 19. (1) Der Anspruch auf Beitragszuschuss besteht bei Vorliegen der Voraussetzungen auch für in der Vergangenheit liegende Zeiträume, die in den vier, dem Kalenderjahr der Antragstellung gemäß § 17 Abs. 1 Z 1 vorangegangenen Kalenderjahren, liegen. Dies gilt jedoch nicht für vor dem 1. Jänner 2001 liegende Zeiträume.
 (2) Wird das Bestehen der Pflichtversicherung in der gesetzlichen Pensionsversicherung nach dem GSVG für in der Vergangenheit liegende Zeiträume festgestellt, so besteht bei Vorliegen der Voraussetzungen auch für diese Zeiträume ein Anspruch auf Beitragszuschuss. Voraussetzung hiefür ist, dass die/der Betroffene innerhalb von sechs Monaten nach rechtskräftiger Feststellung der Pflichtversicherung einen entsprechenden Antrag auf Beitragszuschuss stellt. Weiters darf die Annahme des Nichtbestehens einer Pflichtversicherung nicht darauf zurückzuführen sein, dass die/der Betroffene gesetzliche Meldepflichten verletzt oder unwahre oder unvollständige Angaben über ihre/seine Einkünfte (Einnahmen) gemacht hat. Abs. 1 letzter Satz ist anzuwenden.
-(3) Der Anspruch auf Beitragszuschuss erlischt mit Wegfall der Anspruchsvoraussetzungen.
+(3) Der Anspruch auf Beitragszuschuss erlischt:
+- 1. dem Grunde nach, wenn die Anspruchsvoraussetzung gemäß § 17 Abs. 1 Z 3 weggefallen ist oder die selbständige künstlerische Tätigkeit beendet wird;
+- 2. ansonsten nur für jene Zeiträume, in denen die Mindesteinkünfte (Mindesteinnahmen) gemäß § 17 Abs. 1 Z 2 nicht erreicht wurden oder die Obergrenze der Einkünfte (§ 17 Abs. 1 Z 4) überschritten wurde.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40151964","since":"2014-01-01","amended_by":"BGBl. I Nr. 92/2013"} -->
@@ -267,24 +270,24 @@ Ab 1.1.2012 beträgt der Beitragszuschuss 1.560,-- jährlich, vgl. BGBl. II Nr. 
 (3) Der Bescheid gemäß Abs. 1 ist vom Fonds der Sozialversicherungsanstalt der gewerblichen Wirtschaft unverzüglich zu übermitteln.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40097167","since":"2008-04-10","amended_by":"BGBl. I Nr. 55/2008"} -->
+<!-- {"label":"§ 21","id":"NOR40168063","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
 
 **Auszahlung des Beitragszuschusses**
 § 21. (1) Ist der Anspruch auf Beitragszuschuss bescheidmäßig gemäß § 20 dem Grunde nach festgestellt, so wird der Zuschuss in der gemäß § 18 entsprechenden Höhe auf die Dauer der Ausübung der dem Feststellungsbescheid zugrunde liegenden künstlerischen Tätigkeit und des Vorliegens der übrigen Anspruchsvoraussetzungen ausbezahlt. Wurde rechtskräftig eine Rückzahlungsverpflichtung festgestellt und auf diese nicht verzichtet, so hat die Auszahlung erst zu erfolgen, nachdem die/der Anspruchsberechtigte unter Berücksichtigung einer allfälligen Ratenbewilligung oder Stundung der Rückzahlungsverpflichtung nachgekommen ist.
 (2) Der Fonds zahlt den Beitragszuschuss unmittelbar an die Sozialversicherungsanstalt der gewerblichen Wirtschaft aus. Soweit Beiträge zur Pflichtversicherung an andere gesetzliche Sozialversicherungsträger zu leisten sind, hat die Sozialversicherungsanstalt der Gewerblichen Wirtschaft gemäß § 18 Abs. 4 die entsprechenden Beitragszuschussteile an diese weiterzuleiten. Über die Zahlungsmodalitäten ist eine Vereinbarung mit dieser Anstalt zu treffen.
 (3) Die Sozialversicherungsanstalt der gewerblichen Wirtschaft hat der betreffenden Künstlerin/dem betreffenden Künstler die um den Beitragszuschuss verringerten Versicherungsbeiträge vorzuschreiben.
 (4) Der Zuschussberechtigte darf den Anspruch auf Beitragszuschuss rechtswirksam weder übertragen noch verpfänden.
-(5) Wurde die Obergrenze der Einkünfte (§ 17 Abs. 1 Z 4 in Verbindung mit Abs. 6) oder Untergrenze der Einkünfte aus künstlerischer Tätigkeit (§ 17 Abs. 1 Z 2 in Verbindung mit Abs. 5 und 8) jeweils in fünf Kalenderjahren, für die der Zuschuss gewährt wurde, überschritten bzw. nicht erreicht, so ist der Zuschuss ab dem der Feststellung nächstfolgenden Kalenderjahr jeweils erst nach Nachweis der Einkünfte aus künstlerischer Tätigkeit im Nachhinein für das betreffende Kalenderjahr zuzuerkennen.
+(5) Wurde die Obergrenze der Einkünfte (§ 17 Abs. 1 Z 4 in Verbindung mit Abs. 6) oder Untergrenze der Einkünfte oder Einnahmen aus künstlerischer Tätigkeit (§ 17 Abs. 1 Z 2 in Verbindung mit Abs. 5, 7 und 9) jeweils in fünf Kalenderjahren, für die der Zuschuss gewährt wurde, überschritten bzw. nicht erreicht, so ist der Zuschuss ab dem der Feststellung nächstfolgenden Kalenderjahr jeweils erst nach Nachweis der Einkünfte bzw. Einnahmen aus künstlerischer Tätigkeit (Untergrenze) bzw. der Gesamteinkünfte (Obergrenze) im Nachhinein für das betreffende Kalenderjahr zuzuerkennen. Die Kalenderjahre gemäß § 17 Abs. 8 sind einzurechnen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40097168","since":"2008-04-10","amended_by":"BGBl. I Nr. 55/2008"} -->
+<!-- {"label":"§ 22","id":"NOR40168064","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
 
 **Melde- und Mitwirkungspflichten der Zuschussberechtigten**
 § 22. (1) Personen, für die ein Zuschuss gemäß § 21 geleistet wird, haben alle Tatsachen, die für den Wegfall oder die Änderung des Anspruchs auf Zuschuss von Bedeutung sind, nach deren Eintritt unverzüglich dem Fonds zu melden.
-(2) Die Personen gemäß Abs. 1 haben dem Fonds auf Anfrage über alle Umstände, die für die Prüfung des weiteren Vorliegens der Anspruchsberechtigung auf Beitragszuschuss maßgeblich sind, längstens binnen einem Monat wahrheitsgemäß Auskunft zu erteilen. Sie haben innerhalb derselben Frist auf Verlangen des Fonds auch alle Belege und Aufzeichnungen, die für diese Umstände von Bedeutung sind, zur Einsicht vorzulegen. Insbesondere haben sie alle für die Feststellung und für die Bemessung der Beitragszuschüsse erforderlichen Nachweise über die Einkünfte und, falls vorhanden, Steuerbescheide zur Einsicht vorzulegen.
+(2) Die Personen gemäß Abs. 1 haben dem Fonds auf Anfrage über alle Umstände, die für die Prüfung des weiteren Vorliegens der Anspruchsberechtigung auf Beitragszuschuss maßgeblich sind, längstens binnen einem Monat wahrheitsgemäß Auskunft zu erteilen. Sie haben innerhalb derselben Frist auf Verlangen des Fonds auch alle Belege und Aufzeichnungen, die für diese Umstände von Bedeutung sind, zur Einsicht vorzulegen. Insbesondere haben sie alle für die Feststellung und für die Bemessung der Beitragszuschüsse erforderlichen Nachweise über die Einkünfte sowie Einnahmen und, falls vorhanden, Steuerbescheide zur Einsicht vorzulegen.
 (3) Auf Antrag des Betroffenen kann die Frist gemäß Abs. 2 bei Vorliegen berücksichtigungswürdiger Gründe vom Fonds verlängert werden.
-(4) Wird den Melde- und Mitwirkungspflichten gemäß Abs. 1 und 2 nicht nachgekommen, erlischt der Anspruch auf Beitragszuschuss. Die Sozialversicherungsanstalt der gewerblichen Wirtschaft ist vom Fonds hievon unverzüglich in Kenntnis zu setzen.
-(5) Das Erlöschen des Anspruchs gemäß Abs. 4 steht einer neuerlichen Antragstellung gemäß § 17 Abs. 1 Z 1 und Durchführung eines Verfahrens gemäß § 20 nicht entgegen.
+(4) Wird den Melde- und Mitwirkungspflichten gemäß Abs. 1 und 2 nicht nachgekommen, erlischt der Anspruch auf Beitragszuschuss gemäß § 19 Abs. 3. Die Sozialversicherungsanstalt der gewerblichen Wirtschaft ist vom Fonds hievon unverzüglich in Kenntnis zu setzen.
+(5) Das Erlöschen des Anspruchs steht einer neuerlichen Antragstellung gemäß § 17 Abs. 1 Z 1 und Durchführung eines Verfahrens gemäß § 20 nicht entgegen.
 
 ## § 22a
 <!-- {"label":"§ 22a","id":"NOR40151965","since":"2014-01-01","amended_by":"BGBl. I Nr. 92/2013"} -->
@@ -298,24 +301,21 @@ Ab 1.1.2012 beträgt der Beitragszuschuss 1.560,-- jährlich, vgl. BGBl. II Nr. 
 (6) Für volle Kalendermonate des Ruhens der selbständigen künstlerischen Erwerbstätigkeit besteht kein Anspruch auf Beitragszuschuss.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40151966","since":"2014-01-01","amended_by":"BGBl. I Nr. 92/2013"} -->
+<!-- {"label":"§ 23","id":"NOR40168065","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
 
 **Rückzahlung der Beitragszuschüsse**
-§ 23. (1) Beitragszuschüsse, die über die Anspruchsberechtigung hinaus oder nach Wegfall des Anspruchs vom Fonds an die Sozialversicherungsanstalt geleistet wurden, sind vom Betroffenen dem Fonds innerhalb eines Monats nach Aufforderung rückzuzahlen. Das Gleiche gilt für vorläufige Beitragszuschüsse, die auf Basis der vorläufigen Beitragsgrundlage gemäß § 25a GSVG geleistet wurden. Ist der Anspruch auf Beitragszuschuss erloschen, da die Obergrenze der Einkünfte (§ 17 Abs. 1 Z 4 in Verbindung mit Abs. 6) überschritten oder die Untergrenze der Einkünfte (§ 17 Abs. 1 Z 2 in Verbindung mit Abs. 5 und 8) unterschritten wurde, so besteht die Rückzahlungsverpflichtung nur in der Höhe des Betrages, in dem die Obergrenze überschritten oder die Untergrenze unterschritten wurde.
+§ 23. (1) Beitragszuschüsse, die über die Anspruchsberechtigung hinaus oder für Zeiträume nach Wegfall des Anspruchs vom Fonds an die Sozialversicherungsanstalt geleistet wurden, sind vom Betroffenen dem Fonds innerhalb eines Monats nach Aufforderung rückzuzahlen. Das Gleiche gilt für vorläufige Beitragszuschüsse, die auf Basis der vorläufigen Beitragsgrundlage gemäß § 25a GSVG geleistet wurden. Ist der Anspruch auf Beitragszuschuss erloschen, da die Obergrenze der Einkünfte (§ 17 Abs. 1 Z 4 in Verbindung mit Abs. 6) überschritten oder die Untergrenze der Einkünfte oder Einnahmen (§ 17 Abs. 1 Z 2 in Verbindung mit Abs. 5, 7 und 9) unterschritten wurde, so besteht die Rückzahlungsverpflichtung nur in der Höhe des Betrages, in dem die Obergrenze überschritten oder die Untergrenze unterschritten wurde. Die Rückzahlungsverpflichtung hat der Fonds jeweils für ein Kalenderjahr festzustellen.
 (2) Die Verpflichtung zur Rückzahlung ist auf Antrag des Betroffenen vom Fonds mit Bescheid festzusetzen. Über Beschwerden gegen Bescheide des Fonds entscheidet das Bundesverwaltungsgericht.
 (3) Der Fonds darf auf Ersuchen des Betroffenen die Rückzahlungsforderung stunden oder deren Zahlung in Raten bewilligen, wenn
 - 1. die sofortige oder die sofortige volle Entrichtung des fälligen Rückforderungsbetrages für den Betroffenen mit erheblichen Härten verbunden wäre und
 - 2. die Einbringlichkeit der Rückforderung durch eine solche Zahlungserleichterung nicht gefährdet wird.
-(4) Der Fonds darf auf Ersuchen der/des Betroffenen auf die Rückforderung ganz oder teilweise verzichten, wenn die Einziehung der Forderung für die Betroffene/den Betroffenen nach der Lage des Falles, insbesondere unter Berücksichtigung ihrer/seiner wirtschaftlichen Verhältnisse, unbillig wäre. Besteht die Rückzahlungsverpflichtung aufgrund des Nichterreichens der Untergrenze der Einkünfte aus künstlerischer Tätigkeit (§ 17 Abs. 1 Z 2 in Verbindung mit Abs. 5 und 8), ist weiters zu berücksichtigen, ob im betreffenden Kalenderjahr die Künstlerin/der Künstler
-- 1. aus von ihr/ihm nicht zu vertretenden Gründen über einen längeren Zeitraum die künstlerische Tätigkeit nicht ausüben konnte oder
-- 2. durch Einnahmen aus künstlerischer Tätigkeit diese Untergrenze erreicht hat.
-Das Vorliegen der Voraussetzungen für einen Verzicht ist von der Künstlerin/vom Künstler nachzuweisen. Im Fall der Z 2 hat die Künstlerin/der Künstler außerdem glaubhaft darzulegen, aus welchen Gründen sie/er davon ausgegangen ist, im betreffenden Kalenderjahr Einkünfte aus künstlerischer Tätigkeit in der Höhe gemäß § 17 Abs. 1 Z 2 zu erreichen. Wurden die Gründe glaubhaft dargelegt, hat der Fonds zu verzichten, wobei ein Verzicht auf Rückforderung gemäß Z 2 insgesamt fünfmal zulässig ist.
+(4) Der Fonds darf auf Ersuchen der/des Betroffenen auf die Rückforderung ganz oder teilweise verzichten, wenn die Einziehung der Forderung für die Betroffene/den Betroffenen nach der Lage des Falles, insbesondere unter Berücksichtigung ihrer/seiner wirtschaftlichen Verhältnisse, unbillig wäre. Besteht die Rückzahlungsverpflichtung aufgrund des Nichterreichens der Untergrenze der Einkünfte oder Einnahmen aus künstlerischer Tätigkeit (§ 17 Abs. 1 Z 2 in Verbindung mit Abs. 5, 7 und 9), ist weiters zu berücksichtigen, ob im betreffenden Kalenderjahr die Künstlerin/der Künstler aus von ihr/ihm nicht zu vertretenden Gründen über einen längeren Zeitraum die künstlerische Tätigkeit nicht ausüben konnte. Das Vorliegen der Voraussetzungen für einen Verzicht ist von der Künstlerin/vom Künstler nachzuweisen.
 (5) Der Fonds darf die Einziehung einer Forderung von Amts wegen einstellen, wenn
 - 1. der mit der Einziehung verbundene Verwaltungs- und Kostenaufwand in keinem angemessenen Verhältnis zur Höhe der Forderung stehen würde oder
 - 2. alle Möglichkeiten der Einziehung erfolglos versucht worden sind oder
 - 3. Einziehungsmaßnahmen von vornherein offenkundig aussichtslos sind.
 (6) Der Fonds darf auf die von ihm zu leistenden Beitragszuschüsse gegen die vom Betroffenen zu leistenden Rückforderungen (einschließlich Verzugszinsen, sonstiger Nebengebühren, Gerichts- und Justizverwaltungsgebühren) aufrechnen, soweit das Recht auf Rückforderung nicht verjährt ist.
-(7) Der Rückforderungsanspruch verjährt innerhalb von fünf Jahren ab dem Zeitpunkt seines Entstehens. Die Verjährung ist gehemmt, solange ein Verfahren vor den Gerichtshöfen des öffentlichen Rechtes über das Bestehen der Rückzahlungsverpflichtung anhängig ist.
+(7) Der Rückforderungsanspruch verjährt innerhalb von fünf Jahren ab dessen Feststellung durch den Fonds. Die Verjährung ist gehemmt, solange ein Verfahren vor dem Bundesverwaltungsgericht oder den Gerichtshöfen des öffentlichen Rechtes über das Bestehen der Rückzahlungsverpflichtung anhängig ist.
 (8) Zur Eintreibung der Forderungen des Fonds auf Grund der Rückerstattungsbescheide ist dem Fonds die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 Verwaltungsvollstreckungsgesetz 1991, BGBl. Nr. 53).
 
 ## § 24
@@ -332,13 +332,58 @@ Das Vorliegen der Voraussetzungen für einen Verzicht ist von der Künstlerin/vo
 **Mitwirkung der Abgabenbehörden des Bundes**
 § 25. Die Abgabenbehörden des Bundes sind zur Mitwirkung gemäß § 13 Abs. 4 verpflichtet und haben die betreffenden Daten auf maschinenlesbaren Datenträgern zu übermitteln.
 
-## § 26
-<!-- {"label":"§ 26","id":"NOR40097170","since":"2008-04-10","amended_by":"BGBl. I Nr. 55/2008"} -->
+## § 25a
+<!-- {"label":"§ 25a","id":"NOR40168069","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
 
 **4. Abschnitt**
+**Beihilfen an Künstlerinnen/Künstler**
+**Zweck der Beihilfen**
+§ 25a. Der Fonds kann auf Antrag Künstlerinnen/Künstlern mit Hauptwohnsitz in Österreich in besonders berücksichtigungswürdigen Notfällen insbesondere für folgende Zwecke nicht rückzahlbare Beihilfen gewähren:
+- 1. zur Deckung des notwendigen Lebensunterhalts bei Einkommensausfall wegen schwerer oder langandauender Erkrankung oder anderer unvorhersehbarer Ereignisse;
+- 2. Ersatz von Kosten für dringende Anschaffungen oder Reparaturen aufgrund eines außergewöhnlichen Ereignisses;
+- 3. zur Deckung erhöhter Aufwendungen bei Erkrankungen (z. B. Diabetes);
+- 4. für medizinische notwendige Aufenthalte in Kur-, Genesungs- oder Erholungsheimen.
+
+## § 25b
+<!-- {"label":"§ 25b","id":"NOR40168070","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
+
+**Richtlinien für die Gewährung der Beihilfen**
+§ 25b. Als Grundlage für die Vergabe von Beihilfen hat der Geschäftsführer des Fonds Richtlinien zu erstellen, die vom Bundeskanzler zu genehmigen und in geeigneter Weise öffentlich bekannt zu machen sind. Die Richtlinien haben insbesondere Bestimmungen zu enthalten über:
+- 1. Gegenstand der Beihilfen;
+- 2. förderbare Kosten;
+- 3. persönliche und sachliche Voraussetzungen für die Gewährung von Beihilfen;
+- 4. Ausmaß und Art der Beihilfen;
+- 5. Verfahren zur Gewährung der Beihilfen
+  - a. Ansuchen (Art. Inhalt, Ausstattung der Unterlagen, Sicherstellungen),
+  - b. Auszahlungsmodus,
+  - c. Berichtslegung (Kontrollrechte), Abrechnung, Endüberprüfung,
+  - d. Einstellung und Rückforderung der Beihilfe;
+- 6. Vertragsmodalitäten.
+
+## § 25c
+<!-- {"label":"§ 25c","id":"NOR40168071","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
+
+**Gewährung der Beihilfen**
+§ 25c. (1) Die Gewährung der Beihilfen erfolgt durch den Fonds nach Maßgabe der Richtlinien und vorhandener Mittel. Auf die Gewährung einer Beihilfe besteht kein Rechtsanspruch. Der Fonds kann jederzeit die widmungsgemäße Verwendung der gewährten Beihilfe überprüfen und Auskünfte über die Beihilfenverwendung verlangen.
+(2) Über gewährte Beihilfen kann weder durch Abtretung, Anweisung oder Verpfändung noch auf eine andere Weise verfügt werden.
+(3) In einem Kalenderjahr dürfen insgesamt Beihilfen bis zu 500 000 Euro gewährt werden, wenn dadurch die Gewährung der Beitragszuschüsse nicht gefährdet wird.
+(4) Der Geschäftsführer des Fonds hat dem Kuratorium auf dessen Verlangen, jedenfalls mit der Vorlage des Jahresabschlusses zur Beschlussfassung, über die Gewährung der Beihilfen zu berichten.
+
+## § 25d
+<!-- {"label":"§ 25d","id":"NOR40168072","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
+
+**Beirat für die Gewährung der Beihilfen**
+§ 25d. (1) Zur Beratung über die Gewährung der Beihilfen ist vom Fonds ein Beirat einzurichten, der aus vier Mitgliedern besteht. Ein Mitglied ist vom Bundeskanzler, ein Mitglied vom Geschäftsführer des Fonds und ein Mitglied vom Kulturrat Österreich zu bestellen. Das vierte Mitglied ist jeweils von den repräsentativen Künstlervertretungen gemäß § 11 Abs. 4 in alphabetischer Reihenfolge zu den einzelnen Sitzungen des Beirates zu entsenden. Der Geschäftsführer des Fonds hat rechtzeitig vor der Sitzung die an die Reihe kommende Künstlervertretung zur Entsendung des Mitglieds aufzufordern. Macht die aufgeforderte Künstlervertretung vom Entsenderecht nicht Gebrauch, ist der Beirat bei der betreffenden Sitzung auch ohne dieses Mitglied gehörig zusammengesetzt.
+(2) Die Vorsitzführung des Beirates obliegt dem vom Geschäftsführer des Fonds bestellten Mitglied. Für die vom Bundeskanzler, vom Fonds und vom Österreichischen Kulturrat bestellten Mitglieder des Beirates ist § 7 Abs. 3 und 4 anzuwenden. Für die Sitzungen des Beirates gilt § 11 Abs. 7 und 8 mit der Maßgabe, dass der/dem Vorsitzenden des Beirates ein Stimmrecht zukommt und bei Stimmengleichheit ihre/seine Stimme ausschlaggebend ist.
+(3) Der Beirat hat im Rahmen seiner Tätigkeit festzustellen, ob und inwieweit die Voraussetzungen für die Gewährung der Beihilfe vorliegen.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR40168066","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
+
+**5. Abschnitt**
 **Übergangs- und Schlussbestimmungen**
 § 26. (1) Freiberuflich tätige bildende Künstler gemäß § 3 Abs. 3 Z 4 GSVG in der Fassung zum 31. Dezember 1999, die auf Grund dieser Tätigkeit gemäß § 273 Abs. 5 leg. cit. zum 31. Dezember 2000 nach dem GSVG in der Pensionsversicherung pflichtversichert sind, gelten als Künstler im Sinne des § 2 Abs. 1.
-(2) Die Bundesministerin/der Bundesminister für Unterricht, Kunst und Kultur ist ermächtigt, nach Maßgabe der im Bundesfinanzgesetz hiefür vorgesehenen Mittel der staatlich genehmigten Literarischen Verwertungsgesellschaft reg. Gen.m.bH. (L.V.G.) für folgende Zwecke Zuschüsse zu gewähren:
+(2) Der Bundeskanzler ist ermächtigt, nach Maßgabe der im Bundesfinanzgesetz hiefür vorgesehenen Mittel der staatlich genehmigten Literarischen Verwertungsgesellschaft reg. Gen.m.bH. (L.V.G.) für folgende Zwecke Zuschüsse zu gewähren:
 - 1. Zur Gewährung von Zuschüssen zur Altersversorgung von Personen, die
   - a) einen beträchtlichen Teil ihres Lebens als Autoren oder Übersetzer urheberrechtlich geschützter Werke, die in Form von Büchern oder diesen gleichgestellten Publikationen veröffentlicht worden sind, tätig waren,
   - b) das 738. Lebensmonat überschritten haben,
@@ -369,7 +414,7 @@ Im Vertrag mit der Verwertungsgesellschaft sind die näheren Regelungen über di
 § 29. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40151967","since":"2013-06-18","amended_by":"BGBl. I Nr. 92/2013"} -->
+<!-- {"label":"§ 30","id":"NOR40168067","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 30. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2001 in Kraft.
@@ -379,15 +424,16 @@ Im Vertrag mit der Verwertungsgesellschaft sind die näheren Regelungen über di
 (5) Die §§ 4 und 22a samt Überschrift treten mit 1. Jänner 2011 in Kraft.
 (6) § 17 Abs. 7 tritt mit Beginn des 1. Jänner 2008 außer Kraft.
 (7) § 20 Abs. 1, § 22a Abs. 2 und § 23 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2013 treten mit 1. Jänner 2014 in Kraft.
+(8) § 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2015 tritt mit 1. Jänner 2014 in Kraft und gilt für die Kalenderjahre ab 2014. Abweichend davon gilt § 17 Abs. 8 in dieser Fassung für Zeiträume vor dem 1. Jänner 2014, in denen die Mindesteinkünfte gemäß § 17 Abs. 1 Z 2 in der Fassung zum 31. Dezember 2013 nicht erreicht und die hiefür erhaltenen Zuschüsse dem Fonds noch nicht zurückgezahlt wurden, wobei § 23 Abs. 4 Z 2 in der Fassung zum 31. Dezember 2013 auf diese Fälle anzuwenden ist. Diese Zeiträume und die Zeiträume, für die der Fonds auf Rückzahlung des Zuschusses wegen Nichterreichen der Mindesteinkünfte verzichtet hat, sind den fünf Kalenderjahren gemäß § 17 Abs. 8 anzurechnen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40097173","since":"2008-04-10","amended_by":"BGBl. I Nr. 55/2008"} -->
+<!-- {"label":"§ 31","id":"NOR40168068","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
 
 **Vollziehung**
 § 31. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 7 Abs. 1 Z 3, § 13 Abs. 4, §§ 14 und 25 der Bundesminister für Finanzen;
 - 2. hinsichtlich des § 7 Abs. 1 Z 2, § 13 Abs. 3, § 21 Abs. 3 und § 24 die Bundesministerin/der Bundesminister für Soziales und Konsumentenschutz;
-- 3. hinsichtlich des § 15 Abs. 5 die Bundesministerin/der Bundesminister für Unterricht, Kunst und Kultur im Einvernehmen mit dem Bundesminister für Finanzen;
-- 4. hinsichtlich des § 21 Abs. 2 die Bundesministerin/der Bundesminister für Unterricht, Kunst und Kultur und die Bundesministerin/der Bundesminister für Soziales und Konsumentenschutz;
-- 5. hinsichtlich des § 27 die Bundesministerin/der Bundesminister für Unterricht, Kunst und Kultur, der Bundesminister für Finanzen sowie die Bundesministerin/der Bundesminister für Soziales und Konsumentenschutz und
-- 6. im Übrigen die Bundesministerin/der Bundesminister für Unterricht, Kunst und Kultur.
+- 3. hinsichtlich des § 15 Abs. 5 der Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen;
+- 4. hinsichtlich des § 21 Abs. 2 der Bundeskanzler und die Bundesministerin/der Bundesminister für Soziales und Konsumentenschutz;
+- 5. hinsichtlich des § 27 der Bundeskanzler, der Bundesminister für Finanzen sowie die Bundesministerin/der Bundesminister für Soziales und Konsumentenschutz und
+- 6. im Übrigen der Bundeskanzler.
