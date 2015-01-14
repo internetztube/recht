@@ -302,11 +302,11 @@ language_status: "official"
 - 4. wenn der Verband Auflagen der für die Anerkennung zuständigen Behörde nicht erfüllt.
 
 ## Art. 1 § 23
-<!-- {"label":"Art. 1 § 23","id":"NOR40098248","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
+<!-- {"label":"Art. 1 § 23","id":"NOR40167769","since":"2015-01-14","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Zuständige Behörden**
 § 23. (1) Für die Anerkennung der Berechtigung von Revisionsverbänden, für die ihnen angehörigen Genossenschaften Revisoren zu bestellen, ist der Bundesminister für Wirtschaft und Arbeit zuständig. Bezweckt der Revisionsverband nach seinem Statut die Bestellung von Revisoren für Kredit- oder Finanzinstitute, so ist im Einvernehmen mit dem Bundesminister für Finanzen vorzugehen.
-(2) Soweit der Vereinigung österreichischer Revisionsverbände in diesem Gesetz behördliche Aufgaben übertragen werden (§§ 14, 15, 17, 17a, 17b, 18 und 18a), unterliegt sie der Aufsicht und Weisungsbefugnis des Bundesministers für Wirtschaft und Arbeit. Gegen Bescheide dieser Vereinigung in dem ihr übertragenen Wirkungsbereich ist die Berufung an den Bundesminister für Wirtschaft und Arbeit zulässig.
+(2) Soweit der Vereinigung österreichischer Revisionsverbände in diesem Gesetz behördliche Aufgaben übertragen werden (§§ 14, 15, 17, 17a, 17b, 18 und 18a), unterliegt sie der Aufsicht und Weisungsbefugnis des Bundesministers für Wirtschaft und Arbeit.
 (3) Anerkannte Revisionsverbände haben Anspruch auf Aufnahme in den Verein „Vereinigung österreichischer Revisionsverbände“.
 (4) Die Tätigkeit der jeweils zuständigen Behörde betreffend die Zulassung zum Revisor und deren Widerruf sowie die Anerkennung als Revisionsverband und deren Entzug erfolgt nur im öffentlichen Interesse.
 
@@ -375,7 +375,7 @@ language_status: "official"
 (2) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen ist, die mit dem Inkrafttreten dieses Bundesgesetzes aufgehoben oder geändert werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40109068","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40167770","since":"2015-01-14","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 32. (1) § 10 Abs. 2 und § 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2000 treten mit 1. Jänner 2002 in Kraft.
@@ -388,6 +388,7 @@ language_status: "official"
 (8) Zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 70/2008 eingetragene Revisoren bleiben weiterhin zugelassen. Die Zulassung ist nur bei Wegfall einer allgemeinen Voraussetzung gemäß § 13 zu widerrufen.
 (9) Die im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 70/2008 bestehenden Prüfungsausschüsse, die nach der bis zum 31. Mai 2008 geltenden Rechtslage bestellt worden sind, bleiben für die vorgesehene Funktionsdauer bestehen.
 (10) § 4 Abs. 3 und § 7 Abs. 1 in der Fassung des Aktienrechts-Änderungsgesetzes 2009, BGBl. I Nr. 71/2009, treten mit 1. August 2009 in Kraft.
+(11) § 1 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2015 tritt mit 20. Juli 2015 in Kraft und ist erstmalig auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen. Auf Geschäftsjahre, die vor dem 1. Jänner 2016 begonnen haben, ist § 1 Abs. 2 in der Fassung vor dem Bundesgesetzes BGBl. I Nr. 22/2015 weiterhin anzuwenden.
 
 ## Art. 5 § 1
 <!-- {"label":"Art. 5 § 1","id":"NOR40065528","since":"2005-07-05","amended_by":"BGBl. I Nr. 59/2005"} -->
