@@ -343,6 +343,15 @@ die §§ 25 Abs. 7 GSVG und 23 Abs. 12 BSVG sind in diesen Fällen nicht anzuwen
 **Schlussbestimmung zu Art. 11 des Bundesgesetzes BGBl. I Nr. 138/2013 (11. Novelle)**
 § 27. Die §§ 3 Abs. 1 Z 2 sowie 4 Abs. 5 Z 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013 treten mit 1. Jänner 2014 in Kraft.
 
+## § 28
+<!-- {"label":"§ 28","id":"NOR40167875","since":"2015-01-14","amended_by":"BGBl. I Nr. 2/2015"} -->
+
+**Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 2/2015 (12. Novelle)**
+§ 28. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2015 in Kraft:
+- 1. mit 1. Jänner 2015 § 5 Abs. 4;
+- 2. rückwirkend mit 1. Jänner 2014 die §§ 6 Abs. 1, 16 Abs. 4a, 25 Abs. 6 sowie 26 Abs. 2 und 3 sowie die Anlage 7.
+(2) § 5 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2015 ist nur auf Personen anzuwenden, die das Regelpensionsalter nach dem 31. Dezember 2014 erreichen.
+
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40110395","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
