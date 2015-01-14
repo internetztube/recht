@@ -647,6 +647,11 @@ Früher errichtete Vereine, welche eine Concession zu den im §. 93 bezeichneten
 
 § 94e. Die §§ 15 Abs. 2 und 3, 22, 24, 24c, 24d und 24e in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2008 treten mit 1. Oktober 2008 in Kraft. § 15 Abs. 1 ist auch auf Vorstandsbestellungen anzuwenden, die vor seinem Inkrafttreten erfolgt sind. § 22 Abs. 6 ist auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2007 begonnen haben. § 24c Abs. 6 ist auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2008 beginnen; bis dorthin ist § 24c Abs. 6 in der bisher geltenden Fassung anzuwenden.
 
+## § 94f
+<!-- {"label":"§ 94f","id":"NOR40167767","since":"2015-01-14","amended_by":"BGBl. I Nr. 22/2015"} -->
+
+§ 94f. § 22 Abs. 5 und § 24e Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2015 treten mit 20. Juli 2015 in Kraft und sind erstmalig auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen. Auf Geschäftsjahre, die vor dem 1. Jänner 2016 begonnen haben, sind die Bestimmungen in der Fassung vor dem Bundesgesetzes BGBl. I Nr. 22/2015 weiterhin anzuwenden.
+
 ## § 95
 <!-- {"label":"§ 95","id":"NOR12019958","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
