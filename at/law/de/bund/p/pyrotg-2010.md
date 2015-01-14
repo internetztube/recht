@@ -330,7 +330,7 @@ entsprechen.
 (2) Ist auf dem Gegenstand nicht genügend Platz für die nach Abs. 1 erforderliche Kennzeichnung vorhanden, muss die Verpackung mit den entsprechenden Informationen versehen werden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40113779","since":"2010-01-04"} -->
+<!-- {"label":"§ 24","id":"NOR40167862","since":"2015-01-14","amended_by":"BGBl. I Nr. 20/2015"} -->
 
 **Kennzeichnung anderer pyrotechnischer Gegenstände und pyrotechnischer Sätze**
 § 24. (1) Der Hersteller hat sicherzustellen, dass pyrotechnische Gegenstände, ausgenommen jene für Fahrzeuge, die im Bundesgebiet an Endverbraucher überlassen werden, in deutscher Sprache richtig, sichtbar, lesbar und dauerhaft gekennzeichnet sind.
@@ -342,12 +342,12 @@ entsprechen.
 - 5. Gebrauchsanweisungen,
 - 6. die Nettoexplosivstoffmasse und
 - 7. bei Feuerwerkskörpern der Kategorien F3 und F4 zusätzlich das Herstellungsjahr.
-(3) Feuerwerkskörper müssen zusätzlich die folgenden Mindestinformationen enthalten:
+(3) Feuerwerkskörper müssen unbeschadet der Angaben gemäß Abs. 2 die folgenden Mindestinformationen enthalten:
 - 1. Kategorie F1: gegebenenfalls „nur zur Verwendung im Freien“ und einen Mindestsicherheitsabstand;
 - 2. Kategorie F2: „nur zur Verwendung im Freien“ und gegebenenfalls einen Mindestsicherheitsabstand;
 - 3. Kategorie F3: „nur zur Verwendung im Freien“ und einen Mindestsicherheitsabstand;
 - 4. Kategorie F4: „zur Verwendung nur durch Personen mit Fachkenntnissen“ und einen Mindestsicherheitsabstand.
-(4) Pyrotechnische Gegenstände für Bühne und Theater müssen zusätzlich die folgenden Mindestinformationen enthalten:
+(4) Pyrotechnische Gegenstände für Bühne und Theater müssen unbeschadet der Angaben gemäß Abs. 2 die folgenden Mindestinformationen enthalten:
 - 1. Kategorie T1: gegebenenfalls „nur zur Verwendung im Freien“ und einen Mindestsicherheitsabstand;
 - 2. Kategorie T2: „zur Verwendung nur durch Personen mit Fachkenntnissen“ und einen Mindestsicherheitsabstand.
 (5) Falls auf dem pyrotechnischen Gegenstand nicht genügend Platz für die nach den Abs. 1 bis 4 erforderliche Kennzeichnung vorhanden ist, müssen die Informationen auf der kleinsten Verpackungseinheit angebracht werden.
@@ -569,13 +569,14 @@ zu bestrafen.
 (2) Mit der Vollziehung der übrigen Bestimmungen ist der Bundesminister für Inneres betraut.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40154757","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 45","id":"NOR40167863","since":"2015-01-14","amended_by":"BGBl. I Nr. 20/2015"} -->
 
 **Inkrafttreten**
 § 45. (1) Dieses Bundesgesetz tritt am 4. Jänner 2010 in Kraft.
 (2) Verordnungen aufgrund dieses Bundesgesetzes können bereits vor dem Inkrafttreten dieses Bundesgesetzes erlassen werden; sie treten jedoch frühestens gleichzeitig mit diesem in Kraft.
 (3) § 5 Abs. 1 sowie § 6 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 (4) Die Überschrift zum 2. Abschnitt des 1. Hauptstücks, § 6 samt Überschrift, § 10 Abs. 1, § 16 Abs. 4, § 40 Abs. 1 sowie die Einträge im Inhaltsverzeichnis zum 2. Abschnitt des 1. Hauptstücks und zu § 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 treten mit 1. Jänner 2014 in Kraft.
+(5) Die § 1 Z 1, § 2 Abs. 1 Z 1 und Z 3, § 4, § 7, § 10 Abs. 1, § 18 Abs. 4 Z 2, § 19a samt Überschrift, die Überschrift des 2. Hauptstücks, die Abschnittsbezeichnung des 1. Abschnitt des 2. Hauptstücks, § 20a samt Überschrift, § 21, § 21a samt Überschrift, § 21b samt Überschrift, § 21c samt Überschrift, § 21d samt Überschrift, § 22 Abs. 1 und Abs. 3, § 23 Abs. 1 Z 1 bis Z 5, § 24 Abs. 1, Abs. 2 Z 1, 1a, 2a bis 2c und 5, § 24 Abs. 3 Z 4, § 24 Abs. 4 Z 2, Abs. 5 und Abs. 6, § 25, 25a, 25b und 26 jeweils samt Überschrift, die Abschnittsbezeichnung des 2. Abschnitt des 2. Hauptstücks, § 26a, § 26b, § 26c, § 26d, § 26e jeweils samt Überschrift, die Abschnittsbezeichnung des 3. Abschnitt des 2. Hauptstücks, § 27, § 27a samt Überschrift, § 28 Abs. 1 Z 1 bis 3 und Abs. 2, die Abschnittsbezeichnung des 2. Abschnitt des 3. Hauptstücks, § 30 Abs. 1 samt Überschrift, § 32 Abs. 1, Abs. 2 Z 2, Abs. 3 Z 4 und Abs. 4, § 32a samt Überschrift, § 33, § 34 samt Überschrift, § 35 samt Überschrift, § 36 Abs. 2 und Abs. 3, § 37 Abs. 2 Z 3 und Abs. 3, § 38 Abs. 4, § 39 Abs. 3, § 41 Abs. 1, § 44 Abs. 1, § 46, § 47 Abs. 1, Abs. 3a, Abs. 6 und Abs. 15, sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzblattes BGBl. I Nr. 20/2015 treten mit 1. Juli 2015 in Kraft.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40113801","since":"2010-01-04"} -->
