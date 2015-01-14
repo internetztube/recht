@@ -304,7 +304,7 @@ haben für die Einhaltung der Bestimmungen der §§ 12 bis 13b einschließlich e
 (7) Die §§ 13 Abs. 1 und 4, 13a, 13b, 13c sowie 14 Abs. 4 und 5 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 120/2008 treten mit 1. Januar 2009 in Kraft. Die §§ 13a und 14a dieses Bundesgesetzes in der Fassung vor der Novelle BGBl. I Nr. 120/2008 treten mit Ablauf des 31. Dezember 2008 außer Kraft.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40100936","since":"2008-08-12","amended_by":"BGBl. I Nr. 120/2008"} -->
+<!-- {"label":"§ 18","id":"NOR40167566","since":"2015-01-14","amended_by":"BGBl. I Nr. 5/2015"} -->
 
 § 18. (1) Tabakerzeugnisse, die den Bestimmungen der §§ 4a bis 8 und den auf Grund dieser erlassenen Verordnungen nicht entsprechen, dürfen bis 30. September 2003 vermarktet werden.
 (2) In Abweichung zu Abs. 1 dürfen von Zigaretten verschiedene Tabakerzeugnisse, die den Bestimmungen der §§ 4a bis 8 und den auf Grund dieser erlassenen Verordnungen nicht entsprechen, bis 30. September 2004 vermarktet werden.
@@ -320,6 +320,7 @@ sind die §§ 13a, 13b, 13c sowie 14 Abs. 4 und 5 dieses Bundesgesetzes in der F
 - 1. der Betrieb verfügt zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in der Fassung BGBl. I Nr. 120/2008 für die Verabreichung von Speisen oder Getränken an Gäste nur über einen Raum,
 - 2. die Grundfläche des Raumes beträgt mindestens 50 m2,
 - 3. die vom Inhaber beabsichtigten baulichen Maßnahmen zur Schaffung eines gesonderten Raumes für den im § 13a Abs. 2 genannten Zweck sind, einschließlich der allfällig erforderlichen Klärung bau-, feuer- oder denkmalschutzrechtlicher Vorfragen (§ 13a Abs. 3 Z 2), unverzüglich nach Ablauf des Tages, an dem dieses Bundesgesetz in der Fassung BGBl. I Nr. 120/2008 kundgemacht worden ist, in die Wege geleitet worden.
+(8) § 2 Abs. 2 in der Fassung BGBl I Nr. 5/2015 tritt ab 1.1.2016 in Kraft
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40100937","since":"2008-08-12","amended_by":"BGBl. I Nr. 120/2008"} -->
