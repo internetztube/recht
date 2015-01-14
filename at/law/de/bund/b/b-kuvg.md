@@ -2868,6 +2868,15 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 - 2. mit 1. Jänner 2017 die §§ 20 Abs. 1 in der Fassung der Z 2 und 22 Abs. 1 in der Fassung der Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2014 und mit dem nach § 675 Abs. 3 ASVG durch Verordnung des Bundesministers für Gesundheit festgestellten Zeitpunkt außer Kraft.
 (2) Die §§ 20 Abs. 1 in der Fassung der Z 3, 22 Abs. 1 in der Fassung der Z 6 und 230 Z 2 und 3 treten rückwirkend mit Ablauf des 31. Dezember 2013 außer Kraft.
 
+## § 240
+<!-- {"label":"§ 240","id":"NOR40167917","since":"2015-01-14","amended_by":"BGBl. I Nr. 2/2015"} -->
+
+**Schlussbestimmung zu Art. 5 des Bundesgesetzes BGBl. I Nr. 2/2015**
+§ 240. Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2015 in Kraft:
+- 1. mit 1. Jänner 2015 § 35 Abs. 1;
+- 2. rückwirkend mit 25. April 2014 § 239;
+- 3. rückwirkend mit 1. Jänner 2014 § 85 samt Überschrift.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
