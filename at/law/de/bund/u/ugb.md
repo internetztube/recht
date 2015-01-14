@@ -1132,11 +1132,11 @@ sie entfallen ab dem folgenden Geschäftsjahr, wenn er in zwei aufeinanderfolgen
 § 200. In der Gewinn- und Verlustrechnung sind die Erträge und Aufwendungen unter Bedachtnahme auf die Grundsätze des § 195 aufzugliedern. Der Jahresüberschuß (Jahresfehlbetrag) und der Bilanzgewinn (Bilanzverlust) sind gesondert auszuweisen.
 
 ## § 201
-<!-- {"label":"§ 201","id":"NOR12038624","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 201","id":"NOR40167594","since":"2015-01-14","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **DRITTER TITEL**
-**Bewertungsvorschriften**
-**Allgemeine Grundsätze der Bewertung**
+**Ansatz und Bewertung**
+**Allgemeine Grundsätze**
 § 201. (1) Die Bewertung hat den Grundsätzen ordnungsmäßiger Buchführung zu entsprechen.
 (2) Insbesondere gilt folgendes:
 - 1. Die auf den vorhergehenden Jahresabschluß angewendeten Bewertungsmethoden sind beizubehalten.
@@ -1257,10 +1257,10 @@ Ein Abweichen von diesen Grundsätzen ist nur bei Vorliegen besonderer Umstände
 § 216. Wer Eintragungen oder Aufbewahrungen in der Form des § 189 Abs. 3 vorgenommen hat muß, soweit er zur Einsichtgewährung verpflichtet ist, auf seine Kosten innerhalb angemessener Frist diejenigen Hilfsmittel zur Verfügung stellen, die notwendig sind, um die Unterlagen lesbar zu machen, und, soweit erforderlich, die benötigte Anzahl ohne Hilfsmittel lesbarer, dauerhafter Wiedergaben beibringen.
 
 ## § 221
-<!-- {"label":"§ 221","id":"NOR40098002","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
+<!-- {"label":"§ 221","id":"NOR40167605","since":"2015-01-14","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **ZWEITER ABSCHNITT**
-**Ergänzende Vorschriften für Kapitalgesellschaften (Aktiengesellschaften und Gesellschaften mit beschränkter Haftung)**
+**Ergänzende Vorschriften für Kapitalgesellschaften**
 **ERSTER TITEL**
 **Größenklassen**
 **Umschreibung**
@@ -1281,10 +1281,10 @@ Ein Abweichen von diesen Grundsätzen ist nur bei Vorliegen besonderer Umstände
 (7) Der Bundesminister für Justiz wird ermächtigt, in Umsetzung von Rechtsvorschriften der Europäischen Union durch Verordnung an Stelle der in Abs. 1 und 2 angeführten Merkmale andere Zahlen festzusetzen.
 
 ## § 222
-<!-- {"label":"§ 222","id":"NOR40098003","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
+<!-- {"label":"§ 222","id":"NOR40167607","since":"2015-01-14","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **ZWEITER TITEL**
-**Allgemeine Vorschriften über den Jahresabschluss, den Lagebericht sowie den Corporate Governance-Bericht**
+**Allgemeine Vorschriften über den Jahresabschluss, den Lagebericht sowie den Corporate Governance-Bericht und den Bericht über Zahlungen an staatliche Stellen**
 **Inhalt des Jahresabschlusses**
 § 222. (1) Die gesetzlichen Vertreter einer Kapitalgesellschaft haben in den ersten fünf Monaten des Geschäftsjahrs für das vorangegangene Geschäftsjahr den um den Anhang erweiterten Jahresabschluss, einen Lagebericht sowie gegebenenfalls (§ 243b) einen Corporate Governance-Bericht aufzustellen und den Mitgliedern des Aufsichtsrats vorzulegen. Der Jahresabschluss, der Lagebericht sowie der Corporate Governance-Bericht sind von sämtlichen gesetzlichen Vertretern zu unterzeichnen.
 (2) Der Jahresabschluß hat ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage des Unternehmens zu vermitteln. Wenn dies aus besonderen Umständen nicht gelingt, sind im Anhang die erforderlichen zusätzlichen Angaben zu machen.
@@ -1737,10 +1737,10 @@ Die Angabe des Eigenkapitals und des Jahresergebnisses kann unterbleiben, wenn d
 - 3. die Gesamtbezüge der einzelnen Vorstandsmitglieder (§ 239 Abs. 1 Z 4 lit. a) und die Grundsätze der Vergütungspolitik.
 
 ## § 244
-<!-- {"label":"§ 244","id":"NOR40109006","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 244","id":"NOR40167673","since":"2015-01-14","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **DRITTER ABSCHNITT**
-**Konzernabschluß und Konzernlagebericht**
+**Konzernabschluss, Konzernlagebericht, konsolidierter Corporate Governance-Bericht und konsolidierter Bericht über Zahlungen an staatliche Stellen**
 **ERSTER TITEL**
 **Anwendungsbereich**
 **Pflicht zur Aufstellung**
@@ -1834,11 +1834,11 @@ mindestens zwei der drei nachstehenden Merkmale zutreffen:
 (3) Der Konzernanhang und der Anhang des Jahresabschlusses des Mutterunternehmens dürfen zusammengefaßt werden. In diesem Falle müssen der Konzernabschluß und der Jahresabschluß des Mutterunternehmens gemeinsam offengelegt und dürfen auch die Prüfungsberichte und die Bestätigungsvermerke zusammengefaßt werden.
 
 ## § 252
-<!-- {"label":"§ 252","id":"NOR12038651","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 252","id":"NOR40167685","since":"2015-01-14","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Stichtag für die Aufstellung**
 § 252. (1) Der Konzernabschluß ist auf den Stichtag des Jahresabschlusses des Mutterunternehmens oder auf den hievon abweichenden Stichtag der Jahresabschlüsse der bedeutendsten oder der Mehrzahl der in den Konzernabschluß einbezogenen Unternehmen aufzustellen; die Abweichung vom Abschlußstichtag des Mutterunternehmens ist im Konzernanhang anzugeben und zu begründen.
-(2) Die Jahresabschlüsse der in den Konzernabschluß einbezogenen Unternehmen sollen auf den Stichtag des Konzernabschlusses aufgestellt werden. Liegt der Abschlußstichtag eines Unternehmens um mehr als drei Monate vor dem Stichtag des Konzernabschlusses, so ist dieses Unternehmen auf Grund eines auf den Stichtag und den Zeitraum des Konzernabschlusses aufgestellten Zwischenabschlusses in den Konzernabschluß einzubeziehen.
+(2) Die Jahresabschlüsse der in den Konzernabschluß einbezogenen Unternehmen sollen auf den Stichtag des Konzernabschlusses aufgestellt werden. Liegt der Abschlußstichtag eines Unternehmens um mehr als drei Monate vor oder nach dem Stichtag des Konzernabschlusses, so ist dieses Unternehmen auf Grund eines auf den Stichtag und den Zeitraum des Konzernabschlusses aufgestellten Zwischenabschlusses in den Konzernabschluß einzubeziehen.
 (3) Wird bei abweichenden Abschlußstichtagen ein Unternehmen nicht auf der Grundlage eines auf den Stichtag und den Zeitraum des Konzernabschlusses aufgestellten Zwischenabschlusses einbezogen, so sind Vorgänge von besonderer Bedeutung für die Vermögens-, Finanz- und Ertragslage eines in den Konzernabschluß einbezogenen Unternehmens, die zwischen dem Abschlußstichtag dieses Unternehmens und dem Abschlußstichtag des Konzernabschlusses eingetreten sind, in der Konzernbilanz und der Konzern-Gewinn- und Verlustrechnung zu berücksichtigen oder im Konzernanhang anzugeben.
 
 ## § 253
@@ -1935,11 +1935,11 @@ Die Anwendung der Z 1 ist im Konzernanhang anzugeben und, wenn der Einfluß auf 
 (2) Auf die anteilmäßige Zusammenfassung der Jahresabschlüsse verbundener Unternehmen (anteilmäßige Konsolidierung) sind die §§ 250 bis 258, 260 und 261 entsprechend anzuwenden.
 
 ## § 263
-<!-- {"label":"§ 263","id":"NOR12021983","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 263","id":"NOR40167695","since":"2015-01-14","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **SIEBENTER TITEL**
-**Angeschlossene (assoziierte) Unternehmen**
-**Begriff, Befreiung**
+**Assoziierte Unternehmen**
+**Befreiung**
 § 263. (1) Wird von einem in den Konzernabschluß einbezogenen Unternehmen ein maßgeblicher Einfluß auf die Geschäfts- und Finanzpolitik eines nicht einbezogenen Unternehmens, an dem das Unternehmen entsprechend § 244 Abs. 6 beteiligt ist, ausgeübt (angeschlossenes oder assoziiertes Unternehmen), so ist diese Beteiligung in der Konzernbilanz unter einem besonderen Posten mit entsprechender Bezeichnung auszuweisen.
 (2) Auf eine Beteiligung an einem angeschlossenen (assoziierten) Unternehmen brauchen Abs. 1 und § 264 nicht angewendet zu werden, wenn die Beteiligung für die Vermittlung eines möglichst getreuen Bildes der Vermögens-, Finanz- und Ertragslage des Konzerns von nur untergeordneter Bedeutung ist.
 
@@ -2007,10 +2007,10 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
 - 11. die auf das Geschäftsjahr entfallenden Aufwendungen für den Konzernabschlussprüfer, aufgeschlüsselt nach den Aufwendungen für die Prüfung des Konzernabschlusses, für andere Bestätigungsleistungen, für Steuerberatungsleistungen und für sonstige Leistungen.
 
 ## § 267
-<!-- {"label":"§ 267","id":"NOR40098011","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
+<!-- {"label":"§ 267","id":"NOR40167707","since":"2015-01-14","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **NEUNTER TITEL**
-**Konzernlagebericht**
+**Konzernlagebericht, konsolidierter Corporate Governance-Bericht**
 **Begriff**
 § 267. (1) Im Konzernlagebericht sind der Geschäftsverlauf, einschließlich des Geschäftsergebnisses, und die Lage des Konzerns so darzustellen, dass ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage vermittelt wird, und die wesentlichen Risiken und Ungewissheiten, denen der Konzern ausgesetzt ist, zu beschreiben.
 (2) Der Konzernlagebericht hat eine ausgewogene und umfassende, dem Umfang und der Komplexität der Geschäftstätigkeit angemessene Analyse des Geschäftsverlaufs, einschließlich des Geschäftsergebnisses, und der Lage des Konzerns zu enthalten. Abhängig von der Größe des Konzerns und von der Komplexität des Geschäftsbetriebs der einbezogenen Unternehmen hat die Analyse auf die für die jeweilige Geschäftstätigkeit wichtigsten finanziellen und nichtfinanziellen Leistungsindikatoren, einschließlich Informationen über Umwelt- und Arbeitnehmerbelange, einzugehen und sie unter Bezugnahme auf die im Konzernabschluss ausgewiesenen Beträge und Angaben zu erläutern.
@@ -5588,7 +5588,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (2) Die Verjährung beginnt mit dem Ablaufe des Jahres, in welchem die versicherte Reise beendigt ist, und bei der Versicherung auf Zeit mit dem Ablaufe des Tages, an welchem die Versicherungszeit endet. Sie beginnt, wenn das Schiff verschollen ist, mit dem Ablaufe des Tages, an welchem die Verschollenheitsfrist endet.
 
 ## § 906
-<!-- {"label":"§ 906","id":"NOR40165297","since":"2014-11-22","amended_by":"BGBl. I Nr. 83/2014"} -->
+<!-- {"label":"§ 906","id":"NOR40167731","since":"2015-01-14","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Inkrafttreten**
 § 906. (1) § 17 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1999 in Kraft.
@@ -5618,6 +5618,18 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (25) § 5 und der Achte Abschnitt des Vierten Buches mit den §§ 455 bis 460 jeweils in der Fassung des Zahlungsverzugsgesetzes, BGBl. I Nr. 50/2013, die Änderung der Abschnittsbezeichnung vor § 454 durch dieses Bundesgesetz sowie die Aufhebung des § 352 durch dieses Bundesgesetz treten mit 16. März 2013 in Kraft. Die genannten Bestimmungen sind in der Fassung des Zahlungsverzugsgesetzes auf Verträge anzuwenden, die ab dem 16. März 2013 geschlossen werden. Auf Verträge, die vor dem 16. März 2013 geschlossen wurden, sind die bisherigen Bestimmungen weiter anzuwenden.
 (26) § 38 Abs. 1, § 39, § 108, § 109, § 112, § 113 Abs. 1, § 116 Abs. 1 und 2, § 117 Abs. 1, § 118 Abs. 2, § 119, § 121, § 127, § 129 Abs. 2, § 131 Z 3 und Z 6, § 133 Abs. 1, § 135, § 140 Abs. 1, § 141 Abs. 1 und Abs. 2, § 160 Abs. 1, § 178, § 179 und § 454 Abs. 1 in der Fassung des GesbR-Reformgesetzes, BGBl. I Nr. 83/2014, treten mit 1. Jänner 2015 in Kraft. § 129 Abs. 3 und § 136 treten mit Ablauf des 31. Dezember 2014 außer Kraft. Soweit im Folgenden nichts anderes bestimmt ist, sind auf Sachverhalte, die sich vor dem 1. Jänner 2015 ereignet haben, die Bestimmungen in ihrer Fassung vor dem GesbR-Reformgesetz weiter anzuwenden.
 (27) Unbeschadet des Vorrangs gesellschaftsvertraglicher Vereinbarungen (§ 108) gelten § 109, § 119 und § 121 in der Fassung des GesbR-Reformgesetzes, BGBl. I Nr. 83/2014, ab 1. Juli 2016 für Gesellschaften, die vor dem 1. Jänner 2015 errichtet wurden, wenn bis zum Ablauf des 30. Juni 2016 keiner der Gesellschafter gegenüber den übrigen Gesellschaftern erklärt, die Anwendung des zuvor geltenden Rechts beibehalten zu wollen. Ab 1. Jänner 2022 gelten die § 109, § 119 und § 121 in der Fassung des GesbR-Reformgesetzes, BGBl. I Nr. 83/2014, unbeschadet des Vorrangs gesellschaftsvertraglicher Vereinbarungen (§ 108) jedenfalls auch für Gesellschaften, die vor dem 1. Jänner 2015 errichtet wurden.
+(28) § 189 Abs. 1, 2 und 4, § 189a, § 196a, § 198 Abs.1 und 7 bis 10, § 201 Abs. 2 und 3, § 203 Abs. 3 bis 5, § 204 Abs. 1a und 2, § 206 Abs. 3, § 207, § 208 Abs. 2, § 209 Abs. 1, § 211, § 212 Abs. 1, § 216, § 221 Abs. 1 bis 5 und 7, § 222 Abs. 1 und 3, § 223 Abs. 3 und 4, § 224 Abs. 2 und 3, § 225 Abs. 3 bis 7, § 226 Abs. 1, 3 und 5, § 227, § 229 Abs. 1 bis 1b, 3, 4 und 6, § 231 Abs. 2 bis 5, § 232 Abs. 2 und 3, §§ 234 bis 238, § 239 Abs. 1 und 2, § 240 bis 242, § 243 Abs. 3, § 243a Abs. 2, § 243c, § 244 Abs. 1, 3, 4 und 7, § 245, § 245a Abs. 1, § 246 Abs. 1 und 3, § 249, § 250 Abs. 3, § 251 Abs. 1 und 2,§ 253 Abs. 1 und 2, § 254 Abs. 1 und 3, § 255 Abs. 2, § 256 Abs. 2, § 257 Abs. 2, § 258, § 259 Abs. 1, § 260 Abs. 2, § 261 Abs. 1 und 2, § 263 Abs. 1 und 2, § 264, § 265 Abs. 1 und 2, § 266, § 267 Abs. 3 und 3b, § 267a, § 267b, § 269, § 270 Abs. 3, § 274, § 277 Abs. 1 bis 3 und 6, § 278 Abs. 1, § 279, § 280, § 281, § 282 Abs. 2a, § 283, § 284 und § 285 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2015 treten mit 20. Juli 2015 in Kraft. Sie sind, soweit im Folgenden nichts Abweichendes angeordnet wird, erstmalig auf Unterlagen der Rechnungslegung für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen. § 205, § 208 Abs. 3, § 226 Abs. 2, § 228, § 230, § 232 Abs. 1 und 4, § 233, § 244 Abs. 6, § 253 Abs. 3 und § 268 Abs. 3 treten mit 20. Juli 2015 außer Kraft. Auf Unterlagen der Rechnungslegung für Geschäftsjahre, die vor dem 1. Jänner 2016 begonnen haben, sind die Bestimmungen in der Fassung vor dem Bundesgesetzes BGBl. I Nr. 22/2015 weiterhin anzuwenden. Unternehmen nach § 243c oder § 267b können einen Bericht oder einen konsolidierten Bericht über Zahlungen an staatliche Stellen bereits für jene Geschäftsjahre erstellen, die nach dem 31. Dezember 2014 beginnen; in diesem Fall wenden sie § 243c oder § 267b in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2015 an.
+(29) Für den Eintritt der Rechtsfolgen des § 221 Abs. 1, 1a und 2 sowie des § 246 Abs. 1 sind die geänderten Größenmerkmale auch für Beobachtungszeiträume nach § 221 Abs. 4 und § 246 Abs. 2 anzuwenden, die vor dem 1. Jänner 2016 liegen.
+(30) Wurde ein Disagio nach § 198 Abs. 7 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 22/2015 nicht als aktiver Rechnungsabgrenzungsposten bilanziert, so unterbleibt die Bildung eines aktiven Rechnungsabgrenzungsposten für diese Verbindlichkeit, bis diese nicht mehr ausgewiesen wird. § 203 Abs. 3 findet erstmals auf Herstellungsvorgänge Anwendung, die in Geschäftsjahren begonnen wurden, die nach dem 31. Dezember 2015 beginnen. Auf Herstellungsvorgänge, die vor dem 1. Jänner 2016 begonnen wurden, ist § 203 Abs. 3 in der bisherigen Fassung anzuwenden. § 203 Abs. 5 und § 261 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2015 sind nur auf Geschäfts(Firmen)werte anzuwenden, die nach dem 31. Dezember 2015 gebildet werden. Auf Geschäfts(Firmen)werte, die vor dem 1. Jänner 2016 gebildet wurden, sind diese Bestimmungen in der bisherigen Fassung anzuwenden.
+(31) Unversteuerte Rücklagen, die nach § 205 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 22/2015 gebildet wurden, sind, soweit die darin enthaltenen passiven latenten Steuern nicht den Rückstellungen zuzuführen sind, im Geschäftsjahr, das nach dem 31. Dezember 2015 beginnt, unmittelbar in die Gewinnrücklagen einzustellen.
+(32) Ist bei einem Vermögensgegenstand eine Abschreibung gemäß § 204 Abs. 2 oder § 207 vorgenommen worden und wurde von der Zuschreibung aufgrund des § 208 Abs. 2 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 22/2015 bisher abgesehen, so ist, wenn die Gründe für die Abschreibung nicht mehr bestehen, im Geschäftsjahr, das nach dem 31. Dezember 2015 beginnt, eine Zuschreibung vorzunehmen. Wird nach § 124b Z 270 des Einkommensteuergesetzes 1988 steuerlich eine Zuschreibungsrücklage gebildet, kann der in dieser Rücklage erfasste Betrag in der Bilanz unter den passiven Rechnungsabgrenzungsposten gesondert ausgewiesen und entsprechend den Vorgaben des § 124b Z 270 des Einkommensteuergesetzes 1988 aufgelöst werden.
+(33) Soweit auf Grund der geänderten Bewertung von langfristigen Verpflichtungen, die die Bildung einer Rückstellung erforderlich machen, und auf Grund des Ansatzes von latenten Steuern aus der erstmaligen Anwendung des § 198 Abs. 9 und 10 und § 258 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2015 eine Zuführung zu den Rückstellungen erforderlich ist, ist dieser Betrag, beginnend mit dem Jahr der Zuführung, über längstens fünf Jahre gleichmäßig verteilt nachzuholen. Es ist zulässig, die gebotene Rückstellung in Abschlüssen für Geschäftsjahre, die nach dem 31. Dezember 2015 beginnen, voll in die Bilanz einzustellen. In diesem Fall kann in der Bilanz unter den aktiven Rechnungsabgrenzungsposten der sich gegenüber der nach dem ersten Satz gebotenen Rückstellung in den einzelnen Jahren ergebende Unterschiedsbetrag gesondert ausgewiesen werden.
+(34) Soweit die erstmalige Anwendung des § 211 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2015 eine Auflösung der Rückstellungen erforderlich macht oder auf Grund der erstmaligen Anwendung des § 198 Abs. 9 und 10 und § 258 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2015 der Ansatz aktiver latenter Steuern erforderlich ist, ist dieser Betrag, beginnend mit dem Jahr der erstmaligen Anwendung dieser Bestimmungen, über längstens fünf Jahre gleichmäßig zu verteilen. Es ist zulässig, den gebotenen Betrag in Abschlüssen für Geschäftsjahre, die nach dem 31. Dezember 2015 beginnen, in vollem Umfang zu bilanzieren. In diesem Fall kann eine Verteilung über längstens fünf Jahre erfolgen, indem der Unterschiedsbetrag zwischen dem vollen Umfang des Betrags und dem nach dem ersten Satz zumindest zu berücksichtigenden Betrag unter den passiven Rechnungsabgrenzungsposten gesondert ausgewiesen wird.
+(35) Gesellschaften, die in Konzernabschlüssen für Geschäftsjahre, die vor dem 1. Jänner 2016 begonnen haben, die Kapitalkonsolidierung nach § 254 Abs. 1 Z 1 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 22/2015 durchgeführt haben, können diese Methode beibehalten; diesfalls ist § 254 Abs. 1, 2 und 3 in der bisherigen Fassung weiterhin anzuwenden. Der Wechsel auf die Konsolidierungsmethode nach § 254 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2015 ist im Sinn des § 250 Abs. 3 dritter Satz gerechtfertigt; die Auswirkungen auf die Vermögens-, Finanz- und Ertragslage sind im Konzernanhang darzustellen.
+(36) Ändern sich bei der erstmaligen Anwendung der Bestimmungen nach dem Bundesgesetz BGBl. I Nr. 22/2015 die bisherige Form der Darstellung oder die bisher angewandten Bewertungsmethoden, so sind § 201 Abs. 2 Z 1 und § 223 Abs. 1 bei der erstmaligen Aufstellung eines Jahres- oder Konzernabschlusses nach den geänderten Vorschriften nicht anzuwenden. Sind bei der erstmaligen Anwendung der Bestimmungen nach dem Bundesgesetz BGBl. I Nr. 22/2015 im Vergleich zur Vorjahresbilanz Angaben einem anderen Posten zuzuordnen als bisher, so sind die Vorjahresbeträge (§ 223 Abs. 2) so zu berechnen, als wären die Bestimmungen nach der neuen Rechtslage schon im Vorjahr angewandt worden. Soweit die Beträge nicht vergleichbar sind, sind die entsprechenden Anhangangaben zu machen.
+(37) §§ 283, 284 und 285 sind auf Verstöße gegen die in § 283 Abs. 1 und § 284 genannten Pflichten anzuwenden, die nach dem 19. Juli 2015 gesetzt werden oder fortdauern. Anträge auf Stundung und Nachlass können ab dem 20. Juli 2015 bei allen Zwangsstrafen gestellt werden; auf bereits anhängige Anträge auf Stundung und Nachlass ist § 285 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2015 sinngemäß anzuwenden.
+(38) § 269, § 270 Abs. 3 und § 274 sind in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2015 auf die Abschlussprüfung von Geschäftsjahren anzuwenden, die nach dem 31. Dezember 2015 beginnen. § 268 Abs. 3 tritt mit 20. Juli 2015 außer Kraft; auf die Abschlussprüfung von Geschäftsjahren, die vor dem 1. Jänner 2016 begonnen haben, sind die Bestimmungen in der Fassung vor dem Bundesgesetzes BGBl. I Nr. 22/2015 weiterhin anzuwenden.“
+(39) § 131 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2015 tritt mit 1. Jänner 2015 in Kraft.
 
 ## § 907
 <!-- {"label":"§ 907","id":"NOR40098026","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->
@@ -5652,10 +5664,16 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (19) Auf vor dem 1. Jänner 2007 errichtete Reedereien sowie vereinbarte Verbodmungen sind die bisher geltenden Bestimmungen weiter anzuwenden.
 
 ## § 908
-<!-- {"label":"§ 908","id":"NOR40070083","since":"2005-10-28","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 908","id":"NOR40167733","since":"2015-01-14"} -->
+
+**Verhältnis zum Recht der Europäischen Union**
+§ 908. Durch die §§ 189 Abs. 1 Z 1 und 2, 189a, 195 Abs. 2, 196, 198, 201, 203 bis 211, 221 bis 227, 231 bis 269, 274 und 277 bis 284 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2015 wird die Richtlinie 2013/34/EU über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG, ABl. Nr. L 182 vom 29. 6. 2013 S. 19, umgesetzt.
+
+## § 909
+<!-- {"label":"§ 909","id":"NOR40167732","since":"2015-01-14","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Vollziehungsklausel**
-§ 908. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+§ 909. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40114069","since":"2009-12-31"} -->
