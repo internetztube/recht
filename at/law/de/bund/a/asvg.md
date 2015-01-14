@@ -1033,7 +1033,7 @@ Ebenso kann die Trägerkonferenz mit einer Mehrheit von drei Vierteln seiner Mit
 § 39. Die nach den §§ 16 bis 20 freiwillig Versicherten haben alle für die Versicherung bedeutsamen Änderungen dem zuständigen Versicherungsträger binnen einer Woche zu melden. Die gemäß § 19a Selbstversicherten haben die Meldungen dem zuständigen Krankenversicherungsträger zu erstatten. Diese Meldungen wirken auch für den Bereich der Pensionsversicherung.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40167612","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
+<!-- {"label":"§ 40","id":"NOR40167700","since":"2015-01-14","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Meldung der Zahlungsempfänger (Leistungswerber)**
 § 40. (1) Die Zahlungsempfänger (§ 106) sind verpflichtet, jede Änderung in den für den Fortbestand der Bezugsberechtigung maßgebenden Verhältnissen sowie jede Änderung ihres Wohnsitzes bzw. des Wohnsitzes des Anspruchsberechtigten, soweit im folgenden nichts anderes bestimmt wird, binnen zwei Wochen dem zuständigen Versicherungsträger anzuzeigen. Personen, die Anspruch haben
@@ -5718,11 +5718,11 @@ Wird ein Mitglied enthoben, ist sein/ihr Stellvertreter für die Dauer eines lau
 § 347a. Gegen einen Bescheid der Paritätischen Schiedskommissionen, der Landesschiedskommissionen und der Bundesschiedskommission und wegen Verletzung ihrer Entscheidungspflicht kann Beschwerde an das Bundesverwaltungsgericht erhoben werden.
 
 ## § 347b
-<!-- {"label":"§ 347b","id":"NOR40153372","since":"2014-01-01","amended_by":"BGBl. I Nr. 130/2013"} -->
+<!-- {"label":"§ 347b","id":"NOR40167637","since":"2015-01-14","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Bundesverwaltungsgericht, Mitwirkung fachkundiger Laienrichter/Laienrichterinnen**
-§ 347b. (1) Die Entscheidung des Bundesverwaltungsgerichts hat in Angelegenheiten nach § 347a durch einen Senat zu erfolgen, der aus dem/der Senatsvorsitzenden und vier fachkundigen Laienrichtern/Laienrichterinnen besteht, wobei davon zwei Ärzte/Ärztinnen sind und zwei spezifische Kenntnisse auf dem Gebiet des Gesundheits- und des Sozialversicherungswesens haben müssen. Für die fachkundigen Laienrichter/Laienrichterinnen ist je ein Stellvertreter/eine Stellvertreterin auf dieselbe Weise zu bestellen.
-(2) Die vier fachkundigen Laienrichter/Laienrichterinnen werden vom Bundeskanzler auf Vorschlag der Österreichischen Ärztekammer und des Hauptverbandes bestellt. Die Österreichische Ärztekammer und der Hauptverband haben in ihren Vorschlägen jeweils einen Arzt/eine Ärztin und einen/eine Experten/Expertin mit spezifischen Kenntnissen im Gesundheits- und Sozialversicherungswesen namhaft zu machen. Im Falle von Beschwerden gegen Bescheide der Paritätischen Schiedskommissionen dürfen Versicherungsvertreter/Versicherungsvertreterinnen und Arbeitnehmer/Arbeitnehmerinnen jenes Versicherungsträgers sowie Angehörige und Arbeitnehmer/Arbeitnehmerinnen jener Ärztekammer, die Vertragsparteien des Gesamtvertrages sind, auf dem ein streitgegenständlicher Einzelvertrag beruht, im jeweiligen Verfahren nicht Laienrichter/Laienrichterin sein; das Gleiche gilt für Personen, die bei der Erarbeitung der Richtline nach § 347 Abs. 5 mitgewirkt haben, wenn in einem Verfahren die Richtlinie anzuwenden ist.“
+§ 347b. (1) Die Entscheidung des Bundesverwaltungsgerichts hat in Angelegenheiten nach § 347a durch einen Senat zu erfolgen, der aus dem/der Senatsvorsitzenden und vier fachkundigen Laienrichtern/Laienrichterinnen besteht, wobei davon zwei Ärzte/Ärztinnen sind und zwei spezifische Kenntnisse auf dem Gebiet des Gesundheits- und des Sozialversicherungswesens haben müssen. Die Zusammensetzung der Laienrichter/Laienrichterinnen im Senat hat das paritätische Nominierungsrecht nach Abs. 2 abzubilden.
+(2) Die fachkundigen Laienrichter/Laienrichterinnen werden vom Bundeskanzler auf Vorschlag der Österreichischen Ärztekammer und des Hauptverbandes bestellt. Die Österreichische Ärztekammer und der Hauptverband haben jeweils in ihren Vorschlägen Ärzte/Ärztinnen und Experten/Expertinnen mit spezifischen Kenntnissen im Gesundheits- und Sozialversicherungswesen namhaft zu machen. Für die fachkundigen Laienrichter/Laienrichterinnen sind Stellvertreter/Stellvertreterinnen in gleicher Anzahl und auf dieselbe Weise zu bestellen. Im Falle von Beschwerden gegen Bescheide der Paritätischen Schiedskommissionen dürfen Versicherungsvertreter/Versicherungsvertreterinnen und Arbeitnehmer/Arbeitnehmerinnen jenes Versicherungsträgers sowie Angehörige und Arbeitnehmer/Arbeitnehmerinnen jener Ärztekammer, die Vertragsparteien des Gesamtvertrages sind, auf dem ein streitgegenständlicher Einzelvertrag beruht, im jeweiligen Verfahren nicht Laienrichter/Laienrichterin sein; das Gleiche gilt für Personen, die bei der Erarbeitung der Richtlinie nach § 347 Abs. 5 mitgewirkt haben, wenn in einem Verfahren die Richtlinie anzuwenden ist.“
 (3) Die Kosten des Verfahrens tragen je zur Hälfte die in Betracht kommende gesetzliche Interessenvertretung und der beteiligte Versicherungsträger (Hauptverband).
 
 ## § 348
@@ -5948,11 +5948,11 @@ Die Empfehlungen der Heilmittel-Evaluierungs-Kommission haben den Kriterien der 
 (5) Das Bundesverwaltungsgericht hat die Entscheidung des Hauptverbandes im Falle des Vorliegens der Voraussetzungen nach § 28 Abs. 2 VwGVG bei Rechtswidrigkeit abzuändern. Der Hauptverband hat im Falle einer Entscheidung des Bundesverwaltungsgerichts nach § 28 Abs. 4 VwGVG innerhalb von 120 Tagen nach Zustellung der Aufhebungsentscheidung neu zu entscheiden, widrigenfalls der Antrag als angenommen gilt oder die Arzneispezialität wieder in den Erstattungskodex aufzunehmen ist oder die Einschränkung der Verschreibbarkeit aufzuheben ist. Für die Zeit der Einholung eines Gutachtens eines/einer unabhängigen Experten/Expertin auf Betreiben des antragstellenden vertriebsberechtigten Unternehmens nach Maßgabe der Verordnung nach § 351g wird der Lauf der Frist von 120 Tagen gehemmt. Wird jedoch eine Entscheidung des Hauptverbandes aufgehoben, mit der ein Antrag wegen mangelnder Erstattungsfähigkeit (§ 351c Abs. 2 und 4) der Arzneispezialität nach § 351c Abs. 1 abgewiesen wurde, beginnt mit dem Tag der Zustellung der Aufhebungsentscheidung an den Hauptverband die Frist nach § 351c Abs. 1 neu zu laufen.
 
 ## § 351i
-<!-- {"label":"§ 351i","id":"NOR40153375","since":"2014-01-01","amended_by":"BGBl. I Nr. 130/2013"} -->
+<!-- {"label":"§ 351i","id":"NOR40167639","since":"2015-01-14","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Bundesverwaltungsgericht, Mitwirkung fachkundiger Laienrichter/Laienrichterinnen**
-§ 351i. (1) In Angelegenheiten nach § 351h hat die Entscheidung des Bundesverwaltungsgerichts durch einen Senat zu erfolgen, der aus dem/der Senatsvorsitzenden und vier fachkundigen Laienrichtern/Laienrichterinnen besteht, wobei zwei davon Fachärzte/Fachärztinnen für Pharmakologie und Toxikologie oder Fachärzte/Fachärztinnen mit dem Additivfach klinische Pharmakologie und zwei Ökonomen/Ökonominnen mit spezifischen Kenntnissen im Gesundheits- und Sozialversicherungsbereich (Gesundheitsökonomen/Gesundheitsökonominnen) sind. Für die fachkundigen Laienrichter/Laienrichterinnen ist je ein Stellvertreter/eine Stellvertreterin auf dieselbe Weise zu bestellen.
-(2) Die vier fachkundigen Laienrichter/Laienrichterinnen werden vom Bundeskanzler auf Vorschlag des Bundesministers für Gesundheit bestellt. Der Bundesminister für Gesundheit hat hierfür Vorschläge der Bundesarbeitskammer und der Wirtschaftskammer Österreich einzuholen. Die Bundesarbeitskammer und die Wirtschaftskammer Österreich haben in ihren Vorschlägen je zwei Fachärzte/Fachärztinnen für Pharmakologie und Toxikologie oder Fachärzte/Fachärztinnen mit dem Additivfach klinische Pharmakologie sowie je zwei Gesundheitsökonomen/Gesundheitsökonominnen namhaft zu machen.
+§ 351i. (1) In Angelegenheiten nach § 351h hat die Entscheidung des Bundesverwaltungsgerichts durch einen Senat zu erfolgen, der aus dem/der Senatsvorsitzenden und vier fachkundigen Laienrichtern/Laienrichterinnen besteht, wobei zwei davon Fachärzte/Fachärztinnen für Pharmakologie und Toxikologie oder Fachärzte/Fachärztinnen mit dem Additivfach klinische Pharmakologie und zwei Ökonomen/Ökonominnen mit spezifischen Kenntnissen im Gesundheits- und Sozialversicherungsbereich (Gesundheitsökonomen/Gesundheitsökonominnen) sind. Die Zusammensetzung der Laienrichter/Laienrichterinnen im Senat hat das paritätische Nominierungsrecht nach Abs. 2 abzubilden.
+(2) Die fachkundigen Laienrichter/Laienrichterinnen werden vom Bundeskanzler auf Vorschlag des Bundesministers für Gesundheit bestellt. Der Bundesminister für Gesundheit hat hierfür Vorschläge der Bundesarbeitskammer und der Wirtschaftskammer Österreich einzuholen. Die Bundesarbeitskammer und die Wirtschaftskammer Österreich haben jeweils in ihren Vorschlägen Fachärzte/Fachärztinnen für Pharmakologie und Toxikologie oder Fachärzte/Fachärztinnen mit dem Additivfach Klinische Pharmakologie sowie Gesundheitsökonomen/Gesundheitsökonominnen namhaft zu machen. Für die fachkundigen Laienrichter/Laienrichterinnen sind Stellvertreter/Stellvertreterinnen in gleicher Anzahl und auf dieselbe Weise zu bestellen.
 (3) Sachverhalte, die ein Naheverhältnis zur Sozial- oder Privatversicherung oder zu Pharmaunternehmen begründen könnten, sind vor der Bestellung sowie nach ihrem Eintreten gegenüber dem Bundesverwaltungsgericht und dem Bundesminister für Gesundheit offen zu legen. Mitglieder der Heilmittel-Evaluierungs-Kommission nach § 351g Abs. 3 und Arbeitnehmer/Arbeitnehmerinnen des Hauptverbandes sind als Laienrichter/Laienrichterinnen (Stellvertreter/Stellvertreterinnen) ausgeschlossen.
 
 ## § 351j
@@ -10435,7 +10435,7 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 (2) Bis 31. Dezember 2016 ist § 4 Abs. 1 Z 5 auch auf Schülerinnen und Schüler, die in Ausbildung zum medizinisch-technischen Fachdienst im Sinne des Bundesgesetzes über die Regelung des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste, BGBl. Nr. 102/1961, stehen, anzuwenden.
 
 ## § 669
-<!-- {"label":"§ 669","id":"NOR40163073","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
+<!-- {"label":"§ 669","id":"NOR40167735","since":"2015-01-14","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Schlussbestimmungen zu Art. 5 des Bundesgesetzes BGBl. I Nr. 3/2013 (78. Novelle)**
 § 669. (1) Es treten in Kraft:
@@ -10444,9 +10444,9 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 - 3. mit 1. Jänner 2016 § 79c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2013;
 - 4. rückwirkend mit 1. Juni 2012 die §§ 252 Abs. 2 Z 3 und 292 Abs. 4 lit. r in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2013.
 (2) Die §§ 253e, 256, 270a und 276e treten mit Ablauf des 31. Dezember 2013 außer Kraft.
-(3) Die Selbstversicherung in der Pensionsversicherung nach § 18a kann auf Antrag von Personen, die irgendwann in der Zeit zwischen dem 1. Jänner 1988 und dem 31. Dezember 2012 die Voraussetzungen für diese Selbstversicherung erfüllt haben, nachträglich beansprucht werden, und zwar - zurückgerechnet vom Tag der Antragstellung - für alle oder einzelne Monate, längstens jedoch für 120 Monate, in denen die genannten Voraussetzungen vorlagen. § 18 Abs. 2 ist sinngemäß anzuwenden.
+(3) Die Selbstversicherung in der Pensionsversicherung nach § 18a kann auf Antrag von Personen, die irgendwann in der Zeit zwischen dem 1. Jänner 1988 und dem 31. Dezember 2012 die Voraussetzungen für diese Selbstversicherung erfüllt haben, nachträglich beansprucht werden, und zwar – zurückgerechnet vom Tag der Antragstellung – für alle oder einzelne Monate, längstens jedoch für 120 Monate, in denen die genannten Voraussetzungen vorlagen. § 18 Abs. 2 ist sinngemäß anzuwenden.
 (4) Die Krankenversicherungsträger haben die Aufwendungen, die durch die Einführung des Rehabilitationsgeldes nach § 143a bis zum 31. Dezember 2015 entstanden sind, gemeinsam mit den Pensionsversicherungsträgern bis zum 31. März 2016 zu evaluieren. Der Evaluierungsbericht ist dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz und dem Bundeministerium für Gesundheit vorzulegen.
-(5) Auf Personen, die am 1. Jänner 2014 das 50. Lebensjahr bereits vollendet haben, sind die §§ 222 Abs. 1 und 2, 251a Abs. 1, 253e, 254 Abs. 1 Z 1 und 2, 256, 270a, 271 Abs. 1 Z 1 und 2 sowie Abs. 3, 276e, 277 Abs. 2, 279 Abs. 1 Z 1 und 2 sowie Abs. 3, 301 Abs. 1, 306 Abs. 1, 362 Abs. 2 und 367 Abs. 1 in der am 31. Dezember 2013 geltenden Fassung weiterhin anzuwenden.
+(5) Auf Personen, die das 50. Lebensjahr bereits vor dem 1. Jänner 2014 vollendet haben, sind die §§ 222 Abs. 1 und 2, 251a Abs. 1, 253e, 254 Abs. 1 Z 1 und 2, 256, 270a, 271 Abs. 1 Z 1 und 2 sowie Abs. 3, 276e, 277 Abs. 2, 279 Abs. 1 Z 1 und 2 sowie Abs. 3, 301 Abs. 1, 306 Abs. 1, 362 Abs. 2 und 367 Abs. 1 in der am 31. Dezember 2013 geltenden Fassung weiterhin anzuwenden.
 (6) Auf Personen, die am 31. Dezember 2013 eine zeitlich befristet zuerkannte Pension aus dem Versicherungsfall der geminderten Arbeitsfähigkeit beziehen, ist § 256 in der am 31. Dezember 2013 geltenden Fassung bis zum Ablauf der jeweiligen Befristung weiterhin anzuwenden.
 (6a) Hat eine Person nach Abs. 6 unmittelbar nach dem Ende der befristet zuerkannten Pension aus dem Versicherungsfall der geminderten Arbeitsfähigkeit Anspruch auf Rehabilitationsgeld, so ist § 143a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2013 so anzuwenden, dass das Rehabilitationsgeld im Ausmaß der zuletzt bezogenen, um 11,5 % erhöhten Invaliditäts- oder Berufsunfähigkeitspension gebührt, und zwar einschließlich der dazu geleisteten Ausgleichszulage (§ 293 Abs. 1) und der dazu geleisteten Kinderzuschüsse (§ 262). Der Pensionsversicherungsträger hat die Höhe des Rehabilitationsgeldes rückwirkend von Amts wegen neu festzusetzen, wenn das bereits zuerkannte Rehabilitationsgeld niedriger ist als die zuletzt bezogene Invaliditäts- oder Berufsunfähigkeitspension im Sinne des ersten Satzes.
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 46/2014)
@@ -10584,10 +10584,30 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 § 686. § 252 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2014 tritt mit 1. Juli 2014 in Kraft.
 
 ## § 687
-<!-- {"label":"§ 687","id":"NOR40165608","since":"2014-11-22","amended_by":"BGBl. I Nr. 82/2014"} -->
+<!-- {"label":"§ 687","id":"NOR40167651","since":"2015-01-14","amended_by":"BGBl. I Nr. 2/2015"} -->
 
-**Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 82/2014**
+**Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 82/2014**
 § 687. Die §§ 81 Abs. 2b, 342b, 343d Abs. 1 Z 4 und 460 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2014 treten mit 1. Jänner 2015 in Kraft.
+
+## § 688
+<!-- {"label":"§ 688","id":"NOR40167705","since":"2015-01-14","amended_by":"BGBl. I Nr. 2/2015"} -->
+
+**Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 2/2015 (84. Novelle)**
+§ 688. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2015 in Kraft:
+- 1. mit 1. Jänner 2015 die §§ 18a Abs. 1 und 3, 68a Abs. 1, 76b Abs. 5a, 77 Abs. 7, 86 Abs. 3 Z 2, 89 Abs. 1 Z 3 und Abs. 2, 108e Abs. 9 Z 1 bis 3, 143a Abs. 1 bis 5, 248c Abs. 2, 324 Abs. 4 und 414 Abs. 4;
+- 2. rückwirkend mit 1. Jänner 2014 die §§ 26 Abs. 1 Z 3 und 4, 36 Abs. 1 Z 13a, 40 Abs. 3, 44 Abs. 6 lit. a, 49 Abs. 6, 86 Abs. 6, 99 Abs. 1a und 3 Z 1 lit. b, 103 Abs. 1 Z 4 und 5, 104 Abs. 1, 222 Abs. 3, 248a, 254 Abs. 1 Z 2, 255 Abs. 2 und 4 Z 1a, 255a, 255b samt Überschrift, 271 Abs. 1 Z 2, 273a, 273b samt Überschrift, 279 Abs. 1 Z 2, 280a, 280b samt Überschrift, 332 Abs. 1a, 348d Abs. 3, 354 Z 4a und 5, 361 Abs. 1 und 5, 362 Abs. 4 Z 1, 366 Abs. 4, 367 Abs. 4, 459h Abs. 2, 459i Abs. 1 bis 5 und 545 sowie die Überschrift zu § 675.
+(2) Die §§ 18a Abs. 2 Z 1 und 76b Abs. 4 treten mit Ablauf des 31. Dezember 2014 außer Kraft.
+(3) Abweichend von § 76b Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2015 beträgt die monatliche Beitragsgrundlage für Selbstversicherte nach § 18a
+- 1. im Kalenderjahr 2015 1 214 €;
+- 2. im Kalenderjahr 2016 1 323 €;
+- 3. im Kalenderjahr 2017 1 432 €;
+- 4. im Kalenderjahr 2018 1 541 €.
+(4) Abweichend von § 77 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2015 sind die Beiträge für die nach § 18a Selbstversicherten zu tragen:
+- 1. im Kalenderjahr 2015 zu 91% vom Ausgleichsfonds für Familienbeihilfen und zu 9% vom Bund;
+- 2. im Kalenderjahr 2016 zu 83,5% vom Ausgleichsfonds für Familienbeihilfen und zu 16,5% vom Bund;
+- 3. im Kalenderjahr 2017 zu 77% vom Ausgleichsfonds für Familienbeihilfen und zu 23% vom Bund;
+- 4. im Kalenderjahr 2018 zu 72% vom Ausgleichsfonds für Familienbeihilfen und zu 28% vom Bund.
+(5) Der Hauptverband hat die Aufwendungen, die durch die Änderungen der Bestimmungen über die Selbstversicherung in der Pensionsversicherung für Zeiten der Pflege eines behinderten Kindes (§§ 18a Abs. 1 bis 3, 76b Abs. 5a und 77 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2015) bis zum 31. Dezember 2016 entstanden sind, bis zum 31. März 2017 zu evaluieren. Die dafür erforderlichen Daten sind dem Hauptverband von den zuständigen Behörden zu übermitteln. Der Evaluierungsbericht ist dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz vorzulegen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
