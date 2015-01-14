@@ -5723,6 +5723,17 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 **Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 56/2014**
 § 347. § 119 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2014 tritt mit 1. Juli 2014 in Kraft.
 
+## § 348
+<!-- {"label":"§ 348","id":"NOR40167821","since":"2015-01-14","amended_by":"BGBl. I Nr. 2/2015"} -->
+
+**Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 2/2015 (43. Novelle)**
+§ 348. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2015 in Kraft:
+- 1. mit 1. Jänner 2015 die §§ 2 Abs. 1 Z 2 und 4 sowie Abs. 5 Z 1 lit. a und b sowie Abs. 7, 11 Abs. 1 Z 2 und Abs. 1a, 23 Abs. 1, 2, 9 und 10, 33c Abs. 1, 39a, 54 Abs. 1 Z 3 sowie Abs. 2 und 3 sowie 134 Abs. 2;
+- 2. rückwirkend mit 1. Jänner 2014 die §§ 124 Abs. 2, 133 und 182 Z 3.
+(2) § 2 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2015 ist nicht anzuwenden
+- 1. auf die Anrechnung von Ersatzzeiten nach § 107 Abs. 1 Z 1;
+- 2. auf bereits am 31. Dezember 2014 bestehende Pflichtversicherungen nach § 2 Abs. 1 Z 2, und zwar so lange, als sich der maßgebliche Sachverhalt für diese Pflichtversicherungen nicht ändert.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
