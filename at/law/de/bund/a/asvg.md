@@ -1037,7 +1037,7 @@ Ebenso kann die Trägerkonferenz mit einer Mehrheit von drei Vierteln seiner Mit
 
 **Meldung der Zahlungsempfänger (Leistungswerber)**
 § 40. (1) Die Zahlungsempfänger (§ 106) sind verpflichtet, jede Änderung in den für den Fortbestand der Bezugsberechtigung maßgebenden Verhältnissen sowie jede Änderung ihres Wohnsitzes bzw. des Wohnsitzes des Anspruchsberechtigten, soweit im folgenden nichts anderes bestimmt wird, binnen zwei Wochen dem zuständigen Versicherungsträger anzuzeigen. Personen, die Anspruch haben
-- 1. auf Geldleistungen aus den Versicherungsfällen der Arbeitsunfähigkeit infolge Krankheit oder der Mutterschaft,
+- 1. auf Kranken- oder Wochen- oder Rehabilitationsgeld,
 - 2. auf Pensionen aus der Pensionsversicherung mit Ausnahme der Ansprüche auf Knappschaftspensionen und Knappschaftssold sowie Waisenpensionen,
 haben während des Leistungsbezuges jede Aufnahme einer Erwerbstätigkeit sowie die Höhe des Erwerbseinkommens und jede Änderung der Höhe des Erwerbseinkommens binnen sieben Tagen zu melden, soweit dies für den Fortbestand und das Ausmaß der Bezugsberechtigung maßgebend ist. Einkommensänderungen, die auf Grund der alljährlichen Rentenanpassung in der Kriegsopfer- und Heeresversorgung bewirkt werden, unterliegen nicht der Anzeigeverpflichtung.
 (2) Abs. 1 gilt auch für Personen,
