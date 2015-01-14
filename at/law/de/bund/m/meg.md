@@ -200,10 +200,10 @@ weiterzugeben.
 (4) Verordnungen, die vom Bundesamt für Eich- und Vermessungswesen auf Grund dieses Gesetzes erlassen werden, sind in dem in elektronischer Form herauszugebenden „Amtsblatt für das Eichwesen“ kundzumachen und unter der Webadresse www.bev.gv.at zur Abfrage bereit zu halten. Die Verordnungen treten, soweit darin nicht ein späteres Inkrafttreten angeordnet ist, mit Ablauf des Tages der Freigabe zur Abfrage in Kraft. Jede Nummer des Amtsblattes hat diesen Tag zu enthalten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40124097","since":"2010-12-31","amended_by":"BGBl. I Nr. 115/2010"} -->
+<!-- {"label":"§ 5","id":"NOR40167920","since":"2015-01-14"} -->
 
-§ 5. (1) Im Bundesministerium für Wirtschaft, Familie und Jugend ist ein Metrologiebeirat einzusetzen.
-(2) Der Metrologiebeirat hat den Bundesminister für Wirtschaft, Familie und Jugend in allen Angelegenheiten des Mess- und Eichwesens zu beraten. Diese Beratung erfolgt insbesondere betreffend folgender Belange im Bereich der Metrologie:
+§ 5. (1) Im Bundesministerium für Wissenschaft, Forschung und Wirtschaft ist ein Metrologiebeirat einzusetzen.
+(2) Der Metrologiebeirat hat den Bundesminister für Wissenschaft, Forschung und Wirtschaft in allen Angelegenheiten des Mess- und Eichwesens zu beraten. Diese Beratung erfolgt insbesondere betreffend folgender Belange im Bereich der Metrologie:
 - 1. Verbesserung der messtechnischen Infrastruktur in Österreich,
 - 2. Fragestellungen der europäischen Rechtsetzung,
 - 3. Koordination der Forschung und Entwicklung,
@@ -213,12 +213,12 @@ weiterzugeben.
 - 1. je ein Mitglied und ein Ersatzmitglied des
   - a) Bundeskanzleramtes;
   - b) Bundesministeriums für Finanzen;
-  - c) Bundesministeriums für europäische und internationale Angelegenheiten;
-  - d) Bundesministeriums für Wirtschaft, Familie und Jugend;
+  - c) Bundesministeriums für Europa, Integration und Äußeres;
+  - d) Bundesministeriums für Wissenschaft, Forschung und Wirtschaft;
   - e) Bundesministeriums für Gesundheit;
   - f) Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft;
   - g) Bundesministeriums für Arbeit, Soziales und Konsumentenschutz;
-  - h) Bundesministeriums für Wissenschaft und Forschung;
+  - h) Bundesministeriums für Familien und Jugend;
   - i) Bundesministeriums für Inneres;
   - j) Bundesministeriums für Verkehr, Innovation und Technologie;
 - 2. drei Mitglieder des Bundesamtes für Eich- und Vermessungswesen;
@@ -228,7 +228,7 @@ weiterzugeben.
 - 6. ein Mitglied, das von der Präsidentenkonferenz der Landwirtschaftskammern Österreichs bestellt wird sowie
 - 7. ein Mitglied, das vom österreichischen Seniorenrat bestellt wird.
 (4) Bei Bedarf kann der Beirat weitere Fachexperten beiziehen.
-(5) Bestimmungen über die Mitgliedschaft und die Geschäftsordnung des Metrologiebeirates sowie Einberufung, Leitung und Ablauf der Sitzungen sind vom Bundesminister für Wirtschaft, Familie und Jugend durch Verordnung festzulegen.
+(5) Bestimmungen über die Mitgliedschaft und die Geschäftsordnung des Metrologiebeirates sowie Einberufung, Leitung und Ablauf der Sitzungen sind vom Bundesminister für Wissenschaft, Forschung und Wirtschaft durch Verordnung festzulegen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12155530","since":"1994-08-20","amended_by":"BGBl. Nr. 636/1994"} -->
@@ -243,7 +243,7 @@ weiterzugeben.
 (4) Auf Nichtselbsttätigen Waagen, die nicht der Eichpflicht unterliegen, müssen zumindest die Höchstlast in der Form „Max ...“ und der Hersteller angegeben sein.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40124088","since":"2010-12-31","amended_by":"BGBl. I Nr. 115/2010"} -->
+<!-- {"label":"§ 8","id":"NOR40167921","since":"2015-01-14","amended_by":"BGBl. I Nr. 10/2015"} -->
 
 **1. Meßgeräte im amtlichen und im rechtsgeschäftlichen Verkehr**
 § 8. (1) Der Eichpflicht unterliegen die nachstehend genannten Meßgeräte, wenn sie im amtlichen oder im rechtsgeschäftlichen Verkehr verwendet oder bereitgehalten werden:
@@ -278,17 +278,17 @@ weiterzugeben.
 - 7. zur Erstattung von Gutachten für gerichtliche Verfahren oder Schiedsgerichtsverfahren sowie von Gutachten für amtliche Zwecke.
 (4) Der Eichpflicht unterliegen die im Abs. 1 Z 2 angeführten Gewichtsstücke und Waagen auch dann, wenn sie in öffentlichen Wägeanstalten verwendet oder bereitgehalten werden.
 (5) Die im Abs. 1 genannten Messgeräte unterliegen nicht der Eichpflicht, wenn sie ausschließlich zur Herstellung von Fertigpackungen dienen und ein festgelegtes und dokumentiertes Kontrollverfahren angewendet sowie geeichte Kontrollmessgeräte verwendet werden.
-(6) Viehwaagen, das sind Waagen zur Bestimmung der Masse von Lebendvieh mit einer Höchstlast bis zu 1 500 kg, die nur für den innerbetrieblichen Gebrauch verwendet werden, unterliegen nicht der Eichpflicht. Diese Waagen müssen deutlich und gut sichtbar die Aufschrift „Nicht zulässig im rechtsgeschäftlichen Verkehr” tragen und sind der Eichbehörde zu melden.
+(6) Viehwaagen, das sind Waagen zur Bestimmung der Masse von Lebendvieh mit einer Höchstlast bis zu 1 500 kg, die nur für den innerbetrieblichen Gebrauch verwendet werden, unterliegen nicht der Eichpflicht. Diese Waagen müssen deutlich und gut sichtbar die Aufschrift „Nicht zulässig im rechtsgeschäftlichen Verkehr tragen und sind der Eichbehörde zu melden.
 (7) Nicht der Eichpflicht unterliegen die Messgeräte in folgenden Stellen:
 - 1. Eichstellen (§ 35),
-- 2. Kalibrierstellen (§ 58),
-- 3. Prüfstellen (Akkreditierungsgesetz – AkkG, BGBl. Nr. 468/1992, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 85/2002),
-- 4. Überwachungsstellen (AkkG),
-- 5. Erstprüfstellen (Kesselgesetz, BGBl. Nr. 211/1992, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 80/2007),
+- 2. Kalibrierstellen (Akkreditierungsgesetz 2012 – AkkG 2012, BGBl. I Nr. 28/2012 in der jeweils geltenden Fassung),
+- 3. Prüfstellen (AkkG 2012),
+- 4. Inspektionsstellen (AkkG 2012),
+- 5. Erstprüfstellen (Kesselgesetz, BGBl. Nr. 211/1992, in der jeweils geltenden Fassung),
 - 6. Kesselprüfstellen (Kesselgesetz),
 - 7. Werksprüfstellen (Kesselgesetz),
 - 8. Bundesamt für Eich- und Vermessungswesen sowie diesem nachgeordnete Ämter und Dienststellen.
-(8) (Anm.: aufgehoben durch BGBl. I Nr. 85/2002)
+(8) Nicht eichpflichtig sind Messgeräte des § 8 Abs. 1 Z 4 lit. a bis c, die den Bestimmungen über Verfahren für Interoperabilitätskomponenten im 2. Hauptstück des 8. Teiles des Eisenbahngesetzes 1957 – EisbG, BGBl. Nr. 60/1957 in der jeweils geltenden Fassung, unterliegen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12145306","since":"1973-04-14","amended_by":"BGBl. Nr. 174/1973"} -->
@@ -313,17 +313,17 @@ weiterzugeben.
 - 5. Meßgeräte zur Bestimmung der Aktivität von Radionukliden, wenn sie in der Heilkunde verwendet oder bereitgehalten werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40124090","since":"2010-12-31","amended_by":"BGBl. I Nr. 115/2010"} -->
+<!-- {"label":"§ 12","id":"NOR40167922","since":"2015-01-14","amended_by":"BGBl. I Nr. 10/2015"} -->
 
-§ 12. Medizinprodukte mit Messfunktion im Sinne des Medizinproduktegesetzes, BGBl. Nr. 657/1996, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 143/2009, die gemäß § 11 Z 3 oder gemäß § 11 Z 5 der Eichpflicht unterliegen, sind nach den Bestimmungen des Medizinproduktgesetzes erstmalig in den Verkehr zu bringen oder in Betrieb zu nehmen. Die CE-Kennzeichnung im Sinne des Medizinproduktgesetzes ist der österreichischen Ersteichung gleichwertig. Die Nacheichpflicht bleibt davon unberührt.
+§ 12. Medizinprodukte mit Messfunktion im Sinne des Medizinproduktegesetzes, BGBl. Nr. 657/1996, in der jeweils geltenden Fassung, die gemäß § 11 Z 3 oder gemäß § 11 Z 5 der Eichpflicht unterliegen, sind nach den Bestimmungen des Medizinproduktgesetzes erstmalig in den Verkehr zu bringen oder in Betrieb zu nehmen. Die CE-Kennzeichnung im Sinne des Medizinproduktgesetzes ist der österreichischen Ersteichung gleichwertig. Die Nacheichpflicht bleibt davon unberührt.
 
 ## § 12b
-<!-- {"label":"§ 12b","id":"NOR40124091","since":"2010-12-31","amended_by":"BGBl. I Nr. 115/2010"} -->
+<!-- {"label":"§ 12b","id":"NOR40167923","since":"2015-01-14","amended_by":"BGBl. I Nr. 10/2015"} -->
 
 § 12b. (1) Messgeräte für ionisierende Strahlung, die von Dosismessstellen bei individuellen Dosisüberwachungen sowie bei Inkorporationsüberwachungen von beruflich strahlenexponierten Personen eingesetzt werden, dürfen von diesen nur dann ausgegeben und ausgewertet werden, wenn diese Dosismessstelle durch das Bundesamt für Eich- und Vermessungswesen zugelassen wurden und die Messgeräte regelmäßig einer messtechnischen Kontrolle (Abs. 2 und 3) durch das Bundesamt für Eich- und Vermessungswesen unterzogen wurde.
 (2) Die messtechnische Kontrolle für Messgeräte zur individuellen Dosisüberwachung (Dosimeter) ist auf Antrag der Dosismessstelle vom Bundesamt für Eich- und Vermessungswesen durch mindestens jährliche stichprobenweise Prüfung von der Dosismessstelle ausgegebenen Dosimeter vorzunehmen. Die Prüfung hat sich auf 1% der monatlich ausgegebenen Dosimeter, jedoch auf mindestens 20 Stück, höchstens jedoch 100 Stück zu erstrecken.
 (3) Die messtechnische Kontrolle für Messgeräte zur Inkorporationsüberwachung ist auf Antrag der Dosismessstelle vom Bundesamt für Eich- und Vermessungswesen durch jährliche Vergleichsmessungen durchzuführen.
-(4) Das Bundesamt für Eich- und Vermessungswesen hat in den Eichvorschriften die messtechnischen Bedingungen für die Zulassung und die Aufhebung der Zulassung von Dosismessstellen festzulegen, wobei auf § 38 Abs. 2 dieses Bundesgesetzes und § 34 Abs. 3 des Strahlenschutzgesetzes, BGBl. Nr. 227/1969, idF des Strahlenschutz-EU-Anpassungsgesetzes, BGBl. I Nr. 146/2002, Bedacht zu nehmen ist. Die näheren Bestimmungen über die Durchführung der messtechnischen Kontrolle sind in den Eichvorschriften festzulegen.
+(4) Das Bundesamt für Eich- und Vermessungswesen hat in den Eichvorschriften die messtechnischen Bedingungen für die Zulassung und die Aufhebung der Zulassung von Dosismessstellen festzulegen, wobei auf § 38 Abs. 2 dieses Bundesgesetzes und § 34 Abs. 1 des Strahlenschutzgesetzes, BGBl. Nr. 227/1969 in der jeweils geltenden Fassung, Bedacht zu nehmen ist. Die näheren Bestimmungen über die Durchführung der messtechnischen Kontrolle sind in den Eichvorschriften festzulegen.
 (5) Die Bestimmungen der eichpolizeilichen Revision (Abschnitt E) sind sinngemäß anzuwenden.
 
 ## § 12c
@@ -424,10 +424,10 @@ bei allen Meßgeräten, soweit in den Z 1 und 3 bis 9 nicht ausdrücklich eine a
 - 14. Ultraschallgaszähler mit einer maximalen Durchfluss-Stärke größer als 65 m3/h.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40124096","since":"2010-12-31","amended_by":"BGBl. I Nr. 115/2010"} -->
+<!-- {"label":"§ 18","id":"NOR40167924","since":"2015-01-14","amended_by":"BGBl. I Nr. 10/2015"} -->
 
 **5. Ermächtigungen**
-§ 18. Der Bundesminister für Wirtschaft, Familie und Jugend ist ermächtigt, durch Verordnung
+§ 18. Der Bundesminister für Wissenschaft, Forschung und Wirtschaft ist ermächtigt, durch Verordnung
 - 1. im Einvernehmen mit den beteiligten Bundesministern anzuordnen, daß bestimmte eichpflichtige Meßgeräte nur geeicht in den Handel gebracht werden dürfen,
 - 2. die gemäß § 15 bestehende Nacheichfrist hinsichtlich bestimmter Meßgeräte
   - a) um höchstens das Einfache der dort jeweils festgelegten Nacheichfrist zu verlängern, wenn die Richtigkeit und Zuverlässigkeit dieser Meßgeräte für diesen Zeitraum gewährleistet ist,
@@ -437,7 +437,6 @@ bei allen Meßgeräten, soweit in den Z 1 und 3 bis 9 nicht ausdrücklich eine a
   - a) Verfahren zur Feststellung der Konformität von Messgeräten mit bestimmten Rechtsvorschriften (Konformitätsbewertungsverfahren), sofern sie in einer Richtlinie der Europäischen Union vorgeschrieben sind,
   - b) die Anforderungen an Stellen, die in diese Verfahren eingebunden sind,
   - c) Konformitätskennzeichnungen, die der Zulassungsbezeichnung zur Eichung und dem Eichstempel als gleichwertig anzusehen sind.
-festzulegen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12153051","since":"1992-04-25","amended_by":"BGBl. Nr. 213/1992"} -->
@@ -453,9 +452,9 @@ festzulegen.
 § 20. Zum entgeltlichen Ausschank von bestimmten gemäß § 21 Z 1 durch Verordnung festzulegenden Getränken sind Schankgefäße oder Ausschankmaße zu verwenden. Schankgefäße oder Ausschankmaße sind Hohlmaße, die für die Bestimmung eines festgelegten Volumens einer zum sofortigen Verbrauch abzugebenden Flüssigkeit (ausgenommen Arzneimittel) ausgelegt sind. Sie müssen die durch Verordnung festgelegten Anforderungen erfüllen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40124099","since":"2010-12-31","amended_by":"BGBl. I Nr. 115/2010"} -->
+<!-- {"label":"§ 21","id":"NOR40167925","since":"2015-01-14","amended_by":"BGBl. I Nr. 10/2015"} -->
 
-§ 21. Durch Verordnung des Bundesministers für Wirtschaft, Familie und Jugend sind festzulegen:
+§ 21. Durch Verordnung des Bundesministers für Wissenschaft, Forschung und Wirtschaft sind festzulegen:
 - 1. die Getränke, die gemäß § 20 in Schankgefäßen oder Ausschankmaßen ausgeschenkt werden müssen,
 - 2. die spezifischen Anforderungen an Schankgefäße sowie Ausschankmaße, insbesondere
   - a) die Werkstoffe und Nenninhalte,
@@ -500,9 +499,9 @@ wenn die Nennfüllmenge angegeben ist und die Füllmenge den gemäß § 27 festg
 (2) Abs. 1 gilt nicht, soweit andere Rechtsvorschriften Bestimmungen über eine Mengenkennzeichnung enthalten.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40124101","since":"2010-12-31","amended_by":"BGBl. I Nr. 115/2010"} -->
+<!-- {"label":"§ 27","id":"NOR40167926","since":"2015-01-14","amended_by":"BGBl. I Nr. 10/2015"} -->
 
-§ 27. Der Bundesminister für Wirtschaft, Familie und Jugend kann unter Bedachtnahme auf den Stand der Wissenschaft und Technik, völkerrechtliche Verpflichtungen der Republik Österreich, vergleichbare Vorschriften des Auslandes sowie Richtlinien internationaler Organisationen und Staatengemeinschaften folgende Anforderungen durch Verordnung festlegen:
+§ 27. Der Bundesminister für Wissenschaft, Forschung und Wirtschaft kann unter Bedachtnahme auf den Stand der Wissenschaft und Technik, völkerrechtliche Verpflichtungen der Republik Österreich, vergleichbare Vorschriften des Auslandes sowie Richtlinien internationaler Organisationen und Staatengemeinschaften folgende Anforderungen durch Verordnung festlegen:
 - 1. die bestimmten Füllgütern zugeordneten Nennfüllmengen,
 - 2. die zulässigen Abweichungen und Streuungen der Füllmengen von Fertigpackungen von den Nennfüllmengen,
 - 3. die zulässigen Nennfüllmengen, die zulässigen Volumina oder Abmessungen von Behältnissen,
@@ -521,9 +520,9 @@ wenn die Nennfüllmenge angegeben ist und die Füllmenge den gemäß § 27 festg
 - 16. den Befüllungsgrad von Verpackungen, also das Verhältnis von Nennfüllmenge und Packmittelvolumen für bestimmte Füllgüter.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40124102","since":"2010-12-31","amended_by":"BGBl. I Nr. 115/2010"} -->
+<!-- {"label":"§ 28","id":"NOR40167927","since":"2015-01-14","amended_by":"BGBl. I Nr. 10/2015"} -->
 
-§ 28. Der Bundesminister für Wirtschaft, Familie und Jugend kann unter Bedachtnahme auf die Erfordernisse der Meßtechnik und vergleichbare Vorschriften des Auslandes zur Erleichterung des Handels mit Fertigpackungen durch Verordnung festlegen:
+§ 28. Der Bundesminister für Wissenschaft, Forschung und Wirtschaft kann unter Bedachtnahme auf die Erfordernisse der Meßtechnik und vergleichbare Vorschriften des Auslandes zur Erleichterung des Handels mit Fertigpackungen durch Verordnung festlegen:
 - 1. daß die Vorschriften betreffend Fertigpackungen nicht anzuwenden sind auf
   - a) Fertigpackungen, die ausgeführt werden,
   - b) Gratisproben und geeichte Behältnisse,
@@ -538,16 +537,16 @@ wenn die Nennfüllmenge angegeben ist und die Füllmenge den gemäß § 27 festg
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 85/2002)
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40149995","since":"2014-01-01","amended_by":"BGBl. I Nr. 129/2013"} -->
+<!-- {"label":"§ 32","id":"NOR40167928","since":"2015-01-14","amended_by":"BGBl. I Nr. 10/2015"} -->
 
 **Abschnitt C**
 **Eichung.**
 **1. Organisation.**
-§ 32. (1) Die nach diesem Bundesgesetz erforderlichen behördlichen Aufgaben werden, soweit nicht der Bundesminister für Wirtschaft, Familie und Jugend hierfür zuständig ist, von den Eichbehörden besorgt.
+§ 32. (1) Die nach diesem Bundesgesetz erforderlichen behördlichen Aufgaben werden, soweit nicht der Bundesminister für Wissenschaft, Forschung und Wirtschaft hierfür zuständig ist, von den Eichbehörden besorgt.
 (2) Eichbehörden sind das Bundesamt für Eich- und Vermessungswesen und die ihm nachgeordneten Eichämter.
-(3) Die Eichbehörden unterstehen dem Bundesminister für Wirtschaft, Familie und Jugend.
+(3) Die Eichbehörden unterstehen dem Bundesminister für Wissenschaft, Forschung und Wirtschaft.
 (4) Das Bundesamt für Eich- und Vermessungswesen hat seinen Sitz in Wien. Sein Wirkungsbereich erstreckt sich auf das gesamte Bundesgebiet.
-(5) Die Errichtung, die Auflassung, den Sitz und den Umfang der fachlichen Befugnisse der Eichämter bestimmt der Bundesminister für Wirtschaft, Familie und Jugend durch Verordnung.
+(5) Die Errichtung, die Auflassung, den Sitz und den Umfang der fachlichen Befugnisse der Eichämter bestimmt der Bundesminister für Wissenschaft, Forschung und Wirtschaft durch Verordnung.
 (6) Über Rechtsmittel gegen Bescheide der Eichbehörden entscheidet das Bundesverwaltungsgericht. Über Rechtsmittel in Verfahren gemäß § 63 entscheidet das Verwaltungsgericht des Landes.
 
 ## § 33
@@ -566,13 +565,13 @@ wenn die Nennfüllmenge angegeben ist und die Füllmenge den gemäß § 27 festg
 § 34. Das Bundesamt für Eich- und Vermessungswesen ist befugt, in besonderen Fällen die Tätigkeit der Eichämter selbst zu übernehmen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40124105","since":"2011-07-01","amended_by":"BGBl. I Nr. 115/2010"} -->
+<!-- {"label":"§ 35","id":"NOR40167929","since":"2015-01-14","amended_by":"BGBl. I Nr. 10/2015"} -->
 
 **Eichstellen**
-§ 35. (1) Bei bestimmten, vom Bundesminister für Wirtschaft und Arbeit durch Verordnung festzusetzenden Messgerätearten kann die Eichung durch eine ermächtigte Eichstelle vorgenommen werden.
+§ 35. (1) Bei bestimmten, vom Bundesminister für Wissenschaft, Forschung und Wirtschaft durch Verordnung festzusetzenden Messgerätearten kann die Eichung durch eine ermächtigte Eichstelle vorgenommen werden.
 (2) Jede physische oder juristische Person oder eingetragene Personengesellschaft, die sich mit dem messtechnischen Beurteilen von Messgeräten nach Abs. 1 befasst, kann vom Bundesamt für Eich- und Vermessungswesen als Eichstelle ermächtigt werden.
 (3) Messgeräte, die zur EG-Ersteichung zugelassen sind und die Bestimmungen der entsprechenden EG-Richtlinien erfüllen, können bei der ersten Eichung durch ermächtigte Eichstellen anstatt mit dem innerstaatlichen Eichzeichen mit dem Zeichen für die EG-Ersteichung versehen werden, wenn dies im Umfang der Ermächtigung enthalten ist.
-(4) Der Bundesminister für Wirtschaft, Familie und Jugend ist ermächtigt, unter Bedachtnahme auf den Stand der Wissenschaft und Technik, vergleichbare Vorschriften des Auslandes sowie Richtlinien internationaler Organisationen durch Verordnung festzulegen:
+(4) Der Bundesminister für Wissenschaft, Forschung und Wirtschaft ist ermächtigt, unter Bedachtnahme auf den Stand der Wissenschaft und Technik, vergleichbare Vorschriften des Auslandes sowie Richtlinien internationaler Organisationen durch Verordnung festzulegen:
 - 1. die Rechte und Pflichten von Eichstellen;
 - 2. die Anforderungen an Eichstellen, insbesondere hinsichtlich Personal und Ausstattung;
 - 3. die Überwachung und Kontrolle von Eichstellen;
@@ -582,20 +581,21 @@ wenn die Nennfüllmenge angegeben ist und die Füllmenge den gemäß § 27 festg
 (5) Die Erteilung, der Umfang und die Rücknahme der Ermächtigungen sind im Amtsblatt für das Eichwesen kundzumachen.
 (6) Die ermächtigten Eichstellen sind befugt, Zeugnisse über das Ergebnis der Eichung auszustellen. Diese Zeugnisse sind öffentliche Urkunden.
 (7) Wenn für bestimmte Messgeräte Eichstellen ermächtigt sind, darf die Eichbehörde bei diesen Messgeräten eichtechnische Prüfungen nicht durchführen. Der Übergang der Tätigkeit auf die Eichstellen ist längstens innerhalb eines Jahres nach erfolgter Ermächtigung durchzuführen und im Amtsblatt für das Eichwesen kundzumachen.
-(8) Um die flächendeckende Versorgung mit Eichungen sicherzustellen und volkswirtschaftlich nachteilige Auswirkungen zu vermeiden, kann der Bundesminister für Wirtschaft, Familie und Jugend durch Verordnung
+(8) Um die flächendeckende Versorgung mit Eichungen sicherzustellen und volkswirtschaftlich nachteilige Auswirkungen zu vermeiden, kann der Bundesminister für Wissenschaft, Forschung und Wirtschaft durch Verordnung
 - 1. Höchstpreise für die von Eichstellen durchzuführenden Eichungen bestimmen und
 - 2. Ausnahmen von Abs. 7 festlegen.
 Die Höchstpreise haben sich an der Preisentwicklung in vergleichbaren europäischen Ländern unter Berücksichtigung allfälliger besonderer, im betreffenden Wirtschaftszweig bestehender volkswirtschaftlicher Verhältnisse zu orientieren. Die Preisbestimmung kann auch unter Bedingungen und Vorschreibung von Auflagen erfolgen.
 (9) Das Bundesamt für Eich- und Vermessungswesen ist ermächtigt, Richtlinien für die technische Ausstattung von Eichstellen und Richtlinien für die Vorgangsweise bei der Eichung zu veröffentlichen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40124106","since":"2010-12-31","amended_by":"BGBl. I Nr. 115/2010"} -->
+<!-- {"label":"§ 36","id":"NOR40167930","since":"2015-01-14","amended_by":"BGBl. I Nr. 10/2015"} -->
 
 **2. Eichtechnische Prüfung und Stempelung.**
 § 36. (1) Die Eichung besteht aus der eichtechnischen Prüfung und Stempelung von Messgeräten.
 (2) Die erstmalige Eichung eines neuen Messgerätes heißt Ersteichung. Die Eichung eines ungeeichten Messgerätes heißt Neueichung. Die Eichung während der Gültigkeitsdauer der Eichung des jeweiligen Messgerätes heißt Nacheichung.
-(3) Der Eichstempel besteht aus dem Eichzeichen und dem Jahreszeichen und dem allenfalls in Eichvorschriften vorgesehenen Präzisionszeichen. Die Ausführungsformen der bei der Eichung zu verwendenden Stempel sind durch Verordnung des Bundesministers für Wirtschaft, Familie und Jugend festzulegen.
+(3) Der Eichstempel besteht aus dem Eichzeichen und dem Jahreszeichen und dem allenfalls in Eichvorschriften vorgesehenen Präzisionszeichen. Die Ausführungsformen der bei der Eichung zu verwendenden Stempel sind durch Verordnung des Bundesministers für Wissenschaft, Forschung und Wirtschaft festzulegen.
 (4) Die Ersteichung kann durch die Feststellung der Konformität nach einem Verfahren gemäß § 18 Z 4, das der Ersteichung entspricht, ersetzt werden.
+(5) Für Eichungen, die in den letzten drei Monaten eines Jahres für Gaszähler, Elektrizitätszähler, Messgeräte für thermische Energie und Wasserzähler durchgeführt werden, ist auf Antrag einer Eichstelle beim Bundesamt für Eich- und Vermessungswesen die Kennzeichnung der eichtechnisch geprüften Messgeräte mit dem Jahreszeichen des Folgejahres unter der Bedingung zu bewilligen, dass diese Messgeräte nicht vor dem 1. Jänner des Folgejahres in Verwendung genommen werden. Bei der Antragsstellung ist darzulegen, wie sichergestellt wird, dass diese Messgeräte nicht vor dem 1. Jänner des Folgejahres in Verwendung genommen werden. Die Methode der Sicherstellung ist vom Bundesamt für Eich- und Vermessungswesen auf ihre Zweckmäßigkeit zu prüfen.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40124107","since":"2010-12-31","amended_by":"BGBl. I Nr. 115/2010"} -->
@@ -606,7 +606,7 @@ Die Höchstpreise haben sich an der Preisentwicklung in vergleichbaren europäis
 - 2. die Konformität nach einem Verfahren gemäß § 18 Z 4, das der Ersteichung gleichwertig ist, festgestellt wurde.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40124108","since":"2010-12-31","amended_by":"BGBl. I Nr. 115/2010"} -->
+<!-- {"label":"§ 38","id":"NOR40167931","since":"2015-01-14","amended_by":"BGBl. I Nr. 10/2015"} -->
 
 **3. Eichfähigkeit**
 § 38. (1) Eichfähig sind Messgeräte und Messgeräteteile,
@@ -619,8 +619,9 @@ Die Höchstpreise haben sich an der Preisentwicklung in vergleichbaren europäis
 (5) Die Zulassung der Meßgeräte oder Meßgeräteteile erfolgt aufgrund des Ergebnisses einer eingehenden physikalisch-technischen Untersuchung.
 (6) Die physikalisch-technische Untersuchung gemäß Abs. 5 hat sich auf das Gesamtverhalten der Messgeräte oder Messgeräteteile bei den für die praktische Verwendung in Betracht kommenden Betriebsbedingungen zu erstrecken. Insbesondere ist zu untersuchen, ob die bei der Verwendung zu erwartenden Veränderungen der messtechnischen Eigenschaften der Messgeräte oder Messgeräteteile in solchen Grenzen bleiben, dass die Messgeräte innerhalb der Nacheichfrist den für die Verkehrsfähigkeit geltenden Anforderungen (§§ 45 bis 47) voraussichtlich genügen werden. Wenn es zur Gewährleistung der Richtigkeit und Zuverlässigkeit eines Messgerätes oder Messgeräteteiles für die Dauer der Nacheichfrist erforderlich ist, kann der Zulassungsbescheid von Amts wegen abgeändert werden.
 (7) Ist es für die physikalisch-technische Untersuchung notwendig oder zweckmäßig, die Meßgeräte am Herstellungs- oder Aufstellungsort entsprechend den Anforderungen an die Meßgeräte zu prüfen, so können diese Meßgeräte – bei Einhalten der Eichfehlergrenzen – mit einem Eichstempel versehen werden und im eichpflichtigen Verkehr verwendet werden. Werden diese Meßgeräte nicht zur Eichung zugelassen, so ist mit dem Abschluß des Zulassungsverfahrens der Eichstempel zu entwerten.
-(8) Die näheren Bestimmungen über die Arten der Zulassung, die Zulassungsprüfung und Erprobung der Meßgeräte oder Meßgeräteteile, die Zulassungserteilung, die Beschränkung, die Aufhebung und das Erlöschen der Zulassung sind durch Verordnung des Bundesministers für Wirtschaft, Familie und Jugend festzulegen.
+(8) Die näheren Bestimmungen über die Arten der Zulassung, die Zulassungsprüfung und Erprobung der Meßgeräte oder Meßgeräteteile, die Zulassungserteilung, die Beschränkung, die Aufhebung und das Erlöschen der Zulassung sind durch Verordnung des Bundesministers für Wissenschaft, Forschung und Wirtschaft festzulegen.
 (9) Das Bundesamt für Eich- und Vermessungswesen stellt auf Antrag des Herstellers, seines Bevollmächtigten oder des Importeurs das Vorliegen der Gleichwertigkeit nach § 49 Abs. 1 und damit die Eichfähigkeit für die beantragten Messgeräte oder Messgeräteteile fest. Das Vorliegen der Eichfähigkeit ist im Amtsblatt für das Eichwesen kundzumachen.
+(10) Hersteller von Messgeräten haben den Eichbehörden und allen zur Eichung dieser Messgeräte ermächtigten Eichstellen jene Informationen und Unterlagen, die für die Eichung erforderlich sind und nicht bereits in den ausgestellten Zulassungsdokumenten nach § 38 Abs. 1 enthalten sind, längstens binnen 10 Tagen auf elektronischem Weg zur Verfügung zu stellen.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40124109","since":"2010-12-31","amended_by":"BGBl. I Nr. 115/2010"} -->
@@ -671,7 +672,7 @@ Die Höchstpreise haben sich an der Preisentwicklung in vergleichbaren europäis
 § 44. Ein geeichtes Messgerät gilt nur bei Einhaltung der entsprechenden Anforderungen und Verwendungsbestimmungen als geeicht.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40124113","since":"2010-12-31","amended_by":"BGBl. I Nr. 115/2010"} -->
+<!-- {"label":"§ 45","id":"NOR40167932","since":"2015-01-14","amended_by":"BGBl. I Nr. 10/2015"} -->
 
 **4. Verkehrsfähigkeit**
 § 45. (1) Nach der Eichung unrichtig gewordene Meßgeräte dürfen im eichpflichtigen Verkehr nicht verwendet oder bereitgehalten werden. Sie gelten als unrichtig, wenn die Verkehrsfehlergrenzen überschritten werden.
@@ -680,10 +681,32 @@ Die Höchstpreise haben sich an der Preisentwicklung in vergleichbaren europäis
 (4) Nach der Anbringung des Sicherungszeichens ist unverzüglich und nachweislich der Antrag auf Eichung zu stellen.
 (5) Zur Anbringung von Sicherungszeichen können nur physische Personen ermächtigt werden, die über die erforderliche Zuverlässigkeit sowie über eine für die betreffenden Messgeräte einschlägige fachliche Ausbildung verfügen und die eine mindestens dreijährige einschlägige Berufsausübung an den beantrageten Messgeräten nachweisen können. Das Bundesamt für Eich- und Vermessungswesen hat sich vom Vorliegen der Voraussetzungen zu überzeugen und gegebenenfalls die Ermächtigung zu erteilen.
 (6) Die Ermächtigung ist zu entziehen, wenn die Voraussetzungen für die Erteilung nicht mehr gegeben sind.
-(7) Die näheren Bestimmungen über Voraussetzungen der Ermächtigung, Erteilung, Erlöschen und Entzug der Ermächtigung, Überwachung der Tätigkeit der Ermächtigten sowie Ausführung und Anbringung der zu verwendenden Zeichen sind durch Verordnung des Bundesamtes für Eich- und Vermessungswesen festzulegen und im “Amtsblatt für das Eichwesen” kundzumachen.
+(7) Die näheren Bestimmungen über Voraussetzungen der Ermächtigung, Erteilung, Erlöschen und Entzug der Ermächtigung, Überwachung der Tätigkeit der Ermächtigten sowie Ausführung und Anbringung der zu verwendenden Zeichen sind durch Verordnung des Bundesamtes für Eich- und Vermessungswesen festzulegen und im „Amtsblatt für das Eichwesen“ kundzumachen.
 (8) Das Sicherungszeichen hat den Monat und das Jahr der Anbringung zu enthalten und verliert seine Gültigkeit
 - 1. mit Ablauf des vierten Monats, welcher dem Monat der Anbringung des Sicherunsgzeichens folgt, für alle Messgeräte oder Messgeräteteile, die nicht in Z 2 genannt sind;
-- 2. mit Ablauf des achten Monats, welcher dem Monat der Anbringung des Sicherungszeichens folgt, für Drehkolbengaszähler, Turbinenradgaszähler, Messumformer von Wärmezählern nach magnetisch induktiven oder statischen Messprinzipien und an Rechenwerken von Wärmezählern.
+- 2. mit Ablauf des achten Monats, welcher dem Monat der Anbringung des Sicherungszeichens folgt, für Drehkolbengaszähler, Turbinenradgaszähler, Ultraschallgaszähler mit einer maximalen Durchfluss-Stärke größer als 65 m3/h und Messgeräte für thermische Energie.
+(9) Die Anbringung von Sicherungszeichen gemäß Abs. 2 bis 4 und 8 ist bis zur Eichung lediglich einmal zulässig.
+(10) Netzbetreiber für Elektrizität im Sinne des § 7 des Elektrizitäts- und –organisationsgesetzes – ElWOG, BGBl. I Nr. 143/1998 in der jeweils geltenden Fassung und für Gas im Sinne des § 7 des Gaswirtschaftsgesetzes 2011 – GWG 2011, BGBl I Nr. 107/2011 in der jeweils geltenden Fassung, dürfen für Elektrizitätszähler und Gaszähler, Versorger für thermische Energie und Wasser für Messgeräte für thermische Energie und Wasserzähler, ohne Ausbau des Messgerätes jene für die Messung relevante Software, die gegen Veränderung gesichert wurde, unter folgenden Bedingungen aktualisieren:
+- 1. Die Messgeräte müssen für die Softwareaktualisierung die Bedingungen für die Eichfähigkeit gemäß § 38 Abs. 1 erfüllen;
+- 2. Die Aktualisierung ist ausschließlich zur Behebung von Fehlern in der Software, die zu unrichtigen Messergebnissen führen können, erforderlich;
+- 3. Die aktualisierte Software darf den funktionalen Anwendungsbereich der Messgeräte nicht erweitern;
+- 4. Die Prüfung der Eignung der aktualisierten Software muss beim Bundesamt für Eich- und Vermessungswesen beantragt werden. Der Antrag hat eine Beschreibung des konkreten Fehlers der in Verwendung befindlichen Software sowie die Begründung der Notwendigkeit der Aktualisierung zu enthalten.
+(11) Die Genehmigung zur Aktualisierung der Software bei einer bestimmten Anzahl von Messgeräten gemäß Abs. 10 muss beim Bundesamt für Eich- und Vermessungswesen in Form von Messgerätelosen beantragt werden. Die Prüfung erfolgt anhand von Stichproben unter Anwendung der gemäß § 18 Z 2 lit. b erlassenen Verordnungen. Nach erfolgter Softwareaktualisierung ist die festgelegte Anzahl von Messgeräten zu prüfen und es ergeht über das Ergebnis ein Bescheid, der den Antrag auf Softwareaktualisierung bei positivem Prüfergebnis stattzugeben bzw. im Fall eines negativen Prüfergebnisses abzuweisen hat. Wird im Zuge der Stichprobenprüfung die Erfüllung der Anforderungen nicht nachgewiesen, dann gelten alle Messgeräte dieses Loses als ungeeicht.
+(12) Versorger oder Netzbetreiber gemäß Abs. 10 haben dafür zu sorgen, dass die Einspielung der aktualisierten Software entsprechend dem jeweiligen Stand der Technik zu erfolgen hat. Die Vorgangsweise bei der Einspielung ist bei der Antragstellung nach Abs. 10 darzulegen.
+(13) Vor der Aktualisierung der Software sind die Messwerte auszulesen, zu dokumentieren und bei Anfragen der Kundin oder dem Kunden zur Verfügung zu stellen.
+
+## § 45a
+<!-- {"label":"§ 45a","id":"NOR40167945","since":"2015-01-14","amended_by":"BGBl. I Nr. 10/2015"} -->
+
+§ 45a. (1) Geeichte Messgeräte dürfen ausschließlich von Eichbehörden oder von ermächtigten Eichstellen für den Ersatz von eichrechtlich nicht relevanten Teilen ohne nachfolgende Neueichung unter Einhaltung folgender Voraussetzungen geöffnet werden (kurzfristige Öffnung):
+- 1. Die von der ermächtigten Eichstelle beantragten Anwendungsfälle und eingereichten Verfahrensanweisungen für die kurzfristige Öffnung wurden vom Bundesamt für Eich- und Vermessungswesen geprüft und bewilligt;
+- 2. Durch die Bestimmungen der vorgesehenen Verfahrensanweisungen für die kurzfristige Öffnung muss sichergestellt werden, dass weder in eichrelevante Teile noch in die Software eingegriffen wird;
+- 3. Die kurzfristige Öffnung darf nur von jener Stelle durchgeführt werden, welche auch die letzte Eichung durchgeführt hat;
+- 4. Das zur kurzfristigen Öffnung berechtigte Personal hat während der gesamten Öffnung anwesend zu sein;
+- 5. Vor der kurzfristigen Öffnung ist vom berechtigten Personal zu prüfen, ob alle vorgesehenen Stempelstellen unverletzt sind und von der letzten Eichung nach Z 3 stammen;
+- 6. Eine Funktionsprüfung ist nach der kurzfristigen Öffnung vorzunehmen und zu dokumentieren;
+- 7. Alle durch die kurzfristige Öffnung verletzten Stempelstellen müssen wiederhergestellt werden und die Wiederherstellung ist zu dokumentieren;
+- 8. Die Meldung von kurzfristigen Öffnungen hat den gleichen Anforderungen wie jenen im Fall durchgeführter Eichungen zu entsprechen.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12145346","since":"1950-11-18"} -->
@@ -701,7 +724,7 @@ Die Höchstpreise haben sich an der Preisentwicklung in vergleichbaren europäis
 (3) Die Bestimmungen der Abs. 1 und 2 sind auf beglaubigte Meßgeräte oder auf Meßgeräte, deren Konformität gemäß § 18 Z 4 festgestellt wurde, sinngemäß anzuwenden.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40124115","since":"2010-12-31","amended_by":"BGBl. I Nr. 115/2010"} -->
+<!-- {"label":"§ 48","id":"NOR40167933","since":"2015-01-14","amended_by":"BGBl. I Nr. 10/2015"} -->
 
 **5. Ungültigwerden der Eichung.**
 § 48. (1) Messgeräte oder Messgeräteteile dürfen im eichpflichtigen Verkehr nicht mehr verwendet oder bereitgehalten werden, wenn
@@ -712,22 +735,22 @@ Die Höchstpreise haben sich an der Preisentwicklung in vergleichbaren europäis
 - e) auch bei noch gültigem Eichstempel oder vollständig angebrachter Konformitätskenn-zeichnung nach § 18 Z 4 leicht zu erkennen ist, dass das Messgerät unrichtig geworden ist oder
 - f) der Zulassung oder den für sie zutreffenden Anforderungen nicht mehr entsprochen wird.
 (2) Ein Meßgerät, dessen Eichung ungültig geworden ist, gilt als ungeeicht.
-(3) (Anm.: aufgehoben durch BGBl. Nr. 636/1994)
+(3) Die Eichung eines Messgerätes wird durch die Einspielung einer aktualisierten Software gemäß § 45 Abs. 10 und 12 und durch die kurzfristige Öffnung gemäß § 45a nicht ungültig. Die Nacheichfrist wird dadurch nicht verlängert.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40124116","since":"2010-12-31","amended_by":"BGBl. I Nr. 115/2010"} -->
+<!-- {"label":"§ 49","id":"NOR40167934","since":"2015-01-14","amended_by":"BGBl. I Nr. 10/2015"} -->
 
 **Abschnitt D**
 **Anerkennung**
 **1. Anerkennung von Produkten und Verfahren im Bereich der EU und des EWR**
 § 49. (1) Von diesem Bundesgesetz erfasste Produkte werden gemäß der Verordnung (EG) Nr. 764/2008, ABl. Nr. L 218 vom 13. 08. 2008 S. 21, hinsichtlich des erstmaligen Inverkehrbringens einschließlich der Prüfungen und Kennzeichnungen als gleichwertig behandelt, wenn diese Produkte ein vergleichbares Niveau des Schutzes des amtlichen oder rechtsgeschäftlichen Verkehrs, des Gesundheitswesens, des Umweltschutzes, des Sicherheitswesens und des Verkehrswesens sicherstellen.
-(2) Der Bundesminister für Wirtschaft, Familie und Jugend ist ermächtigt, Kriterien und Verfahren zur Beurteilung der Gleichwertigkeit im Hinblick auf die im Abs. 1 genannten Schutzinteressen durch Verordnung festzulegen.
+(2) Der Bundesminister für Wissenschaft, Forschung und Wirtschaft ist ermächtigt, Kriterien und Verfahren zur Beurteilung der Gleichwertigkeit im Hinblick auf die im Abs. 1 genannten Schutzinteressen durch Verordnung festzulegen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40124117","since":"2010-12-31","amended_by":"BGBl. I Nr. 115/2010"} -->
+<!-- {"label":"§ 50","id":"NOR40167935","since":"2015-01-14","amended_by":"BGBl. I Nr. 10/2015"} -->
 
 **2. Anerkennung von Produkten und Verfahren aus anderen Staaten**
-§ 50. Produkte aus anderen als den in § 49 genannten Staaten, die den Anforderungen dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Verordnungen nicht entsprechen, werden einschließlich der dort durchgeführten Prüfungen und Überwachungen als gleichwertig behandelt, wenn die Produkte den Rechtsvorschriften des anderen Staates entsprechen und diese Behandlung durch völkerrechtliche Verpflichtungen geboten ist oder die Gleichwertigkeit durch eine Verordnung des Bundesministers für Wirtschaft, Familie und Jugend gemäß § 18 Z 3 festgestellt wurde.
+§ 50. Produkte aus anderen als den in § 49 genannten Staaten, die den Anforderungen dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Verordnungen nicht entsprechen, werden einschließlich der dort durchgeführten Prüfungen und Überwachungen als gleichwertig behandelt, wenn die Produkte den Rechtsvorschriften des anderen Staates entsprechen und diese Behandlung durch völkerrechtliche Verpflichtungen geboten ist oder die Gleichwertigkeit durch eine Verordnung des Bundesministers für Wissenschaft, Forschung und Wirtschaft gemäß § 18 Z 3 festgestellt wurde.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40124118","since":"2010-12-31","amended_by":"BGBl. I Nr. 115/2010"} -->
@@ -776,11 +799,11 @@ Dabei ist jeweils das gelindeste noch zum Ziel führende Mittel anzuwenden.
 § 54. Die Betriebe zur Herstellung von Fertigpackungen, Maßbehältnissen und Schankgefäßen sind auf die Einhaltung der Bestimmungen dieses Bundesgesetzes und der dazu erlassenen Verordnungen zu überwachen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40124120","since":"2010-12-31","amended_by":"BGBl. I Nr. 115/2010"} -->
+<!-- {"label":"§ 55","id":"NOR40167936","since":"2015-01-14","amended_by":"BGBl. I Nr. 10/2015"} -->
 
 **4. Revision der Messgeräte**
 § 55. (1) Die Revision der Messgeräte ist die Überwachung der Übereinstimmung eichpflichtiger Messgeräte mit den gesetzlichen Anforderungen (Konformität) und der Einhaltung der Verwendungsbestimmungen.
-(2) Die Gemeinden im übertragenen Wirkungsbereich, ferner die in § 35 des Lebensmittelgesetzes 1975, BGBl. I Nr. 86/1975, zuletzt geändert durch BGBl. I Nr. 121/2008, die in § 24 des Lebensmittelsicherheits- und Verbraucherschutzgesetzes, BGBl. I Nr. 13/2006, zuletzt geändert durch BGBl. I Nr. 52/2009, sowie die in § 16 des Preisauszeichnungsgesetzes, BGBl. Nr. 146/1992, zuletzt geändert durch BGBl. I Nr. 6/2006, bezeichneten Organe sind befugt, die ordnungsgemäße Verwendung und die Gültigkeit der Stempel eichpflichtiger Messgeräte zu kontrollieren.
+(2) Die Gemeinden im übertragenen Wirkungsbereich, ferner die in § 35 des Lebensmittelgesetzes 1975, BGBl. I Nr. 86/1975, in der jeweils geltenden Fassung, die in § 24 des Lebensmittelsicherheits- und Verbraucherschutzgesetzes, BGBl. I Nr. 13/2006, in der jeweils geltenden Fassung, sowie die in § 16 des Preisauszeichnungsgesetzes, BGBl. Nr. 146/1992, in der jeweils geltenden Fassung, bezeichneten Organe sind befugt, die ordnungsgemäße Verwendung und die Gültigkeit der Stempel eichpflichtiger Messgeräte zu kontrollieren.
 (3) Vornahme und Ergebnis der nach Abs. 2 durchgeführten Kontrolle sind dem Bundesamt für Eich- und Vermessungswesen in Form eines Jahresberichtes für das jeweilige abgelaufene Jahr zur Kenntnis zu bringen.
 (4) Die Eichbehörde hat die im Abs. 2 angeführten Organe zur Durchführung der ihnen zustehenden Kontrollen zu unterweisen.
 (5) Der Kontrolle nach Abs. 2 unterliegen nicht die Messgeräte der staatlichen Behörden.
@@ -794,25 +817,27 @@ Dabei ist jeweils das gelindeste noch zum Ziel führende Mittel anzuwenden.
 (2) Über die Eichung und über die Prüfung der Verkehrsfähigkeit eines Messgerätes ist ein Bescheid nicht zu erlassen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40124121","since":"2010-12-31","amended_by":"BGBl. I Nr. 115/2010"} -->
+<!-- {"label":"§ 57","id":"NOR40167937","since":"2015-01-14","amended_by":"BGBl. I Nr. 10/2015"} -->
 
-§ 57. (1) Von den Parteien sind für die nach den Bestimmungen dieses Bundesgesetzes durchzuführenden Amtshandlungen besondere Verwaltungsabgaben zu entrichten, die vom Bundesminister für Wirtschaft, Familie und Jugend im Einvernehmen mit dem Bundesminister für Finanzen entsprechend dem mit diesen Amtshandlungen verbundenen Aufwand durch Verordnung festzusetzen sind.
+§ 57. (1) Von den Parteien sind für die nach den Bestimmungen dieses Bundesgesetzes durchzuführenden Amtshandlungen besondere Verwaltungsabgaben zu entrichten, die vom Bundesminister für Wissenschaft, Forschung und Wirtschaft im Einvernehmen mit dem Bundesminister für Finanzen entsprechend dem mit diesen Amtshandlungen verbundenen Aufwand durch Verordnung festzusetzen sind.
 (2) Die Verwaltungsabgaben sind nach der für die Vorarbeiten und die Durchführung erforderlichen Zeit, nach der Zahl der erforderlichen Amtsorgane, nach den erforderlichen Normalgeräten, Meß- und Transportmitteln und nach den anfallenden durchschnittlichen Barauslagen (Transport- und Reisekosten, Drucksorten, Material und Postgebühren) zu ermitteln, wobei zur Verwaltungsvereinfachung eine Pauschalierung der Verwaltungsabgaben erfolgen kann.
 (3) Wenn die Verwaltungsabgaben gemäß Abs. 1 nicht anlässlich der Amtshandlung entrichtet werden, sind diese vom Bundesamt für Eich- und Vermessungswesen automationsunterstützt vorzuschreiben.
 (4) Zur Sicherung des Anspruches auf Bezahlung der Verwaltungsabgaben gemäß Abs. 1 steht dem Bund schon vor der Entscheidung über den Anspruch das Zurückbehaltungsrecht an den zur Eichung eingereichten Meßgeräten zu.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40124124","since":"2010-12-31","amended_by":"BGBl. I Nr. 115/2010"} -->
+<!-- {"label":"§ 60","id":"NOR40167938","since":"2015-01-14","amended_by":"BGBl. I Nr. 10/2015"} -->
 
-**Abschnitt B**
+**Dritter Teil**
+**Prüfwesen**
+**Abschnitt A**
 **Prüfdienst**
 § 60. Dem Bundesamt für Eich- und Vermessungswesen kommt insofern Rechtspersönlichkeit zu, als es berechtigt ist:
 - 1. Verträge für die im Rahmen des § 61 Abs. 1 angegebenen Tätigkeiten abzuschließen;
 - 2. durch unentgeltliche Rechtsgeschäfte Vermögen und Rechte zu erwerben und hievon im eigenen Namen zur Erfüllung des physikalisch-technischen Prüfdienstes Gebrauch zu machen;
-- 3. mit Genehmigung des Bundesministers für Wirtschaft, Familie und Jugend die Mitgliedschaft zu Vereinen, anderen juristischen Personen oder zwischenstaatlichen Organisationen, deren Zweck die Förderung des physikalisch-technischen Prüfdienstes ist, zu erwerben.
+- 3. mit Genehmigung des Bundesministers für Wissenschaft, Forschung und Wirtschaft die Mitgliedschaft zu Vereinen, anderen juristischen Personen oder zwischenstaatlichen Organisationen, deren Zweck die Förderung des physikalisch-technischen Prüfdienstes ist, zu erwerben.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40124157","since":"2010-12-31","amended_by":"BGBl. I Nr. 115/2010"} -->
+<!-- {"label":"§ 61","id":"NOR40167939","since":"2015-01-14","amended_by":"BGBl. I Nr. 10/2015"} -->
 
 § 61. (1) Im physikalisch-technischen Prüfdienst
 - 1. sind Messgeräte unter Anschluss an die nationalen Etalons zu prüfen;
@@ -821,24 +846,24 @@ Dabei ist jeweils das gelindeste noch zum Ziel führende Mittel anzuwenden.
 - 4. ist die Messtechnik durch wissenschaftliche Arbeiten und Ausbildungsveranstaltungen zu fördern;
 - 5. sind Gutachten über die Durchführung von Messungen, über durchgeführte Messungen sowie über damit in Zusammenhang stehende Tätigkeiten zu erstellen;
 - 6. sind Herstellung, Verlag, Vertrieb und Vermittlung von Druckwerken, Software und bespielten Ton-, Bild- und Datenträgern durchzuführen;
-- 7. ist der Qualifizierte Zeitstempeldienst zur Verfügung zu stellen,
+- 7. kann der Qualifizierte Zeitstempeldienst zur Verfügung gestellt werden,
 - 8. ist Sachverständigentätigkeit auf dem Gebiet des Messwesens zu erbringen.
 (2) Die im Rahmen des physikalisch-technischen Prüfdienstes ausgestellten Prüfzeugnisse sind öffentliche Urkunden.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40124158","since":"2010-12-31","amended_by":"BGBl. I Nr. 115/2010"} -->
+<!-- {"label":"§ 62","id":"NOR40167940","since":"2015-01-14","amended_by":"BGBl. I Nr. 10/2015"} -->
 
-§ 62. (1) Soweit das Bundesamt für Eich- und Vermessungswesen im Rahmen des § 60 tätig wird, hat es nach den Grundsätzen eines ordentlichen Kaufmannes zu gebaren. Dem Bundesminister für Wirtschaft, Familie und Jugend ist jährlich ein Rechnungsabschluß in der von diesem festzusetzenden Form vorzulegen und ihm jederzeit Einsicht in die Gebarungsunterlagen zu gewähren. Die Buchführung sowie die sonstige Vermögens-, Personal- und Inventarverwaltung im Rahmen des § 60 kann gegen Ersatz der Aufwendungen aus dem Vermögen gemäß § 60 auch Verwaltungseinrichtungen übertragen werden.
-(2) Der Bundesminister für Wirtschaft, Familie und Jugend hat das Recht, die Gebarung, die sich aus der Privatrechtsfähigkeit ergibt, auf die Übereinstimmung mit bestehenden Rechtsvorschriften und die ziffernmäßige Richtigkeit zu prüfen. Die Gebarung unterliegt der Kontrolle durch den Rechnungshof.
+§ 62. (1) Soweit das Bundesamt für Eich- und Vermessungswesen im Rahmen des § 60 tätig wird, hat es nach den Grundsätzen eines ordentlichen Kaufmannes zu gebaren. Dem Bundesminister für Wissenschaft, Forschung und Wirtschaft ist jährlich ein Rechnungsabschluß in der von diesem festzusetzenden Form vorzulegen und ihm jederzeit Einsicht in die Gebarungsunterlagen zu gewähren. Die Buchführung sowie die sonstige Vermögens-, Personal- und Inventarverwaltung im Rahmen des § 60 kann gegen Ersatz der Aufwendungen aus dem Vermögen gemäß § 60 auch Verwaltungseinrichtungen übertragen werden.
+(2) Der Bundesminister für Wissenschaft, Forschung und Wirtschaft hat das Recht, die Gebarung, die sich aus der Privatrechtsfähigkeit ergibt, auf die Übereinstimmung mit bestehenden Rechtsvorschriften und die ziffernmäßige Richtigkeit zu prüfen. Die Gebarung unterliegt der Kontrolle durch den Rechnungshof.
 (3) Auf Dienstverträge, die im Rahmen des Abs. 1 abgeschlossen werden, ist das Angestelltengesetz, BGBl. Nr. 292/1921, in der jeweils geltenden Fassung anzuwenden.
 (4) Aus den Einnahmen sind die zur Erfüllung der Aufgaben notwendigen Aufwendungen einschließlich der Investitionen abzudecken. Darüber hinaus gehende Einnahmen (Gewinne) sind nach Bildung angemessener Rücklagen an den Bund abzuführen.
 (5) Für Verbindlichkeiten, die durch die Tätigkeit des Bundesamtes für Eich- und Vermessungswesen im Rahmen des physikalischtechnischen Prüfdienstes entstehen, trifft den Bund keine Haftung.
 (6) Die Leitung des physikalisch-technischen Prüfdienstes hat der Leiter des Bundesamtes für Eich- und Vermessungswesen oder ein von ihm bestellter Leiter des physikalisch-technischen Prüfdienstes.
 
 ## § 62a
-<!-- {"label":"§ 62a","id":"NOR12155548","since":"1994-08-20","amended_by":"BGBl. Nr. 636/1994"} -->
+<!-- {"label":"§ 62a","id":"NOR40167941","since":"2015-01-14","amended_by":"BGBl. I Nr. 10/2015"} -->
 
-**Abschnitt 6**
+**Abschnitt B**
 **Öffentliche Wägeanstalten**
 § 62a. (1) Als öffentliche Wägeanstalten werden solche Rechtsträger bezeichnet, welche zu Abwägungen von Erzeugnissen und der Ausstellung von Bescheinigungen über das Wägeergebnis von der Eichbehörde durch Bescheid ermächtigt worden sind.
 (2) Von öffentlichen Wägeanstalten ausgestellte Bescheinigungen sind öffentliche Urkunden.
@@ -852,12 +877,12 @@ Dabei ist jeweils das gelindeste noch zum Ziel führende Mittel anzuwenden.
 (6) Die öffentlichen Wägeanstalten sind berechtigt, für ihre Tätigkeiten ein Entgelt zu verlangen. Dieses Entgelt kann vom Landeshauptmann unter Berücksichtigung der Kosten des Betriebes öffentlicher Wägeanstalten festgelegt werden.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40149996","since":"2014-01-01","amended_by":"BGBl. I Nr. 129/2013"} -->
+<!-- {"label":"§ 63","id":"NOR40167942","since":"2015-01-14","amended_by":"BGBl. I Nr. 10/2015"} -->
 
 **Vierter Teil.**
 **Strafbestimmungen.**
 § 63. (1) Zuwiderhandlungen gegen die Bestimmungen dieses Bundesgesetzes oder der auf Grund dieses Bundesgesetzes ergangenen Verordnungen, Entscheidungen oder Verfügungen werden, sofern sie nicht nach anderen Vorschriften mit einer strengeren Strafe bedroht sind oder ein gerichtlich zu ahndender Tatbestand vorliegt, von der Bezirksverwaltungsbehörde als Verwaltungsübertretung mit einer Geldstrafe bis zu 10 900 € bestraft, auch wenn es beim Versuch geblieben ist.
-(2) Gegen Straferkenntnisse oder die Verfügung der Einstellung eines Strafverfahrens steht der Eichbehörde die Beschwerde an das Verwaltungsgericht des Landes zu. Gegen im Strafverfahren ergangene Erkenntnisse des Verwaltungsgerichtes des Landes ist der Bundesminister für Wirtschaft, Familie und Jugend befugt, zur Wahrung einer einheitlichen Rechtsprechung, Revision an den Verwaltungsgerichtshof zu erheben.
+(2) Gegen Straferkenntnisse oder die Verfügung der Einstellung eines Strafverfahrens steht der Eichbehörde die Beschwerde an das Verwaltungsgericht des Landes zu. Gegen im Strafverfahren ergangene Erkenntnisse des Verwaltungsgerichtes des Landes ist der Bundesminister für Wissenschaft, Forschung und Wirtschaft befugt, zur Wahrung einer einheitlichen Rechtsprechung, Revision an den Verwaltungsgerichtshof zu erheben.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40124160","since":"2010-12-31","amended_by":"BGBl. I Nr. 115/2010"} -->
@@ -904,9 +929,9 @@ Dabei ist jeweils das gelindeste noch zum Ziel führende Mittel anzuwenden.
 (2) Bestimmungen über die als Schiffseichung bezeichnete Vermessung der Binnenschiffe werden durch dieses Bundesgesetz nicht berührt.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40124166","since":"2010-12-31","amended_by":"BGBl. I Nr. 115/2010"} -->
+<!-- {"label":"§ 70","id":"NOR40167943","since":"2015-01-14","amended_by":"BGBl. I Nr. 10/2015"} -->
 
-§ 70. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wirtschaft, Familie und Jugend, hinsichtlich des § 12b im Einvernehmen mit dem Bundesminister für Gesundheit, hinsichtlich der §§ 27 und 28 im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz, hinsichtlich des § 57 Abs. 1 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
+§ 70. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wissenschaft, Forschung und Wirtschaft, hinsichtlich des § 12b im Einvernehmen mit dem Bundesminister für Gesundheit, hinsichtlich der §§ 27 und 28 im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz, hinsichtlich des § 57 Abs. 1 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR40149997","since":"2013-07-17","amended_by":"BGBl. I Nr. 129/2013"} -->
@@ -917,12 +942,13 @@ Dabei ist jeweils das gelindeste noch zum Ziel führende Mittel anzuwenden.
 (4) Die §§ 32 Abs. 6 und 63 Abs. 2 treten am 1. Jänner 2014 in Kraft.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40124167","since":"2010-12-31","amended_by":"BGBl. I Nr. 115/2010"} -->
+<!-- {"label":"§ 72","id":"NOR40167944","since":"2015-01-14","amended_by":"BGBl. I Nr. 10/2015"} -->
 
 § 72. (1) Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S. 37 in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 05.08.1998 S. 18, unter der Notifikationsnummer 2010/140/A notifiziert.
 (2) Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Gemeinschaft umgesetzt:
 - 1. Richtlinie 80/181/EWG des Rates vom 20. Dezember 1979 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Einheiten im Messwesen, ABl. L 039 vom 15. Februar 1980 S. 40, zuletzt geändert durch die Richtlinie 2009/3/EG, ABl. Nr. L 114 vom 7. Mai 2009 S. 10;
 - 2. Richtlinie 2004/22/EG des Europäischen Parlaments und des Rates vom 1. März 2004 über Messgeräte, ABl. L 135 vom 30. April 2004 S. 1, zuletzt geändert durch die Richtlinie 2009/137/EG, ABl. Nr. L 294 vom 10. 11. 2009.
+(3) Das Bundesgesetz BGBl. I Nr. 10/2015 wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998, S. 37 zuletzt geändert durch Verordnung (EU) Nr. 1025/2012, ABl. Nr. L 316 vom 14.11.2012 unter der Notifikationsnummer 2013/696/A notifiziert.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161730","since":"1988-12-31"} -->
