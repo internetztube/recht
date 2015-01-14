@@ -547,7 +547,7 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 (4) Werden der FMA zwei oder mehrere Vorhaben betreffend den Erwerb oder die Erhöhung von qualifizierten Beteiligungen an ein und demselben Kreditinstitut angezeigt, so hat die FMA alle interessierten Erwerber auf nicht diskriminierende Art und Weise zu behandeln.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40163709","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
+<!-- {"label":"§ 21","id":"NOR40168083","since":"2015-01-14","amended_by":"BGBl. I Nr. 18/2015"} -->
 
 **Bewilligungen**
 § 21. (1) Eine besondere Bewilligung der FMA ist erforderlich:
@@ -563,7 +563,7 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 (1a) Vor der Erteilung von Bewilligungen gemäß Abs. 1 Z 1, 6 und 7 hat die FMA die Oesterreichische Nationalbank anzuhören.
 (2) Bei der Erteilung von Bewilligungen nach Abs. 1 gelten die §§ 4 bis 6 sinngemäß; jedoch gelten bei Spaltungen nur § 4 Abs. 2 und § 5 Abs. 2, wenn die Bewilligung gemäß Abs. 1 Z 6 unter der Bedingung erteilt wird, dass der abgespaltene Teil durch ein bestehendes Kreditinstitut aufgenommen oder mit einem solchem verschmolzen wird. Bei Spaltungen zur Neugründung ist unabhängig von der Rechtsform hinsichtlich des Sektorverbundes § 92 Abs. 7 anzuwenden.
 (3) Bewilligungen gemäß Abs. 1 Z 1, 6 und 7 dürfen nur dann in das Firmenbuch eingetragen werden, wenn die entsprechenden rechtskräftigen Bescheide in Urschrift oder beglaubigter Abschrift (Kopie) vorliegen. Das zuständige Gericht hat Verfügungen und Beschlüsse über solche Firmenbucheintragungen auch der FMA und der Oesterreichischen Nationalbank zuzustellen.
-(4) Bei der Erteilung von Bewilligungen gemäß Abs. 1 Z 8 hat die FMA die Bestimmungen der GewO 1994 anzuwenden, sofern nicht in Z 1 bis 3 oder Abs. 5 und 6 Abweichendes angeordnet wird:
+(4) Bei der Erteilung von Bewilligungen gemäß Abs. 1 Z 8 hat die FMA die Bestimmungen der GewO 1994 anzuwenden, sofern nicht in Z 1 bis 4 oder Abs. 5 und 6 Abweichendes angeordnet wird:
 - 1. Es besteht keine Versicherungs- und Garantiepflicht gemäß § 137c GewO 1994; bei Schadensfällen gemäß § 137c GewO 1994 haften Kreditinstitute mit ihren Eigenmitteln;
 - 2. § 137b GewO 1994 ist auf Geschäftsleiter von Kreditinstituten nicht anzuwenden;
 - 3. das dezentrale Gewerberegister gemäß § 365 GewO 1994 für die Tätigkeit von Kreditinstituten als Versicherungsvermittler ist von der FMA zu führen. Die FMA hat dem Bundesministerium für Wirtschaft und Arbeit unverzüglich alle Daten automationsunterstützt zu übermitteln, die für die Eintragung der Kreditinstitute in das zentrale Gewerberegister und das Versicherungsvermittlerregister (§ 365c GewO 1994) benötigt werden;
@@ -3196,7 +3196,7 @@ Haben die zuständigen Behörden eines Mitgliedstaats eine mit diesem Absatz ver
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40166939","since":"2014-12-30","amended_by":"BGBl. I Nr. 98/2014"} -->
+<!-- {"label":"§ 107","id":"NOR40168084","since":"2015-01-14","amended_by":"BGBl. I Nr. 18/2015"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3295,6 +3295,7 @@ Haben die zuständigen Behörden eines Mitgliedstaats eine mit diesem Absatz ver
 (82) § 41 Abs. 6 tritt mit Ablauf des 28. Februar 2014 außer Kraft.
 (83) § 30 Abs. 4 Z 3 in der Fassung des BGBl. I Nr. 59/2014 tritt mit 1. Jänner 2014 in Kraft. § 5 Abs. 1 Z 9a, § 5 Abs. 4, § 28a Abs. 5 Z 5 und § 103q Z 10a in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2014 treten mit 1. Juli 2014 in Kraft.
 (84) § 3 Abs. 2, Abs. 2a, Abs. 4a und Abs. 7 lit. c, § 9 Abs. 7, § 15 Abs. 1, § 27a, § 30a Abs. 5, 5a, 6, 8 und 10, § 57 Abs. 5, § 63 Abs. 4 Z 2, § 69a Abs. 1, Abs. 2 und Abs. 4a, § 70 Abs. 4, Abs. 4b Z 2, Abs. 4c und Abs. 4d Z 2, § 73a, § 74 Abs. 4, § 82 Abs. 7, § 98 Abs. 5 Z 3 und § 103q Z 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2014 treten mit 1. Jänner 2015 in Kraft. Das Inhaltsverzeichnis hinsichtlich der §§ 71a und § 71b, sowie die §§ 22 Abs. 1 Z 3, 71a samt Überschrift und 71b treten mit Ablauf des 31. Dezember 2014 außer Kraft.
+(85) § 21 Abs. 4 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2015 tritt mit Ablauf des Tages seiner Kundmachung im Bundesgesetzblatt, jedoch frühestens mit 27. März 2015, in Kraft. Die Daten, die ab diesem Zeitpunkt im von der FMA nicht mehr weiterzuführenden dezentralen Gewerberegister für die Tätigkeit von Kreditinstituten als Versicherungsvermittler bereits vorhanden sind, sind von der FMA oder auf Veranlassung der FMA bis spätestens zwei Monate nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 18/2015 in das GISA zu übertragen. Die FMA hat das dezentrale Gewerberegister für die Tätigkeit von Kreditinstituten als Versicherungsvermittler nach dem Ablauf von zwei Monaten nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 18/2015 aufzulassen.
 ______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
