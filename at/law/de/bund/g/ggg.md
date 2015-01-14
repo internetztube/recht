@@ -357,7 +357,7 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 ## Art. 1 § 30
 <!-- {"label":"Art. 1 § 30","id":"NOR40167913","since":"2015-01-14","amended_by":"BGBl. I Nr. 19/2015"} -->
 
-**D. ÄNDERUNG DER GEBÜHRENPFLICHT. RÜCKZAHLUNG VON GEBÜHREN**
+**D. ÄNDERUNG DER GEBÜHRENPFLICHT.**
 § 30. (1) Ist in diesem Bundesgesetz nichts anderes bestimmt, erlischt die Gebührenpflicht, wenn sie durch eine nachfolgende Entscheidung berührt wird.
 (2) Gebühren sind zurückzuzahlen:
 - 1. wenn sie ohne Zahlungsauftrag entrichtet wurden, sich aber in der Folge ergibt, daß überhaupt nichts oder ein geringerer Betrag geschuldet wurde;
