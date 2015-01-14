@@ -13,8 +13,10 @@ language_status: "official"
 # Gerichtliches Einbringungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40155897","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40168080","since":"2015-01-14","amended_by":"BGBl. I Nr. 19/2015"} -->
 
+**1. Abschnitt**
+**Anwendungsbereich, Allgemeines**
 § 1. Das Gericht hat nachstehende Beträge von Amts wegen einzubringen:
 - 1. Gerichts- und Justizverwaltungsgebühren;
 - 2. Geldstrafen aller Art, die von den Gerichten (ausgenommen in Disziplinarangelegenheiten der Rechtsanwälte und Rechtsanwaltsanwärter) verhängt worden sind, oder deren Einbringung nach besonderen Vorschriften den Gerichten obliegt, von Gerichten und Justizbehörden verhängte Ordnungs- und Mutwillensstrafen sowie von den Gerichten für verfallen erklärte Geldbeträge;
@@ -35,15 +37,17 @@ language_status: "official"
 - 7. in bürgerlichen Rechtssachen die Kosten, die von einer ausländischen Behörde aus Anlaß der Erledigung eines Zustellungs- oder Rechtshilfeersuchens getragen wurden, auch wenn sie der ersuchten Behörde nicht zu ersetzen sind, sofern sich diese Kosten aus den in Erledigung des Ersuchens übersendeten Akten ergeben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40023294","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
+<!-- {"label":"§ 2","id":"NOR40167958","since":"2015-01-14","amended_by":"BGBl. I Nr. 19/2015"} -->
 
+**Kostentragung**
 § 2. (1) Die im § 1 Z 5 genannten Kosten sind, sofern hiefür kein Kostenvorschuß (§ 3) erlegt wurde oder keine andere Regelung getroffen ist, aus Amtsgeldern zu berichtigen; diese und die im § 1 Z 7 genannten Kosten sind dem Bund von der Partei zu ersetzen, die nach den bestehenden Vorschriften hiezu verpflichtet ist. Hiebei ist, wenn über die Kostenersatzpflicht der Parteien schon rechtskräftig entschieden worden ist, von dieser Entscheidung auszugehen. Mangels einer Vorschrift oder Entscheidung sind diese Beträge von denjenigen Beteiligten zu ersetzen, die sie veranlaßt haben oder in deren Interesse die Amtshandlung vorgenommen wurde. Mehrere Personen, die zum Ersatz desselben Betrages verpflichtet sind, haften zur ungeteilten Hand.
 (2) Sind in bürgerlichen Rechtssachen die Kosten einer Amtshandlung, die den Betrag von 300 Euro übersteigen, aus Amtsgeldern zu berichtigen oder berichtigt worden, so hat das erkennende Gericht (der Vorsitzende) mit der Auszahlungsanweisung oder, wenn die Auszahlung nicht vom Richter angeordnet wird, unverzüglich nach dieser Anweisung mit gesondertem Beschluß dem Grunde nach zu bestimmen, welche Partei in welchem Umfang diese Kosten nach Abs. 1 zu ersetzen hat. Gegen diesen Beschluß ist der Rekurs zulässig.
 (3) In den Fällen des § 70 ZPO ist der Gegner der zur Verfahrenshilfe zugelassenen Partei zum Ersatz der im § 1 Z 5 genannten Kosten, die die Verfahrenshilfe genießende Partei zu entrichten gehabt hätte, nur verpflichtet, soweit ihm die Kosten des Rechtsstreites auferlegt sind oder soweit er die Kosten durch Vergleich übernommen hat. Im Zweifel ist die Hälfte der Kosten einzuheben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40105816","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 3","id":"NOR40167960","since":"2015-01-14","amended_by":"BGBl. I Nr. 19/2015"} -->
 
+**Kostenvorschuss**
 § 3. In bürgerlichen Rechtssachen soll das Gericht, soweit nicht besondere Vorschriften bestehen, die Vornahme jeder mit Kosten verbundenen Amtshandlung von dem Erlag eines Kostenvorschusses abhängig machen, wenn die Partei, welche die Amtshandlung beantragt oder in deren Interesse sie vorzunehmen ist, nicht die Verfahrenshilfe genießt. Die Höhe eines für Sachverständigengebühren erlegten Kostenvorschusses ist dem Sachverständigen vom Gericht mitzuteilen. Hat der Sachverständige darauf hingewiesen, daß zu erwarten ist, daß die tatsächlich entstehende Gebühr des Sachverständigen die Höhe des erlegten Kostenvorschusses übersteigen wird (§ 25 Abs. 1a GebAG), so soll das Gericht die Anordnung des Kostenvorschusses nachträglich ergänzen.
 
 ## § 4
@@ -58,8 +62,10 @@ language_status: "official"
 (2) Der Abs. 1 gilt sinngemäß auch für Geldbeträge und bewegliche körperliche Sachen, die in die Verwahrung der gerichtlichen Gefangenenhäuser, Strafvollzugsanstalten oder Anstalten nach § 21 Abs. 1 oder 2, § 22 oder § 23 StGB genommen werden. Der Bundesminister für Justiz wird ermächtigt, durch Verordnung Eigengeldbeträge und bewegliche körperliche Sachen vom Zurückbehaltungsrecht zur Gänze oder zum Teil auszunehmen, wenn und insoweit dies im Interesse des Strafvollzuges gelegen oder erforderlich ist, um den Verwahrungs- und Untersuchungshäftlingen, den Strafgefangenen oder den Untergebrachten die Möglichkeit zu sichern, von den ihnen in den einschlägigen Vorschriften zugestandenen Begünstigungen Gebrauch zu machen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40155898","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+<!-- {"label":"§ 6","id":"NOR40167963","since":"2015-01-14","amended_by":"BGBl. I Nr. 19/2015"} -->
 
+**2. Abschnitt**
+**Vorschreibungsverfahren, Stundung und Nachlass**
 **Zuständigkeit**
 § 6. (1) Zuständige Behörde für die Vorschreibung der nach § 1 einzubringenden Beträge aus Verfahren, die im Zeitpunkt der Vorschreibung der Beträge in erster Instanz anhängig sind oder zuletzt in erster Instanz anhängig waren (Grundverfahren), sowie für die Entscheidung über sonstige mit deren Einbringung zusammenhängende Anträge, einschließlich Rückzahlungsanträge (§ 30 GGG) und Einwendungen nach § 35 EO, ist
 - 1. der Präsident des Gerichtshofs erster Instanz für Beträge aus Grundverfahren bei seinem Gericht oder den ihm unterstellten Bezirksgerichten;
@@ -99,15 +105,17 @@ language_status: "official"
 (7) Das Verfahren ist gebührenfrei.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40155901","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+<!-- {"label":"§ 8","id":"NOR40167967","since":"2015-01-14","amended_by":"BGBl. I Nr. 19/2015"} -->
 
+**Verjährung**
 § 8. (1) Der Anspruch des Bundes auf Bezahlung der Gebühren und Kosten und der Anspruch auf Rückerstattung von unrichtig berechneten Gebühren und Kosten verjähren in fünf Jahren. Die Verjährungsfristen beginnen mit Ablauf des Jahres zu laufen, in dem der Gebühren- und Kostenanspruch entstanden ist und die Person des Zahlungspflichtigen feststeht, frühestens jedoch mit rechtskräftiger Beendigung des Grundverfahrens.
 (2) Die Verjährung wird durch die Aufforderung zur Zahlung, die Einbringung eines Ansuchens um Stundung oder Nachlaß und durch jede Eintreibungshandlung unterbrochen; diesfalls ist die Dauer eines Rechtsmittelverfahrens in die Verjährungszeit nicht einzurechnen.
 (3) Soweit fällige Gerichtsgebühren und Kosten durch eine bücherliche Eintragung gesichert sind, kann innerhalb von dreißig Jahren nach erfolgter Eintragung gegen die Geltendmachung der durch das Pfandrecht gesicherten Forderung die seither eingetretene Verjährung der Beträge nicht eingewendet werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40155902","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+<!-- {"label":"§ 9","id":"NOR40167969","since":"2015-01-14","amended_by":"BGBl. I Nr. 19/2015"} -->
 
+**Stundung und Nachlass**
 § 9. (1) Auf Antrag kann die vorgeschriebene Zahlungsfrist verlängert oder die Entrichtung in Teilbeträgen gestattet werden (Stundung), wenn die Einbringung mit besonderer Härte für den Zahlungspflichtigen verbunden wäre und entweder die Einbringlichkeit durch die Stundung nicht gefährdet oder Sicherheit geleistet wird. Wird eine Rate nicht oder verspätet bezahlt, so wird die Stundung wirkungslos (Terminverlust).
 (2) Gebühren und Kosten können auf Antrag nachgelassen werden, wenn die Einbringung mit besonderer Härte für den Zahlungspflichtigen verbunden wäre oder wenn der Nachlass im öffentlichen Interesse gelegen ist.
 (3) Ein Stundungs- oder Nachlassantrag hat keine aufschiebende Wirkung. Auf Antrag ist jedoch die Einbringung bis zur Entscheidung über das Stundungs- oder Nachlassbegehren aufzuschieben, sofern nicht dadurch die Einbringlichkeit gefährdet würde oder das Begehren wenig erfolgversprechend erscheint.
@@ -120,8 +128,11 @@ language_status: "official"
 § 10. Nach fruchtlosem Ablauf der im Zahlungsauftrag bestimmten Leistungsfrist (§ 6) verwandelt sich das Zurückbehaltungsrecht (§ 5) in ein gesetzliches Pfandrecht im Range des Zurückbehaltungsrechtes.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40023300","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
+<!-- {"label":"§ 11","id":"NOR40167972","since":"2015-01-14","amended_by":"BGBl. I Nr. 19/2015"} -->
 
+**3. Abschnitt**
+**Vollstreckung der im Vorschreibungsverfahren bestimmten Beträge**
+**Einbringungsstelle**
 § 11. (1) Ist der Zahlungspflichtige säumig, so ist der geschuldete Betrag im Wege der gerichtlichen Zwangsvollstreckung durch die Einbringungsstelle namens des Bundes einzutreiben. Die Einbringungsstelle ist beim Oberlandesgericht Wien eingerichtet und untersteht dem Präsidenten dieses Gerichts.
 (2) Soll nicht nur Zwangsvollstreckung auf bewegliche körperliche Sachen (§§ 249 bis 289 EO) geführt werden, so kann die Einbringungsstelle die Finanzprokuratur ersuchen, die Exekution zu führen.
 (3) Würde der geschuldete Betrag außer der Einhebungsgebühr die Wertgrenze von 7 Euro nicht übersteigen (Kleinbetrag), so hat die Erlassung eines Zahlungsauftrages zu unterbleiben und es ist von der Eintreibung abzusehen; diese Bestimmung ist jedoch auf Geldstrafen und auf solche Kleinbeträge nicht anzuwenden, die deshalb einzubringen sind, weil der Zahlungspflichtige die Schuld nicht zur Gänze berichtigt hat (Restbeträge).
@@ -153,8 +164,10 @@ language_status: "official"
 (3) Beschlüsse nach Abs. 1 können vom Masseverwalter, in den Fällen der Zahlungspflicht des Schuldners auch von diesem mit Rekurs angefochten werden. Gegen Beschlüsse nach Abs. 2 können der Schuldner und der Sanierungsverwalter Rekurs erheben. Die Rekursfrist beträgt vierzehn Tage. Das Gericht kann dem Rekursbegehren selbst stattgeben. Im Übrigen können fehlerhafte Beschlüsse nach Abs. 1 und 2 in entsprechender Anwendung des § 419 ZPO berichtigt werden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12026997","since":"1962-11-01"} -->
+<!-- {"label":"§ 16","id":"NOR40167976","since":"2015-01-14","amended_by":"BGBl. I Nr. 19/2015"} -->
 
+**4. Abschnitt**
+**Übergangs- und Schlussbestimmungen**
 § 16. Sofern in anderen Vorschriften auf besondere Bestimmungen über die Einbringung von Gerichts- und Justizverwaltungsgebühren und Kosten verwiesen wird, treten die Vorschriften dieses Bundesgesetzes an ihre Stelle.
 
 ## § 17
@@ -190,7 +203,7 @@ Insbesondere verlieren ihre Wirksamkeit:
   - h) vom 28. März 1935, Deutsche Justiz S. 480, in der Fassung der Allgemeinen Verfügungen vom 7. Februar 1942, Deutsche Justiz S. 117, vom 24. Juli 1944, Deutsche Justiz S. 219, und vom 8. September 1944, Deutsche Justiz S. 238, sowie die Allgemeinen Verfügungen vom 25. Oktober 1941, Deutsche Justiz S. 1022, vom 7. April 1943, Deutsche Justiz S. 231, und vom 6. August 1943, Deutsche Justiz S. 405, über den Erlaß von Gerichtskosten und anderen Justizverwaltungsabgaben.
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR40155904","since":"2013-09-03","amended_by":"BGBl. I Nr. 190/2013"} -->
+<!-- {"label":"§ 19a","id":"NOR40167977","since":"2015-01-14","amended_by":"BGBl. I Nr. 19/2015"} -->
 
 § 19a. (1) § 6 Abs. 1 und § 14 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Mai 1996 in Kraft.
 (2) § 1 Z 2 bis 4, § 2 Abs. 2, § 6 Abs. 1, § 6a, § 7 Abs. 2 und 7, § 9 Abs. 1 bis 4, § 11 Abs. 3 und 4, § 13 Abs. 1a, § 14a und § 18 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2001 treten mit 1. Jänner 2002 in Kraft. § 9 Abs. 1 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2001 ist anzuwenden, wenn der Stundungs- oder Nachlassantrag nach dem 31. Dezember 2001 eingebracht wird.
@@ -209,6 +222,7 @@ Insbesondere verlieren ihre Wirksamkeit:
 - 3. War gegen eine solche Entscheidung eine Beschwerde gemäß Art. 144 Abs. 1 B-VG in der bis zum Ablauf des 31. Dezember 2013 geltenden Fassung beim Verfassungsgerichtshof zulässig, so kann innerhalb von sechs Wochen Beschwerde gemäß Art. 144 Abs. 1 B-VG beim Verfassungsgerichtshof erhoben werden.
 Jeder Bescheid, der nach Ablauf des 30. September 2013 genehmigt wird, hat einen Hinweis auf diese Rechtsfolgen zu enthalten.
 (13) Ist der Bescheid einer Einbringungsbehörde, die mit Ende des 31. Dezember 2013 zur Erlassung dieses Bescheides zuständig war, die mit 1. Jänner 2014 jedoch nicht mehr dafür zuständig ist, vor Ablauf des 31. Dezember 2013 ergangen (Genehmigungsdatum), und wurde dieser Bescheid der Partei nicht bis zum Ablauf des 30. Juni 2014 gültig zugestellt, so tritt der Bescheid in Ansehung dieser Partei von Gesetzes wegen außer Kraft. Die Zuständigkeit zur Weiterführung der bei den Einbringungsbehörden nach diesem Bundesgesetz in der Fassung vor dem Bundesgesetz BGBl. I Nr. 190/2013 mit Ablauf des 31. Dezember 2013 anhängigen oder wieder anhängig gewordenen Rechtsmittelverfahren geht nach Maßgabe des Art. 151 Abs. 51 Z 8 B-VG in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2012 auf das Bundesverwaltungsgericht über; in Verfahren, die bis zum Ablauf des 31. Dezember 2013 vom Kostenbeamten geführt wurden, entscheidet nach Ablauf des 31. Dezember 2013 die nach § 6 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 190/2013 zuständige Behörde; diese Behörde entscheidet auch in allen noch oder wieder in erster Instanz anhängigen Verfahren und über die Wiederaufnahme von und die Wiedereinsetzung in den vorigen Stand in solchen Verfahren.
+(14) § 1, § 2 Abs. 1, § 4, § 5, § 6a Abs. 3, § 6b Abs. 3, § 6c, § 8 Abs. 1 und 4, § 9 Abs. 2 und 5, § 10, § 11 Abs. 1, § 12, § 13 in der Fassung der Gerichtsgebühren-Novelle 2014, BGBl. I Nr. 19/2015 treten mit 1. Juli 2015 in Kraft. § 11 Abs. 3 und 4, § 11a, § 14a und § 18 treten mit Ablauf des 30. Juni 2015 außer Kraft. § 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 19/2015 ist auf Ansprüche anzuwenden, die nach dem 30. Juni 2015 entstanden sind; auf Ansprüche, die vor diesem Zeitpunkt entstanden sind, ist § 8 in der bis dahin geltenden Fassung weiterhin anzuwenden.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12027001","since":"1962-11-01"} -->
