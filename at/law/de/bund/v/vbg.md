@@ -3521,7 +3521,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40161080","since":"2014-02-18","amended_by":"BGBl. I Nr. 8/2014"} -->
+<!-- {"label":"§ 100","id":"NOR40167562","since":"2015-01-14","amended_by":"BGBl. I Nr. 8/2015"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
@@ -3771,6 +3771,7 @@ Der bisherige § 92b tritt mit 1. September 2015 außer Kraft. Personen, die wä
 - 1. § 11 Abs. 1, § 14 Abs. 1, § 22 Abs. 2, § 41 Abs. 1, § 44, § 44a, § 44b, § 44c Abs. 1, § 48o Abs. 3 und 5, § 48p Abs. 2, § 49q Abs. 1 und 1a, § 49v Abs. 1, § 54, § 54e Abs. 1, § 56, § 56e Abs. 1, § 61 Abs. 1, § 71 Abs. 1 und 2, § 72 Abs. 1 und 2, § 73 Abs. 2, § 74 Abs. 2 und § 95 Abs. 1 und 1a mit 1. März 2014,
 - 2. § 46 Abs. 1, § 46a Abs. 9 bis 11, § 46b Abs. 3, § 46c Abs. 2, § 46e Abs. 2, § 47 Abs. 4, § 47a und § 47b mit 1. September 2015,
 - 3. § 46a Abs. 8 mit 1. September 2019.
+(69) § 82 Abs. 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2015 tritt mit 11. November 2014 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
