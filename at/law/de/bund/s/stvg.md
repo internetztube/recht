@@ -290,12 +290,12 @@ Anm. 1: Art. III Z 4 lit. b des Strafrechtsänderungsgesetzes 2008, BGBl. I Nr. 
 - 3. im Beschwerdeverfahren nach den §§ 16 Abs. 3 Z 3 und 16a Abs. 1 Z 3 jene Bestimmungen in Bundesgesetzen, die die säumige Vollzugsbehörde anzuwenden gehabt hätte.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40156035","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+<!-- {"label":"§ 18","id":"NOR40167985","since":"2015-01-14","amended_by":"BGBl. I Nr. 13/2015"} -->
 
 **Vierter Unterabschnitt**
 **Vollzugssenate**
 § 18. (1) Im Verfahren nach den §§ 16 Abs. 3 und 16a steht die Entscheidung einem Senat zu. Die Senate setzen sich aus zwei Richtern, von denen einer den Vorsitz führt, und einem fachkundigen Laienrichter zusammen.
-(2) Soweit der Geschäftsanfall die Einrichtung mehrerer Senate erfordert, sind Beschwerden von Insassen einer Anstalt demselben Senat zuzuweisen.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 13/2015)
 (3) Von der Entscheidung im Beschwerdeverfahren ist ausgeschlossen
 - 1. ein fachkundiger Laienrichter, wenn er an der in Beschwerde gezogenen Entscheidung mitgewirkt hat;
 - 2. ein Mitglied des Vollzugssenates, wenn andere Gründe vorliegen, die geeignet sind, seine volle Unbefangenheit in Zweifel zu setzen.
@@ -1842,7 +1842,7 @@ Anm. 1: Art. 1 Z 79 der Strafvollzugsnovelle 2026, BGBl. I Nr. 91/2026 lautet: �
 (5) Die Untersuchung und Bestrafung der Verwaltungsübertretung steht der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, aber der Landespolizeidirektion zu.
 
 ## § 181
-<!-- {"label":"§ 181","id":"NOR40156033","since":"2013-09-03","amended_by":"BGBl. I Nr. 190/2013"} -->
+<!-- {"label":"§ 181","id":"NOR40168000","since":"2015-01-14","amended_by":"BGBl. I Nr. 13/2015"} -->
 
 **Siebenter Teil**
 **Schlußbestimmungen**
@@ -1872,6 +1872,7 @@ Anm. 1: Art. 1 Z 79 der Strafvollzugsnovelle 2026, BGBl. I Nr. 91/2026 lautet: �
 (24) § 132 Abs. 7 und § 180a Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 (25) Die §§ 9 Abs. 4, 10 Abs. 2, 24 Abs. 3a, § 41 Abs. 4, 54 Abs. 2, 102b, 106a, 121 Abs. 5, 133a Abs. 1 und Abs. 3 bis 6, 147 Abs. 1,156c Abs. 1a, 156d Abs. 1 und Abs. 3 und 158 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2013, treten mit 1. Jänner 2013 in Kraft. § 156c Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2013, gilt jedoch für Verurteilte nicht, die am 1. Jänner 2013 bereits im elektronisch überwachten Hausarrest angehalten werden.
 (26) Die §§ 10 Abs. 1a, 12 Abs. 2, 13 Abs. 2, 16 Abs. 3, 16a, 17, 18 samt Überschrift, 18a samt Überschrift, 18b, 107 Abs. 4, 116 Abs. 1, 120 Abs. 2 und 3, 121, 121a bis 121c samt Überschriften, 181a Abs. 1 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 190/2013 treten mit 1. Jänner 2014 in Kraft. § 181a Abs. 9 in der Fassung dieses Bundesgesetzes tritt mit 1. November 2013 in Kraft. Mit Ablauf des 31. Dezember 2013 treten die §§ 11a bis 11h außer Kraft. Administrative Vorbereitungsmaßnahmen zur Einrichtung der Laienbeteiligung bei den Gerichten können bereits mit Kundmachung dieses Bundesgesetzes getroffen werden.
+(27) Die §§ 10 Abs. 1, 13, 14 Abs. 1, 14 Abs. 3, 14a Abs. 1, 14a Abs. 2, 15b Abs. 1, 15c Abs. 1, 16a Abs. 1, 24 Abs. 3, 25 Abs. 1, 52 Abs. 3, 64 Abs. 2, 78 Abs. 2, 80 Abs. 2, 84 Abs. 1 und 3, 101 Abs. 2 und 3, 106 Abs. 3, 116 Abs. 1, 121 Abs. 5, 134 Abs. 1 und 6, 135 Abs. 2 und 161 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2015 treten mit 1. Juli 2015 in Kraft. § 12 tritt mit Ablauf des 30. Juni 2015 außer Kraft.
 
 ## § 181a
 <!-- {"label":"§ 181a","id":"NOR40156043","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
