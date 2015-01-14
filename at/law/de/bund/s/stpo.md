@@ -4496,7 +4496,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 § 513. Bei den Erhebungen im Gnadenverfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sinngemäß anzuwenden. Dem Verurteilten ist auf Verlangen Einsicht in die Ergebnisse der Erhebungen zu gewähren.
 
 ## § 514
-<!-- {"label":"§ 514","id":"NOR40167136","since":"2014-12-30","amended_by":"BGBl. I Nr. 106/2014"} -->
+<!-- {"label":"§ 514","id":"NOR40168004","since":"2015-01-14","amended_by":"BGBl. I Nr. 13/2015"} -->
 
 **6. TEIL**
 **Schlussbestimmungen**
@@ -4531,6 +4531,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 (26) §§ 285j, 294 Abs. 4, 467 Abs. 5 und 470 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2014 treten mit 1. Jänner 2015 in Kraft.
 (26) § 155 Abs. 1 Z 3 und § 157 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2014 treten mit 1. Jänner 2015 in Kraft.
 (26) § 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2014 tritt mit 1. Jänner 2015 in Kraft.
+(26) § 183 Abs. 2 und Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2015 treten mit 1. Juli 2015 in Kraft.
 
 ## § 515
 <!-- {"label":"§ 515","id":"NOR40050676","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
