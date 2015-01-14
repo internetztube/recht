@@ -62,6 +62,11 @@ language_status: "official"
 § 6a. (1) Soweit Angelegenheiten nach einem Gesetz dem Bezirksgericht am Sitz eines Gerichtshofs I. Instanz in Graz oder namentlich dem Bezirksgericht für Zivilrechtssachen Graz zugewiesen sind, ist das Bezirksgericht Graz-Ost zuständig.
 (2) Soweit Angelegenheiten nach einem Gesetz dem Bezirksgericht am Sitz des Gerichtshofs I. Instanz in Linz zugewiesen sind, ist das Bezirksgericht Linz zuständig.
 
+## § 6b
+<!-- {"label":"§ 6b","id":"NOR40167788","since":"2015-01-14","amended_by":"BGBl. I Nr. 9/2015"} -->
+
+§ 6b. § 2a, § 4 Z 3 und § 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2015 treten mit 1. Jänner 2015 in Kraft.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12007435","since":"1972-03-11"} -->
 
