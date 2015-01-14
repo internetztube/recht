@@ -59,11 +59,11 @@ Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2013/36/EU über den Zuga
 § 6. Die Oesterreichische Nationalbank hat ihren Sitz in Wien, wo sich die Hauptanstalt befindet. In den Hauptstädten der Bundesländer können Zweiganstalten errichtet werden.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"NOR40148804","since":"2014-01-01","amended_by":"BGBl. I Nr. 64/2013"} -->
+<!-- {"label":"Art. 1 § 7","id":"NOR40167802","since":"2015-01-14","amended_by":"BGBl. I Nr. 4/2015"} -->
 
 § 7. (1) Soweit sich aus unmittelbar anwendbaren unionsrechtlichen Vorschriften nichts anderes ergibt, findet auf das behördliche Verfahren der Oesterreichischen Nationalbank in den Angelegenheiten des Geld-, Kredit- und Bankwesens das Allgemeine Verwaltungsverfahrensgesetz 1991 – AVG, BGBl. Nr. 51/1991, Anwendung; gegen Bescheide der Oesterreichischen Nationalbank ist eine Beschwerde an das Bundesverwaltungsgericht zulässig.
 (1a) Beschwerden gegen Bescheide der Oesterreichischen Nationalbank, welche in Vollziehung dieses Bundesgesetzes oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung ergangen sind, sowie Vorlageanträge, haben keine aufschiebende Wirkung. Auf Antrag ist der Beschwerde die aufschiebende Wirkung durch das Bundesverwaltungsgericht nach Anhörung der Oesterreichischen Nationalbank mit Beschluss zuzuerkennen, insoweit dem nicht zwingende öffentliche Interessen entgegenstehen und nach Abwägung aller berührten Interessen mit dem Vollzug für den Beschwerdeführer ein unverhältnismäßiger Nachteil verbunden wäre. Wird die aufschiebende Wirkung zuerkannt, ist der Vollzug des angefochtenen Bescheides aufzuschieben und sind die hiezu erforderlichen Verfügungen zu treffen. Wenn sich die Voraussetzungen, die für den Beschluss über die aufschiebende Wirkung maßgebend waren, wesentlich geändert haben, ist auf Antrag einer Partei neu zu entscheiden.
-(2) Verordnungen der Oesterreichischen Nationalbank sind im Amtsblatt zur Wiener Zeitung zu verlautbaren. Sie treten, wenn darin nichts anderes bestimmt ist, an dem der Verlautbarung folgenden Tag in Kraft.
+(2) Verordnungen der Oesterreichischen Nationalbank sind im Bundesgesetzblatt kundzumachen. Die Oesterreichische Nationalbank ist berechtigt, in ihren Aufgabenbereich fallende Geschäftsbestimmungen und Konditionen rechtsverbindlich auf ihrer Homepage zu veröffentlichen.
 (3) Gesetzentwürfe, die Bestimmungen von finanzmarktpolitischer Bedeutung enthalten oder sonst die Interessen der Oesterreichischen Nationalbank berühren, sind vor ihrer Einbringung in das gesetzgebende Organ der Oesterreichischen Nationalbank unter Einräumung einer angemessenen Frist zur Ermöglichung der Begutachtung zu übermitteln.
 (4) Die Oesterreichische Nationalbank ist im Sinne des § 5 Abs. 1 und 2 des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, hinsichtlich der Zulässigkeit der Übermittlung von Daten einem Auftraggeber des öffentlichen Bereichs gleichzustellen.
 
@@ -224,11 +224,11 @@ Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2013/36/EU über den Zuga
 (4) Die Mitglieder des Direktoriums nehmen an den Sitzungen des Generalrates mit beratender Stimme teil.
 
 ## Art. 5 § 37
-<!-- {"label":"Art. 5 § 37","id":"NOR40130234","since":"2011-08-01","amended_by":"BGBl. I Nr. 50/2011"} -->
+<!-- {"label":"Art. 5 § 37","id":"NOR40167803","since":"2015-01-14","amended_by":"BGBl. I Nr. 4/2015"} -->
 
 **ARTIKEL V**
 **Rechnungsprüfer**
-§ 37. (1) Die Generalversammlung wählt unter Bedachtnahme auf Artikel 27 ESZB/EZB-Statut jährlich einen Rechnungsprüfer und einen Ersatzrechnungsprüfer. Nicht zum Rechnungsprüfer oder Ersatzrechnungsprüfer können Wirtschaftsprüfer oder Wirtschaftsprüfungsgesellschaften gewählt werden, die einen Bestätigungsvermerk gemäß § 274 UGB über die Prüfung des Jahresabschlusses der Oesterreichischen Nationalbank bereits in fünf Fällen gezeichnet haben; dies gilt in den Fällen, in denen die Prüfung nicht von einer natürlichen Person als Rechnungsprüfer durchgeführt wird, auch für den Prüfungsleiter und diejenigen Personen, die den Bestätigungsvermerk unterfertigt haben. Die Rotationsbestimmungen gelten nicht nach einer Unterbrechung der Prüfungstätigkeit für zumindest zwei aufeinander folgende Geschäftsjahre.
+§ 37. (1) Die Generalversammlung hat unter Bedachtnahme auf Art. 27 ESZB/EZB-Statut einen Rechnungsprüfer und einen Ersatzrechnungsprüfer für eine mehrjährige Periode, längstens für die Dauer von fünf Jahren zu wählen. Nicht zum Rechnungsprüfer oder Ersatzrechnungsprüfer können Wirtschaftsprüfer oder Wirtschaftsprüfungsgesellschaften gewählt werden, die einen Bestätigungsvermerk gemäß § 274 UGB über die Prüfung des Jahresabschlusses der Oesterreichischen Nationalbank bereits in fünf Fällen gezeichnet haben; dies gilt in den Fällen, in denen die Prüfung nicht von einer natürlichen Person als Rechnungsprüfer durchgeführt wird, auch für den Prüfungsleiter und diejenigen Personen, die den Bestätigungsvermerk unterfertigt haben. Die Rotationsbestimmungen gelten nicht nach einer Unterbrechung der Prüfungstätigkeit für zumindest zwei aufeinander folgende Geschäftsjahre.
 (2) Der Rechnungsprüfer hat den Jahresabschluss zu prüfen und über das Ergebnis seiner Prüfung schriftlich Bericht zu erstatten. Er ist berechtigt, vom Direktorium alle zur Erfüllung seiner Aufgaben erforderlichen Aufklärungen zu verlangen und insbesondere auch in die Bücher der Bank Einsicht zu nehmen.
 (3) Der Rechnungsprüfer ist zur gewissenhaften und unparteiischen Prüfung und zur Verschwiegenheit verpflichtet.
 
@@ -283,14 +283,15 @@ Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2013/36/EU über den Zuga
 § 43. Die Oesterreichische Nationalbank hat zur Erfüllung des in Artikel 127 Abs. 5 AEUV genannten Zieles den dort bezeichneten Aufsichtsbehörden der an der dritten Stufe der Wirtschafts- und Währungsunion (WWU) teilnehmenden Mitgliedstaaten im Rahmen ihres gesetzlichen Wirkungsbereiches Hilfe zu leisten.
 
 ## Art. 8 § 44
-<!-- {"label":"Art. 8 § 44","id":"NOR40130238","since":"2011-08-01","amended_by":"BGBl. I Nr. 50/2011"} -->
+<!-- {"label":"Art. 8 § 44","id":"NOR40167804","since":"2015-01-14","amended_by":"BGBl. I Nr. 4/2015"} -->
 
 § 44. (1) Die Oesterreichische Nationalbank ist berechtigt, soweit dies zur Erfüllung der ihr im Rahmen des ESZB übertragenen Aufgaben erforderlich ist, nach Maßgabe der unionsrechtlichen Vorschriften Auskünfte einzuholen und Daten zu ermitteln, zu verarbeiten und zu übermitteln. Das Recht zur Einholung von Auskünften und zur Datenermittlung umfasst auch die Befugnis, Unterlagen einzuholen und Termine, Form und Gliederung der zu liefernden Ausweise vorzuschreiben. Der Kreis der berichtspflichtigen natürlichen und juristischen Personen und die Bestimmungen über die Vertraulichkeit werden gemäß Artikel 129 Abs. 4 AEUV vom Rat der EU festgelegt.
 (2) Zur Einholung statistischer Angaben im Auftrag des Bundes oder im Zusammenhang mit statistischen Erhebungen internationaler Organisationen oder zur Erfüllung von Aufgaben, die der Oesterreichischen Nationalbank durch Bundesgesetz übertragen sind, ist die Oesterreichische Nationalbank berechtigt, von Kredit- und Finanzinstituten sowie von finanziellen Kapitalgesellschaften gemäß Anhang A der Verordnung (EG) Nr. 2223/96 des Rates vom 25. Juni 1996 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Union (ABl. Nr. L 310 vom 30. 11. 1996), statistische Daten, Auskünfte und Unterlagen einzuholen und ihnen Termine, Form und Gliederung der von ihnen zu liefernden Ausweise vorzuschreiben und diese Daten anonymisiert statistisch zu verarbeiten. Falls die eingeholten Auskünfte und Unterlagen keine ausreichenden Aufschlüsse zulassen, oder falls begründete Zweifel an der Richtigkeit oder Vollständigkeit der Auskünfte oder Unterlagen bestehen, ist die Oesterreichische Nationalbank berechtigt, entsprechende Erläuterungen oder Nachweise zu verlangen.
 (3) Die Oesterreichische Nationalbank ist berechtigt, soweit es zur Durchführung der Geschäfte gemäß § 47 erforderlich ist, Auskünfte von im Firmenbuch eingetragenen Unternehmen zu verlangen und diese Daten anonymisiert statistisch zu verarbeiten.
+(4) Die Oesterreichische Nationalbank ist, soweit dem nicht unmittelbar anwendbares Unionsrecht oder nationales Recht entgegensteht oder es sich nicht um Daten handelt, die dem Bankgeheimnis gemäß § 38 Bankwesengesetz – BWG, BGBl. 1993/532 idgF., unterliegen, berechtigt, Daten, die ihr im Rahmen eines ihr übertragenen Aufgabengebietes von Melde- oder Auskunftspflichtigen aufgrund dieses oder eines anderen Bundesgesetzes oder aufgrund eines Staatsvertrages, unmittelbar anwendbaren Unionsrechts oder einer Verordnung einer Bundesbehörde zu übermitteln sind, auch für die Wahrnehmung aller anderen Aufgaben, die ihr durch Bundesgesetz, Staatsvertrag oder unmittelbar anwendbares Unionsrecht zugewiesen sind, zu verwenden.
 
 ## Art. 8 § 44a
-<!-- {"label":"Art. 8 § 44a","id":"NOR40021081","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"Art. 8 § 44a","id":"NOR40167805","since":"2015-01-14","amended_by":"BGBl. I Nr. 4/2015"} -->
 
 **Zahlungssystemaufsicht**
 § 44a. (1) Die Oesterreichische Nationalbank ist zur Ausübung der Aufsicht über die Zahlungssysteme verpflichtet. Die Aufsicht umfasst die Prüfung der Systemsicherheit von Zahlungssystemen. Sie erstreckt sich auf
@@ -306,6 +307,7 @@ Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2013/36/EU über den Zuga
 - 1. die von ihnen getroffenen Maßnahmen zur Gewährleistung der Systemsicherheit des Zahlungssystems sowie
 - 2. die Art und das Volumen der über das Zahlungssystem abgewickelten Zahlungen
 zu erstatten und die diesbezüglich geforderten Unterlagen vorzulegen. Werden die geforderten Auskünfte von einem Betreiber nicht oder nicht vollständig binnen angemessener Frist erteilt, so hat die Oesterreichische Nationalbank unter nochmaliger Fristsetzung zur Erteilung der Auskünfte unter Androhung von Sanktionen gemäß Abs. 11 die Erteilung der Auskünfte aufzutragen.
+(7a) Die Betreiber eines Zahlungssystems sind verpflichtet, sowohl die Aufnahme als auch die Einstellung des Betriebes eines Zahlungssystems der Oesterreichischen Nationalbank binnen zwei Wochen schriftlich zu melden. Die Betreiber eines Zahlungssystems sind des Weiteren verpflichtet, der Oesterreichischen Nationalbank die Teilnehmer an ihrem Zahlungssystem mitzuteilen sowie diesbezügliche Änderungen der Oesterreichischen Nationalbank binnen zwei Wochen schriftlich bekanntzugeben.
 (8) Die Teilnehmer an einem Zahlungssystem haben der Oesterreichischen Nationalbank auf deren Verlangen Auskünfte über
 - 1. die von ihnen für die sichere Teilnahme am Zahlungssystem getroffenen Vorkehrungen sowie
 - 2. im Falle der Teilnahme an einem Zahlungssystem, das nicht österreichischem Recht unterliegt, die Art und das Volumen der von ihnen über dieses Zahlungssystem abgewickelten Zahlungen
@@ -315,7 +317,7 @@ zu erstatten und die diesbezüglich geforderten Unterlagen vorzulegen.
 (11) Kommt der Betreiber eines Zahlungssystems seinen Auskunftspflichten nach Abs. 7 nicht oder nicht vollständig nach, oder wird einer Mängelbehebungsaufforderung gemäß Abs. 10 trotz Sanktionsandrohung nicht oder nicht vollständig entsprochen, so kann die Oesterreichische Nationalbank mit Zustimmung der FMA, wenn dies nach Art und Schwere des Verstoßes angemessen ist und eine Herstellung des rechtmäßigen Zustandes auf andere Weise nicht erreicht werden kann, den Betrieb des Zahlungssystems untersagen oder die Anerkennung des Systems gemäß § 2 Abs. 1 Z 3 Finalitätsgesetz zurücknehmen.
 (12) Kommt ein Teilnehmer an einem Zahlungssystem trotz Sanktionsandrohung einer Mängelbehebungsaufforderung gemäß Abs. 10 nicht oder nicht vollständig nach, so kann die Oesterreichische Nationalbank, wenn dies nach Art und Schwere des Verstoßes angemessen ist und eine Herstellung des rechtmäßigen Zustandes auf andere Weise nicht erreicht werden kann, die Teilnahme an einem Zahlungssystem untersagen.
 (13) Soweit die Teilnehmer an einem Zahlungssystem keinen Sitz in Österreich haben, sind sie zur Erfüllung der Auskunftspflichten nur insoweit verpflichtet, als das Recht ihres Sitzstaates dem nicht entgegensteht.
-(14) Die Oesterreichische Nationalbank ist berechtigt, den Inhalt einer gemäß Abs. 11 oder 12 verhängten Aufsichtsmaßnahme im ,Amtsblatt zur Wiener Zeitung` oder in einem sonstigen bundesweit verbreiteten Bekanntmachungsblatt zu veröffentlichen, sofern dies im Interesse der Systemsicherheit oder der Kunden von Zahlungssystemen erforderlich und nach Art und Schwere des rechtswidrigen Verhaltens gerechtfertigt ist.
+(14) Die Oesterreichische Nationalbank ist berechtigt, den Inhalt einer gemäß Abs. 11 oder 12 verhängten Aufsichtsmaßnahme im,Amtsblatt zur Wiener Zeitung` oder in einem sonstigen bundesweit verbreiteten Bekanntmachungsblatt zu veröffentlichen, sofern dies im Interesse der Systemsicherheit oder der Kunden von Zahlungssystemen erforderlich und nach Art und Schwere des rechtswidrigen Verhaltens gerechtfertigt ist.
 (15) Die Oesterreichische Nationalbank hat nachvollziehbar jene organisatorischen Vorkehrungen zu treffen, die zur Vermeidung von Interessenskollisionen auf Grund eigener wirtschaftlicher Tätigkeiten erforderlich sind. Insbesondere sind aus der Aufsichtstätigkeit herrührende Informationen auf die damit befassten Bediensteten einzuschränken.
 
 ## Art. 8 § 44b
@@ -335,6 +337,11 @@ zu erstatten und die diesbezüglich geforderten Unterlagen vorzulegen.
 - 3. dem Finanzmarktstabilitätsgremium die Abgabe von Empfehlungen an die FMA (§ 13a des Finanzmarktaufsichtsbehördengesetzes (FMABG), BGBl. Nr. 97/2001) und Risikohinweisen vorschlägt,
 - 4. die Umsetzungsmaßnahmen der FMA analysiert und dem Finanzmarktstabilitätsgremium ihre Einschätzung mitteilt,
 - 5. jährlich einen Bericht über die Lage und die Entwicklung der Finanzmarktstabilität vorbereitet und dem Finanzmarktstabilitätsgremium zur Erfüllung seiner Berichtspflicht gemäß § 13 Abs. 10 FMABG zur Verfügung stellt.
+
+## Art. 8 § 44d
+<!-- {"label":"Art. 8 § 44d","id":"NOR40167809","since":"2015-01-14","amended_by":"BGBl. I Nr. 4/2015"} -->
+
+§ 44d. Die Oesterreichische Nationalbank kann für die Übermittlung von Meldungen, die ihr aufgrund dieses oder eines anderen Bundesgesetzes oder aufgrund eines Staatsvertrages, unmittelbar anwendbarem Unionsrecht oder einer Verordnung einer Bundesbehörde zu übermitteln sind, den Meldern ein Datenmodell zur Verfügung stellen, welches geeignet ist, den Meldeverpflichtungen in standardisierter, elektronischer Form nachzukommen. Das Datenmodell sowie seine technischen Spezifikationen sind auf den Seiten der Oesterreichischen Nationalbank im Internet allgemein zugänglich zu veröffentlichen.
 
 ## Art. 9 § 45
 <!-- {"label":"Art. 9 § 45","id":"NOR40130239","since":"2011-08-01","amended_by":"BGBl. I Nr. 50/2011"} -->
@@ -426,16 +433,16 @@ zu erstatten und die diesbezüglich geforderten Unterlagen vorzulegen.
 (2) Nach Abschluss des Geschäftsjahres hat das Direktorium den Planzahlen die tatsächlich angefallenen Kosten und Investitionen in einer Plan/Ist-Analyse gegenüberzustellen. Die Plan/Ist-Analyse ist zusammen mit dem zu erstellenden Prüfbericht des Rechnungsprüfers dem Generalrat jeweils so bald wie möglich zu übermitteln.
 
 ## Art. 12 § 69
-<!-- {"label":"Art. 12 § 69","id":"NOR40130245","since":"2011-08-01","amended_by":"BGBl. I Nr. 50/2011"} -->
+<!-- {"label":"Art. 12 § 69","id":"NOR40167806","since":"2015-01-14","amended_by":"BGBl. I Nr. 4/2015"} -->
 
-§ 69. (1) Vom gesamten Jahreserträgnis der Oesterreichischen Nationalbank, das unter Berücksichtigung der Bestimmungen der Artikel 32 und 51 ESZB/EZB-Statut sowie der Bestimmung des Artikel 33 ESZB/EZB-Statut über die Verteilung der Nettogewinne und -verluste der EZB ermittelt wird, sind ohne Rücksicht auf das geschäftliche Ergebnis folgende Beträge abzuziehen und nicht über Gewinn- und Verlustkonto zu verrechnen:
-- 1. (Anm.: aufgehoben durch BGBl. I Nr. 50/2011)
+§ 69. (1) Vom gesamten Jahreserträgnis der Oesterreichischen Nationalbank, das unter Berücksichtigung der Bestimmungen der Artikel 32 und 51 ESZB/EZB-Statut sowie der Bestimmung des Artikel 33 ESZB/EZB-Statut über die Verteilung der Nettogewinne und verluste der EZB ermittelt wird, sind ohne Rücksicht auf das geschäftliche Ergebnis folgende Beträge abzuziehen und nicht über Gewinn- und Verlustkonto zu verrechnen:
+(Anm.: Z 1 aufgehoben durch BGBl. I Nr. 50/2011)
 - 2. die Erträgnisse der Werte, in denen die zur Deckung der Pensionsansprüche der Bediensteten der Bank dienende Reserve (Pensionsreserve) veranlagt ist, und die dieser Reserve zuzuwenden sind;
 - 3. jene Zinsenbeträge, die auf Grund des gemäß § 3 Abs. 4 des ERP-Fonds-Gesetzes, BGBl. Nr. 207/1962, zwischen der Oesterreichischen Nationalbank und dem ERP-Fonds abgeschlossenen Übereinkommens während des Jahres dem „Zeitweiligen Reservekonto für Nationalbankblockmittel“ gutgeschrieben wurden;
 - 4. die Erträgnisse der Werte, in denen der von der Bank errichtete Fonds zur Förderung der Forschungs- und Lehraufgaben der Wissenschaft veranlagt ist und die dem Zweck dieses Fonds zuzuführen sind.
-(2) Von dem gemäß Abs. 1 ermittelten Bilanzgewinn sind bis zu 10 vH der Pensionsreserve zuzuführen. Wenn die Pensionsreserve einen Betrag erreicht hat, der dem zur Sicherstellung der Pensionsansprüche der Dienstnehmer der Oesterreichischen Nationalbank nach versicherungsmathematischer Berechnung erforderlichen Deckungskapital entspricht, sind weitere Zuwendungen einzustellen.
+(2) Von dem gemäß Abs. 1 ermittelten Bilanzgewinn sind bis zu 10 vH der Pensionsreserve zuzuführen, bis die Pensionsreserve dem zur Sicherstellung der Pensionsansprüche der Dienstnehmer der Oesterreichischen Nationalbank nach versicherungsmathematischer Berechnung erforderlichen Deckungskapital entspricht. Sollte die Pensionsreserve das erforderliche Deckungskapital nachhaltig übersteigen, so ist der Differenzbetrag aufzulösen und über die Gewinn- und Verlustrechnung abzurechnen.
 (3) Von dem verbleibenden Reingewinn erhält der Bund vorerst 90 vH, vom restlichen Teil des Reingewinnes erhält der Aktionär gemäß Beschluss der Generalversammlung eine Dividende bis 10 vH seines Anteils am Grundkapital. Der Rest ist gemäß Beschluss der Generalversammlung zu verwenden.
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 50/2011)
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 50/2011)
 
 ## Art. 13 § 71
 <!-- {"label":"Art. 13 § 71","id":"NOR12048338","since":"1984-02-01"} -->
@@ -530,9 +537,9 @@ Die Echtheitsprüfung der Euro-Banknoten hat gemäß Art. 6 Abs. 1 der Verordnun
 (2) Wer den auf § 44 Abs. 2 gegründeten Aufforderungen der Oesterreichischen Nationalbank nicht nachkommt, oder wer wissentlich unvollständige oder unrichtige Angaben macht, begeht, sofern die Tat nicht nach Abs. 1 zu ahnden ist oder den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und wird mit einer Geldstrafe bis zu 1 000 Euro bestraft.
 
 ## Art. 15 § 82a
-<!-- {"label":"Art. 15 § 82a","id":"NOR40021082","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"Art. 15 § 82a","id":"NOR40167807","since":"2015-01-14","amended_by":"BGBl. I Nr. 4/2015"} -->
 
-§ 82a. (1) Wer den in § 44a normierten Auskunfts- und Vorlagepflichten nicht oder nicht vollständig nachkommt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 2 000 Euro zu bestrafen.
+§ 82a. (1) Wer den in § 44a normierten Auskunfts-, Melde- und Vorlagepflichten nicht oder nicht vollständig nachkommt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 2 000 Euro zu bestrafen.
 (2) Wer trotz Untersagung gemäß § 44a Abs. 11 ein Zahlungssystem betreibt oder trotz Untersagung gemäß § 44a Abs. 12 an einem Zahlungssystem teilnimmt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 7 000 Euro zu bestrafen.
 
 ## Art. 15 § 82b
@@ -540,14 +547,19 @@ Die Echtheitsprüfung der Euro-Banknoten hat gemäß Art. 6 Abs. 1 der Verordnun
 
 § 82b. Wer unbefugt Euro-Banknoten oder –Münzen im Wert von mehr als 15 000 € vernichtet, begeht – sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist – eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 2 000 € zu bestrafen.
 
+## Art. 15 § 82c
+<!-- {"label":"Art. 15 § 82c","id":"NOR40167810","since":"2015-01-14","amended_by":"BGBl. I Nr. 4/2015"} -->
+
+§ 82c. Wer einem Auskunftsverlangen der Oesterreichischen Nationalbank gemäß § 44b Abs. 2 nicht oder nicht vollständig nachkommt oder wer im Zusammenhang mit einem solchen Auskunftsverlangen wissentlich unrichtige Angaben macht, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 2 000 Euro zu bestrafen.
+
 ## Art. 16 § 83
-<!-- {"label":"Art. 16 § 83","id":"NOR12057023","since":"1999-01-01","amended_by":"BGBl. I Nr. 60/1998"} -->
+<!-- {"label":"Art. 16 § 83","id":"NOR40167808","since":"2015-01-14","amended_by":"BGBl. I Nr. 4/2015"} -->
 
 **ARTIKEL XVI**
 **Übergangs- und Schlußbestimmungen**
 § 83. (1) Zur Erleichterung der Finanzierung von ERP-Investitionskrediten kann die Oesterreichische Nationalbank Finanzwechsel mit dreimonatiger Laufzeit bis zu der im § 3 Abs. 2 des ERP-Fonds-Gesetzes, BGBl. Nr. 207/1962, festgelegten Höchstsumme in Eskont nehmen.
 (2) Die Wechsel müssen die Unterschriften des Kreditnehmers und eines gemäß § 13 des ERP-Fonds-Gesetzes ermächtigten Kreditinstitutes aufweisen. Der Eskont dieser Wechsel kann solange prolongiert werden, bis der Kredit abgedeckt oder in eine andere Form der Finanzierung übergeleitet wird.
-(3) Die Oesterreichische Nationalbank ist berechtigt, die vom ERP-Fonds zu gewährenden Kredite auch in anderer besicherter Form als durch Eskontierung von Finanzwechseln zu finanzieren. Auf eine derartige Finanzierung finden die Bestimmungen des § 3 Abs. 5 ERP-Fonds-Gesetz, BGBl. Nr. 207/1962, hinsichtlich der Verlustabdeckungspflicht des Fonds sowie des § 12 ERP-Fonds-Gesetz hinsichtlich des Rechts des Fonds zur Zinssatzfestsetzung sinngemäß Anwendung.
+(3) (3) Die Oesterreichische Nationalbank ist berechtigt, die vom ERP-Fonds zu gewährenden Kredite in besicherter Form zu finanzieren. Auf eine derartige Finanzierung sind die Bestimmungen des § 3 Abs. 5 des ERP-Fonds-Gesetzes, BGBl. Nr. 207/1962, hinsichtlich der Verlustabdeckungspflicht des Fonds sowie des § 12 ERP-Fonds-Gesetz hinsichtlich des Rechts des Fonds zur Zinssatzfestsetzung sinngemäß anzuwenden.
 
 ## Art. 16 § 84
 <!-- {"label":"Art. 16 § 84","id":"NOR12057024","since":"1998-05-03","amended_by":"BGBl. I Nr. 60/1998"} -->
