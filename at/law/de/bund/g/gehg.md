@@ -5255,7 +5255,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40161043","since":"2014-02-18","amended_by":"BGBl. I Nr. 8/2014"} -->
+<!-- {"label":"§ 175","id":"NOR40167560","since":"2015-01-14","amended_by":"BGBl. I Nr. 8/2015"} -->
 
 **Inkrafttreten**
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -5630,6 +5630,7 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 - 1. § 28 Abs. 1 und 3, § 30 Abs. 1, § 31 Abs. 2, § 40a Abs. 1, § 40b Abs. 2, § 40c Abs. 1, § 48 Abs. 1, § 48a Abs. 1, § 50 Abs. 4, § 52 Abs. 1, § 53b Abs. 1, § 54c Abs. 1 und 3, § 54d Abs. 2, § 55 Abs. 1, § 57 Abs. 2, § 58 Abs. 4 und 6, § 59 Abs. 2, § 59a Abs. 1 bis 3 und 5a, § 59b, § 60 Abs. 1, 3 und 4, § 60a Abs. 2, § 61 Abs. 8, § 61a Abs. 1, § 61b Abs. 1, § 61c Abs. 1, § 61d Abs. 1, § 61e Abs. 1 und 2, § 62 Abs. 2, § 63b Abs. 4 und 8, § 65 Abs. 1, § 72 Abs. 1, § 74 Abs. 1, § 74a Abs. 1, § 81 Abs. 2, § 83 Abs. 1, § 85 Abs. 1, § 87 Abs. 2, § 89 Abs. 1, § 91 Abs. 1, § 98 Abs. 2, § 101 Abs. 2, § 101a Abs. 5, § 109 Abs. 1, § 111 Abs. 2, § 112 Abs. 1, § 114 Abs. 2 und 3, § 115 Abs. 1, § 117a Abs. 2, § 117c Abs. 1 und 3, § 118 Abs. 3, 4 und 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131 Abs. 1 und 2, § 140 Abs. 1 und 3, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2 und § 165 Abs. 1, 3 und 4 mit 1. März 2014,
 - 2. § 170a samt Überschrift mit 1. März 2015,
 - 3. § 63 Abs. 2 mit 1. September 2019.
+(78) § 113 Abs. 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2015 tritt mit 11. November 2014 in Kraft.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
