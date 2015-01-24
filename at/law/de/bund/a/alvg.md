@@ -857,15 +857,12 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (2) Den Gemeinden kann der ihnen aus der Mitwirkung nach Abs. 1 erwachsende Verwaltungsmehraufwand vergütet werden. Das gleiche gilt, wenn Gemeinden zu Zahlstellen im Sinne des § 51 Abs. 1 bestellt werden. Das Ausmaß der Vergütung bestimmt der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## Art. 3 § 56
-<!-- {"label":"Art. 3 § 56","id":"NOR40149280","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
+<!-- {"label":"Art. 3 § 56","id":"NOR40168302","since":"2015-01-24","amended_by":"BGBl. I Nr. 28/2015"} -->
 
 **Entscheidung**
 § 56. (1) Über Ansprüche auf Leistungen entscheidet die regionale Geschäftsstelle. Über die Anerkennung von Maßnahmen gemäß § 18 Abs. 6 entscheidet die Landesgeschäftsstelle.
 (2) Über Beschwerden gegen Bescheide einer Geschäftsstelle entscheidet das Bundesverwaltungsgericht durch einen Senat, dem zwei fachkundige Laienrichter angehören, je einer aus dem Kreis der Arbeitgeber und aus dem Kreis der Arbeitnehmer. Die Frist zur Erlassung einer Beschwerdevorentscheidung durch die Geschäftsstelle beträgt zehn Wochen.
-(3) Beschwerden gegen Bescheide einer Geschäftsstelle und Vorlageanträge haben keine aufschiebende Wirkung. Im Rahmen einer Beschwerdevorentscheidung kann die aufschiebende Wirkung zuerkannt werden, wenn
-- 1. der Antrag auf aufschiebende Wirkung der Beschwerde innerhalb der Beschwerdefrist gestellt wird,
-- 2. die Beschwerde nicht von vornherein aussichtlos erscheint und
-- 3. keine begründeten Zweifel an der Einbringlichkeit allfälliger Rückforderungen bestehen.
+(Anm.: Abs. 3 aufgehoben durch VfGH, BGBl. I Nr. 28/2015)
 (4) Das Vorschlagsrecht für die Bestellung der erforderlichen Anzahl fachkundiger Laienrichter und Ersatzrichter steht für den Kreis der Arbeitgeber der Wirtschaftskammer Österreich und für den Kreis der Arbeitnehmer der Bundeskammer für Arbeiter und Angestellte zu. Die vorgeschlagenen Personen müssen über besondere fachliche Kenntnisse betreffend den Arbeitsmarkt und die Arbeitslosenversicherung verfügen. Im Übrigen gelten die Bestimmungen des Bundesverwaltungsgerichtsgesetzes (BGBl. I Nr. 10/2013).
 
 ## Art. 3 § 57
