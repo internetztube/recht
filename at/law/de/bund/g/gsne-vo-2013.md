@@ -451,7 +451,7 @@ Für Drehkolbengaszähler welche als intelligentes Messgerät Verwendung finden,
 (4) Das Speicherunternehmen ist verpflichtet, dem Netzbetreiber den von einem unabhängigen Wirtschaftsprüfer bestätigten Ist-Wert des Speicherstandkontos per 1. Mai 2014, 6.00 Uhr pro Bilanzgruppe zu melden, wobei Einspeisenominierungen in die Speicheranlage von einem angrenzenden Marktgebiet in das Marktgebiet Ost bei der erstmaligen Kontostandsermittlung pro Bilanzgruppe nicht berücksichtigt werden dürfen. Kommt das Speicherunternehmen dieser Verpflichtung nicht nach, wird ein Ist-Wert des Speicherstandkontos von Null angesetzt.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40167586","since":"2014-12-20","amended_by":"BGBl. II Nr. 370/2014"} -->
+<!-- {"label":"§ 21","id":"NOR40168373","since":"2015-01-29","amended_by":"BGBl. II Nr. 12/2015"} -->
 
 **Inkrafttreten**
 § 21. (1) Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
@@ -462,6 +462,7 @@ Für Drehkolbengaszähler welche als intelligentes Messgerät Verwendung finden,
 (6) Die § 2 Abs. 1, § 9 Abs. 1, § 10 Abs. 6 bis 6b und Abs. 8, § 11 Abs. 2 bis 4, § 12 Abs. 3, § 13 Abs. 2, § 14 Abs. 7, § 15 Abs. 3 und Abs. 6 bis 8, § 16 Abs. 1, § 17 und § 19 Z 1 bis 3 in der Fassung der GSNE-VO 2013-Novelle 2014 treten mit 1. Jänner 2014, 6 Uhr in Kraft. Für Endverbraucher, die bis 31.1.2014 Anträge gemäß § 10 Abs. 6a einbringen, wird zur Ermittlung der Basis für die Verrechnung des leistungsbezogenen Anteils des Netznutzungsentgelts rückwirkend ab 1.1.2014, 6 Uhr die täglich gemessene höchste stündliche Leistung angewendet.
 (7) Die § 4 Abs. 1 und Abs. 6 bis 11, § 12 Abs. 4 und Abs. 5 sowie § 20 Abs. 4 in der Fassung der 3. GSNE-VO 2013-Novelle 2014 treten mit 1. Mai 2014, 6 Uhr in Kraft.
 (8) Die § 2 Abs. 1 Z 13, § 3 Abs. 8, § 4 Abs. 5, § 4 Abs. 9 Z 1, § 7 Abs. 2, § 10 Abs. 6c, § 10 Abs. 7, § 10 Abs. 8 Z 1 und Z 2, § 12 Abs. 2, § 12 Abs. 4, § 13 Abs. 2, § 14 Abs. 7, § 15 Abs. 8 Z 3, § 17 und § 19 in der Fassung der GSNE-VO 2013 – Novelle 2015 treten mit 1. Jänner 2015, 6 Uhr in Kraft.
+(9) Die § 3 Abs. 2 Z 5, § 3 Abs. 4 Z 2, § 3 Abs. 6a, § 3 Abs. 9, § 4 Abs. 2a, § 4 Abs. 6 Z 1 und § 8 Abs. 4 in der Fassung der GSNE-VO 2013 – 2. Novelle 2015 treten mit 1. Februar 2015, 6 Uhr in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40142408","since":"2013-01-01"} -->
