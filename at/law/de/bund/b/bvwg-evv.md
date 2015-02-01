@@ -13,16 +13,17 @@ language_status: "official"
 # BVwG-elektronischer-Verkehr-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40159294","since":"2014-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40168376","since":"2015-02-01","amended_by":"BGBl. II Nr. 11/2015"} -->
 
 **Elektronische Einbringung von Schriftsätzen und von Beilagen zu Schriftsätzen**
-§ 1. (1) Schriftsätze und Beilagen zu Schriftsätzen können auf folgende Weise elektronisch eingebracht werden:
+§ 1. (1) Schriftsätze und Beilagen zu Schriftsätzen können nach Maßgabe der technischen Möglichkeiten auf folgende Weise elektronisch eingebracht werden:
 - 1. im Wege des elektronischen Rechtsverkehrs;
 - 2. über elektronische Zustelldienste nach den Bestimmungen des 3. Abschnittes des Zustellgesetzes – ZustG, BGBl. Nr. 200/1982;
 - 3. im Wege des elektronischen Aktes;
 - 4. im Wege einer standardisierten Schnittstellenfunktion;
-- 5. mit auf der Website www.bvwg.gv.at abrufbaren elektronischen Formblättern.
-Fax und E-Mail sind keine zulässigen Formen der elektronischen Einbringung von Schriftsätzen im Sinne dieser Verordnung.
+- 5. mit auf der Website www.bvwg.gv.at abrufbaren elektronischen Formblättern;
+- 6. mit Telefax.
+E-Mail ist keine zulässige Form der elektronischen Einbringung von Schriftsätzen im Sinne dieser Verordnung.
 (2) Sofern Rechtsanwälte, Steuerberater oder Wirtschaftsprüfer Schriftsätze nicht im elektronischen Rechtsverkehr einbringen, haben sie in der Eingabe zu bescheinigen, dass die technischen Möglichkeiten zur Teilnahme am elektronischen Rechtsverkehr nicht vorliegen.
 (3) Beilagen zu Schriftsätzen sind als getrennte Anhänge einzubringen.
 (4) Schriftsätze von Behörden sind mit einer Amtssignatur (§ 19 des EGovernment-Gesetzes – EGovG, BGBl. I Nr. 10/2004) zu versehen.
@@ -33,10 +34,10 @@ Fax und E-Mail sind keine zulässigen Formen der elektronischen Einbringung von 
 (9) Schriftsätze und Beilagen zu Schriftsätzen, die im Wege des elektronischen Rechtsverkehrs (Abs. 1 Z 1) eingebracht werden, haben den Anschriftcode des Einbringers zu enthalten. § 7 der Verordnung der Bundesministerin für Justiz über den elektronischen Rechtsverkehr – ERV 2006, BGBl. II Nr. 481/2005, ist sinngemäß anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40159295","since":"2014-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40168377","since":"2015-02-01","amended_by":"BGBl. II Nr. 11/2015"} -->
 
 **Elektronische Übermittlung von Ausfertigungen von Erledigungen des Bundesverwaltungsgerichtes und von Kopien von Schriftsätzen und Beilagen zu Schriftsätzen**
-§ 2. (1) Ausfertigungen von Erledigungen des Bundesverwaltungsgerichtes und Kopien von Schriftsätzen und Beilagen zu Schriftsätzen werden durch Anwendung eines Verfahrens im Sinne des § 1 Abs. 1 Z 1 bis 3 elektronisch übermittelt. Unbeschadet der Wirksamkeit der elektronischen Übermittlung können Erledigungen des Bundesverwaltungsgerichtes auf Antrag im Einzelfall auch in Papierform übermittelt werden.
+§ 2. (1) Ausfertigungen von Erledigungen des Bundesverwaltungsgerichtes und Kopien von Schriftsätzen und Beilagen zu Schriftsätzen können nach Maßgabe technischer Möglichkeiten unbeschadet sonstiger Möglichkeiten der elektronischen Zustellung nach den Bestimmungen des 3. Abschnittes des Zustellgesetzes auch durch Anwendung eines Verfahrens im Sinne des § 1 Abs. 1 Z 1 bis 4 und Z 6 elektronisch übermittelt werden. Unbeschadet der Wirksamkeit der elektronischen Übermittlung können Erledigungen des Bundesverwaltungsgerichtes auf Antrag im Einzelfall auch in Papierform übermittelt werden.
 (2) Ausfertigungen von Erledigungen des Bundesverwaltungsgerichtes und Kopien von Schriftsätzen und Beilagen zu Schriftsätzen, die im Wege des elektronischen Rechtsverkehrs übermittelt werden, dient der Anschriftcode zur Bezeichnung des Empfängers. Bedient sich ein Teilnehmer am elektronischen Rechtsverkehr mehrerer Übermittlungsstellen, sind Ausfertigungen von Erledigungen und Kopien von Schriftsätzen und von Beilagen zu Schriftsätzen über jene Übermittlungsstelle elektronisch zu übermitteln, die vom Teilnehmer zuletzt beauftragt wurde. Die Übermittlungsstelle hat der Bundesrechenzentrum GmbH den Zeitpunkt der Beauftragung bekanntzugeben.
 (3) Die Übermittlungsstelle hat das Datum (Tag und Uhrzeit), wann die Daten in den elektronischen Verfügungsbereich des Empfängers gelangt sind, zu protokollieren und der Bundesrechenzentrum GmbH zur Weiterleitung an das Bundesverwaltungsgericht zu übermitteln. Das Datum (Tag und Uhrzeit), wann die Daten vom Empfänger tatsächlich übernommen wurden, sind ebenfalls zu protokollieren und auf Anfrage dem Bundesverwaltungsgericht bekanntzugeben; dieses Protokoll ist mindestens drei Jahre lang aufzubewahren.
 (4) Ausfertigungen von Erledigungen des Bundesverwaltungsgerichtes sind mit der Amtssignatur des Bundesverwaltungsgerichtes (§§ 19 und 20 EGovG) zu versehen. Jede Verwendung der Amtssignatur des Bundesverwaltungsgerichtes ist automationsunterstützt in einem Protokoll, das den Namen des Anwenders ausweist, festzuhalten. Dieses Protokoll ist mindestens drei Jahre lang aufzubewahren.
