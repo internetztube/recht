@@ -15,6 +15,8 @@ language_status: "official"
 ## § 1
 <!-- {"label":"§ 1","id":"NOR40164303","since":"2015-02-01","amended_by":"BGBl. I Nr. 72/2014"} -->
 
+**Teil 1**
+**Grundsätze**
 **Verfassungsbestimmung**
 § 1. (Verfassungsbestimmung) Die Erlassung, Aufhebung und Vollziehung von Vorschriften, wie sie in diesem Bundesgesetz enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich derer das B-VG etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können in unmittelbarer Bundesverwaltung besorgt werden.
 
@@ -121,9 +123,12 @@ Die Berechnung des Effizienzkriteriums hat auf monatlicher Basis pro Anlage oder
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40164197","since":"2015-02-01","amended_by":"BGBl. I Nr. 72/2014"} -->
 
+**Teil 3**
+**Schlussbestimmungen**
 **Übergangsbestimmungen**
-§ 11. Die zum Zeitpunkt der Kundmachung dieses Bundesgesetzes anhängigen Verfahren sind nach den Bestimmungen des Ökostromgesetzes, BGBl. I Nr. 149/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2008, weiterzuführen.
-(2) und (3) (Anm.: Treten mit 1.2.2015 in Kraft.)
+§ 11. (1) Die zum Zeitpunkt der Kundmachung dieses Bundesgesetzes anhängigen Verfahren sind nach den Bestimmungen des Ökostromgesetzes, BGBl. I Nr. 149/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2008, weiterzuführen.
+(2) Der gemäß § 13c Abs. 1 ÖSG, BGBl. I Nr. 149/2002, abgeschlossene Vertrag mit der Abwicklungsstelle für Investitionszuschüsse wird durch dieses Bundesgesetz nicht in seiner Gültigkeit berührt und ist hinsichtlich der Aufgaben der Abwicklungsstelle für Investitionszuschüsse gemäß § 7 und § 10 anzupassen.
+(3) Soweit Kontingente gemäß § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2008 nicht in Anspruch genommen wurden, sind diese Restbeträge zur Dotierung der Investitionszuschüsse gemäß § 7 in der Fassung der KWK-Novelle 2014, BGBl. I Nr. 72/2014, zusätzlich heranzuziehen.
 (4) Bei Anlagen, die gemäß § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2009 eine Zusicherung des Investitionszuschusses erhalten haben, gilt der Antrag auf Investitionszuschuss als zurückgezogen und die Zusicherung des Investitionszuschusses als verfallen, wenn die Anlage nicht innerhalb von vier Jahren nach Zusicherung des Investitionszuschusses durch den Bundesminister für Wissenschaft, Forschung und Wirtschaft in Betrieb genommen wird. Diese Frist kann von der Abwicklungsstelle für die Gewährung von Investitionszuschüssen einmal um weitere zwei Jahre verlängert werden, wenn besonders berücksichtigungswürdige Gründe vorliegen. Die Inbetriebnahme ist durch eine Bestätigung des Netzbetreibers der Abwicklungsstelle für Investitionszuschüsse nachzuweisen.
 
 ## § 12
