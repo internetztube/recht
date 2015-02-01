@@ -55,7 +55,7 @@ language_status: "official"
 (2) Im Übrigen gelten die Begriffsbestimmungen gemäß § 7 GWG 2011, § 2 GMMO-VO 2012 und Artikel 2 der Verordnung (EG) Nr. 715/2009 über die Bedingungen für den Zugang zu den Erdgasfernleitungsnetzen und zur Aufhebung der Verordnung (EG) Nr. 1775/2005, ABl. Nr. L 211 vom 14.08.2009.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40167576","since":"2015-01-01","amended_by":"BGBl. II Nr. 370/2014"} -->
+<!-- {"label":"§ 3","id":"NOR40168370","since":"2015-02-01","amended_by":"BGBl. II Nr. 12/2015"} -->
 
 **2. Teil**
 **Systemnutzungsentgelte im Fernleitungsnetz**
@@ -66,6 +66,7 @@ language_status: "official"
 - 2. Oberkappel: 1,39
 - 3. Überackern: 1,54
 - 4. Arnoldstein: 1,39
+- 5. Mosonmagyaróvár: 0,90
 (3) Das Netznutzungsentgelt für die Ausspeisung aus dem Fernleitungsnetz für Verträge mit einer Laufzeit von einem Jahr oder länger wird für die folgenden Ausspeisepunkte, bezogen auf die vertraglich vereinbarte Ausspeiseleistung für feste, frei zuordenbare Ausspeisekapazitäten, wie folgt bestimmt:
 - 1. Baumgarten: 1,15
 - 2. Oberkappel: 4,21
@@ -77,7 +78,7 @@ language_status: "official"
 - 8. Überackern: 4,21
 (4) Für Einspeisepunkte, an denen die Einspeisung aus physischer Sicht nicht möglich ist, und der Transport ausschließlich auf unterbrechbarer Basis angeboten werden kann, wird das Netznutzungsentgelt für die Einspeisung in das Fernleitungsnetz für Verträge mit einer Laufzeit von einem Jahr oder länger für die folgenden Einspeisepunkte, bezogen auf die vertraglich vereinbarte Einspeiseleistung, wie folgt bestimmt:
 - 1. Murfeld: 2,08
-- 2. Mosonmagyaróvár: 1,92
+(Anm.: Z 2 aufgehoben durch BGBl. II Nr. 12/2015)
 - 3. Petrzalka: 1,97
 (5) Das Netznutzungsentgelt für die Einspeisung in das Fernleitungsnetz wird für die folgenden Einspeisepunkte für Verträge mit einer Laufzeit von einem Jahr oder länger, bezogen auf die vertraglich vereinbarte Einspeiseleistung für dynamisch zuordenbare Einspeisekapazitäten, wie folgt bestimmt (die Ausspeisepunkte in Klammer bezeichnen jene Ausspeisepunkte, in deren Kombination der Transport garantiert angeboten wird):
 - 1. Baumgarten (Oberkappel): 0,62
@@ -96,11 +97,14 @@ language_status: "official"
 - 5. Oberkappel (Überackern): 0,21
 - 6. Verteilergebiet (Baumgarten): 0,63
 - 7. Verteilergebiet (Oberkappel): 0,63
+(6a) Die Vergabe von neuen oder zusätzlichen Kapazitäten für die Einspeisung in das Fernleitungsnetz für Verträge mit einer Laufzeit von einem Jahr oder länger erfolgt bis zu dem Zeitpunkt, an dem diese Kapazität erstmals zur Verfügung steht, inklusive eines Zuschlags zum Netznutzungsentgelt gemäß Abs. 2. Dieser Zuschlag wird für die folgenden Einspeisepunkte, bezogen auf die vertraglich vereinbarte Einspeiseleistung für feste, frei zuordenbare Einspeisekapazitäten, wie folgt bestimmt:
+- 1. Mosonmagyaróvár: 3,47
+- 2. Überackern: 7,54
 (7) Das Entgelt für unterbrechbare Kapazitäten entspricht grundsätzlich dem Entgelt für die gleiche Leistung auf fester Basis. Im Falle von Unterbrechungen ist dem Netzbenutzer eine Refundierung zu gewähren. Eine allfällige Refundierung innerhalb eines Leistungsmonats wird vom Entgelt für den betreffenden Leistungsmonat abgezogen. Das vom Fernleitungsnetzbetreiber zu refundierende Entgelt (ERm) errechnet sich anhand der Formel gemäß Anlage 1. Unterbrechbare Transportdienstleistungen auf Basis von dynamisch zuordenbaren Kapazitäten sind von der Refundierung ausgenommen.
 (8) Das Netznutzungsentgelt an Netzkopplungspunkten im Fernleitungsnetz, an denen mehrere maßgebliche Punkte gemäß § 39 GWG 2011 zusammentreffen, wird für den Transport auf fester Basis ausschließlich zwischen diesen maßgeblichen Punkten gemäß § 39 GWG 2011 für Verträge mit einer Laufzeit von einem Jahr oder länger für die folgenden Ein- und Ausspeisepunkte, bezogen auf die vertraglich vereinbarte Leistung, wie folgt bestimmt (der Ausspeisepunkt in Klammer bezeichnet jenen Ausspeisepunkt, in dessen Kombination der Transport angeboten wird):
 - 1. Überackern-SUDAL (Überackern-ABG): Einspeisung: 0,14 Ausspeisung: 0,14
 - 2. Überackern-ABG (Überackern- SUDAL): Einspeisung: 0,14 Ausspeisung: 0,14
-(9) Das Netznutzungsentgelt für die Einspeisung in das Fernleitungsnetz bzw. für die Ausspeisung aus dem Fernleitungsnetz für Verträge mit einer Laufzeit von weniger als einem Jahr errechnet sich auf Basis der Entgelte (E) gemäß Abs. 2 bis 8 anhand der folgenden Formeln:
+(9) Das Netznutzungsentgelt für die Einspeisung in das Fernleitungsnetz bzw. für die Ausspeisung aus dem Fernleitungsnetz für Verträge mit einer Laufzeit von weniger als einem Jahr errechnet sich auf Basis der Entgelte (E) gemäß Abs. 2 bis 8 ausgenommen Abs. 6a anhand der folgenden Formeln:
 - 1. für Quartalsprodukte: (E/365)*Tageszahl des jeweiligen Quartals*1,25;
 - 2. für Monatsprodukte: (E/365)* Tageszahl des jeweiligen Monats*1,5;
 - 3. für Tagesprodukte: (E/365)*1,75;
@@ -108,20 +112,21 @@ language_status: "official"
 (10) Im Falle von Einschränkungen der Transportdienstleistung aufgrund von ungeplanten Wartungsarbeiten, die vom Fernleitungsnetzbetreiber nicht gemäß Punkt 3.3 Z 1 lit. g des Anhangs 1 zur Verordnung (EG) Nr. 715/2009 42 Tage im Voraus veröffentlicht wurden, ist dem Netzbenutzer für die Dauer und in dem Umfang der Transporteinschränkung eine Entgeltreduktion zu gewähren. Die Entgeltkürzung innerhalb eines Leistungsmonats wird vom Entgelt für den betreffenden Leistungsmonat abgezogen. Die vom Fernleitungsnetzbetreiber zu gewährende Entgeltkürzung (Ekm) errechnet sich anhand der Formel gemäß Anlage 2. Wird die vom Fernleitungsnetzbetreiber zur Verfügung gestellte Stundenrate vom Netzbenutzer nicht, oder nicht in vollem Umfang genutzt, ist für die Berechnung der Entgeltkürzung die zur Verfügung gestellte Stundenrate maßgeblich.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40167577","since":"2015-01-01","amended_by":"BGBl. II Nr. 370/2014"} -->
+<!-- {"label":"§ 4","id":"NOR40168371","since":"2015-02-01","amended_by":"BGBl. II Nr. 12/2015"} -->
 
 **Netznutzungsentgelt für Speicherunternehmen**
 § 4. (1) Für das Netznutzungsentgelt für die Ausspeisung aus dem Fernleitungsnetz in Speicheranlagen werden Entgelte bestimmt, die, sofern nicht besonders ausgewiesen, in EUR/kWh/h pro Jahr und pro Ausspeisepunkt angegeben werden und in denen die Kosten für Verdichterenergie inkludiert sind. Das Entgelt ist vom jeweiligen Speicherunternehmen auch dann zu entrichten, wenn für gemäß § 16 Gas-Marktmodell-Verordnung 2012 gebuchte Kapazität nicht oder nur teilweise nominiert wird.
 (2) Das Netznutzungsentgelt für die Ausspeisung aus dem Fernleitungsnetz in Speicheranlagen wird für Verträge mit einer Laufzeit von einem Jahr für die folgenden Ausspeisepunkte, bezogen auf die vertraglich vereinbarte Leistung für feste, frei zuordenbare Ausspeisekapazitäten wie folgt bestimmt:
 - 1. Speicher 7-fields: 0,36
 - 2. Speicher MAB: 0,36
+(2a) Die Vergabe von neuen oder zusätzlichen Kapazitäten für die Ausspeisung aus dem Fernleitungsnetz in Speicheranlagen für Verträge mit einer Laufzeit von einem Jahr erfolgt bis zu dem Zeitpunkt, an dem diese Kapazität erstmals zur Verfügung steht, inklusive eines Zuschlags zum Netznutzungsentgelt gemäß Abs. 2. Dieser Zuschlag wird für den Ausspeisepunkt Speicher 7-fields für die jeweilige Dauer des Vertrages, bezogen auf die vertraglich vereinbarte Leistung für feste, frei zuordenbare Ausspeisekapazität, mit 1,76 festgelegt.
 (3) Das Netznutzungsentgelt für die Ausspeisung aus dem Fernleitungsnetz in Speicheranlagen wird für Verträge mit einer Laufzeit von einem Jahr für die folgenden Ausspeisepunkte, bezogen auf die vertraglich vereinbarte Leistung für dynamisch zuordenbare Ausspeisekapazitäten, wie folgt bestimmt (die Einspeisepunkte in Klammer bezeichnen jene Einspeisepunkte, in deren Kombination der Transport garantiert angeboten wird):
 - 1. Speicher 7-fields (Oberkappel): 0,14
 - 2. Speicher MAB (Oberkappel): 0,14
 (4) Das Entgelt für unterbrechbare Kapazitäten entspricht grundsätzlich dem Entgelt für die gleiche Leistung auf fester Basis. Im Falle von Unterbrechungen ist dem Netzbenutzer eine Refundierung zu gewähren. Eine allfällige Refundierung innerhalb eines Leistungsmonats wird vom Entgelt für den betreffenden Leistungsmonat abgezogen. Das vom Fernleitungsnetzbetreiber zu refundierende Entgelt (ERm) errechnet sich anhand der Formel gemäß Anlage 1. Unterbrechbare Transportdienstleistungen auf Basis von dynamisch zuordenbaren Kapazitäten sind von der Refundierung ausgenommen.
 (5) Im Falle von Einschränkungen der Transportdienstleistung aufgrund von ungeplanten Wartungsarbeiten entsprechend der gemäß § 32 GWG 2011 genehmigten Allgemeinen Bedingungen für den Netzzugang zu Fernleitungsnetzen ist dem Netzbenutzer für die Dauer und in dem Umfang der Transporteinschränkung eine Entgeltreduktion zu gewähren. Die Entgeltkürzung innerhalb eines Leistungsmonats wird vom Entgelt für den betreffenden Leistungsmonat abgezogen. Die vom Fernleitungsnetzbetreiber zu gewährende Entgeltkürzung (Ekm) errechnet sich anhand der Formel gemäß Anlage 2. Wird die vom Fernleitungsnetzbetreiber zur Verfügung gestellte Stundenrate vom Netzbenutzer nicht, oder nicht in vollem Umfang genutzt, ist für die Berechnung der Entgeltkürzung die zur Verfügung gestellte Stundenrate maßgeblich.
 (6) Das Netznutzungsentgelt für die grenzüberschreitende Nutzung einer Speicheranlage im Fernleitungsnetz gemäß Abs. 8 Z 1 wird in Cent/kWh/h pro Tag wie folgt bestimmt:
-- 1. Speicher 7-fields: 1,05
+- 1. Speicher 7-fields: 1,02
 - 2. Speicher MAB: 0,22
 Die Verrechnung des Netznutzungsentgelts erfolgt auf Basis der Summe der Minima der gemäß Abs. 8 Z 1 ermittelten Kontosaldi der Bilanzgruppen eines Gastages in kWh/h.
 (7) Das Netznutzungsentgelt für die grenzüberschreitende Nutzung einer Speicheranlage im Fernleitungsnetz gemäß Abs. 8 Z 2 wird in Cent/kWh/h pro Tag wie folgt bestimmt:
@@ -163,12 +168,13 @@ Die Fernleitungs- und Verteilernetzbetreiber sind verpflichtet sich wechselseiti
 (2) Die TAG GmbH ist verpflichtet an die Gas Connect Austria GmbH EUR 8.366.148,02 an Ausgleichszahlung zu bezahlen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40142406","since":"2013-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40168372","since":"2015-02-01","amended_by":"BGBl. II Nr. 12/2015"} -->
 
 **Bestimmungen zu Auktionen**
 § 8. (1) Für Kapazitäten, die gemäß § 6 GMMO-VO 2012 per Auktion vergeben werden, gelten die jeweiligen Entgelte gemäß § 3 als Startpreis für die Auktion. Für day-ahead-Kapazitäten gemäß § 6 Abs. 3 GMMO-VO 2012 gilt abweichend von § 3 Abs. 9 für alle Einspeisepunkte des Marktgebiets Ost als Startpreis 1/365 des Entgelts gemäß § 3 Abs. 2 Z 1 und für alle Ausspeisepunkte des Marktgebiets Ost 1/365 des jeweiligen Entgelts gemäß § 3 Abs. 3.
 (2) Für Kapazitäten, die gemäß § 6 Abs. 1 GMMO-VO 2012 per Auktion vergeben werden, ist die Differenz zwischen dem Startpreis und dem in der Auktion erzielten Preis (Aufpreis) zusätzlich zum Startpreis für die jeweilige Dauer des Vertrages vom Netzbenutzer zu bezahlen. Ändern sich die Entgelte gemäß § 3 während der Vertragslaufzeit, ist der Gesamtpreis bestehend aus dem Startpreis und dem Aufpreis um die Differenz zwischen ursprünglichem und neuem Startpreis anzupassen.
 (3) Für gemäß § 4 GMMO-VO 2012 an Grenzkopplungspunkten gebündelt angebotene Kapazitäten ist das jeweilige Entgelt gemäß § 3 Teil des Startpreises für die Auktion der gebündelten Kapazität. Für gebündelt angebotene day-ahead-Kapazitäten gemäß § 6 Abs. 3 GMMO-VO 2012 ist das jeweilige Entgelt gemäß Abs. 1 Satz 2 Teil des Startpreises für die Auktion der gebündelten Kapazität.
+(4) Bei der Vergabe neuer oder zusätzlicher Kapazitäten ist der Zuschlag gemäß § 3 Abs. 6a bis zu dem Zeitpunkt, an dem die Kapazität erstmals zur Verfügung steht, dem Startpreis gemäß § 3 Abs. 2 hinzuzurechnen. Der Aufpreis sowie der Zuschlag gemäß § 3 Abs. 6a sind zusätzlich zum Netznutzungsentgelt gemäß § 3 Abs. 2 für die jeweilige Dauer des Vertrages vom Netzbenutzer zu bezahlen. Ändern sich die Entgelte gemäß § 3 Abs. 2 während der Vertragslaufzeit, ist der Gesamtpreis entsprechend anzupassen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40161160","since":"2014-02-01","amended_by":"BGBl. II Nr. 20/2014"} -->
