@@ -55,7 +55,7 @@ language_status: "official"
 (5) Verleiht eine Verwaltungsgesellschaft, welche im überwiegenden Eigentum der Zentralorganisation eines Kreditinstitute-Verbunds gemäß § 30a BWG steht, Wertpapiere an diese Zentralorganisation, sind die Kriterien des Abs. 1 Z 2, 4 und 5 nicht anwendbar.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40149715","since":"2013-05-01"} -->
+<!-- {"label":"§ 4","id":"NOR40168307","since":"2015-02-01","amended_by":"BGBl. II Nr. 8/2015"} -->
 
 **Sicherheiten**
 § 4. (1) Die Verwaltungsgesellschaft darf Wertpapiere an eine Gegenpartei nur übertragen oder sich übertragen lassen, wenn vor oder Zug um Zug gegen Übertragung der Wertpapiere für Rechnung des Kapitalanlagefonds ausreichende Sicherheiten nach Maßgabe der Abs. 2 bis 6 gewährt werden. Sämtliche Vermögenswerte, die eine Verwaltungsgesellschaft im Zusammenhang mit einem Wertpapierleih- oder Pensionsgeschäft erhält, sind als Sicherheiten zu betrachten. Jegliche Art der Stundung der Hinterlegung der Sicherheiten ist nicht zulässig.
@@ -66,7 +66,7 @@ language_status: "official"
 - 4. im Falle starker Volatilität des Wertes der Sicherheit diese nur dann zulässig ist, wenn geeignete konservative Bewertungsabschläge (Haircuts) zur Anwendung kommen;
 - 5. der Emittent der Sicherheit eine hohe Bonität aufweist;
 - 6. die erhaltenen Sicherheiten nicht von einer Gegenpartei oder von einem zum Konzern der Gegenpartei gehörenden Unternehmen ausgestellt, emittiert oder garantiert sind und keine hohe Korrelation mit der Entwicklung der Gegenpartei aufweist;
-- 7. die erhaltenen Sicherheiten ausreichend in Bezug auf Staaten, Märkte sowie Emittenten gestreut sind. Das gegenüber einem einzigen Emittenten bestehende Gesamtrisiko darf hierbei 20 vH des Nettoinventarwerts des Kapitalanlagefonds nicht übersteigen. Im Falle von Sicherheiten aus mehreren Wertpapierleihgeschäften, OTC-Derivatgeschäften und Pensionsgeschäften, welche demselben Emittenten, Aussteller oder Garantiegeber zuzurechnen sind, ist das Gesamtrisiko gegenüber diesem Emittenten für die Berechnung der Gesamtrisikogrenze zusammenzurechnen;
+- 7. die erhaltenen Sicherheiten ausreichend in Bezug auf Staaten, Märkte sowie Emittenten gestreut sind. Das gegenüber einem einzigen Emittenten bestehende Gesamtrisiko darf hierbei 20 vH des Nettoinventarwerts des Kapitalanlagefonds nicht übersteigen. Im Falle von Sicherheiten aus mehreren Wertpapierleihgeschäften, OTC-Derivatgeschäften und Pensionsgeschäften, welche demselben Emittenten, Aussteller oder Garantiegeber zuzurechnen sind, ist das Gesamtrisiko gegenüber diesem Emittenten für die Berechnung der Gesamtrisikogrenze zusammenzurechnen. Wird hiervon abgewichen, ist der Kapitalanlagefonds vollständig durch Wertpapiere und Geldmarktinstrumente zu besichern, die von einem Mitgliedstaat, seinen Gebietskörperschaften, einem Drittstaat oder einer internationalen Einrichtung öffentlich-rechtlichen Charakters, der mindestens ein Mitgliedstaat angehört, begeben oder garantiert werden, sofern der Kapitalanlagefonds Wertpapiere hält, die im Rahmen von zumindest sechs verschiedenen Emissionen begeben worden sind und die einzelne Emission 30 vH des Nettoinventarwerts des Kapitalanlagefonds nicht überschreitet;
 - 8. das mit der Verwaltung der Sicherheiten verbundene Risiko, wie insbesondere das operationelle oder rechtliche Risiko, durch das für den Kapitalanlagefonds angewendete Risikomanagement ermittelt, gesteuert und gemindert wird.
 (3) Die Verwaltungsgesellschaft darf sich für von mündelsicheren Kapitalanlagefonds gehaltene Wertpapiere im Sinne des § 46 Abs. 3 InvFG 2011 ausschließlich Wertpapiere gemäß § 217 ABGB sowie Sichteinlagen und kündbare Einlagen gemäß § 72 InvFG 2011 als Sicherheiten gewähren lassen.
 (4) Sofern das Eigentum an den übertragenen Sicherheiten auf die Verwaltungsgesellschaft für den Kapitalanlagefonds übergegangen ist, sind die erhaltenen Sicherheiten von der Depotbank des Kapitalanlagefonds zu verwahren. Anderenfalls ist eine Verwahrung durch einen Dritten zulässig, sofern dieser einer Aufsicht unterliegt, welche nach Auffassung der FMA derjenigen nach dem Unionsrecht gleichwertig ist, und kein konzernangehöriges Unternehmen der Gegenpartei oder eine relevante Person in Bezug auf die Gegenpartei ist. Im Falle der Verwahrung von Sichteinlagen oder kündbaren Einlagen ist sicherzustellen, dass die Anlagegrenze des § 74 Abs. 1 letzter Satz InvFG 2011 jederzeit eingehalten wird.
@@ -95,7 +95,7 @@ language_status: "official"
 - 4. die Maßnahmen zum Eindämmen von Verlusten, einschließlich der Bewertungsabschlagspolitik (Haircut-Strategie) und Schutz vor Unterdeckung (Gap-Risk).
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40149718","since":"2013-05-01"} -->
+<!-- {"label":"§ 7","id":"NOR40168308","since":"2015-02-01","amended_by":"BGBl. II Nr. 8/2015"} -->
 
 **Anlegerinformation**
 § 7. (1) Der Prospekt des Kapitalanlagefonds hat die Informationen gemäß Abs. 2 sowie einen Hinweis darauf zu enthalten, dass der Kapitalanlagefonds gemäß seinen Fondsbestimmungen berechtigt ist, Pensionsgeschäfte gemäß § 83 InvFG 2011 oder Wertpapierleihgeschäfte gemäß § 84 InvFG 2011 durchzuführen. Wenn für einen Kapitalanlagefonds kein Prospekt zu erstellen ist, hat die Verwaltungsgesellschaft sicherzustellen, dass Informationen, die den Voraussetzungen gemäß Abs. 2 entsprechen, den Anteilinhabern zukommen.
@@ -108,17 +108,21 @@ language_status: "official"
 - 6. die Bewertungsabschlagspolitik (Haircut-Strategie);
 - 7. Angaben über die sich aus den Wertpapierleih- oder Pensionsgeschäften ergebenden direkten und indirekten operationellen Kosten und Gebühren sowie über die sonstigen Kosten oder Gebühren, welche vom Ertrag des Wertpapierleih- oder Pensionsgeschäfts für den Kapitalanlagefonds abziehbar sind. In diese Kosten und Gebühren sind keine versteckten Gewinne einzubeziehen.
 - 8. die Unternehmen, an welche die direkten und indirekten Kosten und Gebühren der Wertpapierleih- oder Pensionsgeschäfts entrichtet werden;
-- 9. sofern es sich bei einem oder mehreren dieser Unternehmen um konzernangehörige Unternehmen der Verwaltungsgesellschaft oder der Verwahrstelle oder um eine relevante Personen im Sinne des § 3 Abs. 2 Z 21 InvFG 2011 handelt, einen Hinweis darauf.
+- 9. sofern es sich bei einem oder mehreren dieser Unternehmen um konzernangehörige Unternehmen der Verwaltungsgesellschaft oder der Verwahrstelle oder um eine relevante Personen im Sinne des § 3 Abs. 2 Z 21 InvFG 2011 handelt, einen Hinweis darauf;
+- 10. sofern nach § 4 Abs. 2 Z 7 eine vollständige Besicherung des Kapitalanalagefonds durch von einem Mitgliedstaat begebene oder garantierte Wertpapiere vorzunehmen ist, einen Hinweis darauf;
+- 11. Angaben darüber, welcher Mitgliedstaat, welche seiner Gebietskörperschaften oder welche internationale Einrichtung öffentlich-rechtlichen Charakters jene Wertpapiere begibt oder garantiert, die die Verwaltungsgesellschaft für den Kapitalanlagefonds gemäß § 4 Abs. 2 Z 7 als Sicherheiten für mehr als 20 vH des Nettoinventarwerts des Kapitalanlagefonds entgegennimmt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40149719","since":"2013-05-01"} -->
+<!-- {"label":"§ 8","id":"NOR40168309","since":"2015-02-01","amended_by":"BGBl. II Nr. 8/2015"} -->
 
 **Rechnungslegung**
 § 8. Die Verwaltungsgesellschaft hat für jeden Kapitalanlagefonds, für den Wertpapierleih- oder Pensionsgeschäfte abgeschlossen werden, folgende Angaben im Rechenschaftsbericht anzuführen:
 - 1. Angaben zum Gesamtrisiko (Exposure), das sich durch getätigte Wertpapierleih- oder Pensionsgeschäfte ergibt;
 - 2. Angaben zu der Identität der Gegenparteien der Wertpapierleih- oder Pensionsgeschäfte;
 - 3. Angaben über Art und Höhe der vom Kapitalanlagefonds erhaltenen Sicherheiten, die auf das Gegenparteirisiko anrechenbar sind;
-- 4. Angaben zu den aus Wertpapierleih- oder Pensionsgeschäften entstandenen Gebühren, direkten und indirekten operationellen Kosten und Erträgen des Kapitalanlagefonds für den jeweiligen Rechnungslegungszeitraum.
+- 4. Angaben zu den aus Wertpapierleih- oder Pensionsgeschäften entstandenen Gebühren, direkten und indirekten operationellen Kosten und Erträgen des Kapitalanlagefonds für den jeweiligen Rechnungslegungszeitraum;
+- 5. die Identität des Emittenten der Sicherheiten, sofern die entgegengenommenen Sicherheiten 20 vH des Nettoinventarwerts des Kapitalanlagefonds überschreiten; und
+- 6. ob der Kapitalanlagefonds hinsichtlich der vorgenommenen Wertpapierleih- oder Pensionsgeschäfte vollständig durch entgegengenommene Wertpapiere besichert wird, die von einem Mitgliedstaat begeben oder garantiert werden.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40168310","since":"2015-01-24","amended_by":"BGBl. II Nr. 8/2015"} -->
