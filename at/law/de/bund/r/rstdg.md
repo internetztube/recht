@@ -905,7 +905,7 @@ Ein festes Gehalt gebührt:
 § 69. (1) Für die Richterinnen und Richter im Bereich einer Dienstbehörde erster Instanz ist ein Personalverzeichnis zu führen und den Richterinnen und Richtern, den Mitgliedern der Personalsenate sowie den ständig mit Personalangelegenheiten der Richter befassten Bediensteten möglichst in elektronischer Form zur Einsicht zur Verfügung zu stellen.
 (2) Die Richter sind nach Planstellen getrennt anzuführen. Folgende Personaldaten sind anzugeben:
 - 1. Name und Geburtsdatum,
-- 2. Vorrückungsstichtag,
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 65/2015)
 - 3. Gehaltsstufe und Tag der Vorrückung in die nächsthöhere Gehaltsstufe oder der Erlangung der Dienstalterszulage,
 - 4. Dienststelle und Wirksamkeitstermin der Ernennung zu dieser Dienststelle,
 - 5. Wirksamkeitstermin der Ernennung auf die Planstelle,
@@ -2672,10 +2672,16 @@ Es beträgt:
 (3) Bei einer Aufgabenbesorgung außerhalb der Dienststelle nach Abs. 2 hat die Richterin oder der Richter ihren oder seinen Aufenthaltsort so zu wählen, dass sie oder er seinen Dienstpflichten ohne ungewöhnlichen Aufwand an Zeit und Mühe nachkommen kann.
 (4) Die Richterin oder der Richter hat ihrer oder seiner Dienststelle ihren oder seinen jeweiligen Wohnsitz bekannt zu geben. Falls sich die Richterin oder der Richter länger als drei Tage außerhalb ihres oder seines Wohnsitzes aufhält, hat sie oder er ihrer oder seiner Dienststelle nach Möglichkeit die Anschrift bekannt zu geben, unter der ihr oder ihm eine amtliche Verständigung zukommen kann.
 
+## § 211b
+<!-- {"label":"§ 211b","id":"NOR40171965","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
+
+**Anrechnung von Zeiten der Gerichtspraxis**
+§ 211b. Bei Bediensteten, bei denen das Besoldungsdienstalter nach § 12 GehG festgesetzt wird, sind Zeiten der Gerichtspraxis als Zeiten nach § 12 Abs. 3 GehG anrechenbar, soweit sie die Dauer nach § 5 Abs. 2 des Rechtspraktikantengesetzes (RPG), BGBl. Nr. 644/1987, überschreiten.
+
 ## § 212
 <!-- {"label":"§ 212","id":"NOR40171966","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
 
-**6. Teil**
+**7. Teil**
 **Inkrafttreten und Vollziehung**
 § 212. (1) Dieses Bundesgesetz tritt am 1. Mai 1962 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes werden alle älteren gesetzlichen Vorschriften über Gegenstände, die in diesem Bundesgesetz geregelt sind, aufgehoben. Insbesondere werden aufgehoben:
@@ -2720,9 +2726,9 @@ des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Juni 1996,
   - b) § 68a in der Fassung des Art. 7 Z 4
 des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Jänner 1997.
 (14) § 64a samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 375/1996 tritt mit dem der Kundmachung des Bundesgesetzes BGBl Nr. 375/1996 folgenden Tag in Kraft.
-(15) (Anm.: Durch Art. 2 § 2 Abs. 2 Z 6, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
+(Anm.: Abs. 15 wurde durch Art. 2 § 2 Abs. 2 Z 6, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (16) § 79 samt Überschrift, § 82 Abs. 1 und 3 und § 83 in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 treten mit 1. August 1996 in Kraft.
-(16a) (Anm.: Durch Art. 2 § 2 Abs. 2 Z 6, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
+(Anm.: Abs. 16a wurde durch Art. 2 § 2 Abs. 2 Z 6, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (17) In der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 treten in Kraft:
 - 1. Art. VI Abs. 2 und 3 und § 74 Abs. 4 mit 15. Februar 1997,
 - 2. die §§ 75 bis 75b samt Überschriften, § 75c, § 76 Abs. 2, § 76b, § 76c Abs. 3 bis 5, § 76d Abs. 3 Z 1 und § 166b samt Überschrift sowie die Aufhebung des § 76a Abs. 5 mit 1. Juli 1997.
@@ -2802,12 +2808,12 @@ mit 1. Jänner 2002.
 anzuwenden und
 - 2. ist § 12 Abs. 1a GehG nicht anzuwenden.
 (56) In der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten in Kraft:
-- 1. Artikel I Abs. 2, § 2a Abs. 1 und 4, § 9 Abs. 2 und 4, § 16 Abs. 4 Z 3, § 24, § 33 Abs. 2, § 36 Abs. 3 zweiter Satz, § 62 Abs. 3, § 66 Abs. 1, § 67, § 68, § 72 Abs. 1, § 73, § 75f samt Überschrift, § 76a Abs. 5, § 168 Abs. 2, § 168a Abs. 2, § 169a, § 170 Abs. 1, § 182 Abs. 3 und 4, § 190 Abs. 1, § 192, § 197 Abs. 2, § 198 und § 200 Abs. 1 mit 1. Jänner 2011 ,
+- 1. Artikel I Abs. 2, § 2a Abs. 1 und 4, § 9 Abs. 2 und 4, § 16 Abs. 4 Z 3, § 24, § 33 Abs. 2, § 36 Abs. 3 zweiter Satz, § 62 Abs. 3, § 66 Abs. 1, § 67, § 68, § 72 Abs. 1, § 73, § 75f samt Überschrift, § 76a Abs. 5, § 168 Abs. 2, § 168a Abs. 2, § 169a, § 170 Abs. 1, § 182 Abs. 3 und 4, § 190 Abs. 1, § 192, § 197 Abs. 2, § 198 und § 200 Abs. 1 mit 1. Jänner 2011,
 - 2. § 175 Abs. 1 Z 5 und 6, § 190 Abs. 2 Z 2 lit. d bis f, § 197 Abs. 1, § 204a samt Überschrift mit 1. September 2011 und
 - 3. § 2 Abs. 1 Z 5 mit 1. Jänner 2012
 (57) Richterinnen und Richter, die in den Jahren 2011 bis 2013 einen Urlaubsanspruch von 240 Stunden nach § 72 Abs. 1 Z 4 in der bis zum Ablauf des 31. Dezember 2010 geltenden Fassung des Bundesgesetzes BGBl. I Nr. 153/2009 erworben hätten, bleibt dieser erhöhte Urlaubsanspruch gewahrt. Auf die gemäß § 72 Abs. 2 in der bis zum 31. Dezember 2010 geltenden Fassung für die Berechnung der Gesamtdienstzeit maßgebende Vorrückung ist die mit Bundesgesetz BGBl. I Nr. 82/2010 erfolgte Neuregelung der Vorrückung nicht anzuwenden.
 (58) In der Fassung des Bundesgesetzes BGBl. I Nr. 140/2011 treten in Kraft:
-- 1. Artikel IIa Abs. 2, § 9 Abs. 3 und 4, § 9c, § 10 Abs. 3 und 4, § 36 Abs. 5, § 57 Abs. 5 und 6, § 58b, § 66 Abs. 8 Z 1, § 77 Abs. 1, § 78a, § 100 Abs. 6 und 7, § 101 samt Überschrift, § 102 Abs. 1, 3 und 5, § 104 Abs. 1, § 110, § 111, § 112 Abs. 1, § 112 Abs. 3 und 5, § 113 Abs. 1, § 114 Abs. 2, § 120 Abs. 1 bis 3, § 123, § 130 samt Überschrift, § 132 Abs. 1, § 133, § 133a samt Überschrift, § 137 Abs. 1 und 2, § 142, § 144 samt Überschrift, § 147, § 150, § 152 , § 155 Abs. 1, § 156, § 159 samt Überschrift, § 166, § 166d Abs. 2, 5 und 7, § 166h Abs. 2 Z 4, § 166h Abs. 2 Z 6, § 166h Abs. 3, § 174 Abs. 3, sowie der Entfall des § 66 Abs. 7 Z 2 und Abs. 9, § 76d Abs. 5, § 101 Abs. 1 letzter Satz, § 102 Abs. 3, § 103 samt Überschrift, §§ 106 bis 108 jeweils samt Überschrift, § 115 Abs. 2 zweiter Satz, § 121 samt Überschrift, § 127 samt Überschrift und § 204 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2011 mit 1. Jänner 2012,
+- 1. Artikel IIa Abs. 2, § 9 Abs. 3 und 4, § 9c, § 10 Abs. 3 und 4, § 36 Abs. 5, § 57 Abs. 5 und 6, § 58b, § 66 Abs. 8 Z 1, § 77 Abs. 1, § 78a, § 100 Abs. 6 und 7, § 101 samt Überschrift, § 102 Abs. 1, 3 und 5, § 104 Abs. 1, § 110, § 111, § 112 Abs. 1, § 112 Abs. 3 und 5, § 113 Abs. 1, § 114 Abs. 2, § 120 Abs. 1 bis 3, § 123, § 130 samt Überschrift, § 132 Abs. 1, § 133, § 133a samt Überschrift, § 137 Abs. 1 und 2, § 142, § 144 samt Überschrift, § 147, § 150, § 152, § 155 Abs. 1, § 156, § 159 samt Überschrift, § 166, § 166d Abs. 2, 5 und 7, § 166h Abs. 2 Z 4, § 166h Abs. 2 Z 6, § 166h Abs. 3, § 174 Abs. 3, sowie der Entfall des § 66 Abs. 7 Z 2 und Abs. 9, § 76d Abs. 5, § 101 Abs. 1 letzter Satz, § 102 Abs. 3, § 103 samt Überschrift, §§ 106 bis 108 jeweils samt Überschrift, § 115 Abs. 2 zweiter Satz, § 121 samt Überschrift, § 127 samt Überschrift und § 204 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2011 mit 1. Jänner 2012,
 - 2. § 66 Abs. 1, § 67, § 68, § 168 Abs. 2, § 168a Abs. 2, § 169a, § 170 Abs. 1, § 190Abs. 1. § 192, § 197 Abs. 2, § 198, § 200 Abs. 1, 5. Teil samt Überschrift und 6. Teil samt Überschrift mit 1. Februar 2012.
 (59) In der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten in Kraft:
 - 1. § 166d Abs. 7 mit 1. Juli 2012,
@@ -2826,6 +2832,9 @@ anzuwenden und
 (62) „(77) In der Fassung des Bundesgesetzes BGBl. I Nr. 8/2014 treten in Kraft:
 - 1. § 212a Abs. 5 mit 1. Jänner 2014,
 - 2. § 66 Abs. 1, § 67, § 68, § 168 Abs. 2, § 168a Abs. 2, § 169a, § 170 Abs. 1, § 190 Abs. 1. § 192, § 197 Abs. 2, § 198, § 200 Abs. 1 und § 210 mit 1. März 2014.
+(63) In der Fassung des Bundesgesetzes BGBl. I Nr. 32/2015 treten mit dem der Kundmachung folgenden Tag in Kraft:
+- 1. § 66 Abs. 2, § 168 Abs. 3, § 190 Abs. 3 und § 197 Abs. 3; diese Bestimmungen sind in allen früheren Fassungen in laufenden und künftigen Verfahren nicht mehr anzuwenden,
+- 2. § 66 Abs. 1, 4 und 12, § 166d Abs. 5, § 166h Abs. 3, § 168 Abs. 2 und 4, § 169 Abs. 3, § 169a samt Überschrift, § 170 Abs. 1, § 190 Abs. 1, § 197 Abs. 2 und 6, § 198 samt Überschrift, § 199 Abs. 4, § 200 Abs. 1, § 210 Abs. 1, der 6. Teil samt Überschrift, § 211a samt Überschrift und der 7. Teil sowie der Entfall des § 212a Abs. 5. Die im Bundesgesetz BGBl. I Nr. 32/2015 und im Bundesgesetz BGBl. I Nr. 65/2015 angeführten Gehälter sowie die in Eurobeträgen angeführten Zulagen und Vergütungen sind auf die nach § 211a übergeleiteten Richterinnen und Richter sowie Staatsanwältinnen und Staatsanwälte erst ab 1. März 2015 anzuwenden.
 
 ## § 212a
 <!-- {"label":"§ 212a","id":"NOR40168568","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
