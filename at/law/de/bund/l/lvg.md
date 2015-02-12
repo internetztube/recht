@@ -24,6 +24,7 @@ language_status: "official"
 - a) das Vertragsbedienstetengesetz 1948 (VBG), BGBl. Nr. 86,
 - b) die Reisegebührenvorschrift 1955, BGBl. Nr. 133,
 - c) die §§ 109 und 110 sowie § 121 Abs. 1 Z 2 und 3 des Landeslehrer-Dienstrechtsgesetzes – LDG 1984, BGBl. Nr. 302.
+(1a) Die den Bestimmungen dieses Bundesgesetzes unterliegenden Landesvertragslehrpersonen werden in das durch Bundesgesetz, BGBl. I Nr. 32/2015 neu geschaffene Besoldungssystem gemäß § 94a VBG in Verbindung mit den §§ 169c und 169d GehG übergeleitet.
 (2) Die im Sinne des Abs. 1 anzuwendenden gesetzlichen Vorschriften finden in ihrer jeweils geltenden Fassung (einschließlich der in den Novellen zu diesen Vorschriften sonst enthaltenen Bestimmungen), soweit sie für Bundesvertragslehrpersonen gelten, mit der Maßgabe Anwendung, daß
 - a) an die Stelle des Dienstverhältnisses zum Bund das Dienstverhältnis zu dem betreffenden Bundesland tritt; bei der Anwendung des § 42e Abs. 1 VBG sind die bei mehreren Bundesländern oder beim Bund zurückgelegten Zeiten zusammenzuzählen;
 - b) sofern in diesen Vorschriften auf ein früheres oder gleichzeitiges Dienstverhältnis zu einem Bundesland Bezug genommen wird, an dessen Stelle ein früheres oder gleichzeitiges Dienstverhältnis zu einem anderen Bundesland oder zum Bund zu verstehen ist,
@@ -49,7 +50,7 @@ sowie § 22 Abs. 2 bis 4 des Landeslehrer-Dienstrechtsgesetzes anzuwenden sind,
   - bb) der Betrauung mit der Leitung von Pflichtschulen § 27 Abs. 2 oder mit der ständigen Stellvertretung der Leiterinnen oder Leiter von Berufsschulen § 27 Abs. 4 zweiter Satz und
   - cc) der Vertretung einer oder eines an der Ausübung seiner Dienstpflichten verhinderten Schulleiterin oder Schulleiters bzw. Direktorin-Stellvertreterin oder Direktorin-Stellvertreters oder Direktor-Stellvertreterin oder Direktor-Stellvertreters an Berufsschulen für einen längstens zweimonatigen Zeitraum § 27 Abs. 1, 1a, 3 und 4
 des Landeslehrer-Dienstrechtsgesetzes anzuwenden sind,
-- o) bezüglich der Dienstzulage der betrauten Schulleiterin oder des betrauten Schulleiters § 59 des Gehaltsgesetzes 1956 und bezüglich der Dienstzulage der Direktorin-Stellvertreterin oder des Direktorin-Stellvertreters oder der Direktor-Stellvertreterin oder des Direktor-Stellvertreters an Berufsschulen § 58 Abs. 1 Z 2 des Gehaltsgesetzes 1956 auch auf Landesvertragslehrpersonen des Entlohnungsschemas II L anzuwenden ist; für die Ermittlung der Dienstzulage ist dabei die für die Gehaltsstufen 1 bis 8 jeweils vorgesehene Dienstzulage zu Grunde zu legen,
+- o) bezüglich der Dienstzulage der betrauten Schulleiterin oder des betrauten Schulleiters § 59 des Gehaltsgesetzes 1956 und bezüglich der Dienstzulage der Direktorin-Stellvertreterin oder des Direktorin-Stellvertreters oder der Direktor-Stellvertreterin oder des Direktor-Stellvertreters an Berufsschulen § 58 Abs. 1 Z 2 des Gehaltsgesetzes 1956 auch auf Landesvertragslehrpersonen des Entlohnungsschemas II L anzuwenden ist; für die Ermittlung der Dienstzulage ist dabei die für die Dienstzulagenstufe 1 jeweils vorgesehene Dienstzulage zu Grunde zu legen,
 - p) Landesvertragslehrpersonen der Entlohnungsgruppe l 2a 2, die mit der Leitung von Pflichtschulen betraut sind (lit. n sublit. bb), abweichend von § 41 Abs. 2 des Vertragsbedienstetengesetzes 1948 die Dienstzulage gemäß § 106 Abs. 2 Z 9 des Landeslehrer-Dienstrechtsgesetzes mit der Maßgabe, dass an die Stelle der jeweiligen Gehaltsstufe die entsprechende Entlohnungsstufe tritt, gebührt. Für die Ermittlung der Dienstzulage von Landesvertragslehrpersonen des Entlohnungsschemas II L ist dabei lit. o zweiter Halbsatz sinngemäß anzuwenden,
 - q) bei teilbeschäftigten Landesvertragslehrpersonen bei der Anwendung der lit. o und p das Gehalt bzw. Entgelt zu Grunde zu legen ist, welches bei Vollbeschäftigung gebühren würde.
 (3) Bei der Besetzung von Leiterstellen ist das in den §§ 26 und 26a des Landeslehrer-Dienstrechtsgesetzes 1984 vorgesehene Auswahl- und Besetzungsverfahren auf Landesvertragslehrpersonen mit der Maßgabe anzuwenden, dass Bewerbungen von Landesvertragslehrpersonen, die die Ernennungserfordernisse für die betreffende Stelle erfüllen, zulässig sind. An die Stelle des Reihungskriteriums „Leistungsfeststellung“ tritt für Landesvertragslehrpersonen die bisherige Bewährung bei der Erfüllung pädagogischer Aufgaben (Erfolge im Unterricht und in der Erziehung) und administrativer Aufgaben an Schulen.
@@ -127,3 +128,29 @@ Artikel 1 Z 9 der Novelle BGBl. I Nr. 10/2014 lautet:
 
 § 7. (1) Mit der Wahrnehmung der dem Bund gemäß Art. 14 Abs. 8 des Bundes-Verfassungsgesetzes in der Fassung von 1929 zustehenden Rechte ist der Bundesminister für Bildung, Wissenschaft und Kultur betraut.
 (2) Verordnungen auf Grund dieses Bundesgesetzes sind vom Bundesminister für Bildung, Wissenschaft und Kultur zu erlassen. Sofern der Bundesminister für Bildung, Wissenschaft und Kultur für die Erlassung von Verordnungen auf Grund von Bundesgesetzen, die auf Bundesvertragslehrpersonen anwendbar sind, das Einvernehmen mit dem Bundeskanzler herzustellen hat, gilt dies auch im Anwendungsbereich dieses Bundesgesetzes. Sofern für die Erlassung von Verordnungen auf Grund von Bundesgesetzen, die gemäß § 2 auf Landesvertragslehrpersonen anwendbar sind, die Bundesregierung oder die Bundesregierung im Einvernehmen mit dem Hauptausschuss des Nationalrates zuständig ist, gilt dies auch im Anwendungsbereich dieses Bundesgesetzes.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40172150","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
+
+**Entgelt**
+§ 18. (1) Das Monatsentgelt für vollbeschäftigte Vertragsbedienstete im Pädagogischen Dienst beträgt:
+| in der Entlohnungs-stufe | Euro |
+| 1 | 2.468,4 |
+| 2 | 2.813,1 |
+| 3 | 3.157,9 |
+| 4 | 3.502,7 |
+| 5 | 3.847,4 |
+| 6 | 4.192,2 |
+| 7 | 4.405,1 |
+(2) Bei der Anwendung des § 15 Abs. 4 und 5 VBG gelten
+- 1. Vertragsbedienstete im Pädagogischen Dienst, die einen Bachelor of Education im Ausmaß von 180 oder 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 erworben haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen,
+- 2. Vertragsbedienstete im Pädagogischen Dienst, die ein Masterstudium gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 abgeschlossen haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12 der Anlage 1 zum BDG 1979 aufweisen.
+(3) § 26 Abs. 3 VBG ist mit der Maßgabe anzuwenden, dass mit Wirkung für die Dauer der Zugehörigkeit zur Entlohnungsgruppe pd nach dieser Bestimmung Zeiten bis zum Höchstausmaß von zwölf Jahren berücksichtigt werden können. Durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers können berufliche Tätigkeiten, die wegen ihrer Einschlägigkeit die inhaltlichen Erfordernisse des § 26 Abs. 3 erfüllen, festgelegt werden.
+(4) Abweichend von den allgemeinen Bestimmungen über die Vorrückung betragen die für die Vorrückung in weitere Entlohnungsstufen erforderlichen Zeiträume in der Entlohnungsgruppe pd
+- 1. in die Entlohnungsstufe 2 drei Jahre und sechs Monate,
+- 2. in die Entlohnungsstufe 3 fünf Jahre,
+- 3. in die Entlohnungsstufe 4 fünf Jahre,
+- 4. in die Entlohnungsstufe 5 sechs Jahre,
+- 5. in die Entlohnungsstufe 6 sechs Jahre,
+- 6. in die Entlohnungsstufe 7 sechs Jahre.
+(5) Während der Dauer einer Ausbildungsphase gemäß § 7 Abs. 2 Z 2 lit. c gebührt das Monatsentgelt im Ausmaß von 85% der Beträge gemäß Abs. 1.
