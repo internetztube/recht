@@ -18,7 +18,7 @@ language_status: "official"
 § 1. An öffentlichen Volksschulen, Neuen Mittelschulen, Hauptschulen, Sonderschulen, Polytechnischen Schulen sowie Berufsschulen mit Ausnahme der land- und forstwirtschaftlichen Berufsschulen, sofern diese Schulen nicht vom Bund erhalten werden, können im Rahmen der Stellenpläne Vertragslehrerinnen und Vertragslehrer (Landesvertragslehrpersonen) angestellt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40147269","since":"2012-09-01","amended_by":"BGBl. I Nr. 24/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40172144","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 § 2. (1) Auf die Landesvertragslehrpersonen finden folgende Vorschriften Anwendung:
 - a) das Vertragsbedienstetengesetz 1948 (VBG), BGBl. Nr. 86,
@@ -92,7 +92,7 @@ gebührt für jeden Tag der Vertretung eine Vergütung in Höhe des verhältnism
 § 5. Mit dem Inkrafttreten dieses Bundesgesetzes ist auf die nach § 1 Abs. 1 unter dieses Bundesgesetz fallenden Personen das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, nicht mehr anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40161244","since":"2014-02-18","amended_by":"BGBl. I Nr. 24/2013"} -->
+<!-- {"label":"§ 6","id":"NOR40168580","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
 
 § 6. (1) Dieses Bundesgesetz tritt am 1. September 1966 in Kraft.
 (2) Der Titel sowie § 1, § 2 Abs. 2 lit. d bis i und § 4 in der Fassung des Bundesgesetzes BGBl. Nr. 644/1994 treten mit 1. September 1994 in Kraft.
@@ -104,7 +104,7 @@ gebührt für jeden Tag der Vertretung eine Vergütung in Höhe des verhältnism
 (6) § 2 Abs. 1 lit. a und Abs. 2 lit. a und f in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2002 tritt mit 1. September 2002 in Kraft.
 (7) § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 tritt mit 1. Juli 2002 in Kraft.
 (8) § 2 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2004 tritt mit 1. September 2004 in Kraft.
-(9) (Anm.: Durch Art. 2 § 2 Abs. 2 Z 8, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
+(Anm.: Abs. 9 wurde durch Art. 2 § 2 Abs. 2 Z 8, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (10) § 2 Abs. 2 lit. a und § 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004 treten mit 1. September 2004 in Kraft.
 (11) § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2005 tritt mit 1. September 2005 in Kraft.
 (12) § 2 Abs. 2 lit. h und n bis q sowie § 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 treten mit 1. September 2006 in Kraft.
@@ -120,6 +120,7 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 Artikel 1 Z 9 der Novelle BGBl. I Nr. 10/2014 lautet:
 „Dem § 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013 wird folgender Abs. 16 angefügt:
 „(16) Die §§ 18 Abs. 1, 19 Abs. 8 bis 10, 20 Abs. 2, 21 Abs. 2, 22 Abs. 2, 23 Abs. 4 und 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2014 treten mit 1. September 2015 in Kraft.“„)
+(17) § 2 Abs. 1a und Abs. 2 lit. o in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2015 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40115605","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
