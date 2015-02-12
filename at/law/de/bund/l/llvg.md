@@ -19,6 +19,7 @@ language_status: "official"
 - a) das Vertragsbedienstetengesetz 1948 (VBG), BGBl. Nr. 86,
 - b) die Reisegebührenvorschrift 1955, BGBl. Nr. 133,
 - c) die §§ 118 und 119 sowie § 124f des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296.
+(1a) Die den Bestimmungen dieses Bundesgesetzes unterliegenden Landesvertragslehrpersonen werden in das durch Bundesgesetz, BGBl. I Nr. 32/2015 neu geschaffene Besoldungssystem gemäß § 94a VBG in Verbindung mit den §§ 169c und 169d GehG übergeleitet.
 (2) Die im Sinne des Abs. 1 anzuwendenden gesetzlichen Vorschriften finden in ihrer jeweils geltenden Fassung (einschließlich der in den Novellen zu diesen Vorschriften sonst enthaltenen Bestimmungen), soweit sie für Bundesvertragslehrer gelten, mit der Maßgabe Anwendung, daß
 - a) an die Stelle des Dienstverhältnisses zum Bund das Dienstverhältnis zu dem betreffenden Bundesland tritt; bei der Anwendung des § 42e Abs. 1 VBG sind die bei mehreren Bundesländern oder beim Bund zurückgelegten Zeiten zusammenzuzählen;
 - b) sofern in diesen Vorschriften auf ein früheres oder gleichzeitiges Dienstverhältnis zu einem Bundesland Bezug genommen wird, an dessen Stelle ein früheres oder gleichzeitiges Dienstverhältnis zu einem anderen Bundesland oder zum Bund zu verstehen ist,
@@ -98,6 +99,7 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 Artikel 2 Z 9 der Novelle BGBl. I Nr. 10/2014 lautet:
 „Dem § 31 in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013 wird folgender Abs. 11 angefügt:
 „(11) Die §§ 19 Abs. 1, 20 Abs. 4 bis 7, 21 Abs. 2, 22 Abs. 2, 23 Abs. 2, 24 Abs. 4 und 25 in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2014 treten mit 1. September 2015 in Kraft.““)
+(12) § 1 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2015 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40115618","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
