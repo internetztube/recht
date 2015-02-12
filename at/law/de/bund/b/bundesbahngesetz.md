@@ -277,7 +277,7 @@ language_status: "official"
 § 51b. Die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH ist berechtigt, einen auf Vorschlag der Geschäftsführung der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH vom Bundesminister für Verkehr, Innovation und Technologie bestellten Bediensteten zu solchen Sitzungen des Aufsichtsrates der ÖBB-Infrastruktur AG zu entsenden, in denen Gegenstände behandelt werden, deren Wahrnehmung in den gesetzlichen Aufgabenbereich der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH fällt.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40163049","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
+<!-- {"label":"§ 52","id":"NOR40168607","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
 
 **7. Teil**
 **Bedienstete, Ruhe- und Versorgungsgenussempfänger**
@@ -285,7 +285,7 @@ language_status: "official"
 § 52. (1) Das Unternehmen Österreichische Bundesbahnen und mit Rechtswirksamkeit der angeordneten Spaltungs- und Umwandlungsvorgänge die ÖBB-Holding AG, die im 3. Teil dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2003 angeführten Gesellschaften, deren Rechtsnachfolger und Unternehmen, die durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus einer der Gesellschaften hervorgegangen sind, sowie die Unternehmen, auf die die Dienstverhältnisse der am 31. Dezember 2003 bei den Österreichischen Bundesbahnen beschäftigten Bediensteten infolge eines (auch mehrmaligen) Betriebsüberganges oder vertraglich übergegangen sind, setzen die Rechte und Pflichten des Bundes gegenüber den aktiven Bediensteten und den Empfängern von Ruhe- und Versorgungsgenüssen fort.
 (1a) Der Bund hat wie ein Ausfallsbürge (§ 1356 ABGB) jedem aktiven Bediensteten, der sich zum Stichtag 31. Dezember 1992 in einem Dienstverhältnis zum Bund/Wirtschaftskörper Österreichische Bundesbahnen befunden hat, für die Befriedigung seiner Forderungen aus folgenden Dienstverhältnissen zu haften:
 - 1. Dienstverhältnisse zum Unternehmen Österreichische Bundesbahnen,
-  - - Dienstverhältnisse zur ÖBB-Holding AG und zu den im 3. Teil dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2003 angeführten Gesellschaften,
+  - – Dienstverhältnisse zur ÖBB-Holding AG und zu den im 3. Teil dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2003 angeführten Gesellschaften,
 sowie zu deren Rechtsnachfolgern oder Unternehmen, die durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus einer der Gesellschaften hervorgegangen sind;
 - 2. Dienstverhältnisse zu Unternehmen, auf die am 31. Dezember 2003 bei den Österreichischen Bundesbahnen beschäftigte Mitarbeiter infolge eines (auch mehrmaligen) Betriebsüberganges oder vertraglich nach dem 31. Dezember 2003 übergehen.
 (1b) Die Höhe der Haftung gemäß Abs. 1a ist mit jenem Betrag begrenzt, der sich zum Stichtag 31. Dezember 1992 aus dem für den aktiven Bediensteten maßgeblich gewesenen Besoldungsverhältnis unter Berücksichtigung seiner Verwendung zu diesem Zeitpunkt zuzüglich der in diesem Besoldungsverhältnis vorgesehenen regelmäßigen Vorrückungen ergibt.
@@ -294,7 +294,7 @@ sowie zu deren Rechtsnachfolgern oder Unternehmen, die durch Maßnahmen der Umgr
 (2a) Alle Gesellschaften, die Mitarbeiter beschäftigen, für die der Bund gemäß Abs. 2 den Pensionsaufwand zu tragen hat, sind verpflichtet,
 - 1. dem Bundeskanzler, dem Bundesminister für Finanzen und dem Bundesminister für Verkehr, Innovation und Technologie diejenigen mit dem Dienstverhältnis dieser Mitarbeiter in unmittelbarem Zusammenhang stehenden Daten anonymisiert und aggregiert zur Verfügung zu stellen, die eine wesentliche Voraussetzung für die Wahrnehmung der ihnen übertragenen Aufgaben hinsichtlich dieser Mitarbeiter und für die Kontrolle des vom Bund nach Abs. 2 zu tragenden Aufwands bilden, und
 - 2. dem Bundesminister für Finanzen die Daten, die für die Erstellung des Bundesvoranschlages und des Bundesrechnungsabschlusses sowie für die Kontrolle des Beitrages erforderlich sind, der zur Deckung des Pensionsaufwandes nach Abs. 3 zu entrichten ist, zur Verfügung zu stellen.
-Die zu übermittelnden Daten und die Art der Übermittlung sind vom Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundesminister für Verkehr, Innovation und Technologie durch Verordnung festzulegen.
+Die nach Z 1 zu übermittelnden Daten und die Art der Übermittlung sind vom Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundesminister für Verkehr, Innovation und Technologie durch Verordnung festzulegen. Die nach Z 2 zu übermittelnden Daten und die Art der Übermittlung sind von der Bundesministerin oder dem Bundesminister für Finanzen durch Verordnung festzulegen.
 (3) Alle Gesellschaften, die Mitarbeiter beschäftigen, für die der Bund gemäß Abs. 2 den Pensionsaufwand zu tragen hat, haben an den Bund monatlich einen Beitrag zur Deckung des Pensionsaufwandes zu leisten. Dieser Beitrag beträgt im Jahr 2003 26,13% und im Jahr 2004 26,26% des Aufwandes an Aktivbezügen der jeweiligen Gesellschaft für jene Personen, für die der Bund den Pensionsaufwand gemäß Abs. 2 zu tragen hat, und ab dem 1. Jänner 2005 entspricht dieser Betrag dem im ASVG vorgesehenen Dienstgeber-Beitrag zur Pensionsversicherung.
 (3a) Der in den Anwendungsbereich des Bundesbahn-Pensionsgesetzes fallende Mitarbeiter hat
 - 1. einen monatlichen Pensionsbeitrag sowie einen Pensionsbeitrag von jeder Sonderzahlung und
@@ -431,7 +431,7 @@ erteilt.
 § 55. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 42 Abs. 3, § 47 Abs. 1 und § 48 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 47 Abs. 2, § 50, § 50a, und § 52 Abs. 1a bis 1c der Bundesminister für Finanzen, hinsichtlich § 52 Abs. 2 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz, hinsichtlich der übrigen Bestimmungen der Bundesminister für Verkehr, Innovation und Technologie betraut.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40163050","since":"2014-07-10","amended_by":"BGBl. I Nr. 46/2014"} -->
+<!-- {"label":"§ 56","id":"NOR40168608","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
 
 **Inkrafttreten**
 § 56. (1) Dieses Bundesgesetz tritt hinsichtlich der §§ 1, 4 bis 12, 14, 15, 18, 19 Abs. 1 und Abs. 3 bis 6, 20, 21 Abs. 1, 22 sowie 23 mit 1. Jänner 1993, hinsichtlich der §§ 2, 3, 13, 16, 17, 19 Abs. 2 sowie 21 Abs. 2 und 3 mit 1. Jänner 1994 in Kraft.
@@ -453,3 +453,4 @@ erteilt.
 (14) § 53a in der Fassung des Bundesgesetzes, BGBl. I Nr. 129/2011 tritt mit 1. Jänner 2004 in Kraft.
 (15) § 52 Abs. 5 Z 5 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Jänner 2014 in Kraft.
 (16) § 52 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 tritt am 1. Jänner 2015 in Kraft und ist auch auf Personen anzuwenden, die im Zeitpunkt des Inkrafttretens dieser Bestimmung Anspruch auf wiederkehrende Leistungen nach dem BB-PG haben.
+(17) § 52 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2015 tritt mit dem der Kundmachung folgenden Tag in Kraft.
