@@ -50,6 +50,18 @@ language_status: "official"
 § 3. (1) Dem Beamten gebühren Monatsbezüge.
 (2) Der Monatsbezug besteht aus dem Gehalt und allfälligen Zulagen (Dienstalterszulagen, Dienstzulagen, Funktionszulagen, Verwaltungsdienstzulage, Verwendungszulage, Pflegedienstzulage, Pflegedienst-Chargenzulage, Ergänzungszulagen, Exekutivdienstzulage, Heeresdienstzulage, Omnibuslenkerzulage, Erzieherzulage, Wachdienstzulage, Truppendienstzulage, Teuerungszulagen).
 (3) Außer den Monatsbezügen gebührt dem Beamten für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50 vH des Monatsbezuges, der ihm für den Monat der Auszahlung zusteht. Steht ein Beamter während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuß des vollen Monatsbezuges, so gebührt ihm als Sonderzahlung nur der entsprechende Teil. Als Monat der Auszahlung gilt bei Ausscheiden aus dem Dienststand jedenfalls der Monat des Ausscheidens aus dem Dienststand.
+(4) Der besoldungsrechtliche Referenzbetrag (Anm. 1) ist mit 105,06% des vollen Gehalts einer Beamtin oder eines Beamten der Verwendungsgruppe A 2 in der Gehaltsstufe 8 festgesetzt und kaufmännisch auf ganze Cent gerundet.
+(___________________
+Anm. 1: gemäß BGBl. II Nr. 414/2016 für 2017: 2 495,81 Euro
+gemäß BGBl. II Nr. 1/2018 für 2018: 2 554,01 Euro
+gemäß BGBl. II Nr. 368/2018 für 2019: 2 633,96 Euro
+gemäß BGBl. II Nr. 417/2019 für 2020: 2 693,21 Euro
+gemäß BGBl. II Nr. 3/2021 für 2021: 2 732,30 Euro
+gemäß BGBl. II Nr. 39/2022 für 2022: 2 816,87 Euro
+gemäß BGBl. II Nr. 5/2023 für 2023: 3 018,27 Euro
+gemäß BGBl. II Nr. 423/2023 für 2024: 3 294,47 Euro
+gemäß BGBl. II Nr. 412/2024 für 2025 und BGBl. II Nr. 2/2026 bis 30.6.2026: 3 409,83 Euro
+gemäß BGBl. II Nr. 2/2026 ab 1.7.2026: 3 522,35 Euro)
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40133910","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
@@ -96,10 +108,10 @@ language_status: "official"
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40172391","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
 
-**Vorrückung**
-§ 8. (1) Für die Vorrückung ist der Vorrückungsstichtag maßgebend. Soweit im Folgenden nichts anderes bestimmt ist, beträgt der für die Vorrückung in die zweite in jeder Verwendungsgruppe in Betracht kommende Gehaltsstufe erforderliche Zeitraum fünf Jahre, ansonsten zwei Jahre.
-(2) Die Vorrückung findet an dem auf die Vollendung des zwei- oder fünfjährigen Zeitraumes folgenden 1. Jänner oder 1. Juli statt (Vorrückungstermin), sofern sie nicht an diesem Tage aufgeschoben oder gehemmt ist. Die zwei- oder fünfjährige Frist gilt auch dann als am Vorrückungstermin vollstreckt, wenn sie vor dem Ablauf des dem Vorrückungstermin folgenden 31. März beziehungsweise 30. September endet.
-(3) Der Beamte, dessen Übertritt in den Ruhestand aufgeschoben worden ist, rückt nach dem Ablauf des Jahres, in dem er das 65. Lebensjahr vollendet hat, nicht mehr vor, wenn er die Anwartschaft auf den vollen Ruhegenuß bereits erlangt hat.
+**Einstufung und Vorrückung**
+§ 8. (1) Das Gehalt beginnt in der Gehaltsstufe 1. Wenn für die Gehaltsstufe der Beamtin oder des Beamten kein Betrag angeführt ist, gebührt ihr oder ihm das Gehalt der niedrigsten Gehaltsstufe derselben Verwendungsgruppe, für die ein Betrag angeführt ist. Die Einstufung der Beamtin oder des Beamten und ihre oder seine weitere Vorrückung bleiben davon unberührt. Für die Einstufung und die weitere Vorrückung ist das Besoldungsdienstalter maßgebend.
+(2) Die Vorrückung in die nächsthöhere Gehaltsstufe erfolgt mit dem ersten Tag jenes Monats, der auf den Tag folgt, an dem die Beamtin oder der Beamte weitere zwei Jahre ihres oder seines Besoldungsdienstalters vollendet (Vorrückungstermin). Ebenso werden Maßnahmen und Ansprüche, die sich aus der Vollendung eines bestimmten Besoldungsdienstalters ergeben, mit dem ersten Tag des auf die Vollendung folgenden Monats wirksam. Jede Änderung des Besoldungsdienstalters, ob durch tatsächlichen Zeitablauf oder durch rechtliche Anordnung, wird unmittelbar für die Einstufung und für die Verweildauer in der sich aus dem Besoldungsdienstalter ergebenden Gehaltsstufe wirksam.
+(3) Die Beamtin oder der Beamte, deren oder dessen Übertritt in den Ruhestand aufgeschoben worden ist, kann nach dem Ablauf des Jahres, in dem sie oder er das 65. Lebensjahr vollendet hat, keine höhere Einstufung mehr erreichen, wenn sie oder er die Anwartschaft auf den vollen Ruhegenuss bereits erlangt hat.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40172392","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
@@ -112,7 +124,7 @@ language_status: "official"
 - 4. durch eigenmächtiges Fernbleiben vom Dienst ohne Nachweis eines ausreichenden Entschuldigungsgrundes;
 - 5. für die Dauer der Verbüßung einer wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen verhängten Freiheitsstrafe oder der zugleich mit einer solchen Freiheitsstrafe angeordneten, mit Freiheitsentziehung verbundenen Maßnahme;
 - 6. für die Dauer des Bestehens eines Tätigkeitsverbots gemäß § 220b des Strafgesetzbuches (StGB), BGBl. Nr. 60/1974.
-(2) Die Zeit der Hemmung ist für den Lauf der Vorrückungsfrist (§ 8 Abs. 1) nicht zu berücksichtigen.
+(2) Die Zeit der Hemmung ist für das Anwachsen des Besoldungsdienstalters nicht zu berücksichtigen.
 (3) Hat sich der Beamte in den Fällen des Abs. 1 Z 1 und 2 nach dem Ablauf des Hemmungszeitraumes durch drei aufeinanderfolgende Jahre tadellos verhalten und ist in diesem Zeitraum keine Hemmung im Sinne des Abs. 1 Z 1 eingetreten, so ist ihm auf Antrag der Hemmungszeitraum für die Vorrückung anzurechnen. Diese Anrechnung wird mit dem auf die Antragstellung folgenden Monatsersten wirksam.
 (4) Der im Abs. 1 Z 3 angeführte Hemmungszeitraum wird für folgende Karenzurlaube mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam:
 - 1. Karenzurlaub, der zur Betreuung
@@ -1677,65 +1689,64 @@ Für Lehrveranstaltungsstunden, mit denen kein ganzzahliges Vielfaches von 32 er
 <!-- {"label":"§ 56","id":"NOR40172401","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Dienstalterszulage**
-§ 56. Dem Lehrer, der vier Jahre in der höchsten Gehaltsstufe verbracht hat, gebührt eine ruhegenußfähige Dienstalterszulage im Ausmaß von eineinhalb Vorrückungsbeträgen. Die §§ 8 und 10 sind sinngemäß anzuwenden.
+§ 56. Der Lehrperson gebührt nach zwei Jahren, die sie in der jeweils höchsten Gehaltsstufe verbracht hat, eine ruhegenussfähige Dienstalterszulage („kleine Daz“). Die Dienstalterszulage erhöht sich nach vier in der jeweils höchsten Gehaltsstufe verbrachten Jahren („große Daz“). Die Dienstalterszulage beträgt
+| in der Verwendungsgruppe |
+| L 3 | L 2b 1 | L 2a 1 | L 2a 2 | L 1 | L PH |
+| Euro |
+| kleine Daz | 70 | 126 | 45 | 57 | 95 | 100 |
+| große Daz | 141 | 168 | 182 | 230 | 380 | 400 |
+Die §§ 8 und 10 sind sinngemäß anzuwenden.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40172402","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Dienstzulagen**
-§ 57. (1) Den Leitern von Unterrichtsanstalten (mit Ausnahme der Pädagogischen Institute) gebührt eine Dienstzulage, die durch die Verwendungsgruppe, die Dienstzulagengruppe und die Gehaltsstufe bestimmt wird. Die Dienstzulagengruppe richtet sich nach Bedeutung und Umfang der Anstalt. Die Einreihung der Anstalten in die Dienstzulagengruppen ist vom zuständigen Bundesminister durch Verordnung festzusetzen.
-(2) Die Dienstzulage beträgt
-  - a) für Leiter der Verwendungsgruppe L PH
-| in der | in den Gehaltsstufen | ab der |
-| Dienst- | Gehaltsstufe |
-| zulagen- | 1 bis 8 | 9 bis 12 | 13 |
-| gruppe | Euro |
+§ 57. (1) Den Leitern von Unterrichtsanstalten (mit Ausnahme der Pädagogischen Institute) gebührt eine Dienstzulage, die durch die Verwendungsgruppe, die Dienstzulagengruppe und die Dienstzulagenstufe bestimmt wird. Die Dienstzulagengruppe richtet sich nach Bedeutung und Umfang der Anstalt. Die Einreihung der Anstalten in die Dienstzulagengruppen ist vom zuständigen Bundesminister durch Verordnung festzusetzen.
+(2) Die Dienstzulage beträgt für Leiterinnen und Leiter
+| in der Dienst-zulagengruppe | in der Dienstzulagenstufe |
+| 1 | 2 | 3 |
+| Euro |
+| a) in der Verwendungsgruppe L PH |
 | I | 858,5 | 917,4 | 974,1 |
 | II | 772,3 | 826,3 | 876,7 |
 | III | 686,4 | 733,9 | 779,2 |
 | IV | 600,3 | 642,1 | 682,7 |
 | V | 515,0 | 549,8 | 583,8 |
-  - b) für Leiter der Verwendungsgruppe L 1
-| in der | in den Gehaltsstufen | ab der |
-| Dienst- | Gehaltsstufe |
-| zulagen- | 2 bis 9 | 10 bis 13 | 14 |
-| gruppe | Euro |
+| b) in der Verwendungsgruppe L 1 |
 | I | 765,5 | 818,3 | 868,6 |
 | II | 688,8 | 737,1 | 781,9 |
 | III | 612,0 | 655,2 | 695,0 |
 | IV | 535,2 | 572,8 | 608,4 |
 | V | 459,4 | 490,5 | 521,0 |
-  - c) für Leiter der Verwendungsgruppen L 2a 2
-| in der | in den Gehaltsstufen | ab der |
-| Dienst- | Gehaltsstufe |
-| zulagen- | 1 bis 8 | 9 bis 12 | 13 |
-| gruppe | Euro |
+| c) in der Verwendungsgruppe L 2a 2 |
 | I | 349,9 | 378,4 | 407,5 |
 | II | 287,1 | 309,6 | 333,3 |
 | III | 230,7 | 248,1 | 265,5 |
 | IV | 192,9 | 206,9 | 221,2 |
 | V | 160,6 | 172,3 | 184,2 |
-  - d) für Leiter der Verwendungsgruppen L 2a 1 und L 2b 1
-| in der | in den Gehaltsstufen | ab der |
-| Dienst- | Gehaltsstufe |
-| zulagen- | 1 bis 8 | 9 bis 12 | 13 |
-| gruppe | Euro |
+| d) in den Verwendungsgruppen L 2a 1 und L 2b 1 |
 | I | 272,3 | 297,5 | 320,4 |
 | II | 229,7 | 249,3 | 266,1 |
 | III | 191,7 | 207,3 | 221,6 |
 | IV | 159,9 | 173,9 | 184,2 |
 | V | 115,3 | 124,3 | 132,6 |
-  - e) für Leiter der Verwendungsgruppe L 3
-| in der | in den Gehaltsstufen | ab der |
-| Dienst- | Gehaltsstufe |
-| zulagen- | 1 bis 10 | 11 bis 15 | 16 |
-| gruppe | Euro |
+| e) in der Verwendungsgruppe L 3 |
 | I | 216,0 | 220,4 | 234,7 |
 | II | 159,9 | 165,7 | 177,6 |
 | III | 150,0 | 153,4 | 162,9 |
 | IV | 107,8 | 110,8 | 117,6 |
 | V | 75,2 | 76,7 | 80,8 |
 | VI | 52,3 | 55,0 | 59,7 |
+(2a) Ab Erreichen des angeführten Besoldungsdienstalters gebührt
+- 1. die Dienstzulagenstufe 3 in den Verwendungsgruppen
+  - a) L PH, L 1 und L 2a nach 21 Jahren und sechs Monaten,
+  - b) L 2b 1 nach 22 Jahren und sechs Monaten, sowie
+  - c) L 3 nach 29 Jahren;
+- 2. die Dienstzulagenstufe 2 in den Verwendungsgruppen
+  - a) L PH, L 1 sowie L 2a nach 13 Jahren und sechs Monaten,
+  - b) L 2b 1 nach 14 Jahren und sechs Monaten, sowie
+  - c) L 3 nach 19 Jahren.
+Es gebührt die jeweils höchste Dienstzulagenstufe, zumindest aber die Dienstzulagenstufe 1.
 (3) Die Dienstzulage der Leiter der Verwendungsgruppe L 1 erhöht sich nach sechsjähriger Ausübung der Funktion um 15 vH, nach zehnjähriger Ausübung der Funktion um 25 vH und nach vierzehnjähriger Ausübung der Funktion um 40 vH. In die Zeit der Ausübung der Funktion sind Zeiträume einer Betrauung mit der Leitung von Unterrichtsanstalten oder der pädagogischen Leitung einer Expositur oder der Ausübung einer Inspektionsfunktion im vollen Beschäftigungsausmaß zur Gänze und Zeiträume der Ausübung einer Funktion, für die eine Dienstzulage gemäß § 58 Abs. 1 oder gemäß § 71 Abs. 4 oder gemäß § 169 Abs. 2 gebührt, zu zwei Dritteln einzurechnen.
 (4) Die Dienstzulage der Leiter der Verwendungsgruppe L 2 erhöht sich nach achtjähriger Ausübung der Funktion um 15 vH, nach zwölfjähriger Ausübung der Funktion um 25 vH und nach sechzehnjähriger Ausübung der Funktion um 40 vH. Zeiträume der Ausübung der Leiterfunktion, für die eine Dienstzulage gemäß Abs. 2 lit. d gebührt, und Zeiträume der Ausübung einer Funktion, für die eine Dienstzulage gemäß § 58 Abs. 1 gebührt, sind in die Zeiträume der Ausübung einer Leiterfunktion, für die die Dienstzulage gemäß Abs. 2 lit. c gebührt, zu zwei Dritteln einzurechnen. Zeiträume einer Betrauung mit der Leitung von Unterrichtsanstalten oder mit der pädagogischen Leitung einer Expositur (§ 59 Abs. 1) oder der Ausübung einer Inspektionsfunktion sind der Zeit der Innehabung der Funktion gleichzuhalten.
 (5) Leitern der Verwendungsgruppe L 2a 2 an höheren Lehranstalten gebührt die Dienstzulage, die ihnen gemäß Abs. 2 lit. b gebühren würde, wenn sie in die Verwendungsgruppe L 1 überstellt worden wären.
@@ -2014,13 +2025,11 @@ vorgesehenen Arbeitsplatz verwendet werden,
 - 3. der Verwendungsgruppe L 2b 1, die, ohne die bis zum 31. Dezember 1977 geltenden Voraussetzungen für eine Anstellung in der Verwendungsgruppe L 2b 3 zu erfüllen, auf einem für
   - a) Berufsschullehrer oder Lehrer an Polytechnischen Schulen oder
   - b) Religionslehrer an Berufsschulen oder an Polytechnischen Schulen vorgesehenen Arbeitsplatz verwendet werden,
-gebührt für die Dauer dieser Verwendung eine Dienstzulage. Sie beträgt
-| in den | ab der |
-| in den Fällen | Gehaltsstufen | Gehaltsstufe |
-| der Z | 1 bis 9 | 10 |
-| Euro |
-| 1 und 2 | 76,9 | 88,8 |
-| 3 | 140,9 | 140,9 |
+gebührt für die Dauer dieser Verwendung eine Dienstzulage.
+(1a) Die Dienstzulage nach Abs. 1 beträgt
+- 1. bei einer Verwendung nach Abs. 1 Z 1 76,9 € und sie erhöht sich ab einem Besoldungsdienstalter von 17 Jahren und sechs Monaten auf 88,8 €,
+- 2. bei einer Verwendung nach Abs. 1 Z 2 76,9 € und sie erhöht sich ab einem Besoldungsdienstalter von 18 Jahren und sechs Monaten auf 88,8 €,
+- 3. bei einer Verwendung nach Abs. 1 Z 3 140,9 €.
 (2) Die Dienstzulage nach Abs. 1 beträgt jedoch höchstens den Unterschied zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Lehrers und
 - 1. im Fall des Abs. 1 Z 1 dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) eines Lehrers der Verwendungsgruppe L 2a 2 in der gleichen Gehaltsstufe,
 - 2. im Fall des Abs. 1 Z 2 oder 3 jenem Gehalt (einschließlich einer allfälligen Dienstalterszulage) der Verwendungsgruppe L 2a 1, das der Lehrer im Fall einer Überstellung in diese Verwendungsgruppe erhalten würde.
@@ -2271,8 +2280,8 @@ pro Stunde. Auf die für die Höhe dieser Vergütung maßgebende Zahl der Studie
 <!-- {"label":"§ 63","id":"NOR40172405","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Vergütung für Unterrichtspraktika**
-§ 63. (1) Dem Lehrer der Verwendungsgruppe L 1 oder allenfalls einer niedrigeren Verwendungsgruppe, der mit der Betreuung eines Unterrichtspraktikanten betraut ist, gebührt für diese Tätigkeit eine Vergütung im Ausmaß von 15 vH des Unterschiedsbetrages zwischen dem Gehalt der Gehaltsstufe 12 der Verwendungsgruppe L 1 und dem Gehalt der Gehaltsstufe 11 der Verwendungsgruppe L PH.
-(2) Die Vergütung nach Abs. 1 gebührt für die Betreuung eines Unterrichtsgegenstandes, in dem bis zu drei Wochenstunden zu unterrichten sind. Für die Betreuung eines Unterrichtsgegenstandes, in dem vier Wochenstunden zu unterrichten sind, erhöht sich der Vergütungsbetrag auf 20 vH, für die Betreuung eines Unterrichtsgegenstandes, in dem fünf Wochenstunden zu unterrichten sind, auf 25 vH des im Abs. 1 genannten Unterschiedsbetrages.
+§ 63. (1) Der Lehrperson der Verwendungsgruppe L 1 oder allenfalls einer niedrigeren Verwendungsgruppe, die mit der Betreuung einer Unterrichtspraktikantin oder eines Unterrichtspraktikanten betraut ist, gebührt für diese Tätigkeit eine Vergütung im Ausmaß von 15,9 vH des Unterschiedsbetrages zwischen dem Gehalt der Gehaltsstufe 9 der Verwendungsgruppe L 1 und dem Gehalt der Gehaltsstufe 9 der Verwendungsgruppe L PH.
+(2) Die Vergütung nach Abs. 1 gebührt für die Betreuung eines Unterrichtsgegenstandes, in dem bis zu drei Wochenstunden zu unterrichten sind. Für die Betreuung eines Unterrichtsgegenstandes, in dem vier Wochenstunden zu unterrichten sind, erhöht sich der Vergütungsbetrag auf 21,2 vH, für die Betreuung eines Unterrichtsgegenstandes, in dem fünf Wochenstunden zu unterrichten sind, auf 26,5 vH des im Abs. 1 genannten Unterschiedsbetrages.
 (3) Die Vergütung gebührt von dem Monat an, in dem der Unterrichtspraktikant seine Tätigkeit an der Schule antritt, bis zu dem Monat, in dem das Unterrichtspraktikum endet oder vorzeitig beendet wird oder der Unterrichtspraktikant einem anderen Betreuungslehrer zugewiesen wird. Für Monate während des Unterrichtsjahres, in denen dem Unterrichtspraktikanten wegen Verhinderung oder vorzeitiger Beendigung des Unterrichtspraktikums kein bzw. nur ein gekürzter Ausbildungsbeitrag zusteht, gebührt keine bzw. nur eine entsprechend gekürzte Vergütung. Wird während eines Monates ein anderer Lehrer mit der Betreuung des Unterrichtspraktikanten im betreffenden Unterrichtsgegenstand betraut, ist die Vergütung für diesen Monat unter den Lehrern entsprechend der Dauer der Betrauung aufzuteilen.
 (4) Die Vergütungen für Unterrichtspraktika sind semesterweise im nachhinein abzurechnen.
 
@@ -2281,10 +2290,10 @@ pro Stunde. Auf die für die Höhe dieser Vergütung maßgebende Zahl der Studie
 
 **Abgeltung für mehrtägige Schulveranstaltungen**
 § 63a. Dem Lehrer gebührt für die Teilnahme an mindestens zweitägigen Schulveranstaltungen mit Nächtigung, sofern er die pädagogisch-inhaltliche Betreuung einer Schülergruppe innehat, eine Abgeltung. Sie beträgt für jeden Tag
-| in den Verwendungsgruppen L PH und L 1 ............................................... | 11,6 | Promille |
-| in den Verwendungsgruppen L 2 ............................................................... | 9,4 | Promille und |
-| in der Verwendungsgruppe L 3 .................................................................. | 6,0 | Promille |
-des Gehalts der Gehaltsstufe 11 der Verwendungsgruppe L 1.
+| in den Verwendungsgruppen L PH und L 1 ............................................... | 12,1 | Promille |
+| in den Verwendungsgruppen L 2 ............................................................... | 9,8 | Promille und |
+| in der Verwendungsgruppe L 3 .................................................................. | 6,3 | Promille |
+des Gehalts der Gehaltsstufe 8 der Verwendungsgruppe L 1.
 
 ## § 63b
 <!-- {"label":"§ 63b","id":"NOR40168448","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
@@ -2775,26 +2784,26 @@ in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verminderung wird für den
 | in der | in der Verwendungsgruppe |
 | Gehalts- | M BO 1 | M BO 2 | M BUO 1 | M BUO 2 |
 | stufe | Euro |
-| 1 | 2 217,0 | -- | -- | 1 593,9 |
-| 2 | 2 217,0 | -- | -- | 1 619,5 |
-| 3 | 2 217,0 | 1 993,4 | 1 776,5 | 1 644,5 |
-| 4 | 2 292,6 | 1 993,4 | 1 776,5 | 1 669,9 |
-| 5 | 2 367,0 | 2 035,5 | 1 809,0 | 1 695,4 |
-| 6 | 2 474,8 | 2 077,5 | 1 841,4 | 1 720,8 |
-| 7 | 2 655,1 | 2 174,0 | 1 874,2 | 1 748,0 |
-| 8 | 2 836,2 | 2 270,0 | 1 924,0 | 1 775,8 |
-| 9 | 3 016,8 | 2 366,4 | 1 973,4 | 1 803,3 |
-| 10 | 3 197,5 | 2 517,0 | 2 024,2 | 1 830,6 |
-| 11 | 3 379,9 | 2 667,6 | 2 074,8 | 1 858,2 |
-| 12 | 3 562,1 | 2 737,0 | 2 125,6 | 1 886,1 |
-| 13 | 3 744,3 | 2 838,4 | 2 185,0 | 1 914,1 |
-| 14 | 3 926,5 | 2 975,3 | 2 244,5 | 1 947,2 |
-| 15 | 4 108,7 | 3 055,6 | 2 318,2 | 1 980,6 |
-| 16 | 4 291,1 | 3 144,4 | 2 391,5 | 2 055,4 |
-| 17 | 4 473,5 | 3 239,9 | 2 467,9 | 2 130,5 |
-| 18 | 4 656,3 | 3 335,5 | 2 544,6 | 2 205,4 |
-| 19 | 4 909,3 | 3 565,0 | 2 621,4 | 2 233,3 |
-(2) Das Gehalt beginnt mit der Gehaltsstufe 1.
+| 1 | 2 311 | 1 993 | -- | 1 607 |
+| 2 | 2 394 | 2 004 | -- | 1 632 |
+| 3 | 2 520 | 2 046 | 1 777 | 1 657 |
+| 4 | 2 700 | 2 102 | 1 793 | 1 683 |
+| 5 | 2 881 | 2 198 | 1 825 | 1 708 |
+| 6 | 3 062 | 2 294 | 1 858 | 1 734 |
+| 7 | 3 243 | 2 404 | 1 899 | 1 762 |
+| 8 | 3 425 | 2 555 | 1 949 | 1 790 |
+| 9 | 3 608 | 2 685 | 1 999 | 1 817 |
+| 10 | 3 790 | 2 762 | 2 050 | 1 844 |
+| 11 | 3 972 | 2 873 | 2 100 | 1 872 |
+| 12 | 4 154 | 2 995 | 2 155 | 1 900 |
+| 13 | 4 337 | 3 078 | 2 215 | 1 931 |
+| 14 | 4 519 | 3 168 | 2 281 | 1 964 |
+| 15 | 4 720 | 3 264 | 2 355 | 2 018 |
+| 16 | 4 909 | 3 393 | 2 430 | 2 093 |
+| 17 | -- | 3 565 | 2 506 | 2 168 |
+| 18 | -- | -- | 2 583 | 2 219 |
+| 19 | -- | -- | 2 660 | 2 247 |
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 32/2015)
 (3) § 13 ist auf Berufsmilitärpersonen mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§ 81 bis 85 des Heeresdisziplinargesetzes 2002 (HDG 2002), BGBl. I Nr. 167, an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
 
 ## § 86
@@ -2841,21 +2850,21 @@ in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verminderung wird für den
 **Gehalt**
 § 89. (1) Das Gehalt der Militärpersonen auf Zeit wird durch die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt und beträgt
 | in der | in der Verwendungsgruppe |
-| Gehalts- | M ZO 1 | M ZO 2 | M ZUO 1 | M ZUO 2 | M ZCh |
+| Gehalts- | M ZO 1 | M ZO 2 | M ZO 3 | M ZUO 1 | M ZUO 2 | M ZCh |
 | stufe | Euro |
-| 1 | 2 217,0 | -- | -- | 1 593,9 | 1 470,1 |
-| 2 | 2 217,0 | 1 951,6 | -- | 1 619,5 | 1 486,2 |
-| 3 | 2 217,0 | 1 993,4 | 1 776,5 | 1 644,5 | 1 502,7 |
-| 4 | 2 292,6 | 1 993,4 | 1 776,5 | 1 669,9 | 1 518,9 |
-| 5 | 2 367,0 | 2 035,5 | 1 809,0 | 1 695,4 | 1 535,3 |
-| 6 | 2 474,8 | 2 077,5 | 1 841,4 | 1 720,8 | 1 551,7 |
-| 7 | 2 655,1 | 2 174,0 | 1 874,2 | 1 748,0 | 1 568,0 |
-| 8 | 2 836,2 | 2 270,0 | 1 924,0 | 1 775,8 | 1 584,4 |
-| 9 | 3 016,8 | 2 366,4 | 1 973,4 | 1 803,3 | 1 600,7 |
-| 10 | 3 197,5 | 2 517,0 | 2 024,2 | 1 830,6 | 1 616,9 |
-| 11 | 3 379,9 | 2 667,6 | 2 074,8 | 1 858,2 | 1 633,2 |
-| 12 | 3 562,1 | 2 737,0 | 2 125,6 | 1 886,1 | 1 649,7 |
-(2) Das Gehalt beginnt mit der Gehaltsstufe 1.
+| 1 | 2 311 | 1 993 | 1 952 | - | 1 607 | 1 478 |
+| 2 | 2 394 | 2 004 | 1 983 | - | 1 632 | 1 494 |
+| 3 | 2 520 | 2 046 | 1 993 | 1 777 | 1 657 | 1 511 |
+| 4 | 2 700 | 2 102 | 2 025 | 1 793 | 1 683 | 1 527 |
+| 5 | 2 881 | 2 198 | 2 067 | 1 825 | 1 708 | 1 543 |
+| 6 | 3 062 | 2 294 | 2 150 | 1 858 | 1 734 | 1 560 |
+| 7 | 3 243 | 2 404 | 2 246 | 1 899 | 1 762 | 1 576 |
+| 8 | 3 425 | 2 555 | 2 342 | 1 949 | 1 790 | 1 593 |
+| 9 | 3 608 | 2 685 | 2 479 | 1 999 | 1 817 | 1 609 |
+| 10 | 3 790 | 2 762 | 2 630 | 2 050 | 1 844 | 1 625 |
+| 11 | 3 972 | 2 873 | 2 720 | 2 100 | 1 872 | 1 641 |
+| 12 | 4 154 | 2 995 | 2 813 | 2 155 | 1 900 | 1 650 |
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 32/2015)
 (3) § 13 ist auf Militärpersonen auf Zeit mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§ 81 bis 85 des Heeresdisziplinargesetzes 2002 an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
 
 ## § 90
@@ -2873,6 +2882,19 @@ des für den letzten Monat des Dienstverhältnisses gebührenden Monatsbezuges.
 - 2. kein aufrechtes Dienstverhältnis zu einer inländischen Gebietskörperschaft besteht.
 (4) Wird eine Militärperson auf Zeit innerhalb von sechs Monaten nach Ablauf des befristeten Dienstverhältnisses in ein öffentlichrechtliches Dienstverhältnis zu einer inländischen Gebietskörperschaft aufgenommen, so hat sie dem Bund die anlässlich der Beendigung des bisherigen befristeten Dienstverhältnisses erhaltene Abfertigung zurückzuerstatten.
 (5) Die gemäß Abs. 4 zurückzuerstattende Abfertigung ist von jener Dienstbehörde mit Bescheid festzustellen, die im Zeitpunkt des Ablaufs des befristeten Dienstverhältnisses der Militärperson auf Zeit zuständig gewesen ist. Der Anspruch auf Rückerstattung der Abfertigung verjährt nach drei Jahren ab der Aufnahme in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft. Die §§ 13a Abs. 2 und 13b Abs. 4 sind anzuwenden.
+
+## § 90a
+<!-- {"label":"§ 90a","id":"NOR40172442","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
+
+**UNTERABSCHNITT C**
+**Gemeinsame Bestimmungen**
+**Fixgehalt**
+§ 90a. (1) Militärpersonen während der Truppenoffiziersausbildung oder der Unteroffiziersausbildung gebührt anstelle des Gehaltes nach den §§ 85 oder 89 ein Gehalt (Fixgehalt) nach Abs. 2.
+(2) Das Fixgehalt beträgt für Militärpersonen
+- 1. in der Truppenoffiziersausbildung 127,28% des vollen Gehaltes einer Militärperson der Verwendungsgruppe M ZUO 2 der Gehaltsstufe 2,
+- 2. in der Unteroffiziersausbildung 127,28% des vollen Gehaltes einer Militärperson der Verwendungsgruppe M ZCh der Gehaltsstufe 1.
+(3) Durch das Fixgehalt gelten alle Mehrleistungen der Militärperson in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 21,38% des Fixgehaltes gelten als Abgeltung für zeitliche Mehrleistungen.
+(4) Auf Militärpersonen auf Zeit, die ein Fixgehalt erhalten, ist § 4 Abs. 2 der Regelungen für die Planstellenbewirtschaftung gem. § 44 BHG 2013 des Personalplanes anzuwenden.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR40185654","since":"2015-02-12","amended_by":"BGBl. I Nr. 64/2016"} -->
@@ -2957,7 +2979,7 @@ der betreffenden Verwendungsgruppe ergibt.
 - 2. keine Funktionszulage vorgesehen, so entfällt für die Zeit nach dem Ablauf des Monats, in dem die Zuweisung erfolgt ist, die bisherige Funktionszulage ersatzlos.
 (2) Wird die Militärperson von einem Arbeitsplatz aus Gründen abberufen, die von ihr nicht zu vertreten sind, und war in diesen Fällen der bisherige Arbeitsplatz der Militärperson
 - 1. in den Verwendungsgruppen M BO 1 und M ZO 1 der Funktionsgruppe 2,
-- 2. in den Verwendungsgruppen M BO 2 und M ZO 2 der Funktionsgruppe 3,
+- 2. in den Verwendungsgruppen M BO 2, M ZO 2 und M ZO 3 der Funktionsgruppe 3,
 - 3. in den Verwendungsgruppen M BUO 1 und M ZUO 1 der Funktionsgruppe 3,
 - 4. in den Verwendungsgruppen M BUO 2 und M ZUO 2 der Funktionsgruppe 2
 oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordnet, so gebührt der Militärperson auf dem nach Abs. 1 zugewiesenen Arbeitsplatz zumindest die gemäß Z 1 bis 4 für ihre Verwendungsgruppe vorgesehene Funktionszulage, es sei denn, die Militärperson hat einer niedrigeren Einstufung schriftlich zugestimmt.
@@ -3033,8 +3055,8 @@ Die Ausschlussbestimmung der Z 3 ist in den Fällen des § 152b Abs. 2 Z 2 und A
   - b) der jeweiligen höheren Funktionszulage,
 abzüglich einer allfälligen Ergänzungszulage nach § 94,
 - 3. wenn der Militärperson, die sich nicht in der Ausbildungsphase befindet und der weder ein Fixgehalt noch eine Funktionszulage gebührt, im Fall einer dauernden Betrauung eine Funktionszulage gebühren würde, in der Höhe dieser Funktionszulage abzüglich einer allfälligen Ergänzungszulage nach § 94.
-(3) Ist eine im Abs. 1 angeführte Verwendung einer der Funktionsgruppen 5 bis 9 der Verwendungsgruppe M BO 1 oder der Funktionsgruppen 5 bis 7 der Verwendungsgruppe M ZO 1 oder der Funktionsgruppe 8 oder 9 der Verwendungsgruppen M BO 2 oder M ZO 2 zugeordnet, gelten durch die Ergänzungszulage alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. Dabei gilt jener Teil der Ergänzungszulage als Abgeltung für zeitliche Mehrleistungen, der dem Betrag entspricht, der sich gemäß § 87 Abs. 4 letzter Satz oder gemäß § 91 Abs. 4 letzter Satz im Fall einer Ernennung auf den betreffenden Arbeitsplatz ergäbe.
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 147/2008)
+(3) Ist eine im Abs. 1 angeführte Verwendung einer der Funktionsgruppen 5 bis 9 der Verwendungsgruppe M BO 1 oder der Funktionsgruppen 5 bis 7 der Verwendungsgruppe M ZO 1 oder der Funktionsgruppe 8 oder 9 der Verwendungsgruppen M BO 2 oder M ZO 2 oder M ZO 3 zugeordnet, gelten durch die Ergänzungszulage alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. Dabei gilt jener Teil der Ergänzungszulage als Abgeltung für zeitliche Mehrleistungen, der dem Betrag entspricht, der sich gemäß § 87 Abs. 4 letzter Satz oder gemäß § 91 Abs. 4 letzter Satz im Fall einer Ernennung auf den betreffenden Arbeitsplatz ergäbe.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 147/2008)
 (5) Der Bezug einer Verwendungszulage nach § 92 Abs. 4 in Verbindung mit § 92 Abs. 6 schließt eine Ergänzungszulage nach Abs. 2 Z 1 aus.
 
 ## § 95
@@ -3046,10 +3068,10 @@ abzüglich einer allfälligen Ergänzungszulage nach § 94,
 (3) Es gebühren bei einem Unterschied von
 - 1. zwei Funktionsgruppen ein halber Vorrückungsbetrag und
 - 2. je einer weiteren Funktionsgruppe je ein weiterer halber Vorrückungsbetrag.
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 94/2000)
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 94/2000)
 (5) Ist der Arbeitsplatz der vorübergehenden Verwendung einer höheren Verwendungsgruppe zugeordnet als jener, in die die Militärperson eingestuft ist, ist die Anzahl der Vorrückungsbeträge der Funktionsabgeltung nach Abs. 3 so zu ermitteln, als ob die Militärperson jener Funktionsgruppe oder jener Grundlaufbahn der betreffenden höheren Verwendungsgruppe angehörte, die in der nachstehenden Tabelle in derselben Zeile wie die Funktionsgruppe oder die Grundlaufbahn ihrer Einstufung angeführt ist:
 | Funktionsgruppe oder Grundlaufbahn (GL) in der Verwendungsgruppe |
-| M Z Ch | M BUO 2 und M ZUO 2 | M BUO 1 und M ZUO 1 | M BO 2 und M ZO 2 | M BO 1 und M ZO 1 |
+| M Z Ch | M BO 2, M ZO 2 und M ZO 3 | M BUO 1 und M ZUO 1 | M BO 2 und M ZO 2 | M BO 1 und M ZO 1 |
 | GL | GL | GL | GL | GL |
 | 1 | 1 | 1 | GL |
 | 2 | 2 | 2 | 1 |
@@ -3066,7 +3088,7 @@ abzüglich einer allfälligen Ergänzungszulage nach § 94,
 - 2. einer allfälligen Ergänzungszulage nach § 94
 die Funktionszulage für den vorübergehend zu besorgenden Arbeitsplatz betraglich übersteigen, ist sie um diesen Unterschiedsbetrag zu kürzen.
 (8a) Ist der Arbeitsplatz, für den der Militärperson eine Funktionsabgeltung gebührt, einer niedrigeren Funktionsgruppe zugeordnet als der frühere Arbeitsplatz, für den der Militärperson eine Ergänzungszulage nach § 94 gebührt, so ist zum Vergleich nach Abs. 8 Z 2 an Stelle der tatsächlich gebührenden Ergänzungszulage jene Ergänzungszulage nach § 94 heranzuziehen, die der Militärperson gebührte, wenn ihr früherer Arbeitsplatz dieser niedrigeren Funktionsgruppe zugeordnet wäre.
-(8b) Gebührt die Funktionsabgeltung für einen Arbeitsplatz der Funktionsgruppen 5 oder 6 der Verwendungsgruppen MBO1 oder MZO1 oder der Funktionsgruppen 8 oder 9 der Verwendungsgruppen MBO2 oder MZO2 und bezieht die Militärperson keine Funktionszulage nach § 91 Abs. 4, ist die für die Funktionsgruppe des vorübergehend zu besorgenden Arbeitsplatzes vorgesehene Funktionszulage beim Vergleich nach Abs. 8 ohne den Anteil zu berücksichtigen, der auf die Abgeltung für Mehrleistungen entfällt.
+(8b) Gebührt die Funktionsabgeltung für einen Arbeitsplatz der Funktionsgruppen 5 oder 6 der Verwendungsgruppen MBO1 oder MZO1 oder der Funktionsgruppen 8 oder 9 der Verwendungsgruppen MBO2 oder MZO2 oder M ZO 3 und bezieht die Militärperson keine Funktionszulage nach § 91 Abs. 4, ist die für die Funktionsgruppe des vorübergehend zu besorgenden Arbeitsplatzes vorgesehene Funktionszulage beim Vergleich nach Abs. 8 ohne den Anteil zu berücksichtigen, der auf die Abgeltung für Mehrleistungen entfällt.
 (9) Gebührt die Funktionsabgeltung nur für einen Teil des Monates oder ändert sich im Laufe des Monates die Höhe der Funktionsabgeltung, so entfällt auf jeden Kalendertag der verhältnismäßige Teil der entsprechenden Funktionsabgeltung.
 (10) Für Militärpersonen, die in unmittelbarer Aufeinanderfolge vertretungsweise auf wechselnden Arbeitsplätzen verwendet werden, gelten die Abs. 1 bis 9 mit der Maßgabe, daß die verschiedenen Vertretungstätigkeiten wie eine durchgehende Vertretungstätigkeit zu werten sind. Die Höhe der Funktionsabgeltung ist je nach der Zuordnung der Arbeitsplätze, auf denen die Militärperson verwendet wird, anteilsmäßig zu ermitteln. Arbeitsfreie Tage sind hiebei der unmittelbar zuvor ausgeübten Tätigkeit zuzurechnen.
 (11) Die Abs. 1 bis 10 sind nicht anzuwenden
@@ -3082,6 +3104,7 @@ die Funktionszulage für den vorübergehend zu besorgenden Arbeitsplatz betragli
 (2) Die Frist von 29 Kalendertagen beginnt mit dem ersten Tag der tatsächlichen Funktionsausübung nach Abs. 1 zu laufen.
 (3) Die Verwendungsabgeltung ist in ganzen oder halben Vorrückungsbeträgen des Gehaltes der Militärperson zu bemessen. Sie beträgt für den Unterschied
 - 1. von den Verwendungsgruppen M BO 2, M ZO 2, M BUO 1 und M ZUO 1 auf die jeweils nächsthöhere Verwendungsgruppe einen Vorrückungsbetrag,
+- 1a. von der Verwendungsgruppe M ZO 3 auf die Verwendungsgruppen M BO 1 oder M ZO 1 einen Vorrückungsbetrag,
 - 2. von den Verwendungsgruppen M BUO 2, M ZUO 2 und M ZCh auf die jeweils nächsthöhere Verwendungsgruppe einen halben Vorrückungsbetrag.
 (4) Beträgt der Unterschied zwischen der Einstufung der Militärperson und der Zuordnung des Arbeitsplatzes, auf dem die Militärperson vorübergehend verwendet wird, mehr als eine Verwendungsgruppe, so sind die sich aus Abs. 3 ergebenden ganzen oder halben Vorrückungsbeträge dem Unterschied der Verwendungsgruppen entsprechend zusammenzuzählen.
 (5) Wird die Militärperson ständig auf einem gegenüber ihrer Einstufung höher eingestuften Arbeitsplatz verwendet, ist für die Ermittlung der Verwendungsabgeltung für die vorübergehende Verwendung auf einem noch höher eingestuften Arbeitsplatz nicht von der Verwendungsgruppe der Militärperson, sondern von der Verwendungsgruppe des ständig zu besorgenden Arbeitsplatzes auszugehen.
@@ -3111,7 +3134,7 @@ die Funktionszulage für den vorübergehend zu besorgenden Arbeitsplatz betragli
 - 2. wenn sie infolge eines im Truppendienst erlittenen Dienstunfalles nicht mehr in diesem Dienst verwendet werden können,
 eine ruhegenußfähige Truppendienstzulage.
 (2) Die Truppendienstzulage beträgt
-- 1. 101,2 € in den Verwendungsgruppen M BO 1, M BO 2, M ZO 1 und M ZO 2,
+- 1. 101,2 € in den Verwendungsgruppen M BO 1, M BO 2, M ZO 1, M ZO 2 und M ZO 3,
 - 2. 51,1 € in den Verwendungsgruppen M BUO 1, M BUO 2, M ZUO 1, M ZUO 2 und MZCh.
 (3) Für die Militärpersonen, die auf Grund ihrer Ausbildung zur Verwendung als Militärpilot für einen Einsatz des Bundesheeres gemäß § 2 Abs. 1 lit. a WG 2001 befähigt sind und als Militärpilot verwendet werden, erhöht sich die Truppendienstzulage um das Fünffache des im Abs. 2 Z 1 genannten Betrages.
 (4) Von der Truppendienstzulage und dem der Truppendienstzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
@@ -3160,7 +3183,7 @@ entsprechen. Die Worte „der Dienstklasse III“ im § 123 Abs. 2 Z 3 lit. a un
 - 2. als Wart mit Grundbefähigung 71,5 €,
 - 3. als Wart I. Klasse mit Grundbefähigung 194,5 €,
 - 4. als Prüf- und Werkmeister mit Grundbefähigung 307,1 €,
-- 5. im leitenden militärluftfahrttechnischen Dienst der Verwendungsgruppen M BO 2 oder M ZO 2 235,4 € und
+- 5. im leitenden militärluftfahrttechnischen Dienst der Verwendungsgruppen M BO 2 oder M ZO 2 oder M ZO 3 235,4 € und
 - 6. im leitenden militärluftfahrttechnischen Dienst der Verwendungsgruppen M BO 1 oder M ZO 1 174,0 €.
 (3) § 40b Abs. 3 bis 5 ist auf die im Abs. 1 angeführten Militärpersonen anzuwenden.
 
@@ -3177,7 +3200,7 @@ gebührt eine monatliche Vergütung.
 (4) Die Auslandseinsatzbereitschaft kann durch freiwillige schriftliche Meldung auf ein weiteres Jahr oder das Vielfache eines Jahres verlängert werden. Abs. 3 ist anzuwenden. Die Meldung der Weiterverpflichtung gilt als angenommen, wenn sie nicht binnen vier Wochen abgelehnt wird.
 (5) Die Vergütung beträgt in den Verwendungsgruppen
 - 1. M BO 1, M BO 2, M BUO 1 und M BUO 2 124,7 €,
-- 2. M ZO 1, M ZO 2, M ZUO 1, M ZUO 2 und M ZCh 249,3 €.
+- 2. M ZO 1, M ZO 2, M ZO 3, M ZUO 1, M ZUO 2 und M ZCh 249,3 €.
 (6) Die Vergütung ist am Ende der jeweiligen Auslandseinsatzbereitschaft auszuzahlen. Tritt während der Auslandseinsatzbereitschaft eine Änderung in der Höhe der Vergütung ein, so wird diese mit dem folgenden Monatsersten wirksam. Besteht der Anspruch auf die Vergütung nicht für einen vollen Kalendermonat, so ist der verhältnismäßige Teil abzuziehen.
 (7) Die Vergütung ist einzustellen für die Dauer
 - 1. des Bezuges der Auslandszulage gemäß § 1 Abs. 1 Z 1 des Auslandszulagen- und –hilfeleistungsgesetzes (AZHG), BGBl. I Nr. 66/1999, oder
@@ -3281,38 +3304,119 @@ keine Vergütung.
 <!-- {"label":"§ 104","id":"NOR40172421","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Außerordentliche Vorrückung und Dienstalterszulage**
-§ 104. (1) Dem Beamten, der vier Jahre in der höchsten Gehaltsstufe verbracht hat, gebührt eine außerordentliche Vorrückung in der Höhe des letzten Vorrückungsbetrages seiner Verwendungsgruppe.
-(2) Dem Beamten, der vier Jahre Anspruch auf die außerordentliche Vorrückung gehabt hat, gebührt eine ruhegenußfähige Dienstalterszulage im Ausmaß des Eineinhalbfachen der außerordentlichen Vorrückung. Die Dienstalterszulage gebührt jedenfalls ab dem neunten Jahr nach Erreichen der Gehaltsstufe 17.
+§ 104. (1) Der Beamtin oder dem Beamten, die oder der zwei Jahre in der höchsten Gehaltsstufe verbracht hat, gebührt eine außerordentliche Vorrückung („kleine AVO“). Das Ausmaß der außerordentlichen Vorrückung erhöht sich nach weiteren zwei Jahren in der höchsten Gehaltsstufe („große AVO“). Der Beamtin oder dem Beamten, die oder der vier Jahre Anspruch auf die außerordentliche Vorrückung gehabt hat, gebührt eine ruhegenussfähige Dienstalterszulage („kleine Daz“). Das Ausmaß der Dienstalterszulage erhöht sich nach weiteren zwei Jahren in der höchsten Gehaltsstufe („große Daz“). Die Dienstalterszulage gebührt jedenfalls ab dem neunten Jahr nach Erreichen der letzten Gehaltsstufe.
+(2) Das Ausmaß der außerordentlichen Vorrückung und die Dienstalterszulage betragen:
+- 1. bei einer Beamtin oder einem Beamten, die oder der gemäß § 17 Abs. 1a PTSG der Österreichischen Post Aktiengesellschaft zur Dienstleistung zugewiesen ist
+| in der Verwendungsgruppe |
+| PT 9 | PT 8 | PT 7 | PT 6 | PT 5 | PT 4 | PT 3 | PT 2 | PT 1 |
+| Euro |
+| kleine AVO | 11 | 27 | 29 | 54 | 73 | 108 | 127 | 149 | 50 |
+| große AVO | 21 | 55 | 59 | 108 | 147 | 144 | 169 | 198 | 202 |
+| kleine Daz | 16 | 41 | 44 | 81 | 111 | 161 | 191 | 222 | 76 |
+| große Daz | 32 | 82 | 88 | 161 | 222 | 214 | 255 | 296 | 304 |
+- 2. bei einer Beamtin oder einem Beamten, die oder der gemäß § 17 Abs. 1a PTSG der Österreichischen Postbus Aktiengesellschaft zur Dienstleistung zugewiesen ist
+| in der Verwendungsgruppe |
+| PT 9 | PT 8 | PT 7 | PT 6 | PT 5 | PT 4 | PT 3 | PT 2 | PT 1 |
+| Euro |
+| kleine AVO | 11 | 27 | 28 | 51 | 70 | 103 | 121 | 142 | 48 |
+| große AVO | 22 | 53 | 56 | 103 | 141 | 137 | 162 | 189 | 193 |
+| kleine Daz | 16 | 40 | 43 | 77 | 105 | 154 | 182 | 212 | 72 |
+| große Daz | 32 | 80 | 86 | 154 | 211 | 205 | 242 | 282 | 251,5 |
+- 3. bei einer Beamtin oder einem Beamten, die oder der gemäß § 17 Abs. 1a PTSG der Telekom Austria Aktiengesellschaft zur Dienstleistung zugewiesen ist
+| in der Verwendungsgruppe |
+| PT 9 | PT 8 | PT 7 | PT 6 | PT 5 | PT 4 | PT 3 | PT 2 | PT 1 |
+| Euro |
+| kleine AVO | 12 | 28 | 30 | 52 | 70 | 104 | 126 | 148 | 51 |
+| große AVO | 23 | 55 | 60 | 103 | 141 | 139 | 169 | 198 | 203 |
+| kleine Daz | 17 | 42 | 45 | 78 | 106 | 158 | 189 | 222 | 75 |
+| große Daz | 33 | 84 | 90 | 155 | 212 | 210 | 252 | 296 | 303 |
 (3) Die §§ 8 und 10 sind sinngemäß anzuwenden.
 
 ## § 105
 <!-- {"label":"§ 105","id":"NOR40172422","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Dienstzulage**
-§ 105. (1) Dem Beamten des Post- und Fernmeldewesens gebührt eine ruhegenußfähige Dienstzulage, wenn er dauernd mit einer Verwendung betraut ist, die nach der Anlage 1 zum BDG 1979 oder durch Verordnung nach § 229 Abs. 3 BDG 1979 einer der nachstehend angeführten Dienstzulagengruppen zugeordnet ist. Sie beträgt:
-| auf Arbeitsplätzen der Verwendungs-gruppe | in der Dienstzulagen-gruppe | in den Gehaltsstufen | ab der Gehaltsstufe 15 |
-| 1 bis 10 | 11 bis 14 |
+§ 105. (1) Der Beamtin oder dem Beamten des Post- und Fernmeldewesens gebührt eine ruhegenußfähige Dienstzulage, wenn sie oder er dauernd mit einer Verwendung betraut ist, die nach der Anlage 1 zum BDG 1979 oder durch Verordnung nach § 229 Abs. 3 BDG 1979 einer der nachstehend angeführten Dienstzulagengruppen zugeordnet ist. Die Dienstzulage beträgt:
+- 1. bei einer Beamtin oder einem Beamten, die oder der gemäß § 17 Abs. 1a PTSG der Österreichischen Post Aktiengesellschaft zur Dienstleistung zugewiesen ist
+| in der Verwendungsgruppe | in der Funktionsgruppe | in der Zulagenstufe |
+| 1 | 2 | 3 |
 | Euro |
-| PT 1 | S | 1 012,7 | 1 933,5 | 3 093,7 |
-| 1 | 891,9 | 1 114,9 | 2 006,8 |
-| 1b | 669,0 | 1 114,9 | 2 006,8 |
-| 2 | 669,0 | 891,9 | 1 783,6 |
-| 3 | 613,1 | 836,2 | 1 114,9 |
-| 3b | 557,3 | 780,4 | 1 114,9 |
-| PT 2 | S | 917,9 | 1 303,0 | 1 619,5 |
-| 1 | 557,3 | 780,4 | 947,7 |
-| 1b | 111,6 | 501,7 | 947,7 |
-| 2 | 223,0 | 501,7 | 669,0 |
-| 2b | 78,1 | 223,0 | 669,0 |
-| 3 | 111,6 | 223,0 | 446,0 |
-| 3b | 78,1 | 223,0 | 446,0 |
-| PT 3 | 1 | 111,6 | 223,0 | 334,5 |
-| 1b | 78,1 | 223,0 | 334,5 |
-| 2 | 78,1 | 156,0 | 234,1 |
-| 3 | 55,7 | 89,2 | 122,5 |
-| PT 4 | 1 | 49,9 | 72,5 | 105,8 |
-| PT 5 | 1 | 22,2 | 33,4 | 44,8 |
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 161/1999)
+| PT 1 | S | 1 414,65 | 2 700,98 | 4 321,56 |
+| 1 | 1 245,9 | 1 557,28 | 2 803,26 |
+| 1b | 934,42 | 1 557,28 | 2 803,26 |
+| 2 | 934,42 | 1 245,9 | 2 491,58 |
+| 3 | 856,49 | 1 168,03 | 1 557,28 |
+| 3b | 778,43 | 1 090,19 | 1 557,28 |
+| PT 2 | S | 1 282,14 | 1 820,2 | 2 262,37 |
+| 1 | 778,43 | 1 090,19 | 1 323,84 |
+| 1b | 155,9 | 700,66 | 1 323,84 |
+| 2 | 311,57 | 700,66 | 934,42 |
+| 2b | 108,98 | 311,57 | 934,42 |
+| 3 | 155,9 | 311,57 | 622,93 |
+| 3b | 108,98 | 311,57 | 622,93 |
+| PT 3 | 1 | 155,9 | 311,57 | 467,34 |
+| 1b | 108,98 | 311,57 | 467,34 |
+| 2 | 108,98 | 217,9 | 327 |
+| 3 | 77,74 | 124,61 | 171,11 |
+| PT 4 | 1 | 69,65 | 101,2 | 147,77 |
+| PT 5 | 1 | 31,08 | 46,7 | 62,53 |
+- 2. bei einer Beamtin oder einem Beamten, die oder der gemäß § 17 Abs. 1a PTSG der Österreichischen Postbus Aktiengesellschaft zur Dienstleistung zugewiesen ist
+| in der Verwendungsgruppe | in der Funktionsgruppe | in der Zulagenstufe |
+| 1 | 2 | 3 |
+| Euro |
+| PT 1 | S | 1 349,24 | 2 537,61 | 4 083,22 |
+| 1 | 1 188,27 | 1 446,76 | 2 635,11 |
+| 1b | 891,20 | 1 446,76 | 2 635,11 |
+| 2 | 891,20 | 1 188,27 | 2 337,87 |
+| 3 | 816,87 | 1 114,03 | 1 446,76 |
+| 3b | 742,45 | 1 039,79 | 1 446,76 |
+| PT 2 | S | 1 222,83 | 1 736,01 | 2 119,25 |
+| 1 | 742,45 | 1 039,79 | 1 224,13 |
+| 1b | 148,67 | 668,28 | 1 224,13 |
+| 2 | 297,16 | 668,28 | 891,20 |
+| 2b | 103,96 | 297,16 | 891,20 |
+| 3 | 148,67 | 297,16 | 594,14 |
+| 3b | 103,96 | 297,16 | 594,14 |
+| PT 3 | 1 | 148,67 | 297,16 | 445,75 |
+| 1b | 103,96 | 297,16 | 445,75 |
+| 2 | 103,96 | 207,83 | 311,89 |
+| 3 | 74,16 | 118,87 | 163,21 |
+| PT 4 | 1 | 66,42 | 96,52 | 140,95 |
+| PT 5 | 1 | 29,63 | 44,52 | 59,61 |
+Der Beamtin oder dem Beamten gebührt als besondere Zulagenstufe in der Verwendungsgruppe PT 1 nach acht Jahren in der höchsten Gehaltsstufe die um 38,5 € erhöhte Dienstzulage („Daz Zulagenstufe“).
+- 3. bei einer Beamtin oder einem Beamten, die oder der gemäß § 17 Abs. 1a PTSG der Telekom Austria Aktiengesellschaft zur Dienstleistung zugewiesen ist
+| in der Verwendungsgruppe | in der Funktionsgruppe | in der Zulagenstufe |
+| 1 | 2 | 3 |
+| Euro |
+| PT 1 | S | 1 414,23 | 2 700,07 | 4 216,38 |
+| 1 | 1 245,71 | 1 556,82 | 2 754,20 |
+| 1b | 934,22 | 1 556,82 | 2 754,20 |
+| 2 | 934,22 | 1 245,71 | 2 453,92 |
+| 3 | 856,24 | 1 167,73 | 1 553,93 |
+| 3b | 778,15 | 1 089,89 | 1 553,93 |
+| PT 2 | S | 1 146,29 | 1 684,24 | 2 121,58 |
+| 1 | 778,15 | 1 089,89 | 1 320,81 |
+| 1b | 155,66 | 700,57 | 1 320,81 |
+| 2 | 311,49 | 700,57 | 932,25 |
+| 2b | 108,98 | 311,49 | 932,25 |
+| 3 | 155,66 | 311,49 | 621,54 |
+| 3b | 108,98 | 311,49 | 621,54 |
+| PT 3 | 1 | 156,37 | 312,88 | 468,35 |
+| 1b | 109,46 | 312,88 | 468,35 |
+| 2 | 109,46 | 218,80 | 327,61 |
+| 3 | 78,05 | 125,09 | 171,48 |
+| PT 4 | 1 | 70,04 | 101,58 | 148,09 |
+| PT 5 | 1 | 31,12 | 46,90 | 62,67 |
+(2) Ab Erreichen des angeführten Besoldungsdienstalters gebührt
+- 1. die Zulagenstufe 3 in den Verwendungsgruppen
+  - a) PT 1 nach 21 Jahren und sechs Monaten,
+  - b) PT 2, PT 3, PT 4 nach 26 Jahren und sechs Monaten, sowie in
+  - c) PT 5 nach 27 Jahren;
+- 2. die Zulagenstufe 2 in den Verwendungsgruppen
+  - a) PT 1 nach 13 Jahren und sechs Monaten,
+  - b) PT 2, PT 3, PT 4 nach 18 Jahren und sechs Monaten, sowie in
+  - c) PT 5 nach 19 Jahren.
+Es gebührt die jeweils höchste Funktionsstufe, zumindest aber die Funktionsstufe 1.
 (3) Durch die für die Verwendungsgruppe PT 1 und für die Dienstzulagengruppe S der Verwendungsgruppe PT 2 vorgesehene Dienstzulage gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 35% dieser Dienstzulage gelten als Abgeltung für zeitliche Mehrleistungen.
 (4) Dem Beamten des Post- und Fernmeldewesens, der dauernd mit der Ausübung einer der nachstehend angeführten Verwendungen betraut ist, gebührt eine ruhegenußfähige Dienstzulage. Sie beträgt:
 | auf Arbeitsplätzen der Verwendungs-gruppe | in der Dienstzulagen-gruppe | für die Verwendung als (im) | Euro |
@@ -3824,51 +3928,70 @@ Für den Anfall der Zulagenstufen gelten die Bestimmungen des § 105 Abs. 2 sinn
 - 2. für die Beamten in handwerklicher Verwendung
   - a) der Verwendungsgruppen P 1 und P 2 die Dienstklassen III und IV,
   - b) der Verwendungsgruppen P 3 bis P 5 die Dienstklasse III.
-(3) Das Gehalt beträgt für Beamte der Allgemeinen Verwaltung in der Dienstklasse III
+(3) Das Gehalt beträgt für Beamtinnen und Beamte der Allgemeinen Verwaltung in der Vorrückungsklasse
 | in der | in der Verwendungsgruppe |
-| Gehalts- | E | D | C | B | A |
+| Gehalts- | A | B | C | D | E |
 | stufe | Euro |
-| 1 | 1 319,1 | 1 375,3 | 1 431,7 | 1 600,8 | 1 987,6 |
-| 2 | 1 334,8 | 1 400,7 | 1 465,3 | 1 642,8 | -- |
-| 3 | 1 350,3 | 1 426,0 | 1 499,2 | 1 685,2 | -- |
-| 4 | 1 365,7 | 1 451,5 | 1 533,2 | 1 727,2 | -- |
-| 5 | 1 381,3 | 1 476,9 | 1 567,0 | 1 769,7 | -- |
-| 6 | 1 396,5 | 1 501,9 | 1 600,8 | 1 814,8 | -- |
-| 7 | 1 412,1 | 1 527,6 | 1 634,4 | 1 861,6 | -- |
-| 8 | 1 427,7 | 1 552,6 | 1 668,2 | -- | -- |
-| 9 | 1 442,9 | 1 578,1 | 1 701,9 | -- | -- |
-| 10 | 1 458,7 | 1 603,3 | 1 735,8 | -- | -- |
-| 11 | 1 474,3 | 1 628,9 | 1 769,7 | -- | -- |
-| 12 | 1 489,7 | 1 654,1 | 1 805,9 | -- | -- |
-| 13 | 1 504,7 | 1 679,3 | -- | -- | -- |
-| 14 | 1 520,6 | 1 704,7 | -- | -- | -- |
-| 15 | 1 536,1 | 1 730,4 | -- | -- | -- |
-| 16 | 1 551,7 | 1 755,7 | -- | -- | -- |
-| 17 | 1 567,0 | 1 826,2 | -- | -- | -- |
-| 18 | 1 582,5 | -- | -- | -- | -- |
-(4) Das Gehalt beträgt für Beamte in handwerklicher Verwendung in der Dienstklasse III
+| 1 | 2 084 | 1 632 | 1 449 | 1 388 | 1 327 |
+| 2 | 2 165 | 1 675 | 1 482 | 1 413 | 1 343 |
+| 3 | 2 247 | 1 717 | 1 516 | 1 439 | 1 358 |
+| 4 | 2 328 | 1 759 | 1 550 | 1 464 | 1 374 |
+| 5 | 2 409 | 1 804 | 1 584 | 1 489 | 1 389 |
+| 6 | 2 490 | 1 850 | 1 618 | 1 515 | 1 404 |
+| 7 | 2 570 | 1 952 | 1 651 | 1 540 | 1 420 |
+| 8 | 2 650 | 2 043 | 1 685 | 1 565 | 1 435 |
+| 9 | 2 731 | 2 125 | 1 719 | 1 591 | 1 451 |
+| 10 | 2 812 | 2 206 | 1 753 | 1 616 | 1 467 |
+| 11 | 2 892 | 2 288 | 1 788 | 1 642 | 1 482 |
+| 12 | 2 978 | 2 369 | 1 854 | 1 667 | 1 497 |
+| 13 | 3 084 | 2 449 | 1 942 | 1 692 | 1 513 |
+| 14 | 3 189 | 2 530 | 2 023 | 1 718 | 1 528 |
+| 15 | 3 294 | 2 610 | 2 104 | 1 743 | 1 544 |
+| 16 | 3 400 | 2 691 | 2 186 | 1 791 | 1 559 |
+| 17 | 3 506 | 2 771 | 2 267 | 1 861 | 1 575 |
+| 18 | 3 585 | 2 852 | 2 349 | 1 950 | 1 590 |
+| 19 | 3 625 | 2 932 | 2 430 | 2 002 | 1 610 |
+| 20 | 3 744 | 2 952 | 2 531 | 1 621 |
+| 21 | 3 042 | 2 592 |
+| 22 | 3 072 |
+(4) Das Gehalt beträgt für Beamtinnen und Beamte in handwerklicher Verwendung in der Vorrückungsklasse
 | in der | in der Verwendungsgruppe |
 | Gehalts- | P 1 | P 2 | P 3 | P 4 | P 5 |
 | stufe | Euro |
-| 1 | 1 431,7 | 1 403,7 | 1 375,3 | 1 347,2 | 1 319,1 |
-| 2 | 1 465,3 | 1 431,7 | 1 400,7 | 1 367,1 | 1 334,8 |
-| 3 | 1 499,2 | 1 460,0 | 1 426,0 | 1 386,7 | 1 350,3 |
-| 4 | 1 533,2 | 1 488,1 | 1 451,5 | 1 406,4 | 1 365,7 |
-| 5 | 1 567,0 | 1 516,2 | 1 476,9 | 1 426,0 | 1 381,3 |
-| 6 | 1 600,8 | 1 544,5 | 1 501,9 | 1 445,8 | 1 396,5 |
-| 7 | 1 634,4 | 1 572,4 | 1 527,6 | 1 465,3 | 1 412,1 |
-| 8 | 1 668,2 | 1 600,8 | 1 552,6 | 1 485,4 | 1 427,7 |
-| 9 | 1 701,9 | 1 628,9 | 1 578,1 | 1 504,7 | 1 442,9 |
-| 10 | 1 735,8 | 1 656,9 | 1 603,3 | 1 524,7 | 1 458,7 |
-| 11 | 1 769,7 | 1 685,2 | 1 628,9 | 1 544,5 | 1 474,3 |
-| 12 | 1 805,9 | 1 713,3 | 1 654,1 | 1 564,1 | 1 489,7 |
-| 13 | 1 842,6 | 1 741,7 | 1 679,3 | 1 584,1 | 1 504,7 |
-| 14 | 1 881,4 | 1 769,7 | 1 704,7 | 1 603,3 | 1 520,6 |
-| 15 | -- | 1 799,8 | 1 730,4 | 1 623,2 | 1 536,1 |
-| 16 | -- | 1 830,5 | 1 755,7 | 1 642,8 | 1 551,7 |
-| 17 | -- | 1 890,9 | 1 826,2 | 1 662,9 | 1 567,0 |
-| 18 | -- | -- | -- | 1 682,4 | 1 582,5 |
-(5) Das Gehalt beträgt für Beamte der Allgemeinen Verwaltung in den Dienstklassen IV bis IX und für Beamte in handwerklicher Verwendung in der Dienstklasse IV
+| 1 | 1 449 | 1 418 | 1 388 | 1 357 | 1 327 |
+| 2 | 1 482 | 1 446 | 1 413 | 1 377 | 1 343 |
+| 3 | 1 516 | 1 474 | 1 439 | 1 397 | 1 358 |
+| 4 | 1 550 | 1 502 | 1 464 | 1 416 | 1 374 |
+| 5 | 1 584 | 1 530 | 1 489 | 1 436 | 1 389 |
+| 6 | 1 618 | 1 558 | 1 515 | 1 456 | 1 404 |
+| 7 | 1 651 | 1 587 | 1 540 | 1 475 | 1 420 |
+| 8 | 1 685 | 1 615 | 1 565 | 1 495 | 1 435 |
+| 9 | 1 719 | 1 643 | 1 591 | 1 515 | 1 451 |
+| 10 | 1 753 | 1 671 | 1 616 | 1 535 | 1 467 |
+| 11 | 1 788 | 1 699 | 1 642 | 1 554 | 1 482 |
+| 12 | 1 824 | 1 728 | 1 667 | 1 574 | 1 497 |
+| 13 | 1 862 | 1 756 | 1 692 | 1 594 | 1 513 |
+| 14 | 1 892 | 1 785 | 1 718 | 1 613 | 1 528 |
+| 15 | 1 942 | 1 815 | 1 743 | 1 633 | 1 544 |
+| 16 | 2 023 | 1 861 | 1 791 | 1 653 | 1 559 |
+| 17 | 2 104 | 1 921 | 1 861 | 1 673 | 1 575 |
+| 18 | 2 186 | 1 997 | 1 950 | 1 692 | 1 590 |
+| 19 | 2 267 | 2 042 | 2 002 | 1 717 | 1 610 |
+| 20 | 2 349 | -- | - | 1 731 | 1 621 |
+| 21 | 2 430 | -- | -- | -- | -- |
+| 22 | 2 531 | -- | -- | -- | -- |
+| 23 | 2 592 | -- | -- | -- | -- |
+(4a) Insoweit nicht ausdrücklich anderes bestimmt ist, gelten die Beamtinnen und Beamten, denen das Gehalt der Vorrückungsklasse gebührt, als Beamtinnen und Beamte der Dienstklasse III. Davon abweichend gelten die Beamtinnen und Beamten der Vorrückungsklasse als Beamtinnen und Beamte
+- 1. der Dienstklasse VI in der Verwendungsgruppe A ab der Gehaltsstufe 12,
+- 2. der Dienstklasse V
+  - a) in der Verwendungsgruppe A ab der Gehaltsstufe 5,
+  - b) in der Verwendungsgruppe B ab der Gehaltsstufe 13,
+- 3. der Dienstklasse IV
+  - a) in der Verwendungsgruppe A ab der ersten Gehaltsstufe,
+  - b) in der Verwendungsgruppe B ab der Gehaltsstufe 7,
+  - c) in der Verwendungsgruppe C ab der Gehaltsstufe 12,
+  - d) in der Verwendungsgruppe P 1 ab der Gehaltsstufe 14.
+(5) Das Gehalt beträgt für Beamtinnen und Beamte der Allgemeinen Verwaltung in den Dienstklassen IV bis IX und für Beamtinnen und Beamte in handwerklicher Verwendung in der Dienstklasse IV
 | in der | in der Dienstklasse |
 | Gehalts- | IV | V | VI | VII | VIII | IX |
 | stufe | Euro |
@@ -3894,17 +4017,15 @@ Für den Anfall der Zulagenstufen gelten die Bestimmungen des § 105 Abs. 2 sinn
 (8) Dem Beamten der Verwendungsgruppe P 2 gebührt
 - 1. in der Gehaltsstufe 3 der Dienstklasse IV anstelle des dort vorgesehenen Gehaltes ein Gehalt in der Höhe des in der Gehaltsstufe 17 der Dienstklasse III der Verwendungsgruppe P 2 (zuzüglich einer Dienstalterszulage von einem Vorrückungsbetrag) vorgesehenen Gehaltes,
 - 2. in der Gehaltsstufe 4 der Dienstklasse IV anstelle des dort vorgesehenen Gehaltes ein Gehalt in der Höhe des in der Gehaltsstufe 17 der Dienstklasse III der Verwendungsgruppe P 2 (zuzüglich einer Dienstalterszulage von zweieinhalb Vorrückungsbeträgen) vorgesehenen Gehaltes.
-(9) (Anm.: aufgehoben durch BGBl. I Nr. 123/1998)
-(10) (Anm.: aufgehoben durch BGBl. I Nr. 123/1998)
-(11) (Anm.: aufgehoben durch BGBl. I Nr. 123/1998)
+(Anm.: Abs. 9 bis 11 aufgehoben durch BGBl. I Nr. 123/1998)
 
 ## § 119
 <!-- {"label":"§ 119","id":"NOR40172428","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Dienstalterszulage**
-§ 119. (1) Dem Beamten der Allgemeinen Verwaltung und dem Beamten in handwerklicher Verwendung, der die höchste Gehaltsstufe einer Dienstklasse erreicht hat, aus der eine Zeitvorrückung nicht mehr vorgesehen ist, gebührt
-- 1. in den Verwendungsgruppen A und B nach vier Jahren, die er in der höchsten Gehaltsstufe verbracht hat, eine für die Bemessung des Ruhegenusses anrechenbare Dienstalterszulage im Ausmaß von eineinhalb Vorrückungsbeträgen seiner Dienstklasse,
-- 2. in den Verwendungsgruppen C, D, E und P 1 bis P 5 nach zwei Jahren, die er in der höchsten Gehaltsstufe verbracht hat, eine für die Bemessung des Ruhegenusses anrechenbare Dienstalterszulage im Ausmaß eines Vorrückungsbetrages seiner Dienstklasse; die Dienstalterszulage erhöht sich nach vier in der höchsten Gehaltsstufe verbrachten Jahren auf das Ausmaß von zweieinhalb Vorrückungsbeträgen seiner Dienstklasse.
+§ 119. (1) Der Beamtin oder dem Beamten, die oder der die höchste Gehaltsstufe einer Dienstklasse erreicht hat, aus der eine Zeitvorrückung nicht mehr vorgesehen ist, gebührt, sofern sie oder er keinen Anspruch auf ein Gehalt der Vorrückungsklasse hat:
+- 1. in den Verwendungsgruppen A und B nach vier Jahren, die sie oder er in der höchsten Gehaltsstufe verbracht hat, eine ruhegenussfähige Dienstalterszulage im Ausmaß von eineinhalb Vorrückungsbeträgen ihrer oder seiner Dienstklasse,
+- 2. in den Verwendungsgruppen C, D, E und P 1 bis P 5 nach zwei Jahren, die sie oder er in der höchsten Gehaltsstufe verbracht hat, eine ruhegenussfähige Dienstalterszulage im Ausmaß eines Vorrückungsbetrages ihrer oder seiner Dienstklasse; die Dienstalterszulage erhöht sich nach vier in der höchsten Gehaltsstufe verbrachten Jahren auf das Ausmaß von zweieinhalb Vorrückungsbeträgen ihrer oder seiner Dienstklasse.
 (2) Die §§ 8 und 10 sind auf die Zeiträume von vier und zwei Jahren anzuwenden.
 
 ## § 120
@@ -3980,23 +4101,11 @@ so sind die Bemessungsvorschriften des ersten und zweiten Satzes ab dem Tag der 
 
 **Erreichen eines höheren Gehaltes**
 § 125. Der Beamte der Allgemeinen Verwaltung und der Beamte in handwerklicher Verwendung erreichen ein höheres Gehalt durch
-- 1. Vorrückung (§§ 8 und 10)
-- 2. Zeitvorrückung (§ 126),
+- 1. Vorrückung (§§ 8 und 10), wobei bei einer Beamtin oder einem Beamten der Dienstklassen IV bis IX statt des Besoldungsdienstalters die bisher in der Gehaltsstufe zurückgelegte für die Vorrückung wirksame Zeit maßgebend ist,
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 65/2015)
 - 3. Beförderung (§ 127),
 - 4. Überstellung in eine höhere Verwendungsgruppe (§ 12a Abs. 1 bis 4 und § 128) und
 - 5. Neufestsetzung der besoldungsrechtlichen Stellung (§ 12a Abs. 5).
-
-## § 126
-<!-- {"label":"§ 126","id":"NOR12109278","since":"1995-01-01"} -->
-
-**Zeitvorrückung**
-§ 126. (1) Durch die Zeitvorrückung erreichen der Beamte der Allgemeinen Verwaltung und der Beamte in handwerklicher Verwendung das Gehalt der nächsthöheren Dienstklasse, ohne zum Beamten dieser Dienstklasse ernannt zu werden.
-(2) Im Wege der Zeitvorrückung erreicht der Beamte
-der Verwendungsgruppen C und P 1 die Dienstklasse IV,
-der Verwendungsgruppe B die Dienstklassen IV und V,
-der Verwendungsgruppe A die Dienstklassen IV bis VI.
-(3) Die Zeitvorrückung tritt nach zwei Jahren, die der Beamte in der höchsten Gehaltsstufe einer Dienstklasse verbracht hat, ein. Die §§ 8 und 10 sind auf diese Zeiten anzuwenden.
-(4) Ist das Gehalt der niedrigsten in der neuen Dienstklasse für die Verwendungsgruppe des Beamten vorgesehenen Gehaltsstufe niedriger als das bisherige Gehalt oder ist es diesem gleich, so gebührt dem Beamten das in der neuen Dienstklasse vorgesehene nächsthöhere Gehalt.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR12109279","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
@@ -4440,15 +4549,18 @@ wirksam sind.
 **Gehalt**
 § 138. Für das Gehalt der Wachebeamten gilt der Unterabschnitt E mit der Abweichung, dass
 - 1. die Verwendungsgruppe W 2 der Verwendungsgruppe C und die Verwendungsgruppe W 1 der Verwendungsgruppe B entspricht und
-- 2. für Wachebeamte der Verwendungsgruppe W 1 die Dienstklassen III bis VIII in Betracht kommen.
+- 2. für Wachebeamte der Verwendungsgruppe W 1 die Dienstklassen III bis VIII in Betracht kommen und
+- 3. das Gehalt der Beamtin oder des Beamten der Vorrückungsklasse in der Verwendungsgruppe W 2
+  - a) in der Gehaltsstufe 20 2 450 Euro sowie
+  - b) in der Gehaltsstufe 21 2 510 Euro beträgt.
 
 ## § 139
 <!-- {"label":"§ 139","id":"NOR40172432","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Dienstalterszulage, Verwendungszulage und Verwendungsabgeltung**
 § 139. Es sind anzuwenden:
-- 1. § 119 Einleitung und Z 1 auf die Wachebeamten der Verwendungsgruppen W 1 und W 2,
-- 2. § 121 und § 122 auf Wachebeamte aller Verwendungsgruppen.
+- 1. § 119 Einleitung und Z 1 auf die Wachebeamtinnen und Wachebeamten der Verwendungsgruppen W 1 und W 2,
+- 2. § 121 und § 122 auf Wachebeamtinnen und Wachebeamte aller Verwendungsgruppen.
 
 ## § 140
 <!-- {"label":"§ 140","id":"NOR40161034","since":"2014-03-01","amended_by":"BGBl. I Nr. 8/2014"} -->
@@ -5196,7 +5308,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 - 1. § 21 Abs. 3 Z 1, § 35 Abs. 6a, § 39 Abs. 6, § 76 Abs. 6a, § 80 Abs. 5, § 93 Abs. 6a, 9 und 10, § 97 Abs. 6, § 105 Abs. 10 und § 131 Abs. 3 mit 1. Jänner 1995,
 - 2. § 20b Abs. 3 und § 113 Abs. 8 mit 1. Mai 1995,
 - 3. § 13 Abs. 10 mit 1. Jänner 1996,
-4. § 157a samt Überschrift mit dem auf die Kundmachung des Bundesgesetzes BGBl. Nr. 522/1995 folgenden Tag.
+- 4. § 157a samt Überschrift mit dem auf die Kundmachung des Bundesgesetzes BGBl. Nr. 522/1995 folgenden Tag.
 (16) Es treten in Kraft:
 - 1. § 28 Abs. 1, § 36 Abs. 11 Z 2, § 39 Abs. 6 und 7, § 72 Abs. 1, § 80 Abs. 5 und 6, § 85 Abs. 1, § 89 Abs. 1 und § 97 Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. Nr. 820/1995 mit 1. Jänner 1996,
   - 2. a) § 30 Abs. 1 in der Fassung des Art. II Z 2,
@@ -5448,7 +5560,7 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 - 5. § 12g samt Überschrift und § 22 Abs. 12 mit 1. September 2007,
 - 6. § 50a Abs. 4 Z 1, § 58 Abs. 8, § 59 Abs. 2 und Abs. 5 Z 1, § 59a Abs. 4, 5 und 5a Z 3, § 60 Abs. 7 und 8, § 61a Abs. 2, § 61b Abs. 1 Z 3, § 116b Abs. 1 sowie Anlage 2 lit. A Z 4 mit 1. Oktober 2007,
 - 7. die Aufhebung des § 114a mit Ablauf des 30. September 2010.
-(57) (Anm.: aufgehoben durch BGBl. I Nr. 210/2013)
+(Anm.: Abs. 57 aufgehoben durch BGBl. I Nr. 210/2013)
 (58) In der Fassung des Bundesgesetzes BGBl. I Nr. 96/2007 treten in Kraft:
 - 1. § 77a, § 112 Abs. 4 mit 1. Jänner 2007,
 - 2. § 12a Abs. 4, § 12a Abs. 5, § 40 Abs. 3, § 102 Abs. 3, § 102 Abs. 4, § 112k samt Überschrift mit 1. Juli 2007,
@@ -5523,6 +5635,12 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 - 2. § 170a samt Überschrift mit 1. März 2015,
 - 3. § 63 Abs. 2 mit 1. September 2019.
 (78) § 113 Abs. 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2015 tritt mit 11. November 2014 in Kraft.
+(79) In der Fassung des Bundesgesetzes BGBl. I Nr. 32/2015 treten in Kraft:
+- 1. § 170a samt Überschrift mit 1. März 2015,
+- 2. der Entfall der § 7a, § 113 und § 113a samt Überschriften mit dem der Kundmachung folgenden Tag; diese Bestimmungen sind in laufenden und künftigen Verfahren nicht mehr anzuwenden,
+- 3. § 8 samt Überschrift, § 10 Abs. 2 und § 12 samt Überschrift mit dem der Kundmachung folgenden Tag; diese Bestimmungen sind in allen früheren Fassungen in laufenden und künftigen Verfahren nicht mehr anzuwenden,
+- 4. § 3 Abs. 4, § 12a samt Überschrift, § 15 Abs. 3 Z 2 und 3, § 17 Abs. 4, § 20c samt Überschrift, § 23 Abs. 4, § 27 Abs. 2a, § 28 Abs. 1 und 3, § 29 Abs. 1 und 2, § 30 Abs. 2, § 40a Abs. 4, § 48a Abs. 1, § 49a Abs. 3, § 49b, § 50 Abs. 1 bis 3, § 51 Abs. 2, § 51a Abs. 2, § 52 Abs. 8, § 55 Abs. 1, § 56, § 57 Abs. 2, § 58 Abs. 6, § 59 Abs. 11 und 12, § 60 Abs. 1, § 63b Abs. 1 und 3, § 63c, § 72, § 73 Abs. 1 und 2, § 74 Abs. 2, § 75 Abs. 1, § 75 Abs. 1a, § 82 Abs. 1, 2 und 4, § 82a Abs. 1, § 82b Abs. 4, § 83a Abs. 3, § 83c, § 85 Abs. 1, § 86 Abs. 1 und 2, § 89 Abs. 1, § 91 Abs. 2, § 92 Abs. 1 und 1a, § 100 Abs. 8, § 103 Abs. 2, § 104 Abs. 1 und 2, § 105 Abs. 1 und 2, § 109 Abs. 1, § 110 samt Überschrift, § 112 Abs. 1, § 117a Abs. 2, § 117b Abs. 1 und 2, § 117c Abs. 1, § 118 Abs. 3 bis 5, § 119 samt Überschrift, § 121 Abs. 3 und 7, § 139 und der Unterabschnitt J samt Überschriften sowie der Entfall der § 28 Abs. 2, § 40 samt Überschrift, § 48a Abs. 2, § 55 Abs. 2, § 72 Abs. 2, § 84, § 85 Abs. 2, § 89 Abs. 2, § 102 samt Überschrift, § 103 Abs. 4, § 107 samt Überschrift, § 109 Abs. 2, § 112k samt Überschrift, § 114 samt Überschrift, § 117a Abs. 3, § 128 samt Überschrift mit dem der Kundmachung folgenden Tag. Die im Bundesgesetz BGBl. I Nr. 32/2015 und im Bundesgesetz BGBl. I Nr. 65/2015 angeführten Gehälter sowie die in Eurobeträgen angeführten Zulagen und Vergütungen sind auf die übergeleiteten Beamtinnen und Beamten sowie auf die am 11. Februar 2015 im Dienststand befindlichen Beamtinnen und Beamten, deren Besoldungsdienstalter nach § 12 bemessen wird, erst ab 1. März 2015 anzuwenden.
+(80) § 30 Abs. 4a und 4b, § 74 Abs. 4a und 4b und § 91 Abs. 4a und 4b in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2015 treten mit 1. Jänner 2015 in Kraft und mit Ablauf des 31. Dezember 2015 außer Kraft.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
@@ -5687,19 +5805,6 @@ Bei der Bemessung von Versorgungsbezügen des überlebenden Ehegatten ist dessen
 **(Anm.: aus BGBl. I Nr. 135/2009, zu den §§ 4 und 5, BGBl. Nr. 54/1956)**
 (1) Art. 2 (Änderung des Allgemeinen Bürgerlichen Gesetzbuchs), Art. 3 (Änderung des Ehegesetzes), Art. 4 (Änderung des Fortpflanzungsmedizingesetzes), Art. 6 (Änderung der Jurisdiktionsnorm), Art. 7 (Änderung des Strafgesetzbuches), Art. 27 (Änderung des Einkommensteuergesetzes 1988), Art. 28 (Änderung des Körperschaftsteuergesetzes 1988), Art. 29 (Änderung des Umsatzsteuergesetzes 1994), Art. 30 (Änderung des Bewertungsgesetzes 1955), Art. 31 (Änderung des Gebührengesetzes 1957), Art. 33 (Änderung der Bundesabgabenordnung), Art. 34 (Änderung des Alkoholsteuergesetzes), Art. 61 (Änderung des Ärztegesetzes 1998), Art. 62 (Änderung des Gehaltskassengesetzes 2002), Art. 63 (Änderung des Apothekengesetzes), Art. 72 (Änderung des Studienförderungsgesetzes), Art. 76 (Änderung des Entwicklungshelfergesetzes), Art. 77 (Änderung des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes – Statut) und Art. 78 (Bundesgesetz über die Einräumung von Privilegien und Immunitäten an internationale Organisationen) treten mit 1. Jänner 2010 in Kraft.
 (2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
-
-## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12094271","since":"1956-02-01"} -->
-
-**Anlage 1**
-**zu § 12 Abs. 2a Z 6**
-**des Gehaltsgesetzes 1956**
-Das Höchstausmaß für die Berücksichtigung der Zeit des Hochschulstudiums nach § 12 Abs. 2a Z 6 des Gehaltsgesetzes 1956 beträgt:
-- a) sieben Jahre für die Studienrichtungen Chemie, Nachrichtentechnik und Elektrotechnik;
-- b) sechs Jahre für die Studienrichtungen Bauingenieurwesen, Medizin, Schiffstechnik und Technische Chemie;
-- c) fünfeinhalb Jahre für die Studienrichtungen Physik, Architektur, Maschinenbau, Technische Physik, Wirtschaftsingenieurwesen, Kulturtechnik, Bergwesen, Hüttenwesen, Erdölwesen und Markscheidewesen;
-- d) fünf Jahre für die Studienrichtungen Theologie, Psychologie, Tierheilkunde, Feuerungs- und Gastechnik, Papier- und Zellstofftechnik, Vermessungswesen und Forstwirtschaft;
-- e) viereinhalb Jahre für alle übrigen Studienrichtungen.
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40089017","since":"2007-10-01"} -->
