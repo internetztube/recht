@@ -107,6 +107,32 @@ Artikel 2 Z 9 der Novelle BGBl. I Nr. 10/2014 lautet:
 § 6. (1) Mit der Wahrnehmung der dem Bund gemäß Art. 15 Abs. 8 des Bundes-Verfassungsgesetzes in der Fassung von 1929 zustehenden Rechte ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 (2) Verordnungen auf Grund dieses Bundesgesetzes sind vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu erlassen. Sofern der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft für die Erlassung von Verordnungen auf Grund von Bundesgesetzen, die auf Bundesvertragslehrpersonen anwendbar sind, das Einvernehmen mit dem Bundeskanzler herzustellen hat, gilt dies auch im Anwendungsbereich dieses Bundesgesetzes. Sofern für die Erlassung von Verordnungen auf Grund von Bundesgesetzen, die gemäß § 1 auf Landesvertragslehrpersonen anwendbar sind, die Bundesregierung oder die Bundesregierung im Einvernehmen mit dem Hauptausschuss des Nationalrates zuständig ist, gilt dies auch im Anwendungsbereich dieses Bundesgesetzes.
 
+## § 19
+<!-- {"label":"§ 19","id":"NOR40171984","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
+
+**Entgelt**
+§ 19. (1) Das Monatsentgelt für vollbeschäftigte Vertragsbedienstete im Pädagogischen Dienst beträgt:
+| in der Entlohnungsstufe | Euro |
+| 1 | 2.468,4 |
+| 2 | 2.813,1 |
+| 3 | 3.157,9 |
+| 4 | 3.502,7 |
+| 5 | 3.847,4 |
+| 6 | 4.192,2 |
+| 7 | 4.405,1 |
+(2) Bei der Anwendung des § 15 Abs. 4 und 5 VBG gelten
+- 1. Vertragsbedienstete im Pädagogischen Dienst, die einen Bachelor of Education im Ausmaß von 180 oder 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 erworben haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen,
+- 2. Vertragsbedienstete im Pädagogischen Dienst, die ein Masterstudium gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 abgeschlossen haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12 der Anlage 1 zum BDG 1979 aufweisen.
+(3) § 26 Abs. 3 VBG ist mit der Maßgabe anzuwenden, dass mit Wirkung für die Dauer der Zugehörigkeit zur Entlohnungsgruppe pd nach dieser Bestimmung Zeiten bis zum Höchstausmaß von zwölf Jahren berücksichtigt werden können.
+(4) Abweichend von den allgemeinen Bestimmungen über die Vorrückung betragen die für die Vorrückung in weitere Entlohnungsstufen erforderlichen Zeiträume in der Entlohnungsgruppe pd
+- 1. in die Entlohnungsstufe 2 drei Jahre und sechs Monate,
+- 2. in die Entlohnungsstufe 3 fünf Jahre,
+- 3. in die Entlohnungsstufe 4 fünf Jahre,
+- 4. in die Entlohnungsstufe 5 sechs Jahre,
+- 5. in die Entlohnungsstufe 6 sechs Jahre,
+- 6. in die Entlohnungsstufe 7 sechs Jahre.
+(5) Während der Dauer einer Ausbildungsphase gemäß § 7 Abs. 2 Z 2 lit. c gebührt das Monatsentgelt im Ausmaß von 85% der Beträge gemäß Abs. 1.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40159380","since":"2013-12-28","amended_by":"BGBl. I Nr. 211/2013"} -->
 
