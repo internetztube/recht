@@ -19,21 +19,21 @@ language_status: "official"
 (2) Als Kosten zur Erfüllung parlamentarischer Aufgaben gelten insbesondere Ausgaben für Personal, Infrastruktur einschließlich EDV, Öffentlichkeitsarbeit, Veranstaltungen, Enqueten, Aussendungen und Rundschreiben, Druckwerke, Broschüren, sowie Ausgaben für internationale Arbeit.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40102461","since":"2008-10-28","amended_by":"BGBl. I Nr. 139/2008"} -->
+<!-- {"label":"§ 2","id":"NOR40172076","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
 
-§ 2. (1) Jedem Klub steht als Grundbetrag der Jahresbruttobezug einschließlich der Sonderzahlungen von je zehn Vertragsbediensteten des Bundes nach Entlohnungsschema I der Entlohnungsgruppe a, Entlohnungsstufe 20, der Entlohnungsgruppe b, Entlohnungsstufe 20 sowie der Entlohnungsgruppe c, Entlohnungsstufe 20 zu.
+§ 2. (1) Jedem Klub steht als Grundbetrag der Jahresbruttobezug einschließlich der Sonderzahlungen von je zehn Vertragsbediensteten des Bundes nach Entlohnungsschema I der Entlohnungsgruppe a, Entlohnungsstufe 19 und der Entlohnungsgruppe b, Entlohnungsstufe 20 sowie 98,94 vH des Jahresbruttobezuges einschließlich der Sonderzahlungen von zehn Vertragsbediensteten der Entlohnungsgruppe c, Entlohnungsstufe 20 zu.
 (2) Außerdem gebührt jedem Klub für jedes ihm angehörende, das erforderliche Ausmaß für die Bildung eines Klubs übersteigende Mitglied des Nationalrates bis zu einer Klubstärke von insgesamt zehn Abgeordneten ein Steigerungsbetrag im Ausmaß des Jahresbruttobezuges einschließlich der Sonderzahlungen von je zwei Vertragsbediensteten des Bundes nach Entlohnungsschema I der Entlohnungsgruppe c, Entlohnungsstufe 21 sowie der Entlohnungsgruppe d, Entlohnungsstufe 21.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40102462","since":"2008-10-28","amended_by":"BGBl. I Nr. 139/2008"} -->
+<!-- {"label":"§ 3","id":"NOR40172077","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
 
-§ 3. Jedem parlamentarischen Klub, deren ihm angehörende Mitglieder des Bundesrates gemäß § 14 der Geschäftsordnung des Bundesrates eine Fraktion bilden, gebührt ein zusätzlicher Grundbetrag in der Höhe des Jahresbruttobezuges einschließlich der Sonderzahlungen von einem Vertragsbediensteten des Bundes nach Entlohnungsschema I der Entlohnungsgruppe a, Entlohnungsstufe 20 sowie von je zwei Vertragsbediensteten des Bundes nach Entlohnungsschema I der Entlohnungsgruppe c, Entlohnungsstufe 21 und der Entlohnungsgruppe d, Entlohnungsstufe 21.
+§ 3. Jedem parlamentarischen Klub, deren ihm angehörende Mitglieder des Bundesrates gemäß § 14 der Geschäftsordnung des Bundesrates eine Fraktion bilden, gebührt ein zusätzlicher Grundbetrag in der Höhe des Jahresbruttobezuges einschließlich der Sonderzahlungen von einem Vertragsbediensteten des Bundes nach Entlohnungsschema I der Entlohnungsgruppe a, Entlohnungsstufe 19 sowie von je zwei Vertragsbediensteten des Bundes nach Entlohnungsschema I der Entlohnungsgruppe c, Entlohnungsstufe 21 und der Entlohnungsgruppe d, Entlohnungsstufe 21.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40102463","since":"2008-10-28","amended_by":"BGBl. I Nr. 139/2008"} -->
+<!-- {"label":"§ 4","id":"NOR40172078","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
 
-§ 4. (1) Jedem Klub gebührt weiters für jedes ihm angehörende Mitglied des Nationalrates ein Betrag in der Höhe des Jahresbruttobezuges einschließlich der Sonderzahlungen von zwei Vertragsbediensteten des Bundes nach Entlohnungsschema I der Entlohnungsgruppe b, Entlohnungsstufe 2.
-(2) Weiters gebührt jedem Klub für jedes ihm angehörende Mitglied des Bundesrates sowie des Europäischen Parlaments ein Betrag in der Höhe des Jahresbruttobezuges einschließlich der Sonderzahlungen eines Vertragsbediensteten des Bundes nach Entlohnungsschema I der Entlohnungsgruppe b, Entlohnungsstufe 5.
+§ 4. (1) Jedem Klub gebührt weiters für jedes ihm angehörende Mitglied des Nationalrates ein Betrag in der Höhe von 98,25 vH des Jahresbruttobezuges einschließlich der Sonderzahlungen von zwei Vertragsbediensteten des Bundes nach Entlohnungsschema I der Entlohnungsgruppe b, Entlohnungsstufe 2.
+(2) Weiters gebührt jedem Klub für jedes ihm angehörende Mitglied des Bundesrates sowie des Europäischen Parlaments ein Betrag in der Höhe von 98,25 vH des Jahresbruttobezuges einschließlich der Sonderzahlungen eines Vertragsbediensteten des Bundes nach Entlohnungsschema I der Entlohnungsgruppe b, Entlohnungsstufe 5.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40102464","since":"2008-10-28","amended_by":"BGBl. I Nr. 139/2008"} -->
