@@ -181,24 +181,25 @@ language_status: "official"
 § 15. Die Rechtsanwaltsprüfung ist entsprechend den Bestimmungen des Rechtsanwaltsprüfungsgesetzes (RAPG), BGBl. Nr. 556/1985, abzulegen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40132319","since":"2011-11-22","amended_by":"BGBl. II Nr. 101/2011"} -->
+<!-- {"label":"§ 16","id":"NOR40168611","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
 
 **5. Abschnitt**
 **Dienst- und besoldungsrechtliche Bestimmungen**
 **Allgemeines**
 § 16. (1) Für die Finanzprokuratur gelten die dienstrechtlichen und besoldungsrechtlichen Bestimmungen für die Bediensteten des Bundes (insbesondere BDG 1979, Gehaltsgesetz 1956 [GehG], BGBl. Nr. 54, Vertragsbedienstetengesetz 1948 [VBG], BGBl. Nr. 86) insoweit, als dieses Gesetz nichts anderes bestimmt.
 (2) Das Gehalt der Prokuraturanwälte nach § 11 Abs. 2 wird durch die Gehaltsstufe bestimmt und beträgt in der
-| Gehaltsstufe | Euro |
-| 1 | 3.893,90 |
-| 2 | 4.435,50 |
-| 3 | 4.927,50 |
-| 4 | 5.419,60 |
-| 5 | 5.972,90 |
-| 6 | 6.526,20 |
-| 7 | 7.079,70 |
-| 8 | 7.586,90 |
+| in der Gehaltsstufe | Euro |
+| 1 | 4 062 |
+| 2 | 4 415 |
+| 3 | 4 948 |
+| 4 | 5 461 |
+| 5 | 6 014 |
+| 6 | 6 589 |
+| 7 | 7 167 |
+| 8 | 7 716 |
+| 9 | 7 915 |
 Dem Präsidenten der Finanzprokuratur gebührt ein Fixgehalt der Funktionsgruppe 9 der Verwendungsgruppe A1 gemäß § 31 GehG.
-(3) Für die Gehaltsstufe und die Vorrückungen gilt § 8 Abs. 1 GehG bzw. § 19 VBG mit der Maßgabe, dass für die Vorrückungen von der Gehaltsstufe 1 in die Gehaltsstufe 2 ein Zeitraum von elf Jahren, im Übrigen an Stelle des zweijährigen Zeitraumes ein 4-jähriger Zeitraum erforderlich ist.
+(3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach dem für die Vorrückung in höhere Bezüge maßgebenden Besoldungsdienstalter. Für die Vorrückungen ist § 8 Abs. 1 und 2 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, dass anstelle eines zweijährigen Zeitraumes ein vierjähriger Zeitraum erforderlich ist.
 (4) Dem Leitenden Prokuraturanwalt gebührt eine ruhegenussfähige Dienstzulage im Ausmaß von 250 Euro, allen Prokuraturanwälten eine Aufwandsentschädigung in Höhe von 45,10 Euro.
 (5) Mit dem Gehalt sind alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Sonstige Zulagen sind ebenfalls nicht vorgesehen. Ändert sich das Fixgehalt der Funktionsgruppe 7 der Verwendungsgruppe A1 gemäß § 31 Abs. 2 Z 1 lit. a GehG, so ändern sich die in der Tabelle in Abs. 2 angeführten Beträge im selben Verhältnis.
 (6) Die juristischen Bediensteten im Anwaltsdienst, die nicht die Erfordernisse des § 11 erfüllen und noch nicht zum Prokuraturanwalt ernannt sind, sowie sämtliche nicht juristischen Bediensteten der Finanzprokuratur sind nach dem Besoldungsschema des allgemeinen Verwaltungsdienstes (GehG bzw. VBG) zu entlohnen.
@@ -268,9 +269,10 @@ Dem Präsidenten der Finanzprokuratur gebührt ein Fixgehalt der Funktionsgruppe
 § 24. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40124184","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 25","id":"NOR40168612","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
 
 **Inkrafttreten**
 § 25. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 23 am 1. Jänner 2009 in Kraft.
 (2) Mit diesem Zeitpunkt tritt das Prokuraturgesetz, StGBl. Nr. 172/1945, außer Kraft.
 (3) § 2 Abs. 1 Z 8 bis 10 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
+(4) Die Tabelle in § 16 Abs. 2 und § 16 Abs. 3 treten mit dem der Kundmachung folgenden Tag in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2015 in Kraft.
