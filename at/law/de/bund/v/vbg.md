@@ -374,26 +374,32 @@ der Verwendungsgruppe P 5 die Entlohnungsgruppe p 5.
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40179065","since":"2015-02-12","amended_by":"BGBl. I Nr. 164/2015"} -->
 
-**Überstellung**
-§ 15. (1) Überstellung ist die Einreihung eines Vertragsbediensteten in eine andere Entlohnungsgruppe.
-(2) Für die Ermittlung des in der neuen Entlohnungsgruppe gebührenden Monatsentgelts werden die Entlohnungsgruppen wie folgt zusammengefaßt:
-- 1. Entlohnungsgruppen b, c, d, e, p 1 bis p 5, l2b, l3, u1, k 1 bis k 6, v1 bis v5 und h1 bis h5;
-- 2. Entlohnungsgruppen l 2a;
-- 3. Entlohnungsgruppen a, l ph und l 1, Vertragsassistenten an Universitäten und Universitäten der Künste und Vertragsdozenten an Universitäten und Universitäten der Künste.
-(3) Wird ein Vertragsbediensteter aus einer Entlohnungsgruppe in eine gleichwertige oder höhere Entlohnungsgruppe derselben Ziffer des Abs. 2 überstellt, so ändern sich seine Entlohnungsstufe und sein Vorrückungstermin nicht.
-(4) Wird ein Vertragsbediensteter aus einer Entlohnungsgruppe in eine höhere Entlohnungsgruppe einer anderen Ziffer des Abs. 2 überstellt, so gebühren ihm die Entlohnungsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für die Vorrückung in seiner bisherigen Entlohnungsgruppe maßgebend war, in dem Ausmaß in der neuen Entlohnungsgruppe zurückgelegt hätte, um das diese Zeit die in der folgenden Tabelle angeführten Zeiträume übersteigt:
-| Überstellung | Ausbildung im Sinne der für Beamte geltenden Ernennungserfordernisse | Zeitraum |
-| von der | in die |
-| Entlohnungsgruppe gemäß Abs. 2 Z 2 | Jahre |
-| 1 | 2 | 2 |
-| 1 | 3 | mit abgeschlossener Hochschulbildung gemäß Anlage 1 Z 1.12 oder Z 1.12a BDG 1979 | 4 |
-| 1 | 3 | in den übrigen Fällen | 6 |
-| 2 | 3 | mit abgeschlossener Hochschulbildung gemäß Anlage 1 Z 1.12 oder Z 1.12a BDG 1979 | 2 |
-| 2 | 3 | in den übrigen Fällen | 4 |
-(5) Erfüllt ein Vertragsbediensteter das im Abs. 4 angeführte Erfordernis der abgeschlossenen Hochschulbildung gemäß Anlage 1 Z 1.12 oder Z 1.12a BDG 1979 erst nach der Überstellung in eine der im Abs. 2 Z 3 angeführten Entlohnungsgruppen, sind seine Entlohnungsstufe und sein Vorrückungstermin mit Wirkung vom Tag der Erfüllung dieses Erfordernisses entsprechend dem Abs. 4 neu festzusetzen.
-(6) Wird ein Vertragsbediensteter in eine niedrigere Entlohnungsgruppe überstellt, so gebühren ihm die Entlohnungsstufe und der Vorrückungstermin, die sich ergeben hätten, wenn er die Zeit, die für die Vorrückung in der bisherigen Entlohnungsgruppe maßgebend war, als Vertragsbediensteter der niedrigeren Entlohnungsgruppe zurückgelegt hätte.
-(7) Ist ein Vertragsbediensteter in eine höhere Entlohnungsgruppe überstellt worden und wird er nachher in eine niedrigere Entlohnungsgruppe überstellt, so ist er so zu behandeln, als ob er bis zur Überstellung in die niedrigere Entlohnungsgruppe in der Entlohnungsgruppe geblieben wäre, aus der er in die höhere Entlohnungsgruppe überstellt worden ist.
-(8) (Anm.: vgl. jetzt § 15a)
+**Überstellung und Vorbildungsausgleich**
+§ 15. (1) Überstellung ist die Einreihung einer oder eines Vertragsbediensteten in eine andere Entlohnungsgruppe. Das Besoldungsdienstalter einer oder eines Vertragsbediensteten ändert sich anlässlich einer Überstellung nicht. Bei der Überstellung in eine akademische Entlohnungsgruppe sowie bei der erstmaligen Einreihung in eine Entlohnungsgruppe ist jedoch nach Maßgabe der folgenden Bestimmungen ein Vorbildungsausgleich beim Besoldungsdienstalter in Abzug zu bringen, wenn die oder der Vertragsbedienstete die Studien, die zur Erfüllung der mit einem solchen Arbeitsplatz verbundenen Aufgaben üblicherweise benötigt werden, nicht vor Beginn des Dienstverhältnisses abgeschlossen hat.
+(2) Akademische Entlohnungsgruppen sind
+- 1. im Master-Bereich
+  - a) im Verwaltungsdienst die Entlohnungsgruppe v1 und die Prokuraturanwältinnen und Prokuraturanwälte im vertraglichen Dienstverhältnis,
+  - b) im Entlohnungsschema I die Entlohnungsgruppe a,
+  - c) bei den Vertragsbediensteten im Lehramt die Entlohnungsgruppen l ph und l 1,
+  - d) bei den Vertragshochschullehrpersonen die Entlohnungsgruppen ph 1 und ph 2,
+  - e) bei den Vertragsbediensteten im pädagogischen Dienst die Entlohnungsgruppe pd,
+  - f) Vertragsassistentinnen und Vertragsassistenten,
+  - g) Vertragsdozentinnen und Vertragsdozenten,
+- 2. im Bachelor-Bereich
+  - a) bei den Vertragsbediensteten im Lehramt die Entlohnungsgruppen l 2a 1 und l 2a 2,
+  - b) im Krankenpflegedienst die Entlohnungsgruppen k 1 und k 2,
+  - c) bei den Vertragshochschullehrpersonen die Entlohnungsgruppe ph 3.
+(3) Anlässlich einer weiteren Überstellung ist derselbe Vorbildungsausgleich nicht mehrfach beim Besoldungsdienstalter in Abzug zu bringen.
+(4) Schließt die oder der Vertragsbedienstete das Studium gemäß Z 1.12 oder Z 1.12a der Anlage 1 zum BDG 1979 im aufrechten Dienstverhältnis ab und
+- 1. wird sie oder er anschließend von einer nicht akademischen Entlohnungsgruppe in eine akademische überstellt oder
+- 2. befindet sie oder er sich im Zeitpunkt des Abschlusses bereits in einer akademischen Entlohnungsgruppe,
+erfolgt ein Vorbildungsausgleich im Ausmaß von fünf Jahren im Master-Bereich und drei Jahren im Bachelor-Bereich. Schließt jedoch eine Vertragsbedienstete oder ein Vertragsbediensteter des Master-Bereichs gemäß Z 2 das Master-Studium gemäß Z 1.12 der Anlage 1 zum BDG 1979 ab oder schließt eine Vertragsbedienstete oder ein Vertragsbediensteter des Bachelor-Bereichs ein solches Studium ab und wird anschließend in den Master-Bereich überstellt, so beträgt der Vorbildungsausgleich nur zwei Jahre, wenn zuvor auch ein Bachelor-Studium nach Z 1.12a der Anlage 1 zum BDG 1979 abgeschlossen wurde. Dieser Vorbildungsausgleich reduziert sich auf nur ein Jahr, wenn das zuvor abgeschlossene Bachelor-Studium zumindest 240-ECTS-Anrechnungspunkte umfasst. In all diesen Fällen ist das Ausmaß des Vorbildungsausgleichs mit dem Besoldungsdienstalter im Zeitpunkt des Studienabschlusses begrenzt.
+(5) Solange die oder der Vertragsbedienstete einer akademischen Entlohnungsgruppe keine Hochschulbildung gemäß Z1.12 oder Z 1.12a der Anlage 1 zum BDG 1979 aufweist, ist bei ihrem oder seinem Besoldungsdienstalter ein Vorbildungsausgleich im Ausmaß von drei Jahren in Abzug zu bringen. Zusätzlich ist im Master-Bereich, solange die oder der Vertragsbedienstete keine Hochschulbildung oder eine Hochschulbildung ausschließlich gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweist, ein Vorbildungsausgleich im Ausmaß von
+- 1. einem Jahr, wenn das abgeschlossene Bachelor-Studium zumindest 240 ECTS-Anrechnungspunkte umfasst, oder
+- 2. von zwei Jahren in den übrigen Fällen
+beim Besoldungsdienstalter in Abzug zu bringen.
+(6) Wird die oder der Vertragsbedienstete in eine niedrigere Entlohnungsgruppe überstellt, so ändern sich ihr oder sein Besoldungsdienstalter und ihr oder sein Vorrückungstermin nur insoweit, als die Voraussetzungen für einen Vorbildungsausgleich nach Abs. 5 nach der Überstellung nicht mehr gegeben sind oder eine Verbesserung nach Abs. 7 zu erfolgen hat.
+(7) Wurde bei einer oder einem Vertragsbediensteten nach Abs. 4 ein Vorbildungsausgleich in Abzug gebracht und wird sie oder er später in eine nicht akademische Entlohnungsgruppe überstellt, ist ihr oder sein Besoldungsdienstalter um die zuvor nach Abs. 4 in Abzug gebrachten Zeiten zu verbessern.
 
 ## § 15a
 <!-- {"label":"§ 15a","id":"NOR40133902","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
@@ -513,11 +519,11 @@ sobald feststeht, dass der jeweilige Anlass die Dauer eines Monats überschreite
 (2) Den Vertragsbediensteten des Entlohnungsschemas I und des Entlohnungsschemas II gebührt eine Verwaltungsdienstzulage. Sie beträgt
 | in der Entlohnungsgruppe | Entlohnungsstufe | Euro |
 | p 1 bis p 5, e, d, c, b | 157,9 € |
-| a | 1 bis 8 |
-| a | ab 9 | 200,6 € |
+| a | 1 bis 7 (2. Jahr 6. Monat) |
+| a | ab 7 (2. Jahr 7. Monat) | 200,6 € |
 (3) Ein Anspruch auf Verwaltungsdienstzulage besteht nicht für Zeiträume, für die ein Anspruch auf die Heeresdienstzulage nach § 85 besteht.
 (4) Für den Anspruch auf Omnibuslenkerzulage, Pflegedienstzulage und Pflegedienst-Chargenzulage gelten die einschlägigen gesetzlichen Bestimmungen für die Bundesbeamten sinngemäß mit der Maßgabe, daß Vertragsbediensteten des Krankenpflegefachdienstes und Hebammen bis zur Entlohnungsstufe 10 die niedrigere und ab der Entlohnungsstufe 11 die höhere Pflegedienstzulage gebührt.
-(5) (Anm.: mit Ablauf des 31.12.2003 außer Kraft getreten)
+(Anm.: Abs. 5 mit Ablauf des 31.12.2003 außer Kraft getreten)
 (6) § 40c Abs. 1 bis 4 und 6 des Gehaltsgesetzes 1956 ist auf entsprechend verwendete Vertragsbedienstete der Entlohnungsgruppe a des Entlohnungsschemas I mit der Maßgabe anzuwenden, dass
 - 1. an die Stelle der im § 40c Abs. 4 des Gehaltsgesetzes 1956 angeführten Arten von Teilbeschäftigungen eine Teilbeschäftigung oder Teilzeitbeschäftigung des Vertragsbediensteten,
 - 2. an die Stelle der im § 40c Abs. 6 des Gehaltsgesetzes 1956 angeführten Zugehörigkeit zum Dienststand das Bestehen des Dienstverhältnisses des Vertragsbediensteten
@@ -2289,10 +2295,53 @@ beträgt; eine darüber hinausgehende Beauftragung bis zu insgesamt acht Semeste
 § 54a. (1) Dem vollbeschäftigten Vertragsassistenten gebührt eine Dienstzulage (Forschungszulage). Durch die Dienstzulage (Forschungszulage) gelten alle zeitlichen und mengenmäßigen Mehrleistungen als abgegolten; ausgenommen hievon sind ärztliche, zahnärztliche und tierärztliche Journaldienste und ärztliche, zahnärztliche und tierärztliche Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. 71,35% der Dienstzulage (Forschungszulage) gelten als Abgeltung für zeitliche Mehrleistungen.
 (2) Die Dienstzulage (Forschungszulage) gemäß Abs. 1 beträgt 10,91% des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung.
 (3) Dem halbbeschäftigten Vertragsassistenten gebührt eine Dienstzulage (Forschungszulage) im Ausmaß von 1,56% des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung. Bei einem höheren Teilbeschäftigungsausmaß erhöht sich das Ausmaß der Dienstzulage (Forschungszulage) entsprechend. Durch die Dienstzulage (Forschungszulage) gelten alle mengenmäßigen Mehrleistungen als abgegolten. Die Ansprüche nach Abs. 4 werden hiedurch nicht berührt.
-(4) Dem Vertragsassistenten, der
-- 1. eine tatsächliche Verwendungsdauer von mehr als sechs Jahren als vollbeschäftigter Vertragsassistent oder von mehr als acht Jahren als teilbeschäftigter Vertragsassistent aufweist und
-- 2. das Erfordernis des § 52a Abs. 2 Z 2 erfüllt,
-gebührt eine Dienstzulage im Ausmaß eines Vorrückungsbetrages. Diese Dienstzulage erhöht sich auf zweieinhalb Vorrückungsbeträge ab dem der Erlangung der Lehrbefugnis als Universitätsdozent (in jenen Fächern, in denen eine Habilitation nicht möglich ist, ab der Erlangung einer gleichzuwertenden Befähigung) folgenden Monatsersten.
+(4) Der Vertragsassistentin oder dem Vertragsassistenten, die oder der eine tatsächliche Verwendungsdauer als Vertragsassistentin oder Vertragsassistent
+- 1. von mehr als sechs Jahren bei Vollbeschäftigung oder
+- 2. von mehr als acht Jahren bei Teilbeschäftigung
+aufweist, gebührt eine Dienstzulage, wenn sie oder er das Erfordernis nach § 52 Abs. 2 Z 2 erfüllt. Ab Erlangung der Lehrbefugnis als Universitätsdozentin oder Universitätsdozent oder in jenen Fächern, in denen eine Habilitation nicht möglich ist, ab der Erlangung einer gleichzuwertenden Befähigung, gebührt eine erhöhte Dienstzulage. Die Dienstzulage beträgt
+| in der Entlohnungsstufe | ohne Lehrbefugnis | mit Lehrbefugnis oder gleichzuwertender Befähigung |
+| Euro |
+| 1 | 74,1 | 265,2 |
+| 2 | 103,3 | 369,7 |
+| 3 | 175,5 | 447,7 |
+| 4 | 181,9 | 451,5 |
+| 5 | 180,6 | 450,8 |
+| 6 | 178,0 | 453,9 |
+| 7 | 184,5 | 452,7 |
+| 8 | 183,0 | 444,6 |
+| 9 | 170,5 | 443,8 |
+| 10 | 182,2 | 455,7 |
+| 11 | 182,3 | 455,1 |
+| 12 | 182,4 | 458,4 |
+| 13 | 181,0 | 457,5 |
+| 14 | 190,1 | 406,1 |
+| 15 | 172,9 | 431,8 |
+| 16 | 86,3 | 604,1 |
+| 17 | 345,2 | 863,0 |
+| 18 | 345,2 | 863,0 |
+| 19 | 345,2 | 863,0 |
+(4a) Abweichend von Abs. 4 beträgt die Dienstzulage bei einer Vertragsassistentin oder einem Vertragsassistenten, die oder der nach § 94a Abs. 1 übergeleitet wurde, bis zum Erreichen der Zielstufe
+| in der Entlohnungsstufe | ohne Lehrbefugnis | mit Lehrbefugnis oder gleichzuwertender Befähigung |
+| Euro |
+| 1 | 80,0 | 344,3 |
+| 2 | 173,3 | 446,2 |
+| 3 | 181,9 | 452,0 |
+| 4 | 182,0 | 449,8 |
+| 5 | 176,2 | 453,6 |
+| 6 | 183,2 | 454,9 |
+| 7 | 188,4 | 446,1 |
+| 8 | 166,6 | 439,9 |
+| 9 | 182,2 | 455,6 |
+| 10 | 182,2 | 455,8 |
+| 11 | 182,4 | 453,1 |
+| 12 | 182,4 | 474,3 |
+| 13 | 176,6 | 407,1 |
+| 14 | 230,5 | 403,1 |
+| 15 | 0,0 | 517,8 |
+| 16 | 345,2 | 863,0 |
+| 17 | 345,2 | 863,0 |
+| 18 | 345,2 | 863,0 |
+| 19 | 345,2 | 863,0 |
 
 ## § 54b
 <!-- {"label":"§ 54b","id":"NOR12112004","since":"1996-10-01","amended_by":"BGBl. Nr. 375/1996"} -->
@@ -3185,6 +3234,25 @@ so gebührt ihm unter den Voraussetzungen der Abs. 2 oder 3 eine Ergänzungszula
 - 1. dem Monatsentgelt (ohne Zulagen), das ihm gebühren würde, wenn er in der Entlohnungsgruppe l 2a 1 geblieben wäre, und
 - 2. der Dienstzulage, die ihm in diesem Fall gemäß § 60 Abs. 1 Z 1 des Gehaltsgesetzes 1956 in Verbindung mit § 41 Abs. 2 gebührt hätte.
 (4) Im übrigen teilt die Ergänzungszulage das rechtliche Schicksal der Dienstzulage, die im Fall des Verbleibens in der Entlohnungsgruppe l 2a 1 gemäß den §§ 59 Abs. 5 Z 1 und 60 Abs. 1 Z 1 des Gehaltsgesetzes 1956 in Verbindung mit § 41 Abs. 2 gebührt hätte.
+
+## § 90f
+<!-- {"label":"§ 90f","id":"NOR40179404","since":"2015-02-12","amended_by":"BGBl. I Nr. 164/2015"} -->
+
+**Überstellung**
+§ 90f. (Anm.: Abs. 1 bis 3 treten mit 1.9.2015 in Kraft. Bis zum Ablauf des 31.8.2015 sind diese Bestimmungen in § 42 Abs. 1 bis 3 in Geltung.)
+(4) Bei der Überstellung einer Vertragslehrperson der Entlohnungsgruppe l 2a 2 oder l 2a 1 in die Entlohnungsgruppe l 1 ist abweichend von den Bestimmungen über den Vorbildungsausgleich nach § 15 Abs. 4 zusätzlich zu einem allenfalls bereits in Abzug gebrachten Vorbildungsausgleich folgender Vorbildungsausgleich in Abzug zu bringen:
+- 1. vier Jahre, wenn die Voraussetzung für die Einreihung lediglich nach Z 23.3 Abs. 2 lit. a oder Z 23.6 Abs. 2 der Anlage 1 zum BDG 1979 erfüllt wird, oder wenn die Voraussetzung für die Einreihung der Z 23.2 der Anlage 1 zum BDG 1979 lediglich durch Erwerb zweier Bachelorgrade erfüllt wird, oder
+- 2. zwei Jahre in allen anderen Fällen.
+(5) Bei der erstmaligen Einreihung in die Entlohnungsgruppe l 2a 2 oder anlässlich einer Überstellung in diese Entlohnungsgruppe gelten Vertragslehrpersonen, die
+- 1. einen Bachelor of Education im Ausmaß von 180 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 – HG, BGBl. I Nr. 30/2006, erworben haben, oder
+- 2. ein Diplom einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Pädagogischen, Berufspädagogischen, Land- und forstwirtschaftlichen berufspädagogischen oder Religionspädagogischen Akademie gemäß Akademien-Studiengesetz 1999 – AStG, BGBl. I Nr. 94/1999, erworben haben, oder
+- 3. die in Z 24 der Anlage 1 zum BDG 1979 normierten Voraussetzungen für die Einreihung erfüllen,
+bei der Anwendung des § 15 Abs. 4 und 5 als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen.
+(6) Bei der erstmaligen Einreihung in die Entlohnungsgruppe l 2a 1 oder anlässlich einer Überstellung in diese Entlohnungsgruppe ist abweichend von den Bestimmungen über den Vorbildungsausgleich nach § 15 Abs. 4 und 5 kein Vorbildungsausgleich in Abzug zu bringen, wenn die Voraussetzung für die Einreihung gemäß Z 25.1. Abs. 3 oder 4 der Anlage 1 zum BDG 1979 erfüllt wird. In allen anderen Fällen ist ein Vorbildungsausgleich von drei Jahren in Abzug zu bringen.
+(7) Der im Verlauf des Dienstverhältnisses nach den Abs. 1 bis 3 in Abzug gebrachte Vorbildungsausgleich darf
+- 1. in den Entlohnungsgruppen l 2a 2 und l 2a 1 insgesamt das Ausmaß von drei Jahren sowie
+- 2. in der Entlohnungsgruppe l 1 insgesamt das Ausmaß von fünf Jahren
+nicht überschreiten.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR40125787","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
