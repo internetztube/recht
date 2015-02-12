@@ -816,25 +816,26 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 <!-- {"label":"§ 66","id":"NOR40179154","since":"2015-02-12","amended_by":"BGBl. I Nr. 164/2015"} -->
 
 **Gehalt des Richters**
-§ 66. (1) Das Gehalt des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
+§ 66. (1) Das Gehalt der Richterin oder des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
 | in der | in der Gehaltsgruppe |
 | Gehalts- | R 1a | R 1b | R 2 | R 3 |
 | stufe | Euro |
-| 1 | 3 600,2 | 3 600,2 | -- | -- |
-| 2 | 4 127,4 | 4 127,4 | -- | -- |
-| 3 | 4 607,0 | 4 607,0 | -- | -- |
-| 4 | 5 086,5 | 5 086,5 | 5 661,9 | -- |
-| 5 | 5 565,8 | 5 709,9 | 6 237,3 | 7 579,9 |
-| 6 | 5 997,7 | 6 141,5 | 6 812,8 | 8 251,3 |
-| 7 | 6 333,2 | 6 477,1 | 7 388,3 | 8 922,8 |
-| 8 | 6 621,1 | 6 764,9 | 7 915,8 | 10 003,5 |
+| 1 | 3 600 | 3 600 | -- | -- |
+| 2 | 3 930 | 3 930 | - | - |
+| 3 | 4 427 | 4 427 | - | - |
+| 4 | 4 907 | 4 907 | 5 662 | - |
+| 5 | 5 386 | 5 476 | 6 022 | 7 580 |
+| 6 | 5 836 | 5 980 | 6 597 | 8 000 |
+| 7 | 6 207 | 6 351 | 7 172 | 8 671 |
+| 8 | 6 513 | 6 657 | 7 718 | 9 598 |
+| 9 | 6 621 | 6 765 | 7 916 | 10 004 |
 Ein festes Gehalt gebührt:
-- 1. dem Präsidenten des Oberlandesgerichtes im Ausmaß von 11 053,5 €,
-- 2. dem Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 11 013,8 €,
-- 3. dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 12 152,6 €.
-(2) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit. Die Gehaltsstufe 2 fällt nach einer gemäß § 8 Abs. 2 des Gehaltsgesetzes 1956 gerundeten Dienstzeit von elf Jahren an. Für die weiteren Vorrückungen ist § 8 Abs. 1 und 2 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß anstelle eines zweijährigen Zeitraumes ein vierjähriger Zeitraum erforderlich ist.
+- 1. der Präsidentin oder dem Präsidenten des Oberlandesgerichtes im Ausmaß von 11 053,5 €,
+- 2. der Vizepräsidentin oder dem Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 11 013,8 €,
+- 3. der Präsidentin oder dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 12 152,6 €.
+(2) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach dem für die Vorrückung in höhere Bezüge maßgebenden Besoldungsdienstalter. Für die Vorrückungen ist § 8 Abs. 1 und 2 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, dass anstelle eines zweijährigen Zeitraumes ein vierjähriger Zeitraum erforderlich ist.
 (3) Mit dem Gehalt sind alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Ausgenommen sind bei Richtern der für Strafsachen zuständigen Gerichtshöfe erster Instanz Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft.
-(4) Der Richter der Gehaltsgruppe R 1a oder R 1b erreicht die Gehaltsstufe 4 nur dann, wenn er mindestens eine seinem Dienstalter entsprechende Durchschnittsleistung erbringt.
+(4) Die Richterin oder der Richter der Gehaltsgruppe R 1a oder R 1b erreicht die Gehaltsstufe 4 nur dann, wenn sie oder er mindestens eine ihrem oder seinem Besoldungsdienstalter entsprechende Durchschnittsleistung erbringt.
 (5) Die Vorrückung des Richters wird aufgeschoben
 - 1. durch Einleitung eines Disziplinarverfahrens bis zu dessen Abschluß,
 - 2. durch eine Suspendierung bis zu deren Aufhebung.
@@ -846,12 +847,12 @@ Ein festes Gehalt gebührt:
 (8) § 10 Abs. 1 des Gehaltsgesetzes 1956 ist auf Richter mit der Maßgabe anzuwenden, daß an die Stelle des in Z 1 angeführten Hemmungsgrundes folgende Hemmungsgründe treten:
 (Anm.: Z 1 aufgehoben durch BGBl. I Nr. 120/2012)
 - 2. Verhängung einer Disziplinarstrafe, wenn der Richter während des Disziplinarverfahrens vom Dienst suspendiert war; die Hemmung gilt für die Zeit der Suspendierung,
-- 3. eine auf „nicht entsprechend” lautende Gesamtbeurteilung; die Hemmung beginnt mit dem Zeitpunkt der Rechtskraft der Gesamtbeurteilung; die Dauer der Hemmung richtet sich nach der Anzahl der Kalenderjahre, für die die Gesamtbeurteilung auf „nicht entsprechend” lautet.
+- 3. eine auf „nicht entsprechend“ lautende Gesamtbeurteilung; die Hemmung beginnt mit dem Zeitpunkt der Rechtskraft der Gesamtbeurteilung; die Dauer der Hemmung richtet sich nach der Anzahl der Kalenderjahre, für die die Gesamtbeurteilung auf „nicht entsprechend“ lautet.
 § 10 Abs. 2 und 3 des Gehaltsgesetzes 1956 ist auf die in den Z 1 bis 3 angeführten Fälle anzuwenden.
 (Anm.: Abs. 9 aufgehoben durch BGBl. I Nr. 140/2011)
-(10) Durch die Ernennung eines Richters zum Richter einer anderen Gehaltsgruppe ändern sich, wenn sich nicht aus Abs. 11 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
-(11) Abweichend vom Abs. 10 gebührt dem Richter, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe. Eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt in der Gehaltsgruppe R 2 nach Maßgabe der gemäß Abs. 2 für die Vorrückung ermittelten Dienstzeit, in der Gehaltsgruppe R 3 nach Maßgabe des § 8 Abs. 2 des Gehaltsgesetzes 1956 vier Jahre nach der Ernennung. Bei späterer Ernennung auf eine nicht der Gehaltsgruppe R 3 zugeordnete Planstelle gebühren die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs. 2 ergeben.
-(12) Dem Präsidenten eines Gerichtshofes erster Instanz gebührt bis einschließlich der Gehaltsstufe 7 eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der Gehaltsstufe 7 der Gehaltsgruppe R 2 und in der Gehaltsstufe 8 auf das Gehalt der Gehaltsstufe 8 der Gehaltsgruppe R 2.
+(10) Durch die Ernennung einer Richterin oder eines Richters zur Richterin oder zum Richter einer anderen Gehaltsgruppe ändert sich das Besoldungsdienstalter nicht. Bei einer Ernennung zur Richterin oder zum Richter der Gehaltsgruppe R 3 wird das Besoldungsdienstalter jedoch mit 17 Jahren und sechs Monaten im Zeitpunkt des Wirksamwerdens der Ernennung festgesetzt, wenn ihr oder sein Besoldungsdienstalter diese Dauer nicht überschreitet. In diesem Fall wird bei späterer Ernennung auf eine nicht der Gehaltsgruppe R 3 zugeordnete Planstelle das Besoldungsdienstalter wieder mit dem vor Wirksamwerden der Ernennung auf die Planstelle der Gehaltsgruppe R 3 erreichten Ausmaß festgesetzt, wobei die seitdem vergangene für die Vorrückung wirksame Zeit entsprechend zu berücksichtigen ist.
+(Anm.: Abs. 11 aufgehoben durch BGBl. I Nr. 65/2015)
+(12) Der Präsidentin oder dem Präsidenten eines Gerichtshofes erster Instanz gebührt statt des Gehalts nach Abs. 1 ein Gehalt im Ausmaß von 7 388,3 €. Dieses Gehalt erhöht sich ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten auf das Ausmaß von 7 916 €.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40161095","since":"2014-03-01","amended_by":"BGBl. I Nr. 8/2014"} -->
@@ -2152,19 +2153,19 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 
 **Leistungsstrukturzulage für bestimmte Richter der Gehaltsgruppen I und II**
 § 170. (1) Eine Leistungsstrukturzulage gebührt in folgendem Ausmaß:
-| 1. | den Richtern der Gehaltsgruppe I |
-| in der Gehaltsstufe 10 ………………………….. | 121,1 €, |
-| in der Gehaltsstufe 11 ………………………….. | 111,6 €, |
-| in der Gehaltsstufe 12 ………………………….. | 102,0 €, |
-| in der Gehaltsstufe 13 ………………………….. | 92,4 €, |
-| in der Gehaltsstufe 14 ………………………….. | 82,6 €, |
-| in der Gehaltsstufe 15 ………………………….. | 72,7 €, |
-| in der Gehaltsstufe 16 ……………………………. | 62,9 €, |
-| 2. | den Richtern der Gehaltsgruppe II |
-| in der Gehaltsstufe 13 ………………………….. | 87,3 €, |
-| in der Gehaltsstufe 14 ………………………….. | 77,8 €, |
-| in der Gehaltsstufe 15 ………………………….. | 67,9 €, |
-| in der Gehaltsstufe 16 ………………………….. | 58,4 €. |
+- 1. den Richterinnen und Richtern der Gehaltsgruppe I
+- a) ab einem Besoldungsdienstalter von 19 Jahren und sechs Monaten 121,1 €,
+- b) ab einem Besoldungsdienstalter von 21 Jahren und sechs Monaten 111,6 €,
+- c) ab einem Besoldungsdienstalter von 23 Jahren und sechs Monaten 102,0 €,
+- d) ab einem Besoldungsdienstalter von 25 Jahren und sechs Monaten 92,4 €,
+- e) ab einem Besoldungsdienstalter von 27 Jahren und sechs Monaten 82,6 €,
+- f) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 72,7 €,
+- g) ab einem Besoldungsdienstalter von 31 Jahren und sechs Monaten 62,9 €,
+- 2. den Richterinnen und Richtern der Gehaltsgruppe II
+- a) ab einem Besoldungsdienstalter von 25 Jahren und sechs Monaten 87,3 €,
+- b) ab einem Besoldungsdienstalter von 27 Jahren und sechs Monaten 77,8 €,
+- c) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 67,9 €,
+- d) ab einem Besoldungsdienstalter von 31 Jahren und sechs Monaten 58,4 €.
 (2) Steht dem Richter die Dienstalterszulage zu, gebührt keine Leistungsstrukturzulage.
 
 ## § 170a
@@ -2359,19 +2360,20 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 <!-- {"label":"§ 190","id":"NOR40179164","since":"2015-02-12","amended_by":"BGBl. I Nr. 164/2015"} -->
 
 **Gehalt des Staatsanwaltes**
-§ 190. (1) Das Gehalt des Staatsanwaltes wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
-| in der | in der Gehaltsgruppe |
-| Gehalts- | St 1 | St 2 | St 3 |
-| stufe | Euro |
-| 1 | 3 820,4 | -- | -- |
-| 2 | 4 348,1 | -- | -- |
-| 3 | 4 827,6 | -- | -- |
-| 4 | 5 307,2 | 5 661,9 | -- |
-| 5 | 5 786,8 | 6 237,3 | 7 579,9 |
-| 6 | 6 218,2 | 6 812,8 | 8 251,3 |
-| 7 | 6 553,8 | 7 388,3 | 8 922,8 |
-| 8 | 6 841,7 | 7 915,8 | 10 003,5 |
-Ein festes Gehalt gebührt dem Leiter der Generalprokuratur im Ausmaß von 11 251,2 €.
+§ 190. (1) Das Gehalt der Staatsanwältin oder des Staatsanwalts wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
+| in der Gehaltsstufe | in der Gehaltsgruppe |
+| St 1 | St 2 | St 3 |
+| Euro |
+| 1 | 3 820 | -- | -- |
+| 2 | 4 150 | -- | -- |
+| 3 | 4 648 | -- | -- |
+| 4 | 5 127 | 5 662 | -- |
+| 5 | 5 607 | 6 022 | 7 580 |
+| 6 | 6 056 | 6 597 | 8 000 |
+| 7 | 6 428 | 7 172 | 8 671 |
+| 8 | 6 734 | 7 718 | 9 598 |
+| 9 | 6 842 | 7 916 | 10 004 |
+Ein festes Gehalt gebührt der Leiterin oder dem Leiter der Generalprokuratur im Ausmaß von 11 251,2 €.
 (2) Es haben Anspruch auf ein Gehalt der
 - 1. Gehaltsgruppe St 1:
   - a) Staatsanwälte für den Sprengel der Oberstaatsanwaltschaft (Sprengelstaatsanwälte),
@@ -2389,11 +2391,20 @@ Ein festes Gehalt gebührt dem Leiter der Generalprokuratur im Ausmaß von 11 25
 - 3. Gehaltsgruppe St 3:
   - a) Stellvertreter des Leiters der Generalprokuratur,
   - b) Erste Stellvertreter des Leiters der Generalprokuratur.
-(3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit; die Gehaltsstufe 2 fällt nach einer gemäß § 8 Abs. 2 GehG gerundeten Dienstzeit von elf Jahren an. Für die weiteren Vorrückungen ist § 8 Abs. 1 und 2 GehG mit der Maßgabe anzuwenden, dass anstelle eines zweijährigen Zeitraumes ein vierjähriger Zeitraum erforderlich ist.
+(3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach dem für die Vorrückung in höhere Bezüge maßgebenden Besoldungsdienstalter. Für die Vorrückungen ist § 8 Abs. 1 und 2 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, dass anstelle eines zweijährigen Zeitraumes ein vierjähriger Zeitraum erforderlich ist.
 (4) Mit dem Gehalt sind alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Ausgenommen sind bei Staatsanwälten der Gehaltsgruppe St 1 Nebengebühren für Journaldienste, für Rufbereitschaft und für die Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft.
-(5) Durch die Ernennung eines Staatsanwaltes zum Staatsanwalt einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs. 6 oder 7 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
-(6) Abweichend vom Abs. 5 gebührt dem Staatsanwalt, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe. Eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt in der Gehaltsgruppe St 2 nach Maßgabe des Abs. 3, in der Gehaltsgruppe St 3 nach Maßgabe des § 8 Abs. 2 GehG vier Jahre nach der Ernennung. Bei späterer Ernennung auf eine Planstelle der Gehaltsgruppe St 1 oder St 2 gebühren die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs. 3 ergeben.
-(7) Dem Leiter der Oberstaatsanwaltschaft, dem Ersten Stellvertreter des Leiters der Oberstaatsanwaltschaft und dem Leiter der Staatsanwaltschaft gebührt zumindest das Gehalt der Gehaltsstufe 7. Die Vorrückung in die Gehaltsstufe 8 erfolgt nach Maßgabe des Abs. 3. Bei einer Ernennung auf eine nicht in diesem Absatz genannte Planstelle der Gehaltsgruppen I bis III gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs. 3 ergeben.
+(5) Durch die Ernennung einer Staatsanwältin oder eines Staatsanwalts zur Staatsanwältin oder zum Staatsanwalt einer anderen Gehaltsgruppe ändert sich das Besoldungsdienstalter nicht. Bei einer Ernennung zur Staatsanwältin oder zum Staatsanwalt der Gehaltsgruppe St 3 wird das Besoldungsdienstalter jedoch mit 17 Jahren und sechs Monaten im Zeitpunkt des Wirksamwerdens der Ernennung festgesetzt, wenn ihr oder sein Besoldungsdienstalter diese Dauer nicht überschreitet. In diesem Fall wird bei späterer Ernennung auf eine nicht der Gehaltsgruppe St 3 zugeordnete Planstelle das Besoldungsdienstalter wieder mit dem vor Wirksamwerden der Ernennung auf die Planstelle der Gehaltsgruppe St 3 erreichten Ausmaß festgesetzt, wobei die seitdem vergangene für die Vorrückung wirksame Zeit entsprechend zu berücksichtigen ist.
+(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 65/2015)
+(7) Als monatliches Gehalt gebühren abweichend von der Tabelle in Abs. 1
+- 1. der Leiterin oder dem Leiter der Oberstaatsanwaltschaft
+- a) bis zu einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 8 922,8 €
+- b) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 10 004,0 €
+- 2. der Ersten Stellvertreterin oder dem Ersten Stellvertreter der Leiterin oder des Leiters der Oberstaatsanwaltschaft
+- a) bis zu einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 7 388,3 €
+- b) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 7 916,0 €
+- 3. der Leiterin oder dem Leiter der Staatsanwaltschaft
+- a) bis zu einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 7 388,3 €
+- b) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 7 916,0 €.
 
 ## § 191
 <!-- {"label":"§ 191","id":"NOR40093762","since":"2008-01-01"} -->
@@ -2671,6 +2682,16 @@ Es beträgt:
 (2) Die Richterin oder der Richter darf ihre oder seine dienstlichen Aufgaben auch außerhalb der Dienststelle besorgen. Für die Aufgabenbesorgung außerhalb der Dienststelle besteht weder ein Anspruch auf Bereitstellung der notwendigen Arbeitsmittel, noch ein Anspruch auf Ersatz der damit verbundenen Kosten oder finanzielle Entschädigung.
 (3) Bei einer Aufgabenbesorgung außerhalb der Dienststelle nach Abs. 2 hat die Richterin oder der Richter ihren oder seinen Aufenthaltsort so zu wählen, dass sie oder er seinen Dienstpflichten ohne ungewöhnlichen Aufwand an Zeit und Mühe nachkommen kann.
 (4) Die Richterin oder der Richter hat ihrer oder seiner Dienststelle ihren oder seinen jeweiligen Wohnsitz bekannt zu geben. Falls sich die Richterin oder der Richter länger als drei Tage außerhalb ihres oder seines Wohnsitzes aufhält, hat sie oder er ihrer oder seiner Dienststelle nach Möglichkeit die Anschrift bekannt zu geben, unter der ihr oder ihm eine amtliche Verständigung zukommen kann.
+
+## § 211a
+<!-- {"label":"§ 211a","id":"NOR40179174","since":"2015-02-12","amended_by":"BGBl. I Nr. 164/2015"} -->
+
+**6. Teil**
+**Bundesbesoldungsreform 2015**
+**Überleitung bestehender Dienstverhältnisse**
+§ 211a. (1) Die Bediensteten nach Art. 1 Abs. 1 werden nach den §§ 169c, 169d und 169e GehG übergeleitet. Abweichend von diesen Bestimmungen gelten dabei die Gehaltsgruppen als Verwendungsgruppen und das Ausmaß der nach § 169c Abs. 9 GehG gebührenden Wahrungszulage wird bei den Gehaltsgruppen R 1a, R 1b, R 1c, R 2, R 3 sowie St 1, St 2 und St 3 mit 60% des Fehlbetrags vom Überleitungsbetrag auf das Gehalt der Überleitungsstufe bemessen.
+(2) Abweichend von § 169c Abs. 7 GehG erhöht sich das Besoldungsdienstalter der übergeleiteten Richterinnen und Richter nach § 66 Abs. 12 sowie der übergeleiteten Staatsanwältinnen und Staatsanwälte nach § 190 Abs. 7 bereits mit 1. März 2015 um ein Jahr und sechs Monate. Wird eine übergeleitete Bedienstete oder ein übergeleiteter Bediensteter erst nach dem 11. Februar 2015 in eine solche Funktion ernannt, so erhöht sich ihr oder sein Besoldungsdienstalter bereits mit Wirksamwerden der Ernennung um ein Jahr und sechs Monate, wenn sie oder er die Überleitungsstufe noch nicht erreicht hat.
+(3) Richterinnen und Richtern der Gehaltsgruppen I bis III sowie Staatsanwältinnen und Staatsanwälten der Gehaltsgruppen I bis III gebührt die Leistungsstrukturzulage bis zur Vorrückung in die Überleitungsstufe weiterhin in derselben Höhe wie im Überleitungsmonat, wobei sie sich im selben Ausmaß erhöht wie der entsprechende Betrag in § 170 Abs. 1 bzw. § 200 Abs. 1.
 
 ## § 211b
 <!-- {"label":"§ 211b","id":"NOR40171965","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
