@@ -13,13 +13,16 @@ language_status: "official"
 # Radioaktive Abfälle-Verbringungsverordnung 2009
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40104253","since":"2009-02-19"} -->
+<!-- {"label":"§ 1","id":"NOR40168856","since":"2015-02-12","amended_by":"BGBl. II Nr. 22/2015"} -->
 
 **1. Teil**
 **Allgemeine Bestimmungen**
 **Ziele und Umsetzungshinweis**
 § 1. (1) Ziel dieser Verordnung ist die Schaffung eines Systems zur Überwachung und Kontrolle der grenzüberschreitenden Verbringungen radioaktiver Abfälle und abgebrannter Brennelemente, um einen angemessenen Schutz der Bevölkerung zu gewährleisten.
-(2) Durch diese Verordnung wird die Richtlinie 2006/117/EURATOM über die Überwachung und Kontrolle der Verbringungen radioaktiver Abfälle und abgebrannter Brennelemente, ABl. Nr. L 337 vom 05.12.2006 S. 21 sowie die Entscheidung der Kommission 2008/312/EURATOM, ABl. Nr. L 107 vom 17.04.2008 S. 32 in österreichisches Recht umgesetzt.
+(2) Durch diese Verordnung werden folgende unionsrechtliche Rechtsetzungsakte in österreichisches Recht umgesetzt:
+- 1. Richtlinie 2006/117/EURATOM über die Überwachung und Kontrolle der Verbringungen radioaktiver Abfälle und abgebrannter Brennelemente, ABl. Nr. L 337 vom 05.12.2006 S. 21,
+- 2. Entscheidung der Kommission 2008/312/EURATOM, ABl. Nr. L 107 vom 17.04.2008 S. 32,
+- 3. Richtlinie 2011/70/EURATOM über einen Gemeinschaftsrahmen für die verantwortungsvolle und sichere Entsorgung abgebrannter Brennelemente und radioaktiver Abfälle, ABl. Nr. L 199 vom 02.08.2011 S. 48.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40104254","since":"2009-02-19"} -->
@@ -77,6 +80,17 @@ language_status: "official"
 - 1. an einen Bestimmungsort südlich des 60. Grads südlicher Breite oder
 - 2. in einen Staat, der Unterzeichner des Partnerschaftsabkommens zwischen den Mitgliedern der Gruppe der Staaten in Afrika, im Karibischen Raum und im Pazifischen Ozean einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits (AKP-EG-Abkommen von Cotonou, ABl. 2000 Nr. L 317/3) und nicht EU-Mitgliedstaat ist, oder
 - 3. in ein Drittland, wenn das Drittland nach Ansicht der zuständigen österreichischen Behörde nicht über die administrativen, technischen und rechtlichen Voraussetzungen verfügt, um die radioaktiven Abfälle oder abgebrannten Brennelemente im Sinne des Gemeinsamen Übereinkommens über die Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle, BGBl. III Nr. 169/2001, sicher zu entsorgen. Bei der Bildung ihrer Ansicht hat die zuständige österreichische Behörde von anderen Mitgliedstaaten übermittelte relevante Informationen zu berücksichtigen.
+
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40168857","since":"2015-02-12","amended_by":"BGBl. II Nr. 22/2015"} -->
+
+**Besondere Bestimmungen für die Verbringung zur Endlagerung**
+§ 6a. (1) Wenn anzunehmen ist, dass in Österreich angefallene radioaktive Abfälle im Bestimmungsland endgelagert werden sollen, darf die zuständige österreichische Behörde eine Genehmigung nur erteilen, wenn ein Abkommen zwischen Österreich und dem Bestimmungsland besteht, nach dem eine Anlage zur Endlagerung im Bestimmungsland genutzt wird. Dieses Abkommen hat die Festlegungen der Empfehlung 2008/956/EURATOM über Kriterien für die Ausfuhr radioaktiver Abfälle und abgebrannter Brennelemente in Drittländer, ABl. Nr. L 338 vom 17.12.2008 S. 69, zu berücksichtigen.
+(2) Vor einer Verbringung gemäß Abs. 1 in ein Drittland hat sich die Behörde davon zu überzeugen, dass
+- 1. das Drittland ein Abkommen über die Entsorgung abgebrannter Brennelemente und radioaktiver Abfälle mit der Gemeinschaft geschlossen hat oder Vertragspartei des in § 6 Z 3 genannten Gemeinsamen Übereinkommens ist,
+- 2. das Drittland über Programme für die Entsorgung und Endlagerung radioaktiver Abfälle verfügt, deren Ziele ein hohes Sicherheitsniveau bedeuten und denjenigen des IIIa. Teils des StrSchG und der darauf beruhenden Verordnungen zumindest gleichwertig sind, und
+- 3. die Anlage zur Endlagerung im Drittland über eine Bewilligung zur Endlagerung der zu verbringenden radioaktiven Abfälle verfügt, diese vor der Verbringung in Betrieb ist und gemäß den Anforderungen des in Z 2 genannten Programmes für die Entsorgung und Endlagerung radioaktiver Abfälle dieses Bestimmungslands betrieben wird.
+(3) Vor einer Verbringung gemäß Abs. 1 in ein Drittland hat die Behörde die Europäische Kommission über den Inhalt des in Abs. 1 genannten Abkommens zu unterrichten.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40104259","since":"2009-02-19"} -->
