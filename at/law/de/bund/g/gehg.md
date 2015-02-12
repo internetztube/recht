@@ -635,22 +635,19 @@ Anm. 7: ab 1.4.2011: 105,34 €)
 <!-- {"label":"§ 20c","id":"NOR40206456","since":"2015-02-12","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Jubiläumszuwendung**
-§ 20c. (1) Dem Beamten kann aus Anlaß der Vollendung einer Dienstzeit von 25 und 40 Jahren für treue Dienste eine Jubiläumszuwendung gewährt werden. Die Jubiläumszuwendung beträgt bei einer Dienstzeit von 25 Jahren 200 vH und bei einer Dienstzeit von 40 Jahren 400 vH des Monatsbezuges, der der besoldungsrechtlichen Stellung des Beamten in dem Monat entspricht, in den das Dienstjubiläum fällt.
-(2) Zur Dienstzeit im Sinne des Abs. 1 zählen:
-- 1. die im bestehenden Dienstverhältnis zurückgelegte Zeit, soweit sie für die Vorrückung wirksam ist, einschließlich der als Richteramtsanwärter zurückgelegten Zeit,
-- 2. die im § 12 Abs. 2 und 2f angeführten Zeiten, soweit sie für die Ermittlung des Vorrückungsstichtages berücksichtigt wurden,
-- 3. (Anm.: aufgehoben durch BGBl. I Nr. 87/2002)
-- 4. die im Ausbildungs- oder Dienstverhältnis zu einer inländischen Gebietskörperschaft, einem inländischen Gemeindeverband oder einer gemäß § 12 Abs. 2f diesen Einrichtungen gleichzuhaltenden Einrichtung zurückgelegten Zeiten, die für die Vorrückung bloß deshalb nicht wirksam sind, weil sie vor der Vollendung des 18. Lebensjahres liegen oder durch die Anwendung der Überstellungsbestimmungen für die Vorrückung unwirksam geworden sind,
-- 5. Dienstzeiten als Universitäts(Hochschul)assistent, die gemäß § 49 in der bis zum Ablauf des 30. September 1988 geltenden Fassung für die Vorrückung nicht wirksam sind,
-- 6. die in einem Unternehmen zurückgelegte Zeit, wenn das Unternehmen vom Bund übernommen worden und der Bund gegenüber den Dienstnehmern in die Rechte des Dienstgebers eingetreten ist.
-(2a) Die in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft oder bei einer den angeführten Einrichtungen vergleichbaren Einrichtung nach § 12 Abs. 2f zurückgelegten Zeiten zählen jedoch nicht zur Dienstzeit im Sinne des Abs. 1, wenn sie bei dieser Gebietskörperschaft oder dieser vergleichbaren Einrichtung einen Anspruch auf eine vergleichbare Jubiläumszuwendung bewirkt haben oder für einen künftigen derartigen Anspruch zählen.
-(3) Die Jubiläumszuwendung im Ausmaß von 400 vH des Monatsbezuges kann auch gewährt werden, wenn die Beamtin oder der Beamte durch Tod aus dem Dienststand ausscheidet oder gemäß § 13 BDG 1979 oder gemäß § 99 RStDG in den Ruhestand übertritt oder gemäß § 15 oder § 15a (nicht jedoch in Verbindung mit den §§ 236b oder 236d) BDG 1979 oder gemäß § 87 Abs. 1 (nicht jedoch in Verbindung mit den §§ 166d oder § 166h) RStDG in den Ruhestand versetzt wird und beim Ausscheiden aus dem Dienststand eine Dienstzeit von mindestens 35 Jahren aufweist. In diesen Fällen ist der Jubiläumszuwendung der Monatsbezug, der der besoldungsrechtlichen Stellung im Zeitpunkt des Übertritts oder der Versetzung in den Ruhestand entspricht, zugrunde zu legen.
-(4) Hat der Beamte die Voraussetzung für die Gewährung einer Jubiläumszuwendung erfüllt und ist er gestorben, ehe die Jubiläumszuwendung ausgezahlt worden ist, so kann die Jubiläumszuwendung seinen versorgungsberechtigten Hinterbliebenen zur ungeteilten Hand ausgezahlt werden.
+§ 20c. (1) Der Beamtin oder dem Beamten kann aus Anlass der Vollendung eines Besoldungsdienstalters von 25 Jahren sowie von 40 Jahren für treue Dienste eine Jubiläumszuwendung gewährt werden. Zeiten im Dienstverhältnis zu einer Gebietskörperschaft oder zu einem Gemeindeverband nach § 12 Abs. 2 Z 1 oder im Dienstverhältnis zu einer Einrichtung nach § 12 Abs. 2 Z 2 sind in die Frist einzurechnen, wenn diese wegen eines Vorbildungsausgleichs vom Besoldungsdienstalter nicht umfasst sind. Diese Zeiten sowie das Besoldungsdienstalter sind aber für den Fristenlauf insoweit nicht zu berücksichtigen, als durch sie bei einem anderen Dienstgeber eine Zuwendung für ein Jubiläum für einen vergleichbaren Zeitraum bewirkt wurde.
+(2) Die Jubiläumszuwendung beträgt bei einem Besoldungsdienstalter von 25 Jahren das Doppelte, bei 40 Jahren das Vierfache des Monatsbezugs, welcher der besoldungsrechtlichen Stellung im Monat des Dienstjubiläums entspricht.
+(3) Die Jubiläumszuwendung im Ausmaß des vierfachen Monatsbezugs kann bereits ab einem Besoldungsdienstalter von 35 Jahren gewährt werden, wenn die Beamtin oder der Beamte
+- 1. durch Tod aus dem Dienststand ausscheidet,
+- 2. gemäß § 13 BDG 1979 oder gemäß § 99 RStDG in den Ruhestand übertritt oder
+- 3. gemäß § 15 oder § 15a (nicht jedoch in Verbindung mit den §§ 236b oder 236d) BDG 1979 oder gemäß § 87 Abs. 1 (nicht jedoch in Verbindung mit den §§ 166d oder § 166h) RStDG in den Ruhestand versetzt wird.
+In diesen Fällen ist der Jubiläumszuwendung der Monatsbezug, welcher der vollen besoldungsrechtlichen Stellung im Zeitpunkt des Ausscheidens aus dem Dienststand entspricht, zugrunde zu legen.
+(4) Hat die Beamtin oder der Beamte die Voraussetzung für die Gewährung einer Jubiläumszuwendung erfüllt und ist sie oder er gestorben, ehe die Jubiläumszuwendung ausgezahlt worden ist, so kann die Jubiläumszuwendung ihren oder seinen versorgungsberechtigten Hinterbliebenen zur ungeteilten Hand ausgezahlt werden.
 (5) Die Jubiläumszuwendung ist im Monat Jänner oder Juli auszuzahlen, der dem Monat
 - 1. der Vollendung des betreffenden Dienstjubiläums oder
-- 2. des Ausscheidens aus dem Dienststand gemäß Abs. 3
-als nächster folgt. Scheidet jedoch der Beamte aus dem Dienstverhältnis aus, wird ein allfälliger Anspruch auf Jubiläumszuwendung spätestens mit dem Ausscheiden des Beamten aus dem Dienstverhältnis fällig.
-(6) Wird das Dienstverhältnis durch den Tod des Beamten gelöst, so gebührt den Hinterbliebenen eine Zuwendung im Ausmaß von 150% des Gehaltes der Dienstklasse V, Gehaltsstufe 2, eines Beamten der Allgemeinen Verwaltung. Mehreren Hinterbliebenen gebührt die Zuwendung zur ungeteilten Hand.
+- 2. des Ausscheidens gemäß Abs. 3
+als nächster folgt. Scheidet jedoch die Beamtin oder der Beamte aus dem Dienstverhältnis aus, wird ein allfälliger Anspruch auf Jubiläumszuwendung spätestens mit dem Ausscheiden aus dem Dienstverhältnis fällig.
+(6) Wird das Dienstverhältnis der Beamtin oder des Beamten durch den Tod gelöst, so gebührt den Hinterbliebenen eine Zuwendung im Ausmaß von 1,5 Referenzbeträgen gemäß § 3 Abs. 4. Mehreren Hinterbliebenen gebührt die Zuwendung zur ungeteilten Hand.
 
 ## § 20d
 <!-- {"label":"§ 20d","id":"NOR40185643","since":"2011-07-27","amended_by":"BGBl. I Nr. 64/2016"} -->
@@ -1705,6 +1702,10 @@ in dem Ausmaß, das der Wochendienstzeit entspricht. Diese Verringerung der Verg
 - 2. in der Verwendungsgruppe PH 2 die Bestimmungen über das Gehalt der Verwendungsgruppe L 1,
 - 3. in der Verwendungsgruppe PH 3 die Bestimmungen über das Gehalt der Verwendungsgruppe L 2a 2.
 (2) § 10 Abs. 1 Z 1 und § 10 Abs. 3 sind mit der Maßgabe anzuwenden, dass an die Stelle des Kalenderjahres das Studienjahr tritt.
+(3) Bei der erstmaligen Ernennung in die Verwendungsgruppen PH 2 und PH 3 gelten Hochschullehrpersonen, die
+- 1. einen Bachelor of Education im Ausmaß von 180 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 – HG, BGBl. I Nr. 30/2006, erworben haben, oder
+- 2. ein Diplom einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Pädagogischen, Berufspädagogischen, Land- und forstwirtschaftlichen berufspädagogischen oder Religionspädagogischen Akademie gemäß Akademien-Studiengesetz 1999 – AStG, BGBl. I Nr. 94/1999, erworben haben,
+bei der Anwendung des § 12a Abs. 4 und 5 als Hochschullehrpersonen, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen.
 
 ## § 54b
 <!-- {"label":"§ 54b","id":"NOR40139618","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
