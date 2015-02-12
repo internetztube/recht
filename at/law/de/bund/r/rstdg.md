@@ -813,7 +813,7 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 (2) Für die Sprengelrichter dürfen keine eigenen Gerichtsabteilungen eröffnet werden.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40161094","since":"2014-03-01","amended_by":"BGBl. I Nr. 8/2014"} -->
+<!-- {"label":"§ 66","id":"NOR40179154","since":"2015-02-12","amended_by":"BGBl. I Nr. 164/2015"} -->
 
 **Gehalt des Richters**
 § 66. (1) Das Gehalt des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
@@ -899,7 +899,7 @@ Ein festes Gehalt gebührt:
 - 2. alle übrigen Richter 45,1 Euro.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40115613","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 69","id":"NOR40171957","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Personalverzeichnis**
 § 69. (1) Für die Richterinnen und Richter im Bereich einer Dienstbehörde erster Instanz ist ein Personalverzeichnis zu führen und den Richterinnen und Richtern, den Mitgliedern der Personalsenate sowie den ständig mit Personalangelegenheiten der Richter befassten Bediensteten möglichst in elektronischer Form zur Einsicht zur Verfügung zu stellen.
@@ -1911,7 +1911,7 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 § 166c. Im Zeitpunkt des In-Kraft-Tretens dieser Bestimmung aufrechte Sonderurlaube, welche nach § 74 für eine drei Monate übersteigende Dauer gewährt wurden, enden spätestens mit Ablauf des 31. August 2002. Danach wirksam werdende, nach § 74 für eine drei Monate übersteigende Dauer gewährte Sonderurlaube enden jedenfalls mit Ablauf der Dauer von drei Monaten.
 
 ## § 166d
-<!-- {"label":"§ 166d","id":"NOR40137683","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 166d","id":"NOR40168555","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
 
 **Übergangsbestimmungen zur Novelle BGBl. I Nr. 86/2001**
 **Versetzung in den Ruhestand von vor 1954 geborenen Richterinnen und Richtern mit langer beitragsgedeckter Gesamtdienstzeit**
@@ -1934,7 +1934,7 @@ als nachgekaufte Zeiten zur beitragsgedeckten Gesamtdienstzeit zählen.
 - 2. nach Abs. 3 Z 2 nachgekauften Zeiten 22,8% der dreißigfachen Mindestbeitragsgrundlage nach § 76a Abs. 3 ASVG
 und für jeden restlichen Tag ein Dreißigstel davon.
 Diese Beträge erhöhen sich für Richterinnen und Richter, die den Antrag auf Nachkauf nach dem vollendeten 55. bis zum 60. Lebensjahr stellen, um 122% und nach dem vollendeten 60. Lebensjahr um 134% (Risikozuschlag).
-(5) Auf Antrag der Richterin oder des Richters des Dienststandes ist für nach den jeweils anzuwendenden sozialversicherungsrechtlichen Bestimmungen erstattete Zeiten, die sich zeitlich mit beitragsfrei angerechneten Ruhegenussvordienstzeiten nach § 53 Abs. 2 lit. h oder i des Pensionsgesetzes 1965 decken, der seinerzeit empfangene Erstattungsbetrag als besonderer Pensionsbeitrag an den Bund zu leisten. Für Resttage ist ein Dreißigstel des auf einen Monat entfallenden Erstattungsbetrages zu entrichten. Der Erstattungsbetrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Monat der Auszahlung des Erstattungsbetrages an die Richterin oder den Richter bis zum Datum des Antrages auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages oder Erstattungsbetrages erhöht hat. Der Nachweis über die Anzahl der entfertigten Monate ist von der Richterin oder vom Richter zu erbringen und der Monat der Auszahlung des Erstattungsbetrages von ihr oder ihm glaubhaft zu machen. Als beitragsgedeckt werden dabei jene entfertigten Zeiten berücksichtigt, die als Ruhegenussvordienstzeit anzurechnen gewesen wären.
+(5) Auf Antrag der Richterin oder des Richters des Dienststandes ist für nach den jeweils anzuwendenden sozialversicherungsrechtlichen Bestimmungen erstattete Zeiten, die sich zeitlich mit beitragsfrei angerechneten Ruhegenussvordienstzeiten nach § 53 Abs. 2 lit. h oder i des Pensionsgesetzes 1965 decken, der seinerzeit empfangene Erstattungsbetrag als besonderer Pensionsbeitrag an den Bund zu leisten. Für Resttage ist ein Dreißigstel des auf einen Monat entfallenden Erstattungsbetrages zu entrichten. Der Erstattungsbetrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich der Referenzbetrag gemäß § 3 Abs. 4 GehG seit dem Monat der Auszahlung des Erstattungsbetrages an die Richterin oder den Richter bis zum Datum des Antrages auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages oder Erstattungsbetrages erhöht hat. Der Nachweis über die Anzahl der entfertigten Monate ist von der Richterin oder vom Richter zu erbringen und der Monat der Auszahlung des Erstattungsbetrages von ihr oder ihm glaubhaft zu machen. Als beitragsgedeckt werden dabei jene entfertigten Zeiten berücksichtigt, die als Ruhegenussvordienstzeit anzurechnen gewesen wären.
 (6) Richterinnen und Richter des Dienststandes können eine bescheidmäßige Feststellung ihrer beitragsgedeckten Gesamtdienstzeit zu dem dem Einlangen des Antrags folgenden Monatsletzten beantragen. Dieses Antragsrecht wird mit Rechtskraft der Feststellung konsumiert.
 (7) Für den Nachkauf von Schul- und Studienzeiten gemäß § 236b Abs. 3 bis 5a BDG 1979 in der vor der Kundmachung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, geltenden Fassung entrichtete besondere Pensionsbeiträge sind der Richterin oder dem Richter auf Antrag im beantragten Ausmaß rückzuerstatten. Die zu erstattenden besonderen Pensionsbeiträge sind jeweils mit dem dem Zeitpunkt ihrer tatsächlichen Zahlung entsprechenden Aufwertungsfaktor nach den §§ 108 Abs. 4 und 108c ASVG aufzuwerten.
 (8) Bei vor dem 1. Jänner 1954 geborenen Richterinnen und Richtern ist in einem Bescheid nach § 83 Abs. 1 auf das Ausmaß der zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand vorliegenden beitragsgedeckten Gesamtdienstzeit hinzuweisen.
@@ -2009,7 +2009,7 @@ Das in der Tabelle angeführte Mindestalter ist das gesetzliche Pensionsalter de
 § 166g. § 75a Abs. 2 Z 2 lit. e gilt nur für am 1. Jänner 2005 noch nicht beendete und nach dem 31. Dezember 2004 neu angetretene Karenzurlaube.
 
 ## § 166h
-<!-- {"label":"§ 166h","id":"NOR40134114","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 166h","id":"NOR40168556","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
 
 **Versetzung in den Ruhestand von nach 1953 geborenen Richterinnen und Richtern mit langer beitragsgedeckter Gesamtdienstzeit**
 § 166h. (1) § 87 ist – auch nach seinem Außerkrafttreten – auf nach dem 31. Dezember 1953 geborene Richterinnen und Richter weiterhin mit der Maßgabe anzuwenden, dass eine Versetzung in den Ruhestand durch Erklärung frühestens mit Ablauf des Monats erfolgen kann, in dem die Richterin oder der Richter ihr oder sein 62. Lebensjahr vollendet, wenn sie oder er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine beitragsgedeckte Gesamtdienstzeit von 42 Jahren aufweist.
@@ -2021,7 +2021,7 @@ Das in der Tabelle angeführte Mindestalter ist das gesetzliche Pensionsalter de
 - 5. Zeiten mit Anspruch auf Wochengeld (§ 227 Abs. 1 Z 3 ASVG) sowie
 - 6. nach Abs. 3 oder nach § 104 Abs. 1 in der am 30. Dezember 2010 geltenden Fassung des Pensionsgesetzes 1965 nachgekaufte Zeiten (ausgenommen Schul- und Studienzeiten sowie Zeiten vor der Vollendung des 18. Lebensjahres).
 Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
-(3) Auf Antrag der Richterin oder des Richters des Dienststandes ist für nach den jeweils anzuwendenden sozialversicherungsrechtlichen Bestimmungen erstattete Zeiten, die sich zeitlich mit beitragsfrei angerechneten Ruhegenussvordienstzeiten nach § 53 Abs. 2 lit. h oder i des Pensionsgesetzes 1965 decken, der seinerzeit empfangene Erstattungsbetrag als besonderer Pensionsbeitrag an den Bund zu leisten. Für Resttage ist ein Dreißigstel des auf einen Monat entfallenden Erstattungsbetrages zu entrichten. Der Erstattungsbetrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Monat der Auszahlung des Erstattungsbetrages an die Richterin oder den Richter bis zum Datum des Antrages auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages oder Erstattungsbetrages erhöht hat. Der Nachweis über die Anzahl der entfertigten Monate ist von der Richterin oder vom Richter zu erbringen und der Monat der Auszahlung des Erstattungsbetrages von ihr oder ihm glaubhaft zu machen. Als beitragsgedeckt werden dabei jene entfertigten Zeiten berücksichtigt, die als Ruhegenussvordienstzeit anzurechnen gewesen wären.
+(3) Auf Antrag der Richterin oder des Richters des Dienststandes ist für nach den jeweils anzuwendenden sozialversicherungsrechtlichen Bestimmungen erstattete Zeiten, die sich zeitlich mit beitragsfrei angerechneten Ruhegenussvordienstzeiten nach § 53 Abs. 2 lit. h oder i des Pensionsgesetzes 1965 decken, der seinerzeit empfangene Erstattungsbetrag als besonderer Pensionsbeitrag an den Bund zu leisten. Für Resttage ist ein Dreißigstel des auf einen Monat entfallenden Erstattungsbetrages zu entrichten. Der Erstattungsbetrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich der Referenzbetrag gemäß § 3 Abs. 4 GehG seit dem Monat der Auszahlung des Erstattungsbetrages an die Richterin oder den Richter bis zum Datum des Antrages auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages oder Erstattungsbetrages erhöht hat. Der Nachweis über die Anzahl der entfertigten Monate ist von der Richterin oder vom Richter zu erbringen und der Monat der Auszahlung des Erstattungsbetrages von ihr oder ihm glaubhaft zu machen. Als beitragsgedeckt werden dabei jene entfertigten Zeiten berücksichtigt, die als Ruhegenussvordienstzeit anzurechnen gewesen wären.
 (4) Richterinnen und Richter des Dienststandes können eine bescheidmäßige Feststellung ihrer beitragsgedeckten Gesamtdienstzeit zu dem dem Einlangen des Antrags folgenden Monatsletzten beantragen. Dieses Antragsrecht wird mit Rechtskraft der Feststellung konsumiert.
 (5) Von Richterinnen und Richtern des Geburtsjahrganges 1954 für den Nachkauf von Schul- und Studienzeiten gemäß § 166d Abs. 3 bis 5a in der vor der Kundmachung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, geltenden Fassung entrichtete besondere Pensionsbeiträge sind der Richterin oder dem Richter rückzuerstatten. Die zu erstattenden besonderen Pensionsbeiträge sind jeweils mit dem dem Zeitpunkt ihrer tatsächlichen Zahlung entsprechenden Aufwertungsfaktor nach den §§ 108 Abs. 4 und 108c ASVG aufzuwerten.
 
@@ -2058,7 +2058,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 (4) Eine Ernennung auf eine Planstelle der Gehaltsgruppen I bis III mit einem nach dem 31. Jänner 1999 gelegenen Wirksamkeitstermin ist nur mehr für jene Personen zulässig, die am 31. Jänner 1999 auf eine Planstelle dieser Gehaltsgruppen ernannt sind.
 
 ## § 168
-<!-- {"label":"§ 168","id":"NOR40161097","since":"2014-03-01","amended_by":"BGBl. I Nr. 8/2014"} -->
+<!-- {"label":"§ 168","id":"NOR40168557","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
 
 **Planstellen und ihre Zuordnung zu den Gehaltsgruppen I bis III**
 § 168. (1) Für die in den Gehaltsgruppen I bis III ernannten Richter sind folgende Planstellen vorgesehen:
@@ -2079,24 +2079,25 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 | in der | in der Gehaltsgruppe |
 | Gehalts- | I | II | III |
 | stufe | Euro |
-| 1 | 2 489,9 | -- | -- |
-| 2 | 2 744,7 | -- | -- |
-| 3 | 3 000,2 | -- | -- |
-| 4 | 3 255,9 | -- | -- |
-| 5 | 3 513,5 | -- | -- |
-| 6 | 3 771,1 | -- | -- |
-| 7 | 4 028,5 | -- | -- |
-| 8 | 4 197,5 | 4 413,5 | -- |
-| 9 | 4 442,0 | 4 670,7 | 4 730,9 |
-| 10 | 4 686,9 | 4 928,2 | 4 988,4 |
-| 11 | 4 932,2 | 5 185,6 | 5 503,5 |
-| 12 | 5 176,8 | 5 443,4 | 6 275,7 |
-| 13 | 5 421,6 | 5 700,3 | 6 533,1 |
-| 14 | 5 678,9 | 6 215,3 | 6 790,7 |
-| 15 | 5 936,4 | 6 729,9 | 7 048,1 |
-| 16 | 6 194,0 | 6 987,7 | 7 305,6 |
-(3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit; die Gehaltsstufe 2 fällt nach einer gemäß § 8 Abs. 2 des Gehaltsgesetzes 1956 gerundeten Dienstzeit von neun Jahren an. Für die weiteren Vorrückungen ist § 8 Abs. 1 und 2 des Gehaltsgesetzes 1956 anzuwenden.
-(4) Der Richter der Gehaltsgruppe I erreicht die Gehaltsstufe 8 nur dann, wenn er mindestens eine seinem Dienstalter entsprechende Durchschnittsleistung erbringt.
+| 1 | 2 490 | -- | -- |
+| 2 | 2 554 | -- | -- |
+| 3 | 2 809 | -- | -- |
+| 4 | 3 064 | -- | -- |
+| 5 | 3 320 | -- | -- |
+| 6 | 3 578 | -- | -- |
+| 7 | 3 835 | -- | -- |
+| 8 | 4 071 | 4 414 | -- |
+| 9 | 4 259 | 4 478 | 4 731 |
+| 10 | 4 503 | 4 735 | 4 795 |
+| 11 | 4 748 | 4 993 | 5 117 |
+| 12 | 4 993 | 5 250 | 5 697 |
+| 13 | 5 238 | 5 508 | 6 340 |
+| 14 | 5 486 | 5 829 | 6 598 |
+| 15 | 5 743 | 6 344 | 6 855 |
+| 16 | 6 001 | 6 794 | 7 112 |
+| 17 | 6 194 | 6 988 | 7 306 |
+(3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach dem für die Vorrückung in höhere Bezüge maßgebenden Besoldungsdienstalter.
+(4) Die Richterin oder der Richter der Gehaltsgruppe I erreicht die Gehaltsstufe 8 nur dann, wenn sie oder er mindestens eine ihrem oder seinem Dienstalter entsprechende Durchschnittsleistung erbringt.
 (5) Durch die Ernennung eines Richters zum Richter einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs. 6 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
 (6) Abweichend vom Abs. 5 gebührt dem Richter, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe. Eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt in der Gehaltsgruppe II nach Maßgabe der gemäß Abs. 3 für die Vorrückung ermittelten Dienstzeit, in der Gehaltsgruppe III nach Maßgabe des § 8 Abs. 2 des Gehaltsgesetzes 1956 zwei Jahre nach der Ernennung. Bei späterer Ernennung auf eine Planstelle der Gehaltsgruppe I oder II gebühren die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs. 3 ergeben.
 (7) Dem Präsidenten eines Gerichtshofes erster Instanz gebührt bis einschließlich der Gehaltsstufe 13 eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und der Gehaltsstufe 13 der Gehaltsgruppe II. Befindet er sich in einer höheren Gehaltsstufe als der Gehaltsstufe 13, so gebührt ihm diese Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem jeweiligen Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe II.
@@ -2110,7 +2111,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 (2) Einem Richter, der dem im Abs. 1 umschriebenen Personenkreis angehört, gebührt nach zwei tatsächlich oder bei einem Richter mit festem Gehalt fiktiv in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 361,5 €.
 
 ## § 169
-<!-- {"label":"§ 169","id":"NOR40031358","since":"2001-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 169","id":"NOR40168558","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
 
 **Dienstzulage der Richter der Gehaltsgruppen I bis III**
 § 169. (1) Den Richtern der Gehaltsgruppen I bis III gebührt eine ruhegenußfähige Dienstzulage, mit der alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten werden. Ausgenommen sind bei Richtern der für Strafsachen zuständigen Gerichtshöfe erster Instanz Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft. 45,36% dieser Dienstzulage gelten als Abgeltung für zeitliche Mehrleistungen.
@@ -2125,8 +2126,8 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 | 4. | a) Präsident des Landesgerichtes für Zivilrechtssachen Wien, |
 | b) Präsident des Landesgerichtes für Strafsachen Wien, |
 | c) Richter der Gehaltsgruppe III ab der Gehaltsstufe 13 | 59,38. |
-(3) Den Richtern der Gehaltsgruppe III gebührt zur Dienstzulage gemäß Abs. 2 ein Zuschlag von 10,07 vH des Gehaltes eines Richters der Gehaltsstufe 13 der Gehaltsgruppe III.
-(4) Richtern, die auf eine Planstelle eines Gerichtshofes erster Instanz ernannt sind und dort verwendet werden oder zur Dienstleistung zu einer anderen Justizbehörde in den Ländern zugeteilt sind, gebührt - beginnend mit der Gehaltsstufe 13 der Gehaltsgruppe I - ein Zuschlag zur ihrer Dienstzulage im Ausmaß von 8,58 vH des Gehaltes eines Richters der Gehaltsstufe 1 der Gehaltsgruppe I.
+(3) Den Richtern der Gehaltsgruppe III gebührt zur Dienstzulage gemäß Abs. 2 ein Zuschlag von 10,38 vH des Gehaltes eines Richters der Gehaltsstufe 13 der Gehaltsgruppe III.
+(4) Richtern, die auf eine Planstelle eines Gerichtshofes erster Instanz ernannt sind und dort verwendet werden oder zur Dienstleistung zu einer anderen Justizbehörde in den Ländern zugeteilt sind, gebührt – beginnend mit der Gehaltsstufe 13 der Gehaltsgruppe I – ein Zuschlag zur ihrer Dienstzulage im Ausmaß von 8,58 vH des Gehaltes eines Richters der Gehaltsstufe 1 der Gehaltsgruppe I.
 (5) Folgenden Richtern gebührt ein Zuschlag zur Dienstzulage gemäß Abs. 2 in Hundertsätzen des Gehaltes eines Richters der Gehaltsstufe 1 der Gehaltsgruppe I:
 | Hundertsatz |
 | 1. | Vorsteher eines Bezirksgerichtes, bei dem zumindest eine ganze Richterplanstelle und 0,6 Richterplanstellenanteile systemisiert sind | 6,00 |
@@ -2138,13 +2139,16 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 | b) Präsidenten eines Gerichtshofes erster Instanz | 14,12. |
 
 ## § 169a
-<!-- {"label":"§ 169a","id":"NOR40161099","since":"2014-03-01","amended_by":"BGBl. I Nr. 8/2014"} -->
+<!-- {"label":"§ 169a","id":"NOR40168559","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
 
-**Dienstalterszulage der Richter der Gehaltsgruppen I bis III**
-§ 169a. Den Richtern der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenußfähige Dienstalterszulage von 397,4 €. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 5 bis 8 sind auf diesen Zeitraum anzuwenden.
+**Dienstalterszulage der Richterinnen und Richter der Gehaltsgruppen I bis III**
+§ 169a. Der Richterin oder dem Richter der Gehaltsgruppe I, II oder III gebührt nach zwei Jahren, die sie oder er in der jeweils höchsten Gehaltsstufe verbracht hat, eine ruhegenussfähige Dienstalterszulage („kleine Daz“). Die Dienstalterszulage erhöht sich nach vier in der jeweils höchsten Gehaltsstufe verbrachten Jahren („große Daz“). Die §§ 8 und 10 sind auf diese Zeiten anzuwenden. Die Dienstalterszulage beträgt:
+| Euro |
+| kleine Daz | 99 |
+| große Daz | 397 |
 
 ## § 170
-<!-- {"label":"§ 170","id":"NOR40161100","since":"2014-03-01","amended_by":"BGBl. I Nr. 8/2014"} -->
+<!-- {"label":"§ 170","id":"NOR40179162","since":"2015-02-12","amended_by":"BGBl. I Nr. 164/2015"} -->
 
 **Leistungsstrukturzulage für bestimmte Richter der Gehaltsgruppen I und II**
 § 170. (1) Eine Leistungsstrukturzulage gebührt in folgendem Ausmaß:
@@ -2352,7 +2356,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 § 189. Die Bewerbungsgesuche und deren Auswertung sind vertraulich zu behandeln. Über sie ist gegen jedermann, dem gegenüber keine Verpflichtung zu einer amtlichen Mitteilung besteht, Stillschweigen zu beobachten. Nicht untersagt ist jedoch die Bekanntgabe der Namen und einer Reihung der Bewerber.
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR40161101","since":"2014-03-01","amended_by":"BGBl. I Nr. 8/2014"} -->
+<!-- {"label":"§ 190","id":"NOR40179164","since":"2015-02-12","amended_by":"BGBl. I Nr. 164/2015"} -->
 
 **Gehalt des Staatsanwaltes**
 § 190. (1) Das Gehalt des Staatsanwaltes wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
@@ -2445,7 +2449,7 @@ Ein festes Gehalt gebührt dem Leiter der Generalprokuratur im Ausmaß von 11 25
 (4) Eine Ernennung auf eine Planstelle der Gehaltsgruppen I bis III mit einem nach dem 31. Jänner 1999 gelegenen Wirksamkeitstermin ist nur mehr für jene Personen zulässig, die am 31. Jänner 1999 auf eine Planstelle dieser Gehaltsgruppen ernannt sind.
 
 ## § 197
-<!-- {"label":"§ 197","id":"NOR40161103","since":"2014-03-01","amended_by":"BGBl. I Nr. 8/2014"} -->
+<!-- {"label":"§ 197","id":"NOR40168562","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
 
 **Planstellen für Staatsanwälte der Gehaltsgruppen I bis III**
 § 197. (1) Für die in den Gehaltsgruppen I bis III ernannten Staatsanwälte sind folgende Planstellen vorgesehen:
@@ -2468,37 +2472,41 @@ Es beträgt:
 | in der | in der Gehaltsgruppe |
 | Gehalts- | I | II | III |
 | stufe | Euro |
-| 1 | 2 489,9 | -- | -- |
-| 2 | 2 744,7 | -- | -- |
-| 3 | 3 000,2 | -- | -- |
-| 4 | 3 255,9 | -- | -- |
-| 5 | 3 513,5 | -- | -- |
-| 6 | 3 771,1 | -- | -- |
-| 7 | 4 028,5 | -- | -- |
-| 8 | 4 197,5 | 4 413,5 | -- |
-| 9 | 4 442,0 | 4 670,7 | 4 730,9 |
-| 10 | 4 686,9 | 4 928,2 | 4 988,4 |
-| 11 | 4 932,2 | 5 185,6 | 5 503,5 |
-| 12 | 5 176,8 | 5 443,4 | 6 275,7 |
-| 13 | 5 421,6 | 5 700,3 | 6 533,1 |
-| 14 | 5 678,9 | 6 215,3 | 6 790,7 |
-| 15 | 5 936,4 | 6 729,9 | 7 048,1 |
-| 16 | 6 194,0 | 6 987,7 | 7 305,6 |
-(3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit; die Gehaltsstufe 2 fällt nach einer gemäß § 8 Abs. 2 GehG gerundeten Dienstzeit von neun Jahren an. Für die weiteren Vorrückungen ist § 8 Abs. 1 und 2 GehG anzuwenden.
+| 1 | 2 490 | -- | -- |
+| 2 | 2 554 | -- | -- |
+| 3 | 2 809 | -- | -- |
+| 4 | 3 064 | -- | -- |
+| 5 | 3 320 | -- | -- |
+| 6 | 3 578 | -- | -- |
+| 7 | 3 835 | -- | -- |
+| 8 | 4 071 | 4 414 | -- |
+| 9 | 4 259 | 4 478 | 4 731 |
+| 10 | 4 503 | 4 735 | 4 795 |
+| 11 | 4 748 | 4 993 | 5 117 |
+| 12 | 4 993 | 5 250 | 5 697 |
+| 13 | 5 238 | 5 508 | 6 340 |
+| 14 | 5 486 | 5 829 | 6 598 |
+| 15 | 5 743 | 6 344 | 6 855 |
+| 16 | 6 001 | 6 794 | 7 112 |
+| 17 | 6 194 | 6 988 | 7 306 |
+(3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach dem für die Vorrückung in höhere Bezüge maßgebenden Besoldungsdienstalter.
 (4) Durch die Ernennung eines Staatsanwalts zum Staatsanwalt einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs. 5 oder 6 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
 (5) Abweichend vom Abs. 4 gebührt dem Staatsanwalt, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe. Eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt in der Gehaltsgruppe II nach Maßgabe der gemäß Abs. 3 für die Vorrückung ermittelten Dienstzeit, in der Gehaltsgruppe III nach Maßgabe des § 8 Abs. 2 GehG zwei Jahre nach der Ernennung. Bei späterer Ernennung auf eine Planstelle der Gehaltsgruppe I oder II gebühren die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs. 3 ergeben.
-(6) Dem Leiter der Oberstaatsanwaltschaft, dem Ersten Stellvertreter des Leiters der Oberstaatsanwaltschaft und dem Leiter der Staatsanwaltschaft gebührt zumindest das Gehalt der Gehaltsstufe 13. Die Vorrückung in die Gehaltsstufe 14 erfolgt nach Maßgabe des Abs. 3. Bei einer Ernennung auf eine nicht in diesem Absatz genannte Staatsanwaltsplanstelle gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs. 3 ergeben.
+(6) Der Leiterin oder dem Leiter der Oberstaatsanwaltschaft, der Ersten Stellvertreterin oder dem Ersten Stellvertreter der Leiterin oder des Leiters der Oberstaatsanwaltschaft und der Leiterin oder dem Leiter der Staatsanwaltschaft gebührt zumindest jenes Gehalt des um 3,05% erhöhten Gehalts der Gehaltsstufe 13. Die Vorrückung in die Gehaltsstufe 14 erfolgt nach Maßgabe des Abs. 3. Bei einer Ernennung auf eine nicht in diesem Absatz genannte Staatsanwaltsplanstelle gebühren ihr oder ihm die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs. 3 ergeben.
 (7) Dem Leiter der Staatsanwaltschaft gebührt eine ruhegenussfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe II.
 (8) Dem Leiter der Oberstaatsanwaltschaft gebührt eine ruhegenussfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe III.
 
 ## § 198
-<!-- {"label":"§ 198","id":"NOR40161104","since":"2014-03-01","amended_by":"BGBl. I Nr. 8/2014"} -->
+<!-- {"label":"§ 198","id":"NOR40168563","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
 
-**Dienstalterszulage der Staatsanwälte der Gehaltsgruppen I bis III**
-§ 198. Den Staatsanwälten der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenussfähige Dienstalterszulage von 397,4 €. Die §§ 8 und 10 GehG sind sinngemäß anzuwenden.
+**Dienstalterszulage der Staatsanwältinnen und Staatsanwälte der Gehaltsgruppen I bis III**
+§ 198. Der Staatsanwältin oder dem Staatsanwalt der Gehaltsgruppe I, II oder III gebührt nach zwei Jahren, die sie oder er in der jeweils höchsten Gehaltsstufe verbracht hat, eine ruhegenussfähige Dienstalterszulage („kleine Daz“). Die Dienstalterszulage erhöht sich nach vier in der jeweils höchsten Gehaltsstufe verbrachten Jahren („große Daz“). Die §§ 8 und 10 sind auf diese Zeiten anzuwenden. Die Dienstalterszulage beträgt:
+| Euro |
+| kleine Daz | 99 |
+| große Daz | 397 |
 
 ## § 199
-<!-- {"label":"§ 199","id":"NOR40093770","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 199","id":"NOR40168564","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
 
 **Dienstzulage der Staatsanwälte der Gehaltsgruppen I bis III**
 § 199. (1) Den Staatsanwälten der Gehaltsgruppen I bis III gebührt eine ruhegenussfähige Dienstzulage, mit der alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten werden. Ausgenommen sind bei Staatsanwälten der Gehaltsgruppe I Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft. 45,36% dieser Dienstzulage gelten als Abgeltung für zeitliche Mehrleistungen.
@@ -2509,8 +2517,8 @@ Es beträgt:
 | 3. a) Leiter einer Staatsanwaltschaft am Sitz eines Oberlandesgerichtes mit Ausnahme des Leiters der Staatsanwaltschaft Wien, b) Leiter der Staatsanwaltschaft Klagenfurt, c) Leiter der Staatsanwaltschaft Salzburg, d) Erste Stellvertreter des Leiters einer Oberstaatsanwaltschaft | 49,97 |
 | 4. a) Leiter der Staatsanwaltschaft Wien, b) Leiter einer Oberstaatsanwaltschaft, c) Stellvertreter des Leiters der Generalprokuratur | 59,38 |
 | 5. Erste Stellvertreter des Leiters der Generalprokuratur | 68,71 |
-(3) Staatsanwälten der Gehaltsgruppe I, die bei einer Justizbehörde in den Ländern verwendet werden, gebührt - beginnend mit der Gehaltsstufe 13 der Gehaltsgruppe I - ein Zuschlag zu ihrer Dienstzulage im Ausmaß von 8,58 v. H. des Gehaltes eines Staatsanwaltes der Gehaltsstufe 1 der Gehaltsgruppe I.
-(4) Staatsanwälten der Gehaltsgruppe III gebührt zu ihrer Dienstzulage ein Zuschlag im Ausmaß von 10,07 vH des Gehaltes eines Staatsanwaltes der Gehaltsstufe 13 der Gehaltsgruppe III.
+(3) Staatsanwälten der Gehaltsgruppe I, die bei einer Justizbehörde in den Ländern verwendet werden, gebührt – beginnend mit der Gehaltsstufe 13 der Gehaltsgruppe I – ein Zuschlag zu ihrer Dienstzulage im Ausmaß von 8,58 v. H. des Gehaltes eines Staatsanwaltes der Gehaltsstufe 1 der Gehaltsgruppe I.
+(4) Staatsanwälten der Gehaltsgruppe III gebührt zu ihrer Dienstzulage ein Zuschlag im Ausmaß von 10,38 vH des Gehaltes eines Staatsanwaltes der Gehaltsstufe 13 der Gehaltsgruppe III.
 (5) Folgenden Staatsanwälten gebührt ein Zuschlag zur Dienstzulage gemäß Abs. 2 in Hundertsätzen des Gehaltes eines Staatsanwaltes der Gehaltsstufe 1 der Gehaltsgruppe I:
 | Hundertsatz |
 | 1. Leiter einer staatsanwaltschaftlichen Gruppe (Gruppenleiter) | 8,70 |
@@ -2635,21 +2643,22 @@ Es beträgt:
 - 5. Disziplinargerichte im Sinne des § 111 sind das Bundesverwaltungsgericht für die Richterinnen und Richter des Bundesfinanzgerichtes und das Bundesfinanzgericht für die Richterinnen und Richter des Bundesverwaltungsgerichtes. Diese verhandeln und entscheiden in einem Disziplinarsenat (§ 112), der von der Vollversammlung der Richterinnen und Richter aus ihrer Mitte gewählt wird. Die Disziplinaranwältin oder der Disziplinaranwalt im Sinne des § 118 Abs. 1 für die Richterinnen und Richter des Bundesverwaltungsgerichtes ist aus dem Kreis dieser Richterinnen und Richter im Rahmen der Justizverwaltung von der Präsidentin oder dem Präsidenten des Bundesverwaltungsgerichtes zu bestellen. Die Disziplinaranwältin oder der Disziplinaranwalt im Sinne des § 118 Abs. 1 für die Richterinnen und Richter des Bundesfinanzgerichtes ist aus dem Kreis dieser Richterinnen und Richter im Rahmen der Justizverwaltung von der Präsidentin oder dem Präsidenten des Bundesfinanzgerichtes zu bestellen.
 
 ## § 210
-<!-- {"label":"§ 210","id":"NOR40161106","since":"2014-03-01","amended_by":"BGBl. I Nr. 8/2014"} -->
+<!-- {"label":"§ 210","id":"NOR40168566","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
 
 **Gehalt**
 § 210. (1) Abweichend von § 66 Abs. 1 beträgt das Gehalt der Richterin oder des Richters des Bundesverwaltungsgerichts und des Bundesfinanzgerichts:
 | in der Gehalts-stufe | in der Verwendungs-gruppe |
 | R 1c |
 | Euro |
-| 1 | 3 600,2 |
-| 2 | 4 127,4 |
-| 3 | 4 607,0 |
-| 4 | 5 324,1 |
-| 5 | 5 933,5 |
-| 6 | 6 486,5 |
-| 7 | 6 882,0 |
-| 8 | 7 184,2 |
+| 1 | 3 600 |
+| 2 | 3 930 |
+| 3 | 4 427 |
+| 4 | 5 055 |
+| 5 | 5 705 |
+| 6 | 6 279 |
+| 7 | 6 734 |
+| 8 | 7 071 |
+| 9 | 7 184 |
 (2) Abweichend von den §§ 66 und 68 gebührt der Präsidentin oder dem Präsidenten des Bundesverwaltungsgerichts und des Bundesfinanzgerichts ein festes Gehalt im Ausmaß von 10 003,5 Euro.
 (3) Abweichend von § 68 gebührt der Vizepräsidentin oder dem Vizepräsidenten des Bundesverwaltungsgerichts und des Bundesfinanzgerichts eine ruhegenussfähige Dienstzulage in Höhe von 834,2 Euro.
 (4) Für die Leitung der Controllingstelle des Bundesverwaltungsgerichts gebührt der Richterin oder dem Richter eine ruhegenussfähige Dienstzulage in Höhe von 581,9 Euro.
@@ -2664,7 +2673,7 @@ Es beträgt:
 (4) Die Richterin oder der Richter hat ihrer oder seiner Dienststelle ihren oder seinen jeweiligen Wohnsitz bekannt zu geben. Falls sich die Richterin oder der Richter länger als drei Tage außerhalb ihres oder seines Wohnsitzes aufhält, hat sie oder er ihrer oder seiner Dienststelle nach Möglichkeit die Anschrift bekannt zu geben, unter der ihr oder ihm eine amtliche Verständigung zukommen kann.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40161107","since":"2014-02-18","amended_by":"BGBl. I Nr. 8/2014"} -->
+<!-- {"label":"§ 212","id":"NOR40171966","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **6. Teil**
 **Inkrafttreten und Vollziehung**
@@ -2819,14 +2828,14 @@ anzuwenden und
 - 2. § 66 Abs. 1, § 67, § 68, § 168 Abs. 2, § 168a Abs. 2, § 169a, § 170 Abs. 1, § 190 Abs. 1. § 192, § 197 Abs. 2, § 198, § 200 Abs. 1 und § 210 mit 1. März 2014.
 
 ## § 212a
-<!-- {"label":"§ 212a","id":"NOR40161108","since":"2014-01-01","amended_by":"BGBl. I Nr. 8/2014"} -->
+<!-- {"label":"§ 212a","id":"NOR40168568","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
 
 **Übergangsbestimmungen**
 § 212a. (1) Einer Richterin oder einem Richter des Bundesverwaltungsgerichts oder des Bundesfinanzgerichts, die oder der mit Wirksamkeit vom 1. Jänner 2014 ernannt wird, gebührt eine ruhegenussfähige Ergänzungszulage im Ausmaß der jeweiligen Differenz des Bezuges als Richterin oder Richter des Bundesverwaltungsgerichts und des Bundesfinanzgerichts und dem Bezug, den sie oder er als Beamtin oder Beamter in der Verwendungsgruppe A 1, Funktionsgruppe 5 oder höher, erhielte. Die Ergänzungszulage gebührt erstmals in demjenigen Monat, in dem die Summe der rechnerischen Verluste aus den niedrigeren Bezügen als Richterin oder Richter des Bundesverwaltungsgerichts oder des Bundesfinanzgerichts die Summe der Gewinne aus den höheren Richterbezügen gegenüber der Verwendungsgruppe A 1, in der jeweiligen Funktionsgruppe, übersteigt. Für ehemalige Beamtinnen und Beamte der Funktionsgruppen 7 bis 9, Verwendungsgruppe A 1 endet die Ergänzungszulage nach dem Zeitraum der ursprünglichen Ernennung gemäß § 141 BDG 1979 oder einer vergleichbaren Bestimmung.
 (2) Einem Mitglied des unabhängigen Bundesasylsenates, das mit Wirksamkeit vom 1. Juli 2008 zur Richterin oder zum Richter des Asylgerichtshofs ernannt wurde und sich zu diesem Zeitpunkt zumindest in der Gehaltsstufe 14 der Verwendungsgruppe A 1 befand, gebührt eine ruhegenussfähige Ergänzungszulage im Ausmaß der jeweiligen Differenz des Bezuges als Richterin oder Richter des Asylgerichtshofs und dem Bezug, den das Mitglied als Beamtin oder Beamter in der Verwendungsgruppe A 1, Funktionsgruppe 5, erhalten hätte. Die Ergänzungszulage gebührt erstmals in demjenigen Monat, in dem die Summe der rechnerischen Verluste aus den niedrigeren Bezügen als Richterin oder Richter des Asylgerichtshofs die Summe der Gewinne aus den höheren Richterbezügen gegenüber der Verwendungsgruppe A 1, Funktionsgruppe 5, übersteigt.
 (3) Auf Richterinnen und Richter, die sich am 31. Dezember 2012 im zeitlichen Ruhestand gemäß § 83 in der an diesem Tag geltenden Fassung befinden, sind die Regelungen über den zeitlichen Ruhestand weiter anzuwenden.
 (4) Abweichend von Abs. 1 ist auf die am 1. Juli 2008 zu Richterinnen und Richtern des Asylgerichtshofs ernannten Richterinnen und Richter, die mit 1. Jänner 2014 zu Richterinnen und Richtern des Bundesverwaltungsgerichts werden, Abs. 2 weiter anzuwenden.
-(5) Wird eine Beamtin oder ein Beamten der Verwendungsgruppe A 1 in die Besoldungsgruppe Richteramtsanwärterin oder Richteramtsanwärter, Richterin oder Richter oder Staatsanwältin oder Staatsanwalt überstellt, so ist dies gemäß § 12a GehG eine Überstellung in eine höhere Besoldungs- oder Verwendungsgruppe.
+(5) (Anm.: aufgehoben durch BGBl. I Nr. 32/2015)
 
 ## § 213
 <!-- {"label":"§ 213","id":"NOR40145688","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
