@@ -159,7 +159,7 @@ eingegangen wurde, gilt eine befristete Fortsetzung des Dienstverhältnisses nic
 (2) Die Vertragsbediensteten sind im Personalverzeichnis getrennt nach Entlohnungsgruppen und, soweit dies in Betracht kommt, innerhalb der Entlohnungsgruppen nach Bewertungsgruppen, anzuführen.
 (3) Im Personalverzeichnis sind folgende Personaldaten anzuführen:
 - 1. Name und Geburtsdatum,
-- 2. Vorrückungsstichtag,
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 65/2015)
 - 3. Dienstantrittstag,
 - 4. Tag der Wirksamkeit der Aufnahme in die Entlohnungsgruppe (oder, sofern dies in Betracht kommt, die Bewertungsgruppe), der die oder der Vertragsbedienstete angehört,
 - 5. Entlohnungsstufe und Tag der Vorrückung in die nächsthöhere Entlohnungsstufe,
@@ -295,33 +295,31 @@ Entlohnungsgruppe e = Hilfsdienst.
 <!-- {"label":"§ 11","id":"NOR40172462","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Monatsentgelt des Entlohnungsschemas I**
-§ 11. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas I beträgt:
+§ 11. Das Monatsentgelt der vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas I beträgt:
 | in der Ent- | in der Entlohnungsgruppe |
 | lohnungs- | a | b | c | d | e |
 | stufe | Euro |
-| 1 | 2 073,5 | 1 650,0 | 1 467,8 | 1 409,3 | 1 351,0 |
-| 2 | 2 123,1 | 1 688,6 | 1 501,3 | 1 435,4 | 1 365,7 |
-| 3 | 2 173,3 | 1 727,3 | 1 534,7 | 1 461,2 | 1 380,2 |
-| 4 | 2 223,4 | 1 766,8 | 1 568,0 | 1 487,2 | 1 394,9 |
-| 5 | 2 273,4 | 1 808,0 | 1 601,4 | 1 513,1 | 1 409,3 |
-| 6 | 2 323,7 | 1 850,2 | 1 634,6 | 1 538,8 | 1 424,2 |
-| 7 | 2 408,2 | 1 895,2 | 1 668,1 | 1 564,8 | 1 438,8 |
-| 8 | 2 493,3 | 1 940,3 | 1 701,3 | 1 590,6 | 1 453,4 |
-| 9 | 2 577,9 | 2 003,8 | 1 734,6 | 1 616,8 | 1 468,0 |
-| 10 | 2 662,0 | 2 068,8 | 1 768,3 | 1 642,7 | 1 482,8 |
-| 11 | 2 746,7 | 2 153,7 | 1 804,1 | 1 668,5 | 1 497,4 |
-| 12 | 2 830,6 | 2 239,1 | 1 840,5 | 1 694,2 | 1 512,2 |
-| 13 | 2 915,2 | 2 324,6 | 1 878,2 | 1 720,3 | 1 526,5 |
-| 14 | 2 999,9 | 2 409,2 | 1 917,0 | 1 746,4 | 1 541,2 |
-| 15 | 3 084,2 | 2 493,5 | 1 955,7 | 1 772,7 | 1 555,8 |
-| 16 | 3 194,5 | 2 578,1 | 1 994,7 | 1 800,2 | 1 570,6 |
-| 17 | 3 305,7 | 2 663,2 | 2 034,2 | 1 828,3 | 1 585,2 |
-| 18 | 3 416,9 | 2 747,0 | 2 073,5 | 1 856,6 | 1 599,8 |
-| 19 | 3 528,1 | 2 832,0 | 2 112,9 | 1 887,0 | 1 614,6 |
-| 20 | 3 639,6 | 2 915,9 | 2 152,1 | 1 917,0 | 1 629,2 |
-| 21 | -- | -- | 2 191,5 | 1 947,1 | 1 643,7 |
-(2) Das Monatsentgelt beginnt mit der Entlohnungsstufe 1.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 82/2010)
+| 1 | 2 136 | 1 679 | 1 485 | 1 422 | 1 358 |
+| 2 | 2 186 | 1 718 | 1 518 | 1 448 | 1 373 |
+| 3 | 2 236 | 1 757 | 1 551 | 1 474 | 1 388 |
+| 4 | 2 286 | 1 798 | 1 585 | 1 500 | 1 402 |
+| 5 | 2 345 | 1 840 | 1 618 | 1 526 | 1 417 |
+| 6 | 2 429 | 1 884 | 1 651 | 1 552 | 1 431 |
+| 7 | 2 514 | 1 929 | 1 685 | 1 578 | 1 446 |
+| 8 | 2 599 | 1 988 | 1 718 | 1 604 | 1 461 |
+| 9 | 2 683 | 2 053 | 1 751 | 1 630 | 1 475 |
+| 10 | 2 768 | 2 132 | 1 786 | 1 656 | 1 490 |
+| 11 | 2 852 | 2 218 | 1 822 | 1 681 | 1 505 |
+| 12 | 2 936 | 2 303 | 1 859 | 1 707 | 1 519 |
+| 13 | 3 021 | 2 388 | 1 898 | 1 733 | 1 534 |
+| 14 | 3 112 | 2 472 | 1 936 | 1 760 | 1 549 |
+| 15 | 3 222 | 2 557 | 1 975 | 1 786 | 1 563 |
+| 16 | 3 334 | 2 642 | 2 014 | 1 814 | 1 578 |
+| 17 | 3 445 | 2 726 | 2 054 | 1 842 | 1 593 |
+| 18 | 3 556 | 2 811 | 2 093 | 1 872 | 1 607 |
+| 19 | 3 640 | 2 895 | 2 132 | 1 902 | 1 622 |
+| 20 | - | 2 916 | 2 172 | 1 932 | 1 636 |
+| 21 | - | - | 2 192 | 1 947 | 1 644 |
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12104871","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
@@ -453,9 +451,9 @@ keine Klage ein, so gilt die Unterbrechung als nicht eingetreten.
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40172464","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
 
-**Vorrückung in höhere Entlohnungsstufen**
-§ 19. (1) Für die Vorrückung ist der Vorrückungsstichtag maßgebend. Soweit im Folgenden nichts anderes bestimmt ist, beträgt der für die Vorrückung in die zweite in jeder Entlohnungsgruppe in Betracht kommende Entlohnungsstufe erforderliche Zeitraum fünf Jahre, ansonsten zwei Jahre.
-(2) Die Vorrückung findet an dem auf die Vollendung des zwei- oder fünfjährigen Zeitraumes folgenden 1. Jänner oder 1. Juli statt (Vorrückungstermin). Die zwei- oder fünfjährige Frist gilt auch dann als am Vorrückungstermin vollstreckt, wenn sie vor dem Ablauf des dem Vorrückungstermin folgenden 31. März bzw. 30. September endet.
+**Einstufung und Vorrückung**
+§ 19. (1) Das Monatsentgelt beginnt in der Entlohnungsstufe 1. Wenn für die Entlohnungsstufe der oder des Vertragsbediensteten kein Betrag angeführt ist, gebührt ihr oder ihm das Monatsentgelt der niedrigsten Entlohnungsstufe derselben Entlohnungsgruppe, für die ein Betrag angeführt ist. Die Einstufung der oder des Vertragsbediensteten und ihre oder seine weitere Vorrückung bleiben davon unberührt. Für die Einstufung und die weitere Vorrückung ist das Besoldungsdienstalter maßgebend.
+(2) Die Vorrückung in die nächsthöhere Entlohnungsstufe erfolgt mit dem ersten Tag jenes Monats, der auf den Tag folgt, an dem die oder der Vertragsbedienstete weitere zwei Jahre ihres oder seines Besoldungsdienstalters vollendet (Vorrückungstermin). Ebenso werden Maßnahmen und Ansprüche, die sich aus der Vollendung eines bestimmten Besoldungsdienstalters ergeben, mit dem ersten Tag des auf die Vollendung folgenden Monats wirksam. Jede Änderung des Besoldungsdienstalters, ob durch tatsächlichen Zeitablauf oder durch rechtliche Anordnung, wird unmittelbar für die Einstufung und für die Verweildauer in der sich aus dem Besoldungsdienstalter ergebenden Entlohnungsstufe wirksam.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40160463","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
@@ -1300,25 +1298,25 @@ aufweisen.
 | Entloh- | Entlohnungsgruppe |
 | nungs- | l ph | l 1 | l 2a 2 | l 2a 1 | l 2b 1 | l 3 |
 | stufe | Euro |
-| 1 | 2 503,8 | 2 268,4 | 2 068,0 | 1 936,4 | 1 773,9 | 1 599,5 |
-| 2 | 2 503,8 | 2 340,5 | 2 128,7 | 1 992,6 | 1 805,4 | 1 626,1 |
-| 3 | 2 503,8 | 2 412,7 | 2 189,3 | 2 049,1 | 1 838,6 | 1 651,7 |
-| 4 | 2 710,0 | 2 492,7 | 2 250,2 | 2 105,8 | 1 872,2 | 1 678,1 |
-| 5 | 2 916,8 | 2 666,0 | 2 310,5 | 2 162,2 | 1 907,4 | 1 704,3 |
-| 6 | 3 123,4 | 2 847,9 | 2 434,5 | 2 277,3 | 1 998,9 | 1 745,2 |
-| 7 | 3 330,8 | 3 029,9 | 2 582,6 | 2 396,8 | 2 092,1 | 1 808,4 |
-| 8 | 3 539,2 | 3 206,1 | 2 730,1 | 2 514,7 | 2 184,8 | 1 875,9 |
-| 9 | 3 748,4 | 3 389,3 | 2 900,3 | 2 650,3 | 2 277,0 | 1 946,1 |
-| 10 | 3 958,0 | 3 577,7 | 3 070,6 | 2 786,6 | 2 369,6 | 2 017,3 |
-| 11 | 4 167,7 | 3 744,3 | 3 243,3 | 2 924,4 | 2 461,5 | 2 089,3 |
-| 12 | 4 378,8 | 3 926,5 | 3 416,8 | 3 061,2 | 2 588,1 | 2 159,9 |
-| 13 | 4 588,5 | 4 108,7 | 3 589,5 | 3 199,4 | 2 715,0 | 2 232,2 |
-| 14 | 4 798,6 | 4 291,1 | 3 762,8 | 3 338,2 | 2 841,3 | 2 304,5 |
-| 15 | 5 009,0 | 4 473,5 | 3 936,0 | 3 476,6 | 2 967,7 | 2 403,0 |
-| 16 | 5 301,8 | 4 650,1 | 4 089,7 | 3 597,4 | 3 079,5 | 2 501,3 |
-| 17 | 5 580,4 | 4 880,6 | 4 251,7 | 3 726,0 | 3 196,6 | 2 598,5 |
-| 18 | 5 859,5 | 4 880,6 | 4 423,9 | 3 863,3 | 3 322,7 | 2 696,1 |
-| 19 | 6 137,1 | 5 225,8 | 4 581,5 | 3 987,7 | 3 437,3 | 2 793,7 |
+| 1 | 2 504 | 2 359 | 2 144 | 2 007 | 1 798 | 1 613 |
+| 2 | 2 555 | 2 433 | 2 205 | 2 063 | 1 830 | 1 639 |
+| 3 | 2 762 | 2 536 | 2 265 | 2 120 | 1 864 | 1 665 |
+| 4 | 2 968 | 2 711 | 2 342 | 2 191 | 1 899 | 1 691 |
+| 5 | 3 175 | 2 893 | 2 472 | 2 307 | 1 976 | 1 725 |
+| 6 | 3 383 | 3 074 | 2 619 | 2 426 | 2 069 | 1 777 |
+| 7 | 3 592 | 3 252 | 2 773 | 2 549 | 2 162 | 1 842 |
+| 8 | 3 801 | 3 436 | 2 943 | 2 684 | 2 254 | 1 911 |
+| 9 | 4 010 | 3 619 | 3 114 | 2 821 | 2 346 | 1 982 |
+| 10 | 4 220 | 3 790 | 3 287 | 2 959 | 2 439 | 2 053 |
+| 11 | 4 431 | 3 972 | 3 460 | 3 096 | 2 556 | 2 125 |
+| 12 | 4 641 | 4 154 | 3 633 | 3 234 | 2 683 | 2 196 |
+| 13 | 4 851 | 4 337 | 3 806 | 3 373 | 2 810 | 2 268 |
+| 14 | 5 082 | 4 518 | 3 974 | 3 507 | 2 936 | 2 354 |
+| 15 | 5 371 | 4 708 | 4 130 | 3 630 | 3 052 | 2 452 |
+| 16 | 5 650 | 4 881 | 4 295 | 3 760 | 3 167 | 2 550 |
+| 17 | 5 929 | 4 967 | 4 463 | 3 894 | 3 291 | 2 647 |
+| 18 | 6 137 | 5 226 | 4 582 | 3 988 | 3 409 | 2 745 |
+| 19 | 3 437 | 2 794 |
 (2) Den Vertragslehrpersonen des Entlohnungsschemas I L gebühren Dienstzulagen, die Vertretungsabgeltung und die Erzieherzulage im Ausmaß der um 5 vH erhöhten Dienstzulagen bzw. Erzieherzulage oder Vertretungsabgeltung, auf die die vergleichbaren Lehrpersonen, die im öffentlich-rechtlichen Dienstverhältnis stehen, nach den §§ 57 bis 60b GehG, Anspruch haben. Hiebei ist § 60a Abs. 1 Z 2 und Abs. 5 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß die dort angeführte Erziehertätigkeit nicht neben einer unterrichtlichen Verwendung ausgeübt werden muß. § 17 bleibt unberührt. Die Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5 oder 5a, § 59b oder § 60 Abs. 6 bis 8 des Gehaltsgesetzes 1956 anzuwenden sind, und die Erzieherzulage bleiben vom § 21 unberührt.
 (3) Vertragslehrer des Entlohnungsschemas I L, die an land- und forstwirtschaftlichen Lehranstalten zwar für eine dauernde Beschäftigung aufgenommen werden, aber nur während eines Teiles des Schuljahres zur Unterrichtserteilung herangezogen werden oder deren Beschäftigungsausmaß sich während des Schuljahres ändert, gebührt während der Zeit der Unterrichtserteilung das Monatsentgelt nach dem tatsächlichen Beschäftigungsausmaß. In den Monaten Juli und August gebührt ein Monatsentgelt in der Höhe von je einem Zehntel der Summe der während der Unterrichtserteilung im betreffenden Schuljahr bezogenen Monatsentgelte.
 (4) Den Vertragslehrern des Entlohnungsschemas I L gebühren bei Vorliegen der gesetzlichen Voraussetzungen
@@ -1359,7 +1357,7 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage nach Abs.
 (10) Die Dienstzulage nach Abs. 9 beträgt
 - 1. 400% der im § 58 Abs. 6 des Gehaltsgesetzes 1956 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage, wenn die Zusatzprüfung aus Didaktik abgelegt und eine vierjährige einschlägige Berufs- oder Lehrpraxis zurückgelegt wurde,
 - 2. 100% der im § 58 Abs. 6 des Gehaltsgesetzes 1956 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage, wenn die Erfordernisse der Z 1 nicht erfüllt werden,
-wobei an die Stelle der Gehaltsstufen 1 bis 5 die Entlohnungsstufen 1 bis 4, an die Stelle der Gehaltsstufen 6 bis 11 die Entlohnungsstufen 5 bis 10 und an die Stelle der Gehaltsstufe 12 die Entlohnungsstufe 11 treten.
+wobei die Zulagenstufe 2 ab einem Besoldungsdienstalter von 5 Jahren und 6 Monaten und die Zulagenstufe 3 ab einem Besoldungsdienstalter von 17 Jahren und 6 Monaten gebührt.
 (11) Erziehern der Entlohnungsgruppe l 2a 1, die
   - 1. a) eine Befähigungsprüfung für Erzieher gemeinsam mit einer Reife- und Diplomprüfung bzw. Reifeprüfung an einer höheren Schule oder
   - b) eine Reife- und Befähigungsprüfung für Erzieher aufweisen,
@@ -1367,7 +1365,7 @@ wobei an die Stelle der Gehaltsstufen 1 bis 5 die Entlohnungsstufen 1 bis 4, an 
   - 3. a) als Sondererzieher in der Betreuung behinderter Kinder und Jugendlicher oder
   - b) als Lehrer im Lehrgang für die Ausbildung von Erziehern zu Sondererziehern
 verwendet werden,
-gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie eine vierjährige einschlägige Berufspraxis, davon eine zweijährige Praxis an Sonderhorten oder Sonderheimen, zurückgelegt haben. Die Dienstzulage beträgt 50% der im § 58 Abs. 6 des Gehaltsgesetzes 1956 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage, wobei an die Stelle der Gehaltsstufen 1 bis 5 die Entlohnungsstufen 1 bis 4, an die Stelle der Gehaltsstufen 6 bis 11 die Entlohnungsstufen 5 bis 10 und an die Stelle der Gehaltsstufe 12 die Entlohnungsstufe 11 treten. Abs. 2 ist nicht anzuwenden.
+gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie eine vierjährige einschlägige Berufspraxis, davon eine zweijährige Praxis an Sonderhorten oder Sonderheimen, zurückgelegt haben. Die Dienstzulage beträgt 50% der im § 58 Abs. 6 des Gehaltsgesetzes 1956 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage, wobei die Zulagenstufe 2 ab einem Besoldungsdienstalter von 5 Jahren und 6 Monaten und die Zulagenstufe 3 ab einem Besoldungsdienstalter von 17 Jahren und 6 Monaten gebührt. Abs. 2 ist nicht anzuwenden.
 (12) Die Aliquotierungsbestimmungen des § 58 Abs. 7 des Gehaltsgesetzes 1956 sind auf die Dienstzulagen nach den Abs. 5 bis 11 anzuwenden.
 
 ## § 42
@@ -2177,7 +2175,7 @@ Arbeitsplatz besteht und
 - 3. Lehrveranstaltungen in einem Zentralen Künstlerischen Fach oder im gleichzuhaltenden künstlerischen Fach der Lehramtsstudien, jeweils im Rahmen des künstlerischen Gesamtkonzepts eines Universitätslehrers mit der Lehrbefugnis für das gesamte Fach („Künstlerische Assistenz“) mit 65%,
 - 4. Lehrveranstaltungen, bei denen der Lehrveranstaltungsleiter eine überwiegend anleitende oder kontrollierende Tätigkeit ausübt, mit 50%
 der Semesterstunde anzurechnen.
-(7) Im Falle der Überstellung in die Entlohnungsgruppe u1 richten sich die Entlohnungsstufe und der nächste Vorrückungstermin nach dem Vorrückungsstichtag und der Zeit, die für die Vorrückung gemäß Abs. 2 dritter Satz maßgebend gewesen wäre. Zeiten, in denen die Vorrückung in der früheren Entlohnungsgruppe gehemmt gewesen ist, sind nicht zu berücksichtigen. Im Falle der Überstellung aus einer in § 15 Abs. 2 Z 3 angeführten Entlohnungsgruppe ist von einer um vier Jahre verbesserten besoldungsrechtlichen Stellung auszugehen.
+(7) Im Falle der Überstellung in die Entlohnungsgruppe u1 richten sich die Entlohnungsstufe und der nächste Vorrückungstermin nach dem Besoldungsdienstalter und der Zeit, die für die Vorrückung gemäß Abs. 2 dritter Satz maßgebend gewesen wäre. Zeiten, in denen die Vorrückung in der früheren Entlohnungsgruppe gehemmt gewesen ist, sind nicht zu berücksichtigen. Abweichend von Abs. 2 beträgt die Verweildauer in der Entlohnungsstufe 1 für neu in die Entlohnungsgruppe u1 überstellte Vertragsbedienstete lediglich ein Jahr.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40047724","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -2282,29 +2280,7 @@ beträgt; eine darüber hinausgehende Beauftragung bis zu insgesamt acht Semeste
 <!-- {"label":"§ 54","id":"NOR40172483","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Monatsentgelt**
-§ 54. Das Monatsentgelt des vollbeschäftigten Vertragsassistenten beträgt:
-| in der Ent- |
-| lohnungs- | Euro |
-| stufe |
-| 1 | 2 268,4 |
-| 2 | 2 340,5 |
-| 3 | 2 412,7 |
-| 4 | 2 492,7 |
-| 5 | 2 666,0 |
-| 6 | 2 847,9 |
-| 7 | 3 029,9 |
-| 8 | 3 206,1 |
-| 9 | 3 389,3 |
-| 10 | 3 577,7 |
-| 11 | 3 744,3 |
-| 12 | 3 926,5 |
-| 13 | 4 108,7 |
-| 14 | 4 291,1 |
-| 15 | 4 473,5 |
-| 16 | 4 650,1 |
-| 17 | 4 880,6 |
-| 18 | 4 880,6 |
-| 19 | 5 225,8 |
+§ 54. Auf das Monatsentgelt der vollbeschäftigten Vertragsassistentin oder des vollbeschäftigten Vertragsassistenten sind die Bestimmungen über das Monatsentgelt der Vertragslehrpersonen der Entlohnungsgruppe l 1 anzuwenden.
 
 ## § 54a
 <!-- {"label":"§ 54a","id":"NOR40179061","since":"2015-02-12","amended_by":"BGBl. I Nr. 164/2015"} -->
@@ -2379,41 +2355,40 @@ einschließlich unmittelbar daran anschließender dienstfreier Tage bleiben auß
 | in der Ent- |
 | lohnungs- | Euro |
 | stufe |
-| 1 | 2 462,9 |
-| 2 | 2 534,5 |
-| 3 | 2 606,2 |
-| 4 | 3 132,6 |
-| 5 | 3 312,5 |
-| 6 | 3 492,6 |
-| 7 | 3 678,6 |
-| 8 | 3 856,1 |
-| 9 | 4 030,5 |
-| 10 | 4 212,9 |
-| 11 | 4 395,3 |
-| 12 | 4 577,4 |
-| 13 | 4 756,7 |
-| 14 | 4 960,5 |
-| 15 | 5 248,5 |
-| 16 | 5 593,5 |
-| 17 | 5 938,9 |
-| 18 | 5 938,9 |
-| 19 | 6 283,9 |
+| 1 | 2 552 |
+| 2 | 2 738 |
+| 3 | 3 178 |
+| 4 | 3 358 |
+| 5 | 3 539 |
+| 6 | 3 723 |
+| 7 | 3 900 |
+| 8 | 4 076 |
+| 9 | 4 259 |
+| 10 | 4 441 |
+| 11 | 4 622 |
+| 12 | 4 808 |
+| 13 | 5 033 |
+| 14 | 5 335 |
+| 15 | 5 680 |
+| 16 | 5 939 |
+| 17 | 6 025 |
+| 18 | 6 284 |
 
 ## § 56a
 <!-- {"label":"§ 56a","id":"NOR40172485","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Dienstzulage (Forschungszulage)**
 § 56a. (1) Dem vollbeschäftigten Vertragsdozenten gebührt eine Dienstzulage (Forschungszulage), durch die alle zeitlichen und mengenmäßigen Mehrleistungen abgegolten sind; ausgenommen hievon sind ärztliche, zahnärztliche und tierärztliche Journaldienste und ärztliche, zahnärztliche und tierärztliche Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. 71,35% der Dienstzulage (Forschungszulage) gelten als Abgeltung für zeitliche Mehrleistungen.
-(2) Die Dienstzulage (Forschungszulage) gemäß Abs. 1 beträgt 17,45% des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage.
-(3) Dem halbbeschäftigten Vertragsdozenten gebührt eine Dienstzulage (Forschungszulage) im Ausmaß von 2,50% des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage. Bei einem höheren Teilbeschäftigungsausmaß erhöht sich das Ausmaß der Dienstzulage (Forschungszulage) entsprechend. Durch die Dienstzulage (Forschungszulage) gelten alle mengenmäßigen Mehrleistungen als abgegolten.
+(2) Die Dienstzulage (Forschungszulage) gemäß Abs. 1 beträgt 17,45% des Referenzbetrages gemäß § 3 Abs. 4 GehG.
+(3) Dem halbbeschäftigten Vertragsdozenten gebührt eine Dienstzulage (Forschungszulage) im Ausmaß von 2,50% des Referenzbetrages gemäß § 3 Abs. 4 GehG. Bei einem höheren Teilbeschäftigungsausmaß erhöht sich das Ausmaß der Dienstzulage (Forschungszulage) entsprechend. Durch die Dienstzulage (Forschungszulage) gelten alle mengenmäßigen Mehrleistungen als abgegolten.
 
 ## § 56b
 <!-- {"label":"§ 56b","id":"NOR40172486","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Aufwandsentschädigung**
-§ 56b. Dem Vertragsdozenten gebührt eine Aufwandsentschädigung. Sie beträgt in Prozentsätzen des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung für
+§ 56b. Dem Vertragsdozenten gebührt eine Aufwandsentschädigung. Sie beträgt in Prozentsätzen des Referenzbetrages gemäß § 3 Abs. 4 GehG für
 - 1. vollbeschäftigte Vertragsdozenten 4,00%,
-- 2. teilbeschäftigte Vertragsdozenten 2,00%.
+- 2. teilbeschäftigte Vertragsdozenten . 2,00%.
 
 ## § 56c
 <!-- {"label":"§ 56c","id":"NOR40047740","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -2921,13 +2896,9 @@ sind 86,35% des bisherigen fixen Monatsentgelts der Bemessung der Ergänzungszul
 ## § 77
 <!-- {"label":"§ 77","id":"NOR40172501","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
 
-**Überstellung**
-§ 77. (1) Bei einer Überstellung aus einer Entlohnungsgruppe der Entlohnungsschemata v oder h in eine andere Entlohnungsgruppe dieser Entlohnungsschemata ändern sich die Entlohnungsstufe und der nächste Vorrückungstermin nicht.
-(2) Wird ein Vertragsbediensteter eines anderen Entlohnungsschemas in das Entlohnungsschema v oder h überstellt, richten sich seine Entlohnungsstufe und der nächste Vorrückungstermin nach seinem geltenden Vorrückungsstichtag. Soweit jedoch Zeiten bei der Ermittlung des Vorrückungsstichtages nach § 26 Abs. 6 oder 7 gekürzt worden sind, ist die besoldungsrechtliche Stellung von dem um diese bisher weggefallenen Zeiträume verbesserten Vorrückungsstichtag herzuleiten. § 19, § 29c, § 29e Abs. 5 und § 29h Abs. 2 sind in allen Fällen anzuwenden.
-(3) Wird ein Vertragsbediensteter, der keine abgeschlossene Hochschulbildung gemäß Anlage 1 Z 1.12 oder Z 1.12a BDG 1979 aufweist, in die Entlohnungsgruppe v1 überstellt,
-- 1. gebühren dem Vertragsbediensteten im Falle des Abs. 1 die der Bezeichnung nach nächstniedrigere Entlohnungsstufe und derselbe Vorrückungstermin,
-- 2. vermindert sich im Falle des Abs. 2 der zu berücksichtigende Zeitraum um zwei Jahre.
-(4) Schließt eine Vertragsbedienstete oder ein Vertragsbediensteter eine Hochschulbildung gemäß Anlage 1 Z 1.12 oder Z 1.12a BDG 1979 erst nach der Überstellung in die Entlohnungsgruppe v1 ab, sind ihre oder seine Entlohnungsstufe und ihr oder sein Vorrückungstermin mit Wirkung vom Tag des Erwerbs dieser Hochschulbildung entsprechend der Abs. 1 bis 3 neu festzusetzen.
+**Besonderer Vorbildungsausgleich in der Entlohnungsgruppe v1**
+§ 77. (1) Wird eine Vertragsbedienstete oder ein Vertragsbediensteter in die Entlohnungsgruppe v1 erstmalig eingereiht oder überstellt, vermindert sich ihr oder sein Besoldungsdienstalter zusätzlich zu einem allfälligen Vorbildungsausgleich nach § 15 um zwei Jahre, solange sie oder er keine abgeschlossene Hochschulbildung gemäß Anlage 1 Z 1.12 oder Z 1.12a BDG 1979 aufweist (besonderer Vorbildungsausgleich).
+(2) Schließt eine Vertragsbedienstete oder ein Vertragsbediensteter nach Abs. 1 später eine Hochschulbildung gemäß Anlage 1 Z 1.12 oder Z 1.12a BDG 1979 ab oder wird sie oder er in eine andere Entlohnungsgruppe überstellt, ist ihr oder sein Besoldungsdienstalter um zwei Jahre zu verbessern.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR40034711","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
@@ -3461,7 +3432,7 @@ mit 1. Jänner 1994,
 - 1. § 72b Abs. 4 und 8 mit 1. Mai 1995,
 - 2. die §§ 39, 42b bis 42g und 44d samt Überschriften, § 45 Abs. 3, § 47b samt Überschrift, § 49 Abs. 4 und 5 und § 73b samt Überschrift sowie die Aufhebung des § 38 Abs. 3 mit 1. Jänner 1996,
 - 3. § 24 Abs. 9, § 50 Abs. 1, § 53 Z 1 und § 75a samt Überschrift mit dem auf die Kundmachung des Bundesgesetzes BGBl. Nr. 522/1995 folgenden Tag.
-(11) (Anm.: aufgehoben durch BGBl. I Nr. 61/1997)
+(Anm.: Abs. 11 aufgehoben durch BGBl. I Nr. 61/1997)
 (12) In der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten in Kraft:
   - 1. a) § 54a Abs. 1 in der Fassung des Art. 3 Z 3 lit. a,
   - b) § 54a Abs. 2 in der Fassung des Art. 3 Z 4 lit. a
@@ -3508,7 +3479,7 @@ Die §§ 47a bis 47c samt Überschrift treten mit Ablauf des 31. August 2007 au�
 - 1. das Inhaltsverzeichnis, § 1 Abs. 1, § 2b Abs. 2 Z 1 lit. a, § 2e samt Überschrift, § 3 Abs. 1 Z 1 lit. a, Abs. 4 und Abs. 6, § 4 Abs. 1 und 2, § 4a, § 5, die §§ 5a bis 6c samt Überschriften, § 8a Abs. 1, § 15 Abs. 2 Z 1, § 15a samt Überschrift, die §§ 20 und 21 samt Überschriften, § 22 Abs. 3, § 26 Abs. 2 Z 6 und 8, § 30 Abs. 3 und 5 Z 2, § 32, § 34 Abs. 4 Z 1, § 35 Abs. 2 Z 1 und 2, § 36 Abs. 4, § 37 Abs. 2, § 38 Abs. 1, § 42 Abs. 2, § 47e, § 48 Abs. 1, § 57 Abs. 6 und die §§ 64 bis 75 und 77 bis 98 samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 10/1999 mit 1. Jänner 1999,
 - 2. § 76 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 10/1999 mit 1. Jänner 2000.
 Mit Ablauf des 31. Dezember 1998 treten § 8 samt Überschrift und § 15 Abs. 8 in der zu diesem Zeitpunkt geltenden Fassung außer Kraft.
-(22) Die §§ 29j bis 29l samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 70 1999 (Anm.: richtig: 70/1999) treten mit 1. Juni 1999 in Kraft.
+(22) Die §§ 29j bis 29l samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 70 1999 (Anm.: richtig: BGBl. I Nr. 70/1999) treten mit 1. Juni 1999 in Kraft.
 (23) In der Fassung des Bundesgesetzes BGBl. I Nr. 6/1999 treten in Kraft:
 - 1. § 44e samt Überschrift, soweit sich diese Bestimmung nicht auf § 63b des Gehaltsgesetzes 1956 bezieht, mit 1. September 1998,
 - 2. § 23 mit 1. Jänner 1999 und
@@ -3613,7 +3584,7 @@ mit 30. September 2001,
 - 3. § 26 Abs. 2, § 26 Abs. 2f Z 4, § 29f Abs. 1 Z 1 und 2 und Abs. 4 Z 2 und § 82a Abs. 1 Z 4, § 84 Abs. 7, § 84a und § 92c Abs. 5 mit 1. Juli 2007,
 - 4. die die §§ 20a, 20b und 47a betreffenden Zeilen des Inhaltsverzeichnisses, § 20a samt Überschrift, § 20b samt Überschrift, § 29e Abs. 2 Z 2, § 37a Abs. 1 und § 47a samt Überschrift mit 1. September 2007 und
 - 5. § 40 Abs. 3 Z 1 mit 1. Oktober 2007.
-(47) (Anm.: aufgehoben durch BGBl. I Nr. 210/2013)
+(Anm.: Abs. 47 aufgehoben durch BGBl. I Nr. 210/2013)
 (48) In der Fassung des Bundesgesetzes BGBl. I Nr. 96/2007 treten in Kraft:
 - 1. § 2 mit 10. August 2002,
 - 2. § 15 Abs. 4 und 5, § 67 Abs. 1, § 77 Abs. 3, § 80a samt Überschrift und § 100 Abs. 46 Z 3 mit 1. Juli 2007,
@@ -3679,6 +3650,13 @@ Der bisherige § 92b tritt mit 1. September 2015 außer Kraft. Personen, die wä
 - 2. § 46 Abs. 1, § 46a Abs. 9 bis 11, § 46b Abs. 3, § 46c Abs. 2, § 46e Abs. 2, § 47 Abs. 4, § 47a und § 47b mit 1. September 2015,
 - 3. § 46a Abs. 8 mit 1. September 2019.
 (69) § 82 Abs. 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2015 tritt mit 11. November 2014 in Kraft.
+(70) In der Fassung des Bundesgesetzes BGBl. I Nr. 32/2015 treten in Kraft:
+- 1. die § 46 Abs. 4, § 90k und § 91f sowie der Entfall des § 46 Abs. 2 und 5 und der Anlage 1 zu § 26 Abs. 2a Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013 mit 1. September 2015;
+- 2. der Entfall der § 18b, § 82 und § 82a jeweils samt Überschrift mit dem der Kundmachung folgenden Tag; diese Bestimmungen sind in laufenden und künftigen Verfahren nicht mehr anzuwenden;
+- 3. die §§ 19 und 26 samt Überschriften mit dem der Kundmachung folgenden Tag; diese Bestimmungen sind in allen früheren Fassungen in laufenden und künftigen Verfahren nicht mehr anzuwenden;
+- 4. das Inhaltsverzeichnis, § 4b Abs. 3 Z 2, § 11, § 14 Abs. 1, § 15 samt Überschrift, § 22 Abs. 2, § 25 Abs. 5, § 30 Abs. 5 Z 3, § 39 Abs. 3, § 41 Abs. 1, § 42 Abs. 1, § 42e Abs. 1, § 47e, § 61, § 66 Abs. 3, § 71 Abs. 1 und 2, § 72 Abs. 1 und 2 und § 94a samt Überschriften sowie der Entfall der § 3 Abs. 3, § 14 Abs. 2, § 15 Abs. 2 Z 1 und Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013, § 26 Abs. 2 Z 5a, 6 und 8 lit b in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013, § 26 Abs. 2a Z 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013, § 71 Abs. 3, § 77 samt Überschrift, § 80a samt Überschrift, § 89 Abs. 5 dritter Satz und der Anlage zu § 26 Abs. 2a Z 6 mit dem der Kundmachung folgenden Tag.
+Die im Bundesgesetz BGBl. I Nr. 32/2015 und im Bundesgesetz BGBl. I Nr. 65/2015 angeführten Monatsentgelte sowie die in Eurobeträgen angeführten Zulagen und Vergütungen sind auf die nach § 94a übergeleiteten Vertragsbediensteten, auf die am 11. Februar 2015 im Dienstverhältnis befindlichen Vertragsbediensteten, deren Besoldungsdienstalter nach § 26 bemessen wird, sowie auf die am 11. Februar 2015 im Ausbildungsverhältnis befindlichen Verwaltungspraktikantinnen und Verwaltungspraktikanten erst ab 1. März 2015 anzuwenden.
+(71) § 73 Abs. 3a und 3b in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2015 tritt mit 1. Jänner 2015 in Kraft und mit Ablauf des 31. Dezember 2015 außer Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
