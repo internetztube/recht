@@ -133,6 +133,13 @@ Artikel 2 Z 9 der Novelle BGBl. I Nr. 10/2014 lautet:
 - 6. in die Entlohnungsstufe 7 sechs Jahre.
 (5) Während der Dauer einer Ausbildungsphase gemäß § 7 Abs. 2 Z 2 lit. c gebührt das Monatsentgelt im Ausmaß von 85% der Beträge gemäß Abs. 1.
 
+## § 27
+<!-- {"label":"§ 27","id":"NOR40179248","since":"2015-02-12","amended_by":"BGBl. I Nr. 164/2015"} -->
+
+§ 27. (Anm.: Abs. 1 und 1a treten mit 1.9.2015 in Kraft. Bis zum Ablauf des 31.8.2015 sind diese Bestimmungen in § 1 Abs. 1 und 1b in Geltung.)
+(1b) Die den Bestimmungen dieses Bundesgesetzes unterliegenden Landesvertragslehrpersonen werden in das durch Bundesgesetz BGBl. I Nr. 32/2015 neu geschaffene Besoldungssystem gemäß § 94a VBG in Verbindung mit den §§ 169c und 169d GehG übergeleitet.
+(Anm.: Abs. 2bis 4 treten mit 1.9.2015 in Kraft. Bis zum Ablauf des 31.8.2015 sind diese Bestimmungen in § 1 Abs. 2 bis 4 in Geltung.)
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40159380","since":"2013-12-28","amended_by":"BGBl. I Nr. 211/2013"} -->
 
