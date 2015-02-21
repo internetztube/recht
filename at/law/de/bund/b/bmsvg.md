@@ -886,7 +886,7 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 - 8. des 4. und 5. Teiles der Bundesminister für Wirtschaft und Arbeit und der Bundesminister für Finanzen im Rahmen ihres Wirkungsbereiches betraut.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40162576","since":"2014-06-13","amended_by":"BGBl. I Nr. 42/2014"} -->
+<!-- {"label":"§ 73","id":"NOR40168638","since":"2015-02-21","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 **Inkrafttreten**
 § 73. (1) § 30 Abs. 2 Z 6, § 30 Abs. 3 Z 9, § 31 Abs. 1 Z 5 und die Anlagen 1 und 2 zu § 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2003 treten mit 1. September 2003 in Kraft.
@@ -913,13 +913,15 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 (22) § 20 Abs. 1, § 30 Abs. 2 Z 2 und Abs. 3 Z 8 lit. b sowie § 31 Abs. 1 Z 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft.
 (23) Die §§ 6 Abs. 4, 7 Abs. 6, 52 Abs. 1a, 52 Abs. 2 dritter Satz und 55 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013 treten mit 1. Jänner 2014 in Kraft. Diese Bestimmungen finden auf Freistellungen gegen Entfall des Entgelts oder Herabsetzungen der Normalarbeitszeit nach den §§ 14a oder 14b AVRAG Anwendung, soweit diese nach dem 31. Dezember 2013 beginnen. Auf zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes laufende Freistellungen gegen Entfall des Entgelts oder Herabsetzungen der Normalarbeitszeit nach den §§ 14a oder 14b AVRAG kommt § 7 Abs. 6 in der Fassung vor dem In-Kraft-Treten dieses Bundesgesetzes zur Anwendung. Personen, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes eine Eigenpension aus der gesetzlichen Pensionsversicherung beziehen und der Selbständigenvorsorge nach dem 4. Teil unterliegen, können bis zum 31. Dezember 2014 schriftlich gegenüber der Sozialversicherungsanstalt der Gewerblichen Wirtschaft erklären, keine Beiträge nach dem 4. Teil mehr zu leisten. Die Beitragspflicht endet mit Ende des Kalendermonats, in dem diese Erklärung bei der Sozialversicherungsanstalt der Gewerblichen Wirtschaft einlangt. Der Verfügungsanspruch entsteht mit dem auf das Ende der Beitragspflicht folgenden Monatsersten.
 (24) § 41 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2014 ist auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2013 beginnen.
+(25) § 17 Abs. 1 Z 4 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40155847","since":"2013-08-08"} -->
+<!-- {"label":"Art. 1","id":"NOR40168639","since":"2015-02-21"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 184/2013 zu den §§ 20, 30 und 31, BGBl. I Nr. 100/2002)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.6.2013 S. 338, und zur Anpassung des Aufsichtsrechts an die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.6.2013 S. 1, sowie der Umsetzung der Richtlinie 2011/89/EU zur Änderung der Richtlinien 98/78/EG, 2002/87/EG, 2006/48/EG und 2009/138/EG hinsichtlich der zusätzlichen Beaufsichtigung der Finanzunternehmen eines Finanzkonglomerats, ABl. Nr. L 326 vom 8.12.2011 S. 113.
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 34/2015, zu § 17, BGBl. I Nr. 100/2002)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) (Neufassung), (ABl. Nr. L 335 vom 17.12.2009 S. 1), zuletzt geändert durch die Richtlinie 2014/51/EU ABl. Nr. L 153 vom 22.05.2014 S. 1.
 
 ## Art. 8 § 1
 <!-- {"label":"Art. 8 § 1","id":"NOR40061645","since":"2004-12-31"} -->
