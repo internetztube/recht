@@ -671,6 +671,14 @@ Die spaltende Körperschaft bringt Vermögen (§ 12 Abs. 2) in zwei oder mehrere
 **Verweisung auf andere Bundesgesetze**
 § 45. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40168822","since":"2015-02-21"} -->
+
+**Artikel 1**
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 34/2015, zu § 1, BGBl. Nr. 699/1991)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) (Neufassung), (ABl. Nr. L 335 vom 17.12.2009 S. 1), zuletzt geändert durch die Richtlinie 2014/51/EU ABl. Nr. L 153 vom 22.05.2014 S. 1
+
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160710","since":"1994-08-27"} -->
 
@@ -705,7 +713,7 @@ Das Umgründungssteuergesetz, BGBl. Nr. 699/1991, zuletzt geändert durch das Bu
 - 3. Der 3. Teil Z 4 lit. a tritt mit 31. Dezember 2000 außer Kraft. Der nach Abzug der auf die Jahre bis einschließlich 2000 entfallenden Fünfzehntel verbleibende Restbetrag eines Firmenwertes auf Grund einer Umgründung auf einen Stichtag vor dem 1. Jänner 1996 kann vom anspruchsberechtigten Steuerpflichtigen in den nach dem 31. Dezember 2000 endenden Wirtschaftsjahren mit je einem Dreißigstel des Firmenwertes geltend gemacht werden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40166760","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"Anl. 1","id":"NOR40168824","since":"2015-02-21","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 **3. TEIL**
 **ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN**
@@ -757,6 +765,7 @@ Die Art. I, III und V bis VII des Strukturverbesserungsgesetzes, BGBl. Nr. 69/19
 - 27.
   - a) § 3 Abs. 1 Z 2 zweiter Teilstrich, § 9 Abs. 1 Z 3 zweiter Teilstrich, § 18 Abs. 1 Z 3 zweiter Teilstrich, § 24 Abs. 3, § 25 Abs. 5, § 29 Abs. 1 Z 2a und § 30 Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2014, sind erstmals auf Umgründungen anzuwenden, die nach dem Tag der Kundmachung dieses Bundesgesetzes im BGBl. I Nr. 105/2014 beschlossen oder vertraglich unterfertigt werden.
   - b) § 3 Abs. 1 Z 2 zweiter Teilstrich, § 9 Abs. 1 Z 3 zweiter Teilstrich und § 18 Abs. 1 Z 3 zweiter Teilstrich sind sinngemäß anzuwenden, wenn eine Beteiligung übernommen wird, an der das Besteuerungsrecht der Republik Österreich aufgrund einer Umgründung mit einem Stichtag vor dem 8. Oktober 2004 oder der Verlegung eines Betriebes vor dem 1. Jänner 2005 eingeschränkt worden ist. Dies gilt für Umgründungen, die nach dem Tag der Kundmachung dieses Bundesgesetzes im BGBl. I Nr. 105/2014 beschlossen oder vertraglich unterfertigt werden.
+- 28. § 1 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR12051018","since":"1991-12-31"} -->
