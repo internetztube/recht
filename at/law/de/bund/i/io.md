@@ -3064,7 +3064,7 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 82 bis 
 § 271. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 272
-<!-- {"label":"§ 272","id":"NOR40166918","since":"2014-12-30","amended_by":"BGBl. I Nr. 98/2014"} -->
+<!-- {"label":"§ 272","id":"NOR40168781","since":"2015-02-21","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 **Inkrafttreten**
 § 272. (1) Die §§ 72 Abs. 3, 75 Abs. 3 Z 6 und 7, 76 und 104 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft.
@@ -3076,6 +3076,7 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 82 bis 
 (7) § 176 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2009 tritt mit 1. April 2009 in Kraft. Die Bestimmung ist in dieser Fassung anzuwenden, wenn das Datum der Entscheidung erster Instanz nach dem 31. März 2009 liegt.
 (8) Die Aufhebungen des § 29 Z 3 und des § 55 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2009 treten mit 1. Jänner 2010 in Kraft; § 29 Z 3 ist auf Rechtshandlungen weiterhin anzuwenden, die vor dem 1. Jänner 2010 vorgenommen werden, § 55 auf davor gewährte Heiratsgüter.
 (9) § 70 Abs. 2 erster Satz und § 254 Abs. 1 Z 4 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Mai 2011 in Kraft. § 70 Abs. 2 erster Satz ist in dieser Fassung anzuwenden, wenn das zuzustellende Schriftstück nach dem 30. April 2011 abgefertigt wird.
+(10) § 243 Abs. 1, § 244 Abs. 1 und § 246 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 treten mit 1. Jänner 2016 in Kraft.
 (11) §§ 226, 230, 232 bis 234 und 243 in der Fassung des Bundesgesetzes über die Sanierung und Abwicklung von Banken, BGBl. I Nr. 98/2014, treten mit 1. Jänner 2015 in Kraft.
 
 ## § 273
@@ -3143,15 +3144,12 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 82 bis 
 § 277. § 20 Abs. 4 in der Fassung der Exekutionsordnungs-Novelle 2014, BGBl. I Nr. 69/2014, tritt mit 1. Jänner 2014 in Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40166919","since":"2014-12-30"} -->
+<!-- {"label":"Art. 1","id":"NOR40168782","since":"2015-02-21"} -->
 
 **Artikel 1**
-**Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 98/2014, zu den §§ 221, 226, 230, 232, 233, 234, 238, 243 und 246, RGBl. Nr. 337/1914)**
-Mit diesem Bundesgesetz werden
-- 1. die Richtlinie 2014/59/EU zur Festlegung eines Rahmens für die Sanierung und Abwicklung von Kreditinstituten und Wertpapierfirmen und zur Änderung der Richtlinie 82/891/EWG, der Richtlinien 2001/24/EG, 2002/47/EG, 2004/25/EG, 2005/56/EG, 2007/36/EG, 2011/35/EU, 2012/30/EU und 2013/36/EU sowie der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.6.2014 S. 190, und
-- 2. Artikel 92 der Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.6.2014 S. 349,
-umgesetzt.
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 34/2015, zu den §§ 243, 244 und 246, BGBl. Nr. 337/1914)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) (Neufassung), (ABl. Nr. L 335 vom 17.12.2009 S. 1), zuletzt geändert durch die Richtlinie 2014/51/EU ABl. Nr. L 153 vom 22.05.2014 S. 1.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160380","since":"1999-05-01"} -->
