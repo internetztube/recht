@@ -126,12 +126,13 @@ language_status: "official"
 (2) Gesetzliche Bestimmungen über die Anfechtbarkeit oder Nichtigkeit von Rechtsgeschäften werden durch dieses Bundesgesetz nicht berührt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40155662","since":"2013-08-08","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 12","id":"NOR40168743","since":"2015-02-21","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 **Schlussbestimmungen**
 § 12. (1) Dieses Bundesgesetz tritt mit 1. Dezember 2003 in Kraft.
 (2) §§ 2 bis 5, 7 und 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2010 treten mit 30. Juni 2011 in Kraft.
 (3) § 2 Abs. 1 Z 2 und Z 3 lit. a und c, § 3 Abs. 1 Z 15 und § 14 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft.
+(4) § 2 Abs. 1 Z 3 lit. d in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40046930","since":"2003-12-01"} -->
@@ -145,8 +146,9 @@ language_status: "official"
 (2) Soweit in diesem Bundesgesetz auf andere Richtlinien oder Verordnungen verwiesen wird, beziehen sich die Verweise auf die jeweils am 1. Jänner 2014 geltende Fassung dieser Richtlinien oder Verordnungen.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40155664","since":"2013-08-08"} -->
+<!-- {"label":"Art. 1","id":"NOR40168744","since":"2015-02-21"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 184/2013, zu den §§ 2, 3 und 14, BGBl. I Nr. 184/2013)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.6.2013 S. 338, und zur Anpassung des Aufsichtsrechts an die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.6.2013 S. 1, sowie der Umsetzung der Richtlinie 2011/89/EU zur Änderung der Richtlinien 98/78/EG, 2002/87/EG, 2006/48/EG und 2009/138/EG hinsichtlich der zusätzlichen Beaufsichtigung der Finanzunternehmen eines Finanzkonglomerats, ABl. Nr. L 326 vom 8.12.2011 S. 113.
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 34/2015, zu § 2, BGBl. I Nr. 117/2003)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) (Neufassung), (ABl. Nr. L 335 vom 17.12.2009 S. 1), zuletzt geändert durch die Richtlinie 2014/51/EU ABl. Nr. L 153 vom 22.05.2014 S. 1.
