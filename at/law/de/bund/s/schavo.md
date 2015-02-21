@@ -24,7 +24,7 @@ language_status: "official"
 (4) Die Bestimmungen dieser Verordnung gelten nicht für Schifffahrtsanlagen, die bei einem Einsatz des Bundesheeres gemäß § 2 Abs. 1 lit. a, b oder c des Wehrgesetzes 2001, BGBl. I Nr. 146/2001 in der geltenden Fassung, oder dessen Vorbereitung verwendet werden; sie gelten auch nicht für die in den §§ 66 und 67 des Schifffahrtsgesetzes angeführten sonstigen Anlagen und Arbeiten bei einem derartigen Einsatz des Bundesheeres oder dessen Vorbereitung. Die Sicherheit der Schifffahrt und von Personen darf jedoch nicht beeinträchtigt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40101364","since":"2008-08-28"} -->
+<!-- {"label":"§ 2","id":"NOR40169279","since":"2015-02-21","amended_by":"BGBl. II Nr. 27/2015"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung gelten als
@@ -36,7 +36,7 @@ language_status: "official"
 - 6. „Lände“: Landungsplatz mit Einrichtungen zum Festmachen von Fahrzeugen oder Schwimmkörpern, ausgenommen Häfen;
 - 7. “Versorgungslände“: Lände zur Versorgung von Fahrzeugen oder Schwimmkörpern mit Treibstoffen und Betriebsstoffen; eine Versorgungslände gilt nicht als Umschlagslände;
 - 8. „Umschlagslände“ : Lände, die für den Güterumschlag bestimmt ist;
-- 9. „Gefährliche Güter“: gefährliche Güter gemäß ADN-Verordnung, BGBl. II Nr. 13/2005 in der geltenden Fassung;
+- 9. „Gefährliche Güter“: gefährliche Güter gemäß dem Europäischen Übereinkommen über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstraßen (ADN), BGBl. III Nr. 67/2008 in der geltenden Fassung;
 - 10. „Sonderlände“ : Lände, die nicht unter Z 7 bis 8 fällt und für Verwendungszwecke bestimmt ist, die besondere Maßnahmen hinsichtlich Ausgestaltung, Einrichtung und Betrieb erfordern;
 - 11. „Hafen“: Schifffahrtsanlage, die aus mindestens einem Becken besteht und mit Einrichtungen zum Festmachen von Fahrzeugen zum Zweck des Umschlages, der Versorgung oder des Schutzes ausgestattet ist;
 - 12. „Umschlagshafen“: Hafen, der für den Umschlag von Gütern, bestimmt ist;
@@ -53,7 +53,7 @@ ein Hafen, der auch gewerblichen Zwecken dient, gilt nicht als Sporthafen;
 (2) Auf Schifffahrtsanlagen oder sonstigen Anlagen anfallende und von Fahrzeugen oder Schwimmkörpern übernommene Fäkalabwässer, andere häusliche Abwässer, Altöle, Altfette sowie anderer öl- oder fetthaltiger Abfall einschließlich Bilgenwasser und separiertes Wasser, Hausmüll und sonstige Abfälle/Abwässer sind, soweit sie nicht direkt an Land abgegeben werden, in geeigneten, dicht schließenden und im Falle von wassergefährdenden Abfällen doppelwandig ausgeführten und bei brennbaren Abfällen aus nicht brennbarem Material gefertigten Behältern zu lagern und an Land einer ordnungsgemäßen Sammlung und Behandlung zuzuführen, sodass keine Beeinträchtigung der Wassergüte eintritt; verunreinigte Bilgewässer schwimmender Schifffahrtsanlagen oder sonstiger Anlagen sind in entsprechende Anlagen an Land zu übergeben.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40101366","since":"2008-08-28"} -->
+<!-- {"label":"§ 4","id":"NOR40169280","since":"2015-02-21","amended_by":"BGBl. II Nr. 27/2015"} -->
 
 **2. TEIL**
 **Ausgestaltung, Betrieb und Benützung von Schifffahrtsanlagen**
@@ -67,9 +67,11 @@ ein Hafen, der auch gewerblichen Zwecken dient, gilt nicht als Sporthafen;
 (7) Ausgestaltung und Einrichtung von Sonderländen sind im Einzelfall von der Behörde entsprechend dem Verwendungszweck und unter Bedachtnahme auf die Erfordernisse des § 49 des Schifffahrtsgesetzes festzulegen.
 (8) An Umschlagsländen und Versorgungsländen mit einem Umschlag von mindestens 50000 t pro Jahr sind Einrichtungen für die Aufnahme von Abfällen, Ölen, Ölrückständen und ölhältigem Wasser gemäß § 9 Abs. 3 bis 9 sowie nach Maßgabe des § 9 Abs. 12 zu errichten und zu betreiben.
 (9) Bei der Errichtung neuer und bei der Änderung bestehender Kaimauern und Dalbenanlagen sind die Bestimmungen der Europäischen Norm ÖNORM EN 14329 („Fahrzeuge der Binnenschifffahrt – Einrichtung von Liege- und Umschlagplätzen“ vom 1. Juli 2004) so weit wie möglich zu berücksichtigen.
+(10) Bei der Errichtung einer neuen oder bei Änderung einer bestehenden Lände sowie bei der Instandhaltung einer Lände dürfen nur brauchbare und dem Stand der Technik entsprechende Bauprodukte im Sinne des Bauproduktegesetzes, BGBl. I Nr. 55/1997 in der jeweils geltenden Fassung, verwendet werden.
+(11) Dies gilt sinngemäß für Arbeiten zu Regulierung, Instandhaltung und Ausbau der Wasserstraßen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40101367","since":"2008-08-28"} -->
+<!-- {"label":"§ 5","id":"NOR40169281","since":"2015-02-21","amended_by":"BGBl. II Nr. 27/2015"} -->
 
 **Betrieb und Benützung von Länden**
 § 5. (1) An öffentlichen Länden dürfen nur Güter im Zusammenhang mit einer Umschlagstätigkeit gelagert werden.
@@ -77,24 +79,24 @@ ein Hafen, der auch gewerblichen Zwecken dient, gilt nicht als Sporthafen;
 (3) Für Betrieb und Benützung von Sonderländen sind im Einzelfall von der Behörde entsprechend dem Verwendungszweck und unter Bedachtnahme auf die Erfordernisse des § 49 des Schifffahrtsgesetzes über die Bestimmungen dieser Verordnung hinausgehende Maßnahmen anzuordnen.
 (4) Im Bereich öffentlicher Länden ist das Fischen mit Netzen, Reusen oder Fischkästen oder von einem Fahrzeug oder Schwimmkörper aus verboten.
 (5) Öffentliche Umschlagsländen dürfen von Fahrzeugen, die nicht umschlagen, nur in dem Ausmaß benützt werden, als dadurch der Umschlag nicht gestört wird.
-(6) An Länden dürfen Fahrzeuge und Verbände, die die Kennzeichen gemäß den §§ 3.14 und 3.32 der Wasserstraßen-Verkehrsordnung, BGBl. II Nr. 248/2005 in der geltenden Fassung, führen, nur am stromabwärtigen Teil der Lände stillliegen, soweit dies nach den örtlichen Umständen oder im Hinblick auf die Belegung der Lände durch andere Fahrzeuge möglich ist.
+(6) An Länden dürfen Fahrzeuge und Verbände, die die Kennzeichen gemäß den § 3.14 der Wasserstraßen-Verkehrsordnung, BGBl. II Nr. 289/2011 in der geltenden Fassung, führen, nur am stromabwärtigen Teil der Lände stillliegen, soweit dies nach den örtlichen Umständen oder im Hinblick auf die Belegung der Lände durch andere Fahrzeuge möglich ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40101368","since":"2008-08-28"} -->
+<!-- {"label":"§ 6","id":"NOR40169282","since":"2015-02-21","amended_by":"BGBl. II Nr. 27/2015"} -->
 
 **Zusätzliche Bestimmungen für Versorgungsländen**
 § 6. (1) Die Versorgung von Fahrzeugen oder Schwimmkörpern mit Treibstoffen und Betriebsstoffen, ausgenommen durch Bunkerschiffe, darf nur an hierfür geeigneten Länden erfolgen. Die Eignung ist der Behörde vom Bewilligungsinhaber anzuzeigen. Dabei ist eine geeignete Zufahrtsmöglichkeit und eine Sicherungsmöglichkeit der Schlauchleitungen gegen mechanische Beschädigungen darzustellen und die Betriebsvorschrift gemäß § 54 des Schifffahrtsgesetzes vorzulegen.
 (2) Auf die Eignung gemäß Abs. 1 ist in der schifffahrtspolizeilichen Kennzeichnung hinzuweisen.
-(3) Sofern an einer Versorgungslände Anlagen für die Versorgung von Fahrzeugen und Schwimmkörpern mit Treibstoffen und Betriebsstoffen errichtet werden, gelten die Bestimmungen des § 12 Abs. 2 und 5 sowie § 13 Abs. 3, bis 7, 11 und 16 sinngemäß.
+(3) Sofern an einer Versorgungslände Anlagen für die Versorgung von Fahrzeugen und Schwimmkörpern mit Treibstoffen und Betriebsstoffen errichtet werden, gelten die Bestimmungen des § 12 Abs. 2 und 5 sowie § 13 Abs. 3 bis 7, 11 und 16 sinngemäß.
 (4) Im Bereich von Versorgungsländen sind entsprechende Mengen an Bindemittel bereitzuhalten. Die Art und Menge des Ölbinders sowie die hiefür erforderlichen Lagerplätze sind von der Behörde festzulegen. Dies gilt nicht, wenn sichergestellt ist, dass die Lände nur von Schiffen benutzt wird, die eine ausreichende Menge an Bindemittel mitführen. Die Bindemittel sind entsprechend der Gebrauchsanweisung zu verwenden.
 (5) Während der Durchführung von Betankungen dürfen keine wirksamen Zündquellen vorhanden sein; der Gebrauch von Feuer und offenem Licht sowie das Rauchen sind verboten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40101369","since":"2008-08-28"} -->
+<!-- {"label":"§ 7","id":"NOR40169283","since":"2015-02-21","amended_by":"BGBl. II Nr. 27/2015"} -->
 
 **Zusätzliche Bestimmungen für Länden für gefährliche Güter**
 § 7. (1) Der Umschlag von gefährlichen Gütern darf nur an Umschlagsländen vorgenommen werden, die für den Umschlag dieser Güter bewilligt wurden.
-(2) Im Bereich von Länden für den Umschlag oder das Entgasen entzündbarer flüssiger Stoffe als Massengut dürfen zu Beleuchtungszwecken nur explosionsgeschützt ausgeführte elektrische Betriebsmittel verwendet werden; das Auswechseln der Leuchtkörper darf nur in spannungslosem Zustand möglich sein. Elektrische Steckvorrichtungen dürfen nur in explosionsgeschützter Ausführung verwendet werden. Die Leuchten und Stecker müssen den einschlägigen OEVE-Vorschriften entsprechen.
+(2) Im Bereich von Länden für den Umschlag oder das Entgasen entzündbarer flüssiger Stoffe als Massengut dürfen zu Beleuchtungszwecken nur explosionsgeschützt ausgeführte elektrische Betriebsmittel verwendet werden; das Auswechseln der Leuchtkörper darf nur in spannungslosem Zustand möglich sein. Elektrische Steckvorrichtungen dürfen nur in explosionsgeschützter Ausführung verwendet werden. Die Leuchten und Stecker müssen den einschlägigen ÖVE-Vorschriften entsprechen.
 (3) Im Bereich von Umschlagsländen für flüssige gefährliche Stoffe als Massengut sind der umgeschlagenen Flüssigkeitsmenge entsprechende Mengen an Bindemittel bereitzuhalten. Die Art und Menge des Bindemittels sowie die hiefür erforderlichen Lagerplätze sind von der Behörde festzulegen. Die Bindemittel sind entsprechend der Gebrauchsanweisung zu verwenden.
 (4) An Umschlagsländen für gefährliche Güter müssen zum Löschen, insbesondere von Flüssigkeitsbränden, geeignete Feuerlöscheinrichtungen vorhanden sein; deren Art, Anzahl, Leistungsfähigkeit, Aufstellungsort und Kennzeichnung sind von der Behörde festzusetzen. Die Feuerlöscheinrichtungen müssen von einer zur Prüfung von Feuerlöschgeräten anerkannten Stelle als für diesen Zweck geeignet erklärt sein. Handfeuerlöscher müssen der Europäischen Norm ÖNORM EN 3 „Tragbare Feuerlöscher“ entsprechen und plombiert sein; seit dem Zeitpunkt ihrer letzten Überprüfung dürfen nicht mehr als zwei Jahre verstrichen sein.
 (5) Für Umschlagsländen für gefährliche Güter ist eine Brandschutzordnung zu erstellen.
@@ -104,9 +106,10 @@ ein Hafen, der auch gewerblichen Zwecken dient, gilt nicht als Sporthafen;
 (9) Während des Umschlages gefährlicher Güter und während des Entgasens der Ladetanks von Fahrzeugen dürfen sich an Land entlang der Lände innerhalb einer Sicherheitszone von 10 m rund um die Fahrzeuge und die Umschlagspontons nur Personen aufhalten, die mit diesen Arbeiten beschäftigt sind. Während der Arbeiten ist das Befahren der Sicherheitszone entlang der Lände mit Straßen- oder Schienenfahrzeugen verboten. Auf die Sicherheitszone und auf die genannten Verbote ist an allen Zugängen zur Lände durch die Schilder „Feuer, offenes Licht und Rauchen verboten“ und „Zutritt für Unbefugte verboten“ gemäß Anhang 1 der Kennzeichnungsverordnung-KennV, BGBl. II Nr. 101/1997, hinzuweisen. Während des Umschlags ist die Sicherheitszone durch eine deutlich sichtbare Absperrung zu sichern, sofern das Gelände nicht weiträumiger gesichert ist.
 (10) Motorfahrzeuge, die mit gefährlichen Gütern als Massengut beladene Tankfahrzeuge oder Fahrzeuge, die mit solchen Flüssigkeiten beladen waren und deren Ladetanks nicht entgast sind, an einer Lände für den Umschlag oder das Entgasen dieser Stoffe abstellen oder von dort wegholen, dürfen an dieser Lände nicht stillliegen.
 (11) An Länden dürfen mit gefährlichen Gütern beladene Fahrzeuge oder Fahrzeuge, die mit solchen Gütern beladen waren und deren Ladetanks nicht entgast sind, nicht länger als acht Tage stillliegen. In Notfällen kann diese Frist von den gemäß § 38 Abs. 2 des Schifffahrtsgesetzes zuständigen Organen im unumgänglichen Ausmaß verlängert oder verkürzt werden.
+(12) Im Bereich von Länden für das Verheften von Schiffen, die einen oder mehrere blaue Kegel gemäß § 3.14 der Wasserstraßen-Verkehrsordnung führen, an Senkrechtverbauten sind am Ufer in einem Bereich von 10 m von der Kaikante Feuer, offenes Licht und Rauchen verboten. Insbesondere im Bereich von landseitig öffentlich zugänglichen Länden kann auf dieses Verbot durch die Schilder „Feuer, offenes Licht und Rauchen verboten“ gemäß Anhang 1 der Kennzeichnungsverordnung – KennV, BGBl. II Nr. 101/1997, hingewiesen werden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40101370","since":"2008-08-28"} -->
+<!-- {"label":"§ 8","id":"NOR40169284","since":"2015-02-21","amended_by":"BGBl. II Nr. 27/2015"} -->
 
 **Häfen**
 § 8. (1) Bei der Bewilligung eines Hafens hat die Behörde die örtliche Lage und Ausdehnung des Hafens, seinen Verwendungszweck sowie erforderlichenfalls Beschränkungen hinsichtlich der Arten von Fahrzeugen oder Schwimmkörpern, die den Hafen benützen dürfen, festzusetzen.
@@ -117,13 +120,14 @@ ein Hafen, der auch gewerblichen Zwecken dient, gilt nicht als Sporthafen;
 (6) Für Häfen ist eine Brandschutzordnung, allenfalls als Teil der Betriebsvorschrift, zu erstellen.
 (7) Abweichend von Abs. 5 muss in privaten Sporthäfen gewährleistet sein, dass die Feuerwehr im Falle eines Einsatzes den Hafen in kürzestmöglicher Zeit erreichen kann.
 (8) In der Zeit vom 15. Dezember bis 15. März ist in öffentlichen Häfen mit Umschlag sowie in solchen öffentlichen Schutzhäfen, die mehr als zehn Fahrzeuge mit einer Wasserverdrängung von je mindestens 1000 m3 aufnehmen können, durch die Einrichtung eines Eisbrechdienstes dafür zu sorgen, dass alle Fahrzeuge solange wie möglich ein- und auslaufen können. Anstelle des Eisbrechens durch Eisbrecher können andere Einrichtungen verwendet oder Maßnahmen getroffen werden, die die gleiche Wirksamkeit besitzen, ohne die Sicherheit der Schifffahrt oder von Personen zu beeinträchtigen oder das Gewässer zu verunreinigen. Befindet sich der Hafen in einer Stauhaltung zwischen zwei Schleusen, so kann das Eisbrechen unterbleiben, solange beide Schleusen nicht betrieben werden.
+(9) Bei der Errichtung, Änderung oder Instandhaltung von Häfen gilt § 4 Abs. 10 und 11 sinngemäß.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40101371","since":"2008-08-28"} -->
+<!-- {"label":"§ 9","id":"NOR40169285","since":"2015-02-21","amended_by":"BGBl. II Nr. 27/2015"} -->
 
 **Einrichtungen für die Schifffahrttreibenden in Häfen**
 § 9. (1) In Häfen sind für den Bedarf der Schifffahrttreibenden Trinkwasserentnahmestellen in einer der Größe des Hafens entsprechenden Anzahl zu errichten und zu erhalten. Auf diese Entnahmestellen ist durch Anbringung eines Schifffahrtszeichens hinzuweisen. Die Trinkwasserentnahmestellen dürfen nur aus Brunnen oder Leitungsnetzen gespeist werden, deren Wasser für den menschlichen Genuss geeignet ist.
-(2) In Häfen muss für die Schifffahrttreibenden eine dem Umfang der Benützung des Hafens entsprechende Zahl von Abortanlagen gemäß Arbeitsstättenverordnung AStV, BGBl. II Nr. 368/1998, zur Verfügung stehen; diese Anlagen müssen auch für das Entleeren und Reinigen von Fäkalienbehältern geeignet sein. Auf die Einrichtungen ist durch deutlich sichtbare, allgemein verständliche Zeichen hinzuweisen.
+(2) In Häfen muss für die Schifffahrttreibenden eine dem Umfang der Benützung des Hafens entsprechende Zahl von Abortanlagen gemäß Arbeitsstättenverordnung AStV, BGBl. II Nr. 368/1998 in der Fassung BGBl. II Nr. 256/2009, zur Verfügung stehen; diese Anlagen müssen auch für das Entleeren und Reinigen von Fäkalienbehältern geeignet sein. Auf die Einrichtungen ist durch deutlich sichtbare, allgemein verständliche Zeichen hinzuweisen.
 (3) In Häfen müssen für die Aufnahme von Abfällen (Küchenabfälle, nicht ölhältige Ladungsreste, unbrauchbare Teile der Schiffsausrüstung usw.), die auf den Fahrzeugen anfallen, ausreichende Einrichtungen errichtet und betrieben werden, die so ausgestaltet sein müssen, dass sie leicht zu handhaben sind, keine Verunreinigung der Gewässer hervorrufen sowie keine gesundheitsschädigenden Wirkungen auf die Umgebung und keine Belästigung der Umgebung (zB durch Geruch, Staub) verursachen. Diese angefallenen Abfälle sind ordnungsgemäß zu sammeln und zu behandeln. Auf die Einrichtungen ist durch deutlich sichtbare, allgemein verständliche Zeichen hinzuweisen.
 (4) In Häfen sind Aufnahmeeinrichtungen für Öle, Ölrückstände oder ölhältige Wässer mit einem solchen Fassungsvermögen zu errichten und zu betreiben, dass der an Bord der Fahrzeuge anfallende ölhältige Abfall jederzeit dorthin abgegeben werden kann. Die an die Aufnahmeeinrichtungen abgegebenen Öle, Ölrückstände und ölhältigen Wässer sind ordnungsgemäß zu sammeln und zu behandeln. Aufnahmeeinrichtungen sind entweder hochwasserfrei aufzustellen oder hochwassersicher zu verankern und zu verschließen oder so auszugestalten, dass sie bei Hochwasser an sichere Stellen gebracht werden können. Auf die Aufnahmeeinrichtungen ist durch deutlich sichtbare, allgemein verständliche Zeichen hinzuweisen; die Zeichen sind so anzubringen, dass sie bei Tag von vorbeifahrenden Fahrzeugen aus gelesen werden können.
 (5) Die Aufnahmeeinrichtungen müssen mit selbst ansaugenden Pumpen ausgestattet und so ausgestaltet sein, dass bei der Einbringung und Lagerung der in Abs. 4 genannten Stoffe diese weder in das Gewässer noch in den Boden eindringen können. Pumpen, Rohrleitungen und Schläuche müssen dicht, Rohrleitungen außerdem fest verlegt und geerdet sein; sie müssen jährlich einer Druckprobe unterzogen werden, wobei § 13 Abs. 4 sinngemäß anzuwenden ist. Das wasserseitige Ende der Übernahmeleitung muss eine dicht schließende Absperrvorrichtung und eine Flanschverbindung gemäß der Europäischen Norm ÖNORM EN 1305 „Fahrzeuge der Binnenschifffahrt – Anschlüsse für die Abgabe von Ölrückständen“ vom 1. März 1996 aufweisen. Die Übernahmestelle ist so auszugestalten, dass beim An- und Abschrauben von Schläuchen die Stoffe nicht in das Gewässer gelangen können; erforderlichenfalls sind Auffangtassen vorzusehen.
@@ -131,10 +135,10 @@ ein Hafen, der auch gewerblichen Zwecken dient, gilt nicht als Sporthafen;
 (7) Beim Entleeren der Aufnahmeeinrichtungen sowie bei deren Transport, bei der Verwertung oder Vernichtung der in Abs. 4 genannten Stoffe müssen alle Manipulationen derart durchgeführt werden, dass weder das Gewässer noch das Ufer verunreinigt werden. Werden beim Einbringen der Stoffe Fahrzeuge mit den Aufnahmeeinrichtungen durch Schläuche verbunden, so müssen die Fahrzeuge so festgemacht werden, dass die Schläuche nicht geknickt oder durch Zug beansprucht werden können.
 (8) Die Aufnahmeeinrichtungen sind so zu errichten und zu betreiben, dass die Sicherheit der Schifffahrt oder von Personen, die Ordnung der Schifffahrt und die Flüssigkeit des Schiffsverkehrs nicht beeinträchtigt werden.
 (9) Die zur Benützung von Aufnahmeeinrichtungen vorgesehenen Landungsplätze dürfen nur von Fahrzeugen benützt werden, die Öle, Ölrückstände oder ölhältige Wässer abgeben wollen.
-(10) Unternehmen, die zur Ausübung ihres Betriebes eine gesonderte Wasserfläche im Hafen benötigen (zB Schiffswerften und -reparaturbetriebe, Schiffsausrüstungsbetriebe, Bunkerstationen), ist in öffentlichen Häfen eine Wasserfläche im erforderlichen Umfang zuzuweisen, jedoch nur soweit, dass der Schiffsverkehr im Hafen nicht behindert wird. Die gemäß § 38 Abs. 2 des Schifffahrtsgesetzes zuständigen Organe können jedoch bei Platzmangel im Hafen auch Fahrzeugen, die das Unternehmen nicht in Anspruch nehmen, die Belegung dieser Wasserflächen gestatten, soweit dadurch die Erfordernisse des Arbeitnehmerschutzes gewahrt werden und der Betrieb des Unternehmens nicht wesentlich behindert wird.
+(10) Unternehmen, die zur Ausübung ihres Betriebes eine gesonderte Wasserfläche im Hafen benötigen (zB Schiffswerften und reparaturbetriebe, Schiffsausrüstungsbetriebe, Bunkerstationen), ist in öffentlichen Häfen eine Wasserfläche im erforderlichen Umfang zuzuweisen, jedoch nur soweit, dass der Schiffsverkehr im Hafen nicht behindert wird. Die gemäß § 38 Abs. 2 des Schifffahrtsgesetzes zuständigen Organe können jedoch bei Platzmangel im Hafen auch Fahrzeugen, die das Unternehmen nicht in Anspruch nehmen, die Belegung dieser Wasserflächen gestatten, soweit dadurch die Erfordernisse des Arbeitnehmerschutzes gewahrt werden und der Betrieb des Unternehmens nicht wesentlich behindert wird.
 (11) Elektrischer Strom, der für Beheizung, Beleuchtung, Reparaturen oder für sonstige Zwecke der Fahrzeuge benötigt wird, darf nur aus den hiefür bestimmten Stromanschlussstellen entnommen werden; an diesen sind Stromart (Gleich- oder Wechselstrom), Spannung und Stromstärke anzugeben. Für die Leitung des Stromes von den Stromanschlussstellen zu den Fahrzeugen dürfen nur wasserdichte Kabel mit wasserdichten Kupplungen verwendet werden. Die Kabel sind außerhalb des Verkehrsbereiches zu führen, und zwar so, dass sie nicht über scharfe Kanten zu liegen kommen, nicht scheuern, nicht geknickt oder durch Zug beansprucht werden können und den durch den wechselnden Wasserstand hervorgerufenen Höhenschwankungen der Bordanschlussstelle folgen können.
 (12) Die Verpflichtung zur Errichtung und zum Betrieb von selbst ansaugenden Pumpen für die Übernahme von Ölen, Ölrückständen und ölhältigem Wasser gemäß Abs. 5 sowie die Verpflichtung zur Übernahme und Entsorgung von ölhaltigem Wasser entfallen, wenn sich die Hafenverwaltung nachweislich an einem übergreifenden System zur Erfassung dieser Abfälle auf österreichischen Wasserstraßen beteiligt. Die Verpflichtung zur Errichtung von Aufnahmeeinrichtungen für Öle und Ölrückstände gemäß Abs. 4 bleibt davon unberührt.
-(13) Andere Sonderabfälle gemäß § 9.01 Z 2 lit. j der Wasserstraßen-Verkehrsordnung sind bei Bedarf gegen Voranmeldung zu übernehmen und ordnungsgemäß zu sammeln und zu behandeln.
+(13) Andere Sonderabfälle gemäß § 10.01 Z 3 lit. e der Wasserstraßen-Verkehrsordnung sind bei Bedarf gegen Voranmeldung zu übernehmen und ordnungsgemäß zu sammeln und zu behandeln.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40101372","since":"2008-08-28"} -->
@@ -180,7 +184,7 @@ Die Verbote gemäß Z 6, 8 und 10 gelten nicht für Bedienstete der Hafenverwalt
 (11) Sind gefährliche Güter in das Gewässer gelangt, so hat der Verursacher dies unverzüglich den Organen gemäß § 38 Abs. 2 des Schifffahrtsgesetzes und der Hafenverwaltung zu melden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40169286","since":"2015-01-01","amended_by":"BGBl. II Nr. 27/2015"} -->
+<!-- {"label":"§ 12","id":"NOR40169300","since":"2015-02-21","amended_by":"BGBl. II Nr. 27/2015"} -->
 
 **Umschlagsanlagen für gefährliche Güter**
 § 12. (1) Der Umschlag von gefährlichen Gütern als Massengut darf nur mit hiefür geeigneten Umschlagsanlagen erfolgen; diese müssen durch eine fachkundige Person gemäß § 5 Abs. 3 des Arbeitnehmer-Innenschutzgesetzes abgenommen und mindestens jährlich durch eine fachkundige Person gemäß des ArbeitnehmerInnenschutzgesetzes überprüft werden, soweit die Arbeitnehmerschutzvorschriften nicht strengere Vorschriften enthalten.
@@ -193,7 +197,7 @@ Die Verbote gemäß Z 6, 8 und 10 gelten nicht für Bedienstete der Hafenverwalt
 (8) Während des Ladens und Löschens von explosiven Stoffen und Gegenständen mit Explosivstoff der Klasse 1, Unterklassen 1.1, 1.2, 1.3, 1.5 oder 1.6 dürfen keine Radio- oder Radarsender verwendet werden. Dies gilt nicht für UKW-Sender des Schiffes, in Kränen oder in der Nähe des Schiffes, sofern die Leistung des UKW-Senders 25 W nicht übersteigt und sich kein Teil seiner Antenne innerhalb eines Abstandes von 2,00 m von den vorgenannten Stoffen befindet.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40101375","since":"2008-08-28"} -->
+<!-- {"label":"§ 13","id":"NOR40169287","since":"2015-02-21","amended_by":"BGBl. II Nr. 27/2015"} -->
 
 **Zusätzliche Bestimmungen für Umschlagsanlagen für flüssige gefährliche Stoffe als Massengut und Versorgungsanlagen**
 § 13. (1) Umschlagsanlagen für flüssige gefährliche Güter als Massengut, die nicht mit Wasser mischbar sind, dürfen außerhalb von Häfen nur dann neu errichtet oder wesentlich geändert werden und frühere derartige Anlagen dürfen nur dann wieder verwendet werden, wenn die Ausbreitung dieser Güter nach einem Austritt während des Umschlags durch technische Einrichtungen verhindert wird.
@@ -202,26 +206,26 @@ Die Verbote gemäß Z 6, 8 und 10 gelten nicht für Bedienstete der Hafenverwalt
 - 2. Versagen der automatischen Überfüllsicherung, wobei vom Betreiber der Umschlagsanlage die maximale Zeit bis zum manuellen Stopp der Pumpen darzustellen ist.
 Außerdem sind in dem Nachweis Wasserstände und Strömungsgeschwindigkeiten im Bereich zwischen Regulierungsniederwasser gemäß § 22 und dem höchsten Wasserstand, bei dem ein Umschlag stattfindet, und die jeweils ungünstigsten Bedingungen hinsichtlich der Wasser- und Lufttemperatur zu berücksichtigen.
 (3) Für die Leitung flüssiger gefährlicher Güter von Land zu Umschlagsanlagen und umgekehrt dürfen nur Rohrleitungen verwendet werden, die fest in Rohrkanälen oder auf Rohrbrücken verlegt und geerdet sind. Die Verwendung von Schläuchen für solche Zwecke ist nur nach Maßgabe des Abs. 5 zulässig. Das wasserseitige Endstück der Rohrleitungen muss mit einem Schnellverschluss versehen sein.
-(4) Die für das Laden und Löschen, die Abgabe von Schiffsbetriebsstoffen und die Abgabe von Ladungsresten benutzten Schläuche und Schlauchleitungen müssen der Europäischen Norm ÖNORM EN 12115 „Gummi- und Kunststoffschläuche und –schlauchleitungen für flüssige oder gasförmige Chemikalien – Spezifikation“ vom 1. August 1999 entsprechen. Sie müssen innerhalb eines Jahres entsprechend den Angaben des jeweiligen Herstellers durch ihn oder durch hierfür von der zuständigen Behörde zugelassene Personen nach Tabelle 6 der ÖNORM EN 12115 geprüft werden. Eine Bescheinigung über diese Prüfung muss sich auf der Anlage befinden.
+(4) Die für das Laden und Löschen, die Abgabe von Schiffsbetriebsstoffen und die Abgabe von Ladungsresten benutzten Schläuche und Schlauchleitungen müssen der Europäischen Norm ÖNORM EN 12115, Gummi- und Kunststoffschläuche und schlauchleitungen für flüssige oder gasförmige Chemikalien – Anforderungen, vom 1. Oktober 2011 entsprechen. Sie müssen innerhalb eines Jahres entsprechend den Angaben des jeweiligen Herstellers durch ihn oder durch hierfür von der zuständigen Behörde zugelassene Personen nach Tabelle 6 der ÖNORM EN 12115 geprüft werden. Eine Bescheinigung über diese Prüfung muss sich auf der Anlage befinden.
 (5) Schläuche dürfen nur für die Verbindung der Umschlagsanlage mit dem Fahrzeug sowie für die Verbindung beweglicher Teile der Anlage untereinander oder mit der Rohrleitung an Land verwendet werden.
 (6) Die Leitungsverbindung zwischen dem Fahrzeug, der Umschlagsanlage und der Rohrleitung an Land muss dicht sein. Beim Auftreten von Undichtheiten ist der Umschlag sofort und so lange zu unterbrechen, bis die Leitung gedichtet ist. Das wasserseitige Endstück der Leitung muss so ausgebildet sein, dass beim An- oder Abschrauben der biegsamen Schlauchleitung an ein Fahrzeug flüssige gefährliche Stoffe nicht ins Wasser gelangen können.
-(7) Für Förderpumpen der Umschlagsanlagen gilt die Gefahrgut-Tankfahrzeugverordnung 1988, BGBl. Nr. 449 idF BGBl. Nr. 167/1990, sinngemäß. Abweichend von dieser Verordnung ist jedoch auch die Verwendung dampfbetriebener Pumpen zulässig.
+(7) Für Förderpumpen der Umschlagsanlagen gilt das Gefahrgutbeförderungsgesetz, BGBl. I Nr. 145/1998 in der geltenden Fassung, sinngemäß. Abweichend von dieser Verordnung ist jedoch auch die Verwendung dampfbetriebener Pumpen zulässig.
 (8) Rohrleitungen, die unter Druck stehen können, müssen mit Manometern ausgerüstet sein.
 (9) Bevor die zum Umschlag dienende Schlauchleitung an das Fahrzeug angeschlossen wird, muss das Fahrzeug mit den an Land befindlichen Rohrleitungen, die geerdet sein müssen, elektrisch leitend verbunden sein. Diese leitende Verbindung darf erst nach Lösung der Schlauchanschlüsse wieder entfernt werden.
-(10) Mit dem Laden und Löschen darf nicht angefangen werden, solange nicht eine Prüfliste gemäß 8.6.3 der Anlage zur ADN-Verordnung für das betreffende Umschlaggut ausgefüllt worden ist und die Fragen 1 bis 18 der Prüfliste zur Bestätigung mit “X” angekreuzt sind. Nicht zutreffende Fragen sind zu streichen. Die Liste muss in zweifacher Ausfertigung ausgefüllt und vom Schiffsführer oder von einer von ihm beauftragten Person an Bord sowie von der an der Landanlage für den Umschlag verantwortlichen Person unterschrieben werden. Können nicht alle zutreffenden Fragen mit “JA” beantwortet werden, ist der Umschlag nur mit Zustimmung der Schifffahrtsaufsicht gestattet.
+(10) Mit dem Laden und Löschen darf nicht angefangen werden, solange nicht eine Prüfliste gemäß 8.6.3 der dem ADN beigefügten Verordnung für das betreffende Umschlaggut ausgefüllt worden ist und die Fragen 1 bis 18 der Prüfliste zur Bestätigung mit „X“ angekreuzt sind. Nicht zutreffende Fragen sind zu streichen. Die Liste muss in zweifacher Ausfertigung ausgefüllt und vom Schiffsführer oder von einer von ihm beauftragten Person an Bord sowie von der an der Landanlage für den Umschlag verantwortlichen Person unterschrieben werden. Können nicht alle zutreffenden Fragen mit „JA“ beantwortet werden, ist der Umschlag nur mit Zustimmung der Schifffahrtsaufsicht gestattet.
 (11) Während des Umschlages hat sich eine mit den Betriebseinrichtungen vertraute Bedienungsperson ständig bei den Absperrvorrichtungen der Umschlagsanlage aufzuhalten; sie muss bei Überfüllen der Tanks, Undichtwerden der Leitung oder sonstigen Vorfällen, bei denen gefährliche Stoffe austreten oder auszutreten drohen, das Füllen oder Entleeren sofort unterbrechen.
 (12) Der Umschlag flüssiger gefährlicher Stoffe mit am Fahrzeug befindlichen Druckpumpen ist verboten; dieses Verbot gilt nicht
-  - 1. wenn für das Fahrzeug eine behördliche Bescheinigung eines Mitgliedstaates der Europäischen Union oder einer Vertragspartei des Übereinkommens über die internationale Beförderung gefährlicher Güter auf Binnenwasserstraßen (ADN-Übereinkommen) vorliegt, dass das Fahrzeug für einen derartigen Umschlag zugelassen ist;
-  - 2. für Leichterungen von Fahrzeug zu Fahrzeug in Notfällen.
+- 1. wenn für das Fahrzeug eine behördliche Bescheinigung eines Mitgliedstaates der Europäischen Union oder einer Vertragspartei des Übereinkommens über die internationale Beförderung gefährlicher Güter auf Binnenwasserstraßen (ADN-Übereinkommen) vorliegt, dass das Fahrzeug für einen derartigen Umschlag zugelassen ist;
+- 2. für Leichterungen von Fahrzeug zu Fahrzeug in Notfällen.
 (13) Es ist verboten, während des Ladens und Löschens von entzündbaren flüssigen Stoffen als Massengut sowie während des Entgasens und der Reinigung der Ladetanks von Fahrzeugen, in denen solche Stoffe geladen waren, in dem im § 7 Abs. 9 genannten Sicherheitsstreifen
-  - 1. elektrische Handlampen oder andere tragbare elektrische Lampen zu benützen, die nicht explosionsgeschützt sind und bei denen das Auswechseln der Glühlampen nicht ausschließlich in spannungslosem Zustand erfolgen kann;
-  - 2. elektrische Heizapparate zu benützen, die nicht ausdrücklich für diesen Verwendungszweck zugelassen sind;
-  - 3. mit Funken bildenden Werkzeugen zu hantieren;
-  - 4. wirksame Zündquellen mitzuführen.
+- 1. elektrische Handlampen oder andere tragbare elektrische Lampen zu benützen, die nicht explosionsgeschützt sind und bei denen das Auswechseln der Glühlampen nicht ausschließlich in spannungslosem Zustand erfolgen kann;
+- 2. elektrische Heizapparate zu benützen, die nicht ausdrücklich für diesen Verwendungszweck zugelassen sind;
+- 3. mit Funken bildenden Werkzeugen zu hantieren;
+- 4. wirksame Zündquellen mitzuführen.
 Dieses Verbot gilt auch, wenn noch nicht entgaste Ladetanks solcher Fahrzeuge geöffnet werden.
-(14) Die beim Beladen austretenden Gas/Luftgemische von Stoffen, für die in 3.2, Tabelle C, Spalte 7 der Anlage zur ADN-Verordnung ein geschlossenes Schiff gefordert wird, sind über eine Gasrückführ- oder Gaspendelleitung an Land abzuführen.
-(15) Gasrückführ- oder Gaspendelleitungen für Stoffe, für die gemäß 3.2, Tabelle C, Spalte 17 der Anlage zur ADN-Verordnung Explosionsschutz erforderlich ist, müssen so ausgeführt sein, dass das Schiff gegen Detonation und Flammendurchschlag von Land aus geschützt wird.
-(16) Zum Anschluss der Grenzwertgeber gemäß 9.3.3.21.1 d) der Anlage zur ADN-Verordnung ist eine von der Umschlagsanlage gespeiste Stromschleife vorzusehen, die durch das binäre Signal des Grenzwertgebers unterbrochen wird und landseitige Maßnahmen gegen ein Überlaufen beim Beladen einleitet. Ein Kabel mit einem zweipoligen wasserdichten Gerätestecker zum Anschluss an die schiffsseitige Kupplungssteckvorrichtung nach EN 60309-2:1999 für Gleichstrom von 40 bis 50 V, Kennfarbe weiß, Lage der Hilfsnase 10h, ist in unmittelbarer Nähe der Anschlüsse der Lade- und Löschleitungen vorzusehen.
+(14) Die beim Beladen austretenden Gas/Luftgemische von Stoffen, für die in 3.2, Tabelle C, Spalte 7 der dem ADN beigefügten Verordnung ein geschlossenes Schiff gefordert wird, sind über eine Gasrückführ- oder Gaspendelleitung an Land abzuführen.
+(15) Gasrückführ- oder Gaspendelleitungen für Stoffe, für die gemäß 3.2, Tabelle C, Spalte 17 der dem ADN beigefügten Verordnung Explosionsschutz erforderlich ist, müssen so ausgeführt sein, dass das Schiff gegen Detonation und Flammendurchschlag von Land aus geschützt wird.
+(16) Zum Anschluss der Grenzwertgeber gemäß 9.3.3.21.1 d) der dem ADN beigefügten Verordnung ist eine von der Umschlagsanlage gespeiste Stromschleife vorzusehen, die durch das binäre Signal des Grenzwertgebers unterbrochen wird und landseitige Maßnahmen gegen ein Überlaufen beim Beladen einleitet. Ein Kabel mit einem zweipoligen wasserdichten Gerätestecker zum Anschluss an die schiffsseitige Kupplungssteckvorrichtung nach ÖVE/ÖNORM EN 60309-2, Stecker, Steckdosen und Kupplungen für industrielle Anwendungen – Teil 2: Anforderungen und Hauptmaße für die Austauschbarkeit von Stift- und Buchsensteckvorrichtungen (IEC 60309-2:1999 + A1:2005, modifiziert + A2:2012), vom 1. März 2013 für Gleichstrom von 40 bis 50 V, Kennfarbe weiß, Lage der Hilfsnase 10h, ist in unmittelbarer Nähe der Anschlüsse der Lade- und Löschleitungen vorzusehen.
 (17) Die Übernahme von flüssigen, unverpackten öl- und fetthaltigen Schiffsbetriebsabfällen darf nur im Saugbetrieb erfolgen.
 (18) Für die Übernahme von Ladungsresten (efficient stripping) müssen geeignete Anschlüsse vorhanden sein.
 
@@ -238,20 +242,20 @@ Dieses Verbot gilt auch, wenn noch nicht entgaste Ladetanks solcher Fahrzeuge ge
 (7) An schwimmenden Schifffahrtsanlagen müssen Name und Wohnsitz (Sitz) des Bewilligungsinhabers angegeben sein.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40101377","since":"2008-08-28"} -->
+<!-- {"label":"§ 15","id":"NOR40169288","since":"2015-02-21","amended_by":"BGBl. II Nr. 27/2015"} -->
 
 **Schwimmende Anlagen zur Lagerung gefährlicher Stoffe**
-§ 15. Die Lagerung von brennbaren Flüssigkeiten gemäß Anhang I der Richtlinie 96/82/EG zur Beherrschung der Gefahren bei schweren Unfällen mit gefährlichen Stoffen, ABl. Nr. L 10 vom 14.01.1997, S. 13, in der Fassung der Richtlinie 2003/105/EG, ABl. Nr. L 345 vom 31.12.2003, S. 97, in schwimmenden Anlagen ist nur für Versorgungsanlagen zulässig, deren Lagerungsvolumen die in Anhang I der Richtlinie 96/82/EG festgelegten Schwellenwerte unterschreitet. Die Lagerung der übrigen in Anhang I der Richtlinie 96/82/EG angeführten gefährlichen Stoffe in schwimmenden Anlagen ist verboten.
+§ 15. Die Lagerung von brennbaren Flüssigkeiten gemäß Anhang I der Richtlinie 2012/18/EU zur Beherrschung der Gefahren schwerer Unfälle mit gefährlichen Stoffen, zur Änderung und anschließenden Aufhebung der Richtlinie 96/82/EG, ABl. Nr. L 197 vom 24.7.2012, in schwimmenden Anlagen ist nur für Versorgungsanlagen und für Anlagen zur Übernahme von Schiffsbetriebsabfällen und Abfällen aus dem Ladungsbereich zulässig, deren Lagerungsvolumen die in Anhang I der Richtlinie 2012/18/EU festgelegten Schwellenwerte unterschreitet. Die Lagerung der übrigen in Anhang I der Richtlinie 2012/18/EU angeführten gefährlichen Stoffe in schwimmenden Anlagen ist verboten.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40101378","since":"2008-08-28"} -->
+<!-- {"label":"§ 16","id":"NOR40169289","since":"2015-02-21","amended_by":"BGBl. II Nr. 27/2015"} -->
 
 **Schwimmende Anlagen zur Lagerung entzündbarer flüssiger gefährlicher Güter**
 § 16. (1) Schwimmkörper schwimmender Versorgungsanlagen müssen zur Gänze aus Stahl gebaut und durch Schotte unterteilt ist.
-(2) Entzündbare flüssige Stoffe gemäß ADN-Verordnung müssen in dichten Metalltanks gelagert werden, die in dem Schwimmkörper der Anlage unverschiebbar, jedoch lösbar eingebaut sind. Die Wände des den Tank umgebenden Schwimmkörpers dürfen nicht zugleich Wände des Tanks sein.
+(2) Entzündbare flüssige Stoffe gemäß ADN müssen in dichten Metalltanks gelagert werden, die in dem Schwimmkörper der Anlage unverschiebbar, jedoch lösbar eingebaut sind. Die Wände des den Tank umgebenden Schwimmkörpers dürfen nicht zugleich Wände des Tanks sein.
 (3) Der Teil des Schwimmkörpers, in dem die Tanks gemäß Abs. 2 eingebaut sind, muss eine öldichte Wanne bilden.
 (4) Das Deck des Schwimmkörpers über den Tanks muss wasserdicht, jedoch lösbar sein. Der Zwischenraum zwischen den Tanks und der Wanne des Schwimmkörpers ist entweder mit ölresistenten Füllstoffen dicht zu verfüllen oder zur Gänze ständig mit Wasser gefüllt zu halten, oder es sind in der Wanne Einrichtungen einzubauen, die Leckagen und das Entstehen explosiver Gemische verlässlich anzeigen. Im Falle einer solchen Anzeige muss der Zwischenraum so lange zur Gänze mit Wasser gefüllt gehalten werden, bis mit dem Ausbauen der Tanks begonnen wird. Die Wanne ist über Deck zu entlüften. Das Entlüftungsrohr ist mit einer Flammendurchschlagssicherung zu versehen.
-(5) Die Tanks, in denen entzündbare flüssige Stoffe gelagert werden, sind mit selbsttätigen Überfüllsicherungen zu versehen. Es dürfen nur zuverlässig wirkende Überfüllsicherungen verwendet werden, bei denen nach selbsttätiger Sperre der Flüssigkeitszufuhr die Restentleerung der Füllleitung gewährleistet ist. Das Füllen der Tanks mit Pumpen ist verboten. Dieses Verbot gilt nicht für das Befüllen durch ein Bunkerboot gemäß ADN-Verordnung.
+(5) Die Tanks, in denen entzündbare flüssige Stoffe gelagert werden, sind mit selbsttätigen Überfüllsicherungen zu versehen. Es dürfen nur zuverlässig wirkende Überfüllsicherungen verwendet werden, bei denen nach selbsttätiger Sperre der Flüssigkeitszufuhr die Restentleerung der Füllleitung gewährleistet ist. Das Füllen der Tanks mit Pumpen ist verboten. Dieses Verbot gilt nicht für das Befüllen durch ein Bunkerboot gemäß ADN.
 (6) Die Füllleitungen der Tanks sind als Rohrleitungen an Deck des Schwimmkörpers fest zu verlegen. Der Teil des Schwimmkörpers, der die Tanks enthält, ist außen hell und reflektierend zu streichen oder auszugestalten. Die Innenwandungen des Schwimmkörpers im Bereich der Wanne sind mit einem Rost bindenden, mineralölbeständigen Anstrich zu versehen.
 (7) Ist der Zwischenraum zwischen dem Tank und der Wanne des Schwimmkörpers mit Füllstoff gefüllt, muss vom Deck aus ein Kontrollrohr mit ausreichender lichter Weite bis zum tiefsten Punkt der Wanne führen. Das Rohr muss bis 0,05 m über den Boden des Schwimmkörpers reichen; es ist in seiner ganzen Länge unter Deck mit Schlitzen zu versehen. Über Deck ist das Rohr mit einer Kappen-Verschraubung abzuschließen.
 (8) Soll die Anlage als Tankstelle für Fahrzeuge verwendet werden, so ist der Teil des Decks, auf dem sich die Zapfeinrichtungen befinden, mit einem flüssigkeitsdichten Bordrand zu umgeben. Dort anfallende Niederschlagswässer sind über einen im Schwimmkörper eingebauten Ölabscheider abzuleiten. Dieser muss eine selbsttätige Sperre und eine normale Durchflussleistung von mindestens 1 l/s aufweisen.
@@ -262,16 +266,14 @@ Dieses Verbot gilt auch, wenn noch nicht entgaste Ladetanks solcher Fahrzeuge ge
 (13) Die Tanks müssen, wenn die Anlage nicht verwendet wird, insbesondere im Winter, vollkommen entleert und gasfrei gemacht werden.
 (14) Auf dem Schwimmkörper sind mindestens 60 Liter eines wirksamen Wasser abweisenden Bindemittels vorrätig zu halten. Verschüttete Stoffe sind sofort mit Bindemittel zu bedecken. Verbrauchte Bindemittel sind unverzüglich zu entsorgen.
 (15) Schwimmende Versorgungsanlagen müssen mit Aufnahmeeinrichtungen gemäß § 9 Abs. 4 bis 9 ausgestattet sein.
-(16) Für die Anlage und die auf ihr befindlichen Tanks gilt im Übrigen die Gefahrgut-Tankfahrzeugverordnung 1993, BGBl. Nr. 370/1993 in der geltenden Fassung sinngemäß.
-(17) Auf schwimmende Versorgungsanlagen, die für die Lagerung von entzündbaren flüssigen Stoffen mit einem Flammpunkt von 23°C bis 100°C bestimmt sind, dürfen hinsichtlich der Ausgestaltung die Bestimmungen der ADN-Verordnung für Tankfahrzeuge angewendet werden; für solche Anlagen gelten nur die Bestimmungen der Abs. 1, 8 bis 10, 13 und 14.
+(16) Für die Anlage und die auf ihr befindlichen Tanks ist im Übrigen das Gefahrgutbeförderungsgesetz, BGBl. I Nr. 145/1998 in der geltenden Fassung, sinngemäß anzuwenden.
+(17) Auf schwimmende Versorgungsanlagen, die für die Lagerung von entzündbaren flüssigen Stoffen mit einem Flammpunkt von 23°C bis 100°C bestimmt sind, dürfen hinsichtlich der Ausgestaltung die Bestimmungen des ADN für Tankfahrzeuge angewendet werden; für solche Anlagen gelten nur die Bestimmungen der Abs. 1, 8 bis 10, 13 und 14.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40101379","since":"2008-08-28"} -->
+<!-- {"label":"§ 17","id":"NOR40169290","since":"2015-02-21","amended_by":"BGBl. II Nr. 27/2015"} -->
 
 **Landungsanlagen für den Fahrgastverkehr**
-§ 17. (1) Landungsanlagen müssen so fest gebaut sein, dass sie den auftretenden Belastungen standhalten können. Die Teile der Plattform bzw. des Decks schwimmender Landungsanlagen, die von Fahrgästen betreten werden, müssen für eine Flächenbelastung von mindestens 4000 N/m2 gebaut sein. Die Verbindungseinrichtungen schwimmender Anlagen mit dem Ufer (Landstege, Landebrücken) sind,
-- 1. wenn außer mit Fahrgästen noch mit Frachtstücken gerechnet werden muss, wie Fußgängerbrücken der Klasse I,
-- 2. sonst wie Fußgängerbrücken der Klasse II nach ÖNORM B 4002 „Straßenbrücken; allgemeine Grundlagen; Berechnung und Ausführung der Tragwerke“ vom 1. Dezember 1970 in der jeweils geltenden Fassung zu bemessen.
+§ 17. (1) Landungsanlagen müssen so fest gebaut sein, dass sie den auftretenden Belastungen standhalten können. Die Teile der Plattform bzw. des Decks schwimmender Landungsanlagen, die von Fahrgästen betreten werden, müssen für eine Flächenbelastung von mindestens 4000 N/m2 gebaut sein. Die Verbindungseinrichtungen schwimmender Anlagen mit dem Ufer (Landstege, Landebrücken) sind nach dem Stand der Technik wie Fußgängerbrücken zu bemessen. Dies gilt als erfüllt, wenn die Bemessung nach ÖNORM EN 1991-2 „Eurocode 1: Einwirkungen auf Tragwerke, Teil 2: Verkehrslasten auf Brücken“ vom 1. März 2012 in Verbindung mit ÖNORM B 1991-2 „Eurocode 1 – Einwirkungen auf Tragwerke, Teil 2: Verkehrslasten auf Brücken, Nationale Festlegungen zu ÖNORM EN 1991-2 und nationale Ergänzungen“ vom 15. April 2011 erfolgt.
 (2) Schwimmende Landungsanlagen für den Fahrgastverkehr an Gewässern mit starken Wasserstandsschwankungen müssen so ausgestaltet sein, dass sie dem jeweiligen Wasserstand folgen oder angepasst werden können. Schwimmende Landungsanlagen sind mit Schorbäumen oder gleichwertigen technischen Lösungen so beweglich zu gestalten, dass sie den Wasserstandsschwankungen innerhalb des Bereiches, in dem Schiffsverkehr stattfindet, folgen.
 (3) Landungsanlagen für den Fahrgastverkehr müssen so ausgestaltet sein, dass sie auch von Kindern und in ihrer Mobilität eingeschränkten Personen gefahrlos benützt werden können.
 (4) Für Fahrgäste bestimmte Flächen auf der Landungsanlage und Landstege müssen
@@ -280,18 +282,19 @@ Dieses Verbot gilt auch, wenn noch nicht entgaste Ladetanks solcher Fahrzeuge ge
 - 3. eine Schwellenhöhe von höchstens 3 cm aufweisen,
 - 4. bei der Verwendung von Gitterrosten eine Lochgröße von höchstens 2 cm aufweisen,
 - 5. dort, wo ein Absturz möglich ist, mit
-  - a) einem festen, mindestens 1 m hohen Geländer mit mindestens zwei Durchzügen oder entsprechenden vertikalen Elementen,
-  - b) Handläufen in den Höhen von 90 bis 100 cm und 75 cm und
-  - c) bei einem seitlichen Niveauunterschied von mehr als 10 cm mit Radabweisern versehen sein,
+  - a) einem festen, mindestens 1 m hohen Geländer mit mindestens zwei Durchzügen oder entsprechenden vertikalen Elementen und
+  - b) bei einem seitlichen Niveauunterschied von mehr als 10 cm mit Radabweisern
+versehen sein,
 - 6. eine freie Durchgangsbreite von mindestens 1,20 m aufweisen.
 (5) Landstege müssen darüber hinaus
 - 1. an beiden Enden von Rampen horizontale Bewegungsflächen von mindestens 150 cm aufweisen,
 - 2. bei neu zu errichtenden Anlagen ein Längsgefälle von höchstens 6% aufweisen,
 - 3. bei Änderung bestehender Anlagen ein Längsgefälle von höchstens 10% aufweisen,
 - 4. mit mittig angeordneten und mit Leuchtfarbe gekennzeichneten Trittsicherungen in Form von Querleisten oder Wülsten mit einer Höhe von 20 mm bis 30 mm und einer Breite von höchstens 300 mm in einem Abstand von 400 mm bis 500 mm ausgerüstet sein, sofern die Oberfläche keine gleichwertige Rutschsicherheit gewährleistet,
-- 5. ohne Quergefälle und so ausgeführt sein, dass sich auf der Lauffläche kein Wasser ansammeln kann, und
-- 6. an beiden Enden der Rampe in der gesamten Breite farblich kontrastierend gekennzeichnet sein.
-(6) Ist die Erfüllung von Bestimmungen des Abs. 4 Z 2 bis 4, Z 5 lit. b und c sowie Z 6 und Abs. 5 technisch nicht möglich, oder stellt sie eine unverhältnismäßige Belastung gemäß § 6 des Bundes-Behindertengleichstellungsgesetzes – BGStG, BGBl. I Nr. 82/2005, dar, ist durch eine Betriebsvorschrift gemäß § 54 des Schifffahrtsgesetzes sicherzustellen, dass Menschen mit Behinderungen die erforderliche Hilfe bei der Benutzung der Anlage bereitgestellt wird. Die Betriebsvorschrift ersetzt in diesem Fall alle im ersten Satz angeführten Bauvorschriften.
+- 5. ohne Quergefälle und so ausgeführt sein, dass sich auf der Lauffläche kein Wasser ansammeln kann,
+- 6. an beiden Enden der Rampe in der gesamten Breite farblich kontrastierend gekennzeichnet sein, und
+- 7. mit Handläufen in den Höhen von 90 bis 100 cm und 75 cm versehen sein.
+(6) Ist die Erfüllung von Bestimmungen des Abs. 4 Z 2 bis 4, Z 5 lit. b und c sowie Z 6 und Abs. 5 technisch nicht möglich, oder stellt sie eine unverhältnismäßige Belastung gemäß § 6 des Bundes-Behindertengleichstellungsgesetzes – BGStG, BGBl. I Nr. 82/2005 zuletzt geändert durch BGBl. I Nr. 107/2013, dar, ist durch eine Betriebsvorschrift gemäß § 54 des Schifffahrtsgesetzes sicherzustellen, dass Menschen mit Behinderungen die erforderliche Hilfe bei der Benutzung der Anlage bereitgestellt wird. Die Betriebsvorschrift ersetzt in diesem Fall alle im ersten Satz angeführten Bauvorschriften.
 (7) Sofern die Anlage nicht den Bestimmungen des § 30 entspricht, muss der landseitige Zugang zur Landungsanlage mit einer Absperrvorrichtung (zB Kette, Schlagbaum) versehen sein, die erst nach dem Anlegen des Fahrzeuges und nur von Bediensteten des Schifffahrtsunternehmens oder einer betrauten Person (§ 41 des Schifffahrtsgesetzes) geöffnet werden darf. Ist kein getrennter Zu- und Abgang für Fahrgäste vorhanden, so dürfen einsteigende Fahrgäste den Landesteg erst betreten, nachdem ihn die Aussteigenden verlassen haben; darüber hinaus ist in diesem Fall am landseitigen Zugang zur Landungsanlage eine Tafel mit der deutlich sichtbaren Inschrift „Nicht betreten, bevor das Fahrzeug festgemacht ist. Erst aussteigen lassen, dann einsteigen. Das Stehen bleiben auf der Landungsanlage ist verboten.“ anzubringen.
 (8) Es ist dafür zu sorgen, dass
 - 1. Landungsanlagen bei Benutzung ausreichend beleuchtet sind,
@@ -308,11 +311,11 @@ Beleuchtungseinrichtungen müssen so angeordnet und ausgeführt sein, dass keine
 (16) Abs. 15 gilt nicht, wenn sich der Anlagenbetreiber nachweislich an einem übergreifenden System zur Entsorgung der genannten Abfälle beteiligt.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40101380","since":"2008-08-28"} -->
+<!-- {"label":"§ 18","id":"NOR40169291","since":"2015-02-21","amended_by":"BGBl. II Nr. 27/2015"} -->
 
 **Allgemeine Bestimmungen für Fähranlagen**
 § 18. (1) Soweit in diesem Paragraphen nicht ausdrücklich anderes bestimmt ist, sind auf schwimmende Fähranlagen die Bestimmungen des § 17 Abs. 1 bis 8 und 10 bis 14 anzuwenden.
-(2) Die Neigung der Landebrücken und Rampen neuer Fähranlagen, die von mehrspurigen Straßenfahrzeugen benützt werden, darf nicht mehr als 1:10 betragen. Die Landebrücken zu solchen Fähranlagen müssen eine Fahrbahnbreite von mindestens 3 m aufweisen. Beiderseits der Fahrbahn sind Schrammborde (Schutzstreifen) mit einer Mindestbreite von je 0,35 m vorzusehen. Die Landebrücken der Fähranlagen an Wasserstraßen müssen im übrigen mindestens den Bestimmungen für Straßenbrücken der Klasse II, an anderen Gewässern als Wasserstraßen mindestens den Bestimmungen für Feldwegbrücken der Klasse II nach ÖNORM B 4002 „Straßenbrücken; allgemeine Grundlagen; Berechnung und Ausführung der Tragwerke“ vom 1. Dezember 1970 entsprechen. Im übrigen sind für die Berechnung der Tragwerke der Landebrücken die ÖNORM B 4100-2 „Holzbau – Holztragwerke – Teil 2: Berechnung und Ausführung“ vom 1. März 2004, die ÖNORM B 4702 „Straßenbrücken aus Beton und Stahlbeton – Berechnung und konstruktive Durchbildung“ vom 1. Februar 2000, die ÖNORM B 4602 „Stahlbau; Straßenbrücken“ vom 1. August 1975 bzw. die ÖNORM ENV 1994-2 „Eurocode 4: Bemessung und Konstruktion von Verbundtragwerken aus Stahl und Beton – Teil 2: Verbundbrücken (ENV 1994-2:1997 + AC1:2002 + AC2:2004)“ vom 1. März 2004 in der jeweils geltenden Fassung verbindlich.
+(2) Die Neigung der Landebrücken und Rampen neuer Fähranlagen, die von mehrspurigen Straßenfahrzeugen benützt werden, darf nicht mehr als 1:10 betragen. Die Landebrücken zu solchen Fähranlagen müssen eine Fahrbahnbreite von mindestens 3 m aufweisen. Beiderseits der Fahrbahn sind Schrammborde (Schutzstreifen) mit einer Mindestbreite von je 0,35 m vorzusehen. Die Landebrücken der Fähranlagen an Wasserstraßen müssen im Übrigen mindestens dem Stand der Technik für Straßenbrücken entsprechen. Dies gilt als erfüllt, wenn sie den Bestimmungen der ÖNORM EN 1991-2 „Eurocode 1: Einwirkungen auf Tragwerke, Teil 2: Verkehrslasten auf Brücken“ vom 1. März 2012 in Verbindung mit ÖNORM B 1991-2 „Eurocode 1 – Einwirkungen auf Tragwerke, Teil 2: Verkehrslasten auf Brücken, Nationale Festlegungen zu ÖNORM EN 1991-2 und nationale Ergänzungen“ vom 15. April 2011 und den in diesen Normen angeführten Eurocode Normen und nationalen Festlegungen entsprechen.
 (3) Feste Landungsanlagen von Fähren, die von mehrspurigen Straßenfahrzeugen benützt werden, müssen an Gewässern mit starken Wasserstandsschwankungen mit heb- und senkbaren Landebrücken ausgestattet sein, die vor dem Anlegen der Fähre in solcher Höhe einzustellen sind, dass beim Einfahren von Straßenfahrzeugen zwischen dem Ende der Landebrücke und dem Deck des Fahrzeuges kein größerer Höhenunterschied als 0,25 m besteht. Dieser Höhenunterschied ist durch Auffahrtskeile oder bewegliche Klappen am Ende der Landebrücke zu überbrücken. Sind anlageseitig keine Landebrücken vorhanden, ist die Benützung der Anlage auf Fahrzeuge mit entsprechender Landebrücke einzuschränken.
 (4) Die Lagerung der Landebrücken auf den schwimmenden Teilen der Landungsanlage muss so erfolgen, dass sich diese durch die Belastung nicht neigt. Die schwimmenden Teile, auf denen die Landebrücken aufliegen, müssen so bemessen sein, dass sie der Belastung durch die voll belasteten Landebrücken standhalten, ohne sich bleibend zu verformen. Die größte zulässige Einzellast, mit der die Fähranlage belastet werden darf, ist so zu bemessen, dass beim Einfahren von Straßenfahrzeugen auf die Fähre der Höhenunterschied zwischen der Landungsanlage und der Fähre nicht mehr als 0,25 m beträgt. Dieser Höhenunterschied ist durch Auffahrtskeile oder bewegliche Klappen am Ende der Landebrücke zu überbrücken.
 (5) Die für die Landungsanlage einschließlich der Landebrücke höchstzulässige Einzellast ist an der Einfahrt zur Anlage durch ein Zeichen „Fahrverbot für Fahrzeuge mit über ... t Gesamtgewicht“ (§ 52 lit. A Z 9c) der Straßenverkehrsordnung 1960) anzuzeigen. Fahrzeuge, deren Gesamtgewicht die für die Landungsanlage höchstzulässige Einzellast überschreitet, dürfen die Anlage nicht befahren.
@@ -326,7 +329,7 @@ Beleuchtungseinrichtungen müssen so angeordnet und ausgeführt sein, dass keine
 (13) An Fähranlagen dürfen andere Fahrzeuge als Fähren nicht anlegen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40101381","since":"2008-08-28"} -->
+<!-- {"label":"§ 19","id":"NOR40169292","since":"2015-02-21","amended_by":"BGBl. II Nr. 27/2015"} -->
 
 **Zusätzliche Bestimmungen für Hochseilfähren**
 § 19. (1) Der tiefste Punkt des Tragseiles von Hochseilfähren auf Wasserstraßen muss mindestens 16,50 m, auf dem Wiener Donaukanal mindestens 12 m über dem höchsten Schifffahrtswasserstand gemäß § 22 Abs. 2 liegen. Der tiefste Punkt des Tragseiles von Hochseilfähren auf anderen Gewässern muss beim höchsten Wasserstand, bei dem die Schifffahrt noch betrieben werden kann, mindestens 1 m über dem höchsten festen Punkt der Fahrzeuge liegen, die das Gewässer üblicherweise befahren. Die Seilmaste müssen landseitig der dem Ufer entlang führenden Wege, insbesondere der Treppelwege, stehen.
@@ -339,17 +342,17 @@ Beleuchtungseinrichtungen müssen so angeordnet und ausgeführt sein, dass keine
 - 2. ein waagrecht mit 1250 N/m2 wirkender Winddruck in jener Richtung anzunehmen, in der er zusammen mit dem Schiffswiderstand in den festen oder in den beweglichen Bauteilen der Seilfähranlage die ungünstigsten Beanspruchungen hervorrufen kann.
 (7) Sind geeignete Windmessgeräte vorhanden, kann die Behörde für die Bemessung der Anlage die Annahme eines geringeren Winddruckes als des in Abs. 6 genannten zulassen. Der Betrieb der Fähre muss jedoch bei Auftreten eines stärkeren Windes als des der Berechnung zugrunde liegenden eingestellt werden. Die Behörde kann bei Vorhandensein geeigneter Zugmessgeräte am Gierseil die Bemessung der Fähranlage für einen bestimmten Gierseilzug zulassen. In diesem Fall muss der Fährbetrieb so geführt werden, dass der festgesetzte Gierseilzug nicht überschritten wird.
 (8) Das Seilsystem von Hochseilfähren muss wirksam geerdet sein.
-(9) Zur Überprüfung des Seilsystems von Hochseilfähren müssen bei jeder Anlage die entsprechenden Einrichtungen vorhanden sein. Die Steigleitern an den Seilmasten müssen den Erfordernissen des Arbeitnehmerschutzes entsprechen. Bei der Änderung bestehender Anlagen sind die Bestimmungen der Europäischen Norm ÖNORM EN 14329 „Fahrzeuge der Binnenschifffahrt – Einrichtung von Liege- und Umschlagplätzen“ vom 1. Juli 2004 und der ÖNORM Z 1600 „Leitern – Festverlegte Aufstiege aus metallischen Werkstoffen an baulichen Anlagen“ vom 1. August 2002 so weit wie möglich zu berücksichtigen. Bei Hochseilfähren, deren Tragseil nur durch Befahrung mittels Prüfwagen untersucht werden kann, muss an jedem der beiden Seilmaste ein solcher Wagen von geeigneter Bauart mit einer Tragfähigkeit für mindestens zwei Personen vorhanden sein. Die Prüfwagen müssen mit einem Seil und einer Winde eingeholt werden können. Es müssen Aufhängevorrichtungen zur Befestigung des Prüfwagenseiles am Tragseil vorhanden sein. Diese Aufhängevorrichtungen müssen so beschaffen sein, dass das Prüfwagenseil in ihnen gleiten kann. Das Seilsystem einschließlich Laufkatze, Winde, Spannvorrichtungen, Prüfwagen und Aufhängevorrichtungen ist alle drei Monate von einer geeigneten, fachkundigen Person des Fährunternehmens zu überprüfen und zu warten; hierüber sind schriftliche Aufzeichnungen zu führen.
+(9) Zur Überprüfung des Seilsystems von Hochseilfähren müssen bei jeder Anlage die entsprechenden Einrichtungen vorhanden sein. Die Steigleitern an den Seilmasten müssen den Erfordernissen des Arbeitnehmerschutzes entsprechen. Bei der Änderung bestehender Anlagen sind die Bestimmungen der Europäischen Norm ÖNORM EN 14329 „Fahrzeuge der Binnenschifffahrt – Einrichtung von Liege- und Umschlagplätzen“ vom 1. Juli 2004 und der ÖNORM Z 1600 „Leitern – Festverlegte Aufstiege aus metallischen Werkstoffen an baulichen Anlagen“ vom 1. Februar 2008 so weit wie möglich zu berücksichtigen. Bei Hochseilfähren, deren Tragseil nur durch Befahrung mittels Prüfwagen untersucht werden kann, muss an jedem der beiden Seilmaste ein solcher Wagen von geeigneter Bauart mit einer Tragfähigkeit für mindestens zwei Personen vorhanden sein. Die Prüfwagen müssen mit einem Seil und einer Winde eingeholt werden können. Es müssen Aufhängevorrichtungen zur Befestigung des Prüfwagenseiles am Tragseil vorhanden sein. Diese Aufhängevorrichtungen müssen so beschaffen sein, dass das Prüfwagenseil in ihnen gleiten kann. Das Seilsystem einschließlich Laufkatze, Winde, Spannvorrichtungen, Prüfwagen und Aufhängevorrichtungen ist alle drei Monate von einer geeigneten, fachkundigen Person des Fährunternehmens zu überprüfen und zu warten; hierüber sind schriftliche Aufzeichnungen zu führen.
 (10) Die Verbindung des Gierseiles mit der Fähre muss so konstruiert sein, dass im Gefahrenfalle das Gierseil schnell von der Fähre gelöst werden kann. Zur Veränderung der Länge des Gierseiles muss dieses auf der Fähre mit einer rückschlagsicheren Winde befestigt sein.
 (11) Beim Stillliegen von Hochseilfähren ist durch entsprechende Maßnahmen sicherzustellen, dass das Gierseil das Profil über dem Fahrwasser nicht einengt. Die Behörde hat vorzuschreiben, an welcher der beiden Landungsanlagen die Fähre bei Betriebsunterbrechungen stillliegen muss.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40101382","since":"2008-08-28"} -->
+<!-- {"label":"§ 20","id":"NOR40169293","since":"2015-02-21","amended_by":"BGBl. II Nr. 27/2015"} -->
 
 **Roll on/Roll off-Anlagen an Wasserstraßen**
 § 20. (1) Schiffumschlagsanlagen für den Roll on/Roll off Verkehr (Ro/Ro-Anlagen) an Wasserstraßen müssen für eine Fahrzeugbreite von mindestens 24 m geeignet sein.
 (2) Feste Rampen von Ro/Ro-Anlagen müssen eine Breite von mindestens 15 m aufweisen und bis mindestens 3 m unter Regulierungsniederwasser reichen; ist dies nicht möglich, so ist die Rampenkante zur besseren Erkennbarkeit bei Überflutung bis zu einer Höhe von mindestens 1 m über dem höchsten Schifffahrtswasserstand durch Pfähle oder ähnliche Einrichtungen zu kennzeichnen.
-(3) Bewegliche Rampen von Ro/Ro-Anlagen müssen eine Fahrbahnbreite von mindestens 3 m aufweisen. Beiderseits der Fahrbahn sind Schrammborde (Schutzstreifen) mit einer Mindestbreite von je 0,35 m vorzusehen. Die Rampen müssen im Übrigen mindestens den Bestimmungen für Straßenbrücken der Klasse II nach ÖNORM B 4002 „Straßenbrücken; allgemeine Grundlagen; Berechnung und Ausführung der Tragwerke“ vom 1. Dezember 1970 in der jeweils geltenden Fassung entsprechen. Im übrigen sind für die Berechnung der Tragwerke der Rampen die ÖNORM B 4702 „Straßenbrücken aus Beton und Stahlbeton – Berechnung und konstruktive Durchbildung“ vom 1. Februar 2000, die ÖNORM B 4602 „Stahlbau; Straßenbrücken“ vom 1. August 1975 bzw. die ÖNORM ENV 1994-2 „Eurocode 4: Bemessung und Konstruktion von Verbundtragwerken aus Stahl und Beton – Teil 2: Verbundbrücken (ENV 1994-2:1997 + AC1:2002 + AC2:2004)“ vom 1. März 2004 in der jeweils geltenden Fassung verbindlich.
+(3) Bewegliche Rampen von Ro/Ro-Anlagen müssen eine Fahrbahnbreite von mindestens 3 m aufweisen. Beiderseits der Fahrbahn sind Schrammborde (Schutzstreifen) mit einer Mindestbreite von je 0,35 m vorzusehen. Die Rampen müssen im Übrigen mindestens den Bestimmungen für Straßenbrücken der Klasse II nach ÖNORM B 4002 „Straßenbrücken; allgemeine Grundlagen; Berechnung und Ausführung der Tragwerke“ vom 1. Dezember 1970 in der jeweils geltenden Fassung entsprechen. Die Rampen müssen im Übrigen dem Stand der Technik für Straßenbrücken entsprechen. Dies gilt als erfüllt, wenn sie den Bestimmungen der ÖNORM EN 1991-2 „Eurocode 1: Einwirkungen auf Tragwerke, Teil 2: Verkehrslasten auf Brücken“ vom 1. März 2012 in Verbindung mit ÖNORM B 1991-2 „Eurocode 1 – Einwirkungen auf Tragwerke, Teil 2: Verkehrslasten auf Brücken, Nationale Festlegungen zu ÖNORM EN 1991-2 und nationale Ergänzungen“ vom 15. April 2011 und den in diesen Normen angeführten Eurocode Normen und nationalen Festlegungen entsprechen.
 (4) Die Neigung von Ro/Ro-Rampen darf nicht mehr als 1:8 betragen; bei beweglichen Rampen ist dabei der ungünstigste Betriebszustand maßgeblich.
 (5) Werden Ro/Ro-Anlagen bei Dunkelheit verwendet, müssen die für Anlegemanöver erforderlichen Teile der Anlage und die Rampen mit einer Mindestlichtstärke von 30 Lux beleuchtet sein.
 
@@ -371,22 +374,23 @@ Beleuchtungseinrichtungen müssen so angeordnet und ausgeführt sein, dass keine
 (2) Als höchster Schifffahrtswasserstand gilt der Wasserstand, der einem Abfluss mit einer Überschreitungsdauer von 1 vH entspricht. Für die Bestimmung der Abflussdauerlinie wird eine Periode von 30 Jahren herangezogen. Im Bereich von Stauhaltungen entspricht der höchste Schifffahrtswasserstand oberhalb der Wendemarke einem Wasserspiegel, der bei Einhaltung der Wehrbetriebsordnung dem genannten Abfluss analog ist, unterhalb der Wendemarke einem Wasserspiegel, der von der oberen Stauzieltoleranzgrenze am Wehr ausgeht und an der Wendemarke tangiert.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40101385","since":"2008-08-28"} -->
+<!-- {"label":"§ 23","id":"NOR40169294","since":"2015-02-21","amended_by":"BGBl. II Nr. 27/2015"} -->
 
 **Zusätzliche Bestimmungen für Schifffahrtsanlagen auf Seen**
 § 23. (1) Auf schwimmenden Schifffahrtsanlagen dürfen gefährliche Güter nicht gelagert werden.
 (2) An schwimmenden Schifffahrtsanlagen ist der Umschlag gefährlicher Güter verboten; das Betanken von Fahrzeugen gilt nicht als Umschlag.
 (3) Einrichtungen für das Betanken von Fahrzeugen (zB Pumpen, Förderleitungen) müssen so ausgestaltet sein und betrieben werden, dass Treibstoffe oder Betriebsstoffe nicht ins Wasser gelangen können.
-(4) Für Schifffahrtsanlagen mit einer Aufnahmefähigkeit von mehr als 100 Fahrzeugen gelten die Bestimmungen der §§ 8 Abs. 2, 4 und 6 sowie 9 Abs. 1 bis 4. Diese Anlagen müssen mit Einrichtungen für die Absaugung und Aufnahme von Brauchwässern ausgestattet sein; die Saugeinrichtungen müssen einen genormten Anschluss entsprechend der Europäischen Norm ÖNORM EN 24567 „Abwasser-Armaturen für Yachten“ (siehe Anlage 3 der Seen- und Flussverkehrsordnung, BGBl. Nr. 42/1990 idF BGBl. II Nr. 237/1999) aufweisen.
+(4) Für Schifffahrtsanlagen mit einer Aufnahmefähigkeit von mehr als 100 Fahrzeugen gelten die Bestimmungen der §§ 8 Abs. 2, 4 und 6 sowie 9 Abs. 1 bis 4. Diese Anlagen müssen mit Einrichtungen für die Absaugung und Aufnahme von Brauchwässern ausgestattet sein; die Saugeinrichtungen müssen einen genormten Anschluss entsprechend der Europäischen Norm ÖNORM EN 24567 „Abwasser-Armaturen für Yachten“ vom 1. März 1990 aufweisen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40101386","since":"2008-08-28"} -->
+<!-- {"label":"§ 24","id":"NOR40169295","since":"2015-02-21","amended_by":"BGBl. II Nr. 27/2015"} -->
 
 **3. TEIL**
 **Sonstige Anlagen und Arbeiten an Wasserstraßen**
 **Sonstige Anlagen – allgemeine Bestimmungen**
 § 24. (1) Für schwimmende Anlagen, die keine Schifffahrtsanlagen sind, gilt § 14 Abs. 1 und 3 bis 7 sinngemäß.
 (2) Anlagen, Anlagenteile und Einbauten, die sich im oder über dem Fahrwasser befinden oder ins Fahrwasser reichen und die Schifffahrt gefährden oder beeinträchtigen können, sind durch Schifffahrtszeichen zu bezeichnen.
+(3) Bei der Errichtung, Änderung oder Instandhaltung von sonstigen Anlagen sowie bei der Durchführung von Arbeiten an Wasserstraßen gilt § 4 Abs. 10 und 11 sinngemäß.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40101387","since":"2008-08-28"} -->
@@ -399,7 +403,7 @@ Beleuchtungseinrichtungen müssen so angeordnet und ausgeführt sein, dass keine
 (5) Bei der Neuerrichtung oder wesentlichen Änderung bestehender Brücken ist bei der Dimensionierung von Brückenpfeilern in unmittelbarer Nähe der Fahrrinne die Möglichkeit eines Schiffsstosses zu berücksichtigen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40101388","since":"2008-08-28"} -->
+<!-- {"label":"§ 26","id":"NOR40169296","since":"2015-02-21","amended_by":"BGBl. II Nr. 27/2015"} -->
 
 **Überspannungen von Wasserstraßen**
 § 26. (1) Der Punkt des tiefsten Durchhanges von Überspannungen von Wasserstraßen muss
@@ -408,9 +412,9 @@ Beleuchtungseinrichtungen müssen so angeordnet und ausgeführt sein, dass keine
 - 3. bei Starkstromfreileitungen von mehr als 110 kV für jedes zusätzliche kV um 1 cm über der Höhe gemäß Z 2 liegen.
 (2) Bei Starkstromfreileitungen gelten die Mindesthöhen gemäß Abs. 1 Z 1 und 2 jedenfalls für den untersten Leiter, auch wenn dieser nicht der Starkstromübertragung dient.
 (3) Elektrische Leitungen, die an Konstruktionsteilen einer Brücke befestigt sind, gelten nicht als Überspannungen im Sinne des Abs. 1. Solche Leitungen dürfen die lichte Höhe der Durchfahrtsöffnung der Brücke nicht vermindern.
-(4) Unbeschadet der Bestimmungen des Abs. 1 gelten für die Überspannung von Wasserstraßen durch Starkstromfreileitungen die Europäische Norm ÖVE/ÖNORM EN 50423 „Freileitungen über AC 1 kV bis einschließlich 45 kV“ vom 1. September 2005 bzw. ÖVE/ÖNORM EN 50341/AC1 „Freileitungen über AC 45 kV“ vom 1. Jänner 2007; dabei sind Starkstromfreileitungen bis 1 kV entsprechend der Gruppe I der genannten Bestimmungen auszuführen.
+(4) Unbeschadet der Bestimmungen des Abs. 1 gelten für die Überspannung von Wasserstraßen durch Starkstromfreileitungen die Europäische Norm ÖVE/ÖNORM EN 50423 „Freileitungen über AC 1 kV bis einschließlich 45 kV“ vom 1. September 2005 bzw. ÖVE/ÖNORM EN 50341 „Freileitungen über AC 45 kV“ vom 1. Jänner 2011; dabei sind Starkstromfreileitungen bis 1 kV entsprechend der Gruppe I der genannten Bestimmungen auszuführen.
 (5) Tragwerke von Überspannungen müssen außerhalb des Fahrwassers, und zwar landseitig der am Ufer entlang führenden Wege, insbesondere der Treppelwege, stehen.
-(6) Der Punkt des tiefsten Durchhanges der Überspannung muss sowohl unter Berücksichtigung der Belastung durch Regelzusatzlast bei -5°C als auch bei einer Temperatur von +40°C den Bestimmungen des Abs. 1 entsprechen. Der Bewilligungsinhaber einer Überspannung hat den tiefsten Punkt der ausgeführten Überspannung durch einen Ingenieurkonsulenten für Vermessungswesen oder durch die Bundeswasserstraßenverwaltung vermessen und rechnerisch die Einhaltung dieser Bestimmung nachweisen zu lassen. Zur Überprüfung des Durchhanges der Überspannung müssen an den Masten deutlich sichtbare, weiße Visiermarken in der Höhe des zulässigen tiefsten Punktes angebracht sein.
+(6) Der Punkt des tiefsten Durchhanges der Überspannung muss sowohl unter Berücksichtigung der Belastung durch Regelzusatzlast bei –5°C als auch bei einer Temperatur von +40°C den Bestimmungen des Abs. 1 entsprechen. Der Bewilligungsinhaber einer Überspannung hat den tiefsten Punkt der ausgeführten Überspannung durch einen Ingenieurkonsulenten für Vermessungswesen oder durch die Bundeswasserstraßenverwaltung vermessen und rechnerisch die Einhaltung dieser Bestimmung nachweisen zu lassen. Zur Überprüfung des Durchhanges der Überspannung müssen an den Masten deutlich sichtbare, weiße Visiermarken in der Höhe des zulässigen tiefsten Punktes angebracht sein.
 (7) Bei Überspannungen von Wasserstraßen durch Kabelkrane und ähnliche Einrichtungen muss sich der tiefste Punkt der Last stets höher als 16,5 m über dem höchsten Schifffahrtswasserstand gemäß § 2 Abs. 2 befinden.
 (8) Bei bestehenden Überspannungen kann der Bundesminister für Verkehr, Innovation und Technologie Abweichungen von der Bestimmung des Abs. 1 Z 1 gestatten, wenn dies zur Vermeidung eines wirtschaftlich unvertretbaren Aufwandes erforderlich ist und eine Beeinträchtigung der Sicherheit der Schifffahrt nicht zu befürchten ist.
 
@@ -611,13 +615,13 @@ heranzuziehen. Für die Verzinsung der Errichtungskosten sind bei Fremdfinanzier
 (5) Überprüfungen gemäß anderen Vorschriften, insbesondere nach der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000 zuletzt geändert durch BGBl. II Nr. 21/2010, und der Schifffahrt-ArbeitnehmerInnenschutzverordnung, BGBl. II Nr. 260/2009 zuletzt geändert durch BGBl. II Nr. 215/2012, bleiben unberührt.“
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40101419","since":"2008-08-28"} -->
+<!-- {"label":"§ 57","id":"NOR40169298","since":"2015-02-21","amended_by":"BGBl. II Nr. 27/2015"} -->
 
 **9. TEIL**
 **Schlussbestimmungen**
 **Übergangsbestimmungen**
 § 57. (1) Die gemäß § 9 Abs. 5 vorgeschriebenen Flanschverbindungen nach ÖNORM EN 1305 „Fahrzeuge der Binnenschifffahrt – Anschlüsse für die Abgabe von Ölrückständen“ vom 1. März 1996 sind bei bestehenden Anlagen spätestens bis zur nächsten wiederkehrenden Überprüfung gemäß § 52 des Schifffahrtsgesetzes nachzurüsten.
-(2) Die gemäß § 12 Abs. 4 vorgeschriebenen Fluchtwege im Bereich des Vor- und des Hinterschiffs der die Anlagen benützenden Schiffe dürfen bei zum Zeitpunkt des Inkrafttretens der Verordnung bereits bewilligten Anlagen bis spätestens fünf Jahre nach Inkrafttreten dieser Verordnung durch im Wasser im Bereich des Vor- und des Hinterschiffs liegende und mit Rudern ausgerüstete Beiboote als Fluchtmittel ersetzt werden.
+(2) Die Bestimmungen des § 12 Abs. 4 für Fluchtwege und Evakuierungsmittel müssen bei am 1. Jänner 2015 bereits bewilligten Anlagen bis spätestens 30. Juni 2015 erfüllt werden.
 (3) Die gemäß § 13 Abs. 4 vorgeschriebenen Schläuche sind bei bestehenden Anlagen innerhalb von fünf Jahren ab Inkrafttreten dieser Verordnung nachzurüsten.
 (4) Bestehende Anlagen für den Umschlag gefährlicher Güter müssen allen anderen Bestimmungen des § 13 innerhalb von vier Jahren ab Inkrafttreten dieser Verordnung angepasst werden.
 (5) Abweichend von § 14 Abs. 5 dürfen bei bestehenden Anlagen bis zu fünf Jahre nach dem Inkrafttreten dieser Verordnung Rettungsringe gemäß dem Internationalen Übereinkommen von 1974 zum Schutz des menschlichen Lebens auf See (SOLAS 1974) und Protokoll von 1978 zum Internationalen Übereinkommen von 1974 zum Schutz des menschlichen Lebens auf See samt Anlage (SOLAS PROT 1978), BGBl. Nr. 435/1988, verwendet werden.
@@ -631,11 +635,12 @@ heranzuziehen. Für die Verzinsung der Errichtungskosten sind bei Fremdfinanzier
 § 58. Mit Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für öffentliche Wirtschaft und Verkehr betreffend Schifffahrtsanlagen sowie sonstige Anlagen und Arbeiten an Wasserstraßen (Schifffahrtsanlagenverordnung), BGBl. Nr. 334/1991, zuletzt geändert durch BGBl. II Nr. 249/2005, außer Kraft.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40140596","since":"2012-06-26","amended_by":"BGBl. II Nr. 215/2012"} -->
+<!-- {"label":"§ 59","id":"NOR40169299","since":"2015-02-21","amended_by":"BGBl. II Nr. 27/2015"} -->
 
 **Inkrafttreten**
 § 59. (1) Diese Verordnung tritt mit dem auf ihre Kundmachung folgenden Tag in Kraft.
 (2) Das Inhaltsverzeichnis in der Fassung BGBl. II Nr. 215/2012 tritt mit 1. Juli 2012 in Kraft. § 1 Abs. 3, die Überschrift des 4. Teils sowie die §§ 31 bis 40 und § 56 Abs. 2 treten mit Ablauf des 30. Juni 2012 außer Kraft.
+(3) § 12 Abs. 4 und der 8. Teil in der Fassung der Verordnung BGBl. II Nr. 27/2015 treten mit 1. Jänner 2015 in Kraft. § 2 Z 9, § 4 Abs. 10 und 11, § 5 Abs. 6, § 6 Abs. 3, § 7 Abs. 2 und 12, § 8 Abs. 9, § 9 Abs. 2 und 13, § 12 Abs. 1, § 13 Abs. 4, 7, 10, 14, 15 und 16, § 15, § 16 Abs. 2, 5, 16 und 17, § 17 Abs. 1, 4, 5 und 6, § 18 Abs. 2, § 19 Abs. 9, § 20 Abs. 3, § 23 Abs. 4, § 24 Abs. 3 § 26 Abs. 4, § 57 Abs. 3 und § 59 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 27/2015 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40101422","since":"2008-08-28"} -->
