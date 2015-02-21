@@ -4496,7 +4496,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 § 513. Bei den Erhebungen im Gnadenverfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sinngemäß anzuwenden. Dem Verurteilten ist auf Verlangen Einsicht in die Ergebnisse der Erhebungen zu gewähren.
 
 ## § 514
-<!-- {"label":"§ 514","id":"NOR40168004","since":"2015-01-14","amended_by":"BGBl. I Nr. 13/2015"} -->
+<!-- {"label":"§ 514","id":"NOR40168821","since":"2015-02-21","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 **6. TEIL**
 **Schlussbestimmungen**
@@ -4532,6 +4532,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 (26) § 155 Abs. 1 Z 3 und § 157 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2014 treten mit 1. Jänner 2015 in Kraft.
 (26) § 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2014 tritt mit 1. Jänner 2015 in Kraft.
 (26) § 183 Abs. 2 und Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2015 treten mit 1. Juli 2015 in Kraft.
+(27) § 20a Abs. 1 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
 
 ## § 515
 <!-- {"label":"§ 515","id":"NOR40050676","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -4569,6 +4570,14 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 
 **Vollziehung**
 § 517. Mit der Vollziehung dieses Gesetzes ist der Bundesminister für Justiz betraut.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40168816","since":"2015-02-21"} -->
+
+**Artikel 1**
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 34/2015, zu § 20a, BGBl. Nr. 631/1975)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) (Neufassung), (ABl. Nr. L 335 vom 17.12.2009 S. 1), zuletzt geändert durch die Richtlinie 2014/51/EU ABl. Nr. L 153 vom 22.05.2014 S. 1
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40152336","since":"2013-07-12"} -->
