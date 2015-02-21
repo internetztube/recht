@@ -3196,7 +3196,7 @@ Haben die zuständigen Behörden eines Mitgliedstaats eine mit diesem Absatz ver
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40168084","since":"2015-01-14","amended_by":"BGBl. I Nr. 18/2015"} -->
+<!-- {"label":"§ 107","id":"NOR40168635","since":"2015-02-21","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3296,6 +3296,7 @@ Haben die zuständigen Behörden eines Mitgliedstaats eine mit diesem Absatz ver
 (83) § 30 Abs. 4 Z 3 in der Fassung des BGBl. I Nr. 59/2014 tritt mit 1. Jänner 2014 in Kraft. § 5 Abs. 1 Z 9a, § 5 Abs. 4, § 28a Abs. 5 Z 5 und § 103q Z 10a in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2014 treten mit 1. Juli 2014 in Kraft.
 (84) § 3 Abs. 2, Abs. 2a, Abs. 4a und Abs. 7 lit. c, § 9 Abs. 7, § 15 Abs. 1, § 27a, § 30a Abs. 5, 5a, 6, 8 und 10, § 57 Abs. 5, § 63 Abs. 4 Z 2, § 69a Abs. 1, Abs. 2 und Abs. 4a, § 70 Abs. 4, Abs. 4b Z 2, Abs. 4c und Abs. 4d Z 2, § 73a, § 74 Abs. 4, § 82 Abs. 7, § 98 Abs. 5 Z 3 und § 103q Z 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2014 treten mit 1. Jänner 2015 in Kraft. Das Inhaltsverzeichnis hinsichtlich der §§ 71a und § 71b, sowie die §§ 22 Abs. 1 Z 3, 71a samt Überschrift und 71b treten mit Ablauf des 31. Dezember 2014 außer Kraft.
 (85) § 21 Abs. 4 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2015 tritt mit Ablauf des Tages seiner Kundmachung im Bundesgesetzblatt, jedoch frühestens mit 27. März 2015, in Kraft. Die Daten, die ab diesem Zeitpunkt im von der FMA nicht mehr weiterzuführenden dezentralen Gewerberegister für die Tätigkeit von Kreditinstituten als Versicherungsvermittler bereits vorhanden sind, sind von der FMA oder auf Veranlassung der FMA bis spätestens zwei Monate nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 18/2015 in das GISA zu übertragen. Die FMA hat das dezentrale Gewerberegister für die Tätigkeit von Kreditinstituten als Versicherungsvermittler nach dem Ablauf von zwei Monaten nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 18/2015 aufzulassen.
+(86) § 30d Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
 ______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
@@ -3313,15 +3314,12 @@ ______________
 - 6. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40166940","since":"2014-12-30"} -->
+<!-- {"label":"Art. 1","id":"NOR40168636","since":"2015-02-21"} -->
 
 **Artikel 1**
-**Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 98/2014, zu den §§ 3, 9, 15, 22, 27a, 30a, 57, 63, 69a, 70, 73a, 74, 82, 95, 98 und 103q, BGBl. Nr. 532/1993)**
-Mit diesem Bundesgesetz werden
-- 1. die Richtlinie 2014/59/EU zur Festlegung eines Rahmens für die Sanierung und Abwicklung von Kreditinstituten und Wertpapierfirmen und zur Änderung der Richtlinie 82/891/EWG, der Richtlinien 2001/24/EG, 2002/47/EG, 2004/25/EG, 2005/56/EG, 2007/36/EG, 2011/35/EU, 2012/30/EU und 2013/36/EU sowie der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.6.2014 S. 190, und
-- 2. Artikel 92 der Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.6.2014 S. 349,
-umgesetzt.
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 34/2015, zu § 30d, BGBl. Nr. 532/1993)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) (Neufassung), (ABl. Nr. L 335 vom 17.12.2009 S. 1), zuletzt geändert durch die Richtlinie 2014/51/EU ABl. Nr. L 153 vom 22.05.2014 S. 1.
 
 ## Art. 6 § 1
 <!-- {"label":"Art. 6 § 1","id":"NOR12160752","since":"1999-03-27"} -->
