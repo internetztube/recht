@@ -187,7 +187,7 @@ mindestens um 6,20 Euro, bei anderen Kraftfahrzeugen als Personenkraftwagen und 
 (2) Der Steueraufsicht unterliegen auch diejenigen Personen und Personenvereinigungen, die Versicherungsverträge im Sinne des § 2 Abs. 1 geschlossen haben.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40161356","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"§ 12","id":"NOR40168834","since":"2015-02-21","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 **Vollziehung und Aufhebung bisher geltender Rechtsvorschriften**
 § 12. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
@@ -232,16 +232,18 @@ c) Der Versicherungsnehmer hat die motorbezogene Versicherungssteuer, die auf
     - – Versicherungsentgelte gemäß lit. b entfällt,
 bei Aufforderung an den Versicherer zu entrichten.
 Die §§ 38 und 39 des Versicherungsvertragsgesetzes 1958, BGBl. Nr. 2/1959, in der jeweils geltenden Fassung gelten entsprechend. Abweichend von § 8 Abs. 1 hat der Versicherer die motorbezogene Versicherungssteuer gemäß lit. c erster und zweiter Teilstrich spätestens am 15. August 2014 (Fälligkeitstag) zu entrichten. Der Versicherer haftet für die auf diese Versicherungszeiträume entfallende motorbezogene Versicherungssteuer; die Haftung entfällt, wenn der Versicherer gemäß § 38 des Versicherungsvertragsgesetzes 1958, BGBl. Nr. 2/1959, in der jeweils geltenden Fassung vom Versicherungsvertrag zurückgetreten ist oder dem Versicherungsnehmer eine Zahlungsfrist im Sinne des § 39 Abs. 1 des Versicherungsvertragsgesetzes 1958 bestimmt hat. Bescheide über die Bewilligung auf Pauschalbesteuerung (§ 5 Abs. 4) der motorbezogenen Versicherungssteuer gelten mit der Maßgabe weiter, dass auf die Zahlung des Versicherungsentgeltes für Kraftfahrzeuge, die in das Pauschalverfahren einbezogen sind, lit. a und b entsprechend anzuwenden sind.
+- 25. § 6 Abs. 1 Z 2 und 5, § 7 Abs. 1a und § 12 Abs. 3 Z 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 treten mit 1. Jänner 2016 in Kraft.
 (4) Die §§ 1, 6 Abs. 4 und 5, 7 Abs. 1 bis 3, 8 Abs. 6 und 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 13/1993 treten unter Berücksichtigung der im § 6 Abs. 4 durch das Bundesgesetz BGBl. Nr. 818/1993 getroffenen Änderung gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum 1) in Kraft.
 ______________________________________
 1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40062788","since":"2005-02-16"} -->
+<!-- {"label":"Art. 1","id":"NOR40168831","since":"2015-02-21"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 8/2005, zu den §§ 3 und 6, BGBl. Nr. 133/1953)**
-Durch dieses Bundesgesetz wird die Richtlinie 2003/41/EG des Europäischen Parlaments und des Rates vom 3. Juni 2003 über die Tätigkeiten und die Beaufsichtigung von Einrichtungen der betrieblichen Altersversorgung (ABl. Nr. L 235 vom 23. September 2003, S 10) in Österreichisches Recht umgesetzt.
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 34/2015, zu den §§ 6 und 7, BGBl. Nr. 133/1953)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) (Neufassung), (ABl. Nr. L 335 vom 17.12.2009 S. 1), zuletzt geändert durch die Richtlinie 2014/51/EU ABl. Nr. L 153 vom 22.05.2014 S. 1
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160621","since":"1990-07-01"} -->

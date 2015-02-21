@@ -472,7 +472,7 @@ language_status: "official"
 § 44. (Anm.: Änderung des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896)
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40163895","since":"2014-08-12","amended_by":"BGBl. I Nr. 69/2014"} -->
+<!-- {"label":"§ 45","id":"NOR40168815","since":"2015-02-21","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 **Inkrafttreten**
 § 45. (1) Dieses Bundesgesetz tritt am 1. Jänner 1986 in Kraft.
@@ -484,6 +484,7 @@ language_status: "official"
 (7) § 5 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft. Die §§ 11 und 20 Abs. 2 in der Fassung des genannten Bundesgesetzes treten mit 1. Mai 2011 in Kraft. § 11 ist in der Fassung des Budgetbegleitgesetzes 2011 anzuwenden, wenn das Datum der Entscheidung erster Instanz nach dem 30. April 2011 liegt. § 20 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2011 ist in Einziehungsverfahren anzuwenden, die nach dem 30. April 2011 eingeleitet werden.
 (8) § 19 Abs. 2 Z 2 in der Fassung des Kindschafts- und Namensrechts-Änderungsgesetzes 2013, BGBl. I Nr. 15/2013, tritt mit 1. Februar 2013 in Kraft.
 (9) § 19 in der Fassung der EO-Nov. 2014, BGBl. I Nr. 69/2014 tritt mit 1. Jänner 2015 in Kraft; die Bestimmung ist anzuwenden, wenn der verfahrenseinleitende Schriftsatz nach dem 31. Dezember 2014 bei Gericht einlangt.
+(10) § 22 Abs. 2 Z 4 lit. a und b in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40105093","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
@@ -508,6 +509,14 @@ language_status: "official"
 
 **Vollziehung**
 § 48. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des § 44 Z 2 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich aller übrigen Bestimmungen der Bundesminister für Justiz betraut.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40168813","since":"2015-02-21"} -->
+
+**Artikel 1**
+**Umsetzung von Richtlinien der Europäischen Union**
+(Anm.: aus BGBl. I Nr. 34/2015, zu § 22, BGBl. Nr. 560/1985)
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) (Neufassung), (ABl. Nr. L 335 vom 17.12.2009 S. 1), zuletzt geändert durch die Richtlinie 2014/51/EU ABl. Nr. L 153 vom 22.05.2014 S. 1.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160293","since":"1993-12-31"} -->
