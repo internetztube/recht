@@ -535,12 +535,19 @@ Anm. 1: vgl. BGBl. II Nr. 216/2009)
 **Inkrafttreten der Novelle BGBl. I Nr. 30/2014**
 § 30. § 12 Abs. 3 und Abs. 6 sowie § 13 Abs. 2 und Abs. 8 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2014 treten mit 1. Mai 2014 in Kraft.
 
+## § 31
+<!-- {"label":"§ 31","id":"NOR40168776","since":"2015-02-21"} -->
+
+**Inkrafttreten der Novelle BGBl. I Nr. 34/2015**
+§ 31. § 1 Abs. 3 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
+
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40062854","since":"2005-02-16"} -->
+<!-- {"label":"Art. 1","id":"NOR40168777","since":"2015-02-21"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 8/2005, zu den §§ 1 und 7, BGBl. Nr. 324/1977)**
-Durch dieses Bundesgesetz wird die Richtlinie 2003/41/EG des Europäischen Parlaments und des Rates vom 3. Juni 2003 über die Tätigkeiten und die Beaufsichtigung von Einrichtungen der betrieblichen Altersversorgung (ABl. Nr. L 235 vom 23. September 2003, S 10) in Österreichisches Recht umgesetzt.
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 34/2015, zu § 1, BGBl. Nr. 324/1977)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) (Neufassung), (ABl. Nr. L 335 vom 17.12.2009 S. 1), zuletzt geändert durch die Richtlinie 2014/51/EU ABl. Nr. L 153 vom 22.05.2014 S. 1.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161600","since":"1995-12-22","amended_by":"BGBl. Nr. 832/1995"} -->
