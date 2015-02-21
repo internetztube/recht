@@ -374,7 +374,7 @@ bei eingetragenen Personengesellschaften außerdem:
 § 42. Die §§ 39 bis 41 finden auf Erwerbs- und Wirtschaftsgenossenschaften mit der Maßgabe Anwendung, daß bei Genossenschaften, die einem Revisionsverband angeschlossen sind, im Fall des § 40 Abs. 1 und 2 der Revisionsverband an die Stelle der gesetzlichen Interessenvertretung tritt.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40161270","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"§ 43","id":"NOR40168753","since":"2015-02-21","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 **In-Kraft-Treten**
 § 43. (1) §§ 5a, 6 Z 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2006 treten am 18. August 2006 in Kraft.“
@@ -386,6 +386,15 @@ bei eingetragenen Personengesellschaften außerdem:
 (7) Die §§ 22 Abs. 1 und 24 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft; § 24 ist auf Pflichtverstöße anzuwenden, die nach dem 1. Jänner 2011 gesetzt werden.
 (8) § 3 Abs. 3, § 5 Z 4b und § 11 in der Fassung des Gesellschaftsrechts-Änderungsgesetzes 2011, BGBl. I Nr. 53/2011, treten mit 1. August 2011 in Kraft. Die Anmeldung gemäß § 5 Z 4b ist bis zum 31. Juli 2012 vorzunehmen.
 (9) § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014 tritt mit 1. März 2014 in Kraft.
+(10) § 7 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40168754","since":"2015-02-21"} -->
+
+**Artikel 1**
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 34/2015, zu § 7, BGBl. Nr. 10/1991)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) (Neufassung), (ABl. Nr. L 335 vom 17.12.2009 S. 1), zuletzt geändert durch die Richtlinie 2014/51/EU ABl. Nr. L 153 vom 22.05.2014 S. 1.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160382","since":"1999-07-01"} -->
