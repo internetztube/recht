@@ -1234,7 +1234,7 @@ Für zum 1. Jänner 2013 beauftragte Depotbanken ist die Erklärung des Kreditin
 - 4. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40163781","since":"2014-08-12","amended_by":"BGBl. I Nr. 70/2014"} -->
+<!-- {"label":"§ 51","id":"NOR40168812","since":"2015-02-21","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 **Inkrafttreten; Außerkrafttreten**
 § 51. (1) Dieses Bundesgesetz tritt mit 1. Juli 1990 in Kraft, die §§ 2 Abs. 2, 24 Abs. 1, 3, 4, 6 und 7 sowie 48 in der Fassung des Bundesgesetzes BGBl. Nr. 20/1992 treten mit 1. Jänner 1991 in Kraft.
@@ -1276,13 +1276,15 @@ Für zum 1. Jänner 2013 beauftragte Depotbanken ist die Erklärung des Kreditin
 (37) § 47a in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2013 tritt mit 1. Jänner 2014 in Kraft.
 (38) § 23 Abs. 1 Z 3a, § 25 Abs. 1 Z 5 lit. a, § 27 Abs. 5 Z 2b und § 33 Abs. 8 bis 8b in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft.
 (39) § 23 Abs. 1 Z 3a, § 25 Abs. 3 Z 2 und Abs. 11 und § 46a Abs. 1 Z 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2014 treten mit 21. Dezember 2014 in Kraft.
+(40) § 16 Abs. 4, § 17 Abs. 1 und 3 und § 19b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 treten mit 1. Jänner 2016 in Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40163777","since":"2014-08-12"} -->
+<!-- {"label":"Art. 1","id":"NOR40168805","since":"2015-02-21"} -->
 
-**Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 70/2014 zu den §§ 1, 23, 25, 26 und 46a, BGBl. Nr. 281/1990)**
-Mit diesem Bundesgesetz wird die Richtlinie 2013/14/EU zur Änderung der Richtlinie 2003/41/EG über die Tätigkeiten und die Beaufsichtigung von Einrichtungen der betrieblichen Altersvorsorge, der Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) und der Richtlinie 2011/61/EU über die Verwalter alternativer Investmentfonds im Hinblick auf übermäßigen Rückgriff auf Ratings, ABl. Nr. L 145 vom 31.05.2013 S. 1, umgesetzt.
+**Artikel 1**
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 34/2015, zu den §§ 16, 17 und 19b, BGBl. Nr. 281/1990)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) (Neufassung), (ABl. Nr. L 335 vom 17.12.2009 S. 1), zuletzt geändert durch die Richtlinie 2014/51/EU ABl. Nr. L 153 vom 22.05.2014 S. 1.
 
 ## Art. 8 § 1
 <!-- {"label":"Art. 8 § 1","id":"NOR40061643","since":"2004-12-31"} -->
