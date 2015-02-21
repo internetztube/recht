@@ -374,28 +374,15 @@ erfolgreich absolviert wurden, sind auf die Prüfungen und Praktika einer Ausbil
 (4) Eine Anrechnung auf die kommissionelle Prüfung ist nicht zulässig.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40078493","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
+<!-- {"label":"§ 26","id":"NOR40168330","since":"2015-02-21","amended_by":"BGBl. I Nr. 33/2015"} -->
 
 **Verkürzte Ausbildung für Masseure**
 § 26. (1) Personen, die
 - 1. die Befähigung für das reglementierte Gewerbe der Massage gemäß der Verordnung über den Befähigungsnachweis für das gebundene Gewerbe der Masseure, BGBl. Nr. 618/1993, auf Grund einer erfolgreich abgelegten Prüfung nach dem 1. Oktober 1986 nachgewiesen haben und
 - 2. die zur Erfüllung der Berufspflichten als medizinischer Masseur erforderliche gesundheitliche Eignung sowie Vertrauenswürdigkeit besitzen,
 sind berechtigt, eine verkürzte Ausbildung zum medizinischen Masseur zu absolvieren.
-(2) Die Ausbildung besteht aus einer praktischen Ausbildung im Rahmen der Ausbildung zum medizinischen Masseur im Gesamtumfang von 875 Stunden.
-(3) Personen, die die praktische Ausbildung gemäß Abs. 2 mit Erfolg abgelegt haben, ist durch den fachspezifischen und organisatorischen Leiter der Ausbildung ein Zeugnis, in dem der Erfolg sowie die Berufsbezeichnung “medizinischer Masseur”/”medizinische Masseurin” anzuführen sind, auszustellen.
-
-## § 27
-<!-- {"label":"§ 27","id":"NOR40037437","since":"2003-04-01"} -->
-
-**Verkürzte Ausbildung für diplomierte medizinisch-technische Fachkräfte**
-§ 27. (1) Diplomierte medizinisch-technische Fachkräfte sind berechtigt, eine verkürzte Ausbildung zum medizinischen Masseur zu absolvieren.
-(2) Die Ausbildung besteht
-- 1. aus einer theoretischen Ausbildung einschließlich praktischer Übungen im Rahmen der Ausbildung zum medizinischen Masseur, insbesondere in den Fächern “Massagetechniken zu Heilzwecken” und “Pathologie” im Gesamtumfang von 370 Stunden, wobei praktische Übungen ohne Patientenkontakt im Ausmaß von 75 Stunden durchzuführen sind, und
-- 2. aus einer praktischen Ausbildung im Rahmen der Ausbildung zum medizinischen Masseur in der Dauer von 430 Stunden
-unter Berücksichtigung der im Rahmen der Ausbildung im medizinischtechnischen Fachdienst erworbenen Kenntnisse und Fertigkeiten.
-(3) Eine durch die medizinisch-technische Fachkraft abgeleistete praktische Tätigkeit im Bereich der physikalischen Medizin kann auf die praktische Ausbildung durch den fachspezifischen und organisatorischen Leiter der Ausbildung im Umfang ihrer Gleichwertigkeit angerechnet werden.
-(4) Nach erfolgreicher Absolvierung der verkürzten Ausbildung ist die kommissionelle Prüfung zum medizinischen Masseur (§ 24) zu absolvieren.
-(5) Personen, die die kommissionelle Prüfung mit Erfolg abgelegt haben, ist ein Prüfungszeugnis, in dem der Prüfungserfolg sowie die Berufsbezeichnung “medizinischer Masseur”/”medizinische Masseurin” anzuführen sind, auszustellen.
+(2) Die Ausbildung besteht aus einer praktischen Ausbildung im Rahmen der Ausbildung zum medizinischen Masseur im Gesamtumfang von 580 Stunden.
+(3) Personen, die die praktische Ausbildung gemäß Abs. 2 mit Erfolg abgelegt haben, ist durch den fachspezifischen und organisatorischen Leiter der Ausbildung ein Zeugnis, in dem der Erfolg sowie die Berufsbezeichnung „medizinischer Masseur“/“medizinische Masseurin“ anzuführen sind, auszustellen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40037438","since":"2003-04-01"} -->
@@ -1103,18 +1090,6 @@ beantragt werden. Die Bewilligung ist durch den Landeshauptmann zu erteilen, wen
 enthaltenen Anordnungen oder Verboten zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 5 000 Euro zu bestrafen. Der Versuch ist strafbar.
 (2) Wer den Anordnungen zuwiderhandelt, die in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthalten sind, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 5 000 Euro zu bestrafen. Der Versuch ist strafbar.
 
-## § 79
-<!-- {"label":"§ 79","id":"NOR40037489","since":"2003-04-01"} -->
-
-**2. Abschnitt**
-**Gewerberechtliche Bestimmungen**
-**Gewerberechtliche Berechtigung**
-§ 79. (1) Personen, die einen Qualifikationsnachweis
-- 1. im physiotherapeutischen Dienst oder
-- 2. als Heilmasseur
-erworben haben, erbringen nach Ablegung der Unternehmerprüfung gemäß § 23 GewO 1994 den Befähigungsnachweis für das reglementierte Gewerbe der Massage (§ 94 Z 48 GewO 1994).
-(2) Unbeschadet § 23 Abs. 2 GewO 1994 entfällt für Personen gemäß Abs. 1 bei Nachweis einer ununterbrochenen dreijährigen freiberuflichen Tätigkeit als diplomierter Physiotherapeut oder als Heilmasseur die Unternehmerprüfung.
-
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40037490","since":"2003-04-01"} -->
 
@@ -1189,12 +1164,13 @@ sind berechtigt, bis zum Ablauf des 31. Dezember 2009 eine Aufschulung zum Heilm
 (7) Gewerbliche Masseure, deren qualifizierte Leistungserbringung zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes nachgewiesen ist, können auch ohne Aufschulung eine Tätigkeit als Heilmasseur ausüben.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40037495","since":"2003-04-01"} -->
+<!-- {"label":"§ 85","id":"NOR40168338","since":"2015-02-21","amended_by":"BGBl. I Nr. 33/2015"} -->
 
 **Diplomierte medizinisch-technische Fachkräfte**
-§ 85. (1) Personen, die zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes eine Berufsberechtigung als “diplomierte medizinisch-technische Fachkraft” gemäß dem MTF-SHD-G besitzen, sind auch zur Ausübung des Berufs des medizinischen Masseurs und zur Führung der Berufsbezeichnung “Medizinischer Masseur”/”Medizinische Masseurin” berechtigt.
-(2) Personen, die zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes eine Berufsberechtigung als “diplomierte medizinischtechnische Fachkraft” gemäß dem MTF-SHD-G besitzen, sind im Rahmen einer Berufsausübung als medizinischer Masseur auch zur Ausübung der Spezialqualifikation der Hydro- und Balneotherapie und zur Führung der Zusatzbezeichnung “medizinischer Bademeister”/”medizinische Bademeisterin” in Klammer berechtigt.
-(3) Personen, die zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes eine Berufsberechtigung als “diplomierte medizinisch-technische Fachkraft” gemäß dem MTF-SHD-G besitzen, sind im Rahmen einer Berufsausübung als medizinischer Masseur auch zur Ausübung der Spezialqualifikation der Elektrotherapie und zur Führung der Zusatzbezeichnung “Elektrotherapie” in Klammer berechtigt.
+§ 85. (1) Personen, die zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes eine Berufsberechtigung als „diplomierte medizinisch-technische Fachkraft“ gemäß dem MTF-SHD-G besitzen, sind auch zur Ausübung des Berufs des medizinischen Masseurs und zur Führung der Berufsbezeichnung „Medizinischer Masseur“/“Medizinische Masseurin“ berechtigt.
+(2) Personen, die zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes eine Berufsberechtigung als „diplomierte medizinischtechnische Fachkraft“ gemäß dem MTF-SHD-G besitzen, sind im Rahmen einer Berufsausübung als medizinischer Masseur auch zur Ausübung der Spezialqualifikation der Hydro- und Balneotherapie und zur Führung der Zusatzbezeichnung „medizinischer Bademeister“/“medizinische Bademeisterin“ in Klammer berechtigt.
+(3) Personen, die zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes eine Berufsberechtigung als „diplomierte medizinisch-technische Fachkraft“ gemäß dem MTF-SHD-G besitzen, sind im Rahmen einer Berufsausübung als medizinischer Masseur auch zur Ausübung der Spezialqualifikation der Elektrotherapie und zur Führung der Zusatzbezeichnung „Elektrotherapie“ in Klammer berechtigt.
+(4) Personen, die eine Berufsberechtigung als „diplomierte medizinisch-technische Fachkraft“ gemäß MTF-SHD-G besitzen, sind im Rahmen der Berufsausübung als diplomierte medizinisch-technische Fachkraft oder als medizinischer Masseur zur Führung der Zusatzbezeichnung „Basismobilisation“ berechtigt.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR40037496","since":"2003-04-01"} -->
@@ -1222,7 +1198,7 @@ festzulegen.
 § 88. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für soziale Sicherheit und Generationen betraut.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40150061","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 89","id":"NOR40168339","since":"2015-02-21","amended_by":"BGBl. I Nr. 33/2015"} -->
 
 **In-Kraft-Treten**
 § 89. (1) Dieses Bundesgesetz, mit Ausnahme der §§ 11 Abs. 2, 41 Abs. 2 und 64 Abs. 3, tritt mit 1. März 2003, jedoch nicht vor dem vierten der Kundmachung folgenden Monatsersten, in Kraft.
@@ -1233,3 +1209,5 @@ festzulegen.
 (6) Mit 1. Jänner 2014 treten
 - 1. § 16 Abs. 3 und § 48 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 in Kraft sowie
 - 2. § 15 Abs. 4, § 44 Abs. 7, § 46 Abs. 3, § 46a Abs. 6 letzter Satz, § 47 Abs. 4, § 67 Abs. 4, § 73 Abs. 3, § 74 Abs. 3, § 75 Abs. 3, § 76 Abs. 3, § 77 Abs. 3 und § 83 Abs. 4 außer Kraft.
+(7) § 26 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2015 ist auf Ausbildungen anzuwenden, die ab 1. März 2015 begonnen werden.
+(8) Das Inhaltsverzeichnis, § 26 Abs. 1 Z 1, § 60 Abs. 1 und Abs. 4, § 61 Abs. 2a und 3, § 62 Abs. 2a, 3 und 4, § 63 Abs. 1, § 68 Abs. 1 sowie § 70a in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2015 treten mit 1. September 2015 in Kraft.
