@@ -998,9 +998,9 @@ Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtige
 (3) Maßnahmen nach Abs. 1 und 2 sind innerhalb von sechs Monaten ab dem Inkrafttreten dieser Bestimmung zulässig.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40162392","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 98","id":"NOR40168756","since":"2015-02-21","amended_by":"BGBl. I Nr. 34/2015"} -->
 
-§. 98.
+**§. 98.**
 (1) Die Bestimmungen des gegenwärtigen Gesetzes treten, soweit in demselben nichts anderes angeordnet ist, mit dem Beginne der Wirksamkeit der Civilprocessordnung in Kraft.
 (2) § 20 Abs. 2, § 23, § 24 Abs. 2, die §§ 25 bis 36, die §§ 38 und 39, die §§ 41 bis 47, § 73, § 78 Abs. 1, § 78a, § 78b und die §§ 92 bis 96, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 507/1994, treten mit 1. Juli 1994 in Kraft. Soweit diese Bestimmungen die Geschäftsverteilungen betreffen, sind sie erstmals auf die Geschäftsverteilungen für das Geschäftsverteilungsjahr vom 1. Februar 1995 bis 31. Jänner 1996 anzuwenden.
 (3) § 74 Abs. 2 letzter Satz und § 75 Abs. 1 dritter Satz treten mit Ablauf des 30. Juni 1994 außer Kraft.
@@ -1031,6 +1031,7 @@ Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtige
 - 4. § 89c Abs. 5 mit 1. Jänner 2014, wobei § 89c Abs. 5 Z 5 bis 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2012 nicht in Kraft tritt.
 (18) Die Überschrift des Zweiten Abschnitts in der Fassung des Bundesgesetzes BGBl. I Nr. 210/2013 tritt mit 1. Jänner 2014 in Kraft. § 97a in der Fassung des Bundesgesetzes BGBl. I Nr. 210/2013 tritt mit 1. Jänner 2014 in Kraft. Administrative Vorbereitungsmaßnahmen können bereits vor dem Inkrafttreten dieses Bundesgesetzes getroffen werden.
 (19) § 23, die Überschrift von § 78d sowie § 78d Abs. 4 und 5 in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, treten mit 1. Juli 2014 in Kraft. Administrative Vorbereitungsmaßnahmen können bereits mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes getroffen werden.
+(20) § 89c Abs. 5 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12016083","since":"1997-05-01","amended_by":"BGBl. Nr. 760/1996"} -->
@@ -1038,6 +1039,14 @@ Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtige
 **§. 99.**
 (1) Mit dem Vollzuge dieses Gesetzes ist Mein Justizminister beauftragt. Derselbe hat alle zu dessen Durchführung erforderlichen Verordnungen und Anordnungen zu erlassen.
 (2) Mit der Vollziehung des § 14 ist die Bundesregierung, hinsichtlich der §§ 4 Abs. 5, 6 Abs. 2, §§ 8, 10 Z 2, 11 Abs. 1 Z 2 und 4 sowie § 13 – soweit sie sich auf das Einschreiten von Sicherheitsbehörden beziehen – der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Justiz betraut.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40168757","since":"2015-02-21"} -->
+
+**Artikel 1**
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 34/2015, zu § 89c, BGBl. Nr. 217/1896)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) (Neufassung), (ABl. Nr. L 335 vom 17.12.2009 S. 1), zuletzt geändert durch die Richtlinie 2014/51/EU ABl. Nr. L 153 vom 22.05.2014 S. 1.
 
 ## Art. 4 § 2
 <!-- {"label":"Art. 4 § 2","id":"NOR12160067","since":"1991-01-01"} -->
