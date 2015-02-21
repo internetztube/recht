@@ -147,10 +147,10 @@ in österreichisches Recht umgesetzt.
 - 7. die Assistenz bei der Umsetzung der Hygienerichtlinien hinsichtlich des Operationsraums, der Geräte und der Instrumente.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40142482","since":"2013-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40168326","since":"2015-02-21","amended_by":"BGBl. I Nr. 33/2015"} -->
 
 **Ordinationsassistenz**
-§ 9. (1) Die Ordinationsassistenz umfasst die Assistenz bei medizinischen Maßnahmen in ärztlichen Ordinationen, ärztlichen Gruppenpraxen, selbständigen Ambulatorien und Sanitätsbehörden nach ärztlicher Anordnung und Aufsicht. Nach Maßgabe der ärztlichen Anordnung kann
+§ 9. (1) Die Ordinationsassistenz umfasst die Assistenz bei medizinischen Maßnahmen in ärztlichen Ordinationen, ärztlichen Gruppenpraxen, selbständigen Ambulatorien, nicht bettenführenden Organisationseinheiten einer Krankenanstalt und Sanitätsbehörden nach ärztlicher Anordnung und Aufsicht. Nach Maßgabe der ärztlichen Anordnung kann
 - 1. die Aufsicht durch einen/eine Angehörige/n des gehobenen Dienstes für Gesundheits- und Krankenpflege erfolgen oder
 - 2. der/die Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege die angeordnete Tätigkeit im Einzelfall an Angehörige der Ordinationsassistenz weiterdelegieren und die Aufsicht über deren Durchführung wahrnehmen.
 (2) Der Tätigkeitsbereich der Ordinationsassistenz umfasst
