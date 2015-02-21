@@ -144,23 +144,10 @@ zu beurteilen. Ein Anpassungslehrgang oder eine Eignungsprüfung, der bzw. die m
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 185/2013)
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40141371","since":"2012-09-26","amended_by":"BGBl. I Nr. 89/2012"} -->
+<!-- {"label":"§ 7","id":"NOR40168327","since":"2015-02-21"} -->
 
 **Berufsausübung**
-§ 7. (1) Eine Berufsausübung darf freiberuflich oder
-- 1. im Dienstverhältnis zum Träger einer Krankenanstalt oder
-- 2. im Dienstverhältnis zum Träger sonstiger unter ärztlicher Leitung bzw. ärztlicher Aufsicht stehenden Einrichtungen, die der Vorbeugung, Feststellung oder Heilung von Krankheiten oder der Betreuung pflegebedürftiger Personen dienen, oder
-- 3. im Dienstverhältnis zu freiberuflich tätigen Ärzten (Ärztinnen) oder
-- 4. im Dienstverhältnis zu Gruppenpraxen gemäß § 52a ÄrzteG 1998
-- 4. im Dienstverhältnis zur Justizbetreuungsagentur gemäß Justizbetreuungsagenturgesetz, BGBl. I Nr. 101/2008
-erfolgen.
-(2) Der Diätdienst und ernährungsmedizinische Beratungsdienst darf auch im Dienstverhältnis zu einem (einer) Gastgewerbetreibenden und zu Einrichtungen der Forschung, Wissenschaft und Industrie ausgeübt werden.
-(3) Der physiotherapeutische Dienst, der Diätdienst und ernährungsmedizinische Beratungsdienst, der ergotherapeutische Dienst und der logopädisch-phoniatrisch-audiologische Dienst dürfen auch
-- 1. im Dienstverhältnis zu nicht unter ärztlicher Leitung oder Aufsicht stehenden Einrichtungen erfolgen oder
-- 2. im Dienstverhältnis zu Privatpersonen ausgeübt werden,
-sofern dieser Tätigkeit eine Meldung gemäß § 7a Abs. 2 zugrunde liegt.
-(4) Der medizinisch-technische Laboratoriumsdienst und der radiologisch-technische Dienst dürfen auch im Dienstverhältnis zu Einrichtungen der Forschung, Wissenschaft, Industrie und Veterinärmedizin ausgeübt werden.
-(5) Der logopädisch-phoniatrisch-audiologische Dienst darf auch im Dienstverhältnis zu freiberuflich tätigen Zahnärzten (Zahnärztinnen) ausgeübt werden.
+§ 7. Die Berufsausübung der gehobenen medizinisch-technischen Dienste besteht in der eigenverantwortlichen Ausübung der im jeweiligen Berufsbild gemäß § 2 umschriebenen Tätigkeiten, unabhängig davon, ob diese Tätigkeiten freiberuflich oder im Rahmen eines Arbeitsverhältnisses ausgeführt werden.
 
 ## § 7a
 <!-- {"label":"§ 7a","id":"NOR40150071","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
@@ -752,7 +739,7 @@ in österreichisches Recht umgesetzt.
 nicht berührt.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40155796","since":"2013-08-08","amended_by":"BGBl. I Nr. 185/2013"} -->
+<!-- {"label":"§ 36","id":"NOR40168329","since":"2015-02-21","amended_by":"BGBl. I Nr. 33/2015"} -->
 
 **Inkrafttreten**
 § 36. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
@@ -770,7 +757,7 @@ in Kraft.
 (10) Mit 1. Juli 2008 treten
 - 1. § 3 Abs. 3 Z 2 und 2a und § 34a in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2008 in Kraft sowie
 - 2. §§ 6 und 6a samt Überschriften und im Inhaltsverzeichnis die Zeilen „§ 6 ... Nostrifikation“ und „§ 6a ...
-Ergänzungsausbildung und -prüfung“ außer Kraft.
+Ergänzungsausbildung und prüfung“ außer Kraft.
 (11) § 7 Abs. 1 Z 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2008 tritt mit 1. Jänner 2009 in Kraft.
 (12) § 3 Abs. 4 (Anm.: richtig: § 3 Abs. 6), § 6c Abs. 1 Z 3, § 6c Abs. 2, § 6c Abs. 4 Z 2, § 6d Abs. 1, § 6e Abs. 2 und 3 in der Fassung des Qualitätssicherungsrahmengesetzes, BGBl. I Nr. 74/2011, treten mit 1. März 2012 in Kraft.
 (13) § 4 Abs. 3 und 4 und § 35b Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2012 treten mit 1. Jänner 2013 in Kraft.
@@ -782,7 +769,7 @@ Ergänzungsausbildung und -prüfung“ außer Kraft.
 - 1. der Eintrag zu § 6b im Inhaltsverzeichnis, die Überschrift zu § 6b, § 6b Abs. 1, 2 und 5, Abs. 6 Z 1, Abs. 7 bis 9, § 6c Abs. 1 und 2, § 6c Abs. 4 Z 2, § 6d Abs. 1, § 6e Abs. 2, § 34a Abs. 4 und § 35 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/2013 in Kraft sowie
 - 2. § 6b Abs. 3 in der Fassung des 1. Verwaltungsgerichtsbarkeits-Anpassungsgesetz – Bundesministerium für Gesundheit, BGBl. I Nr. 80/2013, § 6b Abs. 4, § 6e Abs. 3 und § 35a Z 4 bis 6 außer Kraft.
 (17) Mit 1. Jänner 2019 treten im Inhaltsverzeichnis die Einträge zum 2. Abschnitt sowie der 2. Abschnitt außer Kraft.“
-(18) Mit 1. Juni 2015 treten
+(18) Mit 1. Juni 2016 treten
 - 1. die Einträge zu §§ 3 und 4 und §§ 11d und 11e im Inhaltsverzeichnis, § 3 Abs. 1 Z 3 bis 5, § 6b Abs. 6 Z 3 und 4, § 8a Abs. 9, §§ 11d und 11e samt Überschriften, § 12 Abs. 2 und 3 sowie § 34c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 185/2013 in Kraft,
 - 2. die Einträge zu §§ 6 und 6a im Inhaltsverzeichnis, § 5 und § 11 Abs. 2 außer Kraft sowie
 - 3. § 6b Abs. 9 zweiter Satz außer Kraft.
