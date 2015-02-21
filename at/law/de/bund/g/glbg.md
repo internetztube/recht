@@ -118,7 +118,7 @@ nach Österreich entsandt werden, für die Dauer der Entsendung.
 (2) Der/die Arbeitgeber/in oder private Arbeitsvermittler/in gemäß den §§ 2 ff des Arbeitsmarktförderungsgesetzes oder eine mit der Arbeitsvermittlung betraute juristische Person öffentlichen Rechts ist verpflichtet, in der Ausschreibung das für den ausgeschriebenen Arbeitsplatz geltende kollektivvertragliche oder das durch Gesetz oder andere Normen der kollektiven Rechtsgestaltung geltende Mindestentgelt anzugeben und auf die Bereitschaft zur Überzahlung hinzuweisen, wenn eine solche besteht. Dies gilt sinngemäß für Arbeitsverträge in Wirtschaftsbereichen, in denen es kein kollektivvertraglich oder durch Gesetz oder andere Normen der kollektiven Rechtsgestaltung geregeltes Mindestentgelt gibt, ausgenommen Arbeitnehmer/innen gemäß § 10 Abs. 2 Z 2 Arbeiterkammergesetz 1992, BGBl. Nr. 626/1991. In der Stellenausschreibung ist jenes Entgelt anzugeben, das als Mindestgrundlage für die Arbeitsvertragsverhandlungen zur Vereinbarung des Entgelts dienen soll.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40151375","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
+<!-- {"label":"§ 10","id":"NOR40151394","since":"2014-01-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **Strafbestimmungen**
 § 10. (1) Wer als Arbeitsvermittler/in entgegen den Bestimmungen des § 9 Abs. 1 einen Arbeitsplatz nur für Männer oder Frauen ausschreibt, ist auf Antrag eines/einer Stellenwerbers/Stellenwerberin, des/der Anwalts/Anwältin für die Gleichbehandlung von Frauen und Männern in der Arbeitswelt oder des/der Regionalanwalts/Regionalanwältin von der Bezirksverwaltungsbehörde mit Geldstrafe bis 360 Euro zu bestrafen.
@@ -301,7 +301,7 @@ nach Österreich entsandt werden, für die Dauer der Entsendung.
 (2) Der/die Arbeitgeber/in oder private Arbeitsvermittler/in gemäß den §§ 2 ff des Arbeitsmarktförderungsgesetzes oder eine mit der Arbeitsvermittlung betraute juristische Person öffentlichen Rechts ist verpflichtet, in der Ausschreibung das für den ausgeschriebenen Arbeitsplatz geltende kollektivvertragliche oder das durch Gesetz oder andere Normen der kollektiven Rechtsgestaltung geltende Mindestentgelt anzugeben und auf die Bereitschaft zur Überzahlung hinzuweisen, wenn eine solche besteht. Dies gilt sinngemäß für Arbeitsverträge in Wirtschaftsbereichen, in denen es kein kollektivvertraglich oder durch Gesetz oder andere Normen der kollektiven Rechtsgestaltung geregeltes Mindestentgelt gibt, ausgenommen Arbeitnehmer/innen gemäß § 10 Abs. 2 Z 2 Arbeiterkammergesetz 1992, BGBl. Nr. 626/1991. In der Stellenausschreibung ist jenes Entgelt anzugeben, das als Mindestgrundlage für die Arbeitsvertragsverhandlungen zur Vereinbarung des Entgelts dienen soll.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40151381","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
+<!-- {"label":"§ 24","id":"NOR40151395","since":"2014-01-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **Strafbestimmungen**
 § 24. (1) Wer als Arbeitsvermittler/in entgegen den Bestimmungen des § 23 Abs. 1 einen Arbeitsplatz in diskriminierender Weise ausschreibt, ist auf Antrag eines/einer Stellenwerbers/Stellenwerberin, des/der Anwalts/Anwältin für die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung in der Arbeitswelt oder des/der Regionalanwalts/Regionalanwältin von der Bezirksverwaltungsbehörde mit Geldstrafe bis 360 Euro zu bestrafen.
@@ -437,7 +437,7 @@ gelten als Diskriminierung.
 § 36. Niemand darf Wohnraum in diskriminierender Weise inserieren oder durch Dritte inserieren lassen. Eine Diskriminierung liegt nicht vor, wenn die Anforderung an das betreffende Merkmal durch ein legitimes Ziel gerechtfertigt ist und die Mittel zur Erreichung dieses Ziels angemessen und erforderlich sind. Eine Diskriminierung liegt insbesondere dann nicht vor, wenn durch die Bereitstellung von Wohnraum ein besonderes Nahe- oder Vertrauensverhältnis der Parteien oder ihrer Angehörigen begründet wird.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40151384","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
+<!-- {"label":"§ 37","id":"NOR40151396","since":"2014-01-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **Strafbestimmungen**
 § 37. (1) Wer Wohnraum entgegen den Bestimmungen des § 36 in diskriminierender Weise inseriert, ist auf Antrag eines/einer Interessenten/Interessentin, des/der Anwalts/Anwältin für die Gleichbehandlung ohne Unterschied des Geschlechts oder der ethnischen Zugehörigkeit in sonstigen Bereichen oder des/der Regionalanwaltes/Regionalanwältin beim ersten Verstoß von der Bezirksverwaltungsbehörde zu ermahnen und bei weiteren Verstößen mit Geldstrafe bis 360 Euro zu bestrafen.
@@ -713,7 +713,7 @@ Für die Regelung der Gleichbehandlung im Arbeitsleben in der Land- und Forstwir
 § 62a. Der Bundeskanzler/die Bundeskanzlerin führt mindestens ein Mal pro Jahr einen Dialog mit Nichtregierungsorganisationen, deren Zielsetzung es ist, Diskriminierungen im Sinne dieses Gesetzes zu bekämpfen und die Einhaltung des Gleichbehandlungsgrundsatzes zu fördern.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40151390","since":"2013-06-21","amended_by":"BGBl. I Nr. 107/2013"} -->
+<!-- {"label":"§ 63","id":"NOR40168773","since":"2015-02-21","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 **Inkrafttreten**
 § 63. (1) Dieses Bundesgesetz tritt mit 1. Juli 2004 in Kraft.
@@ -724,6 +724,7 @@ Für die Regelung der Gleichbehandlung im Arbeitsleben in der Land- und Forstwir
 (6) Für Arbeitgeber/innen, die dauernd mehr als 1 000 Arbeitnehmer/innen beschäftigen, tritt die Verpflichtung zur Erstellung eines Einkommensberichts nach § 11a in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2011 mit 1. März 2011 in Kraft; der Bericht ist für das Jahr 2010 zu erstellen. Der Bericht für das Berichtsjahr 2010 ist bis spätestens 31. Juli 2011 in der in § 11a Abs. 3 geregelten Weise zu übermitteln bzw. aufzulegen. Für Arbeitgeber/innen, die dauernd weniger als 1 001, aber mehr als 500 Arbeitnehmer/innen beschäftigen, tritt die Verpflichtung zur Erstellung eines Einkommensberichts nach § 11a in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2011 mit 1. Jänner 2012 in Kraft; der Bericht ist für das Jahr 2011 zu erstellen. Für Arbeitgeber/innen, die dauernd weniger als 501, aber mehr als 250 Arbeitnehmer/innen beschäftigen, tritt die Verpflichtung zur Erstellung eines Einkommensberichts nach § 11a in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2011 mit 1. Jänner 2013 in Kraft; der Bericht ist für das Jahr 2012 zu erstellen. Für Arbeitgeber/innen, die dauernd weniger als 251, aber mehr als 150 Arbeitnehmer/innen beschäftigen, tritt die Verpflichtung zur Erstellung eines Einkommensberichts nach § 11a in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2011 mit 1. Jänner 2014 in Kraft; der Bericht ist für das Jahr 2013 zu erstellen.
 (7) § 10 Abs. 4, § 24 Abs. 4 und § 37 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 treten mit 1. Jänner 2014 in Kraft.
 (8) Das Inhaltsverzeichnis, § 1 Abs. 1 Z 2 und 4, § 3, § 4, § 9 Abs. 2, § 10, § 12 Abs. 14, § 15 Abs. 1 und 2, § 16 Abs. 1 Z 2 und 4, § 18 Z 1 und 3, § 23 Abs. 2, § 24 Abs. 1 bis 4, § 26 Abs. 14, § 31 Abs. 1, § 37, § 38 Abs. 4, 6 und 7, § 43 Abs. 1, § 49 Abs. 4 letzter Satz, § 51 Abs. 11, § 62, § 62a sowie § 64 Abs. 1 Z 1 und 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2013 treten mit 1. August 2013 in Kraft. Die Ausführungsgesetze zu § 43 Abs. 1, § 49 Abs. 4 letzter Satz und § 51 Abs. 11 sind binnen sechs Monaten ab dem der Kundmachung folgenden Tag zu erlassen.
+(9) § 30 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40151391","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
@@ -735,3 +736,11 @@ Für die Regelung der Gleichbehandlung im Arbeitsleben in der Land- und Forstwir
 - 2a. hinsichtlich des § 62a der/die Bundeskanzler/in,
 - 3. im Übrigen der/die Bundesminister/in für Arbeit, Soziales und Konsumentenschutz.
 (2) Mit der Wahrnehmung der dem Bund nach Art. 15 Abs. 8 B-VG hinsichtlich des III. Teiles, 2. Abschnitt, zustehenden Rechte ist der/die Bundesminister/in für Arbeit, Soziales und Konsumentenschutz betraut. Mit der Wahrnehmung der dem Bund nach Art. 15 Abs. 8 B-VG hinsichtlich des IV. Teiles zustehenden Rechte ist hinsichtlich des § 54 Abs. 3 der/die Bundesminister/in für Justiz, im Übrigen der/die Bundesminister/in für Arbeit, Soziales und Konsumentenschutz betraut.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40168774","since":"2015-02-21"} -->
+
+**Artikel 1**
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 34/2015, zu § 30, BGBl. I Nr. 66/2004)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) (Neufassung), (ABl. Nr. L 335 vom 17.12.2009 S. 1), zuletzt geändert durch die Richtlinie 2014/51/EU ABl. Nr. L 153 vom 22.05.2014 S. 1.

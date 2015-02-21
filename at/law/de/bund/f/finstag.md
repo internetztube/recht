@@ -99,13 +99,15 @@ betreffen. Weiters können in dieser Verordnung auch Rechtsfolgen für den Fall 
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der Befreiung von Gebühren nach dem GGG 1984 sowie hinsichtlich § 2 Abs. 2 betreffend der Durchführung des gerichtlichen Neufestsetzungsverfahrens der Bundesminister für Justiz, hinsichtlich der Erlassung einer Verordnung gemäß § 2 Abs. 2 der Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler, mit der Vollziehung der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40155658","since":"2013-08-08","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 10","id":"NOR40168740","since":"2015-02-21","amended_by":"BGBl. I Nr. 34/2015"} -->
 
-§ 10. § 2 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 tritt mit 1. Jänner 2014 in Kraft.
+§ 10. (1) § 2 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 tritt mit 1. Jänner 2014 in Kraft.
+(2) § 1 Z 2, § 2 Abs. 1 Z 3 und § 3 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 treten mit 1. Jänner 2016 in Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40155659","since":"2013-08-08"} -->
+<!-- {"label":"Art. 1","id":"NOR40168741","since":"2015-02-21"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 184/2013, zu § 2, BGBl. I Nr. 136/2008)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.6.2013 S. 338, und zur Anpassung des Aufsichtsrechts an die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.6.2013 S. 1, sowie der Umsetzung der Richtlinie 2011/89/EU zur Änderung der Richtlinien 98/78/EG, 2002/87/EG, 2006/48/EG und 2009/138/EG hinsichtlich der zusätzlichen Beaufsichtigung der Finanzunternehmen eines Finanzkonglomerats, ABl. Nr. L 326 vom 8.12.2011 S. 113.
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 34/2015, zu den §§ 1, 2 und 3, BGBl. I Nr. 136/2008)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) (Neufassung), (ABl. Nr. L 335 vom 17.12.2009 S. 1), zuletzt geändert durch die Richtlinie 2014/51/EU ABl. Nr. L 153 vom 22.05.2014 S. 1.
