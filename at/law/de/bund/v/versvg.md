@@ -1613,7 +1613,7 @@ wenn der Verzug vor dem 1. Jänner 1995 eingetreten ist.
 - 2. Auf Gruppenversicherte, die vor dem 1. Jänner 1995 in eine Gruppenversicherung eingetreten sind, ist er mit der Maßgabe anzuwenden, daß bei der Berechnung der Einzelversicherungsprämie die Versicherungsdauer im Gruppenversicherungsvertrag nur im Ausmaß der in der Prämienkalkulation der Gruppenversicherung enthaltenen Alterungsrückstellung zu berücksichtigen ist. Diese Versicherten haben überdies nach dem 31. Dezember 1994 das Recht, die volle Anwendung des § 178m gegen Zahlung einer höheren Prämie zu verlangen, die für diese Fälle vom Versicherer in seinem Tarif angemessen festzusetzen ist.
 
 ## § 191c
-<!-- {"label":"§ 191c","id":"NOR40144622","since":"2013-01-12","amended_by":"BGBl. I Nr. 12/2013"} -->
+<!-- {"label":"§ 191c","id":"NOR40168846","since":"2015-02-21","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 § 191c. (1) § 178c Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 447/1996 tritt mit 1. September 1996 in Kraft.
 (2) Die Aufhebung des § 5a und die §§ 5b, 165a sowie 191b Abs. 3 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1997 treten mit 1. Jänner 1997 in Kraft.
@@ -1629,6 +1629,7 @@ wenn der Verzug vor dem 1. Jänner 1995 eingetreten ist.
 (12) Die §§ 11a bis 11d in der Fassung des Bundesgesetzes BGBl I Nr. 34/2012 treten mit 1. Oktober 2012 in Kraft. Diese Bestimmungen sind auf Vereinbarungen anzuwenden, die nach diesem Zeitpunkt abgeschlossen werden.
 (13) § 1c und die Aufnahme des § 1c in den § 15a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2013, treten mit 21. Dezember 2012 in Kraft und sind auf Versicherungsverträge anzuwenden, bei denen der Abschluss eines neuen Vertrags nach dem 20. Dezember 2012 erfolgt. § 1d und die Aufnahme des § 1d in den § 15a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2013, treten mit 1. Jänner 2013 in Kraft und sind auf Versicherungsverträge, Änderungen oder Kündigungen derselben anzuwenden, soweit sie nach dem 31. Dezember 2012 abgeschlossen werden oder erfolgen. Die §§ 41b und 178g Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2013 treten mit 1. Jänner 2013 in Kraft.
 (14) § 36 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2013, tritt mit 1. Februar 2013 in Kraft und ist auf Verträge anzuwenden, die ab diesem Zeitpunkt geschlossen werden.
+(15) § 1c, § 5a Abs. 6, § 5b Abs. 2 Z 3, § 5c Abs. 2 Z 2, § 11d, § 158j Abs. 2 und § 165a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 treten mit 1. Jänner 2016 in Kraft.
 
 ## § 191d
 <!-- {"label":"§ 191d","id":"NOR12041199","since":"1999-08-14","amended_by":"BGBl. I Nr. 150/1999"} -->
@@ -1639,6 +1640,14 @@ wenn der Verzug vor dem 1. Jänner 1995 eingetreten ist.
 <!-- {"label":"§ 192","id":"NOR12026632","since":"1959-04-06"} -->
 
 § 192. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Justiz im Einvernehmen mit dem Bundesministerium für Finanzen betraut.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40168838","since":"2015-02-21"} -->
+
+**Artikel 1**
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 34/2015, zu den §§ 1c, 5a, 5b, 5c, 11d, 158j und 165a, BGBl. Nr. 2/1959)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) (Neufassung), (ABl. Nr. L 335 vom 17.12.2009 S. 1), zuletzt geändert durch die Richtlinie 2014/51/EU ABl. Nr. L 153 vom 22.05.2014 S. 1
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40078527","since":"2006-06-24"} -->
