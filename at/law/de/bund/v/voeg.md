@@ -173,13 +173,22 @@ verursacht wurden.
 § 18. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des § 11 Abs. 3 der Bundesminister für Finanzen, hinsichtlich des § 12 der Bundesminister für Inneres und im Übrigen der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40144629","since":"2013-01-12","amended_by":"BGBl. I Nr. 12/2013"} -->
+<!-- {"label":"§ 19","id":"NOR40168828","since":"2015-02-21","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 **In-Kraft-Treten**
 § 19. (1) Dieses Bundesgesetz tritt mit 1. Juli 2007 in Kraft. Es ist auf Schadensfälle anzuwenden, die sich nach dem 30. Juni 2007 ereignet haben.
 (2) Mit dem In-Kraft-Treten dieses Bundesgesetzes tritt das Bundesgesetz über den erweiterten Schutz der Verkehrsopfer, BGBl. Nr. 322/1977, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 33/2003, außer Kraft. Es ist auf Schadensfälle, die sich vor dem 1. Juli 2007 ereignet haben, weiterhin anzuwenden.
 (3) § 4 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2009 tritt mit 17. Dezember 2009 in Kraft.
 (4) § 6 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2013 tritt mit 1. Jänner 2013 in Kraft.
+(5) § 4 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40168825","since":"2015-02-21"} -->
+
+**Artikel 1**
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 34/2015, zu § 4, BGBl. I Nr. 37/2007)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) (Neufassung), (ABl. Nr. L 335 vom 17.12.2009 S. 1), zuletzt geändert durch die Richtlinie 2014/51/EU ABl. Nr. L 153 vom 22.05.2014 S. 1
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR40088455","since":"2007-06-30"} -->
