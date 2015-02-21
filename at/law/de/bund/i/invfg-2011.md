@@ -2490,7 +2490,7 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 § 194. Wer Investmentfondsanteile ohne die erforderliche Berechtigung ausgibt oder vertreibt, hat auf alle mit diesen Geschäften verbundenen Vergütungen, Kosten und Entgelte keinen Anspruch. Die Rechtsunwirksamkeit der mit diesen Geschäften verbundenen Vereinbarungen zieht nicht die Rechtsunwirksamkeit des ganzen Geschäfts nach sich. Entgegenstehende Vereinbarungen sowie mit diesen Geschäften verbundene Bürgschaften und Garantien sind rechtsunwirksam.
 
 ## § 195
-<!-- {"label":"§ 195","id":"NOR40153842","since":"2013-07-22","amended_by":"BGBl. I Nr. 135/2013"} -->
+<!-- {"label":"§ 195","id":"NOR40168785","since":"2015-02-21","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 **2. Hauptstück**
 **Übergangs- und Schlussbestimmungen**
@@ -2502,6 +2502,7 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 (5) Kapitalanlagefonds im Sinne des InvFG 1993, die bereits vor dem 1. September 2011 von der FMA bewilligt worden sind, sind je nach Bewilligungsbescheid OGAW oder AIF im Sinne dieses Bundesgesetzes und bedürfen keiner neuerlichen Bewilligung. Sie haben die Bestimmungen der §§ 134 und 135 spätestens ab dem 1. Juli 2012 einzuhalten; bis dahin können sie weiterhin anstelle des KID einen vereinfachten Prospekt gemäß Anlage E Schema E InvFG 1993 zur Verfügung stellen.
 (6) Verwaltungsgesellschaften, die vor dem 22. Juli 2013 Tätigkeiten gemäß dem 3. Teil dieses Bundesgesetzes ausüben, haben alle erforderlichen Maßnahmen zu setzen, um den aufgrund des AIFMG erlassenen Vorschriften nachzukommen und haben binnen eines Jahres nach Ablauf dieses Datums einen Antrag auf Bewilligung als AIFM zu stellen, widrigenfalls die Berechtigung zur Verwaltung von AIF gemäß dem 3. Teil dieses Bundesgesetzes entfällt.
 (7) Für AIFM welche vor dem 22. Juli 2013 Anteile an AIF in Österreich gemäß 3. Teil 2. Hauptstück öffentlich vertreiben dürfen, sind §§ 175 bis 180, § 181 Abs. 3 und 4 und §§ 182 bis 185 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2013 bis 31. Dezember 2014 weiterhin anzuwenden.
+(8) Die Veranlagungsvorschriften des § 171 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 sind hinsichtlich der Wertpapiere über Partizipationskapital im Sinne des § 23 Abs. 4 BWG in der Fassung vor dem Bundesgesetz BGBl. I Nr. 184/2013 und Instrumente ohne Stimmrecht im Sinne des § 26a BWG bereits ab dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 34/2015 folgenden Tag anzuwenden.
 
 ## § 196
 <!-- {"label":"§ 196","id":"NOR40163794","since":"2014-12-21","amended_by":"BGBl. I Nr. 70/2014"} -->
@@ -2558,7 +2559,7 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 - 3. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR40164796","since":"2014-08-12","amended_by":"BGBl. I Nr. 70/2014"} -->
+<!-- {"label":"§ 200","id":"NOR40168786","since":"2015-02-21","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 **Inkrafttreten**
 § 200. (1) Dieses Bundesgesetz tritt mit 1. September 2011 in Kraft.
@@ -2575,13 +2576,15 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 (9) § 3 Abs. 1, § 6 Abs. 2 Z 5, § 8 Abs. 2, § 10 Abs. 6, § 74 Abs. 1, § 145 Abs. 4, § 148 Abs. 5, § 150 Abs. 1, § 151 Z 3a und 11, § 190 Abs. 7, § 191 samt Überschrift und § 196 Abs. 2 Z 2 und 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft. § 151 Z 11a in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 tritt mit 1. Jänner 2015 in Kraft. § 151 Z 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 tritt mit Ablauf des 31. Dezember 2014 außer Kraft.
 (10) § 85 Abs. 1 und 3 und § 196 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2014 treten mit 21. Dezember 2014 in Kraft.
 (11) § 186 Abs. 2 Z 4 in der Fassung des BGBl. I Nr. 70/2014 tritt mit 1. Jänner 2015 in Kraft.
+(12) § 171 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40164302","since":"2014-08-12"} -->
+<!-- {"label":"Art. 1","id":"NOR40168787","since":"2015-02-21"} -->
 
-**Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 70/2014, zu des §§ 0, 5, 6, 85, 140, 186, 188 und 196, BGBl. I Nr. 77/2011)**
-Mit diesem Bundesgesetz wird die Richtlinie 2013/14/EU zur Änderung der Richtlinie 2003/41/EG über die Tätigkeiten und die Beaufsichtigung von Einrichtungen der betrieblichen Altersvorsorge, der Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) und der Richtlinie 2011/61/EU über die Verwalter alternativer Investmentfonds im Hinblick auf übermäßigen Rückgriff auf Ratings, ABl. Nr. L 145 vom 31.05.2013 S. 1, umgesetzt.
+**Artikel 1**
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 34/2015, zu den §§ 171 und 195, BGBl. I Nr. 77/2011)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) (Neufassung), (ABl. Nr. L 335 vom 17.12.2009 S. 1), zuletzt geändert durch die Richtlinie 2014/51/EU ABl. Nr. L 153 vom 22.05.2014 S. 1.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40130950","since":"2011-09-01"} -->
