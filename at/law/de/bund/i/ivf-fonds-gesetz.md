@@ -19,12 +19,12 @@ language_status: "official"
 § 1. Der Bund trägt nach Maßgabe der folgenden Bestimmungen Kosten der In-vitro-Fertilisation (§ 1 Abs. 2 Z 2 bis 4 des Fortpflanzungsmedizingesetzes, BGBl. Nr. 275/1992).
 
 ## § 1a
-<!-- {"label":"§ 1a","id":"NOR40115345","since":"2010-01-14","amended_by":"BGBl. I Nr. 3/2010"} -->
+<!-- {"label":"§ 1a","id":"NOR40168411","since":"2015-02-24","amended_by":"BGBl. I Nr. 35/2015"} -->
 
 **Begriffsbestimmungen**
-§ 1a. (1) Als Paar im Sinne dieses Bundesgesetzes sind zwei in Ehe oder in eheähnlicher Lebensgemeinschaft lebende Personen zu verstehen.
+§ 1a. (1) Als Paar im Sinne dieses Bundesgesetzes sind zwei in Ehe, in eingetragener Partnerschaft oder in eheähnlicher Lebensgemeinschaft lebende Personen zu verstehen.
 (2) Eine im Sinne dieses Bundesgesetzes erfolgreich herbeigeführte Schwangerschaft besteht, wenn eine bildlich dokumentierte, der jeweiligen Schwangerschaftsdauer entsprechende, intakte Schwangerschaft frühestens ab der 5. Woche nach Embryotransfer nachgewiesen wird.
-(3) Der Beginn eines durch den Fonds mitfinanzierten Versuches ist die erstmalige Verordnung oder Verabreichung von Arzneimitteln im Zusammenhang mit der In-vitro-Fertilisation durch einen Vertragspartner des Fonds unter Beachtung des mit dem Fonds geschlossenen Vertrages.
+(3) Der Beginn eines durch den Fonds mitfinanzierten Versuches ist die erstmalige Verordnung oder Verabreichung von Arzneimitteln an die Frau im Zusammenhang mit der In-vitro-Fertilisation durch einen Vertragspartner des Fonds unter Beachtung des mit dem Fonds geschlossenen Vertrages.
 (4) Das Ende eines durch den Fonds mitfinanzierten Versuches ist der Nachweis
 - 1. einer erfolgreich herbeigeführten Schwangerschaft gemäß Abs. 2,
 - 2. des Endes einer Schwangerschaft vor diesem Zeitpunkt,
@@ -32,12 +32,13 @@ language_status: "official"
 - 4. einer nicht eingetretenen Schwangerschaft.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40115346","since":"2010-01-14","amended_by":"BGBl. I Nr. 3/2010"} -->
+<!-- {"label":"§ 2","id":"NOR40168412","since":"2015-02-24","amended_by":"BGBl. I Nr. 35/2015"} -->
 
 **IVF-Fonds**
 § 2. (1) Beim Bundesministerium für Gesundheit ist ein Fonds zur Mitfinanzierung der In-vitro-Fertilisation (im Folgenden kurz „Fonds“ genannt) einzurichten. Der Fonds hat Rechtspersönlichkeit und wird vom Bundesminister für Gesundheit im Einvernehmen mit dem Bundesminister für Wirtschaft, Familie und Jugend vertreten.
 (2) Der Fonds hat bei Vorliegen der Voraussetzungen nach § 4 70% der Kosten der In-vitro-Fertilisation zu tragen, wenn diese in Vertragskrankenanstalten nach § 5 durchgeführt wird.
-(3) Der Fonds hat für jedes Geschäftsjahr einen Voranschlag und einen Rechnungsabschluss, der jedenfalls aus einer Erfolgsrechnung und einer Schlussbilanz zum Ende des Jahres bestehen muss, sowie einen Geschäftsbericht zu verfassen und dem Bundesminister für Gesundheit sowie dem Bundesminister für Wirtschaft, Familie und Jugend vorzulegen. Geschäftsjahr ist das Kalenderjahr.
+(2a) Die Bundesministerin für Gesundheit kann im Einvernehmen mit der Bundesministerin für Familien und Jugend mittels Verordnung festlegen, für welche über Abs. 2 hinausgehende Leistungen seitens des IVF-Fonds pauschalierte Zuschüsse gewährt werden.
+(3) Der Fonds hat für jedes Geschäftsjahr einen Rechnungsabschluss, der jedenfalls aus einer Erfolgsrechnung und einer Schlussbilanz zum Ende des Jahres bestehen muss, zu verfassen und dem Bundesminister für Gesundheit sowie dem Bundesminister für Wirtschaft, Familie und Jugend vorzulegen. Geschäftsjahr ist das Kalenderjahr.
 (4) Der Fonds hat eine Geschäftsordnung zu beschließen, welche die Erfüllung der ihm übertragenen Aufgaben sicherstellt. Die Geschäftsordnung bedarf der Genehmigung durch den Bundesminister für Gesundheit im Einvernehmen mit dem Bundesminister für Wirtschaft, Familie und Jugend.
 
 ## § 3
@@ -62,7 +63,7 @@ aufzubringen. Die Aufteilung der von den Krankenversicherungsträgern, den Krank
 (4) Der Fonds hat ausgeglichen zu gebaren. Seine Mittel sind derart anzulegen, dass sie zur Deckung des Aufwands jederzeit herangezogen werden können.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40115347","since":"2010-01-14","amended_by":"BGBl. I Nr. 3/2010"} -->
+<!-- {"label":"§ 4","id":"NOR40168413","since":"2015-02-24","amended_by":"BGBl. I Nr. 35/2015"} -->
 
 **Anspruchsvoraussetzungen**
 § 4. (1) Ein Anspruch auf Kostentragung nach § 2 Abs. 2 besteht
@@ -72,10 +73,10 @@ aufzubringen. Die Aufteilung der von den Krankenversicherungsträgern, den Krank
   - c) durch polyzystisches Ovar bedingten
 Ursprungs oder
 - 2. bei Sterilität des Mannes.
-(2) Der Anspruch auf Kostentragung nach § 2 Abs. 2 besteht für höchstens vier Versuche pro Paar. Sofern einer dieser Versuche erfolgreich beendet und eine Schwangerschaft im Sinne des § 1a Abs. 2 herbeigeführt wurde, besteht ab diesem Versuch ein Anspruch auf Kostentragung nach § 2 Abs. 2 für vier weitere Versuche. Gleiches gilt, wenn eine Schwangerschaft durch einen nicht fondsfinanzierten Versuch herbeigeführt wurde, sofern das Paar eindeutig nachweist, dass die Schwangerschaft durch eine IVF-Methode zustande kam.
-(3) Der Anspruch auf Kostentragung nach § 2 Abs. 2 besteht nicht, wenn die Sterilität die beabsichtigte Folge eines von der Frau bzw. vom Mann gewünschten Eingriffs ist.
-(4) Voraussetzung für den Anspruch auf Kostentragung nach § 2 Abs. 2 ist weiters, dass zum Zeitpunkt des Beginns eines Versuchs einer In-vitro-Fertilisation
-- 1. die Frau das 40. Lebensjahr und der Mann das 50. Lebensjahr noch nicht vollendet haben und
+(2) Der Anspruch auf Kostentragung nach § 2 Abs. 2 und 2a besteht für höchstens vier Versuche pro Paar. Sofern einer dieser Versuche erfolgreich beendet und eine Schwangerschaft im Sinne des § 1a Abs. 2 herbeigeführt wurde, besteht ab diesem Versuch ein Anspruch auf Kostentragung nach § 2 Abs. 2 und 2a für vier weitere Versuche. Gleiches gilt, wenn eine Schwangerschaft durch einen nicht fondsfinanzierten Versuch herbeigeführt wurde, sofern das Paar eindeutig nachweist, dass die Schwangerschaft durch eine IVF-Methode zustande kam.
+(3) Der Anspruch auf Kostentragung nach § 2 Abs. 2 und 2a besteht nicht, wenn die Sterilität die beabsichtigte Folge eines von der Frau bzw. vom Mann gewünschten Eingriffs ist.
+(4) Voraussetzung für den Anspruch auf Kostentragung nach § 2 Abs. 2 und 2a ist weiters, dass zum Zeitpunkt des Beginns eines Versuchs einer In-vitro-Fertilisation
+- 1. die Frau, die beabsichtigt das Kind auszutragen, das 40. Lebensjahr und der Mann bzw. die eingetragene Partnerin oder Lebensgefährtin der Frau, die beabsichtigt das Kind auszutragen, das 50. Lebensjahr noch nicht vollendet haben und
 - 2. im Krankheitsfall sowohl für die Frau als auch den Mann die Leistungszuständigkeit
   - a) der gesetzlichen Krankenversicherung,
   - b) einer Krankenfürsorgeeinrichtung,
@@ -83,18 +84,25 @@ Ursprungs oder
   - d) eines sonstigen privaten Versicherungsunternehmens und dessen Einverständnis zur Übernahme der anteilsmäßigen Kosten gemäß § 3 Abs. 2
 vorliegt.
 - 3. (Anm.: aufgehoben durch BGBl. I Nr. 3/2010)
-(4a) Personen, die nicht österreichische Staatsbürger oder nicht Staatsangehörige eines EU- bzw. EWR-Mitgliedstaates oder nicht Staatsbürger der Schweizerischen Eidgenossenschaft sind, müssen über einen von einer österreichischen Behörde ausgestellten unbefristeten Aufenthaltstitel gemäß § 8 Abs. 1 Z 3 und 4 Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, verfügen.
-(5) Die Kostentragung nach § 2 Abs. 2 setzt weiters voraus, dass der Träger der Krankenanstalt
+(4a) Ein Anspruch auf Kostentragung nach § 2 Abs. 2 und 2a besteht für
+- 1. Österreichische Staatsbürger/innen,
+- 2. Staatsbürger/innen eines EWR-Vertragsstaates,
+- 3. Staatsbürger/innen der Schweizerischen Eidgenossenschaft,
+- 4. Personen, die als Angehörige von freizügigkeitsberechtigten Staatsangehörigen eines EWR-Vertragsstaates oder der Schweizerischen Eidgenossenschaft über ein unionsrechtliches Aufenthaltsrecht gemäß §§ 54 oder 54a Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, verfügen,
+- 5. Personen, die über Aufenthaltstitel gemäß § 8 Abs. 1 Z 1, 2, 3, 7 oder 8 Niederlassungs- und Aufenthaltsgesetz (NAG) verfügen,
+- 6. Personen, die über eine „Aufenthaltsberechtigung plus“ gemäß § 55 Abs. 1 und § 56 Abs. 1 Asylgesetz 2005, BGBl. I Nr. 100/2005, verfügen und
+- 7. Asylberechtigte gemäß § 3 Asylgesetz 2005.
+(5) Die Kostentragung nach § 2 Abs. 2 und 2a setzt weiters voraus, dass der Träger der Krankenanstalt
 - 1. eine Zulassung nach § 5 Abs. 2 Fortpflanzungsmedizingesetz besitzt,
 - 2. über einen rechtsgültigen Vertrag mit dem Fonds (§ 5) verfügt und
-- 3. einen Behandlungsvertrag mit den in Abs. 4 genannten Personen geschlossen hat, dem zumindest eine der in Abs. 1 genannten Anspruchsvoraussetzungen zu Grunde liegt.
+- 3. einen Behandlungsvertrag mit den in Abs. 4 und Abs. 4a genannten Personen geschlossen hat, dem zumindest eine der in Abs. 1 genannten Anspruchsvoraussetzungen zu Grunde liegt.
 (6) Stellen private Versicherungsunternehmen keine Einverständniserklärung gemäß Abs. 4 Z 2 lit. d aus, so kann – sofern alle anderen Anspruchsvoraussetzungen gemäß Abs. 1 bis 4a für beide Partner des Paares vorliegen – dieser Anteil nach Prüfung und Zustimmung durch den Fonds vom Paar übernommen werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40115348","since":"2010-01-14","amended_by":"BGBl. I Nr. 3/2010"} -->
+<!-- {"label":"§ 5","id":"NOR40168414","since":"2015-02-24","amended_by":"BGBl. I Nr. 35/2015"} -->
 
 **Vertragskrankenanstalten; Qualitätssicherung**
-§ 5. (1) Der Hauptverband der österreichischen Sozialversicherungsträger schließt für den Fonds mit Trägern von Krankenanstalten, die In-vitro-Fertilisationen durchführen, Verträge ab. Durch diese Verträge wird die Berechtigung zur Durchführung der In-vitro-Fertilisationen unter Kostentragung des Fonds (§ 2 Abs. 2) begründet. Sie bedürfen zu ihrer Rechtsgültigkeit der Zustimmung des Fonds.
+§ 5. (1) Der Hauptverband der österreichischen Sozialversicherungsträger schließt für den Fonds mit Trägern von Krankenanstalten, die In-vitro-Fertilisationen durchführen, Verträge ab. Durch diese Verträge wird die Berechtigung zur Durchführung der In-vitro-Fertilisationen unter Kostentragung des Fonds (§ 2 Abs. 2 und 2a) begründet. Sie bedürfen zu ihrer Rechtsgültigkeit der Zustimmung des Fonds.
 (2) Die Verträge nach Abs. 1 haben bundeseinheitlich zu sein und zumindest folgenden Inhalt aufzuweisen:
 - 1. Leistungsumfang und Honorierung;
 - 2. Dokumentation;
@@ -106,8 +114,8 @@ vorliegt.
 - 1. eine Zulassung nach § 5 Abs. 2 Fortpflanzungsmedizingesetz besitzt,
 - 2. entsprechend dem Tätigkeitsumfang eine Meldung als Entnahmeeinrichtung erstattet hat (§ 19 Gewebesicherheitsgesetz – GSG, BGBl. I Nr. 49/2008) und eine Bewilligung gemäß § 22 GSG besitzt und
 - 3. in Erfüllung der sich aus den Grundsätzen und anerkannten Methoden der medizinischen Wissenschaft und Erfahrung ergebenden Anforderungen insbesondere kontinuierlich spezifische Maßnahmen der Qualitätssicherung durchführt.
-Dabei ist im Sinn einer qualitätsgesicherten Durchführung von Maßnahmen nach § 1 Abs. 2 Z 2 bis 4 des Fortpflanzungsmedizingesetzes insbesondere auf die Relation von erreichten Schwangerschaften pro durchgeführten Zyklen sowie die Zahl von Zyklen zu achten. Überdies ist beim Abschluß von Verträgen auf eine ausreichende Versorgung Bedacht zu nehmen.
-(4) Das Bundesministerium für Arbeit, Gesundheit und Soziales hat in Zusammenarbeit mit den einschlägigen Fachgesellschaften für die Ausarbeitung eines umfassenden Konzeptes für Qualitätssicherung auf dem Gebiet der In-vitro-Fertilisation zu sorgen.
+Dabei ist im Sinn einer qualitätsgesicherten Durchführung von Maßnahmen nach § 1 Abs. 2 Z 2 bis 4 des Fortpflanzungsmedizingesetzes insbesondere auf die Relation von erreichten Schwangerschaften pro durchgeführten Zyklen sowie die Zahl von Zyklen zu achten.
+(4) Das Bundesministerium für Arbeit, Gesundheit und Soziales hat in Zusammenarbeit mit den einschlägigen Fachgesellschaften für umfassende Maßnahmen zur Qualitätssicherung auf dem Gebiet der In-vitro-Fertilisation zu sorgen.
 (5) Bei Wegfall von Voraussetzungen nach Abs. 2 oder nach Abs. 3 ist der Fonds verpflichtet, den Vertrag zu kündigen.
 
 ## § 5a
@@ -127,12 +135,18 @@ Dabei ist im Sinn einer qualitätsgesicherten Durchführung von Maßnahmen nach 
 § 5b. (1) Die Patienten/-innen sind verpflichtet, der Vertragskrankenanstalt (§ 5), die den Fonds-Versuch durchgeführt hat, das Ergebnis eines Versuchs sowie eine allfällige Geburt jeweils binnen drei Monaten zu melden.
 (2) Unterbleibt die Meldung gemäß Abs. 1, hat der Fonds die anteilsmäßig bezahlten Kosten von den Patienten/-innen zurückzufordern.
 
+## § 5c
+<!-- {"label":"§ 5c","id":"NOR40168416","since":"2015-02-24","amended_by":"BGBl. I Nr. 35/2015"} -->
+
+**Auskunftspflicht**
+§ 5c. Die Vertragskrankenanstalten haben die vom IVF-Fonds übernommenen Leistungen und Tarife in einer für die Paare leicht ersichtlichen Form zugänglich zu machen.
+
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12057334","since":"2000-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40168415","since":"2015-02-24","amended_by":"BGBl. I Nr. 35/2015"} -->
 
 **Rechtsschutz**
-§ 6. (1) Über die Ablehnung der Kostentragung nach § 2 Abs. 2 hat der Fonds unter Anwendung des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, einen Bescheid zu erlassen, wenn der (die) Anspruchswerber(in) dies ausdrücklich verlangt.
-(2) Streitigkeiten über die Ablehnung einer Kostentragung nach § 2 Abs. 2 gelten als Sozialrechtssachen im Sinne des § 65 des Arbeits- und Sozialgerichtsgesetzes, BGBl. Nr. 104/1985.
+§ 6. (1) Über die Ablehnung der Kostentragung nach § 2 Abs. 2 und 2a hat der Fonds unter Anwendung des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, einen Bescheid zu erlassen, wenn der (die) Anspruchswerber(in) dies ausdrücklich verlangt.
+(2) Streitigkeiten über die Ablehnung einer Kostentragung nach § 2 Abs. 2 und 2a gelten als Sozialrechtssachen im Sinne des § 65 des Arbeits- und Sozialgerichtsgesetzes, BGBl. Nr. 104/1985.
 
 ## § 6a
 <!-- {"label":"§ 6a","id":"NOR40051550","since":"2004-05-01","amended_by":"BGBl. I Nr. 42/2004"} -->
