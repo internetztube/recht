@@ -1212,7 +1212,7 @@ das Vorschlagsrecht haben die entsendenden Bundesminister.
 (3) Bei der Begutachtung von Anträgen betreffend Freisetzungen und bei der Vorbereitung von Abschnitten des Gentechnikbuches und der Abgabe von Stellungnahmen zu Verordnungsentwürfen gemäß dem III. Abschnitt Teil A dieses Bundesgesetzes ist ein Vertreter des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mit beratender Stimme beizuziehen; diesem ist Gelegenheit zu geben, die Stellungnahme des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft (§ 37 Abs. 6) zu erläutern.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40070640","since":"2005-12-01","amended_by":"BGBl. I Nr. 127/2005"} -->
+<!-- {"label":"§ 88","id":"NOR40168417","since":"2015-02-24","amended_by":"BGBl. I Nr. 35/2015"} -->
 
 **Aufgaben und Zusammensetzung des wissenschaftlichen Ausschusses für Genanalyse und Gentherapie am Menschen**
 § 88. (1) Dem wissenschaftlichen Ausschuß für Genanalyse und Gentherapie am Menschen obliegt die Begutachtung von Anträgen gemäß dem IV. Abschnitt sowie die Vorbereitung von Abschnitten des Gentechnikbuches und die Abgabe von Stellungnahmen zu Verordnungsentwürfen gemäß dem IV. Abschnitt dieses Bundesgesetzes.
@@ -1225,11 +1225,15 @@ das Vorschlagsrecht haben die entsendenden Bundesminister.
   - e) Theologie (nominiert von den theologischen Fakultäten Österreichs);
 - 2. zusätzlich zu den unter Abs. 3 Z 1 genannten Experten sind bei der Begutachtung von Anträgen für
   - a) genetische Analysen (§ 68 Abs. 2): je ein Experte aus den Bereichen
-    - aa) Humangenetik (nominiert von den drei medizinischen Fakultäten Österreichs),
-    - bb) molekulare Genanalytik,
-    - cc) Soziologie,
-    - dd) Sozialarbeit (nominiert von der Österreichischen Arbeitsgemeinschaft für Rehabilitation),
-    - ee) Datenschutzrecht und
+    - aa) Medizinische Genetik (nominiert von den drei Medizinischen Universitäten Österreichs),
+    - bb) Medizinische Genetik (nominiert von der Österreichischen Gesellschaft für Humangenetik),
+    - cc) Medizinethik (nominiert von den drei Medizinischen Universitäten Österreichs),
+    - dd) Fortpflanzungsmedizin (nominiert von den drei Medizinischen Universitäten Österreichs),
+    - ee) Molekulare Genanalytik,
+    - ff) Kinder- und Jugendheilkunde (nominiert von den drei Medizinischen Universitäten Österreichs),
+    - gg) Soziologie,
+    - hh) Sozialarbeit (nominiert von der Österreichischen Arbeitsgemeinschaft für Rehabilitation),
+    - ii) Datenschutzrecht und
   - b) Gentherapien:
     - aa) ein Arzt mit Kenntnissen über somatische Gentherapie (nominiert von den drei medizinischen Universitäten Österreichs) und
     - bb) zwei der fünf Ständigen Mitglieder des Arzneimittelbeirates (nominiert von diesem selbst)
@@ -1311,10 +1315,10 @@ zu enthalten.
 § 96. Die Mitglieder der Kommission und ihrer Ausschüsse sowie die gemäß § 95 Abs. 1 hinzugezogenen sachkundigen Personen und Vertrauenspersonen sind über Informationen und Wahrnehmungen, die sie in dieser Eigenschaft gewonnen haben ausgenommen Daten, die der Öffentlichkeit zugänglich waren oder sind , während der Dauer ihrer Funktionsperiode und auch danach zur Verschwiegenheit verpflichtet.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR40057848","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
+<!-- {"label":"§ 97","id":"NOR40168418","since":"2015-02-24","amended_by":"BGBl. I Nr. 35/2015"} -->
 
 **Geschäftsordnung**
-§ 97. Der Bundesminister für Gesundheit und Frauen hat eine Geschäftsordnung für die Kommission und ihre wissenschaftlichen Ausschüsse zu erlassen.
+§ 97. Die Bundesministerin für Gesundheit hat eine Geschäftsordnung für die Kommission und ihre wissenschaftlichen Ausschüsse zu erlassen, die die Erfüllung der ihr aufgetragenen Aufgaben sicherstellt. Die Geschäftsordnung hat nähere Bestimmungen insbesondere über die Einberufung, den Ablauf, die Anwesenheit, die Vertretung und die Beschlussfassung sowie Regeln über die Unvereinbarkeit zu enthalten und bedarf für ihre Wirksamkeit der Genehmigung durch die Bundesministerin für Gesundheit. Das gilt auch für jede Änderung der Geschäftsordnung.
 
 ## § 98
 <!-- {"label":"§ 98","id":"NOR40057849","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
@@ -1622,6 +1626,11 @@ soweit der Bund gemäß Art. 10 Abs. 1 Z 12 B-VG zuständig ist, sowie in Angele
 
 **Inkrafttretens-Bestimmungen**
 § 113. § 71 Abs. 2 in der Fassung des Elektronische Gesundheitsakte-Gesetzes, BGBl. I Nr. 111/2012, tritt mit 1. Jänner 2013 in Kraft.
+
+## § 113a
+<!-- {"label":"§ 113a","id":"NOR40168419","since":"2015-02-24","amended_by":"BGBl. I Nr. 35/2015"} -->
+
+§ 113a. § 88 Abs. 2 Z 2 lit. a und § 97 GTG in der Fassung des Fortpflanzungsmedizinrechts-Änderungsgesetzes, BGBl. I. Nr. 35/2015, treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40070658","since":"2005-11-19"} -->
