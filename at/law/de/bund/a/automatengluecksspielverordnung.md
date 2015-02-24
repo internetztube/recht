@@ -654,7 +654,7 @@ so sind die Geldannahme dieses Glücksspielautomaten sofort zu unterbinden und k
 § 52. Für die Typenanzeige durch den Konzessionär gelten die Bestimmungen des § 33 für Jackpot-Controller und Jackpot-Systeme sinngemäß.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40163598","since":"2014-07-01","amended_by":"BGBl. II Nr. 165/2014"} -->
+<!-- {"label":"§ 53","id":"NOR40169277","since":"2015-02-24","amended_by":"BGBl. II Nr. 28/2015"} -->
 
 **6. Teil**
 **Schlussbestimmungen**
@@ -664,14 +664,14 @@ so sind die Geldannahme dieses Glücksspielautomaten sofort zu unterbinden und k
 - 2. §§ 7 bis 9 und §§ 11 bis 35 für vor dem Zeitpunkt des Inkrafttretens der Glücksspielautomatenverordnung, BGBl. II Nr. 69/2012, erteilte Landesbewilligungen im Sinne des § 5 GSpG,
 jeweils in der Fassung der Verordnung BGBl. II Nr. 69/2012, treten mit 1. August 2013 in Kraft.
 (2) Der Titel, das Inhaltsverzeichnis, § 1, § 3, § 5 Abs. 1, § 7 Abs. 2 und 4, § 10 Abs. 1, § 22 Abs. 1, § 24 Abs. 3 bis 7, § 27 Abs. 4, § 28 Z 7, § 29 Abs. 7, § 32, § 33 Abs. 2 und 3, §§ 39 bis 44 sowie die Anlage, jeweils in der Fassung der Verordnung, BGBl. II Nr. 234/2013, treten mit 1. August 2013 in Kraft.
-(3) Das Inhaltsverzeichnis, § 1, § 3, § 7 Abs. 2 und 3, § 13, § 24 Abs. 4 bis 7, § 29 Abs. 2, § 32 Abs. 2 und 5, § 33 Abs. 4, § 37, § 40 Abs. 6 und 10, § 42 Abs. 3 und 6, § 43 und §§ 44 bis 52 sowie die Anlage, jeweils in der Fassung der Verordnung BGBl. II Nr. 165/2014, treten mit 1. Juli 2014 in Kraft.
+(3) Das Inhaltsverzeichnis, § 1, § 3, § 7 Abs. 2 und 3, § 13, § 24 Abs. 4 bis 7, § 29 Abs. 2, § 32 Abs. 2 und 5, § 33 Abs. 4, § 37, § 40 Abs. 6 und 10, § 42 Abs. 3 und 6, § 43 und §§ 44 bis 52, jeweils in der Fassung der Verordnung BGBl. II Nr. 165/2014, treten mit 1. Juli 2014 in Kraft.
 (4) §§ 1 bis 20, § 23, § 24 Abs. 1, §§ 25 bis 29, §§ 34 bis 38 und §§ 45 bis 52, jeweils in der Fassung der Verordnung BGBl. II Nr. 165/2014, treten für Glücksspielautomaten und Jackpot-Systeme in Spielbanken, die vor dem 1. Juli 2014 betrieben wurden, mit 1. Jänner 2017 in Kraft.
 (5) § 24 Abs. 2 bis 7 und §§ 30 bis 33, jeweils in der Fassung der Verordnung BGBl. II Nr. 165/2014, treten für Glücksspielautomaten und Jackpot-Systeme in Spielbanken, die vor dem 1. Juli 2014 betrieben wurden, mit 1. Juli 2019 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40155271","since":"2013-08-01","amended_by":"BGBl. II Nr. 234/2013"} -->
+<!-- {"label":"Anl. 1","id":"NOR40169278","since":"2015-02-24","amended_by":"BGBl. II Nr. 28/2015"} -->
 
-**Anlage zur Automatenglücksspielverordnung**
-**Detailspezifikation 1:**
-**GSA-Protokolle der Gaming Standards Association**
-(Die Anlage zur Automatenglücksspielverordnung ist als PDF dokumentiert.)
+**Anlage**
+**– Detailspezifikation 1:**
+**– GSA-Protokolle der Gaming Standards Association**
+(Die Anlage ist als PDF dokumentiert.)
