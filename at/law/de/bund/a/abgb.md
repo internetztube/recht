@@ -391,7 +391,7 @@ language_status: "official"
 (4) Würden nach Abs. 1 Z 1 mehrere Männer als Vater in Betracht kommen, so ist derjenige von ihnen Vater, der mit der Mutter zuletzt die Ehe geschlossen hat. Würden nach Abs. 2 Z 1 mehrere Frauen in Betracht kommen, so ist diejenige von ihnen Elternteil, die mit der Mutter zuletzt die eingetragene Partnerschaft begründet hat.
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR40168341","since":"2015-01-01","amended_by":"BGBl. I Nr. 35/2015"} -->
+<!-- {"label":"§ 145","id":"NOR40168342","since":"2015-02-24","amended_by":"BGBl. I Nr. 35/2015"} -->
 
 **Anerkenntnis des Vaters**
 § 145. (1) Die Vaterschaft oder Elternschaft wird durch persönliche Erklärung in inländischer öffentlicher oder öffentlich-beglaubigter Urkunde anerkannt. Dem Anerkenntnis der Elternschaft ist ein Nachweis über die an der Mutter durchgeführte medizinisch unterstützte Fortpflanzung (§ 144 Abs. 2) beizulegen. Das Anerkenntnis wirkt ab dem Zeitpunkt der Erklärung, sofern die Urkunde oder ihre öffentlich-beglaubigte Abschrift mit den nötigen Nachweisen dem Standesbeamten zukommt.
@@ -7994,7 +7994,7 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 § 1502. Der Verjährung kann weder im voraus entsagt, noch kann eine längere Verjährungsfrist, als durch die Gesetze bestimmt ist, bedungen werden.
 
 ## § 1503
-<!-- {"label":"§ 1503","id":"NOR40165269","since":"2014-11-22","amended_by":"BGBl. I Nr. 83/2014"} -->
+<!-- {"label":"§ 1503","id":"NOR40168343","since":"2015-02-24","amended_by":"BGBl. I Nr. 35/2015"} -->
 
 **Fünftes Hauptstück**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Februar 2013**
@@ -8016,6 +8016,7 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 - 1. § 826 und die§§ 1175 bis 1216e in der Fassung des GesbR-Reformgesetzes treten mit 1. Jänner 2015 in Kraft. Soweit im Folgenden nichts anderes bestimmt ist, sind auf Sachverhalte, die sich vor diesem Zeitpunkt ereignet haben, die bisher geltenden Bestimmungen des 27. Hauptstücks des zweiten Teils weiter anzuwenden.
 - 2. Unbeschadet des Vorrangs gesellschaftsvertraglicher Vereinbarungen (§ 1181 in der Fassung des GesbR-Reformgesetzes) gelten die §§ 1182 bis 1196, die §§ 1203 bis 1205, die §§ 1208 bis 1211, § 1213 und § 1214 Abs. 1 in der Fassung des GesbR-Reformgesetzes ab 1. Juli 2016 für Gesellschaften bürgerlichen Rechts, die vor dem 1. Jänner 2015 gebildet wurden, wenn bis zum Ablauf des 30. Juni 2016 keiner der Gesellschafter gegenüber den übrigen Gesellschaftern erklärt, die Anwendung des zuvor geltenden Rechts beibehalten zu wollen.
 - 3. Ab 1. Jänner 2022 gelten die §§ 1182 bis 1196, die §§ 1203 bis 1205, die §§ 1208 bis 1211, § 1213 und § 1214 Abs. 1 in der Fassung des GesbR-Reformgesetzes unbeschadet des Vorrangs gesellschaftsvertraglicher Vereinbarungen (§ 1181 in der Fassung des GesbR-Reformgesetzes) jedenfalls auch für Gesellschaften bürgerlichen Rechts, die vor dem 1. Jänner 2015 gebildet wurden.
+(6) §§ 144 und 145 Abs. 1 in der Fassung des Fortpflanzungsmedizinrechts-Änderungsgesetzes 2015, BGBl. I Nr. 35/2015, treten mit 1. Jänner 2015 in Kraft und sind auf ab dem 1. Jänner 2015 geborene und im Wege medizinisch unterstützter Fortpflanzung gezeugte Kinder anzuwenden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40065249","since":"2005-06-10"} -->
