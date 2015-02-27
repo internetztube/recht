@@ -108,7 +108,8 @@ language_status: "official"
 - 5. Aufteilung der eingehobenen Kostenersätze.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40104094","since":"2009-01-29","amended_by":"BGBl. II Nr. 28/2009"} -->
+<!-- {"label":"§ 8","id":"NOR40169401","since":"2015-02-27","amended_by":"BGBl. II Nr. 37/2015"} -->
 
 **Inkrafttreten**
-§ 8. § 6 in der Fassung der Verordnung BGBl. II Nr. 28/2009 tritt mit 1. Feber 2009 in Kraft.
+§ 8. (1) § 6 in der Fassung der Verordnung BGBl. II Nr. 28/2009 tritt mit 1. Feber 2009 in Kraft.
+(2) § 6 Abs. 1 Z 2 und Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 37/2015 tritt mit 1. März 2015 in Kraft.
