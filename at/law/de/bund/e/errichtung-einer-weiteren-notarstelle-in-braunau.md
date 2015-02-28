@@ -13,6 +13,6 @@ language_status: "official"
 # Errichtung einer weiteren Notarstelle in Braunau
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40168750","since":"2015-02-11"} -->
+<!-- {"label":"Art. 1","id":"NOR40169397","since":"2015-02-28","amended_by":"BGBl. II Nr. 39/2015"} -->
 
-Im Sprengel des Landesgerichtes Ried im Innkreis wird mit Wirksamkeit vom 1. September 2015 eine weitere Notarstelle mit dem Amtssitz in Braunau Schärding errichtet.
+Im Sprengel des Landesgerichtes Ried im Innkreis wird mit Wirksamkeit vom 1. September 2015 eine weitere Notarstelle mit dem Amtssitz in Braunau errichtet.
