@@ -793,10 +793,10 @@ angerechnet werden, soweit sie für die Verwendung der Gemeindebediensteten von 
 **Funktionszulage**
 (1) Die Leiterinnen und Leiter der Gemeindeämter beziehen ab dem dem Zeitpunkt des Wirksamwerdens ihrer Bestellung folgenden Monatsersten, wird die Bestellung mit einem Monatsersten wirksam, ab diesem Tag, für die Dauer der Ausübung dieser Funktion eine Funktionszulage; sie beträgt in Euro monatlich:
 | in der Funktionszulagen- gruppe | in Gemeinden | Euro |
-| 1 | bis 2000 Einwohner | 450 |
-| 2 | von 2001 bis 3500 Einwohner | 550 |
-| 3 | von 3501 bis 5000 Einwohner | 650 |
-| 4 | über 5000 Einwohner | 750 |
+| 1 | bis 2000 Einwohner | 458 |
+| 2 | von 2001 bis 3500 Einwohner | 559,70 |
+| 3 | von 3501 bis 5000 Einwohner | 661,50 |
+| 4 | über 5000 Einwohner | 763,30 |
 Die Ermittlung der Einwohnerzahl richtet sich nach § 25 des Burgenländischen Gemeindebezügegesetzes.
 (2) Eine Zulage gemäß der der Einwohnerzahl der Gemeinde nach nächsthöheren Funktionszulagengruppe beziehen Leiterinnen und Leiter von Gemeindeämtern, die auf Grund des Umfangs der Gemeindegeschäfte im Hinblick auf die wirtschaftliche, touristische oder kulturelle Bedeutung der Gemeinde ein besonderes Maß an Verantwortung für die Führung der Gemeindegeschäfte zu tragen haben und diese Verantwortung über dem Maß an Verantwortung liegt, das Leiterinnen und Leiter von Gemeindeämtern in Gemeinden der gleichen Funktionszulagengruppe zu tragen haben. Dies trifft auf folgende Leiterinnen und Leiter von Gemeindeämtern zu:
 - 1. Leiterinnen und Leiter von Gemeindeämtern jener Gemeinden, die nach der Anlage A zur Verordnung der Burgenländischen Landesregierung, mit der ein Landesentwicklungsprogramm 2011 erlassen wird (LEP 2011), LGBl. Nr. 71/2011, als
