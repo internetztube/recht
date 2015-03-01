@@ -1197,7 +1197,7 @@ Die Ausschlussbestimmung der Z 3 ist in den Fällen des § 141 Abs. 2 Z 2 und Ab
 (2) Abs. 1 gilt auch für Beamte von Dienststellen gemäß § 254 Abs. 16 BDG, auf die § 31 Abs. 4 anzuwenden ist, sowie diesen Dienststellen dienstzugeteilte Beamte.
 
 ## § 36b
-<!-- {"label":"§ 36b","id":"NOR40145392","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 36b","id":"NOR40185662","since":"2015-03-01","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Ergänzungszulage für bestimmte vorübergehende Verwendungen**
 § 36b. (1) Dem Beamten gebührt eine ruhegenussfähige Ergänzungszulage, wenn
@@ -4057,12 +4057,12 @@ nicht anzuwenden.
 § 116c. Auf Lehrer der Verwendungsgruppe L PA sind die für Lehrer der Verwendungsgruppe L PH geltenden Gehaltsansätze anzuwenden.
 
 ## § 116d
-<!-- {"label":"§ 116d","id":"NOR40125693","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 116d","id":"NOR40172425","since":"2015-03-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Übergangsbestimmungen zum Budgetbegleitgesetz 2009**
 § 116d. (1) Die für die Besorgung von zusätzlichen Tätigkeiten im Rahmen der Schulpartnerschaft an Schulen gemäß § 19 GehG (in Verbindung mit § 22 VBG) zuerkannte Belohnung entfällt mit Ablauf des 31. August 2009.
 (2) Die unter der Bezeichnung Bildungszulage gemäß § 20 Abs. 1 GehG (in Verbindung mit § 22 VBG) zuerkannte Aufwandsentschädigung entfällt mit Ablauf des 31. August 2009.
-(3) Auf Antrag des Lehrers umfasst die Bemessungsgrundlage für den Pensionsbeitrag auch die durch die Herabsetzung entfallenen Bezüge und Sonderzahlungen. Die Maßnahme kann nur für ein ganzes Schuljahr wirksam werden. Der diesbezügliche Antrag ist bei sonstiger Unwirksamkeit vor dem Wirksamwerden der Maßnahme zu stellen.
+(3) Auf Antrag des Lehrers umfasst die Bemessungsgrundlage für den Pensionsbeitrag auch die durch die Herabsetzung entfallenen Bezüge und Sonderzahlungen. Die Maßnahme darf – ausgenommen in den Fällen von § 213b dritter und vierter Satz BDG 1979, § 58d Abs. 7 LDG 1984 und § 65d Abs. 7 LLDG 1985 – nur für ein ganzes Schuljahr wirksam werden. Der diesbezügliche Antrag ist bei sonstiger Unwirksamkeit vor dem Wirksamwerden der Maßnahme zu stellen.
 
 ## § 116e
 <!-- {"label":"§ 116e","id":"NOR40159162","since":"2013-09-01"} -->
@@ -5672,11 +5672,13 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 (2) Die Teuerungszulagen teilen das rechtliche Schicksal des Teiles des Monatsbezuges, zu dem sie gewährt werden.
 
 ## § 170a
-<!-- {"label":"§ 170a","id":"NOR40093557","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 170a","id":"NOR40172437","since":"2015-03-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
-**Einmalzahlung**
-§ 170a. (1) Dem Beamten des Dienststandes, der nicht gemäß § 17 Abs. 1a des Poststrukturgesetzes, BGBl. Nr. 201/1996, zugewiesen ist, gebührt im Monat Mai 2008 eine Einmalzahlung in Höhe von 175 €, wenn er am 1. Mai 2008 Anspruch auf Gehalt hat.
-(2) Der im Abs. 1 genannte Betrag entspricht einem vollen Beschäftigungsausmaß und ist entsprechend dem Beschäftigungsausmaß, das der Beamte am 1. Mai 2008 hat, zu aliquotieren. Wenn die Beamtin am 1. Mai 2008 nach § 3 Abs. 1 bis 3 oder § 5 Abs. 1 MSchG 1979 nicht beschäftigt werden darf, ist von jenem Beschäftigungsausmaß auszugehen, das für die Beamtin unmittelbar vor Beginn des Beschäftigungsverbotes gegolten hat.
+**Bezugsanpassung für das Jahr 2015**
+§ 170a. (1) Die in diesem Bundesgesetz, im Vertragsbedienstetengesetz 1948, BGBl. Nr. 86/1948, im Richter- und Staatsanwaltschaftsgesetz, BGBl. Nr. 305/1961, im Landeslehrer-Dienstrechtsgesetz, BGBl. Nr. 302/1984, im Landesvertragslehrpersonengesetz 1966, BGBl. Nr. 172/1966, in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2014 und im Land- und forstwirtschaftlichen Landesvertragslehrpersonengesetz, BGBl. Nr. 244/1969, in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2014 angeführten Gehälter und Monatsentgelte, die in Eurobeträgen angeführten Zulagen und Vergütungen sowie die Überleitungsbeträge erhöhen sich mit Ausnahme der Beträge für die Beamtinnen und Beamten des Post- und Fernmeldewesens ab 1. März 2015 um 1,77%, und die Beträge werden sodann auf ganze Euro aufgerundet.
+(2) Die in vor dem 1. März 2015 abgeschlossenen Sonderverträgen gemäß § 36 VBG vorgesehenen monatlichen Sonderentgelte erhöhen sich, sofern sich deren Erhöhung nicht bereits aus dem Sondervertrag ergibt oder an andere Anlassfälle als Bezugserhöhungen oder Teuerungsabgeltungen im öffentlichen Dienst geknüpft ist, ab 1. März 2015 in dem im Abs. 1 genannten Ausmaß. Bei teilbeschäftigten Vertragsbediensteten, mit denen vor dem 1. März 2015 gemäß § 36 ein Sondervertrag abgeschlossen worden ist, ist zunächst jenes Sonderentgelt zu ermitteln, das ihnen im Falle der Vollbeschäftigung gebühren würde. Auf dieses Sonderentgelt sind hierauf die im ersten Satz vorgesehenen Berechnungsvorschriften anzuwenden. Von dem auf diese Weise errechneten Betrag ist schließlich jener Teil zu ermitteln, der sich unter Berücksichtigung des Beschäftigungsausmaßes ergibt. Dieser Teil gilt ab 1. März 2015 als neues Sonderentgelt der oder des teilbeschäftigten Vertragsbediensteten.
+(3) Die Möglichkeit zur Anpassung der Überleitungsbeträge und des Referenzbetrags durch Verordnung nach § 17a Abs. 3 Z 2 PTSG bleibt von Abs. 1 unberührt.
+(4) Die Abs. 1 und 2 sind auf die Jahresentlohnung der Vertragslehrpersonen des Entlohnungsschemas II L nach § 44 VBG nicht anzuwenden.
 
 ## § 171
 <!-- {"label":"§ 171","id":"NOR40047650","since":"2003-05-01"} -->
