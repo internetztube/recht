@@ -293,6 +293,14 @@ entspricht.
 - 2. dem nach der Versetzung gebührenden Monatsbezug.
 Spätere Vorrückungen sind sowohl beim Monatsbezug gemäß Z 1 als auch bei demjenigen gemäß Z 2 zu berücksichtigen.
 
+## § 12i
+<!-- {"label":"§ 12i","id":"NOR40185638","since":"2015-03-01","amended_by":"BGBl. I Nr. 64/2016"} -->
+
+**Bezüge während einer Betrauung gemäß § 141 Abs. 2 Z 1 oder gemäß § 141a Abs. 9 BDG 1979**
+§ 12i. (1) Der Beamtin oder dem Beamten gebührt für die Dauer einer Betrauung gemäß § 141 Abs. 2 Z 1 oder gemäß § 141a Abs. 9 BDG 1979 an Stelle des für ihre oder seine Besoldungs- und Verwendungsgruppe vorgesehenen Monatsbezugs jener Monatsbezug, der ihr oder ihm bei Ernennung und dauernder Betrauung mit einem entsprechenden Arbeitsplatz des Allgemeinen Verwaltungsdienstes gebührt hätte.
+(2) Wenn die Beamtin oder der Beamte die für die Verwendungsgruppe des entsprechenden Arbeitsplatzes des Allgemeinen Verwaltungsdienstes vorgeschriebenen Ernennungserfordernisse nicht nachweist, gebühren ihr oder ihm an Stelle des Gehalts nach Abs. 1 das Gehalt der höchsten Verwendungsgruppe des Allgemeinen Verwaltungsdienstes, deren Ernennungserfordernisse sie oder er erfüllt, und eine Verwendungszulage. Das Ernennungserfordernis der erfolgreichen Absolvierung der Grundausbildung für die Verwendungsgruppe A 3 bleibt dabei außer Betracht.
+(3) Die dienst- und besoldungsrechtliche Stellung der Beamtin oder des Beamten nach Enden der Betrauung gemäß § 141 Abs. 2 Z 1 oder gemäß § 141a Abs. 9 BDG 1979 bleibt von den Abs. 1 und 2 unberührt.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40031043","since":"2013-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
@@ -1200,11 +1208,7 @@ Die Ausschlussbestimmung der Z 3 ist in den Fällen des § 141 Abs. 2 Z 2 und Ab
 <!-- {"label":"§ 36b","id":"NOR40185662","since":"2015-03-01","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Ergänzungszulage für bestimmte vorübergehende Verwendungen**
-§ 36b. (1) Dem Beamten gebührt eine ruhegenussfähige Ergänzungszulage, wenn
-- 1. er
-  - a) gemäß § 141 Abs. 2 BDG 1979 oder gemäß § 141a Abs. 9 in Verbindung mit § 141a Abs. 10 erster Satz BDG 1979 mit einer in diesen Bestimmungen angeführten Funktion betraut ist oder
-  - b) für einen sechs Monate überschreitenden Zeitraum mit einer Tätigkeit auf einem Arbeitsplatz betraut ist, ohne damit dauernd oder gemäß § 141 Abs. 1 oder 2 oder § 141a Abs. 9 BDG 1979 betraut zu sein, und
-- 2. ihm für den Fall einer dauernden Betrauung oder einer Betrauung gemäß § 141 Abs. 1 BDG 1979 mit dieser Verwendung ein Monatsbezug gebühren würde, der den Monatsbezug des Beamten übersteigt.
+§ 36b. (1) Der Beamtin oder dem Beamten gebührt eine ruhegenussfähige Ergänzungszulage, wenn sie oder er für einen sechs Monate überschreitenden Zeitraum mit einer Tätigkeit auf einem Arbeitsplatz betraut ist, ohne damit dauernd oder gemäß § 141 Abs. 1 oder 2 oder § 141a Abs. 9 BDG 1979 betraut zu sein, und ihr oder ihm für den Fall einer dauernden Betrauung oder einer Betrauung gemäß § 141 Abs. 1 BDG 1979 mit dieser Verwendung ein Monatsbezug gebühren würde, der den Monatsbezug der Beamtin oder des Beamten übersteigt.
 (1a) Voraussetzung für eine Ergänzungszulage nach Abs. 1 ist, dass der Inhalt des Arbeitsplatzes, mit dem der Beamte gemäß Abs. 1 betraut ist, gleich geblieben ist. Ist die Identität dieses Arbeitsplatzes auf Grund von inhaltlichen Änderungen nicht mehr gegeben oder ist der Beamte mit einem neu eingerichteten Arbeitsplatz gemäß Abs. 1 betraut, gebührt eine Ergänzungszulage nach Abs. 1 nur unter der Bedingung, dass der zuständige Bundesminister im Einvernehmen mit dem Bundeskanzler ein Bewertungsverfahren nach den Kriterien des § 137 BDG 1979 durchgeführt hat. Dies gilt insbesondere für Projektarbeitsplätze, die zusätzlich folgende Kriterien erfüllen müssen:
 - 1. die Projektdauer beträgt mindestens sechs Monate und maximal zwei Jahre; in begründeten Ausnahmefällen ist das Überschreiten der Höchstdauer um bis zu sechs Monate möglich, und
 - 2. mit den Qualitäten des Personalplans kann das Auslangen gefunden werden.
@@ -1220,7 +1224,7 @@ abzüglich einer allfälligen Ergänzungszulage nach § 36,
 (3) Ist eine im Abs. 1 angeführte Verwendung einer der Funktionsgruppen 5 bis 9 der Verwendungsgruppe A 1 oder der Funktionsgruppe 8 der Verwendungsgruppe A 2 zugeordnet, gelten durch die Ergänzungszulage alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. Dabei gilt jener Teil der Ergänzungszulage als Abgeltung für zeitliche Mehrleistungen, der dem Betrag entspricht, der sich gemäß § 30 Abs. 4 letzter Satz oder gemäß § 31 Abs. 4 letzter Satz im Fall einer Ernennung auf den betreffenden Arbeitsplatz ergäbe.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 120/2012)
 (5) Der Bezug einer Verwendungszulage nach § 34 Abs. 4 in Verbindung mit § 34 Abs. 7 schließt eine Ergänzungszulage nach Abs. 2 Z 1 aus.
-(6) Eine Ergänzungszulage gebührt auch dem Beamten einer anderen Besoldungsgruppe, der mit einem Arbeitsplatz gemäß § 141 Abs. 2 Z 1 BDG 1979 betraut wird. Die Ergänzungszulage gebührt in der Höhe des Unterschieds zwischen seinem Monatsbezug und jenem Monatsbezug, der im Falle einer dauernden Betrauung gebühren würde. Abs. 3 ist anzuwenden.
+(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 64/2016)
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40115001","since":"2005-07-01","amended_by":"BGBl. I Nr. 153/2009"} -->
