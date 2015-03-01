@@ -1393,23 +1393,23 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie
 (2) § 40 Abs. 2 bis 5 ist auf die Einreihung in die Entlohnungsgruppen des Entlohnungsschemas II L anzuwenden.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40161054","since":"2014-03-01","amended_by":"BGBl. I Nr. 8/2014"} -->
+<!-- {"label":"§ 44","id":"NOR40172476","since":"2015-03-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Jahresentlohnung des Entlohnungsschemas II L**
 § 44. Die Jahresentlohnung der Vertragslehrer des Entlohnungsschemas II L beträgt:
-| in der Entlohnungs- gruppe | für Unterrichtsgegenstände der Lehrverpflichtungsgruppe | für jede Jahreswochenstunde Euro |
-| l ph | 2 275,2 |
-| I | 1 744,8 |
-| II | 1 652,4 |
-| III | 1 570,8 |
-| 1 1 | IV | 1 365,6 |
-| IV a | 1 428,0 |
-| IV b | 1 461,6 |
-| V | 1 308,0 |
-| 1 2a 2 | 1 155,6 |
-| 1 2a 1 | 1 081,2 |
-| 1 2b 1 | 954,0 |
-| 1 3 | 872,4 |
+| in der Entlohnungsgruppe | für Unterrichtsgegen-stände der Lehr-verpflichtungsgruppe | für jede Jahreswochenstunde Euro |
+| l ph | 2 316,0 |
+| I | 1 776,0 |
+| II | 1 682,4 |
+| III | 1 598,4 |
+| l 1 | IV | 1 389,6 |
+| IV a | 1 453,2 |
+| IV b | 1 486,8 |
+| V | 1 332,0 |
+| l 2a 2 | 1 176,0 |
+| l 2a 1 | 1 100,4 |
+| l 2b 1 | 970,8 |
+| l 3 | 888,0 |
 
 ## § 44a
 <!-- {"label":"§ 44a","id":"NOR40161055","since":"2014-03-01","amended_by":"BGBl. I Nr. 8/2014"} -->
@@ -1549,11 +1549,12 @@ im Sinne des § 2 Abs. 1 Satz 1 BLVG an Dienstleistung entfallen.
 (3) § 13e GehG ist auf Vertragslehrpersonen mit der Maßgabe sinngemäß anzuwenden, dass an die Stelle des gesetzlichen Pensionsalters das Regelpensionsalter nach § 253 ASVG tritt. Wurde das Monatsentgelt einer Vertragslehrperson nach § 90s Abs. 4 ausbezahlt (Jahreszehntel), ist nach Endigung ihres Dienstverhältnisses die Zeit der Hauptferien bei der Bemessung ihrer Urlaubsersatzleistung in jenem Ausmaß zu berücksichtigen, das dem Verhältnis der Dauer des Dienstverhältnisses zur Dauer des Unterrichtsjahrs entspricht.
 
 ## § 47a
-<!-- {"label":"§ 47a","id":"NOR40089036","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 47a","id":"NOR40172480","since":"2015-03-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Sabbatical**
 § 47a. Die §§ 20a und 20b sind auf Vertragslehrer des Entlohnungsschemas I L mit folgenden Abweichungen anzuwenden:
 - 1. Die Rahmenzeit und die Freistellung haben grundsätzlich volle Schuljahre zu umfassen. Als Schuljahr gilt dabei jeweils der Zeitraum vom 1. September bis zum 31. August.
+- 1a. Bei Enden des Dienstverhältnisses während des letzten Schuljahres der Rahmenzeit tritt, wenn zum Zeitpunkt des Endens die Anspruchsvoraussetzungen für eine Pensionsleistung wegen Erreichens des gesetzlichen Pensionsalters nach dem ASVG erfüllt sind, an die Stelle des vollen Schuljahres der Zeitraum vom 1. September bis zum Ende des Dienstverhältnisses. Die Rahmenzeit (samt der Zeit der Freistellung) kann in diesem Fall bis zum 31. Dezember des Jahres, in dem das Dienstverhältnis endet, erstreckt werden.
 - 2. Auf die nach Abschnitt V des Gehaltsgesetzes 1956 gebührenden Dienstzulagen und Ergänzungszulagen und auf die Erzieherzulage ist die Aliquotierungsbestimmung des § 20b Abs. 1 nicht anzuwenden.
 - 3. Während der Freistellung gebühren die in Z 2 angeführten Zulagen nicht.
 
