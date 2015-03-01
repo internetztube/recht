@@ -307,7 +307,7 @@ Das Landesverwaltungsgericht hat alle zwei Jahre einen Bericht über seine Täti
 Für die Mitglieder des Landesverwaltungsgerichtes gelten - bei voller Wahrung ihrer Unabhängigkeit - die Bestimmungen des Dienst-, Besoldungs- und Pensionsrechts der Landesbeamtinnen und Landesbeamten sinngemäß, soweit in diesem Landesgesetz nicht anderes bestimmt ist.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40016649","since":"2014-03-01","amended_by":"LGBl. Nr. 57/2014"} -->
+<!-- {"label":"§ 24","id":"LBG40017497","since":"2015-03-01","amended_by":"LGBl. Nr. 50/2015"} -->
 
 **§ 24**
 **Anwendbarkeit des Burgenländischen Landesbeamten-Besoldungsrechtsgesetzes 2001**
@@ -319,18 +319,18 @@ Für die Mitglieder des Landesverwaltungsgerichtes gelten - bei voller Wahrung i
 (4) Das Gehalt der Mitglieder des Landesverwaltungsgerichtes wird durch die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
 | in der Gehaltsstufe | in der Verwendungsgruppe R |
 | Euro |
-| 1 | 4 127,40 |
-| 2 | 4 607,00 |
-| 3 | 5 086,50 |
-| 4 | 5 709,90 |
-| 5 | 6 141,50 |
-| 6 | 6 477,10 |
-| 7 | 6 764,90 |
+| 1 | 4.200,50 |
+| 2 | 4.688,50 |
+| 3 | 5.176,50 |
+| 4 | 5.811,00 |
+| 5 | 6.250,20 |
+| 6 | 6.591,70 |
+| 7 | 6.884,60 |
 (5) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit. Die Gehaltsstufe 2 fällt nach einer gemäß § 8 Abs. 2 LBBG 2001 gerundeten Dienstzeit von 15 Jahren - für Mitglieder des Landesverwaltungsgerichtes, die vor dem 24. Dezember 2011 in den Landesdienst eingetreten sind und deren Vorrückungsstichtag nicht gemäß § 113 Abs. 7 LBBG 2001 neu festgesetzt wurde, von 12 Jahren - an. Für die weiteren Vorrückungen ist § 8 Abs. 1 und 2 LBBG 2001 mit der Maßgabe anzuwenden, dass anstelle eines zweijährigen Zeitraumes ein vierjähriger Zeitraum erforderlich ist.
 (6) Mit dem Gehalt sind alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten.
-(7) Der Präsidentin oder dem Präsidenten des Landesverwaltungsgerichtes gebührt eine ruhegenussfähige Dienstzulage im Ausmaß von 1 530,30 Euro.
-(8) Der Vizepräsidentin oder dem Vizepräsidenten des Landesverwaltungsgerichtes gebührt eine ruhegenussfähige Dienstzulage im Ausmaß von 612,10 Euro.
-(9) Den Mitgliedern des Landesverwaltungsgerichtes gebührt eine Aufwandsentschädigung in der Höhe von 37 Euro.
+(7) Der Präsidentin oder dem Präsidenten des Landesverwaltungsgerichtes gebührt eine ruhegenussfähige Dienstzulage im Ausmaß von 1 557,40 Euro.
+(8) Der Vizepräsidentin oder dem Vizepräsidenten des Landesverwaltungsgerichtes gebührt eine ruhegenussfähige Dienstzulage im Ausmaß von 622,90 Euro.
+(9) Den Mitgliedern des Landesverwaltungsgerichtes gebührt eine Aufwandsentschädigung in der Höhe von 37,70 Euro.
 (10) Wird eine Beamtin oder ein Beamter einer anderen Besoldungsgruppe zum Mitglied des Landesverwaltungsgerichtes ernannt, so bestimmen sich seine Gehaltsstufe und sein Vorrückungstermin nach der Zeit, die für seine Vorrückung als Mitglied des Landesverwaltungsgerichtes nach den Abs. 4 und 5 maßgebend gewesen wäre.
 (11) Die §§ 33 und 41 bis 50 LBBG 2001 sind nicht anzuwenden.
 (12) Ein Mitglied des Landesverwaltungsgerichtes, dem nach seiner Amtsenthebung eine Verwendung in einer anderen Dienststelle des Landes zugewiesen wird, hat Anspruch auf Ernennung zur Beamtin oder zum Beamten der Verwendungsgruppe A.
