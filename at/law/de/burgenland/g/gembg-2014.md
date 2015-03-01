@@ -705,47 +705,47 @@ der Verwendungsgruppe P4 die Entlohnungsgruppe gh4,
 der Verwendungsgruppe P5 die Entlohnungsgruppe gh5.
 
 ## § 57
-<!-- {"label":"§ 57","id":"LBG40017084","since":"2015-01-01","amended_by":"LGBl. Nr. 22/2015"} -->
+<!-- {"label":"§ 57","id":"LBG40017433","since":"2015-03-01","amended_by":"LGBl. Nr. 48/2015"} -->
 
 **§ 57**
 **Monatsentgelt des Entlohnungsschemas I**
 (1) Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungsschemas I beträgt:
-| in der Entlohnungs-stufe | in der Entlohnungsgruppe |
+| in der Entlohnungs- stufe | in der Entlohnungsgruppe |
 | gv1 | gv2 | gv3 | gv4 | gv5 |
-| 1 | 3.071,80 | 2.368,50 | 1.940,80 | 1.815,50 | 1.754,40 |
-| 2 | 3.233,90 | 2.476,20 | 1.992,70 | 1.846,90 | 1.779,90 |
-| 3 | 3.396,10 | 2.583,90 | 2.044,80 | 1.878,40 | 1.805,30 |
-| 4 | 3.558,20 | 2.691,60 | 2.096,80 | 1.909,80 | 1.830,80 |
-| 5 | 3.720,30 | 2.799,30 | 2.148,80 | 1.941,20 | 1.856,20 |
-| 6 | 3.882,50 | 2.907,00 | 2.200,90 | 1.972,70 | 1.881,70 |
-| 7 | 4.044,60 | 3.014,70 | 2.252,90 | 2.004,10 | 1.907,10 |
-| 8 | 4.206,80 | 3.122,30 | 2.304,90 | 2.035,50 | 1.932,60 |
-| 9 | 4.368,90 | 3.230,00 | 2.356,90 | 2.067,00 | 1.958,00 |
-| 10 | 4.531,00 | 3.337,70 | 2.408,90 | 2.098,40 | 1.983,50 |
-| 11 | 4.693,20 | 3.445,40 | 2.460,90 | 2.129,80 | 2.008,90 |
-| 12 | - | 3.553,10 | 2.513,00 | 2.161,30 | 2.034,40 |
+| 1 | 3.126,20 | 2.410,40 | 1.975,20 | 1.847,60 | 1.785,50 |
+| 2 | 3.291,10 | 2.520,00 | 2.028,00 | 1.879,60 | 1.811,40 |
+| 3 | 3.456,20 | 2.629,60 | 2.081,00 | 1.911,60 | 1.837,30 |
+| 4 | 3.621,20 | 2.739,20 | 2.133,90 | 1.943,60 | 1.863,20 |
+| 5 | 3.786,10 | 2.848,80 | 2.186,80 | 1.975,60 | 1.889,10 |
+| 6 | 3.951,20 | 2.958,50 | 2.239,90 | 2.007,60 | 1.915,00 |
+| 7 | 4.116,20 | 3.068,10 | 2.292,80 | 2.039,60 | 1.940,90 |
+| 8 | 4.281,30 | 3.177,60 | 2.345,70 | 2.071,50 | 1.966,80 |
+| 9 | 4.446,20 | 3.287,20 | 2.398,60 | 2.103,60 | 1.992,70 |
+| 10 | 4.611,20 | 3.396,80 | 2.451,50 | 2.135,50 | 2.018,60 |
+| 11 | 4.776,30 | 3.506,40 | 2.504,50 | 2.167,50 | 2.044,50 |
+| 12 | - | 3.616,00 | 2.557,50 | 2.199,60 | 2.070,40 |
 (2) Das Monatsentgelt beginnt mit der Entlohnungsstufe 1.
 
 ## § 58
-<!-- {"label":"§ 58","id":"LBG40016417","since":"2015-01-01"} -->
+<!-- {"label":"§ 58","id":"LBG40017434","since":"2015-03-01","amended_by":"LGBl. Nr. 48/2015"} -->
 
 **§ 58**
 **Monatsentgelt des Entlohnungsschemas II**
 (1) Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungsschemas II beträgt:
-| in der Entlohnungs-stufe | in der Entlohnungsgruppe |
+| in der Entlohnungs- stufe | in der Entlohnungsgruppe |
 | gh1 | gh2 | gh3 | gh4 | gh5 |
-| 1 | 1.898,20 | 1.820,20 | 1.787,70 | 1.754,40 | 1.719,90 |
-| 2 | 1.944,90 | 1.858,90 | 1.820,50 | 1.779,90 | 1.734,00 |
-| 3 | 1.991,50 | 1.897,50 | 1.853,40 | 1.805,30 | 1.748,10 |
-| 4 | 2.038,10 | 1.936,10 | 1.886,20 | 1.830,80 | 1.762,20 |
-| 5 | 2.084,80 | 1.974,80 | 1.919,10 | 1.856,20 | 1.776,30 |
-| 6 | 2.131,40 | 2.013,40 | 1.951,90 | 1.881,70 | 1.790,40 |
-| 7 | 2.178,10 | 2.052,00 | 1.984,80 | 1.907,10 | 1.804,50 |
-| 8 | 2.224,70 | 2.090,70 | 2.017,70 | 1.932,60 | 1.818,60 |
-| 9 | 2.271,40 | 2.129,30 | 2.050,50 | 1.958,00 | 1.832,70 |
-| 10 | 2.318,00 | 2.167,90 | 2.083,40 | 1.983,50 | 1.846,80 |
-| 11 | 2.364,60 | 2.206,60 | 2.116,20 | 2.008,90 | 1.860,90 |
-| 12 | 2.411,30 | 2.245,20 | 2.149,10 | 2.034,40 | 1.875,00 |
+| 1 | 1.931,80 | 1.852,40 | 1.819,30 | 1.785,50 | 1.750,30 |
+| 2 | 1.979,30 | 1.891,80 | 1.852,70 | 1.811,40 | 1.764,70 |
+| 3 | 2.026,70 | 1.931,10 | 1.886,20 | 1.837,30 | 1.779,00 |
+| 4 | 2.074,20 | 1.970,40 | 1.919,60 | 1.863,20 | 1.793,40 |
+| 5 | 2.121,70 | 2.009,80 | 1.953,10 | 1.889,10 | 1.807,70 |
+| 6 | 2.169,10 | 2.049,00 | 1.986,40 | 1.915,00 | 1.822,10 |
+| 7 | 2.216,70 | 2.088,30 | 2.019,90 | 1.940,90 | 1.836,40 |
+| 8 | 2.264,10 | 2.127,70 | 2.053,40 | 1.966,80 | 1.850,80 |
+| 9 | 2.311,60 | 2.167,00 | 2.086,80 | 1.992,70 | 1.865,10 |
+| 10 | 2.359,00 | 2.206,30 | 2.120,30 | 2.018,60 | 1.879,50 |
+| 11 | 2.406,50 | 2.245,70 | 2.153,70 | 2.044,50 | 1.893,80 |
+| 12 | 2.454,00 | 2.284,90 | 2.187,10 | 2.070,40 | 1.908,20 |
 (2) Das Monatsentgelt beginnt mit der Entlohnungsstufe 1.
 (3) Ergibt sich die Notwendigkeit, Gemeindebedienstete des Entlohnungsschemas II vorübergehend zu Arbeiten heranzuziehen, die von Gemeindebediensteten einer höheren Entlohnungsgruppe des Entlohnungsschemas II versehen werden, so gebührt ihnen für die Dauer dieser Verwendung eine Ergänzungszulage auf das Monatsentgelt, auf das sie in der höheren Entlohnungsgruppe Anspruch hätten, jedoch nur dann, wenn die vorübergehende Verwendung ununterbrochen länger als einen Monat dauert. Die Dauer dieser Verwendung darf sechs Monate nicht überschreiten.
 
@@ -787,7 +787,7 @@ angerechnet werden, soweit sie für die Verwendung der Gemeindebediensteten von 
 (5) Die Gemeindebediensteten sind verpflichtet, alle Tatsachen, die für den Anfall, die Änderung oder die Einstellung der Kinderzulage von Bedeutung sind, binnen einem Monat nach dem Eintritt der Tatsache, wenn sie aber nachweisen, dass sie von dieser Tatsache erst später Kenntnis erlangt haben, binnen einem Monat nach Kenntnis, ihrer Gemeinde zu melden.
 
 ## § 62
-<!-- {"label":"§ 62","id":"LBG40017422","since":"2015-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 62","id":"LBG40017435","since":"2015-03-01","amended_by":"LGBl. Nr. 48/2015"} -->
 
 **§ 62**
 **Funktionszulage**
@@ -1983,7 +1983,7 @@ Die Betreuungspersonen sind in das Entlohnungsschema IL einzureihen.
 - 3. Im Fall des Abs. 3 Z 2 ist § 5 Bgld. LVBG 2013 mit der Maßgabe sinngemäß anzuwenden, dass für die Anerkennung die Bürgermeisterin oder der Bürgermeister zuständig ist.
 
 ## § 144
-<!-- {"label":"§ 144","id":"LBG40016503","since":"2015-01-01"} -->
+<!-- {"label":"§ 144","id":"LBG40017437","since":"2015-03-01","amended_by":"LGBl. Nr. 48/2015"} -->
 
 **§ 144**
 **Monatsentgelt**
@@ -1991,25 +1991,25 @@ Die Betreuungspersonen sind in das Entlohnungsschema IL einzureihen.
 | in der Entlohnungsstufe | in der Entlohnungsgruppe |
 | l2b1 | l3 |
 | Euro |
-| 1 | 1.774,50 | 1.601,70 |
-| 2 | 1.805,70 | 1.627,70 |
-| 3 | 1.838,60 | 1.653,60 |
-| 4 | 1.871,70 | 1.679,60 |
-| 5 | 1.907,20 | 1.705,60 |
-| 6 | 1.998,50 | 1.745,90 |
-| 7 | 2.091,60 | 1.808,80 |
-| 8 | 2.184,50 | 1.875,70 |
-| 9 | 2.276,60 | 1.945,80 |
-| 10 | 2.369,40 | 2.016,90 |
-| 11 | 2.461,70 | 2.088,90 |
-| 12 | 2.589,70 | 2.159,60 |
-| 13 | 2.717,80 | 2.231,90 |
-| 14 | 2.845,30 | 2.304,00 |
-| 15 | 2.972,80 | 2.402,80 |
-| 16 | 3.085,80 | 2.501,90 |
-| 17 | 3.204,00 | 2.600,10 |
-| 18 | 3.331,20 | 2.698,70 |
-| 19 | 3.447,10 | 2.797,20 |
+| 1 | 1.805,90 | 1.630,10 |
+| 2 | 1.837,70 | 1.656,50 |
+| 3 | 1.871,10 | 1.682,90 |
+| 4 | 1.904,80 | 1.709,30 |
+| 5 | 1.941,00 | 1.735,80 |
+| 6 | 2.033,90 | 1.776,80 |
+| 7 | 2.128,60 | 1.840,80 |
+| 8 | 2.223,20 | 1.908,90 |
+| 9 | 2.316,90 | 1.980,20 |
+| 10 | 2.411,30 | 2.052,60 |
+| 11 | 2.505,30 | 2.125,90 |
+| 12 | 2.635,50 | 2.197,80 |
+| 13 | 2.765,90 | 2.271,40 |
+| 14 | 2.895,70 | 2.344,80 |
+| 15 | 3.025,40 | 2.445,30 |
+| 16 | 3.140,40 | 2.546,20 |
+| 17 | 3.260,70 | 2.646,10 |
+| 18 | 3.390,20 | 2.746,50 |
+| 19 | 3.508,10 | 2.846,70 |
 (2) Abweichend von § 66 betragen die Vorrückungszeiträume fünf Jahre (statt sieben Jahren) und zwei Jahre (statt vier Jahren).
 
 ## § 145
