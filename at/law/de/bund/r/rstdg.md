@@ -2406,13 +2406,6 @@ Ein festes Gehalt gebührt der Leiterin oder dem Leiter der Generalprokuratur im
 - a) bis zu einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 7 388,3 €
 - b) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 7 916,0 €.
 
-## § 191
-<!-- {"label":"§ 191","id":"NOR40093762","since":"2008-01-01"} -->
-
-**Ergänzungszulage**
-§ 191. (1) Dem Leiter der Staatsanwaltschaft gebührt eine ruhegenussfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe St 2.
-(2) Dem Leiter der Oberstaatsanwaltschaft gebührt eine ruhegenussfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe St 3.
-
 ## § 192
 <!-- {"label":"§ 192","id":"NOR40161102","since":"2014-03-01","amended_by":"BGBl. I Nr. 8/2014"} -->
 
