@@ -270,7 +270,7 @@ während der Nacht mindestens drei Stunden arbeiten.
 § 12d. Der Arbeitgeber hat sicherzustellen, dass Nachtarbeitnehmer über wichtige Betriebsgeschehnisse, die die Interessen der Nachtarbeitnehmer berühren, informiert werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40114801","since":"2010-01-01","amended_by":"BGBl. I Nr. 149/2009"} -->
+<!-- {"label":"§ 13","id":"NOR40166322","since":"2015-03-02","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **ABSCHNITT 4**
 **Sonderbestimmungen für Lenker von Kraftfahrzeugen**
@@ -284,8 +284,8 @@ während der Nacht mindestens drei Stunden arbeiten.
   - b) zur Personenbeförderung dient und nach seiner Bauart und Ausstattung geeignet und dazu bestimmt ist, mehr als neun Personen einschließlich des Fahrers zu befördern,
 und das weder unter eine Ausnahme des Artikels 3 der Verordnung (EG) Nr. 561/2006 fällt noch aufgrund einer Verordnung gemäß § 15e Abs. 1 zur Gänze von der Anwendung der Verordnungen (EWG) Nr. 3821/85 und (EG) Nr. 561/2006 freigestellt ist;
 - 3. ein sonstiges Fahrzeug jedes Kraftfahrzeug, das nicht unter die Z 2 fällt;
-- 4. ein analoges Kontrollgerät ein Kontrollgerät im Sinne des Anhangs I der Verordnung (EWG) Nr. 3821/85;
-- 5. ein digitales Kontrollgerät ein Kontrollgerät im Sinne des Anhangs I B der Verordnung (EWG) Nr. 3821/85;
+- 4. ein analoges Kontrollgerät ein analoger Fahrtenschreiber im Sinne von Art. 2 Abs. 2 lit. g der Verordnung (EU) Nr. 165/2014;
+- 5. ein digitales Kontrollgerät ein digitaler Fahrtenschreiber im Sinne von Art. 2 Abs. 2 lit. h der Verordnung (EU) Nr. 165/2014;
 - 6. ein regionaler Kraftfahrlinienverkehr ein Kraftfahrlinienverkehr mit einer Linienstrecke von nicht mehr als 50 km.
 (2) Soweit in diesem Bundesgesetz auf die Verordnung (EG) Nr. 561/2006 verwiesen wird, ist dies ein Verweis auf die Verordnung (EG) Nr. 561/2006 über die Harmonisierung bestimmter Sozialvorschriften im Straßenverkehr, ABl. Nr. L 102 vom 11.04.2006 S. 1, in der jeweils geltenden Fassung.
 (3) Soweit in diesem Bundesgesetz auf die Verordnung (EWG) Nr. 3821/85 verwiesen wird, ist dies ein Verweis auf die Verordnung (EWG) Nr. 3821/85 über das Kontrollgerät im Straßenverkehr, ABl. Nr. L 370 vom 31.12.1985 S. 8, in der jeweils geltenden Fassung.
@@ -975,7 +975,7 @@ S. 415/1944.
 § 32b. Kollektivverträge, die sich auf die Regelungen einzelner Arbeitsbedingungen beschränken und deren Wirkungsbereich sich fachlich auf die überwiegende Anzahl der Wirtschaftszweige und räumlich auf das ganze Bundesgebiet erstreckt, gelten nicht als Kollektivverträge im Sinne des § 5 Abs. 2 und 3, § 13b Abs. 2 und 3, § 13c Abs. 3, § 14 Abs. 4, § 14a Abs. 1 und 2, § 15a Abs. 5, § 16 Abs. 3 und 4 sowie § 18 Abs. 5.
 
 ## § 32c
-<!-- {"label":"§ 32c","id":"NOR40114810","since":"2010-01-01","amended_by":"BGBl. I Nr. 149/2009"} -->
+<!-- {"label":"§ 32c","id":"NOR40166354","since":"2015-03-02","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **Übergangsbestimmungen**
 § 32c. (1) Auf Lenker von Kraftfahrzeugen, die auf Grund der Ausnahmebestimmung des Art. II Abs. 1 der 15. Kraftfahrgesetz-Novelle, BGBl. Nr. 456/1993, noch nicht mit einem Kontrollgerät im Sinne der Verordnung (EWG) Nr. 3821/85 ausgerüstet sind, ist § 28 Abs. 1b Z 2 bis zum 31. Dezember 1994 nicht anzuwenden.
@@ -990,6 +990,8 @@ S. 415/1944.
 - 2. Ruhepausen gemäß § 13c oder Ruhezeitverlängerungen gemäß § 14 Abs. 3 nicht gewähren.
 (6) Als kollektivvertragliche Regelungen im Sinne des § 18j gelten auch solche, die vor dem Inkrafttreten dieser Bestimmung abgeschlossen wurden, soweit sie den Vorgaben des § 18j entsprechen.
 (7) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem der Kundmachung der jeweiligen Verordnungsermächtigung folgenden Tag an erlassen werden. Sie dürfen jedoch frühestens mit dem Inkrafttreten der jeweiligen Verordnungsermächtigung in Kraft treten.
+(Anm.: Abs. 8 wurde nicht vergeben)
+(9) Die in § 28 Abs. 5 Z 8 genannten Verstöße gegen Art. 15 Abs. 1 Unterabs. 1, sowie Abs. 2, 3, 5 und 5a der Verordnung (EWG) Nr. 3821/85 gelten ab dem 2. März 2015 als Verstöße gegen die entsprechenden Bestimmungen im Art. 34 der Verordnung (EU) Nr. 165/2014.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40166522","since":"2014-12-17","amended_by":"BGBl. I Nr. 94/2014"} -->
