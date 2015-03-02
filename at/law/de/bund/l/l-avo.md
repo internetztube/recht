@@ -23,7 +23,7 @@ language_status: "official"
 (2) Für die in Abschnitt 2 dieser Verordnung genannten Lenkerinnen und Lenker kommen die Vorschriften für sonstige Fahrzeuge gemäß Abschnitt 4 des Arbeitszeitgesetzes zur Anwendung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40114930","since":"2010-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40165522","since":"2015-03-02","amended_by":"BGBl. II Nr. 280/2014"} -->
 
 **ABSCHNITT 2**
 **Generelle Ausnahmen**
@@ -35,15 +35,13 @@ language_status: "official"
 - 4. Spezialfahrzeuge, die Ausrüstungen des Zirkus- oder Schaustellergewerbes transportieren;
 - 5. speziell ausgerüstete Projektfahrzeuge für mobile Projekte, die hauptsächlich im Stand zu Lehrzwecken dienen;
 - 6. Fahrzeuge, die ausschließlich auf Straßen in Güterverteilzentren wie Häfen, Umschlaganlagen des Kombinierten Verkehrs und Eisenbahnterminals benutzt werden;
-- 7. Fahrzeuge, die innerhalb eines Umkreises von bis zu 50 km für die Beförderung lebender Tiere von den landwirtschaftlichen Betrieben zu den lokalen Märkten und umgekehrt oder von den Märkten zu den lokalen Schlachthäusern verwendet werden.
+- 7. Fahrzeuge, die innerhalb eines Umkreises von bis zu 100 km für die Beförderung lebender Tiere von den landwirtschaftlichen Betrieben zu den lokalen Märkten und umgekehrt oder von den Märkten zu den lokalen Schlachthäusern verwendet werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40114931","since":"2010-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40165523","since":"2015-03-02","amended_by":"BGBl. II Nr. 280/2014"} -->
 
 **Eingeschränkte Freistellung**
-§ 3. Die Lenkerinnen und Lenker folgender Fahrzeuge werden von der Anwendung der Verordnung (EWG) Nr. 3821/85 gemäß Artikel 3 Abs. 2 sowie von der Anwendung der Verordnung (EG) Nr. 561/2006 gemäß Artikel 13 Abs. 1 zur Gänze freigestellt, wenn das Lenken des Fahrzeuges für die Lenkerin oder den Lenker nicht die Haupttätigkeit darstellt:
-- 1. Fahrzeuge oder Fahrzeugkombinationen mit einer zulässigen Höchstmasse von nicht mehr als 7,5 t, die in einem Umkreis von 50 km vom Standort des Unternehmens zur Beförderung von Material, Ausrüstungen oder Maschinen benutzt werden, die der Lenker oder die Lenkerin zur Ausübung seines Berufes benötigt;
-- 2. Fahrzeuge, die von den zuständigen Stellen für Kanalisation, Hochwasserschutz, Wasser-, Gas- und Elektrizitätsversorgung, den Telegramm- und Telefonanbietern, Radio- und Fernsehsendern sowie zur Erfassung von Radio- bzw. Fernsehsendern oder geräten eingesetzt werden.
+§ 3. Von der Anwendung der Verordnung (EWG) Nr. 3821/85 gemäß Artikel 3 Abs. 2 sowie von der Anwendung der Verordnung (EG) Nr. 561/2006 gemäß Artikel 13 Abs. 1 zur Gänze freigestellt werden die Lenkerinnen und Lenker von Fahrzeugen, die in Verbindung mit Kanalisation, Hochwasserschutz, Wasser-, Gas- und Elektrizitätsversorgung, den Telegramm- und Telefonanbietern, Radio- und Fernsehsendern sowie zur Erfassung von Radio- bzw. Fernsehsendern oder geräten eingesetzt werden, wenn das Lenken des Fahrzeuges für die Lenkerin oder den Lenker nicht die Haupttätigkeit darstellt.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40114932","since":"2010-01-01"} -->
