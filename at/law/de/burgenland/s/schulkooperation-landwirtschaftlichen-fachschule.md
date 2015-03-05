@@ -13,12 +13,12 @@ language_status: "official"
 # Schulkooperation Landwirtschaftlichen Fachschule Eisenstadt mit der HAK Neusiedl an See und HAK Eisenstadt
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG12007238","since":"1999-03-27"} -->
+<!-- {"label":"§ 1","id":"LBG40016958","since":"2015-03-05","amended_by":"LGBl. Nr. 10/2015"} -->
 
 **§ 1**
 **Art und Ziel des Schulversuches**
-(1) Zur Erprobung besonderer pädagogischer und schulorganisatorischer Maßnahmen wird der Schulversuch einer Schulkooperation der Landwirtschaftlichen Fachschule Eisenstadt mit der Handelsakademie Neusiedl am See mit den Fachrichtungen Landwirtschaft mit Wein-, Obst- und Gemüsebau sowie Weinbau und Kellerwirtschaft in der Organisationsform einer ganzjährigen eintägigen (je Woche) berufsschulersetzenden Fachschule und einer Schulstufe in vier Jahren angeordnet.
-(2) Ziel des Schulversuches ist es, Schülern der landwirtschaftlichen Fachschule eine schulische Ausbildung in der Handelsakademie bzw. Schülern der Handelsakademie eine schulische Ausbildung in den angeführten Fachrichtungen an der landwirtschaftlichen Fachschule zu ermöglichen.
+(1) Zur Erprobung besonderer pädagogischer und schulorganisatorischer Maßnahmen wird der Schulversuch einer Schulkooperation der Landwirtschaftlichen Fachschule Eisenstadt mit der Handelsakademie Neusiedl am See und der Handelsakademie Eisenstadt mit den Fachrichtungen Landwirtschaft mit Wein-, Obst- und Gemüsebau sowie Weinbau und Kellerwirtschaft in der Organisationsform einer ganzjährigen eintägigen (je Woche) berufsschulersetzenden Fachschule und einer Schulstufe in vier Jahren angeordnet.
+(2) Ziel dieses Schulversuches ist es, Schülerinnen und Schülern der Landwirtschaftlichen Fachschule Eisenstadt eine schulische Ausbildung in der Handelsakademie Neusiedl am See und in der Handelsakademie Eisenstadt oder Schülerinnen und Schülern der Handelsakademie Neusiedl am See und der Handelsakademie Eisenstadt eine schulische Ausbildung in den angeführten Fachrichtungen an der Landwirtschaftlichen Fachschule Eisenstadt zu ermöglichen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG12007239","since":"1999-03-27"} -->
@@ -28,12 +28,12 @@ language_status: "official"
 Die Landwirtschaftliche Fachschule Eisenstadt trägt hinsichtlich dieses Schulversuches die Bezeichnung “Einstufige landwirtschaftliche Fachschule, Bezeichnung der Fachrichtung entsprechend § 1 Abs. 1”.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG12007240","since":"1999-03-27"} -->
+<!-- {"label":"§ 3","id":"LBG40016959","since":"2015-03-05","amended_by":"LGBl. Nr. 10/2015"} -->
 
 **§ 3**
 **Aufnahmevoraussetzungen**
-(1) Voraussetzung für die Aufnahme in die als Schulversuch geführte Fachschule (§ 1 Abs. 1) ist, daß der betreffende Schüler ordentlicher Schüler der Handelsakademie Neusiedl am See ist.
-(2) Muß ein Schüler eine Schulstufe in der Handelsakademie wiederholen, so darf er das folgende Schuljahr des Schulversuches nicht besuchen.
+(1) Voraussetzung für die Aufnahme in die als Schulversuch geführte Fachschule (§ 1 Abs. 1) ist, dass die betreffende Schülerin oder der betreffende Schüler ordentliche Schülerin oder ordentlicher Schüler der Handelsakademie Neusiedl am See oder der Handelsakademie Eisenstadt ist.
+(2) Muss eine Schülerin oder ein Schüler eine Schulstufe in der Handelsakademie wiederholen, so darf sie oder er das folgende Schuljahr des Schulversuches nicht besuchen.
 (3) Voraussetzung für den Besuch des Schulversuches während der weiteren Schuljahre sind der weitere Besuch der Handelsakademie sowie positive Beurteilungen in der Schulnachricht gemäß § 6 Abs. 2.
 (4) Ein Rechtsanspruch auf Aufnahme in den Schulversuch besteht nicht.
 
@@ -52,14 +52,21 @@ Der Unterricht hat nach der jeweiligen Stundentafel laut Anlage 1 und 2 zu erfol
 Für den Schulversuch gelten die Bildungs- und Lehraufgaben der einzelnen Unterrichtsgegenstände und die didaktischen Grundsätze des Lehrplanes der entsprechenden Fachrichtung der schulpflichtersetzenden Fachschule.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG12007243","since":"1999-03-27"} -->
+<!-- {"label":"§ 6","id":"LBG40016960","since":"2015-03-05","amended_by":"LGBl. Nr. 10/2015"} -->
 
 **§ 6**
 **Durchführung des Schulversuches**
-(1) Der Schulversuch darf nur begonnen und geführt werden, wenn die Schülerzahl mindestens zwölf beträgt.
-(2) Nach jedem der ersten drei Ausbildungsjahre hat der Schüler Anspruch auf eine Leistungsbeurteilung in Form einer Schulnachricht gemäß § 38 Abs. 2 des Burgenländischen Landwirtschaftlichen Schulgesetzes. Nach erfolgreichem Abschluß der Ausbildung im Rahmen des Schulversuches hat der Schüler Anspruch auf ein Abschlußzeugnis gemäß § 41 des Burgenländischen Landwirtschaftlichen Schulgesetzes.
-(3) Das Unterrichtsjahr der Fachschule beginnt und endet jeweils gleichzeitig mit dem Unterrichtsjahr der Handelsakademie Neusiedl am See.
-(4) Die lnternatspflicht (§ 21 Abs. 1 lit. d und § 21 Abs. 4 des Burgenländischen Landwirtschaftlichen Schulgesetzes) besteht nicht, doch dürfen Schüler, die am Schulversuch teilnehmen, in Internaten der Landwirtschaftlichen Fachschulen Eisenstadt und Neusiedl am See aufgenommen werden, wenn in den Schülerheimen freie Plätze vorhanden sind.
+(1) Der Schulversuch darf nur begonnen und geführt werden, wenn die Zahl der Schülerinnen und Schüler mindestens zwölf beträgt.
+(2) Nach jedem der ersten drei Ausbildungsjahre hat die Schülerin oder der Schüler Anspruch auf eine Leistungsbeurteilung in Form einer Schulnachricht gemäß § 38 Abs. 2 des Burgenländischen Landwirtschaftlichen Schulgesetzes, LGBl. Nr. 30/1985, in der Fassung des Gesetzes LGBl. Nr. 79/2013. Nach erfolgreichem Abschluss der Ausbildung im Rahmen des Schulversuches hat die Schülerin oder der Schüler Anspruch auf ein Abschlusszeugnis gemäß § 41 des Burgenländischen Landwirtschaftlichen Schulgesetzes.
+(3) Das Unterrichtsjahr der Fachschule beginnt und endet jeweils gleichzeitig mit dem Unterrichtsjahr der Handelsakademie.
+(4) Die Internatspflicht gemäß § 21 Abs. 1 lit. d und Abs. 4 des Burgenländischen Landwirtschaftlichen Schulgesetzes besteht nicht.
+
+## § 7
+<!-- {"label":"§ 7","id":"LBG40016961","since":"2015-03-05","amended_by":"LGBl. Nr. 10/2015"} -->
+
+**§ 7**
+**Inkrafttreten**
+Der Titel der Verordnung, § 1 Abs. 1 und 2, § 3 Abs. 1 und 2 und § 6 Abs. 1, 2, 3 und 4 in der Fassung der Verordnung LGBl. Nr. 10/2015 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG12007244","since":"1999-03-27"} -->
