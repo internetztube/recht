@@ -443,7 +443,7 @@ Die amtliche Identifikationsnummer ist gemäß den Anweisungen in Z 1 anzubringe
 (3) Die oben genannten Kennzeichen sind in gut lesbaren und dauerhaften lateinischen Schriftzeichen anzubringen. Die Höhe der Schriftzeichen muss beim Namen mindestens 20 cm, bei den anderen Kennzeichen mindestens 15 cm betragen. Die Breite und die Strichstärke der Schriftzeichen müssen der Höhe entsprechen. Die Schriftzeichen müssen in heller Farbe auf dunklem Grund oder in dunkler Farbe auf hellem Grund angebracht sein.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40149527","since":"2013-04-16"} -->
+<!-- {"label":"§ 34","id":"NOR40169502","since":"2015-03-10","amended_by":"BGBl. II Nr. 46/2015"} -->
 
 **Kennzeichen der Kleinfahrzeuge**
 § 34. (1) An Kleinfahrzeugen müssen die amtlichen Kennzeichen angebracht sein; sind diese nicht vorgeschrieben, müssen angebracht sein:
@@ -452,6 +452,8 @@ Die amtliche Identifikationsnummer ist gemäß den Anweisungen in Z 1 anzubringe
 (2) Das amtliche Kennzeichen oder das Kennzeichen gemäß Abs. 1 Z 1 muss an der Außenseite des Kleinfahrzeugs in mindestens 10 cm hohen, gut lesbaren und dauerhaften lateinischen Schriftzeichen angebracht sein. Für Fahrzeuge mit österreichischer Zulassung gelten die diesbezüglichen Bestimmungen der Schiffstechnikverordnung.
 (3) Der Name und die Anschrift des Eigentümers bzw. der Eigentümerin gemäß Abs. 1 Z 2 sind an gut sichtbarer Stelle an der Innen- oder Außenseite des Kleinfahrzeugs anzubringen.
 (4) An Beibooten eines Fahrzeugs genügen jedoch an der Innen- oder Außenseite der Name des Fahrzeugs, zu dem sie gehören, und gegebenenfalls sonstige Angaben, die die Feststellung des Eigentümers bzw. der Eigentümerin gestatten.
+(5) Rafts müssen, soweit dies in einer Verordnung des örtlich zuständigen Landeshauptmannes gemäß § 17 Abs. 2 des Schifffahrtsgesetzes bestimmt ist, zum Zweck der Identifizierbarkeit anstatt der amtlichen Kennzeichen mit einer schifffahrtspolizeilichen Kennzeichnung versehen sein, die vom Landeshauptmann zugewiesen wird.
+(6) Die schifffahrtspolizeiliche Kennzeichnung gemäß Abs. 5 besteht aus dem Buchstaben „R“, gefolgt von einem Bindestrich, dem bzw. den Buchstaben gemäß § 12 Abs. 2 der Schiffstechnikverordnung, einem Bindestrich und einer fünfstelligen Zahl. Die Anbringung der schifffahrtspolizeilichen Kennzeichnung muss den Bestimmungen des Abs. 2 entsprechen.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40149528","since":"2013-04-16"} -->
@@ -1196,11 +1198,12 @@ Dies gilt nicht für das Baden und Schwimmen an öffentlichen Badeplätzen mit g
 (3) Personen, die baden, schwimmen oder sporttauchen, ist es verboten, sich an Fahrzeuge in Fahrt oder an stillliegende Fahrzeuge bzw. deren Festmacheeinrichtungen anzuhängen, sie zu erklettern oder zu betreten, sich ihnen mit Sportgeräten zu nähern oder unter ihnen zu tauchen.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40149594","since":"2013-04-16"} -->
+<!-- {"label":"§ 101","id":"NOR40169503","since":"2015-03-10","amended_by":"BGBl. II Nr. 46/2015"} -->
 
 **Rafting**
 § 101. (1) Das Fahren mit aufblasbaren Ruderfahrzeugen (Rafts) auf Flüssen mit hoher Strömungsgeschwindigkeit (Wildwasser) ist nur bei Tag und klarer Sicht gestattet.
 (2) Alle Personen an Bord eines Rafts müssen während der Fahrt einen Nasstauchanzug, Schuhe, eine Schwimmweste und einen Helm tragen.
+(3) Für Rafts gelten die Voraussetzungen des § 10 Abs. 1 als erfüllt, wenn sie den Bestimmungen des § 15 Abs. 2 lit. d der Schiffstechnikverordnung genügen.
 
 ## § 102
 <!-- {"label":"§ 102","id":"NOR40149595","since":"2013-04-16"} -->
@@ -1421,18 +1424,25 @@ Als Übergangsmaßnahme kann der Schiffskörper bis zur vollständigen Entfernun
 (4) Sportfahrzeuge dürfen den Hafen nur zum Anlaufen oder Verlassen ihres Liegeplatzes befahren.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40149618","since":"2013-04-16"} -->
+<!-- {"label":"§ 125","id":"NOR40169504","since":"2015-03-10","amended_by":"BGBl. II Nr. 46/2015"} -->
 
 **4. Teil**
 **Übergangs- und Schlussbestimmungen**
 **Übergangsbestimmungen**
-§ 125. Abweichend von § 52 dürfen Netze und Ausleger von stillliegenden Fahrzeugen sowie andere Fischereigeräte noch bis zum 31. Dezember 2013 mit weißen Bojen oder ähnlichen Auftriebskörpern bezeichnet werden.
+§ 125. (1) Abweichend von § 52 dürfen Netze und Ausleger von stillliegenden Fahrzeugen sowie andere Fischereigeräte noch bis zum 31. Dezember 2013 mit weißen Bojen oder ähnlichen Auftriebskörpern bezeichnet werden.
+(2) Ein aufgrund einer Zulassung gemäß § 101 Abs. 5 des Schifffahrtsgesetzes in der Fassung vor Inkrafttreten der Änderung mit BGBl. I Nr. 180/2013 zugewiesenes amtliches Kennzeichen gilt bis zum Ablauf der Gültigkeit dieser Zulassung als schifffahrtspolizeiliche Kennzeichnung gemäß § 34 Abs. 5 und 6.
 
 ## § 126
 <!-- {"label":"§ 126","id":"NOR40149619","since":"2013-04-16"} -->
 
 **Außerkrafttreten bisheriger Rechtsvorschriften**
 § 126. Mit Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für öffentliche Wirtschaft und Verkehr über eine Schiffahrts-Verkehrsordnung für Seen und Flüsse (Seen- und Fluß-Verkehrsordnung), BGBl. Nr. 42/1990, zuletzt geändert durch BGBl. II Nr. 81/2012, außer Kraft.
+
+## § 127
+<!-- {"label":"§ 127","id":"NOR40169505","since":"2015-03-10","amended_by":"BGBl. II Nr. 46/2015"} -->
+
+**Inkrafttreten**
+§ 127. § 34 Abs. 5 und 6, § 101 Abs. 3 und § 125 Abs. 2 treten mit dem auf die Kundmachung der Verordnung BGBl. II Nr. 46/2015 folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40149620","since":"2013-04-16"} -->
