@@ -31,7 +31,7 @@ language_status: "official"
 Führerscheine dürfen nur von einem von der Bundesministerin für Verkehr, Innovation und Technologie bestimmten Dienstleister hergestellt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40156571","since":"2013-10-03","amended_by":"BGBl. II Nr. 290/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40169657","since":"2015-03-13","amended_by":"BGBl. II Nr. 54/2015"} -->
 
 **Eintragungen in den Führerschein**
 § 2. (1) Der Führerschein enthält:
@@ -52,7 +52,7 @@ Führerscheine dürfen nur von einem von der Bundesministerin für Verkehr, Inno
   - c) das Datum, an dem die jeweilige Lenkberechtigungsklasse ungültig wird, bei unbefristeter Gültigkeit einen Querstrich,
   - d) gegebenenfalls Zusatzangaben oder Einschränkungen mittels der in Abs. 3 genannten Zahlencodes; Zahlencodes, die für alle Klassen gelten, können auch unter der für Klasse F bestimmten Reihe gedruckt werden.
   - e) ein Feld, in das bei der Verlegung des ordentlichen Wohnsitzes in einen anderen Mitgliedstaat der Aufnahmemitgliedstaat Angaben aufnehmen kann, die für die Verwaltung des Führerscheines erforderlich sind;
-- 3. auf Seite 1 die Aufschrift „Modell der Europäischen Gemeinschaften“ und die Aufschrift „Führerschein“ in allen Sprachen der Europäischen Gemeinschaft in rosafarbenem Druck als Hintergrund des Führerscheines. Im Übrigen muss ausreichend Raum für die eventuelle Einführung eines Microprozessors frei bleiben.
+- 3. auf Seite 1 die Aufschrift „Modell der Europäischen Union“ und die Aufschrift „Führerschein“ in allen Sprachen der Europäischen Union in rosafarbenem Druck. Im Übrigen muss ausreichend Raum für die eventuelle Einführung eines Microprozessors frei bleiben.
 (2) Die Behörde hat für die in § 13 Abs. 5 FSG genannten Eintragungen Zahlencodes gemäß den Abs. 3 und 4 zu verwenden. Soweit die Codes ergänzende Angaben vorsehen, sind diese in Klammern neben den Codes auf Grund des Einzelfalles einzutragen.
 (3) Für Eintragungen in den Führerschein stehen folgende durch Gemeinschaftsrecht harmonisierte Zahlencodes und Untercodes zur Verfügung:
 LENKER (medizinische Gründe)
@@ -183,12 +183,12 @@ VERWALTUNGSANGELEGENHEITEN
 - 74. bis 77. (Anm.: aufgehoben durch BGBl. II Nr. 472/2012)
 - 78. Nur Fahrzeuge ohne Kupplungspedal (oder Schalthebel bei Fahrzeugen der Klasse A oder A1)
 - 79. (…) Nur Fahrzeuge, die im Rahmen der Anwendung des Artikels 13 der Richtlinie 2006/126/EG den in Klammern angegebenen Spezifikationen entsprechen
-    - 79.01 Beschränkung auf zweirädrige Kraftfahrzeuge mit und ohne Beiwagen
-    - 79.02 Beschränkung auf dreirädrige Kraftfahrzeuge oder vierrädrige Leichtkraftfahrzeuge der Klasse AM
-    - 79.03 Beschränkung auf dreirädrige Kraftfahrzeuge
-    - 79.04 Beschränkung auf dreirädrige Kraftfahrzeuge mit einem Anhänger mit einer höchstzulässigen Gesamtmasse von 750 kg
-    - 79.05 Krafträder der Klasse A1 mit einem Leistungsgewicht von mehr als 0,1 kW/kg
-    - 79.06 Fahrzeuge der Klasse BE, bei denen die höchstzulässige Gesamtmasse des Anhängers 3500 kg übersteigt
+  - 79.01 Beschränkung auf zweirädrige Kraftfahrzeuge mit und ohne Beiwagen
+  - 79.02 Beschränkung auf dreirädrige Kraftfahrzeuge oder vierrädrige Leichtkraftfahrzeuge der Klasse AM
+  - 79.03 Beschränkung auf dreirädrige Kraftfahrzeuge
+  - 79.04 Beschränkung auf dreirädrige Kraftfahrzeuge mit einem Anhänger mit einer höchstzulässigen Gesamtmasse von 750 kg
+  - 79.05 Krafträder der Klasse A1 mit einem Leistungsgewicht von mehr als 0,1 kW/kg
+  - 79.06 Fahrzeuge der Klasse BE, bei denen die höchstzulässige Gesamtmasse des Anhängers 3500 kg übersteigt
 - 80. Beschränkung auf Besitzer eines Führerscheines, der zum Lenken von dreirädrigen Kraftfahrzeugen der Klasse A berechtigt ist und das 24 Lebensjahr nicht vollendet hat
 - 81. Beschränkung auf Besitzer eines Führerscheines, der zum Lenken von zweirädrigen Kraftfahrzeugen der Klasse A berechtigt ist und das 21. Lebensjahr nicht vollendet hat
 - 90. Codes zur Verwendung in Kombination mit Codes zur Definition von Anpassungen des Fahrzeuges
@@ -204,17 +204,17 @@ VERWALTUNGSANGELEGENHEITEN
 - 97. Berechtigt nicht zum Lenken eines Fahrzeuges der Klasse C1, das in den Geltungsbereich der Verordnung (EWG) Nr. 3821/85 des Rates vom 20. Dezember 1985 über das Kontrollgerät im Straßenverkehr fällt
 Bei den Codes 01, 05 und 44 sind Untercodes jedenfalls zu verwenden.
 (4) Folgende Zahlencodes mit ausschließlicher Geltung für Österreich sind zu verwenden:
-  - 104 Lenkberechtigung ist auf Grund ärztlicher Kontrolluntersuchungen gemäß § 2 Abs. 3 letzter Satz der Führerscheingesetz-Gesundheitsverordnung (FSG-GV) zu verlängern
-  - 110 Verlängerung der Probezeit
-    - 110.01 Erste Verlängerung der Probezeit bis (TT.MM.JJJJ)
-    - 110.02 Zweite Verlängerung der Probezeit bis (TT.MM.JJJJ)
-    - 110.03 Dritte Verlängerung der Probezeit bis (TT.MM.JJJJ)
-  - 111 Berechtigung zum Lenken von Krafträdern gemäß § 2 Abs. 1 Z 5 lit. c FSG
-  - 112 Berufskraftfahrer gemäß § 15 Abs. 1 Z 2 Betriebsordnung für den nichtlinienmäßigen Personenverkehr – BO 1994; BGBl. Nr. 951/1993 idF BGBl. Nr. 1028/1994.
-  - 113 Gewerbeprüfung Personenbeförderung gemäß § 15 Abs. 1 Z 2 BO 1994
-  - 114. Berechtigung zum Lenken von dreirädrigen Kraftfahrzeugen mit einer Lenkberechtigung für die Klasse B vor Vollendung des 21. Lebensjahres
-  - 115. Berechtigung zum Lenken von (allen) Motorrädern mit einer Motorleistung von nicht mehr als 25 kW und einem Verhältnis von Leistung/Leergewicht von nicht mehr als 0,16kW/kg mit einer Lenkberechtigung für die Klasse A2
-  - 116. Berechtigung zum Lenken von vierrädrigen Kraftfahrzeugen mit einer Eigenmasse von nicht mehr als 400 kg mit einer Lenkberechtigung für die Klasse A
+- 104 Lenkberechtigung ist auf Grund ärztlicher Kontrolluntersuchungen gemäß § 2 Abs. 3 letzter Satz der Führerscheingesetz-Gesundheitsverordnung (FSG-GV) zu verlängern
+- 110 Verlängerung der Probezeit
+  - 110.01 Erste Verlängerung der Probezeit bis (TT.MM.JJJJ)
+  - 110.02 Zweite Verlängerung der Probezeit bis (TT.MM.JJJJ)
+  - 110.03 Dritte Verlängerung der Probezeit bis (TT.MM.JJJJ)
+- 111 Berechtigung zum Lenken von Krafträdern gemäß § 2 Abs. 1 Z 5 lit. c FSG
+- 112 Berufskraftfahrer gemäß § 15 Abs. 1 Z 2 Betriebsordnung für den nichtlinienmäßigen Personenverkehr – BO 1994; BGBl. Nr. 951/1993 idF BGBl. Nr. 1028/1994.
+- 113 Gewerbeprüfung Personenbeförderung gemäß § 15 Abs. 1 Z 2 BO 1994
+- 114. Berechtigung zum Lenken von dreirädrigen Kraftfahrzeugen mit einer Lenkberechtigung für die Klasse B vor Vollendung des 21. Lebensjahres
+- 115. Berechtigung zum Lenken von (allen) Motorrädern mit einer Motorleistung von nicht mehr als 25 kW und einem Verhältnis von Leistung/Leergewicht von nicht mehr als 0,16kW/kg mit einer Lenkberechtigung für die Klasse A2
+- 116. Berechtigung zum Lenken von vierrädrigen Kraftfahrzeugen mit einer Eigenmasse von nicht mehr als 400 kg mit einer Lenkberechtigung für die Klasse A
 (5) Wird die Lenkberechtigung unter einer Auflage, Befristung oder Beschränkung erteilt, sind die Zahlencodes 01 bis 51 sowie 72 bis 79 zu verwenden.
 (6) Wird einer Person ein Führerschein ausgehändigt, in dem ein oder mehrere der in Abs. 3 oder 4 genannten Zahlencodes vermerkt sind, so ist ihr deren Bedeutung in einem Merkblatt zur Kenntnis zu bringen.
 
@@ -243,48 +243,49 @@ Bei den Codes 01, 05 und 44 sind Untercodes jedenfalls zu verwenden.
 § 5. Der Antrag auf Erteilung oder Ausdehnung einer Lenkberechtigung ist mit einem Formblatt, das die in der Anlage 2 dargestellten Textblöcke enthält, einzubringen, der Antrag auf Umschreibung oder Verlängerung einer Lenkberechtigung, der Antrag auf Ausstellung eines neuen Führerscheines gemäß § 15 FSG oder der Antrag auf Eintragung des Zahlencodes 111 ist mit einem Formblatt, das die in der Anlage 3 dargestellten Textblöcke enthält, einzubringen. Der Antragsteller hat die von ihm auszufüllenden Rubriken dieses Formblattes vollständig und wahrheitsgetreu auszufüllen. Bei der Erteilung oder Ausdehnung einer Lenkberechtigung ist eine Anfrage an den Zentralnachweis für Lenkberechtigungen (§ 78 Abs. 2 KFG 1967) gemäß § 41 Abs. 4 letzter Satz FSG nicht mehr zu stellen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40146657","since":"2013-01-19","amended_by":"BGBl. II Nr. 472/2012"} -->
+<!-- {"label":"§ 6","id":"NOR40169658","since":"2015-03-13","amended_by":"BGBl. II Nr. 54/2015"} -->
 
 **Nachweis über die Unterweisung in lebensrettenden Sofortmaßnahmen**
 § 6. (1) Die Unterweisung in lebensrettenden Sofortmaßnahmen hat den Bewerbern um eine Lenkberechtigung für alle Klassen mit Ausnahme der Klassen AM und D(DE) durch theoretische Unterweisung und praktische Übungen in der Dauer von mindestens sechs Stunden die Grundzüge der Erstversorgung von Unfallverletzten im Straßenverkehr zu vermitteln. Sie hat folgende Sachgebiete zu umfassen:
-  - 1. Bergung aus akuter Gefahr,
-  - 2. Lagerung,
-  - 3. Maßnahmen bei Atemstillstand,
-  - 4. Maßnahmen bei Herzstillstand,
-  - 5. Maßnahmen bei Blutungen,
-  - 6. Schockbekämpfung.
+- 1. Bergung aus akuter Gefahr,
+- 2. Lagerung,
+- 3. Maßnahmen bei Atemstillstand,
+- 4. Maßnahmen bei Herzstillstand,
+- 5. Maßnahmen bei Blutungen,
+- 6. Schockbekämpfung.
 (2) Der Nachweis über die Unterweisung in lebensrettenden Sofortmaßnahmen ist durch eine Bescheinigung einer Dienststelle, bei der die Unterweisung vorgenommen wurde, folgender Institutionen zu führen:
-  - 1. des Österreichischen Roten Kreuzes,
-  - 2. des Arbeiter-Samariter-Bundes Österreichs,
-  - 3. des Hospitaldienstes des souveränen Malteser Ritterordens,
-  - 4. einer Ärztekammer,
-  - 5. des Rettungs- oder Krankenbeförderungsdienstes einer Gebietskörperschaft,
-  - 6. der Johanniter-Unfall-Hilfe in Österreich,
-  - 7. des Grünen Kreuzes – österreichweiter eigenständiger Rettungs-, Krankentransport und Sanitätshilfsdienst,
-  - 8. sonstiger Einrichtungen, denen gemäß § 45 des Bundesgesetzes über die Ausbildung, Tätigkeiten und Beruf der Sanitäter – SanG, BGBl. I Nr. 30/2002, das Modul zur Ausbildung zum Rettungssanitäter bewilligt wurde.
+- 1. des Österreichischen Roten Kreuzes,
+- 2. des Arbeiter-Samariter-Bundes Österreichs,
+- 3. des Hospitaldienstes des souveränen Malteser Ritterordens,
+- 4. einer Ärztekammer,
+- 5. des Rettungs- oder Krankenbeförderungsdienstes einer Gebietskörperschaft,
+- 6. der Johanniter-Unfall-Hilfe in Österreich,
+- 7. des Grünen Kreuzes – österreichweiter eigenständiger Rettungs-, Krankentransport und Sanitätshilfsdienst,
+- 8. sonstiger Einrichtungen, denen gemäß § 45 des Bundesgesetzes über die Ausbildung, Tätigkeiten und Beruf der Sanitäter – SanG, BGBl. I Nr. 30/2002, das Modul zur Ausbildung zum Rettungssanitäter bewilligt wurde.
 (3) Die Bescheinigung gemäß Abs. 2 hat zu enthalten:
-  - 1. Vor- und Zuname sowie Geburtsdatum des Unterwiesenen,
-  - 2. Name, Anschrift und Unterschrift der Person, die die Unterweisung durchgeführt hat,
-  - 3. die Bestätigung einer der in Abs. 2 genannten Organisationen über die ordnungsgemäße Durchführung der Unterweisung und
-  - 4. das Datum der Ausstellung.
+- 1. Vor- und Zuname sowie Geburtsdatum des Unterwiesenen,
+- 2. Name, Anschrift und Unterschrift der Person, die die Unterweisung durchgeführt hat,
+- 3. die Bestätigung einer der in Abs. 2 genannten Organisationen über die ordnungsgemäße Durchführung der Unterweisung und
+- 4. das Datum der Ausstellung.
 (4) Bei mangelnder Mitarbeit des Bewerbers um eine Lenkberechtigung bei der Unterweisung in lebensrettenden Sofortmaßnahmen ist keine Bescheinigung auszustellen.
 (5) Die Unterweisung ist durch Ärzte vorzunehmen. Die in Abs. 2 genannten Organisationen haben, wenn bei ihnen Ärzte für eine Unterweisung nicht in ausreichendem Maße zur Verfügung stehen, wegen der Namhaftmachung von Ärzten mit der örtlich zuständigen Ärztekammer und der ärztlichen Kraftfahrvereinigung Österreichs das Einvernehmen zu pflegen. Stehen Ärzte nicht zur Verfügung, so kann die Unterweisung auch durch Personen, die den in Abs. 2 angeführten Organisationen angehören und nicht Ärzte sind, erfolgen, wenn sie hiezu besonders ausgebildet sind. Die besondere Ausbildung solcher Personen hat nach den Richtlinien dieser Organisationen zu erfolgen.
 (6) Die in Abs. 2 genannte Bescheinigung wird ersetzt durch
-  - 1. das Doktorat der gesamten Heilkunde,
-  - 2. eine Bescheinigung der in Abs. 2 genannen (Anm.: richtig: genannten) Organisationen über eine abgeschlossene Ausbildung in Erster Hilfe,
-  - 3. eine Bescheinigung eines Sozialversicherungsträgers über die Teilnahme an einem Kurs zur Ausbildung in Erster Hilfe,
-  - 4. eine Bescheinigung einer öffentlichen Dienststelle, die gemäß § 120 KFG 1967 zur Ausbildung von Kraftfahrern berechtigt ist, über die Teilnahme an einem Kurs in Erster Hilfe,
-  - 5.1. ein Diplom in einem gehobenen Dienst für Gesundheits- und Krankenpflege oder ein Zeugnis über die Abschlußprüfung in der Pflegehilfe,
-  - 5.2. ein Diplom in einem gehobenen medizinisch-technischen Dienst oder einem medizinisch-technischen Fachdienst oder ein Zeugnis in einem Sanitätshilfsdienst oder eine Bescheinigung über die Unterweisung in Erster Hilfe im Rahmen der Ausbildung in diesen Berufen,
-  - 6. den Nachweis der abgeschlossenen Sanitätsgrundausbildung beim Bundesheer,
-  - 7. eine Bescheinigung des österreichischen Zivilschutzverbandes über die Teilnahme an einem Lehrgang für Selbstschutz-Grundunterweisung,
-  - 8. den Nachweis über die Absolvierung der Vorlesung „Erste Hilfe” des 1. Studienabschnittes der Studienrichtung Medizin,
-  - 9. den Nachweis über die Absolvierung des Lehrganges „Erste Hilfe im Feuerwehrdienst” eines Landesfeuerwehrverbandes,
-  - 10. den Nachweis über die Absolvierung der Vorlesung „Erste Hilfe” der Studienrichtung Pharmazie,
-  - 11. den Nachweis über die Absolvierung des Lehrganges „Erste Hilfe” an den Bundesanstalten für Leibeserziehung,
-  - 12. eine Bescheinigung über die Absolvierung des nach den Richtlinien des Österreichischen Roten Kreuzes geführten Kurses für Erste Hilfe des Österreichischen Bundesheeres,
-  - 13. eine Bescheinigung der Johanniter-Unfall-Hilfe in Österreich über die Teilnahme an einem Kurs in Erster Hilfe oder
-  - 14. eine Bescheinigung über die Teilnahme an einem Grundlehrgang für Zivildienstleistende.
+- 1. das Doktorat der gesamten Heilkunde,
+- 2. eine Bescheinigung der in Abs. 2 genannen (Anm.: richtig: genannten) Organisationen über eine abgeschlossene Ausbildung in Erster Hilfe,
+- 3. eine Bescheinigung eines Sozialversicherungsträgers über die Teilnahme an einem Kurs zur Ausbildung in Erster Hilfe,
+- 4. eine Bescheinigung einer öffentlichen Dienststelle, die gemäß § 120 KFG 1967 zur Ausbildung von Kraftfahrern berechtigt ist, über die Teilnahme an einem Kurs in Erster Hilfe,
+- 5.1. ein Diplom in einem gehobenen Dienst für Gesundheits- und Krankenpflege oder ein Zeugnis über die Abschlußprüfung in der Pflegehilfe,
+- 5.2. ein Diplom in einem gehobenen medizinisch-technischen Dienst oder einem medizinisch-technischen Fachdienst oder ein Zeugnis in einem Sanitätshilfsdienst oder eine Bescheinigung über die Unterweisung in Erster Hilfe im Rahmen der Ausbildung in diesen Berufen,
+- 6. den Nachweis der abgeschlossenen Sanitätsgrundausbildung beim Bundesheer,
+- 7. eine Bescheinigung des österreichischen Zivilschutzverbandes über die Teilnahme an einem Lehrgang für Selbstschutz-Grundunterweisung,
+- 8. den Nachweis über die Absolvierung der Vorlesung „Erste Hilfe“„ des 1. Studienabschnittes der Studienrichtung Medizin,
+- 9. den Nachweis über die Absolvierung des Lehrganges „Erste Hilfe im Feuerwehrdienst“ eines Landesfeuerwehrverbandes,
+- 10. den Nachweis über die Absolvierung der Vorlesung „Erste Hilfe“ der Studienrichtung Pharmazie,
+- 11. den Nachweis über die Absolvierung des Lehrganges „Erste Hilfe“ an den Bundesanstalten für Leibeserziehung,
+- 12. eine Bescheinigung über die Absolvierung des nach den Richtlinien des Österreichischen Roten Kreuzes geführten Kurses für Erste Hilfe des Österreichischen Bundesheeres,
+- 13. eine Bescheinigung der Johanniter-Unfall-Hilfe in Österreich über die Teilnahme an einem Kurs in Erster Hilfe,
+- 14. eine Bescheinigung über die Teilnahme an einem Grundlehrgang für Zivildienstleistende oder
+- 15. eine Bescheinigung über die Absolvierung der „Erste Hilfe Ausbildung“ gemäß den „Erste Hilfe Ausbildungsrichtlinien“ der Österreichischen Wasserrettung.
 
 ## § 6a
 <!-- {"label":"§ 6a","id":"NOR40146658","since":"2013-01-19","amended_by":"BGBl. II Nr. 472/2012"} -->
@@ -318,13 +319,13 @@ Bei den Codes 01, 05 und 44 sind Untercodes jedenfalls zu verwenden.
 (4) Wurde einer Person mit Wohnsitz (§ 5 Abs. 1 Z 1 FSG) in Österreich vor In-Kraft-Treten des FSG auf Grund einer im EWR erteilten Lenkberechtigung ein österreichischer Führerschein ausgestellt, der jedoch nicht alle Klassen der ausländischen Lenkberechtigung umfasst, so kann diese Person beantragen, dass ihr ein neuer Führerschein ausgestellt wird, der auch diese im alten österreichischen Führerschein nicht eingetragenen Klassen des ausländischen Führerscheines umfasst, sofern die Gültigkeit dieser ausländischen Lenkberechtigung nicht bereits abgelaufen ist. Die Fristberechnung gemäß § 15 Abs. 3 zweiter Satz FSG ist zu beachten. Lenkberechtigungen der Klassen C(C1), CE(C1E), D(D1) und DE(D1E) sind jedoch auf fünf Jahre, ab dem vollendeten 60. Lebensjahr nur mehr auf zwei Jahre, gerechnet ab dem Datum der Erteilung, zu befristen. Für diese Neuausstellung eines Führerscheines sind sowohl der bisherige österreichische Führerschein als auch der nationale Führerschein, sofern er dem Antragsteller überlassen wurde, der Behörde abzuliefern.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40156572","since":"2013-10-03","amended_by":"BGBl. II Nr. 290/2013"} -->
+<!-- {"label":"§ 9","id":"NOR40169659","since":"2015-03-13","amended_by":"BGBl. II Nr. 54/2015"} -->
 
 **Gleichwertigkeit von Nicht-EWR-Führerscheinen**
 § 9. (1) Die Lenkberechtigung folgender Nicht-EWR-Staaten gilt gemäß § 23 Abs. 3 Z 5 FSG als unter den gleichen Voraussetzungen erteilt wie in Österreich:
 - 1. für alle Klassen: Andorra, Guernsey, Insel Man, Japan, Jersey, Monaco, San Marino, Schweiz;
-- 2. für die Klasse B: Australien, Bosnien-Herzegowina, Hong Kong, Israel, Kanada, Republik Südafrika, Republik Südkorea (wenn sie nach dem 1. Jänner 1997 erteilt wurde), Vereinigte Arabische Emirate, Vereinigte Staaten von Amerika.
-(2) Der umgeschriebene Führerschein ist von der Behörde einzubehalten und der Ausstellungsbehörde zu übermitteln. Wird ein Führerschein nicht für alle darin eingetragenen Klassen umgeschrieben, so ist bei den umgeschriebenen Klassen der Vermerk “gilt nicht in Österreich” anzubringen und der Führerschein dem Besitzer wieder auszuhändigen. Kann der Vermerk auf Grund der Beschaffenheit des Führerscheines nicht angebracht werden, so ist der Führerschein von der Behörde aufzubewahren und dem Besitzer bei einer etwaigen Wiederausreise oder Aufgabe des österreichischen Wohnsitzes (§ 5 Abs. 1 Z 1 FSG) diesem auf Antrag im Austausch gegen den österreichischen Führerschein wieder auszuhändigen.
+- 2. für die Klasse B: Australien, Bosnien-Herzegowina, Hong Kong, Israel, Kanada, Makedonien, Republik Südafrika, Republik Südkorea (wenn sie nach dem 1. Jänner 1997 erteilt wurde), Vereinigte Arabische Emirate, Vereinigte Staaten von Amerika.
+(2) Der umgeschriebene Führerschein ist von der Behörde einzubehalten und der Ausstellungsbehörde zu übermitteln. Wird ein Führerschein nicht für alle darin eingetragenen Klassen umgeschrieben, so ist bei den umgeschriebenen Klassen der Vermerk „gilt nicht in Österreich“ anzubringen und der Führerschein dem Besitzer wieder auszuhändigen. Kann der Vermerk auf Grund der Beschaffenheit des Führerscheines nicht angebracht werden, so ist der Führerschein von der Behörde aufzubewahren und dem Besitzer bei einer etwaigen Wiederausreise oder Aufgabe des österreichischen Wohnsitzes (§ 5 Abs. 1 Z 1 FSG) diesem auf Antrag im Austausch gegen den österreichischen Führerschein wieder auszuhändigen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40156573","since":"2013-10-03","amended_by":"BGBl. II Nr. 290/2013"} -->
@@ -399,7 +400,7 @@ Die Perfektionsfahrt und das Gespräch sind nach Möglichkeit in Gruppen durchzu
 (5) Eine Unterrichtseinheit im Sinne der §§ 13a bis 13c hat 50 Minuten zu betragen.
 
 ## § 13b
-<!-- {"label":"§ 13b","id":"NOR40146667","since":"2013-01-19","amended_by":"BGBl. II Nr. 472/2012"} -->
+<!-- {"label":"§ 13b","id":"NOR40169661","since":"2015-03-13","amended_by":"BGBl. II Nr. 54/2015"} -->
 
 **Fahrsicherheitstraining**
 § 13b. (1) Im Rahmen des Fahrsicherheitstrainings ist den Teilnehmern die Bedeutung fahrphysikalischer Grenzen im Hinblick auf die daraus resultierenden Unfallgefahren zu demonstrieren. Dabei ist der Zusammenhang zwischen Geschwindigkeit und Bremsweg je nach Fahrzeugzustand und Fahrbahnbeschaffenheit praktisch vor Augen zu führen. Weiters hat eine individuelle Unterweisung in den wichtigsten Notreaktionen (insbesondere Notbremsung) zu erfolgen. Der Instruktor hat auf individuelle fahrsicherheitsrelevante Defizite einzelner Teilnehmer einzugehen. Im Rahmen des Fahrsicherheitstrainings sind Übungen, die zur Selbstüberschätzung des Teilnehmers führen können, zu vermeiden. Das Fahrsicherheitstraining ist in Gruppen von mindestens sechs und höchstens zwölf Teilnehmern durchzuführen und hat sechs Unterrichtseinheiten zu umfassen.
@@ -453,7 +454,7 @@ Jeder Teilnehmer muss während der gesamten Dauer des praktischen Teils zur alle
   - a) 16 Stunden allgemeine Ausbildung,
   - b) je acht Stunden Ausbildung pro angestrebter Klasse
   - c) Teilnahme an mindestens drei Fahrsicherheitstrainings pro angestrebter Klasse.
-Die Ausbildung gemäß Z 5 lit. a ist von Verkehrspsychologen durchzuführen, die gemäß § 7 Abs. 2 der Verordnung über verkehrspsychologische Nachschulungen (Nachschulungsverordnung – FSG-NV), BGBl. II Nr. 357/2002, zur Ausbildung von Psychologen zur Durchführung von Nachschulungen befugt sind. Die Ausbildung gemäß Z 5 lit. b ist von Personen durchzuführen, die zur Ausbildung des Fachgebietes “Pädagogik II” im Rahmen der Fahrschullehrerausbildung gemäß Anlage 10d Z 1 Abschnitt 13 der Kraftfahrgesetz-Durchführungsverordnung 1967 (BGBl. Nr. 399/1967 in der Fassung BGBl. II Nr. 376/2002) befugt sind. Die Ausbildung gemäß Z 6 hat in einer der in § 4a Abs. 6 Z 1 FSG genannten Institutionen oder beim Fachverband der Fahrschulen zu erfolgen. Für Fahrlehrer entfällt die Voraussetzung gemäß Z 5. Für Instruktoren und Fahrlehrer entfällt die Voraussetzung gemäß Z 6 lit.c, wenn sie in den letzten zwei Jahren bereits Fahrsicherheitstrainingskurse der angestrebten Klasse geleitet haben. Die Voraussetzungen gemäß Z 5 und 6 entfallen für Instruktoren oder Fahrlehrer, die bereits mindestens 40 Kurse je angestrebter Klasse als Instruktor für Fahrsicherheitstrainings geleitet haben.
+Die Ausbildung gemäß Z 5 lit. a ist von Verkehrspsychologen durchzuführen, die gemäß § 7 Abs. 2 der Verordnung über verkehrspsychologische Nachschulungen (Nachschulungsverordnung – FSG-NV), BGBl. II Nr. 357/2002, zur Ausbildung von Psychologen zur Durchführung von Nachschulungen befugt sind. Die Ausbildung gemäß Z 5 lit. b ist von Personen durchzuführen, die zur Ausbildung des Fachgebietes „Pädagogik II“ im Rahmen der Fahrschullehrerausbildung gemäß Anlage 10d Z 1 Abschnitt 13 der Kraftfahrgesetz-Durchführungsverordnung 1967 (BGBl. Nr. 399/1967 in der Fassung BGBl. II Nr. 376/2002) befugt sind. Die Ausbildung gemäß Z 6 hat in einer der in § 4a Abs. 6 Z 1 FSG genannten Institutionen oder beim Fachverband der Fahrschulen zu erfolgen. Für Fahrlehrer entfällt die Voraussetzung gemäß Z 5. Für Instruktoren und Fahrlehrer entfällt die Voraussetzung gemäß Z 6 lit.c, wenn sie in den letzten zwei Jahren bereits Fahrsicherheitstrainingskurse der angestrebten Klasse geleitet haben. Die Voraussetzungen gemäß Z 5 und 6 entfallen für Instruktoren oder Fahrlehrer, die bereits mindestens 40 Kurse je angestrebter Klasse als Instruktor für Fahrsicherheitstrainings geleitet haben.
 (5) Das Fahrsicherheitstraining darf nur auf einem im Bundesgebiet gelegenen Übungsplatz durchgeführt werden, dessen Absicherung eine Gefährdung von nicht mit dem Übungsbetrieb in Verbindung stehenden Personen oder eine Beschädigung solcher Sachen ausschließt und der hinsichtlich der Größe und Ausstattung folgenden Mindestkriterien entspricht:
 - 1. Vorhandensein eines Platzes mit einer Länge von mindestens 150 Metern und einer Breite von mindestens 40 Metern (nutzbare Fläche von mindestens 6000 m²);
 - 2. Vorhandensein einer permanenten Rutschfläche mit einer Länge von mindestens 40 Metern und einer Breite von mindestens vier Metern, um Bremsübungen mit einer Geschwindigkeit von mindestens 50 km/h am Beginn der Rutschfläche durchführen zu können. Vor der Rutschfläche muss eine mindestens 50 Meter lange und mindestens 3 Meter breite Anlaufspur vorhanden sein, wobei die unmittelbar vor der Rutschfläche befindlichen 30 Meter der Anlaufspur eine gerade Verlängerung derselben darstellen müssen. Ab Beginn dieser Rutschfläche muss beidseitig ein befestigter (asphaltierter oder betonierter) Sturzraum von mindestens 3 Metern Breite vorhanden sein, der sich nach höchstens 15 Metern auf mindestens 8 Meter verbreitert und sich in der gesamten Breite (Breite der Rutschfläche und des Sturzraumes zu beiden Seiten) entlang der Rutschfläche und bis 30 Meter nach dem Ende der Rutschfläche erstreckt;
@@ -465,20 +466,20 @@ Die Ausbildung gemäß Z 5 lit. a ist von Verkehrspsychologen durchzuführen, di
 - 8. Vorhandensein eines Seminarraumes und entsprechender sanitärer Einrichtungen zur Durchführung des theoretischen Teiles und des verkehrspsychologischen Gruppengespräches für insgesamt 14 Personen, eingerichtet zur Präsentation von Stand- und bewegten Bildern;
 - 9. Vorhandensein von geeignetem Schulungsmaterial und
 - 10. Vorhandensein von mindestens 30 Leitkegeln, Kippstangen oder dgl.
-Während der Durchführung der praktischen Übungen des Fahrsicherheitstrainings darf auf der für dieses Training bestimmten Fläche keine weitere Tätigkeit stattfinden.
+Während der Durchführung der praktischen Übungen des Fahrsicherheitstrainings darf auf der für dieses Training bestimmten Fläche keine weitere Tätigkeit stattfinden. Der Inhalt und der Umfang des Fahrsicherheitstrainings sind von der durchführenden Stelle von außen lesbar neben oder in der Nähe der Eingangstüre anzubringen.
 (6) Über die Berechtigung, als Instruktor tätig zu werden sowie über die Eignung der durchführenden Stelle zur Durchführung von Fahrsicherheitstrainings hat die Kommission gemäß § 4a Abs. 6 FSG zu entscheiden. In diesem Zusammenhang hat die Kommission über
 - 1. das Vorliegen der Voraussetzungen gemäß Abs. 4,
 - 2. das Vorliegen der Voraussetzungen des Abs. 5 über die Größe und Ausstattung des Übungsplatzes für das Fahrsicherheitstraining,
 - 3. die Anzahl der Gruppen, die zur selben Zeit den praktischen Teil auf dem Übungsplatz durchführen können
-zu entscheiden. Weiters sind die Inhalte des Fahrsicherheitstrainings gemäß Abs. 2 und 3 von dieser Kommission konkret festzulegen. Liegen die Voraussetzungen gemäß Z 1 und 2 nicht mehr vor, ist die zuständige Behörde zu verständigen. Diese hat die jeweilige Berechtigung durch einen Bescheid zu widerrufen. Die Kommission entscheidet mit Stimmenmehrheit, wobei die in § 4a Abs. 6 Z 1 FSG genannten Vereine nur eine Stimme haben.
+zu entscheiden. Die Entscheidung der Kommission über die im ersten Satz genannten Berechtigungen darf nur für die Dauer von zehn Jahren erfolgen. Danach ist eine neuerliche Entscheidung der Kommission erforderlich. Weiters sind die Inhalte des Fahrsicherheitstrainings gemäß Abs. 2 und 3 von dieser Kommission konkret festzulegen. Liegen die Voraussetzungen gemäß Z 1 und 2 nicht mehr vor, ist die zuständige Behörde zu verständigen. Diese hat die jeweilige Berechtigung durch einen Bescheid zu widerrufen. Die Kommission entscheidet mit Stimmenmehrheit, wobei die in § 4a Abs. 6 Z 1 FSG genannten Vereine nur eine Stimme haben.
 
 ## § 13c
-<!-- {"label":"§ 13c","id":"NOR40146668","since":"2013-01-19","amended_by":"BGBl. II Nr. 472/2012"} -->
+<!-- {"label":"§ 13c","id":"NOR40169662","since":"2015-03-13","amended_by":"BGBl. II Nr. 54/2015"} -->
 
 **Verkehrspsychologisches Gruppengespräch und Gefahrenwahrnehmungstraining**
 § 13c. (1) Im Rahmen des verkehrspsychologischen Gruppengesprächs sind die für Fahranfänger klassenspezifischen typischen Unfalltypen, insbesondere der Alleinunfall und die zugrunde liegenden Unfallrisiken, wie beispielsweise Selbstüberschätzung, geringe soziale Verantwortungsbereitschaft oder Auslebenstendenzen unter aktiver Mitarbeit der Teilnehmer zu erarbeiten. Darüber hinaus hat auch eine individuelle Risikobetrachtung zu erfolgen, wobei die Teilnehmer dahin gehend anzuleiten sind, sich über potentiell unfallkausale persönliche Schwächen im Allgemeinen, aber vor allem auch im speziellen Zusammenhang mit situationsspezifischen Außenreizen (die zu erhöhter Irritierbarkeit, erhöhter Impulsivität, situationsspezifischer reaktiver Aggressivität oder Selbstüberforderung führen können) sowie mit Alkohol- oder Suchtmittelmissbrauch bewusst zu werden und darauf aufbauend individuelle unfallpräventive Lösungsstrategien zu erarbeiten.
 (2) Das verkehrspsychologische Gruppengespräch ist in Gruppen von mindestens sechs und höchstens zwölf Teilnehmern durchzuführen und hat bei Besitzern einer Lenkberechtigung der Klasse B zwei, bei Besitzern einer Lenkberechtigung der Klassen A1, A2 oder A eineinhalb Unterrichtseinheiten zu umfassen.
-(3) Zur Durchführung des verkehrspsychologischen Gruppengesprächs befugt sind unbeschadet der Bestimmungen des Abs. 4 Psychologen gemäß § 1 Psychologengesetz, BGBl. Nr. 360/1990, die eine Ausbildung zum
+(3) Zur Durchführung des verkehrspsychologischen Gruppengesprächs befugt sind unbeschadet der Bestimmungen des Abs. 4 Psychologen gemäß § 4 des Psychologengesetzes 2013, BGBl. I Nr. 182/2013 in der Fassung BGBl. I Nr. 32/2014, die eine Ausbildung zum
 - 1. Kursleiter gemäß § 7 Abs. 1 der Verordnung über verkehrspsychologische Nachschulungen (Nachschulungsverordnung – FSG-NV), BGBl. II Nr. 357/2002, oder
 - 2. Verkehrspsychologen gemäß § 20 Abs. 1 und 2 der Führerscheingesetz-Gesundheitsverordnung (FSG-GV), BGBl. II Nr. 322/1997 in der Fassung BGBl. II Nr. 427/2002
 absolviert haben.
@@ -565,12 +566,12 @@ Diese Stellen haben über geeignete Vortragende, geeignete Kursräume und entspr
 (4) Die Dauer des Verkehrscoachings beträgt insgesamt mindestens vier Kurseinheiten, die in gleichen Teilen auf die beiden Teile gemäß Abs. 2 und 3 aufzuteilen sind. Eine Kurseinheit beträgt 50 Minuten.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40146669","since":"2012-12-22","amended_by":"BGBl. II Nr. 472/2012"} -->
+<!-- {"label":"§ 15","id":"NOR40169663","since":"2015-03-13","amended_by":"BGBl. II Nr. 54/2015"} -->
 
 **Ablauf und Durchführung**
 § 15. (1) Das Verkehrscoaching ist in Gruppen von mindestens vier und höchstens zwölf Teilnehmern im Rahmen einer halbtägigen Veranstaltung abzuhalten. In begründeten Einzelfällen, insbesondere wenn die Gruppenfähigkeit nicht gegeben ist, bei individuellen Belastungen oder bei Sprach- und Kommunikationsschwierigkeiten kann das Verkehrscoaching in Form eines Einzelkurses absolviert werden. Die Dauer dieser Form des Verkehrscoachings hat mindestens zwei Unterrichtseinheiten zu betragen, die auf die zwei in § 14 Abs. 2 und 3 genannten Teile gleichmäßig aufzuteilen ist.
 (2) Zur Organisation und Durchführung des Verkehrscoachings sind die in § 23 Abs. 1 Z 1 bis 4 des SanG genannten Institutionen berechtigt. Das Verkehrscoaching ist in geeigneten Räumlichkeiten abzuhalten.
-(3) Zur Durchführung des ersten Teils des Verkehrscoachings (§ 14 Abs. 2) hat die jeweilige Institution Ärzte oder Notfallsanitäter heranzuziehen. Zur Durchführung des zweiten Teils des Verkehrscoachings sind Psychologen gemäß § 1 Psychologengesetz, BGBl Nr. 360/1990 in der geltenden Fassung, heranzuziehen. Das Vorliegen der geforderten Qualifikationen ist von der Institution, von der das Verkehrscoaching organisiert wird, zu überprüfen und nachweislich zu dokumentieren sowie auf Verlangen der Behörde vorzulegen.
+(3) Zur Durchführung des ersten Teils des Verkehrscoachings (§ 14 Abs. 2) hat die jeweilige Institution Ärzte oder Notfallsanitäter heranzuziehen. Zur Durchführung des zweiten Teils des Verkehrscoachings sind Psychologen gemäß § 4 des Psychologengesetzes 2013 heranzuziehen. Das Vorliegen der geforderten Qualifikationen ist von der Institution, von der das Verkehrscoaching organisiert wird, zu überprüfen und nachweislich zu dokumentieren sowie auf Verlangen der Behörde vorzulegen.
 (4) Die das Verkehrscoaching organisierende Institution hat
 - 1. für das Vorhandensein der geeigneten Räumlichkeiten (Abs. 2) Sorge zu tragen,
 - 2. für das Vorhandensein des geeigneten Personals (Abs. 3) Sorge zu tragen,
@@ -588,7 +589,7 @@ Die Kursbesuchsbestätigung hat Ort und Datum der Absolvierung des Verkehrscoach
 In diesen Preisen sind alle Zuschläge enthalten („Inklusivpreise“). Im Fall von fremdsprachigen Kursteilnehmern kann von der organisierenden Institution ein Dolmetscher beigezogen werden. Die Kosten dafür sind von dem oder den Kursteilnehmern zu tragen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40156575","since":"2013-10-03","amended_by":"BGBl. II Nr. 290/2013"} -->
+<!-- {"label":"§ 16","id":"NOR40169664","since":"2015-03-13","amended_by":"BGBl. II Nr. 54/2015"} -->
 
 **VIII. Abschnitt**
 **Inkrafttreten**
@@ -605,6 +606,7 @@ Führerscheine, die nicht dem § 1 und dem Muster der Anlage 1 in der Fassung BG
 (8) § 13e Abs. 4 und 5, § 13f Abs. 1 und die §§ 14 und 15 in der Fassung BGBl. II Nr. 274/2009 treten mit 1. September 2009 in Kraft.
 (9) § 2 Abs. 1, 3 und 4, § 3 Abs. 2, 3 und 5, § 4, § 6 Abs. 1, § 6a, § 8 Abs. 1 und 4, die Überschrift des IV. Abschnittes, § 11 Abs. 1, 4 und 5, § 13a Abs. 3a, § 13b Abs. 3, die Überschrift des § 13c, § 13c Abs. 1, 2, 5 und 6 und die Anlagen 1 bis 3 treten mit 19. Jänner 2013 in Kraft. § 8 Abs. 2 und 3, § 10, § 12 und § 13 sowie Anlage 4 treten mit 19. Jänner 2013 außer Kraft.
 (10) Anlage 1 in der Fassung BGBl. II Nr. 290/2013 tritt mit 1. November 2013 in Kraft. Führerscheine nach dem Muster der bisherigen Rechtslage dürfen bis 1. März 2014 ausgegeben (versendet) werden.
+(11) § 2 Abs. 1, § 6 Abs. 6, § 9 Abs. 1, § 13b Abs. 5 und 6, § 13c Abs. 3 und § 15 Abs. 3 jeweils in der Fassung BGBl. II Nr. 54/2015 treten mit Ablauf des Tages der Kundmachung in Kraft. § 13a Abs. 3a in der Fassung BGBl. II Nr. 54/2015 tritt mit 16. März 2015 in Kraft und gilt für alle Perfektionsfahrten, die ab diesem Zeitpunkt durchgeführt werden. Berechtigungen gemäß § 13b Abs. 6 über die vor dem Inkrafttreten des § 13b Abs. 6 in der Fassung der Verordnung BGBl II. Nr. 54/2015 entschieden wurde, bleiben nach dem Inkrafttreten für weitere 10 Jahre aufrecht.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40156576","since":"2013-11-01","amended_by":"BGBl. II Nr. 290/2013"} -->
