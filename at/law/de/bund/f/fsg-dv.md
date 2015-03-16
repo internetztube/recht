@@ -351,37 +351,37 @@ Bei den Codes 01, 05 und 44 sind Untercodes jedenfalls zu verwenden.
 (5) Die ausbildende Stelle hat die Aufzeichnungen über die Ausbildung und Prüfung von Bewerbern um eine Lenkberechtigung für die Klasse AM drei Jahre lang aufzubewahren und auf Verlangen der Behörde zur Einsichtnahme vorzulegen.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40146666","since":"2013-01-19","amended_by":"BGBl. II Nr. 472/2012"} -->
+<!-- {"label":"§ 13a","id":"NOR40169660","since":"2015-03-16","amended_by":"BGBl. II Nr. 54/2015"} -->
 
 **5. Abschnitt**
 **Zweite Ausbildungsphase**
 **Perfektionsfahrten**
 § 13a. (1) Im Rahmen der Perfektionsfahrten ist insbesondere auf die Blicktechnik, auf eine unfallvermeidende defensive sowie umweltbewusste und treibstoffsparende Fahrweise und auf soziales Verhalten gegenüber anderen Verkehrsteilnehmern des jeweiligen Lenkers zu achten. Insbesondere ist dabei auch das Fehlverhalten anderer Verkehrsteilnehmer zu beobachten und der mögliche negative Einfluss auf den Fahrstil des Fahranfängers individuell zu analysieren. Es sind eventuelle Mängel in den theoretischen Kenntnissen oder im Fahrverhalten des Teilnehmers aufzuzeigen und Verbesserungsvorschläge zu unterbreiten.
 (2) Die erste Perfektionsfahrt im Rahmen der Fahrausbildung gemäß § 4b Abs. 1 FSG sowie das darauf folgende Gespräch gemäß § 4a Abs. 5 FSG haben aus folgenden Inhalten in der Dauer von insgesamt zwei Unterrichtseinheiten zu bestehen:
-  - 1. Kontrolle der Sitzposition und Lenkradhaltung,
-  - 2. ökonomisches Fahren,
-  - 3. Befahren von Tunnels, wenn dies möglich ist,
-  - 4. Befahren von Beschleunigungs- und Verzögerungsstreifen auf Autobahnen oder Autostraßen,
-  - 5. Befahren von komplexen Querstellen,
-  - 6. Überholen,
-  - 7. Anwenden des Sekundentrainings und der Blicktechnik
-  - 8. kommentiertes Fahren durch den Lenker für die Dauer von rund zehn Minuten,
-  - 9. Durchführen von Nebentätigkeiten,
-  - 10. Gefahrenvermeidungstraining,
-  - 11. Dynomentraining und 3A-Training,
-  - 12. Diskussion über das Verhalten in Tunnels bei außergewöhnlichen Situationen und
-  - 13. Diskussion über die Notwendigkeit und Gefahren von Nebentätigkeiten.
+- 1. Kontrolle der Sitzposition und Lenkradhaltung,
+- 2. ökonomisches Fahren,
+- 3. Befahren von Tunnels, wenn dies möglich ist,
+- 4. Befahren von Beschleunigungs- und Verzögerungsstreifen auf Autobahnen oder Autostraßen,
+- 5. Befahren von komplexen Querstellen,
+- 6. Überholen,
+- 7. Anwenden des Sekundentrainings und der Blicktechnik
+- 8. kommentiertes Fahren durch den Lenker für die Dauer von rund zehn Minuten,
+- 9. Durchführen von Nebentätigkeiten,
+- 10. Gefahrenvermeidungstraining,
+- 11. Dynomentraining und 3A-Training,
+- 12. Diskussion über das Verhalten in Tunnels bei außergewöhnlichen Situationen und
+- 13. Diskussion über die Notwendigkeit und Gefahren von Nebentätigkeiten.
 (2a) Die zweite Perfektionsfahrt im Rahmen der Fahrausbildung gemäß § 4b Abs. 1 FSG oder die Perfektionsfahrt im Rahmen der Fahrausbildung gemäß § 4b Abs. 2 FSG sowie das jeweils darauf folgende Gespräch gemäß § 4a Abs. 5 FSG haben den Schwerpunkt auf die Inhalte der umweltbewussten und treibstoffsparenden Fahrweise zu legen. Die Dauer beträgt insgesamt zwei Unterrichtseinheiten und hat folgende Inhalte in der genannten Reihenfolge zu umfassen:
-  - 1. Fahrt in der Dauer von mindestens 15 Minuten mit den in Abs. 2 genannten Inhalten mit Ausnahme deren Z 2, 3, 7, 11 und 12 mit gleichzeitiger Messung des Treibstoffverbrauches und der Fahrtdauer,
-  - 2. Besprechung der Eckpunkte der umweltbewussten und treibstoffsparenden Fahrweise,
-  - 3. Wiederholung der Fahrt gemäß Z 1 mit gleichzeitiger Messung des Treibstoffverbrauches und der Fahrtdauer,
-  - 4. Gegenüberstellung der beiden Fahrten,
-  - 5. Analyse der Ergebnisse der beiden Fahrten unter dem Aspekt der umweltbewussten Fahrweise und der Verkehrssicherheit.
+- 1. Fahrt in der Dauer von mindestens 15 Minuten mit den in Abs. 2 genannten Inhalten mit Ausnahme deren Z 2, 3, 7, 11 und 12 mit gleichzeitiger Messung des Treibstoffverbrauches und der Fahrtdauer,
+- 2. Besprechung der Eckpunkte der umweltbewussten und treibstoffsparenden Fahrweise,
+- 3. Wiederholung der Fahrt gemäß Z 1 mit gleichzeitiger Messung des Treibstoffverbrauches und der Fahrtdauer,
+- 4. Gegenüberstellung der beiden Fahrten,
+- 5. Analyse der Ergebnisse der beiden Fahrten unter dem Aspekt der umweltbewussten Fahrweise und der Verkehrssicherheit.
 Die Fahrten gemäß Z 1 und 3 sind im Fall der Absolvierung der Perfektionsfahrt in Gruppen von jedem Kandidaten selbst zu absolvieren.
 (3) Die Perfektionsfahrt gemäß Abs. 2 umfasst
-  - 1. eine Fahrt im Beisein eines Ausbildners in der Dauer von mindestens einer Unterrichtseinheit pro Teilnehmer,
-  - 2. ein Gespräch mit dem Ausbildner in der Dauer von insgesamt höchstens einer Unterrichtseinheit, wobei dieses Gespräch in Gruppen mit bis zu drei Teilnehmern durchgeführt werden kann.
-(3a) Die Perfektionsfahrt im Rahmen der Fahrausbildung gemäß § 4b Abs. 3 FSG sowie das Gespräch gemäß § 4a Abs. 5 FSG haben aus folgenden Inhalten in der Dauer von insgesamt zwei Unterrichtseinheiten zu bestehen:
+- 1. eine Fahrt im Beisein eines Ausbildners in der Dauer von mindestens einer Unterrichtseinheit pro Teilnehmer,
+- 2. ein Gespräch mit dem Ausbildner in der Dauer von insgesamt höchstens einer Unterrichtseinheit, wobei dieses Gespräch in Gruppen mit bis zu drei Teilnehmern durchgeführt werden kann.
+(3a) Die Perfektionsfahrt im Rahmen der Fahrausbildung gemäß § 4b Abs. 3 FSG sowie das Gespräch gemäß § 4a Abs. 5 FSG haben aus folgenden Inhalten zu bestehen:
 - 1. ökonomisches Fahren,
 - 2. Befahren von Tunnels, wenn dies möglich ist,
 - 3. Fahren im Freiland, wenn möglich überwiegend,
@@ -391,12 +391,12 @@ Die Fahrten gemäß Z 1 und 3 sind im Fall der Absolvierung der Perfektionsfahrt
 - 7. Anwenden des Sekundentrainings und der Blicktechnik,
 - 8. Gefahrenvermeidungstraining,
 - 9. Dynomentraining und 3A-Training.
-Die Perfektionsfahrt und das Gespräch sind nach Möglichkeit in Gruppen durchzuführen, deren Größe höchstens zwei Teilnehmer betragen darf. Der Umfang von Perfektionsfahrt und Gespräch hat jeweils eine Unterrichtseinheit zu betragen, wobei das Gespräch nach Möglichkeit auf die Pausen zwischen den einzelnen Übungen aufzuteilen ist. Während der Perfektionsfahrt muss vom Ausbildner zu den Teilnehmern eine Funkverbindung bestehen, mittels derer Anweisungen und Hinweise gegeben werden können. Die Teilnehmer haben die Perfektionsfahrt auf einem Motorrad zu absolvieren, zu dessen Lenken sie unbeschadet des § 4a Abs. 5 letzter Satz FSG befugt sind. Dabei sollte nach Möglichkeit unter Berücksichtigung der Fähigkeiten des Teilnehmers ein Fahrzeug der jeweils höchsten Lenkberechtigungsklasse verwendet werden, die der Betreffende besitzt.
+Die Perfektionsfahrt und das Gespräch sind nach Möglichkeit in Gruppen durchzuführen, deren Größe höchstens zwei Teilnehmer betragen darf. Die Dauer der Perfektionsfahrt hat insgesamt zwei Unterrichtseinheiten zu betragen, wobei auf die Fahrt und auf das Gespräch je eine Unterrichtseinheit entfallen. Nach Wahl der Teilnehmer kann die Perfektionsfahrt auch in Gruppen von bis zu vier Teilnehmern durchgeführt werden. Diesfalls hat der Umfang der Perfektionsfahrt vier Unterrichtseinheiten zu umfassen, wobei auf die Fahrt drei Unterrichtseinheiten und auf das Gespräch eine Unterrichtseinheit zu entfallen haben. Unabhängig von der gewählten Variante ist das Gespräch nach Möglichkeit auf die Pausen zwischen der Fahrt aufzuteilen. Während der Perfektionsfahrt muss vom Ausbildner zu den Teilnehmern eine Funkverbindung bestehen, mittels derer Anweisungen und Hinweise gegeben werden können. Die Teilnehmer haben die Perfektionsfahrt auf einem Motorrad zu absolvieren, zu dessen Lenken sie unbeschadet des § 4a Abs. 5 letzter Satz FSG befugt sind. Dabei sollte nach Möglichkeit unter Berücksichtigung der Fähigkeiten des Teilnehmers ein Fahrzeug der jeweils höchsten Lenkberechtigungsklasse verwendet werden, die der Betreffende besitzt.
 (4) Die Perfektionsfahrt darf auch mit anderen als Schulfahrzeugen durchgeführt werden und ist im Rahmen des Betriebes einer Fahrschule abzuhalten. Die Perfektionsfahrt darf nur von folgenden Personen durchgeführt werden:
-  - 1. Fahrlehrer oder Fahrschullehrer im Sinne des § 7 Abs. 1 der Verordnung über die vorgezogene Lenkberechtigung für die Klasse B (FSG-VBV, BGBl. II Nr. 54/1999 in der Fassung BGBl. II Nr. 496/2002)
-  - 2. Fahrlehrer, die folgende Voraussetzungen erfüllen:
-    - a. eine mindestens einjährige praktische Tätigkeit als Fahrlehrer und
-    - b. die Absolvierung einer Schulung im Ausmaß von acht Stunden (wovon sechs Stunden auf die fachspezifischen Inhalte und gesetzlichen Grundlagen und zwei Stunden auf die psychologischen Grundlagen zur Gesprächsführung, die auch in Gruppen von bis zu drei Teilnehmern durchgeführt werden können, entfallen) absolviert haben.
+- 1. Fahrlehrer oder Fahrschullehrer im Sinne des § 7 Abs. 1 der Verordnung über die vorgezogene Lenkberechtigung für die Klasse B (FSG-VBV, BGBl. II Nr. 54/1999 in der Fassung BGBl. II Nr. 496/2002)
+- 2. Fahrlehrer, die folgende Voraussetzungen erfüllen:
+  - a. eine mindestens einjährige praktische Tätigkeit als Fahrlehrer und
+  - b. die Absolvierung einer Schulung im Ausmaß von acht Stunden (wovon sechs Stunden auf die fachspezifischen Inhalte und gesetzlichen Grundlagen und zwei Stunden auf die psychologischen Grundlagen zur Gesprächsführung, die auch in Gruppen von bis zu drei Teilnehmern durchgeführt werden können, entfallen) absolviert haben.
 (5) Eine Unterrichtseinheit im Sinne der §§ 13a bis 13c hat 50 Minuten zu betragen.
 
 ## § 13b
