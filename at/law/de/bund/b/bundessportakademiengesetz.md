@@ -96,13 +96,13 @@ language_status: "official"
 (3) Hinsichtlich der Unterrichtszeit gelten die Bestimmungen des Schulzeitgesetzes 1985, BGBl. Nr. 77, für die höheren Anstalten der Lehrerbildung und der Erzieherbildung. Der Bundesminister darf durch Verordnung eine abweichende Regelung insoweit treffen, als dies im Hinblick auf die besonderen Erfordernisse der in diesem Bundesgesetz geregelten Lehrgänge unter Bedachtnahme auf den jeweiligen Lehrplan erforderlich ist.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40163015","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 10a","id":"NOR40169425","since":"2015-03-26","amended_by":"BGBl. I Nr. 38/2015"} -->
 
 **Zweckgebundene Gebarung**
-§ 10a. (1) Die Leiter von Bundesanstalten für Leibeserziehung sind ermächtigt, Teile der Schulliegenschaft samt Inventar für nichtschulische Zwecke an Dritte zu überlassen, sofern dadurch die Erfüllung der Aufgaben der Schulen zur Ausbildung von Leibeserziehern und Sportlehrern (§ 1) nicht beeinträchtigt wird. Dabei sind Überlassungen für sportliche und künstlerische Zwecke sowie für Zwecke der Erwachsenenbildung und des Volksbüchereiwesens im Sinne des Bundes-Sportförderungsgesetzes 2013, BGBl. I Nr. 100/2013, des Kunstförderungsgesetzes, BGBl. Nr. 146/1988, sowie des Bundesgesetzes über die Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln, BGBl. Nr. 171/1973, jeweils in der geltenden Fassung, sowie Überlassungen für Zwecke im Rahmen der Teilrechtsfähigkeit gemäß § 10b vorrangig zu behandeln.
+§ 10a. (1) Die Leiter von Bundesanstalten für Leibeserziehung sind ermächtigt, Teile der Schulliegenschaft samt Inventar für nichtschulische Zwecke an Dritte zu überlassen, sofern dadurch die Erfüllung der Aufgaben der Schulen zur Ausbildung von Leibeserziehern und Sportlehrern (§ 1) nicht beeinträchtigt wird. Dabei sind Überlassungen für kreative, künstlerische, musische und sportliche Zwecke sowie für Zwecke der Erwachsenenbildung und des Volksbüchereiwesens im Sinne des Bundes-Sportförderungsgesetzes 2013, BGBl. I Nr. 100/2013, des Kunstförderungsgesetzes, BGBl. Nr. 146/1988, und des Bundesgesetzes über die Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln, BGBl. Nr. 171/1973, des Bundes-Jugendförderungsgesetzes, BGBl. I Nr. 126/2000, jeweils in der geltenden Fassung, sowie Überlassungen für Zwecke im Rahmen der Teilrechtsfähigkeit gemäß § 10b vorrangig zu behandeln.
 (2) Für die Überlassung von Teilen der Liegenschaft gemäß Abs. 1 ist ein mindestens angemessenes Entgelt (insbesondere Mietzins, Beiträge für den Betriebsaufwand, Umsatzsteuer) einzuheben.
 (3) Abweichend von Abs. 2 ist bei Überlassung von Teilen der Schulliegenschaft für Zwecke gemäß Abs. 1 zweiter Satz ein Beitrag in der Höhe des durch die Überlassung entstandenen Mehraufwandes einzuheben. § 22 des Bundes-Sportförderungsgesetzes 2013 betreffend die Überlassung gegen jederzeitigen Widerruf bleibt unberührt.
-(4) Abweichend von Abs. 2 und 3 kann bei Überlassung von Teilen der Schulliegenschaft für Zwecke, die im Interesse der Schule gelegen sind, ein Beitrag eingehoben werden, der den Betriebsaufwand nicht übersteigen darf.
+(4) Abweichend von Abs. 2 und 3 kann die Überlassung von Teilen der Schulliegenschaft für Zwecke, die im Interesse der Schule, insbesondere im kreativen, künstlerischen, musischen und sportlichen Bereich, gelegen sind, unentgeltlich erfolgen. Ein allenfalls dennoch eigehobener Überlassungsbeitrag darf jedoch den Betriebsaufwand nicht übersteigen.
 (5) Gemäß Abs. 2 bis 4 eingehobene Entgelte bzw. Beiträge sind im Sinne des § 17 Abs. 5 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, in der geltenden Fassung, zweckgebunden vorrangig für die Bedeckung der durch die Überlassung entstandenen Mehrausgaben sowie weiters für andere Zwecke der Schule zu verwenden.
 (6) Sofern durch die Überlassung von Teilen der Schulliegenschaft gemäß Abs. 1 Mietverhältnisse begründet werden, unterliegen diese nicht den Bestimmungen des Mietrechtsgesetzes.
 (7) Andere als durch Schulraumüberlassung (Abs. 1 bis 6) vereinnahmte Drittmittel sind durch die Leiter von Bundesanstalten für Leibeserziehung im Sinne des § 17 Abs. 5 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, in der geltenden Fassung, zweckgebunden im Sinne einer allfälligen speziellen Widmung, ansonsten für andere Zwecke der Schule zu verausgaben.
@@ -141,7 +141,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 (2) Lehrgänge an Bundesanstalten für Leibeserziehung, die vor dem Inkrafttreten dieses Bundesgesetzes begonnen wurden, sind nach den bisherigen Vorschriften zum Abschluß zu führen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40163016","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 12","id":"NOR40169426","since":"2015-03-26","amended_by":"BGBl. I Nr. 38/2015"} -->
 
 **Inkrafttreten**
 § 12. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
@@ -154,6 +154,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 - 1. § 10b Abs. 5 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
 - 2. § 3 Abs. 3 lit. a und b tritt mit 1. September 2006 in Kraft.
 (6) § 3 Abs. 1, § 7 Abs. 2 und 3, § 10 Abs. 3, § 10a Abs. 1 und 3 sowie § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2014 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(7) § 10a Abs. 1 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2015 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40163017","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
