@@ -1005,7 +1005,7 @@ nach den vor dem Inkrafttreten dieses Bundesgesetzes geltenden Studienrechtsvors
 - 2. im Übrigen die Bundesministerin bzw. der Bundesminister für Bildung und Frauen.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40168250","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
+<!-- {"label":"§ 80","id":"NOR40169450","since":"2015-03-26","amended_by":"BGBl. I Nr. 38/2015"} -->
 
 **In-Kraft-Treten**
 § 80. (1) Dieses Bundesgesetz tritt wie folgt in Kraft:
@@ -1035,6 +1035,7 @@ nach den vor dem Inkrafttreten dieses Bundesgesetzes geltenden Studienrechtsvors
 - 1. das Inhaltsverzeichnis betreffend § 10a, § 10a samt Überschrift, § 11 Abs. 1 und 3, § 12 Abs. 5, 8 und 9, § 13 Abs. 2, 3, 6 und 7, § 14, § 15 Abs. 3, 5 und 6, § 16, § 18 Abs. 1 Z 1 und Abs. 2, § 20 Abs. 1 und 2, § 21 Abs. 1, 2, 7 und 9, § 25 Abs. 2, § 28 Abs. 2 und 3, §§ 29 bis 31, § 36 Abs. 1, § 38a Abs. 1a, § 42 Abs. 2 Z 4, § 43 Abs. 2 Z 2, § 48 Abs. 1, § 51 Abs. 2 Z 2 und Abs. 3, § 53 Abs. 1, § 59 Abs. 2 Z 3 bis 5 und Abs. 3, § 65 Abs. 5a sowie § 69 Abs. 3 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. das Inhaltsverzeichnis betreffend § 57, § 49, § 52, § 57 samt Überschrift sowie § 59 Abs. 2 Z 6 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2013 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 3. das Inhaltsverzeichnis betreffend die §§ 17 und 19 sowie die §§ 17 und 19 samt Überschriften treten mit 1. Oktober 2015 in Kraft.
+(10) § 56 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2015 tritt mit 1. September 2015 in Kraft.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40075852","since":"2007-10-01"} -->
