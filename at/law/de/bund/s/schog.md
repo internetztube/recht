@@ -21,11 +21,11 @@ language_status: "official"
 Dieses Bundesgesetz gilt für die allgemeinbildenden und berufsbildenden Pflichtschulen, mittleren Schulen und höheren Schulen sowie für die höheren Anstalten der Lehrerbildung und der Erzieherbildung. Ausgenommen vom Geltungsbereich dieses Bundesgesetzes sind die land- und forstwirtschaftlichen Schulen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12118405","since":"1994-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
+<!-- {"label":"§ 2","id":"NOR40169411","since":"2015-03-26","amended_by":"BGBl. I Nr. 38/2015"} -->
 
 **§ 2. Aufgabe der österreichischen Schule.**
 (1) Die österreichische Schule hat die Aufgabe, an der Entwicklung der Anlagen der Jugend nach den sittlichen, religiösen und sozialen Werten sowie nach den Werten des Wahren, Guten und Schönen durch einen ihrer Entwicklungsstufe und ihrem Bildungsweg entsprechenden Unterricht mitzuwirken. Sie hat die Jugend mit dem für das Leben und den künftigen Beruf erforderlichen Wissen und Können auszustatten und zum selbsttätigen Bildungserwerb zu erziehen.
-Die jungen Menschen sollen zu gesunden, arbeitstüchtigen, pflichttreuen und verantwortungsbewußten Gliedern der Gesellschaft und Bürgern der demokratischen und bundesstaatlichen Republik Österreich herangebildet werden. Sie sollen zu selbständigem Urteil und sozialem Verständnis geführt, dem politischen und weltanschaulichen Denken anderer aufgeschlossen sowie befähigt werden, am Wirtschafts- und Kulturleben Österreichs, Europas und der Welt Anteil zu nehmen und in Freiheits- und Friedensliebe an den gemeinsamen Aufgaben der Menschheit mitzuwirken.
+Die jungen Menschen sollen zu gesunden und gesundheitsbewussten, arbeitstüchtigen, pflichttreuen und verantwortungsbewussten Gliedern der Gesellschaft und Bürgern der demokratischen und bundesstaatlichen Republik Österreich herangebildet werden. Sie sollen zu selbständigem Urteil, sozialem Verständnis und sportlich aktiver Lebensweise geführt, dem politischen und weltanschaulichen Denken anderer aufgeschlossen sein sowie befähigt werden, am Wirtschafts- und Kulturleben Österreichs, Europas und der Welt Anteil zu nehmen und in Freiheits- und Friedensliebe an den gemeinsamen Aufgaben der Menschheit mitzuwirken.
 (2) Die besonderen Aufgaben der einzelnen Schularten ergeben sich aus den Bestimmungen des II. Hauptstückes.
 (3) Durch die Erziehung an Schülerheimen und im Betreuungsteil ganztägiger Schulformen ist zur Erfüllung der Aufgabe der österreichischen Schule gemäß Abs. 1 beizutragen.
 
@@ -293,12 +293,12 @@ zu führen.
 (3) Über die Organisationsform gemäß Abs. 1 bis 2a entscheidet nach den örtlichen Gegebenheiten die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulforums, des Schulerhalters und des Landesschulrates.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40130077","since":"2011-07-30","amended_by":"BGBl. I Nr. 73/2011"} -->
+<!-- {"label":"§ 13","id":"NOR40169412","since":"2015-03-26","amended_by":"BGBl. I Nr. 38/2015"} -->
 
 **§ 13. Lehrer.**
 (1) Der Unterricht in jeder Volksschulklasse ist – abgesehen von einzelnen Unterrichtsgegenständen und einzelnen Unterrichtsstunden – durch einen Klassenlehrer zu erteilen. Für noch nicht schulreife Kinder (bei gemeinsamer Führung von Schulstufen der Grundstufe I), für Kinder mit sonderpädagogischem Förderbedarf sowie für Kinder mit nicht deutscher Muttersprache, welche die Unterrichtssprache nicht ausreichend beherrschen, kann ein entsprechend ausgebildeter Lehrer zusätzlich eingesetzt werden.
 (2) Für jede Volksschule sind ein Leiter, für jede Volksschulklasse ein Klassenlehrer und die erforderlichen Lehrer für einzelne Gegenstände zu bestellen.
-(2a) An ganztägigen Schulformen kann für die Leitung des Betreuungsteiles ein Lehrer oder Erzieher vorgesehen werden. Für die gegenstandsbezogene Lernzeit sind die erforderlichen Lehrer, für die individuelle Lernzeit die erforderlichen Lehrer oder Erzieher und für die Freizeit die erforderlichen Lehrer, Erzieher oder Freizeitpädagogen zu bestellen.
+(2a) An ganztägigen Schulformen kann für die Leitung des Betreuungsteiles ein Lehrer oder Erzieher vorgesehen werden. Für die gegenstandsbezogene Lernzeit sind die erforderlichen Lehrer, für die individuelle Lernzeit die erforderlichen Lehrer oder Erzieher und für die Freizeit die erforderlichen Lehrer, Erzieher oder Freizeitpädagogen zu bestellen. Für die Freizeit können auch andere auf Grund besonderer Qualifikation zur Erfüllung der Aufgaben im Freizeitteil geeignete Personen (§ 8 lit. j sublit. cc) bestellt werden. Der Einsatz solcher qualifizierter Personen ist auch dann zulässig, wenn diese nicht Bedienstete einer Gebietskörperschaft oder eines Gemeindeverbandes sind; § 56 Abs. 2 des Schulunterrichtsgesetzes ist anzuwenden.
 (3) Hiedurch werden die Vorschriften des Lehrerdienstrechtes, bei Religionslehrern auch jene des Religionsunterrichtsrechtes, nicht berührt.
 
 ## § 14
@@ -1225,15 +1225,15 @@ Höhere Bundeslehranstalt für wirtschaftliche Berufe.
 (2) Bundes-Bildungsanstalten für Sozialpädagogik im Sinne des § 103 Abs. 4 führen die Bezeichnung „Bundesinstitut für Sozialpädagogik“.
 
 ## § 128a
-<!-- {"label":"§ 128a","id":"NOR40163194","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 128a","id":"NOR40169413","since":"2015-03-26","amended_by":"BGBl. I Nr. 38/2015"} -->
 
 **IIa. HAUPTSTÜCK**
 **Zweckgebundene Gebarung, Teilrechtsfähigkeit**
 **Schulraumüberlassung**
-§ 128a. (1) Die Leiter von Schulen oder Schülerheimen, die vom Bund erhalten werden, sind ermächtigt, Teile der Schul- bzw. der Heimliegenschaft samt Inventar für nichtschulische Zwecke an Dritte zu überlassen, sofern dadurch die Erfüllung der Aufgaben der österreichischen Schule (§ 2) nicht beeinträchtigt wird. Dabei sind Überlassungen für sportliche und künstlerische Zwecke sowie für Zwecke der Erwachsenenbildung und des Volksbüchereiwesens im Sinne des Bundes-Sportförderungsgesetzes 2013, BGBl. I Nr. 100/2013, des Kunstförderungsgesetzes, BGBl. Nr. 146/1988, und des Bundesgesetzes über die Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln, BGBl. Nr. 171/1973, jeweils in der geltenden Fassung, sowie Überlassungen für Zwecke im Rahmen der Teilrechtsfähigkeit gemäß § 128c vorrangig zu behandeln.
+§ 128a. (1) Die Leiter von Schulen oder Schülerheimen, die vom Bund erhalten werden, sind ermächtigt, Teile der Schul- bzw. der Heimliegenschaft samt Inventar für nichtschulische Zwecke an Dritte zu überlassen, sofern dadurch die Erfüllung der Aufgaben der österreichischen Schule (§ 2) nicht beeinträchtigt wird. Dabei sind Überlassungen für kreative, künstlerische, musische und sportliche Zwecke sowie für Zwecke der Erwachsenenbildung und des Volksbüchereiwesens im Sinne des Bundes-Sportförderungsgesetzes 2013, BGBl. I Nr. 100/2013, des Kunstförderungsgesetzes, BGBl. Nr. 146/1988, und des Bundesgesetzes über die Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln, BGBl. Nr. 171/1973, des Bundes-Jugendförderungsgesetzes, BGBl. I Nr. 126/2000, jeweils in der geltenden Fassung, sowie Überlassungen für Zwecke im Rahmen der Teilrechtsfähigkeit gemäß § 128c vorrangig zu behandeln.
 (2) Für die Überlassung von Teilen der Liegenschaft gemäß Abs. 1 ist ein mindestens angemessenes Entgelt (insbesondere Mietzins, Beiträge für den Betriebsaufwand, Umsatzsteuer) einzuheben.
 (3) Abweichend von Abs. 2 ist bei Überlassung von Teilen der Schulliegenschaft für Zwecke gemäß Abs. 1 zweiter Satz ein Beitrag in der Höhe des durch die Überlassung entstandenen Mehraufwandes einzuheben. § 22 des Bundes-Sportförderungsgesetzes 2013 betreffend die Überlassung gegen jederzeitigen Widerruf bleibt unberührt.
-(4) Abweichend von Abs. 2 und 3 kann bei Überlassung von Teilen der Schulliegenschaft für Zwecke, die im Interesse der Schule oder des Schülerheimes gelegen sind, ein Beitrag eingehoben werden, der den Betriebsaufwand nicht übersteigen darf.
+(4) Abweichend von Abs. 2 und 3 kann die Überlassung von Teilen der Schulliegenschaft für Zwecke, die im Interesse der Schule oder des Schülerheimes, insbesondere im kreativen, künstlerischen, musischen und sportlichen Bereich, gelegen sind, unentgeltlich erfolgen. Ein allenfalls dennoch eigehobener Überlassungsbeitrag darf jedoch den Betriebsaufwand nicht übersteigen.
 (5) Gemäß Abs. 2 bis 4 eingehobene Entgelte bzw. Beiträge sind im Sinne des § 36 des Bundeshaushaltsgesetzes 2013, BGBl. I Nr. 139/2009, in der geltenden Fassung, zweckgebunden vorrangig für die Bedeckung der durch die Überlassung entstandenen Mehrausgaben sowie weiters für andere Zwecke der Schule oder des Schülerheimes zu verwenden.
 (6) Sofern durch die Überlassung von Teilen der Schulliegenschaft gemäß Abs. 1 Mietverhältnisse begründet werden, unterliegen diese nicht den Bestimmungen des Mietrechtsgesetzes.
 
@@ -1294,7 +1294,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 (3) Die Anzahl der Klassen an öffentlichen Hauptschulen und an privaten Hauptschulen mit Öffentlichkeitsrecht, die als Neue Mittelschule geführt werden, darf ab den Schuljahren 2012/13 660 zusätzliche erste Klassen, 2013/2014 496 zusätzliche erste Klassen und 2014/15 314 zusätzliche erste Klassen im Bundesgebiet nicht überschreiten. Im Schuljahr 2015/16 ist die Neue Mittelschule an den restlichen ersten Klassen der Hauptschule zu führen, sodass mit Beginn des Schuljahres 2018/19 die Hauptschule durch die Neue Mittelschule ersetzt wird.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40163197","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 131","id":"NOR40169414","since":"2015-03-26","amended_by":"BGBl. I Nr. 38/2015"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 131. (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1390,9 +1390,7 @@ Verordnungen auf Grund der in Z 3 bis 6 genannten Bestimmungen können bereits v
 (21) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2008 treten wie folgt in Kraft bzw. außer Kraft:
 - 1. § 8 lit. j und k, § 8a Abs. 1 und 2, § 8e samt Überschrift (ausgenommen Abs. 3), § 10 Abs. 3 Z 1, § 16 Abs. 1 Z 1, § 33a Abs. 2, § 43 Abs. 1a, § 56 Abs. 3, § 99 Abs. 3 und § 107 Abs. 3 treten mit 1. September 2008 in Kraft,
 - 2. § 43 Abs. 1 tritt hinsichtlich der 1. und 2. Klassen (5. und 6. Schulstufe) mit 1. September 2008, hinsichtlich der 3. Klassen (7. Schulstufe) mit 1. September 2009 und hinsichtlich der 4. Klassen (8. Schulstufe) mit 1. September 2010 in Kraft,
-- 3. § 37 Abs. 3, § 59 Abs. 1 und § 62a samt Überschrift treten
-Hinsichtlich des 1. Semesters mit 1. September 2009,
-hinsichtlich des 2. Semesters mit 1. Februar 2010 und hinsichtlich der weiteren Semester jeweils mit 1. September und mit 1. Februar der Folgejahre semesterweise aufsteigend in Kraft,
+- 3. § 37 Abs. 3, § 59 Abs. 1 und § 62a samt Überschrift treten hinsichtlich des 1. Semesters mit 1. September 2009, hinsichtlich des 2. Semesters mit 1. Februar 2010 und hinsichtlich der weiteren Semester jeweils mit 1. September und mit 1. Februar der Folgejahre semesterweise aufsteigend in Kraft,
 - 4. § 9 Abs. 4 und § 10 Abs. 5 treten mit Ablauf des 31. August 2008 außer Kraft,
 - 5. (Grundsatzbestimmung) § 8e Abs. 3, § 12 Abs. 2a und 3, § 14 Abs. 1, § 18a samt Überschrift, § 21 samt Überschrift, § 27 Abs. 1, § 31 samt Überschrift, § 33 sowie der Entfall des § 14a samt Überschrift treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. Die Ausführungsgesetze sind binnen einem Jahr zu erlassen; sie sind hinsichtlich des § 8e Abs. 3, des § 27 Abs. 1 das Berufsvorbereitungsjahr (9. Schulstufe) betreffend und des § 33 für das Schuljahr 2008/09 und im Übrigen klassen- bzw. schulstufenweise aufsteigend so in Kraft zu setzen, dass sie hinsichtlich der §§ 14 und 21 für die 4. Klassen (4. und 8. Schulstufe) mit 1. September 2010 und hinsichtlich des § 27 Abs. 1 für die 4. und 8. Klassen (4. und 8. Schulstufe) mit 1. September 2011 wirksam werden.
 (22) § 7 Abs. 7 und § 7a Abs. 4 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2009 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
@@ -1423,6 +1421,10 @@ Verordnungen auf Grund der in Z 1, 2, 3, 5 und 6 genannten Bestimmungen können 
 - 2. § 8e Abs. 1 tritt mit 1. August 2014 in Kraft,
 - 3. (Verfassungsbestimmung) § 27a samt Überschrift tritt mit 1. August 2014 in Kraft,
 - 4. (Grundsatzbestimmung) § 8e Abs. 3, § 12 Abs. 3, § 14 Abs. 1, § 18a, § 21, § 21e, § 21h, § 31 und § 33 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. August 2014 in Kraft zu setzen.
+(31) Die nachstehend genannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2015 treten wie folgt in Kraft:
+- 1. § 2 Abs. 1 sowie § 128a Abs. 1 und 4 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. § 6 Abs. 4a, § 8 lit. j sublit. aa bis cc und § 42 Abs. 2a treten mit 1. September 2015 in Kraft,
+- 3. (Grundsatzbestimmung) § 13 Abs. 2a tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2015 in Kraft zu setzen.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR40136134","since":"2013-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
