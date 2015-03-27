@@ -547,7 +547,7 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 (4) Werden der FMA zwei oder mehrere Vorhaben betreffend den Erwerb oder die Erhöhung von qualifizierten Beteiligungen an ein und demselben Kreditinstitut angezeigt, so hat die FMA alle interessierten Erwerber auf nicht diskriminierende Art und Weise zu behandeln.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40168083","since":"2015-01-14","amended_by":"BGBl. I Nr. 18/2015"} -->
+<!-- {"label":"§ 21","id":"NOR40168085","since":"2015-03-27","amended_by":"BGBl. I Nr. 18/2015"} -->
 
 **Bewilligungen**
 § 21. (1) Eine besondere Bewilligung der FMA ist erforderlich:
@@ -566,7 +566,7 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 (4) Bei der Erteilung von Bewilligungen gemäß Abs. 1 Z 8 hat die FMA die Bestimmungen der GewO 1994 anzuwenden, sofern nicht in Z 1 bis 4 oder Abs. 5 und 6 Abweichendes angeordnet wird:
 - 1. Es besteht keine Versicherungs- und Garantiepflicht gemäß § 137c GewO 1994; bei Schadensfällen gemäß § 137c GewO 1994 haften Kreditinstitute mit ihren Eigenmitteln;
 - 2. § 137b GewO 1994 ist auf Geschäftsleiter von Kreditinstituten nicht anzuwenden;
-- 3. das dezentrale Gewerberegister gemäß § 365 GewO 1994 für die Tätigkeit von Kreditinstituten als Versicherungsvermittler ist von der FMA zu führen. Die FMA hat dem Bundesministerium für Wirtschaft und Arbeit unverzüglich alle Daten automationsunterstützt zu übermitteln, die für die Eintragung der Kreditinstitute in das zentrale Gewerberegister und das Versicherungsvermittlerregister (§ 365c GewO 1994) benötigt werden;
+- 3. die FMA hat unverzüglich alle Daten betreffend die Tätigkeit von Kreditinstituten als Versicherungsvermittler in das Gewerbeinformationssystem Austria – GISA (§ 365 GewO 1994) einzutragen; zu diesem Zweck und zur Wahrnehmung ihrer Aufsicht über die Tätigkeit von Kreditinstituten als Versicherungsvermittler ist der FMA ein gebühren- und kostenfreier Datenzugriff auf das GISA zu ermöglichen.
 - 4. § 137 Abs. 2a GewO 1994 ist auf Kreditinstitute nicht anzuwenden.
 Im übrigen haben Kreditinstitute die die Versicherungsvermittlung betreffenden Ausübungsbestimmungen der GewO 1994 einzuhalten.
 (5) Kreditinstitute, die unmittelbar vor In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 131/2004 die Tätigkeit der Versicherungsvermittlung allein auf der Grundlage des § 1 Abs. 3 BWG ausgeübt haben, haben dies der FMA innerhalb von sechs Monaten ab In-Kraft-Treten dieses Bundesgesetzes zum Zweck der Eintragung in das Gewerberegister und das Versicherungsvermittlerregister anzuzeigen. Dabei ist anzugeben, in welcher Form die Versicherungsvermittlung ausgeübt werden soll, ob dies als Nebengewerbe erfolgen soll und ob eine Berechtigung zum Empfang von Prämien oder von für den Kunden bestimmten Beträgen besteht. Erfolgt diese Anzeige nicht rechtzeitig, so darf die Tätigkeit der Versicherungsvermittlung nach Ablauf dieser Frist erst wieder auf Grund einer Bewilligung gemäß Abs. 1 Z 8 ausgeübt werden.
