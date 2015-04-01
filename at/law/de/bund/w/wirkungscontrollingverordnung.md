@@ -19,14 +19,14 @@ language_status: "official"
 § 1. Diese Verordnung regelt die Aufgaben und Instrumente sowie die Organisation des ressortübergreifenden Wirkungscontrolling. Des Weiteren regelt die Verordnung die Berichtspflichten der haushaltsleitenden Organe an die Bundeskanzlerin oder den Bundeskanzler (ressortübergreifende Wirkungscontrollingstelle).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40131049","since":"2011-07-30"} -->
+<!-- {"label":"§ 2","id":"NOR40169913","since":"2015-04-01","amended_by":"BGBl. II Nr. 68/2015"} -->
 
 **Ziele**
 § 2. (1) Zur Erreichung der Ziele der Haushaltsführung gemäß § 2 BHG 2013 und zur Einhaltung der Angaben zur Wirkungsorientierung im Bundesvoranschlag führt die Bundeskanzlerin oder der Bundeskanzler ein ressortübergreifendes Wirkungscontrolling durch, das die haushaltsleitenden Organe bei der Einrichtung und Durchführung des internen Wirkungscontrolling unterstützt.
 (2) Durch das ressortübergreifende Wirkungscontrolling sollen
 - 1. die haushaltsleitenden Organe bei der systematischen Planung der Angaben zur Wirkungsorientierung im Bundesvoranschlagsentwurf auch hinsichtlich des Ziels der tatsächlichen Gleichstellung von Frauen und Männern unterstützt,
 - 2. die Angaben zur Wirkungsorientierung im Bundesvoranschlagsentwurf nach der Verordnung gemäß § 41 Abs. 2 BHG 2013 dargestellt sowie die tatsächlichen Ergebnisse beurteilbar werden und
-- 3. Regelungsvorhaben gemäß § 17 Abs. 1 BHG 2013 (Entwürfe für Gesetze, Verordnungen, über- oder zwischenstaatliche Vereinbarungen, Vereinbarungen gemäß Art. 15a B-VG sowie sonstige rechtsetzende Maßnahmen grundsätzlicher Art gemäß § 16 BHG 2013) und Vorhaben von außerordentlicher finanzieller Bedeutung gemäß § 58 Abs. 2 BHG 2013 auf deren tatsächliche Zielerreichung sowie deren wesentliche Auswirkungen nach einheitlichen Grundsätzen evaluiert werden.
+- 3. Regelungsvorhaben gemäß § 17 Abs. 1 BHG 2013 (Entwürfe für Gesetze, Verordnungen, über- oder zwischenstaatliche Vereinbarungen, Vereinbarungen gemäß Art. 15a B-VG sowie sonstige rechtsetzende Maßnahmen grundsätzlicher Art gemäß § 16 BHG 2013) und Vorhaben von außerordentlicher finanzieller Bedeutung gemäß § 58 Abs. 2 BHG 2013, soweit sie nicht unter § 11 Abs. 1a der WFA-Grundsatz-Verordnung – WFA-GV, BGBl. II Nr. 498/2012, in der Fassung der Verordnung BGBl. II Nr. 67/2015 fallen, auf deren tatsächliche Zielerreichung sowie deren wesentliche Auswirkungen nach einheitlichen Grundsätzen evaluiert werden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40131050","since":"2011-07-30"} -->
@@ -57,14 +57,14 @@ language_status: "official"
 (6) Eine Anpassung der Angaben zur Wirkungsorientierung im Bundesvoranschlagsentwurf obliegt den haushaltsleitenden Organen. Wenn Empfehlungen der Bundeskanzlerin oder des Bundeskanzlers (ressortübergreifende Wirkungscontrollingstelle) nicht berücksichtigt werden, so hat das jeweilige haushaltsleitende Organ seine Vorgangsweise zu begründen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40131052","since":"2011-07-30"} -->
+<!-- {"label":"§ 5","id":"NOR40169914","since":"2015-04-01","amended_by":"BGBl. II Nr. 68/2015"} -->
 
 **Qualitätssicherung der Angaben zur Wirkungsorientierung bei Regelungsvorhaben und sonstigen Vorhaben**
 § 5. (1) Die Bundeskanzlerin oder der Bundeskanzler (ressortübergreifende Wirkungscontrollingstelle) hat die mit
 - 1. Regelungsvorhaben gemäß § 17 Abs. 1 BHG 2013,
-- 2. sonstigen rechtsetzenden Maßnahmen grundsätzlicher Art gemäß § 16 Abs. 2 BHG 2013 jedoch nur mit Gesamtaufwendungen von mehr als 10 Millionen Euro sowie
-- 3. Vorhaben von außerordentlicher finanzieller Bedeutung gemäß § 58 Abs. 2 BHG 2013 mit Gesamtaufwendungen von mehr als 10 Millionen Euro
-verbundenen Angaben zur Wirkungsorientierung auf deren Einklang mit den im § 41 Abs. 1 BHG 2013 genannten Qualitätskriterien sowie die Plausibilität der Annahmen zur Wesentlichkeit mit Ausnahme der finanziellen Auswirkungen zu überprüfen.
+- 2. sonstigen rechtsetzenden Maßnahmen grundsätzlicher Art gemäß § 16 Abs. 2 BHG 2013 jedoch nur mit Gesamtaufwendungen von mehr als 20 Millionen Euro sowie
+- 3. Vorhaben von außerordentlicher finanzieller Bedeutung gemäß § 58 Abs. 2 BHG 2013 mit Gesamtaufwendungen von mehr als 20 Millionen Euro
+verbundenen Angaben zur Wirkungsorientierung auf deren Einklang mit den im § 41 Abs. 1 BHG 2013 genannten Qualitätskriterien sowie die Plausibilität der Annahmen zur Wesentlichkeit mit Ausnahme der finanziellen Auswirkungen zu überprüfen. Dies gilt nicht in den Fällen einer vereinfachten wirkungsorientierten Folgenabschätzung gemäß § 10a WFA-GV in der Fassung der Verordnung BGBl. II Nr. 67/2015.
 (2) Hierfür haben die haushaltsleitenden Organe im Rahmen der wirkungsorientierten Folgenabschätzung gemäß § 17 BHG 2013 die Regelungs- oder Vorhabensziele, Indikatoren zur Beurteilung der Zielerreichung, die gewählten Maßnahmen, einen allfälligen Zusammenhang zu Maßnahmen und/oder Wirkungszielen im Bundesvoranschlag sowie die sonstigen wesentlichen Auswirkungen darzustellen und der Bundeskanzlerin oder dem Bundeskanzler (ressortübergreifende Wirkungscontrollingstelle) im Rahmen der Begutachtung, falls diese nicht stattfindet spätestens vor Wirksamwerden beziehungsweise Durchführung, zur Kenntnis zu bringen.
 (3) Ergibt die Prüfung der Bundeskanzlerin oder des Bundeskanzlers (ressortübergreifenden Wirkungscontrollingstelle), dass der Abs. 1 nicht eingehalten wird, so ist das jeweilige haushaltsleitende Organ darüber in Kenntnis zu setzen.
 (4) Eine Anpassung der mit Regelungsvorhaben und sonstigen Vorhaben verbundenen Angaben zur Wirkungsorientierung obliegt den haushaltsleitenden Organen. Wenn Empfehlungen der Bundeskanzlerin oder des Bundeskanzlers (ressortübergreifende Wirkungscontrollingstelle) nicht berücksichtigt werden, so hat das jeweilige haushaltsleitende Organ seine Vorgangsweise zu begründen.
