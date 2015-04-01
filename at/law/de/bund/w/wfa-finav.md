@@ -48,11 +48,11 @@ language_status: "official"
 - 3. Finanzielle-Auswirkungen-Rechner ist eine von der Bundesministerin für Finanzen oder vom Bundesminister für Finanzen zur Verfügung gestellte IT-Anwendung zur Abschätzung der finanziellen Auswirkungen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40145779","since":"2013-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40169953","since":"2015-04-01","amended_by":"BGBl. II Nr. 69/2015"} -->
 
 **2. Abschnitt**
 **Durchführung der Abschätzung der finanziellen Auswirkungen**
-§ 5. Die Abschätzung der finanziellen Auswirkungen ist im Rahmen der wirkungsorientierten Folgenabschätzung gemäß § 17 Abs. 2 BHG 2013 vorzunehmen und umfasst die Prüfung (§ 6), Berechnung (§§ 7 bis 9) und Ergebnisdarstellung (§ 10).
+§ 5. Die Abschätzung der finanziellen Auswirkungen ist im Rahmen der wirkungsorientierten Folgenabschätzung gemäß § 17 Abs. 2 BHG 2013 vorzunehmen und umfasst die Prüfung (§ 6), Berechnung (§ 8 und § 9) und Ergebnisdarstellung (§ 7 und § 10).
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40145780","since":"2013-01-01"} -->
@@ -77,16 +77,18 @@ language_status: "official"
 (5) Aufwendungen für die Erlassung oder den Beschluss eines Regelungsvorhabens, wie insbesondere Aufwendungen für die Erstellung eines Gesetzesentwurfes, das Begutachtungsverfahren und die Beschlussfassung durch das Parlament sind bei der Abschätzung der finanziellen Auswirkungen nicht zu berücksichtigen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40145781","since":"2013-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40169954","since":"2015-04-01","amended_by":"BGBl. II Nr. 69/2015"} -->
 
-**Vereinfachte Berechnung**
-§ 7. Regelungsvorhaben, deren Maßnahmen nicht mehr als 100 000 Euro an Gesamtaufwendungen und Anschaffungs- oder Herstellungskosten von Investitionen in einem Finanzjahr verursachen, sind gemäß Anlage 1 zu berechnen. Die detaillierte Berechnung der einzelnen Positionen gemäß § 6 Abs. 1 sowie die Schritte gemäß § 8 können entfallen.
+**Vereinfachte Darstellung**
+§ 7. (1) Die finanziellen Auswirkungen von Regelungsvorhaben und Vorhaben gemäß § 58 Abs. 2 BHG 2013, deren Maßnahmen unsaldiert nicht mehr als eine Million Euro an Aufwendungen, Minderaufwendungen, Anschaffungs- oder Herstellungskosten von Investitionen, Erträgen oder Mindererträgen verursachen, können vereinfacht dargestellt werden. Die Betragsgrenze ist bei Regelungsvorhaben auf den Zeitraum des laufenden Finanzjahrs und der nächsten vier Finanzjahre anzuwenden, bei Vorhaben gemäß § 58 Abs. 2 BHG 2013 auf die Gesamtlaufzeit des Vorhabens.
+(2) Bei der vereinfachten Darstellung sind die Aufwendungen, Anschaffungs- oder Herstellungskosten von Investitionen und Erträge anzugeben und es ist eine den Grundsätzen gemäß § 3 Abs. 2 entsprechende qualitative Erläuterung der finanziellen Auswirkungen vorzunehmen. Es ist darzulegen, dass die vereinfachte Darstellung anwendbar ist und wie die Bedeckung erfolgt. Für den Betrachtungszeitraum gilt der Zeitraum für die Betragsgrenze gemäß Abs.1. Die detaillierte Berechnung der einzelnen Positionen gemäß § 6 Abs. 1 sowie die Schritte gemäß § 8 können entfallen.
+(3) Falls langfristige finanzielle Auswirkungen gemäß § 9 zu erwarten sind, ist die vereinfachte Darstellung nicht zulässig.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40145782","since":"2013-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40169955","since":"2015-04-01","amended_by":"BGBl. II Nr. 69/2015"} -->
 
 **Berechnung**
-§ 8. (1) Für alle Regelungsvorhaben, die nicht unter § 7 fallen, und für alle Vorhaben gemäß § 58 Abs. 2 BHG 2013 ist zu ermitteln, wie hoch die finanziellen Auswirkungen der darin enthaltenen neuen Maßnahmen und allfälliger im Gegenzug entfallender bisheriger Maßnahmen zu beziffern sein werden. Dabei sind die Aufwendungen und Erträge und Veränderungen des Vermögens und der Fremdmittel gemäß Anlage 1 unsaldiert zu berechnen.
+§ 8. (1) Für alle Regelungsvorhaben und Vorhaben gemäß § 58 Abs. 2 BHG 2013, die nicht unter § 7 fallen, ist zu ermitteln, wie hoch die finanziellen Auswirkungen der darin enthaltenen neuen Maßnahmen und allfälliger im Gegenzug entfallender bisheriger Maßnahmen zu beziffern sein werden. Dabei sind die Aufwendungen und Erträge und Veränderungen des Vermögens und der Fremdmittel gemäß Anlage 1 unsaldiert zu berechnen.
 (2) Ausgehend von der Berechnung sind die Auswirkungen auf den Ergebnis-, den Finanzierungs- und den Vermögenshaushalt zu ermitteln.
 - 1. Im Ergebnishaushalt sind pro Finanzjahr die Summe aller Aufwendungen und Erträge je betroffener Aufwands- und Ertragsgruppe sowie das Nettoergebnis, das ist die Differenz der Summe der Erträge und Aufwendungen, zu berechnen.
 - 2. Im Finanzierungshaushalt sind die Aufwendungen und Erträge auf ihre Finanzierungswirksamkeit zu prüfen. Nicht finanzierungswirksame Aufwendungen und Erträge sind im Finanzierungshaushalt nicht zu berücksichtigen.
@@ -131,21 +133,24 @@ gewährleistet werden und ist nachvollziehbar zu erläutern. Es ist nachvollzieh
 § 12. Die Bundesministerin für Finanzen oder der Bundesminister für Finanzen stellt ein Instrument (Finanzielle-Auswirkungen-Rechner) sowie ein Handbuch für die Abschätzung der finanziellen Auswirkungen bereit. Das Instrument ist für die Durchführung und die Darstellung der Abschätzung der finanziellen Auswirkungen heranzuziehen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40145787","since":"2013-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40169956","since":"2015-04-01","amended_by":"BGBl. II Nr. 69/2015"} -->
 
 **3. Abschnitt**
 **Interne Evaluierung**
-§ 13. (1) Bei einer internen Evaluierung gemäß § 11 WFA-GV sind die tatsächlichen finanziellen Auswirkungen von Regelungsvorhaben und Vorhaben gemäß § 58 Abs. 2 BHG 2013 zu ermitteln und mit den Annahmen der Abschätzung der finanziellen Auswirkungen in der wirkungsorientierten Folgenabschätzung zu vergleichen.
+§ 13. (1) Bei einer internen Evaluierung gemäß § 11 WFA-GV sind die tatsächlichen finanziellen Auswirkungen von Regelungsvorhaben und Vorhaben gemäß § 58 Abs. 2 BHG 2013 zu ermitteln und mit den Annahmen der Abschätzung der finanziellen Auswirkungen in der wirkungsorientierten Folgenabschätzung zu vergleichen. Eine interne Evaluierung ist jedenfalls durchzuführen, wenn
+- 1. die finanziellen Auswirkungen gemäß Ergebnisdarstellung der wirkungsorientierten Folgenabschätzung unsaldiert die Betragsgrenze von 20 Millionen Euro an Aufwendungen, Minderaufwendungen, Anschaffungs- oder Herstellungskosten von Investitionen, Erträgen oder Mindererträgen überschreiten; die Betragsgrenze ist bei Regelungsvorhaben auf den Zeitraum des laufenden Finanzjahrs und der nächsten vier Finanzjahre anzuwenden, bei Vorhaben gemäß § 58 Abs. 2 BHG 2013 auf die Gesamtlaufzeit des Vorhabens; oder
+- 2. langfristige finanzielle Auswirkungen gemäß § 9 vorliegen oder
+- 3. Förderungen gemäß der Verordnung des Bundesministers für Finanzen über Allgemeine Rahmenrichtlinien für die Gewährung von Förderungen aus Bundesmitteln (ARR 2014), BGBl. II Nr. 208/2014, vorliegen. Die Bestimmungen des § 44 Abs. 1 und 2 ARR 2014 bleiben unberührt.
 (2) Für den Zeitpunkt und die Durchführung der internen Evaluierung der finanziellen Auswirkungen ist § 11 WFA-GV anzuwenden. Wesentliche Abweichungen gegenüber den in der wirkungsorientierten Folgenabschätzung berechneten Betragswerten sind je Aufwands- und Ertragsgruppe darzustellen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40145788","since":"2013-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40169957","since":"2015-04-01","amended_by":"BGBl. II Nr. 69/2015"} -->
 
 **4. Abschnitt**
 **Abschätzung der finanziellen Auswirkungen durch am Finanzausgleich beteiligte Gebietskörperschaften**
 § 14. (1) Die Bestimmungen dieses Abschnitts sind für die Berechnung und Darstellung der finanziellen Auswirkungen von Regelungsvorhaben gemäß den Bestimmungen der Art. 1 und 6 der Vereinbarung zwischen dem Bund, den Ländern und den Gemeinden über einen Konsultationsmechanismus und einen künftigen Stabilitätspakt der Gebietskörperschaften, BGBl. I Nr. 35/1999, anzuwenden.
-(2) Bei Gebietskörperschaften, deren Veranschlagung in einem Ergebnis- und Finanzierungshaushalt erfolgt, wird die Berechnung gemäß § 8 Abs. 1, 2, 4 und 6 vorgenommen. Für den Fall, dass die finanziellen Auswirkungen weniger als 100 000 Euro an Gesamtaufwendungen und Anschaffungs- oder Herstellungskosten von Investitionen in einem Finanzjahr verursachen, kann eine vereinfachte Berechnung gemäß § 7 gewählt werden.
-(3) Bei Gebietskörperschaften, deren Veranschlagung im Wege eines kameralen Budgets und daher nicht über einen Ergebnis- und Finanzierungshaushalt erfolgt, wird die Berechnung analog zur Vorgehensweise gemäß § 8 Abs. 1, 4 und 6 vorgenommen, wobei zuerst die kostenmäßigen Auswirkungen berechnet und darauf basierend die damit im Zusammenhang stehenden Einnahmen und Ausgaben abgeleitet werden. Für den Fall, dass die finanziellen Auswirkungen weniger als 100 000 Euro an Gesamtaufwendungen und Anschaffungs- oder Herstellungskosten von Investitionen in einem Finanzjahr verursachen, kann eine vereinfachte Berechnung gemäß § 7 gewählt werden.
+(2) Bei Gebietskörperschaften, deren Veranschlagung in einem Ergebnis- und Finanzierungshaushalt erfolgt, wird die Berechnung gemäß § 8 Abs. 1, 2, 4 und 6 vorgenommen. Für den Fall, dass die finanziellen Auswirkungen weniger als eine Million Euro an Aufwendungen, Minderaufwendungen, Anschaffungs- oder Herstellungskosten von Investitionen, Erträgen oder Mindererträgen innerhalb des laufenden Finanzjahrs und der nächsten vier Finanzjahre verursachen, kann eine vereinfachte Darstellung gemäß § 7 gewählt werden.
+(3) Bei Gebietskörperschaften, deren Veranschlagung im Wege eines kameralen Budgets und daher nicht über einen Ergebnis- und Finanzierungshaushalt erfolgt, wird die Berechnung analog zur Vorgehensweise gemäß § 8 Abs. 1, 4 und 6 vorgenommen, wobei zuerst die kostenmäßigen Auswirkungen berechnet und darauf basierend die damit im Zusammenhang stehenden Einnahmen und Ausgaben abgeleitet werden. Für den Fall, dass die finanziellen Auswirkungen weniger als eine Million Euro an Aufwendungen, Minderaufwendungen, Anschaffungs- oder Herstellungskosten von Investitionen, Erträgen oder Mindererträgen innerhalb des laufenden Finanzjahrs und der nächsten vier Finanzjahre verursachen, kann eine vereinfachte Darstellung gemäß § 7 gewählt werden.
 (4) Der Personalaufwand und die Personalkosten werden von Bund und Ländern mit den von der Bundesministerin für Finanzen oder dem Bundesminister für Finanzen festgelegten Werten für repräsentative Besoldungs- und Verwendungsgruppen des Bundes gemäß Anlage 2 berechnet, wobei ein Land für die Berechnung des Personalaufwands und der Personalkosten des eigenen Landes und seiner Gemeinden landeseigene Werte verwenden kann.
 (5) Die Darstellung der finanziellen Auswirkungen hat mit Hilfe des Finanzielle-Auswirkungen-Rechners zu erfolgen. Sofern ein Land den Finanzielle-Auswirkungen-Rechner nicht anwendet, ist eine der Ergebnisdarstellung des Finanzielle-Auswirkungen-Rechners gleichwertige Darstellung der finanziellen Auswirkungen vorzunehmen.
 
@@ -158,15 +163,9 @@ gewährleistet werden und ist nachvollziehbar zu erläutern. Es ist nachvollzieh
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Finanzen betreffend Richtlinien für die Ermittlung und Darstellung der finanziellen Auswirkungen neuer rechtsetzender Maßnahmen, BGBl. II Nr. 50/1999, außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40145790","since":"2013-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40169959","since":"2015-04-01","amended_by":"BGBl. II Nr. 69/2015"} -->
 
 **Anlage 1**
-Vereinfachte Berechnung gemäß § 7
-Es sind grundsätzlich die Definitionen und Berechnungsformeln der Aufwands- und Ertragsgruppen und der Vermögenswerte und Fremdmittel gemäß der Berechnung nach § 8 zugrunde zu legen. Bei der vereinfachten Berechnung
-– ist der Personalaufwand durch Angabe der Vollbeschäftigtenäquivalente anzugeben;
-– ist der arbeitsplatzbezogene betriebliche Sachaufwand mit 35% anzusetzen;
-– sind bei Investitionen Anschaffungstyp und –datum sowie die Anschaffungs- bzw. Herstellungskosten (Preis inkl. aller Inbetriebnahmekosten) anzugeben;
-– sind weitere Aufwendungen und Erträge mit ihrer Bezeichnung und dem jeweiligen Gesamtaufwand/-ertrag anzugeben.
 Berechnung gemäß § 8
 Personalaufwand
 Der Ermittlung des durchschnittlichen Personalaufwands gemäß Anlage 2 wurden insbesondere folgende Positionen zugrunde gelegt:
@@ -178,13 +177,13 @@ Der Ermittlung des durchschnittlichen Personalaufwands gemäß Anlage 2 wurden i
 - 6. Dotierung und Auflösung von Rückstellungen für Jubiläumszuwendungen und Abfertigungen und
 - 7. Leistungsprämien.
 Nicht zum Personalaufwand zählen
-- 1. Geldleistungen auf Grund von Ausbildungsverhältnissen (z.B. Verwaltungspraktika) und Lehrverhältnissen bis zum Ablauf der Weiterverwendungspflicht,
+- 1. Geldleistungen auf Grund von Ausbildungsverhältnissen (z. B. Verwaltungspraktika) und Lehrverhältnissen bis zum Ablauf der Weiterverwendungspflicht,
 - 2. Mittelverwendungen nach der Reisegebührenvorschrift 1955, BGBl. Nr. 133/1955,
 - 3. sonstige Aufwandsentschädigungen und
 - 4. Vorschüsse.
 Bei der Berechnung des Personalaufwands sind die Werte für den durchschnittlichen Personalaufwand gemäß Anlage 2 heranzuziehen, sofern nicht genauere Werte vorliegen. Die Daten werden jährlich vom Bundesministerium für Finanzen aktualisiert und im Bundesgesetzblatt II kundgemacht. Bei Berechnungen nach Z 1 (Tätigkeitsschritte, Fallzahl und Zeit) und Z 2 (Leistung und Vollbeschäftigtenäquivalente) ist anzugeben, in welcher Organisationseinheit der Personalaufwand anfällt. Die Berechnung erfolgt entweder
 - 1. durch detaillierte Analyse der einzelnen Tätigkeitsschritte und Angabe von Fallzahl und Zeit (Tage/Stunden/Minuten): Personalaufwand = Fallzahl
-/Dokumente/Bundesnormen/NOR40145790/image001.png
+/Dokumente/Bundesnormen/NOR40169959/image001.png
   Zeitaufwand je Tätigkeitsschritt/Leistung durchschnittlicher Personalaufwand je Verwendungs-/Entlohnungsgruppe je Zeiteinheit).
 Anzahl der Vollbeschäftigtenäquivalente = Zeitaufwand / durchschnittlicher Zeitaufwand pro Vollbeschäftigungsäquivalent; oder
 - 2. durch Angabe der Leistung und der dafür notwendigen Vollbeschäftigtenäquivalente:
@@ -201,7 +200,7 @@ Sonstiger betrieblicher Sachaufwand
 Gesondert zu berechnen sind sonstige betriebliche Sachaufwände, die nicht als laufende Verwaltungssachaufwendungen und Verwaltungsgemeinkosten für einen typischen Büroarbeitsplatz zählen, wie zum Beispiel besonderer Materialaufwand, Instandhaltung, besondere Aus- und Weiterbildungsmaßnahmen, Aufwandsentschädigungen oder Vergütungen oder jene, die über die laufenden Verwaltungssachaufwendungen und Verwaltungsgemeinkosten hinausgehen. Bei der Berechnung von Mieten können die in Anlage 3 ersichtlichen Werte pro Quadratmeter herangezogen werden. Die Daten werden jährlich vom Bundesministerium für Finanzen aktualisiert und im Bundesgesetzblatt II kundgemacht. Die der Berechnung zugrunde liegenden Bezugsgrößen sind nachvollziehbar zu beschreiben.
 Die Berechnung hat nach folgender Formel zu erfolgen:
 Sonstiger betrieblicher Sachaufwand = Menge
-/Dokumente/Bundesnormen/NOR40145790/image002.png
+/Dokumente/Bundesnormen/NOR40169959/image002.png
 Preis
 davon Werkleistungen
 Werkleistungen sind zwar Teil des betrieblichen Sachaufwands, jedoch von diesem getrennt zu berechnen und darzustellen. Werkleistungen sind Aufwendungen für konkrete Fremdleistungen, die Inhalt von Vertragsverhältnissen mit Dritten sind. Darunter fallen unter anderem Entgelte für Leistungen persönlicher Dienste, Rechts- und Beratungsaufwand, IT-Aufwand sowie sonstige Leistungen. Typische Werkleistungen sind zB externe Studien oder Beratungsleistungen. Die zugrunde liegenden Bezugsgrößen, wie Leistungseinheiten oder Tagsätze, sind nachvollziehbar zu beschreiben.
@@ -225,7 +224,7 @@ Bei der Berechnung sind folgende Informationen zu erheben:
 - 4. Anschaffungsdatum und/oder Verkaufsdatum
 - 5. Anschaffungs- bzw. Herstellungskosten (Preis inkl. aller Inbetriebnahmekosten) bzw. Verkaufspreis
 - 6. Zahlungsprofil
-Anschaffungskosten setzen sich zusammen aus den Kosten des Erwerbs, wie z.B. Anschaffungspreis inklusive der Einfuhrzölle, Transportkosten, Abwicklungskosten sowie nicht erstattungsfähige Umsatzsteuern abzüglich Anschaffungskostenminderungen, wie Rabatte, Skonti und gegebenenfalls Fremdwährungsdifferenzen. Zu den Herstellungskosten zählen sämtliche Kosten im Zusammenhang mit der Herstellung eines Vermögenswertes, seiner Erweiterung oder über seinen ursprünglichen Zustand hinausgehenden wesentlichen Änderungen. Erhaltungsaufwendungen zählen nicht zu den Herstellungskosten.
+Anschaffungskosten setzen sich zusammen aus den Kosten des Erwerbs, wie z. B. Anschaffungspreis inklusive der Einfuhrzölle, Transportkosten, Abwicklungskosten sowie nicht erstattungsfähige Umsatzsteuern abzüglich Anschaffungskostenminderungen, wie Rabatte, Skonti und gegebenenfalls Fremdwährungsdifferenzen. Zu den Herstellungskosten zählen sämtliche Kosten im Zusammenhang mit der Herstellung eines Vermögenswertes, seiner Erweiterung oder über seinen ursprünglichen Zustand hinausgehenden wesentlichen Änderungen. Erhaltungsaufwendungen zählen nicht zu den Herstellungskosten.
 Die Abschreibung von materiellen und immateriellen Vermögenswerten hat linear über die einheitlich für den Bund festgesetzten gewöhnlichen Nutzungsdauern zu erfolgen. Die Abschreibung ist monatlich zu errechnen. Die Abschreibung ist als betrieblicher Sachaufwand auszuweisen und wie folgt zu berechnen:
 Jährliche Abschreibung = Anschaffungs- und Herstellkosten / gewöhnliche Nutzungsdauer.
 Finanzaufwand
@@ -256,13 +255,13 @@ Folgende Erträge sind anzusetzen:
 - – Sonstige Erträge: Geldstrafen, Aktivierte Eigenleistungen, Bestandsvermehrungen im kurzfristigen Vermögen, Wertaufholungen von Anlagen, Erträge aus Währungsdifferenzen, Erträge aus dem Abgang von Sachanlagen, Erträge aus Sozialbeiträgen, Erträge aus der Auflösung von Rückstellungen, übrige sonstige Erträge
 Die Berechnung hat nach folgender Formel zu erfolgen:
 Erträge aus der operativen Verwaltungstätigkeit und Transfers = Menge
-/Dokumente/Bundesnormen/NOR40145790/image002.png
+/Dokumente/Bundesnormen/NOR40169959/image002.png
 durchschnittlicher Ertrag
 Finanzerträge
 Finanzerträge umfassen Erträge aus Zinsen, Erträge aus Zinsen aus Währungstauschverträgen und sonstigen derivativen Finanzinstrumenten, Dividenden und ähnliche Gewinnausschüttungen, Sonderdividenden, Erträge aus dem Abgang von Finanzanlagevermögen, Erträge aus der Bewertung von Beteiligungen und sonstige Finanzerträge.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40161568","since":"2014-03-20","amended_by":"BGBl. II Nr. 61/2014"} -->
+<!-- {"label":"Anl. 2","id":"NOR40169960","since":"2015-04-01","amended_by":"BGBl. II Nr. 69/2015"} -->
 
 **Anlage 2**
 Folgende Werte sind für die Valorisierungen für den Personalaufwand heranzuziehen:
@@ -270,98 +269,97 @@ Folgende Werte sind für die Valorisierungen für den Personalaufwand heranzuzie
 | Jahr | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | Wert | 1,02 | 1,02 | 1,02 | 1,02 | 1,02 | 1,02 |
 Folgende Werte sind für die Berechnung des Personalaufwands heranzuziehen:
-| Durchschnittlicher Personalaufwand 2013 |
+| Durchschnittlicher Personalaufwand 2014 |
 | in € pro Jahr – ohne kalkulatorische Zuschläge |
 | Leist-ungen | KLR | Leistungs-stunden | Aufwand |
-| Norm-kosten-gruppe | Bezeichnung | Verwendungsgruppe / Entlohnungsgruppe | pro Jahr | 2013 |
+| Norm-kosten-gruppe | Bezeichnung | Verwendungsgruppe / Entlohnungsgruppe | pro Jahr | 2014 |
 | Allgemeine Verwaltung |
-| LBVH1 | VD-Höherer Dienst 1 | A1/7-A1/9; A: DK IX | 1.680 | 165.641 |
-| LBVH2 | VD-Höherer Dienst 2 | A1/5-A1/6; A: DK VI-VIII; PF 1/S | 1.680 | 113.387 |
-| LBVH3 | VD-Höherer Dienst 3 | A1/GL-A1/4; A: DK III-V; PF 1 | 1.680 | 93.289 |
-| LBVG1 | VD-Gehob. Dienst 1 | A2/7-A2/8; B: DK VII; PF 2/S | 1.680 | 81.805 |
-| LBVG2 | VD-Gehob. Dienst 2 | A2/5-A2/6; B: DK V-VI; PF 2/1-2 | 1.680 | 72.710 |
-| LBVG3 | VD-Gehob. Dienst 3 | A2/GL-A2/4; B: DK III-IV; PF 2/3 und 3b; PF 3 | 1.680 | 64.482 |
-| LBVF0 | VD-Fachdienst | A3; C; P1; PF 4-PF 5 | 1.680 | 47.777 |
-| LBVS0 | VD-Sonst.Dienste | A4-A7; D, E; P2-P5; PF 6 | 1.680 | 37.106 |
-| LVVH1 | VB-VD-Höh. Dienst 1 | v1/5-v1/7 | 1.680 | 136.446 |
-| LVVH2 | VB-VD-Höh. Dienst 2 | v1/4 | 1.680 | 92.394 |
-| LVVH3 | VB-VD-Höh. Dienst 3 | v1/1-v1/3; a | 1.680 | 69.570 |
-| LVVG1 | VB-VD-Gehob. Dienst1 | v2/5-v2/6 | 1.680 | 64.544 |
-| LVVG2 | VB-VD-Gehob. Dienst2 | v2/4 | 1.680 | 57.614 |
-| LVVG3 | VB-VD-Gehob. Dienst3 | v2/1-v2/3; b | 1.680 | 48.191 |
-| LVVF0 | VB-VD-Fachdienst | v3; c; h1, p1 | 1.680 | 40.497 |
-| LVVS0 | VB-VD-Sonst.Dienste | v4-v5, d, e; h2-h5, p2-p5; ORGSTA | 1.680 | 32.804 |
+| LBVH1 | VD-Höherer Dienst 1 | A1/7-A1/9; A: DK IX | 1.680 | 167.440 |
+| LBVH2 | VD-Höherer Dienst 2 | A1/5-A1/6; A: DK VI-VIII; PF 1/S | 1.680 | 117.242 |
+| LBVH3 | VD-Höherer Dienst 3 | A1/GL-A1/4; A: DK III-V; PF 1 | 1.680 | 95.983 |
+| LBVG1 | VD-Gehob. Dienst 1 | A2/7-A2/8; B: DK VII; PF 2/S | 1.680 | 83.576 |
+| LBVG2 | VD-Gehob. Dienst 2 | A2/5-A2/6; B: DK V-VI; PF 2/1-2 | 1.680 | 74.269 |
+| LBVG3 | VD-Gehob. Dienst 3 | A2/GL-A2/4; B: DK III-IV; PF 2/3 und 3b; PF 3 | 1.680 | 66.166 |
+| LBVF0 | VD-Fachdienst | A3; C; P1; PF 4-PF 5 | 1.680 | 49.093 |
+| LBVS0 | VD-Sonst.Dienste | A4-A7; D, E; P2-P5; PF 6 | 1.680 | 37.930 |
+| LVVH1 | VB-VD-Höh. Dienst 1 | v1/5-v1/7 | 1.680 | 139.700 |
+| LVVH2 | VB-VD-Höh. Dienst 2 | v1/4 | 1.680 | 93.490 |
+| LVVH3 | VB-VD-Höh. Dienst 3 | v1/1-v1/3; a | 1.680 | 70.658 |
+| LVVG1 | VB-VD-Gehob. Dienst1 | v2/5-v2/6 | 1.680 | 66.140 |
+| LVVG2 | VB-VD-Gehob. Dienst2 | v2/4 | 1.680 | 58.535 |
+| LVVG3 | VB-VD-Gehob. Dienst3 | v2/1-v2/3; b | 1.680 | 49.538 |
+| LVVF0 | VB-VD-Fachdienst | v3; c; h1, p1 | 1.680 | 41.252 |
+| LVVS0 | VB-VD-Sonst.Dienste | v4-v5, d, e; h2-h5, p2-p5; ORGSTA | 1.680 | 33.404 |
 | Sonderverträge |
-| LVAH2 | VB-A-Höh. Dienst 2 | SV 1 | 1.680 | 109.355 |
-| LVAH3 | VB-A-Höh. Dienst 3 | SV 2 | 1.680 | 92.703 |
-| LVAG1 | VB-A-Gehob. Dienst 1 | SV 3 | 1.680 | 72.725 |
-| LVAG3 | VB-A-Gehob. Dienst 3 | SV 4, SV 5 | 1.680 | 63.507 |
-| LVAF0 | VB-A-Fachdienst | SV 6, SV 7 | 1.680 | 48.803 |
+| LVAH2 | VB-A-Höh. Dienst 2 | SV 1 | 1.680 | 109.793 |
+| LVAH3 | VB-A-Höh. Dienst 3 | SV 2 | 1.680 | 93.779 |
+| LVAG1 | VB-A-Gehob. Dienst 1 | SV 3 | 1.680 | 73.094 |
+| LVAG3 | VB-A-Gehob. Dienst 3 | SV 4, SV 5 | 1.680 | 64.631 |
+| LVAF0 | VB-A-Fachdienst | SV 6, SV 7 | 1.680 | 52.774 |
 | Richter / Staatsanwälte |
-| LBRH1 | RS-Höherer Dienst 1 | R 3, St 3; R III, Sta III; Richter d.OGH; FG-RI, FG-STA | 1.720 | 153.844 |
-| LBRH2 | RS-Höh. Dienst 2 | R 2, St 2; R II, Sta II; Richter d.OLG; Oberstaatsanw. | 1.720 | 120.776 |
-| LBRH3 | RS-Höh. Dienst 3 | R 1a, R 1b, St 1; Ri I, Sta I; Richter d.BG/GH1; Staatsanw. | 1.720 | 94.139 |
-| LSRH3 | S-RS-Höh. Dienst 3 | Richteramtsanw | 1.680 | 39.659 |
+| LBRH1 | RS-Höherer Dienst 1 | R 3, St 3; R III, Sta III; Richter d.OGH; FG-RI, FG-STA | 1.720 | 155.796 |
+| LBRH2 | RS-Höh. Dienst 2 | R 2, St 2; R II, Sta II; Richter d.OLG; Oberstaatsanw. | 1.720 | 122.227 |
+| LBRH3 | RS-Höh. Dienst 3 | R 1a, R 1b, St 1; Ri I, Sta I; Richter d.BG/GH1; Staatsanw. | 1.720 | 97.510 |
+| LSRH3 | S-RS-Höh. Dienst 3 | Richteramtsanw | 1.680 | 40.444 |
 | Lehrer |
-| LBLH1 | LS-Höh. Dienst 1 | FI1, L1-§71, SI1, S1, | 1.680 | 108.995 |
-| LBLH2 | LS-Höh. Dienst 2 | LPA, L1-Direktor | 1.680 | 109.863 |
-| LBLH3 | LS-Höh. Dienst 3 | L1/übrige | 1.680 | 91.015 |
-| LBLG1 | LS-Gehob. Dienst 1 | SI2, FI2, S2, L2A2-§71, L2B1-§71, L2A2/Direktor, FI2-L1, FI2-L2A2, FI2-L2A1 | 1.680 | 98.662 |
-| LBLG2 | LS-Gehob. Dienst 2 | L2A1, L2A2/übrige | 1.680 | 77.399 |
-| LBLG3 | LS-Gehob. Dienst 3 | L2B1, L2B2 | 1.680 | 59.989 |
-| LVLH1 | VB-LS-Höh. Dienst 1 | FI1, l1-§71, SI1 | 1.680 | 90.143 |
-| LVLH2 | VB-LS-Höh. Dienst 2 | lpa, l1-Direktor | 1.680 | 82.620 |
-| LVLH3 | VB-LS-Höh. Dienst 3 | l1/übrige | 1.680 | 66.648 |
-| LVLG2 | VB-LS-Gehob.Dienst 2 | l2a1, l2a2 | 1.680 | 60.402 |
-| LVLG3 | VB-LS-Gehob. Dienst 3 | l2b1, l2b2 | 1.680 | 41.093 |
-| LVLF0 | VB-LS-Fachdienst | l3 | 1.680 | 36.974 |
+| LBLH1 | LS-Höh. Dienst 1 | FI1, L1-§71, SI1, S1, | 1.680 | 112.012 |
+| LBLH2 | LS-Höh. Dienst 2 | LPA, L1-Direktor | 1.680 | 106.454 |
+| LBLH3 | LS-Höh. Dienst 3 | L1/übrige | 1.680 | 92.059 |
+| LBLG1 | LS-Gehob. Dienst 1 | SI2, FI2, S2, L2A2-§71, L2B1-§71, L2A2/Direktor, FI2-L1, FI2-L2A2, FI2-L2A1 | 1.680 | 100.973 |
+| LBLG2 | LS-Gehob. Dienst 2 | L2A1, L2A2/übrige | 1.680 | 78.042 |
+| LBLG3 | LS-Gehob. Dienst 3 | L2B1, L2B2 | 1.680 | 61.103 |
+| LVLH1 | VB-LS-Höh. Dienst 1 | FI1, l1-§71, SI1 | 1.680 | 90.964 |
+| LVLH2 | VB-LS-Höh. Dienst 2 | lpa, l1-Direktor | 1.680 | 78.971 |
+| LVLH3 | VB-LS-Höh. Dienst 3 | l1/übrige | 1.680 | 68.175 |
+| LVLG2 | VB-LS-Gehob.Dienst 2 | l2a1, l2a2 | 1.680 | 61.890 |
+| LVLG3 | VB-LS-Gehob. Dienst 3 | l2b1, l2b2 | 1.680 | 41.702 |
+| LVLF0 | VB-LS-Fachdienst | l3 | 1.680 | 36.145 |
 | Exekutivdienst |
-| LBEG1 | ED-Gehob. Dienst 1 | E1/7-E1/11; W 1 | 1.680 | 95.992 |
-| LBEG2 | ED-Gehob. Dienst 2 | E1/3-E1/6 | 1.680 | 91.148 |
-| LBEG3 | ED-Gehob. Dienst 3 | E1/GL-E1/2 | 1.680 | 71.997 |
-| LBEF0 | ED-Fachdienst | E2a; W 2 | 1.680 | 67.085 |
-| LBES0 | ED-Sonst.Dienste | E2b, E2c | 1.680 | 55.086 |
-| LVES0 | VB-ED-Sonst.Dienste | VB-Wachdienst, SV/Aspirant | 1.680 | 25.880 |
+| LBEG1 | ED-Gehob. Dienst 1 | E1/7-E1/11; W 1 | 1.680 | 97.965 |
+| LBEG2 | ED-Gehob. Dienst 2 | E1/3-E1/6 | 1.680 | 91.999 |
+| LBEG3 | ED-Gehob. Dienst 3 | E1/GL-E1/2 | 1.680 | 72.747 |
+| LBEF0 | ED-Fachdienst | E2a; W 2 | 1.680 | 67.745 |
+| LBES0 | ED-Sonst.Dienste | E2b, E2c | 1.680 | 55.350 |
+| LVES0 | VB-ED-Sonst.Dienste | VB-Wachdienst, SV/Aspirant | 1.680 | 26.392 |
 | Militärdienst |
-| LBMH1 | MD-Höh. Dienst 1 | M BO 1/7-M BO 1/9; H1: DK IX | 1.720 | 150.542 |
-| LBMH2 | MD-Höh. Dienst 2 | M BO 1/5-M BO 1/6; M ZO 1/5-M ZO 1/6; H1: DK V-VIII | 1.720 | 119.490 |
-| LBMH3 | MD-Höh. Dienst 3 | M BO 1/GL- M BO 1/4; M ZO 1/GL-M ZO 1/4; H1: DK III-IV | 1.720 | 98.146 |
-| LBMG1 | MD-Gehob. Dienst 1 | M BO 2/7-M BO 2/9; M ZO 2/7-M ZO 2/9; H2: DK VII-VIII | 1.720 | 89.237 |
-| LBMG2 | MD-Gehob. Dienst 2 | M BO 2/5-M BO 2/6; M ZO 2 /5-M ZO 2/6; H2: DK V-VI | 1.720 | 77.093 |
-| LBMG3 | MD-Gehob. Dienst 3 | M BO 2/GL-M BO 2/4; M ZO 2 /GL-M ZO 2/4; H2: DK III-IV | 1.720 | 60.322 |
-| LBMF0 | MD-Fachdienst | M BUO 1; M ZUO 1; UO-C; UO-P1 | 1.720 | 51.361 |
-| LBMS0 | MD-Sonst.Dienste | M BUO 2; M ZUO 2, M ZCh; UO-D; UO-P2 bis UO-P3 | 1.720 | 39.288 |
-| LVMH2 | VB-MD-Höh. Dienst 2 | MD/MP/GL – MD/MP/2 | 1.720 | 115.590 |
-| LVMF0 | VB-MD-Fachdienst | VB I/UO-c, VB II/UO-p1, KIOP | 1.720 | 42.009 |
-| LVMS0 | VB-MD-Sonst.Dienste | VB I/UO-d u. e, VB II/UO p2-p5 | 1.720 | 53.697 |
+| LBMH1 | MD-Höh. Dienst 1 | M BO 1/7-M BO 1/9; H1: DK IX | 1.720 | 153.417 |
+| LBMH2 | MD-Höh. Dienst 2 | M BO 1/5-M BO 1/6; M ZO 1/5-M ZO 1/6; H1: DK V-VIII | 1.720 | 123.069 |
+| LBMH3 | MD-Höh. Dienst 3 | M BO 1/GL- M BO 1/4; M ZO 1/GL-M ZO 1/4; H1: DK III-IV | 1.720 | 99.385 |
+| LBMG1 | MD-Gehob. Dienst 1 | M BO 2/7-M BO 2/9; M ZO 2/7-M ZO 2/9; H2: DK VII-VIII | 1.720 | 91.547 |
+| LBMG2 | MD-Gehob. Dienst 2 | M BO 2/5-M BO 2/6; M ZO 2 /5-M ZO 2/6; H2: DK V-VI | 1.720 | 78.399 |
+| LBMG3 | MD-Gehob. Dienst 3 | M BO 2/GL-M BO 2/4; M ZO 2 /GL-M ZO 2/4; H2: DK III-IV | 1.720 | 60.369 |
+| LBMF0 | MD-Fachdienst | M BUO 1; M ZUO 1; UO-C; UO-P1 | 1.720 | 51.536 |
+| LBMS0 | MD-Sonst.Dienste | M BUO 2; M ZUO 2, M ZCh; UO-D; UO-P2 bis UO-P3 | 1.720 | 39.176 |
+| LVMH2 | VB-MD-Höh. Dienst 2 | MD/MP/GL – MD/MP/2 | 1.720 | 115.921 |
+| LVMF0 | VB-MD-Fachdienst | VB I/UO-c, VB II/UO-p1, KIOP | 1.720 | 41.664 |
+| LVMS0 | VB-MD-Sonst.Dienste | VB I/UO-d u. e, VB II/UO p2-p5 | 1.720 | 55.261 |
 | Krankendienst |
-| LBKG3 | KD-Gehob. Dienst 3 | K 1, K 2 | 1.680 | 61.778 |
-| LBKF0 | KD-Fachdienst | K 3, K 4, K 5 | 1.680 | 58.307 |
-| LBKS0 | KD-Sonst.Dienste | K 6 | 1.680 | 39.085 |
-| LVKG3 | VB-KD-Gehob. Dienst 3 | k 1, k 2 | 1.680 | 52.268 |
-| LVKF0 | VB-KD-Fachdienst | k 3, k 4, k 5 | 1.680 | 51.929 |
-| LVKS0 | VB-KD-Sonst. Dienst | k 6 | 1.680 | 41.197 |
-| sonstige Dienste |
-| LSSS0 | S-VD-Sonst.Dienste | Aushilfsbedienstete: Kraftfahrer, VM.Arb., Ersatzbedienstete; Surplacekräfte | 1.680 | 38.322 |
+| LBKG3 | KD-Gehob. Dienst 3 | K 1, K 2 | 1.680 | 63.645 |
+| LBKF0 | KD-Fachdienst | K 3, K 4, K 5 | 1.680 | 58.488 |
+| LBKS0 | KD-Sonst.Dienste | K 6 | 1.680 | 39.845 |
+| LVKG3 | VB-KD-Gehob. Dienst 3 | k 1, k 2 | 1.680 | 53.441 |
+| LVKF0 | VB-KD-Fachdienst | k 3, k 4, k 5 | 1.680 | 53.318 |
+| LVKS0 | VB-KD-Sonst. Dienst | k 6 | 1.680 | 42.400 |
+Quelle: MIS
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40161569","since":"2014-03-20","amended_by":"BGBl. II Nr. 61/2014"} -->
+<!-- {"label":"Anl. 3","id":"NOR40169961","since":"2015-04-01","amended_by":"BGBl. II Nr. 69/2015"} -->
 
 **Anlage 3**
 **Büroflächen-Mieten**
-**Werte für 2013**
+**Werte für 2014**
 **€/m²**
 | einfacher Nutzungswert | guter Nutzungswert | sehr guter Nutzungswert |
-| Wien (1. Bez.) | 11,7 | 15,3 | 22,8 |
-| St. Pölten | 4,4 | 6,3 | 8,6 |
-| Graz-Stadt | 6,3 | 8,3 | 10,9 |
-| Linz-Stadt | 5,7 | 8,0 | 10,5 |
-| Salzburg-Stadt | 6,5 | 8,5 | 12,8 |
-| Innsbruck-Stadt | 6,3 | 8,5 | 10,8 |
-| Klagenfurt-Stadt | 4,7 | 6,5 | 9,3 |
-| Bregenz | 5,9 | 8,0 | 10,1 |
-| Eisenstadt | 5,8 | 7,9 | 9,3 |
-| Durchschnitt | 6,4 | 8,6 | 11,7 |
+| Wien (1. Bez.) | 12,0 | 15,1 | 20,2 |
+| St. Pölten | 4,5 | 6,1 | 9,2 |
+| Graz-Stadt | 6,1 | 8,1 | 10,4 |
+| Linz-Stadt | 5,8 | 7,9 | 10,2 |
+| Salzburg-Stadt | 6,9 | 9,0 | 12,9 |
+| Innsbruck-Stadt | 6,8 | 8,9 | 11,4 |
+| Klagenfurt-Stadt | 5,1 | 6,8 | 9,4 |
+| Bregenz | 6,4 | 8,6 | 11,0 |
+| Eisenstadt | 6,0 | 8,8 | 10,8 |
+| Durchschnitt | 6,6 | 8,8 | 11,7 |
 | Ausland | s. Wien | s. Wien | s. Wien |
 Anmerkung: Werte ohne Betriebskosten und Umsatzsteuer
-Quelle: Immobilien-Preisspiegel 2013 der Wirtschaftskammer
+Quelle: Immobilien-Preisspiegel 2014 der Wirtschaftskammer
