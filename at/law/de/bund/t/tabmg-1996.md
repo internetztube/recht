@@ -57,7 +57,7 @@ language_status: "official"
 (4) Werden ausschließlich Kau- und Schnupftabake gehandelt, darf die Bewilligung zum Großhandel außerdem nur erteilt werden, wenn der Bewerber ordnungsgemäß kaufmännische Bücher führt, rechtzeitig Jahresabschlüsse aufstellt und gegen seine steuerliche Zuverlässigkeit keine Bedenken bestehen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12054688","since":"1996-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40166810","since":"2015-04-01","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 **Erteilung und Erlöschen der Bewilligung zum Großhandel**
 § 7. (1) Die Erteilung der Bewilligung zum Großhandel mit Tabakerzeugnissen obliegt dem Bundesminister für Finanzen. Er kann notwendige Ermittlungen auch durch die ihm unterstellten Behörden vornehmen lassen.
@@ -69,17 +69,18 @@ language_status: "official"
 - 3. durch Erlöschen der Bewilligung zur Führung eines Steuerlagers oder der Bewilligung als berechtigter Empfänger.
 (5) Die Bewilligung ist zu widerrufen:
 - 1. wenn nachträglich Tatsachen eingetreten sind, bei deren Vorliegen im Zeitpunkt der Erteilung der Bewilligung der Antrag abzuweisen gewesen wäre;
-- 2. wenn der Großhändler gegen Bestimmungen des Abs. 3 oder der §§ 8 bis 10 verstößt und der Verstoß geeignet ist, massive Wettbewerbsverzerrungen oder eine wesentliche Beeinträchtigung von Monopolinteressen zu bewirken.
+- 2. wenn nachträglich Tatsachen hervorkommen, bei deren Kenntnis vor der Erteilung der Bewilligung der Antrag abzuweisen gewesen wäre;
+- 3. wenn der Großhändler gegen Bestimmungen des Abs. 3 oder der §§ 8 bis 10 verstößt oder Verpflichtungen, die sich aus der Bewilligung ergeben, nicht einhält und der Verstoß geeignet ist, massive Wettbewerbsverzerrungen oder eine wesentliche Beeinträchtigung von Monopolinteressen zu bewirken.
 (6) Das Bundesministerium für Finanzen hat dem Bundesgremium der Tabaktrafikanten und der Monopolverwaltung GmbH über jede erteilte Bewilligung, ausgenommen jene, die nicht zur Belieferung von Tabaktrafikanten mit Tabakerzeugnissen berechtigen, Name und die für Zustellungen maßgebliche Geschäftsanschrift des Bewilligungsinhabers sowie jede diesbezügliche Änderung und das Erlöschen der Bewilligung bekanntzugeben.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40094360","since":"2008-01-01","amended_by":"BGBl. I Nr. 105/2007"} -->
+<!-- {"label":"§ 8","id":"NOR40166811","since":"2015-04-01","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 **Pflichten des Großhändlers**
-§ 8. (1) Der Großhändler hat Tabakerzeugnisse, die er im Monopolgebiet an Tabaktrafikanten abgeben will, nach Maßgabe der vorhandenen Bestände auf Bestellung allen Tabaktrafikanten zu den gleichen Bedingungen zu liefern. Für alle Bestellungen in üblichen Gebindegrößen besteht eine Lieferverpflichtung. Die Lieferungen haben spätestens innerhalb von drei Wochen ab Bestellungseingang zu erfolgen.
+§ 8. (1) Der Großhändler hat Tabakerzeugnisse, die er im Monopolgebiet an Tabaktrafikanten abgeben will, nach Maßgabe der vorhandenen Bestände auf Bestellung allen Tabaktrafikanten zu den gleichen Bedingungen zu liefern. Für alle Bestellungen in üblichen Gebindegrößen besteht eine Lieferverpflichtung. Die Lieferungen haben spätestens innerhalb von zwei Wochen ab Bestellungseingang zu erfolgen.
 (2) Die entgeltliche Abgabe von Tabakerzeugnissen durch Großhändler an Verbraucher ist verboten, ausgenommen in den Fällen, in denen eine tabaksteuerfreie Abgabe zulässig ist.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 186/1998)
-(4) Der Großhändler hat, ausgenommen im Falle der Selbstabholung, auf seine Kosten und auf seine Gefahr die Lieferung an Tabaktrafikanten an den Standort der Tabaktrafik auszuführen. Kosten für die Zustellung dürfen dann in Rechnung gestellt werden, wenn die Summe der Kleinverkaufspreise der jeweiligen Bestellung weniger als 400 Euro beträgt; die Zustellkosten dürfen die tatsächlichen Lieferkosten nicht überschreiten. Verlangt der zu beliefernde Tabaktrafikant eine bestimmte Art der Zustellung, so dürfen jedenfalls nur die für diese Art der Zustellung üblichen Lieferkosten in Rechnung gestellt werden. Werden Tabakerzeugnisse durch den Tabaktrafikanten abgeholt, so darf der Großhändler keine Vergütungen für ersparte Transportkosten gewähren.
+(4) Der Großhändler hat, ausgenommen im Falle der Selbstabholung, auf seine Kosten und auf seine Gefahr die Lieferung an Tabaktrafikanten an den Standort der Tabaktrafik auszuführen. Kosten für die Zustellung dürfen dann in Rechnung gestellt werden, wenn die Summe der Kleinverkaufspreise der jeweiligen Bestellung weniger als 200 Euro beträgt; die Zustellkosten dürfen die tatsächlichen Lieferkosten nicht überschreiten. Verlangt der zu beliefernde Tabaktrafikant eine bestimmte Art der Zustellung, so dürfen jedenfalls nur die für diese Art der Zustellung üblichen Lieferkosten in Rechnung gestellt werden. Werden Tabakerzeugnisse durch den Tabaktrafikanten abgeholt, so darf der Großhändler keine Vergütungen für ersparte Transportkosten gewähren.
 (5) Der Lieferpreis ohne Umsatzsteuer errechnet sich aus dem Kleinverkaufspreis (§ 9) vermindert um die jeweilige Handelsspanne (§ 38) und die auf den Kleinverkaufspreis entfallende Umsatzsteuer. Das Anbieten und Gewähren direkter und indirekter Vorteile, wie Rabatte, Skonti, Zugaben jeder Art und Zahlungsziele, durch Großhändler oder Dritte ist im Zusammenhang mit der Lieferung von Tabakwaren verboten.
 (6) Dem Tabaktrafikanten steht eine Handelsspanne gemäß § 38 zu.
 (7) Der Großhändler hat über jede Lieferung von Tabakerzeugnissen einen Beleg zu erteilen, aus dem folgende Angaben zu ersehen sein müssen:
@@ -89,14 +90,14 @@ language_status: "official"
 - 4. Lieferdatum;
 - 5. Art, Menge und Lieferpreis der gelieferten Tabakerzeugnisse; die Umsatzsteuer ist gesondert auszuweisen.
 Der Empfänger hat den Beleg zu seinen Aufzeichnungen zu nehmen. Der Großhändler hat eine Durchschrift (Abschrift) zu seinen Aufzeichnungen zu nehmen. Auf die Durchschriften oder Abschriften ist § 132 Abs. 2 der Bundesabgabenordnung, BGBl. Nr. 194/1961, anwendbar.
-(8) Der Kaufpreis ist spätestens binnen zwei Werktagen gerechnet ab Lieferung (Zustellung) zu entrichten.
+(8) Der Kaufpreis ist spätestens anlässlich der nächstfolgenden Lieferung (Zustellung) zu entrichten, jedoch nicht später als zehn Tage nach der Lieferung (Zustellung).
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40124368","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 9","id":"NOR40166812","since":"2015-04-01","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 **Kleinverkaufspreise**
-§ 9. (1) Die Preise, zu denen Tabakerzeugnisse von Tabaktrafikanten im Monopolgebiet verkauft werden dürfen, sind vom Großhändler, der diese Tabakerzeugnisse im Monopolgebiet in den Verkehr bringen will, zu bestimmen. Der Großhändler hat diese Preise dem Bundesministerium für Finanzen schriftlich bekanntzugeben. Sie sind von der Monopolverwaltung GmbH auf eigene Kosten im Amtsblatt zur Wiener Zeitung zu dem vom Großhändler mitgeteilten Termin zu veröffentlichen. Vor Veröffentlichung des jeweiligen Preises ist ein Verkauf von Tabakerzeugnissen durch Großhändler an Tabaktrafikanten verboten.
-(2) Bei Preisänderungen gilt Abs. 1 sinngemäß. Vor Veröffentlichung des jeweiligen Preises ist ein Verkauf von Tabakerzeugnissen durch den Tabaktrafikanten zu den neuen Preisen verboten.
+§ 9. (1) Die Preise, zu denen Tabakerzeugnisse von Tabaktrafikanten im Monopolgebiet verkauft werden dürfen, sind vom Großhändler, der diese Tabakerzeugnisse im Monopolgebiet in den Verkehr bringen will, zu bestimmen. Die Preise sind als Einzelhandelspreise in Euro für Zigarren und Zigarillos je Stück mit höchstens zwei Nachkommastellen und für Rauchtabak je Packung, wie sie üblicherweise an Verbraucher abgegeben wird, mit höchstens zwei Nachkommastellen zu bestimmen. Der Großhändler hat diese Preise dem Bundesministerium für Finanzen schriftlich bekanntzugeben. Sie sind von der Monopolverwaltung GmbH auf eigene Kosten im Amtsblatt zur Wiener Zeitung zu dem vom Großhändler mitgeteilten Termin zu veröffentlichen. Das Datum, ab welchem ein neuer Kleinverkaufspreis gelten soll, muss mindestens fünf Werktage nach der Veröffentlichung des Kleinverkaufspreises liegen. Vor Veröffentlichung des jeweiligen Preises ist ein Verkauf von Tabakerzeugnissen durch Großhändler an Tabaktrafikanten verboten.
+(2) Bei Preisänderungen gilt Abs. 1 sinngemäß. Ein Verkauf von Tabakerzeugnissen durch den Tabaktrafikanten zu den neuen Preisen ist vor dem veröffentlichten Termin, ab welchem der neue Preis jeweils gelten soll, verboten.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12056468","since":"1998-01-10","amended_by":"BGBl. I Nr. 12/1998"} -->
@@ -113,12 +114,13 @@ Der Empfänger hat den Beleg zu seinen Aufzeichnungen zu nehmen. Der Großhändl
 (3) Die festgelegten Geschäfts- und Lieferbedingungen sowie jede Änderung sind unverzüglich dem Bundesministerium für Finanzen und dem Bundesgremium der Tabaktrafikanten vorzulegen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12054692","since":"1996-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40166813","since":"2015-04-01","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 **Meldepflichten**
-§ 11. (1) Jeder Großhändler hat dem Bundesministerium für Finanzen die monatlichen Umsätze an Tabakerzeugnissen mit Tabaktrafikanten (Menge und Wert zu Kleinverkaufspreisen), gegliedert nach Gattungen, bei Zigaretten auch nach Preisklassen, und nach der Art der belieferten Tabaktrafiken zu melden.
+§ 11. (1) Jeder Großhändler hat dem Bundesministerium für Finanzen die monatlichen Umsätze an Tabakerzeugnissen mit Tabaktrafikanten (Menge und Wert zu Kleinverkaufspreisen), gegliedert nach Gattungen, bei Zigaretten und Feinschnitttabaken auch nach Preisklassen in Stück bzw. Gramm, und nach der Art der belieferten Tabaktrafiken zu melden.
 (2) Die Meldungen nach Abs. 1 sind jeweils bis längstens zum Ende des darauffolgenden Kalendermonats zu erstatten.
-(3) Jeder Großhändler hat der Monopolverwaltung GmbH die wertmäßigen Umsätze an Tabakerzeugnissen eines Kalenderjahres gegliedert nach den belieferten Tabaktrafikanten bis zum 31. Jänner des darauffolgenden Jahres zu melden und auf Anfrage alle Umsätze an Tabakerzeugnissen, die mit bestimmten Tabaktrafikanten innerhalb bestimmter Perioden getätigt worden sind.
+(3) Jeder Großhändler hat der Monopolverwaltung GmbH über die verkauften Tabakerzeugnisse eines Kalendermonats die wertmäßigen Monatsumsätze (Wert zu Kleinverkaufspreisen) und die mengenmäßigen Monatsabsätze in Stück und in Gramm, gegliedert nach Sorten, je belieferten Tabaktrafikanten bis zum 15. des darauffolgenden Monats zu melden und auf Anfrage alle Umsätze an Tabakerzeugnissen, die mit bestimmten Tabaktrafikanten innerhalb bestimmter Perioden getätigt worden sind.
+(4) Jeder Großhändler hat der Monopolverwaltung GmbH die Beträge der Nettohandelsspannen für Tabakerzeugnisse eines Kalenderjahres, gegliedert nach den belieferten Tabaktrafikanten, bis zum 15. Jänner des darauffolgenden Jahres zu melden und auf Anfrage die Beträge aller Nettohandelsspannen für Tabakerzeugnisse aus Umsätzen, die mit bestimmten Tabaktrafikanten innerhalb bestimmter Perioden getätigt worden sind.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12054693","since":"1996-01-01"} -->
@@ -146,9 +148,14 @@ Der Empfänger hat den Beleg zu seinen Aufzeichnungen zu nehmen. Der Großhändl
 (6) Die Gesellschaft kann sich von der Finanzprokuratur gemäß dem Prokuraturgesetz, StGBl. Nr. 172/1945, unbeschadet der Rechte und Pflichten der Gesellschaftsorgane rechtlich beraten und vertreten lassen.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40143736","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 14a","id":"NOR40166814","since":"2015-04-01","amended_by":"BGBl. I Nr. 105/2014"} -->
 
-§ 14a. (1) Bei der Monopolverwaltung GmbH wird ein Solidaritäts- und Strukturfonds zur Erbringung von Leistungen an in wirtschaftliche Schwierigkeiten geratene Tabaktrafikanten und zur Restrukturierung des Einzelhandels mit Tabakerzeugnissen in Österreich eingerichtet.
+§ 14a. (1) Bei der Monopolverwaltung GmbH wird ein Solidaritäts- und Strukturfonds zur Erbringung von Geldleistungen mit einer der folgenden Zweckwidmungen eingerichtet:
+- 1. Unterstützung von in wirtschaftliche Schwierigkeiten geratenen Inhabern von Tabakfachgeschäften,
+- 2. Förderung von neu bestellten behinderten Inhabern von Tabakfachgeschäften,
+- 3. Neuanstellung von behinderten Mitarbeitern von Tabakfachgeschäften in einem Dauerdienstverhältnis,
+- 4. Restrukturierung des Einzelhandels mit Tabakerzeugnissen.
+Behinderte Personen im Sinne der Z 2 und 3 sind begünstigte Behinderte im Sinne des § 2 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, und Inhaber eines Behindertenpasses nach dem Bundesbehindertengesetz, BGBl. Nr. 283/1990, mit einem Grad der Behinderung von mindestens 50%.
 (2) Der Solidaritäts- und Strukturfonds dient der Einhebung, Verwaltung und Ausschüttung der gemäß § 38a Abs. 1 eingehobenen Zuschläge. Er erlangt mit der Veröffentlichung der Solidaritäts- und Strukturfondsordnung (§ 38a Abs. 2) im Amtsblatt zur Wiener Zeitung eigene Rechtspersönlichkeit. Nach der vollständigen Ausschüttung des Fondsvermögens erlischt der Fonds. Das Erlöschen wird von der Monopolverwaltung GmbH im Amtsblatt zur Wiener Zeitung veröffentlicht.
 (3) Die Monopolverwaltung GmbH hat für die Aufgaben des Solidaritäts- und Strukturfonds einen Beirat zu bilden. Diesem Beirat gehören je ein Vertreter
 - 1. des Bundesministeriums für Finanzen, der rechtskundig sein muss,
