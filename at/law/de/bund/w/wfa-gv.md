@@ -13,13 +13,13 @@ language_status: "official"
 # WFA-Grundsatz-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40145758","since":"2013-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40169939","since":"2015-04-01","amended_by":"BGBl. II Nr. 67/2015"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Gegenstand**
 § 1. (1) Diese Verordnung regelt die Grundsätze der wirkungsorientierten Folgenabschätzung und der internen Evaluierung von Regelungsvorhaben und von Vorhaben von außerordentlicher finanzieller Bedeutung gemäß § 58 Abs. 2 BHG 2013.
-(2) Diese Verordnung legt das grundsätzliche Vorgehen bei der Durchführung einer wirkungsorientierten Folgenabschätzung fest, weiters, welche konkreten Wirkungsdimensionen abzuschätzen und gemäß welchen Kriterien Auswirkungen als wesentlich zu qualifizieren sind.
+(2) Diese Verordnung legt das grundsätzliche Vorgehen bei der Durchführung einer wirkungsorientierten Folgenabschätzung und einer vereinfachten wirkungsorientierten Folgenabschätzung fest, zudem, welche konkreten Wirkungsdimensionen abzuschätzen und gemäß welchen Kriterien Auswirkungen als wesentlich zu qualifizieren sind.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40145759","since":"2013-01-01"} -->
@@ -34,28 +34,30 @@ language_status: "official"
 § 3. Bei der wirkungsorientierten Folgenabschätzung und der internen Evaluierung sind die Grundsätze der wirkungsorientierten Haushaltsführung gemäß Art. 51 Abs. 8 B-VG in Verbindung mit § 2 Abs. 1 BHG 2013 zu beachten, soweit diese jeweils in Betracht kommen. Weiters sind die Qualitätskriterien gemäß § 23 Abs. 2 und § 41 Abs. 1 BHG 2013 zu beachten. Diese umfassen die Relevanz, inhaltliche Konsistenz, Verständlichkeit, Nachvollziehbarkeit, Vergleichbarkeit und Überprüfbarkeit.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40145761","since":"2013-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40169940","since":"2015-04-01","amended_by":"BGBl. II Nr. 67/2015"} -->
 
 **Begriffsbestimmungen**
 § 4. Für diese Verordnung sind folgende Begriffsbestimmungen maßgebend:
 - 1. Die wirkungsorientierte Folgenabschätzung ist ein Verfahren, in dem die Regelungs- oder Vorhabensziele und –maßnahmen formuliert sowie die wesentlichen Auswirkungen eines Regelungsvorhabens oder Vorhabens von außerordentlicher finanzieller Bedeutung in konkreten Wirkungsdimensionen systematisch untersucht, bewertet und aufbereitet werden.
+- 1a. Die vereinfachte wirkungsorientierte Folgenabschätzung ist ein Verfahren gemäß Z 1, das geringeren Anforderungen hinsichtlich der Aufbereitung unterliegt.
 - 2. Die interne Evaluierung ist ein rückschauendes Verfahren, das auf die Analyse der Zielerreichung und der tatsächlich eingetretenen Wirkungen abzielt. Untersucht wird, ob ein ausgeführtes Regelungsvorhaben oder Vorhaben die erwarteten Wirkungen oder wesentliche unerwartete Wirkungen zur Folge hat.
 - 3. Regelungsvorhaben sind
   - a) Entwürfe für Rechtsvorschriften des Bundes: Bundesgesetze, Verordnungen, über- oder zwischenstaatliche Vereinbarungen, Vereinbarungen gemäß Art. 15a B-VG;
   - b) Entwürfe für sonstige rechtsetzende Maßnahmen grundsätzlicher Art von erheblicher finanzieller Bedeutung gemäß § 16 Abs. 2 BHG 2013.
 - 4. Ein sonstiges Vorhaben ist ein Vorhaben von außerordentlicher finanzieller Bedeutung im Sinne des § 58 Abs. 2 BHG 2013 und hat einen in wirtschaftlicher, rechtlicher oder finanzieller Hinsicht einheitlichen Vorgang zum Gegenstand.
+- 4a. Ein Vorhabenbündel besteht aus mehreren Regelungsvorhaben oder sonstigen Vorhaben, denen in sachlicher, legistischer, organisatorischer oder budgetärer Hinsicht ein einheitliches Ziel zugrunde liegt.
 - 5. Auswirkung ist eine erwartete oder unerwartete Veränderung oder Beibehaltung eines Zustandes als Folge staatlichen Handelns.
 - 6. Eine Wirkungsdimension ist ein Politikbereich oder genau festgelegter Teilaspekt eines Politikbereichs, in dem möglicherweise Auswirkungen eintreten.
 - 7. Wesentlichkeitskriterium (Kriterium für die Wesentlichkeit von Auswirkungen) ist ein Schwellenwert oder eine Ausprägung eines Zustands in einer Wirkungs- oder subdimension, ab dessen bzw. deren Erreichen eine voraussichtliche Auswirkung einer vertiefenden Abschätzung zu unterziehen ist. Die Wesentlichkeit kann in den einzelnen Wirkungsdimensionen durch qualitative oder quantitative Kriterien festgelegt werden.
 - 8. Wirkungsziel ist eine nach haushaltsrechtlichen Bestimmungen im Bundesvoranschlag auf der Ebene der Untergliederung erfolgte Festlegung angestrebter Wirkungen.
 - 9. Regelungsziel bzw. Vorhabensziel ist ein Zustand, auf dessen Erreichung die in einem Regelungsvorhaben oder sonstigen Vorhaben gesetzten Maßnahmen gerichtet sind und der mit einem Wirkungsziel oder einer Maßnahme im Bundesvoranschlag im Sinne des § 41 BHG 2013 in Verbindung stehen kann.
-- 10. Maßnahme ist ein übergeordneter Sammelbegriff für Regelungen, Leistungen und Aktivitäten, die von der öffentlichen Verwaltung gewährleistet oder für ihre Vorhaben und Projekte erbracht werden. Einzelne Maßnahmen müssen insbesondere voneinander sachlich abgrenzbar sein. Maßnahmen können unter dem Gesichtspunkt eines gemeinsamen Ziels zu einem Regelungskomplex zusammengefasst und gemeinsam gesondert betrachtet werden.
+- 10. Maßnahme ist ein übergeordneter Sammelbegriff für Regelungen, Leistungen und Aktivitäten, die von der öffentlichen Verwaltung gewährleistet oder für ihre Vorhaben und Projekte erbracht werden. Einzelne Maßnahmen müssen insbesondere voneinander sachlich abgrenzbar sein.
 - 11. Indikatoren sind Kennzahlen (Z 12) und Meilensteine (Z 13), die kurz-, mittel- oder langfristig den Beitrag von gesetzten Maßnahmen zur Erreichung der Wirkungs-, Regelungs- oder Vorhabensziele oder den Erfolg von Zielen messbar bzw. die Auswirkungen von Maßnahmen bewertbar und überprüfbar machen.
 - 12. Eine Kennzahl stellt eine quantitativ und objektiv messbare Größe dar, die über den Grad des Erfolges eines Ziels oder einer Maßnahme Auskunft gibt.
 - 13. Ein Meilenstein ist ein abgrenzbares Ergebnis im Verlauf der Umsetzung einer Maßnahme.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40145762","since":"2013-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40169941","since":"2015-04-01","amended_by":"BGBl. II Nr. 67/2015"} -->
 
 **2. Abschnitt**
 **Durchführung der wirkungsorientierten Folgenabschätzung**
@@ -66,7 +68,8 @@ language_status: "official"
 - 3. Maßnahmenformulierung,
 - 4. Abschätzung der Auswirkungen in den betroffenen Wirkungsdimensionen und
 - 5. Planung der internen Evaluierung.
-(2) Die wirkungsorientierte Folgenabschätzung ist jeweils pro Regelungsvorhaben, beziehungsweise Regelungskomplex, oder Vorhaben von außerordentlicher finanzieller Bedeutung gemäß § 58 Abs. 2 BHG 2013 durchzuführen. Insbesondere bei der Ziel- und Maßnahmenformulierung ist darauf zu achten, dass die Qualitätskriterien gemäß § 3 eingehalten werden und eine interne Evaluierung möglich ist.
+(2) Die wirkungsorientierte Folgenabschätzung ist für jedes Regelungsvorhaben oder Vorhaben von außerordentlicher finanzieller Bedeutung gemäß § 58 Abs. 2 BHG 2013 durchzuführen. Insbesondere bei der Ziel- und Maßnahmenformulierung ist darauf zu achten, dass die Qualitätskriterien gemäß § 3 eingehalten werden und eine interne Evaluierung möglich ist.
+(2a) Liegt mehreren Regelungsvorhaben oder sonstigen Vorhaben in sachlicher, legistischer, organisatorischer oder budgetärer Hinsicht ein einheitliches Ziel zugrunde, dürfen sie gebündelt werden (§ 5a). Abweichend von Abs. 2 kann in diesem Fall die wirkungsorientierte Folgenabschätzung für das Vorhabenbündel durchgeführt werden oder eine bestehende wirkungsorientierte Folgenabschätzung aktualisiert werden. Voraussetzung für die Bündelung von Vorhaben gemäß § 58 Abs. 2 BHG 2013 und sonstigen rechtsetzenden Maßnahmen grundsätzlicher Art gemäß § 16 Abs. 2 BHG 2013 ist das Vorliegen einer bilateralen Vereinbarung gemäß § 3 Abs. 2 Z 3 der Vorhabensverordnung, BGBl. II Nr. 22/2013, in der Fassung der Verordnung BGBl. II Nr. 70/2015.
 (3) Bei der Problemanalyse sind insbesondere der Grund des Tätigwerdens (Problem und dessen Ursachen), der Gestaltungsspielraum bei der Umsetzung von Unionsrecht, das Ausmaß des Problems, die von dem Problem Betroffenen sowie ein Szenario ohne Tätigwerden (Nullszenario) und allfällige Alternativen zu beschreiben.
 (4) Bei der Zielformulierung sind die Regelungs- beziehungsweise Vorhabensziele zu nennen. Es ist ein allfälliger Zusammenhang mit einem Wirkungsziel oder einer Maßnahme im Bundesvoranschlag darzustellen. Je Ziel sind ein bis fünf Indikatoren zur Messung der Zielerreichung anzuführen, die gleichzeitig auch als Grundlage für die interne Evaluierung heranzuziehen sind.
 (5) Bei der Maßnahmenformulierung ist darauf Bedacht zu nehmen, dass Maßnahmen sachlich abgegrenzt ausgewiesen werden und die Wirkungszusammenhänge mit dem Regelungs- bzw. Vorhabensziel dargelegt werden. Je Maßnahme können ein bis fünf Indikatoren angeführt werden, die gleichzeitig auch als Grundlage für die interne Evaluierung heranzuziehen sind.
@@ -76,6 +79,21 @@ language_status: "official"
 - 2. sind solche Auswirkungen zu erwarten, so sind sie im Rahmen der vertiefenden Abschätzung genauer zu prüfen und abzuschätzen.
 (8) Bei der Planung der internen Evaluierung ist anzugeben, wie und wann die interne Evaluierung durchgeführt wird.
 (9) Eine vertiefende Abschätzung gemäß Abs. 7 Z 2 kann auch durchgeführt werden, wenn die Wesentlichkeitskriterien gemäß Anlage 1 nicht erfüllt werden.
+(10) Das haushaltsleitende Organ, in dessen Wirkungsbereich der Entwurf ausgearbeitet oder das Vorhaben vorbereitet wird, hat von den haushaltsführenden Stellen innerhalb seines Wirkungsbereichs sowie durch Koordination mit den durch die Auswirkungen in ihrem Zuständigkeitsbereich betroffenen haushaltsleitenden Organen die notwendigen Angaben für die Durchführung der Abschätzung einzuholen; die mitwirkenden Organe sind, im Rahmen ihrer organisatorischen Möglichkeiten, zur Mitwirkung bei der Ermittlung der Auswirkungen verpflichtet.
+
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40169947","since":"2015-04-01","amended_by":"BGBl. II Nr. 67/2015"} -->
+
+**Bündelung**
+§ 5a. (1) Pro Vorhabenbündel (§ 5 Abs. 2a) hat das haushaltsleitende Organ zu erläutern, welche Regelungsvorhaben oder sonstigen Vorhaben gebündelt werden.
+(2) Die wirkungsorientierte Folgenabschätzung pro Vorhabenbündel ist zu aktualisieren, falls sich insbesondere
+- 1. die Regelungsziele oder wesentlichen Auswirkungen (§ 7) bis zur Erlassung der Regelungsvorhaben, oder
+- 2. die Vorhabensziele oder wesentlichen Auswirkungen (§ 7) bis zur Durchführung der sonstigen Vorhaben
+ändern.
+(3) Die Bundeskanzlerin oder der Bundeskanzler prüft das Vorliegen der Voraussetzungen gemäß § 5 Abs. 2a hinsichtlich der Ziele und der wesentlichen Auswirkungen (mit Ausnahme der finanziellen Auswirkungen), die Bundesministerin für Finanzen oder der Bundesminister für Finanzen hinsichtlich der finanziellen Auswirkungen. Bei sonstigen rechtsetzenden Maßnahmen gemäß § 16 Abs. 2 BHG 2013 und sonstigen Vorhaben prüft die Bundesministerin für Finanzen oder der Bundesminister für Finanzen die Einhaltung der Vereinbarung gemäß § 3 Abs. 2 Z 3 der Vorhabensverordnung, BGBl. II Nr. 22/2013, in der Fassung der Verordnung BGBl. II Nr. 70/2015; im Falle von Gesamtaufwendungen von bis zu 20 Millionen Euro auch das Vorliegen der Voraussetzungen gemäß § 5 Abs. 2a hinsichtlich der Ziele und der wesentlichen Auswirkungen.
+(4) Die Bundesministerin für Finanzen oder der Bundesminister für Finanzen informiert die Bundeskanzlerin oder den Bundeskanzler zu den Stichtagen 30. Juni und 31. Dezember binnen eines Monats über die Ergebnisse der Prüfungen gemäß Abs. 3 zweiter Satz.
+(5) Hat die Prüfung gemäß Abs. 3 ergeben, dass die Voraussetzungen gemäß § 5 Abs. 2a nicht vorliegen, hat die Bundeskanzlerin oder der Bundeskanzler bzw. die Bundesministerin für Finanzen oder der Bundesminister für Finanzen eine begründete Stellungnahme an das haushaltsleitende Organ zu übermitteln. Die Stellungnahme verpflichtet das haushaltsleitende Organ zur Ausarbeitung einer wirkungsorientierten Folgenabschätzung gemäß § 5 Abs. 2.
+(6) Für den Zeitpunkt der Prüfung gemäß Abs. 3 und die Übermittlungspflichten sind die §§ 9 und 10 sinngemäß anzuwenden. Eine frühere Prüfung (Vorabprüfung) ist auf Ersuchen des Mitglieds der Bundesregierung oder des haushaltsleitenden Organs zulässig.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40145763","since":"2013-01-01"} -->
@@ -122,20 +140,71 @@ language_status: "official"
 (5) Für die Qualitätssicherung der wirkungsorientierten Folgenabschätzung gilt § 5 Abs. 1 Z 1 der Wirkungscontrollingverordnung, BGBl. II Nr. 245/2011, bzw. hinsichtlich der finanziellen Auswirkungen § § 11 Abs. 2 WFA-FinAV.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40145767","since":"2013-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40169942","since":"2015-04-01","amended_by":"BGBl. II Nr. 67/2015"} -->
 
 **Zeitpunkt der Durchführung bei sonstigen Regelungsvorhaben und bei Vorhaben gemäß § 58 Abs. 2 BHG 2013**
 § 10. (1) Bei sonstigen rechtsetzenden Maßnahmen grundsätzlicher Art von erheblicher finanzieller Bedeutung gemäß § 16 Abs. 2 BHG 2013 und bei Vorhaben gemäß § 58 Abs. 2 BHG 2013 ist die wirkungsorientierte Folgenabschätzung grundsätzlich so früh wie möglich zu beginnen und bis zur Herstellung des Einvernehmens bei Bedarf zu aktualisieren.
-(2) Die Ergebnisdarstellung gemäß § 8 ist den Unterlagen der Einvernehmensherstellung mit der Bundesministerin für Finanzen anzuschließen. Bei sonstigen rechtsetzenden Maßnahmen grundsätzlicher Art von erheblicher finanzieller Bedeutung gemäß § 16 Abs. 2 BHG 2013 und bei Vorhaben von außerordentlicher finanzieller Bedeutung gemäß § 58 Abs. 2 BHG 2013 ist die Ergebnisdarstellung gemäß § 8 auch dem Bundeskanzler (ressortübergreifende Wirkungscontrollingstelle) zu übermitteln.
+(2) Die Ergebnisdarstellung gemäß § 8 ist den Unterlagen der Einvernehmensherstellung mit der Bundesministerin für Finanzen oder dem Bundesminister für Finanzen anzuschließen. Bei sonstigen rechtsetzenden Maßnahmen grundsätzlicher Art von erheblicher finanzieller Bedeutung gemäß § 16 Abs. 2 BHG 2013 und bei Vorhaben von außerordentlicher finanzieller Bedeutung gemäß § 58 Abs. 2 BHG 2013, welche mit Gesamtaufwendungen von über 20 Millionen Euro verbunden sind, ist die Ergebnisdarstellung gemäß § 8 auch der Bundeskanzlerin oder dem Bundeskanzler (ressortübergreifende Wirkungscontrollingstelle) zu übermitteln.
 (3) Für die Qualitätssicherung der wirkungsorientierten Folgenabschätzung gilt § 5 Abs. 1 Z 2 und 3 der Wirkungscontrollingverordnung, BGBl. II Nr. 245/2011, bzw. hinsichtlich der finanziellen Auswirkungen § 11 Abs. 2 WFA-FinAV, BGBl. II Nr. 490/2012.
 
-## § 11
-<!-- {"label":"§ 11","id":"NOR40145768","since":"2013-01-01"} -->
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR40169948","since":"2015-04-01","amended_by":"BGBl. II Nr. 67/2015"} -->
 
 **3. Abschnitt**
+**Vereinfachte wirkungsorientierte Folgenabschätzung**
+**Voraussetzungen der vereinfachten wirkungsorientierten Folgenabschätzung**
+§ 10a. (1) Die Durchführung einer vereinfachten wirkungsorientierten Folgenabschätzung ist ausreichend, wenn das Regelungsvorhaben oder sonstige Vorhaben
+- 1. keine wesentlichen Auswirkungen in den Wirkungsdimensionen gemäß § 6 Abs. 1 mit sich bringt,
+- 2. keine finanziellen Auswirkungen auslöst, die unsaldiert die Betragsgrenze von 20 Millionen Euro an Aufwendungen, Minderaufwendungen, Anschaffungs- oder Herstellungskosten von Investitionen, Erträgen oder Mindererträgen überschreiten und es keine langfristigen finanziellen Auswirkungen gemäß § 9 WFA-FinAV zur Folge hat; die Betragsgrenze ist bei Regelungsvorhaben auf den Zeitraum des laufenden Finanzjahrs und der nächsten vier Finanzjahre anzuwenden, bei sonstigen Vorhaben auf die Gesamtlaufzeit des Vorhabens, und
+- 3. in keinem direkten substantiellen inhaltlichen Zusammenhang mit Angaben zur Wirkungsorientierung (Maßnahmen auf Globalbudgetebene gemäß § 23 Abs. 2 BHG 2013) des Bezug habenden Bundesfinanzgesetzes steht.
+(2) Abs. 1 gilt nicht für die Erlassung von Sonderrichtlinien gemäß den §§ 5 und 6 ARR 2014 sowie für die Gewährung von Förderungen gemäß § 14 ARR 2014.
+(3) Für Regelungsvorhaben erfolgt die Prüfung des Vorliegens der Voraussetzungen
+- 1. gemäß Abs. 1 Z 1 und 3 durch die Bundeskanzlerin oder den Bundeskanzler und
+- 2. gemäß Abs. 1 Z 2 durch die Bundesministerin für Finanzen oder den Bundesminister für Finanzen.
+Für Vorhaben von außerordentlicher finanzieller Bedeutung gemäß § 58 Abs. 2 BHG 2013 und für sonstige rechtsetzende Maßnahmen grundsätzlicher Art gemäß § 16 Abs. 2 BHG 2013 erfolgt die Prüfung des Vorliegens der Voraussetzungen gemäß Abs. 1 durch die Bundesministerin für Finanzen oder den Bundesminister für Finanzen.
+(4) Die Bundesministerin für Finanzen oder der Bundesminister für Finanzen informiert die Bundeskanzlerin oder den Bundeskanzler zu den Stichtagen 30. Juni und 31. Dezember binnen eines Monats über die Ergebnisse der Prüfungen gemäß Abs. 3 zweiter Satz.
+(5) Ist die Prüfung gemäß Abs. 3 auf Basis der bereitgestellten Unterlagen nicht möglich, können ergänzende Informationen durch die Bundeskanzlerin oder den Bundeskanzler und die Bundesministerin für Finanzen oder den Bundesminister für Finanzen eingefordert werden.
+(6) Hat die Prüfung gemäß Abs. 3 ergeben, dass die Voraussetzungen gemäß Abs. 1 nicht vorliegen, oder sind keine ergänzenden Informationen trotz Einforderung übermittelt worden, hat die Bundeskanzlerin oder der Bundeskanzler bzw. die Bundesministerin für Finanzen oder der Bundesminister für Finanzen eine begründete Stellungnahme an das haushaltsleitende Organ zu übermitteln. Die Stellungnahme verpflichtet das haushaltsleitende Organ zur Ausarbeitung einer wirkungsorientierten Folgenabschätzung gemäß § 5 Abs. 2.
+(7) Für den Zeitpunkt der Prüfung gemäß Abs. 3 und die Übermittlungspflichten sind die §§ 9 und 10 sinngemäß anzuwenden. Eine frühere Prüfung (Vorabprüfung) ist auf Ersuchen des Mitglieds der Bundesregierung oder des haushaltsleitenden Organs zulässig.
+
+## § 10b
+<!-- {"label":"§ 10b","id":"NOR40169949","since":"2015-04-01","amended_by":"BGBl. II Nr. 67/2015"} -->
+
+**Systematische Schritte der vereinfachten wirkungsorientierten Folgenabschätzung**
+§ 10b. (1) Die Schritte der vereinfachten wirkungsorientierten Folgenabschätzung sind:
+- 1. Problemanalyse,
+- 2. Zielformulierung,
+- 3. Maßnahmenformulierung,
+- 4. Abschätzung der finanziellen Auswirkungen.
+(2) Die vereinfachte wirkungsorientierte Folgenabschätzung ist jeweils pro Regelungsvorhaben oder sonstigem Vorhaben durchzuführen. Die Ausführungen gemäß der Abs. 3 bis 5 sind insbesondere bei bloßen Kundmachungen oder redaktionellen Änderungen dem Vorhabensumfang anzupassen.
+(3) Bei der Problemanalyse sind insbesondere der Grund des Tätigwerdens (Problem und dessen Ursachen), der Gestaltungsspielraum bei der Umsetzung von Unionsrecht, das Ausmaß des Problems, die von dem Problem Betroffenen sowie allfällige Alternativen zu beschreiben.
+(4) Bei der Zielformulierung sind die Regelungs- beziehungsweise Vorhabensziele zu nennen. Es ist ein allfälliger Zusammenhang mit einem Wirkungsziel im Bundesvoranschlag darzustellen.
+(5) Bei der Maßnahmenformulierung ist darauf Bedacht zu nehmen, dass Maßnahmen sachlich abgegrenzt ausgewiesen werden.
+
+## § 10c
+<!-- {"label":"§ 10c","id":"NOR40169950","since":"2015-04-01","amended_by":"BGBl. II Nr. 67/2015"} -->
+
+**Finanzielle Auswirkungen**
+§ 10c. Die finanziellen Auswirkungen auf den Bundeshaushalt und andere öffentliche Haushalte sind gemäß § 17 Abs. 4 Z 3 BHG 2013 auf Grund der WFA-FinAV abzuschätzen.
+
+## § 10d
+<!-- {"label":"§ 10d","id":"NOR40169951","since":"2015-04-01","amended_by":"BGBl. II Nr. 67/2015"} -->
+
+**Ergebnisdarstellung**
+§ 10d. (1) Die Ergebnisdarstellung der vereinfachten wirkungsorientierten Folgenabschätzung zielt darauf ab, die Wirkungszusammenhänge nachvollziehbar zu machen. Sie hat in geraffter, standardisierter Form die einzelnen Schritte der vereinfachten wirkungsorientierten Folgenabschätzung zu enthalten, insbesondere
+- 1. Problemanalyse, Zielformulierung und gewählte Maßnahmen
+- 2. die finanziellen Auswirkungen gemäß der in den WFA-FinAV festgelegten Vorgaben.
+(2) Der Ergebnisdarstellung ist die Berichtsstruktur gemäß Anlage 3 zu Grunde zu legen. Dies steht einer flexiblen Gestaltung nicht entgegen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40169943","since":"2015-04-01","amended_by":"BGBl. II Nr. 67/2015"} -->
+
+**4. Abschnitt**
 **Interne Evaluierung**
 **Zeitpunkt und Durchführung**
 § 11. (1) Regelungsvorhaben und sonstige Vorhaben sind nach längstens fünf Jahren ab dem Inkrafttreten oder Wirksamwerden intern zu evaluieren, um mögliche Verbesserungspotenziale und Empfehlungen zur Umsetzung aufzuzeigen.
+(1a) Von der verpflichtenden internen Evaluierung sind Regelungsvorhaben und sonstige Vorhaben, für die eine vereinfachte wirkungsorientierte Folgenabschätzung durchgeführt wurde, ausgenommen.
+(1b) Abs. 1a gilt nicht für die Erlassung von Sonderrichtlinien gemäß den §§ 5 und 6 ARR 2014 sowie für die Gewährung von Förderungen gemäß § 14 ARR 2014.
 (2) Die tatsächlich eingetretenen wesentlichen Auswirkungen von Rechtsnormen und Vorhaben gemäß § 58 Abs. 2 BHG 2013 in den betroffenen Wirkungsdimensionen sind auf der Grundlage der gesammelten Daten rückschauend zu analysieren und zu bewerten und mit den Annahmen und Ergebnissen der wirkungsorientierten Folgenabschätzung zu vergleichen.
 (3) Es ist zu prüfen, ob die seinerzeitigen Annahmen der wirkungsorientierten Folgenabschätzung über Wirkungszusammenhänge zwischen dem Regelungs- oder Vorhabensziel und den gesetzten Maßnahmen und den jeweiligen Indikatoren tatsächlich zutreffend sind. Hiefür sind jedenfalls die gleichzeitig mit den Zielen und Maßnahmen festgelegten Indikatoren und die angegebenen Datenquellen heranzuziehen. Dabei ist insbesondere zu prüfen,
 - 1. ob das angestrebte Regelungs- oder Vorhabensziel und die zur Zielerreichung gesetzten Maßnahmen weiterhin mit den in § 2 Abs. 1 BHG 2013 genannten Zielen in Einklang stehen,
@@ -147,20 +216,20 @@ language_status: "official"
 (5) Für die Berichte zur internen Evaluierung gilt § 6 der Wirkungscontrollingverordnung.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40145769","since":"2013-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40169944","since":"2015-04-01","amended_by":"BGBl. II Nr. 67/2015"} -->
 
-**4. Abschnitt**
+**5. Abschnitt**
 **Anforderungen an methodische Instrumente zur Ermittlung der Auswirkungen**
 **Grundsätze**
 § 12. (1) Als Methoden und Instrumente zur Ermittlung der Auswirkungen gemäß den Verordnungen zu Wirkungsdimensionen gemäß § 17 Abs. 3 Z 3 BHG 2013 kommen quantitative und qualitative in Betracht, die die Zusammenhänge der Auswirkungen transparent darlegen.
 (2) Wenn möglich und sinnvoll, sind quantitative Methoden vorrangig gegenüber qualitativen Methoden der Abschätzung zu wählen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40145770","since":"2013-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40169945","since":"2015-04-01","amended_by":"BGBl. II Nr. 67/2015"} -->
 
 **Anwendung der methodischen Instrumente**
-§ 13. (1) Das Bundeskanzleramt und das Bundesministerium für Finanzen stellen eine IT-Anwendung für die wirkungsorientierte Folgenabschätzung zur Verfügung, die einen einheitlichen Rahmen für die Wirkungsdimensionen und die Architektur der Anwendung im Modulsystem bereitstellt.
-(2) Die IT-Anwendung ist für die Durchführung der wirkungsorientierten Folgenabschätzung (§ 5) und deren Ergebnisdarstellung (§ 8) heranzuziehen. Als methodisches Instrument für die vereinfachte und vertiefende Abschätzung in der jeweiligen Wirkungsdimension ist das vom jeweils zuständigen Mitglied der Bundesregierung als Ergänzung der IT-Anwendung bereitzustellende Modul gemäß Abs. 1 zu verwenden und hinsichtlich des jeweils vorliegenden Regelungsvorhabens oder sonstigen Vorhabens vollständig zu beantworten, mit Daten zu befüllen und nachvollziehbar zu erläutern.
+§ 13. (1) Das Bundeskanzleramt und das Bundesministerium für Finanzen stellen eine IT-Anwendung für die vereinfachte wirkungsorientierte Folgenabschätzung und die wirkungsorientierte Folgenabschätzung zur Verfügung, die einen einheitlichen Rahmen für die Wirkungsdimensionen und die Architektur der Anwendung im Modulsystem bereitstellt.
+(2) Die IT-Anwendung ist für die Durchführung der wirkungsorientierten Folgenabschätzung, der vereinfachten wirkungsorientierten Folgenabschätzung und der Ergebnisdarstellung heranzuziehen. Als methodisches Instrument für die vereinfachte und vertiefende Abschätzung in der jeweiligen Wirkungsdimension ist das vom jeweils zuständigen Mitglied der Bundesregierung als Ergänzung der IT-Anwendung bereitzustellende Modul gemäß Abs. 1 zu verwenden und hinsichtlich des jeweils vorliegenden Regelungsvorhabens oder sonstigen Vorhabens vollständig zu beantworten, mit Daten zu befüllen und nachvollziehbar zu erläutern.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40145771","since":"2013-01-01"} -->
@@ -229,3 +298,21 @@ Als Wesentlichkeitskriterien zu Wirkungsdimensionen werden festgelegt:
 | Abschätzung der finanziellen Auswirkungen und der wesentlichen Auswirkungen in den anderen Wirkungsdimensionen | Vereinfachte Abschätzung | Verordnungen gemäß § 17 Abs. 3 Z 3 BHG 2013 |
 | Vertiefende Abschätzung | Verordnungen gemäß § 17 Abs. 3 Z 3 und Abs. 4 und 5 BHG 2013 |
 | Planung der internen Evaluierung | Zeitpunkt der internen Evaluierung |
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR40169952","since":"2015-04-01","amended_by":"BGBl. II Nr. 67/2015"} -->
+
+**Anlage 3 zu § 10d Abs. 2**
+| Schritt | Inhalt | Teilbereiche |
+| Bezeichnung des Vorhabens | Bezeichnung des Vorhabens |
+| Problemanalyse | Grund des Tätigwerdens | Problem Ursachen |
+| Gestaltungsspielraum bei der Umsetzung von Unionsrecht |
+| Ausmaß des Problems | Größenordnung Entwicklungstendenzen |
+| Betroffene |
+| allfällige Alternativen |
+| Zielformulierung | Beschreibung des Ziels |
+| Beschreibung der Zielverfolgung |
+| Maßnahmenformulierung | Bezeichnung der Maßnahme |
+| Beschreibung der Maßnahme |
+| Abschätzung der finanziellen Auswirkungen | Vereinfachte Darstellung | Verordnungen gemäß § 17 Abs. 3 Z 3 BHG 2013 |
+| Vertiefende Abschätzung | Verordnungen gemäß § 17 Abs. 3 Z 3 und Abs. 4 und 5 BHG 2013 |
