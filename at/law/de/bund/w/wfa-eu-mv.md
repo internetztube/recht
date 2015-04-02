@@ -65,8 +65,9 @@ language_status: "official"
 § 5. Die Bundesministerin für Finanzen oder der Bundesminister für Finanzen stellt ein Instrument (Finanzielle-Auswirkungen-Rechner) sowie ein Handbuch für die Abschätzung der finanziellen Auswirkungen von Entwürfen unionsrechtlicher Vorschriften bereit. Das Instrument ist für die Darstellung der Abschätzung der finanziellen Auswirkungen heranzuziehen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40145848","since":"2013-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40169922","since":"2015-04-02","amended_by":"BGBl. II Nr. 71/2015"} -->
 
 **4. Abschnitt**
 **Inkrafttreten**
-§ 6. Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
+§ 6. (1) Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
+(2) § 2, § 3 Abs. 1 und § 4 in der Fassung der Verordnung BGBl. II Nr. 71/2015 treten mit 1. April 2015 in Kraft.
