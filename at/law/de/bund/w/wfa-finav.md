@@ -155,12 +155,13 @@ gewährleistet werden und ist nachvollziehbar zu erläutern. Es ist nachvollzieh
 (5) Die Darstellung der finanziellen Auswirkungen hat mit Hilfe des Finanzielle-Auswirkungen-Rechners zu erfolgen. Sofern ein Land den Finanzielle-Auswirkungen-Rechner nicht anwendet, ist eine der Ergebnisdarstellung des Finanzielle-Auswirkungen-Rechners gleichwertige Darstellung der finanziellen Auswirkungen vorzunehmen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40145789","since":"2013-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40169958","since":"2015-04-02","amended_by":"BGBl. II Nr. 69/2015"} -->
 
 **5. Abschnitt**
 **Schlussbestimmungen**
 § 15. (1) Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Finanzen betreffend Richtlinien für die Ermittlung und Darstellung der finanziellen Auswirkungen neuer rechtsetzender Maßnahmen, BGBl. II Nr. 50/1999, außer Kraft.
+(3) § 5, § 7, § 8 Abs. 1, § 13 und § 14 Abs. 2 und 3, Anlagen 1 bis 3 in der Fassung der Verordnung BGBl. II Nr. 69/2015 treten mit 1. April 2015 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40169959","since":"2015-04-01","amended_by":"BGBl. II Nr. 69/2015"} -->
