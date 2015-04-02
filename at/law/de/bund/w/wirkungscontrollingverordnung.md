@@ -99,10 +99,11 @@ verbundenen Angaben zur Wirkungsorientierung auf deren Einklang mit den im § 41
 (5) Die Bundeskanzlerin oder Bundeskanzler (ressortübergreifende Wirkungscontrollingstelle) hat die einzelnen Berichte der haushaltsleitenden Organe zusammenzufassen, im Bedarfsfall zu kommentieren sowie dem mit der Vorberatung von Bundesfinanzgesetzen befassten Ausschuss des Nationalrates und der Bundesministerin für Finanzen oder dem Bundesminister für Finanzen jährlich bis spätestens 31. Oktober einen Bericht zur Wirkungsorientierung zu übermitteln.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40131055","since":"2011-07-30"} -->
+<!-- {"label":"§ 8","id":"NOR40169915","since":"2015-04-02","amended_by":"BGBl. II Nr. 68/2015"} -->
 
 **Inkrafttreten**
-§ 8. Diese Verordnung ist erstmals bei Erstellung des Bundesfinanzgesetzes für das Finanzjahr 2013 anzuwenden.
+§ 8. (1) Diese Verordnung ist erstmals bei Erstellung des Bundesfinanzgesetzes für das Finanzjahr 2013 anzuwenden.
+(2) § 2 Abs. 2 Z 3 und § 5 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 68/2015 treten mit 1. April 2015 in Kraft.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40131056","since":"2011-07-30"} -->
