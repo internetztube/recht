@@ -232,12 +232,13 @@ Für Vorhaben von außerordentlicher finanzieller Bedeutung gemäß § 58 Abs. 2
 (2) Die IT-Anwendung ist für die Durchführung der wirkungsorientierten Folgenabschätzung, der vereinfachten wirkungsorientierten Folgenabschätzung und der Ergebnisdarstellung heranzuziehen. Als methodisches Instrument für die vereinfachte und vertiefende Abschätzung in der jeweiligen Wirkungsdimension ist das vom jeweils zuständigen Mitglied der Bundesregierung als Ergänzung der IT-Anwendung bereitzustellende Modul gemäß Abs. 1 zu verwenden und hinsichtlich des jeweils vorliegenden Regelungsvorhabens oder sonstigen Vorhabens vollständig zu beantworten, mit Daten zu befüllen und nachvollziehbar zu erläutern.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40145771","since":"2013-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40169946","since":"2015-04-02","amended_by":"BGBl. II Nr. 67/2015"} -->
 
-**5. Abschnitt**
+**6. Abschnitt**
 **Schlussbestimmung**
 **Inkrafttreten**
-§ 14. Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
+§ 14. (1) Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
+(2) Das Inhaltsverzeichnis, § 1 Abs. 2, § 4 Z 1a, 4a und 10, § 5 Abs. 2, 2a und 10, § 5a samt Überschrift, § 10 Abs. 2, der 3. Abschnitt samt Überschrift, die Bezeichnungen der Abschnitte 4 bis 6, § 11 Abs. 1a und 1b, § 13 Abs. 1 und 2, jeweils in der Fassung der Verordnung BGBl. II Nr. 67/2015, treten mit 1. April 2015 in Kraft. § 11 Abs. 1a ist auch auf jene rechtsetzenden Maßnahmen, durchgeführten Vorhaben und Programme anzuwenden, für die vor dem Inkrafttreten der Verordnung BGBl. II Nr. 67/2015 eine wirkungsorientierte Folgenabschätzung durchgeführt wurde, die aber solcher Art sind, dass sie nach den Bestimmungen dieser Verordnung in der Fassung BGBl. II Nr. 67/2015 unter § 10a Abs. 1 fallen würden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40145772","since":"2013-01-01"} -->
