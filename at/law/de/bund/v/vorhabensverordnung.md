@@ -123,12 +123,13 @@ gelten als von außerordentlicher finanzieller Bedeutung. Die haushaltsleitenden
 § 10. Die Bundesministerin für Finanzen oder der Bundesminister für Finanzen ist ermächtigt, nähere Bestimmungen zu dieser Verordnung durch Richtlinien zu erlassen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40146253","since":"2013-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40169917","since":"2015-04-02","amended_by":"BGBl. II Nr. 70/2015"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 11. (1) Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
 (2) § 5 gilt auch für Vorhaben, bei denen die Einvernehmensherstellung mit der Bundesministerin für Finanzen oder dem Bundesminister für Finanzen vor dem Zeitpunkt des Inkrafttretens dieser Verordnung erfolgt ist.
 (3) Zum Zeitpunkt des Inkrafttretens dieser Verordnung geltende bilaterale Vereinbarungen (§ 3 Abs. 2) sind spätestens bis zum 31. Dezember 2013 anzupassen oder aufzuheben.
+(4) § 3 Abs. 2 Z 2 und 3, § 3 Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 70/2015 treten mit 1. April 2015 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40146254","since":"2013-01-01"} -->
