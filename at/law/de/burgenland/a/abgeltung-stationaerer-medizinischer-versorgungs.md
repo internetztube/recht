@@ -47,11 +47,11 @@ Die Zahlungen der einzelnen Länder gemäß Art. 1 Abs. 2 sind in zwei gleich gr
 Diese Vereinbarung tritt mit Einlangen der Mitteilungen aller Vertragsparteien beim Bundesministerium für Justiz, dass die nach der Bundesverfassung bzw. nach den Landesverfassungen erforderlichen Voraussetzungen für das Inkrafttreten erfüllt sind, mit 1.1.2009 in Kraft.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"LBG40009258","since":"2009-01-01"} -->
+<!-- {"label":"Art. 4","id":"LBG40017102","since":"2015-04-03","amended_by":"LGBl. Nr. 24/2015"} -->
 
 **Artikel 4**
 **Geltungsdauer, Kündigung**
-Diese Vereinbarung wird für den Zeitraum 1.1.2009 bis 31.12.2013 geschlossen. Die Vertragsparteien verzichten für diesen Zeitraum auf ihr Recht, die Vereinbarung zu kündigen.
+Diese Vereinbarung wird für den Zeitraum 1.1.2009 bis zum Ende der laufenden Finanzausgleichsperiode geschlossen. Die Vertragsparteien verzichten für diesen Zeitraum auf ihr Recht, die Vereinbarung zu kündigen.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"LBG40009259","since":"2009-01-01"} -->

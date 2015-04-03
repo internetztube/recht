@@ -95,11 +95,11 @@ Die Vertragsparteien kommen überein, die für die Durchführung der Förderunge
 Eine Abänderung dieser Vereinbarung ist nur schriftlich im Einvernehmen der Vertragsparteien möglich.
 
 ## Art. 9
-<!-- {"label":"Art. 9","id":"LBG40013701","since":"2011-01-01","amended_by":"LGBl. Nr. 66/2012"} -->
+<!-- {"label":"Art. 9","id":"LBG40017101","since":"2015-04-03","amended_by":"LGBl. Nr. 24/2015"} -->
 
 **Artikel 9**
 **Geltungsdauer, Kündigung**
-Diese Vereinbarung gilt bis 31. Dezember 2014. Die Vertragsparteien verzichten für diesen Zeitraum auf eine Kündigung.
+Diese Vereinbarung gilt bis zum Ende der laufenden Finanzausgleichsperiode. Die Vertragsparteien verzichten für diesen Zeitraum auf eine Kündigung.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"LBG40009204","since":"2008-01-01"} -->
