@@ -150,13 +150,27 @@ language_status: "official"
 (4) Von den Maßnahmen gemäß Abs. 2 Z 1 und 3 können auch Produkte erfasst werden, deren Überlassung von den Zollbehörden gemäß Art. 27 Abs. 3 der Verordnung (EG) Nr. 765/2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EGW) Nr. 339/93 des Rates ABl. Nr. L 218 vom 13.08.2008 S. 30, ausgesetzt worden ist. Die betreffenden Produkte sind diesfalls in vorübergehender Verwahrung gemäß Art. 50 der Verordnung (EWG) Nr. 2913/92 zur Festlegung des Zollkodex der Gemeinschaften, ABl. Nr. L 302 vom 19.10.1992 S. 23 (Zollkodex), zu belassen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40146919","since":"2013-04-05","amended_by":"BGBl. I Nr. 17/2013"} -->
+<!-- {"label":"§ 11","id":"NOR40146921","since":"2015-04-05","amended_by":"BGBl. I Nr. 17/2013"} -->
 
 **Kennzeichnungspflicht**
 § 11. (1) Personen, die gemäß den Bestimmungen dieses Bundesgesetzes Schieß- und Sprengmittel herstellen, verarbeiten, nach Österreich verbringen oder einführen, sind verpflichtet, auf Schieß- und Sprengmitteln und auf jeder kleinsten Verpackungseinheit eine eindeutige Kennzeichnung anzubringen.
 (2) (Anm.: Tritt mit 5.4.2015 in Kraft.)
 (3) Der Bundesminister für Inneres hat durch Verordnung die genaue Art und Weise der eindeutigen Kennzeichnung und deren Anbringung entsprechend der Richtlinie 2008/43/EG zur Einführung eines Verfahrens zur Kennzeichnung und Rückverfolgung von Explosivstoffen für zivile Zwecke gemäß der Richtlinie 93/15/EWG des Rates, ABl. Nr. L 94 vom 04.04.2008 S. 8, in der Fassung der Richtlinie 2012/4/EU, ABl. Nr. L 50 vom 23.02.2012 S. 18, festzulegen.
 (4) Die Ziffern zur Bezeichnung der Produktionsstätte gemäß Art. 3 Abs. 4 und 5 der Richtlinie 2008/43/EG werden vom Bundesminister für Inneres vergeben.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40146917","since":"2015-04-05"} -->
+
+**Kennzeichnungsverzeichnis**
+§ 12. (1) Personen, die gemäß den Bestimmungen dieses Bundesgesetzes Schieß- und Sprengmittel herstellen, verarbeiten, nach Österreich verbringen, einführen oder damit handeln, sind verpflichtet, durch geeignete Maßnahmen (Abs. 2) sicherzustellen, dass die Schieß- und Sprengmittel zurückverfolgt werden können.
+(2) Personen, die gemäß den Bestimmungen dieses Bundesgesetzes Schieß- und Sprengmittel herstellen, verarbeiten, nach Österreich verbringen, einführen oder damit handeln, sind verpflichtet,
+- 1. ein Verzeichnis aller Kennzeichnungen von Schieß- und Sprengmitteln mit allen zweckdienlichen Informationen, einschließlich der Art des Schieß- und Sprengmittels sowie an wen diese überlassen wurden, zu führen,
+- 2. ein Verzeichnis der Standorte aller Schieß- und Sprengmittel zu führen, bis diese an eine andere Person überlassen oder benutzt werden,
+- 3. ihre Verzeichnisse regelmäßig zu überprüfen, um deren Effizienz und die Qualität der erfassten Daten sicherzustellen,
+- 4. die Daten vor zufälligen und mutwilligen Beschädigungen oder Zerstörungen zu schützen,
+- 5. der zuständigen Behörde auf Anfrage Informationen über die Herkunft und den Standort aller Schieß- und Sprengmittel während ihres Lebenszyklus und im Verlauf der Lieferkette zur Verfügung zu stellen und
+- 6. sicherzustellen, dass auch außerhalb der üblichen Geschäftszeiten die Informationen gemäß Z 5 durch eine der Behörde gemeldete Person erteilt werden.
+(3) Die erfassten Daten einschließlich der eindeutigen Kennzeichnung (§ 11) sind während eines Zeitraumes von zehn Jahren nach Ablauf des Haltbarkeitsdatums oder, sofern dieses nicht bekannt ist, zehn Jahre nach Überlassung des Schieß- und Sprengmittels aufzubewahren. Die Aufbewahrungspflicht gilt auch für den Fall der Einstellung des Geschäftsbetriebs.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40112197","since":"2010-01-01"} -->
