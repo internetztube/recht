@@ -271,14 +271,10 @@ Dabei ist vor allem auf das Bestehen oder Fehlen von staatlicher Verfolgung, Sch
 (3) Über die Rechtmäßigkeit der Aufhebung des Abschiebeschutzes im Rahmen der Überprüfung gemäß Abs. 1 hat das Bundesverwaltungsgericht binnen acht Wochen zu entscheiden.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40154398","since":"2014-01-01","amended_by":"BGBl. I Nr. 144/2013"} -->
+<!-- {"label":"§ 22a","id":"NOR40169998","since":"2015-04-15","amended_by":"BGBl. I Nr. 41/2015"} -->
 
 **Rechtsschutz bei Festnahme, Anhaltung und Schubhaft**
-§ 22a. (1) Der Fremde hat das Recht, das Bundesverwaltungsgericht mit der Behauptung der Rechtswidrigkeit des Schubhaftbescheides, der Festnahme oder der Anhaltung anzurufen, wenn
-- 1. er nach diesem Bundesgesetz festgenommen worden ist,
-- 2. er unter Berufung auf dieses Bundesgesetz angehalten wird oder wurde, oder
-- 3. gegen ihn Schubhaft gemäß dem 8. Hauptstück des FPG angeordnet wurde.
-(2) Die Entscheidung des Bundesverwaltungsgerichtes über die Fortsetzung der Schubhaft hat binnen einer Woche zu ergehen, es sei denn, die Anhaltung des Fremden hätte vorher geendet.
+§ 22a. (1) und (2) (Anm.: aufgehoben durch VfGH, BGBl. I Nr. 41/2015)
 (3) Sofern die Anhaltung noch andauert, hat das Bundesverwaltungsgericht jedenfalls festzustellen, ob zum Zeitpunkt seiner Entscheidung die für die Fortsetzung der Schubhaft maßgeblichen Voraussetzungen vorliegen.
 (4) Soll ein Fremder länger als vier Monate durchgehend in Schubhaft angehalten werden, so ist die Verhältnismäßigkeit der Anhaltung nach dem Tag, an dem das vierte Monat überschritten wurde, und danach alle vier Wochen vom Bundesverwaltungsgericht zu überprüfen. Das Bundesamt hat die Verwaltungsakten so rechtzeitig vorzulegen, dass dem Bundesverwaltungsgericht eine Woche zur Entscheidung vor den gegenständlichen Terminen bleibt. Mit Vorlage der Verwaltungsakten gilt die Beschwerde als für den in Schubhaft befindlichen Fremden eingebracht. Das Bundesamt hat darzulegen, warum die Aufrechterhaltung der Schubhaft notwendig und verhältnismäßig ist. Das Bundesverwaltungsgericht hat jedenfalls festzustellen, ob zum Zeitpunkt seiner Entscheidung die für die Fortsetzung der Schubhaft maßgeblichen Voraussetzungen vorliegen und ob die Aufrechterhaltung der Schubhaft verhältnismäßig ist. Diese Überprüfung hat zu entfallen, soweit eine Beschwerde gemäß Abs. 1 bereits eingebracht wurde.
 (5) Gegen die Anordnung der Schubhaft ist eine Vorstellung nicht zulässig.
