@@ -734,7 +734,7 @@ ermitteln und im Rahmen einer Zentralen Informationssammlung gemeinsam verarbeit
   - f) des § 47 Abs. 2 und 3 im Einvernehmen mit den Bundesministern für Wirtschaft, Familie und Jugend und europäische und internationale Angelegenheiten.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40154802","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 62","id":"NOR40169893","since":"2015-04-23","amended_by":"BGBl. I Nr. 52/2015"} -->
 
 **Inkrafttreten und Außerkrafttreten**
 § 62. (1) Dieses Bundesgesetz tritt am 1. Juli 1997 in Kraft. Gleichzeitig treten das Waffengesetz 1986, BGBl. Nr. 443, sowie das Waffengesetz-Übergangsrecht 1986, BGBl. Nr. 443, und Artikel II der 2. Waffengesetznovelle 1994, BGBl. Nr. 1107, außer Kraft.
@@ -756,9 +756,10 @@ ermitteln und im Rahmen einer Zentralen Informationssammlung gemeinsam verarbeit
 - 5. § 55 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2012 (wobei Z 83 der Waffengesetz-Novelle 2010, BGBl. I Nr. 43/2010, mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 63/2012 als entsprechend geändert gilt);
 - 6. § 58 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2012 (wobei Z 86 der Waffengesetz-Novelle 2010, BGBl. I Nr. 43/2010, mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 63/2012 als entsprechend geändert gilt).
 (13) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem seiner Kundmachung folgenden Tag erlassen werden, sie dürfen jedoch frühestens zugleich mit diesem Bundesgesetz in Kraft gesetzt werden.
-(14) § 42 Abs. 4 bis 6 sowie § 51 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2012 treten am 1. Jänner 2013 in Kraft, wobei Art 30 Z 1 und 2 des 2. Stabilitätsgesetzes, BGBl. I 35/2012, mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 115/2012 als entsprechend geändert gilt.
+(14) § 42 Abs. 4 bis 6 sowie § 51 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2012 treten am 1. Jänner 2013 in Kraft, wobei Art. 30 Z 1 und 2 des 2. Stabilitätsgesetzes, BGBl. I 35/2012, mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 115/2012 als entsprechend geändert gilt.
 (15) § 8 Abs. 4, § 12 Abs. 3, Abs. 5 Z 1 und Abs. 7, § 25 Abs. 5, § 38 Abs. 5, § 39 Abs. 2, 2a und 3, § 41 Abs. 3, § 47 Abs. 3, § 49 samt Überschrift, § 50 Abs. 1, § 51 Abs. 1, § 58 Abs. 10 sowie der Eintrag im Inhaltsverzeichnis zu § 49 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig treten § 39 Abs. 2 letzter Satz und § 47 Abs. 3 letzter Satz außer Kraft.
 (16) §§ 11 Abs. 5, 23 Abs. 2b und 58 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(17) Das Inhaltsverzeichnis, die §§ 16a samt Überschrift, 16b samt Überschrift, 33 Abs. 1 und 11, 36 Abs. 3, 49 Abs. 1, 51 Abs. 3 sowie 55 Abs. 1 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2015 treten mit 1. Mai 2015 in Kraft.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR40033894","since":"2002-08-14"} -->
