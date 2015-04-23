@@ -712,11 +712,12 @@ gewährleisten, auf Ansuchen fördern.
 (2) Die erstmalig anfallenden notwendigen Kosten der Hard- und Software für die Einbindung der Schüler- und Lehrlingsfreifahrten in die Verkehrsverbünde sind je zur Hälfte aus Mitteln des Ausgleichsfonds für Familienbeihilfen und aus Mitteln des Bundesministeriums für Verkehr, Innovation und Technologie zu ersetzen. Der Ersatz hat gegen Rechnungslegung innerhalb eines halben Jahres im Nachhinein zu erfolgen.
 
 ## § 39g
-<!-- {"label":"§ 39g","id":"NOR40162506","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 39g","id":"NOR40169866","since":"2015-04-23","amended_by":"BGBl. I Nr. 50/2015"} -->
 
 § 39g. (1) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist dem Bund (Bundesminister für Finanzen) in den Jahren 2009 und 2010 jeweils bis zum 1. Juli ein Pauschalbetrag von 20 Millionen € sowie ab dem Jahr 2011 jeweils bis zum 1. Juli ein Pauschalbetrag von 10 Millionen € jährlich zu zahlen, der für den Verwaltungsaufwand bei Vollziehung dieses Bundesgesetzes durch die Finanzverwaltung zu verwenden ist.
 (2) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist dem Bund (Bundesministerium für Finanzen) bis zum 1. September 2013 einmalig ein Pauschalbetrag von 300 000 € für die technische Umsetzung der Direktauszahlung nach § 14 zu zahlen.
 (3) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist dem Bund (Bundesministerium für Finanzen) bis zum 1. Dezember 2014 ein Pauschalbetrag von 250 000 € und ab dem Jahr 2015 jeweils bis zum 1. Juli ein Pauschalbetrag von einer Million € für die zusätzlichen Kosten, die durch die monatliche Auszahlung der Familienbeihilfe gemäß § 11 Abs. 1 entstehen, zu zahlen.
+(4) Die Kosten für die technische Umsetzung der automationsunterstützten Auszahlung der Familienbeihilfe nach § 10a werden aus Mitteln des Ausgleichsfonds für Familienbeihilfen als einmaliger Pauschalbetrag in Höhe von 784.540 € getragen. Die Auszahlung dieses Pauschalbetrages hat direkt an den vom Bundesministerium für Finanzen beauftragten IT-Dienstleister, nach Prüfung der Rechnung des IT-Dienstleisters durch das Bundesministerium für Finanzen, zu erfolgen.
 
 ## § 39i
 <!-- {"label":"§ 39i","id":"NOR40073547","since":"2006-01-01","amended_by":"BGBl. I Nr. 3/2006"} -->
@@ -1116,7 +1117,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40163690","since":"2014-08-02","amended_by":"BGBl. I Nr. 53/2014"} -->
+<!-- {"label":"§ 55","id":"NOR40169867","since":"2015-04-23","amended_by":"BGBl. I Nr. 50/2015"} -->
 
 § 55. (1) Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
 (2) §§ 39i und 39m Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2006 treten mit 1. Jänner 2006 in Kraft.
@@ -1168,17 +1169,18 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 (25) § 39 Abs. 2 lit. g und h in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2013 tritt mit 1. Jänner 2014 in Kraft.
 (26) § 39j Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2014 tritt mit 24. Mai 2013 in Kraft.
 (27) Für das Inkrafttreten durch das Bundesgesetz BGBl. I Nr. 35/2014 eingefügter und neu gefasster Bestimmungen gilt Folgendes:
-  - a) § 2 Abs. 1 lit. b zwölfter Satz findet erstmals in Bezug auf das Studienjahr 2013/2014 Anwendung,
-  - b) § 2 Abs. 1 lit. l sublit. dd tritt mit 1. Jänner 2014 in Kraft,
-  - c) § 3 Abs. 1 und 2 tritt mit 1. Jänner 2014 in Kraft,
-  - d) § 8 Abs. 2 Z 1, 3 Z 1 und 4 Z 1 tritt mit 1. Juli 2014 in Kraft und mit 31. Dezember 2015 außer Kraft,
-  - e) § 8 Abs. 2 Z 2, 3 Z 2 und 4 Z 2 tritt mit 1. Jänner 2016 in Kraft und mit 31. Dezember 2017 außer Kraft,
-  - f) § 8 Abs. 2 Z 3, 3 Z 3 und 4 Z 3 tritt mit 1. Jänner 2018 in Kraft.
+- a) § 2 Abs. 1 lit. b zwölfter Satz findet erstmals in Bezug auf das Studienjahr 2013/2014 Anwendung,
+- b) § 2 Abs. 1 lit. l sublit. dd tritt mit 1. Jänner 2014 in Kraft,
+- c) § 3 Abs. 1 und 2 tritt mit 1. Jänner 2014 in Kraft,
+- d) § 8 Abs. 2 Z 1, 3 Z 1 und 4 Z 1 tritt mit 1. Juli 2014 in Kraft und mit 31. Dezember 2015 außer Kraft,
+- e) § 8 Abs. 2 Z 2, 3 Z 2 und 4 Z 2 tritt mit 1. Jänner 2016 in Kraft und mit 31. Dezember 2017 außer Kraft,
+- f) § 8 Abs. 2 Z 3, 3 Z 3 und 4 Z 3 tritt mit 1. Jänner 2018 in Kraft.
 (28) Für das Inkrafttreten der durch das Budgetbegleitgesetz 2014, BGBl. I Nr. 40/2014, neu gefassten, geänderten oder eingefügten Bestimmungen sowie für das Außerkrafttreten der durch das genannte Bundesgesetz entfallenden Bestimmung gilt Folgendes:
 - a) § 11 Abs. 1 und § 30e Abs. 1 dritter Satz sind mit der Maßgabe anzuwenden, dass die monatliche Auszahlung der Familienbeihilfe und der Schulfahrtbeihilfe erstmalig im September 2014 erfolgt.
 - b) § 39 Abs. 2 lit. e tritt mit 31. Dezember 2013 außer Kraft.
 - c) § 39g Abs. 3 und § 39k Abs. 2 treten mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft.
 (29) § 8 Abs. 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2014 tritt mit dem der Veröffentlichung dieses Bundesgesetzes folgenden Tag in Kraft.
+(30) §§ 10 Abs. 1 und 10a in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2015 treten mit 1. Mai 2015 in Kraft und sind in Bezug auf Kinder anzuwenden, die nach dem 30. April 2015 geboren werden. § 39g Abs. 4 in der Fassung des genannten Bundesgesetzes tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161582","since":"1994-07-13"} -->
