@@ -351,7 +351,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 360 Euro, im W
 (6) Die Durchführung der Verwaltungsstrafverfahren obliegt den Bezirksverwaltungsbehörden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40154694","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 23","id":"NOR40169879","since":"2015-04-23","amended_by":"BGBl. I Nr. 52/2015"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 23. (1) Meldungen nach den Bestimmungen des Meldegesetzes 1972, BGBl. Nr. 30/1973, gelten als Meldungen im Sinne dieses Bundesgesetzes. Gästeblätter, die der Anlage B in der Stammfassung dieses Bundesgesetzes entsprechen, dürfen bis 31. Dezember 1996 weiterverwendet werden. Wohnungen, die bisher als ordentlicher Wohnsitz gemeldet waren, sind nunmehr als Hauptwohnsitz gemeldet, es sei denn, der Betroffene hätte mehrere ordentliche Wohnsitze gemeldet. Wird in solchen Fällen der Betroffene an einem ordentlichen Wohnsitz in der Wählerevidenz geführt, so gilt dieser als sein Hauptwohnsitz, sonst ist dies der zuletzt begründete ordentliche Wohnsitz.
@@ -369,6 +369,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 360 Euro, im W
 (12) Der Bundesminister für Inneres legt durch Verordnung den Zeitpunkt fest, ab dem ein Gästeverzeichnis gemäß § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2013 zu führen ist.
 (13) Die §§ 4 Abs. 2, 7 Abs. 3, 13 Abs. 2, 14 Abs. 2 und 3, 16 Abs. 1, 6 und 7, 16a Abs. 3, 16b und 16c samt Überschriften, 19, § 22 Abs. 2a und 3 sowie die Anlagen A und C sowie das Inhaltsverzeichnis betreffend die Einträge zu den §§ 16b und 16c in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2013 treten mit 1. November 2013 in Kraft, gleichzeitig tritt § 3 Abs. 5 außer Kraft. § 1 Abs. 5, § 5 samt Überschrift, § 7 Abs. 5 und 6, § 10 samt Überschrift, § 22 Abs. 1 und 2 sowie das Inhaltsverzeichnis betreffend den Eintrag zu § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2013 treten mit dem durch § 23 Abs. 12 festgelegten Zeitpunkt in Kraft, gleichzeitig tritt Anlage B außer Kraft. Die §§ 4 Abs. 3 und 4, 4a Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2013 treten mit dem durch § 4 Abs. 2a festgelegten Zeitpunkt in Kraft.
 (14) § 2 Abs. 2 Z 4, § 13 Abs. 2, § 16 Abs. 3, § 17 Abs. 6 und § 22 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig treten § 15 Abs. 7 letzter Satz und § 17 Abs. 4 letzter Satz außer Kraft.
+(15) Die §§ 2 Abs. 2 und 4, 3 Abs. 2, 12 Abs. 2, 15 Abs. 1 und 1a, 16 Abs. 1, 16c sowie 18 Abs. 1 und 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2015 treten mit 1. Mai 2015 in Kraft; § 5 Abs. 1 und 3 tritt mit dem nach § 23 Abs. 12 festzulegenden Zeitpunkt in Kraft.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12063650","since":"1992-03-01"} -->
