@@ -467,17 +467,17 @@ language_status: "official"
 (10) Der Qualitätssicherungsrat unterliegt der Aufsicht der Bundesministerin oder des Bundesministers. Die Bundesministerin oder der Bundesminister ist berechtigt von ihr oder ihm angeforderte Unterlagen einzusehen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40130553","since":"2012-03-01"} -->
+<!-- {"label":"§ 31","id":"NOR40169882","since":"2015-04-23","amended_by":"BGBl. I Nr. 46/2015"} -->
 
 **8. Abschnitt**
 **Ombudsstelle für Studierende**
 § 31. (1) Für Studierende an hochschulischen Bildungseinrichtungen ist im Bundesministerium für Wissenschaft und Forschung eine weisungsfreie Ombuds-, Informations- und Servicestelle einzurichten. Unter Studierenden sind im Folgenden auch Studieninteressentinnen und interessenten und ehemalige Studierende zu verstehen.
 (2) Die Ombudsstelle hat die Aufgabe, Informations- und Servicearbeit im Hochschulbereich zu den von ihr behandelten Themen und Fällen zu leisten. Sie hat in diesem Zusammenhang mit den Studierendenvertretungen zu kooperieren und regelmäßig durch Veranstaltungen in Informationsaustausch mit Einrichtungen, die mit Studierendenthemen befasst sind, zu treten.
-(3) Jede und jeder Studierende kann sich zur Information und Beratung im Studien-, Lehr-, Prüfungs-, Service- und Verwaltungsbetrieb an hochschulischen Bildungseinrichtungen an die Ombudsstelle wenden. Jedes solche Anliegen ist von der Ombudsstelle zu behandeln. Der Studierenden oder dem Studierenden und der Bildungseinrichtung sind das Ergebnis sowie die allenfalls getroffenen Veranlassungen mitzuteilen.
-(4) Die Ombudsstelle ist berechtigt, Informationen in den von den Studierenden vorgebrachten Angelegenheiten von den jeweiligen Organen und Angehörigen der Bildungseinrichtungen einzuholen. Die Organe und Angehörigen der Bildungseinrichtungen sind verpflichtet, der Ombudsstelle Auskünfte in den von ihr bezeichneten Angelegenheiten zu erteilen.
+(3) Jede und jeder Studierende kann sich zur Information und Beratung im Studien-, Lehr-, Prüfungs-, Service- und Verwaltungsbetrieb an hochschulischen Bildungseinrichtungen an die Ombudsstelle wenden. Jedes solche Anliegen ist von der Ombudsstelle zu behandeln. Die Ombudsstelle ist auch berechtigt, von sich aus tätig zu werden. Der Studierenden oder dem Studierenden und der Bildungseinrichtung sind das Ergebnis sowie die allenfalls getroffenen Veranlassungen mitzuteilen.
+(4) Die Ombudsstelle ist berechtigt, Informationen von den jeweiligen Organen und Angehörigen der Bildungseinrichtungen einzuholen. Die Organe und Angehörigen der Bildungseinrichtungen sind verpflichtet, der Ombudsstelle Auskünfte in den von ihr bezeichneten Angelegenheiten zu erteilen.
 (5) Die Ombudsstelle kann den Organen der Bildungseinrichtung beratend zur Verfügung stehen.
-(6) Die Ombudsstelle ist zur Verschwiegenheit über alle ausschließlich aus ihrer Tätigkeit bekanntgewordenen Tatsachen verpflichtet.
-(7) Die Ombudsstelle hat jährlich einen Bericht über ihre Tätigkeit zu erstellen. Der Bericht für das jeweils vorangegangene Studienjahr ist bis spätestens 15. Dezember eines jeden Jahres der zuständigen Bundesministerin oder dem zuständigen Bundesminister und dem Nationalrat vorzulegen. Dieser Bericht ist zu veröffentlichen.
+(6) Die der Ombudsstelle durch ihre Tätigkeit bekannt gewordenen personenbezogenen Informationen und Tatsachen dürfen nur mit ausdrücklicher Zustimmung der betroffenen Personen weitergegeben bzw. veröffentlicht werden.
+(7) Die Ombudsstelle hat jährlich unter Berücksichtigung von Abs. 6 einen Bericht über ihre Tätigkeit zu erstellen. Der Bericht für das jeweils vorangegangene Studienjahr ist bis spätestens 15. Dezember eines jeden Jahres der zuständigen Bundesministerin oder dem zuständigen Bundesminister und dem Nationalrat vorzulegen. Dieser Bericht ist zu veröffentlichen.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40163009","since":"2014-07-10","amended_by":"BGBl. I Nr. 45/2014"} -->
