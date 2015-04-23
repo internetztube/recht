@@ -67,10 +67,14 @@ zuerkannt werden.
 (6) Voraussetzung für den Anspruch auf Studienbeihilfe für die in Abs. 1 genannten Studierenden ist die Inskription, soweit eine solche in den Studien- und Ausbildungsvorschriften vorgesehen ist. Semester, für die eine Inskription oder grundsätzlich im vollen Umfang die Zulassung zum Studien- und Prüfungsbetrieb besteht, sind für die Anspruchsdauer (§ 18) des Studiums zu berücksichtigen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40074719","since":"2006-01-01","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 4","id":"NOR40169883","since":"2015-04-23","amended_by":"BGBl. I Nr. 47/2015"} -->
 
 **Gleichgestellte Ausländer und Staatenlose**
 § 4. (1) Staatsbürger von Vertragsparteien des Übereinkommens zur Schaffung des Europäischen Wirtschaftsraumes (EWR) und von Vertragsparteien des Vertrages zur Gründung der Europäischen Gemeinschaft sowie Drittstaatsangehörige sind österreichischen Staatsbürgern gleichgestellt, soweit es sich aus diesen Übereinkommen ergibt.
+(1a) EWR-Bürger erfüllen die Gleichstellungsvoraussetzungen, wenn sie
+- 1. Wanderarbeitnehmer im Sinne des Artikel 45 des Vertrags über die Arbeitsweise der EU (AEUV) oder Kinder von Wanderarbeitnehmern sind oder
+- 2. das Recht auf Daueraufenthalt in Österreich im Sinne des Artikels 16 der Richtlinie 2004/38/EG des Europäischen Parlaments und des Rates vom 29. April 2004 über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, haben oder
+- 3. in das österreichische Bildungs- oder Gesellschaftssystem integriert sind.
 (2) Staatenlose sind österreichischen Staatsbürgern gleichgestellt, wenn sie vor der Aufnahme an einer im § 3 genannten Einrichtung
 - 1. gemeinsam mit wenigstens einem Elternteil zumindest durch fünf Jahre in Österreich unbeschränkt einkommensteuerpflichtig waren und
 - 2. in Österreich während dieses Zeitraumes den Mittelpunkt ihrer Lebensinteressen hatten.
@@ -356,7 +360,7 @@ wenn das überwiegende Ausmaß der Studienzeitüberschreitung auf die genannten 
 § 29. Die Höchststudienbeihilfe für behinderte Studierende im Sinne des § 19 Abs. 3 Z 3 erhöht sich um einen Betrag, der durch Verordnung der Bundesministerin oder des Bundesministers für Wissenschaft, Forschung und Wirtschaft festzulegen ist. Dabei ist vom erforderlichen Ausgleich der Beeinträchtigung des Studiums nach Art und Ausmaß der jeweiligen Behinderung auszugehen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40162470","since":"2014-09-01","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 30","id":"NOR40169884","since":"2015-04-23","amended_by":"BGBl. I Nr. 47/2015"} -->
 
 **6. Abschnitt**
 **Berechnung der Studienbeihilfe**
@@ -368,7 +372,7 @@ wenn das überwiegende Ausmaß der Studienzeitüberschreitung auf die genannten 
 - 3. die zumutbare Eigenleistung des Studierenden (§ 31 Abs. 4),
 - 4. den Jahresbetrag der Familienbeihilfe gemäß § 8 Abs. 2 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2013, der für den Studierenden unter Berücksichtigung seines Alters zustünde; der Jahresbetrag der Familienbeihilfe ist nicht abzuziehen, wenn der Studierende nachweist, dass trotz eines entsprechenden Antrages für ihn gemäß § 5 Abs. 2 des Familienlastenausgleichsgesetzes 1967 keine Familienbeihilfe zusteht,
 - 5. den Jahresbetrag des Kinderabsetzbetrages gemäß § 33 Abs. 3 EStG 1988, der für den Studierenden zusteht, und
-- 6. Förderungen, die zum Zwecke der Ausbildung für den Zeitraum der Zuerkennung gewährt wurden und auf die ein Rechtsanspruch besteht.
+- 6. Förderungen, die zum Zwecke der Ausbildung für den Zeitraum der Zuerkennung gewährt wurden und auf die ein Rechtsanspruch besteht. Zum Nachweis kann die Studienbeihilfenbehörde die Vorlage einer Entscheidung der zuerkennenden Stelle über das Ansuchen auf Förderung verlangen, sofern dies nicht mit einem unvertretbaren Aufwand für den Studierenden verbunden ist.
 (3) Für Selbsterhalter ist die Höchststudienbeihilfe nicht um die zumutbare Unterhaltsleistung der Eltern zu vermindern.
 (4) Auf die Studienbeihilfe sind Beihilfen auf Grund des Schülerbeihilfengesetzes 1983, BGBl. Nr. 455, und Unterhaltsleistungen des geschiedenen Ehegatten des Studierenden oder des früheren eingetragenen Partners des Studierenden nach Auflösung der eingetragenen Partnerschaft anzurechnen. Gebühren diese Leistungen nicht für denselben Zeitraum, so ist nur der auf diesen Zeitraum entfallende Teil anzurechnen; von einer Schul- und Heimbeihilfe ist für jeden Monat der zehnte Teil der zuerkannten Beihilfe anzurechnen.
 (5) Der so errechnete Jahresbetrag ist um 12% zu erhöhen, durch zwölf zu teilen und dann auf ganze Euro zu runden.
@@ -699,10 +703,10 @@ der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 d
 (2) Studierende an Pädagogischen Hochschulen, an medizinischtechnischen Akademien und an Hebammenakademien haben während eines Auslandsstudiums in der Dauer von höchstens zwei Semestern weiterhin Anspruch auf Studienbeihilfe.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40162481","since":"2014-09-01","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 54","id":"NOR40169885","since":"2015-04-23","amended_by":"BGBl. I Nr. 47/2015"} -->
 
 **Beihilfe für ein Auslandsstudium an Universitäten, Universitäten der Künste, Fachhochschul-Studiengängen (Fachhochschulen) und Theologischen Lehranstalten**
-§ 54. (1) Zur Unterstützung von Studien an ausländischen Universitäten, Universitäten der Künste, Fachhochschulen und Forschungseinrichtungen haben Studierende, die an Universitäten, Universitäten der Künste, Fachhochschul-Studiengängen (Fachhochschulen) studieren, Anspruch auf Beihilfe für ein Auslandsstudium.
+§ 54. (1) Zur Unterstützung von Studien an ausländischen Universitäten, Universitäten der Künste, Fachhochschulen und Forschungseinrichtungen haben Studierende, die an Universitäten, Universitäten der Künste, Fachhochschul-Studiengängen (Fachhochschulen) studieren und Studienbeihilfe beziehen, Anspruch auf Beihilfe für ein Auslandsstudium.
 (2) Voraussetzung ist
 - 1. die Meldung zur Fortsetzung zum mindestens dritten Semester der jeweiligen Studienrichtung und
 - 2. eine Dauer des Auslandsstudiums von mindestens einem Monat.
