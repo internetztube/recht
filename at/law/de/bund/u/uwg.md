@@ -40,15 +40,21 @@ sind.
 (5) Der Unternehmer hat in Verfahren auf Unterlassung oder Schadenersatz nach Abs. 1 bis 3 die Richtigkeit der Tatsachenbehauptungen im Zusammenhang mit einer Geschäftspraktik zu beweisen, wenn ein solches Verlangen unter Berücksichtigung der berechtigten Interessen des Unternehmers und anderer Marktteilnehmer wegen der Umstände des Einzelfalls angemessen erscheint.
 
 ## § 1a
-<!-- {"label":"§ 1a","id":"NOR40091887","since":"2007-12-12","amended_by":"BGBl. I Nr. 79/2007"} -->
+<!-- {"label":"§ 1a","id":"NOR40169931","since":"2015-04-23","amended_by":"BGBl. I Nr. 49/2015"} -->
 
 **Aggressive Geschäftspraktiken**
 § 1a. (1) Eine Geschäftspraktik gilt als aggressiv, wenn sie geeignet ist, die Entscheidungs- oder Verhaltensfreiheit des Marktteilnehmers in Bezug auf das Produkt durch Belästigung, Nötigung, oder durch unzulässige Beeinflussung wesentlich zu beeinträchtigen und ihn dazu zu veranlassen, eine geschäftliche Entscheidung zu treffen, die er andernfalls nicht getroffen hätte.
-(2) Bei der Feststellung, ob eine aggressive Geschäftspraktik vorliegt, ist auch auf belastende oder unverhältnismäßige Hindernisse nichtvertraglicher Art abzustellen, mit denen der Unternehmer den Verbraucher an der Ausübung seiner vertraglichen Rechte – insbesondere am Recht, den Vertrag zu kündigen oder zu einem anderen Produkt oder einem anderen Unternehmen zu wechseln – zu hindern versucht.
+(2) Bei der Feststellung, ob eine aggressive Geschäftspraktik vorliegt, ist auch auf
+- 1. Zeitpunkt, Ort, Art oder Dauer,
+- 2. die Verwendung von drohenden oder beleidigenden Formulierungen oder Verhaltensweisen,
+- 3. die Ausnutzung von konkreten Unglückssituationen oder Umständen von solcher Schwere durch den Unternehmer, welche das Urteilsvermögen des Verbrauchers beeinträchtigen, worüber sich der Unternehmer bewusst ist, um die Entscheidung des Verbrauchers in Bezug auf das Produkt zu beeinflussen.
+- 4. belastende oder unverhältnismäßige Hindernisse nichtvertraglicher Art, mit denen der Unternehmer den Verbraucher an der Ausübung seiner vertraglichen Rechte – insbesondere am Recht, den Vertrag zu kündigen oder zu einem anderen Produkt oder einem anderen Unternehmen zu wechseln – zu hindern versucht und
+- 5. Drohungen mit rechtlich unzulässigen Handlungen
+abzustellen.
 (3) Jedenfalls als aggressiv gelten die im Anhang unter Z 24 bis 31 angeführten Geschäftspraktiken.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40091888","since":"2007-12-12","amended_by":"BGBl. I Nr. 79/2007"} -->
+<!-- {"label":"§ 2","id":"NOR40169932","since":"2015-04-23","amended_by":"BGBl. I Nr. 49/2015"} -->
 
 **Irreführende Geschäftspraktiken**
 § 2. (1) Eine Geschäftspraktik gilt als irreführend, wenn sie unrichtige Angaben (§ 39) enthält oder sonst geeignet ist, einen Marktteilnehmer in Bezug auf das Produkt über einen oder mehrere der folgenden Punkte derart zu täuschen, dass dieser dazu veranlasst wird, eine geschäftliche Entscheidung zu treffen, die er andernfalls nicht getroffen hätte:
@@ -65,25 +71,26 @@ sind.
 - 2. das Nichteinhalten von Verpflichtungen, die der Unternehmer im Rahmen eines Verhaltenskodex, auf den er sich verpflichtet hat, eingegangen ist, sofern
   - a) es sich nicht um eine Absichtserklärung, sondern um eine eindeutige Verpflichtung handelt, deren Einhaltung nachprüfbar ist, und
   - b) der Unternehmer im Rahmen einer Geschäftspraktik darauf hinweist, dass er durch den Kodex gebunden ist.
-(4) Eine Geschäftspraktik gilt auch dann als irreführend, wenn sie unter Berücksichtigung der Beschränkungen des Kommunikationsmediums wesentliche Informationen nicht enthält, die der Marktteilnehmer benötigt, um eine informierte geschäftliche Entscheidung zu treffen, und die somit geeignet ist, einen Marktteilnehmer zu einer geschäftlichen Entscheidung zu veranlassen, die er andernfalls nicht getroffen hätte.
-(5) Als wesentliche Informationen im Sinne des Abs. 4 gelten jedenfalls die im Gemeinschaftsrecht festgelegten Informationsanforderungen in Bezug auf kommerzielle Kommunikation einschließlich Werbung und Marketing.
-(6) Bei einer Aufforderung an Verbraucher zum Kauf gelten folgende Informationen als wesentlich im Sinne des Abs. 4, sofern sich diese Informationen nicht unmittelbar aus den Umständen ergeben:
+(4) Eine Geschäftspraktik gilt auch als irreführend, wenn sie
+- 1. unter Berücksichtigung aller tatsächlichen Umstände und der Beschränkungen des Kommunikationsmediums wesentliche Informationen vorenthält, die der Marktteilnehmer benötigt, um eine informierte geschäftliche Entscheidung zu treffen, oder
+- 2. wesentliche Informationen gemäß Z 1 unter Berücksichtigung der darin beschriebenen Einzelheiten verheimlicht, oder auf unklare, unverständliche, zweideutige Weise oder nicht rechtzeitig bereitstellt oder ihren kommerziellen Zweck nicht kenntlich macht, sofern dieser sich nicht unmittelbar aus den Umständen ergibt
+und somit geeignet ist, einen Marktteilnehmer zu einer geschäftlichen Entscheidung zu veranlassen, die er andernfalls nicht getroffen hätte.
+(5) Als wesentliche Informationen im Sinne des Abs. 4 gelten jedenfalls die im Unionsrecht festgelegten Informationsanforderungen in Bezug auf kommerzielle Kommunikation einschließlich Werbung und Marketing. Bei der Beurteilung gemäß Abs. 4, ob bei der Geschäftspraktik im verwendeten Kommunikationsmedium Informationen vorenthalten wurden, sind die räumlichen oder zeitlichen Beschränkungen, die durch das Kommunikationsmedium auferlegt wurden und alle Maßnahmen, die der Unternehmer zur anderweitigen Zurverfügungstellung von Information getroffen hat, zu berücksichtigen.
+- (6) Bei einer Aufforderung an Verbraucher zum Kauf gelten folgende Informationen als wesentlich im Sinne des Abs. 4, sofern sich diese Informationen nicht unmittelbar aus den Umständen ergeben:
 - 1. die wesentlichen Merkmale des Produkts in dem für das Medium und das Produkt angemessenen Umfang;
 - 2. Name und geographische Anschrift des Unternehmens und gegebenenfalls des Unternehmens, für das gehandelt wird;
 - 3. der Preis einschließlich aller Steuern und Abgaben oder, wenn dieser vernünftigerweise nicht im Voraus berechnet werden kann, die Art seiner Berechnung;
 - 4. gegebenenfalls Fracht-, Liefer- und Zustellkosten oder, wenn diese vernünftigerweise nicht im Voraus berechnet werden können, die Tatsache, dass solche zusätzlichen Kosten anfallen können;
 - 5. die Zahlungs-, Liefer- und Leistungsbedingungen sowie das Verfahren zum Umgang mit Beschwerden, falls sie von den Erfordernissen der beruflichen Sorgfalt abweichen;
-- 6. gegebenenfalls das Bestehen eines Rücktrittsrechts.
+- 6. gegebenenfalls das Bestehen eines Rücktritts- oder Widerrufsrechts.
 (7) Der Anspruch auf Schadenersatz kann gegen Personen, die sich gewerbsmäßig mit der Verbreitung öffentlicher Ankündigungen befassen, nur geltend gemacht werden, wenn sie die Unrichtigkeit der Angaben kannten, gegen ein Medienunternehmen nur, wenn dessen Verpflichtung bestand, die Ankündigung auf ihre Wahrheit zu prüfen (§ 4 Abs. 2).
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40091889","since":"2007-12-12","amended_by":"BGBl. I Nr. 79/2007"} -->
+<!-- {"label":"§ 2a","id":"NOR40169934","since":"2015-04-23","amended_by":"BGBl. I Nr. 49/2015"} -->
 
 **Vergleichende Werbung**
-§ 2a. (1) Vergleichende Werbung ist zulässig, wenn sie nicht gegen die §§ 1, 1a, 2, 7 oder 9 Abs. 1 bis 3 verstößt.
-(2) Zusätzlich ist vergleichende Werbung, die unmittelbar oder mittelbar einen Mitbewerber oder die Waren oder Leistungen, die von einem Mitbewerber angeboten werden, erkennbar macht, nur dann zulässig, wenn
-- 1. sie sich bei Waren mit Ursprungsbezeichnung in jedem Fall auf Waren mit gleicher Bezeichnung bezieht oder
-- 2. sich der Vergleich auf ein Sonderangebot bezieht, der Zeitpunkt des Endes des Sonderangebotes und, wenn das Sonderangebot noch nicht gilt, der Zeitpunkt des Beginns des Zeitraums, in dem der Sonderpreis oder andere besondere Bedingungen gelten, klar und eindeutig angegeben werden.
+§ 2a. (1) Vergleichende Werbung, die unmittelbar oder mittelbar einen Mitbewerber oder die Waren oder Leistungen, die von einem Mitbewerber angeboten werden, erkennbar macht, ist zulässig, wenn sie nicht gegen die §§ 1, 1a, 2, 7 oder 9 Abs. 1 bis 3 verstößt.
+(2) Im Fall des Vergleichs von Waren mit Ursprungsbezeichnung ist jedenfalls auf Waren mit gleicher Bezeichnung Bezug zu nehmen.
 (3) Wer im geschäftlichen Verkehr gegen Abs. 2 verstößt, kann auf Unterlassung und bei Verschulden auf Schadenersatz in Anspruch genommen werden.
 (4) § 1 Abs. 5 gilt sinngemäß.
 
@@ -382,11 +389,11 @@ gewerbsmäßig angeboten oder erbracht werden dürfen. Z 2 lit. d gilt nicht fü
 § 33c. Wer den Bestimmungen der §§ 33a Abs. 1, 5 und 6 und 33b Abs. 1 und 3 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 2900 € zu bestrafen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40152571","since":"2013-07-12","amended_by":"BGBl. I Nr. 112/2013"} -->
+<!-- {"label":"§ 34","id":"NOR40169935","since":"2015-04-23","amended_by":"BGBl. I Nr. 49/2015"} -->
 
 **5. Allgemeine Bestimmungen zu den §§ 27 bis 33c**
 § 34. (1) Den in diesem Abschnitt dem Täter angedrohten Strafen unterliegt auch, wer einen anderen zu der Handlung anstiftet oder wer ihm dazu Beihilfe leistet. § 19 ist entsprechend anzuwenden.
-(2) Eine Verwaltungsübertretung liegt nicht vor, wenn eine in den §§ 29 Abs. 2, 30 Abs. 2, 31 Abs. 3, 33 Abs. 1 und 33f bezeichnete Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 49/2015)
 (3) Wer den Vorschriften nach §§ 27, 28a, 29, 31 und den Verordnungen nach § 32 zuwiderhandelt, kann unbeschadet der Strafverfolgung auf Unterlassung und bei Verschulden auf Schadenersatz in Anspruch genommen werden. Der Anspruch kann nur im ordentlichen Rechtsweg geltend gemacht werden. Die §§ 14 bis 18 und 20 bis 26 sind entsprechend anzuwenden.
 
 ## § 35
@@ -450,7 +457,7 @@ gewerbsmäßig angeboten oder erbracht werden dürfen. Z 2 lit. d gilt nicht fü
 (2) Der Erlassung einer Verordnung auf Grund des zweiten Abschnittes dieses Gesetzes hat die Anhörung der Körperschaften voranzugehen, denen gesetzlich die Vertretung der in Betracht kommenden Interessen obliegt.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40146381","since":"2013-01-12","amended_by":"BGBl. I Nr. 13/2013"} -->
+<!-- {"label":"§ 44","id":"NOR40169933","since":"2015-04-23","amended_by":"BGBl. I Nr. 49/2015"} -->
 
 **Inkrafttreten**
 § 44. (1) Die §§ 2 Abs. 1 bis 6, 28a, 29 Abs. 2 und 43 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/1999 treten mit 1. April 2000 in Kraft.
@@ -461,6 +468,7 @@ gewerbsmäßig angeboten oder erbracht werden dürfen. Z 2 lit. d gilt nicht fü
 (6) § 14 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2006 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (7) Die §§ 1, 1a, 2, 2a, 3 Abs. 1, 4 Abs. 1 bis 3, 5, 6 Abs. 2, 8 Abs. 1, 14 Abs. 1 und 2, 18, 21, 27 Abs. 5, 28a, 31 Abs. 4, 33a Abs. 3, 45 und der Anhang in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2007 treten mit 12. Dezember 2007 in Kraft. Die §§ 4 Abs. 4, 6a und 19 Abs. 2 treten mit 12. Dezember 2007 außer Kraft.
 (8) § 9a samt seiner Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2013 tritt mit dem der Kundmachung folgenden Tag außer Kraft. § 14 Abs. 1, § 18, § 21 Abs. 1 sowie Z 6 des Anhangs in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2013 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(9) § 30 samt Überschrift tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt, frühestens jedoch mit Ablauf des 30. Mai 2015 außer Kraft.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40091906","since":"2007-12-12","amended_by":"BGBl. I Nr. 79/2007"} -->
