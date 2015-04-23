@@ -36,7 +36,7 @@ language_status: "official"
 § 3. Der Direktor hat festzulegen, wem die Genehmigung von Entscheidungen im Rahmen der Geschäftseinteilung zukommt, in welchen Angelegenheiten ihm die Genehmigung vorbehalten ist und wem die Genehmigung im Fall von Verhinderungen obliegt (Geschäftsordnung).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40148927","since":"2013-04-18","amended_by":"BGBl. I Nr. 65/2013"} -->
+<!-- {"label":"§ 4","id":"NOR40169895","since":"2015-04-23","amended_by":"BGBl. I Nr. 52/2015"} -->
 
 **Aufgaben**
 § 4. (1) Das Bundesamt ist bundesweit für sicherheits- und kriminalpolizeiliche Angelegenheiten wegen folgender strafbarer Handlungen zuständig:
@@ -49,6 +49,7 @@ language_status: "official"
 - 7. Vorteilszuwendung zur Beeinflussung (§ 307b StGB),
 - 8. Verbotene Intervention (§ 308 StGB),
 - 8a. Verletzung des Amtsgeheimnisses (§ 310 StGB),
+- 8b. Verstöße gegen § 18 Informationsordnungsgesetz, BGBl. I Nr. 102/2014,
 - 9. Untreue unter Ausnützung einer Amtsstellung oder unter Beteiligung eines Amtsträgers (§§ 153 Abs. 2 zweiter Fall, 313 oder in Verbindung mit § 74 Abs. 1 Z 4a StGB),
 - 10. Geschenkannahme durch Machthaber (§ 153a StGB),
 - 11. Wettbewerbsbeschränkende Absprachen bei Vergabeverfahren (§ 168b StGB) und Schwerer Betrug (§ 147 StGB) sowie Gewerbsmäßiger Betrug (§ 148 StGB) auf Grund einer solchen Absprache,
@@ -121,12 +122,13 @@ In den Fällen der Z 11 bis 13 kommt eine Zuständigkeit des Bundesamtes nur dan
 § 12. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnungen auf bestimmte natürliche Personen ist die geschlechtsspezifische Form zu verwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40148928","since":"2013-04-18","amended_by":"BGBl. I Nr. 65/2013"} -->
+<!-- {"label":"§ 13","id":"NOR40169896","since":"2015-04-23","amended_by":"BGBl. I Nr. 52/2015"} -->
 
 **Inkrafttreten**
 § 13. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2010 in Kraft.
 (2) Die §§ 1, 4 und 6 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2012 treten mit 1. April 2012 in Kraft.
 (3) Der Titel, Kurztitel und die Abkürzung sowie § 4 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2013 treten mit Ablauf des Tages ihrer Kundmachung in Kraft.
+(4) § 4 Abs. 1 Z 8b tritt mit Ablauf des Tages seiner Kundmachung in Kraft.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40108479","since":"2010-01-01"} -->
