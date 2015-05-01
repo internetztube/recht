@@ -28,31 +28,32 @@ language_status: "official"
 (9) Obdachlos ist, wer nirgends Unterkunft genommen hat.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40154688","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40169871","since":"2015-05-01","amended_by":"BGBl. I Nr. 52/2015"} -->
 
 **Meldepflicht und Ausnahmen von der Meldepflicht**
 § 2. (1) Wer in einer Wohnung oder in einem Beherbergungsbetrieb Unterkunft nimmt oder eine solche Unterkunft aufgibt, ist zu melden.
 (2) Nicht zu melden sind
 - 1. Menschen, denen in einer Wohnung nicht länger als drei Tage Unterkunft gewährt wird;
 - 2. ausländische Staatsoberhäupter, Regierungsmitglieder und diesen vergleichbare Persönlichkeiten sowie deren Begleitpersonen;
-- 3. Fremde, die im Besitz eines gemäß § 84 des Fremdengesetzes 1997, BGBl. I Nr. 75, vom Bundesminister für auswärtige Angelegenheiten ausgestellten gültigen Lichtbildausweises sind, soweit sie in Wohnungen Unterkunft nehmen;
+- 3. Fremde, die im Besitz eines gemäß § 95 des Fremdenpolizeigesetzes 2005 – FPG, BGBl. I Nr. 100/2005, vom Bundesminister für Europa, Integration und Äußeres ausgestellten gültigen Lichtbildausweises sind, soweit sie in Wohnungen Unterkunft nehmen;
 - 4. Menschen, die auf Grund einer Entscheidung oder Verfügung eines ordentlichen Gerichtes oder einer Verwaltungsbehörde angehalten werden.
-- 5. (Anm.: aufgehoben durch BGBl. I Nr. 101/2003)
+(Anm.: Z 5 aufgehoben durch BGBl. I Nr. 101/2003)
 (3) Sofern sie nach den Bestimmungen dieses Bundesgesetzes schon anderswo gemeldet sind, sind Menschen nicht zu melden,
 - 1. denen in einer Wohnung nicht länger als zwei Monate unentgeltlich Unterkunft gewährt wird;
 - 2. die als Pfleglinge in einer Krankenanstalt aufgenommen sind;
 - 3. die als Minderjährige in Kinder-, Schüler-, Studenten-, Jugend- oder Sportheimen untergebracht sind;
 - 4. die als Angehörige des Bundesheeres, der Bundespolizei, der Zoll- oder Justizwache oder die im Rahmen eines Katastrophenhilfsdienstes in einer Gemeinschaftsunterkunft untergebracht sind.
+(4) Wer zum Schutz vor Gefährdung seiner körperlichen Unversehrtheit, Freiheit oder sexuellen Selbstbestimmung in einer Wohnung einer Betreuungseinrichtung, die mit einer Gebietskörperschaft eine dem Schutzzweck entsprechende Kooperationsvereinbarung abgeschlossen hat, Unterkunft nimmt, kann an Stelle der Adresse dieser Unterkunft, an der Adresse der Betreuungseinrichtung angemeldet werden, wenn die Betreuungseinrichtung der Meldebehörde das Bestehen einer Kooperationsvereinbarung glaubhaft macht und die Unterkunftnahme des betroffenen Menschen durch die Unterschrift als Unterkunftgeber auf dem Meldezettel bestätigt. Diese Adresse gilt als Abgabestelle im Sinne des Zustellgesetzes, BGBl. Nr. 200/1982; für den betroffenen Menschen ist von Amts wegen eine Auskunftssperre zu verfügen oder zu verlängern.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40147345","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40169872","since":"2015-05-01","amended_by":"BGBl. I Nr. 52/2015"} -->
 
 **Unterkunft in Wohnungen; Anmeldung**
 § 3. (1) Wer in einer Wohnung Unterkunft nimmt, ist innerhalb von drei Tagen danach bei der Meldebehörde anzumelden.
-(2) Für jeden anzumeldenden Menschen ist der Meldezettel entsprechend vollständig auszufüllen. Befindet sich die Wohnung in einem Gebäude mit mehreren Adressen, so ist die Bezeichnung der Wohnung gemäß § 14 Abs. 2 des Postgesetzes 1997 zu verwenden.
-(3) Für die Anmeldung sind der entsprechend ausgefüllte Meldezettel und öffentliche Urkunden erforderlich, aus denen die Identitätsdaten (§ 1 Abs. 5a) des Unterkunftnehmers - ausgenommen die Melderegisterzahl - hervorgehen; dieser ist verpflichtet, an der Feststellung seiner Identität mitzuwirken. Erfolgt die Anmeldung mit Hauptwohnsitz und ist der zu Meldende bereits im Bundesgebiet mit Hauptwohnsitz angemeldet, so ist die Abmeldung oder Ummeldung (§ 11 Abs. 2) für diese Unterkunft gleichzeitig bei der nunmehr für den Hauptwohnsitz zuständigen Meldebehörde vorzunehmen.
-(4) Die Meldebehörde hat die Anmeldung und gegebenenfalls die Um- oder Abmeldung schriftlich zu bestätigen. Dies hat durch Anbringung des Meldevermerkes auf einer Ausfertigung zu erfolgen, auf der die aufrechten Anmeldungen aus dem Gesamtdatensatz ausgewiesen sind, oder - auf Verlangen des Meldepflichtigen - auf einer Ausfertigung der zuletzt geänderten Meldedaten. Erfolgt im Zuge einer Anmeldung eine Ummeldung bei einer gemäß Abs. 3 zuständigen Meldebehörde, so erfolgt die Berichtigung des Zentralen Melderegisters durch diese; der betroffenen Meldebehörde (Abs. 1) ist im Wege des Zentralen Melderegisters die Möglichkeit zu bieten, sich darüber in Kenntnis zu setzen.
-(5) (Anm.: aufgehoben durch BGBl. I Nr. 16/2013)
+(2) Für jeden anzumeldenden Menschen ist der Meldezettel entsprechend vollständig auszufüllen. Befindet sich die Wohnung in einem Gebäude mit mehreren Adressen, so ist die Bezeichnung der Wohnung gemäß § 34 Abs. 5 des Postmarktgesetzes, BGBl. I Nr. 123/2009, zu verwenden.
+(3) Für die Anmeldung sind der entsprechend ausgefüllte Meldezettel und öffentliche Urkunden erforderlich, aus denen die Identitätsdaten (§ 1 Abs. 5a) des Unterkunftnehmers – ausgenommen die Melderegisterzahl – hervorgehen; dieser ist verpflichtet, an der Feststellung seiner Identität mitzuwirken. Erfolgt die Anmeldung mit Hauptwohnsitz und ist der zu Meldende bereits im Bundesgebiet mit Hauptwohnsitz angemeldet, so ist die Abmeldung oder Ummeldung (§ 11 Abs. 2) für diese Unterkunft gleichzeitig bei der nunmehr für den Hauptwohnsitz zuständigen Meldebehörde vorzunehmen.
+(4) Die Meldebehörde hat die Anmeldung und gegebenenfalls die Um- oder Abmeldung schriftlich zu bestätigen. Dies hat durch Anbringung des Meldevermerkes auf einer Ausfertigung zu erfolgen, auf der die aufrechten Anmeldungen aus dem Gesamtdatensatz ausgewiesen sind, oder – auf Verlangen des Meldepflichtigen – auf einer Ausfertigung der zuletzt geänderten Meldedaten. Erfolgt im Zuge einer Anmeldung eine Ummeldung bei einer gemäß Abs. 3 zuständigen Meldebehörde, so erfolgt die Berichtigung des Zentralen Melderegisters durch diese; der betroffenen Meldebehörde (Abs. 1) ist im Wege des Zentralen Melderegisters die Möglichkeit zu bieten, sich darüber in Kenntnis zu setzen.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 16/2013)
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40147362","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
@@ -134,13 +135,14 @@ language_status: "official"
 (3) Die Änderung sonstiger Meldedaten kann von der Meldebehörde formlos vorgenommen werden; dem Betroffenen ist eine Ausfertigung der geänderten Meldedaten zuzuleiten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12065238","since":"1995-06-01","amended_by":"BGBl. Nr. 352/1995"} -->
+<!-- {"label":"§ 12","id":"NOR40169874","since":"2015-05-01","amended_by":"BGBl. I Nr. 52/2015"} -->
 
 **Identitätsnachweis und Auskunftspflicht**
 § 12. (1) Zur Überprüfung der Einhaltung der Vorschriften dieses Bundesgesetzes hat der Meldepflichtige auf Verlangen der Meldebehörde oder eines Organs des öffentlichen Sicherheitsdienstes unverzüglich öffentliche Urkunden vorzulegen, die zur Feststellung der Identität des Unterkunftnehmers geeignet sind.
 (2) Der Unterkunftgeber hat auf Verlangen der Meldebehörde oder eines Organes des öffentlichen Sicherheitsdienstes unverzüglich darüber Auskunft zu erteilen,
 - 1. wem er in den letzten sechs Monaten Unterkunft gewährt hat oder derzeit gewährt;
-- 2. ob er einem bestimmten Menschen in den letzten sechs Monaten Unterkunft gewährt hat oder derzeit gewährt.
+- 2. ob er einem bestimmten Menschen in den letzten sechs Monaten Unterkunft gewährt hat oder derzeit gewährt;
+- 3. in den Fällen des § 2 Abs. 4 darüber hinaus über die Adresse der tatsächlichen Unterkunft.
 In den Fällen der Z 1 ist die Auskunftspflicht erfüllt, wenn der Unterkunftgeber Namen und Geburtsdatum des Unterkunftnehmers mitteilt.
 
 ## § 13
@@ -163,10 +165,11 @@ In den Fällen der Z 1 ist die Auskunftspflicht erfüllt, wenn der Unterkunftgeb
 (4) Die im Melderegister evident gehaltenen Meldedaten sind von der Meldebehörde nach Ablauf von 30 Jahren ab der Abmeldung zu löschen. Personenbezogene Daten, die darüber hinaus gemäß Abs. 1 und 2 verarbeitet wurden, sind zu löschen, sobald sie für die Erfüllung der Aufgabe, für die sie verwendet worden sind, nicht mehr benötigt werden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40154690","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 15","id":"NOR40169875","since":"2015-05-01","amended_by":"BGBl. I Nr. 52/2015"} -->
 
 **Berichtigung des Melderegisters**
-§ 15. (1) Erhält die Meldebehörde vom Tod eines angemeldeten Menschen oder davon Kenntnis, daß eine Meldung entgegen den Bestimmungen dieses Bundesgesetzes vorgenommen oder unterlassen wurde, so hat sie die An- oder Abmeldung, in den Fällen des § 11 Abs. 1 auch die Ummeldung von Amts wegen vorzunehmen. Im übrigen hat sie das Melderegister, soweit es unrichtige oder unvollständige Meldedaten enthält, zu berichtigen. Die Berichtigung der Wohnsitzqualität einer Unterkunft (§ 1 Abs. 6 oder 7) ist nur nach einem Verfahren gemäß § 15 Abs. 7 oder nach einem Reklamationsverfahren (§ 17) zulässig; sie hat unter ausdrücklicher Bezugnahme auf die Weisung oder den Bescheid zu erfolgen.
+§ 15. (1) Erhält die Meldebehörde vom Tod eines angemeldeten Menschen Kenntnis, hat sie die Abmeldung durchzuführen. Hat sie Grund zur Annahme, dass eine Meldung entgegen den Bestimmungen dieses Bundesgesetzes vorgenommen oder unterlassen wurde, so hat sie die An- oder Abmeldung, in den Fällen des § 11 Abs. 1 auch die Ummeldung von Amts wegen vorzunehmen. Im übrigen hat sie das Melderegister, soweit es unrichtige oder unvollständige Meldedaten enthält, zu berichtigen. Die Berichtigung der Wohnsitzqualität einer Unterkunft (§ 1 Abs. 6 oder 7) ist nur nach einem Verfahren gemäß § 15 Abs. 7 oder nach einem Reklamationsverfahren (§ 17) zulässig; sie hat unter ausdrücklicher Bezugnahme auf die Weisung oder den Bescheid zu erfolgen.
+(1a) Zur Überprüfung der Meldedaten dürfen die Meldebehörden in den Fällen des Abs. 1 in öffentliche Register Einschau halten.
 (2) Von einer beabsichtigten An-, Ab- oder Ummeldung von Amts wegen hat die Meldebehörde den Meldepflichtigen zu verständigen und ihm Gelegenheit zur Stellungnahme zu geben. Erhebt der Meldepflichtige gegen eine solche Maßnahme Einwendungen, so ist die An-, Ab- oder Ummeldung, falls die Einwendungen nicht berücksichtigt werden, mit Bescheid vorzunehmen.
 (3) Im Falle der Ab- oder Ummeldung von Amts wegen hat der Meldepflichtige die bei der Anmeldung ausgefolgten Meldezettel der Meldebehörde unverzüglich vorzulegen; diese hat gemäß § 4 Abs. 4 vorzugehen.
 (4) Die Meldebehörde, die eine Um- oder Anmeldung von Amts wegen vornimmt, hat dem Meldepflichtigen zwei von ihr ausgefertigte und mit dem Anmeldevermerk versehene Meldezettel auszufolgen. Erfolgte die amtliche Anmeldung deshalb, weil sich der Unterkunftgeber zu Unrecht weigert, die Meldezettel zu unterschreiben (§ 8 Abs. 1), so hat die Meldebehörde das Beziehen der Unterkunft auf dem Meldezettel zu bestätigen.
@@ -182,11 +185,11 @@ In den Fällen der Z 1 ist die Auskunftspflicht erfüllt, wenn der Unterkunftgeb
 (2) Die mit der Wohnsitzerklärung ermittelten Daten sind vier Monate nach Einlangen beim Bürgermeister zu löschen, es sei denn, dieser hatte die Einleitung eines Reklamationsverfahrens beantragt. Nach Beendigung eines Reklamationsverfahrens sind die Daten jedenfalls zu löschen. Eine weitere Wohnsitzerklärung darf von einem solchen Menschen in dieser Gemeinde erst nach Ablauf von drei Jahren verlangt werden, es sei denn, dass sich die tatsächlichen Verhältnisse, die für den Mittelpunkt der Lebensbeziehungen des Betroffenen maßgeblich sind, offensichtlich geändert haben.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40154691","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 16","id":"NOR40169876","since":"2015-05-01","amended_by":"BGBl. I Nr. 52/2015"} -->
 
 **Zentrales Melderegister; Informationsverbundsystem**
-§ 16. (1) Das zentrale Melderegister ist insofern ein öffentliches Register, als der Hauptwohnsitz eines Menschen oder jener Wohnsitz, an dem dieser Mensch zuletzt mit Hauptwohnsitz gemeldet war, abgefragt werden kann, wenn der Anfragende den Menschen durch Vor- und Nach- oder Familiennamen sowie zumindest ein weiteres Merkmal, wie etwa das bPK für die Verwendung im privaten Bereich (§ 14 des EGovernment-Gesetzes), Geburtsdatum, Geburtsort oder einen bisherigen Wohnsitz, im Hinblick auf alle im ZMR verarbeiteten Gesamtdatensätze eindeutig bestimmen kann. Wird ein bPK zur Identifizierung des Betroffenen angegeben, so muss der Anfragende auch seine eigene Stammzahl zwecks Überprüfung der Richtigkeit des bPK zur Verfügung stellen. Über andere gemeldete Wohnsitze dieses Menschen darf einem Abfragenden nur bei Nachweis eines berechtigten Interesses Auskunft erteilt werden.
-(2) Datenschutzrechtlicher Auftraggeber des Zentralen Melderegisters sind die Meldebehörden. Das Zentrale Melderegister wird als Informationsverbundsystem (§ 4 Z 13 DSG 2000) geführt, wobei das Bundesministerium für Inneres sowohl die Funktion des Betreibers gemäß § 50 DSG 2000 als auch die eines Dienstleisters im Sinne des § 4 Z 5 DSG 2000 für diese Datenanwendung ausübt. Die Meldebehörden haben dem Bundesminister für die Zwecke des Zentralen Melderegisters ihre Meldedaten - mit Ausnahme der Angaben zum Religionsbekenntnis - samt allenfalls bestehenden Auskunftssperren sowie zugehörigen Abmeldungen zu überlassen.
+§ 16. (1) Das zentrale Melderegister ist insofern ein öffentliches Register, als der Hauptwohnsitz eines Menschen oder jener Wohnsitz, an dem dieser Mensch zuletzt mit Hauptwohnsitz gemeldet war, abgefragt werden kann, wenn der Anfragende den Menschen durch Vor- und Nach- oder Familiennamen sowie zumindest ein weiteres Merkmal, wie etwa das bPK für die Verwendung im privaten Bereich (§ 14 des EGovernment-Gesetzes), Geburtsdatum, Geburtsort oder einen bisherigen Wohnsitz, im Hinblick auf alle im ZMR verarbeiteten Gesamtdatensätze eindeutig bestimmen kann. Wird ein bPK zur Identifizierung des Betroffenen angegeben, so muss der Anfragende auch seine eigene Stammzahl zwecks Überprüfung der Richtigkeit des bPK zur Verfügung stellen.
+(2) Datenschutzrechtlicher Auftraggeber des Zentralen Melderegisters sind die Meldebehörden. Das Zentrale Melderegister wird als Informationsverbundsystem (§ 4 Z 13 DSG 2000) geführt, wobei das Bundesministerium für Inneres sowohl die Funktion des Betreibers gemäß § 50 DSG 2000 als auch die eines Dienstleisters im Sinne des § 4 Z 5 DSG 2000 für diese Datenanwendung ausübt. Die Meldebehörden haben dem Bundesminister für die Zwecke des Zentralen Melderegisters ihre Meldedaten – mit Ausnahme der Angaben zum Religionsbekenntnis – samt allenfalls bestehenden Auskunftssperren sowie zugehörigen Abmeldungen zu überlassen.
 (3) Sofern eine Behörde Daten von Menschen, die auf Grund einer Entscheidung eines ordentlichen Gerichtes oder einer Verwaltungsbehörde angehalten werden, in Häftlingsevidenzen automationsunterstützt verarbeitet, hat sie diese durch maschinenlesbare Datenträger oder im Wege der Datenfernübertragung an das Zentrale Melderegister zum Zwecke der Verarbeitung für die Meldebehörden zu übermitteln. Der Bundesminister für Inneres bestimmt nach dem Stand der technischen Möglichkeiten durch Verordnung den Zeitpunkt, ab dem die jeweils zuständigen Behörden diese Übermittlungen vorzunehmen haben. Bis zu diesem Zeitpunkt sind die Angehaltenen von der Anstaltsleitung den Meldebehörden mittels Haftzettel (Haftentlassungszettel), die inhaltlich dem Meldezettel zu entsprechen haben, zu melden.
 (4) Der Bundesminister für Inneres ist zur Sicherung der Unverwechselbarkeit der An- und Abgemeldeten ermächtigt, bei Führung des Zentralen Melderegisters für die Meldebehörden jedem Gesamtdatensatz eine Melderegisterzahl (ZMR-Zahl) beizugeben, die keine Informationen über den Betroffenen enthält.
 (5) Näheres über die Vorgangsweise bei Verwendung der Daten nach Abs. 1 und 2 hat der Bundesminister für Inneres durch Verordnung festzulegen.
@@ -234,10 +237,10 @@ innerhalb von fünf Wochen nach dem Ende des Kalenderquartals zu übermitteln.
 (4) Soweit für die Zwecke der §§ 46 und 47 DSG 2000 Daten von mehr als einem Auftraggeber zu beauskunften sind, kommt diese Aufgabe dem Bundesminister für Inneres zu.
 
 ## § 16c
-<!-- {"label":"§ 16c","id":"NOR40147368","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
+<!-- {"label":"§ 16c","id":"NOR40169877","since":"2015-05-01","amended_by":"BGBl. I Nr. 52/2015"} -->
 
 **Änderungsdienst**
-§ 16c. Soweit zulässigerweise eine personenbezogene Datenanwendung geführt wird, kann der Bundesminister für Inneres auf Verlangen die Änderungen dieser Daten gegen Kostenersatz insofern zur Verfügung stellen, als die jeweiligen verschlüsselten bPK der geänderten Datensätze bekannt gegeben werden. Werden bPK zur Verwendung im privaten Bereich bekannt gegeben, kann die Änderung von Daten einer Person gegen Kostenersatz zur Verfügung gestellt werden. Die Höhe des Kostenersatzes ist vom Bundesminister für Inneres mit Verordnung festzusetzen.
+§ 16c. Soweit Organe einer Gebietskörperschaft, Gemeindeverbände, Gerichtskommissäre oder Sozialversicherungsträger zulässigerweise eine mit bPK ausgestattete, personenbezogene Datenanwendung führen, kann der Bundesminister für Inneres diese auf Verlangen von Änderungen der im ZMR gespeicherten Daten derart verständigen, dass das verschlüsselte bPK für den jeweiligen Bereich dieses Organs gegen Kostenersatz zur Verfügung gestellt wird. Der Bundesminister für Inneres ist ermächtigt, durch Verordnung insbesondere die nähere organisatorische und technische Ausgestaltung, die Höhe des Kostenersatzes sowie den Zeitpunkt, ab dem der Änderungsdienst zur Verfügung steht, festzulegen. Im Zuge der Aufnahme des Änderungsdienstes kann der Bundesminister für Inneres auf Verlangen zu allen Datensätzen des teilnehmenden Registers, für die ein bPK berechnet wurde, die aktuellen Namen (Familien- oder Nachname, Vornamen), die akademischen Grade, das Geburtsdatum, den Geburtsort, das Geschlecht, die Staatsangehörigkeit und die Wohnadresse aus dem ZMR übermitteln.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40154692","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
@@ -254,18 +257,19 @@ innerhalb von fünf Wochen nach dem Ende des Kalenderquartals zu übermitteln.
 (6) Gegen den Bescheid können die Bürgermeister, die im Verfahren Parteienstellung hatten, Beschwerde wegen Rechtswidrigkeit an das Landesverwaltungsgericht und gegen dessen Erkenntnis Revision an den Verwaltungsgerichtshof erheben. Örtlich zuständig ist das Landesverwaltungsgericht jenes Landes in dem der Betroffene bei Einleitung des Reklamationsverfahrens mit Hauptwohnsitz angemeldet war.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40050278","since":"2004-03-01","amended_by":"BGBl. I Nr. 10/2004"} -->
+<!-- {"label":"§ 18","id":"NOR40169878","since":"2015-05-01","amended_by":"BGBl. I Nr. 52/2015"} -->
 
 **Meldeauskunft**
-§ 18. (1) Die Meldebehörde hat auf Verlangen gegen Nachweis der Identität Auskunft zu erteilen, ob und zutreffendenfalls wo innerhalb des Bundesgebietes ein eindeutig bestimmbarer Mensch angemeldet ist. Scheint der gesuchte Mensch nicht als angemeldet auf oder besteht in Bezug auf ihn eine Auskunftssperre, so hat die Auskunft der Meldebehörde zu lauten: “Es liegen über den/die Gesuchte(n) keine Daten für eine Meldeauskunft vor.” Können die Angaben dessen, der das Verlangen gestellt hat, nicht nur einem Gemeldeten zugeordnet werden, hat die Auskunft der Meldebehörde zu lauten: “Auf Grund der Angaben zur Identität ist der Gesuchte nicht eindeutig bestimmbar; es kann keine Auskunft erteilt werden.” Für die Zuständigkeit zur Erteilung einer Auskunft ist der Wohnsitz (Sitz) oder Aufenthalt (§ 3 Z 3 AVG) dessen maßgeblich, der das Verlangen stellt.
+§ 18. (1) Die Meldebehörde hat auf Verlangen gegen Nachweis der Identität im Umfang des § 16 Abs. 1 aus dem Zentralen Melderegister Auskunft zu erteilen, ob und zutreffendenfalls wo innerhalb des Bundesgebietes ein eindeutig bestimmbarer Mensch angemeldet ist oder war. Scheint für den gesuchten Menschen kein angemeldeter oder zuletzt gemeldeter Hauptwohnsitz auf oder besteht in Bezug auf ihn eine Auskunftssperre, so hat die Auskunft der Meldebehörde zu lauten: „Es liegen über den/die Gesuchte(n) keine Daten für eine Meldeauskunft vor.“ Können die Angaben dessen, der das Verlangen gestellt hat, nicht nur einem Gemeldeten zugeordnet werden, hat die Auskunft der Meldebehörde zu lauten: „Auf Grund der Angaben zur Identität ist der Gesuchte nicht eindeutig bestimmbar; es kann keine Auskunft erteilt werden.“ Für die Zuständigkeit zur Erteilung einer Auskunft ist der Wohnsitz (Sitz) oder Aufenthalt (§ 3 Z 3 AVG) dessen maßgeblich, der das Verlangen stellt.
 (1a) Nach Maßgabe der technischen Möglichkeiten kann eine Meldeauskunft auch im Datenfernverkehr aus dem Zentralen Melderegister unter Verwendung der Bürgerkarte (E-GovG, BGBl. I Nr. 10/2004) verlangt und erteilt werden. Die Höhe der dafür zu entrichtenden Verwaltungsabgabe ist in der Verordnung gem. § 16a Abs. 8 festzulegen.
+(1b) Bei Nachweis eines berechtigten Interesses hat die Meldebehörde auf Verlangen, soweit nicht eine Auskunftssperre besteht, auch andere gemeldete Wohnsitze aus dem zentralen oder lokalen Melderegister zu beauskunften. Neben den sonst für Meldeauskünfte anfallenden Verwaltungsabgaben kann auch ein angemessener Ersatz der Kosten verlangt werden, muss für die Auskunftserteilung auf elektronisch nicht verfügbare Daten zurückgegriffen werden. Für die Auskunftserteilung gilt Abs. 1 sinngemäß; für die Festsetzung der Verwaltungsabgaben gilt Abs. 6.
 (2) Jeder gemeldete Mensch kann bei der Meldebehörde beantragen, daß Meldeauskünfte über ihn nicht erteilt werden (Auskunftssperre). Dem Antrag ist stattzugeben, soweit ein schutzwürdiges Interesse glaubhaft gemacht wird. Ist ein solches Interesse offenkundig, so kann die Auskunftssperre auch von Amts wegen verfügt oder verlängert werden. Die Auskunftssperre kann für die Dauer von höchstens zwei Jahren verfügt oder verlängert werden; sie gilt während dieser Zeit auch im Falle der Abmeldung.
 (2a) Für Meldungen auf Grund von Haftzetteln (Haftentlassungszetteln) besteht von Amts wegen eine Auskunftssperre.
 (3) Ein Antrag auf Erlassung oder Verlängerung einer Auskunftssperre kann auch bei der Meldebehörde einer früheren meldepflichtigen Unterkunft eingebracht werden; im übrigen gilt Abs. 2.
 (4) Die Auskunftssperre ist zu widerrufen, sobald sich herausstellt, daß
 - 1. sich der Antragsteller durch die Auskunftssperre rechtlichen Verpflichtungen entziehen will oder
 - 2. der Grund für die Erlassung der Auskunftssperre weggefallen ist.
-(5) Soweit hinsichtlich eines Menschen eine Auskunftssperre besteht, hat die Auskunft der Meldebehörde zu lauten: „Es liegen über den/die Gesuchte(n) keine Daten für eine Meldeauskunft vor”. Eine Auskunft gemäß Abs. 1 ist in diesen Fällen zu erteilen, wenn der Antragsteller nachweist, daß er eine rechtliche Verpflichtung des Betroffenen geltend machen kann. In einem solchen Fall hat die Meldebehörde vor Erteilung der Auskunft den Meldepflichtigen zu verständigen und ihm Gelegenheit zu einer Äußerung zu geben.
+(5) Soweit hinsichtlich eines Menschen eine Auskunftssperre besteht, hat die Auskunft der Meldebehörde zu lauten: „Es liegen über den/die Gesuchte(n) keine Daten für eine Meldeauskunft vor“. Eine Auskunft gemäß Abs. 1 ist in diesen Fällen zu erteilen, wenn der Antragsteller nachweist, daß er eine rechtliche Verpflichtung des Betroffenen geltend machen kann. In einem solchen Fall hat die Meldebehörde vor Erteilung der Auskunft den Meldepflichtigen zu verständigen und ihm Gelegenheit zu einer Äußerung zu geben.
 (6) Für die Erteilung einer Meldeauskunft nach Abs. 1 sind Verwaltungsabgaben zu entrichten, die vom Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung festzusetzen sind.
 
 ## § 19
