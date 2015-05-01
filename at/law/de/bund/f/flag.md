@@ -192,13 +192,19 @@ gemäß BGBl. II Nr. 314/2024 für 2025: 24,4 €)
 § 9c. Auf den Mehrkindzuschlag sind die Bestimmungen betreffend die Familienbeihilfe sinngemäß anzuwenden, soweit in den §§ 9 bis 9b nichts anderes bestimmt ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12111643","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 10","id":"NOR40169865","since":"2015-05-01","amended_by":"BGBl. I Nr. 50/2015"} -->
 
-§ 10. (1) Die Familienbeihilfe wird nur auf Antrag gewährt; die Erhöhung der Familienbeihilfe für ein erheblich behindertes Kind (§ 8 Abs. 4) ist besonders zu beantragen.
+§ 10. (1) Die Familienbeihilfe wird, abgesehen von den Fällen des § 10a, nur auf Antrag gewährt; die Erhöhung der Familienbeihilfe für ein erheblich behindertes Kind (§ 8 Abs. 4) ist besonders zu beantragen.
 (2) Die Familienbeihilfe wird vom Beginn des Monats gewährt, in dem die Voraussetzungen für den Anspruch erfüllt werden. Der Anspruch auf Familienbeihilfe erlischt mit Ablauf des Monats, in dem eine Anspruchsvoraussetzung wegfällt oder ein Ausschließungsgrund hinzukommt.
 (3) Die Familienbeihilfe und die erhöhte Familienbeihilfe für ein erheblich behindertes Kind (§ 8 Abs. 4) werden höchstens für fünf Jahre rückwirkend vom Beginn des Monats der Antragstellung gewährt. In bezug auf geltend gemachte Ansprüche ist § 209 Abs. 3 der Bundesabgabenordnung, BGBl. Nr. 194/1961, anzuwenden.
 (4) Für einen Monat gebührt Familienbeihilfe nur einmal.
 (5) Minderjährige, die das 16. Lebensjahr vollendet haben, bedürfen zur Geltendmachung des Anspruches auf die Familienbeihilfe und zur Empfangnahme der Familienbeihilfe nicht der Einwilligung des gesetzlichen Vertreters.
+
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR40169868","since":"2015-05-01","amended_by":"BGBl. I Nr. 50/2015"} -->
+
+§ 10a. (1) Anlässlich der Geburt eines Kindes kann das Finanzamt die Familienbeihilfe automationsunterstützt ohne Antrag gewähren, wenn die Anspruchsvoraussetzungen für die Gewährung der Familienbeihilfe sowie die maßgeblichen Personenstandsdaten gemäß § 48 Abs. 2 des Personenstandsgesetzes 2013 (PStG 2013), BGBl. I Nr. 16/2013, vorliegen.
+(2) Zur Feststellung des Vorliegens der Anspruchsvoraussetzungen wird der nach § 46a vorgesehene automationsunterstützte Datenverkehr unter Berücksichtigung der Bestimmungen der Bundesabgabenordnung herangezogen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40162503","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
