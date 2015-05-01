@@ -174,10 +174,16 @@ sicherzustellen, wenn sie Grund zur Annahme haben, daß deren Besitzer durch mi�
 (2) Für die Ausfertigung der Ersatzdokumente sind die für die Ausstellung der entsprechenden Urkunde vorgeschriebenen Verwaltungsabgaben zu entrichten. Die Ersatzdokumente sind als solche zu kennzeichnen.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40119267","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
+<!-- {"label":"§ 16a","id":"NOR40169894","since":"2015-05-01"} -->
+
+**Ablieferung waffenrechtlicher Dokumente**
+§ 16a. Mit der Ausfolgung einer neuen Waffenbesitzkarte oder eines neuen Waffenpasses verliert das entsprechende bisherige Dokument seine Gültigkeit und ist der Behörde abzuliefern oder von der Behörde einzuziehen.
+
+## § 16b
+<!-- {"label":"§ 16b","id":"NOR40169887","since":"2015-05-01"} -->
 
 **Verwahrung von Schusswaffen**
-§ 16a. Schusswaffen und Munition sind sicher zu verwahren. Der Bundesminister für Inneres ist ermächtigt, durch Verordnung nähere Bestimmungen über die Anforderungen an eine sichere Verwahrung zu erlassen, sodass Waffen und Munition in zumutbarer Weise vor unberechtigtem Zugriff geschützt sind.
+§ 16b. Schusswaffen und Munition sind sicher zu verwahren. Der Bundesminister für Inneres ist ermächtigt, durch Verordnung nähere Bestimmungen über die Anforderungen an eine sichere Verwahrung zu erlassen, sodass Waffen und Munition in zumutbarer Weise vor unberechtigtem Zugriff geschützt sind.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40119228","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
@@ -323,10 +329,10 @@ ist verpflichtet, diese Dokumente unverzüglich der Behörde abzuliefern. Die Be
 (4) Der Bundesminister für Inneres hat die Ermächtigung zur Registrierung gemäß Abs. 1 durch Bescheid zu entziehen, wenn nachträglich Tatsachen bekannt werden oder eintreten, die die Versagung der Ermächtigung rechtfertigen, der Gewerbetreibende trotz Abmahnung Weisungen nicht befolgt oder von seiner Ermächtigung auf andere Weise nicht rechtskonform Gebrauch macht.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40119241","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
+<!-- {"label":"§ 33","id":"NOR40169888","since":"2015-05-01","amended_by":"BGBl. I Nr. 52/2015"} -->
 
 **Registrierungspflicht und Vornahme der Registrierung**
-§ 33. (1) Schusswaffen der Kategorien C und D sind beim Erwerb durch Menschen mit Wohnsitz im Bundesgebiet binnen sechs Wochen vom Erwerber (Registrierungspflichtigen) bei einem im Bundesgebiet niedergelassenen, dazu ermächtigten Gewerbetreibenden, der zum Handel mit nichtmilitärischen Schusswaffen berechtigt ist, registrieren zu lassen. Dieser hat darüber eine Bestätigung (Registrierungsbestätigung) auszustellen und dem Registrierungspflichtigen zu übergeben. Die Registrierungspflicht ist erfüllt, sobald der Registrierungspflichtige die Bestätigung in Händen hat.
+§ 33. (1) Schusswaffen der Kategorien C und D sind beim Erwerb durch Menschen mit Wohnsitz im Bundesgebiet binnen sechs Wochen vom Erwerber (Registrierungspflichtigen) bei einem im Bundesgebiet niedergelassenen, dazu ermächtigten Gewerbetreibenden, der zum Handel mit nichtmilitärischen Schusswaffen berechtigt ist, registrieren zu lassen. Im Falle des Erwerbs durch eine juristische Person mit Sitz im Bundesgebiet ist die Schusswaffe auf den Namen eines waffenrechtlichen Verantwortlichen zu registrieren. Der Gewerbetreibende hat darüber eine Bestätigung (Registrierungsbestätigung) auszustellen und dem Registrierungspflichtigen zu übergeben. Die Registrierungspflicht ist erfüllt, sobald der Registrierungspflichtige die Bestätigung in Händen hat.
 (2) Der Registrierungspflichtige hat sich dem Gewerbetreibenden oder dessen Beauftragten mit einem amtlichen Lichtbildausweis auszuweisen und Informationen über Kategorie, Marke, Type, Kaliber und Herstellungsnummer und gegebenenfalls den Namen des Vorbesitzers der zu registrierenden Schusswaffe bekannt zu geben. Er hat außerdem den Staat innerhalb der Europäischen Union glaubhaft zu machen, in dem er den Mittelpunkt seiner Lebensbeziehungen hat, oder glaubhaft zu machen, dass dieser außerhalb der Europäischen Union liegt. Liegt der Mittelpunkt der Lebensbeziehungen des Registrierungspflichtigen in einem anderen Mitgliedstaat der Europäischen Union, hat der Gewerbetreibende die Behörde im Wege des Datenfernverkehrs davon in Kenntnis zu setzen. Die Behörde hat diesfalls den Wohnsitzstaat des Betreffenden über die Registrierung der Waffe in Kenntnis zu setzen.
 (3) Anlässlich der Registrierung hat der Registrierungspflichtige eine Begründung für den Besitz von Schusswaffen der Kategorien C oder D anzuführen. Eine Begründung ist insbesondere als gegeben anzunehmen, wenn der Betroffene bekannt gibt, dass er sie innerhalb von Wohn- oder Betriebsräumen oder seiner eingefriedeten Liegenschaft zur Selbstverteidigung bereit halten will, sie zur Ausübung der Jagd, des Schießsports oder für eine Sammlung verwenden möchte; allein der Wille die Schusswaffe besitzen zu wollen, ist keine zulässige Begründung.
 (4) Im Zuge der Registrierung hat der Gewerbetreibende im Wege des Datenfernverkehrs eine Anfrage an die Sicherheitsbehörden zu richten, ob gegen den Betroffenen ein Waffenverbot vorliegt.
@@ -340,6 +346,7 @@ Der Gewerbetreibende hat das Unterlassen der Registrierung dem Betroffenen mitzu
 (8) Wird mit dem Erwerb nicht auch Eigentum an der Waffe erworben, besteht dennoch die Registrierungspflicht gemäß Abs. 1, wenn die Innehabung entweder gegen Entgelt oder länger als sechs Wochen eingeräumt wird.
 (9) Ist der Besitz an einer Schusswaffe im Ausland entstanden, so entsteht die Registrierungspflicht gemäß Abs. 1 oder Abs. 2 mit dem Verbringen oder der Einfuhr dieser Waffe ins Bundesgebiet.
 (10) Die Behörde hat auf Grund der in der Zentralen Informationssammlung (§ 55) enthaltenen Registrierungsdaten auf Antrag zu bescheinigen, welche Schusswaffen aktuell und seit wann diese auf den Antragsteller registriert sind (Waffenregisterbescheinigung).
+(11) Nach Maßgabe der technischen Möglichkeiten kann die Waffenregisterbescheinigung auch im Datenfernverkehr aus dem ZWR unter Verwendung der Funktion der Bürgerkarte (§§ 4 ff E-GovG) kostenfrei beantragt und ausgestellt werden.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40119242","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
@@ -367,14 +374,14 @@ dies gilt auch für das Ausrücken zu den hiezu erforderlichen, vorbereitenden �
 (3) Die Behörde hat einen Waffenpaß auszustellen, wenn der Antragsteller verläßlich ist und einen Bedarf (§ 22 Abs. 2) zum Führen solcher Schußwaffen nachweist. Die §§ 25 bis 27 gelten; § 25 Abs. 4 jedoch mit der Maßgabe, daß die Schusswaffen der Kategorie C oder D nach der Entziehung der Bewilligung zum Führen dieser Waffen beim Besitzer verbleiben.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40119244","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
+<!-- {"label":"§ 36","id":"NOR40169889","since":"2015-05-01","amended_by":"BGBl. I Nr. 52/2015"} -->
 
 **6. Abschnitt**
 **Verkehr mit Schußwaffen innerhalb der Europäischen Union und Einfuhr von Schußwaffen in das Bundesgebiet aus Drittstaaten**
 **Europäischer Feuerwaffenpaß**
 § 36. (1) Der Europäische Feuerwaffenpaß berechtigt Menschen mit Wohnsitz in einem Mitgliedstaat der Europäischen Union zur Mitnahme der darin eingetragenen Schußwaffen in andere Mitgliedstaaten nach Maßgabe des die Richtlinie des Rates vom 18. Juni 1991 über die Kontrolle des Erwerbes und des Besitzes von Waffen (91/477/EWG) jeweils umsetzenden nationalen Rechtes.
 (2) In Österreich wird der Europäische Feuerwaffenpaß auf Antrag Menschen mit Wohnsitz im Bundesgebiet von der Behörde ausgestellt. Seine Geltungsdauer beträgt fünf Jahre und ist einmal um den gleichen Zeitraum verlängerbar.
-(3) Auf Antrag hat die Behörde in den Europäischen Feuerwaffenpaß jene Schußwaffen einzutragen, die der Betroffene besitzen darf. Der Europäische Feuerwaffenpaß ist in dem Ausmaß, in dem der Inhaber die eingetragenen Schußwaffen nicht mehr besitzen darf, einzuschränken oder zu entziehen.
+(3) Auf Antrag hat die Behörde in den Europäischen Feuerwaffenpaß jene Schußwaffen einzutragen, die der Betroffene besitzen darf. Anlässlich der Eintragung einer noch nicht registrierten Schusswaffe der Kategorie D erfolgt die Registrierung dieser Schusswaffe gemäß § 33 von Amts wegen. Der Europäische Feuerwaffenpaß ist in dem Ausmaß, in dem der Inhaber die eingetragenen Schußwaffen nicht mehr besitzen darf, einzuschränken oder zu entziehen.
 (4) Die nähere Gestaltung des Europäischen Feuerwaffenpasses wird durch Verordnung des Bundesministers für Inneres bestimmt.
 
 ## § 37
@@ -562,10 +569,10 @@ zur Beförderung oder Aufbewahrung von Gütern befugt sind.
 (3) Die örtliche Zuständigkeit für einschlägige Gewerbetreibende im Rahmen ihrer Geschäftstätigkeit richtet sich nach dem Sitz oder in Ermangelung eines solchen nach dem Standort.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40154797","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 49","id":"NOR40169890","since":"2015-05-01","amended_by":"BGBl. I Nr. 52/2015"} -->
 
 **Beschwerden**
-§ 49. (1) Über Beschwerden gegen Bescheide des Bundesministers für Landesverteidigung und Sport nach §§ 18 Abs. 2 und 44 und Bescheide des Bundesministers für Landesverteidigung und Sport oder des Bundesministers für Inneres nach § 42b entscheidet das Bundesverwaltungsgericht.
+§ 49. (1) Über Beschwerden gegen Bescheide des Bundesministers für Landesverteidigung und Sport nach diesem Bundesgesetz sowie des Bundesministers für Inneres nach § 42b entscheidet das Bundesverwaltungsgericht.
 (2) Über alle anderen Beschwerden gegen Bescheide nach diesem Bundesgesetz entscheidet das Landesverwaltungsgericht.
 
 ## § 50
@@ -587,7 +594,7 @@ ist vom ordentlichen Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geld
 (4) Gemäß Abs. 3 abgelieferte Waffen oder Gegenstände gelten als verfallen. Sie sind dem Betroffenen jedoch wieder auszufolgen, sofern dieser innerhalb von sechs Monaten die Erlangung der für den Besitz dieser Waffen oder Gegenstände erforderlichen behördlichen Bewilligung nachweist. § 43 Abs. 3 gilt mit der Maßgabe, daß keine Entschädigung gebührt, wenn sie dem zustehen würde, der das tatbestandmäßige Verhalten verwirklicht hat oder an diesem beteiligt war.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40154799","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 51","id":"NOR40169891","since":"2015-05-01","amended_by":"BGBl. I Nr. 52/2015"} -->
 
 **Verwaltungsübertretungen**
 § 51. (1) Sofern das Verhalten nicht den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 3 600 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen, wer entgegen diesem Bundesgesetz oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung
@@ -604,6 +611,7 @@ ist vom ordentlichen Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geld
 - 11. entgegen einer gemäß § 42 Abs. 5a mit Verordnung getroffenen Anordnung einen Gefahrenbereich nicht verlässt oder entgegen der Untersagung betritt.
 Der Versuch ist strafbar.
 (2) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe bis zu 360 Euro zu bestrafen, wer gegen dieses Bundesgesetz verstößt, sofern das Verhalten nicht nach den §§ 50 oder 51 Abs. 1 zu ahnden oder § 32 Abs. 3 anzuwenden ist.
+(3) Wegen Abs. 1 Z 7 ist nicht zu bestrafen, wer freiwillig und bevor die Behörde von seinem Verschulden erfahren hat, die gemäß § 33 erforderliche Registrierung durchführt.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40119258","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
@@ -632,23 +640,24 @@ Der Versuch ist strafbar.
 (3) Die Bundesrechenzentrums GmbH hat bei der Führung von Datenanwendungen gemäß § 55 gegen Entgelt mitzuwirken.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40140650","since":"2012-10-01","amended_by":"BGBl. I Nr. 63/2012"} -->
+<!-- {"label":"§ 55","id":"NOR40169892","since":"2015-05-01","amended_by":"BGBl. I Nr. 52/2015"} -->
 
 **Zentrale Informationssammlung**
 § 55. (1) Die Waffenbehörden dürfen zum Betroffenen
 - 1. Namen,
 - 2. Geschlecht,
 - 3. frühere Namen,
-- 4. Geburtsdatum und -ort,
+- 4. Geburtsdatum und ort,
 - 5. Wohnanschrift,
 - 6. Staatsangehörigkeit,
 - 7. Namen der Eltern,
-- 8. Aliasdaten und
-- 9. Daten, die für dessen Berechtigung, Waffen, Munition oder Kriegsmaterial zu erwerben, einzuführen, zu besitzen oder zu führen sowie für die Verwahrung gemäß § 41 maßgeblich sind, wie insbesondere die Begründung, die Rechtfertigung oder den Bedarf,
+- 8. Aliasdaten,
+- 9. Daten, die für dessen Berechtigung, Waffen, Munition oder Kriegsmaterial zu erwerben, einzuführen, zu besitzen oder zu führen sowie für die Verwahrung gemäß § 41 maßgeblich sind, wie insbesondere die Begründung, die Rechtfertigung oder den Bedarf und
+- 10. Waffendaten, insbesondere Art, Kaliber, Marke, Type und Herstellungsnummer der Waffe
 ermitteln und im Rahmen einer Zentralen Informationssammlung gemeinsam verarbeiten. Personenbezogene Daten Dritter dürfen nur verarbeitet werden, wenn bei Fahndungsabfragen deren Auswählbarkeit aus der Gesamtmenge der gespeicherten Daten nicht vorgesehen ist.
 (2) Datenschutzrechtlicher Auftraggeber der Zentralen Informationssammlung sind die Waffenbehörden. Die Zentrale Informationssammlung wird als Informationsverbundsystem (§ 4 Z 13 DSG 2000) geführt, wobei das Bundesministerium für Inneres sowohl die Funktion des Betreibers gemäß § 50 DSG 2000 als auch eines Dienstleisters dieser Datenanwendung ausübt.
 (3) Gewerbetreibende, die zum Handel mit nichtmilitärischen Schusswaffen berechtigt und gemäß § 32 ermächtigt sind, Registrierungen für die jeweils zuständige Waffenbehörde im Wege des Datenfernverkehrs vorzunehmen, werden insoweit als Dienstleister im Sinne § 4 Z 5 DSG 2000 tätig. Für die Durchführung der Registrierung dürfen ihnen die Daten gemäß Abs. 1 Z 1 bis 7 überlassen sowie allenfalls vorhandene Informationen über Waffenverbote übermittelt werden.
-(4) Die Waffenbehörden sind ermächtigt, die von ihnen in der Zentralen Informationssammlung gespeicherten personenbezogenen Daten zu benützen. Übermittlungen der gemäß Abs. 1 verarbeiteten Daten sind an Sicherheitsbehörden und staatsanwaltschaftliche Behörden für deren Tätigkeit im Dienste der Strafrechtspflege sowie an Sicherheitsbehörden, Asylbehörden, Jagdbehörden und an österreichische Vertretungsbehörden im Ausland in Angelegenheiten der Sicherheitsverwaltung sowie an militärische Organe und Behörden zum Zweck der Vollziehung des Wehrgesetzes 2001 - WG 2001, BGBl. I Nr. 146/2001, und des Bundesgesetzes über Aufgaben und Befugnisse im Rahmen der militärischen Landesverteidigung (Militärbefugnisgesetz - MBG), BGBl. I Nr. 86/2000 zulässig. Im Übrigen sind Übermittlungen nur zulässig, wenn hierfür eine ausdrückliche gesetzliche Ermächtigung besteht.
+(4) Die Waffenbehörden sind ermächtigt, die von ihnen in der Zentralen Informationssammlung gespeicherten personenbezogenen Daten zu benützen. Übermittlungen der gemäß Abs. 1 verarbeiteten Daten sind an Sicherheitsbehörden und staatsanwaltschaftliche Behörden für deren Tätigkeit im Dienste der Strafrechtspflege sowie an Sicherheitsbehörden, Asylbehörden, Jagdbehörden und an österreichische Vertretungsbehörden im Ausland in Angelegenheiten der Sicherheitsverwaltung sowie an militärische Organe und Behörden zum Zweck der Vollziehung des Wehrgesetzes 2001 WG 2001, BGBl. I Nr. 146/2001, und des Bundesgesetzes über Aufgaben und Befugnisse im Rahmen der militärischen Landesverteidigung (Militärbefugnisgesetz MBG), BGBl. I Nr. 86/2000 zulässig. Darüber hinaus sind die Waffenbehörden ermächtigt, Verlassenschaftsgerichten und Gerichtskommissären im Sinne des Gerichtskommissärsgesetzes (GKG), BGBl. Nr. 343/1970, im Rahmen eines Verlassenschaftsverfahrens gemäß Abs. 1 verarbeitete Daten zu übermitteln. Im Übrigen sind Übermittlungen nur zulässig, wenn hierfür eine ausdrückliche gesetzliche Ermächtigung besteht.
 (5) Personenbezogene Daten, die gemäß Abs. 1 evident gehalten werden, sind für Zugriffe der Waffenbehörden als Auftraggeber zu sperren, sobald die Voraussetzungen für die Speicherung weggefallen sind oder die Daten sonst nicht mehr benötigt werden. Nach Ablauf von zwei weiteren Jahren sind die Daten auch physisch zu löschen. Während dieser Zeit kann die Sperre für Zwecke der Kontrolle der Richtigkeit einer beabsichtigten anderen Speicherung gemäß Abs. 1 aufgehoben werden.
 (6) In Auskünften gemäß § 26 DSG 2000, die aus der Datenverarbeitung gemäß Abs. 1 verlangt werden, haben die Waffenbehörden auch jede andere Behörde zu nennen, die gemäß Abs. 1 Daten des Antragstellers, auf die der Zugriff (Abs. 5) nicht gesperrt ist, in der Zentralen Informationssammlung verarbeitet. Davon kann Abstand genommen werden, wenn dieser Umstand dem Antragsteller bekannt ist.
 (7) Die Behörden sind als Auftraggeber verpflichtet, unbefristete Personendatensätze, auf die der Zugriff nicht gesperrt ist und die drei Jahre unverändert geblieben sind, daraufhin zu überprüfen, ob nicht die in Abs. 5 genannten Voraussetzungen für eine Sperre bereits vorliegen. Solche Datensätze sind nach Ablauf weiterer drei Monate gemäß Abs. 5 für Zugriffe zu sperren, es sei denn, der Auftraggeber hätte vorher bestätigt, dass der für die Speicherung maßgebliche Grund weiterhin besteht.
