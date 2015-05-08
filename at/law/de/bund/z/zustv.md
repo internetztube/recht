@@ -68,14 +68,14 @@ language_status: "official"
 (4) Von der Gemeinschaftseinrichtung der zum Betrieb der Kraftfahrzeug-Haftpflichtversicherung berechtigten Versicherer sind diese Daten über die Statistik Österreich als Dienstleister den zuständigen Anforderungsbehörden im Sinne des § 31 des Militärbefugnisgesetzes, BGBl. I Nr. 86/2000, auf deren Verlangen zu übermitteln, sofern diese Daten eine wesentliche Voraussetzung für eine Anforderung von Leistungen bilden.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40116919","since":"2010-04-01","amended_by":"BGBl. II Nr. 92/2010"} -->
+<!-- {"label":"§ 7a","id":"NOR40170298","since":"2015-05-08","amended_by":"BGBl. II Nr. 101/2015"} -->
 
 **Antragstellung**
 § 7a. (1) Vorzulegende Dokumente sind grundsätzlich im Original beizubringen, wobei die Vorlage einer Kopie des Gewerbescheines, des Auszuges aus dem Gewerberegister oder des Datenauszuges aus der Genehmigungsdatenbank als ausreichend anerkannt wird. Leasing-, Kammer- oder Versicherungsbestätigungen und Prüfgutachten gemäß § 57a KFG 1967, die vom Aussteller per Fax oder Mailübermittlung direkt an die Zulassungsstelle übermittelt werden, gelten ebenfalls als Originaldokumente.
 (2) Folgendes ist bei der Antragstellung zu beachten:
 - 1. Nachweis der Identität: Sofern der Antragsteller bzw. eine bevollmächtigte Person der den Zulassungsfall bearbeitenden Person nicht persönlich namentlich bekannt ist, haben der Antragsteller bzw. eine bevollmächtigte Person ihre Identität mittels eines amtlichen Lichtbildausweises nachzuweisen.
 - 2. Vollmacht: Sollte der Antragsteller nicht persönlich erscheinen, hat der Bevollmächtigte eine auf seinen Namen lautende schriftliche Vollmacht vorzulegen. Eine Vollmacht ist nicht erforderlich bei der Abmeldung des Fahrzeuges bei Besitzwechsel, sowie bei der Bestellung von Kennzeichentafeln. Berufsmäßige Parteienvertreter können jedoch unter Berufung auf die ihnen erteilte Vollmacht tätig werden.
-Bedient sich der Antragsteller eines Vertreters, so ist eine Ablichtung der Vollmacht zum Akt zu nehmen. Eine Vollmacht muss zumindest den Namen und die Unterschrift des Vollmachtgebers enthalten.
+Bedient sich der Antragsteller eines Vertreters, so ist eine Ablichtung der Vollmacht zum Akt zu nehmen. Eine Vollmacht muss zumindest den Namen und die Unterschrift des Vollmachtgebers enthalten; die Unterschrift kann auch mittels eines elektronischen Hilfsmittels geleistet werden, sofern es sich um eine qualifizierte elektronische Signatur oder eigenhändige Unterschrift handelt (e-pad).
 - 3. Besitznachweis: Als Antragslegitimation gemäß § 37 Abs. 2 KFG 1967 und § 46 KFG 1967 gilt alternativ:
   - a) Eintragung des Eigentümers im Typenschein oder im Datenauszug aus der Genehmigungsdatenbank bei einem Neufahrzeug,
   - b) persönliche Erklärung des Vorbesitzers bei der Zulassungsstelle, worüber ein schriftlicher Vermerk aufzunehmen ist,
@@ -131,8 +131,8 @@ Eine Versicherungsbestätigung kann im Original, per Fax oder mittels Mailüberm
   - d) Zu § 37 Abs. 2 lit. d und e KFG 1967:
 Bei der Zulassung eines Fahrzeuges für Diplomaten ist eine Bestätigung des Bundesministeriums für europäische und internationale Angelegenheiten über die völkerrechtliche Steuerbefreiung vorzulegen.
   - e) Zu § 37 Abs. 2 lit. h KFG 1967
-Bei Fahrzeugen die der wiederkehrenden Begutachtung unterliegen, ist ein gültiges, positives Prüfgutachten (Prüfergebnis: “Das Fahrzeug entspricht den Erfordernissen der Verkehrs- und Betriebssicherheit.”) vorzulegen, sofern bereits eine wiederkehrende Begutachtung fällig geworden ist, wobei die viermonatige Toleranzfrist gemäß § 57a Abs. 3 KFG 1967 jedenfalls zu berücksichtigen ist.
-- 8. (Anm.: aufgehoben durch BGBl. II Nr. 131/2007)
+Bei Fahrzeugen die der wiederkehrenden Begutachtung unterliegen, ist ein gültiges, positives Prüfgutachten (Prüfergebnis: „Das Fahrzeug entspricht den Erfordernissen der Verkehrs- und Betriebssicherheit.“) vorzulegen, sofern bereits eine wiederkehrende Begutachtung fällig geworden ist und sofern das Gutachten noch nicht in der Begutachtungsplakettendatenbank gemäß § 57c KFG 1967 gespeichert ist, wobei die viermonatige Toleranzfrist gemäß § 57a Abs. 3 KFG 1967 jedenfalls zu berücksichtigen ist.
+(Anm.: Z 8 aufgehoben durch BGBl. II Nr. 131/2007)
 - 9. Als Nachweis des Verlustes oder Diebstahls von Kennzeichentafeln gilt eine Bestätigung einer inländischen Dienststelle des öffentlichen Sicherheitsdienstes und zwar auch dann, wenn der Verlust oder Diebstahl im Ausland erfolgt ist. Bei Verlust des Zulassungsscheines oder von Teil 1 oder Teil 2 der Zulassungsbescheinigung ist eine Erklärung gegenüber der Zulassungsstelle über den Verlust ausreichend.
 
 ## § 8
@@ -172,12 +172,12 @@ In die Zulassungsakten sind jedenfalls folgende Unterlagen aufzunehmen:
 § 11. Die Zulassungsstelle hat die benötigten Kennzeichentafeln direkt bei den ermächtigten Kennzeichentafelherstellern abzurufen. Über die ausgegebenen Kennzeichentafeln hat die Zulassungsstelle genaue Aufzeichnungen zu führen. Diese Aufzeichnungen sind der Behörde auf Verlangen vorzulegen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40087851","since":"2007-07-01","amended_by":"BGBl. II Nr. 131/2007"} -->
+<!-- {"label":"§ 12","id":"NOR40170299","since":"2015-05-08","amended_by":"BGBl. II Nr. 101/2015"} -->
 
 **Formblätter**
-§ 12. (1) Anträge auf Zulassung, auf vorübergehende Zulassung oder auf Erteilung von Bewilligungen zur Durchführung von Überstellungsfahrten von Kraftfahrzeugen oder Anhängern oder Anträge auf Ausgabe von Kennzeichentafeln für eingeschränkte Zulassung oder für Probefahrten sind bei den Zulassungsstellen mit einem Formblatt nach dem Muster der Anlage 3 einzubringen. Der Antragsteller hat durch Unterschrift die Richtigkeit der Angaben des Formblattes zu bestätigen.
+§ 12. (1) Anträge auf Zulassung, auf vorübergehende Zulassung oder auf Erteilung von Bewilligungen zur Durchführung von Überstellungsfahrten von Kraftfahrzeugen oder Anhängern oder Anträge auf Ausgabe von Kennzeichentafeln für eingeschränkte Zulassung oder für Probefahrten sind bei den Zulassungsstellen mit einem Formblatt nach dem Muster der Anlage 3 einzubringen (der Andruck des QR-Codes ist optional). Der Antragsteller hat durch Unterschrift die Richtigkeit der Angaben des Formblattes zu bestätigen. Die Unterschrift kann auch mittels eines elektronischen Hilfsmittels geleistet werden, sofern es sich um eine qualifizierte elektronische Signatur oder eigenhändige Unterschrift handelt (e-pad). Dies gilt für alle Anträge im Rahmen der Tätigkeiten der Zulassungsstellen. Solcherart unterschriebene Antragsformulare können elektronisch in den Zulassungsakt übernommen werden und müssen nicht ausgedruckt werden, sofern ein Ausdruck nicht aus anderen Gründen erforderlich oder vom Antragsteller gewünscht ist.
 (2) Auf dem Antragsformular gemäß Abs. 1 ist auch die Erklärung über die beabsichtigte Verwendungsbestimmung des Fahrzeuges unter Angabe der Kennziffer im Sinne der Anlage 4 abzugeben. Es sind auch Kombinationen von Verwendungsbestimmungen zulässig, sofern diese einander nicht ausschließen. Nicht zulässig sind jedenfalls die Angabe der Kennziffer 01 (zu keiner besonderen Verwendung bestimmt) mit einer anderen Kennziffer und die Kombination der Kennziffern 25 (zur Verwendung im Rahmen des Taxigewerbes bestimmt) und 29 (zur Verwendung für die entgeltliche Personenbeförderung im Rahmen des Ausflugswagen-, Stadtrundfahrten-, Mietwagen- oder Gästewagengewerbes bestimmt).
-(3) Die Abmeldung eines Kraftfahrzeuges oder Anhängers ist bei den Zulassungsstellen mit einem Formblatt nach dem Muster der Anlage 5 einzubringen. Der Antragsteller hat durch Unterschrift die Richtigkeit der Angaben des Formblattes zu bestätigen.
+(3) Die Abmeldung eines Kraftfahrzeuges oder Anhängers ist bei den Zulassungsstellen mit einem Formblatt nach dem Muster der Anlage 5 einzubringen (der Andruck des QR-Codes ist optional). Der Antragsteller hat durch Unterschrift die Richtigkeit der Angaben des Formblattes zu bestätigen. Die Unterschrift kann auch mittels eines elektronischen Hilfsmittels geleistet werden, sofern es sich um eine qualifizierte elektronische Signatur oder eigenhändige Unterschrift handelt (e-pad).
 (4) Die Formblätter gemäß Abs. 1 und 3 sind auch bei den den Behörden vorbehaltenen Verfahren zu verwenden.
 
 ## § 13
@@ -217,13 +217,14 @@ Im Falle der Beantragung einer Zulassungsbescheinigung Teil I im Chipkartenforma
 (2) Wird der Verlust des Fahrzeug-Genehmigungsdokumentes glaubhaft gemacht, so hat die Zulassungsstelle bei Fahrzeugen, deren Daten vollständig in der Genehmigungsdatenbank enthalten sind, auf Antrag des Zulassungsbesitzers oder bei nicht zugelassenen Fahrzeugen auf Antrag des letzten Zulassungsbesitzers des Fahrzeuges einen aktuellen Datenausdruck aus der Genehmigungsdatenbank herzustellen und mit einer neuerlich ausgedruckten Zulassungsbescheinigung Teil 2 zu einem Duplikat-Genehmigungsdokument zu verbinden. Handelt es sich bei dem Antragsteller um einen Leasingnehmer, so ist dem Antrag eine Zustimmungserklärung des Leasinggebers anzuschließen. In allen anderen Fällen hat der Antragsteller schriftlich zu erklären, ob er der Eigentümer des Fahrzeuges ist oder bei nicht zugelassenen Fahrzeugen der Eigentümer während der Zulassung des Fahrzeuges gewesen ist und, falls er nicht der Eigentümer des Fahrzeuges ist oder war, eine Zustimmungserklärung des Eigentümers anzuschließen. Bei Fahrzeugen, deren Daten nicht vollständig in der Genehmigungsdatenbank enthalten sind, ist vom jeweiligen Aussteller des bisherigen Genehmigungsnachweises ein Duplikat dieses Nachweises herzustellen und von der Zulassungsstelle mit einer neuerlich ausgedruckten Zulassungsbescheinigung Teil 2 zu einem Duplikat-Genehmigungsdokument zu verbinden. Das Duplikat-Genehmigungsdokument ist als solches zu bezeichnen und es ist jeweils anzugeben, um das wievielte Duplikat es sich handelt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40122651","since":"2010-11-13","amended_by":"BGBl. II Nr. 350/2010"} -->
+<!-- {"label":"§ 14","id":"NOR40170301","since":"2015-05-08","amended_by":"BGBl. II Nr. 101/2015"} -->
 
 **In-Kraft-Treten**
 § 14. (1) § 7a Abs. 2 Z 6, § 7a Abs. 2 Z 7 lit. c, § 8 Abs. 1 Z 6 und die Anlage 4, jeweils in der Fassung der Verordnung BGBl. II Nr. 33/2005, treten mit 1. März 2005 in Kraft.
 (2) § 7a Abs. 2 Z 5.1 lit. c, Z 5.5 lit. c, Z 7 lit. a und d und Z 9, § 8 Abs. 2 und 3, § 12, § 13 Abs. 4 bis 6, § 13a, Anlage 3, Anlage 4 und Anlage 6 jeweils in der Fassung der Verordnung BGBl. II Nr. 131/2007 treten mit 1. Juli 2007 in Kraft. § 7a Abs. 2 Z 8 tritt mit Ablauf des 30. Juni 2007 außer Kraft.
 (3) § 7a Abs. 2 Z 5.1, in der Fassung der Verordnung BGBl. II Nr. 92/2010, tritt mit 1. April 2010 in Kraft.
 (4) § 13 Abs. 1a, § 13 Abs. 5, Anlage 3, Anlage 4 Kennziffer 22, 26, 27, 33 und 70, Anlage 7 und Anlage 7a jeweils in der Fassung der Verordnung BGBl. II Nr. 350/2010, treten mit 1. Dezember 2010 in Kraft. Zulassungsbescheinigungen im Chipkartenformat können ab Inkrafttreten dieser Bestimmungen beantragt werden. Die Erstausgabe der Zulassungsbescheinigungen im Chipkartenformat erfolgt ab dem 1. Jänner 2011.
+(5) § 7a Abs. 2 Z 2, § 7a Abs. 2 Z 7 lit. e, § 12 Abs. 1, § 12 Abs. 3 und Anlage 6 jeweils in der Fassung der Verordnung BGBl. II Nr. 101/2015 treten mit Ablauf des Tages der Kundmachung der genannten Verordnung in Kraft. § 13 Abs. 1a in der Fassung der Verordnung BGBl. II Nr. 101/2015 tritt mit 11. Mai 2015 in Kraft. Anlage 3, Anlage 4 und Anlage 5 jeweils in der Fassung der Verordnung BGBl. II Nr. 101/2015 treten mit 1. Juli 2015 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12159186","since":"1998-12-31"} -->
@@ -292,12 +293,11 @@ Im Falle der Beantragung einer Zulassungsbescheinigung Teil I im Chipkartenforma
 /Dokumente/Bundesnormen/NOR12159190/image001.png
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40122655","since":"2010-11-13","amended_by":"BGBl. II Nr. 350/2010"} -->
+<!-- {"label":"Anl. 6","id":"NOR40170305","since":"2015-05-08","amended_by":"BGBl. II Nr. 101/2015"} -->
 
-**Anlage 6**
-**(§ 13)**
-/Dokumente/Bundesnormen/NOR40122655/image001.png
-/Dokumente/Bundesnormen/NOR40122655/image002.jpg
+**Anlage 6 (§ 13)**
+**Zulassungsbescheinigung**
+(Anm.: Anlage 6 als PDF dokumentiert)
 
 ## Anl. 7
 <!-- {"label":"Anl. 7","id":"NOR40122656","since":"2010-12-01","amended_by":"BGBl. II Nr. 350/2010"} -->
