@@ -68,7 +68,7 @@ language_status: "official"
 (3) Der Bundesrat hat anläßlich jedes Wechsels im Vorsitz gemäß Abs. 1 aus seiner Mitte zwei Vizepräsidenten sowie mindestens zwei Schriftführer und mindestens zwei Ordner zu wählen. Die Wahlen sind nach den Grundsätzen des Verhältniswahlrechtes (d’Hondt’sches Verfahren) mit der Maßgabe durchzuführen, daß der erstgewählte Vizepräsident und der erstgewählte Schriftführer nicht der Fraktion des Präsidenten angehören dürfen. Auf jede Fraktion hat mindestens ein Ordner zu entfallen. Die Gewählten bleiben bis zur Durchführung einer Neuwahl im Amt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40114843","since":"2010-01-01","amended_by":"BGBl. I Nr. 154/2009"} -->
+<!-- {"label":"§ 7","id":"NOR40170451","since":"2015-05-14","amended_by":"BGBl. I Nr. 53/2015"} -->
 
 **Präsident**
 § 7. (1) Der Präsident des Bundesrates hat dafür zu sorgen, daß die dem Bundesrat obliegenden Aufgaben erfüllt und die Verhandlungen unter Vermeidung jedes unnötigen Aufschubes durchgeführt werden. Der Präsident hat weiters darauf zu achten, daß die Würde und die Rechte des Bundesrates gewahrt werden.
@@ -77,7 +77,7 @@ language_status: "official"
 (4) Einsprüche des Bundesrates sind vom Präsidenten sofort dem Nationalrat schriftlich zu übermitteln. Der Präsident hat ferner den Bundeskanzler von allen Beschlüssen des Bundesrates über Gesetzesbeschlüsse (Beschlüsse) des Nationalrates und über die Geschäftsordnung des Bundesrates unverzüglich in Kenntnis zu setzen.
 (5) Der Präsident übt in den vom Bundesrat und seinen Ausschüssen verwendeten Räumen das Verfügungsrecht aus; die Herstellung von Ton- und Bildaufnahmen von den Verhandlungen des Bundesrates und seiner Ausschüsse bedarf seiner Zustimmung. Im Zusammenhang damit kann er im Einvernehmen mit den Vizepräsidenten generelle Anordnungen erlassen. Über notwendige Ausnahmen im Einzelfalle entscheidet der Präsident.
 (6) Der Präsident legt im Einvernehmen mit den Vizepräsidenten die grundsätzliche Sitzordnung für den Sitzungssaal des Bundesrates fest. Wird ein solches Einvernehmen nicht erzielt, so hat der Präsident eine vorläufige grundsätzliche Sitzordnung vorzusehen. Die Bundesräte, die derselben Fraktion angehören, haben im Rahmen der Sitzordnung eine Platzeinteilung zu beschließen. Hievon ist dem Präsidenten Mitteilung zu machen.
-(7) Im Einvernehmen mit den Vizepräsidenten erstellt der Präsident den Voranschlag für den Bundesrat. Über die den Bundesrat betreffenden finanzgesetzlichen Ansätze verfügt der Präsident.
+(7) Im Einvernehmen mit den Vizepräsidenten erstellt der Präsident den Voranschlagsentwurf für den Bundesrat. Über die den Bundesrat betreffenden finanzgesetzlichen Ansätze verfügt der Präsident.
 (8) Zu den Aufgaben des Präsidenten zählt ferner die Erstellung eines Arbeitsplanes für die Sitzungen des Bundesrates, der nach Beratung in der Präsidialkonferenz möglichst für 12 Monate im Voraus erstellt wird.
 (9) Der Präsident veranlaßt die Herausgabe eines Verzeichnisses der Bundesräte. In das Verzeichnis der Bundesräte sind neben der Wohn- bzw. Postanschrift auch Angaben darüber aufzunehmen, wann und von welchem Landtag die Wahl in den Bundesrat erfolgt ist und welcher Fraktion der Bundesrat angehört. Ebenso sind frühere Mandatszeiten im Bundesrat anzuführen. Das Verzeichnis ist nach größeren Veränderungen neu aufzulegen. Außerdem können auch sonstige persönliche Angaben wie zB die Geburtsdaten der Bundesräte in das Verzeichnis aufgenommen werden. Andere Veröffentlichungen sind dem Präsidenten anheimgestellt.
 
@@ -97,12 +97,13 @@ language_status: "official"
 (3) Ist zum Zeitpunkt des Zusammentritts der vom Altersvorsitzenden einberufenen Sitzung des Bundesrates das Amt eines Vizepräsidenten erledigt, so ist für dieses Amt eine Neuwahl vorzunehmen und die Wahl von interimistischen Vorsitzenden hat zu unterbleiben.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12012929","since":"1989-05-01","amended_by":"BGBl. Nr. 191/1989"} -->
+<!-- {"label":"§ 10","id":"NOR40170452","since":"2015-05-14","amended_by":"BGBl. I Nr. 53/2015"} -->
 
 **Präsidialkonferenz**
 § 10. (1) Der Präsident, die Vizepräsidenten und die Vorsitzenden der Fraktionen bilden die Präsidialkonferenz. Die Fraktionsvorsitzenden können sich vertreten lassen. Vom Präsidenten können auch andere Personen zur Teilnahme an der Präsidialkonferenz eingeladen werden.
 (2) Die Präsidialkonferenz ist ein beratendes Organ zur Unterstützung des Präsidenten in seiner Amtsführung. Sie dient insbesondere der Koordinierung der Verhandlungen des Bundesrates und seiner Ausschüsse, der Erstattung von Vorschlägen bezüglich der Wahrnehmung internationaler parlamentarischer Beziehungen sowie der Beratung sonstiger den Bundesrat betreffenden wichtigen Angelegenheiten.
 (3) Die Präsidialkonferenz wird vom Präsidenten einberufen. Er hat sie einzuberufen, wenn eines ihrer Mitglieder dies verlangt. Die Verhandlungsführung in der Präsidialkonferenz obliegt dem Präsidenten des Bundesrates.
+(4) Die Entscheidungen des Präsidenten gemäß § 8 Abs. 2 iVm § 6 Abs. 2, § 10 Abs. 1 und 3 sowie §§ 16 Abs. 1 Z 6 und Abs. 2 Z 2 des Informationsordnungsgesetzes – InfOG, BGBl. I Nr. 102/2014, und die Regelungen gemäß der §§ 26 und 27 InfOG bedürfen der vorherigen Beratung in der Präsidialkonferenz.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12012494","since":"1988-07-01"} -->
@@ -129,7 +130,7 @@ language_status: "official"
 (7) Die Verhandlungen der Ausschüsse werden durch eine Änderung ihrer Zusammensetzung nicht unterbrochen.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40134799","since":"2012-01-01","amended_by":"BGBl. I Nr. 141/2011"} -->
+<!-- {"label":"§ 13a","id":"NOR40170453","since":"2015-05-14","amended_by":"BGBl. I Nr. 53/2015"} -->
 
 § 13a. (1) Zur Beratung von Vorhaben im Rahmen der Europäischen Union gemäß Art. 23e B-VG und zur Vorberatung von Anträgen auf Erhebung einer Klage gemäß § 21a wird im Bundesrat ein Ausschuss für Angelegenheiten der Europäischen Union (EU-Ausschuss) nach den Grundsätzen des § 13 gewählt. Auch alle von Organen der Europäischen Union den nationalen Parlamenten direkt zugeleiteten Dokumente zu Vorhaben im Rahmen der Europäischen Union sind Gegenstand der Verhandlung im EU-Ausschuss.
 (2) Der EU-Ausschuss kann auch wiederholt
@@ -145,29 +146,30 @@ language_status: "official"
 - 1. das zuständige Mitglied der Bundesregierung verlangt oder
 - 2. jeweils mehr als die Hälfte der Bundesräte dreier Länder oder ein Viertel der Mitglieder des Bundesrates verlangt oder
 - 3. ein Mitglied des EU-Ausschusses bis längstens 48 Stunden vor einer Sitzung verlangt und das Vorhaben voraussichtlich in der nächsten Sitzung des Rates der Europäischen Union beschlossen werden wird, wobei Bundesräte derselben Fraktion nur ein solches Verlangen stellen können.
-(5) Sobald feststeht, dass ein Vorhaben gemäß § 13a in einer Sitzung des EU-Ausschusses als Tagesordnungspunkt behandelt werden soll, fordert der Präsident vom zuständigen Bundesminister eine schriftliche Information gemäß den Bestimmungen des EU-Informationsgesetzes in der Fassung BGBl. I Nr. 113/2011 an.
-(6) Wenn eine im Ausschuss vertretene Fraktion dies verlangt, fordert der Präsident vom zuständigen Bundesminister eine schriftliche Information zu einem Europäischen Dokument gemäß den Bestimmungen des EU-Informationsgesetzes in der Fassung BGBl. I Nr. 113/2011 an. Jeder Fraktion stehen in einem Jahr mindestens drei solche Verlangen zu, über weitere Verlangen entscheidet der Präsident nach Beratung in der Präsidialkonferenz. Darüber hinaus kann jede Fraktion eine schriftliche Information über einen bevorstehenden Beschluss in Angelegenheiten gemäß § 5 Z 1 bis 5 EU-Informationsgesetz in der Fassung BGBl. I Nr. 113/2011 mit der Einschränkung verlangen, dass zu jedem bevorstehendem Beschluss nur ein solches Verlangen eingebracht werden kann.
+(5) Sobald feststeht, dass ein Vorhaben gemäß § 13a in einer Sitzung des EU-Ausschusses als Tagesordnungspunkt behandelt werden soll, fordert der Präsident vom zuständigen Bundesminister eine schriftliche Information gemäß den Bestimmungen des EU-Informationsgesetzes – EU-InfoG, BGBl. I Nr. 113/2011, an.
+(6) Wenn eine im Ausschuss vertretene Fraktion dies verlangt, fordert der Präsident vom zuständigen Bundesminister eine schriftliche Information zu einem Europäischen Dokument gemäß den Bestimmungen des EU-InfoG, BGBl. I Nr. 113/2011, an. Jeder Fraktion stehen in einem Jahr mindestens drei solche Verlangen zu, über weitere Verlangen entscheidet der Präsident nach Beratung in der Präsidialkonferenz. Darüber hinaus kann jede Fraktion eine schriftliche Information über einen bevorstehenden Beschluss in Angelegenheiten gemäß § 5 Z 1 bis 5 EU-InfoG mit der Einschränkung verlangen, dass zu jedem bevorstehendem Beschluss nur ein solches Verlangen eingebracht werden kann.
 
 ## § 13b
-<!-- {"label":"§ 13b","id":"NOR40134800","since":"2012-01-01","amended_by":"BGBl. I Nr. 141/2011"} -->
+<!-- {"label":"§ 13b","id":"NOR40170454","since":"2015-05-14","amended_by":"BGBl. I Nr. 53/2015"} -->
 
 § 13b. (1) Für die Mitwirkung des EU-Ausschusses gemäß Art. 23e B-VG sowie hinsichtlich der Beratung von Anträgen auf Erhebung einer Klage gemäß § 21a finden die für die Ausschüsse des Bundesrates geltenden Bestimmungen des IV. Abschnittes sinngemäß Anwendung, sofern diese Geschäftsordnung nichts anderes bestimmt.
-(2) Die Beratungen des EU-Ausschusses über Vorhaben im Rahmen der Europäischen Union sind vertraulich, wenn Vorschriften der Europäischen Union betreffend die Geheimhaltung von solchen Vorhaben beziehungsweise von Unterlagen, die sich darauf beziehen, dies erfordern.
+(2) Die Beratungen des EU-Ausschusses über Vorhaben im Rahmen der Europäischen Union sind vertraulich oder geheim, wenn Vorschriften der Europäischen Union betreffend die Geheimhaltung von solchen Vorhaben beziehungsweise von Unterlagen, die sich darauf beziehen, oder die Vorschriften des InfOG dies erfordern. Jedenfalls vertraulich sind Beratungen und Verhandlungen, in denen klassifizierte Informationen der Stufen 1 und 2 nach dem InfOG verwendet werden. Beratungen und Verhandlungen, in denen klassifizierte Informationen der Stufen 3 und 4 nach dem InfOG verwendet werden, sind geheim.
 (3) Verhandlungen des EU-Ausschusses über Vorhaben im Rahmen der Europäischen Union sind unbeschadet des Abs. 2 öffentlich, wobei der Öffentlichkeit nach Maßgabe der räumlichen Möglichkeiten, unter Bevorzugung von Medienvertretern, Zutritt gewährt wird. Ton- und Bildaufnahmen sind zulässig, wenn dies der Ausschuss beschließt. Auf Antrag eines Ausschussmitgliedes kann aus wichtigen Gründen auch für Teile der Beratung die Öffentlichkeit ausgeschlossen werden.
-(4) Jeder Bundesrat sowie die in Österreich gewählten Mitglieder des Europäischen Parlaments sind vorbehaltlich des § 31 Abs. 2 sowie des § 4 Abs. 2 der Anlage zu dieser Geschäftsordnung „Bestimmungen für den Umgang mit und die Verteilung von Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union“ berechtigt, bei den Verhandlungen des EU-Ausschusses über Vorhaben im Rahmen der Europäischen Union mit beratender Stimme anwesend zu sein.
+(4) Jeder Bundesrat sowie die in Österreich gewählten Mitglieder des Europäischen Parlaments sind vorbehaltlich des § 13b Abs. 2 sowie des § 31 Abs. 2 berechtigt, bei den Verhandlungen des EU-Ausschusses über Vorhaben im Rahmen der Europäischen Union mit beratender Stimme anwesend zu sein. An vertraulichen bzw. geheimen Sitzungen gemäß § 13b Abs. 2 dürfen jedoch nur Personen teilnehmen, die dem Ausschuss als Mitglieder angehören oder für die betreffende Klassifizierungsstufe gemäß § 16 InfOG oder die gemäß § 29 Abs. 1 und 2 oder § 30 Abs. 2 berechtigt sind. Über die Teilnahme von anderen Personen entscheidet der Ausschuss. Diese sind vom Ausschussvorsitzenden über die Wahrung der Vertraulichkeit und die Folgen der Preisgabe geschützter Informationen zu belehren.
 (5) Der Vorsitzende des Ausschusses hat das Recht, auf die Tagesordnung einer Sitzung den Punkt „Aussprache über aktuelle Fragen in Angelegenheiten im Rahmen der Europäischen Union“ zu stellen. Er ist dazu verpflichtet, wenn dies der Ausschuss vor Eingang in die Tagesordnung beschließt. In der Aussprache können nur Anträge zur Geschäftsbehandlung gestellt werden. Der Vorsitzende hat das Recht, die Aussprache nach einer ausreichenden Erörterung für beendet zu erklären.
 (6) Vor Eingang in die Debatte über ein Vorhaben im Rahmen der Europäischen Union kann der Vorsitzende dem zuständigen Bundesminister beziehungsweise einem von diesem entsandten Angehörigen des Ressorts das Wort zu einem einleitenden Bericht über das Vorhaben und die Haltung des zuständigen Bundesministers zu dem Vorhaben erteilen.
 (7) Nach Eröffnung der Debatte über den Verhandlungsgegenstand kann jedes Mitglied des EU-Ausschusses schriftlich Anträge auf Beschlüsse im Sinne des § 13a Abs. 2 einbringen:
 - 1. Anträge auf Stellungnahmen gemäß Art. 23e B-VG haben Ausführungen darüber zu enthalten, ob das Vorhaben durch ein Bundesverfassungsgesetz umzusetzen ist, das nach Art. 44 Abs. 2 B-VG der Zustimmung des Bundesrates bedürfte;
 - 2. Anträge auf Beschluss einer Mitteilung gemäß Art. 23f Abs. 4 B-VG haben die Vorhaben gemäß § 13a Abs. 1, auf die sich die Mitteilung bezieht, und die Adressaten sowie weitere Empfänger genau zu bezeichnen;
 - 3. Anträge auf begründete Stellungnahmen gemäß Art. 23g Abs. 1 B-VG haben Ausführungen darüber zu enthalten, weshalb der Entwurf nicht mit dem Subsidiaritätsprinzip vereinbar ist.
-(8) Die Verhandlung ist nach Erschöpfung der Rednerliste erledigt, sofern weder ein Antrag nach Abs. 6 noch ein Vertagungsantrag gestellt wurde.
+(8) Die Verhandlung ist nach Erschöpfung der Rednerliste erledigt, sofern weder ein Antrag nach Abs. 7 noch ein Vertagungsantrag gestellt wurde.
 (9) Der Präsident des Bundesrates hat für die unverzügliche Übermittlung
 - 1. der Stellungnahmen und anderer Beschlüsse an alle Mitglieder der Bundesregierung,
 - 2. der Mitteilungen gemäß Art. 23f Abs. 4 B-VG an die jeweiligen Adressaten und weitere Empfänger, sowie
 - 3. der begründeten Stellungnahmen gemäß Art. 23g Abs. 1 B-VG an die Präsidenten des Europäischen Parlaments, des Rates und der Kommission zu sorgen.
 Wenn der EU-Ausschuss nichts anderes beschließt, sind Stellungnahmen, begründete Stellungnahmen und Mitteilungen weiters an alle Mitglieder des Bundesrates, den Präsidenten des Nationalrates, die Landtage, die Landeshauptmänner sowie an die in Österreich gewählten Mitglieder des Europäischen Parlaments zu verteilen.
 (10) Über die Verhandlungen des EU-Ausschusses werden sofern der Ausschuss nicht anderes beschließt oder die Abgabe einer Stellungnahme, einer Mitteilung oder einer begründeten Stellungnahme gemäß § 13a Abs. 3 dem Bundesrat vorbehalten ist auszugsweise Darstellungen verfasst, welche dem Amtlichen Protokoll angeschlossen werden. Auszugsweise Darstellungen über öffentliche Teile von Verhandlungen sind als Beilage zu den Stenographischen Protokollen herauszugeben.
+(11) Über das Ausmaß der Protokollierung einer Ausschusssitzung, in der klassifizierte Informationen behandelt werden, entscheidet der Ausschussvorsitzende. Der Präsident hat für eine sichere Verwahrung der Protokolle zu sorgen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12012500","since":"1988-07-01"} -->
@@ -186,25 +188,26 @@ Wenn der EU-Ausschuss nichts anderes beschließt, sind Stellungnahmen, begründe
 (3) Der leitende Bedienstete in Angelegenheiten des Bundesrates führt die Funktionsbezeichnung „Bundesratsdirektor“, sein Stellvertreter die Bezeichnung „Bundesratsvizedirektor“.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40134801","since":"2012-01-01","amended_by":"BGBl. I Nr. 141/2011"} -->
+<!-- {"label":"§ 16","id":"NOR40170455","since":"2015-05-14","amended_by":"BGBl. I Nr. 53/2015"} -->
 
 **III. Allgemeine Bestimmungen über den Bundesrat**
 **Gegenstände der Verhandlungen**
 § 16. (1) Gegenstände der Verhandlungen des Bundesrates sind:
-  - a) Gesetzesbeschlüsse und sonstige Beschlüsse des Nationalrates;
-  - b) Vorhaben gemäß Art. 23e B-VG, über die die zuständigen Mitglieder der Bundesregierung den Bundesrat zu unterrichten haben;
-  - c) Selbständige Anträge von Bundesräten und Selbständige Anträge von Bundesräten auf Erhebung einer Klage wegen Verstoßes gegen das Subsidiaritätsprinzip gemäß § 21a;
-  - d) Vorlagen der Bundesregierung oder ihrer Mitglieder;
-  - e) Berichte von parlamentarischen Delegationen;
-  - f) Berichte der Volksanwaltschaft;
-  - g) Ersuchen um die Ermächtigung zur Verfolgung von Personen wegen Beleidigung des Bundesrates;
-  - h) Selbständige Anträge von Ausschüssen;
-  - i) Erklärungen der Bundesregierung oder ihrer Mitglieder;
-  - j) Erklärungen der Landeshauptmänner;
-  - k) Wahlen (Wahlvorschläge);
-  - l) Anfragen (Anfragebeantwortungen);
-  - m) Eingaben (Petitionen).
-(2) Die im Abs. 1 lit. i bis l angeführten Verhandlungsgegenstände werden nur nach Maßgabe der §§ 37 Abs. 5, 38 Abs. 4, 57 Abs. 2, 59 Abs. 7, 60 Abs. 1 und 2 und 61 Abs. 1 und 3 einer Debatte im Bundesrat unterzogen.
+- a) Gesetzesbeschlüsse (Beschlüsse) des Nationalrates;
+- b) Vorhaben gemäß Art. 23e B-VG, über die die zuständigen Mitglieder der Bundesregierung den Bundesrat zu unterrichten haben;
+- c) Selbständige Anträge von Bundesräten und Selbständige Anträge von Bundesräten auf Erhebung einer Klage wegen Verstoßes gegen das Subsidiaritätsprinzip gemäß § 21a;
+- d) Vorlagen der Bundesregierung oder ihrer Mitglieder;
+- e) Berichte von parlamentarischen Delegationen;
+- f) Berichte der Volksanwaltschaft;
+- g) Ersuchen um die Ermächtigung zur Verfolgung von Personen wegen Beleidigung des Bundesrates;
+- h) Selbständige Anträge von Ausschüssen;
+- i) Erklärungen der Bundesregierung oder ihrer Mitglieder;
+- j) Erklärungen der Landeshauptmänner;
+- k) Erklärungen von Persönlichkeiten der europäischen und internationalen Politik;
+- l) Wahlen (Wahlvorschläge);
+- m) Anfragen (Anfragebeantwortungen);
+- n) Eingaben (Petitionen).
+(2) Die im Abs. 1 lit. i bis m angeführten Verhandlungsgegenstände werden nur nach Maßgabe der §§ 37 Abs. 5, 38 Abs. 4, 57 Abs. 2, 59 Abs. 7, 60 Abs. 1 und 2 und 61 Abs. 1 und 3 einer Debatte im Bundesrat unterzogen.
 (3) Der Bundesrat kann vor Eingang in die Tagesordnung mit einer Mehrheit von mindestens zwei Dritteln der anwesenden Bundesräte beschließen, daß die im Abs. 1 lit. a bis g angeführten Gegenstände ohne Vorberatung durch einen Ausschuß unmittelbar in Verhandlung zu nehmen sind.
 (4) Mit einer Mehrheit von mindestens zwei Dritteln der anwesenden Bundesräte kann der Bundesrat ferner vor Eingang in die Tagesordnung beschließen, daß auch andere als die im Abs. 1 angeführten Gegenstände mit oder ohne Vorberatung in einem Ausschuß in Verhandlung zu nehmen sind.
 (5) Verhandlungsgegenstände nach § 16 Abs. 1 lit. c gelten mit dem Zeitpunkt, zu dem alle Antragsteller aus dem Bundesrat ausgeschieden sind, als zurückgezogen.
@@ -216,13 +219,14 @@ Wenn der EU-Ausschuss nichts anderes beschließt, sind Stellungnahmen, begründe
 § 17. Die im § 16 angeführten Gegenstände der Verhandlungen mit Ausnahme von Eingaben (Petitionen) gelten im Sinne des Art. 33 und des Art. 37 Abs. 3 B-VG als Bestandteile der Verhandlungen in den öffentlichen Sitzungen des Bundesrates. Dasselbe gilt für die Berichte der Ausschüsse und Minderheitsberichte.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40134802","since":"2012-01-01","amended_by":"BGBl. I Nr. 141/2011"} -->
+<!-- {"label":"§ 18","id":"NOR40170456","since":"2015-05-14","amended_by":"BGBl. I Nr. 53/2015"} -->
 
 **Vervielfältigung und Verteilung von Geschäftsstücken**
-§ 18. (1) Nach dem Einlangen von Geschäftsstücken im Sinne des § 16 Abs. 1 lit. a bis h und l sowie nach der Übergabe von schriftlichen Ausschußberichten und Minderheitsberichten sind diese zu vervielfältigen und an alle Bundesräte zu verteilen.
+§ 18. (1) Nach dem Einlangen von Geschäftsstücken im Sinne des § 16 Abs. 1 lit. a bis h und m, an den Bundesrat gelangten Schriftstücken und sonstigen parlamentarischen Dokumenten sowie nach der Übergabe von schriftlichen Ausschussberichten und Minderheitsberichten sind diese zu vervielfältigen und an alle Bundesräte zu verteilen. Eine Vervielfältigung und Verteilung auf elektronischem Weg ist zulässig, wenn die elektronische Vervielfältigung und Verteilung durch elektronische Übermittlung an alle Bundesräte erfolgt. Dabei kann auch eine elektronische Signatur verwendet werden.
 (2) Von einer Vervielfältigung und Verteilung kann abgesehen werden, wenn der Inhalt dieser Geschäftsstücke den Bundesräten in anderer geeigneter Weise zur Kenntnis gebracht wird. Der Präsident kann nach Rücksprache mit den Vizepräsidenten anordnen, dass eine Vervielfältigung und Verteilung zu unterbleiben hat. In diesem Fall ist jedoch die gesamte Vorlage in der Parlamentsdirektion zur Einsichtnahme aufzulegen.
-(3) Die Unterrichtung über Vorhaben im Rahmen der Europäischen Union erfolgt gemäß den Bestimmungen der Art. 23e bis 23j B-VG sowie den Bestimmungen des EU-Informationsgesetzes in der Fassung BGBl. I Nr. 113/2011, sofern diese Geschäftsordnung nichts anderes bestimmt.
-(4) Für den Umgang mit und die Verteilung von Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union gelten die „Bestimmungen für den Umgang mit und die Verteilung von Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union“ (Verteilungsordnung EU bzw. VO-EU), die als Anlage zu dieser Geschäftsordnung einen Bestandteil derselben bilden.
+(3) Die Unterrichtung über Vorhaben im Rahmen der Europäischen Union erfolgt gemäß den Bestimmungen der Art. 23e bis 23j B-VG sowie den Bestimmungen des EU-InfoG, sofern diese Geschäftsordnung nichts anderes bestimmt. Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union, die nicht klassifiziert sind oder als „Restreint UE/EU Restricted“ klassifiziert sind, werden in der EU-Datenbank gemäß § 1 Abs. 2 des EU-InfoG erfasst. Die Erfassung gilt als Verteilung im Sinn der Geschäftsordnung.
+(4) Die Bundesräte haben Zugang zu Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union nach Maßgabe des EU-InfoG bzw. des InfOG.
+(5) Für den Umgang mit und die Verteilung von sonstigen Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union gilt das InfOG.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40114848","since":"2010-01-01","amended_by":"BGBl. I Nr. 154/2009"} -->
@@ -243,22 +247,22 @@ Wenn der EU-Ausschuss nichts anderes beschließt, sind Stellungnahmen, begründe
 (5) Insoweit Gesetzesbeschlüsse des Nationalrates die Geschäftsordnung des Nationalrates, die Auflösung des Nationalrates, ein Bundesgesetz, mit dem nähere Bestimmungen über die Erstellung des Bundesfinanzrahmengesetzes, des Bundesfinanzgesetzes und über die sonstige Haushaltsführung des Bundes getroffen werden, ein Bundesfinanzrahmengesetz, ein Bundesfinanzgesetz, eine vorläufige Vorsorge im Sinne von Art. 51a Abs. 4 B-VG oder eine Verfügung über Bundesvermögen, die Übernahme oder Umwandlung einer Haftung des Bundes, das Eingehen oder die Umwandlung einer Finanzschuld des Bundes oder die Genehmigung eines Bundesrechnungsabschlusses betreffen, steht dem Bundesrat keine Mitwirkung zu.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12017302","since":"1999-09-01","amended_by":"BGBl. I Nr. 192/1999"} -->
+<!-- {"label":"§ 21","id":"NOR40170457","since":"2015-05-14","amended_by":"BGBl. I Nr. 53/2015"} -->
 
 **Selbständige Anträge von Bundesräten**
 § 21. (1) Jeder Bundesrat hat das Recht, Selbständige Anträge auf Ausübung der Gesetzesinitiative des Bundesrates oder auf Fassung von sonstigen Beschlüssen zu stellen. Die Einbringung ist nicht an eine Sitzung gebunden.
-(2) Der Antrag muß mit der Formel „Der Bundesrat wolle beschließen“ versehen sein und hat den Wortlaut des vom Bundesrat zu fassenden Beschlusses zu enthalten. Er ist dem Präsidenten schriftlich, mit der eigenhändigen Unterschrift des Antragstellers, zu übermitteln. Jedem Antrag sind mindestens vier Gleichschriften beizulegen. Der Antrag kann auch einen Vorschlag hinsichtlich der Art seiner Vorberatung enthalten.
+(2) Der Antrag muß mit der Formel „Der Bundesrat wolle beschließen“ versehen sein und hat den Wortlaut des vom Bundesrat zu fassenden Beschlusses zu enthalten. Er ist dem Präsidenten schriftlich, mit der eigenhändigen Unterschrift des Antragstellers, zu übermitteln. Der Antrag kann auch einen Vorschlag hinsichtlich der Art seiner Vorberatung enthalten.
 (3) Ein Selbständiger Antrag muß mit Einrechnung des Antragstellers von mindestens drei Bundesräten unterstützt sein. Die Unterstützung erfolgt, wenn der Antrag nicht von drei Bundesräten unterfertigt ist, auf die vom Präsidenten im Bundesrat gestellte Unterstützungsfrage durch Handzeichen.
 (4) Ein Selbständiger Antrag kann vom Antragsteller bis zum Eingang in das Abstimmungsverfahren im Ausschuß oder, falls keine Vorberatung beziehungsweise Abstimmung im Ausschuß erfolgt ist, bis der Bundesrat in die Verhandlung über den Antrag eingegangen ist, jederzeit durch eine schriftliche Mitteilung an den Präsidenten zurückgezogen werden. Eine solche Mitteilung ist vom Präsidenten in der nächstfolgenden Sitzung des Bundesrates bekanntzugeben beziehungsweise in gleicher Weise wie die Vorlage selbst zu vervielfältigen und zu verteilen.
 (5) Hat ein Ausschuß die Vorberatung eines Selbständigen Antrages von Bundesräten nicht binnen sechs Monaten nach der Zuweisung begonnen, so kann vom Antragsteller binnen weiterer sechs Monate verlangt werden, daß die Vorberatung innerhalb von zehn Wochen nach der Übergabe des Verlangens aufgenommen wird. Ein solches Verlangen ist dem Präsidenten schriftlich zu übergeben, der hievon im Bundesrat Mitteilung macht und die Verständigung des Vorsitzenden des Ausschusses veranlaßt.
 (6) Selbständige Anträge, die einen Gesetzesvorschlag enthalten und von mindestens einem Drittel der Mitglieder des Bundesrates unterzeichnet sind, sind gemäß Art. 41 Abs. 1 B-VG vom Präsidenten unverzüglich dem Nationalrat zur weiteren geschäftsordnungsmäßigen Behandlung zu übermitteln, wenn dies von den Unterzeichnern verlangt wird.
 
 ## § 21a
-<!-- {"label":"§ 21a","id":"NOR40134808","since":"2012-01-01","amended_by":"BGBl. I Nr. 141/2011"} -->
+<!-- {"label":"§ 21a","id":"NOR40170458","since":"2015-05-14","amended_by":"BGBl. I Nr. 53/2015"} -->
 
 **Selbständige Anträge von Bundesräten auf Erhebung einer Klage wegen Verstoßes gegen das Subsidiaritätsprinzip**
 § 21a. (1) Jeder Bundesrat kann innerhalb der gemäß Artikel 8 des Protokolls über die Anwendung der Grundsätze der Subsidiarität und Verhältnismäßigkeit vorgesehenen Frist einen selbständigen Antrag auf Erhebung einer Klage gegen einen Gesetzgebungsakt im Rahmen der Europäischen Union beim Gerichtshof der Europäischen Union wegen eines Verstoßes gegen das Subsidiaritätsprinzip einbringen.
-(2) Der Antrag muss mit der Formel versehen sein: „Der Bundesrat wolle beschließen“ und hat den Wortlaut des vom Bundesrat zu fassenden Beschlusses der Klageschrift zu enthalten. Die Klageschrift hat den Voraussetzungen der geltenden Satzung und der Verfahrensordnung des Gerichtshofes der Europäischen Union zu entsprechen. Der Antrag hat Angaben betreffend die Fristwahrung zu enthalten. Der Rechtsakt, dessen Nichtigerklärung beantragt wird, ist beizulegen. Der Antrag ist dem Präsidenten schriftlich, mit der eigenhändigen Unterschrift des Antragstellers oder der Antragsteller versehen, zu übergeben. Die Eigenschaft als Antragsteller muss aus dem Antrag deutlich ersichtlich sein. Jedem Antrag sind mindestens vier Gleichschriften beizulegen.
+(2) Der Antrag muss mit der Formel versehen sein: „Der Bundesrat wolle beschließen“ und hat den Wortlaut des vom Bundesrat zu fassenden Beschlusses der Klageschrift zu enthalten. Die Klageschrift hat den Voraussetzungen der geltenden Satzung und der Verfahrensordnung des Gerichtshofes der Europäischen Union zu entsprechen. Der Antrag hat Angaben betreffend die Fristwahrung zu enthalten. Der Rechtsakt, dessen Nichtigerklärung beantragt wird, ist beizulegen. Der Antrag ist dem Präsidenten schriftlich, mit der eigenhändigen Unterschrift des Antragstellers oder der Antragsteller versehen, zu übergeben. Die Eigenschaft als Antragsteller muss aus dem Antrag deutlich ersichtlich sein.
 (3) Die Bestimmungen des § 21 Abs. 3 und 4 sind sinngemäß anzuwenden.
 (4) Anträge auf Erhebung einer Klage gemäß Abs. 1 weist der Präsident dem EU-Ausschuss sofort nach dem Einlangen zu. Der EU-Ausschuss hat solche Anträge unverzüglich in Verhandlung zu nehmen.
 (5) Der Beschluss über die Erhebung einer Klage gemäß Abs. 1 ist unverzüglich an das Bundeskanzleramt zu übermitteln und an den Präsidenten des Nationalrates weiterzuleiten.
@@ -343,12 +347,14 @@ Wenn der EU-Ausschuss nichts anderes beschließt, sind Stellungnahmen, begründe
 (5) Jeder Ausschuß kann Sitzungen oder Abschnitte einer Sitzung unter Ausschluß von Personen, die weder Bundesräte noch Mitglieder der Bundesregierung oder Staatssekretäre sind, abhalten.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12012533","since":"1988-07-01"} -->
+<!-- {"label":"§ 31","id":"NOR40170459","since":"2015-05-14","amended_by":"BGBl. I Nr. 53/2015"} -->
 
-**Vertraulichkeit der Ausschußverhandlungen**
-§ 31. (1) Die Verhandlungen der Ausschüsse sind nicht öffentlich. Die Ausschüsse können beschließen, ob und inwieweit ihre Verhandlungen bzw. die von ihnen gefaßten Beschlüsse vertraulich sind.
-(2) Von vertraulich geführten Verhandlungen kann der Ausschuß auch Bundesräte, die nicht Ausschußmitglieder sind, ausgenommen die Präsidenten und die Fraktionsvorsitzenden, ausschließen; zu einem solchen Beschluß ist eine Mehrheit von mindestens zwei Dritteln der anwesenden Ausschußmitglieder erforderlich.
-(3) Der Beschluß auf Vertraulichkeit der Verhandlungen ist für alle an den Verhandlungen Teilnehmenden verbindlich.
+**Vertraulichkeit und Geheimhaltung der Ausschussverhandlungen**
+§ 31. (1) Die Verhandlungen der Ausschüsse sind nicht öffentlich. Ton- und Bildaufnahmen sind unzulässig. Die Ausschüsse können beschließen, ob und inwieweit ihre Verhandlungen bzw. die von ihnen gefassten Beschlüsse vertraulich oder geheim sind. Jedenfalls vertraulich sind Beratungen und Verhandlungen eines Ausschusses, wenn klassifizierte Informationen der Stufen 1 und 2 nach dem Informationsordnungsgesetz verwendet werden. Beratungen und Verhandlungen eines Ausschusses, in denen klassifizierte Informationen der Stufen 3 und 4 nach dem Informationsordnungsgesetz verwendet werden, sind geheim.
+(2) Von vertraulich oder geheim geführten Verhandlungen kann der Ausschuss auch Bundesräte, die nicht Ausschussmitglieder sind, ausgenommen die Präsidenten und die Fraktionsvorsitzenden, ausschließen; zu einem solchen Beschluss ist eine Mehrheit von mindestens zwei Dritteln der anwesenden Ausschussmitglieder erforderlich.
+(3) Der Beschluss auf Vertraulichkeit oder Geheimhaltung der Verhandlungen ist für alle an den Verhandlungen Teilnehmenden verbindlich.
+(4) An vertraulichen bzw. geheimen Sitzungen dürfen nur Personen teilnehmen, die dem Ausschuss als Mitglieder angehören, die für die betreffende Klassifizierungsstufe gemäß § 16 InfOG oder die gemäß § 29 Abs. 1 und 2 oder § 30 Abs. 2 berechtigt sind. Über die Teilnahme von anderen Personen entscheidet der Ausschuss. Diese sind vom Ausschussvorsitzenden über die Wahrung der Vertraulichkeit und die Folgen der Preisgabe geschützter Informationen zu belehren.
+(5) Über das Ausmaß der Protokollierung einer Ausschusssitzung, in der klassifizierte Informationen gemäß Abs. 1 behandelt werden, entscheidet der Ausschussvorsitzende. Der Präsident hat für eine sichere Verwahrung der Protokolle zu sorgen.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40114853","since":"2010-01-01","amended_by":"BGBl. I Nr. 154/2009"} -->
@@ -441,15 +447,21 @@ Wenn der EU-Ausschuss nichts anderes beschließt, sind Stellungnahmen, begründe
 **Teilnahme von Persönlichkeiten der europäischen und internationalen Politik an den Verhandlungen im Bundesrat**
 § 38a. Der Präsident kann nach Beratung in der Präsidialkonferenz herausragende Persönlichkeiten der europäischen und internationalen Politik einladen, in einer Sitzung des Bundesrates eine Erklärung zu einem bestimmten Thema abzugeben. Im Anschluss an die Erklärung findet in der Regel eine Debatte statt, deren Dauer und Form ebenfalls vom Präsidenten nach Beratung in der Präsidialkonferenz festgelegt wird. In dieser Debatte dürfen keine Anträge gestellt werden; tatsächliche Berichtigungen sind unzulässig.
 
+## § 38b
+<!-- {"label":"§ 38b","id":"NOR40170461","since":"2015-05-14","amended_by":"BGBl. I Nr. 53/2015"} -->
+
+**Teilnahme von in Österreich gewählten Mitgliedern des Europäischen Parlaments an den Verhandlungen des Bundesrates und seiner Ausschüsse**
+§ 38b. Der Präsident kann nach Beratung in der Präsidialkonferenz den in Österreich gewählten Mitgliedern des Europäischen Parlaments, unbeschadet des § 13b Abs. 4, bei allen Verhandlungen des Bundesrates und seiner Ausschüsse, die der Erörterung von EU-Themen dienen, ein Rederecht einräumen sowie Dauer und Form der Ausübung des Rederechts festlegen.
+
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12012549","since":"1988-07-01"} -->
+<!-- {"label":"§ 39","id":"NOR40170460","since":"2015-05-14","amended_by":"BGBl. I Nr. 53/2015"} -->
 
 **Einberufung des Bundesrates, Erstellung der Tagesordnung**
 § 39. (1) Der Präsident verkündet in der Regel am Schluß jeder Sitzung Tag, Stunde und nach Möglichkeit Tagesordnung der nächsten in Aussicht genommenen Sitzung. Dies kann auch durch Hinweis auf eine im Sitzungssaal verteilte schriftliche Mitteilung erfolgen. Werden Einwendungen erhoben und trägt der Präsident diesen Einwendungen nicht Rechnung, entscheidet darüber der Bundesrat. Über alle in einem solchen Falle erhobenen Einwendungen hat über Verlangen nur eine Debatte stattzufinden, in der der Präsident die Redezeit für die einzelnen Bundesräte bis auf fünf Minuten beschränken kann. Findet keine der erhobenen Einwendungen eine Mehrheit, bleibt es beim Vorschlag des Präsidenten.
 (2) Falls am Schluß einer Sitzung die Einberufung des Bundesrates nicht erfolgt ist, legt der Präsident nach Beratung in der Präsidialkonferenz Tag, Stunde und Tagesordnung der nächsten Sitzung fest. Auch nach einer auf unbestimmte Zeit unterbrochene Sitzung bestimmt der Präsident in gleicher Weise Tag und Stunde der Fortsetzung dieser Sitzung.
 (3) Der Präsident ist weiters berechtigt, bis zu 24 Stunden vor dem Sitzungstermin die Tagesordnung um Verhandlungsgegenstände, deren Vorberatung abgeschlossen ist, zu ergänzen beziehungsweise, falls eine Tagesordnung nicht festgelegt wurde, solche Verhandlungsgegenstände auf die Tagesordnung zu stellen.
 (4) Gegen die Festlegung (Ergänzung) einer Tagesordnung durch den Präsidenten gemäß Abs. 2 und 3 können nach Eröffnung der Sitzung bis zum Eingang in die Tagesordnung Einwendungen erhoben werden. Ist dies der Fall, sind die Bestimmungen des Abs. 1 sinngemäß anzuwenden.
-(5) Jede Einberufung des Bundesrates (Fortsetzung einer auf unbestimmte Zeit unterbrochenen Sitzung) und jede Festlegung (Ergänzung) der Tagesordnung ist allen Bundesräten im Postwege schriftlich zu übermitteln. Außerdem sind hievon auch die Fraktionen zu benachrichtigen. In Ausnahmefällen kann die Verständigung auch durch Hinterlegung bei den Fraktionen oder in sonst geeigneter Weise (zB durch Presse, Rundfunk oder andere Nachrichtenmittel) erfolgen.
+(5) Jede Einberufung des Bundesrates (Fortsetzung einer auf unbestimmte Zeit unterbrochenen Sitzung) und jede Festlegung (Ergänzung) der Tagesordnung ist allen Bundesräten schriftlich zu übermitteln. Eine elektronische Übermittlung im Sinn des § 18 Abs. 1 ist zulässig. Außerdem sind hiervon auch die Fraktionen zu benachrichtigen. In Ausnahmefällen kann die Verständigung auch durch Hinterlegung bei den Fraktionen oder in sonst geeigneter Weise (z. B. durch Presse, Rundfunk oder andere Nachrichtenmittel) erfolgen.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12012551","since":"1988-07-01"} -->
@@ -504,7 +516,7 @@ Wenn der EU-Ausschuss nichts anderes beschließt, sind Stellungnahmen, begründe
 (3) Auf Vorschlag des Präsidenten kann der Bundesrat mit einer Mehrheit von mindestens zwei Dritteln der anwesenden Bundesräte beschließen, von der Vervielfältigung und Verteilung des Ausschußberichtes oder von der 24stündigen Frist nach Abs. 2 abzusehen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12012560","since":"1988-07-01"} -->
+<!-- {"label":"§ 45","id":"NOR40170462","since":"2015-05-14","amended_by":"BGBl. I Nr. 53/2015"} -->
 
 **Berichterstattung**
 § 45. (1) Die Verhandlung eines Gegenstandes wird, sofern die Geschäftsordnung nicht anderes bestimmt, mit der Berichterstattung eingeleitet.
@@ -513,7 +525,7 @@ Wenn der EU-Ausschuss nichts anderes beschließt, sind Stellungnahmen, begründe
 (4) Die einem Ausschuß zur Vorberatung gesetzte Frist kann durch das Plenum des Bundesrates vor Ablauf der Frist jederzeit erstreckt werden. Abs. 3 gilt sinngemäß.
 (5) Nach Ablauf einer dem Ausschuß zur Berichterstattung gesetzten Frist hat die Verhandlung über den betreffenden Gegenstand in der dem Fristablauf folgenden Sitzung zu beginnen, und zwar auch dann, wenn ein schriftlicher Ausschußbericht nicht vorliegt.
 (6) Bei einer in Aussicht genommenen Teilung der Debatte (§ 46 Abs. 2) kann der Präsident auch eine getrennte Berichterstattung vorsehen. Wird eine Einwendung erhoben und trägt der Präsident dieser Einwendung nicht Rechnung, entscheidet darüber der Bundesrat ohne Debatte.
-(7) Wer vom Ausschuß für den Bundesrat zum Berichterstatter über einen Verhandlungsgegenstand gewählt wurde, darf zum Gegenstand nicht als Redner sprechen.
+(7) (Anm.: aufgehoben durch BGBl. I Nr 53/2015)
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12012561","since":"1988-07-01"} -->
@@ -523,7 +535,7 @@ Wenn der EU-Ausschuss nichts anderes beschließt, sind Stellungnahmen, begründe
 (2) Der Präsident kann bis zum Beginn der Verhandlung über den Gegenstand eine Teilung der Debatte vorsehen. Wird eine Einwendung erhoben und trägt der Präsident dieser Einwendung nicht Rechnung, entscheidet darüber das Plenum des Bundesrates ohne Debatte.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40114858","since":"2010-01-01","amended_by":"BGBl. I Nr. 154/2009"} -->
+<!-- {"label":"§ 47","id":"NOR40170463","since":"2015-05-14","amended_by":"BGBl. I Nr. 53/2015"} -->
 
 **Debatte, Redeordnung**
 § 47. (1) Wortmeldungen haben bei einem vom Präsidenten zu diesem Zweck bestimmten Bediensteten der Parlamentsdirektion zu erfolgen. Gleichzeitig ist, soweit es der Verhandlungsgegenstand zuläßt, anzugeben, ob „für“ oder „gegen“ zu sprechen beabsichtigt ist. Bei Bundesräten, die sich zu einer Fraktion zusammengeschlossen haben, hat die Wortmeldung in der Regel durch einen von der Fraktion hiezu bestimmten Bundesrat zu erfolgen. Wortmeldungen sind ab Beginn der Sitzung zulässig.
@@ -532,7 +544,7 @@ Wenn der EU-Ausschuss nichts anderes beschließt, sind Stellungnahmen, begründe
 (4) Wer, zur Rede aufgefordert, nicht anwesend ist, verliert das Wort.
 (5) Der Bundesrat kann für eine Debatte (den Teil einer Debatte) beschließen, daß die Redezeit eines Bundesrates ein bestimmtes Ausmaß nicht übersteigen darf. Die Redezeit darf jedoch nicht, soweit die Geschäftsordnung nicht anderes bestimmt, auf weniger als 20 Minuten je Wortmeldung herabgesetzt werden. Der Beschluß wird ohne Debatte gefaßt.
 (6) Sofern der Präsident oder ein Vizepräsident zu einem Gegenstand das Wort zu ergreifen beabsichtigt, soll dieser tunlichst während der Verhandlung über diesen Gegenstand nicht den Vorsitz führen.
-(7) Der Präsident hat den Schluss der Debatte festzustellen. Diese Feststellung darf nur getroffen werden, wenn sich auf die Frage, ob das Wort gewünscht wird, niemand meldet. Allfällige Wortmeldungen sind in diesem Falle auch vom Sitzplatz aus zulässig. Nach festgestelltem Schluss der Debatte sind Wortmeldungen zum Verhandlungsgegenstand unzulässig. Verlangt danach ein Mitglied der Bundesregierung oder gemäß § 37 Abs. 3 ein Staatssekretär, ein Landeshauptmann oder ein Mitglied der Volksanwaltschaft das Wort, gilt die Debatte über den Verhandlungsgegenstand aufs Neue als eröffnet.
+(7) Der Präsident hat den Schluss der Debatte festzustellen. Diese Feststellung darf nur getroffen werden, wenn sich auf die Frage, ob das Wort gewünscht wird, niemand meldet. Allfällige Wortmeldungen sind in diesem Falle auch vom Sitzplatz aus zulässig. Nach festgestelltem Schluss der Debatte sind Wortmeldungen zum Verhandlungsgegenstand unzulässig; dem Berichterstatter steht jedoch auf dessen Verlangen ein Schlusswort zu. Verlangt danach ein Mitglied der Bundesregierung oder gemäß § 37 Abs. 3 ein Staatssekretär, ein Landeshauptmann oder ein Mitglied der Volksanwaltschaft das Wort, gilt die Debatte über den Verhandlungsgegenstand aufs Neue als eröffnet.
 (8) Der Präsident kann nach Beratung in der Präsidialkonferenz eine abweichende Redeordnung festlegen. Diese Redeordnung ist im Amtlichen Protokoll zu vermerken.
 
 ## § 48
@@ -635,7 +647,7 @@ Wenn der EU-Ausschuss nichts anderes beschließt, sind Stellungnahmen, begründe
 (7) Kann eine Wahl wegen Beschlußunfähigkeit nicht vorgenommen werden, unterbricht der Präsident die Sitzung.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40134806","since":"2012-01-01","amended_by":"BGBl. I Nr. 141/2011"} -->
+<!-- {"label":"§ 58","id":"NOR40170464","since":"2015-05-14","amended_by":"BGBl. I Nr. 53/2015"} -->
 
 **Beschlusserfordernisse**
 § 58. (1) Zu einem Beschluss des Bundesrates sind, soweit das Bundes-Verfassungsgesetz oder die Geschäftsordnung nicht anderes bestimmen, die Anwesenheit von mindestens einem Drittel der Bundesräte und die unbedingte Mehrheit der abgegebenen Stimmen erforderlich. Bei Stimmengleichheit ist ein Antrag (Vorschlag) abgelehnt.
@@ -643,6 +655,7 @@ Wenn der EU-Ausschuss nichts anderes beschließt, sind Stellungnahmen, begründe
 (3) Der Beschluss über die Zustimmung zu einem Beschluss des Nationalrates betreffend ein Bundesverfassungsgesetz oder in einfachen Bundesgesetzen enthaltene Verfassungsbestimmungen, durch die die Zuständigkeit der Länder in Gesetzgebung und Vollziehung eingeschränkt wird, zu Staatsverträgen gemäß Art. 50 Abs. 1 Z 2 B-VG, zu einem Beschluss des Nationalrates gemäß Art. 23i Abs. 1, 3 erster Satz und 4 B-VG sowie Art. 23j Abs. 1 B-VG bedarf der Anwesenheit von mindestens der Hälfte der Bundesräte und einer Mehrheit von mindestens zwei Dritteln der abgegebenen Stimmen.
 (4) Zu einem Beschluss über eine Zustimmung zu einem Antrag der Bundesregierung auf Auflösung eines Landtages durch den Bundespräsidenten sind die Anwesenheit von mindestens der Hälfte der Bundesräte und eine Mehrheit von mindestens zwei Dritteln der abgegebenen Stimmen erforderlich. An der Abstimmung dürfen die vom aufzulösenden Landtag gewählten Bundesräte nicht teilnehmen. Diese Bundesräte sind auch bei der Feststellung des Anwesenheitserfordernisses nicht zu berücksichtigen.
 (5) Zu einem Beschluss des Bundesrates über eine Änderung der Geschäftsordnung sind die Anwesenheit von mindestens der Hälfte der Bundesräte und eine Mehrheit von mindestens zwei Dritteln der abgegebenen Stimmen erforderlich.
+(6) Der Beschluss über die Zustimmung zu einem Beschluss des Nationalrates betreffend das InfOG bedarf der Anwesenheit von mindestens der Hälfte der Bundesräte und einer Mehrheit von mindestens zwei Dritteln der abgegebenen Stimmen.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR12012934","since":"1989-05-01","amended_by":"BGBl. Nr. 191/1989"} -->
@@ -658,12 +671,12 @@ Wenn der EU-Ausschuss nichts anderes beschließt, sind Stellungnahmen, begründe
 (8) Der Fragesteller kann eine Anfrage bis zum Einlangen der Beantwortung beim Präsidenten durch schriftliche Mitteilung an denselben zurückziehen. Der Präsident hat unverzüglich die Verständigung des Befragten hierüber zu veranlassen. Die Zurückziehung einer Anfrage ist vom Präsidenten in der nächstfolgenden Sitzung des Bundesrates bekanntzugeben bzw. die Mitteilung darüber in gleicher Weise wie die Anfrage selbst zu vervielfältigen und zu verteilen.
 
 ## § 59a
-<!-- {"label":"§ 59a","id":"NOR40134810","since":"2014-01-20","amended_by":"BGBl. I Nr. 141/2011"} -->
+<!-- {"label":"§ 59a","id":"NOR40170465","since":"2015-05-14","amended_by":"BGBl. I Nr. 53/2015"} -->
 
 § 59a. (1) Fünf Bundesräte können kurze schriftliche Anfragen an ein Mitglied der Bundesregierung richten, um Auskunft darüber zu verlangen, welche Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu einem bestimmten Vorhaben im Rahmen der Europäischen Union in seinem Wirkungsbereich innerhalb eines konkret bestimmten Zeitraums, höchstens jedoch innerhalb der letzten drei Monate, eingelangt sind.
-(2) Eine Anfrage gemäß Abs. 1 ist dem Präsidenten schriftlich mit mindestens vier Abschriften zu übergeben. Sie muss mit den eigenhändig beigesetzten Unterschriften von wenigstens fünf Bundesräten, den Fragesteller eingeschlossen, versehen sein und Angaben zum Vorhaben, auf das sie sich bezieht, enthalten. Die Anfrage ist dem Befragten durch die Parlamentsdirektion mitzuteilen.
+(2) Eine Anfrage gemäß Abs. 1 ist dem Präsidenten schriftlich zu übergeben. Sie muss mit den eigenhändig beigesetzten Unterschriften von wenigstens fünf Bundesräten, den Fragesteller eingeschlossen, versehen sein und Angaben zum Vorhaben, auf das sie sich bezieht, enthalten. Die Anfrage ist dem Befragten durch die Parlamentsdirektion mitzuteilen.
 (3) Jeder Bundesrat kann innerhalb von drei Monaten nur eine solche Anfrage unterstützen.
-(4) Der Befragte hat innerhalb von zwanzig Arbeitstagen nach Übergabe der Anfrage an den Präsidenten schriftlich zu antworten. Ist dem Befragten eine Erteilung der gewünschten Auskunft nicht möglich, so hat er dies in der Beantwortung zu begründen. Jeder Beantwortung sind mindestens vier Abschriften beizulegen. Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu einem Vorhaben im Rahmen der Europäischen Union, die dem Nationalrat gemäß § 2 Abs. 1, 2 oder 3 EU-Informationsgesetz in der Fassung BGBl. I Nr. 113/2011 bereits zur Verfügung stehen, müssen vom Befragten in der Beantwortung nicht angeführt werden.
+(4) Der Befragte hat innerhalb von zwanzig Arbeitstagen nach Übergabe der Anfrage an den Präsidenten schriftlich zu antworten. Ist dem Befragten eine Erteilung der gewünschten Auskunft nicht möglich, so hat er dies in der Beantwortung zu begründen. Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu einem Vorhaben im Rahmen der Europäischen Union, die dem Bundesrat gemäß § 2 Abs. 1, 2 oder 3 EU-InfoG bereits zur Verfügung stehen, müssen vom Befragten in der Beantwortung nicht angeführt werden.
 (5) Die Verteilung der Beantwortung erfolgt gemäß § 18 Abs. 4.
 
 ## § 60
@@ -702,11 +715,11 @@ Wenn der EU-Ausschuss nichts anderes beschließt, sind Stellungnahmen, begründe
 (6) Anfragen können bis zum Aufruf in der Fragestunde, im Falle einer schriftlichen Beantwortung bis zum Einlangen derselben beim Präsidenten, vom Fragesteller durch schriftliche Mitteilung an den Präsidenten zurückgezogen werden. Der Befragte ist von der Zurückziehung einer Anfrage unverzüglich zu verständigen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40114866","since":"2010-01-01","amended_by":"BGBl. I Nr. 154/2009"} -->
+<!-- {"label":"§ 63","id":"NOR40170466","since":"2015-05-14","amended_by":"BGBl. I Nr. 53/2015"} -->
 
 **Beantwortung von Anfragen in der Fragestunde**
 § 63. (1) Der Präsident reiht, nach Rücksprache mit den Mitgliedern der Präsidialkonferenz, die in der Fragestunde zum Aufruf gelangenden Anfragen. Er hat insbesondere auf den Zeitpunkt des Einbringens, die ressortmäßige Zugehörigkeit und das Stärkeverhältnis der Fraktionen der anfragenden Bundesräte Bedacht zu nehmen.
-(2) Die zum Aufruf vorgesehenen Anfragen sind zu vervielfältigen und an alle Bundesräte zu verteilen sowie im Sitzungssaal zur Information der Zuhörer aufzulegen. Beim Aufruf ist die Frage vom Anfragesteller mündlich zu wiederholen.
+(2) Die zum Aufruf vorgesehenen Anfragen sind im Sinn des § 18 Abs. 1 zu vervielfältigen und zu verteilen. Beim Aufruf ist die Frage vom Anfragesteller mündlich zu wiederholen.
 (3) Entsprechend ihrer Reihung ruft der Präsident die Anfragen zur Beantwortung auf. Der Aufruf und die Beantwortung haben zu unterbleiben, wenn der anfragende Bundesrat nicht anwesend ist und dieser im Falle seiner Verhinderung gemäß § 4 Abs. 2 auch gegenüber dem Präsidenten keinen anderen Bundesrat benennt, der in sein Fragerecht eintritt. Der benannte Bundesrat muß sein Einverständnis mit dem Eintritt in das Fragerecht erklären.
 (4) Das befragte Mitglied der Bundesregierung oder nach Maßgabe des § 37 Abs. 3 der Staatssekretär ist verpflichtet, die Anfrage, sobald sie zur Beantwortung aufgerufen wird, mündlich zu beantworten. Die Beantwortung hat so kurz und konkret zu erfolgen, wie es die Anfrage zulässt. Ist dem Befragten die Erteilung der gewünschten Auskunft nicht möglich, so hat er dies in der Beantwortung zu begründen.
 (5) Nach Beantwortung der Anfrage ist der Fragesteller berechtigt, eine Zusatzfrage zu stellen. Danach können auch andere Bundesräte Zusatzfragen stellen, wobei in der Regel jede Bundesratsfraktion, mit Ausnahme der Fraktion des Fragestellers, berücksichtigt wird. Bundesräte ohne Fraktionszugehörigkeit sollen gleichfalls im Verlauf der Fragestunde in angemessener Weise berücksichtigt werden. Melden sich mehrere Bundesräte gleichzeitig zu einer weiteren Zusatzfrage zu Wort, so bestimmt der Präsident die Reihenfolge unter Bedachtnahme auf die Grundsätze des § 47 Abs. 2. Jede Zusatzfrage muß in unmittelbarem Zusammenhang mit der Hauptfrage stehen und den Bestimmungen des § 62 Abs. 2 entsprechen.
@@ -728,16 +741,17 @@ Wenn der EU-Ausschuss nichts anderes beschließt, sind Stellungnahmen, begründe
 (8) Über nicht öffentliche Verhandlungen ist ein gesondertes Amtliches Protokoll zu verfassen, welches noch unter Ausschluß der Öffentlichkeit zu verlesen ist. Wird keine Einwendung erhoben, gilt das Protokoll als genehmigt. Über allfällige Einwendungen hat der Präsident ohne Debatte zu entscheiden. Ob und inwieweit dieses Protokoll veröffentlicht wird, hängt von dem noch während des Ausschlusses der Öffentlichkeit zu fassenden Beschluß des Bundesrates ab. Erfolgt keine Veröffentlichung, ist das Protokoll unter Verschluß zu halten.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12015635","since":"1996-02-15","amended_by":"BGBl. Nr. 50/1996"} -->
+<!-- {"label":"§ 65","id":"NOR40170467","since":"2015-05-14","amended_by":"BGBl. I Nr. 53/2015"} -->
 
-**Stenographisches Protokoll**
-§ 65. (1) Über die öffentlichen Sitzungen des Bundesrates werden Stenographische Protokolle verfaßt und durch Druck veröffentlicht. Diese Protokolle haben die Verhandlungen vollständig wiederzugeben. Über nicht öffentliche Verhandlungen wird ein Stenographisches Protokoll nur dann verfaßt, wenn der Bundesrat dies beschließt. Ob und inwieweit dieses Protokoll durch Druck veröffentlicht wird, hängt von dem noch während des Ausschlusses der Öffentlichkeit zu fassenden Beschluß des Bundesrates ab. Erfolgt keine Veröffentlichung, ist das Stenographische Protokoll unter Verschluß dem Amtlichen Protokoll der Sitzung beizugeben.
-(2) Jeder Redner erhält vor der Drucklegung seiner Ausführungen für einen angemessenen Zeitraum, insbesondere nach Maßgabe der gegebenen Dringlichkeit, eine Niederschrift der stenographischen Aufzeichnungen zwecks Vornahme stilistischer Korrekturen. Werden keine Einwendungen erhoben oder erfolgt die Rückgabe nicht innerhalb der gesetzten Frist, wird die Niederschrift in Druck gelegt.
+**Stenographisches Protokoll und Veröffentlichungen**
+§ 65. (1) Über die öffentlichen Sitzungen des Bundesrates werden Stenographische Protokolle verfasst und veröffentlicht. Diese Protokolle haben die Verhandlungen vollständig wiederzugeben. Über nicht öffentliche Verhandlungen wird ein Stenographisches Protokoll nur dann verfasst, wenn der Bundesrat dies beschließt. Ob und inwieweit dieses Protokoll veröffentlicht wird, hängt von dem noch während des Ausschlusses der Öffentlichkeit zu fassenden Beschluss des Bundesrates ab. Erfolgt keine Veröffentlichung, ist das Stenographische Protokoll unter Verschluss dem Amtlichen Protokoll der Sitzung beizugeben.
+(2) Jeder Redner erhält vor der Veröffentlichung seiner Ausführungen für einen angemessenen Zeitraum, insbesondere nach Maßgabe der gegebenen Dringlichkeit, eine Niederschrift der stenographischen Aufzeichnungen zwecks Vornahme stilistischer Korrekturen. Werden keine Einwendungen erhoben oder erfolgt die Rückgabe nicht innerhalb der gesetzten Frist, wird die Niederschrift veröffentlicht.
 (3) Eine stilistische Korrektur darf den Sinn der Rede nicht ändern. Im Zweifelsfall entscheidet der Präsident über die Zulässigkeit einer Korrektur.
 (4) Das Stenographische Protokoll hat auch ein vollständiges Verzeichnis aller seit der letzten Sitzung bzw. während der Sitzung eingelangten Verhandlungsgegenstände mit der Angabe des Tages des Einlangens und der Zuweisung zu enthalten.
-(5) In das Stenographische Protokoll sind ferner aufzunehmen: die Besetzung von Ausschußmandaten und die Wahl der Vorsitzenden und Schriftführer der Ausschüsse sowie spätere diesbezügliche Änderungen.
-(6) Bedenken gegen das Stenographische Protokoll sind dem Präsidenten mitzuteilen, der, wenn er sie begründet findet, eine Berichtigung veranlaßt.
-(7) Gesetzesbeschlüsse (Beschlüsse) des Nationalrates, Selbständige Anträge von Bundesräten, Vorlagen der Bundesregierung oder ihrer Mitglieder, Berichte von parlamentarischen Delegationen, Ersuchen um die Ermächtigung zur Verfolgung von Personen wegen Beleidigung des Bundesrates, Selbständige Anträge von Ausschüssen sowie schriftliche Ausschußberichte und Minderheitsberichte sind, sofern nicht nach § 18 Abs. 2 von einer Vervielfältigung und Verteilung abgesehen wird, als Beilagen zu den Stenographischen Protokollen herauszugeben.
+(5) In das Stenographische Protokoll sind ferner aufzunehmen: die Besetzung von Ausschussmandaten und die Wahl der Vorsitzenden und Schriftführer der Ausschüsse sowie spätere diesbezügliche Änderungen.
+(6) Bedenken gegen das Stenographische Protokoll sind dem Präsidenten mitzuteilen, der, wenn er sie begründet findet, eine Berichtigung veranlasst.
+(7) Gesetzesbeschlüsse (Beschlüsse) des Nationalrates, Selbständige Anträge von Bundesräten, Vorlagen der Bundesregierung oder ihrer Mitglieder, Berichte von parlamentarischen Delegationen, Ersuchen um die Ermächtigung zur Verfolgung von Personen wegen Beleidigung des Bundesrates, Selbständige Anträge von Ausschüssen sowie schriftliche Ausschussberichte und Minderheitsberichte sind, sofern nicht nach § 18 Abs. 2 von einer Vervielfältigung und Verteilung abgesehen wird, als Beilagen zu den Stenographischen Protokollen herauszugeben.
+(8) Der Präsident kann verfügen, dass alle oder einzelne den Bundesrat betreffende parlamentarische Dokumente und Materialien sowie sonstige den Bundesrat betreffende Informationen auf den Webseiten des Parlaments veröffentlicht werden.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40114868","since":"2010-01-01","amended_by":"BGBl. I Nr. 154/2009"} -->
@@ -772,10 +786,10 @@ Wenn der EU-Ausschuss nichts anderes beschließt, sind Stellungnahmen, begründe
 (2) Nach dem dritten Ruf „zur Sache“ kann der Präsident das Wort entziehen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12012585","since":"1988-07-01"} -->
+<!-- {"label":"§ 70","id":"NOR40170468","since":"2015-05-14","amended_by":"BGBl. I Nr. 53/2015"} -->
 
 **Ruf „zur Ordnung“**
-§ 70. (1) Wenn jemand, der zur Teilnahme an den Verhandlungen des Bundesrates berechtigt ist, den Anstand oder die Würde des Bundesrates verletzt, beleidigende Äußerungen gebraucht oder Anordnungen des Präsidenten nicht Folge leistet, spricht der Präsident die Mißbilligung darüber durch den Ruf zur Ordnung aus.
+§ 70. (1) Wenn jemand, der zur Teilnahme an den Verhandlungen des Bundesrates berechtigt ist, den Anstand oder die Würde des Bundesrates verletzt, beleidigende Äußerungen gebraucht oder Anordnungen des Präsidenten nicht Folge leistet oder gegen Geheimhaltungsverpflichtungen aufgrund des InfOG verstößt, spricht der Präsident die Missbilligung darüber durch den Ruf zur Ordnung aus.
 (2) In schwerwiegenden Fällen kann der Präsident auch das Wort entziehen. In diesem Falle sind weitere Wortmeldungen des Betreffenden zu dem in Verhandlung stehenden Gegenstand unzulässig.
 (3) Der Ruf „zur Ordnung“ kann vom Präsidenten auch am Schluß der Sitzung, in der der Anlaß gegeben wurde, oder am Beginn der nächsten Sitzung nachträglich ausgesprochen werden.
 
@@ -786,7 +800,7 @@ Wenn der EU-Ausschuss nichts anderes beschließt, sind Stellungnahmen, begründe
 § 71. Wer zur Teilnahme an den Verhandlungen berechtigt ist, kann den Präsidenten ersuchen, den Ruf „zur Sache“ oder „zur Ordnung“ zu erteilen. Dies gilt auch für einen nachträglichen Ordnungsruf gemäß § 70 Abs. 3.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40134807","since":"2011-12-29","amended_by":"BGBl. I Nr. 141/2011"} -->
+<!-- {"label":"§ 72","id":"NOR40170469","since":"2015-05-14","amended_by":"BGBl. I Nr. 53/2015"} -->
 
 **VIII. Schlußbestimmungen**
 **Inkrafttreten und Aufhebung bisheriger Vorschriften**
@@ -795,24 +809,4 @@ Wenn der EU-Ausschuss nichts anderes beschließt, sind Stellungnahmen, begründe
 (3) § 13c tritt zu dem Zeitpunkt außer Kraft, zu dem verfassungsrechtliche Bestimmungen über die Durchführung des Vertrages von Lissabon in Kraft getreten sind.
 (4) § 59a tritt mit Ablauf des gemäß § 12 Abs. 1 EU-Informationsgesetz in der Fassung BGBl. I Nr. 113/2011 kundzumachenden Tages in Kraft. Hinsichtlich der Dokumente gemäß § 12 Abs. 2 EUInformationsgesetz in der Fassung BGBl. I Nr. 113/2011 findet § 59a jedoch erst mit dem Ablauf des gemäß § 12 Abs. 2 EU-Informationsgesetz im Bundesgesetzblatt kundzumachenden Tages Anwendung.
 (5) §13a, 13b, § 16 Abs. 1, § 18 Abs. 3 und 4, § 20 Abs. 4 und 5, § 21a, § 27, § 38a, §43a, § 58 und die Anlage zur Geschäftsordnung des Bundesrates: „Bestimmungen für den Umgang mit und die Verteilung von Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union (Verteilungsordnung-EU – VO-EU)“, jeweils in der Fassung des Bundesgesetzblattes BGBl. I 113/2011, treten mit 1. Jänner 2012 in Kraft.
-
-## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40134811","since":"2012-01-01"} -->
-
-**Anlage zur Geschäftsordnung des Bundesrates**
-**Bestimmungen für den Umgang mit und die Verteilung von Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union (Verteilungsordnung-EU bzw. VO-EU)**
-§ 1. Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union stehen im Bundesrat auf elektronischem Wege zur Verfügung, sofern § 3 nichts anderes bestimmt.
-§ 2. Die Mitglieder des Bundesrates und von den Klubs im Sinne des Klubfinanzierungsgesetzes 1985, BGBl. Nr. 156/1985, in der jeweils geltenden Fassung, namhaft gemachte Personen sowie Bedienstete der Parlamentsdirektion haben Zugang zu Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union gemäß § 3 Z 1 bis 3, die in der Datenbank gemäß § 2 Abs. 1 und 2 EU-Informationsgesetz in der Fassung BGBl. I Nr. 113/2011 erfasst sind.
-§ 3. Der Bundesrat beachtet die Sicherheitseinstufung der Organe der Europäischen Union über eine besondere Vertraulichkeit der Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union. Für die Erfassung und Verteilung von Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union sowie die Einsichtnahme in diese gelten die folgenden Bestimmungen:
-- 1. Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union werden in der Datenbank gemäß § 1 Abs. 2 EU-Informationsgesetz in der Fassung BGBl. I Nr. 113/2011 erfasst und sind öffentlich zugänglich, sofern auf Grund der Z 2 bis 6 und § 5 nichts anderes bestimmt ist. Die Erfassung dieser Dokumente in der EU-Datenbank gilt als Verteilung im Sinne der Geschäftsordnung des Bundesrates.
-- 2. Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union, die nicht zur Veröffentlichung geeignet sind und nicht unter die Z 3 bis 6 fallen, werden in der EU-Datenbank erfasst und sind für die Mitglieder des Bundesrates und von den Klubs im Sinne des Klubfinanzierungsgesetzes 1985, BGBl. Nr. 156/1985, in der jeweils geltenden Fassung, namhaft gemachten Personen sowie zuständigen Bediensteten der Parlamentsdirektion zugänglich. Die Erfassung dieser Dokumente in der EU-Datenbank gilt als Verteilung im Sinne der Geschäftsordnung des Bundesrates.
-- 3. Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union, die als „Restreint UE/EU Restricted“ klassifiziert sind, werden in der EU-Datenbank erfasst und sind für die Mitglieder des Bundesrates und von den Klubs im Sinne des Klubfinanzierungsgesetzes 1985, BGBl. Nr. 156/1985, in der jeweils geltenden Fassung, namhaft gemachten Personen sowie zuständigen Bediensteten der Parlamentsdirektion zugänglich. Wird ein Vorhaben im Rahmen der Europäischen Union auf die Tagesordnung des EU-Ausschusses gesetzt, sind die darauf Bezug habenden Unterlagen im Sinne dieser Bestimmung an die Mitglieder des EU-Ausschusses zu verteilen.
-- 4. Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union, die als „Confidentiel UE/EU Confidential“ klassifiziert sind, werden an die Mitglieder der Präsidialkonferenz und jeweils zwei von den Klubs im Sinne des Klubfinanzierungsgesetzes 1985, BGBl. Nr. 156/1985, in der jeweils geltenden Fassung, namhaft gemachte Personen, für die die Nennung einer Vertretung zulässig ist, übermittelt. Darüber hinaus liegen solche Dokumente für die Mitglieder des Bundesrates zur Einsichtnahme in der Parlamentsdirektion auf. Wird ein Vorhaben im Rahmen der Europäischen Union auf die Tagesordnung des EU-Ausschusses gesetzt, sind die darauf Bezug habenden Unterlagen im Sinne dieser Bestimmung an die Mitglieder des EU-Ausschusses zu verteilen.
-- 5. Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union, die als „Secret UE/EU Secret“ klassifiziert sind, liegen für die Mitglieder der Präsidialkonferenz zur Einsicht in der Parlamentsdirektion auf. Wird ein Vorhaben im Rahmen der Europäischen Union auf die Tagesordnung des EU-Ausschusses gesetzt, sind die darauf Bezug habenden Unterlagen im Sinne dieser Bestimmung für die Dauer der Sitzung an die Mitglieder des EU-Ausschusses zu verteilen.
-- 6. Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union, die als „Trés Secret UE/EU Top Secret“ klassifiziert sind, liegen für die Mitglieder der Präsidialkonferenz zur Einsicht in der Parlamentsdirektion auf. Wird ein Vorhaben im Rahmen der Europäischen Union auf die Tagesordnung des EU-Ausschusses gesetzt, sind die darauf Bezug habenden Unterlagen im Sinne dieser Bestimmung für die Dauer der Sitzung an die Mitglieder des EU-Ausschusses zu verteilen.
-§ 4. (1) Wenn in einer Sitzung des EU-Ausschusses Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union behandelt werden, die als „Secret UE/EU Secret“ oder „Trés Secret UE/EU Top Secret“ klassifiziert sind, sind die anwesenden Mitglieder des EU-Ausschusses vom Präsidenten des Bundesrates auf Wahrung der Vertraulichkeit zu vereidigen.
-(2) Über die Teilnahme von Personen, die nicht dem EU-Ausschuss als Mitglieder angehören, oder deren Teilnahme sich nicht aus Art. 75 B-VG ergibt, entscheidet bei der Behandlung von Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen der Europäischen Union gemäß Abs. 1 der EU-Ausschuss durch Beschluss. Personen, die aufgrund eines solchen Beschlusses an der Sitzung teilnehmen, sind vom Präsidenten des Bundesrates auf die Wahrung der Vertraulichkeit zu vereidigen.
-(3) Die gemäß § 3 Z 4 von den Klubs im Sinne des Klubfinanzierungsgesetzes 1985, BGBl. Nr. 156/1985, in der jeweils geltenden Fassung, namhaft gemachten Personen sind über die Wahrung der Vertraulichkeit vom Präsidenten des Bundesrates zu belehren.
-§ 5. Für den Umgang mit und die Verteilung von Dokumenten zu Vorhaben im Rahmen der Europäischen Union, die von österreichischen Organen erstellt wurden, gelten dieselben Bestimmungen wie für den Umgang mit und die Verteilung von jenen Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union, auf die sie sich beziehen.
-§ 6. (1) Der Präsident des Bundesrates kann nach Maßgabe des § 15 GO-BR und nach Beratung in der Präsidialkonferenz Vorschriften über die bei der Übermittlung und Verteilung von Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union zu beachtenden technischen Anforderungen sowie deren Kennzeichnung zur Wahrung der Vertraulichkeit erlassen.
-(2) Der Präsident des Bundesrates kann im Einzelfall nach Beratung in der Präsidialkonferenz von § 3 Z 2 bis 6 abweichende Regelungen hinsichtlich des Umganges mit und der Verteilung von Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union erlassen.
+(6) § 7 Abs. 7, § 10 Abs. 4, § 13a Abs. 5 und 6, § 13b Abs. 2, 4, 8 und 11, § 16 Abs. 1 und 2, § 18, § 21 Abs. 2, § 21a Abs. 2, § 31, § 38b, § 39 Abs. 5, § 47 Abs. 7, § 58 Abs. 6, § 59a Abs. 2 und 4, § 63 Abs. 2, § 65 und § 70 Abs. 1 treten mit XX.XXXX.2015 in Kraft. Gleichzeitig wird die der Geschäftsordnung des Bundesrates angefügte Anlage 1 betreffend Bestimmungen für den Umgang mit und die Verteilung von Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union (Verteilungsordnung EU – VO-EU) aufgehoben.
