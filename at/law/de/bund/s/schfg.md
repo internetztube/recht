@@ -725,7 +725,7 @@ werden.
 (3) Die Betriebsvorschrift kann über Anordnung der Behörde oder auf Antrag des Berechtigten oder der Person, die mit dem Betrieb und der Verwaltung der Anlage betraut ist, später ergänzt oder geändert werden, wenn dies den Erfordernissen des § 49 Abs. 1 nicht zuwiderläuft oder der Betroffene zustimmt.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40104768","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
+<!-- {"label":"§ 55","id":"NOR40170216","since":"2015-05-21","amended_by":"BGBl. I Nr. 55/2015"} -->
 
 **Erlöschen und Widerruf der Bewilligung**
 § 55. (1) Die Bewilligung erlischt
@@ -741,7 +741,9 @@ werden.
 - 1. bei Nichteinhaltung der festgesetzten Betriebsvorschrift trotz zweier Mahnungen seitens der Behörde, zwischen denen ein Zeitraum von wenigstens vier Wochen zu liegen hat;
 - 2. bei Nichtbefolgung der anläßlich einer Überprüfung erteilten Anordnungen trotz zweier Mahnungen seitens der Behörde;
 - 3. wenn die Schifffahrtsanlage den Erfordernissen der Schifffahrt nicht entspricht oder öffentliche Interessen entgegenstehen;
-- 4. wenn die Schifffahrtsanlage mehr als drei Jahre nicht benützt wurde, ohne daß die Voraussetzungen des Erlöschens gemäß Abs. 1 Z 5 vorliegen.
+- 4. wenn die Schifffahrtsanlage mehr als drei Jahre nicht benützt wurde, ohne daß die Voraussetzungen des Erlöschens gemäß Abs. 1 Z 5 vorliegen;
+- 5. wenn eine privatrechtliche Vereinbarung über die Nutzung der für die Schifffahrtsanlage erforderlichen Grundstücke nicht zustande kommt; bei Schifffahrtsanlagen gemäß § 52 Abs. 1 muss eine solche Vereinbarung spätestens zum Zeitpunkt der Erteilung der Benützungsbewilligung vorliegen;
+- 6. wenn eine privatrechtliche Vereinbarung über die Nutzung der für die Schifffahrtsanlage erforderlichen Grundstücke weggefallen ist.
 (3) Das Erlöschen oder der Widerruf einer Bewilligung hat auch das Erlöschen aller für die Anlage gewährten Zwangsrechte zur Folge.
 (4) Bei Erlöschen oder Widerruf der Bewilligung ist der frühere Bewilligungsinhaber verpflichtet, unbeschadet etwaiger Verpflichtungen nach dem Wasserrechtsgesetz 1959, die Anlage zu beseitigen und den ursprünglichen Zustand wiederherzustellen. Ist dies nicht möglich, unzweckmäßig oder wirtschaftlich unzumutbar, so hat die Behörde diejenigen Maßnahmen anzuordnen, die zur Wahrung der Erfordernisse der Schifffahrt oder der öffentlichen Interessen notwendig sind.
 
@@ -987,14 +989,14 @@ werden.
 (3) Das Anbieten einer den Gegenstand eines Schifffahrtsgewerbes bildenden Tätigkeit an einen größeren Kreis von Personen oder bei Ausschreibungen wird der Ausübung des Schifffahrtsgewerbes gleichgehalten.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40155138","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
+<!-- {"label":"§ 76","id":"NOR40170379","since":"2015-05-21","amended_by":"BGBl. I Nr. 55/2015"} -->
 
 **Ausnahme**
 § 76. (1) Eine Konzession gemäß § 75 ist nicht erforderlich für
 - 1. Werkverkehr (Abs. 2);
 - 2. Personen- und Güterbeförderung sowie Remork durch ausländische Schifffahrtsunternehmen im grenzüberschreitenden Verkehr unter den Voraussetzungen des Abs. 4;
 - 3. Durchführung von Transporten, deren Quell- und Zielpunkt sich auf österreichischem Hoheitsgebiet befinden, gemäß der Verordnung (EWG) Nr. 3921/91 des Rates vom 16. Dezember 1991 (CELEX-Nr. 391R3921, ABl. Nr. L 373 vom 31. Dezember 1991, S 1 ff.) über die Bedingungen für die Zulassung von Verkehrsunternehmen im Binnenschiffsgüter- und Personenverkehr innerhalb eines Mitgliedstaates, in dem sie nicht ansässig sind (Kabotage);
-- 4. Personenbeförderung im Gelegenheitsverkehr mit Ruder- oder Segelfahrzeugen, für die gemäß § 101 keine Zulassung erforderlich ist und bei denen gewöhnlich die Mitwirkung von Personen, die sich zusätzlich zum Schiffsführer an Bord des Fahrzeuges befinden, an der Fortbewegung des Fahrzeuges notwendig ist;“
+- 4. Personenbeförderung im Gelegenheitsverkehr mit Ruder- oder Segelfahrzeugen, für die gemäß § 101 keine Zulassung erforderlich ist und bei denen gewöhnlich die Mitwirkung von Personen, die sich zusätzlich zum Schiffsführer an Bord des Fahrzeuges befinden, an der Fortbewegung des Fahrzeuges notwendig ist;
 - 5. Erbringung sonstiger Leistungen mit Fahrzeugen, ausgenommen Bugsieren in Häfen, durch ausländische Unternehmen unter den Voraussetzungen des Abs. 4;
 - 6. Schifffahrt zur gewerbsmäßigen Schulung von Schiffsführern;
 - 7. Schifffahrt auf Flüssen mit hoher Strömungsgeschwindigkeit (Wildwasser) mit aufblasbaren Ruderfahrzeugen (Rafting).
@@ -1557,23 +1559,23 @@ als Sachverständige heranzuziehen.
 § 117. Zur selbstständigen Führung eines Fahrzeugs oder Schwimmkörpers und zur Ausübung von Tätigkeiten gemäß § 119 Abs. 3 sind Befähigungsausweise erforderlich.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR40155150","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
+<!-- {"label":"§ 118","id":"NOR40170221","since":"2015-05-21","amended_by":"BGBl. I Nr. 55/2015"} -->
 
 **Ausnahme**
-§ 118. (1) Einen Befähigungsausweis gemäß § 117 benötigen unter den in den Abs. 2 bis 7 genannten Voraussetzungen nicht:
+§ 118. (1) Einen Befähigungsausweis gemäß § 117 benötigen unter den in den Abs. 2 bis 6 genannten Voraussetzungen nicht:
 - 1. ausländische Führerinnen und Führer von Fahrzeugen der gewerbsmäßigen Schifffahrt, die Wasserstraßen oder den österreichischen Teil des Neusiedlersees befahren;
 - 2. ausländische Führerinnen und Führer von Sportfahrzeugen;
 - 3. Führerinnen und Führer von Sportfahrzeugen, die einen entsprechenden Befähigungsausweis für die selbstständige Führung von Fahrzeugen auf dem Bodensee besitzen und österreichische Binnengewässer, ausgenommen Wasserstraßen, befahren;
 - 4. Führerinnen und Führer von geschleppten und geschobenen Fahrzeugen, insbesondere Schleppsteuerfrauen und -männer, sowie Führerinnen und Führer von Beibooten von Fahrzeugen;
 - 5. Führerinnen und Führer von Motorfahrzeugen mit einer Antriebsleistung von weniger als 4,4 kW;
 - 6. Führerinnen und Führer von Ruderfahrzeugen;
-- 7. Führerinnen und Führer von Fahrzeugen des Bundesheeres nach Maßgabe des Abs. 7;
+- 7. Führerinnen und Führer von Fahrzeugen des Bundesheeres nach Maßgabe des Abs. 5;
 - 8. Führerinnen und Führer von Segelfahrzeugen;
 - 9. Personen, die Tätigkeiten gemäß § 119 Abs. 3 ausüben und einen entsprechenden ausländischen Befähigungsausweis besitzen.
-(2) Die Ausnahme gemäß Abs. 1 Z 1 gilt nur für Personen, die einen entsprechenden aus-ländischen Befähigungsausweis besitzen, und nur in dem Ausmaß, als dies in zwischenstaatlichen Abkommen vereinbart ist.
-(3) Die Ausnahme gemäß Abs. 1 Z 2 gilt nur für Personen, die einen entsprechenden aus-ländischen Befähigungsausweis oder ein nach den Empfehlungen der Wirtschaftskommission für Europa der Vereinten Nationen ausgestelltes Zertifikat für Führerinnen und Führer von Sportfahrzeugen besitzen.
+(2) Die Ausnahme gemäß Abs. 1 Z 1 gilt nur für Personen, die einen entsprechenden ausländischen Befähigungsausweis besitzen, und nur in dem Ausmaß, als dies in zwischenstaatlichen Abkommen vereinbart ist.
+(3) Die Ausnahme gemäß Abs. 1 Z 2 gilt nur für Personen, die einen entsprechenden ausländischen Befähigungsausweis oder ein nach den Empfehlungen der Wirtschaftskommission für Europa der Vereinten Nationen ausgestelltes Zertifikat für Führerinnen und Führer von Sportfahrzeugen besitzen.
 (4) Die Ausnahme gemäß Abs. 1 Z 5 gilt nicht für die Führerinnen und Führer von Motorfahrzeugen, die der gewerbsmäßigen Schifffahrt dienen.
-(5) Angehörigen des Bundesheeres und der Heeresverwaltung können Befähigungsausweise zur selbstständigen Führung von Fahrzeugen des Bundesheeres mit einer Länge bis zu 30 m auf Grund dessen Dienstvorschriften erteilt werden; diese Berechtigung gilt jedoch nicht für die selbstständige Führung anderer Fahrzeuge. Bei Verbänden ist abweichend von § 123 Abs. 2 die Länge des Schub- bzw. Schleppfahrzeugs maßgebend.
+(5) Angehörigen des Bundesheeres und der Heeresverwaltung können Befähigungsausweise zur selbstständigen Führung von Fahrzeugen des Bundesheeres mit einer Länge bis zu 30 m auf Grund dessen Dienstvorschriften erteilt werden; diese Berechtigung gilt jedoch nicht für die selbstständige Führung anderer Fahrzeuge. Bei Verbänden ist die Länge des Schub- bzw. Schleppfahrzeugs maßgebend.
 (6) Abs. 1 bis 4 gelten sinngemäß für die Führung von Schwimmkörpern.
 
 ## § 119
@@ -1765,7 +1767,7 @@ Schiffsführerschulen
 § 148a. Die nach den Bestimmungen der mit Bundesgesetz BGBl. Nr. 535/1978 auf Gesetzesstufe gestellten Schiffsführerschulenverordnung, BGBl. Nr. 353/1936, des Schiffahrtsgesetzes 1990, BGBl. Nr. 87/1989 in der Fassung des Bundesgesetzes BGBl. Nr. 429/1995, sowie des 8. Teils in der bis zum Inkrafttreten des Bundesgesetzes BGBl. I Nr. 180/2013 geltenden Fassung erteilten Bewilligungen ersetzen die Anzeige gemäß § 76 Abs. 3a.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR40155168","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
+<!-- {"label":"§ 149","id":"NOR40170222","since":"2015-05-21","amended_by":"BGBl. I Nr. 55/2015"} -->
 
 **9. Teil**
 **Schlußbestimmungen**
@@ -1781,6 +1783,7 @@ Schiffsführerschulen
 (9) § 6 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 (10) Die §§ 37, 71, 86, 96, 113, 134, 137, und 146 jeweils in der Fassung BGBl. I Nr. 96/2013 treten mit 1. Jänner 2014 in Kraft.
 (11) Der 7. Teil samt Inhaltsverzeichnis in der Fassung BGBl. I Nr. 180/2013 tritt mit 1. Juli 2014 in Kraft. § 52 Abs. 2 in der Fassung BGBl. I Nr. 180/2013 tritt mit 1. Jänner 2015 in Kraft. § 2 Z 12, § 5 Abs. 2 bis 2d, § 7, § 24 Abs. 14, § 26 Abs. 1, 3 und 5, § 29, § 42 Abs. 2 Z 2, § 45 Abs. 2, § 49 Abs. 7, § 52 Abs. 1, § 76 Abs. 1, 3a, 3b und 4, § 78 Abs. 1 Z 1 und Abs. 3, § 83 Abs. 5, § 88 Abs. 2 Z 2a und 2b, § 89, § 90 Abs. 2, § 93 Abs. 2a, § 99 Abs. 2 und 3, § 101 Abs. 3 und 5, § 103 Abs. 6, § 148a sowie Anlage 1 Z 2 in der Fassung BGBl. I Nr. 180/2013 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(12) § 55 Abs. 2, § 76 Abs. 1 Z 4 sowie § 118 Abs. 1 bis 3 und 5 in der Fassung BGBl. I Nr. 55/2015 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 150
 <!-- {"label":"§ 150","id":"NOR40155169","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
