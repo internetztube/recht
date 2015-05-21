@@ -504,15 +504,15 @@ nach vollständiger Vorlage der Unterlagen zu entscheiden. Diese Frist wird im F
 (2) Ärzte gemäß Abs. 1 sind ab dem Tag der Aufnahme der Ausübung des ärztlichen Berufes ordentliche Kammermitglieder jener Ärztekammer, in deren Bereich sie den ärztlichen Beruf ausüben. Sie sind unbeschadet der Nichtanwendung des § 69 verpflichtet, die von der Ärztekammer im Rahmen ihres gesetzlichen Wirkungskreises gefassten Beschlüsse, die das Ansehen der in Österreich tätigen Ärzteschaft oder die Berufspflichten betreffen, zu befolgen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40165457","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
+<!-- {"label":"§ 37","id":"NOR40170098","since":"2015-05-21","amended_by":"BGBl. I Nr. 56/2015"} -->
 
 **Freier Dienstleistungsverkehr**
 § 37. (1) Staatsangehörige eines Mitgliedstaates der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft, die den ärztlichen Beruf in einem anderen Mitgliedstaat der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft rechtmäßig ausüben, dürfen von ihrem ausländischen Berufssitz oder Dienstort aus im Rahmen des Dienstleistungsverkehrs in Österreich unter der entsprechenden Berufsbezeichnung gemäß § 43 Abs. 2 ärztlich tätig werden. Die Erbringung einer Dienstleistung im Sinne der folgenden Absätze liegt vor, wenn die ärztliche Tätigkeit vorübergehend und gelegentlich erfolgt, was im Einzelfall, insbesondere anhand der Dauer, der Häufigkeit, der regelmäßigen Wiederkehr und der Kontinuität der Tätigkeit, zu beurteilen ist.
 (2) Der Dienstleistungserbringer unterliegt bei Erbringung der Dienstleistung den Vorschriften über Berufspflichten und dem Disziplinarrecht dieses Bundesgesetzes. Im Sinne des § 49 Abs. 1 hat der Dienstleistungserbringer über die für die gewissenhafte Erbringung der Dienstleistung erforderlichen Sprachkenntnisse zu verfügen. Wenn der Dienstleistungserbringer gegen Vorschriften über Berufspflichten oder das Disziplinarrecht verstößt, hat die Österreichische Ärztekammer dies zusätzlich unverzüglich der zuständigen Behörde des Heimat- oder Herkunftsstaates gemäß Abs. 3 Z 2 anzuzeigen.
 (3) Vor der erstmaligen Erbringung einer Dienstleistung, die einen vorübergehenden Aufenthalt in Österreich erfordert, hat der Dienstleistungserbringer der Österreichischen Ärztekammer im Wege der Ärztekammer jenes Bundeslandes, in dem die Dienstleistung erbracht werden soll, unter Beifügung folgender Urkunden schriftlich Meldung zu erstatten:
 - 1. Nachweis über die Staatsangehörigkeit,
-- 2. Bescheinigung der zuständigen Behörde des Heimat- oder Herkunftsstaates, aus der hervorgeht, dass der Dienstleistungserbringer rechtmäßig zur Ausübung des angestrebten Berufes als approbierter Arzt, Arzt für Allgemeinmedizin oder Facharzt niedergelassen ist und dass ihm die Ausübung des ärztlichen Berufes zum Zeitpunkt der Vorlage der Bescheinigung nicht, auch nicht vorübergehend, untersagt ist, und
-- 3. Berufsqualifikationsnachweis.
+- 2. Bescheinigung der zuständigen Behörde des Heimat- oder Herkunftsstaates, aus der hervorgeht, dass der Dienstleistungserbringer rechtmäßig zur Ausübung des angestrebten Berufes als approbierter Arzt, Arzt für Allgemeinmedizin oder Facharzt niedergelassen ist und dass ihm die Ausübung des ärztlichen Berufes zum Zeitpunkt der Vorlage der Bescheinigung nicht, auch nicht vorübergehend, untersagt ist,
+- 3. Berufsqualifikationsnachweis und
 Die Urkunden sind im Original oder in beglaubigter Abschrift und fremdsprachige Urkunden erforderlichenfalls in beglaubigter Übersetzung vorzulegen. Die Österreichische Ärztekammer kann von den zuständigen Behörden des Niederlassungsmitgliedstaates für jede Erbringung einer Dienstleistung alle Informationen über die Rechtmäßigkeit der Niederlassung und die Vertrauenswürdigkeit (gute Führung) des Arztes sowie Informationen darüber, ob gegen ihn berufsbezogene Maßnahmen im Sinne des § 30 Abs. 1 Z 1 vorliegen, einholen.
 (4) Die Meldung gemäß Abs. 3 ist einmal jährlich, gerechnet ab dem Datum des Eingangs der Meldung bei der zuständigen Ärztekammer, zu erneuern, wenn der Dienstleistungserbringer weiter beabsichtigt, während des betreffenden Jahres Dienstleistungen in Österreich zu erbringen. Im Fall einer wesentlichen Änderung gegenüber dem in den Urkunden gemäß Abs. 3 Z 1 bis 3 bescheinigten Sachverhalt sind die hiefür erforderlichen Urkunden neuerlich vorzulegen.
 (5) Die Österreichische Ärztekammer hat vor Aufnahme der Dienstleistung in Österreich die ärztliche Qualifikation des Dienstleistungserbringers nachzuprüfen, sofern
@@ -1748,7 +1748,7 @@ hiezu kann sich die Österreichische Ärztekammer auch der Österreichischen Aka
 - 14. Rechnungsabschluss.
 
 ## § 117c
-<!-- {"label":"§ 117c","id":"NOR40165469","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
+<!-- {"label":"§ 117c","id":"NOR40170129","since":"2015-05-21","amended_by":"BGBl. I Nr. 56/2015"} -->
 
 **Übertragener Wirkungsbereich**
 § 117c. (1) Die Österreichische Ärztekammer hat im übertragenen Wirkungsbereich folgende Aufgaben wahrzunehmen:
@@ -1761,7 +1761,7 @@ hiezu kann sich die Österreichische Ärztekammer auch der Österreichischen Aka
   - c) Qualitätskontrolle sowie
   - d) Führung eines Qualitätsregisters.
 Bei der Aufgabenerfüllung kann sich die Österreichische Ärztekammer hilfsweise der ÖQMed bedienen;
-- 5. Durchführung von Verfahren gemäß § 4 Abs. 3 Z 3 ÄsthOpG.
+- 5. Durchführung von Verfahren gemäß § 4 Abs. 3 Z 3 ÄsthOpG,
 (2) Im übertragenen Wirkungsbereich obliegt der Österreichischen Ärztekammer die Erlassung nachfolgender Verordnungen:
 - 1. Verordnung über die Einhebung einer Bearbeitungsgebühr (§ 13b) für die Angelegenheiten gemäß §§ 6a Abs. 3 Z 2, 9, 10, 13, 13a, 35 und 37 und darüber hinaus für die Angelegenheiten gemäß § 27 Abs. 11 und § 30 Abs. 2, jeweils hinsichtlich Personen mit Bewilligungen gemäß § 35(Anm 1),
 - 2. Verordnung über die für Basisausbildung sowie für die Fachgebiete in der Ausbildung zum Arzt für Allgemeinmedizin, für die jeweilige Sonderfach-Grundausbildung und die jeweilige Sonderfach-Schwerpunktausbildung erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten (§ 24 Abs. 2),
@@ -2914,7 +2914,7 @@ in Kraft.
 § 234. Die §§ 87 Abs. 4 und 130 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 treten mit 1. Jänner 2015 in Kraft.
 
 ## § 235
-<!-- {"label":"§ 235","id":"NOR40165484","since":"2014-11-22","amended_by":"BGBl. I Nr. 82/2014"} -->
+<!-- {"label":"§ 235","id":"NOR40170096","since":"2015-05-21","amended_by":"BGBl. I Nr. 56/2015"} -->
 
 **Übergangs- und Inkrafttretensbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 82/2014**
 § 235. (1) Dieses Bundesgesetz tritt, sofern sich aus den folgenden Bestimmungen nicht anderes ergibt, mit 1. Jänner 2015 in Kraft.
@@ -2931,8 +2931,14 @@ in Lehrpraxen oder Lehrgruppenpraxen niedergelassener Ärzte sowie in Lehrambula
 (9) Mit 1. Juli 2015 treten § 11 Abs. 7, § 12 Abs. 7, § 12a Abs. 6 und § 13 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2014 in Kraft sowie mit Ablauf des 30. Juni 2015 § 9 Abs. 8, § 10 Abs. 8, § 11 Abs. 3 letzter Satz, § 12 Abs. 6, § 12a Abs. 8 und § 13 Abs. 8 in der Fassung BGBl. I Nr. 46/2014 außer Kraft.
 (10) Personen, die gemäß § 35 Abs. 3 in Verbindung mit § 35 Abs. 8 Ärztegesetz 1998 in der Fassung BGBl. I Nr. 46/2014 in die Ärzteliste eingetragen worden sind, gelten weiterhin aus ordentliche Kammerangehörige gemäß § 68, sofern sie ihren Beruf im Bereich dieser Ärztekammer ausüben.
 (11) Die Zahl der in einer Ausbildungsstätte oder einem Lehrambulatorium tätigen Turnusärzte, die die Ausbildung zum Facharzt oder in einem Additivfach nach den Bestimmungen des Ärztegesetzes 1998 in der Fassung BGBl. I Nr. 46/2014 begonnen haben, ist bei der Besetzung der nach den Bestimmungen des Bundesgesetzes BGBl. I Nr. 82/2014 festgesetzten Ausbildungsstellen in dieser Ausbildungsstätte oder diesem Lehrambulatorium anzurechnen, sodass es zu keiner Vermehrung der Ausbildungsstellen kommen darf.
-(12) Verfahren, die bis zum 31. Dezember 2014 begonnen worden sind, sind nach den Bestimmungen des Ärztegesetzes 1998 in der Fassung BGBl. I Nr. 46/2014 durchzuführen und abzuschließen.
+(12) Verfahren, die bis zum 31. Mai 2015 begonnen worden sind, sind nach den Bestimmungen des Ärztegesetzes 1998 in der Fassung BGBl. I Nr. 46/2014 durchzuführen und abzuschließen.
 (13) Bestehende oder erworbene Bewilligungen oder Berechtigungen zur Ausübung des ärztlichen Berufes gemäß den Bestimmungen des Ärztegesetzes 1998 in der Fassung BGBl. I Nr. 46/2014 bleiben unberührt.
+
+## § 236
+<!-- {"label":"§ 236","id":"NOR40170097","since":"2015-05-21","amended_by":"BGBl. I Nr. 56/2015"} -->
+
+**Inkrafttreten des Bundesgesetzes BGBl. I Nr. 56/2015**
+§ 236. Die §§ 4 Abs. 3 Z 2, 14 Abs. 1 und 3, 27 Abs. 10, 30 Abs. 1, 37 Abs. 3 Z 4, 59 Abs. 3, 117b Abs. 1 Z 18, 117c Abs. 1 Z 6 und 7, 122 Z 6 und 125 Abs. 4 zweiter Satz treten mit 1. Juli 2015 in Kraft.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40094009","since":"2007-12-29"} -->
