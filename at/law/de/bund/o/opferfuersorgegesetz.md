@@ -570,7 +570,7 @@ Zur Hinterbliebenenrente wird über Antrag Unterhaltsrente nach Maßgabe der Bes
 (21) Mit der Vollziehung dieses Bundesgesetzes sind der Bundesminister für Soziales und Konsumentenschutz und die beteiligten Bundesminister betraut.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40149296","since":"2013-04-18","amended_by":"BGBl. I Nr. 71/2013"} -->
+<!-- {"label":"§ 19","id":"NOR40170131","since":"2015-05-21","amended_by":"BGBl. I Nr. 57/2015"} -->
 
 § 19. (1) Der Abs. 5 des § 11 und der Abs. 2 des § 11a in der Fassung des Bundesgesetzes BGBl. Nr. 17/1993 treten mit 1. Jänner 1993 in Kraft.
 (2) § 6 Z 4 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 tritt mit 1. Juli 1994 in Kraft.
@@ -591,6 +591,7 @@ Zur Hinterbliebenenrente wird über Antrag Unterhaltsrente nach Maßgabe der Bes
 (15) Die §§ 3 Abs. 2 bis 4, 4 Abs. 1 und 3, 11b Abs. 2, 11c Abs. 1 und 2, Abs. 4 erster Satz sowie die Überschrift zu § 11 c, 13d Abs. 1 bis 3, 15 Abs. 4, 15a Abs. 2 und 3, 17 Abs. 1 vierter Satz und 18 Abs. 16 bis 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2012 treten mit 1. April 2012 in Kraft.
 (16) (Verfassungsbestimmung) § 3 Abs. 1 tritt mit Ablauf des Monats der Kundmachung des Bundesgesetzes BGBl. I Nr. 59/2013 außer Kraft.
 (17) Die §§ 2 Abs. 2, 3 Abs. 4, 3a samt Überschrift, 13d Abs. 4 und 5, 15a Abs. 1 und 3, 16 Abs. 1 und 17 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 treten mit 1. Jänner 2014 in Kraft.
+(18) § 11 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2015 tritt mit 1. Juli 2015 in Kraft. Organisatorische und personelle Maßnahmen sowie Durchführungsmaßnahmen, die für die Vollziehung erforderlich sind, können bereits mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 57/2015 getroffen werden.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160965","since":"1984-06-01"} -->
