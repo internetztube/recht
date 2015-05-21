@@ -498,7 +498,7 @@ Die in Frage kommenden Datenarten sind:
 (3a) Die Datenanwendungen für die Besorgung der Aufgaben nach Abs. 3 haben Datenschutz und Datensicherheit zu gewährleisten. Insbesondere sind bei der Verwendung der Daten dem Stand der Technik entsprechende Datensicherungsmaßnahmen gemäß § 14 des Datenschutzgesetzes 2000 zu treffen. Die getroffenen Datensicherheitsmaßnahmen sind zu dokumentieren.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40163656","since":"2014-08-12","amended_by":"BGBl. I Nr. 66/2014"} -->
+<!-- {"label":"§ 54","id":"NOR40170150","since":"2015-05-21","amended_by":"BGBl. I Nr. 57/2015"} -->
 
 **Inkrafttreten**
 § 54. (1) Dieses Bundesgesetz tritt mit 1. Juli 1990 in Kraft.
@@ -507,13 +507,13 @@ Die in Frage kommenden Datenarten sind:
 (4) § 7 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 tritt mit 1. Juli 1994 in Kraft.
 (5) § 9 Abs. 1 Z 3, § 10 Abs. 1 Z 5, § 12 Abs. 3, § 14 Abs. 1a und 2, § 15 Abs. 1 Z 4, § 17 Abs. 2, § 18 samt Überschrift, § 24, § 31 Abs. 2, § 32 Abs. 1, § 36 Abs. 2 Z 3, Abschnitt Va, § 45 Abs. 1 und § 46 in der Fassung des Bundesgesetzes BGBl. I Nr. 177/1999 sowie die Aufhebung des § 20 und des § 55 samt Überschrift treten mit 1. September 1999 in Kraft.
 (6) § 3 Abs. 1 Z 10, § 9 Abs. 1 Z 3, § 11 Abs. 2, Abschnitt IIa, die Bezeichnung des Abschnittes IV, § 22 Abs. 1 und 2, § 24, § 27, § 30, § 31 samt Überschrift, § 32 samt Überschrift, Abschnitt IVa, § 36 samt Überschrift, § 50 Abs. 2, § 52 Abs. 2, § 53, § 55 und § 56 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2001 sowie die Aufhebung des § 8 Abs. 4 und des § 23 treten mit 1. Juli 2001 in Kraft.
-(7) 1. (Anm.: Durch Art. 2 § 2 Abs. 2 Z 31, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
+(Anm.: Abs. 7 Z 1 durch Art. 2 § 2 Abs. 2 Z 31, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 - 2. Artikel 8 Z 1, § 9 Abs. 2, § 14 Abs. 3, § 24 Abs. 1, § 34 Abs. 1, § 36 Abs. 2 Z 3, § 38, § 40 Abs. 1, § 41 Abs. 1, § 42 Abs. 1, § 45 Abs. 1, 3 und 4, § 49, § 51, § 55 Abs. 3, § 56 Z 6 und 7 sowie die Aufhebung des § 29 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2002 treten mit 1. Jänner 2003 in Kraft.
 (8) 1. § 55 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 - 2. § 35 tritt mit 1. Jänner 2004 in Kraft.
 - 3. § 1a, § 27, Abschnitt V samt Überschrift, § 41 Abs. 1 Z 2 und Z 3, § 41 Abs. 3, § 46, § 56 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 sowie die Aufhebung des § 49 treten mit 1. Jänner 2005 in Kraft.
 (9) § 9 Abs. 1 Z 3, § 13a Abs. 2, Abschnitt IIb samt Überschrift sowie § 56 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2005 treten mit 1. Jänner 2006 in Kraft.
-(10) § 9, § 11, § 13c und § 56 in der Fassung des BGBl. I Nr. 109/2008 treten mit 1. Jänner 2009 in Kraft, § 8, § 12 und § 13 samt Überschrift in der Fassung des BGBl. I Nr. 109/2008 treten am Tage des Inkrafttretens des Übereinkommens der Vereinten Nationen über die Rechte von Menschen mit Behinderungen vom 13. Dezember 2006 in Kraft. (Anm.: Mit 26.10.2008 in Kraft getreten vgl. BGBl. III Nr. 155/2008)
+(10) § 9, § 11, § 13c und § 56 in der Fassung des BGBl. I Nr. 109/2008 treten mit 1. Jänner 2009 in Kraft, § 8, § 12 und § 13 samt Überschrift in der Fassung des BGBl. I Nr. 109/2008 treten am Tage des Inkrafttretens des Übereinkommens der Vereinten Nationen über die Rechte von Menschen mit Behinderungen vom 13. Dezember 2006 in Kraft. (Anm.: mit 26.10.2008 in Kraft getreten vgl. BGBl. III Nr. 155/2008)
 (11) Die Mitglieder (Ersatzmitglieder) des Monitoringausschusses (§ 13) können von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an bestellt werden.
 (12) § 1, § 13 Abs. 5a, § 41 Abs. 1 und 2, § 55 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2010 treten mit 1. September 2010 in Kraft.
 (13) § 9 Abs. 1, § 10 Abs. 1, § 45 Abs. 4 und § 55 Abs. 6 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft. Der Abschnitt V samt Überschriften tritt mit Ablauf des 31. Dezember 2010 außer Kraft.
@@ -521,6 +521,7 @@ Die in Frage kommenden Datenarten sind:
 (15) Die §§ 45 Abs. 3 bis 6, § 46, § 51, § 52 Abs. 2 und § 53 Abs. 3 und 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 treten mit 1. Jänner 2014 in Kraft.
 (16) § 8 Abs. 2 Z 3, § 9 Abs. 1 Z 3,7 und 10, § 13a Abs. 2 Z 4, § 13d Abs. 2 und 4, § 13e Abs.3, § 41 Abs. 1, § 42 Abs.1 und § 45 Abs. 2 sowie die Aufhebung des Abschnittes IVa samt Überschrift in der Fassung des Bundesgesetzes, BGBl. I Nr. 66/2014, treten mit Ablauf des Tages ihrer Kundmachung in Kraft.
 (17) Abschnitt Va samt Überschrift tritt mit 1. Jänner 2015 in Kraft.
+(18) § 46 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2015 tritt mit 1. Juli 2015 in Kraft.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40157310","since":"2014-06-01","amended_by":"BGBl. I Nr. 138/2013"} -->
