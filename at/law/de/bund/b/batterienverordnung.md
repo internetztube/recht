@@ -387,11 +387,12 @@ Die unentgeltliche Abgabe dieser Geräte- oder Fahrzeugaltbatterien gemäß § 9
 § 27. Mit dieser Verordnung wird die Richtlinie 2006/66/EG über Batterien und Akkumulatoren sowie Altbatterien und Altakkumulatoren und zur Aufhebung der Richtlinie 91/157/EWG, ABl. Nr. L 266 vom 26.09.2006 S. 1, umgesetzt.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40098400","since":"2008-05-16"} -->
+<!-- {"label":"§ 28","id":"NOR40170501","since":"2015-05-23","amended_by":"BGBl. II Nr. 109/2015"} -->
 
 **Inkrafttreten und Außerkrafttreten**
 § 28. (1) Diese Verordnung tritt, sofern Abs. 2 nicht anderes bestimmt, mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Die §§ 4 bis 21, 23 und 26 treten mit 26. September 2008 in Kraft.
+(2a) Die §§ 4, 8, 17, 21, 22 und 27 sowie der Anhang 4 in der Fassung des BGBl. II Nr. 109/2015 treten mit 1. Juli 2015 in Kraft.
 (3) Die Verordnung über die Rücknahme und Schadstoffbegrenzung von Batterien und Akkumulatoren, BGBl. Nr. 514/1990, in der Fassung der Verordnung BGBl. II Nr. 495/1999, und § 1 Z 7, § 26 sowie Anhang G Punkt 1 der Chemikalienverordnung 1999, BGBl. II Nr. 81/2000, in der Fassung der Verordnung BGBl. II Nr. 62/2007, treten mit Ablauf des 25. September 2008 außer Kraft.
 
 ## Anl. 1
