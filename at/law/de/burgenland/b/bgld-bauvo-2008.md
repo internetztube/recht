@@ -334,7 +334,7 @@ Alle Bauteile, insbesondere Außen- und Trennbauteile sowie begehbare Flächen i
 Haustechnische Anlagen, ortsfeste Maschinen und technische Einrichtungen, bei deren Betrieb Schall übertragen wird oder Erschütterungen auftreten können, sind so einzubauen und aufzustellen, dass die Erfüllung der Anforderungen des § 31 Abs. 1 gewährleistet ist.
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG40014198","since":"2013-02-08","amended_by":"LGBl. Nr. 12/2013"} -->
+<!-- {"label":"§ 34","id":"LBG40017119","since":"2015-05-27","amended_by":"LGBl. Nr. 27/2015"} -->
 
 **6. Abschnitt**
 **Energieeinsparung und Wärmeschutz**
@@ -354,6 +354,9 @@ Hocheffiziente alternative Energiesysteme sind insbesondere
 (4) Bei einer größeren Renovierung gelten die Abs. 1 und 2 nicht nur für die Bauteile, die Gegenstand der Sanierung sind, sondern für das gesamte bereits rechtmäßig bestehende Bauwerk.
 (5) Für alle Nicht-Wohngebäude der Gebäudekategorien 1 bis 12 gemäß der OIB-Richtlinie 6, Punkt 3.1.2., mit einer konditionierten Bruttogrundfläche von mehr als 500 m², die starken Publikumsverkehr aufweisen, sind die beiden ersten Seiten des Energieausweises an einer gut sichtbaren Stelle im Bereich des Haupteinganges auszuhängen, sofern ein Energieausweis vorhanden ist.
 Für alle Nicht-Wohngebäude der Gebäudekategorien 1 bis 12 gemäß der OIB-Richtlinie 6, Punkt 3.1.2., mit einer konditionierten Bruttogrundfläche von mehr als 500 m², die starken Publikumsverkehr aufweisen und von Behörden genutzt werden sind die beiden ersten Seiten des Energieausweises an einer gut sichtbaren Stelle im Bereich des Haupteinganges auszuhängen. Ab 9. Juli 2015 gilt die Aushangpflicht bereits ab einer konditionierten Fläche von mehr als 250 m².
+(6) Niedrigstenergiegebäude sind Gebäude, die eine sehr hohe, nach Anhang I der Richtlinie 2010/31/EU zu bestimmende Gesamtenergieeffizienz aufweisen. Der fast bei null liegende oder sehr geringe Energiebedarf wird nach Möglichkeit zu einem ganz wesentlichen Teil durch erneuerbare Energien gedeckt. Im Übrigen ist der in den Anlagen angeschlossene nationale Plan zu berücksichtigen.
+(7) Neubauten von konditionierten Gebäuden sind ab dem 1. Jänner 2021 (Datum der Bewilligung) als Niedrigstenergiegebäude auszuführen. Davon ausgenommen sind die von der Energieausweispflicht ausgenommenen Neubauten gemäß § 17 Abs. 2 und § 18 Abs. 2 des Burgenländischen Baugesetzes 1997, LGBl. Nr. 10/1998, in der jeweils geltenden Fassung, und solche, bei denen die Kosten-Nutzen-Analyse über die wirtschaftliche Lebensdauer des Gebäudes negativ ausfällt.
+(8) Neubauten von konditionierten Gebäuden, die von Behörden als Eigentümer benutzt werden, sind ab dem 1. Jänner 2019 (Datum der Bewilligung) als Niedrigstenergiegebäude auszuführen. Davon ausgenommen sind die von der Energieausweispflicht ausgenommenen Neubauten gemäß § 17 Abs. 2 und § 18 Abs. 2 des Burgenländischen Baugesetzes 1997, LGBl. Nr. 10/1998, in der jeweils geltenden Fassung, und solche, bei denen die Kosten-Nutzen-Analyse über die wirtschaftliche Lebensdauer des Gebäudes negativ ausfällt.
 
 ## § 35
 <!-- {"label":"§ 35","id":"LBG40014199","since":"2013-02-08","amended_by":"LGBl. Nr. 12/2013"} -->
@@ -365,11 +368,11 @@ Für alle Nicht-Wohngebäude der Gebäudekategorien 1 bis 12 gemäß der OIB-Ric
 Für Bauwerke, die aufgrund ihres besonderen Verwendungszwecks nur vorübergehend Bestand haben, sowie für land- oder forstwirtschaftliche Betriebsbauten untergeordneter Bedeutung und Glashäuser sind Ausnahmen von den Abschnitten 1 bis 6 zulässig, sofern Gefährdungen der Sicherheit und der Gesundheit von Personen ausgeschlossen bleiben. Die wirksame Einschränkung der Brandausbreitung im Brandfall muss auch bei diesen Bauwerken gewährleistet sein.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG40014200","since":"2013-02-08","amended_by":"LGBl. Nr. 12/2013"} -->
+<!-- {"label":"§ 36","id":"LBG40017120","since":"2015-05-27","amended_by":"LGBl. Nr. 27/2015"} -->
 
 **§ 36**
 **Richtlinien**
-(1) Den in dieser Verordnung festgelegten Anforderungen wird entsprochen, wenn nachstehende in den Anlagen angeschlossene Richtlinien des Österreichischen Instituts für Bautechnik in der Fassung 2011 eingehalten werden:
+(1) Den in dieser Verordnung festgelegten Anforderungen wird entsprochen, wenn nachstehende in den Anlagen angeschlossene Richtlinien des Österreichischen Instituts für Bautechnik in der Fassung 2011, die Richtlinie 6 in der Fassung 2015, eingehalten werden:
 - 1. OIB-Richtlinie 1, Mechanische Festigkeit und Standsicherheit, Anlage 1,
 - 2. OIB-Richtlinie 2, Brandschutz, Anlage 2,
 - 3. OIB-Richtlinie 2.1, Brandschutz bei Betriebsbauten, Anlage 2.1,
@@ -434,13 +437,19 @@ ab zehn PKW-Abstellplätzen ist für je 50 angefangene PKW-Abstellplätze (unter
 (3) Im Interesse der Sicherheit, des Anrainerinnen- oder Anrainerschutzes oder der Straßenansicht sind Ausnahmen von den Bestimmungen der Abs. 1 und 2 zulässig.
 
 ## § 42
-<!-- {"label":"§ 42","id":"LBG40008724","since":"2008-07-01"} -->
+<!-- {"label":"§ 42","id":"LBG40017121","since":"2015-05-27","amended_by":"LGBl. Nr. 27/2015"} -->
 
 **9. Abschnitt**
 **Schlussbestimmungen**
 **§ 42**
-**Umsetzungs- und Informationsverfahrenshinweis**
-Die Burgenländische Bauverordnung 2008 Bgld. BauVO 2008, LGBl. Nr. 63/2008 dient der Umsetzung der Richtlinie 2002/91/EG über die Gesamtenergieeffizienz von Gebäuden, ABl. Nr. L 001 vom 16. 12. 2002 S. 65, und wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EWG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, ABl. Nr. L 204 vom 21. 07. 1998 S. 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 05. 08. 1998 S. 18, und der Richtlinie 2006/96/EG, ABl. Nr. L 363 vom 20. 12. 2006 S. 81, der Europäischen Kommission notifiziert (Notifikationsnummer 2008/0088/A).
+**Umsetzungshinweis und Informationsverfahren**
+(1) Durch diese Verordnung werden folgende Richtlinien der Europäischen Union umgesetzt:
+- 1. Richtlinie 2002/91/EG über die Gesamtenergieeffizienz von Gebäuden, ABl. Nr. L 001 vom 16.12.2002 S. 65;
+- 2. Richtlinie 2010/31/EU über die Gesamtenergieeffizienz von Gebäuden, ABl. Nr. L 153 vom 18.06.2010 S. 13.
+(2) Soweit in dieser Verordnung auf Richtlinien der Europäischen Union verwiesen wird, sind diese, wenn nicht eine bestimmte Fassung angeführt ist, in der in Abs. 1 angeführten Fassung anzuwenden.
+(3) Diese Rechtsvorschrift wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S. 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 05.08.1998 S. 18, und 2006/96/EG, ABl. Nr. L 363 vom 20.12.2006 S. 81, notifiziert:
+- 1. LGBl. Nr. 63/2008 (Notifikationsnummer 2008/088/A);
+- 2. LGBl. Nr. 12/2013 (Notifikationsnummer 2012/489/A).
 
 ## § 43
 <!-- {"label":"§ 43","id":"LBG40008725","since":"2008-07-01"} -->
@@ -452,8 +461,8 @@ Die Burgenländische Bauverordnung 2008 Bgld. BauVO 2008, LGBl. Nr. 63/2008 dien
 (3) Für die am 1. Juli 2008 anhängigen Verfahren sind die Bestimmungen der Bauverordnung BauVO, LGBl. Nr. 11/1998, zuletzt geändert durch die Verordnung LGBl. Nr. 68/2003, weiterhin anzuwenden.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"LBG40014196","since":"2013-02-08","amended_by":"LGBl. Nr. 12/2013"} -->
+<!-- {"label":"Art. 2","id":"LBG40017122","since":"2015-05-27"} -->
 
 **Artikel II**
 **Notifikationsverfahren gemäß Artikel 12 der Richtlinie 98/34/EG**
-Diese Rechtsvorschrift wurde einem Informationsverfahren im Sinne der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, ABl. Nr. L 204 vom 21.07.1998 S. 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 05.08.1998 S. 18, unterzogen (Notifikationsnummer 2012/489/A).
+(Anm.: entfallen mit LGBl. Nr. 27/2015)
