@@ -29,7 +29,7 @@ language_status: "official"
 (4) Die Berechtigung zur Personenbeförderung gemäß Abs. 3 (Konzession, Genehmigung) umfaßt auch die Verpflichtung zur unentgeltlichen Beförderung des Handgepäcks und zur Beförderung des Reisegepäcks der Fahrgäste und der Gegenstände des täglichen Bedarfs, letztere jedoch nur, soweit sie mit den für die Personenbeförderung eingesetzten Kraftfahrzeugen vorgenommen werden kann. Ausgenommen von der Verpflichtung zur Beförderung von Gegenständen des täglichen Bedarfs ist der Kraftfahrlinienverkehr innerhalb von Gemeinden mit mehr als 5 000 Einwohnern.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40147460","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40170307","since":"2015-05-28","amended_by":"BGBl. I Nr. 58/2015"} -->
 
 **Antragspflicht für Konzessionen und Genehmigungen, Inhalt des Konzessionsantrages**
 § 2. (1) Die Erteilung einer Konzession oder einer Genehmigung bedarf eines Antrages des Personenkraftverkehrsunternehmers. Dieser ist unmittelbar bei der Aufsichtsbehörde (§ 3) einzubringen.
@@ -49,6 +49,9 @@ language_status: "official"
 - 13. die Beförderungsbedingungen, sofern sie von den Allgemeinen Beförderungsbedingungen für den Kraftfahrlinienverkehr abweichen (Besondere Beförderungsbedingungen);
 - 14. Angaben über Bauart, Ausstattung und Beschaffenheit (insbesondere Abmessungen und höchstes zulässiges Gesamtgewicht) der Fahrzeuge, die verwendet werden sollen.
 (3) Wenn der Konzessionswerber bereits eine Kraftfahrlinie betreibt, kann die Aufsichtsbehörde vom Nachweis der Erfordernisse des Abs. 2 Z 2, 4 und 5 Abstand nehmen. Die Zuverlässigkeit des Konzessionswerbers ist in jedem Fall zu prüfen. Der Bund, die Länder und die Gemeinden sind vom Nachweis des rechtlichen Bestandes befreit.
+(4) Bei Anträgen auf Erteilung einer Konzession gemäß § 1 Abs. 3 in Verbindung mit § 23 Abs. 3 ist eine Kopie des Verkehrsdienstevertrages anzuschließen.
+(5) Sofern es sich nicht um einen Konzessionsantrag für eine Verkehrsleistung gemäß § 1 Abs. 3 in Verbindung mit § 23 Abs. 3 oder für einen grenzüberschreitenden Kraftfahrlinienverkehr handelt, ist der Konzessionsantrag frühestens 12 Monate und spätestens 6 Monate vor dem Beginn des beantragten Gültigkeitszeitraumes zu stellen. Nach Ablauf der Antragsfrist sind wesentliche Änderungen des Konzessionsantrages unzulässig.
+(6) Außerhalb der Antragsfrist eingebrachte Anträge sind zurückzuweisen. Die Aufsichtsbehörde kann jedoch unter Berücksichtigung der Fristen des § 5 Abs. 5 verspätete Anträge zulassen, sofern dies auf Umstände zurückzuführen ist, die der Konzessionswerber nicht abwenden konnte, und denen er auch nicht abzuhelfen vermochte.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40147461","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
@@ -125,7 +128,7 @@ language_status: "official"
 (2) Sofern sich ein Antrag auf Änderung einer Konzession oder Genehmigung nur auf eine bloß in einer einzigen Gemeinde gelegenen Strecke bezieht, ist im Verfahren nach § 5 Abs. 1 Z 4 und 5 nur die betroffene Gemeinde zu hören.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40147463","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 7","id":"NOR40170308","since":"2015-05-28","amended_by":"BGBl. I Nr. 58/2015"} -->
 
 **Voraussetzungen und Ausschließungsgründe für die Erteilung von Berechtigungen**
 § 7. (1) Die Konzession ist zu erteilen, wenn:
@@ -134,9 +137,12 @@ language_status: "official"
 - 3. die Art der Linienführung eine zweckmäßige und wirtschaftliche Befriedigung des in Betracht kommenden Verkehrsbedürfnisses gewährleistet und
 - 4. die Erteilung einer Konzession auch sonst öffentlichen Interessen nicht zuwiderläuft. Dieser Ausschließungsgrund liegt insbesondere dann vor, wenn
   - a) die Kraftfahrlinie auf Straßen geführt werden soll, die sich aus Gründen der Verkehrssicherheit oder wegen ihres Bauzustandes für diesen Verkehr nicht eignen, oder
-  - b) der beantragte Kraftfahrlinienverkehr die Erfüllung der Verkehrsaufgaben durch die Verkehrsunternehmen, in deren Verkehrsbereich (§ 14 Abs. 1 bis 3) die beantragte Linie ganz oder teilweise fällt, zu gefährden geeignet ist; dies gilt nicht im Falle der Gefährdung eines Kraftfahrlinienverkehrs, der im Wesentlichen touristischen Zwecken dient, und die Entscheidung über dessen Gefährdung alleine auf Grund der Angaben des konkurrenzierten Verkehrsunternehmens wegen der geminderten Rentabilität dieses Kraftfahrlinienverkehrs erfolgen würde, oder
-  - c) der beantragte Kraftfahrlinienverkehr einer dem öffentlichen Bedürfnis mehr entsprechenden Ausgestaltung des Verkehrs durch die Verkehrsunternehmen, in deren Verkehrsbereich (§ 14 Abs. 4) die beantragte Linie ganz oder teilweise fällt, vorgriffe, und eines von diesen die notwendige Verbesserung der Verkehrsbedienung innerhalb einer von der Aufsichtsbehörde festzusetzenden angemessenen Frist von höchstens sechs Monaten vornimmt.
-(2) Für den Fall der Erteilung einer Genehmigung nach § 1 Abs. 3 haben die Voraussetzungen des Abs. 1 Z 1 und 2 vorzuliegen, und darf der Ausschließungsgrund des Abs. 1 Z 4 lit. a nicht gegeben sein.
+  - b) der beantragte Kraftfahrlinienverkehr die Erfüllung der Verkehrsaufgaben durch die Verkehrsunternehmen, in deren Verkehrsbereich (§ 14 Abs. 1, 2 und 4) die beantragte Linie ganz oder teilweise fällt, ernsthaft zu gefährden geeignet ist; dies gilt nicht im Falle der Gefährdung eines Kraftfahrlinienverkehrs, der im Wesentlichen touristischen Zwecken dient, und die Entscheidung über dessen Gefährdung alleine aufgrund der Angaben des konkurrenzierten Verkehrsunternehmens wegen der geminderten Rentabilität dieses Kraftfahrlinienverkehrs erfolgen würde, oder
+  - c) der beantragte Kraftfahrlinienverkehr die Erfüllung der Verkehrsaufgaben nicht-kommerzieller Verkehrsdienste (§ 3 Abs. 3 ÖPNRV-G 1999), in deren Verkehrsbereich (§ 14 Abs. 1, 3 und 5) er ganz oder teilweise fällt, ernsthaft beeinträchtigen würde, oder
+  - d) bereits ein Vergabeverfahren nach den anwendbaren Bestimmungen des Vergaberechts oder der Verordnung (EG) Nr. 1370/2007 zur Vergabe eines nicht-kommerziellen Kraftfahrlinienverkehrs (§ 23 Abs. 3) eingeleitet wurde, der sich ganz oder zum Teil auf die im Wesentlichen gleichen Verkehrsleistungen wie der beantragte Kraftfahrlinienverkehr bezieht, oder
+  - e) der beantragte Kraftfahrlinienverkehr einer dem öffentlichen Bedürfnis mehr entsprechenden Ausgestaltung des Verkehrs durch die Verkehrsunternehmen, in deren Verkehrsbereich (§ 14 Abs. 6) die beantragte Linie ganz oder teilweise fällt, vorgriffe, und eines von diesen die notwendige Verbesserung der Verkehrsbedienung innerhalb einer von der Aufsichtsbehörde festzusetzenden angemessenen Frist von höchstens sechs Monaten vornimmt.
+(2) Die Aufsichtsbehörde hat zur Feststellung des Vorliegens des Ausschließungsgrundes gemäß Abs. 1 Z 4 lit. c alle relevanten Informationen bei den gemäß Art. 2 lit. b der Verordnung (EG) Nr. 1370/2007 zuständigen Behörden oder nach dem 31. Dezember 2015 auch bei den gemäß § 30a ÖPNRV-G 1999 benannten Stellen einzuholen.
+(3) Für den Fall der Erteilung einer Genehmigung nach § 1 Abs. 3 haben die Voraussetzungen des Abs. 1 Z 1 und 2 vorzuliegen, und darf der Ausschließungsgrund des Abs. 1 Z 4 lit. a nicht gegeben sein.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40147464","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
@@ -221,31 +227,35 @@ rechtskräftig bestraft wurde.
 § 12. Die Aufsichtsbehörde kann von den Erfordernissen des § 7 Abs. 1 Z 2 erster Satz aus Gründen des öffentlichen Interesses befreien. Staatsangehörige einer Nichtvertragspartei des Europäischen Wirtschaftsraumes sind gegen Nachweis der formellen Reziprozität seitens der zuständigen Behörden ihres Heimatstaates in bezug auf die Einrichtung und den Betrieb eines Kraftfahrlinienunternehmens Inländern gleichgestellt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40147468","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 13","id":"NOR40170309","since":"2015-05-28","amended_by":"BGBl. I Nr. 58/2015"} -->
 
 **Straßeneignung**
 § 13. (1) Die Straßeneignung von Bundesautobahnen und Bundesschnellstraßen (BStG 1971, BGBl. Nr. 286) für den Kraftfahrlinienbetrieb wird unter Berücksichtigung etwaiger Einschränkungen durch die StVO 1960, BGBl. Nr. 159, und durch das KFG 1967, BGBl. Nr. 267, angenommen.
-(2) Die Straßeneignung von Straßen mit der ehemaligen Bezeichnung „Bundesstraßen B“ (§ 2 Abs. 1 BStG 1971, BGBl. Nr. 286 in der Fassung BGBl. I Nr. 142/2000) wird unter Berücksichtigung etwaiger Einschränkungen durch die StVO 1960 und durch das KFG 1967 bis zum 31. Dezember 2006 angenommen.
-(3) Sofern keine Verordnung nach § 46 Abs. 2 erlassen wird, ist die Feststellung, ob sich andere Straßen aus Gründen der Verkehrssicherheit oder wegen ihres Bauzustandes für die Befahrung durch eine Kraftfahrlinie eignen (§ 7 Abs. 1 Z 4 lit. a) vom Landeshauptmann bzw. von der Landeshauptfrau unter Einhaltung der Fristen des § 5 Abs. 5 zu treffen; für Straßen gemäß Abs. 2 ist diese Feststellung frühestens am 1. Jänner 2007 zu treffen.
-(4) Die Straßeneignung hat während der gesamten Berechtigungsdauer vorzuliegen. Der Landeshauptmann bzw. die Landeshauptfrau kann jederzeit von Amts wegen prüfen, ob sich eine von einer Kraftfahrlinie befahrene Straße auch weiterhin aus Gründen der Verkehrssicherheit oder wegen ihres Bauzustandes für die Befahrung durch die Kraftfahrlinie eignet.
-(5) Hat der Berechtigungsinhaber insbesondere nach Straßenrückbauten oder Straßenumbauten Zweifel, ob die Straßeneignung weiterhin vorliegt, so hat er hievon den Landeshauptmann bzw. die Landeshauptfrau sowie, wenn der Bundesminister bzw. die Bundesministerin für Verkehr, Innovation und Technologie seine Aufsichtsbehörde ist, auch diesen bzw. diese zu verständigen. Der Landeshauptmann bzw. die Landeshauptfrau hat unverzüglich zu prüfen, ob die Straßeneignung weiter vorliegt.
-(6) Stellt der Landeshauptmann bzw. die Landeshauptfrau anlässlich der Prüfung nach Abs. 4 oder 5 fest, dass sich die Straße für die Befahrung durch eine Kraftfahrlinie nicht mehr eignet, so hat er bzw. sie dies bescheidmäßig festzustellen und die Einstellung des Betriebes aller diese Straße benützenden Kraftfahrlinien auf der gesamten Strecke oder für ein Teilstück zu verfügen. Dieser Bescheid ist auch dem Bundesminister bzw. der Bundesministerin für Verkehr, Innovation und Technologie, wenn er bzw. sie Aufsichtsbehörde ist, dem Straßenerhalter und der Straßenaufsichtsbehörde zuzustellen.
+(2) Sofern keine Verordnung nach § 46 Abs. 2 erlassen wird, ist die Feststellung, ob sich andere Straßen aus Gründen der Verkehrssicherheit oder wegen ihres Bauzustandes für die Befahrung durch eine Kraftfahrlinie eignen (§ 7 Abs. 1 Z 4 lit. a) vom Landeshauptmann bzw. von der Landeshauptfrau unter Einhaltung der Fristen des § 5 Abs. 5 zu treffen. Im Falle des § 23 Abs. 2 ist diese Feststellung auch auf Antrag des Bestellers oder der für diesen tätig werdenden Stelle zu treffen. Ein solcher Antrag kann bereits vor Einleitung eines Vergabeverfahrens eingebracht werden.
+(3) Die Straßeneignung hat während der gesamten Berechtigungsdauer vorzuliegen. Der Landeshauptmann bzw. die Landeshauptfrau kann jederzeit von Amts wegen prüfen, ob sich eine von einer Kraftfahrlinie befahrene Straße auch weiterhin aus Gründen der Verkehrssicherheit oder wegen ihres Bauzustandes für die Befahrung durch die Kraftfahrlinie eignet.
+(4) Hat der Berechtigungsinhaber insbesondere nach Straßenrückbauten oder Straßenumbauten Zweifel, ob die Straßeneignung weiterhin vorliegt, so hat er hievon den Landeshauptmann bzw. die Landeshauptfrau sowie, wenn der Bundesminister bzw. die Bundesministerin für Verkehr, Innovation und Technologie seine Aufsichtsbehörde ist, auch diesen bzw. diese zu verständigen. Der Landeshauptmann bzw. die Landeshauptfrau hat unverzüglich zu prüfen, ob die Straßeneignung weiter vorliegt.
+(5) Stellt der Landeshauptmann bzw. die Landeshauptfrau anlässlich der Prüfung nach Abs. 4 oder 5 fest, dass sich die Straße für die Befahrung durch eine Kraftfahrlinie nicht mehr eignet, so hat er bzw. sie dies bescheidmäßig festzustellen und die Einstellung des Betriebes aller diese Straße benützenden Kraftfahrlinien auf der gesamten Strecke oder für ein Teilstück zu verfügen. Dieser Bescheid ist auch dem Bundesminister bzw. der Bundesministerin für Verkehr, Innovation und Technologie, wenn er bzw. sie Aufsichtsbehörde ist, dem Straßenerhalter und der Straßenaufsichtsbehörde zuzustellen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40074075","since":"2006-01-14","amended_by":"BGBl. I Nr. 12/2006"} -->
+<!-- {"label":"§ 14","id":"NOR40170310","since":"2015-05-28","amended_by":"BGBl. I Nr. 58/2015"} -->
 
 **Verkehrsbereich**
-§ 14. (1) Der Verkehrsbereich nach § 7 Abs. 1 Z 4 lit. b erstreckt sich so weit, wie sich eine beantragte Kraftfahrlinie auf einen bereits konzessionierten öffentlichen Verkehr gefährdend auswirken kann.
-(2) Eine Gefährdung der Erfüllung der Verkehrsaufgaben liegt dann vor, wenn ein Verkehrsunternehmen in der Führung seines öffentlichen Verkehrs einschneidend beeinträchtigt wird, dies ist dann der Fall, wenn es hinsichtlich der gefährdeten Linie einen die wirtschaftliche Betriebsführung sichtlich in Frage stellenden Einnahmenausfall erleidet.
-(3) Behauptet ein Verkehrsunternehmen, durch die Erteilung einer neuen oder einer hinsichtlich der Streckenführung abzuändernden Konzession einen die wirtschaftliche Betriebsführung sichtlich in Frage stellenden Einnahmenausfall zu erleiden, so hat es der Aufsichtsbehörde jene zum Teil nur ihm bekannten Daten zu liefern, anhand derer diese in die Lage versetzt wird, zu beurteilen, wie sich der Einnahmenausfall auf die wirtschaftliche Betriebsführung seiner Linie auswirken wird.
-(4) Unter Verkehrsbereich nach § 7 Abs. 1 Z 4 lit. c ist der Bereich zu verstehen, innerhalb dessen die bereits bestehende Kraftfahrlinie das Verkehrsbedürfnis befriedigt.
+§ 14. (1) Der Verkehrsbereich erstreckt sich so weit, wie sich eine beantragte Kraftfahrlinie auf einen bereits konzessionierten öffentlichen Verkehr ernsthaft gefährdend auswirken (§ 7 Abs. 1 Z 4 lit. b) oder diesen ernsthaft beinträchtigen (§ 7 Abs. 1 Z 4 lit. c) kann.
+(2) Eine ernsthafte Gefährdung der Erfüllung der Verkehrsaufgaben liegt dann vor, wenn ein Verkehrsunternehmen bei der Führung seines öffentlichen Verkehrs hinsichtlich der gefährdeten Linie einen die wirtschaftliche Betriebsführung sichtlich in Frage stellenden Einnahmenausfall erleiden würde.
+(3) Eine ernsthafte Beeinträchtigung der Erfüllung der Verkehrsaufgaben liegt dann vor, wenn bei der Führung eines nicht-kommerziellen öffentlichen Verkehrs (§ 3 Abs. 3 ÖPNRV-G 1999) hinsichtlich der beeinträchtigen Linie die wirtschaftliche Betriebsführung nur durch zusätzliche Ausgleichszahlungen aus öffentlichen Mitteln gesichert wäre.
+(4) Behauptet ein Verkehrsunternehmen, durch die Erteilung einer neuen oder einer hinsichtlich der Streckenführung abzuändernden Konzession eine ernsthafte Gefährdung im Sinne des Abs. 2, so hat es der Aufsichtsbehörde jene zum Teil nur ihm bekannten Daten zu liefern, anhand derer diese beurteilen kann, wie sich der Einnahmenausfall auf die wirtschaftliche Betriebsführung seiner Linie auswirken wird. Sofern dies für die Beurteilung erforderlich ist, hat das Unternehmen auch eine entsprechende betriebswirtschaftliche Kalkulation vorzulegen, aus der das Einnahmenerfordernis für eine wirtschaftliche Betriebsführung hervorgeht.
+(5) Ist durch die Erteilung einer neuen oder einer hinsichtlich der Streckenführung abzuändernden Konzession eine ernsthafte Beeinträchtigung im Sinne des Abs. 3 zu erwarten, so hat auch das Verkehrsunternehmen der Aufsichtsbehörde jene zum Teil nur ihm bekannten Daten zu liefern, anhand derer diese beurteilen kann, wie sich der Einnahmenausfall auf die wirtschaftliche Betriebsführung dieser Linie auswirken wird. Sofern dies für die Beurteilung erforderlich ist, hat das Unternehmen auch eine entsprechende betriebswirtschaftliche Kalkulation vorzulegen, aus der das Einnahmenerfordernis sowie das Erfordernis zusätzlicher Ausgleichszahlungen aus öffentlichen Mitteln für eine wirtschaftliche Betriebsführung hervorgeht.
+(6) Unter Verkehrsbereich nach § 7 Abs. 1 Z 4 lit. e ist der Bereich zu verstehen, innerhalb dessen die bereits bestehende Kraftfahrlinie das Verkehrsbedürfnis befriedigt.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40074076","since":"2006-01-14","amended_by":"BGBl. I Nr. 12/2006"} -->
+<!-- {"label":"§ 15","id":"NOR40170311","since":"2015-05-28","amended_by":"BGBl. I Nr. 58/2015"} -->
 
 **Konzessionsdauer und jährliche Betriebsdauer**
-§ 15. (1) Die Konzession zum Betrieb einer Kraftfahrlinie wird auf höchstens acht Jahre erteilt. Bei Vorliegen eines zeitlich begrenzten oder nur vorübergehenden Verkehrsbedürfnisses sowie zur Erreichung der in § 37 Abs. 3 angeführten Ziele kann sie auch für einen kürzeren Zeitraum erteilt werden.
-(2) Die Konzession kann ferner entweder für den Betrieb während des ganzen Jahres oder für einen bestimmten Zeitraum während eines Jahres erteilt werden. Eine ohne nähere Bestimmung erteilte Konzession gilt für den Betrieb während des ganzen Jahres.
+§ 15. (1) Die Konzession zum Betrieb einer Kraftfahrlinie wird auf höchstens zehn Jahre erteilt. Die Konzession kann auf einen kürzeren Zeitraum erteilt werden, wenn
+  - a) ein zeitlich begrenztes oder nur vorübergehendes Verkehrsbedürfnis vorliegt, oder
+  - b) die Harmonisierung des Ablaufes der Dauer einer oder mehrerer Konzessionen für die Realisierung der konkreten Ziele der Bundes- und Landesverkehrsplanung zweckdienlich ist (§ 37 Abs. 3).
+(2) Die Konzession zum Betrieb einer Kraftfahrlinie, die Gegenstand eines öffentlichen Dienstleistungsauftrages im Sinne der Verordnung (EG) Nr. 1370/2007 ist, wird auf höchstens zehn Jahre, unter der Voraussetzung des Art. 4 Abs. 3 Satz 2 der Verordnung (EG) Nr. 1370/2007 jedoch auch auf höchstens fünfzehn Jahre erteilt.
+(3) Die Konzession kann ferner entweder für den Betrieb während des ganzen Jahres oder für einen bestimmten Zeitraum während eines Jahres erteilt werden. Eine ohne nähere Bestimmung erteilte Konzession gilt für den Betrieb während des ganzen Jahres.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40000913","since":"2000-01-01"} -->
@@ -297,7 +307,7 @@ Die derart sistierten Auflagen leben wieder auf:
 (3) Ist eine Konzession anders als durch Ablauf der Konzessionsdauer ungültig geworden, sind alle Gleichschriften der Konzessionsurkunde unverzüglich einzuziehen. Ist dies nicht möglich, sind sie auf Kosten des Unternehmens für ungültig zu erklären.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40147470","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 20","id":"NOR40170312","since":"2015-05-28","amended_by":"BGBl. I Nr. 61/2015"} -->
 
 **Pflichten des Berechtigungsinhabers, des Verkehrsleiters und des Fahrzeuglenkers**
 § 20. (1) Die Berechtigung verpflichtet deren Inhaber:
@@ -337,14 +347,15 @@ zu betreiben (Betriebspflicht);
 (5) Der Betriebsführer nach Abs. 2 und der Auftragnehmer nach Abs. 3 sind ohne Zustimmung des Konzessionsinhabers nicht berechtigt, andere Personenkraftverkehrsunternehmer mit der Durchführung der ihnen vom Konzessionsinhaber übertragenen Fahrten zu beauftragen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40147472","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 23","id":"NOR40170313","since":"2015-05-28","amended_by":"BGBl. I Nr. 58/2015"} -->
 
-**Bestellung von Kursen, gemeinwirtschaftlicher Betrieb von Kraftfahrlinien**
-§ 23. (1) Werden über das vorgesehene Fahrplanangebot einer Kraftfahrlinie hinaus Kurse bestellt, so hat der Besteller oder für diesen die Verkehrsverbundorganisationsgesellschaft die anwendbaren Bestimmungen des Vergaberechtes zu berücksichtigen. Wird ein anderer Personenkraftverkehrsunternehmer als der Konzessionsinhaber mit der Durchführung der bestellten Kurse betraut, so ist er vom Konzessionsinhaber mit der Durchführung dieser Kurse zu beauftragen (§ 22 Abs. 3).
-(2) Wird die Bedienung von Strecken bestellt, die bisher mangels Eigenwirtschaftlichkeit (§ 3 Abs. 2 ÖPNRV-G 1999) von einer Kraftfahrlinie nicht bedient wurden oder zum Zeitpunkt der Bestellung nicht mehr eigenwirtschaftlich bedient werden können, so hat der Besteller selbst oder für diesen die Verkehrsverbundorganisationsgesellschaft unter Berücksichtigung der anwendbaren Bestimmungen des Vergaberechtes einen geeigneten Personenkraftverkehrsunternehmer zu ermitteln. Von dieser Verpflichtung ausgenommen sind Strecken, die weiterhin eigenwirtschaftlich bedient werden können.
-(3) Dem nach Abs. 2 ermittelten Personenkraftverkehrsunternehmer ist vor Betriebsaufnahme über Antrag eine Kraftfahrlinienkonzession zum gemeinwirtschaftlichen Betrieb (§ 3 Abs. 3 ÖPNRV-G 1999) zu erteilen, sofern die Voraussetzungen des § 7 Abs. 1 Z 1 und 2 gegeben sind, und der Ausschließungsgrund des § 7 Abs. 1 Z 4 lit. a nicht vorliegt.
-(4) Im Verfahren über diesen Antrag findet § 5 keine Anwendung. Die Konzessionsdauer sowie das Betriebsprogramm haben dem Pflichtenheft der Ausschreibung oder dem zwischen Besteller und Personenkraftverkehrsunternehmer geschlossenen Vertrag zu entsprechen, wobei die höchstzulässige Konzessionsdauer (§ 15) nicht überschritten werden darf.
-(5) Auf den Konzessionsinhaber finden diesfalls die Bestimmungen der §§ 16 Abs. 2 Z 2 bis 4, 22, 24, 28 Abs. 3 und 4 und 29 Abs. 1 keine Anwendung.
+**Bestellung von Kursen, nicht-kommerzieller Betrieb von Kraftfahrlinien**
+§ 23. (1) Werden über das vorgesehene Fahrplanangebot einer Kraftfahrlinie hinaus Kurse bestellt, so hat der Besteller oder die für diesen tätig werdende Stelle die anwendbaren Bestimmungen des Vergaberechts sowie der Verordnung (EG) Nr. 1370/2007 zu berücksichtigen. Wird ein anderer Personenkraftverkehrsunternehmer als der Konzessionsinhaber mit der Durchführung der bestellten Kurse betraut, so ist er vom Konzessionsinhaber mit der Durchführung dieser Kurse zu beauftragen (§ 22 Abs. 3).
+(2) Sollen in den nicht in Abs. 1 genannten Fällen nicht-kommerzielle Verkehrsdienste (§ 3 Abs. 3 ÖPNRV-G 1999) im Rahmen öffentlicher Dienstleistungsaufträge im Sinne der Verordnung (EG) Nr. 1370/2007 im Kraftfahrlinienverkehr bestellt werden, so dürfen diese Verkehrsdienste nur dann in einem Vergabeverfahren beschafft werden, wenn diese Verkehrsdienste nicht durch kommerzielle Verkehrsdienste (§ 3 Abs. 2 ÖPNRV-G 1999) abgedeckt sind. In diesem Fall hat der Besteller oder die für diesen tätig werdende Stelle unter Berücksichtigung der anwendbaren Bestimmungen des Vergaberechts sowie der Verordnung (EG) Nr. 1370/2007 einen geeigneten Personenkraftverkehrsunternehmer zu ermitteln.
+(3) Dem nach Abs. 2 ermittelten Personenkraftverkehrsunternehmer ist vor Betriebsaufnahme über Antrag eine Konzession (§ 1 Abs. 3) zum Betrieb eines nicht-kommerziellen Verkehrsdienstes zu erteilen, sofern die Voraussetzungen des Abs. 2, 1. Satz und des § 7 Abs. 1 Z 1 und 2 gegeben sind, und der Ausschließungsgrund des § 7 Abs. 1 Z 4 lit. a nicht vorliegt.
+(4) Im Verfahren über einen Antrag gemäß Abs. 3 findet § 5 keine Anwendung. Die Konzessionsdauer sowie das Betriebsprogramm haben bei sonstiger Nichtigkeit (§ 68 Abs. 4 Z 4 Allgemeines Verwaltungsverfahrensgesetz 1991 – AVG, BGBl. Nr. 51) dem zwischen Besteller und Personenkraftverkehrsunternehmer geschlossenen Vertrag zu entsprechen, wobei die höchstzulässige Konzessionsdauer (§ 15 Abs. 2) nicht überschritten werden darf. Die in Verbindung mit Abs. 3 erteilte Konzession ist den im Sinne des § 5 Abs. 1 und 2 nach der Linienführung örtlich in Betracht kommenden Stellen zur Kenntnis zu bringen.
+(5) Auf den Konzessionsinhaber finden diesfalls die Bestimmungen der §§ 16 Abs. 2 Z 2 bis 4, 22 Abs. 2, 28 Abs. 3 und 4 und 29 Abs. 1 keine Anwendung.
+(6) Die Vertragspartner haben die Aufsichtsbehörde über eine vorzeitige Beendigung des Vertrages (Abs. 4) in Kenntnis zu setzen, die das Erlöschen (§ 27 Z 6) der in Verbindung mit Abs. 3 erteilten Konzession mit Wirksamkeit des Vertragsendes festzustellen hat.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40074080","since":"2006-01-14","amended_by":"BGBl. I Nr. 12/2006"} -->
@@ -366,32 +377,32 @@ zu betreiben (Betriebspflicht);
 § 26. Über Artikel 24 der Verordnung (EG) Nr. 1071/2009 und Artikel 20 der Verordnung (EG) Nr. 1073/2009 hinausgehende gegenseitige Amts- und Rechtshilfeabkommen bleiben aufrecht.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40147475","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 27","id":"NOR40170314","since":"2015-05-28","amended_by":"BGBl. I Nr. 58/2015"} -->
 
 **Erlöschen der Berechtigung**
 § 27. Die Berechtigung erlischt in folgenden Fällen:
 - 1. bei Tod des Inhabers der Berechtigung, sofern der Aufsichtsbehörde kein Fortbetriebsrecht nach § 28 Abs. 1 angezeigt wird; wenn es sich um keine natürliche Person handelt, bei Untergang des Unternehmens;
 - 2. bei Widerruf der Berechtigung (§ 25);
-- 3. bei Ablauf der Konzessionsdauer ohne vorherige zeitgerechte Einbringung eines Antrages auf Konzessionswiedererteilung (§ 29);
+- 3. mit Ablauf der Konzessionsdauer;
 - 4. im Falle der Enthebung von der Betriebspflicht (§ 24 Abs. 2);
-- 5. im Falle der Übertragung der Konzession (§ 28 Abs. 3)
+- 5. im Falle der Übertragung der Konzession (§ 28 Abs. 3);
+- 6. im Falle der Beendigung des zwischen Besteller und Personenkraftverkehrsunternehmer geschlossenen Vertrages (§ 23 Abs. 4 und 6)
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40147476","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 28","id":"NOR40170315","since":"2015-05-28","amended_by":"BGBl. I Nr. 58/2015"} -->
 
 **Rechtsnachfolge**
 § 28. (1) Für den Fall des Todes des Inhabers der Berechtigung gelten die Bestimmungen der §§ 41 bis 43 Gewerbeordnung 1994, BGBl. Nr. 194, über den Fortbetrieb der Verlassenschaft, des überlebenden Ehegatten und der Deszendenten mit der Maßgabe, dass an die Stelle der Bezirksverwaltungsbehörde die Aufsichtsbehörde (§ 3 Abs. 1 und 2) tritt, und das Fortbetriebsrecht einer natürlichen Person spätestens nach sechs Monaten endet, wenn nicht vorher ein Verkehrsleiter bestellt wird; in begründeten Fällen kann die Behörde eine Verlängerung dieser Frist um höchstens drei Monate genehmigen.
 (2) Im Falle der Geschäftsunfähigkeit des Inhabers der Berechtigung, der die Funktion des Verkehrsleiters innehatte, darf der Sachwalter den Betrieb höchstens sechs Monate weiterführen. Danach muss ein Verkehrsleiter bestellt werden, wobei die Aufsichtsbehörde diese Frist um drei Monate verlängern kann.
-(3) Im Falle der Geschäftsunfähigkeit des Inhabers der Berechtigung darf der Sachwalter den Betrieb bis zu höchstens einem Jahr weiterführen. Danach muß ein Betriebsleiter bestellt werden. (Anm.: vgl. Parlamentarische Materialien, Erläuterungen Seite 16.)
 (3) Bei Verschmelzungen, Umwandlungen, Einbringungen, Zusammenschlüssen, Realteilungen und Spaltungen kann das ursprüngliche Recht zur Ausübung der Konzession vom bisherigen Konzessionsinhaber auf den Nachfolgeunternehmer übertragen werden, wenn dieser die Voraussetzungen des § 7 Abs. 1 Z 1 und 2 erfüllt.
-(4) Die Übertragung der Konzession nach Abs. 4 ist von der Aufsichtsbehörde (§ 3 Abs. 1 und 2) zu genehmigen, und das Erlöschen der Konzession des bisherigen Konzessionsinhabers ist festzustellen (§ 27 Z 5).
+(4) Die Übertragung der Konzession nach Abs. 3 ist von der Aufsichtsbehörde (§ 3 Abs. 1 und 2) zu genehmigen, und das Erlöschen der Konzession des bisherigen Konzessionsinhabers ist festzustellen (§ 27 Z 5).
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40000926","since":"2000-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR40170316","since":"2015-05-28","amended_by":"BGBl. I Nr. 58/2015"} -->
 
 **Wiedererteilung der Konzession, Ersatz- und Nachfolgeverkehr**
 § 29. (1) Soll die Konzession für eine Kraftfahrlinie wiedererteilt werden, so ist in Konkurrenz mit einem anderen Konzessionswerber bei sonst gleichem Angebot der bisherige Konzessionsinhaber vor allem zu berücksichtigen.
-(2) Ebenso sind Ersatz- und Nachfolgeverkehre von Schienenbahnen mit öffentlicher Personenbeförderung in Konkurrenz mit einem anderen Konzessionswerber bei sonst gleichem Angebot vor allem zu berücksichtigen. Die Rechte betroffener Kraftfahrlinienunternehmer nach § 7 Abs. 1 Z 4 lit. b und c bleiben hiedurch unberührt.
+(2) Ebenso sind Ersatz- und Nachfolgeverkehre von Schienenbahnen mit öffentlicher Personenbeförderung in Konkurrenz mit einem anderen Konzessionswerber bei sonst gleichem Angebot vor allem zu berücksichtigen. Die Rechte betroffener Kraftfahrlinienunternehmer nach § 7 Abs. 1 Z 4 lit. b, c und e bleiben hiedurch unberührt.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40074084","since":"2006-01-14","amended_by":"BGBl. I Nr. 12/2006"} -->
@@ -466,15 +477,15 @@ zu betreiben (Betriebspflicht);
 (6) Die diesbezüglichen Verhandlungen sind von den Verkehrsverbundorganisationsgesellschaften zu führen. In verbundfreien Räumen haben hiezu unter der Leitung der Aufsichtsbehörde (§ 3 Abs. 1) mündliche Verhandlungen (Fahrplankonferenzen) stattzufinden, zu denen die in Abs. 5 genannten Stellen zu laden sind.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40000934","since":"2000-01-01"} -->
+<!-- {"label":"§ 37","id":"NOR40170317","since":"2015-05-28","amended_by":"BGBl. I Nr. 58/2015"} -->
 
-**Ausgleich der Verkehrsinteressen, Förderung der Zusammenarbeit und von Zusammenschlüssen der Unternehmen**
+**Ausgleich der Verkehrsinteressen, Förderung der Zusammenarbeit und von Zusammenschlüssen der Unternehmen und Berücksichtigung der Ziele der Bundes- und Landesverkehrsplanung**
 § 37. (1) Zur Optimierung des öffentlichen Personenverkehrs haben die Aufsichtsbehörden fördernd darauf einzuwirken, daß die Interessen der verschiedenen Verkehrsträger des öffentlichen Personenverkehrs ausgeglichen und ihre Leistungen und ihre Entgelte aufeinander abgestimmt werden. Sie haben zu diesem Zweck die freiwillige Zusammenarbeit und die Zusammenschlüsse der Unternehmen, wie beispielsweise Gemeinschaftsverkehre und Verkehrsverbünde, zu fördern.
 (2) Im Sinne des Abs. 1 gilt als
 - 1. Gemeinschaftsverkehr die Kooperation einzelner Berechtigungsinhaber mit dem Zweck, zwei oder mehrere ihrer Kraftfahrlinien mit durchgehenden Kursen und durchgehenden Beförderungspreisen gemeinsam zu betreiben;
 - 2. Verkehrsverbund die Kooperation möglichst aller in einem bestimmten Gebiet (Verbundraum) tätigen Verkehrsunternehmen des öffentlichen Personenverkehrs (Eisenbahn- und Kraftfahrlinienunternehmen) in einer Organisation mit Rechtspersönlichkeit zum Zwecke der Angebotsoptimierung und der unternehmensübergreifenden Anwendung eines einheitlichen Fahrpreissystems in einem zusammenhängenden und koordinierten Verkehrsnetz;
 - 3. Angebotsoptimierung die Einrichtung und befriedigende Bedienung und erforderlichenfalls die Erweiterung und Änderung von Verkehrsverbindungen sowie die Abstimmung der Fahrpläne in wirtschaftlich zumutbarem Rahmen.
-(3) Die Aufsichtsbehörden haben bei ihren Maßnahmen auch die Ziele der Bundes- und Landesplanung zu beachten.
+(3) Die Aufsichtsbehörden haben bei ihren Maßnahmen auch zur Erreichung der konkreten Ziele der Bundes- und Landesverkehrsplanung beizutragen, wobei die Interessen der Personenkraftverkehrsunternehmer in angemessener Weise zu berücksichtigen sind.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40147481","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
@@ -620,7 +631,7 @@ bereits abgelaufen ist vor einer Wiederaufnahme der Tätigkeit eine Weiterbildun
 (3) Lenker, die ihren Hauptwohnsitz in Österreich haben oder bei einem in Österreich niedergelassenen Unternehmen arbeiten, können die Weiterbildung in Österreich durchlaufen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40147492","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 45","id":"NOR40170318","since":"2015-05-28","amended_by":"BGBl. I Nr. 61/2015"} -->
 
 **Abschnitt V**
 **(Anm.: richtig: Abschnitt VI)**
@@ -662,7 +673,7 @@ bereits abgelaufen ist vor einer Wiederaufnahme der Tätigkeit eine Weiterbildun
 (2) Durch Verordnung kann der Landeshauptmann bzw. die Landeshauptfrau festlegen, dass sich andere Straßen als Bundesautobahnen und Bundesschnellstraßen (BStG 1971, BGBl. Nr. 286) aus Gründen der Verkehrssicherheit und wegen ihres Bauzustandes für die Befahrung durch eine Kraftfahrlinie eigenen (§ 7 Abs. 1 Z 4 lit. a).
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40147494","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 47","id":"NOR40170319","since":"2015-05-28","amended_by":"BGBl. I Nr. 61/2015"} -->
 
 **Strafbestimmungen**
 § 47. (1) Wer als Berechtigungsinhaber gegen die Bestimmungen des § 20 Abs. 1 und als Verkehrsleiter gegen die Bestimmungen des § 20 Abs. 1a verstößt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 726 Euro bis zu 7 267 Euro zu bestrafen.
@@ -690,7 +701,7 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis
 (2) Die Organe der Bundespolizei haben den nach diesem Bundesgesetz zuständigen Organen der Aufsichtsbehörden über deren Ersuchen zur Sicherung der Ausübung des Aufsichtsrechtes gemäß § 45 Abs. 1 im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40147495","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 49","id":"NOR40170589","since":"2015-05-28","amended_by":"BGBl. I Nr. 61/2015"} -->
 
 **Verweisungen**
 § 49. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes ausdrücklich angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
@@ -717,13 +728,13 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis
 (5) Der Entfall des § 21 samt Überschrift und die Änderung des § 50 samt Überschrift in der Fassung BGBl. I Nr. 96/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40074092","since":"2006-01-14","amended_by":"BGBl. I Nr. 12/2006"} -->
+<!-- {"label":"§ 52","id":"NOR40170321","since":"2015-05-28","amended_by":"BGBl. I Nr. 58/2015"} -->
 
 **Übergangsbestimmungen**
 § 52. (1) Bestehende Konzessionen und mit diesen in Zusammenhang stehende Genehmigungen nach §§ 10 Abs. 5, 17 Abs. 1 und 2, 22 Abs. 2 und 3, 24 Abs. 1, 31 Abs. 1, 2 und 6, 32, 33 Abs. 1, 36 Abs. 2 und 41 Abs. 4, die auf Grund der bisher in Geltung gestandenen Vorschriften erteilt worden sind, gelten nach Maßgabe ihrer zeitlichen Begrenzung und ihres sachlichen Inhalts als entsprechende Berechtigungen und Genehmigungen im Sinne der Bestimmungen dieses Bundesgesetzes.
 (2) Vor dem 1. Jänner 2000 eingereichte Anträge sind noch nach den Bestimmungen des Kraftfahrliniengesetzes 1952 zu erledigen.
 (3) Sofern in Folge nichts anderes bestimmt ist, sind vor In-Kraft-Treten dieses Bundesgesetzes in der Fassung BGBl. I Nr. 12/2006 eingereichte Anträge noch nach den Bestimmungen dieses Bundesgesetzes in der Fassung BGBl. I Nr. 151/2004 zu erledigen.
-(4) Anträge auf Verlängerung der Dauer von Konzessionen, deren Dauer zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes in der Fassung BGBl. I Nr. 12/2006 noch höchstens sechs Monate beträgt, sind nach den Bestimmungen dieses Bundesgesetzes in der Fassung BGBl. I Nr. 151/2004 zu erledigen. Alle anderen bis zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes eingereichten Anträge auf Verlängerung der Konzessionsdauer sind als Anträge auf Wiedererteilung der Konzession (§ 29 Abs. 1) zu behandeln.
+(4) § 2 Abs. 5 ist auf Konzessionsanträge zur Wiedererteilung solcher Konzessionen nicht anzuwenden, deren Dauer zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in der Fassung BGBl. I Nr. 58/2015 noch höchstens ein Jahr beträgt.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40074093","since":"2006-01-14","amended_by":"BGBl. I Nr. 12/2006"} -->
