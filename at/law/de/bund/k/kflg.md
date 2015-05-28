@@ -314,9 +314,10 @@ Die derart sistierten Auflagen leben wieder auf:
 - 1. die Kraftfahrlinie während der gesamten Berechtigungsdauer gemäß
   - a) den Vorschriften dieses Bundesgesetzes,
   - b) den Vorschriften der Verordnung (EG) Nr. 1073/2009,
-  - c) den Vorschriften der Verordnung (EG) Nr. 1071/2009 und
-  - d) den Vorschriften des Landverkehrsabkommens zwischen der Europäischen Union und der Schweizerischen Eidgenossenschaft sowie
-  - e) den Vorschreibungen der Berechtigung und dem Fahrplan entsprechend ununterbrochen
+  - c) den Vorschriften der Verordnung (EG) Nr. 1071/2009,
+  - d) den Vorschriften der Verordnung (EU) Nr. 181/2011 und
+  - e) den Vorschriften des Landverkehrsabkommens zwischen der Europäischen Union und der Schweizerischen Eidgenossenschaft sowie
+  - f) den Vorschreibungen der Berechtigung und dem Fahrplan entsprechend ununterbrochen
 zu betreiben (Betriebspflicht);
 - 2. soweit seine für den regelmäßigen Betrieb erforderlichen Beförderungsmittel ausreichen und nicht Umstände, die er nicht abwenden konnte und denen er auch nicht abzuhelfen vermag, die Beförderung unmöglich machen, alle Fahrgäste und deren Gepäck den Beförderungsbedingungen entsprechend zu befördern (Beförderungspflicht);
 - 3. die Beförderungspreise und die Beförderungsbedingungen in gleicher Weise gegenüber allen Benützern seiner Kraftfahrlinie zur Anwendung zu bringen; vom Berechtigungsinhaber gewährte Begünstigungen, die nicht unter den gleichen Bedingungen jedermann zugute kommen, sind unzulässig [Anwendungszwang von Beförderungspreisen (Tarifpflicht) und bedingungen];
@@ -432,6 +433,24 @@ zu betreiben (Betriebspflicht);
 
 **Beförderungsbedingungen**
 § 32. Die Beförderungsbedingungen sind vor ihrer Anwendung der Aufsichtsbehörde zur Genehmigung vorzulegen, soweit sie für das Unternehmen im Einzelfalle von den Allgemeinen Beförderungsbedingungen (§ 46 Z 4) abweichen (Besondere Beförderungsbedingungen). Diese hat vor ihrer Entscheidung über das betreffende Ansuchen den Bundesminister bzw. die Bundesministerin für Wirtschaft, Familie und Jugend, die zuständige Wirtschaftskammer und die Kammer für Arbeiter und Angestellte sowie allenfalls von den Besonderen Beförderungsbedingungen betroffene in § 5 Abs. 1 Z 1 bezeichnete Verkehrsunternehmen zu hören. Gleiches gilt für Änderungen der Besonderen Beförderungsbedingungen. Die Aufsichtsbehörde kann überdies eine Änderung der Besonderen Beförderungsbedingungen verlangen, wenn sich die für ihre Genehmigung maßgeblichen Umstände wesentlich geändert haben.
+
+## § 32a
+<!-- {"label":"§ 32a","id":"NOR40170322","since":"2015-05-28","amended_by":"BGBl. I Nr. 61/2015"} -->
+
+**Fahrgastrechte, Geltungsbereich**
+§ 32a. Die Bestimmungen der Verordnung (EU) Nr. 181/2011 sind auf Kraftfahrlinien, von denen ein bedeutender Teil und mindestens eine Haltestelle außerhalb des Unionsgebietes bzw. des Gebietes des EWR liegen, bis einschließlich 28. Februar 2017 nicht anzuwenden.
+
+## § 32b
+<!-- {"label":"§ 32b","id":"NOR40170323","since":"2015-05-28","amended_by":"BGBl. I Nr. 61/2015"} -->
+
+**Außergerichtliche Streitbeilegung mit Fahrgästen**
+§ 32b. (1) Unbeschadet der Zuständigkeit der ordentlichen Gerichte können Fahrgäste in Streit- bzw. Beschwerdefällen gegen Berechtigungsinhaber als Beförderer im Sinne des Artikel 3 lit. e der Verordnung (EU) Nr. 181/2011 wegen behaupteter Verstöße gegen Ge- oder Verbote, die sich aus der Verordnung (EU) Nr. 181/2011 ergeben, Beschwerde bei der Agentur für Passagier- und Fahrgastrechte einbringen. Die Berechtigungsinhaber sind verpflichtet, an einem Schlichtungsverfahren mitzuwirken und alle zur Beurteilung der Sachlage erforderlichen Auskünfte zu erteilen sowie erforderliche Unterlagen vorzulegen.
+(2) Eine Beschwerde gemäß Abs. 1 kann bei der Agentur für Passagier- und Fahrgastrechte eingebracht werden, nachdem der Fahrgast den Berechtigungsinhaber gemäß Artikel 27 der Verordnung (EU) Nr. 181/2011 befasst hat und es zu keiner Einigung gekommen ist oder binnen drei Monaten nach Eingang der Beschwerde keine endgültige Beantwortung durch den Berechtigungsinhaber erfolgte.
+(3) Bei der Streitbeilegung ist die im Bundesgesetz über die Agentur für Passagier- und Fahrgastrechte festgelegte Verfahrensweise anzuwenden.
+(4) Von der Einleitung eines Schlichtungsverfahrens durch die Agentur für Passagier- und Fahrgastrechte ist die zuständige Aufsichtsbehörde (§ 3) in Kenntnis zu setzen. Unabhängig vom Zustandekommen einer einvernehmlichen Lösung ist auch nach Abschluss eines solchen Verfahrens die Aufsichtsbehörde zu verständigen.
+(5) In Verfahren gemäß § 25 hat die Agentur für Passagier- und Fahrgastrechte der Aufsichtsbehörde die von ihr benötigten Informationen zukommen zu lassen.
+(6) Die Berichtspflicht gemäß Art. 29 der Verordnung (EU) Nr. 181/2011 ist von der Agentur für Passagier- und Fahrgastrechte zu erfüllen.
+(7) Die Bestimmungen des § 32a sowie § 32b Abs. 1, 3 und 6 gelten sinngemäß auch für Reisevermittler, Reiseveranstalter, Fahrscheinverkäufer und Busbahnhofbetreiber gemäß Artikel 3 lit. g, h, i und o der Verordnung (EU) Nr. 181/2011.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40147478","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
@@ -633,9 +652,8 @@ bereits abgelaufen ist vor einer Wiederaufnahme der Tätigkeit eine Weiterbildun
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40170318","since":"2015-05-28","amended_by":"BGBl. I Nr. 61/2015"} -->
 
-**Abschnitt V**
-**(Anm.: richtig: Abschnitt VI)**
-**Übergangs- und Schlußbestimmungen**
+**Abschnitt VI**
+**Übergangs- und Schlussbestimmungen**
 **Aufsicht**
 § 45. (1) Die Aufsicht über die Kraftfahrlinienunternehmen kommt den Aufsichtsbehörden (§ 3) zu.
 (2) Die mit der Durchführung der Aufsicht beauftragten Organe weisen sich mit vom Bundesminister bzw. von der Bundesministerin für Verkehr, Innovation und Technologie ausgestellten Legitimationen aus, die zum Betreten sämtlicher Betriebsanlagen und zur Kontrolle aller Linienfahrzeuge berechtigen. Diese Organe haben in Ausübung des Aufsichtsrechtes weiters Anspruch auf freie Fahrt mit den Linienfahrzeugen.
@@ -677,14 +695,15 @@ bereits abgelaufen ist vor einer Wiederaufnahme der Tätigkeit eine Weiterbildun
 
 **Strafbestimmungen**
 § 47. (1) Wer als Berechtigungsinhaber gegen die Bestimmungen des § 20 Abs. 1 und als Verkehrsleiter gegen die Bestimmungen des § 20 Abs. 1a verstößt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 726 Euro bis zu 7 267 Euro zu bestrafen.
-(2) Wer als Fahrzeuglenker gegen die Bestimmungen des § 20 Abs. 2 verstößt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 726 Euro zu bestrafen.
-(3) Wer gegen die Bestimmungen der auf Grund des § 46 Abs. 1 Z 1 lit. c ergangenen Verordnungen verstößt und hierdurch die öffentliche Sicherheit gefährdet, begeht hinsichtlich der Tat dann, wenn sie nicht gerichtlich strafbar ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit einer Geldstrafe von 726 Euro bis zu 7 267 Euro zu bestrafen.
-(4) Wer eine Kraftfahrlinie ohne die gemäß § 1 Abs. 3 erforderliche Berechtigung betreibt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit einer Geldstrafe von 2 180 Euro bis zu 7 267 Euro zu bestrafen.
-(5) Strafbar nach Abs. 1 ist der Berechtigungsinhaber auch dann, wenn er in § 20 Abs. 1 genannte Pflichten im Ausland verletzt. Örtlich zuständig ist diesfalls jene Behörde, in deren Sprengel der Lenker im Zuge einer Straßenkontrolle betreten wurde, sonst jene Behörde, in deren Sprengel der Grenzübertritt in das Bundesgebiet erfolgte.
-(6) Als vorläufige Sicherheit gemäß § 37a VStG, BGBl. Nr. 52/1991, kann bei Verdacht einer Übertretung nach Abs. 1 und 4 ein Betrag bis zu 7 267 Euro festgesetzt werden, bei Verdacht einer Übertretung nach Abs. 2 ein Betrag bis zu 726 Euro. Bei Verdacht einer Übertretung des Unternehmers gilt dabei der Lenker als Vertreter des Unternehmens, falls nicht dieser selbst oder ein von ihm bestellter Vertreter bei der Amtshandlung anwesend ist.
-(7) Der Unternehmer haftet für die über die von ihm beschäftigten Lenker und Verkehrsleiter verhängten Geldstrafen, sonstige in Geld bemessene Unrechtsfolgen und die Verfahrenskosten zur ungeteilten Hand.
-(8) Wer als selbstständiger Kraftfahrer die Aufzeichnungs- oder Aufbewahrungspflicht gemäß § 61 verletzt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis 1 000 Euro, im Wiederholungsfall von 145 Euro bis 1 500 Euro zu bestrafen.
-(9) Wer als selbstständiger Kraftfahrer
+(2) Wer als Reisevermittler, Reiseveranstalter, Fahrscheinverkäufer oder Busbahnhofbetreiber gemäß Artikel 3 lit. g, h, i und o der Verordnung (EU) Nr. 181/2011 gegen Bestimmungen der Verordnung (EU) Nr. 181/2011 verstößt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 726 Euro bis zu 7 267 Euro zu bestrafen.
+(3) Wer als Fahrzeuglenker gegen die Bestimmungen des § 20 Abs. 2 verstößt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 726 Euro zu bestrafen.
+(4) Wer gegen die Bestimmungen der auf Grund des § 46 Abs. 1 Z 1 lit. c ergangenen Verordnungen verstößt und hierdurch die öffentliche Sicherheit gefährdet, begeht hinsichtlich der Tat dann, wenn sie nicht gerichtlich strafbar ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit einer Geldstrafe von 726 Euro bis zu 7 267 Euro zu bestrafen.
+(5) Wer eine Kraftfahrlinie ohne die gemäß § 1 Abs. 3 erforderliche Berechtigung betreibt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit einer Geldstrafe von 2 180 Euro bis zu 7 267 Euro zu bestrafen.
+(6) Strafbar nach Abs. 1 ist der Berechtigungsinhaber auch dann, wenn er in § 20 Abs. 1 genannte Pflichten im Ausland verletzt. Örtlich zuständig ist diesfalls jene Behörde, in deren Sprengel der Lenker im Zuge einer Straßenkontrolle betreten wurde, sonst jene Behörde, in deren Sprengel der Grenzübertritt in das Bundesgebiet erfolgte.
+(7) Als vorläufige Sicherheit gemäß § 37a VStG, BGBl. Nr. 52/1991, kann bei Verdacht einer Übertretung nach Abs. 1 und 4 ein Betrag bis zu 7 267 Euro festgesetzt werden, bei Verdacht einer Übertretung nach Abs. 2 ein Betrag bis zu 726 Euro. Bei Verdacht einer Übertretung des Unternehmers gilt dabei der Lenker als Vertreter des Unternehmens, falls nicht dieser selbst oder ein von ihm bestellter Vertreter bei der Amtshandlung anwesend ist.
+(8) Der Unternehmer haftet für die über die von ihm beschäftigten Lenker und Verkehrsleiter verhängten Geldstrafen, sonstige in Geld bemessene Unrechtsfolgen und die Verfahrenskosten zur ungeteilten Hand.
+(9) Wer als selbstständiger Kraftfahrer die Aufzeichnungs- oder Aufbewahrungspflicht gemäß § 61 verletzt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis 1 000 Euro, im Wiederholungsfall von 145 Euro bis 1 500 Euro zu bestrafen.
+(10) Wer als selbstständiger Kraftfahrer
 - 1. die wöchentliche Höchstarbeitszeit gemäß § 58 überschreitet,
 - 2. die gemäß § 59 vorgeschriebenen Ruhepausen nicht einhält,
 - 3. an Tagen, an denen er Nachtarbeit leistet, die gemäß § 60 Abs. 1 erlaubte Tagesarbeitszeit überschreitet oder
@@ -710,6 +729,8 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis
 (4) Soweit in diesem Bundesgesetz auf das Landverkehrsabkommen zwischen der Europäischen Union und der Schweizerischen Eidgenossenschaft verwiesen wird, ist das Abkommen zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über den Güter- und Personenverkehr auf Schiene und Straße, ABl. Nr. L 114 vom 30.4.2002, S. 91, anzuwenden.
 (5) Soweit in diesem Bundesgesetz auf die Richtlinie 2003/59/EG verwiesen wird, ist die Richtlinie 2003/59/EG des Europäischen Parlaments und des Rates vom 15.07.2003 über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr und zur Änderung der Verordnung (EWG) Nr. 3820/85 des Rates und der Richtlinie 91/439/EWG des Rates sowie zur Aufhebung der Richtlinie 76/914/EWG des Rates, ABl. Nr. L 226 vom 10.09.2003, S. 4, geändert durch die Richtlinie 2004/66/EG vom 26.04.2004, ABl. Nr. L 168 vom 01.05.2004, S. 35, anzuwenden.
 (6) Soweit in diesem Bundesgesetz auf die Richtlinie 2002/15/EG verwiesen wird, ist die Richtlinie 2002/15/EG zur Regelung der Arbeitszeit von Personen, die Fahrtätigkeiten im Bereich des Straßentransports ausüben, ABl. Nr. L 80 vom 23.03.2002, S. 35 anzuwenden.
+(7) Soweit in diesem Bundesgesetz auf die Verordnung (EG) Nr. 1370/2007 verwiesen wird, ist die Verordnung (EG) Nr. 1370/2007 des Europäischen Parlaments und des Rates vom 23. Oktober 2007 über öffentliche Personenverkehrsdienste auf Schiene und Straße und zur Aufhebung der Verordnungen (EWG) Nr. 1191/69 und (EWG) Nr. 1107/70 des Rates ABl. Nr. L 315 vom 03.12.2007, S. 1, anzuwenden.
+(7) Soweit in diesem Bundesgesetz auf die Verordnung (EU) Nr. 181/2011 verwiesen wird, ist dies die Verordnung (EU) Nr. 181/2011 vom 16. Februar 2011 über die Fahrgastrechte im Kraftomnibusverkehr und zur Änderung der Verordnung (EU) Nr. 2006/2004, ABl. Nr. L 55 vom 28.02.2011 S. 1, in der jeweils geltenden Fassung.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40151200","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->

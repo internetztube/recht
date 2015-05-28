@@ -923,8 +923,17 @@ werden.
 (4) Für die Erlassung von Verordnungen gemäß § 53 Abs. 4 ist hinsichtlich der Wasserstraßen, ausgenommen in die Landesvollziehung fallende, derjenigen Teile der Donau, die nicht Wasserstraßen sind, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer der Landeshauptmann, hinsichtlich der übrigen Gewässer die Landesregierung zuständig.
 (5) Die Überwachung der Einhaltung der Bestimmungen dieses Teiles und der auf Grund dieses Teiles erlassenen Verordnungen obliegt den im § 38 Abs. 2 bestimmten Organen.
 
+## § 71a
+<!-- {"label":"§ 71a","id":"NOR40170223","since":"2015-05-28","amended_by":"BGBl. I Nr. 61/2015"} -->
+
+**Außergerichtliche Streitbeilegung betreffend Fahrgastanlagen**
+§ 71a. (1) Unbeschadet der Zuständigkeit der ordentlichen Gerichte ist die Agentur für Passagier- und Fahrgastrechte (Bundesgesetz über die Agentur für Passagier- und Fahrgastrechte, BGBl. I Nr. 61/2015) Durchsetzungsstelle gegenüber Hafen- und Fahrgastanlagenbetreibern/innen als Terminalbetreiber im Sinne der Verordnung (EU) Nr. 1177/2010 über die Fahrgastrechte im See- und Binnenschiffsverkehr und zur Änderung der Verordnung (EG) Nr. 2006/2004, ABl. Nr. L 334 vom 17.12.2010 S. 1, in der jeweils geltenden Fassung.
+(2) Fahrgäste haben Beschwerden gemäß Art. 25 Abs. 3 der Verordnung (EU) Nr. 1177/2010 vor einer Einbringung bei der Agentur für Passagier- und Fahrgastrechte an den Hafen- oder Fahrgastanlagenbetreiber/die Hafen- oder Fahrgastanlagenbetreiberin zu richten und gemäß Art. 24 Abs. 2 der Verordnung (EU) Nr. 1177/2010 die endgültige Beantwortung oder den Ablauf der Frist für die endgültige Beantwortung von zwei Monaten ab Eingang der Beschwerde abzuwarten.
+(3) Hafen- und Fahrgastanlagenbetreiber/innen sind verpflichtet, an einem Verfahren der Agentur für Passagier- und Fahrgastrechte mitzuwirken und ihr alle zur Beurteilung der Sachlage erforderlichen Auskünfte zu erteilen und Unterlagen vorzulegen. Kommen Hafen- und Fahrgastanlagenbetreiber/innen diesen Verpflichtungen nicht nach, hat die Agentur für Passagier- und Fahrgastrechte dem Bundesminister/der Bundesministerin für Verkehr, Innovation und Technologie sowie der Bezirksverwaltungsbehörde darüber zu berichten.
+(4) Bei der Streitbeilegung ist die im Bundesgesetz über die Agentur für Passagier- und Fahrgastrechte festgelegte Verfahrensweise anzuwenden.
+
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40104781","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
+<!-- {"label":"§ 72","id":"NOR40170217","since":"2015-05-28","amended_by":"BGBl. I Nr. 61/2015"} -->
 
 **8. Hauptstück**
 **Schlußbestimmungen**
@@ -955,7 +964,8 @@ werden.
 - 22. öffentliche Schifffahrtsanlagen oder ihre Einrichtungen beschädigt, verunreinigt, unbefugt bedient oder ihren Gebrauch beeinträchtigt (§ 58 Abs. 11);
 - 23. an Wasserstraßen ohne Bewilligung bewilligungspflichtige Anlagen neu errichtet oder benützt, bestehende Anlagen wesentlich ändert oder frühere derartige Anlagen nach Erlöschen oder Widerruf der Bewilligung wiederverwendet oder ohne Bewilligung sonstige Arbeiten durchführt (§ 66 Abs. 1);
 - 24. als Verantwortlicher der Hafenverwaltung nicht genehmigte Hafenentgelte einhebt oder den Tarif nicht gegenüber jedermann in gleicher Weise anwendet (§ 68 Abs. 1 und 4, § 69);
-- 25. als Verantwortlicher der Hafenverwaltung die Tarife nicht vorschriftsmäßig veröffentlicht (§ 68 Abs. 5).
+- 25. als Verantwortlicher der Hafenverwaltung die Tarife nicht vorschriftsmäßig veröffentlicht (§ 68 Abs. 5);
+- 26. als Hafen- oder Fahrgastanlagenbetreiber/in Verpflichtungen gemäß der Verordnung (EU) Nr. 1177/2010 nicht erfüllt oder entgegen den Verpflichtungen gemäß §§ 71a Abs. 3 an einem Verfahren nicht mitwirkt, Auskünfte nicht erteilt oder Unterlagen nicht vorlegt.
 (3) Die Durchführung eines Verwaltungsstrafverfahrens gemäß Abs. 1 steht der Erlassung und Vollstreckung eines Bescheides nicht entgegen, mit dem der Auftrag erteilt wird, einen den Vorschriften dieses Teiles zuwiderlaufenden Zustand zu beseitigen.
 (4) Für die Durchführung eines Verwaltungsstrafverfahrens gelten die Bestimmungen des § 43.
 
@@ -1137,7 +1147,7 @@ Wurden Vorschläge nicht innerhalb einer Frist von vier Wochen erstattet, hat de
 (3) Die in Abs. 2 angeführten Schifffahrtsunternehmen sind zur Beförderung verpflichtet, wenn die Personen, welche die Dienste eines solchen Schifffahrtsunternehmens in Anspruch nehmen wollen, die Beförderungsbedingungen erfüllen und die zugelassene Fahrgastanzahl des Fahrzeuges oder Schwimmkörpers nicht überschritten wird.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40125622","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 85","id":"NOR40170219","since":"2015-05-28","amended_by":"BGBl. I Nr. 61/2015"} -->
 
 **Erlöschen, Widerruf und Fortführung der Konzession**
 § 85. (1) Die Konzession erlischt
@@ -1147,10 +1157,10 @@ Wurden Vorschläge nicht innerhalb einer Frist von vier Wochen erstattet, hat de
 - 4. durch Unterlassung der Aufnahme des Schifffahrtsbetriebes innerhalb der in der Konzession festgesetzten Frist.
 (2) Die Konzession ist mit Bescheid zu widerrufen, wenn
 - 1. eines der im § 78 angeführten Erfordernisse nicht mehr gegeben ist;
-- 2. der Konzessionsinhaber trotz zweier Mahnungen seitens der Behörde, zwischen und nach denen ein Zeitraum von wenigstens vier Wochen zu liegen hat, den Verpflichtungen gemäß §§ 83 oder 84 nicht nachkommt oder die erforderlichen Auskünfte gemäß § 87 nicht erteilt;
+- 2. der Konzessionsinhaber/die Konzessionsinhaberin trotz zweier Mahnungen seitens der Behörde, zwischen und nach denen ein Zeitraum von wenigstens vier Wochen zu liegen hat, den Verpflichtungen gemäß §§ 83 oder 84 nicht nachkommt, die erforderlichen Auskünfte gemäß § 87 nicht erteilt oder entgegen den Verpflichtungen gemäß § 87a Abs. 3 an einem Verfahren nicht mitwirkt, Auskünfte nicht erteilt oder Unterlagen nicht vorlegt;
 - 3. länger als zwei Jahre keine Dienstleistung, zu der die Konzession berechtigt, erbracht wird;
 - 4. ein für die Ausübung der Schifffahrt nach Abs. 4 erforderlicher Betriebsführer nicht vorhanden ist.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 41/2005)
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 41/2005)
 (4) Hinterläßt der Konzessionsinhaber einen Ehegatten oder erbberechtigte Kinder, so kann die Konzession bis zur rechtskräftigen Beendigung des Verlassenschaftsverfahrens von der Verlassenschaft nach dem Konzessionsinhaber, danach vom Ehegatten bzw. bis zur Vollendung des 24. Lebensjahres der Kinder von diesen ausgeübt werden, sofern dies innerhalb eines Jahres nach dem Tod des Konzessionsinhabers angezeigt wird; der Ablauf der Frist gemäß Abs. 2 Z 3 wird dadurch nicht gehemmt. Für die weitere Ausübung der Konzession bedürfen jedoch der Ehegatte bzw. die Kinder, wenn die im § 78 angeführten Erfordernisse nicht gegeben sind, eines Betriebsführers, der diese Voraussetzungen erfüllt.
 
 ## § 86
@@ -1175,8 +1185,18 @@ Wurden Vorschläge nicht innerhalb einer Frist von vier Wochen erstattet, hat de
 **Aufsicht**
 § 87. Die Schifffahrtsunternehmen unterliegen hinsichtlich der Einhaltung der in diesem Bundesgesetz geregelten Angelegenheiten und der sich aus der Konzession ergebenden Verpflichtungen der Aufsicht der nach § 86 zuständigen Behörde; sie haben der Behörde die dafür erforderlichen Auskünfte zu erteilen.
 
+## § 87a
+<!-- {"label":"§ 87a","id":"NOR40170224","since":"2015-05-28","amended_by":"BGBl. I Nr. 61/2015"} -->
+
+**Außergerichtliche Streitbeilegung betreffend Personenbeförderungen**
+§ 87a. (1) Unbeschadet der Zuständigkeit der ordentlichen Gerichte ist die Agentur für Passagier- und Fahrgastrechte (Bundesgesetz über die Agentur für Passagier- und Fahrgastrechte, BGBl. I Nr. 61/2015) Durchsetzungsstelle gegenüber Konzessionsinhabern/Konzessionsinhaberinnen als Beförderer im Sinne der Verordnung (EU) Nr. 1177/2010 über die Fahrgastrechte im See- und Binnenschiffsverkehr und zur Änderung der Verordnung (EG) Nr. 2006/2004, ABl. Nr. L 334 vom 17.12.2010 S. 1, in der jeweils geltenden Fassung.
+(2) Fahrgäste haben Beschwerden gemäß Art. 25 Abs. 3 der Verordnung (EU) Nr. 1177/2010 vor einer Einbringung bei der Agentur für Passagier- und Fahrgastrechte an den Konzessionsinhaber/die Konzessionsinhaberin zu richten und gemäß Art. 24 Abs. 2 der Verordnung (EU) Nr. 1177/2010 die endgültige Beantwortung oder den Ablauf der Frist für die endgültige Beantwortung von zwei Monaten ab Eingang der Beschwerde abzuwarten.
+(3) Konzessionsinhaber/innen sind verpflichtet, an einem Verfahren der Agentur für Passagier- und Fahrgastrechte mitzuwirken und ihr alle zur Beurteilung der Sachlage erforderlichen Auskünfte zu erteilen und Unterlagen vorzulegen. Kommen Konzessionsinhaber/innen diesen Verpflichtungen nicht nach, hat die Agentur für Passagier- und Fahrgastrechte dem Bundesminister/der Bundesministerin für Verkehr, Innovation und Technologie sowie der Bezirksverwaltungsbehörde darüber zu berichten.
+(4) Bei der Streitbeilegung ist die im Bundesgesetz über die Agentur für Passagier- und Fahrgastrechte festgelegte Verfahrensweise anzuwenden.
+(5) Die Bestimmungen gemäß Abs. 1 und 4 gelten sinngemäß auch für Fahrscheinverkäufer/innen, Reisevermittler/innen und Reiseveranstalter/innen gemäß der Verordnung (EU) Nr. 1177/2010.
+
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40155141","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
+<!-- {"label":"§ 88","id":"NOR40170220","since":"2015-05-28","amended_by":"BGBl. I Nr. 61/2015"} -->
 
 **4. Hauptstück**
 **Schlußbestimmungen**
@@ -1189,7 +1209,8 @@ Wurden Vorschläge nicht innerhalb einer Frist von vier Wochen erstattet, hat de
 - 2b. als Schifffahrttreibender der Behörde die Aufnahme eines Schifffahrtsbetriebs zu gewerbsmäßigem Rafting unter Angabe der vorgeschriebenen Merkmale, die Einstellung des Betriebs oder Änderungen, die die vorgeschriebenen Merkmale berühren, nicht anzeigt (§ 76 Abs. 3b);
 - 3. als Konzessionsinhaber Auflagen oder Einschränkungen, unter denen die Konzession erteilt wurde, nicht einhält (§ 83);
 - 4. als Konzessionsinhaber die Bestimmungen hinsichtlich der Beförderungspreise, Beförderungsbedingungen und Fahrpläne im Fahrgastverkehr (§ 84 Abs. 2) oder hinsichtlich der Beförderungspflicht (§ 84 Abs. 3) nicht einhält;
-- 5. als Konzessionsinhaber der Behörde die erforderlichen Auskünfte gemäß § 87 nicht erteilt.
+- 5. als Konzessionsinhaber der Behörde die erforderlichen Auskünfte gemäß § 87 nicht erteilt;
+- 6. als Konzessionsinhaber/in bzw. Beförderer oder Beförderin sowie Fahrscheinverkäufer/in, Reisevermittler/in oder Reiseveranstalter/in Verpflichtungen gemäß der Verordnung (EU) Nr. 1177/2010 nicht erfüllt oder als Konzessionsinhaber/in entgegen den Verpflichtungen gemäß § 87a Abs. 3 an einem Verfahren nicht mitwirkt, Auskünfte nicht erteilt oder Unterlagen nicht vorlegt.
 
 ## § 89
 <!-- {"label":"§ 89","id":"NOR40155142","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
