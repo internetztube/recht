@@ -27,12 +27,12 @@ language_status: "official"
 § 2. Zentrale Verbindungsstelle nach Art. 3 lit. d der Verordnung (EG) über die Zusammenarbeit im Verbraucherschutz ist die Bundesministerin für soziale Sicherheit, Generationen und Konsumentenschutz.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40135077","since":"2012-01-11","amended_by":"BGBl. I Nr. 2/2012"} -->
+<!-- {"label":"§ 3","id":"NOR40170261","since":"2015-05-28","amended_by":"BGBl. I Nr. 61/2015"} -->
 
 **Zuständige Behörden**
 § 3. (1) Zuständige Behörden nach Art. 3 lit. c der Verordnung (EG) über die Zusammenarbeit im Verbraucherschutz sind
 - 1. der Bundeskartellanwalt für die Vorschriften zur Umsetzung der im Anhang unter Z 1 angeführten Richtlinien,
-- 2. der Bundesminister für Verkehr, Innovation und Technologie für die im Anhang unter Z 2 angeführte Verordnung und die zu deren Ausführung ergangenen Vorschriften,
+- 2. die in § 1 des Bundesgesetzes über die Agentur für Passagier- und Fahrgastrechte, BGBl. I Nr. 61/2015, eingerichtete Agentur für Passagier- und Fahrgastrechte für die im Anhang unter Z 2 angeführten Verordnungen und die zu deren Ausführung ergangenen Vorschriften,
 - 3. die Bundeswettbewerbsbehörde für die Vorschriften zur Umsetzung der im Anhang unter Z 3 angeführten Richtlinien,
 - 4. die Kommunikationsbehörde Austria („KommAustria“) für die Vorschriften zur Umsetzung der im Anhang unter Z 4 angeführten Richtlinie und
 - 5. das Bundesamt für Sicherheit im Gesundheitswesen für die Vorschriften zur Umsetzung der im Anhang unter Z 5 angeführten Richtlinie.
@@ -146,7 +146,7 @@ language_status: "official"
 § 15. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40162149","since":"2014-06-13","amended_by":"BGBl. I Nr. 33/2014"} -->
+<!-- {"label":"Anl. 1","id":"NOR40170262","since":"2015-05-28","amended_by":"BGBl. I Nr. 61/2015"} -->
 
 **Anhang**
 Richtlinien und Verordnungen nach § 3:
@@ -156,19 +156,21 @@ Richtlinien und Verordnungen nach § 3:
 - c) Richtlinie 90/314/EWG 1990 über Pauschalreisen, ABl. Nr. L 158 vom 23. Juni 1990, S. 59, soweit diese Richtlinie nicht die in Z 3 lit. c angeführten Bereiche betrifft;
 - d) Richtlinie 93/13/EWG über missbräuchliche Klauseln in Verbraucherverträgen, ABl. Nr. L 95 vom 21. April 1993, S. 29;
 - e) Richtlinie 2008/122/EG über den Schutz der Verbraucher im Hinblick auf bestimmte Aspekte von Teilzeitnutzungsverträgen, Verträgen über langfristige Urlaubsprodukte sowie Wiederverkaufs- und Tauschverträgen, ABl. L 33 vom 3. Februar 2009, S. 10;
-- f) (Anm.: aufgehoben durch BGBl. I Nr. 33/2014)
+(Anm.: lit. f) aufgehoben durch BGBl. I Nr. 33/2014)
 - g) Richtlinie 1999/44/EG zu bestimmten Aspekten des Verbrauchsgüterkaufs und der Garantien für Verbrauchsgüter, ABl. Nr. L 171 vom 7. Juli 1999, S. 12;
 - h) Richtlinie 2000/31/EG über bestimmte rechtliche Aspekte der Dienste der Informationsgesellschaft, insbesondere des elektronischen Geschäftsverkehrs, im Binnenmarkt („Richtlinie über den elektronischen Geschäftsverkehr“), ABl. Nr. L 178 vom 17. Juli 2000, S. 1;
 - i) Richtlinie 2002/65/EG über den Fernabsatz von Finanzdienstleistungen an Verbraucher, ABl. Nr. L 271 vom 9. Oktober 2002, S 16.
 2.
-Verordnung (EG) Nr. 261/2004 über eine gemeinsame Regelung für Ausgleichs- und Unterstützungsleistungen für Fluggäste im Falle der Nichtbeförderung und bei Annullierung oder großer Verspätung von Flügen, ABl. Nr. L 46 vom 17. Februar 2004, S. 1.
+- a) Verordnung (EG) Nr. 261/2004 über eine gemeinsame Regelung für Ausgleichs- und Unterstützungsleistungen für Fluggäste im Falle der Nichtbeförderung und bei Annullierung oder großer Verspätung von Flügen, ABl. Nr. L 46 vom 17. Februar 2004, S. 1.
+- b) Verordnung (EU) Nr. 1177/2010 über die Fahrgastrechte im See- und Binnenschiffsverkehr und zur Änderung der Verordnung (EG) Nr. 2006/2004, ABl. Nr. L 334 vom 17. Dezember 2010, S. 1;
+- c) Verordnung (EU) Nr. 181/2011 über die Fahrgastrechte im Kraftomnibusverkehr und zur Änderung der Verordnung (EG) Nr. 2006/2004, ABl. Nr. L 55 vom 28. Februar 2011, S. 1.
 3.
 - a) Artikel 1, 2 Buchstabe c, 4, 5, 6, 7 und 8 der Richtlinie 2006/114/EG über irreführende und vergleichende Werbung, ABl. L 376 vom 27. Dezember 2006, S. 21;
 - b) Richtlinie 2008/48/EG über Verbraucherkreditverträge und zur Aufhebung der Richtlinie 87/102/EWG, ABl. L 133 vom 22. Mai 2008, S. 66, soweit diese Richtlinie auch gewerberechtliche Bestimmungen über die Vermittlung von Personalkrediten und Finanzierungen betrifft.
 - c) Richtlinie 90/314/EWG über Pauschalreisen, ABl. Nr. L 158 vom 23. Juni 1990, S. 59, soweit diese Richtlinie auch gewerberechtliche Informationspflichten und die Sicherung der Ansprüche von Reisenden betrifft;
-- d) (Anm.: aufgehoben durch BGBl. I Nr. 2/2012)
+(Anm.: lit. d) aufgehoben durch BGBl. I Nr. 2/2012)
 - e) Richtlinie 98/6/EG über den Schutz der Verbraucher bei der Angabe der Preise der ihnen angebotenen Erzeugnisse, ABl. Nr. L 80 vom 18. März 1998, S. 27;
-- f) Richtlinie 2005/29/EG über unlautere Geschäftspraktiken im binnenmarktinternen Geschäftsverkehr zwischen Unternehmern und Verbrauchern und zur Änderung der Richtlinie 84/450/EWG des Rates, der Richtlinie 97/7/EG, 98/27/EG und 2002/65/EG des Europäischen Parlamentes und des Rates sowie der Verordnung Nr. (EG) 2006/2004 des Europäischen Parlamentes und des Rates (Richtlinie über unlautere Geschäftspraktiken), ABl. Nr. L 149 vom 11. Juni 2005, S. 22.
+- f) Richtlinie 2005/29/EG über unlautere Geschäftspraktiken im binnenmarktinternen Geschäftsverkehr zwischen Unternehmen und Verbrauchern und zur Änderung der Richtlinie 84/450/EWG des Rates, der Richtlinie 97/7/EG, 98/27/EG und 2002/65/EG des Europäischen Parlamentes und des Rates sowie der Verordnung Nr. (EG) 2006/2004 des Europäischen Parlamentes und des Rates (Richtlinie über unlautere Geschäftspraktiken), ABl. Nr. L 149 vom 11. Juni 2005, S. 22.
 **4.**
 Art. 9–11 und 19–26 Richtlinie 2010/13/EU zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Bereitstellung audiovisueller Mediendienste (Richtlinie über audiovisuelle Mediendienste), ABl. L 95 vom 15. April 2010, S. 1.
 **5.**
