@@ -1,0 +1,108 @@
+---
+title: "Bundesgesetz über die Agentur für Passagier- und Fahrgastrechte"
+short: "Bundesgesetz über die Agentur für Passagier- und Fahrgastrechte"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 61/2015"
+source_id: "20009167"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Bundesgesetz über die Agentur für Passagier- und Fahrgastrechte
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40170576","since":"2015-05-28"} -->
+
+**Zweck**
+§ 1. Die Agentur für Passagier- und Fahrgastrechte ist einzurichten, um Streit- bzw. Beschwerdefälle aus der Beförderung von Fahrgästen bzw. Fluggästen auf Eisenbahnen, mit Kraftfahrlinien, in der Luftfahrt und in der Schifffahrt bei einer unabhängigen Schlichtungsstelle zu klären und außergerichtlich beizulegen. Sie dient als Durchsetzungsstelle nach den in § 2 Z 1 zitierten unionsrechtlichen Verordnungen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40170577","since":"2015-05-28"} -->
+
+**Begriffsbestimmung**
+§ 2. Im Sinne dieses Bundesgesetzes ist bzw. sind:
+- 1. die Agentur für Passagier- und Fahrgastrechte die Stelle, die unbeschadet der Zuständigkeit der ordentlichen Gerichte jene Beschwerden behandelt, die
+  - a) gemäß § 78a des Eisenbahngesetzes 1957 (EisbG), BGBl. Nr. 60/1957, in Verbindung mit der Verordnung (EG) Nr. 1371/2007 über die Rechte und Pflichten der Fahrgäste im Eisenbahnverkehr, ABl. Nr. L 315 vom 03.12.2007 S. 14 in der jeweils geltenden Fassung, oder
+  - b) gemäß § 32b des Kraftfahrliniengesetzes (KflG), BGBl. I Nr. 203/1999, in Verbindung mit der Verordnung (EU) Nr. 181/2011 über die Fahrgastrechte im Kraftomnibusverkehr und zur Änderung der Verordnung (EG) Nr. 2006/2004, ABl. Nr. L 55 vom 28.02.2011 S. 1 in der jeweils geltenden Fassung, oder
+  - c) gemäß § 139a des Luftfahrtgesetzes (LFG), BGBl. Nr. 253/1957, in Verbindung mit der
+    - aa) Verordnung (EG) Nr. 261/2004 über eine gemeinsame Regelung für Ausgleichs- und Unterstützungsleistungen für Fluggäste im Fall der Nichtbeförderung und bei Annullierung oder großer Verspätung von Flügen und zur Aufhebung der Verordnung (EWG) Nr. 295/91, ABl. Nr. L 46 vom 17.02.2004 S. 1 in der jeweils geltenden Fassung, oder
+    - bb) der Verordnung (EU) Nr. 1107/2006 über die Rechte von behinderten Flugreisenden und Flugreisenden mit eingeschränkter Mobilität, ABl. Nr. L 204 vom 26.07.2006 S. 1 in der jeweils geltenden Fassung, oder
+  - d) gemäß § 71a oder § 87a des Schifffahrtsgesetzes (SchFG), BGBl. I Nr. 62/1997, in Verbindung mit der Verordnung (EU) Nr. 1177/2010 über die Fahrgastrechte im See- und Binnenschiffsverkehr und zur Änderung der Verordnung (EG) Nr. 2006/2004, ABl. Nr. L 334 vom 17.12.2010 S. 1 in der jeweils geltenden Fassung,
+eingebracht werden;
+- 2. betroffene Unternehmer
+  - a) die Eisenbahnunternehmen und die Verkehrsverbundorganisationsgesellschaften bei Beschwerden gemäß § 78a des Eisenbahngesetzes 1957,
+  - b) die Berechtigungsinhaber/innen bei Beschwerden gemäß § 32b des Kraftfahrliniengesetzes,
+  - c) die Zivilflugplatzhalter/innen und die Luftfahrtunternehmen bei Beschwerden gemäß § 139a des Luftfahrtgesetzes,
+  - d) die Hafen- oder Fahrgastanlagenbetreiber/innen bei Beschwerden gemäß § 71a des Schifffahrtsgesetzes und
+  - e) die Konzessionsinhaber/innen bei Beschwerden gemäß § 87a des Schifffahrtsgesetzes;
+- 3. Beteiligte
+  - a) einerseits der Einbringer/die Einbringerin einer Beschwerde (in der Regel die Person, welche eine Beförderung als Fahrgast bzw. Fluggast beansprucht oder in Anspruch genommen hat) und
+  - b) andererseits die betroffenen Unternehmer.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40170578","since":"2015-05-28"} -->
+
+**Einrichtung und Organisation**
+§ 3. (1) Die Agentur für Passagier- und Fahrgastrechte ist von und bei der Schienen-Control GmbH einzurichten. Die Schienen-Control GmbH hat die Erfüllung ihrer Aufgabe als Agentur für Passagier- und Fahrgastrechte organisatorisch und rechnerisch getrennt von der Erfüllung der anderen ihr gesetzlich zugewiesenen Aufgaben wahrzunehmen.
+(2) Zur Erfüllung der Aufgabe als Agentur für Passagier- und Fahrgastrechte sind das notwendige Personal und die notwendigen Mittel bereitzustellen, damit sie unabhängig von den betroffenen Unternehmern erfüllt werden kann.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40170579","since":"2015-05-28"} -->
+
+**Aufwand**
+§ 4. (1) Der für die Erfüllung ihrer Aufgabe als Agentur für Passagier- und Fahrgastrechte bei wirtschaftlicher, zweckmäßiger und sparsamer Gebarung notwendige Aufwand der Schienen-Control GmbH ist anteilig mittels Beiträgen der von Schlichtungsverfahren betroffenen Unternehmer und im Übrigen durch den Bund zu tragen.
+(2) Zu Beginn jeden Geschäftsjahres hat der Bund der Schienen-Control GmbH Vorschüsse für die Erfüllung ihrer Aufgabe als Agentur für Passagier- und Fahrgastrechte zu leisten.
+(3) Die Höhe der Beiträge der von Schlichtungsverfahren betroffenen Unternehmer ist mit Verordnung des Bundesministers/der Bundesministerin für Verkehr, Innovation und Technologie pauschaliert und in gleicher Höhe für jedes einzelne Schlichtungsverfahren im Vorhinein für ein Geschäftsjahr festzusetzen und in der Folge gemäß Abs. 5 erforderlichenfalls anzupassen. Bei der Berechnung der Höhe der festzusetzenden Beiträge ist von der zu erwartenden Gesamtzahl an Schlichtungsverfahren pro Geschäftsjahr auszugehen und eine anteilige Tragung des Aufwandes der Schienen-Control GmbH aus Beiträgen der betroffenen Unternehmer im Ausmaß von 40 Prozent am Gesamtaufwand der Schienen-Control GmbH für die Erfüllung ihrer Aufgabe als Agentur für Passagier- und Fahrgastrechte anzustreben.
+(4) Die Schienen-Control GmbH hat die Beiträge der Unternehmer den von Schlichtungsverfahren betroffenen Unternehmern pro Geschäftsjahr mit Bescheid vorzuschreiben und einzuheben.
+(5) Nach der Abrechnung eines Geschäftsjahres hat die Schienen-Control GmbH die Entwicklung des zur Erfüllung ihrer Aufgabe als Agentur für Passagier- und Fahrgastrechte angefallenen Aufwandes, der vorgeschriebenen Beiträge der Unternehmer und des Anteiles des Bundes zu evaluieren. Diese Evaluierung hat in den ersten drei Geschäftsjahren nach dem Inkrafttreten dieses Gesetzes jährlich und danach alle drei Jahre zu erfolgen. Die Ergebnisse sind dem Bundesminister/der Bundesministerin für Verkehr, Innovation und Technologie zu berichten. Der Bundesminister/die Bundesministerin für Verkehr, Innovation und Technologie hat auf der Grundlage der von der Schienen-Control GmbH vorgelegten Ergebnisse der Evaluierung gemäß dem ersten Satz die Höhe der Beiträge der Unternehmer gemäß Abs. 3 erforderlichenfalls anzupassen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40170580","since":"2015-05-28"} -->
+
+**Einbringung**
+§ 5. Vor der Einbringung einer Beschwerde an die Agentur für Passagier- und Fahrgastrechte ist mit dem Anliegen der betroffene Unternehmer zu befassen. Anliegen, die dabei nicht befriedigend gelöst worden sind, können mit Beschwerde bei der Agentur für Passagier- und Fahrgastrechte eingebracht werden. Im Übrigen ist vor und bei der Einbringung nach Maßgabe von § 78a des Eisenbahngesetzes 1957, § 32b des Kraftfahrliniengesetzes, § 139a des Luftfahrtgesetzes, § 71a oder § 87a des Schifffahrtsgesetzes in Verbindung mit der jeweiligen unionsrechtlichen Verordnung vorzugehen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40170581","since":"2015-05-28"} -->
+
+**Verfahrensweise**
+§ 6. (1) Die Agentur für Passagier- und Fahrgastrechte hat eine Beschwerde mit dem Ziel der Schlichtung zwischen den Beteiligten binnen neunzig Tagen zu behandeln. Wenn sich bei dieser Behandlung ergeben sollte, dass es sich um eine hochkomplexe Streitigkeit handelt, so kann die Agentur für Passagier- und Fahrgastrechte die Behandlung auch in einem längeren Zeitraum vornehmen.
+(2) Die Agentur für Passagier- und Fahrgastrechte kann die Behandlung einer Beschwerde jedoch ablehnen, wenn bei der Einbringung der Beschwerde der Zeitpunkt der Befassung des betroffenen Unternehmers mit dem Anliegen mehr als ein Jahr zurück liegt, oder wenn das Vorbringen in der Beschwerde mutwillig oder derartig erscheint, dass seine Behandlung den effektiven Betrieb der Agentur für Passagier- und Fahrgastrechte ernsthaft beeinträchtigen würde.
+(3) Das Einbringen einer Beschwerde und die entsprechende Fortsetzung eines Schlichtungsverfahrens von der Agentur für Passagier- und Fahrgastrechte hemmen den Anfang und den Fortlauf der Verjährung sowie der sonstigen Fristen zur Geltendmachung der vom Schlichtungsverfahren betroffenen Rechte und Ansprüche.
+(4) Wenn die Agentur für Passagier- und Fahrgastrechte die Behandlung einer Beschwerde ablehnt, hat sie dies dem Einbringer/der Einbringerin umgehend mitzuteilen. Ansonsten hat die Agentur für Passagier- und Fahrgastrechte die Beteiligten in das Schlichtungsverfahren einzubeziehen und sich unter Berücksichtigung der Bestimmungen des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, zu bemühen, mit ihnen eine einvernehmliche Lösung zu finden. Gelingt das nicht, hat die Agentur für Passagier- und Fahrgastrechte den Beteiligten ihre Ansicht zum Beschwerdeanliegen schriftlich mitzuteilen. Sie kann dabei, wenn dies zur Lösung beitragen könnte, auch eine Empfehlung schriftlich abgeben, die unverbindlich und nicht anfechtbar ist.
+(5) Die Agentur für Passagier- und Fahrgastrechte hat Richtlinien zu ihrer Verfahrensweise zu erstellen. Darin sind ausgehend von den jeweiligen unionsrechtlichen und bundesrechtlichen Vorgaben die Möglichkeiten zur Einbringung von Beschwerden auf elektronischem und anderem Wege sowie die Vorgangsweise zur Behandlung von Beschwerden samt der Einbeziehung und Information der Beteiligten im Rahmen der Schlichtung und deren angestrebte Dauer darzulegen. Die jeweiligen Besonderheiten bezüglich der Beförderung auf Eisenbahnen, mit Kraftfahrlinien, in der Luftfahrt oder in der Schifffahrt sind zu berücksichtigen.
+(6) Die Richtlinien zur Verfahrensweise sind auf der Webseite der Schienen-Control GmbH als solche für die Agentur für Passagier- und Fahrgastrechte zu veröffentlichen, samt den allgemeinen Informationen über die Möglichkeiten des Zugangs zur Schlichtung.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40170582","since":"2015-05-28"} -->
+
+**Zusammenarbeit**
+§ 7. Die Agentur für Passagier- und Fahrgastrechte hat bei der Behandlung von grenzüberschreitenden Beschwerdegegenständen mit betroffenen Stellen in den anderen Mitgliedstaaten der Europäischen Union zusammen zu arbeiten. Die Agentur für Passagier- und Fahrgastrechte hat sich bezüglich ihrer Tätigkeit auch an einem Austausch allgemeiner Informationen mit betroffenen Stellen in den anderen Mitgliedstaaten der Europäischen Union zu beteiligen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40170583","since":"2015-05-28"} -->
+
+**Mitteilungs- und Berichtspflichten**
+§ 8. (1) Der Bundesminister/die Bundesministerin für Verkehr, Innovation und Technologie hat bezüglich der Agentur für Passagier- und Fahrgastrechte die Aufgabe als zuständige Behörde einschließlich der Mitteilungspflichten gegenüber der Europäischen Kommission nach der Richtlinie 2013/11/EU über die alternative Beilegung verbraucherrechtlicher Streitigkeiten und zur Änderung der Verordnung (EG) Nr. 2006/2004 und der Richtlinie 2009/22/EG, ABl. Nr. L 165 vom 18.06.2013 S. 63 wahrzunehmen. Die benötigten Informationen sind von der Schienen-Control GmbH zur Verfügung zu stellen.
+(2) Die Schienen-Control GmbH hat jährlich einen zusammenfassenden Bericht über die Erfüllung ihrer Aufgabe als Agentur für Passagier- und Fahrgastrechte für die Bereiche Eisenbahnen, Kraftfahrlinien, Luftfahrt und Schifffahrt zu erstellen und dem Bundesminister/der Bundesministerin für Verkehr, Innovation und Technologie zu übermitteln, der/die diesen Bericht dem Nationalrat vorzulegen hat. Der Bericht ist überdies auf der Webseite der Schienen-Control GmbH als Bericht der Agentur für Passagier- und Fahrgastrechte zu veröffentlichen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40170584","since":"2015-05-28"} -->
+
+**Verweisungen**
+§ 9. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40170585","since":"2015-05-28"} -->
+
+**Vollziehung**
+§ 10. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister/die Bundesministerin für Verkehr, Innovation und Technologie betraut.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40170586","since":"2015-05-28"} -->
+
+**Inkrafttreten, Übergang**
+§ 11. (1) Eine Verordnung gemäß § 4 kann bereits vor der Kundmachung dieses Bundesgesetzes erlassen werden, sie tritt jedoch nicht vor Wirksamkeitsbeginn dieses Bundesgesetzes in Kraft.
+(2) Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes gemäß § 78a des Eisenbahngesetzes 1957 bei der Schienen-Control GmbH oder gemäß § 139a des Luftfahrtgesetzes beim Bundesminister/bei der Bundesministerin für Verkehr, Innovation und Technologie anhängige Beschwerden sind von der Agentur für Passagier- und Fahrgastrechte weiter zu behandeln. Dafür sind keine Beiträge gemäß § 4 einzuheben.
