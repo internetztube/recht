@@ -1939,7 +1939,7 @@ Für die Änderung dieser Arbeitsstätten ist eine Bewilligung gemäß § 92 Abs
 (7) Wurden Verwaltungsübertretungen nach Abs. 1, 2, 3, 5 und 6 nicht im Inland begangen, gelten sie als an jenem Ort begangen, an dem sie festgestellt wurden.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40166430","since":"2014-12-17","amended_by":"BGBl. I Nr. 94/2014"} -->
+<!-- {"label":"§ 131","id":"NOR40170210","since":"2015-05-28","amended_by":"BGBl. I Nr. 60/2015"} -->
 
 **Inkrafttreten**
 § 131. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1995 in Kraft, soweit im 9. Abschnitt nicht anderes bestimmt ist.
@@ -1960,6 +1960,7 @@ Für die Änderung dieser Arbeitsstätten ist eine Bewilligung gemäß § 92 Abs
 - 2. mit 1. Jänner 2013 in Kraft: das Inhaltsverzeichnis, § 2 Abs. 1, 6, 7, 7a und 9, § 3 Abs. 1, die Überschrift zu § 4, § 4 Abs. 1, 5 und 6, § 6 Abs. 3, § 7 Z 4a und Z 7, § 10 Abs. 1 und 6, § 15 Abs. 1, § 20 Abs. 7, § 23 Abs. 5, § 40 Abs. 7, § 41 Abs. 4 Z 1, § 52 Z 5, § 56 Abs. 2, Abs. 5 Z 2 und Abs. 5a, § 56 Abs. 7, § 57 Abs. 6, § 60 Abs. 2 und 4, § 62 Abs. 6 und 7, § 67 Abs. 5 Z 4, § 69 Abs. 7, § 72 Abs. 1 Z 1, § 75 Abs. 1 Z 1 und Abs. 4, § 78a Abs. 6 Z 2 und Abs. 7 Z 2, § 79 Abs. 2, § 80 Abs. 1 Z 1 und Abs. 4, § 82a Abs. 3, § 84 Abs. 1 und 3, die Überschrift zu § 86, § 86 Abs. 1 und 3, § 88 Abs. 3 Z 3, § 91 Abs. 3, die Überschrift zu § 93, § 93 Abs. 1, 2 und 6, § 94 Abs. 1 Z 9, 10 und 11, Abs. 5a, 5b und 6, § 99 Abs. 3 Z 3, § 99 Abs. 3 Z 5, § 105, § 106 Abs. 3, § 107 Abs. 1, § 108 Abs. 2, § 109 Abs. 2, § 110 Abs. 8, § 112 Abs. 3, § 113 Abs. 4, § 114 Abs. 4 Z 1, 4, 6, 7 und 8, § 117 Abs. 4, § 118 Abs. 3 Z 4 und Abs. 4 Z 2, § 119 Abs. 1 und 3, § 122 Abs. 1, § 124 Abs. 3 Z 14 und Abs. 4, § 127 Abs. 3, § 130 Abs. 1 bis 6 und § 132, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2012.
 (13) § 9 Abs. 5, § 53 Abs. 8, § 58 Abs. 5, § 96 Abs. 3 und 4, § 99, § 119 Abs. 1, § 125 Abs. 2 und § 130 Abs. 2 in der Fassung des BGBl. I Nr. 71/2013 treten mit 1. Jänner 2014 in Kraft. § 99 Abs. 2 und 4 treten mit Ablauf des 31. Dezember 2013 außer Kraft.
 (14) § 10 Abs. 10, § 32 Abs. 1 Z 2 und § 88 Abs. 5 in der Fassung BGBl. I Nr. 94/2014 treten mit 1. Jänner 2015 in Kraft. § 25 Abs. 5 und § 107 Abs. 3 treten mit Ablauf des 31. Dezember 2014 außer Kraft.
+(15) Das Inhaltsverzeichnis, § 40 Abs. 1 bis 5 und Abs. 7 und 8, § 41 Abs. 2, in § 41 Abs. 4 der Einleitungssatz und die Z 1, § 42 Abs. 1 und 5, § 43 Abs. 1, § 44 Abs. 2, 3 und 4, § 47 Abs. 1, § 60 Abs. 5, § 108 Abs. 2, § 110 Abs. 6, 8 und 9, § 125 samt Überschrift und § 126 Abs. 1 und 2, jeweils in der Fassung des BGBl. I Nr. 60/2015 treten am 1. Juni 2015 in Kraft. § 40 Abs. 6, § 41 Abs. 3, § 69 Abs. 7, § 105 samt Überschrift, § 106 Abs. 2, § 107 Abs. 2, § 108 Abs. 1, § 109 Abs. 1 und 6, § 110 Abs. 2 und 4, § 112 Abs. 1 zweiter Satz, § 114 Abs. 1 und Abs. 4 Z 7, § 116 Abs. 1 und 2, § 118 Abs. 2 treten mit Ablauf des 31. Mai 2015 außer Kraft. § 40 Abs. 2a, 3a und 4a treten mit Ablauf des 31. Mai 2027 außer Kraft.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR40144462","since":"2013-01-01","amended_by":"BGBl. I Nr. 118/2012"} -->
