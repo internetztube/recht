@@ -459,10 +459,3 @@ ab zehn PKW-Abstellplätzen ist für je 50 angefangene PKW-Abstellplätze (unter
 (1) Diese Verordnung tritt am auf die Kundmachung folgenden Monatsersten, frühestens jedoch mit dem In-Kraft-Treten des Gesetzes LGBl. Nr. 53/2008 (Burgenländische Baugesetz-Novelle 2008) in Kraft.
 (2) Gleichzeitig tritt die Verordnung der Burgenländischen Landesregierung vom 2. Feber 1998, mit der Vorschriften über die Zulässigkeit von Bauvorhaben erlassen werden (Bauverordnung BauVO), LGBl. Nr. 11/1998, zuletzt geändert durch die Verordnung LGBl. Nr. 68/2003, außer Kraft.
 (3) Für die am 1. Juli 2008 anhängigen Verfahren sind die Bestimmungen der Bauverordnung BauVO, LGBl. Nr. 11/1998, zuletzt geändert durch die Verordnung LGBl. Nr. 68/2003, weiterhin anzuwenden.
-
-## Art. 2
-<!-- {"label":"Art. 2","id":"LBG40017122","since":"2015-05-27"} -->
-
-**Artikel II**
-**Notifikationsverfahren gemäß Artikel 12 der Richtlinie 98/34/EG**
-(Anm.: entfallen mit LGBl. Nr. 27/2015)
