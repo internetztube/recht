@@ -138,13 +138,25 @@ language_status: "official"
 - 5. Inhaber von Diplomatenpässen des Souveränen Malteser Ritterordens.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR40160296","since":"2014-01-01","amended_by":"BGBl. II Nr. 497/2013"} -->
+<!-- {"label":"§ 9a","id":"NOR40170803","since":"2015-05-29","amended_by":"BGBl. II Nr. 143/2015"} -->
 
 **Grundsätze bei der Vollziehung des 7., 8. und 11. Hauptstückes des FPG**
 § 9a. (1) Für die Durchsetzung der gemäß dem 7., 8. und 11. Hauptstück eingeräumten Befugnisse und der durch das Bundesamt für Fremdenwesen und Asyl erteilten Auftrage gilt für die Organe des öffentlichen Sicherheitsdienstes § 13 Abs. 3 FPG sinngemäß.
 (2) Als Rückübernahmeabkommen gemäß § 52 Abs. 3 FPG gelten nur solche, die bereits zum 13. Jänner 2009 in Geltung gestanden haben.
 (3) Im Rahmen von Abschiebungen gemäß § 46 FPG, die auf dem Luftweg durchgeführt werden, ist der Entscheidung des Rates 2004/573/EG betreffend die Organisation von Sammelflügen zur Rückführung von Drittstaatsangehörigen, die individuellen Rückführungsmaßnahmen aus dem Hoheitsgebiet von zwei oder mehr Mitgliedstaaten, ABl. Nr. L 261 vom 6.08.2004 S. 28, Rechnung zu tragen.
-(4) Fluchtgefahr liegt vor, wenn bestimmte Tatsachen die Annahme rechtfertigen, dass sich der Fremde dem Verfahren vor dem Bundesamt für Fremdenwesen und Asyl entziehen wird.
+(4) Sicherungsbedarf und Fluchtgefahr im Sinne des § 76 FPG liegen vor, wenn bestimmte Tatsachen die Annahme rechtfertigen, dass sich der Fremde dem Verfahren vor dem Bundesamt für Fremdenwesen und Asyl oder der Abschiebung entziehen wird oder dass der Fremde die Abschiebung wesentlich erschweren wird. Dabei ist insbesondere zu berücksichtigen,
+- 1. ob der Fremde an dem Verfahren zur Erlassung einer aufenthaltsbeendenden Maßnahme mitwirkt oder die Rückkehr oder Abschiebung umgeht oder behindert;
+- 2. ob der Fremde entgegen einem aufrechten Einreiseverbot, einem aufrechten Aufenthaltsverbot oder während einer aufrechten Anordnung zur Außerlandesbringung neuerlich in das Bundesgebiet eingereist ist;
+- 3. ob eine durchsetzbare aufenthaltsbeendende Maßnahme besteht oder der Fremde sich dem Verfahren zur Erlassung einer aufenthaltsbeendenden Maßnahme oder über einen Antrag auf internationalen Schutz bereits entzogen hat;
+- 4. ob der faktische Abschiebeschutz bei einem Folgeantrag (§ 2 Abs. 1 Z 23 Asylgesetz 2005 (AsylG 2005), BGBl. I Nr. 100) aufgehoben wurde oder dieser dem Fremden nicht zukommt;
+- 5. ob gegen den Fremden zum Zeitpunkt der Stellung eines Antrages auf internationalen Schutz eine durchsetzbare aufenthaltsbeendende Maßnahme bestand, insbesondere, wenn er sich zu diesem Zeitpunkt bereits in Schubhaft befand oder aufgrund § 34 Abs. 3 Z 1 bis 3 BFA-Verfahrensgesetz (BFA-VG), BGBl. I Nr. 87/2012, angehalten wurde;
+- 6. ob aufgrund des Ergebnisses der Befragung, der Durchsuchung oder der erkennungsdienstlichen Behandlung anzunehmen ist, dass ein anderer Mitgliedstaat nach der Verordnung (EU) Nr. 604/2013 zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines von einem Drittstaatsangehörigen oder Staatenlosen in einem Mitgliedstaat gestellten Antrags auf internationalen Schutz zuständig ist (Neufassung), ABl. L 180 vom 29.06.2013, S. 31, zuständig ist, insbesondere sofern
+  - a. der Fremde bereits mehrere Anträge auf internationalen Schutz in den Mitgliedstaaten gestellt hat oder der Fremde falsche Angaben hierüber gemacht hat,
+  - b. der Fremde versucht hat, in einen dritten Mitgliedstaat weiterzureisen, oder
+  - c. es aufgrund der Ergebnisse der Befragung, der Durchsuchung, der erkennungsdienstlichen Behandlung oder des bisherigen Verhaltens des Fremden wahrscheinlich ist, dass der Fremde die Weiterreise in einen dritten Mitgliedstaat beabsichtigt;
+- 7. ob der Fremde seiner Verpflichtung aus dem gelinderen Mittel nicht nachkommt;
+- 8. ob Auflagen, Mitwirkungspflichten, Gebietsbeschränkungen oder Meldeverpflichtungen gemäß §§ 56 oder 71 FPG, § 13 Abs. 2 BFA-VG oder 15a AsylG 2005 verletzt wurden, insbesondere bei Vorliegen einer aktuell oder zum Zeitpunkt der Stellung eines Antrags auf internationalen Schutzes durchsetzbaren aufenthaltsbeendenden Maßnahme;
+- 9. der Grad der sozialen Verankerung in Österreich, insbesondere das Bestehen familiärer Beziehungen, das Ausüben einer legalen Erwerbstätigkeit beziehungsweise das Vorhandensein ausreichender Existenzmittel sowie die Existenz eines gesicherten Wohnsitzes.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40160289","since":"2014-01-01","amended_by":"BGBl. II Nr. 497/2013"} -->
@@ -234,7 +246,7 @@ language_status: "official"
 § 20. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40160294","since":"2013-12-24","amended_by":"BGBl. II Nr. 497/2013"} -->
+<!-- {"label":"§ 21","id":"NOR40170804","since":"2015-05-29","amended_by":"BGBl. II Nr. 143/2015"} -->
 
 **Schlussbestimmung**
 § 21. (1) Diese Verordnung tritt mit 1. Jänner 2006 in Kraft.
@@ -249,6 +261,7 @@ außer Kraft.
 (6) Die §§ 4 bis 7 samt Überschriften, 8 und 9, 10 samt Überschrift, 11, 12 und 13 samt Überschriften, 14 bis 21 sowie die Anlage A in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 204/2011, treten mit 1. Juli 2011 in Kraft.
 (7) § 8 Abs. 1a in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 68/2013, tritt mit Ablauf des 31. Dezember 2013 außer Kraft.
 (8) Die §§ 3, 6 Abs. 2 und 3, 7a samt Überschrift, 8, 9 Abs. 1, 9a samt Überschrift, 10 Abs. 2, 12 Abs. 1, 14, 16 und 19 Abs. 1 in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 497/2013, tritt mit 1. Jänner 2014 in Kraft.
+(9) § 9a Abs. 4 in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 143/2015, tritt mit Ablauf des Tages der Kundmachung in Kraft. § 9a Abs. 4 tritt mit Ablauf des 19. Juli 2015 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40129669","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
