@@ -1060,20 +1060,21 @@ Im Fall der Z 3 ist die Verhandlung erledigt.
 (7) Nach Beendigung der Debatte sind die Anträge abzustimmen. Der Präsident kann die Abstimmungen an den Beginn der nächsten Sitzung verlegen.
 
 ## § 74b
-<!-- {"label":"§ 74b","id":"NOR40115895","since":"2010-02-12","amended_by":"BGBl. I Nr. 12/2010"} -->
+<!-- {"label":"§ 74b","id":"NOR40170793","since":"2015-05-30","amended_by":"BGBl. I Nr. 62/2015"} -->
 
 **Xb. Besondere Bestimmungen zur Erörterung von EU-Themen**
 § 74b. (1) Der Erörterung von EU-Themen sind
-  - a) Aktuelle Europastunden sowie
-  - b) EU-Erklärungen von Mitgliedern der Bundesregierung mit anschließender Debatte
+- a) Aktuelle Europastunden sowie
+- b) EU-Erklärungen von Mitgliedern der Bundesregierung mit anschließender Debatte
 gewidmet. § 31d Abs. 5 bleibt unberührt.
 (2) Für Aktuelle Europastunden gilt § 97a sinngemäß mit der Maßgabe, dass
-  - a) die Aktuelle Europastunde viermal im Jahr stattfindet und bei der Erstellung des Arbeitsplanes gemäß § 13 Abs. 5 berücksichtigt werden soll,
-  - b) in Sitzungen, die mit einer Aktuellen Stunde beginnen, die Aktuelle Europastunde im Anschluss daran stattfindet und
-  - c) die Aktuelle Europastunde einer Aussprache über Themen von allgemeinem aktuellem Interesse aus dem Bereich der Zuständigkeit der Europäischen Union dient.
+- a) die Aktuelle Europastunde viermal im Jahr stattfindet und bei der Erstellung des Arbeitsplanes gemäß § 13 Abs. 5 berücksichtigt werden soll,
+- b) in Sitzungen, die mit einer Aktuellen Stunde beginnen, die Aktuelle Europastunde im Anschluss daran stattfindet und
+- c) die Aktuelle Europastunde einer Aussprache über Themen von allgemeinem aktuellem Interesse aus dem Bereich der Zuständigkeit der Europäischen Union dient.
 (3) EU-Erklärungen von Mitgliedern der Bundesregierung finden zweimal pro Jahr in zeitlicher Nähe zu einer Tagung des Europäischen Rates statt. Sie dienen der Information des Nationalrates über Themen des Europäischen Rates, deren Auswirkungen auf Österreich und die Positionen der Österreichischen Bundesregierung dazu.
 (4) EU-Erklärungen sollen insgesamt nicht länger als 25 Minuten dauern. Jedem Redner kommt in der darauf folgenden Debatte eine Redezeit von zehn Minuten und jedem Klub eine Gesamtredezeit von insgesamt 25 Minuten zu.
 (5) In der Debatte über eine EU-Erklärung dürfen nur Entschließungsanträge gestellt werden.
+(6) Bei der Erörterung von EU-Themen gemäß Abs. 1 kann jeder Klub ein in Österreich gewähltes Mitglied des Europäischen Parlaments namhaft machen, das an den Verhandlungen mit beratender Stimme teilnimmt, sofern er dies spätestens 48 Stunden vor der Debatte – Samstage, Sonntage und gesetzliche Feiertage nicht eingerechnet – schriftlich ankündigt. Das jeweilige Mitglied des Europäischen Parlaments hat dem selben parlamentarischen Klub im Sinne des Klubfinanzierungsgesetzes 1985 BGBl. Nr. 156/1985, anzugehören wie die Abgeordneten des verlangenden Klubs. Jedes Mitglied des Europäischen Parlaments darf sich einmal mit einer Redezeit von maximal fünf Minuten zum Wort melden. Diese wird nicht auf die Gesamtredezeit des verlangenden Klubs angerechnet. Die Rednerreihenfolge wird unter Beachtung der Grundsätze des § 60 Abs. 4 vom Präsidenten nach Rücksprache mit den Mitgliedern der Präsidialkonferenz festgelegt.
 
 ## § 74c
 <!-- {"label":"§ 74c","id":"NOR40141054","since":"2012-09-27","amended_by":"BGBl. I Nr. 66/2012"} -->
@@ -1358,14 +1359,6 @@ Der Nationalrat ist befugt, die Geschäftsführung der Bundesregierung zu überp
 (4) Über die Verhandlungen in einer parlamentarischen Enquete werden — sofern die dem Teilnehmerkreis der Enquete angehörenden Abgeordneten für Teile derselben nicht anderes beschließen — Stenographische Protokolle verfaßt und gedruckt herausgegeben. Weitere die Enquete betreffende Veröffentlichungen obliegen dem Präsidenten.
 (5) Die dem Teilnehmerkreis der Enquete angehörenden Abgeordneten können beschließen, das Stenographische Protokoll als Verhandlungsgegenstand dem Nationalrat vorzulegen.
 
-## § 98b
-<!-- {"label":"§ 98b","id":"NOR40133194","since":"2012-01-01"} -->
-
-§ 98b. (1) Der Hauptausschuss kann auf Antrag eines seiner Mitglieder die Abhaltung einer Enquete des Nationalrates über Angelegenheiten der Europäischen Union beschließen. Eine solche Enquete soll insbesondere der Aussprache mit Vertretern von Organen der EU dienen.
-(2) Alle Mitglieder des Nationalrates sind berechtigt, an einer solchen Enquete teilzunehmen. Der Hauptausschuss kann beschließen, die Bundesräte und die österreichischen Abgeordneten zum Europäischen Parlament zu den Verhandlungen beizuziehen. Die Enquete ist öffentlich, sofern der Hauptausschuss nichts anderes beschlossen hat.
-(3) § 98 Abs. 1 bis 3 und § 98a Abs. 1, 3 und 4 gelten sinngemäß.
-(4) Der Hauptausschuss kann dem Präsidenten des Nationalrates die Festlegung des näheren Ablaufs der Enquete übertragen. Einer solchen Festlegung hat eine Beratung in der Präsidialkonferenz voranzugehen.
-
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12014664","since":"1993-09-15","amended_by":"BGBl. Nr. 569/1993"} -->
 
@@ -1482,7 +1475,7 @@ Dieses Bundesgesetz kann nur auf Grund von Selbständigen Anträgen von Abgeordn
 § 108a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40166742","since":"2014-12-30","amended_by":"BGBl. I Nr. 99/2014"} -->
+<!-- {"label":"§ 109","id":"NOR40170796","since":"2015-05-30","amended_by":"BGBl. I Nr. 62/2015"} -->
 
 **§ 109**
 (1) Dieses Bundesgesetz tritt — mit Ausnahme des § 86 — mit 1. Oktober 1975 in Kraft; § 86 tritt mit 1. Juli 1976 in Kraft.
@@ -1492,6 +1485,7 @@ Dieses Bundesgesetz kann nur auf Grund von Selbständigen Anträgen von Abgeordn
 (5) § 8 Abs. 3, § 21 Abs. 1, § 23 Abs. 1 und 3, § 25, § 26a, § 26b, § 28b Abs. 1 und 2, § 29 Abs. 2, § 31a, § 31b, § 31c, § 31d, § 31e, § 33 Abs. 3, § 34 Abs. 6, § 75 Abs. 3, § 76 Abs. 1, § 82 Abs. 2 Z 1a, § 98b, § 107 und die Anlage 2 zum Geschäftsordnungsgesetz 1975: „Bestimmungen für den Umgang mit und die Verteilung von Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union (Verteilungsordnung-EU – VO-EU)“, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 114/2011 treten mit 1. Jänner 2012 in Kraft.
 (6) § 20c, § 21 Abs. 1 und 2, § 23 Abs. 3, § 32a Abs. 3, § 32f Abs. 1 Z 2 und Abs. 2, §§ 32g bis 32j, die Bezeichnung des Abschnittes Xc, §§ 74c und 74d, § 74e Abs. 1, § 74f Abs. 1 bis 3 und Abs. 5, § 74g, § 107 (Anm.: von Novelle nicht betroffen), § 24 Abs. 1 der Anlage 1 zum GOG (Verfahrensordnung für parlamentarische Untersuchungsausschüsse) (Anm.: von Novelle nicht betroffen), die Bezeichnung sowie die Überschrift der Anlage 3 zum Geschäftsordnungsgesetz 1975: „Bestimmungen für die Unterrichtung und den Umgang mit Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen im Rahmen des Europäischen Stabilitätsmechanismus (ESM-Informationsordnung)“, § 1 Z 1 bis 10, Z 11 hinsichtlich von Dokumenten zu Leitlinien gemäß Art. 14 Abs. 4, Art. 15 Abs. 4, Art. 16 Abs. 4 und Art. 17 Abs. 4 ESM-Vertrag, Z 12 bis 14 und Z 16 bis 22, §§ 2 bis 4, § 5 Abs. 1, §§ 6 bis 9 der Anlage 3 zum GOG (ESM-Informationsordnung), jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2012, treten gleichzeitig mit dem Vertrag zur Einrichtung des Europäischen Stabilitätsmechanismus in Kraft. § 32f Abs. 1 Z 1 und Abs. 3, § 32k, § 74e Abs. 2, § 74f Abs. 4, § 1 Z 11 hinsichtlich von Dokumenten zu Leitlinien gemäß Art. 18 Abs. 5 ESM-Vertrag, § 1 Z 15 und § 5 Abs. 2 der Anlage 3 zum GOG (ESM-Informationsordnung), jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2012, treten in Kraft, sobald der Präsident des Nationalrates nach Beratung in der Präsidialkonferenz dem Bundeskanzler mitteilt, dass die erforderlichen bundesgesetzlichen Bestimmungen betreffend den Umgang mit sekundärmarktrelevanten Informationen in Kraft sind. Der Bundeskanzler gibt den Tag des Inkrafttretens im Bundesgesetzblatt II bekannt.
 (7) § 2 Abs. 1 Z 4 und Abs. 4, § 8 Abs. 3 und 4, § 10 Abs. 1, § 13 Abs. 8, § 21 Abs. 1, 2 und 5, § 23a, § 26 Abs. 2, § 26a Abs. 2, § 28b Abs. 2, § 31b Abs. 2 bis 6, § 31c Abs. 6, 7, 12 und 13, § 31f Abs. 2 und 4, § 32a Abs. 1, 2 und 4, § 32d Abs. 4, 32f Abs. 2, 32j Abs. 4, § 33, § 35 Abs. 7, §§ 37 und 37a, § 42 Abs. 1 und 2 (Anm.: richtig: § 42 Abs. 1 und 1a), § 43 Abs. 1, § 51 Abs. 4, § 57a Abs. 1 lit. c, § 67 Abs. 3, § 74g Abs. 2, § 76 Abs. 3, § 79 Abs. 3, § 82 Abs. 2 Z 2a, § 91 Abs. 1 und 4, § 97 Abs. 2, § 98 Abs. 5, § 102 Abs. 1, § 106, § 107, § 108a, die Anlage 1 zum Geschäftsordnungsgesetz 1975: „Verfahrensordnung für parlamentarische Untersuchungsausschüsse (VO-UA)“ und die Bezeichnung der Anlage 2 zum Geschäftsordnungsgesetz 1975 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2014, treten mit 1. Jänner 2015 in Kraft. Gleichzeitig treten § 75 Abs. 4 sowie die Anlage 2 zum Geschäftsordnungsgesetz 1975: „Bestimmungen für den Umgang mit und die Verteilung von Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union (Verteilungsordnung-EU – VO-EU)“, BGBl. I Nr. 114/2011, außer Kraft.
+(8) § 11 Abs. 4, die Überschrift und Bezeichnung des Abschnitts IV., § 19a, § 21 Abs. 1, § 31d Abs. 5a, § 37 Abs. 2a, § 41 Abs. 6a, § 74b Abs. 3 und § 76 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2015 treten mit 1. August 2015 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40166743","since":"2015-01-01","amended_by":"BGBl. I Nr. 99/2014"} -->
