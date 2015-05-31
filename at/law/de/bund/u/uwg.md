@@ -303,13 +303,6 @@ kann auf Unterlassung in Anspruch genommen werden.
 § 29. (1) Es ist untersagt, im geschäftlichen Verkehr durch Zusenden von Einladungen, Berechtigungsscheinen u. dgl. oder überhaupt durch schriftliche Mitteilungen, die für einen größeren Kreis von Personen bestimmt sind, zum Abschluß der in den §§ 27 und 28 verbotenen Verträge aufzufordern.
 (2) Wer diesem Verbot oder den in den §§ 27, 28 und 28a ausgesprochenen Verboten zuwiderhandelt, begeht sofern die Tat nicht den Tatbestand einer gerichtlich strafbaren Handlung erfüllt eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 2 900 € zu bestrafen.
 
-## § 30
-<!-- {"label":"§ 30","id":"NOR40023667","since":"2002-01-01"} -->
-
-**2. Verbot des Hinweises auf eine Konkursmasse beim Verkauf von Waren**
-§ 30. (1) Wird in öffentlichen Bekanntmachungen oder in Mitteilungen, die für einen größeren Kreis von Personen bestimmt sind, der Verkauf von Waren angekündigt, die aus einer Konkursmasse stammen, aber nicht mehr zum Bestand der Konkursmasse gehören, so ist dabei jede Bezugnahme auf die Herkunft der Ware aus einer Konkursmasse verboten.
-(2) Wer diesem Verbot zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 2 900 € zu bestrafen.
-
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40091903","since":"2007-12-12","amended_by":"BGBl. I Nr. 79/2007"} -->
 
