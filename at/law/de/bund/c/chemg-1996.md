@@ -907,13 +907,14 @@ begeht, wenn die Tat nicht mit gerichtlicher Strafe bedroht ist, eine Verwaltung
 § 75b. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann in Angelegenheiten dieses Bundesgesetzes und der darauf beruhenden Verordnungen anstelle eines anderen beschwerdeführenden staatlichen Organs oder einer anderen belangten Behörde jederzeit in das Verfahren eintreten.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40136331","since":"2012-03-01","amended_by":"BGBl. I Nr. 7/2012"} -->
+<!-- {"label":"§ 76","id":"NOR40173849","since":"2015-06-01","amended_by":"BGBl. I Nr. 109/2015"} -->
 
 **VII. Abschnitt**
 **Übergangs- und Schlußbestimmungen**
 § 76. (Anm.: Abs. 1 und 2 aufgehoben durch BGBl. I Nr. 7/2012)
 (3) Sofern in anderen Bundes- oder in Landesgesetzen Anforderungen an Stoffe, Gemische oder Erzeugnisse, die diesem Bundesgesetz unterliegen, gestellt werden, sind diese Vorschriften neben den Vorschriften dieses Bundesgesetzes zusätzlich anzuwenden. Gleiches gilt für Sorgfaltspflichten, Beschränkungen oder Verbote, die in anderen Bundes- oder in Landesgesetzen im Hinblick auf Stoffe, Gemische oder Erzeugnisse, die diesem Bundesgesetz unterliegen, oder im Hinblick auf deren Verwendung verfügt werden.
 (4) Die in diesem Bundesgesetz enthaltenen Verweise auf andere Bundesgesetze gelten als Verweis auf die jeweils geltende Fassung, sofern in den einzelnen Verweisen nicht auf eine bestimmte Fassung verwiesen wird.
+(5) Bis zum Inkrafttreten des Bundesgesetzes BGBl I Nr. 109/2015 können Betriebe und andere selbständige berufsmäßige Verwender für Stoffe und Gemische, die mit „Akute Toxizität“ der Kategorie 3 eingestuft sind, eine Meldung gemäß § 41 Abs. 5 in der Fassung BGBl. I Nr. 14/2015 unter den dort festgelegten Bedingungen machen.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR40167895","since":"2015-01-14","amended_by":"BGBl. I Nr. 14/2015"} -->
