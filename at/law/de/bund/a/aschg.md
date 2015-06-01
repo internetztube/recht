@@ -541,102 +541,137 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 (3) Für Arbeitsmittel, auf die die Gewerbeordnung 1994, BGBl. Nr. 194/1994, nicht anzuwenden ist, kann der Bundesminister für Arbeit, Soziales und Konsumentenschutz durch Verordnung die grundlegenden Sicherheitsanforderungen hinsichtlich Konstruktion, Bau und weiterer Schutzmaßnahmen einschließlich der Erstellung von Beschreibungen und Bedienungsanleitungen festlegen. In diesen Verordnungen können auch besondere Regelungen über die Prüfung, Übereinstimmungserklärung und über eine Zulassung durch Bescheid des Bundesministers für Arbeit, Soziales und Konsumentenschutz getroffen werden.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40144424","since":"2013-01-01","amended_by":"BGBl. I Nr. 118/2012"} -->
+<!-- {"label":"§ 40","id":"NOR40170191","since":"2015-06-01","amended_by":"BGBl. I Nr. 60/2015"} -->
 
 **4. Abschnitt**
 **Arbeitsstoffe**
 **Gefährliche Arbeitsstoffe**
-§ 40. (1) Gefährliche Arbeitsstoffe sind explosionsgefährliche, brandgefährliche und gesundheitsgefährdende Arbeitsstoffe sowie biologische Arbeitsstoffe, sofern nicht die Ermittlung und Beurteilung gemäß § 41 ergeben hat, daß es sich um einen biologischen Arbeitsstoff der Gruppe 1 ohne erkennbares Gesundheitsrisiko für die Arbeitnehmer handelt.
-(2) Brandgefährliche Arbeitsstoffe sind Arbeitsstoffe, die brandfördernde, hochentzündliche, leicht entzündliche oder entzündliche Eigenschaften aufweisen.
-(3) Gesundheitsgefährdende Arbeitsstoffe sind Arbeitsstoffe, die
-- 1. sehr giftige, giftige, gesundheitsschädliche (mindergiftige), ätzende, reizende, krebserzeugende, erbgutverändernde fortpflanzungsgefährdende oder sensibilisierende oder
-- 2. fibrogene, radioaktive oder biologisch inerte Eigenschaften aufweisen.
-(4) Biologische Arbeitsstoffe sind Mikroorganismen, einschließlich genetisch veränderter Mikroorganismen, Zellkulturen und Humanendoparasiten, die Infektionen, Allergien oder toxische Wirkungen hervorrufen könnten. Entsprechend dem von ihnen ausgehenden Infektionsrisiko gilt folgende Unterteilung in vier Risikogruppen:
+§ 40. (1) Gefährliche Arbeitsstoffe sind explosionsgefährliche, brandgefährliche und gesundheitsgefährdende Arbeitsstoffe sowie biologische Arbeitsstoffe, sofern nicht die Ermittlung und Beurteilung gemäß § 41 ergeben hat, daß es sich um einen biologischen Arbeitsstoff der Gruppe 1 ohne erkennbares Gesundheitsrisiko für die Arbeitnehmer handelt. Soweit im Folgenden Gefahrenklassen oder -kategorien genannt sind, sind diese im Sinne der Kriterien nach Anhang I Teil 2 und 3 der Verordnung (EG) Nr. 1272/2008 (CLP-Verordnung) zu verstehen, auch wenn der Arbeitsstoff nicht aufgrund dieser Verordnung eingestuft ist.
+(2) Explosionsgefährliche Arbeitsstoffe sind Arbeitsstoffe, die zugeordnet werden können:
+- 1. explosiven Stoffen/Gemischen und Erzeugnissen mit Explosivstoff (Gefahrenklasse 2.1),
+- 2. selbstzersetzlichen Stoffen oder Gemischen (Gefahrenklasse 2.8), Typ A und B,
+- 3. organischen Peroxiden (Gefahrenklasse 2.15), Typ A und B.
+(2a) Explosionsgefährliche Arbeitsstoffe sind weiters Arbeitsstoffe, die explosionsgefährliche Eigenschaften im Sinne des § 3 des Chemikaliengesetzes 1996, BGBl. I Nr. 53/1997 in der Fassung BGBl. I Nr. 14/2015, aufweisen.
+(3) Brandgefährliche Arbeitsstoffe sind
+- 1. oxidierende (entzündende) Arbeitsstoffe, die zugeordnet werden können:
+  - a. oxidierenden Gasen (Gefahrenklasse 2.4),
+  - b. oxidierenden Flüssigkeiten (Gefahrenklasse 2.13),
+  - c. oxidierenden Feststoffen (Gefahrenklasse 2.14);
+- 2. extrem entzündbare, leicht entzündbare und entzündbare Arbeitsstoffe, die zugeordnet werden können:
+  - a. entzündbaren Gasen (Gefahrenklasse 2.2),
+  - b. entzündbaren Aerosolen (Gefahrenklasse 2.3),
+  - c. entzündbaren Flüssigkeiten (Gefahrenklasse 2.6),
+  - d. entzündbaren Feststoffen (Gefahrenklasse 2.7),
+  - e. selbstzersetzlichen Stoffen oder Gemischen (Gefahrenklasse 2.8) außer Typ A und B,
+  - f. pyrophoren Flüssigkeiten (Gefahrenklasse 2.9),
+  - g. pyrophoren Feststoffen (Gefahrenklasse 2.10),
+  - h. selbsterhitzungsfähigen Stoffen oder Gemischen (Gefahrenklasse 2.11),
+  - i. Stoffen oder Gemischen, die in Berührung mit Wasser entzündbare Gase entwickeln (Gefahrenklasse 2.12),
+  - j. organischen Peroxiden (Gefahrenklasse 2.15) außer Typ A und B.
+(3a) Brandgefährliche Arbeitsstoffe sind weiters Arbeitsstoffe, die brandfördernde, hochentzündliche, leicht entzündliche oder entzündliche Eigenschaften im Sinne des § 3 des Chemikaliengesetzes 1996, BGBl. I Nr. 53/1997 in der Fassung BGBl. I Nr. 14/2015, aufweisen.
+(4) Gesundheitsgefährdende Arbeitsstoffe sind Arbeitsstoffe, die einer der folgenden Gefahrenklassen zugeordnet werden können:
+- 1. Akute Toxizität (Gefahrenklasse 3.1),
+- 2. Ätz-/Reizwirkung auf die Haut (Gefahrenklasse 3.2),
+- 3. Schwere Augenschädigung/Augenreizung (Gefahrenklasse 3.3),
+- 4. Sensibilisierung der Atemwege oder der Haut (Gefahrenklasse 3.4),
+- 5. Keimzellmutagenität (Gefahrenklasse 3.5),
+- 6. Karzinogenität (Gefahrenklasse 3.6),
+- 7. Reproduktionstoxizität (Gefahrenklasse 3.7),
+- 8. Spezifische Zielorgan-Toxizität, einmalige Exposition (Gefahrenklasse 3.8),
+- 9. Spezifische Zielorgan-Toxizität, wiederholte Exposition (Gefahrenklasse 3.9),
+- 10. Aspirationsgefahr (Gefahrenklasse 3.10).
+(4a) Gesundheitsgefährdende Arbeitsstoffe sind weiters Arbeitsstoffe, die sehr giftige, giftige, gesundheitsschädliche (mindergiftige), ätzende, reizende, krebserzeugende, erbgutverändernde, fortpflanzungsgefährdende oder sensibilisierende Eigenschaften im Sinne des § 3 des Chemikaliengesetzes 1996, BGBl. I Nr. 53/1997 in der Fassung BGBl. I Nr. 14/2015, aufweisen.
+(4b) Gesundheitsgefährdende Arbeitsstoffe sind weiters Arbeitsstoffe, die eine der folgenden Eigenschaften aufweisen:
+- 1. „fibrogen“, wenn sie als Schwebstoffe durch Einatmen mit Bindegewebsbildung einhergehende Erkrankungen der Lunge verursachen können;
+- 2. „radioaktiv“, wenn sie zufolge spontaner Kernprozesse ionisierende Strahlen aussenden;
+- 3. „biologisch inert“, wenn sie als Stäube weder giftig noch fibrogen wirken und keine spezifischen Krankheitserscheinungen hervorrufen, jedoch eine Beeinträchtigung von Funktionen der Atmungsorgane verursachen können.
+(5) Biologische Arbeitsstoffe sind Mikroorganismen, einschließlich genetisch veränderter Mikroorganismen, Zellkulturen und Humanendoparasiten, die Infektionen, Allergien oder toxische Wirkungen hervorrufen könnten. Entsprechend dem von ihnen ausgehenden Infektionsrisiko gilt folgende Unterteilung in vier Risikogruppen:
 - 1. Biologische Arbeitsstoffe der Gruppe 1 sind Stoffe, bei denen es unwahrscheinlich ist, daß sie beim Menschen eine Krankheit verursachen.
 - 2. Biologische Arbeitsstoffe der Gruppe 2 sind Stoffe, die eine Krankheit beim Menschen hervorrufen können und eine Gefahr für Arbeitnehmer darstellen könnten. Eine Verbreitung des Stoffes in der Bevölkerung ist unwahrscheinlich, eine wirksame Vorbeugung oder Behandlung ist normalerweise möglich.
 - 3. Biologische Arbeitsstoffe der Gruppe 3 sind Stoffe, die eine schwere Krankheit beim Menschen hervorrufen und eine ernste Gefahr für die Arbeitnehmer darstellen können. Die Gefahr einer Verbreitung in der Bevölkerung kann bestehen, doch ist normalerweise eine wirksame Vorbeugung oder Behandlung möglich.
 - 4. Biologische Arbeitsstoffe der Gruppe 4 sind Stoffe, die eine schwere Krankheit beim Menschen hervorrufen und eine ernste Gefahr für Arbeitnehmer darstellen. Die Gefahr einer Verbreitung in der Bevölkerung ist unter Umständen groß, normalerweise ist eine wirksame Vorbeugung oder Behandlung nicht möglich.
-(5) Für die in Abs. 2 und Abs. 3 Z 1 genannten Eigenschaften sowie für die Eigenschaft „explosionsgefährlich“ gelten die entsprechenden Begriffsbestimmungen des Chemikaliengesetzes 1996, BGBl. I Nr. 53/1997.
-(6) Für die in Abs. 3 Z 2 genannten Eigenschaften gelten folgende Begriffsbestimmungen: Arbeitsstoffe gelten als
-- 1. (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
-- 2. (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
-- 3. „fibrogen“, wenn sie als Schwebstoffe durch Einatmen mit Bindegewebsbildung einhergehende Erkrankungen der Lunge verursachen können;
-- 4. „radioaktiv“, wenn sie zufolge spontaner Kernprozesse ionisierende Strahlen aussenden;
-- 5. (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
-- 6. „biologisch inert“, wenn sie als Stäube weder giftig noch fibrogen wirken und keine spezifischen Krankheitserscheinungen hervorrufen, jedoch eine Beeinträchtigung von Funktionen der Atmungsorgane verursachen können.
-(7) Soweit Arbeitsstoffe nach der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006 (CLP-Verordnung), ABl. Nr. L 353 vom 31.12.2008 S. 1, in Gefahrenklassen eingestuft sind, gelten für sie die Bestimmungen dieses Bundesgesetzes und der dazu erlassenen Verordnungen sowie die nach dem 9. Abschnitt dieses Bundesgesetzes weitergeltenden Rechtsvorschriften mit folgenden Maßgaben:
-- 1. Bestimmungen für Arbeitsstoffe mit explosionsgefährlichen Eigenschaften gelten auch für Arbeitsstoffe
-  - a. der 1. Gefahrenklasse (explosive Stoffe/Gemische und Erzeugnisse mit Explosivstoff) ausgenommen die Unterklassen 1.5 und 1.6,
-  - b. der 8. Gefahrenklasse Typ A und B (selbstzersetzliche Stoffe und Gemische),
-  - c. der 15. Gefahrenklasse Typ A und B (organische Peroxide);
-- 2. Bestimmungen für Arbeitsstoffe mit brandfördernden Eigenschaften gelten auch für Arbeitsstoffe der 4., 13. und 14. Gefahrenklasse (oxidierende Gase, Flüssigkeiten und Feststoffe);
-- 3. Bestimmungen für Arbeitsstoffe mit entzündlichen Eigenschaften gelten auch für Arbeitsstoffe
-  - a. der 6. Gefahrenklasse (entzündbare Flüssigkeiten) Gefahrenkategorie 3,
-  - b. der 7. Gefahrenklasse (entzündbare Feststoffe),
-  - c. der 15. Gefahrenklasse (organische Peroxide) Typ C bis F;
-- 4. Bestimmungen für Arbeitsstoffe mit leicht entzündlichen Eigenschaften gelten auch für Arbeitsstoffe
-  - a. der 6. Gefahrenklasse (entzündbare Flüssigkeiten) Gefahrenkategorie 2,
-  - b. der 8. Gefahrenklasse Typen C, D, E und F,
-  - c. der 9. und 10. Gefahrenklasse (pyrophore Flüssigkeiten und pyrophore Feststoffe),
-  - d. der 11. Gefahrenklasse (selbsterhitzungsfähige Stoffe oder Gemische),
-  - e. der 12. Gefahrenklasse (Stoffe oder Gemische, die in Berührung mit Wasser entzündbare Gase entwickeln) Gefahrenkategorie 2 und 3,
-  - f. der 15. Gefahrenklasse Typen C, D, E und F;
-- 5. Bestimmungen für Arbeitsstoffe mit hochentzündlichen Eigenschaften gelten auch für Arbeitsstoffe
-  - a. der 2. Gefahrenklasse (entzündbare Gase),
-  - b. der 3. Gefahrenklasse (entzündbare Aerosole),
-  - c. der 6. Gefahrenklasse (entzündbare Flüssigkeiten) Gefahrenkategorie 1,
-  - d. der 12. Gefahrenklasse (Stoffe oder Gemische, die in Berührung mit Wasser entzündbare Gase entwickeln) Gefahrenkategorie 1;
-- 6. Bestimmungen für Arbeitsstoffe mit giftigen Eigenschaften gelten auch für Arbeitsstoffe
-  - a. der 17. Gefahrenklasse (akute Toxizität) Gefahrenkategorie 1 bis 3,
-  - b. der 24. und 25. Gefahrenklasse (spezifische Zielorgan-Toxizität bei einmaliger oder wiederholter Exposition), jeweils Gefahrenkategorie 1 und 2,
-  - c. der 26. Gefahrenklasse (Aspirationsgefahr);
-- 7. Bestimmungen für Arbeitsstoffe mit gesundheitsschädlichen Eigenschaften gelten auch für Arbeitsstoffe
-  - a. der 17. Gefahrenklasse (akute Toxizität) Gefahrenkategorie 4,
-  - b. der 24. Gefahrenklasse (spezifische Zielorgan-Toxizität bei einmaliger Exposition) Gefahrenkategorie 3;
-- 8. Bestimmungen für Arbeitsstoffe mit ätzenden Eigenschaften gelten auch für Arbeitsstoffe
-  - a. der 18. Gefahrenklasse (Ätzwirkung auf die Haut) Gefahrenkategorien 1A, 1B und 1C,
-  - b. der 19. Gefahrenklasse (schwere Augenschädigung) Gefahrenkategorie 1;
-- 9. Bestimmungen für Arbeitsstoffe mit reizenden Eigenschaften gelten auch für Arbeitsstoffe
-  - a. der 18. Gefahrenklasse (Reizwirkung auf die Haut) Gefahrenkategorie 2,
-  - b. der 19. Gefahrenklasse (schwere Augenreizung) Gefahrenkategorie 2,
-  - c. der 24. Gefahrenklasse (spezifische Zielorgan-Toxizität bei einmaliger Exposition) Gefahrenkategorie 3;
-- 10. Bestimmungen für Arbeitsstoffe mit sensibilisierenden Eigenschaften gelten auch für Arbeitsstoffe der 20. Gefahrenklasse (Sensibilisierung der Atemwege oder der Haut);
-- 11. Bestimmungen für Arbeitsstoffe mit erbgutverändernden Eigenschaften gelten auch für Arbeitsstoffe der 21. Gefahrenklasse (Keimzellmutagenität);
-- 12. Bestimmungen für Arbeitsstoffe mit krebserzeugenden Eigenschaften gelten auch für Arbeitsstoffe der 22. Gefahrenklasse (Karzinogenität);
-- 13. Bestimmungen für Arbeitsstoffe mit fortpflanzungsgefährdenden Eigenschaften gelten auch für Arbeitsstoffe der 23. Gefahrenklasse (Reproduktionstoxizität).
+(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 60/2015)
+(7) Als gefährliche Arbeitsstoffe gelten weiters Arbeitsstoffe, die einer der folgenden Gefahrenklassen zugeordnet werden können:
+- 1. Gase unter Druck (Gefahrenklasse 2.5) oder
+- 2. auf Metalle korrosiv wirkende Stoffe oder Gemische (Gefahrenklasse 2.16).
+(8) Bestimmungen über gefährliche Arbeitsstoffe in Verordnungen zu diesem Bundesgesetz oder in Rechtsvorschriften, die nach dem 9. Abschnitt dieses Bundesgesetzes weitergelten, gelten mit folgenden Maßgaben:
+- 1. Bestimmungen für Arbeitsstoffe mit brandfördernden Eigenschaften gelten auch für oxidierende Arbeitsstoffe im Sinne des Abs. 3 Z 1;
+- 2. Bestimmungen für Arbeitsstoffe mit entzündlichen Eigenschaften gelten auch für Arbeitsstoffe, die zugeordnet werden können
+  - a. entzündbaren Flüssigkeiten (Gefahrenklasse 2.6) Kategorie 3,
+  - b. entzündbaren Aerosolen (Gefahrenklasse 2.3) Kategorie 1, sowie – wenn sich dies auf Grund anerkannter physikalischer Stoffdaten (z. B. Gefahrstoffdatenbanken oder –literatur) stoffspezifisch ergibt – Kategorie 2,
+  - c. organischen Peroxiden (Gefahrenklasse 2.15), Typ E und F;
+- 3. Bestimmungen für Arbeitsstoffe mit leicht entzündlichen Eigenschaften gelten auch für Arbeitsstoffe, die zugeordnet werden können
+  - a. entzündbaren Flüssigkeiten (Gefahrenklasse 2.6) Kategorie 2,
+  - b. entzündbaren Aerosolen (Gefahrenklasse 2.3) Kategorie 1, sowie – wenn sich dies auf Grund anerkannter physikalischer Stoffdaten (z. B. Gefahrstoffdatenbanken oder –literatur) stoffspezifisch ergibt – Kategorie 2,
+  - c. entzündbaren Feststoffen (Gefahrenklasse 2.7),
+  - d. selbstzersetzlichen Stoffen oder Gemischen (Gefahrenklasse 2.8) Typ C, D, E und F,
+  - e. pyrophoren Flüssigkeiten und pyrophoren Feststoffen (Gefahrenklasse 2.9 und 2.10),
+  - f. selbsterhitzungsfähigen Stoffen oder Gemischen (Gefahrenklasse 2.11),
+  - g. Stoffen oder Gemischen, die in Berührung mit Wasser entzündbare Gase entwickeln (Gefahrenklasse 2.12) Kategorie 2 und 3,
+  - h. organischen Peroxiden (Gefahrenklasse 2.15) Typ C und D;
+- 4. Bestimmungen für Arbeitsstoffe mit hochentzündlichen Eigenschaften gelten auch für Arbeitsstoffe, die zugeordnet werden können
+  - a. entzündbaren Gasen (Gefahrenklasse 2.2),
+  - b. entzündbaren Aerosolen (Gefahrenklasse 2.3), Kategorie 1, sowie – wenn sich dies auf Grund anerkannter physikalischer Stoffdaten (z. B. Gefahrstoffdatenbanken oder –literatur) stoffspezifisch ergibt – Kategorie 2,
+  - c. entzündbaren Flüssigkeiten (Gefahrenklasse 2.6) Kategorie 1,
+  - d. Stoffen oder Gemischen, die in Berührung mit Wasser entzündbare Gase entwickeln (Gefahrenklasse 2.12) Kategorie 1;
+- 5. Bestimmungen für Arbeitsstoffe mit giftigen Eigenschaften gelten auch für Arbeitsstoffe, die einer der folgenden Gefahrenklassen zugeordnet werden können
+  - a. akute Toxizität (Gefahrenklasse 3.1) Kategorie 1 bis 3,
+  - b. spezifische Zielorgan-Toxizität bei einmaliger oder wiederholter Exposition (Gefahrenklasse 3.8 oder 3.9) jeweils Kategorie 1,
+  - c. Aspirationsgefahr (Gefahrenklasse 3.10);
+- 6. Bestimmungen für Arbeitsstoffe mit gesundheitsschädlichen Eigenschaften gelten auch für Arbeitsstoffe, die einer der folgenden Gefahrenklassen zugeordnet werden können
+  - a. akute Toxizität (Gefahrenklasse 3.1) Kategorie 4,
+  - b. spezifische Zielorgan-Toxizität, einmalige Exposition (Gefahrenklasse 3.8) Kategorien 2 und 3,
+  - c. spezifische Zielorgan-Toxizität, wiederholte Exposition (Gefahrenklasse 3.9) Kategorie 2;
+- 7. Bestimmungen für Arbeitsstoffe mit ätzenden Eigenschaften gelten auch für Arbeitsstoffe, die einer der folgenden Gefahrenklassen zugeordnet werden können
+  - a. Ätz-/Reizwirkung auf die Haut (Gefahrenklasse 3.2) Kategorien 1A, 1B und 1C,
+  - b. schwere Augenschädigung/Augenreizung (Gefahrenklasse 3.3) Kategorie 1;
+- 8. Bestimmungen für Arbeitsstoffe mit reizenden Eigenschaften gelten auch für Arbeitsstoffe, die einer der folgenden Gefahrenklassen zugeordnet werden können
+  - a. Ätz-/Reizwirkung auf die Haut (Gefahrenklasse 3.2) Kategorie 2,
+  - b. schwere Augenschädigung/Augenreizung (Gefahrenklasse 3.3) Kategorie 2,
+  - c. spezifische Zielorgan-Toxizität bei einmaliger Exposition (Gefahrenklasse 3.8) Kategorie 3;
+- 9. Bestimmungen für Arbeitsstoffe mit sensibilisierenden Eigenschaften gelten auch für Arbeitsstoffe, die der Gefahrenklasse 3.4 (Sensibilisierung der Atemwege oder der Haut) zugeordnet werden können;
+- 10. Bestimmungen für Arbeitsstoffe mit erbgutverändernden Eigenschaften gelten auch für Arbeitsstoffe, die der Gefahrenklasse 3.5 (Keimzellmutagenität) zugeordnet werden können;
+- 11. Bestimmungen für Arbeitsstoffe mit krebserzeugenden Eigenschaften gelten auch für Arbeitsstoffe, die der Gefahrenklasse 3.6 (Karzinogenität) zugeordnet werden können;
+- 12. Bestimmungen für Arbeitsstoffe mit fortpflanzungsgefährdenden Eigenschaften gelten auch für Arbeitsstoffe, die der Gefahrenklasse 3.7 (Reproduktionstoxizität) zugeordnet werden können.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40144425","since":"2013-01-01","amended_by":"BGBl. I Nr. 118/2012"} -->
+<!-- {"label":"§ 41","id":"NOR40170192","since":"2015-06-01","amended_by":"BGBl. I Nr. 60/2015"} -->
 
 **Ermittlung und Beurteilung von Arbeitsstoffen**
 § 41. (1) Arbeitgeber müssen sich im Rahmen der Ermittlung und Beurteilung der Gefahren hinsichtlich aller Arbeitsstoffe vergewissern, ob es sich um gefährliche Arbeitsstoffe handelt.
-(2) Arbeitgeber müssen die Eigenschaften der Arbeitsstoffe ermitteln und gefährliche Arbeitsstoffe nach ihren Eigenschaften gemäß § 40 einstufen.
-(3) Arbeitgeber müssen die Gefahren beurteilen, die mit dem Vorhandensein der Arbeitsstoffe verbunden sein könnten. Sie müssen dazu insbesondere die Angaben der Hersteller oder Importeure, praktische Erfahrungen, Prüfergebnisse und wissenschaftliche Erkenntnisse heranziehen. Im Zweifel müssen sie Auskünfte der Hersteller oder Importeure einholen.
-(4) Werden Arbeitsstoffe von Arbeitgebern erworben, gilt für die Ermittlung und Einstufung gemäß Abs. 2 folgendes:
-- 1. Sofern ein erworbener Arbeitsstoff nach dem Chemikaliengesetz 1996, dem Pflanzenschutzmittelgesetz 2011, BGBl. I Nr. 10/2011, dem Abfallwirtschaftsgesetz 2002 (AWG 2002), BGBl. I Nr. 102/2002, oder dem Biozid-Produkte-Gesetz (BiozidG), BGBl. I Nr. 105/2000, gekennzeichnet oder deklariert ist, können Arbeitgeber, die über keine anderen Erkenntnisse verfügen, davon ausgehen, dass die Angaben dieser Kennzeichnung zutreffend und vollständig sind.
+(2) Arbeitgeber/innen müssen die Eigenschaften der Arbeitsstoffe ermitteln und die Gefahren beurteilen, die von den Arbeitsstoffen aufgrund ihrer Eigenschaften oder aufgrund der Art ihrer Verwendung ausgehen könnten. Sie müssen dazu insbesondere die Angaben der Hersteller/innen oder Importeure/Importeurinnen, praktische Erfahrungen, Prüfergebnisse und wissenschaftliche Erkenntnisse heranziehen. Im Zweifel müssen sie Auskünfte der Hersteller/innen oder Importeure/Importeurinnen einholen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 60/2015)
+(4) Werden Arbeitsstoffe von Arbeitgeber/innen erworben, gilt für die Ermittlung gemäß Abs. 2 Folgendes:
+- 1. Sofern ein erworbener Arbeitsstoff nach
+  - a. der Verordnung (EG) Nr. 1272/2008 (CLP-Verordnung),
+  - b. dem Chemikaliengesetz 1996, BGBl. I Nr. 53/1997,
+  - c. dem Pflanzenschutzmittelgesetz 2011, BGBl. I Nr. 10/2011,
+  - d. dem Abfallwirtschaftsgesetz 2002 (AWG 2002), BGBl. I Nr. 102/2002, oder
+  - e. dem Biozidproduktegesetz (BiozidprodukteG), BGBl. I Nr. 105/2013,
+gekennzeichnet oder deklariert ist, können Arbeitgeber/innen, die über keine anderen Erkenntnisse verfügen, davon ausgehen, dass die Angaben dieser Kennzeichnung zutreffend und vollständig sind.
 - 2. Ist ein erworbener Arbeitsstoff nicht nach Z 1 gekennzeichnet oder deklariert, können Arbeitgeber, die über keine anderen Erkenntnisse verfügen, davon ausgehen, dass der Arbeitsstoff keiner Kennzeichnungspflicht nach den in Z 1 genannten Bundesgesetzen unterliegt.
 (5) Arbeitgeber müssen in regelmäßigen Zeitabständen Art, Ausmaß und Dauer der Einwirkung von gesundheitsgefährdenden Arbeitsstoffen und von biologischen Arbeitsstoffen im Sinne des § 40 Abs. 1 auf die Arbeitnehmer ermitteln, wobei gegebenenfalls die Gesamtwirkung von mehreren gefährlichen Arbeitsstoffen sowie sonstige risikoerhöhende Bedingungen am Arbeitsplatz zu berücksichtigen sind. Diese Ermittlung ist zusätzlich auch bei Änderung der Bedingungen und bei Auftreten von Gesundheitsbeschwerden, die arbeitsbedingt sein können, vorzunehmen.
 (6) Arbeitgeber müssen in regelmäßigen Zeitabständen ermitteln, ob explosionsgefährliche oder brandgefährliche Arbeitsstoffe in einer für die Sicherheit der Arbeitnehmer gefährlichen Konzentration vorliegen, wobei gegebenenfalls die Gesamtwirkung von mehreren gefährlichen Arbeitsstoffen sowie sonstige risikoerhöhende Bedingungen am Arbeitsplatz zu berücksichtigen sind. Diese Ermittlung ist zusätzlich auch bei Änderung der Bedingungen vorzunehmen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12115739","since":"1998-11-01","amended_by":"BGBl. II Nr. 237/1998"} -->
+<!-- {"label":"§ 42","id":"NOR40170193","since":"2015-06-01","amended_by":"BGBl. I Nr. 60/2015"} -->
 
 **Ersatz und Verbot von gefährlichen Arbeitsstoffen**
-§ 42. (1) Krebserzeugende, erbgutverändernde, fortpflanzungsgefährdende und biologische Arbeitsstoffe der Gruppe 2, 3 oder 4 dürfen nicht verwendet werden, wenn ein gleichwertiges Arbeitsergebnis erreicht werden kann
+§ 42. (1) Krebserzeugende (Gefahrenklasse 3.6 – Karzinogenität), erbgutverändernde (Gefahrenklasse 3.5 – Keimzellmutagenität), fortpflanzungsgefährdende (Gefahrenklasse 3.7 – Reproduktionstoxizität) und biologische Arbeitsstoffe der Gruppe 2, 3 oder 4 dürfen nicht verwendet werden, wenn ein gleichwertiges Arbeitsergebnis erreicht werden kann
 - 1. mit nicht gefährlichen Arbeitsstoffen oder, sofern dies nicht möglich ist,
 - 2. mit Arbeitsstoffen, die weniger gefährliche Eigenschaften aufweisen.
 (2) Mit besonderen Gefahren verbundene Verfahren bei der Verwendung von in Abs. 1 genannten Arbeitsstoffen dürfen nicht angewendet werden, wenn durch Anwendung eines anderen Verfahrens, bei dem die von der Verwendung des Arbeitsstoffes ausgehenden Gefahren verringert werden können, ein gleichwertiges Arbeitsergebnis erzielt werden kann.
 (3) Abs. 1 und 2 gelten auch für die in Abs. 1 und 2 nicht genannten gefährlichen Arbeitsstoffe, sofern der damit verbundene Aufwand vertretbar ist.
 (4) Im Zweifelsfall entscheidet die zuständige Behörde auf Antrag des Arbeitsinspektorates oder des Arbeitgebers, ob die Verwendung eines bestimmten Arbeitsstoffes oder die Anwendung eines bestimmten Arbeitsverfahrens nach Abs. 1 oder 2 zulässig ist, wobei der jeweilige Stand der Technik und die jeweils aktuellen wissenschaftlichen Erkenntnisse zu berücksichtigen sind.
-(5) Die beabsichtigte Verwendung von krebserzeugenden, erbgutverändernden oder fortpflanzungsgefährdenden Arbeitsstoffen ist dem Arbeitsinspektorat schriftlich zu melden.
+(5) Die Absicht, krebserzeugende (Gefahrenklasse 3.6 – Karzinogenität), erbgutverändernde (Gefahrenklasse 3.5 – Keimzellmutagenität) oder fortpflanzungsgefährdende (Gefahrenklasse 3.7 – Reproduktionstoxizität) Arbeitsstoffe zu verwenden, ist dem Arbeitsinspektorat vor dem Beginn der Verwendung schriftlich zu melden.
 (6) Die erstmalige Verwendung biologischer Arbeitsstoffe der Gruppe 2, 3 oder 4 ist dem Arbeitsinspektorat mindestens 30 Tage vor dem Beginn der Arbeiten schriftlich zu melden. Nach Ablauf dieser Frist können Arbeitgeber davon ausgehen, daß die Verwendung zulässig ist, solange sie über keine anderen Erkenntnisse verfügen. Wenn an den Arbeitsprozessen oder Arbeitsverfahren wesentliche Änderungen vorgenommen werden, die für die Sicherheit oder Gesundheit am Arbeitsplatz von Bedeutung sind und auf Grund deren die Meldung überholt ist, hat eine neue Meldung zu erfolgen.
 (7) Auf Verlangen des Arbeitsinspektorates haben Arbeitgeber schriftlich darzulegen, aus welchen Gründen ein in Abs. 1 angeführter Arbeitsstoff verwendet wird und unter Vorlage von Unterlagen über die Ergebnisse ihrer Untersuchungen zu begründen, warum ein Ersatz im Sinne der Abs. 1 oder 2 nicht möglich ist. Wird diese Begründung nicht erbracht, hat die Behörde auf Antrag des Arbeitsinspektorates die Beschäftigung von Arbeitnehmern an Arbeitsplätzen, an denen der gefährliche Arbeitsstoff verwendet wird, zu untersagen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12108940","since":"1995-01-01"} -->
+<!-- {"label":"§ 43","id":"NOR40170194","since":"2015-06-01","amended_by":"BGBl. I Nr. 60/2015"} -->
 
 **Maßnahmen zur Gefahrenverhütung**
-§ 43. (1) Krebserzeugende, erbgutverändernde, fortpflanzungsgefährdende und biologische Arbeitsstoffe der Gruppe 2, 3 oder 4 dürfen, wenn es nach der Art der Arbeit und dem Stand der Technik möglich ist, nur in geschlossenen Systemen verwendet werden.
+§ 43. (1) Krebserzeugende (Gefahrenklasse 3.6 – Karzinogenität), erbgutverändernde (Gefahrenklasse 3.5 – Keimzellmutagenität), fortpflanzungsgefährdende (Gefahrenklasse 3.7 – Reproduktionstoxizität) und biologische Arbeitsstoffe der Gruppe 2, 3 oder 4 dürfen, wenn es nach der Art der Arbeit und dem Stand der Technik möglich ist, nur in geschlossenen Systemen verwendet werden.
 (2) Stehen gefährliche Arbeitsstoffe in Verwendung, haben Arbeitgeber Maßnahmen zur Gefahrenverhütung in folgender Rangordnung zu treffen:
 - 1. Die Menge der vorhandenen gefährlichen Arbeitsstoffe ist auf das nach der Art der Arbeit unbedingt erforderliche Ausmaß zu beschränken.
 - 2. Die Anzahl der Arbeitnehmer, die der Einwirkung von gefährlichen Arbeitsstoffen ausgesetzt sind oder ausgesetzt sein könnten, ist auf das unbedingt erforderliche Ausmaß zu beschränken.
@@ -653,13 +688,13 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 (4) Bei der Verwendung biologischer Arbeitsstoffe müssen Arbeitgeber die dem jeweiligen Gesundheitsrisiko entsprechenden Sicherheitsvorkehrungen treffen. Erforderlichenfalls sind den Arbeitnehmern wirksame Impfstoffe zur Verfügung zu stellen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12108941","since":"1995-01-01"} -->
+<!-- {"label":"§ 44","id":"NOR40170195","since":"2015-06-01","amended_by":"BGBl. I Nr. 60/2015"} -->
 
 **Kennzeichnung, Verpackung und Lagerung**
 § 44. (1) Soweit die Art des Arbeitsstoffes oder die Art des Arbeitsvorganges dem nicht entgegenstehen, müssen Arbeitgeber dafür sorgen, daß gefährliche Arbeitsstoffe so verpackt sind, daß bei bestimmungsgemäßer oder vorhersehbarer Verwendung keine Gefahr für Leben oder Gesundheit der Arbeitnehmer herbeigeführt werden kann.
-(2) Arbeitgeber müssen dafür sorgen, daß gefährliche Arbeitsstoffe entsprechend ihren Eigenschaften mit Angaben über die möglichen Gefahren, die mit ihrer Einwirkung verbunden sind, sowie über notwendige Sicherheitsmaßnahmen gut sichtbar gekennzeichnet sind, soweit die Art des Arbeitsstoffes oder die Art des Arbeitsvorganges dem nicht entgegenstehen. Diese Kennzeichnung ist nach Möglichkeit auf der Verpackung anzubringen, ansonsten in Form eines Beipacktextes beizugeben.
-(3) Bei der Lagerung von gefährlichen Arbeitsstoffen müssen Arbeitgeber dafür sorgen, daß alle auf Grund der jeweiligen gefährlichen Eigenschaften dieser Stoffe gebotenen Schutzmaßnahmen getroffen werden und vorhersehbare Gefahren für die Arbeitnehmer vermieden werden.
-(4) Arbeitgeber müssen dafür sorgen, daß unbefugte Arbeitnehmer zu Bereichen, in denen krebserzeugende, erbgutverändernde, fortpflanzungsgefährdende oder biologische Arbeitsstoffe der Gruppe 2, 3 oder 4 in Verwendung stehen, keinen Zugang haben. Diese Bereiche sind nach Möglichkeit mit Vorrichtungen auszustatten, die unbefugte Arbeitnehmer am Betreten dieser Bereiche hindern und müssen gut sichtbar gekennzeichnet sein.
+(2) Arbeitgeber/innen müssen dafür sorgen, dass Behälter (einschließlich sichtbar verlegter Rohrleitungen), die gefährliche Arbeitsstoffe enthalten, entsprechend den Eigenschaften dieser Arbeitsstoffe mit Angaben über die möglichen Gefahren, die mit ihrer Einwirkung verbunden sind, sowie über notwendige Sicherheitsmaßnahmen gut sichtbar und dauerhaft gekennzeichnet sind, soweit die Art des Arbeitsstoffes oder die Art des Arbeitsvorganges dem nicht entgegenstehen. In diesem Fall muss durch andere Maßnahmen für eine ausreichende Information und Unterweisung der Arbeitnehmer/innen über die Gefahren, die mit der Einwirkung verbunden sind, und über die notwendigen Sicherheitsmaßnahmen gesorgt werden.
+(3) Bei der Lagerung von gefährlichen Arbeitsstoffen müssen Arbeitgeber dafür sorgen, daß alle auf Grund der jeweiligen gefährlichen Eigenschaften dieser Stoffe gebotenen Schutzmaßnahmen getroffen werden und vorhersehbare Gefahren für die Arbeitnehmer vermieden werden. Räume oder Bereiche (einschließlich Schränke), die für die Lagerung erheblicher Mengen gefährlicher Arbeitsstoffe verwendet werden, müssen bei den Zugängen gut sichtbar gekennzeichnet sein, sofern die einzelnen Verpackungen oder Behälter nicht bereits mit einer ausreichenden Kennzeichnung versehen sind.
+(4) Arbeitgeber müssen dafür sorgen, daß unbefugte Arbeitnehmer zu Bereichen, in denen krebserzeugende (Gefahrenklasse 3.6 – Karzinogenität), erbgutverändernde (Gefahrenklasse 3.5 – Keimzellmutagenität), fortpflanzungsgefährdende (Gefahrenklasse 3.7 – Reproduktionstoxizität) oder biologische Arbeitsstoffe der Gruppe 2, 3 oder 4 in Verwendung stehen, keinen Zugang haben. Diese Bereiche sind nach Möglichkeit mit Vorrichtungen auszustatten, die unbefugte Arbeitnehmer am Betreten dieser Bereiche hindern und müssen gut sichtbar gekennzeichnet sein.
 (5) Gefährliche Arbeitsstoffe, die nicht gemäß Abs. 2 gekennzeichnet sind, dürfen nicht verwendet werden.
 
 ## § 45
@@ -691,10 +726,10 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 (8) Ergibt eine Messung gemäß Abs. 2, daß eine für die Sicherheit der Arbeitnehmer gefährliche Konzentration eines explosionsgefährlichen oder brandgefährlichen Arbeitsstoffes vorliegt, hat der Arbeitgeber unverzüglich die Ursachen festzustellen und Abhilfemaßnahmen zu treffen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12113624","since":"1997-01-01","amended_by":"BGBl. I Nr. 9/1997"} -->
+<!-- {"label":"§ 47","id":"NOR40170196","since":"2015-06-01","amended_by":"BGBl. I Nr. 60/2015"} -->
 
 **Verzeichnis der Arbeitnehmer**
-§ 47. (1) Stehen krebserzeugende, erbgutverändernde, fortpflanzungsgefährdende oder biologische Arbeitsstoffe der Gruppe 3 oder 4 in Verwendung, müssen die Arbeitgeber ein Verzeichnis jener Arbeitnehmer führen, die der Einwirkung dieser Arbeitsstoffe ausgesetzt sind.
+§ 47. (1) Stehen krebserzeugende (Gefahrenklasse 3.6 – Karzinogenität), erbgutverändernde (Gefahrenklasse 3.5 – Keimzellmutagenität), fortpflanzungsgefährdende (Gefahrenklasse 3.7 – Reproduktionstoxizität) oder biologische Arbeitsstoffe der Gruppe 3 oder 4 in Verwendung, müssen die Arbeitgeber ein Verzeichnis jener Arbeitnehmer führen, die der Einwirkung dieser Arbeitsstoffe ausgesetzt sind.
 (2) Dieses Verzeichnis muß für jeden betroffenen Arbeitnehmer insbesondere folgende Angaben enthalten:
 - 1. Name, Geburtsdatum, Geschlecht,
 - 2. Bezeichnung der Arbeitsstoffe,
@@ -867,7 +902,7 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 - 3. Richtlinien über die Durchführung von Untersuchungen, wobei insbesondere festzulegen ist, welche speziellen Untersuchungen und Untersuchungsverfahren nach dem jeweiligen Stand der Arbeitsmedizin zur Feststellung der gesundheitlichen Eignung von Arbeitnehmern für bestimmte Tätigkeiten in Betracht kommen, nach welchen arbeitsmedizinischen Kriterien die Untersuchungsergebnisse zu beurteilen sowie welche biologischen Grenzwerte gegebenenfalls zu beachten sind.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40144428","since":"2013-01-01","amended_by":"BGBl. I Nr. 118/2012"} -->
+<!-- {"label":"§ 60","id":"NOR40170197","since":"2015-06-01","amended_by":"BGBl. I Nr. 60/2015"} -->
 
 **6. Abschnitt**
 **Arbeitsvorgänge und Arbeitsplätze**
@@ -876,6 +911,7 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 (2) Arbeitsvorgänge sind so zu gestalten, dass Zwangshaltung möglichst vermieden wird und Belastungen durch monotone Arbeitsabläufe, einseitige Belastung, Belastungen durch taktgebundene Arbeiten und Zeitdruck sowie sonstige psychische Belastungen möglichst gering gehalten und ihre gesundheitsschädigenden Auswirkungen abgeschwächt werden.
 (3) Arbeitsvorgänge sind so zu gestalten, daß die Arbeit nach Möglichkeit ganz oder teilweise im Sitzen verrichtet werden kann.
 (4) Arbeitgeber/innen haben im Rahmen der Ermittlung und Beurteilung der Gefahren im Bergbau für gefährliche Arbeiten oder normalerweise gefahrlose Arbeiten, die sich mit anderen Arbeitsvorgängen überschneiden und daher eine ernste Gefährdung bewirken können, ein Arbeitsfreigabesystem samt den notwendigen Schutz- und Rettungsmaßnahmen festzulegen und eine geeignete fachkundige Person zu benennen, die die erforderlichen fachlichen Kenntnisse und Berufserfahrungen besitzt und mit den möglichen Gefahren und den erforderlichen Schutz- und Rettungsmaßnahmen vertraut ist. Es ist dafür zu sorgen, dass die festgelegten Arbeiten erst durchgeführt werden, nachdem die benannte Person sich davon überzeugt hat, dass die laut Arbeitsfreigabesystem festgelegten Schutz- und Rettungsmaßnahmen durchgeführt sind, und die Arbeitsfreigabe erteilt hat.
+(5) Arbeitgeber/innen haben im Bergbau jedem/jeder untertägig beschäftigten Arbeitnehmer/in jeweils einen umgebungsluftunabhängigen Selbstretter (Sauerstoffselbstretter) zur Verfügung zu stellen.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR12113627","since":"1997-01-01","amended_by":"BGBl. I Nr. 9/1997"} -->
@@ -990,7 +1026,7 @@ Zu diesen Maßnahmen zählen insbesondere:
 (7) Abs. 2 gilt auch für Bildschirmarbeit außerhalb der Arbeitsstätte.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40144430","since":"2013-01-01","amended_by":"BGBl. I Nr. 118/2012"} -->
+<!-- {"label":"§ 69","id":"NOR40170198","since":"2015-06-01","amended_by":"BGBl. I Nr. 60/2015"} -->
 
 **Persönliche Schutzausrüstung**
 § 69. (1) Als persönliche Schutzausrüstung gilt jede Ausrüstung, die dazu bestimmt ist, von den Arbeitnehmern benutzt oder getragen zu werden, um sich gegen eine Gefahr für ihre Sicherheit oder Gesundheit bei der Arbeit zu schützen, sowie jede mit demselben Ziel verwendete Zusatzausrüstung.
@@ -999,7 +1035,7 @@ Zu diesen Maßnahmen zählen insbesondere:
 (4) Persönliche Schutzausrüstungen dürfen, außer in besonderen Ausnahmefällen, nur für jene Zwecke und unter jenen Bedingungen eingesetzt werden, für die sie nach den Angaben des Herstellers oder des Inverkehrbringers bestimmt sind.
 (5) Persönliche Schutzausrüstungen müssen für den persönlichen Gebrauch durch einen Arbeitnehmer bestimmt sein. Erfordern die Umstände eine Benutzung durch verschiedene Personen, so sind entsprechende Maßnahmen zu treffen, damit sich dadurch für die verschiedenen Benutzer keine Gesundheits- und Hygieneprobleme ergeben.
 (6) Arbeitgeber haben durch geeignete Lagerung und ausreichende Reinigungs-, Wartungs-, Reparatur- und Ersatzmaßnahmen ein gutes Funktionieren der persönlichen Schutzausrüstung und einwandfreie hygienische Bedingungen zu gewährleisten. Dabei sind insbesondere die Verwenderinformationen der Hersteller und Inverkehrbringer zu berücksichtigen.
-(7) Arbeitgeber/innen haben im Bergbau jedem/jeder untertägig beschäftigten Arbeitnehmer/in jeweils einen umgebungsluftunabhängigen Selbstretter (Sauerstoffselbstretter) zur Verfügung zu stellen.
+(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 60/2015)
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR12108967","since":"1995-01-01"} -->
@@ -1588,59 +1624,48 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter von Österreichs Ener
 - 4. für Arbeitsstätten, in denen regelmäßig bis zu zehn Arbeitnehmer beschäftigt werden, mit 1. Juli 2000.
 (3) Arbeitnehmer, die auf Baustellen oder auswärtigen Arbeitsstellen beschäftigt werden, sind bei der Ermittlung der Beschäftigtenzahl nach Abs. 1 und 2 jener Arbeitsstätte zuzurechnen, der sie organisatorisch zugehören, im Zweifel dem Unternehmenssitz.
 
-## § 105
-<!-- {"label":"§ 105","id":"NOR40144448","since":"2013-01-01"} -->
-
-**Prüfung**
-§ 105. Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die die Prüfung im Sinne des § 17 Abs. 2 regelt, gilt für die Prüfung von Gegenständen der persönlichen Schutzausrüstung § 90 Abs. 2 und 4 der Allgemeinen Arbeitnehmerschutzverordnung (AAV), BGBl. Nr. 218/1983, mit der Maßgabe als Bundesgesetz, daß die Prüfungen von Ziviltechnikern des hiefür in Betracht kommenden Fachgebietes oder fachkundigen Personen des Technischen Überwachungsvereins oder sonstigen geeigneten, fachkundigen und hiezu berechtigten Personen durchzuführen sind.
-
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40144449","since":"2013-01-01","amended_by":"BGBl. I Nr. 118/2012"} -->
+<!-- {"label":"§ 106","id":"NOR40170199","since":"2015-06-01","amended_by":"BGBl. I Nr. 60/2015"} -->
 
 **Allgemeine Übergangsbestimmungen für Arbeitsstätten**
 § 106. (1) Für Arbeitsstätten, die am 1. Jänner 1993 bereits genutzt wurden, sind in den Verordnungen zur Durchführung des 2. Abschnittes dieses Bundesgesetzes die erforderlichen Abweichungen und Anpassungsfristen festzulegen. In den Verordnungen ist insbesondere auch zu regeln, unter welchen Voraussetzungen für solche Arbeitsstätten die Bestimmungen der Verordnungen bei Änderungen oder Erweiterungen der Arbeitsstätte wirksam werden.
-(2) § 21 Abs. 5 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die die behindertengerechte Gestaltung von Arbeitsstätten in Gebäuden regelt, in Kraft.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 60/2015)
 (3) Die nachstehend angeführten Bestimmungen der Allgemeinen Arbeitnehmerschutzverordnung (AAV) gelten bis zum In-Kraft-Treten einer Verordnung nach diesem Bundesgesetz, die den entsprechenden Gegenstand regelt, als Bundesgesetz:
 - 1. Für Fußböden in Betriebsräumen gilt § 6 Abs. 4 erster und zweiter Satz, für Wände und Decken in Betriebsräumen § 7 Abs. 4 zweiter Satz, für die Beheizung von Arbeitsräumen und von brandgefährdeten Räumen § 14 Abs. 2 mit der Maßgabe, dass die Wortfolge „und explosionsgefährdete Räume“ entfällt.
 - 2. Für Ausgänge und Verkehrswege in Arbeitsstätten gelten § 22 Abs. 5 mit der Maßgabe, dass die Wortfolge „und von explosionsgefährdeten Räumen“ entfällt, und § 26 Abs. 10 mit der Maßgabe, dass im ersten Satz die Wortfolge „Explosionsgefährdete Räume und“ entfällt.
 - 3. Für Schutzmaßnahmen gegen Absturz in Betriebsräumen gilt § 18 Abs. 6 erster Satz.
 - 4. Für Lagerungen in Arbeitsstätten gilt § 64 Abs. 1 dritter Satz, Abs. 4 zweiter Satz, Abs. 5 zweiter und dritter Satz, Abs. 6 sowie Abs. 8 zweiter und dritter Satz.
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
-(5) (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
-(6) (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
-(7) (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
+(Anm.: Abs. 4 bis 7 aufgehoben durch BGBl. I Nr. 159/2001)
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40166429","since":"2015-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
+<!-- {"label":"§ 107","id":"NOR40170200","since":"2015-06-01","amended_by":"BGBl. I Nr. 60/2015"} -->
 
 **Brandschutz und Erste Hilfe**
 § 107. (1) Bis zum In-Kraft-Treten einer Verordnung nach diesem Bundesgesetz, die den entsprechenden Gegenstand regelt, gelten die §§ 74 mit der Maßgabe, dass in Abs. 1 die Wortfolge „und in explosionsgefährdeten Räumen“ und in Abs. 2 der erste Satz entfällt, 75, 76 Abs. 6 und 8 sowie § 81 Abs. 2 letzter Satz und Abs. 8 AAV als Bundesgesetz. § 81 Abs. 8 AAV gilt mit der Maßgabe, dass der erste Halbsatz lautet: „In Räumen, in denen giftige oder ätzende Arbeitsstoffe verwendet werden,“
-(2) § 25 Abs. 4 erster Satz tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die die Bestellung von Personen für die Brandbekämpfung und Evakuierung regelt, in Kraft.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 94/2014)
-(4) und (5) (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 60/2015)
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 94/2014)
+(Anm.: Abs. 4 und 5 aufgehoben durch BGBl. I Nr. 159/2001)
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40144451","since":"2013-01-01","amended_by":"BGBl. I Nr. 118/2012"} -->
+<!-- {"label":"§ 108","id":"NOR40170201","since":"2015-06-01","amended_by":"BGBl. I Nr. 60/2015"} -->
 
 **Sanitäre Vorkehrungen und Sozialeinrichtungen**
-§ 108. (1) § 28 Abs. 3 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die die Bereitschaftsräume regelt, in Kraft.
-(2) Bis zum In-Kraft-Treten einer Verordnung nach diesem Bundesgesetz, die den entsprechenden Gegenstand regelt, gelten für das Trinkwasser § 83 Abs. 2 AAV, für Waschgelegenheiten und Waschräume § 84 Abs. 4 zweiter Satz AAV, für Kleiderkästen und Umkleideräume § 86 Abs. 6 AAV, als Bundesgesetz. § 86 Abs. 6 gilt mit der Maßgabe, dass der erste Halbsatz lautet: „Sofern die Arbeitskleidung bei Arbeiten stark verschmutzt wird oder die Schutzkleidung mit giftigen, ätzenden, leicht zersetzlichen oder ekelerregenden Arbeitsstoffen in Berührung kommt,“
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
+§ 108. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 60/2015)
+(2) Bis zum In-Kraft-Treten einer Verordnung nach diesem Bundesgesetz, die den entsprechenden Gegenstand regelt, gelten für das Trinkwasser § 83 Abs. 2 AAV, für Kleiderkästen und Umkleideräume § 86 Abs. 6 AAV, als Bundesgesetz. § 86 Abs. 6 gilt mit der Maßgabe, dass der erste Halbsatz lautet: „Sofern die Arbeitskleidung bei Arbeiten stark verschmutzt wird oder die Schutzkleidung mit giftigen, ätzenden, leicht zersetzlichen oder ekelerregenden Arbeitsstoffen in Berührung kommt,“
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 159/2001)
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40144452","since":"2013-01-01","amended_by":"BGBl. I Nr. 118/2012"} -->
+<!-- {"label":"§ 109","id":"NOR40170202","since":"2015-06-01","amended_by":"BGBl. I Nr. 60/2015"} -->
 
 **Arbeitsmittel**
-§ 109. (1) § 36 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die eine Liste der gefährlichen Arbeitsmittel festlegt, in Kraft.
+§ 109. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 60/2015)
 (2) Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die den entsprechenden Gegenstand regelt, gelten § 41 Abs. 8, § 59 Abs. 1 bis 7, Abs. 8 mit Ausnahme des letzten Satzes, Abs. 9 bis 12, 14 und 15, weiters § 60 Abs. 1 bis 3 und Abs. 10 bis 12 AAV als Bundesgesetz.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
-(5) (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
-(6) § 37 Abs. 1 bis 5 tritt mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz über die Prüfung von Arbeitsmitteln in Kraft.
-(7) (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
+(Anm.: Abs. 3 bis 5 aufgehoben durch BGBl. I Nr. 159/2001)
+(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 60/2015)
+(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 159/2001)
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR40144453","since":"2013-01-01","amended_by":"BGBl. I Nr. 118/2012"} -->
+<!-- {"label":"§ 110","id":"NOR40170203","since":"2015-06-01","amended_by":"BGBl. I Nr. 60/2015"} -->
 
 **Allgemeine Übergangsbestimmungen betreffend Arbeitsstoffe**
 § 110. (1) § 41 Abs. 2 bis 6 tritt für Arbeitgeber, die regelmäßig mehr als 250 Arbeitnehmer beschäftigen, mit 1. Juli 1995, im übrigen mit 1. Jänner 1996 in Kraft.
@@ -1650,13 +1675,19 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter von Österreichs Ener
 - 3. für Arbeitsstätten, in denen regelmäßig elf bis 50 Arbeitnehmer beschäftigt werden, mit 1. Juli 1999,
 - 4. für Arbeitsstätten, in denen regelmäßig bis zu zehn Arbeitnehmer beschäftigt werden, mit 1. Juli 2000.
 (1b) Arbeitnehmer, die auf Baustellen oder auswärtigen Arbeitsstellen beschäftigt werden, sind bei der Ermittlung der Beschäftigtenzahl nach Abs. 1 und 1a jener Arbeitsstätte zuzurechnen, der sie organisatorisch zugehören, im Zweifel dem Unternehmenssitz.
-(2) § 42 Abs. 6 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die die Meldung von biologischen Arbeitsstoffen regelt, in Kraft.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 60/2015)
 (3) § 42 Abs. 7 tritt hinsichtlich jener Arbeitsstoffe, die bei Inkrafttreten dieses Gesetzes bereits in Verwendung stehen, mit 1. Juli 1995 in Kraft.
-(4) § 44 Abs. 2 und 5 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die die Kennzeichnung von gefährlichen Arbeitsstoffen regelt, in Kraft.
-(5) (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
-(6) § 46 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die Messungen gemäß § 48 Abs. 1 Z 4 regelt, in Kraft.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 60/2015)
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 159/2001)
+(6) § 46 Abs. 2, 5 und 8 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die Messungen gemäß § 48 Abs. 1 Z 4 regelt, in Kraft.
 (7) § 47 tritt für Arbeitgeber, die regelmäßig mehr als 250 Arbeitnehmer beschäftigen, mit 1. Juli 1995, im übrigen mit 1. Jänner 1996 in Kraft.
-(8) Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz zur Durchführung des 4. Abschnittes gelten die nachstehend angeführten Bestimmungen der Allgemeinen Arbeitnehmerschutzverordnung (AAV) als Bundesgesetz: Für Schutzmaßnahmen gegen Gase, Dämpfe, Schwebstoffe und sonstige Beeinträchtigungen gilt § 16 Abs. 4, Abs. 5 erster Satz, Abs. 6 und 7 sowie 9 bis 11, für Arbeiten mit gesundheitsgefährdenden Arbeitsstoffen § 52 Abs. 4 bis Abs. 6, für Arbeiten mit brandgefährlichen und explosionsgefährlichen Arbeitsstoffen § 54 Abs. 6 mit der Maßgabe, dass die Wortfolge ‚brandgefährlichen Arbeitsstoffen und‘ entfällt, für den Ersatz und das Verbot von Arbeitsstoffen und Arbeitsverfahren und die Verwendungsbeschränkungen § 55 Abs. 2 bis 5 und Abs. 7 bis 10 und für die Lagerung von besonderen Arbeitsstoffen § 65 AAV mit der Maßgabe, dass in Abs. 9 erster Satz die Wortfolge „oder infektiösen“ entfällt.
+(8) Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz zur Durchführung des 4. Abschnittes gelten die nachstehend angeführten Bestimmungen der Allgemeinen Arbeitnehmerschutzverordnung (AAV) als Bundesgesetz:
+- 1. Für Schutzmaßnahmen gegen Gase, Dämpfe, Schwebstoffe und sonstige Beeinträchtigungen gilt § 16 Abs. 4, Abs. 5 erster Satz, Abs. 6 und 7 sowie 9 bis 11,
+- 2. für Arbeiten mit gesundheitsgefährdenden Arbeitsstoffen gilt § 52 Abs. 4 bis Abs. 6,
+- 3. für Arbeiten mit explosionsgefährlichen Arbeitsstoffen gilt § 54 Abs. 6 mit der Maßgabe, dass die Wortfolge „brandgefährlichen Arbeitsstoffen und“ entfällt,
+- 4. für den Ersatz und das Verbot von Arbeitsstoffen und Arbeitsverfahren und die Verwendungsbeschränkungen gilt § 55 Abs. 2 bis 5 und Abs. 7 bis 10, mit der Maßgabe, dass in Abs. 2 im letzten Satz nach dem Wort „Laboratorien“ ein Punkt gesetzt und der letzte Halbsatz durch folgenden Satz ersetzt wird: „Dies gilt weiters nicht für die Verwendung von Benzol in Motortreibstoffen, außer zum Antrieb von zweitaktmotorbetriebenen handgeführten Arbeitsmitteln.“,
+- 5. für die Lagerung von besonderen Arbeitsstoffen gilt § 65 AAV mit der Maßgabe, dass in Abs. 4 die Wortfolge „bei den Zugängen deutlich und dauerhaft gekennzeichnet und“ und in Abs. 9 die Wortfolge „bei den Zugängen als solche deutlich und dauerhaft gekennzeichnet und“ entfällt und in Abs. 9 erster Satz die Wortfolge „oder infektiösen“ entfällt.
+(9) Soweit Arbeitsstoffe noch entsprechend ihren Eigenschaften im Sinne des § 3 des Chemikaliengesetzes 1996, BGBl. I Nr. 53/1997 in der Fassung BGBl. I Nr. 14/2015, eingestuft oder gekennzeichnet sind, gelten für sie auch jene Arbeitnehmerschutzvorschriften, die bereits auf die entsprechende Gefahrenkategorie nach der CLP-Verordnung abstellen, wobei § 40 Abs. 8 sinngemäß anzuwenden ist.
 
 ## § 111
 <!-- {"label":"§ 111","id":"NOR40079662","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
@@ -1665,12 +1696,11 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter von Österreichs Ener
 § 111. Bescheidmäßige Vorschreibungen und Ausnahmegenehmigungen gemäß § 1 Abs. 2 und 3 der Verordnung BGBl. Nr. 183/1923, gemäß § 2 der Verordnung BGBl. Nr. 184/1923, gemäß § 1 Abs. 2 der Verordnung BGBl. Nr. 185/1923 und gemäß § 1 Abs. 2 der Verordnung BGBl. Nr. 186/1923 bleiben unberührt.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR40144421","since":"2013-01-01","amended_by":"BGBl. I Nr. 118/2012"} -->
+<!-- {"label":"§ 112","id":"NOR40170204","since":"2015-06-01","amended_by":"BGBl. I Nr. 60/2015"} -->
 
 **Gesundheitsüberwachung**
-§ 112. (1) §§ 49, 50, 52 bis 54, 57 und 58 treten mit 1. Juli 1995 in Kraft. §§ 51 und 55 treten erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die sonstige besondere Untersuchungen regelt, in Kraft.
-(1a) (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
+§ 112. (1) §§ 49, 50, 52 bis 54, 57 und 58 treten mit 1. Juli 1995 in Kraft.
+(Anm.: Abs. 1a und 2 aufgehoben durch BGBl. I Nr. 159/2001)
 (3) Die gemäß § 8 Abs. 4 des Arbeitnehmerschutzgesetzes erteilten Ermächtigungen bleiben nach Maßgabe der folgenden Bestimmungen aufrecht: Für diese Ermächtigungen gilt § 56 Abs. 3, 5 und 5a. Die ermächtigten Ärzte haben dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz auf Verlangen Auskunft darüber zu erteilen, ob und welche besonderen ärztlichen Untersuchungen im Sinne der Verordnung BGBl. Nr. 39/1974 sie in den letzten fünf Jahren vor Inkrafttreten dieses Bundesgesetzes durchgeführt haben. Wird diese Auskunft nicht erteilt oder wurden in den letzten fünf Jahren keine Untersuchungen durchgeführt, so erlischt die Ermächtigung.
 (4) Bescheide, die gemäß § 8 des Arbeitnehmerschutzgesetzes in Verbindung mit § 2 Abs. 4, § 3 Abs. 7 und § 4 Abs. 4 letzter Satz der Verordnung BGBl. Nr. 39/1974 erlassen wurden, bleiben unberührt. Diese Bescheide sind auf Antrag des Arbeitgebers oder von Amts wegen aufzuheben, wenn die Voraussetzungen nicht mehr vorliegen. Bescheide gemäß § 3 Abs. 6 letzter Halbsatz, § 3 Abs. 8, § 4 Abs. 2 letzter Satz und § 4 Abs. 3 der Verordnung BGBl. Nr. 39/1974 werden mit Inkrafttreten einer Verordnung gemäß § 59 dieses Bundesgesetzes gegenstandslos.
 (5) Für die Gesundheitsüberwachung bei Druckluft- und Taucherarbeiten gilt § 119.
@@ -1687,20 +1717,20 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter von Österreichs Ener
 (6) Die vom Bundesminister für Verkehr, Innovation und Technologie gemäß § 63 Abs. 1 dieses Bundesgesetzes vor dem 1. Juli 2012 erteilten Ermächtigungen zur Ausstellung von Zeugnissen zum Nachweis der Fachkenntnisse bleiben bis zu einem allfälligen Widerruf gemäß § 14 Abs. 4 der Fachkenntnisnachweis-Verordnung – FKV, BGBl. II Nr. 13/2007, durch den Bundesminister für Arbeit, Soziales und Konsumentenschutz unberührt.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR40144455","since":"2013-01-01","amended_by":"BGBl. I Nr. 118/2012"} -->
+<!-- {"label":"§ 114","id":"NOR40170205","since":"2015-06-01","amended_by":"BGBl. I Nr. 60/2015"} -->
 
 **Arbeitsvorgänge und Arbeitsplätze**
-§ 114. (1) § 65 Abs. 2 und 3 tritt erst mit Inkrafttreten einer Verordnung über Ermittlungen und Messungen betreffend Lärm gemäß § 72 Abs. 1 Z 3 in Kraft.
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 118/2012)
+§ 114. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 60/2015)
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 118/2012)
 (3) § 71 Abs. 2 tritt erst mit Inkrafttreten einer Verordnung betreffend die Arbeitskleidung gemäß § 72 Abs. 1 Z 6 in Kraft.
 (4) Darüber hinaus gelten die nachstehenden Bestimmungen der Allgemeinen Arbeitnehmerschutzverordnung (AAV) als Bundesgesetz:
 - 1. § 48 Abs. 5 AAV bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die in Durchführung des § 60 Arbeitsvorgänge regelt,
 - 2. § 49 AAV mit der Maßgabe, dass in Abs. 7 zweiter Halbsatz die Wortfolge „infektiösen“ entfällt, bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die in Durchführung des § 61 Abs. 5 Regelungen über Sitze, Tische und Werkbänke trifft,
 - 3. § 20 Abs. 5 vierter Satz AAV bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die in Durchführung des § 61 Verkaufsstände regelt,
 - 4. § 62 Abs. 2 zweiter Satz und Abs. 3 AAV bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die in Durchführung des § 64 die Handhabung von Lasten regelt,
-- 5. (Anm.: aufgehoben durch BGBl. I Nr. 118/2012)
+(Anm.: Z 5 aufgehoben durch BGBl. I Nr. 118/2012)
 - 6. § 16 Abs. 1 AAV mit der Maßgabe, dass die Worte „blendendes Licht, schädliche Strahlen“ entfallen bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die § 66 Abs. 2 näher durchführt,
-- 7. § 66, § 67 Abs. 3 sowie §§ 68 bis 72 AAV mit der Maßgabe, dass in §§ 70 Abs. 1 erster Halbsatz und 71 Abs. 1 erster Halbsatz jeweils die Wortfolge „infektiöse,“ entfällt, bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz über persönliche Schutzausrüstungen,
+(Anm.: Z 7 aufgehoben durch BGBl. I Nr. 60/2015)
 - 8. § 73 AAV mit der Maßgabe, dass in Abs. 2 der zweite Satz entfällt, bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die in Durchführung des § 71 Abs. 1 die Arbeitskleidung regelt.
 
 ## § 115
@@ -1720,13 +1750,11 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter von Österreichs Ener
 (6) Die bei Inkrafttreten dieses Bundesgesetzes als Sicherheitstechniker im Sinne des § 21 des Arbeitnehmerschutzgesetzes tätigen Personen gelten als Sicherheitsfachkräfte im Sinne dieses Bundesgesetzes, die in der betriebsärztlichen Betreuung im Sinne des § 22 des Arbeitnehmerschutzgesetzes tätigen Ärzte gelten als Arbeitsmediziner im Sinne dieses Bundesgesetzes, ohne daß eine neuerliche Bestellung und Meldung zu erfolgen hat.
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR40026516","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+<!-- {"label":"§ 116","id":"NOR40170206","since":"2015-06-01","amended_by":"BGBl. I Nr. 60/2015"} -->
 
 **Sonstige Übergangsbestimmungen für Präventivdienste**
-§ 116. (1) § 74 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz über die Fachausbildung der Sicherheitsfachkräfte in Kraft.
-(2) § 75 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz über sicherheitstechnische Zentren in Kraft.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
+§ 116. (Anm.: Abs. 1 und 2 aufgehoben durch BGBl. I Nr. 60/2015)
+(Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 159/2001)
 (5) Bescheide gemäß § 21 Abs. 2 und § 22 Abs. 2 des Arbeitnehmerschutzgesetzes werden mit 1. Jänner 1995 gegenstandslos. Bescheide gemäß § 21 Abs. 6 sowie gemäß § 22c Abs. 4 zweiter Satz, Abs. 5 und Abs. 6 des Arbeitnehmerschutzgesetzes werden mit Inkrafttreten des § 82a dieses Bundesgesetzes gegenstandslos.
 (6) Arbeitgeber, die über Kenntnisse auf dem Gebiet der Sicherheit und des Gesundheitsschutzes für die jeweilige Arbeitsstätte gemäß § 78b Abs. 2 Z 1 verfügen, dürfen das Unternehmermodell gemäß § 78b Abs. 1 Z 2 ohne Nachweis ausreichender Kenntnisse durch eine Bescheinigung gemäß § 78b Abs. 2 Z 2 oder § 78b Abs. 4 bis längstens 31. Dezember 1999 anwenden.
 
@@ -1743,15 +1771,15 @@ Für die Änderung dieser Arbeitsstätten ist eine Bewilligung gemäß § 92 Abs
 (4) Wird in einer Verordnung nach diesem Bundesgesetz eine Arbeitsstättenbewilligung für Arbeitsstätten vorgesehen, die nach § 2 Abs. 3 der Verordnung BGBl. Nr. 116/1976 keiner Betriebsbewilligung bedürfen, so ist in dieser Verordnung festzulegen, ob oder wie lange die bei Inkrafttreten einer solchen Verordnung bereits bestehenden Arbeitsstätten ohne Arbeitsstättenbewilligung weitergeführt werden dürfen und innerhalb welcher Frist ab Inkrafttreten der Verordnung ein allenfalls erforderlicher Bewilligungsantrag eingebracht werden muss.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR40144457","since":"2013-01-01","amended_by":"BGBl. I Nr. 118/2012"} -->
+<!-- {"label":"§ 118","id":"NOR40170207","since":"2015-06-01","amended_by":"BGBl. I Nr. 60/2015"} -->
 
 **Bauarbeiten**
-§ 118. (1) (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
-(2) § 97 Abs. 4 tritt erst mit Inkrafttreten von Regelungen über die Meldepflicht der Auftraggeber in Kraft. § 97 Abs. 7 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die die Meldung von solchen Bauarbeiten regelt, in Kraft.
+§ 118. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 159/2001)
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 60/2015)
 (3) Die Bauarbeiterschutzverordnung, BGBl. Nr. 340/1994, (BauV), gilt nach Maßgabe der folgenden Bestimmungen als Verordnung nach diesem Bundesgesetz. Für die Änderung der Bauarbeiterschutzverordnung ist dieses Bundesgesetz maßgeblich:
-- 1. (Anm.: aufgehoben durch BGBl. I Nr. 118/2012)
-- 2. (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
-- 3. (Anm.: aufgehoben durch BGBl. I Nr. 118/2012)
+(Anm.: Z 1 aufgehoben durch BGBl. I Nr. 118/2012)
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 159/2001)
+(Anm.: Z 3 aufgehoben durch BGBl. I Nr. 118/2012)
 - 4. Die §§ 158 Abs. 1 und 2 sowie 160 BauV entfallen.
 (4) Die nachstehend angeführten Übergangsbestimmungen dieses Bundesgesetzes gelten nicht für Baustellen:
 - 1. § 107 betreffend den Brandschutz und die Erste Hilfe,
@@ -1826,25 +1854,25 @@ Für die Änderung dieser Arbeitsstätten ist eine Bewilligung gemäß § 92 Abs
 (7) Das Arbeitnehmerschutzgesetz, BGBl. Nr. 234/1972, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 650/1989, tritt außer Kraft, soweit sich aus den §§ 112 und 115 bis 117 nicht anderes ergibt.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40149491","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
+<!-- {"label":"§ 125","id":"NOR40170208","since":"2015-06-01","amended_by":"BGBl. I Nr. 60/2015"} -->
 
-**Gemeinsame Bestimmungen zu den §§ 103 bis 124**
+**Gemeinsame Bestimmungen zu §§ 106 bis 124**
 § 125. (1) Bei Anwendung der Allgemeinen Arbeitnehmerschutzverordnung gelten die Begriffsbestimmungen des § 1 Z 1 bis 6 AAV.
-(2) Soweit in den gemäß §§ 103 bis 123 weitergeltenden Bestimmungen auf die „zuständige Behörde“ verwiesen wird, sind darunter die in § 99 dieses Bundesgesetzes angeführten Behörden zu verstehen.
-(3) Bescheide, durch die weitergehende Maßnahmen zum Schutz der Arbeitnehmer auf Grund des § 27 des Arbeitnehmerschutzgesetzes, auf Grund der gemäß § 24 des Arbeitnehmerschutzgesetzes erlassenen Verordnungen oder auf Grund der gemäß § 33 des Arbeitnehmerschutzgesetzes als Bundesgesetz weitergeltenden Verordnungen vorgeschrieben wurden, bleiben unberührt, soweit in § 103 Abs. 4 und 5, § 112 Abs. 4 und § 124 Abs. 2 nicht anderes bestimmt wird. Für die Abänderung oder Aufhebung solcher Bescheide gilt § 94 Abs. 7 dieses Bundesgesetzes.
+(2) Soweit in den gemäß §§ 106 bis 122 weitergeltenden Bestimmungen auf die „zuständige Behörde“ verwiesen wird, sind darunter die in § 99 dieses Bundesgesetzes angeführten Behörden zu verstehen.
+(3) Bescheide, durch die weitergehende Maßnahmen zum Schutz der Arbeitnehmer auf Grund des § 27 des Arbeitnehmerschutzgesetzes, auf Grund der gemäß § 24 des Arbeitnehmerschutzgesetzes erlassenen Verordnungen oder auf Grund der gemäß § 33 des Arbeitnehmerschutzgesetzes als Bundesgesetz weitergeltenden Verordnungen vorgeschrieben wurden, bleiben unberührt, soweit in § 112 Abs. 4 und § 124 Abs. 2 nicht anderes bestimmt wird. Für die Abänderung oder Aufhebung solcher Bescheide gilt § 94 Abs. 7 dieses Bundesgesetzes.
 (4) Soweit Bescheide im Sinne des Abs. 3 Maßnahmen zum Schutz der Arbeitnehmer beinhalten, die mit den in diesem Bundesgesetz oder in Verordnungen nach diesem Bundesgesetz vorgeschriebenen Maßnahmen vollinhaltlich übereinstimmen, werden sie gegenstandslos.
 (5) Abs. 3 und 4 gelten sinngemäß für Bescheide, durch die vor Inkrafttreten des Arbeitnehmerschutzgesetzes Maßnahmen zum Schutz der Arbeitnehmer vorgeschrieben wurden.
-(6) Für die Vorschreibung von Maßnahmen zum Schutz der Arbeitnehmer, die über die gemäß §§ 106 bis 114 sowie §§ 118 bis 123 weitergeltenden Bestimmungen hinausgehen, gilt § 94 Abs. 3 bis 7.
-(7) In jeder Arbeitsstätte ist ein Abdruck der gemäß §§ 103 bis 123 weitergeltenden Bestimmungen, soweit diese für die Arbeitsstätte anzuwenden sind, an geeigneter, für die Arbeitnehmer leicht zugänglicher Stelle aufzulegen oder den Arbeitnehmern mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen.
-(8) Tritt eine gemäß §§ 103 bis 123 weitergeltende Bestimmung durch Inkrafttreten einer Verordnung nach diesem Bundesgesetz außer Kraft, so ist dies in der betreffenden Verordnung festzustellen.
+(6) Für die Vorschreibung von Maßnahmen zum Schutz der Arbeitnehmer, die über die gemäß §§ 106 bis 114 sowie §§ 119 bis 122 weitergeltenden Bestimmungen hinausgehen, gilt § 94 Abs. 3 bis 7.
+(7) In jeder Arbeitsstätte ist ein Abdruck der gemäß §§ 106 bis 122 weitergeltenden Bestimmungen, soweit diese für die Arbeitsstätte anzuwenden sind, an geeigneter, für die Arbeitnehmer leicht zugänglicher Stelle aufzulegen oder den Arbeitnehmern mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen.
+(8) Tritt eine gemäß §§ 106 bis 122 weitergeltende Bestimmung durch Inkrafttreten einer Verordnung nach diesem Bundesgesetz außer Kraft, so ist dies in der betreffenden Verordnung festzustellen.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40026522","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+<!-- {"label":"§ 126","id":"NOR40170209","since":"2015-06-01","amended_by":"BGBl. I Nr. 60/2015"} -->
 
 **Ausnahmegenehmigungen**
-§ 126. (1) Bescheide, mit denen Ausnahmen von den gemäß § 103 bis 123 weitergeltenden Bestimmungen genehmigt wurden, bleiben unberührt, soweit in §§ 103 und 116 sowie in Abs. 4 nicht anderes bestimmt wird.
-(2) Die zuständige Behörde kann auf begründeten Antrag Ausnahmen von den gemäß §§ 106 bis 111, 114 sowie 118 bis 123 weitergeltenden Bestimmungen zulassen, wenn
-- 1. (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
+§ 126. (1) Bescheide, mit denen Ausnahmen von den gemäß §§ 106 bis 122 weitergeltenden Bestimmungen genehmigt wurden, bleiben unberührt, soweit in § 116 sowie in Abs. 4 nicht anderes bestimmt wird.
+(2) Die zuständige Behörde kann auf begründeten Antrag Ausnahmen von den gemäß §§ 106 bis 111, 114 sowie 119 bis 122 weitergeltenden Bestimmungen zulassen, wenn
+(Anm.: Z 1 aufgehoben durch BGBl. I Nr. 159/2001)
 - 2. nach den Umständen des Einzelfalls zu erwarten ist, daß die Sicherheit und Gesundheit der Arbeitnehmer durch die Ausnahme nicht beeinträchtigt werden, oder daß durch eine andere vom Arbeitgeber/von der Arbeitgeberin vorgesehene Maßnahme zumindest der gleiche Schutz erreicht wird wie bei Einhaltung der betreffenden Bestimmung.
 (3) Die Wirksamkeit von Ausnahmen nach Abs. 1 und 2 wird durch einen Wechsel in der Person des Arbeitgebers nicht berührt, wenn sich der für die Ausnahme maßgebliche Sachverhalt nicht geändert hat. Ausnahmen sind von der zuständigen Behörde aufzuheben, wenn die Voraussetzungen für die Erteilung der Ausnahme nicht mehr vorliegen.
 (4) In den in Durchführung dieses Bundesgesetzes erlassenen Verordnungen ist gegebenenfalls festzulegen, daß vor Inkrafttreten der Verordnung erlassene Bescheide, allenfalls nach einer festzulegenden Übergangsfrist, gegenstandslos werden, soweit durch sie Ausnahmen von Anforderungen genehmigt wurden, deren Anwendung unabhängig von den Umständen des Einzelfalls zur Gewährleistung der Sicherheit und Gesundheit der Arbeitnehmer erforderlich ist.
