@@ -35,7 +35,7 @@ language_status: "official"
 - 3. für Heimarbeiterinnen mit den in Abschnitt 10 vorgesehenen Abweichungen.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40057686","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
+<!-- {"label":"§ 2a","id":"NOR40170212","since":"2015-06-01","amended_by":"BGBl. I Nr. 60/2015"} -->
 
 **Abschnitt 2**
 **Evaluierung**
@@ -48,13 +48,9 @@ language_status: "official"
 - 4. ionisierende und nicht ionisierende Strahlungen;
 - 5. extreme Kälte und Hitze;
 - 6. Bewegungen und Körperhaltungen, geistige und körperliche Ermüdung und sonstige mit der Tätigkeit der Dienstnehmerin verbundene körperliche Belastung;
-- 7. biologische Stoffe im Sinne des § 40 Abs. 4 7 2 bis 4 ASchG, soweit bekannt ist, daß diese Stoffe oder die im Falle einer durch sie hervorgerufenen Schädigung anzuwendenden therapeutischen Maßnahmen die Gesundheit der werdenden Mutter oder des werdenden Kindes gefährden;
+- 7. biologische Arbeitsstoffe im Sinne des § 40 Abs. 5 Z 2 bis 4 ASchG, soweit bekannt ist, daß diese Stoffe oder die im Falle einer durch sie hervorgerufenen Schädigung anzuwendenden therapeutischen Maßnahmen die Gesundheit der werdenden Mutter oder des werdenden Kindes gefährden;
 - 8. gesundheitsgefährdende Arbeitsstoffe;
-- 9. folgende Verfahren:
-  - a) Herstellung von Auramin;
-  - b) Arbeiten, bei denen die Dienstnehmerin polyzyklischen aromatischen Kohlenwasserstoffen ausgesetzt ist, die im Steinkohlenruß, Steinkohlenteer, Steinkohlenpech, Steinkohlenrauch oder Steinkohlenstaub vorhanden sind;
-  - c) Arbeiten, bei denen die Dienstnehmerin Staub, Rauch oder Nebel beim Rösten oder bei der elektrolytischen Raffination von Nickelmatte ausgesetzt ist und
-  - d) Starke-Säure-Verfahren bei der Herstellung von Isopropylalkohol;
+(Anm.: Z 9 aufgehoben durch BGBl. I Nr. 60/2015)
 - 10. Bergbauarbeiten unter Tage;
 - 11. Arbeiten in Druckluft (Luft mit einem Überdruck von mehr als 0,1 bar), insbesondere in Druckkammern und beim Tauchen.
 zu berücksichtigen.
@@ -74,7 +70,7 @@ zu erfolgen.
 (2) Ist eine Änderung der Arbeitsbedingungen aus objektiven Gründen nicht möglich oder dem Dienstgeber oder der Dienstnehmerin nicht zumutbar, so ist die Dienstnehmerin auf einem anderen Arbeitsplatz zu beschäftigen. Besteht kein geeigneter Arbeitsplatz, so ist die Dienstnehmerin von der Arbeit freizustellen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40052551","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
+<!-- {"label":"§ 3","id":"NOR40170213","since":"2015-06-01","amended_by":"BGBl. I Nr. 60/2015"} -->
 
 **Abschnitt 3**
 **Beschäftigungsverbote**
@@ -84,12 +80,12 @@ zu erfolgen.
 (3) Über die Achtwochenfrist (Abs. 1) hinaus darf eine werdende Mutter auch dann nicht beschäftigt werden, wenn nach einem von ihr vorgelegten Zeugnis eines Arbeitsinspektionsarztes oder eines Amtsarztes Leben oder Gesundheit von Mutter oder Kind bei Fortdauer der Beschäftigung gefährdet wäre.
 (4) Werdende Mütter haben, sobald ihnen ihre Schwangerschaft bekannt ist, dem Dienstgeber hievon unter Bekanntgabe des voraussichtlichen Geburtstermines Mitteilung zu machen. Darüber hinaus sind sie verpflichtet, innerhalb der vierten Woche vor dem Beginn der Achtwochenfrist (Abs. 1) den Dienstgeber auf deren Beginn aufmerksam zu machen. Auf Verlangen des Dienstgebers haben werdende Mütter eine ärztliche Bescheinigung über das Bestehen der Schwangerschaft und den voraussichtlichen Zeitpunkt ihrer Entbindung vorzulegen. Bei einem vorzeitigen Ende der Schwangerschaft ist der Dienstgeber zu verständigen.
 (5) Allfällige Kosten für einen weiteren Nachweis der Schwangerschaft und des voraussichtlichen Zeitpunktes der Entbindung, der vom Dienstgeber verlangt wird, hat der Dienstgeber zu tragen.
-(6) Der Dienstgeber ist verpflichtet, unverzüglich nach Kenntnis von der Schwangerschaft einer Dienstnehmerin (Heimarbeiterin) oder, wenn er eine ärztliche Bescheinigung darüber verlangt hat (Abs. 4), unverzüglich nach Vorlage dieser Bescheinigung dem zuständigen Arbeitsinspektorat schriftlich Mitteilung zu machen. Hiebei sind Name, Alter, Tätigkeit und der Arbeitsplatz der werdenden Mutter sowie der voraussichtliche Geburtstermin anzugeben. Ist der Betrieb vom Wirkungsbereich der Arbeitsinspektion ausgenommen, so hat der Dienstgeber die Mitteilung über die Schwangerschaft einer Dienstnehmerin an die gemäß § 35 Abs. 1 berufene Behörde zu richten. Eine Abschrift der Meldung an die Arbeitsinspektion oder die sonst zuständige Behörde ist der Dienstnehmerin (Heimarbeiterin) vom Dienstgeber zu übergeben. Ist in einem Betrieb eine eigene betriebsärztliche Betreuung eingerichtet, so hat der Dienstgeber auch den Leiter der betriebsärztlichen Betreuung über die Schwangerschaft einer Dienstnehmerin zu informieren.
+(6) Der Dienstgeber ist verpflichtet, unverzüglich nach Kenntnis von der Schwangerschaft einer Dienstnehmerin (Heimarbeiterin) oder, wenn er eine ärztliche Bescheinigung darüber verlangt hat (Abs. 4), unverzüglich nach Vorlage dieser Bescheinigung dem zuständigen Arbeitsinspektorat schriftlich Mitteilung zu machen. Hiebei sind Name, Alter, Tätigkeit und der Arbeitsplatz der werdenden Mutter sowie der voraussichtliche Geburtstermin anzugeben. Ist der Betrieb vom Wirkungsbereich der Arbeitsinspektion ausgenommen, so hat der Dienstgeber die Mitteilung über die Schwangerschaft einer Dienstnehmerin an die gemäß § 35 Abs. 1 berufene Behörde zu richten. Eine Abschrift der Meldung an die Arbeitsinspektion oder die sonst zuständige Behörde ist der Dienstnehmerin (Heimarbeiterin) vom Dienstgeber zu übergeben. Ist in einem Betrieb eine eigene arbeitsmedizinische Betreuung eingerichtet, so hat der Dienstgeber auch den Leiter der arbeitsmedizinischen Betreuung über die Schwangerschaft einer Dienstnehmerin zu informieren.
 (7) Dienstgeber gemäß § 3 Abs. 2 des Arbeitskräfteüberlassungsgesetzes, BGBl. Nr. 196/1988, sind darüber hinaus verpflichtet, dem zuständigen Arbeitsinspektorat den Wechsel des Beschäftigers einer schwangeren Dienstnehmerin oder die Tatsache des häufigen, kurzfristigen Wechsels anzuzeigen.
 (8) Ist die werdende Mutter durch notwendige schwangerschaftsbedingte Vorsorgeuntersuchungen, insbesondere solche nach der Mutter-Kind-Paß-Verordnung, BGBl. II Nr. 470/2001, die außerhalb der Arbeitszeit nicht möglich oder nicht zumutbar sind, an der Dienstleistung verhindert, hat sie Anspruch auf Fortzahlung des Entgelts.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40057687","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
+<!-- {"label":"§ 4","id":"NOR40170214","since":"2015-06-01","amended_by":"BGBl. I Nr. 60/2015"} -->
 
 § 4. (1) Werdende Mütter dürfen keinesfalls mit schweren körperlichen Arbeiten oder mit Arbeiten oder in Arbeitsverfahren beschäftigt werden, die nach der Art des Arbeitsvorganges oder der verwendeten Arbeitsstoffe oder geräte für ihren Organismus oder für das werdende Kind schädlich sind.
 (2) Als Arbeiten im Sinne des Abs. 1 sind insbesondere anzusehen:
@@ -103,7 +99,7 @@ zu erfolgen.
 - 8. das Schälen von Holz mit Handmessern;
 - 9. Akkordarbeiten, akkordähnliche Arbeiten, Fließarbeiten mit vorgeschriebenem Arbeitstempo, leistungsbezogene Prämienarbeiten und sonstige Arbeiten, bei denen durch gesteigertes Arbeitstempo ein höheres Entgelt erzielt werden kann, wie beispielsweise Arbeiten, für die Entgelt gebührt, das auf Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfassungsverfahren, Kleinstzeitverfahren oder ähnlichen Entgeltfindungsmethoden beruht, wenn die damit verbundene durchschnittliche Arbeitsleistung die Kräfte der werdenden Mutter übersteigt. Nach Ablauf der 20. Schwangerschaftswoche sind Akkordarbeiten, akkordähnliche Arbeiten, leistungsbezogene Prämienarbeiten sowie Fließarbeiten mit vorgeschriebenem Arbeitstempo jedenfalls untersagt; Arbeiten, für die Entgelt gebührt, das auf Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfassungsverfahren, Kleinstzeitverfahren oder ähnlichen Entgeltfindungsmethoden beruht, können im Einzelfall vom zuständigen Arbeitsinspektorat untersagt werden;
 - 10. Arbeiten, die von werdenden Müttern ständig im Sitzen verrichtet werden müssen, es sei denn, daß ihnen Gelegenheit zu kurzen Unterbrechungen ihrer Arbeit gegeben wird;
-- 11. Arbeiten mit biologischen Stoffen im Sinne des § 40 Abs. 4 Z 2 bis 4 ASchG, soweit bekannt ist, daß diese Stoffe oder die im Falle einer durch sie hervorgerufenen Schädigung anzuwendenden therapeutischen Maßnahmen die Gesundheit der werdenden Mutter oder des werdenden Kindes gefährden;
+- 11. Arbeiten mit biologischen Arbeitsstoffen im Sinne des § 40 Abs. 5 Z 2 bis 4 ASchG, soweit bekannt ist, daß diese Stoffe oder die im Falle einer durch sie hervorgerufenen Schädigung anzuwendenden therapeutischen Maßnahmen die Gesundheit der werdenden Mutter oder des werdenden Kindes gefährden;
 - 12. Bergbauarbeiten unter Tage;
 - 13. Arbeiten in Druckluft (Luft mit einem Überdruck von mehr als 0,1 bar), insbesondere in Druckkammern und beim Tauchen.
 (3) Werdende Mütter dürfen nicht mit Arbeiten beschäftigt werden, bei denen sie mit Rücksicht auf ihre Schwangerschaft besonderen Unfallsgefahren ausgesetzt sind.
