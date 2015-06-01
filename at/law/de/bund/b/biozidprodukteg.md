@@ -13,11 +13,8 @@ language_status: "official"
 # Biozidproduktegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40152272","since":"2013-09-01"} -->
+<!-- {"label":"§ 1","id":"NOR40152313","since":"2015-06-01"} -->
 
-**1. Abschnitt**
-**Allgemeine Bestimmungen**
-**Anwendungsbereich**
 § 1. (1) Dieses Bundesgesetz dient der Vollziehung der Verordnung (EU) Nr. 528/2012 über die Bereitstellung auf dem Markt und die Verwendung von Biozidprodukten (im Folgenden: Biozidprodukteverordnung), ABl. Nr. L 167 vom 27.06.2012 S. 1, und aller weiteren, den Bereich des Inverkehrbringens von Biozidprodukten regelnden Durchführungsrechtsakte der Europäischen Union, wie insbesondere der Verordnung (EG) Nr. 1451/2007 über die zweite Phase des Zehn-Jahres-Arbeitsprogramms gemäß Artikel 16 Absatz 2 der Richtlinie 98/8/EG des Europäischen Parlaments und des Rates über das Inverkehrbringen von Biozid-Produkten, ABl. Nr. L 325 vom 11.12.2007 S. 3.
 (2) Die in diesem Bundesgesetz verwendeten Begriffe, wie insbesondere „Biozidprodukt“, „Biozidproduktefamilie“, „Wirkstoff“ und „behandelte Waren“, sind gemäß den in der Biozidprodukteverordnung festgelegten Definitionen zu verstehen.
 (3) Auf Biozidprodukte ist der III. Abschnitt des Chemikaliengesetzes 1996 – ChemG 1996, BGBl. I Nr. 53/1997, nicht anzuwenden, soweit in Abs. 4 und 5 nicht anderes bestimmt ist.
@@ -25,7 +22,7 @@ language_status: "official"
 (5) § 45 Abs. 1 zweiter Satz sowie Abs. 3 und 4 und § 46 Abs. 3 des Chemikaliengesetzes 1996 sind sinngemäß auf Biozidprodukte anzuwenden, die gemäß
 - 1. den im Chemikaliengesetz 1996 festgelegten Kriterien die gefährliche Eigenschaft
   - a) „gesundheitsschädlich“ (§ 3 Abs. 1 Z 8 ChemG 1996, BGBl. I Nr. 53/1997, in der Fassung gemäß der ChemG-Novelle 2011, BGBl. I Nr. 7/2012) oder
-  - b) (Anm.: Tritt mit 1.6.2015 in Kraft.)
+  - b) „sensibilisierend“ (§ 3 Abs. 1 Z 11 ChemG 1996, BGBl. I Nr. 53/1997, in der Fassung gemäß der ChemG-Novelle 2011, BGBl. I Nr. 7/2012) durch Einatmen mit dem R-Satz 42 („Sensibilisierung durch Einatmen möglich“) aufweisen oder
 - 2. den in der CLP-Verordnung festgelegten Kriterien einer der Gefahrenklassen oder Gefahrenkategorien
   - a) „akute orale Toxizität“ der Kategorie 4,
   - b) „akute dermale Toxizität“ der Kategorie 4,
@@ -34,7 +31,7 @@ language_status: "official"
   - e) „spezifische Zielorgan-Toxizität, einmalige Exposition“ der Kategorie 1 oder 2
   - f) „spezifische Zielorgan-Toxizität, wiederholte Exposition“, der Kategorie 1 oder 2,
   - g) „Aspirationsgefahr“ der Kategorie 1 oder
-  - h) (Anm.: Tritt mit 1.6.2015 in Kraft.)
+  - h) „sensibilisierend für die Atemwege“ der Kategorie 1, Unterkategorie 1A oder 1B
 zuzuordnen sind, wenn sie gemäß der CLP-Verordnung eingestuft werden.
 (6) Wenn in der Biozidprodukteverordnung auf die Richtlinie 90/167/EWG zur Festlegung der Bedingungen für die Herstellung, das Inverkehrbringen und die Verwendung von Fütterungsarzneimitteln in der Gemeinschaft, ABl. Nr. L 92 vom 07.04.1990 S. 42, die Richtlinie 2001/82/EG zur Schaffung eines Gemeinschaftskodexes für Tierarzneimittel, ABl. Nr. L 311 vom 28.11.2001 S. 1, oder die Richtlinie 2001/83/EG zur Schaffung eines Gemeinschaftskodexes für Humanarzneimittel, ABl. Nr. L 311 vom 28.11.2001 S. 67, Bezug genommen wird, so ist dies in Angelegenheiten der Anwendung der Biozidprodukteverordnung im Bundesgebiet und der Vollziehung dieses Bundesgesetzes als Verweis auf das Arzneimittelgesetz, BGBl. Nr. 185/1983, zu verstehen.
 (7) Wenn in der Biozidprodukteverordnung auf die Richtlinie 90/385/EWG zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über aktive implantierbare medizinische Geräte, ABl. Nr. L 189 vom 20.07.1990 S.17, die Richtlinie 93/42/EWG über Medizinprodukte, ABl. Nr. L 169 vom 12.07.1993 S. 1, oder die Richtlinie 98/79/EG über In-vitro-Diagnostika, ABl. Nr. L 331 vom 07.12.1998 S. 1, Bezug genommen wird, so ist dies in Angelegenheiten der Anwendung der Biozidprodukteverordnung im Bundesgebiet und der Vollziehung dieses Bundesgesetzes als Verweis auf das Medizinproduktegesetz, BGBl. Nr. 657/1996, zu verstehen.
