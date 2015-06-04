@@ -37,7 +37,7 @@ language_status: "official"
 § 3. Soweit an einer Schule die erforderlichen schulautonomen Lehrplanbestimmungen nicht getroffen werden, sind diese von der Schulbehörde erster Instanz zu erlassen.
 
 ## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"NOR40164672","since":"2014-08-28","amended_by":"BGBl. II Nr. 209/2014"} -->
+<!-- {"label":"Art. 1 § 4","id":"NOR40170974","since":"2015-06-04","amended_by":"BGBl. II Nr. 152/2015"} -->
 
 § 4. (1) Diese Verordnung tritt wie folgt in Kraft:
 - 1. Artikel I § 2 Z 1 sowie die Anlage B 1 treten mit 1. September 1994 in Kraft,
@@ -70,6 +70,9 @@ in Kraft.
 - 3. die Anlagen A1B, A4 und A4B treten (mit Ausnahme der Lehrpläne für den Religionsunterricht) jeweils hinsichtlich des 1. Semesters mit 1. September 2006, hinsichtlich des 2. Semesters mit Beginn des 2. Semesters des Schuljahres 2006/07 und hinsichtlich der weiteren Klassen semesterweise aufsteigend in Kraft;
 - 4. die Anlage A3 tritt (mit Ausnahme der Lehrpläne für den Religionsunterricht) hinsichtlich des I. Jahrganges mit 1. September 2006 und hinsichtlich der weiteren Jahrgänge jahrgangsweise aufsteigend in Kraft.
 (7) Die Anlagen A1, A2 und A3 sowie die Anlage B1 in der Fassung der Verordnung BGBl. II Nr. 209/2014 treten (mit Ausnahme der Lehrpläne für den Religionsunterricht sowie weiters mit Ausnahme der Festlegung der Bildungs- und Lehraufgaben, der Lehrstoffe und der didaktischen Grundsätze ab der 10. Schulstufe als Kompetenzmodule und deren Aufteilung auf der 10. bis zur vorletzten Schulstufe auf die einzelnen Semester) jeweils hinsichtlich der I. Jahrgänge der Handelsakademie, der zweisprachigen Handelsakademie, des Aufbaulehrganges der Handelsakademie und hinsichtlich der 1. Klasse der Handelsschule mit 1. September 2014 sowie hinsichtlich der weiteren Jahrgänge und Klassen jeweils mit 1. September der Folgejahre aufsteigend in Kraft. Die Festlegung der Bildungs- und Lehraufgaben, der Lehrstoffe und der didaktischen Grundsätze ab der 10. Schulstufe als Kompetenzmodule und deren Aufteilung auf der 10. bis zur vorletzten Schulstufe auf die einzelnen Semester treten hinsichtlich der II. Jahrgänge der Handelsakademie, der zweisprachigen Handelsakademie, des Aufbaulehrganges der Handelsakademie und hinsichtlich der 2. Klasse der Handelsschule mit 1. September 2017 sowie hinsichtlich der weiteren Jahrgänge und Klassen jeweils mit 1. September der Folgejahre aufsteigend in Kraft.
+(8) Die nachstehend genannten Bestimmungen dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 152/2015 treten wie folgt in Kraft:
+- 1. Die Anlagen A4 und A4B treten (mit Ausnahme der Lehrpläne für den Religionsunterricht) hinsichtlich der 1. Semester mit 1. September 2015, hinsichtlich der 2. Semester mit 1. Februar 2016 und hinsichtlich der weiteren Semester jeweils mit 1. September bzw. 1. Februar der Folgejahre semesterweise aufsteigend in Kraft,
+- 2. Die Änderungen der Anlagen A1, A2 und A3 sowie B1 treten mit Ablauf des Tages der Kundmachung dieser Verordnung im Bundesgesetzblatt in Kraft.
 
 ## Art. 1 § 5
 <!-- {"label":"Art. 1 § 5","id":"NOR40012100","since":"2000-10-04","amended_by":"BGBl. II Nr. 325/2000"} -->
@@ -86,7 +89,7 @@ Auf Grund des § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, 
 Die in den Anlagen wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiemit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, in seiner jeweils geltenden Fassung, bekanntgemacht.
 
 ## Anl. 1/01
-<!-- {"label":"Anl. 1/01","id":"NOR40165718","since":"2014-11-12","amended_by":"BGBl. II Nr. 284/2014"} -->
+<!-- {"label":"Anl. 1/01","id":"NOR40170975","since":"2015-06-04","amended_by":"BGBl. II Nr. 152/2015"} -->
 
 **Anlage A1**
 **Lehrplan der Handelsakademie**
@@ -291,7 +294,7 @@ Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
 - 3. Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 - 4. Islamischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. Nr. 421/1983 idF BGBl. II Nr. 234/2011
+Siehe die Bekanntmachung BGBl. II Nr. 234/2011
 - 5. Israelitischer Religionsunterricht
 Die Bekanntmachung BGBl. Nr. 88/1985 in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
 - 6. Neuapostolischer Religionsunterricht
@@ -5398,7 +5401,7 @@ Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene
 Wie im jeweiligen Jahrgang des entsprechenden Pflichtgegenstandes, unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
 
 ## Anl. 1/02
-<!-- {"label":"Anl. 1/02","id":"NOR40165719","since":"2014-11-12","amended_by":"BGBl. II Nr. 284/2014"} -->
+<!-- {"label":"Anl. 1/02","id":"NOR40170976","since":"2015-06-04","amended_by":"BGBl. II Nr. 152/2015"} -->
 
 **Anlage A2**
 **Lehrplan der Zweisprachigen Handelsakademie**
@@ -5610,7 +5613,7 @@ Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
 - 3. Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 - 4. Islamischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. Nr. 421/1983 idF BGBl. II Nr. 234/2011
+Siehe die Bekanntmachung BGBl. II Nr. 234/2011
 - 5. Israelitischer Religionsunterricht
 Die Bekanntmachung BGBl. Nr. 88/1985 in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
 - 6. Neuapostolischer Religionsunterricht
@@ -6248,7 +6251,7 @@ Wie im Lehrplan der Handelsakademie (Anlage A1)
 Wie im Lehrplan der Handelsakademie (Anlage A1)
 
 ## Anl. 1/03
-<!-- {"label":"Anl. 1/03","id":"NOR40165720","since":"2014-11-12","amended_by":"BGBl. II Nr. 284/2014"} -->
+<!-- {"label":"Anl. 1/03","id":"NOR40170977","since":"2015-06-04","amended_by":"BGBl. II Nr. 152/2015"} -->
 
 **Anlage A3**
 **LEHRPLAN DES AUFBAULEHRGANGES AN HANDELSAKADEMIEN**
@@ -6339,7 +6342,7 @@ Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
 - 3. Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 - 4. Islamischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. Nr. 421/1983 idF BGBl. II Nr. 234/2011
+Siehe die Bekanntmachung BGBl. II Nr. 234/2011
 - 5. Israelitischer Religionsunterricht
 Die Bekanntmachung BGBl. Nr. 88/1985 in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
 - 6. Neuapostolischer Religionsunterricht
@@ -6920,7 +6923,7 @@ Festigung und Erweiterung, situations- und adressatenadäquate registerspezifisc
 Eine zweistündige Schularbeit (bei Bedarf dreistündig)
 **2.3 Lebende Fremdsprache**
 **Didaktische Grundsätze:**
-Der Unterricht ist so zu gestalten, dass die Schülerinnen und Schüler sowohl in den rezeptiven als auch in den produktiven Fertigkeiten das Niveau des Basic Users A2 gemäß GER (Empfehlung des Ministerkomitees des Europarates an die Mitgliedstaaten Nr. R (98) 6 vom 17. März 1989 zum Gemeinsamen Europäischen Referenzrahmen für Sprachen) erreichen. Der Sprachunterricht ist darauf hin auszurichten, dass die fünf Fertigkeiten laut GER ausgewogen trainiert werden. Sprachliche Kommunikation findet im Rahmen der privaten, öffentlichen und beruflichen Domänen (Lebensbereiche) und der Domäne Bildung statt. Die Lebens- und Erfahrungswelt von Jugendlichen ist zu berücksichtigen. Die im Übungsfirmenunterricht erworbenen Kompetenzen sind im Fremdsprachenunterricht in der beruflichen Domäne einzusetzen.
+Der Unterricht ist so zu gestalten, dass die Schülerinnen und Schüler sowohl in den rezeptiven als auch in den produktiven Fertigkeiten das Niveau des Independent User B1 gemäß GER (Empfehlung des Ministerkomitees des Europarates an die Mitgliedstaaten Nr. R (98) 6 vom 17. März 1989 zum Gemeinsamen Europäischen Referenzrahmen für Sprachen) erreichen. Der Sprachunterricht ist darauf hin auszurichten, dass die fünf Fertigkeiten laut GER ausgewogen trainiert werden. Sprachliche Kommunikation findet im Rahmen der privaten, öffentlichen und beruflichen Domänen (Lebensbereiche) und der Domäne Bildung statt. Die Lebens- und Erfahrungswelt von Jugendlichen ist zu berücksichtigen. Die im Übungsfirmenunterricht erworbenen Kompetenzen sind im Fremdsprachenunterricht in der beruflichen Domäne einzusetzen.
 Die sprachlichen Aktivitäten sind so zu wählen, dass die Schülerinnen und Schüler sich in einfachen, routinemäßigen Situationen verständigen können, in denen es um einen einfachen und direkten Austausch von Informationen über vertraute und geläufige Dinge geht. Sie können mit einfachen Mitteln die eigene Herkunft und Ausbildung, die direkte Umgebung und Dinge im Zusammenhang mit unmittelbaren Bedürfnissen beschreiben.
 Im Sinne der gelebten Internationalität sollen Auslandskontakte wie Schulpartnerschaften, internationale Projekte, Praktika, Projektwochen usw. gefördert werden.
 I. Jahrgang:
@@ -14084,7 +14087,7 @@ Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
 Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
 
 ## Anl. 2/01
-<!-- {"label":"Anl. 2/01","id":"NOR40165721","since":"2014-11-12","amended_by":"BGBl. II Nr. 284/2014"} -->
+<!-- {"label":"Anl. 2/01","id":"NOR40170980","since":"2015-06-04","amended_by":"BGBl. II Nr. 152/2015"} -->
 
 **Anlage B1**
 **LEHRPLAN DER HANDELSSCHULE**
@@ -14259,7 +14262,7 @@ Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
 - 3. Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 - 4. Islamischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. Nr. 421/1983 idF BGBl. II Nr. 234/2011
+Siehe die Bekanntmachung BGBl. II Nr. 234/2011
 - 5. Israelitischer Religionsunterricht
 Die Bekanntmachung BGBl. Nr. 88/1985 in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
 - 6. Neuapostolischer Religionsunterricht
@@ -14514,8 +14517,8 @@ Bereich An Gesprächen teilnehmen
 - – in einfachen Gesprächen die Rolle der Sprachmittlerin bzw. des Sprachmittlers in berufsrelevanten Situationen übernehmen,
 - – im privaten und beruflichen Bereich die meisten Situationen bewältigen, die sich aus den Domänen ergeben.
 Bereich Zusammenhängend sprechen
-- – in einer Reihe von einfachen Sätzen über gewohnheitsmäßige, vergangene und geplante Aktivitäten und über Ereignisse berichten,
-- – ihre Ausbildung bzw. ihre beruflichen Erfahrungen wie Praktika, Ferial- oder Teilzeitjobs in einfachen Sätzen beschreiben,
+- – –in einer Reihe von einfachen Sätzen über gewohnheitsmäßige, vergangene und geplante Aktivitäten und über Ereignisse berichten,
+- – –ihre Ausbildung bzw. ihre beruflichen Erfahrungen wie Praktika, Ferial- oder Teilzeitjobs in einfachen Sätzen beschreiben,
 - – eine einfache, selbstverfasste und vorbereitete Präsentation zu einem vertrauten Thema halten und Fragen dazu beantworten,
 - – ihre eigene Meinung zu vertrauten Themen ausdrücken und begründen,
 - – das Arbeitsumfeld der Übungsfirma und deren Arbeitsabläufe, Produkte oder Dienstleistungen in mehreren Sätzen beschreiben,
