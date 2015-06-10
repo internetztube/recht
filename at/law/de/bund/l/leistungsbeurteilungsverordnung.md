@@ -70,7 +70,7 @@ Bei der Mitarbeit sind Leistungen zu berücksichtigen, die der Schüler in Allei
 (3) Aufzeichnungen über diese Leistungen sind so oft und so eingehend vorzunehmen, wie dies für die Leistungsbeurteilung erforderlich ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40140154","since":"2012-09-01","amended_by":"BGBl. II Nr. 185/2012"} -->
+<!-- {"label":"§ 5","id":"NOR40171197","since":"2015-06-10","amended_by":"BGBl. II Nr. 153/2015"} -->
 
 **Mündliche Prüfungen**
 § 5. (1) Mündliche Prüfungen bestehen aus mindestens zwei voneinander möglichst unabhängigen an einen bestimmten Schüler gerichteten Fragen, die dem Schüler die Möglichkeit bieten, seine Kenntnisse auf einem oder mehreren Stoffgebieten darzulegen oder anzuwenden.
@@ -79,7 +79,7 @@ Bei der Mitarbeit sind Leistungen zu berücksichtigen, die der Schüler in Allei
 (4) Die mündliche Prüfung eines Schülers darf in den allgemeinbildenden Pflichtschulen, in der Unterstufe der allgemeinbildenden höheren Schulen und in den Berufsschulen höchstens zehn Minuten, ansonsten höchstens fünfzehn Minuten dauern. In den berufsbildenden mittleren und höheren Schulen ist überdies in den technischen Unterrichtsgegenständen eine angemessene Zeit zur Vorbereitung zu gewähren.
 (5) Für die Durchführung von mündlichen Prüfungen ist nach Möglichkeit nicht der überwiegende Teil einer Unterrichtsstunde aufzuwenden.
 (6) Bei der Durchführung der mündlichen Prüfung ist davon auszugehen, daß über Stoffgebiete, die in einem angemessenen Zeitraum vor der mündlichen Prüfung durchgenommen wurden, eingehender geprüft werden kann, während über Stoffgebiete, die in einem weiter zurückliegenden Zeitpunkt behandelt wurden, sofern sie nicht für die Behandlung der betreffenden Prüfungsaufgabe Voraussetzung sind, nur übersichtsweise geprüft werden kann.
-(7) Die Bestimmungen des Abs. 6 sind bei Feststellungs-, Nachtrags- und Wiederholungsprüfungen nicht anzuwenden.
+(7) Die Bestimmungen des Abs. 6 sind bei Feststellungs-, Nachtrags-, Wiederholungs- und Semesterprüfungen nicht anzuwenden.
 (8) Auf Fehler, die während einer mündlichen Prüfung auftreten und die die weitere Lösung der Aufgabe wesentlich beeinflussen, ist sogleich hinzuweisen.
 (9) Mündliche Prüfungen dürfen nicht an einem unmittelbar auf mindestens drei aufeinanderfolgende schulfreie Tage folgenden Tag durchgeführt werden. Ferner dürfen Schüler, die an einer mehrtägigen Schulveranstaltung oder einer mehrtägigen schulbezogenen Veranstaltung teilgenommen haben, an dem auf diese Veranstaltungen unmittelbar folgenden Tag mündlich nicht geprüft werden. Dies gilt nicht, wenn sich der Schüler zu der mündlichen Prüfung freiwillig meldet und für ganzjährige Berufsschulen.
 (10) In den allgemeinbildenden Pflichtschulen und der Unterstufe der allgemeinbildenden höheren Schulen darf an einem Schultag, an dem eine Schularbeit oder ein standardisierter Test in der betreffenden Klasse stattfindet, keine mündliche Prüfung durchgeführt werden, und es dürfen für einen Schüler nicht mehr als zwei mündliche Prüfungen an einem Schultag stattfinden.
@@ -104,7 +104,7 @@ Bei der Mitarbeit sind Leistungen zu berücksichtigen, die der Schüler in Allei
 (4) Die mündliche Übung eines Schülers soll in den allgemeinbildenden Pflichtschulen sowie in der Unterstufe der allgemeinbildenden höheren Schulen nicht länger als 10 Minuten, ansonsten nicht länger als 15 Minuten dauern.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40141472","since":"2012-09-01","amended_by":"BGBl. II Nr. 255/2012"} -->
+<!-- {"label":"§ 7","id":"NOR40171203","since":"2015-06-10","amended_by":"BGBl. II Nr. 153/2015"} -->
 
 **Schularbeiten**
 § 7. (1) Schularbeiten sind im Lehrplan vorgesehene schriftliche Arbeiten zum Zwecke der Leistungsfeststellung in der Dauer von einer Unterrichtsstunde, sofern im Lehrplan nicht anderes bestimmt ist.
@@ -118,9 +118,9 @@ Bei der Mitarbeit sind Leistungen zu berücksichtigen, die der Schüler in Allei
 - b) in den allgemeinbildenden Schulen für einen Schultag für einen Schüler mehr als eine Schularbeit oder in einer Woche mehr als zwei Schularbeiten oder Schularbeiten ab der 5. Unterrichtsstunde,
 - c) in den berufsbildenden Pflichtschulen für einen Schultag für einen Schüler mehr als zwei Schularbeiten, in lehrgangsmäßigen Berufsschulen jedoch mehr als drei Schularbeiten in einer Woche, oder Schularbeiten in der letzten Unterrichtsstunde,
 - d) in den berufsbildenden mittleren und höheren Schulen, in den Bildungsanstalten für Kindergartenpädagogik und in den Bildungsanstalten für Sozialpädagogik für einen Schultag für einen Schüler mehr als eine Schularbeit oder in einer Woche mehr als drei Schularbeiten
-vorgesehen sind. Unbeschadet der lit. b und c kann der Schulleiter in besonders begründeten Fällen den Terminen zustimmen. Lit. a gilt nicht für ganzjährige Berufsschulen.
+vorgesehen sind. Der Schulleiter kann in den Fällen der lit. a und d aus besonderen Gründen den Terminen zustimmen. Lit. a gilt nicht für ganzjährige Berufsschulen.
 (8) Aufgabenstellungen und Texte für die Schularbeit sind jedem Schüler in vervielfältigter Form vorzulegen, ausgenommen kurze und einfache Themenstellungen (zB Aufsatzthemen) und Aufgabenstellungen, bei denen eine schriftliche Vorlage nicht möglich (zB bei Diktaten) ist.
-(8a) Zum Zweck der Vorbereitung auf die abschließende Prüfung in standardisierten Prüfungsgebieten können bei der Durchführung von Schularbeiten oder von Teilen derselben vom Bundesministerium für Unterricht, Kunst und Kultur empfohlene standardisierte Testformate zur Anwendung kommen. In diesen Fällen haben die Korrektur und die Beurteilung der erbrachten Leistungen nach Maßgabe der den standardisierten Testformaten zugehörigen Korrektur- und Beurteilungsanleitungen zu erfolgen.
+(8a) Zum Zweck der Vorbereitung auf die abschließende Prüfung in standardisierten Prüfungsgebieten können bei der Durchführung von Schularbeiten oder von Teilen derselben vom Bundesministerium für Bildung und Frauen empfohlene standardisierte Testformate zur Anwendung kommen. In diesen Fällen haben die Korrektur und die Beurteilung der erbrachten Leistungen nach Maßgabe der den standardisierten Testformaten zugehörigen Korrektur- und Beurteilungsanleitungen zu erfolgen.
 (9) Ein Schüler, der in einem Unterrichtsgegenstand mehr als die Hälfte der Schularbeiten im Semester versäumt hat, hat eine Schularbeit nachzuholen. In der Oberstufe der allgemeinbildenden höheren Schule, in der Bildungsanstalt für Kindergartenpädagogik und in der Bildungsanstalt für Sozialpädagogik sind jedoch, sofern im Semester mehr Schularbeiten als eine vorgesehen sind, so viele versäumte Schularbeiten nachzuholen, daß für das Semester mindestens zwei Schularbeiten vom Schüler erbracht werden. Die Schularbeiten sind nicht nachzuholen, sofern dies im betreffenden Semester nicht möglich ist, an Berufsschulen auch dann nicht, wenn im betreffenden Unterrichtsgegenstand bereits eine Schularbeit vom Schüler erbracht wurde und mit den anderen Leistungsfeststellungen eine sichere Leistungsbeurteilung für die Schulstufe möglich ist.
 (10) Die Schularbeiten sind den Schülern innerhalb einer Woche korrigiert und beurteilt zurückzugeben. In begründeten Fällen kann der Schulleiter eine Fristerstreckung um höchstens eine Woche bewilligen. Vor der neuerlichen Abgabe der von den Schülern zu verbessernden Arbeiten an den Lehrer ist den Erziehungsberechtigten Gelegenheit zur Einsichtnahme zu geben, sofern nicht die Wohnorte der Erziehungsberechtigten einerseits und des Schülers andererseits getrennt sind oder es sich nicht bereits um eigenberechtigte Schüler handelt. Nach dem Ende des Schuljahres sind die Schularbeiten ein Jahr an der Schule aufzubewahren.
 (11) Wenn die Leistungen von mehr als der Hälfte der Schüler bei einer Schularbeit mit „Nicht genügend“ zu beurteilen sind, so ist die Schularbeit mit neuer Aufgabenstellung aus demselben Lehrstoffgebiet einmal zu wiederholen. Als Grundlage für die Beurteilung ist in diesem Fall jene Schularbeit heranzuziehen, bei der der Schüler die bessere Leistung erbracht hat. Die Wiederholung der Schularbeit ist innerhalb von zwei Wochen, in lehrgangsmäßigen Berufsschulen innerhalb einer Woche, nach Rückgabe der Schularbeit durch den Lehrer durchzuführen; diese Frist verlängert sich um die in diese Frist fallenden unmittelbar aufeinanderfolgenden schulfreien Tage. Der Termin der neuerlichen Schularbeit ist bei der Rückgabe der zu wiederholenden Schularbeit bekanntzugeben und im Klassenbuch zu vermerken.
@@ -176,7 +176,7 @@ vorgesehen sind. Unbeschadet der lit. b und c kann der Schulleiter in besonders 
 § 10. Graphische Leistungsfeststellungen in mathematischen, naturwissenschaftlichen und technisch-fachtheoretischen Unterrichtsgegenständen sind wie schriftliche Leistungsfeststellungen, graphische Leistungsfeststellungen in den übrigen Unterrichtsgegenständen sind wie praktische Leistungsfeststellungen zu behandeln. § 8 Abs. 14 ist sinngemäß anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40140156","since":"2012-09-01","amended_by":"BGBl. II Nr. 185/2012"} -->
+<!-- {"label":"§ 11","id":"NOR40171198","since":"2015-06-10","amended_by":"BGBl. II Nr. 153/2015"} -->
 
 **3. ABSCHNITT**
 **LEISTUNGSBEURTEILUNG**
@@ -186,7 +186,7 @@ vorgesehen sind. Unbeschadet der lit. b und c kann der Schulleiter in besonders 
 (3) Bei Leistungsfeststellungen gemäß § 3 Abs. 1 lit. c ist dem Schüler die Beurteilung spätestens bei der Rückgabe der Arbeit, bei Leistungsfeststellungen gemäß § 3 Abs. 1 lit. b ist dem Schüler die Beurteilung spätestens am Ende der Unterrichtsstunde, in der diese Leistungsfeststellung stattfindet, bei Leistungsfeststellungen gemäß § 3 Abs. 1 lit. d ist dem Schüler die Beurteilung am nächsten Unterrichtstag, an dem der betreffende Unterrichtsgegenstand wieder unterrichtet wird, bekanntzugeben. Die für die Beurteilung maßgeblichen Vorzüge und Mängel seiner Leistung sind dem Schüler mit der Beurteilung bekanntzugeben, ohne ihn jedoch zu entmutigen oder seine Selbstachtung zu beeinträchtigen.
 (3a) Eine Information über den Leistungsstand des Schülers hat auf Wunsch des Schülers oder seiner Erziehungsberechtigten zu erfolgen.
 (3b) An der Neuen Mittelschule sind darüber hinaus regelmäßige Gespräche zwischen Lehrer, Erziehungsberechtigten und Schüler vorzusehen, in denen die Leistungsstärken und der Leistungsstand des Schülers, auf der 7. und 8. Schulstufe insbesondere auch in Hinblick auf das Bildungsziel der vertieften Allgemeinbildung, gemeinsam zu erörtern sind. Wenn die Leistungen eines Schülers in der 7. und 8. Schulstufe in der Vertiefung eines differenzierten Pflichtgegenstandes in dem Ausmaß nachlassen, dass er am Ende des Jahres nur mehr nach den Anforderungen der grundlegenden Allgemeinbildung zu beurteilen wäre, ist dies den Erziehungsberechtigten unverzüglich mitzuteilen und dem Schüler sowie den Erziehungsberechtigten vom Klassenvorstand oder vom unterrichtenden Lehrer Gelegenheit zu einem beratenden Gespräch über die Fördermöglichkeiten im Sinne des § 19 Abs. 3a des Schulunterrichtsgesetzes zu geben.
-(4) Vorgetäuschte Leistungen sind nicht zu beurteilen. Wenn infolge vorgetäuschter Leistungen die Beurteilung eines Schülers für das 1. oder 2. Semester, in lehrgangsmäßigen und saisonmäßigen Berufsschulen für die gesamte Schulstufe in einem Unterrichtsgegenstand nicht möglich ist, hat der Lehrer eine Prüfung über den Lehrstoff dieses Semesters durchzuführen, von der der Schüler eine Woche vorher, in lehrgangsmäßigen und saisonmäßigen Berufsschulen spätestens zwei Unterrichtstage vorher, zu verständigen ist. Versäumt der Schüler eine solche Prüfung am Ende des 1. Semesters, so hat er diese Prüfung über den Lehrstoff des 1. Semesters im Laufe des 2. Semesters abzulegen; er gilt bis zur Ablegung dieser Prüfung als „nicht beurteilt“, auch wenn eine solche Prüfung aus Termingründen nicht mehr angesetzt werden kann. Versäumt der Schüler diese Prüfung über das 1. Semester auch im 2. Semester oder entzieht sich der Schüler einer solchen Prüfung am Ende des 2. Semesters, so ist er in diesem Unterrichtsgegenstand nicht zu beurteilen, sofern nicht § 20 Abs. 2 oder 3 des Schulunterrichtsgesetzes in Betracht kommt. Schularbeiten, die zufolge einer vorgetäuschten Leistung nicht beurteilt werden, sind wie versäumte Schularbeiten (§ 7 Abs. 9) zu behandeln. Unerlaubte Hilfsmittel, deren sich der Schüler bedienen könnte, sind ihm abzunehmen und nach durchgeführter Leistungsfeststellung zurückzugeben.
+(4) Vorgetäuschte Leistungen sind nicht zu beurteilen. Wenn infolge vorgetäuschter Leistungen die Beurteilung eines Schülers für ein Semester, in lehrgangsmäßigen und saisonmäßigen Berufsschulen für die gesamte Schulstufe in einem Unterrichtsgegenstand nicht möglich ist, hat der Lehrer eine Prüfung über den Lehrstoff dieses Semesters durchzuführen, von der der Schüler eine Woche vorher, in lehrgangsmäßigen und saisonmäßigen Berufsschulen spätestens zwei Unterrichtstage vorher, zu verständigen ist. Versäumt der Schüler eine solche Prüfung, gilt er als „nicht beurteilt“, sofern nicht § 20 Abs. 2 oder 3 des Schulunterrichtsgesetzes in Betracht kommt. Schularbeiten, die zufolge einer vorgetäuschten Leistung nicht beurteilt werden, sind wie versäumte Schularbeiten (§ 7 Abs. 9) zu behandeln. Unerlaubte Hilfsmittel, deren sich der Schüler bedienen könnte, sind ihm abzunehmen und nach durchgeführter Leistungsfeststellung zurückzugeben.
 (5) Das Verhalten des Schülers in der Schule und in der Öffentlichkeit darf in die Leistungsbeurteilung nicht einbezogen werden.
 (6) Die äußere Form der Arbeit ist nur in den im § 12 geregelten Fällen bei der Leistungsbeurteilung mit zu berücksichtigen.
 (7) Sachlich vertretbare Meinungsäußerungen des Schülers haben die Beurteilung auch dann nicht zu beeinflussen, wenn sie von der Meinung des Lehrers abweichen.
@@ -197,7 +197,7 @@ vorgesehen sind. Unbeschadet der lit. b und c kann der Schulleiter in besonders 
 (12) Die Leistungsbeurteilung in den Praktika während des Unterrichtsjahres, aber außerhalb des Unterrichtes obliegt dem praxisbetreuenden Lehrer; dieser hat dazu die Stellungnahme der betreffenden Praxiseinrichtung einzuholen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40140157","since":"2012-09-01","amended_by":"BGBl. II Nr. 185/2012"} -->
+<!-- {"label":"§ 12","id":"NOR40171204","since":"2015-06-10","amended_by":"BGBl. II Nr. 153/2015"} -->
 
 **Äußere Form der Arbeit als Bestandteil der Leistung**
 § 12. (1) Die äußere Form der Arbeit ist als ein wesentlicher Bestandteil der Leistung bei der Leistungsbeurteilung für die nachstehenden Unterrichtsgegenstände mit zu berücksichtigen, soweit Abs. 2 nicht anderes bestimmt, und zwar
@@ -226,8 +226,8 @@ vorgesehen sind. Unbeschadet der lit. b und c kann der Schulleiter in besonders 
   - f) Werkerziehung (Technisches Werken, Textiles Werken), soweit für die Durchführung der gestellten Aufgabe ein besonderes Maß an Genauigkeit und Sauberkeit erforderlich ist,
   - g) Kurzschrift,
   - h) Maschinschreiben,
-  - i) in den Höheren Internatsschulen Hauswirtschaft,
-  - j) den gewerblichen Unterrichtsgegenständen in Werkschulheimen und im Mathematischen Realgymnasium mit zusätzlicher Ausbildung in Metallurgie, bei denen Aufgaben zum Nachweis eines bestimmten Könnens oder bestimmter Fertigkeiten nach Maßgabe des Lehrplanes und der Eigenart der dafür in Frage kommenden Unterrichtsgegenstände und Stoffgebiete zu erbringen sind, ohne daß dieser Nachweis in mündlicher oder schriftlicher Form erbracht werden kann;
+(Anm.: lit. i aufgehoben durch BGBl. II Nr. 153/2015)
+  - j) den gewerblichen Unterrichtsgegenständen in Werkschulheimen, bei denen Aufgaben zum Nachweis eines bestimmten Könnens oder bestimmter Fertigkeiten nach Maßgabe des Lehrplanes und der Eigenart der dafür in Frage kommenden Unterrichtsgegenstände und Stoffgebiete zu erbringen sind, ohne daß dieser Nachweis in mündlicher oder schriftlicher Form erbracht werden kann;
 - 4. in den berufsbildenden Schulen, den Bildungsanstalten für Kindergartenpädagogik und den Bildungsanstalten für Sozialpädagogik in jenen Unterrichtsgegenständen, bei denen Aufgaben zum Nachweis eines bestimmten Könnens oder bestimmter Fertigkeiten nach Maßgabe des Lehrplanes und der Eigenart der dafür in Frage kommenden Unterrichtsgegenstände und Stoffgebiete zu erbringen sind, ohne daß dieser Nachweis in mündlicher oder schriftlicher Form erbracht werden kann; ferner beim Anfertigen von Schriftstücken in einer durch besondere Vorschriften geregelten Form (z. B. Stenotypie, kaufmännischer Schriftverkehr, Buchhaltung, Datenverarbeitung).
 (2) Für Sonderschulen finden die Bestimmungen des Abs. 1 Z 1 und 2 sinngemäß Anwendung. In Sonderschulen für blinde und körperbehinderte Kinder entfällt die Berücksichtigung der äußeren Form der Arbeit bei der Leistungsbeurteilung.
 
@@ -344,15 +344,15 @@ Interpretation;
 - e) schriftliche Arbeiten.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12126775","since":"1997-02-01","amended_by":"BGBl. II Nr. 35/1997"} -->
+<!-- {"label":"§ 18","id":"NOR40171199","since":"2015-06-10","amended_by":"BGBl. II Nr. 153/2015"} -->
 
 **4. ABSCHNITT**
 **Beurteilung des Verhaltens in der Schule**
 **Beurteilung des Verhaltens in der Schule**
-§ 18. (1) Eine Beurteilung des Verhaltens in der Schule hat in der Schulnachricht und im Jahreszeugnis nur
+§ 18. (1) Eine Beurteilung des Verhaltens in der Schule hat in der Schulnachricht und dem Jahreszeugnis bzw. im Semesterzeugnis nur
 - a) in den allgemeinbildenden Pflichtschulen in der 5. bis 7. Schulstufe,
 - b) in den allgemeinbildenden höheren Schulen, in den berufsbildenden mittleren und höheren Schulen, in den Bildungsanstalten für Kindergartenpädagogik und in den Bildungsanstalten für Sozialpädagogik in allen Schulstufen
-zu erfolgen. Eine Beurteilung des Verhaltens in der Schulnachricht und im Jahreszeugnis hat jedoch in der letzten Stufe einer Schulart nicht zu erfolgen; ferner hat sie an allgemeinbildenden Pflichtschulen in der Schulnachricht und im Jahreszeugnis nicht zu erfolgen, wenn der Schüler zufolge der Erfüllung der allgemeinen Schulpflicht die Schule verläßt.
+zu erfolgen. Sie hat jedoch in der letzten Stufe einer Schulart nicht zu erfolgen; ferner hat sie an allgemeinbildenden Pflichtschulen in der Schulnachricht und im Jahreszeugnis nicht zu erfolgen, wenn der Schüler zufolge der Erfüllung der allgemeinen Schulpflicht die Schule verläßt.
 (2) Für die Beurteilung des Verhaltens in der Schule bestehen folgende Beurteilungsstufen (Noten):
 Sehr zufriedenstellend,
 Zufriedenstellend,
@@ -361,15 +361,18 @@ Nicht zufriedenstellend.
 (3) Durch die Noten für das Verhalten des Schülers in der Schule ist zu beurteilen, inwieweit sein persönliches Verhalten und seine Einordnung in die Klassengemeinschaft den Anforderungen der Schulordnung entsprechen. Die durch die Beurteilung des Verhaltens des Schülers zu beurteilenden Pflichten des Schülers umfassen insbesondere die im § 43 des Schulunterrichtsgesetzes genannten Pflichten. Die Beurteilung des Verhaltens des Schülers hat besonders auch der Selbstkontrolle und Selbstkritik des Schülers zu dienen. Bei der Beurteilung sind die Anlagen des Schülers, sein Alter und sein Bemühen um ein ordnungsgemäßes Verhalten zu berücksichtigen. Die Beurteilung ist durch die Klassenkonferenz auf Antrag des Klassenvorstandes zu beschließen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12119647","since":"1977-09-01","amended_by":"BGBl. Nr. 439/1977"} -->
+<!-- {"label":"§ 20","id":"NOR40171200","since":"2015-06-10","amended_by":"BGBl. II Nr. 153/2015"} -->
 
 **5. ABSCHNITT**
-**LEISTUNGSBEURTEILUNG FÜR EINE SCHULSTUFE**
-**Allgemeine Bestimmungen für die Leistungsbeurteilung für eine Schulstufe**
-§ 20. Den Beurteilungen der Leistungen eines Schülers in einem Unterrichtsgegenstand für eine ganze Schulstufe hat der Lehrer alle vom Schüler im betreffenden Unterrichtsjahr erbrachten Leistungen zugrunde zu legen, wobei dem zuletzt erreichten Leistungsstand das größere Gewicht zuzumessen ist. Dabei sind die fachliche Eigenart des Unterrichtsgegenstandes und der Aufbau des Lehrstoffes zu berücksichtigen.
+**LEISTUNGSBEURTEILUNG FÜR EINE SCHULSTUFE BZW. FÜR EIN SEMESTER**
+**Allgemeine Bestimmungen**
+§ 20. (1) Den Beurteilungen der Leistungen eines Schülers in einem Unterrichtsgegenstand für eine ganze Schulstufe hat der Lehrer alle vom Schüler im betreffenden Unterrichtsjahr erbrachten Leistungen zugrunde zu legen, wobei dem zuletzt erreichten Leistungsstand das größere Gewicht zuzumessen ist. Dabei sind die fachliche Eigenart des Unterrichtsgegenstandes und der Aufbau des Lehrstoffes zu berücksichtigen.
+(2) Abs. 1 gilt ab der 10. Schulstufe von zumindest dreijährigen mittleren und höheren Schulen mit den Maßgaben, dass
+- 1. an die Stelle der ganzen Schulstufe das ganze Semester tritt und
+- 2. an die Stelle des Unterrichtsjahres das Halbjahr tritt.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12126776","since":"1997-02-01","amended_by":"BGBl. II Nr. 35/1997"} -->
+<!-- {"label":"§ 21","id":"NOR40171201","since":"2015-06-10","amended_by":"BGBl. II Nr. 153/2015"} -->
 
 **Durchführung von Feststellungs- und Nachtragsprüfungen**
 § 21. (1) Feststellungs- und Nachtragsprüfungen bestehen nach Maßgabe des Lehrplanes
@@ -388,9 +391,16 @@ Nicht zufriedenstellend.
 (9) Einem Schüler, der am Antreten zu einer Feststellungs- oder Nachtragsprüfung gerechtfertigterweise gehindert ist, ist unverzüglich nach Wegfall des Hinderungsgrundes ein neuer Termin zu setzen. Der neue Termin darf nicht nach dem auf das zu beurteilende Unterrichtsjahr folgenden 30. November, in lehrgangsmäßigen und saisonmäßigen Berufsschulen nicht nach der ersten Unterrichtswoche der nächsten Schulstufe liegen.
 (10) Fällt der Prüfungstermin in das folgende Unterrichtsjahr, so ist der Schüler bis zu diesem Termin zur Teilnahme am Unterricht der Schulstufe berechtigt, die er bei positivem Prüfungsergebnis besuchen dürfte. Für das neue Unterrichtsjahr erhaltene Leistungsbeurteilungen haben auf die Leistungsbeurteilung für das vorangegangene Unterrichtsjahr keine Auswirkung.
 (11) Die Wiederholung einer Feststellungsprüfung ist nicht zulässig. Auf Antrag des Schülers ist dieser zu einer einmaligen Wiederholung der Nachtragsprüfung innerhalb von zwei Wochen zuzulassen; die Abs. 1 bis 9 finden Anwendung.
+(12) Abs. 1 bis 11 gelten für die 10. bis 13. Schulstufe von zumindest dreijährigen mittleren und höheren Schulen mit der Maßgabe, dass
+- 1. in Abs. 4 und 10 unter „Schulstufe“ ein Semester zu verstehen ist,
+- 2. in Abs. 7 und 10 unter „Unterrichtsjahr“ ein Semester zu verstehen ist und
+- 3. abweichend von Abs. 9 zweiter Satz der neue Termin
+  - a) im Fall eines zu beurteilenden Wintersemesters nicht nach dem darauffolgenden 31. Mai und
+  - b) im Fall eines zu beurteilenden Sommersemesters nicht nach dem darauffolgenden 30. November
+liegen darf.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40140160","since":"2012-09-01","amended_by":"BGBl. II Nr. 185/2012"} -->
+<!-- {"label":"§ 22","id":"NOR40171205","since":"2015-06-10","amended_by":"BGBl. II Nr. 153/2015"} -->
 
 **Durchführung von Wiederholungsprüfungen**
 § 22. (1) Wiederholungsprüfungen bestehen nach Maßgabe des Lehrplanes
@@ -411,30 +421,32 @@ Nicht zufriedenstellend.
 - b) in den allgemeinbildenden höheren Schulen, den berufsbildenden Schulen, den Bildungsanstalten für Kindergartenpädagogik und den Bildungsanstalten für Sozialpädagogik
   - aa) aus einer schriftlichen und einer mündlichen Teilprüfung in jenen Unterrichtsgegenständen, in denen Schularbeiten durchzuführen sind,
   - bb) aus einer schriftlichen Teilprüfung in den Unterrichtsgegenständen Kurzschrift, Maschinschreiben, Stenotypie, Stenotypie und Phonotypie sowie Stenotypie und Textverarbeitung,
-  - cc) aus einer mündlichen und praktischen Teilprüfung in Unterrichtsgegenständen mit überwiegend praktischer Tätigkeit gemäß § 9 Abs. 2, sofern die Abhaltung einer mündlichen Prüfung gemäß § 5 Abs. 11 nicht zulässig ist, sowie in Musikerziehung in Bildungsanstalten für Kindergartenpädagogik und in Bildungsanstalten für Sozialpädagogik,
-  - dd) aus einer praktischen Teilprüfung in jenen Unterrichtsgegenständen, in denen praktische Leistungsfeststellungen gemäß § 9 Abs. 3 durchzuführen sind und die Abhaltung einer mündlichen Prüfung gemäß § 5 Abs. 11 unzulässig ist,
+  - cc) aus einer mündlichen und praktischen Teilprüfung in Unterrichtsgegenständen mit überwiegend praktischer Tätigkeit gemäß § 9 Abs. 2, sofern die Abhaltung einer mündlichen Prüfung nicht gemäß § 5 Abs. 11 unzulässig ist, sowie in Musikerziehung in Bildungsanstalten für Kindergartenpädagogik und in Bildungsanstalten für Sozialpädagogik,
+  - dd) aus einer praktischen Teilprüfung in Unterrichtsgegenständen mit überwiegend praktischer Tätigkeit gemäß § 9 Abs. 2, sofern die Abhaltung einer mündlichen Prüfung gemäß § 5 Abs. 11 unzulässig ist,
   - ee) aus einer mündlichen Teilprüfung in allen übrigen Unterrichtsgegenständen.
 (6) Die Dauer einer schriftlichen Teilprüfung hat 50 Minuten, in Unterrichtsgegenständen, in denen für die betroffene Schulstufe mindestens eine zwei- oder mehrstündige Schularbeit lehrplanmäßig vorgesehen ist, jedoch 100 Minuten zu betragen. Die Dauer einer mündlichen Teilprüfung hat 15 bis 30 Minuten zu betragen. Die Dauer einer praktischen Teilprüfung hat in den allgemeinbildenden Schulen 30 bis 50 Minuten zu betragen. Bei den übrigen Schulen ist für die praktische Teilprüfung die für die Gewinnung der erforderlichen Beurteilungsgrundlage notwendige Zeit zur Verfügung zu stellen.
-(7) Die Uhrzeit des Beginnes jeder Teilprüfung ist den Schülern spätestens eine Woche vor dem Tag der Wiederholungsprüfung nachweislich bekanntzugeben. Der tatsächliche Beginn der Prüfung darf nicht später als 60 Minuten nach dem bekanntgegebenen Termin erfolgen.
+(7) Die Uhrzeit des Beginnes jeder Teilprüfung ist den Schülern spätestens zwei Tage vor dem Tag der Wiederholungsprüfung nachweislich bekanntzugeben. Der tatsächliche Beginn der Prüfung darf nicht später als 60 Minuten nach dem bekanntgegebenen Termin erfolgen.
 (8) Am Tage einer Wiederholungsprüfung ist der Schüler von allen übrigen Leistungsfeststellungen befreit. An einem Tag darf eine Wiederholungsprüfung nur in einem Unterrichtsgegenstand, in den Berufsschulen in zwei Unterrichtsgegenständen abgelegt werden.
 (9) Auf die Beurteilung der Wiederholungsprüfung findet § 14 Anwendung; in die neu festzusetzende Jahresbeurteilung ist jedoch die bisherige Jahresbeurteilung mit „Nicht genügend“ soweit einzubeziehen, daß sie die Entscheidung, daß die Wiederholungsprüfung positiv abgelegt wurde, nicht beeinträchtigt, daß jedoch die neu festzusetzende Jahresbeurteilung andererseits höchstens mit „Befriedigend“ festgelegt werden kann.
-(10) Einem Schüler, der am Antreten zu einer Wiederholungsprüfung gerechtfertigterweise gehindert ist, ist unverzüglich nach Wegfall des Hinderungsgrundes ein neuer Termin zu setzen. Der neue Termin darf nicht nach dem auf das zu beurteilende Unterrichtsjahr fallenden 30. November, in lehrgangsmäßigen und saisonmäßigen Berufsschulen nicht nach der ersten Unterrichtswoche der nächsten Schulstufe liegen.
+(10) Einem Schüler, der am Antreten zu einer Wiederholungsprüfung gerechtfertigterweise gehindert ist, ist unverzüglich nach Wegfall des Hinderungsgrundes ein neuer Termin zu setzen. Der neue Termin darf nicht nach dem auf das zu beurteilende Unterrichtsjahr folgenden 30. November, in lehrgangsmäßigen und saisonmäßigen Berufsschulen nicht nach der ersten Unterrichtswoche der nächsten Schulstufe liegen.
 (11) Fällt der Prüfungstermin in das auf das zu beurteilende Unterrichtsjahr folgende Unterrichtsjahr, so ist der Schüler bis zu diesem Termin zur Teilnahme am Unterricht der Schulstufe berechtigt, die er bei positivem Prüfungsergebnis besuchen dürfte. Für das neue Unterrichtsjahr erhaltene Leistungsbeurteilungen haben für das vorangegangene Unterrichtsjahr keine Auswirkung.
 (12) Die Wiederholungsprüfungen haben sich auf den Lehrstoff des betreffenden Unterrichtsgegenstandes auf der ganzen Schulstufe zu beziehen.
 (13) Eine Wiederholung einer Wiederholungsprüfung ist nicht zulässig.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40171357","since":"1997-09-01","amended_by":"BGBl. Nr. 395/1989"} -->
+<!-- {"label":"§ 23","id":"NOR40171202","since":"2015-06-10","amended_by":"BGBl. II Nr. 153/2015"} -->
 
-**6. ABSCHNITT**
-(Anm.: § 23 samt Überschrift ist mit Ablauf des 31. August 1997 außer Kraft getreten (vgl. § 25))
+**Durchführung von Semesterprüfungen**
+§ 23. (1) Semesterprüfungen gemäß § 23a des Schulunterrichtsgesetzes sind auf Antrag des Schülers oder der Schülerin durchzuführen. Sie haben grundsätzlich während des Unterrichts oder, wenn es dem Prüfer oder der Prüferin in Hinblick auf die Unterrichtsarbeit oder den Prüfungsablauf zweckmäßig erscheint, auch außerhalb des Unterrichts stattzufinden. Die Prüfungstermine sind auf Antrag des Schülers oder der Schülerin vom Prüfer oder von der Prüferin anzuberaumen.
+(2) Semesterprüfungen über noch nicht besuchte Unterrichtsgegenstände gemäß § 23b des Schulunterrichtsgesetzes sind auf Antrag des Schülers oder der Schülerin durchzuführen. Der Antrag hat einen Terminvorschlag zu enthalten und ist mindestens vier Wochen vor dem vorgeschlagenen Prüfungstermin beim Schulleiter oder bei der Schulleiterin (bei Abteilungsgliederung an berufsbildenden Schulen beim Abteilungsvorstand oder bei der Abteilungsvorständin) einzubringen.
+(3) An einem Tag dürfen für einen Schüler oder eine Schüerin höchstens zwei Semesterprüfungen durchgeführt werden. Die Uhrzeit des Beginns jeder Teilprüfung ist dem Schüler oder der Schülerin vom Prüfer oder von der Prüferin spätestens eine Woche vor dem Tag der Semesterprüfung (Teilprüfung) nachweislich bekannt zu geben.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40141473","since":"2012-07-26","amended_by":"BGBl. II Nr. 255/2012"} -->
+<!-- {"label":"§ 24","id":"NOR40171207","since":"2015-06-10","amended_by":"BGBl. II Nr. 153/2015"} -->
 
-**7. ABSCHNITT**
+**6. ABSCHNITT**
 **SCHLUSSBESTIMMUNGEN**
-**Inkrafttreten**
+**Inkrafttreten, Außerkrafttreten**
 § 24. (1) Diese Verordnung tritt mit 1. September 1974 in Kraft.
 (2) § 3 Abs. 1, 2 und 4, § 4, § 5 Abs. 2, 9 und 11, § 7 Abs. 7 und 9, § 8 Abs. 1 bis 5 und 9 bis 13, § 9, § 10, § 11 Abs. 3a, 4, 9 und 11, § 12 Abs. 1, § 13, § 17, die Überschrift des vierten Abschnittes, § 18 Abs. 1, § 19 und § 22 Abs. 5 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 492/1992 treten mit 1. September 1992 in Kraft.
 (3) Die nachstehend genannten Bestimmungen dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 35/1997 treten wie folgt in Kraft:
@@ -443,10 +455,6 @@ Nicht zufriedenstellend.
 - 3. § 15 Abs. 1 mit 1. September 1998.
 (4) § 5 Abs. 11, § 8 Abs. 11, § 11 Abs. 3b, § 11 Abs. 9, § 12 Abs. 1 Z 2, § 13 samt Überschrift, § 14 Abs. 7, § 14a samt Überschrift sowie § 22 Abs. 5 lit. a sublit. bb dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 185/2012 treten mit 1. September 2012 in Kraft.
 (5) § 7 Abs. 8a in der Fassung der Verordnung BGBl. II Nr. 255/2012 tritt mit 1. September 2012 in Kraft.
-
-## § 25
-<!-- {"label":"§ 25","id":"NOR12161667","since":"1997-02-01"} -->
-
-**Außerkrafttreten**
-§ 25. (1) § 23 samt Überschrift tritt mit Ablauf des 31. August 1997 außer Kraft.
-(2) § 23a samt Überschrift tritt mit Ablauf des 31. August 1998 außer Kraft.
+(6) Die nachstehend genannten Bestimmungen dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 153/2015 treten wie folgt in bzw. außer Kraft:
+- 1. § 7 Abs. 7 und 8a, § 12 Abs. 1 Z 3 lit. j und § 22 Abs. 5 lit. a und b, Abs. 7 sowie Abs. 10 und die Überschrift des 7. Abschnitts treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig tritt § 12 Abs. 1 Z 3 lit. i außer Kraft;
+- 2. § 5 Abs. 7, § 11 Abs. 4, § 18 Abs. 1, die Überschrift des 5. Abschnitts, § 20 samt Überschrift, § 21 Abs. 12 sowie § 23 samt Überschrift treten hinsichtlich der 10. Schulstufen von zumindest dreijährigen mittleren und höheren Schulen mit 1. September 2017 und hinsichtlich der weiteren Schulstufen dieser Schularten mit 1. September des jeweiligen Folgejahres in Kraft.
