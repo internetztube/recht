@@ -1748,7 +1748,7 @@ Die §§ 8 und 10 sind sinngemäß anzuwenden.
 <!-- {"label":"§ 57","id":"NOR40172439","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Dienstzulagen**
-§ 57. (1) Den Leitern von Unterrichtsanstalten (mit Ausnahme der Pädagogischen Institute) gebührt eine Dienstzulage, die durch die Verwendungsgruppe, die Dienstzulagengruppe und die Dienstzulagenstufe bestimmt wird. Die Dienstzulagengruppe richtet sich nach Bedeutung und Umfang der Anstalt. Die Einreihung der Anstalten in die Dienstzulagengruppen ist vom zuständigen Bundesminister durch Verordnung festzusetzen.
+§ 57. (1) Den Leitern von Unterrichtsanstalten gebührt eine Dienstzulage, die durch die Verwendungsgruppe, die Dienstzulagengruppe und die Dienstzulagenstufe bestimmt wird. Die Dienstzulagengruppe richtet sich nach Bedeutung und Umfang der Anstalt. Die Einreihung der Anstalten in die Dienstzulagengruppen ist vom zuständigen Bundesminister durch Verordnung festzusetzen.
 (2) Die Dienstzulage beträgt für Leiterinnen und Leiter
 | in der Dienst-zulagengruppe | in der Dienstzulagenstufe |
 | 1 | 2 | 3 |
@@ -1804,7 +1804,7 @@ Es gebührt die jeweils höchste Dienstzulagenstufe, zumindest aber die Dienstzu
 Die im zweiten Satz angeführten Klassenzahlen erhöhen sich bei der Anwendung auf Leiter von Berufsschulen um jeweils 20. Soweit diese Erhöhung das Ausmaß von 15 vH übersteigt, ist sie bei der Bemessung von Dienstzulagenansprüchen für Inhaber der im § 58 Abs. 1 bis 3 (gegebenenfalls in Verbindung mit § 59 Abs. 1) und im § 59c angeführten Funktionen nicht zu berücksichtigen.
 (7) In ganztägigen Schulformen ist der Bemessung von Dienstzulagenansprüchen für Inhaber der im § 58 Abs. 1 bis 3 (gegebenenfalls in Verbindung mit § 59 Abs. 1) angeführten Funktionen jene Dienstzulagengruppe zugrunde zu legen, die sich ohne Einrechnung der Gruppen des Betreuungsteiles ergeben hätte.
 (8) Die Abs. 1 bis 7 sind auf die zu Direktoren ernannten fachlichen Leiter von Universitätsinstituten und auf die zu Direktoren ernannten Leiter von Bundeskonvikten sinngemäß anzuwenden.
-(9) Den Abteilungsleitern an Pädagogischen Instituten gebührt eine Dienstzulage, die durch die Verwendungsgruppe, die Dienstzulagengruppe und die Gehaltsstufe bestimmt wird. Die Dienstzulagengruppe richtet sich nach der Zahl der Lehrer des Betreuungsbereiches der betreffenden Abteilung. Die Einreihung der Abteilungen in die Dienstzulagengruppen ist vom zuständigen Bundesminister durch Verordnung festzusetzen. Die Abs. 2 und 6 sind auf Abteilungsleiter an Pädagogischen Instituten sinngemäß mit der Maßgabe anzuwenden, daß die Dienstzulage im Ausmaß von zwei Dritteln des gemäß Abs. 2 in Betracht kommenden Betragsansatzes gebührt.
+(Anm.: Abs. 9 aufgehoben durch BGBl. I Nr. 65/2015)
 (10) Die Dienstzulage des Leiters einer aufgelassenen Unterrichtsanstalt gebührt im Ausmaß von 50 vH des niedrigsten für die jeweilige Verwendungsgruppe und Gehaltsstufe im Abs. 2 in Verbindung mit Abs. 3 oder 4 vorgesehenen Betrages. Eine weitere Erhöhung gemäß Abs. 3 oder 4 findet nicht statt. Der Anspruch auf Dienstzulage erlischt
 - 1. mit Ablauf des zwölften auf die Auflassung der Unterrichtsanstalt folgenden Kalendermonates, wenn sich der Leiter während dieser zwölf Monate nicht um eine Leiter- oder Lehrerplanstelle beworben hat,
 - 2. ansonsten mit Ablauf des zwölften auf die letzte Bewerbung des Leiters um eine Leiter- oder Lehrerplanstelle folgenden Kalendermonates.
@@ -2896,7 +2896,7 @@ in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verminderung wird für den
 | 18 | -- | -- | 2 583 | 2 219 |
 | 19 | -- | -- | 2 660 | 2 247 |
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 32/2015)
-(3) § 13 ist auf Berufsmilitärpersonen mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§ 81 bis 85 des Heeresdisziplinargesetzes 2002 (HDG 2002), BGBl. I Nr. 167, an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
+(3) § 13 ist auf Berufsmilitärpersonen mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§ 79 bis 82 des Heeresdisziplinargesetzes 2014 – HDG 2014, BGBl. I Nr. 2/2014 (WV), an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR40168460","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
@@ -2957,7 +2957,7 @@ in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verminderung wird für den
 | 11 | 3 972 | 2 873 | 2 720 | 2 100 | 1 872 | 1 641 |
 | 12 | 4 154 | 2 995 | 2 813 | 2 155 | 1 900 | 1 650 |
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 32/2015)
-(3) § 13 ist auf Militärpersonen auf Zeit mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§ 81 bis 85 des Heeresdisziplinargesetzes 2002 an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
+(3) § 13 ist auf Militärpersonen auf Zeit mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§ 79 bis 82 HDG 2014 an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
 
 ## § 90
 <!-- {"label":"§ 90","id":"NOR40089009","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
@@ -3566,6 +3566,7 @@ Es gebührt die jeweils höchste Funktionsstufe, zumindest aber die Funktionsstu
 | B | Omnibuslenkerdienst | 162,7 |
 | PT 8 | A | Omnibuslenkerdienst | 162,7 |
 | B | Landzustelldienst, Codierer bei automatischen Verteilanlagen, Bediener elektronischer Abfertigungsstraßen im PTA-Informationsservice | 33,4 |
+| C | Zustelldienst mit Teamführungsfunktion | 20 |
 Die für den Omnibuslenkerdienst vorgesehene Dienstzulage gebührt auch dann, wenn der Beamte infolge eines im Omnibuslenkerdienst erlittenen Dienstunfalles nicht mehr in diesem Dienst verwendet werden kann.
 (5) Die Abs. 1 bis 4 sind nicht auf Zeiten anzuwenden, in denen die vom Beamten ausgeübte Verwendung einer niedrigeren Verwendungsgruppe zugeordnet ist als jener, in die der Beamte ernannt ist.
 
@@ -6070,7 +6071,7 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 - 3. § 63c (Anm.: richtig: samt Überschrift) mit 1. September 2013,
 - 4. § 2, die §§ 54a bis 54e samt Überschriften (Abschnitt IVa), § 59 Abs. 2 und 4, § 60 Abs. 4, § 64b (Anm.: richtig: samt Überschrift) und die §§ 169b und 169c (Unterabschnitt K) mit 1. Oktober 2013.
 § 116b tritt mit Ablauf des 30. September 2010 außer Kraft; § 59 Abs. 3 und § 115a treten mit 1. Oktober 2013 außer Kraft.
-(73) In der Fassung des Bundesgesetzes BGBl. I Nr. 120/2012 treten in Kraft:
+(73a) In der Fassung des Bundesgesetzes BGBl. I Nr. 120/2012 treten in Kraft:
 - 1. § 59b Abs. 1a und § 113h samt Überschrift mit 1. September 2012,
 - 2. § 22a Abs. 2 mit 1. Dezember 2012,
 - 3. § 22 Abs. 3 und 5 mit 1. Jänner 2012,
@@ -6098,6 +6099,13 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 - 3. § 8 samt Überschrift, § 10 Abs. 2 und § 12 samt Überschrift mit dem der Kundmachung folgenden Tag; diese Bestimmungen sind in allen früheren Fassungen in laufenden und künftigen Verfahren nicht mehr anzuwenden,
 - 4. § 3 Abs. 4, § 12a samt Überschrift, § 15 Abs. 3 Z 2 und 3, § 17 Abs. 4, § 20c samt Überschrift, § 23 Abs. 4, § 27 Abs. 2a, § 28 Abs. 1 und 3, § 29 Abs. 1 und 2, § 30 Abs. 2, § 40a Abs. 4, § 48a Abs. 1, § 49a Abs. 3, § 49b, § 50 Abs. 1 bis 3, § 51 Abs. 2, § 51a Abs. 2, § 52 Abs. 8, § 55 Abs. 1, § 56, § 57 Abs. 2, § 58 Abs. 6, § 59 Abs. 11 und 12, § 60 Abs. 1, § 63b Abs. 1 und 3, § 63c, § 72, § 73 Abs. 1 und 2, § 74 Abs. 2, § 75 Abs. 1, § 75 Abs. 1a, § 82 Abs. 1, 2 und 4, § 82a Abs. 1, § 82b Abs. 4, § 83a Abs. 3, § 83c, § 85 Abs. 1, § 86 Abs. 1 und 2, § 89 Abs. 1, § 91 Abs. 2, § 92 Abs. 1 und 1a, § 100 Abs. 8, § 103 Abs. 2, § 104 Abs. 1 und 2, § 105 Abs. 1 und 2, § 109 Abs. 1, § 110 samt Überschrift, § 112 Abs. 1, § 117a Abs. 2, § 117b Abs. 1 und 2, § 117c Abs. 1, § 118 Abs. 3 bis 5, § 119 samt Überschrift, § 121 Abs. 3 und 7, § 139 und der Unterabschnitt J samt Überschriften sowie der Entfall der § 28 Abs. 2, § 40 samt Überschrift, § 48a Abs. 2, § 55 Abs. 2, § 72 Abs. 2, § 84, § 85 Abs. 2, § 89 Abs. 2, § 102 samt Überschrift, § 103 Abs. 4, § 107 samt Überschrift, § 109 Abs. 2, § 112k samt Überschrift, § 114 samt Überschrift, § 117a Abs. 3, § 128 samt Überschrift mit dem der Kundmachung folgenden Tag. Die im Bundesgesetz BGBl. I Nr. 32/2015 und im Bundesgesetz BGBl. I Nr. 65/2015 angeführten Gehälter sowie die in Eurobeträgen angeführten Zulagen und Vergütungen sind auf die übergeleiteten Beamtinnen und Beamten sowie auf die am 11. Februar 2015 im Dienststand befindlichen Beamtinnen und Beamten, deren Besoldungsdienstalter nach § 12 bemessen wird, erst ab 1. März 2015 anzuwenden.
 (80) § 30 Abs. 4a und 4b, § 74 Abs. 4a und 4b und § 91 Abs. 4a und 4b in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2015 treten mit 1. Jänner 2015 in Kraft und mit Ablauf des 31. Dezember 2015 außer Kraft.
+(81) In der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015 treten in Kraft:
+- 1. § 13e Abs. 7 Z 2 mit 2. August 2004,
+- 2. § 22 Abs. 9a, § 22b Abs. 5 und § 113i Abs. 7 mit 1. Jänner 2013,
+- 3. der Entfall des § 28 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2011 mit Ablauf des 28. Februar 2014,
+- 4. § 3 Abs. 4, § 8 Abs. 2, § 10 Abs. 2, § 12 Abs. 2 Z 4 und Abs. 3, § 12a Abs. 2 Z 2 lit. b bis d, § 12a Abs. 4 bis 6, § 30 Abs. 2, § 34 Abs. 1, § 56, § 57 Abs. 1, 2 und 2a, § 60 Abs. 1 und 1a, § 63 Abs. 1 und 2, § 63a, § 74 Abs. 2, § 85 Abs. 1, § 89 Abs. 1, § 90a samt Überschrift, § 91 Abs. 1, 2, 3a und 4a, § 92 Abs. 1, § 93 Abs. 2 Z 2, § 94a Abs. 3 erster Satz, § 95 Abs. 5 und 8b, § 96 Abs. 3 Z 1a, § 98 Abs. 2 Z 1, § 101 Abs. 2 Z 5, § 101a Abs. 5 Z 2, § 104 Abs. 2 Z 2, § 105 Abs. 1 und 2, § 106 Abs. 1, § 117e Abs. 1, § 118 Abs. 3 bis 5, § 119, § 125 Z 1,§ 138 Z 2 und 3, § 139, der Unterabschnitt L samt Überschriften und § 175 Abs. 79 Z 4 sowie der Entfall des § 12a Abs. 8, § 75 Abs. 1 letzter Satz, § 125 Z 2, § 126, der Anlage 1, des Artikels IV der 19. Gehaltsgesetz-Novelle, BGBl. Nr. 198/1969, und des Artikels III der 20. Gehaltsgesetz-Novelle, BGBl. Nr. 245/1970, mit 12. Februar 2015,
+- 5. § 116d Abs. 3 und § 170a Abs. 3 und 4 mit 1. März 2015,
+- 6. § 4 Abs. 2 und 4, § 5, § 85 Abs. 3, § 89 Abs. 3, § 105 Abs. 4, § 131 Abs. 4, § 149 Abs. 4 und § 175 Abs. 73a sowie der Entfall des Klammerausdrucks in § 57 Abs. 1 und der Entfall des § 57 Abs. 9 mit dem der Kundmachung folgenden Tag.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
