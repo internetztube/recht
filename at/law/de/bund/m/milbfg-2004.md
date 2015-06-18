@@ -31,12 +31,12 @@ language_status: "official"
 (4) Die Militärperson auf Zeit hat der zuständigen Behörde den erfolgreichen Abschluss der Berufsförderungsmaßnahme nachzuweisen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40160150","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40172095","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Berufsförderung nach Beendigung des Dienstverhältnisses**
 § 3. (1) Auf Antrag ist der ehemaligen Militärperson auf Zeit nach Beendigung des Dienstverhältnisses eine Berufsförderung unter den Voraussetzungen des § 2 Abs. 1 zu bewilligen. § 2 Abs. 2 gilt sinngemäß.
 (2) Die Dauer der Berufsförderung gemäß Abs. 1 beträgt mit der Vollendung des dritten Dienstjahres zwölf Monate, wobei mindestens ein Dienstjahr außerhalb einer Grundausbildung vorliegen muss. Für jedes weitere vollendete Dienstjahr erhöht sich die Dauer um weitere vier Monate, höchstens jedoch auf insgesamt 36 Monate. Die Absolvierung der Berufsförderung kann um zwölf Monate erstreckt werden.
-(3) Eine vorzeitige Beendigung des Dienstverhältnisses gemäß § 151 Abs. 4 Z 2 und 3 des Beamten-Dienstrechtsgesetzes 1979 – BDG 1979, BGBl. Nr. 333/1979, oder gemäß § 32 Abs. 2 Z 1 und 3 des Vertragsbedienstetengesetzes 1948 – VBG, BGBl. Nr. 86/1948, sowie gemäß § 52 des Heeresdisziplinargesetzes 2002 – HDG 2002, BGBl. I Nr. 167/2002, zieht den Verlust des Anspruches auf Berufsförderung nach sich.
+(3) Eine vorzeitige Beendigung des Dienstverhältnisses gemäß § 151 Abs. 4 Z 2 und 3 des Beamten-Dienstrechtsgesetzes 1979 – BDG 1979, BGBl. Nr. 333/1979, oder gemäß § 32 Abs. 2 Z 1 und 3 des Vertragsbedienstetengesetzes 1948 – VBG, BGBl. Nr. 86/1948, sowie gemäß § 53 des Heeresdisziplinargesetzes 2014 – HDG 2014, BGBl. I Nr. 2/2014 (WV), zieht den Verlust des Anspruches auf Berufsförderung nach sich.
 (4) Bei Beendigung des Dienstverhältnisses gemäß § 151 Abs. 4 Z 1 und 4 BDG 1979 besteht auch vor Vollendung des dritten Dienstjahres ein Anspruch auf Berufsförderung im Ausmaß von zwölf Monaten.
 (5) Die ehemalige Militärperson auf Zeit hat der zuständigen Behörde den angemessenen Fortschritt der Absolvierung der Berufsförderungsmaßnahme nachzuweisen. Dieser Nachweis hat innerhalb von zwei Wochen nach Ablauf eines Kalendervierteljahres zu erfolgen. Wird ein solcher Nachweis nicht erbracht, tritt der Bescheid gemäß Abs. 1 mit Ablauf des Kalendermonats, in dem die Nachweisfrist endet, außer Kraft.
 
@@ -124,12 +124,15 @@ gebührt neben der Beihilfe gemäß Abs. 1 zusätzlich ein monatlich im nachhine
 § 13. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40160153","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 14","id":"NOR40172099","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **In- und Außer-Kraft-Treten**
 § 14. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2004 in Kraft. Mit dem In-Kraft-Treten dieses Bundesgesetzes tritt das Militärberufsförderungsgesetz (MilBFG), BGBl. Nr. 524/1994, zuletzt geändert durch BGBl. I Nr. 127/1999, außer Kraft.
 (2) § 3 Abs. 2 1. Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2009 tritt mit 1. Jänner 2010 in Kraft.
 (3) § 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 210/2013 tritt mit 1. Jänner 2014 in Kraft.
+(4) In der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015 treten in Kraft:
+- 1. § 3 Abs. 2 zweiter Satz, § 5 Abs. 1 zweiter Satz, § 13a samt Überschrift und § 16 Z 4 mit 30. Juni 2015,
+- 2. § 3 Abs. 3 mit dem der Kundmachung folgenden Tag.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40047253","since":"2004-01-01"} -->
