@@ -45,9 +45,10 @@ language_status: "official"
 (5) Sinkt die Zahl der Mitglieder eines Klubs während eines Quartals, so erfolgt die Anpassung der Höhe der Beiträge und Zuwendungen nach den §§ 2 bis 4 ab dem Quartal, das dem Tag des Ausscheidens des Mitglieds folgt. Bei einer nächstfolgenden vierteljährlichen Anweisung ist ein allfälliger Übergenuss einzubehalten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40102465","since":"2008-10-28","amended_by":"BGBl. I Nr. 139/2008"} -->
+<!-- {"label":"§ 6","id":"NOR40172079","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
-§ 6. Die §§ 1 bis 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2008 treten mit 28. Oktober 2008 in Kraft. Die §§ 2a, 4a, 5a und 5b treten mit 28. Oktober 2008 außer Kraft.
+§ 6. (1) Die §§ 1 bis 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2008 treten mit 28. Oktober 2008 in Kraft. Die §§ 2a, 4a, 5a und 5b treten mit 28. Oktober 2008 außer Kraft.
+(2) § 2 Abs. 1, § 3 und § 4 in der Fassung des Bundesgesetzblattes BGBl. I Nr. 65/2015 treten mit 12. Februar 2015 in Kraft.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40102466","since":"2008-10-28","amended_by":"BGBl. I Nr. 139/2008"} -->
