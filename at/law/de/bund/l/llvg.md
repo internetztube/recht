@@ -76,7 +76,7 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 § 4. Mit dem Inkrafttreten dieses Bundesgesetzes wird das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, aufgehoben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40168594","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
+<!-- {"label":"§ 5","id":"NOR40171979","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 § 5. (1) Dieses Bundesgesetz tritt am 1. September 1969 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Sie treten jedoch frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
@@ -89,17 +89,17 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (7) § 1 Abs. 2 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004 tritt mit 1. September 2004 in Kraft.
 (8) § 1 Abs. 1 lit. c und § 1 Abs. 2 lit. h in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2005 treten mit 1. September 2005 in Kraft.
 (9) § 1 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 tritt mit 1. September 2006 in Kraft.
-(Anm.: Gemäß Artikel 7 Z 1 der Novelle BGBl. I Nr. 211/2013 erhält § 5 ab 1.9.2015 die Bezeichnung § 31.
-Artikel 7 Z 11 der Novelle BGBl. I Nr. 211/2013 lautet:
-„Dem § 31 (neu) wird folgender Abs. 10 angefügt:
-„(10) In der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013 treten in Kraft:
-- 1. Der 1. und 2. Abschnitt (ausgenommen § 5, § 6, § 20 Abs. 1 Z 1 und Abs. 4), die Neubezeichnung der bisherigen §§ 1 bis 6, die Überschrift zu § 27, § 27 Abs. 1a, § 27 Abs. 2 lit. a, c, d, e, f, g mit 1. September 2015,
-- 2. § 5, § 6, § 20 Abs. 1 Z 1 und Abs. 4 mit 1. September 2019.
-Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältnis als Landesvertragslehrperson aufgenommen werden, haben, wenn ihr Dienstverhältnis auf unbestimmte Zeit eingegangen worden ist, das Recht auf Festlegung im Sinne des § 2 Abs. 2 erster Satz; diese Festlegung wird mit 1. September 2015 wirksam. Die Nichterfüllung der Voraussetzungen gemäß § 3 Abs. 2 Z 2 steht bis zum Ablauf des 31. August 2029 einer Einreihung in die Entlohnungsgruppe pd nicht entgegen, wenn die Landesvertragslehrperson sich verpflichtet, das Masterstudium innerhalb von fünf Jahren berufsbegleitend zu absolvieren.““
-Artikel 2 Z 9 der Novelle BGBl. I Nr. 10/2014 lautet:
-„Dem § 31 in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013 wird folgender Abs. 11 angefügt:
-„(11) Die §§ 19 Abs. 1, 20 Abs. 4 bis 7, 21 Abs. 2, 22 Abs. 2, 23 Abs. 2, 24 Abs. 4 und 25 in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2014 treten mit 1. September 2015 in Kraft.““)
+(10) In der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013 treten in Kraft:
+- 1. Der 1. und 2. Abschnitt (ausgenommen § 5 (neu), § 6 (neu), § 20 Abs. 1 Z 1 und Abs. 4 (neu)), die Neubezeichnung der bisherigen §§ 1 bis 6, die Überschrift zu § 27 (neu), § 27 Abs. 1a (neu), § 27 Abs. 2 lit. a, c, d, e, f, g (neu) mit 1. September 2015,
+- 2. § 5 (neu), § 6 (neu) und § 20 Abs. 1 Z 1 (neu) mit 1. September 2019.
+Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältnis als Landesvertragslehrperson aufgenommen werden, haben, wenn ihr Dienstverhältnis auf unbestimmte Zeit eingegangen worden ist, das Recht auf Festlegung im Sinne des § 2 Abs. 2 erster Satz; diese Festlegung wird mit 1. September 2015 wirksam. Die Nichterfüllung der Voraussetzungen gemäß § 3 Abs. 2 Z 2 steht bis zum Ablauf des 31. August 2029 einer Einreihung in die Entlohnungsgruppe pd nicht entgegen, wenn die Landesvertragslehrperson sich verpflichtet, das Masterstudium innerhalb von fünf Jahren berufsbegleitend zu absolvieren.
+(11) In der Fassung des Bundesgesetzes BGBl. I Nr. 10/2014 treten in Kraft:
+- 1. § 19 Abs. 1, § 20 Abs. 5 bis 7, § 21 Abs. 2, § 22 Abs. 2, § 23 Abs. 2, § 24 Abs. 4 und § 25 mit 1. September 2015,
+- 2. § 20 Abs. 4 mit 1. September 2019.
 (12) § 1 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2015 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(13) In der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015 treten in Kraft:
+- 1. der Entfall des § 31 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013, des § 31 Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2014 und des § 31 Abs. 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2015 mit dem der Kundmachung folgenden Tag,
+- 2. § 8 Abs. 9, 10 und 17a, § 14 Abs. 1 und 4, § 19 samt Überschrift, § 20 Abs. 8, § 28 Abs. 1 und § 32 Abs. 2 mit 1. September 2015.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40115618","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
