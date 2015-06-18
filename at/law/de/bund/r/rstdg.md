@@ -767,13 +767,13 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 - 5. Besitz eines Bescheides nach § 14 Abs. 1 oder 2 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970.
 
 ## § 64b
-<!-- {"label":"§ 64b","id":"NOR40159737","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 64b","id":"NOR40171953","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Dienstweg**
 § 64b. (1) Der Richter hat Anbringen, die sich auf sein Dienstverhältnis oder auf Rechte und Pflichten aus dem Dienstverhältnis beziehen, beim Präsidenten (Vorsteher) des Gerichtes, bei dem er tätig ist, einzubringen. Dieser hat das Anbringen unverzüglich weiterzuleiten.
 (2) Im Dienstrechtsverfahren können ohne Einhaltung des Dienstweges eingebracht werden:
 - 1. Rechtsmittel,
-- 2. Devolutionsanträge,
+- 2. Säumnisbeschwerden und Fristsetzungsanträge,
 - 3. Anträge auf Wiederaufnahme des Verfahrens und auf Wiedereinsetzung in den vorigen Stand.
 (3) Im Disziplinar- und im Dienstgerichtsverfahren ist der Dienstweg nicht einzuhalten; ebenso nicht bei Beschwerden an den Verfassungsgerichtshof und Revisionen an den Verwaltungsgerichtshof.
 
@@ -880,10 +880,10 @@ Ein festes Gehalt gebührt:
 | 9. Vizepräsident eines Oberlandesgerichtes | 834,2 €. |
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR12116596","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
+<!-- {"label":"§ 68a","id":"NOR40171956","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Ernennung eines Staatsanwaltes zum Richter**
-§ 68a. Wird ein Staatsanwalt zum Richter ernannt, so ändern sich seine Gehaltsstufe und sein Vorrückungstermin nicht, sofern sich nicht aus § 66 Abs. 1 letzter Satz oder Abs. 11 anderes ergibt.
+§ 68a. Wird ein Staatsanwalt zum Richter ernannt, so ändern sich seine Gehaltsstufe und sein Vorrückungstermin nicht, sofern sich nicht aus § 66 Abs. 1 letzter Satz anderes ergibt.
 
 ## § 68b
 <!-- {"label":"§ 68b","id":"NOR12116597","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
@@ -1087,10 +1087,10 @@ Der gemeinsame Haushalt nach Z 1 besteht weiter, wenn sich das behinderte Kind n
 (7) Im Fall der notwendigen Pflege ihres oder seines erkrankten Kindes (Wahl- oder Pflegekindes) hat auch jene Richterin oder jener Richter Anspruch auf Pflegefreistellung nach Abs. 1 Z 1, Abs. 4 und 5, die oder der nicht mit ihrem oder seinem erkrankten Kind (Wahl- oder Pflegekind) im gemeinsamen Haushalt lebt.
 
 ## § 75d
-<!-- {"label":"§ 75d","id":"NOR40031350","since":"2002-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 75d","id":"NOR40171958","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Allgemeine Dienstfreistellung gegen Refundierung**
-§ 75d. (1) Dem Richter kann auf Antrag die zur Ausübung einer im öffentlichen Interesse liegenden Tätigkeit erforderliche volle Dienstfreistellung unter Fortzahlung der laufenden Bezüge gewährt werden, wenn
+§ 75d. (1) Dem Richter kann auf Antrag eine im öffentlichen Interesse liegende volle Dienstfreistellung unter Fortzahlung der laufenden Bezüge gewährt werden, wenn
 - 1. keine wichtigen dienstlichen Gründe entgegenstehen und
 - 2. dem Bund von der Einrichtung, für die der Richter tätig werden soll, Ersatz nach Abs. 4 geleistet wird.
 Eine teilweise Dienstfreistellung ist unzulässig.
@@ -1114,13 +1114,16 @@ zu gewähren. Auf die Ermäßigung des regelmäßigen Dienstes ist § 76c Abs. 1
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 147/2013)
 
 ## § 75f
-<!-- {"label":"§ 75f","id":"NOR40145660","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 75f","id":"NOR40171959","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
-**Frühkarenzurlaub für Väter**
-§ 75f. (1) Dem Richter ist auf sein Ansuchen für den Zeitraum von der Geburt seines Kindes oder, im Fall von Mehrlingsgeburten, seiner Kinder bis längstens zum Ende des Beschäftigungsverbotes der Mutter gemäß § 5 Abs. 1 und 2 MSchG, gleichartiger österreichischer Rechtsvorschriften oder gleichartiger Rechtsvorschriften der Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum ein Urlaub unter Entfall der Bezüge (Karenzurlaub) im Ausmaß von bis zu vier Wochen zu gewähren, wenn er mit dem Kind (den Kindern) und der Mutter im gemeinsamen Haushalt lebt. Wenn keine der genannten Bestimmungen auf die Mutter anzuwenden ist, gelten die im § 5 Abs. 1 und 2 MSchG festgelegten Fristen sinngemäß.
-(2) Der Richter hat Beginn und Dauer des Karenzurlaubs spätestens eine Woche vor dem beabsichtigten Antritt zu melden und die anspruchsbegründenden sowie die anspruchsbeendenden Umstände unverzüglich darzulegen.
-(3) Der Karenzurlaub endet vorzeitig, wenn der gemeinsame Haushalt mit dem Kind und der Mutter aufgehoben wird.
-(4) Die Zeit des Karenzurlaubs ist in dienst-, besoldungs- und pensionsrechtlicher Hinsicht wie die Zeit einer Karenz nach dem VKG zu behandeln.
+**Frühkarenzurlaub**
+§ 75f. (1) Einer Richterin oder einem Richter ist auf ihr oder sein Ansuchen für den Zeitraum von der Geburt eines Kindes oder, im Fall von Mehrlingsgeburten, mehrerer Kinder bis längstens zum Ende des Beschäftigungsverbotes der Mutter gemäß § 5 Abs. 1 und 2 MSchG, gleichartiger österreichischer Rechtsvorschriften oder gleichartiger Rechtsvorschriften der Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum ein Urlaub unter Entfall der Bezüge (Frühkarenzurlaub) im Ausmaß von bis zu vier Wochen zu gewähren, wenn sie oder er mit der Mutter in einer Ehe, eingetragenen Partnerschaft oder Lebensgemeinschaft und der Mutter und dem Kind (den Kindern) im gemeinsamen Haushalt lebt. Wenn keine der genannten Bestimmungen auf die Mutter anzuwenden sind, gelten die im § 5 Abs. 1 und 2 MSchG festgelegten Fristen sinngemäß.
+(2) Einem Richter, der in einer eingetragenen Partnerschaft oder gleichgeschlechtlichen Lebensgemeinschaft lebt, ist auf sein Ansuchen für den Zeitraum von der Geburt seines Kindes (seiner Kinder) oder des Kindes (der Kinder) des Partners bis zur Vollendung des dritten Lebensmonats des Kindes (der Kinder) ein Frühkarenzurlaub im Ausmaß von bis zu vier Wochen zu gewähren, wenn er mit dem Partner und dem Kind (den Kindern) im gemeinsamen Haushalt lebt.
+(3) Einer Richterin oder einem Richter, die oder der ein Kind, welches das zweite Lebensjahr noch nicht vollendet hat, adoptiert oder in der Absicht, ein Kind an Kindes Statt anzunehmen, dieses in unentgeltliche Pflege genommen hat und mit dem Kind im gemeinsamen Haushalt lebt, ist auf ihr oder sein Ansuchen ein Frühkarenzurlaub im Ausmaß von bis zu vier Wochen zu gewähren. Der Frühkarenzurlaub beginnt mit dem Tag der Annahme an Kindes Statt oder der Übernahme in unentgeltliche Pflege.
+(4) Die Richterin oder der Richter hat Beginn und Dauer des Frühkarenzurlaubs spätestens eine Woche vor dem beabsichtigten Antritt bzw. spätestens am Tag der Annahme an Kindes Statt oder der Übernahme in unentgeltliche Pflege zu melden und die anspruchsbegründenden sowie die anspruchsbeendenden Umstände unverzüglich darzulegen.
+(5) Der Frühkarenzurlaub endet vorzeitig, wenn der gemeinsame Haushalt mit dem Kind und der Mutter bzw. Partner, im Fall des Abs. 3 der gemeinsame Haushalt mit dem Kind, aufgehoben wird.
+(6) Die Zeit des Frühkarenzurlaubs ist in dienst-, besoldungs- und pensionsrechtlicher Hinsicht wie eine Karenz nach dem VKG zu behandeln.
+(7) Die Inanspruchnahme eines Frühkarenzurlaubs durch eine Person für dasselbe Kind (dieselben Kinder) ist nur einmal zulässig.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12114076","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
@@ -2431,10 +2434,10 @@ Ein festes Gehalt gebührt der Leiterin oder dem Leiter der Generalprokuratur im
 - 2. alle übrigen Staatsanwälte 45,1 €.
 
 ## § 194
-<!-- {"label":"§ 194","id":"NOR40093765","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 194","id":"NOR40171961","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Ernennung eines Richters zum Staatsanwalt**
-§ 194. Wird ein Richter zum Staatsanwalt ernannt, so ändern sich seine Gehaltsstufe und sein nächster Vorrückungstermin nicht, sofern sich nicht aus § 190 Abs. 1 letzter Satz, Abs. 6 oder 7 anderes ergibt.
+§ 194. Wird ein Richter zum Staatsanwalt ernannt, so ändern sich seine Gehaltsstufe und sein nächster Vorrückungstermin nicht, sofern sich nicht aus § 190 Abs. 1 letzter Satz oder Abs. 7 7 anderes ergibt.
 
 ## § 195
 <!-- {"label":"§ 195","id":"NOR40093766","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
@@ -2693,7 +2696,7 @@ Es beträgt:
 § 211b. Bei Bediensteten, bei denen das Besoldungsdienstalter nach § 12 GehG festgesetzt wird, sind Zeiten der Gerichtspraxis als Zeiten nach § 12 Abs. 3 GehG anrechenbar, soweit sie die Dauer nach § 5 Abs. 2 des Rechtspraktikantengesetzes (RPG), BGBl. Nr. 644/1987, überschreiten.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40171966","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 212","id":"NOR40171967","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **7. Teil**
 **Inkrafttreten und Vollziehung**
