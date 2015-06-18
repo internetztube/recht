@@ -365,7 +365,7 @@ besitzen.
 (16) Die näheren Bestimmungen über die Durchführung der Wahlen sind durch Verordnung zu erlassen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40149945","since":"2014-01-01","amended_by":"BGBl. I Nr. 82/2013"} -->
+<!-- {"label":"§ 21","id":"NOR40172048","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Ruhen und Erlöschen der Mitgliedschaft zum Dienststellen(Fach-, Zentral)ausschuss**
 § 21. (1) Die Mitgliedschaft zum Dienststellen(Fach-, Zentral)ausschuss ruht während der Zeit der Ausübung einer der im § 15 Abs. 6 genannten Funktionen sowie während der Zeit einer länger als drei Monate dauernden Zuteilung zu einer Dienststelle, die außerhalb des Wirkungsbereiches jenes Dienststellen(Fach-, Zentral)ausschusses liegt, dem die oder der Bedienstete angehört.
@@ -374,7 +374,7 @@ besitzen.
 - a) sofern nicht Abs. 1 Anwendung findet, durch Eintritt oder Bekanntwerden eines Umstandes, der die Wählbarkeit zum Mitglied eines Dienststellen(Fach-, Zentral)ausschusses ausschließt;
 - b) durch Verzicht;
 - c) im Falle des § 22 Abs. 3 dritter Satz;
-- d) durch Ernennung auf die Planstelle einer Dienststelle, die außerhalb des Wirkungsbereiches jenes Dienststellen(Fach-, Zentral)ausschusses liegt, dem die oder der Bedienstete angehört, sowie durch Versetzung zu einer solchen Dienststelle, und durch Übernahme in einen Planstellenbereich gemäß § 16 BMG, die nicht zugleich eine Ernennung darstellt.
+- d) durch Ernennung auf die Planstelle einer Dienststelle, die außerhalb des Wirkungsbereiches jenes Dienststellen(Fach-, Zentral)ausschusses liegt, dem die oder der Bedienstete angehört, sowie durch Versetzung zu einer solchen Dienststelle, und durch Übernahme in einen Planstellenbereich gemäß § 16 BMG, die nicht zugleich eine Ernennung darstellt;
 - e) durch Beendigung des Dienstverhältnisses, Enden des Lehrverhältnisses oder Ablauf der Weiterverwendungsfrist gemäß § 18 Berufsausbildungsgesetz, BGBl. Nr. 142/1969, ausgenommen den Fall, dass in unmittelbarem Anschluss an das Lehrverhältnis oder an die Weiterverwendung ein Dienstverhältnis zum Bund begründet wird;
 - f) durch Mandatsaberkennung gemäß § 26 Abs. 4.
 (4) Erlischt die Mitgliedschaft zum Dienststellen(Fach-, Zentral)ausschuss, so tritt an die Stelle des ausscheidenden Mitgliedes eine nicht gewählte Kandidatin oder ein nicht gewählter Kandidat des Wahlvorschlages, der das ausscheidende Mitglied enthielt. Die Auswahl aus der Liste der nichtgewählten Kandidatinnen oder Kandidaten (Ersatzmitglieder) haben die verbleibenden gewählten Kandidatinnen oder Kandidaten des gleichen Wahlvorschlages durch Mehrheitsbeschluss zu treffen. Wird innerhalb von zwei Wochen eine solche Auswahl nicht getroffen, so tritt an die Stelle des ausscheidenden Mitgliedes die nach der Reihenfolge nächste nicht berufene Kandidatin oder der nach der Reihenfolge nächste nichtberufene Kandidat jenes Wahlvorschlages, der das ausscheidende Mitglied enthielt. Lehnt in diesem Falle ein Ersatzmitglied die Berufung zum Mitglied des Dienststellen(Fach-, Zentral)ausschusses ab, so bleibt es dennoch in der Reihe auf der Liste der Ersatzmitglieder.
@@ -584,7 +584,7 @@ im Ausland verwendet, so ruht ihre oder seine Funktion für die Dauer ihrer oder
 (6) Scheiden Mitglieder der Aufsichtsbehörde während der Bestellungsdauer aus, so sind, soweit erforderlich, für den Rest der Bestellungsdauer andere Aufsichtsbehördenmitglieder zu bestellen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40164087","since":"2014-08-02","amended_by":"BGBl. I Nr. 58/2014"} -->
+<!-- {"label":"§ 41","id":"NOR40172049","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 § 41. (1) Der Aufsichtsbehörde obliegt die Aufsicht über die Personalvertretungsorgane, welche insbesondere die Sorge um die Gesetzmäßigkeit der Geschäftsführung der Organe der Personalvertretung umfasst. Die Aufsicht erfolgt von Amts wegen oder auf Antrag einer Person oder eines Organs der Personalvertretung, die oder das die Verletzung ihrer oder seiner Rechte durch rechtswidrige Geschäftsführung behauptet. Bescheide und Verordnungen der Organe der Personalvertretung unterliegen nicht der Aufsicht.
 (2) Die Aufsichtsbehörde ist bei Handhabung ihres Aufsichtsrechts insbesondere berechtigt, erforderliche Auskünfte von den betroffenen Personalvertretungsorganen einzuholen, rechtswidrige Beschlüsse der Personalvertretungsorgane aufzuheben und ein Personalvertretungsorgan aufzulösen, wenn es seine Pflichten dauernd verletzt. Die Aufhebung von Beschlüssen und die Auflösung eines Personalvertretungsorgans erfolgt durch Bescheid.
@@ -595,7 +595,7 @@ im Ausland verwendet, so ruht ihre oder seine Funktion für die Dauer ihrer oder
 - 1. den betroffenen Organen der Personalvertretung,
 - 2. dem Organ des Dienstgebers, dessen Verhalten den Gegenstand der Beschwerde bildete,
 - 3. der Leiterin oder dem Leiter der zuständigen Dienstbehörde (Personalstelle) und
-- 4. der zuständigen Bundesministerin oder dem zuständigen Bundesminister.
+- 4. der zuständigen Leiterin oder dem zuständigen Leiter der Zentralstelle.
 (7) Kommt die Aufsichtsbehörde zu der Ansicht, dass das Organ des Dienstgebers dieses Bundesgesetz innerhalb des letzten Jahres verletzt hat, kann der Zentralausschuss binnen sechs Wochen nach Mitteilung des Ergebnisses der Prüfung von der Leiterin oder dem Leiter der zur Dienstaufsicht über das Organ des Dienstgebers zuständigen Dienstbehörde (Personalstelle) eine schriftliche Stellungnahme über die gegenüber dem Organ des Dienstgebers, dessen Verhalten den Gegenstand der Prüfung bildete, getroffenen Maßnahmen verlangen. In dieser ist darzulegen,
 - 1. welche Maßnahmen ergriffen wurden, um künftig eine Verletzung von Vorschriften dieses Bundesgesetzes in dem im Ergebnis der Prüfung bezeichneten Bereich zu vermeiden,
 - 2. ob und welche dienstrechtlichen Maßnahmen gegenüber dem verantwortlichen Organ des Dienstgebers ergriffen wurden und
@@ -609,21 +609,24 @@ im Ausland verwendet, so ruht ihre oder seine Funktion für die Dauer ihrer oder
 § 41a. Die Kanzleigeschäfte der Aufsichtsbehörde sind vom Bundeskanzleramt zu führen.
 
 ## § 41b
-<!-- {"label":"§ 41b","id":"NOR40160132","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 41b","id":"NOR40172050","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Personal- und Sachaufwand**
 § 41b. (1) Für die Sacherfordernisse der Aufsichtsbehörde hat das Bundeskanzleramt aufzukommen.
-(2) Die Bundeskanzlerin oder der Bundeskanzler hat für die Verhandlungen vor der Aufsichtsbehörde geeignete, rechtskundige Schriftführerinnen oder Schriftführer beizustellen.
+(2) Die Bundeskanzlerin oder der Bundeskanzler hat für die Verhandlungen und Einvernahmen vor der Aufsichtsbehörde geeignete, rechtskundige Schriftführerinnen oder Schriftführer beizustellen.
 (3) Die Mitglieder der Aufsichtsbehörde haben Anspruch auf Ersatz der Reise(Fahrt)auslagen nach Maßgabe der Reisegebührenvorschriften des Bundes. Sie haben ferner Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Vergütung, die von der Bundeskanzlerin oder vom Bundeskanzler festzusetzen ist.
+(4) Für die Teilnahme an Verhandlungen oder Einvernahmen vor der Aufsichtsbehörde haben Bundesbedienstete Anspruch auf Ersatz der Reise(Fahrt)auslagen nach Maßgabe der Reisegebührenvorschriften des Bundes.
 
 ## § 41c
-<!-- {"label":"§ 41c","id":"NOR40164088","since":"2014-08-02","amended_by":"BGBl. I Nr. 58/2014"} -->
+<!-- {"label":"§ 41c","id":"NOR40172051","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Verfahrensvorschriften**
 § 41c. (1) Auf das aufsichtsbehördliche Verfahren gemäß § 41 Abs. 1 bis 3 ist das AVG anzuwenden.
 (2) Die Aufsichtsbehörde kann in den Fällen des § 10 Abs. 7 und des § 41 Abs. 4 zur Ermittlung des dem Gutachten oder der Beschwerde zugrunde zu legenden Sachverhaltes Auskünfte von den sachlich für die Behandlung der Angelegenheit berufenen Organen der Zentralstellen und dem zuständigen Zentralausschuss einholen und zu diesem Zweck auch Auskunftspersonen gemäß dem AVG laden.
 (3) Die Aufsichtsbehörde fasst ihre Beschlüsse mit Stimmenmehrheit. Eine Stimmenthaltung ist unzulässig.
 (4) Verfahrensleitende Anordnungen und Anordnungen, die nur zur Vorbereitung der Entscheidung dienen, trifft die oder der Vorsitzende ohne Senatsbeschluss.
+(5) Die oder der Vorsitzende kann die Beratung und Beschlussfassung durch Einholung der Zustimmung der anderen Mitglieder der Aufsichtsbehörde im Umlaufweg ersetzen. Für Entscheidungen im Umlaufweg ist Stimmeneinhelligkeit sowie das Vorliegen eines begründeten Beschlussantrages der oder des Vorsitzenden erforderlich. Die Zustimmung kann mündlich, telefonisch oder in jeder anderen technisch möglichen Weise erteilt werden. Eine nicht schriftlich erteilte Zustimmung ist in einem Aktenvermerk festzuhalten (§ 16 AVG).
+(6) Die Aufsichtsbehörde kann im Fall einer Beschwerde an das Bundesverwaltungsgericht, einer Revision an den Verwaltungsgerichtshof oder einer Beschwerde an den Verfassungsgerichtshof in einer Personalvertretungsaufsichtssache durch Beschluss festlegen, wer die Aufsichtsbehörde im jeweiligen Gerichtsverfahren vertritt. Dies kann auch ein Ersatzmitglied eines der Mitglieder sein.
 
 ## § 41d
 <!-- {"label":"§ 41d","id":"NOR40149955","since":"2014-01-01","amended_by":"BGBl. I Nr. 82/2013"} -->
@@ -658,10 +661,12 @@ zu erstatten. Dieser Bericht ist von der Bundeskanzlerin oder dem Bundeskanzler 
 § 41g. Eingaben an die Aufsichtsbehörde unterliegen keiner Gebühr.
 
 ## § 41h
-<!-- {"label":"§ 41h","id":"NOR40164090","since":"2014-08-02","amended_by":"BGBl. I Nr. 58/2014"} -->
+<!-- {"label":"§ 41h","id":"NOR40172052","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
-**Eingaben an das Bundesverwaltungsgericht**
-§ 41h. Beschwerden und Anträge einschließlich der Beilagen an das Bundesverwaltungsgericht in Personalvertretungsangelegenheiten nach diesem Bundesgesetz sind von der Entrichtung der Eingabengebühr gemäß § 14 Tarifpost 6 Abs. 5 Z 1 lit. b Gebührengesetz 1957, BGBl. Nr. 267/1957, in der jeweils geltenden Fassung befreit.
+**Eingaben an das Bundesverwaltungsgericht, an den Verwaltungsgerichtshof und an den Verfassungsgerichtshof**
+§ 41h. (1) Beschwerden und Anträge einschließlich der Beilagen an das Bundesverwaltungsgericht in Personalvertretungsangelegenheiten nach diesem Bundesgesetz sind von der Entrichtung der Eingabengebühr gemäß § 14 Tarifpost 6 Abs. 5 Z 1 lit. b Gebührengesetz 1957, BGBl. Nr. 267/1957, in der jeweils geltenden Fassung befreit.
+(2) Revisionen und Anträge einschließlich der Beilagen an den Verwaltungsgerichtshof in Personalvertretungsangelegenheiten nach diesem Bundesgesetz sind von der Entrichtung der Eingabengebühr gemäß § 24a Verwaltungsgerichtshofgesetz 1985 – VwGG, BGBl. Nr. 10/1985, in der jeweils geltenden Fassung, befreit.
+(3) Beschwerden und Anträge einschließlich der Beilagen an den Verfassungsgerichtshof in Personalvertretungsangelegenheiten nach diesem Bundesgesetz sind von der Entrichtung der Eingabengebühr gemäß § 17a Verfassungsgerichtshofgesetz 1953 – VfGG, BGBl. Nr. 85/1953, in der jeweils geltenden Fassung, befreit.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40149956","since":"2014-01-01","amended_by":"BGBl. I Nr. 82/2013"} -->
@@ -811,7 +816,7 @@ ist.
 (2) Mit der Vollziehung des Abschnittes V ist, soweit sie nicht den Ländern obliegt, die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Kultur, sofern aber Landeslehrerinnen oder Landeslehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen betroffen sind, die Bundesministerin oder der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40164092","since":"2014-08-02","amended_by":"BGBl. I Nr. 58/2014"} -->
+<!-- {"label":"§ 45","id":"NOR40172053","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Inkrafttreten**
 § 45. (1) § 1 Abs. 2 und § 11 Abs. 1 Z 15 und 16 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
@@ -873,6 +878,7 @@ Der nach § 11 Abs. 1 Z 4 lit. b in der bisherigen Fassung eingerichtete Fachaus
 - 1. § 42l samt Überschrift mit 24. Mai 2013,
 - 2. § 13 Abs. 1 Z 1 lit. a und die §§ 41b, 42j, 42k samt Überschriften mit 1. Jänner 2014.
 (37) § 11 Abs. 1 Z 8, § 13 Abs. 1 Z 3, 4 und 6, § 13 Abs. 2, § 15 Abs. 5 Z 1, § 15 Abs. 5a, § 20 Abs. 2, § 22 Abs. 9, § 43 und der Entfall des § 42c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2014 sowie der Entfall des § 13 Abs. 1 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 210/2013 treten mit 1. September 2014 in Kraft.
+(38) § 21 Abs. 3 lit. d, § 41 Abs. 6 Z 4, § 41b Abs. 2 und 4, § 41c Abs. 5 und 6 und § 41h samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40053727","since":"2004-07-15","amended_by":"BGBl. I Nr. 76/2004"} -->
