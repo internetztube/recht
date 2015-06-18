@@ -13,7 +13,7 @@ language_status: "official"
 # Vertragsbedienstetengesetz 1948
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40160476","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40172460","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **ABSCHNITT I**
 **Allgemeine Bestimmungen**
@@ -28,11 +28,12 @@ language_status: "official"
 - 5. auf die in Berufsausbildung stehenden Ärzte (§§ 7 und 8 des Ärztegesetzes 1998, BGBl. I Nr. 169);
 - 6. auf Schulärzte und Theaterärzte;
 - 7. auf das Küchenpersonal an den Bundeserziehungsanstalten, Bundeskonvikten und Bundesschullandheimen, wenn für dieses Personal der Kollektivvertrag für das Hotel- und Gastgewerbe in Betracht kommt;
-- 8. (Anm.: aufgehoben durch BGBl. I Nr. 210/2013)
+(Anm.: Z 8 aufgehoben durch BGBl. I Nr. 210/2013)
 - 9. auf Partieführer in der Wildbach- und Lawinenverbauung;
 - 10. auf Lehrlinge;
 - 11. auf Personen, die ausschließlich für eine Tätigkeit im Ausland aufgenommen werden und den Mittelpunkt ihrer Lebensinteressen im Ausland haben; mit diesen Personen sind Dienstverträge nach dem für den Dienstort maßgebenden ausländischen Recht abzuschließen;
-- 12. auf Personen, die in einem Dienstverhältnis zur Stiftung Theresianische Akademie stehen.
+- 12. auf Personen, die in einem Dienstverhältnis zur Stiftung Theresianische Akademie stehen,
+- 13. auf Personen, die in einem Dienstverhältnis zum Österreichischen Integrationsfonds stehen.
 (4) Partieführer in der Wildbach- und Lawinenverbauung nach Abs. 3 Z 9 sind Angestellte, die die Aufträge des Gebietsbauleiters oder des örtlichen Bauleiters dadurch ausführen, dass sie vor allem
 - 1. auf den Baustellen nach den ihnen zur Verfügung gestellten Plänen oder den erteilten Aufgaben und Weisungen die Arbeiten der ihnen unterstellten Arbeiter einteilen und diese bei ihrer Tätigkeit anleiten und überwachen oder
 - 2. auf den Bauhöfen für das ordnungsgemäße Lagern und Verwahren der Baustoffe, der Maschinen und Geräte und für die Versorgung der Baustellen verantwortlich sind.
@@ -639,9 +640,9 @@ Die Einschränkung der Z 2 gilt nicht für Zeiten, die nur deshalb nicht voll f�
 (5) Der Verbrauch der Urlaubsstunden ist nur tageweise zulässig. Der oder dem Vertragsbediensteten sind für die Zeit des Erholungsurlaubs so viele Urlaubsstunden als verbraucht anzurechnen, als sie oder er in diesem Zeitraum nach dem Dienstplan Dienst zu leisten hätte. Ergibt sich bei der Ermittlung des Urlaubsausmaßes gemäß Abs. 2 oder gemäß § 27c ein Rest an Urlaubsstunden, der nicht tageweise verbraucht werden kann, kann dieser auch stundenweise verbraucht werden.
 
 ## § 27b
-<!-- {"label":"§ 27b","id":"NOR40121136","since":"2011-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 27b","id":"NOR40172466","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
-**Erhöhung des Urlaubsausmaßes für Invalide**
+**Erhöhung des Urlaubsausmaßes für Menschen mit Behinderung**
 § 27b. (1) Der Vertragsbedienstete hat Anspruch auf Erhöhung des ihm gemäß § 27a gebührenden Urlaubsausmaßes um 16 Stunden, wenn am 1. Juli des jeweiligen Kalenderjahres eine der folgenden Voraussetzungen gegeben ist:
 - 1. Bezug einer Rente auf Grund des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, des Opferfürsorgegesetzes, BGBl. Nr. 183/1947, oder des Heeresversorgungsgesetzes, BGBl. Nr. 27/ 1964, wegen Minderung der Erwerbsfähigkeit;
 - 2. Bezug einer Rente als Folge eines Dienstunfalles oder einer Berufskrankheit im Dienste einer Gebietskörperschaft;
@@ -895,10 +896,10 @@ ist, ist für die Dauer dieser Funktion unter Entfall der Bezüge außer Dienst 
 (2) Abweichend vom § 1 gilt Abs. 1 auch für alle übrigen Bundesbediensteten, die nicht Beamte sind, für Landesvertragslehrer nach § 1 des Landesvertragslehrergesetzes 1966, BGBl. Nr. 172, und für land- und forstwirtschaftliche Landesvertragslehrer nach § 1 des Land- und forstwirtschaftlichen Landesvertragslehrergesetzes, BGBl. Nr. 244/1969.
 
 ## § 29j
-<!-- {"label":"§ 29j","id":"NOR40031221","since":"2002-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 29j","id":"NOR40172467","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Allgemeine Dienstfreistellung gegen Refundierung**
-§ 29j. (1) Dem Vertragsbediensteten kann auf Antrag die zur Ausübung einer im öffentlichen Interesse liegenden Tätigkeit erforderliche volle Dienstfreistellung unter Fortzahlung der laufenden Bezüge gewährt werden, wenn
+§ 29j. (1) Dem Vertragsbediensteten kann auf Antrag eine im öffentlichen Interesse liegende volle Dienstfreistellung unter Fortzahlung der laufenden Bezüge gewährt werden, wenn
 - 1. keine wichtigen dienstlichen Gründe entgegenstehen und
 - 2. dem Bund von der Einrichtung, für die der Vertragsbedienstete tätig werden soll, Ersatz nach Abs. 4 geleistet wird.
 Eine teilweise Dienstfreistellung ist unzulässig.
@@ -941,13 +942,16 @@ zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwi
 § 29n. Die §§ 79c bis 79i BDG 1979 sind anzuwenden.
 
 ## § 29o
-<!-- {"label":"§ 29o","id":"NOR40145419","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 29o","id":"NOR40172468","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
-**Frühkarenzurlaub für Väter**
-§ 29o. (1) Dem Vertragsbediensteten ist auf sein Ansuchen für den Zeitraum von der Geburt seines Kindes oder, im Fall von Mehrlingsgeburten, seiner Kinder bis längstens zum Ende des Beschäftigungsverbotes der Mutter gemäß § 5 Abs. 1 und 2 MSchG, gleichartiger österreichischer Rechtsvorschriften oder gleichartiger Rechtsvorschriften der Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum ein Urlaub unter Entfall der Bezüge (Karenzurlaub) im Ausmaß von bis zu vier Wochen zu gewähren, wenn er mit dem Kind (den Kindern) und der Mutter im gemeinsamen Haushalt lebt. Wenn keine der genannten Bestimmungen auf die Mutter anzuwenden ist, gelten die im § 5 Abs. 1 und 2 MSchG festgelegten Fristen sinngemäß.
-(2) Der Vertragsbedienstete hat Beginn und Dauer des Karenzurlaubs spätestens eine Woche vor dem beabsichtigten Antritt zu melden und die anspruchsbegründenden sowie die anspruchsbeendenden Umstände unverzüglich darzulegen.
-(3) Der Karenzurlaub endet vorzeitig, wenn der gemeinsame Haushalt mit dem Kind und der Mutter aufgehoben wird.
-(4) Die Zeit des Karenzurlaubes ist in dienst- und besoldungsrechtlicher Hinsicht wie eine Karenz nach dem VKG zu behandeln.
+**Frühkarenzurlaub**
+§ 29o. (1) Einer Vertragsbediensteten oder einem Vertragsbediensteten ist auf ihr oder sein Ansuchen für den Zeitraum von der Geburt eines Kindes oder, im Fall von Mehrlingsgeburten, mehrerer Kinder bis längstens zum Ende des Beschäftigungsverbotes der Mutter gemäß § 5 Abs. 1 und 2 MSchG, gleichartiger österreichischer Rechtsvorschriften oder gleichartiger Rechtsvorschriften der Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum ein Urlaub unter Entfall der Bezüge (Frühkarenzurlaub) im Ausmaß von bis zu vier Wochen zu gewähren, wenn sie oder er mit der Mutter in einer Ehe, eingetragenen Partnerschaft oder Lebensgemeinschaft und der Mutter und dem Kind (den Kindern) im gemeinsamen Haushalt lebt. Wenn keine der genannten Bestimmungen auf die Mutter anzuwenden sind, gelten die im § 5 Abs. 1 und 2 MSchG festgelegten Fristen sinngemäß.
+(2) Einem Vertragsbediensteten, der in einer eingetragenen Partnerschaft oder gleichgeschlechtlichen Lebensgemeinschaft lebt, ist auf sein Ansuchen für den Zeitraum von der Geburt seines Kindes (seiner Kinder) oder des Kindes (der Kinder) des Partners bis zur Vollendung des dritten Lebensmonats des Kindes (der Kinder) ein Frühkarenzurlaub im Ausmaß von bis zu vier Wochen zu gewähren, wenn er mit dem Partner und dem Kind (den Kindern) im gemeinsamen Haushalt lebt.
+(3) Einer Vertragsbediensteten oder einem Vertragsbediensteten, die oder der ein Kind, welches das zweite Lebensjahr noch nicht vollendet hat, adoptiert oder in der Absicht, ein Kind an Kindes Statt anzunehmen, dieses in unentgeltliche Pflege genommen hat und mit dem Kind im gemeinsamen Haushalt lebt, ist auf ihr oder sein Ansuchen ein Frühkarenzurlaub im Ausmaß von bis zu vier Wochen zu gewähren. Der Frühkarenzurlaub beginnt mit dem Tag der Annahme an Kindes Statt oder der Übernahme in unentgeltliche Pflege.
+(4) Die Vertragsbedienstete oder der Vertragsbedienstete hat Beginn und Dauer des Frühkarenzurlaubs spätestens eine Woche vor dem beabsichtigten Antritt bzw. spätestens am Tag der Annahme an Kindes Statt oder der Übernahme in unentgeltliche Pflege zu melden und die anspruchsbegründenden sowie die anspruchsbeendenden Umstände unverzüglich darzulegen.
+(5) Der Frühkarenzurlaub endet vorzeitig, wenn der gemeinsame Haushalt mit dem Kind und der Mutter bzw. Partner, im Fall des Abs. 3 der gemeinsame Haushalt mit dem Kind, aufgehoben wird.
+(6) Die Zeit des Frühkarenzurlaubs ist in dienst- und besoldungsrechtlicher Hinsicht wie eine Karenz nach dem VKG zu behandeln.
+(7) Die Inanspruchnahme eines Frühkarenzurlaubs durch eine Person für dasselbe Kind (dieselben Kinder) ist nur einmal zulässig.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40168533","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
@@ -3462,7 +3466,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40172499","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 100","id":"NOR40172502","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
