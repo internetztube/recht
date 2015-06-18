@@ -783,10 +783,12 @@ verbunden sind, haben Lehrer abweichend von den Bestimmungen dieses Bundesgesetz
 (3) Die Abs. 1 und 2 sind auf Bedienstete der Bundesbauverwaltung sinngemäß anzuwenden.
 
 ## § 75a
-<!-- {"label":"§ 75a","id":"NOR40134069","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 75a","id":"NOR40172140","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 § 75a. (1) Der Beamtin oder dem Beamten bzw. der oder dem Vertragsbediensteten stehen Reisekostenvergütungen und Reisezulagen in der bis zum 31. Dezember 2010 geltenden Fassung dieses Bundesgesetzes zu, wenn die Dienstreise vor dem 1. Jänner 2011 angetreten wurde.
 (2) Die § 3, § 13, § 22 Abs. 1 und § 74, jeweils in der Fassung vor Inkrafttreten des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, sind auf Dienstzuteilungen weiterhin anzuwenden, bei denen die Ankunft im Zuteilungsort vor dem 1. Jänner 2011 lag.
+(3) Auf vor der Kundmachung des Bundesgesetzes BGBl. I Nr. 65/2015 bereits abgerechnete Gegenwertsauszahlungen ist § 7 Abs. 3 in der bis zum 14. Dezember 2014 geltenden Fassung weiterhin anwendbar.
+(4) Sofern in einem Gesetz, einer Verordnung oder einem Vertrag auf § 7 verwiesen wird, erstreckt sich der Verweis im Zeitraum von dem auf die Kundmachung des Bundesgesetzes BGBl. I Nr. 65/2015 folgenden Tag bis zum 31. Dezember 2015 auf die §§ 7 und 7a.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12103450","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
@@ -794,7 +796,7 @@ verbunden sind, haben Lehrer abweichend von den Bestimmungen dieses Bundesgesetz
 § 76. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40139000","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 77","id":"NOR40172141","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 77. (1) § 21 Abs. 1 und § 25c Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 256/1993 treten mit 1. Juli 1993 in Kraft.
@@ -865,6 +867,12 @@ Mit Ablauf des 31. Juli 1999 tritt § 62 samt Überschrift in der bis zu diesem 
 - 2. § 2 Abs. 6, § 24, § 25a Abs. 2, § 25b Abs. 4, § 29, § 30 Abs. 1 zweiter Satz und Abs. 3, § 32, § 34 Abs. 1, § 35b Abs. 1 und 3, § 35c, § 35d Abs. 1 bis 3, § 35i Abs. 1, § 35j Abs. 1, § 36 Abs. 2, § 42, § 46, § 72 Abs. 1 und 4 und § 75a Abs. 2 mit 1. Jänner 2012.
 § 34 Abs. 2, die Überschrift zu § 35j, § 42 letzter Satz und das IIIa. Hauptstück mit § 74a samt Überschrift treten mit Ablauf des 31. Dezember 2011 außer Kraft.
 (35) Die Überschrift des § 39, § 39 Abs. 1a und Abs. 2, § 42 sowie § 43 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft; gleichzeitig treten die Ziffernbezeichnung in § 39 Abs. 1a und § 39 Abs. 1a Z 2 bis 4 außer Kraft.
+(36) In der Fassung des BGBl. I Nr. 65/2015 treten in Kraft:
+- 1. der Entfall des § 7 Abs. 3 mit 14. Dezember 2014,
+- 2. § 74 Abs. 3 mit 1. September 2015,
+- 3. § 7 Abs. 3 in der Fassung des Art. 9 Z 1a mit 1. Jänner 2016 sowie
+- 4. § 75a Abs. 3 und 4 mit dem der Kundmachung folgenden Tag.
+(37) § 7a und die Anlage zu § 7a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015, treten mit 14. Dezember 2014 in Kraft und mit 31. Dezember 2015 außer Kraft.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12107159","since":"1993-04-21","amended_by":"BGBl. Nr. 256/1993"} -->
