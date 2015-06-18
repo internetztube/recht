@@ -43,23 +43,24 @@ beinhalten.
 (4) Soll die Leitung einer Gruppe in einer Zentralstelle mit der Leitung einer der ihr zugeordneten Abteilungen verbunden sein, findet auf die Ausschreibung der Gruppenleitung anstelle der Abschnitte III bis V der Abschnitt Va sinngemäß Anwendung, wenn der Arbeitsplatz der Funktionsgruppe 7 der Verwendungsgruppe A 1 oder M BO 1 oder der Funktionsgruppe 12 der Verwendungsgruppe E 1 zugeordnet ist. § 15b Abs. 2 zweiter Satz gilt mit der Maßgabe, dass an die Stelle der betreffenden Sektion die betreffende Gruppe tritt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40157304","since":"2014-06-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40172024","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Leitung von nachgeordneten Dienststellen**
 § 3. Vor der Betrauung einer Person mit der Leitung einer der folgenden nachgeordneten Dienststellen ist die betreffende Funktion auszuschreiben:
-- 1. im Bereich des Bundeskanzleramtes: Österreichisches Staatsarchiv,
-- 2. im Bereich des Bundesministeriums für europäische und internationale Angelegenheiten: Kulturforen,
-- 3. im Bereich des Bundesministeriums für Wirtschaft, Familie und Jugend:
+- 1. im Bereich des Bundeskanzleramtes:
+  - a) Österreichisches Staatsarchiv,
+  - b) Bundesdenkmalamt,
+- 2. im Bereich des Bundesministeriums für Europa, Integration und Äußeres: Kulturforen,
+- 3. im Bereich des Bundesministeriums für Wissenschaft, Forschung und Wirtschaft:
   - a) Bundesamt für Eich- und Vermessungswesen,
   - b) Burghauptmannschaft Österreich,
+  - c) Zentralanstalt für Meteorologie und Geodynamik,
+  - d) Geologische Bundesanstalt,
 - 4. im Bereich des Bundesministeriums für Arbeit, Soziales und Konsumentenschutz:
   - a) Sozialministeriumservice,
   - b) Landesstellen des Sozialministeriumservice,
   - c) Arbeitsinspektorate,
-- 5. im Bereich des Bundesministeriums für Finanzen:
-(Anm.: lit. aaufgehoben durch BGBl. I Nr. 89/2006)
-  - b) Finanzprokuratur,
-  - c) Unabhängiger Finanzsenat,
+- 5. im Bereich des Bundesministeriums für Finanzen: Finanzprokuratur,
 - 6. im Bereich des Bundesministeriums für Inneres:
   - a) Landespolizeidirektionen,
   - b) Bildungszentrum Traiskirchen,
@@ -76,15 +77,11 @@ beinhalten.
   - f) Militärkommanden,
   - g) Heeresgeschichtliches Museum,
 - 9. im Bereich des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft: alle dem Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft unmittelbar unterstellten Dienststellen,
-- 10. im Bereich des Bundesministeriums für Unterricht, Kunst und Kultur: Bundesdenkmalamt,
-- 11. im Bereich des Bundesministeriums für Wissenschaft und Forschung:
-  - a) Zentralanstalt für Meteorologie und Geodynamik,
-  - b) Geologische Bundesanstalt,
-- 12. im Bereich des Bundesministeriums für Verkehr, Innovation und Technologie:
+- 10. im Bereich des Bundesministeriums für Verkehr, Innovation und Technologie:
   - a) Österreichisches Patentamt,
   - b) Bundesanstalt für Verkehr,
-- 13. im Bereich sämtlicher Ressorts:
-Leitung einer in den Z 1 bis 12 nicht angeführten Dienststelle mit mehr als 50 Beschäftigten, soweit nicht eigene Ausschreibungsverfahren im Sinne des § 82 bestehen. Dies gilt nicht für die Dienststellen im Bereich des Bundesministeriums für Landesverteidigung und Sport, durch deren Ausschreibung militärische Geheimnisse verletzt werden könnten.
+- 11. im Bereich sämtlicher Ressorts:
+Leitung einer in den Z 1 bis 10 nicht angeführten Dienststelle mit mehr als 50 Beschäftigten, soweit nicht eigene Ausschreibungsverfahren im Sinne des § 82 bestehen. Dies gilt nicht für die Dienststellen im Bereich des Bundesministeriums für Landesverteidigung und Sport, durch deren Ausschreibung militärische Geheimnisse verletzt werden könnten.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40078376","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
@@ -1044,10 +1041,10 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 § 89. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40160130","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 90","id":"NOR40172028","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Inkrafttreten**
-§ 90. (1) (Anm.: durch Art. 2 § 2 Abs. 2 Z 28, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
+§ 90. (Anm.: Abs. 1 durch Art. 2 § 2 Abs. 2 Z 28, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (2) Ferner treten in Kraft:
 - 1. die übrigen Bestimmungen des Ausschreibungsgesetzes 1989 in seiner Stammfassung mit 1. Jänner 1990,
 - 2. die Aufhebung des § 3 Z 5 lit. g durch das Bundesgesetz BGBl. Nr. 344/1991 mit 1. April 1991,
@@ -1108,6 +1105,9 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 - 3. § 79 Abs. 3 auf Personen, die bis zum 31. Dezember 2009 als Bedienstete nach § 25 Z 1 bis 3 aufgenommen wurden.
 (8) § 3 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 (9) § 2 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 210/2013 tritt mit 1. März 2014 in Kraft.
+(10) In der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015 treten in Kraft:
+- 1. § 4 Abs. 1a sowie der Entfall des § 3 Z 7 lit. a und des § 5 Abs. 1a mit 1. Juli 2015,
+- 2. § 3 Z 1, 2, 3, 5, 10 und 11 mit dem der Kundmachung folgenden Tag.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12105113","since":"1991-07-11","amended_by":"BGBl. Nr. 366/1991"} -->
