@@ -241,12 +241,12 @@ so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenuss
 (6) Der Versorgungsgenuss und die nach diesem Bundesgesetz gebührenden Zulagen bilden zusammen den Versorgungsbezug.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40134232","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 14","id":"NOR40172013","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Ausmaß des Witwen- und Witwerversorgungsgenusses**
 § 14. (1) Das Ausmaß des Witwen- und Witwerversorgungsgenusses ergibt sich aus einem Prozentsatz des Ruhegenusses, der dem Beamten oder der Beamtin gebührte oder im Falle seines oder ihres Todes im Dienststand gebührt hätte, wenn er oder sie an seinem oder ihrem Todestag in den Ruhestand versetzt worden wäre. Ein gänzliches oder teilweises Ruhen des Ruhegenusses ist dabei außer Acht zu lassen.
 (2) Zur Ermittlung des Prozentsatzes wird vorerst der Anteil der Berechnungsgrundlage des überlebenden Ehegatten oder der überlebenden Ehegattin in Prozent an der Berechnungsgrundlage des verstorbenen Beamten oder der verstorbenen Beamtin errechnet. Bei einem Anteil von 100% beträgt der Prozentsatz 40. Er erhöht oder vermindert sich für jeden vollen Prozentpunkt des Anteils, der 100 unterschreitet oder übersteigt, um 0,3. Er ist jedoch nach oben hin mit 60 und nach unten hin mit Null begrenzt.
-(3) Berechnungsgrundlage des überlebenden oder verstorbenen Ehegatten oder der überlebenden oder verstorbenen Ehegattin ist jeweils das Einkommen nach Abs. 4 in den letzten zwei Kalenderjahren vor dem Todestag des Beamten oder der Beamtin, geteilt durch 24. Abweichend davon ist die Berechnungsgrundlage des verstorbenen Ehegatten oder der verstorbenen Ehegattin das Einkommen nach Abs. 4 der letzten vier Kalenderjahre vor dem Todestag, geteilt durch 48, wenn die Verminderung des Einkommens in den letzten beiden Kalenderjahren vor dem Tod auf Krankheit oder Arbeitslosigkeit zurückzuführen ist oder in dieser Zeit die selbständige oder unselbständige Erwerbstätigkeit wegen Krankheit, Gebrechen oder Schwäche eingeschränkt wurde und dies für die Witwe (den Witwer) günstiger ist.
+(3) Berechnungsgrundlage des überlebenden oder verstorbenen Ehegatten oder der überlebenden oder verstorbenen Ehegattin ist jeweils das Einkommen nach Abs. 4 in den letzten zwei Kalenderjahren vor dem Todestag des Beamten oder der Beamtin, geteilt durch 24. Abweichend davon ist die Berechnungsgrundlage des verstorbenen Ehegatten oder der verstorbenen Ehegattin das Einkommen nach Abs. 4 der letzten vier Kalenderjahre vor dem Todestag, geteilt durch 48, wenn die Verminderung des Einkommens in den letzten beiden Kalenderjahren vor dem Tod auf Krankheit oder Arbeitslosigkeit zurückzuführen ist oder in dieser Zeit die selbständige oder unselbständige Erwerbstätigkeit wegen Krankheit, Behinderung oder Schwäche eingeschränkt wurde und dies für die Witwe (den Witwer) günstiger ist.
 (4) Als Einkommen nach Abs. 3 gelten:
 - 1. Erwerbseinkommen nach § 55 Abs. 2 Z 4,
 - 2. wiederkehrende Geldleistungen
@@ -316,7 +316,7 @@ so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenuss
 (3) Wird ein Kind nachgeboren, so ist der Übergangsbeitrag auf den gebührenden Witwenversorgungsbezug, ansonsten auf die gebührende Abfertigung anzurechnen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40172014","since":"2015-03-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 16","id":"NOR40172015","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Anspruch auf Waisenversorgungsgenuss**
 § 16. (1) Dem Kind eines verstorbenen Beamten, das das 18. Lebensjahr noch nicht vollendet hat, gebührt ein monatlicher Waisenversorgungsgenuss, wenn der Beamte am Sterbetag Anspruch auf Ruhegenuss gehabt hat oder im Fall der mit Ablauf dieses Tages erfolgten Versetzung in den Ruhestand gehabt hätte. Ein Stiefkind hat nur dann Anspruch auf Waisenversorgungsgenuss, wenn es am Sterbetag des Beamten bei der Bemessung der Kinderzulage zu berücksichtigen gewesen ist.
@@ -523,13 +523,13 @@ nicht übersteigen.
 (2) Für die Dauer des Ruhens der Geldleistungen gebühren den Angehörigen einer inhaftierten Beamtin bzw. eines inhaftierten Beamten monatliche Geldleistungen in Höhe der Richtsätze gemäß § 293 Abs. 1 lit. b und c ASVG, wenn sie im Fall ihres oder seines Todes Anspruch auf Hinterbliebenenversorgung hätten. Die Summe dieser Geldleistungen darf den Ruhebezug der inhaftierten Beamtin bzw. des inhaftierten Beamten nicht übersteigen; erforderlichenfalls sind die Geldleistungen gleichmäßig zu kürzen. Diese Geldleistung ruht während der Dauer einer Strafhaft der oder des Angehörigen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40103813","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 32","id":"NOR40172016","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Auszahlung der Geldleistungen**
 § 32. (1) Geldleistungen sind dem Anspruchsberechtigten, seinem gesetzlichen Vertreter oder dem vom Anspruchsberechtigten dafür mit einer Vorsorgevollmacht nach § 284f des Allgemeinen bürgerlichen Gesetzbuches (ABGB), JGS Nr. 946/1811, Bevollmächtigten nach den für den Zahlungsverkehr der Österreichischen Bundesbahnen geltenden Vorschriften im Inland zuzustellen. Sie können auf Verlangen des Anspruchsberechtigten, seines gesetzlichen Vertreters oder des vom Anspruchsberechtigten dafür mit einer Vorsorgevollmacht nach § 284f ABGB Bevollmächtigten auch auf ein Girokonto bei einem Kreditinstitut in einem Mitgliedstaat des Europäischen Wirtschaftsraums (EWR) überwiesen werden.
 (2) Die Gebühren für die Zustellung oder Überweisung der Geldleistungen im Inland und der Standardüberweisung in Mitgliedstaaten des EWR tragen die Österreichischen Bundesbahnen, diejenigen für die sonstigen Überweisungen auf ein Girokonto der Empfänger.
 (3) Die Auszahlung wiederkehrender Geldleistungen ist nur zulässig, wenn der Anspruchsberechtigte über das Konto, auf das die Geldleistungen überwiesen werden sollen, verfügungsberechtigt ist. Außerdem muss sich das Kreditinstitut verpflichten, die wiederkehrenden Geldleistungen den Österreichischen Bundesbahnen zu ersetzen, die infolge des Todes des Anspruchsberechtigten zu Unrecht auf dessen Konto überwiesen worden sind.
-(4) Sind für das Konto, auf das die Geldleistungen überwiesen werden sollen, weitere Personen zeichnungsberechtigt, so ist die Überweisung wiederkehrender Geldleistungen auf dieses Konto nur zulässig, wenn sich sämtliche weiteren zeichnungsberechtigten Personen schriftlich verpflichten, den Österreichischen Bundesbahnen die Geldleistungen zu ersetzen, die infolge des Todes des Anspruchsberechtigten zu Unrecht auf dieses Konto überwiesen worden sind.
+(4) Die Zustimmung der oder des Anspruchsberechtigten und weiterer für dieses Konto zeichnungsberechtigter oder verfügungsberechtigter Personen zur Rücküberweisung der nach dem Tod der oder des Anspruchsberechtigten zu Unrecht auf das Konto überwiesenen Pensionsleistungen gilt mit der Übernahme der Zeichnungsberechtigung oder Verfügungsberechtigung über das Konto als erteilt. Diese Personen sind zur ungeteilten Hand verpflichtet, den Österreichischen Bundesbahnen die Geldleistungen zu ersetzen, die infolge des Todes der oder des Anspruchsberechtigten zu Unrecht auf dieses Konto überwiesen worden sind.
 (5) Der Anspruchsberechtigte hat auf Verlangen binnen einer angemessenen Frist eine amtliche Lebensbestätigung beizubringen. Wenn die amtliche Lebensbestätigung nicht rechtzeitig vorgelegt wird, ist bis zu ihrem Einlangen mit der Zahlung auszusetzen.
 
 ## § 33
@@ -1026,7 +1026,7 @@ der Vollpension nicht überschreiten.
 (3) In diesem Bundesgesetz angeführte Gehaltsgruppen oder Gehaltsstufen beziehen sich auf die Anlage 2 der AVB.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40160122","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 62","id":"NOR40172017","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **In-Kraft-Treten**
 § 62. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 55 bis 60 und 64 mit 1. Oktober 2000 in Kraft.
@@ -1093,6 +1093,11 @@ der Vollpension nicht überschreiten.
 (32) In der Fassung des Bundesgesetzes BGBl. I Nr. 210/2013 treten in Kraft:
 - 1. § 1b und § 18 Abs. 4a Z 3 lit. b mit 1. August 2013,
 - 2. § 66 Abs. 3 mit 1. Jänner 2014.
+(33) In der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015 treten in Kraft:
+- 1. § 4 Abs. 2 und 4 mit 1. Jänner 2014,
+- 2. § 16 Abs. 3 mit 1. März 2015,
+- 3. § 63 mit 1. Jänner 2016,
+- 4. § 14 Abs. 3, § 16 Abs. 9, § 32 Abs. 4 und § 66 Abs. 4 sowie der Entfall des § 66 Abs. 6 mit dem der Kundmachung folgenden Tag.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40020668","since":"2000-10-01"} -->
@@ -1160,7 +1165,7 @@ der Vollpension nicht überschreiten.
 | 1. Jänner 2016 bis 31. Dezember 2016 | 474 |
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40160123","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 66","id":"NOR40172019","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Abschnitt XII**
 **Sonderbestimmungen für nach dem 31. Dezember 1954 geborene Beamte**
@@ -1168,9 +1173,9 @@ der Vollpension nicht überschreiten.
 § 66. (1) Abschnitt XIII gilt nur für Beamte, die nach dem 31. Dezember 1954 und vor dem 1. Jänner 1976 geboren sind und sich am 31. Dezember 2004 im Dienststand befinden.
 (2) Dem Beamten gebührt der nach den Bestimmungen dieses Bundesgesetzes bemessene Ruhebezug nur in dem Ausmaß, das dem Prozentausmaß nach § 8 bzw. § 64 Abs. 1 entspricht, das sich aus der vom Beamten bis zum 31. Dezember 2004 erworbenen ruhegenussfähigen Gesamtdienstzeit ergibt.
 (3) Neben dem Ruhebezug ist für die Beamtin oder den Beamten eine Pension unter Anwendung des APG und der §§ 6 Abs. 3 und 15 Abs. 2 APG in der am 31. Dezember 2013 geltenden Fassung zu bemessen. § 15 und § 16 Abs. 5 APG sind dabei nicht anzuwenden. Die Pension nach dem APG gebührt in dem Ausmaß, das der Differenz des Prozentsatzes nach Abs. 2 auf 100% entspricht.
-(4) Nach § 9 zugerechnete Zeiten sind bei der Anwendung der Abs. 2, 3 und 6 nicht zu berücksichtigen. Bei angerechneten Zeiträumen ist jeweils die tatsächliche zeitliche Lagerung des angerechneten Zeitraums maßgebend.
+(4) Nach § 9 zugerechnete Zeiten sind bei der Anwendung der Abs. 2 und 3 nicht zu berücksichtigen. Bei angerechneten Zeiträumen ist jeweils die tatsächliche zeitliche Lagerung des angerechneten Zeitraums maßgebend.
 (5) Die Gesamtpension des Beamten setzt sich aus dem anteiligen Ruhebezug nach Abs. 2 und aus der anteiligen Pension nach Abs. 3 zusammen.
-(6) Eine Parallelrechnung ist nicht durchzuführen, wenn der Anteil der ab 1. Jänner 2005 erworbenen ruhegenussfähigen Gesamtdienstzeit an der gesamten ruhegenussfähigen Gesamtdienstzeit weniger als 5% oder weniger als 36 Monate beträgt. Der Ruhebezug ist in diesem Fall nach den Bestimmungen dieses Bundesgesetzes mit Ausnahme dieses Abschnitts zu bemessen.
+(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 65/2015)
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40146272","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
