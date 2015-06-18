@@ -123,7 +123,7 @@ besteht.
 (3) Mit Einverständnis des Präsidenten des Bundesrates ist dessen Dienstwagen auch seinen Stellvertretern für Dienstfahrten in der Bundeshauptstadt zur Verfügung zu stellen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40172073","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 10","id":"NOR40172075","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Vergütung der Aufwendungen von Mitgliedern des Nationalrates und des Bundesrates**
 § 10. (1) Den Mitgliedern des Nationalrates und des Bundesrates gebührt für alle Aufwendungen, die ihnen durch die Ausübung des Mandates entstehen (Fahrtkosten, Aufenthaltskosten, Bürokosten einschließlich der Betriebsausgaben und Ausgaben für Mitarbeiter, soweit sie nicht nach dem Parlamentsmitarbeiterinnen- und Parlamentsmitarbeitergesetz, BGBl. Nr. 288/1992, vergütet werden, alle sonstigen Aufwendungen mit Ausnahme allfälliger Bewirtungskosten), eine Vergütung in der Höhe der tatsächlichen Kosten, höchstens aber bis zu 12% von 98,96% des monatlichen Gehalts eines Bundesbeamten des Allgemeinen Verwaltungsdienstes, Verwendungsgruppe A1, Gehaltsstufe 13 je Monat.
@@ -269,7 +269,7 @@ in die vom Organ ausgewählte Pensionskasse oder an ein von ihm ausgewähltes Ve
 - 2. hinsichtlich der übrigen Organe mit Ausnahme des Bundeskanzlers und deren Hinterbliebenen der Bundeskanzler, hinsichtlich des Bundeskanzlers und dessen Hinterbliebenen der Vizekanzler.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40166619","since":"2014-12-30","amended_by":"BGBl. I Nr. 101/2014"} -->
+<!-- {"label":"§ 21","id":"NOR40172074","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Inkrafttreten**
 § 21. (1) Dieses Bundesgesetz tritt mit 1. August 1997 in Kraft.
@@ -290,6 +290,7 @@ in die vom Organ ausgewählte Pensionskasse oder an ein von ihm ausgewähltes Ve
 (13) Die in § 2 Abs. 2 vorgesehene Anpassung des Ausgangsbetrages gemäß § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, richtet sich für das Kalenderjahr 2014 nach § 11 Abs. 21 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre in der Fassung BGBl. I Nr. 209/2013.
 (14) § 10 Abs. 1, 2, 8, 9 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2014 treten mit 1. August 2014 in Kraft.
 (15) Der Titel, das Inhaltsverzeichnis, § 6 Abs. 3 Z 1, § 7a samt Überschrift, § 10 Abs. 1, § 15 Abs. 1 und § 24 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2014 treten mit 1. Jänner 2015 in Kraft.
+(16) § 10 Abs. 1 in der Fassung des Bundesgesetzblattes BGBl. I Nr. 65/2015 tritt mit 12. Februar 2015 in Kraft.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40060214","since":"2004-12-01","amended_by":"BGBl. I Nr. 142/2004"} -->
