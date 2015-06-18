@@ -48,11 +48,12 @@ zu vollziehen.
 § 4. Für die Zuständigkeiten und zur Erfüllung der Aufgaben gemäß § 1 gilt die Übertragung der Anordnungsbefugnisse nach § 7 Abs. 2 Z 5 des Bundeshaushaltsgesetzes 2013, BGBl. I Nr. 139/2009, vom jeweiligen Leiter der haushaltsführenden Stelle an den Obmann der Versicherungsanstalt als erteilt. Der Obmann kann diese Anordnungsbefugnisse im Interesse einer raschen und zweckmäßigen Geschäftsbehandlung dem leitenden Angestellten gemäß § 159 BKUVG übertragen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40137614","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 5","id":"NOR40172020","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Erbringung von Leistungen für die Versicherungsanstalt**
 § 5. (1) Im Rahmen der Befugnisse nach § 4 hat sich der Obmann der Versicherungsanstalt und im Falle der Delegation gemäß § 4 der leitende Angestellte der Buchhaltungsagentur des Bundes gegen Entgelt zu bedienen.
 (2) Die Versicherungsanstalt hat im Rahmen ihrer Zuständigkeiten gemäß § 1 die vom Bundesminister für Finanzen zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes festgelegten IT-Systeme und Unterstützungseinrichtungen gegen Entgelt in Anspruch zu nehmen. Die Versicherungsanstalt ist berechtigt, die Inanspruchnahme dieser IT-Systeme mit Ablauf eines Kalenderjahres zu beenden. Sie hat dies dem Bundesminister für Finanzen mindestens zwölf Monate davor schriftlich bekannt zu geben. Darüber hinaus ist die Versicherungsanstalt berechtigt, IT-Systeme und Unterstützungseinrichtungen der Bundesrechenzentrum Gesellschaft mit beschränkter Haftung gegen Entgelt in Anspruch zu nehmen.
+(2a) Die Versicherungsanstalt ist berechtigt, über die IKT-Lösungen und IT-Systeme gemäß Abs. 2 hinaus IT-Systeme und Unterstützungseinrichtungen der Bundesrechenzentrum Gesellschaft mit beschränkter Haftung gegen Entgelt in Anspruch zu nehmen.
 (3) Die Versicherungsanstalt ist berechtigt, sich im Rahmen ihrer Zuständigkeiten gemäß § 1 von der Finanzprokuratur gegen Entgelt rechtlich beraten und vertreten zu lassen.
 
 ## § 6
@@ -140,13 +141,14 @@ im Jahr 2011 in Höhe von 14 082 900 Euro.
 § 14. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40149224","since":"2013-04-18","amended_by":"BGBl. I Nr. 70/2013"} -->
+<!-- {"label":"§ 15","id":"NOR40172022","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **In-Kraft-Treten**
 § 15. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2007 in Kraft.
 (2) Das Bundesgesetz über die Errichtung des Bundespensionsamtes (BPA-Gesetz), BGBl. Nr. 758/1996, tritt mit Ablauf des 31. Dezember 2006 außer Kraft.
 (3) § 4 samt Überschrift und § 5 Abs. 1 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit 1. Jänner 2013 in Kraft.
 (4) § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2013 tritt mit 1. Jänner 2014 in Kraft.
+(5) § 5 Abs. 2 und der Entfall von § 5 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015 treten mit 1. Jänner 2016 in Kraft.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40078348","since":"2007-01-01"} -->
