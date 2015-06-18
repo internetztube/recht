@@ -386,7 +386,7 @@ bezogenen Bereitstellungsprämien rückzuerstatten.
 § 31. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40160149","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 32","id":"NOR40172085","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Inkrafttreten**
 § 32. (1) Dieses Bundesgesetz tritt mit Ausnahme von § 12 Abs. 4 mit 1. April 1999 in Kraft.
@@ -407,9 +407,10 @@ bezogenen Bereitstellungsprämien rückzuerstatten.
 (12) In der Fassung des Bundesgesetzes BGBl. I Nr. 153/2009 treten in Kraft:
 - 1. § 9 Abs. 1 Z 1 mit 1. Dezember 2009 und
 - 2. § 1 Abs. 6 Z 1, § 12 Abs. 5 und § 28 Abs. 2 mit 1. Jänner 2010.
-(13) § 1 Abs. 1 Z 2, § 1 Abs. 6 Z 2, § 4 Z 3, § 7 samt Überschrift, § 8, § 9, § 10 Z 4 und 5, § 12 Abs. 5, § 16 Abs. 4, § 28 Abs. 1 Z 1, § 29 Abs. 5 und § 34 in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2011 treten mit XX.XX.XXXX in Kraft.
+(13) § 1 Abs. 1 Z 2, § 1 Abs. 6 Z 2, § 4 Z 3, § 7 samt Überschrift, § 8, § 9, § 10 Z 4 und 5, § 12 Abs. 5, § 16 Abs. 4, § 28 Abs. 1 Z 1, § 29 Abs. 5 und § 34 in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2011 sind mit 29. Dezember 2011 in Kraft getreten.
 (14) § 16 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2012 tritt mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 120/2012 folgenden Tag in Kraft.
 (15) §§ 15a und 30 in der Fassung des Bundesgesetzes BGBl. I Nr. 210/2013 treten mit 1. Jänner 2014 in Kraft.
+(16) § 2 Abs. 3 zweiter Satz, § 3 Abs. 2, § 15 Abs. 2 und 7, § 15a, § 26 Z 2 und § 31a samt Überschrift, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015, treten mit 30. Juni 2015 in Kraft.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40049144","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
