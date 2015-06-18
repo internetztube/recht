@@ -650,7 +650,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 | 1. Jänner 2016 bis 31. Dezember 2016 | 474 |
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40160100","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 19","id":"NOR40172009","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **ABSCHNITT III**
 **Sonderbestimmungen für nach dem 31. Dezember 1954 geborene Bundestheaterbedienstete**
@@ -658,9 +658,9 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 § 19. (1) Abschnitt III gilt nur für Bundestheaterbedienstete, die nach dem 31. Dezember 1954 und vor dem 1. Jänner 1976 geboren sind und sich am 31. Dezember 2004 im Dienststand befinden.
 (2) Dem Bundestheaterbediensteten gebührt der nach den Bestimmungen dieses Bundesgesetzes bemessene Ruhebezug nur in dem Ausmaß, das dem Prozentausmaß nach § 6 bzw. § 18j Abs. 1 entspricht, das sich aus der von ihm bis zum 31. Dezember 2004 erworbenen, für die Bemessung des Ruhegenusses anrechenbaren Gesamtdienstzeit ergibt.
 (3) Neben dem Ruhebezug ist für den Bundestheaterbediensteten eine Pension unter Anwendung des APG und der §§ 6 Abs. 3 und 15 Abs. 2 APG in der am 31. Dezember 2013 geltenden Fassung zu bemessen. § 15 und § 16 Abs. 5 APG sind dabei nicht anzuwenden. Die Pension nach dem APG gebührt in dem Ausmaß, das der Differenz des Prozentsatzes nach Abs. 2 auf 100% entspricht.
-(4) Zugerechnete Zeiten (§ 7 Abs. 1 Z 4) sind bei der Anwendung der Abs. 2, 3 und 6 nicht zu berücksichtigen. Bei angerechneten Zeiträumen ist jeweils die tatsächliche zeitliche Lagerung des angerechneten Zeitraums maßgebend.
+(4) Zugerechnete Zeiten (§ 7 Abs. 1 Z 4) sind bei der Anwendung der Abs. 2 und 3 nicht zu berücksichtigen. Bei angerechneten Zeiträumen ist jeweils die tatsächliche zeitliche Lagerung des angerechneten Zeitraums maßgebend.
 (5) Die Gesamtpension des unter diesen Abschnitt fallenden Bundestheaterbediensteten setzt sich aus dem anteiligen Ruhebezug nach Abs. 2 und aus der anteiligen Pension nach Abs. 3 zusammen.
-(6) Eine Parallelrechnung ist nicht durchzuführen, wenn der Anteil der ab 1. Jänner 2005 erworbenen anrechenbaren Dienstzeit an der gesamten anrechenbaren Dienstzeit nach § 7 weniger als 5% oder weniger als 36 Monate beträgt. Der Ruhebezug ist in diesem Fall nach den Bestimmungen dieses Bundesgesetzes mit Ausnahme dieses Abschnitts zu bemessen.
+(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 65/2015)
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40115939","since":"2005-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
@@ -717,7 +717,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 (8) Die Kontoerstgutschrift bzw. die Gesamtgutschrift für das Jahr 2013 ist bei nachträglichen Änderungen der für die Bemessung maßgebenden Werte neu zu berechnen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40160101","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 22","id":"NOR40172011","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **ABSCHNITT IV**
 **SCHLUSSBESTIMMUNGEN**
@@ -814,6 +814,10 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 - 1. § 18h Abs. 1 und § 18i Abs. 1 mit 2. August 2004,
 - 2. § 5b Abs. 4 Z 2 letzter Satz mit 1. Jänner 2011,
 - 3. § 19 Abs. 3 mit 1. Jänner 2014.
+(43) In der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015 treten in Kraft:
+- 1. § 5a Abs. 5 mit 1. Jänner 2014,
+- 2. § 6a Abs. 7, § 18g Abs. 5, § 18n Abs. 3 und § 21b mit 12. Februar 2015,
+- 3. § 19 Abs. 4 und der Entfall des § 19 Abs. 6 mit dem der Kundmachung folgenden Tag.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12114030","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
