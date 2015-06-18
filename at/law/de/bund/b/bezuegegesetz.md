@@ -450,9 +450,9 @@ Mitglied des Nationalrates, des Bundesrates oder eines Landtages war und bei den
 (3) Der Versorgungsbezug eines Hinterbliebenen gebührt von dem dem Ableben des Mitgliedes des Nationalrates oder des Bundesrates folgenden Monatsersten an. Wird der Antrag nicht binnen drei Monaten nach diesem Tag gestellt, gebührt der Versorgungsbezug von dem der Einbringung des Antrages folgenden Monatsersten an.
 
 ## Art. 4 § 29
-<!-- {"label":"Art. 4 § 29","id":"NOR40058634","since":"2004-07-01","amended_by":"BGBl. I Nr. 134/2004"} -->
+<!-- {"label":"Art. 4 § 29","id":"NOR40172066","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
-§ 29. Bei der Bemessung des Witwen- und Witwerversorgungsbezuges nach § 28 sind die §§ 15 bis 15c des Pensionsgesetzes 1965 mit der Maßgabe anzuwenden, dass das verstorbene Mitglied des Nationalrates oder des Bundesrates an die Stelle des verstorbenen Beamten oder der verstorbenen Beamtin tritt.
+§ 29. Bei der Bemessung des Witwen- und Witwerversorgungsbezuges nach § 28 sind die §§ 15 bis 15e des Pensionsgesetzes 1965 mit der Maßgabe anzuwenden, dass das verstorbene Mitglied des Nationalrates oder des Bundesrates an die Stelle des verstorbenen Beamten oder der verstorbenen Beamtin tritt.
 
 ## Art. 4 § 29c
 <!-- {"label":"Art. 4 § 29c","id":"NOR40011006","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
@@ -489,12 +489,12 @@ des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Nation
 (2) Zeiträume der früheren Funktionsausübung als Mitglied des Nationalrates oder des Bundesrates, für die Beiträge einem Land überwiesen worden sind, sind nach Beendigung einer neuerlichen Funktionsausübung als Mitglied des Nationalrates oder des Bundesrates nur dann bei der Ermittlung des Ruhe-(Versorgungs-)bezuges zu berücksichtigen, wenn die überwiesenen Beiträge dem Bund vom Land rückerstattet werden.
 
 ## Art. 5 § 34
-<!-- {"label":"Art. 5 § 34","id":"NOR40089068","since":"2004-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"Art. 5 § 34","id":"NOR40172067","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Artikel V**
 § 34. (1) Dem Bundespräsidenten gebührt nach Beendigung seiner Amtstätigkeit, solange er weder eine öffentliche Amtstätigkeit ausübt noch einer Erwerbstätigkeit nachgeht, ein Ruhebezug im Ausmaß von 80 v. H. seines Bezuges.
 (2) Die Hinterbliebenen des Bundespräsidenten haben nach Maßgabe der Bestimmungen des § 28 Abs. 2 und 3 und des § 29c Anspruch auf Versorgungsbezüge.
-(3) Bei der Bemessung des Witwen- und Witwerversorgungsbezuges nach Abs. 2 sind die §§ 15 bis 15c des Pensionsgesetzes 1965 mit der Maßgabe anzuwenden, dass der verstorbene Bundespräsident oder die verstorbene Bundespräsidentin an die Stelle des verstorbenen Beamten oder der verstorbenen Beamtin tritt.
+(3) Bei der Bemessung des Witwen- und Witwerversorgungsbezuges nach Abs. 2 sind die §§ 15 bis 15e des Pensionsgesetzes 1965 mit der Maßgabe anzuwenden, dass der verstorbene Bundespräsident oder die verstorbene Bundespräsidentin an die Stelle des verstorbenen Beamten oder der verstorbenen Beamtin tritt.
 (4) Die Bestimmungen der §§ 11, 13, 16 Abs. 1, 21, 23, 27, 28, 33 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 sind sinngemäß anzuwenden.
 (5) Auf die nach Abs. 1 bis 4 zustehenden Ansprüche sind § 38 und § 43 Abs. 2 sinngemäß anzuwenden.
 
@@ -584,9 +584,9 @@ so ist der Ruhebezug nur in dem Ausmaß auszuzahlen, um das die Summe der in lit
 (2) Die Bestimmungen des § 28 Abs. 2 und 3 und des § 29c gelten entsprechend.
 
 ## Art. 6 § 43
-<!-- {"label":"Art. 6 § 43","id":"NOR40058638","since":"2004-07-01","amended_by":"BGBl. I Nr. 134/2004"} -->
+<!-- {"label":"Art. 6 § 43","id":"NOR40172068","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
-§ 43. (1) Bei der Bemessung des Witwen- und Witwerversorgungsbezuges nach § 42 sind die §§ 15 bis 15c des Pensionsgesetzes 1965 mit der Maßgabe anzuwenden, dass das verstorbene oberste Organ an die Stelle des verstorbenen Beamten oder der verstorbenen Beamtin tritt.
+§ 43. (1) Bei der Bemessung des Witwen- und Witwerversorgungsbezuges nach § 42 sind die §§ 15 bis 15e des Pensionsgesetzes 1965 mit der Maßgabe anzuwenden, dass das verstorbene oberste Organ an die Stelle des verstorbenen Beamten oder der verstorbenen Beamtin tritt.
 (2) Auf die Versorgungsbezüge des überlebenden Ehegatten und der Waisen ist § 38 mit der Maßgabe anzuwenden, daß bei der im § 38 vorgesehenen Vergleichsberechnung jener Hundertsatz des Bezuges nach § 35 Abs. 2 zugrunde zu legen ist, der dem Hundertsatz des nach Abs. 1 bemessenen Versorgungsbezuges entspricht.
 
 ## Art. 6 § 44
@@ -648,9 +648,9 @@ der Bemessungsgrundlage.
 (3) Der Versorgungsbezug eines Hinterbliebenen gebührt ab dem dem Ableben des Mitgliedes des Europäischen Parlaments folgenden Monatsersten. Wird der Antrag nicht binnen drei Monaten nach diesem Tag gestellt, gebührt der Versorgungsbezug ab dem der Einbringung des Antrages folgenden Monatsersten.
 
 ## Art. 6 § 44f
-<!-- {"label":"Art. 6 § 44f","id":"NOR40058641","since":"2004-07-01","amended_by":"BGBl. I Nr. 134/2004"} -->
+<!-- {"label":"Art. 6 § 44f","id":"NOR40172069","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
-§ 44f. Bei der Bemessung des Witwen- und Witwerversorgungsbezuges nach § 44e sind die §§ 15 bis 15c des Pensionsgesetzes 1965 mit der Maßgabe anzuwenden, dass das verstorbene Mitglied des Europäischen Parlaments an die Stelle des verstorbenen Beamten oder der verstorbenen Beamtin tritt.
+§ 44f. Bei der Bemessung des Witwen- und Witwerversorgungsbezuges nach § 44e sind die §§ 15 bis 15e des Pensionsgesetzes 1965 mit der Maßgabe anzuwenden, dass das verstorbene Mitglied des Europäischen Parlaments an die Stelle des verstorbenen Beamten oder der verstorbenen Beamtin tritt.
 
 ## Art. 6 § 44i
 <!-- {"label":"Art. 6 § 44i","id":"NOR40011025","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
@@ -694,7 +694,7 @@ des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Europ�
   - d) beträgt für die Teile der wiederkehrenden Leistung, die das Dreifache der jeweils geltenden monatlichen Höchstbeitragsgrundlage nach § 45 ASVG übersteigen, sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 25%.
 
 ## Art. 7 § 45
-<!-- {"label":"Art. 7 § 45","id":"NOR40163045","since":"2014-07-10","amended_by":"BGBl. I Nr. 46/2014"} -->
+<!-- {"label":"Art. 7 § 45","id":"NOR40172070","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **ABSCHNITT III**
 **Artikel VII**
@@ -751,6 +751,7 @@ des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Europ�
 (25) Die §§ 28 Abs. 2 und 44e Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
 (26) § 44n Z 2 lit. a und b in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Juli 2012 in Kraft.
 (27) § 44n in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 tritt mit 1. Jänner 2015 in Kraft.
+(28) § 29, § 34 Abs. 3, § 43 Abs. 1 und § 44f in der Fassung des Bundesgesetzes BGBl I Nr. 65/2015 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 7 § 45a
 <!-- {"label":"Art. 7 § 45a","id":"NOR12015427","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
