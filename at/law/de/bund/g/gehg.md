@@ -64,7 +64,7 @@ gemäß BGBl. II Nr. 412/2024 für 2025 und BGBl. II Nr. 2/2026 bis 30.6.2026: 3
 gemäß BGBl. II Nr. 2/2026 ab 1.7.2026: 3 522,35 Euro)
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40133910","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 4","id":"NOR40172389","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Kinderzuschuss**
 § 4. (1) Ein Kinderzuschuss von 15,6 € monatlich gebührt, soweit im Abs. 3 nicht anderes bestimmt ist, für jedes Kind für das Familienbeihilfe nach dem Familienlastenausgleichsgesetz, BGBl. Nr. 376/1967, bezogen wird oder für das nur deshalb keine Familienbeihilfe bezogen wird, weil für dieses Kind eine gleichartige ausländische Beihilfe bezogen wird. Als Kinder gelten:
@@ -73,18 +73,18 @@ gemäß BGBl. II Nr. 2/2026 ab 1.7.2026: 3 522,35 Euro)
 - 3. Wahlkinder,
 - 4. uneheliche Kinder,
 - 5. sonstige Kinder, wenn sie dem Haushalt der Beamtin oder des Beamten angehören und diese oder dieser überwiegend für die Kosten des Unterhaltes aufkommt.
-(2) Für ein Kind, das seit dem Zeitpunkt, in dem der Anspruch auf den Kinderzuschuss nach Abs. 1 wegfällt, infolge Krankheit oder Gebrechens erwerbsunfähig ist, gebührt der Kinderzuschuss, wenn weder das Kind noch dessen Ehegattin oder Ehegatte oder eingetragene Partnerin oder eingetragener Partner über eigene Einkünfte gemäß § 2 Abs. 3 des Einkommensteuergesetzes 1988, BGBl. Nr. 400, verfügt, die den Betrag nach § 5 Abs. 2 erster Satz des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, monatlich übersteigen.
+(2) Für ein Kind, das seit dem Zeitpunkt, in dem der Anspruch auf den Kinderzuschuss nach Abs. 1 wegfällt, infolge Krankheit oder Behinderung erwerbsunfähig ist, gebührt der Kinderzuschuss, wenn weder das Kind noch dessen Ehegattin oder Ehegatte oder eingetragene Partnerin oder eingetragener Partner über eigene Einkünfte gemäß § 2 Abs. 3 des Einkommensteuergesetzes 1988, BGBl. Nr. 400, verfügt, die den Betrag nach § 5 Abs. 2 erster Satz des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, monatlich übersteigen.
 (3) Für ein und dasselbe Kind gebührt der Kinderzuschuss nur einmal. Hätten mehrere Personen für ein und dasselbe Kind Anspruch auf diesen Zuschuss oder eine ähnliche Leistung aus einem Dienstverhältnis zu einer inländischen Gebietskörperschaft, gebührt der Kinderzuschuss nur der Person, deren Haushalt das Kind angehört. Hiebei geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht der Anspruch der älteren Person vor.
-(4) Dem Haushalt der Beamtin oder des Beamten gehört ein Kind an, wenn es bei einheitlicher Wirtschaftsführung unter der Leitung der Beamtin oder des Beamten die Wohnung teilt oder aus Gründen der Erziehung, der Ausbildung, einer Krankheit oder eines Gebrechens woanders untergebracht ist. Durch die Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes wird die Haushaltszugehörigkeit nicht berührt.
+(4) Dem Haushalt der Beamtin oder des Beamten gehört ein Kind an, wenn es bei einheitlicher Wirtschaftsführung unter der Leitung der Beamtin oder des Beamten die Wohnung teilt oder aus Gründen der Erziehung, der Ausbildung, einer Krankheit oder einer Behinderung woanders untergebracht ist. Durch die Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes wird die Haushaltszugehörigkeit nicht berührt.
 (5) Die Beamtin oder der Beamte ist verpflichtet, alle Tatsachen, die für den Anfall, die Änderung oder die Einstellung des Kinderzuschusses von Bedeutung sind, binnen einem Monat nach dem Eintritt der Tatsache, wenn sie oder er aber nachweist, dass erst später von dieser Tatsache Kenntnis erlangt wurde, binnen einem Monat nach Kenntnis, der Dienstbehörde zu melden.
 (6) Bei rechtzeitiger Meldung nach Abs. 5 gebührt der Kinderzuschuss ab dem Monat, in dem die Voraussetzungen für den Anspruch entstehen. Bei verspäteter Meldung gebührt der Anspruch erst mit dem der Meldung nächstfolgenden Monatsersten oder, wenn die Meldung an einem Monatsersten erstattet wurde, mit diesem Tag.
 (7) Auf die Dauer des gänzlichen Entfalls des Monatsbezuges entfällt auch der Kinderzuschuss.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40159140","since":"2013-08-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 5","id":"NOR40172390","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Eingetragene Partnerschaften**
-§ 5. Folgende Bestimmungen dieses Bundesgesetzes sind auf eingetragene Partnerinnen und Partner von Beamtinnen oder Beamten nach dem Bundesgesetz über die eingetragene Partnerschaft (Eingetragene Partnerschaft-Gesetz – EPG), BGBl. I Nr. 135/2009, sinngemäß anzuwenden: § 10 Abs. 4 Z 1 lit. c, § 21a Z 7, § 21d Z 3, § 21g Abs. 11 § 26 Abs. 3 und § 112e Abs. 3.
+§ 5. Folgende Bestimmungen dieses Bundesgesetzes sind auf eingetragene Partnerinnen und Partner von Beamtinnen oder Beamten nach dem Bundesgesetz über die eingetragene Partnerschaft (Eingetragene Partnerschaft-Gesetz – EPG), BGBl. I Nr. 135/2009, sinngemäß anzuwenden: § 10 Abs. 4 Z 1 lit. c, § 21a Z 7, § 21d Z 3, § 21g Abs. 11, § 26 Abs. 3 und § 112e Abs. 3.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40145383","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
@@ -1745,7 +1745,7 @@ nicht überschreiten.
 Die §§ 8 und 10 sind sinngemäß anzuwenden.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40172402","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 57","id":"NOR40172439","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Dienstzulagen**
 § 57. (1) Den Leitern von Unterrichtsanstalten (mit Ausnahme der Pädagogischen Institute) gebührt eine Dienstzulage, die durch die Verwendungsgruppe, die Dienstzulagengruppe und die Dienstzulagenstufe bestimmt wird. Die Dienstzulagengruppe richtet sich nach Bedeutung und Umfang der Anstalt. Die Einreihung der Anstalten in die Dienstzulagengruppen ist vom zuständigen Bundesminister durch Verordnung festzusetzen.
@@ -2865,7 +2865,7 @@ in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verminderung wird für den
 § 83c. Dem Beamten des Exekutivdienstes, der die Voraussetzungen des § 4 Abs. 1 Z 1 und 2 des Wachebediensteten-Hilfeleistungsgesetzes, BGBl. Nr. 177/1992, erfüllt, kann, wenn eine gerichtliche Entscheidung über den geltend gemachten Schmerzensgeldbetrag nicht zulässig ist oder nicht erfolgen kann, eine einmalige Geldaushilfe bis zur Höhe des vierfachen Referenzbetrages gemäß § 3 Abs. 4 gewährt werden. Abweichend von § 1 gilt dies auch für im Exekutivdienst verwendete Vertragsbedienstete.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40172410","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 85","id":"NOR40172440","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **ABSCHNITT VIII**
 **MILITÄRISCHER DIENST**
@@ -2935,7 +2935,7 @@ in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verminderung wird für den
 (5) Wird eine Berufsmilitärperson der Funktionsgruppe 7, 8 oder 9 der Verwendungsgruppe M BO 1 auf eine andere Planstelle ernannt oder übergeleitet, so kommt für sie eine allfällige Ergänzungszulage nach § 12b nicht in Betracht.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40172411","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 89","id":"NOR40172441","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **UNTERABSCHNITT B**
 **Militärpersonen auf Zeit**
@@ -3473,7 +3473,7 @@ keine Vergütung.
 (3) Die §§ 8 und 10 sind sinngemäß anzuwenden.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40172422","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 105","id":"NOR40172443","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Dienstzulage**
 § 105. (1) Der Beamtin oder dem Beamten des Post- und Fernmeldewesens gebührt eine ruhegenußfähige Dienstzulage, wenn sie oder er dauernd mit einer Verwendung betraut ist, die nach der Anlage 1 zum BDG 1979 oder durch Verordnung nach § 229 Abs. 3 BDG 1979 einer der nachstehend angeführten Dienstzulagengruppen zugeordnet ist. Die Dienstzulage beträgt:
@@ -4470,7 +4470,7 @@ so sind die Bemessungsvorschriften des ersten und zweiten Satzes ab dem Tag der 
 eine ruhegenußfähige Omnibuslenkerzulage von 75,2 €.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40161033","since":"2014-03-01","amended_by":"BGBl. I Nr. 8/2014"} -->
+<!-- {"label":"§ 131","id":"NOR40172430","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Beamte in Unteroffiziersfunktion**
 § 131. (1) Beamten, die nach § 61 Abs. 15 WG 2001 zur Ausübung einer Unteroffiziersfunktion herangezogen werden, gebührt für die Dauer dieser Verwendung eine für die Bemessung des Ruhegenusses anrechenbare Heeresdienstzulage in der Höhe von 228,6 €.
@@ -4486,7 +4486,7 @@ eine ruhegenußfähige Omnibuslenkerzulage von 75,2 €.
   - b) der erfolgreich abgeschlossenen Sanitätsgrundausbildung oder einer weiteren erfolgreich abgeschlossenen Sanitätsausbildung im Bundesheer
 und einschlägiger Verwendung Beamten des Sanitätshilfsdienstes
 entsprechen.
-(4) § 13 ist auf die im Abs. 1 angeführten Beamten mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§ 81 bis 85 des Heeresdisziplinargesetzes 2002 an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
+(4) § 13 ist auf die im Abs. 1 angeführten Beamten mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§ 79 bis 82 HDG 2014 an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR12109284","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
@@ -5156,7 +5156,7 @@ angehört, so ist auf sie § 146 (allenfalls in Verbindung mit § 147) auch dann
 (2) § 137 Abs. 3 und 4 ist anzuwenden.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR40103715","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 149","id":"NOR40172433","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **UNTERABSCHNITT G**
 **Berufsoffiziere**
@@ -5164,7 +5164,7 @@ angehört, so ist auf sie § 146 (allenfalls in Verbindung mit § 147) auch dann
 § 149. (1) Für das Gehalt und die Dienstalterszulage der Berufsoffiziere gilt Unterabschnitt E mit der Maßgabe, daß die Verwendungsgruppe H 1 der Verwendungsgruppe A und die Verwendungsgruppe H 2 der Verwendungsgruppe B entspricht und daß für Berufsoffiziere der Verwendungsgruppe H 2 die Dienstklassen III bis VIII in Betracht kommen.
 (2) § 121 und § 122 sind auf die Berufsoffiziere mit der Maßgabe anzuwenden, daß an die Stelle der Verwendungsgruppen A 1 und A 2 die Verwendungsgruppen H 1 und H 2 treten.
 (3) Bei der Anwendung der Überstellungsbestimmungen gilt die für Berufsoffiziere der Verwendungsgruppe H 1 anstelle einer Hochschulbildung vorgeschriebene besondere Ausbildung als abgeschlossenes Hochschulstudium.
-(4) § 13 ist auf Berufsoffiziere mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§ 81 bis 85 des Heeresdisziplinargesetzes 2002 an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
+(4) § 13 ist auf Berufsoffiziere mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§ 79 bis 82 HDG 2014 an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
 
 ## § 150
 <!-- {"label":"§ 150","id":"NOR40161038","since":"2014-03-01","amended_by":"BGBl. I Nr. 8/2014"} -->
@@ -5716,7 +5716,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40172438","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 175","id":"NOR40172444","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Inkrafttreten**
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
