@@ -13,16 +13,16 @@ language_status: "official"
 # Dienstrechtsverfahrensgesetz 1984
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12105313","since":"1991-07-11","amended_by":"BGBl. Nr. 362/1991"} -->
+<!-- {"label":"§ 1","id":"NOR40172158","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Anwendungsbereich**
 § 1. (1) Auf das Verfahren in Angelegenheiten des öffentlich-rechtlichen Dienst-, Ruhe- oder Versorgungsverhältnisses (im folgenden „Dienstverhältnis“ genannt) zum Bund, den Ländern, Gemeinden und Gemeindeverbänden ist das Allgemeine Verwaltungsverfahrensgesetz 1991 – AVG, BGBl. Nr. 51, mit den nachstehenden Abweichungen anzuwenden.
 (2) Dieses Bundesgesetz ist auch auf die öffentlich-rechtlichen Bediensteten von Stiftungen, Fonds und Anstalten anzuwenden, die von Organen des Bundes oder Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen des Bundes bestellt sind.
-(3) Auf das Verfahren in Disziplinar(Dienststraf)angelegenheiten ist dieses Bundesgesetz nicht anzuwenden, wenn die Gesetze und Verordnungen dafür ein besonderes Verfahren vorschreiben. (BGBl. Nr. 329/1977, § 133)
+(3) Auf das Verfahren in Disziplinar(Dienststraf)angelegenheiten ist dieses Bundesgesetz nicht anzuwenden, wenn die Gesetze und Verordnungen dafür ein besonderes Verfahren vorschreiben.
 (4) Das Recht des Vorgesetzten, dienstliche Anweisungen (Dienstaufträge) zu erteilen, wird durch dieses Bundesgesetz nicht berührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40146759","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 2","id":"NOR40172055","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Zu den §§ 2 bis 6 AVG**
 § 2. (1) Die Zuständigkeit in Dienstrechtsangelegenheiten richtet sich nach den einschlägigen Gesetzen und Verordnungen. Soweit in diesen Rechtsvorschriften keine Bestimmungen über die Zuständigkeit enthalten sind, gelten die folgenden Absätze.
@@ -35,14 +35,13 @@ language_status: "official"
 - 4. Vorschreibung von Pensionsbeiträgen und Pensionsversicherungsbeiträgen oder
 - 5. Feststellung von Schwerarbeitsmonaten.
 (3b) In Dienstrechtsangelegenheiten einer Beamtin oder eines Beamten, die oder der eine nachgeordnete Dienstbehörde leitet, sowie einer Beamtin oder eines Beamten einer nachgeordneten Dienststelle, die oder der der Zentralstelle ohne Unterbrechung mehr als zwei Monate zur Dienstleistung zugeteilt ist, ist die oberste Dienstbehörde zuständig.
-(4) Die Durchführung von Dienstrechtsangelegenheiten, die ihrer Natur nach einer sofortigen Erledigung bedürfen oder von untergeordneter Bedeutung sind, obliegt dem Leiter der Dienststelle; welche Angelegenheiten dies sind, wird durch Verordnung festgestellt. Das Recht des Leiters der Dienststelle zur Durchführung der Dienstrechtsangelegenheiten erstreckt sich in diesem Falle auf alle bei der Dienststelle in Verwendung stehenden Bediensteten, unabhängig davon, ob diese der Dienststelle angehören oder nur zur Dienstleistung zugewiesen sind; diese Bestimmung ist insoweit nicht anzuwenden, als verfassungsrechtliche Vorschriften über die Ausübung der Diensthoheit entgegenstehen.
+(4) Die Durchführung von Dienstrechtsangelegenheiten, die ihrer Natur nach einer sofortigen Erledigung bedürfen oder von untergeordneter Bedeutung sind, obliegt der Leiterin oder dem Leiter der Dienststelle; welche Angelegenheiten dies sind, wird durch Verordnung festgestellt. Das Recht der Leiterin oder des Leiters der Dienststelle zur Durchführung der Dienstrechtsangelegenheiten erstreckt sich in diesem Falle auf alle bei der Dienststelle in Verwendung stehenden Bediensteten, unabhängig davon, ob diese der Dienststelle angehören oder nur zur Dienstleistung zugewiesen sind; diese Bestimmung ist insoweit nicht anzuwenden, als verfassungsrechtliche Vorschriften über die Ausübung der Diensthoheit entgegenstehen. Die Leiterin oder der Leiter der Dienststelle hat im Namen der Dienstbehörde, zu der die Dienststelle nach den Organisationsvorschriften gehört, zu entscheiden.
 (5) Welche Dienstbehörde im einzelnen Fall zuständig ist, richtet sich bei Bediensteten des Dienststandes nach der Dienststelle, der der Bedienstete angehört. Sofern es sich um die Begründung eines Dienstverhältnisses handelt, ist für die Zuständigkeit jene Dienststelle maßgebend, bei der er die Anstellung anstrebt. Ist die Dienststelle nicht gleichzeitig Dienstbehörde, so ist jene Dienstbehörde zuständig, zu der die Dienststelle auf Grund der Organisationsvorschriften gehört.
 (6) Bei Personen, die aus dem Dienstverhältnis oder aus dem Dienststand ausgeschieden sind, und bei versorgungsberechtigten Hinterbliebenen und Angehörigen ist zur Entscheidung in Dienstrechtsangelegenheiten, die aus Tatsachen herrühren, die vor dem Ausscheiden aus dem Dienstverhältnis oder aus dem Dienststand eingetreten sind, die Dienstbehörde berufen, die im Zeitpunkt des Ausscheidens des Bediensteten aus dem Dienstverhältnis oder aus dem Dienststand zuständig gewesen ist. In allen übrigen pensionsrechtlichen Angelegenheiten ist die Dienststelle Dienstbehörde, die über den Pensionsaufwand verfügt.
 (6a) Für Bundesbedienstete, für deren Pensionsaufwand ein Land aufzukommen hat, ist in allen Dienstrechtsangelegenheiten die Dienstbehörde im Sinne des Abs. 6 erster Satz zuständig.
 (7) Wird ein Bediensteter während eines laufenden Dienstrechtsverfahrens in den Personalstand eines anderen Ressorts übernommen, so hat die gemäß Abs. 2 bis 3b zuständige Dienstbehörde jenes Ressorts das Verfahren fortzuführen, in deren Personalstand der Bedienstete übernommen wird.
 (8) Die Abs. 2 bis 3b sind auch in den Fällen der Abs. 6 und 6a anwendbar.
 (9) Läßt sich nach den Vorschriften der Abs. 1 bis 7 eine zuständige Dienstbehörde nicht ermitteln, so ist in Dienstrechtsangelegenheiten des Bundes der Bundeskanzler zuständig.
-(BGBl Nr. 116/1978, Art. I Z 2)
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40146760","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
@@ -57,11 +56,10 @@ language_status: "official"
 § 4. Die Handlungsfähigkeit der Parteien im Dienstrechtsverfahren ist, soweit die Dienstrechtsvorschriften nicht anderes bestimmen, durch ihre Minderjährigkeit nicht beschränkt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12105317","since":"1991-07-11","amended_by":"BGBl. Nr. 362/1991"} -->
+<!-- {"label":"§ 5","id":"NOR40172056","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Zu § 21 AVG**
-§ 5. Im Dienstrechtsverfahren ist das Zustellgesetz, BGBl. Nr. 200/1982, mit der Maßgabe anzuwenden, daß die Hinterlegung von Schriftstücken, die Bediensteten des Dienststandes zuzustellen sind, auch beim Leiter der Dienststelle des Bediensteten oder beim Stellvertreter des Leiters zulässig ist.
-(BGBl. Nr. 201/1982, Art. VII)
+§ 5. Im Dienstrechtsverfahren ist das Zustellgesetz, BGBl. Nr. 200/1982, mit der Maßgabe anzuwenden, daß die Hinterlegung von Dokumenten, die Bediensteten des Dienststandes zuzustellen sind, auch beim Leiter der Dienststelle des Bediensteten oder beim Stellvertreter des Leiters zulässig ist.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12105318","since":"1991-07-11","amended_by":"BGBl. Nr. 362/1991"} -->
@@ -83,14 +81,14 @@ language_status: "official"
 (2) Im Dienstrechtsverfahren hat die Partei nur insoweit Anspruch darauf, daß ihr Gelegenheit gegeben wird, von den Ergebnissen amtlicher Erhebungen und Beweisaufnahmen Kenntnis und zu ihnen Stellung zu nehmen, als diese Ergebnisse von dem bisherigen für den Bescheid maßgebenden Vorbringen der Partei abweichen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40160137","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 9","id":"NOR40172057","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Zu § 57 AVG**
 § 9. (1) Soweit es sich nicht um die Begründung, Änderung oder Beendigung des Dienstverhältnisses, um die Änderung der dienst- und besoldungsrechtlichen Stellung oder um die Entscheidung über das Bestehen des Dienstverhältnisses handelt, ist die Dienstbehörde berechtigt, einen Bescheid auch ohne vorausgegangenes Ermittlungsverfahren zu erlassen (Dienstrechtsmandat). Ein solcher Bescheid ist ausdrücklich als Dienstrechtsmandat zu bezeichnen und hat außer dem Spruch jedenfalls eine Rechtsmittelbelehrung zu enthalten.
 (2) Ein Dienstrechtsmandat kann auch mündlich oder im Wege der Akteneinsicht erlassen werden. Wird das Mandat im Wege der Akteneinsicht erlassen, dann ist die Kenntnisnahme des Mandates von der Partei am Einsichtsakt zu beurkunden. Im übrigen bleibt § 62 Abs. 2 und 3 AVG unberührt.
 (3) Gegen ein Dienstrechtsmandat kann bei der Dienstbehörde, die es erlassen hat, binnen zwei Wochen Vorstellung erhoben werden. Die Vorstellung hat keine aufschiebende Wirkung. Die Dienstbehörde, die das Dienstrechtsmandat erlassen hat, hat der Vorstellung die aufschiebende Wirkung zuzuerkennen, wenn dem nicht zwingende öffentliche Interessen entgegenstehen und nach Abwägung der berührten öffentlichen Interessen mit dem Vollzug des angefochtenen Dienstrechtsmandates für die Partei ein unverhältnismäßiger Nachteil verbunden wäre.
 (4) Die Dienstbehörde hat binnen zwei Wochen nach Einlangen der Vorstellung das Ermittlungsverfahren einzuleiten, widrigenfalls das angefochtene Dienstrechtsmandat von Gesetzes wegen außer Kraft tritt. Über die Vorstellung entscheidet die Dienstbehörde, die das Dienstrechtsmandat erlassen hat. Wenn sich dies zugunsten der Partei auswirkt, ist in einer stattgebenden Entscheidung auszusprechen, daß der Bescheid auf den Zeitpunkt der Erlassung des Dienstrechtsmandates zurückwirkt.
-(5) Die Leiterin oder der Leiter einer Dienststelle, die nicht zugleich Dienstbehörde ist, hat ihren oder seinen Bescheid im Sinne von § 2 Abs. 4 dieses Bundesgesetzes als Dienstrechtsmandat zu erlassen. (BGBl. Nr. 116/1978, Art. I Z 3)
+(5) Die Leiterin oder der Leiter einer Dienststelle, die nicht zugleich Dienstbehörde ist, hat ihren oder seinen Bescheid im Sinne von § 2 Abs. 4 als Dienstrechtsmandat im Namen der Dienstbehörde zu erlassen, zu der die Dienststelle nach den Organisationsvorschriften gehört. Über die gegen ein solches Dienstrechtsmandat erhobene Vorstellung entscheidet unter sinngemäßer Anwendung der Abs. 3 und 4 erster und letzter Satz die Dienstbehörde, in deren Namen die Leiterin oder der Leiter der Dienststelle entschieden hat. Die Vorstellung ist bei der Dienstbehörde einzubringen, in deren Namen die Leiterin oder der Leiter der Dienststelle entschieden hat.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40146764","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
@@ -106,7 +104,7 @@ language_status: "official"
 (2) Soweit es die Gesetze und Verordnungen vorsehen, können Ernennungen mit Ausnahme der Anstellungen auch durch Verlautbarung in den dafür bestimmten Verkündungsblättern mit der Wirkung bekanntgegeben werden, daß die Zustellung des Bescheides nach Ablauf des Tages der Bekanntmachung als vollzogen gilt. Als Tag der Bekanntmachung gilt der Tag, an dem das Verkündungsblatt herausgegeben ist und versendet wird.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40072842","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 13","id":"NOR40172159","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Zu § 68 AVG**
 § 13. (1) In Dienstrechtsangelegenheiten ist eine Aufhebung oder Abänderung von rechtskräftigen Bescheiden von Amts wegen auch dann zulässig, wenn die Partei wußte oder wissen mußte, daß der Bescheid gegen zwingende gesetzliche Vorschriften verstößt.
@@ -115,8 +113,8 @@ language_status: "official"
 - 2. im Zeitpunkt des Ausscheidens aus dem Dienststand oder Dienstverhältnis
 angehört hat. Hat eine nachgeordnete Dienstbehörde einen Bescheid erlassen und gehört der betreffende Bedienstete weiterhin dem Personalstand dieser nachgeordneten Dienstbehörde an, kann auch sie diesen Bescheid gemäß § 68 Abs. 2 AVG – ausgenommen in den Fällen des Abs. 1 – abändern oder aufheben.
 (3) Zur Erlassung von Bescheiden gemäß Abs. 2 ist, soweit es sich um Angelegenheiten im Sinne des § 2 Abs. 6 zweiter Satz handelt, die Dienststelle zuständig, die über den Pensionsaufwand verfügt.
-(4) Die Nichtigerklärung im Sinne des § 68 Abs. 4 Z 1 AVG ist jedenfalls innerhalb eines Jahres von dem Zeitpunkt an zulässig, in dem der zuständigen Dienstbehörde der von der unzuständigen Behörde erlassene Bescheid bekanntgeworden ist, längstens jedoch innerhalb von zehn Jahren seit der Erlassung des Bescheides. (BGBl. Nr. 116/1978, Art. I Z 5)
-(5) Die Nichtigerklärung nach § 68 Abs. 4 AVG reicht auf den Zeitpunkt zurück, in dem der nichtigerklärte Bescheid erlassen worden ist. (BGBl. Nr. 116/1978, Art. I Z 5)
+(4) Die Nichtigerklärung im Sinne des § 68 Abs. 4 Z 1 AVG ist jedenfalls innerhalb eines Jahres von dem Zeitpunkt an zulässig, in dem der zuständigen Dienstbehörde der von der unzuständigen Behörde erlassene Bescheid bekanntgeworden ist, längstens jedoch innerhalb von zehn Jahren seit der Erlassung des Bescheides.
+(5) Die Nichtigerklärung nach § 68 Abs. 4 AVG reicht auf den Zeitpunkt zurück, in dem der nichtigerklärte Bescheid erlassen worden ist.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12105327","since":"1991-07-11","amended_by":"BGBl. Nr. 362/1991"} -->
@@ -146,15 +144,15 @@ angehört hat. Hat eine nachgeordnete Dienstbehörde einen Bescheid erlassen und
 § 17. Soweit in den §§ 1 bis 16 auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40160138","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 18","id":"NOR40172059","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Übergangsbestimmungen**
-§ 18. (1) § 2 Z 1 und 9 der Dienstrechtsverfahrensverordnung 1981, BGBl. Nr. 162, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 96/2007, gilt für den Wirkungsbereich der jeweiligen Bundesministerin oder des jeweiligen Bundesministers so lange als Bundesgesetz weiter, bis eine gemäß § 2 Abs. 2 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2010 oder gemäß § 2 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2012 erlassene Verordnung der jeweiligen Bundesministerin oder des jeweiligen Bundesministers im Einvernehmen mit der Bundeskanzlerin oder dem Bundeskanzler in Kraft tritt.
+§ 18. (1) § 2 Z 1 und 9 der Dienstrechtsverfahrensverordnung 1981, BGBl. Nr. 162, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 96/2007, gilt für den Wirkungsbereich der jeweiligen Bundesministerin oder des jeweiligen Bundesministers so lange als Bundesgesetz weiter, bis eine gemäß § 2 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2012 erlassene Verordnung der jeweiligen Bundesministerin oder des jeweiligen Bundesministers im Einvernehmen mit der Bundeskanzlerin oder dem Bundeskanzler in Kraft tritt.
 (2) Verordnungen, die gemäß § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 erlassen wurden, gelten weiter. Änderungen dieser Verordnungen bedürfen jedoch ab Inkrafttreten des Bundesgesetzes BGBl. I Nr. 6/2010 des Einvernehmens mit der Bundeskanzlerin oder dem Bundeskanzler.
 (3) Verordnungen, die gemäß § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2010 erlassen wurden, gelten weiter.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40160139","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 19","id":"NOR40172060","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Inkrafttreten**
 § 19. (1) § 15a samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 tritt mit 1. Jänner 1994 in Kraft.
@@ -166,9 +164,10 @@ angehört hat. Hat eine nachgeordnete Dienstbehörde einen Bescheid erlassen und
 (7) § 2 Abs. 2 und § 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2010 treten mit 1. Jänner 2013 in Kraft.
 (8) § 2 Abs. 2 bis 3b und 7 bis 9, § 3, § 9 Abs. 3, die Überschrift zu § 10 sowie der Entfall des § 2 Abs. 6 letzter Satz, des § 8a samt Überschrift, des § 9 Abs. 5 und des § 12 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2012 treten mit 1. Jänner 2014 in Kraft.
 (9) § 9 Abs. 5 sowie § 18 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 210/2013 treten mit 1. Jänner 2014 in Kraft.
+(10) § 1 Abs. 3, § 2, § 5, § 9 Abs. 5, § 13 Abs. 4 und 5, § 18 Abs. 1 und § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12108288","since":"1994-01-06","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 20","id":"NOR40172061","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Vollziehung**
-§ 20. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut. Die Erlassung von Verordnungen im Sinne von § 2 Abs. 2 und 4 obliegt hinsichtlich jener Bediensteten, deren Dienstrecht in die Gesetzgebungskompetenz der Länder fällt, den Landesregierungen. (BGBl. Nr. 116/1978, Art. I Z 6)
+§ 20. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut. Die Erlassung von Verordnungen im Sinne von § 2 Abs. 3 und 4 obliegt hinsichtlich jener Bediensteten, deren Dienstrecht in die Gesetzgebungskompetenz der Länder fällt, den Landesregierungen.
