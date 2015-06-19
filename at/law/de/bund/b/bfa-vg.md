@@ -169,12 +169,12 @@ den österreichischen Vertretungsbehörden.
 (5) Für die Berechnung von Beginn, Lauf und Ende von Fristen (§ 33 AVG) gelten die Wochenend- und Feiertagsregelungen des Empfangsstaates.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40148942","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 16","id":"NOR40171235","since":"2015-06-19","amended_by":"BGBl. I Nr. 70/2015"} -->
 
 **5. Hauptstück**
 **Beschwerdeverfahren**
 **Beschwerdefrist und Wirkung von Beschwerden**
-§ 16. (1) Die Frist zur Erhebung einer Beschwerde gegen einen Bescheid des Bundesamtes beträgt, sofern nichts anderes bestimmt ist, zwei Wochen. § 7 Abs. 4 erster Satz Bundesgesetz über das Verfahren der Verwaltungsgerichte (Verwaltungsgerichtsverfahrensgesetz – VwGVG), BGBl. I Nr. 33/2013 ist, sofern es sich bei dem Fremden im Zeitpunkt der Bescheiderlassung nicht um einen unbegleiteten Minderjährigen handelt, nicht anwendbar.
+§ 16. (1) Die Frist zur Erhebung einer Beschwerde gegen einen Bescheid des Bundesamtes beträgt in den Fällen des § 3 Abs. 2 Z 1, 2, 4 und 7 zwei Wochen, sofern nichts anderes bestimmt ist. § 7 Abs. 4 erster Satz Bundesgesetz über das Verfahren der Verwaltungsgerichte (Verwaltungsgerichtsverfahrensgesetz – VwGVG), BGBl. I Nr. 33/2013 ist, sofern es sich bei dem Fremden im Zeitpunkt der Bescheiderlassung nicht um einen unbegleiteten Minderjährigen handelt, diesfalls nicht anwendbar.
 (2) Einer Beschwerde gegen eine Entscheidung, mit der
 - 1. ein Antrag auf internationalen Schutz zurückgewiesen wird und diese mit einer aufenthaltsbeendenden Maßnahme verbunden ist oder
 - 2. ein Antrag auf internationalen Schutz zurückgewiesen wird und eine durchsetzbare Rückkehrentscheidung bereits besteht
@@ -271,10 +271,15 @@ Dabei ist vor allem auf das Bestehen oder Fehlen von staatlicher Verfolgung, Sch
 (3) Über die Rechtmäßigkeit der Aufhebung des Abschiebeschutzes im Rahmen der Überprüfung gemäß Abs. 1 hat das Bundesverwaltungsgericht binnen acht Wochen zu entscheiden.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40169998","since":"2015-04-15","amended_by":"BGBl. I Nr. 41/2015"} -->
+<!-- {"label":"§ 22a","id":"NOR40171261","since":"2015-06-19","amended_by":"BGBl. I Nr. 70/2015"} -->
 
 **Rechtsschutz bei Festnahme, Anhaltung und Schubhaft**
-§ 22a. (1) und (2) (Anm.: aufgehoben durch VfGH, BGBl. I Nr. 41/2015)
+§ 22a. (1) Der Fremde hat das Recht, das Bundesverwaltungsgericht mit der Behauptung der Rechtswidrigkeit des Schubhaftbescheides, der Festnahme oder der Anhaltung anzurufen, wenn
+1. er nach diesem Bundesgesetz festgenommen worden ist,
+2. er unter Berufung auf dieses Bundesgesetz angehalten wird oder wurde, oder
+3. gegen ihn Schubhaft gemäß dem 8. Hauptstück des FPG angeordnet wurde.
+(1a) Für Beschwerden gemäß Abs. 1 gelten die für Beschwerden gemäß Art. 130 Abs. 1 Z 2 B-VG anwendbaren Bestimmungen des VwGVG mit der Maßgabe, dass belangte Behörde jene Behörde ist, die den angefochtenen Schubhaftbescheid erlassen hat oder der die Festnahme oder die Anhaltung zuzurechnen ist.
+(2) Die Entscheidung des Bundesverwaltungsgerichtes über die Fortsetzung der Schubhaft hat binnen einer Woche zu ergehen, es sei denn, die Anhaltung des Fremden hätte vorher geendet. Hat das Bundesverwaltungsgericht dem Beschwerdeführer gemäß § 13 Abs. 3 AVG aufgetragen, innerhalb bestimmter Frist einen Mangel der Beschwerde zu beheben, wird der Lauf der Entscheidungsfrist bis zur Behebung des Mangels oder bis zum fruchtlosen Ablauf der Frist gehemmt.
 (3) Sofern die Anhaltung noch andauert, hat das Bundesverwaltungsgericht jedenfalls festzustellen, ob zum Zeitpunkt seiner Entscheidung die für die Fortsetzung der Schubhaft maßgeblichen Voraussetzungen vorliegen.
 (4) Soll ein Fremder länger als vier Monate durchgehend in Schubhaft angehalten werden, so ist die Verhältnismäßigkeit der Anhaltung nach dem Tag, an dem das vierte Monat überschritten wurde, und danach alle vier Wochen vom Bundesverwaltungsgericht zu überprüfen. Das Bundesamt hat die Verwaltungsakten so rechtzeitig vorzulegen, dass dem Bundesverwaltungsgericht eine Woche zur Entscheidung vor den gegenständlichen Terminen bleibt. Mit Vorlage der Verwaltungsakten gilt die Beschwerde als für den in Schubhaft befindlichen Fremden eingebracht. Das Bundesamt hat darzulegen, warum die Aufrechterhaltung der Schubhaft notwendig und verhältnismäßig ist. Das Bundesverwaltungsgericht hat jedenfalls festzustellen, ob zum Zeitpunkt seiner Entscheidung die für die Fortsetzung der Schubhaft maßgeblichen Voraussetzungen vorliegen und ob die Aufrechterhaltung der Schubhaft verhältnismäßig ist. Diese Überprüfung hat zu entfallen, soweit eine Beschwerde gemäß Abs. 1 bereits eingebracht wurde.
 (5) Gegen die Anordnung der Schubhaft ist eine Vorstellung nicht zulässig.
@@ -705,7 +710,7 @@ Bei der Betrauung ist darauf zu achten, dass auszuwählende juristische Personen
 § 55. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40162448","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 56","id":"NOR40171277","since":"2015-06-19","amended_by":"BGBl. I Nr. 70/2015"} -->
 
 **Inkrafttreten**
 § 56. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2014 in Kraft.
@@ -714,6 +719,7 @@ Bei der Betrauung ist darauf zu achten, dass auszuwählende juristische Personen
 (4) Die Anordnungen des Bundesgesetzes BGBl. I Nr. 68/2013 sind so zu verstehen, dass sie sich auf jene Fassung dieses Bundesgesetzes beziehen, die es durch das Fremdenbehördenneustrukturierungsgesetz – FNG, BGBl. I Nr. 87/2012, erhalten würde.
 (5) Die §§ 9 Abs. 5 und 22a Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2013 treten mit 1. Jänner 2014 in Kraft. Die Anordnungen des Bundesgesetzes BGBl. I Nr. 144/2013 sind so zu verstehen, dass sie sich auf jene Fassung dieses Bundesgesetzes beziehen, die es durch das FNG-Anpassungsgesetz, BGBl. I Nr. 68/2013, erhalten würde.
 (6) § 18 Abs. 7 in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(7) §§ 3 Abs. 2 Z 5 bis 7 und Abs. 3, 5, 6, 9 Abs. 3 und Abs. 4, 10 Abs. 3 und Abs. 6, 11 Abs. 1 und Abs. 6, 13 Abs. 2 und Abs. 4, 14, 16 Abs. 2 Z 1 bis 3, Abs. 4 und 6, 17 Abs. 1 bis 3, 18 Abs. 1 Z 2 und Z 5 bis 7, 21 Abs. 2a und 6a, 23 Abs. 3 Z 1 und 3, 28 Abs. 3, 29 Abs. 1 Z 3 und Z 15 bis 17, 30 Abs. 5, 34 Abs. 4 und Abs. 8 Z 1 und 2, 38 Abs. 1, 42 bis 45 samt Überschriften, 47 Abs. 2, 49 Abs. 3, 52 Abs. 1 und 2, 52a samt Überschrift, 53 Abs. 1 und 4, 58 Abs. 4 sowie die Einträge zu §§ 42 bis 45 und 52a im Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2015 treten mit 20. Juli 2015 in Kraft. §§ 34 Abs. 8 Z 3, 38 Abs. 1 Z 3 und 40 Abs. 5 treten mit Ablauf des 19. Juli 2015 außer Kraft.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40141971","since":"2014-01-01"} -->
