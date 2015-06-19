@@ -13,14 +13,14 @@ language_status: "official"
 # Depotgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40130207","since":"2011-07-28","amended_by":"BGBl. I Nr. 53/2011"} -->
+<!-- {"label":"§ 1","id":"NOR40171417","since":"2015-06-19","amended_by":"BGBl. I Nr. 69/2015"} -->
 
 **I. ABSCHNITT**
 **Allgemeine Vorschriften**
 **§ 1. Wertpapiere. Verwahrer. Wertpapiersammelbank**
 (1) Wertpapiere im Sinne dieses Bundesgesetzes sind Aktien, Genußscheine, Wandelschuldverschreibungen, Gewinnschuldverschreibungen, Teilschuldverschreibungen, Pfandbriefe, Kommunalschuldverschreibungen, Bankschuldverschreibungen, Kassenobligationen, Kassenscheine, Investmentzertifikate und sonstige Wertpapiere, wenn diese vertretbar sind, sowie Nebenurkunden (Zins-, Gewinnanteil-, Erträgnis- und Erneuerungsscheine), nicht jedoch Papiergeld.
 (2) Verwahrer im Sinne dieses Bundesgesetzes ist, wer auf Grund des Kreditwesengesetzes oder auf Grund besonderer bundesgesetzlicher Regelungen zur Verwahrung von Wertpapieren berechtigt ist.
-(3) Falls es für den Wertpapierverkehr förderlich ist, hat der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz durch Verordnung eine am jeweiligen Sitz einer zum Handel mit Wertpapieren berechtigten Börse befindliche, nach ihren Erfahrungen und Einrichtungen geeignetes Kreditinstitut mit der Aufgabe einer Wertpapiersammelbank zu betrauen. Sie darf sich als Wertpapiersammelbank bezeichnen. Ihre Aufgabe ist die Sammelverwahrung von Wertpapieren, die von Kreditinstituten hinterlegt werden und über die mit Anweisung verfügt werden kann (Girosammelverwahrung).
+(3) Wertpapiersammelbank im Sinne dieses Bundesgesetzes ist, wer als Zentralverwahrer gemäß Art. 16 der Verordnung (EU) Nr. 909/2014 zur Verbesserung der Wertpapierlieferungen und abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012, ABl. Nr. L 257 vom 28.08.2014 S. 1, zugelassen oder als Drittland-Zentralverwahrer gemäß Art. 25 der Verordnung (EU) Nr. 909/2014 anerkannt ist.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12028055","since":"1988-01-01","amended_by":"BGBl. Nr. 650/1987"} -->
@@ -221,28 +221,37 @@ Die §§ 13 bis 21 sind sinngemäß anzuwenden, wenn ein Auftrag zum Kauf oder z
 (2) § 23 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 63/1999 tritt mit 1. Mai 1999 in Kraft.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40220716","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+<!-- {"label":"§ 28","id":"NOR40171418","since":"2015-06-19","amended_by":"BGBl. I Nr. 69/2015"} -->
 
 **§ 28. Übergangsbestimmungen**
 (1) Ermächtigungen, die einem Kreditinstitut auf Grund des Gesetzes über die Verwahrung und Anschaffung von Wertpapieren vom 4. Februar 1937, deutsches RGBl. I S. 171, erteilt worden sind, gelten mit der Wirkung weiter, die sich aus diesem Bundesgesetz ergibt.
-(2) Ist ein Kreditinstitut am Tage des Inkrafttretens dieses Bundesgesetzes durch Verordnung als Wertpapiersammelbank bezeichnet, so gilt dieses Kreditinstitut als mit der Aufgabe einer Wertpapiersammelbank gemäß § 1 Abs. 3 betraut.
+(2) Ist ein Kreditinstitut am Tage des Inkrafttretens dieses Bundesgesetzes durch Verordnung als Wertpapiersammelbank bezeichnet, so gilt dieses Kreditinstitut als mit der Aufgabe einer Wertpapiersammelbank gemäß § 1 Abs. 3 betraut. Ein derartiges Kreditinstitut oder eine die Funktion der Wertpapiersammelbank oder eine die Funktion der Wertpapiersammelbank fortsetzende Tochtergesellschaft dieses Kreditinstituts gilt nach Inkrafttreten der Verordnung (EU) Nr. 909/2014 weiterhin als Wertpapiersammelbank, solange gemäß Art. 69 Abs. 4 der Verordnung (EU) Nr. 909/2014 weiterhin nationale Vorschriften anzuwenden sind.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12028082","since":"1970-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR40171419","since":"2015-06-19","amended_by":"BGBl. I Nr. 69/2015"} -->
 
 **§ 29. Aufgehobene Vorschriften**
-Mit Inkrafttreten dieses Bundesgesetzes werden aufgehoben:
-- 1. das Gesetz über die Verwahrung und Anschaffung von Wertpapieren vom 4. Februar 1937, deutsches RGBl I S. 171,
+(1) Mit Inkrafttreten dieses Bundesgesetzes werden aufgehoben:
+- 1. das Gesetz über die Verwahrung und Anschaffung von Wertpapieren vom 4. Februar 1937, deutsches RGBl. I S. 171,
 - 2. die Verordnung vom 21. Dezember 1938, deutsches RGBl. I S. 1848, zur Einführung des Gesetzes über die Verwahrung und Anschaffung von Wertpapieren im Lande Österreich,
 - 3. § 33 des Gesetzes über das Kreditwesen vom 25. September 1939, deutsches RGBl. I S. 1955,in der Fassung der Verordnung vom 23. Juli 1940, deutsches RGBl. I. S. 1047, zur Änderung des Gesetzes über das Kreditwesen und der Verordnung vom 18. September 1944, deutsches RGBl. I S. 211, zur Änderung des Gesetzes über das Kreditwesen.
 - 4. die Verordnung zur Vereinfachung des Wertpapierverkehrs vom 22. Dezember 1942, deutsches RGBl. 1943 I S. 1,
 - 5. die Fünfte Bekanntmachung des Reichskommissars für das Kreditwesen vom 1. August 1935, Deutscher Reichsanzeiger Nr. 179.
+(2) Die Finanzmarktaufsichtsbehörde (FMA) hat den Bundesminister für Justiz über den Wegfall des Anwendungsbereichs der Verordnung des Bundesministers für Justiz vom 9. April 1965, BGBl. Nr. 95/1965, durch die Erteilung der Zulassung als Zentralverwahrer gemäß Art. 16 der Verordnung (EU) Nr. 909/2014 zu unterrichten.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12028083","since":"1988-01-01","amended_by":"BGBl. Nr. 650/1987"} -->
 
 **Vollzugsklausel**
 § 30. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 1 Abs. 3 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz betraut, hinsichtlich der übrigen Bestimmungen der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40171420","since":"2015-06-19"} -->
+
+**Artikel 1**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 69/2015, zu den §§ 1, 28 und 29, BGBl. Nr. 424/1969)**
+Dieses Bundesgesetz dient dem Wirksamwerden der Verordnung (EU) Nr. 909/2014 zur Verbesserung der Wertpapierlieferungen und abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012, ABl. Nr. L 257 vom 28.08.2014 S. 1.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160212","since":"1988-01-01"} -->
