@@ -19,15 +19,16 @@ language_status: "official"
 § 1. Dieses Bundesgesetz dient dem Wirksamwerden der Verordnung (EU) Nr. 648/2012 über OTC-Derivate, zentrale Gegenparteien und Transaktionsregister, ABl. Nr. L 201 vom 27.07.2012 S. 1.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40143310","since":"2012-11-15"} -->
+<!-- {"label":"§ 2","id":"NOR40171413","since":"2015-06-19","amended_by":"BGBl. I Nr. 69/2015"} -->
 
 **Zuständige Behörde**
 § 2. (1) Die FMA ist die für Österreich zuständige Behörde gemäß Art. 10 Abs. 5 und Art. 22 Abs. 1 der Verordnung (EU) Nr. 648/2012 und nimmt unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben die den zuständigen Behörden gemäß Art. 10 Abs. 5 und Art. 22 Abs. 1 der Verordnung (EU) Nr. 648/2012 zukommenden Aufgaben und Befugnisse wahr und hat die Einhaltung der Vorschriften dieses Bundesgesetzes und der Verordnung (EU) Nr. 648/2012 zu überwachen.
 (2) Die FMA und die Oesterreichische Nationalbank arbeiten zur wirksamen Erfüllung ihrer jeweiligen Aufgaben nach Maßgabe dieses Bundesgesetzes eng zusammen. § 79 Abs. 1 bis 4a, 4b Z 4 und Abs. 5 Bankwesengesetz (BWG), BGBl. Nr. 532/1993, ist mit der Maßgabe anzuwenden, dass die dort für den Bereich der Bankenaufsicht geregelten Aufgaben der Oesterreichischen Nationalbank für die Zwecke dieses Bundesgesetzes für den Bereich der Aufsicht über zentrale Gegenparteien gelten.
 (3) Die Aufgaben, Rechte und Pflichten der Oesterreichischen Nationalbank im Bereich der Zahlungssystemaufsicht nach § 44a des Nationalbankgesetzes 1984 (NBG), BGBl. Nr. 50/1984, bleiben von den Bestimmungen dieses Bundesgesetzes unberührt.
+(3) Die FMA hat bei der Vollziehung dieses Bundesgesetzes und der Verordnung (EU) Nr. 648/2012 der europäischen Konvergenz der Aufsichtsinstrumente und Aufsichtsverfahren Rechnung zu tragen. Zu diesem Zweck hat die FMA die Leitlinien, Empfehlungen und anderen von der ESMA (European Securities and Markets Authority) beschlossene Maßnahmen im Anwendungsbereich der Verordnung (EU) Nr. 648/2012 anzuwenden. Die FMA kann von diesen Leitlinien und Empfehlungen abweichen, sofern dafür ein berechtigter Grund, insbesondere Widerspruch zu bundesgesetzlichen Vorschriften, vorliegt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40143311","since":"2012-11-15"} -->
+<!-- {"label":"§ 3","id":"NOR40171414","since":"2015-06-19","amended_by":"BGBl. I Nr. 69/2015"} -->
 
 **Aufsicht**
 § 3. (1) Die FMA ist im Rahmen der Überwachung der Einhaltung der Vorschriften dieses Bundesgesetzes und der Verordnung (EU) Nr. 648/2012 durch zentrale Gegenparteien unbeschadet der ihr auf Grund anderer bundesgesetzlicher Bestimmungen zustehenden Befugnisse jederzeit berechtigt:
@@ -57,12 +58,16 @@ vorläufig als Regierungskommissär bestellen. Diese Bestellung tritt mit der Be
 - 1. der zentralen Gegenpartei unter Androhung einer Zwangsstrafe auftragen, den rechtmäßigen Zustand binnen jener Frist herzustellen, die im Hinblick auf die Umstände des Falles angemessen ist;
 - 2. im Wiederholungs- oder Fortsetzungsfall den Geschäftsleitern der zentralen Gegenpartei die Geschäftsführung ganz oder teilweise untersagen, es sei denn, dass dies nach Art und Schwere des Verstoßes unangemessen wäre, und die Wiederherstellung des rechtmäßigen Zustandes durch nochmaliges Vorgehen gemäß Z 1 erwartet werden kann; in diesem Fall ist die erstverhängte Zwangsstrafe zu vollziehen und der Auftrag unter Androhung einer höheren Zwangsstrafe zu wiederholen.
 (9) Bescheide in Verfahren gemäß der Verordnung (EU) Nr. 648/2012 gelten mit Hinterlegung bei der FMA ohne vorhergehenden Zustellversuch als im Sinne der Verordnung (EU) Nr. 648/2012 erlassen. Gegenüber den Bescheidadressaten bleiben die an die Zustellung gebundenen Fristen nach den allgemeinen Verwaltungsverfahrensvorschriften und die Regeln des Zustellgesetzes, BGBl. Nr. 200/1982, unberührt.
+(10) Besteht der Verdacht einer Übertretung gemäß § 6 Abs. 1 durch eine finanzielle Gegenpartei, so hat die FMA unabhängig von der Einleitung eines Strafverfahrens der finanziellen Gegenpartei unter Androhung einer Zwangsstrafe aufzutragen, den rechtmäßigen Zustand binnen jener Frist herzustellen, die im Hinblick auf die Umstände des Falles angemessen ist. Im Übrigen gelten die Bestimmungen des § 22d FMABG.
+(11) Die vorstehenden Absätze werden auch im Rahmen der Überwachung und Durchsetzung von Art. 7 Abs. 9 der Verordnung (EU) Nr. 909/2014 zur Verbesserung der Wertpapierlieferungen und abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012, ABl. Nr. L 257 vom 28.08.2014 S. 1, durch die FMA als zuständige Behörde gemäß § 2 angewendet.
+(12) Die FMA hat bei der Wahrnehmung ihrer Aufgaben gegenüber nichtfinanziellen Gegenparteien als zuständige Behörde gemäß Art. 10 Abs. 5 der Verordnung (EU) Nr. 648/2012 die von der nichtfinanziellen Gegenpartei vorzulegende Bescheinigung eines Wirtschaftsprüfers oder einer Wirtschaftsprüfungsgesellschaft als Nachweis gemäß Art. 10 Abs. 2 der Verordnung (EU) Nr. 648/2012 zu Grunde zu legen, es sei denn, dass sie begründete Zweifel an der Richtigkeit oder Vollständigkeit der Bescheinigung oder an der Fachkunde oder Sorgfalt des Wirtschaftsprüfers hat.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40143312","since":"2012-11-15"} -->
+<!-- {"label":"§ 4","id":"NOR40171415","since":"2015-06-19","amended_by":"BGBl. I Nr. 69/2015"} -->
 
-**Unterstützung bei der europäischen Aufsicht über Transaktionsregister**
-§ 4. Die FMA unterstützt die Europäische Wertpapier- und Marktaufsichtsbehörde (European Securities and Markets Authority – ESMA) und deren Bevollmächtigte gemäß den Vorschriften der Verordnung (EU) Nr. 648/2012. Die FMA kann dabei auch Hilfeleistungen gemäß § 21 Abs. 1, 2 und 4 des Finanzmarktaufsichtsbehördengesetzes (FMABG), BGBl. I Nr. 97/2001, in Anspruch nehmen.
+**Unterstützung bei der europäischen Aufsicht über Transaktionsregister und Informationsaustausch mit Drittstaaten**
+§ 4. (1) Die FMA unterstützt die Europäische Wertpapier- und Marktaufsichtsbehörde (European Securities and Markets Authority – ESMA) und deren Bevollmächtigte gemäß den Vorschriften der Verordnung (EU) Nr. 648/2012. Die FMA kann dabei auch Hilfeleistungen gemäß § 21 Abs. 1, 2 und 4 des Finanzmarktaufsichtsbehördengesetzes (FMABG), BGBl. I Nr. 97/2001, in Anspruch nehmen.
+(2) Die FMA kann mit Behörden und Zentralbanken aus Drittstaaten zusammenarbeiten, die eine Aufgabe wahrnehmen, die derjenigen einer zuständigen Behörde gemäß Art. 10 Abs. 5 oder Art. 22 Abs. 1 der Verordnung (EU) Nr. 648/2012 entspricht. Diese Zusammenarbeit einschließlich des Austausches von allen Informationen ist zulässig, soweit sie Aufgaben einer zuständigen Behörde oder entsprechende Aufgaben einer Behörde aus einem Drittstaat betreffen; diese Aufgabenbereiche umfassen insbesondere die Zulassung und Beaufsichtigung von Zentralen Gegenparteien (CCP) gemäß Art. 2 Nr. 1 der Verordnung (EU) Nr. 648/2012 sowie die Überwachung der Einhaltung der Pflichten für nichtfinanzielle Gegenparteien gemäß Art. 10 der Verordnung (EU) Nr. 648/2012 sowie die Verfolgung von Verwaltungsübertretungen. Die FMA kann ausschließlich für die Zwecke der Zusammenarbeit nach diesem Absatz von ihren Befugnissen Gebrauch machen; dies gilt auch dann, wenn der Zusammenarbeit ein Ermittlungsverfahren im Drittstaat wegen eines Verhaltens zugrunde liegt, das keinen Verstoß gegen eine in Österreich geltende Vorschrift darstellt.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40143313","since":"2012-11-15"} -->
@@ -122,3 +127,11 @@ Bei der Erlassung von Verordnungen gemäß Z 1 und 2 ist in Bezug auf den Subrec
 
 **Inkrafttreten**
 § 12. § 7 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2013 tritt mit 1. Jänner 2014 in Kraft.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40171416","since":"2015-06-19"} -->
+
+**Artikel 1**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 69/2015, zu den §§ 2, 3 und 4, BGBl. I Nr. 97/2012)**
+Dieses Bundesgesetz dient dem Wirksamwerden der Verordnung (EU) Nr. 909/2014 zur Verbesserung der Wertpapierlieferungen und -abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012, ABl. Nr. L 257 vom 28.08.2014 S. 1.
