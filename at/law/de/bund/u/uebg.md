@@ -514,7 +514,7 @@ Für diese Verfahren gelten die Bestimmungen der Abs. 2 bis 7.
 (5) Als Bedingung und Auflage gemäß Abs. 2 und 3 kann neben den in § 25 Abs. 2 genannten Maßnahmen insbesondere den Angebotsadressaten ein Rücktrittsrecht eingeräumt, die Angebotsfrist verlängert oder das Angebot neuerlich für Annahmeerklärungen geöffnet werden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40155858","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+<!-- {"label":"§ 35","id":"NOR40171506","since":"2015-06-19","amended_by":"BGBl. I Nr. 68/2015"} -->
 
 **Strafbestimmungen**
 § 35. (1) Sofern die Tat nicht den Tatbestand einer gerichtlich strafbaren Handlung erfüllt, begeht eine Verwaltungsübertretung, wer
@@ -526,7 +526,7 @@ Für diese Verfahren gelten die Bestimmungen der Abs. 2 bis 7.
 - 6. als Beteiligter, als Mitglied eines Verwaltungsorgans des Beteiligten, als mit diesem gemeinsam vorgehender Rechtsträger (§ 1 Z 6) oder als Mitglied eines Verwaltungsorgans eines solchen Rechtsträgers Stimmrechte entgegen den Vorschriften des § 22b Abs. 2 oder § 26a Abs. 2 ausübt oder einen anderen dazu veranlasst.
 (2) Die Tat ist mit einer Geldstrafe von 5 000 Euro bis 50 000 Euro zu bestrafen.
 (3) Für das Strafverfahren ist in erster Instanz die Übernahmekommission zuständig, über Beschwerden entscheidet abweichend von § 30a das Bundesverwaltungsgericht.
-(4) Bei Verwaltungsübertretungen gemäß Abs. 1 gilt anstelle der Verjährungsfrist des § 31 Abs. 2 VStG von sechs Monaten eine Verjährungsfrist von 18 Monaten.
+(4) Bei Verwaltungsübertretungen gemäß Abs. 1 gilt anstelle der Verjährungsfrist des § 31 Abs. 1 VStG eine Verjährungsfrist von 18 Monaten.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12040187","since":"1999-01-01"} -->
@@ -535,7 +535,7 @@ Für diese Verfahren gelten die Bestimmungen der Abs. 2 bis 7.
 § 36. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40155859","since":"2013-09-03","amended_by":"BGBl. I Nr. 190/2013"} -->
+<!-- {"label":"§ 37","id":"NOR40171507","since":"2015-06-19","amended_by":"BGBl. I Nr. 68/2015"} -->
 
 **6. Teil**
 **In-Kraft-Treten, Schluss- und Übergangsbestimmungen**
@@ -544,6 +544,7 @@ Für diese Verfahren gelten die Bestimmungen der Abs. 2 bis 7.
 (2) §§ 1, 16 und 27d in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2007 treten am 15. Dezember 2007 in Kraft.
 (3) § 24 Abs. 2, § 26a Abs. 3 und § 27a Abs. 5 in der Fassung des Aktienrechts-Änderungsgesetzes 2009, BGBl. I Nr. 71/2009, treten mit 1. August 2009 in Kraft. § 27a Abs. 5 ist auf Hauptversammlungen anzuwenden, die nach dem 31. Juli 2009 einberufen werden.
 (4) § 30 Abs. 1 und 2, § 30a und § 35 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 190/2013, treten mit 1. Jänner 2014 in Kraft. § 30a in der Fassung dieses Bundesgesetzes ist auf Bescheide der Übernahmekommission anzuwenden, die nach dem 31. Dezember 2013 erlassen wurden. Auf bis zu diesem Zeitpunkt erlassene Bescheide sind die bis dahin in Geltung stehenden Vorschriften weiter anzuwenden.
+(5) § 1 Z 4 und § 16 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 treten mit 20. Juli 2015 in Kraft.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40078296","since":"2006-05-20","amended_by":"BGBl. I Nr. 75/2006"} -->
