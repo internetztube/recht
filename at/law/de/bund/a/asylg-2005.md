@@ -206,13 +206,14 @@ Nach Abschluss des Zulassungsverfahrens vor dem Bundesamt ist der Aufenthalt des
 (3) Der Aufenthalt gemäß Abs. 1 und 2 stellt kein Aufenthaltsrecht gemäß § 13 dar.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40154393","since":"2014-01-01","amended_by":"BGBl. I Nr. 144/2013"} -->
+<!-- {"label":"§ 12a","id":"NOR40171546","since":"2015-06-19","amended_by":"BGBl. I Nr. 70/2015"} -->
 
 **Faktischer Abschiebeschutz bei Folgeanträgen**
 § 12a. (1) Hat der Fremde einen Folgeantrag (§ 2 Abs. 1 Z 23) nach einer zurückweisenden Entscheidung gemäß §§ 4a oder 5 oder nach jeder weiteren, einer zurückweisenden Entscheidung gemäß §§ 4a oder 5 folgenden, zurückweisenden Entscheidung gemäß § 68 Abs. 1 AVG gestellt, kommt ihm ein faktischer Abschiebeschutz nicht zu, wenn
 - 1. gegen ihn eine Anordnung zur Außerlandesbringung gemäß § 61 FPG oder eine Ausweisung gemäß § 66 FPG erlassen wurde,
-- 2. kein Fall des § 19 Abs. 2 BFA-VG vorliegt und
-- 3. im Fall des § 5 eine Zuständigkeit des anderen Staates weiterhin besteht oder dieser die Zuständigkeit weiterhin oder neuerlich anerkennt und sich seit der Entscheidung gemäß § 5 die Umstände im zuständigen anderen Staat im Hinblick auf Art. 3 EMRK nicht mit hinreichender Wahrscheinlichkeit maßgeblich verschlechtert haben..
+- 2. kein Fall des § 19 Abs. 2 BFA-VG vorliegt,
+- 3. im Fall des § 5 eine Zuständigkeit des anderen Staates weiterhin besteht oder dieser die Zuständigkeit weiterhin oder neuerlich anerkennt und sich seit der Entscheidung gemäß § 5 die Umstände im zuständigen anderen Staat im Hinblick auf Art. 3 EMRK nicht mit hinreichender Wahrscheinlichkeit maßgeblich verschlechtert haben., und
+- 4. eine Abschiebung unter Berücksichtigung des Art. 8 EMRK (§ 9 Abs. 1 bis 2 BFA-VG) weiterhin zulässig ist.
 (2) Hat der Fremde einen Folgeantrag (§ 2 Abs. 1 Z 23) gestellt und liegt kein Fall des Abs. 1 vor, kann das Bundesamt den faktischen Abschiebeschutz des Fremden aufheben, wenn
 - 1. gegen ihn eine Rückkehrentscheidung gemäß § 52 FPG, eine Anordnung zur Außerlandesbringung gemäß § 61 FPG oder eine Ausweisung gemäß § 66 FPG besteht,
 - 2. der Antrag voraussichtlich zurückzuweisen ist, weil keine entscheidungswesentliche Änderung des maßgeblichen Sachverhalts eingetreten ist, und
@@ -783,12 +784,12 @@ Liegen die Voraussetzungen der Z 2 oder Z 3 nicht vor, hat das Bundesamt den Auf
 (Anm.: lit. b aufgehoben durch BGBl. I Nr. 87/2012)
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40148965","since":"2013-04-18","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 73","id":"NOR40171188","since":"2015-06-19","amended_by":"BGBl. I Nr. 70/2015"} -->
 
 **Zeitlicher Geltungsbereich**
 § 73. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
 (2) Das Bundesgesetz über die Gewährung von Asyl (Asylgesetz 1997 AsylG), BGBl. I Nr. 76/1997 tritt mit Ausnahme des § 42 Abs. 1 mit Ablauf des 31. Dezember 2005 außer Kraft.
-(3) (Anm.: durch Art. 2 § 2 Abs. 1 Z 31, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
+(Anm.: Abs. 3 durch Art. 2 § 2 Abs. 1 Z 31, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (4) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit In-Kraft-Treten dieses Bundesgesetzes in Kraft gesetzt werden.
 (5) § 2 Abs. 1 Z 24, § 4 Abs. 5, § 5 Abs. 1 letzter Satz und 3, § 7 Abs. 2, § 14 Abs. 1 und 4, § 15, § 17 Abs. 6 bis 8, § 18 Abs. 1, § 19 Abs. 5 und 6, § 20 Abs. 2 bis 4, § 22, § 23 Abs. 3, § 24 Abs. 1 und Abs. 3, § 25 Abs. 2, § 26 Abs. 3 Z 2, § 27, § 28 Abs. 3, § 29 Abs. 3 und 4, § 32 Abs. 3, § 33, § 34 Abs. 3 und 5, die Überschrift zum 5. Abschnitt des 4. Hauptstücks, § 36 samt Überschrift, § 37 samt Überschrift, § 38 samt Überschrift, § 39, die Überschrift zum 6. Abschnitt des 4. Hauptstücks, § 40 samt Überschrift, § 41 samt Überschrift, § 42 samt Überschrift, § 47 Abs. 1, § 54, § 55 Abs. 6, § 56 Abs. 1 und 2, § 57 Abs. 6 und 8, die Überschrift zum 1. Abschnitt des 8. Hauptstücks, § 58 Abs. 1, § 60 Abs. 3 und 5, § 61 samt Überschrift, § 62 samt Überschrift, § 72 samt Überschrift und § 75 Abs. 1 und 7 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2008 treten mit 1. Juli 2008 in Kraft.
 (6) Die §§ 10 Abs. 2 Z 2 und Abs. 5, 14 Abs. 1 und 2, 16 Abs. 2, 17 Abs. 8, 22 Abs. 9, 25 Abs. 2, 33 Abs. 3 und 4, 34 Abs. 1, 36 Abs. 1, 41 Abs. 4 und 6, 57 Abs. 6, 60 Abs. 3 und 4, 63 Abs. 2 Z 2 sowie 75 Abs. 1 erster Satz und Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2009 treten mit 1. April 2009 in Kraft.
@@ -799,6 +800,7 @@ Liegen die Voraussetzungen der Z 2 oder Z 3 nicht vor, hat das Bundesamt den Auf
 (11) Die §§ 1 Z 2 bis 4, 2 Abs. 1 Z 6, 20 bis 20c und 25 bis 27, §§ 3 Abs. 1 und 2, 4 Abs. 1, 2, 4 und 5, § 4a samt Überschrift, 5 Abs. 1 und 3, 7 Abs. 3, 8 Abs. 4 und 6, 10 samt Überschrift, 12 Abs. 1 bis 3, §§ 12a, 13, 14, 15 Abs. 1 Z 4, 5 und 7 und Abs. 2 und 3 Z 11 sowie Abs. 3a, 15a Abs. 2, die Überschrift des 4. Hauptstückes, die Überschrift des 1. Abschnittes des 4. Hauptstückes, §§ 17 Abs. 1 bis 3 und 6 bis 8, 18 Abs. 1, 19 Abs. 2, 5 und 6, 20 Abs. 2, 21, 22 Abs. 6 bis 8, 10 und 12, §§ 24 Abs. 1 Z 1 und Abs. 2, 3 und 4 Z 2, 25 Abs. 1 Z 2 und Abs. 2, 27 samt Überschrift, 28 Abs. 1 und 2, 29 Abs. 1, 3 bis 5 und Abs. 6 Z 1 und 6, §§ 30, 31 Abs. 1, 32 Abs. 4, 33 Abs. 1 Z 1 und 4 und Abs. 2 bis 5, 34 Abs. 1, Abs. 2 Z 1 und Abs. 3 Z 1 sowie Abs. 5, §§ 35 samt Überschrift, 51 Abs. 1 und 2, 52 Abs. 1, 53 Abs. 1 und 2, die Überschrift des 7. Hauptstückes, die Überschrift des 1. Abschnittes des 7. Hauptstückes, §§ 54 bis 57 samt Überschriften, die Überschrift des 2. Abschnittes des 7. Hauptstückes, §§ 58 bis 61 samt Überschriften, die Überschrift des 3. Abschnittes des 7. Hauptstückes, § 62 samt Überschrift, die Überschrift des 8. Hauptstückes, §§ 63 Abs. 2 Z 2 und Abs. 4, 67 Abs. 1 und 2 und 72 Z 2, 5 und 7 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2012 treten mit 1. Jänner 2014 in Kraft. Die §§ 15 Abs. 1 Z 3 und 6, 16 samt Überschrift, 18 Abs. 2, 20 Abs. 3, 22 Abs. 1 bis 5, 9, 11 und 13, §§ 23 samt Überschrift, 26 samt Überschrift, 27 Abs. 7, die Überschrift des 5. und 6. Abschnittes des 4. Hauptstückes, §§ 36 bis 42 samt Überschriften, die Überschrift des 5. Hauptstückes, §§ 43 bis 49 samt Überschriften und 64 bis 66a samt Überschriften sowie § 72 Z 1 und 6 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 87/2012 treten mit Ablauf des 31. Dezember 2013 außer Kraft.
 (12) Die §§ 2 Abs. 1 Z 9 und 22, 8 Abs. 4, 10 Abs. 3, 12 Abs. 1, 14 Abs. 1a, 18 Abs. 2, 20 Abs. 4, 22 Abs. 10, 33 Abs. 1 Z 4, 35 Abs. 1, 2, 4 und 5 sowie 75 Abs. 17 bis 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2013 treten mit 1. Jänner 2014 in Kraft.
 (13) Die Anordnungen des Bundesgesetzes BGBl. I Nr. 68/2013 sind so zu verstehen, dass sie sich auf jene Fassung der Bestimmungen dieses Bundesgesetzes beziehen, die sie durch das Fremdenbehördenneustrukturierungsgesetz – FNG, BGBl. I Nr. 87/2012, erhalten würden.
+(14) Die §§ 2 Abs. 1 Z 8, 3a samt Überschrift, 4a, 6 Abs. 1 Z 3, 12 Abs. 2 Z 2, 12a Abs. 2 Z 1, Abs. 3 Z 1 und Abs. 6, 13 Abs. 2, 15a Abs. 2, 17 Abs. 1, 2, 6 und 9, 19 Abs. 1 und 2, die Überschrift des § 24 sowie § 24 Abs. 1 Z 1 bis 3 und Abs. 2a, §§ 25 Abs. 1, 27a samt Überschrift, 28 Abs. 4, die Überschrift des § 29 sowie §§ 29 Abs. 1, Abs. 3 Z 3 bis 6 und Abs. 6, 30, 31 Abs. 1, 50 Abs. 1, 57 Abs. 1 Z 1, 58 Abs. 2, 59 Abs. 4 und 5, 62 Abs. 4 und 75 Abs. 23 sowie die Einträge zu §§ 3a, 24, 27a, 29 im Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2015 treten mit 20. Juli 2015 in Kraft. §§ 3 Abs. 4, 15 Abs. 3a und Abs. 3b, 19 Abs. 6, 24 Abs. 4, 25 Abs. 1 Z 2 und 3, 29 Abs. 2, 62 Abs. 5 und 67 samt Überschrift sowie der Eintrag zu § 67 im Inhaltsverzeichnis treten mit Ablauf des 19. Juli 2015 außer Kraft.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40067776","since":"2006-01-01"} -->
