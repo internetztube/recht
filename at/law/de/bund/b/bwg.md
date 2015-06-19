@@ -112,7 +112,8 @@ sofern der Handel nicht für das Privatvermögen erfolgt;
   - b) für Mitglieder unmittelbar und für Nichtmitglieder über einen Clearing-Teilnehmer zugänglich ist,
   - c) Geschäfte in Finanzdienstleistungen abwickelt und in diese Geschäfte selbst als Vertragspartner eintritt und die
   - d) von ihren Abwicklungspartnern angemessene Einschüsse zur Risikoabdeckung verlangt;
-(Anm.: Z 34 aufgehoben durch BGBl. I Nr. 184/2013)
+- 34. Zentralverwahrer: juristische Person gemäß Art. 2 Abs. 1 Z 1 der Verordnung (EU) Nr. 909/2014 zur Verbesserung der Wertpapierlieferungen und -abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012, ABl. Nr. L 257 vom 28.08.2014 S. 1;
+- 34a. benanntes Kreditinstitut: Kreditinstitut, das von einem Zentralverwahrer gemäß Art. 54 Abs. 2 lit. b der Verordnung (EU) Nr. 909/2014 benannt ist;
 - 35. Investmentfondsanteile: Anteile an einem Investmentfonds gemäß § 3 Abs. 2 Z 30 InvFG 2011;
 (Anm.: Z 36 und 37 aufgehoben durch BGBl. I Nr. 184/2013)
 (Anm.: Z 38 und 39 aufgehoben durch BGBl. I Nr. 141/2006)
@@ -189,6 +190,8 @@ und für die nicht auf deren Antrag mit Bescheid der FMA festgestellt wurde, das
 - 11. Kreditinstitute, die Fördergesellschaften sind, keine Gelder vom Publikum aufnehmen und ausschließlich das Kapitalfinanzierungsgeschäft, das Garantiegeschäft oder die Vergabe von Krediten und Darlehen (Kreditgeschäft) zur Vergabe und Verwaltung von Förderungen durch Gebietskörperschaften oder Einrichtungen der Europäischen Union betreiben, nach Maßgabe von lit. a und b:
   - a) an diesen Kreditinstituten sind ausschließlich öffentlich-rechtliche Körperschaften, Kreditinstitute oder Versicherungsunternehmen beteiligt;
   - b) auf solche Kreditinstitute finden die folgenden Bestimmungen dieses Bundesgesetzes Anwendung: § 5 Abs. 1 Z 1 bis 4a und Z 6 bis 14, §§ 38 bis 39b, §§ 40 bis 42, § 65, §§ 69 bis 73a und §§ 98 bis 99e.
+- 12. Zentralverwahrer, wenn sie die ihnen gemäß Art. 16 und 19 erlaubten Kerndienstleistungen gemäß Abschnitt A des Anhangs der Verordnung (EU) Nr. 909/2014 und nicht bankartigen Nebendienstleistungen gemäß Abschnitt B des Anhangs der Verordnung (EU) Nr. 909/2014 erbringen; sofern die ihnen gemäß Art. 54 oder 56 der Verordnung (EU) Nr. 909/2014 erlaubten bankartigen Nebendienstleistungen gemäß Abschnitt C des Anhangs der Verordnung (EU) Nr. 909/2014 erbringen, jedoch nur hinsichtlich der Teile 3, 5, 6 und 7 der Verordnung (EU) Nr. 575/2013 sowie der §§ 23 bis 24a;
+- 13. benannte Kreditinstitute, soweit sie als benannte Kreditinstitute die ihnen gemäß Art. 54 oder Art. 56 der Verordnung (EU) Nr. 909/2014 erlaubten bankartigen Nebendienstleistungen gemäß Abschnitt C des Anhangs der Verordnung (EU) Nr. 909/2014 erbringen, hinsichtlich der Teile 3, 5, 6 und 7 der Verordnung (EU) Nr. 575/2013 sowie der §§ 23 bis 24a.
 (2) Die Bestimmungen von Teil 6 der Verordnung (EU) Nr. 575/2013, die §§ 27a, 39 Abs. 2b Z 7 in Verbindung mit Abs. 4, 39 Abs. 3 und 74 Abs. 6 Z 3 lit. a in Verbindung mit 74 Abs. 1 dieses Bundesgesetzes finden keine Anwendung auf:
 - 1. Kreditinstitute, die keine Konzession für das Spareinlagengeschäft (§ 1 Abs. 1 Z 1) haben und auf Grund ihrer Satzung ausschließlich oder überwiegend Geldmarkt-, Konsortial-, Treuhand- oder Auftragsgeschäfte, insbesondere für den Bund oder andere Gebietskörperschaften und die Finanzierung von Ausfuhrgeschäften betreiben;
 - 2. Kreditinstitute, die keine Konzession für das Spareinlagengeschäft (§ 1 Abs. 1 Z 1) haben und auf Grund ihrer Satzung ausschließlich oder überwiegend das Garantiegeschäft oder das Kapitalfinanzierungsgeschäft betreiben;
@@ -1725,7 +1728,7 @@ Z 4 und 7 finden keine Anwendung auf Institute, deren Bankprüfer gesetzlich zus
 
 **XIV. Abschnitt: Aufsicht**
 **Zuständigkeit der FMA**
-§ 69. (1) Die FMA hat unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben die Einhaltung der Vorschriften dieses Bundesgesetzes, des Sparkassengesetzes, des Bausparkassengesetzes, der Einführungsverordnung zum Hypothekenbank- und zum Pfandbriefgesetz, des Hypothekenbankgesetzes, des Pfandbriefgesetzes, des Bankschuldverschreibungsgesetzes, des Investmentfondsgesetzes 2011, des Depotgesetzes, des BMSVG, des Immobilien-Investmentfondsgesetzes, des Finanzkonglomerategesetzes, der Verordnung (EU) Nr. 575/2013 sowie der für die Bankenaufsicht relevanten technischen Standards im Sinne der Art. 10 bis 15 der Verordnung (EU) Nr. 1093/2010 und der Art. 10 bis 15 der Verordnung (EU) Nr. 1095/2010 durch
+§ 69. (1) Die FMA hat unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben die Einhaltung der Vorschriften dieses Bundesgesetzes, des Sparkassengesetzes, des Bausparkassengesetzes, der Einführungsverordnung zum Hypothekenbank- und zum Pfandbriefgesetz, des Hypothekenbankgesetzes, des Pfandbriefgesetzes, des Bankschuldverschreibungsgesetzes, des Investmentfondsgesetzes 2011, des Depotgesetzes, des BMSVG, des Immobilien-Investmentfondsgesetzes, des Finanzkonglomerategesetzes, der Verordnung (EU) Nr. 575/2013, des Titels IV der Verordnung (EU) Nr. 909/2014, des Zentralverwahrer-Vollzugsgesetzes – ZvVG, BGBl I Nr. 69/2015 sowie der für die Bankenaufsicht relevanten technischen Standards im Sinne der Art. 10 bis 15 der Verordnung (EU) Nr. 1093/2010 und der Art. 10 bis 15 der Verordnung (EU) Nr. 1095/2010 durch
 - 1. Kreditinstitute gemäß § 1 Abs. 1,
 - 2. Kreditinstitute gemäß § 1 Abs. 1, die im Wege der Niederlassungs- oder der Dienstleistungsfreiheit in anderen Mitgliedstaaten tätig werden, nach Maßgabe des § 16 Abs. 1,
 - 3. in einem Mitgliedstaat zugelassene CRR-Kreditinstitute, die ihren Sitz in dem betreffenden Mitgliedstaat haben und im Wege der Niederlassungs- oder der Dienstleistungsfreiheit in Österreich tätig werden, nach Maßgabe des § 15,
@@ -1743,7 +1746,7 @@ zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktio
 (3b) Die FMA hat einmal jährlich einen aussagekraftigen Vergleich der Qualität der von Kreditinstituten verwendeten Ansätze und Methoden zur Ermittlung des Kredit- und Marktrisikos vorzunehmen und auf signifikante Aspekte zu untersuchen. Stellt die FMA eine Unterschätzung der Eigenmittelanforderungen eines Kreditinstitutes fest, hat sie angemessene Maßnahmen zur Wiederherstellung des rechtmäßigen Zustands zu ergreifen.
 (4) Die FMA hat bei der Ausübung ihrer Aufgaben in gebührender Weise die möglichen Auswirkungen ihrer Entscheidungen auf die Stabilität des Finanzsystems in allen anderen betroffenen Mitgliedstaaten und insbesondere in Krisensituationen zu berücksichtigen, wobei sie die zum jeweiligen Zeitpunkt verfügbaren Informationen zugrunde zu legen hat. Die allgemeine Zielsetzung der Berücksichtigung der gemeinschaftsweiten Stabilität des Finanzsystems begründet keine rechtliche Verpflichtung der FMA, ein bestimmtes Ergebnis zu erreichen und es können daher Schadenersatzansprüche auf Grund der Erzielung oder Nichterzielung bestimmter Ergebnisse nicht begründet werden. Insbesondere stellen solche Ergebnisse keine Schäden im Sinne des Amtshaftungsgesetzes – AHG, BGBl. Nr. 20/1949, dar.
 (5) Die FMA hat bei der Vollziehung der Bestimmungen dieses Bundesgesetzes und der Verordnung (EU) Nr. 575/2013, einschließlich der Erlassung und Vollziehung der auf diesen Grundlagen erlassenen nationalen und EU-Verordnungen, der europäischen Konvergenz der Aufsichtsinstrumente und Aufsichtsverfahren Rechnung zu tragen. Zu diesem Zweck hat sich die FMA an den Tätigkeiten der EBA zu beteiligen, mit dem ESRB zusammenzuarbeiten, die Leitlinien und Empfehlungen und andere von der EBA beschlossenen Maßnahmen anzuwenden sowie den vom ESRB gemäß Artikel 16 der Verordnung (EU) Nr. 1092/2010 ausgesprochenen Warnungen und Empfehlungen nachzukommen. Die FMA kann von diesen Leitlinien und Empfehlungen abweichen, sofern dafür berechtigte Gründe, insbesondere Widerspruch zu bundesgesetzlichen Vorschriften, vorliegen.
-(6) (Anm.: aufgehoben durch BGBl. I Nr. 184/2013)
+(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 184/2013)
 
 ## § 69a
 <!-- {"label":"§ 69a","id":"NOR40166931","since":"2015-01-01","amended_by":"BGBl. I Nr. 98/2014"} -->
@@ -2755,7 +2758,9 @@ Die Bestimmungen des VStG bleiben durch diesen Absatz unberührt.
 § 103. Nach dem Inkrafttreten dieses Bundesgesetzes gelten folgende Übergangsbestimmungen:
 - 1. (zu § 1 Abs. 1 Z 22 und 23)
 Berechtigungen zum Betrieb des Wechselstubengeschäftes und des Finanztransfergeschäftes, die zum Zeitpunkt des In-Kraft-Tretens von § 1 Abs. 1 Z 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2003 auf Grund der GewO 1994 bestanden haben, erlöschen mit Ablauf des 30. Juni 2004.
-(Anm.: Z 2 bis 4 aufgehoben durch BGBl. I Nr. 35/2003)
+- 2. (zu § 3 Abs. 1 Z 12)
+Die in § 3Abs. 1 Z 12 in der Fassung BGBl. Nr. 69/2015 enthaltene Ausnahme ist auch auf die mit Verordnung des Bundesministers für Justiz vom 9. April 1965, BGBl. Nr. 95/1965, gemäß § 1 Abs. 3 Depotgesetz betraute Wertpapiersammelbank oder eine die Funktion fortsetzende Tochtergesellschaft der Wertpapiersammelbank anzuwenden, bis über den Antrag auf Zulassung als Zentralverwahrer gemäß Verordnung (EU) Nr. 909/2014 endgültig entschieden wurde.
+(Anm.: Z 3 und 4 aufgehoben durch BGBl. I Nr. 35/2003)
 - 5. (zu § 4 Abs. 1)
 Soweit ein Kreditinstitut bei Inkrafttreten dieses Bundesgesetzes nach den bisherigen gesetzlichen Bestimmungen Bankgeschäfte betreiben durfte, ist eine Konzession gemäß § 4 Abs. 1 nicht erforderlich.
 - 6. (zu § 5 Abs. 1 Z 9)
@@ -3318,9 +3323,9 @@ ______________
 <!-- {"label":"Art. 1","id":"NOR40171378","since":"2015-06-19"} -->
 
 **Artikel 1**
-**Umsetzung von Richtlinien der Europäischen Union**
-**(Anm.: aus BGBl. I Nr. 34/2015, zu § 30d, BGBl. Nr. 532/1993)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) (Neufassung), (ABl. Nr. L 335 vom 17.12.2009 S. 1), zuletzt geändert durch die Richtlinie 2014/51/EU ABl. Nr. L 153 vom 22.05.2014 S. 1.
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 69/2015, zu den §§ 2, 3, 69 und 103, BGBl. Nr. 532/1993)**
+Dieses Bundesgesetz dient dem Wirksamwerden der Verordnung (EU) Nr. 909/2014 zur Verbesserung der Wertpapierlieferungen und -abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012, ABl. Nr. L 257 vom 28.08.2014 S. 1.
 
 ## Art. 6 § 1
 <!-- {"label":"Art. 6 § 1","id":"NOR12160752","since":"1999-03-27"} -->
