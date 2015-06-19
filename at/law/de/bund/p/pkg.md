@@ -1234,7 +1234,7 @@ Für zum 1. Jänner 2013 beauftragte Depotbanken ist die Erklärung des Kreditin
 - 4. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40168812","since":"2015-02-21","amended_by":"BGBl. I Nr. 34/2015"} -->
+<!-- {"label":"§ 51","id":"NOR40171503","since":"2015-06-19","amended_by":"BGBl. I Nr. 68/2015"} -->
 
 **Inkrafttreten; Außerkrafttreten**
 § 51. (1) Dieses Bundesgesetz tritt mit 1. Juli 1990 in Kraft, die §§ 2 Abs. 2, 24 Abs. 1, 3, 4, 6 und 7 sowie 48 in der Fassung des Bundesgesetzes BGBl. Nr. 20/1992 treten mit 1. Jänner 1991 in Kraft.
@@ -1277,6 +1277,7 @@ Für zum 1. Jänner 2013 beauftragte Depotbanken ist die Erklärung des Kreditin
 (38) § 23 Abs. 1 Z 3a, § 25 Abs. 1 Z 5 lit. a, § 27 Abs. 5 Z 2b und § 33 Abs. 8 bis 8b in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft.
 (39) § 23 Abs. 1 Z 3a, § 25 Abs. 3 Z 2 und Abs. 11 und § 46a Abs. 1 Z 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2014 treten mit 21. Dezember 2014 in Kraft.
 (40) § 16 Abs. 4, § 17 Abs. 1 und 3 und § 19b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 treten mit 1. Jänner 2016 in Kraft.
+(41) § 23 Abs. 1 Z 3a, § 25 Abs. 9, § 30 Abs. 2, § 30a Abs. 3 Z 2, § 31 Abs. 1, 2 und 3 und § 31a in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 treten mit 20. Juli 2015 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40168805","since":"2015-02-21"} -->
