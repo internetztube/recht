@@ -28,10 +28,10 @@ language_status: "official"
 (2) An der Feststellung der Satzung müssen sich eine oder mehrere Personen beteiligen, die Aktien übernehmen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40109220","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 3","id":"NOR40171421","since":"2015-06-19","amended_by":"BGBl. I Nr. 69/2015"} -->
 
 **Börsenotierung**
-§ 3. Eine Aktiengesellschaft ist börsenotiert, wenn Aktien der Gesellschaft zum Handel an einer anerkannten Börse im Sinn des § 2 Z 32 BWG zugelassen sind.
+§ 3. Eine Aktiengesellschaft ist börsenotiert, wenn Aktien der Gesellschaft zum Handel an einer anerkannten Börse gemäß Art. 4 Abs. 1 Nummer 72 der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 646/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, zuletzt geändert durch die Delegierte Verordnung (EU) 2015/62, ABl. Nr. L 11 vom 17.01.2015 S. 37, oder einem gleichwertigen Markt mit Sitz in einem Drittland zugelassen sind.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40070135","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
@@ -84,11 +84,11 @@ language_status: "official"
 (3) In der Satzung kann der Anspruch des Aktionärs auf Verbriefung seines Anteils ausgeschlossen oder eingeschränkt werden. Eine diesbezügliche Satzungsänderung bedarf außer den Mehrheitserfordernissen gemäß § 146 auch der Zustimmung jedes Aktionärs, dem nicht zumindest ein Anspruch auf Verbriefung seines Anteils in einer Sammelurkunde verbleibt, es sei denn, die betreffenden Aktien sind börsenotiert im Sinn des § 3.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40130127","since":"2011-08-01","amended_by":"BGBl. I Nr. 53/2011"} -->
+<!-- {"label":"§ 10","id":"NOR40171422","since":"2015-06-19","amended_by":"BGBl. I Nr. 69/2015"} -->
 
 **Inhaberaktien**
 § 10. (1) Aktien können auf Inhaber lauten, wenn die Gesellschaft börsenotiert ist oder wenn die Aktien nach der Satzung zum Handel an einer Börse im Sinn des § 3 zugelassen werden sollen.
-(2) Inhaberaktien dürfen erst nach der vollen Leistung des Ausgabebetrags ausgegeben werden. Sie sind in einer, gegebenenfalls in mehreren Sammelurkunden zu verbriefen. Eine börsenotierte Aktiengesellschaft hat die Sammelurkunde(n) bei einer Wertpapiersammelbank nach § 1 Abs. 3 Depotgesetz oder einer gleichwertigen ausländischen Einrichtung zu hinterlegen.
+(2) Inhaberaktien dürfen erst nach der vollen Leistung des Ausgabebetrags ausgegeben werden. Sie sind in einer, gegebenenfalls in mehreren Sammelurkunden zu verbriefen. Eine börsenotierte Aktiengesellschaft hat die Sammelurkunde(n) bei einer Wertpapiersammelbank nach § 1 Abs. 3 Depotgesetz zu hinterlegen.
 (3) Vor der Börsenotierung und nach Ablauf eines Jahres seit Beendigung der Börsenotierung der Gesellschaft sind auf Inhaberaktien die Vorschriften über Namensaktien sinngemäß anzuwenden.
 (4) Die Satzung kann bestimmen, dass auf Verlangen eines Aktionärs seine Inhaberaktien in Namensaktien und in den Fällen des Abs. 1 seine Namensaktien in Inhaberaktien umzuwandeln sind.
 
@@ -2528,6 +2528,14 @@ die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erh
 **VIERTER ABSCHNITT**
 **Vollziehung**
 § 273. Mit der Vollziehung dieses Bundesgesetzes ist, soweit in ihm nichts anderes bestimmt ist, das Bundesminsterium für Justiz betraut.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40171423","since":"2015-06-19"} -->
+
+**Artikel 1**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 69/2015, zu den §§ 3 und 10, BGBl. Nr. 98/1965)**
+Dieses Bundesgesetz dient dem Wirksamwerden der Verordnung (EU) Nr. 909/2014 zur Verbesserung der Wertpapierlieferungen und abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012, ABl. Nr. L 257 vom 28.08.2014 S. 1.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12160374","since":"1999-08-20"} -->
