@@ -1164,7 +1164,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 (35) Die Bestellungen der Mitglieder des Integrationsbeirates, die gemäß § 18 Abs. 2 in der Fassung vor dem Budgetbegleitgesetz 2014, BGBl. I Nr. 40/2014, vorgenommen wurden, gelten bis zum Ende ihrer Funktionsdauer weiter, sofern sie nicht vorher anderweitig enden.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40162440","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 82","id":"NOR40171303","since":"2015-06-19","amended_by":"BGBl. I Nr. 70/2015"} -->
 
 **In-Kraft-Treten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
@@ -1187,6 +1187,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 (18) Die §§ 3 Abs. 2 bis 5, 3a, 8 Abs. 1 Z 3, 4, 7 und 8, 10 Abs. 2 und 3 Z 3 und 4, 11 Abs. 3, 12 Abs. 5 und 7, 13 Abs. 2 Z 5, 19 Abs. 8, 20 Abs. 3, 4a und 5, 21 Abs. 3, 21a Abs. 5, 24 Abs. 4, 25 Abs. 1, 28 Abs. 1, 33 Abs. 2, 37 Abs. 3 und 4, die Zitatanpassung in § 41 Abs. 1, §§ 41 Abs. 2 bis 4, 41a Abs. 1 Z 3 und Abs. 2 Z 3 sowie Abs. 7, 8, 9 und 11, die §§ 42 Abs. 1 bis 3, 43 Abs. 1, 3 und 4, die Überschrift des § 45, die §§ 45 Abs. 1, 2, 8, 10 und 12, 46 Abs. 1 Z 2 lit. a, 47 Abs. 4 und 5, die Überschrift des § 49, die §§ 49 Abs. 1 bis 5, die Überschrift des § 50, die §§ 50 Abs. 1, 56 Abs. 3, 61, 64 Abs. 4, die Überschrift des § 65, die §§ 65 und 81 Abs. 23 bis 27 und 29 bis 33 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2013 treten mit 1. Jänner 2014 in Kraft. Die §§ 8 Abs. 1 Z 9, 48 samt Überschrift und 78 samt Überschrift in der Fassung vor dem Bundesgesetz BGBl. I Nr. 68/2013 treten mit Ablauf des 31. Dezember 2013 außer Kraft.
 (19) Die Anordnungen des Bundesgesetzes BGBl. I Nr. 68/2013 sind so zu verstehen, dass sie sich auf jene Fassung der Bestimmungen dieses Bundesgesetzes beziehen, die sie durch das Fremdenbehördenneustrukturierungsgesetz – FNG, BGBl. I Nr. 87/2012, erhalten würden.
 (20) Das Inhaltsverzeichnis, § 5, § 7, die Überschrift des 5. Hauptstückes des 1. Teiles, § 17 Abs. 1a, 2 und 4, § 18 Abs. 2 und 4, § 21a Abs. 7, § 81 Abs. 35 und § 83 in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, treten mit Ablauf des Tages der Kundmachung in Kraft.
+(21) Die §§ 2 Abs. 6, 3 Abs. 2, 3a, 3b samt Überschrift, 4, 10 Abs. 3 Z 4, 11 Abs. 1 Z 1 und 3, Abs. 3 und 5, 12 Abs. 2, 5 und 6, 13 Abs. 2 Z 3 und Abs. 7, 14b Abs. 1, 19 Abs. 1, 7 und 12, 21 Abs. 2 Z 6 bis 10 und Abs. 6, 23 Abs. 2, 33 Abs. 2, 37 Abs. 5, 41a Abs. 6 Z 2, 45 Abs. 4a, 49 Abs. 4, 50 Abs. 1, 55 Abs. 3, 64 Abs. 4, 67 Abs. 1 Z 1 bis 3, 68 Z 3, 77 Abs. 2 Z 2 und 3, 83 Z 1 und 3 sowie der Eintrag zu § 3b im Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2015 treten mit 20. Juli 2015 in Kraft. § 67 Abs. 2 tritt mit Ablauf des 19. Juli 2015 außer Kraft.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40162441","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
