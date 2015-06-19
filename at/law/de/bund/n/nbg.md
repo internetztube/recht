@@ -339,9 +339,12 @@ zu erstatten und die diesbezüglich geforderten Unterlagen vorzulegen.
 - 5. jährlich einen Bericht über die Lage und die Entwicklung der Finanzmarktstabilität vorbereitet und dem Finanzmarktstabilitätsgremium zur Erfüllung seiner Berichtspflicht gemäß § 13 Abs. 10 FMABG zur Verfügung stellt.
 
 ## Art. 8 § 44d
-<!-- {"label":"Art. 8 § 44d","id":"NOR40167809","since":"2015-01-14","amended_by":"BGBl. I Nr. 4/2015"} -->
+<!-- {"label":"Art. 8 § 44d","id":"NOR40171493","since":"2015-06-19","amended_by":"BGBl. I Nr. 68/2015"} -->
 
-§ 44d. Die Oesterreichische Nationalbank kann für die Übermittlung von Meldungen, die ihr aufgrund dieses oder eines anderen Bundesgesetzes oder aufgrund eines Staatsvertrages, unmittelbar anwendbarem Unionsrecht oder einer Verordnung einer Bundesbehörde zu übermitteln sind, den Meldern ein Datenmodell zur Verfügung stellen, welches geeignet ist, den Meldeverpflichtungen in standardisierter, elektronischer Form nachzukommen. Das Datenmodell sowie seine technischen Spezifikationen sind auf den Seiten der Oesterreichischen Nationalbank im Internet allgemein zugänglich zu veröffentlichen.
+**Technisches Meldeformat**
+§ 44d. (1) Die Oesterreichische Nationalbank ist ermächtigt, für die Übermittlung von Meldungen, die ihr auf Basis der Verordnung (EG) Nr. 2533/98 über die Erfassung statistischer Daten durch die Europäische Zentralbank, ABl. Nr. L 318 vom 27.11.1998 S. 8, in der Fassung der Verordnung (EG) Nr. 951/2009 zur Änderung der Verordnung (EG) Nr. 2533/98 über die Erfassung statistischer Daten durch die Europäische Zentralbank, ABl. Nr. L 269 vom 14.10.2009 S. 1, des § 6 des Devisengesetzes 2004, BGBl. I Nr. 123/2003, und des § 44 und § 44b Abs. 2 letzter Satz von den in § 44 Abs. 2 genannten Meldepflichtigen zu übermitteln sind, durch Verordnung ein technisches Meldeformat (Datenmodell) vorzugeben, das geeignet ist, diesen Meldeverpflichtungen in standardisierter, elektronischer Form nachzukommen.
+(2) Die Oesterreichische Nationalbank hat in der Verordnung Meldestichtage, Intervalle, Umfang, Form, Inhalt, Gliederung, Detaillierungsgrad und wesentliche technische Spezifikationen zur gemeinsamen und kombinierten Erhebung von bestehenden Meldeattributen im Datenmodell zu bestimmen, die geeignet sind, um die in Abs. 1 genannten Meldezwecke zu erreichen. Soweit dies im Interesse der einheitlichen Meldegestaltung und zur Unterstützung der Meldepflichtigen zweckmäßig ist, hat die Oesterreichische Nationalbank weiter ausführende technische Spezifikationen sowie Auslegungsfragen auf ihrer Homepage zu veröffentlichen.
+(3) Die in § 44 Abs. 2 genannten Meldepflichtigen haben zur Erfüllung ihrer Meldepflichten an die Oesterreichische Nationalbank das Datenmodell (Abs. 1) zu verwenden.
 
 ## Art. 9 § 45
 <!-- {"label":"Art. 9 § 45","id":"NOR40130239","since":"2011-08-01","amended_by":"BGBl. I Nr. 50/2011"} -->
@@ -597,7 +600,7 @@ Die Echtheitsprüfung der Euro-Banknoten hat gemäß Art. 6 Abs. 1 der Verordnun
 Die Bestimmung gelangt erstmalig für das Geschäftsjahr 2013 zur Anwendung.
 
 ## Art. 16 § 89
-<!-- {"label":"Art. 16 § 89","id":"NOR40155701","since":"2013-08-08","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"Art. 16 § 89","id":"NOR40171496","since":"2015-06-19","amended_by":"BGBl. I Nr. 68/2015"} -->
 
 **Inkrafttretensbestimmung**
 § 89. (1) § 67 Abs. 1 und 3, § 69 Abs. 1 Z 1, Abs. 3 und 4, die Überschrift vor § 88 und § 88 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/1998 treten am 1. Jänner 1998 in Kraft. § 69 Abs. 1 Z 1, Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/1998 sind erstmals auf den Jahresabschluß über das Geschäftsjahr 1997 anzuwenden.
@@ -609,3 +612,4 @@ Die Bestimmung gelangt erstmalig für das Geschäftsjahr 2013 zur Anwendung.
 (7) § 1, § 2 Abs. 2, § 2 Abs. 5, § 7 Abs. 1, § 7 Abs. 4, § 8, § 9, § 10 Abs. 1, § 10 Abs. 2, § 10 Abs. 3, § 11, § 12, § 13, § 14, § 16 Z 3, § 16 Z 4, § 16 Z 5, § 16 Z 6, § 16 Z 7, § 16 Z 9, § 17, § 18, § 19, § 21 Abs. 2 Z 4, § 21 Abs. 2 Z 5, § 22 Abs. 2, § 22 Abs. 3, § 22 Abs. 4, § 22 Abs. 5, § 23, § 28 Abs. 2, § 29 Abs. 3, § 33 Abs. 2, § 33 Abs. 3, § 34 Abs. 1, § 35 Abs. 2, § 37, § 41 Abs. 1, § 42, § 43, § 44 Abs. 1, § 44 Abs. 2, § 45, § 47 Z 1, § 49, § 50, § 52 Abs. 2, § 68 Abs. 4, § 68a, § 69 Abs. 1 Z 1, § 69 Abs. 3, § 69 Abs. 4, § 75 Abs. 1, § 78 Abs. 2, § 79, § 79a, § 82 Abs. 1, § 82b, § 87 Z 9, § 87 Z 10, § 88 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2011 treten mit 1. August 2011 in Kraft.
 (8) § 7 Abs. 1 und 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2013 treten mit 1. Jänner 2014 in Kraft.
 (9) § 38 Abs. 4 und § 44c in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft.
+(10) § 67 Abs. 3 und § 68 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 treten mit 20. Juli 2015 in Kraft.
