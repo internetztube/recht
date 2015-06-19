@@ -438,10 +438,10 @@ Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörun
 § 21f. Als Sonderformen können Neue Mittelschulen oder einzelne ihrer Klassen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung geführt werden.
 
 ## § 21g
-<!-- {"label":"§ 21g","id":"NOR40138330","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 21g","id":"NOR40170503","since":"2015-06-19","amended_by":"BGBl. I Nr. 67/2015"} -->
 
 **Lehrer**
-§ 21g. (1) Der Unterricht in den Neuen Mittelschulen ist durch Fachlehrer zu erteilen. Für den Unterricht von Schülern mit sonderpädagogischem Förderbedarf sind entsprechend ausgebildete Lehrer zusätzlich einzusetzen.
+§ 21g. (1) Der Unterricht in den Neuen Mittelschulen ist durch Fachlehrer zu erteilen. Für den Unterricht von Schülern mit sonderpädagogischem Förderbedarf sind entsprechend ausgebildete Lehrer zusätzlich einzusetzen. Weiters können in den Pflichtgegenständen Deutsch, Lebende Fremdsprache und Mathematik sowie bei Bedarf in Pflichtgegenständen eines (schulautonomen) Schwerpunktbereiches entsprechend ausgebildete Lehrer zusätzlich eingesetzt werden.
 (2) Für jede Neue Mittelschule sind ein Leiter und die erforderlichen weiteren Lehrer zu bestellen.
 (3) § 13 Abs. 2a und 3 ist anzuwenden.
 
@@ -1294,7 +1294,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 (3) Die Anzahl der Klassen an öffentlichen Hauptschulen und an privaten Hauptschulen mit Öffentlichkeitsrecht, die als Neue Mittelschule geführt werden, darf ab den Schuljahren 2012/13 660 zusätzliche erste Klassen, 2013/2014 496 zusätzliche erste Klassen und 2014/15 314 zusätzliche erste Klassen im Bundesgebiet nicht überschreiten. Im Schuljahr 2015/16 ist die Neue Mittelschule an den restlichen ersten Klassen der Hauptschule zu führen, sodass mit Beginn des Schuljahres 2018/19 die Hauptschule durch die Neue Mittelschule ersetzt wird.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40169414","since":"2015-03-26","amended_by":"BGBl. I Nr. 38/2015"} -->
+<!-- {"label":"§ 131","id":"NOR40170504","since":"2015-06-19","amended_by":"BGBl. I Nr. 67/2015"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 131. (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1425,6 +1425,7 @@ Verordnungen auf Grund der in Z 1, 2, 3, 5 und 6 genannten Bestimmungen können 
 - 1. § 2 Abs. 1 sowie § 128a Abs. 1 und 4 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
 - 2. § 6 Abs. 4a, § 8 lit. j sublit. aa bis cc und § 42 Abs. 2a treten mit 1. September 2015 in Kraft,
 - 3. (Grundsatzbestimmung) § 13 Abs. 2a tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2015 in Kraft zu setzen.
+(32) (Grundsatzbestimmung) § 21g Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2015 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2015 in Kraft zu setzen.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR40136134","since":"2013-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
