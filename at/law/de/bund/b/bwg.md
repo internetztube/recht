@@ -79,7 +79,7 @@ sofern der Handel nicht für das Privatvermögen erfolgt;
 (2) Auf Kreditinstitute, die keine CRR-Kreditinstitute sind, sind unbeschadet des § 3 die Vorgaben der Verordnung (EU) Nr. 575/2013 und der auf deren Grundlage erlassenen Rechtsakte anzuwenden, so als ob diese Kreditinstitute CRR-Kreditinstitute wären. Werden auf Kreditinstitute, die keine CRR-Kreditinstitute sind, die Vorgaben der Verordnung (EU) Nr. 575/2013 angewandt, sind diese von anderen Kreditinstituten und innerhalb der eigenen Kreditinstitutsgruppe als CRR-Kreditinstitute zu behandeln.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40163700","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
+<!-- {"label":"§ 2","id":"NOR40171374","since":"2015-06-19","amended_by":"BGBl. I Nr. 69/2015"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes sind:
@@ -168,7 +168,7 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 (Anm.: Z 76 aufgehoben durch BGBl. I Nr. 184/2013)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40166923","since":"2015-01-01","amended_by":"BGBl. I Nr. 98/2014"} -->
+<!-- {"label":"§ 3","id":"NOR40171429","since":"2015-06-19","amended_by":"BGBl. I Nr. 69/2015"} -->
 
 **Ausnahmen**
 § 3. (1) Die Bestimmungen dieses Bundesgesetzes und der Verordnung (EU) Nr. 575/2013 finden keine Anwendung auf
@@ -1721,7 +1721,7 @@ Z 4 und 7 finden keine Anwendung auf Institute, deren Bankprüfer gesetzlich zus
   - b) die Form der Ausweisung hereingenommener Mündelgeldspareinlagen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40163730","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
+<!-- {"label":"§ 69","id":"NOR40171376","since":"2015-06-19","amended_by":"BGBl. I Nr. 69/2015"} -->
 
 **XIV. Abschnitt: Aufsicht**
 **Zuständigkeit der FMA**
@@ -2748,7 +2748,7 @@ Die Bestimmungen des VStG bleiben durch diesen Absatz unberührt.
 § 101a. Die von der FMA gemäß § 98 Abs. 1, § 98 Abs. 3 Z 3, § 98 Abs. 5, § 98 Abs. 5a Z 4 bis 10, § 99 Abs. 1 Z 1 und § 99d verhängten Geldstrafen fließen dem Bund zu.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40156184","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 103","id":"NOR40171377","since":"2015-06-19","amended_by":"BGBl. I Nr. 69/2015"} -->
 
 **XXIV. Übergangs- und Schlußbestimmungen**
 **Übergangsbestimmungen**
@@ -3196,12 +3196,12 @@ Haben die zuständigen Behörden eines Mitgliedstaats eine mit diesem Absatz ver
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40168635","since":"2015-02-21","amended_by":"BGBl. I Nr. 34/2015"} -->
+<!-- {"label":"§ 107","id":"NOR40171373","since":"2015-06-19","amended_by":"BGBl. I Nr. 68/2015"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
 (2) § 1 Abs. 4, § 2 Z 6, 7 und 9, § 8 Abs. 1 bis 4, 6 und 7, § 9 bis § 19, § 20 Abs. 8, § 22 Abs. 3 Z 1 lit. b letzter Halbsatz, Z 2 lit. g letzter Halbsatz, Z 6 zweiter und dritter Halbsatz, Z 7 letzter Halbsatz, Abs. 9 und 10, § 23 Abs. 9 Z 3 lit. a und b, § 77 Abs. 4, § 93 Abs. 7, § 94 Abs. 10, § 98 Abs. 2 Z 1 und 2, § 99 Z 1 und 2 und § 103 Z 7, 8 und 9 lit. a sublit. cc treten mit Inkrafttreten des EWR-Abkommens *1), frühestens mit dem 1. Jänner 1994, in Kraft.
-(3) (Anm.: Durch Art. 2 § 2 Abs. 2 Z 49, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt.)
+(Anm.: Abs. 3 wurde durch Art. 2 § 2 Abs. 2 Z 49, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt.)
 (3a) § 97 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 445/1996 tritt mit 1. Jänner 1994 in Kraft.
 (4) § 76 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 22/1995 tritt mit 31. Dezember 1994 in Kraft.
 (5) § 2 Z 5, § 8, § 10 Abs. 8, § 12 Abs. 7, § 14 Abs. 7, § 15 Abs. 2 und 3, § 17 Abs. 2, § 22 Abs. 3 Z 1 lit. b, Z 2 lit. g, Z 6 und 7, Abs. 9 Z 2 und Abs. 10 in der Fassung des Bundesgesetzes BGBl. Nr. 22/1995 treten mit Inkrafttreten des Beitritts zur Europäischen Union *2) in Kraft.
@@ -3233,11 +3233,11 @@ Haben die zuständigen Behörden eines Mitgliedstaats eine mit diesem Absatz ver
 (27) Das Inhaltsverzeichnis hinsichtlich der folgenden Bestimmungen, § 2 Z 57, § 4 Abs. 1, 3 und 5 bis 7, § 5, § 6, § 7 Abs. 1 und 2, § 8 Abs. 1, 2, 3 und 5, § 9 Abs. 2, 3 und 5 bis 8, § 9a Abs. 3 und 4, § 10 Abs. 2 bis 8, § 11 Abs. 1, 3 und 4, § 13 Abs. 2 und 3, § 15, § 16, § 17, § 20 Abs. 1 bis 3 und 5 bis 8, § 21 Abs. 1 und 3, § 22 Abs. 3, 6b, 6c, 7, 9 und 10, § 22b Abs. 4, § 22e Abs. 3 bis 5, § 25 Abs. 1 Z 5, Abs. 7 Z 1 und 2, Abs. 10 Z 9, Abs. 12 und 14, § 26 Abs. 3 Z 1 und 5, § 26a Abs. 4 und 6, § 26b Abs. 2 Z 2 und Abs. 3 bis 7, § 27 Abs. 3 Z 1, Abs. 10 und 11, § 30 Abs. 8 und 8a, § 41 Abs. 5 und 8, § 42 Abs. 3 und 4 Z 1, § 43 Abs. 2, § 44, § 59a Abs. 2, § 60 Abs. 3, § 61 Abs. 2, § 63a, § 65 Abs. 4, § 69, § 69a, § 70, § 70a, § 71 Abs. 1 und 2, § 73, § 74 Abs. 1 bis 3 und 5 bis 8, § 75 Abs. 1 und 3 bis 6, § 76, § 77 Abs. 1, 2, 4 bis 6 und der Entfall von Abs. 8, § 77a Abs. 1, 2 und Abs. 3 Z 1, § 78 Abs. 4, § 79, § 80, der Entfall von § 81, § 82 Abs. 2, 3, 5 und 6, § 83 Abs. 1, § 90 Abs. 2 Z 2 und Abs. 5, § 91, § 92 Abs. 10, § 93 Abs. 3, 9 und 10, § 93a Abs. 8, § 93b Abs. 5, § 93c, § 94 Abs. 1 und 2, § 97 Abs. 1, § 98, § 99, § 99a Abs. 1 und 2 und § 103c Z 1 bis 12, Anlage 2 zu § 43 Teil 1 Z 7 unter dem Strich passivseitig sowie die Anlage zu § 73 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten mit 1. April 2002 in Kraft.
 (28) § 26b Abs. 3 und Abs. 4, § 70 Abs. 1 Z 3 und Z 4 letzter Halbsatz, § 70a Abs. 2, § 77a Abs. 1 erster Satz und § 79 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten nicht in Kraft.
 (29) § 26b Abs. 3 und Abs. 4, § 70 Abs. 1 Z 3 und Z 4 letzter Halbsatz, § 70a Abs. 2, § 77a Abs. 1 erster Satz, § 78 Abs. 8 und 9 und § 79 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2002 treten mit 1. April 2002 in Kraft.
-(30) (Anm.: Durch Art. 2 § 2 Abs. 2 Z 49, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt.)
+(Anm.: Abs. 30 wurde durch Art. 2 § 2 Abs. 2 Z 49, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt.)
 (31) § 1 Abs. 1 Z 20, § 2 Z 58, § 3 Abs. 6, § 5 Abs. 4, § 9 Abs. 1, § 69 und § 70 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2002 treten mit 2. April 2002 in Kraft und § 103 Z 21 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2002 tritt mit 2. April 2002 außer Kraft.
 (32) § 1 Abs. 1 Z 21, § 2 Z 59, § 3 Abs. 6 und 7, § 5 Abs. 5, § 69, § 70 Abs. 4, § 93 Abs. 2a Z 3 und 4 und § 93 Abs. 3d Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 treten mit 1. Juli 2002 in Kraft.
 (33) Die Bestimmungen der §§ 30 Abs. 2a und 5 sowie 73 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2002 treten mit 1. September 2002 in Kraft.
-(34) (Anm.: wurde nicht vergeben)
+(Anm.: Abs. 34 wurde nicht vergeben)
 (35) Das Inhaltsverzeichnis hinsichtlich der folgenden Bestimmungen, § 4 Abs. 6, die Überschrift zum X. Abschnitt, die Überschrift zu § 39, § 39 Abs. 3, die Überschrift zu § 40, § 40 Abs. 1, 8 und 9, § 41 Abs. 1 Z 2 und 3, § 44 Abs. 1 und § 99 Z 17, in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2003 treten mit 15. Juni 2003 in Kraft.
 (36) § 40 Abs. 2 und 2a treten in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2003 mit 1. Oktober 2003 in Kraft.
 (37) Das Inhaltsverzeichnis hinsichtlich der folgenden Bestimmungen, § 1 Abs. 1 Z 22 und 23, der Entfall von § 1 Abs. 2 Z 2, § 1 Abs. 3, § 3 Abs. 1 Z 8 und 9 und Abs. 5 Z 2, § 4 Abs. 3 Z 6 und 7, § 35 Abs. 3, § 69 Z 3 bis 5, § 69a Abs. 8, § 70 Abs. 10, § 73 Abs. 1 Z 13 und 14 und Abs. 2, § 94 Abs. 1, § 98 Abs. 3 Z 11a, § 103 Z 1 und der Entfall von § 103 Z 2 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2003 treten mit 1. Jänner 2004 in Kraft.
@@ -3297,6 +3297,7 @@ Haben die zuständigen Behörden eines Mitgliedstaats eine mit diesem Absatz ver
 (84) § 3 Abs. 2, Abs. 2a, Abs. 4a und Abs. 7 lit. c, § 9 Abs. 7, § 15 Abs. 1, § 27a, § 30a Abs. 5, 5a, 6, 8 und 10, § 57 Abs. 5, § 63 Abs. 4 Z 2, § 69a Abs. 1, Abs. 2 und Abs. 4a, § 70 Abs. 4, Abs. 4b Z 2, Abs. 4c und Abs. 4d Z 2, § 73a, § 74 Abs. 4, § 82 Abs. 7, § 98 Abs. 5 Z 3 und § 103q Z 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2014 treten mit 1. Jänner 2015 in Kraft. Das Inhaltsverzeichnis hinsichtlich der §§ 71a und § 71b, sowie die §§ 22 Abs. 1 Z 3, 71a samt Überschrift und 71b treten mit Ablauf des 31. Dezember 2014 außer Kraft.
 (85) § 21 Abs. 4 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2015 tritt mit Ablauf des Tages seiner Kundmachung im Bundesgesetzblatt, jedoch frühestens mit 27. März 2015, in Kraft. Die Daten, die ab diesem Zeitpunkt im von der FMA nicht mehr weiterzuführenden dezentralen Gewerberegister für die Tätigkeit von Kreditinstituten als Versicherungsvermittler bereits vorhanden sind, sind von der FMA oder auf Veranlassung der FMA bis spätestens zwei Monate nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 18/2015 in das GISA zu übertragen. Die FMA hat das dezentrale Gewerberegister für die Tätigkeit von Kreditinstituten als Versicherungsvermittler nach dem Ablauf von zwei Monaten nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 18/2015 aufzulassen.
 (86) § 30d Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
+(87) § 3 Abs. 4a Z 1, § 3 Abs. 7 lit. c, § 5 Abs. 1 Z 9a lit. a sublit. bb, § 28a Abs. 5 Z 5 lit. a sublit. bb, § 43 Abs. 1 und 1a, § 54a, § 63 Abs. 3a, § 64, § 65 Abs. 2 Z 1 und § 93 Abs. 5 Z 6 lit. e und Z 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 treten mit 20. Juli 2015 in Kraft. § 64 Abs. 5 tritt mit Ablauf des 19. Juli 2015 außer Kraft. Die Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 sind auf Unterlagen der Rechnungslegung erstmalig für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen. Auf Unterlagen der Rechnungslegung für Geschäftsjahre, die vor dem 1. Jänner 2016 begonnen haben, sind weiterhin die Bestimmungen in der Fassung vor dem Bundesgesetz BGBl. I Nr. 68/2015 anzuwenden, wobei in diesen Fällen bei Verweisen auf Bestimmungen des UGB das UGB in der Fassung vor dem Bundesgesetz BGBl. I Nr. 22/2015 anzuwenden ist.
 ______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
@@ -3314,7 +3315,7 @@ ______________
 - 6. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40168636","since":"2015-02-21"} -->
+<!-- {"label":"Art. 1","id":"NOR40171378","since":"2015-06-19"} -->
 
 **Artikel 1**
 **Umsetzung von Richtlinien der Europäischen Union**
