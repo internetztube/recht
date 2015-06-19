@@ -249,7 +249,7 @@ Anm. 1: Artikel 3 Z 8 der Novelle BGBl. I Nr. 40/2014 lautet: „In § 11 Abs. 1
 - 10. im Übrigen der Bundeskanzler.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40163096","since":"2014-07-10","amended_by":"BGBl. I Nr. 46/2014"} -->
+<!-- {"label":"§ 22","id":"NOR40171008","since":"2015-06-19","amended_by":"BGBl. I Nr. 66/2015"} -->
 
 § 22. (1) Dieses Bundesgesetz sowie die Anlage A treten mit 1. Jänner 2002 in Kraft. Das Bundesmuseen-Gesetz, BGBl. I Nr. 115/1998, in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit Ablauf des 31. Dezember 2001 außer Kraft.
 (2) Die §§ 5 Abs. 4 und 15 Abs. 1 sowie die Anlage A in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 treten mit 1. Jänner 2005 in Kraft.
@@ -260,6 +260,7 @@ Anm. 1: Artikel 3 Z 8 der Novelle BGBl. I Nr. 40/2014 lautet: „In § 11 Abs. 1
 (7) § 5 Abs. 4 erster Satz, § 11a, die Überschrift zu Abschnitt 3 und § 14 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2012, BGBl. I Nr. 112/2011, treten mit 1. Jänner 2012 in Kraft.
 (8) § 1 Z 2, § 2 Abs. 3, § 3 Abs. 1 bis 3, § 5 Abs. 1, 4, 5 und 7, § 6 Abs. 1, 3 und 4, § 7 Abs. 1 bis 3, § 8 Abs. 1, § 10 Abs. 2 und 6, § 11 Abs. 1 und 2, § 12a und § 21 sowie die Anlage A in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, treten mit Ablauf des Tages der Kundmachung in Kraft.
 (8) § 10 Abs. 12 und 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 tritt mit 1. Jänner 2015 in Kraft.
+(9) § 1 Z 6, § 4 Abs. 1 und § 16 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2015 treten mit 1. Juli 2015 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40162295","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
