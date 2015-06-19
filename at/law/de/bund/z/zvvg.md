@@ -1,0 +1,262 @@
+---
+title: "Zentralverwahrer-Vollzugsgesetz"
+short: "ZvVG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 69/2015"
+source_id: "20009202"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Zentralverwahrer-Vollzugsgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40171379","since":"2015-06-19"} -->
+
+**1. Teil**
+**Zentralverwahrer**
+**Zuständige Behörde**
+§ 1. (1) Die FMA ist die für Österreich zuständige Behörde gemäß Art. 11 Abs. 1 der Verordnung (EU) Nr. 909/2014 zur Verbesserung der Wertpapierlieferungen und -abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012, ABl. Nr. L 257 vom 28.08.2014 S. 1, und nimmt die den zuständigen Behörden gemäß Art. 11 Abs. 1 der Verordnung (EU) Nr. 909/2014 zukommenden Aufgaben und Befugnisse wahr und hat die Einhaltung der Vorschriften dieses Bundesgesetzes und der Verordnung (EU) Nr. 909/2014 zu überwachen.
+(2) Die FMA und die Oesterreichische Nationalbank arbeiten zur wirksamen Erfüllung ihrer jeweiligen Aufgaben nach Maßgabe dieses Bundesgesetzes eng zusammen. § 79 Abs. 1 bis 4a, 4b Z 4 und Abs. 5 des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, ist mit der Maßgabe anzuwenden, dass die dort für den Bereich der Bankenaufsicht geregelten Aufgaben der Oesterreichischen Nationalbank für die Zwecke dieses Bundesgesetzes für den Bereich der Aufsicht über Zentralverwahrer gelten.
+(3) Die FMA hat bei der Vollziehung dieses Bundesgesetzes und der Verordnung (EU) Nr. 909/2014 der europäischen Konvergenz der Aufsichtsinstrumente und Aufsichtsverfahren Rechnung zu tragen. Zu diesem Zweck hat die FMA die Leitlinien, Empfehlungen und anderen von der ESMA (European Securities and Markets Authority) beschlossenen Maßnahmen im Anwendungsbereich der Verordnung (EU) Nr. 909/2014 anzuwenden. Die FMA kann von diesen Leitlinien und Empfehlungen abweichen, sofern dafür ein berechtigter Grund, insbesondere Widerspruch zu bundesgesetzlichen Vorschriften, vorliegt.
+(4) Die Aufgaben, Rechte und Pflichten der Oesterreichischen Nationalbank im Bereich der Zahlungssystemaufsicht nach § 44a des Nationalbankgesetzes 1984 – NBG, BGBl. Nr. 50/1984, bleiben von den Bestimmungen dieses Bundesgesetzes unberührt.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40171380","since":"2015-06-19"} -->
+
+**Aufsicht**
+§ 2. (1) Die FMA ist im Rahmen der Überwachung der Einhaltung der Vorschriften dieses Bundesgesetzes und der Verordnung (EU) Nr. 909/2014 durch Zentralverwahrer jederzeit berechtigt:
+- 1. in die Bücher, Schriftstücke und Datenträger eines Zentralverwahrers Einsicht zu nehmen und Kopien von ihnen zu erhalten,
+- 2. von einem Zentralverwahrer und seinen Organen Auskünfte zu verlangen, Personen vorzuladen und zu befragen,
+- 3. durch Wirtschaftsprüfer und Wirtschaftsprüfungsgesellschaften oder durch sonstige Sachverständige Vor-Ort-Prüfungen durchzuführen,
+- 4. die Oesterreichische Nationalbank mit der Prüfung eines Zentralverwahrers zu beauftragen; die Kompetenz der Oesterreichischen Nationalbank zur Vor-Ort-Prüfung im Bereich der Aufsicht über Zentralverwahrer erstreckt sich dabei umfassend auf die Prüfung aller Geschäftsfelder und aller Risikoarten; die Oesterreichische Nationalbank hat dafür zu sorgen, dass sie über ausreichende personelle und organisatorische Ressourcen zur Durchführung der genannten Prüfungen verfügt; die FMA ist berechtigt, eigene Mitarbeiter an Prüfungen der Oesterreichischen Nationalbank teilnehmen zu lassen,
+- 5. von einem Zentralverwahrer bereits existierende Aufzeichnungen von Telefongesprächen und Datenübermittlungen anzufordern oder
+- 6. von den Abschlussprüfern eines Zentralverwahrers Auskünfte einzuholen.
+(2) Bei einer Prüfung gemäß Abs. 1 Z 3 und 4 sind die Prüfungsorgane mit einem schriftlichen Prüfungsauftrag zu versehen und haben sich vor Beginn der Prüfung unaufgefordert auszuweisen sowie den Prüfungsauftrag vorzuweisen. Im Übrigen ist § 71 Abs. 1 bis 6 BWG anzuwenden. Hinsichtlich der Zusammenarbeit der FMA mit der Oesterreichischen Nationalbank und der Vornahme von Prüfungen durch diese sind § 70 Abs. 1a bis 1c und § 79 Abs. 1 bis 4a, 4b Z 4 und Abs. 5 BWG anzuwenden.
+(3) Zur Abwendung einer Gefahr für die Erfüllung der Verpflichtungen eines Zentralverwahrers kann die FMA befristete Maßnahmen durch Bescheid anordnen, die spätestens 18 Monate nach Wirksamkeitsbeginn außer Kraft treten. Die FMA kann durch Bescheid insbesondere:
+- 1. Kapital- und Gewinnentnahmen sowie Kapital- und Gewinnausschüttungen ganz oder teilweise untersagen;
+- 2. eine fachkundige Aufsichtsperson (Regierungskommissär) bestellen, die dem Berufsstand der Rechtsanwälte oder der Wirtschaftsprüfer angehört; die Aufsichtsperson, der alle Rechte gemäß § 2 Abs. 1 zustehen, hat
+  - a) diesem Rechtsträger alle Geschäfte zu untersagen, die geeignet sind, die obige Gefahr zu vergrößern, und
+  - b) im Falle, dass dem Zentralverwahrer die Fortführung der Geschäfte ganz oder teilweise untersagt wurde, einzelne Geschäfte zu erlauben, die die obige Gefahr nicht vergrößern;
+- 3. Geschäftsleitern des Zentralverwahrers unter gleichzeitiger Verständigung des zur Bestellung der Geschäftsleiter zuständigen Organs die Führung des Unternehmens ganz oder teilweise untersagen; das zuständige Organ hat binnen eines Monats die entsprechende Anzahl von Geschäftsleitern neu zu bestellen; die Bestellung bedarf zu ihrer Rechtswirksamkeit der Zustimmung der FMA, die zu versagen ist, wenn die neu bestellten Geschäftsleiter nicht geeignet scheinen, eine Abwendung der obigen Gefahr herbeiführen zu können;
+- 4. die Fortführung des Geschäftsbetriebes ganz oder teilweise untersagen.
+(4) Die FMA kann auf Antrag des Regierungskommissärs einen Stellvertreter bestellen, wenn und solange dies aus wichtigen Gründen, insbesondere wegen vorübergehender Verhinderung des Regierungskommissärs, erforderlich ist. Für die Bestellung des Stellvertreters sowie für dessen Rechte und Pflichten sind die für den Regierungskommissär geltenden Bestimmungen anzuwenden. Der Regierungskommissär kann sich mit Genehmigung der FMA zur Erfüllung seiner Aufgaben fachlich geeigneter Personen bedienen, soweit dies nach Umfang und Schwierigkeit der Aufgaben erforderlich ist. Die Genehmigung der FMA hat diese Personen namentlich zu benennen und ist auch dem Zentralverwahrer zuzustellen. Diese Personen handeln auf Weisung und im Namen des Regierungskommissärs oder seines Stellvertreters.
+(5) Die FMA hat vom Österreichischen Rechtsanwaltskammertag und von der Kammer der Wirtschaftstreuhänder Meldungen über geeignete Regierungskommissäre einzuholen. Ist ein Regierungskommissär gemäß Abs. 3 Z 2 oder ein Stellvertreter gemäß Abs. 4 zu bestellen und ist keine Bestellung auf Grund dieser Meldungen möglich, so hat die FMA die nach dem Sitz des Zentralverwahrers zuständige Rechtsanwaltskammer oder die Kammer der Wirtschaftstreuhänder zu benachrichtigen, damit diese einen fachlich geeigneten Rechtsanwalt oder Wirtschaftsprüfer als Regierungskommissär namhaft machen. Bei Gefahr in Verzug kann die FMA
+- 1. einen Rechtsanwalt oder
+- 2. einen Wirtschaftsprüfer
+vorläufig als Regierungskommissär bestellen. Diese Bestellung tritt mit der Bestellung eines Rechtsanwaltes oder Wirtschaftsprüfers gemäß dem ersten Satz oder gemäß Abs. 3 Z 2 außer Kraft.
+(6) Dem Regierungskommissär ist von der FMA eine Vergütung (Funktionsgebühr) zu leisten, die in einem angemessenen Verhältnis zu der mit der Aufsicht verbundenen Arbeit und den Aufwendungen hiefür steht. Der Regierungskommissär ist zur Rechnungslegung über das jeweils vorangegangene Quartal sowie nach Beendigung seiner Tätigkeit berechtigt. Die FMA hat die Vergütung unverzüglich nach Rechnungsprüfung zu leisten.
+(7) Bescheide, mit denen Geschäftsleitern die Führung eines Zentralverwahrers ganz oder teilweise untersagt wird (Abs. 3 Z 3 und Abs. 8), sind, wie auch eine allfällige Aufhebung dieser Maßnahme, von der FMA dem Firmenbuchgericht zur Eintragung in das Firmenbuch zu übermitteln.
+(8) Verletzt ein Zentralverwahrer Bestimmungen dieses Bundesgesetzes, einer aufgrund dieses Bundesgesetzes erlassenen Verordnung oder der Verordnung (EU) Nr. 909/2014, so kann die FMA
+- 1. dem Zentralverwahrer unter Androhung einer Zwangsstrafe auftragen, den rechtmäßigen Zustand binnen jener Frist herzustellen, die im Hinblick auf die Umstände des Falles angemessen ist;
+- 2. im Wiederholungs- oder Fortsetzungsfall den Geschäftsleitern des Zentralverwahrers die Geschäftsführung ganz oder teilweise untersagen, es sei denn, dass dies nach Art und Schwere des Verstoßes unangemessen wäre und die Wiederherstellung des rechtmäßigen Zustandes durch nochmaliges Vorgehen gemäß Z 1 erwartet werden kann; in diesem Fall ist die erstverhängte Zwangsstrafe zu vollziehen und der Auftrag unter Androhung einer höheren Zwangsstrafe zu wiederholen.
+(9) Die FMA kann mit Behörden und Zentralbanken aus Drittstaaten zusammenarbeiten, die eine Aufgabe wahrnehmen, die derjenigen einer zuständigen Behörde gemäß Art. 10 der Verordnung (EU) Nr. 909/2014 oder derjenigen einer betreffenden Behörde gemäß Art. 12 der Verordnung (EU) Nr. 909/2014 entspricht. Diese Zusammenarbeit einschließlich des Austausches von Informationen ist zulässig, soweit sie Aufgaben einer zuständigen Behörde oder einer betreffenden Behörde oder entsprechende Aufgaben einer Behörde oder Zentralbank aus einem Drittstaat betreffen; diese Aufgabenbereiche umfassen insbesondere die Zulassung und Beaufsichtigung von Zentralverwahrern gemäß Art. 2 Abs. 1 Nr. 1 der Verordnung (EU) Nr. 909/2014 ebenso wie von Drittland-Zentralverwahrern gemäß Art. 2 Abs. 1 Nr. 2 der Verordnung (EU) Nr. 909/2014 sowie die Verfolgung von Verwaltungsübertretungen. Die FMA kann ausschließlich für die Zwecke der Zusammenarbeit nach diesem Absatz von ihren Befugnissen Gebrauch machen; dies gilt auch dann, wenn der Zusammenarbeit ein Ermittlungsverfahren im Drittstaat wegen eines Verhaltens zugrunde liegt, das keinen Verstoß gegen eine in Österreich geltende Vorschrift darstellt.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40171381","since":"2015-06-19"} -->
+
+**Bestimmungen zur Sanierungs- und Abwicklungsplanung**
+§ 3. (1) Ein Zentralverwahrer hat der FMA
+- 1. einen Sanierungsplan gemäß Art. 22 Abs. 2 der Verordnung (EU) Nr. 909/2014 vorzulegen,
+  - a) der alle Angaben zu enthalten hat, die eine Fortführung seiner kritischen Tätigkeiten gewährleisten, und
+  - b) der, soweit dem Zentralverwahrer eine Genehmigung gemäß Art. 54 Abs. 3 der Verordnung (EU) Nr. 909/2014 erteilt ist, zusätzlich alle Angaben zu enthalten hat, die eine Fortführung seiner kritischen Tätigkeiten auch dann gewährleisten, wenn sich in Folge der Erbringung bankartiger Nebendienstleistungen Liquiditäts- oder Kreditrisiken ergeben,
+- 2. einen Abwicklungsplan gemäß Art. 22 Abs. 3 der Verordnung (EU) Nr. 909/2014 vorzulegen, der alle Angaben enthält, die eine Fortführung seiner kritischen Kernaufgaben sicherstellen,
+- 3. einen Notfallsanierungsplan gemäß Art. 45 Abs. 3 der Verordnung (EU) Nr. 909/2014 vorzulegen, der alle Angaben enthält, die bei Ereignissen, die ein beträchtliches Risiko einer Beeinträchtigung des Geschäftsbetriebs bergen, die Aufrechterhaltung der Dienstleistungen, die rasche Wiederherstellung des Geschäftsbetriebs und die Erfüllung seiner Pflichten gewährleisten.
+(2) Ein benanntes Kreditinstitut gemäß § 2 Z 34a BWG hat in einen vorzulegenden Sanierungsplan gemäß Art. 54 Abs. 4 lit. g der Verordnung (EU) Nr. 909/2014 alle Angaben aufzunehmen, die die Fortführung seiner kritischen Tätigkeiten auch dann gewährleisten, wenn sich als Folge des Erbringens bankartiger Nebendienstleistungen Liquiditäts- oder Kreditrisiken ergeben.
+(3) Die FMA hat durch Verordnung die Mindestinhalte festzulegen, die
+- 1. ein Sanierungsplan jedenfalls enthalten muss, um eine Fortführung der kritischen Tätigkeiten eines Zentralverwahrers zu gewährleisten,
+- 2. ein Sanierungsplan eines Zentralverwahrers, dem eine Genehmigung gemäß Art. 54 Abs. 3 der Verordnung (EU) Nr. 909/2014 zur Erbringung bankartiger Nebendienstleistungen durch dieselbe juristische Person erteilt ist, neben den Inhalten gemäß Z 1 jedenfalls beinhalten muss, um die Fortführung seiner kritischen Tätigkeiten auch dann zu gewährleisten, wenn sich als Folge der Erbringung bankartiger Nebendienstleistungen Liquiditäts- oder Kreditrisiken ergeben,
+- 3. ein Abwicklungsplan enthalten muss, um eine Fortführung der kritischen Kernaufgaben eines Zentralverwahrers sicherzustellen,
+- 4. ein Notfallsanierungsplan enthalten muss, um bei Ereignissen, die ein beträchtliches Risiko einer Beeinträchtigung des Geschäftsbetriebs bergen, die Aufrechterhaltung der Dienstleistungen, die rasche Wiederherstellung des Geschäftsbetriebs und die Erfüllung der Pflichten eines Zentralverwahrers zu gewährleisten,
+- 5. ein Sanierungsplan eines benannten Kreditinstituts gemäß § 2 Z 34a BWG jedenfalls enthalten muss, um die Fortführung seiner kritischen Tätigkeiten auch dann zu gewährleisten, wenn sich als Folge des Erbringens bankartiger Nebendienstleistungen Liquiditäts- oder Kreditrisiken ergeben.
+Die Verordnungen gemäß Z 2 und 5 haben einen gemäß dem Sanierungs- und Abwicklungsgesetz – BaSAG, BGBl. I Nr. 98/2014, zu erstellenden Sanierungsplan zu berücksichtigen. Die Verordnung gemäß Z 3 hat die Größe und die Systemrelevanz sowie die Art, den Umfang und die Komplexität der Geschäfte des Zentralverwahrers und ferner einen etwaigen gemäß BaSAG zu erstellenden Abwicklungsplan zu berücksichtigen. Die Verordnung gemäß Z 4 ist nur vorbehaltlich der gemäß Art. 45 Abs. 7 der Verordnung (EU) Nr. 909/2014 zu erlassenden technischen Regulierungsstandards zu erlassen.
+(4) Die FMA kann von einem Zentralverwahrer und einem benannten Kreditinstitut gemäß § 2 Z 34a BWG unter Berücksichtigung der Vorgaben gemäß Abs. 3 die Nachbesserung eines Sanierungsplans, eines Abwicklungsplans oder eines Notfallsanierungsplans verlangen, wenn sie Zweifel hat, dass der vorgelegte Plan richtig oder wirksam ist, um die in Abs. 1 oder 2 genannten Ziele zu erreichen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40171382","since":"2015-06-19"} -->
+
+**Strafbestimmungen**
+§ 4. (1) Wer
+- 1. entgegen Art. 16 oder 25 der Verordnung (EU) Nr. 909/2014 Dienstleistungen gemäß den Abschnitten A oder B des Anhangs der Verordnung (EU) Nr. 909/2014 ohne die erforderliche Berechtigung erbringt oder
+- 2. als Verantwortlicher (§ 9 des Verwaltungsstrafgesetzes 1991 – VStG, BGBl. Nr. 52/1991) eines Zentralverwahrers
+  - a) gegen die Verpflichtung gemäß Art. 47 Abs. 1 der Verordnung (EU) Nr. 909/2014 verstößt, über eine ausreichende Eigenkapitalausstattung zu verfügen, oder gegen daran anknüpfende Verpflichtungen gemäß der aufgrund Art. 47 Abs. 3 der Verordnung (EU) Nr. 909/2014 erlassenen technischen Regulierungsstandards verstößt;
+  - b) die organisatorischen Anforderungen gemäß den Art. 26 bis 30 der Verordnung (EU) Nr. 909/2014 nicht erfüllt, oder gegen daran anknüpfende Verpflichtungen gemäß der aufgrund Art. 26 Abs. 8 oder Art. 29 Abs. 3 der Verordnung (EU) Nr. 909/2014 erlassenen technischen Regulierungsstandards verstößt;
+  - c) die Wohlverhaltensregeln gemäß den Art. 32 bis 35 der Verordnung (EU) Nr. 909/2014 nicht einhält, oder gegen daran anknüpfende Verpflichtungen gemäß der aufgrund Art. 33 Abs. 5 der Verordnung (EU) Nr. 909/2014 erlassenen technischen Regulierungsstandards verstößt;
+  - d) die Anforderungen an Zentralverwahrer-Dienstleistungen gemäß den Art. 37 bis 41 der Verordnung (EU) Nr. 909/2014 nicht erfüllt, oder gegen daran anknüpfende Verpflichtungen gemäß der aufgrund Art. 37 Abs. 4 der Verordnung (EU) Nr. 909/2014 erlassenen technischen Regulierungsstandards verstößt;
+  - e) die aufsichtsrechtlichen Anforderungen gemäß den Art. 43 bis 47 der Verordnung (EU) Nr. 909/2014 nicht erfüllt, oder gegen daran anknüpfende Verpflichtungen gemäß der aufgrund Art. 48 Abs. 7, Art. 46 Abs. 6 oder Art. 47 Abs. 3 der Verordnung (EU) Nr. 909/2014 erlassenen technischen Regulierungsstandards verstößt;
+  - f) die Anforderungen an Zentralverwahrer-Verbindungen gemäß Art. 48 der Verordnung (EU) Nr. 909/2014 nicht erfüllt,
+  - g) missbräuchlich verweigert, gemäß den Art. 49 bis 53 der Verordnung (EU) Nr. 909/2014 Zugang zu gewähren, oder gegen daran anknüpfende Verpflichtungen gemäß der aufgrund Art. 49 Abs. 5, Art. 52 Abs. 3 oder Art. 53 Abs. 4 der Verordnung (EU) Nr. 909/2014 erlassenen technischen Regulierungsstandards verstößt oder
+  - h) die Zulassung gemäß Art. 16 oder die Genehmigung gemäß Art. 54 der Verordnung (EU) Nr. 909/2014 durch falsche Angaben herbeigeführt oder auf andere rechtswidrige Weise erschlichen hat;
+begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 5 Millionen Euro oder bis zum Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, zu bestrafen.
+(2) Wer als Verantwortlicher (§ 9 VStG) eines Zentralverwahrers
+- 1. gegen die Verpflichtungen gemäß Art. 6 Abs. 3 und 4 der Verordnung (EU) Nr. 909/2014 verstößt, erforderliche Maßnahmen zur Verhinderung von gescheiterten Abwicklungen zu setzen oder
+- 2. gegen die Verpflichtungen gemäß Art. 7 Abs. 1 bis 3, 9 und 10 der Verordnung (EU) Nr. 909/2014 verstößt, erforderliche Maßnahmen gegen gescheiterte Abwicklungen zu setzen,
+begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 150 000 Euro zu bestrafen.
+(3) Zur Verfolgung der in Abs. 1 Z 1 genannten Übertretungen kann die FMA unbeschadet der Anwendung des § 2 Abs. 1 die in § 22b des Finanzmarktaufsichtsbehördengesetz – FMABG, BGBl. I Nr. 97/2001, angeführten Befugnisse ausüben.
+(4) Die von der FMA gemäß diesem Bundesgesetz verhängten Geldstrafen fließen dem Bund zu.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40171383","since":"2015-06-19"} -->
+
+**Strafbestimmungen betreffend juristische Personen**
+§ 5. (1) Die FMA kann Geldstrafen gegen juristische Personen verhängen, wenn natürliche Personen, die entweder allein oder als Teil eines Organs der juristischen Person gehandelt haben und eine Führungsposition innerhalb der juristischen Person aufgrund
+- 1. der Befugnis zur Vertretung der juristischen Person,
+- 2. der Befugnis, Entscheidungen im Namen der juristischen Person zu treffen, oder
+- 3. einer Kontrollbefugnis innerhalb der juristischen Person
+innehaben, gegen die in § 4 angeführten Verpflichtungen verstoßen haben, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet.
+(2) Juristische Personen können wegen Verstößen gegen die in § 4 angeführten Pflichten auch verantwortlich gemacht werden, wenn mangelnde Überwachung oder Kontrolle durch eine in Abs. 1 genannte Person die Begehung dieser Verstöße durch eine für die juristische Person tätige Person ermöglicht hat.
+(3) Die Geldstrafe gemäß Abs. 1 oder 2 beträgt bis zu 20 Millionen Euro oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, oder bis zu 10 vH des jährlichen Gesamtumsatzes gemäß Abs. 4.
+(4) Der jährliche Gesamtumsatz gemäß Abs. 3 bestimmt sich im Falle einer juristischen Person gemäß Art. 63 Abs. 2 lit. g der Verordnung (EU) Nr. 909/2014. Soweit die FMA die Grundlagen für den jährlichen Gesamtumsatz nicht ermitteln oder berechnen kann, hat sie diese zu schätzen. Dabei sind alle Umstände zu berücksichtigen, die für die Schätzung von Bedeutung sind.
+(5) Die FMA kann von der Bestrafung eines Verantwortlichen gemäß § 9 VStG absehen, wenn für denselben Verstoß bereits eine Verwaltungsstrafe gegen die juristische Person verhängt wird und keine besonderen Umstände vorliegen, die einem Absehen von der Bestrafung entgegenstehen.
+(6) Die von der FMA gemäß diesem Bundesgesetz verhängten Geldstrafen fließen dem Bund zu.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40171384","since":"2015-06-19"} -->
+
+**Wirksame Ahndung von Verstößen**
+§ 6. Bei der Festsetzung der Art der Sanktion oder Maßnahme wegen Verstößen gegen die Bestimmungen dieses Bundesgesetzes oder der Verordnung (EU) Nr. 909/2014 sowie bei der Bemessung der Höhe einer Geldstrafe sind, soweit angemessen, insbesondere die in Art. 64 der Verordnung (EU) Nr. 909/2014 genannten Umstände zu berücksichtigen. Die Bestimmungen des VStG bleiben davon unberührt.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40171385","since":"2015-06-19"} -->
+
+**Meldung von Verstößen**
+§ 7. (1) Zentralverwahrer haben über angemessene Verfahren zu verfügen, die es ihren Mitarbeitern unter Wahrung der Vertraulichkeit ihrer Identität ermöglichen, betriebsinterne Verstöße gegen die Bestimmungen dieses Bundesgesetzes oder gegen auf Grund dieses Bundesgesetzes erlassene Verordnungen oder Bescheide, gegen die Bestimmungen der Verordnung (EU) Nr. 909/2014 oder eines auf Basis dieser Verordnung erlassenen Bescheides an eine geeignete Stelle zu melden. Die Verfahren müssen den Anforderungen von Art. 65 Abs. 2 lit. b, c und d der Verordnung (EU) Nr. 909/2014 entsprechen.
+(2) Die FMA hat über die in Art. 65 Abs. 2 der Verordnung (EU) Nr. 909/2014 genannten wirksamen Mechanismen zu verfügen, die dazu ermutigen, Verstöße oder den Verdacht eines Verstoßes gegen die Bestimmungen dieses Bundesgesetzes oder gegen auf Grund dieses Bundesgesetzes erlassene Verordnungen oder Bescheide, gegen die Bestimmungen der Verordnung (EU) Nr. 909/2014 oder eines auf Basis dieser Verordnung erlassenen Bescheides anzuzeigen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40171386","since":"2015-06-19"} -->
+
+**Meldung an die ESMA**
+§ 8. Die FMA hat der ESMA jährlich eine zusammenfassende Information über alle gemäß § 4 Abs. 1 verhängten Verwaltungssanktionen und andere Maßnahmen zu übermitteln.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40171387","since":"2015-06-19"} -->
+
+**Besondere Verfahrensbestimmungen**
+§ 9. (1) Bei Verwaltungsstrafverfahren gemäß § 4 Abs. 1, § 4 Abs. 2 und § 13 Abs. 1 gilt anstelle der Verjährungsfrist des § 31 Abs. 1 VStG eine Verjährungsfrist von 18 Monaten.
+(2) Für die Vollstreckung eines Bescheides nach diesem Bundesgesetz oder der Verordnung (EU) Nr. 909/2014 tritt an die Stelle des in § 5 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1991 (VVG), BGBl. Nr. 53/1991, vorgesehenen Betrags der Betrag von 30 000 Euro.
+(3) Bescheide in Verfahren gemäß §§ 1, 2 und 3 in Verbindung mit Titel III Kapitel I Abschnitte 2 und 3 der Verordnung (EU) Nr. 909/2014 gelten mit Hinterlegung bei der FMA ohne vorhergehenden Zustellversuch als im Sinne der Verordnung (EU) Nr. 909/2014 erlassen. Gegenüber den Bescheidadressaten bleiben die an die Zustellung gebundenen Fristen nach den allgemeinen Verwaltungsverfahrensvorschriften und die Regeln des Zustellgesetzes – ZustG, BGBl. Nr. 200/1982, unberührt.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40171388","since":"2015-06-19"} -->
+
+**Veröffentlichung von Maßnahmen und Sanktionen**
+§ 10. (1) Die FMA hat bei von ihr getroffenen Maßnahmen sowie Sanktionen wegen Verstößen gegen Bestimmungen dieses Bundesgesetzes oder der Verordnung (EU) Nr. 909/2014 den Namen der natürlichen Person, des Zentralverwahrers oder der sonstigen juristischen Personen, an die oder den sich die getroffenen Maßnahmen sowie Sanktionen richten, unter Anführung der Art und des Charakters des zu Grunde liegenden Verstoßes im Internet bekannt zu machen, nachdem die betreffende Person über die Entscheidung, mit der die Maßnahme oder Sanktion verhängt wurde, unterrichtet wurde (Veröffentlichung). Die Veröffentlichung ist auch um jede gerichtliche dem Grunde nach bestätigende Entscheidung zu ergänzen.
+(2) Ist die FMA nach einer fallbezogenen Bewertung der Verhältnismäßigkeit der Bekanntmachung der betreffenden Angaben zu der Ansicht gelangt, dass die Bekanntmachung der Identität der juristischen Personen oder der personenbezogenen Daten der natürlichen Personen unverhältnismäßig wäre, oder würde die Bekanntmachung die Stabilität der Finanzmärkte oder laufende Ermittlungen gefährden, so kann die FMA entweder
+- 1. die Entscheidung, mit der die Sanktion oder andere Maßnahme verhängt wird, erst dann bekanntmachen, wenn die Gründe für ihre Nichtbekanntmachung weggefallen sind, oder
+- 2. die Entscheidung, mit der die Sanktion oder andere Maßnahme verhängt wird, im Einklang mit dem nationalen Recht in anonymisierter Form bekanntmachen, wenn diese anonymisierte Bekanntmachung einen wirksamen Schutz der personenbezogenen Daten gewährleistet, oder
+- 3. davon absehen, die Entscheidung, mit der die Sanktion oder andere Maßnahme verhängt wird, bekanntzumachen, wenn die Möglichkeiten gemäß Z 1 oder 2 ihrer Ansicht nach nicht ausreichen, um zu gewährleisten, dass
+  - a) die Stabilität der Finanzmärkte nicht gefährdet wird oder
+  - b) bei Maßnahmen, die als geringfügig angesehen werden, bei einer Bekanntmachung solcher Entscheidungen die Verhältnismäßigkeit gewahrt ist.
+Wird entschieden, eine Sanktion oder eine andere Maßnahme in anonymisierter Form bekanntzumachen, kann die Bekanntmachung der einschlägigen Angaben um einen angemessenen Zeitraum aufgeschoben werden, wenn davon auszugehen ist, dass die Gründe für eine anonymisierte Bekanntmachung im Laufe dieses Zeitraums wegfallen werden.
+(3) Der von der Veröffentlichung Betroffene kann eine Überprüfung der Rechtmäßigkeit der Veröffentlichung gemäß Abs. 1 in einem bescheidmäßig zu erledigenden Verfahren bei der FMA beantragen. Die FMA hat diesfalls die Einleitung eines solchen Verfahrens in gleicher Weise bekannt zu machen. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Veröffentlichung festgestellt, so hat die FMA die Veröffentlichung richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen. Wird einer Beschwerde gegen einen Bescheid, der gemäß Abs. 1 bekannt gemacht worden ist, in einem gerichtlichen Verfahren aufschiebende Wirkung zuerkannt, so hat die FMA dies in gleicher Weise bekannt zu machen. Die Veröffentlichung ist richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen, wenn der Bescheid der FMA oder die gemäß Abs. 1 letzter Satz ergänzend veröffentlichte Entscheidung aufgehoben wird.
+(4) Die FMA hat der ESMA Sanktionen gemäß Abs. 1, die zwar verhängt, aber gemäß Abs. 2 Z 3 nicht bekanntgemacht wurden, sowie sämtliche Rechtsmittel im Zusammenhang mit Sanktionen und die Ergebnisse der Rechtsmittelverfahren mitzuteilen.
+(5) Die FMA hat jede Veröffentlichung gemäß dieser Bestimmung fünf Jahre auf der offiziellen Website zugänglich zu machen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40171389","since":"2015-06-19"} -->
+
+**Kosten**
+§ 11. (1) Die Kosten der FMA aus ihrer Tätigkeit als zuständige Behörde des Herkunftsmitgliedstaates für die Zulassung und Beaufsichtigung von Zentralverwahrern sind Kosten des Rechnungskreises Wertpapieraufsicht (§ 19 Abs. 1 Z 3 und Abs. 4 FMABG) und sind von jenen Zentralverwahrern, für die die FMA Aufgaben als zuständige Behörde des Herkunftsmitgliedstaates wahrnimmt, zu erstatten. Die FMA hat zu diesem Zweck neben den in § 90 Abs. 1 des Wertpapieraufsichtsgesetzes 2007 – WAG 2007, BGBl. I Nr. 60/2007, vorgesehenen Subrechnungskreisen im Rechnungskreis Wertpapieraufsicht einen zusätzlichen Subrechnungskreis für Zentralverwahrer zu bilden.
+(2) Die auf Kostenpflichtige gemäß Abs. 1 entfallenden Beträge sind von der FMA mit Bescheid vorzuschreiben; die Festsetzung von Pauschalbeträgen ist zulässig. Die FMA hat nähere Regelungen über diese Kostenaufteilung und ihre Vorschreibung mit Verordnung festzusetzen. Hierbei sind insbesondere zu regeln:
+- 1. Die Bemessungsgrundlage;
+- 2. die Termine für die Kostenbescheide und die Fristen für die Zahlungen der Kostenpflichtigen.
+In der Verordnung kann auch die Beteiligung an den Kosten der Bankenaufsicht, wenn die Erbringung bankartiger Nebendienstleistungen als Kreditinstitut gemäß Art. 8 der Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.06.2013 S. 338, zuletzt geändert durch die Richtlinie 2014/59/EU, ABl. Nr. L 173 vom 12.06.2014 S. 190, dem Zentralverwahrer gemäß Art. 54 Abs. 3 der Verordnung (EU) Nr. 909/2014 genehmigt ist, und an den Kosten der übrigen Wertpapieraufsicht, wenn die Erbringung von nicht ausdrücklich in den Abschnitten A und B des Anhanges zur Verordnung (EU) Nr. 909/2014 genannten Wertpapierdienstleistungen dem Zentralverwahrer gemäß Art. 17 oder 19 der Verordnung (EU) Nr. 909/2014 genehmigt ist, geregelt werden.
+(3) Zentralverwahrer haben der FMA alle erforderlichen Auskünfte über die Grundlagen der Kostenbemessung zu erteilen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40171390","since":"2015-06-19"} -->
+
+**2. Teil**
+**Erbringung von bankartigen Nebendienstleistungen**
+**Konzessionserteilung**
+§ 12. (1) Ein Zentralverwahrer, der beabsichtigt, bankartige Nebendienstleistungen gemäß Abschnitt C des Anhangs der Verordnung (EU) Nr. 909/2014 im Rahmen einer Genehmigung gemäß Art. 54 Abs. 2 lit. a oder Art. 56 Abs. 1 der Verordnung (EU) Nr. 909/2014 zu erbringen, sowie eine vom Zentralverwahrer getrennte juristische Person, die beabsichtigt, bankartige Nebendienstleistungen aufgrund einer gemäß Art. 54 Abs. 2 lit. b oder Art. 56 Abs. 1 der Verordnung (EU) Nr. 909/2014 genehmigten Benennung durch einen Zentralverwahrer zu erbringen, bedürfen einer Konzession der FMA gemäß § 4 BWG.
+(2) Die Konzession ist für Bankgeschäfte gemäß Abschnitt C des Anhangs der Verordnung (EU) Nr. 909/2014 in Verbindung mit § 1 Abs. 1 BWG zu erteilen. Auf das Konzessionsverfahren sind die Bestimmungen des BWG anzuwenden, soweit im Folgenden nichts Abweichendes bestimmt ist.
+(3) Die Konzession ist zu erteilen, wenn
+- 1. die Anforderungen gemäß Art. 59 der Verordnung (EU) Nr. 909/2014 erfüllt werden und
+- 2. sichergestellt ist, dass kein Bankgeschäft außer den in Abschnitt C des Anhangs der Verordnung (EU) Nr. 909/2014 genannten bankartigen Nebendienstleistungen aufgrund der Konzession erbracht wird, wobei die erbrachten bankartigen Nebendienstleistungen in direktem Zusammenhang mit Kern- oder Nebendienstleistungen gemäß den Abschnitten A und B des Anhangs der Verordnung (EU) Nr. 909/2014 stehen müssen.
+(4) Beabsichtigt ein Zentralverwahrer, ein Kreditinstitut zu benennen, um bankartige Nebendienstleistungen durch eine getrennte juristische Person zu erbringen, sind die Voraussetzungen gemäß Art. 54 Abs. 4 der Verordnung (EU) Nr. 909/2014 zu erfüllen.
+(5) Abs. 4 gilt nicht für jene benannten Kreditinstitute, die anbieten, die Zahlungen für einen Teil des Wertpapierliefer- und -abrechnungssystems des Zentralverwahrers abzurechnen, wenn der Gesamtwert dieser Zahlungen über bei den betreffenden Kreditinstituten eröffnete Konten über einen Zeitraum von einem Jahr weniger als ein Prozent des Gesamtwerts aller in den Büchern des Zentralverwahrers abgewickelten Wertpapiergeschäfte gegen Zahlung, höchstens aber 2,5 Milliarden Euro pro Jahr, beträgt.
+(6) Die FMA hat zumindest einmal jährlich zu prüfen, ob die Obergrenze gemäß Abs. 5 eingehalten wird. Das Ergebnis dieser Prüfung hat die FMA der ESMA zu melden. Stellt die FMA fest, dass die Obergrenze überschritten wurde, so hat sie den Zentralverwahrer aufzufordern, eine Genehmigung gemäß Abs. 4 zu beantragen. Der Zentralverwahrer hat dann innerhalb von sechs Monaten einen Antrag auf Genehmigung zu stellen.
+(7) Auf die in Abs. 1 angeführten konzessionierten Kreditinstitute ist § 1 Abs. 3 BWG nicht anzuwenden.
+(8) Eine Konzession gemäß Abs. 1 kann auf Antrag des Zentralverwahrers oder des benannten Kreditinstituts erweitert werden.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40171391","since":"2015-06-19"} -->
+
+**Strafbestimmungen**
+§ 13. (1) Wer
+- 1. entgegen § 12 bankartige Nebendienstleistungen gemäß Abschnitt C des Anhangs der Verordnung (EU) Nr. 909/2014 erbringt; oder
+- 2. als Verantwortlicher (§ 9 VStG) eines benannten Kreditinstituts
+  - a) gegen die spezifischen aufsichtsrechtlichen Anforderungen hinsichtlich der Kreditrisiken gemäß Art. 59 Abs. 3 der Verordnung (EU) Nr. 909/2014 verstößt oder
+  - b) gegen die spezifischen aufsichtsrechtlichen Anforderungen hinsichtlich der Liquiditätsrisiken gemäß Art. 59 Abs. 4 der Verordnung (EU) Nr. 909/2014 verstößt,
+begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 5 Millionen Euro oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, zu bestrafen.
+(2) Zur Verfolgung der in Abs. 1 Z 1 genannten Übertretung kann die FMA die in § 22b FMABG angeführten Befugnisse ausüben.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40171392","since":"2015-06-19"} -->
+
+**Strafbestimmungen betreffend juristische Personen**
+§ 14. (1) Die FMA kann Geldstrafen gegen juristische Personen verhängen, wenn natürliche Personen, die entweder allein oder als Teil eines Organs der juristischen Person gehandelt haben und eine Führungsposition innerhalb der juristischen Person aufgrund
+- 1. der Befugnis zur Vertretung der juristischen Person,
+- 2. der Befugnis, Entscheidungen im Namen der juristischen Person zu treffen, oder
+- 3. einer Kontrollbefugnis innerhalb der juristischen Person
+innehaben, gegen die in § 13 angeführten Verpflichtungen verstoßen haben, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet.
+(2) Juristische Personen können wegen Verstößen gegen die in § 13 angeführten Pflichten auch verantwortlich gemacht werden, wenn mangelnde Überwachung oder Kontrolle durch eine in Abs. 1 genannte Person die Begehung dieser Verstöße durch eine für die juristische Person tätige Person ermöglicht hat.
+(3) Die Geldstrafe gemäß Abs. 1 oder 2 beträgt bis zu 20 Millionen Euro oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, oder bis zu 10 vH des jährlichen Gesamtumsatzes gemäß Abs. 4.
+(4) Der jährliche Gesamtumsatz bestimmt sich im Falle einer juristischen Person gemäß Art. 63 Abs. 2 lit. g der Verordnung (EU) Nr. 909/2014. Soweit die FMA die Grundlagen für den jährlichen Gesamtumsatz nicht ermitteln oder berechnen kann, hat sie diese zu schätzen. Dabei sind alle Umstände zu berücksichtigen, die für die Schätzung von Bedeutung sind.
+(5) Die FMA kann von der Bestrafung eines Verantwortlichen gemäß § 9 VStG absehen, wenn für denselben Verstoß bereits eine Verwaltungsstrafe gegen die juristische Person verhängt wird und keine besonderen Umstände vorliegen, die einem Absehen von der Bestrafung entgegenstehen.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40171393","since":"2015-06-19"} -->
+
+**Entsprechende Anwendung von Vorschriften**
+§ 15. Auf Strafen nach diesem Teil sind §§ 6 bis 8 sowie § 9 Abs. 1 und 2 und § 10 anzuwenden.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40171394","since":"2015-06-19"} -->
+
+**Kosten**
+§ 16. Die Zuordnung der Kosten der Aufsicht nach diesem Abschnitt innerhalb des Rechnungskreises Bankenaufsicht (§ 19 Abs. 1 Z 1 FMABG) hat gemäß § 69a BWG zu erfolgen.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40171395","since":"2015-06-19"} -->
+
+**3. Teil**
+**Schlussbestimmungen**
+**Begriff der strengeren Aufsichtsanforderungen**
+§ 17. Hinsichtlich der Rechtsvorschriften, denen der Zentralverwahrer gemäß Art. 54 Abs. 3 zweiter Unterabsatz der Verordnung (EU) Nr. 909/2014 zu entsprechen hat, gelten die Bestimmungen der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 646/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, zuletzt geändert durch die Delegierte Verordnung (EU) 2015/62, ABl. Nr. L 11 vom 17.01.2015 S. 37, als die strengeren Aufsichtsanforderungen.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40171396","since":"2015-06-19"} -->
+
+**Übergangsbestimmung**
+§ 18. (1) Wird zwischen Inkrafttreten der Verordnung (EU) Nr. 909/2014 und dem Zeitpunkt, bis zu dem gemäß Art. 69 Abs. 4 der Verordnung (EU) Nr. 909/2014 weiterhin nationale Vorschriften anzuwenden sind, die Abspaltung des bankgeschäftlichen Teilbetriebs einer Wertpapiersammelbank in eine Tochtergesellschaft des in der Verordnung des Bundesministers für Justiz vom 9. April 1965, BGBl. Nr. 95/1965, bezeichneten Kreditinstituts bewilligt, so tritt die Tochtergesellschaft in der Verordnung des Bundesministers für Justiz vom 9. April 1965, BGBl. Nr. 95/1965, an die Stelle ihres abspaltenden Kreditinstituts.
+(2) Nach Inkrafttreten dieses Bundesgesetzes kann die FMA, soweit dies aus technischen und organisatorischen Gründen erforderlich ist, für die Erfüllung der in §§ 3 und 7 genannten Anforderungen eine Frist gewähren, die den in Art. 65 Abs. 2 der Verordnung (EU) Nr. 909/2014 genannten Zeitraum nicht überschreiten darf.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40171397","since":"2015-06-19"} -->
+
+**Sprachliche Gleichbehandlung**
+§ 19. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40171398","since":"2015-06-19"} -->
+
+**Vollziehung**
+§ 20. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40171399","since":"2015-06-19"} -->
+
+**Verweise**
+§ 21. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40171401","since":"2015-06-19"} -->
+
+**Artikel 1**
+**Umsetzungshinweis**
+Dieses Bundesgesetz dient dem Wirksamwerden der Verordnung (EU) Nr. 909/2014 zur Verbesserung der Wertpapierlieferungen und -abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012, ABl. Nr. L 257 vom 28.08.2014 S. 1.
