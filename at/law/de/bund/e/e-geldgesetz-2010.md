@@ -518,7 +518,7 @@ begeht, eine Verwaltungsübertretung und ist von der FMA in den Fällen nach Z 1
 - 3. hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40155623","since":"2013-08-08","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 41","id":"NOR40171360","since":"2015-06-19","amended_by":"BGBl. I Nr. 68/2015"} -->
 
 **Inkrafttreten**
 § 41. (1) Dieses Bundesgesetz tritt mit 30. April 2011 in Kraft. § 36 tritt jedoch mit dem der Kundmachung folgenden Tag in Kraft.
@@ -526,6 +526,7 @@ begeht, eine Verwaltungsübertretung und ist von der FMA in den Fällen nach Z 1
 (3) § 29 Abs. 1 bis 11 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Mai 2012 in Kraft.
 (4) § 30 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2013 tritt mit 1. Jänner 2014 in Kraft.
 (5) § 1 Abs. 1 Z 1, § 1 Abs. 2 Z 2, § 2 Abs. 2 Z 1, § 8 Abs. 1, § 9 Abs. 1, § 11 Abs. 1 und 2, § 14 Abs. 1, § 22 Abs. 2, § 37 Abs. 2 Z 2 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft.
+(6) § 14 Abs. 1 und 3 und § 27 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 treten mit 20. Juli 2015 in Kraft. Bei Unterlagen der Rechnungslegung für Geschäftsjahre, die vor dem 1. Jänner 2016 begonnen haben, ist § 14 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 mit der Maßgabe anzuwenden, dass die Bestimmungen des BWG gemäß den Vorgaben des § 107 Abs. 87 BWG anzuwenden sind. § 14 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 ist erstmals bei Jahresabschlussprüfungen für das Geschäftsjahr 2015 anzuwenden; bei Jahresabschlussprüfungen für das Geschäftsjahr 2014 ist § 14 Abs. 3 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 68/2015 anzuwenden.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40155624","since":"2013-08-08"} -->
