@@ -1431,7 +1431,7 @@ Staatsbürgern mit Hauptwohnsitz im Ausland sind auf deren Ansuchen vom zuständ
 (BGBl. Nr. 231/1977, Art. I Z 33)
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40169440","since":"2015-03-26","amended_by":"BGBl. I Nr. 38/2015"} -->
+<!-- {"label":"§ 82","id":"NOR40170519","since":"2015-06-19","amended_by":"BGBl. I Nr. 67/2015"} -->
 
 **Inkrafttreten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
@@ -1528,6 +1528,7 @@ Anwendung.
 - 2. § 23 Abs. 1a in der Fassung der Z 4 und § 55b Abs. 3 treten mit 1. September 2015 in Kraft; gleichzeitig tritt § 23 Abs. 1a in der Fassung der Z 3 außer Kraft;
 - 3. § 33 Abs. 2 und 3 tritt mit 1. September 2017 in Kraft.
 (6) Verordnungen auf Grund der Änderungen durch die in den vorstehenden Absätzen genannten Bundesgesetze können bereits von dem ihrer Kundmachung folgenden Tag an erlassen werden. Sie treten frühestens mit dem jeweils in den vorstehenden Absätzen genannten Zeitpunkt in Kraft.
+(6) § 31a Abs. 2 sowie § 82 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2015 treten mit 1. September 2015 in Kraft.
 
 ## § 82a
 <!-- {"label":"§ 82a","id":"NOR40019439","since":"2002-09-01","amended_by":"BGBl. I Nr. 78/2001"} -->
