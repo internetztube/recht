@@ -291,7 +291,7 @@ Die nicht konsolidierten Unternehmen des Finanzkonglomerates sind auf Grund eine
 § 17. Die FMA hat jede Aufsichtsmaßnahme zu ergreifen, die sie für erforderlich hält, um ein Umgehen der Branchenvorschriften durch die von ihr beaufsichtigten Unternehmen eines Finanzkonglomerats zu verhindern und gegen ein solches Vorgehen einzuschreiten.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40168711","since":"2015-02-21","amended_by":"BGBl. I Nr. 34/2015"} -->
+<!-- {"label":"§ 18","id":"NOR40171363","since":"2015-06-19","amended_by":"BGBl. I Nr. 68/2015"} -->
 
 **3. HAUPTSTÜCK**
 **ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN**
@@ -304,6 +304,7 @@ Die nicht konsolidierten Unternehmen des Finanzkonglomerates sind auf Grund eine
 (7) § 16 Abs. 2 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Mai 2012 in Kraft.
 (8) § 2 Z 1 bis 5, 7, 9 bis 14, 16, 17 und 19 § 3 Abs. 1 bis 5 und 9, § 4 Abs. 2 und 3, § 5 Abs. 1, 4 und 8, § 6 Abs. 2 Z 2, § 8 Abs. 4, § 11 Abs. 5, § 11a, § 12 Abs. 3 Z 1 und Abs. 8 und § 14 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft. § 6 Abs. 2 Z 3 und § 8 Abs. 3 in der Fassung des BGBl. I Nr. 184/2013 treten mit Ablauf des 31. Dezember 2013 außer Kraft.
 (9) § 6 Abs. 6 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
+(10) § 2 Z 9, 10, 11, 12, 12a und 14 lit. a sublit. aa und § 5 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 treten mit 20. Juli 2015 in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40053607","since":"2005-01-01"} -->
