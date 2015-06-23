@@ -103,7 +103,8 @@ etwa weil außergewöhnliche Verhältnisse vorliegen oder nicht alle Leistungen 
 § 10. Wird eine gänzliche Befreiung von den Eintragungsgebühren in Anspruch genommen, so sind die Angaben zum Wert des einzutragenden Rechts einschließlich der dafür erforderlichen Informationen und Bescheinigungen (§§ 1 bis 6) nur im Auftrag des Gerichts zu machen, wenn es Zweifel am Vorliegen der Befreiungsvoraussetzungen hat.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40159476","since":"2014-02-01"} -->
+<!-- {"label":"§ 11","id":"NOR40171468","since":"2015-06-23","amended_by":"BGBl. II Nr. 157/2015"} -->
 
 **Inkrafttreten**
-§ 11. Diese Verordnung tritt mit 1. Februar 2014 in Kraft. Sie ist auf alle Grundbuchseingaben anzuwenden, in denen sich die Eintragungsgebühr nach §§ 26, 26a GGG in der Fassung der Grundbuchsgebührennovelle, BGBl. I Nr. 1/2013, bestimmt.
+§ 11. (1) Diese Verordnung tritt mit 1. Februar 2014 in Kraft. Sie ist auf alle Grundbuchseingaben anzuwenden, in denen sich die Eintragungsgebühr nach §§ 26, 26a GGG in der Fassung der Grundbuchsgebührennovelle, BGBl. I Nr. 1/2013, bestimmt.
+(2) Die §§ 10a bis 10c treten am 1. Juli 2015 in Kraft.
