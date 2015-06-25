@@ -216,7 +216,7 @@ ganz oder teilweise angerechnet werden. § 3 Abs. 3 bleibt unberührt.
 § 19. Verweisungen in dieser Verordnung auf andere Rechtsvorschriften des Bundes sind, soweit nicht anderes bestimmt ist, als Verweisungen auf die jeweils geltende Fassung zu verstehen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40137574","since":"2012-03-27","amended_by":"BGBl. II Nr. 85/2012"} -->
+<!-- {"label":"§ 20","id":"NOR40171614","since":"2015-06-25","amended_by":"BGBl. II Nr. 164/2015"} -->
 
 **Schluss- und Übergangsbestimmungen**
 § 20. (1) Diese Verordnung tritt mit 1. Mai 2011 in Kraft.
@@ -225,3 +225,4 @@ ganz oder teilweise angerechnet werden. § 3 Abs. 3 bleibt unberührt.
 (4) Die Verordnung des Bundesministers für Justiz vom 15. Dezember 1982 über die Grundausbildung für die Verwendungsgruppe A in den Justizanstalten und in der Bewährungshilfe, BGBl. Nr. 246/1982, tritt mit Ablauf des 31. Mai 2012 mit der Maßgabe außer Kraft, dass
 - 1. sie auslaufend auf die Grundausbildung von Bediensteten, die bis 31. Mai 2012 nach ihrem § 4 Abs. 1 zur Ausbildung zugelassen wurden, weiterhin anzuwenden ist und
 - 2. die nach den bisherigen Bestimmungen bestellten Kommissionen und Senate für die bisherige Grundausbildung auslaufend weiter bestehen.
+(5) Die §§ 3 Abs. 3, 4 Abs. 1 und 2, 5 Abs. 1 und 5, 9 Abs. 2 und 7, 10 Abs. 1 und 5, 14 Abs. 1, 2, 3 und 5 und 17 Abs. 1 in der Fassung des BGBl. II Nr. 164/2015 treten mit 1. Juli 2015 in Kraft. Bis zur erstmaligen Bestellung der Mitglieder der Prüfungskommission einschließlich der Vorsitzenden oder des Vorsitzenden und der stellvertretenden Vorsitzenden oder des stellvertretenden Vorsitzenden nach § 14 Abs. 2 und 3 in der Fassung der Verordnung BGBl. II Nr. 164/2015 bleibt die mit Ablauf des 30. Juni 2015 bestehende Prüfungskommission bestehen. Mit Ablauf des 30. Juni 2015 im Hinblick auf bevorstehende Dienstprüfungen bereits gemäß § 14 Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 129/2011 gebildete Prüfungssenate bleiben bestehen.
