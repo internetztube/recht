@@ -82,9 +82,10 @@ besonders geschult werden.
 § 5. Der Präsident oder die Präsidentin des Oberlandesgerichts hat im Einvernehmen mit den in Betracht kommenden Verwaltungsstellen den Richteramtsanwärterinnen und Richteramtsanwärtern Gelegenheit zu geben, die Einrichtungen und die Arbeitsweisen der Dienststellen des Bundes kennenzulernen, die für die Tätigkeit im Dienste der Justiz von Bedeutung sind. Zu diesem Zweck sind Exkursionen zu den betreffenden Dienststellen, verbunden mit Vorträgen durch Vertreter oder Vertreterinnen dieser Dienststellen, zu veranstalten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40142090","since":"2012-10-01"} -->
+<!-- {"label":"§ 6","id":"NOR40171654","since":"2015-06-25","amended_by":"BGBl. II Nr. 164/2015"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 6. (1) Diese Verordnung tritt mit 1. Oktober 2012 in Kraft.
-(2) Vor dem 1. Oktober 2012 absolvierte Ausbildungsdienste und -zeiten sind einzurechnen.
+(1a) § 3 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 164/2015 tritt mit 1. Juli 2015 in Kraft.
+(2) Vor dem 1. Oktober 2012 absolvierte Ausbildungsdienste und zeiten sind einzurechnen.
 (3) Die nach den bisherigen Bestimmungen vollständig absolvierten Ausbildungsdienste gelten auch dann als abgeschlossen, wenn nach der vorliegenden Verordnung nunmehr eine längere oder kürzere Dauer für den jeweiligen Ausbildungsdienst vorgesehen ist.
