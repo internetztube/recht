@@ -23,8 +23,9 @@ language_status: "official"
 - 5. die Vollzugsdirektion (bundesweit für die Dienststellen im Bereich des Strafvollzuges sowie für die Beamten der Bewährungshilfe und die Bediensteten der Jugendgerichtshilfe).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40122244","since":"2010-10-12","amended_by":"BGBl. II Nr. 327/2010"} -->
+<!-- {"label":"§ 2","id":"NOR40171599","since":"2015-06-25","amended_by":"BGBl. II Nr. 164/2015"} -->
 
 § 2. (1) Diese Verordnung tritt mit 1. Jänner 2009 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Dienstrechtsverfahrens- und Personalstellenverordnung – BMJ 2008, BGBl. II Nr. 282/2007, außer Kraft; die Dienstrechtsverfahrens- und Personalstellenverordnung – BMJ 2009, BGBl. II Nr. 292/2008, wird aufgehoben.
-(3) § 1 Z 3 in der Fassung der Verordnung BGBl. II Nr. 327/2010 tritt mit 1. Oktober 2010 in Kraft. Verfahren, die am 30. September 2010 anhängig waren, sind nach den mit 1. Oktober 2010 in Kraft tretenden neuen Zuständigkeitsvorschriften fortzuführen.
+(3) § 1 Z 3 in der Fassung der Verordnung BGBl. II Nr. 327/2010 tritt mit 1. Oktober 2010 in Kraft.
+(4) § 1 in der Fassung der Verordnung BGBl. II Nr. 164/2015 tritt mit 1. Juli 2015 in Kraft. Verfahren, die am 30. Juni 2015 anhängig waren, sind nach den mit 1. Juli 2015 in Kraft tretenden neuen Zuständigkeitsvorschriften fortzuführen.
