@@ -25,7 +25,7 @@ language_status: "official"
 und regelt die sicherheitstechnischen Maßnahmen für deren Betrieb.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40058075","since":"2004-11-05"} -->
+<!-- {"label":"§ 2","id":"NOR40171823","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung bedeutet:
@@ -48,20 +48,31 @@ Sicherheitseinrichtungen am Dampfkessel oder Druckbehälter selbst, die bei Übe
 - 7. Inhaltsstoffe:
 Die im Dampfkessel, Druckbehälter oder in der Rohrleitung vorhandenen, in deren Auslegung berücksichtigten und vorgesehenen Fluide. Diese können als Gase, Flüssigkeiten und Dämpfe als reine Phase oder als Gemische vorliegen. Sie können auch Feststoffe enthalten.
 - 8. Inhaltsstoffe der Gruppe 1:
-Inhaltsstoffe nach Z 7, die gemäß § 3 Abs. 1 Z 1 bis 7 Chemikaliengesetz 1996 – ChemG 1996, BGBl. I Nr. 53/1997, in der geltenden Fassung, nach ihren Eigenschaften eingestuft werden als:
-  - a) explosionsgefährlich,
-  - b) hochentzündlich,
-  - c) leicht entzündlich,
-  - d) entzündlich (wenn die festgesetzte höchste Betriebstemperatur über dem Flammpunkt liegt),
-  - e) sehr giftig,
-  - f) giftig oder
-  - g) brandfördernd.
+Stoffe und Gemische gemäß den Definitionen in Artikel 2 Nummern 7 und 8 der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. Nr. L 353 vom 31.12.2008 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 1297/2014, ABl. Nr. L 350 vom 06.12.2014 S. 1, welche entsprechend den folgenden Klassen physikalischer Gefahren oder Gesundheitsgefahren nach Anhang I Teile 2 und 3 der genannten Verordnung als gefährlich eingestuft sind:
+  - a) instabile explosive Stoffe/Gemische oder explosive Stoffe/Gemische der Unterklassen 1.1, 1.2, 1.3, 1.4 und 1.5;
+  - b) entzündbare Gase der Kategorien 1 und 2;
+  - c) oxidierende Gase der Kategorie 1;
+  - d) entzündbare Flüssigkeiten der Kategorien 1 und 2;
+  - e) entzündbare Flüssigkeiten der Kategorie 3, wenn die maximal zulässige Temperatur über dem Flammpunkt liegt;
+  - f) entzündbare Feststoffe der Kategorien 1 und 2;
+  - g) selbstzersetzliche Stoffe und Gemische der Typen A bis F;
+  - h) pyrophore Flüssigkeiten der Kategorie 1;
+  - i) pyrophore Feststoffe der Kategorie 1;
+  - j) Stoffe und Gemische, die in Berührung mit Wasser entzündbare Gase entwickeln, der Kategorien 1, 2 und 3;
+  - k) oxidierende Flüssigkeiten der Kategorien 1, 2 und 3;
+  - l) oxidierende Feststoffe der Kategorien 1, 2 und 3;
+  - m) organische Peroxide der Typen A bis F;
+  - n) akute orale Toxizität, Kategorien 1 und 2;
+  - o) akute dermale Toxizität, Kategorien 1 und 2;
+  - p) akute inhalative Toxizität, Kategorien 1, 2 und 3;
+  - q) spezifische Zielorgan-Toxizität – einmalige Exposition, Kategorie 1.
+Zudem umfasst Gruppe 1 in Druckgeräten enthaltene Stoffe und Gemische, deren maximal zulässige Temperatur TS über dem Flammpunkt des Fluids liegt.
 - 9. Inhaltsstoffe der Gruppe 2:
-Alle nicht Z 8 zuordenbare Inhaltsstoffe gemäß Z 7.
+Alle unter Z 8 nicht genannten Stoffe und Gemische.
 - 10. Hohe Güte der Druckbehälter oder der Rohrleitung:
 Hohe Güte der Druckbehälter oder der Rohrleitung liegt dann vor, wenn bei deren Auslegung, Fertigung und zugehöriger Prüfung spezielle Maßnahmen gesetzt wurden, die mögliche Schädigungen durch den Betrieb verhindern oder wesentlich verringern.
 - 11. Erhöhte korrodierende Wirkungen:
-Diese liegen vor, wenn unter Berücksichtigung der Wechselwirkung von Inhaltsstoff bzw. Außenmedium, Temperatur und Druck sowie Wandungswerkstoff und -beschaffenheit Korrosionsarten gemäß ÖNORM EN ISO 8044 (Anlage 4) bzw. nach ähnlichen Normen, oder analoge Erscheinungen auftreten, die folgende Auswirkungen ergeben:
+Diese liegen vor, wenn unter Berücksichtigung der Wechselwirkung von Inhaltsstoff bzw. Außenmedium, Temperatur und Druck sowie Wandungswerkstoff und beschaffenheit Korrosionsarten gemäß ÖNORM EN ISO 8044 (Anlage 4) bzw. nach ähnlichen Normen, oder analoge Erscheinungen auftreten, die folgende Auswirkungen ergeben:
   - a) eine flächig wirkende Korrosion, die während der für den Dampfkessel, Druckbehälter oder die Rohrleitung vorgesehenen Lebensdauer einen größeren Korrosionsabtrag bewirken könnte, als der an den Wandungen ausgeführte und dokumentierte Korrosionszuschlag, oder
   - b) eine lokal wirkende Korrosion, zB Mulden- oder Lochkorrosion, die die Dichtheit des Dampfkessels, Druckbehälters oder der Rohrleitung beeinträchtigen könnte, oder
   - c) eine örtlich auftretende, gemeinsam mit einer mechanischen Belastung wirkenden Korrosion, zB Spannungsriss- oder Schwingungsrisskorrosion, die die Integrität (Druckbeständigkeit) des Dampfkessels, Druckbehälters oder der Rohrleitung beeinträchtigen könnte.
@@ -110,7 +121,7 @@ zu unterziehen. Ausnahmen hievon sind in den Abs. 3, 4 und 6, in § 43 Abs. 5, A
 (6) Abweichend zu Abs. 2 und 5 können auf Wunsch des Betreibers Dampfkessel, Druckbehälter oder Rohrleitung mit niedrigem Gefahrenpotential jenen mit hohem Gefahrenpotential gleichgestellt werden. In diesem Falle gelten die Bestimmungen des § 4 Abs. 1.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40058077","since":"2004-11-05"} -->
+<!-- {"label":"§ 4","id":"NOR40171824","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
 
 **Dampfkessel, Druckbehälter und Rohrleitung mit hohem Gefahrenpotential**
 § 4. (1) Für Dampfkessel, Druckbehälter oder Rohrleitung mit hohem Gefahrenpotential gemäß Abs. 2 sowie jene gemäß § 3 Abs. 6 sind die jeweils zutreffenden Bestimmungen über die erste Betriebsprüfung, Betriebsprüfung, Art der Überwachung, Revisionsfristen und Überwachungsmaßnahmen (Maßnahmen im Rahmen der wiederkehrenden Untersuchungen und Überprüfungen) sowie deren Dokumentation gemäß §§ 6 bis 66 und Anlage 3 anzuwenden.
@@ -195,6 +206,7 @@ zu unterziehen. Ausnahmen hievon sind in den Abs. 3, 4 und 6, in § 43 Abs. 5, A
 - b) festgesetzter höchster Betriebsdruck größer als 500 bar.
 (15) Unabhängig von den Grenzen gemäß Abs. 13 oder 14 gelten Rohrleitungen in Hydraulikanlagen, die als Inhaltsstoff eine Hydraulikflüssigkeit mit einem Flammpunkt größer als 55 °C enthalten und nicht über 55 °C betrieben werden, nicht als Rohrleitungen mit hohem Gefahrenpotential. Für diese gelten die Bestimmungen des § 5.
 (16) Kessel zur Erzeugung von Warmwasser unter 110 °C sind Druckbehältern gemäß Abs. 9 zuzuordnen.
+(17) Betankungsgeräte für die Befüllung von Kraftgastanks mit CNG (Erdgas oder Biomethan) mit einem höchst zulässigen Füllungs- und Betriebsdruck von 20 MPa bei 15 °C Gastemperatur, einem maximalen Volumenstrom von 15 Nm3/h und einem maximalen Eingangsdruck von 0,5 MPa, die als Druckgeräte in Verkehr gebracht wurden, sind wie Druckbehälter mit hohem Gefahrenpotential einzustufen. Für diese Art von Betankungsgeräten ist in Analogie zu § 23 in Zusammenarbeit von Kesselprüfstellen und der Österreichischen Vereinigung für das Gas- und Wasserfach (ÖVGW) ein spezielles Prüfprogramm zu konzipieren, dem Bundesminister für Wissenschaft, Forschung und Wirtschaft gemäß § 23 Abs. 2 Z 3 vorzulegen und in der Folge bei allen Betankungsgeräten dieser Art anzuwenden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40058078","since":"2004-11-05"} -->
@@ -222,7 +234,7 @@ zu unterziehen. Ausnahmen hievon sind in den Abs. 3, 4 und 6, in § 43 Abs. 5, A
 - 2. Betriebsprüfung, für wiederkehrende Inbetriebnahmen, ausgenommen für Rohrleitungen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40058080","since":"2004-11-05"} -->
+<!-- {"label":"§ 7","id":"NOR40171825","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
 
 **2. Hauptstück**
 **Erste Betriebsprüfung**
@@ -232,7 +244,7 @@ zu unterziehen. Ausnahmen hievon sind in den Abs. 3, 4 und 6, in § 43 Abs. 5, A
 - 2. eine Überprüfung der Art der Aufstellung für ortsfeste Dampfkessel und Druckbehälter gemäß § 11,
 - 3. eine Überprüfung des äußeren Zustandes des Dampfkessels, Druckbehälters oder der Rohrleitung gemäß § 10 und
 - 4. eine Überprüfung der Funktion der Ausrüstung des Dampfkessels, Druckbehälters oder der Rohrleitung gemäß § 9.
-(2) Die erste Betriebsprüfung ist für Dampfkessel, Druckbehälter, oder Rohrleitungen mit hohem Gefahrenpotential gemäß § 4 von einer Kesselprüfstelle gemäß § 21 Kesselgesetz durchzuführen. Dazu sind Kesselprüfer gemäß § 21 Abs. 2 Z 3 Kesselgesetz einzusetzen. Für die Prüfung zur Inbetriebnahme oder Überwachung von kathodischen Korrosionsschutzanlagen sind Kesselprüfer einzusetzen, die zumindest den Anforderungen der ÖVGW-Richtlinie G 21 Z 2.1.1 und 2.1.2 (Anlage 4) oder gleichwertiger Regel entsprechen und eine mindestens einjährige einschlägige Erfahrung aufweisen. Derartige Prüfungen können auch von dafür akkreditierten Prüf- bzw. Überwachungsstellen durchgeführt werden.
+(2) Die erste Betriebsprüfung ist für Dampfkessel, Druckbehälter, oder Rohrleitungen mit hohem Gefahrenpotential gemäß § 4 von einer Kesselprüfstelle gemäß § 21 Kesselgesetz durchzuführen. Dazu sind Kesselprüfer gemäß § 21 Abs. 2 Z 3 Kesselgesetz einzusetzen. Für die Prüfung zur Inbetriebnahme oder Überwachung von kathodischen Korrosionsschutzanlagen sind Kesselprüfer einzusetzen, die entsprechende Kompetenz auf dem Gebiet des kathodischen Korrosionsschutzes besitzen und eine mindestens einjährige einschlägige Erfahrung aufweisen. Derartige Prüfungen können auch von dafür akkreditierten Prüf- bzw. Überwachungsstellen durchgeführt werden.
 (3) Die erste Betriebsprüfung ist vom Betreiber bei Aufnahme des probeweisen Betriebes zu veranlassen. Sie ist dann durchzuführen, wenn im Zuge des probeweisen Betriebes des Dampfkessels, Druckbehälters oder der Rohrleitung die vorgesehenen sicherheitstechnisch relevanten Betriebsparameter erreicht wurden. Der probeweise Betrieb des Dampfkessels, Druckbehälters oder der Rohrleitung hat alle sicherheitstechnisch relevanten Betriebszustände (zB Füll- und Entleerzyklen) zu umfassen.
 (4) Sind die maßgebenden Daten für die Integration des Dampfkessels, Druckbehälters, oder der Rohrleitung in eine Anlage in der Dokumentation gemäß Abs. 1 Z 1 nicht enthalten, ist deren Integration in die Anlage auf Veranlassung der Kesselprüfstelle von einer Erstprüfstelle zu bewerten und zu bescheinigen. Derartige Bescheinigungsverfahren ersetzen Konformitätsbewertungsverfahren gemäß § 16 Abs. 2 DGVO.
 (5) Sind die maßgebenden Daten für die vollständige Ausrüstung des Dampfkessels, Druckbehälters oder der Rohrleitung in der Dokumentation gemäß Abs. 1 Z 1 nicht enthalten, ist die Eignung der Ausrüstung und ihre Integration von der Kesselprüfstelle zu bewerten und zu bescheinigen. Derartige Bescheinigungsverfahren ersetzen Konformitätsbewertungsverfahren gemäß § 16 Abs. 2 DGVO.
@@ -279,7 +291,7 @@ eine Überprüfung der relevanten Daten anhand der zugehörigen Dokumentation.
 (8) Bei Dampfkesseln, Druckbehältern oder Rohrleitungen, für deren Überwachung besondere Prüfverfahren erforderlich sind oder üblicherweise angewandt werden, darf die Ausrüstung keine negativen Auswirkungen auf die anzuwendenden Prüfverfahren bewirken.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40058083","since":"2004-11-05"} -->
+<!-- {"label":"§ 10","id":"NOR40171826","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
 
 **Äußerer Zustand**
 § 10. (1) Die Überprüfung des äußeren Zustandes dient zur sicherheitstechnischen Beurteilung des Dampfkessels, Druckbehälters oder der Rohrleitung einschließlich der zugehörigen Ausrüstung bezüglich der Auswirkungen durch die Lieferung, Aufstellung, Montage und des probeweisen Betriebes. Dazu sind die äußeren, sichtbaren Wandungen zu überprüfen, insbesondere hinsichtlich:
@@ -288,10 +300,10 @@ eine Überprüfung der relevanten Daten anhand der zugehörigen Dokumentation.
 - 3. Schäden aufgrund des probeweisen Betriebes,
 - 4. Korrosionsschäden aufgrund der Lagerung.
 (2) Die Überprüfung des äußeren Zustandes ist grundsätzlich als Sichtprüfung am im Betrieb befindlichen Dampfkessel, Druckbehälter oder der Rohrleitung vorzunehmen. Falls die sicherheitstechnische Beurteilung durch die Sichtprüfung allein oder im vorliegenden Zustand nicht möglich ist, oder wenn offensichtlich Mängel am Dampfkessel, Druckbehälter oder an der Rohrleitung vorhanden sind, ist die Sichtprüfung durch weitere Prüfungen zu ergänzen.
-(3) Für erdverlegte Druckbehälter oder Rohrleitungen, die mit einer kathodischen Korrosionsschutzanlage versehen sind, ist als Ersatz für die Prüfung der äußeren Wandungen die kathodische Korrosionsschutzanlage einer Prüfung zur Inbetriebnahme bzw. Überwachung gemäß ÖVGW-Richtlinie G 21, Abschnitt 3 bzw. 4 (Anlage 4) oder einer gleichwertigen technischen Regel zu unterziehen.
+(3) Für erdverlegte Druckbehälter oder Rohrleitungen, die mit einer kathodischen Korrosionsschutzanlage versehen sind, ist als Ersatz für die Prüfung der äußeren Wandungen die kathodische Korrosionsschutzanlage einer Prüfung zur Inbetriebnahme bzw. Überwachung gemäß ÖNORM EN 13636 oder ÖVGWRichtlinie G B112 bzw. G B331 (Anlage 4) oder einer gleichwertigen technischen Regel zu unterziehen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40058084","since":"2004-11-05"} -->
+<!-- {"label":"§ 11","id":"NOR40171827","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
 
 **Art der Aufstellung**
 § 11. (1) Die Art der Aufstellung von Dampfkesseln und Druckbehältern ist nach folgenden Vorschriften zu beurteilen:
@@ -303,9 +315,11 @@ eine Überprüfung der relevanten Daten anhand der zugehörigen Dokumentation.
 - 2. Erdverlegte Druckbehälter müssen einen ausreichenden Korrosionsschutz der äußeren Wandungen, entweder aktiv oder passiv, aufweisen. Dieser liegt vor, wenn:
   - a) Werkstoffe für die äußeren drucktragenden Wandungen verwendet wurden, die gegenüber den Umgebungsmedien korrosionsbeständig sind, oder
   - b) die Außenwandung des Druckbehälters mit einer Beschichtung gemäß DIN 4681, Teil 3, Ziffer 2 bis 6 (Anlage 4) (Epoxidbeschichtung), oder mit einer bezüglich der Aspekte Alterungsbeständigkeit und Langzeitverhalten, durch Korrosion verursachte Delamination, Schlagbeständigkeit sowie flächendeckender Schutz gegen Korrosion gleichwertigen Beschichtung versehen ist, oder
-  - c) die Außenwandung des Druckbehälters mit keiner Beschichtung, oder einer die nicht lit. b entspricht, wie zB Bitumenbeschichtung gemäß DIN 30673 (Anlage 4) versehen ist und kathodische Korrosionsschutzmaßnahmen unter Verwendung von galvanischen Anoden (Opferanoden) oder einer Fremdstromanlage angewandt werden, die der ÖVGW-Richtlinie G 20 (Anlage 4), bzw. vergleichbarer technischen Regel entsprechen, oder
+  - c) die Außenwandung des Druckbehälters mit keiner Beschichtung, oder einer die nicht lit. b entspricht, wie zB Bitumenbeschichtung gemäß DIN 30673 (Anlage 4) versehen ist und kathodische Korrosionsschutzmaßnahmen unter Verwendung von galvanischen Anoden (Opferanoden) oder einer Fremdstromanlage angewandt werden, die der ÖNORM EN 13636 (Anlage 4), bzw. vergleichbarer technischen Regel entsprechen, oder
   - d) durch konstruktive Maßnahmen, zB Doppelmantel, ausgenommen Anstriche oder Beschichtungen, die nicht lit. b oder c entsprechen, ein korrosiver Angriff der drucktragenden Außenwandungen durch die Umgebung über die vorgesehene Lebensdauer des Druckbehälters verhindert wird oder die Außenwandung mit speziellen Einrichtungen besichtigbar ist, oder
   - e) ein nicht von lit. a bis d erfasster Korrosionsschutz vorgesehen ist.
+- 3. Für erdverlegte Druckbehälter mit Beschichtungen gemäß § 11 Abs. 2 Z 2 lit. b, die ab dem 1.1.2016 aufgestellt werden, ist eine kathodische Korrosionsschutzmaßnahme unter Verwendung von galvanischen Anoden (Opferanoden) oder einer Fremdstromanlage nach ÖNORM EN 13636 (Anlage 4) bzw. nach vergleichbaren technischen Regeln anzuwenden.
+Bereits in Betrieb befindliche bzw. bis 1.1.2016 aufgestellte Behälter mit Beschichtungen gemäß § 11 Abs. 2 Z 2 lit. b sind bis 1.6.2020 mit einer kathodischen Korrosionsschutzmaßnahme unter Verwendung von galvanischen Anoden (Opferanoden) oder einer Fremdstromanlage nach ÖNORM EN 13636 (Anlage 4) bzw. nach vergleichbaren technischen Regeln nachzurüsten.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40058085","since":"2004-11-05"} -->
@@ -314,7 +328,7 @@ eine Überprüfung der relevanten Daten anhand der zugehörigen Dokumentation.
 § 12. Die Kesselprüfstelle hat die Prüfungen und Kontrollen gemäß §§ 8 bis 11 sowie deren Ergebnisse gemäß den Bestimmungen der §§ 50 bis 54 zu dokumentieren. Die Prüfung der kathodischen Korrosionsschutzanlage durch eine akkreditierte Prüf- bzw. Überwachungsstelle ist in die Beurteilung aufzunehmen, die zugehörigen Prüf- bzw. Überwachungsberichte sind der Dokumentation anzuschließen. Die Eintragungen und der Anschluss der Dokumentation im Prüfbuch haben gemäß § 57 zu erfolgen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40058086","since":"2004-11-05"} -->
+<!-- {"label":"§ 13","id":"NOR40171828","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
 
 **3. Hauptstück**
 **Betriebsprüfung**
@@ -331,7 +345,7 @@ eine Überprüfung der relevanten Daten anhand der zugehörigen Dokumentation.
 - 1. die Prüfungen und Untersuchungen gemäß Abs. 2 Z 1 bis 4,
 - 2. eine Überprüfung der Art der Aufstellung und gegebenenfalls,
 - 3. eine Überprüfung der Integration des Dampfkessels oder Druckbehälters in eine Anlage.
-(4) Die Betriebsprüfung ist von der zuständigen Kessel- bzw. Werksprüfstelle durchzuführen. Dazu sind Kesselprüfer bzw. Werksprüfer gemäß § 21 Abs. 2 Z 3 Kesselgesetz einzusetzen. Für die Prüfung zur Inbetriebnahme oder Überwachung von kathodischen Korrosionsschutzanlagen sind Kessel- bzw. Werksprüfer einzusetzen, die zumindest den Anforderungen der ÖVGW-Richtlinie G 21 Z 2.1.1 und 2.1.2 (Anlage 4) oder gleichwertiger Regel entsprechen und eine mindestens einjährige einschlägige Erfahrung aufweisen. Derartige Prüfungen können auch von dafür akkreditierten Prüf- bzw. Überwachungsstellen durchgeführt werden. Hinsichtlich der Überprüfung gemäß Abs. 3 Z 3 ist entsprechend § 7 Abs. 4 oder 5 vorzugehen, wobei gegebenenfalls die Aufgaben der Kesselprüfstelle von der Werksprüfstelle durchzuführen sind.
+(4) Die Betriebsprüfung ist von der zuständigen Kessel- bzw. Werksprüfstelle durchzuführen. Dazu sind Kesselprüfer bzw. Werksprüfer gemäß § 21 Abs. 2 Z 3 Kesselgesetz einzusetzen. Für die Prüfung zur Inbetriebnahme oder Überwachung von kathodischen Korrosionsschutzanlagen sind Kessel- bzw. Werksprüfer einzusetzen, die entsprechende Kompetenz auf dem Gebiet des kathodischen Korrosionsschutzes besitzen und eine mindestens einjährige einschlägige Erfahrung aufweisen. Derartige Prüfungen können auch von dafür akkreditierten Prüf- bzw. Überwachungsstellen durchgeführt werden. Hinsichtlich der Überprüfung gemäß Abs. 3 Z 3 ist entsprechend § 7 Abs. 4 oder 5 vorzugehen, wobei gegebenenfalls die Aufgaben der Kesselprüfstelle von der Werksprüfstelle durchzuführen sind.
 (5) Die Betriebsprüfung ist vor Wiederaufnahme des Betriebes nach Beendigung der Außerbetriebnahme oder nach der Aufstellung an einem neuen Aufstellungsort vorzunehmen. Dazu ist eine Beauftragung vom Betreiber vorzunehmen.
 (6) Die mehr als einjährige Außerbetriebnahme oder die Aufstellung an einem neuen Aufstellungsort hat der Betreiber der zuständigen Kessel- bzw. Werksprüfstelle anzuzeigen. Wechselt bei der Aufstellung an einem neuen Aufstellungsort oder bei der Außerbetriebnahme des Dampfkessels oder Druckbehälters gleichzeitig der Betreiber, ist der Dampfkessel oder Druckbehälter vom bisherigen Betreiber bei der Kessel- bzw. Werksprüfstelle abzumelden und vom neuen Betreiber bei einer Kesselprüfstelle seiner Wahl oder der Werksprüfstelle neu anzumelden. In diesen Fällen ist das Prüfbuch des Dampfkessels oder Druckbehälters dem neuen Betreiber zu übergeben. Im Übrigen gelten die Bestimmungen des § 34 Abs. 7.
 
@@ -408,12 +422,12 @@ durchzuführen.
 (4) Ergibt sich während des Betriebes des Dampfkessels, Druckbehälters oder der Rohrleitung im Rahmen von Betriebsprüfungen, wiederkehrender Untersuchungen und Überprüfungen, außerordentlicher Prüfungen oder sonstiger Überwachungsmaßnahmen, dass aufgrund geänderter Betriebsbedingungen, festgestellter Schädigungserscheinungen, aus Ergebnissen zusätzlicher Prüfungen, usw., dass die bestehende Zuteilung nicht mehr gerechtfertigt ist, so ist von der zuständigen Kessel- bzw. Werksprüfstelle eine Änderung der Zuteilung nach den Möglichkeiten des Abs. 1, unter Berücksichtigung der Gefahrenanalyse gemäß § 26 und des Maßnahmenkataloges gemäß § 27 vorzunehmen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40058094","since":"2004-11-05"} -->
+<!-- {"label":"§ 21","id":"NOR40171829","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
 
 **Überwachung bei Zuteilung zu Sonderbestimmungen**
 § 21. (1) Dampfkessel, Druckbehälter oder Rohrleitungen, die von einer der Sonderbestimmungen gemäß Abs. 2 erfasst sind, sind der zutreffenden Sonderbestimmung zuzuteilen und es ist die Art der Überwachung nach Art und Umfang der Prüfungen sowie der Prüffristen, unbeschadet des § 30 Abs. 2, nach dieser Sonderbestimmung durchzuführen.
 (2) Die folgenden Arten von Dampfkessel, Druckbehälter und Rohrleitungen sind von einer Sonderbestimmung gemäß Anlage 3 erfasst:
-- 1. Druckbehälter für elektrische Betriebsmittel von Hochspannungsanlagen, gefüllt mit SF tief 6-Gas oder mit trockener Luft (Anlage 3 Z 1),
+- 1. Druckbehälter für elektrische Betriebsmittel von Hochspannungsanlagen, gefüllt mit SF6-Gas oder mit trockener Luft (Anlage 3 Z 1),
 - 2. Druckbehälter und Rohrleitungen in Kälteanlagen und Wärmepumpenanlagen (Anlage 3 Z 2),
 - 3. Druckbehälter für Flüssiggas (Anlage 3 Z 3),
 - 4. Druckbehälter aus austenitischen Stählen (Anlage 3 Z 4),
@@ -422,11 +436,12 @@ durchzuführen.
 - 7. Druckbehälter und Rohrleitungen in Fernwärmeanlagen (Anlage 3 Z 7),
 - 8. Druckbehälter und Rohrleitungen in Acetylenanlagen (Anlage 3 Z 8),
 - 9. Druckbehälter für Filter, Abscheider, Kombinationen von Filter und Abscheider, Vorwärmer und Schalldämpfer in Erdgasleitungen (Anlage 3 Z 9),
-- 10. Ortsbewegliche Dampfkessel (Anlage 3 Z 10).
+- 10. Ortsbewegliche Dampfkessel (Anlage 3 Z 10),
+- 11. Löschmittelbehälter für Pulverlöscher (Anlage 3 Z 11).
 (3) Ergeben die Überwachungsmaßnahmen den Verdacht, dass andere als die in der Sonderbestimmung berücksichtigten Schädigungsmechanismen wirksam sind, so sind zusätzliche Untersuchungen und Überprüfungen durchzuführen und die bestehende Zuteilung ist zu überprüfen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40058095","since":"2004-11-05"} -->
+<!-- {"label":"§ 22","id":"NOR40171830","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
 
 **Überwachung bei Zuteilung zu Prüfstufen**
 § 22. (1) Für Dampfkessel, Druckbehälter oder Rohrleitungen, die nicht von einer Sonderbestimmung gemäß § 21 Abs. 2 erfasst sind, sind die technischen Kriterien des Betriebes sowie die dabei möglicherweise auftretenden Schädigungsmechanismen zu ermitteln. Solche Dampfkessel, Druckbehälter oder Rohrleitungen sind nach den ermittelten technischen Kriterien der für sie zutreffenden Prüfstufe gemäß Abs. 2 bis 5 zuzuteilen und es ist die Art der Überwachung nach Art und Umfang der Prüfungen, unter Berücksichtigung des § 31, gemäß dem 6. Teil dieser Verordnung durchzuführen. Ausgenommen sind jene Dampfkessel, Druckbehälter oder Rohrleitungen, die nach den Kriterien des § 23 Abs. 1 einem speziellen Prüfprogramm zuzuteilen sind.
@@ -437,6 +452,7 @@ Für die Prüfstufe 1 sind folgende Kriterien für Druckbehälter und Rohrleitun
 - 3. die Wandungen sind keiner Erosion oder Abrasion ausgesetzt,
 - 4. die Wandungen sind nicht überhitzungsgefährdet,
 - 5. die Wandungen sind keinem Verschleiß durch Ermüdung, ausgenommen bei dauerfester Auslegung, oder Kriechen ausgesetzt,
+- 5a. die Druckbehälter oder Rohrleitungen sind keinen anderen als den in Z 1 bis 5 angeführten, die Integrität gefährdenden Schädigungsmechanismen ausgesetzt,
 - 6. die Druckbehälter oder Rohrleitungen weisen hohe Güte auf, und
 - 7. die Merkmale gemäß Z 1 bis 6 sind durch entsprechende Dokumentation der Beschaffenheit des Druckbehälters oder der Rohrleitung sowie der Betriebsbedingungen nachgewiesen.
 (3) Prüfstufe 2:
@@ -458,7 +474,7 @@ Für die Prüfstufe 4 sind folgende Kriterien für Druckbehälter, Dampfkessel (
 (7) Druckbehälter mit mehreren Druckräumen sind als Ganzes der Prüfstufe desjenigen Druckraumes zuzuteilen, für den sich das kürzeste Prüfintervall ergibt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40058096","since":"2004-11-05"} -->
+<!-- {"label":"§ 23","id":"NOR40171831","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
 
 **Überwachung bei Zuteilung zu speziellem Prüfprogramm**
 § 23. (1) An Dampfkesseln, Druckbehältern oder Rohrleitungen, die nicht von einer Sonderbestimmung gemäß § 21 Abs. 2 erfasst sind und für die die technischen Kriterien des Betriebes sowie die dabei möglicherweise auftretenden Schädigungsmechanismen für den Dampfkessel, Druckbehälter oder die Rohrleitung ermittelt werden müssen und bei denen aus technischen Gründen unter Beachtung der Verhältnismäßigkeit des Aufwandes:
@@ -474,11 +490,11 @@ ist die Art der Überwachung nach Art und Umfang der Prüfungen, bei Berücksich
   - d) von Betriebserfahrungen,
 ein Prüfprogramm zu konzipieren, mit dem die Ziele des Kesselgesetzes hinsichtlich der wiederkehrenden Untersuchungen und Überprüfungen umgesetzt werden.
 - 2. Das Prüfprogramm hat insbesondere Art, Umfang und zeitliche Intervalle der durchzuführenden Überwachungsmaßnahmen festzulegen.
-- 3. Das Prüfprogramm ist dem Bundesministerium für Wirtschaft und Arbeit vorzulegen, das dazu innerhalb von 8 Wochen eine technische Beurteilung abgeben kann. Die technische Beurteilung ist für die Zuteilung und die endgültige Ausführung des speziellen Prüfprogramms maßgebend. Wird keine technische Beurteilung abgegeben, dürfen die Überwachungsmaßnahmen nach dem vorgelegten speziellen Prüfprogramm angewandt werden.
+- 3. Das Prüfprogramm ist dem Bundesminister für Wissenschaft, Forschung und Wirtschaft vorzulegen, der dazu innerhalb von 8 Wochen eine technische Beurteilung abgeben kann. Die technische Beurteilung ist für die Zuteilung und die endgültige Ausführung des speziellen Prüfprogramms maßgebend. Wird keine technische Beurteilung abgegeben, dürfen die Überwachungsmaßnahmen nach dem vorgelegten speziellen Prüfprogramm angewandt werden.
 (3) Bei Anwendung des speziellen Prüfprogrammes durch eine Werksprüfstelle, ist das Prüfprogramm gemäß Abs. 2 von der die Werksprüfstelle überwachenden Kesselprüfstelle zu erstellen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40058097","since":"2004-11-05"} -->
+<!-- {"label":"§ 24","id":"NOR40171832","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
 
 **Ermittlung der hohen Güte von Druckbehältern und Rohrleitungen**
 § 24. (1) Für die im Rahmen der Zuteilung erforderliche Feststellung der hohen Güte eines Druckbehälters oder einer Rohrleitung gemäß § 2 Z 10 gelten die Abs. 2 bis 6.
@@ -496,7 +512,7 @@ ein Prüfprogramm zu konzipieren, mit dem die Ziele des Kesselgesetzes hinsichtl
   - f) von qualifiziertem Personal geprüft sind.
 Die Anforderungen gemäß Z 1 und 2 müssen dokumentiert sein.
 (4) Die hohe Güte eines Druckbehälters oder einer Rohrleitung kann auch während der Betriebsphase durch entsprechende Prüfungen festgestellt werden, wenn damit die Erfüllung der Anforderungen gemäß Abs. 2 nachgewiesen wird. Eine Überprüfung und gegebenenfalls Änderung der bestehenden Zuteilung ist dabei vorzunehmen.
-(5) Die hohe Güte eines Druckbehälters oder einer Rohrleitung gemäß § 2 Z 10 ist auch dann gegeben, wenn in der Auslegung, Herstellung und Prüfung andere Maßnahmen als in Abs. 3 angeführt gesetzt wurden, die Abs. 2 erfüllen. Dies ist von einer Kesselprüfstelle, gegebenenfalls unter Beiziehung einer Erstprüfstelle, zu bewerten. Die Bewertung ist vor deren Anwendung dem Bundesministerium für Wirtschaft und Arbeit vorzulegen, das dazu innerhalb von vier Wochen eine technische Beurteilung abgeben kann. Die technische Beurteilung ist für die Qualifikation des Druckbehälters oder der Rohrleitung maßgebend. Wird keine technische Beurteilung abgegeben, ist die Gleichwertigkeit der Maßnahmen hinsichtlich der hohen Güte anzunehmen.
+(5) Die hohe Güte eines Druckbehälters oder einer Rohrleitung gemäß § 2 Z 10 ist auch dann gegeben, wenn in der Auslegung, Herstellung und Prüfung andere Maßnahmen als in Abs. 3 angeführt gesetzt wurden, die Abs. 2 erfüllen. Dies ist von einer Kesselprüfstelle, gegebenenfalls unter Beiziehung einer Erstprüfstelle, zu bewerten. Die Bewertung ist vor deren Anwendung dem Bundesminister für Wissenschaft, Forschung und Wirtschaft vorzulegen, der dazu innerhalb von vier Wochen eine technische Beurteilung abgeben kann. Die technische Beurteilung ist für die Qualifikation des Druckbehälters oder der Rohrleitung maßgebend. Wird keine technische Beurteilung abgegeben, ist die Gleichwertigkeit der Maßnahmen hinsichtlich der hohen Güte anzunehmen.
 (6) Ein Nachweis der ausreichenden Integrität eines Druckbehälters oder einer Rohrleitung, zB durch Druckprüfung, kann nicht zum Nachweis der hohen Güte des Druckbehälters oder der Rohrleitung verwendet werden.
 
 ## § 25
@@ -635,11 +651,11 @@ Die Anforderungen gemäß Z 1 und 2 müssen dokumentiert sein.
 - 3. Zuteilung zu einem speziellen Prüfprogramm durch die im Prüfprogramm festgelegten Überwachungsmaßnahmen nach Art und Umfang.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40058107","since":"2004-11-05"} -->
+<!-- {"label":"§ 34","id":"NOR40171833","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
 
 **Grundsätze**
 § 34. (1) Die Überwachungsmaßnahmen im Rahmen der wiederkehrenden Untersuchungen und Überprüfungen dienen zur sicherheitstechnischen Beurteilung von Dampfkesseln, Druckbehältern und Rohrleitungen im Sinne der §§ 1 und 23 Abs. 1 Kesselgesetz für den Zeitraum bis zur nächsten vorgesehenen wiederkehrenden Untersuchung und Überprüfung.
-(2) Für die wiederkehrenden Untersuchungen und Überprüfungen gemäß Abs. 1 ist Personal einzusetzen, das ausreichende Erfahrung bezüglich der Beurteilung besitzt. Bei Durchführung der wiederkehrenden Untersuchungen und Überprüfungen durch Kessel- bzw. Werksprüfstellen ist dies Personal, das den Anforderungen des § 21 Abs. 2 Z 3 Kesselgesetz entspricht. Prüfungen, die in einer Weise dokumentiert werden können, dass eine Befundung und Bewertung aufgrund dieser Dokumentation möglich ist, dürfen von Personal, das den Anforderungen des § 21 Abs. 2 Z 2 Kesselgesetz entspricht, durchgeführt werden. Für die Überwachung von kathodischen Korrosionsschutzanlagen sind Kessel- bzw. Werksprüfer einzusetzen, die zumindest den Anforderungen der ÖVGW-Richtlinie G 21 Z 2.1.1 und 2.1.2 (Anlage 4) oder gleichwertiger Regel entsprechen und eine mindestens einjährige einschlägige Erfahrung aufweisen. Derartige Prüfungen können auch von dafür akkreditierten Prüf- bzw. Überwachungsstellen durchgeführt werden.
+(2) Für die wiederkehrenden Untersuchungen und Überprüfungen gemäß Abs. 1 ist Personal einzusetzen, das ausreichende Erfahrung bezüglich der Beurteilung besitzt. Bei Durchführung der wiederkehrenden Untersuchungen und Überprüfungen durch Kessel- bzw. Werksprüfstellen ist dies Personal, das den Anforderungen des § 21 Abs. 2 Z 3 Kesselgesetz entspricht. Prüfungen, die in einer Weise dokumentiert werden können, dass eine Befundung und Bewertung aufgrund dieser Dokumentation möglich ist, dürfen von Personal, das den Anforderungen des § 21 Abs. 2 Z 2 Kesselgesetz entspricht, durchgeführt werden. Für die Überwachung von kathodischen Korrosionsschutzanlagen sind Kessel- bzw. Werksprüfer einzusetzen, die entsprechende Kompetenz auf dem Gebiet des kathodischen Korrosionsschutzes besitzen und eine mindestens einjährige einschlägige Erfahrung aufweisen. Derartige Prüfungen können auch von dafür akkreditierten Prüf- bzw. Überwachungsstellen durchgeführt werden.
 (3) Vor jeder im Rahmen der wiederkehrenden Untersuchungen und Überprüfungen durchzuführenden Überwachungsmaßnahme ist vom Kesselprüfer bzw. Werksprüfer eine Kontrolle des bestimmungsgemäßen Betriebes und der Instandhaltung des Dampfkessels, Druckbehälters oder der Rohrleitung im Sinne des § 1 Kesselgesetz durchzuführen, die sich auch zu beziehen hat auf:
 - 1. die Aufstellung von Dampfkesseln oder Druckbehältern,
 - 2. die sachkundige Bedienung des Dampfkessels, Druckbehälters oder der Rohrleitung.
@@ -724,7 +740,7 @@ Die Anforderungen gemäß Z 1 und 2 müssen dokumentiert sein.
 (9) Die Druckprüfung kann in Abstimmung mit der Kessel- bzw. Werksprüfstelle auch in Teiluntersuchungen durchgeführt werden, soweit betriebliche Gründe dies erfordern und keine sicherheitstechnischen Bedenken bestehen. Sie muss jedoch innerhalb der festgelegten Frist beendet sein.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40058112","since":"2004-11-05"} -->
+<!-- {"label":"§ 39","id":"NOR40171834","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
 
 **3. Hauptstück**
 **Überwachungsmaßnahmen für Druckbehälter**
@@ -735,9 +751,10 @@ Die Anforderungen gemäß Z 1 und 2 müssen dokumentiert sein.
 - 3. Druckprüfung,
 - 4. Dichtheitsprüfung.
 (2) An überhitzungsgefährdeten Druckbehältern sind für die Durchführung der Untersuchungen ergänzend oder ersatzweise die zutreffenden Bestimmungen für Dampfkessel gemäß 2. Hauptstück, §§ 36 bis 38, anzuwenden.
+(3) Die wiederkehrenden Untersuchungen und Überprüfungen von dauerhaft an Fahrzeugen angebrachten Kraftgastanks, die den Anforderungen der UN/ECERegelung Nr. 67 oder Nr. 110 entsprechen und die nicht unter die Ausnahme des Art. 1 Abs. 2 lit. e der Richtlinie 2014/68/EU fallen, sind gemäß den Bestimmungen für die periodischen Kontrollen von Kraftgastanks der Versandbehälterverordnung (VBV 2011), BGBl. II Nr. 458/2011, bzw. einer sie ersetzenden Verordnung durchzuführen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40058113","since":"2004-11-05"} -->
+<!-- {"label":"§ 40","id":"NOR40171835","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
 
 **Äußere Untersuchungen**
 § 40. (1) Die äußere Untersuchung dient zur sicherheitstechnischen Beurteilung des äußeren Zustandes des Druckbehälters bei Berücksichtigung der Einwirkungen durch den Betrieb. Sie umfasst nachstehende Überprüfungen:
@@ -755,7 +772,7 @@ Die Anforderungen gemäß Z 1 und 2 müssen dokumentiert sein.
 (6) Können unter Berücksichtigung der Bestimmungen der Abs. 3 und 5 Teile der Wandungen nicht ausreichend beurteilt werden, sind im Rahmen von ergänzenden Prüfungen Teile, die die Besichtigung behindern, zu entfernen.
 (7) Wird die Ummantelung oder Einmauerung des Druckbehälters entfernt, hat dies der Betreiber der Kessel- oder Werksprüfstelle mitzuteilen, damit äußere Untersuchungen an den nun zugänglichen drucktragenden Wandungen vorgenommen werden können.
 (8) Bei erdverlegten Druckbehältern, für die § 11 Abs. 2 Z 2 lit. a, b oder d zutrifft, ist keine Untersuchung der erdgedeckten drucktragenden äußeren Wandungen erforderlich, ausgenommen für Behälter mit drucklosem Doppelmantel, deren äußere Wandungen über den Doppelmantelraum besichtigbar sind. Bei Druckbehältern, für die § 11 Abs. 2 Z 2 lit. e zutrifft, sind die äußeren drucktragenden Wandungen einer äußeren Untersuchung in Form einer Besichtigung, ohne Anwendung des Abs. 5, zu unterziehen.
-(9) Bei erdverlegten Druckbehältern, für die § 11 Abs. 2 Z 2 lit. c zutrifft, ist als Ersatz für die äußere Untersuchung der erdgedeckten drucktragenden Wandungen eine Überwachung des kathodischen Korrosionsschutzes gemäß ÖVGW-Richtlinie G 21 Abschnitt 4 (Anlage 4) oder dazu gleichwertigen Verfahren durchzuführen.
+(9) Bei erdverlegten Druckbehältern, für die § 11 Abs. 2 Z 2 lit. c zutrifft, ist als Ersatz für die äußere Untersuchung der erdgedeckten drucktragenden Wandungen eine Überwachung des kathodischen Korrosionsschutzes gemäß ÖNORM EN 13636 (Anlage 4) oder dazu gleichwertigen Verfahren durchzuführen.
 (10) Bei äußeren Untersuchungen von Behältern aus synthetischem Werkstoff (Kunststoff) und verstärktem Kunststoff sind insbesondere der Werkstoff sowie die Art, der Aufbau und die Anordnung der Verstärkungen zu berücksichtigen.
 (11) Die äußere Untersuchung kann in Abstimmung zwischen Kessel- bzw. Werksprüfstelle und dem Betreiber auch in Teiluntersuchungen durchgeführt werden, soweit betriebliche Gründe dies erfordern und keine sicherheitstechnischen Bedenken bestehen. Sie muss jedoch innerhalb der Prüffrist beendet sein.
 
@@ -858,7 +875,7 @@ durchgeführt werden. Für Dichtheitsprüfungen gemäß Z 2 können die Bestimmu
 (9) Zur Vorbereitung der Prüfungen ist der Zustand der Rohrleitung bzw. der angrenzenden Anlage zwischen der Kessel- oder Werksprüfstelle und dem Betreiber zu erörtern, bei Anwendung von Abs. 6, insbesondere ob und in welchem Ausmaß zur Durchführung der Prüfschritte Ummantelungen, Wärme- und Kältedämmungen, Erddeckungen oder dergleichen zu entfernen sind, wobei aufgetretene Mängel, Schäden, Reparaturen und Änderungen sowie außergewöhnliche Vorkommnisse einzubeziehen sind.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40058118","since":"2004-11-05"} -->
+<!-- {"label":"§ 45","id":"NOR40171836","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
 
 **Dichtheitsprüfungen**
 § 45. (1) Die Dichtheitsprüfung dient zur sicherheitstechnischen Beurteilung der Rohrleitung einschließlich ihrer Ausrüstung bezüglich der technischen Dichtheit.
@@ -868,12 +885,12 @@ durchgeführt werden. Für Dichtheitsprüfungen gemäß Z 2 können die Bestimmu
 - 2. eine Druckverlustmessung über einen dafür geeigneten Zeitraum, bei Berücksichtigung von Temperaturänderungen,
 zu erfolgen.
 (4) Bei erdverlegten Rohrleitungen ist die Dichtheit durch oberirdische Besichtigung, zB Trassenbegehung, oder mit elektrischem Ortungsverfahren mit Messsonden oder durch Kontrolle mit Leckwarneinrichtungen oder durch Kontrolle der Differenz der zu- und abfließenden Medienmengen oder im abgestellten Zustand durch Druckverlustmessungen zu beurteilen.
-(5) Bei erdverlegten Rohrleitungen, die mit einer kathodischen Korrosionsschutzanlage versehen sind, ist eine Überwachung des kathodischen Korrosionsschutzes gemäß ÖVGW-Richtlinie G 21 Abschnitt 4 (Anlage 4) oder dazu gleichwertigen Verfahren durchzuführen.
+(5) Bei erdverlegten Rohrleitungen, die mit einer kathodischen Korrosionsschutzanlage versehen sind, ist eine Überwachung des kathodischen Korrosionsschutzes gemäß ÖNORM EN 13636 oder ÖVGWRichtlinie G B112 bzw. G B331 (Anlage 4) oder dazu gleichwertigen Verfahren durchzuführen.
 (6) Für Rohrleitungen gemäß § 44 Abs. 6 kann die Dichtheitsprüfung durch andere Prüf- oder Überwachungsverfahren ersetzt werden, soferne durch diese eine gleichwertige Aussage möglich ist.
 (7) Erlauben die Ergebnisse der Dichtheitsprüfung keine sicherheitstechnische Beurteilung, sind ergänzende Prüfungen, zB für Rohrleitungen gemäß § 44 Abs. 3, 4 oder 6 eine Druckprüfung gemäß § 47, vorzunehmen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40058119","since":"2004-11-05"} -->
+<!-- {"label":"§ 46","id":"NOR40171837","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
 
 **Äußere Untersuchungen**
 § 46. (1) Die äußere Untersuchung dient zur sicherheitstechnischen Beurteilung des äußeren Zustandes der Rohrleitung bei Berücksichtigung der Einwirkungen durch den Betrieb und der Verlegebedingungen. Die äußere Untersuchung ist bei Anwendung des § 44 Abs. 4 und 6 durchzuführen. Sie umfasst nachstehende Überprüfungen:
@@ -896,7 +913,7 @@ zu erfolgen.
 (8) Gedämmte (isolierte) Rohrleitungen gemäß § 44 Abs. 6, die aufgrund ihrer Betriebsweise und der bisherigen Betriebserfahrung als außenkorrosionsanfällig bekannt sind, sind stichprobenweise an repräsentativen Stellen auf Außenkorrosion zu prüfen. Dazu ist die Dämmung an diesen Stellen zu entfernen.
 (9) Wird an gedämmten Rohrleitungen die Dämmung aus anderen Gründen als nach Abs. 8 entfernt, hat dies der Betreiber der Kessel- bzw. Werksprüfstelle mitzuteilen, damit äußere Untersuchungen an den drucktragenden Wandungen vorgenommen werden können.
 (10) Bei erdverlegten Rohrleitungen ist die Untersuchung der äußeren drucktragenden Wandungen als Dichtheitsprüfung mit oberirdischer Besichtigung gemäß § 45 Abs. 4, unbeschadet der Kontrolle der Ausrüstung gemäß Abs. 4 und 7, vorzunehmen.
-(11) Bei erdverlegten Rohrleitungen, die mit einer kathodischen Korrosionsschutzanlage versehen sind, ist eine Überwachung des kathodischen Korrosionsschutzes gemäß ÖVGW-Richtlinie G 21 Abschnitt 4 (Anlage 4), oder gleichwertigem Verfahren durchzuführen. Dies gilt nicht für Rohrleitungen, an denen nachweislich der kathodische Korrosionsschutz gemeinsam mit der Rohrleitung des Netzbetreibers vom Netzbetreiber überwacht wird.
+(11) Bei erdverlegten Rohrleitungen, die mit einer kathodischen Korrosionsschutzanlage versehen sind, ist eine Überwachung des kathodischen Korrosionsschutzes gemäß ÖNORM EN 13636 oder ÖVGWRichtlinie G B112 bzw. G B331 (Anlage 4), oder gleichwertigem Verfahren durchzuführen. Dies gilt nicht für Rohrleitungen, an denen nachweislich der kathodische Korrosionsschutz gemeinsam mit der Rohrleitung des Netzbetreibers vom Netzbetreiber überwacht wird.
 (12) Für die äußere Untersuchung von Rohrleitungen größer DN 100, die mit zeitabhängigen Festigkeitswerten berechnet sind, sind, soweit nicht im Maßnahmenkatalog vorgesehen, zusätzliche Prüfungen unter Anwendung entsprechender technischer Regeln, zB VGB-Richtlinie, VGB-R 509 L, (Anlage 4) durchzuführen.
 
 ## § 47
@@ -1404,7 +1421,7 @@ zu unterscheiden.
   - c) sind danach die Bestimmungen des § 5 Abs. 2, 4, 5 und 7 anzuwenden.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40058142","since":"2004-11-05"} -->
+<!-- {"label":"§ 69","id":"NOR40171838","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
 
 **Dampfkessel, Druckbehälter und Rohrleitungen mit hohem Gefahrenpotential**
 § 69. (1) Für die Überwachung von Dampfkesseln, Druckbehältern und Rohrleitungen gemäß § 67, mit hohen Gefahrenpotential gemäß § 4 Abs. 2 sowie jene gemäß § 3 Abs. 6, gelten die Bestimmungen der Abs. 2 bis 12.
@@ -1413,9 +1430,9 @@ zu unterscheiden.
 - 2. bisher nach kesselrechtlichen Bestimmungen überwacht wurden,
 hat der Betreiber zur Festlegung der zukünftigen Überwachung die Vornahme der Zuteilung durch eine bzw. die zuständige Kesselprüfstelle bzw. die Werksprüfstelle rechtzeitig zu veranlassen. Die Zuteilung ist nach einer der Möglichkeiten gemäß § 20 Abs. 1 Z 1 bis 3 vorzunehmen.
 (3) Die Zuteilung ist für Dampfkessel, Druckbehälter und Rohrleitungen gemäß Abs. 2 Z 1 für:
-| 1. Dampfkessel und Druckbehälter: ................................................ | innerhalb von 5 Jahren |
-| 2. Rohrleitungen, die länger als 10 Jahre in Betrieb sind: ................ | innerhalb von 5 Jahren |
-| 3. Rohrleitungen; die nicht länger als 10 Jahre in Betrieb sind: ....... | innerhalb von 10 Jahren |
+| 1. Dampfkessel und Druckbehälter: ………………………………... | innerhalb von 5 Jahren |
+| 2. Rohrleitungen, die länger als 10 Jahre in Betrieb sind: …………. | innerhalb von 5 Jahren |
+| 3. Rohrleitungen; die nicht länger als 10 Jahre in Betrieb sind: …… | innerhalb von 10 Jahren |
 vorzunehmen. Die Fristen beziehen sich auf den Zeitpunkt des In-Kraft-Tretens dieser Verordnung.
 (4) Die Zuteilung ist für Dampfkessel, Druckbehälter oder Rohrleitungen gemäß Abs. 2 Z 2,
 - 1. an denen im Rahmen der bisher vollzogenen wiederkehrenden Untersuchungen und Überprüfungen eine Druckprüfung oder eine die Druckprüfung ersetzende Prüfung durchgeführt wurde oder vorgesehen ist, zum Zeitpunkt der nach den bisher angewandten Schema nächsten vorgesehenen Druckprüfung oder der diese ersetzenden Prüfung,
@@ -1437,7 +1454,7 @@ vorzunehmen.
 - 5. Für Dampfkessel, Druckbehälter und Rohrleitungen gemäß Abs. 2 Z 2 ist die bisher geltende Bescheinigung, gegebenenfalls bei sinngemäßer Anwendung des § 57 Abs. 4 dem Prüfbuch anzuschließen.
 (10) Mit der Zuteilung, der Dokumentation der Zuteilung einschließlich der Eintragung der nächsten vorgesehenen Überwachungsmaßnahme ist die Überwachung gemäß 6. Teil unter Anwendung der Prüffristen gemäß 5. Teil durchzuführen. Die Bestimmungen des § 20 Abs. 4 sind zu berücksichtigen.
 (11) Für Dampfkessel, Druckbehälter oder Rohrleitungen gemäß Abs. 2 Z 1 muss die erste Überwachungsmaßnahme im Folgejahr der nach Abs. 3 Z 1 zutreffenden Fristen abgeschlossen sein.
-(12) Erdverlegte bzw. teilweise erdverlegte Druckbehälter, die eine Beschichtung gemäß § 11 Abs. 2 Z 2 lit. c aufweisen, dürfen innerhalb von 10 Jahren nach In-Kraft-Treten dieser Verordnung mit einer kathodischen Korrosionsschutzanlage nachgerüstet werden. Für die Nachrüstung sind die Bestimmungen der ÖVGW-Richtlinie G 20 (Anlage 4), oder einer vergleichbaren technischen Regel anzuwenden. Gemäß der von einer dafür akkreditierten Prüf- bzw. Überwachungsstelle vorgenommenen Prüfungen und Untersuchungen ist die Möglichkeit der Nachrüstung und die Art der Anlage festzulegen. Die nachgerüstete kathodische Korrosionsschutzanlage ist von einer Kessel- bzw. Werksprüfstelle gemäß den Anforderungen nach § 7 Abs. 2 oder von der akkreditierten Prüf- bzw. Überwachungsstelle gemäß ÖVGW-Richtlinie G 21 Abschnitt 3 (Anlage 4), oder einer vergleichbaren technischen Regel, auf ihre Funktion zu prüfen. Die Nachrüstung einschließlich der Prüfungen ist von einer Kessel- bzw. Werksprüfstelle zu bewerten und im Prüfbuch unter Anschluß der Dokumentation zu bescheinigen. Ergibt sich keine Möglichkeit der Nachrüstung, oder werden keine sonstigen Schutzmaßnahmen gegen die Korrosion der äußeren Wandungen, deren Wirksamkeit von einer Kesselprüfstelle zu beurteilen ist, angewandt, ist der Behälter nach Ablauf der Übergangsfrist den Bestimmungen des § 11 Abs. 2 Z 2 lit. e zuzuordnen und demgemäß zu überwachen.
+(12) Erdverlegte bzw. teilweise erdverlegte Druckbehälter, die eine Beschichtung gemäß § 11 Abs. 2 Z 2 lit. c aufweisen, dürfen innerhalb von 10 Jahren nach In-Kraft-Treten dieser Verordnung mit einer kathodischen Korrosionsschutzanlage nachgerüstet werden. Für die Nachrüstung sind die Bestimmungen der ÖVGW-Richtlinie G 20 (Anlage 4), oder einer vergleichbaren technischen Regel anzuwenden. Gemäß der von einer dafür akkreditierten Prüf- bzw. Überwachungsstelle vorgenommenen Prüfungen und Untersuchungen ist die Möglichkeit der Nachrüstung und die Art der Anlage festzulegen. Die nachgerüstete kathodische Korrosionsschutzanlage ist von einer Kessel- bzw. Werksprüfstelle gemäß den Anforderungen nach § 7 Abs. 2 oder von der akkreditierten Prüf- bzw. Überwachungsstelle gemäß ÖNORM EN 13636 (Anlage 4), oder einer vergleichbaren technischen Regel, auf ihre Funktion zu prüfen. Die Nachrüstung einschließlich der Prüfungen ist von einer Kessel- bzw. Werksprüfstelle zu bewerten und im Prüfbuch unter Anschluß der Dokumentation zu bescheinigen. Ergibt sich keine Möglichkeit der Nachrüstung, oder werden keine sonstigen Schutzmaßnahmen gegen die Korrosion der äußeren Wandungen, deren Wirksamkeit von einer Kesselprüfstelle zu beurteilen ist, angewandt, ist der Behälter nach Ablauf der Übergangsfrist den Bestimmungen des § 11 Abs. 2 Z 2 lit. e zuzuordnen und demgemäß zu überwachen.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40058143","since":"2004-11-05"} -->
@@ -1457,6 +1474,12 @@ vorzunehmen.
 **EU-Notifikation**
 § 71. Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG des Europäischen Parlaments und des Rates vom 22. Juni 1998, Richtlinie, die das 83/189/EWG-Verfahren auf dem Gebiet der Normen und technischen Vorschriften in der Fassung der Richtlinien 88/182/EWG und 94/10/EG der Europäischen Kommission kodifiziert, unter Notifikationsnummer 2002/311/A-I00 notifiziert.
 
+## § 72
+<!-- {"label":"§ 72","id":"NOR40171841","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
+
+**Inkrafttreten**
+§ 72. § 2 Z 8 und 9 in der Fassung der Verordnung BGBl. II Nr. 165/2015 tritt mit dem der Kundmachung folgenden Tag, jedoch frühestens am 1. Juni 2015 in Kraft.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40058145","since":"2004-11-05"} -->
 
@@ -1472,7 +1495,7 @@ vorzunehmen.
 (Anm.: Anlage 2 ist als PDF dokumentiert.)
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40058147","since":"2004-11-05"} -->
+<!-- {"label":"Anl. 3","id":"NOR40171839","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
 
 **Anlage 3**
 Sonderbestimmungen
@@ -1564,7 +1587,7 @@ Für die Dokumentation der Kontrollen an Druckbehältern und Rohrleitungen in Kl
 **3. Druckbehälter für Flüssiggas (Flüssiggasbehälter)**
 Für oberirdisch aufgestellte oder erdverlegte bzw. teilweise erdverlegte Flüssiggasbehälter sowie den zugehörigen Verdampfern gilt unter den nachstehenden Kriterien für deren Überwachung:
 3.1 Anforderungen an die Behälter und Betriebsbedingungen:
-- a) Die Behälter sind für die Aufnahme von unter Druck verflüssigten, nicht korrosiv wirkenden Gasen bestimmt, wie zB Flüssiggas gemäß ÖNORM C 1301 (Anlage 4).
+- a) Die Behälter sind für die Aufnahme von unter Druck verflüssigten, nicht korrosiv wirkenden Gasen bestimmt.
 - b) Die Behälter sind mit einer für die Lagerung von unter Druck verflüssigten Gasen gemäß Z 3.1 lit. a erforderlichen Ausrüstung ausgestattet.
 zusätzlich gilt für Flüssiggasbehälter, die mittels Schallemissionsanalyse überwacht werden:
 - c) Die Druckbehälter weisen eine einfache Geometrie auf.
@@ -1590,7 +1613,7 @@ Für Flüssiggasbehälter, die den Anforderungen für die Prüfung mittels Schal
 Die Druckprüfung hat die Beurteilung des Zustandes des Druckbehälters hinsichtlich seiner Integrität und Dichtheit beim Prüfdruck zu ermöglichen. Die Druckprüfung ist als Flüssigkeitsdruckprüfung mit Wasser durchzuführen. Der Prüfdruck ergibt sich aus dem Produkt des Ansprechdrucks des Sicherheitsventils multipliziert mit jenem Faktor, der bei der ersten Druckprüfung den Prüfdruck, bezogen auf den festgelegten höchsten Betriebsdruck, bestimmte. Dieser Faktor kann mit 1,5 begrenzt werden. Das für die Füllung verwendete Wasser darf keine groben Verunreinigungen oder die Wandungen angreifenden oder verunreinigenden Bestandteile enthalten. Das für die Druckprüfung verwendete Wasser hat nur in der unbedingt erforderlichen Zeitdauer im Druckbehälter zu verbleiben. Für die Ausrüstung sind die Bestimmungen des § 42 Abs. 11 anzuwenden. Die Kessel- bzw. Werksprüfstelle hat mit dem Betreiber vor der Durchführung der Druckprüfung die zu treffenden Vorbereitungen und Vorkehrungen festzulegen. Eine Dichtheitsprüfung ist in jedem Fall im Rahmen der äußeren Untersuchung an den lösbaren Verbindungen, zusätzlich bei Verdacht von Undichtheiten anlässlich der äußeren Untersuchung, weiters nach Öffnen dichtheitsrelevanter Verbindungen sowie nach Montage der sicherheitstechnischen Ausrüstung nach der Druckprüfung vorzunehmen. Für die Durchführung und Beurteilung gelten die Bestimmungen des § 43 Abs. 3 und 4.
 Für Flüssiggasbehälter, die den Anforderungen für die Prüfung mittels Schallemission gemäß Z 3.1 entsprechen, kann die Druckprüfung durch eine Schallemissionsanalyse mit dem Inhaltsstoff und einem dafür geeigneten Prüfdruck ersetzt werden. Diese muss eine Aussage über die für die Integrität des Druckbehälters relevanten Schäden und Undichtheiten erlauben. Die Schallemissionsanalyse hat entweder die zuständige, dafür befugte Kessel- bzw. Werksprüfstelle vorzunehmen, oder nach Beauftragung durch die zuständige Kessel- bzw. Werksprüfstelle eine dafür befugte Kessel- bzw. Werksprüfstelle oder dafür akkreditierte Prüf- bzw. Überwachungsstelle. In diesem Fall hat die zuständige Kessel- oder Werksprüfstelle das Ergebnis zu bewerten.
 3.2.4 Prüfung des kathodischen Korrosionsschutzes:
-An erdverlegten bzw. teilweise erdverlegten Flüssiggasbehältern, die eine Ausführung gemäß § 11 Abs. 2 Z 2 lit. c aufweisen und mit einer kathodischen Korrosionsschutzanlage versehen sind, ist eine Überprüfung der kathodischen Korrosionsschutzanlagen gemäß ÖVGW-Richtlinie G 21 Abschnitt 4 (Anlage 4) oder gleichwertigem Verfahren durchzuführen.
+An erdverlegten bzw. teilweise erdverlegten Flüssiggasbehältern, die eine Ausführung gemäß § 11 Abs. 2 Z 2 lit. c aufweisen und mit einer kathodischen Korrosionsschutzanlage versehen sind, ist eine Überprüfung der kathodischen Korrosionsschutzanlagen gemäß ÖNORM EN 13636 (Anlage 4) oder gleichwertigem Verfahren durchzuführen.
 3.3 Prüffristen:
 Als Überwachungsmaßnahmen sind die angeführten Untersuchungen und Prüfungen in folgenden Prüffristen vorzunehmen:
 - a) Für oberirdisch aufgestellte Flüssiggasbehälter mit hoher Güte gemäß §§ 2 Z 10 und 24 oder erdverlegte bzw. teilweise erdverlegte Flüssiggasbehälter mit hoher Güte gemäß §§ 2 Z 10 und 24 mit einem Inhalt von max. 13 m3.
@@ -1689,11 +1712,10 @@ Z 6.3 lit. a und b.
 7. Druckbehälter und Rohrleitungen in Fernwärmeanlagen:
 Für Druckbehälter und Rohrleitungen, die in Fernwärmenetzen integriert sind, gilt unter folgenden Voraussetzungen für deren Überwachung:
 7.1 Voraussetzungen:
-- a) Die Fernwärmenetze werden in einem geschlossenen Kreislauf mit einem Medium (Wasser) betrieben, das gemäß Richtlinie FW 510 – „Richtlinien für das Kreislaufwasser in Heißwasser- und Warmwasserheizungsanlagen (Industrie- und Fernwärmenetze)“ – der Arbeitsgemeinschaft Fernwärme e.V. (Anlage 4) oder einer gleichwertigen technischen Regel aufbereitet ist und
-- b) gemäß Richtlinie FW 511 – „Empfehlung für die Überwachung des Kreislaufwassers in Heißwasser- und Warmwasserheizungsanlagen (Industrie- und Fernwärmenetze)“ – der Arbeitsgemeinschaft Fernwärme e.V. (Anlage 4) oder einer gleichwertigen technischen Regel überwacht wird.
-- c) Der Fernwärmenetzbetreiber hat durch dokumentierte Prüfungen durch eine interne Organisationseinheit, die vom Verkauf unabhängig ist, sicherzustellen, dass die Wasserqualität gemäß Z 7.1.a kontinuierlich vorhanden ist und gemäß Z 7.1 lit. b nachgewiesen wird.
-- d) Der Fernwärmenetzbetreiber hat die Qualität des Kreislaufwassers zusätzlich zu Z 7.1 lit. c in vierteljährigen Abständen, ohne interner Organisationseinheit monatlich von einer dafür akkreditierten Prüfstelle überwachen zu lassen.
-- e) Werden andere Maßnahmen als in Z 7.1 lit. a und b genannten Richtlinien zur Aufbereitung und Überwachung des Kreislaufwassers angewandt, hat die Kessel- bzw. Werksprüfstelle über die Gleichwertigkeit dieser Maßnahmen zu befinden.
+- a) Die Fernwärmenetze werden in einem geschlossenen Kreislauf mit einem Medium (Wasser) betrieben, das gemäß Richtlinie FW 510 – „Richtlinien für das Kreislaufwasser in Heißwasser und Warmwasserheizungsanlagen (Industrie- und Fernwärmenetze)“ – der Arbeitsgemeinschaft Fernwärme e.V. (Anlage 4) oder einer gleichwertigen technischen Regel aufbereitet ist und überwacht wird.
+- c) Der Fernwärmenetzbetreiber hat durch dokumentierte Prüfungen durch eine interne Organisationseinheit, die vom Verkauf unabhängig ist, sicherzustellen, dass die Wasserqualität gemäß Z 7.1 lit. a kontinuierlich vorhanden ist und nachgewiesen wird.
+- d) Der Fernwärmenetzbetreiber hat die Qualität des Kreislaufwassers zusätzlich zu Z 7.1 lit. c in vierteljährigen Abständen, ohne interne Organisationseinheit monatlich, von einer dafür akkreditierten Prüfstelle überwachen zu lassen.
+- e) Werden andere Maßnahmen als in der in Z 7.1 lit. a genannten Richtlinie zur Aufbereitung und Überwachung des Kreislaufwassers angewandt, hat die Kessel- bzw. Werksprüfstelle über die Gleichwertigkeit dieser Maßnahmen zu befinden.
 7.2 Überwachungsmaßnahmen für Druckbehälter:
 7.2.1 Für Druckbehälter in Fernwärmenetzen (Wärmetauscher in Umformstationen), die von einem Fernwärmenetzbetreiber mit einer internen Organisationseinheit betrieben werden, gelten folgende Überwachungsmaßnahmen:
 - a) Eine interne Organisationseinheit des Fernwärmenetzbetreibers, die vom Verkauf unabhängig ist, hat die Druckbehälter einschließlich ihrer Ausrüstung periodischen Kontrollen nach einem festgelegten Kontrollprogramm, das nach den diesbezüglichen Festlegungen des Druckbehälter- bzw. Ausrüstungsherstellers sowie der Erfahrungen mit ähnlichen Druckbehältern erstellt wurde, zu unterziehen. Dazu sind gegebenenfalls Sachkundige des Druckbehälter- bzw. Ausrüstungsherstellers beizuziehen.
@@ -1840,35 +1862,55 @@ Ergänzend zu § 60 gilt:
 - b) Der Betreiber hat die Aufbereitung des Kesselwassers zu dokumentieren.
 - c) Über die Kontrolle der Dokumentation gemäß Z 10.5 lit. a und b und gegebenenfalls der Kontrollen nach Z 10.1.5 lit. c hat die Kessel- bzw. Werksprüfstelle einen Kontrollbericht auszustellen und der Dokumentation über die durchgeführten Untersuchungen bzw. Prüfungen anzuschließen.
 - d) Die Untersuchungen am im Betrieb befindlichen Dampfkessel gemäß Z 10.1.5.5 sind von der prüfenden Stelle zu dokumentieren und dem Prüfbuch anzuschließen.
+**11. Löschmittelbehälter für Pulverlöscher**
+- 11.1 Die Bestimmungen dieser Anlage gelten für Löschmittelbehälter für Pulverlöscher mit einem Druckinhaltsprodukt größer als 1000 bar × Liter einschließlich deren Ausrüstung. Die Löschmittelbehälter stehen dauernd unter Druck oder werden nur im Einsatzfall druckbeaufschlagt.
+- 11.2 Für Löschmittelbehälter für Pulverlöscher einschließlich deren Ausrüstung gelten die in Z 11.2.1 angeführten Anforderungen und die in Z 11.2.2 angeführten Überwachungsmaßnahmen.
+- 11.2.1 Anforderungen:
+  - 1. Die Löschmittelbehälter sind ausschließlich mit dem vom Hersteller festgelegten Löschmittel entsprechend den Herstellerangaben (Bedienungsanleitung) zu befüllen.
+  - 2. Die Löschmittelbehälter sind gegenüber dem Löschmittel vor Korrosion zu schützen oder korrosionsbeständig auszuführen.
+  - 3. Die Löschmittelbehälter einschließlich deren Ausrüstung sind so zu lagern und aufzustellen, dass mechanische Beschädigungen, Außenkorrosion und thermische Belastungen weitestgehend auszuschließen sind.
+- 11.2.2 Überwachungsmaßnahmen:
+  - 1. Nach jeder Verwendung (Druckaufbau oder Druckabbau) eines Löschmittelbehälters ist dieser vom Betreiber auf mechanische und thermische Beschädigungen zu kontrollieren.
+  - 2. Alle zwei Jahre ist eine äußere Untersuchung gemäß § 40 durch die Kessel- bzw. Werksprüfstelle vorzunehmen.
+  - 3. Alle sechs Jahre ist gemäß § 40 eine Funktionsprüfung der Sicherheitseinrichtungen einschließlich der Überprüfung des Ansprechdruckes durch die Kessel- bzw. Werksprüfstelle vorzunehmen oder das Sicherheitsventil gegen ein geprüftes oder neues auszutauschen.
+  - 4. Alle zwölf Jahre ist eine innere Untersuchung gemäß § 41 durch die Kessel- bzw. Werksprüfstelle vorzunehmen. Eine Öffnung der Behälter ist nur bei trockener Umgebung zulässig.
+  - 5. Nach Reparaturen, Änderungen und Instandsetzungen, die die Integrität des Druckgerätes beeinträchtigen können, ist die Kesselprüfstelle mit der Durchführung von Prüfungen zur Beurteilung der Sicherheit im Betrieb zu beauftragen.
+- 11.2.3 Dokumentation:
+Die Dokumentation hat nach den Bestimmungen des § 60 zu erfolgen.
+- 11.3 Frühere spezielle Prüfprogramme für Löschmittelbehälter:
+Alle bisher in Verwendung stehenden speziellen Prüfprogramme für Löschmittelbehälter für Pulverlöscher verlieren mit dem Inkrafttreten dieser Verordnung ihre Gültigkeit.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40058148","since":"2004-11-05"} -->
+<!-- {"label":"Anl. 4","id":"NOR40171840","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
 
 **Anlage 4**
 **Technische Regeln und deren Fundstellen**
-Für die nachstehend angeführten, in der Verordnung zitierten technischen Regeln gelten folgende Fundstellen:
-| 1. ÖNORMEN: |
-| ÖNORM EN ISO 6708: | Rohrleitungsteile – Definition und Auswahl von DN (Nennweite);Ausgabe 1995-10-01 |
-| ÖNORM EN ISO 8044: | Korrosion von Metallen und Legierungen -Grundbegriffe und Definitionen; Ausgabe 1999-11-01 |
-| ÖNORM EN 13445 T 5: | Unbefeuerte Druckbehälter; Inspektion und Prüfung; Ausgabe 2002-08-01 |
-| ÖNORM EN 13480 T 5: | Metallische industrielle Rohrleitungen; Prüfung; Ausgabe 2002-08-01 |
-| ÖNORM C 1301: | Flüssiggase für Brennzwecke – Propan,Propen, Butan, Buten und deren Gemische – Anforderungen und Prüfverfahren;Ausgabe 2001-05-01 |
-Die angeführten ÖNORMEN sind beim Österreichischen Normungsinstitut, A-1021 Wien, Heinestraße 38 erhältlich.
-| 2. DIN Normen: |
-| DIN 4681 T 3: | Ortsfeste Druckbehälter aus Stahl für Flüssiggas; für erdgedeckte Aufstellung; Außenbeschichtung als Korrosionsschutz mit besonderer Wirksamkeit gegen chemische und mechanische Angriffe; Ausgabe 1986-05-00 |
-| DIN 30673: | Umhüllung und Auskleidung von Stahlrohren, -formstücken und -behältern mit Bitumen; Ausgabe 1986-12-00 |
-Die angeführten DIN Normen sind beim Österreichischen Normungsinstitut, A-1021 Wien, Heinestraße 38 erhältlich.
-| 3. ISO Normen: |
-| ISO 216: | Schreibpapier und bestimmte Gruppen von Drucksachen – Endformate – A- und B-Reihen; Ausgabe 1975-05-00 |
-Die angeführte ISO Norm ist beim Österreichischen Normungsinstitut, A-1021 Wien, Heinestraße 38 erhältlich.
-| 4. ÖVGW-Richtlinien: |
-| Richtlinie G 20: | Kathodischer Korrosionsschutz – Planung und Errichtung – Planung und Errichtung von kathodischen Korrosionsschutzanlagen für erdverlegte Gasleitungen aus Stahlrohren und für Lagerbehälter aus Stahl; Ausgabe 2000-09-00 |
-| Richtlinie G 21: | Kathodischer Korrosionsschutz – Inbetriebnahme und Überwachung – Inbetriebnahme und Überwachung des kathodischen Korrosionsschutzes für erdverlegte Gasleitungen aus Stahlrohren und für Lagerbehälter aus Stahl; Ausgabe 1999-06-00 |
-Die angeführten ÖVWG-Richtlinien wurden von der Österreichischen Vereinigung für das Gas- und Wasserfach – ÖVGW, Stubenring 14, A-1010 Wien herausgegeben sind beim Österreichischen Normungsinstitut, A-1021 Wien, Heinestraße 38 erhältlich.
-| 5. VGB-Richtlinien: |
-| Richtlinie 509 L: | VGB-Richtlinie; Wiederkehrende Prüfungen an Rohrleitungsanlagen in fossilbefeuerten Wärmekraftwerken (nicht zum Dampfkessel und Turbosatz gehörende Rohrleitungsanlagen); Ausgabe 1984-01-00 |
-Die angeführte VGB-Richtlinie wurde von der VGB Power Tech e.V. herausgegeben und beim VGB Power Tech Service GmbH Verlag, Postfach 103923, D-45039 Essen erhältlich sowie über das Österreichische Normungsinstitut beziehbar.
-| 6. FW-Richtlinien: |
-| Richtlinie FW 510: | Richtlinien für Kreislaufwasser in Heisswasser- und Warmwasserheizungsanlagen (Industrie- und Fernwärmenetze); Ausgabe 02-1989 |
-| Richtlinie FW 511: | Empfehlung für die Überwachung des Kreislaufwassers in Heisswasser- und Warmwasserheizanlagen (Industrie- und Fernwärmenetze); Ausgabe 08-1994 |
-Die angeführten FW-Richtlinien wurden von der Arbeitsgemeinschaft Fernwärme – AGFW – e.V. bei der VDEW, Stresemannallee 23, D-60596 Frankfurt/Main 70, herausgegeben und sind bei der VWEW-Energie GmbH, Rebstöckerstraße 59, D-60326 Frankfurt/Main erhältlich, oder als VdTÜV Merkblätter TCh 1466 bzw. TCh 1468 (Herausgeber: Vereinigung der Technischen Überwachungs-Vereine e.V. Essen) beim Verlag TÜV Rheinland Berlin – Brandenburg, Am Grauen Stein; D-51105 Köln erhältlich sowie über das Österreichische Normungsinstitut beziehbar.
+**Für die folgenden, in Zusammenhang mit der Verordnung stehenden technischen Regeln gelten folgende Fundstellen:**
+- 1. ÖNORMEN:
+| ÖNORM EN ISO 216: | Schreibpapier und bestimmte Gruppen von Drucksachen – Endformate – A und BReihen und Kennzeichnung der Maschinenlaufrichtung (ISO 216:2007); Ausgabe 20080101 |
+| ÖNORM EN ISO 6708: | Rohrleitungsteile – Definition und Auswahl von DN (Nennweite); Ausgabe 19951001 |
+| ÖNORM EN ISO 8044: | Korrosion von Metallen und Legierungen – Grundbegriffe und Definitionen; Ausgabe 19991101 |
+| ÖNORM EN 13445 T 5: | Unbefeuerte Druckbehälter; Inspektion und Prüfung; Ausgabe 20131115 |
+| ÖNORM EN 13480 T 5: | Metallische industrielle Rohrleitungen; Prüfung; Ausgabe 20131115 |
+| ÖNORM EN 13636: | Kathodischer Korrosionsschutz von unterirdischen metallenen Tankanlagen und zugehörigen Rohrleitungen; Ausgabe 2004-10-01 |
+Die angeführten ÖNORMEN sind bei AUSTRIAN-STANDARDS (vormals: Österreichisches Normungsinstitut), 1021 Wien, Heinestraße 38 erhältlich.
+- 2. DIN Normen:
+| DIN 4681 T 3: | Ortsfeste Druckbehälter aus Stahl für Flüssiggas; für erdgedeckte Aufstellung; Außenbeschichtung als Korrosionsschutz mit besonderer Wirksamkeit gegen chemische und mechanische Angriffe; Ausgabe Mai 1986 |
+| DIN 30673: | Umhüllung und Auskleidung von Stahlrohren, formstücken und behältern mit Bitumen; Ausgabe Dezember 1986 |
+DIN Normen können auf www.din.de kostenfrei eingesehen werden und über die angeführten Auslegestellen auch erworben werden.
+- 3. ÖVGWRichtlinien:
+Alte Regelwerkstruktur:
+| Richtlinie G 20: | Kathodischer Korrosionsschutz Planung und Errichtung – Planung und Errichtung von kathodischen Korrosionsschutzanlagen für erdverlegte Gasleitungen aus Stahlrohren und für Lagerbehälter aus Stahl; Ausgabe September 2000 |
+| Richtlinie G 21: | Kathodischer Korrosionsschutz – Inbetriebnahme und Überwachung Inbetriebnahme und Überwachung des kathodischen Korrosionsschutzes für erdverlegte Gasrohrleitungen aus Stahlrohren und für Lagerbehälter aus Stahl; Ausgabe Juni 2005 |
+Neue Regelwerkstruktur:
+| Richtlinie G E811: | Planung und Errichtung von kathodischen Korrosionsschutzanlagen für erdverlegte Erdgasleitungen aus Stahl; Ausgabe Februar 2015 |
+| Richtlinie G B112: | In- und Außerbetriebnahme von Nebenanlagen; Ausgabe Februar 2015 |
+| Richtlinie G B331: | Betrieb und Instandhaltung von kathodischen Korrosionsschutzanlagen für erdverlegte Erdgasleitungen aus Stahl; Ausgabe Februar 2015 |
+| Richtlinie G O310: | Personalqualifikationen, Aus- und Weiterbildung; Ausgabe November 2011 |
+Die angeführten ÖVGWRichtlinien wurden von der Österreichischen Vereinigung für das Gas und Wasserfach ÖVGW, Schubertring 14, 1010 Wien herausgegeben und sind dort und beim Austrian Standards Institute (vormals: Österreichisches Normungsinstitut), 1021 Wien, Heinestraße 38 erhältlich.
+- 4. VGBRichtlinien:
+| VGBR 509 L | Wiederkehrende Prüfungen an Rohrleitungsanlagen in fossilbefeuerten Wärmekraftwerken; Zweite Ausgabe 2002 |
+Die angeführte VGBRichtlinie kann bei VGB PowerTech Service GmbH bezogen werden. (http://www.vgb.org)
+- 5. FWRichtlinien:
+| Richtlinie FW 510: | Richtlinien für Kreislaufwasser in Heisswasser- und Warmwasserheizungsanlagen (Industrie- und Fernwärmenetze); Ausgabe Dezember 2013 |
+Die angeführte Richtlinie kann über das Internet (https://www.agfw.de) bestellt werden.
