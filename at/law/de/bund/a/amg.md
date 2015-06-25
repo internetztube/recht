@@ -1632,7 +1632,7 @@ direkt an diese sowie an Zahnambulatorien abgegeben werden.
 (3) Über die Empfänger von unverkäuflichen Ärztemustern sowie über Art, Umfang und Zeitpunkt der Abgabe derselben sind Nachweise zu führen und auf Verlangen dem Bundesamt für Sicherheit im Gesundheitswesen vorzulegen. Der Bundesminister hat durch Verordnung nähere Bestimmungen über Art und Form der Nachweise zu erlassen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40148015","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
+<!-- {"label":"§ 59","id":"NOR40170422","since":"2015-06-25","amended_by":"BGBl. I Nr. 48/2013"} -->
 
 **Abgabe im Kleinen**
 § 59. (1) Arzneimittel dürfen nur durch Apotheken abgegeben werden, sofern in den §§ 57 und 58 oder im folgenden nichts anderes bestimmt ist.
@@ -1646,16 +1646,27 @@ direkt an diese sowie an Zahnambulatorien abgegeben werden.
 (8) Medizinische Gase dürfen auch durch Gewerbetreibende abgegeben werden, die gemäß der Gewerbeordnung 1994 zur Abgabe von komprimierten technischen Gasen im Kleinverkauf berechtigt sind.
 (9) Die Abgabe von Arzneimitteln in Selbstbedienung oder durch Fernabsatz ist verboten.
 (10) Das Fernabsatzverbot gemäß Abs. 9 gilt nicht für in Österreich zugelassene oder registrierte nicht rezeptpflichtige Humanarzneispezialitäten, die im Wege des Fernabsatzes
-- 1. (Anm.: tritt ein Jahr nach der Veröffentlichung der Durchführungsrechtsakte der Europäischen Kommission gemäß Art. 85c Abs. 3 der Richtlinie 2001/83/EG im Amtsblatt der Europäischen Union in Kraft (vgl. § 94i Abs. 3).)
+- 1. innerhalb Österreichs durch öffentliche Apotheken, oder
 - 2. nach Österreich durch Apotheken einer anderen EWR-Vertragspartei, die nach den dort geltenden Rechtsvorschriften dazu befugt sind,
 abgegeben werden.
 (11) Das Fernabsatzverbot gemäß Abs. 9 gilt nicht für Humanarzneispezialitäten, die den nationalen Rechtsvorschriften einer anderen EWR-Vertragspartei entsprechen, sofern diese dort nicht rezeptpflichtig sind, die im Wege des Fernabsatzes durch öffentliche Apotheken in das Gebiet dieser EWR-Vertragspartei abgegeben werden.
 
 ## § 59a
-<!-- {"label":"§ 59a","id":"NOR40148025","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
+<!-- {"label":"§ 59a","id":"NOR40170423","since":"2015-06-25","amended_by":"BGBl. I Nr. 48/2013"} -->
 
 **Fernabsatz**
-§ 59a. (1) bis (4) (Anm.: Abs. 1 bis 4 treten ein Jahr nach der Veröffentlichung der Durchführungsrechtsakte der Europäischen Kommission gemäß Art. 85c Abs. 3 der Richtlinie 2001/83/EG im Amtsblatt der Europäischen Union in Kraft (vgl. § 94 Abs. 3).)
+§ 59a. (1) Die Abgabe von Humanarzneispezialitäten im Wege des Fernabsatzes gemäß § 59 Abs. 10 Z 1 und Abs. 11 darf nur durch öffentliche Apotheken erfolgen, die die Anforderungen gemäß Abs. 2 und 3 erfüllen.
+(2) Öffentliche Apotheken, die beabsichtigen, Humanarzneispezialitäten zum Verkauf an die Öffentlichkeit im Wege des Fernabsatzes anzubieten, haben dies vor Aufnahme der Tätigkeit dem Bundesamt für Sicherheit im Gesundheitswesen unter Angabe des Namens des Betreibers und der Anschrift, des Datums des Beginns der Tätigkeit und der Adresse der zu diesem Zweck genutzten Webseiten einschließlich aller Angaben zu deren Identifizierung anzuzeigen. Änderungen dieser Angaben sind unverzüglich anzuzeigen.
+(3) Die Webseiten gemäß Abs. 2 müssen mindestens
+- 1. die Adresse und sonstige Kontaktdaten des Bundesamtes für Sicherheit im Gesundheitswesen aufweisen,
+- 2. auf jeder Seite der Webseite, die sich auf das Angebot des Verkaufs von Humanarzneispezialitäten durch Fernabsatz bezieht, das gemeinsame Logo nach Art. 85c Abs. 3 der Richtlinie 2001/83/EG, das eine Verbindung zur Liste gemäß Abs. 4 Z 3 beinhalten muss, gut sichtbar anzeigen, und
+- 3. eine Verbindung zum Internetportal des Bundesamtes für Sicherheit im Gesundheitswesen gemäß § 27 Abs. 4 haben.
+(4) Das Bundesamt für Sicherheit im Gesundheitswesen hat über das Internetportal gemäß § 27 Abs. 4 mindestens folgende Angaben zur Verfügung zu stellen:
+- 1. Angaben zu den auf das Angebot an die Öffentlichkeit zum Verkauf von Humanarzneispezialitäten durch Fernabsatz anzuwendenden Rechtsvorschriften,
+- 2. Angaben über den Zweck des gemeinsamen Logos nach Art. 85c Abs. 3 der Richtlinie 2001/83/EG,
+- 3. eine Liste der öffentlichen Apotheken gemäß Abs. 1 sowie die Adressen ihrer Webseiten,
+- 4. Informationen über die Gefahren für die Gesundheit und das Leben von Menschen durch Humanarzneispezialitäten, die illegal im Wege des Fernabsatzes an die Öffentlichkeit abgegeben werden, und
+- 5. eine in regelmäßigen Abständen aktualisierte Übersicht über die EWR-Vertragsparteien, in denen für die Abgabe von Arzneimitteln durch Fernabsatz den österreichischen Vorschriften vergleichbare Sicherheitsstandards bestehen.
 (5) Humanarzneispezialitäten, die durch Fernabsatz abgegeben werden, dürfen nur in einer dem üblichen persönlichen Bedarf entsprechenden Menge versendet werden, und sind
 - 1. so zu verpacken, transportieren und auszuliefern, dass ihre Qualität und Wirksamkeit nicht beeinträchtigt wird, und
 - 2. nachweislich der Person auszufolgen, die vom Auftraggeber der Bestellung der jeweiligen öffentlichen Apotheke mitgeteilt wurde.
