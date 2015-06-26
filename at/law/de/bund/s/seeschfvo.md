@@ -2138,7 +2138,7 @@ diese Angaben sind von der untersuchten Person durch Unterschrift zu bestätigen
 - 4. für Weltweite Fahrt – Berechtigung zur selbstständigen Führung von Jachten im Fahrtbereich 4.
 
 ## § 202
-<!-- {"label":"§ 202","id":"NOR40140091","since":"2012-05-26","amended_by":"BGBl. II Nr. 169/2012"} -->
+<!-- {"label":"§ 202","id":"NOR40171790","since":"2015-06-26"} -->
 
 **Anforderungen an Bewerberinnen und Bewerber**
 § 202. (1) Bewerberinnen und Bewerber um ein Internationales Zertifikat für die Führung von Jachten müssen zum Zeitpunkt der Ablegung der Prüfung
@@ -2148,64 +2148,59 @@ diese Angaben sind von der untersuchten Person durch Unterschrift zu bestätigen
 (2) Bewerberinnen und Bewerber, die das 18. Lebensjahr noch nicht vollendet haben, bedürfen zur Ablegung der Prüfung der schriftlichen Zustimmung des gesetzlichen Vertreters.
 (3) Die geistige und körperliche Eignung der Bewerberin bzw. des Bewerbers ist durch ein ärztliches Zeugnis nachzuweisen. Sie hat jener zum Lenken eines Kraftfahrzeugs der Klasse B gemäß § 2 des Führerscheingesetzes – FSG, BGBl. I Nr. 120/1997 in der jeweils geltenden Fassung, mit der Maßgabe zu entsprechen, dass darüber hinaus ein ausreichendes Farbunterscheidungsvermögen nachgewiesen sein muss.
 (4) Von der Beibringung eines ärztlichen Zeugnisses kann abgesehen werden, wenn die Bewerberin bzw. der Bewerber ein im Inland zu Recht bestehendes Befähigungszeugnis für die selbstständige Führung von Triebwagen, Kraft- oder Luftfahrzeugen oder ein Kapitäns- oder Schiffsführerpatent für österreichische Binnengewässer vorlegt. Ist für ein solches der Nachweis des Farbunterscheidungsvermögens nicht erforderlich, ist dieser gesondert zu erbringen.
-(5) Die seemännische Praxis und die Seefahrterfahrung gemäß Abs. 1 Z 3 sind für
-- 1. Watt- oder Tagesfahrt (§ 2 Z 7) durch 50 Seemeilen, insbesondere als Wachführer,
-- 2. für Küstenfahrt (§ 2 Z 8) durch 500 Seemeilen und 18 Bordtage, insbesondere als Wachführer,
-- 3. für Küstennahe Fahrt (§ 2 Z 9) durch 1000 Seemeilen und 30 Bordtage, insbesondere als Wachführer, jedoch mindestens 250 Seemeilen als Schiffsführer,
-- 4. für Weltweite Fahrt (§ 2 Z 10) durch 3500 Seemeilen und 70 Bordtage, insbesondere als Wachführer, jedoch mindestens 1000 Seemeilen als Schiffsführer,
-in Berücksichtigung des Fahrtbereichs, der Art (Segel- oder Motorjacht) und Größe der Jacht und deren unterschiedlicher Bedienung und Führung bei Tag und bei Nacht mittels Logbuch, vom Schiffsführer unterfertigter auszugsweiser Abschrift des Logbuchs oder sonstiger logbuchähnlicher Aufzeichnungen nachzuweisen.
-
-## § 203
-<!-- {"label":"§ 203","id":"NOR40140092","since":"2012-05-26"} -->
-
-**Prüfungsordnung**
-§ 203. (1) Die Prüfungsordnung muss eine theoretische und eine praktische Prüfung vorsehen, in denen Bewerberinnen und Bewerber um ein Internationales Zertifikat für die Führung von Jachten folgendes nachweisen:
-- 1. Ausreichende Kenntnisse der für die Führung von Jachten auf See maßgeblichen Verkehrsvorschriften und die erforderlichen nautischen und technischen Kenntnisse für sichere Schifffahrt auf See und
-- 2. die Fähigkeit zur Anwendung dieser Kenntnisse in der Praxis.
-(2) Die Prüfung muss mindestens folgende Fachgebiete umfassen:
-- 1. ausreichende Kenntnis der geltenden Vorschriften und der nautischen Veröffentlichungen, insbesondere die Kollisionsverhütungsregeln einschließlich der Vorschriften für die Fahrwasserbezeichnung;
-- 2. allgemeine Kenntnisse über Jachttypen, Jachtbau, Verwendung und Mitführen von Sicherheitsausrüstung, Betrieb und Wartung von Segeln bzw. Antriebsmaschinen;
-- 3. Schiffsführung und Kenntnisse über den Einfluss von Wind, Strom und begrenztem Flottwasser;
-- 4. Verhalten beim Begegnen und Überholen anderer Fahrzeuge;
-- 5. Ankern und Festmachen unter allen Umgebungsbedingungen;
-- 6. Manövrieren in Schleusen und Häfen;
-- 7. allgemeine Kenntnisse der Wetterkunde;
-- 8. allgemeine Navigationskenntnisse, insbesondere Bestimmung eines Standorts und Festlegen eines sicheren Kurses;
-- 9. Verhalten unter besonderen Umständen, insbesondere
-  - a) Grundlagen der Unfallverhütung einschließlich Mann-über-Bord-Manöver,
-  - b) Maßnahmen im Fall von Zusammenstößen, Maschinenversagen oder Grundberührung, einschließlich Leckabdichtung und Hilfeleistung in Notfällen,
-  - c) Verwendung von Rettungsmitteln und Rettungsausrüstung,
-  - d) Brandverhütung und -bekämpfung und
-  - e) Vermeidung von Gewässerverschmutzung;
-- 10. Besonderheiten der Leistung Erster Hilfe unter Berücksichtigung des Fahrtbereichs;
-- 11. Umweltschutz auf See.
-(3) Die Prüfungsordnung muss einen die Fachgebiete gemäß Abs. 2 umfassenden Lernzielkatalog enthalten, anhand dessen die Kenntnisse der Bewerberinnen und Bewerber zu beurteilen sind.
-(4) Die theoretische Prüfung muss eine Kartenarbeit mit einer dem Fahrtbereich angemessenen Navigationsaufgabe, für die Fahrtbereiche 2 bis 4 jedenfalls einschließlich Stromeinfluss, enthalten.
-(5) Die praktische Prüfung ist in Form einer Prüfungsfahrt abzuhalten, deren Dauer und Fahrtstrecke entsprechend dem jeweiligen Fahrtbereich die Beurteilung der Fähigkeiten der Bewerberin bzw. des Bewerbers hinsichtlich Schiffsführung, allgemeiner Seemannschaft, Navigation, Hafenmanöver und Verhalten in Notfällen (insbesondere Mann-über-Bord-Manöver) bei Tag und bei Nacht erlauben.
-(6) Die praktische Prüfung ist an Bord einer Jacht abzuhalten, welche nach Art (Segel- oder Motorjacht), Größe und Ausrüstung für den entsprechenden Fahrtbereich und für die Beurteilung der Kenntnisse entsprechend dem angestrebten Berechtigungsumfang des Internationalen Zertifikats geeignet ist.
-(7) Die praktische Prüfung darf erst abgenommen werden, wenn die theoretische Prüfung mit Erfolg abgelegt worden ist. Zwischen der theoretischen und der praktischen Prüfung dürfen nicht mehr als zwei Jahre liegen. Nach Ablauf dieser Frist ist die theoretische Prüfung zu wiederholen.
-(8) In der Prüfungsordnung kann vorgesehen werden, dass bereits erfolgreich abgelegte Prüfungsteile bei Ablegung einer Prüfung für einen erweiterten Berechtigungsumfang nicht wiederholt werden müssen.
-(9) Die erfolgreich abgelegte praktische Prüfung für die Fahrtbereiche 2, 3 oder 4 ersetzt unabhängig von der Art der Jacht die praktische Prüfung für den Fahrtbereich 1.
+(5) Die seemännische Praxis und die Seefahrterfahrung gemäß Abs. 1 Z 3 sind unter Berücksichtigung des Fahrtbereichs, der Art (Motor- oder Segeljacht) und Größe der Jacht und deren Bedienung und Führung bei Tag und bei Nacht mittels Logbuchs, vom Schiffsführer unterfertigter auszugsweiser Abschrift des Logbuchs oder sonstiger logbuchähnlicher Aufzeichnungen nachzuweisen
+- 1. für die Watt- oder Tagesfahrt (§ 2 Z 7) für Motorjachten durch 50 Seemeilen;
+- 2. für die Küstenfahrt (§ 2 Z 8) für Motorjachten durch 300 Seemeilen und 12 Bordtage;
+- 3. für die Küstennahe Fahrt (§ 2 Z 9) für Motorjachten durch 1 000 Seemeilen und 36 Bordtage, davon mindestens 250 Seemeilen als Schiffsführer;
+- 4. für die Weltweite Fahrt (§ 2 Z 10) für Motorjachten durch 3 500 Seemeilen und 70 Bordtage, davon mindestens 1 400 Seemeilen als Schiffsführer;
+- 5. für die Watt- oder Tagesfahrt für Segeljachten durch 50 Seemeilen;
+- 6. für die Küstenfahrt für Segeljachten durch 500 Seemeilen und 18 Bordtage;
+- 7. für die Küstennahe Fahrt für Segeljachten durch 1 500 Seemeilen und 48 Bordtage, davon mindestens 500 Seemeilen als Schiffsführer;
+- 8. für die Weltweite Fahrt für Segeljachten durch 5 000 Seemeilen und 70 Bordtage, davon mindestens 2 000 Seemeilen als Schiffsführer.
+(6) Für die Erlangung eines Internationalen Zertifikats für Motorjachten ist die seemännische Praxis und die Seefahrterfahrung gemäß Abs. 5 auf Motorjachten und für die Erlangung eines Internationalen Zertifikats für Segeljachten ist die seemännische Praxis und die Seefahrterfahrung auf Segeljachten nachzuweisen.
+(7) Sofern die seemännische Praxis und die Seefahrterfahrung nicht ausdrücklich als Schiffsführerin bzw. Schiffsführer gemäß Abs. 5 Z 3, 4, 7 und 8 nachzuweisen sind, sind sie von der Bewerberin bzw. vom Bewerber, wenn sie bzw. er nicht als Wach- oder Schiffsführerin bzw. führer eingesetzt wurde, als Crewmitglied in verantwortlicher Funktion nachzuweisen.
+(8) Für die Erweiterung des Berechtigungsumfangs betreffend die Art der Jacht (Motor- oder Segeljacht) sind zusätzlich zur seemännischen Praxis und Seefahrterfahrung gemäß Abs. 5 bis 7 folgende Nachweise zu erbringen:
+- 1. von Segeljachten Fahrtbereich 2, 3 oder 4 auf Motorjachten Fahrtbereich 2 mindestens fünf Bordtage und 100 Seemeilen auf Motorjachten;
+- 2. von Motorjachten Fahrtbereich 2, 3 oder 4 auf Segeljachten Fahrtbereich 2 mindestens zwölf Bordtage und 300 Seemeilen auf Segeljachten.
 
 ## § 204
-<!-- {"label":"§ 204","id":"NOR40140093","since":"2012-05-26","amended_by":"BGBl. II Nr. 169/2012"} -->
+<!-- {"label":"§ 204","id":"NOR40171791","since":"2015-06-26"} -->
 
 **Qualifikation der Prüferinnen und Prüfer**
-§ 204. (1) Die geistige und körperliche Eignung der Prüferinnen und Prüfer muss den Anforderungen gemäß § 202 Abs. 3 entsprechen.
+§ 204. (1) Die geistige und körperliche Eignung der Prüferinnen und Prüfer hat den Anforderungen gemäß § 202 Abs. 3 zu entsprechen.
 (2) Die fachliche Qualifikation der Prüferinnen und Prüfer, getrennt nach Motor- und Segeljachten, hat jeweils mindestens zu umfassen:
-- 1. seit mindestens drei Jahren Besitz des Befähigungsausweises für den der Prüfung entsprechenden Fahrtbereich, zumindest jedoch für den Fahrtbereich 2;
-- 2. seemännische Praxis im Ausmaß von mindestens 5000 Seemeilen, davon mindestens 2000 als verantwortliche Schiffsführerin bzw. verantwortlicher Schiffsführer;
-- 3. mindestens 30 Bordtage innerhalb der letzten fünf Jahre als verantwortliche Schiffsführerin bzw. verantwortlicher Schiffsführer. Diese seemännische Praxis ist im Abstand von fünf Jahren jeweils neuerlich nachzuweisen; die Prüfungstätigkeit begründet keine derartigen Bordtage;
-- 4. für die Fahrtbereiche 2 und 3 Besitz zumindest eines UKW-Betriebszeugnisses II (SRC), für den Fahrtbereich 4 zumindest eines Allgemeinen Betriebszeugnisses II (LRC) gemäß Funker-Zeugnisgesetz 1998 – FZG, BGBl. I Nr. 26/1999 in der jeweils geltenden Fassung;
+- 1. seit mindestens drei Jahren der Besitz des Befähigungsausweises für den der Prüfung entsprechenden Fahrtbereich, zumindest jedoch für den Fahrtbereich 2;
+- 2. folgende seemännische Praxis und Seefahrterfahrung:
+  - a) für den Fahrtbereich 1 für Motorjachten im Ausmaß von mindestens 2 000 Seemeilen, davon mindestens 1 000 als Schiffsführerin bzw. Schiffsführer;
+  - b) für den Fahrtbereich 2 für Motorjachten im Ausmaß von mindestens 3 500 Seemeilen, davon mindestens 2 000 als Schiffsführerin bzw. Schiffsführer;
+  - c) für den Fahrtbereich 3 für Motorjachten im Ausmaß von mindestens 7 000 Seemeilen, davon mindestens 4 000 als Schiffsführerin bzw. Schiffsführer;
+  - d) für den Fahrtbereich 4 für Motorjachten im Ausmaß von mindestens 10 000 Seemeilen, davon mindestens 6 000 als Schiffsführerin bzw. Schiffsführer;
+  - e) für den Fahrtbereich 1 für Segeljachten im Ausmaß von mindestens 2 000 Seemeilen, davon mindestens 1 000 als Schiffsführerin bzw. Schiffsführer;
+  - f) für den Fahrtbereich 2 für Segeljachten im Ausmaß von mindestens 5 000 Seemeilen, davon mindestens 3 000 als Schiffsführerin bzw. Schiffsführer;
+  - g) für den Fahrtbereich 3 für Segeljachten im Ausmaß von mindestens 10 000 Seemeilen, davon mindestens 6 000 als Schiffsführerin bzw. Schiffsführer;
+  - h) für den Fahrtbereich 4 für Segeljachten im Ausmaß von mindestens 15 000 Seemeilen, davon mindestens 9 000 als Schiffsführerin bzw. Schiffsführer;
+- 3. mindestens 30 Bordtage innerhalb der letzten fünf Jahre, davon mindestens 18 als Schiffsführerin bzw. Schiffsführer und mindestens 12 auf der Art von Jachten, für die eine Prüferinnen- bzw. Prüferbestellung durch eine Prüfungsorganisation gemäß § 15 Abs. 1 SeeSchFG erteilt werden soll. Diese seemännische Praxis ist im Abstand von fünf Jahren jeweils neuerlich nachzuweisen; die Prüfungstätigkeit begründet keine derartigen Bordtage;
+- 4. für die Fahrtbereiche 2 und 3 Besitz zumindest eines UKW-Betriebszeugnisses II (SRC), für den Fahrtbereich 4 zumindest eines Allgemeinen Betriebszeugnisses II (LRC) gemäß Funker-Zeugnisgesetz 1998 – FZG, BGBl. I Nr. 26/1999, in der jeweils geltenden Fassung;
 - 5. einen Nachweis über die Ausbildung für die Leistung Erster Hilfe (§ 15 Abs. 11 SeeSchFG).
+(3) Prüferinnen und Prüfer für die Fahrtbereiche 3 und 4 müssen seemännische Praxis und Seefahrterfahrung als Schiffsführerin bzw. Schiffsführer im betreffenden Fahrtbereich nachweisen.
+
+## § 204a
+<!-- {"label":"§ 204a","id":"NOR40171793","since":"2015-06-26"} -->
+
+**Zusätzliche Berechtigungen der Prüferinnen und Prüfer**
+§ 204a. (1) Abweichend von § 204 Abs. 2 Z 2 lit. a dürfen Prüferinnen und Prüfer, die über eine Prüferinnen- bzw. Prüferbestellung einer Prüfungsorganisation gemäß § 15 Abs. 1 SeeSchFG für den Fahrtbereich 2 für Segeljachten verfügen, auch Prüfungen für Fahrtbereich 1 für Motorjachten abnehmen, wenn sie einen Befähigungsausweis für Fahrtbereich 1 oder höherwertig für Motorjachten sowie ein Schiffsführerpatent – 10 m – Seen und Flüsse oder ein höherwertiges Schiffsführerpatent für Binnengewässer oder ein Bodenseeschifferpatent Kategorie A besitzen.
+(2) Abweichend von § 204 Abs. 2 Z 2 lit. e dürfen Prüferinnen und Prüfer, die über eine Prüferinnen- bzw. Prüferbestellung einer Prüfungsorganisation gemäß § 15 Abs. 1 SeeSchFG für den Fahrtbereich 2 für Motorjachten verfügen, auch Prüfungen für den Fahrtbereich 1 für Segeljachten abnehmen, wenn sie einen Befähigungsausweis für den Fahrtbereich 1 oder höherwertig für Segeljachten besitzen.
+(3) Abweichend von § 204 Abs. 2 Z 2 lit. b dürfen Prüferinnen und Prüfer, die über eine Prüferinnen- bzw. Prüferbestellung einer Prüfungsorganisation gemäß § 15 Abs. 1 SeeSchFG für den Fahrtbereich 2 für Segeljachten verfügen, auch Prüfungen für Fahrtbereich 2 für Motorjachten abnehmen, wenn sie einen Befähigungsausweis für Fahrtbereich 2 oder höherwertig für Motorjachten besitzen und 500 Seemeilen Erfahrung auf Motorjachten als Schiffsführer nachweisen können.
+(4) Abweichend von § 204 Abs. 2 Z 2 lit. f dürfen Prüferinnen und Prüfer, die über eine Prüferinnen- bzw. Prüferbestellung einer Prüfungsorganisation gemäß § 15 Abs. 1 SeeSchFG für den Fahrtbereich 2 für Motorjachten verfügen, auch Prüfungen für den Fahrtbereich 2 für Segeljachten abnehmen, wenn sie einen Befähigungsausweis für den Fahrtbereich 2 oder höherwertig für Segeljachten besitzen und 1 000 Seemeilen seemännische Praxis und Seefahrterfahrung auf Segeljachten als Schiffsführer nachweisen können.
 
 ## § 209
-<!-- {"label":"§ 209","id":"NOR40140094","since":"2012-05-26","amended_by":"BGBl. II Nr. 169/2012"} -->
+<!-- {"label":"§ 209","id":"NOR40171792","since":"2015-06-26","amended_by":"BGBl. II Nr. 169/2015"} -->
 
 **TEIL O**
 **Inkrafttreten**
 § 209. (1) Diese Verordnung tritt mit 15. April 1981 in Kraft.
 (2) § 2 Z 7 und Teil N in der Fassung BGBl. II Nr. 169/2012 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(3) § 202, § 204 und § 204a in der Fassung BGBl. II Nr. 169/2015 treten mit Ablauf des Tages der Kundmachung in Kraft. Gleichzeitig tritt § 203 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12149121","since":"1981-04-15"} -->
