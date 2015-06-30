@@ -31,7 +31,7 @@ language_status: "official"
 (4) Die Militärperson auf Zeit hat der zuständigen Behörde den erfolgreichen Abschluss der Berufsförderungsmaßnahme nachzuweisen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40172095","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 3","id":"NOR40172096","since":"2015-06-30","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Berufsförderung nach Beendigung des Dienstverhältnisses**
 § 3. (1) Auf Antrag ist der ehemaligen Militärperson auf Zeit nach Beendigung des Dienstverhältnisses eine Berufsförderung unter den Voraussetzungen des § 2 Abs. 1 zu bewilligen. § 2 Abs. 2 gilt sinngemäß.
@@ -49,10 +49,10 @@ language_status: "official"
 (3) Die in Abs. 1 angeführten Behörden sowie das Heerespersonalamt dürfen die für die Vollziehung dieses Bundesgesetzes erforderlichen Daten verarbeiten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40047243","since":"2004-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40172097","since":"2015-06-30","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Kostentragung**
-§ 5. (1) Der Bund trägt die notwendigen Kosten der Berufsförderung. Diese dürfen insgesamt das 14fache des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung nicht übersteigen.
+§ 5. (1) Der Bund trägt die notwendigen Kosten der Berufsförderung. Diese dürfen insgesamt das 14fache des Referenzbetrages gemäß § 3 Abs. 4 des Gehaltsgesetzes 1956 – GehG, BGBl. Nr. 54/1956, nicht übersteigen.
 (2) Kann die Militärperson auf Zeit den erfolgreichen Abschluss gemäß § 2 Abs. 4 nicht nachweisen, besteht kein Anspruch auf Kostenersatz.
 (3) Kann die ehemalige Militärperson auf Zeit den angemessenen Fortschritt gemäß § 3 Abs. 5 nicht nachweisen, endet der Anspruch auf Kostenersatz.
 (4) Wird eine Berufsförderungsmaßnahme gemäß § 2 erst nach Beendigung des Dienstverhältnisses im Rahmen einer Berufsförderung gemäß § 3 erfolgreich abgeschlossen, besteht Anspruch auf Kostenersatz gemäß Abs. 1.
@@ -123,6 +123,15 @@ gebührt neben der Beihilfe gemäß Abs. 1 zusätzlich ein monatlich im nachhine
 **Verweisungen**
 § 13. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
+## § 13a
+<!-- {"label":"§ 13a","id":"NOR40172098","since":"2015-06-30","amended_by":"BGBl. I Nr. 65/2015"} -->
+
+**Verjährung**
+§ 13a. (1) Der Anspruch auf Leistungen verjährt, wenn er nicht innerhalb von drei Jahren geltend gemacht wird, nachdem die anspruchsbegründende Leistung erbracht worden oder der anspruchsbegründende Tatbestand entstanden ist.
+(2) Das Recht auf Rückforderung zu Unrecht entrichteter Leistungen verjährt nach drei Jahren ab ihrer Entrichtung.
+(3) Was trotz Verjährung geleistet worden ist, kann nicht zurückgefordert werden.
+(4) Die Bestimmungen des bürgerlichen Rechtes über die Hemmung und Unterbrechung der Verjährung sind mit der Maßgabe anzuwenden, dass die Geltendmachung eines Anspruches im Verwaltungsverfahren einer Klage gleichzuhalten ist.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40172099","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
@@ -141,7 +150,7 @@ gebührt neben der Beihilfe gemäß Abs. 1 zusätzlich ein monatlich im nachhine
 § 15. Auf Berufsförderungen, die vor dem 1. Jänner 2004 genehmigt oder begonnen wurden, ist das MilBFG in der bis zum 31. Dezember 2003 geltenden Fassung weiterhin anzuwenden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40047254","since":"2004-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40172100","since":"2015-06-30","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Vollziehung**
 § 16. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
@@ -150,4 +159,4 @@ gebührt neben der Beihilfe gemäß Abs. 1 zusätzlich ein monatlich im nachhine
 - 3. hinsichtlich des § 12,
   - a) soweit sich dieser auf Stempel- und Rechtsgebühren sowie auf Bundesverwaltungsabgaben bezieht, der Bundesminister für Finanzen,
   - b) soweit sich dieser auf Gerichts- und Justizverwaltungsabgaben bezieht, der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen,
-- 4. hinsichtlich der übrigen Bestimmungen der Bundesminister für Landesverteidigung.
+- 4. hinsichtlich der übrigen Bestimmungen die Bundesministerin oder der Bundesminister für Landesverteidigung und Sport.
