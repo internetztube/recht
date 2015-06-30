@@ -40,7 +40,7 @@ nicht anzuwenden.
 - 3. der Bedienstete auf alle nach dem 1. Abschnitt des 1. Teiles dieses Bundesgesetzes gebührenden Leistungen schriftlich verzichtet, wobei ein teilweiser Verzicht unzulässig ist. Ein Verzicht ist rechtsunwirksam, wenn ihm eine Bedingung beigefügt ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12017510","since":"1999-04-01"} -->
+<!-- {"label":"§ 2","id":"NOR40172080","since":"2015-06-30","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Bestandteile der Auslandszulage**
 § 2. (1) Die Auslandszulage setzt sich aus einem Prozentsatz des Sockelbetrages und allfälligen Zuschlägen zusammen.
@@ -49,10 +49,10 @@ nicht anzuwenden.
 - 2. im Fall des § 1 Abs. 1 Z 2 aus 50% des Sockelbetrages,
 - 3. im Fall des § 1 Abs. 1 Z 3 aus 75% des Sockelbetrages und Zuschlägen,
 - 4. im Fall des § 1 Abs. 1 Z 4 aus 40% des Sockelbetrages und Zuschlägen.
-(3) Die Höhe des Sockelbetrages und der Zuschläge ist in Werteinheiten festgesetzt. Eine Werteinheit entspricht 4,4% des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung.
+(3) Die Höhe des Sockelbetrages und der Zuschläge ist in Werteinheiten festgesetzt. Eine Werteinheit entspricht 4,4% des Referenzbetrages gemäß § 3 Abs. 4 des Gehaltsgesetzes 1956.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12017511","since":"1999-04-01"} -->
+<!-- {"label":"§ 3","id":"NOR40172081","since":"2015-06-30","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Sockelbetrag**
 § 3. (1) Der Sockelbetrag wird durch die Zulagengruppe bestimmt, in die der Bedienstete auf Grund seiner tatsächlichen Verwendung im Ausland einzureihen ist. Ist für die tatsächliche Verwendung im Ausland eine niedrigere Zulagengruppe vorgesehen, als der Verwendungs(Entlohnungs)gruppe eines Bediensteten im Inland entspricht, so ist der Bedienstete in die nächstniedrigere Zulagengruppe einzureihen.
@@ -61,7 +61,7 @@ nicht anzuwenden.
 | A 6, A 7, E/e, v5, P 4/p 4, h4, P 5/p 5, h5 und M ZCh | 1 |
 | A 4, A 5, D/d, v4, P 2/p 2, h2, P 3/p 3, h3, M BUO 2, M ZUO 2 und K 6/k 6 | 2 |
 | A 3, C/c, v3, P 1/p 1, h1, E 2a, E 2b, W 2, M BUO 1, M ZUO 1, K 3/k 3, K 4/k 4 und K 5/k 5 | 3 |
-| A 1, A 2, A/a, v1, B/b, v2, E 1, W 1, M BO 1, M ZO 1, M BO 2, M ZO 2, H 1, H 2, K 1/k 1 und K 2/k 2 | 4 |
+| A 1, A 2, A/a, v1, B/b, v2, E 1, W 1, M BO 1, M ZO 1, M BO 2, M ZO 2, M ZO 3, H 1, H 2, K 1/k 1 und K 2/k 2 | 4 |
 (3) Der Sockelbetrag beträgt:
 | in der Zulagengruppe | Werteinheiten |
 | 1 | 13 |
@@ -203,12 +203,12 @@ nicht für einen vollen Kalendermonat, so gebühren diese nur mit dem verhältni
 § 14. Bei berücksichtigungswürdigen Gründen, oder wenn es die Verhältnisse erfordern, ist dem Bediensteten auf Verlangen ein Vorschuss auf die monatlich gebührende Auslandszulage bis zu zwei Drittel der Zulage zu gewähren. Der Vorschuss ist bei der nächsten Auszahlung durch Abzug hereinzubringen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40017129","since":"2001-04-01","amended_by":"BGBl. I Nr. 30/2001"} -->
+<!-- {"label":"§ 15","id":"NOR40172082","since":"2015-06-30","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **2. Abschnitt**
 **Dienstverhältnis aus Anlaß der Entsendung**
 § 15. (1) Mit Personen, die nicht in einem aktiven Dienstverhältnis zum Bund stehen und keine Angehörigen des Bundesheeres sind, ist für die Dauer ihrer Entsendung nach § 1 KSE-BVG, einschließlich einer allfälligen inländischen Vor- und Nachbereitung, ein befristeter Dienstvertrag nach dem Vertragsbedienstetengesetz 1948 abzuschließen.
-(2) Auf dieses Dienstverhältnis ist § 4a Abs. 4 des Vertragsbedienstetengesetzes 1948 nicht anzuwenden.
+(2) Auf dieses Dienstverhältnis ist § 4 Abs. 4 des Vertragsbedienstetengesetzes 1948 nicht anzuwenden.
 (3) Das nicht steigerungsfähige vertragliche Monatsentgelt beträgt für
 - 1. höhere Dienste: die Entlohnungsstufe 1 der Entlohnungsgruppe v1,
 - 2. gehobene Dienste: die Entlohnungsstufe 1 der Entlohnungsgruppe v2,
@@ -222,14 +222,25 @@ eines Vertragsbediensteten gemäß § 71 Abs. 1 des Vertragsbedienstetengesetzes
 der für sie jeweils nach Abs. 3 in Betracht kommenden Entlohnungsgruppe.
 (5) Neben dem Monatsentgelt gebührt ihnen die Auslandszulage.
 (6) Auf Personen, die nach diesem Abschnitt entsandt werden, ist das Arbeitsplatz-Sicherungsgesetz 1991, BGBl. Nr. 683, anzuwenden.
+(7) Die Abs. 1 bis 6 können auf Personen, die in einer militärischen Verwendung im Vollziehungsbereich der Bundesministerin oder des Bundesministers für Landesverteidigung und Sport entsendet werden und nicht dem Bundesheer auf Grund eines Dienstverhältnisses angehören, mit folgenden Maßgaben angewendet werden:
+- 1. Diese Personen dürfen auch in einem aktiven Dienstverhältnis zum Bund stehen. Diese sind für die Dauer des Dienstvertrages nach Abs. 1 gegen Entfall der Bezüge oder des Monatsentgelts beurlaubt (Karenzurlaub). In diesen Fällen sind die bundesgesetzlichen Bestimmungen über die Auswirkungen des Karenzurlaubes und der Karenz auf den Arbeitsplatz nicht anzuwenden.
+- 2. Abweichend von Abs. 3 und 4 beträgt das nicht steigerungsfähige Monatsentgelt für Personen mit dem während einer Entsendung zu führenden Dienstgrad
+  - a) Rekrut bis Zugsführer die Gehaltsstufe 10 der Verwendungsgruppe M ZCh,
+  - b) Wachtmeister und Oberwachtmeister die Gehaltsstufe 10 der Verwendungsgruppe M BUO 2,
+  - c) Stabswachtmeister bis Vizeleutnant die Gehaltsstufe 10 der Verwendungsgruppe M BUO 1,
+  - d) Leutnant bis Hauptmann die Gehaltsstufe 8 der Verwendungsgruppe M BO 2 und
+  - e) Major bis General die Gehaltsstufe 8 der Verwendungsgruppe M BO 1
+einer Beamtin oder eines Beamten gemäß den §§ 85 und 89 des Gehaltsgesetzes 1956.
+- 3. An die Stelle einer Entsendung nach § 1 KSE-BVG kommt nur eine Entsendung nach § 1 Z 1 lit. a bis c KSE-BVG in Betracht.
+- 4. Auf diese Personen ist § 3 Abs. 2 bis 4 des Auslandseinsatzgesetzes 2001 – AuslEG 2001, BGBl. I Nr. 55/2001, anzuwenden, wobei an die Stelle des Auslandseinsatzpräsenzdienstes jeweils das Dienstverhältnis aus Anlass der Entsendung tritt.
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"NOR40160147","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 15a","id":"NOR40172083","since":"2015-06-30","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **3. Abschnitt**
 **Allgemeines**
 **Zuständigkeit**
-§ 15a. Die Vollziehung dieses Teiles obliegt, soweit der Zuständigkeitsbereich des Bundesministers für Landesverteidigung betroffen ist, dem Heerespersonalamt.
+§ 15a. Die Vollziehung dieses Teiles obliegt, soweit der Zuständigkeitsbereich der Bundesministerin oder des Bundesministers für Landesverteidigung und Sport betroffen ist, dem Heerespersonalamt.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40146765","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
@@ -323,12 +334,12 @@ zu Tode kommt.
 - 2. innerhalb der Organisationseinheit an bestimmte Funktionen oder Verwendungen kein Bedarf mehr besteht.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40048828","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 26","id":"NOR40172084","since":"2015-06-30","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Pflichten während der Auslandseinsatzbereitschaft**
 § 26. Personen in der Auslandseinsatzbereitschaft haben
 - 1. über Aufforderung der Behörde einen Nachweis ihrer Eignung zur Teilnahme an Auslandseinsätzen zu erbringen sowie sich den erforderlichen Untersuchungen und Vorsorgemaßnahmen zu unterziehen und
-- 2. die für die Evidenthaltung erforderlichen Meldepflichten zu erfüllen, die vom Bundesminister für Landesverteidigung durch Verordnung festzulegen sind.
+- 2. die für die Evidenthaltung erforderlichen Meldepflichten zu erfüllen, die von der Bundesministerin oder dem Bundesminister für Landesverteidigung und Sport durch Verordnung festzulegen sind.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40061727","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
@@ -384,6 +395,15 @@ bezogenen Bereitstellungsprämien rückzuerstatten.
 **ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN**
 **Verweisung auf andere Bundesgesetze**
 § 31. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
+
+## § 31a
+<!-- {"label":"§ 31a","id":"NOR40172086","since":"2015-06-30","amended_by":"BGBl. I Nr. 65/2015"} -->
+
+**Verjährung**
+§ 31a. (1) Der Anspruch auf Leistungen verjährt, wenn er nicht innerhalb von drei Jahren geltend gemacht wird, nachdem die anspruchsbegründende Leistung erbracht worden oder der anspruchsbegründende Tatbestand entstanden ist.
+(2) Das Recht auf Rückforderung zu Unrecht entrichteter Leistungen verjährt nach drei Jahren ab ihrer Entrichtung.
+(3) Was trotz Verjährung geleistet worden ist, kann nicht zurückgefordert werden.
+(4) Die Bestimmungen des bürgerlichen Rechtes über die Hemmung und Unterbrechung der Verjährung sind mit der Maßgabe anzuwenden, dass die Geltendmachung eines Anspruches im Verwaltungsverfahren einer Klage gleichzuhalten ist.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40172085","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
