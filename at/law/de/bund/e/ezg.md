@@ -13,10 +13,10 @@ language_status: "official"
 # Einsatzzulagengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40035494","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 1","id":"NOR40172088","since":"2015-06-30","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Anspruch auf Einsatzzulage**
-§ 1. (1) Eine Einsatzzulage gebührt Personen, die in einem Dienstverhältnis zum Bundesministerium für Landesverteidigung stehen, sofern sie einer Organisationseinheit des Bundesheeres zugeordnet sind und im Rahmen eines Einsatzes nach § 2 Abs. 1 lit. a bis c des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146, oder der unmittelbaren Vorbereitung eines Einsatzes verwendet werden.
+§ 1. (1) Eine Einsatzzulage gebührt Personen, die in einem Dienstverhältnis zum Bundesministerium für Landesverteidigung und Sport stehen, sofern sie einer Organisationseinheit des Bundesheeres zugeordnet sind und im Rahmen eines Einsatzes nach § 2 Abs. 1 lit. a bis c des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146, oder der unmittelbaren Vorbereitung eines Einsatzes verwendet werden.
 (2) Die Einsatzzulage tritt während des Einsatzes oder der unmittelbaren Vorbereitung eines Einsatzes an die Stelle
 - 1. der Nebengebühren nach den §§ 16, 17 bis 18, 19a, 19b und 20 des Gehaltsgesetzes 1956, BGBl. Nr. 54 (bei Vertragsbediensteten in Verbindung mit § 22 Abs. 1 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86),
 - 2. der Ansprüche nach der Reisegebührenvorschrift 1955, BGBl. Nr. 133, und
@@ -25,21 +25,21 @@ language_status: "official"
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 119/2002)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40031502","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 2","id":"NOR40172089","since":"2015-06-30","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Höhe der Einsatzzulage**
 § 2. (1) Die Einsatzzulage beträgt für einen Beamten
 - 1. bei einem Einsatz gemäß § 2 Abs. 1 lit. a WG 2001 das 3fache,
 - 2. bei einem Einsatz gemäß § 2 Abs. 1 lit. b und c WG 2001 das 2fache,
-des ihm nach dem Gehaltsgesetz 1956 gebührenden Monatsbezuges mit Ausnahme der Kinderzulage, höchstens jedoch das Vierfache des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung.
+des ihm nach dem Gehaltsgesetz 1956 gebührenden Monatsbezuges mit Ausnahme der Kinderzulage, höchstens jedoch das Vierfache des Referenzbetrages gemäß § 3 Abs. 4 des Gehaltsgesetzes 1956.
 (2) Für einen Vertragsbediensteten gilt Abs. 1 mit der Maßgabe, dass an die Stelle des Monatsbezuges das Monatsentgelt zuzüglich allfälliger Zulagen nach § 8a des Vertragsbedienstetengesetzes 1948 tritt.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40031503","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 2a","id":"NOR40172090","since":"2015-06-30","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Gefahrenzuschlag**
 § 2a. (1) Ein Gefahrenzuschlag gebührt im Falle eines Einsatzes nach § 2 Abs. 1 lit. b und c WG 2001, wenn auf Grund der für den jeweiligen Einsatzzweck typischen Umstände eine außergewöhnliche Gefährdung für Leib und Leben der im Einsatz verwendeten Personen zu erwarten ist.
-(2) Der Gefahrenzuschlag beträgt 40% des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung.
+(2) Der Gefahrenzuschlag beträgt 40% des Referenzbetrages gemäß § 3 Abs. 4 des Gehaltsgesetzes 1956.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12063833","since":"1992-07-01"} -->
@@ -75,6 +75,15 @@ des ihm nach dem Gehaltsgesetz 1956 gebührenden Monatsbezuges mit Ausnahme der 
 **Verweisungen auf andere Bundesgesetze**
 § 7. Soweit in den §§ 1 bis 6 auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40172093","since":"2015-06-30","amended_by":"BGBl. I Nr. 65/2015"} -->
+
+**Verjährung**
+§ 7a. (1) Der Anspruch auf Leistungen verjährt, wenn er nicht innerhalb von drei Jahren geltend gemacht wird, nachdem die anspruchsbegründende Leistung erbracht worden oder der anspruchsbegründende Tatbestand entstanden ist.
+(2) Das Recht auf Rückforderung zu Unrecht entrichteter Leistungen verjährt nach drei Jahren ab ihrer Entrichtung.
+(3) Was trotz Verjährung geleistet worden ist, kann nicht zurückgefordert werden.
+(4) Die Bestimmungen des bürgerlichen Rechtes über die Hemmung und Unterbrechung der Verjährung sind mit der Maßgabe anzuwenden, dass die Geltendmachung eines Anspruches im Verwaltungsverfahren einer Klage gleichzuhalten ist.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40017102","since":"2001-04-01","amended_by":"BGBl. I Nr. 30/2001"} -->
 
@@ -96,7 +105,7 @@ des ihm nach dem Gehaltsgesetz 1956 gebührenden Monatsbezuges mit Ausnahme der 
 (8) Der Langtitel, § 1 Abs. 1, § 2 Abs. 1, § 2a Abs. 2, § 7a samt Überschrift und § 10, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015, treten mit 30. Juni 2015 in Kraft.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12063840","since":"1992-07-01"} -->
+<!-- {"label":"§ 10","id":"NOR40172092","since":"2015-06-30","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Vollziehung**
-§ 10. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Landesverteidigung betraut.
+§ 10. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Landesverteidigung und Sport betraut.
