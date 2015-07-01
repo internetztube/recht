@@ -135,7 +135,7 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 **Abschnitt IV**
 **Arten und Zusammensetzung der Begutachtungskommissionen**
 **Gemeinsame Bestimmungen**
-§ 7. (1) Bei den für die Ausschreibung zuständigen Stellen (§ 5 Abs. 1 und Abs. 1a) sind Begutachtungskommissionen, und zwar
+§ 7. (1) Bei den für die Ausschreibung zuständigen Stellen (§ 5 Abs. 1) sind Begutachtungskommissionen, und zwar
 - 1. für Ausschreibungen gemäß den §§ 2 und 3 Begutachtungskommissionen im Einzelfall und
 - 2. für Ausschreibungen gemäß § 4 ständige Begutachtungskommissionen,
 einzurichten.
