@@ -1350,7 +1350,7 @@ in Anspruch zu nehmen. Die Höhe des jeweiligen Zusatzbeitrages ist unter Bedach
 (3) Der Versicherungsträger hat jährlich bis zum 31. März des Folgejahres, erstmals für das Kalenderjahr 2002 bis zum 31. März 2003, dem Bundesminister für soziale Sicherheit und Generationen einen Bericht darüber vorzulegen, ob und wie die Einnahmen- und Risikostruktur des Versicherungsträgers durch die Optionsmöglichkeit nach Abs. 1 und 2 beeinflusst werden.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40120891","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 86","id":"NOR40161652","since":"2015-07-01","amended_by":"BGBl. I Nr. 28/2014"} -->
 
 **Kostenbeteiligung**
 § 86. (1) Für die vom Versicherungsträger gewährten Sachleistungen mit Ausnahme der Anstaltspflege hat der Versicherte, soweit in diesem Bundesgesetz nichts anderes bestimmt wird, den in der Satzung festgesetzten Kostenanteil zu entrichten. Die Höhe des Kostenanteils ist durch die Satzung unter Bedachtnahme auf
@@ -1367,7 +1367,7 @@ festzusetzen, wobei der Kostenanteil 30% der dem Versicherungsträger erwachsend
 - b) bei anzeigepflichtigen übertragbaren Krankheiten;
 - c) bei Dialysebehandlungen infolge Nierenerkrankungen;
 - d) bei der Gewährung von Leistungen aus dem Versicherungsfall der Krankheit gemäß § 80 Abs. 2;
-- e) bei Leistungen für Angehörige nach § 83 Abs. 2 Z 2 bis 6, ausgenommen Kieferregulierungen.
+- e) bei Leistungen für Angehörige nach § 83 Abs. 2 Z 2 bis 6, ausgenommen nicht unter § 94a fallende Kieferregulierungen.
 (6) Der Versicherungsträger kann von der Einhebung des Kostenanteiles absehen,
 - a) bei allen Leistungen, wenn der vorzuschreibende Kostenanteil 1,09 € nicht übersteigt und die Einhebung mit Kosten verbunden wäre, die in keinem angemessenen Verhältnis zur Höhe des Kostenanteiles stehen;
 - b) bei Sachleistungen, wenn die an die Vertragspartner zu leistende Vergütung durch vom Hauptverband der österreichischen Sozialversicherungsträger abgeschlossene vertragliche Regelungen in Pauschbeträgen unabhängig von der dem einzelnen Anspruchsberechtigten erbrachten Leistung festgesetzt ist;
@@ -1496,7 +1496,7 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 (3) Bei der Inanspruchnahme der Zahnbehandlung oder des Zahnersatzes als Sachleistung ist die Anspruchsberechtigung nachzuweisen.
 
 ## § 94a
-<!-- {"label":"§ 94a","id":"NOR40161654","since":"2014-04-25","amended_by":"BGBl. I Nr. 28/2014"} -->
+<!-- {"label":"§ 94a","id":"NOR40161662","since":"2015-07-01","amended_by":"BGBl. I Nr. 28/2014"} -->
 
 **Kieferregulierungen für Kinder und Jugendliche**
 § 94a. (Anm.: Abs. 1 tritt mit 1.7.2015 in Kraft)
