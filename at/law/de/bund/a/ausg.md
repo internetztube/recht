@@ -43,7 +43,7 @@ beinhalten.
 (4) Soll die Leitung einer Gruppe in einer Zentralstelle mit der Leitung einer der ihr zugeordneten Abteilungen verbunden sein, findet auf die Ausschreibung der Gruppenleitung anstelle der Abschnitte III bis V der Abschnitt Va sinngemäß Anwendung, wenn der Arbeitsplatz der Funktionsgruppe 7 der Verwendungsgruppe A 1 oder M BO 1 oder der Funktionsgruppe 12 der Verwendungsgruppe E 1 zugeordnet ist. § 15b Abs. 2 zweiter Satz gilt mit der Maßgabe, dass an die Stelle der betreffenden Sektion die betreffende Gruppe tritt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40172024","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 3","id":"NOR40172025","since":"2015-07-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Leitung von nachgeordneten Dienststellen**
 § 3. Vor der Betrauung einer Person mit der Leitung einer der folgenden nachgeordneten Dienststellen ist die betreffende Funktion auszuschreiben:
@@ -84,14 +84,14 @@ beinhalten.
 Leitung einer in den Z 1 bis 10 nicht angeführten Dienststelle mit mehr als 50 Beschäftigten, soweit nicht eigene Ausschreibungsverfahren im Sinne des § 82 bestehen. Dies gilt nicht für die Dienststellen im Bereich des Bundesministeriums für Landesverteidigung und Sport, durch deren Ausschreibung militärische Geheimnisse verletzt werden könnten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40078376","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
+<!-- {"label":"§ 4","id":"NOR40172026","since":"2015-07-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Sonstige auszuschreibende Arbeitsplätze**
 § 4. (1) Vor der Betrauung einer Person mit einem Arbeitsplatz bei einer nachgeordneten Dienststelle, der nicht unter § 3 fällt, ist dieser auszuschreiben, wenn dieser Arbeitsplatz
 - 1. der Funktionsgruppe 5 der Verwendungsgruppen A 1, M BO 1 oder M ZO 1 oder
 - 2. der Funktionsgruppe 8 der Verwendungsgruppen A 2, E 1, M BO 2 oder M ZO 2
 oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordnet ist.
-(1a) Im Bereich des Bundesministeriums für Justiz sind auch die Funktionen der Stellvertretung der Leitung der Vollzugsdirektion und der Stellvertretungen der Leitungen der Justizanstalten auszuschreiben.
+(1a) Im Bereich des Bundesministeriums für Justiz sind auch die Funktionen der Stellvertretungen der Leitungen der Justizanstalten auszuschreiben.
 (2) Arbeitsplätze der Verwendungsgruppen A, H 1 oder PT 1 sind den in Abs. 1 Z 1 angeführten Arbeitsplätzen und Arbeitsplätze der Verwendungsgruppen B, W 1, H 2 oder PT 2 (in dieser Verwendungsgruppe für Beamte ohne Universitätsausbildung) sind den in Abs. 1 Z 2 angeführten Arbeitsplätzen gleichzuhalten, wenn:
 - 1. ihnen zumindest gleiche dienstliche Bedeutung zukommt und
 - 2. die mit ihrer Ausübung verbundene Verantwortung zumindest jenes Maß an Verantwortung erreicht, das für die Ausübung eines entsprechenden Arbeitsplatzes nach Abs. 1 erforderlich ist.
@@ -104,13 +104,13 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 § 4a. Eine Ausschreibung nach den §§ 2 bis 4 hat auch dann stattzufinden, wenn sich mehr als die Hälfte der Aufgaben des von einer Organisationsänderung betroffenen Arbeitsplatzes (Funktion) ändert.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40146280","since":"2013-04-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 5","id":"NOR40172027","since":"2015-07-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Abschnitt III**
 **Ausschreibung und Bewerbung**
 **Ausschreibung**
 § 5. (1) Die Ausschreibung nach den §§ 2 und 3 hat jene Zentralstelle zu veranlassen, in deren Bereich die Betrauung mit einer Funktion wirksam werden soll. In den Fällen des § 4 haben die Ausschreibungen von jenen Dienststellen zu erfolgen, die Dienstbehörden erster Instanz sind und in deren Bereich die Betrauung mit dem Arbeitsplatz wirksam werden soll.
-(1a) Abweichend von Abs. 1 erster Satz sind Funktionen nach § 3 Z 7 lit. b vom Leiter der nachgeordneten Dienstbehörde auszuschreiben.
+(Anm.: Abs. 1a aufgehoben durch BGBl. I Nr. 65/2015)
 (2) Die Ausschreibung hat neben den allgemeinen Voraussetzungen jene besonderen Kenntnisse und Fähigkeiten zu enthalten, die für die Erfüllung der mit der ausgeschriebenen Funktion oder dem Arbeitsplatz verbundenen Anforderungen von den Bewerberinnen und Bewerbern erwartet werden. Diese besonderen Kenntnisse und Fähigkeiten sind in Übereinstimmung mit den in der Geschäftseinteilung vorgesehenen Aufgaben der jeweiligen Organisationseinheit festzulegen. In der Ausschreibung ist anzuführen, mit welcher Gewichtung die besonderen Kenntnisse und Fähigkeiten bei der Beurteilung der Eignung jeweils berücksichtigt werden; dabei kann eine systematische Zusammenfassung von einzelnen Kompetenzen zu Kompetenzbereichen erfolgen. Im Bundesministerium für europäische und internationale Angelegenheiten ist zusätzlich anzuführen, dass bei Beurteilung der Eignung (§ 10) neben den besonderen Kenntnissen und Fähigkeiten die in § 15 des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes (Statut), BGBl. I Nr. 129/1999, normierten Prinzipien der Mobilität und der Rotation zu berücksichtigen sind. Die Ausschreibung hat darüber hinaus über die Aufgaben der Inhaberin oder des Inhabers der ausgeschriebenen Funktion oder des Arbeitsplatzes Aufschluss zu geben. Handelt es sich bei der Funktion oder dem Arbeitsplatz um eine gemäß § 1 Abs. 3 Inländerinnen und Inländern vorbehaltene Verwendung, ist in der Ausschreibung darauf hinzuweisen.
 (2a) Jede Ausschreibung hat den Hinweis zu enthalten, dass auch Erfahrungen aus qualifizierten Tätigkeiten oder Praktika in einem Tätigkeitsbereich außerhalb der Dienststelle, in deren Bereich die Betrauung mit dem ausgeschriebenen Arbeitsplatz (Funktion) wirksam werden soll, erwünscht sind.
 (2b) Liegt in einer bestimmten Funktion oder Verwendung gemäß § 4 der Anteil der Frauen im Wirkungsbereich der jeweiligen Dienstbehörde unter 50%, ist in der Ausschreibung darauf hinzuweisen, daß Bewerbungen von Frauen für die zu besetzende Funktion (Arbeitsplatz) besonders erwünscht sind. Dies gilt nicht für Funktionen (Arbeitsplätze), für die ausschließlich Männer aufgenommen werden können.
@@ -130,7 +130,7 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 (3) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke, wie zB „Bewerber“, „Beamter“, „Inhaber der Funktion“, „Leiter“, „Vorsitzender“, umfassen Frauen und Männer gleichermaßen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40115480","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 7","id":"NOR40229842","since":"2015-07-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Abschnitt IV**
 **Arten und Zusammensetzung der Begutachtungskommissionen**
