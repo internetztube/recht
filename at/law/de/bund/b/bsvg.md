@@ -1284,18 +1284,15 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 § 79. Ist der Pensionist (§ 4 Z. 1) oder ein Angehöriger des Pensionisten (§ 78) in einer Versorgungsanstalt oder in einer Anstalt der Sozialhilfe, in der er im Rahmen seiner gesamten Betreuung ärztliche Hilfe und Heilmittel erhält, untergebracht, so besteht während der Dauer dieser Unterbringung für seine Person kein Anspruch auf diese Leistungen der Krankenversicherung.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40120839","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 80","id":"NOR40161692","since":"2015-07-01","amended_by":"BGBl. I Nr. 28/2014"} -->
 
 **Arten der Erbringung der Leistungen, Kostenbeteiligung**
 § 80. (1) Die Leistungen werden als Sachleistungen, als Geldleistungen durch Kostenerstattung oder durch Kostenzuschüsse erbracht.
 (2) Bei Sachleistungen, mit Ausnahme der Anstaltspflege, hat der Versicherte, soweit in diesem Bundesgesetz nichts anderes bestimmt wird, 20 vH der dem Versicherungsträger erwachsenden Kosten als Kostenanteil zu ersetzen. Für ambulante Leistungen, die durch Zahlungen der Landesgesundheitsfonds abgegolten werden, ist der Kostenanteil in der Höhe von 20% von einem Pauschalbetrag zu ermitteln, dessen Höhe in der Satzung bestimmt wird. Für ärztliche Hilfe und chirurgisch konservierende Zahnbehandlung durch niedergelassene Ärzte/Ärztinnen, Zahnärzte/Zahnärztinnen, Dentisten/Dentistinnen und Gruppenpraxen beträgt der Kostenanteil (Behandlungsbeitrag) einheitlich 7,14 € (Anm. 1) pro Behandlungsfall und Quartal. Als Behandlungsfall gilt auch die mehrmalig im Quartal erfolgende Leistungsinanspruchnahme. An die Stelle des im zweiten Satz (Anm.: richtig: dritten Satz) genannten Betrages tritt ab 1. Jänner jeden Jahres der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag, gerundet auf Cent. Die Satzung kann, soweit dies für die Sicherstellung der finanziellen Leistungsfähigkeit des Versicherungsträgers erforderlich ist, den Behandlungsbeitrag mit einem über die jeweils geltende Höhe hinausgehenden Betrag festsetzen. Für die Anstaltspflege hat der Versicherte statt eines Kostenanteiles den Kostenbeitrag gemäß § 447f Abs. 7 ASVG zu entrichten. Die Satzung kann bei der Erbringung der Leistungen für Kieferregulierungen und des unentbehrlichen Zahnersatzes an Stelle des 20%igen Kostenanteiles höhere Zuzahlungen durch den Versicherten vorsehen. Bei Kostenerstattung werden dem Versicherten 80 v. H. der Kosten erstattet, die ihm auf Grund der mit den Vertragspartnern vereinbarten Tarife erwachsen sind. Kostenzuschüsse werden, sofern dieses Bundesgesetz nichts anderes bestimmt, bei Fehlen vertraglicher Regelungen über die Vergütung der Leistungen der Vertragspartner gewährt; sie dürfen den Betrag nicht übersteigen, der nach den zuletzt in Geltung gestandenen vertraglichen Bestimmungen über die Vergütung der Leistungen der Vertragspartner zu zahlen gewesen wäre. Diese Kostenzuschüsse können durch die Satzung unter Bedachtnahme auf die finanzielle Leistungsfähigkeit der Krankenversicherung nach diesem Bundesgesetz erhöht werden; sie dürfen jedoch 80 v. H. der dem Versicherten tatsächlich erwachsenden Kosten nicht übersteigen. An die Stelle des/der Versicherten tritt der/die Ehegatte/Ehegattin oder der/die eingetragene Partner/Partnerin des/der Versicherten, an den/die die Pension nach § 71 Abs. 4 auszuzahlen ist, sofern dies von einem der Ehegatten oder eingetragenen Partner/Partnerinnen beantragt wird.
 (____________________
-Anm.1: gemäß BGBl. II Nr. 450/2009 für 2010: 8,27 €
-gemäß BGBl. II Nr. 403/2010 für 2011: 8,44 €
-gemäß BGBl. II Nr. 398/2011 für 2012: 8,49 €
-gemäß BGBl. II Nr. 441/2012 für 2013: 8,73 €
-gemäß BGBl. II Nr. 434/2013 für 2014: 8,92 €
-gemäß BGBl. II Nr. 288/2014 für 2015: 9,16 €)
+Anm. 1: gemäß BGBl. II Nr. 288/2014 für 2015: 9,16 €
+gemäß BGBl. II Nr. 417/2015 für 2016: 9,38 €
+gemäß BGBl. II Nr. 391/2016 für 2017: 9,61 €)
 (3) Der Versicherte hat keinen Kostenanteil zu bezahlen
 - a) bei Leistungen gemäß den §§ 81, 82, 82a, 97 und 101 sowie bei Leistungen gemäß § 96a mit Ausnahme der Zuzahlung gemäß § 96a Abs. 7;
 - b) bei anzeigepflichtigen übertragbaren Krankheiten;
@@ -1303,7 +1300,7 @@ gemäß BGBl. II Nr. 288/2014 für 2015: 9,16 €)
 - d) bei Dialysebehandlungen infolge Nierenerkrankungen;
 (Anm.: lit. e und f aufgehoben durch BGBl. Nr. 764/1996)
 - g) bei der Gewährung von Leistungen der Anstaltspflege, mit Ausnahme ambulanter Leistungen, bei Arbeitsunfällen und Berufskrankheiten;
-- h) bei Leistungen der Krankenbehandlung, der Zahnbehandlung mit Ausnahme von Kieferregulierungen sowie Krankentransporten für Angehörige nach § 78 Abs. 2 Z 2 bis 6 und Abs. 4.
+- h) bei Leistungen der Krankenbehandlung, der Zahnbehandlung mit Ausnahme von nicht unter § 95a fallenden Kieferregulierungen sowie Krankentransporten für Angehörige nach § 78 Abs. 2 Z 2 bis 6 und Abs. 4.
 (4) Der Versicherungsträger kann von der Einhebung des Kostenanteiles absehen
 - a) bei allen Leistungen, wenn der vorzuschreibende Kostenanteil 1,09 € nicht übersteigt und die Einhebung mit Kosten verbunden wäre, die in keinem angemessenen Verhältnis zur Höhe des Kostenanteiles stehen;
 - b) bei Sachleistungen, wenn die an die Vertragspartner zu leistende Vergütung durch vertragliche Regelungen in Pauschbeträgen unabhängig von der dem einzelnen Anspruchsberechtigten erbrachten Leistung festgesetzt ist;
@@ -1508,7 +1505,7 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 6,10 €)
 (7) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten gilt § 85 Abs. 4 und 5 entsprechend.
 
 ## § 95a
-<!-- {"label":"§ 95a","id":"NOR40161694","since":"2014-04-25","amended_by":"BGBl. I Nr. 28/2014"} -->
+<!-- {"label":"§ 95a","id":"NOR40161702","since":"2015-07-01","amended_by":"BGBl. I Nr. 28/2014"} -->
 
 **Kieferregulierungen für Kinder und Jugendliche**
 § 95a. (Anm.: Abs. 1 tritt mit 1.7.2015 in Kraft)
