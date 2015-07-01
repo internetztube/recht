@@ -42,18 +42,18 @@ zu absolvieren haben.
 (4) Durch die Grundausbildung soll die Entwicklung der Mitarbeiter unterstützt und die persönliche Arbeitszufriedenheit gefördert werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40106344","since":"2009-07-01"} -->
+<!-- {"label":"§ 3","id":"NOR40171615","since":"2015-07-01","amended_by":"BGBl. II Nr. 164/2015"} -->
 
 **Organisation und Leitung der Grundausbildung**
-§ 3. (1) Für die in § 1 angeführten Grundausbildungen hat die Vollzugsdirektion als Personalstelle nach Maßgabe der gesetzlichen Vorgaben, der planstellen- und eignungsmäßigen Voraussetzungen sowie entsprechend dem Ausbildungsbedarf im Auftrag des Bundesministeriums für Justiz Grundausbildungslehrgänge durchzuführen.
-(2) Die Leitung der Grundausbildungslehrgänge obliegt der Vollzugsdirektion. Diese kann sich hinsichtlich der unmittelbaren organisatorischen Vorbereitung und Durchführung (einschließlich eines allfälligen Auswahlverfahrens nach § 5) sowie hinsichtlich der allenfalls erforderlichen Wahrnehmung der unmittelbaren Dienst- und Fachaufsicht der Bildungseinrichtung für den Straf- und Maßnahmenvollzug (§ 12 Abs. 2 letzter Satz des Strafvollzugsgesetzes - StVG, BGBl. Nr. 144/1969) bedienen. Mit der Leitung jedes Grundausbildungslehrgangs ist eine fachlich und pädagogisch geeignete Person zu betrauen.
+§ 3. (1) Für die in § 1 angeführten Grundausbildungen hat das Bundesministerium für Justiz als Personalstelle nach Maßgabe der gesetzlichen Vorgaben, der planstellen- und eignungsmäßigen Voraussetzungen sowie entsprechend dem Ausbildungsbedarf Grundausbildungslehrgänge durchzuführen.
+(2) Die Leitung der Grundausbildungslehrgänge obliegt dem Bundesministerium für Justiz. Dieses kann sich hinsichtlich der unmittelbaren organisatorischen Vorbereitung und Durchführung (einschließlich eines allfälligen Auswahlverfahrens nach § 5) sowie hinsichtlich der allenfalls erforderlichen Wahrnehmung der unmittelbaren Dienst- und Fachaufsicht der Bildungseinrichtung für den Straf- und Maßnahmenvollzug (§ 13 zweiter Satz des Strafvollzugsgesetzes – StVG, BGBl. Nr. 144/1969, in der Fassung des Strafvollzugsreorganisationsgesetzes 2014, BGBl. I Nr. 13/2015) bedienen. Mit der Leitung jedes Grundausbildungslehrgangs ist eine fachlich und pädagogisch geeignete Person zu betrauen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40106345","since":"2009-07-01"} -->
+<!-- {"label":"§ 4","id":"NOR40171616","since":"2015-07-01","amended_by":"BGBl. II Nr. 164/2015"} -->
 
 **Zulassung zur Grundausbildung**
-§ 4. (1) Die Vollzugsdirektion hat die Bediensteten, soweit gemäß § 67 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, eine gesetzliche Verpflichtung zur Absolvierung der Grundausbildung besteht, von Amts wegen zur Grundausbildung zuzulassen.
-(2) Die Zulassung zu Grundausbildungslehrgängen für die Entlohnungsgruppe v3 erfolgt hinsichtlich solcher Bediensteter, die keinem Arbeitsplatz der Entlohnungsgruppe v3 zugewiesen sind, nach Maßgabe der Ergebnisse eines allenfalls erforderlichen Auswahlverfahrens (§ 5). Die Zulassung obliegt der Vollzugsdirektion in Abstimmung mit dem Bundesministerium für Justiz.
+§ 4. (1) Das Bundesministerium für Justiz hat die Bediensteten, soweit gemäß § 67 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, eine gesetzliche Verpflichtung zur Absolvierung der Grundausbildung besteht, von Amts wegen zur Grundausbildung zuzulassen.
+(2) Die Zulassung zu Grundausbildungslehrgängen für die Entlohnungsgruppe v3 erfolgt hinsichtlich solcher Bediensteter, die keinem Arbeitsplatz der Entlohnungsgruppe v3 zugewiesen sind, nach Maßgabe der Ergebnisse eines allenfalls erforderlichen Auswahlverfahrens (§ 5). Die Zulassung obliegt dem Bundesministerium für Justiz.
 (3) Die Grundausbildungen sind innerhalb der nach den Bestimmungen der §§ 66 und 67 VBG vorgesehenen Zeiträume abzulegen.
 (4) Wird ein zu einem Grundausbildungslehrgang zugelassener Bundesbediensteter durch
 - 1. ein Beschäftigungsverbot nach dem Mutterschutzgesetz 1979 (MSchG), BGBl. Nr. 221,
@@ -61,10 +61,10 @@ zu absolvieren haben.
 - 3. eine Teilzeitbeschäftigung nach dem MSchG oder dem VKG oder
 - 4. eine Herabsetzung der Wochendienstzeit gemäß § 50b BDG 1979
 an der Teilnahme an diesem gehindert, so ist der Bedienstete zu dem der Beendigung der in Z 1 bis 4 angeführten Hinderungszeiträume unmittelbar folgenden Grundausbildungslehrgang zuzulassen.
-(5) Nach Maßgabe der wirtschaftlichen, räumlichen und kapazitätsmäßigen Voraussetzungen kann die Vollzugsdirektion mit Zustimmung des Bundesministeriums für Justiz auch die Teilnahme von Bediensteten anderer Gebietskörperschaften an Grundausbildungslehrgängen gemäß § 1 zulassen.
+(5) Nach Maßgabe der wirtschaftlichen, räumlichen und kapazitätsmäßigen Voraussetzungen kann das Bundesministerium für Justiz auch die Teilnahme von Bediensteten anderer Gebietskörperschaften an Grundausbildungslehrgängen gemäß § 1 zulassen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40106346","since":"2009-07-01"} -->
+<!-- {"label":"§ 5","id":"NOR40171617","since":"2015-07-01","amended_by":"BGBl. II Nr. 164/2015"} -->
 
 **Verfahren bei Bediensteten, denen kein Arbeitsplatz der Entlohnungsgruppe v3 zugewiesen ist**
 § 5. (1) Bedienstete, die nicht der Entlohnungsgruppe v3 angehören und denen kein Arbeitsplatz der Entlohnungsgruppe v3 zugewiesen ist, die einen solchen jedoch anstreben, sind nur dann zu einem Grundausbildungslehrgang für die Entlohnungsgruppe v3 zuzulassen, wenn
@@ -72,7 +72,7 @@ an der Teilnahme an diesem gehindert, so ist der Bedienstete zu dem der Beendigu
 - 2. sie die persönliche und fachliche Eignung für die Erfüllung der Aufgaben, die mit einer fachdienstlichen Verwendung verbunden sind, erwarten lassen; und
 - 3. die planstellen- und bedarfsmäßigen Voraussetzungen dafür in absehbarer Zeit voraussichtlich vorliegen werden.
 (2) Die persönliche Eignung hat sich auf die allgemeine geistige, körperliche und charakterliche Befähigung, die fachliche Eignung auf die ausbildungs- und leistungsmäßige Befähigung zu beziehen.
-(3) Übersteigt die Zahl der Interessenten die Zahl der zur Verfügung stehenden v3-Planstellen, so hat die Vollzugsdirektion, erforderlichenfalls mit Unterstützung der Bildungseinrichtung für den Straf- und Maßnahmenvollzug (§ 3 Abs. 2) und der berührten Dienststellenleiter, ein Auswahlverfahren durchzuführen, wobei sowohl die bisherigen Leistungen als auch die Ergebnisse der Auswahltests zu berücksichtigen sind. Die Auswahltests sind in einen fachlichen Teil und in einen eignungspsychologischen Teil zu gliedern.
+(3) Übersteigt die Zahl der Interessenten die Zahl der zur Verfügung stehenden v3-Planstellen, so hat das Bundesministerium für Justiz, erforderlichenfalls mit Unterstützung der Bildungseinrichtung für den Straf- und Maßnahmenvollzug (§ 3 Abs. 2) und der berührten Dienststellenleiter, ein Auswahlverfahren durchzuführen, wobei sowohl die bisherigen Leistungen als auch die Ergebnisse der Auswahltests zu berücksichtigen sind. Die Auswahltests sind in einen fachlichen Teil und in einen eignungspsychologischen Teil zu gliedern.
 (4) Dabei sind Bewerber nach der im erfolgreich abgelegten Auswahltest erreichten Punktezahl, bei punktegleichem Ergebnis
 - 1. unter Bedachtnahme auf die Bestimmungen der §§ 11c und 11d des Bundes-Gleichbehandlungsgesetzes, BGBl. Nr. 100/1993, und des Frauenförderungsplans für das Justizressort für den Zeitraum bis 1. Jänner 2012, BGBl. II Nr. 459/2008 (insbesondere dessen § 7 Abs. 2), ansonsten
 - 2. nach der längeren effektiven Dienstzeit
@@ -80,42 +80,42 @@ zu reihen.
 (5) Die bestandenen Auswahltests gelten jeweils für einen Zeitraum von drei Jahren.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40106347","since":"2009-07-01"} -->
+<!-- {"label":"§ 6","id":"NOR40171618","since":"2015-07-01","amended_by":"BGBl. II Nr. 164/2015"} -->
 
 **2. Abschnitt**
 **Gemeinsame Bestimmungen zu den Lehrgängen**
 **Allgemeine Gliederung und Gestaltung der Grundausbildung**
-§ 6. (1) Die Grundausbildung gliedert sich in mehrere aufeinanderfolgende Ausbildungsabschnitte (Phasen), die – aufbauend auf einem Einführungsmodul über die Arbeitsfelder im Strafvollzug - als praxisbezogene Ausbildungslehrgänge in modularer Form einerseits und als praktische Verwendungen (Schulungen am Arbeitsplatz) andererseits zu gestalten sind.
+§ 6. (1) Die Grundausbildung gliedert sich in mehrere aufeinanderfolgende Ausbildungsabschnitte (Phasen), die – aufbauend auf einem Einführungsmodul über die Arbeitsfelder im Strafvollzug – als praxisbezogene Ausbildungslehrgänge in modularer Form einerseits und als praktische Verwendungen (Schulungen am Arbeitsplatz) andererseits zu gestalten sind.
 (2) Soweit dies zweckmäßig ist, sind die einzelnen Teile des Lehrgangs auch unter Nutzung interaktiver Lehr- und Lernmethoden (wie e-learning) zu gestalten.
-(3) Im Rahmen der Vorausplanung ist auf eine entsprechende Trennung zwischen Theorie- und Praxisblöcken zu achten. Der theoretische und praktische Unterricht ist nach didaktischen Gesichtspunkten und praxisorientiert zu gestalten und - sofern dies möglich, zweckmäßig und aus Sicherheitsgründen vertretbar sowie mit der Menschenwürde vereinbar ist - auch mit entsprechenden Übungen zu verbinden.
+(3) Im Rahmen der Vorausplanung ist auf eine entsprechende Trennung zwischen Theorie- und Praxisblöcken zu achten. Der theoretische und praktische Unterricht ist nach didaktischen Gesichtspunkten und praxisorientiert zu gestalten und – sofern dies möglich, zweckmäßig und aus Sicherheitsgründen vertretbar sowie mit der Menschenwürde vereinbar ist – auch mit entsprechenden Übungen zu verbinden.
 (4) Die in den folgenden Bestimmungen ausgewiesenen Stundenzahlen beinhalten die Wissensvermittlung einschließlich allfälliger Übungen sowie Phasen der Vertiefung und der Ausbildungsreflexion.
-(5) Soweit es sich um justizinterne Lehrgänge handelt, kann die Vollzugsdirektion im Einvernehmen mit dem Bundesministerium für Justiz diese Stundenzahlen aus pädagogischen und didaktischen Rücksichten um jeweils bis zu acht Stunden überschreiten; dabei hat jedoch die Gesamtzahl der Lehrgangsstunden möglichst unverändert zu bleiben. Ebenso kann die Vollzugsdirektion aus pädagogischen und didaktischen Gründen die zeitliche Abfolge der genannten Ausbildungsinhalte und Ausbildungsziele modifizieren; der Gesamtinhalt ist jeweils beizubehalten.
-(6) Stundenreserven können von der Vollzugsdirektion unter Einbindung der Bildungseinrichtung für den Straf- und Maßnahmenvollzug (§ 12 Abs. 2 letzter Satz StVG) sowie in Abstimmung mit dem Bundesministerium für Justiz für aktuelle Entwicklungen bei den Ausbildungserfordernissen genutzt werden.
+(5) Soweit es sich um justizinterne Lehrgänge handelt, kann das Bundesministerium für Justiz diese Stundenzahlen aus pädagogischen und didaktischen Rücksichten um jeweils bis zu acht Stunden überschreiten; dabei hat jedoch die Gesamtzahl der Lehrgangsstunden möglichst unverändert zu bleiben. Ebenso kann das Bundesministerium für Justiz aus pädagogischen und didaktischen Gründen die zeitliche Abfolge der genannten Ausbildungsinhalte und Ausbildungsziele modifizieren; der Gesamtinhalt ist jeweils beizubehalten.
+(6) Stundenreserven können vom Bundesministerium für Justiz unter Einbindung der Bildungseinrichtung für den Straf- und Maßnahmenvollzug (§ 13 zweiter Satz StVG, BGBl. Nr. 144/1969, in der Fassung des Strafvollzugsreorganisationsgesetzes 2014, BGBl. I Nr. 13/2015) für aktuelle Entwicklungen bei den Ausbildungserfordernissen genutzt werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40106348","since":"2009-07-01"} -->
+<!-- {"label":"§ 7","id":"NOR40171619","since":"2015-07-01","amended_by":"BGBl. II Nr. 164/2015"} -->
 
 **Ausbildungsplan und praktische Ausbildung**
 § 7. (1) Der jeweilige Dienststellenleiter hat im Rahmen der bestehenden Vorgaben mit jedem Auszubildenden einen individuellen Ausbildungsplan zu erstellen sowie individuelle Ausbildungs- und Lernziele und die einzelnen praktischen Ausbildungsbereiche schriftlich so rechtzeitig festzulegen, dass diese jeweils vor jedem Ausbildungsbereich für den Auszubildenden, den jeweiligen Ausbildungsbeauftragten und den Leiter der jeweiligen Ausbildungsdienststelle feststehen.
 (2) Die praktische Ausbildung erfolgt in den jeweiligen Dienststellen, wobei jeder Ausbildungsteilnehmer die unterschiedlichen Aufgabenbereiche und Arbeitsfelder des Strafvollzugs kennenlernen soll. Für diese Praxisphase (anstaltsinterne Rotation) ist im Rahmen der v4-Ausbildung ein Monat vorzusehen; im Rahmen der v3-Ausbildung sind dafür drei Monate vorzusehen.
-(3) Nach Ende jeder Zuteilung gibt der jeweilige Dienststellenleiter einen detaillierten Bericht ab, in dem er das Erreichen der definierten Ausbildungsziele beschreibt und an Hand des von der Vollzugsdirektion in Abstimmung mit dem Bundesministerium für Justiz festgelegten Anforderungsprofils eine Beurteilung des Auszubildenden vornimmt.
+(3) Nach Ende jeder Zuteilung gibt der jeweilige Dienststellenleiter einen detaillierten Bericht ab, in dem er das Erreichen der definierten Ausbildungsziele beschreibt und an Hand des vom Bundesministerium für Justiz festgelegten Anforderungsprofils eine Beurteilung des Auszubildenden vornimmt.
 (4) Zu Beginn und am Ende jeder Ausbildungsstation ist zwischen dem Leiter der betreffenden Dienststelle oder einem von ihm damit beauftragten Bediensteten und dem Auszubildenden ein Ausbildungsgespräch zu führen (Ausbildungsreflexion).
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40106349","since":"2009-07-01"} -->
+<!-- {"label":"§ 8","id":"NOR40171620","since":"2015-07-01","amended_by":"BGBl. II Nr. 164/2015"} -->
 
 **Beurteilung des Ausbildungserfolgs im Rahmen der Ausbildungslehrgänge**
 § 8. (1) Die Lehrkräfte können bei Bedarf die Leistungen der Lehrgangsteilnehmer durch Lernzielkontrollen feststellen. Abgesehen von Wiederholungen des zuletzt durchgenommenen Lehr- und Lernstoffs sind Lernzielkontrollen rechtzeitig vor ihrer Durchführung anzukündigen.
-(2) Im Rahmen eines v3-Lehrganges kann bei Vorliegen eines besonderen Bedarfes, insbesondere um ein näheres Bild von einzelnen Kandidaten oder einer Gruppe zu gewinnen, nach Abschluss eines Theorieblocks von der Vollzugsdirektion eine Konferenz einberufen werden, an der neben Vertretern der Vollzugsdirektion (Leitung, Leitung Personal) der Lehrgangsleiter und gegebenenfalls ein Vertreter der im § 12 Abs. 2 letzter Satz StVG genannten Einrichtung teilzunehmen haben (Lehrgangskonferenz). In dieser Konferenz ist auf Grundlage des Berichts des Lehrgangsleiters über die einzelnen Ausbildungsleistungen erforderlichenfalls auch darüber zu beraten, ob ein v3-Lehrgangsteilnehmer, der noch keinen v3-Arbeitsplatz innehat, die Ausbildung fortsetzen kann oder von der weiteren Grundausbildung ausgeschlossen werden soll (§ 9). Im Rahmen der Beratungen können die betroffenen Anstaltsleiter sowie erforderlichenfalls Ausbildungs- und Lehrbeauftragte gehört werden.
+(2) Im Rahmen eines v3-Lehrganges kann bei Vorliegen eines besonderen Bedarfes, insbesondere um ein näheres Bild von einzelnen Kandidatinnen oder Kandidaten beziehungsweise einer Gruppe zu gewinnen, nach Abschluss eines Theorieblocks vom Bundesministerium für Justiz eine Konferenz einberufen werden, an der neben Vertreterinnen oder Vertretern des Bundesministeriums für Justiz der Lehrgangsleiter und gegebenenfalls eine Vertreterin oder ein Vertreter der in § 13 zweiter Satz StVG, BGBl. Nr. 144/1969, in der Fassung des Strafvollzugsreorganisationsgesetzes 2014, BGBl. I Nr. 13/2015, genannten Einrichtung teilzunehmen haben (Lehrgangskonferenz). In dieser Konferenz ist auf Grundlage des Berichts der Lehrgangsleiterin oder des Lehrgangsleiters über die einzelnen Ausbildungsleistungen erforderlichenfalls auch darüber zu beraten, ob eine v3-Lehrgangsteilnehmerin oder ein v3-Lehrgangsteilnehmer, die oder der noch keinen v3-Arbeitsplatz innehat, die Ausbildung fortsetzen kann oder von der weiteren Grundausbildung ausgeschlossen werden soll (§ 9). Im Rahmen der Beratungen können die betroffenen Anstaltsleiterinnen und Anstaltsleiter sowie erforderlichenfalls Ausbildungs- und Lehrbeauftragte gehört werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40106350","since":"2009-07-01"} -->
+<!-- {"label":"§ 9","id":"NOR40171621","since":"2015-07-01","amended_by":"BGBl. II Nr. 164/2015"} -->
 
 **Ausschließung von der Grundausbildung**
-§ 9. Ein v3-Lehrgangsteilnehmer, der noch keinen v3-Arbeitsplatz innehat, ist von der Vollzugsdirektion von der weiteren v3-Grundausbildung auszuschließen, wenn er die dazu erforderliche persönliche oder fachliche Eignung nicht aufweist oder nach seinen in der Ausbildung gezeigten Leistungen (§§ 7 und 8) angenommen werden muss, dass er das Ausbildungsziel nicht erreichen wird.
+§ 9. Ein v3-Lehrgangsteilnehmer, der noch keinen v3-Arbeitsplatz innehat, ist vom Bundesministerium für Justiz von der weiteren v3-Grundausbildung auszuschließen, wenn er die dazu erforderliche persönliche oder fachliche Eignung nicht aufweist oder nach seinen in der Ausbildung gezeigten Leistungen (§§ 7 und 8) angenommen werden muss, dass er das Ausbildungsziel nicht erreichen wird.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40106351","since":"2009-07-01"} -->
+<!-- {"label":"§ 10","id":"NOR40171622","since":"2015-07-01","amended_by":"BGBl. II Nr. 164/2015"} -->
 
 **3. Abschnitt**
 **Nähere Bestimmungen zu den Lehrgängen**
@@ -136,7 +136,7 @@ Grundkenntnis der Aufgaben und Funktionsweise der Bundesverwaltung)
 - 1. Justizanstalten und ihre Aufgabenbereiche
 - 2. Organisation einer Justizanstalt
 - 3. Struktur der Justizwache
-- 4. Zusammenarbeit zwischen den verschiedenen Organisationsbereichen der Justiz (Bundesministerium für Justiz, Gerichte und Staatsanwaltschaften, Vollzugsdirektion und Justizanstalten)
+- 4. Zusammenarbeit zwischen den verschiedenen Organisationsbereichen der Justiz (Bundesministerium für Justiz, Gerichte, Staatsanwaltschaften und Justizanstalten)
 - 5. Gesetzliche Grundlagen des Strafvollzugs
 - 6. Ausgewählte Bereiche des StVG (Abschließung, Zwecke des Vollzugs, Vollzugsarten, Klassifizierung, Rechte und Pflichten der Insassen, Verpflegung, Bewegung im Freien, Paketempfang)
 - 7. Grundkenntnis über internationale Haftstandards und Prüforgane (CPT bzw. CAT)
@@ -191,13 +191,13 @@ Grundkenntnis der Aufgaben und Funktionsweise der Bundesverwaltung)
 (3) Mit der erfolgreichen Absolvierung der Praxisphase (§ 7 Abs. 2) sowie aller in Abs. 1 vorgesehenen Ausbildungen und Prüfungen gilt die v3-Grundausbildung als abgeschlossen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40106353","since":"2009-07-01"} -->
+<!-- {"label":"§ 12","id":"NOR40171623","since":"2015-07-01","amended_by":"BGBl. II Nr. 164/2015"} -->
 
 **4. Abschnitt**
 **Prüfungsbestimmungen**
 **Dienstprüfungen**
 § 12. (1) Der Abschluss der Grundausbildung für die Entlohnungsgruppe v4 ist durch die erfolgreiche Ablegung der Einzelprüfungen, der Abschluss der Grundausbildung für die Entlohnungsgruppe v3 ist durch die erfolgreiche Ablegung der Dienstprüfung nachzuweisen. Darüber hinaus sind jeweils die Praxisphasen (§ 7 Abs. 2) zu absolvieren.
-(2) Die Bediensteten sind von der Vollzugsdirektion von Amts wegen zur jeweiligen Einzelprüfung bzw. Dienstprüfung zuzuweisen. Voraussetzungen für die Zuweisung sind
+(2) Die Bediensteten sind vom Bundesministerium für Justiz von Amts wegen zur jeweiligen Einzelprüfung bzw. Dienstprüfung zuzuweisen. Voraussetzungen für die Zuweisung sind
 - 1. im v4-Lehrgang die Zurücklegung der Praxisphase (§ 7 Abs. 2) und die Absolvierung des jeweiligen Teilmoduls,
 - 2. im v3-Lehrgang die Zurücklegung der Praxisphasen (§ 7 Abs. 2) und der positive Abschluss der theoretischen und praktischen Teile der Grundausbildungslehrgänge für die Entlohnungsgruppen v4 bzw. v3 sowie
 - 3. im Falle des § 5 das auf Grund der vorausschauenden Planung erwartete Vorliegen der planstellen-, bedarfs- und eignungsmäßigen Voraussetzungen.
@@ -214,35 +214,35 @@ Grundkenntnis der Aufgaben und Funktionsweise der Bundesverwaltung)
 (10) Eine nicht bestandene Prüfung kann zweimal wiederholt werden (§ 31 Abs. 7 BDG 1979). Die jeweilige Reprobationsfrist ist mit mindestens vier Wochen und höchstens drei Monaten festzusetzen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40106354","since":"2009-07-01"} -->
+<!-- {"label":"§ 13","id":"NOR40171624","since":"2015-07-01","amended_by":"BGBl. II Nr. 164/2015"} -->
 
 **Prüfungskommission und Prüfungssenate**
-§ 13. (1) Für die Durchführung von Dienstprüfungen im Rahmen der Grundausbildung für die Entlohnungsgruppen v4 und v3 im Planstellenbereich Justizanstalten hat das Bundesministerium für Justiz als oberste Dienstbehörde nach Einholung eines Vorschlags der Vollzugsdirektion eine gemeinsame Prüfungskommission zu bilden (§ 29 Abs. 1 BDG 1979). Die Prüfer für die Entlohnungsgruppe v3 gelten auch als Einzelprüfer für die Entlohnungsgruppe v4 bestellt.
-(2) Vorsitzender der Prüfungskommission ist der Leiter der Vollzugsdirektion. Stellvertreter des Vorsitzenden der Prüfungskommission ist der Stellvertreter des Leiters der Vollzugsdirektion.
-(3) Die weiteren Mitglieder der Prüfungskommission sind aus dem Kreis der Justizbediensteten der Verwendungsgruppe E 1, des höheren und des gehobenen Dienstes sowie gleichzuhaltender Verwendungs-, Entlohnungs- und Besoldungsgruppen zu bilden. Das Bundesministerium für Justiz hat, nach Einholung eines Vorschlags der Vollzugsdirektion, welche dazu die Bildungseinrichtung für den Straf- und Maßnahmenvollzug (§ 12 Abs. 2 letzter Satz StVG) einbindet, die weiteren Mitglieder der Prüfungskommission unter Bedachtnahme auf deren fachliche und pädagogische Qualifikation auf die Dauer von fünf Jahren zu bestellen.
+§ 13. (1) Für die Durchführung von Dienstprüfungen im Rahmen der Grundausbildung für die Entlohnungsgruppen v4 und v3 im Planstellenbereich Justizanstalten hat das Bundesministerium für Justiz als oberste Dienstbehörde eine Prüfungskommission zu bilden (§ 29 Abs. 1 BDG 1979). Die Prüfer für die Entlohnungsgruppe v3 gelten auch als Einzelprüfer für die Entlohnungsgruppe v4 bestellt.
+(2) Die Vorsitzende oder der Vorsitzende der Prüfungskommission sowie die stellvertretende Vorsitzende oder der stellvertretende Vorsitzende der Prüfungskommission werden vom Bundesminister für Justiz auf die Dauer von fünf Jahren bestellt. Dabei ist auf deren fachliche und pädagogische Qualifikationen sowie bei der Vorsitzenden oder beim Vorsitzenden auch auf dessen Erfahrung auf dem Gebiet der Personalentwicklung Bedacht zu nehmen.
+(3) Die weiteren Mitglieder der Prüfungskommission sind aus dem Kreis der Justizbediensteten der Verwendungsgruppe E1, des höheren und des gehobenen Dienstes sowie gleichzuhaltender Verwendungs-, Entlohnungs- und Besoldungsgruppen zu bilden. Das Bundesministerium für Justiz, das dazu die Bildungseinrichtung für den Straf- und Maßnahmenvollzug (§ 13 zweiter Satz StVG, BGBl. Nr. 144/1969, in der Fassung des Strafvollzugsreorganisationsgesetzes 2014, BGBl. I Nr. 13/2015) einbindet, hat die weiteren Mitglieder der Prüfungskommission unter Bedachtnahme auf deren fachliche und pädagogische Qualifikation auf die Dauer von fünf Jahren zu bestellen.
 (4) Die Mitglieder der Prüfungskommission sollen tunlichst eine langjährige praktische Erfahrung in Fragen des Strafvollzugs sowie der Aus- und Fortbildung im Strafvollzug aufweisen.
-(5) Ein Prüfungssenat besteht jeweils aus drei Mitgliedern. Der Vorsitzende der Prüfungskommission, im Falle seiner Verhinderung sein Stellvertreter, bestimmt vor jeder Dienstprüfung aus dem Kreis der Mitglieder der Prüfungskommission den Vorsitzenden des Prüfungssenats und die zwei weiteren Mitglieder. Als Vorsitzende von Prüfungssenaten sollen tunlichst der Leiter der Vollzugsdirektion oder sein Stellvertreter, leitende Beamte der Vollzugsdirektion, Leiter von Justizanstalten, Vertreter der im § 12 Abs. 2 letzter Satz StVG genannten Einrichtung sowie leitende Beamte des Bundesministeriums für Justiz herangezogen werden. Mindestens ein Mitglied, möglichst jedoch mehrere Mitglieder des jeweiligen Prüfungssenats sind aus dem Kreis der Vortragenden des betreffenden Ausbildungslehrgangs zu bestimmen.
+(5) Ein Prüfungssenat besteht jeweils aus drei Mitgliedern. Die Vorsitzende oder der Vorsitzende der Prüfungskommission, im Falle einer Verhinderung die Stellvertreterin oder der Stellvertreter, bestimmt vor jeder Dienstprüfung aus dem Kreis der Mitglieder der Prüfungskommission die Vorsitzende oder den Vorsitzenden des Prüfungssenats und die zwei weiteren Mitglieder. Als Vorsitzende von Prüfungssenaten sollen tunlichst leitende Beamtinnen oder Beamte des Bundesministeriums für Justiz, Leiterinnen oder Leiter von Justizanstalten sowie Vertreterinnen oder Vertreter der im § 13 zweiter Satz StVG, BGBl. Nr. 144/1969, in der Fassung des Strafvollzugsreorganisationsgesetzes 2014, BGBl. I Nr. 13/2015, genannten Einrichtung herangezogen werden. Mindestens ein Mitglied, möglichst jedoch mehrere Mitglieder des jeweiligen Prüfungssenats sind aus dem Kreis der Vortragenden des betreffenden Ausbildungslehrgangs zu bestimmen.
 (6) Die Zugehörigkeit zur Prüfungskommission endet mit dem Ausscheiden aus dem Personalstand des Bundes. Sie ruht vom Tag der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluss, während der Zeit einer (auch vorläufigen oder einstweiligen) Suspendierung vom Dienst sowie im Fall einer Außerdienststellung.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40106355","since":"2009-07-01"} -->
+<!-- {"label":"§ 14","id":"NOR40171625","since":"2015-07-01","amended_by":"BGBl. II Nr. 164/2015"} -->
 
 **Zeugnis**
-§ 14. (1) Über die bestandene v3-Dienstprüfung ist vom Vorsitzenden des jeweiligen Prüfungssenats ein Zeugnis auszustellen. Im Zeugnis sind die Fächergruppen bzw. Module der Dienstprüfung zu bezeichnen. Dazu ist, gesondert für jedes Modul bzw. jede Fächergruppe, die jeweilige Beurteilung festzuhalten. Hat die Mehrheit der Senatsmitglieder festgestellt, dass der Prüfungserfolg in bestimmten Fächergruppen oder Modulen als „ausgezeichnet“ zu bewerten ist, so sind der Angabe des Prüfungserfolgs die Worte „mit Auszeichnung aus ...“ anzufügen. Überdies sind Themen und Inhalte praktischer Prüfungsaufgaben und -arbeiten (§ 12 Abs. 4 bis 6) anzuführen.
-(2) Abs. 1 gilt für die v4-Ausbildung mit der Maßgabe sinngemäß, dass von der Vollzugsdirektion bzw. vom Vorsitzenden der Prüfungskommission auf Grund der vorgelegten Teilprüfungszeugnisse eine Gesamtbestätigung bzw. ein Gesamtzeugnis über den Abschluss der v4-Grundausbildung auszustellen ist, worin die einzelnen Teilprüfungen und der jeweilige Prüfungserfolg anzuführen sind.
+§ 14. (1) Über die bestandene v3-Dienstprüfung ist vom Vorsitzenden des jeweiligen Prüfungssenats ein Zeugnis auszustellen. Im Zeugnis sind die Fächergruppen bzw. Module der Dienstprüfung zu bezeichnen. Dazu ist, gesondert für jedes Modul bzw. jede Fächergruppe, die jeweilige Beurteilung festzuhalten. Hat die Mehrheit der Senatsmitglieder festgestellt, dass der Prüfungserfolg in bestimmten Fächergruppen oder Modulen als „ausgezeichnet“ zu bewerten ist, so sind der Angabe des Prüfungserfolgs die Worte „mit Auszeichnung aus ...“ anzufügen. Überdies sind Themen und Inhalte praktischer Prüfungsaufgaben und arbeiten (§ 12 Abs. 4 bis 6) anzuführen.
+(2) Abs. 1 gilt für die v4-Ausbildung mit der Maßgabe sinngemäß, dass vom Bundesministerium für Justiz bzw. vom Vorsitzenden der Prüfungskommission auf Grund der vorgelegten Teilprüfungszeugnisse eine Gesamtbestätigung bzw. ein Gesamtzeugnis über den Abschluss der v4-Grundausbildung auszustellen ist, worin die einzelnen Teilprüfungen und der jeweilige Prüfungserfolg anzuführen sind.
 (3) Originale von Zeugnissen sind jeweils den Bediensteten auszuhändigen, Ablichtungen der Zeugnisse sind in den jeweiligen Personalakten abzulegen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40106356","since":"2009-07-01"} -->
+<!-- {"label":"§ 15","id":"NOR40171626","since":"2015-07-01","amended_by":"BGBl. II Nr. 164/2015"} -->
 
 **5. Abschnitt**
 **Sonstige Bestimmungen**
 **Ausbildungscontrolling und Qualitätssicherung**
-§ 15. (1) Die tatsächlich erfolgte Ausbildung ist von der Vollzugsdirektion in Abstimmung mit dem Bundesministerium für Justiz auf ihre Wirksamkeit hin zu überprüfen. Die Ergebnisse dieser Überprüfung sind zu dokumentieren.
+§ 15. (1) Die tatsächlich erfolgte Ausbildung ist vom Bundesministerium für Justiz auf ihre Wirksamkeit hin zu überprüfen. Die Ergebnisse dieser Überprüfung sind zu dokumentieren.
 (2) Das Ausbildungscontrolling umfasst auch die Evaluierung der Tätigkeit der Ausbildungsleiter und Lehrbeauftragten in fachlicher und didaktischer Hinsicht. Als geeignete Maßnahmen hiefür kommen neben der Evaluierung mit Fragebogen beispielsweise die Hospitation und die Dokumentation der Ausbildungsschritte in Betracht.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40106357","since":"2009-07-01"} -->
+<!-- {"label":"§ 16","id":"NOR40171627","since":"2015-07-01","amended_by":"BGBl. II Nr. 164/2015"} -->
 
 **Anrechnungen**
 § 16. (1) Neben den Modulen nach § 10 Abs. 2 können mit Zustimmung des Bundesministeriums für Justiz aus Gründen der Zweckmäßigkeit, Sparsamkeit und Wirtschaftlichkeit auch Ausbildungsmodule in die vorliegende Grundausbildung integriert werden, die
@@ -250,10 +250,10 @@ Grundkenntnis der Aufgaben und Funktionsweise der Bundesverwaltung)
 - 2. von anderen Bundesdienststellen oder
 - 3. von Einrichtungen außerhalb des Bundes
 angeboten und organisiert werden.
-(2) Von der Vollzugsdirektion können mit Zustimmung des Bundesministeriums für Justiz nach Maßgabe des Vorliegens der Voraussetzungen nach § 30 BDG 1979 zur Gänze oder teilweise angerechnet werden:
+(2) Vom Bundesministerium für Justiz können nach Maßgabe des Vorliegens der Voraussetzungen nach § 30 BDG 1979 zur Gänze oder teilweise angerechnet werden:
 - 1. der erfolgreiche Abschluss von Ausbildungsmodulen nach Abs. 1,
 - 2. der erfolgreiche Abschluss anderer gleichwertiger Ausbildungen oder Qualifizierungsmaßnahmen, gleichwertiger Berufserfahrungen und selbständiger Arbeiten und
-- 3. die von Verwaltungsassistenten (Lehrlingen) oder von Verwaltungspraktikanten bereits erfolgreich absolvierten Ausbildungsmodule (zB Einführungslehr- und -lernveranstaltungen).
+- 3. die von Verwaltungsassistenten (Lehrlingen) oder von Verwaltungspraktikanten bereits erfolgreich absolvierten Ausbildungsmodule (zB Einführungslehr- und lernveranstaltungen).
 (3) Die näheren Festlegungen hinsichtlich Bediensteter, die bereits eine Grundausbildung oder einzelne Teile davon abgeschlossen haben und eine Versetzung auf eine Planstelle im Planstellenbereich Justizanstalten anstreben, sind vom Bundesministerium für Justiz zu treffen.
 
 ## § 17
