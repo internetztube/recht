@@ -13,26 +13,39 @@ language_status: "official"
 # Einrichtung und Betrieb einer Abbaumanagementgesellschaft des Bundes
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40164132","since":"2014-08-01"} -->
+<!-- {"label":"§ 1","id":"NOR40175654","since":"2015-07-01","amended_by":"BGBl. I Nr. 127/2015"} -->
 
-**Gründung der Abbaubeteiligungsaktiengesellschaft**
-§ 1. (1) Der Bundesminister für Finanzen wird ermächtigt, zur Übernahme der Anteile an der einer Abbaugesellschaft gemäß § 3 des Bundesgesetzes zur Schaffung einer Abbaueinheit (GSA), BGBl. I Nr. 51/2014, eine Aktiengesellschaft mit dem Firmenwortlaut „ABBAG – Abbaubeteiligungsaktiengesellschaft des Bundes“, im folgenden Gesellschaft bezeichnet, und dem Sitz in Wien zu gründen, deren Grundkapital 70 000 Euro beträgt. Die Anteilsrechte stehen zur Gänze im Eigentum des Bundes. Die Verwaltung der Anteilsrechte namens des Bundes obliegt dem Bundesminister für Finanzen.
-(2) Sofern in diesem Bundesgesetz nichts anderes bestimmt ist, sind die Bestimmungen des Aktiengesetzes, BGBl. 98/1965, in der geltenden Fassung auch für diese Gesellschaft anzuwenden.
-(3) Soweit dies für den Betrieb und eine angemessene Kapitalausstattung der Gesellschaft erforderlich ist, wird der Bundesminister für Finanzen weiters ermächtigt, auch als Sacheinlage die Anteile an der Hypo Alpe-Adria-Bank International AG sowie die damit zusammenhängenden bestehenden Forderungen und Verbindlichkeiten sowie eine Bareinlage in die Gesellschaft einzubringen.
-(4) Der Bundesminister für Finanzen hat einen beeideten Wirtschaftsprüfer als Gründungsprüfer zu bestellen.
+**ABBAG – Abbaumanagementgesellschaft des Bundes**
+§ 1. (1) Die Abbaubeteiligungsaktiengesellschaft des Bundes (ABBAG) wird gemäß §§ 239 ff Aktiengesetz (AktG), BGBl. Nr 98/1965, in eine Gesellschaft mit beschränkter Haftung umgewandelt, die ihren Sitz in Wien hat. Die Umwandlung ist in einer nach Inkrafttreten dieses Bundesgesetzes unverzüglich abzuhaltenden Hauptversammlung zu beschließen. In diesem Beschluss ist die Firma in „ABBAG – Abbaumanagementgesellschaft des Bundes“ (ABBAG), im Folgenden als Gesellschaft bezeichnet, zu ändern. Die nach Maßgabe der Bestimmungen dieses Bundesgesetzes erforderlichen Satzungsänderungen sind vorzunehmen. Der Umwandlung ist die Bilanz der ABBAG zum 31. Dezember 2014 zugrunde zu legen. § 243 Aktiengesetz ist auf die Umwandlung nicht anwendbar. Die Geschäftsanteile an der ABBAG haben mehrheitlich im Eigentum des Bundes zu stehen. Die Verwaltung der Anteile namens des Bundes obliegt dem Bundesminister für Finanzen, der die Eigentumsrechte für den Bund in der Generalversammlung auszuüben hat.
+(2) Sofern in diesem Bundesgesetz nichts anderes bestimmt ist, sind die Bestimmungen des GmbH-Gesetzes, RGBl. Nr. 58/1906 in der geltenden Fassung, auf die ABBAG anzuwenden.
+(3) Soweit es für den Betrieb und eine angemessene Kapitalausstattung der Gesellschaft erforderlich ist, wird der Bundesminister für Finanzen ermächtigt, als Sacheinlage die Anteile, die der Bund an Abbaugesellschaften und Rechtsträgern gemäß § 1 Finanzmarktstabilitätsgesetz – FinStaG, BGBl. I Nr. 136/2008, hält oder die damit zusammenhängenden bestehenden Forderungen und Verbindlichkeiten oder eine Bareinlage in die Gesellschaft einzubringen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40164133","since":"2014-08-01"} -->
+<!-- {"label":"§ 2","id":"NOR40175655","since":"2015-07-01","amended_by":"BGBl. I Nr. 127/2015"} -->
 
-**Festlegung des Unternehmensgegenstandes**
-§ 2. (1) Der Unternehmensgegenstand der Gesellschaft besteht in der Verwaltung der Anteile an einer Abbaugesellschaft.
-(2) Der Bund hat die Finanzierung von Maßnahmen gemäß Abs. 1 sicherzustellen.
+**Unternehmensgegenstand**
+§ 2. (1) Der Unternehmensgegenstand der Gesellschaft besteht in
+- 1. der Verwaltung einschließlich der Verwertung von Anteilen und Vermögensrechten des Bundes und der Gesellschaft an Abbaugesellschaften und Rechtsträgern gemäß § 1 FinStaG, sowie
+- 2. der Erbringung von Dienstleistungen und das Ergreifen von Maßnahmen, die jeweils für eine bestmögliche Verwertung des Vermögens und die Liquidation einer Abbaugesellschaft erforderlich oder zur Wahrung der in § 1 FinStaG genannten öffentlichen Interessen geboten sind.
+(2) Zu diesem Zweck obliegt der Gesellschaft nach Maßgabe einer gesetzlichen Ermächtigung oder Beauftragung durch den Bundesminister für Finanzen,
+- 1. der Erwerb und die Übernahme von Anteilen und Vermögensrechten an Abbaugesellschaften und Rechtsträgern gemäß § 1 FinStaG,
+- 2. das Ausüben von Eigentumsrechten sowie das Halten, die Verwaltung und Verwertung von Anteilen und Vermögensrechten an Abbaugesellschaften und Rechtsträgern gemäß § 1 FinStaG,
+- 3. die Veräußerung und Abgabe von Anteilen und Vermögensrechten an Abbaugesellschaften und Rechtsträgern gemäß § 1 FinStaG,
+- 4. die Erbringung von Dienstleistungen, die für eine bestmögliche Verwertung des Vermögens und die Liquidation einer Abbaugesellschaft erforderlich oder zur Wahrung der in § 1 FinStaG genannten öffentlichen Interessen geboten sind und
+- 5. das Ergreifen von Maßnahmen, durch die die Abwicklung einer Abbaugesellschaft oder eines Rechtsträgers nach § 1 FinStaG sichergestellt wird. Die Maßnahmen müssen erforderlich sein, um eine beträchtliche Störung im Wirtschaftsleben Österreichs zu beheben, das gesamtwirtschaftliche Gleichgewicht sicherzustellen oder die österreichische Volkswirtschaft zu schützen, und geeignet sein, wesentlich zur Herstellung nachhaltig geordneter Haushalte im Sinne der Vereinbarung zwischen dem Bund, den Ländern und den Gemeinden über einen Österreichischen Stabilitätspakt 2012 – ÖStP 2012, BGBl. I Nr. 30/2013, beizutragen.
+(3) Die genannten Aufgaben sind in die Satzung der Gesellschaft aufzunehmen. Die Gesellschaft hat diese Aufgaben unter Beachtung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit auszuüben.
+(4) Abbaugesellschaften gemäß Abs. 1 sind
+- 1. die Abbaueinheit gemäß § 3 des Bundesgesetzes zur Schaffung einer Abbaueinheit (GSA), BGBl. I Nr. 51/2014,
+- 2. Abbaueinheiten gemäß § 83 des Sanierungs- und Abwicklungsgesetzes (BaSAG), BGBl. I Nr. 98/2014 und
+- 3. Abbaugesellschaften gemäß § 162 BaSAG.
+(5) Der Bund hat die Finanzierung des Verwaltungsaufwandes der Gesellschaft im Verhältnis seiner Anteile an der Gesellschaft sicherzustellen. Die Finanzierung von Maßnahmen gemäß Abs. 2 hat nach Maßgabe der gesetzlichen Ermächtigung oder Beauftragung durch den Bundesminister für Finanzen zu erfolgen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40164134","since":"2014-08-01"} -->
+<!-- {"label":"§ 3","id":"NOR40175656","since":"2015-07-01","amended_by":"BGBl. I Nr. 127/2015"} -->
 
 **Bestellung der Organe**
-§ 3. Der nicht auf Arbeitnehmer entfallende Teil der Mitglieder des Aufsichtsrates und die Vorstände sind auf Vorschlag des Bundesministers für Finanzen im Einvernehmen mit dem Bundeskanzler zu bestellen.
+§ 3. (1) Die Geschäftsführung der Gesellschaft obliegt dem von der Generalversammlung auf Vorschlag des Bundesministers für Finanzen im Einvernehmen mit dem Bundeskanzler zu bestellenden Geschäftsführer. Die Bestimmungen des Stellenbesetzungsgesetzes, BGBl. I Nr. 26/1998, finden Anwendung. Erster Geschäftsführer ist für die vertraglich mit der Gesellschaft vereinbarte Funktionsdauer der bei Umwandlung gemäß § 1 bestellte Vorstand.
+(2) Bei der Gesellschaft ist ein Aufsichtsrat einzurichten. Die näheren Regelungen sind in der Satzung der Gesellschaft festzulegen. Der nicht auf Arbeitnehmer entfallende Teil der Mitglieder des Aufsichtsrates ist auf Vorschlag des Bundesministers für Finanzen im Einvernehmen mit dem Bundeskanzler zu bestellen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40164135","since":"2014-08-01"} -->
@@ -41,10 +54,11 @@ language_status: "official"
 § 4. Der Bundesminister für Finanzen wird ermächtigt, nach Maßgabe beihilfenrechtlicher Genehmigungen, Anteile des Bundes an der Gesellschaft bestmöglich zu veräußern. Der Veräußerungserlös fließt dem Bund zu.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40164136","since":"2014-08-01"} -->
+<!-- {"label":"§ 5","id":"NOR40175657","since":"2015-07-01","amended_by":"BGBl. I Nr. 127/2015"} -->
 
 **Gebühren und Abgaben**
-§ 5. Die zur Durchführung dieses Bundesgesetzes erforderlichen Rechtsgeschäfte, Schriften und Amtshandlungen sind von den bundesgesetzlich geregelten Abgaben, den Bundesverwaltungsabgaben sowie den im Gerichts- und Justizverwaltungsgebührengesetz – GGG 1984, BGBl. Nr. 501/1984, geregelten Gebühren befreit.
+§ 5. (1) Die zur Durchführung dieses Bundesgesetzes erforderlichen Rechtsgeschäfte, Schriften und Amtshandlungen sind von den bundesgesetzlich geregelten Abgaben, den Bundesverwaltungsabgaben sowie den im Gerichtsgebührengesetz – GGG, BGBl. Nr. 501/1984, geregelten Gerichts- und Justizverwaltungsgebühren befreit.
+(2) Der Bund und die Gesellschaft sind überdies von der Entrichtung der im GGG geregelten Gebühren in Verfahren vor den ordentlichen Gerichten befreit, die Angelegenheiten des Vollzugs dieses Bundesgesetzes zum Gegenstand haben.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40164137","since":"2014-08-01"} -->
