@@ -37,7 +37,7 @@ Auf Rechtsträger gemäß Z 2 bis 4 ist dieses Bundesgesetz nur dann anzuwenden,
 - 9. ob es Wertpapierdienstleistungen oder Anlagetätigkeiten gemäß Art. 4 Abs. 1 Nr. 2 der Richtlinie 2014/65/EU erbringt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40166950","since":"2015-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40175678","since":"2015-07-01","amended_by":"BGBl. I Nr. 127/2015"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes gelten folgende Begriffsbestimmungen:
@@ -165,7 +165,8 @@ Auf Rechtsträger gemäß Z 2 bis 4 ist dieses Bundesgesetz nur dann anzuwenden,
 - 105. benannte nationale makroprudenzielle Behörde: die Behörde, die mit der Durchführung der makroprudenziellen Politik nach Empfehlung B Nr. 1 der Empfehlung des Europäischen Ausschusses für Systemrisiken vom 22. Dezember 2011 zum makroprudenziellen Mandat der nationalen Behörden (ESRB/2011/3) betraut ist;
 - 106. Kleinstunternehmen sowie kleine und mittlere Unternehmen: Kleinstunternehmen sowie kleine und mittlere Unternehmen in der Definition anhand des Jahresumsatzkriteriums gemäß Art. 2 Abs. 1 des Anhangs der Empfehlung 2003/361/EG der Europäischen Kommission betreffend die Definition der Kleinstunternehmen sowie der kleinen und mittleren Unternehmen; ABl. Nr. L 124 vom 20.5.2003 S. 36;
 - 107. geregelter Markt: ein geregelter Markt gemäß § 1 Z 8 WAG 2007;
-- 108. EBA: die Europäische Bankenaufsichtsbehörde im Sinne der Verordnung (EU) Nr. 1093/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/78/EG der Kommission des Europäischen Parlaments und des Rates, ABl. Nr. L 331 vom 15.12.2010 S. 12.
+- 108. EBA: die Europäische Bankenaufsichtsbehörde im Sinne der Verordnung (EU) Nr. 1093/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/78/EG der Kommission des Europäischen Parlaments und des Rates, ABl. Nr. L 331 vom 15.12.2010 S. 12;
+- 109. Stabilisierungsmaßnahmen: Das Instrument der staatlichen Eigenkapitalunterstützung (§ 99 Abs. 3) und das Instrument der vorübergehenden staatlichen Übernahme (§ 99 Abs. 4).
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40166951","since":"2015-01-01"} -->
@@ -1139,7 +1140,7 @@ Als Alternativen kommen insbesondere Frühinterventionsmaßnahmen gemäß § 44,
 (5) Damit die Instrumente des harten Kernkapitals gemäß Abs. 4 bereitgestellt werden können, kann die Abwicklungsbehörde den Instituten und den Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 jederzeit auftragen, dass sie über die erforderliche vorherige Genehmigung zur Ausgabe der relevanten Anzahl von Instrumenten des harten Kernkapitals verfügen.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40167022","since":"2015-01-01"} -->
+<!-- {"label":"§ 74","id":"NOR40175670","since":"2015-07-01","amended_by":"BGBl. I Nr. 127/2015"} -->
 
 **5. Hauptstück**
 **Abwicklungsinstrumente**
@@ -1158,8 +1159,8 @@ Als Alternativen kommen insbesondere Frühinterventionsmaßnahmen gemäß § 44,
 - 1. als Abzug von einer Gegenleistung, die an das in Abwicklung befindliche Institut oder gegebenenfalls an die Inhaber der Anteile oder anderen Eigentumstitel zu entrichteten ist,
 - 2. als bevorrechtigter Gläubiger von dem in Abwicklung befindlichen Institut oder
 - 3. als bevorrechtigter Gläubiger aus Erlösen, die im Zusammenhang mit der Einstellung des Betriebs des Brückeninstituts oder einer Abbaueinheit erzielt wurden.
-(6) Eine in Anwendung eines Abwicklungsinstruments, in Ausübung einer Abwicklungsbefugnis oder zur Nutzung eines staatlichen Stabilisierungsinstruments vorgenommene Übertragung von Vermögenswerten, Rechten oder Verbindlichkeiten von einem in Abwicklung befindlichen Institut auf einen anderen Rechtsträger ist nicht gemäß den §§ 27 ff Insolvenzordnung – IO, RGBl. Nr. 337/1914, anfechtbar
-(7) In der außergewöhnlichen Situation einer Systemkrise kann die Abwicklungsbehörde die Finanzierung aus alternativen Quellen durch den Einsatz staatlicher Stabilisierungsinstrumente gemäß § 99 anstreben, wenn folgende Bedingungen erfüllt sind:
+(6) Eine in Anwendung eines Abwicklungsinstruments, in Ausübung einer Abwicklungsbefugnis oder zur Anwendung von Stabilisierungsmaßnahmen vorgenommene Übertragung von Vermögenswerten, Rechten oder Verbindlichkeiten von einem in Abwicklung befindlichen Institut auf einen anderen Rechtsträger ist nicht gemäß den §§ 27 ff Insolvenzordnung – IO, RGBl. Nr. 337/1914, anfechtbar
+(7) In der außergewöhnlichen Situation einer Systemkrise kann die Abwicklungsbehörde die Finanzierung aus alternativen Quellen durch die Anwendung von Stabilisierungsmaßnahmen gemäß § 99 anstreben, wenn folgende Bedingungen erfüllt sind:
 - 1. Anteilseigner und Inhaber anderer Eigentumstitel oder Inhaber relevanter Kapitalinstrumente und anderer berücksichtigungsfähiger Verbindlichkeiten haben durch Herabschreibung, Umwandlung oder auf andere Weise Verluste getragen und zur Rekapitalisierung in Höhe von mindestens 8 vH der gesamten Verbindlichkeiten beigetragen, einschließlich der Eigenmittel des in Abwicklung befindlichen Instituts oder Unternehmens gemäß § 1 Abs. 1 Z 2 bis 4, berechnet zum Zeitpunkt der Abwicklungsmaßnahme gemäß der in den §§ 54 bis 57 vorgesehenen Bewertung und
 - 2. die Finanzierung steht unter dem Vorbehalt der vorherigen und abschließenden Genehmigung nach dem Rechtsrahmen der Union für staatliche Beihilfen.
 
@@ -1346,7 +1347,7 @@ In der Übertragungsanordnung ist die Möglichkeit einer Rückübertragung angem
 (6) Die Abwicklungsbehörde bestellt den ersten Aufsichtsrat der Abbaueinheit. Die Bestellung und Abberufung der Geschäftsleiter sowie die Vereinbarung über deren Vergütung bedarf zu ihrer Wirksamkeit einer Genehmigung der Abwicklungsbehörde. Die Genehmigung der Vereinbarung über die Vergütung hat zu erfolgen, wenn diese nach den Kriterien des § 78 Abs. 1 AktG und unter Berücksichtigung der besonderen Schwierigkeiten der Abwicklungssituation angemessen ist.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40167032","since":"2015-01-01"} -->
+<!-- {"label":"§ 84","id":"NOR40175672","since":"2015-07-01","amended_by":"BGBl. I Nr. 127/2015"} -->
 
 **Betrieb der Abbaueinheit**
 § 84. (1) Die Abbaueinheit hat die Aufgabe, auf sie übertragenen Vermögenswert mit dem Ziel zu verwalten, eine geordnete, aktive und bestmögliche Verwertung sicherzustellen (Portfolioabbau). Sie darf ausschließlich solche Geschäfte betreiben, die der Erfüllung ihrer Aufgabe dienen. Die Strategie und das Risikoprofil der Abbaueinheit sind von der Abwicklungsbehörde zu genehmigen. Der Portfolioabbau hat nach einem Abbauplan gemäß Abs. 6 zu erfolgen und ist im Rahmen einer bestmöglichen Verwertung so rasch wie möglich zu bewerkstelligen. Die Abbaueinheit hat auf die Einhaltung der Abs. 2 bis 9 durch die Rechtsträger, an denen sie direkt oder indirekt mit der Mehrheit der Stimmrechte beteiligt ist, hinzuwirken.
@@ -1361,6 +1362,7 @@ In der Übertragungsanordnung ist die Möglichkeit einer Rückübertragung angem
 - 4. Angaben hinsichtlich des Risikomanagements, das den Abbauzielen Rechnung trägt.
 (7) Die Abwicklungsbehörde hat das Recht, an Sitzungen des Aufsichtsrates der Abbaueinheit oder seiner Ausschüsse teilzunehmen. Sie ist zu diesem Zweck möglichst frühzeitig von den Sitzungsterminen und der Tagesordnung in Kenntnis zu setzen. Umlaufbeschlüsse sind der Abwicklungsbehörde zu übermitteln.
 (8) Jede Satzungsänderung oder Änderung des Gesellschaftsvertrags der Abbaueinheit bedarf zu ihrer Wirksamkeit einer Genehmigung der Abwicklungsbehörde.
+(8a) Ein Antrag auf Eröffnung eines Insolvenzverfahrens kann nur von der Abwicklungsbehörde gestellt werden. Ihr steht im Sanierungs- oder Konkursverfahren Parteistellung zu. Die Geschäftsleiter der Abbaueinheit sind gegenüber der Abwicklungsbehörde zur Vorbereitung und Mitwirkung bei der Stellung des Insolvenzantrags verpflichtet.
 (9) Sobald die Abbaueinheit den Portfolioabbau bewerkstelligt hat, ist ein Auflösungsbeschluss zu fassen.
 
 ## § 85
@@ -1565,14 +1567,18 @@ zu bestimmen.
 (5) Versäumt es ein Institut oder ein Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 eine gemäß Abs. 1 geforderte Klausel in die vertraglichen Bestimmungen einer Verbindlichkeit aufzunehmen, hindert dieses Versäumnis die Abwicklungsbehörde nicht daran, bei dieser Verbindlichkeit von den Herabschreibungs- oder Umwandlungsbefugnissen Gebrauch zu machen.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40167047","since":"2015-01-01"} -->
+<!-- {"label":"§ 99","id":"NOR40175673","since":"2015-07-01","amended_by":"BGBl. I Nr. 127/2015"} -->
 
-**Anwendung von Instrumenten des FinStaG**
-§ 99. (1) Wenn es zur Wahrung der Finanzstabilität unabdingbar ist, kann der Bundesminister für Finanzen auf Grundlage und nach Maßgabe des Finanzmarktstablilitätsgesetzes – FinStaG, BGBl. I Nr. 136/2008, Stabilisierungsmaßnahmen ergreifen, wenn eine der Voraussetzungen gemäß Abs. 2 vorliegt. Dies ist nur als letztes Mittel zulässig, nachdem die übrigen Abwicklungsinstrumente so umfassend wie möglich erwogen und eingesetzt wurden.
-(2) Die Anwendung von Maßnahmen nach dem FinStaG ist nur zulässig, wenn die Voraussetzungen für eine Abwicklung vorliegen und zusätzlich eine der folgenden Voraussetzungen erfüllt ist:
-- 1. Der Bundesminister für Finanzen und die Abwicklungsbehörde stellen nach Anhörung der Oesterreichische Nationalbank und der FMA im Einvernehmen fest, dass die Anwendung der Abwicklungsinstrumente nicht genügen würde, um erhebliche nachteilige Auswirkungen auf die Finanzstabilität zu verhindern, oder
-- 2. der Bundesminister für Finanzen und die Abwicklungsbehörde stellen im Einvernehmen fest, dass die Anwendung der Abwicklungsinstrumente nicht genügen würde, um das öffentliche Interesse zu schützen, nachdem dem Institut oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 zuvor bereits eine außerordentliche Liquiditätshilfe der Zentralbank gewährt wurde, oder
-- 3. der Bundesminister für Finanzen und die Abwicklungsbehörde stellen im Einvernehmen fest, dass die Anwendung der Abwicklungsinstrumente nicht genügen würde, um das öffentliche Interesse zu schützen, nachdem dem Institut oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 zuvor bereits eine Maßnahme gemäß § 2 Abs. 1 FinStaG gewährt wurde.
+**Anwendung von Stabilisierungsmaßnahmen**
+§ 99. (1) Wenn es zur Wahrung der Finanzmarktstabilität unabdingbar ist, kann der Bundesminister für Finanzen im Rahmen der Vorgaben einer vorliegenden beihilfenrechtlichen Bewilligung der Europäischen Kommission Stabilisierungsmaßnahmen ergreifen, wenn eine der Voraussetzungen gemäß Abs. 2 vorliegt. Dies ist nur als letztes Mittel zulässig, nachdem die übrigen Abwicklungsinstrumente so umfassend wie möglich zur Sicherstellung der Finanzmarktstabilität erwogen und, soweit zielführend, eingesetzt wurden. Die FMA, die Abwicklungsbehörde und die Oesterreichische Nationalbank haben dem Bundesminister für Finanzen in ihrem jeweiligen Zuständigkeitsbereich Beobachtungen grundsätzlicher Art unverzüglich mitzuteilen. Weiters haben sie Beobachtungen von besonderer Bedeutung unverzüglich mitzuteilen, wenn sie der Ansicht sind, dass die Anwendung der Abwicklungsinstrumente nicht genügen würde, um eines der in Abs. 2 Z 1 bis 3 genannten Ziele zu erreichen.
+(2) Die Anwendung von Stabilisierungsmaßnahmen ist nur zulässig, wenn die Voraussetzungen für eine Abwicklung vorliegen und zusätzlich eine der folgenden Voraussetzungen erfüllt ist:
+- 1. Der Bundesminister für Finanzen stellt aufgrund von Stellungnahmen der Oesterreichischen Nationalbank, der FMA und der Abwicklungsbehörde fest, dass die Anwendung der Abwicklungsinstrumente nicht genügen würde, um erhebliche nachteilige Auswirkungen auf die Finanzmarktstabilität zu verhindern, oder
+- 2. der Bundesminister für Finanzen stellt aufgrund einer Stellungnahme der Abwicklungsbehörde fest, dass die Anwendung der Abwicklungsinstrumente nicht genügen würde, um das öffentliche Interesse zu schützen, nachdem dem Institut oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 zuvor bereits eine außerordentliche Liquiditätshilfe der Zentralbank gewährt wurde, oder
+- 3. der Bundesminister für Finanzen stellt aufgrund einer Stellungnahme der FMA und der Abwicklungsbehörde vor Anwendung des Instruments der vorübergehenden staatlichen Übernahme (Abs. 4) fest, dass die Anwendung der Abwicklungsinstrumente nicht genügen würde, um das öffentliche Interesse zu schützen, nachdem dem Institut oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 zuvor bereits eine staatliche Eigenkapitalunterstützung durch das Instrument der Eigenkapitalunterstützung (Abs. 3) gewährt wurde,
+wobei die Stellungnahmen der in Z 1 bis 3 genannten Institutionen schriftlich den Sachverhalt und die möglichen Optionen darzulegen haben und in der gebotenen Eile dem Bundesminister für Finanzen zu übermitteln sind.
+(3) Der Bundesminister für Finanzen kann das Instrument der staatlichen Eigenkapitalunterstützung anwenden und sich an der Rekapitalisierung eines Instituts oder Unternehmens gemäß § 1 Abs. 1 Z 2 bis 4 beteiligen, indem er dem Institut oder dem Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 Kapital im Austausch für Instrumente des harten Kernkapitals, zusätzlichen Kernkapitals oder Ergänzungskapitals zur Verfügung stellt, wobei jeweils die Anforderungen an die Kapitalinstrumente im Sinne von Teil 2 der Verordnung (EU) 575/2013 Anwendung finden. Wird das Instrument der staatlichen Eigenkapitalunterstützung angewandt, hat der Bundesminister für Finanzen dafür Sorge zu tragen, dass die Beteiligung auf den Privatsektor übertragen wird, sobald es die wirtschaftlichen und finanziellen Umstände erlauben. Bei der Wahrnehmung der Gesellschafterrechte hat der Bundesminister für Finanzen auf eine wirtschaftliche und professionelle Verwaltung des Instituts, Unternehmens gemäß § 1 Abs. 1 Z 2 bis 4 oder sonstigen Rechtssubjekts, bei dem das Instrument der staatlichen Eigenkapitalunterstützung angewandt wird, hinzuwirken.
+(4) Der Bundesminister für Finanzen kann vorübergehend ein Institut oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 übernehmen (Instrument der vorübergehenden staatlichen Übernahme). Zu diesem Zweck kann der Bundesminister für Finanzen einen oder mehrere Übertragungsaufträge erteilen, in denen der Begünstigte ein Beauftragter des Bundesministers für Finanzen oder ein Unternehmen, dessen Anteile ganz oder mehrheitlich vom Bund gehalten werden. Wird das Instrument der vorübergehenden staatlichen Übernahme angewandt, hat der Bundesminister für Finanzen dafür Sorge zu tragen, dass das Institut, Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 oder sonstige Rechtssubjekt wirtschaftlich und professionell verwaltet und in den Privatsektor überführt wird, sobald die wirtschaftlichen und finanziellen Umstände es erlauben.
+(5) Das FinStaG findet auf Maßnahmen gemäß Abs. 3 und 4 keine Anwendung. Jedoch haben Maßnahmen gemäß Abs. 3 und 4 im Gesamtbetrag gemäß § 2 Abs. 4 Finanzmarktstabilitätsgesetz, BGBl. I Nr. 136/2008, Deckung zu finden.
 
 ## § 100
 <!-- {"label":"§ 100","id":"NOR40167048","since":"2015-01-01"} -->
@@ -1972,7 +1978,7 @@ Eine Offenlegung gemäß diesem Absatz darf nur dann erfolgen, wenn zuvor eine B
 (5) Der reguläre Beitrag ist unter Berücksichtigung der Konjunkturphase und der Auswirkungen festzulegen, die prozyklische Beiträge im Zusammenhang mit der Festlegung von Jahresbeiträgen im Rahmen des Abs. 4 haben könnten.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40167074","since":"2015-01-01"} -->
+<!-- {"label":"§ 126","id":"NOR40175675","since":"2015-07-01","amended_by":"BGBl. I Nr. 127/2015"} -->
 
 **Erreichung der Zielausstattung**
 § 126. (1) Sofern dies erforderlich ist, um die in § 125 genannte Zielausstattung zu erreichen, hat die Abwicklungsbehörde die Beiträge den in Österreich zugelassenen Instituten und Zweigstellen vorzuschreiben und die Beiträge einzuheben.
@@ -1988,6 +1994,7 @@ Eine Offenlegung gemäß diesem Absatz darf nur dann erfolgen, wenn zuvor eine B
 - 6. Komplexität der Struktur des Instituts und seine Abwicklungsfähigkeit;
 - 7. Bedeutung des Instituts für die Stabilität des Finanzsystems oder der Wirtschaft eines oder mehrerer Mitgliedstaaten oder der Union;
 - 8. die Tatsache, dass das Institut Teil eines institutsbezogenen Sicherungssystems ist.
+(6) Die FMA kann auf Ersuchen der Abwicklungsbehörde unter Anwendung der Delegierten Verordnung (EU) 2015/63, ABl. Nr. L 11 vom 17.01.2015 S. 44, durch Verordnung bestimmen, welche Parameter im Rahmen der Kriterien gemäß Abs. 5 für die Bemessung der Beiträge im Jahr 2015 zu berücksichtigen sind.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR40167075","since":"2015-01-01"} -->
