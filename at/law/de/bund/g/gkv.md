@@ -59,10 +59,10 @@ language_status: "official"
 (4) Als „Momentanwert“ wird ein Kurzzeitwert bezeichnet, dessen Höhe in seinem Beurteilungszeitraum zu keiner Zeit, das ist die nach dem Stand der Technik kürzestmögliche Mess- oder Anzeigezeit des Messverfahrens, überschritten werden darf.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40090997","since":"2007-10-01","amended_by":"BGBl. II Nr. 243/2007"} -->
+<!-- {"label":"§ 5","id":"NOR40172370","since":"2015-07-01","amended_by":"BGBl. II Nr. 186/2015"} -->
 
 **MAK-Werte für biologisch inerte Schwebstoffe**
-§ 5. (1) Treten in der Luft am Arbeitsplatz Schwebstoffe auf, die außer der Eigenschaft „biologisch inert“ keine anderen gesundheitsgefährdenden Eigenschaften im Sinne des § 40 Abs. 3 ASchG aufweisen, gelten die folgenden MAK-Werte.
+§ 5. (1) Treten in der Luft am Arbeitsplatz Schwebstoffe auf, die außer der Eigenschaft „biologisch inert“ keine anderen gesundheitsgefährdenden Eigenschaften im Sinne des § 40 Abs. 4 bis 4b ASchG aufweisen, gelten die folgenden MAK-Werte.
 (2) Der MAK-Wert für biologisch inerte Schwebstoffe beträgt als Tagesmittelwert:
 - 1. 10 mg/m³ einatembare Fraktion,
 - 2. 5 mg/m³ alveolengängige Fraktion.
@@ -470,7 +470,7 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (3) Vor dem 1. Januar 2012 bereits genehmigte Absauganlagen dürfen bis 1. Januar 2020 weiterverwendet werden, auch wenn sie die Bedingungen des § 17 Abs. 1 Z 2, 3 und 5 nicht erfüllen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40135109","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
+<!-- {"label":"§ 34","id":"NOR40172371","since":"2015-07-01","amended_by":"BGBl. II Nr. 186/2015"} -->
 
 **Schlussbestimmungen**
 § 34. (1) Gemäß § 125 Abs. 8 ASchG wird festgestellt, dass mit In-Kraft-Treten dieser Verordnung außer Kraft treten:
@@ -484,9 +484,10 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (7) Gemäß § 110 Abs. 6 ASchG wird festgestellt, dass § 46 Abs. 1, 3, 4, 6 und 7 ASchG, und gemäß § 118 Abs. 2 ASchG wird festgestellt, dass § 97 Abs. 7 ASchG mit dem in Abs. 10 genannten Zeitpunkt in Kraft treten.
 (8) Gemäß § 125 Abs. 8 ASchG wird festgestellt, dass die §§ 16 Abs. 8, 52 Abs. 3, 55 Abs. 6 und 59 Abs. 13 der gemäß § 110 Abs. 8 ASchG als Bundesgesetz geltenden Bestimmungen der Allgemeinen Arbeitnehmerschutzverordnung (AAV) mit dem in Abs. 10 genannten Zeitpunkt außer Kraft treten.
 (9) Gemäß § 125 Abs. 8 ASchG wird festgestellt, dass die gemäß § 123 Abs. 4 ASchG als Bundesgesetz geltende Verordnung über Beschränkungen des Inverkehrsetzens und des Herstellens, des Verwendens sowie über die Kennzeichnung asbesthaltiger Stoffe, Zubereitungen und Fertigwaren (Asbestverordnung), BGBl. Nr. 324/1990, außer Kraft getreten ist.
-(10) Der Titel der Verordnung „Grenzwerteverordnung 2006 - GKV 2006“, das Inhaltsverzeichnis zum 4. bis 6. Abschnitt, § 9 Abs. 6 Z 2, § 14 Abs. 2, der 4. und 5. Abschnitt, §§ 33 und 34 Abs. 6, in Anhang I/2003 (MAK-Liste) der Eintrag für Nickel, in Anhang II/2003 (TRK-Liste) die Einträge für Asbest und Nickelverbindungen, in der Fassung BGBl. II Nr. 242/2006, treten mit 1. Juli 2006 in Kraft.
+(10) Der Titel der Verordnung „Grenzwerteverordnung 2006 – GKV 2006“, das Inhaltsverzeichnis zum 4. bis 6. Abschnitt, § 9 Abs. 6 Z 2, § 14 Abs. 2, der 4. und 5. Abschnitt, §§ 33 und 34 Abs. 6, in Anhang I/2003 (MAK-Liste) der Eintrag für Nickel, in Anhang II/2003 (TRK-Liste) die Einträge für Asbest und Nickelverbindungen, in der Fassung BGBl. II Nr. 242/2006, treten mit 1. Juli 2006 in Kraft.
 (11) Der Titel der Verordnung „Grenzwerteverordnung 2007 – GKV 2007, das Inhaltsverzeichnis zu § 9, § 2 Abs. 1, § 3 Abs. 1, § 4 Abs. 1 Z 3 lit. b, § 4 Abs. 3, § 5 Abs. 2 und 3, § 8 Abs. 2 und 3, die Überschrift zu § 9, § 9 Abs. 1 und 3, § 9 Abs. 4, § 9 Abs. 4 Z 1, § 9 Abs. 5 bis 8, § 16 Abs. 1, § 33 Abs. 4, Anhang I/2007 (Stoffliste), in der Fassung BGBl. II Nr. 243/2007 treten mit 1. Oktober 2007 in Kraft.
 (12) Mit 1. Januar 2015 tritt § 16 Abs. 3 Z 9 außer Kraft.
+(13) § 5 Abs. 1 in der Fassung BGBl. II Nr. 186/2015 tritt mit dem seiner Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40135110","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
