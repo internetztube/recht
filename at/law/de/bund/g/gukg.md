@@ -1070,62 +1070,38 @@ erfolgreich absolviert wurden, sind auf die entsprechenden Prüfungen und Prakti
 (Anm.: Abs. 9 aufgehoben durch BGBl. I Nr. 6/2004)
 
 ## § 65a
-<!-- {"label":"§ 65a","id":"NOR40141360","since":"2012-03-01","amended_by":"BGBl. I Nr. 89/2012"} -->
+<!-- {"label":"§ 65a","id":"NOR40155739","since":"2015-07-01","amended_by":"BGBl. I Nr. 185/2013"} -->
 
 **Gleichhaltungsverordnung**
 § 65a. (1) Der Bundesminister für Gesundheit und Frauen hat durch
 Verordnung
-- 1. Universitätslehrgänge gemäß Universitäts-Studiengesetz - UniStG, BGBl. I Nr. 48/1997, und gemäß Universitätsgesetz 2002, BGBl. I Nr. 120,
+- 1. Universitätslehrgänge gemäß Universitäts-Studiengesetz – UniStG, BGBl. I Nr. 48/1997, und gemäß Universitätsgesetz 2002, BGBl. I Nr. 120,
 - 1a. Universitätslehrgänge gemäß dem Bundesgesetz über die Errichtung des Universitätszentrums für Weiterbildung mit der Bezeichnung Donau-Universität Krems – DUK-Gesetz, BGBl. Nr. 269/1994, und gemäß dem Bundesgesetz über die Universität für Weiterbildung Krems – DUK-Gesetz 2004, BGBl. I Nr. 22,
 - 2. Lehrgänge universitären Charakters gemäß UniStG,
 - 3. ordentliche Studien gemäß UniStG und Universitätsgesetz 2002,
 - 4. Fachhochschul-Studiengänge oder Lehrgänge zur Weiterbildung gemäß Fachhochschul-Studiengesetz – FHStG, BGBl. Nr. 340/1993, und
-- 5. Studien gemäß Universitäts-Akkreditierungsgesetz - UniAkkG, BGBl. I Nr. 168/1999, und gemäß Privatuniversitätengesetz – PUG, BGBl. I Nr. 74/2011,
-der Sonderausbildung für Lehraufgaben oder für Führungsaufgaben gemäß § 65 Abs. 1 gleichzuhalten, sofern sie die Vermittlung einer die Erfordernisse des gehobenen Dienstes für Gesundheits- und Krankenpflege berücksichtigenden ausreichenden Ausbildung gewährleisten. Zur Beurteilung der Gleichwertigkeit kann ein Gutachten des Akkreditierungsbeirates gemäß § 65c eingeholt werden.
+- 5. Studien gemäß Universitäts-Akkreditierungsgesetz – UniAkkG, BGBl. I Nr. 168/1999, und gemäß Privatuniversitätengesetz – PUG, BGBl. I Nr. 74/2011,
+der Sonderausbildung für Lehraufgaben oder für Führungsaufgaben gemäß § 65 Abs. 1 gleichzuhalten, sofern sie die Vermittlung einer die Erfordernisse des gehobenen Dienstes für Gesundheits- und Krankenpflege berücksichtigenden ausreichenden Ausbildung gewährleisten. Zur Beurteilung der Gleichwertigkeit kann ein Gutachten des Gesundheits- und Krankenpflege-Beirats gemäß § 65c eingeholt werden.
 (2) Dem Bundesminister für Gesundheit und Frauen sind
 - 1. alle Änderungen von Studienplänen von Ausbildungen, die gemäß Abs. 1 gleichgehalten sind und
 - 2. Studienpläne von Ausbildungen, die für eine Gleichhaltung gemäß Abs. 1 geeignet erscheinen,
 innerhalb von vier Wochen nach deren In-Kraft-Treten zur Kenntnis zu bringen.
 
-## § 65b
-<!-- {"label":"§ 65b","id":"NOR40141361","since":"2012-03-01"} -->
-
-**Individuelle Gleichhaltung**
-§ 65b. (1) Personen, die zur Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege berechtigt sind und eine oder mehrere
-- 1. Ausbildungen gemäß UniStG, Universitätsgesetz 2002, DUK-Gesetz, DUK-Gesetz 2004, FHStG, Uni-AkkG oder PUG, die nicht gemäß § 65a gleichgehalten sind, oder
-- 2. Ausbildungen gemäß Akademien-Studiengesetzes 1999, BGBl. I Nr. 94, Hochschulgesetz 2005, BGBl. I Nr. 30/2006, oder dem Abschnitt IV des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, in der Fassung vor der Novelle BGBl. I Nr. 91/2005,
-- 3. (Anm.: aufgehoben durch BGBl. I Nr. 130/2009)
-- 4. (Anm.: aufgehoben durch BGBl. I Nr. 130/2009)
-erfolgreich absolviert haben, sind berechtigt, die Gleichhaltung der von ihnen absolvierten Ausbildungen mit einer Sonderausbildung für Lehraufgaben oder für Führungsaufgaben beim Bundesminister für Gesundheit, Familie und Jugend zu beantragen.
-(2) Der Antragsteller hat folgende Unterlagen im Original oder in beglaubigter Abschrift vorzulegen:
-- 1. Qualifikationsnachweis im gehobenen Dienst für Gesundheits- und Krankenpflege,
-- 2. Nachweis über den erfolgreichen Abschluss einer Ausbildung gemäß Abs. 1 und
-- 3. Nachweis über die im Rahmen der Ausbildung gemäß Abs. 1 absolvierten Ausbildungsinhalte und wissenschaftlichen Arbeiten.
-(3) Der Bundesminister für Gesundheit und Frauen hat zur Beurteilung der Gleichwertigkeit der absolvierten Ausbildung ein Gutachten des Akkreditierungsbeirates einzuholen. Im Rahmen des Gutachtens ist festzustellen,
-- 1. ob die absolvierte Ausbildung mit der Sonderausbildung für Lehraufgaben oder für Führungsaufgaben gemäß § 65 Abs. 1 gleichwertig ist oder
-- 2. ob und welche wesentlichen Unterschiede zur Sonderausbildung für Lehraufgaben oder für Führungsaufgaben gemäß § 65 Abs. 1 vorliegen.
-(3a) Im Rahmen des Gutachtens gemäß Abs. 3 sind
-- 1. Prüfungen und Praktika, die im Rahmen einer Ausbildung gemäß Abs. 1 oder einer Sonderausbildung gemäß § 65 dieses Bundesgesetzes oder § 57b Krankenpflegegesetz oder einer Weiterbildung für basales und mittleres Pflegemanagement gemäß § 64 dieses Bundesgesetzes erfolgreich absolviert wurden, sowie
-- 2. im Rahmen der Berufserfahrung erworbene Kenntnisse und Fertigkeiten, sofern durch diese die für die Ausübung der Lehraufgaben oder Führungsaufgaben erforderlichen Kompetenzen erlangt wurden,
-zu berücksichtigen.
-(4) Sofern die Gleichwertigkeit festgestellt wurde, hat der Bundesminister für Gesundheit und Frauen die absolvierte Ausbildung der Sonderausbildung für Lehraufgaben oder für Führungsaufgaben gemäß § 65 Abs. 1 bescheidmäßig gleichzuhalten.
-(5) Sofern keine Gleichwertigkeit festgestellt wurde, ist der Antragsteller berechtigt, bis zum Nachholen der fehlenden Ausbildungsinhalte ein Aussetzen des Verfahrens zu beantragen. Auf Antrag ist das Verfahren fortzusetzen und erforderlichenfalls nach neuerlicher Anhörung des Akkreditierungsbeirates abzuschließen.
-
 ## § 65c
-<!-- {"label":"§ 65c","id":"NOR40049978","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
+<!-- {"label":"§ 65c","id":"NOR40155740","since":"2015-07-01","amended_by":"BGBl. I Nr. 185/2013"} -->
 
-**Akkreditierungsbeirat**
-§ 65c. (1) Für Angelegenheiten der Gleichhaltung mit Sonderausbildungen für Lehraufgaben und für Führungsaufgaben gemäß §§ 65a und 65b ist ein Akkreditierungsbeirat beim Bundesministerium für Gesundheit und Frauen einzurichten.
-(2) Mitglieder des Akkreditierungsbeirates sind:
+**Gesundheits- und Krankenpflege-Beirat**
+§ 65c. (1) Beim Bundesministerium für Gesundheit ist ein Gesundheits- und Krankenpflege-Beirat für Angelegenheiten der Gleichhaltung gemäß § 65a sowie zur Beratung in fachlichen Angelegenheiten dieses Bundesgesetzes einzurichten.
+(2) Mitglieder des Gesundheits- und Krankenpflege-Beirats sind:
 - 1. ein rechtskundiger Vertreter des Bundesministeriums für Gesundheit und Frauen als Vorsitzender,
 - 2. ein fachkundiger Vertreter des Bundesministeriums für Gesundheit und Frauen,
 - 3. ein rechtskundiger Vertreter des Bundesministeriums für Bildung, Wissenschaft und Kultur,
 - 4. ein fachkundiger Vertreter des Österreichischen Bundesinstituts für Gesundheitswesen,
 - 5. vier Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege, die auf Grund ihrer beruflichen und wissenschaftlichen Qualifikation besonders für diese Tätigkeit geeignet sind.
 (3) Die Mitglieder gemäß Abs. 2 Z 4 und 5 sind vom Bundesminister für Gesundheit und Frauen für einen Zeitraum von fünf Jahren zu ernennen. Eine Wiederernennung ist möglich.
-(4) Der Akkreditierungsbeirat hat eine Geschäftsordnung zu beschließen, die die Erfüllung der ihm übertragenen Aufgaben sicherstellt. Die Geschäftsordnung hat nähere Bestimmungen insbesondere über die Einberufung, den Ablauf, die Anwesenheit, die Vertretung und die Beschlussfassung zu enthalten und bedarf für ihre Wirksamkeit der Genehmigung durch den Bundesminister für Gesundheit und Frauen.
-(5) Die Mitglieder des Akkreditierungsbeirates üben ihre Aufgaben gemäß Abs. 1 ehrenamtlich aus.
-(6) Der Akkreditierungsbeirat kann neben den Aufgaben gemäß Abs. 1 auch Gutachten betreffend ausländische Ausbildungen für Lehraufgaben und für Führungsaufgaben erstellen.
+(4) Der Gesundheits- und Krankenpflege-Beirat hat eine Geschäftsordnung zu beschließen, die die Erfüllung der ihm übertragenen Aufgaben sicherstellt. Die Geschäftsordnung hat nähere Bestimmungen insbesondere über die Einberufung, den Ablauf, die Anwesenheit, die Vertretung und die Beschlussfassung zu enthalten und bedarf für ihre Wirksamkeit der Genehmigung durch den Bundesminister für Gesundheit und Frauen.
+(5) Die Mitglieder des Gesundheits- und Krankenpflege-Beirats üben ihre Aufgaben gemäß Abs. 1 ehrenamtlich aus.
+(6) Der Gesundheits- und Krankenpflege-Beirat kann neben den Aufgaben gemäß Abs. 1 auch Gutachten betreffend ausländische Ausbildungen für Lehraufgaben und für Führungsaufgaben erstellen.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12140637","since":"1997-09-01"} -->
