@@ -3080,7 +3080,7 @@ Ausgenommen davon sind Leistungen im Rahmen der Mutter-Kind-Pass-Untersuchungen,
 <!-- {"label":"§ 153a","id":"NOR40161667","since":"2015-07-01","amended_by":"BGBl. I Nr. 28/2014"} -->
 
 **Kieferregulierungen für Kinder und Jugendliche**
-§ 153a. (Anm.: Abs. 1 tritt mit 1.7.2015 in Kraft)
+§ 153a. (1) Behandlungsbedürftigen Kindern und Jugendlichen wird bis zur Vollendung des 18. Lebensjahres unbeschadet des Anspruches nach § 153 die zahnmedizinisch geeignete Versorgung durch Kieferregulierung als Sachleistung gewährt. § 153 Abs. 3 dritter und vierter Satz sind nicht anzuwenden. Behandlungsbedürftigkeit liegt vor, wenn eine erhebliche Zahn- oder Kieferfehlstellung besteht.
 (2) Die Behandlungsbedürftigkeit, die geeignete zahnmedizinische Versorgung und die Qualitätsanforderungen für die Erbringung der Sachleistung nach Abs. 1 sind bundesweit einheitlich in der Satzung des Krankenversicherungsträgers nach den Regelungen der Mustersatzung (§ 455 Abs. 2) entsprechend dem Stand der zahnmedizinischen Wissenschaft zu regeln.
 (3) Der Hauptverband hat für die Leistungserbringung nach Abs. 1 ein Qualitätssicherungssystem vorzusehen. Die Krankenversicherungsträger haben die Erfüllung der Qualitätsanforderungen, insbesondere die Struktur- und die Ergebnisqualität (Behandlungserfolg) zu überprüfen und darüber dem Hauptverband zu berichten.
 (4) Anspruch auf Kostenerstattung nach § 131 besteht für Leistungen nach dieser Bestimmung unter der Voraussetzung, dass
