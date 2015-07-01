@@ -13,7 +13,7 @@ language_status: "official"
 # Bundesmuseen-Gesetz 2002
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40162284","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 1","id":"NOR40171005","since":"2015-07-01","amended_by":"BGBl. I Nr. 66/2015"} -->
 
 **Abschnitt 1**
 **Anwendungsbereich**
@@ -23,7 +23,7 @@ language_status: "official"
 - 3. Österreichische Galerie Belvedere,
 - 4. MAK Österreichisches Museum für angewandte Kunst,
 - 5. Museum moderner Kunst Stiftung Ludwig Wien (MUMOK),
-- 6. Naturhistorisches Museum,
+- 6. Naturhistorisches Museum Wien,
 - 7. Technisches Museum Wien mit Österreichischer Mediathek,
 - 8. Österreichische Nationalbibliothek.
 
@@ -45,9 +45,9 @@ language_status: "official"
 (3) Dem Bundeskanzler obliegen die Prüfung und Feststellung des Jahresabschlusses und die Verteilung der Basisabgeltung gemäß § 5 Abs. 4 an die Bundesmuseen, ferner die Entlastung des (der) Geschäftsführer(s) sowie des Kuratoriums.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40027202","since":"2002-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40171006","since":"2015-07-01","amended_by":"BGBl. I Nr. 66/2015"} -->
 
-§ 4. (1) Der allen Bundesmuseen (§ 2) gemeinsame Zweck ist der Ausbau, die Bewahrung, wissenschaftliche Bearbeitung und Erschließung, Präsentation und Verwaltung des dem jeweiligen Bundesmuseum auf Dauer oder bestimmte Zeit gemäß § 5 Abs. 1 überlassenen oder von ihm erworbenen Sammlungsgutes unter Beachtung der Grundsätze der Zweckmäßigkeit, Wirtschaftlichkeit und Sparsamkeit; entgeltliche Neuerwerbungen gehen zunächst in das Eigentum des Bundesmuseums und erst mit Eintritt der Lastenfreiheit kostenfrei in das Bundeseigentum über und sind als solches zu inventarisieren. Der Eintritt der Lastenfreiheit darf nicht unsachlich verzögert werden. Ebenso geht das gemäß § 31a FOG erworbene Sammlungsgut lastenfrei in das Eigentum des Bundes über.
+§ 4. (1) Der allen Bundesmuseen (§ 2) gemeinsame Zweck ist der Ausbau, die Bewahrung, wissenschaftliche Bearbeitung und Erschließung, Präsentation und Verwaltung des dem jeweiligen Bundesmuseum auf Dauer oder bestimmte Zeit gemäß § 5 Abs. 1 überlassenen oder von ihm erworbenen Sammlungsgutes unter Beachtung der Grundsätze der Zweckmäßigkeit, Wirtschaftlichkeit und Sparsamkeit; entgeltliche Neuerwerbungen gehen zunächst in das Eigentum des Bundesmuseums und erst mit Eintritt der Lastenfreiheit kostenfrei in das Bundeseigentum über und sind als solches zu inventarisieren. Der Eintritt der Lastenfreiheit darf nicht unsachlich verzögert werden. Ebenso geht das gemäß § 31a FOG erworbene Sammlungsgut lastenfrei in das Eigentum des Bundes über. Unentgeltliche Neuerwerbungen gehen bei zweiseitigen Rechtsgeschäften (zB durch Schenkungen) gemäß dem Willen der Vertragsparteien in das Eigentum der Einrichtung oder in das Eigentum des Bundes über; bei einseitigen Rechtsgeschäften (zB letztwillige Verfügungen) zugunsten der Einrichtung entscheidet diese, ob sie der möglichen Neuerwerbung näher tritt oder nicht. Veräußerungen und Belastungen dieser Neuerwerbungen, die im Eigentum der Einrichtungen verbleiben, bedürfen zu ihrer Wirksamkeit der Zustimmung des Bundeskanzlers im Einvernehmen mit dem Bundesminister für Finanzen.
 (2) Die besondere Zweckbestimmung jedes einzelnen Bundesmuseums (§ 2) ist in der Museumsordnung (§ 6) zu regeln.
 
 ## § 5
@@ -189,11 +189,11 @@ Anm. 1: Artikel 3 Z 8 der Novelle BGBl. I Nr. 40/2014 lautet: „In § 11 Abs. 1
 § 15. Zusätzlich zu der Abgeltung gemäß § 5 Abs. 4 kann der Bund nach Maßgabe der im jährlichen Bundesfinanzgesetz für diese Zwecke vorgesehenen Mittel erhöhte Aufwendungen unter der Voraussetzung vergüten, dass dies trotz zweckmäßiger, wirtschaftlicher und sparsamer Gebarung der Anstalt und unter Bedachtnahme auf Rationalisierungsmaßnahmen erforderlich ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40087722","since":"2007-03-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 16","id":"NOR40171007","since":"2015-07-01","amended_by":"BGBl. I Nr. 66/2015"} -->
 
 § 16. (1) Die/Der Bundesminister/in für Unterricht, Kunst und Kultur erlässt für die Österreichische Nationalbibliothek bis zum 31. Dezember 2001 mit Wirksamkeit zum 1. Jänner 2002 auf Vorschlag der Österreichischen Nationalbibliothek oder nach deren Anhörung eine Bibliotheksordnung, in der jedenfalls folgende Angelegenheiten zu regeln sind:
 - 1. Gliederung in Sammlungen und Abteilungen;
-- 2. Aufbauorganisation, wobei ein/e Geschäftsführer/in und ein Kuratorium (§ 7) vorzusehen sind;
+- 2. Aufbauorganisation, wobei ein/e Geschäftsführer/in oder zwei Geschäftsführer/innen und ein Kuratorium (§ 7) vorzusehen sind;
 - 3. ein Verzeichnis der der Österreichischen Nationalbibliothek überlassenen bzw. zugeordneten Immobilien mit einer stichtagsbezogenen Zustandsbeschreibung;
 - 4. Verzeichnis der beweglichen Ausstattung (Inventar laut RIM), wobei die Nachschaffung der Österreichischen Nationalbibliothek obliegt;
 - 5. Dokumentation der Sammlung/en und ihrer Bestandteile in sachadäquater Form;
