@@ -39,7 +39,7 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 (8) Einer Körperverletzung und einer Gesundheitsschädigung im Sinne des Abs. 1 stehen die Beschädigung eines am Körper getragenen Hilfsmittels, insbesondere einer Brille, von Kontaktlinsen oder von Zahnersatz gleich, wenn die zur Beschädigung führende Handlung nach Abs. 1 nach dem 30. Juni 2005 begangen wurde. Der Ersatz und die Reparatur richten sich nach § 5 Abs. 2.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40149727","since":"2013-05-01","amended_by":"BGBl. I Nr. 59/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40170135","since":"2015-07-01","amended_by":"BGBl. I Nr. 57/2015"} -->
 
 **Hilfeleistungen**
 § 2. Als Hilfeleistungen sind vorgesehen:
@@ -51,7 +51,7 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
   - d) Anstaltspflege,
   - e) Zahnbehandlung,
   - f) Maßnahmen zur Festigung der Gesundheit (§ 155 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955);
-- 2a. Kostenübernahme bei Krisenintervention durch klinische Psychologen und Gesundheitspsychologen;
+- 2a. Kostenübernahme bei Krisenintervention durch klinische Psychologen und Gesundheitspsychologen sowie Psychotherapeuten;
 - 3. orthopädische Versorgung
   - a) Ausstattung mit Körperersatzstücken, orthopädischen und anderen Hilfsmitteln, deren Wiederherstellung und Erneuerung,
   - b) Kostenersatz für Änderungen an Gebrauchsgegenständen sowie für die Installation behinderungsgerechter Sanitärausstattung,
@@ -88,7 +88,7 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 § 3a. Zum Ersatz des Verdienst- und Unterhaltsentganges gebührt eine einkommensabhängige Zusatzleistung in dem Ausmaß, als die Ersatzleistung und das Einkommen im Sinne des § 292 ASVG die Höhe des jeweiligen dem Familienstand des Antragstellers entsprechenden aktuellen Richtsatzes gemäß § 293 ASVG nicht erreicht, sofern kein Anspruch auf eine Ausgleichszulage besteht. Bei der Ermittlung des Einkommens aus Land- und Forstwirtschaft gilt als Stichtag bei Opfern der auf die Antragstellung auf Ersatz des Verdienstentganges folgende Monatserste, bei Hinterbliebenen der dem Todestag des Opfers folgende Monatserste. Die Sachbezugswerte sind auch dann heranzuziehen, wenn Ausfertigungen der maßgeblichen Einheitswertbescheide nicht mehr verfügbar sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40149730","since":"2013-05-01","amended_by":"BGBl. I Nr. 59/2013"} -->
+<!-- {"label":"§ 4","id":"NOR40170136","since":"2015-07-01","amended_by":"BGBl. I Nr. 57/2015"} -->
 
 **Heilfürsorge**
 § 4. (1) Hilfe nach § 2 Z. 2 ist nur für Körperverletzungen und Gesundheitsschädigungen im Sinne des § 1 Abs. 1 zu leisten. Opfer, die infolge einer Handlung im Sinne des § 1 Abs. 1 eine zumutbare Beschäftigung, die den krankenversicherungsrechtlichen Schutz gewährleistet, nicht mehr ausüben können, sowie Hinterbliebene (§ 1 Abs. 4) erhalten Heilfürsorge bei jeder Gesundheitsstörung.
@@ -99,13 +99,13 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 (2a) Eine Übernahme von Kosten nach Abs. 2 letzter Satz ist bis zu einem Rechnungsbetrag von 100 Euro pro Antragsteller in voller Höhe möglich, sofern der ursächliche Zusammenhang mit der Schädigung glaubhaft ist.
 (3) Der Bund ersetzt einem im Abs. 2 Z. 2 genannten Träger der Krankenversicherung die entstandenen Kosten, einem im Abs. 2 Z. 1 genannten Träger der Krankenversicherung die Kosten, die über den ihnen erwachsenden Kosten liegen, hätten sie die Leistungen auf Grund eines anderen Bundesgesetzes und der Satzung zu erbringen gehabt. Ferner ersetzt der Bund den Trägern der Krankenversicherung einen entsprechenden Anteil an den Verwaltungskosten.
 (4) Haben Opfer oder Hinterbliebene die Kosten der Heilfürsorge selbst getragen, so sind ihnen diese Kosten in der Höhe zu ersetzen, die dem Bund erwachsen wären, wenn die Heilfürsorge durch den Träger der Krankenversicherung auf Grund dieses Bundesgesetzes erbracht worden wäre.
-(5) Erbringt der Träger der Krankenversicherung auf Grund der Satzung dem Opfer oder dem Hinterbliebenen einen Kostenzuschuß für psychotherapeutische Krankenbehandlung infolge einer Handlung im Sinne des § 1 Abs. 1, so sind die Kosten für die vom Träger der Krankenversicherung bewilligte Anzahl der Sitzungen, die das Opfer oder der Hinterbliebene selbst zu tragen hat, bis zur Höhe des dreifachen Betrages des Kostenzuschusses des Trägers der Krankenversicherung zu übernehmen. Eine Kostenübernahme bis zum angeführten Höchstausmaß erfolgt auch, sofern der Träger der Krankenversicherung Kosten im Rahmen der Wahlarzthilfe erstattet.
+(5) Erbringt der Träger der Krankenversicherung auf Grund der Satzung dem Opfer oder dem Hinterbliebenen einen Kostenzuschuß für psychotherapeutische Krankenbehandlung infolge einer Handlung im Sinne des § 1 Abs. 1, so sind die Kosten für die vom Träger der Krankenversicherung bewilligte Anzahl der Sitzungen, die das Opfer oder der Hinterbliebene selbst zu tragen hat, bis zur Höhe des dreifachen Betrages des Kostenzuschusses des Trägers der Krankenversicherung zu übernehmen. Sobald feststeht, dass der Träger der Krankenversicherung einen Kostenzuschuss erbringt, kann vom Bundesamt für Soziales und Behindertenwesen auch eine Direktabrechnung der Kosten mit dem Psychotherapeuten unter Bevorschussung des Kostenzuschusses des Trägers der Krankenversicherung vorgenommen werden, in diesem Fall ist der geleistete Kostenzuschuss vom Bundesamt für Soziales und Behindertenwesen zu vereinnahmen. Eine Kostenübernahme bis zum angeführten Höchstausmaß erfolgt auch, sofern der Träger der Krankenversicherung Kosten im Rahmen der Wahlarzthilfe erstattet.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40149731","since":"2013-05-01","amended_by":"BGBl. I Nr. 59/2013"} -->
+<!-- {"label":"§ 4a","id":"NOR40170137","since":"2015-07-01","amended_by":"BGBl. I Nr. 57/2015"} -->
 
-**Kostenübernahme bei Krisenintervention durch klinische Psychologen und Gesundheitspsychologen**
-§ 4a. Die Kosten einer Krisenintervention (klinisch-psychologische und gesundheitspsychologische Behandlung) in Notfällen, die Opfer oder Hinterbliebene infolge einer Handlung nach § 1 Abs. 1 zu tragen haben, sind pro Sitzung bis zur Höhe des vierfachen Betrages des Kostenzuschusses nach § 4 Abs. 5 des örtlich zuständigen Trägers der Krankenversicherung zu übernehmen. Eine Kostenübernahme gebührt höchstens für zehn Sitzungen.
+**Kostenübernahme bei Krisenintervention durch klinische Psychologen und Gesundheitspsychologen sowie Psychotherapeuten**
+§ 4a. Die Kosten einer Krisenintervention (klinisch-psychologische und gesundheitspsychologische Behandlung durch klinische Psychologen und Gesundheitspsychologen und Behandlung durch Psychotherapeuten) in Notfällen, die Opfer oder Hinterbliebene infolge einer Handlung nach § 1 Abs. 1 zu tragen haben, sind pro Sitzung bis zur Höhe des vierfachen Betrages des Kostenzuschusses nach § 4 Abs. 5 des örtlich zuständigen Trägers der Krankenversicherung zu übernehmen. Eine Kostenübernahme gebührt für höchstens zehn Sitzungen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40149764","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
