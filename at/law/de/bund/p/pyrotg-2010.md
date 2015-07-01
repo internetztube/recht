@@ -13,7 +13,7 @@ language_status: "official"
 # Pyrotechnikgesetz 2010
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40113756","since":"2010-01-04"} -->
+<!-- {"label":"§ 1","id":"NOR40167822","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
 
 **1. HAUPTSTÜCK**
 **ALLGEMEINER TEIL**
@@ -21,17 +21,17 @@ language_status: "official"
 **Regelungsgegenstand, Geltungsbereich und Begriffsbestimmungen**
 **Regelungsgegenstand**
 § 1. Dieses Bundesgesetz regelt
-- 1. Besitz, Verwendung, Überlassung und Inverkehrbringen pyrotechnischer Gegenstände und Sätze und
+- 1. Besitz, Verwendung, Überlassung, Inverkehrbringen und Bereitstellung pyrotechnischer Gegenstände und Sätze und
 - 2. das Böllerschießen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40113757","since":"2010-01-04"} -->
+<!-- {"label":"§ 2","id":"NOR40167823","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
 
 **Ausnahmen vom sachlichen Geltungsbereich**
 § 2. (1) Dieses Bundesgesetz gilt nicht für
-- 1. Zündplättchen, ringe und bänder, soweit sie für Spielzeug im Sinne der Richtlinie 88/378/EWG zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Sicherheit von Spielzeug, ABl. Nr. L 187 vom 16.07.1988 S. 1, zuletzt geändert durch die Richtlinie 2008/112/EG, ABl. Nr. L 345 vom 23.12.2008 S. 68, in der Fassung der Berichtigung ABl. Nr. L 37 vom 09.02.1991 S. 42, bestimmt sind,
+- 1. Zündplättchen, ringe und bänder, soweit sie für Spielzeug im Sinne der Richtlinie 2009/48/EG über die Sicherheit von Spielzeug, ABl. Nr. L 170 vom 30.06.2009 S. 1, bestimmt sind,
 - 2. Knallerzeugung mit explosiven Luft-Gas-Gemischen,
-- 3. mittels Gaskartuschen betriebene Bühneneffektmittel,
+- 3. mittels Gaskartuschen betriebene Effektmittel,
 - 4. Zündhölzer, Räucherwaren und vergleichbare Gegenstände,
 - 5. pyrotechnische Gegenstände für die Luft- und Raumfahrtindustrie und
 - 6. Schieß-, Spreng- und Zündmittel, die in den Anwendungsbereich des Sprengmittelgesetzes 2010, BGBl. Nr. 121/2009, fallen.
@@ -63,27 +63,38 @@ insoweit sie im Rahmen dieser Tätigkeit mit pyrotechnischen Gegenständen oder 
 (3) Für Personen und öffentliche Einrichtungen ohne Wohnsitz oder Sitz im Bundesgebiet gelten die entsprechenden Ausnahmebestimmungen des Abs. 2, wenn sie aufgrund europa-, bundes- oder landesrechtlicher Bestimmungen diese Tätigkeiten in Österreich ausüben dürfen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40113759","since":"2010-01-04"} -->
+<!-- {"label":"§ 4","id":"NOR40167824","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
 
 **Begriffsbestimmungen**
 § 4. Im Geltungsbereich dieses Bundesgesetzes sind folgende Begriffsbestimmungen maßgebend:
-- 1. Anzündmittel sind explosive Stoffe oder pyrotechnische Sätze enthaltende Gegenstände, mit denen typischerweise pyrotechnische Gegenstände und Sätze unter Flammenbildung zur Umsetzung gebracht werden.
-- 2. Benannte Stellen sind jene Einrichtungen, die in der von der Europäischen Kommission veröffentlichten Liste der benannten Stellen unter Angabe ihrer Kennnummer und der ihnen übertragenen Aufgaben gemäß der Richtlinie 2007/23/EG über das Inverkehrbringen pyrotechnischer Gegenstände, ABl. Nr. L 154 vom 14.06.2007 S. 1, angeführt und damit zur Durchführung der in diesem Bundesgesetz beschriebenen Konformitätsbewertung befugt sind.
-- 3. Böllerschießen ist das Zünden von Pulverladungen zur Erzeugung einer Knallwirkung.
-- 4. Fachkenntnis ist die Summe jener chemischen, physikalischen, technischen und rechtlichen, über den Umfang einer Sachkunde hinausgehenden Kenntnisse und praktischen Fertigkeiten, die erforderlich sind, um pyrotechnische Gegenstände oder Sätze der Kategorie F4, T2, P2 oder S2 entsprechend den Bestimmungen dieses Gesetzes sowie den darauf beruhenden Verordnungen und Bescheiden besitzen und verwenden zu dürfen.
-- 5. Feuerwerkskörper sind pyrotechnische Gegenstände für Unterhaltungszwecke, die der Kategorie F1, F2, F3 oder F4 zugeordnet sind.
-- 6. Händler ist jede natürliche oder juristische Person in der Lieferkette, die im Rahmen ihrer Geschäftstätigkeit einen pyrotechnischen Gegenstand oder Satz im Bundesgebiet bereitstellt.
-- 7. Hersteller ist eine natürliche oder juristische Person, die einen pyrotechnischen Gegenstand oder Satz gestaltet oder herstellt oder einen derartigen Gegenstand oder Satz gestalten oder herstellen lässt, um ihn unter dem eigenen Namen oder der eigenen Marke in Verkehr zu bringen.
-- 8. Importeur ist jede natürliche oder juristische Person, die im Rahmen ihrer Geschäftstätigkeit einen aus einem Drittland stammenden pyrotechnischen Gegenstand oder Satz erstmalig auf dem Gemeinschaftsmarkt bereitstellt.
-- 9. Inverkehrbringen ist jede entgeltliche oder unentgeltliche erstmalige Bereitstellung eines pyrotechnischen Gegenstandes oder Satzes zum Zweck des Vertriebs oder der Verwendung auf dem Gemeinschaftsmarkt.
-- 10. Juristische Person ist auch eine eingetragene Personengesellschaft.
-- 11. Nettoexplosivstoffmasse ist die Summe der Massen aller Sätze in einem pyrotechnischen Gegenstand ohne Anzündung.
-- 12. Pyrotechnische Gegenstände für Bühne und Theater sind pyrotechnische Gegenstände, die für die Verwendung auf Bühnen im Innen- und Außenbereich sowie bei Film- und Fernsehproduktionen oder für einen ähnlichen Verwendungszweck bestimmt sind.
-- 13. Pyrotechnische Gegenstände für Fahrzeuge sind Komponenten von Sicherheitsvorrichtungen in Fahrzeugen, die pyrotechnische Stoffe enthalten, die zur Aktivierung dieser oder anderer Vorrichtungen verwendet werden.
-- 14. Pyrotechnischer Gegenstand ist jeder Gegenstand, der einen oder mehrere pyrotechnische Sätze enthält, einschließlich Anzündmittel sowie geformte Pulverkörper oder geformte Sätze (Halb- oder Vorerzeugnisse).
-- 15. Sachkunde ist die Summe jener chemischen, physikalischen, technischen und rechtlichen Kenntnisse und praktischen Fertigkeiten, die erforderlich sind, um pyrotechnische Gegenstände der Kategorie F3 entsprechend den Bestimmungen dieses Gesetzes sowie den darauf beruhenden Verordnungen und Bescheiden besitzen und verwenden zu dürfen.
-- 16. Sätze sind lose Stoffe oder Stoffgemische, die infolge einer selbstunterhaltenden exothermen, chemischen Reaktion eine Wirkung in Form von Wärme, Licht, Schall, Gas, Nebel, Rauch, Bewegung, Druck oder Reiz oder eine Kombination dieser Wirkungen erzielen.
-- 17. Sonstige pyrotechnische Gegenstände sind alle pyrotechnischen Gegenstände, die keine Feuerwerkskörper und keine pyrotechnischen Gegenstände für Bühne und Theater sind.
+- 1. Akkreditierung ist die Bestätigung durch eine nationale Akkreditierungsstelle, dass eine benannte Stelle die für sie geltenden Anforderungen erfüllt, um eine spezielle Konformitätsbewertungstätigkeit durchzuführen.
+- 2. Akkreditierungsstelle ist die Behörde, die Akkreditierungen im Sinne von Art. 2 Abs. 11 der Verordnung (EG) Nr. 765/2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates, ABl. Nr. L 218 vom 13.08.2008 S. 30 durchführt.
+- 3. Anzündmittel sind Gegenstände der Kategorien P1 und P2, mit denen pyrotechnische Gegenstände und Sätze typischerweise unter Flammenbildung gewollt zur Anzündung gebracht werden.
+- 4. Benannte Stellen sind jene Einrichtungen, die in der von der Europäischen Kommission veröffentlichten Liste der benannten Stellen unter Angabe ihrer Kennnummer und der ihnen übertragenen Aufgaben gemäß der Richtlinie 2013/29/EU zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Bereitstellung pyrotechnischer Gegenstände auf dem Markt (Neufassung), ABl. Nr. L 178 vom 28.06.2013 S. 27, angeführt und damit zur Durchführung der in diesem Bundesgesetz beschriebenen Konformitätsbewertung befugt sind.
+- 5. Bereitstellung auf dem Markt ist jede entgeltliche oder unentgeltliche Abgabe eines pyrotechnischen Gegenstands oder Satzes zum Vertrieb, Verbrauch oder zur Verwendung auf dem Unionsmarkt im Rahmen einer gewerblichen Tätigkeit.
+- 6. Böllerschießen ist das Zünden von Pulverladungen zur Erzeugung einer Knallwirkung.
+- 7. CE-Kennzeichnung ist eine Kennzeichnung, durch die der Hersteller erklärt, dass der pyrotechnische Gegenstand den geltenden Anforderungen genügt, die in den Harmonisierungsrechtsvorschriften der Union über ihre Anbringung festgelegt sind.
+- 8. Fachkenntnis ist die Summe jener chemischen, physikalischen, technischen und rechtlichen, über den Umfang einer Sachkunde hinausgehenden Kenntnisse und praktischen Fertigkeiten, die erforderlich sind, um pyrotechnische Gegenstände oder Sätze der Kategorie F4, T2, P2 oder S2 entsprechend den Bestimmungen dieses Gesetzes sowie den darauf beruhenden Verordnungen und Bescheiden besitzen und verwenden zu dürfen.
+- 9. Feuerwerkskörper sind pyrotechnische Gegenstände für Unterhaltungszwecke, die der Kategorie F1, F2, F3 oder F4 zugeordnet sind.
+- 10. Händler ist jede natürliche oder juristische Person in der Lieferkette außer dem Hersteller oder Importeur, die im Rahmen ihrer Geschäftstätigkeit einen pyrotechnischen Gegenstand oder Satz auf dem Unionsmarkt bereitstellt.
+- 11. Hersteller ist eine natürliche oder juristische Person, die einen pyrotechnischen Gegenstand oder Satz gestaltet oder herstellt oder einen derartigen Gegenstand oder Satz entwickeln oder herstellen lässt, um ihn unter dem eigenen Namen oder der eigenen Marke in Verkehr zu bringen.
+- 12. Importeur ist jede in der Union ansässige natürliche oder juristische Person, die im Rahmen ihrer Geschäftstätigkeit einen aus einem Drittland stammenden pyrotechnischen Gegenstand oder Satz erstmalig auf dem Unionsmarkt in Verkehr bringt.
+- 13. Inverkehrbringen ist jede erstmalige Bereitstellung eines pyrotechnischen Gegenstandes oder Satzes auf dem Unionsmarkt.
+- 14. Juristische Person ist auch eine eingetragene Personengesellschaft.
+- 15. Konformitätsbewertung ist das Verfahren zur Bewertung, ob die wesentlichen Sicherheitsanforderungen der Richtlinie 2013/29/EU an einen pyrotechnischen Gegenstand erfüllt worden sind.
+- 16. Konformitätserklärung ist der Nachweis des Herstellers, dass der pyrotechnische Gegenstand den wesentlichen Sicherheitsanforderungen des Anhangs I der Richtlinie 2013/29/EU entspricht.
+- 17. Nettoexplosivstoffmasse ist die Summe der Massen aller Sätze in einem pyrotechnischen Gegenstand ohne Anzündung.
+- 18. Pyrotechnische Gegenstände für Bühne und Theater sind pyrotechnische Gegenstände, die für die Verwendung auf Bühnen im Innen- und Außenbereich sowie bei Film- und Fernsehproduktionen oder für einen ähnlichen Verwendungszweck bestimmt sind.
+- 19. Pyrotechnische Gegenstände für Fahrzeuge sind Komponenten von Sicherheitsvorrichtungen in Fahrzeugen, die pyrotechnische Stoffe enthalten, die zur Aktivierung dieser oder anderer Vorrichtungen verwendet werden.
+- 20. Pyrotechnischer Gegenstand ist jeder Gegenstand, der einen oder mehrere pyrotechnische Sätze enthält, einschließlich Anzündmittel sowie geformte Pulverkörper oder geformte Sätze (Halb- oder Vorerzeugnisse).
+- 21. Rückruf ist jede Maßnahme, die auf Erwirkung der Rückgabe eines dem Endnutzer bereits bereitgestellten pyrotechnischen Gegenstands oder Satzes abzielt.
+- 22. Rücknahme ist jede Maßnahme mit der verhindert werden soll, dass ein in der Lieferkette befindlicher pyrotechnischer Gegenstand oder Satz auf dem Markt bereitgestellt wird.
+- 23. Sachkunde ist die Summe jener chemischen, physikalischen, technischen und rechtlichen Kenntnisse und praktischen Fertigkeiten, die erforderlich sind, um pyrotechnische Gegenstände der Kategorie F3 entsprechend den Bestimmungen dieses Gesetzes sowie den darauf beruhenden Verordnungen und Bescheiden besitzen und verwenden zu dürfen.
+- 24. Sätze sind lose explosionsgefährliche Stoffe oder Stoffgemische, die infolge einer selbstunterhaltenden exothermen, chemischen Reaktion eine Wirkung in Form von Wärme, Licht, Schall, Gas, Nebel, Rauch, Bewegung, Druck oder Reiz oder eine Kombination dieser Wirkungen erzielen.
+- 25. Sonstige pyrotechnische Gegenstände sind alle pyrotechnischen Gegenstände, die keine Feuerwerkskörper und keine pyrotechnischen Gegenstände für Bühne und Theater sind.
+- 26. Überlassen ist jede Abgabe eines pyrotechnischen Gegenstandes oder Satzes von einer natürlichen Person an eine andere natürliche Person im privaten Bereich.
+- 27. Wirtschaftsakteure sind Hersteller, Importeure und Händler.
+- 28. Verbundfeuerwerk ist ein vom Hersteller zusammengesetzter Gegenstand aus mehreren Feuerwerkskörpern mit CE-Kennzeichnung, die fest auf derselben Grundplatte befestigt sind, die vom Hersteller miteinander verleitet und ohne weitere Manipulation zur Einzelanzündung bestimmt sind, sofern der Gegenstand „Verbundfeuerwerk“ auch in seiner Gesamtheit konformitätsbewertet wurde.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40154752","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
@@ -106,12 +117,12 @@ insoweit sie im Rahmen dieser Tätigkeit mit pyrotechnischen Gegenständen oder 
 § 6. Über Beschwerden gegen Bescheide nach diesem Bundesgesetz entscheidet das Landesverwaltungsgericht.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40113762","since":"2010-01-04"} -->
+<!-- {"label":"§ 7","id":"NOR40167825","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
 
 **3. Abschnitt**
 **Behördenbefugnisse**
 **Berechtigungskontrolle**
-§ 7. Aufgrund dieses Bundesgesetzes erlassene Bescheide, die zu Besitz und Verwendung pyrotechnischer Gegenstände oder Sätze berechtigen, sind bei Transport oder Verwendung der von diesen Berechtigungen erfassten pyrotechnischen Gegenstände oder Sätze im Original oder in Kopie mitzuführen und den Sicherheitsbehörden, den Organen des öffentlichen Sicherheitsdienstes sowie den Zollbehörden und ihren Organen im Rahmen der diesen gemäß § 29 des Zollrechts-Durchführungsgesetzes, BGBl. Nr. 659/1994, eingeräumten Befugnisse auf Verlangen auszuhändigen.
+§ 7. Aufgrund dieses Bundesgesetzes erlassene Bescheide, die zu Besitz und Verwendung pyrotechnischer Gegenstände oder Sätze berechtigen, sind auf Verlangen den Sicherheitsbehörden, den Organen des öffentlichen Sicherheitsdienstes sowie den Zollbehörden und ihren Organen im Rahmen der diesen gemäß § 29 des Zollrechts-Durchführungsgesetzes, BGBl. Nr. 659/1994, eingeräumten Befugnisse auszuhändigen, und bei Transport oder Verwendung der von diesen Berechtigungen erfassten pyrotechnischen Gegenstände oder Sätze im Original oder in Kopie mitzuführen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40113763","since":"2010-01-04"} -->
@@ -133,10 +144,10 @@ Kommt der Betroffene diesen Verpflichtungen nicht nach, ist die Behörde ermäch
 zu durchsuchen, wenn aufgrund eines konkreten Hinweises oder sonstiger bestimmter Tatsachen der dringende Verdacht besteht, dass diesem Bundesgesetz, darauf beruhenden Verordnungen oder Bescheiden zuwidergehandelt wird. Bei Durchsuchungen nach Z 1 haben sich die Organe des öffentlichen Sicherheitsdienstes auf eine Durchsuchung der Kleidung und mitgeführten Behältnisse sowie eine Besichtigung des Körpers zu beschränken. § 50 des Sicherheitspolizeigesetzes (SPG), BGBl. Nr. 566/1991, gilt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40154754","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 10","id":"NOR40167826","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
 
 **Übermittlung personenbezogener Daten**
-§ 10. (1) Die Behörden sind ermächtigt, über Anfrage im Einzelfall von ihnen in Vollziehung dieses Bundesgesetzes verarbeitete Daten an ordentliche Gerichte, Sicherheitsbehörden und staatsanwaltschaftliche Behörden für deren Tätigkeit im Dienste der Strafrechtspflege sowie an Sicherheitsbehörden in Angelegenheiten der Sicherheitsverwaltung zu übermitteln, soweit sie diese Daten zur Erfüllung ihrer gesetzmäßigen Aufgaben benötigen. Sonstige Übermittlungen sind nur zulässig, wenn hiefür eine ausdrückliche gesetzliche Ermächtigung besteht.
+§ 10. (1) Die Behörden sind ermächtigt, über Anfrage im Einzelfall von ihnen in Vollziehung dieses Bundesgesetzes verarbeitete Daten an ordentliche Gerichte, Sicherheitsbehörden und staatsanwaltschaftliche Behörden für deren Tätigkeit im Dienste der Strafrechtspflege sowie an Sicherheitsbehörden in Angelegenheiten der Sicherheitsverwaltung oder an die Europäische Kommission sowie benannte Stellen in Erfüllung unionsrechtlicher Verpflichtungen zu übermitteln, soweit sie diese Daten zur Erfüllung ihrer gesetzmäßigen oder unionsrechtlichen Aufgaben benötigen. Sonstige Übermittlungen sind nur zulässig, wenn hiefür eine ausdrückliche gesetzliche Ermächtigung besteht.
 (2) Die zur Vollziehung des § 40 berufenen Behörden sind ermächtigt, Namen, Geburtsdatum und Wohnanschrift einer Person,
 - 1. die wegen einer in Zusammenhang mit einer Fußballsportveranstaltung erfolgten Übertretung einer pyrotechnikrechtlichen Bestimmung rechtskräftig bestraft wurde und
 - 2. von der aufgrund bestimmter Tatsachen anzunehmen ist, dass sie weitere derartige Übertretungen in Zusammenhang mit Fußballsportveranstaltungen begehen wird,
@@ -251,7 +262,7 @@ vor.
 Der Bescheid, mit dem eine Ausbildung oder eine berufliche Tätigkeit gemäß Z 1 oder 2 anerkannt wird, gilt als Nachweis der entsprechenden Sachkunde oder Fachkenntnis.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40113773","since":"2010-01-04"} -->
+<!-- {"label":"§ 18","id":"NOR40167827","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
 
 **Lehrgänge und Lehrgangsträger**
 § 18. (1) Zur Durchführung von Lehrgängen im Sinne des § 17 Abs. 3 Z 1 und damit in Zusammenhang stehenden Abschlussprüfungen sind berechtigt
@@ -262,7 +273,7 @@ Die Anforderungen, die Lehrgangsträger hinsichtlich Lehrgangsorganisation, Lehr
 (3) Der Bundesminister für Inneres hat ein Register der staatlich anerkannten Lehrgangsträger zu führen und in geeigneter Weise eine Liste dieser Ausbildungseinrichtungen zur öffentlichen Einsicht aufzulegen.
 (4) Zur Teilnahme an einem Pyrotechnik-Lehrgang zur Erlangung von Sachkunde oder Fachkenntnis im Sinne des § 17 Abs. 1 oder 2 dürfen staatliche oder staatlich anerkannte Lehrgangsträger nur Personen zulassen, die
 - 1. das nach § 15 für die entsprechende Kategorie erforderliche Lebensjahr vollendet haben und
-- 2. eine innerhalb der letzten drei Monate ausgestellte Bescheinigung gemäß § 16 Abs. 7 beibringen.
+- 2. eine innerhalb der letzten sechs Monate ausgestellte Bescheinigung gemäß § 16 Abs. 7 beibringen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40113774","since":"2010-01-04"} -->
@@ -278,6 +289,12 @@ Der Antrag ist abzuweisen, wenn eine der Voraussetzungen der Z 1 bis 3 nicht vor
 (4) Für die drucktechnische und elektronische Einbringung der Daten in den Pyrotechnik-Ausweis bedienen sich die Behörden eines gemeinsamen Dienstleisters. Dieser hat die ihm überlassenen Daten zu löschen, sobald er diese nicht mehr benötigt, spätestens jedoch nach Ablauf von zwei Monaten nach Versendung des Pyrotechnik-Ausweises. Der Dienstleister hat die Versendung des Pyrotechnik-Ausweises entsprechend der Zustellverfügung der Behörde für diese zu veranlassen.
 (5) Inhaber eines Pyrotechnik-Ausweises haben der Behörde binnen vier Wochen die erfolgte Verlegung des Hauptwohnsitzes, in Ermangelung eines solchen die Verlegung eines sonstigen Wohnsitzes unter Angabe der ausstellenden Behörde zu melden.
 
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR40167847","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
+
+**Ablieferung des Pyrotechnik-Ausweises**
+§ 19a. Mit der Ausfolgung eines neuen Pyrotechnik-Ausweises verliert das entsprechende bisherige Dokument seine Gültigkeit und ist der Behörde abzuliefern oder von der Behörde einzuziehen.
+
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40113775","since":"2010-01-04"} -->
 
@@ -287,50 +304,98 @@ Der Antrag ist abzuweisen, wenn eine der Voraussetzungen der Z 1 bis 3 nicht vor
 - 1. Mitarbeiter von Unternehmen, die pyrotechnische Gegenstände oder Sätze besitzen und verwenden dürfen, im Rahmen ihrer beruflichen Tätigkeit und
 - 2. Personen, die unter Aufsicht und nach Anweisung eines zum Besitz und zur Verwendung Berechtigten anlässlich der Verwendung pyrotechnischer Gegenstände oder Sätze untergeordnete Hilfstätigkeiten verrichten.
 
-## § 21
-<!-- {"label":"§ 21","id":"NOR40113776","since":"2010-01-04"} -->
+## § 20a
+<!-- {"label":"§ 20a","id":"NOR40167848","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
 
 **2. HAUPTSTÜCK**
-**INVERKEHRBRINGEN UND MARKTÜBERWACHUNG**
+**Inverkehrbringen, Bereitstellung, Konformitätsbewertung und Marktüberwachung**
 **1. Abschnitt**
-**Pflichten des Herstellers, Importeurs und Händlers**
+**Pflichten der Wirtschaftsakteure**
+**Allgemeine Grundsätze**
+§ 20a. (1) Pyrotechnische Gegenstände dürfen nur in Verkehr gebracht werden, wenn
+- 1. sie die wesentlichen Sicherheitsanforderungen gemäß Anhang I der Richtlinie 2013/29/EU erfüllen,
+- 2. sie den im Amtsblatt der Europäischen Union veröffentlichten harmonisierten Europäischen Normen entsprechen,
+- 3. ihre Konformität von einer benannten Stelle nach Durchführung eines Verfahrens nach § 21b bescheinigt und für sie eine EU-Konformitätserklärung gemäß § 21c ausgestellt wurde,
+- 4. sie mit dem in § 22 beschriebenen CE-Kennzeichen und der Registrierungsnummer gemäß § 21d versehen sind,
+- 5. sie eine Kennzeichnung gemäß §§ 23 oder 24 Abs. 1 bis 5 aufweisen und
+- 6. sie mit einer Gebrauchsanleitung und Sicherheitsinformation in deutscher Sprache versehen sind.
+Die Z 1 und die Z 2 können auch alternativ vorliegen.
+(2) Pyrotechnische Sätze dürfen nur in Verkehr gebracht werden, wenn sie eine Kennzeichnung gemäß § 24 Abs. 6 aufweisen.
+(3) Die Wirtschaftsakteure haben im Rahmen einer besonderen Mitwirkungsverpflichtung der Behörde auf Verlangen alle Informationen und Unterlagen, die für den Nachweis der Konformität pyrotechnischer Gegenstände erforderlich sind, zur Verfügung zu stellen.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40167828","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
+
 **Pflichten des Herstellers**
-§ 21. (1) Der Hersteller ist verpflichtet sicherzustellen, dass in Verkehr gebrachte pyrotechnische Gegenstände den
-- 1. grundlegenden Sicherheitsanforderungen gemäß Anhang I der Richtlinie 2007/23/EG oder
-- 2. im Amtsblatt der Europäischen Union veröffentlichten harmonisierten Europäischen Normen
-entsprechen.
-(2) Ferner muss der Hersteller vor dem Inverkehrbringen
-- 1. pyrotechnische Gegenstände nach ihrer Verwendungsart oder ihrem Zweck und dem Grad ihrer Gefährlichkeit einschließlich ihres Lärmpegels in Kategorien gemäß §§ 11 bis 13 einteilen,
-- 2. die pyrotechnischen Gegenstände einer benannten Stelle vorlegen, die eine Konformitätsbewertung gemäß Abs. 3 durchführt, und
-- 3. nach Abschluss der Konformitätsbewertung und Erhalt einer Konformitätsbescheinigung von der benannten Stelle ein CE-Kennzeichen gemäß § 22 an den pyrotechnischen Gegenständen anbringen sowie eine Kennzeichnung der pyrotechnischen Gegenstände gemäß §§ 23 oder 24 Abs. 1 bis 5 vornehmen.
-(3) Bei der Bewertung der Konformität pyrotechnischer Gegenstände muss eines der folgenden Verfahren durchgeführt werden:
-- 1. das EG-Baumusterprüfverfahren (Modul B) nach Anhang II Abschnitt 1 der Richtlinie 2007/23/EG und, nach Wahl des Herstellers, entweder
-  - a) das Verfahren zur Prüfung der Baumusterkonformität (Modul C) nach Anhang II Abschnitt 2 der Richtlinie 2007/23/EG oder
-  - b) das Verfahren zur Qualitätssicherung der Produktion (Modul D) nach Anhang II Abschnitt 3 der Richtlinie 2007/23/EG oder
-  - c) das Verfahren zur Qualitätssicherung des Produkts (Modul E) nach Anhang II Abschnitt 4 der Richtlinie 2007/23/EG; oder
-- 2. das Verfahren zur Einzelprüfung (Modul G) nach Anhang II Abschnitt 5 der Richtlinie 2007/23/EG oder
-- 3. das Verfahren der umfassenden Qualitätssicherung des Produkts (Modul H) nach Anhang II Abschnitt 6 der Richtlinie 2007/23/EG, soweit es pyrotechnische Gegenstände der Kategorie F4 betrifft.
+§ 21. (1) Der Hersteller darf nur pyrotechnische Gegenstände in Verkehr bringen, wenn sie die Anforderungen des § 20a Abs. 1 erfüllen.
+(2) Der Hersteller hat ferner vor dem Inverkehrbringen
+- 1. pyrotechnische Gegenstände nach ihrer Verwendungsart oder ihrem Zweck und dem Grad ihrer Gefährlichkeit einschließlich ihres Lärmpegels in Kategorien gemäß §§ 11 bis 13 einzuteilen,
+- 2. die technischen Unterlagen gemäß § 21a zu erstellen und die Konformitätsbewertung gemäß § 21b durchführen zu lassen,
+- 3. nach Abschluss des Konformitätsbewertungsverfahrens und Erhalt einer Konformitätsbescheinigung von der benannten Stelle ein CE-Kennzeichen gemäß § 22 Abs. 1, die Registrierungsnummer gemäß § 21d und gegebenenfalls die Kennnummer gemäß § 22 Abs. 3 an den pyrotechnischen Gegenständen anzubringen, eine Kennzeichnung der pyrotechnischen Gegenstände gemäß §§ 23 oder 24 Abs. 1 bis 5 vorzunehmen und eine EU-Konformitätserklärung gemäß § 21c auszustellen.
+(3) Der Hersteller hat die technischen Unterlagen gemäß § 21a, die EU-Konformitätserklärung gemäß § 21c und die Aufzeichnungen über die Registrierungsnummern zehn Jahre ab dem Inverkehrbringen der pyrotechnischen Gegenstände aufzubewahren. Bei Beendigung seiner Gewerbeberechtigung sind die Aufzeichnungen über die Registrierungsnummern an die Behörde zu übermitteln.
+(4) Hat der Hersteller Grund zur Annahme, dass ein pyrotechnischer Gegenstand nicht mehr § 20a Abs. 1 entspricht, hat er, soweit zum Schutz der Gesundheit und Sicherheit der Verbraucher erforderlich, unverzüglich alle Maßnahmen zu ergreifen, insbesondere den pyrotechnischen Gegenstand zurückzunehmen oder zurückzurufen, damit der rechtmäßige Zustand wieder hergestellt wird, und darüber die Behörde zu informieren.
+
+## § 21a
+<!-- {"label":"§ 21a","id":"NOR40167849","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
+
+**Technische Unterlagen**
+§ 21a. Die technischen Unterlagen müssen alle sachdienlichen Angaben enthalten, mit denen der Hersteller es ermöglicht, die Übereinstimmung des pyrotechnischen Gegenstands mit den Anforderungen des § 20a Abs. 1 Z 1 und 2 zu bewerten. Insbesondere haben sie die in Anhang II der Richtlinie 2013/29/EU beim jeweiligen Modul angeführten Elemente zu enthalten.
+
+## § 21b
+<!-- {"label":"§ 21b","id":"NOR40167850","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
+
+**EU-Konformitätsbewertung**
+§ 21b. Bei der Bewertung der Konformität pyrotechnischer Gegenstände muss eines der folgenden in Anhang II der Richtlinie 2013/29/EU angeführten Verfahren durchgeführt werden:
+- 1. das EU-Baumusterprüfverfahren (Modul B) und, nach Wahl des Herstellers, entweder
+  - a) das Verfahren zur Prüfung der Bauart auf der Grundlage einer internen Fertigungskontrolle mit überwachten Produktprüfungen in unregelmäßigen Abständen (Modul C2) oder
+  - b) das Verfahren zur Prüfung der Bauart auf der Grundlage einer Qualitätssicherung bezogen auf den Produktionsprozess (Modul D) oder
+  - c) das Verfahren zur Prüfung der Bauart auf der Grundlage der Qualitätssicherung bezogen auf das Produkt (Modul E);
+- 2. das Verfahren zur Einzelprüfung (Modul G);
+- 3. das Verfahren der umfassenden Qualitätssicherung des Produkts (Modul H), soweit es pyrotechnische Gegenstände der Kategorie F4 betrifft.
+
+## § 21c
+<!-- {"label":"§ 21c","id":"NOR40167851","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
+
+**EU-Konformitätserklärung**
+§ 21c. (1) Der Hersteller hat vor dem Inverkehrbringen durch eine EU-Konformitätserklärung zu bestätigen, dass die in Anhang I der Richtlinie 2013/29/EU angeführten wesentlichen Anforderungen erfüllt sind.
+(2) Die EU-Konformitätserklärung hat in ihrem Aufbau dem Muster in Anhang III der Richtlinie 2013/29/EU zu entsprechen und die in den Modulen des Anhangs II der Richtlinie 2013/29/EU angegebenen Elemente zu enthalten. Sie ist in deutscher Sprache abzufassen.
+(3) Im Falle, dass ein pyrotechnischer Gegenstand mehreren Rechtsvorschriften der Europäischen Union, in denen jeweils eine EU-Konformitätserklärung vorgeschrieben ist, unterliegt, ist nur eine EU-Konformitätserklärung für sämtliche EU-Rechtsvorschriften auszustellen. In dieser Erklärung sind die betroffenen Rechtsvorschriften der Union samt ihrer Fundstelle im Amtsblatt anzugeben.
+
+## § 21d
+<!-- {"label":"§ 21d","id":"NOR40167852","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
+
+**Registrierungsnummer**
+§ 21d. (1) Nach erfolgreichem Abschluss der Konformitätsbewertung hat der Hersteller vor dem Inverkehrbringen die von der benannten Stelle zugewiesene Registrierungsnummer auf den pyrotechnischen Gegenständen selbst oder, falls dies nicht möglich ist, auf einem daran angebrachten Kennzeichnungsschild oder auf der Verpackung anzubringen. Die Registrierungsnummer hat folgende Elemente zu enthalten:
+- 1. die vierstellige Kennnummer der benannten Stelle, die die Konformitätsbescheinigung im Einklang mit den Konformitätsbewertungsverfahren gemäß Artikel 9 Buchstabe a der Richtlinie 2007/23/EG über das Inverkehrbringen pyrotechnischer Gegenstände, ABL. Nr. L 154 vom 14.06.2007 S 1, in der Fassung der Verordnung (EU) Nr. 1025/2012, ABl. Nr. 316 vom 14.11.2012 S. 12, aufgehoben durch die Richtlinie 2013/29/EU, ABl. Nr. L 178 vom 28.06.2013 S. 27 (Modul B) oder die Konformitätsbescheinigung im Einklang mit dem Konformitätsbewertungsverfahren gemäß Artikel 9 Buchstabe b der Richtlinie 2007/23/EG (Modul G) oder eine Zulassung für Qualitätssicherungssysteme im Einklang mit dem Konformitätsbewertungsverfahren gemäß Artikel 9 Buchstabe c der Richtlinie 2007/23/EG (Modul H) ausgestellt hat;
+- 2. die Kategorie des pyrotechnischen Gegenstands, dessen Konformität bescheinigt wird, in abgekürzter Form in Großbuchstaben:
+  - a) F1, F2, F3 und F4 für Feuerwerkskörper der Kategorien F1, F2, F3 und F4;
+  - b) T1 oder T2 für pyrotechnische Gegenstände für Bühne und Theater der Kategorie T1 und T2;
+  - c) P1 oder P2 für sonstige pyrotechnische Gegenstände der Kategorie P1 und P2;
+- 3. die von der benannten Stelle für den pyrotechnischen Gegenstand verwendete Bearbeitungsnummer.
+(2) Die Registrierungsnummer hat folgende Struktur aufzuweisen: „XXXX – YY – ZZZZ“, wobei XXXX auf Abs. 1 Z 1, YY auf Abs. 1 Z 2 und ZZZZ auf Abs. 1 Z 3 verweisen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40113777","since":"2010-01-04"} -->
+<!-- {"label":"§ 22","id":"NOR40167829","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
 
 **Anbringen des CE-Kennzeichens**
-§ 22. (1) Nach erfolgreichem Abschluss der Konformitätsbewertung hat der Hersteller das CE-Kennzeichen sichtbar, lesbar und dauerhaft auf den pyrotechnischen Gegenständen selbst oder, falls dies nicht möglich ist, auf einem daran angebrachten Kennzeichnungsschild oder auf der Verpackung anzubringen. Das Kennzeichnungsschild ist so auszulegen, dass es nicht wieder verwendet werden kann. Das für das CE-Kennzeichen zu verwendende Muster muss dem Anhang IV der Richtlinie 2007/23/EG entsprechen.
+§ 22. (1) Nach erfolgreichem Abschluss der Konformitätsbewertung hat der Hersteller nach den allgemeinen Grundsätze des Art. 30 der Verordnung (EG) Nr. 765/2008 das CE-Kennzeichen sichtbar, lesbar und dauerhaft auf den pyrotechnischen Gegenständen selbst anzubringen. Falls dies nicht möglich ist, ist das CE-Kennzeichen auf der Verpackung und der Gebrauchsanleitung sowie der Sicherheitsinformation anzubringen.
 (2) Zeichen oder Aufschriften, die geeignet sind, Dritte über die Bedeutung und die Form des CE-Kennzeichens irrezuführen, dürfen auf pyrotechnischen Gegenständen, auf daran angebrachten Kennzeichnungsschildern oder der Verpackung nicht angebracht werden. Andere Zeichen dürfen auf pyrotechnischen Gegenständen, auf daran angebrachten Kennzeichnungsschildern oder der Verpackung angebracht werden, wenn Sichtbarkeit und Lesbarkeit des CE-Kennzeichens nicht beeinträchtigt werden.
-(3) Wenn pyrotechnische Gegenstände anderen Rechtsvorschriften unterliegen, die das Anbringen des CE-Kennzeichens vorschreiben, ist auf der Kennzeichnung nach diesem Bundesgesetz anzugeben, dass von diesen Gegenständen angenommen wird, dass sie auch den Bestimmungen der anderen, für sie geltenden Rechtsvorschriften entsprechen.
+(3) Wenn in der Phase der Fertigungskontrolle nicht die benannte Stelle nach § 21d Abs. 1 Z 1 tätig war, so ist die Kennnummer der weiteren benannten Stelle von dieser selbst, oder nach ihren Anweisungen durch den Hersteller, hinter der CE-Kennzeichnung anzubringen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40113778","since":"2010-01-04"} -->
+<!-- {"label":"§ 23","id":"NOR40167830","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
 
 **Kennzeichnung pyrotechnischer Gegenstände für Fahrzeuge**
 § 23. (1) Die Kennzeichnung pyrotechnischer Gegenstände für Fahrzeuge umfasst
-- 1. den Namen des Herstellers oder, wenn der Hersteller nicht in der Gemeinschaft niedergelassen ist, den Namen des Importeurs,
-- 2. den Namen und den Typ des Gegenstandes und
-- 3. Sicherheitshinweise.
+- 1. den Namen, den eingetragenen Handelsnamen oder die eingetragene Handelsmarke und die Postanschrift des Herstellers oder des Importeurs, wenn der Hersteller nicht in der Europäischen Union niedergelassen ist,
+- 2. den Namen und den Typ des Gegenstandes,
+- 3. Sicherheitsinformationen,
+- 4. die Registrierungsnummer nach § 21d und
+- 5. die Produkt-, Chargen- oder Seriennummer.
 (2) Ist auf dem Gegenstand nicht genügend Platz für die nach Abs. 1 erforderliche Kennzeichnung vorhanden, muss die Verpackung mit den entsprechenden Informationen versehen werden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40167862","since":"2015-01-14","amended_by":"BGBl. I Nr. 20/2015"} -->
+<!-- {"label":"§ 24","id":"NOR40167831","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
 
 **Kennzeichnung anderer pyrotechnischer Gegenstände und pyrotechnischer Sätze**
 § 24. (1) Der Hersteller hat sicherzustellen, dass pyrotechnische Gegenstände, ausgenommen jene für Fahrzeuge, die im Bundesgebiet an Endverbraucher überlassen werden, in deutscher Sprache richtig, sichtbar, lesbar und dauerhaft gekennzeichnet sind.
@@ -354,40 +419,118 @@ entsprechen.
 (6) Die Kennzeichnung pyrotechnischer Sätze, die im Bundesgebiet an Endverbraucher überlassen werden, muss Name und Typ des Satzes, die jeweilige Kategorie sowie eine Gebrauchsanweisung enthalten. Sie muss in deutscher Sprache erfolgen und ist auf der kleinsten Verpackungseinheit anzubringen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40113780","since":"2010-01-04"} -->
+<!-- {"label":"§ 25","id":"NOR40167832","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
 
-**Pflichten des Importeurs und Händlers**
-§ 25. (1) Ist der Hersteller nicht in der Gemeinschaft niedergelassen, treffen die dem Hersteller nach diesem Bundesgesetz obliegenden Verpflichtungen den Importeur.
-(2) Händler haben stichprobenartig zu überprüfen, ob pyrotechnische Gegenstände ein CE-Kennzeichen tragen und eine Kennzeichnung gemäß §§ 23 oder 24 Abs. 1 bis 5 aufweisen und ob pyrotechnische Sätze gemäß § 24 Abs. 6 gekennzeichnet sind.
+**Pflichten des Importeurs**
+§ 25. (1) Der Importeur darf nur pyrotechnische Gegenstände in Verkehr bringen,
+- 1. die dem § 20a Abs. 1 Z 1 und Z 2 entsprechen,
+- 2. für die das betreffende Konformitätsbewertungsverfahren vom Hersteller durchgeführt und die technischen Unterlagen erstellt wurden, und
+- 3. die gemäß §§ 22, 23 und 24 gekennzeichnet sind.
+(2) Der Importeur hat eine Abschrift der EU-Konformitätserklärung gemäß § 21c für die Marktüberwachungsbehörden sowie Aufzeichnungen über die Registrierungsnummern zehn Jahre ab dem Inverkehrbringen aufzubewahren und der Behörde auf Verlangen Einsicht zu gewähren sowie die technischen Unterlagen gemäß § 21a auf Verlangen der Behörde bereitzustellen. Bei Endigung seiner Gewerbeberechtigung hat der Importeur die Aufzeichnungen über die Registrierungsnummern an die Behörde zu übermitteln.
+(3) Hat der Importeur Grund zur Annahme, dass ein pyrotechnischer Gegenstand nicht mehr den Anforderungen des § 20a Abs. 1 Z 1, 2, 4, 5 oder 6 entspricht, hat er, soweit zum Schutz der Gesundheit und Sicherheit der Verbraucher erforderlich, unverzüglich alle Maßnahmen zu ergreifen, insbesondere den pyrotechnischen Gegenstand zurückzunehmen oder zurückzurufen, damit der rechtmäßige Zustand wieder hergestellt wird, und hat darüber die Behörde zu informieren.
+
+## § 25a
+<!-- {"label":"§ 25a","id":"NOR40167853","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
+
+**Pflichten des Händlers**
+§ 25a. (1) Der Händler darf nur pyrotechnische Gegenstände, die gemäß §§ 22, 23 und 24 gekennzeichnet, und pyrotechnische Sätze, die gemäß § 24 gekennzeichnet sind, bereitstellen.
+(2) Hat der Händler Grund zur Annahme, dass ein pyrotechnischer Gegenstand nicht mehr § 20a Abs. 1 Z 1, 2, 4, 5 oder 6 entspricht, hat er, soweit zum Schutz der Gesundheit und Sicherheit der Verbraucher erforderlich, unverzüglich alle Maßnahmen zu ergreifen, insbesondere den pyrotechnischen Gegenstand zurückzunehmen oder zurückzurufen, damit der rechtmäßige Zustand wieder hergestellt wird, und darüber die Behörde sowie den Hersteller oder den Importeur zu informieren.
+
+## § 25b
+<!-- {"label":"§ 25b","id":"NOR40167854","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
+
+**Umstände, unter denen die Pflichten des Herstellers auch für den Importeur und den Händler gelten**
+§ 25b. Bringt ein Importeur einen pyrotechnischen Gegenstand unter eigenem Namen oder eigener Marke in Verkehr, oder verändert ein Importeur oder ein Händler einen bereits auf dem Markt befindlichen pyrotechnischen Gegenstand so, dass die Konformität mit den Anforderungen dieses Bundesgesetzes beeinträchtigt werden kann, gilt er als Hersteller und unterliegt den Verpflichtungen für Hersteller gemäß § 21.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40113781","since":"2010-01-04"} -->
+<!-- {"label":"§ 26","id":"NOR40167833","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
 
-**Inverkehrbringen**
-§ 26. (1) Pyrotechnische Gegenstände dürfen nur in Verkehr gebracht werden, wenn
-- 1. sie den Anforderungen nach § 21 Abs. 1 genügen,
-- 2. ihre Konformität von einer benannten Stelle nach Durchführung eines Verfahrens nach § 21 Abs. 3 bescheinigt wurde,
-- 3. sie mit dem in § 22 beschriebenen CE-Kennzeichen versehen sind und
-- 4. sie eine Kennzeichnung gemäß §§ 23 oder 24 Abs. 1 bis 5 aufweisen.
-(2) Pyrotechnische Sätze dürfen nur in Verkehr gebracht werden, wenn sie eine Kennzeichnung gemäß § 24 Abs. 6 aufweisen.
+**Mitteilungspflichten**
+§ 26. Wenn die Wirtschaftsakteure Grund zu der Annahme haben, dass ein von ihnen in Verkehr gebrachter oder auf dem Markt bereitgestellter pyrotechnischer Gegenstand nicht den Anforderungen des § 20a entspricht, sind sie verpflichtet, dies unverzüglich allen in der Handelskette beteiligten Wirtschaftsakteuren mitzuteilen. Auf Verlangen der Behörde haben sie auch diese darüber zu unterrichten.
 
-## § 27
-<!-- {"label":"§ 27","id":"NOR40113782","since":"2010-01-04"} -->
+## § 26a
+<!-- {"label":"§ 26a","id":"NOR40167855","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
 
 **2. Abschnitt**
+**Notifizierende Behörde und benannte Stellen**
+**Notifizierungsverfahren**
+§ 26a. (1) Der Bundesminister für Inneres entscheidet über Anträge auf Einrichtung als benannte Stelle.
+(2) Eine benannte Stelle muss eine nach österreichischem Recht gegründete juristische Person oder eingetragene Personengesellschaft sein, die
+- 1. sich zur Unabhängigkeit gegenüber Dritten, zur Unparteilichkeit, zum Ausschluss jeglicher Einflussnahme durch Dritte und zur Einhaltung des Berufsgeheimnisses verpflichtet hat,
+- 2. sich zur Einhaltung der nationalen und unionsrechtlichen Vorschriften im Zusammenhang mit ihrer Tätigkeit als benannte Stelle verpflichtet hat,
+- 3. über einen ihrer beabsichtigten Tätigkeit entsprechenden aufrechten Akkreditierungsbescheid verfügt,
+- 4. über die personellen, finanziellen, organisatorischen und technischen Ressourcen verfügt, um die in Anhang II der Richtlinie 2013/29/EU angeführten Konformitätsbewertungstätigkeiten auszuüben, und
+- 5. über eine aufrechte angemessene, aus ihrer Tätigkeit allenfalls entstehende Personen-, Sach- und Vermögensschäden abdeckende Haftpflichtversicherung verfügt.
+(3) Die Notifizierung erfolgt durch den Bundesminister für Inneres an die Europäische Kommission.
+(4) Die Tätigkeit der benannten Stelle darf erst und solange ausgeübt werden, als diese im Verzeichnis der benannten Stellen der Kommission aufscheint.
+
+## § 26b
+<!-- {"label":"§ 26b","id":"NOR40167856","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
+
+**Begutachtung und Überwachung**
+§ 26b. Die Bewertung und Überwachung der in § 26a genannten Stellen erfolgt durch die nationale Akkreditierungsstelle nach Maßgabe der Bestimmungen des Akkreditierungsgesetzes 2012, BGBl. I Nr. 28/2012, und im Einklang mit der Verordnung (EG) Nr. 765/2008.
+
+## § 26c
+<!-- {"label":"§ 26c","id":"NOR40167857","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
+
+**Aufgaben der benannten Stelle**
+§ 26c. (1) Die benannte Stelle hat die Konformitätsbewertung gemäß § 21b durchzuführen und bei positiver Bewertung eine Konformitätsbescheinigung auszustellen.
+(2) Stellt die benannte Stelle im Rahmen der Konformitätsbewertung fest, dass ein pyrotechnischer Gegenstand nicht die in § 20a Abs. 1 Z 1 und Z 2 festgelegten Sicherheitsanforderungen erfüllt, hat sie den Hersteller aufzufordern, angemessene Korrekturmaßnahmen zu ergreifen und darf keine Konformitätsbescheinigung ausstellen.
+(3) Die benannte Stelle hat die Konformität eines pyrotechnischen Gegenstandes regelmäßig zu überwachen. Stellt sie im Rahmen einer Überwachung fest, dass der pyrotechnische Gegenstand die Anforderungen nicht mehr erfüllt, hat sie den Hersteller aufzufordern, angemessene Korrekturmaßnahmen zu ergreifen, und eine bereits ausgestellte Bescheinigung falls nötig auszusetzen oder zurückzuziehen.
+(4) Konformitätsbewertungsaufgaben dürfen nach Zustimmung des Auftraggebers nur an Unterauftragnehmer oder an Zweigunternehmen vergeben und übertragen werden, wenn diese die Voraussetzungen des § 26a Abs. 2 erfüllen. Die Verantwortung für die ordnungsgemäße Durchführung des Konformitätsbewertungsverfahrens verbleibt bei der benannten Stelle.
+
+## § 26d
+<!-- {"label":"§ 26d","id":"NOR40167858","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
+
+**Melde- und Auskunftspflichten der benannten Stelle**
+§ 26d. (1) Die benannte Stelle hat dem Bundesminister für Inneres
+- 1. jede Änderung der Akkreditierung und der akkreditierten Verfahren im Tätigkeitsbereich der Benennung,
+- 2. jede Verweigerung, Einschränkung, Aussetzung oder Rücknahme einer Konformitätsbescheinigung und
+- 3. alle Umstände, die Auswirkungen auf den Umfang und Inhalt des Bescheides gemäß § 26a haben könnten,
+zu melden und auf Verlangen Auskünfte über ihre Tätigkeiten, einschließlich grenzüberschreitender Tätigkeiten und der Vergabe von Unteraufträgen, die sie ausgeführt hat, zu geben.
+(2) Die benannte Stelle hat anderen nach der Richtlinie 2013/29/EU benannten Stellen einschlägige Informationen über die negativen und auf Verlangen auch über die positiven Ergebnisse von Konformitätsbewertungen zu übermitteln.
+
+## § 26e
+<!-- {"label":"§ 26e","id":"NOR40167859","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
+
+**Register und Verzeichnis**
+§ 26e. (1) Die benannte Stelle hat nach positivem Abschluss eines Konformitätsbewertungsverfahrens dem geprüften pyrotechnischen Gegenstand eine Registrierungsnummer gemäß § 21d zuzuweisen.
+(2) Über die zugewiesenen Registrierungsnummern ist ein Register zu führen, das neben den Registrierungsnummern der pyrotechnischen Gegenstände auch Angaben zum Hersteller enthält.
+(3) Die benannte Stelle hat weiters ein Verzeichnis der pyrotechnischen Gegenstände, für die sie Konformitätsbescheinigungen ausgestellt hat, unter Verwendung des im Anhang der Durchführungsrichtlinie 2014/58/EU festgelegten Formats und den darin festgelegten Merkmalen zu führen. Diese Informationen müssen von ihr mindestens zehn Jahre ab dem Zeitpunkt der Ausstellung der Konformitätsbescheinigung aufbewahrt werden.
+(4) Das Verzeichnis gemäß Abs. 3 ist von der benannten Stelle aktuell zu halten und im Internet öffentlich zugänglich zu machen.
+(5) Wird die Notifizierung der benannten Stelle widerrufen, muss sie das Verzeichnis an eine andere benannte Stelle oder an den Bundesminister für Inneres übertragen.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR40167834","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
+
+**3. Abschnitt**
 **Marktüberwachung**
 **Marktüberwachung**
-§ 27. (1) Der Behörde obliegt die Marktüberwachung hinsichtlich der Überprüfung, ob nur pyrotechnische Gegenstände und Sätze in Verkehr gebracht werden, die den Anforderungen des § 26 entsprechen. Sie ist ermächtigt, die hiezu erforderlichen Untersuchungen und Handlungen bei Herstellern, Importeuren und Händlern durchzuführen, wie insbesondere Produktionsstätten, Lager und sonstige Geschäftsräume zu betreten, Stichproben zu ziehen sowie in die einschlägigen Geschäftsunterlagen Einsicht zu nehmen.
-(2) Soweit pyrotechnische Gegenstände oder Sätze den Voraussetzungen für ihr Inverkehrbringen nicht entsprechen und dadurch Leben, Gesundheit, Eigentum von Menschen oder die öffentliche Sicherheit gefährdet sein könnte, hat die Behörde dem Hersteller, Importeur oder Händler
-- 1. das Überlassen solcher Gegenstände und Sätze zu untersagen und
-- 2. aufzutragen, bereits überlassene pyrotechnische Gegenstände und Sätze zurückzurufen.
-Bei Gefahr im Verzug hat die Behörde eine Sicherstellung der pyrotechnischen Gegenstände und Sätze anzuordnen.
-(3) Personen, die pyrotechnische Gegenstände oder Sätze herstellen, importieren oder mit diesen handeln, sind verpflichtet, der Behörde Zutritt zu den betrieblichen Räumlichkeiten zu gewähren sowie die für die Zwecke der Durchführung der Marktüberwachung erforderlichen Unterlagen, Informationen und Proben unentgeltlich zur Verfügung zu stellen.
-(4) Stellt die Behörde fest, dass ein Hersteller, Importeur oder Händler seinen Pflichten nach diesem Bundesgesetz nicht nachkommt, hat sie die Gewerbebehörde davon zu verständigen.
-(5) Von Maßnahmen gemäß Abs. 2 Z 1 können auch pyrotechnische Gegenstände und Sätze erfasst werden, deren Überlassung von den Zollbehörden gemäß Art. 27 Abs. 3 der Verordnung (EG) Nr. 765/2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates, ABl. Nr. L 218 vom 13.08.2008 S. 30, ausgesetzt worden ist. Die betreffenden pyrotechnischen Gegenstände und Sätze sind diesfalls in vorübergehender Verwahrung gemäß Art. 50 der Verordnung (EWG) Nr. 2913/92 zur Festlegung des Zollkodex der Gemeinschaften, ABl. Nr. L 302 vom 19.10.1992 S. 1 (Zollkodex), zuletzt geändert durch die Verordnung (EG) Nr. 1791/2006, ABl. Nr. L 363 vom 20.12.2006 S. 1, in der Fassung der Berichtigung ABl. Nr. L 205 vom 22.07.1998 S. 75, zu belassen.
+§ 27. (1) Der Behörde obliegt die Marktüberwachung hinsichtlich der Überprüfung, ob nur pyrotechnische Gegenstände und Sätze in Verkehr gebracht und auf dem Markt bereitgestellt werden, die den Anforderungen dieses Bundesgesetzes entsprechen. Sie ist ermächtigt, die hierzu erforderlichen Untersuchungen und Handlungen bei den Wirtschaftsakteuren durchzuführen, wie insbesondere Produktionsstätten, Lager und sonstige Geschäftsräume zu betreten, Stichproben unentgeltlich zu ziehen sowie in die einschlägigen Geschäftsunterlagen Einsicht zu nehmen.
+(2) Die Wirtschaftsakteure haben auf Verlangen der Behörde Stichproben von ihren in Verkehr gebrachten oder bereitgestellten pyrotechnischen Gegenständen zu ziehen sowie alle Informationen und Unterlagen, die für den Nachweis der Konformität pyrotechnischer Gegenstände erforderlich sind, zur Verfügung zu stellen. Sie haben bei allen Maßnahmen zur Abwendung von Gefahren, die mit pyrotechnischen Gegenständen verbunden sind, die sie in Verkehr gebracht oder bereitgestellt haben, mitzuwirken.
+(3) Die Wirtschaftsakteure haben der Behörde auf Verlangen jenen Wirtschaftsakteur zu nennen,
+- 1. von dem sie einen pyrotechnischen Gegenstand oder Satz bezogen haben oder
+- 2. an den sie einen pyrotechnischen Gegenstand oder Satz abgegeben haben.
+(4) Die Wirtschaftsakteure müssen die Informationen nach Abs. 3 über einen Zeitraum von zehn Jahren nach Bezug des pyrotechnischen Gegenstandes sowie über einen Zeitraum von zehn Jahren nach der Abgabe des pyrotechnischen Gegenstandes vorlegen können.
+(5) Die Behörde hat Aufsichtsmaßnahmen nach § 27a insbesondere dann zu ergreifen, wenn
+- 1. die Wirtschaftsakteure ihren Verpflichtungen nach § 21 Abs. 4, § 25 Abs. 3 und § 25a Abs. 2 nicht unverzüglich und eigenständig nachkommen, oder
+- 2. durch das Inverkehrbringen oder die Bereitstellung pyrotechnischer Gegenstände oder Sätze Leben, Gesundheit, Eigentum von Menschen oder die öffentliche Sicherheit gefährdet sein könnten.
+Bis zur Herstellung des gesetzmäßigen Zustands darf der pyrotechnische Gegenstand oder Satz vom Wirtschaftsakteur nicht in Verkehr gebracht oder auf dem Markt bereitgestellt werden. Bei Gefahr in Verzug hat die Behörde eine Sicherstellung der pyrotechnischen Gegenstände und Sätze anzuordnen.
+(6) Stellt die Behörde fest, dass ein Wirtschaftsakteur seinen Pflichten nach diesem Bundesgesetz nicht nachkommt, hat sie die Gewerbebehörde davon zu verständigen.
+(7) Von Maßnahmen gemäß Abs. 5 können auch pyrotechnische Gegenstände und Sätze erfasst werden, deren Überlassung von den Zollbehörden gemäß Art. 27 Abs. 3 der Verordnung (EG) Nr. 765/2008 ausgesetzt worden ist. Die betreffenden pyrotechnischen Gegenstände und Sätze sind diesfalls in vorübergehender Verwahrung gemäß Art. 50 der Verordnung (EWG) Nr. 2913/92 zur Festlegung des Zollkodex der Gemeinschaften, ABl. Nr. L 302 vom 19.10.1992 S. 1 (Zollkodex), zuletzt geändert durch die Verordnung (EG) Nr. 1791/2006, ABl. Nr. L 363 vom 20.12.2006 S. 1, in der Fassung der Berichtigung ABl. Nr. L 205 vom 22.07.1998 S. 75, zu belassen.
+
+## § 27a
+<!-- {"label":"§ 27a","id":"NOR40167860","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
+
+**Aufsichtsmaßnahmen**
+§ 27a. (1) Die Aufsichtsmaßnahmen der Behörde gemäß § 27 sind Aufträge
+- 1. zur Verbesserung,
+- 2. zur Rücknahme oder
+- 3. zum Rückruf.
+(2) Aufsichtsmaßnahmen gemäß Abs. 1 Z 2 und 3 können von jeder Behörde, in deren örtlichem Wirkungsbereich pyrotechnische Gegenstände oder Sätze in Verkehr gebracht oder bereit gestellt werden, die Gegenstand einer solchen Maßnahme sein sollen, mit Wirkung für die Geschäftstätigkeit des Wirtschaftakteurs im gesamten Bundesgebiet ergriffen werden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40113783","since":"2010-01-04"} -->
+<!-- {"label":"§ 28","id":"NOR40167835","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
 
 **3. HAUPTSTÜCK**
 **BESITZ, VERWENDUNG UND ÜBERLASSUNG**
@@ -395,12 +538,13 @@ Bei Gefahr im Verzug hat die Behörde eine Sicherstellung der pyrotechnischen Ge
 **Besitz und Verwendung**
 **Besitz und Verwendung pyrotechnischer Gegenstände und Sätze**
 § 28. (1) Besitz und Verwendung pyrotechnischer Gegenstände und Sätze der Kategorien F3, F4, T2 und S2 sowie von Anzündmitteln der Kategorie P2 sind nur aufgrund einer behördlichen Bewilligung erlaubt. Die Bewilligung ist zu erteilen, wenn
-- 1. bei Antragstellung durch eine natürliche Person
+- 1. der Nachweis über das aufrechte Bestehen einer angemessenen Haftpflichtversicherung, die aus dem Besitz und Verwendungsvorgang allenfalls entstehende Personen- und Sachschäden abdeckt, erbracht wird,
+- 2. bei Antragstellung durch eine natürliche Person
   - a) der Antragsteller oder
   - b) ein vom Antragsteller bekannt gegebener, mit der Verwendung beauftragter Verantwortlicher, der die Voraussetzungen des § 9 Abs. 4 des Verwaltungsstrafgesetzes 1991 (VStG), BGBl. Nr. 52, erfüllt, oder
-- 2. bei Antragstellung durch eine juristische Person ein mit der Verwendung beauftragter Verantwortlicher gemäß Z 1 lit. b
+- 3. bei Antragstellung durch eine juristische Person ein mit der Verwendung beauftragter Verantwortlicher gemäß Z 2 lit. b
 über einen Pyrotechnik-Ausweis für die beantragten Kategorien verfügt und unter Bedachtnahme auf die Umstände der beabsichtigten Verwendung der pyrotechnischen Gegenstände und Sätze gewährleistet ist, dass Gefährdungen von Leben, Gesundheit und Eigentum von Menschen oder der öffentlichen Sicherheit sowie unzumutbare Lärmbelästigungen vermieden werden.
-(2) Besitz und Verwendung pyrotechnischer Gegenstände der Kategorie P2, mit Ausnahme pyrotechnischer Anzündmittel, sind nur aufgrund einer behördlichen Bewilligung erlaubt. Die Bewilligung ist nach Glaubhaftmachung eines Bedarfs für eine bestimmte Art (Produktgruppe) von pyrotechnischen Gegenständen der Kategorie P2 zu erteilen, wenn die Person gemäß Abs. 1 Z 1 lit. a oder b oder Z 2 über einen Pyrotechnik-Ausweis für die beantragte Art (Produktgruppe) der Kategorie P2 verfügt und unter Bedachtnahme auf die Umstände der beabsichtigten Verwendungen der pyrotechnischen Gegenstände, insbesondere die beantragten Verwendungsorte oder gebiete und Verwendungszeiten gewährleistet ist, dass Gefährdungen von Leben, Gesundheit und Eigentum von Menschen oder der öffentlichen Sicherheit sowie unzumutbare Lärmbelästigungen vermieden werden. Die Berechtigung kann in Form einer Dauerbewilligung erteilt werden.
+(2) Besitz und Verwendung pyrotechnischer Gegenstände der Kategorie P2, mit Ausnahme pyrotechnischer Anzündmittel, sind nur aufgrund einer behördlichen Bewilligung erlaubt. Die Bewilligung ist nach Glaubhaftmachung eines Bedarfs für eine bestimmte Art (Produktgruppe) von pyrotechnischen Gegenständen der Kategorie P2 zu erteilen, wenn die Person gemäß Abs. 1 Z 2 lit. a oder b oder Z 3 über einen Pyrotechnik-Ausweis für die beantragte Art (Produktgruppe) der Kategorie P2 verfügt und unter Bedachtnahme auf die Umstände der beabsichtigten Verwendungen der pyrotechnischen Gegenstände, insbesondere die beantragten Verwendungsorte oder gebiete und Verwendungszeiten gewährleistet ist, dass Gefährdungen von Leben, Gesundheit und Eigentum von Menschen oder der öffentlichen Sicherheit sowie unzumutbare Lärmbelästigungen vermieden werden. Die Berechtigung kann in Form einer Dauerbewilligung erteilt werden.
 (3) Die Behörde hat Ort und Zeit der Verwendung sowie Anzahl und Kategorien der bewilligten pyrotechnischen Gegenstände und Sätze, bei Anträgen nach Abs. 2 zusätzlich die Art der betreffenden Produktgruppe, im Bewilligungsbescheid nach Abs. 1 oder 2 anzuführen und mit diesem die zur Vermeidung von Gefährdungen von Leben, Gesundheit und Eigentum von Menschen oder der öffentlichen Sicherheit sowie von unzumutbaren Lärmbelästigungen erforderlichen Auflagen, Bedingungen und Befristungen, insbesondere betreffend die Art der Lagerung vor der Verwendung und die Einhaltung von Sicherheitsabständen, vorzuschreiben.
 (4) Im Rahmen einer bewilligten Verwendung nach Abs. 1 dürfen pyrotechnische Gegenstände der Kategorien F1, F2, T1 und P1, Anzündmittel der Kategorie P2 und Sätze der Kategorie S1 mitverwendet werden.
 
@@ -424,13 +568,12 @@ sofern unter Bedachtnahme auf Ort und Zeit des beabsichtigten Böllerschießens 
 - 2. pyrotechnischen Gegenständen im Sinne des § 11.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40113785","since":"2010-01-04"} -->
+<!-- {"label":"§ 30","id":"NOR40167836","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
 
 **2. Abschnitt**
-**Überlassung, Erbschaft und Vermächtnis**
-**Überlassung pyrotechnischer Gegenstände und Sätze**
-§ 30. (1) Pyrotechnische Gegenstände und Sätze der Kategorien F1, F2, T1, P1 und S1 dürfen nur Personen überlassen werden, die das nach § 15 maßgebliche Lebensjahr vollendet haben. Pyrotechnische Gegenstände und Sätze der Kategorien F3, F4, T2, P2 und S2 dürfen nur Personen überlassen werden, die über eine entsprechende und noch nicht in Anspruch genommene Berechtigung verfügen.
-(2) Der Bescheid, mit dem eine Besitzberechtigung erteilt wurde, ist beim Erwerb pyrotechnischer Gegenstände oder Sätze, auf die er lautet, demjenigen, der solche Gegenstände oder Sätze überlässt, vorzuweisen und von diesem mit seinem Namen, seiner Anschrift, dem Datum der Überlassung sowie Art, Kategorien und jeweilige Anzahl der überlassenen pyrotechnischen Gegenstände und Sätze zu versehen.
+**Bereitstellung, Überlassung, Erbschaft und Vermächtnis**
+**Bereitstellung und Überlassung pyrotechnischer Gegenstände und Sätze**
+§ 30. Pyrotechnische Gegenstände und Sätze der Kategorien F1, F2, T1, P1 und S1 dürfen nur Personen bereitgestellt oder ihnen überlassen werden, wenn diese das nach § 15 maßgebliche Lebensjahr vollendet haben. Pyrotechnische Gegenstände und Sätze der Kategorien F3, F4, T2, P2 und S2 dürfen nur Personen bereitgestellt oder ihnen überlassen werden, wenn diese über eine entsprechende und noch nicht in Anspruch genommene Berechtigung verfügen.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40113786","since":"2010-01-04"} -->
@@ -439,66 +582,74 @@ sofern unter Bedachtnahme auf Ort und Zeit des beabsichtigten Böllerschießens 
 § 31. Befinden sich im Nachlass eines Verstorbenen pyrotechnische Gegenstände oder Sätze der Kategorien F3, F4, T2, P2 oder S2, ist der Erbe oder Vermächtnisnehmer verpflichtet, binnen sechs Monaten ab Kenntnis seiner Rechtsnachfolge eine Besitzberechtigung zu erlangen oder diese einem zum Besitz und zur Verwendung Berechtigten zu überlassen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40113787","since":"2010-01-04"} -->
+<!-- {"label":"§ 32","id":"NOR40167837","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
 
 **4. HAUPTSTÜCK**
 **VERBOTE**
 **Pyrotechnische Gegenstände und Sätze ohne CE-Kennzeichen oder Kennzeichnung**
-§ 32. (1) Besitz und Verwendung von pyrotechnischen Gegenständen und Sätzen, die § 26 Abs. 1 Z 3 und 4 und Abs. 2 nicht entsprechen, sind verboten.
+§ 32. (1) Besitz und Verwendung von pyrotechnischen Gegenständen und Sätzen, die § 20a Abs. 1 Z 4, Z 5 und Abs. 2 nicht entsprechen, sind verboten.
 (2) Abs. 1 gilt nicht für
 - 1. Personen, die nach gewerberechtlichen Vorschriften zur Erzeugung von und zum Handel mit pyrotechnischen Gegenständen und Sätzen berechtigt sind (Hersteller und Händler), und
-- 2. gewerbliche Importeure,
+- 2. Importeure,
 insoweit sie die pyrotechnischen Gegenstände und Sätze noch nicht in Verkehr gebracht haben und diese ausschließlich im Rahmen ihrer gewerblichen Tätigkeit besitzen und verwenden.
 (3) Abweichend von Abs. 1 kann die Behörde auf Antrag Besitz und Verwendung pyrotechnischer Gegenstände und Sätze im Sinne des Abs. 1 bewilligen, wenn
 - 1. der Antragsteller glaubhaft macht, dass diese nicht an Dritte überlassen werden,
 - 2. ihre Verwendung für die Erzielung eines szenischen Effektes im Rahmen einer konkreten, international produzierten Bühnen-, Theater- oder Musikvorführung oder Filmproduktion erforderlich ist,
 - 3. der beabsichtigte Effekt nicht durch Verwendung diesem Bundesgesetz entsprechender pyrotechnischer Gegenstände oder Sätze oder sonstiger zulässiger Techniken, Methoden oder Verfahren erzielt werden kann,
-- 4. die Person gemäß § 28 Abs. 1 Z 1 lit. a oder b oder Z 2 das 18. Lebensjahr vollendet hat, verlässlich ist und über die erforderliche Sachkunde oder Fachkenntnis verfügt und
+- 4. die Person gemäß § 28 Abs. 1 Z 2 lit. a oder b oder Z 3 das 18. Lebensjahr vollendet hat, verlässlich ist und über die erforderliche Sachkunde oder Fachkenntnis verfügt und
 - 5. unter Bedachtnahme auf Ort und Zeit der beabsichtigten Verwendung eine Gefährdung von Leben, Gesundheit oder Eigentum von Menschen oder der öffentlichen Sicherheit und unzumutbare Lärmbelästigungen vermieden werden.
-(4) Bei Bewilligungen nach Abs. 3 hat die Behörde die zur Vermeidung von Gefährdungen von Leben, Gesundheit oder Eigentum von Menschen oder der öffentlichen Sicherheit und unzumutbaren Lärmbelästigungen erforderlichen Auflagen, Bedingungen und Befristungen vorzuschreiben. Pyrotechnische Gegenstände und Sätze im Sinne des § 28 Abs. 4 dürfen mitverwendet werden.
+(4) Bei Bewilligungen nach Abs. 3 hat die Behörde die zur Vermeidung von Gefährdungen von Leben, Gesundheit oder Eigentum von Menschen oder der öffentlichen Sicherheit und unzumutbaren Lärmbelästigungen erforderlichen Auflagen, Bedingungen und Befristungen vorzuschreiben. Pyrotechnische Gegenstände und Sätze im Sinne des § 28 Abs. 4 dürfen mitverwendet werden. Die Bewilligungserteilung kann nach Maßgabe und im Umfang des § 28 Abs. 1 Z 1 vom Bestehen einer Haftpflichtversicherung abhängig gemacht werden.
+
+## § 32a
+<!-- {"label":"§ 32a","id":"NOR40167861","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
+
+**Pyrotechnische Gegenstände für Fahrzeuge**
+§ 32a. (1) Erwerb, Besitz und Verwendung sonstiger pyrotechnischer Gegenstände der Kategorie P1 für Fahrzeuge, einschließlich Airbags und Vorspannsysteme für Sicherheitsgurte bedürfen der behördlichen Bewilligung.
+(2) Eine Bewilligung nach Abs. 1 ist zu erteilen, wenn der Antragsteller verlässlich ist und er glaubhaft macht, dass er Bedarf am Besitz dieser pyrotechnischen Gegenstände hat.
+(3) Einer Bewilligung gemäß Abs. 1 bedürfen nicht
+- 1. die in § 3 Abs. 2 Z 5 genannten Personen und
+- 2. der Einbau der in Abs. 1 genannten pyrotechnischen Gegenstände in ein Fahrzeug oder in einen größeren, abtrennbaren Fahrzeugteil.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40113788","since":"2010-01-04"} -->
+<!-- {"label":"§ 33","id":"NOR40167838","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
 
 **Reizerzeugende pyrotechnische Gegenstände und Sätze**
-§ 33. Besitz, Verwendung, Überlassung und Inverkehrbringen reizerzeugender pyrotechnischer Gegenstände oder Sätze sind verboten.
+§ 33. Besitz, Verwendung, Überlassung, Inverkehrbringen und auf dem Markt bereitstellen reizerzeugender pyrotechnischer Gegenstände oder Sätze sind verboten.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40113789","since":"2010-01-04"} -->
+<!-- {"label":"§ 34","id":"NOR40167839","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
 
-**Knallkörper mit Blitzknallsätzen**
-§ 34. Besitz, Verwendung, Überlassung und Inverkehrbringen von zur Knallerzeugung bestimmten pyrotechnischen Gegenständen der Kategorie F2, die als Knallsatz einen Blitzknallsatz enthalten, sind verboten.
+**Knallkörper der Kategorie F2**
+§ 34. Besitz, Verwendung, Überlassung, Inverkehrbringen und auf dem Markt Bereitstellen von zur Knallerzeugung bestimmten pyrotechnischen Gegenständen der Kategorie F2 sind verboten, es sei denn, der Knallsatz enthält ausschließlich Schwarzpulver.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40113790","since":"2010-01-04"} -->
+<!-- {"label":"§ 35","id":"NOR40167840","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
 
-**Nichtgewerbliche Herstellung und Delaborierung**
-§ 35. Das Herstellen und Delaborieren von pyrotechnischen Gegenständen und Sätzen ohne Gewerbeberechtigung für deren Erzeugung ist verboten.
+**Nichtgewerbliche Herstellung, Delaborierung und Manipulation**
+§ 35. Das Herstellen und Delaborieren sowie alle funktions- und effektverändernden Manipulationen von pyrotechnischen Gegenständen, insbesondere von Verbundfeuerwerken, und Sätzen ohne Gewerbeberechtigung für deren Erzeugung sind verboten.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40113791","since":"2010-01-04"} -->
+<!-- {"label":"§ 36","id":"NOR40167841","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
 
 **Gemeinsame Anzündung**
 § 36. (1) Pyrotechnische Gegenstände der Kategorien F1, F2, T1 und P1 dürfen nur einzeln und von einander getrennt angezündet werden.
-(2) Abs. 1 gilt nicht für pyrotechnische Gegenstände, die
-- 1. zur gemeinsamen Anzündung erzeugt und in Verkehr gebracht wurden oder
-- 2. von Personen verwendet werden, die über einen Pyrotechnik-Ausweis für die Kategorie F3, F4 oder T2 verfügen, oder
-- 3. der Kategorie T1 angehören, soweit diese im Rahmen einer nach veranstaltungsrechtlichen Bestimmungen zulässigen Veranstaltung mit Anzündmitteln der Kategorie P1 verbunden und angezündet werden und eine Anzündstelle vorhanden ist, die eine solche Verleitung ohne weiteren technischen Aufwand zulässt. Es darf dadurch an den pyrotechnischen Gegenständen zu keiner veränderten Effektwirkung kommen.
+(2) Abs. 1 gilt nicht für pyrotechnische Gegenstände, die von Personen verwendet werden, die über einen Pyrotechnik-Ausweis für die Kategorie F3, F4 oder T2 verfügen.
+(3) Ungeachtet des Abs. 1 dürfen pyrotechnische Gegenstände der Kategorien F1, T1 und P1 von einer Person mit einem Pyrotechnik-Ausweis für die Kategorie T2 im Rahmen einer nach veranstaltungsrechtlichen Bestimmungen zulässigen Veranstaltung mit geeigneten Anzündmitteln sowie mit geeigneten bühnenpyrotechnischen Erzeugnissen verbunden und angezündet werden, wenn diese pyrotechnischen Gegenstände über Anzündstellen verfügen, die eine Verleitung ohne weiteren technischen Aufwand zulassen und es dadurch zu keiner funktions- oder effektverändernden Wirkung kommt.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40113792","since":"2010-01-04"} -->
+<!-- {"label":"§ 37","id":"NOR40167842","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
 
 **Widmungswidrige Verwendung**
 § 37. (1) Die widmungswidrige Verwendung von pyrotechnischen Gegenständen und Sätzen ist verboten.
 (2) Abweichend von Abs. 1 kann die Behörde auf Antrag die widmungswidrige Verwendung pyrotechnischer Gegenstände oder Sätze bewilligen, wenn
 - 1. die widmungswidrige Verwendung für die Erzielung eines szenischen Effektes im Rahmen einer konkreten Bühnen-, Theater- oder Musikvorführung oder Filmproduktion erforderlich ist,
 - 2. der beabsichtigte Effekt nicht durch widmungsgemäße Verwendung oder unter Einsatz sonstiger zulässiger Techniken, Methoden oder Verfahren erzielt werden kann,
-- 3. die Person gemäß § 28 Abs. 1 Z 1 lit. a oder b oder Z 2 über einen Pyrotechnik-Ausweis verfügt und
+- 3. die Person gemäß § 28 Abs. 1 Z 2 lit. a oder b oder Z 3 über einen entsprechenden Pyrotechnik-Ausweis verfügt und
 - 4. gewährleistet ist, dass Gefährdungen von Leben, Gesundheit und Eigentum von Menschen oder der öffentlichen Sicherheit sowie unzumutbare Lärmbelästigungen vermieden werden.
-(3) Bei Bewilligungen nach Abs. 2 hat die Behörde die zur Vermeidung von Gefährdungen von Leben, Gesundheit oder Eigentum von Menschen oder der öffentlichen Sicherheit und unzumutbaren Lärmbelästigungen erforderlichen Auflagen, Bedingungen und Befristungen vorzuschreiben.
+(3) Bei Bewilligungen nach Abs. 2 hat die Behörde die zur Vermeidung von Gefährdungen von Leben, Gesundheit oder Eigentum von Menschen oder der öffentlichen Sicherheit und unzumutbaren Lärmbelästigungen erforderlichen Auflagen, Bedingungen und Befristungen vorzuschreiben. Die Bewilligungserteilung ist nach Maßgabe und im Umfang des § 28 Abs. 1 Z 1 vom Bestehen einer Haftpflichtversicherung abhängig zu machen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40113793","since":"2010-01-04"} -->
+<!-- {"label":"§ 38","id":"NOR40167843","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
 
 **Verwendung an bestimmten Orten**
 § 38. (1) Die Verwendung pyrotechnischer Gegenstände der Kategorie F2 im Ortsgebiet ist verboten, es sei denn, sie erfolgt im Rahmen einer gemäß § 28 Abs. 4 oder § 32 Abs. 4 zulässigen Mitverwendung. Der Bürgermeister kann mit Verordnung bestimmte Teile des Ortsgebietes von diesem Verbot ausnehmen, sofern nach Maßgabe der örtlichen Gegebenheiten durch die Verwendung Gefährdungen von Leben, Gesundheit und Eigentum von Menschen oder der öffentlichen Sicherheit sowie unzumutbare Lärmbelästigungen nicht zu besorgen sind.
@@ -506,18 +657,18 @@ insoweit sie die pyrotechnischen Gegenstände und Sätze noch nicht in Verkehr g
 (3) Abs. 2 gilt nicht für pyrotechnische Gegenstände und Sätze, die als Hauptwirkung keinen akustischen Effekt aufweisen, wenn
 - 1. der über die Einrichtung Verfügungsberechtigte nachweislich seine Zustimmung zur Verwendung erteilt hat und
 - 2. gewährleistet ist, dass Gefährdungen von Leben, Gesundheit und Eigentum von Menschen oder der öffentlichen Sicherheit nicht entstehen.
-(4) Pyrotechnische Gegenstände und Sätze der Kategorien F2 und S1 dürfen in geschlossenen Räumen nicht verwendet werden, es sei denn
+(4) Pyrotechnische Gegenstände und Sätze der Kategorien F2, P1 und S1 dürfen in geschlossenen Räumen nicht verwendet werden, es sei denn
 - 1. ihre Gebrauchsanweisung erklärt dies ausdrücklich für zulässig und
 - 2. Gefährdungen von Leben, Gesundheit und Eigentum von Menschen oder der öffentlichen Sicherheit sowie unzumutbare Lärmbelästigungen sind ausgeschlossen.
 (5) Die Verwendung pyrotechnischer Gegenstände und Sätze in der Nähe von leicht entzündlichen oder explosionsgefährdeten Gegenständen, Anlagen und Orten, wie insbesondere Tankstellen, ist verboten.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40113794","since":"2010-01-04"} -->
+<!-- {"label":"§ 39","id":"NOR40167844","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
 
 **Besitz und Verwendung unter besonderen Umständen**
 § 39. (1) Pyrotechnische Gegenstände der Kategorie F2 dürfen innerhalb oder in unmittelbarer Nähe größerer Menschenansammlungen nicht verwendet werden, es sei denn, sie erfolgt im Rahmen einer gemäß § 28 Abs. 4 oder § 32 Abs. 4 zulässigen Mitverwendung.
 (2) Pyrotechnische Gegenstände und Sätze dürfen in sachlichem, örtlichem und zeitlichem Zusammenhang mit einer Sportveranstaltung nicht besessen und nicht verwendet werden.
-(3) Die Behörde kann dem Veranstalter auf Antrag zeitlich und örtlich beschränkte Ausnahmen vom Verbot nach Abs. 2 für bestimmte Anlässe bewilligen. Für die Bewilligung des Besitzes und der Verwendung von pyrotechnischen Gegenständen oder Sätzen der Kategorien F3, F4, T2, P2 oder S2 gilt § 28. Für Besitz und Verwendung pyrotechnischer Gegenstände der Kategorien F1, F2, T1, P1 oder S1 kann die Bewilligung erteilt werden, wenn die Person nach § 28 Abs. 1 Z 1 lit. a oder b oder Z 2 das nach § 15 maßgebliche Lebensjahr vollendet hat, verlässlich ist sowie unter Bedachtnahme auf die Umstände der beabsichtigten Verwendung der pyrotechnischen Gegenstände oder Sätze gewährleistet ist, dass Gefährdungen von Leben, Gesundheit und Eigentum von Menschen oder der öffentlichen Sicherheit sowie unzumutbare Lärmbelästigungen vermieden werden; die Behörde ist ermächtigt, Auflagen, Bedingungen und Befristungen im Sinne des § 28 Abs. 3 vorzuschreiben.
+(3) Die Behörde kann dem Veranstalter auf Antrag zeitlich und örtlich beschränkte Ausnahmen vom Verbot nach Abs. 2 für bestimmte Anlässe bewilligen. Für die Bewilligung des Besitzes und der Verwendung von pyrotechnischen Gegenständen oder Sätzen der Kategorien F3, F4, T2, P2 oder S2 gilt § 28. Für Besitz und Verwendung pyrotechnischer Gegenstände oder Sätze der Kategorien F1, F2, T1, P1 oder S1 kann die Bewilligung erteilt werden, wenn die Person nach § 28 Abs. 1 Z 1 lit. a oder b oder Z 2 das nach § 15 maßgebliche Lebensjahr vollendet hat, verlässlich ist sowie unter Bedachtnahme auf die Umstände der beabsichtigten Verwendung der pyrotechnischen Gegenstände oder Sätze gewährleistet ist, dass Gefährdungen von Leben, Gesundheit und Eigentum von Menschen oder der öffentlichen Sicherheit sowie unzumutbare Lärmbelästigungen vermieden werden; die Behörde ist ermächtigt, Auflagen, Bedingungen und Befristungen im Sinne des § 28 Abs. 3 vorzuschreiben.
 (4) Die Verbote nach Abs. 2 gelten nicht für aktive Teilnehmer an Sportveranstaltungen sowie für Personen, die für den Ablauf einer Sportveranstaltung maßgebliche Funktionen ausüben, soweit sie der betreffenden Sportart immanente pyrotechnische Gegenstände, wie insbesondere Notsignale oder Startschusspistolen, mit sich führen.
 
 ## § 40
@@ -536,10 +687,10 @@ zu bestrafen.
 (2) Der Versuch ist strafbar.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40113796","since":"2010-01-04"} -->
+<!-- {"label":"§ 41","id":"NOR40167845","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
 
 **Verfall**
-§ 41. (1) Pyrotechnische Gegenstände und Sätze sowie für das Böllerschießen bestimmter Schießbedarf, die den Gegenstand einer nach § 40 strafbaren Handlung bilden, sind von der Behörde für verfallen zu erklären, wenn
+§ 41. (1) Pyrotechnische Gegenstände und Sätze, für das Böllerschießen bestimmter Schießbedarf und Vorrichtungen sowie für die Verwendung von pyrotechnischen Gegenständen und Sätzen bestimmte Abschuss- oder Abbrennvorrichtungen und Geräte, die den Gegenstand einer nach § 40 strafbaren Handlung bilden, sind von der Behörde für verfallen zu erklären, wenn
 - 1. sie dem Täter oder einem Mitschuldigen gehören und die Verfallserklärung zur Abwehr von Gefahren, die mit missbräuchlichem oder leichtfertigem Gebrauch oder unsicherer Verwahrung verbunden sind, geboten erscheint, oder
 - 2. sie einem Menschen auszufolgen wären, der zu ihrem Besitz nicht berechtigt ist, oder
 - 3. ihre Herkunft nicht feststellbar ist.
@@ -562,10 +713,10 @@ zu bestrafen.
 (2) Verweisungen in anderen Bundesgesetzen auf das Pyrotechnikgesetz 1974 gelten als Verweisungen auf dieses Bundesgesetz.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40113799","since":"2010-01-04"} -->
+<!-- {"label":"§ 44","id":"NOR40167846","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
 
 **Vollziehung**
-§ 44. (1) Mit der Vollziehung des § 27 Abs. 5 ist der Bundesminister für Finanzen betraut; hinsichtlich des § 7 im Einvernehmen mit dem Bundesminister für Inneres.
+§ 44. (1) Mit der Vollziehung des § 27 Abs. 5 ist der Bundesminister für Finanzen betraut; hinsichtlich des § 7 im Einvernehmen mit dem Bundesminister für Inneres. Mit der Vollziehung des § 26b ist der Bundesminister für Wissenschaft, Forschung und Wirtschaft betraut.
 (2) Mit der Vollziehung der übrigen Bestimmungen ist der Bundesminister für Inneres betraut.
 
 ## § 45
@@ -579,19 +730,20 @@ zu bestrafen.
 (5) Die § 1 Z 1, § 2 Abs. 1 Z 1 und Z 3, § 4, § 7, § 10 Abs. 1, § 18 Abs. 4 Z 2, § 19a samt Überschrift, die Überschrift des 2. Hauptstücks, die Abschnittsbezeichnung des 1. Abschnitt des 2. Hauptstücks, § 20a samt Überschrift, § 21, § 21a samt Überschrift, § 21b samt Überschrift, § 21c samt Überschrift, § 21d samt Überschrift, § 22 Abs. 1 und Abs. 3, § 23 Abs. 1 Z 1 bis Z 5, § 24 Abs. 1, Abs. 2 Z 1, 1a, 2a bis 2c und 5, § 24 Abs. 3 Z 4, § 24 Abs. 4 Z 2, Abs. 5 und Abs. 6, § 25, 25a, 25b und 26 jeweils samt Überschrift, die Abschnittsbezeichnung des 2. Abschnitt des 2. Hauptstücks, § 26a, § 26b, § 26c, § 26d, § 26e jeweils samt Überschrift, die Abschnittsbezeichnung des 3. Abschnitt des 2. Hauptstücks, § 27, § 27a samt Überschrift, § 28 Abs. 1 Z 1 bis 3 und Abs. 2, die Abschnittsbezeichnung des 2. Abschnitt des 3. Hauptstücks, § 30 Abs. 1 samt Überschrift, § 32 Abs. 1, Abs. 2 Z 2, Abs. 3 Z 4 und Abs. 4, § 32a samt Überschrift, § 33, § 34 samt Überschrift, § 35 samt Überschrift, § 36 Abs. 2 und Abs. 3, § 37 Abs. 2 Z 3 und Abs. 3, § 38 Abs. 4, § 39 Abs. 3, § 41 Abs. 1, § 44 Abs. 1, § 46, § 47 Abs. 1, Abs. 3a, Abs. 6 und Abs. 15, sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzblattes BGBl. I Nr. 20/2015 treten mit 1. Juli 2015 in Kraft.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40113801","since":"2010-01-04"} -->
+<!-- {"label":"§ 46","id":"NOR40167864","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
 
 **Außerkrafttreten**
-§ 46. Das Pyrotechnikgesetz 1974, BGBl. Nr. 282, tritt mit Ablauf des 3. Jänner 2010 außer Kraft.
+§ 46. (1) Das Pyrotechnikgesetz 1974, BGBl. Nr. 282, tritt mit Ablauf des 3. Jänner 2010 außer Kraft.
+(2) Der § 30 Abs. 2 in der Fassung des Bundesgesetzblattes BGBl. I Nr. 131/2009 tritt mit Ablauf des 30. Juni 2015 außer Kraft.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40113802","since":"2010-01-04"} -->
+<!-- {"label":"§ 47","id":"NOR40167865","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
 
 **Übergangsbestimmungen**
 § 47. (1) Bis zum 4. Juli 2010 gelten
 - 1. pyrotechnische Gegenstände der Klassen I bis IV im Sinne der §§ 3 bis 6 des Pyrotechnikgesetzes 1974, BGBl. Nr. 282, in der Fassung BGBl. I Nr. 98/2001, als pyrotechnische Gegenstände der Kategorien F1 bis F4 im Sinne dieses Bundesgesetzes,
 - 2. Hagelabwehrraketen, Knallraketen und Knallpatronen zur Starenabwehr im Sinne der §§ 11 und 12 des Pyrotechnikgesetzes 1974, BGBl. Nr. 282, in der Fassung BGBl. I Nr. 98/2001, als pyrotechnische Gegenstände der Kategorie P2 im Sinne dieses Bundesgesetzes und
-- 3. Rauch- oder nebelerzeugende pyrotechnische Gegenstände im Sinne des § 8 des Pyrotechnikgesetzes 1974, BGBl. Nr. 282, in der Fassung BGBl. I Nr. 98/2001, als pyrotechnische Gegenstände der Kategorie T1 im Sinne dieses Bundesgesetzes.
+- 3. Rauch- oder nebelerzeugende pyrotechnische Gegenstände im Sinne des § 8 des Pyrotechnikgesetzes 1974, BGBl. Nr. 282, in der Fassung BGBl. I Nr. 98/2001, als pyrotechnische Gegenstände der Kategorie P1 im Sinne dieses Bundesgesetzes.
 Die §§ 21, 22, 26 Abs. 1 Z 1 bis 3 und 32, soweit er das Verbot pyrotechnischer Gegenstände ohne CE-Kennzeichen betrifft, finden in dieser Zeit keine Anwendung. Anstelle der Kennzeichnung nach § 24 Abs. 1 bis 5 ist die Kennzeichnung nach § 20 des Pyrotechnikgesetzes 1974, BGBl. Nr. 282, in der Fassung BGBl. I Nr. 98/2001, auf den betroffenen Gegenständen zulässig.
 (2) Für pyrotechnische Gegenstände der Klassen I bis III im Sinne der §§ 3 bis 5 des Pyrotechnikgesetzes 1974, BGBl. Nr. 282, in der Fassung BGBl. I Nr. 98/2001, deren Markteinführung im Bundesgebiet
 - 1. vor dem 4. Juli 2010 erfolgt, gilt ab dem 4. Juli 2010 bis zum 4. Juli 2017 Abs. 1.
@@ -599,11 +751,12 @@ Die §§ 21, 22, 26 Abs. 1 Z 1 bis 3 und 32, soweit er das Verbot pyrotechnische
 (3) Für pyrotechnische Gegenstände der Klasse IV, Hagelabwehrraketen, Knallraketen und Knallpatronen zur Starenabwehr sowie rauch- oder nebelerzeugende pyrotechnische Gegenstände im Sinne der §§ 6, 8, 11 und 12 des Pyrotechnikgesetzes 1974, BGBl. Nr. 282, in der Fassung BGBl. I Nr. 98/2001, deren Markteinführung im Bundesgebiet
 - 1. in der Zeit vom 4. Juli 2010 bis zum 3. Juli 2013 erfolgt, gilt bis zum 4. Juli 2017 Abs. 1.
 - 2. ab dem 4. Juli 2013 erfolgt, gilt dieses Bundesgesetz.
+(3a) Pyrotechnische Signalmittel im Sinne des § 9 des Pyrotechnikgesetzes 1974, BGBl. Nr. 282, in der Fassung BGBl. I Nr. 98/2001, die bis zum 4. Juli 2013 auf dem Markt eingeführt worden sind, gelten bis 4. Juli 2017 als pyrotechnische Gegenstände der Kategorie P1 mit der Besonderheit, dass die letzten beiden Sätze des Abs. 1 Anwendung finden. Ist die Markteinführung nach dem 4. Juli 2014 erfolgt, gilt dieses Bundesgesetz.
 (4) Auf pyrotechnische Gegenstände, die vom Pyrotechnikgesetz 1974, BGBl. Nr. 282, in der Fassung BGBl. I Nr. 98/2001, nicht erfasst waren, findet dieses Bundesgesetz bis 3. Juli 2013 keine Anwendung. Erfolgt ihre Markteinführung im Bundesgebiet
 - 1. vor dem 4. Juli 2013, gilt ab dem 4. Juli 2013 bis zum 4. Juli 2017 dieses Bundesgesetz mit Ausnahme der §§ 21, 22, 26 Abs. 1 Z 1 bis 3 und 32, soweit er das Verbot pyrotechnischer Gegenstände ohne CE-Kennzeichen betrifft.
 - 2. ab dem 4. Juli 2013, gilt dieses Bundesgesetz.
 (5) Für pyrotechnische Gegenstände für die Fahrzeugindustrie, deren Markteinführung im Bundesgebiet vor dem 4. Juli 2013 erfolgt, gelten entgegen Abs. 4 Z 1 das 2. Hauptstück dieses Bundesgesetzes sowie § 32 nicht.
-(6) Pyrotechnische Gegenstände, die unter die Bestimmung des § 34 fallen, dürfen bis 4. Juli 2013 besessen, verwendet, überlassen und in Verkehr gebracht werden. Ab dem 4. Juli 2013 dürfen sie besessen und verwendet, jedoch nicht mehr überlassen oder in Verkehr gebracht werden. Ab dem 4. Juli 2017 dürfen sie nicht mehr besessen und verwendet werden.
+(6) Pyrotechnische Gegenstände, die unter die Bestimmung des § 34 in der Fassung BGBl. I Nr. 131/2009 fallen, dürfen bis 4. Juli 2013 besessen, verwendet, überlassen und in Verkehr gebracht werden. Ab dem 4. Juli 2013 dürfen sie besessen und verwendet, jedoch nicht mehr überlassen oder in Verkehr gebracht werden. Ab dem 4. Jänner 2016 dürfen sie nicht mehr besessen und verwendet werden.
 (7) Pyrotechnische Sätze dürfen bis einschließlich 4. Juli 2010 anstelle der Kennzeichnung nach § 24 Abs. 6 die Kennzeichnung nach § 20 Abs. 2 und 3 des Pyrotechnikgesetzes 1974, BGBl. Nr. 282, in der Fassung BGBl. I Nr. 98/2001, aufweisen.
 (8) Pyrotechnische Gegenstände, die vom Pyrotechnikgesetz 1974, BGBl. Nr. 282, in der Fassung BGBl. I Nr. 98/2001,
 - 1. erfasst waren und am 3. Jänner 2010 rechtmäßig besessen werden, dürfen weiterhin besessen werden. Die Zulässigkeit ihrer Verwendung ist nach den Bestimmungen dieses Bundesgesetzes zu beurteilen.
@@ -617,3 +770,4 @@ Auf Antrag ist diesen Personen von der Behörde ein entsprechender Pyrotechnik-A
 (12) Am 4. Jänner 2010 anhängige Verfahren, die vom Regelungsinhalt dieses Bundesgesetzes umfasst sind, sind nach den Bestimmungen des Pyrotechnikgesetzes 1974, BGBl. Nr. 282, in der Fassung BGBl. I Nr. 98/2001, zu Ende zu führen. Bewilligungen nach dem Pyrotechnikgesetz 1974 gelten als entsprechende Bewilligungen im Sinne dieses Bundesgesetzes.
 (13) Auf Grundlage des § 4 Abs. 4 des Pyrotechnikgesetzes 1974, BGBl. Nr. 282, in der Fassung BGBl. I Nr. 98/2001, erlassene Verordnungen, die bei Inkrafttreten dieses Bundesgesetzes in Geltung stehen, gelten als entsprechende Verordnungen im Sinne des § 38 Abs. 1 dieses Bundesgesetzes.
 (14) Ungeachtet der zeitlichen Regelungen nach Abs. 1 bis 13 gelten die Verbote nach §§ 33 und 35 bis 39 ab Inkrafttreten dieses Bundesgesetzes.
+(15) Sonstige pyrotechnische Gegenstände der Kategorie P1 für Fahrzeuge, einschließlich Airbags und Vorspannsysteme für Sicherheitsgurte, dürfen bis 4. Juli 2017 besessen, jedoch, ausgenommen an die in § 3 Abs. 2 Z 5 genannten Personen, nicht mehr überlassen werden.
