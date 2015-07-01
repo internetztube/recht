@@ -3077,7 +3077,7 @@ Ausgenommen davon sind Leistungen im Rahmen der Mutter-Kind-Pass-Untersuchungen,
 (5) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten gilt § 135 Abs. 4 und 5 entsprechend.
 
 ## § 153a
-<!-- {"label":"§ 153a","id":"NOR40161666","since":"2014-04-25","amended_by":"BGBl. I Nr. 28/2014"} -->
+<!-- {"label":"§ 153a","id":"NOR40161667","since":"2015-07-01","amended_by":"BGBl. I Nr. 28/2014"} -->
 
 **Kieferregulierungen für Kinder und Jugendliche**
 § 153a. (Anm.: Abs. 1 tritt mit 1.7.2015 in Kraft)
@@ -5627,12 +5627,12 @@ In den Fällen der Z 4 bis 7 kann eine Vertrags-Gruppenpraxis das Erlöschen des
 (3) Im übrigen gelten die Bestimmungen der §§ 338 bis 351 sinngemäß, soweit in den Abs. 1 und 2 nichts anderes bestimmt ist.
 
 ## § 343c
-<!-- {"label":"§ 343c","id":"NOR40146960","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
+<!-- {"label":"§ 343c","id":"NOR40161663","since":"2015-07-01","amended_by":"BGBl. I Nr. 28/2014"} -->
 
 **2. Unterabschnitt**
 **Zahnärztinnen/Zahnärzte**
 **Gesamtvertrag über Richttarife für den festsitzenden Zahnersatz**
-§ 343c. (1) Zwischen dem Hauptverband und der Österreichischen Zahnärztekammer ist ein Gesamtvertrag abzuschließen, der Richttarife festsetzt, die dem/der Versicherten von Vertragszahnärzten/Vertragszahnärztinnen (Vertragsdentisten/Vertragsdentistinnen, Vertrags-Gruppenpraxen) für Leistungen des festsitzenden Zahnersatzes in Rechnung gestellt werden dürfen.
+§ 343c. (1) Zwischen dem Hauptverband und der Österreichischen Zahnärztekammer ist ein Gesamtvertrag abzuschließen, der Richttarife festsetzt, die dem/der Versicherten von Vertragszahnärzten/Vertragszahnärztinnen (Vertragsdentisten/Vertragsdentistinnen, Vertrags-Gruppenpraxen) für Kieferregulierungen nach § 153a und Leistungen des festsitzenden Zahnersatzes in Rechnung gestellt werden dürfen.
 (2) Die gemäß Abs. 1 festgesetzten Richttarife sind für alle in einem Vertragsverhältnis stehenden freiberuflich tätigen Zahnärzte/Zahnärztinnen und Dentisten/Dentistinnen oder Vertrags-Gruppenpraxen verbindlich.
 
 ## § 343d
