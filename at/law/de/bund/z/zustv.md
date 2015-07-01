@@ -241,14 +241,14 @@ Im Falle der Beantragung einer Zulassungsbescheinigung Teil I im Chipkartenforma
 /Dokumente/Bundesnormen/NOR12159187/image001.png
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40122652","since":"2010-12-01","amended_by":"BGBl. II Nr. 350/2010"} -->
+<!-- {"label":"Anl. 3","id":"NOR40170302","since":"2015-07-01","amended_by":"BGBl. II Nr. 101/2015"} -->
 
-**Anlage 3**
-**(§ 12 Abs. 1)**
+**Anlage 3 (§ 12 Abs. 1)**
+**Antrag auf Zulassung/Bewilligung**
 (Anm.: Anlage 3 als PDF dokumentiert)
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40122654","since":"2010-12-01","amended_by":"BGBl. II Nr. 350/2010"} -->
+<!-- {"label":"Anl. 4","id":"NOR40170303","since":"2015-07-01","amended_by":"BGBl. II Nr. 101/2015"} -->
 
 **Anlage 4**
 **(§ 12 Abs. 2)**
@@ -282,15 +282,16 @@ Im Falle der Beantragung einer Zulassungsbescheinigung Teil I im Chipkartenforma
 | 71 | zur Verwendung im Bereich der Steuerfahndung bestimmt |
 | 72 | zur Verwendung im Bereich des öffentlichen Sicherheitsdienstes bestimmt |
 | 74 | zur Verwendung im Bereich der Bergrettung bestimmt |
+| 79 | zur Verwendung im Bereich des Bundesheeres oder der Heeresverwaltung bestimmt |
 | 80 | zur Verwendung für Fahrten des Bundespräsidenten bei feierlichen Anlässen bestimmt |
 | 81 | zur Verwendung für Staatsfunktionäre bestimmt |
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR12159190","since":"1998-12-31"} -->
+<!-- {"label":"Anl. 5","id":"NOR40170304","since":"2015-07-01","amended_by":"BGBl. II Nr. 101/2015"} -->
 
-**Anlage 5**
-**(§ 12 Abs. 3)**
-/Dokumente/Bundesnormen/NOR12159190/image001.png
+**Anlage 5 (§ 12 Abs. 3)**
+**Antrag auf Abmeldung/Hinterlegung**
+(Anm.: Anlage 5 als PDF dokumentiert)
 
 ## Anl. 6
 <!-- {"label":"Anl. 6","id":"NOR40170305","since":"2015-05-08","amended_by":"BGBl. II Nr. 101/2015"} -->
