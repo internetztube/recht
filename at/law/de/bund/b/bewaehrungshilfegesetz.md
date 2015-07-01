@@ -233,22 +233,22 @@ Die Berichte sind schriftlich zu erstatten, sofern das Gericht nicht anderes bes
 § 25. Private Vereinigungen, denen die Besorgung von Aufgaben nach diesem Bundesgesetz übertragen wurde oder die Einrichtungen für Entlassenenhilfe nach Artikel II des Bundesgesetzes vom 15. Dezember 1980, BGBl. Nr. 578, betreiben, sind zum Zweck der Erfüllung dieser Aufgaben ermächtigt, Daten über Straftaten, strafgerichtliche Verurteilungen und vorbeugende Maßnahmen zu verwenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40106030","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 26","id":"NOR40168024","since":"2015-07-01","amended_by":"BGBl. I Nr. 13/2015"} -->
 
 **Verwendung von Beamten bei einer privaten Vereinigung**
 § 26. (1) Soweit die Führung der Bewährungshilfe einer privaten Vereinigung übertragen ist, gilt für die Verwendung der dieser Vereinigung zur Verfügung gestellten Bundesbeamten folgendes:
 - 1. Der Arbeitsplatz des Beamten bei der Vereinigung muß die Erfordernisse des § 36 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, erfüllen.
 - 2. Der Beamte darf für die Dauer der Verwendung bei der Vereinigung nur auf einem Arbeitsplatz verwendet werden, der bis 31. Dezember 1998 gemäß § 137 Abs. 1 BDG 1979 in der Fassung des Besoldungsreform-Gesetzes 1994, BGBl. Nr. 550, bewertet und zugeordnet worden ist.
-- 3. Die Dienstaufsicht des Bundesministeriums für Justiz und der Vollzugsdirektion (§ 26a) über einen der Vereinigung zur Verfügung gestellten Beamten erstreckt sich auch auf seine dort ausgeübte Tätigkeit. Der Beamte hat unbeschadet der dem Bundesministerium für Justiz und der Vollzugsdirektion vorbehaltenen Rechte den Anordnungen Folge zu leisten, die die von der Vereinigung hiezu bestellten Organe zur Erfüllung der nach § 24 Abs. 3 der Vereinigung obliegenden Pflichten treffen.
+- 3. Die Dienstaufsicht des Bundesministeriums für Justiz (§ 26a) über einen der Vereinigung zur Verfügung gestellten Beamten erstreckt sich auch auf seine dort ausgeübte Tätigkeit. Der Beamte hat unbeschadet der dem Bundesministerium für Justiz vorbehaltenen Rechte den Anordnungen Folge zu leisten, die die von der Vereinigung hiezu bestellten Organe zur Erfüllung der nach § 24 Abs. 3 der Vereinigung obliegenden Pflichten treffen.
 (2) Ab 1. März 1999 dürfen einer mit der Führung der Bewährungshilfe betrauten privaten Vereinigung keine Beamten neu zur Verfügung gestellt werden.
 
 ## § 26a
-<!-- {"label":"§ 26a","id":"NOR40106031","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 26a","id":"NOR40168025","since":"2015-07-01","amended_by":"BGBl. I Nr. 13/2015"} -->
 
 **Dienstrechtliche Sonderbestimmungen**
-§ 26a. (1) Der Vollzugsdirektion obliegt bundesweit die Wahrnehmung der Dienstaufsicht und der anderen erstinstanzlichen dienstrechtlichen Zuständigkeiten gegenüber Beamten, die gemäß § 26 einer privaten Vereinigung zur Verfügung gestellt sind.
-(2) Der Vollzugsdirektion obliegen auch die Wahrnehmung der dienstrechtlichen Zuständigkeiten nach § 2 Abs. 4 des Dienstrechtsverfahrensgesetzes 1984 (DVG), BGBl. Nr. 29, und die Erteilung von Dienstaufträgen zu Dienstreisen. Diese Zuständigkeiten können von der Bundesministerin für Justiz nach Einholung eines Vorschlages der Vollzugsdirektion an den Leiter einer Organisationseinheit der privaten Vereinigung übertragen werden.
-(3) Die Vollzugsdirektion ist Dienststelle für die im § 26 erwähnten Beamten im Sinne des § 4 des Bundes-Personalvertretungsgesetzes (PVG), BGBl. Nr. 133/1967.
+§ 26a. (1) Dem Bundesministerium für Justiz obliegt bundesweit die Wahrnehmung der Dienstaufsicht und der anderen erstinstanzlichen dienstrechtlichen Zuständigkeiten gegenüber Beamten, die gemäß § 26 einer privaten Vereinigung zur Verfügung gestellt sind.
+(2) Dem Bundesministerium für Justiz obliegen auch die Wahrnehmung der dienstrechtlichen Zuständigkeiten nach § 2 Abs. 4 des Dienstrechtsverfahrensgesetzes 1984 (DVG), BGBl. Nr. 29, und die Erteilung von Dienstaufträgen zu Dienstreisen. Diese Zuständigkeiten können vom Bundesminister für Justiz an die Leiterin oder den Leiter einer Organisationseinheit der privaten Vereinigung übertragen werden.
+(3) Das Bundesministerium für Justiz ist Dienststelle für die im § 26 erwähnten Beamten im Sinne des § 4 des Bundes-Personalvertretungsgesetzes (PVG), BGBl. Nr. 133/1967.
 
 ## § 26b
 <!-- {"label":"§ 26b","id":"NOR12040834","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
