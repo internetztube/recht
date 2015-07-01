@@ -425,9 +425,9 @@ Bei gleicher sonstiger Eignung ist einem Menschen mit Behinderung bei der Bestel
 (6) Reisekosten, die einem behinderten Menschen dadurch erwachsen, dass er im Zusammenhang mit einem Verfahren auf Ausstellung eines Behindertenpasses einer Ladung des Sozialministeriumservice Folge leistet, sind in dem im § 49 des Kriegsopferversorgungsgesetzes 1957 angeführten Umfang zu ersetzen. Der Ersatz der Reisekosten entfällt, wenn die Fahrtstrecke (Straßenkilometer) zwischen dem Wohnort und dem Ort der Untersuchung 50 km (einfache Strecke) nicht übersteigt.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40149400","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
+<!-- {"label":"§ 46","id":"NOR40170149","since":"2015-07-01","amended_by":"BGBl. I Nr. 57/2015"} -->
 
-§ 46. Die Beschwerdefrist beträgt abweichend von den Vorschriften des Verwaltungsgerichtsverfahrensgesetzes, BGBl. I Nr. 33/2013, sechs Wochen.
+§ 46. Die Beschwerdefrist beträgt abweichend von den Vorschriften des Verwaltungsgerichtsverfahrensgesetzes, BGBl. I Nr. 33/2013, sechs Wochen. Die Frist zur Erlassung einer Beschwerdevorentscheidung beträgt zwölf Wochen. In Beschwerdeverfahren vor dem Bundesverwaltungsgericht dürfen neue Tatsachen und Beweismittel nicht vorgebracht werden.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12104732","since":"1990-07-01"} -->
