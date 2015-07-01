@@ -1103,10 +1103,10 @@ für 2019: 20,31 €)
 (7) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten gilt § 83 entsprechend.
 
 ## § 69a
-<!-- {"label":"§ 69a","id":"NOR40161892","since":"2014-04-25","amended_by":"BGBl. I Nr. 28/2014"} -->
+<!-- {"label":"§ 69a","id":"NOR40161895","since":"2015-07-01","amended_by":"BGBl. I Nr. 28/2014"} -->
 
 **Kieferregulierungen für Kinder und Jugendliche**
-§ 69a. (Anm.: Abs. 1 tritt mit 1.7.2015 in Kraft)
+§ 69a. (1) Behandlungsbedürftigen Kindern und Jugendlichen wird bis zur Vollendung des 18. Lebensjahres unbeschadet des Anspruches nach § 69 zahnmedizinisch geeignete Versorgung durch Kieferregulierung als Sachleistung gewährt. § 69 Abs. 3 dritter und vierter Satz sind nicht anzuwenden. Behandlungsbedürftigkeit liegt vor, wenn eine erhebliche Zahn- oder Kieferfehlstellung besteht.
 (2) Die Behandlungsbedürftigkeit, die geeignete zahnmedizinische Versorgung und die Qualitätsanforderungen für die Erbringung der Sachleistung nach Abs. 1 sind bundesweit einheitlich in der Satzung nach den Regelungen der Mustersatzung (§ 455 Abs. 2 ASVG iVm § 158) entsprechend dem Stand der zahnmedizinischen Wissenschaft zu regeln.
 (3) Anspruch auf Kostenerstattung nach § 59 besteht für Leistungen nach dieser Bestimmung nur dann und solange, als der Gesamtvertrag eine flächendeckende Sachleistungsversorgung nach § 343e ASVG sicherstellt. Fällt ein Gesamtvertrag nach § 343e ASVG weg, so ist § 60 nicht anzuwenden.
 (4) Der Anspruch, die Höhe und die Qualitätsanforderungen für die Zuerkennung eines Kostenzuschusses sind für den Fall des Fehlens einer flächendeckenden Sachleistungsversorgung (§ 343e ASVG) bundesweit einheitlich in der Satzung der Versicherungsanstalt zu regeln. § 60a ist nicht anzuwenden.
