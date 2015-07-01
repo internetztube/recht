@@ -35,14 +35,14 @@ language_status: "official"
 zu leisten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40142087","since":"2012-10-01"} -->
+<!-- {"label":"§ 3","id":"NOR40171653","since":"2015-07-01","amended_by":"BGBl. II Nr. 164/2015"} -->
 
 **Fakultative Ausbildungsstationen**
 § 3. (1) Ein Teil des Ausbildungsdienstes kann
 - 1. beim Oberlandesgericht in der Dauer von höchstens sechs Monaten (davon höchstens zwei Monate bei der Justiz-Ombudsstelle),
 - 2. beim Obersten Gerichtshof oder bei der Generalprokuratur in der Dauer von höchstens sechs Monaten,
 - 3. beim Bundesministerium für Justiz in der Dauer von höchstens sechs Monaten,
-- 4. bei der Vollzugsdirektion in der Dauer von höchstens drei Monaten,
+(Anm.: Z 4 aufgehoben durch BGBl. II Nr. 164/2015)
 - 5. bei dem oder der Rechtsschutzbeauftragten in der Dauer von höchstens drei Monaten,
 - 6. bei einer Einrichtung der Bewährungshilfe (§ 24 Abs. 2 des Bewährungshilfegesetzes 1969, BGBl. Nr. 146) in der Dauer von höchstens vier Wochen und
 - 7. bei einem für die Namhaftmachung von Sachwaltern, Patientenanwälten und Bewohnervertretern geeigneten Verein (§ 1 Abs. 1 des Vereinssachwalter-, Patientenanwalts- und Bewohnervertretergesetzes – VSPBG, BGBl. Nr. 156/1990) oder bei einem Jugendwohlfahrtsträger (§ 4 Abs. 1 des Jugendwohlfahrtsgesetzes 1989 – JWG, BGBl. Nr. 161) in der Dauer von höchstens vier Wochen
