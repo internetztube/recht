@@ -3009,3 +3009,47 @@ Soweit in gesetzlichen Vorschriften auf den Dienstrang der Richter Bezug genomme
 | 18 | 3 |
 | 19 | 2 |
 | 20 | 1“ |
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR40179176","since":"2015-07-01","amended_by":"BGBl. I Nr. 164/2015"} -->
+
+**Anlage 3:**
+**MUSTER**
+**Amtlicher Stimmzettel**
+**für die Wahl der Außensenatsmitglieder**
+**beim Oberlandesgericht**
+| Reihung | Name der Richterin oder des Richters | Punkte |
+| 1 | 9 |
+| 2 | 8 |
+| 3 | 7 |
+| 4 | 6 |
+| 5 | 5 |
+| 6 | 4 |
+| 7 | 3 |
+| 8 | 2 |
+| 9 | 1 |
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"NOR40179177","since":"2015-07-01","amended_by":"BGBl. I Nr. 164/2015"} -->
+
+**Anlage 4:**
+**MUSTER**
+**Amtlicher Stimmzettel**
+**für die Wahl der Außensenatsmitglieder**
+**beim Obersten Gerichtshof**
+| Reihung | Name der Richterin oder des Richters | Punkte |
+| 1 | 15 |
+| 2 | 14 |
+| 3 | 13 |
+| 4 | 12 |
+| 5 | 11 |
+| 6 | 10 |
+| 7 | 9 |
+| 8 | 8 |
+| 9 | 7 |
+| 10 | 6 |
+| 11 | 5 |
+| 12 | 4 |
+| 13 | 3 |
+| 14 | 2 |
+| 15 | 1 |
