@@ -57,7 +57,7 @@ language_status: "official"
 (4) Wünschen des Rechtspraktikanten zu der vom Präsidenten des Oberlandesgerichtes und vom Vorsteher des Gerichtes zu treffenden Auswahl soll nach Maßgabe der Erfordernisse der Ausbildung und der dienstlichen Interessen tunlichst entsprochen werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40152217","since":"2013-09-01","amended_by":"BGBl. I Nr. 119/2013"} -->
+<!-- {"label":"§ 6","id":"NOR40168029","since":"2015-07-01","amended_by":"BGBl. I Nr. 13/2015"} -->
 
 **Gestaltung der Ausbildung**
 § 6. (1) Die Ausbildung ist so zu gestalten, daß der Rechtspraktikant durch Mithilfe an der Bearbeitung der bei Gericht vorkommenden Angelegenheiten der Rechtspflege einen möglichst umfassenden Einblick in die richterliche Tätigkeit sowie in die Aufgaben der Geschäftsstelle erhält und die sonstigen gerichtlichen Einrichtungen kennenlernt. Er ist soviel wie möglich zur Ausarbeitung von Entscheidungsentwürfen und zu anderer konzeptiver Vorarbeit heranzuziehen. Er ist – soweit dies mit dem Zweck der Ausbildung vereinbar ist – auch als Schriftführer einzusetzen. Die Verwendung als Schriftführer hat grundsätzlich nicht im bloßen Schreiben nach Ansage zu bestehen.
@@ -67,9 +67,8 @@ language_status: "official"
 - 2. bei einer Oberstaatsanwaltschaft,
 - 3. beim Obersten Gerichtshof, wie insbesondere im Evidenzbüro,
 - 4. bei der Generalprokuratur,
-- 5. in einer Justizanstalt,
-- 6. in der Vollzugsdirektion und
-- 7. im Bundesministerium für Justiz
+- 5. in einer Justizanstalt und
+- 6. im Bundesministerium für Justiz
 ausgebildet werden.
 
 ## § 7
