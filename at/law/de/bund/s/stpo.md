@@ -2065,12 +2065,12 @@ Ist die schriftliche Belehrung in einer Sprache, die der Beschuldigten versteht,
 (5) Soweit im Einzelnen nichts anderes bestimmt wird, gelten die Bestimmungen über den Vollzug der Untersuchungshaft für alle Anhaltungen nach diesem Gesetz, die in einer Justizanstalt vollzogen werden.
 
 ## § 183
-<!-- {"label":"§ 183","id":"NOR40145192","since":"2013-01-01","amended_by":"BGBl. I Nr. 2/2013"} -->
+<!-- {"label":"§ 183","id":"NOR40168003","since":"2015-07-01","amended_by":"BGBl. I Nr. 13/2015"} -->
 
 **Haftort**
 § 183. (1) Beschuldigte sind in der Justizanstalt des für die Entscheidung über die Verhängung und Fortsetzung der Untersuchungshaft zuständigen Gerichts anzuhalten. Soweit dies – insbesondere im Interesse einer wirtschaftlichen Führung der Justizanstalten – notwendig ist, können weibliche Beschuldigte in der Justizanstalt eines benachbarten Gerichts angehalten werden.
-(2) Wenn dies zur Erreichung des Haftzwecks oder zur Wahrung der in § 182 enthaltenen Grundsätze notwendig ist, hat die Vollzugsdirektion die Zuständigkeit einer anderen Justizanstalt anzuordnen. Eine solche Anordnung kann mit Zustimmung des Beschuldigten auch zur Vermeidung eines Überbelags getroffen werden.
-(3) Ab Beginn des Hauptverfahrens (§ 210 Abs. 2) kann die Vollzugsdirektion die Zuständigkeit einer anderen als der nach Abs. 1 bestimmten Justizanstalt innerhalb des Sprengels des zuständigen Oberlandesgerichts anordnen, wenn dies der besseren Auslastung der Vollzugseinrichtungen dient und durch die Überstellung weder eine Beeinträchtigung der Interessen des Angeklagten noch Nachteile für das Strafverfahren zu befürchten sind.
+(2) Wenn dies zur Erreichung des Haftzwecks oder zur Wahrung der in § 182 enthaltenen Grundsätze notwendig ist, hat das Bundesministerium für Justiz die Zuständigkeit einer anderen Justizanstalt anzuordnen. Eine solche Anordnung kann mit Zustimmung des Beschuldigten auch zur Vermeidung eines Überbelags getroffen werden.
+(3) Ab Beginn des Hauptverfahrens (§ 210 Abs. 2) kann das Bundesministerium für Justiz die Zuständigkeit einer anderen als der nach Abs. 1 bestimmten Justizanstalt innerhalb des Sprengels des zuständigen Oberlandesgerichts anordnen, wenn dies der besseren Auslastung der Vollzugseinrichtungen dient und durch die Überstellung weder eine Beeinträchtigung der Interessen des Angeklagten noch Nachteile für das Strafverfahren zu befürchten sind.
 (4) Vor einer Änderung des Haftortes sind der Beschuldigte, Staatsanwaltschaft und Gericht zu hören; nach der Überstellung sind Staatsanwaltschaft, Gericht und der Verteidiger durch die nunmehr zuständige Justizanstalt unverzüglich zu verständigen.
 (5) Nach Rechtswirksamkeit der Anklage ist der Angeklagte, soweit die Zuständigkeit eines anderen Landesgerichts begründet wird, unverzüglich in die Justizanstalt des nunmehr zuständigen Landesgerichts zu überstellen.
 
