@@ -94,12 +94,12 @@ language_status: "official"
 - 2. ppeak = 112 Pa (entspricht: LC,peak = 135 dB).
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40161233","since":"2014-03-01","amended_by":"BGBl. II Nr. 26/2014"} -->
+<!-- {"label":"§ 5","id":"NOR40172376","since":"2015-07-01","amended_by":"BGBl. II Nr. 186/2015"} -->
 
 **Sonstige besondere Untersuchungen gemäß § 51 ASchG**
 § 5. (1) Arbeitgeber/innen müssen dafür sorgen, daß Arbeitnehmer/innen, die eine Tätigkeit ausüben, bei der sie einer der nachstehenden Einwirkungen ausgesetzt sind, sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der Tätigkeit in regelmäßigen Zeitabständen einer ärztlichen Untersuchung unterziehen können:
 - 1. eindeutig krebserzeugende Arbeitsstoffe im Sinne der Verordnung über Grenzwerte für Arbeitsstoffe sowie über krebserzeugende und fortpflanzungsgefährdende (reproduktionstoxische) Arbeitsstoffe (Grenzwerteverordnung 2011 – GKV 2011),
-- 2. biologische Arbeitsstoffe der Gruppe 2, 3 oder 4 gemäß § 40 Abs. 4 ASchG,
+- 2. biologische Arbeitsstoffe der Gruppe 2, 3 oder 4 gemäß § 40 Abs. 5 ASchG
 - 3. Vibrationen, die einen Auslösewert (Hand-Arm-Vibrationen:ahw,8h = 2,5 m/s2 und Ganzkörper-Vibrationen) aw,8h = 0,5 m/s2) überschreiten,
 - 4. inkohärente künstliche optische Strahlung oder kohärente optische Strahlung (LASER), durch die Expositionsgrenzwerte nach § 3 der Verordnung optische Strahlung – VOPST, BGBl. II Nr. 221/2010 überschritten werden.
 (2) Im Falle des Abs. 1 Z 1 und 2 gilt § 2 Abs. 2 sinngemäß.
@@ -163,7 +163,7 @@ sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der T
 Arbeitnehmer/innen dürfen mit Tätigkeiten, die mit gesundheitsgefährlicher Lärmeinwirkung verbunden sind, auch beschäftigt werden, wenn Tonschwellenaudiogramme im Rahmen der Untersuchungen gemäß § 50 Abs. 2 ASchG von qualifizierten Bediensteten der Träger der Unfallversicherung unter der Verantwortung eines Arztes durchgeführt werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40161237","since":"2014-02-19","amended_by":"BGBl. II Nr. 26/2014"} -->
+<!-- {"label":"§ 11","id":"NOR40172377","since":"2015-07-01","amended_by":"BGBl. II Nr. 186/2015"} -->
 
 **Schlußbestimmungen**
 § 11. (1) § 5 Abs. 3 dieser Verordnung tritt mit 1. Februar 1997 in Kraft.
@@ -181,6 +181,7 @@ Arbeitnehmer/innen dürfen mit Tätigkeiten, die mit gesundheitsgefährlicher L�
 (10) § 4 Abs. 1 und 3, § 8, in Anlage 1 die Tabelle „Einwirkungen nach § 50“ und in Anlage 2 Teil II die Überschrift, jeweils in der Fassung der Verordnung BGBl. II Nr. 22/2006, treten für Arbeitsstätten und auswärtige Arbeitsstellen im Musik- oder Unterhaltungssektor (einschließlich Musikdarbietungen im Gastgewerbe) erst am 15. Februar 2008 in Kraft.
 (11) Der Titel der Verordnung und die § 2 Abs. 1 und 2, § 3 Abs. 1 Z 2, § 3b samt Überschrift, § 6 Abs. 6 und 7, § 6a samt Überschrift, § 7 Abs. 1, § 9, Anlage 1 und Anlage 2 in der Fassung der Verordnung BGBl. II Nr. 224/2007 treten sechs Monate nach dem der Kundmachung folgenden Monatsersten in Kraft. Abs. 10 bleibt unberührt.
 (12) Der Titel der Verordnung und § 2 Abs. 1 Z 9, Z 17 und Z 21, § 2 Abs. 2, 3, 4 und 5, § 3 Abs. 1 Z 1 und Z 3 sowie Abs. 2, § 3b Abs. 2, § 4 Abs. 3, § 5 Abs. 1 Z 1, § 5 Abs. 4, § 6 samt Überschrift, § 6a samt Überschrift, § 8 Abs. 1 Z 2, 3 und 4 sowie Abs. 2 und Anlage 1 und Anlage 2 in der Fassung der Verordnung BGBl. II Nr. 26/2014 treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
+(13) § 5 Abs. 1 Z 2 und die Überschrift in Anlage 2 Teil IV Z 2 in der Fassung BGBl. II Nr. 186/2015 treten mit dem ihrer Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40161238","since":"2014-03-01","amended_by":"BGBl. II Nr. 26/2014"} -->
@@ -235,7 +236,7 @@ ____________________________
 3 Bei zeitlich begrenzten Saisonarbeiten, die kürzer als 1 Jahr dauern.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40161239","since":"2014-03-01","amended_by":"BGBl. II Nr. 26/2014"} -->
+<!-- {"label":"Anl. 2","id":"NOR40172378","since":"2015-07-01","amended_by":"BGBl. II Nr. 186/2015"} -->
 
 **Anlage 2**
 Richtlinien zur Durchführung der ärztlichen Untersuchungen
@@ -1818,7 +1819,7 @@ Blut:
 * Blutbild (Hämoglobin, Leukozyten, Erythrozyten, Thrombozyten, Differentialblutbild, MCV)
 **d. Zeitabstand:**
 Der empfohlene Zeitabstand zwischen den Untersuchungen beträgt fünf Jahre.
-**2. Einwirkung durch BIOLOGISCHE ARBEITSSTOFFE der Risikogruppen 2, 3 oder 4 (§ 40 Abs. 4 ASchG)**
+**2. Einwirkung durch BIOLOGISCHE ARBEITSSTOFFE der Risikogruppen 2, 3 oder 4 (§ 40 Abs. 5 ASchG)**
 **a. Allgemeine Anamnese, Beschwerden:**
 Es ist besonders zu achten auf:
 chronische Erkrankungen, die die Abwehrmechanismen des Körpers nachhaltig schwächen (z. B.
@@ -1987,10 +1988,10 @@ Männer: n = 4.928, 18 – 90 Jahre, 1,44 – 2,00 m
 | r2 | se |
 | FVC | = -11.606 + 8172H – 0.0339 A x H + 1.2869 In(A) | 0.594 | 0.628 |
 | FEV1 | = -8.125 + 6.212H – 0.0300 A x H + 0.9770 In(A) | 0.611 | 0.533 |
-| /Dokumente/Bundesnormen/NOR40161239/hauptdokument.img1is.png | = 1.798 + 2.311 In(H) + 0.0159A – 0,000248A2 | 0.312 | 0.269 |
-| /Dokumente/Bundesnormen/NOR40161239/hauptdokument.img2is.png | = 1.581 + 1.854 In(H) + 0.0213A – 0.000283A2 | 0.193 | 0.300 |
-| /Dokumente/Bundesnormen/NOR40161239/hauptdokument.img3is.png | = 1.490 + 1.290 In(H) + 0.0125A – 0.000218A2 | 0.206 | 0.314 |
-| /Dokumente/Bundesnormen/NOR40161239/hauptdokument.img4is.png | = 1.314 + 0.898In(H) – 0.0083A – 0.000026A2 | 0.396 | 0.231 |
+| /Dokumente/Bundesnormen/NOR40172378/hauptdokument.img1is.png | = 1.798 + 2.311 In(H) + 0.0159A – 0,000248A2 | 0.312 | 0.269 |
+| /Dokumente/Bundesnormen/NOR40172378/hauptdokument.img2is.png | = 1.581 + 1.854 In(H) + 0.0213A – 0.000283A2 | 0.193 | 0.300 |
+| /Dokumente/Bundesnormen/NOR40172378/hauptdokument.img3is.png | = 1.490 + 1.290 In(H) + 0.0125A – 0.000218A2 | 0.206 | 0.314 |
+| /Dokumente/Bundesnormen/NOR40172378/hauptdokument.img4is.png | = 1.314 + 0.898In(H) – 0.0083A – 0.000026A2 | 0.396 | 0.231 |
 | FEV1%FVC | = 101.99 – 1.191H2 – 3.962 In(A) | 0.257 | 5.45 |
 | TLC = (1.134 + 0.0053A)VC | se = 1.36se(VC) |
 **TABELLE 2**
@@ -1999,10 +2000,10 @@ Frauen: n= 6.633, 16 – 90 Jahre, 1,40 – 1,90 m
 | r2 | se |
 | FVC | = -10. 815 + 6.640H – 0.0408 A x H + 1.7293 In(A) | 0.658 | 0.450 |
 | FEV1 | = -6.995 +5.174H – 0.0314A x H + 1.0251 In (A) | 0.711 | 0.384 |
-| /Dokumente/Bundesnormen/NOR40161239/hauptdokument.img5is.png | = 1.832 + 1.838 In(H) + 0.0078A – 0.000172A2 | 0.391 | 0.236 |
-| /Dokumente/Bundesnormen/NOR40161239/hauptdokument.img6is.png | = 1.779 + 1.421 In(H) + 0.0096A – 0.000179A2 | 0.295 | 0.247 |
-| /Dokumente/Bundesnormen/NOR40161239/hauptdokument.img7is.png | = 1.561 + 1.177 In(H) + 0.0045A – 0.000140A2 | 0.304 | 0.268 |
-| /Dokumente/Bundesnormen/NOR40161239/hauptdokument.img8is.png | = 1.372 + 0.938 In(H) – 0.0152A – 0.000036A2 | 0.545 | 0.212 |
+| /Dokumente/Bundesnormen/NOR40172378/hauptdokument.img5is.png | = 1.832 + 1.838 In(H) + 0.0078A – 0.000172A2 | 0.391 | 0.236 |
+| /Dokumente/Bundesnormen/NOR40172378/hauptdokument.img6is.png | = 1.779 + 1.421 In(H) + 0.0096A – 0.000179A2 | 0.295 | 0.247 |
+| /Dokumente/Bundesnormen/NOR40172378/hauptdokument.img7is.png | = 1.561 + 1.177 In(H) + 0.0045A – 0.000140A2 | 0.304 | 0.268 |
+| /Dokumente/Bundesnormen/NOR40172378/hauptdokument.img8is.png | = 1.372 + 0.938 In(H) – 0.0152A – 0.000036A2 | 0.545 | 0.212 |
 | FEV1%FVC | = 118.993 – 3.0320H2 – 6.9053 In(A) | 0.249 | 5.318 |
 | TLC = (1.2413 + 0.0036A)VC | se 136se (VC) |
 | H = Größe [m], A = Alter[J] |
