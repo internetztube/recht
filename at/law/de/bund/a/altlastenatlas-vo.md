@@ -94,7 +94,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 1.6.2005 |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40164045","since":"2014-07-25","amended_by":"BGBl. II Nr. 188/2014"} -->
+<!-- {"label":"Anl. 2","id":"NOR40170538","since":"2015-07-01","amended_by":"BGBl. II Nr. 110/2015"} -->
 
 **Anhang 2**
 | Kärnten |
@@ -312,11 +312,12 @@ language_status: "official"
 | Bezirk: | Villach-Land |
 | Gemeinde: | Finkenstein am Faaker See |
 | Katastralgemeinde: | Fürnitz (75413) |
-| Grundstücksnummern: | 96, 98/1, 111/1, 103/1, .239, .240, 256 |
+| Grundstücksnummern*): | 96, 98/1, 111/1, 111/4, 103/1, .239, .240, 256 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 10.4.2009 |
 | Prioritätenklasse: | 2 |
 | Datum der Prioritätenklassifizierung: | 10.4.2009 |
+| *) Mit der Verordnung BGBl. II Nr. 110/2015 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 111/4 wurde ergänzt. |
 | ALTLAST K28: Jungfer Akkumulatorenfabrik |
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Klagenfurt-Land Feistritz im Rosental Feistritz im Rosental (72001) .49/1, .49/2, .51/1, .51/2, .53, .56, .57, 514/1, 517/1, 518/1, 518/2, 518/3, 521/1, 525/1, 527, 549/30, 733 |
 | Art der Altlast: | Altstandort |
@@ -337,7 +338,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 1.1.2014 |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40168746","since":"2015-02-15","amended_by":"BGBl. II Nr. 18/2015"} -->
+<!-- {"label":"Anl. 3","id":"NOR40170539","since":"2015-07-01","amended_by":"BGBl. II Nr. 110/2015"} -->
 
 **Anhang 3**
 | Niederösterreich |
@@ -486,18 +487,18 @@ language_status: "official"
 | Katastralgemeinde: | Purgstall (22125) |
 | Grundstücksnummern: | 589/6 |
 | Katastralgemeinde: | Petzelsdorf (22123) |
-| Grundstücksnummern: | 213, 214, 240/2 |
+| Grundstücksnummern*): | 213, 240/2, 240/3 |
 | Art der Altlast: | Altablagerung |
 | Datum der Altlastausweisung: | 11.1.1993 |
 | Prioritätenklasse: | 3 |
 | Datum der Prioritätenklassifizierung: | 1.4.1993 |
+| *) Mit der Verordnung BGBl. II Nr. 110/2015 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 111/4 wurde ergänzt. |
 | ALTLAST N20: Raffinerie Vösendorf |
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern *): | Mödling Vösendorf Vösendorf (16126) 878/5, 878/10, 878/11, 878/12 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Mödling Vösendorf Vösendorf (16126) 878/5, 878/10, 878/11, 878/12 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 22.4.1993 |
-| Prioritätenklasse: | 2 |
-| Datum der Prioritätenklassifizierung: | 2.2.2000 |
-| *) Mit der Verordnung BGBl. II Nr. 113/2011 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern .310, .785, 878/3 wurden gestrichen. |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 1.7.2015 |
 | ALTLAST N21: VOEST-Schredderanlage Laxenburg |
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Mödling Laxenburg Laxenburg (16117) 455/3 |
 | Art der Altlast: | Altstandort |
@@ -834,11 +835,11 @@ language_status: "official"
 | Bezirk: | Krems an der Donau |
 | Gemeinde: | Krems an der Donau |
 | Katastralgemeinde: | Krems (12114) |
-| Grundstücksnummern: | 3369/10, 3395/2, 3503, 3504, 3505 |
+| Grundstücksnummern: | 3395/2, 3503, 3504/1, 3504/2, 3504/3, 3505 |
 | Art der Altlast: | Altablagerung |
 | Datum der Altlastausweisung: | 15.9.2007 |
-| Prioritätenklasse: | 2 |
-| Datum der Prioritätenklassifizierung: | 15.9.2007 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 1.7.2015 |
 | ALTLAST N62: Deponie MA 48 – Eisenbahndreieck |
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Wien-Umgebung Gerasdorf bei Wien Gerasdorf (01708) 742/2, 743/1, 748/2, 769/1, 775/2, 776/1, 782/2, 783/1, 783/3, 810/2 |
 | Art der Altlast: | Altablagerung |
@@ -937,7 +938,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 15.2.2015 |
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40164047","since":"2014-07-25","amended_by":"BGBl. II Nr. 188/2014"} -->
+<!-- {"label":"Anl. 4","id":"NOR40170540","since":"2015-07-01","amended_by":"BGBl. II Nr. 110/2015"} -->
 
 **Anhang 4**
 | Oberösterreich |
@@ -1560,8 +1561,8 @@ language_status: "official"
 | Grundstücksnummern: | 867/1 |
 | Art der Altlast: | Altablagerung |
 | Datum der Altlastausweisung: | 1.3.2008 |
-| Prioritätenklasse: | 3 |
-| Datum der Prioritätenklassifizierung: | 1.3.2008 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 1.7.2015 |
 | ALTLAST O75: Schlammteiche Vogl |
 | Bezirk: | Braunau/Inn |
 | Gemeinde: | Mattighofen |
@@ -2053,7 +2054,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 1.8.2014 |
 
 ## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR40168749","since":"2015-02-15","amended_by":"BGBl. II Nr. 18/2015"} -->
+<!-- {"label":"Anl. 9","id":"NOR40170541","since":"2015-07-01","amended_by":"BGBl. II Nr. 110/2015"} -->
 
 **Anhang 9**
 | Wien |
@@ -2212,8 +2213,8 @@ language_status: "official"
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Liesing Wien, Liesing Atzgersdorf (01801) 347 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 15.3.2007 |
-| Prioritätenklasse: | - |
-| Datum der Prioritätenklassifizierung: | - |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 1.7.2015 |
 | ALTLAST W25: Apparatebau Kravaric |
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Liesing Wien, Liesing Atzgersdorf (01801) 384 |
 | Art der Altlast: | Altstandort |
