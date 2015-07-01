@@ -463,10 +463,10 @@ Ich schwöre, daß ich die in der Republik Österreich geltende Rechtsordnung un
 (3) Das Wahlrecht ist durch Übergabe der in ein zur Verfügung gestelltes Wahlkuvert gesteckten amtlichen Stimmzettel an die Wahlkommission auszuüben. Die Richter derjenigen Bezirksgerichte, die nicht im selben Amtsgebäude wie der Gerichtshof erster Instanz untergebracht sind, haben am Wahltag die amtlichen Stimmzettel in verschlossenen Wahlkuverts dem Vorsteher des Bezirksgerichtes zu übergeben, der die ungeöffneten Kuverts mit einem Verzeichnis der Richter, die das Stimmrecht ausgeübt haben, unverzüglich der Wahlkommission vorzulegen hat.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12107805","since":"1995-10-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 40","id":"NOR40171950","since":"2015-07-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Stimmzettel**
-§ 40. Unmittelbar nach Ablauf der Einspruchsfrist (§ 38 Abs. 3) ist den wahlberechtigten Richtern je ein amtlicher Stimmzettel nach dem Muster in der Anlage 1 samt einem Wahlkuvert nachweislich zuzustellen. Bei den Gerichtshöfen, bei denen fünf Wahlmitglieder und zehn Ersatzmitglieder zu wählen sind, ist ein Stimmzettel nach dem Muster in der Anlage 2 zuzustellen.
+§ 40. Unmittelbar nach Ablauf der Einspruchsfrist (§ 38 Abs. 3) ist den wahlberechtigten Richtern je ein amtlicher Stimmzettel nach dem Muster in der Anlage 1 samt einem Wahlkuvert nachweislich zuzustellen. Bei den Gerichtshöfen, bei denen fünf Wahlmitglieder und fünfzehn Ersatzmitglieder zu wählen sind, ist ein Stimmzettel nach dem Muster in der Anlage 2 zuzustellen.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12107806","since":"1995-10-01","amended_by":"BGBl. Nr. 507/1994"} -->
@@ -483,10 +483,10 @@ Ich schwöre, daß ich die in der Republik Österreich geltende Rechtsordnung un
 § 42. Die Wahlkommission hat die Abgabe des Stimmzettels im Verzeichnis der Wahlberechtigten festzuhalten, nach Schluß der Wahl die auf die einzelnen Richter entfallenden Wahlpunkte zu zählen und die Zahl der Wahlpunkte in der über den Wahlvorgang aufzunehmenden Niederschrift ersichtlich zu machen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12107807","since":"1995-10-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 43","id":"NOR40171951","since":"2015-07-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Wertung der Wahlpunkte**
-§ 43. Gewählt sind die Richter mit den drei höchsten Punktezahlen. Die sechs Richter mit den nächstniedrigeren Punktezahlen sind als Ersatzmitglieder gewählt. Sind bei einem Gerichtshof fünf Wahlmitglieder zu wählen, so sind die Richter mit den fünf höchsten Punktezahlen gewählt; die zehn Richter mit den nächstniedrigeren Punktezahlen sind Ersatzmitglieder.
+§ 43. Gewählt sind die Richter mit den drei höchsten Punktezahlen. Die neun Richter mit den nächstniedrigeren Punktezahlen sind als Ersatzmitglieder gewählt. Sind bei einem Gerichtshof fünf Wahlmitglieder zu wählen, so sind die Richter mit den fünf höchsten Punktezahlen gewählt; die fünfzehn Richter mit den nächstniedrigeren Punktezahlen sind Ersatzmitglieder.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12107808","since":"1995-10-01","amended_by":"BGBl. Nr. 507/1994"} -->
@@ -746,10 +746,10 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 (7) Die Ausübung einer aus den Gründen des Abs. 2 unzulässigen Nebenbeschäftigung ist von der Dienstbehörde unverzüglich mit schriftlicher Weisung zu untersagen.
 
 ## § 63a
-<!-- {"label":"§ 63a","id":"NOR12106087","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
+<!-- {"label":"§ 63a","id":"NOR40171952","since":"2015-07-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Nebentätigkeit**
-§ 63a. (1) Nebentätigkeit ist jede dem Richter ohne unmittelbaren Zusammenhang mit seinen dienstlichen Aufgaben in der Rechtsprechung und der Justizverwaltung übertragene weitere Tätigkeit, für die das Richteramt gesetzliche Voraussetzung ist.
+§ 63a. (1) Nebentätigkeit ist jede dem Richter ohne unmittelbaren Zusammenhang mit seinen dienstlichen Aufgaben in der Rechtsprechung und der Justizverwaltung übertragene weitere Tätigkeit für den Bund sowie Tätigkeiten, für die das Richteramt gesetzliche Voraussetzung ist.
 (2) Soweit eine Nebentätigkeit nicht durch die Dienstbehörde des Richters übertragen wird, ist vor Übertragung die Zustimmung der Dienstbehörde einzuholen. Ohne diese Zustimmung ist die Ausübung einer solchen Nebentätigkeit unzulässig. Ebenso ist die Zustimmung der Dienstbehörde erforderlich, wenn die Nebentätigkeit während der Zeit einer Herabsetzung der Auslastung oder einer Teilauslastung ausgeübt werden soll.
 (3) Die Zustimmung ist zu versagen, wenn von der Dienstbehörde wahrzunehmende Interessen beeinträchtigt werden.
 (4) Eine Vergütung nach § 25 Abs. 1 des Gehaltsgesetzes 1956 gebührt dem Richter nur insoweit, als die Nebentätigkeit für den Bund ausgeübt wird.
@@ -1427,7 +1427,7 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 § 100a. Beim Ausscheiden aus dem Dienstverhältnis ist der Richterin oder dem Richter ein schriftliches Zeugnis über die Dauer und die Art ihrer oder seiner Dienstleistung auszustellen.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40134089","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 101","id":"NOR40171960","since":"2015-07-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **2. TEIL**
 **Disziplinarrecht**
@@ -1435,7 +1435,7 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 **Bestrafung von Pflichtverletzungen**
 **Verhängung von Disziplinarstrafen**
 § 101. (1) Über den Richter, der seine Standes- oder Amtspflichten verletzt, ist eine Disziplinarstrafe zu verhängen, wenn die Pflichtverletzung mit Rücksicht auf die Art oder Schwere der Verfehlung, auf die Wiederholung oder auf andere erschwerende Umstände ein Dienstvergehen darstellt.
-(2) Bei Bestimmung der Disziplinarstrafe ist im einzelnen Fall auf die Schwere des Dienstvergehens und die daraus entstandenen Nachteile sowie auf den Grad des Verschuldens und das gesamte bisherige Verhalten des Richters Bedacht zu nehmen.
+(2) Bei Bestimmung der Disziplinarstrafe ist im einzelnen Fall auf die Schwere des Dienstvergehens und die daraus entstandenen Nachteile sowie auf den Grad des Verschuldens und das gesamte bisherige Verhalten des Richters Bedacht zu nehmen. Das Disziplinargericht darf die Abstattung einer Geldstrafe in höchstens 36 Monatsraten bewilligen.
 (3) Vom Ausspruch über die Verhängung einer Disziplinarstrafe kann abgesehen werden, wenn dies ohne Verletzung dienstlicher Interessen möglich ist und nach den Umständen des Falles und nach der Persönlichkeit des Richters angenommen werden kann, daß ein Schuldspruch allein genügen wird, den Richter von weiteren Verfehlungen abzuhalten. Wird der Richter eines vor Ablauf von drei Jahren ab Rechtskraft dieses Erkenntnisses begangenen weiteren Dienstvergehens für schuldig erkannt, so ist bei der Bemessung der Strafe der früher gefällte Schuldspruch zu berücksichtigen, sofern das Dienstvergehen auf der gleichen schädigenden Neigung beruht.
 (4) Einer Pflichtverletzung nach Abs. 1 sind gleichzuhalten
 - 1. eine in einem früheren öffentlich-rechtlichen Dienst- oder Ausbildungsverhältnis begangene Pflichtverletzung und
@@ -2593,10 +2593,10 @@ Es beträgt:
 - 2. dem Ersten Stellvertreter des Leiters der WKStA in der Gehaltsgruppe St 2 eine Dienstzulage gemäß § 192 Z 2, in der Gehaltsgruppe II ein Zuschlag zur Dienstzulage gemäß § 199 Abs. 5 Z 2.
 
 ## § 205
-<!-- {"label":"§ 205","id":"NOR40093776","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 205","id":"NOR40171962","since":"2015-07-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Staatsanwälte im Bundesministerium für Justiz**
-§ 205. (1) In der Zentralstelle des Bundesministeriums für Justiz können die Planstellen der Verwendungsgruppe A 1 nach Maßgabe der folgenden Zuordnung mit Staatsanwälten besetzt werden:
+§ 205. (1) In der Zentralstelle des Bundesministeriums für Justiz können die Planstellen der Verwendungsgruppe A 1, soweit im Folgenden nichts anderes bestimmt ist, nach Maßgabe der folgenden Zuordnung mit Staatsanwältinnen oder Staatsanwälten besetzt werden; im Bereich der Generaldirektion für den Strafvollzug und den Vollzug freiheitsentziehender Maßnahmen (Sektion II) können diese Planstellen mit jenen Staatsanwältinnen oder Staatsanwälten besetzt werden, die zum Stichtag 1.1.2013 auf A 1-Planstellen in der Vollzugsdirektion bzw. der Abteilung III/1 in der Zentralstelle tätig waren:
 - 1. Funktionsgruppe 6: Leitender Staatsanwalt nach § 192 Z 4 oder nach § 199 Abs. 2 Z 3,
 - 2. Funktionsgruppe 5: Leitender Staatsanwalt nach § 192 Z 3 oder nach § 199 Abs. 2 Z 2,
 - 3. Funktionsgruppe 4: Oberstaatsanwalt,
@@ -2609,10 +2609,10 @@ Es beträgt:
 (6) § 175 ist auf Staatsanwälte, die auf Planstellen im Bundesministerium für Justiz ernannt sind, nicht anzuwenden.
 
 ## § 206
-<!-- {"label":"§ 206","id":"NOR40159755","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 206","id":"NOR40171963","since":"2015-07-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Ergänzende Bestimmungen**
-§ 206. Im Übrigen ist der Allgemeine Teil des BDG 1979 mit Ausnahme des 5. Unterabschnitts und 5a. Unterabschnitts des 6. Abschnitts, des 7. und des 8. Abschnitts sinngemäß anzuwenden. Nicht anzuwenden sind die §§ 4, 4a, 22, 43, 53a, 65 und 78e BDG 1979.
+§ 206. Im Übrigen ist der Allgemeine Teil des BDG 1979 mit Ausnahme des 5. Unterabschnitts und 5a. Unterabschnitts des 6. Abschnitts, des 7. und des 8. Abschnitts sinngemäß anzuwenden. Nicht anzuwenden sind die §§ 4, 4a, 22, 43, 43a, 53a, 65 und 78e BDG 1979.
 
 ## § 207
 <!-- {"label":"§ 207","id":"NOR40159756","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
@@ -2959,14 +2959,53 @@ Soweit in gesetzlichen Vorschriften auf den Dienstrang der Richter Bezug genomme
 (2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12094736","since":"1962-05-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40171968","since":"2015-07-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
-**Anlage**
-**Muster eines amtlichen Stimmzettels für die Wahl von drei Mitgliedern und drei Ersatzmännern.**
-| Reihung | Name des Richters | Punkte |
-| 1 | 6 |
-| 2 | 5 |
-| 3 | 4 |
-| 4 | 3 |
-| 5 | 2 |
-| 6 | 1 |
+**Anlage 1:**
+**MUSTER**
+**Amtlicher Stimmzettel**
+**für die Personalsenatswahl**
+**(bei drei Wahlmitgliedern und neun Ersatzmitgliedern)**
+| Reihung | Name der Richterin oder des Richters | Punkte |
+| 1 | 12 |
+| 2 | 11 |
+| 3 | 10 |
+| 4 | 9 |
+| 5 | 8 |
+| 6 | 7 |
+| 7 | 6 |
+| 8 | 5 |
+| 9 | 4 |
+| 10 | 3 |
+| 11 | 2 |
+| 12 | 1 |
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40171969","since":"2015-07-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+
+**Anlage 2:**
+**MUSTER**
+**Amtlicher Stimmzettel**
+**für die Personalsenatswahl**
+**(bei fünf Wahlmitgliedern und fünfzehn Ersatzmitgliedern)**
+| Reihung | Name der Richterin oder des Richters | Punkte |
+| 1 | 20 |
+| 2 | 19 |
+| 3 | 18 |
+| 4 | 17 |
+| 5 | 16 |
+| 6 | 15 |
+| 7 | 14 |
+| 8 | 13 |
+| 9 | 12 |
+| 10 | 11 |
+| 11 | 10 |
+| 12 | 9 |
+| 13 | 8 |
+| 14 | 7 |
+| 15 | 6 |
+| 16 | 5 |
+| 17 | 4 |
+| 18 | 3 |
+| 19 | 2 |
+| 20 | 1“ |
