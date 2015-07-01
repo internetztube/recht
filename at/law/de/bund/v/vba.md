@@ -13,11 +13,11 @@ language_status: "official"
 # Verordnung biologische Arbeitsstoffe
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12115740","since":"1998-11-01"} -->
+<!-- {"label":"§ 1","id":"NOR40172372","since":"2015-07-01","amended_by":"BGBl. II Nr. 186/2015"} -->
 
 **Anwendungsbereich und Begriffsbestimmungen**
-§ 1. (1) Diese Verordnung gilt für die Verwendung (§ 2 Abs. 6 ASchG) von biologischen Arbeitsstoffen (§ 40 Abs. 4 ASchG) einschließlich unkonventioneller Agenzien, die mit transmissiblen spongiformen Enzephalopathien assoziiert sind.
-(2) Im Sinne des § 40 Abs. 4 ASchG sind
+§ 1. (1) Diese Verordnung gilt für die Verwendung (§ 2 Abs. 6 ASchG) von biologischen Arbeitsstoffen § 40 Abs. 5 ASchG) einschließlich unkonventioneller Agenzien, die mit transmissiblen spongiformen Enzephalopathien assoziiert sind.
+(2) Im Sinne des § 40 Abs. 5 ASchG sind
 - 1. Mikroorganismen: alle zellularen oder nichtzellularen mikrobiologischen Einheiten, die zur Vermehrung oder zur Weitergabe von genetischem Material fähig sind;
 - 2. Zellkulturen: in-vitro-Vermehrungen von aus vielzelligen Organismen isolierten Zellen.
 (3) Beabsichtigte Verwendung im Sinne dieser Verordnung liegt vor, wenn der Zweck einer Tätigkeit oder eines Arbeitsverfahrens die Verwendung eines oder mehrerer biologischer Arbeitsstoffe ist, wie insbesondere
@@ -26,17 +26,17 @@ language_status: "official"
 (4) Unbeabsichtigte Verwendung im Sinne dieser Verordnung liegt vor, wenn keine beabsichtigte Verwendung vorliegt, es aber offenkundig ist oder die Ermittlung und Beurteilung der Gefahren nach § 41 ASchG ergeben hat, daß eine Tätigkeit oder ein Arbeitsverfahren zu einer Exposition gegenüber einem oder mehreren biologischen Arbeitsstoffen führen kann.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12115741","since":"1998-11-01"} -->
+<!-- {"label":"§ 2","id":"NOR40172373","since":"2015-07-01","amended_by":"BGBl. II Nr. 186/2015"} -->
 
 **Zuordnung zu Risikogruppen bei beabsichtigter Verwendung**
-§ 2. (1) Bei beabsichtigter Verwendung haben Arbeitgeber/innen die biologischen Arbeitsstoffe entsprechend ihrem Infektionsrisiko einer der vier Risikogruppen nach § 40 Abs. 4 Z 1 bis 4 ASchG zuzuordnen.
+§ 2. (1) Bei beabsichtigter Verwendung haben Arbeitgeber/innen die biologischen Arbeitsstoffe entsprechend ihrem Infektionsrisiko einer der vier Risikogruppen nach § 40 Abs. 5 Z 1 bis 4 ASchG zuzuordnen.
 (2) Die Zuordnung nach Abs. 1 hat gemäß den Organismenlisten (Anhang 2) zu erfolgen.
-(3) Sofern ein biologischer Arbeitsstoff in den Organismenlisten (Anhang 2) nicht enthalten ist, hat die Zuordnung nach Abs. 1 nach dem Stand von Wissenschaft und Technik, unter Beachtung der Kriterien gemäß § 40 Abs. 4 Z 1 bis 4 ASchG zu erfolgen. Bei dieser Zuordnung können national oder international anerkannte Listen der EU-Mitgliedstaaten herangezogen werden, die eine Einstufung biologischer Arbeitsstoffe in Risikogruppen im Sinne des § 40 Abs. 4 Z 1 bis 4 ASchG enthalten.
+(3) Sofern ein biologischer Arbeitsstoff in den Organismenlisten (Anhang 2) nicht enthalten ist, hat die Zuordnung nach Abs. 1 nach dem Stand von Wissenschaft und Technik, unter Beachtung der Kriterien gemäß § 40 Abs. 5 Z 1 bis 4 ASchG zu erfolgen. Bei dieser Zuordnung können national oder international anerkannte Listen der EU-Mitgliedstaaten herangezogen werden, die eine Einstufung biologischer Arbeitsstoffe in Risikogruppen im Sinne des § 40 Abs. 5 Z 1 bis 4 ASchG enthalten.
 (4) Ist die Zuordnung eines biologischen Arbeitsstoffes nicht eindeutig möglich, ist er der höchsten der in Betracht kommenden Risikogruppen zuzuordnen.
 (5) Viren, die bereits beim Menschen isoliert, aber noch nicht in der Organismenliste (Anhang 2) eingestuft sind, sind mindestens der Risikogruppe 2 zuzuordnen, es sei denn, das Virus ist in einer Liste im Sinne des Abs. 3 in Risikogruppe 1 eingestuft.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12115742","since":"1998-11-01"} -->
+<!-- {"label":"§ 3","id":"NOR40172374","since":"2015-07-01","amended_by":"BGBl. II Nr. 186/2015"} -->
 
 **Ermittlung und Beurteilung der Gefahren bei beabsichtigter Verwendung**
 § 3. Bei der Ermittlung und Beurteilung der Gefahren sind zu berücksichtigen:
@@ -44,7 +44,7 @@ language_status: "official"
 - 2. Art und Häufigkeit der Tätigkeit;
 - 3. mögliche Infektionswege, zB durch Inhalation von Aerosolen oder Staub, durch direkten oder indirekten Haut- oder Schleimhautkontakt, durch Verletzungen oder Bisse, durch orale Aufnahme;
 - 4. die aus der Arbeit der Arbeitnehmer/innen resultierenden möglichen allergieauslösenden oder toxigenen Wirkungen;
-- 5. Informationen im Sinne des § 41 Abs. 3 ASchG über mögliche oder tatsächlich aufgetretene Erkrankungen, die auf die Verwendung von biologischen Arbeitsstoffen zurückzuführen sind oder sein könnten;
+- 5. Informationen im Sinne des § 41 Abs. 2 ASchG über mögliche oder tatsächlich aufgetretene Erkrankungen, die auf die Verwendung von biologischen Arbeitsstoffen zurückzuführen sind oder sein könnten;
 - 6. die Ungewißheit hinsichtlich des Vorhandenseins von sowie die Gefährdung durch biologische Arbeitsstoffe, die im Organismus menschlicher Patienten oder von Tieren oder in den von Menschen oder Tieren stammenden Proben, Ausscheidungen oder Abfällen vorhanden sind oder sein könnten.
 
 ## § 4
@@ -196,7 +196,7 @@ language_status: "official"
 - 5. mit „spp“: wenn andere Arten als humanpathogen bekannt sind.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12115753","since":"1998-11-01"} -->
+<!-- {"label":"§ 14","id":"NOR40172375","since":"2015-07-01","amended_by":"BGBl. II Nr. 186/2015"} -->
 
 **Schlußbestimmungen**
 § 14. (1) Gemäß § 95 Abs. 1 ASchG wird festgestellt, daß die Behörde von den Bestimmungen dieser Verordnung, mit Ausnahme jener des § 9 Abs. 1, keine Ausnahme zulassen darf.
@@ -211,6 +211,7 @@ language_status: "official"
 - 1. bei beabsichtigter Verwendung: die in § 3, § 5 Abs. 4, § 7 Abs. 3, § 9 Abs. 4 und 5, § 11 Abs. 1 Z 4 und 5 und § 12 Abs. 2 Z 1 dieser Verordnung vorgesehenen Verpflichtungen;
 - 2. bei unbeabsichtigter Verwendung: die in § 4, § 5 Abs. 4, § 7 Abs. 3, § 10 und § 12 Abs. 2 Z 1 dieser Verordnung vorgesehenen Verpflichtungen.
 (6) Diese Verordnung tritt am 1. November 1998 in Kraft.
+(7) § 1 Abs. 1 und Abs. 2, § 2 Abs. 1 und Abs. 3 sowie § 3 Z 5 in der Fassung BGBl. II Nr. 186/2015 treten mit dem ihrer Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12115754","since":"1998-11-01"} -->
