@@ -13,12 +13,11 @@ language_status: "official"
 # Hufschmied/in-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40118968","since":"2010-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR40170536","since":"2015-07-01","amended_by":"BGBl. II Nr. 117/2015"} -->
 
 **Lehrberuf Hufschmied/in**
-§ 1. (1) Der Lehrberuf Hufschmied/in ist mit einer Lehrzeit von drei Jahren als Ausbildungsversuch eingerichtet.
-(2) In die Ausbildung im Lehrberuf Hufschmied/in kann bis zum Ablauf des 30. Juni 2016 eingetreten werden.
-(3) Die in dieser Verordnung gewählten Begriffe schließen jeweils die männliche und weibliche Form ein.
+§ 1. (1) Der Lehrberuf Hufschmied/in ist mit einer Lehrzeit von drei Jahren eingerichtet.
+(2) Die in dieser Verordnung gewählten Begriffe schließen jeweils die männliche und weibliche Form ein.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40118969","since":"2010-07-01"} -->
@@ -185,14 +184,8 @@ language_status: "official"
 (2) Wenn bis zu drei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die Wiederholungs-prüfung auf die mit „Nicht genügend“ bewerteten Gegenstände zu beschränken.
 (3) Wenn mehr als drei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen.
 
-## § 12
-<!-- {"label":"§ 12","id":"NOR40118979","since":"2010-07-01"} -->
-
-**Evaluierung**
-§ 12. Die Zweckmäßigkeit der Ausbildung im Lehrberuf Hufschmied/Hufschmiedin ist unter Heranziehung eines Berufsforschungsinstitutes zu evaluieren. Der Bundes-Berufsausbildungsbeirat hat bis zum 30. Juni 2015 ein Gutachten (Befund, Motivenbericht und Schlussfolgerungen) über die Überführung des Lehrberufes Hufschmied/in in die Regelausbildung an den Bundesminister für Wirtschaft, Familie und Jugend zu erstatten. Sofern bei der Erarbeitung eines Gutachtens keine Stimmeneinhelligkeit zustande kommt, ist gemäß § 31 Abs. 7 BAG vorzugehen.
-
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40118980","since":"2010-07-01"} -->
+<!-- {"label":"§ 13","id":"NOR40170537","since":"2015-07-01","amended_by":"BGBl. II Nr. 117/2015"} -->
 
 **Schlussbestimmungen**
-§ 13. Diese Verordnung tritt mit 1. Juli 2010 in Kraft.
+§ 12. Diese Verordnung tritt mit 1. Juli 2010 in Kraft.
