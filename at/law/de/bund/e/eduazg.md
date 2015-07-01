@@ -38,13 +38,13 @@ des Dienststandes von der für den betreffenden Bediensteten zuständigen Dienst
 § 2a. Für eine besonders herausragende Leistung in einem örtlichen, zeitlichen und ursächlichen Zusammenhang mit seiner unmittelbaren Ausübung der exekutivdienstlichen Pflichten bei Aufsuchen der Gefahr oder des Verbleibens im Gefahrenbereich, obwohl eine derartige Leistung in zumutbarer Weise von Bediensteten nicht zu erwarten war, kann das EDZ unabhängig von § 1 Abs. 1 als Abzeichen für besondere Tapferkeit im Dienst an Angehörige des Wachkörpers Bundespolizei oder der Justizwache von der mit der Leitung jenes Bundesministeriums betrauten Bundesministerin verliehen werden, dessen Personalstand der betreffende Bedienstete angehört, sofern für diese Leistung nicht eine andere sichtbare Auszeichnung verliehen werden kann. Eine mehrmalige Verleihung ist möglich.
 
 ## § 2b
-<!-- {"label":"§ 2b","id":"NOR40153528","since":"2013-09-01","amended_by":"BGBl. I Nr. 153/2013"} -->
+<!-- {"label":"§ 2b","id":"NOR40168027","since":"2015-07-01","amended_by":"BGBl. I Nr. 13/2015"} -->
 
 § 2b. (1) Als Anerkennung für besondere Verdienste, insbesondere für
 - 1. besonderen persönlichen Einsatz bei der Rettung von Menschen aus Not oder
 - 2. andere besonders herausragende Verdienste bei Hilfseinsätzen unter besonders physischer oder psychischer Beanspruchung
 kann das Anerkennungszeichen des Bundesministeriums für Inneres oder des Bundesministeriums für Justiz verliehen werden, sofern für diese Leistung nicht eine andere sichtbare Auszeichnung verliehen werden kann.
-(2) Die Verleihung des Anerkennungszeichens obliegt im Bereich des Bundesministeriums für Inneres jenem Landespolizeidirektor, in dessen Wirkungsbereich die anerkennungswürdige Leistung vollbracht wurde, im Bereich des Bundesministeriums für Justiz dem Leiter der Vollzugsdirektion. Eine mehrmalige Verleihung ist möglich.
+(2) Die Verleihung des Anerkennungszeichens obliegt im Bereich des Bundesministeriums für Inneres jenem Landespolizeidirektor, in dessen Wirkungsbereich die anerkennungswürdige Leistung vollbracht wurde, im Bereich des Bundesministeriums für Justiz dem Bundesminister für Justiz. Eine mehrmalige Verleihung ist möglich.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12061479","since":"1985-12-01"} -->
