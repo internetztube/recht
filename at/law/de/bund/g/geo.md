@@ -159,7 +159,7 @@ language_status: "official"
 (3) Die Bestimmungen der Abs. 1 und 2 finden keine Anwendung, sofern Geschäftsstücke zu den Personalakten (§ 520) oder Akten über Dienstgerichts- und Disziplinarangelegenheiten (§ 519) gehören.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40159478","since":"2014-01-01","amended_by":"BGBl. II Nr. 469/2013"} -->
+<!-- {"label":"§ 12","id":"NOR40171600","since":"2015-07-01","amended_by":"BGBl. II Nr. 164/2015"} -->
 
 **Standesausweise**
 § 12. (1) Über jeden Richter, Beamten im richterlichen Vorbereitungsdienst, sonstigen Beamten und provisorischen Beamten sowie Vertragsbediensteten ist ein Standesausweis in der erforderlichen Anzahl von Ausfertigungen (Abs. 2) zu führen, ausgenommen für solche Vertragsbedienstete, die unverhältnismäßig kurze Zeit, wenn auch regelmäßig, oder die nur fallweise verwendet werden. Die Ausfertigungen sind als Erst-, Zweit- oder Drittausfertigung zu bezeichnen; die Erstausfertigung ist von der Beschäftigungsbehörde, die übrigen Ausfertigungen sind von den übergeordneten Dienststellen, gestaffelt nach dem Überordnungsverhältnis, zu führen. Diese Behörden haben durch gegenseitige Mitteilung im Dienstwege dafür zu sorgen, daß alle Ausfertigungen des Standesausweises stets inhaltlich übereinstimmen. Bei neu in den Dienst tretenden Personen hat der Gerichtsvorsteher die Anlegung des Standesausweises zu veranlassen, die Angaben darin auf Grund der vom Bediensteten vorgelegten Urkunden zu prüfen, die Richtigkeit der Angaben, allenfalls nach Vornahme der erforderlichen Berichtigungen, zu bestätigen und die Urkunden dem Bediensteten zurückzustellen.
@@ -168,7 +168,7 @@ language_status: "official"
   - a) vom Vorsteher des Gerichtes, bei dem der Bedienstete verwendet wird (Beschäftigungsbehörde),
   - b) vom Präsidenten des übergeordneten Gerichtshofes I. Instanz,
   - c) vom Präsidenten des Oberlandesgerichts;
-- 2. bei den Gefangenhäusern am Sitze des Gerichtshofes I. Instanz vom Präsidenten des Gerichtshofes I. Instanz, bei den Justizanstalten von deren Leitung und von der Vollzugsdirektion und in beiden Fällen außerdem vom Bundesministerium für Justiz.
+- 2. bei den Gefangenhäusern am Sitze des Gerichtshofes I. Instanz vom Präsidenten des Gerichtshofes I. Instanz, bei den Justizanstalten von deren Leitung und in beiden Fällen außerdem vom Bundesministerium für Justiz.
 (3) Bei einem Wechsel der Beschäftigungsbehörde sind in den Fällen des Abs. 2 Z 1 die bei der bisherigen und der ihr übergeordneten Dienststelle verwahrten Ausfertigungen der Standesausweise den neu zuständigen Dienststellen abzutreten; bei den Oberlandesgerichtspräsidien ist jedoch eine Ausfertigung jedenfalls in Verwahrung zu behalten. Bei einem Wechsel in einen anderen Oberlandesgerichtssprengel hat der Oberlandesgerichtspräsident des bisherigen Dienstortes eine weitere Ausfertigung des Standesausweises anfertigen zu lassen und dem Oberlandesgerichtspräsidenten des neuen Dienstortes zu übersenden. Im Falle des Abs. 2 Z 2 wird nur das bei der bisherigen Dienststelle aufbewahrte Stück abgetreten.
 (4) Bei einer Außerdienststellung, Versetzung in den zeitlichen oder dauernden Ruhestand oder bei Auflösung des Dienstverhältnisses sind alle Ausfertigungen des Standesausweises beim Präsidenten des Oberlandesgerichtes aufzubewahren. Im Falle des Abs. 2 Z 2 ist der Standesausweis bei den Dienststellen, die ihn bisher führten, aufzubewahren.
 (5) Wenn ein Bediensteter stirbt oder aus dem Bundesdienst ausscheidet, sind alle Ausfertigungen des Standesausweises vom Präsidenten des Oberlandesgerichtes aufzubewahren und vorbehaltlich der Bestimmung des § 173 Abs. 1 Z 12 nach Ablauf von 50 Jahren zu vernichten; Abs. 4 letzter Satz gilt sinngemäß.
@@ -1847,14 +1847,14 @@ Sodann hat der Gerichtsvorsteher, falls er nicht eine Stellvertretung anzuordnen
 (Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 496/2001)
 
 ## § 209
-<!-- {"label":"§ 209","id":"NOR40159704","since":"2014-01-01","amended_by":"BGBl. II Nr. 469/2013"} -->
+<!-- {"label":"§ 209","id":"NOR40171601","since":"2015-07-01","amended_by":"BGBl. II Nr. 164/2015"} -->
 
 **III. Hauptstück**
 **Einbringung und Amtswirtschaft**
 **1. Kapitel**
 **Vorschreibung von Gebühren, Kosten und Geldstrafen**
 **Zuständigkeit**
-§ 209. (1) Gerichtsgebühren (§ 1 Z 1 GEG), Geldstrafen (§ 1 Z 2 GEG) und Kosten (§ 1 Z 3 bis 7 GEG) sind von der nach § 6 Abs. 1 GEG zuständigen Behörde, gegebenenfalls von den zur Erlassung von Mandatsbescheiden ermächtigten Kostenbeamt/innen (§ 6 Abs. 2 GEG) zu berechnen und vorzuschreiben (Vorschreibungsbehörde).
+§ 209. (1) Gerichtsgebühren, Geldstrafen und Kosten sind von der nach § 6 Abs. 1 GEG zuständigen Behörde, gegebenenfalls von den zur Erlassung von Mandatsbescheiden ermächtigten Kostenbeamt/innen (§ 6 Abs. 2 GEG) zu berechnen und vorzuschreiben (Vorschreibungsbehörde).
 (2) Zur Entscheidung über die Vollstreckbarkeit, über Anträge auf Wiedereinsetzung und Wiederaufnahme im Vorschreibungsverfahren sowie über Einwendungen nach § 35 EO ist die Vorschreibungsbehörde (Abs. 1) zuständig, die den Zahlungsauftrag erlassen hat.
 
 ## § 210
@@ -1960,12 +1960,12 @@ Sodann hat der Gerichtsvorsteher, falls er nicht eine Stellvertretung anzuordnen
 § 224. Die Wahl des Exekutionsmittels bleibt der Einbringungsstelle überlassen. Von einer Exekution durch zwangsweise Pfandrechtsbegründung ist bei Einbringung von Beträgen unter 100 Euro abzusehen. Eine Zwangsverwaltung oder Zwangsversteigerung von Liegenschaften ist nur zu beantragen, wenn deren Durchführung im Hinblick auf die Höhe des einzubringenden Betrags, die voraussichtlichen Exekutionskosten und die Belastung der Liegenschaft nicht unzweckmäßig ist.
 
 ## § 226
-<!-- {"label":"§ 226","id":"NOR40159719","since":"2014-01-01","amended_by":"BGBl. II Nr. 469/2013"} -->
+<!-- {"label":"§ 226","id":"NOR40171602","since":"2015-07-01","amended_by":"BGBl. II Nr. 164/2015"} -->
 
 **Einstellung der Exekution**
 § 226. Die Einbringungsstelle hat den Antrag auf Einstellung (Einschränkung) der Exekution beim Exekutionsgericht insbesondere zu stellen:
 - a) wenn der Betrag eingezahlt wurde;
-- b) im Umfang des Erlöschens der Zahlungspflicht bei Kleinbeträgen (§ 11 Abs. 3 GEG) oder gemäß § 232 Abs. 2, bei Nachlass (§ 9 Abs. 2 GEG) oder, soweit Beträge zurückzuzahlen sind, im Umfang der Aufrechnung;
+- b) im Umfang des Erlöschens der Zahlungspflicht gemäß § 232 Abs. 2, bei Nachlass (§ 9 Abs. 2 GEG) oder, soweit Beträge zurückzuzahlen sind, im Umfang der Aufrechnung;
 - c) wenn das Vorliegen der Voraussetzungen des § 35, 36 oder 37 EO. anerkannt wird (§ 225 Abs. 2);
 - d) wenn der zum Empfang berechtigte Dritte erklärt hat, auf die Forderung oder deren zwangsweise Eintreibung zu verzichten oder die Exekution selbst zu führen.
 
@@ -1984,11 +1984,11 @@ Sodann hat der Gerichtsvorsteher, falls er nicht eine Stellvertretung anzuordnen
 (Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 469/2013)
 
 ## § 232
-<!-- {"label":"§ 232","id":"NOR40159723","since":"2014-01-01","amended_by":"BGBl. II Nr. 469/2013"} -->
+<!-- {"label":"§ 232","id":"NOR40171603","since":"2015-07-01","amended_by":"BGBl. II Nr. 164/2015"} -->
 
 **Rückzahlung und Löschung durch**
 § 232. (1) Sind Beträge zurückzuzahlen, so hat die Vorschreibungsbehörde (§ 209 Abs. 1) – ausgenommen in den Fällen des § 231 Abs. 2 – die Rückzahlung mit der dafür vorgesehenen Zahlungsanweisung zu verfügen. Die Urschriften der Zahlungsanweisungen sind zum Gebühren- und Kostenakt des Grundverfahrens zu nehmen; eine Ausfertigung ist der Buchhaltungsagentur des Bundes im Wege der Rechnungsführer/innen zu übermitteln; die Zahlungsempfänger/innen sind von der Rückzahlung zu verständigen.
-(2) Soweit nach Übersendung des rechtskräftigen Zahlungsauftrags an die Einbringungsstelle (§ 218a) die Zahlungspflicht erlischt, etwa wegen mittlerweile erfolgter Zahlung an die Behörde des Grundverfahrens, wegen nachträglicher Aufhebung oder Abänderung des Zahlungsauftrags oder wegen nachträglicher Erklärung der Uneinbringlichkeit (§ 235), hat die Vorschreibungsbehörde (§ 209 Abs. 1) die Einbringungsstelle mit einer Löschungsverfügung unter Angabe des Grundes zu verständigen. Die Urschrift der Löschungsverfügung ist zum Gebühren- und Kostenakt des Grundverfahrens zu nehmen.
+(2) Soweit nach Übersendung des rechtskräftigen Zahlungsauftrags an die Einbringungsstelle (§ 218) die Zahlungspflicht erlischt, etwa wegen mittlerweile erfolgter Zahlung an die Behörde des Grundverfahrens, wegen nachträglicher Aufhebung oder Abänderung des Zahlungsauftrags oder wegen nachträglicher Erklärung der Uneinbringlichkeit (§ 235), hat die Vorschreibungsbehörde (§ 209 Abs. 1) die Einbringungsstelle mit einer Löschungsverfügung unter Angabe des Grundes zu verständigen. Die Urschrift der Löschungsverfügung ist zum Gebühren- und Kostenakt des Grundverfahrens zu nehmen.
 (3) Die Rechnungsführer/innen (die Einbringungsstelle) haben die Übereinstimmung der registermäßigen Erfassung mit HV-SAP zu prüfen und gegebenenfalls die Richtigkeit zu bestätigen. Weist die Zahlungsanweisung oder die Löschungsverfügung Mängel auf, so hat sie der Rechnungsführer (die Einbringungsstelle) der Vorschreibungsbehörde (§ 209 Abs. 1) zur Verbesserung zurückzustellen. Bestehen gegen die Richtigkeit der Verfügung Bedenken, so hat der Rechnungsführer (die Einbringungsstelle) die Vorschreibungsbehörde (§ 209 Abs. 1) darauf aufmerksam zu machen. Bei Meinungsverschiedenheiten hat der Rechnungsführer dem Gerichtsvorsteher, der Leiter der Einbringungsstelle dem Präsidenten des Oberlandesgerichts Wien zu berichten.
 (Anm.: Abs. 4 aufgehoben durch BGBl. II Nr. 469/2013)
 
@@ -2001,10 +2001,10 @@ Sodann hat der Gerichtsvorsteher, falls er nicht eine Stellvertretung anzuordnen
 (3) Die vorzulegenden Akten des Verwaltungsverfahrens umfassen jedenfalls den Akt nach § 214 Abs. 3 und alle Urkunden, die für die Entscheidung in erster Instanz zur Verfügung standen, wobei darauf zu achten ist, dass alle maßgeblichen Zustellnachweise angeschlossen sind. Soweit die maßgebliche Dokumentation der Entscheidungsgrundlagen nur elektronisch vorhanden ist, sind die erforderlichen Ausdrucke herzustellen. § 179 Abs. 3 ist sinngemäß anzuwenden. Wenn das Bundesverwaltungsgericht auch die Übersendung des Aktes des Grundverfahrens begehrt, ist § 179 Abs. 4 sinngemäß anzuwenden.
 
 ## § 234
-<!-- {"label":"§ 234","id":"NOR40159725","since":"2014-01-01","amended_by":"BGBl. II Nr. 469/2013"} -->
+<!-- {"label":"§ 234","id":"NOR40171604","since":"2015-07-01","amended_by":"BGBl. II Nr. 164/2015"} -->
 
 **Einbringung von Geldstrafen und für verfallen erklärten Geldbeträgen**
-§ 234. (1) Für die Einbringung von Geldstrafen, Ordnungs- und Mutwillensstrafen mit Ausnahme jener nach Abs. 2 sowie von für verfallen erklärten Geldbeträgen gemäß § 1 Z 2 GEG gelten die Bestimmungen des ersten und zweiten Kapitels mit folgenden Abweichungen:
+§ 234. (1) Für die Einbringung von Geldstrafen, Ordnungs- und Mutwillensstrafen mit Ausnahme jener nach Abs. 2 sowie von für verfallen erklärten Geldbeträgen gemäß § 1 Z 3 GEG gelten die Bestimmungen des ersten und zweiten Kapitels mit folgenden Abweichungen:
 - 1. Die Einbringung bedarf einer schriftlichen Anordnung des Entscheidungsorgans im Grundverfahren, dass eine Vorschreibung erfolgen kann; dazu bedarf es der Rechtskraft der Entscheidung im Grundverfahren, mit der die Strafe verhängt oder die Zahlung der für verfallen erklärten Geldbeträge angeordnet wurde.
 - 2. Die Vorschreibung dieser Beträge darf mit jener von anderen Beträgen nicht verbunden werden. Eine Lastschriftanzeige ist nicht zu erlassen.
 - 3. Bei Beträgen, die nach besonderen Vorschriften nicht der Justizverwaltung zufließen oder einem bestimmten Zwecke gewidmet sind, ist in der richterlichen Verfügung, womit die Vorschreibung angeordnet wird, die Stelle zu bezeichnen, an welche die Beträge abzuführen sind.
@@ -2245,7 +2245,7 @@ Beträge, deren Zahlungsgrund nicht feststeht, ferner Beträge, für die dritte 
 (3) Jährlich einmal hat der Revisor (§ 280) eine Prüfung zu einem vorher nicht bestimmten Zeitpunkt vorzunehmen.
 
 ## § 280
-<!-- {"label":"§ 280","id":"NOR40159779","since":"2014-01-01","amended_by":"BGBl. II Nr. 469/2013"} -->
+<!-- {"label":"§ 280","id":"NOR40171605","since":"2015-07-01","amended_by":"BGBl. II Nr. 164/2015"} -->
 
 **Prüfung durch den Revisor, Zuständigkeit**
 § 280. (1) Die Präsidentin oder der Präsident des Oberlandesgerichts bestellt Beamtinnen und Beamte des gehobenen Dienstes (§ 29 Abs. 3 lit. j) als Revisorinnen und Revisoren. Die Revisorinnen und Revisoren sind unbeschadet der ihnen übertragenen Aufgaben dienst- und organisationsrechtlich dem jeweiligen Oberlandesgericht zugeordnet und nehmen die Prüfung und die laufende Kontrolle bei dem Oberlandesgericht, bei dem sie bestellt sind, sowie bei den unterstellten Gerichtshöfen I. Instanz und Bezirksgerichten vor. Darüber hinaus können sie auch zu Prüfungsaufgaben beim Obersten Gerichtshof sowie im Bereich der Staatsanwaltschaften herangezogen werden. Die Prüfung bei der Einbringungsstelle nehmen die Revisorinnen und Revisoren des Oberlandesgerichts Wien vor.
@@ -2253,7 +2253,7 @@ Beträge, deren Zahlungsgrund nicht feststeht, ferner Beträge, für die dritte 
 (2) Die Präsidentin oder der Präsident des Oberlandesgerichts übt die Dienstaufsicht und die Fachaufsicht hinsichtlich der Revisorinnen und Revisoren aus und nimmt das laufende Controlling wahr. Im Rahmen der Geschäftseinteilung für die Angelegenheiten der Justizverwaltung des jeweiligen Oberlandesgerichts (§ 43 des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896) kann die Ausübung dieser Dienst- und Fachaufsicht auch einer oder einem beim betreffenden Oberlandesgericht ernannten Richterin oder Richter übertragen werden.
 (2a) Die Präsidentin oder der Präsident des Oberlandesgerichts bzw. die beauftragte Richterin oder der beauftragte Richter (Abs. 2) verteilt die den Revisorinnen und Revisoren übertragenen Aufgaben in der von ihr oder ihm zu erlassenden Geschäftseinteilung so im Voraus unter den Revisorinnen und Revisoren, dass insgesamt eine möglichst gleichmäßige Auslastung der Revisorinnen und Revisoren erreicht wird, wobei die Wahrnehmung von Vertretungsaufgaben und die Betrauung mit anderen Aufgaben entsprechend zu berücksichtigen sind.
 (2b) Als Dienstort einer Revisorin oder eines Revisors im Sinne der Reisegebührenvorschrift 1955, BGBl. Nr. 133, ist von der Präsidentin oder vom Präsidenten des Oberlandesgerichts der Sitz desjenigen Gerichts (derjenigen Staatsanwaltschaft) zu bestimmen, bei dem die Revisorin oder der Revisor jeweils überwiegend tätig ist.
-(3) Die Justizanstalten sowie die Vollzugsdirektion nach § 13 Abs. 2 StVG prüft das Bundesministerium für Justiz.
+(Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 164/2015)
 
 ## § 281
 <!-- {"label":"§ 281","id":"NOR40159780","since":"2014-01-01","amended_by":"BGBl. II Nr. 469/2013"} -->
@@ -2821,11 +2821,11 @@ Der Abschluß ist von den Bediensteten zu unterschreiben.
 (3) Die Übersendung von Akten der Verwahrungsabteilung ist unzulässig; dies gilt auch für die Übersendung an ein Gericht oder an eine andere Behörde.
 
 ## § 343
-<!-- {"label":"§ 343","id":"NOR40159822","since":"2014-01-01","amended_by":"BGBl. II Nr. 469/2013"} -->
+<!-- {"label":"§ 343","id":"NOR40171606","since":"2015-07-01","amended_by":"BGBl. II Nr. 164/2015"} -->
 
 **Überwachung**
 § 343. (1) Der Leiter der Verwahrungsabteilung oder der von ihm damit betraute Bedienstete hat die Tätigkeit der Bediensteten ständig zu überwachen und sich von der richtigen Verwahrung der erlegten Wertstücke und der Vollständigkeit der Massen von Zeit zu Zeit zu überzeugen. Er hat auch die Vollständigkeit des Hinterlegungsmassebuches an Hand des Namenverzeichnisses zu überprüfen.
-(2) Der Präsident des Oberlandesgerichtes oder ein von ihm damit betrauter Richter prüft mindestens einmal im Jahr die Geschäftsführung der Verwahrungsabteilung und die bei ihr erliegenden Massen; ebenso hat die Revisorin oder der Revisor (§ 280) eine solche Prüfung mindestens zweimal im Jahr vorzunehmen.
+(2) Der Präsident des Oberlandesgerichtes oder ein von ihm damit betrauter Richter prüft mindestens einmal im Jahr die Geschäftsführung der Verwahrungsabteilung und die bei ihr erliegenden Massen; ebenso hat die Revisorin oder der Revisor (§ 280) eine solche Prüfung mindestens einmal im Jahr vorzunehmen.
 
 ## § 350
 <!-- {"label":"§ 350","id":"NOR40159823","since":"2014-01-01","amended_by":"BGBl. II Nr. 469/2013"} -->
