@@ -13,7 +13,7 @@ language_status: "official"
 # Gerichtliches Einbringungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40168080","since":"2015-01-14","amended_by":"BGBl. I Nr. 19/2015"} -->
+<!-- {"label":"§ 1","id":"NOR40167957","since":"2015-07-01","amended_by":"BGBl. I Nr. 19/2015"} -->
 
 **1. Abschnitt**
 **Anwendungsbereich, Allgemeines**
@@ -37,7 +37,7 @@ language_status: "official"
 - 7. in bürgerlichen Rechtssachen die Kosten, die von einer ausländischen Behörde aus Anlaß der Erledigung eines Zustellungs- oder Rechtshilfeersuchens getragen wurden, auch wenn sie der ersuchten Behörde nicht zu ersetzen sind, sofern sich diese Kosten aus den in Erledigung des Ersuchens übersendeten Akten ergeben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40167958","since":"2015-01-14","amended_by":"BGBl. I Nr. 19/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40167959","since":"2015-07-01","amended_by":"BGBl. I Nr. 19/2015"} -->
 
 **Kostentragung**
 § 2. (1) Die im § 1 Z 5 genannten Kosten sind, sofern hiefür kein Kostenvorschuß (§ 3) erlegt wurde oder keine andere Regelung getroffen ist, aus Amtsgeldern zu berichtigen; diese und die im § 1 Z 7 genannten Kosten sind dem Bund von der Partei zu ersetzen, die nach den bestehenden Vorschriften hiezu verpflichtet ist. Hiebei ist, wenn über die Kostenersatzpflicht der Parteien schon rechtskräftig entschieden worden ist, von dieser Entscheidung auszugehen. Mangels einer Vorschrift oder Entscheidung sind diese Beträge von denjenigen Beteiligten zu ersetzen, die sie veranlaßt haben oder in deren Interesse die Amtshandlung vorgenommen wurde. Mehrere Personen, die zum Ersatz desselben Betrages verpflichtet sind, haften zur ungeteilten Hand.
@@ -51,15 +51,24 @@ language_status: "official"
 § 3. In bürgerlichen Rechtssachen soll das Gericht, soweit nicht besondere Vorschriften bestehen, die Vornahme jeder mit Kosten verbundenen Amtshandlung von dem Erlag eines Kostenvorschusses abhängig machen, wenn die Partei, welche die Amtshandlung beantragt oder in deren Interesse sie vorzunehmen ist, nicht die Verfahrenshilfe genießt. Die Höhe eines für Sachverständigengebühren erlegten Kostenvorschusses ist dem Sachverständigen vom Gericht mitzuteilen. Hat der Sachverständige darauf hingewiesen, daß zu erwarten ist, daß die tatsächlich entstehende Gebühr des Sachverständigen die Höhe des erlegten Kostenvorschusses übersteigen wird (§ 25 Abs. 1a GebAG), so soll das Gericht die Anordnung des Kostenvorschusses nachträglich ergänzen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12026982","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
+<!-- {"label":"§ 4","id":"NOR40167961","since":"2015-07-01"} -->
 
-§ 4. Von der Einbringung der im § 1 Z 6 genannten Kosten ist abzusehen, wenn die zum Bezuge berechtigte Person oder Stelle darauf verzichtet oder erklärt, die Exekution selbst führen zu wollen
+**Bestimmung der Pauschalgebühren nach der Tarifpost 6 GGG**
+§ 4. (1) Wenn entweder im Konkursverfahren vor dem Gerichtshof oder im Schuldenregulierungsverfahren vor dem Bezirksgericht bei Bestellung eines Masseverwalters alle sonstigen Voraussetzungen für die Aufhebung des Konkursverfahrens nach Schlussverteilung oder mit Einverständnis der Gläubiger erfüllt sind oder alle Voraussetzungen für die Bestätigung des Sanierungs- oder Zahlungsplans oder für die Einleitung des Abschöpfungsverfahrens vorliegen, hat das Insolvenzgericht mit Beschluss die Pauschalgebühr nach Tarifpost 6 GGG zu bestimmen und den Masseverwalter zur Zahlung dieser Gebühr aufzufordern. Dies gilt ebenso, wenn in diesen Verfahren den Schuldner eine Zahlungspflicht trifft, doch hat in diesen Fällen eine Ausfertigung des Beschlusses auch an diesen – in Ermangelung eines Masseverwalters nur an den Schuldner – zu ergehen. In den Beschluss ist ein Hinweis auf die Rechtsfolgen aufzunehmen, die bei Nichtzahlung der Pauschalgebühr eintreten.
+(2) Wenn alle sonstigen Voraussetzungen für die gerichtliche Bestätigung des Sanierungsplans im Sanierungsverfahren vor dem Gerichtshof erfüllt sind, hat das Insolvenzgericht mit Beschluss die Pauschalgebühr nach Tarifpost 6 GGG zu bestimmen und im Falle der Eigenverwaltung den Schuldner, mangels Eigenverwaltung den Masseverwalter, zur Zahlung dieser Gebühr aufzufordern. Bei Eigenverwaltung des Schuldners ist eine Ausfertigung des Beschlusses auch an den Sanierungsverwalter zuzustellen.
+(3) Die Beschlüsse nach Abs. 1 und 2 sind nach den Bestimmungen der Insolvenzordnung zu fassen. Beschlüsse nach Abs. 1 können vom Masseverwalter, in den Fällen der Zahlungspflicht des Schuldners auch von diesem mit Rekurs angefochten werden. Gegen Beschlüsse nach Abs. 2 können der Schuldner und der Sanierungsverwalter Rekurs erheben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40124525","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 5","id":"NOR40167962","since":"2015-07-01","amended_by":"BGBl. I Nr. 19/2015"} -->
 
-§ 5. (1) Zur Sicherung der nach § 1 einzubringenden Beträge steht dem Bund schon vor der Entscheidung über den Anspruch das Zurückbehaltungsrecht an den in gerichtliche Verwahrung genommenen Geldbeträgen und beweglichen körperlichen Sachen des Zahlungspflichtigen einschließlich der erlegten Kostenvorschüsse sowie an sichergestellten und beschlagnahmten Gegenständen (§§ 109, 110 und 115 StPO) des Beschuldigten (Angeklagten) zu; dieses Zurückbehaltungsrecht besteht auch in Ansehung jener Beträge, von deren Entrichtung die Partei im Wege der Verfahrenshilfe einstweilig befreit ist (§§ 8, 9 GGG). An sichergestellten und beschlagnahmten Gegenständen (§§ 109, 110 und 115 StPO) des Beschuldigten (Angeklagten) steht dem Bund zur Sicherung der nach § 1 Z 1 bis 4 einzubringenden Beträge das Zurückbehaltungsrecht schon vor dem Entstehen der Zahlungspflicht zu. Das Zurückbehaltungsrecht unterliegt den gleichen Beschränkungen, die bei der Eintreibung der zu sichernden Beträge zu beachten sind.
-(2) Der Abs. 1 gilt sinngemäß auch für Geldbeträge und bewegliche körperliche Sachen, die in die Verwahrung der gerichtlichen Gefangenenhäuser, Strafvollzugsanstalten oder Anstalten nach § 21 Abs. 1 oder 2, § 22 oder § 23 StGB genommen werden. Der Bundesminister für Justiz wird ermächtigt, durch Verordnung Eigengeldbeträge und bewegliche körperliche Sachen vom Zurückbehaltungsrecht zur Gänze oder zum Teil auszunehmen, wenn und insoweit dies im Interesse des Strafvollzuges gelegen oder erforderlich ist, um den Verwahrungs- und Untersuchungshäftlingen, den Strafgefangenen oder den Untergebrachten die Möglichkeit zu sichern, von den ihnen in den einschlägigen Vorschriften zugestandenen Begünstigungen Gebrauch zu machen.
+**Zurückbehaltungsrecht**
+§ 5. (1) Zur Sicherung der nach § 1 einzubringenden Beträge steht dem Bund ein Zurückbehaltungsrecht zu:
+- 1. an den in gerichtliche Verwahrung genommenen Geldbeträgen und beweglichen körperlichen Sachen des Zahlungspflichtigen einschließlich der erlegten Kostenvorschüsse sowie
+- 2. an sichergestellten und beschlagnahmten Gegenständen und sonstigen Vermögenswerten des Beschuldigten (Angeklagten) einschließlich Liegenschaften und Rechten, die in einem öffentlichen Buch eingetragen sind (§§ 109, 110 und 115 StPO).
+Das Zurückbehaltungsrecht steht dem Bund schon vor dem Entstehen der Zahlungspflicht zu. Es besteht auch zur Sicherung der Einbringung jener Beträge, von deren Entrichtung die Partei wegen Verfahrenshilfe einstweilig befreit ist (§§ 8, 9 GGG). Das Zurückbehaltungsrecht unterliegt den gleichen Beschränkungen, die bei der Eintreibung der zu sichernden Beträge zu beachten sind.
+(2) Der Abs. 1 gilt sinngemäß auch für Geldbeträge und bewegliche körperliche Sachen, die in die Verwahrung der Justizanstalten genommen werden. Der Bundesminister für Justiz wird ermächtigt, durch Verordnung Eigengeldbeträge und bewegliche körperliche Sachen vom Zurückbehaltungsrecht zur Gänze oder zum Teil auszunehmen, wenn und insoweit dies im Interesse des Strafvollzuges gelegen oder erforderlich ist, um den Verwahrungs- und Untersuchungshäftlingen, den Strafgefangenen oder den Untergebrachten die Möglichkeit zu sichern, von den ihnen in den einschlägigen Vorschriften zugestandenen Begünstigungen Gebrauch zu machen.
+(3) Die Gerichte, Staatsanwaltschaften und Justizanstalten haben in den Fällen, in denen mit dem Bestehen oder Entstehen eines zu sichernden Betrages gerechnet werden kann, die Vorschreibungsbehörde (§ 6) von verwahrten Geldbeträgen durch Übermittlung einer Ausfertigung der Verwahrungsanordnung zu verständigen; von sonstigen verwahrten Vermögenswerten oder Gegenständen ist die Vorschreibungsbehörde zu verständigen, soweit ihre Verwertung zulässig und daraus ein nicht bloß geringfügiger Erlös zu erwarten ist.
+(4) Nach fruchtlosem Ablauf der im Zahlungsauftrag bestimmten Leistungsfrist (§ 6a) verwandelt sich das Zurückbehaltungsrecht in ein gesetzliches Pfandrecht im Range des Zurückbehaltungsrechts.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40167963","since":"2015-01-14","amended_by":"BGBl. I Nr. 19/2015"} -->
@@ -77,20 +86,30 @@ language_status: "official"
 (2) Die nach Abs. 1 zuständige Behörde kann die Leiter der Geschäftsabteilungen oder andere geeignete Bedienstete der eigenen oder der das Grundverfahren führenden Dienststelle ermächtigen, Entscheidungen (Mandatsbescheide) auch ohne vorausgegangenes Ermittlungsverfahren im Namen der Behörde zu erlassen (Kostenbeamte). Insoweit sind sie auch unmittelbar der Dienst- und Fachaufsicht der Behörde unterstellt. Gegen einen vom Kostenbeamten erlassenen Bescheid ist nur das Rechtsmittel der Vorstellung (§ 7 Abs. 1) zulässig; eine Belehrung darüber und über die Tatsache, dass der Bescheid vom Kostenbeamten im Namen der Behörde erlassen wurde, muss dem Bescheid zu entnehmen sein.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40155899","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+<!-- {"label":"§ 6a","id":"NOR40167964","since":"2015-07-01","amended_by":"BGBl. I Nr. 19/2015"} -->
 
 **Vorschreibung der einzubringenden Beträge**
 § 6a. (1) Werden die nach § 1 einzubringenden Beträge nicht sogleich entrichtet (§ 4 GGG) oder ist die Einziehung erfolglos geblieben, so sind sie durch Bescheid zu bestimmen (Zahlungsauftrag). Der Zahlungsauftrag hat eine Aufstellung der geschuldeten Beträge und die Aufforderung zu enthalten, den Betrag binnen 14 Tagen bei sonstiger Exekution zu zahlen. Gleichzeitig ist dem Zahlungspflichtigen eine Einhebungsgebühr in Höhe von 8 Euro vorzuschreiben. Der Zahlungsauftrag ist ein Exekutionstitel im Sinn der Exekutionsordnung.
 (2) Vor Erlassung eines Zahlungsauftrags kann der Zahlungspflichtige aufgefordert werden, fällig gewordene Gebühren oder Kosten binnen 14 Tagen zu entrichten (Lastschriftanzeige). Eine Lastschriftanzeige soll insbesondere dann ergehen, wenn mit der Entrichtung des Betrages gerechnet werden kann. In den Fällen des § 31 Abs. 1 GGG darf eine Lastschriftanzeige nur dann ergehen, wenn auf Grund der jeweiligen Umstände angenommen werden kann, dass die unterbliebene Gebührenentrichtung nur auf fehlende Rechtskenntnis des Zahlungspflichtigen zurückzuführen ist.
+(3) Von der Erlassung eines Zahlungsauftrags ist abzusehen, wenn der geschuldete Betrag außer der Einhebungsgebühr 12 Euro nicht übersteigt, es sei denn, es handelt sich um Geldstrafen oder solche Kleinbeträge, die deshalb einzubringen sind, weil der Zahlungspflichtige die geschuldeten Beträge nicht zur Gänze berichtigt hat (Restbeträge). Von einer Zustellung in das Ausland ist abzusehen, wenn die Summe der Beträge, die hereingebracht werden sollen, 60 Euro nicht übersteigt.
 
 ## § 6b
-<!-- {"label":"§ 6b","id":"NOR40155905","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+<!-- {"label":"§ 6b","id":"NOR40167965","since":"2015-07-01","amended_by":"BGBl. I Nr. 19/2015"} -->
 
 **Verfahren**
 § 6b. (1) Soweit in diesem Bundesgesetz nichts anderes vorgesehen ist, sind für das Verfahren zur Einbringung die Bestimmungen des GOG mit Ausnahme des § 91, und subsidiär des AVG anzuwenden. Bei Uneinbringlichkeit einer Ordnungs- und Mutwillensstrafe kann keine Ersatzfreiheitsstrafe verhängt werden.
 (2) Bescheide sind schriftlich zu erlassen. Die Behörde ist an einen Bescheid gebunden, sobald er zur Ausfertigung abgegeben ist. Zustellungen sind nach den §§ 87 bis 115 und § 121 ZPO vorzunehmen.
-(3) Auf Beteiligte und deren Vertreter sind die Vorschriften des Grundverfahrens anzuwenden. Vorbehaltlich der Zustellung von Zahlungsaufträgen, die der Einbringung von Beträgen nach § 1 Z 2 dienen, gilt die Vertretungsmacht im Grundverfahren auch für das Einbringungsverfahren, solange der Vertreter der Behörde nicht das Erlöschen der Vertretungsmacht mitteilt.
+(3) Auf Beteiligte und deren Vertreter sind die Vorschriften des Grundverfahrens anzuwenden. Vorbehaltlich der Zustellung von Zahlungsaufträgen, die der Einbringung von Beträgen nach § 1 Z 3 dienen, gilt die Vertretungsmacht im Grundverfahren auch für das Einbringungsverfahren, solange der Vertreter der Behörde nicht das Erlöschen der Vertretungsmacht mitteilt.
 (4) Im Verfahren zur Einbringung im Justizverwaltungsweg können weder das Bestehen noch die Rechtmäßigkeit einer im Grundverfahren dem Grunde und der Höhe nach bereits rechtskräftig festgestellten Zahlungspflicht überprüft werden.
+
+## § 6c
+<!-- {"label":"§ 6c","id":"NOR40167966","since":"2015-07-01","amended_by":"BGBl. I Nr. 19/2015"} -->
+
+**Rückzahlung**
+§ 6c. (1) Die nach § 1 einzubringenden Beträge mit Ausnahme der Beträge nach § 1 Z 6 sind zurückzuzahlen
+- 1. soweit sich in der Folge ergibt, dass überhaupt nichts oder ein geringerer Betrag geschuldet wurde und der Rückzahlung keine rechtskräftige Entscheidung entgegensteht;
+- 2. soweit die Zahlungspflicht aufgrund einer nachfolgenden Entscheidung erloschen ist.
+(2) Die Rückzahlung ist von Amts wegen oder auf Antrag der Partei, die die Beträge entrichtet hat, zu verfügen. Insoweit sich jedoch der Rückzahlungsanspruch als nicht berechtigt erweist, ist er von der Behörde (§ 6) mit Bescheid abzuweisen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40155900","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
@@ -105,7 +124,7 @@ language_status: "official"
 (7) Das Verfahren ist gebührenfrei.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40167967","since":"2015-01-14","amended_by":"BGBl. I Nr. 19/2015"} -->
+<!-- {"label":"§ 8","id":"NOR40167968","since":"2015-07-01","amended_by":"BGBl. I Nr. 19/2015"} -->
 
 **Verjährung**
 § 8. (1) Der Anspruch des Bundes auf Bezahlung der Gebühren und Kosten und der Anspruch auf Rückerstattung von unrichtig berechneten Gebühren und Kosten verjähren in fünf Jahren. Die Verjährungsfristen beginnen mit Ablauf des Jahres zu laufen, in dem der Gebühren- und Kostenanspruch entstanden ist und die Person des Zahlungspflichtigen feststeht, frühestens jedoch mit rechtskräftiger Beendigung des Grundverfahrens.
@@ -113,7 +132,7 @@ language_status: "official"
 (3) Soweit fällige Gerichtsgebühren und Kosten durch eine bücherliche Eintragung gesichert sind, kann innerhalb von dreißig Jahren nach erfolgter Eintragung gegen die Geltendmachung der durch das Pfandrecht gesicherten Forderung die seither eingetretene Verjährung der Beträge nicht eingewendet werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40167969","since":"2015-01-14","amended_by":"BGBl. I Nr. 19/2015"} -->
+<!-- {"label":"§ 9","id":"NOR40167970","since":"2015-07-01","amended_by":"BGBl. I Nr. 19/2015"} -->
 
 **Stundung und Nachlass**
 § 9. (1) Auf Antrag kann die vorgeschriebene Zahlungsfrist verlängert oder die Entrichtung in Teilbeträgen gestattet werden (Stundung), wenn die Einbringung mit besonderer Härte für den Zahlungspflichtigen verbunden wäre und entweder die Einbringlichkeit durch die Stundung nicht gefährdet oder Sicherheit geleistet wird. Wird eine Rate nicht oder verspätet bezahlt, so wird die Stundung wirkungslos (Terminverlust).
@@ -123,12 +142,15 @@ language_status: "official"
 (5) Die Bestimmungen der Abs. 1 bis 4 gelten nicht für Geldstrafen jeder Art und für die für dritte Personen oder Stellen einzubringenden Beträge (§ 1 Z 6).
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12026990","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
+<!-- {"label":"§ 10","id":"NOR40167971","since":"2015-07-01","amended_by":"BGBl. I Nr. 19/2015"} -->
 
-§ 10. Nach fruchtlosem Ablauf der im Zahlungsauftrag bestimmten Leistungsfrist (§ 6) verwandelt sich das Zurückbehaltungsrecht (§ 5) in ein gesetzliches Pfandrecht im Range des Zurückbehaltungsrechtes.
+**Amtshilfe**
+§ 10. Die Verwaltungsbehörden, Staatsanwaltschaften, Gerichte und Sozialversicherungsträger (der Hauptverband (Anm. 1)) sind verpflichtet, den in Vollziehung dieses Bundesgesetzes an sie ergehenden Ersuchen der Vorschreibungsbehörde (§ 6) und der Einbringungsstelle im Rahmen ihrer sachlichen und örtlichen Zuständigkeit zu entsprechen.
+(__________________
+Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40167972","since":"2015-01-14","amended_by":"BGBl. I Nr. 19/2015"} -->
+<!-- {"label":"§ 11","id":"NOR40167973","since":"2015-07-01","amended_by":"BGBl. I Nr. 19/2015"} -->
 
 **3. Abschnitt**
 **Vollstreckung der im Vorschreibungsverfahren bestimmten Beträge**
@@ -138,30 +160,19 @@ language_status: "official"
 (3) Würde der geschuldete Betrag außer der Einhebungsgebühr die Wertgrenze von 7 Euro nicht übersteigen (Kleinbetrag), so hat die Erlassung eines Zahlungsauftrages zu unterbleiben und es ist von der Eintreibung abzusehen; diese Bestimmung ist jedoch auf Geldstrafen und auf solche Kleinbeträge nicht anzuwenden, die deshalb einzubringen sind, weil der Zahlungspflichtige die Schuld nicht zur Gänze berichtigt hat (Restbeträge).
 (4) Lautet ein Zahlungsauftrag, der in das Ausland zuzustellen wäre, auf einen Betrag, der 47 Euro nicht übersteigt, so ist von der Zustellung des Zahlungsauftrages und der Eintreibung abzusehen.
 
-## § 11a
-<!-- {"label":"§ 11a","id":"NOR40155903","since":"2014-01-01"} -->
-
-§ 11a. Die Verwaltungsbehörden und die Gerichte sind verpflichtet, den in Vollziehung dieses Bundesgesetzes an sie ergehenden Ersuchen der Einbringungsstelle sowie der Behörde nach § 6 im Rahmen ihrer sachlichen und örtlichen Zuständigkeit zu entsprechen; in gleicher Weise haben auch die Sozialversicherungsträger (der Hauptverband) Verwaltungshilfe zu leisten.
-
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12026993","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
+<!-- {"label":"§ 12","id":"NOR40167974","since":"2015-07-01","amended_by":"BGBl. I Nr. 19/2015"} -->
 
-§ 12. (1) Geldstrafen dürfen nur insoweit eingetrieben werden, als dadurch der notdürftige Unterhalt des Verpflichteten und der Personen, für die er nach dem Gesetz zu sorgen hat, nicht gefährdet wird.
-(2) Kann eine Geldstrafe nicht eingebracht werden, so ist die für diesen Fall bestimmte oder nach § 220 ZPO. oder § 7 StPO 1975 auszusprechende Freiheitsstrafe in Vollzug zu setzen. Wurde eine Geldstrafe nur zum Teil eingebracht, so ist die für den Fall ihrer Uneinbringlichkeit bestimmte Freiheitsstrafe nur im Verhältnis des noch geschuldeten Restes zu vollziehen.
+**Einbringung von Geldstrafen**
+§ 12. (1) Geldstrafen nach § 1 Z 2 dürfen nur insoweit eingetrieben werden, als dadurch der notdürftige Unterhalt des Verpflichteten und der Personen, für die er nach dem Gesetz zu sorgen hat, nicht gefährdet wird.
+(2) Ist für den Fall der Uneinbringlichkeit einer Geldstrafe nach § 1 Z 3 eine Ersatzfreiheitsstrafe angedroht worden, so hat die Einbringungsstelle unverzüglich die geeigneten Exekutionsmaßnahmen einzuleiten. Spätestens innerhalb eines Jahres hat sie das Gericht, das das Grundverfahren geführt hat, über den bis dahin eingebrachten Geldbetrag, über erfolgversprechende Exekutionsmaßnahmen oder die Uneinbringlichkeit des noch ausstehenden Geldbetrags zu informieren. Falls eine Exekutionsmaßnahme noch anhängig ist, hat das Gericht der Einbringungsstelle bekannt zu geben, ob die Exekution in Ansehung der Geldstrafe fortgeführt oder eingestellt werden soll. Im Fall der Einstellung der Exekution ist die für den Fall der Uneinbringlichkeit bestimmte Ersatzfreiheitsstrafe in Vollzug zu setzen. Wurde eine Geldstrafe nur zum Teil eingebracht, so ist die für den Fall ihrer Uneinbringlichkeit bestimmte Freiheitsstrafe nur im Verhältnis des noch geschuldeten Restes zu vollziehen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40023301","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
+<!-- {"label":"§ 13","id":"NOR40167975","since":"2015-07-01","amended_by":"BGBl. I Nr. 19/2015"} -->
 
-§ 13. (1) Von der Einbringung der im § 1 angeführten Gebühren und Kosten ist abzusehen, wenn mit Grund angenommen werden darf, daß sie mangels eines Vermögens erfolglos bleiben wird.
-(1a) Das Bundesministerium für Justiz und der Präsident des Oberlandesgerichtes Wien sind ermächtigt, in Ausübung des Aufsichtsrechts die Einbringungsstelle anzuweisen, von der Einbringung bestimmter Gerichtsgebühren und Kosten (§ 1 Z 1, 3, 4, 5 und 7) ganz oder teilweise Abstand zu nehmen, wenn in einer Mehrheit von gleichgelagerten Fällen der behördliche Verwaltungsaufwand außer Verhältnis zur Höhe des einzubringenden Betrages steht.
-(2) Die Bestimmung des Abs. 1 findet auf die im § 1 Z 3 genannten Kosten keine Anwendung. Wann von deren Einbringung abzusehen ist, bestimmt die Strafprozeßordnung.
-
-## § 14a
-<!-- {"label":"§ 14a","id":"NOR40118076","since":"2010-07-01"} -->
-
-§ 14a. (1) Wenn entweder im Konkursverfahren vor dem Gerichtshof oder im Schuldenregulierungsverfahren ohne Eigenverwaltung des Schuldners vor dem Bezirksgericht alle sonstigen Voraussetzungen für die Aufhebung des Konkursverfahrens nach Schlussverteilung oder mit Einverständnis der Gläubiger erfüllt sind oder alle Voraussetzungen für die Bestätigung des Sanierungs- oder Zahlungsplans oder für die Einleitung des Abschöpfungsverfahrens vorliegen, hat das Insolvenzgericht mit Beschluss die Pauschalgebühr nach Tarifpost 6 GGG zu bestimmen und den Masseverwalter zur Zahlung dieser Gebühr aufzufordern. Dies gilt ebenso, wenn in diesen Verfahren den Schuldner eine Zahlungspflicht trifft, doch hat in diesen Fällen eine Ausfertigung des Beschlusses auch an diesen – in Ermangelung eines Masseverwalters nur an den Schuldner – zu ergehen. In den Beschluss ist ein Hinweis auf die Rechtsfolgen aufzunehmen, die bei Nichtzahlung der Pauschalgebühr eintreten.
-(2) Wenn alle sonstigen Voraussetzungen für die gerichtliche Bestätigung des Sanierungsplans im Sanierungsverfahren vor dem Gerichtshof erfüllt sind, hat das Insolvenzgericht mit Beschluss die Pauschalgebühr nach Tarifpost 6 GGG zu bestimmen und im Falle der Eigenverwaltung den Schuldner, mangels Eigenverwaltung den Masseverwalter zur Zahlung dieser Gebühr aufzufordern. Bei Eigenverwaltung des Schuldners ist eine Ausfertigung des Beschlusses auch an den Sanierungsverwalter zuzustellen.
-(3) Beschlüsse nach Abs. 1 können vom Masseverwalter, in den Fällen der Zahlungspflicht des Schuldners auch von diesem mit Rekurs angefochten werden. Gegen Beschlüsse nach Abs. 2 können der Schuldner und der Sanierungsverwalter Rekurs erheben. Die Rekursfrist beträgt vierzehn Tage. Das Gericht kann dem Rekursbegehren selbst stattgeben. Im Übrigen können fehlerhafte Beschlüsse nach Abs. 1 und 2 in entsprechender Anwendung des § 419 ZPO berichtigt werden.
+**Absehen von der Einbringung**
+§ 13. (1) Von der Einbringung der in § 1 Z 1, 2, 5 und 7 genannten Beträgen ist außer im Fall des § 6a Abs. 3 auch dann abzusehen, wenn mit Grund angenommen werden darf, dass die Einbringung mangels Vermögens erfolglos bleiben wird.
+(2) Das Bundesministerium für Justiz und der Präsident des Oberlandesgerichtes Wien sind ermächtigt, in Ausübung des Aufsichtsrechts die Einbringungsstelle anzuweisen, von der Einbringung bestimmter Gerichtsgebühren und Kosten (§ 1 Z 1, 4, 5 und 7) ganz oder teilweise Abstand zu nehmen, wenn in einer Mehrheit von gleichgelagerten Fällen der behördliche Verwaltungsaufwand außer Verhältnis zur Höhe des einzubringenden Betrages steht.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40167976","since":"2015-01-14","amended_by":"BGBl. I Nr. 19/2015"} -->
@@ -176,11 +187,6 @@ language_status: "official"
 § 17. Das Bundesministerium für Justiz wird ermächtigt:
 1.durch Verordnung nähere Vorschriften, insbesondere über die Einbringung von gerichtlichen Gebühren und Kosten, die Verrechnung der Amts- und Parteiengelder, die Amtswirtschaft bei den Gerichten und deren Überprüfung zu erlassen, und zwar, soweit hiedurch der Wirkungskreis anderer Dienststellen berührt wird, im Einvernehmen mit den beteiligten Bundesministerien; (BGBl. Nr. 98/1960, Art. III Abs. 1 Z 4.)
 2. die in Ausführung dieses Bundesgesetzes getroffenen Bestimmungen in die Geschäftsordnung der Gerichte aufzunehmen, darin noch nähere Bestimmungen zu treffen und die Geschäftsordnung neu zu erlassen.
-
-## § 18
-<!-- {"label":"§ 18","id":"NOR40058252","since":"2004-12-01"} -->
-
-§ 18. Das Verfahren zur Vorschreibung und Einhebung der in § 1 angeführten Beträge sowie der Einhebungsgebühren kann mit Hilfe automationsunterstützter Datenverarbeitung durchgeführt werden. Auf diese Weise erstellte Ausfertigungen bedürfen weder einer Unterschrift noch einer Beglaubigung.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12027000","since":"1962-11-01"} -->
