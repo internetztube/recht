@@ -66,7 +66,7 @@ beinhalten.
   - b) Bildungszentrum Traiskirchen,
   - c) das Bundesamt für Fremdenwesen und Asyl,
 - 7. im Bereich des Bundesministeriums für Justiz:
-  - a) Vollzugsdirektion nach § 12 des Strafvollzugsgesetzes,
+(Anm.: lit. a aufgehoben durch BGBl. I Nr. 65/2015)
   - b) Justizanstalten;
 - 8. im Bereich des Bundesministeriums für Landesverteidigung und Sport:
   - a) Streitkräfteführungskommando,
