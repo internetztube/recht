@@ -149,13 +149,13 @@ language_status: "official"
 (5) Organisation und Aufgaben der Geschäftsstelle sowie die Aufgaben der Geschäftsführung und der Stellvertretung sind durch die Geschäftsordnung des Boards zu regeln, wobei der Stellvertretung ein eigener Geschäftsbereich zuzuordnen ist. Die Aufgaben umfassen jedenfalls die Erstellung von Berichten und des Finanzplanes.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40130533","since":"2011-07-30"} -->
+<!-- {"label":"§ 11","id":"NOR40163007","since":"2015-07-01","amended_by":"BGBl. I Nr. 45/2014"} -->
 
 **Generalversammlung**
 § 11. (1) Die Generalversammlung besteht aus 23 Mitgliedern und zwar:
 - 1. sechs Vertreterinnen oder Vertretern, die durch den Beirat für Wirtschafts- und Sozialfragen nominiert werden;
-- 2. zwei Vertreterinnen oder Vertretern der Österreichischen Hochschülerinnen- und Hochschülerschaft;
-- 3. einer Vertreterin oder einem Vertreter des Vereins zum Aufbau und zur Förderung einer bundesweiten Studierendenvertretung der Privatuniversitäten;
+- 2. .drei Vertreterinnen oder Vertretern der Österreichischen Hochschülerinnen- und Hochschülerschaft, wobei eine Vertreterin oder ein Vertreter von der Vorsitzendenkonferenz der Privatuniversitätsvertretungen gemäß § 10 Abs. 4 des Hochschülerinnen- und Hochschülerschaftsgesetzes 2014 – HSG 2014, BGBl. I Nr. 45/2014, nominiert wird;
+- 3. (Anm.: aufgehoben durch BGBl. I Nr. 45/2014)
 - 4. sechs Vertreterinnen oder Vertretern der Universitätenkonferenz;
 - 5. vier Vertreterinnen oder Vertretern der Fachhochschulkonferenz;
 - 6. zwei Vertreterinnen oder Vertretern der Österreichischen Privatuniversitätenkonferenz;
