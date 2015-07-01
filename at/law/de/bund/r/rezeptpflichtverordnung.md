@@ -28,7 +28,7 @@ language_status: "official"
 § 2. Diese Verordnung tritt mit 1. Oktober 1973 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40162179","since":"2014-05-09","amended_by":"BGBl. II Nr. 102/2014"} -->
+<!-- {"label":"Anl. 1","id":"NOR40172582","since":"2015-07-01","amended_by":"BGBl. II Nr. 182/2015"} -->
 
 **Anlage**
 Die folgenden Listen für Humanarzneimittel und Veterinärarzneimittel enthalten unter Angabe des Rezeptpflichtstatus
@@ -120,13 +120,14 @@ Zeichenerklärung:
 | ACENOCOUMAROL | RP |
 | ACETAZOLAMID | RP |
 | ACETYLCYSTEIN | RP, R 65 |
-| alpha-Acetyldigoxin | RP |
-| beta-Acetyldigoxin | RP |
+| /Dokumente/Bundesnormen/NOR40172582/image001.png -Acetyldigoxin | RP |
+| /Dokumente/Bundesnormen/NOR40172582/image002.png -Acetyldigoxin | RP |
 | Acetylsalicylsäure | RP, R 56, W 10 |
 | ACICLOVIR | NR, R 67 |
 | ACIPIMOX | RP |
 | ACITRETIN | NR |
 | ACLARUBICIN | NR |
+| ACLIDINIUMBROMID | RP |
 | Aconitin | NR |
 | ACRIFLAVINIUM CHLORID | RP, R 29 |
 | ACRIVASTIN | RP |
@@ -137,6 +138,8 @@ Zeichenerklärung:
 | ADENOSIN | RP |
 | Adenosintriphosphat | RP |
 | Aescin | RP, R 34 |
+| AFATINIB | NR |
+| AFLIBERCEPT | NR |
 | AGALSIDASE ALFA | NR |
 | AGALSIDASE BETA | NR |
 | Agaricinsäure | RP |
@@ -151,6 +154,7 @@ Zeichenerklärung:
 | ALFACALCIDOL | RP |
 | ALFUZOSIN | RP |
 | ALGELDRAT | RPF, W 9 |
+| ALIPOGENTIPARVOVEC | NR |
 | ALISKIREN | RP |
 | ALITRETINOIN | NR |
 | Allantoin | RPF |
@@ -158,6 +162,7 @@ Zeichenerklärung:
 | Allylisorhodanat | RP, R 35 |
 | ALMASILAT | RPF, W 9 |
 | ALMOTRIPTAN | RP |
+| ALOGLIPTIN | NR |
 | ALPRAZOLAM | NR |
 | ALPROSTADIL | NR |
 | ALTEPLASE | NR |
@@ -225,6 +230,8 @@ Zeichenerklärung:
 | ATRACURIUM BESILAT | RP |
 | Atropin | RP |
 | AURANOFIN | NR |
+| AVANAFIL | RP |
+| AXITINIB | NR |
 | AZACITIDIN | NR |
 | AZAPROPAZON | NR |
 | AZATHIOPRIN | NR |
@@ -256,6 +263,7 @@ Zeichenerklärung:
 | BEMIPARIN | RP |
 | BENACTYZIN | RP |
 | BENCYCLAN | RP |
+| BENDAMUSTIN | NR |
 | BENDAZAC | RP, R 64 |
 | BENDROFLUMETHIAZID | RP |
 | BENSERAZID | RP |
@@ -297,6 +305,8 @@ Zeichenerklärung:
 | BORNAPRIN | RP |
 | BORTEZOMIB | NR |
 | BOSENTAN | NR |
+| BOSUTINIB | NR |
+| BRENTUXIMABVEDOTIN | NR |
 | BRIMONIDIN | RP |
 | BRINZOLAMID | RP |
 | BRIVUDIN | NR |
@@ -355,6 +365,7 @@ Zeichenerklärung:
 | CARTEOLOL | RP |
 | CARVEDILOL | RP |
 | CASPOFUNGIN | NR |
+| CATRIDECACOG | NR |
 | CATUMAXOMAB | NR |
 | CEFACLOR | NR |
 | CEFADROXIL | NR |
@@ -372,8 +383,10 @@ Zeichenerklärung:
 | CEFOXITIN | NR |
 | CEFPIROM | NR |
 | CEFPODOXIM | NR |
+| CEFTAROLINFOSAMIL | NR |
 | CEFTAZIDIM | NR |
 | CEFTIZOXIM | NR |
+| CEFTOBIPROL | NR |
 | CEFTRIAXON | NR |
 | CEFUROXIM | NR |
 | CELECOXIB | NR |
@@ -398,6 +411,7 @@ Zeichenerklärung:
 | CHLORMADINON | RP |
 | CHLORMIDAZOL | RP |
 | CHLOROBUTANOL | RP, R 25, W 1 |
+| Chloroprocain | RP |
 | CHLOROQUIN | RP |
 | CHLOROXYLENOL | RP, R 29 |
 | CHLORPHENAMIN | RP, R 29 |
@@ -407,6 +421,7 @@ Zeichenerklärung:
 | CHLORTALIDON | RP |
 | CHLORTETRACYCLIN | NR |
 | CHLORZOXAZON | RP |
+| Cholsäure | RP |
 | Chondroitinsulfat | RP |
 | CHORIOGONADOTROPIN ALFA | NR |
 | CHORIONGONADOTROPIN | NR |
@@ -434,6 +449,7 @@ Zeichenerklärung:
 | CLAVULANSÄURE | NR |
 | CLEMASTIN | RP, R 31 |
 | CLENBUTEROL | RP |
+| CLEVIDIPIN | RP |
 | CLINDAMYCIN | NR |
 | CLIOQUINOL | RP, R 29 |
 | CLOBAZAM | NR |
@@ -456,6 +472,7 @@ Zeichenerklärung:
 | CLOXIQUIN | RP, R 29 |
 | CLOZAPIN | NR |
 | Cobalt und seine Verbindungen | RP, R 9 |
+| COBICISTAT | NR |
 | Colchicin | NR |
 | COLECALCIFEROL | RP, R 27, R 29, W 16 |
 | COLESEVELAM | RP |
@@ -466,6 +483,7 @@ Zeichenerklärung:
 | CORTICOTROPIN | RP |
 | CORTISON | NR |
 | Cresol | RP, R 39 |
+| CRIZOTINIB | NR |
 | CROCONAZOL | RP, R 29 |
 | CROMOGLICINSÄURE | RP, R 4, R 88 |
 | CROTAMITON | RP, R 41 |
@@ -480,6 +498,7 @@ Zeichenerklärung:
 | CYPROTERON | RP |
 | CYTARABIN | NR |
 | DABIGATRAN | RP |
+| DABRAFENIB | NR |
 | DACARBAZIN | NR |
 | DACLIZUMAB | NR |
 | DACTINOMYCIN | NR |
@@ -488,6 +507,7 @@ Zeichenerklärung:
 | DANAPAROID | RP, R 30 |
 | DANAZOL | RP |
 | DANTROLEN | RP |
+| DAPAGLIFLOZIN | NR |
 | DAPIPRAZOL | RP |
 | DAPOXETIN | NR |
 | DAPSON | RP |
@@ -497,6 +517,7 @@ Zeichenerklärung:
 | DARUNAVIR | NR |
 | DASATINIB | NR |
 | DAUNORUBICIN | NR |
+| DECITABIN | NR |
 | DEFERASIROX | NR |
 | DEFERIPRON | NR |
 | DEFEROXAMIN | RP |
@@ -520,6 +541,7 @@ Zeichenerklärung:
 | DEXCHLORPHENIRAMIN | RP, R 29 |
 | DEXIBUPROFEN | RP |
 | DEXKETOPROFEN | RP |
+| DEXLANSOPRAZOL | RP |
 | DEXMEDETOMIDIN | NR |
 | DEXRAZOXAN | NR |
 | DEXTROMETHORPHAN | RP, R 51 |
@@ -551,6 +573,7 @@ Zeichenerklärung:
 | DIMENHYDRINAT | RP |
 | DIMEPRANOL | RP |
 | DIMERCAPROL | RP |
+| Dimethylfumarat | RP |
 | DIMETHYLSULFOXID | RP, R 79 |
 | Dinatriumselenit | RP |
 | DINOPROSTON | NR |
@@ -568,6 +591,7 @@ Zeichenerklärung:
 | DOBUTAMIN | RP |
 | DOCETAXEL | NR |
 | DOLASETRON | RP |
+| DOLUTEGRAVIR | NR |
 | DOMPERIDON | RP |
 | DONEPEZIL | RP |
 | DOPAMIN | RP |
@@ -598,9 +622,10 @@ Zeichenerklärung:
 | Eisen (III)-ammonium citrat | RPF |
 | als Diagnostikum | NR |
 | Eisenoxid, superparamagnetisch | NR |
-| Eisen (II) - Salze und Chelate | RP, R 46 |
+| Eisen (II) Salze und Chelate | RP, R 46 |
 | Chinin-Eisen-Citrat | RPF |
 | ELETRIPTAN | RP |
+| ELVITEGRAVIR | NR |
 | EMEDASTIN | RP |
 | Emetin | RP |
 | EMTRICITABIN | NR |
@@ -612,6 +637,7 @@ Zeichenerklärung:
 | ENOXAPARIN | RP |
 | ENTACAPON | NR |
 | ENTECAVIR | NR |
+| ENZALUTAMID | NR |
 | Ephedrin (RACEPHEDRIN) | RP, R94, W1 |
 | EPINASTIN | RP |
 | EPINEPHRIN | RP |
@@ -668,7 +694,7 @@ Zeichenerklärung:
 | EXEMESTAN | NR |
 | EXENATIDE | NR |
 | EZETIMIB | NR |
-| Faktor VIII - Inhibitor-Bypassing-Aktivität | NR |
+| Faktor VIII Inhibitor-Bypassing-Aktivität | NR |
 | FAMCICLOVIR | NR |
 | FAMOTIDIN | RP |
 | FAMPRIDIN | NR |
@@ -686,6 +712,7 @@ Zeichenerklärung:
 | FINASTERID | RP |
 | FLAVOXAT | RP |
 | FLECAINID | RP |
+| FLORBETAPIR | NR |
 | FLUCLOXACILLIN | NR |
 | FLUCONAZOL | RP |
 | FLUCYTOSIN | NR |
@@ -714,6 +741,7 @@ Zeichenerklärung:
 | FLUOXETIN | NR |
 | FLUPENTIXOL | RP |
 | FLUPHENAZIN | RP |
+| FLUPIRTIN | RP |
 | FLUPREDNIDEN | NR |
 | FLURAZEPAM | NR |
 | FLURBIPROFEN | RP |
@@ -837,6 +865,7 @@ Zeichenerklärung:
 | IMIPRAMIN | NR |
 | IMIQUIMOD | NR |
 | Immunocyanin | RP |
+| INDACATEROL | RP |
 | INDAPAMID | RP |
 | INDINAVIR | NR |
 | Indium chlorid [hoch 111In] | NR |
@@ -844,8 +873,10 @@ Zeichenerklärung:
 | Indocyaningrün | NR |
 | INDOMETACIN | RP, R 64 |
 | INFLIXIMAB | NR |
+| INGENOLMEBUTAT | NR |
 | INOSIN | RP |
 | INSULIN | RP |
+| Insulin degludec | RP |
 | INSULIN ASPART | RP |
 | INSULIN DETEMIR | RP |
 | INSULIN GLARGIN | RP |
@@ -887,6 +918,7 @@ Zeichenerklärung:
 | ISRADIPIN | RP |
 | ITRACONAZOL | RP |
 | IVABRADIN | NR |
+| IVACAFTOR | NR |
 | Jod | RP |
 | Lösungen im ÖAB angeführt | RPF |
 | Jod gebunden an Äthylester der Fettsäuren des Mohnöls | NR |
@@ -901,6 +933,7 @@ Zeichenerklärung:
 | Kollagenase | RP |
 | Kreosot | RP, R 3 |
 | Kupfer und seine Verbindungen | RP, R 10 |
+| Kupfer-(64Cu)-chlorid | NR |
 | LABETALOL | RP |
 | LACIDIPIN | RP |
 | LACOSAMID | RP |
@@ -934,15 +967,20 @@ Zeichenerklärung:
 | LEVOSIMENDAN | NR |
 | LEVOTHYROXIN | RP |
 | LIDOCAIN | RP |
+| LINACLOTID | NR |
+| LINAGLIPTIN | NR |
 | LINDAN | NR |
 | LINEZOLID | NR |
 | LIOTHYRONIN | RP |
+| LIPEGFILGRASTIM | NR |
 | LIRAGLUTID | NR |
 | LISINOPRIL | RP |
 | LISURID | RP |
 | Lithium und seine Verbindungen | NR |
+| LIXISENATID | NR |
 | LODOXAMID | RP |
 | LOMEFLOXACIN | NR |
+| LOMITAPID | NR |
 | LOMUSTIN | NR |
 | LONAZOLAC | RP |
 | LOPERAMID | RP, R 80 |
@@ -955,12 +993,14 @@ Zeichenerklärung:
 | LOSARTAN | RP |
 | LOTEPREDNOL | NR |
 | LOVASTATIN | RP |
+| LOXAPIN | NR |
 | LUMEFANTRIN | NR |
 | LUMIRACOXIB | NR |
 | LUTROPIN ALFA | NR |
 | LYMECYCLIN | NR |
 | LYNESTRENOL | RP |
 | LYPRESSIN | RP |
+| MACITENTAN | NR |
 | MAGALDRAT | RPF, W 9 |
 | MANIDIPIN | RP |
 | MANGAFODIPIR | NR |
@@ -1042,6 +1082,7 @@ Zeichenerklärung:
 | MILRINON | RP |
 | MINOCYCLIN | NR |
 | MINOXIDIL | RP, R 35 |
+| MIRABEGRON | RP |
 | MIRTAZAPIN | NR |
 | MISOPROSTOL | NR |
 | MITOBRONITOL | NR |
@@ -1071,6 +1112,7 @@ Zeichenerklärung:
 | NAFTIDROFURYL | RP |
 | NAFTIFIN | RP |
 | NALBUPHIN | NR |
+| NALMEFEN | NR |
 | NALOXON | NR |
 | NALTREXON | NR |
 | NANDROLON | RP |
@@ -1137,12 +1179,14 @@ Zeichenerklärung:
 | NOSCAPIN | RP |
 | NYSTATIN | NR |
 | OBIDOXIM CHLORID | RP |
+| OCRIPLASMIN | NR |
 | OCTOCOG ALFA | NR |
 | OCTODRIN | RP |
 | OCTREOTID | RP |
 | OFLOXACIN | NR |
 | OLANZAPIN | NR |
 | OLMESARTAN MEDOXOMIL | RP |
+| OLODATEROL | RP |
 | OLOPATADIN | RP |
 | OLSALAZIN | RP |
 | OMALIZUMAB | NR |
@@ -1192,10 +1236,12 @@ Zeichenerklärung:
 | PARNAPARIN | RP |
 | PAROMOMYCIN | NR |
 | PAROXETIN | NR |
+| PASIREOTID | RP |
 | PAZOPANIB | NR |
 | PEGAPTANIB | NR |
 | PEGFILGRASTIM | NR |
 | Peginterferon alfa | NR |
+| PEGLOCTICASE | NR |
 | PEGVISOMANT | NR |
 | PEMETREXED | NR |
 | PENCICLOVIR | NR, R 67 |
@@ -1206,6 +1252,7 @@ Zeichenerklärung:
 | PENTETREOTID | NR |
 | PENTOSAN POLYSULFAT NATRIUM | RP, R 29 |
 | PENTOXIFYLLIN | RP |
+| PERAMPANEL | NR |
 | Perchlorsäure | RP |
 | PERFLENAPENT | NR |
 | PERFLISOPENT | NR |
@@ -1214,6 +1261,7 @@ Zeichenerklärung:
 | PERINDOPRIL | RP |
 | PERMETHRIN | NR |
 | PERPHENAZIN | RP |
+| PERTUZUMAB | NR |
 | PHENAZON | RP |
 | PHENAZOPYRIDIN | RP |
 | PHENIRAMIN | RP |
@@ -1258,6 +1306,7 @@ Zeichenerklärung:
 | PIROXICAM | NR, R64 |
 | PITAVASTATIN | RP |
 | PIVMECILLINAM | NR |
+| PIXANTRON | NR |
 | Plasma vom Menschen | NR |
 | PLERIXAFOR | NR |
 | Podophyllotoxin | NR |
@@ -1265,6 +1314,8 @@ Zeichenerklärung:
 | POLYESTRADIOL PHOSPHAT | RP |
 | POLYMYXIN B | NR |
 | Polystyrolsulfonsäure | RP |
+| POMALIDOMID | NR |
+| PONATINIB | NR |
 | PORFIMER | NR |
 | POSACONAZOL | RP |
 | PRAJMALIUM BITARTRAT | RP |
@@ -1325,6 +1376,7 @@ Zeichenerklärung:
 | RABEPRAZOL | RP |
 | RACECADOTRIL | NR |
 | RACEPHEDRIN | RP, R 26 |
+| Radium-223-dichlorid | NR |
 | RALOXIFEN | NR |
 | RALTEGRAVIR | NR |
 | RALTITREXED | NR |
@@ -1336,12 +1388,14 @@ Zeichenerklärung:
 | RASAGILIN | NR |
 | Raubasin | RP |
 | REBOXETIN | NR |
+| REGORAFENIB | NR |
 | REPAGLINID | NR |
 | REPROTEROL | RP |
 | RESERPIN | RP |
 | Resorcin | RP, R 35 |
 | RETAPAMULIN | NR |
 | RETEPLASE | NR |
+| RETIGABIN | RP |
 | RETINOL | RP, R 29, R 63, W 11 |
 | REVIPARIN | RP |
 | RIBAVIRIN | NR |
@@ -1373,6 +1427,7 @@ Zeichenerklärung:
 | ROXITHROMYCIN | NR |
 | RUFINAMID | RP |
 | RUPATADIN | RP |
+| RUXOLITINIB | NR |
 | SALBUTAMOL | RP |
 | Salicylsäure | RP, R 36 |
 | Salze, Ester | RP, R 29 |
@@ -1401,9 +1456,11 @@ Zeichenerklärung:
 | SILDENAFIL | RP |
 | SILIBININ | RP |
 | SIMVASTATIN | RP |
+| SIPULEUCEL-T | NR |
 | SIROLIMUS | NR |
 | SITAGLIPTIN | NR |
 | SITAXENTAN NATRIUM | NR |
+| SOLIFENACIN | RP |
 | Solutio Formaldehydi | RP |
 | SOMATOSTATIN | RP |
 | SOMATROPIN | RP |
@@ -1450,7 +1507,7 @@ Zeichenerklärung:
 | SUXAMETHONIUM CHLORID | NR |
 | TACALCITOL | RP |
 | TACROLIMUS | NR |
-| TADALAFIL | NR |
+| TADALAFIL | RP |
 | TAFAMIDIS | NR |
 | TAFLUPROST | RP |
 | TAMOXIFEN | NR |
@@ -1459,6 +1516,7 @@ Zeichenerklärung:
 | TAUROLIDIN | NR |
 | TAZAROTEN | RP |
 | TAZOBACTAM | NR |
+| TEDUGLUTID | NR |
 | TEGAFUR | NR |
 | TEICOPLANIN | NR |
 | TELAPREVIR | NR |
@@ -1478,6 +1536,7 @@ Zeichenerklärung:
 | TERBINAFIN | RP, R29 |
 | TERBUTALIN | RP |
 | TERFENADIN | NR |
+| TERIFLUNOMID | NR |
 | TERIPARATID | NR |
 | TERIZIDON | NR |
 | TERLIPRESSIN | NR |
@@ -1566,6 +1625,7 @@ Zeichenerklärung:
 | TROSPIUM CHLORID | RP |
 | TUBOCURARIN CHLORID | NR |
 | TULOBUTEROL | RP |
+| TUROCTOCOG ALFA | NR |
 | TYROTHRICIN | NR, RP für äußerliche Anwendung und in Lutschtabletten |
 | ULIPRISTAL | RP |
 | UNOPROSTON | RP |
@@ -1579,13 +1639,15 @@ Zeichenerklärung:
 | VALPROINSÄURE | RP |
 | VALSARTAN | RP |
 | VANCOMYCIN | NR |
-| VARDENAFIL | NR |
+| VARDENAFIL | RP |
 | VARENICLINTARTRAT | NR |
 | VECURONIUM BROMID | NR |
+| VEMURAFENIB | NR |
 | VENLAFAXIN | NR |
 | VERAPAMIL | RP |
 | VERTEPORFIN | NR |
 | VIGABATRIN | RP |
+| VILANTEROL | RP |
 | VILDAGLIPTIN | NR |
 | VINBLASTIN | NR |
 | VINCAMIN | RP |
@@ -1594,6 +1656,8 @@ Zeichenerklärung:
 | VINFLUNIN | NR |
 | VINORELBIN | NR |
 | VINPOCETIN | RP |
+| VISMODEGIB | NR |
+| VORTIOXETIN | NR |
 | VORICONAZOL | RP |
 | VOTUMUMAB | NR |
 | Wasserstoffperoxid | RP, R 55 |
@@ -1689,7 +1753,7 @@ Zeichenerklärung:
 | R 4 | ausgenommen zur Behandlung der Nasenschleimhaut |
 | R 5 | ausgenommen bis 0,003 mg pro Dosis |
 | R 6 | ausgenommen bis 0,1 mg pro Dosis |
-| R 7 | ausgenommen für innerliche Anwendung bis 0,25 mg Jod pro Dosis und ausgenommen Kaliumjodid - Tabletten 65 mg zur Prophylaxe im nuklearen Katastrophenfall |
+| R 7 | ausgenommen für innerliche Anwendung bis 0,25 mg Jod pro Dosis und ausgenommen Kaliumjodid Tabletten 65 mg zur Prophylaxe im nuklearen Katastrophenfall |
 | R 8 | ausgenommen bis 0,001 g pro Dosis |
 | R 9 | ausgenommen bis 0,001 g Kobalt pro Dosis |
 | R 10 | ausgenommen für innerliche Anwendung bis 0,003 g Kupfer pro Tag und ausgenommen für äußerliche Anwendung |
@@ -1766,7 +1830,7 @@ Zeichenerklärung:
 | R 94 | ausgenommen für Nasensalben und Nasenöle, sofern mit W1 versehen, oder zur äußerlichen Anwendung bis 3% |
 | R 95 | ausgenommen für Nasensalben, Nasenöle sofern mit W1 und W12 versehen und ausgenommen für die äußerliche Anwendung bis 3% und ausgenommen bis 60 mg pro Dosis, sofern mit W12 versehen |
 | R 96 | ausgenommen bis 10 mg pro Dosis |
-| R 97 | ausgenommen zur kurzzeitigen Behandlung von Refluxsymptomen (z.B. Sodbrennen, saures Aufstoßen) bei Erwachsenen bis 20 mg pro Tag |
+| R 97 | ausgenommen zur kurzzeitigen Behandlung von Refluxsymptomen (z. B. Sodbrennen, saures Aufstoßen) bei Erwachsenen bis 20 mg pro Tag |
 **Anhang II**
 **Warnhinweise**
 | W 1 | Darf Kindern unter sechs Jahren nur über ärztliche Anordnung gegeben werden. |
@@ -1926,7 +1990,7 @@ Zeichenerklärung:
 | DORAMECTIN | NR |
 | DOXYCYCLIN | NR |
 | Eimeria | NR |
-| Eisen (II) - Salze und Chelate | RP |
+| Eisen (II) Salze und Chelate | RP |
 | EMBUTRAMID | RP |
 | EMODEPSID | RP |
 | ENALAPRIL | RP |
@@ -1971,6 +2035,7 @@ Zeichenerklärung:
 | Hydrocortison | NR |
 | HYDROXYZIN | RP |
 | IBAFLOXACIN | NR |
+| IMEPITOIN | RP |
 | IMIDAPRIL | RP |
 | INDOXACARB | RP |
 | INSULIN | RP |
@@ -1979,14 +2044,17 @@ Zeichenerklärung:
 | IVERMECTIN | NR |
 | Jod | RP |
 | Jodide | RP |
+| Kaliumbromid | RP |
 | KANAMYCIN | NR |
 | KETAMIN | NR |
 | KETANSERIN | RP |
+| Ketoconazol | RP |
 | KETOPROFEN | RP |
 | Kreosot | RP |
 | Kupfer und seine Verbindungen | RP |
 | Lecirelin | NR |
 | LEVAMISOL | RP |
+| Levothyroxin | RP |
 | LIDOCAIN | RP |
 | LINCOMYCIN | NR |
 | LINDAN | RP |
@@ -2016,6 +2084,7 @@ Zeichenerklärung:
 | MOFEBUTAZON | NR |
 | Molybdate | RP |
 | MOMETASON | NR |
+| Monensin | NR |
 | MONEPANTEL | RP |
 | MORANTEL | RP |
 | MOXIDECTIN | NR |
@@ -2034,6 +2103,7 @@ Zeichenerklärung:
 | Nitenpyram | RP |
 | NITROSCANAT | RP |
 | NYSTATIN | NR |
+| OCLACITINIB Maleat | RP |
 | OMEPRAZOL | RP |
 | ORBIFLOXACIN | NR |
 | ORGOTEIN | RP |
@@ -2050,6 +2120,7 @@ Zeichenerklärung:
 | PEFORELIN | RP |
 | PENETHACILLIN | NR |
 | PENTOBARBITAL | NR |
+| PERGOLID Mesilat | RP |
 | PERMETHRIN | RP |
 | PHENOBARBITAL | NR |
 | Phenol | RP |
@@ -2114,6 +2185,7 @@ Zeichenerklärung:
 | SULFANILAMID | RP |
 | SULFATHIAZOL | RP |
 | SUXIBUZON | NR |
+| TELMISARTAN | RP |
 | TEPOXALIN | RP |
 | TESTOSTERON | RP |
 | TETRACAIN | RP, NR für die Anwendung am Auge |
