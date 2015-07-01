@@ -17,30 +17,32 @@ language_status: "official"
 
 **1. Abschnitt**
 **Anwendungsbereich, Allgemeines**
-§ 1. Das Gericht hat nachstehende Beträge von Amts wegen einzubringen:
+**Gegenstand der Einbringung im Justizverwaltungsweg**
+§ 1. Von Amts wegen sind folgende Beträge einzubringen:
 - 1. Gerichts- und Justizverwaltungsgebühren;
-- 2. Geldstrafen aller Art, die von den Gerichten (ausgenommen in Disziplinarangelegenheiten der Rechtsanwälte und Rechtsanwaltsanwärter) verhängt worden sind, oder deren Einbringung nach besonderen Vorschriften den Gerichten obliegt, von Gerichten und Justizbehörden verhängte Ordnungs- und Mutwillensstrafen sowie von den Gerichten für verfallen erklärte Geldbeträge;
-- 3. die Kosten des Strafverfahrens sowie die nicht bereits durch Einhebung gemäß § 32 Abs. 3 StVG hereingebrachten Beiträge zu den Kosten des Strafvollzugs und der Unterbringung nach § 21 Abs. 1 oder 2, § 22 oder § 23 StGB, sofern sie nicht für uneinbringlich erklärt worden sind;
-- 4. die Kosten der Vollstreckung einer Haftstrafe, die von einem Gericht als Ordnungs-, Mutwillens- oder Zwangsstrafe (Zwangsmittel) oder nach der Verordnung betreffend die Behandlung der Winkelschreiber, RGBl. Nr. 114/1857, verhängt worden ist, sofern diese Kosten nicht von einer Partei vorschußweise berichtigt worden sind;
-- 5. in bürgerlichen Rechtssachen alle Kosten, die aus Amtsgeldern berichtigt wurden, sofern sie von einer Partei zu ersetzen sind. Solche Kosten sind insbesondere:
+- 2. Geldstrafen und Geldbußen aller Art mit Ausnahme jener nach Z 3, Zwangsgelder, Zwangs- und Beugestrafen, die von ordentlichen Gerichten (ausgenommen in Disziplinarangelegenheiten der Rechtsanwälte und Rechtsanwaltsanwärter) verhängt worden sind oder deren Einbringung nach besonderen Vorschriften den ordentlichen Gerichten obliegt, von ordentlichen Gerichten und Justizbehörden verhängte Ordnungs- und Mutwillensstrafen sowie die Kosten des elektronisch überwachten Hausarrests (§ 156b Abs. 3 StVG);
+- 3. von ordentlichen Gerichten in Strafsachen verhängte Geldstrafen aller Art sowie für verfallen erklärte Geldbeträge;
+- 4. Kosten des Strafverfahrens und des Disziplinarverfahrens (ausgenommen in Disziplinarangelegenheiten der Rechtsanwälte und Rechtsanwaltsanwärter), die nicht bereits durch Einhebung gemäß § 32 Abs. 3 StVG hereingebrachten Beiträge zu den Kosten des Strafvollzugs und der Unterbringung nach § 21 Abs. 1 oder 2, § 22 oder § 23 StGB, sofern sie nicht für uneinbringlich erklärt worden sind, sowie die Kosten der Vollstreckung einer Haftstrafe, die von einem ordentlichen Gericht als Ordnungs-, Zwangs- oder Sicherungsmittel oder nach der Verordnung betreffend die Behandlung der Winkelschreiber, RGBl. Nr. 114/1857, verhängt worden ist;
+- 5. in bürgerlichen Rechtssachen alle Kosten, die aus Amtsgeldern berichtigt oder sonst vom Bund vorläufig getragen wurden, sofern sie von einer Partei zu ersetzen sind. Solche Kosten sind insbesondere
   - a) die Kosten von Amtshandlungen außerhalb des Gerichtes,
   - b) die Vollzugsgebühren nach dem Vollzugsgebührengesetz,
-  - c) die Gebühren der Zeugen, Sachverständigen, Dolmetsche und Beisitzer,
+  - c) die Gebühren der Zeugen, Sachverständigen, Dolmetscher und Beisitzer; von Amts wegen einzubringen sind auch die diesen rechtskräftig auferlegten Rückzahlungen,
   - d) die Einschaltungskosten,
-  - e) die anläßlich einer Beförderung oder Verwahrung von Personen oder Sachen entstandenen Kosten, mit Ausnahme der Belohnung des Verwahrers,
-  - f) die einer Partei auf Grund der ihr bewilligten Verfahrenshilfe ersetzten Reisekosten,
-  - g) der gemäß § 73b Abs. 2 ZPO bestimmte Betrag an Kosten der psychosozialen Prozessbegleitung;
-- 6. die auf Grund besonderer Vorschriften aus Anlaß eines gerichtlichen Verfahrens für dritte Personen oder Stellen einzubringenden Beträge, insbesondere
-  - a) die Belohnung des gerichtlichen Zwangsverwalters und die ihm rechtskräftig auferlegten Ersätze sowie die Belohnung des gerichtlich bestellten Verwahrers,
-  - b) die gerichtlich bestimmten Gebühren der Notare für ihre Amtshandlungen, sofern der Notar um ihre Einhebung ersucht,
-  - c) die Kosten der durch einen gerichtlich bestellten Revisor vorgenommenen Revision von Erwerbs- und Wirtschaftsgenossenschaften;
-- 7. in bürgerlichen Rechtssachen die Kosten, die von einer ausländischen Behörde aus Anlaß der Erledigung eines Zustellungs- oder Rechtshilfeersuchens getragen wurden, auch wenn sie der ersuchten Behörde nicht zu ersetzen sind, sofern sich diese Kosten aus den in Erledigung des Ersuchens übersendeten Akten ergeben.
+  - e) die anlässlich einer Beförderung oder Verwahrung von Personen oder Sachen entstandenen Kosten mit Ausnahme der Belohnung eines gerichtlich bestellten Verwahrers (Z 6 lit. a),
+  - f) die einer Partei auf Grund der ihr bewilligten Verfahrenshilfe ersetzten Reisekosten und die notwendigen Barauslagen ihres Vertreters sowie die Kosten eines Kurators, die die Partei sonst zu bestreiten gehabt hätte,
+  - g) die gemäß § 73b Abs. 2 ZPO bestimmten Kosten der psychosozialen Prozessbegleitung;
+- 6. die aus Anlass eines Verfahrens vor den ordentlichen Gerichten für dritte Personen oder Stellen auf deren Antrag einzubringenden Beträge, insbesondere
+  - a) die Entlohnung des Zwangsverwalters (§ 113 EO) und die ihm rechtskräftig auferlegten Ersätze sowie die Belohnung des gerichtlich bestellten Verwahrers,
+  - b) die gerichtlich bestimmten Gebühren der Notare für ihre Amtshandlungen als Gerichtskommissäre,
+  - c) die Kosten der durch einen gerichtlich bestellten Revisor vorgenommenen Revision von Erwerbs- und Wirtschaftsgenossenschaften,
+  - d) die gerichtlich bestimmten Gebühren der Sachverständigen und Dolmetscher;
+- 7. in bürgerlichen Rechtssachen die Kosten, die von einer ausländischen Behörde aus Anlass der Erledigung eines Zustellungs- oder Rechtshilfeersuchens getragen wurden, auch wenn sie der ersuchten Behörde nicht zu ersetzen sind, sofern sich diese Kosten aus den in Erledigung des Ersuchens übersendeten Akten ergeben.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40167959","since":"2015-07-01","amended_by":"BGBl. I Nr. 19/2015"} -->
 
 **Kostentragung**
-§ 2. (1) Die im § 1 Z 5 genannten Kosten sind, sofern hiefür kein Kostenvorschuß (§ 3) erlegt wurde oder keine andere Regelung getroffen ist, aus Amtsgeldern zu berichtigen; diese und die im § 1 Z 7 genannten Kosten sind dem Bund von der Partei zu ersetzen, die nach den bestehenden Vorschriften hiezu verpflichtet ist. Hiebei ist, wenn über die Kostenersatzpflicht der Parteien schon rechtskräftig entschieden worden ist, von dieser Entscheidung auszugehen. Mangels einer Vorschrift oder Entscheidung sind diese Beträge von denjenigen Beteiligten zu ersetzen, die sie veranlaßt haben oder in deren Interesse die Amtshandlung vorgenommen wurde. Mehrere Personen, die zum Ersatz desselben Betrages verpflichtet sind, haften zur ungeteilten Hand.
+§ 2. (1) Die im § 1 Z 5 lit. a bis f genannten Kosten sind, sofern hiefür kein Kostenvorschuß (§ 3) erlegt wurde oder keine andere Regelung getroffen ist, aus Amtsgeldern zu berichtigen; diese und die im § 1 Z 5 lit. g und Z 7 genannten Kosten sind dem Bund von der Partei zu ersetzen, die nach den bestehenden Vorschriften hiezu verpflichtet ist. Hiebei ist, wenn über die Kostenersatzpflicht der Parteien schon rechtskräftig entschieden worden ist, von dieser Entscheidung auszugehen. Mangels einer Vorschrift oder Entscheidung sind diese Beträge von denjenigen Beteiligten zu ersetzen, die sie veranlaßt haben oder in deren Interesse die Amtshandlung vorgenommen wurde. Mehrere Personen, die zum Ersatz desselben Betrages verpflichtet sind, haften zur ungeteilten Hand.
 (2) Sind in bürgerlichen Rechtssachen die Kosten einer Amtshandlung, die den Betrag von 300 Euro übersteigen, aus Amtsgeldern zu berichtigen oder berichtigt worden, so hat das erkennende Gericht (der Vorsitzende) mit der Auszahlungsanweisung oder, wenn die Auszahlung nicht vom Richter angeordnet wird, unverzüglich nach dieser Anweisung mit gesondertem Beschluß dem Grunde nach zu bestimmen, welche Partei in welchem Umfang diese Kosten nach Abs. 1 zu ersetzen hat. Gegen diesen Beschluß ist der Rekurs zulässig.
 (3) In den Fällen des § 70 ZPO ist der Gegner der zur Verfahrenshilfe zugelassenen Partei zum Ersatz der im § 1 Z 5 genannten Kosten, die die Verfahrenshilfe genießende Partei zu entrichten gehabt hätte, nur verpflichtet, soweit ihm die Kosten des Rechtsstreites auferlegt sind oder soweit er die Kosten durch Vergleich übernommen hat. Im Zweifel ist die Hälfte der Kosten einzuheben.
 
@@ -127,19 +129,20 @@ Das Zurückbehaltungsrecht steht dem Bund schon vor dem Entstehen der Zahlungspf
 <!-- {"label":"§ 8","id":"NOR40167968","since":"2015-07-01","amended_by":"BGBl. I Nr. 19/2015"} -->
 
 **Verjährung**
-§ 8. (1) Der Anspruch des Bundes auf Bezahlung der Gebühren und Kosten und der Anspruch auf Rückerstattung von unrichtig berechneten Gebühren und Kosten verjähren in fünf Jahren. Die Verjährungsfristen beginnen mit Ablauf des Jahres zu laufen, in dem der Gebühren- und Kostenanspruch entstanden ist und die Person des Zahlungspflichtigen feststeht, frühestens jedoch mit rechtskräftiger Beendigung des Grundverfahrens.
+§ 8. (1) Der Anspruch des Bundes auf Entrichtung der Beträge nach § 1, ausgenommen jener nach § 1 Z 3 und 6, verjährt in fünf Jahren. Die Verjährungsfrist beginnt mit Ablauf des Jahres zu laufen, in dem der Anspruch entstanden ist und die Person des Zahlungspflichtigen feststeht, frühestens jedoch mit rechtskräftiger Beendigung des Grundverfahrens.
 (2) Die Verjährung wird durch die Aufforderung zur Zahlung, die Einbringung eines Ansuchens um Stundung oder Nachlaß und durch jede Eintreibungshandlung unterbrochen; diesfalls ist die Dauer eines Rechtsmittelverfahrens in die Verjährungszeit nicht einzurechnen.
 (3) Soweit fällige Gerichtsgebühren und Kosten durch eine bücherliche Eintragung gesichert sind, kann innerhalb von dreißig Jahren nach erfolgter Eintragung gegen die Geltendmachung der durch das Pfandrecht gesicherten Forderung die seither eingetretene Verjährung der Beträge nicht eingewendet werden.
+(4) Der Anspruch auf Rückzahlung nach § 6c Abs. 1 erlischt fünf Jahre nach Ablauf des Kalenderjahrs, in dem die Beträge entrichtet wurden. Die Verjährung wird durch die Einbringung des Rückzahlungsantrags und jede Verfahrenshandlung im Rückzahlungsverfahren unterbrochen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40167970","since":"2015-07-01","amended_by":"BGBl. I Nr. 19/2015"} -->
 
 **Stundung und Nachlass**
 § 9. (1) Auf Antrag kann die vorgeschriebene Zahlungsfrist verlängert oder die Entrichtung in Teilbeträgen gestattet werden (Stundung), wenn die Einbringung mit besonderer Härte für den Zahlungspflichtigen verbunden wäre und entweder die Einbringlichkeit durch die Stundung nicht gefährdet oder Sicherheit geleistet wird. Wird eine Rate nicht oder verspätet bezahlt, so wird die Stundung wirkungslos (Terminverlust).
-(2) Gebühren und Kosten können auf Antrag nachgelassen werden, wenn die Einbringung mit besonderer Härte für den Zahlungspflichtigen verbunden wäre oder wenn der Nachlass im öffentlichen Interesse gelegen ist.
+(2) Gebühren und Kosten können auf Antrag nachgelassen werden, wenn die Einbringung mit besonderer Härte für den Zahlungspflichtigen verbunden wäre oder wenn der Nachlass im öffentlichen Interesse gelegen ist. Eine besondere Härte kann auch dann vorliegen, wenn sich aus dem Grundverfahren oder aus den Ergebnissen eines Sachwalterschaftsverfahrens ergibt, dass der Zahlungspflichtige zum Zeitpunkt der Gebühren auslösenden Verfahrenshandlung nicht einsichts- und urteilsfähig war und die Verfahrenshandlung in der Folge nicht genehmigt wurde.
 (3) Ein Stundungs- oder Nachlassantrag hat keine aufschiebende Wirkung. Auf Antrag ist jedoch die Einbringung bis zur Entscheidung über das Stundungs- oder Nachlassbegehren aufzuschieben, sofern nicht dadurch die Einbringlichkeit gefährdet würde oder das Begehren wenig erfolgversprechend erscheint.
 (4) Über Anträge nach Abs. 1 bis 3 entscheidet der Präsident des Oberlandesgerichts Wien im Justizverwaltungsverfahren durch Bescheid; er kann den Leiter oder andere Bedienstete der Einbringungsstelle ermächtigen, diese Angelegenheiten in seinem Namen zu erledigen und zu unterfertigen. Bei Beträgen über 30 000 Euro bedarf die Gewährung einer Stundung oder eines Nachlasses der Zustimmung des Bundesministeriums für Justiz. Über Anträge auf Stundung und Nachlass von Beträgen aus Grundverfahren beim Bundesministerium für Justiz entscheidet die Bundesministerin für Justiz. Auf das Verfahren in Stundungs- und Nachlassangelegenheiten sind § 6b, § 7 Abs. 3 bis 7 sinngemäß anzuwenden.
-(5) Die Bestimmungen der Abs. 1 bis 4 gelten nicht für Geldstrafen jeder Art und für die für dritte Personen oder Stellen einzubringenden Beträge (§ 1 Z 6).
+(5) Die Bestimmungen der Abs. 1 bis 4 gelten nicht für die in § 1 Z 3, 4 und 6 angeführten Beträge. Über Stundung, Nachlass und Uneinbringlichkeit der in § 1 Z 2 angeführten Beträge ist von jenem Gericht oder jener Behörde zu entscheiden, das bzw. die das Grundverfahren geführt hat.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40167971","since":"2015-07-01","amended_by":"BGBl. I Nr. 19/2015"} -->
@@ -155,10 +158,9 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 **3. Abschnitt**
 **Vollstreckung der im Vorschreibungsverfahren bestimmten Beträge**
 **Einbringungsstelle**
-§ 11. (1) Ist der Zahlungspflichtige säumig, so ist der geschuldete Betrag im Wege der gerichtlichen Zwangsvollstreckung durch die Einbringungsstelle namens des Bundes einzutreiben. Die Einbringungsstelle ist beim Oberlandesgericht Wien eingerichtet und untersteht dem Präsidenten dieses Gerichts.
+§ 11. (1) Ist der Zahlungspflichtige säumig, so sind die nach dem zweiten Abschnitt bestimmten Beträge samt der unberichtigten Verfahrenskosten im Wege der gerichtlichen Zwangsvollstreckung durch die Einbringungsstelle namens des Bundes einzutreiben. Die Einbringungsstelle ist beim Oberlandesgericht Wien eingerichtet und untersteht dem Präsidenten dieses Gerichts.
 (2) Soll nicht nur Zwangsvollstreckung auf bewegliche körperliche Sachen (§§ 249 bis 289 EO) geführt werden, so kann die Einbringungsstelle die Finanzprokuratur ersuchen, die Exekution zu führen.
-(3) Würde der geschuldete Betrag außer der Einhebungsgebühr die Wertgrenze von 7 Euro nicht übersteigen (Kleinbetrag), so hat die Erlassung eines Zahlungsauftrages zu unterbleiben und es ist von der Eintreibung abzusehen; diese Bestimmung ist jedoch auf Geldstrafen und auf solche Kleinbeträge nicht anzuwenden, die deshalb einzubringen sind, weil der Zahlungspflichtige die Schuld nicht zur Gänze berichtigt hat (Restbeträge).
-(4) Lautet ein Zahlungsauftrag, der in das Ausland zuzustellen wäre, auf einen Betrag, der 47 Euro nicht übersteigt, so ist von der Zustellung des Zahlungsauftrages und der Eintreibung abzusehen.
+(Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 19/2015)
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40167974","since":"2015-07-01","amended_by":"BGBl. I Nr. 19/2015"} -->
