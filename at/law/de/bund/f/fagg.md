@@ -117,13 +117,13 @@ language_status: "official"
 (3) Der Unternehmer hat dem Verbraucher innerhalb einer angemessenen Frist nach dem Vertragsabschluss, spätestens jedoch mit der Lieferung der Waren oder vor dem Beginn der Dienstleistungserbringung, eine Bestätigung des geschlossenen Vertrags auf einem dauerhaften Datenträger zur Verfügung zu stellen, die die in § 4 Abs. 1 genannten Informationen enthält, sofern er diese Informationen dem Verbraucher nicht schon vor Vertragsabschluss auf einem dauerhaften Datenträger bereitgestellt hat. Gegebenenfalls muss die Vertragsbestätigung auch eine Bestätigung der Zustimmung und Kenntnisnahme des Verbrauchers nach § 18 Abs. 1 Z 11 enthalten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40162334","since":"2014-06-13"} -->
+<!-- {"label":"§ 8","id":"NOR40162353","since":"2015-07-01"} -->
 
 **Besondere Erfordernisse bei elektronisch geschlossenen Verträgen**
 § 8. (1) Wenn ein elektronisch, jedoch nicht ausschließlich im Weg der elektronischen Post oder eines damit vergleichbaren individuellen elektronischen Kommunikationsmittels geschlossener Fernabsatzvertrag den Verbraucher zu einer Zahlung verpflichtet, hat der Unternehmer den Verbraucher, unmittelbar bevor dieser seine Vertragserklärung abgibt, klar und in hervorgehobener Weise auf die in § 4 Abs. 1 Z 1, 4, 5, 14 und 15 genannten Informationen hinzuweisen.
 (2) Der Unternehmer hat dafür zu sorgen, dass der Verbraucher bei der Bestellung ausdrücklich bestätigt, dass die Bestellung mit einer Zahlungsverpflichtung verbunden ist. Wenn der Bestellvorgang die Aktivierung einer Schaltfläche oder die Betätigung einer ähnlichen Funktion erfordert, muss diese Schaltfläche oder Funktion gut lesbar ausschließlich mit den Worten „zahlungspflichtig bestellen“ oder einer gleichartigen, eindeutigen Formulierung gekennzeichnet sein, die den Verbraucher darauf hinweist, dass die Bestellung mit einer Zahlungsverpflichtung gegenüber dem Unternehmer verbunden ist. Kommt der Unternehmer den Pflichten nach diesem Absatz nicht nach, so ist der Verbraucher an den Vertrag oder seine Vertragserklärung nicht gebunden.
 (3) Auf Websites für den elektronischen Geschäftsverkehr ist spätestens bei Beginn des Bestellvorgangs klar und deutlich anzugeben, ob Lieferbeschränkungen bestehen und welche Zahlungsmittel akzeptiert werden.
-(4) (Anm.: tritt mit 1.7.2015 in Kraft)
+(4) Die Abs. 1 bis 3 gelten auch für die in § 1 Abs. 2 Z 8 genannten Verträge. Die Regelungen in Abs. 2 zweiter und dritter Satz gelten auch für die in § 1 Abs. 2 Z 2 und 3 genannten Verträge, sofern diese auf die in Abs. 1 angeführte Weise geschlossen werden.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40162335","since":"2014-06-13"} -->
