@@ -951,9 +951,9 @@ beträgt sechs Wochen. Sie beginnt mit dem Zeitpunkt, in dem der Betroffene Kenn
 (5) Der Beschwerde ist eine Ausfertigung, Abschrift oder Kopie des angefochtenen Erkenntnisses anzuschließen, wenn es dem Beschwerdeführer zugestellt worden ist.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40166302","since":"2014-12-17","amended_by":"BGBl. I Nr. 92/2014"} -->
+<!-- {"label":"§ 83","id":"NOR40168086","since":"2015-07-01","amended_by":"BGBl. I Nr. 23/2015"} -->
 
-§ 83. (1) Eine Ausfertigung der Beschwerde samt Beilagen ist der belangten Behörde des Verfahrens vor dem Verwaltungsgericht, gegen dessen Erkenntnis Beschwerde erhoben wird (Beschwerdegegner), mit der Mitteilung zuzustellen, dass es dem Beschwerdegegner freisteht, innerhalb einer Frist, die mindestens drei Wochen zu betragen hat, eine Gegenschrift zu erstatten.
+§ 83. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 23/2015)
 (2) Der Verfassungsgerichtshof kann die Parteien auffordern, binnen angemessener Frist weitere schriftliche Äußerungen und Gegenäußerungen zu erstatten. Die Parteien können auch unaufgefordert schriftliche Äußerungen und Gegenäußerungen erstatten.
 (3) § 20 Abs. 3 ist sinngemäß mit der Maßgabe anzuwenden, dass die belangte Behörde, soweit sie dies nicht bereits bei Vorlage von Akten an das Verwaltungsgericht getan hat, anlässlich der Vorlage von Akten durch das Verwaltungsgericht an den Verfassungsgerichtshof verlangen kann, dass bestimmte Akten oder Aktenbestandteile im öffentlichen Interesse von der Akteneinsicht ausgenommen werden.
 
