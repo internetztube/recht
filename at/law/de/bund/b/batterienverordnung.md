@@ -66,19 +66,19 @@ bei denen Gerätealtbatterien abgegeben werden können;
 - 18. „Massenanteil“ die in Verkehr gesetzte oder zum Eigengebrauch importierte und von einem Sammel- und Verwertungssystem gemeldete Masse an Gerätebatterien im Verhältnis zur insgesamt von Sammel- und Verwertungssystemen gemeldeten Masse an in Verkehr gesetzten Gerätebatterien;
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40098376","since":"2008-09-26"} -->
+<!-- {"label":"§ 4","id":"NOR40170495","since":"2015-07-01","amended_by":"BGBl. II Nr. 109/2015"} -->
 
 **Stoffverbote und Vermeidung**
 § 4. (1) Unbeschadet der Altfahrzeugeverordnung ist es verboten,
 - 1. Batterien, die mehr als 0,0005 Gewichtsprozent Quecksilber enthalten, unabhängig davon, ob sie in Geräte eingebaut sind oder nicht, und
 - 2. Gerätebatterien, die mehr als 0,002 Gewichtsprozent Cadmium enthalten, einschließlich solcher, die in Geräte eingebaut sind,
 auf jeder Handelsstufe in Verkehr zu setzen. „In-Verkehr-Setzen“ im Sinne dieser Bestimmung ist die entgeltliche oder unentgeltliche Lieferung oder Bereitstellung an bzw. für einen Dritten innerhalb der Europäischen Union, einschließlich die Einfuhr in das Zollgebiet der Europäischen Union.
-(2) Abs. 1 Z 1 gilt nicht für Knopfzellen mit einem Quecksilbergehalt von höchstens zwei Gewichtsprozent.
+(2) Abs. 1 Z 1 gilt bis zum 1. Oktober 2015 nicht für Knopfzellen mit einem Quecksilbergehalt von höchstens zwei Gewichtsprozent.
 (3) Abs. 1 Z 2 gilt nicht für Gerätebatterien, die zur Verwendung in folgenden Geräten und Systemen bestimmt sind:
 - 1. Notsysteme und Alarmsysteme, einschließlich Notbeleuchtung;
 - 2. medizinische Geräte;
-- 3. schnurlose Elektrowerkzeuge.
-(4) Abs. 1 gilt nicht für Batterien, sofern diese vor dem 26. September 2008 in der Europäischen Union erstmals in Verkehr gesetzt wurden.
+- 3. schnurlose Elektrowerkzeuge; diese Ausnahme gilt bis zum 31. Dezember 2016.
+(4) Batterien und Akkumulatoren, die dem Abs. 1 nicht entsprechen, jedoch vor dem jeweiligen Zeitpunkt der Geltung eines Verbotes zulässigerweise in der Europäischen Union erstmals in Verkehr gesetzt wurden, dürfen auch nach dem jeweiligen Zeitpunkt, ab dem das Verbot gilt, in Verkehr gesetzt werden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40098377","since":"2008-09-26"} -->
@@ -120,12 +120,13 @@ Hersteller von Gerätebatterien haben die in Z 3 genannten Informationen mit den
 (2) Letztvertreiber von Geräte- oder Fahrzeugbatterien haben Letztverbraucher über die Möglichkeit der Rücknahme von Geräte- und Fahrzeugaltbatterien an ihren Verkaufsstellen zu informieren.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40098380","since":"2008-09-26"} -->
+<!-- {"label":"§ 8","id":"NOR40170496","since":"2015-07-01","amended_by":"BGBl. II Nr. 109/2015"} -->
 
 **2. Abschnitt**
 **Gerätebatterien**
 **Entnehmen von Gerätebatterien**
-§ 8. Hersteller von Elektro- und Elektronikgeräten gemäß § 13a AWG 2002 haben Geräte so zu entwerfen, dass Gerätebatterien problemlos entnommen werden können. Geräten, in die Gerätebatterien eingebaut sind, müssen Anweisungen, wie diese sicher entnommen werden können, und Informationen über den Typ der eingebauten Gerätebatterien für den Verbraucher beigefügt sein. Das gilt nicht für die Fälle, in denen aus Gründen der Sicherheit, der Leistung, aus medizinischen Gründen oder aus Gründen der Vollständigkeit von Daten eine ununterbrochene Stromversorgung notwendig und eine ständige Verbindung zwischen dem Gerät und der Batterie erforderlich ist.
+§ 8. (1) Hersteller von Elektro- und Elektronikgeräten gemäß § 13a AWG 2002 haben Geräte so zu entwerfen, dass Gerätebatterien vom Letztverbraucher oder von qualifizierten Fachleuten, die vom Hersteller unabhängig sind, problemlos entnommen werden können. Geräten, in die Gerätebatterien eingebaut sind, müssen Anweisungen, wie diese sicher von den Letztverbrauchern oder qualifizierten Fachleuten entnommen werden können, und Informationen über den Typ der eingebauten Gerätebatterien für den Verbraucher beigefügt sein.
+(2) Abs. 1 gilt nicht für die Fälle, in denen aus Gründen der Sicherheit, der Leistung, aus medizinischen Gründen oder aus Gründen der Vollständigkeit von Daten eine ununterbrochene Stromversorgung notwendig und eine ständige Verbindung zwischen dem Gerät und der Batterie erforderlich ist.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40098381","since":"2008-09-26"} -->
@@ -222,14 +223,14 @@ wodurch die entsprechenden Verpflichtungen auf den Betreiber des Systems überge
 (3) Hersteller und Eigenimporteure haben dem jeweiligen Sammel- und Verwertungssystem entsprechende Prüfrechte, insbesondere über die von ihnen in Verkehr gesetzten Massen an Batterien, einzuräumen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40098389","since":"2008-09-26"} -->
+<!-- {"label":"§ 17","id":"NOR40170497","since":"2015-07-01","amended_by":"BGBl. II Nr. 109/2015"} -->
 
 **Voraussetzungen für die Errichtung und den Betrieb eines Sammel- und Verwertungssystems**
 § 17. (1) Ein Sammel- und Verwertungssystem für Altbatterien kann zur Übernahme der Verpflichtungen gemäß § 16 Abs. 1 oder 2 nur gesamthaft für eine oder mehrere Sammel- und Behandlungskategorien errichtet und betrieben werden.
 (2) Sammel- und Verwertungssysteme für Gerätealtbatterien haben eine entsprechende Flächendeckung im gesamten Bundesgebiet nachzuweisen, wobei jedenfalls der Verpflichtung des § 9 Abs. 3 entsprechend mindestens eine Sammelstelle je politischem Bezirk eingerichtet und ein Entsorgungslogistikplan erstellt werden muss, mit dem nachgewiesen wird, dass die Abholung von den Sammelstellen gemäß § 3 Z 15 erfolgen kann.
 (3) Sammel- und Verwertungssysteme für Fahrzeugaltbatterien haben einen Entsorgungslogistikplan zu erstellen, mit dem nachgewiesen wird, dass die Abholung von Vertreibern, Sammel- und Verwertungssystemen für Altfahrzeuge und Sammelstellen der Gemeinden (Gemeindeverbände) in allen politischen Bezirken erfolgen kann.
 (4) Die Einhebung der Mittel hat nach folgenden Grundsätzen zu erfolgen:
-- 1. Es sind allgemein gültige Tarife bezogen auf eine Sammel- und Behandlungskategorie oder – soweit dies sachlich gerechtfertigt ist – bezogen auf Gruppen von Altbatterien, die hinsichtlich der Anforderungen an die Sammlung und Behandlung vergleichbar sind (Altbatteriegruppen-Tarifkategorien), vorzusehen; dabei sind alle Vertragspartner nach gleichen Grundsätzen zu behandeln.
+- 1. Es sind allgemein gültige Tarife bezogen auf eine Sammel- und Behandlungskategorie oder bezogen auf Gruppen von Altbatterien, die hinsichtlich der Anforderungen an die Sammlung und Behandlung vergleichbar sind (Altbatteriegruppen-Tarifkategorien), vorzusehen; dabei sind alle Vertragspartner nach gleichen Grundsätzen zu behandeln.
 - 2. Die Tarife sind aufgrund einer nachvollziehbaren Kostenkalkulation so zu gestalten, dass die zu erwartenden Kosten für die im Kalenderjahr gesammelten (erfassten) Altbatterien einer Sammel- und Behandlungskategorie oder Altbatteriegruppe einschließlich deren Behandlungskosten sowie der Aufwendungen für die Koordinierungsstelle auf die insgesamt in demselben Kalenderjahr erwartete in Verkehr gebrachte Masse der entsprechenden Sammel- und Behandlungskategorie oder Altbatteriegruppe, hinsichtlich der eine Teilnahme an dem System erfolgt, umgelegt werden.
 - 3. Sammel- und Verwertungssysteme haben eine angemessene Mitwirkung der systemteilnehmenden Hersteller im Hinblick auf die Kontrolle der Mitteleinhebung, insbesondere eine vollständige Meldung der insgesamt im Kalenderquartal in Verkehr gesetzten Batterienmassen je Sammel- und Behandlungskategorie, für die am jeweiligen System teilgenommen wird, inklusive einer Zuordnung zu den jeweiligen Tarifen, vertraglich sicherzustellen.
 (5) Sammel- und Verwertungssysteme für Geräte- oder Fahrzeugaltbatterien haben die jeweilige firmenmäßig gezeichnete Vereinbarung gemäß § 29 Abs. 4 AWG 2002 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft als Antragsunterlage für die Genehmigung des Systems vorzulegen. Eine Änderung der Vereinbarung oder der Abschluss einer neuen Vereinbarung ist ebenfalls vorzulegen, bewirkt aber keine Änderungsgenehmigung gemäß § 29 Abs. 1 AWG 2002.
@@ -294,34 +295,34 @@ diese Vergütung haben die Sammel- und Verwertungssysteme entsprechend ihrer Mas
 (5) Die Vereinbarungen mit den Sammel- und Verwertungssystemen für Fahrzeugaltbatterien haben in Präzisierung des Inhalts des § 13b Abs. 1 Z 1 AWG 2002 zu umfassen, dass die Zustimmung des Systems zur Abwicklung der Abholungen insbesondere von Sammelstellen von Gemeinden (Gemeindeverbänden) durch die Koordinierungsstelle unter direkter Beauftragung eines beauftragten Übernehmers des Sammel- und Verwertungssystems auf Kosten des Systems erteilt wird, sofern eine Abholung durch das System nicht rechtzeitig erfolgt. Weiters ist in dieser Vereinbarung die Koordination der Information der Letztverbraucher, über die unentgeltliche Rücknahmepflicht und Rückgabemöglichkeiten, festzulegen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40098393","since":"2008-09-26"} -->
+<!-- {"label":"§ 21","id":"NOR40170498","since":"2015-07-01","amended_by":"BGBl. II Nr. 109/2015"} -->
 
 **Meldung und Weiterleitung eines Abholbedarfs**
-§ 21. (1) Sammel- und Verwertungssysteme für Gerätealtbatterien haben entsprechend ihrem Verpflichtungsanteil gemäß Anhang 4 Gerätealtbatterien von Sammelstellen gemäß § 3 Z 15 abzuholen, wenn ihnen die Koordinierungsstelle einen Abholbedarf von Gerätealtbatterien elektronisch im Wege des Registers weiterleitet.
+§ 21. (1) Sammel- und Verwertungssysteme für Gerätealtbatterien haben entsprechend ihrem Verpflichtungsanteil gemäß Anhang 4 Gerätealtbatterien von Sammelstellen gemäß § 3 Z 15 abzuholen, wenn ihnen die Koordinierungsstelle einen Abholbedarf von Gerätealtbatterien elektronisch weiterleitet.
 Die Weiterleitung des Abholbedarfs hat folgende Angaben zu enthalten:
 - 1. GLN der Sammelstelle,
 - 2. geschätzte Masse und
 - 3. Anzahl, Art, Form und Größe des Sammelbehälters.
-(2) Das Sammel- und Verwertungssystem hat der Koordinierungsstelle unverzüglich die GLN des beauftragten Übernehmers im Wege des Registers zu melden.
-(3) Der beauftragte Übernehmer hat vor der Übernahme von Gerätealtbatterien das Datum der Abholung (Datum des Transportbeginns) und die GLN des Standortes, zu dem die Abfälle voraussichtlich gebracht werden, im Wege des Registers der Koordinierungsstelle zu melden.
-(4) Der beauftragte Übernehmer hat nach erfolgter Abholung die GLN des Standortes, zu dem die Abfälle gebracht wurden, das Datum des Empfangs und die gewogene Masse im Wege des Registers der Koordinierungsstelle zu melden.
+(2) Das Sammel- und Verwertungssystem hat der Koordinierungsstelle unverzüglich die GLN des beauftragten Übernehmers zu melden.
+(3) Der beauftragte Übernehmer hat vor der Übernahme von Gerätealtbatterien das Datum der Abholung (Datum des Transportbeginns) und die GLN des Standortes, zu dem die Abfälle voraussichtlich gebracht werden, der Koordinierungsstelle zu melden.
+(4) Der beauftragte Übernehmer hat nach erfolgter Abholung die GLN des Standortes, zu dem die Abfälle gebracht wurden, das Datum des Empfangs und die gewogene Masse der Koordinierungsstelle zu melden.
 (5) Sammel- und Verwertungssysteme für Gerätealtbatterien können die Meldestrukturen gemäß Abs. 1 bis 5 für die Erfassung eigener Sammelleistungen verwenden. In diesem Fall hat der beauftragte Übernehmer abweichend zu Abs. 2 und 3 das Sammel- und Verwertungssystem, für das die eigene Sammelleistung erfasst werden soll, anzugeben.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40098394","since":"2008-05-16"} -->
+<!-- {"label":"§ 22","id":"NOR40170499","since":"2015-07-01","amended_by":"BGBl. II Nr. 109/2015"} -->
 
 **6. Abschnitt**
 **Registrierung und Meldeverpflichtungen**
 **Registrierung der Verpflichteten**
 § 22. (1) Hersteller haben folgende Daten elektronisch über die Internetseite edm.gv.at im Register gemäß § 22 Abs. 1 AWG 2002 zu registrieren und sicherzustellen, dass diese Daten bis spätestens 1. September 2008 zur Verfügung stehen:
-- 1. Namen, Anschriften (zB Sitz) des Herstellers und die für die Zustellung maßgebliche Geschäftsanschrift,
+- 1. Namen (inklusive der Handelsmarke, soweit bekannt), Anschriften (zB Sitz) des Herstellers und die für die Zustellung maßgebliche Geschäftsanschrift,
 - 2. gegebenenfalls Firmenbuchnummern, Vereinsregisternummern, Ergänzungsregisternummern oder bei natürlichen Personen die bereichsspezifische Personenkennzeichen,
 - 3. Branchenzuordnungen (vierstellig) gemäß der Verordnung (EG) Nr. 1893/2006 zur Aufstellung der statistischen Systematik der Wirtschaftszweige NACE Revision 2 und zur Änderung der Verordnung (EWG) Nr. 3037/90 sowie einiger Verordnungen der EG über bestimmte Bereiche der Statistik, ABl. Nr. L 393 vom 30.12.2006 S. 1,
 - 4. Kontaktadressen, einschließlich vorhandener E-Mail-Adressen, und Kontaktpersonen,
 - 5. die in Verkehr gesetzten Batterien unter Angabe der Sammel- und Behandlungskategorie,
 - 6. für Gerätebatterien die Sammelstellen gemäß § 3 Z 15 lit. b durch Angabe der GLN,
 - 7. das jeweilige Sammel- und Verwertungssystem, sofern eine Teilnahme erfolgt oder erfolgen muss.
-Hersteller, welche Batterien erstmals nach dem 2. August 2008 in Verkehr setzen, haben die Daten gemäß Z 1 bis 7 innerhalb von einem Monat nach Aufnahme der Tätigkeit an das Register zu übermitteln. Änderungen der Daten gemäß Z 1 bis 7 sind innerhalb von einem Monat an das Register zu übermitteln.
+Hersteller, welche Batterien erstmals nach dem 2. August 2008 in Verkehr setzen, haben die Daten gemäß Z 1 bis 7 innerhalb von einem Monat nach Aufnahme der Tätigkeit an das Register zu übermitteln. Änderungen der Daten gemäß Z 1 bis 7 sind innerhalb von einem Monat an das Register zu übermitteln. Stellt ein Hersteller seine Tätigkeit ein, hat er dies im Wege des Registers mitzuteilen.
 (2) Sammel- und Verwertungssysteme haben auf Verlangen ihrer Teilnehmer die Registrierungsdaten gemäß Abs. 1 Z 1 bis 5 und 7 an das Register weiterzuleiten.
 (3) Betreiber von Sammelstellen gemäß § 3 Z 15 haben bis spätestens 1. August 2008 zusätzlich zur Registrierung gemäß AWG 2002 die Art der Sammelstelle (§ 3 Z 15 lit. a oder lit. b) an das Register zu übermitteln. Betreiber von Sammelstellen, die erstmals nach dem 2. Juli 2008 in Betrieb genommen werden, haben zusätzlich zur Registrierung gemäß AWG 2002 die Art der Sammelstelle (§ 3 Z 15 lit. a oder lit. b) innerhalb von einem Monat nach Aufnahme dieser Tätigkeit an das Register zu übermitteln. Änderungen sind innerhalb von einem Monat an das Register zu übermitteln.
 (4) Eigenimporteure haben folgende Daten elektronisch über die Internetseite edm.gv.at im Register gemäß § 22 Abs. 1 AWG 2002 zu registrieren und sicherzustellen, dass diese Daten spätestens am 1. September 2008 zur Verfügung stehen:
@@ -381,10 +382,13 @@ oder
 Die unentgeltliche Abgabe dieser Geräte- oder Fahrzeugaltbatterien gemäß § 9 Abs. 1 oder § 12 Abs. 1 ist nicht zulässig.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40098399","since":"2008-05-16"} -->
+<!-- {"label":"§ 27","id":"NOR40170500","since":"2015-07-01","amended_by":"BGBl. II Nr. 109/2015"} -->
 
-**Umsetzung von Gemeinschaftsrecht**
-§ 27. Mit dieser Verordnung wird die Richtlinie 2006/66/EG über Batterien und Akkumulatoren sowie Altbatterien und Altakkumulatoren und zur Aufhebung der Richtlinie 91/157/EWG, ABl. Nr. L 266 vom 26.09.2006 S. 1, umgesetzt.
+**Umsetzung von Unionsrecht**
+§ 27. Mit dieser Verordnung werden
+- 1. die Richtlinie 2006/66/EG über Batterien und Akkumulatoren sowie Altbatterien und Altakkumulatoren und zur Aufhebung der Richtlinie 91/157/EWG, ABl. Nr. L 266 vom 26.09.2006 S. 1 und
+- 2. die Richtlinie 2013/56/EU zur Änderung der Richtlinie 2006/66/EG über Batterien und Akkumulatoren sowie Altbatterien und Altakkumulatoren hinsichtlich des Inverkehrbringens von Cadmium enthaltenden Gerätebatterien und –akkumulatoren, die zur Verwendung in schnurlosen Elektrowerkzeugen bestimmt sind, und von Knopfzellen mit geringem Quecksilbergehalt sowie zur Aufhebung der Entscheidung 2009/603/EG der Kommission, ABl. Nr. L 329 vom 10.12.2013 S. 5
+umgesetzt.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40170501","since":"2015-05-23","amended_by":"BGBl. II Nr. 109/2015"} -->
@@ -427,12 +431,12 @@ Die Symbole und Zeichen müssen so aufgedruckt werden, dass sie gut sichtbar, le
 | Industriealtbatterien | – |
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40098404","since":"2008-05-16"} -->
+<!-- {"label":"Anl. 4","id":"NOR40170502","since":"2015-07-01","amended_by":"BGBl. II Nr. 109/2015"} -->
 
 **Anhang 4**
 **Regeln für die Koordinierungsstelle gemäß § 20**
 **1. Massenanteil an Gerätebatterien**
-Für die Berechnung des Massenanteils sind die seit Beginn des Kalenderjahres als in Verkehr gesetzten oder zum Eigengebrauch importierten und von Sammel- und Verwertungssystemen gemeldeten Massen an Gerätebatterien heranzuziehen. Für das Jahr 2008 sind die ab dem dritten Kalenderquartal als in Verkehr gesetzten oder zum Eigengebrauch importierten und von Sammel- und Verwertungssystemen gemeldeten Massen an Batterien heranzuziehen.
+Für die Berechnung des Massenanteils sind die seit Beginn eines Kalenderquartals als in Verkehr gesetzten oder zum Eigengebrauch importierten und von Sammel- und Verwertungssystemen gemeldeten Massen an Gerätebatterien heranzuziehen. Für das Jahr 2008 sind die ab dem dritten Kalenderquartal als in Verkehr gesetzten oder zum Eigengebrauch importierten und von Sammel- und Verwertungssystemen gemeldeten Massen an Batterien heranzuziehen.
 Der Massenanteil ist getrennt für jedes Sammel- und Verwertungssystem je Kalenderquartal zu ermitteln und ist jeweils bis spätestens zwei Wochen nach Ablauf der Meldefrist gemäß § 24 festzusetzen und wird für die Berechnung des Verpflichtungsanteils des nächstfolgenden Kalenderquartals wirksam.
 Für den Fall, dass ein Sammel- und Verwertungssystem seinen Betrieb mit Ende eines Kalenderquartals einstellt, sind die in Verkehr gesetzten Massen dieses Systems der der Beendigung vorangehenden Quartale nicht mehr in die Berechnung der Massenanteile der verbleibenden Systeme der der Einstellung folgenden Quartale einzurechnen.
 Die festgesetzten Massenanteile der Sammel- und Verwertungssysteme sind jeweils zu veröffentlichen.
