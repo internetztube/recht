@@ -44,7 +44,7 @@ language_status: "official"
 (4) Scheidet ein/e öffentlich-rechtlich Bedienstete/r aus dem Dienststand oder ein/e Bedienstete/r aus dem privatrechtlichen Dienstverhältnis aus, ist der Dienstausweis von der bisherigen Dienstbehörde/Personalstelle einzuziehen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40101451","since":"2008-09-01"} -->
+<!-- {"label":"§ 6","id":"NOR40171596","since":"2015-07-01","amended_by":"BGBl. II Nr. 164/2015"} -->
 
 **Inhalt**
 § 6. (1) Der Dienstausweis hat folgende Daten zu enthalten:
@@ -67,10 +67,9 @@ language_status: "official"
   - g) Schriftzug „a.sign premium“ und die Kartennummer,
   - i) Hinweis auf die Gebührenbefreiung;
 (3) Folgende Bereichsbezeichnungen sind vorgesehen:
-BMJ-Zentralleitung, Oberster Gerichtshof, Generalprokuratur, OLG Wien, OLG-Sprengel Wien, OLG Graz, OLG-Sprengel Graz, OLG Linz, OLG-Sprengel Linz, OLG Innsbruck, OLG-Sprengel Innsbruck, OStA Wien, OStA-Sprengel Wien, OStA Graz, OStA-Sprengel Graz, OStA Linz, OStA-Sprengel Linz, OStA Innsbruck, OStA-Sprengel Innsbruck, Vollzugsdirektion, Justizanstalten, Bewährungshilfe.
+BMJ-Zentralleitung, Oberster Gerichtshof, Generalprokuratur, OLG Wien, OLG-Sprengel Wien, OLG Graz, OLG-Sprengel Graz, OLG Linz, OLG-Sprengel Linz, OLG Innsbruck, OLG-Sprengel Innsbruck, OStA Wien, OStA-Sprengel Wien, OStA Graz, OStA-Sprengel Graz, OStA Linz, OStA-Sprengel Linz, OStA Innsbruck, OStA-Sprengel Innsbruck, Justizanstalten, Bewährungshilfe.
 (4) Folgende Funktionsbezeichnungen sind vorgesehen: Richter, Richterin, Staatsanwalt, Staatsanwältin, Richteramtsanwärter, Richteramtsanwärterin, Rechtspfleger, Rechtspflegerin, Bezirksanwalt, Bezirksanwältin, Justizverwaltung, Exekutivdienst, Betreuungsdienst.
-(5) Auf der Vorderseite (Bildseite) ist gegebenenfalls ein Hinweis auf die Sonderbefugnisse als „Dienstwaffenträger“
-oder „Dienstwaffenträgerin“ oder „Gerichtsvollzieher (§§ 24 ff Exekutionsordnung)“ oder „Gerichtsvollzieherin (§§ 24 ff Exekutionsordnung)“ anzuführen. Sollten die zitierten Bestimmungen der Exekutionsordnung geändert werden, bezieht sich die Verweisung auf die in Betracht kommenden Nachfolgebestimmungen.
+(5) Auf der Vorderseite (Bildseite) ist gegebenenfalls ein Hinweis auf die Sonderbefugnisse als „Dienstwaffenträger“ oder „Dienstwaffenträgerin“ oder „Gerichtsvollzieher (§§ 24 ff Exekutionsordnung)“ oder „Gerichtsvollzieherin (§§ 24 ff Exekutionsordnung)“ anzuführen. Sollten die zitierten Bestimmungen der Exekutionsordnung geändert werden, bezieht sich die Verweisung auf die in Betracht kommenden Nachfolgebestimmungen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40101452","since":"2008-09-01"} -->
