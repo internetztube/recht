@@ -45,7 +45,7 @@ language_status: "official"
 Übersteigen die Vermögenswerte der Portfolios der verwalteten AIF eines gemäß dieses Abs. registrierten AIFM zu einem späteren Zeitpunkt eine der genannten Schwellen, hat der AIFM die gemäß diesem Bundesgesetz erforderliche Konzession gemäß § 4 binnen 30 Kalendertagen zu beantragen. Unbeschadet der Schwellenwerte kann ein AIFM beschließen, eine Konzession gemäß § 4 zu beantragen. Diesfalls findet mit Erteilung der Konzession dieses Bundesgesetz in seiner Gesamtheit Anwendung. Sind von einem AIFM verwaltete AIF für den Vertrieb an Privatkunden bestimmt, ist unter Vorbehalt der Erteilung der Konzession gemäß § 4 dieses Bundesgesetz jedenfalls in seiner Gesamtheit anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40163802","since":"2014-08-12","amended_by":"BGBl. I Nr. 70/2014"} -->
+<!-- {"label":"§ 2","id":"NOR40167400","since":"2015-07-03","amended_by":"BGBl. I Nr. 98/2014"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Im Sinne dieses Bundesgesetzes gelten folgende Begriffsbestimmungen:
@@ -95,8 +95,9 @@ Eine Situation, in der zwei oder mehr natürliche oder juristische Personen durc
   - b) ein Mitgliedstaat außer dem Herkunftsmitgliedstaat, in dem ein EU-AIFM Anteile eines EU-AIF vertreibt;
   - c) ein Mitgliedstaat außer dem Herkunftsmitgliedstaat, in dem ein EU-AIFM Anteile eines Nicht-EU-AIF vertreibt;
   - d) ein Mitgliedstaat außer dem Referenzmitgliedstaat, in dem ein Nicht-EU-AIFM Anteile eines EU-AIF verwaltet;
-  - e) ein Mitgliedstaat außer dem Referenzmitgliedstaat, in dem ein Nicht-EU-AIFM Anteile eines EU-AIF vertreibt, oder
-  - f) ein Mitgliedstaat außer dem Referenzmitgliedstaat, in dem ein Nicht-EU-AIFM Anteile eines Nicht-EU-AIF vertreibt.
+  - e) ein Mitgliedstaat außer dem Referenzmitgliedstaat, in dem ein Nicht-EU-AIFM Anteile eines EU-AIF vertreibt;
+  - f) ein Mitgliedstaat außer dem Referenzmitgliedstaat, in dem ein Nicht-EU-AIFM Anteile eines Nicht-EU-AIF vertreibt, oder
+  - g) ein Mitgliedstaat, der nicht der Herkunftsmitgliedstaat ist und in dem ein EU-AIFM die Dienstleistungen gemäß § 4 Abs. 4 erbringt.
 - 19. „Anfangskapital“ bezeichnet Mittel im Sinne von Art. 12 der Richtlinie 2013/36/EU.
 - 20. „Emittent“ ist jeder Emittent im Sinne von Art. 2 Abs. 1 lit. d der Richtlinie 2004/109/EG, der seinen satzungsmäßigen Sitz in der Union hat, und dessen Wertpapiere im Sinne von Art. 4 Abs. 1 Nr. 14 der Richtlinie 2004/39/EG zum Handel auf einem geregelten Markt zugelassen sind.
 - 21. „Gesetzlicher Vertreter“ ist jede natürliche Person mit Wohnsitz in der Union oder jede juristische Person mit Sitz in der Union, die von einem Nicht-EU-AIFM ausdrücklich dazu ernannt worden ist, im Namen dieses Nicht-EU-AIFM gegenüber Behörden, Kunden, Einrichtungen und Gegenparteien des Nicht-EU-AIFM in der Union hinsichtlich der Verpflichtungen des Nicht-EU-AIFM nach der Richtlinie 2011/61/EU zu handeln.
@@ -654,13 +655,15 @@ Darüber hinaus hat der AIFM, der den betreffenden AIF verwaltet, den Vorstand d
 (4) Für die Bearbeitung der übermittelten Unterlagen gemäß Abs. 1 ist an die FMA eine Gebühr von 1 100 Euro zu entrichten. Diese Gebühr erhöht sich bei EU-AIF, die mehrere Teilfonds enthalten (Umbrella-Fonds), ab dem zweiten Teilfonds für jeden Fonds um 220 Euro. Für die Überwachung der Einhaltung der nach diesem Abschnitt bestehenden Pflichten ist weiters zu Beginn eines jeden Kalenderjahres, spätestens bis zum 15. Jänner dieses Jahres für jeden zum Stichtag 1. Jänner dieses Jahres zugelassenen EU-AIF eine jährliche Gebühr von 600 Euro an die FMA zu entrichten; diese Gebühr erhöht sich bei EU-AIF, die mehrere Teilfonds enthalten (Umbrella-Fonds), ab dem zweiten Teilfonds für jeden Teilfonds um 200 Euro. Gebührenbeiträge, die nicht spätestens am Fälligkeitstag entrichtet wurden, sind vollstreckbar. Die FMA hat einen als Exekutionstitel geltenden Rückstandsausweis auszufertigen. Dieser hat Namen und Anschrift des Gebührenpflichtigen, den Betrag der Schuld und den Vermerk zu enthalten, dass die Schuld vollstreckbar geworden ist. Die nicht fristgerechte Entrichtung der Gebühr ist ein Vertriebsuntersagungsgrund gemäß § 50.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40153877","since":"2013-07-22"} -->
+<!-- {"label":"§ 32","id":"NOR40167401","since":"2015-07-03","amended_by":"BGBl. I Nr. 98/2014"} -->
 
-**Bedingungen für die Verwaltung von EU-AIF durch einen in Österreich konzessionierten AIFM**
-§ 32. (1) Ein in Österreich konzessionierter AIFM kann EU-AIF mit Sitz in einem anderen Mitgliedstaat entweder direkt oder indirekt über eine Zweigniederlassung verwalten, sofern die Konzession den AIFM zu der Verwaltung dieser Art von AIF berechtigt.
-(2) Ein AIFM, der erstmals beabsichtigt, EU-AIF mit Sitz in einem anderen Mitgliedstaat zu verwalten, hat der FMA dies anzuzeigen und folgende Angaben zu übermitteln:
-- 1. den Mitgliedstaat, in dem er EU-AIF direkt oder über eine Zweigniederlassung zu verwalten beabsichtigt,
-- 2. einen Geschäftsplan, aus dem insbesondere hervorgeht, welche Dienstleistungen er zu erbringen und welche EU-AIF er zu verwalten beabsichtigt.
+**Bedingungen für die Verwaltung von EU-AIF und die Erbringung von Dienstleistungen durch einen in Österreich konzessionierten AIFM**
+§ 32. (1) Ein in Österreich konzessionierter AIFM kann entweder direkt oder indirekt über eine Zweigniederlassung
+- 1. EU-AIF mit Sitz in einem anderen Mitgliedstaat verwalten, sofern die Konzession den AIFM zu der Verwaltung dieser Art von AIF berechtigt, oder
+- 2. in einem anderen Mitgliedstaat Dienstleistungen gemäß § 4 Abs. 4 erbringen, sofern die Konzession den AIFM dazu berechtigt.
+(2) Ein AIFM, der erstmals beabsichtigt, Tätigkeiten oder Dienstleistungen gemäß Abs. 1 zu erbringen, hat der FMA dies anzuzeigen und folgende Angaben zu übermitteln:
+- 1. den Mitgliedstaat, in dem er EU-AIF direkt oder über eine Zweigniederlassung zu verwalten oder Dienstleistungen gemäß § 4 Abs. 4 zu erbringen beabsichtigt,
+- 2. einen Geschäftsplan, aus dem insbesondere hervorgeht, welche Dienstleistungen er zu erbringen oder welche EU-AIF er zu verwalten beabsichtigt.
 (3) Beabsichtigt der AIFM die Errichtung einer Zweigniederlassung in diesem Mitgliedstaat, so sind zusätzlich zu den Angaben nach Abs. 2 folgende Informationen vorzulegen:
 - 1. der organisatorische Aufbau der Zweigniederlassung;
 - 2. die Anschrift, unter der im Herkunftsmitgliedstaat des EU-AIF Unterlagen angefordert werden können; und
@@ -671,11 +674,13 @@ Darüber hinaus hat der AIFM, der den betreffenden AIF verwaltet, den Vorstand d
 (7) Das in Abs. 2 genannte Anzeigeschreiben des AIFM, gegebenenfalls die in Abs. 3 übermittelten Angaben sowie die in Abs. 6 genannte Änderungsanzeige haben in deutscher oder englischer Sprache oder in einer von der FMA gemäß Verordnung (§ 7b Abs. 1 KMG) anerkannten anderen Sprache bereitgestellt zu werden. Die FMA hat die elektronische Übermittlung und Archivierung der genannten Unterlagen zu akzeptieren.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40163812","since":"2014-08-12","amended_by":"BGBl. I Nr. 70/2014"} -->
+<!-- {"label":"§ 33","id":"NOR40167402","since":"2015-07-03","amended_by":"BGBl. I Nr. 98/2014"} -->
 
-**Bedingungen für die Verwaltung von EU-AIF in Österreich durch AIFM mit Sitz in einem anderen Mitgliedstaat**
-§ 33. (1) Ein in einem anderen Mitgliedstaat zugelassener EU-AIFM kann EU-AIF entweder direkt oder indirekt über eine Zweigniederlassung in Österreich verwalten, sofern der EU-AIFM für die Verwaltung dieser Art von EU-AIF berechtigt ist.
-(2) Die Aufnahme der Verwaltung des EU-AIF in Österreich sowie die Errichtung einer Zweigstelle in Österreich durch einen EU-AIFM ist zulässig, wenn die zuständige Behörde des Herkunftsmitgliedstaats des EU-AIFM der FMA alle Angaben gemäß § 32 Abs. 2, 3 und eine dem Abs. 4 letzter Satz entsprechende Bescheinigung übermittelt hat sowie dem EU-AIFM eine Bestätigung der Übermittlung durch die zuständige Behörde seines Herkunftsmitgliedstaats zuging. Die Angaben gemäß § 32 Abs. 2 und 3 haben in deutscher oder englischer Sprache oder in einer von der FMA gemäß Verordnung (§ 7b Abs. 1 KMG) anerkannten anderen Sprache bereitgestellt zu werden. Die FMA hat die elektronische Übermittlung und Archivierung der genannten Unterlagen zu akzeptieren.
+**Bedingungen für die Verwaltung von EU-AIF und die Erbringung von Dienstleistungen in Österreich durch AIFM mit Sitz in einem anderen Mitgliedstaat**
+§ 33. (1) Ein in einem anderen Mitgliedstaat zugelassener EU-AIFM kann entweder direkt oder indirekt über eine Zweigniederlassung in Österreich
+- 1. EU-AIF verwalten, sofern der EU-AIFM für die Verwaltung dieser Art von EU-AIF berechtigt ist, oder
+- 2. Dienstleistungen gemäß Art. 6 Abs. 4 der Richtlinie 2011/61/EU erbringen, sofern dem AIFM dafür eine Zulassung erteilt wurde.
+(2) Die Aufnahme von Tätigkeiten oder Dienstleistungen gemäß Abs. 1 in Österreich sowie die Errichtung einer Zweigstelle durch einen EU-AIFM ist zulässig, wenn die zuständige Behörde des Herkunftsmitgliedstaats des EU-AIFM der FMA alle Angaben gemäß § 32 Abs. 2, 3 und eine dem Abs. 4 letzter Satz entsprechende Bescheinigung übermittelt hat sowie dem EU-AIFM eine Bestätigung der Übermittlung durch die zuständige Behörde seines Herkunftsmitgliedstaats zuging. Die Angaben gemäß § 32 Abs. 2 und 3 haben in deutscher oder englischer Sprache oder in einer von der FMA gemäß Verordnung (§ 7b Abs. 1 KMG) anerkannten anderen Sprache bereitgestellt zu werden. Die FMA hat die elektronische Übermittlung und Archivierung der genannten Unterlagen zu akzeptieren.
 (3) Falls die kollektive Portfolioverwaltung eines in Österreich bewilligten AIF beabsichtigt wird, hat der EU-AIFM dies bei der FMA gemäß § 29 zu beantragen. Verwaltet der EU-AIFM bereits AIF der gleichen Art in Österreich, so reicht der Hinweis auf die bereits vorgelegten Unterlagen aus. Der Vertrieb des EU-AIF an Privatkunden in Österreich ist ausschließlich dann zulässig, wenn die Bedingungen des § 48 eingehalten werden.
 
 ## § 34
