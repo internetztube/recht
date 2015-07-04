@@ -72,7 +72,7 @@ Die in Z 3 genannten USB-Sticks sind so zu verwahren, dass ein Zugriff durch nic
 - 15. Fahren in Straßentunneln
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40147285","since":"2013-01-19","amended_by":"BGBl. II Nr. 41/2013"} -->
+<!-- {"label":"§ 5","id":"NOR40172203","since":"2015-07-04","amended_by":"BGBl. II Nr. 187/2015"} -->
 
 **Inhalte der klassenspezifischen Fragen**
 § 5. (1) Hinsichtlich der Klassen A1, A2 und A haben sich die Fragen zusätzlich auf folgende Themenbereiche zu erstrecken:
@@ -85,7 +85,8 @@ Die in Z 3 genannten USB-Sticks sind so zu verwahren, dass ein Zugriff durch nic
 - 7. Verhalten auf Autobahnen,
 - 8. Fahrgeschwindigkeit und Fahren auf Sicht,
 - 9. Überholen,
-- 10. Bewegen im Verkehr.
+- 10. Bewegen im Verkehr,
+- 11. Sicherheit des Fahrzeuges, der Ladung, der beförderten Personen sowie der Kindersicherung.
 (2) Hinsichtlich der Klasse B haben sich die Fragen zusätzlich auf folgende Themenbereiche zu erstrecken:
 - 1. die für die Klasse B maßgeblichen Rechtsvorschriften,
 - 2. das Verhalten bei Personenbeförderung und Verwenden von Anhängern,
@@ -94,7 +95,9 @@ Die in Z 3 genannten USB-Sticks sind so zu verwahren, dass ein Zugriff durch nic
 - 5. Fahrgeschwindigkeit und Fahren auf Sicht,
 - 6. Überholen,
 - 7. Bewegen im Verkehr,
-- 8. Anhänger und Abschleppen.
+- 8. Anhänger und Abschleppen,
+- 9. Sicherheit des Fahrzeuges und der Ladung
+- 10. Sicherheit der beförderten Personen, insbesondere Verwendung von Sicherheitsgurten und Kopfstützen sowie Kindersicherung.
 (3) Hinsichtlich der Klassen C1 und C haben sich die Fragen zusätzlich auf folgende Themenbereiche zu erstrecken:
 - 1. die für die Klassen C1 und C maßgeblichen führerscheinrechtlichen und sonstigen Rechtsvorschriften,
 - 2. die erforderlichen Kenntnisse über besondere Fahrzeuge und Aufbauten,
@@ -103,12 +106,16 @@ Die in Z 3 genannten USB-Sticks sind so zu verwahren, dass ein Zugriff durch nic
 - 5. die auf dem Fahrzeug anzubringenden Aufschriften,
 - 6. Beladung und Ladungssicherung,
 - 7. Gefahrenlehre,
-- 8. spezielle Fahrzeugtechnik.
+- 8. spezielle Fahrzeugtechnik,
+- 9. Sicherheit des Fahrzeuges und der Ladung
+- 10. Sicherheit der beförderten Personen, insbesondere Verwendung von Sicherheitsgurten und Kopfstützen sowie Kindersicherung.
 (4) Hinsichtlich der Klassen D1 und D haben sich die Fragen zusätzlich auf folgende Themenbereiche zu erstrecken:
 - 1. die für die Klassen D1 und D maßgeblichen führerscheinrechtlichen und sonstigen Rechtsvorschriften,
 - 2. die erforderlichen Kenntnisse über die Ausstattung und den Aufbau des Omnibusses,
 - 3. Gefahrenlehre,
-- 4. spezielle Fahrzeugtechnik.
+- 4. spezielle Fahrzeugtechnik,
+- 5. Sicherheit des Fahrzeuges und der Ladung
+- 6. Lenkerverantwortung bezüglich Personenbeförderung inklusive Sicherheit und Komfort der beförderten Personen insbesondere hinsichtlich der Beförderung von Kindern.
 (5) Hinsichtlich der Klasse BE einerseits und der Klassen C1E, CE, D1E und DE (Prüfmodul E) andererseits haben sich die Fragen zusätzlich auf folgende Themenbereiche zu erstrecken:
 - 1. Anhängerbremsen,
 - 2. Anhängerlenkung,
@@ -353,7 +360,7 @@ Die Auditoren haben sich in Zeiträumen von jeweils drei Jahren nach Absolvierun
 (3) Prüfungsfahrzeuge für die Klassen BE, C(C1), D, CE(C1E) und DE, die nicht den Anforderungen des § 7 Abs. 2 Z 2.1. bis 4.1. in der Fassung BGBl. II Nr. 115/2004 entsprechen, dürfen bis zum 1. Oktober 2013 verwendet werden, sofern sie der bisherigen Rechtslage entsprechen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40156565","since":"2013-10-03","amended_by":"BGBl. II Nr. 289/2013"} -->
+<!-- {"label":"§ 18","id":"NOR40172206","since":"2015-07-04","amended_by":"BGBl. II Nr. 187/2015"} -->
 
 **Inkraft- und Außerkrafttreten**
 § 18. (1) Diese Verordnung tritt mit 1. November 1997 in Kraft.
@@ -372,6 +379,7 @@ Die Auditoren haben sich in Zeiträumen von jeweils drei Jahren nach Absolvierun
 (11) § 6 Abs. 1 und 4, § 7 Abs. 1, 2 und 5, §§ 8 bis 13, § 15 Abs. 1 bis 3 und § 17 Abs. 3 in der Fassung BGBl. II Nr. 244/2012 treten am 19. Jänner 2013 in Kraft. § 7 Abs. 3 in der Fassung BGBl. II Nr. 244/2012 tritt mit 1. September 2012 in Kraft
 (12) § 1 Abs. 2 bis 4, § 2 Abs. 2, § 3 Abs. 1, § 4, § 5 Abs. 1 bis 5 und § 15 Abs. 1, 1a und 2 in der Fassung BGBl. II Nr. 41/2013 treten am 19. Jänner 2013 in Kraft.
 (13) § 7 Abs. 2 Z 1.1., Z 1.2., Z 3 und Z 3.1. in der Fassung BGBl. II Nr. 289/2013 treten am 1. Jänner 2014 in Kraft. § 7 Abs. 2 Z 1.3. in der Fassung BGBl. II Nr. 289/2013 tritt am 1. Jänner 2019 in Kraft. Anlage 1 in der Fassung BGBl. II Nr. 289/2013 tritt am 1. November 2013 in Kraft.
+(14) § 5 Abs. 1 bis 4, Anlage 2 und Anlage 4 in der Fassung BGBl. II Nr. 187/2015 treten am Tag nach der Kundmachung in Kraft. § 1 Abs. 3 in der Fassung BGBl. II Nr. 187/2015 tritt am 1. Oktober 2015 in Kraft. § 6 Abs. 4 und § 7 Abs. 1 in der Fassung BGBl. II Nr. 187/2015 treten am 1. Jänner 2016 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40156568","since":"2013-11-01","amended_by":"BGBl. II Nr. 289/2013"} -->
@@ -381,10 +389,12 @@ Die Auditoren haben sich in Zeiträumen von jeweils drei Jahren nach Absolvierun
 (Anm.: Prüfungsprotokolle als PDF dokumentiert)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40140906","since":"2012-07-05","amended_by":"BGBl. II Nr. 244/2012"} -->
+<!-- {"label":"Anl. 2","id":"NOR40172207","since":"2015-07-04","amended_by":"BGBl. II Nr. 187/2015"} -->
 
 **Anlage 2**
-(Anm.: Anlage 2 (vorläufiger Führerschein) ist als PDF dokumentiert.)
+(Anm.: Anlage 2 (vorläufiger Führerschein) ist als PDF dokumentiert.
+Z 8 der Novelle BGBl. II Nr. 187/2015 konnte nicht eingearbeitet werden und lautet:
+„In Anlage 2 wird im letzten Satz der Hinweise das Wort „Berufung“ durch das Wort „Beschwerde“ ersetzt.“.)
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40075611","since":"2006-03-01","amended_by":"BGBl. II Nr. 65/2006"} -->
@@ -410,9 +420,9 @@ Ihre Verwaltungsbehörde
 /Dokumente/Bundesnormen/NOR40075611/image001.png
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40140909","since":"2012-07-05","amended_by":"BGBl. II Nr. 244/2012"} -->
+<!-- {"label":"Anl. 4","id":"NOR40172208","since":"2015-07-04","amended_by":"BGBl. II Nr. 187/2015"} -->
 
-| Anlage 4 Lehrplan für die Ausbildung zum Fahrprüfer I. Ausbildung zum Fahrprüfer für die Klassen B, BE und F I.1. Theoretische Ausbildung (32 UE) I.1.1 Allgemeine Kenntnisse (6 UE) – Theorie des Fahrverhaltens – Gefahrenerkennung und Unfallvermeidung – Anforderungen an die Fahrprüfung – einschlägige Straßenverkehrsvorschriften einschließlich der einschlägigen unionsrechtlichen und nationalen Rechtsvorschriften und Auslegungsleitlinien I.1.2 Bewertungsfähigkeit (16 UE) – Theorie und Praxis der Bewertung (Fehlererkennung, Tauglichkeitsniveau) – Besprechung der Inhalte des Prüferhandbuchs – Einheitlichkeit und Kohärenz der Bewertung – Fähigkeit, die Leistung des Bewerbers insgesamt genau zu beobachten, zu kontrollieren und zu bewerten, und zwar insbesondere – das richtige und umfassende Erkennen gefährlicher Situationen – die genaue Bestimmung von Ursache und voraussichtlicher Auswirkung derartiger Situationen (defensives Fahren) – die Fähigkeit zur kraftstoffsparenden und umweltfreundlichen Fahrweise – rasche Aneignung von Informationen und Herausfiltern von Kernpunkten – vorausschauendes Handeln, Erkennung potenzieller Probleme und Entwicklung von entsprechenden Abhilfestrategien I.1.3 Kenntnisse betreffend Qualität der Fahrprüfung und Verkehrssinnbildung (8 UE) – nicht diskriminierende und respektvolle Behandlung der Kandidaten – festlegen und vermitteln, worauf sich der Kandidat in der Prüfung einzustellen hat (Prüfungspsychologie) – klar kommunizieren, wobei Inhalt, Stil und Wortwahl der Zielgruppe entsprechen müssen und auf Fragen der Kandidaten einzugehen ist – klare Rückmeldung in Bezug auf das Prüfungsergebnis – Kenntnisse in Verkehrssinnbildung – Wahrnehmungstraining – Gefahrenerkennung – Gefahrenvermeidung und Defensivtraining – GDE-Matrix (Goals for Driver Education) – Methoden der hierarchischen Beurteilung des Fahrerverhaltens (Können – Wissen – Fahrmotive) – Prinzipien des Coachings (didaktische Methoden zur Vermittlung der Eigenverantwortung) I.1.4 Fahrzeugtechnische und physikalische Kenntnisse (2 UE) – fahrzeugtechnische Kenntnisse (insbesondere Lenkung, Reifen, Bremsen, Beleuchtung) – Kenntnisse der Ladungssicherung – Kenntnisse über Fahrzeugphysik wie Geschwindigkeit, Reibung, Dynamik, Energie – Kenntnisse in kraftstoffsparender und umweltschonender Fahrweise I.2. Praktische Ausbildung (48 UE) I.2.1 persönliche hohe Fahrfertigkeiten (8 UE) – praktische Übungen des Lehrplanes B – Fahren mit einem Anhänger inkl. Rangierübungen auf einem Übungsgelände – defensives Fahren – Feedbackfahrt mit kommentierten Fahren in allen 4 Verkehrsräumen I.2.2 Kraftstoffsparende und umweltfreundliche Fahrweise (4 UE) – Spritspartraining I.2.3 Fahrsicherheitstraining (8 UE) – Teilnahme an einem Fahrsicherheitstraining entsprechend der Mehrphasenausbildung für die Klasse B oder Höherwertiges I.2.4 Hospitieren (28 UE) – Teilnahme an Fahrprüfungen der Klassen B und BE (möglichst auch Klasse F) mit selbstständigem Ausfüllen eines Prüfprotokolls – simulierte Prüfungsfahrt II. Ausbildung zum Fahrprüfer für die Klasse A II.1. Theoretische Ausbildung (4 UE) – klassenspezifische rechtliche Kenntnisse – klassenspezifische fahrzeugtechnische und physikalische Kenntnisse – klassenspezifische Theorie der Bewertung (defensives und partnerbewusstes Fahren) unter Beachtung: – Blicktechnik, Geschwindigkeit, Sicherheitsabstand, sichere Handhabung des Fahrzeugs – Straßen- und Witterungsverhältnisse – anderer Verkehrsteilnehmer – Besprechung klassenspezifischer Inhalte des Prüferhandbuches II.2. Praktische Ausbildung (8 UE) II.2.1 persönliche hohe Fahrfertigkeiten (4 UE) – praktische Übungen des Lehrplanes A – Fahren im Verkehr unter Beachtung: – Blicktechnik, Geschwindigkeit, Sicherheitsabstand, sichere Handhabung des Fahrzeugs – defensives Fahren II.2.2 Hospitieren (4 UE) – Teilnahme an Fahrprüfungen der Klasse A mit selbstständigem Ausfüllen eines Prüfprotokolls – simulierte Prüfungsfahrt III. Ausbildung zum Fahrprüfer für die Klasse CE III.1. Theoretische Ausbildung für die Klasse CE (8 UE) – klassenspezifische rechtliche Kenntnisse – klassenspezifische fahrzeugtechnische und physikalische Kenntnisse – klassenspezifische Theorie der Bewertung (defensives und partnerbewusstes Fahren) unter Beachtung: – Blicktechnik, Geschwindigkeit, Sicherheitsabstand, sichere Handhabung des Fahrzeugs – Straßen- und Witterungsverhältnisse – anderer Verkehrsteilnehmer – Ladungssicherung – Besprechung klassenspezifischer Inhalte des Prüferhandbuches III.2. Praktische Ausbildung für die Klasse CE (8 UE) III.2.1 persönliche hohe Fahrfertigkeiten (4 UE) – praktische Übungen des Lehrplanes C – Fahren im Verkehr unter Beachtung: – Blicktechnik, Geschwindigkeit, Sicherheitsabstand, sichere Handhabung des Fahrzeugs – defensives Fahren III.2.2 Hospitieren (4 UE) – Teilnahme an Fahrprüfungen der entsprechenden Klassen mit selbstständigem Ausfüllen eines Prüfprotokolls – simulierte Prüfungsfahrt |
+| Anlage 4 Lehrplan für die Ausbildung zum Fahrprüfer I. Ausbildung zum Fahrprüfer für die Klassen B, BE und F I.1. Theoretische Ausbildung (32 UE) I.1.1 Allgemeine Kenntnisse (6 UE) – Theorie des Fahrverhaltens – Gefahrenerkennung und Unfallvermeidung – Anforderungen an die Fahrprüfung – einschlägige Straßenverkehrsvorschriften einschließlich der einschlägigen unionsrechtlichen und nationalen Rechtsvorschriften und Auslegungsleitlinien I.1.2 Bewertungsfähigkeit (16 UE) – Theorie und Praxis der Bewertung (Fehlererkennung, Tauglichkeitsniveau) – Besprechung der Inhalte des Prüferhandbuchs – Einheitlichkeit und Kohärenz der Bewertung – Fähigkeit, die Leistung des Bewerbers insgesamt genau zu beobachten, zu kontrollieren und zu bewerten, und zwar insbesondere – das richtige und umfassende Erkennen gefährlicher Situationen – die genaue Bestimmung von Ursache und voraussichtlicher Auswirkung derartiger Situationen (defensives Fahren) – die Fähigkeit zur kraftstoffsparenden und umweltfreundlichen Fahrweise – rasche Aneignung von Informationen und Herausfiltern von Kernpunkten – vorausschauendes Handeln, Erkennung potenzieller Probleme und Entwicklung von entsprechenden Abhilfestrategien I.1.3 Kenntnisse betreffend Qualität der Fahrprüfung und Verkehrssinnbildung (8 UE) – nicht diskriminierende und respektvolle Behandlung der Kandidaten – festlegen und vermitteln, worauf sich der Kandidat in der Prüfung einzustellen hat (Prüfungspsychologie) – klar kommunizieren, wobei Inhalt, Stil und Wortwahl der Zielgruppe entsprechen müssen und auf Fragen der Kandidaten einzugehen ist – klare Rückmeldung in Bezug auf das Prüfungsergebnis – Kenntnisse in Verkehrssinnbildung – Wahrnehmungstraining – Gefahrenerkennung – Gefahrenvermeidung und Defensivtraining – GDE-Matrix (Goals for Driver Education) – Methoden der hierarchischen Beurteilung des Fahrerverhaltens (Können – Wissen – Fahrmotive) – Prinzipien des Coachings (didaktische Methoden zur Vermittlung der Eigenverantwortung) I.1.4 Fahrzeugtechnische und physikalische Kenntnisse (2 UE) – fahrzeugtechnische Kenntnisse (insbesondere Lenkung, Reifen, Bremsen, Beleuchtung) – Kenntnisse der Ladungssicherung – Kenntnisse über Fahrzeugphysik wie Geschwindigkeit, Reibung, Dynamik, Energie – Kenntnisse in kraftstoffsparender und umweltschonender Fahrweise I.2. Praktische Ausbildung (48 UE) I.2.1 persönliche hohe Fahrfertigkeiten (8 UE) – praktische Übungen des Lehrplanes B – Fahren mit einem Anhänger inkl. Rangierübungen auf einem Übungsgelände – defensives Fahren – Feedbackfahrt mit kommentierten Fahren in allen 4 Verkehrsräumen I.2.2 Kraftstoffsparende und umweltfreundliche Fahrweise (4 UE) – Spritspartraining I.2.3 Fahrsicherheitstraining (8 UE) – Teilnahme an einem Fahrsicherheitstraining entsprechend der Mehrphasenausbildung für die Klasse B oder Höherwertiges I.2.4 Hospitieren (28 UE) – Teilnahme an Fahrprüfungen der Klassen B und BE (möglichst auch Klasse F) mit selbstständigem Ausfüllen eines Prüfprotokolls – simulierte Prüfungsfahrt II. Ausbildung zum Fahrprüfer für die Klasse A II.1. Theoretische Ausbildung (4 UE) – klassenspezifische rechtliche Kenntnisse – klassenspezifische fahrzeugtechnische und physikalische Kenntnisse – klassenspezifische Theorie der Bewertung (defensives und partnerbewusstes Fahren) unter Beachtung: – Blicktechnik, Geschwindigkeit, Sicherheitsabstand, sichere Handhabung des Fahrzeugs – Straßen- und Witterungsverhältnisse – anderer Verkehrsteilnehmer – Besprechung klassenspezifischer Inhalte des Prüferhandbuches II.2. Praktische Ausbildung (8 UE) II.2.1 persönliche hohe Fahrfertigkeiten (4 UE) – praktische Übungen des Lehrplanes A – Fahren im Verkehr unter Beachtung: – Blicktechnik, Geschwindigkeit, Sicherheitsabstand, sichere Handhabung des Fahrzeugs – defensives Fahren II.2.2 Hospitieren (4 UE) – Teilnahme an Fahrprüfungen der Klasse A mit selbstständigem Ausfüllen eines Prüfprotokolls – simulierte Prüfungsfahrt III. Ausbildung zum Fahrprüfer für die Klasse CE III.1. Theoretische Ausbildung für die Klasse CE (8 UE) – klassenspezifische rechtliche Kenntnisse – klassenspezifische fahrzeugtechnische und physikalische Kenntnisse – klassenspezifische Theorie der Bewertung (defensives und partnerbewusstes Fahren) unter Beachtung: – Blicktechnik, Geschwindigkeit, Sicherheitsabstand, sichere Handhabung des Fahrzeugs – Straßen- und Witterungsverhältnisse – anderer Verkehrsteilnehmer – Ladungssicherung – Besprechung klassenspezifischer Inhalte des Prüferhandbuches III.2. Praktische Ausbildung für die Klasse CE (12 UE) III.2.1 persönliche hohe Fahrfertigkeiten (6 UE) – praktische Übungen des Lehrplanes C – Fahren im Verkehr unter Beachtung: – Blicktechnik, Geschwindigkeit, Sicherheitsabstand, sichere Handhabung des Fahrzeugs – defensives Fahren III.2.2 Hospitieren (6 UE) – Teilnahme an Fahrprüfungen der entsprechenden Klassen mit selbstständigem Ausfüllen eines Prüfprotokolls – simulierte Prüfungsfahrt |
 
 ## Anl. 5
 <!-- {"label":"Anl. 5","id":"NOR40156569","since":"2013-10-03","amended_by":"BGBl. II Nr. 289/2013"} -->
