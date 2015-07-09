@@ -213,7 +213,7 @@ Mitglieder des Landtages derselben wahlwerbenden Partei haben das Recht, sich in
 (2) In der Geschäftsordnung ist auch zu bestimmen, daß der Landtag zur Vorberatung seiner Verhandlungsgegenstände Ausschüsse zu bilden hat. Die Zusammensetzung der Ausschüsse hat den Grundsätzen der Verhältniswahl (d`Hondtsches Verfahren) zu entsprechen.
 
 ## Art. 22
-<!-- {"label":"Art. 22","id":"LBG40005492","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
+<!-- {"label":"Art. 22","id":"LBG40016828","since":"2015-07-09","amended_by":"LGBl. Nr. 64/2014"} -->
 
 **B. STELLUNG DER MITGLIEDER DES LANDTAGES**
 **Artikel 22**
@@ -222,6 +222,7 @@ Mitglieder des Landtages derselben wahlwerbenden Partei haben das Recht, sich in
 (2) Hat ein Mitglied des Landtages aus Anlaß seiner Wahl zum Mitglied der Landesregierung auf sein Mandat verzichtet, so ist ihm nach dem Ausscheiden aus diesem Amt, im Falle des Artikels 58 nach dem Ende der Betrauung mit der Fortführung der Verwaltung, von der zuständigen Wahlbehörde das Mandat erneut zuzuweisen, wenn dieses Mitglied nicht binnen acht Tagen auf die Wiederausübung des Mandates verzichtet hat.
 (3) Durch die erneute Zuweisung endet das Mandat jenes Mitgliedes des Landtages, welches das Mandat des vorübergehend ausgeschiedenen Mitgliedes innegehabt hat.
 (4) Die Absätze 2 und 3 gelten auch, wenn eine Bewerberin oder ein Bewerber die auf sie oder auf ihn gefallene Wahl zum Mitglied des Landtages aus Anlass ihrer oder seiner Wahl zum Mitglied der Landesregierung nicht angenommen hat.
+(5) Mitglieder des Landtages können aus bestimmten Gründen für die Dauer von mindestens drei Monaten und höchstens einem Jahr Karenzurlaub gegen Entfall der Bezüge in Anspruch nehmen. Der Karenzurlaub ist durch die Präsidentin oder den Präsidenten des Landtages auszusprechen. Für diese Zeit wird das Mandat durch eine Bewerberin oder einen Bewerber der wahlwerbenden Partei, der auch das in Karenzurlaub befindliche Mitglied angehört, ausgeübt (Vertretung). Auf solche Vertreter finden Artikel 22 Absatz 1 bis 4 und Artikel 23 bis 28 sinngemäße Anwendung. Die näheren Bestimmungen sind durch die Geschäftsordnung des Landtages zu treffen.
 
 ## Art. 23
 <!-- {"label":"Art. 23","id":"LBG40005493","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
@@ -292,12 +293,17 @@ Die Mitglieder des Landtages erhalten aus Landesmitteln für die Ausübung ihrer
 (3) Die Beschlußfassung eines Landesgesetzes im Sinne des Absatz 2 im Landtag darf erst nach Vorliegen der in den maßgeblichen europäischen Vorschriften vorgesehenen Voraussetzungen erfolgen. Die näheren Bestimmungen sind durch die jeweils in Betracht kommenden landesrechtlichen Vorschriften zu treffen.
 
 ## Art. 30
-<!-- {"label":"Art. 30","id":"LBG40005497","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
+<!-- {"label":"Art. 30","id":"LBG40016829","since":"2015-07-09","amended_by":"LGBl. Nr. 64/2014"} -->
 
 **Artikel 30**
 **Volksbegehren**
-(1) Die Landesregierung hat ein von mindestens 6 000 zum Landtag wahlberechtigten Bürgerinnen und Bürgern oder von mindestens zehn Gemeinden auf Grund einstimmiger Gemeinderatsbeschlüsse gestelltes Verlangen auf Erlassung, Änderung oder Aufhebung von Gesetzen (Volksbegehren) unverzüglich dem Landtag zur geschäftsordnungsmäßigen Behandlung zu übermitteln.
-(2) Die Einleitung des Verfahrens für ein Volksbegehren ist bei der Landesregierung zu beantragen. Der Antrag muß von mindestens 2 000 zum Landtag wahlberechtigten Bürgerinnen und Bürgern unterzeichnet sein. Das Volksbegehren muß in Form eines Gesetzesentwurfes gestellt werden.
+(1) Die Landesregierung hat ein
+- 1. von mindestens 6 000 zum Landtag wahlberechtigten Bürgerinnen und Bürgern,
+- 2. von mindestens zehn Gemeinden auf Grund einstimmig gefasster und übereinstimmender Gemeinderatsbeschlüsse oder
+- 3. von mindestens 18 Gemeinden auf Grund übereinstimmender Gemeinderatsbeschlüsse
+gestelltes Verlangen auf Erlassung, Änderung oder Aufhebung von Gesetzen (Volksbegehren) unverzüglich dem Landtag zur geschäftsordnungsmäßigen Behandlung zu übermitteln.
+(1a) Ein Volksbegehren gemäß Absatz 1 Z 2 oder Z 3 ist unzulässig, wenn der Gesetzesvorschlag mit negativen finanziellen Auswirkungen auf die Gebarung des Landes verbunden ist.
+(2) Die Einleitung des Verfahrens für ein Volksbegehren ist bei der Landesregierung zu beantragen. Ein Antrag gemäß Absatz 1 Z 1 muß von mindestens 2 000 zum Landtag wahlberechtigten Bürgerinnen und Bürgern unterzeichnet sein. Das Volksbegehren muß in Form eines Gesetzesentwurfes gestellt werden.
 (3) Bei einem Volksbegehren sind alle zum Landtag wahlberechtigten Bürgerinnen und Bürger stimmberechtigt.
 (4) Gesetzesbeschlüsse, die auf einem Volksbegehren beruhen, sind mit Berufung auf dieses Volksbegehren kundzumachen.
 (5) Die näheren Bestimmungen sind durch Landesgesetz zu treffen.
@@ -486,11 +492,12 @@ Jedes Mitglied des Landtages hat das Recht, an die Mitglieder der Landesregierun
 (2) Darüber hinaus hat die Landesregierung den Landtag über alle geplanten bedeutsamen Regierungsakte frühzeitig zu informieren.
 
 ## Art. 46
-<!-- {"label":"Art. 46","id":"LBG40015248","since":"2014-01-01","amended_by":"LGBl. Nr. 75/2013"} -->
+<!-- {"label":"Art. 46","id":"LBG40016830","since":"2015-07-09","amended_by":"LGBl. Nr. 64/2014"} -->
 
 **Artikel 46**
 **Entschließungen und Einsetzung von Untersuchungsausschüssen**
 (1) Der Landtag ist befugt, seinen Wünschen über die Ausübung der Vollziehung, soweit es sich nicht um die Verwaltungsgerichtsbarkeit handelt, in Entschließungen Ausdruck zu geben und Untersuchungsausschüsse einzusetzen.
+(1a) Untersuchungsausschüsse können durch Beschluss des Landtages oder auf Verlangen von mindestens einem Viertel der Mitglieder des Landtages in Angelegenheiten des selbständigen Wirkungsbereiches des Landes eingesetzt werden.
 (2) Alle Rechtsträger, die der Kontrolle des Landes-Rechnungshofs unterliegen, sind verpflichtet, dem Ersuchen dieser Ausschüsse um Beweiserhebungen in angemessener Frist Folge zu leisten und auf Verlangen ihre Akten vorzulegen.
 (3) Die näheren Bestimmungen sind durch die Geschäftsordnung des Landtages zu treffen.
 
@@ -532,11 +539,11 @@ Der Landtag hat auf Beschluß oder auf Verlangen von mindestens einem Drittel se
 (4) Die im Absatz 2 bezeichneten Verordnungen dürfen jedenfalls nicht eine Abänderung landesverfassungsgesetzlicher Bestimmungen bedeuten und weder eine dauernde finanzielle Belastung des Landes, noch eine finanzielle Belastung des Bundes oder der Gemeinden, noch finanzielle Verpflichtungen der Staatsbürger, noch eine Veräußerung von Landeseigentum, noch Maßnahmen in Angelegenheiten des Arbeiterrechtes sowie Arbeiter- und Angestelltenschutzes, soweit es sich um land- und forstwirtschaftliche Arbeiter und Angestellte handelt, noch endlich solche in Angelegenheiten der Kammern für Arbeiter und Angestellte auf land- und forstwirtschaftlichem Gebiet zum Gegenstand haben.
 
 ## Art. 51
-<!-- {"label":"Art. 51","id":"LBG12002390","since":"1982-10-04"} -->
+<!-- {"label":"Art. 51","id":"LBG40016831","since":"2015-07-09","amended_by":"LGBl. Nr. 64/2014"} -->
 
 **Artikel 51**
 **Zusammensetzung**
-(1) Die Landesregierung besteht aus dem Landeshauptmann, dem Landeshauptmann-Stellvertreter und fünf weiteren Mitgliedern, die den Titel Landesrat führen.
+(1) Die Landesregierung besteht aus dem Landeshauptmann, dem Landeshauptmann-Stellvertreter sowie mindestens drei und höchstens fünf weiteren Mitgliedern, die den Titel Landesrat führen.
 (2) Die Mitglieder der Landesregierung müssen zum Landtag wählbar sein.
 
 ## Art. 52
@@ -571,25 +578,25 @@ Der Landtag hat auf Beschluß oder auf Verlangen von mindestens einem Drittel se
 (3) Die Mitglieder der Landesregierung werden überdies nach den Bestimmungen des B-VG auf die Bundesverfassung angelobt.
 
 ## Art. 55
-<!-- {"label":"Art. 55","id":"LBG12002391","since":"1982-10-04"} -->
+<!-- {"label":"Art. 55","id":"LBG40016833","since":"2015-07-09","amended_by":"LGBl. Nr. 64/2014"} -->
 
 **Artikel 55**
 **Vertretung der Mitglieder der Landesregierung**
-(1) Die Vertretung der Mitglieder der Landesregierung ist durch die Geschäftsordnung der Landesregierung zu regeln. Für den Fall, daß deren Verhinderung auf Krankheit oder sonstigem unabwendbaren Ereignis beruht und länger als drei Monate dauert, hat der Landtag für die Dauer der Verhinderung ein Ersatzmitglied der Landesregierung über Vorschlag der Partei zu wählen, die gemäß den Bestimmungen des Artikels 53 den Wahlvorschlag für das verhinderte Mitglied der Landesregierung eingebracht hat. Ein Ersatzmitglied für ein in einem gesonderten Wahlgang ohne Bindung an einen Wahlvorschlag oder ein nach den Bestimmungen des Artikels 53 Absatz 8 gewähltes Mitglied der Landesregierung ist mit einfacher Stimmenmehrheit zu wählen.
-(2) Erstattet eine Partei keinen Vorschlag gemäß Absatz 1, ist die Regelung der Geschäftsordnung der Landesregierung über die Vertretung der Mitglieder der Landesregierung anzuwenden.
-(3) Der Präsident des Landtages hat zum Zwecke der Wahl eines Ersatzmitgliedes der Landesregierung unverzüglich den Landtag einzuberufen.
+(1) Die Vertretung der Mitglieder der Landesregierung ist durch die Geschäftsordnung der Landesregierung zu regeln. Für den Fall, daß deren Verhinderung auf Krankheit oder sonstigem unabwendbaren Ereignis beruht und länger als drei Monate dauert, hat der Landtag für die Dauer der Verhinderung ein Ersatzmitglied der Landesregierung zu wählen. Artikel 53 Absatz 3, 4, Absatz 5 erster Satz, Absatz 6 und 7 gilt sinngemäß.
+(2) Wird kein Wahlvorschlag gemäß Absatz 1 erstattet, ist die Regelung der Geschäftsordnung der Landesregierung über die Vertretung der Mitglieder der Landesregierung anzuwenden.
+(3) Der Präsident des Landtages hat die Landtagsabgeordneten unverzüglich über die Verhinderung des Mitgliedes der Landesregierung zu informieren und zum Zweck der Wahl eines Ersatzmitgliedes der Landesregierung den Landtag einzuberufen.
 (4) Sind der Landeshauptmann und der Landeshauptmann-Stellvertreter gleichzeitig verhindert und dauert deren Verhinderung voraussichtlich länger als drei Monate, so hat der Präsident des Landtages ein Mitglied der Landesregierung mit der Vertretung zu betrauen. Die Vertretung endet mit dem Wegfall der Verhinderung.
 
 ## Art. 56
-<!-- {"label":"Art. 56","id":"LBG12005912","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
+<!-- {"label":"Art. 56","id":"LBG40016834","since":"2015-07-09","amended_by":"LGBl. Nr. 64/2014"} -->
 
 **Artikel 56**
 **Politische Verantwortlichkeit der Landesregierung gegenüber dem Landtag; Amtsverzicht**
 (1) Die Landesregierung ist dem Landtag hinsichtlich des selbständigen Wirkungsbereiches des Landes verantwortlich.
 (2) Die Mitglieder der Landesregierung können auf Grund eines Mißtrauensantrages durch Beschluß abberufen werden.
-(3) Ein Mißtrauensantrag gegen den Landeshauptmann kann gültig nur von mindestens der Hälfte der Mitglieder des Landtages gestellt werden. Ein Mißtrauensantrag gegen die übrigen Mitglieder der Landesregierung kann gültig nur von mehr als der Hälfte der Landtagsabgeordneten jener Parteien gestellt werden, über deren Wahlvorschlag sie gewählt wurden.
-(4) Ein Beschluß, mit dem der Landeshauptmann abberufen wird, kann nur bei Anwesenheit von mindestens der Hälfte der Mitglieder des Landtages und mit einfacher Mehrheit der abgegebenen Stimmen gefaßt werden. Ein Beschluß, mit dem die übrigen Mitglieder der Landesregierung abberufen werden, kann nur mit einer Mehrheit von mindestens zwei Dritteln der Anzahl der Stimmen, bezogen auf die Zahl der Landtagsabgeordneten jener Parteien, über deren Wahlvorschlag sie gewählt wurden, gefaßt werden.
-(5) Wurde der Landeshauptmann-Stellvertreter auf Grund des Artikels 53 Absatz 5 letzter Satz oder ein weiteres Mitglied der Landesregierung auf Grund des Artikels 53 Absatz 7 Z 3 letzter Satz oder des Artikels 53 Absatz 8 gewählt, kann ein Beschluß, mit dem dieses Mitglied abberufen wird, gültig nur bei Anwesenheit von mindestens der Hälfte der Mitglieder des Landtages und mit einfacher Mehrheit der abgegebenen Stimmen gefaßt werden.
+(3) Ein Misstrauensantrag gegen ein Mitglied der Landesregierung kann gültig nur von mindestens einem Drittel der Mitglieder des Landtages gestellt werden.
+(4) Ein Beschluss, mit dem ein Mitglied der Landesregierung abberufen wird, kann nur bei Anwesenheit von mindestens der Hälfte der Mitglieder des Landtages und mit einfacher Mehrheit der abgegebenen gültigen Stimmen gefasst werden.
+(5) (Anm.: entfällt laut LGBl. Nr. 64/2014)
 (6) Ein Mitglied der Landesregierung kann sein Amt vorzeitig zurücklegen. Die Erklärung über die Zurücklegung ist schriftlich abzugeben. Sie wird mit der Übergabe an den Landeshauptmann wirksam. Die Erklärung des Landeshauptmannes über die Zurücklegung seines Amtes wird mit der Übergabe an den Präsidenten des Landtages wirksam.
 
 ## Art. 57
@@ -602,12 +609,12 @@ Der Landtag hat auf Beschluß oder auf Verlangen von mindestens einem Drittel se
 (3) Der Geltendmachung dieser Verantwortung steht die Immunität nicht im Wege.
 
 ## Art. 58
-<!-- {"label":"Art. 58","id":"LBG12002392","since":"1982-10-04"} -->
+<!-- {"label":"Art. 58","id":"LBG40016835","since":"2015-07-09","amended_by":"LGBl. Nr. 64/2014"} -->
 
 **Artikel 58**
 **Übergangsregierung**
 (1) Wenn die Mitglieder der Landesregierung aus dem Amte scheiden, so hat der Präsident des Landtages bis zur Wahl der neuen Landesregierung Mitglieder der scheidenden Landesregierung oder Beamte des Amtes der Landesregierung mit der Fortführung der Verwaltung zu betrauen.
-(2) Der Präsident des Landtages hat in diesem Fall den Landtag unverzüglich zur Wahl der neuen Landesregierung einzuberufen.
+(2) Der Präsident des Landtages hat die Landtagsabgeordneten unverzüglich über das Ausscheiden der Mitglieder der Landesregierung zu informieren und zum Zweck der Wahl einer neuen Landesregierung den Landtag einzuberufen. Artikel 53 Absatz 3, 4, Absatz 5 erster Satz, Absatz 6 und 7 gilt sinngemäß.
 (3) Diese Bestimmungen finden sinngemäß Anwendung, wenn einzelne der gewählten Mitglieder aus der Landesregierung ausscheiden.
 
 ## Art. 59
@@ -620,13 +627,18 @@ Der Landtag hat auf Beschluß oder auf Verlangen von mindestens einem Drittel se
 (3) Die Landesregierung kann bei Aufstellung ihrer Geschäftsordnung beschließen, daß einzelne Gruppen von Angelegenheiten der mittelbaren Bundesverwaltung wegen ihres sachlichen Zusammenhanges mit Angelegenheiten des selbständigen Wirkungsbereiches des Landes im Namen des Landeshauptmannes von Mitgliedern der Landesregierung zu führen sind. In diesen Angelegenheiten sind die betreffenden Mitglieder der Landesregierung an die Weisungen des Landeshauptmannes ebenso gebunden (Artikel 20 B-VG) wie dieser an die Weisungen der Bundesregierung oder der einzelnen Bundesminister.
 
 ## Art. 60
-<!-- {"label":"Art. 60","id":"LBG12003733","since":"1990-06-09","amended_by":"LGBl. Nr. 36/1990"} -->
+<!-- {"label":"Art. 60","id":"LBG40016836","since":"2015-07-09","amended_by":"LGBl. Nr. 64/2014"} -->
 
 **Artikel 60**
-**Beschlußerfordernisse**
-(1) Zu einem Beschluß der Landesregierung ist, unbeschadet der Bestimmungen des Absatz 2, die Anwesenheit von mindestens vier Mitgliedern der Landesregierung und die einfache Mehrheit der abgegebenen Stimmen erforderlich.
-(2) Zu einem Beschluß, mit dem die Geschäftsordnung der Landesregierung, die Geschäftseinteilung des Amtes der Landesregierung oder die Landeshaushaltsordnung erlassen (abgeändert) werden oder mit dem der Erlassung (Abänderung) der Geschäftsordnung des Amtes der Landesregierung die Zustimmung erteilt wird, ist die Anwesenheit und die Zustimmung von mindestens fünf Mitgliedern der Landesregierung erforderlich. Die gleichen Beschlußerfordernisse kann die Landesregierung in der Geschäftsordnung der Landesregierung für Angelegenheiten vorsehen, die für das Land und seine Entwicklung von besonderer Wichtigkeit sind.
-(3) Die Beschlußfassung der Landesregierung kann auf Anordnung des Landeshauptmannes in dringenden Fällen ausnahmsweise auch im Umlaufwege erfolgen. Dem Beschlußantrag müssen mindestens zwei Drittel der Mitglieder der Landesregierung durch Beisetzung der Unterschrift auf dem Geschäftsstück zustimmen; das geschäftsordnungsgemäße Zustandekommen des Beschlusses wird vom Landesamtsdirektor bestätigt. Die näheren Bestimmungen sind durch die Geschäftsordnung der Landesregierung zu treffen.
+**Beschlusserfordernisse**
+(1) Die Beschlusserfordernisse für die Beschlussfassung der Landesregierung sind unbeschadet der Bestimmung des Absatz 2 in der Geschäftsordnung der Landesregierung festzulegen.
+(2) Zu Beschlüssen, mit denen
+- 1. die Geschäftsordnung der Landesregierung erlassen (abgeändert) wird,
+- 2. die Geschäftseinteilung des Amtes der Landesregierung erlassen (abgeändert) wird,
+- 3. die Landeshaushaltsordnung erlassen (abgeändert) wird,
+- 4. Beteiligungen an Gesellschaften eingegangen werden, oder
+- 5. die Vorlage des Landesvoranschlages an den Landtag beschlossen wird
+ist die Zustimmung von mindestens drei Viertel der Mitglieder der Landesregierung erforderlich.
 
 ## Art. 61
 <!-- {"label":"Art. 61","id":"LBG12002395","since":"1982-10-04"} -->
@@ -823,13 +835,13 @@ zur Kenntnis zu bringen. Danach hat der Landes-Rechnungshof derartige Berichte i
 Die näheren Bestimmungen über die Aufgaben, das Verfahren und die Organisation des Landes-Rechnungshofes sind mit Landesgesetz zu treffen.
 
 ## Art. 75
-<!-- {"label":"Art. 75","id":"LBG40015256","since":"2013-12-18","amended_by":"LGBl. Nr. 75/2013"} -->
+<!-- {"label":"Art. 75","id":"LBG40016839","since":"2015-07-09","amended_by":"LGBl. Nr. 64/2014"} -->
 
 **Artikel 75**
 **Landes-Rechnungshofausschuss**
 (1) Der Landes-Rechnungshofausschuss besteht aus der Obfrau oder dem Obmann, der Stellvertreterin oder dem Stellvertreter der Obfrau oder des Obmannes und sieben weiteren Mitgliedern. Diese werden vom Landtag aus seiner Mitte nach den Grundsätzen der Verhältniswahl unter Bedachtnahme darauf, dass dem Landes-Rechnungshofausschuss mindestens ein Mitglied jeder im Landtag vertretenen Partei angehören muss, wie folgt gewählt:
-  - 1. a) Die Obfrau oder der Obmann wird auf Vorschlag jener an Stimmen stärksten im Landtag vertretenen Partei gewählt, der gemäß Artikel 53 kein Mitglied in der Landesregierung zukommt.
-  - b) Die Stellvertreterin oder der Stellvertreter der Obfrau oder des Obmannes wird auf Vorschlag der an Stimmen zweitstärksten im Landtag vertretenen Partei gewählt, der gemäß Artikel 53 kein Mitglied in der Landesregierung zukommt.
+  - 1. a) Die Obfrau oder der Obmann wird auf Vorschlag jener an Stimmen stärksten im Landtag vertretenen Partei gewählt, der kein Mitglied in der Landesregierung zukommt.
+  - b) Die Stellvertreterin oder der Stellvertreter der Obfrau oder des Obmannes wird auf Vorschlag der an Stimmen zweitstärksten im Landtag vertretenen Partei gewählt, der kein Mitglied in der Landesregierung zukommt.
   - c) Ist nur eine Partei nicht in der Landesregierung vertreten, so wird die Obfrau oder der Obmann auf Vorschlag dieser und die Stellvertreterin oder der Stellvertreter der Obfrau oder des Obmannes auf Vorschlag der im Landtag an Stimmen schwächsten in der Landesregierung vertretenen Partei gewählt.
   - d) Sind alle im Landtag vertretenen Parteien auch in der Landesregierung vertreten, dann wird die Obfrau oder der Obmann auf Vorschlag der im Landtag an Stimmen schwächsten Partei und die Stellvertreterin oder der Stellvertreter der Obfrau oder des Obmannes auf Vorschlag der im Landtag an Stimmen zweitschwächsten Partei gewählt.
 - 2. Für die Wahl der Obfrau oder des Obmannes und der Stellvertreterin oder des Stellvertreters der Obfrau oder des Obmannes und der sieben weiteren Mitglieder sind die näheren Bestimmungen durch die Geschäftsordnung des Landtages zu treffen.

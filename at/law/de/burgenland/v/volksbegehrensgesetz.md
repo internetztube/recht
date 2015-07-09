@@ -13,15 +13,18 @@ language_status: "official"
 # Burgenländisches Volksbegehrensgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40005574","since":"2005-07-27","amended_by":"LGBl. Nr. 59/2005"} -->
+<!-- {"label":"§ 1","id":"LBG40016847","since":"2015-07-09","amended_by":"LGBl. Nr. 64/2014"} -->
 
 **I. Allgemeine Bestimmungen**
 **§ 1**
 **Volksbegehren**
 (1) Mindestens 6 000 zum Landtag wahlberechtigte Bürgerinnen und Bürger haben das Recht, ein Verlangen auf Erlassung, Änderung oder Aufhebung von Gesetzen (Volksbegehren) zu stellen.
 (2) Volksbegehren nach Absatz 1 unterliegen dem in diesem Gesetz geregelten Verfahren.
-(3) Ein Volksbegehren kann auch von zehn Gemeinden auf Grund einstimmiger Gemeinderatsbeschlüsse gestellt werden. Die Gemeinderatsbeschlüsse haben das Volksbegehren in der Form eines Gesetzentwurfes zu enthalten.
-(4) Ein Volksbegehren gemäß Absatz 3 kommt dann zustande, wenn die übereinstimmenden Gemeinderatsbeschlüsse innerhalb von sechs Monaten beim Präsidenten des Landtages einlangen.
+(3) Ein Volksbegehren kann auch von
+- 1. mindestens zehn Gemeinden auf Grund einstimmig gefasster und übereinstimmender Gemeinderatsbeschlüsse oder
+- 2. mindestens 18 Gemeinden auf Grund übereinstimmender Gemeinderatsbeschlüsse
+gestellt werden. Die Gemeinderatsbeschlüsse haben das Volksbegehren in der Form eines Gesetzesentwurfes zu enthalten.
+(4) Ein Volksbegehren gemäß Absatz 3 kommt dann zustande, wenn die übereinstimmenden Gemeinderatsbeschlüsse innerhalb von sechs Monaten beim Präsidenten des Landtages einlangen. Ein Volksbegehren gemäß Absatz 3 ist unzulässig, wenn der Gesetzesvorschlag mit negativen finanziellen Auswirkungen auf die Gebarung des Landes verbunden ist.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG40005575","since":"2005-07-27","amended_by":"LGBl. Nr. 59/2005"} -->

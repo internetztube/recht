@@ -13,13 +13,14 @@ language_status: "official"
 # Burgenländisches Landesbezügegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40002473","since":"2002-02-07","amended_by":"LGBl. Nr. 25/2002"} -->
+<!-- {"label":"§ 1","id":"LBG40016849","since":"2015-07-09","amended_by":"LGBl. Nr. 64/2014"} -->
 
 **1. Abschnitt**
 **Anwendungsbereich**
 **§ 1**
-(1) Dem Landeshauptmann, dem Landeshauptmannstellvertreter, den Mitgliedern der Burgenländischen Landesregierung und des Burgenländischen Landtages, dem Amtsführenden Präsidenten und dem Vizepräsidenten des Landesschulrates für Burgenland sowie dem Direktor des Burgenländischen Landes-Rechnungshofes gebühren Bezüge nach diesem Gesetz.
+(1) Dem Landeshauptmann, dem Landeshauptmannstellvertreter, den Mitgliedern der Burgenländischen Landesregierung und des Burgenländischen Landtages, dem Amtsführenden Präsidenten und dem Vizepräsidenten des Landesschulrates für Burgenland sowie dem Direktor des Burgenländischen Landes-Rechnungshofes gebühren Bezüge nach diesem Gesetz. Mitglieder des Burgenländischen Landtages, die sich in Karenzurlaub befinden (Artikel 22 Abs. 5 L-VG, § 17 Abs. 4 bis 6 der Geschäftsordnung des Burgenländischen Landtages), haben für diese Zeit keinen Anspruch auf Bezüge und sonstige Leistungen nach diesem Gesetz.
 (2) Die im Abs. 1 angeführten Personen werden in ihrer Gesamtheit als “Organe” bezeichnet.
+(3) Die die Mitglieder des Burgenländischen Landtages betreffenden Bestimmungen dieses Gesetzes gelten auch für einen Vertreter eines in Karenzurlaub befindlichen Mitgliedes des Burgenländischen Landtages (Artikel 22 Abs. 5 L-VG, § 17 Abs. 4 bis 6 Geschäftsordnung des Burgenländischen Landtages).
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG40014141","since":"2012-07-01","amended_by":"LGBl. Nr. 7/2013"} -->
@@ -137,13 +138,13 @@ sind nach den nach den Bestimmungen des 3. Hauptstücks des Landesbeamten-Besold
 (3) Die Abs. 1 und 2 sind auf Dienstreisen insoweit nicht anzuwenden, als ihre Kosten vom Land unmittelbar getragen werden (Staatsreisen).
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40014145","since":"2013-01-01","amended_by":"LGBl. Nr. 7/2013"} -->
+<!-- {"label":"§ 11","id":"LBG40016850","since":"2015-07-09","amended_by":"LGBl. Nr. 64/2014"} -->
 
 **4. Abschnitt**
 **Pensionsversicherung**
 **§ 11**
 **Pensionsversicherungsbeitrag**
-(1) Das Organ hat für jeden Kalendermonat seiner Funktion oder der Bezugsfortzahlung gemäß § 6 im voraus einen monatlichen Pensionsversicherungsbeitrag in der Höhe von 12,55 % des Bezuges (einschließlich der Sonderzahlung) oder einer allfälligen Bezugsfortzahlung an das Land zu leisten. Auf die Beitragsgrundlage sind die §§ 45 und 54 des Allgemeinen Sozialversicherungsgesetzes (ASVG) anzuwenden.
+(1) Das Organ hat für jeden Kalendermonat seiner Funktion oder der Bezugsfortzahlung gemäß § 6 im voraus einen monatlichen Pensionsversicherungsbeitrag in der Höhe von 12,55 % des Bezuges (einschließlich der Sonderzahlung) oder einer allfälligen Bezugsfortzahlung an das Land zu leisten. Auf die Beitragsgrundlage sind die §§ 45 und 54 des Allgemeinen Sozialversicherungsgesetzes (ASVG) anzuwenden. Für jene Kalendermonate, in denen sich ein Mitglied des Burgenländischen Landtages in Karenzurlaub befindet, ist kein Pensionsversicherungsbeitrag zu leisten.
 (1a) Abweichend von Abs. 1 gelten für den Pensionsversicherungsbeitrag der Organe der in der folgenden Tabelle angeführten Geburtsjahrgänge die sich aus folgender Tabelle ergebenden Prozentsätze:
 Der Beitragssatz beträgt für Organe der Geburtsjahrgänge
 ab 1985 10,35%
