@@ -103,16 +103,16 @@ Die deutsche Sprache ist die Verhandlungssprache des Landtages und seiner Aussch
 (3) Die Bestellungsurkunden des Landeshauptmannes und der übrigen Mitglieder der Landesregierung sind vom Präsidenten des Landtages mit dem Tag der Angelobung gemäß Absatz 1 und 2 auszufertigen und, soweit es sich um die übrigen Mitglieder der Landesregierung handelt, vom Landeshauptmann gegenzuzeichnen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40015064","since":"2013-12-18","amended_by":"LGBl. Nr. 76/2013"} -->
+<!-- {"label":"§ 10","id":"LBG40016937","since":"2015-07-09","amended_by":"LGBl. Nr. 5/2015"} -->
 
 **§ 10**
 **Landtagsklubs**
 (1) Mitglieder des Landtages derselben wahlwerbenden Partei haben zu Beginn einer Gesetzgebungsperiode, spätestens jedoch einen Monat vom Tag des ersten Zusammentrittes des Landtages an gerechnet, das Recht, sich in einem - einzigen - Klub zusammenzuschließen. Wird von Landtagsabgeordneten einer wahlwerbenden Partei dem Präsidenten mehr als ein Zusammenschluss mitgeteilt, so ist die zahlenmäßig größere Gruppe von Landtagsabgeordneten als Klub anzuerkennen. Bei gleicher Personenzahl ist jene Gruppe von Landtagsabgeordneten als Klub anzuerkennen, der der Listenerste des jeweiligen Landeswahlvorschlages angehört.
 (2) Landtagsabgeordnete, die nicht derselben wahlwerbenden Partei angehören, können sich zu Beginn einer Gesetzgebungsperiode, spätestens jedoch einen Monat vom Tag des ersten Zusammentrittes des Landtages an gerechnet, nur mit Zustimmung des Landtages in einem Klub zusammenschließen.
-(3) Für den Zusammenschluss zu einem Klub und den Bestand eines Klubs ist die Zahl von mindestens zwei Mitgliedern erforderlich.
+(3) Für den Zusammenschluss zu einem Klub und den Bestand eines Klubs ist die Zahl von mindestens drei Mitgliedern erforderlich.
 (4) Die Konstituierung eines Klubs sowie jede Neubestellung der Obmänner und ihrer Stellvertreter sowie der geschäftsführenden Obmänner sind dem Präsidenten des Landtages schriftlich mitzuteilen.
 (5) Ist ein geschäftsführender Obmann bestellt worden, so übt dieser alle nach diesem Gesetz dem Obmann des Klubs zukommenden Rechte und Pflichten aus.
-(6) Den Klubs sind zur Erfüllung ihrer parlamentarischen Aufgaben das erforderliche Personal und die notwendigen Sacheinrichtungen zur Verfügung zu stellen.
+(6) Den Klubs sind zur Erfüllung ihrer parlamentarischen Aufgaben das erforderliche Personal und die notwendigen Sacheinrichtungen zur Verfügung zu stellen. Den Klubs der nicht in der Landesregierung vertretenen wahlwerbenden Parteien sind bei einer Mitgliederzahl von mindestens sechs zwei, bei einer Mitgliederzahl von mindestens zehn vier, und bei einer Mitgliederzahl von mindestens 15 sechs zusätzliche Referenten zur Verfügung zu stellen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"LBG40015065","since":"2013-12-18","amended_by":"LGBl. Nr. 76/2013"} -->
@@ -180,13 +180,19 @@ Die deutsche Sprache ist die Verhandlungssprache des Landtages und seiner Aussch
 (3) Die Landtagsdirektion hat jedem Landtagsabgeordneten, für den der Wahlschein hinterlegt ist, eine amtliche Legitimation mit seinem Lichtbild auszustellen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG12002433","since":"1982-10-04"} -->
+<!-- {"label":"§ 17","id":"LBG40016938","since":"2015-07-09","amended_by":"LGBl. Nr. 5/2015"} -->
 
 **§ 17**
 **Teilnahmepflicht**
 (1) Jeder Landtagsabgeordnete ist verpflichtet, an den Sitzungen des Landtages und der Ausschüsse, in die er gewählt ist, teilzunehmen. Er muß jede auf ihn gefallene Wahl annehmen. Aus triftigen Gründen kann ihn der Landtag davon entbinden.
 (2) Ein Landtagsabgeordneter, der wegen Krankheit oder anderen triftigen Gründen verhindert ist, an Sitzungen des Landtages oder seiner Ausschüsse teilzunehmen, hat dies dem Präsidenten des Landtages vor Beginn der Sitzung unter Angabe von Gründen mitzuteilen. Diese Mitteilung kann auch durch den Klub erfolgen, dem der verhinderte Landtagsabgeordnete angehört.
 (3) Teilt ein Landtagsabgeordneter dem Präsidenten des Landtages eine Verhinderung von mehr als 30 Tagen mit und ist diese nicht durch Krankheit begründet, so hat der Präsident des Landtages dies dem Landtag bekanntzugeben. Wird gegen die Triftigkeit des Grundes der Abwesenheit eine Einwendung erhoben, so entscheidet der Landtag ohne Debatte, ob der Landtagsabgeordnete aufzufordern ist, unverzüglich an den Sitzungen des Landtages wieder teilzunehmen.
+(4) Landtagsabgeordnete können einen Karenzurlaub gemäß Artikel 22 Absatz 5 L-VG gegen Entfall der Bezüge in der Dauer von mindestens drei Monaten und höchstens einem Jahr in Anspruch nehmen, wenn sie
+- 1. Mutter oder Vater eines Kindes werden, und zwar ab der Geburt des Kindes, oder
+- 2. schwer erkrankte nahe Angehörige mit Anspruch auf Pflegegeld zumindest der Stufe 3 nach dem Bundespflegegeldgesetz, BGBl. Nr. 110/1993, in der Fassung des Gesetzes BGBl. Nr. 40/2014, unter gänzlicher Beanspruchung ihrer Arbeitskraft in häuslicher Umgebung pflegen.
+Nahe Angehörige im Sinne der Z 2 sind Ehegatten oder eingetragene Partner und Personen, die mit dem Landtagsabgeordneten in gerader Linie verwandt sind, ferner Geschwister, Schwiegereltern, Stief-, Wahl-, Schwieger- und Pflegekinder sowie die Person, mit der der Landtagsabgeordnete in Lebensgemeinschaft lebt.
+(5) Landtagsabgeordnete, die einen Karenzurlaub gemäß Absatz 4 in Anspruch nehmen wollen, haben dies dem Präsidenten des Landtages unter Angabe des Zeitraumes des Karenzurlaubes zu melden. Im Falle des Karenzurlaubes gemäß Absatz 4 Z 1 hat diese Meldung spätestens zwei Monate vor dem gewollten Wirksamkeitsbeginn zu erfolgen. Der Präsident des Landtages hat die Landeswahlbehörde über Meldungen gemäß Satz 1 unverzüglich zu informieren. Die Landeswahlbehörde hat sodann den Vertreter des in Karenzurlaub befindlichen Mitgliedes unter sinngemäßer Anwendung der §§ 85 und 87 der LTWO 1995, für die angegebene Zeit des Karenzurlaubes zu berufen.
+(6) Landtagsabgeordnete, die einen Karenzurlaub in Anspruch nehmen, haben den Wegfall der Voraussetzungen der Karenzierung dem Präsidenten des Landtages unverzüglich zu melden. Im Falle des Wegfalles des Grundes der Karenzierung endet der Karenzurlaub vorzeitig.
 
 ## § 18
 <!-- {"label":"§ 18","id":"LBG40015068","since":"2013-12-18","amended_by":"LGBl. Nr. 76/2013"} -->
@@ -217,7 +223,7 @@ Die deutsche Sprache ist die Verhandlungssprache des Landtages und seiner Aussch
 (3) Diese Bestimmungen gelten sinngemäß auch für die Beratungen in den Ausschüssen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40015070","since":"2013-12-18","amended_by":"LGBl. Nr. 76/2013"} -->
+<!-- {"label":"§ 20","id":"LBG40016939","since":"2015-07-09","amended_by":"LGBl. Nr. 5/2015"} -->
 
 **V. Verhandlungsgegenstände des Landtages und Verfahren**
 **§ 20**
@@ -246,6 +252,7 @@ Die deutsche Sprache ist die Verhandlungssprache des Landtages und seiner Aussch
 - 21. Einsetzung von Landesausschüssen
 - 22. Berichte der Landesausschüsse
 - 23. Entschließungen und Anträge betreffend die Abhaltung von Enqueten
+- 24. Tätigkeitsberichte des Bundesrates
 (2) Verhandlungsgegenstände, die vor Beendigung der Gesetzgebungsperiode nicht abschließend behandelt werden, gelten als erledigt.
 
 ## § 21
@@ -454,12 +461,12 @@ Der Präsident des Landtages hat die Enquete so einzuberufen, daß sie innerhalb
 (7) Über die Verhandlungen in einer Enquete werden, sofern die dem Teilnehmerkreis der Enquete angehörenden Abgeordneten für Teile derselben nicht anderes beschließen, Wortprotokolle verfaßt und vervielfältigt herausgegeben.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG40015079","since":"2013-12-18","amended_by":"LGBl. Nr. 76/2013"} -->
+<!-- {"label":"§ 36","id":"LBG40016940","since":"2015-07-09","amended_by":"LGBl. Nr. 5/2015"} -->
 
 **§ 36**
 **Vervielfältigung und Verteilung von Verhandlungsunterlagen**
 Folgende Schriftsätze sind zu vervielfältigen und an die Landtagsabgeordneten zu verteilen, wobei dies auch auf elektronischem Weg erfolgen kann:
-Volksbegehren, selbständige Anträge von Landtagsabgeordneten, selbständige Anträge von Ausschüssen, Vorlagen der Landesregierung, Notverordnungen der Landesregierung, Staatsverträge des Landes mit an Österreich angrenzenden Staaten oder deren Teilstaaten sowie Vereinbarungen des Landes mit dem Bund oder mit anderen Ländern, Berichte über den Verkehr des Landtages nach außen, Berichte der Landesregierung, Regierungserklärungen, Prüfungsverlangen an den Landes-Rechnungshof, Berichte des Landes-Rechnungshofs, Ersuchen um Beurteilung der finanziellen Auswirkungen von Gesetzesvorhaben des Landes durch den Landes-Rechnungshof und die dazu einlangenden Stellungnahmen des Landes-Rechnungshofs, Prüfungsaufträge an den Rechnungshof, Berichte des Rechnungshofes, Ersuchen um Zustimmung und um Ermächtigung zu Verfügungen über das Landesvermögen, Berichte der Volksanwaltschaft, Einsprüche gegen Gesetzesbeschlüsse, Mitteilungen der Bundesregierung im Rahmen deren Mitwirkung an der Landesgesetzgebung, Anfragen und Anfragebeanwortungen, Anträge auf Durchführung einer Aussprache über Themen von allgemeinem aktuellem Interesse (Aktuelle Stunde), Wahl- und Besetzungsvorschläge, Berichte und Minderheitsberichte von Ausschüssen, Berichte des Immunitätsausschusses, Berichte von Untersuchungsausschüssen, Bittschriften und Eingaben an den Landtag, Anträge betreffend die Einsetzung von Landesausschüssen, Berichte der Landesausschüsse sowie Anträge betreffend Entschließungen und die Abhaltung von Enqueten.
+Volksbegehren, selbständige Anträge von Landtagsabgeordneten, selbständige Anträge von Ausschüssen, Vorlagen der Landesregierung, Notverordnungen der Landesregierung, Staatsverträge des Landes mit an Österreich angrenzenden Staaten oder deren Teilstaaten sowie Vereinbarungen des Landes mit dem Bund oder mit anderen Ländern, Berichte über den Verkehr des Landtages nach außen, Berichte der Landesregierung, Regierungserklärungen, Prüfungsverlangen an den Landes-Rechnungshof, Berichte des Landes-Rechnungshofs, Ersuchen um Beurteilung der finanziellen Auswirkungen von Gesetzesvorhaben des Landes durch den Landes-Rechnungshof und die dazu einlangenden Stellungnahmen des Landes-Rechnungshofs, Prüfungsaufträge an den Rechnungshof, Berichte des Rechnungshofes, Ersuchen um Zustimmung und um Ermächtigung zu Verfügungen über das Landesvermögen, Berichte der Volksanwaltschaft, Einsprüche gegen Gesetzesbeschlüsse, Mitteilungen der Bundesregierung im Rahmen deren Mitwirkung an der Landesgesetzgebung, Anfragen und Anfragebeanwortungen, Anträge auf Durchführung einer Aussprache über Themen von allgemeinem aktuellem Interesse (Aktuelle Stunde), Wahl- und Besetzungsvorschläge, Berichte und Minderheitsberichte von Ausschüssen, Berichte des Immunitätsausschusses, Berichte von Untersuchungsausschüssen, Bittschriften und Eingaben an den Landtag, Anträge betreffend die Einsetzung von Landesausschüssen, Berichte der Landesausschüsse, Anträge betreffend Entschließungen und die Abhaltung von Enqueten sowie Tätigkeitsberichte des Bundesrates.
 
 ## § 37
 <!-- {"label":"§ 37","id":"LBG12002443","since":"1982-10-04"} -->
@@ -509,7 +516,7 @@ Wahrheitsgetreue Berichte über die Verhandlung in den öffentlichen Sitzungen d
 (4) Ausnahmsweise kann ein Ausschuß Sitzungen oder Abschnitte einer Sitzung mit Ausschluß aller Personen abhalten, die weder dem Landtag angehören noch gemäß § 19 Absatz 1 und 3 bzw. § 27 Absatz 5 zur Teilnahme an den Verhandlungen berechtigt sind.
 
 ## § 42
-<!-- {"label":"§ 42","id":"LBG12002446","since":"1982-10-04"} -->
+<!-- {"label":"§ 42","id":"LBG40016941","since":"2015-07-09","amended_by":"LGBl. Nr. 5/2015"} -->
 
 **§ 42**
 **Beiziehung von Nichtmitgliedern**
@@ -518,6 +525,7 @@ Wahrheitsgetreue Berichte über die Verhandlung in den öffentlichen Sitzungen d
 (3) Die Ausschüsse haben das Recht, durch den Präsidenten des Landtages Sachverständige, Auskunftspersonen oder Interessenvertreter zur mündlichen Anhörung oder zur Abgabe eines schriftlichen Gutachtens einzuladen. Für die Bewilligung der damit verbundenen Kosten ist § 13 Absatz 2 anzuwenden. Kommt es bei der Auswahl dieser Personen zu keiner Einigung im Ausschuß, so ist auf Verlangen mindestens eines Drittels der Ausschußmitglieder eine solche Anzahl von Personen einzuladen, daß eine ausgewogene Meinungsbildung möglich ist.
 (4) Wenn dem Ausschuß die Beiziehung von Landesbediensteten erforderlich erscheint, hat die Einladung durch den Landesamtsdirektor zu erfolgen. Dieser hat vorher die Zustimmung der Landesregierung bzw. des zuständigen Mitgliedes der Landesregierung einzuholen.
 (5) Die nach Absatz 3 und 4 beigezogenen Personen haben nach ihrer Anhörung bzw. Erstattung ihres Gutachtens den Sitzungsraum zu verlassen, wenn der Ausschuß nicht etwas anderes beschließt.
+(6) Die vom Landtag entsendeten Mitglieder des Bundesrates können bei der Behandlung der Tätigkeitsberichte des Bundesrates über ihre Tätigkeit im Bundesrat berichten. Absatz 3 erster Satz und Absatz 5 gelten sinngemäß.
 
 ## § 43
 <!-- {"label":"§ 43","id":"LBG12002447","since":"1982-10-04"} -->
@@ -634,17 +642,34 @@ Der Landtag hat einen Ausschuß für europäische Integration und grenzüberschr
 (9) Die Bestimmungen über die Bildung der Ausschüsse und die Geschäftsbehandlung in den Ausschüssen (§§ 38 bis 49) sind im übrigen sinngemäß anzuwenden.
 
 ## § 53
-<!-- {"label":"§ 53","id":"LBG40015083","since":"2013-12-18","amended_by":"LGBl. Nr. 76/2013"} -->
+<!-- {"label":"§ 53","id":"LBG40016942","since":"2015-07-09","amended_by":"LGBl. Nr. 5/2015"} -->
 
 **§ 53**
 **Untersuchungsausschüsse**
-(1) Der Landtag kann durch Beschluß Untersuchungsausschüsse einsetzen. Der Antrag ist beim Präsidenten des Landtages einzubringen und hat den Gegenstand der Untersuchung sowie die Zusammensetzung des Untersuchungsausschusses zu enthalten. Jedem Untersuchungsausschuß muß jedoch mindestens ein Mitglied jeder in der Präsidialkonferenz vertretenen Partei angehören. Sollte eine Partei einen ihr zustehenden Wahlvorschlag nicht erstatten, hindert dies nicht die Aufnahme der Tätigkeit des Ausschusses, sofern mindestens zwei Drittel der Ausschußmitglieder gewählt worden sind.
-(2) An Verhandlungen der Untersuchungsausschüsse des Landtages dürfen Mitglieder der Landesregierung nur auf Grund einer besonderen Einladung teilnehmen.
-(3) Alle Rechtsträger, die der Kontrolle des Landes-Rechnungshofs unterliegen, sind verpflichtet, dem Ersuchen dieser Ausschüsse um Beweiserhebungen in angemessener Frist Folge zu leisten und auf Verlangen ihre Akten vorzulegen.
-(4) Für Beweiserhebungen der Untersuchungsausschüsse sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 - AVG, BGBl. Nr. 51, in der Fassung des Gesetzes BGBl. I Nr. 161/2013, sinngemäß anzuwenden.
-(5) Die Sitzungen der Untersuchungsausschüsse sind nicht öffentlich, außer der Untersuchungsausschuss beschließt im Einzelfall anderes. Fernseh- sowie Hörfunkaufnahmen und - übertragungen sowie Film-, Lichtbild- und Tonbandaufnahmen mit Ausnahme des amtlichen Tonbandprotokolles sind unzulässig. Die Öffentlichkeit kann auch wieder ausgeschlossen werden, wenn es vom Untersuchungsausschuss nach Entfernung der Zuhörer beschlossen wird.
-Beschlüsse gemäß § 43 Abs. 1 haben jedenfalls den Ausschluss der Öffentlichkeit zur Folge.
-(6) Der Untersuchungsausschuss hat eine durch ihre Ausbildung und bisherige Tätigkeit besonders qualifizierte Person mit der Leitung des Ermittlungsverfahrens zu betrauen, die insbesondere für die Einhaltung der Verfahrensvorschriften und für den Schutz der Grund- und Persönlichkeitsrechte Sorge zu tragen hat. Diese Person darf nicht dem Landtag angehören und ist im Untersuchungsausschuss nicht stimmberechtigt.
+(1) Der Landtag kann durch Beschluss und hat auf Verlangen von mindestens einem Viertel der Mitglieder des Landtages zur Überprüfung der Verwaltungsführung der einer politischen Verantwortlichkeit unterliegenden Organe in Angelegenheiten des selbständigen Wirkungsbereiches des Landes Untersuchungsausschüsse ein(zu)setzen. Die Untersuchung von Sachverhalten, welche im Untersuchungszeitraum nicht in die Vollziehung des Landes gefallen sind, ist nicht zulässig.
+(2) Ein Antrag auf Einsetzung eines Untersuchungsausschusses ist schriftlich beim Präsidenten des Landtages einzubringen und hat den Gegenstand der Untersuchung und den Untersuchungsauftrag genau zu bezeichnen sowie eine genaue Darlegung des behaupteten, aktuellen Missstandes zu enthalten. Aktualität ist dann gegeben, wenn ein Bezug zur laufenden oder zu den beiden unmittelbar vorangegangenen Gesetzgebungsperioden gegeben ist. Satz 1 und 2 gelten sinngemäß für ein von mindestens einem Viertel der Mitglieder des Landtages unterstütztes Verlangen auf Einsetzung eines Untersuchungsausschusses.
+(3) Die Einsetzung eines Untersuchungsausschusses durch Beschluss des Landtages ist unzulässig, solange ein durch Beschluss des Landtages eingesetzter Untersuchungsausschuss seine Tätigkeit nicht abgeschlossen hat. Ebenso ist ein von mindestens einem Viertel der Mitglieder des Landtages unterstütztes Verlangen auf Einsetzung eines Untersuchungsausschusses unzulässig, solange ein durch Verlangen von mindestens einem Viertel der Mitglieder des Landtages eingesetzter Untersuchungsausschuss seine Tätigkeit noch nicht abgeschlossen hat. Die zeitgleiche Unterstützung mehrerer Untersuchungsausschüsse durch einen Landtagsabgeordneten ist nicht zulässig.
+(4) Das Präsidium hat einen Antrag ebenso wie ein Verlangen auf Einsetzung eines Untersuchungsausschusses zurückzuweisen, wenn es den Erfordernissen des Absatz 1 bis 3 nicht entspricht.
+(5) Die Zahl der Mitglieder eines Untersuchungsausschusses und seine fraktionelle Zusammensetzung entspricht jener des Hauptausschusses. § 38 Absatz 3 gilt sinngemäß.
+(6) Die Untersuchungsausschüsse haben in einem geordneten Verfahren den maßgebenden Sachverhalt zu ermitteln und dem Landtag hierüber innerhalb von sechs Monaten ab Einsetzung des Untersuchungsausschusses einen schriftlichen Bericht zu erstatten. Eine einmalige Verlängerung dieser Frist um drei Monate ist auf Beschluss des Untersuchungsausschusses zulässig. Die Tätigkeit eines Untersuchungsausschusses ist mit der Vorlage des schriftlichen Berichtes an den Landtag abgeschlossen.
+(7) Die Tätigkeit eines Untersuchungsausschusses samt der Möglichkeit der Berichterstattung und der Behandlung des Berichtes im Landtag endet jedenfalls mit Ablauf jenes Tages, an dem die Wahl des Burgenländischen Landtages ausgeschrieben wird. Ab diesem Zeitpunkt ist bis zum Ablauf der Gesetzgebungsperiode des Landtages die Einbringung eines Antrages oder eines Verlangens auf Einsetzung eines Untersuchungsausschusses unzulässig.
+(8) Der Vorsitzende eines Untersuchungsausschusses ist im Einzelfall vom Präsidenten des Landtages durch Los aus einer ständig geführten Liste, in welche zu Beginn einer Gesetzgebungsperiode und in der Folge zu Beginn jedes Kalenderjahres auf Beschluss des Hauptausschusses sechs aktive oder im Ruhestand befindliche Richter des Gerichtssprengels des Landesgerichtes Eisenstadt einzutragen sind, zu bestimmen. Der Präsident des Landesgerichtes Eisenstadt hat dem Landtag hiezu zu Beginn einer Gesetzgebungsperiode und in der Folge zu Beginn jedes Kalenderjahres 15 Richter vorzuschlagen.
+(9) Der Vorsitzende eines Untersuchungsausschusses darf dem Landtag nicht angehören und ist im Untersuchungsausschuss nicht stimmberechtigt. Er beruft den Untersuchungsausschuss zu seiner konstituierenden Sitzung ein und nimmt die sonst dem Obmann eines Ausschusses zukommenden Rechte wahr. § 40 Absatz 1 bis 3 und 4 gilt sinngemäß.
+(10) Der Vorsitzende kann dem Untersuchungsausschuss eine von diesem zu beschließende Verfahrensordnung vorlegen.
+(11) § 43, §§ 44 bis 47 und § 49 gelten für Untersuchungsausschüsse sinngemäß.
+(12) An Verhandlungen der Untersuchungsausschüsse des Landtages dürfen Mitglieder der Landesregierung nur auf Grund einer besonderen Einladung teilnehmen.
+(13) Alle Rechtsträger, die der Kontrolle des Landes-Rechnungshofes unterliegen, sind verpflichtet, dem Ersuchen dieser Ausschüsse um Beweiserhebung in angemessener Frist Folge zu leisten und auf Verlangen ihre Akten vorzulegen.
+(14) Die Verpflichtung gemäß Absatz 13 besteht nicht, soweit die rechtmäßige Willensbildung der Landesregierung oder ihrer einzelner Mitglieder oder ihre unmittelbare Vorbereitung beeinträchtigt wird.
+(15) Für Beweiserhebungen, die vom Untersuchungsausschuss selbst vorgenommen werden, sind die Bestimmungen des Allgemeinen Verwaltungsverfahrens 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Gesetzes BGBl. Nr. 161/2013, sinngemäß anzuwenden.
+(16) Die Sitzungen der Untersuchungsausschüsse sind öffentlich, wobei Vorkehrungen zur Wahrung des Datenschutzes und berechtigter Geheimhaltungsinteressen zu treffen sind. Fernseh- sowie Hörfunkaufnahmen und -übertragungen sowie Film-, Lichtbild- und Tonbandaufnahmen mit Ausnahme des amtlichen Tonbandprotokolls sind unzulässig. Der Ausschluss der Öffentlichkeit durch den Vorsitzenden ist nur dann zulässig, wenn überwiegende öffentliche Interessen oder überwiegende schutzwürdige private Interessen den Ausschluss der Öffentlichkeit gebieten. Beschlüsse gemäß § 43 Absatz 1 haben jedenfalls den Ausschluss der Öffentlichkeit zur Folge.
+(17) Der Inhalt nichtöffentlicher Sitzungen der Untersuchungsausschüsse ist vertraulich und als geheim zu qualifizieren. Die Mitglieder des Untersuchungsausschusses und die sonstigen an nichtöffentlichen Sitzungen des Untersuchungsausschusses beteiligten Personen sind vom Präsidenten des Landtages auf die Wahrung der Vertraulichkeit zu vereidigen. Die Verhandlungsschriften über Sitzungen, deren Inhalt vertraulich ist, sind ebenso wie alle anderen ausschließlich in nichtöffentlichen Sitzungen behandelten Dokumente und verbreiteten Informationen als geheim zu qualifizieren und dürfen nur den Ausschussmitgliedern übermittelt werden. Die von Rechtsträgern gemäß Absatz 13 vorgelegten Akten dürfen nicht veröffentlicht werden.
+(18) Auf Beschluss des Untersuchungsausschusses dürfen
+- 1. von Mitgliedern des Untersuchungsausschusses namhaft gemachte Personen, die zur Unterstützung der Mitglieder des Untersuchungsausschusses beschäftigt und in deren Auftrag tätig sind, sowie
+- 2. von den Klubs namhaft gemachte Personen
+zum Zweck der Unterstützung der Mitglieder des Untersuchungsausschusses bei der Wahrnehmung ihrer Aufgabe in unter Absatz 17 zu subsumierende Verhandlungsschriften und Akten Einsicht nehmen. Gemäß Z 1 oder 2 namhaft gemachte Personen sind vom Präsidenten des Landtages auf die Wahrung der Vertraulichkeit zu vereidigen.
+(19) Der Vorsitzende des Untersuchungsausschusses kann den Inhalt nichtöffentlicher Sitzungen aus Gründen der öffentlichen Ruhe, Ordnung und Sicherheit, der auswärtigen Beziehungen, des Datenschutzes sowie zur Wahrung sonstiger berechtigter Geheimhaltungsinteressen als streng geheim qualifizieren, wenn das Bekanntwerden des Inhaltes eine schwere Schädigung der genannten Interessen wahrscheinlich machen würde. Als streng geheim qualifizierte Inhalte fallen nicht in den Anwendungsbereich des Absatz 18.
+(20) Zeugen unterliegen vor dem Untersuchungsausschuss der Wahrheitspflicht. Falsche Beweisaussagen vor dem Untersuchungsausschuss sind nach § 289 des Strafgesetzbuches - StGB, BGBl. Nr. 60/1974, in der Fassung des Gesetzes BGBl. Nr. 134/2013, zu bestrafen. Die §§ 290 und 291 StGB gelten sinngemäß.
+(21) Die Weitergabe und Verbreitung von geheimen oder streng geheimen Unterlagen des Untersuchungsausschusses an zur Erlangung dieser Informationen nicht berechtigte Personen sowie die Preisgabe des Inhalts von nichtöffentlichen Sitzungen des Untersuchungsausschusses an zur Erlangung dieser Informationen nicht berechtigte Personen ist unzulässig und vom Gericht mit Geldstrafe von bis zu 100 000 Euro zu ahnden.
 
 ## § 54
 <!-- {"label":"§ 54","id":"LBG40015084","since":"2013-12-18","amended_by":"LGBl. Nr. 76/2013"} -->
@@ -825,7 +850,7 @@ Wortmeldungen werden ab Beginn der Sitzung entgegengenommen.
 (7) Es steht dem Präsidenten des Landtages auch frei, sofern er es zur Vereinfachung oder Klarstellung der Abstimmung oder zur Beseitigung unnötiger Abstimmungen für zweckmäßig erachtet, vorerst einen grundsätzlichen Antrag zur Beschlußfassung zu bringen.
 
 ## § 71
-<!-- {"label":"§ 71","id":"LBG12006039","since":"1996-07-27","amended_by":"LGBl. Nr. 44/1996"} -->
+<!-- {"label":"§ 71","id":"LBG40016943","since":"2015-07-09","amended_by":"LGBl. Nr. 5/2015"} -->
 
 **§ 71**
 **Beschlußfähigkeit und Beschlußerfordernisse**
@@ -836,9 +861,9 @@ Wortmeldungen werden ab Beginn der Sitzung entgegengenommen.
 (5) Ein Mißtrauensantrag gegen den Präsidenten des Landtages kann gültig nur von mindestens der Hälfte der Landtagsabgeordneten gestellt werden. Ein Mißtrauensantrag gegen den Zweiten und Dritten Präsidenten kann gültig nur von mehr als der Hälfte der Landtagsabgeordneten jener Parteien gestellt werden, über deren Wahlvorschlag sie gewählt wurden.
 (6) Ein Beschluß, mit dem der Präsident abberufen wird, kann nur bei Anwesenheit von mindestens der Hälfte der Landtagsabgeordneten und mit einfacher Mehrheit der abgegebenen Stimmen gefaßt werden. Ein Beschluß, mit dem der Zweite und Dritte Präsident abberufen wird, kann nur mit einer Mehrheit von mindestens zwei Dritteln der Anzahl der Stimmen, bezogen auf die Zahl der Landtagsabgeordneten jener Parteien, über deren Wahlvorschlag sie gewählt wurde, gefaßt werden.
 (7) Wurde der Zweite oder der Dritte Präsident in einem gesonderten Wahlgang ohne Bindung an einen Wahlvorschlag gewählt, kann ein Beschluß, mit dem ein so gewählter Präsident abberufen wird, gültig nur bei Anwesenheit von mindestens der Hälfte der Landtagsabgeordneten und mit einfacher Mehrheit der abgegebenen Stimmen gefaßt werden.
-(8) Ein Mißtrauensantrag gegen den Landeshauptmann kann gültig nur von mindestens der Hälfte der Landtagsabgeordneten gestellt werden. Ein Mißtrauensantrag gegen die übrigen Mitglieder der Landesregierung kann gültig nur von mehr als der Hälfte der Landtagsabgeordneten jener Parteien gestellt werden, über deren Wahlvorschlag sie gewählt wurden.
-(9) Ein Beschluß, mit dem der Landeshauptmann abberufen wird, kann nur bei Anwesenheit von mindestens der Hälfte der Landtagsabgeordneten und mit einfacher Mehrheit der abgegebenen Stimmen gefaßt werden. Ein Beschluß, mit dem die übrigen Mitglieder der Landesregierung abberufen werden, kann nur mit einer Mehrheit von zwei Dritteln der Stimmen, bezogen auf die Zahl der Landtagsabgeordneten jener Parteien, über deren Wahlvorschlag sie gewählt wurden, gefaßt werden.
-(10) Wurde der Landeshauptmann-Stellvertreter auf Grund der Bestimmungen des § 8 Absatz 5 letzter Satz oder ein weiteres Mitglied der Landesregierung auf Grund des § 8 Absatz 7 Z 3 letzter Satz oder des § 8 Absatz 8 gewählt, kann ein Beschluß, mit dem dieses Mitglied abberufen wird, gültig nur bei Anwesenheit von mindestens der Hälfte der Mitglieder des Landtages und mit einfacher Mehrheit der abgegebenen Stimmen gefaßt werden.
+(8) Ein Misstrauensantrag gegen ein Mitglied der Landesregierung kann gültig nur von mindestens einem Drittel der Landtagsabgeordneten gestellt werden.
+(9) Ein Beschluss mit dem ein Mitglied der Landesregierung abberufen wird, kann nur bei Anwesenheit von mindestens der Hälfte der Landtagsabgeordneten und mit einfacher Mehrheit der abgegebenen gültigen Stimmen gefasst werden.
+(10) (Anm: entfällt mit LGBl. Nr. 5/2015)
 (11) Zu einem Beschluß auf Auflösung des Landtages ist die Anwesenheit von mindestens der Hälfte der Landtagsabgeordneten erforderlich.
 
 ## § 72
@@ -864,14 +889,14 @@ Wortmeldungen werden ab Beginn der Sitzung entgegengenommen.
 (6) Bei Stimmengleichheit gilt der Antrag als abgelehnt.
 
 ## § 74
-<!-- {"label":"§ 74","id":"LBG12006559","since":"1998-06-17","amended_by":"LGBl. Nr. 45/1998"} -->
+<!-- {"label":"§ 74","id":"LBG40016944","since":"2015-07-09","amended_by":"LGBl. Nr. 5/2015"} -->
 
 **§ 74**
 **Durchführung von Wahlen**
-(1) Jede Wahl wird im Landtag mit Stimmzetteln vorgenommen.
+(1) Jede Wahl wird im Landtag mit Stimmzetteln vorgenommen und mit der einfachen Mehrheit der abgegebenen gültigen Stimmen entschieden.
 (2) Die Landtagsabgeordneten werden zur Hinterlegung des Wahlzettels in den Urnen namentlich aufgerufen und gezählt. Wer beim Aufruf seines Namens nicht anwesend ist, darf nachträglich keinen Wahlzettel abgeben. Stimmt die Zahl der Wahlzettel mit der der wirklich Stimmenden nicht überein, so ist die Wahl zu wiederholen, falls die überzähligen Stimmen das Ergebnis der Wahl beeinflussen könnten.
 (3) Leere Stimmzettel sind ungültig.
-(4) Bei Wahlen gemäß § 5 Abs. 5 zweiter Satz, § 8 Abs. 5 zweiter Satz und Abs. 7 Z 3 zweiter Satz, § 38 Abs. 3, § 50a, § 50b und § 78 Abs. 1 Z 2 werden nur die Abgeordneten derjenigen Partei namentlich aufgerufen, die einen gültigen Wahlvorschlag eingebracht hat.
+(4) Bei Wahlen gemäß § 5 Abs. 5 zweiter Satz, § 38 Abs. 3, § 50a, § 50b und § 78 Abs. 1 Z 2 werden nur die Abgeordneten derjenigen Partei namentlich aufgerufen, die einen gültigen Wahlvorschlag eingebracht hat.
 
 ## § 75
 <!-- {"label":"§ 75","id":"LBG12002474","since":"1982-10-04"} -->
@@ -906,14 +931,14 @@ Wortmeldungen werden ab Beginn der Sitzung entgegengenommen.
 (5) Die Wortprotokolle und ihre Beilagen sind den Landtagsabgeordneten zuzumitteln.
 
 ## § 78
-<!-- {"label":"§ 78","id":"LBG40015095","since":"2013-12-18","amended_by":"LGBl. Nr. 76/2013"} -->
+<!-- {"label":"§ 78","id":"LBG40016945","since":"2015-07-09","amended_by":"LGBl. Nr. 5/2015"} -->
 
 **IX. Gebarungskontrolle des Landes**
 **§ 78**
 **Landes-Rechnungshofausschuss**
 (1) Der Landes-Rechnungshofausschuss besteht aus dem Obmann, dem Obmann-Stellvertreter und sieben weiteren Mitgliedern. Diese werden vom Landtag aus seiner Mitte nach den Grundsätzen der Verhältniswahl unter Bedachtnahme darauf, daß dem Landes-Rechnungshofausschuss mindestens ein Mitglied jeder im Landtag vertretenen Partei angehören muß, wie folgt gewählt:
-  - 1. a) Der Obmann wird auf Vorschlag jener an Stimmen stärksten im Landtag vertretenen Partei gewählt, der gemäß § 8 kein Mitglied in der Landesregierung zukommt.
-  - b) Der Obmann-Stellvertreter wird auf Vorschlag der an Stimmen zweitstärksten im Landtag vertretenen Partei gewählt, der gemäß § 8 kein Mitglied in der Landesregierung zukommt.
+  - 1. a) Der Obmann wird auf Vorschlag jener an Stimmen stärksten im Landtag vertretenen Partei gewählt, der kein Mitglied in der Landesregierung zukommt.
+  - b) Der Obmann-Stellvertreter wird auf Vorschlag der an Stimmen zweitstärksten im Landtag vertretenen Partei gewählt, der kein Mitglied in der Landesregierung zukommt.
   - c) Ist nur eine Partei nicht in der Landesregierung vertreten, so wird der Obmann auf Vorschlag dieser und der Obmann-Stellvertreter auf Vorschlag der im Landtag an Stimmen schwächsten in der Landesregierung vertretenen Partei gewählt.
   - d) Sind alle im Landtag vertretenen Parteien auch in der Landesregierung vertreten, dann wird der Obmann auf Vorschlag der im Landtag an Stimmen schwächsten Partei und der Obmann-Stellvertreter auf Vorschlag der im Landtag an Stimmen zweitschwächsten Partei gewählt.
 - 2. Für die Wahl des Obmannes und des Obmann-Stellvertreters und der sieben weiteren Mitglieder gelten im übrigen die Bestimmungen des § 38 sinngemäß.
