@@ -13,66 +13,70 @@ language_status: "official"
 # Tierkennzeichnungs- und Registrierungsverordnung 2009
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40110319","since":"2009-09-11"} -->
+<!-- {"label":"§ 1","id":"NOR40172524","since":"2015-07-09","amended_by":"BGBl. II Nr. 193/2015"} -->
 
 **1. Abschnitt**
 **Anwendungsbereich, Begriffsbestimmungen und Verweisungen**
 **Anwendungsbereich**
 § 1. (1) Diese Verordnung gilt
 - 1. für die Registrierung von Equiden-, Kamel-, Farmwild-, Geflügel- und Kaninchenhaltungen im Sinne dieser Verordnung,
-- 2. für die Registrierung von Imkern,
+- 2. für die Registrierung von Imkern und Bienenständen,
 - 3. für die Durchführung der Identifizierung von Equiden gemäß der Verordnung (EG) Nr. 504/2008 zur Umsetzung der Richtlinien 90/426/EWG und 90/427/EWG des Rates in Bezug auf Methoden zur Identifizierung von Equiden (ABl. Nr. L 149 vom 7. Juni 2008, S. 3),
 - 4. für die Kennzeichnung von Kamelen sowie
 - 5. für die Kennzeichnung, Registrierung und Verbringungsmeldung von Schweinen, Schafen und Ziegen. Für Schweine, die als Heim- oder Zirkustiere gehalten werden und die die Voraussetzungen nach Abs. 2 erfüllen, gilt diese Verordnung nur insoweit, als diese durch den Tierhalter auf eigene Kosten so früh wie möglich, spätestens aber im Alter von drei Monaten, dauerhaft gekennzeichnet werden müssen und der Tierhalter seinen Namen und seine Adresse sowie die Kennzeichnung der gehaltenen Schweine beim Betreiber des VIS innerhalb eines Monats anzuzeigen hat.
 (2) Schweine, die als Zirkustiere verwendet werden, müssen gemäß der Verordnung (EG) Nr. 1739/2005 zur Festlegung der Veterinärbedingungen für die Verbringung von Zirkustieren zwischen Mitgliedstaaten (ABl. Nr. L 279 vom 22. Oktober 2005, S. 47) bei der Behörde registriert sein. Die Anwendung der Ausnahmebestimmung gemäß Abs. 1 Z 5 für Schweine, die als Heimtiere (als Gefährte oder aus Interesse am Tier im Haushalt des Tierhalters) gehalten werden, ist nur zulässig, wenn folgende Voraussetzungen erfüllt sind:
 - 1. die Tiere dürfen nicht von Personen gehalten werden, die einen Betrieb haben, in dem Klauentiere gehalten werden oder die mit solchen Personen in Hausgemeinschaft leben und
 - 2. die Tiere haben keinen Kontakt mit Klauentieren, die nicht als Heimtiere im Sinne dieser Verordnung gehalten werden und
-- 3. die Tiere sind nicht für die Schlachtung bestimmt und
+- 3. die Tiere sind nicht für die Schlachtung oder den innergemeinschaftlichen Handel (Verbringung innerhalb der Europäischen Union) bestimmt und
 - 4. die Tiere nehmen an keinen Ausstellungen, Märkten oder anderen Veranstaltungen, bei denen Tiere aus verschiedenen Herkünften zusammentreffen, teil.
 (3) Die Kennzeichnung und Registrierung von Rindern wird durch die Rinderkennzeichnungs-Verordnung 2008, BGBl. II Nr. 201/2008 geregelt.
 (4) Die Registrierung von Aquakulturbetrieben wird durch die Aquakultur-Seuchenverordnung geregelt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40126352","since":"2011-02-05","amended_by":"BGBl. II Nr. 35/2011"} -->
+<!-- {"label":"§ 2","id":"NOR40172525","since":"2015-07-09","amended_by":"BGBl. II Nr. 193/2015"} -->
 
 **Begriffsbestimmungen und Verweisungen**
 § 2. (1) Im Sinne dieser Verordnung sind:
 - 1. Aufenthaltsorte (zugelassene Kontrollstellen gemäß Verordnung (EG) Nr. 1255/97 zur Festlegung gemeinschaftlicher Kriterien für Kontrollstellen und zur Anpassung des im Anhang der Richtlinie 91/628/EWG vorgesehenen Kontrollplans, ABl. Nr. L 174 vom 2. Juli 1997, S. 1): Orte, an denen Equiden, Rinder, Schweine, Schafe oder Ziegen gemäß Anhang I Kap. V Z 1.5 oder 1.7 lit. b der Verordnung (EG) Nr. 1/2005 über den Schutz von Tieren beim Transport und damit zusammenhängenden Vorgängen sowie zur Änderung der Richtlinien 64/432/EWG und 93/119/EG und der Verordnung (EG) Nr. 1255/97 (ABl. Nr. L 3 vom 5. Jänner 2005, S. 1) mindestens zwölf Stunden während einer Verbringung ruhen;
 - 2. Behördliche Kontrollorgane: Personen, die als Organe der zuständigen Behörde Kontrollen nach dieser Verordnung durchführen;
 - 3. Betreiber des VIS: der zur Führung des VIS gemäß § 8 Abs. 1 TSG herangezogene Dienstleister;
-- 4. Betriebe: alle Einrichtungen, Anlagen oder - im Falle der Freilandhaltung - Orte, wo Schweine, Schafe oder Ziegen gehalten, aufgezogen, behandelt oder aufgestallt werden, mit Ausnahme von Tierarztpraxen und Tierkliniken, solange dort keine Aufstallung erfolgt. Jedenfalls darunter fallen landwirtschaftliche Betriebe, Handelseinrichtungen, Schlachtstätten, Sammelstellen, Aufenthaltsorte und Transporteure, soweit sie mit Schweinen, Schafen oder Ziegen tätig werden;
-- 5. Drittstaaten: Staaten, die nicht in Z 14 genannt sind sowie dort ausgenommene Gebiete;
-- 6. Eigentransport: ein von einem landwirtschaftlichen Betrieb durchgeführter Transport, bei dem die Tiere auf einem Transportfahrzeug, für das der Betriebsinhaber des Herkunfts- beziehungsweise Bestimmungsbetriebes oder ein Betriebsangehöriger Zulassungsbesitzer oder Fahrzeughalter ist, zum Bestimmungsort transportiert werden;
-- 7. Equiden: zur Gattung Equus der Familie der Equidae gehörende Tiere (Pferde, Ponies, Esel, Maultiere, Mulis, Zebras und Zebroide);
-- 8. Farmwild:
+- 4. Betriebe: alle Einrichtungen, Anlagen oder – im Falle der Freilandhaltung – Orte, wo Schweine, Schafe oder Ziegen gehalten, aufgezogen, behandelt oder aufgestallt werden, mit Ausnahme von Tierarztpraxen und Tierkliniken, solange dort keine Aufstallung erfolgt. Jedenfalls darunter fallen landwirtschaftliche Betriebe, Handelseinrichtungen, Schlachtstätten, Sammelstellen, Aufenthaltsorte und Transporteure, soweit sie mit Schweinen, Schafen oder Ziegen tätig werden;
+- 5. Bienenstand: ist der Standort eines oder mehrerer Bienenstöcke – für die dauernde oder temporäre Aufstellung – oder von nicht mehr besiedelten Behältnissen (Beuten), die nach Ende der Besiedelung noch nicht ordnungsgemäß gereinigt und desinfiziert wurden;
+- 6. Bienenstock: Behältnis (Beute), das von einem einzigen Bienenvolk besiedelt wird, das zur Species Apis mellifera der Gattung Apis aus der Familie der Apidae gehört;
+- 7. Drittstaaten: Staaten, die nicht in Z 17 genannt sind sowie dort ausgenommene Gebiete;
+- 8. Eigentransport: ein von einem landwirtschaftlichen Betrieb durchgeführter Transport, bei dem die Tiere auf einem Transportfahrzeug, für das der Betriebsinhaber des Herkunfts- beziehungsweise Bestimmungsbetriebes oder ein Betriebsangehöriger Zulassungsbesitzer oder Fahrzeughalter ist, zum Bestimmungsort transportiert werden;
+- 9. Equiden: zur Gattung Equus der Familie der Equidae gehörende Tiere (Pferde, Ponies, Esel, Maultiere, Mulis, Zebras und Zebroide);
+- 10. Farmwild:
   - a) Wiederkäuende Wildklauentiere, die wie Haustiere in Gefangenschaft gehalten, gezüchtet oder zum Zwecke der Fleischgewinnung getötet werden, soweit die Haltung auf landwirtschaftlichen Nutzflächen erfolgt;
-  - b) Wildschweine: zur Spezies Sus scrofa der Gattung Sus aus der Familie der Suidae, Unterfamilie Suinae gehörende Tiere – soweit sie nicht in Z 22 erfasst sind – , die wie Haustiere in Gefangenschaft gehalten, gezüchtet oder zum Zwecke der Fleischgewinnung getötet werden, soweit die Haltung auf landwirtschaftlichen Nutzflächen erfolgt;
-- 9. Geflügel: alle Vögel, die zur Erzeugung von Fleisch oder Konsumeiern, zur Herstellung anderer Produkte, zur Wiederaufstockung von Federwildbeständen oder im Rahmen eines Zuchtprogramms zur Erzeugung dieser Vogelkategorien in Gefangenschaft aufgezogen oder gehalten werden (im Sinne der Geflügelpest-Verordnung 2007, BGBl. II Nr. 39/2007);
-- 10. Haltung: Einrichtungen, Anlagen, oder – im Falle der Freilandhaltung – Orte, an denen üblicherweise Geflügel, Equiden, Kamele, Farmwild oder Kaninchen im Sinne dieser Verordnung gehalten, aufgezogen oder, bei Geflügel, erbrütet werden;
-- 11. Handelseinrichtung: eine von einem Händler zur Aufstallung von Rindern, Schweinen, Schafen oder Ziegen genutzte Einrichtung, welche sich im Eigentum des Händlers befindet;
-- 12. Händler: jede natürliche oder juristische Person, die Rinder, Schweine, Schafe, Ziegen oder Equiden zu Handelszwecken unmittelbar oder über Dritte kauft und verkauft, einen regelmäßigen Umschlag mit diesen Tieren erzielt, innerhalb von höchstens 29 Tagen für Schafe und Ziegen, von höchstens 30 Tagen für Rinder und Schweine nach dem Kauf die Tiere wieder verkauft oder sie aus der ersten Einrichtung in eine andere Einrichtung umsetzt oder unmittelbar in einen Schlachthof einbringt, die beziehungsweise der nicht Eigentum des Händlers ist;
-- 13. Heimtiere: Tiere, die als Gefährten oder aus Interesse am Tier im Haushalt gehalten werden oder die für diesen Zweck bestimmt sind oder gezüchtet werden, sofern sie nicht als Nutztiere oder zu anderen landwirtschaftlichen Zwecken gezüchtet oder gehalten werden und sofern sie nach ihrer Art für die Haltung als Heimtiere geeignet sind;
-- 14. innergemeinschaftlicher Handel: Handel zwischen folgenden Staaten:
-  - a) Mitgliedstaaten der EG (Belgien, Bulgarien, Dänemark mit Ausnahme der Färöer und Grönlands, Deutschland, Estland, Griechenland, Finnland, Frankreich, Irland, Italien, Lettland, Litauen, Luxemburg, Malta, Gebiet des Königreichs der Niederlande in Europa, Österreich, Polen, Portugal, Rumänien, Schweden, Slowakei, Slowenien, Gebiet des Königreichs Spanien mit Ausnahme Ceutas und Melillas, Tschechien, Ungarn, Gebiet des Vereinigten Königreichs Großbritannien und Nordirland, Zypern);
-  - b) Mitgliedstaaten und Norwegen (EWR);
-  - c) Mitgliedstaaten und assoziierten Staaten (Andorra, San Marino) sowie
-  - d) Mitgliedstaaten und der Schweiz aufgrund des Beschlusses Nr. 1/2008 des mit dem Abkommen zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über den Handel mit landwirtschaftlichen Erzeugnissen eingesetzten gemischten Veterinärausschusses vom 23. Dezember 2008 zur Änderung der Anlagen 1, 2, 3, 4, 5, 6 und 10 des Anhangs 11 des Abkommens (2009/13/EG), ABl. Nr. L 6 vom 10.1.2009, S. 89;
-- 15. Kamele: zur Gattung Camelus oder Lama aus der Familie Camelidae, Unterordnung Tylopoda gehörende Tiere (z. B. Lamas, Alpakas, Guanakos und Vikunjas sowie Dromedar oder einhöckriges Kamel und Trampeltier oder zweihöckriges Kamel);
-- 16. Kaninchen: zur Spezies Oryctolagus cuniculus domesticus der Gattung Oryctolagus aus der Familie der Leporidae gehörende Tiere, soweit sie für die Erzeugung von Fleisch, das in Verkehr gebracht werden soll, gehalten oder gezüchtet werden, mit Ausnahme jener Kaninchenhaltungsbetriebe, die in den Geltungsbereich der Lebensmittel-Direktvermarktungsverordnung (BGBl. II Nr. 108/2006, zuletzt geändert durch BGBl. II Nr. 3/2007) fallen;
-- 17. Registrierungsnummer: Identifikationsnummer des Betriebs beziehungsweise der Haltung gemäß § 8 Abs. 3 Z 1 lit. a TSG im Verbrauchergesundheitsinformationssystem; für landwirtschaftliche Betriebe ist diese die LFBIS–Nummer (Betriebsnummer gemäß dem Land- und Forstwirtschaftlichen Betriebsinformationssystem nach dem LFBIS–Gesetz, BGBl. Nr. 448/1980, zuletzt geändert durch das Bundesgesetz BGBl. 505/1994);
-- 18. Sammelstelle: jeder Ort (einschließlich Betriebe, Sammelplätze und Märkte) an dem Rinder, Schweine, Schafe, Ziegen und Equiden, ausgenommen Tiere gemäß der Richtlinie 92/65/EWG über die tierseuchenrechtlichen Bedingungen für den Handel mit Tieren, Samen, Eizellen und Embryonen in der Gemeinschaft sowie für ihre Einfuhr in die Gemeinschaft, soweit sie diesbezüglich nicht den spezifischen Gemeinschaftsregelungen nach Anhang A Abschnitt I der Richtlinie 90/425/EWG unterliegen (ABl. Nr. L 268 vom 14.9.1992, S. 54), aus verschiedenen Ursprungsbetrieben zur Bildung von Tierpartien für das innergemeinschaftliche Verbringen zusammengeführt werden;
-- 19. Schafe: zur Spezies Ovis aries familiaris der Gattung Ovis aus der Familie der Bovidae, Unterfamilie Caprinae gehörende Tiere (Hausschafe);
-- 20. Schlachtschweine: Schweine, die für eine Schlachtstätte oder eine Sammelstelle bestimmt sind und diese Sammelstelle nur zur Schlachtung verlassen dürfen;
-- 21. Schlachtstätten: alle Einrichtungen, in denen Tiere, die dieser Verordnung unterliegen, geschlachtet werden und deren Fleisch zum menschlichen Genuss in Verkehr gebracht wird;
-- 22. Schweine: zur Species Sus scrofa familiaris der Gattung Sus aus der Familie der Suidae, Unterfamilie Suinae gehörende Tiere (Hausschweine);
-- 23. Spanferkel: Schweine mit einem Schlachtgewicht (warm) von bis zu 40 kg;
-- 24. Stallmarke: Kennzeichnung mittels Ohrmarke oder Tätowierung, die nicht „AT“ enthalten darf, beziehungsweise mittels Transponder, der nicht den Ländercode enthalten darf;
-- 25. Tierhalter: jede natürliche oder juristische Person, die, wenn auch nur vorübergehend, für dieser Verordnung unterliegende Tiere verantwortlich ist, sowie Personen, die für einen Betrieb gemäß Z 4 oder eine Haltung gem. Z 10 verantwortlich sind mit Ausnahme von für Tierarztpraxen oder Tierkliniken verantwortlichen Personen;
-- 26. Transporteure: natürliche oder juristische Personen, die jegliche Beförderung von Tieren mit einem Transportmittel einschließlich Ver- und Entladen übernehmen;
-- 27. Umkennzeichnung: Anbringung von Kennzeichen mit einem anderen individuellen Code als bei der Erstkennzeichnung (bei Schafen oder Ziegen);
-- 28. Ziegen: zur Spezies Capra aegagrus familiaris hircus der Gattung Capra aus der Familie der Bovidae, Unterfamilie Caprinae gehörende Tiere (Hausziegen);
-- 29. Zuchtschweine: Schweine, die bereits einmal abgeferkelt haben sowie Jungeber und weibliche Schweine aus Herdebuchbetrieben.
-(2) Soweit in dieser Verordnung auf Bundesgesetze oder andere Verordnungen des Bundesministers für Gesundheit verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+  - b) Wildschweine: zur Spezies Sus scrofa der Gattung Sus aus der Familie der Suidae, Unterfamilie Suinae gehörende Tiere – soweit sie nicht in Z 25 erfasst sind –, die wie Haustiere in Gefangenschaft gehalten, gezüchtet oder zum Zwecke der Fleischgewinnung getötet werden, soweit die Haltung auf landwirtschaftlichen Nutzflächen erfolgt;
+  - c) Strauße: zur Ordnung Struthioniformes gehörige Flachbrustvögel (Afrikanische Strauße, Emus, Nandus, Kasuare und Kiwis);
+- 11. Geflügel: alle Vögel – ausgenommen Strauße –, die zur Erzeugung von Fleisch oder Konsumeiern, zur Herstellung anderer Produkte, zur Wiederaufstockung von Federwildbeständen oder im Rahmen eines Zuchtprogramms zur Erzeugung dieser Vogelkategorien in Gefangenschaft aufgezogen oder gehalten werden (im Sinne der Geflügelpest-Verordnung 2007, BGBl. II Nr. 39/2007);
+- 12. Haltung: Einrichtungen, Anlagen, oder – im Falle der Freilandhaltung – Orte, an denen üblicherweise Geflügel, Equiden, Kamele, Farmwild oder Kaninchen im Sinne dieser Verordnung gehalten, aufgezogen oder, bei Geflügel, erbrütet werden;
+- 13. Handelseinrichtung: eine von einem Händler zur Aufstallung von Rindern, Schweinen, Schafen oder Ziegen genutzte Einrichtung;
+- 14. Händler: jede natürliche oder juristische Person, die Rinder, Schweine, Schafe, Ziegen oder Equiden zu Handelszwecken unmittelbar oder über Dritte kauft und verkauft, einen regelmäßigen Umschlag mit diesen Tieren erzielt, innerhalb von höchstens 29 Tagen für Schafe und Ziegen, von höchstens 30 Tagen für Rinder und Schweine nach dem Kauf die Tiere wieder verkauft oder sie aus der ersten Einrichtung in eine andere Einrichtung umsetzt oder unmittelbar in einen Schlachthof einbringt, die beziehungsweise der nicht im Besitz des Händlers steht;
+- 15. Heimtiere: Tiere, die als Gefährten oder aus Interesse am Tier im Haushalt gehalten werden oder die für diesen Zweck bestimmt sind oder gezüchtet werden, sofern sie nicht als Nutztiere oder zu anderen landwirtschaftlichen Zwecken gezüchtet oder gehalten werden und sofern sie nach ihrer Art für die Haltung als Heimtiere geeignet sind;
+- 16. Imker: Verfügungsberechtigter über einen Bienenstand;
+- 17. innergemeinschaftlicher Handel (Verbringungen innerhalb der Union): Handel zwischen folgenden Staaten:
+  - a) Mitgliedstaaten der EU (Belgien, Bulgarien, Dänemark mit Ausnahme der Färöer und Grönlands, Deutschland, Estland, Griechenland, Finnland, Frankreich, Irland, Italien, Kroatien, Lettland, Litauen, Luxemburg, Malta, Gebiet des Königreichs der Niederlande in Europa, Österreich, Polen, Portugal, Rumänien, Schweden, Slowakei, Slowenien, Gebiet des Königreichs Spanien mit Ausnahme Ceutas und Melillas, Tschechien, Ungarn, Gebiet des Vereinigten Königreichs Großbritannien und Nordirland, Zypern);
+  - b) Mitgliedstaaten der EU und Norwegen (EWR);
+  - c) Mitgliedstaaten der EU und assoziierten Staaten (Andorra, San Marino) sowie
+  - d) Mitgliedstaaten der EU und der Schweiz aufgrund des Beschlusses Nr. 1/2008 des mit dem Abkommen zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über den Handel mit landwirtschaftlichen Erzeugnissen eingesetzten gemischten Veterinärausschusses vom 23. Dezember 2008 zur Änderung der Anlagen 1, 2, 3, 4, 5, 6 und 10 des Anhangs 11 des Abkommens (2009/13/EG), ABl. Nr. L 6 vom 10.1.2009, S. 89;
+- 18. Kamele: zur Gattung Camelus oder Lama aus der Familie Camelidae, Unterordnung Tylopoda gehörende Tiere (z. B. Lamas, Alpakas, Guanakos und Vikunjas sowie Dromedar oder einhöckriges Kamel und Trampeltier oder zweihöckriges Kamel);
+- 19. Kaninchen: zur Spezies Oryctolagus cuniculus domesticus der Gattung Oryctolagus aus der Familie der Leporidae gehörende Tiere, soweit sie für die Erzeugung von Fleisch, das in Verkehr gebracht werden soll, gehalten oder gezüchtet werden, mit Ausnahme jener Kaninchenhaltungsbetriebe, die in den Geltungsbereich der Lebensmittel-Direktvermarktungsverordnung (BGBl. II Nr. 108/2006, zuletzt geändert durch BGBl. II Nr. 210/2012) fallen;
+- 20. Registrierungsnummer: Identifikationsnummer des Betriebs beziehungsweise der Haltung gemäß § 8 Abs. 3 Z 1 lit. a TSG im Verbrauchergesundheitsinformationssystem; für landwirtschaftliche Betriebe ist diese die LFBIS–Nummer (Betriebsnummer gemäß dem Land- und Forstwirtschaftlichen Betriebsinformationssystem nach dem LFBIS–Gesetz, BGBl. Nr. 448/1980, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 505/1994);
+- 21. Sammelstelle: jeder Ort (einschließlich Betriebe, Sammelplätze und Märkte) an dem Rinder, Schweine, Schafe, Ziegen und Equiden, ausgenommen Tiere gemäß der Richtlinie 92/65/EWG über die tierseuchenrechtlichen Bedingungen für den Handel mit Tieren, Samen, Eizellen und Embryonen in der Gemeinschaft sowie für ihre Einfuhr in die Gemeinschaft, soweit sie diesbezüglich nicht den spezifischen Gemeinschaftsregelungen nach Anhang A Abschnitt I der Richtlinie 90/425/EWG unterliegen (ABl. Nr. L 268 vom 14.9.1992, S. 54), aus verschiedenen Ursprungsbetrieben zur Bildung von Tierpartien für das innergemeinschaftliche Verbringen zusammengeführt werden;
+- 22. Schafe: zur Spezies Ovis aries familiaris der Gattung Ovis aus der Familie der Bovidae, Unterfamilie Caprinae gehörende Tiere (Hausschafe);
+- 23. Schlachtschweine: Schweine, die für eine Schlachtstätte oder eine Sammelstelle bestimmt sind und diese Sammelstelle nur zur Schlachtung verlassen dürfen;
+- 24. Schlachtstätten: alle Einrichtungen, in denen Tiere, die dieser Verordnung unterliegen, geschlachtet werden und deren Fleisch zum menschlichen Genuss in Verkehr gebracht wird;
+- 25. Schweine: zur Species Sus scrofa familiaris der Gattung Sus aus der Familie der Suidae, Unterfamilie Suinae gehörende Tiere (Hausschweine);
+- 26. Spanferkel: Schweine mit einem Schlachtgewicht (warm) von bis zu 40 kg;
+- 27. Stallmarke: Kennzeichnung mittels Ohrmarke oder Tätowierung, die nicht „AT“ enthalten darf, beziehungsweise mittels Transponder, der nicht den Ländercode enthalten darf;
+- 28. Tierhalter: jede natürliche oder juristische Person, die, wenn auch nur vorübergehend, für dieser Verordnung unterliegende Tiere verantwortlich ist, sowie Personen, die für einen Betrieb gemäß Z 4 oder eine Haltung gemäß Z 12 verantwortlich sind mit Ausnahme von für Tierarztpraxen oder Tierkliniken verantwortlichen Personen;
+- 29. Transporteure: natürliche oder juristische Personen, die jegliche Beförderung von Tieren mit einem Transportmittel einschließlich Ver- und Entladen übernehmen;
+- 30. Umkennzeichnung: Anbringung von Kennzeichen mit einem anderen individuellen Code als bei der Erstkennzeichnung (bei Schafen oder Ziegen);
+- 31. Wanderhaltung: Betriebe, die Schafe oder Ziegen einen Teil des Jahres überwiegend im Umherziehen auf nicht betriebseigenen Weiden halten, wobei die Herde zumindest tagsüber von einem Hirten begleitet wird und sich nicht in von Zäunen eingeschlossenen Gebieten bewegt (Almhaltung fällt nicht unter Wanderhaltung);
+- 32. Ziegen: zur Spezies Capra aegagrus familiaris hircus der Gattung Capra aus der Familie der Bovidae, Unterfamilie Caprinae gehörende Tiere (Hausziegen);
+- 33. Zuchtschweine: Schweine, die bereits einmal abgeferkelt haben sowie Jungeber und weibliche Schweine aus Herdebuchbetrieben.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40110321","since":"2009-09-11"} -->
@@ -86,16 +90,17 @@ language_status: "official"
 (4) Der Bundesminister für Gesundheit hat den Betreiber des VIS, sowie dessen Anschrift (Meldeadresse) durch Kundmachung in den „Amtlichen Veterinärnachrichten“ zu veröffentlichen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40126353","since":"2011-02-05","amended_by":"BGBl. II Nr. 35/2011"} -->
+<!-- {"label":"§ 4","id":"NOR40172526","since":"2015-07-09","amended_by":"BGBl. II Nr. 193/2015"} -->
 
 **Registrierungspflichten für Tierhalter**
-§ 4. (1) Der Tierhalter von Schweinen, Schafen und Ziegen hat Angaben gemäß § 8 Abs. 3 Z 1 und 2 TSG, jedenfalls Adresse, Rechtsform des Betriebs und persönliche Daten des Tierhalters einschließlich Vereinsregisternummer, Firmenbuchnummer und Kommunikationsdaten, soweit vorhanden, sowie die Daten zur Tierhaltung nach Anhang 1 innerhalb von sieben Tagen nach Aufnahme der Tierhaltung direkt beim Betreiber des VIS anzuzeigen. Die Umsatzsteuer-Identifikationsnummer ist zur eindeutigen Identifikation des Tierhalters mitzuteilen, darf aber nicht im VIS gespeichert werden. Ausgenommen von dieser Anzeigepflicht ist ein Tierhalter, der Schafe oder Ziegen zur Schlachtung für den Eigenbedarf erwirbt und innerhalb von längstens acht Stunden ab der Übernahme schlachtet.
+§ 4. (1) Der Tierhalter von Schweinen, Schafen und Ziegen hat Angaben gemäß § 8 Abs. 3 Z 1 und 2 TSG, jedenfalls Adresse, Rechtsform des Betriebs und persönliche Daten des Tierhalters einschließlich, soweit vorhanden, Kennziffer des Unternehmensregisters für Zwecke der Verwaltung, Stammzahl (Vereinsregisternummer, Firmenbuchnummer, Ordnungsnummer des Ergänzungsregisters für sonstige Betroffene gemäß den Bestimmungen des EGovernment-Gesetzes, BGBl. I Nr. 10/2004 – ERsB) und Kommunikationsdaten, sowie die Daten zur Tierhaltung nach Anhang 1 innerhalb von sieben Tagen nach Aufnahme der Tierhaltung direkt beim Betreiber des VIS anzuzeigen. Ausgenommen von dieser Anzeigepflicht ist ein Tierhalter, der Schweine, Schafe oder Ziegen zur Schlachtung für den Eigenbedarf erwirbt und innerhalb von längstens acht Stunden ab der Übernahme schlachtet.
 (2) Der Verantwortliche für Betriebe gemäß Abs. 1 hat die Aufgabe der Haltung einer gemäß Abs. 1 anzeigepflichtigen Tierart dem Betreiber des VIS bis längstens 1. April des Folgejahres anzuzeigen. Dieser Anzeigepflicht wird jedenfalls auch mit der Erfüllung der Meldepflicht nach § 5 Abs. 1 oder 2 entsprochen.
 (3) Die Tierhalter von Equiden, Kamelen, Farmwild, Kaninchen und Geflügel im Sinne dieser Verordnung haben Angaben gemäß § 8 Abs. 3 Z 1 und 2 TSG, insbesondere Adresse, Rechtsform des Betriebs und persönliche Daten des Tierhalters (einschließlich, soweit vorhanden, Vereinsregisternummer, Firmenbuchnummer und Kommunikationsdaten), sowie die Daten zur Tierhaltung nach Anhang 1 innerhalb von sieben Tagen nach Aufnahme der Tierhaltung bei der zuständigen Bezirksverwaltungsbehörde zu melden.
-(4) Der Verantwortliche für Tierhaltungen gemäß Abs. 3 hat die Aufgabe der Haltung einer gemäß Abs. 3 anzeigepflichtigen Tierart der zuständigen Bezirksverwaltungsbehörde bis längstens 1. April des Folgejahres anzuzeigen. Dieser Anzeigepflicht wird jedenfalls auch mit der Erfüllung der Meldepflicht nach § 5 Abs. 1 oder 2 entsprochen.
+(4) Verantwortliche für Tierhaltungen oder Imker gemäß Abs. 3 haben die Aufgabe der Haltung einer gemäß Abs. 3 anzeigepflichtigen Tierart der zuständigen Bezirksverwaltungsbehörde bis längstens 1. April des Folgejahres anzuzeigen. Bei Imkern hat dabei die Eingabe ins VIS auf dem gemäß Abs. 3a Z 1 gewählten Meldeweg zu erfolgen. Diesen Anzeigepflichten wird jedenfalls auch mit der Erfüllung der Meldepflicht nach § 5 Abs. 1 oder 2 entsprochen.
 (5) Meldepflichtige gemäß Abs. 1 und 3 haben Änderungen in den Bewirtschaftungsverhältnissen innerhalb von 14 Kalendertagen entweder direkt beim Betreiber des VIS oder – soweit es Landwirte betrifft – mit dem dafür vorgesehenen INVEKOS-Bewirtschafterwechselformular bei den Landwirtschaftskammern (auch auf Bezirksebene) zu melden. Die Landwirtschaftskammern haben die Formulare beziehungsweise die Daten an den Betreiber des VIS beziehungsweise an die AMA weiter zu leiten. Änderungsmeldungen von Durchschnittsbeständen bei Geflügelhaltungen, bei denen die Zahl von 350 Tieren nicht überschritten wird, sowie bei Kaninchen sind nur erforderlich, wenn die Abweichungen vom gemeldeten Durchschnittsbestand mehr als 100% betragen.
 (6) Die Anzeigepflicht nach Abs. 3 wird auch durch die Erstattung der Anzeigen nach § 6 der Geflügelpest-Verordnung 2007, BGBl. II Nr. 309/2007, sowie nach § 25 des Tierschutzgesetzes, BGBl. I Nr. 118/2004, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 35/2008, erfüllt.
-(7) Die Bezirksverwaltungsbehörden haben die Daten der Meldungen gemäß Abs. 3, 4 und 6 unverzüglich ins VIS einzutragen.
+(7) Die Bezirksverwaltungsbehörden haben die Daten der Meldungen gemäß Abs. 3, 3a Z 1, 4 und 6 unverzüglich ins VIS einzutragen.
+(8) Ortsgruppen der Landesverbände, die sich gemäß § 4 Abs. 3a Z 1 zur Übernahme der Meldungen bereit erklärt haben, haben alle ihnen gemeldeten Daten gemäß Abs. 3a Z 2 und 3 sowie Abs. 4 unverzüglich ins VIS einzutragen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40110323","since":"2009-09-11"} -->
@@ -108,7 +113,7 @@ language_status: "official"
 (5) Jede natürliche oder juristische Person ist verpflichtet, vom Betreiber des VIS übermittelte Schreiben, das eine diesbezügliche Aufforderung enthält, schriftlich zu beantworten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40126354","since":"2011-02-05","amended_by":"BGBl. II Nr. 35/2011"} -->
+<!-- {"label":"§ 6","id":"NOR40172527","since":"2015-07-09","amended_by":"BGBl. II Nr. 193/2015"} -->
 
 **VIS-Meldepflichten**
 § 6. (1) Die Tierhalter von Schweinen, Schafen und Ziegen haben bei Verbringungen oder untersuchungspflichtigen Schlachtungen von Schweinen, Schafen und Ziegen folgende Angaben entweder mittelbar über eine Meldestelle gemäß Abs. 4 oder unmittelbar online oder mittels dafür vorgesehener Formulare und Meldewege (Telefax) dem Betreiber des VIS zu melden.
@@ -126,7 +131,7 @@ language_status: "official"
 - 9. bei unter den Bedingungen des innergemeinschaftlichen Handels nach Österreich verbrachten Schweinen, Schafen oder Ziegen zusätzlich die fortlaufende Nummer der Bescheinigung für den innergemeinschaftlichen Handel sowie deren Ausstellungsort;
 - 10. bei aus Drittstaaten eingeführten Schweinen, Schafen und Ziegen zusätzlich die fortlaufende Nummer des Gemeinsamen Veterinärdokuments für die Einfuhr (GVDE) sowie dessen Ausstellungsort.
 Im Falle einer Verbringung über eine meldepflichtige Sammelstelle ist diese als Bestimmungsbetrieb anzugeben, und im Falle der Verbringung von einer meldepflichtigen Sammelstelle ist diese als Herkunftsbetrieb anzugeben. Bei direkter Meldung an den Betreiber des VIS muss die Meldung sowohl vom unmittelbaren Herkunfts- als auch Bestimmungsbetrieb getätigt werden. Bei Meldung durch eine Meldestelle gemäß Abs. 4 entfallen die Meldungen des Herkunfts- beziehungsweise Bestimmungsbetriebes an den Betreiber des VIS.
-(2) Ausgenommen von der Meldepflicht gemäß Abs. 1 sind Sammelstellen, sofern die Tiere nicht in das Eigentum und in den Besitz dieser Betriebe übergegangen sind, sowie Transporteure, sofern diese nicht nach Abs. 4 als Meldestelle kundgemacht wurden, des weiteren Tierhalter gemäß § 4 Abs. 1 dritter Satz. Ebenfalls ausgenommen von der Meldepflicht gemäß Abs. 1 sind Verbringungen zwischen Betrieben desselben Tierhalters innerhalb einer Gemeinde sowie der Auftrieb auf Zwischenweiden (zum Beispiel Vorsäß, Maisäß, Nachsäß, Aste) desselben Tierhalters vor oder nach einem meldepflichtigen Auftrieb auf eine Alm oder Weide, wenn die Weideflächen im „Mehrfachantrag Flächen“ des Auftreibers mit der Nutzungsart „G“ - Prämienstatus „FW“ beantragt sind.
+(2) Ausgenommen von der Meldepflicht gemäß Abs. 1 sind Sammelstellen, sofern die Tiere nicht in das Eigentum und in den Besitz dieser Betriebe übergegangen sind, sowie Transporteure, sofern diese nicht nach Abs. 4 als Meldestelle kundgemacht wurden, des weiteren Tierhalter gemäß § 4 Abs. 1 zweiter Satz. Ebenfalls ausgenommen von der Meldepflicht gemäß Abs. 1 sind Verbringungen zwischen Betrieben desselben Tierhalters innerhalb einer Gemeinde sowie der Auftrieb auf Zwischenweiden (zum Beispiel Vorsäß, Maisäß, Nachsäß, Aste) desselben Tierhalters vor oder nach einem meldepflichtigen Auftrieb auf eine Alm oder Weide, wenn die Weideflächen im „Mehrfachantrag Flächen“ des Auftreibers mit der Nutzungsart „G“ – Prämienstatus „FW“ beantragt sind.
 (3) Die Meldung gemäß Abs. 1 hat bei Online- oder Telefaxmeldungen spätestens am siebenten Kalendertag nach dem zu meldenden Ereignis zu erfolgen.
 (4) Meldungen gemäß Abs. 1 dürfen auch über eine von dem Bundesminister für Gesundheit hierfür festgelegte Einrichtung erfolgen (Meldestelle). Der Bundesminister für Gesundheit kann derartige Einrichtungen durch Kundmachung in den „Amtlichen Veterinärnachrichten“ als Meldestellen im Sinne dieser Verordnung festlegen, wenn dies den Grundsätzen der Zweckmäßigkeit und Raschheit des Meldeverfahrens entspricht, wenn die Einrichtung die Daten gemäß § 8a Abs. 1 Z 1 (insbesondere Nachname), Z 2, Z 3 (insbesondere Straßenname, Hausnummer, Postleitzahl und Ort) TSG dem Betreiber des VIS in elektronisch lesbarer Form für Zwecke des Datenabgleiches zur Verfügung gestellt hat und wenn durch Vereinbarung zwischen Einrichtung und dem Betreiber des VIS sichergestellt ist, dass die laufend zu meldenden Daten gemäß Abs. 1 in der für diesen Betreiber erforderlichen Form vorliegen. Die kundgemachte Meldestelle ist zur fristgerechten Weiterleitung der Daten aller ihr im Rahmen ihrer Geschäftstätigkeit zur Kenntnis gelangten Verbringungen verpflichtet. Diese Verpflichtung gilt insbesondere auch dann, wenn die Meldestelle nur als Transporteur auftritt oder wenn zwei beziehungsweise mehrere unabhängige Meldestellen in ein und dieselbe Verbringung involviert sind.
 (5) Der Bundesminister für Gesundheit kann zusätzliche Meldewege zu den in Abs. 1 genannten Möglichkeiten durch Kundmachung in den „Amtlichen Veterinärnachrichten“ zulassen.
@@ -185,7 +190,7 @@ Im Falle einer Verbringung über eine meldepflichtige Sammelstelle ist diese als
 (5) Bei Verlust der Ohrmarkenkennzeichnung und bei weiterer Verbringung in einen Betrieb – ausgenommen in eine Schlachtstätte – hat die neuerliche Kennzeichnung gemäß § 8 zu erfolgen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40110330","since":"2009-09-11"} -->
+<!-- {"label":"§ 12","id":"NOR40172528","since":"2015-07-09","amended_by":"BGBl. II Nr. 193/2015"} -->
 
 **4. Abschnitt**
 **Kennzeichnung und Verbringung von Schafen und Ziegen**
@@ -200,6 +205,7 @@ gemäß dieser Verordnung dauerhaft zu kennzeichnen, wobei beide Kennzeichen den
 (2) Für die Durchführung der Kennzeichnung ist der jeweilige Tierhalter verantwortlich.
 (3) Der Tierhalter hat für die Kennzeichnung gemäß Abs. 1 nur solche Ohrmarken, Fesselbänder und Transponder zu verwenden, die über eine gemäß § 30 zugelassene Stelle bezogen wurden.
 (4) Bezogene Ohrmarken, Fesselbänder und Transponder dürfen ausschließlich in dem Betrieb zur Kennzeichnung verwendet werden, für den sie von der zugelassenen Stelle abgegeben wurden. Nicht mehr benötigte Ohrmarken, Fesselbänder oder Transponder sind vom Tierhalter an die Ohrmarkenvergabestelle zurückzugeben und von dieser unschädlich zu vernichten.
+(5) Verwendete Fesselbänder und Transponder sind vom Verfügungsberechtigten nach dem Tod bzw. der Schlachtung des damit gekennzeichneten Tieres unschädlich zu vernichten.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40110331","since":"2009-09-11"} -->
@@ -244,7 +250,7 @@ Abweichend von Z 1 bis 3 kann eine Umkennzeichnung von Herdebuchtieren im Geburt
 (3) Für den Ersatz der Kennzeichnung ist der Tierhalter verantwortlich.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40126359","since":"2011-02-05","amended_by":"BGBl. II Nr. 35/2011"} -->
+<!-- {"label":"§ 17","id":"NOR40172529","since":"2015-07-09","amended_by":"BGBl. II Nr. 193/2015"} -->
 
 **Verbringung von Schafen und Ziegen und Begleitdokumente**
 § 17. (1) Schafe und Ziegen dürfen nur dann aus einem Betrieb verbracht oder in einen Betrieb eingebracht werden, wenn sie gemäß dieser Verordnung gekennzeichnet sind. Die Verbringung in einen Schlachtbetrieb hat nach Anhang III, Abschnitt I, Kap. IV, Z 3 der Verordnung (EG) Nr. 853/2004 und unter Beachtung der Regelungen über die Informationen zur Lebensmittelkette gemäß Anhang II, Abschnitt III der Verordnung (EG) Nr. 853/2004 zu erfolgen.
@@ -257,8 +263,9 @@ Abweichend von Z 1 bis 3 kann eine Umkennzeichnung von Herdebuchtieren im Geburt
 - 6. die Daten des benutzten Transportmittels (amtliches Kennzeichen des Teils des Transportmittels, in dem die Tiere befördert wurden) und des Transporteurs einschließlich seiner Registrierungsnummer;
 - 7. das Verbringungsdatum;
 - 8. die Unterschrift des Tierhalters;
-- 9. ab 31. Dezember 2009 den individuellen Kenncode jedes Tieres, das ab dem 1. Jänner 2010 geboren wurde.
-(3) Abweichend von Abs. 2 Z 9 kann bei Verbringungen innerhalb Österreichs die Erfassung des individuellen Kenncodes der einzelnen Tiere im Namen des Halters des Herkunftsbetriebs unter folgenden Bedingungen im Bestimmungsbetrieb erfolgen:
+- 9. ab 31. Dezember 2009 den individuellen Kenncode jedes Tieres, das ab dem 1. Jänner 2010 geboren wurde;
+- 10. Ab 1. Jänner 2015 den individuellen Kenncode jedes Tieres, das vor dem 1. Jänner 2010 geboren wurde.
+(3) Abweichend von Abs. 2 kann bei Verbringungen innerhalb Österreichs die Erfassung des individuellen Kenncodes der einzelnen Tiere im Namen des Halters des Herkunftsbetriebs unter folgenden Bedingungen im Bestimmungsbetrieb erfolgen:
 - 1. Die Tiere werden nicht in denselben Transportmitteln verbracht wie die Tiere anderer Betriebe, es sei denn, die einzelnen Partien sind physisch voneinander getrennt;
 - 2. dem Bestimmungsbetrieb ist auf Antrag von der zuständigen Bezirksverwaltungsbehörde mittels Bescheid die Befugnis erteilt worden, die Kenncodes der einzelnen Tiere im Namen des Halters des Herkunftsbetriebs zu erfassen;
 - 3. durch entsprechende Verfahren ist sicherzustellen, dass binnen 48 Stunden nach Verlassen des Herkunftsbetriebs
@@ -266,6 +273,7 @@ Abweichend von Z 1 bis 3 kann eine Umkennzeichnung von Herdebuchtieren im Geburt
   - b) dem Betreiber des VIS die Angaben über die Verbringung übermittelt werden, um die Meldung zu aktualisieren;
 - 4. die zuständige Bezirksverwaltungsbehörde hat dem Bundesminister für Gesundheit die Erteilung der Befugnis zur Erfassung der Kenncodes gemäß Z 2 an den Bestimmungsbetrieb zu melden und dieser hat die Liste der befugten Bestimmungsbetriebe in den AVN kundzumachen.
 Der Bescheid gemäß Z 2 ist zu erteilen wenn der Bestimmungsbetrieb über die technischen Mittel zur fehlerfreien Erfassung der individuellen Codes und über entsprechende Verfahren zur zeitgerechten Übermittlung der notwendigen Daten an den Herkunftsbetrieb und das VIS verfügt. Bei Wegfall der Voraussetzungen ist die Befugnis mittels Bescheid der Bezirksverwaltungsbehörde zu entziehen und der Entzug dem Bundesminister für Gesundheit mitzuteilen.
+(3a) Abweichend von Abs. 2 Z 10 kann die Erfassung des individuellen Kenncodes bei der Verbringung in einen Schlachthof, entweder direkt oder in einem Kanalisierungsverfahren, das jedoch keine weiteren Verbringungen in andere Betriebe beinhalten darf, entfallen.
 (4) Das gemäß Abs. 2 erstellte und mitverbrachte Begleitdokument sowie im Falle des Abs. 3 die Liste der individuellen Kenncodes jedes verbrachten Tieres hat als Bestandteil des Bestandsregisters des Betriebs, in den die Tiere verbracht werden, zu gelten. Es ist mindestens sieben Jahre lang aufzubewahren und auf Verlangen der Behörde zur Einsicht vorzulegen.
 (5) Bei Wanderhaltung ist abweichend von Abs. 2 das aktuelle Bestandsregister gemäß § 19 Abs. 4 mitzuführen.
 (6) Bei Verbringungen auf die Alm genügt, abweichend von Abs. 2, die Abgabe der Almauftriebsliste durch den Betriebsverantwortlichen der Alm (Almbewirtschafter) an die örtlich zuständige Landwirtschaftskammer und die Aufbewahrung einer Kopie dieser Almauftriebsliste durch den auftreibenden Betrieb.
@@ -275,7 +283,7 @@ Der Bescheid gemäß Z 2 ist zu erteilen wenn der Bestimmungsbetrieb über die t
 (8) Bei Verbringungen von Schafen oder Ziegen, die mittels injizierbarer Transponder gekennzeichnet sind, muss diese Art der Kennzeichnung im Begleitdokument vermerkt sein.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40110336","since":"2009-09-11"} -->
+<!-- {"label":"§ 18","id":"NOR40172530","since":"2015-07-09","amended_by":"BGBl. II Nr. 193/2015"} -->
 
 **Einfuhr von Schafen und Ziegen**
 § 18. (1) Schafe und Ziegen, die aus Drittstaaten eingeführt wurden, müssen im Bestimmungsbetrieb, der Tierhaltung betreibt, innerhalb einer Frist von 14 Tagen nach Durchführung der Einfuhrkontrolle, in jedem Falle jedoch vor Verlassen des Betriebs gemäß dieser Verordnung gekennzeichnet werden.
@@ -283,6 +291,7 @@ Der Bescheid gemäß Z 2 ist zu erteilen wenn der Bestimmungsbetrieb über die t
 (3) Die ursprüngliche Drittlandskennzeichnung ist zusammen mit dem neuen Kennzeichen gemäß Abs. 1 im Bestandsregister zu erfassen und an die zugelassene Stelle zu melden. Diese hat die Drittlandskennzeichnung im VIS sowohl dem anfordernden Betrieb als auch dem Einzeltier zuzuordnen.
 (4) Abs. 1 gilt nicht für bereits im Drittstaat gekennzeichnete Schafe und Ziegen, deren Bestimmungsbetrieb eine in Österreich gelegene Schlachtstätte ist, sofern die Schlachtung innerhalb einer Frist von fünf Werktagen nach Durchführung der Kontrollen gemäß den Bestimmungen der Richtlinie 91/496/EWG erfolgt und die Tiere auf direktem Weg von der Grenzkontrollstelle zur Schlachtstätte befördert werden.
 (5) Unter den Bedingungen des innergemeinschaftlichen Handels nach Österreich verbrachte Schafe und Ziegen gelten als nach dieser Verordnung gekennzeichnet. Die im jeweiligen Herkunftsstaat erfolgte Kennzeichnung darf nicht entfernt werden.
+(6) Bei Verlust oder Unleserlichkeit der ursprünglichen Kennzeichen von Tieren, die im IGH eingebracht wurden, ist eine Kennzeichnung mit dem aktuellen Haltungsbetrieb zugeordneten Kennzeichen vorzunehmen. Die ursprüngliche Kennzeichnung ist zusammen mit dem neuen Kennzeichen im Bestandsregister zu erfassen und an die zugelassene Stelle zu melden. Diese hat die ursprüngliche Kennzeichnung im VIS sowohl dem anfordernden Betrieb als auch dem Einzeltier zuzuordnen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40110337","since":"2009-09-11"} -->
@@ -420,7 +429,7 @@ Auf die Zulassung besteht kein Rechtsanspruch. Die zugelassenen Stellen werden d
 (6) Die zugelassene Stelle hat pro abgegebener Ohrmarke, abgegebenem Fesselband bzw. Transponder die verwendete Kennzeichnungsmethode online im VIS anzugeben.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40110349","since":"2009-09-11"} -->
+<!-- {"label":"§ 31","id":"NOR40172531","since":"2015-07-09","amended_by":"BGBl. II Nr. 193/2015"} -->
 
 **7. Abschnitt**
 **Identifizierung von Equiden**
@@ -429,6 +438,7 @@ Auf die Zulassung besteht kein Rechtsanspruch. Die zugelassenen Stellen werden d
 (2) Die Stellen zur Ausstellung von Identifizierungsdokumenten für Zucht- und Nutzequiden gemäß Art. 4 Abs. 3 Verordnung (EG) Nr. 504/2008 werden vom Bundesminister für Gesundheit nach Überprüfung der personellen Zuverlässigkeit, der technischen Möglichkeiten und der Sicherheit der Datenübermittlung benannt. Auf die Benennung besteht kein Rechtsanspruch.
 (3) Die Benennung der Stellen gemäß Abs. 2 hat mittels Bescheid durch den Bundesminister für Gesundheit zu erfolgen, wenn die Voraussetzungen gemäß Abs. 2 erster Satz erfüllt sind. Der Verantwortliche für die Stelle hat die Benennung beim Bundesminister für Gesundheit schriftlich zu beantragen. Die benannten Stellen werden vom Bundesminister für Gesundheit in die Liste gemäß Abs. 1 eingetragen, die in den „Amtlichen Veterinärnachrichten“ veröffentlicht wird.
 (4) Bei Wegfall der Voraussetzungen für die Benennung von Stellen zur Ausstellung von Identifizierungsdokumenten für Zucht- und Nutzequiden ist die Benennung vom Bundesminister für Gesundheit durch Bescheid zu entziehen. Der Entzug ist durch die Streichung in der Liste gemäß Abs. 1 kundzumachen.
+(5) Die Stellen zur Ausstellung von Identifizierungsdokumenten von Equiden haben dafür zu sorgen, dass längstens 45 Tage nach Einlangen des Antrags auf Identifizierung eines Equiden beziehungsweise nach Einlangen eines Identifizierungsdokumentes zur Aktualisierung der Identifizierungsmerkmale das Identifizierungsdokument dem Antragsteller ausgehändigt ist.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40110350","since":"2009-09-11"} -->
@@ -442,7 +452,7 @@ Auf die Zulassung besteht kein Rechtsanspruch. Die zugelassenen Stellen werden d
 (4) Die Eintragungen gemäß Art. 16 Abs. 2 zweiter Unterabsatz der Verordnung (EG) Nr. 504/2008 sind von der Bezirksverwaltungsbehörde vorzunehmen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40110351","since":"2009-09-11"} -->
+<!-- {"label":"§ 33","id":"NOR40172532","since":"2015-07-09","amended_by":"BGBl. II Nr. 193/2015"} -->
 
 **Kennzeichnung von Equiden**
 § 33. (1) Ab dem 1. Juli 2009 geborene Equiden sind gemäß Art. 5 Abs. 6 Verordnung (EG) 504/2008 vor dem 31. Dezember des Geburtsjahres bzw. innerhalb von sechs Monaten nach dem Geburtsdatum, je nachdem, welche Frist später abläuft, zu identifizieren.
@@ -454,13 +464,14 @@ Dabei hat die Identifizierung
 - 1. durch die Desoxyribonukleinsäure-Typisierung (DNA-Test) der zu identifizierenden Pferde durch ein in der EU für diese Methode akkreditiertes Labor und zusätzlich
 - 2. durch die Kennzeichnung der zu identifizierenden Pferde durch einen Brandstempel (Heißbrand oder Kaltbrand) zu erfolgen. Der Brandstempel muss dabei speziell einer Rasse oder der amtlich zugelassenen oder anerkannten Züchtervereinigung oder Zuchtorganisation zugeordnet und im Antrag gemäß Abs. 3 erster Satz festgelegt sein. Eine Bewilligung ist nur dann zu erteilen, wenn der Brandstempel eine bereits bisher übliche Kennzeichnung in dieser Rasse darstellt und
 - 3. die Speicherung der Analyse-Ergebnisse der Typisierung gemäß Z 1 über einen Zeitraum von mindestens fünfunddreißig Jahren oder bis mindestens zwei Jahre nach dem Todestag des Equiden durch die beantragende Stelle gewährleistet wird.
+(4a) Der Bundesminister für Gesundheit kann die Genehmigung gemäß Abs. 4 mit Bescheid entziehen, falls den Vorgaben der Verordnung, insbesondere bezüglich Ausstellung von Ersatzpässen und Eintragung in die zentrale Datenbank gemäß § 34 nachweislich nicht entsprochen wurde.
 (5) Der Bundesminister für Gesundheit hat ausstellende Stellen, denen alternative Methoden zur Identifizierung der von ihnen registrierten Pferde genehmigt wurden, und Abbilder der von ihnen verwendeten Brandstempel in den „Amtlichen Veterinärnachrichten“ zu veröffentlichen.
 (6) Der Bundesminister für Gesundheit hat diese Information der Europäischen Kommission, den übrigen Mitgliedstaaten der Europäischen Union sowie der Öffentlichkeit auf einer Webseite zur Verfügung zu stellen.
 (7) In Anwendung des Art. 15 Abs. 2 der Verordnung (EG) Nr. 504/2008 ist die Verbringung innerhalb Österreichs von Schlachtpferden, die nicht gemäß Art. 5 der Verordnung (EG) Nr. 504/2008 identifiziert wurden, unmittelbar vom Geburtsbetrieb zur Schlachtstätte gestattet, sofern
 - 1. die Bestimmungen des Art. 15 Abs. 2 lit. a bis d der Verordnung (EG) Nr. 504/2008 eingehalten werden und
 - 2. die Tiere vor dem Abtransport vom Geburtsbetrieb einzeln
-  - - mit einem Markierstift in unverwischbarer, deutlich sichtbarer und von der Farbzeichnung des Pferdes deutlich abgehobener Farbe mit Ziffern von zumindest 10 cm Höhe gekennzeichnet werden, wobei auf der Flanke oder der Sattellage die siebenstellige Registrierungsnummer des Geburtsbetriebes und am Hals eine vierstellige Identifizierungsnummer aufscheinen, oder
-  - - einen Brandstempel auf Hals oder Oberschenkel aufweisen, der an Hand von Ziffern oder Buchstaben die Identität des Tieres unverwechselbar festlegt
+  - – mit einem Markierstift in unverwischbarer, deutlich sichtbarer und von der Farbzeichnung des Pferdes deutlich abgehobener Farbe mit Ziffern von zumindest 10 cm Höhe gekennzeichnet werden, wobei auf der Flanke oder der Sattellage die siebenstellige Registrierungsnummer des Geburtsbetriebes und am Hals eine vierstellige Identifizierungsnummer aufscheinen, oder
+  - – einen Brandstempel auf Hals oder Oberschenkel aufweisen, der an Hand von Ziffern oder Buchstaben die Identität des Tieres unverwechselbar festlegt
 und
 - 3. die eingetragene Ziffernfolge beziehungsweise die Ziffern-Buchstabenkombination nur einmal pro Kalenderjahr verwendet wird und
 - 4. beim Transport der Pferde vom Geburtsbetrieb zum Schlachthof ein Begleitdokument mitgeführt wird, das die eindeutige Identifizierung des Pferdes gemäß Z 2 sowie die Informationen zur Lebensmittelkette gemäß Anhang II Abschnitt III der Verordnung (EG) Nr. 853/2004 enthält.
@@ -483,11 +494,18 @@ und
 § 35. Kontaktstelle gemäß Art. 23 Abs. 4 der Verordnung (EG) Nr. 504/2008 ist das Bundesministerium für Gesundheit. Es ist zuständige Stelle zur Entgegennahme der Bescheinigungen hinsichtlich Schlachtung oder Tod von Equiden gemäß Art. 19 der Verordnung (EG) Nr. 504/2008, und Eintragung dieser Meldungen in der zentralen Datenbank sowie Weiterleitung an die ausstellende Stelle des Identifizierungsdokumentes.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40110354","since":"2009-09-11"} -->
+<!-- {"label":"§ 36","id":"NOR40172533","since":"2015-07-09","amended_by":"BGBl. II Nr. 193/2015"} -->
 
 **8. Abschnitt**
+**Sonstige Kennzeichnungen**
 **Kennzeichnung von Kamelen**
-§ 36. Kamele im Sinne dieser Verordnung sind auf Kosten des Tierhalters vor dem Ausstellen von amtlichen Zertifizierungen, im Zuge einer Tierimpfung gegen anzeigepflichtige Tierseuchen oder andere einer veterinärrechtlichen Regelung unterliegende Tierkrankheiten oder auf behördliche Anordnung mit einem injizierbaren Transponder gemäß § 26 zu kennzeichnen. Die Implantation des Transponders ist entweder im Bereich des linken Ohrgrunds oder an der linken Halsseite eine Handbreite vor dem Schulterblatt vorzunehmen.
+§ 36. Kamele sind auf Kosten des Tierhalters vor dem Ausstellen von amtlichen Zertifizierungen, im Zuge einer Tierimpfung gegen anzeigepflichtige Tierseuchen oder andere einer veterinärrechtlichen Regelung unterliegende Tierkrankheiten oder auf behördliche Anordnung mit einem injizierbaren Transponder gemäß § 26 zu kennzeichnen. Die Implantation des Transponders ist entweder im Bereich des linken Ohrgrunds oder an der linken Halsseite eine Handbreite vor dem Schulterblatt vorzunehmen.
+
+## § 36a
+<!-- {"label":"§ 36a","id":"NOR40172540","since":"2015-07-09","amended_by":"BGBl. II Nr. 193/2015"} -->
+
+**Kennzeichnung von Bienenständen**
+§ 36a. Bienenstände sind auf Kosten des Imkers an gut sichtbarer Stelle mit der VIS-Registrierungsnummer des Imkers dauerhaft zu kennzeichnen.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40110355","since":"2009-09-11"} -->
@@ -509,11 +527,12 @@ und
 § 38. Alle in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40110357","since":"2009-09-11"} -->
+<!-- {"label":"§ 39","id":"NOR40172534","since":"2015-07-09","amended_by":"BGBl. II Nr. 193/2015"} -->
 
 **Inkrafttreten**
 § 39. (1) Diese Verordnung tritt mit Ausnahme des § 34 Abs. 1 und 2 am 15. September 2009, frühestens jedoch mit Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt, in Kraft.
 (2) § 34 Abs. 1 und 2 treten am 1. Juli 2010 in Kraft.
+(3) § 4 Abs. 3 in der Fassung BGBl. II Nr. 193/2015 und § 4 Abs. 3a treten mit dem 1.4.2016 in Kraft. Die Verpflichtung nach § 4 Abs. 3a Z 3 entsteht mit dem 1.1.2017.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40110358","since":"2009-09-11"} -->
@@ -522,7 +541,7 @@ und
 § 40. Mit dem Inkrafttreten dieser Verordnung tritt die Tierkennzeichnungs- und Registrierungsverordnung 2007, BGBl. II Nr. 166/2007, außer Kraft.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40110359","since":"2009-09-11"} -->
+<!-- {"label":"§ 41","id":"NOR40172535","since":"2015-07-09","amended_by":"BGBl. II Nr. 193/2015"} -->
 
 **Übergangsbestimmungen**
 § 41. (1) Schweine, die vor dem 15. September 2009 gemäß den bis dahin geltenden Bestimmungen gekennzeichnet wurden, gelten als gemäß dieser Verordnung gekennzeichnet.
@@ -531,6 +550,7 @@ und
 (4) Bereits vor Inkrafttreten der Verordnung produzierte Ohrmarken ohne Barcode dürfen noch bis 1. Juli 2010 von den gemäß § 30 zugelassenen Stellen versandt werden. Bei den Tierhaltern vorrätige amtliche Ohrmarken, die § 25 TKZVO 2007 entsprechen, dürfen bis zum Verbrauch des Vorrats zur Kennzeichnung verwendet werden.
 (5) Für Pferde gelten die Übergangsbestimmungen des Art. 26 der Verordnung (EG) Nr. 504/2008.
 (6) Anzeigen gemäß § 6 Abs. 1 TKZVO 1997, gemäß § 20 TKZVO 2003 und gemäß § 4 TKZVO 2005 und 2007 gelten als Anzeigen im Sinne dieser Verordnung.
+(7) Imker, deren Bienenhaltung am 1.4.2016 bereits bestanden hat, und die noch keine Meldung im Rahmen der Jahreserhebung oder des Mehrfachantrags Flächen abgegeben haben, haben die Meldung gemäß § 4 Abs. 3 und Abs. 3a Z 1 bis längstens 31.12.2016 zu tätigen. Imker, deren Bienenhaltung am 1.4.2016 bereits bestanden hat und die bereits eine Meldung im Rahmen der Jahreserhebung oder des Mehrfachantrags Flächen abgegeben haben, haben die Meldung gemäß § 4 Abs. 3a Z 1 längstens bis 31.12.2016 zu tätigen. Sofern diese Imker in Ortsgruppen der Landesverbände organisiert sind, die bereit sind eine entsprechende Meldung abzugeben, können sie bis 30.6.2016 die Meldung durch die Landesverbände – direkt an die Betreiber des VIS, nach dessen Vorgaben – veranlassen.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40110360","since":"2009-09-11"} -->
@@ -543,7 +563,7 @@ und
 - 4. die Verordnung (EG) Nr. 504/2008 zur Umsetzung der Richtlinien 90/426/EWG und 90/427/EWG des Rates in Bezug auf Methoden zur Identifizierung von Equiden (ABl. Nr. L 149 vom 7. Juni 2008, S. 3).
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40126362","since":"2011-02-05","amended_by":"BGBl. II Nr. 35/2011"} -->
+<!-- {"label":"Anl. 1","id":"NOR40172536","since":"2015-07-09","amended_by":"BGBl. II Nr. 193/2015"} -->
 
 **Anhang 1**
 **Daten zur Tierhaltung**
@@ -551,6 +571,7 @@ und
 (z. B: Landwirtschaft / Tierhalter / Pferd;
 Landwirtschaft / Alm;
 Landwirtschaft / Tierhalter / Schafe / Herdebuchbetrieb;
+Landwirtschaft / Tierhalter / Bienen
 Haushalt bzw. Privat / Tierhalter / Geflügel)
 Datum der Aufnahme bzw. Beendigung des jeweiligen Betriebstyps
 **Tierhaltungsdaten:**
@@ -560,19 +581,35 @@ Stichtagsdatum;
 Zahl je Kategorie der zum Stichtag (Tag der Meldung) gehaltenen meldepflichtigen Tiere beziehungsweise Fischbesatz in Kilogramm;
 Zahl je Kategorie der durchschnittlich gehaltenen meldepflichtigen Tiere beziehungsweise durchschnittlicher Fischbesatz in Kilogramm.
 
+## Anl. 1/a
+<!-- {"label":"Anl. 1/a","id":"NOR40172538","since":"2015-07-09","amended_by":"BGBl. II Nr. 193/2015"} -->
+
+**Anhang 1a**
+**Daten zu Bienenständen**
+**Adresse des Bienenstands**
+Adresse oder Koordinaten des Bienenstands
+**Betriebstypen**
+(z. B: Landwirtschaft / Tierhalter / Bienen / Bienenstand
+Landwirtschaft / Tierhalter / Bienen / einmaliger Wanderbienenstand)
+Datum der Aufnahme bzw. Beendigung des jeweiligen Betriebstyps
+**Jährliche Erhebungen**
+Anzahl der insgesamt betreuten Bienenstöcke zu den jeweiligen Erhebungsstichtagen (Datumsangabe) jeden Jahres.
+
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40126363","since":"2011-02-05","amended_by":"BGBl. II Nr. 35/2011"} -->
+<!-- {"label":"Anl. 2","id":"NOR40172537","since":"2015-07-09","amended_by":"BGBl. II Nr. 193/2015"} -->
 
 **Anhang 2**
 **Ohrmarken- und Tätowierstempelmuster zur Schweinekennzeichnung**
-/Dokumente/Bundesnormen/NOR40126363/image001.png
-Abbildung 1: Gestaltung der Ohrmarke für Schweine gemäß §§ 7 und 23
-/Dokumente/Bundesnormen/NOR40126363/image002.png
-Abbildung 2: Gestaltung der Ersatzohrmarke für Schweine gemäß §§ 8 und 23
-/Dokumente/Bundesnormen/NOR40126363/image003.png
-Abbildung 3: Gestaltung der Importohrmarke für Schweine gemäß §§ 9 und 23
-/Dokumente/Bundesnormen/NOR40126363/image004.png
-Abbildung 4: Gestaltung des Tätowierstempels für Schweine gemäß § 10 mit Beispiel für Logo
+/Dokumente/Bundesnormen/NOR40172537/image001.jpg
+Abbildung 1: Gestaltung der Ohrmarke für Schweine gemäß § 22
+/Dokumente/Bundesnormen/NOR40172537/image002.jpg
+Abbildung 1a: alternative Gestaltungsmöglichkeit der Ohrmarke gemäß § 22
+/Dokumente/Bundesnormen/NOR40172537/image003.jpg
+Abbildung 2: Gestaltung der Ersatzohrmarke für Schweine gemäß § 23
+/Dokumente/Bundesnormen/NOR40172537/image004.jpg
+Abbildung 3: Gestaltung der Importohrmarke für Schweine gemäß § 24
+/Dokumente/Bundesnormen/NOR40172537/image005.jpg
+Abbildung 4: Gestaltung des Tätowierstempels für Schweine gemäß § 90 mit Beispiel für Logo
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40110364","since":"2009-09-11"} -->
