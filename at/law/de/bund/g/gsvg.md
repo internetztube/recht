@@ -5327,6 +5327,14 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 (3) Die Mittel des Überbrückungshilfefonds nach § 44a sind bis längstens 31. Dezember 2014 an den Unterstützungsfonds nach § 44 zu überweisen, wobei, unbeschadet des § 44 Abs. 2 und 3, 30% dieser Mittel dem Bereich der Krankenversicherung und 70% dem Bereich der Pensionsversicherung zuzuführen sind. Die überwiesenen Mittel dürfen nur für Zwecke der Überbrückungshilfe nach § 44 Abs. 4 Z 2 verwendet werden.
 (4) Unerledigte Anträge auf Leistungen aus dem Überbrückungshilfefonds nach § 44a gelten mit Ablauf des 31. Dezember 2014 als Anträge auf Leistungen aus dem Unterstützungsfonds.
 
+## § 357
+<!-- {"label":"§ 357","id":"NOR40172573","since":"2015-07-10","amended_by":"BGBl. I Nr. 79/2015"} -->
+
+**Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 79/2015**
+§ 357. Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2015 in Kraft:
+- 1. mit 1. Jänner 2016 § 35 Abs. 2a, 5b und 6;
+- 2. mit 1. Jänner 2017 die §§ 35 Abs. 5 und 132 Abs. 5.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
