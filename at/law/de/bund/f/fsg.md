@@ -38,7 +38,7 @@ Fahrzeuge des öffentlichen Sicherheitsdienstes mit einer höchstzulässigen Ges
 (Anm.: Abs 6 aufgehoben durch BGBl. I Nr. 61/2011)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40147652","since":"2013-02-26","amended_by":"BGBl. I Nr. 43/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40172232","since":"2015-07-10","amended_by":"BGBl. I Nr. 74/2015"} -->
 
 **Umfang der Lenkberechtigung**
 § 2. (1) Die Lenkberechtigung darf nur für folgende Klassen von Kraftfahrzeugen gemäß § 2 KFG 1967 erteilt werden:
@@ -72,7 +72,7 @@ Fahrzeuge des öffentlichen Sicherheitsdienstes mit einer höchstzulässigen Ges
     - aa) es sich entweder um Überprüfungs- oder Begutachtungsfahrten zur Feststellung des technischen Zustandes des Fahrzeuges handelt oder
     - bb) zum Entfernen eines Busses aus der Gefahrenzone dient;
 - 10. Klasse CE: falls bei der Genehmigung der Fahrzeuge nichts anderes festgelegt worden ist, ein Zugfahrzeug der Klasse C und einen Anhänger oder Sattelanhänger mit einer höchsten zulässigen Gesamtmasse von mehr als 750 kg;
-- 11. Klasse D1: Kraftwagen mit mehr als acht aber nicht mehr als 16 Plätzen für beförderte Personen außer dem Lenkerplatz und mit einer höchsten Gesamtlänge von acht Metern;
+- 11. Klasse D1: Kraftwagen mit nicht mehr als 16 Plätzen für beförderte Personen außer dem Lenkerplatz mit einer höchsten Gesamtlänge von acht Metern und die zur Personenbeförderung ausgelegt und gebaut sind;
 - 12. Klasse D1E: falls bei der Genehmigung der Fahrzeuge nichts anderes festgelegt worden ist, ein Zugfahrzeug der Klasse D1 und einen Anhänger mit einer höchsten zulässigen Gesamtmasse von mehr als 750 kg;
 - 13. Klasse D:
   - a) Kraftwagen mit mehr als acht Plätzen für beförderte Personen außer dem Lenkerplatz,
@@ -865,7 +865,7 @@ zu betragen. Bei wiederholter Begehung einer derartigen Übertretung innerhalb v
 (2) Einem Besitzer einer ausländischen Nicht-EWR-Lenkberechtigung oder eines ausländischen EWR-Führerscheines (§ 1 Abs. 4), der einen Wohnsitz (§ 5 Abs. 1 Z 1) in Österreich hat, hat die Behörde die Lenkberechtigung unter Anwendung der §§ 24 bis 29 zu entziehen. Der eingezogene Führerschein ist der Ausstellungsbehörde zusammen mit einer Sachverhaltsdarstellung zu übermitteln. Nach Ablauf der Entziehungsdauer hat der Betroffene einen Antrag auf Ausstellung eines österreichischen Führerscheines gemäß § 15 Abs. 3 oder, falls die Entziehungsdauer länger als 18 Monate war, auf Erteilung einer österreichischen Lenkberechtigung zu stellen. Die Behörde hat auch die Entziehung der Lenkberechtigung eines anderen EWR- oder eines Nicht-EWR-Staates anzuordnen, wenn eine Person mit Wohnsitz in Österreich eine solche Lenkberechtigung zu einem Zeitpunkt erlangt hat, zu dem in Österreich bereits die Lenkberechtigung wegen mangelnder Verkehrszuverlässigkeit entzogen war. In diesem Fall ist die Lenkberechtigung bis zu jenem Zeitpunkt zu entziehen, zu dem die bereits angeordnete Entziehungsdauer endet. Eine Entziehung der Lenkberechtigung eines anderen EWR-Staates oder eines Nicht-EWR-Staates ist auszusprechen, wenn eine Person eine Lenkberechtigung in diesem Staat zu einem Zeitpunkt erworben hat, zu dem die Person ihren Wohnsitz (§ 5 Abs. 1 Z 1) in Österreich und nicht im Ausstellungsstaat des Führerscheines hatte.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40147666","since":"2013-02-26","amended_by":"BGBl. I Nr. 43/2013"} -->
+<!-- {"label":"§ 30a","id":"NOR40172253","since":"2015-07-10","amended_by":"BGBl. I Nr. 74/2015"} -->
 
 **6. Abschnitt**
 **Vormerksystem – Maßnahmen gegen Risikolenker**
@@ -882,7 +882,7 @@ zu betragen. Bei wiederholter Begehung einer derartigen Übertretung innerhalb v
 - 8. Übertretungen des § 46 Abs. 4 lit. d StVO unter Verwendung mehrspuriger Kraftfahrzeuge, wenn damit eine Behinderung von Einsatzfahrzeugen, Fahrzeugen des Straßendienstes, der Straßenaufsicht oder des Pannendienstes verbunden ist;
 - 9. Übertretungen des § 52 lit. a Z 7e StVO in Tunnelanlagen;
 - 10. Übertretungen der Verordnung der Bundesministerin für Verkehr, Innovation und Technologie über Beschränkungen für Beförderungseinheiten mit gefährlichen Gütern beim Befahren von Autobahntunneln, BGBl. II Nr. 395/2001;
-- 11. Übertretungen des 96 Abs. 1 Z 5 und 6 und des § 99 Abs. 1 Z 1 bis 5 der Eisenbahnkreuzungsverordnung 2012, BGBl. II Nr. 216/2012;
+- 11. Übertretungen des § 96 Abs. 1 Z 5 und 6 und des § 99 Abs. 1 Z 1 bis 5 der Eisenbahnkreuzungsverordnung 2012, BGBl. II Nr. 216/2012;
 - 12. Übertretungen des § 102 Abs. 1 KFG 1967 oder des § 13 Abs. 2 Z 3 Gefahrgutbeförderungsgesetz, BGBl. I Nr. 145/1998 idF BGBl. I Nr. 63/2007, wenn ein Fahrzeug gelenkt oder ein Anhänger gezogen wird, dessen technischer Zustand oder dessen nicht entsprechend gesicherte Beladung eine Gefährdung der Verkehrssicherheit darstellt, sofern die technischen Mängel oder die nicht entsprechend gesicherte Beladung dem Lenker vor Fahrtantritt auffallen hätten müssen;
 - 13. Übertretungen des § 106 Abs. 5 Z 1 und 2, § 106 Abs. 5 dritter Satz und § 106 Abs. 6 letzter Satz KFG 1967.
 (3) Werden zwei oder mehrere der in Abs. 2 angeführten Delikte in Tateinheit begangen, so zählt die Eintragung in das Örtliche Führerscheinregister als eine Vormerkung.
@@ -1179,7 +1179,7 @@ Im Fall einer Wiedererteilung der Lenkberechtigung gehen die vor dem 19. Jänner
 § 42. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes ausdrücklich bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40151193","since":"2013-06-19","amended_by":"BGBl. I Nr. 96/2013"} -->
+<!-- {"label":"§ 43","id":"NOR40172262","since":"2015-07-10","amended_by":"BGBl. I Nr. 74/2015"} -->
 
 **Inkrafttreten und Aufhebung**
 § 43. (1) Dieses Bundesgesetz tritt mit 1. November 1997 in Kraft, sofern in den folgenden Absätzen nichts anderes bestimmt ist.
@@ -1207,6 +1207,7 @@ Im Fall einer Wiedererteilung der Lenkberechtigung gehen die vor dem 19. Jänner
 (20) § 35 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft; gleichzeitig tritt § 35 Abs. 2 Z 2 außer Kraft.
 (21) § 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2013 tritt am 1. März 2013 in Kraft.
 (22) § 22 Abs. 1 und 4, § 35 Abs. 1 und § 36 Abs. 1 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2013 treten mit 1. Jänner 2014 in Kraft.
+(23) § 1 Abs. 3, § 2 Abs. 2 bis 4, § 3 Abs. 3, § 4a Abs. 6a, § 7 Abs. 5, § 8 Abs. 6, § 10 Abs. 3, § 12 Abs. 2 und 3, § 13 Abs. 1, § 16 Abs. 3, § 16a Abs. 1, § 16b Abs. 3a und 4a, § 17 Abs. 2, § 17a Abs. 1, § 20Abs. 2 und 3, § 22 Abs. 1, 5 und 8, § 23 Abs. 3a, § 24 Abs. 5a, § 26 Abs. 5, § 30 Abs. 2, § 32a Abs. 6, § 32b Abs. 1, § 33 Abs. 3, § 34a Abs. 4, § 34b Abs. 1, § 34b Abs. 4, § 34b Abs. 7 und 8, § 37 Abs.6, § 40 Abs. 5 und § 44 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2015 treten mit 1. Oktober 2015 in Kraft. § 5 Abs. 2, § 6 Abs. 1, § 16 Abs. 3a, § 34b Abs. 2 und 3 und § 41a Abs. 12 bis 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2015 treten mit 1. Jänner 2016 in Kraft.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40063422","since":"2005-04-02","amended_by":"BGBl. I Nr. 15/2005"} -->
