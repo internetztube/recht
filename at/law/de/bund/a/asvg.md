@@ -10609,6 +10609,16 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 - 4. im Kalenderjahr 2018 zu 72% vom Ausgleichsfonds für Familienbeihilfen und zu 28% vom Bund.
 (5) Der Hauptverband hat die Aufwendungen, die durch die Änderungen der Bestimmungen über die Selbstversicherung in der Pensionsversicherung für Zeiten der Pflege eines behinderten Kindes (§§ 18a Abs. 1 bis 3, 76b Abs. 5a und 77 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2015) bis zum 31. Dezember 2016 entstanden sind, bis zum 31. März 2017 zu evaluieren. Die dafür erforderlichen Daten sind dem Hauptverband von den zuständigen Behörden zu übermitteln. Der Evaluierungsbericht ist dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz vorzulegen.
 
+## § 689
+<!-- {"label":"§ 689","id":"NOR40172568","since":"2015-07-10","amended_by":"BGBl. I Nr. 79/2015"} -->
+
+**Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 79/2015 (85. Novelle)**
+§ 689. (1) Die §§ 5 Abs. 2 und 3, 7 Z 4, 33 Abs. 1a, 1b und 3, 34 samt Überschrift, 41 Abs. 1 und 4 Z 3, 44 Abs. 1 Z 8a und 14 sowie Abs. 2, 58 Abs. 1, 4 und 8, 59 Abs. 1, 60 Abs. 3, 67a Abs. 6 Z 2 und 3, 67b Abs. 1, 2 und 4 Z 4, 76b Abs. 2, 111 Abs. 1 Z 1, 112 Abs. 1, 113 bis 115 samt Überschriften, 125 Abs. 3, 143a Abs. 4, 162 Abs. 4, 254 Abs. 6, 471f, 471g und 471m in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2015 treten mit 1. Jänner 2017 in Kraft.
+(2) Die §§ 34a, 44a, 54 Abs. 2, 56, 58a und 125 Abs. 5 sowie die Abschnitte I und Ia des Neunten Teiles treten mit Ablauf des 31. Dezember 2016 außer Kraft.
+(3) Der Hauptverband hat die Auswirkungen der Aufhebung der Bestimmungen über die tägliche Geringfügigkeitsgrenze – bezogen auf das Kalenderjahr 2017 – bis zum Ablauf des 30. Juni 2019 im übertragenen Wirkungsbereich zu evaluieren. Er ist dabei an die Weisungen des Bundesministers für Arbeit, Soziales und Konsumentenschutz gebunden.
+(4) Personen, die am 31. Dezember 2016 nach den §§ 461 bis 471 pflichtversichert sind, bleiben weiterhin nach diesen Bestimmungen pflichtversichert, und zwar so lange, als die unständige Beschäftigung in der Land- und Forstwirtschaft ausgeübt wird und keine Änderung des maßgeblichen Sachverhaltes eintritt.
+(5) Die auf Grund des § 361 Abs. 3 erlassenen Bestimmungen der Satzung sind gleichzeitig mit Inkrafttreten der monatlichen Beitragsgrundlagenmeldung nach § 34 unter Berücksichtigung der sodann beim Versicherungsträger vorliegenden Datenlage auf das für die Vollziehung unumgänglich notwendige Ausmaß einzuschränken.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
