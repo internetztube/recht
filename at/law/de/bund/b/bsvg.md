@@ -5731,6 +5731,12 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 - 1. auf die Anrechnung von Ersatzzeiten nach § 107 Abs. 1 Z 1;
 - 2. auf bereits am 31. Dezember 2014 bestehende Pflichtversicherungen nach § 2 Abs. 1 Z 2, und zwar so lange, als sich der maßgebliche Sachverhalt für diese Pflichtversicherungen nicht ändert.
 
+## § 349
+<!-- {"label":"§ 349","id":"NOR40172577","since":"2015-07-10","amended_by":"BGBl. I Nr. 79/2015"} -->
+
+**Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 79/2015**
+§ 349. Die §§ 23 Abs. 10 und 123 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2015 treten mit 1. Jänner 2017 in Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
