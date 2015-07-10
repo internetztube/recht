@@ -13,10 +13,10 @@ language_status: "official"
 # Spielzeugverordnung 2011
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40129588","since":"2011-07-20"} -->
+<!-- {"label":"§ 1","id":"NOR40172509","since":"2015-07-10","amended_by":"BGBl. II Nr. 195/2015"} -->
 
 **Geltungsbereich**
-§ 1. (1) Gegenstand dieser Verordnung sind Produkte, die – ausschließlich oder nicht ausschließlich – dazu bestimmt oder gestaltet sind, von Kindern unter 14 Jahren zum Spielen verwendet zu werden (Spielzeug gemäß § 3 Z 7 lit. e LMSVG).
+§ 1. (1) Gegenstand dieser Verordnung sind Produkte, die – ausschließlich oder nicht ausschließlich – dazu bestimmt oder gestaltet sind, von Kindern unter 14 Jahren für den Gebrauch beim Spielen verwendet zu werden (Spielzeug gemäß § 3 Z 7 lit. e LMSVG).
 (2) Die in Anlage 1 angeführten Produkte gelten nicht als Spielzeug gemäß dieser Verordnung.
 (3) Diese Verordnung gilt nicht für folgendes Spielzeug:
 - 1. Spielplatzgeräte zur öffentlichen Nutzung,
@@ -75,24 +75,24 @@ Die Fähigkeiten der Benutzer sowie gegebenenfalls der sie beaufsichtigenden Per
 (2) Die EG-Konformitätserklärung enthält mindestens die in Anlage 3 dieser Verordnung und den Modulen A, B oder C des Anhangs II des Beschlusses Nr. 768/2008/EG über einen gemeinsamen Rechtsrahmen für die Vermarktung von Produkten und zur Aufhebung des Beschlusses 93/465/EWG, ABl. Nr. L 218 vom 13. August 2008, angegebenen Elemente und wird auf dem neuesten Stand gehalten. Die EG-Konformitätserklärung entspricht in ihrem Aufbau dem Muster in Anlage 3. Sie ist in deutscher Sprache abzufassen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40129592","since":"2011-07-20"} -->
+<!-- {"label":"§ 5","id":"NOR40172510","since":"2015-07-10","amended_by":"BGBl. II Nr. 195/2015"} -->
 
 **Pflichten des Herstellers**
 § 5. (1) Der Hersteller hat zu gewährleisten, wenn er das Spielzeug erstmalig in Verkehr bringt, dass dieses gemäß den Anforderungen des § 3 Abs. 1 Z 1 und 2 entworfen und hergestellt wurde.
 (2) Der Hersteller hat die erforderlichen technischen Unterlagen gemäß § 12 Abs. 1 und 2 zu erstellen und die gemäß § 10 anzuwendende Konformitätsbewertung durchzuführen oder durchführen zu lassen. Wurde mit diesem Verfahren nachgewiesen, dass das Spielzeug den geltenden Anforderungen entspricht, hat der Hersteller die in § 4 genannte EG-Konformitätserklärung auszustellen und die CE-Kennzeichnung gemäß der Spielzeugkennzeichnungsverordnung anzubringen.
 (3) Der Hersteller hat die EG-Konformitätserklärung gemäß § 4 und die technischen Unterlagen gemäß § 12 zehn Jahre ab dem erstmaligen Inverkehrbringen des Spielzeugs aufzubewahren.
 (4) Der Hersteller hat durch geeignete Verfahren zu gewährleisten, dass stets Konformität bei Serienfertigung sichergestellt ist. Änderungen am Entwurf des Spielzeugs oder an seinen Merkmalen sowie Änderungen der harmonisierten Normen, auf die bei Erklärung der Konformität eines Spielzeugs verwiesen wird, werden angemessen berücksichtigt.
-(5) Der Hersteller hat, falls dies angesichts der von einem Spielzeug ausgehenden Gefahren als zweckmäßig betrachtet wird, zum Schutz der Gesundheit und Sicherheit der Verbraucher
+(5) Der Hersteller hat, falls dies angesichts der von einem Spielzeug ausgehenden Risiko als zweckmäßig betrachtet wird, zum Schutz der Gesundheit und Sicherheit der Verbraucher
 - 1. Stichproben von in Verkehr befindlichen Spielzeugen zu nehmen,
 - 2. Prüfungen vorzunehmen,
 - 3. erforderlichenfalls ein Verzeichnis der Beschwerden, der nichtkonformen Produkte und der Produktrückrufe zu führen und
 - 4. die Händler über jegliche Überwachung auf dem Laufenden zu halten.
 (6) Der Hersteller hat zu gewährleisten, dass sein Spielzeug eine Typen-, Chargen-, Modell- oder Seriennummer oder ein anderes Kennzeichen zu seiner Identifikation trägt, oder, falls dies auf Grund der Größe oder Art des Spielzeugs nicht möglich ist, dass die erforderlichen Informationen auf der Verpackung oder in den dem Spielzeug beigefügten Unterlagen angegeben werden.
 (7) Der Hersteller hat zu gewährleisten, dass dem Spielzeug die Gebrauchsanleitung und die Sicherheitsinformationen beigefügt sind, die in deutscher Sprache abgefasst werden.
-(8) Der Hersteller hat der zuständigen Behörde auf deren begründetes Verlangen alle Informationen und Unterlagen in einer Sprache auszuhändigen, die von dieser Behörde leicht verstanden wird und die für den Nachweis der Konformität des Spielzeugs erforderlich sind. Der Hersteller hat mit der zuständigen Behörde auf deren Verlangen bei allen Maßnahmen zur Abwendung von Gefahren, die mit Spielzeugen verbunden sind, die er in Verkehr gebracht hat, zu kooperieren.
+(8) Der Hersteller hat der zuständigen Behörde auf deren begründetes Verlangen alle Informationen und Unterlagen in einer Sprache auszuhändigen, die von dieser Behörde leicht verstanden wird und die für den Nachweis der Konformität des Spielzeugs erforderlich sind. Der Hersteller hat mit der zuständigen Behörde auf deren Verlangen bei allen Maßnahmen zur Abwendung von Risiko, die mit Spielzeugen verbunden sind, die er in Verkehr gebracht hat, zu kooperieren.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40129593","since":"2011-07-20"} -->
+<!-- {"label":"§ 6","id":"NOR40172511","since":"2015-07-10","amended_by":"BGBl. II Nr. 195/2015"} -->
 
 **Bevollmächtigte**
 § 6. (1) Ein Hersteller kann schriftlich einen Bevollmächtigten benennen.
@@ -100,32 +100,32 @@ Die Fähigkeiten der Benutzer sowie gegebenenfalls der sie beaufsichtigenden Per
 (3) Ein Bevollmächtigter hat die Aufgaben wahrzunehmen, die im Auftrag des Herstellers festgelegt sind. Der Auftrag gestattet dem Bevollmächtigten, mindestens folgende Aufgaben wahrzunehmen:
 - 1. Bereithaltung der EG-Konformitätserklärung gemäß § 4 und der technischen Unterlagen gemäß § 12 für die zuständige Behörde über einen Zeitraum von zehn Jahren nach dem erstmaligen Inverkehrbringen des Produkts;
 - 2. auf begründetes Verlangen der zuständigen Behörde Aushändigung aller erforderlichen Informationen und Unterlagen zum Nachweis der Konformität eines Spielzeugs an diese Behörde;
-- 3. auf Verlangen der zuständigen Behörde Kooperation bei allen Maßnahmen zur Ausräumung der Gefahren, die mit Spielzeugen verbunden sind, die zu ihrem Aufgabenbereich gehören.
+- 3. auf Verlangen der zuständigen Behörde Kooperation bei allen Maßnahmen zur Ausräumung der Risiko, die mit Spielzeugen verbunden sind, die zu ihrem Aufgabenbereich gehören.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40129594","since":"2011-07-20"} -->
+<!-- {"label":"§ 7","id":"NOR40172512","since":"2015-07-10","amended_by":"BGBl. II Nr. 195/2015"} -->
 
 **Pflichten des Importeurs**
 § 7. (1) Der Importeur darf nur konformes Spielzeug in Verkehr bringen.
-(2) Bevor der Importeur ein Spielzeug erstmalig in Verkehr bringt, hat er sicherzustellen, dass die betreffende Konformitätsbewertung vom Hersteller durchgeführt wurde. Er gewährleistet, dass der Hersteller die technischen Unterlagen gemäß § 12 Abs. 1 und 2 erstellt hat, dass das Spielzeug mit der erforderlichen CE-Kennzeichnung versehen ist, dass ihm die erforderlichen Unterlagen beigefügt sind und dass der Hersteller die Anforderungen gemäß § 5 Abs. 6 sowie die sonstigen Kennzeichnungselemente gemäß der Spielzeugkennzeichnungsverordnung erfüllt hat. Ist ein Importeur der Auffassung oder hat er Grund zu der Annahme, dass ein Spielzeug nicht mit den Anforderungen gemäß § 3 Abs. 1 Z 1 oder 2 übereinstimmt, darf er dieses Spielzeug nicht in Verkehr bringen, bevor die Konformität des Spielzeugs hergestellt ist. Wenn mit dem Produkt eine Gefahr verbunden ist, unterrichtet der Importeur den Hersteller und die zuständige Behörde hiervon.
+(2) Bevor der Importeur ein Spielzeug erstmalig in Verkehr bringt, hat er sicherzustellen, dass die betreffende Konformitätsbewertung vom Hersteller durchgeführt wurde. Er gewährleistet, dass der Hersteller die technischen Unterlagen gemäß § 12 Abs. 1 und 2 erstellt hat, dass das Spielzeug mit der erforderlichen CE-Kennzeichnung versehen ist, dass ihm die erforderlichen Unterlagen beigefügt sind und dass der Hersteller die Anforderungen gemäß § 5 Abs. 6 sowie die sonstigen Kennzeichnungselemente gemäß der Spielzeugkennzeichnungsverordnung erfüllt hat. Ist ein Importeur der Auffassung oder hat er Grund zu der Annahme, dass ein Spielzeug nicht mit den Anforderungen gemäß § 3 Abs. 1 Z 1 oder 2 übereinstimmt, darf er dieses Spielzeug nicht in Verkehr bringen, bevor die Konformität des Spielzeugs hergestellt ist. Wenn mit dem Produkt ein Risiko verbunden ist, unterrichtet der Importeur den Hersteller und die zuständige Behörde hiervon.
 (3) Der Importeur hat zu gewährleisten, dass dem Spielzeug die Gebrauchsanleitung und die Sicherheitsinformationen beigefügt sind, die in deutscher Sprache abgefasst sind.
 (4) Solange sich ein Spielzeug in seiner Verantwortung befindet, hat der Importeur zu gewährleisten, dass die Lagerungs- oder Transportbedingungen die Übereinstimmung des Spielzeugs mit den Anforderungen von § 3 Abs. 1 Z 1 und 2 nicht beeinträchtigen.
-(5) Sofern er dies angesichts der von einem Spielzeug ausgehenden Gefahren für angemessen hält, hat der Importeur zum Schutz der Gesundheit und der Sicherheit der Verbraucher
+(5) Sofern er dies angesichts der von einem Spielzeug ausgehenden Risiko für angemessen hält, hat der Importeur zum Schutz der Gesundheit und der Sicherheit der Verbraucher
 - 1. Stichproben bei den in Verkehr gebrachten Spielzeugen durchzuführen,
 - 2. die Beschwerden zu prüfen und
 - 3. gegebenenfalls ein Register der Beschwerden, der nicht konformen Spielzeuge und der Spielzeugrückrufe zu führen und
 - 4. die Händler über diese Überwachung auf dem Laufenden zu halten.
 (6) Der Importeur hat nach dem erstmaligen Inverkehrbringen des Spielzeugs zehn Jahre lang eine Abschrift der EG-Konformitätserklärung gemäß § 4 für die zuständige Behörde bereitzuhalten und dafür zu sorgen, dass er die technischen Unterlagen gemäß § 12 auf Verlangen vorlegen kann.
-(7) Der Importeur hat der zuständigen Behörde auf deren begründetes Verlangen alle Informationen und Unterlagen in einer Sprache auszuhändigen, die von dieser Behörde leicht verstanden wird und die für den Nachweis der Konformität des Spielzeugs erforderlich sind. Er hat mit der zuständigen Behörde auf deren Verlangen bei allen Maßnahmen zur Abwendung von Gefahren, die mit dem Spielzeug verbunden sind, das er in Verkehr gebracht hat, zu kooperieren.
+(7) Der Importeur hat der zuständigen Behörde auf deren begründetes Verlangen alle Informationen und Unterlagen in einer Sprache auszuhändigen, die von dieser Behörde leicht verstanden wird und die für den Nachweis der Konformität des Spielzeugs erforderlich sind. Er hat mit der zuständigen Behörde auf deren Verlangen bei allen Maßnahmen zur Abwendung von Risiko, die mit dem Spielzeug verbunden sind, das er in Verkehr gebracht hat, zu kooperieren.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40129595","since":"2011-07-20"} -->
+<!-- {"label":"§ 8","id":"NOR40172513","since":"2015-07-10","amended_by":"BGBl. II Nr. 195/2015"} -->
 
 **Pflichten des Händlers**
 § 8. (1) Der Händler hat die geltenden Anforderungen mit der gebührenden Sorgfalt zu berücksichtigen, wenn er ein Spielzeug in Verkehr bringt.
-(2) Bevor er ein Spielzeug in Verkehr bringt, hat der Händler zu überprüfen, ob das Spielzeug mit der erforderlichen CE-Kennzeichnung versehen ist, ob ihm die erforderlichen Unterlagen sowie die Gebrauchsanleitung und Sicherheitsinformationen in deutscher Sprache beigefügt sind, und ob der Hersteller oder Importeur die Anforderungen gemäß § 5 Abs. 6 und der sonstigen Kennzeichnungselemente gemäß der Spielzeugkennzeichnungsverordnung erfüllt hat. Ist ein Händler der Auffassung oder hat er Grund zu der Annahme, dass ein Spielzeug nicht mit den Anforderungen gemäß § 3 Abs. 1 Z 1 oder 2 übereinstimmt, bringt er dieses Spielzeug erst in Verkehr, nachdem er es mit diesen Anforderungen in Übereinstimmung gebracht hat. Wenn mit dem Spielzeug eine Gefahr verbunden ist, hat der Händler außerdem den Hersteller oder den Importeur sowie die zuständige Behörde darüber zu unterrichten.
+(2) Bevor er ein Spielzeug in Verkehr bringt, hat der Händler zu überprüfen, ob das Spielzeug mit der erforderlichen CE-Kennzeichnung versehen ist, ob ihm die erforderlichen Unterlagen sowie die Gebrauchsanleitung und Sicherheitsinformationen in deutscher Sprache beigefügt sind, und ob der Hersteller oder Importeur die Anforderungen gemäß § 5 Abs. 6 und der sonstigen Kennzeichnungselemente gemäß der Spielzeugkennzeichnungsverordnung erfüllt hat. Ist ein Händler der Auffassung oder hat er Grund zu der Annahme, dass ein Spielzeug nicht mit den Anforderungen gemäß § 3 Abs. 1 Z 1 oder 2 übereinstimmt, bringt er dieses Spielzeug erst in Verkehr, nachdem er es mit diesen Anforderungen in Übereinstimmung gebracht hat. Wenn mit dem Spielzeug ein Risiko verbunden ist, hat der Händler außerdem den Hersteller oder den Importeur sowie die zuständige Behörde darüber zu unterrichten.
 (3) Solange sich ein Spielzeug in seiner Verantwortung befindet, hat der Händler zu gewährleisten, dass die Lagerungs- oder Transportbedingungen die Übereinstimmung des Produkts mit den Anforderungen gemäß § 3 Abs. 1 Z 1 und 2 nicht beeinträchtigen.
-(4) Der Händler hat der zuständigen Behörde auf deren begründetes Verlangen alle Informationen und Unterlagen auszuhändigen, die für den Nachweis der Konformität des Spielzeugs erforderlich sind. Er hat mit der zuständigen Behörde auf deren Verlangen bei allen Maßnahmen zur Abwendung von Gefahren, die mit einem Spielzeug verbunden sind, das er in Verkehr gebracht hat, zu kooperieren.
+(4) Der Händler hat der zuständigen Behörde auf deren begründetes Verlangen alle Informationen und Unterlagen auszuhändigen, die für den Nachweis der Konformität des Spielzeugs erforderlich sind. Er hat mit der zuständigen Behörde auf deren Verlangen bei allen Maßnahmen zur Abwendung von Risiko, die mit einem Spielzeug verbunden sind, das er in Verkehr gebracht hat, zu kooperieren.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40129596","since":"2011-07-20"} -->
@@ -175,10 +175,10 @@ Die Fähigkeiten der Benutzer sowie gegebenenfalls der sie beaufsichtigenden Per
 (3) Der Hersteller hat die Warnhinweise deutlich sichtbar, leicht lesbar, verständlich, in deutscher Sprache und in zutreffender Form auf dem Spielzeug, einem fest angebrachten Etikett oder auf der Verpackung anzubringen und, falls erforderlich, auf der beigefügten Gebrauchsanweisung. Bei ohne Verpackung verkauften kleinen Spielzeugen ist der geeignete Warnhinweis direkt am Spielzeug anzubringen. Die Warnhinweise beginnen mit dem Wort „Achtung“. Für die Entscheidung zum Kauf eines Spielzeugs maßgebliche Warnhinweise, wie etwa zur Angabe des Mindest- und Höchstalters der Benutzer, sowie die sonstigen einschlägigen Warnhinweise gemäß Anlage 5, sind auf der Verpackung anzugeben oder müssen in anderer Form für den Verbraucher vor dem Kauf klar erkennbar sein, auch bei einem Online-Kauf.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40129601","since":"2011-07-20"} -->
+<!-- {"label":"§ 14","id":"NOR40172514","since":"2015-07-10","amended_by":"BGBl. II Nr. 195/2015"} -->
 
 **Konformitätsbewertungsstellen**
-§ 14. (1) Als Stellen, die Konformitätsbewertungen durchführen dürfen, gelten die gemäß § 73 Abs. 2 LMSVG für die Untersuchung und Begutachtung von Spielzeug autorisierten Personen, sofern sie in einem im Umfang der erteilten Bewilligung gemäß § 9 des Akkreditierungsgesetzes – AkkG, BGBl. Nr. 468/1992, zuletzt geändert durch BGBl. I Nr. 85/2002, akkreditierten Labor oder in einem Labor in einem anderen Mitglied- oder Vertragsstaat der EU oder EWR-Staat mit einer dieser gleichzuhaltenden Akkreditierung angestellt sind oder vertraglich gebunden sind und in Übereinstimmung mit dem Managementsystem des Labors arbeiten.
+§ 14. (1) Als Stellen, die Konformitätsbewertungen durchführen dürfen, gelten die gemäß § 73 Abs. 2 LMSVG für die Untersuchung und Begutachtung von Spielzeug autorisierten Personen, sofern sie in einer im Umfang der erteilten Bewilligung gemäß § 8 des Akkreditierungsgesetz 2012 – AkkG 2012, BGBl. I Nr. 28/2012, in der jeweils geltenden Fassung, akkreditierten Konformitätsbewertungsstelle oder in einer Konformitätsbewertungsstelle in einem anderen Mitglied- oder Vertragsstaat der EU oder EWR-Staat mit einer dieser gleichzuhaltenden Akkreditierung angestellt sind oder vertraglich gebunden sind und in Übereinstimmung mit dem Managementsystem der Konformitätsbewertungsstelle arbeiten.
 (2) Nur Konformitätsbewertungsstellen, die der Europäischen Kommission notifiziert wurden, dürfen EG-Baumusterprüfungen gemäß § 11 durchführen.
 (3) Autorisierte Personen gemäß § 73 Abs. 2 LMSVG, die beabsichtigen, Konformitätsbewertungen durchzuführen, haben beim Bundesministerium für Gesundheit einen Antrag auf Notifizierung zu stellen. Dabei sind
 1. die Bewilligung gemäß § 73 Abs. 2 LMSVG,
@@ -197,21 +197,21 @@ vorzulegen. Weiters sind die Unabhängigkeit, Unparteilichkeit, der Ausschluss j
 § 15. Bei den in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40129603","since":"2011-07-20"} -->
+<!-- {"label":"§ 16","id":"NOR40172515","since":"2015-07-10","amended_by":"BGBl. II Nr. 195/2015"} -->
 
 **Inkrafttreten und Übergangsbestimmung**
 § 16. (1) Diese Verordnung tritt mit 20. Juli 2011 in Kraft. Mit dem Inkrafttreten dieser Verordnung tritt die Spielzeugverordnung, BGBl. Nr. 823/1994, geändert durch BGBl. II Nr. 245/2003, außer Kraft.
-(2) Spielzeug, das nicht dieser Verordnung, sondern den bisher geltenden Bestimmungen entspricht, darf noch bis 20. Juli 2011 erstmalig in Verkehr gebracht werden und bis zum Abbau der Bestände in Verkehr belassen werden.
+(2) Spielzeug, das nicht Anlage 2 Anhang C dieser Verordnung, sondern den bisher geltenden Bestimmungen entspricht, darf noch bis 20. Dezember 2015 in Verkehr belassen werden.
 (3) Spielzeug, das mit Ausnahme der Anforderungen in Anlage 2 Teil III sämtliche Anforderungen dieser Verordnung erfüllt, sofern dieses Spielzeug die Anforderungen in Anlage 2 Teil II Z 3 der Spielzeugverordnung, BGBl. Nr. 823/1994 erfüllt, darf bis zum Abbau der Bestände in Verkehr belassen werden, sofern es vor dem 20. Juli 2013 erstmalig in Verkehr gebracht wurde.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40147228","since":"2013-01-29","amended_by":"BGBl. II Nr. 38/2013"} -->
+<!-- {"label":"§ 17","id":"NOR40172516","since":"2015-07-10","amended_by":"BGBl. II Nr. 195/2015"} -->
 
 **Umsetzungshinweis**
-§ 17. Durch diese Verordnung wird die Richtlinie 2009/48/EG, ABl. Nr. L 170 vom 30. Juni 2009, geändert durch die Richtlinie 2012/7/EU, ABl. Nr. L 64 vom 3. März 2012, in österreichisches Recht umgesetzt.
+§ 17. Durch diese Verordnung wird die Richtlinie 2009/48/EG, ABl. Nr. L 170 vom 30. Juni 2009, berichtigt durch ABl. Nr. L 355 vom 31. Dezember 2013, zuletzt geändert durch die Richtlinie 2014/84/EU, ABl. Nr. L 192 vom 1. Juli 2014, in österreichisches Recht umgesetzt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40129605","since":"2011-07-20"} -->
+<!-- {"label":"Anl. 1","id":"NOR40172517","since":"2015-07-10","amended_by":"BGBl. II Nr. 195/2015"} -->
 
 **Anlage 1**
 **Liste von Produkten, die gemäß dieser Verordnung nicht als Spielzeug gelten**
@@ -228,27 +228,27 @@ vorzulegen. Weiters sind die Unabhängigkeit, Unparteilichkeit, der Ausschluss j
 - 6. elektrisch betriebene Fahrzeuge, die zur Fortbewegung auf öffentlichen Straßen und Wegen oder auf den öffentlichen Gehsteigen bestimmt sind,
 - 7. Wassersportgeräte zur Verwendung in tiefem Wasser und Schwimmlernmittel für Kinder, wie Schwimmsitze und Schwimmhilfen,
 - 8. Puzzlespiele mit mehr als 500 Teilen,
-- 9. mit Druckgas betriebene Gewehre und Pistolen mit Ausnahme von Wassergewehren und -pistolen sowie Bogen zum Bogenschießen, die über 120 cm lang sind,
+- 9. mit Druckgas betriebene Gewehre und Pistolen mit Ausnahme von Wassergewehren und pistolen sowie Bogen zum Bogenschießen, die über 120 cm lang sind,
 - 10. Feuerwerkskörper einschließlich Amorces, die nicht speziell für Spielzeug bestimmt sind,
 - 11. Produkte und Spiele mit spitz zulaufenden Wurfgeschossen, wie Pfeilspiele, bei denen Pfeile mit Metallspitzen verwendet werden,
 - 12. funktionelle Lernprodukte, wie Kochherde, Bügeleisen und andere funktionelle Produkte, die mit einer Nennspannung von mehr als 24 Volt betrieben und ausschließlich für didaktische Zwecke zur Verwendung unter Aufsicht eines Erwachsenen verkauft werden,
 - 13. Produkte, die für den Unterricht an Schulen und für sonstige Ausbildungssituationen unter der Aufsicht eines erwachsenen Ausbildners bestimmt sind, wie wissenschaftliche Geräte,
-- 14. elektronische Geräte wie Personalcomputer und Spielkonsolen zum Zugriff auf interaktive Software und angeschlossene Peripheriegeräte, sofern die elektronischen Geräte oder die angeschlossenen Peripheriegeräte nicht speziell für Kinder konzipiert und für diese bestimmt sind, wie speziell konzipierte Personalcomputer, Tastaturen, Joysticks oder Lenkräder,
+- 14. elektronische Geräte wie Personalcomputer und Spielkonsolen zum Zugriff auf interaktive Software und angeschlossene Peripheriegeräte, sofern die elektronischen Geräte oder die angeschlossenen Peripheriegeräte nicht speziell für Kinder konzipiert und für diese bestimmt sind und für sich allein bereits einen Spielwert haben, wie speziell konzipierte Personalcomputer, Tastaturen, Joysticks oder Lenkräder,
 - 15. interaktive Software für Freizeit und Unterhaltung wie Computerspiele und ihre Speichermedien (etwa CDs),
 - 16. Schnuller,
 - 17. Leuchten, die von Kindern für Spielzeug gehalten werden können,
 - 18. elektrische Transformatoren für Spielzeug,
-- 19. Mode-Accessoires für Kinder, die nicht als Spielzeug gedacht sind.
+- 19. Mode-Accessoires für Kinder, die nicht für den Gebrauch beim Spielen gedacht sind.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40147229","since":"2013-01-29","amended_by":"BGBl. II Nr. 38/2013"} -->
+<!-- {"label":"Anl. 2","id":"NOR40172518","since":"2015-07-10","amended_by":"BGBl. II Nr. 195/2015"} -->
 
 **Anlage 2**
 **Besondere Sicherheitsanforderungen**
-I. Physikalische und mechanische Eigenschaften
+**I. Physikalische und mechanische Eigenschaften**
 - 1. Spielzeug und Teile davon und bei befestigten Spielzeugen deren Befestigungen müssen die erforderliche mechanische Festigkeit und gegebenenfalls die erforderliche Standsicherheit besitzen, um Beanspruchungen bei ihrem Gebrauch standzuhalten, ohne dass durch Bruch oder Verformung das Risiko von Körperverletzungen entsteht.
 - 2. Zugängliche Ecken, vorstehende Teile, Seile, Kabel und Befestigungen eines Spielzeugs sind so zu gestalten und herzustellen, dass das Risiko von Verletzungen bei ihrer Berührung so gering wie möglich ist.
-- 3. Spielzeug ist so zu gestalten und herzustellen, dass es kein Risiko bzw. nur das geringstmögliche Risiko birgt, das grundsätzlich mit der Verwendung des Spielzeugs durch die Bewegung bestimmter Teile verbunden ist.
+- 3. Spielzeug ist so zu gestalten und herzustellen, dass es kein Risiko bzw. nur das geringstmögliche Risiko in sich birgt, das durch die Bewegung seiner Teile verursacht wird.
 - 4. a) Spielzeuge und Teile davon müssen das Risiko der Strangulation ausschließen.
   - b) Spielzeuge und Teile davon müssen das Risiko des Erstickens ausschließen, das durch eine Unterbrechung des Atemluftstroms durch eine Blockierung der Atemwege außerhalb des Mund- und Nasenraums entsteht.
   - c) Spielzeuge und Teile davon dürfen keine Abmessungen aufweisen, die das Risiko des Erstickens durch eine Unterbrechung des Atemluftstroms durch Blockierung der inneren Atemwege durch Gegenstände beinhalten, die sich in Mund oder Rachen verklemmen oder am Eingang zu den unteren Atemwegen stecken bleiben.
@@ -256,17 +256,17 @@ I. Physikalische und mechanische Eigenschaften
   - e) Bei der Verpackung, in der Spielzeug in den Einzelhandel gelangt, muss das Risiko der Strangulation oder des Erstickens durch eine Blockierung der Atemwege außerhalb des Mund- und Nasenraums ausgeschlossen sein.
   - f) In Lebensmitteln enthaltenes Spielzeug oder zusammen mit einem Lebensmittel angebotenes Spielzeug muss mit einer eigenen Verpackung versehen sein. Diese Verpackung muss in ihrem Lieferzustand so groß sein, dass sie nicht verschluckt und/oder eingeatmet werden kann.
   - g) Spielzeugverpackungen gemäß lit. e und f, die kugelförmig, eiförmig oder ellipsenförmig sind, sowie abnehmbare Teile solcher Verpackungen oder von zylinderförmigen Spielzeugverpackungen mit abgerundeten Enden müssen solche Abmessungen aufweisen, dass es nicht zu einer Blockierung der Atemwege kommen kann, indem sie sich in Mund oder Rachen verklemmen oder am Eingang zu den unteren Atemwegen stecken bleiben.
-  - h) Spielzeug, das mit einem Lebensmittel so verbunden ist, dass das Lebensmittel erst verzehrt werden muss, damit das Spielzeug zugänglich wird, ist verboten. Teile von Spielzeug, die unmittelbar an einem Lebensmittel angebracht sind, müssen die in den lit. c und d genannten Anforderungen erfüllen.
+  - h) Spielzeug, das mit einem Lebensmittel fest auf eine Weise verbunden ist, dass das Lebensmittel erst verzehrt werden muss, damit das Spielzeug zugänglich wird, ist verboten. Teile von Spielzeug, die auf andere Weise unmittelbar an einem Lebensmittel angebracht sind, müssen die in den lit. c und d genannten Anforderungen erfüllen.
 - 5. Wasserspielzeug ist so zu gestalten und herzustellen, dass das Risiko eines Nachlassens der Schwimmfähigkeit des Spielzeugs und des dem Kind gebotenen Halts bei der für das Spielzeug empfohlenen Benutzungsart so gering wie möglich ist.
 - 6. Spielzeug, zu dessen Innerem Zugang besteht und das somit einen geschlossenen Raum für den Benutzer bildet, muss einen Ausgang besitzen, den die vorgesehenen Benutzer leicht von innen öffnen können.
-- 7. Spielzeug, das seinen Benutzern Beweglichkeit verleiht, ist nach Möglichkeit mit dem Spielzeugtyp angepassten Bremsvorrichtungen zu versehen, die der Bewegungsenergie des Spielzeugs angemessen sind. Diese Vorrichtung muss von den Benutzern leicht und ohne das Risiko, dass sie durch Schleudern zu Fall kommen, oder ohne das Risiko sonstiger schädlicher Wirkungen für Benutzer oder Dritte, gebraucht werden können. Die bauartbedingte Höchstgeschwindigkeit von elektrisch angetriebenen Aufsitzfahrzeugen muss so beschränkt werden, dass das Verletzungsrisiko so gering wie möglich ist.
+- 7. Spielzeug, das seinen Benutzern Beweglichkeit verleiht, ist nach Möglichkeit mit dem Spielzeugtyp angepassten Bremsvorrichtungen zu versehen, die der Bewegungsenergie des Spielzeugs angemessen sind. Diese Vorrichtung muss von den Benutzern leicht und ohne das Risiko, dass sie durch Schleudern zu Fall kommen, oder ohne Verletzungsrisiken für Benutzer oder Dritte, gebraucht werden können. Die bauartbedingte Höchstgeschwindigkeit von elektrisch angetriebenen Aufsitzfahrzeugen muss so beschränkt werden, dass das Verletzungsrisiko so gering wie möglich ist.
 - 8. Form und Aufbau von Projektilen und die Bewegungsenergie, die diese beim Abschuss durch ein hierfür vorgesehenes Spielzeug entfalten können, sind so zu wählen, dass für den Benutzer des Spielzeugs oder für Dritte unter Berücksichtigung der Art des Spielzeugs keine Verletzungsgefahr besteht.
 - 9. Spielzeug ist so herzustellen, dass
   - a) die höchste und niedrigste Temperatur, die von allen zugänglichen Außenseiten erreicht wird, bei Berührung keine Verletzung verursacht, und
-  - b) Flüssigkeiten, Dämpfe und Gase in dem Spielzeug keine so hohen Temperaturen oder Drücke erreichen, dass bei ihrem Entweichen – soweit dieses Entweichen für das ordnungsgemäße Funktionieren des Spielzeugs unerlässlich ist – Verbrennungen oder sonstige Körperschäden verursacht werden können.
+  - b) Flüssigkeiten und Gase in dem Spielzeug keine so hohen Temperaturen oder Drücke erreichen, dass bei ihrem Entweichen – soweit dieses Entweichen für das ordnungsgemäße Funktionieren des Spielzeugs unerlässlich ist – Verbrennungen, Verbrühungen oder sonstige Körperschäden verursacht werden können.
 - 10. Spielzeug, das dafür konzipiert ist, ein Geräusch abzugeben, ist in Bezug auf die Höchstwerte der durch dieses Spielzeug verursachten Impulsgeräusche und Dauergeräusche so zu gestalten und herzustellen, dass das Geräusch dem Gehör von Kindern nicht schadet.
 - 11. Aktivitätsspielzeug ist so herzustellen, dass das Risiko des Quetschens oder Einklemmens von Körperteilen oder des Einklemmens von Kleidungsstücken sowie das Risiko von Stürzen und Stößen und das Risiko des Ertrinkens so gering wie möglich gehalten wird. Insbesondere ist jede Oberfläche eines derartigen Spielzeugs, auf der ein Kind oder mehrere Kinder spielen können, so zu gestalten, dass sie das Gewicht dieser Kinder tragen kann.
-II. Entzündbarkeit
+**II. Entzündbarkeit**
 - 1. Spielzeug darf in der Umgebung des Kindes keinen gefährlichen entzündbaren Gegenstand darstellen. Es muss daher aus Materialien bestehen, die eine oder mehrere der folgenden Bedingungen erfüllen:
   - a) Sie fangen bei direkter Einwirkung einer Flamme, eines Funkens oder einer anderen möglichen Zündquelle kein Feuer.
   - b) Sie sind schwer entzündbar (d. h. die Flamme erlischt, sobald die Entzündungsursache nicht mehr besteht).
@@ -278,11 +278,11 @@ II. Entzündbarkeit
   - a) die in vermischtem Zustand entweder durch chemische Reaktionen oder Erhitzung explodieren können;
   - b) die durch Vermischung mit oxidierenden (brandfördernden) Stoffen explodieren können oder
   - c) die flüchtige und an der Luft entzündbare Verbindungen enthalten, die ein entzündbares oder explosives Gemisch mit Luft bilden können.
-III. Chemische Eigenschaften
-- 1. Spielzeug ist so zu gestalten und herzustellen, dass es bei Gebrauch gemäß § 3 Abs. 1 Z 1 die menschliche Gesundheit im Fall der Exposition gegenüber den chemischen Stoffen oder Gemischen, aus denen es besteht, nicht schädigen kann. Spielzeug muss den einschlägigen Rechtsvorschriften für bestimmte Gruppen von Erzeugnissen bzw. über Einschränkungen für bestimmte Stoffe und Gemische entsprechen.
+**III. Chemische Eigenschaften**
+- 1. Spielzeug ist so zu gestalten und herzustellen, dass bei Gebrauch gemäß § 3 Abs. 1 Z 1 kein Risiko einer Beeinträchtigung der menschlichen Gesundheit im Fall der Exposition gegenüber den chemischen Stoffen oder Gemischen, aus denen es zusammengesetzt ist oder die es enthält, besteht. Spielzeug muss den einschlägigen Rechtsvorschriften für bestimmte Gruppen von Erzeugnissen bzw. über Einschränkungen für bestimmte Stoffe und Gemische entsprechen.
 - 2. Spielzeug, bei dem es sich selbst um Stoffe oder Gemische handelt, muss auch
   - a) der Chemikalienverordnung 1999 – ChemV, BGBl. II Nr. 81/2000, zuletzt geändert durch BGBl. II Nr. 393/2008,
-  - b) dem Chemikaliengesetz 1996 – ChemG 1996, BGBl. I Nr. 53/1997, zuletzt geändert durch BGBl. I Nr. 7/2012, und
+  - b) dem Chemikaliengesetz 1996 – ChemG 1996, BGBl. I Nr. 53/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2013, und
   - c) der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. Nr. L 353 vom 31. Dezember 2008 in der jeweils geltenden Fassung, – soweit anwendbar – in Bezug auf die Einstufung, Verpackung und Kennzeichnung bestimmter Stoffe und Gemische
 entsprechen.
 - 3. Unbeschadet der geltenden Einschränkungen gemäß Z 1 zweiter Satz dürfen Stoffe, die gemäß der Verordnung (EG) Nr. 1272/2008 als karzinogen, mutagen oder reproduktionstoxisch (CMR) der Kategorie 1A, 1B oder 2 eingestuft wurden, in Spielzeug, in Spielzeugkomponenten oder in auf Grund ihrer Mikrostruktur unterscheidbaren Spielzeugkomponenten nicht verwendet werden.
@@ -297,7 +297,7 @@ entsprechen.
 - 6. Die Z 3, 4 und 5 gelten nicht für Nickel in rostfreiem Stahl.
 - 7. Die Z 3, 4 und 5 gelten nicht für Materialien, die die in Anhang C festgelegten spezifischen Grenzwerte einhalten, oder bis solche Bestimmungen festgelegt wurden, jedoch nicht länger als bis zum 20. Juli 2017 für Materialien, die durch die Bestimmungen für Materialien, die mit Lebensmitteln in Berührung kommen, gemäß der Verordnung (EG) Nr. 1935/2004 über Materialien und Gegenstände, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen und zur Aufhebung der Richtlinien 80/590/EWG und 89/109/EWG, ABl. Nr. L 338 vom 13. November 2004 in der jeweils geltenden Fassung, und den damit in Zusammenhang stehenden speziellen Maßnahmen für besondere Materialien abgedeckt werden und diesen entsprechen.
 - 8. Unbeschadet der Anwendung der Z 3 und 4 dürfen Nitrosamine und nitrosierbare Stoffe nicht in Spielzeug verwendet werden, das zur Verwendung durch Kinder unter 36 Monaten bestimmt ist, oder in Spielzeug, das in den Mund gesteckt werden soll, wenn die Migration der Stoffe 0,05 mg/kg für Nitrosamine und 1 mg/kg für nitrosierbare Stoffe entspricht oder diesen Gehalt überschreitet.
-- 9. Kosmetikspielzeug wie Puppenschminke muss hinsichtlich der Zusammensetzung und Etikettierung der Kosmetikverordnung, BGBl. II Nr. 375/1999, zuletzt geändert durch BGBl. II Nr. 291/2010, und der Kosmetikkennzeichnungsverordnung, BGBl. Nr. 891/1993, zuletzt geändert durch BGBl. II Nr. 28/2005, entsprechen.
+- 9. Kosmetikspielzeug wie Spiel-Kosmetik für Puppen muss hinsichtlich der Zusammensetzung und Etikettierung der Verordnung (EG) Nr. 1223/2009 über kosmetische Mittel (ABl. Nr. L 342 vom 22. Dezember 2009) entsprechen.
 - 10. Spielzeug darf keinen der folgenden allergenen Duftstoffe enthalten:
 | Nr. | Bezeichnung des allergenen Duftstoffs | CAS-Nummer |
 | (1) | Alantwurzelöl (Inula helenium) | 97676-35-2 |
@@ -378,7 +378,7 @@ Ferner müssen die Bezeichnungen der folgenden allergenen Duftstoffe auf dem Spi
 | Aluminium | 5 625 | 1 406 | 70 000 |
 | Antimon | 45 | 11,3 | 560 |
 | Arsen | 3,8 | 0,9 | 47 |
-| Barium | 4 500 | 1 125 | 56 000 |
+| Barium | 1500 | 375 | 18750 |
 | Bor | 1 200 | 300 | 15 000 |
 | Cadmium | 1,3 | 0,3 | 17 |
 | Chrom (III) | 37,5 | 9,4 | 460 |
@@ -395,32 +395,32 @@ Ferner müssen die Bezeichnungen der folgenden allergenen Duftstoffe auf dem Spi
 | Organozinnverbindungen | 0,9 | 0,2 | 12 |
 | Zink | 3 750 | 938 | 46 000 |
 Diese Grenzwerte gelten nicht für Spielzeug oder Spielzeugbestandteile, das/die beim Gebrauch gemäß § 3 Abs. 1 Z 1 durch seine/ihre Zugänglichkeit, seine/ihre Funktion, sein/ihr Volumen oder seine/ihre Masse jegliche Gefährdung durch Saugen, Lecken, Verschlucken oder längeren Hautkontakt eindeutig ausschließt/ ausschließen.
-IV. Elektrische Eigenschaften
+**IV. Elektrische Eigenschaften**
 - 1. Bei elektrischem Spielzeug darf die Nennspannung höchstens 24 Volt Gleichspannung oder die entsprechende Wechselspannung betragen, und an keinem zugänglichen Teil dürfen 24 Volt Gleichspannung oder die entsprechende Wechselspannung überschritten werden. Die innere Spannung darf 24 Volt Gleichspannung oder die entsprechende Wechselspannung nur dann überschreiten, wenn sichergestellt ist, dass die Kombination von Spannung und Stromstärke auch bei defektem Spielzeug kein Risiko bildet oder keinen schädlichen Stromschlag verursacht.
 - 2. Teile von Spielzeug, die mit einer Stromquelle verbunden sind, die einen Stromschlag verursachen kann, oder mit einer solchen in Berührung kommen können, sowie Kabel und andere Leiter, durch die diesen Teilen Strom zugeführt wird, müssen gut isoliert und mechanisch geschützt sein, um das Risiko eines Stromschlags auszuschließen.
 - 3. Elektrisches Spielzeug ist so zu gestalten und herzustellen, dass alle unmittelbar zugänglichen Außenflächen keine Temperaturen erreichen, die bei Berührung Verbrennungen verursachen.
 - 4. Bei voraussehbaren Fehlerzuständen muss Spielzeug Schutz vor elektrischen Gefahren bieten, die von einer Stromquelle ausgehen.
 - 5. Elektrisches Spielzeug muss angemessenen Schutz vor Brandgefahren bieten.
-- 6. Elektrisches Spielzeug ist so zu gestalten und herzustellen, dass elektrische, magnetische und elektromagnetische Felder und sonstige durch die Betriebsmittel erzeugte Strahlungen auf das für den Betrieb des Spielzeugs notwendige Maß beschränkt werden; ferner muss Spielzeug nach dem allgemein anerkannten Stand der Technik und den einschlägigen Rechtsvorschriften der Union sicher betrieben werden.
+- 6. Elektrisches Spielzeug ist so zu gestalten und herzustellen, dass elektrische, magnetische und elektromagnetische Felder und sonstige durch die Betriebsmittel erzeugte Strahlungen auf das für den Betrieb des Spielzeugs notwendige Maß beschränkt werden; ferner muss Spielzeug nach dem allgemein anerkannten Stand der Technik und den einschlägigen Maßnahmen der Union sicher betrieben werden.
 - 7. Spielzeug mit einem elektronischen Steuersystem ist so zu gestalten und herzustellen, dass es auch dann sicher betrieben werden kann, wenn es bei dem elektronischen System zu Störungen kommt oder wenn dieses wegen eines Defekts in ihm selbst oder auf Grund äußerer Einflüsse ausfällt.
 - 8. Spielzeug ist so zu gestalten und herzustellen, dass von ihm keine Gesundheitsgefahren oder Verletzungsrisiken für Augen oder Haut durch Laser, Leuchtdioden (LED) oder andere Arten von Strahlung ausgehen.
 - 9. Der Transformator für elektrisches Spielzeug darf keinen Bestandteil des Spielzeugs bilden.
-V. Hygiene
+**V. Hygiene**
 - 1. Spielzeug ist so zu gestalten und herzustellen, dass es die Anforderungen an Hygiene und Sauberkeit erfüllt, damit jegliches Infektions-, Krankheits- oder Kontaminationsrisiko vermieden wird.
 - 2. Spielzeug, das zur Verwendung durch Kinder unter 36 Monaten bestimmt ist, ist so zu gestalten und herzustellen, dass es gereinigt werden kann. Textilspielzeug muss zu diesem Zweck waschbar sein, es sei denn es enthält einen Mechanismus, der beschädigt werden könnte, wenn er eingeweicht wird. Das Spielzeug muss die Sicherheitsanforderungen auch nach der Reinigung gemäß dieser Ziffer und den Anweisungen des Herstellers erfüllen.
-VI. Radioaktivität
+**VI. Radioaktivität**
 Spielzeug muss allen einschlägigen im Rahmen von Kapitel III des Vertrags zur Gründung der Europäischen Atomgemeinschaft erlassenen Vorschriften entsprechen.
 **Anlage 2, Anhang A**
 **Liste der CMR-Stoffe und ihrer erlaubten Verwendungen gemäß Anlage 2 Teil III Z 4, 5 und 6**
 | Stoff | Einstufung | Erlaubte Verwendung |
-| Nickel | CMR 2 | aus nicht rostendem Stahl |
+| Nickel | CMR 2 | In Spielzeug und Spielzeugteilen aus nichtrostendem Stahl In Spielzeugteilen, die elektrischen Strom leiten sollen“ |
 **Anlage 2, Anhang B**
 **Einstufung von Stoffen und Gemischen**
 Wegen des Zeitplans für die Durchführung der Verordnung (EG) Nr. 1272/2008 bestehen gleichwertige Arten des Verweises auf eine bestimmte Einstufung, die zu verschiedenen Zeitpunkten zu benutzen sind.
 - 1. Kriterien für die Einstufung von Stoffen und Gemischen für die Zwecke von Anlage 2 Teil II Z 2
 - A. Kriterien, die vom 20. Juli 2011 bis zum 31. Mai 2015 gelten:
 Stoffe
-Der Stoff erfüllt die Kriterien für eine der folgenden in Anhang I der Verordnung (EG) Nr. 1272/2008 angeführten Gefahrenklassen oder -kategorien:
+Der Stoff erfüllt die Kriterien für eine der folgenden in Anhang I der Verordnung (EG) Nr. 1272/2008 angeführten Gefahrenklassen oder kategorien:
   - a) Gefahrenklassen 2.1 bis 2.4, 2.6 und 2.7, 2.8 Typen A und B, 2.9, 2.10, 2.12, 2.13 Kategorien 1 und 2, 2.14 Kategorien 1 und 2, 2.15 Typen A bis F;
   - b) Gefahrenklassen 3.1 bis 3.6, 3.7 Beeinträchtigung der Sexualfunktion und Fruchtbarkeit sowie der Entwicklung, 3.8 ausgenommen betäubende Wirkungen, 3.9 und 3.10;
   - c) Gefahrenklasse 4.1;
@@ -428,7 +428,7 @@ Der Stoff erfüllt die Kriterien für eine der folgenden in Anhang I der Verordn
 Gemische
 Das Gemisch ist gefährlich im Sinne der Chemikalienverordnung 1999.
 - B. Ab dem 1. Juni 2015 anwendbares Kriterium:
-Der Stoff oder das Gemisch erfüllt die Kriterien für eine der folgenden in Anhang I der Verordnung (EG) Nr. 1272/2008 angeführten Gefahrenklassen oder -kategorien:
+Der Stoff oder das Gemisch erfüllt die Kriterien für eine der folgenden in Anhang I der Verordnung (EG) Nr. 1272/2008 angeführten Gefahrenklassen oder kategorien:
   - a) Gefahrenklassen 2.1 bis 2.4, 2.6 und 2.7, 2.8 Typen A und B, 2.9, 2.10, 2.12, 2.13 Kategorien 1 und 2, 2.14 Kategorien 1 und 2, 2.15 Typen A bis F;
   - b) Gefahrenklassen 3.1 bis 3.6, 3.7 Beeinträchtigung der Sexualfunktion und Fruchtbarkeit sowie der Entwicklung, 3.8 ausgenommen betäubende Wirkungen, 3.9 und 3.10;
   - c) Gefahrenklasse 4.1;
@@ -455,6 +455,12 @@ Gemische
 Vom 20. Juli 2011 bis zum 31. Mai 2015 gilt Artikel 46 Absatz 3 der Richtlinie 2009/48/EG für Gemische, die auf Grund des Chemikaliengesetzes 1996 und der Chemikalienverordnung 1999 – soweit anwendbar – als CMR der Kategorie 1, 2 oder 3 eingestuft sind.
 Ab dem 1. Juni 2015 gilt Artikel 46 Absatz 3 der Richtlinie 2009/48/EG für Gemische, die auf Grund der Verordnung (EG) Nr. 1272/2008 als CMR der Kategorie 1A oder 1B oder 2 eingestuft sind.
 **Anlage 2, Anhang C**
+**Spezifische Grenzwerte für chemische Stoffe, die in Spielzeug verwendet werden, das zur Verwendung durch Kinder unter 36 Monaten bestimmt ist, bzw. in anderem Spielzeug, das dazu bestimmt ist, in den Mund genommen zu werden**
+| Stoff | CAS-Nummer | Grenzwert |
+| TCEP | 115-96-8 | 5 mg/kg (Gehaltsgrenzwert) |
+| TCPP | 13674-84-5 5 | 5 mg/kg (Gehaltsgrenzwert) |
+| TDCP | 13674-87-8 | 5 mg/kg (Gehaltsgrenzwert) |
+| Bisphenol A | 80-05-7 | 0,1 mg/l (Migrationsgrenzwert) entsprechend den Verfahren nach EN 71-10:2005 und EN 71-11:2005 |
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40129607","since":"2011-07-20"} -->
@@ -487,7 +493,7 @@ Die technischen Unterlagen gemäß § 12 umfassen insbesondere Folgendes, sofern
   - h) eine Kopie der EG-Baumusterprüfbescheinigung, eine Beschreibung der Mittel, mit denen der Hersteller die Übereinstimmung der Produktion mit der in der EG-Baumusterprüfbescheinigung beschriebenen Bauart gewährleistet, sowie eine Kopie der Unterlagen, die der Hersteller der Konformitätsbewertungsstelle übermittelt hat, falls der Hersteller gemäß § 11 Abs. 2 das Spielzeug dem Verfahren der EG-Baumusterprüfung unterzogen und das Verfahren der Konformität mit der Bauart durchlaufen hat.
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40129609","since":"2011-07-20"} -->
+<!-- {"label":"Anl. 5","id":"NOR40172519","since":"2015-07-10","amended_by":"BGBl. II Nr. 195/2015"} -->
 
 **Anlage 5**
 **Warnhinweise**
@@ -498,7 +504,7 @@ Die Benutzereinschränkungen gemäß § 13 Abs. 1 beinhalten wenigstens das Mind
 **Besondere Warnhinweise und Gebrauchsvorschriften für die Benutzung bestimmter Spielzeugkategorien**
 - 1. Spielzeug, das nicht zur Verwendung durch Kinder unter 36 Monaten bestimmt ist
 Spielzeug, das für Kinder unter 36 Monaten gefährlich sein könnte, muss einen Warnhinweis tragen, beispielsweise: „Nicht für Kinder unter 36 Monaten geeignet.“ oder „Nicht für Kinder unter drei Jahren geeignet.“ oder einen Warnhinweis in Form der folgenden Abbildung:
-/Dokumente/Bundesnormen/NOR40129609/image001.png
+/Dokumente/Bundesnormen/NOR40172519/image001.png
 Diese Warnhinweise müssen durch einen kurzen Hinweis – der auch aus der Gebrauchsanweisung hervorgehen kann – auf die besonderen Gefahren ergänzt werden, die diese Vorsichtsmaßregel erforderlich machen.
 Diese Nummer gilt nicht für Spielzeug, das auf Grund seiner Funktion, seiner Abmessungen, seiner Merkmale und Eigenschaften oder aus anderen zwingenden Gründen ganz offensichtlich nicht für Kinder unter 36 Monaten bestimmt sein kann.
 - 2. Aktivitätsspielzeug
@@ -511,7 +517,7 @@ Ihm muss darüber hinaus eine Gebrauchsanweisung beiliegen, die die Anweisungen 
 Unbeschadet der Anwendung der Bestimmungen, die in den geltenden Unionsvorschriften über die Einstufung, Verpackung und Kennzeichnung bestimmter Stoffe und Gemische vorgesehen sind, verweist die Gebrauchsanweisung für Spielzeug, das an sich gefährliche Stoffe oder Gemische enthält, auf den gefährlichen Charakter dieser Stoffe oder Gemische sowie auf die von dem Benutzer einzuhaltenden Vorsichtsmaßregeln, damit die mit dem Gebrauch des Spielzeugs verbundenen Gefahren, die je nach dessen Art kurz zu beschreiben sind, ausgeschaltet werden. Es werden auch die bei schweren Unfällen auf Grund der Verwendung dieser Spielzeugart erforderlichen Erste-Hilfe-Maßnahmen angeführt. Ferner ist darauf hinzuweisen, dass das Spielzeug außer Reichweite von Kindern unter einem bestimmten vom Hersteller festzulegenden Alter gehalten werden muss.
 Neben den in Absatz 1 vorgesehenen Angaben muss chemisches Spielzeug auf der Verpackung den folgenden Warnhinweis tragen:
 „Nicht geeignet für Kinder unter … Jahren.1 Benutzung unter Aufsicht von Erwachsenen.“
-Als chemisches Spielzeug gelten hauptsächlich: Kästen für chemische Versuche, Kästen für Kunststoff-Vergussarbeiten, Miniaturwerkstätten für Keramik-, Email- und photographische Arbeiten und vergleichbares Spielzeug, das zu einer chemischen Reaktion oder vergleichbaren Stoffänderung während des Gebrauchs führt.
+Als chemisches Spielzeug gelten insbesondere: Kästen für chemische Versuche, Kästen für Kunststoff-Vergussarbeiten, Miniaturwerkstätten für Keramik-, Email- und photographische Arbeiten und vergleichbares Spielzeug, das zu einer chemischen Reaktion oder vergleichbaren Stoffänderung während des Gebrauchs führt.
 - 5. Schlittschuhe, Rollschuhe, Inline-Skates, Skate-Boards, Roller und Spielzeugfahrräder für Kinder
 Werden diese Produkte als Spielzeug verkauft, so müssen sie folgenden Warnhinweis tragen:
 „Mit Schutzausrüstung zu benutzen. Nicht im Straßenverkehr zu verwenden.“
@@ -522,12 +528,12 @@ Wasserspielzeug muss folgenden Warnhinweis tragen:
 - 7. Spielzeug in Lebensmitteln
 In Lebensmitteln enthaltenes Spielzeug oder zusammen mit einem Lebensmittel angebotenes Spielzeug muss folgenden Warnhinweis tragen:
 „Enthält Spielzeug. Beaufsichtigung durch Erwachsene empfohlen.“
-- 8. Imitationen von Schutzmasken oder -helmen
-Imitationen von Schutzmasken oder -helmen müssen folgenden Warnhinweis tragen:
+- 8. Imitationen von Schutzmasken oder helmen
+Imitationen von Schutzmasken oder helmen müssen folgenden Warnhinweis tragen:
 „Dieses Spielzeug bietet keinen Schutz.“
 - 9. Spielzeug, das dazu bestimmt ist, mittels Schnüren, Bändern, elastischen Bändern oder Gurten an Wiegen, Kinderbetten oder Kinderwagen befestigt zu werden
 Spielzeug, das dazu bestimmt ist, mittels Schnüren, Bändern, elastischen Bändern oder Gurten an Wiegen, Kinderbetten oder Kinderwagen befestigt zu werden, trägt folgenden Warnhinweis auf der Verpackung, der auch dauerhaft an dem Spielzeug angebracht ist:
-„Um mögliche Verletzungen durch Verheddern zu verhindern, ist dieses Spielzeug zu entfernen, wenn das Kind beginnt, auf allen Vieren zu krabbeln.“
+„Um mögliche Verletzungen durch Verheddern zu verhindern, ist dieses Spielzeug zu entfernen, wenn das Kind beginnt zu versuchen, auf allen Vieren zu krabbeln.“
 - 10. Verpackung für Duftstoffe in Brettspielen für den Geruchssinn, Kosmetikkoffern und Spielen für den Geschmackssinn
 Die Verpackung von Duftstoffen in Brettspielen für den Geruchssinn, Kosmetikkoffern und Spielen für den Geschmackssinn, die die in den Nummern 41 bis 55 der Liste in Anlage 2 Teil III Z 10 erster Absatz angeführten Duftstoffe sowie die in den Nummern 1 bis 11 der Liste in Anlage 2 Teil III Z 10 dritter Absatz angeführten Duftstoffe enthalten, muss folgenden Warnhinweis tragen:
 „Enthält Duftstoffe, die Allergien auslösen können“.
