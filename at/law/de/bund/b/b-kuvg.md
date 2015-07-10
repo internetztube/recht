@@ -2877,6 +2877,12 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 - 2. rückwirkend mit 25. April 2014 § 239;
 - 3. rückwirkend mit 1. Jänner 2014 § 85 samt Überschrift.
 
+## § 241
+<!-- {"label":"§ 241","id":"NOR40172686","since":"2015-07-10","amended_by":"BGBl. I Nr. 79/2015"} -->
+
+**Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 79/2015**
+§ 241. Die §§ 2 Abs. 1 Z 5, 8 Abs. 4, 12 samt Überschrift, 15a Abs. 1 und 19 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2015 treten mit 1. Jänner 2017 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
