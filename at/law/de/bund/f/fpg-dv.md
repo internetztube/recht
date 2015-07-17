@@ -246,7 +246,7 @@ language_status: "official"
 § 20. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40170804","since":"2015-05-29","amended_by":"BGBl. II Nr. 143/2015"} -->
+<!-- {"label":"§ 21","id":"NOR40172704","since":"2015-07-17","amended_by":"BGBl. II Nr. 201/2015"} -->
 
 **Schlussbestimmung**
 § 21. (1) Diese Verordnung tritt mit 1. Jänner 2006 in Kraft.
@@ -262,6 +262,7 @@ außer Kraft.
 (7) § 8 Abs. 1a in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 68/2013, tritt mit Ablauf des 31. Dezember 2013 außer Kraft.
 (8) Die §§ 3, 6 Abs. 2 und 3, 7a samt Überschrift, 8, 9 Abs. 1, 9a samt Überschrift, 10 Abs. 2, 12 Abs. 1, 14, 16 und 19 Abs. 1 in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 497/2013, tritt mit 1. Jänner 2014 in Kraft.
 (9) § 9a Abs. 4 in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 143/2015, tritt mit Ablauf des Tages der Kundmachung in Kraft. § 9a Abs. 4 tritt mit Ablauf des 19. Juli 2015 außer Kraft.
+(10) §§ 9 Abs. 1, 9a Abs. 1 bis 3, 10 Abs. 1, 14 und 19 Abs. 2 in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 201/2015, treten mit 20. Juli 2015 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40129669","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
