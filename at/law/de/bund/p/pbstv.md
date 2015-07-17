@@ -72,7 +72,7 @@ pro Fahrzeugkombination.
 Dieser Kostenersatz ist von einem von der Behörde bestimmten Organ oder von einem Zollorgan einzuheben. Wird der Kostenersatz nicht ohne weiteres vom Lenker entrichtet, so ist der Kostenersatz von der Behörde vorzuschreiben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40129683","since":"2011-06-30","amended_by":"BGBl. II Nr. 207/2011"} -->
+<!-- {"label":"§ 3","id":"NOR40172663","since":"2015-07-17","amended_by":"BGBl. II Nr. 200/2015"} -->
 
 **2. Abschnitt**
 **Wiederkehrende Begutachtung**
@@ -84,17 +84,17 @@ Dieser Kostenersatz ist von einem von der Behörde bestimmten Organ oder von ein
 - 2. erfolgreicher Abschluss des Fachhochschul-Studienganges Fahrzeugtechnik und mindestens zweijährige fachliche Tätigkeit im Bereich der Fahrzeugtechnik;
 - 3. erfolgreich bestandene Reifeprüfung an einer österreichischen Höheren technischen und gewerblichen Lehranstalt mit schwerpunktmäßiger Ausbildung in dem Bereich Maschinenbau, Maschineningenieurwesen, Elektrotechnik oder Mechatronik oder im Ausland erfolgreich bestandene Prüfung, die diesen Abschlüssen auf Grund einer völkerrechtlichen Vereinbarung oder auf Grund einer Nostrifikation gleichwertig ist und jeweils mindestens zweijährige fachliche Tätigkeit im Bereich der Fahrzeugtechnik;
 - 4. erfolgreich abgelegte Meisterprüfung im Kraftfahrzeugtechniker- oder Kraftfahrzeugmechanikerhandwerk oder erfolgreiche Absolvierung der Fachschule für Maschinenbau – Kraftfahrzeugbau oder der Fachschule für Maschinen- und Kraftfahrzeugtechnik oder der Werkmeisterschule für Berufstätige für Maschinenbau-Kraftfahrzeugtechnik oder für die Begutachtung von
-  - a) Krafträdern bis 150 ccm Hubraum,
-  - b) Anhängern, deren höchstes zulässiges Gesamtgewicht 3 500 kg nicht überschreitet oder die landwirtschaftliche Anhänger sind,
+  - a) Krafträdern,
+  - b) Anhängern,
   - c) Zugmaschinen mit einer Bauartgeschwindigkeit von mehr als 25 km/h aber nicht mehr als 50 km/h,
   - d) landwirtschaftlichen selbstfahrenden Arbeitsmaschinen mit einer Bauartgeschwindigkeit von mehr als 30 km/h oder
   - e) Motorkarren mit einer Bauartgeschwindigkeit von mehr als 25 km/h
-die erfolgreich abgelegte Meisterprüfung in einem Gewerbe, das zur Reparatur dieser Fahrzeuge berechtigt, wie insbesondere das Gewerbe der Mechatroniker für Maschinen- und Fertigungstechnik und das Gewerbe Metalltechnik- und Maschinenbau hinsichtlich lit. a, das Karosseriebauergewerbe und das Gewerbe Karosseriebauer einschließlich Karosseriespengler und Karosserielackierer hinsichtlich lit. b oder das Gewerbe der Fahrzeugfertiger oder Fahrzeugbautechniker hinsichtlich Anhängern, deren höchstes zulässiges Gesamtgewicht 3 500 kg nicht überschreitet oder das Gewerbe Metalltechnik für Land- und Baumaschinen oder das Landmaschinenmechanikergewerbe hinsichtlich lit. b bis e;
+die erfolgreich abgelegte Meisterprüfung in einem Gewerbe, das zur Reparatur dieser Fahrzeuge berechtigt, wie insbesondere das Gewerbe der Mechatroniker für Maschinen- und Fertigungstechnik und das Gewerbe Metalltechnik für Metall- und Maschinenbau hinsichtlich lit. a, das Gewerbe Metalltechnik für Land- und Baumaschinen oder das Landmaschinenmechanikergewerbe hinsichtlich lit. b bis e, oder das Gewerbe Metalltechnik für Schmiede und Fahrzeugbau und das Gewerbe Karosseriebau- und Karosserielackiertechniker hinsichtlich der lit. b;
 - 5. erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf
   - a) Kraftfahrzeugtechniker oder Kraftfahrzeugmechaniker und eine mindestens zweijährige fachliche Tätigkeit als Kraftfahrzeugtechniker oder Kraftfahrzeugmechaniker in einem zur wiederkehrenden Begutachtung ermächtigten Unternehmen oder
   - b) Landmaschinentechniker oder Landmaschinenmechaniker für die Begutachtung von den in Z 4 lit. b bis e angeführten Fahrzeugen und mindestens zweijährige fachliche Tätigkeit als Landmaschinentechniker oder Landmaschinenmechaniker in einem zur wiederkehrenden Begutachtung ermächtigten Unternehmen oder
-  - c) Karosseriebautechniker oder Karosseur für die Begutachtung von den in Z 4 lit. b angeführten Fahrzeugen und mindestens zweijährige fachliche Tätigkeit als Karosseriebautechniker oder Karosseur in einem zur wiederkehrenden Begutachtung ermächtigten Unternehmen oder
-  - d) Fahrzeugfertiger oder Fahrzeugbautechniker für die Begutachtung von Anhängern, deren höchstes zulässiges Gesamtgewicht 3 500 kg nicht überschreitet und mindestens zweijährige fachliche Tätigkeit als Fahrzeugfertiger oder Fahrzeugbautechniker in einem zur wiederkehrenden Begutachtung ermächtigten Unternehmen;
+  - c) Karosseriebau- und Karosserielackiertechniker für die Begutachtung von Anhängern und mindestens zweijährige fachliche Tätigkeit als Karosseriebau- und Karosserielackiertechniker in einem zur wiederkehrenden Begutachtung ermächtigten Unternehmen oder
+  - d) Metalltechniker für Schmiede und Fahrzeugbau für die Begutachtung von Anhängern und mindestens zweijährige fachliche Tätigkeit als Metalltechniker für Schmiede und Fahrzeugbau in einem zur wiederkehrenden Begutachtung ermächtigten Unternehmen;
 - 6. Eintragung in eine Liste allgemein beeideter und gerichtlich zertifizierter Sachverständiger für das Kraftfahrwesen, und zwar für kraftfahrtechnische Angelegenheiten;
 - 7. Die Voraussetzungen der Z 4 und 5 gelten auch dann als erfüllt, wenn den darin geforderten Abschlüssen entsprechende Qualifikationen im Ausland erworben wurden, die gemäß §§ 373c oder 373d der Gewerbeordnung 1994 anerkannt bzw. gleichgehalten oder gemäß § 27a Abs. 1 oder 2 des Berufsausbildungsgesetzes gleichgehalten wurden.
 (3) Die zur Durchführung der wiederkehrenden Begutachtung geeigneten Personen müssen die dem jeweiligen Stand der Technik entsprechenden Sachkenntnisse sowie ein ausreichendes Wissen über die rechtlichen Grundlagen im Zusammenhang mit der Durchführung der wiederkehrenden Begutachtung besitzen. Darüber sind folgende Nachweise zu erbringen:
@@ -108,7 +108,7 @@ die erfolgreich abgelegte Meisterprüfung in einem Gewerbe, das zur Reparatur di
   - a) Ergänzungen zum Mängelkatalog und
   - b) praktische Übungen,
 sowie über den erfolgreichen Besuch eines Spezialkurses über Bremsanlagen von Schwerfahrzeugen durch einen Fahrzeug- oder Bremsenhersteller im Ausmaß von mindestens zwölf Stunden.
-Die Grundausbildung gemäß Z 1, die Schulung gemäß Z 2 sowie die Erweiterungsschulung gemäß Z 3 werden von der Bundeskammer der Architekten und Ingenieurkonsulenten, den gemäß § 57a Abs. 2 KFG 1967 ermächtigten Vereinen und den einschlägigen Fachorganisationen der Wirtschaftskammer Österreich in Abstimmung mit dem zuständigen Landeshauptmann durchgeführt. Die Kursunterlagen zu den in Z 1 bis 3 genannten Schulungen - mit Ausnahme jener der Fahrzeug- und Bremsenhersteller - sind vom Bundesminister für Verkehr, Innovation und Technologie zu approbieren. Der Landeshauptmann kann die ordnungsgemäße Durchführung der Schulungen stichprobenartig überwachen. Zu diesem Zweck sind ihm erforderlichenfalls die nötigen Auskünfte zu erteilen und Einblick in Unterlagen zu gewähren.
+Die Grundausbildung gemäß Z 1, die Schulung gemäß Z 2 sowie die Erweiterungsschulung gemäß Z 3 werden von der Bundeskammer der Architekten und Ingenieurkonsulenten, den gemäß § 57a Abs. 2 KFG 1967 ermächtigten Vereinen und den einschlägigen Fachorganisationen der Wirtschaftskammer Österreich in Abstimmung mit dem zuständigen Landeshauptmann durchgeführt. Die Kursunterlagen zu den in Z 1 bis 3 genannten Schulungen mit Ausnahme jener der Fahrzeug- und Bremsenhersteller sind vom Bundesminister für Verkehr, Innovation und Technologie zu approbieren. Der Landeshauptmann kann die ordnungsgemäße Durchführung der Schulungen stichprobenartig überwachen. Zu diesem Zweck sind ihm erforderlichenfalls die nötigen Auskünfte zu erteilen und Einblick in Unterlagen zu gewähren.
 (4) Zur Sicherstellung der periodischen Weiterbildung müssen die zur Durchführung der wiederkehrenden Begutachtung geeigneten Personen nach Absolvierung der jeweiligen Schulungen gemäß Abs. 3 mindestens alle drei Jahre an folgenden Kursen mit Erfolg teilnehmen:
 - 1. an einem Weiterbildungskurs über Neuerungen auf rechtlichem und technischem Gebiet der Fahrzeugkategorien, die begutachtet werden, im Ausmaß von acht Stunden, davon drei Stunden Recht, vier Stunden Technik einschließlich Mängelkatalog und eine Stunde elektronische Begutachtungsverwaltung, und
 - 2. bei Begutachtungen von Fahrzeugen mit einem höchsten zulässigen Gesamtgewicht von mehr als 3 500 kg und einer Bauartgeschwindigkeit von mehr als 50 km/h zusätzlich an einem Spezialkurs über Bremsanlagen gemäß Abs. 3 Z 3 im Ausmaß von acht Stunden.
@@ -218,13 +218,13 @@ Diese Position ist nicht vorschriftsmäßig bzw. entspricht nicht dem genehmigte
 § 10a. Bei technischen Unterwegskontrollen gemäß § 58 Abs. 2a KFG 1967 sind einer, mehrere oder alle der im Prüfbericht gemäß Anlage 6a vorgesehenen Prüfpunkte zu überprüfen. Die Zuordnung und Beurteilung festgestellter Mängel richtet sich nach § 10. Das Ergebnis der Prüfung ist im Prüfbericht festzuhalten. Die Inhalte des Prüfberichtes müssen dem Muster der Anlage 6a entsprechen. Werden bei der Überprüfung der Abgasemissionen oder der Bremsanlage auch Messungen durchgeführt, so sind auch die Messergebnisse im Prüfbericht festzuhalten. Die für die technischen Unterwegskontrollen eingesetzten Prüforgane müssen mindestens die persönlichen Voraussetzungen des § 3 für die geeigneten Personen erfüllen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40116766","since":"2010-03-12","amended_by":"BGBl. II Nr. 83/2010"} -->
+<!-- {"label":"§ 11","id":"NOR40172668","since":"2015-07-17","amended_by":"BGBl. II Nr. 200/2015"} -->
 
 **4. Abschnitt**
 **Prüfung von Fahrtschreibern oder Kontrollgeräten und Geschwindigkeitsbegrenzern**
 **Prüfung von Fahrtschreibern oder Kontrollgeräten**
 § 11. (1) Die Ermächtigung zur Prüfung von Fahrtschreibern gem. § 24 Abs. 5 KFG 1967 oder von Kontrollgeräten gemäß § 24 Abs. 7 KFG 1967 darf nur erteilt werden, wenn die Prüfstelle wenigstens über folgende Einrichtungen verfügt:
-- 1. geeigneter und in einem Mitgliedstaat der EU zur Eichung zugelassener Rollenprüfstand mit Anzeige der abgerollten Wegstrecke oder eine mindestens 20 m lange gerade und ebene Meßstrecke; der Rollenprüfstand muß durch einen vom Landeshauptmann anerkannten Betrieb für die Wartung und Kalibrierung von solchen Geräten, durch einen befugten Ziviltechniker oder eine staatlich autorisierte Prüf- oder Kalibrierstelle überprüft sein; die Überprüfung darf nicht mehr als zwei Jahre zurückliegen; die Aufzeichnungen über die Kalibrierungen sind aufzubewahren und auf Verlangen der Ermächtigungsbehörde dieser vorzulegen,
+- 1. geeigneter und in einem Mitgliedstaat der EU zur Eichung zugelassener Rollenprüfstand mit Anzeige der abgerollten Wegstrecke oder eine mindestens 20 m lange gerade und ebene Meßstrecke; der Rollenprüfstand muß durch einen befugten Ziviltechniker oder eine staatlich autorisierte Prüf- oder Kalibrierstelle überprüft sein; die Überprüfung darf nicht mehr als zwei Jahre zurückliegen; die Aufzeichnungen über die Kalibrierungen sind aufzubewahren und auf Verlangen der Ermächtigungsbehörde dieser vorzulegen,
 - 2. geeichte oder kalibrierte Prüfgeräte für den Fahrtschreiber/Kontrollgerät für die Geschwindigkeits- und Wegstreckenmessung sowie für den entsprechenden Aufschrieb,
 - 3. kalibriertes Messgerät für die Wegdrehzahl „w“ (Anzahl der Umdrehungen oder Impulse am Eingang der Fahrtschreiberanlage/Kontrollgeräteanlage auf einer Wegstrecke von 1 km),
 - 4. Auswertgerät mit Lupe für Schaublattprüfungen,
@@ -235,7 +235,7 @@ Diese Position ist nicht vorschriftsmäßig bzw. entspricht nicht dem genehmigte
 - 9. Werkzeuge und weitere Meßgeräte nach Angabe der Hersteller der zu prüfenden Fahrtschreibermarken,
 - 10. für die Prüfung von digitalen Kontrollgeräten zusätzlich über geeignete, vom Kontrollgerätehersteller freigegebene Hard- und Software zum Kalibrieren der digitalen Kontrollgeräte und zum Herunterladen und Speichern der erforderlichen Daten sowie über die dafür notwendigen adäquaten Schnittstellen.
 (2) Die für die ordnungsgemäße Durchführung der Prüfung geeigneten Personen müssen die hiefür erforderlichen Erfahrungen auf den Gebieten der Kraftfahrzeugtechnik, Elektronik und der Feinmechanik besitzen. Sie müssen nachweislich an einem mindestens zweitägigen Lehrgang (Aufbaulehrgang) eines Fahrtschreiber- oder Kontrollgeräteherstellers oder eines Herstellers von Prüfgeräten für Fahrtschreiber oder Kontrollgeräte mit Erfolg teilgenommen haben. Die für die ordnungsgemäße Durchführung der Prüfungen geeigneten Personen müssen nach dem Aufbaulehrgang mindestens alle zwei Jahre an einem mindestens eintägigen Lehrgang über Aufbau, Funktion und Prüfung von Fahrtschreibern/Kontrollgeräten (Fortbildungslehrgang) eines Fahrtschreiber- oder Kontrollgeräteherstellers oder eines Herstellers von Prüfgeräten für Fahrtschreiber oder Kontrollgeräte mit Erfolg teilnehmen. Darüber ist der Behörde auf Verlangen ein Nachweis vorzulegen. Als Stichtag für die Fortbildung gilt das Datum der Absolvierung des Aufbaulehrganges bzw. der letzten absolvierten Fortbildung. Wird bis zum Ablauf der Frist für die nächste fällige Fortbildung diese nicht absolviert, so darf diese Person bis zur Nachholung der Fortbildung noch für einen Zeitraum von vier Monaten als geeignete Person eingesetzt werden. Wird die erforderliche Fortbildung nicht innerhalb von weiteren zwei Jahren ab dem Zeitpunkt durchgeführt, bis zu dem die Person noch als geeignete Person tätig sein durfte, so ist neuerlich der Aufbaulehrgang zu absolvieren.
-(2a) Die für die ordnungsgemäße Durchführung der Prüfung von digitalen Kontrollgeräten geeigneten Personen müssen zusätzlich zu den Anforderungen des Abs. 2 nachweislich an einem mindestens dreitägigen Lehrgang (Aufbaulehrgang) eines Herstellers von digitalen Kontrollgeräten mit Erfolg teilgenommen haben. Nach dem Aufbaulehrgang müssen sie mindestens alle zwei Jahre an einem mindestens eintägigen Lehrgang über Aufbau, Funktion und Prüfung von digitalen Kontrollgeräten (Fortbildungslehrgang) eines Herstellers von digitalen Kontrollgeräten mit Erfolg teilnehmen. Dieser Fortbildungslehrgang kann mit dem Fortbildungslehrgang gemäß Abs. 2 zu einem eintägigen Kontrollgerät-Fortbildungslehrgang zusammengezogen werden. Über die Teilnahme an den Fortbildungslehrgängen ist der Behörde auf Verlangen ein Nachweis vorzulegen. Die Regelungen des Abs. 2 hinsichtlich des Stichtages für die Fortbildungen, die Überziehungsmöglichkeit und die neuerliche Absolvierung des Aufbaulehrganges sind anzuwenden.
+(2a) Die für die ordnungsgemäße Durchführung der Prüfung von digitalen Kontrollgeräten geeigneten Personen müssen zusätzlich zu den Anforderungen des Abs. 2 nachweislich an einem mindestens dreitägigen Lehrgang (Aufbaulehrgang) eines Herstellers von digitalen Kontrollgeräten oder eines Herstellers von Prüfgeräten für Fahrtschreiber oder Kontrollgeräte mit Erfolg teilgenommen haben. Nach dem Aufbaulehrgang müssen sie mindestens alle zwei Jahre an einem mindestens eintägigen Lehrgang über Aufbau, Funktion und Prüfung von digitalen Kontrollgeräten (Fortbildungslehrgang) eines Herstellers von digitalen Kontrollgeräten oder eines Herstellers von Prüfgeräten für Fahrtschreiber oder Kontrollgeräte mit Erfolg teilnehmen. Dieser Fortbildungslehrgang kann mit dem Fortbildungslehrgang gemäß Abs. 2 zu einem eintägigen Kontrollgerät-Fortbildungslehrgang zusammengezogen werden. Über die Teilnahme an den Fortbildungslehrgängen ist der Behörde auf Verlangen ein Nachweis vorzulegen. Die Regelungen des Abs. 2 hinsichtlich des Stichtages für die Fortbildungen, die Überziehungsmöglichkeit und die neuerliche Absolvierung des Aufbaulehrganges sind anzuwenden.
 (3) Die Prüfung der Fahrtschreiberanlage gemäß § 24 Abs. 4 KFG 1967 bzw. des Kontrollgerätes gemäß § 24 Abs. 7 KFG 1967 hat jedenfalls zu umfassen:
 | 1. | Prüfung des Fahrtschreibers/Kontrollgerätes: |
 | Der Fahrtschreiber muss einer als eichfähig anerkannten Type angehören. |
@@ -243,13 +243,13 @@ Diese Position ist nicht vorschriftsmäßig bzw. entspricht nicht dem genehmigte
 | Das Vorhandensein des Einbauschildes und die Unversehrtheit der Plomben des Fahrtschreibers/Kontrollgerätes und der anderen Einbauteile sind zu überprüfen. |
 | 2. | Prüfung der Angleichung an das Kraftfahrzeug: |
 | 2.1 | mechanisch anzugleichende Fahrtschreiber/Kontrollgeräte: |
-| 2.1.1 | Gerätekonstante “k” (Anzahl der Umdrehungen oder Impulse am Eingang des Fahrtschreibers/Kontrollgerätes auf einer Wegstrecke von 1 km) des Fahrtschreibers/Kontrollgerätes feststellen, |
-| 2.1.2 | Bestimmung der Wegdrehzahl “w”, |
+| 2.1.1 | Gerätekonstante „k“ (Anzahl der Umdrehungen oder Impulse am Eingang des Fahrtschreibers/Kontrollgerätes auf einer Wegstrecke von 1 km) des Fahrtschreibers/Kontrollgerätes feststellen, |
+| 2.1.2 | Bestimmung der Wegdrehzahl „w“, |
 | 2.1.3 | Kontrolle der Übersetzung der Angleichgetriebe: |
-| Die Wegdrehzahl “w” muss an die Gerätekonstante “k” mit einer Abweichung von höchstens ±2 vH angeglichen sein. |
+| Die Wegdrehzahl „w“ muss an die Gerätekonstante „k“ mit einer Abweichung von höchstens ±2 vH angeglichen sein. |
 | 2.2 | elektronisch anzugleichende Fahrtschreiber/Kontrollgeräte: |
-| 2.2.1 | Bestimmung der Wegdrehzahl “w”, |
-| 2.2.2 | Die Gerätekonstante “k” muss an die Wegdrehzahl “w” mit einer Abweichung von höchstens ±2 vH angeglichen sein. |
+| 2.2.1 | Bestimmung der Wegdrehzahl „w“, |
+| 2.2.2 | Die Gerätekonstante „k“ muss an die Wegdrehzahl „w“ mit einer Abweichung von höchstens ±2 vH angeglichen sein. |
 | 3. | Bei der Prüfung nach Z 2 ist die Messung des Fahrzeuges wie folgt vorzunehmen: |
 | 3.1 | mit unbeladenem Fahrzeug in fahrbereitem Zustand nur mit einem Fahrer besetzt, |
 | 3.2 | verkehrssichere Fahrzeugreifen mit dem vom Fahrzeughersteller empfohlenen Innendruck, |
@@ -264,13 +264,13 @@ Diese Position ist nicht vorschriftsmäßig bzw. entspricht nicht dem genehmigte
 | 6.2 | Leitliniendiagramm aufzeichnen: kurzzeitiges Hochfahren bis zum Messbereichsendwert, nach etwa 60 Sekunden möglichst schneller Abfall der Geschwindigkeit bis zum Stillstand, wieder Hochfahren bis zum Messbereichsendwert, anschließend auf drei Geschwindigkeiten absenken, wobei auf jeder etwa 60 Sekunden zu verharren ist. Sofern der Fernschreiber/das Kontrollgerät mit einer Selbstdiagnose ausgerüstet ist, ist diese nach den Angaben des Herstellers zu überprüfen. |
 | 6.3 | Prüfschaublatt durch Auswertgerät mit Lupe kontrollieren, ob die Aufschriebe auf dem Schaublatt innerhalb der vom Hersteller des Fahrtschreibers/Kontrollgerätes festgelegten Grenzen liegen. |
 (3a) Die Prüfung des digitalen Kontrollgerätes gemäß § 24 Abs. 7 KFG 1967 hat jedenfalls zu umfassen:
-- - ordnungsgemäße Arbeitsweise des Kontrollgeräts, einschließlich der Funktion Datenspeicherung auf Kontrollgerätkarten,
-- - die Einhaltung der Bestimmungen gemäß der Verordnung (EWG) Nr. 3821/85 Anhang IB Kapitel III.2.1 und III.2.2 über die zulässigen Fehlergrenzen des Geräts in eingebautem Zustand,
-- - die Unversehrtheit der Plombierung des Geräts und der anderen Einbauteile,
-- - das Vorhandensein des Einbauschilds,
-- - das Vorhandensein des Prüfzeichens auf dem Kontrollgerät,
-- - die Reifengröße und der tatsächliche Reifenumfang,
-- - Prüfausdruck mittels des im Kontrollgerät eingebauten Druckers.
+- – ordnungsgemäße Arbeitsweise des Kontrollgeräts mit Download oder Ausdruck von Störungen und Ereignissen aus dem Massenspeicher einschließlich der Funktion Datenspeicherung auf Kontrollgerätkarten,
+- – die Einhaltung der Bestimmungen gemäß der Verordnung (EWG) Nr. 3821/85 Anhang IB Kapitel III.2.1 und III.2.2 über die zulässigen Fehlergrenzen des Geräts in eingebautem Zustand,
+- – die Unversehrtheit der Plombierung des Geräts und der anderen Einbauteile,
+- – das Vorhandensein des Einbauschilds,
+- – das Vorhandensein des Prüfzeichens auf dem Kontrollgerät,
+- – die Reifengröße und der tatsächliche Reifenumfang, ermittelt aus mindestens fünf Radumdrehungen oder mit einem gleichwertigen Messgerät,
+- – Prüfausdruck mittels des im Kontrollgerät eingebauten Druckers.
 Bestandteil dieser Überprüfungen muss eine Kalibrierung sein.
   - 1. Messung der Anzeigefehler:
     - 1.1 mit unbeladenem Fahrzeug im fahrbereiten Zustand nur mit einem Fahrer besetzt,
@@ -292,29 +292,30 @@ Bestandteil dieser Überprüfungen muss eine Kalibrierung sein.
   - 5. Kalibrierung:
 Bei der Kalibrierung müssen folgende Vorgänge ausgeführt werden:
     - 5.1 Koppelung des Weg- und/oder Geschwindigkeitsgebers mit der Fahrzeugeinheit,
-    - 5.2 digitale Angleichung der Konstante des Kontrollgerätes (k) an die Wegimpulszahl (w) des Fahrzeuges (Kraftfahrzeuge mit mehreren Hinterachsübersetzungen müssen mit einer Umschalteinrichtung ausgerüstet sein, durch die die verschiedenen Untersetzungsverhältnisse automatisch auf die Wegimpulszahl angebracht werden, für die das Gerät abgestimmt wurde),
-    - 5.3 Kontrolle und gegebenenfalls Einstellung der aktuellen Uhrzeit (UTC - Zeit), gegebenenfalls die Einstellung des aktuellen Kilometerstandes (Gerätetausch),
+    - 5.2 digitale Angleichung der Konstante des Kontrollgerätes (k) an die Wegimpulszahl (w) des Fahrzeuges erfolgt ohne Toleranz (Kraftfahrzeuge mit mehreren Hinterachsübersetzungen müssen mit einer Umschalteinrichtung ausgerüstet sein, durch die die verschiedenen Untersetzungsverhältnisse automatisch auf die Wegimpulszahl angebracht werden, für die das Gerät abgestimmt wurde),
+    - 5.3 Kontrolle und gegebenenfalls Einstellung der aktuellen Uhrzeit (UTC Zeit), gegebenenfalls die Einstellung des aktuellen Kilometerstandes (Gerätetausch),
     - 5.4 Aktualisierung der im Massenspeicher gespeicherten Kenndaten des Weg-, und/oder Geschwindigkeitsgebers,
     - 5.5 Kontrolle der Geschwindigkeitsgrenze.
 Bei Verwendung eines Adapters gemäß Verordnung (EWG) Nr. 3821/85 in der Fassung der Verordnung (EG) Nr. 68/2009, ABl. Nr. L 21 vom 14. Jänner 2009, S 3, sind zusätzlich die in Anlage 12 der Verordnung (EWG) Nr. 3821/85 in der Fassung der Verordnung (EG) Nr. 68/2009 vorgesehenen Prüfungen durchzuführen.
-(4) Nach jeder Prüfung des Fahrtschreibers oder des analogen/digitalen Kontrollgerätes ist ein Prüfnachweis gemäß Anlage 7, oder ein elektronischer Ausdruck, sofern dieser inhaltlich der Anlage 7 entspricht, auszustellen. Maßnahmen zur Verhinderung unerlaubter Eingriffe sind darin festzuhalten. Nach jeder Prüfung/Kalibrierung des digitalen Kontrollgeräts muss ein Ausdruck der technischen Daten mittels des Druckers am Kontrollgerät sowie ein Download der Werkstattkartendaten erstellt werden. Beim Austausch oder bei der Reparatur eines digitalen Kontrollgerätes, jedem möglichen und nicht möglichen Datendownload durch einen gemäß § 24 Abs. 5 KFG Ermächtigten, ist ein Downloadzertifikat gemäß Anlage 8 auszustellen.
+(4) Nach jeder Prüfung des Fahrtschreibers oder des analogen/digitalen Kontrollgerätes ist ein Prüfnachweis gemäß Anlage 7 oder ein elektronischer Ausdruck, sofern dieser inhaltlich der Anlage 7 entspricht, auszustellen. Maßnahmen zur Verhinderung unerlaubter Eingriffe sind darin festzuhalten. Vor und nach jeder Prüfung/Kalibrierung des digitalen Kontrollgeräts muss ein Ausdruck der technischen Daten mittels des Druckers am Kontrollgerät sowie nach der Prüfung/Kalibrierung ein Download der Werkstattkartendaten erstellt werden. Die Prüfung/Kalibrierung beinhaltet eine Probefahrt oder eine Fahrt mittels Rollenprüfstand; diese muss mittels Prüfdiagramm oder Tagesausdruck der Werkstattkarte dokumentiert werden. Beim Austausch oder bei der Reparatur eines digitalen Kontrollgerätes, jedem möglichen und nicht möglichen Datendownload durch einen gemäß § 24 Abs. 5 KFG Ermächtigten, ist ein Downloadzertifikat gemäß Anlage 8 auszustellen. Die gespeicherten Daten sind den Organen des Landeshauptmannes bei Revisionen zugänglich zu machen.
 (5) Fahrtschreiber/Kontrollgeräte sind nach jeder Prüfung mit einem leicht zugänglichen und gegen nachträgliche Abänderung gesicherten Einbauschild am Fahrtschreiber/Kontrollgerät zu versehen, welches gleichzeitig die Bescheinigung der Überprüfung darstellt. Bei Fahrtschreibern/Kontrollgeräten, auf denen die Anbringung nicht möglich oder die leichte Zugänglichkeit nicht gegeben ist, ist das Einbauschild an gut sichtbarer Stelle in der Nähe des Fahrtschreibers/Kontrollgerätes anzubringen und gegen nachträgliche Abänderung zu sichern. Das Einbauschild muss mindestens folgende Angaben aufweisen:
 - 1. Name, Anschrift oder Firmenzeichen des Ermächtigten mit Angabe des Plombierungszeichens,
-- 2. Wegimpulszahl des Kraftfahrzeuges in der Form “W= ... Imp/km” oder “W= ... U/km”,
-- 3. wirksamer Reifenumfang in der Form “l= ... mm”,
+- 2. Wegimpulszahl des Kraftfahrzeuges in der Form „W= ... Imp/km“ oder „W= ... U/km“,
+- 3. wirksamer Reifenumfang in der Form „l= ... mm“,
 - 4. Datum der Prüfung,
 - 5. die letzten acht Zeichen der Fahrgestellnummer,
 - 6. Gerätenummer des Fahrtschreibers/Kontrollgerätes.
 Das Einbauschild von digitalen Kontrollgeräten muss Anhang 1B der Verordnung (EWG) Nr. 3821/85 in der Fassung der Verordnung (EG) Nr. 68/2009, Randnummer 250, entsprechen. Zusätzlich ist die Gerätenummer des digitalen Kontrollgerätes auf dem Einbauschild anzugeben.
 (6) Die überprüfende Stelle hat ein Verzeichnis zu führen, in das jede durchgeführte Prüfung einzutragen ist und das jeweils mindestens folgende Angaben zu enthalten hat:
-- - Zulassungsbesitzer
-- - Hersteller des Kraftfahrzeuges
-- - die letzten acht Zeichen der Fahrgestellnummer
-- - Wegdrehzahl/Wegimpulszahl des Kraftfahrzeuges
-- - wirksamer Reifenumfang
-- - Datum der Prüfung
-- - Datum der Anbringung des Einbauschildes, sofern das Schild erneuert wird.
-Das Verzeichnis, der Ausdruck der technischen Daten mittels des im digitalen Kontrollgerät eingebauten Druckers und das Downloadzertifikat sind fünf Jahre ab der letzten Eintragung aufzubewahren und den zuständigen Organen auf Verlangen vorzulegen.
+- – Zulassungsbesitzer
+- – Hersteller des Kraftfahrzeuges
+- – die letzten acht Zeichen der Fahrgestellnummer
+- – Wegdrehzahl/Wegimpulszahl des Kraftfahrzeuges
+- – wirksamer Reifenumfang
+- – Datum der Prüfung
+- – Datum der Anbringung des Einbauschildes, sofern das Schild erneuert wird.
+Das Verzeichnis, der Prüfnachweis gemäß Anlage 7, schriftliche Begründung bei Plombentausch gemäß VO (EG) 1360/2002 Rn. 253, die Prüfdiagramme, die erstellten Ausdrucke der technischen Daten und des Tagesausdruckes der Werkstattkarte nach der Probefahrt mittels des im digitalen Kontrollgerät eingebauten Druckers, das Downloadzertifikat und die Audit/Revisionsberichte sind fünf Jahre, der Inspektionsbericht der Manipulationsprüfung und der Nachprüfungsbericht gemäß EU VO 165/2014 sind zwei Jahre ab der letzten Eintragung aufzubewahren und den zuständigen Organen auf Verlangen vorzulegen.
+(7) Werden bei technischen Unterwegskontrollen Verstöße gegen die Bestimmungen betreffend das Kontrollgerät festgestellt, so sind diese nach Maßgabe des Anhang III der Richtlinie 2006/22/EG, idF der Richtlinie 2009/5/EG zu beurteilen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40100084","since":"2008-07-09","amended_by":"BGBl. II Nr. 240/2008"} -->
@@ -362,7 +363,7 @@ Die für die ordnungsgemäße Durchführung der Prüfungen geeigneten Personen m
 (3) Der Landeshauptmann hat über alle Revisionen Aufzeichnungen zu führen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40148739","since":"2013-03-08","amended_by":"BGBl. II Nr. 70/2013"} -->
+<!-- {"label":"§ 16","id":"NOR40172669","since":"2015-07-17","amended_by":"BGBl. II Nr. 200/2015"} -->
 
 **6. Abschnitt**
 **Schlußbestimmungen**
@@ -393,13 +394,15 @@ Die für die ordnungsgemäße Durchführung der Prüfungen geeigneten Personen m
 Ab 1. Jänner 2010 ermächtigte Stellen dürfen Geräte gemäß Anlage 2a Z 5 nicht mehr verwenden. Ab 1. Jänner 2020 ist die Verwendung solcher Geräte gemäß Anlage 2a Z 5 generell nicht mehr zulässig.
 (10) § 11 Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 83/2010 gilt nicht für Einbauschilder, die bereits vor Inkrafttreten dieser Bestimmung am Fahrzeug angebracht worden sind.
 (11) Bis 30. September 2013 dürfen noch Begutachtungsformblätter ausgestellt werden, in denen die Reihenfolge und Bezeichnung der Prüfpositionen der Anlage 6 in der Fassung BGBl. II Nr. 207/2011 entspricht.
+(12) Bei den Plakettenherstellern am 20. Juli 2015 vorhandene Folien, die nicht § 7 Abs. 2 Z 3 in der Fassung der Verordnung BGBl. II Nr. 200/2015 entsprechen, dürfen noch bis spätestens 1. Jänner 2016 zur Herstellung von Begutachtungsplaketten verwendet werden. Diese Begutachtungsplaketten dürfen noch bis spätestens 1. Juni 2016 vertrieben, ausgefolgt und an Fahrzeugen angebracht werden.
+(13) Die ermächtigten Stellen müssen bis spätestens 1. August 2016 eine solche Programmversion im Sinne des § 5 Abs. 2 verwenden, die einen Zugriff auf das letzte abgeschlossene Gutachten im Zuge einer Nachprüfung gem. § 10 Abs. 3a ermöglicht.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40116768","since":"2010-03-12","amended_by":"BGBl. II Nr. 83/2010"} -->
+<!-- {"label":"§ 17","id":"NOR40172670","since":"2015-07-17","amended_by":"BGBl. II Nr. 200/2015"} -->
 
 **Inkrafttreten**
 § 17. (1) Diese Verordnung tritt mit Ablauf des Tages der Kundmachung, frühestens jedoch mit 1. März 1998 in Kraft.
-(2) Mit Inkrafttreten dieser Verordnung treten § 1d Abs. 2, 3 und 4, § 19c, § 19d Abs. 2 bis 7, § 19e sowie die §§ 26c und 28a einschließlich der Anlagen 3m, 4b, 4c, 4d und 4e der Kraftfahrgesetz-Durchführungsverordnung 1967, BGBl. Nr. 399, idF BGBl. II Nr. 427/1997 außer Kraft und in § 67 Abs. 1 Z 1.11.1 und Z 1.11.2 der Kraftfahrgesetz-Durchführungsverordnung 1967, BGBl. Nr. 399, idF BGBl. II Nr. 427/1997 entfällt jeweils die Wortfolge „gemäß § 19c Abs. 2”.
+(2) Mit Inkrafttreten dieser Verordnung treten § 1d Abs. 2, 3 und 4, § 19c, § 19d Abs. 2 bis 7, § 19e sowie die §§ 26c und 28a einschließlich der Anlagen 3m, 4b, 4c, 4d und 4e der Kraftfahrgesetz-Durchführungsverordnung 1967, BGBl. Nr. 399, idF BGBl. II Nr. 427/1997 außer Kraft und in § 67 Abs. 1 Z 1.11.1 und Z 1.11.2 der Kraftfahrgesetz-Durchführungsverordnung 1967, BGBl. Nr. 399, idF BGBl. II Nr. 427/1997 entfällt jeweils die Wortfolge „gemäß § 19c Abs. 2“.
 (3) § 3 Abs. 2 und Abs. 3, jeweils in der Fassung BGBl. II Nr. 165/2001, treten mit 1. Juli 2001 in Kraft.
 (4) § 2 Abs. 1 und § 2 Abs. 2 erster Satz, jeweils in der Fassung BGBl. II Nr. 165/2001, treten mit 1. Jänner 2002 in Kraft. § 8 Abs. 4, in der Fassung BGBl. II Nr. 165/2001, tritt hinsichtlich der Anhebung auf 20 S mit 1. Mai 2001 und hinsichtlich der Umstellung auf Euro mit 1. Jänner 2002 in Kraft.
 (5) Anlage 6 in der Fassung BGBl. II Nr. 101/2004 tritt mit 1. März 2004 in Kraft. § 3 Abs. 1a in der Fassung BGBl. II Nr. 101/2004 tritt mit 1. Juli 2004 in Kraft.
@@ -409,6 +412,10 @@ Ab 1. Jänner 2010 ermächtigte Stellen dürfen Geräte gemäß Anlage 2a Z 5 ni
 - 3. Anlage 2a in der Fassung der Verordnung BGBl. II Nr. 240/2008 mit 1. Jänner 2009,
 - 4. Anlage 6 Prüfnummer 8.2.2. Position c.5 tritt mit 31. Dezember 2008 außer Kraft.
 (7) § 2 in der Fassung der Verordnung BGBl. II Nr. 83/2010 tritt mit 1. April 2010 in Kraft.
+(8) Die Änderungen durch die Verordnung, BGBl. II Nr. 200/2015 treten wie folgt in Kraft:
+- 1. § 3 Abs. 2 Z 4 und Z 5 lit. c und d, § 11 Abs. 1 Z 1, 2a, 3a, 3a Z 5.2, 4, 6 und 7 und Anlage 7 jeweils in der Fassung der Verordnung BGBl. II Nr. 200/2015 mit Ablauf des Tages der Kundmachung;
+- 2. § 7 Abs. 2 Z 3, § 8 Abs. 4 und Anlage 6 jeweils in der Fassung der Verordnung BGBl. II Nr. 200/2015 mit 20. Juli 2015;
+- 3. § 10 Abs. 3a in der Fassung der Verordnung BGBl. II Nr. 200/2015 mit 1. Februar 2016.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40100088","since":"2008-10-01","amended_by":"BGBl. II Nr. 240/2008"} -->
@@ -1631,10 +1638,10 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 (Anm.: Anlage 6a ist als PDF dokumentiert.)
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR12158746","since":"1998-03-13"} -->
+<!-- {"label":"Anl. 7","id":"NOR40172672","since":"2015-07-17","amended_by":"BGBl. II Nr. 200/2015"} -->
 
 **Anlage 7**
-**(§ 11 Abs. 4, § 13 Abs. 3)**
+**Prüfnachweis gemäß §§ 24, 24a KFG 1967**
 (Anm.: Anlage 7 ist als PDF dokumetiert.)
 
 ## Anl. 8
