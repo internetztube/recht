@@ -72,32 +72,44 @@ Auskunftsbegehren und Amtshandlungen nach diesem Abschnitt sind von Landes- und 
 Ziel dieses Abschnitts ist die Erleichterung der Weiterverwendung von Dokumenten öffentlicher Stellen, insbesondere um dadurch die Erstellung neuer Informationsprodukte und Informationsdienste zu fördern.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40007563","since":"2007-03-01"} -->
+<!-- {"label":"§ 8","id":"LBG40017145","since":"2015-07-18","amended_by":"LGBl. Nr. 31/2015"} -->
 
 **§ 8**
 **Sachlicher Geltungsbereich**
-(1) Dieser Abschnitt regelt den rechtlichen Rahmen für die kommerzielle und nicht kommerzielle Weiterverwendung von im Besitz öffentlicher Stellen gemäß § 10 Abs. 1 befindlichen und in ihrem öffentlichen Auftrag erstellten Dokumenten, sofern sie diese zur Weiterverwendung bereitstellen.
+(1) Dieser Abschnitt regelt den rechtlichen Rahmen für die kommerzielle und nicht kommerzielle Weiterverwendung von im Besitz öffentlicher Stellen gemäß § 10 Abs. 1 befindlichen und in ihrem öffentlichen Auftrag erstellten Dokumenten.
 (2) Rechtsvorschriften, die den Zugang zu Dokumenten öffentlicher Stellen regeln, werden durch diesen Abschnitt nicht berührt.
-(3) Die Bestimmungen des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, zuletzt geändert durch das Gesetz BGBl. I Nr. 13/2005, des Burgenländischen Datenschutzgesetzes, LGBl. Nr. 87/2005, sowie gesetzliche Verschwiegenheitspflichten werden durch diesen Abschnitt nicht berührt.
+(3) Die Bestimmungen des Datenschutzgesetzes 2000 - DSG 2000, BGBl. I Nr. 165/1999, in der Fassung des Gesetzes BGBl. I Nr. 83/2013, des Burgenländischen Datenschutzgesetzes, LGBl. Nr. 87/2005, sowie gesetzliche Verschwiegenheitspflichten werden durch diesen Abschnitt nicht berührt.
+
+## § 8a
+<!-- {"label":"§ 8a","id":"LBG40017156","since":"2015-07-18","amended_by":"LGBl. Nr. 31/2015"} -->
+
+**§ 8a**
+**Allgemeiner Grundsatz**
+(1) Dokumente, die dem Geltungsbereich dieses Abschnitts unterliegen, können - unbeschadet Abs. 2 - gemäß den §§ 13 bis 18 für kommerzielle und nicht kommerzielle Zwecke weiterverwendet werden.
+(2) Dokumente, an denen Bibliotheken, einschließlich Hochschulbibliotheken, Museen und Archive Rechte des geistigen Eigentums innehaben, können gemäß den §§ 13 bis 18 für kommerzielle und nicht kommerzielle Zwecke weiterverwendet werden, sofern sie zur Weiterverwendung bereitgestellt werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40007564","since":"2007-03-01"} -->
+<!-- {"label":"§ 9","id":"LBG40017146","since":"2015-07-18","amended_by":"LGBl. Nr. 31/2015"} -->
 
 **§ 9**
 **Ausnahmen vom sachlichen Geltungsbereich**
 (1) Dieser Abschnitt gilt nicht für Dokumente,
-- 1. deren Erstellung nicht unter den öffentlichen Auftrag der betreffenden öffentlichen Stelle fällt;
+- 1. deren Erstellung
+  - a) nicht unter den gesetzlich oder durch andere verbindliche Rechtsvorschriften festgelegten öffentlichen Auftrag der betreffenden öffentlichen Stelle fällt, oder, in Ermangelung solcher Rechtsvorschriften,
+  - b) nicht unter den durch allgemeine Verwaltungspraxis festgelegten öffentlichen Auftrag fällt, vorausgesetzt, dass der Umfang der öffentlichen Aufträge transparent ist und regelmäßig überprüft wird;
 - 2. die, insbesondere aus Gründen der nationalen Sicherheit, der umfassenden Landesverteidigung, der öffentlichen Sicherheit oder weil sie Geschäfts- oder Betriebsgeheimnisse enthalten oder sonst der Vertraulichkeit unterliegen, nicht zugänglich sind;
-- 3. die nur bei Nachweis eines besonderen Interesses zugänglich sind;
+- 3. zu denen der Zugang nach den Rechtsvorschriften, die den Zugang zu Dokumenten öffentlicher Stellen regeln, eingeschränkt ist, einschließlich der Dokumente, die nur bei Nachweis eines besonderen Interesses zugänglich sind;
+- 3a. die nach den Rechtsvorschriften, die den Zugang zu Dokumenten öffentlicher Stellen regeln, aus Gründen des Schutzes personenbezogener Daten nicht oder nur eingeschränkt zugänglich sind, und Teile von Dokumenten, die nach diesen Regelungen zugänglich sind, wenn sie personenbezogene Daten enthalten, deren Weiterverwendung gesetzlich nicht mit dem Recht über den Schutz natürlicher Personen in Bezug auf die Verarbeitung personenbezogener Daten vereinbar ist;
 - 4. die geistiges Eigentum Dritter sind;
 - 5. die von gewerblichen Schutzrechten erfasst werden;
 - 6. die im Besitz öffentlich-rechtlicher Rundfunkanstalten und ihrer Zweigstellen oder anderer Stellen und deren Zweigstellen sind und der Wahrnehmung eines öffentlichrechtlichen Sendeauftrags dienen;
-- 7. die im Besitz von Bildungs- und Forschungseinrichtungen wie Schulen, Hochschulen, Archiven, Bibliotheken und Forschungsinstituten sind und
-- 8. die im Besitz kultureller Einrichtungen wie Museen, Bibliotheken, Archiven, Orchestern, Opern und Theatern sind.
+- 7. die im Besitz von Bildungs- und Forschungseinrichtungen, ausgenommen Hochschulbibliotheken, sind;
+- 8. die im Besitz anderer kultureller Einrichtungen als Bibliotheken, Museen und Archiven sind.
+(1a) Dieser Abschnitt gilt nicht für Teile von Dokumenten, die lediglich Logos, Wappen und Insignien enthalten.
 (2) Für die Bearbeitung von Anträgen auf Weiterverwendung von in Abs. 1 Z 1 bis 5 genannten Dokumenten ist § 12 Abs. 3 Z 2 und 4 sowie Abs. 4 bis 6 anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40007565","since":"2007-03-01"} -->
+<!-- {"label":"§ 10","id":"LBG40017147","since":"2015-07-18","amended_by":"LGBl. Nr. 31/2015"} -->
 
 **§ 10**
 **Persönlicher Geltungsbereich**
@@ -109,12 +121,12 @@ Ziel dieses Abschnitts ist die Erleichterung der Weiterverwendung von Dokumenten
   - a) zu dem besonderen Zweck gegründet wurden, im Allgemeininteresse liegende Aufgaben zu erfüllen, die nicht gewerblicher Art sind, und
   - b) zumindest teilrechtsfähig sind und
   - c) überwiegend vom Land, von einer Gemeinde, von anderen Einrichtungen auf landesgesetzlicher Grundlage oder von sonstigen öffentlichen Stellen (Art. 2 Z 1 der Richtlinie 2003/98/EG über die Weiterverwendung von Informationen des öffentlichen Sektors, ABl. Nr. L 345 vom 31. 12. 2003 S. 90) finanziert werden oder hinsichtlich ihrer Leitung der Aufsicht durch diese unterliegen oder deren Verwaltungs-, Leitungs- oder Aufsichtsorgan mehrheitlich aus Mitgliedern besteht, die vom Land, von einer Gemeinde, von anderen Einrichtungen auf landesgesetzlicher Grundlage oder von sonstigen öffentlichen Stellen (Art. 2 Z 1 der Richtlinie 2003/98/EG) ernannt worden sind und
-  - d) keine Unternehmungen im Sinne der Art. 127 Abs. 3 oder 127a Abs. 3 des Bundes-Verfassungsgesetzes (B-VG), BGBl. Nr. 1/1930, zuletzt geändert durch das Gesetz BGBl. I Nr. 121/2005, sind;
+  - d) keine Unternehmungen im Sinne der Art. 127 Abs. 3 oder 127a Abs. 3 des Bundes-Verfassungsgesetzes - B-VG, BGBl. Nr. 1/1930, in der Fassung des Gesetzes BGBl. I Nr. 102/2014, sind;
 - 5. Verbände, die sich überwiegend aus zwei oder mehreren öffentlichen Stellen gemäß Z 1 bis 4 zusammensetzen.
 (2) Die Vollziehung dieses Abschnitts ist insoweit im eigenen Wirkungsbereich der Gemeinden und anderer Einrichtungen der Selbstverwaltung zu besorgen, als sie gesetzlich übertragene Aufgaben im eigenen Wirkungsbereich wahrnehmen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40007566","since":"2007-03-01"} -->
+<!-- {"label":"§ 11","id":"LBG40017148","since":"2015-07-18","amended_by":"LGBl. Nr. 31/2015"} -->
 
 **§ 11**
 **Begriffsbestimmungen**
@@ -124,10 +136,18 @@ jeder Inhalt unabhängig von der Form des Datenträgers (auf Papier oder in elek
 - 2. „Dokument, das sich im Besitz einer öffentlichen Stelle befindet“:
 ein Dokument, für das die öffentliche Stelle berechtigt ist, die Weiterverwendung zu genehmigen;
 - 3. „Weiterverwendung“:
-die Nutzung von Dokumenten, die im Besitz öffentlicher Stellen sind, durch Rechtsträger für kommerzielle und nichtkommerzielle Zwecke, die sich von dem ursprünglichen Zweck des öffentlichen Auftrags, in dessen Rahmen die Dokumente erstellt wurden, unterscheiden. Der Austausch von Dokumenten zwischen öffentlichen Stellen im Sinne des Art. 2 Z 1 der Richtlinie 2003/98/EG ausschließlich im Rahmen der Erfüllung ihres öffentlichen Auftrags stellt keine Weiterverwendung dar.
+die Nutzung von Dokumenten, die im Besitz öffentlicher Stellen sind, durch Rechtsträger für kommerzielle und nichtkommerzielle Zwecke, die sich von dem ursprünglichen Zweck des öffentlichen Auftrags, in dessen Rahmen die Dokumente erstellt wurden, unterscheiden. Der Austausch von Dokumenten zwischen öffentlichen Stellen im Sinne des Art. 2 Z 1 der Richtlinie 2003/98/EG ausschließlich im Rahmen der Erfüllung ihres öffentlichen Auftrags stellt keine Weiterverwendung dar;
+- 4. „maschinenlesbares Format“:
+ein Dateiformat, das so strukturiert ist, dass Softwareanwendungen konkrete Daten, einschließlich einzelner Sachverhaltsdarstellungen und deren interner Struktur, leicht identifizieren, erkennen und extrahieren können;
+- 5. „offenes Format“:
+ein Dateiformat, das plattformunabhängig ist und der Öffentlichkeit ohne Einschränkungen, die der Weiterverwendung von Dokumenten hinderlich wären, zugänglich gemacht wird;
+- 6. „formeller, offener Standard“:
+ein schriftlich niedergelegter Standard, in dem die Anforderungen für die Sicherstellung der Interoperabilität der Software niedergelegt sind;
+- 7. „Hochschule“:
+eine öffentliche Stelle, die postsekundäre Bildungsgänge anbietet, die zu einem akademischen Grad führen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40007567","since":"2007-03-01"} -->
+<!-- {"label":"§ 12","id":"LBG40017149","since":"2015-07-18","amended_by":"LGBl. Nr. 31/2015"} -->
 
 **§ 12**
 **Anträge auf Weiterverwendung und ihre Bearbeitung**
@@ -138,26 +158,31 @@ die Nutzung von Dokumenten, die im Besitz öffentlicher Stellen sind, durch Rech
 - 2. die beantragten Dokumente teilweise zur Weiterverwendung bereitzustellen und der Antragstellerin oder dem Antragsteller schriftlich unter Angabe der Gründe mitzuteilen, dass seinem Antrag teilweise nicht entsprochen wird oder
 - 3. ein endgültiges Vertragsangebot zu unterbreiten, falls für die Weiterverwendung der beantragten Dokumente die Vereinbarung von Bedingungen gemäß § 15 Abs. 1 erforderlich ist oder
 - 4. der Antragstellerin oder dem Antragsteller schriftlich unter Angabe der Gründe mitzuteilen, dass seinem Antrag nicht entsprochen wird.
-(4) Stützt sich eine ablehnende Mitteilung gemäß Abs. 3 Z 2 oder Z 4 darauf, dass das beantragte Dokument geistiges Eigentum Dritter ist, hat die öffentliche Stelle auch auf die ihr bekannte Inhaberin oder auf den ihr bekannten Inhaber der Rechte oder ersatzweise auf diejenige oder denjenigen zu verweisen, von der oder dem sie das betreffende Material erhalten hat.
+(4) Stützt sich eine ablehnende Mitteilung gemäß Abs. 3 Z 2 oder Z 4 darauf, dass das beantragte Dokument geistiges Eigentum Dritter ist, hat die öffentliche Stelle auch auf die ihr bekannte Inhaberin oder auf den ihr bekannten Inhaber der Rechte oder ersatzweise auf diejenige oder denjenigen zu verweisen, von der oder dem sie das betreffende Material erhalten hat. Bibliotheken, einschließlich Hochschulbibliotheken, Museen und Archive sind nicht zur Verweisangabe verpflichtet.
 (5) Bei umfangreichen und komplexen Anträgen kann die in Abs. 3 genannte Frist um vier Wochen verlängert werden. In diesem Fall ist die Antragstellerin oder der Antragsteller von der Verlängerung der Frist sobald wie möglich, spätestens jedoch innerhalb von drei Wochen nach Einlangen des Antrags zu verständigen.
 (6) Für die Bearbeitung von Weiterverwendungsanträgen und die Bereitstellung der Dokumente zur Weiterverwendung haben sich die öffentlichen Stellen, soweit möglich und sinnvoll, elektronischer Mittel zu bedienen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40007568","since":"2007-03-01"} -->
+<!-- {"label":"§ 13","id":"LBG40017150","since":"2015-07-18","amended_by":"LGBl. Nr. 31/2015"} -->
 
 **§ 13**
 **Umfang der Bereitstellung**
-(1) Soweit öffentliche Stellen die Weiterverwendung der in ihrem Besitz befindlichen Dokumente genehmigen, haben sie diese in allen vorhandenen Formaten oder Sprachen, soweit möglich und sinnvoll in elektronischer Form, bereitzustellen. Öffentliche Stellen sind jedoch nach diesem Abschnitt nicht verpflichtet, Dokumente neu zu erstellen, anzupassen oder weiterzuentwickeln, um einem Begehren auf Weiterverwendung nachzukommen.
-(2) Werden Auszüge aus Dokumenten beantragt, müssen diese dann nicht bereitgestellt werden, wenn dies mit einem unverhältnismäßigen Aufwand verbunden ist, der über eine einfache Handhabung hinausgeht.
-(3) Öffentliche Stellen sind auf Grundlage dieses Abschnitts nicht verpflichtet, die Erstellung von Dokumenten bestimmter Art im Hinblick auf die Weiterverwendung solcher Dokumente fortzusetzen.
+(1) Öffentliche Stellen stellen Dokumente, die sich in ihrem Besitz befinden, in allen vorhandenen Formaten oder Sprachen und, soweit möglich und sinnvoll, in offenem und maschinenlesbarem Format zusammen mit den zugehörigen Metadaten bereit. Sowohl die Formate als auch die Metadaten sollten so weit wie möglich formellen, offenen Standards entsprechen.
+(2) Abs. 1 verpflichtet die öffentlichen Stellen nicht, Dokumente neu zu erstellen oder anzupassen oder Auszüge aus Dokumenten zur Verfügung zu stellen, um diesem Absatz nachzukommen, wenn dies mit einem unverhältnismäßigen Aufwand verbunden ist, der über eine einfache Bearbeitung hinausgeht.
+(3) Öffentliche Stellen sind auf Grundlage dieses Abschnitts nicht verpflichtet, die Erstellung und Speicherung von Dokumenten bestimmter Art im Hinblick auf die Weiterverwendung solcher Dokumente fortzusetzen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40007569","since":"2007-03-01"} -->
+<!-- {"label":"§ 14","id":"LBG40017151","since":"2015-07-18","amended_by":"LGBl. Nr. 31/2015"} -->
 
 **§ 14**
-**Entgelte und Abgabenbefreiung**
-(1) Sofern öffentliche Stellen für die Weiterverwendung der in ihrem Besitz befindlichen Dokumente Entgelte einheben, dürfen die Gesamteinnahmen aus der Bereitstellung von Dokumenten oder der Genehmigung ihrer Weiterverwendung die Kosten ihrer Erfassung, Erstellung, Reproduktion und Verbreitung zuzüglich einer angemessenen Gewinnspanne nicht übersteigen. Die Entgelte haben sich an den Kosten des entsprechenden Abrechnungszeitraumes zu orientieren und sind unter Bedachtnahme auf die für die betreffenden öffentlichen Stellen geltenden Buchführungsgrundsätze zu berechnen.
-(2) Unbeschadet des Abs. 1 sind in Angelegenheiten dieses Abschnitts keine landesgesetzlich geregelten Verwaltungsabgaben zu entrichten.
+**Grundsätze zur Entgeltsbemessung**
+(1) Werden Entgelte für die Weiterverwendung von Dokumenten erhoben, sind diese Entgelte auf die durch die Reproduktion, Bereitstellung und Weiterverbreitung verursachten Grenzkosten beschränkt.
+(2) Abs. 1 findet keine Anwendung auf
+- 1. öffentliche Stellen, deren Auftrag das Erzielen von Einnahmen erfordert, um einen wesentlichen Teil ihrer Kosten im Zusammenhang mit der Erfüllung ihrer öffentlichen Aufträge zu decken;
+- 2. im Ausnahmefall, Dokumente, für die die betreffende öffentliche Stelle ausreichend Einnahmen erzielen muss, um einen wesentlichen Teil der Kosten im Zusammenhang mit ihrer Erfassung, Erstellung, Reproduktion und Verbreitung zu decken. Diese Anforderungen werden gesetzlich oder durch andere verbindliche Rechtsvorschriften oder, bei Fehlen solcher Rechtsvorschriften, im Einklang mit der allgemeinen Verwaltungspraxis festgelegt;
+- 3. Bibliotheken, einschließlich Hochschulbibliotheken, Museen und Archive.
+(3) In den in Abs. 2 Z 1 und 2 genannten Fällen berechnen die betreffenden öffentlichen Stellen die Gesamtentgelte nach objektiven, transparenten und nachprüfbaren Kriterien. Diese Kriterien werden gesetzlich oder durch andere verbindliche Rechtsvorschriften oder, bei Fehlen solcher Rechtsvorschriften, im Einklang mit der allgemeinen Verwaltungspraxis festgelegt. Die Gesamteinnahmen dieser Stellen aus der Bereitstellung von Dokumenten und der Gestattung ihrer Weiterverwendung im entsprechenden Abrechnungszeitraum dürfen die Kosten ihrer Erfassung, Erstellung, Reproduktion und Verbreitung zuzüglich einer angemessenen Gewinnspanne nicht übersteigen. Die Entgelte werden unter Beachtung der für die betreffenden öffentlichen Stellen geltenden Buchführungsgrundsätze berechnet.
+(4) Soweit die in Abs. 2 Z 3 genannten öffentlichen Stellen Entgelte erheben, dürfen die Gesamteinnahmen aus der Bereitstellung von Dokumenten und der Gestattung ihrer Weiterverwendung im entsprechenden Abrechnungszeitraum die Kosten ihrer Erfassung, Erstellung, Reproduktion, Verbreitung, Bewahrung und der Rechteklärung zuzüglich einer angemessenen Gewinnspanne nicht übersteigen. Die Entgelte werden unter Beachtung der für die betreffenden öffentlichen Stellen geltenden Buchführungsgrundsätze berechnet.
 
 ## § 15
 <!-- {"label":"§ 15","id":"LBG40007570","since":"2007-03-01"} -->
@@ -168,15 +193,16 @@ die Nutzung von Dokumenten, die im Besitz öffentlicher Stellen sind, durch Rech
 (2) Die Bedingungen gemäß Abs. 1 dürfen die Möglichkeiten der Weiterverwendung der beantragten Dokumente nicht unnötig einschränken und keine Behinderung des Wettbewerbs bewirken.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40007571","since":"2007-03-01"} -->
+<!-- {"label":"§ 16","id":"LBG40017152","since":"2015-07-18","amended_by":"LGBl. Nr. 31/2015"} -->
 
 **§ 16**
 **Transparenz und praktische Vorkehrungen**
-(1) Die für die Weiterverwendung von Dokumenten geltenden Standardentgelte und Standardbedingungen sind von den öffentlichen Stellen im Voraus festzulegen und in geeigneter Weise, soweit möglich und sinnvoll im Internet, zu veröffentlichen.
-(2) Auf Anfrage haben die öffentlichen Stellen die Berechnungsgrundlage für die veröffentlichten Entgelte sowie die Faktoren anzugeben, die bei der Berechnung der Entgelte in atypischen Fällen berücksichtigt werden.
-(3) Öffentliche Stellen haben praktische Vorkehrungen zur Erleichterung des Zugangs hinsichtlich jener Dokumente, die zur Weiterverwendung verfügbar sind, zu treffen, indem sie insbesondere
-- 1. Listen und Verzeichnisse über die wichtigsten in ihrem Besitz befindlichen, einer Weiterverwendung zugänglichen Dokumente führen und diese in geeigneter Weise, nach Möglichkeit im Internet, veröffentlichen;
-- 2. Auskunftspersonen und Informationsstellen benennen.
+(1) Die für die Weiterverwendung von Dokumenten geltenden Standardentgelte, deren Berechnungsgrundlage sowie die Bedingungen sind von den öffentlichen Stellen im Voraus festzulegen und in geeigneter Weise, soweit möglich und sinnvoll im Internet, zu veröffentlichen.
+(2) Sofern keine Standardentgelte festgesetzt sind, haben die öffentlichen Stellen die Faktoren bei der Berechnung der Entgelte im Voraus anzugeben. Auf Anfrage hat die öffentliche Stelle zusätzlich die Berechnungsweise dieser Entgelte in Bezug auf den spezifischen Antrag auf Weiterverwendung anzugeben.
+(3) Die in § 14 Abs. 2 Z 2 genannten Anforderungen werden im Voraus festgelegt. Soweit möglich und sinnvoll, werden sie im Internet veröffentlicht.
+(4) Öffentliche Stellen haben praktische Vorkehrungen zur Erleichterung der Suche hinsichtlich jener Dokumente, die zur Weiterverwendung verfügbar sind, zu treffen, etwa
+- 1. Bestandslisten der wichtigsten Dokumente mit zugehörigen Metadaten, die, soweit möglich und sinnvoll, online verfügbar sind und in einem maschinenlesbaren Format vorliegen, sowie Internet-Portale, die mit den Bestandslisten verknüpft sind. Soweit möglich, sorgen die öffentlichen Stellen dafür, dass eine sprachübergreifende Suche nach Dokumenten vorgenommen werden kann;
+- 2. Auskunftspersonen und Informationsstellen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"LBG40007572","since":"2007-03-01"} -->
@@ -188,13 +214,15 @@ die Nutzung von Dokumenten, die im Besitz öffentlicher Stellen sind, durch Rech
 (3) Sind im Besitz von öffentlichen Stellen befindliche Dokumente zur Weiterverwendung verfügbar, haben diese allen potenziellen Marktteilnehmerinnen und Marktteilnehmern offen zu stehen, selbst wenn diese Dokumente bereits von einer Marktteilnehmerin oder einem Marktteilnehmer bzw. von mehreren Marktteilnehmerinnen oder Marktteilnehmern als Grundlage für Mehrwertprodukte genutzt werden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40007573","since":"2007-03-01"} -->
+<!-- {"label":"§ 18","id":"LBG40017153","since":"2015-07-18","amended_by":"LGBl. Nr. 31/2015"} -->
 
 **§ 18**
 **Verbot von Ausschließlichkeitsvereinbarungen**
-(1) Verträge oder sonstige Vereinbarungen zwischen öffentlichen Stellen und Dritten, die ausschließliche Rechte hinsichtlich der Weiterverwendung der in den Geltungsbereich dieses Abschnitts fallenden Dokumente festlegen (Ausschließlichkeitsvereinbarungen), sind unzulässig.
-(2) Abs. 1 gilt nicht, wenn für die Bereitstellung eines Dienstes im öffentlichen Interesse die Einräumung eines ausschließlichen Rechts erforderlich ist. Der Grund für eine solche Ausschließlichkeitsvereinbarung ist regelmäßig, mindestens jedoch alle drei Jahre, zu überprüfen. In die Ausschließlichkeitsvereinbarung ist jedenfalls eine Bestimmung aufzunehmen, die der öffentlichen Stelle dann ein besonderes Kündigungsrecht sichert, wenn die regelmäßige Überprüfung ergibt, dass der die Ausschließlichkeitsvereinbarung rechtfertigende Grund nicht mehr vorliegt. Nach dem 31. Dezember 2003 getroffene Ausschließlichkeitsvereinbarungen müssen transparent sein und sind in geeigneter Weise, nach Möglichkeit im Internet, öffentlich bekannt zu machen.
-(3) Bestehende Ausschließlichkeitsvereinbarungen, die nicht unter die Ausnahmen des Abs. 2 erster Satz fallen, enden mit Vertragsablauf bzw. gelten spätestens mit Ablauf des 31. Dezember 2008 als aufgelöst.
+(1) Verträge oder sonstige Vereinbarungen zwischen öffentlichen Stellen und Dritten, welche ausschließliche Rechte hinsichtlich der Weiterverwendung der in den Geltungsbereich dieses Abschnitts fallenden Dokumente festlegen (Ausschließlichkeitsvereinbarungen), sind unzulässig.
+(2) Abs. 1 gilt nicht, wenn für die Bereitstellung eines Dienstes im öffentlichen Interesse die Einräumung eines ausschließlichen Rechtes erforderlich ist. Der Grund für eine solche Ausschließlichkeitsvereinbarung ist regelmäßig, mindestens jedoch alle drei Jahre, zu überprüfen. In die Ausschließlichkeitsvereinbarung ist jedenfalls eine Bestimmung aufzunehmen, die der öffentlichen Stelle dann ein besonderes Kündigungsrecht sichert, wenn die regelmäßige Überprüfung ergibt, dass der die Ausschließlichkeitsvereinbarung rechtfertigende Grund nicht mehr vorliegt. Die nach dem 31. Dezember 2003 getroffenen Ausschließlichkeitsvereinbarungen müssen transparent sein und sind in geeigneter Weise, nach Möglichkeit im Internet, öffentlich bekannt zu machen. Dieser Absatz gilt nicht für die Digitalisierung von Kulturbeständen.
+(3) Bezieht sich ein ausschließliches Recht auf die Digitalisierung von Kulturbeständen, darf es ungeachtet des Abs. 1 im Allgemeinen für höchstens zehn Jahre gewährt werden. Wird es für mehr als zehn Jahre gewährt, wird die Gewährungsdauer im elften Jahr und danach gegebenenfalls alle sieben Jahre überprüft. In die Ausschließlichkeitsvereinbarung ist jedenfalls eine Bestimmung aufzunehmen, die der öffentlichen Stelle dann ein besonderes Kündigungsrecht sichert, wenn die Überprüfung ergibt, dass der die Ausschließlichkeitsvereinbarung rechtfertigende Grund nicht mehr vorliegt. Die im ersten Satz genannten Vereinbarungen zur Gewährung ausschließlicher Rechte müssen transparent sein und öffentlich bekannt gemacht werden. Im Falle eines solchen ausschließlichen Rechtes ist der betreffenden öffentlichen Stelle im Rahmen der Vereinbarung eine Kopie der digitalisierten Kulturbestände unentgeltlich zur Verfügung zu stellen. Diese Kopie wird am Ende des Ausschließlichkeitszeitraums zur Weiterverwendung zur Verfügung gestellt.
+(4) Bestehende Ausschließlichkeitsvereinbarungen, die nicht unter die Ausnahmen des Abs. 2 erster Satz fallen, enden mit Vertragsablauf bzw. gelten spätestens mit Ablauf des 31. Dezember 2008 als aufgelöst.
+(5) Am 17. Juli 2013 bestehende Ausschließlichkeitsvereinbarungen, die nicht unter die Ausnahmen der Abs. 2 und 3 fallen, enden mit Vertragsablauf bzw. gelten spätestens mit Ablauf des 18. Juli 2043 als aufgelöst.
 
 ## § 19
 <!-- {"label":"§ 19","id":"LBG40015514","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
@@ -372,14 +400,14 @@ Bei der Wahrnehmung der Aufgaben der Landesstatistik sind folgende Grundsätze z
 Soweit in diesem Gesetz auf Bestimmungen anderer Landesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40007587","since":"2007-03-01"} -->
+<!-- {"label":"§ 32","id":"LBG40017154","since":"2015-07-18","amended_by":"LGBl. Nr. 31/2015"} -->
 
 **§ 32**
 **Umsetzungshinweis**
-Mit dem 2. Abschnitt dieses Gesetzes wird die Richtlinie 2003/98/EG über die Weiterverwendung von Informationen des öffentlichen Sektors, ABl. Nr. L 345 vom 31. 12. 2003 S. 90, umgesetzt.
+Mit dem 2. Abschnitt dieses Gesetzes wird die Richtlinie 2003/98/EG über die Weiterverwendung von Informationen des öffentlichen Sektors, ABl. Nr. L 345 vom 31.12.2003 S. 90, in der Fassung der Richtlinie 2013/37/EU, ABl. Nr. L 175 vom 27.06.2013 S. 1, umgesetzt.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40015516","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 33","id":"LBG40017155","since":"2015-07-18","amended_by":"LGBl. Nr. 31/2015"} -->
 
 **§ 33**
 **Inkrafttretensbestimmung**
@@ -387,3 +415,4 @@ Mit dem 2. Abschnitt dieses Gesetzes wird die Richtlinie 2003/98/EG über die We
 (2) Mit dem Inkrafttreten dieses Gesetzes tritt das Gesetz über die Auskunftspflicht der Organe des Landes, der Gemeinden, der Gemeindeverbände und der durch Landesgesetz geregelten Selbstverwaltungskörper (Bgld. Auskunftspflichtgesetz), LGBl. Nr. 3/1989, außer Kraft.
 (3) Nach dem Bgld. Auskunftspflichtgesetz, LGBl. Nr. 3/1989, anhängige Verfahren sind nach der bis zum Inkrafttreten dieses Gesetzes geltenden Rechtslage zu Ende zu führen.
 (4) § 19 Abs. 2, § 20 Abs. 1 und 4 sowie § 30 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfallen § 4 zweiter Satz, § 19 Abs. 3 und § 20 Abs. 5.
+(5) Die die §§ 8a, 13 und 14 betreffenden Einträge im Inhaltsverzeichnis, § 8 Abs. 1 und 3, §§ 8a, 9 Abs. 1 und 1a, § 10 Abs. 1, § 11 Z 3 bis 7, § 12 Abs. 4, §§ 13, 14, 16, 18 und 32 in der Fassung des Gesetzes LGBl. Nr. 31/2015 treten am 18. Juli 2015 in Kraft.
