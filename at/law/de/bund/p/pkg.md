@@ -558,7 +558,7 @@ für verletzt erkennen lassen, so hat er diese Tatsachen mit den erforderlichen 
 (4) Die Ansprüche aus diesen Vorschriften verjähren in fünf Jahren.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40163782","since":"2014-12-21","amended_by":"BGBl. I Nr. 70/2014"} -->
+<!-- {"label":"§ 23","id":"NOR40171774","since":"2015-07-20","amended_by":"BGBl. I Nr. 68/2015"} -->
 
 **Bewertungsregeln**
 § 23. (1) Die den Veranlagungs- und Risikogemeinschaften zugeordneten Vermögenswerte sind mit folgenden Werten anzusetzen:
@@ -571,7 +571,7 @@ für verletzt erkennen lassen, so hat er diese Tatsachen mit den erforderlichen 
   - a) Schuldverschreibungen des Bundes, eines Bundeslandes, eines anderen Mitgliedstaates, eines Gliedstaates eines anderen Mitgliedstaates, eines sonstigen Vollmitgliedstaates der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung (OECD) oder einer internationalen Organisation öffentlich rechtlichen Charakters, der ein oder mehrere Mitgliedstaaten angehören, und Wertpapiere, für deren Rückzahlung und Verzinsung der Bund, ein Bundesland, ein anderer Mitgliedstaat, ein Gliedstaat eines anderen Mitgliedstaates, ein sonstiger Vollmitgliedstaat der OECD oder eine internationale Organisation öffentlich rechtlichen Charakters, der ein oder mehrere Mitgliedstaaten angehören, haftet, und die Veranlagung gemäß Teil 3 Titel II Kapitel 2 der Verordnung (EU) Nr. 575/2013 mit einem Risikogewicht von höchstens 20 vH zu versehen wäre,
   - b) Schuldverschreibungen von Kreditinstituten, die gemäß Teil 3 Titel II Kapitel 2 der Verordnung (EU) Nr. 575/2013 mit einem Risikogewicht von höchstens 20 vH zu versehen wären, und Wertpapiere, für deren Rückzahlung und Verzinsung ein Kreditinstitut, das gemäß Teil 3 Titel II Kapitel 2 der Verordnung (EU) Nr. 575/2013 mit einem Risikogewicht von höchstens 20 vH zu versehen wäre, haftet,
   - c) corporate bonds, deren Bonität unter Beachtung der Anforderungen des § 25 Abs. 11 im Hinblick auf die Bezugnahme auf externe Ratings mit investment grade vergleichbar ist,
-mit einer festen Laufzeit, wenn sie auf Grund einer gesonderten Widmung dazu bestimmt sind bis zur Endfälligkeit gehalten zu werden, mit ihren fortgeführten Anschaffungskosten oder ihrem fortgeführten Tageswert zum Zeitpunkt der Widmung unter Verwendung der Effektivzinsmethode zu bewerten, wenn dies im Geschäftsplan für zulässig erklärt wurde. Für die direkt oder indirekt über Spezialfonds gewidmeten Wertpapiere ist anhand eines vorsichtigen Liquiditätsplans die Fähigkeit als Daueranlage darzulegen; es dürfen aber höchstens 25 vH gemäß lit. c und insgesamt höchstens 60 vH des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens gewidmet werden. Der FMA ist auf Verlangen nachzuweisen, dass die Fondsbestimmungen von Spezialfonds Regelungen über die gesonderte Widmung von bestimmten Schuldverschreibungen und über den laufenden Ausweis eines weiteren Rechenwertes unter Berücksichtigung der besonderen Bewertung enthalten. Über ein von der Pensionskasse als Daueranlage gewidmetes Wertpapier darf vor Endfälligkeit nur bei Vorliegen besonderer Umstände und mit Bewilligung der FMA verfügt werden. Im Nachweis gemäß § 25 Abs. 9 sind unter Beachtung der Anforderungen des § 25 Abs. 11 im Hinblick auf die Bezugnahme auf externe Ratings Kriterien festzulegen, nach denen bei einem Wertpapier die Widmung als Daueranlage aufzuheben und dieses gemäß Z 3 zu bewerten ist; eine nach diesen Kriterien durchgeführte Entwidmung bedarf keiner Zustimmung der FMA, ist dieser aber unverzüglich anzuzeigen. Eine Veräußerung von über Spezialfonds gesondert gewidmeten Schuldverschreibungen ist nur bei Vorliegen besonderer Umstände und mit Bewilligung der FMA zulässig. Die FMA hat in der Verordnung gemäß § 36 Abs. 2 den Ausweis der durch die HTM-Bewertung entstehenden stillen Lasten und stillen Reserven vorzuschreiben;
+mit einer festen Laufzeit, wenn sie auf Grund einer gesonderten Widmung dazu bestimmt sind bis zur Endfälligkeit gehalten zu werden, mit ihren fortgeführten Anschaffungskosten oder ihrem fortgeführten Tageswert zum Zeitpunkt der Widmung unter Verwendung der Effektivzinsmethode zu bewerten, wenn dies im Geschäftsplan für zulässig erklärt wurde. Für die direkt oder indirekt über Spezialfonds gewidmeten Wertpapiere ist anhand eines vorsichtigen Liquiditätsplans die Fähigkeit als Daueranlage darzulegen; es dürfen aber höchstens 25 vH gemäß lit. c und insgesamt höchstens 60 vH des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens gewidmet werden. Der FMA ist auf Verlangen nachzuweisen, dass die Fondsbestimmungen von Spezialfonds Regelungen über die gesonderte Widmung von bestimmten Schuldverschreibungen und über den laufenden Ausweis eines weiteren Rechenwertes unter Berücksichtigung der besonderen Bewertung enthalten. Über ein von der Pensionskasse als Daueranlage gewidmetes Wertpapier darf vor Endfälligkeit nur bei Vorliegen besonderer Umstände und mit Bewilligung der FMA verfügt werden. In den Leitlinien für das Risikomanagement sind unter Beachtung der Anforderungen des § 25 Abs. 11 im Hinblick auf die Bezugnahme auf externe Ratings Kriterien festzulegen, nach denen bei einem Wertpapier die Widmung als Daueranlage aufzuheben und dieses gemäß Z 3 zu bewerten ist; eine nach diesen Kriterien durchgeführte Entwidmung bedarf keiner Zustimmung der FMA, ist dieser aber unverzüglich anzuzeigen. Eine Veräußerung von über Spezialfonds gesondert gewidmeten Schuldverschreibungen ist nur bei Vorliegen besonderer Umstände und mit Bewilligung der FMA zulässig. Die FMA hat in der Verordnung gemäß § 36 Abs. 2 den Ausweis der durch die HTM-Bewertung entstehenden stillen Lasten und stillen Reserven vorzuschreiben;
 - 4. Anteilscheine von Investmentfonds gemäß § 3 Abs. 2 Z 30 InvFG 2011 sind mit dem Rückgabepreis im Sinne des § 55 Abs. 2 InvFG 2011 oder vergleichbarer Regelungen in den OECD-Mitgliedstaaten anzusetzen;
 - 4a. Anteilscheine von Immobilienfonds gemäß § 1 Abs. 1 und Immobilienspezialfonds gemäß § 1 Abs. 3 Immobilien-Investmentfondsgesetz, BGBl. I Nr. 80/2003 (ImmoInvFG) sowie von Immobilienfonds, die von einer Kapitalanlagegesellschaft mit Sitz im EWR verwaltet werden, sind mit dem Rückgabepreis im Sinne des § 11 Abs. 1 ImmoInvFG anzusetzen;
 - 4b. Anteile an einem Alternative Investmentfonds (AIF) sind mit dem Nettoinventarwert gemäß § 17 Alternative Investmentfonds Manager-Gesetz – AIFMG, BGBl. I Nr. 135/2013, anzusetzen;
@@ -629,7 +629,7 @@ Bedacht zu nehmen.
 nicht zulässig.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40163783","since":"2014-12-21","amended_by":"BGBl. I Nr. 70/2014"} -->
+<!-- {"label":"§ 25","id":"NOR40171498","since":"2015-07-20","amended_by":"BGBl. I Nr. 68/2015"} -->
 
 **Veranlagungsvorschriften**
 § 25. (1) Der Vorstand der Pensionskasse hat dafür Sorge zu tragen, dass die Veranlagung des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens durch Personen erfolgt, die dafür fachlich geeignet sind und die insbesondere in den Bereichen Portfoliomanagement, Risikomanagement sowie Asset-Liability-Management eine entsprechende Berufserfahrung nachweisen können und dass angemessene technische Ressourcen für das Risikomanagement zur Verfügung stehen. Die Veranlagung des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens hat nach dem allgemeinen Vorsichtsprinzip und unter Berücksichtigung der sonstigen Bestimmungen dieses Bundesgesetzes zu erfolgen und es ist dabei insbesondere Folgendes zu beachten:
@@ -663,14 +663,17 @@ Veranlagungen in Vermögenswerte, die nicht zum Handel an geregelten Märkten zu
 (8) Veranlagungen in Anteilscheine von Investmentfonds, Immobilienfonds und AIF sind entsprechend der tatsächlichen Gestionierung auf die Veranlagungskategorien gemäß Abs. 2 Z 1 bis 6 aufzuteilen. Abweichend von § 14 Abs. 1 sind § 80 Abs. 1 InvFG 2011 und § 4 Abs. 3 ImmoInvFG anwendbar. Für Vermögenswerte eines OGAW (§ 2 InvFG 2011), kann eine Durchrechnung in Bezug auf Abs. 7 unterbleiben, wenn
 - 1. in Anteilscheine dieses Investmentfonds im Ausmaß von höchstens 5 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens veranlagt wird oder
 - 2. Anteilscheine dieses Investmentfonds von einem anderen Investmentfonds im Ausmaß von höchstens 5 vH des Fondsvermögens dieses anderen Investmentfonds gehalten werden.
-(9) Die Pensionskasse hat für die Erfassung, Beurteilung, Steuerung und Überwachung der Risiken aus der Veranlagung ein Risikomanagement einzurichten, das der Art, dem Umfang und der Komplexität der Veranlagung angemessen ist. Die FMA hat durch Verordnung Mindeststandards für das Risikomanagement festzulegen; bei der Erlassung dieser Verordnung hat sie auf das volkswirtschaftliche Interesse an einem funktionierenden Pensionskassenwesen sowie auf die Interessen der Anwartschafts- und Leistungsberechtigten Bedacht zu nehmen. Mindeststandards sind insbesondere hinsichtlich
-- 1. Risikosteuerung,
-- 2. Risikostreuung,
-- 3. Risikoreduzierung,
-- 4. Asset-Liability-Management,
-- 5. Art und Inhalt des Nachweises der Pensionskasse, dass ihr Risikomanagement diesen Mindeststandards entspricht und
-- 6. der Frist, binnen der dieser Nachweis zu erbringen ist,
-festzulegen. Die FMA kann anordnen, dass dieser Nachweis in regelmäßigen Abständen erbracht werden muss.
+(9) Die Pensionskasse hat für die Erfassung, Beurteilung, Steuerung und Überwachung der Risiken aus der Veranlagung ein Risikomanagement einzurichten, das der Art, dem Umfang und der Komplexität der Veranlagung angemessen ist. Die Pensionskasse hat schriftliche Leitlinien für das Risikomanagement zu erstellen und zu implementieren, die bei wesentlichen Änderungen unverzüglich anzupassen und zumindest einmal jährlich zu überprüfen sind. Die FMA hat durch Verordnung Mindeststandards für das Risikomanagement festzulegen; bei der Erlassung dieser Verordnung hat sie auf das volkswirtschaftliche Interesse an einem funktionierenden Pensionskassenwesen sowie auf die Interessen der Anwartschafts- und Leistungsberechtigten Bedacht zu nehmen. Mindeststandards sind insbesondere hinsichtlich
+- 1. Risikomanagementprozess,
+- 2. Risikopolitik,
+- 3. Risikoanalyse und Risikobewertung,
+- 4. Risikosteuerung,
+- 5. Asset-Liability-Management,
+- 6. Risikoüberwachung,
+- 7. Risikodokumentation,
+- 8. Berichtswesen und
+- 9. Kriterien für die Aufhebung der Widmung von Wertpapieren als Daueranlage
+festzulegen.
 (10) Die FMA kann im Einzelfall mit Bescheid für die Veranlagung des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens
 - 1. im Hinblick auf Risikostreuung und Risikoreduzierung für
   - a) Veranlagungen gemäß Abs. 1 Z 6 und Abs. 2 Z 6 jeweils eine Obergrenze bis 20 vH,
@@ -761,11 +764,11 @@ Die Satzung kann darüber hinaus weitere Geschäfte der Zustimmung des Aufsichts
 (3) Die Einladungen zur Hauptversammlung sind mindestens zwei Wochen vor dem Stichtag gemäß Abs. 1, spätestens zwei Wochen vor der Hauptversammlung, im „Amtsblatt zur Wiener Zeitung“ bekanntzumachen. Ist eine Wahl der Vertreter der Anwartschafts- und Leistungsberechtigten in den Aufsichtsrat vorgesehen, ist dies in der Einladung zur Hauptversammlung bekanntzugeben. Darüber hinaus ist der jeweils zuständige Betriebsrat (§ 27 Abs. 5 Z 3) mindestens zwei Wochen vor dem Stichtag gemäß Abs. 1, spätestens aber zwei Wochen vor der Hauptversammlung schriftlich einzuladen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40080979","since":"2006-08-03","amended_by":"BGBl. I Nr. 134/2006"} -->
+<!-- {"label":"§ 30","id":"NOR40171499","since":"2015-07-20","amended_by":"BGBl. I Nr. 68/2015"} -->
 
 **Jahresabschluß und Rechenschaftsbericht**
 § 30. (1) Das Geschäftsjahr der Pensionskassen und der Veranlagungs- und Risikogemeinschaften ist das Kalenderjahr.
-(2) Für die Rechnungslegung der Pensionskassen gelten die Vorschriften des HGB, soweit dieses Bundesgesetz nichts anderes bestimmt.
+(2) Für die Rechnungslegung der Pensionskassen gelten die Vorschriften des Unternehmensgesetzbuches – UGB, dRGBl. S. 219/1897, soweit dieses Bundesgesetz nichts anderes bestimmt.
 (3) Neben der Bilanz und der Gewinn- und Verlustrechnung der Pensionskasse, in der die Vermögensgegenstände, Schulden, Erträge und Aufwendungen sämtlicher Veranlagungs- und Risikogemeinschaften einer Pensionskasse in zusammengefaßter Form enthalten sind, ist für jede Veranlagungs- und Risikogemeinschaft ein Rechenschaftsbericht aufzustellen. Der Rechenschaftsbericht ist vom Abschlußprüfer der Pensionskasse zu prüfen.
 (4) Die Bilanz sowie die Gewinn- und Verlustrechnung der Pensionskasse sind entsprechend der Gliederung der in der Anlage 1 enthaltenen Formblätter aufzustellen. Der Rechenschaftsbericht der Veranlagungs- und Risikogemeinschaft ist entsprechend der Gliederung der in der Anlage 2 enthaltenen Formblätter aufzustellen. Der Jahresabschluß und der Rechenschaftsbericht sind so rechtzeitig aufzustellen, daß die Vorlagefrist des § 30a Abs. 1 eingehalten wird. Die FMA kann durch Verordnung die Formblätter ändern, sofern geänderte Rechnungslegungsvorschriften oder die Interessen der Anwartschafts- und Leistungsberechtigten dies erfordern.
 (5) Die mit römischen Zahlen versehenen Posten der Bilanz, Gewinn- und Verlustrechnung sowie des Rechenschaftsberichtes sind auch anzuführen, wenn sie keinen Betrag ausweisen. Die Aufnahme weiterer, mit römischen Zahlen versehenen Posten ist nicht zulässig. Im Formblatt B der Anlage 2 brauchen die entsprechenden Beträge des vorangegangenen Geschäftsjahres nicht angegeben werden.
@@ -773,22 +776,22 @@ Die Satzung kann darüber hinaus weitere Geschäfte der Zustimmung des Aufsichts
 (7) Sind nach dem abschließenden Ergebnis der Prüfung des Rechenschaftsberichtes der Veranlagungs- und Risikogemeinschaft keine Einwendungen zu erheben, so hat der Abschlußprüfer dies durch folgenden Vermerk zu bestätigen: „Die Buchführung und der Abschluß entsprechen nach meiner/unserer pflichtgemäßen Prüfung den gesetzlichen Vorschriften. Der Rechenschaftsbericht vermittelt unter Beachtung der Grundsätze ordnungsgemäßer Buchführung ein möglichst getreues Bild der Lage der Veranlagungs- und Risikogemeinschaft.“
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40064726","since":"2005-09-24","amended_by":"BGBl. I Nr. 37/2005"} -->
+<!-- {"label":"§ 30a","id":"NOR40171500","since":"2015-07-20","amended_by":"BGBl. I Nr. 68/2015"} -->
 
 § 30a. (1) Der geprüfte Jahresabschluss der Pensionskasse, die geprüften Rechenschaftsberichte der Veranlagungs- und Risikogemeinschaften und der Prüfungsbericht über den Jahresabschluss und die Rechenschaftsberichte der Veranlagungs- und Risikogemeinschaften sind von der Pensionskasse längstens innerhalb von sechs Monaten nach Abschluss des Geschäftsjahres der FMA und der Oesterreichischen Nationalbank vorzulegen. Weiters haben die Pensionskassen der FMA längstens innerhalb von sechs Monaten nach Abschluss des Geschäftsjahres die Daten des Jahresabschlusses sowie der Rechenschaftsberichte der Veranlagungs- und Risikogemeinschaften auf elektronischen Datenträgen in standardisierter Form zu übermitteln. Die FMA kann für die elektronische Meldung mit Verordnung eine von der in den Anlagen 1 und 2 zu § 30 Abs. 4 vorgesehenen Gliederung abweichende Gliederung vorschreiben, wenn dies aus aufsichtsrechtlichen Gründen geboten ist; sie hat dabei auf das volkswirtschaftliche Interesse an der Funktionsfähigkeit der Pensionskassen Bedacht zu nehmen.
 (2) Die Rechenschaftsberichte der Veranlagungs- und Risikogemeinschaften sowie der Prüfungsbericht über die Rechenschaftsberichte der Veranlagungs- und Risikogemeinschaften sind den Mitgliedern des Aufsichtsrates der Pensionskasse unverzüglich zu übermitteln. Der Jahresabschluss sowie der Rechenschaftsbericht für die jeweilige Veranlagungs- und Risikogemeinschaft ist auf Verlangen den beitragleistenden Arbeitgebern, den Anwartschafts- und Leistungsberechtigten oder den zuständigen Betriebsräten unverzüglich zu übermitteln. Darüber hinaus bestehen keine Verpflichtungen zur Offenlegung oder Veröffentlichung der Rechenschaftsberichte.
 (3) Für die Offenlegung für Pensionskassen gilt folgendes:
 - 1. Die offenzulegende Bilanz braucht nur die mit Buchstaben und römischen Zahlen bezeichneten Posten zu enthalten und
-- 2. der offenzulegende Anhang braucht nur die Angaben gemäß § 222 Abs. 2, § 223 Abs. 1, 2 und 5, § 226 Abs. 1, § 236 Z 1 und 3 und § 239 Abs. 1 Z 1 und Abs. 2 HGB zu enthalten.
+- 2. der offenzulegende Anhang braucht nur die Angaben gemäß § 203 Abs. 5 letzter Satz, § 222 Abs. 2, § 223 Abs. 1, 2 und 5, § 226 Abs. 1, § 237 Abs. 1 Z 1 und 6, § 239 Abs. 1 Z 1 und Abs. 2 UGB zu enthalten.
 (4) Die Oesterreichische Nationalbank ist berechtigt, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist, von den Pensionskassen Auskünfte einzuholen und ihnen Termine, Form und Gliederung der von ihnen zu liefernden Ausweise vorzuschreiben und diese Daten anonymisiert statistisch zu verarbeiten. Falls die eingeholten Auskünfte oder Unterlagen keine ausreichenden Aufschlüsse zulassen, oder falls begründete Zweifel an der Richtigkeit oder Vollständigkeit der Auskünfte oder Unterlagen bestehen, ist die Oesterreichische Nationalbank berechtigt, entsprechende Erläuterungen oder Nachweise zu verlangen. Sie hat der FMA den jederzeitigen automationsunterstützten Zugriff auf die von ihr erhobenen und verarbeiteten Daten über Pensionskassen zu ermöglichen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40139495","since":"2013-01-01","amended_by":"BGBl. I Nr. 54/2012"} -->
+<!-- {"label":"§ 31","id":"NOR40171501","since":"2015-07-20","amended_by":"BGBl. I Nr. 68/2015"} -->
 
 **Abschlußprüfer**
-§ 31. (1) Zu Abschlussprüfern von Pensionskassen dürfen Personen, bei denen Ausschlussgründe gemäß § 271 und § 271a HGB vorliegen, nicht bestellt werden. Die Ausschlussgründe gemäß § 271a HGB sind ohne Berücksichtigung von Größenmerkmalen anwendbar.
-(2) Die Bestellung des Abschlussprüfers hat vor Beginn des zu prüfenden Geschäftsjahres zu erfolgen und ist der FMA unverzüglich schriftlich anzuzeigen. Diese kann binnen eines Monats Widerspruch im Sinne des § 270 Abs. 3 HGB gegen die Bestellung des Abschlussprüfers erheben, wenn Ausschlussgründe vorliegen. Über den Widerspruch hat das Gericht unter Berücksichtigung der Ausschlussgründe zu entscheiden.
-(3) Werden vom Abschlussprüfer bei seiner Prüfungstätigkeit Tatsachen festgestellt, die den Bestand der geprüften Pensionskasse oder die Erfüllbarkeit von deren Verpflichtungen für gefährdet oder die für die Pensionskassenaufsicht maßgebliche gesetzliche oder sonstige Vorschriften oder Bescheide des Bundesministers für Finanzen oder der FMA für verletzt erkennen lassen, so hat er diese Tatsachen unbeschadet § 273 Abs. 2 HGB mit Erläuterungen auch der FMA unverzüglich schriftlich zu berichten. Handelt es sich jedoch um kurzfristig behebbare, geringfügige Mängel, so ist erst dann zu berichten, wenn die Pensionskasse nicht binnen längstens drei Monaten die festgestellten Mängel behoben hat. Zu berichten ist auch dann, wenn die Vorstandsmitglieder eine vom Abschlussprüfer geforderte Auskunft innerhalb einer angemessenen Frist nicht ordnungsgemäß erteilen.
+§ 31. (1) Zu Abschlussprüfern von Pensionskassen dürfen Personen, bei denen Ausschlussgründe gemäß § 271 und § 271a UGB vorliegen, nicht bestellt werden. Die Ausschlussgründe gemäß § 271a UGB sind ohne Berücksichtigung von Größenmerkmalen anwendbar.
+(2) Die Bestellung des Abschlussprüfers hat vor Beginn des zu prüfenden Geschäftsjahres zu erfolgen und ist der FMA unverzüglich schriftlich anzuzeigen. Diese kann binnen eines Monats Widerspruch im Sinne des § 270 Abs. 3 UGB gegen die Bestellung des Abschlussprüfers erheben, wenn Ausschlussgründe vorliegen. Über den Widerspruch hat das Gericht unter Berücksichtigung der Ausschlussgründe zu entscheiden.
+(3) Werden vom Abschlussprüfer bei seiner Prüfungstätigkeit Tatsachen festgestellt, die den Bestand der geprüften Pensionskasse oder die Erfüllbarkeit von deren Verpflichtungen für gefährdet oder die für die Pensionskassenaufsicht maßgebliche gesetzliche oder sonstige Vorschriften oder Bescheide des Bundesministers für Finanzen oder der FMA für verletzt erkennen lassen, so hat er diese Tatsachen unbeschadet § 273 Abs. 2 UGB mit Erläuterungen auch der FMA unverzüglich schriftlich zu berichten. Handelt es sich jedoch um kurzfristig behebbare, geringfügige Mängel, so ist erst dann zu berichten, wenn die Pensionskasse nicht binnen längstens drei Monaten die festgestellten Mängel behoben hat. Zu berichten ist auch dann, wenn die Vorstandsmitglieder eine vom Abschlussprüfer geforderte Auskunft innerhalb einer angemessenen Frist nicht ordnungsgemäß erteilen.
 (4) Der Abschlußprüfer hat die Gesetzmäßigkeit des Jahresabschlusses und der Rechenschaftsberichte der Veranlagungs- und Risikogemeinschaften zu prüfen. Die Prüfung hat auch zu umfassen:
 - 1. Die Richtigkeit der Bewertung des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens;
 - 2. die Beachtung der §§ 7, 12 und 18;
@@ -797,7 +800,7 @@ Die Satzung kann darüber hinaus weitere Geschäfte der Zustimmung des Aufsichts
 - 4. die Beachtung der sonstigen Vorschriften dieses Bundesgesetzes.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR40065517","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
+<!-- {"label":"§ 31a","id":"NOR40171502","since":"2015-07-20","amended_by":"BGBl. I Nr. 68/2015"} -->
 
 § 31a. Die Ersatzpflicht des Abschlussprüfers beschränkt sich bei Pensionskassen mit einer Bilanzsumme
 - 1. bis zu 200 Millionen Euro auf 2 Millionen Euro,
@@ -807,7 +810,7 @@ Die Satzung kann darüber hinaus weitere Geschäfte der Zustimmung des Aufsichts
 - 5. bis zu 5 Milliarden Euro auf 9 Millionen Euro,
 - 6. bis zu 15 Milliarden Euro auf 12 Millionen Euro,
 - 7. von mehr als 15 Milliarden Euro auf 18 Millionen Euro
-je geprüfter Pensionskasse. Bei Vorsatz ist die Ersatzpflicht unbegrenzt. Im Übrigen ist für die Ersatzpflicht von Abschlussprüfern § 275 Abs. 2 HGB anzuwenden.
+je geprüfter Pensionskasse. Bei Vorsatz ist die Ersatzpflicht unbegrenzt. Im Übrigen ist für die Ersatzpflicht von Abschlussprüfern § 275 Abs. 2 UGB anzuwenden.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40062625","since":"2005-09-23"} -->
