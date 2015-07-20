@@ -27,7 +27,7 @@ language_status: "official"
 - 3. nach § 24 FPG zur Ausübung einer bloß vorübergehenden Erwerbstätigkeit berechtigt sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40149017","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40171280","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Im Sinne dieses Bundesgesetzes ist
@@ -62,17 +62,17 @@ language_status: "official"
 - 3. ein Unterhaltsanspruch zum Nachweis der Unterhaltsmittel nicht nur nach dessen Rechtgrundlage, sondern auch nach der tatsächlichen Höhe und der tatsächlichen Leistung
 zu beurteilen.
 (5) Im Sinne dieses Bundesgesetzes sind erkennungsdienstliche Daten: Lichtbilder, Papillarlinienabdrücke der Finger, äußerliche körperliche Merkmale und die Unterschrift.
-(6) Für einen Antrag auf Erteilung oder Verlängerung eines Aufenthaltstitels ist die Vorlage nur jeweils einer Haftungserklärung (Abs. 2 Z 15) oder Patenschaftserklärung (Abs. 2 Z 18) zulässig. Treten mehrere Personen als Verpflichtete in einer Erklärung auf, dann haftet jeder von ihnen für den vollen Haftungsbetrag zur ungeteilten Hand.
+(6) Für einen Antrag auf Erteilung oder Verlängerung eines Aufenthaltstitels ist die Vorlage nur jeweils einer Haftungserklärung (Abs. 2 Z 15) zulässig. Treten mehrere Personen als Verpflichtete in einer Erklärung auf, dann haftet jeder von ihnen für den vollen Haftungsbetrag zur ungeteilten Hand.
 (7) Kurzfristige Inlands- und Auslandsaufenthalte, insbesondere zu Besuchszwecken, unterbrechen nicht die anspruchsbegründende oder anspruchsbeendende Dauer eines Aufenthalts oder einer Niederlassung. Gleiches gilt für den Fall, dass der Fremde das Bundesgebiet in Folge einer nachträglich behobenen Entscheidung nach dem FPG verlassen hat.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40149019","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40171281","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
 
 **2. Hauptstück**
 **Behördenzuständigkeiten**
 **Sachliche Zuständigkeit**
 § 3. (1) Behörde nach diesem Bundesgesetz ist der örtlich zuständige Landeshauptmann. Der Landeshauptmann kann, wenn dies im Interesse der Einfachheit, Zweckmäßigkeit oder Sparsamkeit der Verwaltung gelegen ist, die Bezirksverwaltungsbehörden mit Verordnung ermächtigen, alle oder bestimmte Fälle in seinem Namen zu entscheiden.
-(2) Über Beschwerden gegen Entscheidungen nach diesem Bundesgesetz entscheidet das örtlich zuständige Verwaltungsgericht des Landes. Eine schriftliche Ausfertigung des Erkenntnisses ist auch dem Bundesminister für Inneres zuzustellen.
+(2) Über Beschwerden gegen Entscheidungen nach diesem Bundesgesetz entscheidet das örtlich zuständige Verwaltungsgericht des Landes. Eine schriftliche Ausfertigung des Erkenntnisses oder des Beschlusses ist auch dem Bundesminister für Inneres zuzustellen.
 (3) Wird ein Antrag im Ausland gestellt (§ 22), ist die örtlich zuständige Berufsvertretungsbehörde zur Entgegennahme des Antrags zuständig. Gegen die Einstellung eines Verfahrens aus formalen Gründen gemäß § 22 Abs. 2 ist kein ordentliches Rechtsmittel zulässig.
 (4) Strafbehörde in den Fällen des § 77 ist die örtlich zuständige Bezirksverwaltungsbehörde.
 (5) Der Bundesminister für Inneres kann die Erteilung eines Aufenthaltstitels (§ 8) und die Ausstellung einer Dokumentation des unionsrechtlichen Aufenthalts- und Niederlassungsrechts (§ 9) in Ausübung seines Aufsichtsrechtes nach § 68 Abs. 4 Z 4 AVG mit Bescheid als nichtig erklären, wenn die Erteilung oder Ausstellung
@@ -82,16 +82,23 @@ zu beurteilen.
 In den Fällen der Z 1 und 2 ist die Nichtigerklärung nur binnen drei Jahren nach Erteilung oder Ausstellung zulässig.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40149020","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 3a","id":"NOR40171282","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
 
 **Revision**
-§ 3a. Gegen Erkenntnisse der Verwaltungsgerichte der Länder über Beschwerden gegen Entscheidungen nach diesem Bundesgesetz steht dem Bundesminister für Inneres das Recht zu, beim Verwaltungsgerichtshof nach Zustellung des Erkenntnisses an den Landeshauptmann Revision zu erheben.
+§ 3a. Gegen Erkenntnisse und Beschlüsse der Verwaltungsgerichte der Länder über Beschwerden gegen Entscheidungen nach diesem Bundesgesetz steht dem Bundesminister für Inneres das Recht zu, beim Verwaltungsgerichtshof nach Zustellung des Erkenntnisses oder Beschlusses an den Landeshauptmann Revision zu erheben.
+
+## § 3b
+<!-- {"label":"§ 3b","id":"NOR40171305","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+
+**Aussetzung des Verfahrens**
+§ 3b. Ist aufgrund eines Erkenntnisses oder Beschlusses des Verwaltungsgerichtes des Landes das Verfahren von der Behörde fortzusetzen und wird dagegen Revision erhoben, hat die Behörde das Verfahren bis zur Entscheidung des Verwaltungsgerichtshofes auszusetzen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40067935","since":"2006-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40171283","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
 
 **Örtliche Zuständigkeit im Inland**
-§ 4. Die örtliche Zuständigkeit im Inland richtet sich nach dem Wohnsitz oder beabsichtigten Wohnsitz des Fremden. Ist der Fremde im Bundesgebiet nicht mehr tatsächlich aufhältig oder ist sein Aufenthalt unbekannt, richtet sich die Zuständigkeit nach der Behörde, die zuletzt eine Aufenthaltsberechtigung erteilt hat. Ist in diesem Fall diese Behörde nicht mehr nach diesem Bundesgesetz sachlich zuständig, so hat jene Behörde zu entscheiden, die nunmehr sachlich zuständig wäre.
+§ 4. (1) Die örtliche Zuständigkeit im Inland richtet sich nach dem Wohnsitz oder beabsichtigten Wohnsitz des Fremden. Ist der Fremde im Bundesgebiet nicht mehr aufhältig oder ist sein Aufenthalt unbekannt, ist jene Behörde zuständig, in deren Sprengel der Fremde zuletzt seinen Wohnsitz hatte oder in Ermangelung eines solchen, in deren Sprengel der Fremde zuletzt aufhältig war.
+(2) Im Falle einer Beschwerde richtet sich die örtliche Zuständigkeit eines Verwaltungsgerichtes des Landes nach dem Sprengel, in dem die nach Abs. 1 zuständige Behörde ihren Sitz hat.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40162434","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
@@ -151,7 +158,7 @@ betrauen und als dezentrale Informationszentren bezeichnen.
 (3) Inhabern von Anmeldebescheinigungen (Abs. 1 Z 1) oder Bescheinigungen des Daueraufenthalts (Abs. 2 Z 1) kann auf Antrag ein „Lichtbildausweis für EWR-Bürger“ mit fünfjähriger Gültigkeitsdauer ausgestellt werden. Der Lichtbildausweis für EWR-Bürger, die Aufenthaltskarte und die Daueraufenthaltskarte gelten als Identitätsdokumente. Form und Inhalt der Anmeldebescheinigung, der Bescheinigung des Daueraufenthalts, des Lichtbildausweises für EWR-Bürger, der Aufenthaltskarte und der Daueraufenthaltskarte legt der Bundesminister für Inneres durch Verordnung fest.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40149023","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 10","id":"NOR40171284","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
 
 **Ungültigkeit und Gegenstandslosigkeit von Aufenthaltstiteln und Dokumentationen des unionsrechtlichen Aufenthaltsrechts**
 § 10. (1) Aufenthaltstitel und Dokumentationen des unionsrechtlichen Aufenthaltsrechts werden ungültig, wenn gegen Fremde eine Rückkehrentscheidung, ein Aufenthaltsverbot oder eine Ausweisung durchsetzbar oder rechtskräftig wird. Solche Fremde verlieren ihr Recht auf Aufenthalt. Ein Aufenthaltstitel oder eine Dokumentation des unionsrechtlichen Aufenthaltsrechts lebt von Gesetzes wegen wieder auf, sofern innerhalb ihrer ursprünglichen Geltungsdauer die Rückkehrentscheidung, das Aufenthaltsverbot oder die Ausweisung im Rechtsweg nachträglich behoben wird.
@@ -161,7 +168,7 @@ betrauen und als dezentrale Informationszentren bezeichnen.
 - 1. dem Fremden eine weitere Aufenthalts- oder Niederlassungsberechtigung nach diesem Bundesgesetz mit überschneidender Gültigkeit erteilt wird;
 - 2. der Fremde Österreicher, EWR-Bürger oder Schweizer Bürger wird;
 - 3. dem Fremden ein Aufenthaltstitel „Daueraufenthalt – EU“ eines anderen Mitgliedstaates erteilt wird;
-- 4. der Fremde im Besitz eines Aufenthaltstitels „Daueraufenthalt – EU“ ist und seit sechs Jahren nicht mehr in Österreich niedergelassen ist;
+- 4. der Fremde im Besitz eines Aufenthaltstitels „Daueraufenthalt – EU“ ist und seit sechs Jahren nicht mehr in Österreich, aber innerhalb des EWR-Gebietes niedergelassen ist;
 - 5. die Abwesenheitsdauer des Fremden, dem eine Bescheinigung des Daueraufenthalts oder eine Daueraufenthaltskarte ausgestellt wurde, vom Bundesgebiet mehr als zwei aufeinander folgende Jahre beträgt;
 - 6. der Fremde bislang EWR-Bürger oder Schweizer Bürger war und Drittstaatsangehöriger wird oder dem Fremden das unionsrechtliche Aufenthaltsrecht nicht mehr zukommt;
 - 7. ein Fall des § 8 Abs. 3 oder § 55 Abs. 5 vorliegt;
@@ -170,15 +177,15 @@ betrauen und als dezentrale Informationszentren bezeichnen.
 (5) Ungültige, gegenstandslose oder erloschene Dokumente sind der Behörde abzuliefern. Jede Behörde, die eine Amtshandlung nach einem Bundesgesetz führt, ist ermächtigt, abzuliefernde Dokumente einzuziehen; Staatsbürgerschaftsbehörden sind hiezu verpflichtet. Ebenso sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, abzuliefernde Dokumente einzuziehen; diese sind der Behörde unverzüglich vorzulegen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40149024","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 11","id":"NOR40171285","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
 
 **4. Hauptstück**
 **Allgemeine Voraussetzungen**
 **Allgemeine Voraussetzungen für einen Aufenthaltstitel**
 § 11. (1) Aufenthaltstitel dürfen einem Fremden nicht erteilt werden, wenn
-- 1. gegen ihn eine durchsetzbare Rückkehrentscheidung gemäß § 52 FPG erlassen wurde oder ein aufrechtes Aufenthaltsverbot gemäß § 67 FPG besteht;
+- 1. gegen ihn ein aufrechtes Einreiseverbot gemäß § 53 FPG oder ein aufrechtes Aufenthaltsverbot gemäß § 67 FPG besteht;
 - 2. gegen ihn eine Rückführungsentscheidung eines anderen EWR-Staates oder der Schweiz besteht;
-(Anm.: Z 3 aufgehoben durch BGBl. I Nr. 87/2012)
+- 3. gegen ihn eine durchsetzbare Rückkehrentscheidung erlassen wurde und seit seiner Ausreise nicht bereits achtzehn Monate vergangen sind, sofern er nicht einen Antrag gemäß § 21 Abs. 1 eingebracht hat, nachdem er seiner Ausreiseverpflichtung freiwillig nachgekommen ist;
 - 4. eine Aufenthaltsehe, Aufenthaltspartnerschaft oder Aufenthaltsadoption (§ 30 Abs. 1 oder 2) vorliegt;
 - 5. eine Überschreitung der Dauer des erlaubten visumfreien oder visumpflichtigen Aufenthalts im Zusammenhang mit § 21 Abs. 6 vorliegt oder
 - 6. er in den letzten zwölf Monaten wegen Umgehung der Grenzkontrolle oder nicht rechtmäßiger Einreise in das Bundesgebiet rechtskräftig bestraft wurde.
@@ -189,7 +196,7 @@ betrauen und als dezentrale Informationszentren bezeichnen.
 - 4. der Aufenthalt des Fremden zu keiner finanziellen Belastung einer Gebietskörperschaft führen könnte;
 - 5. durch die Erteilung eines Aufenthaltstitels die Beziehungen der Republik Österreich zu einem anderen Staat oder einem anderen Völkerrechtssubjekt nicht wesentlich beeinträchtigt werden, und
 - 6. der Fremde im Fall eines Verlängerungsantrages (§ 24) das Modul 1 der Integrationsvereinbarung gemäß § 14a rechtzeitig erfüllt hat.
-(3) Ein Aufenthaltstitel kann trotz Vorliegens eines Erteilungshindernisses gemäß Abs. 1 Z 5 oder 6 sowie trotz Ermangelung einer Voraussetzung gemäß Abs. 2 Z 1 bis 6 erteilt werden, wenn dies zur Aufrechterhaltung des Privat- und Familienlebens im Sinne des Art. 8 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten (Europäische Menschenrechtskonvention – EMRK), BGBl. Nr. 210/1958, geboten ist. Bei der Beurteilung des Privat- und Familienlebens im Sinne des Art. 8 EMRK sind insbesondere zu berücksichtigen:
+(3) Ein Aufenthaltstitel kann trotz Vorliegens eines Erteilungshindernisses gemäß Abs. 1 Z 3, 5 oder 6 sowie trotz Ermangelung einer Voraussetzung gemäß Abs. 2 Z 1 bis 6 erteilt werden, wenn dies zur Aufrechterhaltung des Privat- und Familienlebens im Sinne des Art. 8 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten (Europäische Menschenrechtskonvention – EMRK), BGBl. Nr. 210/1958, geboten ist. Bei der Beurteilung des Privat- und Familienlebens im Sinne des Art. 8 EMRK sind insbesondere zu berücksichtigen:
 - 1. die Art und Dauer des bisherigen Aufenthalts und die Frage, ob der bisherige Aufenthalt des Drittstaatsangehörigen rechtswidrig war;
 - 2. das tatsächliche Bestehen eines Familienlebens;
 - 3. die Schutzwürdigkeit des Privatlebens;
@@ -202,36 +209,36 @@ betrauen und als dezentrale Informationszentren bezeichnen.
 (4) Der Aufenthalt eines Fremden widerstreitet dem öffentlichen Interesse (Abs. 2 Z 1), wenn
 - 1. sein Aufenthalt die öffentliche Ordnung oder Sicherheit gefährden würde oder
 - 2. der Fremde ein Naheverhältnis zu einer extremistischen oder terroristischen Gruppierung hat und im Hinblick auf deren bestehende Strukturen oder auf zu gewärtigende Entwicklungen in deren Umfeld extremistische oder terroristische Aktivitäten derselben nicht ausgeschlossen werden können.
-(5) Der Aufenthalt eines Fremden führt zu keiner finanziellen Belastung einer Gebietskörperschaft (Abs. 2 Z 4), wenn der Fremde feste und regelmäßige eigene Einkünfte hat, die ihm eine Lebensführung ohne Inanspruchnahme von Sozialhilfeleistungen der Gebietskörperschaften ermöglichen und der Höhe nach den Richtsätzen des § 293 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, entsprechen. Feste und regelmäßige eigene Einkünfte werden durch regelmäßige Aufwendungen geschmälert, insbesondere durch Mietbelastungen, Kreditbelastungen, Pfändungen und Unterhaltszahlungen an Dritte nicht im gemeinsamen Haushalt lebende Personen. Dabei bleibt einmalig ein Betrag bis zu der in § 292 Abs. 3 zweiter Satz ASVG festgelegten Höhe unberücksichtigt und führt zu keiner Erhöhung der notwendigen Einkünfte im Sinne des ersten Satzes. Bei Nachweis der Unterhaltsmittel durch Unterhaltsansprüche (§ 2 Abs. 4 Z 3) oder durch eine Haftungserklärung oder Patenschaftserklärung (Abs. 2 Z 15 oder 18), ist zur Berechnung der Leistungsfähigkeit des Verpflichteten nur der das pfändungsfreie Existenzminimum gemäß § 291a der Exekutionsordnung (EO), RGBl. Nr. 79/1896, übersteigende Einkommensteil zu berücksichtigen. In Verfahren bei Erstanträgen sind soziale Leistungen nicht zu berücksichtigen, auf die ein Anspruch erst durch Erteilung des Aufenthaltstitels entstehen würde, insbesondere Sozialhilfeleistungen oder die Ausgleichszulage.
+(5) Der Aufenthalt eines Fremden führt zu keiner finanziellen Belastung einer Gebietskörperschaft (Abs. 2 Z 4), wenn der Fremde feste und regelmäßige eigene Einkünfte hat, die ihm eine Lebensführung ohne Inanspruchnahme von Sozialhilfeleistungen der Gebietskörperschaften ermöglichen und der Höhe nach den Richtsätzen des § 293 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, entsprechen. Feste und regelmäßige eigene Einkünfte werden durch regelmäßige Aufwendungen geschmälert, insbesondere durch Mietbelastungen, Kreditbelastungen, Pfändungen und Unterhaltszahlungen an Dritte nicht im gemeinsamen Haushalt lebende Personen. Dabei bleibt einmalig ein Betrag bis zu der in § 292 Abs. 3 zweiter Satz ASVG festgelegten Höhe unberücksichtigt und führt zu keiner Erhöhung der notwendigen Einkünfte im Sinne des ersten Satzes. Bei Nachweis der Unterhaltsmittel durch Unterhaltsansprüche (§ 2 Abs. 4 Z 3) oder durch eine Haftungserklärung (§ 2 Abs. 1 Z 15), ist zur Berechnung der Leistungsfähigkeit des Verpflichteten nur der das pfändungsfreie Existenzminimum gemäß § 291a der Exekutionsordnung (EO), RGBl. Nr. 79/1896, übersteigende Einkommensteil zu berücksichtigen. In Verfahren bei Erstanträgen sind soziale Leistungen nicht zu berücksichtigen, auf die ein Anspruch erst durch Erteilung des Aufenthaltstitels entstehen würde, insbesondere Sozialhilfeleistungen oder die Ausgleichszulage.
 (6) Die Zulässigkeit, den Nachweis einer oder mehrerer Voraussetzungen des Abs. 2 Z 2 bis 4 mit einer Haftungserklärung (§ 2 Abs. 1 Z 15) erbringen zu können, muss ausdrücklich beim jeweiligen Aufenthaltszweck angeführt sein.
 (7) Der Fremde hat bei der Erstantragstellung ein Gesundheitszeugnis vorzulegen, wenn er auch für die Erlangung eines Visums (§ 21 FPG) ein Gesundheitszeugnis gemäß § 23 FPG benötigen würde.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40149025","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 12","id":"NOR40171286","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
 
 **Quotenpflichtige Niederlassung**
 § 12. (1) Den Regelungen über die Quotenpflicht unterliegen gemäß § 13:
 - 1. die erstmalige Erteilung eines Aufenthaltstitels gemäß §§ 44 Abs. 1, 46 Abs. 1 Z 2, Abs. 4 und 5, 47 Abs. 4, 49 Abs. 1, 2 und 4 und 56 Abs. 3 und
 - 2. die Zweckänderung eines gültigen Aufenthaltstitels, soweit der beantragte Aufenthaltstitel bei erstmaliger Erteilung quotenpflichtig wäre.
-(2) Anträge innerhalb eines Quotenjahres auf Erteilung eines der Quotenpflicht unterliegenden Aufenthaltstitels sind nach dem Datum des Einlangens bei der Behörde in ein nach Quotenjahren und Quotenarten zu führendes Register, das vom Landeshauptmann zu führen ist, aufzunehmen und diesem Quotenjahr zuzuordnen. Sofern der Landeshauptmann ein automationsunterstütztes Register für die Reihung der Anträge eingerichtet hat, gilt für am selben Tag einlangende Anträge als zusätzliches Reihungselement der genaue Zeitpunkt der Aufnahme in dieses. In einem Quotenjahr gestellte Anträge sind unbeschadet des Erledigungszeitpunktes auf dieses Quotenjahr so lange anzurechnen, wie Quotenplätze im Register vorhanden sind.
+(2) Anträge innerhalb eines Quotenjahres auf Erteilung eines der Quotenpflicht unterliegenden Aufenthaltstitels sind nach dem Datum und der Uhrzeit der Antragstellung bei der Behörde in ein nach Quotenjahren und Quotenarten zu führendes Register, das vom Landeshauptmann zu führen ist, aufzunehmen und diesem Quotenjahr zuzuordnen. Sofern ein Antrag abweichend von § 19 Abs. 1 nicht persönlich gestellt wird, ist im Falle der Behebung des Mangels für die Eintragung in das Register der Zeitpunkt des tatsächlichen persönlichen Erscheinens des Antragstellers bei der Behörde maßgeblich. In einem Quotenjahr gestellte Anträge sind unbeschadet des Erledigungszeitpunktes auf dieses Quotenjahr so lange anzurechnen, wie Quotenplätze im Register vorhanden sind.
 (3) Unbeschadet der sonstigen Voraussetzungen für die Erteilung des Aufenthaltstitels darf ein solcher nur dann erteilt werden, wenn ein aus dem Register nach Abs. 2 zugeordneter Quotenplatz zur Verfügung steht. Die Erteilung eines Aufenthaltstitels verringert die im Register nach Abs. 2 vorhandene Anzahl von Plätzen. Die konkrete Zuteilung eines Quotenplatzes erfolgt mit Erteilung des Aufenthaltstitels und in den Fällen des § 23 Abs. 2 mit Beauftragung der zuständigen Berufsvertretungsbehörde.
 (4) Steht zum Zeitpunkt der Antragstellung oder zum Zeitpunkt der Entscheidung über den Antrag in diesem Quotenjahr kein Quotenplatz im Register nach Abs. 2 mehr zur Verfügung, so ist – ausgenommen in Fällen der Familienzusammenführung nach § 46 Abs. 1 Z 2 oder Abs. 4 – der Antrag ohne weiteres Verfahren zurückzuweisen, wobei die Zurückweisungsentscheidung Angaben über die Reihung und die Gesamtzahl der bis zum Entscheidungszeitpunkt gestellten Anträge im Quotenjahr und der zur Verfügung stehenden Quotenplätze zu enthalten hat.
-(5) Kann auf Grund der Reihung im Register nach Abs. 2 ein Antrag auf Erteilung eines Aufenthaltstitels weder abgewiesen noch zurückgewiesen werden, weil noch nicht alle verfügbaren Quotenplätze der betreffenden Quotenart rechtskräftig vergeben worden sind, ist die Erledigung dieses Antrages bis zum Freiwerden eines Quotenplatzes der betreffenden Quotenart oder bis zur Ausschöpfung der betreffenden Quotenart aufzuschieben. Der Aufschub hemmt den Ablauf der Fristen gemäß § 8 Verwaltungsgerichtsverfahrensgesetz (VwGVG), BGBl. I Nr. 33/2013.
-(6) Wurde der Antrag auf Erteilung eines Aufenthaltstitels abgewiesen oder aus anderen Gründen als nach Abs. 4 zurückgewiesen und wurde dagegen Beschwerde erhoben, hat dies keinen Einfluss auf die Reihungen von anderen Anträgen im Register nach Abs. 2. Liegt eine abweisende oder zurückweisende Entscheidung des Verwaltungsgerichtes des Landes vor, wird der betreffende Quotenplatz frei.
+(5) Kann auf Grund der Reihung im Register nach Abs. 2 ein Antrag auf Erteilung eines Aufenthaltstitels nicht zurückgewiesen werden, weil noch nicht alle verfügbaren Quotenplätze der betreffenden Quotenart rechtskräftig vergeben worden sind, ist die Erledigung dieses Antrages bis zum Freiwerden eines Quotenplatzes der betreffenden Quotenart oder bis zur Ausschöpfung der betreffenden Quotenart aufzuschieben. Der Aufschub hemmt den Ablauf der Fristen gemäß § 8 Verwaltungsgerichtsverfahrensgesetz (VwGVG), BGBl. I Nr. 33/2013.
+(6) Wurde der Antrag auf Erteilung eines Aufenthaltstitels abgewiesen oder zurückgewiesen und wurde dagegen Beschwerde erhoben, hat dies keinen Einfluss auf die Reihungen von anderen Anträgen im Register nach Abs. 2. Liegt eine abweisende oder zurückweisende Entscheidung des Verwaltungsgerichtes des Landes – ausgenommen eine Zurückverweisung gemäß § 28 VwGVG – vor, wird der betreffende Quotenplatz frei.
 (7) Ist in Fällen der Familienzusammenführung gemäß § 46 Abs. 1 Z 2 oder Abs. 4 die Anzahl der Quotenplätze in einem Land ausgeschöpft, hat die Behörde die Entscheidung über den Antrag aufzuschieben, bis ein Quotenplatz vorhanden ist, sofern sie den Antrag nicht aus anderen Gründen zurückzuweisen oder abzuweisen hat. Ein solcher Aufschub hemmt den Ablauf der Fristen gemäß § 8 VwGVG. Der Fremde oder der Zusammenführende hat zum Stichtag des Aufschubes einen Anspruch auf Mitteilung über den Platz in der Reihung des Registers. Die Mitteilung über die Reihung ist auf Antrag des Fremden einmalig in Bescheidform zu erteilen. Weitere Reihungsmitteilungen können auch in anderer technisch geeigneten Weise, die den Schutz personenbezogener Daten wahrt, ergehen. Drei Jahre nach Antragstellung ist ein weiterer Aufschub nicht mehr zulässig und die Quotenpflicht nach Abs. 1 erlischt.
 (8) Aufenthaltstitel für Kinder, die gemäß § 31 Abs. 4 FPG rechtmäßig aufhältig sind, und Fremde, denen gemäß § 7 Abs. 1 Z 2 AsylG 2005 der Status eines Asylberechtigten rechtskräftig aberkannt wurde und die weiterhin im Bundesgebiet niedergelassen sind, unterliegen nicht der Quotenpflicht. Dies gilt ebenso für Kinder, die im Zeitraum zwischen der Antragstellung der Mutter und der Erteilung des Aufenthaltstitels geboren wurden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40149026","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 13","id":"NOR40171287","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
 
 **Niederlassungsverordnung**
 § 13. (1) Die Bundesregierung erlässt über Vorschlag des Bundesministers für Inneres im Einvernehmen mit dem Hauptausschuss des Nationalrates eine Verordnung, mit der für jeweils ein Kalenderjahr die Anzahl der Aufenthaltstitel gemäß §§ 44 Abs. 1, 46 Abs. 1 Z 2, Abs. 4 und 5, 47 Abs. 4, 49 Abs. 1, 2 und 4 und 56 Abs. 3 sowie die Höchstzahl der Beschäftigungsbewilligungen für befristet beschäftigte Fremde festgelegt werden (Niederlassungsverordnung).
 (2) In der Niederlassungsverordnung ist getrennt nach Quotenarten die Anzahl der Aufenthaltstitel festzulegen, die
 - 1. Familienangehörigen gemäß § 46 Abs. 1 Z 2,
 - 2. Familienangehörigen von Drittstaatsangehörigen in den Fällen des § 46 Abs. 4,
-- 3. Drittstaatsangehörigen, die im Besitz einer „Niederlassungsbewilligung – Angehöriger” sind und eine Zweckänderung auf eine „Niederlassungsbewilligung” anstreben (§ 47 Abs. 4 und § 56 Abs. 3),
+- 3. Drittstaatsangehörigen, die im Besitz einer „Niederlassungsbewilligung – Angehöriger“ sind und eine Zweckänderung auf einen Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ anstreben (§ 47 Abs. 4 und § 56 Abs. 3),
 - 4. Drittstaatsangehörigen und deren Familienangehörigen, die sich ohne Erwerbsabsicht (§§ 44 Abs. 1 und 46 Abs. 5) auf Dauer in Österreich niederlassen dürfen und
-- 5. Drittstaatsangehörigen, die im Besitz eines Aufenthaltstitels „Daueraufenthalt – EU” eines anderen Mitgliedstaates sind und zur Ausübung einer selbständigen oder unselbständigen Erwerbstätigkeit oder in den Fällen des § 49 Abs. 1 nach Österreich kommen wollen,
+- 5. Drittstaatsangehörigen, die im Besitz eines Aufenthaltstitels „Daueraufenthalt – EU“ eines anderen Mitgliedstaates sind und zur Ausübung einer selbständigen oder unselbständigen Erwerbstätigkeit oder in den Fällen des § 49 Abs. 1 nach Österreich kommen wollen,
 in dem Kalenderjahr, für das die Verordnung erlassen wird (Quotenjahr), höchstens erteilt werden dürfen. Die Bundesregierung hat dabei die Entwicklung eines geordneten Arbeitsmarktes sicherzustellen und in der Niederlassungsverordnung die Aufenthaltstitel so auf die Länder aufzuteilen, wie es deren Möglichkeiten und Erfordernissen entspricht.
 (3) Vor Erlassung der Niederlassungsverordnung gemäß Abs. 2 sind die Wirtschaftskammer Österreich, die Bundesarbeitskammer, die Präsidentenkonferenz der Landwirtschaftskammern Österreichs, der Österreichische Gemeindebund, der Österreichische Städtebund, der Österreichische Gewerkschaftsbund, die Österreichische Industriellenvereinigung und das Österreichische Wirtschaftsforschungsinstitut zu hören. Den Ländern ist die Möglichkeit zu geben, konkrete Vorschläge für die Zahl der im jeweiligen Land benötigten Aufenthaltstitel zu erstatten (Abs. 2 Z 1 bis 5); die Länder haben hiefür die bestehenden Möglichkeiten im Schul- und Gesundheitswesen sowie – nach Anhörung der maßgeblichen Gemeinden – die Entwicklung auf dem Wohnungsmarkt und – nach Anhörung der Interessenvertretungen der Arbeitgeber und der Arbeitnehmer auf Landesebene – die Lage und Entwicklung des Arbeitsmarktes zu berücksichtigen.
 (4) In der Niederlassungsverordnung hat die Bundesregierung weiters festzulegen:
@@ -239,7 +246,7 @@ in dem Kalenderjahr, für das die Verordnung erlassen wird (Quotenjahr), höchst
 - 2. die Höchstzahl der Beschäftigungsbewilligungen für Erntehelfer (§ 5 AuslBG), mit denen der Bundesminister für Arbeit, Soziales und Konsumentenschutz mit Verordnung ein damit verbundenes Einreise- und Aufenthaltsrecht gemäß § 24 FPG einräumen darf.
 (5) Bei Erlassung der Niederlassungsverordnung hat die Bundesregierung hinsichtlich der Quotenarten nach Abs. 2 Z 1 bis 3 und 5 unter Bedachtnahme auf die Lage und Entwicklung des Arbeitsmarktes abzuwägen, in welchem Ausmaß bei Vorrang der Integration der ansässigen erwerbsbereiten Fremden in den Arbeitsmarkt weitere erwerbsbereite Fremde zu unselbständiger Erwerbstätigkeit zugelassen werden können. Hierbei kann die Bundesregierung Gruppen ansässiger Drittstaatsangehöriger bezeichnen, denen in Hinblick auf ihre fortgeschrittene Integration der Familiennachzug bevorzugt ermöglicht werden soll. Außerdem kann die Bundesregierung Gruppen von Familienangehörigen bezeichnen, denen auf Grund bestimmter, die Integration erleichternder Umstände, wie etwa der bevorstehende Eintritt der Schulpflicht, der Familiennachzug bevorzugt ermöglicht werden soll.
 (6) (Verfassungsbestimmung) Die Bundesregierung hat bei Erlassung der Niederlassungsverordnung auf die Aufnahmefähigkeit des inländischen Arbeitsmarktes und die Vorschläge der Länder Bedacht zu nehmen; eine zahlenmäßige Überschreitung eines solchen Vorschlages ist nur mit Zustimmung des betroffenen Landes zulässig.
-(7) Die Niederlassungsverordnung ist jeweils so rechtzeitig zu erlassen, dass sie mit Beginn des folgenden Kalenderjahres in Kraft treten kann. Wird sie nicht rechtzeitig erlassen, ist die im Vorjahr geltende Verordnung mit der Maßgabe anzuwenden, dass in jedem Monat höchstens ein Zwölftel der Anzahl der Niederlassungsbewilligungen erteilt werden darf.
+(7) Die Niederlassungsverordnung ist jeweils so rechtzeitig zu erlassen, dass sie mit Beginn des folgenden Kalenderjahres in Kraft treten kann. Wird sie nicht rechtzeitig erlassen, ist die im Vorjahr geltende Verordnung mit der Maßgabe anzuwenden, dass in jedem Monat höchstens ein Zwölftel der Anzahl der Aufenthaltstitel erteilt werden darf.
 (8) Sofern eine wesentliche Änderung der Umstände dies notwendig macht, hat die Bundesregierung die Niederlassungsverordnung auch während ihrer Geltungsdauer unter Beachtung der Abs. 2 und 6 abzuändern.
 
 ## § 14
@@ -273,16 +280,16 @@ Die Erfüllung des Moduls 2 (§ 14b) beinhaltet das Modul 1.
 (7) Die Behörde kann von Amts wegen mit Bescheid feststellen, dass trotz erfolgreichem Abschluss eines Deutsch-Integrationskurses gemäß Abs. 4 Z 1 oder trotz Vorliegen eines Nachweises gemäß Abs. 4 Z 2 der Drittstaatsangehörige das Modul 1 der Integrationsvereinbarung mangels erforderlicher Kenntnisse gemäß § 14 Abs. 2 Z 1 nicht erfüllt hat.
 
 ## § 14b
-<!-- {"label":"§ 14b","id":"NOR40128805","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 14b","id":"NOR40171288","since":"2015-07-20"} -->
 
 **Modul 2 der Integrationsvereinbarung**
-§ 14b. (1) Drittstaatsangehörige müssen mit der Stellung eines Antrages auf Erteilung eines Aufenthaltstitels gemäß §§ 45 oder 48 das Modul 2 der Integrationsvereinbarung erfüllt haben.
+§ 14b. (1) Drittstaatsangehörige müssen mit der Stellung eines Antrages auf Erteilung eines Aufenthaltstitels gemäß § 45 das Modul 2 der Integrationsvereinbarung erfüllt haben.
 (2) Das Modul 2 der Integrationsvereinbarung ist erfüllt, wenn der Drittstaatsangehörige
 - 1. einen Nachweis des Österreichischen Integrationsfonds über ausreichende Deutschkenntnisse gemäß § 14 Abs. 2 Z 2 vorlegt,
 - 2. einen allgemein anerkannten Nachweis über ausreichende Deutschkenntnisse gemäß § 14 Abs. 2 Z 2 vorlegt,
 - 3. minderjährig ist und im Rahmen der allgemeinen Schulpflicht eine Primarschule (§ 3 Abs. 3 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962) besucht oder im vorangegangenen Semester besucht hat,
 - 4. minderjährig ist und im Rahmen der allgemeinen Schulpflicht eine Sekundarschule (§ 3 Abs. 4 des Schulorganisationsgesetzes) besucht und die positive Beurteilung im Unterrichtsgegenstand „Deutsch“ durch das zuletzt ausgestellte Jahreszeugnis oder die zuletzt ausgestellte Schulnachricht nachweist,
-- 5. einen mindestens fünfjährigen Besuch einer Pflichtschule in Österreich nachweist und das Unterrichtsfach „Deutsch” positiv abgeschlossen hat oder das Unterrichtsfach „Deutsch” auf dem Niveau der 9. Schulstufe positiv abgeschlossen hat,
+- 5. einen mindestens fünfjährigen Besuch einer Pflichtschule in Österreich nachweist und das Unterrichtsfach „Deutsch“ positiv abgeschlossen hat oder das Unterrichtsfach „Deutsch“ auf dem Niveau der 9. Schulstufe positiv abgeschlossen hat,
 - 6. einen positiven Abschluss im Unterrichtsfach „Deutsch“ an einer ausländischen Schule nachweist, in der die deutsche Sprache als Unterrichtsfach zumindest auf dem Niveau der 9. Schulstufe einer österreichischen Pflichtschule gelehrt wird oder
 - 7. über eine Lehrabschlussprüfung gemäß dem Berufsausbildungsgesetz, BGBl. Nr. 142/1969, verfügt.
 (3) Abs. 1 gilt nicht für Drittstaatsangehörige,
@@ -341,18 +348,18 @@ Die Erfüllung des Moduls 2 (§ 14b) beinhaltet das Modul 1.
 (4) Der Bundesminister für Europa, Integration und Äußeres stellt dem Integrationsbeirat die zur Bewältigung der administrativen Tätigkeit notwendigen Personal- und Sacherfordernisse zur Verfügung. Der Integrationsbeirat gibt sich eine Geschäftsordnung.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40149027","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 19","id":"NOR40171289","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
 
 **6. Hauptstück**
 **Verfahren**
 **Allgemeine Verfahrensbestimmungen**
-§ 19. (1) Anträge auf Erteilung eines Aufenthaltstitels oder auf Ausstellung einer Dokumentation des unionsrechtlichen Aufenthaltsrechts sind persönlich bei der Behörde zu stellen. Soweit der Antragsteller nicht selbst handlungsfähig ist, hat den Antrag sein gesetzlicher Vertreter einzubringen.
+§ 19. (1) Anträge auf Erteilung eines Aufenthaltstitels oder auf Ausstellung einer Dokumentation des unionsrechtlichen Aufenthaltsrechts sind persönlich bei der Behörde zu stellen. Soweit der Antragsteller nicht selbst handlungsfähig ist, hat den Antrag sein gesetzlicher Vertreter persönlich einzubringen.
 (2) Im Antrag ist der Grund des Aufenthalts bekannt zu geben; dieser ist genau zu bezeichnen. Nicht zulässig ist ein Antrag, aus dem sich verschiedene Aufenthaltszwecke ergeben, das gleichzeitige Stellen mehrerer Anträge und das Stellen weiterer Anträge während eines anhängigen Verfahrens nach diesem Bundesgesetz einschließlich jener bei den Gerichtshöfen des öffentlichen Rechts. Die für einen bestimmten Aufenthaltszweck erforderlichen Berechtigungen sind vor der Erteilung nachzuweisen. Besteht der Aufenthaltszweck in der Ausübung eines Gewerbes, so gilt die von der Gewerbebehörde ausgestellte Bescheinigung, dass die Voraussetzungen für die Gewerbeausübung mit Ausnahme des entsprechenden Aufenthaltstitels vorliegen, als Nachweis der erforderlichen Berechtigung. Der Fremde hat der Behörde die für die zweifelsfreie Feststellung seiner Identität und des Sachverhaltes erforderlichen Urkunden und Beweismittel vorzulegen.
 (3) Der Bundesminister für Inneres ist ermächtigt, durch Verordnung festzulegen, welche Urkunden und Nachweise für den jeweiligen Aufenthaltszweck (Abs. 2) dem Antrag jedenfalls anzuschließen sind. Diese Verordnung kann auch Form und Art einer Antragstellung, einschließlich bestimmter, ausschließlich zu verwendender Antragsformulare, enthalten.
 (4) Bei der Antragstellung hat der Fremde die erforderlichen erkennungsdienstlichen Daten zur Verfügung zu stellen und gegebenenfalls an der Ermittlung und Überprüfung dieser nach Maßgabe des § 35 Abs. 3 mitzuwirken; andernfalls ist sein Antrag zurückzuweisen. Bei Verlängerungsanträgen sind erkennungsdienstliche Daten nur mehr insoweit zu ermitteln, als diese bei der Behörde nicht vorliegen oder zur Feststellung der Identität des Betroffenen erforderlich sind.
 (5) Sofern bei der Erstantragsstellung die Ermittlung der erforderlichen erkennungsdienstlichen Daten auf Grund fehlender technischer Voraussetzungen nicht bereits bei Antragstellung bei der Berufsvertretungsbehörde erfolgte, hat dies durch die zuständige Inlandsbehörde zu erfolgen. Bei Verlängerungsanträgen erfolgt die Abnahme der erforderlichen erkennungsdienstlichen Daten bei jeder Antragstellung jedenfalls durch die zuständige Inlandsbehörde. Wenn dies im Interesse der Einfachheit, Zweckmäßigkeit und Sparsamkeit gelegen ist, kann der Landeshauptmann mit Verordnung einzelne oder mehrere Bezirksverwaltungsbehörden in seinem Wirkungsbereich beauftragen, die Erfassung dieser Daten auch von örtlich nicht zuständigen Bezirksverwaltungsbehörden vornehmen zu lassen; deren Handlungen sind der sachlich und örtlich zuständigen Behörde zuzurechnen.
 (6) Der Fremde hat der Behörde eine Zustelladresse und im Fall ihrer Änderung während des Verfahrens die neue Zustelladresse unverzüglich bekannt zu geben. Bei Erstanträgen, die im Ausland gestellt wurden, ist die Zustelladresse auch der Berufsvertretungsbehörde bekannt zu geben. Ist die persönliche Zustellung einer Ladung oder einer Verfahrensanordnung zum wiederholten Mal nicht möglich, kann das Verfahren eingestellt werden, wenn der Fremde bei Antragstellung über diesen Umstand belehrt wurde.
-(7) Aufenthaltstitel und Dokumentationen des unionsrechtlichen Aufenthaltsrechts dürfen Fremden, die das 14. Lebensjahr vollendet haben, nur persönlich ausgefolgt werden. Aufenthaltstitel und Dokumentationen des unionsrechtlichen Aufenthaltsrechts für unmündige Minderjährige dürfen nur an deren gesetzlichen Vertreter ausgefolgt werden. Anlässlich der Ausfolgung ist der Fremde nachweislich über die Vorschriften im Verfahren zur Verlängerung eines Aufenthaltstitels (§ 24) zu belehren.
+(7) Aufenthaltstitel und Dokumentationen des unionsrechtlichen Aufenthaltsrechts dürfen Fremden, die das 14. Lebensjahr vollendet haben, nur persönlich ausgefolgt werden. Aufenthaltstitel und Dokumentationen des unionsrechtlichen Aufenthaltsrechts für unmündige Minderjährige dürfen nur an deren gesetzlichen Vertreter persönlich ausgefolgt werden. Anlässlich der Ausfolgung ist der Fremde nachweislich über die Vorschriften im Verfahren zur Verlängerung eines Aufenthaltstitels (§ 24) zu belehren. Fremden, die das 14. Lebensjahr vollendet haben, und den gesetzlichen Vertretern von unmündigen minderjährigen Fremden, kannabweichend von Satz 1 und 2 der Aufenthaltstitel oder die Dokumentation des unionsrechtlichen Aufenthaltsrechts auch zu eigenen Handen zugestellt (§ 21 Zustellgesetz, BGBl. Nr. 200/1982) werden, sofern sie im Inland rechtmäßig aufhältig sind, über eine Zustelladresse im Inland verfügen und § 21 Abs. 1 dem nicht entgegensteht.
 (8) Die Behörde kann auf begründeten Antrag von Drittstaatsangehörigen die Heilung eines Mangels nach Abs. 1 bis 3 und 7 zulassen:
 - 1. im Fall eines unbegleiteten Minderjährigen (§ 2 Abs. 1 Z 17) zur Wahrung des Kindeswohls;
 - 2. zur Aufrechterhaltung des Privat- und Familienlebens im Sinne des Art. 8 EMRK (§ 11 Abs. 3) oder
@@ -361,6 +368,7 @@ Die Stellung eines solchen Antrages ist nur bis zur Erlassung des Bescheides zul
 (9) Beabsichtigt die Behörde den Antrag nach Abs. 8 zurück- oder abzuweisen, so hat die Behörde darüber im verfahrensabschließenden Bescheid abzusprechen.
 (Anm.: Abs. 10 aufgehoben durch BGBl. I Nr. 87/2012)
 (11) Den Verlust und die Unbrauchbarkeit eines Aufenthaltstitels oder einer Dokumentation des unionsrechtlichen Aufenthaltsrechts sowie Änderungen der dem Inhalt eines Aufenthaltstitels oder einer Dokumentation des unionsrechtlichen Aufenthaltsrechts zugrunde gelegten Identitätsdaten, hat der Fremde der Behörde unverzüglich zu melden. Auf Antrag sind die Dokumente mit der ursprünglichen Geltungsdauer und im ursprünglichen Berechtigungsumfang, falls erforderlich mit berichtigten Identitätsdaten, neuerlich auszustellen.
+(12) Unbeschadet des § 24 VwGVG kann eine mündliche Verhandlung durch das Verwaltungsgericht des Landes unterbleiben, wenn der Sachverhalt abschließend feststeht und der Beschwerdeführer im Ausland aufhältig und nicht zur Einreise in das oder zum Aufenthalt im Bundesgebiet berechtigt ist.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40149028","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
@@ -381,7 +389,7 @@ es sei denn, es wurde eine kürzere Dauer des Aufenthaltstitels beantragt oder d
 er die beabsichtigte Aufgabe der Niederlassung (§ 2 Abs. 2) der Behörde vorher mitgeteilt hat. Das Vorliegen der Voraussetzungen gemäß Z 1 oder 2 hat der Fremde nachzuweisen. Der Aufenthaltstitel „Daueraufenthalt – EU“ ist auch nach Aufgabe der Niederlassung auf Antrag zu verlängern.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40149029","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 21","id":"NOR40171290","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
 
 **Verfahren bei Erstanträgen**
 § 21. (1) Erstanträge sind vor der Einreise in das Bundesgebiet bei der örtlich zuständigen Berufsvertretungsbehörde im Ausland einzubringen. Die Entscheidung ist im Ausland abzuwarten.
@@ -391,16 +399,18 @@ er die beabsichtigte Aufgabe der Niederlassung (§ 2 Abs. 2) der Behörde vorher
 - 3. Fremde bis längstens sechs Monate nach Verlust der österreichischen Staatsbürgerschaft, oder der Staatsangehörigkeit der Schweiz oder eines EWR-Staates;
 - 4. Kinder im Fall des § 23 Abs. 4 binnen sechs Monaten nach der Geburt;
 - 5. Fremde, die an sich zur visumfreien Einreise berechtigt sind, während ihres erlaubten visumfreien Aufenthalts;
-- 6. Fremde, die eine Aufenthaltsbewilligung als Forscher (§ 67) beantragen, und deren Familienangehörige;
-- 7. Drittstaatsangehörige, die einen Aufenthaltstitel „Rot-Weiß-Rot – Karte“ gemäß § 41 Abs. 1 beantragen, während ihres rechtmäßigen Aufenthaltes im Bundesgebiet mit einem Visum gemäß § 24a FPG und
-- 8. Drittstaatsangehörige, die einen Aufenthaltstitel „Rot-Weiß-Rot – Karte“ gemäß § 41 Abs. 2 Z 3 beantragen, während ihres rechtmäßigen Aufenthaltes im Bundesgebiet mit einer Bestätigung gemäß § 64 Abs. 4.
+- 6. Fremde, die eine Aufenthaltsbewilligung als Forscher (§ 67) beantragen, und deren Familienangehörige jeweils nach rechtmäßiger Einreise und während ihres rechtmäßigen Aufenthalts;
+- 7. Drittstaatsangehörige, die einen Aufenthaltstitel „Rot-Weiß-Rot – Karte“ gemäß § 41 Abs. 1 beantragen, während ihres rechtmäßigen Aufenthaltes im Bundesgebiet mit einem Visum gemäß § 24a FPG;
+- 8. Drittstaatsangehörige, die einen Aufenthaltstitel „Rot-Weiß-Rot – Karte“ gemäß § 41 beantragen, während ihres rechtmäßigen Aufenthaltes im Bundesgebiet mit einer Bestätigung gemäß § 64 Abs. 4;
+- 9. Drittstaatsangehörige, die gemäß § 1 Abs. 2 lit. i oder j AuslBG oder § 1 Z 5, 7 oder 9 AuslBVO vom Anwendungsbereich des AuslBG ausgenommen sind oder die unter § 1 Z 4 Personengruppenverordnung 2014 – PersGV 2014, BGBl. II Nr. 340/2013, fallen und die eine Aufenthaltsbewilligung „Sonderfälle unselbständiger Erwerbstätigkeit“ oder eine Aufenthaltsbewilligung „Studierender“ beantragen, nach rechtmäßiger Einreise und während ihres rechtmäßigen Aufenthalts und
+- 10. Drittstaatsangehörige, die über ein österreichisches Reife-, Reifeprüfungs- oder Diplomprüfungszeugnis einer in- oder ausländischen Schule verfügen, nach rechtmäßiger Einreise und während ihres rechtmäßigen Aufenthalts.
 (3) Abweichend von Abs. 1 kann die Behörde auf begründeten Antrag die Antragstellung im Inland zulassen, wenn kein Erteilungshindernis gemäß § 11 Abs. 1 Z 1, 2 oder 4 vorliegt und die Ausreise des Fremden aus dem Bundesgebiet zum Zweck der Antragstellung nachweislich nicht möglich oder nicht zumutbar ist:
 - 1. im Fall eines unbegleiteten Minderjährigen (§ 2 Abs. 1 Z 17) zur Wahrung des Kindeswohls oder
 - 2. zur Aufrechterhaltung des Privat- und Familienlebens im Sinne des Art. 8 EMRK (§ 11 Abs. 3).
 Die Stellung eines solchen Antrages ist nur bis zur Erlassung des Bescheides zulässig. Über diesen Umstand ist der Fremde zu belehren.
 (4) Beabsichtigt die Behörde den Antrag nach Abs. 3 zurück- oder abzuweisen, so hat die Behörde darüber im verfahrensabschließenden Bescheid abzusprechen.
 (5) Der Bundesminister für Inneres ist ermächtigt, Staatsangehörige bestimmter Staaten durch Verordnung zur Inlandsantragsstellung zuzulassen, soweit Gegenseitigkeit gegeben ist oder dies im öffentlichen Interesse liegt.
-(6) Eine Inlandsantragstellung nach Abs. 2 Z 1 und Z 4 bis 8, Abs. 3 und 5 schafft kein über den erlaubten visumfreien oder visumpflichtigen Aufenthalt hinausgehendes Bleiberecht. Ebenso steht sie der Erlassung und Durchführung von Maßnahmen nach dem FPG nicht entgegen und kann daher in Verfahren nach dem FPG keine aufschiebende Wirkung entfalten.
+(6) Eine Inlandsantragstellung nach Abs. 2 Z 1, Z 4 bis 10, Abs. 3 und 5 schafft kein über den erlaubten visumfreien oder visumpflichtigen Aufenthalt hinausgehendes Bleiberecht. Ebenso steht sie der Erlassung und Durchführung von Maßnahmen nach dem FPG nicht entgegen und kann daher in Verfahren nach dem FPG keine aufschiebende Wirkung entfalten.
 
 ## § 21a
 <!-- {"label":"§ 21a","id":"NOR40162438","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
@@ -428,13 +438,13 @@ Die Stellung eines solchen Antrages ist nur bis zur Erlassung des Bescheides zul
 (2) Entspricht der Antrag nicht den Erfordernissen der §§ 19 Abs. 1 und 21a Abs. 1 oder einer mit Verordnung gemäß § 19 Abs. 3 festgelegten Form und Art der Antragstellung, einschließlich der Verwendung bestimmter Formulare, oder wurde die Eingabengebühr gemäß § 14 TP 6 Abs. 3 lit. a GebG nicht entrichtet, so hat die Berufsvertretungsbehörde dem Antragsteller die Behebung des Mangels mit der Wirkung aufzutragen, dass das Verfahren nach fruchtlosem Ablauf einer gleichzeitig zu bestimmenden, angemessenen Frist ohne weiteres eingestellt wird.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40128766","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 23","id":"NOR40171291","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
 
 **Verfahren bei Inlandsbehörden**
 § 23. (1) Ergibt sich auf Grund des Antrages oder im Ermittlungsverfahren, dass der Fremde für seinen beabsichtigten Aufenthaltszweck einen anderen Aufenthaltstitel oder eine andere Dokumentation des unionsrechtlichen Aufenthaltsrechts benötigt, so ist er über diesen Umstand zu belehren; § 13 Abs. 3 AVG gilt.
-(2) Wäre dem Fremden, der sich im Ausland befindet, ein Aufenthaltstitel zu erteilen, hat die Behörde dies der örtlich zuständigen Berufsvertretungsbehörde zwecks Ausstellung eines Visums für die einmalige Einreise (§ 21 FPG iVm § 24 Abs. 3 FPG) mitzuteilen, wenn der Fremde dies zur Einreise benötigt. Der Umstand, dass die Ermittlung der erforderlichen erkennungsdienstlichen Daten auf Grund fehlender technischer Voraussetzungen nicht bereits bei Antragstellung bei der Berufsvertretungsbehörde erfolgte (§ 19 Abs. 5 erster Satz) steht dieser Mitteilung nicht entgegen. Die Mitteilung wird gegenstandlos, wenn der Fremde nicht binnen drei Monaten ab Mitteilung das Visum beantragt und über diesen Umstand von der Berufsvertretungsbehörde belehrt worden ist; das Verfahren bei der Behörde ist ohne weiteres einzustellen.
+(2) Wäre dem Fremden, der sich im Ausland befindet, ein Aufenthaltstitel zu erteilen, hat die Behörde dies der örtlich zuständigen Berufsvertretungsbehörde zwecks Ausstellung eines Visums für die einmalige Einreise (§ 21 iVm § 25 Abs. 1 FPG) mitzuteilen, wenn der Fremde dies zur Einreise benötigt. Der Umstand, dass die Ermittlung der erforderlichen erkennungsdienstlichen Daten auf Grund fehlender technischer Voraussetzungen nicht bereits bei Antragstellung bei der Berufsvertretungsbehörde erfolgte (§ 19 Abs. 5 erster Satz) steht dieser Mitteilung nicht entgegen. Die Mitteilung wird gegenstandlos, wenn der Fremde nicht binnen drei Monaten ab Mitteilung das Visum beantragt und über diesen Umstand von der Berufsvertretungsbehörde belehrt worden ist; das Verfahren bei der Behörde ist ohne weiteres einzustellen.
 (3) Wird der Aufenthaltstitel nicht binnen sechs Monaten ab Mitteilung (Abs. 2) bei der Behörde behoben, so ist das Verfahren ohne weiteres einzustellen. Allfällig vorher ergangene Erledigungen sind gegenstandslos.
-(4) Handelt es sich um den erstmaligen Antrag eines Kindes (§ 2 Abs. 1 Z 9), richten sich die Art und die Dauer seines Aufenthaltstitels nach dem Aufenthaltstitel der Mutter oder eines anderen Fremden, sofern diesem die Pflege und Erziehung des Kindes zukommt, bei Ableitung vom Vater aber nur dann, wenn diesem aus einem anderen Grund als wegen Verzichts der Mutter allein das Recht zur Pflege und Erziehung zukommt. Ist ein Elternteil ein im Bundesgebiet wohnhafter Österreicher, so ist dem Kind jedenfalls ein Aufenthaltstitel „Familienangehöriger” (§ 47 Abs. 2) zu erteilen; in allen anderen Fällen ist dem Kind ein Aufenthaltstitel mit dem Zweckumfang der Familienzusammenführung auszustellen.
+(4) Handelt es sich um den erstmaligen Antrag eines Kindes (§ 2 Abs. 1 Z 9), richten sich die Art und die Dauer seines Aufenthaltstitels nach dem Aufenthaltstitel der Mutter oder eines anderen Fremden, sofern diesem die Pflege und Erziehung des Kindes zukommt, bei Ableitung vom Vater aber nur dann, wenn diesem aus einem anderen Grund als wegen Verzichts der Mutter allein das Recht zur Pflege und Erziehung zukommt. Ist ein Elternteil ein im Bundesgebiet wohnhafter Österreicher, so ist dem Kind jedenfalls ein Aufenthaltstitel „Familienangehöriger“ (§ 47 Abs. 2) zu erteilen; in allen anderen Fällen ist dem Kind ein Aufenthaltstitel mit dem Zweckumfang der Familienzusammenführung auszustellen.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40149031","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
@@ -527,11 +537,11 @@ Der Zeitraum zwischen Ablauf der Gültigkeitsdauer des letzten Aufenthaltstitels
 § 32. Mit Ausnahme der Fälle des § 2 Abs. 1 Z 7 bedarf die Aufnahme einer selbständigen Erwerbstätigkeit unbeschadet zusätzlicher Berechtigungen nach anderen Bundes- oder Landesgesetzen der Ausstellung eines Aufenthaltstitels mit entsprechendem Zweckumfang.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40149034","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 33","id":"NOR40171292","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
 
 **Unselbständige Erwerbstätigkeit**
 § 33. (1) Die Berechtigung zur Ausübung einer unselbständigen Erwerbstätigkeit richtet sich – unbeschadet einer entsprechenden Aufenthalts- oder Niederlassungsberechtigung nach diesem Bundesgesetz – nach den Bestimmungen des Ausländerbeschäftigungsgesetzes.
-(2) Die Mitteilungen der regionalen Geschäftsstelle des Arbeitsmarktservice gemäß § 20e Abs. 1 AuslBG sind gegebenenfalls von der Behörde von Amts wegen einzuholen.
+(2) Die Mitteilungen der regionalen Geschäftsstelle des Arbeitsmarktservice gemäß §§ 20d Abs. 2 oder 20e Abs. 1 AuslBG sind gegebenenfalls von der Behörde von Amts wegen einzuholen.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40067965","since":"2006-01-01"} -->
@@ -560,14 +570,14 @@ Der Zeitraum zwischen Ablauf der Gültigkeitsdauer des letzten Aufenthaltstitels
 (4) Für in der zentralen Verfahrensdatei verarbeitete Daten gilt § 34 Abs. 2.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40154395","since":"2014-01-01","amended_by":"BGBl. I Nr. 144/2013"} -->
+<!-- {"label":"§ 37","id":"NOR40171293","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
 
 **Mitteilungs- und Mitwirkungspflichten**
 § 37. (1) Die Behörden nach diesem Bundesgesetz sind verpflichtet, der nach dem Wohnsitz des Fremden zuständigen Landespolizeidirektion die in § 27 Abs. 1 BFA-VG genannten Daten zum Zweck der Weiterverarbeitung im Rahmen des Zentralen Fremdenregisters zu überlassen, soweit sie nicht selbst technisch in der Lage sind, Daten im Rahmen des Zentralen Fremdenregisters zu verarbeiten.
 (2) Die Staatsbürgerschaftsbehörden haben der nach diesem Bundesgesetz zuständigen Behörde die Verleihung der Staatsbürgerschaft an einen Fremden mitzuteilen.
 (3) Die Strafgerichte haben Erhebungen von Anklagen wegen in die Zuständigkeit der Landesgerichte fallenden Vorsatztaten, rechtskräftige Verurteilungen unter Anschluss der Urteilsausfertigung, die Verhängung und Aufhebung der Untersuchungshaft und die Strafvollzugsanstalten und gerichtlichen Gefangenenhäuser den Antritt und das Ende einer Freiheitsstrafe von Fremden der nach diesem Bundesgesetz zuständigen Behörde mitzuteilen. Diese Mitteilungen hat die Behörde, soweit ein Beschwerdeverfahren anhängig ist, dem zuständigen Verwaltungsgericht des Landes zu übermitteln.
 (4) Hat die Behörde bei Vornahme einer Amtshandlung nach diesem Bundesgesetz den begründeten Verdacht, dass in Bezug auf einen bestimmten Fremden eine Aufenthaltsehe, Aufenthaltspartnerschaft oder Aufenthaltsadoption besteht, hat sie die Landespolizeidirektion von diesem Verdacht zu verständigen. Diese Verständigung hemmt den Ablauf der Frist gemäß § 8 VwGVG bis zum Einlangen einer Mitteilung der Landespolizeidirektion gemäß § 110 FPG bei der Behörde. Teilt die Landespolizeidirektion mit, dass keine Aufenthaltsehe, Aufenthaltspartnerschaft oder Aufenthaltsadoption besteht, oder erfolgt die Mitteilung der Landespolizeidirektion nicht binnen drei Monaten, hat die Behörde vom Vorliegen einer Ehe, eingetragenen Partnerschaft oder Adoption auszugehen, es sei denn die Landespolizeidirektion gibt binnen dieser Frist begründet bekannt, dass die Erhebungen noch nicht abgeschlossen werden konnten. Diesfalls verlängert sich die Frist für die Mitteilung gemäß § 110 FPG einmalig um weitere zwei Monate.
-(5) Die Behörden des Bundes, der Länder und Gemeinden, die Geschäftsstellen des Arbeitsmarktservice sowie die Träger der Sozialversicherung, die rechtmäßig über Daten verfügen, sind ermächtigt und auf Anfrage verpflichtet, der Behörde diese Daten zu übermitteln, sofern diese für ein Verfahren zur Erteilung eines Aufenthaltstitels benötigt werden. Eine Verweigerung der Auskunft ist nicht zulässig. Die Daten sind unverzüglich zu löschen, wenn sie für die Erfüllung des konkreten Zwecks nicht mehr benötigt werden.
+(5) Die Behörden des Bundes, der Länder und Gemeinden, die Geschäftsstellen des Arbeitsmarktservice sowie die Träger der Sozialversicherung, die rechtmäßig über Daten verfügen, sind ermächtigt und auf Anfrage verpflichtet, der Behörde diese Daten zu übermitteln, sofern diese für ein Verfahren nach diesem Bundesgesetz benötigt werden. Eine Verweigerung der Auskunft ist nicht zulässig. Die Daten sind unverzüglich zu löschen, wenn sie für die Erfüllung des konkreten Zwecks nicht mehr benötigt werden.
 (6) Die Behörden nach diesem Bundesgesetz sind ermächtigt und auf Anfrage verpflichtet, den Behörden des Bundes, der Länder und Gemeinden, den Geschäftsstellen des Arbeitsmarktservice sowie den Trägern der Sozialversicherung, Daten zu übermitteln, sofern diese die Daten zur Erfüllung der ihnen durch Bundesgesetz übertragenen Aufgaben sowie zur Durchsetzung zivilrechtlicher Ansprüche benötigen.
 
 ## § 38
@@ -615,7 +625,7 @@ vorliegt.
 (4) Erwächst die negative Entscheidung der regionalen Geschäftsstelle des Arbeitsmarktservice über die Zulassung in den Fällen des § 20d AuslBG in Rechtskraft, ist das Verfahren ohne weiteres einzustellen. Ist das Gutachten der Landesgeschäftsstelle des Arbeitsmarktservice in einem Verfahren über den Antrag zur Zulassung im Fall des § 24 AuslBG negativ, ist der Antrag ohne weiteres abzuweisen.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40149037","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 41a","id":"NOR40171294","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
 
 **Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“**
 § 41a. (1) Drittstaatsangehörigen kann in einem Verfahren gemäß § 24 Abs. 4 ein Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ erteilt werden, wenn
@@ -630,10 +640,10 @@ vorliegt.
 (4) Drittstaatsangehörigen kann in einem Verfahren gemäß § 24 Abs. 4 oder § 26 ein Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ erteilt werden, wenn sie
 - 1. die Voraussetzungen des 1. Teiles erfüllen und
 - 2. mindestens zwei Jahre über eine Aufenthaltsbewilligung gemäß § 67 verfügt haben.
-(5) Der Aufenthaltstitel „Rot-Weiß-Rot – Karte plus” ist an Drittstaatsangehörige im Fall der Rückstufung gemäß § 28 zu erteilen, wenn die Voraussetzungen des 1. Teiles erfüllt sind.
+(5) Der Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ ist an Drittstaatsangehörige im Fall der Rückstufung gemäß § 28 zu erteilen, wenn die Voraussetzungen des 1. Teiles erfüllt sind.
 (6) Drittstaatsangehörigen kann ein Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ erteilt werden, wenn sie
 - 1. die Voraussetzungen des 1. Teiles erfüllen und
-- 2. über einen Aufenthaltstitel gemäß § 45 verfügt haben und dieser gemäß § 20 Abs. 4 oder 4a erloschen ist.
+- 2. über einen Aufenthaltstitel gemäß § 45 verfügt haben und dieser gemäß § 20 Abs. 4 oder 4a erloschen ist oder gemäß § 10 Abs. 3 Z 3 oder Z 4 gegenstandslos wurde.
 (7) Drittstaatsangehörigen kann in einem Verfahren gemäß § 24 Abs. 4 ein Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ erteilt werden, wenn
 - 1. sie die Voraussetzungen des 1. Teiles erfüllen,
 - 2. sie über eine „Niederlassungsbewilligung“ verfügen und
@@ -705,19 +715,23 @@ verfügen.
 § 44a. In einem Verfahren auf Erteilung eines Aufenthaltstitels gemäß § 41a Abs. 9 Z 1 oder 2 oder § 43 Abs. 3 ist § 24 Abs. 1 und 2 sinngemäß anzuwenden.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40149040","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 45","id":"NOR40171295","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
 
-**Aufenthaltstitel „Daueraufenthalt – EU”**
-§ 45. (1) Drittstaatsangehörigen, die in den letzten fünf Jahren ununterbrochen zur Niederlassung berechtigt waren, kann ein Aufenthaltstitel „Daueraufenthalt – EU” erteilt werden, wenn sie
+**Aufenthaltstitel „Daueraufenthalt – EU“**
+§ 45. (1) Drittstaatsangehörigen, die in den letzten fünf Jahren ununterbrochen zur Niederlassung berechtigt waren, kann ein Aufenthaltstitel „Daueraufenthalt – EU“ erteilt werden, wenn sie
 - 1. die Voraussetzungen des 1. Teiles erfüllen und
 - 2. das Modul 2 der Integrationsvereinbarung (§ 14b) erfüllt haben.
 (2) Zur Niederlassung berechtigten Drittstaatsangehörigen ist die Zeit eines unmittelbar vorangehenden rechtmäßigen Aufenthalts im Bundesgebiet auf Grund einer Aufenthaltsbewilligung (§ 8 Abs. 1 Z 10) oder, eines Aufenthaltstitels „Aufenthaltsberechtigung besonderer Schutz“ (§ 57 AsylG 2005) zur Hälfte auf die Fünfjahresfrist gemäß Abs. 1 anzurechnen. Zur Niederlassung berechtigten Drittstaatsangehörigen ist die Zeit eines unmittelbar vorangehenden rechtmäßigen Aufenthaltes im Bundesgebiet aufgrund einer „Aufenthaltsberechtigung plus“ (§ 54 Abs. 1 Z 1 AsylG 2005) oder einer „Aufenthaltsberechtigung“ (§ 54 Abs. 1 Z 2 AsylG 2005) zur Gänze auf die Fünfjahresfrist anzurechnen.
 (3) Nach zwei Jahren ununterbrochener Niederlassung eines Inhabers eines Aufenthaltstitels „Blaue Karte EU“ gemäß § 50a Abs. 1 ist sein zuvor rechtmäßiger und ununterbrochener Aufenthalt in einem anderen Mitgliedstaat mit einem Aufenthaltstitel „Blaue Karte EU“ dieses Mitgliedstaates auf die Fünfjahresfrist gemäß Abs. 1 anzurechnen.
 (4) Die Fünfjahresfrist gemäß Abs. 1 wird durchbrochen, wenn sich der Drittstaatsangehörige innerhalb dieser Frist insgesamt länger als zehn Monate oder durchgehend mehr als sechs Monate außerhalb des Bundesgebietes aufgehalten hat. In diesen Fällen beginnt die Frist ab der letzten rechtmäßigen Einreise neuerlich zu laufen.
+(4a) Abweichend von Abs. 4 letzter Satz können bei Inhabern eines Aufenthaltstitels „Familienangehöriger“ die Zeiten einer rechtmäßigen Niederlassung vor Eintreten der Unterbrechung der Fünfjahresfrist gemäß Abs. 1 auf diese angerechnet werden, wenn
+- 1. sein Ehegatte, eingetragener Partner oder Elternteil Österreicher ist, der in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft steht und dessen Dienstort im Ausland liegt, oder
+- 2. sein Ehegatte, eingetragener Partner oder Elternteil Österreicher ist, der in einem Dienstverhältnis zu einer inländischen Körperschaft öffentlichen Rechts steht und dessen Dienstort im Ausland liegt, soweit die Tätigkeit dieser Körperschaft im Ausland im Interesse der Republik liegt und
+er die beabsichtigte Aufgabe der Niederlassung (§ 2 Abs. 2) der Behörde vorher mitgeteilt hat. Das Vorliegen der Voraussetzungen gemäß Z 1 oder 2 hat der Fremde nachzuweisen.
 (5) Abweichend von Abs. 4 wird bei Inhabern eines Aufenthaltstitels „Blaue Karte EU“ die Fünfjahresfrist gemäß Abs. 1 erst durchbrochen, wenn sich der Drittstaatsangehörige innerhalb dieser Frist insgesamt länger als 18 Monate oder durchgehend mehr als zwölf Monate außerhalb des EWR-Gebietes aufgehalten hat. In diesen Fällen beginnt die Frist ab der letzten rechtmäßigen Einreise neuerlich zu laufen.
 (6) Aus besonders berücksichtigungswürdigen Gründen, wie einer schwerwiegenden Erkrankung, der Erfüllung einer sozialen Verpflichtung oder der Leistung eines der allgemeinen Wehrpflicht vergleichbaren Dienstes, kann sich der Drittstaatsangehörige innerhalb der Fünfjahresfrist bis zu 24 Monate außerhalb des Bundesgebietes aufhalten, ohne sie zu unterbrechen, wenn er dies der Behörde nachweislich mitgeteilt hat.
 (7) Weiters wird die Fünfjahresfrist nicht unterbrochen, wenn sich der Drittstaatsangehörige im Rahmen seiner beruflichen Tätigkeit, insbesondere zur grenzüberschreitenden Erbringung von Dienstleistungen, außerhalb des Bundesgebietes aufhält.
-(8) Liegt eine Verständigung des Bundesamtes für Fremdenwesen und Asyl oder des Bundesverwaltungsgerichtes gemäß § 7 Abs. 3 AsylG 2005 vor, ist dem betreffenden Fremden ein Aufenthaltstitel „Daueraufenthalt – EU” von Amts wegen zu erteilen. Diese Amtshandlungen unterliegen nicht der Gebührenpflicht. Das Bundesamt für Fremdenwesen und Asyl oder das Bundesverwaltungsgericht ist von der rechtskräftigen Erteilung des Aufenthaltstitels zu verständigen.
+(8) Liegt eine Verständigung des Bundesamtes für Fremdenwesen und Asyl oder des Bundesverwaltungsgerichtes gemäß § 7 Abs. 3 AsylG 2005 vor, ist dem betreffenden Fremden ein Aufenthaltstitel „Daueraufenthalt – EU“ von Amts wegen zu erteilen. Diese Amtshandlungen unterliegen nicht der Gebührenpflicht. Das Bundesamt für Fremdenwesen und Asyl oder das Bundesverwaltungsgericht ist von der rechtskräftigen Erteilung des Aufenthaltstitels zu verständigen.
 (9) Liegt ein Fall des § 41a Abs. 6 vor, verkürzt sich die Fünfjahresfrist gemäß Abs. 1 auf 30 Monate.
 (10) Im Bundesgebiet aufhältigen Drittstaatsangehörigen ist auf Antrag ohne weiteres ein Aufenthaltstitel „Daueraufenthalt – EU“ zu erteilen, wenn ein Fall des § 59 Abs. 2 StbG vorliegt und sie in den letzten fünf Jahren zur Niederlassung berechtigt waren.
 (11) Abs. 1 gilt auch für Drittstaatsangehörige, denen in den letzten fünf Jahren ununterbrochen das unionsrechtliche Aufenthaltsrecht zugekommen ist, eine Aufenthaltsbeendigung trotz Verlusts dieses Aufenthaltsrechts jedoch unterblieben ist.
@@ -773,15 +787,15 @@ Unbeschadet eigener Unterhaltsmittel hat der Zusammenführende jedenfalls auch e
 Erwächst die negative Entscheidung der regionalen Geschäftsstelle des Arbeitsmarktservice über die Zulassung im Fall des § 20e Abs. 1 Z 1 AuslBG in Rechtskraft, ist das Verfahren ohne Weiteres einzustellen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40149043","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 49","id":"NOR40171296","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
 
 **3. Hauptstück**
 **Niederlassung von langfristig aufenthaltsberechtigten oder hochqualifizierten Drittstaatsangehörigen aus anderen Mitgliedstaaten und ihren Familienangehörigen**
-**Drittstaatsangehörige mit einem Aufenthaltstitel „Daueraufenthalt – EU” eines anderen Mitgliedstaates**
-§ 49. (1) Drittstaatsangehörigen, die einen Aufenthaltstitel „Daueraufenthalt – EU” eines anderen Mitgliedstaates besitzen, kann eine „Niederlassungsbewilligung – ausgenommen Erwerbstätigkeit” erteilt werden, wenn
+**Drittstaatsangehörige mit einem Aufenthaltstitel „Daueraufenthalt – EU“ eines anderen Mitgliedstaates**
+§ 49. (1) Drittstaatsangehörigen, die einen Aufenthaltstitel „Daueraufenthalt – EU“ eines anderen Mitgliedstaates besitzen, kann eine „Niederlassungsbewilligung – ausgenommen Erwerbstätigkeit“ erteilt werden, wenn
 - 1. sie die Voraussetzungen des 1. Teiles erfüllen und
 - 2. ein Quotenplatz vorhanden ist.
-(2) Drittstaatsangehörigen, die einen Aufenthaltstitel „Daueraufenthalt – EU” eines anderen Mitgliedstaates besitzen, kann für die Ausübung einer unselbständigen Erwerbstätigkeit ein Aufenthaltstitel „Rot-Weiß-Rot – Karte“ erteilt werden, wenn
+(2) Drittstaatsangehörigen, die einen Aufenthaltstitel „Daueraufenthalt – EU“ eines anderen Mitgliedstaates besitzen, kann für die Ausübung einer unselbständigen Erwerbstätigkeit ein Aufenthaltstitel „Rot-Weiß-Rot – Karte“ erteilt werden, wenn
 - 1. sie die Voraussetzungen des 1. Teiles erfüllen,
 - 2. ein Quotenplatz vorhanden ist und
 - 3. eine schriftliche Mitteilung der regionalen Geschäftsstelle des Arbeitsmarktservice gemäß § 20d Abs. 1 Z 1, 2, 3 oder 4 AuslBG vorliegt.
@@ -790,16 +804,16 @@ Erwächst die negative Entscheidung der regionalen Geschäftsstelle des Arbeitsm
 - 2. wegen des Mangels an einem Quotenplatz zurückzuweisen ist oder
 - 3. wegen zwingender Erteilungshindernisse gemäß § 11 Abs. 1 abzuweisen ist.
 Erwächst die negative Entscheidung der regionalen Geschäftsstelle des Arbeitsmarktservice über die Zulassung im Fall des § 20d AuslBG in Rechtskraft, ist das Verfahren ohne weiteres einzustellen.
-(4) Drittstaatsangehörigen, die einen Aufenthaltstitel „Daueraufenthalt – EU” eines anderen Mitgliedstaates besitzen, kann für die Ausübung einer selbständigen Erwerbstätigkeit „Niederlassungsbewilligung” erteilt werden, wenn
+(4) Drittstaatsangehörigen, die einen Aufenthaltstitel „Daueraufenthalt – EU“ eines anderen Mitgliedstaates besitzen, kann für die Ausübung einer selbständigen Erwerbstätigkeit eine „Niederlassungsbewilligung“ erteilt werden, wenn
 - 1. sie die Voraussetzungen des 1. Teiles erfüllen und
 - 2. ein Quotenplatz vorhanden ist.
 (5) Ein Antrag gemäß Abs. 1, 2 und 4 ist binnen einer Frist von drei Monaten ab der Einreise zu stellen. Dieser Antrag berechtigt nicht zu einem länger als drei Monate dauernden Aufenthalt ab der Einreise in das Bundesgebiet. In den Fällen der Abs. 1 und 4 hat die Behörde binnen einer Frist von vier Monaten zu entscheiden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40149044","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 50","id":"NOR40171297","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
 
-**Familienangehörige von Drittstaatsangehörigen mit einem Aufenthaltstitel „Daueraufenthalt – EU” eines anderen Mitgliedstaates**
-§ 50. (1) Familienangehörigen von Drittstaatsangehörigen mit einem Aufenthaltstitel „Daueraufenthalt – EU” eines anderen Mitgliedstaates kann in den Fällen des § 49 Abs. 1 eine „Niederlassungsbewilligung – ausgenommen Erwerbstätigkeit”, in den Fällen des § 49 Abs. 2 ein Aufenthaltstitel „Rot-Weiß-Rot – Karte plus” und in den Fällen des § 49 Abs. 3 eine „Niederlassungsbewilligung” erteilt werden, wenn
+**Familienangehörige von Drittstaatsangehörigen mit einem Aufenthaltstitel „Daueraufenthalt – EU“ eines anderen Mitgliedstaates**
+§ 50. (1) Familienangehörigen von Drittstaatsangehörigen mit einem Aufenthaltstitel „Daueraufenthalt – EU“ eines anderen Mitgliedstaates kann in den Fällen des § 49 Abs. 1 eine „Niederlassungsbewilligung – ausgenommen Erwerbstätigkeit“, in den Fällen des § 49 Abs. 2 ein Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ und in den Fällen des § 49 Abs. 4 eine „Niederlassungsbewilligung“ erteilt werden, wenn
 - 1. sie die Voraussetzungen des 1. Teiles erfüllen und
 - 2. im Fall des Ehegatten oder eingetragenen Partners zum Zeitpunkt der Niederlassung eine aufrechte Ehe oder eingetragene Partnerschaft mit dem Drittstaatsangehörigen besteht.
 (2) In den Fällen des Abs. 1 ist der Antrag binnen einer Frist von drei Monaten ab der Einreise zu stellen. Dieser Antrag berechtigt nicht zu einem länger als drei Monate dauernden Aufenthalt ab der Einreise in das Bundesgebiet. In solchen Fällen hat die Behörde binnen einer Frist von vier Monaten zu entscheiden.
@@ -906,12 +920,12 @@ Für den Erwerb des Rechts nach den Z 1 und 2 gelten die Zeiten der Erwerbstäti
 (3) Zum Daueraufenthalt berechtigten Angehörigen gemäß Abs. 1 und 2 ist auf Antrag bei Vorliegen der Voraussetzungen der Abs. 1 und 2 eine Daueraufenthaltskarte für die Dauer von zehn Jahren auszustellen. Dieser Antrag ist vor Ablauf der Gültigkeitsdauer der Aufenthaltskarte zu stellen. § 1 Abs. 2 Z 1 gilt nicht.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40141134","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
+<!-- {"label":"§ 55","id":"NOR40171298","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
 
 **Nichtbestehen, Fortbestand und Überprüfung des Aufenthaltsrechts für mehr als drei Monate**
 § 55. (1) EWR-Bürgern und ihren Angehörigen kommt das Aufenthaltsrecht gemäß §§ 51, 52, 53 und 54 zu, solange die dort genannten Voraussetzungen erfüllt sind.
 (2) Der Fortbestand der Voraussetzungen kann bei einer Meldung gemäß §§ 51 Abs. 3 und 54 Abs. 6 oder aus besonderem Anlass wie insbesondere Kenntnis der Behörde vom Tod des unionsrechtlich aufenthaltsberechtigten EWR-Bürgers oder einer Scheidung überprüft werden.
-(3) Besteht das Aufenthaltsrecht gemäß §§ 51, 52 und 54 nicht, weil eine Gefährdung aus Gründen der öffentlichen Ordnung oder Sicherheit vorliegt, die Nachweise nach § 53 Abs. 2 oder § 54 Abs. 2 nicht erbracht werden oder die Voraussetzungen für dieses Aufenthaltsrecht nicht mehr vorliegen, hat die Behörde den Betroffenen hievon schriftlich in Kenntnis zu setzen und ihm mitzuteilen, dass das Bundesamt für Fremdenwesen und Asyl hinsichtlich einer möglichen Aufenthaltsbeendigung befasst wurde. Das Bundesamt für Fremdenwesen und Asyl ist unverzüglich, spätestens jedoch gleichzeitig mit der Mitteilung an den Antragsteller, zu befassen. Dies gilt nicht in einem Fall gemäß § 54 Abs. 7.
+(3) Besteht das Aufenthaltsrecht gemäß §§ 51, 52 und 54 nicht, weil eine Gefährdung aus Gründen der öffentlichen Ordnung oder Sicherheit vorliegt, die Nachweise nach § 53 Abs. 2 oder § 54 Abs. 2 nicht erbracht werden oder die Voraussetzungen für dieses Aufenthaltsrecht nicht mehr vorliegen, hat die Behörde den Betroffenen hievon schriftlich in Kenntnis zu setzen und ihm mitzuteilen, dass das Bundesamt für Fremdenwesen und Asyl hinsichtlich einer möglichen Aufenthaltsbeendigung befasst wurde. Das Bundesamt für Fremdenwesen und Asyl ist unverzüglich, spätestens jedoch gleichzeitig mit der Mitteilung an den Antragsteller, zu befassen. Dies gilt nicht in einem Fall gemäß § 54 Abs. 7. Während eines Verfahrens zur Aufenthaltsbeendigung ist der Ablauf der Frist gemäß § 8 VwGVG gehemmt.
 (4) Unterbleibt eine Aufenthaltsbeendigung (§ 9 BFA-VG), hat das Bundesamt für Fremdenwesen und Asyl dies der Behörde mitzuteilen. Sofern der Betroffene nicht bereits über eine gültige Dokumentation verfügt, hat die Behörde in diesem Fall die Dokumentation des Aufenthaltsrechts unverzüglich vorzunehmen oder dem Betroffenen einen Aufenthaltstitel zu erteilen, wenn dies nach diesem Bundesgesetz vorgesehen ist.
 (5) Unterbleibt eine Aufenthaltsbeendigung von Drittstaatsangehörigen, die Angehörige sind, aber die Voraussetzungen nicht mehr erfüllen, ist diesen Angehörigen ein Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ quotenfrei zu erteilen.
 (6) Erwächst eine Aufenthaltsbeendigung in Rechtskraft, ist ein nach diesem Bundesgesetz anhängiges Verfahren einzustellen. Das Verfahren ist im Fall der Aufhebung einer Aufenthaltsbeendigung fortzusetzen, wenn nicht neuerlich eine aufenthaltsbeendende Maßnahme gesetzt wird.
@@ -998,7 +1012,7 @@ Eine Haftungserklärung ist zulässig.
 (3) Dient der Aufenthalt des Drittstaatsangehörigen dem Besuch einer Schule im Sinne des Abs. 1, ist die Verlängerung einer Aufenthaltsbewilligung für diesen Zweck nur zulässig, wenn der Drittstaatsangehörige einen Nachweis über den Schulerfolg und in den Fällen des Abs. 1 Z 5 darüber hinaus über die Aufnahme als ordentlicher Schüler erbringt. Liegen Gründe vor, die der Einflusssphäre des Drittstaatsangehörigen entzogen, unabwendbar oder unvorhersehbar sind, kann trotz Fehlens des Schulerfolges eine Aufenthaltsbewilligung verlängert werden.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40149049","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 64","id":"NOR40171299","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
 
 **Studierende**
 § 64. (1) Drittstaatsangehörigen kann eine Aufenthaltsbewilligung für Studierende ausgestellt werden, wenn sie
@@ -1007,7 +1021,7 @@ Eine Haftungserklärung ist zulässig.
 Eine Haftungserklärung ist zulässig.
 (2) Die Ausübung einer Erwerbstätigkeit richtet sich nach dem Ausländerbeschäftigungsgesetz. Diese Erwerbstätigkeit darf das Erfordernis des Studiums als ausschließlicher Aufenthaltszweck nicht beeinträchtigen.
 (3) Dient der Aufenthalt des Drittstaatsangehörigen der Durchführung eines ordentlichen oder außerordentlichen Studiums, ist die Verlängerung einer Aufenthaltsbewilligung für diesen Zweck nur zulässig, wenn dieser nach den maßgeblichen studienrechtlichen Vorschriften einen Studienerfolgsnachweis der Universität, Fachhochschule, akkreditierten Privatuniversität, Pädagogischen Hochschule oder anerkannten privaten Pädagogischen Hochschule erbringt. Gleiches gilt beim Besuch eines anerkannten privaten Studienganges oder anerkannten privaten Hochschullehrganges. Liegen Gründe vor, die der Einflusssphäre des Drittstaatsangehörigen entzogen, unabwendbar oder unvorhersehbar sind, kann trotz Fehlens des Studienerfolges eine Aufenthaltsbewilligung verlängert werden.
-(4) Drittstaatsangehörigen, die ein Studium gemäß Abs. 1 Z 2 erfolgreich abgeschlossen haben und die Erteilung eines Aufenthaltstitels gemäß § 41 Abs. 2 Z 3 anstreben, kann auf begründeten Antrag einmalig bestätigt werden, dass ein weiterer Aufenthalt im Bundesgebiet für einen Zeitraum von sechs Monaten zum Zweck der Arbeitssuche erlaubt ist, sofern die Voraussetzungen des 1. Teiles weiter vorliegen.
+(4) Drittstaatsangehörigen, die ein Studium gemäß Abs. 1 Z 2 erfolgreich abgeschlossen haben und die Erteilung eines Aufenthaltstitels gemäß § 41 anstreben, kann auf Antrag einmalig bestätigt werden, dass ein weiterer Aufenthalt im Bundesgebiet für einen Zeitraum von sechs Monaten zum Zweck der Arbeitssuche erlaubt ist, sofern die Voraussetzungen des 1. Teiles weiter vorliegen. § 19 gilt.
 (5) Anträge gemäß Abs. 4 sind vor Ablauf der Gültigkeitsdauer des Aufenthaltstitels gemäß Abs. 1 zu stellen und begründen kein Aufenthalts- oder Bleiberecht nach diesem Bundesgesetz. Ebenso stehen sie der Erlassung und Durchführung von Maßnahmen nach dem FPG nicht entgegen und können daher in Verfahren nach dem FPG keine aufschiebende Wirkung entfalten.
 (6) Nähere Bestimmungen über Form, Inhalt und vorzulegende Nachweise für die Bestätigung gemäß Abs. 4 hat der Bundesminister für Inneres mit Verordnung festzulegen.
 
@@ -1030,22 +1044,23 @@ Eine Haftungserklärung ist zulässig.
 (2) Die Aufenthaltsbewilligung ist befristet für höchstens ein Jahr auszustellen und nicht verlängerbar. Die Änderung des Aufenthaltszwecks oder des Aufenthaltstitels im Rahmen eines Zweckänderungsverfahrens (§ 26) oder eines Verfahrens gemäß § 24 Abs. 4 ist, ausgenommen in den Fällen des § 47 Abs. 2, nicht zulässig. Ebenso wenig darf Inhabern einer Aufenthaltsbewilligung mit anderem Zweckumfang oder eines anderen Aufenthaltstitels eine Aufenthaltsbewilligung für Sozialdienstleistende im Rahmen dieser Verfahren (§§ 24 Abs. 4 und 26) erteilt werden.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40112612","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 67","id":"NOR40171300","since":"2015-07-20"} -->
 
 **Forscher**
 § 67. (1) Drittstaatsangehörigen kann eine „Aufenthaltsbewilligung – Forscher“ mit bis zu zweijähriger Gültigkeitsdauer ausgestellt werden, wenn
-- 1. sie die Voraussetzungen des 1. Teiles erfüllen und
-- 2. eine Tätigkeit, die vom sachlichen Geltungsbereich des Ausländerbeschäftigungsgesetzes ausgenommen ist, für eine Forschungseinrichtung ausüben.
-(2) Liegt eine Aufnahmevereinbarung einer zertifizierten Forschungseinrichtung mit einem Drittstaatsangehörigen vor (§ 68), ist ihm eine Aufenthaltsbewilligung als Forscher zu erteilen. In diesem Fall entfällt die Prüfung der Voraussetzungen des § 11 Abs. 2 Z 3 und 4.
+- 1. sie die Voraussetzungen des 1. Teiles erfüllen,
+- 2. eine Tätigkeit, die vom sachlichen Geltungsbereich des Ausländerbeschäftigungsgesetzes ausgenommen ist, für eine Forschungseinrichtung ausüben und
+- 3. sie eine mit einer Forschungseinrichtung (§ 71 Abs. 1) abgeschlossene Aufnahmevereinbarung (§ 68) nachweisen.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr 70/2015)
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40067999","since":"2006-01-01"} -->
+<!-- {"label":"§ 68","id":"NOR40171301","since":"2015-07-20"} -->
 
 **Aufnahmevereinbarung**
 § 68. Die Forschungseinrichtung hat vor Abschluss einer Aufnahmevereinbarung die Qualifikation des Forschers für das konkrete Forschungsprojekt zu prüfen. Diese hat jedenfalls zu enthalten:
 - 1. die Vertragspartner;
 - 2. den Zweck, die Dauer, den Umfang und die Finanzierung des konkreten Forschungsprojektes;
-- 3. eine Haftungserklärung gegenüber allen Gebietskörperschaften für Aufenthalts- und Rückführungskosten; diese Haftung endet sechs Monate nach Auslaufen der Aufnahmevereinbarung, es sei denn, sie wurde erschlichen.
+- 3. Angaben über das monatliche Bruttoentgelt oder diesem gleichzusetzende Einkünfte.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR40112613","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
@@ -1086,7 +1101,7 @@ Dem Antrag ist ein Gutachten der Österreichischen Forschungsförderungsgesellsc
 in Kenntnis zu setzen.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40149051","since":"2013-04-18","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 77","id":"NOR40171302","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
 
 **3. TEIL**
 **STRAF-, SCHLUSS- UND ÜBERGANGSBESTIMMUNGEN**
@@ -1100,8 +1115,8 @@ in Kenntnis zu setzen.
 begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 50 Euro bis zu 250 Euro, im Fall ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu einer Woche, zu bestrafen.
 (2) Wer
 - 1. der Meldeverpflichtung gemäß § 70 Abs. 4 oder § 71 Abs. 4 nicht nachkommt;
-- 2. eine Haftungserklärung oder Patenschaftserklärung (§ 2 Abs. 1 Z 15 oder 18) abgibt, obwohl er weiß oder wissen müsste, dass seine Leistungsfähigkeit zum Tragen der in Betracht kommenden Kosten nicht ausreicht und er daher seiner Verpflichtung aus der Haftungserklärung oder Patenschaftserklärung nicht nachkommen kann oder nicht nachkommen wird können;
-- 3. während einer aufrechten Haftungserklärung oder Patenschaftserklärung (§ 2 Abs. 1 Z 15 oder 18) Handlungen setzt, von denen er weiß oder wissen müsste, dass sie zum Verlust seiner Leistungsfähigkeit führen;
+- 2. eine Haftungserklärung (§ 2 Abs. 1 Z 15) abgibt, obwohl er weiß oder wissen müsste, dass seine Leistungsfähigkeit zum Tragen der in Betracht kommenden Kosten nicht ausreicht und er daher seiner Verpflichtung aus der Haftungserklärung nicht nachkommen kann oder nicht nachkommen wird können;
+- 3. während einer aufrechten Haftungserklärung (§ 2 Abs. 1 Z 15) Handlungen setzt, von denen er weiß oder wissen müsste, dass sie zum Verlust seiner Leistungsfähigkeit führen;
 - 4. Sprachdiplome oder Kurszeugnisse gemäß § 21a ausstellt, obwohl er weiß oder wissen müsste, dass der Drittstaatsangehörige nicht über die erforderlichen Kenntnisse verfügt;
 - 5. Nachweise gemäß § 14a Abs. 4 Z 1 oder 2 oder § 14b Abs. 2 Z 1 oder 2 ausstellt, obwohl er weiß oder wissen müsste, dass der Drittstaatsangehörige nicht über die erforderlichen Kenntnisse verfügt oder
 - 6. eine Aufnahmevereinbarung (§ 68) abschließt, ohne im Einzelfall die erforderliche Qualifikation des Forschers ausreichend festgestellt zu haben
@@ -1190,13 +1205,13 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 (21) Die §§ 2 Abs. 6, 3 Abs. 2, 3a, 3b samt Überschrift, 4, 10 Abs. 3 Z 4, 11 Abs. 1 Z 1 und 3, Abs. 3 und 5, 12 Abs. 2, 5 und 6, 13 Abs. 2 Z 3 und Abs. 7, 14b Abs. 1, 19 Abs. 1, 7 und 12, 21 Abs. 2 Z 6 bis 10 und Abs. 6, 23 Abs. 2, 33 Abs. 2, 37 Abs. 5, 41a Abs. 6 Z 2, 45 Abs. 4a, 49 Abs. 4, 50 Abs. 1, 55 Abs. 3, 64 Abs. 4, 67 Abs. 1 Z 1 bis 3, 68 Z 3, 77 Abs. 2 Z 2 und 3, 83 Z 1 und 3 sowie der Eintrag zu § 3b im Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2015 treten mit 20. Juli 2015 in Kraft. § 67 Abs. 2 tritt mit Ablauf des 19. Juli 2015 außer Kraft.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40162441","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 83","id":"NOR40171304","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
 
 **Vollziehung**
 § 83. Mit der Vollziehung
-- 1. der §§ 13, 38 Abs. 1 und 76 Abs. 1 ist die Bundesregierung,
+- 1. der §§ 13 und 38 Abs. 1 ist die Bundesregierung,
 - 2. der §§ 5 Abs. 2 und 7 ist der Bundesminister für Europa, Integration und Äußeres im Einvernehmen mit dem Bundesminister für Inneres,
-- 3. des § 15 Abs. 4 ist der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen,
+- 3. des § 15 Abs. 2 ist der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen,
 - 4. der §§ 17 und 18 ist der Bundesminister für Europa, Integration und Äußeres und
 - 5. der übrigen Bestimmungen ist der Bundesminister für Inneres
 betraut.
