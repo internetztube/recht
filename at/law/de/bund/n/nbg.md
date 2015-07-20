@@ -412,20 +412,20 @@ zu erstatten und die diesbezüglich geforderten Unterlagen vorzulegen.
 § 63. Die Einziehung von Banknoten wird durch die EZB festgelegt.
 
 ## Art. 12 § 67
-<!-- {"label":"Art. 12 § 67","id":"NOR12057010","since":"1999-01-01","amended_by":"BGBl. I Nr. 60/1998"} -->
+<!-- {"label":"Art. 12 § 67","id":"NOR40171494","since":"2015-07-20","amended_by":"BGBl. I Nr. 68/2015"} -->
 
 **ARTIKEL XII**
 **Rechnungslegung**
 § 67. (1) Das Geschäftsjahr der Oesterreichischen Nationalbank beginnt am 1. Jänner und endet am 31. Dezember.
 (2) Die Bilanz sowie die Gewinn- und Verlustrechnung sind unter Heranziehung der vom EZB-Rat gemäß Artikel 26 Abs. 4 des ESZB/EZB-Statutes erlassenen Vorschriften aufzustellen und mit 31. Dezember jeden Jahres abzuschließen. Im übrigen finden bei der Erstellung der Bilanz sowie der Gewinn- und Verlustrechnung die Grundsätze der ordnungsmäßigen Buchführung Anwendung.
-(3) Die Bestimmungen des dritten Buches des Handelsgesetzbuchs finden nur insoweit Anwendung, als sie mit diesem Bundesgesetz in Einklang stehen; insbesondere sind die §§ 199 sowie 244 bis 267 des Handelsgesetzbuchs nicht anzuwenden.
+(3) Die Bestimmungen des dritten Buches des Unternehmensgesetzbuches – UGB, dRGBl. S. 219/1897, finden nur insoweit Anwendung, als sie mit diesem Bundesgesetz in Einklang stehen; insbesondere sind die §§ 199, 225 Abs. 3 und 6, 227, 237 Abs. 1 Z 5, sowie 244 bis 267b UGB nicht anzuwenden.
 
 ## Art. 12 § 68
-<!-- {"label":"Art. 12 § 68","id":"NOR40130244","since":"2011-08-01","amended_by":"BGBl. I Nr. 50/2011"} -->
+<!-- {"label":"Art. 12 § 68","id":"NOR40171495","since":"2015-07-20","amended_by":"BGBl. I Nr. 68/2015"} -->
 
 § 68. (1) Bis längstens 31. Mai des dem Geschäftsjahr folgenden Kalenderjahres hat das Direktorium einen Geschäftsbericht über das abgelaufene Geschäftsjahr sowie den um den Anhang erweiterten und von den Rechnungsprüfern geprüften Jahresabschluß dem Generalrat zur Genehmigung vorzulegen.
 (2) Nach Genehmigung durch den Generalrat sind der Geschäftsbericht und der Jahresabschluß der Generalversammlung zur Beschlußfassung vorzulegen.
-(3) Auf den Geschäftsbericht finden die Bestimmungen des § 243 Abs. 1 bis 3, mit Ausnahme von Abs. 2 letzter Satz und Abs. 3 Z 2 und Z 5, HGB Anwendung.
+(3) Auf den Geschäftsbericht finden die Bestimmungen des § 243 Abs. 1 bis 3, mit Ausnahme von Abs. 2 letzter Satz und Abs. 3 Z 1, 2 und 5, UGB Anwendung.
 (4) Gesondert auszuweisen sind im Geschäftsbericht direkte und indirekte Beteiligungen an Unternehmen, insbesondere der Anteil am Kapital und an den Stimmrechten sowie das Nennkapital.
 
 ## Art. 12 § 68a
