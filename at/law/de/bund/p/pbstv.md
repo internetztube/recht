@@ -149,21 +149,25 @@ _____________________________________________________________________
 **) für Fahrzeuge mit Dieselmotor
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40017964","since":"2001-04-25","amended_by":"BGBl. II Nr. 165/2001"} -->
+<!-- {"label":"§ 7","id":"NOR40172665","since":"2015-07-20","amended_by":"BGBl. II Nr. 200/2015"} -->
 
 **Beschaffenheit der Begutachtungsplakette**
-§ 7. (1) Begutachtungsplaketten müssen aus einer lichtechten, wetterfesten, schlagfesten, widerstandsfähigen und PVC-freien Folie bestehen und der innerste Kreis muß als Chromhologramm ausgeführt sein, das dauernd fest mit der Folie verbunden ist und das Bundeswappen mit der Umschrift „Republik Österreich” zu enthalten hat.
+§ 7. (1) Begutachtungsplaketten müssen aus einer lichtechten, wetterfesten, schlagfesten, widerstandsfähigen und PVC-freien Folie bestehen und der innerste Kreis muß als Chromhologramm ausgeführt sein, das dauernd fest mit der Folie verbunden ist und das Bundeswappen mit der Umschrift „Republik Österreich“ zu enthalten hat.
 (2) Die Folie muß folgende Voraussetzungen erfüllen:
 - 1. sie muß aus einem im Licht eines Scheinwerfers weiß oder gelb rückstrahlenden Stoff bestehen,
 - 2. ihre rückstrahlenden Teile müssen vollständig unter einer glatten Oberfläche liegen und hinsichtlich ihrer Rückstrahlwirkung den Anforderungen der Anlage 5 entsprechen,
-- 3. (Anm.: aufgehoben durch BGBl. II Nr. 165/2001)
-- 4. sie muß auf der Rückseite mit einer bis zur Anbringung am Fahrzeug geschützten, vorbeschichteten, druckempfindlichen, zur Anbringung an starren Teilen des Fahrzeuges bei Temperaturen von nicht weniger als -5 ºC geeigneten Klebeschicht versehen sein, die Haftung am Fahrzeug muß innerhalb eines Temperaturbereiches von -35 ºC bis +70 ºC gewährleistet sein,
+- 3. sie muss ein zusätzliches Schutzzeichen (gelasertes Sicherheitsbild) aufweisen, das unter der Außenschicht der Folie angebracht ist und einen integralen Bestandteil der retro-reflektierenden Folie bildet und das weder durch chemische noch durch mechanische Einwirkung geändert oder eliminiert werden kann; dieses Schutzzeichen ist nicht offensichtlich, sondern erst bei einem Winkel von 18
+/Dokumente/Bundesnormen/NOR40172665/image001.png
+  +/- 3
+/Dokumente/Bundesnormen/NOR40172665/image001.png
+  bezogen auf die Senkrechte gut sichtbar,
+- 4. sie muß auf der Rückseite mit einer bis zur Anbringung am Fahrzeug geschützten, vorbeschichteten, druckempfindlichen, zur Anbringung an starren Teilen des Fahrzeuges bei Temperaturen von nicht weniger als 5 ºC geeigneten Klebeschicht versehen sein, die Haftung am Fahrzeug muß innerhalb eines Temperaturbereiches von 35 ºC bis +70 ºC gewährleistet sein,
 - 5. sie muß mit einem vom Bundesminister für Verkehr, Innovation und Technologie festgesetzten Wasserzeichen versehen sein, das unter den Außenschichten der Folie angebracht ist und ohne Zerstörung der Folie weder durch chemische noch durch mechanische Einwirkungen entfernt werden kann,
 - 6. sie muß auf dem an ihrem Kopf befindlichen weißen Feld eine aus lateinischen Großbuchstaben und arabischen Ziffern bestehende fortlaufende Numerierung tragen, die zur nachträglichen Ermittlung des Erzeugers der Plakette geeignet ist,
 - 7. sie muß die Prüfvorschrift nach Anlage 5 erfüllen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40100080","since":"2008-07-09","amended_by":"BGBl. II Nr. 240/2008"} -->
+<!-- {"label":"§ 8","id":"NOR40172666","since":"2015-07-20","amended_by":"BGBl. II Nr. 200/2015"} -->
 
 **Ermächtigung zur Herstellung von Begutachtungsplaketten**
 § 8. (1) Die Ermächtigung zur Herstellung von Begutachtungsplaketten (§ 57a Abs. 7 KFG 1967) kann nur erteilt werden, wenn der Antragsteller die Gewerbeberechtigung zur Ausübung des Gewerbes der Schilderhersteller und des Gewerbes der Kunststoffverarbeiter besitzt. Bei juristischen Personen muß der gewerberechtliche Geschäftsführer diese Voraussetzungen erfüllen.
@@ -176,7 +180,7 @@ _____________________________________________________________________
 - 4.2 Organisation und Leitung von Produktionen, die hohen Sicherheitsanforderungen unterliegen,
 - 4.3 geordnete und kontrollierte Bestell- und Lieferorganisation.
 (3) Der Hersteller der Begutachtungsplakette hat in diese über Anordnung der bestellenden Behörde das Kennzeichen der mit der Begutachtungsplakette gemeinsam zu liefernden Kennzeichentafel in die Begutachtungsplakette einzuperforieren und der Kennzeichentafel beizupacken. Der Hersteller der Begutachtungsplakette hat den von ihm belieferten Behörden kostenlos eine Maschine zum Anbringen der Kennzeichenperforation beizustellen und diese kostenlos zu warten und betriebsfähig zu halten sowie für die Dauer dieser Arbeiten unentgeltlich eine Ersatzmaschine zur Verfügung zu stellen. Der Hersteller der Begutachtungsplakette hat weiters in angemessenem Zeitraum den ermächtigten Stellen kostenlos eine Software zur Erfassung der Daten des Begutachtungsformblattes zur Verfügung zu stellen und für erforderliche Anpassungen und Aktualisierungen dieser Software zu sorgen. Diese Software muss auch die erforderlichen Applikationen für die im Rahmen der Qualitätssicherung durchzuführenden Revisionen des Landeshauptmannes aufweisen. Diese Leistungen sind Bestandteil der Herstellungskosten.
-(4) Das Entgelt für den Hersteller wird mit 1,45 Euro pro Begutachtungsplakette mit Chromhologramm festgesetzt.
+(4) Das Entgelt für den Hersteller wird mit 1,90 Euro pro Begutachtungsplakette festgesetzt.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40129684","since":"2011-06-30","amended_by":"BGBl. II Nr. 207/2011"} -->
@@ -577,7 +581,7 @@ Die Prüfung hat in Anlehnung an DIN 53289 zu erfolgen. Anschließend an den Sch
   - b) es muß im abgeschälten Bereich das Schutzzeichen deutlich erkennbar beschädigt sein; dies ist nach Z 2 lit. b zu prüfen, dh. das Schutzzeichen muß bei visueller Prüfung nach Z 2 lit. c eindeutig sichtbar sein, oder es müssen durch Augenschein deutlich erkennbare Veränderungen des Folienkörpers (Risse, Schuppen an der Oberfläche der Folie, deutliche Verwerfungen, Stauchungen des Folienkörpers) aufgetreten sein.
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40148741","since":"2013-03-08","amended_by":"BGBl. II Nr. 70/2013"} -->
+<!-- {"label":"Anl. 6","id":"NOR40172671","since":"2015-07-20","amended_by":"BGBl. II Nr. 200/2015"} -->
 
 **Anlage 6**
 **(§ 10)**
@@ -593,12 +597,12 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | nicht ordnungsgemäß angebracht | LM, SM |
 | Beschriftung fehlt oder ist unleserlich | LM, SM |
 | umgebogen, beschädigt | LM, SM |
-| entspricht nicht den Fahrzeugdokumenten oder -aufzeichnungen | VM, SM |
+| entspricht nicht den Fahrzeugdokumenten oder aufzeichnungen | VM, SM |
 | 0.2 | Fahrzeugidentifizierungsnummer |
 | fehlt oder unauffindbar | SM |
 | unvollständig oder unleserlich | SM |
 | nicht original | SM |
-| entspricht nicht den Fahrzeugdokumenten oder -aufzeichnungen | SM |
+| entspricht nicht den Fahrzeugdokumenten oder aufzeichnungen | SM |
 | 0.3 | Motortype |
 | fehlt, unvollständig, nicht lesbar, nicht der Fahrzeuggenehmigung entsprechend | SM, VM | Für Prüfungen gem. § 56 KFG und § 58 KFG relevant |
 | 1 | Bremsanlage |
@@ -651,7 +655,7 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Absperrhähne oder selbstabsperrendes Kupplungskopfventil schadhaft | LM, SM |
 | unsicher befestigt/unsachgemäß montiert | SM |
 | übermäßige Leckage | SM, GV |
-| Schutzklappe für Anhängeranschluss fehlt | SM |
+| Schutzklappe für Anhängeranschluss fehlt | LM, SM |
 | mangelhafte Funktion | SM, GV |
 | 1.1.9 | Energievorratsbehälter, Druckluftbehälter |
 | Behälter beschädigt, korrodiert, undicht, | LM, SM, GV |
@@ -695,12 +699,12 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Trommel oder Scheibe gerissen | LM, SM, GV |
 | Trommel oder Scheibe ungenügend gesichert oder gebrochen | GV |
 | Trommel oder Scheibe verschmutzt (Öl, Fett usw.) | SM, GV |
-| fehlende Bremstrommel oder -scheibe | GV |
+| fehlende Bremstrommel oder scheibe | GV |
 | Ankerplatte ungenügend gesichert | SM |
 | Bremsträger locker | GV |
 | 1.1.15 | Bremsseile, Bremszugstangen, Bremsbetätigungshebel, Bremsgestänge |
 | Betätigungskräfte zu groß, schwergängig | LM, SM |
-| Seile beschädigt, unsachgemäß verlegt | SM, GV | z.B.: verknotet |
+| Seile beschädigt, unsachgemäß verlegt | SM, GV | z. B.: verknotet |
 | Ausfallgefahr | GV |
 | Freigängigkeit der Bremsanlage beeinträchtigt | SM |
 | Bauteil übermäßig abgenutzt oder korrodiert | SM, GV |
@@ -730,9 +734,9 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Klemmt oder ist unwirksam | SM, GV |
 | fehlt | SM, GV |
 | undicht | SM, GV |
-| Typenschild fehlt | VM | z.B.: ALB-Schild fehlt wenn vorgeschrieben |
+| Typenschild fehlt | VM | z. B.: ALB-Schild fehlt wenn vorgeschrieben |
 | Daten unleserlich oder nicht vorschriftsmäßig | VM |
-| 1.1.18 | Automatische Gestängesteller und -anzeige |
+| 1.1.18 | Automatische Gestängesteller und anzeige |
 | Gestängesteller beschädigt, klemmt oder weist übermäßige Wege, übermäßigen Verschleiß oder falsche Einstellung auf | SM, GV |
 | Gestängesteller schadhaft | SM |
 | unsachgemäß montiert oder ersetzt | SM |
@@ -742,14 +746,14 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | System ist offensichtlich schadhaft oder fehlt | SM, GV |
 | 1.1.20 | Automatische Betätigung der Anhängerbremsen |
 | Anhängerbremse setzt nicht automatisch ein, wenn Kupplung gelöst wird | GV |
-| Abreißverbindung schadhaft oder fehlt | SM | z.B.: Abreißseil bei Auflaufbremsen oder elektrischer Anhängerbremse |
+| Abreißverbindung schadhaft oder fehlt | SM | z. B.: Abreißseil bei Auflaufbremsen oder elektrischer Anhängerbremse |
 | Staubmanschette beschädigt oder fehlt | LM, SM |
 | Führung übermäßiges Spiel | SM |
 | Dämpfer /- Lagerung schadhaft | SM |
 | Rückfahrsperre bei Vorwärtsfahrt nicht selbstlösend | SM, GV |
 | Betätigungsweg zu groß | SM |
 | 1.1.21 | Vollständiges Bremssystem |
-| andere Systembauteile derart äußerlich beschädigt oder korrodiert, dass das Bremssystem beeinträchtigt ist | SM, GV | z.B. Frostschutzmittelpumpe, Lufttrockner usw. |
+| andere Systembauteile derart äußerlich beschädigt oder korrodiert, dass das Bremssystem beeinträchtigt ist | SM, GV | z. B. Frostschutzmittelpumpe, Lufttrockner usw. |
 | Luft- oder Frostschutzmittelaustritt | LM, SM |
 | Bauteil unsicher oder unsachgemäß montiert | SM |
 | unsachgemäße Reparatur oder Änderung eines Bauteils | SM, GV, VM |
@@ -768,7 +772,7 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Verlustzeit der Bremse an einem der Räder zu lang | SM |
 | starke Schwankung der Bremskraft (mehr als 20% Abweichung von der gemessenen Höchstbremskraft) während jeder vollen Radumdrehung | SM | Anmerkung: Die Unrundheit bezieht sich auf die Bremskraftschwankung innerhalb mehrerer Radumdrehungen bei konstanter Betätigungskraft bzw. konstantem eingesteuerten (hydraulischem oder pneumatischem) Druck. Diese ist bei einem konstanten eingesteuerten Druck zwischen 1 und 3 bar bei pneumatischen Bremsanlagen zu messen. Bei nicht pneumatischen Bremssystemen ist sinngemäß vorzugehen. |
 | 1.2.2 | Wirksamkeit |
-| Abbremswirkung, bezogen auf die zulässige Höchstmasse oder, im Fall von Sattelanhängern, auf die Summe der zulässigen Achslasten, wenn durchführbar, von weniger als den unten angegebenen Werten. | SM | Anmerkung: Hochrechnung bzw. Ballastierung ist nicht erforderlich bei Fahrzeugen der Klassen M1, N1, O1 und O2. Hochrechnung bzw. Ballastierung ist außerdem nicht erforderlich bei Fahrzeugen der Klassen M2, M3, N2, N3, O3 und O4, wenn nachgewiesen wird, dass das Fahrzeug zum Zeitpunkt der Prüfung alle Bestimmungen über die Verteilung der Bremskraft auf die Achsen und über die Kompatibilität zwischen Zugfahrzeugen und Anhängern im vorgeführten Zustand einhält ("EG-Bremsbänder"). Die Ballastierung oder Niederspannung ist außerdem nicht erforderlich, wenn die Prüfmasse 80 % des technischen Höchstgewichtes beträgt. |
+| Abbremswirkung, bezogen auf die zulässige Höchstmasse oder, im Fall von Sattelanhängern, auf die Summe der zulässigen Achslasten, wenn durchführbar, von weniger als den unten angegebenen Werten. | SM | Anmerkung: Hochrechnung bzw. Ballastierung ist nicht erforderlich bei Fahrzeugen der Klassen M1, N1, O1 und O2. Hochrechnung bzw. Ballastierung ist außerdem nicht erforderlich bei Fahrzeugen der Klassen M2, M3, N2, N3, O3 und O4, wenn nachgewiesen wird, dass das Fahrzeug zum Zeitpunkt der Prüfung alle Bestimmungen über die Verteilung der Bremskraft auf die Achsen und über die Kompatibilität zwischen Zugfahrzeugen und Anhängern im vorgeführten Zustand einhält („EG-Bremsbänder“). Die Ballastierung oder Niederspannung ist außerdem nicht erforderlich, wenn die Prüfmasse 80 % des technischen Höchstgewichtes beträgt. |
 | Mindestbremswirksamkeit |
 | Klasse M1:…………………………………………………………………………………. 58 % | 50% bei Fahrzeugen mit erstmaliger Zulassung vor dem 25.07.2010 |
 | Klasse N1: ……………………………………………………………………………….. 50 % |
@@ -828,7 +832,7 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Bremsflüssigkeit offensichtlich verschmutzt | SM |
 | Siedepunkt niedriger als 180° C/ Wasseranteil größer als 1,5 % | LM |
 | Siedepunkt niedriger als 150°C/ Wassergehalt größer als 2 % | SM |
-| Bremsflüssigkeit unbrauchbar | GV | z.B. Verwendung nicht geeigneter Flüssigkeiten |
+| Bremsflüssigkeit unbrauchbar | GV | z. B. Verwendung nicht geeigneter Flüssigkeiten |
 | 2. | Lenkung |
 | 2.1 | Mechanischer Zustand |
 | 2.1.1 | Zustand des Lenkgetriebes |
@@ -868,10 +872,10 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | 2.2.1 | Zustand des Lenkrads/der Lenkstange |
 | Relativbewegung zwischen Lenkrad und Lenksäule wegen Lockerung | SM |
 | Sperrvorrichtung auf Lenkradnabe fehlt | SM, GV |
-| Lenkradnabe, -kranz, oder -speichen gebrochen oder locker | SM, GV |
+| Lenkradnabe, kranz, oder speichen gebrochen oder locker | SM, GV |
 | offensichtliche Abänderungen | SM, GV, VM |
 | Befestigung mangelhaft | SM, GV |
-| 2.2.2 | Lenksäule/-bügel und -gabel |
+| 2.2.2 | Lenksäule/-bügel und gabel |
 | übermäßiger Aufwärts- oder Abwärtsweg des Lenkradzentrums | SM, GV |
 | übermäßiger Weg des Säulenkopfes sternförmig von der Achse der Lenksäule | SM, GV |
 | flexible Kupplung (Hardyscheibe) oder andere Verbindungselemente beschädigt | SM |
@@ -893,7 +897,7 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Lenkhilfe funktioniert nicht | SM |
 | 3. | Sicht |
 | 3.1 | Sichtfeld | Sichtfeld gemäß Richtlinie 77/649/EWG |
-| Behinderung des Sichtfelds des Fahrers, wodurch seine frontale oder seitliche Sicht beeinträchtigt wird | LM, SM, GV |
+| Behinderung des Sichtfelds des Fahrers, wodurch seine frontale oder seitliche Sicht beeinträchtigt wird (keinen Mangel stellen die gesetzlich vorgeschriebenen und ordnungsgemäß montierten Geräte zur Mauterfassung dar, wie zB Go Box, sofern diese am Rand des Hauptsichtbereichs des Lenkers oder außerhalb davon angebracht sind) | LM, SM, GV |
 | Mängel an der Sonnenblende | LM |
 | stark behindernde Aufkleber an der Front- und den vorderen Seitenscheiben (bei mehr als 10 % der Scheibenfläche oder bei weniger als 10 % wenn im Hauptsichtbereich des Lenkers befindlich) | SM, VM |
 | Beeinträchtigung des Sichtfeldes durch Aufbauten | SM, GV, VM |
@@ -901,7 +905,7 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | kein Sicherheitsglas (ausgenommen genehmigt) | SM, VM |
 | Windschutzscheibe gesprungen | LM, SM |
 | Windschutzscheibe im Hauptsichtbereich des Fahrers sichtbehindernd beschädigt oder gesprungen | SM, GV |
-| Nicht vorschriftsmäßige Einfärbung der Scheibe durch Folien oder Lacke, erhebliche Veränderung der Scheibenoberfläche | SM, VM | z.B. sandgestrahlte Fahrgestellidentifizierungsnummern zulässig |
+| Nicht vorschriftsmäßige Einfärbung der Scheibe durch Folien oder Lacke, erhebliche Veränderung der Scheibenoberfläche | SM, VM | z. B. sandgestrahlte Fahrgestellidentifizierungsnummern zulässig |
 | Windschutzscheibe außerhalb des Hauptsichtbereiches des Lenkers beschädigt oder gesprungen | LM, SM |
 | Heckscheibe u./o. hintere Seitenscheiben Sicht beeinträchtigt und zweiter Außenspiegel nicht vorhanden | LM, VM |
 | Windschutzscheibe mit Folien oder Folienstreifen beklebt | SM, GV, VM |
@@ -948,7 +952,7 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Scheinwerfer links und rechts verschiedener Bauart | SM |
 | Anbau nicht vorschriftsmäßig | SM, VM |
 | Summe der Kennzahlen über 100 | SM, VM |
-| Lichtquelle und Leuchte nicht kompatibel | SM, GV | z.B. H4 mit Zwischenringen, Gasentladungslampe in anderem als ECE-R98 Scheinwerfer |
+| Lichtquelle und Leuchte nicht kompatibel | SM, GV | z. B. H4 mit Zwischenringen, Gasentladungslampe in anderem als ECE-R98 Scheinwerfer |
 | Reflektor fehlt, blind oder verrostet | SM |
 | Streuscheibe oder Leuchtmittel verdreht eingebaut | SM |
 | Beeinträchtigung der Lichtaustrittsfläche | SM, VM |
@@ -1141,7 +1145,7 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | 5.1.2 | Achsschenkel |
 | eingerissen, verbogen | SM |
 | gebrochen | GV |
-| Achsschenkelbolzen und/oder -buchse übermäßig abgenutzt | SM, GV |
+| Achsschenkelbolzen und/oder buchse übermäßig abgenutzt | SM, GV |
 | übermäßige Bewegung zwischen Achsschenkel und Achsträger | SM, GV |
 | Achsschenkelbolzen in der Achse locker | SM, GV |
 | 5.1.3 | Radlager |
@@ -1175,14 +1179,14 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Reifen schwer beschädigt oder eingeschnitten | SM, GV |
 | Profiltiefe der Reifen nicht ausreichend oder vorschriftsmäßig | SM, GV, VM | GV ab 80% des gesetzlich geforderten Wertes |
 | Reifen scheuern an anderen Bauteilen | SM, GV |
-| nachgeschnittene Reifen nicht vorschriftsmäßig | SM, GV, VM | z.B. bei M1 oder L |
+| nachgeschnittene Reifen nicht vorschriftsmäßig | SM, GV, VM | z. B. bei M1 oder L |
 | Luftdrucküberwachungssystem defekt oder offensichtlich unwirksam | LM |
 | Winterreifen nicht achsweise | SM |
 | Spikesreifen nicht auf allen Rädern | SM |
 | Veränderung der größten Breite des Fahrzeuges (Reifen dürfen nicht über die Kotflügel hinausragen) | SM, VM | Ausnahme: genehmigt |
 | Reifen entsprechen nicht der Genehmigung, Genehmigungszeichen fehlt | VM |
 | fehlendes Geschwindigkeitssymbol, wenn Geschwindigkeitsindex des Winterreifens geringer als die Bauartgeschwindigkeit des Fahrzeuges | LM, VM |
-| unsachgemäß nachgeschnittene Reifen, | SM, GV | z.B. Karkasse am Nutengrund sichtbar |
+| unsachgemäß nachgeschnittene Reifen, | SM, GV | z. B. Karkasse am Nutengrund sichtbar |
 | unregelmäßige Abnützung der Lauffläche | LM |
 | erheblich zu geringer Luftdruck | LM, SM |
 | Reifen komplett entlüftet | GV |
@@ -1223,7 +1227,7 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Gummielemente brüchig oder porös | LM |
 | Fangvorrichtung fehlt oder unbrauchbar | SM |
 | 5.3.4 | Aufhängungsgelenke |
-| Achsschenkelbolzen und/oder -buchsen oder Aufhängungs-/ oder Traggelenke stark oder übermäßig abgenutzt, übermäßiges Spiel | SM, GV |
+| Achsschenkelbolzen und/oder buchsen oder Aufhängungs-/ oder Traggelenke stark oder übermäßig abgenutzt, übermäßiges Spiel | SM, GV |
 | Abdichtung porös, beschädigt oder fehlt | LM, SM |
 | ungenügende Sicherung | SM |
 | Gefahr des Lösens der Verbindung | GV |
@@ -1241,7 +1245,7 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | übermäßig korrodiert, dadurch Stabilität des Aufbaus beeinträchtigt | SM, GV |
 | geringe Korrosionsschäden, die kein Erneuern des Bauteils oder Verwendung spezieller Reparaturbleche erfordern | LM |
 | offensichtlich unsachgemäße Verbindungen | SM, GV |
-| mehrere Rahmennieten oder -schrauben gelockert oder gebrochen | SM, GV |
+| mehrere Rahmennieten oder schrauben gelockert oder gebrochen | SM, GV |
 | Schäden bei einzelnen Nieten oder Schrauben | LM |
 | 6.1.2 | Auspuffrohre und Schalldämpfer |
 | Auspuffanlage unsicher | LM, SM |
@@ -1264,7 +1268,8 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Nachweis der Genehmigung fehlt | SM, VM |
 | Betriebsvorschrift und/oder Betriebsbuch fehlen | SM, VM |
 | erforderliche Eintragungen der Herstellernummern der Kraftgastanks in Betriebsbuch fehlen | SM, VM |
-| erforderliche Eintragungen über wiederkehrende Überprüfungen der Kraftgastanks und wiederkehrende Begutachtungen der Kraftgasanlage im Betriebsbuch fehlen | SM, VM |
+| erforderliche Eintragungen über periodische Kontrollen der Kraftgastanks gemäß § 7 Versandbehälterverordnung 2011 – VBV 2011 (BGBl. II Nr. 458/2011) und über wiederkehrende Begutachtungen gemäß § 57a KFG im Betriebsbuch fehlen | SM, VM |
+| Kennzeichnungen der Antriebsart an der Fahrzeugaußenseite bei Fahrzeugen der Klassen M2 und M3 fehlen | LM |
 | mangelhafte Befestigung von Anlagenbauteilen | SM, GV |
 | mangelhafter Schutz von Anlagenbauteilen | LM, SM |
 | mangelhafter Zustand/Verlegung von Kraftgasleitungen | LM, SM, GV |
@@ -1300,7 +1305,7 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Sicherungsbolzen locker oder fehlen | SM, GV |
 | Getriebewellenlager stark oder übermäßig abgenutzt | SM, GV |
 | Antriebsgelenke stark oder übermäßig abgenutzt | SM, GV |
-| flexible Kupplung (z.B. Hardyscheibe) beschädigt, Risse | SM, GV |
+| flexible Kupplung (z. B. Hardyscheibe) beschädigt, Risse | SM, GV |
 | Welle beschädigt oder verbogen | SM |
 | Gelenke locker oder Befestigungsschrauben fehlen | SM, GV |
 | Kupplung zeigt Schlupf | LM, SM |
@@ -1521,8 +1526,8 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Bei Kraftfahrzeugen mit Benzinmotor, ausgenommen Fahrzeuge der Klasse L gilt: |
 | a) Abgasemissionen überschreiten die spezifischen Werte nach Herstellerangabe | SM |
 | b) oder, falls hierzu keine Angaben vorliegen, überschreiten HC-Gehalt und/oder CO-Emissionen folgende Werte |
-| i) bei Kraftfahrzeugen ohne modernes Abgasnachbehandlungssystem wie z.B. 3-Wege-Katalysatator mit Lambdasondenregelung HC-Gehalt über 600 ppm, CO-Gehalt über → 4,5 % für Kraftfahrzeuge mit erstmaliger Zulassung vor 1.1.1980 oder → 3,5 % für Kraftfahrzeuge mit erstmaliger Zulassung ab 1.1.1980 | SM |
-| ii) bei Kraftfahrzeugen mit modernem Abgasnachbehandlungssystem wie z.B. 3-Wege-Katalysatator mit Lambdasondenregelung je nach Datum der Erstzulassung oder Erstinbetriebnahme gemäß den einschlägigen Vorschriften HC-Wert über 60 ppm → bei Leerlauf des Motors: 0,5 % → bei erhöhter Leerlaufdrehzahl: 0,3 % oder für Kraftfahrzeuge mit erstmaliger Zulassung nach dem 01. Juli 2002 oder solchen, welche gemäß den Grenzwerten der Richtlinie 70/220 /EWG idF. 98/69/EG oder später geänderten Fassungen ( d.h. ab EURO III) genehmigt wurden → bei Leerlauf des Motors: 0,3 % → bei erhöhter Leerlaufdrehzahl: 0,2 % | SM |
+| i) bei Kraftfahrzeugen ohne modernes Abgasnachbehandlungssystem wie z. B. 3-Wege-Katalysatator mit Lambdasondenregelung HC-Gehalt über 600 ppm, CO-Gehalt über → 4,5 % für Kraftfahrzeuge mit erstmaliger Zulassung vor 1.1.1980 oder → 3,5 % für Kraftfahrzeuge mit erstmaliger Zulassung ab 1.1.1980 | SM |
+| ii) bei Kraftfahrzeugen mit modernem Abgasnachbehandlungssystem wie z. B. 3-Wege-Katalysatator mit Lambdasondenregelung je nach Datum der Erstzulassung oder Erstinbetriebnahme gemäß den einschlägigen Vorschriften HC-Wert über 60 ppm → bei Leerlauf des Motors: 0,5 % → bei erhöhter Leerlaufdrehzahl: 0,3 % oder für Kraftfahrzeuge mit erstmaliger Zulassung nach dem 01. Juli 2002 oder solchen, welche gemäß den Grenzwerten der Richtlinie 70/220 /EWG idF. 98/69/EG oder später geänderten Fassungen ( d.h. ab EURO III) genehmigt wurden → bei Leerlauf des Motors: 0,3 % → bei erhöhter Leerlaufdrehzahl: 0,2 % | SM |
 | c) Lambda außerhalb des Bereichs 1 ± 0,03 oder nicht in Übereinstimmung mit Herstellerangaben | SM |
 | d) bordeigenes Diagnosesystem zeigt erhebliche Störung an | SM |
 | bei Einschalten der Zündung leuchtet OBD-Kontrollleuchte nicht | SM |
@@ -1539,15 +1544,13 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Fahrzeuge, die vor dem 1. Jänner 1980 zugelassen oder in Betrieb genommen wurden, sind von dieser Vorschrift ausgenommen. Es ist lediglich eine Sichtprüfung durchzuführen. |
 | a) Abgastrübung übersteigt das auf dem Herstellerschild am Fahrzeug angegebene Maß | SM |
 | b) Sofern diese Information nicht verfügbar ist und der Absorptionsbeiwert folgende Werte überschreitet: |
-| i) bei Kraftfahrzeugen mit Saugmotor 2,5 m -1 | SM |
-| ii) bei Kraftfahrzeugen mit Turbomotor 3,0 m -1 | SM |
-| iii) bei Kraftfahrzeugen, welche gem. den Grenzwerten Zeile B, Anh. I, Abschnitt 5.3.1.4. der Richtlinie 70/220/EWG idF. 98/69/EG oder später geänderten Fassungen (d.h. ab EURO 4) genehmigt wurden oder welche gem. den Grenzwerten Zeile B1, Anh. I, Abschnitt 6.2.1. der Richtlinie 88/77/EWG idF. 1999/96/EG oder später geänderten Fassungen (d.h. ab EURO IV) genehmigt wurden oder bei Kraftfahrzeugen mit einer erstmaligen Zulassung nach dem 1. Juli 2008 1,5 m -1 | SM |
+| i) bei Kraftfahrzeugen mit Saugmotor 2,5 m 1 | SM |
+| ii) bei Kraftfahrzeugen mit Turbomotor 3,0 m 1 | SM |
+| iii) bei Kraftfahrzeugen, welche gem. den Grenzwerten Zeile B, Anh. I, Abschnitt 5.3.1.4. der Richtlinie 70/220/EWG idF. 98/69/EG oder später geänderten Fassungen (d.h. ab EURO 4) genehmigt wurden oder welche gem. den Grenzwerten Zeile B1, Anh. I, Abschnitt 6.2.1. der Richtlinie 88/77/EWG idF. 1999/96/EG oder später geänderten Fassungen (d.h. ab EURO IV) genehmigt wurden oder bei Kraftfahrzeugen mit einer erstmaligen Zulassung nach dem 1. Juli 2008 1,5 m 1 | SM |
 | 8.3 | Unterdrückung elektromagnetischer Interferenzen |
 | Nichteinhaltung einer Bestimmung der Vorschriften | LM, VM |
 | offensichtlich mangelhaft | SM |
 | 8.4 | Andere umweltrelevante Positionen |
-| jeglicher übermäßiger Flüssigkeitsaustritt mit möglicher Umweltschädigung oder Gefährdung anderer Verkehrsteilnehmer | LM, SM, GV |
-| Austritt gefährlicher Flüssigkeiten | SM, GV |
 | 8.4.1 | Flüssigkeitsverlust |
 | jeglicher Flüssigkeitsaustritt mit möglicher Umweltschädigung | LM |
 | jeglicher übermäßiger Flüssigkeitsaustritt mit möglicher Umweltschädigung oder Gefährdung anderer Verkehrsteilnehmer | SM, GV |
@@ -1566,7 +1569,7 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Notausstiegsschilder fehlen oder sind unleserlich | SM |
 | Hammer zum Einschlagen der Scheiben fehlt | SM, GV |
 | nicht vorschriftsmäßig | LM, SM, VM |
-| 9.2 | Antibeschlag- und -entfrostungssystem |
+| 9.2 | Antibeschlag- und entfrostungssystem |
 | mangelhafte Funktion | LM, SM |
 | Schadstoff- oder Abgase dringen in Fahrer- oder Fahrgastzelle ein | SM, GV |
 | Entfrostungssystem (falls vorgeschrieben) schadhaft | SM |
@@ -1604,7 +1607,7 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | 9.10.1 | Türen |
 | Türenschutz für diese Beförderungsart nicht vorschriftsmäßig | LM, SM, VM |
 | 9.10.2 | Signaleinrichtungen und Sonderausstattung |
-| Signaleinrichtung oder Sonderausstattung fehlt oder nicht vorschriftsmäßig | SM, VM | z.B.: Schulbusse |
+| Signaleinrichtung oder Sonderausstattung fehlt oder nicht vorschriftsmäßig | SM, VM | z. B.: Schulbusse |
 | 9.11 | Vorschriften für die Beförderung von Personen mit Behinderungen |
 | 9.11.1 | Türen, Rampen und Hebeeinrichtung |
 | mangelhafte Funktion | LM, SM |
