@@ -19,15 +19,15 @@ language_status: "official"
 § 1. Das Bundesamt für Fremdenwesen und Asyl (Bundesamt) besteht als eine dem Bundesminister für Inneres unmittelbar nachgeordnete Behörde mit bundesweiter Zuständigkeit.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40141907","since":"2014-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40171012","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
 
 **Organisation**
 § 2. (1) An der Spitze des Bundesamtes steht der Direktor. Im Fall seiner Verhinderung sind die Aufgaben von einem seiner beiden Stellvertreter wahrzunehmen.
 (2) Das Bundesamt hat seinen Sitz in Wien und jeweils eine Regionaldirektion in jedem Bundesland. Darüber hinaus kann der Direktor des Bundesamtes Außenstellen der Regionaldirektionen einrichten, um alle anfallenden Verfahren in verwaltungsökonomischer Weise und ohne unnötigen Verzug durchführen und abschließen zu können.
 (3) Die Zahl der Organisationseinheiten im Bundesamt, in den Regionaldirektionen und in den Außenstellen sowie die Aufteilung der Geschäfte in diesen, sind in einer vom Direktor zu erlassenden Geschäftseinteilung im Interesse einer raschen und zweckmäßigen Geschäftsbehandlung festzulegen.
 (4) Der Direktor hat durch Ausbildung und berufsbegleitende Fortbildung der Mitarbeiter des Bundesamtes deren Qualifikation sicherzustellen.
-(5) Der Direktor des Bundesamtes kann Bedienstete zur Ausübung von gemäß §§ 38 Abs. 1 Z 3 bis 5 und Abs. 2, 39 Abs. 1 und 44 BFA-Verfahrensgesetzes (BFA-VG), BGBl. I Nr. 87/2012 vorgesehener Befehls- und Zwangsgewalt ermächtigen, sofern diese dafür geeignet und besonders geschult sind. Für diese Organe gilt die Verordnung des Bundesministers für Inneres, mit der Richtlinien für das Einschreiten der Organe des öffentlichen Sicherheitsdienstes erlassen werden – RLV, BGBl. Nr. 266/1993.
-(6) Die Organe des öffentlichen Sicherheitsdienstes haben das Bundesamt bei der Erfüllung seiner Aufgaben, insbesondere in der Erstaufnahmestelle im Zulassungsverfahren, zu unterstützen.
+(5) Der Direktor des Bundesamtes kann Bedienstete zur Ausübung von gemäß §§ 38 Abs. 1 Z 4 und 5 und Abs. 2, 39 Abs. 1 und 42 Abs. 1 BFA-Verfahrensgesetzes (BFA-VG), BGBl. I Nr. 87/2012 vorgesehener Befehls- und Zwangsgewalt ermächtigen, sofern diese dafür geeignet und besonders geschult sind. Für diese Organe gilt die Verordnung des Bundesministers für Inneres, mit der Richtlinien für das Einschreiten der Organe des öffentlichen Sicherheitsdienstes erlassen werden – RLV, BGBl. Nr. 266/1993.
+(6) Die Organe des öffentlichen Sicherheitsdienstes haben das Bundesamt bei der Erfüllung seiner Aufgaben, insbesondere durch Wahrnehmung der ihnen gemäß §§ 36 bis 47 BFA-VG eingeräumten Aufgaben und Befugnisse, zu unterstützen.
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR40148935","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
@@ -56,14 +56,14 @@ language_status: "official"
 § 4. Der Bundesminister für Inneres ist ermächtigt, mit Verordnung Erstaufnahmestellen einzurichten. Diese sind Teil des Bundesamtes.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40141910","since":"2014-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40171013","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
 
 **Staatendokumentation**
 § 5. (1) Das Bundesamt hat eine Staatendokumentation zu führen, in der für das Verfahren vor dem Bundesamtrelevante Tatsachen zur Situation in den betreffenden Staaten samt den Quellen festzuhalten sind.
 (2) Zweck der Staatendokumentation ist insbesondere die Sammlung von Tatsachen, die relevant sind
 - 1. für die Beurteilung, ob Tatsachen vorliegen, die auf die Gefahr von Verfolgung im Sinne des AsylG 2005 in einem bestimmten Staat schließen lassen;
 - 2. für die Beurteilung der Glaubwürdigkeit der Angaben von Asylwerbern und Fremden und
-- 3. für die Entscheidung, ob ein bestimmter Staat sicher im Sinne der §§ 4 oder 4a AsylG 2005 oder im Sinne der §§ 19 oder 21 BFA-VG ist.
+- 3. für die Entscheidung, ob ein bestimmter Staat sicher im Sinne der §§ 4 oder 4a AsylG 2005 oder im Sinne der des § 19 BFA-VG ist.
 Die gesammelten Tatsachen sind länderspezifisch zusammenzufassen, nach objektiven Kriterien wissenschaftlich aufzuarbeiten (allgemeine Analyse) und in allgemeiner Form zu dokumentieren. Die Dokumentation ist in Bezug auf Fakten, die nicht oder nicht mehr den Tatsachen entsprechen, zu berichtigen. Eine allenfalls auf diese Tatsachen aufbauende Analyse ist richtig zu stellen.
 (3) Das Bundesverwaltungsgericht, die Gerichtshöfe des öffentlichen Rechts und der Bundesminister für Justiz sind berechtigt, das Bundesamt im Rahmen der Staatendokumentation um die Sammlung von verfügbaren Informationen und die Auswertung von vorhandenen oder zu sammelnden Informationen zu einer bestimmten Frage im Wege der Amtshilfe zu ersuchen. Das Bundesamt hat diesem Ersuchen zu entsprechen.
 (4) Beim Bundesministerium für Inneres ist ein Beirat (Beirat für die Führung der Staatendokumentation) einzurichten, der insbesondere Empfehlungen für die Führung der Staatendokumentation, der Sammlung von relevanten Tatsachen und der Bewertung der verwendeten Quellen sowie für das Erstellen der Analyse abgibt. Der Bundesminister für Inneres ernennt den Vorsitzenden und neun Mitglieder des Beirats, die über entsprechendes Fachwissen im Bereich des Asyl- oder Fremdenrechtes verfügen sollen, für eine Funktionsdauer von fünf Jahren; dem Beirat sollen jedenfalls ein Mitglied des Bundesverwaltungsgerichtes und je ein Vertreter des Hochkommissärs der Vereinten Nationen für Flüchtlinge und des Bundesministeriums für europäische und internationale Angelegenheiten angehören. Darüber hinaus hat der Direktor des Bundesamtes einen Sitz im Beirat; er kann sich in dieser Funktion von einem rechtskundigen Mitarbeiter des Bundesamtes vertreten lassen. Die Mitarbeit im Beirat ist ehrenamtlich. Den Mitgliedern des Beirats sind die notwendigen Reisekosten zu ersetzen. Für den Ersatz der Reisekosten gilt die Reisegebührenvorschrift 1955, BGBl. 133. Der Bundesminister für Inneres hat mit Verordnung eine Geschäftsordnung zu erlassen und in dieser vorzusehen, dass bei Stimmengleichheit dem Vorsitz die entscheidende Stimme zukommt; im Übrigen hat die Geschäftsordnung insbesondere die Einberufung, den Ablauf und die Protokollierung von Sitzungen, die Willensbildung bei der Erstattung von Empfehlungen und die Kriterien für das Vorliegen einer qualifizierten Mindermeinung zu regeln.
