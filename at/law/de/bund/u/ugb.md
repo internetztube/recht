@@ -1179,7 +1179,7 @@ Die ausgewiesenen Posten sind aufzulösen, soweit die Steuerbe- oder entlastung 
 **Allgemeine Grundsätze**
 § 201. (1) Die Bewertung hat den Grundsätzen ordnungsmäßiger Buchführung zu entsprechen.
 (2) Insbesondere gilt folgendes:
-- 1. Die auf den vorhergehenden Jahresabschluß angewendeten Bewertungsmethoden sind beizubehalten.
+- 1. Die auf den vorhergehenden Jahresabschluß angewendeten Bilanzierungs- und Bewertungsmethoden sind beizubehalten.
 - 2. Bei der Bewertung ist von der Fortführung des Unternehmens auszugehen, solange dem nicht tatsächliche oder rechtliche Gründe entgegenstehen.
 - 3. Die Vermögensgegenstände und Schulden sind zum Abschlußstichtag einzeln zu bewerten.
 - 4. Der Grundsatz der Vorsicht ist einzuhalten, insbesondere sind
@@ -1188,7 +1188,8 @@ Die ausgewiesenen Posten sind aufzulösen, soweit die Steuerbe- oder entlastung 
   - c) Wertminderungen unabhängig davon zu berücksichtigen, ob das Geschäftsjahr mit einem Gewinn oder einem Verlust abschließt.
 - 5. Aufwendungen und Erträge des Geschäftsjahrs sind unabhängig vom Zeitpunkt der entsprechenden Zahlungen im Jahresabschluß zu berücksichtigen.
 - 6. Die Eröffnungsbilanz des Geschäftsjahrs muß mit der Schlußbilanz des vorhergehenden Geschäftsjahrs übereinstimmen.
-Ein Abweichen von diesen Grundsätzen ist nur bei Vorliegen besonderer Umstände zulässig.
+- 7. Ist die Bestimmung eines Wertes nur auf Basis von Schätzungen möglich, so müssen diese auf einer umsichtigen Beurteilung beruhen. Liegen statistisch ermittelbare Erfahrungswerte aus gleich gelagerten Sachverhalten vor, so sind diese zu berücksichtigen.
+(3) Ein Abweichen von diesen Grundsätzen ist nur bei Vorliegen besonderer Umstände und unter Beachtung der in § 195 dritter Satz beschriebenen Zielsetzung, bei Gesellschaften im Sinn des § 189 Abs. 1 Z 1 und 2 nur unter Beachtung der in § 222 Abs. 2 erster Satz umschriebenen Zielsetzung zulässig. Die angeführten Gesellschaften haben die Abweichung im Anhang anzugeben, zu begründen und ihren Einfluss auf die Vermögens-, Finanz- und Ertragslage des Unternehmens darzulegen.
 
 ## § 202
 <!-- {"label":"§ 202","id":"NOR12040483","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
@@ -1330,8 +1331,9 @@ Anm. 6: gemäß BGBl. II Nr. 318/2024 ab 2024: 50 Millionen Euro)
 **ZWEITER TITEL**
 **Allgemeine Vorschriften über den Jahresabschluss, den Lagebericht sowie den Corporate Governance-Bericht und den Bericht über Zahlungen an staatliche Stellen**
 **Inhalt des Jahresabschlusses**
-§ 222. (1) Die gesetzlichen Vertreter einer Kapitalgesellschaft haben in den ersten fünf Monaten des Geschäftsjahrs für das vorangegangene Geschäftsjahr den um den Anhang erweiterten Jahresabschluss, einen Lagebericht sowie gegebenenfalls (§ 243b) einen Corporate Governance-Bericht aufzustellen und den Mitgliedern des Aufsichtsrats vorzulegen. Der Jahresabschluss, der Lagebericht sowie der Corporate Governance-Bericht sind von sämtlichen gesetzlichen Vertretern zu unterzeichnen.
+§ 222. (1) Die gesetzlichen Vertreter einer Kapitalgesellschaft haben in den ersten fünf Monaten des Geschäftsjahrs für das vorangegangene Geschäftsjahr den um den Anhang erweiterten Jahresabschluss, einen Lagebericht sowie gegebenenfalls einen Corporate Governance-Bericht und einen Bericht über Zahlungen an staatliche Stellen aufzustellen und den Mitgliedern des Aufsichtsrats vorzulegen. Der Jahresabschluss, der Lagebericht sowie der Corporate Governance-Bericht und der Bericht über Zahlungen an staatliche Stellen sind von sämtlichen gesetzlichen Vertretern zu unterzeichnen.
 (2) Der Jahresabschluß hat ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage des Unternehmens zu vermitteln. Wenn dies aus besonderen Umständen nicht gelingt, sind im Anhang die erforderlichen zusätzlichen Angaben zu machen.
+(3) Führt in Ausnahmefällen die Anwendung einer in diesem Bundesgesetz festgelegten Rechnungslegungsvorschrift dazu, dass ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage des Unternehmens auch mit zusätzlichen Angaben nach Abs. 2 nicht vermittelt werden kann, so kann durch Verordnung angeordnet werden, dass die betreffende Bestimmung insoweit nicht anzuwenden ist, als dies erforderlich ist, um ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage des Unternehmens zu vermitteln. Eine solche Verordnung ist vom Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen zu erlassen; sie hat die Ausnahmefälle zu definieren und vorzugeben, in welcher Art und welchem Ausmaß von der Bestimmung abgewichen werden muss, sowie die erforderlichen Anhangangaben zu regeln.
 
 ## § 223
 <!-- {"label":"§ 223","id":"NOR40167652","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
@@ -1967,8 +1969,8 @@ Anm. 4: gemäß BGBl. II Nr. 318/2024 ab 2024: 50 Millionen Euro)
 **SIEBENTER TITEL**
 **Assoziierte Unternehmen**
 **Befreiung**
-§ 263. (1) Wird von einem in den Konzernabschluß einbezogenen Unternehmen ein maßgeblicher Einfluß auf die Geschäfts- und Finanzpolitik eines nicht einbezogenen Unternehmens, an dem das Unternehmen entsprechend § 244 Abs. 6 beteiligt ist, ausgeübt (angeschlossenes oder assoziiertes Unternehmen), so ist diese Beteiligung in der Konzernbilanz unter einem besonderen Posten mit entsprechender Bezeichnung auszuweisen.
-(2) Auf eine Beteiligung an einem angeschlossenen (assoziierten) Unternehmen brauchen Abs. 1 und § 264 nicht angewendet zu werden, wenn die Beteiligung für die Vermittlung eines möglichst getreuen Bildes der Vermögens-, Finanz- und Ertragslage des Konzerns von nur untergeordneter Bedeutung ist.
+§ 263. (1) Die Beteiligung an einem assoziierten Unternehmen ist in der Konzernbilanz unter einem besonderen Posten mit entsprechender Bezeichnung auszuweisen.
+(2) Auf eine Beteiligung an einem assoziierten Unternehmen brauchen Abs. 1 und § 264 nicht angewendet zu werden, wenn die Beteiligung nicht wesentlich (§ 189a Z 10) ist.
 
 ## § 264
 <!-- {"label":"§ 264","id":"NOR40167697","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
@@ -2020,14 +2022,15 @@ Anm. 4: gemäß BGBl. II Nr. 318/2024 ab 2024: 50 Millionen Euro)
 § 267. (1) Im Konzernlagebericht sind der Geschäftsverlauf, einschließlich des Geschäftsergebnisses, und die Lage des Konzerns so darzustellen, dass ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage vermittelt wird, und die wesentlichen Risiken und Ungewissheiten, denen der Konzern ausgesetzt ist, zu beschreiben.
 (2) Der Konzernlagebericht hat eine ausgewogene und umfassende, dem Umfang und der Komplexität der Geschäftstätigkeit angemessene Analyse des Geschäftsverlaufs, einschließlich des Geschäftsergebnisses, und der Lage des Konzerns zu enthalten. Abhängig von der Größe des Konzerns und von der Komplexität des Geschäftsbetriebs der einbezogenen Unternehmen hat die Analyse auf die für die jeweilige Geschäftstätigkeit wichtigsten finanziellen und nichtfinanziellen Leistungsindikatoren, einschließlich Informationen über Umwelt- und Arbeitnehmerbelange, einzugehen und sie unter Bezugnahme auf die im Konzernabschluss ausgewiesenen Beträge und Angaben zu erläutern.
 (3) Der Konzernlagebericht hat auch einzugehen auf
-- 1. Vorgänge von besonderer Bedeutung, die nach dem Schluss des Konzerngeschäftsjahrs eingetreten sind;
-- 2. die voraussichtliche Entwicklung des Konzerns;
-- 3. den Bereich Forschung und Entwicklung des Konzerns;
-- 4. die Verwendung von Finanzinstrumenten, sofern dies für die Beurteilung der Vermögens-, Finanz- und Ertragslage von Bedeutung ist; diesfalls sind anzugeben
+- 1. die voraussichtliche Entwicklung des Konzerns;
+- 2. Tätigkeiten des Konzerns im Bereich Forschung und Entwicklung;
+- 3. den Bestand an Aktien an dem Mutterunternehmen, die das Mutterunternehmen oder ein Tochterunternehmen oder eine andere Person für Rechnung eines dieser Unternehmen erworben oder als Pfand genommen hat; dabei sind die Zahl dieser Aktien, der auf sie entfallende Betrag des Grundkapitals sowie ihr Anteil am Grundkapital anzugeben. Sind solche Aktien im Geschäftsjahr erworben oder veräußert worden, so ist auch über den Erwerb oder die Veräußerung unter Angabe der Zahl dieser Aktien, des auf sie entfallenden Betrags des Grundkapitals, des Anteils am Grundkapital und des Erwerbs- oder Veräußerungspreises sowie über die Verwendung des Erlöses zu berichten;
+- 4. für das Verständnis der Lage der in den Konzernabschluss einbezogenen Unternehmen wesentliche Zweigniederlassungen des Mutterunternehmens und der Tochterunternehmen;
+- 5. die Verwendung von Finanzinstrumenten, sofern dies für die Beurteilung der Vermögens-, Finanz- und Ertragslage wesentlich (§ 189a Z 10) ist; diesfalls sind anzugeben
   - a) die Risikomanagementziele und methoden, einschließlich der Methoden zur Absicherung aller wichtigen Arten geplanter Transaktionen, die im Rahmen der Bilanzierung von Sicherungsgeschäften angewandt werden, und
   - b) bestehende Preisänderungs-, Ausfall-, Liquiditäts- und Cashflow-Risiken.
 (3a) Bei einem Mutterunternehmen, dessen Aktien zum Handel auf einem geregelten Markt im Sinn des § 1 Abs. 2 BörseG zugelassen sind oder das ausschließlich andere Wertpapiere als Aktien auf einem solchen Markt emittiert und dessen Aktien mit Wissen der Gesellschaft über ein multilaterales Handelssystem im Sinne des § 1 Z 9 WAG 2007 gehandelt werden, hat der Konzernlagebericht auch die Angaben nach § 243a Abs. 1 zu enthalten.
-(3b) Bei einem Mutterunternehmen, dessen Aktien oder andere von ihm ausgegebene Wertpapiere zum Handel auf einem geregelten Markt im Sinn des § 1 Abs. 2 BörseG zugelassen sind, hat der Konzernlagebericht auch die Angaben nach § 243a Abs. 2 zu enthalten. Diese haben sich auf das interne Kontroll- und das Risikomanagementsystem des Konzerns im Zusammenhang mit der Aufstellung des Konzernabschlusses zu beziehen.
+(3b) Bei einem Mutterunternehmen nach § 189a Z 1 lit. a hat der Konzernlagebericht auch die Angaben nach § 243a Abs. 2 zu enthalten. Diese haben sich auf das interne Kontroll- und das Risikomanagementsystem des Konzerns im Zusammenhang mit der Aufstellung des Konzernabschlusses zu beziehen.
 (4) § 251 Abs. 3 über die Zusammenfassung von Konzernanhang und Anhang ist entsprechend anzuwenden.
 
 ## § 267a
