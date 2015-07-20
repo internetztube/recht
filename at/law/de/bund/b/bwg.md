@@ -169,7 +169,7 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 (Anm.: Z 76 aufgehoben durch BGBl. I Nr. 184/2013)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40171429","since":"2015-06-19","amended_by":"BGBl. I Nr. 69/2015"} -->
+<!-- {"label":"§ 3","id":"NOR40171375","since":"2015-07-20","amended_by":"BGBl. I Nr. 69/2015"} -->
 
 **Ausnahmen**
 § 3. (1) Die Bestimmungen dieses Bundesgesetzes und der Verordnung (EU) Nr. 575/2013 finden keine Anwendung auf
@@ -259,7 +259,7 @@ Die FMA hat gegebenenfalls die Stellungnahme der zuvor genannten Behörde einzuh
 (8) Die FMA hat auf individuelle Anfrage in angemessener Frist Auskünfte über den Konzessionsumfang von Kreditinstituten zu erteilen. Die FMA hat eine Datenbank zu führen, die Informationen über den aktuellen Umfang der bestehenden Konzessionen der Kreditinstitute enthält, und hat über Internet eine Abfrage dieser Daten zu ermöglichen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40163756","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
+<!-- {"label":"§ 5","id":"NOR40171365","since":"2015-07-20","amended_by":"BGBl. I Nr. 68/2015"} -->
 
 § 5. (1) Die Konzession ist zu erteilen, wenn:
 - 1. Das Unternehmen als Kreditinstitut in der Rechtsform einer Kapitalgesellschaft, einer Genossenschaft oder einer Sparkasse geführt werden soll;
@@ -275,7 +275,7 @@ Die FMA hat gegebenenfalls die Stellungnahme der zuvor genannten Behörde einzuh
 - 9a. die Geschäftsleiter ausreichend Zeit für die Erfüllung ihrer Aufgaben im Kreditinstitut aufwenden; dabei hat ein Geschäftsleiter im Falle der Ausübung mehrerer Tätigkeiten in geschäftsführender Funktion oder als Mitglied eines Aufsichtsrates die Umstände im Einzelfall und die Art, den Umfang und die Komplexität der Geschäfte des Kreditinstitutes zu berücksichtigen; Geschäftsleiter von Kreditinstituten, die von erheblicher Bedeutung im Sinne des Abs. 4 sind, dürfen insgesamt nur eine Tätigkeit in geschäftsführender Funktion sowie zusätzlich zwei Tätigkeiten als Mitglied eines Aufsichtsrates wahrnehmen; für die Berechnung der Anzahl der Tätigkeiten gelten mehrere Tätigkeiten in geschäftsführender Funktion und als Mitglied eines Aufsichtsrates
   - a) innerhalb derselben Gruppe bestehend aus
     - aa) dem EU-Mutterinstitut, dessen Tochterunternehmen und eigenen Tochterunternehmen oder sonstigen Unternehmen, die derselben Kreditinstitutsgruppe angehören, soweit alle vorgenannten in die Beaufsichtigung auf konsolidierter Basis einbezogen sind oder einer zusätzlichen Beaufsichtigung gemäß § 6 Abs. 1 FKG unterliegen, oder
-    - bb) verbundenen Unternehmen gemäß § 228 Abs. 3 UGB, § 245a UGB oder § 15 AktG;
+    - bb) verbundenen Unternehmen gemäß § 189a Z 8 UGB, § 245a UGB oder § 15 AktG;
   - b) bei Mitgliedern desselben institutsbezogenen Sicherungssystems gemäß Art. 113 Abs. 7 der Verordnung (EU) Nr. 575/2013 oder
   - c) bei Unternehmen, an denen das Kreditinstitut eine qualifizierte Beteiligung gemäß Art. 4 Abs. 1 Nr. 36 der Verordnung (EU) Nr. 575/2013 hält
 als nur eine Tätigkeit. Tätigkeiten in geschäftsführender Funktion oder als Mitglied eines Aufsichtsrates bei Organisationen, die nicht überwiegend gewerbliche Ziele verfolgen, sind bei der Berechnung nicht miteinzubeziehen. Die FMA kann auf Antrag eine Überschreitung der Begrenzung um eine Tätigkeit als Mitglied eines Aufsichtsrates genehmigen. Die FMA hat die EBA über derartige Genehmigungen regelmäßig zu informieren;
@@ -799,7 +799,7 @@ Rechtsgeschäfte direkt oder indirekt nur auf Grund eines einstimmigen Beschluss
 (5) Werden entgegen Abs. 1, 3 und 4 Organgeschäfte geschlossen, so sind gewährte Kredite und Vorschüsse ohne Rücksicht auf entgegenstehende Vereinbarungen unverzüglich zurückzuzahlen, wenn nicht der einstimmige Beschluß der Geschäftsleiter und die Zustimmung des Aufsichtsrates oder sonst nach Gesetz oder Satzung zuständigen Aufsichtsorganes nachträglich erfolgt. Die Geschäftsleiter und die Mitglieder des Aufsichtsrates oder des sonst nach Gesetz oder Satzung zuständigen Aufsichtsorganes haften persönlich als Gesamtschuldner für die Rückzahlung der Kredite oder Vorschüsse, wenn diese entgegen den Vorschriften der Abs. 1, 3 und 4 mit ihrem Wissen und ohne ihren Widerspruch gewährt werden. Bei einer Schädigung des Kreditinstitutes aus anderen entgegen den Vorschriften der Abs. 1, 3 und 4 mit ihrem Wissen und ohne ihren Widerspruch abgeschlossenen Rechtsgeschäften haften die genannten Personen ebenfalls zur gesamten Hand, wenn nicht der einstimmige Beschluß der Geschäftsleiter und die Zustimmung des Aufsichtsrates oder sonst nach Gesetz oder Satzung zuständigen Aufsichtsorganes nachträglich erfolgt.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR40163758","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
+<!-- {"label":"§ 28a","id":"NOR40171366","since":"2015-07-20","amended_by":"BGBl. I Nr. 68/2015"} -->
 
 **Besondere Vorschriften für Organe von Kreditinstituten**
 § 28a. (1) Geschäftsleiter (§ 2 Z 1) dürfen frühestens nach Ablauf einer Periode von zwei Jahren nach Beendigung ihrer Funktion als Geschäftsleiter eine Tätigkeit als Vorsitzender des Aufsichtsrates innerhalb desselben Unternehmens aufnehmen, in dem sie zuvor als Geschäftsleiter tätig waren.
@@ -821,7 +821,7 @@ Rechtsgeschäfte direkt oder indirekt nur auf Grund eines einstimmigen Beschluss
 - 5. die Mitglieder des Aufsichtsrates wenden ausreichend Zeit für die Erfüllung ihrer Tätigkeit im Kreditinstitut auf; insbesondere hat ein Mitglied des Aufsichtsrates bei der Ausübung weiterer Tätigkeiten in geschäftsführender Funktion oder als Mitglied eines Aufsichtsrates die Umstände im Einzelfall und die Art, den Umfang und die Komplexität der Geschäfte des Kreditinstitutes zu berücksichtigen; falls sie nicht als Vertreter der Republik Österreich im Aufsichtsrat tätig sind, dürfen Mitglieder des Aufsichtsrates von Kreditinstituten, die von erheblicher Bedeutung im Sinne des § 5 Abs. 4 sind, insgesamt nur eine Tätigkeit in geschäftsführender Funktion in Verbindung mit zwei Tätigkeiten als Mitglied eines Aufsichtsrates oder insgesamt vier Tätigkeiten als Mitglied eines Aufsichtsrates wahrnehmen; für die Berechnung der Anzahl der Tätigkeiten gelten mehrere Tätigkeiten in geschäftsführender Funktion und als Mitglied eines Aufsichtsrates
   - a) innerhalb derselben Gruppe bestehend aus
     - aa) dem EU-Mutterinstitut, dessen Tochterunternehmen und eigenen Tochterunternehmen oder sonstigen Unternehmen, die derselben Kreditinstitutsgruppe angehören, soweit alle vorgenannten in die Beaufsichtigung auf konsolidierter Basis einbezogen sind oder einer zusätzlichen Beaufsichtigung gemäß § 6 Abs. 1 FKG unterliegen, oder
-    - bb) verbundenen Unternehmen gemäß § 228 Abs. 3 UGB, § 245a UGB oder § 15 AktG;
+    - bb) verbundenen Unternehmen gemäß § 189a Z 8 UGB, § 245a UGB oder § 15 AktG;
   - b) bei Mitgliedern desselben institutsbezogenen Sicherungssystems gemäß Art. 113 Abs. 7 lit. b der Verordnung (EU) Nr. 575/2013 oder
   - c) bei Unternehmen, an denen das Kreditinstitut eine qualifizierte Beteiligung gemäß Art. 4 Abs. 1 Nummer 36 der Verordnung (EU) Nr. 575/2013 hält
 als nur eine Tätigkeit. Tätigkeiten in geschäftsführender Funktion oder als Mitglied eines Aufsichtsrates bei Organisationen, die nicht überwiegend gewerbliche Ziele verfolgen, oder Tätigkeiten als Mitglied eines Aufsichtsrates bei einem Kreditinstitut als Vertreter der Republik Österreich sind bei der Berechnung nicht miteinzubeziehen. Die FMA kann auf Antrag eine Überschreitung dieser Begrenzung um eine Tätigkeit als Mitglied eines Aufsichtsrates genehmigen. Die FMA hat die EBA über derartige Genehmigungen regelmäßig zu informieren.
@@ -1331,11 +1331,12 @@ Die Behörde (Abs. 1) hat den Kredit- und Finanzinstituten Zugang zu aktuellen I
 (7) Bei Kreditinstitutsgruppen hat die interne Revision des übergeordneten Kreditinstitutes die Aufgaben der internen Konzernrevision wahrzunehmen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40163724","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
+<!-- {"label":"§ 43","id":"NOR40171367","since":"2015-07-20","amended_by":"BGBl. I Nr. 68/2015"} -->
 
 **XII. Rechnungslegung**
 **Allgemeine Bestimmungen**
-§ 43. (1) Die Geschäftsleiter haben für die Gesetzmäßigkeit der Jahresabschlüsse und Konzernabschlüsse sowie der Lageberichte und Konzernlageberichte der Kreditinstitute und Kreditinstitute-Verbünde zu sorgen. Auf die Jahresabschlüsse, die Konzernabschlüsse, die Lageberichte und die Konzernlageberichte sowie deren Prüfung und Offenlegung sind die Bestimmungen des dritten Buches des UGB mit Ausnahme der §§ 223 Abs. 6, 224, 226 Abs. 5, 227, 231, 232 Abs. 5,237 Z 1,3,4 und 9, 242, 244 Abs. 6, 246, 249 Abs. 1, 266 Z 1 und 3, 275 Abs. 2, 278, 279 und 280a anzuwenden.
+§ 43. (1) Die Geschäftsleiter haben für die Gesetzmäßigkeit der Jahresabschlüsse und Konzernabschlüsse sowie der Lageberichte und Konzernlageberichte der Kreditinstitute und Kreditinstitute-Verbünde zu sorgen. Auf die Jahresabschlüsse, die Konzernabschlüsse, die Lageberichte und die Konzernlageberichte sowie deren Prüfung und Offenlegung sind die Bestimmungen des dritten Buches des UGB mit Ausnahme der §§ 223 Abs. 6, 224, 226 Abs. 5, 227, 231, 232 Abs. 5, 237 Abs. 1 Z 2 und 5, 238 Abs. 1 Z 13, 240, 246, 249 Abs. 1, 275 Abs. 2, 278, 279 und 280a UGB anzuwenden.
+(1a) Für die Zwecke des Abs. 1 gelten Kreditinstitute ungeachtet ihrer Rechtsform als Unternehmen von öffentlichem Interesse gemäß § 189a Z 1 UGB.
 (2) Die Bilanzen sowie die Gewinn- und Verlustrechnungen aller Kreditinstitute und Kreditinstitute-Verbünde mit Ausnahme der Bausparkassen sind entsprechend der Gliederung der in der Anlage enthaltenen Formblätter aufzustellen. Der Konzernabschluß ist gleichfalls entsprechend der Gliederung dieser Formblätter zu erstellen. Die Jahres- und Konzernabschlüsse sind so rechtzeitig aufzustellen, daß die Vorlagefrist des § 44 Abs. 1 eingehalten wird. Eine weitergehende Gliederung der Formblätter ist nur dort zulässig, wo es zur Vermeidung von Unklarheiten erforderlich ist oder wo andere Rechtsvorschriften dies vorsehen. Die FMA kann durch Verordnung die Formblätter ändern, sofern geänderte Rechnungslegungsvorschriften dies erfordern.
 (3) Abweichend von § 1 Abs. 1 umfasst der Begriff „Kreditinstitut“ in den §§ 51 bis 54, in § 59 und in Anlage 2 zu § 43 alle Kreditinstitute mit Sitz im Inland und in einem Mitgliedstaat oder Drittland zugelassene CRR-Kreditinstitute.
 
@@ -1454,6 +1455,11 @@ Die Behörde (Abs. 1) hat den Kredit- und Finanzinstituten Zugang zu aktuellen I
 § 54. (1) Die Posten 13 und 14 enthalten einerseits die Aufwendungen für Wertberichtigungen auf Vermögensgegenstände, die in den Aktivposten 5 bis 8 ausgewiesen sind, und andererseits die Erträge aus der Auflösung von früher gebildeten Wertberichtigungen, wenn sich die Aufwendungen und Erträge auf Wertpapiere, die wie Finanzanlagen im Sinne des § 55 Abs. 2 bewertet werden, auf Beteiligungen und Anteile an verbundenen Unternehmen beziehen.
 (2) Die Aufwendungen und Erträge nach Abs. 1 können aufgerechnet werden.
 
+## § 54a
+<!-- {"label":"§ 54a","id":"NOR40171372","since":"2015-07-20","amended_by":"BGBl. I Nr. 68/2015"} -->
+
+§ 54a. Unter den Posten „außerordentliche Erträge“ (Posten 15) und „außerordentliche Aufwendungen“ (Posten 16) sind Erträge und Aufwendungen auszuweisen, die außerhalb der gewöhnlichen Geschäftstätigkeit des Unternehmens anfallen.
+
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12052423","since":"1994-01-01"} -->
 
@@ -1556,10 +1562,10 @@ Die Behörde (Abs. 1) hat den Kredit- und Finanzinstituten Zugang zu aktuellen I
 je geprüftem Kreditinstitut. Bei Vorsatz ist die Ersatzpflicht unbegrenzt. Im Übrigen ist für die Ersatzpflicht von Bankprüfern § 275 Abs. 2 UGB anzuwenden.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40166930","since":"2015-01-01","amended_by":"BGBl. I Nr. 98/2014"} -->
+<!-- {"label":"§ 63","id":"NOR40171368","since":"2015-07-20","amended_by":"BGBl. I Nr. 68/2015"} -->
 
 § 63. (1) Die Bestellung von Bankprüfern mit Ausnahme von solchen, die Prüfungsorgane gesetzlich zuständiger Prüfungseinrichtungen sind, hat vor Beginn des zu prüfenden Geschäftsjahres zu erfolgen und ist der FMA unverzüglich schriftlich anzuzeigen; wenn eine Wirtschaftsprüfungsgesellschaft zum Bankprüfer bestellt ist, so sind in der Anzeige auch die nach § 88 Abs. 7 WTBG für den Prüfungsauftrag namhaft gemachten natürlichen Personen anzugeben. Jede Änderung dieser Personen ist der FMA unverzüglich anzuzeigen. Die FMA kann gegen die Bestellung eines Bankprüfers oder gegen eine bestimmte nach § 88 Abs. 7 WTBG namhaft gemachte natürliche Person Widerspruch im Sinne des § 270 Abs. 3 UGB erheben, wenn der begründete Verdacht des Vorliegens eines Ausschließungsgrundes gemäß § 61 Abs. 2 oder einer sonstigen Befangenheit besteht; soweit die Bestellung anzeigepflichtig war, hat der Widerspruch innerhalb eines Monats zu erfolgen. Über den Widerspruch hat das Gericht unter Berücksichtigung der Ausschließungsgründe zu entscheiden; bis zur rechtskräftigen gerichtlichen Entscheidung darf der Bankprüfer oder die nach § 88 Abs. 7 WTBG namhaft gemachte natürliche Person weder Prüfungshandlungen vornehmen noch dürfen diesen dem Bankgeheimnis unterliegende Auskünfte durch das Kreditinstitut erteilt werden.
-(1a) und (1b) (Anm.: aufgehoben durch BGBl. I Nr. 33/2005)
+(Anm.: Abs. 1a und 1b aufgehoben durch BGBl. I Nr. 33/2005)
 (1c) Der Bankprüfer hat innerhalb von zwei Wochen nach seiner Bestellung der FMA zu bescheinigen, dass keine Ausschließungsgründe vorliegen. Er hat auf ihr Verlangen alle zur Beurteilung erforderlichen weiteren Bescheinigungen und Nachweise zu erbringen. Wird einem solchen Verlangen nicht entsprochen, so kann die FMA gemäß Abs. 1 vorgehen.
 (2) Die Bestimmungen der §§ 268 bis 270 UGB über die Prüfung des Jahresabschlusses (Konzernabschluss) sind für Kreditinstitute mit der Maßgabe anzuwenden, dass die Bestellung des Bankprüfers gemäß Abs. 1 vor Beginn des zu prüfenden Geschäftsjahres erfolgen muss. An den Beratungen der nach Gesetz und Satzung bestehenden Aufsichtsorgane über den Jahresabschluss haben die Bankprüfer als sachverständige Auskunftspersonen teilzunehmen.
 (3) Werden vom Bankprüfer bei seiner Prüfungstätigkeit Tatsachen festgestellt, die
@@ -1569,7 +1575,7 @@ je geprüftem Kreditinstitut. Bei Vorsatz ist die Ersatzpflicht unbegrenzt. Im �
 - 4. wesentliche Verletzungen dieses Bundesgesetzes, der Verordnung (EU) Nr. 575/2013 oder sonstiger für die Bankenaufsicht maßgebliche gesetzliche oder sonstige Vorschriften oder Bescheide des Bundesministers für Finanzen oder der FMA oder
 - 5. wesentliche Bilanzposten oder außerbilanzielle Positionen als nicht werthaltig
 erkennen lassen, hat er begründete Zweifel an der Richtigkeit von Unterlagen oder an der Vollständigkeitserklärung des Vorstandes oder erfolgt eine Versagung oder eine Einschränkung des Bestätigungsvermerkes, so hat er über diese Tatsachen unbeschadet § 273 Abs. 2 UGB mit Erläuterungen unverzüglich der FMA und der Oesterreichischen Nationalbank schriftlich zu berichten. Stellt der Bankprüfer sonstige Mängel, nicht besorgniserregende Veränderungen der Risikolage oder der wirtschaftlichen Situation oder nur geringfügige Verletzungen von Vorschriften fest, und sind die Mängel und Verletzungen von Vorschriften kurzfristig behebbar, so muss der Bankprüfer der FMA und der Oesterreichischen Nationalbank erst dann berichten, wenn das Kreditinstitut nicht binnen einer angemessenen Frist, längstens jedoch binnen drei Monaten, die festgestellten Mängel behoben und dies dem Bankprüfer nachgewiesen hat. Zu berichten ist auch dann, wenn die Geschäftsleiter eine vom Bankprüfer geforderte Auskunft innerhalb einer angemessenen Frist nicht ordnungsgemäß erteilen. Von einem Prüfungsverband bestellte Bankprüfer haben Berichte nach diesem Absatz über den Prüfungsverband zu erstatten, der sie unverzüglich weiterzuleiten hat. In Fällen, in denen eine Wirtschaftsprüfungsgesellschaft als Bankprüfer bestellt wird, trifft die Berichtspflicht auch die nach § 88 Abs. 7 WTBG namhaft gemachten natürlichen Personen. Unbeschadet der Verpflichtungen gemäß § 273 Abs. 2 UGB ist ein Bericht nach diesem Absatz gleichzeitig mit der Übermittlung an die FMA und die Oesterreichische Nationalbank auch an den Aufsichtsrat oder das sonst nach Gesetz oder Satzung zuständige Aufsichtsorgan des Kreditinstitutes zu übermitteln.
-(3a) Abs. 3 ist auch anzuwenden, wenn der Bankprüfer bei einem verbundenen Unternehmen (§ 228 Abs. 3 UGB) des Kreditinstitutes als Abschlußprüfer tätig ist.
+(3a) Abs. 3 ist auch anzuwenden, wenn der Bankprüfer bei einem verbundenen Unternehmen (§ 189a Z 8 UGB) des Kreditinstitutes als Abschlußprüfer tätig ist.
 (3b) Erstattet der Bankprüfer in gutem Glauben Anzeige nach Abs. 3 oder 3a, so gilt dies nicht als Verletzung einer vertraglich oder durch Rechts- oder Verwaltungsvorschriften geregelten Bekanntmachungsbeschränkung und zieht für ihn keine Haftung nach sich.
 (4) Der Bankprüfer hat die Gesetzmäßigkeit des Jahresabschlusses zu prüfen. Die Prüfung hat auch zu umfassen:
 - 1. die Beachtung der Art. 18, 19, 92, 395 und 412 der Verordnung (EU) Nr. 575/2013;
@@ -1601,9 +1607,9 @@ zumindest mit einer negativen Zusicherung zu verbinden. Zu Abs. 4 Z 13 und 14 ha
 (6) Die Angaben gemäß § 44 Abs. 4 sind auch von Zweigstellen von Kreditinstituten gemäß § 9 Abs. 1 und Finanzinstituten gemäß § 11 Abs. 1 und § 13 Abs. 1, die Tätigkeiten gemäß § 1 Abs. 1 Z 2 bis 8, 11 und 15 bis 17 in Österreich erbringen, prüfen zu lassen. Die Prüfung hat zu umfassen:
 - 1. Die Richtigkeit und Übereinstimmung mit dem Jahresabschluss (§ 44 Abs. 3);
 - 2. die Beachtung der in den §§ 9 Abs. 7, 11 Abs. 5 sowie 13 Abs. 4 genannten Vorschriften und die Beachtung der §§ 36, 38 bis 59, 61 bis 66 und 69 bis 71 WAG 2007.
-(6a) (Anm.: aufgehoben durch BGBl. I Nr. 60/2007)
+(Anm.: Abs. 6a aufgehoben durch BGBl. I Nr. 60/2007)
 (7) Das Ergebnis der Prüfung gemäß Abs. 6 ist in einer Anlage zum Prüfungsbericht gemäß § 44 Abs. 4 darzustellen. Der Prüfungsbericht ist einschließlich der Anlage den Geschäftsleitern der Zweigstellen von Kreditinstituten und Finanzinstituten aus Mitgliedstaaten in Österreich so zeitgerecht zu übermitteln, dass die Vorlagefristen des § 44 Abs. 3 bis 5 eingehalten werden können.
-(8) (Anm.: aufgehoben durch BGBl. I Nr. 59/2005)
+(Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 59/2005)
 
 ## § 63a
 <!-- {"label":"§ 63a","id":"NOR40104867","since":"2009-04-01","amended_by":"BGBl. I Nr. 22/2009"} -->
@@ -1629,10 +1635,10 @@ Z 4 und 7 finden keine Anwendung auf Institute, deren Bankprüfer gesetzlich zus
 (2) Wenn eine der in Abs. 1 genannten Personen eine Organfunktion einnimmt, gilt sie als nicht bestellt. Ihr gebührt für dennoch erbrachte Leistungen kein Entgelt; das gilt auch für die Einnahme einer leitenden Stellung.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40156162","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 64","id":"NOR40171369","since":"2015-07-20","amended_by":"BGBl. I Nr. 68/2015"} -->
 
 **Anhang**
-§ 64. (1) Die Kreditinstitute haben ergänzend zu den §§ 236 bis 240 und 265 UGB folgende Angaben in den Anhang aufzunehmen:
+§ 64. (1) Die Kreditinstitute haben ergänzend zu den §§ 203 Abs. 4, 203 Abs. 5 letzter Satz, 206 Abs. 3 letzter Satz, 236 bis 241 und 265 UGB folgende Angaben in den Anhang aufzunehmen:
 - 1. Die Beträge, mit denen sich die Kreditinstitute im Leasinggeschäft beteiligt haben;
 - 2. der Gesamtbetrag der Aktivposten und Passivposten, die auf fremde Währung lauten;
 - 3. eine Aufstellung über die am Bilanzstichtag noch nicht abgewickelten Termingeschäfte;
@@ -1665,19 +1671,19 @@ Z 4 und 7 finden keine Anwendung auf Institute, deren Bankprüfer gesetzlich zus
   - e) Steuern vom Einkommen,
   - f) erhaltene öffentliche Beihilfen;
 - 19. die Gesamtkapitalrentabilität, die als Quotient des Jahresergebnisses nach Steuern geteilt durch die Bilanzsumme zum Bilanzstichtag darzustellen ist.
-(2) Kreditinstitute, die Partizipationskapital begeben haben, haben darüber im Anhang Angaben im Sinne des § 240 Z 3 UGB zu machen.
-(3) Die Angabe der Zinsen nach § 239 Abs. 1 Z 2 UGB im Anhang kann unterbleiben.
+(2) Kreditinstitute, die Partizipationskapital begeben haben, haben darüber im Lagebericht Angaben im Sinne des § 243 Abs. 3 Z 3 UGB zu machen.
+(3) Die Angabe der Zinsen nach § 237 Abs. 1 Z 3 UGB im Anhang und im Konzernanhang kann unterbleiben.
 (4) Kreditinstitutsgruppen haben ergänzend zu den §§ 265 und 266 UGB die Angaben nach Abs. 1 und 2 in den Konzernanhang (§ 59 Abs. 1) aufzunehmen.
-(5) Die Angabe der Zinsen nach § 266 Z 5 UGB im Konzernanhang kann unterbleiben.
+(5) (Anm.: aufgehoben durch BGBl. I Nr. 68/2015)
 (6) Bei Kreditgenossenschaften ist § 239 Abs. 1 Z 4 UGB mit der Maßgabe anzuwenden, daß neben den gemeinsamen Bezügen der Mitglieder des Vorstands und des Aufsichtsrats auch die Gesamtbezüge der Geschäftsleiter nach § 2 Z 1 lit. b im Anhang anzugeben sind. Wenn ein Vorstandsmitglied gleichzeitig als Geschäftsleiter gemäß § 2 Z 1 lit. b namhaft gemacht wurde, sind dessen Bezüge als Vorstand in der Kategorie der Geschäftsleiterbezüge auszuweisen. Betrifft die Aufschlüsselung gemäß § 239 Abs. 1 Z 4 UGB weniger als drei Personen, so kann sie unterbleiben.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40163727","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
+<!-- {"label":"§ 65","id":"NOR40171370","since":"2015-07-20","amended_by":"BGBl. I Nr. 68/2015"} -->
 
 **Veröffentlichung**
 § 65. (1) Die Kreditinstitute haben den Jahresabschluss und den Konzernabschluss nach §§ 59 und 59a unverzüglich nach der Feststellung im Amtsblatt zur Wiener Zeitung oder in einem allgemein erhältlichen Bekanntmachungsblatt zu veröffentlichen. Dies gilt nicht für die Anlage zum Prüfungsbericht über den Jahresabschluss gemäß § 63 Abs. 5. Der Jahresabschluss, der Lagebericht sowie der Konzernabschluss und der Konzernlagebericht gemäß §§ 59 und 59a sind bis zum Ende des dritten dem Geschäftsjahr folgenden Kalenderjahres am Sitz des Kreditinstitutes für jedermann zur Einsichtnahme bereitzuhalten.
 (2) Nachstehende Angaben des Anhanges sind zu veröffentlichen:
-- 1. Die Angaben gemäß den §§ 236 und 239 UGB;
+- 1. Die Angaben gemäß den § 237 Abs. 1 Z 1 und 239 UGB;
 - 2. die Angaben gemäß § 64 Abs. 1;
 - 3. die Angaben gemäß den §§ 222 Abs. 2, 223 Abs. 1 und 2 sowie 226 Abs. 1 UGB.
 (2a) Nachstehende Angaben des Konzernanhanges (§ 59 Abs. 1 und § 59a) sind zu veröffentlichen:
@@ -2443,7 +2449,7 @@ mit der für Verschmelzungen vorgesehenen Mehrheit zu fassen.
 (10) Sind bei dem einbringenden Kreditinstitut ein Staatskommissär und dessen Stellvertreter bestellt, so werden diese mit der Eintragung der Aktiengesellschaft in das Firmenbuch deren Staatskommissär und dessen Stellvertreter. Bei mehreren einbringenden Kreditinstituten, bei denen ein Staatskommissär und dessen Stellvertreter bestellt sind, werden der Staatskommissär der aufnehmenden Aktiengesellschaft und dessen Stellvertreter mit deren Eintragung der Aktiengesellschaft in das Firmenbuch deren Staatskommissär und dessen Stellvertreter. Die bei den anderen einbringenden Kreditinstituten bestellten Staatskommissäre und deren Stellvertreter sind vom Bundesminister für Finanzen zum Zeitpunkt der Eintragung der Einbringung in das Firmenbuch abzuberufen.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40156181","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 93","id":"NOR40171371","since":"2015-07-20","amended_by":"BGBl. I Nr. 68/2015"} -->
 
 **XIX. Einlagensicherung und Anlegerentschädigung**
 § 93. (1) Kreditinstitute, die sicherungspflichtige Einlagen gemäß Abs. 2 entgegennehmen oder sicherungspflichtige Wertpapierdienstleistungen gemäß Abs. 2a durchführen, haben der Sicherungseinrichtung im Rahmen ihres Fachverbandes anzugehören. Gehört ein solches Kreditinstitut der Sicherungseinrichtung nicht an, so erlischt seine Berechtigung (Konzession) zur Entgegennahme sicherungspflichtiger Einlagen gemäß Abs. 2 und zur Durchführung sicherungspflichtiger Wertpapierdienstleistungen gemäß Abs. 2a; § 7 Abs. 2 ist anzuwenden.
@@ -2486,9 +2492,9 @@ die Einlagen auf Verlangen des Einlegers und nach Legitimierung innerhalb von zw
   - b) persönlich haftenden Gesellschaftern von Kreditinstituten oder Wertpapierfirmen in der Rechtsform einer Personengesellschaft des Handelsrechts,
   - c) Einlegern und Forderungsberechtigten, die zumindest 5 vH des Kapitals des Kreditinstitutes oder der Wertpapierfirma gemäß § 12 Abs. 1 WAG 2007 halten,
   - d) Einlegern und Forderungsberechtigten, die mit der gesetzlichen Kontrolle der Rechnungslegung des Kreditinstitutes oder der Wertpapierfirma gemäß § 12 Abs. 1 WAG 2007 betraut sind und
-  - e) Einlegern und Forderungsberechtigten, die eine der in lit. a bis d genannten Funktionen in verbundenen Unternehmen (§ 244 UGB) des Kreditinstitutes oder der Wertpapierfirma gemäß § 12 Abs. 1 WAG 2007 innehaben, wobei Beteiligungen, die unter den Schwellen gemäß § 24 Abs. 3a liegen, die Ausnahme gemäß dieser lit. nicht auslösen,
+  - e) Einlegern und Forderungsberechtigten, die eine der in lit. a bis d genannten Funktionen in verbundenen Unternehmen (§ 189a Z 8 UGB) des Kreditinstitutes oder der Wertpapierfirma gemäß § 12 Abs. 1 WAG 2007 innehaben, wobei Beteiligungen, die unter den Schwellen gemäß § 24 Abs. 3a liegen, die Ausnahme gemäß dieser lit. nicht auslösen,
 - 7. Einlagen und Forderungen naher Angehöriger (§ 72 StGB) der unter Z 6 genannten Einleger oder Forderungsberechtigten, die für Rechnung der unter Z 6 genannten Einleger oder Forderungsberechtigten handeln, sowie Dritter, die für Rechnung der unter Z 6 genannten Einleger oder Forderungsberechtigten handeln,
-- 8. Einlagen und Forderungen anderer Gesellschaften, die verbundene Unternehmen (§ 244 UGB) des betroffenen Kreditinstitutes oder der Wertpapierfirma gemäß § 12 Abs. 1 WAG 2007 sind,
+- 8. Einlagen und Forderungen anderer Gesellschaften, die verbundene Unternehmen (§ 189a Z 8 UGB) des betroffenen Kreditinstitutes oder der Wertpapierfirma gemäß § 12 Abs. 1 WAG 2007 sind,
 - 9. Einlagen und Forderungen, für die der Einleger oder Forderungsberechtigte vom Kreditinstitut oder von der Wertpapierfirma gemäß § 12 Abs. 1 WAG 2007 auf individueller Basis Zinssätze oder andere finanzielle Vorteile erhalten hat, die zu einer Verschlechterung der finanziellen Lage des Kreditinstitutes oder der Wertpapierfirma gemäß § 12 Abs. 1 WAG beigetragen haben,
 - 10. Schuldverschreibungen des Kreditinstitutes oder der Wertpapierfirma gemäß § 12 Abs. 1 WAG 2007 und Verbindlichkeiten aus eigenen Akzepten und Solawechseln,
 - 11. Einlagen und Forderungen, die nicht auf Euro, Schilling, Landeswährung eines Mitgliedstaates oder auf ECU lauten, wobei diese Einschränkung jedoch nicht für Finanzinstrumente gemäß § 1 Z 6 WAG 2007 gilt, sowie
