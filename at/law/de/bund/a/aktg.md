@@ -368,10 +368,10 @@ Soll durch die Depotbestätigung der Nachweis der gegenwärtigen Eigenschaft als
 § 44. Ersatzansprüche der Gesellschaft nach den §§ 39 bis 42 verjähren in fünf Jahren seit der Eintragung der Gesellschaft in das Firmenbuch.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40109174","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 45","id":"NOR40167745","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Nachgründung**
-§ 45. (1) Verträge der Gesellschaft, nach denen sie von einem Gründer vorhandene oder herzustellende Anlagen oder sonstige Vermögensgegenstände für eine Vergütung von mindestens zehn vom Hundert des Grundkapitals erwerben soll, bedürfen zu ihrer Wirksamkeit der Zustimmung der Hauptversammlung und der Eintragung in das Firmenbuch, wenn sie in den ersten zwei Jahren seit der Eintragung der Gesellschaft in das Firmenbuch geschlossen werden; ohne die Zustimmung der Hauptversammlung oder die Eintragung im Firmenbuch sind auch die Rechtshandlungen zu ihrer Ausführung rechtsunwirksam. Den Gründern sind Personen, für deren Rechnung die Gründer Aktien übernommen haben, Personen, zu denen ein Gründer ein Naheverhältnis hat, das der Beziehung zwischen Mutterunternehmen und Tochterunternehmen (§ 228 Abs. 3 UGB) entspricht, sowie nahe Angehörige eines Gründers (§ 4 Anfechtungsordnung) gleichgestellt.
+§ 45. (1) Verträge der Gesellschaft, nach denen sie von einem Gründer vorhandene oder herzustellende Anlagen oder sonstige Vermögensgegenstände für eine Vergütung von mindestens zehn vom Hundert des Grundkapitals erwerben soll, bedürfen zu ihrer Wirksamkeit der Zustimmung der Hauptversammlung und der Eintragung in das Firmenbuch, wenn sie in den ersten zwei Jahren seit der Eintragung der Gesellschaft in das Firmenbuch geschlossen werden; ohne die Zustimmung der Hauptversammlung oder die Eintragung im Firmenbuch sind auch die Rechtshandlungen zu ihrer Ausführung rechtsunwirksam. Den Gründern sind Personen, für deren Rechnung die Gründer Aktien übernommen haben, Personen, zu denen ein Gründer ein Naheverhältnis hat, das der Beziehung zwischen Mutterunternehmen und Tochterunternehmen (§ 189a Z 7 UGB) entspricht, sowie nahe Angehörige eines Gründers (§ 4 Anfechtungsordnung) gleichgestellt.
 (2) Vor der Beschlußfassung der Hauptversammlung hat der Aufsichtsrat den Vertrag zu prüfen und einen schriftlichen Bericht zu erstatten (Nachgründungsbericht). Für den Nachgründungsbericht gilt sinngemäß § 24 Abs. 2 und 3 über den Gründungsbericht.
 (3) Außerdem hat vor der Beschlußfassung eine Prüfung durch einen oder mehrere Gründungsprüfer stattzufinden. § 25 Abs. 3 bis 5, §§ 26, 27 über die Gründungsprüfung gelten sinngemäß.
 (4) Der Beschluß der Hauptversammlung bedarf einer Mehrheit, die mindestens drei Viertel des bei der Beschlußfassung vertretenen Grundkapitals umfaßt; wird der Vertrag im ersten Jahr nach der Eintragung der Gesellschaft in das Firmenbuch geschlossen, so müssen außerdem die Anteile der zustimmenden Mehrheit mindestens ein Viertel des gesamten Grundkapitals erreichen. Die Satzung kann diese Mehrheit durch eine größere Kapitalsmehrheit ersetzen und noch andere Erfordernisse aufstellen.
@@ -422,12 +422,12 @@ Soll durch die Depotbestätigung der Nachweis der gegenwärtigen Eigenschaft als
 (2) Die Satzung kann Vertragsstrafen festsetzen für den Fall, daß die Verpflichtung nicht oder nicht gehörig erfüllt wird.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40070139","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 51","id":"NOR40167746","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Keine Zeichnung eigener Aktien; Aktienübernahme für Rechnung der Gesellschaft oder durch ein Tochterunternehmen**
 § 51. (1) Die Gesellschaft darf keine eigenen Aktien zeichnen.
-(2) Ein Tochterunternehmen (§ 228 Abs. 3 UGB) darf als Gründer oder Zeichner oder in Ausübung eines Bezugsrechts gemäß § 165 eine Aktie der Gesellschaft nicht übernehmen. Die Wirksamkeit einer solchen Übernahme wird durch einen Verstoß gegen diese Vorschrift nicht berührt.
-(3) Wer als Gründer oder Zeichner oder in Ausübung eines Bezugsrechts gemäß § 165 eine Aktie für Rechnung der Gesellschaft oder eines Tochterunternehmens (§ 228 Abs. 3 UGB) übernommen hat, kann sich nicht darauf berufen, daß er die Aktie nicht für eigene Rechnung übernommen hat. Er haftet ohne Rücksicht auf Vereinbarungen mit der Gesellschaft oder dem Tochterunternehmen (§ 228 Abs. 3 UGB) auf die volle Einlage. Bevor er die Aktie für eigene Rechnung übernommen hat, stehen ihm keine Rechte aus der Aktie zu.
+(2) Ein Tochterunternehmen (§ 189a Z 7 UGB) darf als Gründer oder Zeichner oder in Ausübung eines Bezugsrechts gemäß § 165 eine Aktie der Gesellschaft nicht übernehmen. Die Wirksamkeit einer solchen Übernahme wird durch einen Verstoß gegen diese Vorschrift nicht berührt.
+(3) Wer als Gründer oder Zeichner oder in Ausübung eines Bezugsrechts gemäß § 165 eine Aktie für Rechnung der Gesellschaft oder eines Tochterunternehmens (§ 189a Z 7 UGB) übernommen hat, kann sich nicht darauf berufen, daß er die Aktie nicht für eigene Rechnung übernommen hat. Er haftet ohne Rücksicht auf Vereinbarungen mit der Gesellschaft oder dem Tochterunternehmen (§ 189a Z 7 UGB) auf die volle Einlage. Bevor er die Aktie für eigene Rechnung übernommen hat, stehen ihm keine Rechte aus der Aktie zu.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40109182","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
@@ -540,7 +540,7 @@ Soll durch die Depotbestätigung der Nachweis der gegenwärtigen Eigenschaft als
 § 64. Ist die Ausübung von Rechten aus der Aktie davon abhängig, daß der Aktionär während eines bestimmten Zeitraums Inhaber der Aktie gewesen ist, so steht dem Eigentum ein Anspruch auf Übereignung gegen ein Kreditinstitut gleich. Die Eigentumszeit eines Rechtsvorgängers wird dem Aktionär zugerechnet, wenn er die Aktie unentgeltlich von seinem Treuhänder, als Gesamtrechtsnachfolger, bei Auseinandersetzung einer Gemeinschaft oder im Zug einer durch die Versicherungsaufsichtsbehörde genehmigten Vermögensübertragung erworben hat.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40109196","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 65","id":"NOR40167747","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Erwerb eigener Aktien**
 § 65. (1) Die Gesellschaft darf eigene Aktien nur erwerben,
@@ -554,10 +554,10 @@ Soll durch die Depotbestätigung der Nachweis der gegenwärtigen Eigenschaft als
 - 8. auf Grund einer höchstens 30 Monate geltenden Ermächtigung der Hauptversammlung, wenn die betreffenden Aktien börsenotiert im Sinn des § 3 sind. Der Handel in eigenen Aktien ist als Zweck des Erwerbs ausgeschlossen. Die Hauptversammlung kann den Vorstand auch ermächtigen, die eigenen Aktien ohne weiteren Hauptversammlungsbeschluss einzuziehen.
 (1a) Der Beschluss der Hauptversammlung nach Abs. 1 Z 4 und Z 8 hat den Anteil der zu erwerbenden Aktien am Grundkapital, die Geltungsdauer der Ermächtigung sowie den niedrigsten und den höchsten Gegenwert festzulegen. Börsenotierte Gesellschaften haben einen Beschluss gemäß Abs. 1 Z 4, 6 und 8 sowie unmittelbar vor der Durchführung das darauf beruhende Rückkaufprogramm, insbesondere dessen Dauer, gemäß § 18 zu veröffentlichen; dasselbe gilt sinngemäß für die Veräußerung eigener Aktien mit Ausnahme von Veräußerungen nach Abs. 1 Z 7.
 (1b) Auf Erwerb und Veräußerung eigener Aktien ist § 47a anzuwenden; Erwerb und Veräußerung über die Börse oder durch ein öffentliches Angebot genügen diesem Erfordernis. Die Hauptversammlung kann eine andere Art der Veräußerung beschließen; § 153 Abs. 3 und 4 ist in diesem Fall sinngemäß anzuwenden. Die Hauptversammlung kann den Vorstand zu einer anderen Art der Veräußerung auch ermächtigen; diesfalls sind die §§ 169 bis 171 sinngemäß anzuwenden. Keiner Beschlussfassung der Hauptversammlung bedarf die Veräußerung eigener Aktien zur Bedienung von Aktienoptionen des in Abs. 1 Z 4 genannten Personenkreises.
-(2) Der mit den von der Gesellschaft gemäß Abs. 1 Z 1, 4, 7 und 8 erworbenen Aktien verbundene Anteil am Grundkapital darf zusammen mit den anderen eigenen Aktien, welche die Gesellschaft bereits erworben hat und noch besitzt, zehn von Hundert des Grundkapitals nicht übersteigen. In den Fällen des Abs. 1 Z 1, 4, 5, 7 und 8 ist der Erwerb ferner nur zulässig, wenn die Gesellschaft die gemäß § 225 Abs. 5 UGB vorgeschriebene Rücklage für eigene Anteile bilden kann, ohne daß das Nettoaktivvermögen das Grundkapital und eine nach Gesetz oder Satzung gebundene Rücklage unterschreitet. In den Fällen des Abs. 1 Z 1, 2, 4, 5, 7 und 8 ist der Erwerb überdies nur zulässig, wenn auf die Aktien der Ausgabebetrag voll geleistet ist.
+(2) Der mit den von der Gesellschaft gemäß Abs. 1 Z 1, 4, 7 und 8 erworbenen Aktien verbundene Anteil am Grundkapital darf zusammen mit den anderen eigenen Aktien, welche die Gesellschaft bereits erworben hat und noch besitzt, zehn von Hundert des Grundkapitals nicht übersteigen. In den Fällen des Abs. 1 Z 1, 4, 5, 7 und 8 ist der Erwerb ferner nur zulässig, wenn die Gesellschaft den Abzug vom Nennkapital und die Bildung der Rücklage gemäß § 229 Abs. 1a UGB vornehmen kann, ohne daß das Nettoaktivvermögen das Grundkapital und eine nach Gesetz oder Satzung gebundene Rücklage unterschreitet. In den Fällen des Abs. 1 Z 1, 2, 4, 5, 7 und 8 ist der Erwerb überdies nur zulässig, wenn auf die Aktien der Ausgabebetrag voll geleistet ist.
 (3) Der Vorstand hat die Hauptversammlung über den Bestand an eigenen Aktien, über die Gründe, den Zweck und die Art des Erwerbs und der Veräußerung eigener Aktien, über deren Zahl, bei Nennbetragsaktien über deren Nennbetrag, bei Stückaktien über deren anteiligen Betrag des Grundkapitals sowie jeweils über den auf die Aktien entfallenden Anteil am Grundkapital und über den Gegenwert der Aktien oder des Veräußerungspreises sowie über die Verwendung des Erlöses zu unterrichten.
 (4) Die Wirksamkeit des Erwerbs eigener Aktien wird durch einen Verstoß gegen Abs. 1, 1a, 1b oder 2 nicht berührt. Ein schuldrechtliches Geschäft über den Erwerb eigener Aktien ist rechtsunwirksam, soweit der Erwerb gegen Abs. 1, 1a, 1b oder 2 verstößt.
-(5) Aus eigenen Aktien stehen der Gesellschaft keine Rechte zu. Ein Tochterunternehmen (§ 228 Abs. 3 UGB) oder ein anderer, dem Aktien für Rechnung der Gesellschaft oder eines Tochterunternehmens (§ 228 Abs. 3 UGB) gehören, kann aus diesen Aktien das Stimmrecht und das Bezugsrecht nicht ausüben.
+(5) Aus eigenen Aktien stehen der Gesellschaft keine Rechte zu. Ein Tochterunternehmen (§ 189a Z 7 UGB) oder ein anderer, dem Aktien für Rechnung der Gesellschaft oder eines Tochterunternehmens (§ 189a Z 7 UGB) gehören, kann aus diesen Aktien das Stimmrecht und das Bezugsrecht nicht ausüben.
 
 ## § 65a
 <!-- {"label":"§ 65a","id":"NOR40017663","since":"2001-05-01","amended_by":"BGBl. I Nr. 42/2001"} -->
@@ -575,17 +575,17 @@ Soll durch die Depotbestätigung der Nachweis der gegenwärtigen Eigenschaft als
 (2) Ein Verstoß gegen Abs. 1 macht die Verpfändung eigener Aktien nicht rechtsunwirksam. Das schuldrechtliche Geschäft über die Verpfändung ist rechtsunwirksam, soweit die Verpfändung gegen Abs. 1 verstößt.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40070141","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 66","id":"NOR40167748","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Erwerb eigener Aktien durch Dritte**
-§ 66. (1) Ein Tochterunternehmen (§ 228 Abs. 3 UGB) darf an Aktien der Gesellschaft nur nach den vorstehenden Vorschriften Eigentum oder Pfandrecht erwerben. Gleiches gilt für den Erwerb und die Inpfandnahme durch einen anderen, der im eigenen Namen, jedoch für Rechnung der Gesellschaft oder eines Tochterunternehmens handelt. Bei der Berechnung des Anteils am Grundkapital gemäß § 65 Abs. 2 erster Satz und § 65a Abs. 2 gelten diese Aktien als Aktien der Gesellschaft. Im übrigen gelten § 65 Abs. 3 und 4 sowie §§ 65a, 65b und 66a sinngemäß.
-(2) Ein Rechtsgeschäft zwischen der Gesellschaft oder einem Tochterunternehmen (§ 228 Abs. 3 UGB) und einem anderen, das auf den Erwerb eigener Aktien auf Rechnung der Gesellschaft oder des Tochterunternehmens (§ 228 Abs. 3 UGB) gerichtet ist, ist rechtsunwirksam, soweit dadurch gegen Abs. 1 sowie § 65 Abs. 1, 1a, 1b oder 2 verstoßen wird. Dies gilt auch für Rechtsgeschäfte mit einem Dritten, die auf Rechnung der Gesellschaft oder des Tochterunternehmens gehen und durch Inpfandnahme eigener Aktien besichert werden sollen. § 65b gilt sinngemäß.
+§ 66. (1) Ein Tochterunternehmen (§ 189a Z 7 UGB) darf an Aktien der Gesellschaft nur nach den vorstehenden Vorschriften Eigentum oder Pfandrecht erwerben. Gleiches gilt für den Erwerb und die Inpfandnahme durch einen anderen, der im eigenen Namen, jedoch für Rechnung der Gesellschaft oder eines Tochterunternehmens handelt. Bei der Berechnung des Anteils am Grundkapital gemäß § 65 Abs. 2 erster Satz und § 65a Abs. 2 gelten diese Aktien als Aktien der Gesellschaft. Im übrigen gelten § 65 Abs. 3 und 4 sowie §§ 65a, 65b und 66a sinngemäß.
+(2) Ein Rechtsgeschäft zwischen der Gesellschaft oder einem Tochterunternehmen (§ 189a Z 7 UGB) und einem anderen, das auf den Erwerb eigener Aktien auf Rechnung der Gesellschaft oder des Tochterunternehmens (§ 189a Z 7 UGB) gerichtet ist, ist rechtsunwirksam, soweit dadurch gegen Abs. 1 sowie § 65 Abs. 1, 1a, 1b oder 2 verstoßen wird. Dies gilt auch für Rechtsgeschäfte mit einem Dritten, die auf Rechnung der Gesellschaft oder des Tochterunternehmens gehen und durch Inpfandnahme eigener Aktien besichert werden sollen. § 65b gilt sinngemäß.
 
 ## § 66a
-<!-- {"label":"§ 66a","id":"NOR40070142","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 66a","id":"NOR40167749","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Finanzierung des Erwerbs von Aktien der Gesellschaft**
-§ 66a. Ein Rechtsgeschäft, das die Gewährung eines Vorschusses oder eines Darlehens oder die Leistung einer Sicherheit durch die Gesellschaft an einen anderen zum Zweck des Erwerbs von Aktien dieser Gesellschaft oder eines Mutterunternehmens (§ 228 Abs. 3 UGB) zum Gegenstand hat, ist unzulässig. Dies gilt nicht für Rechtsgeschäfte im Rahmen des gewöhnlichen Betriebs von Kreditinstituten. Diese Rechtsgeschäfte sind jedoch unzulässig, wenn bei einem Erwerb der Aktien durch die Gesellschaft diese die gemäß § 225 Abs. 5 UGB vorgeschriebene Rücklage nicht bilden könnte, ohne daß das Nettoaktivvermögen das Grundkapital und eine nach Gesetz oder Satzung gebundene Rücklage unterschreiten würde. Die Rechtswirksamkeit des Geschäfts wird davon nicht berührt.
+§ 66a. Ein Rechtsgeschäft, das die Gewährung eines Vorschusses oder eines Darlehens oder die Leistung einer Sicherheit durch die Gesellschaft an einen anderen zum Zweck des Erwerbs von Aktien dieser Gesellschaft oder eines Mutterunternehmens (§ 189a Z 6 UGB) zum Gegenstand hat, ist unzulässig. Dies gilt nicht für Rechtsgeschäfte im Rahmen des gewöhnlichen Betriebs von Kreditinstituten. Diese Rechtsgeschäfte sind jedoch unzulässig, wenn bei einem Erwerb der Aktien durch die Gesellschaft diese den Abzug vom Nennkapital und die Bildung der Rücklage gemäß § 229 Abs. 1a UGB nicht vornehmen könnte, ohne daß das Nettoaktivvermögen das Grundkapital und eine nach Gesetz oder Satzung gebundene Rücklage unterschreiten würde. Die Rechtswirksamkeit des Geschäfts wird davon nicht berührt.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40130136","since":"2011-08-01","amended_by":"BGBl. I Nr. 53/2011"} -->
@@ -679,10 +679,10 @@ Soll durch die Depotbestätigung der Nachweis der gegenwärtigen Eigenschaft als
 (2) Wird über das Vermögen der Gesellschaft das Insolvenzverfahren eröffnet und der Anstellungsvertrag eines Vorstandsmitglieds gemäß § 25 IO aufgelöst, so kann dieses Ersatz für den ihm durch die Aufhebung des Dienstverhältnisses entstehenden Schaden nur für zwei Jahre seit dem Ablauf des Dienstverhältnisses verlangen.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40109213","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 79","id":"NOR40167750","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Wettbewerbsverbot**
-§ 79. (1) Die Vorstandsmitglieder dürfen ohne Einwilligung des Aufsichtsrats weder ein Unternehmen betreiben, noch Aufsichtsratsmandate in Unternehmen annehmen, die mit der Gesellschaft nicht konzernmäßig verbunden sind oder an denen die Gesellschaft nicht unternehmerisch beteiligt (§ 228 Abs. 1 UGB) ist, noch im Geschäftszweig der Gesellschaft für eigene oder fremde Rechnung Geschäfte machen. Sie dürfen sich auch nicht an einer anderen unternehmerisch tätigen Gesellschaft als persönlich haftende Gesellschafter beteiligen.
+§ 79. (1) Die Vorstandsmitglieder dürfen ohne Einwilligung des Aufsichtsrats weder ein Unternehmen betreiben, noch Aufsichtsratsmandate in Unternehmen annehmen, die mit der Gesellschaft nicht konzernmäßig verbunden sind oder an denen die Gesellschaft nicht unternehmerisch beteiligt (§ 189a Z 2 UGB) ist, noch im Geschäftszweig der Gesellschaft für eigene oder fremde Rechnung Geschäfte machen. Sie dürfen sich auch nicht an einer anderen unternehmerisch tätigen Gesellschaft als persönlich haftende Gesellschafter beteiligen.
 (2) Verstößt ein Vorstandsmitglied gegen dieses Verbot, so kann die Gesellschaft Schadenersatz fordern, sie kann statt dessen von dem Mitglied verlangen, daß es die für eigene Rechnung gemachten Geschäfte als für Rechnung der Gesellschaft eingegangen gelten lasse und die aus Geschäften für fremde Rechnung bezogene Vergütung herausgebe oder seinen Anspruch auf die Vergütung abtrete.
 (3) Die Ansprüche der Gesellschaft verjähren in drei Monaten seit dem Zeitpunkt, in dem die übrigen Mitglieder des Vorstands und des Aufsichtsrats von der zum Schadenersatz verpflichtenden Handlung Kenntnis erlangen; sie verjähren ohne Rücksicht auf diese Kenntnis in fünf Jahren seit ihrer Entstehung.
 
@@ -740,7 +740,7 @@ Soll durch die Depotbestätigung der Nachweis der gegenwärtigen Eigenschaft als
 § 85. Die Vorschriften für die Vorstandsmitglieder gelten auch für ihre Stellvertreter.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40137566","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 86","id":"NOR40167751","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **ZWEITER ABSCHNITT**
 **Aufsichtsrat**
@@ -748,9 +748,9 @@ Soll durch die Depotbestätigung der Nachweis der gegenwärtigen Eigenschaft als
 § 86. (1) Der Aufsichtsrat besteht aus drei natürlichen Personen. Die Satzung kann eine höhere Zahl, höchstens jedoch 20, festsetzen.
 (2) Mitglied des Aufsichtsrats kann nicht sein, wer
 - 1. bereits in zehn Kapitalgesellschaften Aufsichtsratsmitglied ist, wobei die Tätigkeit als Vorsitzender doppelt auf diese Höchstzahl anzurechnen ist,
-- 2. gesetzlicher Vertreter eines Tochterunternehmens (§ 228 Abs. 3 UGB) der Gesellschaft ist oder
+- 2. gesetzlicher Vertreter eines Tochterunternehmens (§ 189a Z 7 UGB) der Gesellschaft ist oder
 - 3. gesetzlicher Vertreter einer anderen Kapitalgesellschaft ist, deren Aufsichtsrat ein Vorstandsmitglied der Gesellschaft angehört, es sei denn, eine der Gesellschaften ist mit der anderen konzernmäßig verbunden oder an ihr unternehmerisch beteiligt (§ 228 Abs. 1 UGB).
-(3) Auf die Höchstzahlen nach Abs. 2 Z 1 sind bis zu zehn Sitze in Aufsichtsräten, in die das Mitglied gewählt oder entsandt ist, um die wirtschaftlichen Interessen des Bundes, eines Landes, eines Gemeindeverbandes, einer Gemeinde oder eines mit der Gesellschaft konzernmäßig verbundenen oder an ihr unternehmerisch beteiligten Unternehmens (§ 228 Abs. 1 UGB) zu wahren, nicht anzurechnen.
+(3) Auf die Höchstzahlen nach Abs. 2 Z 1 sind bis zu zehn Sitze in Aufsichtsräten, in die das Mitglied gewählt oder entsandt ist, um die wirtschaftlichen Interessen des Bundes, eines Landes, eines Gemeindeverbandes, einer Gemeinde oder eines mit der Gesellschaft konzernmäßig verbundenen oder an ihr unternehmerisch beteiligten Unternehmens (§ 189a Z 2 UGB) zu wahren, nicht anzurechnen.
 (4) Mitglied des Aufsichtsrats einer börsenotierten Gesellschaft kann nicht sein, wer
 - 1. bereits in acht börsenotierten Gesellschaften Aufsichtsratsmitglied ist, wobei die Tätigkeit als Vorsitzender doppelt auf diese Höchstzahl anzurechnen ist, oder
 - 2. in den letzten zwei Jahren Vorstandsmitglied dieser Gesellschaft war, es sei denn, seine Wahl erfolgt auf Vorschlag von Aktionären, die mehr als 25 vom Hundert der Stimmrechte an der Gesellschaft halten. Dem Aufsichtsrat darf jedoch nicht mehr als ein ehemaliges Vorstandsmitglied angehören, für das die zweijährige Frist noch nicht abgelaufen ist.
@@ -791,10 +791,10 @@ Soll durch die Depotbestätigung der Nachweis der gegenwärtigen Eigenschaft als
 (2) Das Gericht hat die von ihm bestellten Mitglieder abzuberufen, wenn die Voraussetzungen weggefallen sind.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40109227","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 90","id":"NOR40167752","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Unvereinbarkeit der Zugehörigkeit zum Vorstand und zum Aufsichtsrat**
-§ 90. (1) Die Aufsichtsratsmitglieder können nicht zugleich Vorstandsmitglieder oder dauernd Vertreter von Vorstandsmitgliedern der Gesellschaft oder ihrer Tochterunternehmen (§ 228 Abs. 3 UGB) sein. Sie können auch nicht als Angestellte die Geschäfte der Gesellschaft führen.
+§ 90. (1) Die Aufsichtsratsmitglieder können nicht zugleich Vorstandsmitglieder oder dauernd Vertreter von Vorstandsmitgliedern der Gesellschaft oder ihrer Tochterunternehmen (§ 189a Z 7 UGB) sein. Sie können auch nicht als Angestellte die Geschäfte der Gesellschaft führen.
 (2) Nur für einen im voraus begrenzten Zeitraum kann der Aufsichtsrat einzelne seiner Mitglieder zu Vertretern von behinderten Vorstandsmitgliedern bestellen. In dieser Zeit dürfen sie keine Tätigkeit als Aufsichtsratsmitglied ausüben. Das Wettbewerbsverbot des § 79 gilt für sie nicht.
 
 ## § 91
@@ -841,7 +841,7 @@ Zu den Aufgaben des Prüfungsausschusses gehören:
 (3) Der Aufsichtsrat muß mindestens viermal im Geschäftsjahr eine Sitzung abhalten. Die Sitzungen haben vierteljährlich stattzufinden.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40109232","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 95","id":"NOR40167753","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Aufgaben und Rechte des Aufsichtsrats**
 § 95. (1) Der Aufsichtsrat hat die Geschäftsführung zu überwachen.
@@ -849,7 +849,7 @@ Zu den Aufgaben des Prüfungsausschusses gehören:
 (3) Der Aufsichtsrat kann die Bücher und Schriften der Gesellschaft sowie die Vermögensgegenstände, namentlich die Gesellschaftskasse und die Bestände an Wertpapieren und Waren, einsehen und prüfen, er kann damit auch einzelne Mitglieder oder für bestimmte Aufgaben besondere Sachverständige beauftragen.
 (4) Der Aufsichtsrat hat eine Hauptversammlung einzuberufen, wenn das Wohl der Gesellschaft es erfordert.
 (5) Maßnahmen der Geschäftsführung können dem Aufsichtsrat nicht übertragen werden. Folgende Geschäfte sollen jedoch nur mit Zustimmung des Aufsichtsrats vorgenommen werden:
-- 1. der Erwerb und die Veräußerung von Beteiligungen (§ 228 UGB) sowie der Erwerb, die Veräußerung und die Stillegung von Unternehmen und Betrieben;
+- 1. der Erwerb und die Veräußerung von Beteiligungen (§ 189a Z 2 UGB) sowie der Erwerb, die Veräußerung und die Stillegung von Unternehmen und Betrieben;
 - 2. der Erwerb, die Veräußerung und die Belastung von Liegenschaften, soweit dies nicht zum gewöhnlichen Geschäftsbetrieb gehört;
 - 3. die Errichtung und die Schließung von Zweigniederlassungen;
 - 4. Investitionen, die bestimmte Anschaffungskosten im einzelnen und insgesamt in einem Geschäftsjahr übersteigen;
@@ -860,7 +860,7 @@ Zu den Aufgaben des Prüfungsausschusses gehören:
 - 9. die Festlegung von Grundsätzen über die Gewährung von Gewinn- oder Umsatzbeteiligungen und Pensionszusagen an leitende Angestellte im Sinne des § 80 Abs. 1;
 - 10. die Einräumung von Optionen auf Aktien der Gesellschaft an Arbeitnehmer und leitende Angestellte der Gesellschaft oder eines mit ihr verbundenen Unternehmens sowie an Mitglieder des Vorstands und des Aufsichtsrats von verbundenen Unternehmen;
 - 11. die Erteilung der Prokura;
-- 12. der Abschluss von Verträgen mit Mitgliedern des Aufsichtsrats, durch die sich diese außerhalb ihrer Tätigkeit im Aufsichtsrat gegenüber der Gesellschaft oder einem Tochterunternehmen (§ 228 Abs. 3 UGB) zu einer Leistung gegen ein nicht bloß geringfügiges Entgelt verpflichten. Dies gilt auch für Verträge mit Unternehmen, an denen ein Aufsichtsratsmitglied ein erhebliches wirtschaftliches Interesse hat;
+- 12. der Abschluss von Verträgen mit Mitgliedern des Aufsichtsrats, durch die sich diese außerhalb ihrer Tätigkeit im Aufsichtsrat gegenüber der Gesellschaft oder einem Tochterunternehmen (§ 189a Z 7 UGB) zu einer Leistung gegen ein nicht bloß geringfügiges Entgelt verpflichten. Dies gilt auch für Verträge mit Unternehmen, an denen ein Aufsichtsratsmitglied ein erhebliches wirtschaftliches Interesse hat;
 - 13. die Übernahme einer leitenden Stellung (§ 80) in der Gesellschaft innerhalb von zwei Jahren nach Zeichnung des Bestätigungsvermerks durch den Abschlussprüfer, durch den Konzernabschlussprüfer, durch den Abschlussprüfer eines bedeutenden verbundenen Unternehmens oder durch den den jeweiligen Bestätigungsvermerk unterzeichnenden Wirtschaftsprüfer sowie eine für ihn tätige Person, die eine maßgeblich leitende Funktion bei der Prüfung ausgeübt hat, soweit dies nicht gemäß § 271c UGB untersagt ist;
 - 14. Maßnahmen, mit denen der Vorstand von einer ihm gemäß § 102 Abs. 3 oder 4 erteilten Ermächtigung Gebrauch macht.
 Zu den in den Z 1 und 2 genannten Geschäften kann die Satzung oder der Aufsichtsrat Betragsgrenzen festsetzen, zu den in den Z 4, 5 und 6 genannten Geschäften haben die Satzung oder der Aufsichtsrat eine Betragsgrenze festzusetzen. Die Satzung oder der Aufsichtsrat kann auch anordnen, daß bestimmte Arten von Geschäften nur mit Zustimmung des Aufsichtsrats vorgenommen werden sollen.
@@ -868,12 +868,12 @@ Zu den in den Z 1 und 2 genannten Geschäften kann die Satzung oder der Aufsicht
 (7) Die Aufsichtsratsmitglieder können ihre Obliegenheiten nicht durch andere ausüben lassen. Die Satzung kann aber zulassen, daß ein Aufsichtsratsmitglied ein anderes schriftlich mit seiner Vertretung bei einer einzelnen Sitzung betraut; ein so vertretenes Mitglied ist bei der Feststellung der Beschlußfähigkeit einer Sitzung (§ 92 Abs. 5) nicht mitzuzählen. Das Recht, den Vorsitz zu führen, kann nicht übertragen werden.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40109233","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 96","id":"NOR40167754","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Bericht an die Hauptversammlung**
 § 96. (1) Der Vorstand hat dem Aufsichtsrat die Unterlagen gemäß § 222 Abs. 1 UGB und, wenn der Jahresabschluss einen Bilanzgewinn ausweist, einen Vorschlag für die Gewinnverwendung vorzulegen. Der Aufsichtsrat hat diese Unterlagen innerhalb von zwei Monaten nach Vorlage zu prüfen, sich gegenüber dem Vorstand darüber zu erklären und einen Bericht an die Hauptversammlung zu erstatten.
-(2) In dem Bericht hat der Aufsichtsrat mitzuteilen, in welcher Art und in welchem Umfang er die Geschäftsführung der Gesellschaft während des Geschäftsjahrs geprüft hat, welche Stelle den Jahresabschluß und den Lagebericht sowie gegebenenfalls den Corporate Governance-Bericht geprüft hat und ob diese Prüfungen nach ihrem abschließenden Ergebnis zu wesentlichen Beanstandungen Anlaß gegeben haben.
-(3) Abs. 1 und 2 gelten sinngemäß auch für die Vorlage und Prüfung des Konzernabschlusses und des Konzernlageberichts.
+(2) In dem Bericht hat der Aufsichtsrat mitzuteilen, in welcher Art und in welchem Umfang er die Geschäftsführung der Gesellschaft während des Geschäftsjahrs geprüft hat, welche Stelle den Jahresabschluß und den Lagebericht sowie gegebenenfalls den Corporate Governance-Bericht und den Bericht über Zahlungen an staatliche Stellen geprüft hat und ob diese Prüfungen nach ihrem abschließenden Ergebnis zu wesentlichen Beanstandungen Anlaß gegeben haben.
+(3) Abs. 1 und 2 gelten sinngemäß auch für die Vorlage und Prüfung des Konzernabschlusses und des Konzernlageberichts sowie gegebenenfalls des konsolidierten Corporate Governance-Berichts und des konsolidierten Berichts über Zahlungen an staatliche Stellen.
 (4) Billigt der Aufsichtsrat den Jahresabschluss, so ist dieser festgestellt, wenn sich nicht Vorstand und Aufsichtsrat für eine Feststellung durch die Hauptversammlung entscheiden.
 
 ## § 97
@@ -1096,10 +1096,10 @@ Die Begründung muss nicht zugänglich gemacht werden, wenn sie insgesamt mehr a
 § 117. In der Hauptversammlung einschließlich einer allfälligen Satellitenversammlung ist ein Verzeichnis der anwesenden oder vertretenen Aktionäre und der Vertreter der Aktionäre, jeweils unter Angabe von Name (Firma) und Wohnort (Sitz), sowie bei Nennbetragsaktien des Betrags, bei Stückaktien der Zahl der von jedem vertretenen Aktien unter Angabe ihrer Gattung aufzustellen. Das Verzeichnis ist vor der ersten Abstimmung in der Hauptversammlung und einer allfälligen Satellitenversammlung aufzulegen.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR40130148","since":"2011-08-01","amended_by":"BGBl. I Nr. 53/2011"} -->
+<!-- {"label":"§ 118","id":"NOR40167755","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Auskunftsrecht**
-§ 118. (1) Jedem Aktionär ist auf Verlangen in der Hauptversammlung Auskunft über Angelegenheiten der Gesellschaft zu geben, soweit sie zur sachgemäßen Beurteilung eines Tagesordnungspunkts erforderlich ist. Die Auskunftspflicht erstreckt sich auch auf die rechtlichen und geschäftlichen Beziehungen der Gesellschaft zu einem verbundenen Unternehmen. Werden in der Hauptversammlung eines Mutterunternehmens (§ 244 UGB) der Konzernabschluss und der Konzernlagebericht vorgelegt, so erstreckt sich die Auskunftspflicht auch auf die Lage des Konzerns sowie der in den Konzernabschluss einbezogenen Unternehmen.
+§ 118. (1) Jedem Aktionär ist auf Verlangen in der Hauptversammlung Auskunft über Angelegenheiten der Gesellschaft zu geben, soweit sie zur sachgemäßen Beurteilung eines Tagesordnungspunkts erforderlich ist. Die Auskunftspflicht erstreckt sich auch auf die rechtlichen und geschäftlichen Beziehungen der Gesellschaft zu einem verbundenen Unternehmen. Werden in der Hauptversammlung eines Mutterunternehmens (§ 189a Z 6 UGB) der Konzernabschluss und der Konzernlagebericht vorgelegt, so erstreckt sich die Auskunftspflicht auch auf die Lage des Konzerns sowie der in den Konzernabschluss einbezogenen Unternehmen.
 (2) Die Auskunft hat den Grundsätzen einer gewissenhaften und getreuen Rechenschaft zu entsprechen.
 (3) Die Auskunft darf verweigert werden, soweit
 - 1. sie nach vernünftiger unternehmerischer Beurteilung geeignet ist, dem Unternehmen oder einem verbundenen Unternehmen einen erheblichen Nachteil zuzufügen, oder
@@ -1653,7 +1653,7 @@ Der Zeichnungsschein ist doppelt auszustellen; er hat zu enthalten:
 § 191. Die Veröffentlichung des Jahresabschlusses nach § 277 UGB darf im Fall des § 188 erst nach Eintragung des Beschlusses über die Kapitalherabsetzung, im Fall des § 189 erst ergehen, nachdem die Beschlüsse über die Kapitalherabsetzung und Kapitalerhöhung und die Durchführung der Kapitalerhöhung eingetragen worden sind.
 
 ## § 192
-<!-- {"label":"§ 192","id":"NOR40109313","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 192","id":"NOR40167756","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Dritter Unterabschnitt**
 **Kapitalherabsetzung durch Einziehung von Aktien**
@@ -1662,7 +1662,7 @@ Der Zeichnungsschein ist doppelt auszustellen; er hat zu enthalten:
 (2) Bei der Einziehung sind die Vorschriften über die ordentliche Kapitalherabsetzung zu befolgen. In der Satzung oder in dem Beschluß der Hauptversammlung sind die Voraussetzungen für eine Zwangseinziehung und die Einzelheiten ihrer Durchführung festzulegen. Für die Zahlung des Entgelts, das Aktionären bei einer Zwangseinziehung oder bei einem Erwerb von Aktien zum Zweck der Einziehung gewährt wird, und für die Befreiung dieser Aktionäre von der Verpflichtung zur Leistung von Einlagen gilt § 178 Abs. 2 sinngemäß.
 (3) Die Vorschriften über die ordentliche Kapitalherabsetzung brauchen nicht befolgt werden, wenn Aktien, auf die der Ausgabebetrag voll geleistet ist,
 - 1. der Gesellschaft unentgeltlich zur Verfügung gestellt oder
-- 2. zu Lasten des aus der Jahresbilanz sich ergebenden Bilanzgewinns, einer freien Rücklage oder einer Rücklage gemäß § 225 Abs. 5 zweiter Satz UGB eingezogen werden.
+- 2. zu Lasten des aus der Jahresbilanz sich ergebenden Bilanzgewinns, einer freien Rücklage oder einer Rücklage gemäß § 225 Abs. 5 zweiter Satz oder § 229 Abs. 1a vierter Satz UGB eingezogen werden.
 (4) Auch in den Fällen des Abs. 3 Z 1 und 2 kann die Kapitalherabsetzung durch Einziehung nur von der Hauptversammlung beschlossen werden. Für den Beschluß genügt die einfache Stimmenmehrheit; die Satzung kann diese Mehrheit durch eine größere ersetzen und noch andere Erfordernisse aufstellen. Im Beschluß ist der Zweck der Kapitalherabsetzung festzusetzen. Der Vorstand und der Vorsitzende des Aufsichtsrats oder dessen Stellvertreter haben den Beschluß zur Eintragung in das Firmenbuch anzumelden.
 (5) In den Fällen des Abs. 3 Z 1 und 2 ist in die gebundenen Rücklagen ein Betrag einzustellen, der dem auf die eingezogenen Aktien entfallenden Betrag entspricht.
 (6) Soweit es sich um eine durch die Satzung angeordnete Zwangseinziehung handelt, bedarf es eines Beschlusses der Hauptversammlung nicht. In diesem Fall tritt für die Anwendung der Vorschriften über die ordentliche Kapitalherabsetzung an die Stelle des Hauptversammlungsbeschlusses die Entscheidung des Vorstands über die Einziehung.
@@ -1842,11 +1842,11 @@ Der Zeichnungsschein ist doppelt auszustellen; er hat zu enthalten:
 (5) Prokuristen können nicht bestellt werden. Bestehende Prokuren erlöschen und gelten als Handlungsvollmachten. Das Erlöschen der Prokuren ist zum Firmenbuch anzumelden.
 
 ## § 211
-<!-- {"label":"§ 211","id":"NOR40109353","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 211","id":"NOR40167757","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Eröffnungsbilanz, Jahresabschluss, Lagebericht und Corporate Governance-Bericht**
 § 211. (1) Die Abwickler haben für den Beginn der Abwicklung eine Bilanz (Eröffnungsbilanz) und weiterhin für den Schluß jedes Jahres einen Jahresabschluß und einen Lagebericht sowie gegebenenfalls einen Corporate Governance-Bericht aufzustellen; das bisherige Geschäftsjahr der Gesellschaft kann beibehalten werden.
-(2) Die Hauptversammlung beschließt über die Eröffnungsbilanz, den Jahresabschluß und über die Entlastung der Abwickler und des Aufsichtsrats. Für den Jahresabschluß und den Lagebericht gelten sinngemäß die §§ 96 Abs. 1 und 104 Abs. 1 bis 3 dieses Bundesgesetzes sowie die §§ 222, 236, 237, 277 und 281 UGB.
+(2) Die Hauptversammlung beschließt über die Eröffnungsbilanz, den Jahresabschluß und über die Entlastung der Abwickler und des Aufsichtsrats. Für den Jahresabschluß und den Lagebericht gelten sinngemäß die §§ 96 Abs. 1 und 104 Abs. 1 bis 3 dieses Bundesgesetzes sowie die §§ 222, 236 bis 243b, 277 bis 279 und 281 UGB.
 (3) Die §§ 201 bis 211 über die Wertansätze in der Jahresbilanz sowie die §§ 224 bis 230 über die Gliederung und die §§ 269 bis 276 über die Prüfung des Jahresabschlusses des UGB gelten nicht. Das Gericht hat jedoch auf Antrag von Aktionären, deren Anteile zusammen fünf vom Hundert des Grundkapitals oder den anteiligen Betrag von 350 000 Euro erreichen, aus wichtigem Grund eine Prüfung des Jahresabschlusses anzuordnen; in diesem Fall gelten die §§ 269 bis 276 UGB sinngemäß.
 (4) Die Vorschriften des Unternehmensgesetzbuches über die Bücher sind anzuwenden.
 (5) Die Vorschriften für den Jahresabschluß gelten sinngemäß für die Eröffnungsbilanz.
@@ -2438,10 +2438,10 @@ die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erh
 (3) Das Strafverfahren obliegt den Gerichtshöfen erster Instanz.
 
 ## § 258
-<!-- {"label":"§ 258","id":"NOR40162301","since":"2014-10-01","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 258","id":"NOR40167758","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Zwangsstrafen**
-§ 258. (1) Die Vorstandsmitglieder oder die Abwickler, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen unternehmensrechtlichen Vorschriften, zur Befolgung der §§ 33 Abs. 3, 61 Abs. 1, 65a Abs. 3, 81, 89 Abs. 1, 95 Abs. 2 und 3, 96 Abs. 1 und 3, 104 Abs. 1, 2 und 4, 105 Abs. 2, 108 Abs. 3 bis 5, 110 Abs. 1, 118 Abs. 1, 128 Abs. 2, 133 Abs. 1 bis 3, 174 Abs. 2, 197 Abs. 5, 207 Abs. 1, 211 Abs. 1 und 2, 214 Abs. 2, 225k Abs. 1 dieses Bundesgesetzes sowie der §§ 222 Abs. 1 und 281 UGB vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten. § 24 Abs. 2 bis 5 FBG ist anzuwenden.
+§ 258. (1) Die Vorstandsmitglieder oder die Abwickler, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen unternehmensrechtlichen Vorschriften, zur Befolgung der §§ 33 Abs. 3, 61 Abs. 1, 65a Abs. 3, 81, 89 Abs. 1, 95 Abs. 2 und 3, 96 Abs. 1 und 3, 104 Abs. 1, 2 und 4, 105 Abs. 2, 108 Abs. 3 bis 5, 110 Abs. 1, 118 Abs. 1, 128 Abs. 2, 133 Abs. 1 bis 3, 174 Abs. 2, 197 Abs. 5, 207 Abs. 1, 211 Abs. 1 und 2, 214 Abs. 2, 225k Abs. 1 dieses Bundesgesetzes vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten. § 24 Abs. 2 bis 5 FBG ist anzuwenden.
 (2) Die Anmeldungen zum Firmenbuch nach den §§ 28, 45, 46, 148 Abs. 1, §§ 151, 155, 162, 176, 192 Abs. 4, §§ 215, 225 Abs. 1 erster Satz, § 233 Abs. 5, §§ 240, 248 werden nicht erzwungen.
 
 ## § 259

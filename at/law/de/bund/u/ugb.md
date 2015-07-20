@@ -1012,7 +1012,7 @@ language_status: "official"
 (3) Die Vorschriften der Insolvenzordnung über die Geltendmachung der Anfechtung und deren Wirkung finden Anwendung.
 
 ## § 189
-<!-- {"label":"§ 189","id":"NOR40114059","since":"2010-01-01","amended_by":"BGBl. I Nr. 140/2009"} -->
+<!-- {"label":"§ 189","id":"NOR40181519","since":"2015-07-20","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **Drittes Buch**
 **Rechnungslegung**
@@ -1030,6 +1030,30 @@ sie entfallen ab dem folgenden Geschäftsjahr, wenn er in zwei aufeinanderfolgen
 - 2. jedoch schon ab dem folgenden Geschäftsjahr, wenn der Schwellenwert um mindestens 300 000 Euro überschritten wird oder wenn bei Gesamt- oder bei Einzelrechtsnachfolge in den Betrieb oder Teilbetrieb eines Unternehmens der Rechtsvorgänger zur Rechnungslegung verpflichtet war, es sei denn, dass der Schwellenwert für den übernommenen Betrieb oder Teilbetrieb in den letzten zwei aufeinanderfolgenden Geschäftsjahren nicht erreicht wurde; sie entfallen ab dem folgenden Geschäftsjahr, wenn er bei Aufgabe eines Teilbetriebs um mindestens die Hälfte unterschritten wird.
 (3) Rechnungslegungsrechtliche Sonderbestimmungen gehen der Anwendung dieses Gesetzes vor.
 (4) Das Dritte Buch ist nicht anzuwenden auf Angehörige der freien Berufe, Land- und Forstwirte sowie Unternehmer, deren Einkünfte im Sinne des § 2 Abs. 4 Z 2 EStG 1988 im Überschuss der Einnahmen über die Werbungskosten liegen, auch wenn ihre Tätigkeit im Rahmen einer eingetragenen Personengesellschaft ausgeübt wird, es sei denn, dass es sich um eine Personengesellschaft im Sinn des Abs. 1 Z 1 handelt.
+
+## § 189a
+<!-- {"label":"§ 189a","id":"NOR40167592","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
+
+**Begriffsbestimmungen**
+§ 189a. Für das Dritte Buch gelten folgende Begriffsbestimmungen:
+- 1. Unternehmen von öffentlichem Interesse:
+  - a. Unternehmen, deren übertragbare Wertpapiere zum Handel an einem geregelten Markt eines Mitgliedstaats der Europäischen Union oder eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum im Sinn des Art. 4 Abs. 1 Nr. 21 der Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12. 6. 2014 S. 349, zugelassen sind;
+  - b. Kapitalgesellschaften, die Kreditinstitute im Sinn des Art. 4 Abs. 1 Nr. 1 der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 646/2012, ABl. Nr. L 176 vom 27. 6. 2013 S. 1 – mit Ausnahme der in Artikel 2 Abs. 5 der Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27. 6. 2013 S. 338, genannten Kreditinstitute – sind;
+  - c. Kapitalgesellschaften, die Versicherungsunternehmen im Sinn des Art. 2 Abs. 1 der Richtlinie 91/674/EWG über den Jahresabschluss und den konsolidierten Abschluss von Versicherungsunternehmen, ABl. Nr. L 374 vom 31. 12. 1991 S. 7, sind oder
+  - d. Unternehmen, die ungeachtet ihrer Rechtsform in einem Bundesgesetz unter Verweis auf diese Bestimmung als solche bezeichnet werden;
+- 2. Beteiligung: Anteile an einem anderen Unternehmen, die dazu bestimmt sind, dem eigenen Geschäftsbetrieb durch Herstellung einer dauernden Verbindung zu diesem Unternehmen zu dienen; dabei ist es gleichgültig, ob die Anteile in Wertpapieren verbrieft sind oder nicht; es wird eine Beteiligung an einem anderen Unternehmen vermutet, wenn der Anteil am Kapital 20% beträgt oder darüber liegt; § 244 Abs. 4 und 5 über die Berechnung der Anteile ist anzuwenden; die Beteiligung als unbeschränkt haftender Gesellschafter an einer Personengesellschaft gilt stets als Beteiligung;
+- 3. beizulegender Wert: der Betrag, den ein Erwerber des gesamten Unternehmens im Rahmen des Gesamtkaufpreises für den betreffenden Vermögensgegenstand oder die betreffende Schuld ansetzen würde; dabei ist davon auszugehen, dass der Erwerber das Unternehmen fortführt;
+- 4. beizulegender Zeitwert: der Börsenkurs oder Marktwert; im Fall von Finanzinstrumenten, deren Marktwert sich als Ganzes nicht ohne weiteres ermitteln lässt, der aus den Marktwerten der einzelnen Bestandteile des Finanzinstruments oder dem Marktwert für ein gleichartiges Finanzinstrument abgeleitete Wert; falls sich ein verlässlicher Markt nicht ohne weiteres ermitteln lässt, der mit Hilfe allgemein anerkannter Bewertungsmodelle und methoden bestimmte Wert, sofern diese Modelle und Methoden eine angemessene Annäherung an den Marktwert gewährleisten;
+- 5. Umsatzerlöse: die Beträge, die sich aus dem Verkauf von Produkten und der Erbringung von Dienstleistungen nach Abzug von Erlösschmälerungen und der Umsatzsteuer sowie von sonstigen direkt mit dem Umsatz verbundenen Steuern ergeben;
+- 6. Mutterunternehmen: ein Unternehmen, das ein oder mehrere Tochterunternehmen im Sinn des § 244 beherrscht;
+- 7. Tochterunternehmen: ein Unternehmen, das von einem Mutterunternehmen im Sinn des § 244 unmittelbar oder mittelbar beherrscht wird;
+- 8. verbundene Unternehmen: zwei oder mehrere Unternehmen innerhalb einer Gruppe, wobei eine Gruppe das Mutterunternehmen und alle Tochterunternehmen bilden;
+- 9. assoziiertes Unternehmen: ein Unternehmen, an dem ein anderes Unternehmen eine Beteiligung hält und dessen Geschäfts- und Finanzpolitik durch das andere Unternehmen maßgeblich beeinflusst wird; es wird vermutet, dass ein Unternehmen einen maßgeblichen Einfluss auf ein anderes Unternehmen ausübt, sofern jenes Unternehmen 20% oder mehr der Stimmrechte der Aktionäre oder Gesellschafter dieses Unternehmens besitzt;
+- 10. wesentlich: der Status von Informationen, wenn vernünftigerweise zu erwarten ist, dass ihre Auslassung oder fehlerhafte Angabe Entscheidungen beeinflusst, die Nutzer auf der Grundlage des Jahres- oder Konzernabschlusses treffen. Die Wesentlichkeit ist von der Größe oder der spezifischen Eigenschaft des Postens oder der Fehlerhaftigkeit der Angabe abhängig. Selbst wenn ein einzelner Posten für sich genommen als unwesentlich angesehen werden kann, können mehrere unwesentliche gleichartige Posten zusammen als wesentlich gelten;
+- 11. Investmentunternehmen:
+  - a. Unternehmen, deren einziger Zweck darin besteht, ihre Mittel in Wertpapieren oder Immobilien verschiedener Art oder in anderen Werten anzulegen mit dem einzigen Ziel, das Risiko der Investitionen zu verteilen und ihre Aktionäre oder Gesellschafter an dem Gewinn aus der Verwaltung ihres Vermögens zu beteiligen;
+  - b. Unternehmen, die mit Unternehmen nach lit. a mit festem Kapital verbunden sind, sofern der einzige Zweck dieser verbundenen Unternehmen darin besteht, voll eingezahlte Anteile, die von den Unternehmen nach lit. a ausgegeben worden sind, zu erwerben, unbeschadet des Artikels 22 Absatz 1 Buchstabe h der Richtlinie 2012/30/EU zur Koordinierung der Schutzbestimmungen, die in den Mitgliedstaaten den Gesellschaften im Sinne des Artikels 54 Absatz 2 des Vertrages über die Arbeitsweise der Europäischen Union im Interesse der Gesellschafter sowie Dritter für die Gründung der Aktiengesellschaft sowie für die Erhaltung und Änderung ihres Kapitals vorgeschrieben sind, um diese Bestimmungen gleichwertig zu gestalten, ABl. Nr. L 315 vom 14. 11. 2012 S. 74;
+- 12. Beteiligungsgesellschaft: Unternehmen, deren einziger Zweck darin besteht, Beteiligungen an anderen Unternehmen zu erwerben sowie die Verwaltung und Verwertung dieser Beteiligungen wahrzunehmen, ohne dass sie unmittelbar oder mittelbar in die Verwaltung dieser Unternehmen eingreifen, unbeschadet der Rechte, die ihnen in ihrer Eigenschaft als Anteilsinhaber zustehen.
 
 ## § 190
 <!-- {"label":"§ 190","id":"NOR40069927","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
@@ -1089,6 +1113,13 @@ sie entfallen ab dem folgenden Geschäftsjahr, wenn er in zwei aufeinanderfolgen
 § 196. (1) Der Jahresabschluß hat sämtliche Vermögensgegenstände, Rückstellungen, Verbindlichkeiten, Rechnungsabgrenzungsposten, Aufwendungen und Erträge zu enthalten, soweit gesetzlich nichts anderes bestimmt ist.
 (2) Posten der Aktivseite dürfen nicht mit Posten der Passivseite, Aufwendungen dürfen nicht mit Erträgen, Grundstücksrechte nicht mit Grundstückslasten verrechnet werden.
 
+## § 196a
+<!-- {"label":"§ 196a","id":"NOR40167593","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
+
+**Wirtschaftlicher Gehalt, Wesentlichkeit**
+§ 196a. (1) Die Posten des Jahresabschlusses sind unter Berücksichtigung des wirtschaftlichen Gehalts der betreffenden Geschäftsvorfälle oder der betreffenden Vereinbarungen zu bilanzieren und darzustellen.
+(2) Die Anforderungen an den Jahresabschluss in Bezug auf Darstellung und Offenlegung müssen nicht erfüllt werden, wenn die Wirkung ihrer Einhaltung unwesentlich ist.
+
 ## § 197
 <!-- {"label":"§ 197","id":"NOR12021922","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
 
@@ -1097,27 +1128,33 @@ sie entfallen ab dem folgenden Geschäftsjahr, wenn er in zwei aufeinanderfolgen
 (2) Für immaterielle Gegenstände des Anlagevermögens, die nicht entgeltlich erworben wurden, darf ein Aktivposten nicht angesetzt werden.
 
 ## § 198
-<!-- {"label":"§ 198","id":"NOR40114060","since":"2010-01-01","amended_by":"BGBl. I Nr. 140/2009"} -->
+<!-- {"label":"§ 198","id":"NOR40167591","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Inhalt der Bilanz**
-§ 198. (1) In der Bilanz sind das Anlage- und das Umlaufvermögen, das Eigenkapital, die unversteuerten Rücklagen, die Rückstellungen, die Verbindlichkeiten sowie die Rechnungsabgrenzungsposten gesondert auszuweisen und unter Bedachtnahme auf die Grundsätze des § 195 aufzugliedern.
+§ 198. (1) In der Bilanz sind das Anlage- und das Umlaufvermögen, das Eigenkapital, die Rückstellungen, die Verbindlichkeiten sowie die Rechnungsabgrenzungsposten gesondert auszuweisen und unter Bedachtnahme auf die Grundsätze des § 195 aufzugliedern.
 (2) Als Anlagevermögen sind die Gegenstände auszuweisen, die bestimmt sind, dauernd dem Geschäftsbetrieb zu dienen.
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 140/2009)
 (4) Als Umlaufvermögen sind die Gegenstände auszuweisen, die nicht bestimmt sind, dauernd dem Geschäftsbetrieb zu dienen.
 (5) Als Rechnungsabgrenzungsposten sind auf der Aktivseite Ausgaben vor dem Abschlußstichtag auszuweisen, soweit sie Aufwand für eine bestimmte Zeit nach diesem Tag sind.
 (6) Als Rechnungsabgrenzungsposten sind auf der Passivseite Einnahmen vor dem Abschlußstichtag auszuweisen, soweit sie Ertrag für eine bestimmte Zeit nach diesem Tag sind.
-(7) Ist der Rückzahlungsbetrag einer Verbindlichkeit zum Zeitpunkt ihrer Begründung höher als der Ausgabebetrag, so darf der Unterschiedsbetrag in den Rechnungsabgrenzungsposten auf der Aktivseite aufgenommen und muß dann gesondert ausgewiesen werden. Der eingesetzte Betrag ist durch planmäßige jährliche Abschreibung zu tilgen.
+(7) Ist der Rückzahlungsbetrag einer Verbindlichkeit zum Zeitpunkt ihrer Begründung höher als der Ausgabebetrag, so ist der Unterschiedsbetrag in den Rechnungsabgrenzungsposten auf der Aktivseite aufzunehmen und gesondert auszuweisen. Der eingesetzte Betrag ist durch planmäßige jährliche Abschreibung zu tilgen.
 (8) Für Rückstellungen gilt folgendes:
 - 1. Rückstellungen sind für ungewisse Verbindlichkeiten und für drohende Verluste aus schwebenden Geschäften zu bilden, die am Abschlußstichtag wahrscheinlich oder sicher, aber hinsichtlich ihrer Höhe oder des Zeitpunkts ihres Eintritts unbestimmt sind.
 - 2. Rückstellungen dürfen außerdem für ihrer Eigenart nach genau umschriebene, dem Geschäftsjahr oder einem früheren Geschäftsjahr zuzuordnende Aufwendungen gebildet werden, die am Abschlußstichtag wahrscheinlich oder sicher, aber hinsichtlich ihrer Höhe oder des Zeitpunkts ihres Eintritts unbestimmt sind. Derartige Rückstellungen sind zu bilden, soweit dies den Grundsätzen ordnungsmäßiger Buchführung entspricht.
-- 3. Andere Rückstellungen als die gesetzlich vorgesehenen dürfen nicht gebildet werden. Eine Verpflichtung zur Rückstellungsbildung besteht nicht, soweit es sich um Beträge von untergeordneter Bedeutung handelt.
+- 3. Andere Rückstellungen als die gesetzlich vorgesehenen dürfen nicht gebildet werden. Eine Verpflichtung zur Rückstellungsbildung besteht nicht, soweit es sich um nicht wesentliche Beträge handelt.
 - 4. Rückstellungen sind insbesondere zu bilden für
   - a) Anwartschaften auf Abfertigungen,
   - b) laufende Pensionen und Anwartschaften auf Pensionen,
   - c) Kulanzen, nicht konsumierten Urlaub, Jubiläumsgelder, Heimfallasten und Produkthaftungsrisken,
   - d) auf Gesetz oder Verordnung beruhende Verpflichtungen zur Rücknahme und Verwertung von Erzeugnissen.
-(9) Ist der dem Geschäftsjahr und früheren Geschäftsjahren zuzurechnende Steueraufwand zu niedrig, weil der nach den steuerrechtlichen Vorschriften zu versteuernde Gewinn niedriger als das unternehmensrechtliche Ergebnis ist, und gleicht sich der zu niedrige Steueraufwand in späteren Geschäftsjahren voraussichtlich aus, so ist in Höhe der voraussichtlichen Steuerbelastung nachfolgender Geschäftsjahre eine Rückstellung zu bilden und in der Bilanz gesondert auszuweisen oder im Anhang gesondert anzugeben. Soweit eine unversteuerte Rücklage (§ 205) ausgewiesen ist, bedarf es einer solchen Rückstellung nicht. Die Rückstellung ist aufzulösen, sobald die höhere Steuerbelastung eintritt oder mit ihr voraussichtlich nicht mehr zu rechnen ist.
-(10) Ist der dem Geschäftsjahr und früheren Geschäftsjahren zuzurechnende Steueraufwand zu hoch, weil der nach den steuerrechtlichen Vorschriften zu versteuernde Gewinn höher als das unternehmensrechtliche Ergebnis ist, und gleicht sich der zu hohe Steueraufwand in späteren Geschäftsjahren voraussichtlich aus, so darf in Höhe der voraussichtlichen Steuerentlastung nachfolgender Geschäftsjahre ein Abgrenzungsposten auf der Aktivseite der Bilanz gebildet werden, der gesondert auszuweisen ist. Der Betrag ist aufzulösen, sobald die Steuerentlastung eintritt oder mit ihr voraussichtlich nicht mehr zu rechnen ist.
+(9) Bestehen zwischen den unternehmensrechtlichen und den steuerrechtlichen Wertansätzen von Vermögensgegenständen, Rückstellungen, Verbindlichkeiten und Rechnungsabgrenzungsposten Differenzen, die sich in späteren Geschäftsjahren voraussichtlich abbauen, so ist bei einer sich daraus insgesamt ergebenden Steuerbelastung diese als Rückstellung für passive latente Steuern in der Bilanz anzusetzen. Sollte sich eine Steuerentlastung ergeben, so haben mittelgroße und große Gesellschaften im Sinn des § 189 Abs. 1 Z 1 und 2 lit. a diese als aktive latente Steuern (§ 224 Abs. 2 D) in der Bilanz anzusetzen; kleine Gesellschaften im Sinn des § 189 Abs. 1 Z 1 und 2 dürfen dies nur tun, soweit sie die unverrechneten Be- und Entlastungen im Anhang aufschlüsseln. Für künftige steuerliche Ansprüche aus steuerlichen Verlustvorträgen können aktive latente Steuern in dem Ausmaß angesetzt werden, in dem ausreichende passive latente Steuern vorhanden sind oder soweit überzeugende substantielle Hinweise vorliegen, dass ein ausreichendes zu versteuerndes Ergebnis in Zukunft zur Verfügung stehen wird; diesfalls sind in die Angabe nach § 238 Abs. 1 Z 3 auch die substantiellen Hinweise, die den Ansatz rechtfertigen, aufzunehmen.
+(10) Die Bewertung der Differenzen nach Abs. 9 ergibt sich aus der Höhe der voraussichtlichen Steuerbe- und entlastung nachfolgender Geschäftsjahre; der Betrag ist nicht abzuzinsen. Eine Saldierung aktiver latenter Steuern mit passiven latenten Steuern ist nicht vorzunehmen, soweit eine Aufrechnung der tatsächlichen Steuererstattungsansprüche mit den tatsächlichen Steuerschulden rechtlich nicht möglich ist. Latente Steuern sind nicht zu berücksichtigen, soweit sie entstehen
+- 1. aus dem erstmaligen Ansatz eines Geschäfts(Firmen)werts; oder
+- 2. aus dem erstmaligen Ansatz eines Vermögenswerts oder einer Schuld bei einem Geschäftsvorfall, der
+  - a) keine Umgründung im Sinn des § 202 Abs. 2 oder Übernahme im Sinn des § 203 Abs. 5 ist, und
+  - b) zum Zeitpunkt des Geschäftsvorfalls weder das bilanzielle Ergebnis vor Steuern noch das zu versteuernde Ergebnis (den steuerlichen Verlust) beeinflusst;
+- 3. in Verbindung mit Anteilen an Tochterunternehmen, assoziierten Unternehmen oder Gemeinschaftsunternehmen im Sinn des § 262 Abs. 1, wenn das Mutterunternehmen in der Lage ist, den zeitlichen Verlauf der Auflösung der temporären Differenzen zu steuern, und es wahrscheinlich ist, dass sich die temporäre Differenz in absehbarer Zeit nicht auflösen wird.
+Die ausgewiesenen Posten sind aufzulösen, soweit die Steuerbe- oder entlastung eintritt oder mit ihr nicht mehr zu rechnen ist. Der Aufwand oder Ertrag aus der Veränderung bilanzierter latenter Steuern ist in der Gewinn- und Verlustrechnung gesondert unter dem Posten „Steuern vom Einkommen und vom Ertrag“ auszuweisen.
 
 ## § 199
 <!-- {"label":"§ 199","id":"NOR12038623","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
@@ -1132,7 +1169,7 @@ sie entfallen ab dem folgenden Geschäftsjahr, wenn er in zwei aufeinanderfolgen
 § 200. In der Gewinn- und Verlustrechnung sind die Erträge und Aufwendungen unter Bedachtnahme auf die Grundsätze des § 195 aufzugliedern. Der Jahresüberschuß (Jahresfehlbetrag) und der Bilanzgewinn (Bilanzverlust) sind gesondert auszuweisen.
 
 ## § 201
-<!-- {"label":"§ 201","id":"NOR40167594","since":"2015-01-14","amended_by":"BGBl. I Nr. 22/2015"} -->
+<!-- {"label":"§ 201","id":"NOR40167595","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **DRITTER TITEL**
 **Ansatz und Bewertung**
@@ -1161,74 +1198,68 @@ Ein Abweichen von diesen Grundsätzen ist nur bei Vorliegen besonderer Umstände
 - 3. Jener Teil des Unterschiedsbetrags, der den Aktiven und Passiven des übertragenen Vermögens zugeordnet werden kann, ist als Umgründungsmehrwert gesondert auszuweisen; auf diesen Wert sind die für Vermögensgegenstände und Schulden geltenden Bestimmungen anzuwenden. Ein danach verbleibender Restbetrag darf als Firmenwert angesetzt werden.
 
 ## § 203
-<!-- {"label":"§ 203","id":"NOR40114061","since":"2010-01-01","amended_by":"BGBl. I Nr. 140/2009"} -->
+<!-- {"label":"§ 203","id":"NOR40167596","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Wertansätze für Gegenstände des Anlagevermögens;**
 **Anschaffungs- und Herstellungskosten**
 § 203. (1) Gegenstände des Anlagevermögens sind mit den Anschaffungs- oder Herstellungskosten, vermindert um Abschreibungen gemäß § 204, anzusetzen.
 (2) Anschaffungskosten sind die Aufwendungen, die geleistet werden, um einen Vermögensgegenstand zu erwerben und ihn in einen betriebsbereiten Zustand zu versetzen, soweit sie dem Vermögensgegenstand einzeln zugeordnet werden können. Zu den Anschaffungskosten gehören auch die Nebenkosten sowie die nachträglichen Anschaffungskosten. Anschaffungspreisminderungen sind abzusetzen.
-(3) Herstellungskosten sind die Aufwendungen, die für die Herstellung eines Vermögensgegenstandes, seine Erweiterung oder für eine über seinen ursprünglichen Zustand hinausgehende wesentliche Verbesserung entstehen. Bei der Berechnung der Herstellungskosten dürfen auch angemessene Teile der Materialgemeinkosten und der Fertigungsgemeinkosten eingerechnet werden. Aufwendungen für Sozialeinrichtungen des Betriebes, für freiwillige Sozialleistungen, für betriebliche Altersversorgung und Abfertigungen dürfen eingerechnet werden. Kosten der allgemeinen Verwaltung und des Vertriebes dürfen nicht in die Herstellungskosten einbezogen werden.
-(4) Zinsen für Fremdkapital, das zur Finanzierung der Herstellung eines Vermögensgegenstands verwendet wird, dürfen im Rahmen der Herstellungskosten angesetzt werden, soweit sie auf den Zeitraum der Herstellung entfallen.
-(5) Als Geschäfts(Firmen)wert ist der Unterschiedsbetrag anzusetzen, um den die Gegenleistung für die Übernahme eines Betriebes die Werte der einzelnen Vermögensgegenstände abzüglich der Schulden im Zeitpunkt der Übernahme übersteigt. Die Abschreibung des Geschäfts(Firmen)werts ist planmäßig auf die Geschäftsjahre, in denen er voraussichtlich genutzt wird, zu verteilen.
+(3) Herstellungskosten sind die Aufwendungen, die für die Herstellung eines Vermögensgegenstandes, seine Erweiterung oder für eine über seinen ursprünglichen Zustand hinausgehende wesentliche Verbesserung entstehen. Bei der Berechnung der Herstellungskosten sind auch angemessene Teile dem einzelnen Erzeugnis nur mittelbar zurechenbarer fixer und variabler Gemeinkosten in dem Ausmaß, wie sie auf den Zeitraum der Herstellung entfallen, einzurechnen. Sind die Gemeinkosten durch offenbare Unterbeschäftigung überhöht, so dürfen nur die einer durchschnittlichen Beschäftigung entsprechenden Teile dieser Kosten eingerechnet werden. Aufwendungen für Sozialeinrichtungen des Betriebes, für freiwillige Sozialleistungen, für betriebliche Altersversorgung und Abfertigungen dürfen eingerechnet werden. Kosten der allgemeinen Verwaltung und des Vertriebes dürfen nicht in die Herstellungskosten einbezogen werden.
+(4) Zinsen für Fremdkapital, das zur Finanzierung der Herstellung von Gegenständen des Anlage- oder des Umlaufvermögens verwendet wird, dürfen im Rahmen der Herstellungskosten angesetzt werden, soweit sie auf den Zeitraum der Herstellung entfallen. Die Anwendung dieses Wahlrechts ist im Anhang anzugeben; mittelgroße und große Gesellschaften (§ 221 Abs. 2 und 3) haben außerdem im Anhang den insgesamt nach dieser Bestimmung im Geschäftsjahr aktivierten Betrag anzugeben.
+(5) Als Geschäfts(Firmen)wert ist der Unterschiedsbetrag anzusetzen, um den die Gegenleistung für die Übernahme eines Betriebes die Werte der einzelnen Vermögensgegenstände abzüglich der Schulden im Zeitpunkt der Übernahme übersteigt. Die Abschreibung des Geschäfts(Firmen)werts ist planmäßig auf die Geschäftsjahre, in denen er voraussichtlich genutzt wird, zu verteilen. In Fällen, in denen die Nutzungsdauer des Geschäfts(Firmen)werts nicht verlässlich geschätzt werden kann, ist der Geschäfts(Firmen)wert über 10 Jahre gleichmäßig verteilt abzuschreiben. Im Anhang ist der Zeitraum zu erläutern, über den der Geschäfts(Firmen)wert abgeschrieben wird.
 
 ## § 204
-<!-- {"label":"§ 204","id":"NOR12038626","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 204","id":"NOR40167597","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Abschreibungen im Anlagevermögen**
 § 204. (1) Die Anschaffungs- oder Herstellungskosten sind bei den Gegenständen des Anlagevermögens, deren Nutzung zeitlich begrenzt ist, um planmäßige Abschreibungen zu vermindern. Der Plan muß die Anschaffungs- oder Herstellungskosten auf die Geschäftsjahre verteilen, in denen der Vermögensgegenstand voraussichtlich wirtschaftlich genutzt werden kann.
-(2) Gegenstände des Anlagevermögens sind bei voraussichtlich dauernder Wertminderung ohne Rücksicht darauf, ob ihre Nutzung zeitlich begrenzt ist, außerplanmäßig auf den niedrigeren Wert abzuschreiben, der ihnen am Abschlußstichtag unter Bedachtnahme auf die Nutzungsmöglichkeit im Unternehmen beizulegen ist. Bei Finanzanlagen dürfen solche Abschreibungen auch vorgenommen werden, wenn die Wertminderung voraussichtlich nicht von Dauer ist.
-(3) (Anm.: aufgehoben durch BGBl. Nr. 304/1996)
-
-## § 205
-<!-- {"label":"§ 205","id":"NOR40069934","since":"2007-01-01"} -->
-
-**Unversteuerte Rücklagen**
-§ 205. (1) Sonderabschreibungen von Vermögensgegenständen des Anlagevermögens, die auf Grund steuerlicher Vorschriften vorgenommen worden sind (Bewertungsreserve), und sonstige unversteuerte Rücklagen sind unter Angabe der Vorschriften, nach denen sie gebildet sind, auf der Passivseite auszuweisen. Bei Vollabschreibung geringwertiger Vermögensgegenstände des Anlagevermögens ist nur dann entsprechend diesen Bestimmungen eine Rücklage zu bilden, wenn die Abschreibung betragsmäßig von wesentlichem Umfang ist.
-(2) Die Bewertungsreserve ist insoweit aufzulösen, als die Vermögensgegenstände, für die sie gebildet wurde, aus dem Vermögen ausscheiden oder die steuerliche Wertminderung durch unternehmensrechtliche Abschreibungen zu ersetzen ist.
+(1a) Anschaffungs- oder Herstellungskosten geringwertiger Vermögensgegenstände des abnutzbaren Anlagevermögens dürfen im Jahr ihrer Anschaffung oder Herstellung voll abgeschrieben werden.
+(2) Gegenstände des Anlagevermögens sind bei voraussichtlich dauernder Wertminderung ohne Rücksicht darauf, ob ihre Nutzung zeitlich begrenzt ist, außerplanmäßig auf den niedrigeren am Abschlussstichtag beizulegenden Wert abzuschreiben; bei Finanzanlagen, die keine Beteiligungen sind, erfolgt die Abschreibung auf den niedrigeren beizulegenden Zeitwert. Bei Finanzanlagen dürfen solche Abschreibungen auch vorgenommen werden, wenn die Wertminderung voraussichtlich nicht von Dauer ist.
+(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 304/1996)
 
 ## § 206
-<!-- {"label":"§ 206","id":"NOR12021930","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 206","id":"NOR40167598","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Wertansätze für Gegenstände des Umlaufvermögens**
 § 206. (1) Gegenstände des Umlaufvermögens sind mit den Anschaffungs- oder Herstellungskosten, vermindert um Abschreibungen gemäß § 207, anzusetzen.
 (2) Auf die Feststellung der Anschaffungs- und Herstellungskosten ist § 203 Abs. 2 bis 4 sinngemäß anzuwenden.
-(3) Bei Aufträgen, deren Ausführung sich über mehr als zwölf Monate erstreckt, dürfen angemessene Teile der Verwaltungs- und Vertriebskosten angesetzt werden, falls eine verläßliche Kostenrechnung vorliegt und soweit aus der weiteren Auftragsabwicklung keine Verluste drohen.
+(3) Führt in Ausnahmefällen das Verbot der Einbeziehung von Kosten der allgemeinen Verwaltung und des Vertriebs (§ 203 Abs. 3 letzter Satz) dazu, dass ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage auch mit zusätzlichen Anhangangaben (§ 222 Abs. 2) nicht vermittelt werden kann, so können bei Aufträgen, deren Ausführung sich über mehr als zwölf Monate erstreckt, angemessene Teile der Verwaltungs- und Vertriebskosten angesetzt werden, falls eine verlässliche Kostenrechnung vorliegt und soweit aus der weiteren Auftragsabwicklung keine Verluste drohen. Die Anwendung dieser Bestimmung ist im Anhang anzugeben und zu begründen und ihr Einfluss auf die Vermögens-, Finanz- und Ertragslage der Gesellschaft darzulegen; gleichzeitig ist der insgesamt über die Herstellungskosten hinaus angesetzte Betrag anzugeben.
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR40114062","since":"2010-01-01","amended_by":"BGBl. I Nr. 140/2009"} -->
+<!-- {"label":"§ 207","id":"NOR40167599","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Abschreibungen auf Gegenstände des Umlaufvermögens**
-§ 207. Bei Gegenständen des Umlaufvermögens sind Abschreibungen vorzunehmen, um diese mit dem Wert anzusetzen, der sich aus einem niedrigeren Börsenkurs oder Marktpreis am Abschlußstichtag ergibt. Ist ein Börsenkurs oder Marktpreis nicht festzustellen und übersteigen die Anschaffungs- oder Herstellungskosten den Wert, der dem Vermögensgegenstand am Abschlußstichtag beizulegen ist, so ist der Vermögensgegenstand auf diesen Wert abzuschreiben.
+§ 207. Bei Gegenständen des Umlaufvermögens sind Abschreibungen vorzunehmen, um sie mit dem niedrigeren Zeitwert anzusetzen, der ihnen am Abschlussstichtag beizulegen ist. Ist der beizulegende Zeitwert nicht festzustellen und übersteigen die Anschaffungs- oder Herstellungskosten den beizulegenden Wert, so ist der Vermögensgegenstand auf diesen Wert abzuschreiben.
 
 ## § 208
-<!-- {"label":"§ 208","id":"NOR12038628","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 208","id":"NOR40167600","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Wertaufholung**
 § 208. (1) Wird bei einem Vermögensgegenstand eine Abschreibung gemäß § 204 Abs. 2 oder § 207 vorgenommen und stellt sich in einem späteren Geschäftsjahr heraus, daß die Gründe dafür nicht mehr bestehen, so ist der Betrag dieser Abschreibung im Umfang der Werterhöhung unter Berücksichtigung der Abschreibungen, die inzwischen vorzunehmen gewesen wären, zuzuschreiben.
-(2) Von der Zuschreibung gemäß Abs. 1 darf abgesehen werden, wenn ein niedrigerer Wertansatz bei der steuerrechtlichen Gewinnermittlung unter der Voraussetzung beibehalten werden kann, daß er auch im Jahresabschluß beibehalten wird.
-(3) Im Anhang ist der Betrag der im Geschäftsjahr aus steuerrechtlichen Gründen unterlassenen Zuschreibungen anzugeben und hinreichend zu begründen. Ferner ist das Ausmaß erheblicher künftiger steuerlicher Belastungen, die sich aus einer solchen Bewertung ergeben, anzuführen.
+(2) Abs. 1 gilt nicht bei Abschreibungen des Geschäfts(Firmen)werts.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 22/2015)
 
 ## § 209
-<!-- {"label":"§ 209","id":"NOR12021933","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 209","id":"NOR40167601","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Bewertungsvereinfachungsverfahren**
-§ 209. (1) Gegenstände des Sachanlagevermögens sowie Roh-, Hilfs- und Betriebsstoffe können, wenn sie regelmäßig ersetzt werden und ihr Gesamtwert von untergeordneter Bedeutung ist, mit einem gleichbleibenden Wert angesetzt werden, sofern ihr Bestand voraussichtlich in seiner Größe, seinem Wert und seiner Zusammensetzung nur geringen Veränderungen unterliegt. Jedoch ist mindestens alle fünf Jahre eine Bestandsaufnahme durchzuführen. Ergibt sich dabei eine wesentliche Änderung des mengenmäßigen Bestandes, so ist insoweit der Wert anzupassen.
+§ 209. (1) Gegenstände des Sachanlagevermögens sowie Roh-, Hilfs- und Betriebsstoffe können, wenn sie regelmäßig ersetzt werden und ihr Gesamtwert nicht wesentlich ist, mit einem gleichbleibenden Wert angesetzt werden, sofern ihr Bestand voraussichtlich in seiner Größe, seinem Wert und seiner Zusammensetzung nur geringen Veränderungen unterliegt. Jedoch ist mindestens alle fünf Jahre eine Bestandsaufnahme durchzuführen. Ergibt sich dabei eine wesentliche Änderung des mengenmäßigen Bestandes, so ist insoweit der Wert anzupassen.
 (2) Gleichartige Gegenstände des Finanzanlage- und des Vorratsvermögens, Wertpapiere (Wertrechte) sowie andere gleichartige oder annähernd gleichwertige bewegliche Vermögensgegenstände können jeweils zu einer Gruppe zusammengefaßt und mit dem gewogenen Durchschnittswert angesetzt werden. Soweit es den Grundsätzen ordnungsmäßiger Buchführung entspricht, kann für den Wertansatz gleichartiger Vermögensgegenstände des Vorratsvermögens unterstellt werden, daß die zuerst oder zuletzt angeschafften oder hergestellten Vermögensgegenstände zuerst oder in einer sonstigen bestimmten Folge verbraucht oder veräußert worden sind.
 
 ## § 211
-<!-- {"label":"§ 211","id":"NOR40069936","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 211","id":"NOR40167602","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Wertansätze von Passivposten**
-§ 211. (1) Verbindlichkeiten sind zu ihrem Rückzahlungsbetrag, Rentenverpflichtungen zum Barwert der zukünftigen Auszahlungen anzusetzen. Rückstellungen sind in der Höhe anzusetzen, die nach vernünftiger unternehmerischer Beurteilung notwendig ist. Im Rahmen der Bewertung ist auf den Grundsatz der Vorsicht (§ 201 Abs. 2 Z 4) Bedacht zu nehmen.
-(2) Rückstellungen für laufende Pensionen und Anwartschaften auf Pensionen sowie ähnliche Verpflichtungen sind mit dem sich nach versicherungsmathematischen Grundsätzen ergebenden Betrag anzusetzen. Anwartschaften auf Abfertigungen sind entsprechend zu bewerten, wobei jedoch vereinfachend auch ein bestimmter Prozentsatz der fiktiven Ansprüche zum jeweiligen Bilanzstichtag angesetzt werden darf, sofern dagegen im Einzelfall keine erheblichen Bedenken bestehen.
+§ 211. (1) Verbindlichkeiten sind zu ihrem Erfüllungsbetrag, Rentenverpflichtungen zum Barwert der zukünftigen Auszahlungen anzusetzen. Rückstellungen sind mit dem Erfüllungsbetrag anzusetzen, der bestmöglich zu schätzen ist. Rückstellungen für Abfertigungsverpflichtungen, Pensionen, Jubiläumsgeldzusagen oder vergleichbare langfristig fällige Verpflichtungen sind mit dem sich nach versicherungsmathematischen Grundsätzen ergebenden Betrag anzusetzen.
+(2) Rückstellungen mit einer Restlaufzeit von mehr als einem Jahr sind mit einem marktüblichen Zinssatz abzuzinsen. Bei Rückstellungen für Abfertigungsverpflichtungen, Pensionen, Jubiläumsgeldzusagen oder vergleichbare langfristig fällige Verpflichtungen kann ein durchschnittlicher Marktzinssatz angewendet werden, der sich bei einer angenommenen Restlaufzeit von 15 Jahren ergibt, sofern dagegen im Einzelfall keine erheblichen Bedenken bestehen.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40069937","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 212","id":"NOR40167603","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **VIERTER TITEL**
 **Aufbewahrung und Vorlage von Unterlagen**
 **Aufbewahrungspflicht, Aufbewahrungsfrist**
-§ 212. (1) Der Unternehmer hat seine Bücher, Inventare, Eröffnungsbilanzen, Jahresabschlüsse samt den Lageberichten, Konzernabschlüsse samt den Konzernlageberichten, empfangene Geschäftsbriefe, Abschriften der abgesendeten Geschäftsbriefe und Belege für Buchungen in den von ihm gemäß § 189 Abs. 1 zu führenden Büchern (Buchungsbelege) sieben Jahre lang geordnet aufzubewahren; darüber hinaus noch solange, als sie für ein anhängiges gerichtliches oder behördliches Verfahren, in dem der Unternehmer Parteistellung hat, von Bedeutung sind.
+§ 212. (1) Der Unternehmer hat seine Bücher, Inventare, Eröffnungsbilanzen, Jahresabschlüsse samt den Lageberichten, Konzernabschlüsse samt den Konzernlageberichten, empfangene Geschäftsbriefe, Abschriften der abgesendeten Geschäftsbriefe und Belege für Buchungen in den von ihm gemäß § 190 zu führenden Büchern (Buchungsbelege) sieben Jahre lang geordnet aufzubewahren; darüber hinaus noch solange, als sie für ein anhängiges gerichtliches oder behördliches Verfahren, in dem der Unternehmer Parteistellung hat, von Bedeutung sind.
 (2) Die Frist läuft vom Schluß des Kalenderjahrs an, für das die letzte Bucheintragung vorgenommen, das Inventar aufgestellt, die Eröffnungsbilanz und der Jahresabschluß festgestellt, der Konzernabschluß aufgestellt oder der Geschäftsbrief empfangen oder abgesendet worden ist.
 
 ## § 213
@@ -1251,13 +1282,13 @@ Ein Abweichen von diesen Grundsätzen ist nur bei Vorliegen besonderer Umstände
 § 215. Bei Vermögensauseinandersetzungen, insbesondere in Erbschafts-, Gütergemeinschafts- und Gesellschaftsteilungssachen, darf das Gericht die Vorlage der Bücher zur Kenntnisnahme von ihrem ganzen Inhalt anordnen.
 
 ## § 216
-<!-- {"label":"§ 216","id":"NOR12021940","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 216","id":"NOR40167604","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Vorlage von Unterlagen auf Datenträgern**
-§ 216. Wer Eintragungen oder Aufbewahrungen in der Form des § 189 Abs. 3 vorgenommen hat muß, soweit er zur Einsichtgewährung verpflichtet ist, auf seine Kosten innerhalb angemessener Frist diejenigen Hilfsmittel zur Verfügung stellen, die notwendig sind, um die Unterlagen lesbar zu machen, und, soweit erforderlich, die benötigte Anzahl ohne Hilfsmittel lesbarer, dauerhafter Wiedergaben beibringen.
+§ 216. Wer Eintragungen oder Aufbewahrungen in der Form des § 190 Abs. 5 vorgenommen hat muß, soweit er zur Einsichtgewährung verpflichtet ist, auf seine Kosten innerhalb angemessener Frist diejenigen Hilfsmittel zur Verfügung stellen, die notwendig sind, um die Unterlagen lesbar zu machen, und, soweit erforderlich, die benötigte Anzahl ohne Hilfsmittel lesbarer, dauerhafter Wiedergaben beibringen.
 
 ## § 221
-<!-- {"label":"§ 221","id":"NOR40167605","since":"2015-01-14","amended_by":"BGBl. I Nr. 22/2015"} -->
+<!-- {"label":"§ 221","id":"NOR40181520","since":"2015-07-20","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **ZWEITER ABSCHNITT**
 **Ergänzende Vorschriften für Kapitalgesellschaften**
@@ -1281,7 +1312,7 @@ Ein Abweichen von diesen Grundsätzen ist nur bei Vorliegen besonderer Umstände
 (7) Der Bundesminister für Justiz wird ermächtigt, in Umsetzung von Rechtsvorschriften der Europäischen Union durch Verordnung an Stelle der in Abs. 1 und 2 angeführten Merkmale andere Zahlen festzusetzen.
 
 ## § 222
-<!-- {"label":"§ 222","id":"NOR40167607","since":"2015-01-14","amended_by":"BGBl. I Nr. 22/2015"} -->
+<!-- {"label":"§ 222","id":"NOR40167608","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **ZWEITER TITEL**
 **Allgemeine Vorschriften über den Jahresabschluss, den Lagebericht sowie den Corporate Governance-Bericht und den Bericht über Zahlungen an staatliche Stellen**
@@ -1290,13 +1321,13 @@ Ein Abweichen von diesen Grundsätzen ist nur bei Vorliegen besonderer Umstände
 (2) Der Jahresabschluß hat ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage des Unternehmens zu vermitteln. Wenn dies aus besonderen Umständen nicht gelingt, sind im Anhang die erforderlichen zusätzlichen Angaben zu machen.
 
 ## § 223
-<!-- {"label":"§ 223","id":"NOR40017651","since":"2001-05-01","amended_by":"BGBl. I Nr. 41/2001"} -->
+<!-- {"label":"§ 223","id":"NOR40167652","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Allgemeine Grundsätze für die Gliederung**
 § 223. (1) Die einmal gewählte Form der Darstellung, insbesondere die Gliederung der aufeinanderfolgenden Bilanzen und Gewinn- und Verlustrechnungen, ist beizubehalten. Ein Abweichen von diesem Grundsatz ist nur unter Beachtung der im § 222 Abs. 2 umschriebenen Zielsetzung zulässig. Die Abweichungen sind im Anhang anzugeben und zu begründen.
 (2) Im Jahresabschluß ist zu jedem Posten der entsprechende Betrag des vorangegangenen Geschäftsjahrs zumindest in vollen 1 000 Euro anzugeben; dies gilt auch für die gesondert anzumerkenden Posten. Sind die Beträge nicht vergleichbar, so ist dies im Anhang anzugeben und zu erläutern. Wird der Vorjahresbetrag angepaßt, so ist auch dies im Anhang anzugeben und zu erläutern.
-(3) Betreibt eine Gesellschaft mehrere Geschäftszweige und bedingt dies die Gliederung des Jahresabschlusses nach verschiedenen Gliederungsvorschriften, so hat die Gesellschaft den Jahresabschluß nach der für den wirtschaftlich bedeutendsten Geschäftszweig vorgeschriebenen Gliederung aufzustellen und nach der für seine anderen Geschäftszweige jeweils vorgeschriebenen Gliederung zu ergänzen; dies ist zu begründen. Die Abweichung ist im Anhang anzugeben und zu begründen.
-(4) Eine weitere Untergliederung der Posten ist zulässig; dabei ist jedoch die vorgeschriebene Gliederung zu beachten. Zusätzliche Posten dürfen hinzugefügt werden, wenn ihr Inhalt nicht von einem vorgeschriebenen Posten gedeckt wird. Die Aufnahme weiterer zusätzlicher Posten ist geboten, soweit es zur Erreichung der im § 222 Abs. 2 umschriebenen Zielsetzung erforderlich ist. Die Postenbezeichnungen sind auf die tatsächlichen Inhalte zu verkürzen.
+(3) Betreibt eine Gesellschaft mehrere Geschäftszweige und bedingt dies die Gliederung des Jahresabschlusses nach verschiedenen Gliederungsvorschriften, so hat die Gesellschaft den Jahresabschluß nach der für den wirtschaftlich bedeutendsten Geschäftszweig vorgeschriebenen Gliederung aufzustellen und nach der für seine anderen Geschäftszweige jeweils vorgeschriebenen Gliederung zu ergänzen. Gesellschaften, die nicht klein sind, haben die Ergänzung im Anhang anzugeben und zu begründen.
+(4) Eine weitere Untergliederung der Posten ist zulässig; dabei ist jedoch die vorgeschriebene Gliederung zu beachten. Zusätzliche Posten und Zwischensummen dürfen hinzugefügt werden, wenn ihr Inhalt nicht von einem vorgeschriebenen Posten gedeckt wird. Die Aufnahme weiterer zusätzlicher Posten ist geboten, soweit es zur Erreichung der im § 222 Abs. 2 umschriebenen Zielsetzung erforderlich ist. Die Postenbezeichnungen sind auf die tatsächlichen Inhalte zu verkürzen.
 (5) Fällt ein Vermögensgegenstand oder eine Verbindlichkeit unter mehrere Posten der Bilanz, so ist die Zugehörigkeit auch zu anderen Posten bei dem Posten, unter dem der Ausweis erfolgt ist, zu vermerken oder im Anhang anzugeben, wenn dies zur Aufstellung eines klaren und übersichtlichen Jahresabschlusses erforderlich ist.
 (6) Die mit arabischen Zahlen versehenen Posten der Bilanz und die mit Buchstaben gekennzeichneten Posten der Gewinn- und Verlustrechnung können zusammengefaßt werden, wenn
 - 1. sie einen Betrag enthalten, der für die Vermittlung eines möglichst getreuen Bildes der Vermögens-, Finanz- und Ertragslage der Gesellschaft nicht wesentlich ist, oder
@@ -1305,7 +1336,7 @@ Ein Abweichen von diesen Grundsätzen ist nur bei Vorliegen besonderer Umstände
 (8) Gliederung und Bezeichnung der mit arabischen Zahlen versehenen Posten der Bilanz und der Gewinn- und Verlustrechnung sind zu ändern, wenn dies wegen Besonderheiten der Kapitalgesellschaft zur Aufstellung eines klaren und übersichtlichen Jahresabschlusses erforderlich ist. Der Bundesminister für Justiz kann im Einvernehmen mit dem in seinem Wirkungsbereich berührten Bundesminister verbindliche Formblätter durch Verordnung festlegen.
 
 ## § 224
-<!-- {"label":"§ 224","id":"NOR12038633","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 224","id":"NOR40181521","since":"2015-07-20","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **DRITTER TITEL**
 **Bilanz**
@@ -1380,43 +1411,41 @@ davon im Rahmen der sozialen Sicherheit.
 E. Rechnungsabgrenzungsposten.
 
 ## § 225
-<!-- {"label":"§ 225","id":"NOR40069942","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 225","id":"NOR40167654","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Vorschriften zu einzelnen Posten der Bilanz**
 § 225. (1) Ist das Eigenkapital durch Verluste aufgebraucht, so lautet dieser Posten „negatives Eigenkapital“. Im Anhang ist zu erläutern, ob eine Überschuldung im Sinne des Insolvenzrechts vorliegt.
 (2) Forderungen und Verbindlichkeiten gegenüber verbundenen Unternehmen und gegenüber Unternehmen, mit denen ein Beteiligungsverhältnis besteht, sind in der Regel als solche jeweils gesondert auszuweisen. Werden sie unter anderen Posten ausgewiesen, so ist dies zu vermerken.
-(3) Der Betrag der Forderungen mit einer Restlaufzeit von mehr als einem Jahr ist bei jedem gesondert ausgewiesenen Posten in der Bilanz anzumerken oder im Anhang anzugeben. Sind unter dem Posten „sonstige Forderungen und Vermögensgegenstände“ Erträge enthalten, die erst nach dem Abschlußstichtag zahlungswirksam werden, so müssen diese Beträge, soweit sie wesentlich sind, im Anhang erläutert werden.
-(4) Wechsel dürfen als Wertpapiere nur ausgewiesen werden, wenn dem Unternehmen nicht die der Ausstellung zugrunde liegende Forderung zusteht; anderenfalls ist bei Forderungen die wechselmäßige Verbriefung im Anhang anzugeben.
-(5) Eigene Anteile, Anteile an herrschenden oder mit Mehrheit beteiligten Unternehmen sind je nach ihrer Zweckbestimmung im Anlagevermögen oder im Umlaufvermögen in einem gesonderten Posten „eigene Anteile, Anteile an herrschenden oder mit Mehrheit beteiligten Unternehmen“ auszuweisen. In gleicher Höhe ist auf der Passivseite eine Rücklage gesondert auszuweisen. Diese Rücklage darf durch Umwidmung frei verfügbarer Kapital- und Gewinnrücklagen gebildet werden, soweit diese einen Verlustvortrag übersteigen. Sie ist insoweit aufzulösen, als diese Anteile aus dem Vermögen ausgeschieden werden oder für sie ein niedrigerer Betrag angesetzt wird.
-(6) Der Betrag der Verbindlichkeiten mit einer Restlaufzeit bis zu einem Jahr ist bei jedem gesondert ausgewiesenen Posten in der Bilanz anzumerken oder im Anhang anzugeben. Erhaltene Anzahlungen auf Bestellungen sind, soweit Anzahlungen auf Vorräte nicht von einzelnen Posten der „Vorräte“ offen abgesetzt werden, unter den Verbindlichkeiten gesondert auszuweisen. Sind unter dem Posten „sonstige Verbindlichkeiten“ Aufwendungen enthalten, die erst nach dem Abschlußstichtag zahlungswirksam werden, so sind sie, wenn sie wesentlich sind, im Anhang zu erläutern.
-(7) Bei Grundstücken ist der Grundwert in der Bilanz anzumerken oder im Anhang anzugeben.
+(3) Der Betrag der Forderungen mit einer Restlaufzeit von mehr als einem Jahr ist bei jedem gesondert ausgewiesenen Posten in der Bilanz anzumerken. Sind unter dem Posten „sonstige Forderungen und Vermögensgegenstände” Erträge enthalten, die erst nach dem Abschlussstichtag zahlungswirksam werden, so haben Gesellschaften, die nicht klein sind, diese Beträge im Anhang zu erläutern, wenn diese Information wesentlich ist.
+(4) Wechsel dürfen als Wertpapiere nur ausgewiesen werden, wenn dem Unternehmen nicht die der Ausstellung zugrunde liegende Forderung zusteht; anderenfalls haben Gesellschaften, die nicht klein sind, bei Forderungen die wechselmäßige Verbriefung im Anhang anzugeben.
+(5) Anteile an Mutterunternehmen sind je nach ihrer Zweckbestimmung im Anlagevermögen oder im Umlaufvermögen in einem gesonderten Posten “Anteile an Mutterunternehmen” auszuweisen. In gleicher Höhe ist auf der Passivseite eine Rücklage gesondert auszuweisen. Diese Rücklage darf durch Umwidmung frei verfügbarer Kapital- und Gewinnrücklagen gebildet werden, soweit diese einen Verlustvortrag übersteigen. Sie ist insoweit aufzulösen, als diese Anteile aus dem Vermögen ausscheiden oder für sie ein niedrigerer Betrag angesetzt wird.
+(6) Der Betrag der Verbindlichkeiten mit einer Restlaufzeit von bis zu einem Jahr und der Betrag der Verbindlichkeiten mit einer Restlaufzeit von mehr als einem Jahr sind bei den Posten C 1 bis 8 jeweils gesondert und für diese Posten insgesamt anzugeben. Erhaltene Anzahlungen auf Bestellungen sind, soweit Anzahlungen auf Vorräte nicht von einzelnen Posten der Vorräte offen abgesetzt werden, unter den Verbindlichkeiten gesondert auszuweisen. Sind unter dem Posten „sonstige Verbindlichkeiten” Aufwendungen enthalten, die erst nach dem Abschlussstichtag zahlungswirksam werden, so haben Gesellschaften, die nicht klein sind, diese Beträge im Anhang zu erläutern, wenn diese Information wesentlich ist.
+(7) Gesellschaften, die nicht klein sind, haben bei Grundstücken den Grundwert in der Bilanz anzumerken oder im Anhang anzugeben.
 
 ## § 226
-<!-- {"label":"§ 226","id":"NOR40114064","since":"2010-01-01","amended_by":"BGBl. I Nr. 140/2009"} -->
+<!-- {"label":"§ 226","id":"NOR40167655","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Entwicklung des Anlagevermögens, Pauschalwertberichtigung**
-§ 226. (1) In der Bilanz oder im Anhang ist die Entwicklung der einzelnen Posten des Anlagevermögens darzustellen. Dabei sind, ausgehend von den gesamten Anschaffungs- und Herstellungskosten, die Zugänge, Abgänge, Umbuchungen und Zuschreibungen des Geschäftsjahrs sowie die Abschreibungen in ihrer gesamten Höhe gesondert aufzuführen. Die Abschreibungen des Geschäftsjahrs sind entweder in der Bilanz bei dem betreffenden Posten zu vermerken oder im Anhang in einer der Gliederung des Anlagevermögens entsprechenden Aufgliederung anzugeben.
-(2) Gewinne dürfen im Fall eines Abgrenzungspostens gemäß § 198 Abs. 10 nur ausgeschüttet werden, soweit die danach verbleibenden jederzeit auflösbaren Rücklagen zuzüglich eines Gewinnvortrags und abzüglich eines Verlustvortrags dem ausgewiesenen Betrag mindestens entsprechen.
-(3) Werden Vermögensgegenstände des Anlagevermögens im Hinblick auf ihre Geringwertigkeit im Jahre ihrer Anschaffung oder Herstellung vollständig abgeschrieben und ist gemäß § 205 Abs. 1 diesbezüglich kein Ausweis einer unversteuerten Rücklage notwendig, dann dürfen diese Vermögensgegenstände als Abgang behandelt werden.
+§ 226. (1) Im Anhang ist die Entwicklung der einzelnen Posten des Anlagevermögens darzustellen. Dabei sind für die verschiedenen Posten des Anlagevermögens jeweils gesondert anzugeben:
+- 1. die Anschaffungs- oder Herstellungskosten zum Beginn und Ende des Geschäftsjahrs;
+- 2. die Zu- und Abgänge sowie Umbuchungen im Laufe des Geschäftsjahrs;
+- 3. die kumulierten Abschreibungen zu Beginn und Ende des Geschäftsjahrs;
+- 4. die Ab- und Zuschreibungen des Geschäftsjahrs;
+- 5. die Bewegungen in Abschreibungen im Zusammenhang mit Zu- und Abgängen sowie Umbuchungen im Laufe des Geschäftsjahrs und
+- 6. der im Laufe des Geschäftsjahrs aktivierte Betrag, wenn Zinsen gemäß § 203 Abs. 4 aktiviert werden.
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 22/2015)
+(3) Werden Vermögensgegenstände des Anlagevermögens im Hinblick auf ihre Geringwertigkeit im Jahre ihrer Anschaffung oder Herstellung vollständig abgeschrieben, dann dürfen diese Vermögensgegenstände als Abgang behandelt werden.
 (4) Ein Geschäfts(Firmen)wert ist in die Darstellung der Entwicklung des Anlagevermögens aufzunehmen. Ein voll abgeschriebener Geschäfts(Firmen)wert ist als Abgang zu behandeln.
-(5) Der Betrag einer Pauschalwertberichtigung zu Forderungen ist für den entsprechenden Posten der Bilanz im Anhang anzugeben. Einzelwertberichtigungen zum Umlaufvermögen sind vom entsprechenden Aktivposten abzusetzen.
+(5) Gesellschaften, die nicht klein sind, haben den Betrag einer Pauschalwertberichtigung zu Forderungen für den entsprechenden Posten der Bilanz im Anhang anzugeben. Einzelwertberichtigungen zum Umlaufvermögen sind vom entsprechenden Aktivposten abzusetzen.
 
 ## § 227
-<!-- {"label":"§ 227","id":"NOR12021947","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 227","id":"NOR40167656","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Ausleihungen**
-§ 227. Forderungen mit einer Laufzeit von mindestens fünf Jahren sind jedenfalls als Ausleihungen auszuweisen. Ausleihungen mit einer Restlaufzeit bis zu einem Jahr sind im Anhang anzugeben.
-
-## § 228
-<!-- {"label":"§ 228","id":"NOR40069943","since":"2007-01-01"} -->
-
-**Beteiligungen, verbundene Unternehmen**
-§ 228. (1) Beteiligungen sind Anteile an anderen Unternehmen, die bestimmt sind, dem eigenen Geschäftsbetrieb durch eine dauernde Verbindung zu diesen Unternehmen zu dienen. Dabei ist es unerheblich, ob die Anteile in Wertpapieren verbrieft sind oder nicht. Als Beteiligungen gelten im Zweifel Anteile an einer Kapitalgesellschaft oder an einer Genossenschaft, die insgesamt den fünften Teil des Nennkapitals dieser Gesellschaft erreichen.
-(2) Die Beteiligung als unbeschränkt haftender Gesellschafter an einer unternehmerisch tätigen eingetragenen Personengesellschaft gilt stets als Beteiligung; für andere Beteiligungen an unternehmerisch tätigen eingetragenen Personengesellschaften gilt Abs. 1 sinngemäß.
-(3) Verbundene Unternehmen im Sinne dieser Vorschriften sind solche Unternehmen, die nach den Vorschriften über die vollständige Zusammenfassung der Jahresabschlüsse verbundener Unternehmen (Vollkonsolidierung) in den Konzernabschluß eines Mutterunternehmens gemäß § 244 einzubeziehen sind, das als oberstes Mutterunternehmen den am weitestgehenden Konzernabschluß gemäß §§ 244 bis 267 aufzustellen hat, auch wenn die Aufstellung unterbleibt. Dies gilt sinngemäß, wenn das oberste Mutterunternehmen seinen Sitz im Ausland hat. Tochterunternehmen, die gemäß § 249 nicht einbezogen werden, sind ebenfalls verbundene Unternehmen.
+§ 227. Forderungen mit einer Laufzeit von mindestens fünf Jahren sind jedenfalls als Ausleihungen auszuweisen. Gesellschaften, die nicht klein sind, haben Ausleihungen mit einer Restlaufzeit bis zu einem Jahr im Anhang anzugeben.
 
 ## § 229
-<!-- {"label":"§ 229","id":"NOR40109004","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 229","id":"NOR40181522","since":"2015-07-20","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **Eigenkapital**
 § 229. (1) Das Nennkapital ist auf der Passivseite mit dem Betrag der übernommenen Einlagen anzusetzen. Die nicht eingeforderten ausstehenden Einlagen sind von diesem Posten offen abzusetzen. Der eingeforderte, aber noch nicht eingezahlte Betrag ist unter den Forderungen gesondert auszuweisen und entsprechend zu bezeichnen. Werden Aktien zur Einziehung gemäß § 65 Abs. 1 Z 6 oder 8 AktG erworben, so kann der Nennbetrag oder, falls ein solcher nicht vorhanden ist, der rechnerische Wert dieser Aktien in der Vorspalte offen von dem Posten Nennkapital abgesetzt werden. Dies gilt auch dann, wenn der Erwerb nicht zur Einziehung erfolgt ist, aber in dem Beschluß über den Rückkauf die spätere Veräußerung von einem Beschluß der Hauptversammlung abhängig gemacht worden ist. Im Fall der Absetzung des Nennbetrags oder des rechnerischen Wertes vom Nennkapital ist der Unterschiedsbetrag zwischen dem Nennbetrag oder dem rechnerischen Wert dieser Aktien und ihren Anschaffungskosten mit den nicht gebundenen Kapitalrücklagen und den freien Gewinnrücklagen (§ 224 Abs. 3 A. II Z 2 und III Z 3) zu verrechnen.
@@ -1433,15 +1462,8 @@ E. Rechnungsabgrenzungsposten.
 (6) In die gesetzliche Rücklage ist ein Betrag einzustellen, der mindestens dem zwanzigsten Teil des um einen Verlustvortrag geminderten Jahresüberschusses nach Berücksichtigung der Veränderung unversteuerter Rücklagen entspricht, bis der Betrag der gebundenen Rücklagen insgesamt den zehnten oder den in der Satzung bestimmten höheren Teil des Nennkapitals erreicht hat.
 (7) Die gebundenen Rücklagen dürfen nur zum Ausgleich eines ansonsten auszuweisenden Bilanzverlustes aufgelöst werden. Der Verwendung der gesetzlichen Rücklage steht nicht entgegen, dass freie, zum Ausgleich von Wertminderungen und zur Deckung von sonstigen Verlusten bestimmte Rücklagen vorhanden sind.
 
-## § 230
-<!-- {"label":"§ 230","id":"NOR12021950","since":"1990-08-01"} -->
-
-**Ausweis unversteuerter Rücklagen**
-§ 230. (1) Die Bewertungsreserve auf Grund steuerlicher Sonderabschreibungen ist entsprechend den Posten des Anlagevermögens aufzugliedern.
-(2) In der Bilanz oder im Anhang sind die Zuweisung und die Auflösung entsprechend den Posten des Anlagevermögens gesondert anzuführen.
-
 ## § 231
-<!-- {"label":"§ 231","id":"NOR40114065","since":"2010-01-01","amended_by":"BGBl. I Nr. 140/2009"} -->
+<!-- {"label":"§ 231","id":"NOR40167658","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **VIERTER TITEL**
 **Gewinn- und Verlustrechnung**
@@ -1451,7 +1473,7 @@ E. Rechnungsabgrenzungsposten.
 - 1. Umsatzerlöse;
 - 2. Veränderung des Bestands an fertigen und unfertigen Erzeugnissen sowie an noch nicht abrechenbaren Leistungen;
 - 3. andere aktivierte Eigenleistungen;
-- 4. sonstige betriebliche Erträge:
+- 4. sonstige betriebliche Erträge, wobei Gesellschaften, die nicht klein sind, folgende Beträge aufgliedern müssen::
   - a) Erträge aus dem Abgang vom und der Zuschreibung zum Anlagevermögen mit Ausnahme der Finanzanlagen;
   - b) Erträge aus der Auflösung von Rückstellungen,
   - c) übrige;
@@ -1459,18 +1481,14 @@ E. Rechnungsabgrenzungsposten.
   - a) Materialaufwand,
   - b) Aufwendungen für bezogene Leistungen;
 - 6. Personalaufwand:
-  - a) Löhne,
-  - b) Gehälter,
-  - c) Aufwendungen für Abfertigungen und Leistungen an betriebliche Mitarbeitervorsorgekassen,
-  - d) Aufwendungen für Altersversorgung,
-  - e) Aufwendungen für gesetzlich vorgeschriebene Sozialabgaben sowie vom Entgelt abhängige Abgaben und Pflichtbeiträge,
-  - f) sonstige Sozialaufwendungen;
+  - a) Löhne und Gehälter, wobei Gesellschaften, die nicht klein sind, Löhne und Gehälter getrennt voneinander ausweisen müssen;
+  - b) soziale Aufwendungen, davon Aufwendungen für Altersversorgung, wobei Gesellschaften, die nicht klein sind, folgende Beträge zusätzlich gesondert ausweisen müssen:
+    - aa) Aufwendungen für Abfertigungen und Leistungen an betriebliche Mitarbeitervorsorgekassen;
+    - bb) Aufwendungen für gesetzlich vorgeschriebene Sozialabgaben sowie vom Entgelt abhängige Abgaben und Pflichtbeiträge;
 - 7. Abschreibungen:
   - a) auf immaterielle Gegenstände des Anlagevermögens und Sachanlagen,
   - b) auf Gegenstände des Umlaufvermögens, soweit diese die im Unternehmen üblichen Abschreibungen überschreiten;
-- 8. sonstige betriebliche Aufwendungen:
-  - a) Steuern, soweit sie nicht unter Z 21 fallen,
-  - b) übrige;
+- 8. sonstige betriebliche Aufwendungen, wobei Gesellschaften, die nicht klein sind, Steuern, soweit sie nicht unter Z 18 fallen, gesondert ausweisen müssen;
 - 9. Zwischensumme aus Z 1 bis 8;
 - 10. Erträge aus Beteiligungen,
 davon aus verbundenen Unternehmen;
@@ -1479,35 +1497,32 @@ davon aus verbundenen Unternehmen;
 - 12. sonstige Zinsen und ähnliche Erträge,
 davon aus verbundenen Unternehmen;
 - 13. Erträge aus dem Abgang von und der Zuschreibung zu Finanzanlagen und Wertpapieren des Umlaufvermögens;
-- 14. Aufwendungen aus Finanzanlagen und aus Wertpapieren des Umlaufvermögens,
-davon sind gesondert auszuweisen:
+- 14. Aufwendungen aus Finanzanlagen und aus Wertpapieren des Umlaufvermögens, davon haben Gesellschaften, die nicht klein sind, gesondert auszuweisen:
   - a) Abschreibungen
   - b) Aufwendungen aus verbundenen Unternehmen;
 - 15. Zinsen und ähnliche Aufwendungen, davon betreffend verbundene Unternehmen;
 - 16. Zwischensumme aus Z 10 bis 15;
-- 17. Ergebnis der gewöhnlichen Geschäftstätigkeit;
-- 18. außerordentliche Erträge;
-- 19. außerordentliche Aufwendungen;
-- 20. außerordentliches Ergebnis;
-- 21. Steuern vom Einkommen und vom Ertrag;
-- 22. Jahresüberschuß/Jahresfehlbetrag;
-- 23. Auflösung unversteuerter Rücklagen;
-- 24. Auflösung von Kapitalrücklagen;
-- 25. Auflösung von Gewinnrücklagen;
-- 26. Zuweisung zu unversteuerten Rücklagen;
-- 27. Zuweisung zu Gewinnrücklagen. Die Auflösungen und Zuweisungen gemäß Z 23 bis 27 sind entsprechend den in der Bilanz ausgewiesenen Unterposten aufzugliedern;
-- 28. Gewinnvortrag/Verlustvortrag aus dem Vorjahr;
-- 29. Bilanzgewinn/Bilanzverlust.
+- 17. Ergebnis vor Steuern (Zwischensumme aus Z 9 und Z 16);
+- 18. Steuern vom Einkommen und vom Ertrag;
+- 19. Ergebnis nach Steuern;
+- 20. sonstige Steuern, soweit nicht unter den Posten 1 bis 19 enthalten;
+- 21. Jahresüberschuss/Jahresfehlbetrag;
+- 22. Auflösung von Kapitalrücklagen;
+- 23. Auflösung von Gewinnrücklagen;
+- 24. Zuweisung zu Gewinnrücklagen;
+- 25. Gewinnvortrag/Verlustvortrag aus dem Vorjahr;
+- 26. Bilanzgewinn (Bilanzverlust).
+- 27. bis 29. (Anm.: aufgehoben durch BGBl. I Nr. 22/2015)
 (3) Bei Anwendung des Umsatzkostenverfahrens sind auszuweisen:
 - 1. Umsatzerlöse;
 - 2. Herstellungskosten der zur Erzielung der Umsatzerlöse erbrachten Leistungen;
 - 3. Bruttoergebnis vom Umsatz;
-- 4. sonstige betriebliche Erträge:
+- 4. Vertriebskosten;
+- 5. allgemeine Verwaltungskosten;
+- 6. sonstige betriebliche Erträge, wobei Gesellschaften, die nicht klein sind, folgende Beträge aufgliedern müssen:
   - a) Erträge aus dem Abgang vom und der Zuschreibung zum Anlagevermögen mit Ausnahme der Finanzanlagen,
   - b) Erträge aus der Auflösung von Rückstellungen,
   - c) übrige;
-- 5. Vertriebskosten;
-- 6. Verwaltungskosten;
 - 7. sonstige betriebliche Aufwendungen;
 - 8. Zwischensumme aus Z 1 bis 7;
 - 9. Erträge aus Beteiligungen,
@@ -1517,120 +1532,72 @@ davon aus verbundenen Unternehmen;
 - 11. sonstige Zinsen und ähnliche Erträge,
 davon aus verbundenen Unternehmen;
 - 12. Erträge aus dem Abgang von und der Zuschreibung zu Finanzanlagen und Wertpapieren des Umlaufvermögens;
-- 13. Aufwendungen aus Finanzanlagen und aus Wertpapieren des Umlaufvermögens,
-davon sind gesondert auszuweisen:
+- 13. Aufwendungen aus Finanzanlagen und aus Wertpapieren des Umlaufvermögens, davon haben Gesellschaften, die nicht klein sind, gesondert auszuweisen:
   - a) Abschreibungen
   - b) Aufwendungen aus verbundenen Unternehmen;
 - 14. Zinsen und ähnliche Aufwendungen, davon betreffend verbundene Unternehmen;
 - 15. Zwischensumme aus Z 9 bis 14;
-- 16. Ergebnis der gewöhnlichen Geschäftstätigkeit;
-- 17. außerordentliche Erträge;
-- 18. außerordentliche Aufwendungen;
-- 19. außerordentliches Ergebnis;
-- 20. Steuern vom Einkommen und vom Ertrag;
-- 21. Jahresüberschuß/Jahresfehlbetrag;
-- 22. Auflösung unversteuerter Rücklagen;
-- 23. Auflösung von Kapitalrücklagen;
-- 24. Auflösung von Gewinnrücklagen;
-- 25. Zuweisung zu unversteuerten Rücklagen;
-- 26. Zuweisung zu Gewinnrücklagen. Die Auflösungen und Zuweisungen gemäß Z 22 bis 26 sind entsprechend den in der Bilanz ausgewiesenen Unterposten aufzugliedern;
-- 27. Gewinnvortrag/Verlustvortrag aus dem Vorjahr;
-- 28. Bilanzgewinn/Bilanzverlust.
+- 16. Ergebnis vor Steuern (Zwischensumme aus Z 8 und Z 15);
+- 17. Steuern vom Einkommen und vom Ertrag;
+- 18. Ergebnis nach Steuern;
+- 19. sonstige Steuern, soweit nicht unter den Posten 1 bis 18 enthalten;
+- 20. Jahresüberschuss/Jahresfehlbetrag;
+- 21. Auflösung von Kapitalrücklagen;
+- 22. Auflösung von Gewinnrücklagen;
+- 23. Zuweisung zu Gewinnrücklagen;
+- 24. Gewinnvortrag/Verlustvortrag aus dem Vorjahr;
+- 25. Bilanzgewinn (Bilanzverlust).
+- 26. bis 28. (Anm.: aufgehoben durch BGBl. I Nr 22/2015)
+(4) Die Bildung von Zwischensummen (mit Ausnahme jener nach Abs. 2 Z 19 beziehungsweise Abs. 3 Z 18) darf bei kleinen Gesellschaften unterbleiben.
+(5) Alternativ zum Ausweis in der Gewinn- und Verlustrechnung können Veränderungen der Kapital- und Gewinnrücklagen auch im Anhang ausgewiesen werden. In diesem Fall endet die Gewinn- und Verlustrechnung mit dem Posten „Jahresüberschuss/Jahresfehlbetrag“.
 
 ## § 232
-<!-- {"label":"§ 232","id":"NOR12038639","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 232","id":"NOR40167659","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Vorschriften zu einzelnen Posten der Gewinn- und Verlustrechnung**
-§ 232. (1) Als Umsatzerlöse sind die für die gewöhnliche Geschäftstätigkeit des Unternehmens typischen Erlöse aus dem Verkauf und der Nutzungsüberlassung von Erzeugnissen und Waren sowie aus Dienstleistungen nach Abzug von Erlösschmälerungen und Umsatzsteuer auszuweisen.
-(2) Als Bestandsveränderungen sind außer Änderungen der Menge auch solche des Wertes zu berücksichtigen; letztere jedoch nur, soweit sie nicht unter § 233 fallen.
-(3) Ist die Gesellschaft vertraglich verpflichtet, ihren Gewinn oder Verlust ganz oder teilweise an andere Personen zu überrechnen, so ist der überrechnete Betrag unter entsprechender Bezeichnung vor dem Posten gemäß § 231 Abs. 2 Z 28 oder § 231 Abs. 3 Z 27 gesondert auszuweisen.
-(4) In der Gewinn- und Verlustrechnung oder im Anhang sind die gemäß § 205 Abs. 1 notwendigen Zuführungen zu unversteuerten Rücklagen sowie die Erträge aus deren Auflösung unter Hinweis auf die maßgebliche steuerliche Rechtsgrundlage gesondert anzuführen. Umgliederungen innerhalb der unversteuerten Rücklagen dürfen verrechnet werden.
+§ 232. (1) (Anm.: aufgehoben durch BGBl. I Nr. 22/2015)
+(2) Als Bestandsveränderungen sind außer Änderungen der Menge auch solche des Wertes zu berücksichtigen.
+(3) Ist die Gesellschaft vertraglich verpflichtet, ihren Gewinn oder Verlust ganz oder teilweise an andere Personen zu überrechnen, so ist der überrechnete Betrag unter entsprechender Bezeichnung vor dem Posten gemäß § 231 Abs. 2 Z 25 oder § 231 Abs. 3 Z 24 gesondert auszuweisen.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 22/2015)
 (5) Außerplanmäßige Abschreibungen gemäß § 204 Abs. 2 sind gesondert auszuweisen.
 
-## § 233
-<!-- {"label":"§ 233","id":"NOR12038640","since":"1996-07-01"} -->
-
-**Außerordentliche Erträge und Aufwendungen**
-§ 233. Unter den Posten „außerordentliche Erträge“ (§ 231 Abs. 2 Z 18 und Abs. 3 Z 17) und „außerordentliche Aufwendungen“ (§ 231 Abs. 2 Z 19 und Abs. 3 Z 18) sind Erträge und Aufwendungen auszuweisen, die außerhalb der gewöhnlichen Geschäftstätigkeit des Unternehmens anfallen. Sind diese Beträge für die Beurteilung der Ertragslage nicht von untergeordneter Bedeutung, so sind sie hinsichtlich ihres Betrages und ihrer Art im Anhang zu erläutern. Dies gilt auch für Erträge und Aufwendungen, die einem anderen Geschäftsjahr zuzurechnen sind.
-
 ## § 234
-<!-- {"label":"§ 234","id":"NOR12021954","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 234","id":"NOR40167661","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Steuern**
-§ 234. Im Posten „Steuern vom Einkommen und vom Ertrag“ sind die Beträge auszuweisen, die das Unternehmen als Steuerschuldner vom Einkommen und Ertrag zu entrichten hat. Dabei sind Erträge aus Steuergutschriften sowie aus der Auflösung von nicht bestimmungsgemäß verwendeten Rückstellungen gesondert auszuweisen, soweit sie für die Beurteilung der Ertragslage nicht von untergeordneter Bedeutung sind.
+§ 234. Im Posten „Steuern vom Einkommen und vom Ertrag“ sind die Beträge auszuweisen, die das Unternehmen als Steuerschuldner vom Einkommen und Ertrag zu entrichten hat. Gesellschaften, die nicht klein sind, haben Erträge aus Steuergutschriften und aus der Auflösung von nicht bestimmungsgemäß verwendeten Steuerrückstellungen gesondert auszuweisen, soweit sie wesentlich (§ 189a Z 10) sind.
 
 ## § 235
-<!-- {"label":"§ 235","id":"NOR12038641","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 235","id":"NOR40167662","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Beschränkung der Ausschüttung**
-§ 235. Der ausschüttbare Gewinn eines Geschäftsjahres darf nicht vermehrt werden:
-- 1. um einen Zuschreibungsbetrag auf Grund einer im Geschäftsjahr vorgenommenen Zuschreibung gemäß § 208 Abs. 1 in Verbindung mit § 204 Abs. 2,
-- 2. um Erträge auf Grund einer im Geschäftsjahr vorgenommenen Auflösung der Bewertungsreserve aus anderen als den im § 205 Abs. 2 genannten Gründen,
-- 3. um Erträge auf Grund der Auflösung von Kapitalrücklagen, die durch Umgründungen unter Ansatz des beizulegenden Wertes gemäß § 202 Abs. 2 Z 1 in Höhe des Unterschiedsbetrags zwischen dem Buchwert und dem höheren beizulegenden Wert entstanden sind.
+§ 235. (1) Gewinne dürfen nicht ausgeschüttet werden, soweit sie aus der Auflösung von Kapitalrücklagen entstanden sind, die durch Umgründungen unter Ansatz des beizulegenden Wertes in Höhe des Unterschiedsbetrags zwischen dem Buchwert und dem höheren beizulegenden Wert entstanden sind. Dieser Betrag vermindert sich insoweit, als der Unterschiedsbetrag in der Folge insbesondere durch planmäßige oder außerplanmäßige Abschreibungen gemäß den §§ 204 und 207 oder durch Buchwertabgänge unabhängig von der Auflösung der zugrunde liegenden Kapitalrücklage vermindert wird.
+(2) Bei Aktivierung latenter Steuern gemäß § 198 Abs. 9 dürfen außerdem Gewinne nur ausgeschüttet werden, soweit die danach verbleibenden jederzeit auflösbaren Rücklagen zuzüglich eines Gewinnvortrags und abzüglich eines Verlustvortrags dem aktivierten Betrag mindestens entsprechen.
 
 ## § 236
-<!-- {"label":"§ 236","id":"NOR12038642","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 236","id":"NOR40167663","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **FÜNFTER TITEL**
 **Anhang und Lagebericht**
 **Erläuterung der Bilanz und der Gewinn- und Verlustrechnung**
-§ 236. Im Anhang sind die Bilanz und die Gewinn- und Verlustrechnung sowie die darauf angewandten Bilanzierungs- und Bewertungsmethoden so zu erläutern, daß ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage des Unternehmens vermittelt wird.
-Insbesondere sind anzugeben:
-- 1. Abweichungen von Bilanzierungs- und Bewertungsmethoden; diese sind zu begründen und ihr Einfluß auf die Vermögens-, Finanz- und Ertragslage ist gesondert darzustellen;
-- 2. bei Inanspruchnahme von § 203 Abs. 4 der insgesamt nach dieser Bestimmung aktivierte Betrag;
-- 3. die Gründe für die gewählte Abschreibungsdauer und Abschreibungsmethode gemäß § 203 Abs. 5 letzter Satz;
-- 4. bei Inanspruchnahme von § 206 Abs. 3 der im Geschäftsjahr und der insgesamt über die Herstellungskosten hinaus angesetzte Betrag.
+§ 236. Im Anhang sind die Bilanz und die Gewinn- und Verlustrechnung sowie die darauf angewandten Bilanzierungs- und Bewertungsmethoden so zu erläutern, dass ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage des Unternehmens vermittelt wird. Eine kleine Gesellschaft braucht keine über die Anforderungen in diesem Bundesgesetz hinausgehenden Anhangangaben zu machen, soweit auf sie keine Rechnungslegungsvorschriften für Unternehmen bestimmter Rechtsformen anwendbar sind, die auf Rechtsakten der Europäischen Union beruhen. Die Anhangangaben sind in der Reihenfolge der Darstellung der Posten in der Bilanz und in der Gewinn- und Verlustrechnung zu machen.
 
 ## § 237
-<!-- {"label":"§ 237","id":"NOR40098004","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
+<!-- {"label":"§ 237","id":"NOR40167664","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
-**Ergänzende Angaben zur Erläuterung der Bilanz und der Gewinn- und Verlustrechnung**
-§ 237. Im Anhang sind ferner anzugeben:
-- 1. zu den in der Bilanz ausgewiesenen Verbindlichkeiten
-  - a) der Gesamtbetrag der Verbindlichkeiten mit einer Restlaufzeit von mehr als fünf Jahren,
-  - b) der Gesamtbetrag der Verbindlichkeiten mit einer Restlaufzeit von mehr als einem Jahr,
-  - c) der Gesamtbetrag der Verbindlichkeiten, für die dingliche Sicherheiten bestellt sind, unter Angabe von Art und Form der Sicherheiten;
-die in lit. a bis c verlangten Angaben sind jeweils für jeden Posten der Verbindlichkeiten nach dem vorgeschriebenen Gliederungsschema zu machen, sofern sich diese Angaben nicht aus der Bilanz ergeben;
-- 2. die Grundlagen für die Umrechnung in Euro, sofern der Jahresabschluß Posten enthält, denen Beträge zugrunde liegen, die auf fremde Währung lauten oder ursprünglich auf fremde Währung gelautet haben;
-- 3. die gemäß § 199 ausgewiesenen Haftungsverhältnisse unter Angabe der Pfandrechte und sonstigen dinglichen Sicherheiten;
-diese Haftungsverhältnisse sind aufzugliedern und zu erläutern; Haftungen gegenüber verbundenen Unternehmen sind jeweils gesondert anzugeben;
-- 4. bei Anwendung des Umsatzkostenverfahrens (§ 231 Abs. 3)
-  - a) der Materialaufwand und Aufwendungen für bezogene Leistungen des Geschäftsjahrs gemäß § 231 Abs. 2 Z 5,
-  - b) der Personalaufwand des Geschäftsjahrs, gegliedert gemäß § 231 Abs. 2 Z 6;
-- 5. wesentliche Verluste aus dem Abgang von Vermögensgegenständen des Anlagevermögens;
-- 6. zum in der Gewinn- und Verlustrechnung ausgewiesenen Posten „Steuern vom Einkommen und vom Ertrag“
-  - a) die Auswirkung der Veränderung der unversteuerten Rücklagen auf den Posten „Steuern vom Einkommen und vom Ertrag“ des Geschäftsjahrs,
-  - b) in welchem Umfang die Steuern vom Einkommen und vom Ertrag das Ergebnis der gewöhnlichen Geschäftstätigkeit und das außerordentliche Ergebnis belasten,
-  - c) der gemäß § 198 Abs. 10 aktivierbare Betrag, wenn er in der Bilanz nicht gesondert ausgewiesen wird;
-- 7. Rückstellungen, die in der Bilanz nicht gesondert ausgewiesen werden, wenn sie einen erheblichen Umfang haben; diese Rückstellungen sind zu erläutern;
-- 8. der Gesamtbetrag der sonstigen finanziellen Verpflichtungen, die nicht in der Bilanz ausgewiesen und auch nicht gemäß § 199 anzugeben sind, sofern diese Angabe für die Beurteilung der Finanzlage wesentlich ist, davon sind gesondert auszuweisen
-  - a) Verpflichtungen gegenüber verbundenen Unternehmen,
-  - b) Verpflichtungen aus der Nutzung von in der Bilanz nicht ausgewiesenen Sachanlagen (§ 224 Abs. 2 A II), wobei der Betrag der Verpflichtungen des folgenden Geschäftsjahrs und der Gesamtbetrag der folgenden fünf Jahre anzugeben ist;
-- 8a. Art, Zweck und finanzielle Auswirkungen der nicht in der Bilanz ausgewiesenen und auch nicht gemäß Z 8 oder § 199 anzugebenden Geschäfte, sofern die Risiken und Vorteile, die aus solchen Geschäften entstehen, wesentlich sind und die Offenlegung derartiger Risiken und Vorteile für die Beurteilung der Finanzlage der Gesellschaft notwendig ist;
-- 8b. Geschäfte der Gesellschaft mit nahe stehenden Unternehmen und Personen im Sinn der gemäß der Verordnung (EG) Nr. 1606/2002 übernommenen internationalen Rechnungslegungsstandards, einschließlich Angaben zu deren Wertumfang, zu der Art der Beziehung mit den nahe stehenden Unternehmen und Personen sowie weiterer Angaben zu den Geschäften, die für die Beurteilung der Finanzlage der Gesellschaft notwendig sind, sofern diese Geschäfte wesentlich und unter marktunüblichen Bedingungen abgeschlossen worden sind. Angaben über Einzelgeschäfte können nach Geschäftsarten zusammengefasst werden, sofern für die Beurteilung der Auswirkungen dieser Geschäfte auf die Finanzlage der Gesellschaft keine getrennten Angaben benötigt werden. Geschäfte zwischen verbundenen Unternehmen im Sinn des § 228 Abs. 3 sind ausgenommen, wenn die an den Geschäften beteiligten Tochterunternehmen unmittelbar oder mittelbar in hundertprozentigem Anteilsbesitz ihres Mutterunternehmens stehen;
-- 9. die Aufgliederung der Umsatzerlöse nach Tätigkeitsbereichen sowie nach geographisch bestimmten Märkten, soweit sich, unter Berücksichtigung der Organisation des Verkaufs von für die gewöhnliche Geschäftstätigkeit des Unternehmens typischen Erzeugnissen und der für die gewöhnliche Geschäftstätigkeit des Unternehmens typischen Dienstleistungen, die Tätigkeitsbereiche und geographisch bestimmten Märkte untereinander erheblich unterscheiden; die Umsatzerlöse brauchen jedoch nicht aufgegliedert zu werden, soweit die Aufgliederung nach vernünftiger unternehmerischer Beurteilung geeignet ist, dem Unternehmen oder einem Unternehmen, von dem das Unternehmen mindestens den fünften Teil der Anteile besitzt einen erheblichen Nachteil zuzufügen; die Anwendung dieser Ausnahme ist im Anhang anzugeben;
-- 10. der in der Bilanz nicht gesondert ausgewiesene Betrag der Einlagen von stillen Gesellschaftern;
-- 11. bei der Anwendung einer Bewertungsmethode gemäß § 209 Abs. 2 die Unterschiedsbeträge für die jeweilige Gruppe, wenn die Bewertung im Vergleich zu einer Bewertung auf der Grundlage des letzten vor dem Abschlußstichtag bekannten Börsenkurses oder Marktpreises einen erheblichen Unterschied aufweist;
-- 12. Name und Sitz des Mutterunternehmens der Gesellschaft, das den Konzernabschluß für den größten Kreis von Unternehmen aufstellt, und ihres Mutterunternehmens, das den Konzernabschluß für den kleinsten Kreis von Unternehmen aufstellt, sowie im Fall der Offenlegung der von diesen Mutterunternehmen aufgestellten Konzernabschlüsse der Ort, wo diese erhältlich sind;
-- 13. die im Posten § 231 Abs. 2 Z 6 lit. c enthaltenen Aufwendungen für Abfertigungen oder ein Hinweis, dass der Posten nur mehr aus Leistungen an betriebliche Mitarbeitervorsorgekassen besteht;
-- 14. die auf das Geschäftsjahr entfallenden Aufwendungen für den Abschlussprüfer, aufgeschlüsselt nach den Aufwendungen für die Prüfung des Jahresabschlusses, für andere Bestätigungsleistungen, für Steuerberatungsleistungen und für sonstige Leistungen. Diese Angabe kann unterbleiben, wenn das Unternehmen in einen Konzernabschluss einbezogen und eine derartige Information darin enthalten ist.
-
-## § 237a
-<!-- {"label":"§ 237a","id":"NOR40046934","since":"2004-01-01"} -->
-
-**Anhangangaben zu Finanzinstrumenten**
-§ 237a. (1) Im Anhang sind weiters anzugeben:
-- 1. für jede Kategorie derivativer Finanzinstrumente:
-  - a) Art und Umfang der Finanzinstrumente,
-  - b) der beizulegende Zeitwert der betreffenden Finanzinstrumente, soweit sich dieser gemäß Abs. 3 verlässlich ermitteln lässt, unter Angabe der angewandten Bewertungsmethode sowie eines gegebenenfalls vorhandenen Buchwertes und des Bilanzpostens, in welchem der Buchwert erfasst ist;
-- 2. für zum Finanzanlagevermögen gehörende Finanzinstrumente, die über ihrem beizulegenden Zeitwert ausgewiesen werden, wenn eine außerplanmäßige Abschreibung gemäß § 204 Abs. 2 zweiter Satz unterblieben ist:
-  - a) der Buchwert und der beizulegende Zeitwert der einzelnen Vermögensgegenstände oder angemessener Gruppierungen sowie
-  - b) die Gründe für das Unterlassen einer Abschreibung gemäß § 204 Abs. 2 und jene Anhaltspunkte, die darauf hindeuten, dass die Wertminderung voraussichtlich nicht von Dauer ist.
-(2) Als derivative Finanzinstrumente gelten auch Verträge über den Erwerb oder die Veräußerung von Waren, bei denen jede der Vertragsparteien zur Abgeltung in bar oder durch ein anderes Finanzinstrument berechtigt ist, es sei denn, der Vertrag wurde geschlossen, um einen für den Erwerb, die Veräußerung oder den eigenen Gebrauch erwarteten Bedarf abzusichern, sofern diese Zweckwidmung von Anfang an bestand und nach wie vor besteht und der Vertrag mit der Lieferung der Ware als erfüllt gilt.
-(3) Der beizulegende Zeitwert entspricht dem Marktwert, sofern ein solcher feststellbar ist. Hat ein Finanzinstrument keinen Marktwert, so ist der beizulegende Zeitwert, sofern dies möglich ist, aus den Marktwerten der einzelnen Bestandteile des Finanzinstruments oder aus dem Marktwert eines gleichartigen Finanzinstruments abzuleiten, anderenfalls mit Hilfe allgemein anerkannter Bewertungsmodelle und methoden zu bestimmen, sofern diese eine angemessene Annäherung an den Marktwert gewährleisten. Bei der Anwendung allgemein anerkannter Bewertungsmodelle und methoden sind die zentralen Annahmen anzugeben, die jeweils der Bestimmung des beizulegenden Zeitwertes zugrunde gelegt wurden.
+**Inhalt des für alle Gesellschaften geltenden Anhangs**
+§ 237. (1) Jede Gesellschaft hat im Anhang zusätzlich zu den aufgrund anderer Bestimmungen in diesem Bundesgesetz vorgesehenen Angaben folgende Angaben zu machen:
+- 1. die Bilanzierungs- und Bewertungsmethoden; diese umfassen insbesondere die Bewertungsgrundlagen für die verschiedenen Posten, eine Angabe zur Übereinstimmung dieser Bilanzierungs- und Bewertungsmethoden mit dem Konzept der Unternehmensfortführung und wesentliche Änderungen der Bilanzierungs- und Bewertungsmethoden; diese Angaben enthalten auch die Grundlagen für die Umrechnung in Euro, soweit den Posten Beträge zugrunde liegen, die auf eine andere Währung lauten oder ursprünglich gelautet haben;
+- 2. an Stelle des Vermerks unter der Bilanz der Gesamtbetrag der Haftungsverhältnisse (§ 199) sowie sonstiger wesentlicher finanzieller Verpflichtungen, die nicht auf der Passivseite auszuweisen sind, auch wenn ihnen gleichwertige Rückgriffsforderungen gegenüberstehen, sowie Art und Form jeder gewährten dinglichen Sicherheit; etwaige Pensionsverpflichtungen und Verpflichtungen gegenüber verbundenen oder assoziierten Unternehmen sind gesondert zu vermerken;
+- 3. die Beträge der den Mitgliedern des Vorstands und des Aufsichtsrats gewährten Vorschüsse und Kredite unter Angabe der Zinsen, der wesentlichen Bedingungen und der gegebenenfalls zurückgezahlten oder erlassenen Beträge sowie die zugunsten dieser Personen eingegangenen Haftungsverhältnisse. Diese Angaben sind zusammengefasst für jede dieser Personengruppen zu machen;
+- 4. der Betrag und die Wesensart der einzelnen Ertrags- oder Aufwandsposten von außerordentlicher Größenordnung oder von außerordentlicher Bedeutung;
+- 5. der Gesamtbetrag der Verbindlichkeiten mit einer Restlaufzeit von mehr als fünf Jahren sowie der Gesamtbetrag der Verbindlichkeiten, für die dingliche Sicherheiten bestellt sind, unter Angabe von Art und Form der Sicherheit;
+- 6. die durchschnittliche Zahl der Arbeitnehmer während des Geschäftsjahrs;
+- 7. Name und Sitz des Mutterunternehmens der Gesellschaft, das den Konzernabschluss für den kleinsten Kreis von Unternehmen aufstellt.
+(2) Kleine Aktiengesellschaften haben zusätzlich die Angabe nach § 238 Abs. 1 Z 11 im Anhang zu machen.
 
 ## § 238
-<!-- {"label":"§ 238","id":"NOR12038644","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 238","id":"NOR40181523","since":"2015-07-20","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **Weitere Angaben im Anhang**
 § 238. Im Anhang sind auch anzugeben:
@@ -1641,74 +1608,65 @@ ferner Name, Sitz und Rechtsform der Unternehmen, deren unbeschränkt haftender 
 - 4. die im § 231 Abs. 2 Z 10 und Abs. 3 Z 9 enthaltenen Erträge sowie die im § 231 Abs. 2 Z 14 und Abs. 3 Z 13 enthaltenen Aufwendungen aus Gewinngemeinschaften.
 
 ## § 239
-<!-- {"label":"§ 239","id":"NOR40017652","since":"2001-05-01","amended_by":"BGBl. I Nr. 42/2001"} -->
+<!-- {"label":"§ 239","id":"NOR40167666","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Pflichtangaben über Organe und Arbeitnehmer**
-§ 239. (1) Der Anhang hat über Organe und Arbeitnehmer insbesondere anzuführen:
-- 1. die durchschnittliche Zahl der Arbeitnehmer während des Geschäftsjahrs und die Aufgliederung der durchschnittlichen Zahl der Arbeitnehmer getrennt nach Arbeitern und Angestellten;
-- 2. die Beträge der den Mitgliedern des Vorstands und des Aufsichtsrats unter Bezeichnung der der einzelnen Einrichtung gewährten Vorschüsse und Kredite unter Angabe der Zinsen, der wesentlichen Bedingungen und der gegebenenfalls im Geschäftsjahr zurückgezahlten Beträge sowie die zugunsten dieser Personen eingegangenen Haftungsverhältnisse;
+§ 239. (1) Der Anhang von mittelgroßen und großen Gesellschaften hat über Organe und Arbeitnehmer insbesondere anzuführen:
+- 1. die Aufgliederung der durchschnittlichen Zahl der Arbeitnehmer während des Geschäftsjahrs nach Arbeitern und Angestellten;
+- 2. die im Posten § 231 Abs. 2 Z 6 lit. b sublit. aa oder in der entsprechenden Angabe gemäß § 238 Abs. 1 Z 13 enthaltenen Aufwendungen für Abfertigungen oder einen Hinweis, dass der Betrag nur mehr aus Leistungen an betriebliche Mitarbeitervorsorgekassen besteht;
 - 3. die Aufwendungen für Abfertigungen und Pensionen, getrennt nach solchen für Vorstandsmitglieder und leitende Angestellte gemäß § 80 Abs. 1 AktG 1965 und für andere Arbeitnehmer;
 - 4. die Bezüge der Mitglieder des Vorstands, des Aufsichtsrats oder ähnlicher Einrichtungen gesondert für jede Personengruppe, und zwar:
   - a) die für die Tätigkeit im Geschäftsjahr gewährten Gesamtbezüge (Gehälter, Gewinnbeteiligungen, Aufwandsentschädigungen, Versicherungsentgelte, Provisionen und Nebenleistungen jeder Art). In die Gesamtbezüge sind auch Bezüge einzurechnen, die nicht ausgezahlt, sondern in Ansprüche anderer Art umgewandelt oder zur Erhöhung anderer Ansprüche verwendet werden. Erhalten Mitglieder des Vorstands von verbundenen Unternehmen für ihre Tätigkeit für das Unternehmen oder für ihre Tätigkeit als gesetzliche Vertreter oder Angestellte des verbundenen Unternehmens Bezüge, so sind diese Bezüge gesondert anzugeben;
   - b) die Gesamtbezüge (Abfindungen, Ruhegehälter, Hinterbliebenenbezüge und Leistungen verwandter Art) der früheren Mitglieder der bezeichneten Organe und ihrer Hinterbliebenen; lit. a ist entsprechend anzuwenden.
   - 5. a) Anzahl und Aufteilung der insgesamt und der im Geschäftsjahr eingeräumten Optionen auf Arbeitnehmer und leitende Angestellte sowie auf die namentlich anzuführenden Organmitglieder; anzugeben sind die jeweils beziehbare Anzahl an Aktien sowie der Ausübungspreis oder die Grundlagen oder die Formel seiner Berechnung, die Laufzeit sowie zeitliche Ausübungsfenster, die Übertragbarkeit der Optionen, eine allfällige Behaltefrist für bezogene Aktien und die Art der Bedienung der Optionen;
   - b) Anzahl, Aufteilung und Ausübungspreis der im Geschäftsjahr ausgeübten Optionen auf Arbeitnehmer und leitende Angestellte sowie auf die namentlich anzuführenden Organmitglieder;
-  - c) bei börsenotierten Gesellschaften überdies den jeweiligen Schätzwert (allenfalls Bandbreite des Schätzwerts) der eingeräumten Optionen zum Bilanzstichtag sowie den Wert der im Geschäftsjahr ausgeübten Optionen zum Zeitpunkt der Ausübung.
-(2) Im Anhang sind alle im Geschäftsjahr tätigen Mitglieder des Vorstands und des Aufsichtsrats, auch wenn sie im Geschäftsjahr oder später ausgeschieden sind, mit dem Familiennamen und mindestens einem ausgeschriebenen Vornamen anzugeben. Der Vorsitzende des Aufsichtsrats, seine Stellvertreter und ein etwaiger Vorsitzender des Vorstands sind als solche zu bezeichnen.
+  - c) bei Gesellschaften nach § 189a Z 1 lit. a überdies den jeweiligen Schätzwert (allenfalls Bandbreite des Schätzwerts) der eingeräumten Optionen zum Bilanzstichtag sowie den Wert der im Geschäftsjahr ausgeübten Optionen zum Zeitpunkt der Ausübung.
+(2) Im Anhang einer großen oder mittelgroßen Gesellschaft sind alle im Geschäftsjahr tätigen Mitglieder des Vorstands und des Aufsichtsrats, auch wenn sie im Geschäftsjahr oder später ausgeschieden sind, mit dem Familiennamen und mindestens einem ausgeschriebenen Vornamen anzugeben. Der Vorsitzende des Aufsichtsrats, seine Stellvertreter und ein etwaiger Vorsitzender des Vorstands sind als solche zu bezeichnen.
 
 ## § 240
-<!-- {"label":"§ 240","id":"NOR12040488","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
+<!-- {"label":"§ 240","id":"NOR40167667","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
-**Pflichtangaben bei Aktiengesellschaften**
-§ 240. Im Anhang sind von Aktiengesellschaften auch Angaben zu machen über
-- 1. den auf jede Aktiengattung entfallenden Betrag des Grundkapitals, bei Nennbetragsaktien die Nennbeträge und die Zahl der Aktien jeden Nennbetrags, bei Stückaktien deren Zahl sowie, wenn mehrere Gattungen bestehen, die Zahl der Aktien jeder Gattung;
-- 2. den Bestand und den Zugang an Aktien, die ein Aktionär für Rechnung der Gesellschaft oder eines abhängigen oder eines Mehrheitsbesitz der Gesellschaft stehenden Unternehmens oder ein abhängiges oder im Mehrheitsbesitz der Gesellschaft stehendes Unternehmen als Gründer oder Zeichner oder in Ausübung eines bei einer bedingten Kapitalerhöhung eingeräumten Umtausch- oder Bezugsrechts übernommen hat; sind solche Aktien im Geschäftsjahr verwertet worden, so ist auch über die Verwertung unter angabe des Erlöses und der Verwendung des Erlöses zu berichten.
-- 3. den Bestand an eigenen Aktien der Gesellschaft, die sie, ein abhängiges oder im Mehrheitsbesitz der Gesellschaft stehendes Unternehmen oder eine andere Person für Rechnung der Gesellschaft oder eines abhängigen oder eines im Mehrheitsbesitz der Gesellschaft stehenden Unternehmens erworben oder als Pfand genommen hat; dabei sind die Zahl dieser Aktien, der auf sie entfallende Betrag des Grundkapitals sowie ihr Anteil am Grundkapital für erworbene Aktien ferner der Zeitpunkt des Erwerbs und die Gründe für den Erwerb anzugeben. Sind solche Aktien im Geschäftsjahr erworben oder veräußert worden, so ist auch über den Erwerb oder die Veräußerung unter Angabe der Zahl dieser Aktien, des auf sie entfallenden Betrags des Grundkapitals, des Anteils am Grundkapital und des Erwerbs- oder Veräußerungspreises sowie über die Verwendung des Erlöses zu berichten;
-- 4. Aktien, die aus einer bedingten Kapitalerhöhung oder einem genehmigten Kapital im Geschäftsjahr gezeichnet wurden;
-- 5. das genehmigte Kapital;
-- 6. die Zahl der Wandelschuldverschreibungen und vergleichbaren Wertpapiere unter Angabe der Rechte, die sie verbriefen;
-- 7. Genußrechte, Rechte aus Besserungsscheinen und ähnliche Rechte unter Angabe der Art und Zahl der jeweiligen Rechte sowie der im Geschäftsjahr neu entstandenen Rechte;
-- 8. den Betrag des unter den Verbindlichkeiten ausgewiesenen nachrangigen Kapitals;
-- 9. das Bestehen einer wechselseitigen Beteiligung (§ 228 Abs. 1) unter Angabe des beteiligten Unternehmens.
+**Anhangangaben für große Gesellschaften**
+§ 240. Große Gesellschaften haben im Anhang zusätzlich die Aufgliederung der Umsatzerlöse nach Tätigkeitsbereichen sowie nach geographisch bestimmten Märkten anzugeben, soweit sich, unter Berücksichtigung der Organisation des Verkaufs von Erzeugnissen und der Erbringung von Dienstleistungen, die Tätigkeitsbereiche und geographisch bestimmten Märkte untereinander erheblich unterscheiden. Die Umsatzerlöse brauchen jedoch nicht aufgegliedert zu werden, soweit die Aufgliederung nach vernünftiger unternehmerischer Beurteilung geeignet ist, dem Unternehmen einen erheblichen Nachteil zuzufügen; die Anwendung dieser Ausnahmeregelung ist im Anhang zu erwähnen.
 
 ## § 241
-<!-- {"label":"§ 241","id":"NOR40137583","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 241","id":"NOR40167668","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
-**Unterlassen von Angaben**
-§ 241. (1) Die Berichterstattung kann ausnahmsweise unterbleiben, soweit es die nationale Sicherheit des Bundes oder das wirtschaftliche Wohl des Bundes, der Länder, der Gemeinden oder Gemeindeverbände erfordert.
-(2) Die Angaben gemäß § 238 Z 2 können unterbleiben, soweit sie
-- 1. für die Darstellung der Vermögens-, Finanz- und Ertragslage des Unternehmens von untergeordneter Bedeutung sind oder
-- 2. nach vernünftiger unternehmerischer Beurteilung geeignet sind, dem Unternehmen oder dem anderen Unternehmen einen erheblichen Nachteil zuzufügen.
-Die Angabe des Eigenkapitals und des Jahresergebnisses kann unterbleiben, wenn das Unternehmen, über das gemäß § 238 Z 2 zu berichten ist, seinen Jahresabschluß nicht offenzulegen hat und das berichtende Unternehmen weniger als die Hälfte der Anteile besitzt. Die Anwendung der Ausnahmeregelung gemäß Z 2 ist im Anhang anzugeben.
-(3) Bei der Berichterstattung gemäß § 238 Z 3 brauchen Einzelheiten nicht angegeben zu werden, soweit die Angaben nach vernünftiger kaufmännischer Beurteilung geeignet sind, dem Unternehmen oder einem verbundenen Unternehmen einen erheblichen Nachteil zuzufügen. Die Anwendung der Ausnahmeregelung ist im Anhang anzugeben.
-(4) Betrifft die Aufschlüsselung gemäß § 239 Abs. 1 Z 3 und 4 weniger als drei Personen, so kann sie außer in den Fällen des § 243b Abs. 2 Z 3 unterbleiben.
+**Pflichtangaben bei Aktiengesellschaften**
+§ 241. Im Anhang von großen oder mittelgroßen Aktiengesellschaften sind auch Angaben zu machen über
+- 1. den auf jede Aktiengattung entfallenden Betrag des Grundkapitals, bei Nennbetragsaktien die Nennbeträge und die Zahl der Aktien jedes Nennbetrags, bei Stückaktien deren Zahl sowie, wenn mehrere Gattungen bestehen, die Zahl der Aktien jeder Gattung;
+- 2. den Bestand und den Zugang an Aktien, die ein Aktionär für Rechnung der Gesellschaft oder eines verbundenen Unternehmens oder ein verbundenes Unternehmen als Gründer oder Zeichner oder in Ausübung eines bei einer bedingten Kapitalerhöhung eingeräumten Umtausch- oder Bezugsrechts übernommen hat; sind solche Aktien im Geschäftsjahr verwertet worden, so ist auch über die Verwertung unter Angabe des Erlöses und der Verwendung des Erlöses zu berichten;
+- 3. Aktien, die aus einer bedingten Kapitalerhöhung oder einem genehmigten Kapital im Geschäftsjahr gezeichnet wurden;
+- 4. das genehmigte Kapital;
+- 5. den Betrag des unter den Verbindlichkeiten ausgewiesenen nachrangigen Kapitals;
+- 6. das Bestehen einer wechselseitigen Beteiligung (§ 189a Z 2) unter Angabe des beteiligten Unternehmens.
 
 ## § 242
-<!-- {"label":"§ 242","id":"NOR40098005","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
+<!-- {"label":"§ 242","id":"NOR40181524","since":"2015-07-20","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **Größenabhängige Erleichterung**
 § 242. (1) Die Angaben nach § 237 Z 9 können bei kleinen und mittelgroßen Aktiengesellschaften (§ 221 Abs. 1 und 2) sowie mittelgroßen Gesellschaften mit beschränkter Haftung (§ 221 Abs. 2) unterbleiben. Die Angaben nach § 237 Z 8a können bei den genannten Gesellschaften auf Art und Zweck der Geschäfte beschränkt werden, jene nach § 237 Z 8b bei mittelgroßen Gesellschaften mit beschränkter Haftung (§ 221 Abs. 2) und jene nach § 237 Z 14 bei kleinen Aktiengesellschaften (§ 221 Abs. 1) unterbleiben. Bei kleinen und mittelgroßen Aktiengesellschaften (§ 221 Abs. 1 und 2) können die Angaben nach § 237 Z 8b auf diejenigen Geschäfte beschränkt werden, die direkt oder indirekt zwischen der Gesellschaft und ihren Hauptgesellschaftern oder der Gesellschaft und den Mitgliedern des Vorstands oder des Aufsichtsrats geschlossen werden. Als Hauptgesellschafter gilt, wer direkt oder indirekt in Höhe von zumindest 10 von Hundert am Kapital der Gesellschaft beteiligt ist.
 (2) Kleine Gesellschaften mit beschränkter Haftung (§ 221 Abs. 1) brauchen in ihrem Anhang nur die Angaben gemäß § 222 Abs. 2, § 223 Abs. 1 bis 3 sowie Abs. 5, § 225 Abs. 1, § 226 Abs. 1, § 230 Abs. 2, § 236, § 237 Z 2 bis 4, 10 und 12, § 237a Abs. 1 Z 2, § 238 Z 2, § 239 Abs. 1 Z 1 und 2 und Abs. 2 sowie § 241 Abs. 2 letzter Satz aufzunehmen; die Angaben gemäß § 237 Z 1 sind zusammengefasst für alle betroffenen Posten zu machen. Auf schriftliches Verlangen einer Minderheit, deren Anteile den zehnten Teil des Nennkapitals oder den anteiligen Betrag von 1 400 000 Euro erreichen, ist ein vollständiger Anhang zu erstellen. Dieses Verlangen muss vor Ablauf des Geschäftsjahrs bei der Gesellschaft einlangen.
 
 ## § 243
-<!-- {"label":"§ 243","id":"NOR40061603","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
+<!-- {"label":"§ 243","id":"NOR40167670","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Lagebericht**
 § 243. (1) Im Lagebericht sind der Geschäftsverlauf, einschließlich des Geschäftsergebnisses, und die Lage des Unternehmens so darzustellen, dass ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage vermittelt wird, und die wesentlichen Risiken und Ungewissheiten, denen das Unternehmen ausgesetzt ist, zu beschreiben.
 (2) Der Lagebericht hat eine ausgewogene und umfassende, dem Umfang und der Komplexität der Geschäftstätigkeit angemessene Analyse des Geschäftsverlaufs, einschließlich des Geschäftsergebnisses, und der Lage des Unternehmens zu enthalten. Abhängig von der Größe des Unternehmens und von der Komplexität des Geschäftsbetriebs hat die Analyse auf die für die jeweilige Geschäftstätigkeit wichtigsten finanziellen Leistungsindikatoren einzugehen und sie unter Bezugnahme auf die im Jahresabschluss ausgewiesenen Beträge und Angaben zu erläutern.
 (3) Der Lagebericht hat auch einzugehen auf
-- 1. Vorgänge von besonderer Bedeutung, die nach dem Schluss des Geschäftsjahrs eingetreten sind;
-- 2. die voraussichtliche Entwicklung des Unternehmens;
-- 3. den Bereich Forschung und Entwicklung;
+- 1. die voraussichtliche Entwicklung des Unternehmens;
+- 2. Tätigkeiten im Bereich Forschung und Entwicklung;
+- 3. den Bestand an eigenen Anteilen der Gesellschaft, die sie, ein verbundenes Unternehmen oder eine andere Person für Rechnung der Gesellschaft oder eines verbundenen Unternehmens erworben oder als Pfand genommen hat; dabei sind die Zahl dieser Anteile, der auf sie entfallende Betrag des Grundkapitals sowie ihr Anteil am Grundkapital, für erworbene Anteile ferner der Zeitpunkt des Erwerbs und die Gründe für den Erwerb anzugeben. Sind solche Anteile im Geschäftsjahr erworben oder veräußert worden, so ist auch über den Erwerb oder die Veräußerung unter Angabe der Zahl dieser Anteile, des auf sie entfallenden Betrags des Grundkapitals, des Anteils am Grundkapital und des Erwerbs- oder Veräußerungspreises sowie über die Verwendung des Erlöses zu berichten;
 - 4. bestehende Zweigniederlassungen der Gesellschaft;
-- 5. die Verwendung von Finanzinstrumenten, sofern dies für die Beurteilung der Vermögens-, Finanz- und Ertragslage von Bedeutung ist; diesfalls sind anzugeben
+- 5. die Verwendung von Finanzinstrumenten, sofern dies für die Beurteilung der Vermögens-, Finanz- und Ertragslage wesentlich ist; diesfalls sind anzugeben
   - a) die Risikomanagementziele und methoden, einschließlich der Methoden zur Absicherung aller wichtigen Arten geplanter Transaktionen, die im Rahmen der Bilanzierung von Sicherungsgeschäften angewandt werden, und
   - b) bestehende Preisänderungs-, Ausfall-, Liquiditäts- und Cashflow-Risiken.
 (4) Kleine Gesellschaften mit beschränkter Haftung (§ 221 Abs. 1) brauchen den Lagebericht nicht aufzustellen.
 (5) Für große Kapitalgesellschaften umfasst die Analyse nach Abs. 2 letzter Satz auch die wichtigsten nichtfinanziellen Leistungsindikatoren, einschließlich Informationen über Umwelt- und Arbeitnehmerbelange. Abs. 3 bleibt unberührt.
 
 ## § 243a
-<!-- {"label":"§ 243a","id":"NOR40098006","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
+<!-- {"label":"§ 243a","id":"NOR40167671","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 § 243a. (1) Eine Aktiengesellschaft, deren Aktien zum Handel auf einem geregelten Markt im Sinn des § 1 Abs. 2 BörseG zugelassen sind oder die ausschließlich andere Wertpapiere als Aktien auf einem solchen Markt emittiert und deren Aktien mit Wissen der Gesellschaft über ein multilaterales Handelssystem im Sinn des § 1 Z 9 WAG 2007 gehandelt werden, hat im Lagebericht überdies anzugeben:
 - 1. die Zusammensetzung des Kapitals einschließlich der Aktien, die nicht auf einem geregelten Markt im Sinne des § 1 Abs. 2 BörseG gehandelt werden, sowie gegebenenfalls die Angabe der verschiedenen Aktiengattungen und zu jeder Aktiengattung die Angabe der mit dieser Gattung verbundenen Rechte und Pflichten sowie des Anteils dieser Gattung am Gesellschaftskapital;
@@ -1720,7 +1678,7 @@ Die Angabe des Eigenkapitals und des Jahresergebnisses kann unterbleiben, wenn d
 - 7. die sich nicht unmittelbar aus dem Gesetz ergebenden Befugnisse der Mitglieder des Vorstands, insbesondere hinsichtlich der Möglichkeit, Aktien auszugeben oder zurückzukaufen;
 - 8. alle bedeutenden Vereinbarungen, an denen die Gesellschaft beteiligt ist und die bei einem Kontrollwechsel in der Gesellschaft infolge eines Übernahmeangebots wirksam werden, sich ändern oder enden, sowie ihre Wirkungen; ausgenommen hiervon sind Vereinbarungen, deren Bekanntmachung der Gesellschaft erheblich schaden würde, es sei denn, die Gesellschaft ist zur Bekanntgabe derartiger Informationen aufgrund anderer Rechtsvorschriften ausdrücklich verpflichtet;
 - 9. Bestand und wesentlicher Inhalt von Entschädigungsvereinbarungen zwischen der Gesellschaft und ihren Vorstands- und Aufsichtsratsmitgliedern oder Arbeitnehmern für den Fall eines öffentlichen Übernahmeangebots.
-(2) Eine Gesellschaft, deren Aktien oder andere von ihr ausgegebene Wertpapiere zum Handel auf einem geregelten Markt im Sinn des § 1 Abs. 2 BörseG zugelassen sind, hat im Lagebericht darüber hinaus die wichtigsten Merkmale des internen Kontroll- und des Risikomanagementsystems im Hinblick auf den Rechnungslegungsprozess zu beschreiben.
+(2) Eine Gesellschaft nach § 189a Z 1 lit. a hat im Lagebericht darüber hinaus die wichtigsten Merkmale des internen Kontroll- und des Risikomanagementsystems im Hinblick auf den Rechnungslegungsprozess zu beschreiben.
 
 ## § 243b
 <!-- {"label":"§ 243b","id":"NOR40137584","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
@@ -1736,8 +1694,30 @@ Die Angabe des Eigenkapitals und des Jahresergebnisses kann unterbleiben, wenn d
 - 2. welche Maßnahmen zur Förderung von Frauen im Vorstand, im Aufsichtsrat und in leitenden Stellungen (§ 80 AktG) der Gesellschaft gesetzt wurden;
 - 3. die Gesamtbezüge der einzelnen Vorstandsmitglieder (§ 239 Abs. 1 Z 4 lit. a) und die Grundsätze der Vergütungspolitik.
 
+## § 243c
+<!-- {"label":"§ 243c","id":"NOR40167672","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
+
+**Bericht über Zahlungen an staatliche Stellen**
+§ 243c. (1) Große Gesellschaften und Unternehmen von öffentlichem Interesse, die in der mineralgewinnenden Industrie oder auf dem Gebiet des Holzeinschlags in Primärwäldern tätig sind, haben jährlich einen Bericht über Zahlungen an staatliche Stellen zu erstellen. Gesellschaften, bei denen die Zahlungen an staatliche Stellen im konsolidierten Bericht eines Mutterunternehmens mit Sitz in einem Mitgliedstaat der Europäischen Union oder einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum enthalten sind, der nach den Anforderungen des Art. 44 der Bilanz-Richtlinie erstellt und offengelegt wurde, sind davon befreit, wenn sie im Anhang des Jahresabschlusses angeben, bei welchem Unternehmen sie in den konsolidierten Bericht einbezogen sind und wo dieser erhältlich ist.
+(2) Als Tätigkeit in der mineralgewinnenden Industrie ist eine Tätigkeit auf dem Gebiet der Exploration, Prospektion, Entdeckung, Weiterentwicklung und Gewinnung von Mineralien, Erdöl- oder Erdgasvorkommen oder anderen Stoffen in den Wirtschaftszweigen zu verstehen, die in Abschnitt B Abteilungen 05 bis 08 von Anhang I der Verordnung (EG) Nr. 1893/2006 des Europäischen Parlaments und des Rates vom 20. Dezember 2006 zur Aufstellung der statistischen Systematik der Wirtschaftszweige NACE Revision 2 und zur Änderung der Verordnung (EWG) Nr. 3037/90 des Rates sowie einiger Verordnungen der EG über bestimmte Bereiche der Statistik, ABl. Nr. L 393 vom 30. 12. 2006 S. 1, aufgeführt sind. Primärwälder sind natürlich regenerierte Wälder mit einheimischen Arten, in denen es keine deutlich sichtbaren Anzeichen für menschliche Eingriffe gibt und die ökologischen Prozesse nicht wesentlich gestört sind.
+(3) Im Bericht sind Geld- und Sachleistungen auszuweisen, die für die Tätigkeit in der mineralgewinnenden Industrie oder auf dem Gebiet des Holzeinschlags in Primärwäldern an eine staatliche Stelle je Geschäftsjahr geleistet werden. Staatliche Stellen sind nationale, regionale oder lokale staatliche Behörden oder von solchen kontrollierte Abteilungen, Agenturen oder im Sinn des § 244 beherrschte Unternehmen. Es ist der Gesamtwert der Leistungen im Geschäftsjahr je staatlicher Stelle anzugeben und zusätzlich aufzugliedern, welcher Gesamtbetrag jeweils entfällt auf
+- 1. Produktionszahlungsansprüche,
+- 2. Steuern, die auf die Erträge, die Produktion oder die Gewinne von Unternehmen erhoben werden, ausgenommen Steuern, die auf den Verbrauch erhoben werden (wie etwa Umsatzsteuern), Lohnsteuern oder vom Umsatz abhängige Steuern,
+- 3. Nutzungsentgelte,
+- 4. Dividenden,
+- 5. Unterzeichnungs-, Entdeckungs- und Produktionsboni,
+- 6. Lizenz-, Miet- und Zugangsgebühren sowie sonstige Gegenleistungen für Lizenzen und/oder Konzessionen und
+- 7. Beiträge für die Verbesserung der Infrastruktur.
+(4) Wenn die Leistungen für ein bestimmtes Projekt gewidmet sind, ist anzugeben, welcher Teil der gemäß Abs. 3 anzugebenden Beträge auf das Projekt entfällt. Zusätzlich ist der Gesamtwert der Leistungen für das Projekt anzugeben. Als Projekt ist die Gesamtheit der operativen Tätigkeiten anzusehen, die sich nach einer einzigen Vereinbarung oder nach mehreren inhaltlich miteinander verbundenen Vereinbarungen richten, welche die Grundlage für die Leistungen nach Abs. 3 bildet oder bilden.
+(5) Leistungen, deren Gegenwert im Geschäftsjahr unter 100.000 Euro liegt, müssen nicht ausgewiesen werden. Im Falle einer bestehenden Vereinbarung über regelmäßige Leistungen ist auf den Gesamtbetrag der verbundenen regelmäßigen Leistungen im Berichtszeitraum abzustellen. Wenn bei einer Aufgliederung nach Art der Leistung und nach Projekten einzelne Leistungen wegen Unterschreitens der Grenze von 100.000 Euro nicht ausgewiesen werden, sodass die Summe der aufgegliederten Einzelleistungen den anzugebenden Gesamtbetrag nicht erreicht, so ist gesondert auf die Inanspruchnahme dieser Erleichterung hinzuweisen. Hat eine zur Erstellung eines Berichts verpflichtete Gesellschaft in einem Berichtszeitraum an keine staatliche Stelle berichtspflichtige Zahlungen geleistet, so hat sie im Bericht nur anzugeben, dass eine Geschäftstätigkeit in der mineralgewinnenden Industrie oder auf dem Gebiet des Holzeinschlags in Primärwäldern ausgeübt wurde, ohne dass berichtspflichtige Zahlungen geleistet wurden.
+(6) Bei der Angabe der Leistungen wird auf den Inhalt der betreffenden Zahlung oder Tätigkeit und nicht auf deren Form Bezug genommen. Zahlungen und Tätigkeiten dürfen nicht künstlich mit dem Ziel aufgeteilt oder zusammengefasst werden, die Anwendung dieser Bestimmung zu umgehen. Soweit Sachleistungen erbracht werden, sind ihr Wert und, wenn möglich, ihr Umfang anzugeben. Ergänzende Erläuterungen sind beizufügen, um darzulegen, wie ihr Wert festgelegt worden ist.
+(7) Ist eine staatliche Stelle stimmberechtigter Anteilsinhaber der Gesellschaft, so müssen gezahlte Dividenden oder Gewinnanteile nur berücksichtigt werden, wenn sie
+- 1. nicht unter denselben Bedingungen wie an andere Anteilsinhaber mit vergleichbaren Anteilen gleicher Gattung gezahlt wurden oder
+- 2. anstelle von Produktionsrechten oder Nutzungsentgelten gezahlt wurden.
+(8) Unternehmen, die einen Bericht nach gleichwertigen Berichtspflichten eines Drittlands erstellen und gemäß § 277 offenlegen, sind von der Erstellung eines Berichts nach Abs. 1 ausgenommen. Ob die Berichtspflichten eines Drittlands gleichwertig sind, ist nach den aufgrund des Art. 47 der Bilanz-Richtlinie ergangenen Durchführungsrechtsakten zu beurteilen.
+
 ## § 244
-<!-- {"label":"§ 244","id":"NOR40167673","since":"2015-01-14","amended_by":"BGBl. I Nr. 22/2015"} -->
+<!-- {"label":"§ 244","id":"NOR40181525","since":"2015-07-20","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **DRITTER ABSCHNITT**
 **Konzernabschluss, Konzernlagebericht, konsolidierter Corporate Governance-Bericht und konsolidierter Bericht über Zahlungen an staatliche Stellen**
@@ -1759,40 +1739,53 @@ Die Angabe des Eigenkapitals und des Jahresergebnisses kann unterbleiben, wenn d
 (7) Bei Meinungsverschiedenheiten über das Vorliegen einer Verpflichtung zur Aufstellung des Konzernabschlusses und des Konzernlageberichts entscheidet der für den Sitz des Unternehmens zuständige, zur Ausübung der Gerichtsbarkeit in Handelssachen berufene Gerichtshof erster Instanz im Verfahren außer Streitsachen. Vom Mutter- als auch vom Tochterunternehmen sind antragsberechtigt: jedes Vorstands- und Aufsichtsratsmitglied, der Abschlußprüfer und eine Minderheit, deren Anteile den zwanzigsten Teil des Nennkapitals oder den anteiligen Betrag von 700 000 Euro erreichen. Diese Regelung gilt sinngemäß für unternehmerisch tätige eingetragene Personengesellschaften.
 
 ## § 245
-<!-- {"label":"§ 245","id":"NOR40091675","since":"2007-12-15","amended_by":"BGBl. I Nr. 72/2007"} -->
+<!-- {"label":"§ 245","id":"NOR40167679","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Befreiende Konzernabschlüsse und Konzernlageberichte**
-§ 245. (1) Tochterunternehmen, die in Österreich ihren Sitz haben und in einen Konzernabschluß samt Konzernlagebericht einbezogen sind, der nach österreichischen oder diesen gleichwertigen ausländischen Vorschriften aufgestellt und geprüft worden ist, haben nur dann einen Teilkonzernabschluß aufzustellen, wenn dies spätestens sechs Monate vor Ablauf des Konzerngeschäftsjahres vom Aufsichtsrat oder von einer Minderheit, deren Anteile den zehnten Teil des Nennkapitals oder den anteiligen Betrag von 1 400 000 Euro erreichen, verlangt wird; ist eine inländische Tochtergesellschaft nur in einen ausländischen Konzernabschluß einbezogen, so können Anteilsberechtigte, die über den zwanzigsten Teil des Nennkapitals oder den Nennbetrag von anteiligen Betrag von 700 000 Euro verfügen, das Verlangen stellen.
-(2) Ist nach ausländischem Recht ein Zwischenabschluß im Sinne des § 252 Abs. 2 nicht aufzustellen, so ist dennoch der ausländische Konzernabschluß gleichwertig, wenn der Abschlußstichtag um höchstens drei Monate vor dem Stichtag des Konzernabschlusses liegt.
-(3) Bei Wegfall der Befreiung gemäß Abs. 1 gilt § 246 Abs. 2 sinngemäß.
-(4) Der Bundesminister für Justiz wird ermächtigt, durch Verordnung festzustellen, ob die in einem anderen Staat geltenden Vorschriften für die Konzernabschlüsse und Konzernlageberichte gleichwertig sind, welche Voraussetzungen im Ausland aufgestellte Konzernabschlüsse und Konzernlageberichte erfüllen müssen und wie die Befähigung von Abschlußprüfern beschaffen sein muß, damit der Konzernabschluß nach Abs. 1 gleichwertig ist. Erforderlichenfalls sind zusätzliche Angaben und Erläuterungen zum Konzernabschluß vorzuschreiben, um die Gleichwertigkeit dieser Konzernabschlüsse und Konzernlageberichte mit solchen nach diesem Gesetz herzustellen.
-(5) Die Befreiung nach Abs. 1 darf nicht in Anspruch genommen werden, wenn von dem zu befreienden Tochterunternehmen Aktien oder andere von ihm ausgegebene Wertpapiere an einem geregelten Markt im Sinne des § 1 Abs. 2 BörseG oder an einem anerkannten, für das Publikum offenen, ordnungsgemäß funktionierenden Wertpapiermarkt in einem Vollmitgliedstaat der OECD zum Handel zugelassen sind.
+§ 245. (1) Ein Mutterunternehmen (§ 189a Z 6), das österreichischem Recht unterliegt, braucht bei Erfüllung der Voraussetzungen des Abs. 2 keinen Teilkonzernabschluss samt Konzernlagebericht aufzustellen (befreites Unternehmen), wenn es in den Konzernabschluss eines übergeordneten Mutterunternehmens (befreiender Konzernabschluss) einbezogen ist und
+- 1. das übergeordnete Mutterunternehmen dem Recht eines Mitgliedstaats der Europäischen Union oder eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum unterliegt und entweder
+  - a. sämtliche Anteile am befreiten Unternehmen besitzt oder
+  - b. mindestens 90% der Anteile am befreiten Unternehmen besitzt und die anderen Anteilsinhaber der Befreiung zugestimmt haben oder
+  - c. weder der Aufsichtsrat noch eine qualifizierte Minderheit, deren Anteile 10% des Nennkapitals oder den anteiligen Betrag von 1 400 000 Euro erreichen, spätestens sechs Monate vor dem Ablauf des Konzerngeschäftsjahrs die Aufstellung des Teilkonzernabschlusses verlangen oder
+- 2. das übergeordnete Mutterunternehmen nicht dem Recht eines Mitgliedstaats der Europäischen Union oder eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum unterliegt und weder der Aufsichtsrat noch eine qualifizierte Minderheit, deren Anteile 5% des Nennkapitals oder den anteiligen Betrag von 700 000 Euro erreichen, spätestens sechs Monate vor dem Ablauf des Konzerngeschäftsjahres die Aufstellung des Teilkonzernabschlusses verlangen.
+(2) Der Konzernabschluss und der Konzernlagebericht des übergeordneten Mutterunternehmens haben nur befreiende Wirkung nach Abs. 1, wenn alle nachstehenden Voraussetzungen erfüllt sind:
+- 1. das befreite Unternehmen sowie alle seine Tochterunternehmen sind unbeschadet des § 249 in den befreienden Konzernabschluss einbezogen;
+- 2. Konzernabschluss und Konzernlagebericht wurden nach dem für das übergeordnete Mutterunternehmen maßgeblichen Recht im Einklang mit der Bilanz-Richtlinie oder nach den gemäß der Verordnung (EG) Nr. 1606/2002 angenommenen internationalen Rechnungslegungsstandards aufgestellt; im Fall des Abs. 1 Z 2 reicht es aus, wenn Konzernabschluss und Konzernlagebericht den nach der Bilanz-Richlinie erstellten Unterlagen oder internationalen Rechnungslegungsstandards, die gemäß der Verordnung (EG) Nr. 1569/2007 der Kommission über die Einrichtung eines Mechanismus zur Festlegung der Gleichwertigkeit der von Drittstaatemittenten angewandten Rechnungslegungsgrundsätze gemäß den Richtlinien 2003/71/EG und 2004/109/EG ABl. Nr. L 340 vom 22. 12. 2007 S. 66, festgelegt wurden, gleichwertig sind;
+- 3. der befreiende Konzernabschluss eines übergeordneten Mutterunternehmens nach Abs. 1 Z 2 wurde von einem nach dem anzuwendenden Recht zugelassenen Abschlussprüfer geprüft;
+- 4. der Anhang des Jahresabschlusses des befreiten Unternehmens enthält Angaben über den Namen und den Sitz des übergeordneten Mutterunternehmens, das den befreienden Konzernabschluss aufstellt, sowie einen Hinweis auf die Befreiung von der Verpflichtung, einen Konzernabschluss und einen Konzernlagebericht aufzustellen;
+- 5. der befreiende Konzernabschluss und der Konzernlagebericht des übergeordneten Mutterunternehmens werden unverzüglich in deutscher Sprache oder in einer in internationalen Finanzkreisen gebräuchlichen Sprache beim Firmenbuchgericht offengelegt (§ 280 Abs. 2) und dem Aufsichtsrat sowie der nächsten ordentlichen Hauptversammlung (Generalversammlung) vorgelegt.
+(3) Die Befreiung nach Abs. 1 darf nicht in Anspruch genommen werden, wenn das befreite Unternehmen eine Gesellschaft im Sinn des § 189a Abs. 1 lit. a ist.
 
 ## § 245a
-<!-- {"label":"§ 245a","id":"NOR40098008","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
+<!-- {"label":"§ 245a","id":"NOR40167680","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Konzernabschlüsse nach international anerkannten Rechnungslegungsgrundsätzen**
-§ 245a. (1) Ein Mutterunternehmen, das nach Art. 4 der Verordnung (EG) Nr. 1606/2002 betreffend die Anwendung internationaler Rechnungslegungsstandards dazu verpflichtet ist, den Konzernabschluss nach den internationalen Rechnungslegungsstandards aufzustellen, die nach Art. 3 der Verordnung übernommen wurden, hat dabei § 193 Abs. 4 zweiter Halbsatz und § 194 sowie von den Vorschriften des zweiten bis neunten Titels § 247 Abs. 3, § 265 Abs. 2 bis 4, § 266 Z 2a, 4, 5, 7 und 11 sowie § 267 anzuwenden.
+§ 245a. (1) Ein Mutterunternehmen, das nach Art. 4 der Verordnung (EG) Nr. 1606/2002 betreffend die Anwendung internationaler Rechnungslegungsstandards dazu verpflichtet ist, den Konzernabschluss nach den internationalen Rechnungslegungsstandards aufzustellen, die nach Art. 3 der Verordnung übernommen wurden, hat dabei § 193 Abs. 4 zweiter Halbsatz und § 194 sowie von den Vorschriften des zweiten bis neunten Titels § 247 Abs. 3, § 265 Abs. 2 bis 4, § 267 und § 267a anzuwenden; der Konzernanhang ist außerdem um die Angaben nach § 237 Abs. 1 Z 6 in Verbindung mit § 266 Z 4, § 237 Abs. 1 Z 3 und § 239 Abs. 1 Z 4 in Verbindung mit § 266 Z 2 sowie § 238 Abs. 1 Z 10 und Z 18 zu ergänzen.
 (2) Ein Mutterunternehmen, das nicht unter Abs. 1 fällt, kann den Konzernabschluss nach den Rechnungslegungsvorschriften in Abs. 1 aufstellen.
 (3) Ein Mutterunternehmen, das einen Konzernabschluss nach den in Abs. 1 bezeichneten Rechnungslegungsstandards aufstellt, hat bei der Offenlegung ausdrücklich darauf hinzuweisen, dass es sich um einen nach den in Abs. 1 bezeichneten Rechnungslegungsstandards aufgestellten Konzernabschluss und Konzernlagebericht handelt.
 
 ## § 246
-<!-- {"label":"§ 246","id":"NOR40098009","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
+<!-- {"label":"§ 246","id":"NOR40167681","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Größenabhängige Befreiungen**
 § 246. (1) Ein Mutterunternehmen ist von der Pflicht, einen Konzernabschluß und einen Konzernlagebericht aufzustellen, befreit, wenn
 - 1. am Abschlußstichtag seines Jahresabschlusses und am vorhergehenden Abschlußstichtag
 mindestens zwei der drei nachstehenden Merkmale zutreffen:
-  - a) Die Bilanzsummen in den Bilanzen des Mutterunternehmens und der Tochterunternehmen, die in den Konzernabschluß einzubeziehen wären, übersteigen insgesamt nicht 21 Millionen Euro.
-  - b) Die Umsatzerlöse des Mutterunternehmens und der Tochterunternehmen, die in den Konzernabschluß einzubeziehen wären, übersteigen in den zwölf Monaten vor dem Abschlußstichtag insgesamt nicht 42 Millionen Euro.
+  - a) Die Bilanzsummen in den Bilanzen des Mutterunternehmens und der Tochterunternehmen, die in den Konzernabschluß einzubeziehen wären, übersteigen insgesamt nicht 24 Millionen Euro (Anm. 1).
+  - b) Die Umsatzerlöse des Mutterunternehmens und der Tochterunternehmen, die in den Konzernabschluß einzubeziehen wären, übersteigen in den zwölf Monaten vor dem Abschlußstichtag insgesamt nicht 48 Millionen Euro (Anm. 2).
   - c) Das Mutterunternehmen und die Tochterunternehmen, die in den Konzernabschluß einzubeziehen wären, haben in den zwölf Monaten vor dem Abschlußstichtag im Jahresdurchschnitt nicht mehr als 250 Arbeitnehmer beschäftigt; oder
 - 2. am Abschlußstichtag eines von ihm aufzustellenden Konzernabschlusses und am vorhergehenden Abschlußstichtag mindestens zwei der drei nachstehenden Merkmale zutreffen:
-  - a) Die Bilanzsumme übersteigt nicht 17,5 Millionen Euro.
-  - b) Die Umsatzerlöse in den zwölf Monaten vor dem Abschlußstichtag übersteigen nicht 35 Millionen Euro.
+  - a) Die Bilanzsumme übersteigt nicht 20 Millionen Euro (Anm. 3).
+  - b) Die Umsatzerlöse in den zwölf Monaten vor dem Abschlußstichtag übersteigen nicht 40 Millionen Euro (Anm. 4).
   - c) Das Mutterunternehmen und die in den Konzernabschluß einbezogenen Tochterunternehmen haben in den zwölf Monaten vor dem Abschlußstichtag im Jahresdurchschnitt nicht mehr als 250 Arbeitnehmer beschäftigt.
 (2) Die Rechtsfolgen der Merkmale gemäß Abs. 1 Z 1 und 2 treten, wenn diese Merkmale an den Abschlußstichtagen von zwei aufeinanderfolgenden Geschäftsjahren zutreffen, ab dem folgenden Geschäftsjahr ein.
-(3) Abs. 1 ist nicht anzuwenden, wenn am Abschlussstichtag Aktien oder andere von dem Mutterunternehmen oder einem in den Konzernabschluss des Mutterunternehmens einbezogenen Tochterunternehmen ausgegebene Wertpapiere an einem geregelten Markt im Sinne des § 1 Abs. 2 BörseG oder an einem anerkannten, für das Publikum offenen, ordnungsgemäß funktionierenden Wertpapiermarkt in einem Vollmitgliedstaat der OECD zum Handel zugelassen sind.
+(3) Abs. 1 ist nicht anzuwenden, wenn eines der verbundenen Unternehmen ein Unternehmen von öffentlichem Interesse (§ 189a Z 1) ist.
 (4) § 221 Abs. 7 gilt sinngemäß für die in Abs. 1 Z 1 und 2 angeführten Merkmale.
+(___________________
+Anm. 1: gemäß BGBl. II Nr. 318/2024 ab 2024: 30 Millionen Euro
+Anm. 2: gemäß BGBl. II Nr. 318/2024 ab 2024: 60 Millionen Euro
+Anm. 3: gemäß BGBl. II Nr. 318/2024 ab 2024: 25 Millionen Euro
+Anm. 4: gemäß BGBl. II Nr. 318/2024 ab 2024: 50 Millionen Euro)
 
 ## § 247
 <!-- {"label":"§ 247","id":"NOR40061607","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
@@ -1806,31 +1799,32 @@ mindestens zwei der drei nachstehenden Merkmale zutreffen:
 (3) Die Tochterunternehmen haben dem Mutterunternehmen ihre Jahresabschlüsse, Lageberichte, Konzernabschlüsse, Konzernlageberichte und, wenn eine Prüfung des Jahresabschlusses oder des Konzernabschlusses stattgefunden hat, die Prüfungsberichte sowie, wenn ein Zwischenabschluß aufzustellen ist, einen auf den Stichtag des Konzernabschlusses aufgestellten Abschluß unverzüglich einzureichen. Das Mutterunternehmen kann von jedem Tochterunternehmen alle Aufklärungen und Nachweise verlangen, welche die Aufstellung des Konzernabschlusses und des Konzernlageberichts erfordert.
 
 ## § 249
-<!-- {"label":"§ 249","id":"NOR40114066","since":"2010-01-01","amended_by":"BGBl. I Nr. 140/2009"} -->
+<!-- {"label":"§ 249","id":"NOR40167682","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Verzicht auf die Einbeziehung**
-§ 249. (1) Ein Tochterunternehmen braucht in den Konzernabschluß nicht einbezogen zu werden, wenn
-- 1. erhebliche und andauernde Beschränkungen die Ausübung der Rechte des Mutterunternehmens in bezug auf das Vermögen oder die Geschäftsführung dieses Unternehmens nachhaltig beeinträchtigen oder
-- 2. die für die Aufstellung des Konzernabschlusses erforderlichen Angaben nicht ohne unverhältnismäßige Verzögerungen oder ohne unverhältnismäßig hohe Kosten zu erhalten sind, wobei auf die Größe des Unternehmens Bedacht zu nehmen ist.
-(2) Ein Tochterunternehmen braucht in den Konzernabschluß nicht einbezogen zu werden, wenn es für die Verpflichtung, ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage des Konzerns zu vermitteln, von untergeordneter Bedeutung ist. Entsprechen mehrere Tochterunternehmen diesen Voraussetzungen, so sind diese Unternehmen in den Konzernabschluß einzubeziehen, wenn sie zusammen nicht von untergeordneter Bedeutung sind. Für ein Mutterunternehmen, das ausschließlich Tochterunternehmen hat, die für sich und zusammengenommen von untergeordneter Bedeutung sind, entfällt die Pflicht zur Aufstellung eines Konzernabschlusses und Konzernlageberichts.
-(3) Die Anwendung der Abs. 1 und 2 ist im Konzernanhang, falls kein Konzernanhang aufzustellen ist, im Anhang des Jahresabschlusses der Muttergesellschaft anzugeben und zu begründen.
+§ 249. (1) Ein Tochterunternehmen braucht in den Konzernabschluss nicht einbezogen zu werden, wenn
+- 1. die für die Aufstellung des Konzernabschlusses erforderlichen Angaben nicht ohne unverhältnismäßige Verzögerungen oder ohne unverhältnismäßig hohe Kosten zu erhalten sind, wobei auf die Größe des Unternehmens Bedacht zu nehmen ist; oder
+- 2. die Anteile an dem Tochterunternehmen ausschließlich zum Zwecke ihrer Weiterveräußerung gehalten werden; oder
+- 3. erhebliche und andauernde Beschränkungen die Ausübung der Rechte des Mutterunternehmens in Bezug auf das Vermögen oder die Geschäftsführung dieses Unternehmens nachhaltig beeinträchtigen.
+(2) Wenn die Einbeziehung eines Tochterunternehmens nicht wesentlich ist, braucht es nicht in den Konzernabschluss einbezogen zu werden. Trifft dies auf mehrere Tochterunternehmen zu, so sind sie dann in den Konzernabschluss einzubeziehen, wenn sie zusammen wesentlich sind. Für ein Mutterunternehmen, das ausschließlich Tochterunternehmen hat, deren Einbeziehung entweder für sich und zusammengenommen nicht wesentlich ist oder die aufgrund von Abs. 1 nicht einbezogen zu werden brauchen, entfällt die Pflicht zur Aufstellung eines Konzernabschlusses und eines Konzernlageberichts.
+(3) Der Ausschluss der in Abs. 1 bezeichneten Unternehmen ist im Konzernanhang, falls kein Konzernabschluss aufzustellen ist, im Anhang des Jahresabschlusses der Muttergesellschaft anzugeben und zu begründen.
 
 ## § 250
-<!-- {"label":"§ 250","id":"NOR40061608","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
+<!-- {"label":"§ 250","id":"NOR40167683","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **DRITTER TITEL**
 **Inhalt und Form des Konzernabschlusses**
 **Inhalt**
 § 250. (1) Der Konzernabschluss besteht aus der Konzernbilanz, der Konzern-Gewinn- und Verlustrechnung, dem Konzernanhang, der Konzernkapitalflussrechnung und einer Darstellung der Komponenten des Eigenkapitals und ihrer Entwicklung. Er kann um die Segmentberichterstattung erweitert werden.
 (2) Der Konzernabschluß hat den Grundsätzen ordnungsmäßiger Buchführung zu entsprechen. Er ist klar und übersichtlich aufzustellen. Er hat ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage des Konzerns zu vermitteln. Wenn dies aus besonderen Umständen nicht gelingt, sind im Konzernanhang die erforderlichen zusätzlichen Angaben zu machen.
-(3) Im Konzernabschluß ist die Vermögens-, Finanz- und Ertragslage der einbezogenen Unternehmen so darzustellen, als ob diese Unternehmen insgesamt ein einziges Unternehmen wären. Die auf den vorhergehenden Konzernabschluß angewandten Zusammenfassungs(Konsolidierungs)methoden sind beizubehalten. Ein Abweichen von diesem Grundsatz ist nur bei Vorliegen besonderer Umstände zulässig; der Grund und die Auswirkungen auf die Vermögens-, Finanz- und Ertragslage sind im Konzernanhang darzustellen.
+(3) Im Konzernabschluß ist die Vermögens-, Finanz- und Ertragslage der einbezogenen Unternehmen so darzustellen, als ob diese Unternehmen insgesamt ein einziges Unternehmen wären. Die auf den vorhergehenden Konzernabschluß angewandten Zusammenfassungs(Konsolidierungs)methoden sind beizubehalten. Ein Abweichen von diesem Grundsatz ist nur bei Vorliegen besonderer Umstände und unter Beachtung der in Abs. 2 dritter Satz umschriebenen Zielsetzung zulässig; im Konzernanhang ist die Abweichung anzugeben, zu begründen und ihr Einfluss auf die Vermögens-, Finanz- und Ertragslage des Konzerns darzulegen.
 
 ## § 251
-<!-- {"label":"§ 251","id":"NOR12021971","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 251","id":"NOR40167684","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Anzuwendende Vorschriften; Erleichterungen**
-§ 251. (1) Auf den Konzernabschluß sind, soweit seine Eigenart keine Abweichung bedingt oder in den folgenden Vorschriften nichts anderes bestimmt ist, § 193 Abs. 3, §§ 194 bis 211,223 bis 235 über den Jahresabschluß und die für die Rechtsform und den Geschäftszweig der in den Konzernabschluß einbezogenen Unternehmen mit dem Sitz im Geltungsbereich dieses Gesetzes geltenden Vorschriften entsprechend anzuwenden.
-(2) In der Gliederung der Konzernbilanz dürfen die Vorräte in einem Posten zusammengefaßt werden, wenn deren Aufgliederung wegen besonderer Umstände mit einem unverhältnismäßigen Aufwand verbunden wäre.
+§ 251. (1) Auf den Konzernabschluß sind, soweit seine Eigenart keine Abweichung bedingt oder in den folgenden Vorschriften nichts anderes bestimmt ist, § 193 Abs. 3 und 4 zweiter Halbsatz, §§ 194 bis 211, §§ 223 bis 227, § 229 Abs. 1 bis 3, §§ 231 bis 234 und §§ 237 bis 241 über den Jahresabschluß und die für die Rechtsform und den Geschäftszweig der in den Konzernabschluß einbezogenen Unternehmen mit dem Sitz im Geltungsbereich dieses Gesetzes geltenden Vorschriften entsprechend anzuwenden.
+(2) In der Gliederung der Konzernbilanz dürfen die Vorräte in einem Posten zusammengefasst werden, wenn die Aufgliederung nicht wesentlich ist.
 (3) Der Konzernanhang und der Anhang des Jahresabschlusses des Mutterunternehmens dürfen zusammengefaßt werden. In diesem Falle müssen der Konzernabschluß und der Jahresabschluß des Mutterunternehmens gemeinsam offengelegt und dürfen auch die Prüfungsberichte und die Bestätigungsvermerke zusammengefaßt werden.
 
 ## § 252
@@ -1842,7 +1836,7 @@ mindestens zwei der drei nachstehenden Merkmale zutreffen:
 (3) Wird bei abweichenden Abschlußstichtagen ein Unternehmen nicht auf der Grundlage eines auf den Stichtag und den Zeitraum des Konzernabschlusses aufgestellten Zwischenabschlusses einbezogen, so sind Vorgänge von besonderer Bedeutung für die Vermögens-, Finanz- und Ertragslage eines in den Konzernabschluß einbezogenen Unternehmens, die zwischen dem Abschlußstichtag dieses Unternehmens und dem Abschlußstichtag des Konzernabschlusses eingetreten sind, in der Konzernbilanz und der Konzern-Gewinn- und Verlustrechnung zu berücksichtigen oder im Konzernanhang anzugeben.
 
 ## § 253
-<!-- {"label":"§ 253","id":"NOR12021973","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 253","id":"NOR40181526","since":"2015-07-20","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **VIERTER TITEL**
 **Vollständige Zusammenfassung der Jahresabschlüsse verbundener Unternehmen (Vollkonsolidierung)**
@@ -1852,7 +1846,7 @@ mindestens zwei der drei nachstehenden Merkmale zutreffen:
 (3) Die unversteuerten Rücklagen gemäß § 205 dürfen nach Abzug der Steuerabgrenzung als Gewinnrücklagen ausgewiesen werden.
 
 ## § 254
-<!-- {"label":"§ 254","id":"NOR12021974","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 254","id":"NOR40181527","since":"2015-07-20","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **Zusammenfassung von Eigenkapital und Beteiligungen**
 **(Kapitalkonsolidierung)**
@@ -1865,64 +1859,61 @@ Bei Ansatz mit dem Buchwert gemäß Z 1 ist ein sich ergebender Unterschiedsbetr
 (4) Anteile an dem Mutterunternehmen, die diesem oder einem in den Konzernabschluß einbezogenen Tochterunternehmen gehören, sind in der Konzernbilanz als eigene Anteile im Umlaufvermögen gesondert auszuweisen.
 
 ## § 255
-<!-- {"label":"§ 255","id":"NOR12021975","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 255","id":"NOR40167688","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Zusammenfassung von Forderungen und Schulden verbundener Unternehmen**
 **(Schuldenkonsolidierung)**
 § 255. (1) Ausleihungen und andere Forderungen, Rückstellungen und Verbindlichkeiten aus Beziehungen zwischen den in den Konzernabschluß einbezogenen Unternehmen sowie entsprechende Rechnungsabgrenzungsposten sind wegzulassen.
-(2) Abs. 1 braucht nicht angewendet zu werden, wenn die wegzulassenden Beträge für die Vermittlung eines möglichst getreuen Bildes der Vermögens-, Finanz- und Ertragslage des Konzerns von nur untergeordneter Bedeutung sind.
+(2) Abs. 1 braucht nicht angewendet zu werden, soweit die wegzulassenden Beträge nicht wesentlich (§ 189a Z 10) sind.
 
 ## § 256
-<!-- {"label":"§ 256","id":"NOR12021976","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 256","id":"NOR40167689","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Behandlung der Zwischenergebnisse**
 § 256. (1) In den Konzernabschluß zu übernehmende Vermögensgegenstände, die ganz oder teilweise auf Lieferungen oder Leistungen zwischen in den Konzernabschluß einbezogenen Unternehmen beruhen, sind in der Konzernbilanz mit dem Betrag anzusetzen, zu dem sie in der auf den Stichtag des Konzernabschlusses aufgestellten Bilanz dieses Unternehmens anzusetzen wären, wenn die in den Konzernabschluß einbezogenen Unternehmen auch rechtlich ein einziges Unternehmen bildeten.
-(2) Abs. 1 braucht nicht angewendet zu werden,
-- 1. wenn die Lieferung oder Leistung zu üblichen Marktbedingungen vorgenommen worden ist und die Ermittlung des gemäß Abs. 1 vorgeschriebenen Wertansatzes einen unverhältnismäßig hohen Aufwand erfordert, oder
-- 2. wenn die Behandlung der Zwischenergebnisse gemäß Abs. 1 für die Vermittlung eines möglichst getreuen Bildes der Vermögens-, Finanz- und Ertragslage des Konzerns von nur untergeordneter Bedeutung ist.
-Die Anwendung der Z 1 ist im Konzernanhang anzugeben und, wenn der Einfluß auf die Vermögens-, Finanz- und Ertragslage des Konzerns wesentlich ist, zu erläutern.
+(2) Abs. 1 braucht nicht angewendet zu werden, soweit die Behandlung der Zwischenergebnisse nicht wesentlich (§ 189a Z 10) ist.
 
 ## § 257
-<!-- {"label":"§ 257","id":"NOR12038652","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 257","id":"NOR40167690","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Zusammenfassung von Aufwendungen und Erträgen verbundener Unternehmen**
 **(Aufwands- und Ertragskonsolidierung)**
 § 257. (1) In der Konzern-Gewinn- und Verlustrechnung sind
 - 1. bei den Umsatzerlösen die Erlöse aus Lieferungen und Leistungen zwischen den in den Konzernabschluß einbezogenen Unternehmen mit den auf sie entfallenden Aufwendungen zu verrechnen, soweit sie nicht als Erhöhung des Bestands an fertigen und unfertigen Erzeugnissen oder als andere aktivierte Eigenleistungen auszuweisen sind,
 - 2. andere Erträge aus Lieferungen und Leistungen zwischen den in den Konzernabschluß einbezogenen Unternehmen mit den auf sie entfallenden Aufwendungen zu verrechnen, soweit sie nicht als andere aktivierte Eigenleistungen auszuweisen sind.
-(2) Aufwendungen und Erträge brauchen gemäß Abs. 1 nicht weggelassen zu werden, wenn die wegzulassenden Beträge für die Vermittlung eines möglichst getreuen Bildes der Vermögens-, Finanz- und Ertragslage des Konzerns von nur untergeordneter Bedeutung sind.
+(2) Aufwendungen und Erträge brauchen nicht gemäß Abs. 1 weggelassen zu werden, soweit die wegzulassenden Beträge nicht wesentlich (§ 189a Z 10) sind.
 
 ## § 258
-<!-- {"label":"§ 258","id":"NOR12038653","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 258","id":"NOR40167691","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Steuerabgrenzung**
-§ 258. Ist das im Konzernabschluß ausgewiesene Jahresergebnis auf Grund von Maßnahmen, die nach den Vorschriften des dritten Abschnitts durchgeführt worden sind, niedriger oder höher als die Summe der Einzelergebnisse der in den Konzernabschluß einbezogenen Unternehmen, so ist der sich für das Geschäftsjahr und frühere Geschäftsjahre ergebende Steueraufwand, wenn er im Verhältnis zum Jahresergebnis zu hoch ist, durch Bildung eines Abgrenzungspostens auf der Aktivseite oder, wenn er im Verhältnis zum Jahresergebnis zu niedrig ist, durch Bildung einer Rückstellung anzupassen, soweit sich der zu hohe oder der zu niedrige Steueraufwand in späteren Geschäftsjahren voraussichtlich ausgleicht. Der Posten ist in der Konzernbilanz oder im Konzernanhang gesondert anzugeben. Die Steuerabgrenzung braucht nicht vorgenommen zu werden, wenn sie für die Vermittlung eines möglichst getreuen Bildes der Vermögens-, Finanz- und Ertragslage des Konzerns von nur untergeordneter Bedeutung ist.
+§ 258. Führen Maßnahmen, die nach den Vorschriften des dritten Abschnitts durchgeführt worden sind, zu Differenzen zwischen den unternehmensrechtlichen und den steuerrechtlichen Wertansätzen der Vermögensgegenstände, Schulden oder Rechnungsabgrenzungsposten und bauen sich diese Differenzen in späteren Geschäftsjahren voraussichtlich wieder ab, so ist eine sich insgesamt ergebende Steuerbelastung als Rückstellung für passive latente Steuern und eine sich insgesamt ergebende Steuerentlastung als aktive latente Steuern in der Konzernbilanz anzusetzen. Differenzen aus dem erstmaligen Ansatz eines nach § 254 Abs. 3 verbleibenden Unterschiedsbetrages bleiben unberücksichtigt. Unberücksichtigt bleiben auch Differenzen, die sich zwischen dem steuerrechtlichen Wertansatz einer Beteiligung an einem Tochterunternehmen, einem assoziierten Unternehmen oder einem Gemeinschaftsunternehmen im Sinn des § 262 Abs. 1 und dem unternehmensrechtlichen Wertansatz des im Konzernabschluss angesetzten Nettovermögens ergeben, wenn das Mutterunternehmen in der Lage ist, den zeitlichen Verlauf der Auflösung der temporären Differenzen zu steuern, und es wahrscheinlich ist, dass sich die temporäre Differenz in absehbarer Zeit nicht auflösen wird. Eine Saldierung ist nicht vorzunehmen, soweit eine Aufrechnung der tatsächlichen Steuererstattungsansprüche mit den tatsächlichen Steuerschulden rechtlich nicht möglich ist. § 198 Abs. 10 ist entsprechend anzuwenden. Die Posten dürfen mit den Posten nach § 198 Abs. 9 zusammengefasst werden. Die Steuerabgrenzung braucht nicht vorgenommen zu werden, soweit sie nicht wesentlich ist.
 
 ## § 259
-<!-- {"label":"§ 259","id":"NOR12021979","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 259","id":"NOR40181528","since":"2015-07-20","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **Anteile anderer Gesellschafter**
 § 259. (1) In der Konzernbilanz ist für die nicht dem Mutterunternehmen oder einem einbezogenen Tochterunternehmen gehörenden Anteile an den in den Konzernabschluß einbezogenen Tochterunternehmen ein Ausgleichsposten für die Anteile der anderen Gesellschafter in Höhe ihres Anteils am Eigenkapital unter entsprechender Bezeichnung innerhalb des Eigenkapitals gesondert auszuweisen. In den Ausgleichsposten sind auch die Beträge einzubeziehen, die bei Anwendung der bei der Zusammenfassung von Eigenkapital und Beteiligungen (Kapitalkonsolidierung) angewandten Methoden gemäß § 254 Abs. 1 Z 2 dem Anteil der anderen Gesellschafter am Eigenkapital entsprechen.
 (2) In der Konzern-Gewinn- und Verlustrechnung ist der im Jahresergebnis enthaltene, anderen Gesellschaftern zustehende Gewinn und der auf sie entfallende Verlust nach dem Posten „Jahresüberschuß/Jahresfehlbetrag“ unter entsprechender Bezeichnung gesondert auszuweisen.
 
 ## § 260
-<!-- {"label":"§ 260","id":"NOR40061609","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
+<!-- {"label":"§ 260","id":"NOR40167693","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **FÜNFTER TITEL**
 **Bewertungsvorschriften**
 **Einheitliche Bewertung**
 § 260. (1) Die in den Konzernabschluß gemäß § 253 Abs. 2 übernommenen Vermögensgegenstände und Schulden der in den Konzernabschluß einbezogenen Unternehmen sind nach den auf den Jahresabschluß des Mutterunternehmens anwendbaren Bewertungsmethoden einheitlich zu bewerten; zulässige Bewertungswahlrechte können im Konzernabschluß unabhängig von ihrer Ausübung in den Jahresabschlüssen der in den Konzernabschluß einbezogenen Unternehmen ausgeübt werden. Abweichungen von den auf den Jahresabschluß des Mutterunternehmens angewandten Bewertungsmethoden sind im Konzernanhang anzugeben und zu begründen.
-(2) Sind in den Konzernabschluß aufzunehmende Vermögensgegenstände oder Schulden des Mutterunternehmens oder der Tochterunternehmen in den Jahresabschlüssen dieser Unternehmen nach Methoden bewertet worden, die sich von denen unterscheiden, die auf den Konzernabschluß anzuwenden sind oder die von den gesetzlichen Vertretern des Mutterunternehmens in Ausübung von Bewertungswahlrechten auf den Konzernabschluß angewendet werden, so sind die abweichend bewerteten Vermögensgegenstände oder Schulden nach den auf den Konzernabschluß angewandten Bewertungsmethoden neu zu bewerten und mit den neuen Wertansätzen in den Konzernabschluß zu übernehmen. Wertansätze, die auf Sondervorschriften für Kreditinstitute oder Versicherungsunternehmen beruhen, sind beizubehalten; auf die Anwendung dieser Ausnahme ist im Konzernanhang hinzuweisen. Eine einheitliche Bewertung nach dem ersten Satz braucht nicht vorgenommen zu werden, wenn ihre Auswirkungen für die Vermittlung eines möglichst getreuen Bildes der Vermögens-, Finanz- und Ertragslage des Konzerns von nur untergeordneter Bedeutung sind. Darüber hinaus ist ein Abweichen bei Vorliegen besonderer Umstände zulässig; der Grund und die Auswirkungen auf die Vermögens-, Finanz- und Ertragslage sind im Konzernanhang darzustellen.
+(2) Sind in den Konzernabschluß aufzunehmende Vermögensgegenstände oder Schulden des Mutterunternehmens oder der Tochterunternehmen in den Jahresabschlüssen dieser Unternehmen nach Methoden bewertet worden, die sich von denen unterscheiden, die auf den Konzernabschluß anzuwenden sind oder die von den gesetzlichen Vertretern des Mutterunternehmens in Ausübung von Bewertungswahlrechten auf den Konzernabschluß angewendet werden, so sind die abweichend bewerteten Vermögensgegenstände oder Schulden nach den auf den Konzernabschluß angewandten Bewertungsmethoden neu zu bewerten und mit den neuen Wertansätzen in den Konzernabschluß zu übernehmen. Wertansätze, die auf Sondervorschriften für Kreditinstitute oder Versicherungsunternehmen beruhen, sind beizubehalten; auf die Anwendung dieser Ausnahme ist im Konzernanhang hinzuweisen. Eine einheitliche Bewertung nach dem ersten Satz braucht nicht vorgenommen zu werden, soweit ihre Auswirkungen nicht wesentlich (§ 189a Z 10) sind. Darüber hinaus ist ein Abweichen bei Vorliegen besonderer Umstände und unter Beachtung der in § 250 Abs. 2 dritter Satz umschriebenen Zielsetzung zulässig; im Konzernanhang ist die Abweichung anzugeben, zu begründen und ihr Einfluss auf die Vermögens-, Finanz- und Ertragslage des Konzerns darzulegen.
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 161/2004)
 
 ## § 261
-<!-- {"label":"§ 261","id":"NOR40114067","since":"2010-01-01","amended_by":"BGBl. I Nr. 140/2009"} -->
+<!-- {"label":"§ 261","id":"NOR40167694","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Behandlung des Unterschiedsbetrags**
-§ 261. (1) Ein gemäß § 254 Abs. 3 auszuweisender Unterschiedsbetrag ist in jedem Geschäftsjahr zu mindestens einem Fünftel durch Abschreibungen zu tilgen. Die Abschreibung des Unterschiedsbetrags kann auch soweit er einem erworbenen Geschäfts(Firmen)wert im Sinne des § 203 entspricht planmäßig auf die Geschäftsjahre, in denen er voraussichtlich genutzt wird, verteilt werden.
+§ 261. (1) Die Abschreibung eines nach § 254 Abs. 3 auszuweisenden Geschäfts(Firmen)werts richtet sich nach § 203 Abs. 5.
 (2) Ein gemäß § 254 Abs. 3 auf der Passivseite auszuweisender Unterschiedsbetrag darf ergebniswirksam aufgelöst werden, soweit
 - 1. eine zum Zeitpunkt des Erwerbs der Anteile oder der erstmaligen Zusammenfassung der Jahresabschlüsse verbundener Unternehmen (Konsolidierung) erwartete ungünstige Entwicklung der künftigen Ertragslage des Unternehmens eingetreten ist oder zu diesem Zeitpunkt erwartete Aufwendungen zu berücksichtigen sind oder
-- 2. am Abschlußstichtag feststeht, daß er einem verwirklichten Gewinn entspricht; in diesem Fall darf der Unterschiedsbetrag auch in die Rücklagen eingestellt werden.
+- 2. am Abschlußstichtag feststeht, daß er einem verwirklichten Gewinn entspricht.
 
 ## § 262
 <!-- {"label":"§ 262","id":"NOR12021982","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
@@ -1935,7 +1926,7 @@ Die Anwendung der Z 1 ist im Konzernanhang anzugeben und, wenn der Einfluß auf 
 (2) Auf die anteilmäßige Zusammenfassung der Jahresabschlüsse verbundener Unternehmen (anteilmäßige Konsolidierung) sind die §§ 250 bis 258, 260 und 261 entsprechend anzuwenden.
 
 ## § 263
-<!-- {"label":"§ 263","id":"NOR40167695","since":"2015-01-14","amended_by":"BGBl. I Nr. 22/2015"} -->
+<!-- {"label":"§ 263","id":"NOR40167696","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **SIEBENTER TITEL**
 **Assoziierte Unternehmen**
@@ -1944,38 +1935,36 @@ Die Anwendung der Z 1 ist im Konzernanhang anzugeben und, wenn der Einfluß auf 
 (2) Auf eine Beteiligung an einem angeschlossenen (assoziierten) Unternehmen brauchen Abs. 1 und § 264 nicht angewendet zu werden, wenn die Beteiligung für die Vermittlung eines möglichst getreuen Bildes der Vermögens-, Finanz- und Ertragslage des Konzerns von nur untergeordneter Bedeutung ist.
 
 ## § 264
-<!-- {"label":"§ 264","id":"NOR12021984","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 264","id":"NOR40167697","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Wertansatz der Beteiligung und Behandlung des Unterschiedsbetrags**
-§ 264. (1) Eine Beteiligung an einem angeschlossenen (assoziierten) Unternehmen ist in der Konzernbilanz
-- 1. entweder mit dem Buchwert oder
-- 2. mit dem Betrag, der dem anteiligen Eigenkapital des angeschlossenen (assoziierten) Unternehmens entspricht, anzusetzen. Bei Ansatz mit dem Buchwert gemäß Z 1 ist der Unterschiedsbetrag zwischen diesem Wert und dem anteiligen Eigenkapital des angeschlossenen (assoziierten) Unternehmens bei erstmaliger Anwendung in der Konzernbilanz zu vermerken oder im Konzernanhang anzugeben. Bei Ansatz mit dem anteiligen Eigenkapital gemäß Z 2 ist das Eigenkapital mit dem Betrag anzusetzen, der sich ergibt, wenn die Vermögensgegenstände, unversteuerten Rücklagen, Rückstellungen, Verbindlichkeiten und Rechnungsabgrenzungsposten des angeschlossenen (assoziierten) Unternehmens mit dem Wert angesetzt werden, der ihnen an dem gemäß Abs. 3 gewählten Zeitpunkt beizulegen ist, jedoch darf dieser Betrag die Anschaffungskosten für die Anteile an dem angeschlossenen (assoziierten) Unternehmen nicht überschreiten; der Unterschiedsbetrag zwischen diesem Wertansatz und dem Buchwert der Beteiligung ist bei erstmaliger Anwendung in der Konzernbilanz gesondert auszuweisen oder im Konzernanhang anzugeben. Die angewandte Methode ist im Konzernanhang anzugeben.
-(2) Der Unterschiedsbetrag gemäß Abs. 1 zweiter Satz ist den Wertansätzen von Vermögensgegenständen und Schulden des angeschlossenen (assoziierten) Unternehmens insoweit zuzuordnen, als deren Wert höher oder niedriger ist als der bisherige Wertansatz. Der nach dem ersten Satz zugeordnete oder der sich gemäß Abs. 1 Z 2 ergebende Betrag ist entsprechend der Behandlung der Wertansätze dieser Vermögensgegenstände und Schulden im Jahresabschluß des angeschlossenen (assoziierten) Unternehmens im Konzernabschluß fortzuführen, abzuschreiben oder aufzulösen. Auf einen nach Zuordnung nach dem ersten Satz verbleibenden Unterschiedsbetrag und einen Unterschiedsbetrag gemäß Abs. 1 dritter Satz zweiter Halbsatz ist § 261 entsprechend anzuwenden.
-(3) Der Wertansatz der Beteiligung und die Unterschiedsbeträge werden auf der Grundlage der Wertansätze zum Zeitpunkt des Erwerbs der Anteile oder der erstmaligen Einbeziehung des angeschlossenen (assoziierten) Unternehmens in den Konzernabschluß oder beim Erwerb der Anteile zu verschiedenen Zeitpunkten zu dem Zeitpunkt, zu dem das Unternehmen angeschlossenes (assoziiertes) Unternehmen geworden ist, ermittelt. Der gewählte Zeitpunkt ist im Konzernanhang anzugeben.
-(4) Der gemäß Abs. 1 ermittelte Wertansatz einer Beteiligung ist in den Folgejahren um den Betrag der Eigenkapitalveränderungen, die den dem Mutterunternehmen gehörenden Anteilen am Kapital des angeschlossenen (assoziierten) Unternehmens entsprechen, zu erhöhen oder zu vermindern; auf die Beteiligung entfallende Gewinnausschüttungen sind abzusetzen. In der Konzern-Gewinn- und Verlustrechnung ist das auf angeschlossene (assoziierte) Beteiligungen entfallende Ergebnis unter einem gesonderten Posten auszuweisen.
-(5) Wendet das angeschlossene (assoziierte) Unternehmen in seinem Jahresabschluß vom Konzernabschluß abweichende Bewertungsmethoden an, so können abweichend bewertete Vermögensgegenstände oder Schulden für die Zwecke der Abs. 1 bis 4 nach den auf den Konzernabschluß angewandten Bewertungsmethoden bewertet werden. Wird die Bewertung nicht angepaßt, so ist dies im Konzernanhang anzugeben. § 256 über die Behandlung der Zwischenergebnisse ist entsprechend anzuwenden, soweit die für die Beurteilung maßgeblichen Sachverhalte bekannt oder zugänglich sind. Die Zwischenergebnisse dürfen auch anteilig entsprechend den dem Mutterunternehmen gehörenden Anteilen am Kapital des angeschlossenen (assoziierten) Unternehmens weggelassen werden.
-(6) Es ist jeweils der letzte Jahresabschluß des angeschlossenen (assoziierten) Unternehmens zu Grunde zu legen. Stellt das angeschlossene (assoziierte) Unternehmen einen Konzernabschluß auf, so ist von diesem und nicht vom Jahresabschluß des angeschlossenen (assoziierten) Unternehmens auszugehen.
+§ 264. (1) Eine Beteiligung an einem assoziierten Unternehmen ist in der Konzernbilanz beim erstmaligen Ansatz mit dem Buchwert gemäß den §§ 198 bis 242 anzusetzen. Der Unterschiedsbetrag zwischen dem Buchwert und dem anteiligen Eigenkapital des assoziierten Unternehmens ist bei erstmaliger Anwendung in der Konzernbilanz oder im Konzernanhang gesondert auszuweisen.
+(2) Der Unterschiedsbetrag gemäß Abs. 1 zweiter Satz ist den Wertansätzen von Vermögensgegenständen und Schulden des assoziierten Unternehmens insoweit zuzuordnen, als deren beizulegender Zeitwert höher oder niedriger ist als ihr Buchwert. Der nach dem ersten Satz zugeordnete Unterschiedsbetrag ist entsprechend der Behandlung der Wertansätze dieser Vermögensgegenstände und Schulden im Jahresabschluss des assoziierten Unternehmens im Konzernabschluss fortzuführen, abzuschreiben oder aufzulösen. Auf einen nach Zuordnung nach dem ersten Satz verbleibenden Unterschiedsbetrag ist § 261 entsprechend anzuwenden.
+(3) Der Wertansatz der Beteiligung und die Unterschiedsbeträge werden auf der Grundlage der Wertansätze zum Zeitpunkt des Erwerbs der Anteile oder der erstmaligen Einbeziehung des assoziierten Unternehmens in den Konzernabschluß oder beim Erwerb der Anteile zu verschiedenen Zeitpunkten zu dem Zeitpunkt, zu dem das Unternehmen assoziiertes Unternehmen geworden ist, ermittelt. Der gewählte Zeitpunkt ist im Konzernanhang anzugeben.
+(4) Der gemäß Abs. 1 ermittelte Wertansatz einer Beteiligung ist in den Folgejahren um den Betrag der Eigenkapitalveränderungen, die den dem Mutterunternehmen gehörenden Anteilen am Kapital des assoziierten Unternehmens entsprechen, zu erhöhen oder zu vermindern; auf die Beteiligung entfallende Gewinnausschüttungen sind abzusetzen. In der Konzern-Gewinn- und Verlustrechnung ist das auf Beteiligungen an assoziierten Unternehmen entfallende Ergebnis unter einem gesonderten Posten auszuweisen.
+(5) Wendet das assoziierte Unternehmen in seinem Jahresabschluß vom Konzernabschluß abweichende Bewertungsmethoden an, so können abweichend bewertete Vermögensgegenstände oder Schulden für die Zwecke der Abs. 1 bis 4 nach den auf den Konzernabschluß angewandten Bewertungsmethoden bewertet werden. Wird die Bewertung nicht angepaßt, so ist dies im Konzernanhang anzugeben. § 256 über die Behandlung der Zwischenergebnisse ist entsprechend anzuwenden, soweit die für die Beurteilung maßgeblichen Sachverhalte bekannt oder zugänglich sind. Die Zwischenergebnisse dürfen auch anteilig entsprechend den dem Mutterunternehmen gehörenden Anteilen am Kapital des assoziierten Unternehmens weggelassen werden.
+(6) Es ist jeweils der letzte Jahresabschluß des assoziierten Unternehmens zu Grunde zu legen. Stellt das assoziierte Unternehmen einen Konzernabschluß auf, so ist von diesem und nicht vom Jahresabschluß des assoziierten Unternehmens auszugehen.
 
 ## § 265
-<!-- {"label":"§ 265","id":"NOR40069948","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 265","id":"NOR40167698","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **ACHTER TITEL**
 **Konzernanhang**
 **Erläuterung der Konzernbilanz und der Konzern-Gewinn- und Verlustrechnung, Angaben zum Beteiligungsbesitz**
-§ 265. (1) Im Konzernanhang sind die Konzernbilanz und die Konzern-Gewinn- und Verlustrechnung sowie die darauf angewandten Bilanzierungs- und Bewertungsmethoden so zu erläutern, daß ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage des Konzerns vermittelt wird. Insbesondere sind anzugeben:
+§ 265. (1) Im Konzernanhang sind die Konzernbilanz und die Konzern-Gewinn- und Verlustrechnung sowie die darauf angewandten Bilanzierungs- und Bewertungsmethoden so zu erläutern, daß ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage des Konzerns vermittelt wird. Insbesondere sind anstelle der Angabe nach § 237 Abs. 1 Z 1 anzugeben:
 - 1. die auf die Posten der Konzernbilanz und der Konzern-Gewinn- und Verlustrechnung angewandten Bilanzierungs- und Bewertungsmethoden;
 - 2. die Grundlagen für die Umrechnung in Euro, sofern der Konzernabschluß Posten enthält, denen Beträge zugrunde liegen, die auf fremde Währung lauten oder ursprünglich auf fremde Währung lauteten;
 - 3. Änderungen der Bilanzierungs-, Bewertungs- und Zusammenfassungs(Konsolidierungs)methoden; diese sind zu begründen und ihr Einfluß auf die Vermögens-, Finanz- und Ertragslage des Konzerns ist gesondert darzustellen.
-(2) Im Konzernanhang sind ferner anzugeben:
+(2) Im Konzernanhang sind ferner anstelle der Angabe nach § 238 Abs. 1 Z 4 anzugeben:
 - 1. Name und Sitz der in den Konzernabschluß einbezogenen Unternehmen, der Anteil am Kapital der Tochterunternehmen, der dem Mutterunternehmen und den in den Konzernabschluß einbezogenen Tochterunternehmen gehört oder für Rechnung dieser Unternehmen von einer anderen Person gehalten wird, sowie der zur Einbeziehung in den Konzernabschluß verpflichtende Sachverhalt, sofern die Einbeziehung nicht auf einer der Kapitalbeteiligung entsprechenden Mehrheit der Stimmrechte beruht. Diese Angaben sind auch für Tochterunternehmen zu machen, die gemäß § 249 nicht einbezogen worden sind;
-- 2. Name und Sitz der angeschlossenen (assoziierten) Unternehmen, der Anteil am Kapital der angeschlossenen (assoziierten) Unternehmen, der dem Mutterunternehmen und den in den Konzernabschluß einbezogenen Tochter unternehmen gehört oder für Rechnung dieser Unternehmen von einer anderen Person gehalten wird. Die Anwendung des § 263 Abs. 2 ist jeweils anzugeben und zu begründen;
+- 2. Name und Sitz der assoziierten Unternehmen, der Anteil am Kapital der assoziierten Unternehmen, der dem Mutterunternehmen und den in den Konzernabschluß einbezogenen Tochter unternehmen gehört oder für Rechnung dieser Unternehmen von einer anderen Person gehalten wird. Die Anwendung des § 263 Abs. 2 ist jeweils anzugeben und zu begründen;
 - 3. Name und Sitz der Unternehmen, die gemäß § 262 nur anteilmäßig in den Konzernabschluß einbezogen worden sind, der Tatbestand, aus dem sich die Anwendung dieser Vorschrift ergibt, sowie der Anteil am Kapital dieser Unternehmen, der dem Mutterunternehmen und den in den Konzernabschluß einbezogenen Tochterunternehmen gehört oder für Rechnung dieser Unternehmen von einer anderen Person gehalten wird;
-- 4. Name und Sitz anderer als der unter den Z 1 bis 3 bezeichneten Unternehmen, bei denen das Mutterunternehmen, ein Tochterunternehmen oder für Rechnung eines dieser Unternehmen eine andere Person mindestens den fünften Teil der Anteile besitzt, unter Angabe des Anteils am Kapital sowie der Höhe des Eigenkapitals und des Ergebnisses des letzten Geschäftsjahrs, für das ein Abschluß aufgestellt worden ist. Diese Angaben brauchen nicht gemacht zu werden, wenn sie für die Vermittlung eines möglichst getreuen Bildes der Vermögens-, Finanz- und Ertragslage des Konzerns von untergeordneter Bedeutung sind. Das Eigenkapital und das Ergebnis brauchen nicht angegeben zu werden, wenn das in Anteilsbesitz stehende Unternehmen seinen Jahresabschluß nicht offenzulegen hat und das Mutterunternehmen, das Tochterunternehmen oder die andere Person weniger als die Hälfte der Anteile an diesem Unternehmen besitzt.
+- 4. Name und Sitz anderer als der unter den Z 1 bis 3 bezeichneten Unternehmen, bei denen das Mutterunternehmen, ein Tochterunternehmen oder für Rechnung eines dieser Unternehmen eine andere Person eine Beteiligung (§ 189a Z 2) besitzt, unter Angabe des Anteils am Kapital sowie der Höhe des Eigenkapitals und des Ergebnisses des letzten Geschäftsjahrs, für das ein Abschluß aufgestellt worden ist. Diese Angaben brauchen nicht gemacht zu werden, wenn sie nicht wesentlich (§ 189a Z 10) sind. Das Eigenkapital und das Ergebnis brauchen nicht angegeben zu werden, wenn das in Anteilsbesitz stehende Unternehmen seinen Jahresabschluß nicht offenzulegen hat und das Mutterunternehmen, das Tochterunternehmen oder die andere Person weniger als die Hälfte der Anteile an diesem Unternehmen besitzt.
 (3) Die in Abs. 2 verlangten Angaben können insoweit unterlassen werden, soweit die Angaben nach vernünftiger unternehmerischer Beurteilung geeignet sind, dem Mutterunternehmen, einem Tochterunternehmen oder einem anderen in Abs. 2 bezeichneten Unternehmen einen erheblichen Nachteil zuzufügen. Die Anwendung der Ausnahmeregelung ist im Konzernanhang anzugeben.
 (4) Die Angaben gemäß Abs. 2 dürfen statt im Anhang auch in einer Aufstellung des Anteilsbesitzes gesondert gemacht werden. Die Aufstellung ist Bestandteil des Anhangs. Auf die besondere Aufstellung des Anteilsbesitzes und den Ort ihrer Hinterlegung ist im Anhang hinzuweisen.
 
 ## § 266
-<!-- {"label":"§ 266","id":"NOR40098010","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
+<!-- {"label":"§ 266","id":"NOR40181529","since":"2015-07-20","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **Weitere Angaben**
 § 266. Im Konzernanhang sind ferner anzugeben:
@@ -2007,7 +1996,7 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
 - 11. die auf das Geschäftsjahr entfallenden Aufwendungen für den Konzernabschlussprüfer, aufgeschlüsselt nach den Aufwendungen für die Prüfung des Konzernabschlusses, für andere Bestätigungsleistungen, für Steuerberatungsleistungen und für sonstige Leistungen.
 
 ## § 267
-<!-- {"label":"§ 267","id":"NOR40167707","since":"2015-01-14","amended_by":"BGBl. I Nr. 22/2015"} -->
+<!-- {"label":"§ 267","id":"NOR40167711","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **NEUNTER TITEL**
 **Konzernlagebericht, konsolidierter Corporate Governance-Bericht**
@@ -2025,26 +2014,41 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
 (3b) Bei einem Mutterunternehmen, dessen Aktien oder andere von ihm ausgegebene Wertpapiere zum Handel auf einem geregelten Markt im Sinn des § 1 Abs. 2 BörseG zugelassen sind, hat der Konzernlagebericht auch die Angaben nach § 243a Abs. 2 zu enthalten. Diese haben sich auf das interne Kontroll- und das Risikomanagementsystem des Konzerns im Zusammenhang mit der Aufstellung des Konzernabschlusses zu beziehen.
 (4) § 251 Abs. 3 über die Zusammenfassung von Konzernanhang und Anhang ist entsprechend anzuwenden.
 
+## § 267a
+<!-- {"label":"§ 267a","id":"NOR40167712","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
+
+**Konsolidierter Corporate-Governance Bericht**
+§ 267a. Ein Mutterunternehmen, dessen Aktien zum Handel auf einem geregelten Markt im Sinn des § 1 Abs. 2 BörseG zugelassen sind oder das ausschließlich andere Wertpapiere als Aktien auf einem solchen Markt emittiert und dessen Aktien mit Wissen des Unternehmens über ein multilaterales Handelssystem im Sinn des § 1 Z 9 WAG 2007 gehandelt werden, hat einen konsolidierten Corporate Governance-Bericht aufzustellen, der die in § 243b vorgeschriebenen Angaben enthält, wobei die erforderlichen Anpassungen vorzunehmen sind, um die Lage der insgesamt in die Konsolidierung einbezogenen Unternehmen bewerten zu können. § 251 Abs. 3 ist entsprechend anzuwenden.
+
+## § 267b
+<!-- {"label":"§ 267b","id":"NOR40167713","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
+
+**ZEHNTER TITEL**
+**Konsolidierter Bericht über Zahlungen an staatliche Stellen**
+§ 267b. (1) Die gesetzlichen Vertreter eines großen (§ 221 Abs. 3) Mutterunternehmens (§ 189a Z 6) haben, wenn es selbst oder eines seiner Tochterunternehmen in der mineralgewinnenden Industrie oder auf dem Gebiet des Holzeinschlags in Primärwäldern tätig ist, auch wenn die Aufstellung des Konzernabschlusses im Einzelfall wegen der Anwendung des § 249 unterbleibt, jährlich einen konsolidierten Bericht über Zahlungen an staatliche Stellen nach den Vorgaben des § 243c aufzustellen und dem Aufsichtsrat und der Hauptversammlung (Generalversammlung) des Mutterunternehmens innerhalb der für die Vorlage des Jahresabschlusses geltenden Fristen vorzulegen. Der konsolidierte Bericht ist von sämtlichen gesetzlichen Vertretern zu unterzeichnen und der Hauptversammlung zusammen mit dem Jahresabschluss des Mutterunternehmens vorzulegen. Er hat sich nur auf Leistungen zu erstrecken, die sich aus der Geschäftstätigkeit in der mineralgewinnenden Industrie oder auf dem Gebiet des Holzeinschlags in Primärwäldern ergeben.
+(2) Von der Erstellung eines konsolidierten Berichts über Zahlungen an staatliche Stellen sind Mutterunternehmen befreit, die gemäß § 246 von der Aufstellung eines Konzernabschlusses befreit sind oder Tochterunternehmen eines Unternehmens sind, das dem Recht eines anderen Mitgliedstaats der Europäischen Union oder eines Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum unterliegt. Von der Einbeziehung eines Tochterunternehmens in den konsolidierten Bericht über Zahlungen an staatliche Stellen kann unter den Voraussetzungen des § 249 Abs. 1 abgesehen werden, wenn das Tochterunternehmen aus diesen Gründen auch nicht in den Konzernabschluss einbezogen wird. Schließlich sind Mutterunternehmen befreit, die einen konsolidierten Bericht nach gleichwertigen Berichtspflichten eines Drittlands erstellen und gemäß § 277 offenlegen. Ob die Berichtspflichten eines Drittlands gleichwertig sind, ist nach den aufgrund des Art. 47 der Bilanz-Richtlinie ergangenen Durchführungsrechtsakten zu beurteilen.
+
 ## § 268
-<!-- {"label":"§ 268","id":"NOR40098012","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
+<!-- {"label":"§ 268","id":"NOR40167718","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **VIERTER ABSCHNITT**
-**Vorschriften über die Prüfung, Offenlegung,**
-**Veröffentlichung und Zwangsstrafen**
+**Vorschriften über die Prüfung, Offenlegung, Veröffentlichung und Zwangsstrafen**
 **ERSTER TITEL**
 **Abschlußprüfung**
 **Pflicht zur Abschlußprüfung**
 § 268. (1) Der Jahresabschluß und der Lagebericht von Kapitalgesellschaften sind durch einen Abschlußprüfer zu prüfen. Dies gilt nicht für kleine Gesellschaften mit beschränkter Haftung (§ 221 Abs. 1), sofern diese nicht auf Grund gesetzlicher Vorschriften einen Aufsichtsrat haben müssen. Hat die erforderliche Prüfung nicht stattgefunden, so kann der Jahresabschluß nicht festgestellt werden. Umstände, die in einem Verfahren nach § 270 Abs. 3 geltend gemacht werden können, hindern die Gültigkeit der Prüfung nur, wenn ein solches Verfahren zur Bestellung eines anderen Abschlussprüfers geführt hat.
 (2) Der Konzernabschluß und der Konzernlagebericht von Gesellschaften sind durch einen Abschlußprüfer zu prüfen, bevor sie dem Aufsichtsrat der Muttergesellschaft vorgelegt werden.
-(3) Werden der Jahresabschluß, der Konzernabschluß, der Lagebericht oder der Konzernlagebericht nach Vorlage des Prüfungsberichts geändert, so ist die Änderung dem Abschlußprüfer bekanntzugeben, der sie mit ihren Auswirkungen zu prüfen hat. Über das Ergebnis der Prüfung ist zu berichten; der Bestätigungsvermerk ist gemäß § 274 entsprechend zu ergänzen, erforderlichenfalls einzuschränken oder zu versagen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 22/2015)
 (4) Abschlussprüfer (Konzernabschlussprüfer) können Wirtschaftsprüfer oder Wirtschaftsprüfungsgesellschaften sein.
 
 ## § 269
-<!-- {"label":"§ 269","id":"NOR40098013","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
+<!-- {"label":"§ 269","id":"NOR40167719","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Gegenstand und Umfang der Prüfung**
-§ 269. (1) In die Prüfung des Jahresabschlusses ist die Buchführung einzubeziehen. Die Prüfung des Jahresabschlusses und des Konzernabschlusses hat sich darauf zu erstrecken, ob die gesetzlichen Vorschriften und ergänzende Bestimmungen des Gesellschaftsvertrags oder der Satzung beachtet worden sind. Der Lagebericht und der Konzernlagebericht sind darauf zu prüfen, ob der Lagebericht mit dem Jahresabschluß und der Konzernlagebericht mit dem Konzernabschluß in Einklang stehen und ob die sonstigen Angaben im Lagebericht nicht eine falsche Vorstellung von der Lage des Unternehmens und im Konzernlagebericht von der Lage des Konzerns erwecken. Gegenstand der Abschlussprüfung ist auch, ob der Corporate Governance-Bericht (§ 243b) aufgestellt worden ist.
+§ 269. (1) Die Prüfung des Jahresabschlusses und des Konzernabschlusses hat sich darauf zu erstrecken, ob die gesetzlichen Vorschriften und ergänzende Bestimmungen des Gesellschaftsvertrags oder der Satzung beachtet worden sind. In die Prüfung des Jahresabschlusses ist die Buchführung einzubeziehen.
 (2) Der Abschlussprüfer des Konzernabschlusses trägt die volle Verantwortung für den Bestätigungsvermerk zum Konzernabschluss. Er hat auch die im Konzernabschluss zusammengefassten Jahresabschlüsse daraufhin zu prüfen, ob sie den Grundsätzen ordnungsmäßiger Buchführung entsprechen und ob die für die Übernahme in den Konzernabschluss maßgeblichen Vorschriften beachtet worden sind. Wenn in den Konzernabschluss einbezogene Unternehmen von anderen Abschlussprüfern geprüft werden, hat der Konzernabschlussprüfer deren Tätigkeit in geeigneter Weise zu überwachen, soweit dies für die Prüfung des Konzernabschlusses maßgeblich ist.
+(3) Der Lagebericht und der Konzernlagebericht von Kapitalgesellschaften sind darauf zu prüfen, ob der Lagebericht mit dem Jahresabschluss und der Konzernlagebericht mit dem Konzernabschluss in Einklang stehen und ob der Lagebericht und Konzernlagebericht nach den geltenden rechtlichen Anforderungen aufgestellt wurden. Gegenstand der Abschlussprüfung ist auch, ob ein nach § 243b oder § 267a erforderlicher Corporate Governance-Bericht aufgestellt worden ist.
+(4) Werden der Jahresabschluss, der Konzernabschluss, der Lagebericht oder der Konzernlagebericht nach Vorlage des Prüfungsberichts geändert, so ist die Änderung dem Abschlussprüfer bekanntzugeben, der sie mit ihren Auswirkungen zu prüfen hat. Über das Ergebnis der Prüfung ist zu berichten; der Bestätigungsvermerk ist gemäß § 274 entsprechend zu ergänzen und erforderlichenfalls zu ändern.
 
 ## § 269a
 <!-- {"label":"§ 269a","id":"NOR40098014","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
@@ -2053,13 +2057,13 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
 § 269a. Wenn und soweit die Europäische Kommission internationale Prüfungsstandards übernommen hat, sind Abschlussprüfungen und Konzernabschlussprüfungen unter Beachtung dieser Grundsätze durchzuführen.
 
 ## § 270
-<!-- {"label":"§ 270","id":"NOR40098015","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
+<!-- {"label":"§ 270","id":"NOR40167720","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Bestellung und Abberufung des Abschlußprüfers**
 § 270. (1) Der Abschlussprüfer des Jahresabschlusses wird von den Gesellschaftern gewählt; den Abschlussprüfer des Konzernabschlusses wählen die Gesellschafter des Mutterunternehmens. Wenn ein Aufsichtsrat besteht, hat dieser einen Vorschlag für die Wahl des Abschlussprüfers zu erstatten. Die Aufsichtsratsmitglieder sind zur Teilnahme an der Hauptversammlung (Generalversammlung), die über die Bestellung des Abschlussprüfers zu entscheiden hat, einzuladen. Der Abschlussprüfer soll jeweils vor Ablauf des Geschäftsjahrs gewählt werden, auf das sich seine Prüfungstätigkeit erstreckt. Der Aufsichtsrat hat unverzüglich nach der Wahl mit dem gewählten Prüfer den Vertrag über die Durchführung der Abschlussprüfung abzuschließen und das Entgelt zu vereinbaren. Falls kein Aufsichtsrat besteht, wird die Gesellschaft durch ihre gesetzlichen Vertreter vertreten. Das Entgelt hat in einem angemessenen Verhältnis zu den Aufgaben des Prüfers und dem voraussichtlichen Umfang der Prüfung zu stehen. Der Prüfungsvertrag und die Höhe des vereinbarten Entgelts dürfen an keinerlei Voraussetzungen oder Bedingungen geknüpft werden und nicht davon abhängen, ob der Prüfer neben der Prüfungstätigkeit zusätzliche Leistungen für die geprüfte Gesellschaft erbringt.
 (1a) Ein Wirtschaftsprüfer oder eine Wirtschaftsprüfungsgesellschaft, der oder die in einen Wahlvorschlag aufgenommen werden soll, hat vor Erstattung dieses Wahlvorschlags durch den Aufsichtsrat beziehungsweise vor der Wahl durch die Gesellschafter eine nach Leistungskategorien gegliederte Aufstellung über das für das vorangegangene Geschäftsjahr von der Gesellschaft erhaltene Entgelt vorzulegen und über seine (ihre) Einbeziehung in ein gesetzliches Qualitätssicherungssystem zu berichten. Darüber hinaus hat er (sie) alle Umstände darzulegen und zu dokumentieren, die seine (ihre) Befangenheit oder Ausgeschlossenheit begründen könnten sowie jene Schutzmaßnahmen, die getroffen worden sind, um eine unabhängige und unbefangene Prüfung sicherzustellen. Sofern aufgrund gesetzlicher Verpflichtung ein Prüfungsausschuss besteht, ist diesem schriftlich zu berichten.
 (2) Als Abschlußprüfer des Konzernabschlusses gilt, wenn kein anderer Prüfer bestellt wird, der Prüfer als bestellt, der für die Prüfung des in den Konzernabschluß einbezogenen Jahresabschlusses des Mutterunternehmens bestellt worden ist, wenn er die Voraussetzungen gemäß § 268 Abs. 4 erfüllt. Erfolgt die Einbeziehung auf Grund eines Zwischenabschlusses, so gilt, wenn kein anderer Prüfer bestellt wird, der Prüfer als bestellt, der für die Prüfung des letzten vor dem Konzernabschlußstichtag aufgestellten Jahresabschlusses des Mutterunternehmens bestellt worden ist.
-(3) Auf Antrag der gesetzlichen Vertreter, des Aufsichtsrats oder von Gesellschaftern, deren Anteile zusammen den zwanzigsten Teil des Nennkapitals oder den anteiligen Betrag von 350 000 Euro erreichen, hat der zur Ausübung der Gerichtsbarkeit in Handelssachen berufene Gerichtshof erster Instanz im Verfahren außer Streitsachen nach Anhörung der Beteiligten und des gewählten Prüfers einen anderen Abschlussprüfer zu bestellen, wenn dies aus einem in der Person des gewählten Prüfers liegenden wichtigen Grund geboten erscheint, insbesondere wenn ein Ausschlussgrund vorliegt oder sonst die Besorgnis einer Befangenheit besteht. Der Antrag ist binnen einem Monat nach dem Tag der Wahl des Abschlussprüfers zu stellen; Gesellschafter können den Antrag nur stellen, wenn sie gegen die Wahl des Abschlussprüfers bei der Beschlussfassung Widerspruch erklärt haben. Wird ein Ausschluss- oder Befangenheitsgrund erst nach der Wahl bekannt oder tritt er erst nach der Wahl ein, ist der Antrag binnen einem Monat nach dem Tag zu stellen, an dem der Antragsberechtigte Kenntnis davon erlangt hat oder ohne grobe Fahrlässigkeit hätte erlangen können. Stellen Aktionäre den Antrag, so haben sie glaubhaft zu machen, dass sie seit mindestens drei Monaten vor dem Tag der Hauptversammlung Inhaber der Aktien sind. Zur Glaubhaftmachung genügt eine eidesstättige Erklärung vor einem Notar. Unterliegt die Gesellschaft einer staatlichen Aufsicht, so kann auch die Aufsichtsbehörde den Antrag stellen. Der Antrag kann nach Erteilung des Bestätigungsvermerks, im Fall einer Nachtragsprüfung nach § 268 Abs. 3 nach Ergänzung des Bestätigungsvermerks, nicht mehr gestellt werden. Wegen eines Verstoßes gegen §§ 271 Abs. 1 bis 5, 271a oder 271b kann weder eine Nichtigkeits- noch eine Anfechtungsklage erhoben werden.
+(3) Auf Antrag der gesetzlichen Vertreter, des Aufsichtsrats oder von Gesellschaftern, deren Anteile zusammen den zwanzigsten Teil des Nennkapitals oder den anteiligen Betrag von 350 000 Euro erreichen, hat der zur Ausübung der Gerichtsbarkeit in Handelssachen berufene Gerichtshof erster Instanz im Verfahren außer Streitsachen nach Anhörung der Beteiligten und des gewählten Prüfers einen anderen Abschlussprüfer zu bestellen, wenn dies aus einem in der Person des gewählten Prüfers liegenden wichtigen Grund geboten erscheint, insbesondere wenn ein Ausschlussgrund vorliegt oder sonst die Besorgnis einer Befangenheit besteht. Der Antrag ist binnen einem Monat nach dem Tag der Wahl des Abschlussprüfers zu stellen; Gesellschafter können den Antrag nur stellen, wenn sie gegen die Wahl des Abschlussprüfers bei der Beschlussfassung Widerspruch erklärt haben. Wird ein Ausschluss- oder Befangenheitsgrund erst nach der Wahl bekannt oder tritt er erst nach der Wahl ein, ist der Antrag binnen einem Monat nach dem Tag zu stellen, an dem der Antragsberechtigte Kenntnis davon erlangt hat oder ohne grobe Fahrlässigkeit hätte erlangen können. Stellen Aktionäre den Antrag, so haben sie glaubhaft zu machen, dass sie seit mindestens drei Monaten vor dem Tag der Hauptversammlung Inhaber der Aktien sind. Zur Glaubhaftmachung genügt eine eidesstättige Erklärung vor einem Notar. Unterliegt die Gesellschaft einer staatlichen Aufsicht, so kann auch die Aufsichtsbehörde den Antrag stellen. Der Antrag kann nach Erteilung des Bestätigungsvermerks, im Fall einer Nachtragsprüfung nach § 269 Abs. 4 nach Ergänzung des Bestätigungsvermerks, nicht mehr gestellt werden. Wegen eines Verstoßes gegen §§ 271 Abs. 1 bis 5, 271a oder 271b kann weder eine Nichtigkeits- noch eine Anfechtungsklage erhoben werden.
 (4) Ist der Abschlußprüfer bis zum Ablauf des Geschäftsjahrs nicht gewählt worden, so hat der für den Sitz des Mutterunternehmens zuständige, zur Ausübung der Gerichtsbarkeit in Handelssachen berufene Gerichtshof erster Instanz im Verfahren außer Streitsachen auf Antrag der gesetzlichen Vertreter, mindestens zweier Mitglieder des Aufsichtsrats oder eines Gesellschafters den Abschlußprüfer zu bestellen. Gleiches gilt, wenn ein gewählter Abschlußprüfer den Abschluss des Prüfungsvertrags abgelehnt hat, weggefallen ist oder am rechtzeitigen Abschluß der Prüfung verhindert ist und ein anderer Abschlußprüfer nicht gewählt worden ist. Die gesetzlichen Vertreter sind verpflichtet, den Antrag zu stellen. Die Bestellung des Abschlußprüfers ist unanfechtbar.
 (5) Der vom Gericht bestellte Abschlußprüfer hat Anspruch auf Ersatz der notwendigen baren Auslagen und auf angemessene Entlohnung für seine Tätigkeit.
 (6) Der Abschlußprüfer kann den Prüfungsvertrag nur aus wichtigem Grund kündigen. Als wichtiger Grund ist es nicht anzusehen, wenn Meinungsverschiedenheiten zwischen Gesellschaft und Abschlußprüfer bestehen. Die Kündigung bedarf der Schriftform und ist zu begründen. Der Abschlußprüfer hat über das Ergebnis seiner bisherigen Prüfung zu berichten. § 273 ist entsprechend anzuwenden. Die zu prüfende Gesellschaft kann den Prüfungsvertrag nicht kündigen. Liegt auf Seiten des Prüfers ein wichtiger Grund vor, der seine Abberufung rechtfertigt, so ist Abs. 3 entsprechend anzuwenden.
@@ -2133,22 +2137,25 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
 (4) Der Abschlussprüfer hat diese Berichte zu unterzeichnen und den gesetzlichen Vertretern sowie den Mitgliedern des Aufsichtsrats vorzulegen. Ist bei einem unbeschränkt haftenden Gesellschafter einer unternehmerisch tätigen eingetragenen Personengesellschaft im Sinn des § 221 Abs. 5 ein Aufsichtsrat eingerichtet, so hat der Abschlussprüfer den Bericht hinsichtlich der Personengesellschaft auch den Mitgliedern dieses Aufsichtsrats vorzulegen.
 
 ## § 274
-<!-- {"label":"§ 274","id":"NOR40098021","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
+<!-- {"label":"§ 274","id":"NOR40167721","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Bestätigungsvermerk**
-§ 274. (1) Der Abschlussprüfer hat das Ergebnis seiner Prüfung in einem Bestätigungsvermerk zum Jahresabschluss oder Konzernabschluss zusammenzufassen. Der Bestätigungsvermerk umfasst
-- 1. eine Einleitung, die zumindest angibt, welcher Jahresabschluss beziehungsweise Konzernabschluss Gegenstand der gesetzlichen Abschlussprüfung ist und nach welchen Rechnungslegungsgrundsätzen er aufgestellt wurde,
-- 2. eine Beschreibung der Art und des Umfanges der gesetzlichen Abschlussprüfung, die zumindest Angaben über die Prüfungsgrundsätze enthält, nach denen die Prüfung durchgeführt wurde, sowie
-- 3. ein Prüfungsurteil, das zweifelsfrei ergibt, ob
-  - a) ein uneingeschränkter Bestätigungsvermerk erteilt,
-  - b) ein eingeschränkter Bestätigungsvermerk erteilt,
-  - c) der Bestätigungsvermerk auf Grund von Einwendungen versagt oder
-  - d) der Bestätigungsvermerk deshalb versagt wird, weil der Abschlussprüfer nicht in der Lage ist, ein Prüfungsurteil abzugeben.
-(2) In einem uneingeschränkten Bestätigungsvermerk (Abs. 1 Z 3 lit. a) hat der Abschlussprüfer zu erklären, dass die von ihm nach § 269 durchgeführte Prüfung zu keinen Einwendungen geführt hat und dass der geprüfte Jahres- oder Konzernabschluss auf Grund der bei der Prüfung gewonnenen Erkenntnisse des Abschlussprüfers den gesetzlichen Vorschriften entspricht und unter Beachtung der Grundsätze ordnungsmäßiger Buchführung oder sonstiger maßgeblicher Rechnungslegungsgrundsätze ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage des Unternehmens oder des Konzerns vermittelt. Der uneingeschränkte Bestätigungsvermerk ist in geeigneter Weise zu ergänzen, wenn zusätzliche Bemerkungen erforderlich erscheinen, um einen falschen Eindruck über den Inhalt der Prüfung und die Tragweite des Bestätigungsvermerks zu vermeiden.
-(3) Sind Einwendungen zu erheben, so hat der Abschlussprüfer seine Erklärung nach Abs. 2 erster Satz einzuschränken (Abs. 1 Z 3 lit. b) oder den Bestätigungsvermerk zu versagen (Abs. 1 Z 3 lit. c). Die Versagung ist in einen Vermerk, der nicht als Bestätigungsvermerk zu bezeichnen ist, aufzunehmen. Die Einschränkung oder Versagung ist zu begründen. Ein eingeschränkter Bestätigungsvermerk darf nur erteilt werden, wenn der geprüfte Abschluss unter Beachtung der vom Abschlussprüfer vorgenommenen, in ihrer Tragweite erkennbaren Einschränkung ein im Wesentlichen getreues Bild der Vermögens-, Finanz- und Ertragslage vermittelt.
-(4) Der Bestätigungsvermerk ist auch dann zu versagen, wenn der Abschlussprüfer nach Ausschöpfung aller angemessenen Möglichkeiten zur Klärung des Sachverhalts nicht in der Lage ist, ein Prüfungsurteil abzugeben (Abs. 1 Z 3 lit. d).
-(5) Der Bestätigungsvermerk hat auch eine Aussage darüber zu enthalten, ob der Lagebericht oder der Konzernlagebericht nach dem Urteil des Abschlussprüfers mit dem Jahresabschluss oder mit dem Konzernabschluss in Einklang steht und ob die Angaben nach § 243a zutreffen.
-(6) Der Abschlussprüfer hat den Bestätigungsvermerk oder den Vermerk über seine Versagung unter Angabe von Ort und Tag zu unterzeichnen. Der Bestätigungsvermerk oder der Vermerk über seine Versagung ist auch in den Prüfungsbericht aufzunehmen.
+§ 274. (1) Der Abschlussprüfer hat das Ergebnis seiner Prüfung in einem Bestätigungsvermerk zusammenzufassen. Der Bestätigungsvermerk umfasst
+- 1. eine Einleitung, die zumindest das Unternehmen angibt, dessen Jahresabschluss beziehungsweise Konzernabschluss Gegenstand der Abschlussprüfung ist, weiters den Abschlussstichtag und den Abschlusszeitraum sowie die Rechnungslegungsgrundsätze, nach denen der Abschluss aufgestellt wurde,
+- 2. eine Beschreibung der Art und des Umfanges der Abschlussprüfung, die zumindest Angaben über die Prüfungsgrundsätze enthält, nach denen die Abschlussprüfung durchgeführt wurde, sowie
+- 3. ein Prüfungsurteil, das entweder ein uneingeschränktes, ein eingeschränktes oder ein negatives ist und zweifelsfrei Auskunft darüber gibt, ob nach Auffassung des Abschlussprüfers der Jahresabschluss oder Konzernabschluss den gesetzlichen Vorschriften entspricht und unter Beachtung der maßgeblichen Rechnungslegungsgrundsätzen ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage des Unternehmens oder des Konzerns vermittelt.
+(2) Ist der Abschlussprüfer nicht in der Lage, ein Prüfungsurteil abzugeben, so hat er dies im Bestätigungsvermerk anzugeben.
+(3) Im Bestätigungsvermerk ist auf alle anderen Umstände zu verweisen, auf die der Abschlussprüfer in besonderer Weise aufmerksam gemacht hat, ohne das Prüfungsurteil einzuschränken.
+(4) Der Bestätigungsvermerk muss eine Erklärung zu etwaigen wesentlichen Unsicherheiten in Verbindung mit den Ereignissen oder Gegebenheiten enthalten, die erhebliche Zweifel an der Fähigkeit des Unternehmens zur Fortführung der Unternehmenstätigkeit aufwerfen können.
+(5) Der Bestätigungsvermerk umfasst ferner
+- 1. ein Urteil darüber, ob der Lagebericht oder Konzernlagebericht
+  - a. mit dem Jahresabschluss beziehungsweise Konzernabschluss des betreffenden Geschäftsjahres in Einklang steht,
+  - b. nach den geltenden rechtlichen Anforderungen aufgestellt wurde und
+  - c. gegebenenfalls zutreffende Angaben nach § 243a enthält sowie
+- 2. eine Erklärung, ob angesichts der bei der Prüfung gewonnenen Erkenntnisse und des gewonnenen Verständnisses über das Unternehmen und sein Umfeld wesentliche fehlerhafte Angaben im Lagebericht beziehungsweise Konzernlagebericht festgestellt wurden, wobei auf die Art dieser fehlerhaften Angaben einzugehen ist.
+(6) Wurde die Abschlussprüfung von mehr als einem Abschlussprüfer durchgeführt, so haben sie sich auf die Ergebnisse der Abschlussprüfung zu einigen und einen gemeinsamen Bestätigungsvermerk und ein gemeinsames Prüfungsurteil zu erteilen. Bei Uneinigkeit hat jeder Abschlussprüfer ein eigenes Urteil in einem gesonderten Absatz des Bestätigungsvermerks abzugeben und die Gründe für die Uneinigkeit darzulegen.
+(7) Der Bestätigungsvermerk ist vom Abschlussprüfer unter Angabe des Datums und des Ortes der Niederlassung zu unterzeichnen. Wird eine Abschlussprüfung von einer Prüfungsgesellschaft durchgeführt, so ist der Bestätigungsvermerk zumindest vom verantwortlichen Abschlussprüfer zu unterzeichnen. Sind mehr als ein Abschlussprüfer gleichzeitig beauftragt worden, so ist der Bestätigungsvermerk von allen verantwortlichen Abschlussprüfern zu unterzeichnen, welche die Abschlussprüfung durchgeführt haben.
+(8) Der Bestätigungsvermerk ist schriftlich zu verfassen und hat die Ergebnisse der Prüfung deutlich und in übersichtlicher Form darzustellen. Der Bestätigungsvermerk ist auch in den Prüfungsbericht (§ 273) aufzunehmen.
 
 ## § 275
 <!-- {"label":"§ 275","id":"NOR40109008","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
@@ -2167,44 +2174,41 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
 § 276. Bei Meinungsverschiedenheiten zwischen dem Abschlußprüfer und der Gesellschaft über die Auslegung und Anwendung von gesetzlichen Vorschriften sowie von Bestimmungen des Gesellschaftsvertrags oder der Satzung über den Jahresabschluß, Lagebericht, Konzernabschluß oder Konzernlagebericht entscheidet auf Antrag des Abschlußprüfers oder der gesetzlichen Vertreter der Gesellschaft ausschließlich der für den Sitz des Unternehmens zuständige, zur Ausübung der Gerichtsbarkeit in Handelssachen berufene Gerichtshof erster Instanz im Verfahren außer Streitsachen.
 
 ## § 277
-<!-- {"label":"§ 277","id":"NOR40098023","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
+<!-- {"label":"§ 277","id":"NOR40167722","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **ZWEITER TITEL**
 **Offenlegung, Veröffentlichung und Vervielfältigung, Prüfung durch das Firmenbuchgericht**
 **Offenlegung**
-§ 277. (1) Die gesetzlichen Vertreter von Kapitalgesellschaften haben den Jahresabschluß und den Lagebericht sowie gegebenenfalls den Corporate Governance-Bericht nach seiner Behandlung in der Hauptversammlung (Generalversammlung), jedoch spätestens neun Monate nach dem Bilanzstichtag, mit dem Bestätigungsvermerk oder dem Vermerk über dessen Versagung oder Einschränkung beim Firmenbuchgericht des Sitzes der Kapitalgesellschaft einzureichen; innerhalb derselben Frist sind der Bericht des Aufsichtsrats, der Vorschlag über die Verwendung des Ergebnisses und der Beschluß über dessen Verwendung einzureichen. Werden zur Wahrung dieser Frist der Jahresabschluß und der Lagebericht sowie gegebenenfalls der Corporate Governance-Bericht ohne die anderen Unterlagen eingereicht, so sind der Bericht und der Vorschlag nach ihrem Vorliegen, die Beschlüsse nach der Beschlußfassung und der Vermerk nach der Erteilung unverzüglich einzureichen. Wird der Jahresabschluß bei nachträglicher Prüfung oder Feststellung geändert, so ist auch diese Änderung einzureichen.
-(2) Der Vorstand einer großen Aktiengesellschaft (§ 221 Abs. 3) hat die Veröffentlichung des Jahresabschlusses unmittelbar nach seiner Behandlung in der Hauptversammlung, jedoch spätestens neun Monate nach dem Bilanzstichtag, mit dem Bestätigungsvermerk oder dem Vermerk über dessen Versagung oder Einschränkung im „Amtsblatt zur Wiener Zeitung“ zu veranlassen. Der Nachweis über die Veranlassung dieser Veröffentlichung ist gleichzeitig mit den in Abs. 1 bezeichneten Unterlagen beim Firmenbuchgericht einzureichen. Bei der Veröffentlichung ist das Firmenbuchgericht und die Firmenbuchnummer anzugeben. Dies gilt auch für allfällige Änderungen (Abs. 1 letzter Satz).
-(3) In der Veröffentlichung können alle Posten in vollen 1 000 Euro angegeben werden.
+§ 277. (1) Die gesetzlichen Vertreter von Kapitalgesellschaften haben den Jahresabschluss und den Lagebericht sowie gegebenenfalls den Corporate Governance-Bericht und den Bericht über Zahlungen an staatliche Stellen nach seiner Behandlung in der Hauptversammlung (Generalversammlung), jedoch spätestens neun Monate nach dem Bilanzstichtag, mit dem Bestätigungsvermerk beim Firmenbuchgericht des Sitzes der Kapitalgesellschaft einzureichen; innerhalb derselben Frist sind der Bericht des Aufsichtsrats und der Beschluss über die Verwendung des Ergebnisses einzureichen. Werden zur Wahrung dieser Frist der Jahresabschluss und der Lagebericht sowie gegebenenfalls der Corporate Governance-Bericht und der Bericht über Zahlungen an staatliche Stellen ohne die anderen Unterlagen eingereicht, so sind der Bericht des Aufsichtsrats nach seinem Vorliegen, die Beschlüsse nach der Beschlussfassung und der Vermerk nach der Erteilung unverzüglich einzureichen. Wird der Jahresabschluss bei nachträglicher Prüfung oder Feststellung geändert, so ist auch diese Änderung einzureichen.
+(2) Der Vorstand einer großen Aktiengesellschaft (§ 221 Abs. 3) hat die Veröffentlichung des Jahresabschlusses unmittelbar nach seiner Behandlung in der Hauptversammlung, jedoch spätestens neun Monate nach dem Bilanzstichtag, mit dem Bestätigungsvermerk im „Amtsblatt zur Wiener Zeitung“ zu veranlassen. Der Nachweis über die Veranlassung dieser Veröffentlichung ist gleichzeitig mit den in Abs. 1 bezeichneten Unterlagen beim Firmenbuchgericht einzureichen. Bei der Veröffentlichung ist das Firmenbuchgericht und die Firmenbuchnummer anzugeben. Dies gilt auch für allfällige Änderungen (Abs. 1 letzter Satz).
+(3) In der Offenlegung und der Veröffentlichung können alle Posten in vollen 1 000 Euro angegeben werden, nach Maßgabe der Wesentlichkeit (§ 189a Z 10) auch in größeren Einheiten.
 (4) Die gesetzlichen Vertreter von Kapitalgesellschaften haben spätestens mit den Einreichungen gemäß Abs. 1 und 2 oder auf dem Jahresabschluss selbst anzugeben, in welche der Größenklassen des § 221 Abs. 1 bis 3 die Gesellschaft unter Bedachtnahme auf § 221 Abs. 4 im betreffenden Geschäftsjahr einzuordnen ist.
 (5) Sonstige Veröffentlichungs- und Informationspflichten bleiben unberührt.
-(6) Jahresabschlüsse sind elektronisch einzureichen und in die Datenbank des Firmenbuchs (§ 29 FBG) aufzunehmen. Überschreiten die Umsatzerlöse in den zwölf Monaten vor dem Abschlussstichtag des einzureichenden Jahresabschlusses nicht 70 000 Euro, kann der Jahresabschluss auch in Papierform eingereicht werden. Die Umsatzerlöse sind gleichzeitig mit der Einreichung bekannt zu geben. In Papierform eingereichte Jahresabschlüsse müssen für die Aufnahme in die Datenbank des Firmenbuchs geeignet sein. Der Bundesminister für Justiz kann durch Verordnung nähere Bestimmungen über die äußere Form der Jahresabschlüsse festlegen.
+(6) Die Unterlagen nach Abs. 1 sind elektronisch einzureichen, in die Urkundensammlung des Firmenbuchs aufzunehmen und gemäß §§ 33 f. FBG öffentlich zugänglich zu machen. Überschreiten die Umsatzerlöse in den zwölf Monaten vor dem Abschlussstichtag des einzureichenden Jahresabschlusses nicht 70 000 Euro, kann der Jahresabschluss auch in Papierform eingereicht werden. Die Umsatzerlöse sind gleichzeitig mit der Einreichung bekannt zu geben. In Papierform eingereichte Jahresabschlüsse müssen für die Aufnahme in die Datenbank des Firmenbuchs geeignet sein. Der Bundesminister für Justiz kann durch Verordnung nähere Bestimmungen über die äußere Form der Jahresabschlüsse festlegen.
 (7) Nach der Aufnahme der Jahresabschlüsse in die Datenbank des Firmenbuchs hat sie das Gericht in elektronischer Form der Wirtschaftskammer Österreich, der Österreichischen Bundesarbeitskammer und der Präsidentenkonferenz der Landwirtschaftskammern Österreichs (Landwirtschaftskammer Österreich – LKÖ) zur Verfügung zu stellen; dies gilt jedoch nicht für die Jahresabschlüsse von kleinen Gesellschaften mit beschränkter Haftung (§ 221 Abs. 1).
 (8) Die Oesterreichische Nationalbank ist berechtigt, von der BundesrechenzentrumGmbH die elektronische Übermittlung elektronisch eingereichter Jahresabschlüsse gegen kostendeckendes Entgelt zu verlangen, soweit sie diese Daten zur Erfüllung der ihr gesetzlich oder gemeinschaftsrechtlich zugewiesenen Aufgaben benötigt. Sie ist weiters berechtigt, die Daten an die Bundesanstalt Statistik Österreich weiterzugeben, soweit diese die Daten zur Erfüllung der ihr gesetzlich oder gemeinschaftsrechtlich zugewiesenen Aufgaben benötigt.
 
 ## § 278
-<!-- {"label":"§ 278","id":"NOR12038660","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 278","id":"NOR40167723","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Offenlegung für kleine Gesellschaften mit beschränkter Haftung**
-§ 278. (1) Auf kleine Gesellschaften mit beschränkter Haftung § 221 Abs. 1) ist § 277 mit der Maßgabe anzuwenden, daß die gesetzlichen Vertreter nur die Bilanz und den Anhang einzureichen haben. Die offenzulegende Bilanz braucht nur die in § 224 Abs. 2 und 3 mit Buchstaben und römischen Zahlen bezeichneten Posten, der Anhang nur die in § 242 Abs. 2 aufgezählten, mit Ausnahme der die Gewinn- und Verlustrechnung betreffenden Angaben, zu enthalten. Ist die Gesellschaft gemäß § 268 Abs. 1 prüfungspflichtig, so ist auch der Bestätigungsvermerk oder der Vermerk über dessen Versagung oder Einschränkung einzureichen.
+§ 278. (1) Auf kleine Gesellschaften mit beschränkter Haftung (§ 221 Abs. 1) ist § 277 mit der Maßgabe anzuwenden, dass die gesetzlichen Vertreter nur die Bilanz und den Anhang, bei Kleinstkapitalgesellschaften nur die Bilanz, einzureichen haben. Die offenzulegende Bilanz braucht nur die in § 224 Abs. 2 und 3 mit Buchstaben und römischen Zahlen versehenen Posten zu enthalten, wobei beim Posten nach § 224 Abs. 2 B II alle zusammengefassten Forderungen mit einer Restlaufzeit von mehr als einem Jahr und beim Posten nach § 224 Abs. 3 C alle zusammengefassten Verbindlichkeiten mit einer Restlaufzeit von mehr als einem Jahr gesondert anzugeben sind; die Angaben nach § 229 Abs. 1 erster bis dritter Satz sind zu machen. Ist die Gesellschaft gemäß § 268 Abs. 1 prüfungspflichtig, so ist auch der Bestätigungsvermerk einzureichen.
 (2) Der Bundesminister für Justiz hat durch Verordnung ein Formblatt festzulegen, dessen Verwendung zur Erfüllung der Verpflichtung gemäß Abs. 1 ausreichend ist.
 
 ## § 279
-<!-- {"label":"§ 279","id":"NOR12038661","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 279","id":"NOR40167724","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Offenlegung für kleine und mittelgroße Aktiengesellschaften und mittelgroße Gesellschaften mit beschränkter Haftung**
-§ 279. Für die Offenlegung kleiner und mittelgroßer Aktiengesellschaften (§ 221 Abs. 1 und Abs. 2) und mittelgroßer Gesellschaften mit beschränkter Haftung (§ 221 Abs. 2) gilt folgendes:
-- 1. Die offenzulegende Bilanz braucht nur die in § 224 Abs. 2 und 3 mit Buchstaben und römischen Zahlen bezeichneten, zusätzlich jedoch die folgenden Posten zu enthalten:
-auf der Aktivseite die Posten A I 2, A II 1, 2, 3 und 4, A III 1, 2, 3 und 4, B II 2 und 3, B III 1, auf der Passivseite die Posten C 1 und 2 und D 1, 2, 6 und 7.
-Aktiengesellschaften haben die Angabe gemäß § 225 Abs. 5 zu machen.
-- 2. Die Posten des § 231 Abs. 2 Z 1 bis 3 und 5 und Abs. 3 Z 1 bis 3 dürfen zu einem Posten unter der Bezeichnung „Rohergebnis“ im Fall des Abs. 2 bzw. „Bruttoergebnis vom Umsatz“ im Fall des Abs. 3 zusammengefaßt werden; die Offenlegung der Angabe gemäß § 237 Z 4 lit. a kann unterbleiben.
-- 3. Der offenzulegende Anhang braucht die Angaben gemäß § 208 Abs. 3 und § 237 Z 6 und 9 nicht zu enthalten.
+§ 279. Für die Offenlegung kleiner und mittelgroßer Aktiengesellschaften (§ 221 Abs. 1 und Abs. 2) und mittelgroßer Gesellschaften mit beschränkter Haftung (§ 221 Abs. 2) gilt Folgendes:
+- 1. Die offenzulegende Bilanz braucht nur die in § 224 Abs. 2 und 3 mit Buchstaben und römischen Zahlen bezeichneten, zusätzlich jedoch die folgenden Posten zu enthalten: auf der Aktivseite die Posten A I 2, A II 1, 2, 3 und 4, A III 1, 2, 3 und 4, B II 2 und 3, B III 1, auf der Passivseite die Posten B 1 und 2 und C 1, 2, 6 und 7. Forderungen mit einer Restlaufzeit von mehr als einem Jahr sind bei den Posten nach § 224 Abs. 2 B II 2 und 3 gesondert auszuweisen, ebenso Verbindlichkeiten mit einer Restlaufzeit von mehr als einem Jahr bei den Posten nach § 224 Abs. 3 C 1, 2, 6 und 7. Die Angaben nach § 229 sind zu machen.
+- 2. Die Posten des § 231 Abs. 2 Z 1 bis 3 und 5 und Abs. 3 Z 1 bis 3 dürfen zu einem Posten unter der Bezeichnung „Rohergebnis“ zusammengefasst werden.
 
 ## § 280
-<!-- {"label":"§ 280","id":"NOR12038662","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 280","id":"NOR40167725","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Offenlegung des Konzernabschlusses**
-§ 280. (1) Die gesetzlichen Vertreter einer Gesellschaft, die einen Konzernabschluß aufzustellen hat, haben den Konzernabschluß mit dem Bestätigungsvermerk oder dem Vermerk über dessen Versagung gleichzeitig mit dem Jahresabschluß unter Beifügung der bezeichneten Unterlagen und des Konzernlageberichts beim Firmenbuchgericht des Sitzes der Gesellschaft einzureichen. § 277 Abs. 2 ist für die Veröffentlichung des Konzernabschlusses sinngemäß anzuwenden, wenn ein Tochterunternehmen eine große Aktiengesellschaft mit Sitz im Inland ist.
-(2) Ist ein Tochterunternehmen in einen ausländischen Konzernabschluß mit befreiender Wirkung gemäß § 245 Abs. 1 einbezogen, so hat es diesen in deutscher Sprache bei dem zuständigen Firmenbuchgericht zu hinterlegen; das gleiche gilt, falls eine große Kapitalgesellschaft in einen ausländischen Konzernabschluß einbezogen ist.
+§ 280. (1) Die gesetzlichen Vertreter einer Gesellschaft, die einen Konzernabschluss aufzustellen hat, haben den Konzernabschluss und den Konzernlagebericht sowie gegebenenfalls den konsolidierten Corporate Governance-Bericht und den konsolidierten Bericht über Zahlungen an staatliche Stellen mit dem Bestätigungsvermerk gleichzeitig mit dem Jahresabschluss beim Firmenbuchgericht des Sitzes der Gesellschaft einzureichen. § 277 Abs. 3 und Abs. 6 erster Satz gelten sinngemäß. § 277 Abs. 2 ist für die Veröffentlichung des Konzernabschlusses sinngemäß anzuwenden, wenn ein Tochterunternehmen eine große Aktiengesellschaft mit Sitz im Inland ist.
+(2) Ist ein Tochterunternehmen in einen ausländischen Konzernabschluß mit befreiender Wirkung gemäß § 245 Abs. 1 einbezogen, so hat es diesen in deutscher Sprache oder in einer in internationalen Finanzkreisen gebräuchlichen Sprache bei dem zuständigen Firmenbuchgericht zu hinterlegen; das gleiche gilt, falls eine große Kapitalgesellschaft in einen ausländischen Konzernabschluß einbezogen ist.
 (3) und (4) (Anm.: aufgehoben durch BGBl. Nr. 304/1996)
 
 ## § 280a
@@ -2214,14 +2218,15 @@ Aktiengesellschaften haben die Angabe gemäß § 225 Abs. 5 zu machen.
 § 280a. Bei Zweigniederlassungen von ausländischen Kapitalgesellschaften haben die Vertreter der Zweigniederlassung die Unterlagen der Rechnungslegung, die nach dem für die Hauptniederlassung der Gesellschaft maßgeblichen Recht erstellt, geprüft und offengelegt worden sind, gemäß den §§ 277, 281 und 282 in deutscher Sprache offenzulegen.
 
 ## § 281
-<!-- {"label":"§ 281","id":"NOR40078390","since":"2006-07-01","amended_by":"BGBl. I Nr. 103/2006"} -->
+<!-- {"label":"§ 281","id":"NOR40167726","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Form und Inhalt der Unterlagen bei der Offenlegung, Veröffentlichung und Vervielfältigung**
-§ 281. (1) Bei der vollständigen oder teilweisen Offenlegung des Jahresabschlusses und des Konzernabschlusses und bei der Veröffentlichung oder Vervielfältigung in anderer Form auf Grund des Gesellschaftsvertrags oder der Satzung sind der Jahresabschluß und der Konzernabschluß so wiederzugeben, daß sie den für ihre Aufstellung maßgeblichen Vorschriften entsprechen; sie haben in diesem Rahmen vollständig und richtig zu sein. Wurde der Jahresabschluß oder der Konzernabschluß auf Grund gesetzlicher Vorschriften durch einen Abschlußprüfer geprüft, so ist jeweils der vollständige Wortlaut des Bestätigungsvermerks oder des Vermerks über dessen Versagung wiederzugeben; wird der Jahresabschluß wegen der Inanspruchnahme von Erleichterungen nur teilweise offengelegt und bezieht sich der Bestätigungsvermerk auf den vollständigen Jahresabschluß, so ist hierauf hinzuweisen.
-(2) Werden der Jahresabschluß oder der Konzernabschluß in Veröffentlichungen und Vervielfältigungen, die nicht durch Gesetz, Gesellschaftsvertrag oder Satzung vorgeschrieben sind, nicht in der gemäß Abs. 1 vorgeschriebenen Form wiedergegeben, so ist jeweils in einer Überschrift darauf hinzuweisen, daß es sich nicht um eine der gesetzlichen Form entsprechende Veröffentlichung handelt. Ein Bestätigungsvermerk darf nicht beigefügt werden. Ist jedoch auf Grund gesetzlicher Vorschriften eine Prüfung durch einen Abschlußprüfer erfolgt, so ist anzugeben, ob der Abschlußprüfer den in gesetzlicher Form erstellten Jahresabschluß oder den Konzernabschluß bestätigt hat oder ob er die Bestätigung eingeschränkt oder versagt hat. Ferner ist anzugeben, bei welchem Firmenbuch und in welcher Nummer des Bekanntmachungsblattes die Offenlegung erfolgt oder daß die Offenlegung noch nicht erfolgt ist.
+§ 281. (1) Bei der vollständigen oder teilweisen Offenlegung des Jahresabschlusses und des Konzernabschlusses und bei der Veröffentlichung oder Vervielfältigung in anderer Form auf Grund des Gesellschaftsvertrags oder der Satzung sind der Jahresabschluß und der Konzernabschluß so wiederzugeben, daß sie den für ihre Aufstellung maßgeblichen Vorschriften entsprechen; sie haben in diesem Rahmen vollständig und richtig zu sein. Wurde der Jahresabschluß oder der Konzernabschluß auf Grund gesetzlicher Vorschriften durch einen Abschlußprüfer geprüft, so ist jeweils der vollständige Wortlaut des Bestätigungsvermerks wiederzugeben; wird der Jahresabschluß wegen der Inanspruchnahme von Erleichterungen nur teilweise offengelegt und bezieht sich der Bestätigungsvermerk auf den vollständigen Jahresabschluß, so ist hierauf hinzuweisen.
+(2) Werden der Jahresabschluß oder der Konzernabschluß in Veröffentlichungen und Vervielfältigungen, die nicht durch Gesetz, Gesellschaftsvertrag oder Satzung vorgeschrieben sind, nicht in der gemäß Abs. 1 vorgeschriebenen Form wiedergegeben, so ist jeweils in einer Überschrift darauf hinzuweisen, daß es sich nicht um eine der gesetzlichen Form entsprechende Veröffentlichung handelt. Ein Bestätigungsvermerk darf nicht beigefügt werden. Im Fall einer verpflichtenden Abschlussprüfung ist jedoch über den Inhalt des Bestätigungsvermerks zu dem in gesetzlicher Form erstellten Jahresabschluss oder Konzernabschluss einschließlich der Angaben nach § 274 Abs. 3 zu berichten. Ferner ist anzugeben, bei welchem Firmenbuch und in welcher Nummer des Bekanntmachungsblattes die Offenlegung erfolgt oder daß die Offenlegung noch nicht erfolgt ist.
+(3) In den Dokumenten, die den Jahresabschluss und den Konzernabschluss enthalten, sind die in § 14 Abs. 1 erster Satz vorgeschriebenen Informationen anzugeben.
 
 ## § 282
-<!-- {"label":"§ 282","id":"NOR12038664","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 282","id":"NOR40181539","since":"2015-07-20","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **DRITTER TITEL**
 **Prüfungspflicht und Zwangsstrafen**
@@ -2231,16 +2236,33 @@ Aktiengesellschaften haben die Angabe gemäß § 225 Abs. 5 zu machen.
 (3) Ist eine gebotene Veröffentlichung unterblieben, so hat das Gericht diese Tatsache ohne Durchführung eines Verbesserungsverfahrens auf Kosten der Gesellschaft bekanntzumachen, wenn dies ein Gesellschafter, Gläubiger, Betriebsrat (Zentralbetriebsrat) oder eine gesetzliche Interessenvertretung beantragt. Die Antragsberechtigung ist glaubhaft zu machen. Ein späterer Wegfall der Antragsberechtigung ist unschädlich. Der Antrag kann nicht zurückgenommen werden.
 
 ## § 283
-<!-- {"label":"§ 283","id":"NOR40124556","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 283","id":"NOR40167728","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Zwangsstrafen**
-§ 283. (1) Die Vorstandsmitglieder (Geschäftsführer) oder die Abwickler sind, unbeschadet der allgemeinen unternehmensrechtlichen Vorschriften, zur zeitgerechten Befolgung der §§ 244, 245, 247, 270, 272 und 277 bis 280, die Aufsichtsratsmitglieder zur Befolgung des § 270 und im Fall einer inländischen Zweigniederlassung einer ausländischen Kapitalgesellschaft die für diese im Inland vertretungsbefugten Personen zur Befolgung des § 280a vom Gericht durch Zwangsstrafen von 700 Euro bis zu 3 600 Euro anzuhalten. Die Zwangsstrafe ist nach Ablauf der Offenlegungsfrist zu verhängen. Sie ist wiederholt zu verhängen, soweit die genannten Organe ihren Pflichten nach je weiteren zwei Monaten noch nicht nachgekommen sind.
-(2) Ist die Offenlegung nach Abs. 1 nicht bis zum letzten Tag der Offenlegungsfrist erfolgt, so ist – sofern die Offenlegung nicht bis zum Tag vor Erlassung der Zwangsstrafverfügung bei Gericht eingelangt ist – ohne vorausgehendes Verfahren durch Strafverfügung eine Zwangsstrafe von 700 Euro zu verhängen. Von der Verhängung einer Zwangsstrafverfügung kann abgesehen werden, wenn das in Abs. 1 genannte Organ offenkundig durch ein unvorhergesehenes oder unabwendbares Ereignis an der fristgerechten Offenlegung gehindert war. In diesem Fall kann – soweit bis dahin noch keine Offenlegung erfolgt ist – mit der Verhängung der Zwangsstrafverfügung bis zum Ablauf von vier Wochen nach Wegfall des Hindernisses, welches der Offenlegung entgegenstand, zugewartet werden. Zwangsstrafverfügungen sind wie Klagen zuzustellen. Gegen die Zwangsstrafverfügung kann das jeweilige Organ binnen 14 Tagen Einspruch erheben, andernfalls erwächst die Zwangsstrafverfügung in Rechtskraft. Im Einspruch sind die Gründe für die Nichtbefolgung der in Abs. 1 genannten Pflichten anzuführen. Gegen die Versäumung der Einspruchsfrist kann Wiedereinsetzung in den vorigen Stand bewilligt werden (§ 21 AußStrG). Ist der Einspruch verspätet oder fehlt ihm jegliche Begründung, so ist er mit Beschluss zurückzuweisen.
-(3) Mit der rechtzeitigen Erhebung des begründeten Einspruchs tritt die Zwangsstrafverfügung außer Kraft. Über die Verhängung der Zwangsstrafe ist im ordentlichen Verfahren mit Beschluss zu entscheiden. Ist nicht mit Einstellung des Zwangsstrafverfahrens vorzugehen, so kann – ohne vorherige Androhung – eine Zwangsstrafe von 700 Euro bis 3 600 Euro verhängt werden. Gegen die Verhängung einer Zwangsstrafe im ordentlichen Verfahren steht dem jeweiligen Organ ein Rechtsmittel zu (§§ 45 ff. AußStrG).
-(4) Ist die Offenlegung innerhalb von zwei Monaten nach Ablauf des letzten Tages der Offenlegungsfrist noch immer nicht erfolgt, so ist durch Strafverfügung eine weitere Zwangsstrafe von 700 Euro zu verhängen. Das Gleiche gilt bei Unterbleiben der Offenlegung für jeweils weitere zwei Monate; wird gegen eine solche Zwangsstrafverfügung Einspruch erhoben, so ist der Beschluss über die verhängte Zwangsstrafe zu veröffentlichen.
+§ 283. (1) Die gesetzlichen Vertreter der Gesellschaft sind, unbeschadet der allgemeinen unternehmensrechtlichen Vorschriften, zur zeitgerechten Befolgung der §§ 277 und 280 vom Gericht durch Zwangsstrafen von 700 Euro bis 3 600 Euro, bei Kleinstkapitalgesellschaften (§ 221 Abs. 1a) von 350 Euro bis 1 800 Euro anzuhalten. Die Zwangsstrafe ist nach Ablauf der Offenlegungsfrist zu verhängen. Sie ist wiederholt zu verhängen, soweit die genannten Organe ihren Pflichten nach je weiteren zwei Monaten noch nicht nachgekommen sind. Eine Gesellschaft ist als Kleinstkapitalgesellschaft im Sinn dieser Bestimmung anzusehen, wenn sie die gesetzlichen Vertreter zuletzt in plausibler Weise als solche eingestuft haben (§ 277 Abs. 4), es sei denn, es liegen Hinweise vor, dass die Schwellenwerte mittlerweile überschritten wurden. Ansonsten wird eine Kleinstkapitalgesellschaft nur über rechtzeitigen Einwand der Partei als solche behandelt, wobei § 282 Abs. 2 anzuwenden ist.
+(2) Ist die Offenlegung nach Abs. 1 nicht bis zum letzten Tag der Offenlegungsfrist erfolgt, so ist – sofern die Offenlegung nicht bis zum Tag vor Erlassung der Zwangsstrafverfügung bei Gericht eingelangt ist – ohne vorausgehendes Verfahren durch Strafverfügung eine Zwangsstrafe von 700 Euro, bei Kleinstkapitalgesellschaften (§ 221 Abs. 1a) von 350 Euro zu verhängen. Von der Verhängung einer Zwangsstrafverfügung kann abgesehen werden, wenn das in Abs. 1 genannte Organ offenkundig durch ein unvorhergesehenes oder unabwendbares Ereignis an der fristgerechten Offenlegung gehindert war. In diesem Fall kann – soweit bis dahin noch keine Offenlegung erfolgt ist – mit der Verhängung der Zwangsstrafverfügung bis zum Ablauf von vier Wochen nach Wegfall des Hindernisses, welches der Offenlegung entgegenstand, zugewartet werden. Zwangsstrafverfügungen sind wie Klagen zuzustellen. Gegen die Zwangsstrafverfügung kann das jeweilige Organ binnen 14 Tagen Einspruch erheben, andernfalls erwächst die Zwangsstrafverfügung in Rechtskraft. Im Einspruch sind die Gründe für die Nichtbefolgung der in Abs. 1 genannten Pflichten anzuführen. Gegen die Versäumung der Einspruchsfrist kann Wiedereinsetzung in den vorigen Stand bewilligt werden (§ 21 AußStrG). Ist der Einspruch verspätet oder fehlt ihm jegliche Begründung, so ist er mit Beschluss zurückzuweisen.
+(3) Mit der rechtzeitigen Erhebung des begründeten Einspruchs tritt die Zwangsstrafverfügung außer Kraft. Über die Verhängung der Zwangsstrafe ist im ordentlichen Verfahren mit Beschluss zu entscheiden. Ist nicht mit Einstellung des Zwangsstrafverfahrens vorzugehen, so kann – ohne vorherige Androhung – eine Zwangsstrafe von 700 Euro bis 3 600 Euro, bei Kleinstkapitalgesellschaften (§ 221 Abs. 1a) von 350 Euro bis 1 800 Euro verhängt werden. Gegen die Verhängung einer Zwangsstrafe im ordentlichen Verfahren steht dem jeweiligen Organ ein Rechtsmittel zu (§§ 45 ff. AußStrG).
+(4) Ist die Offenlegung innerhalb von zwei Monaten nach Ablauf des letzten Tages der Offenlegungsfrist noch immer nicht erfolgt, so ist durch Strafverfügung eine weitere Zwangsstrafe von 700 Euro, bei Kleinstkapitalgesellschaften (§ 221 Abs. 1a) von 350 Euro zu verhängen. Das Gleiche gilt bei Unterbleiben der Offenlegung für jeweils weitere zwei Monate; wird gegen eine solche Zwangsstrafverfügung Einspruch erhoben, so ist der Beschluss über die verhängte Zwangsstrafe zu veröffentlichen. Zwischen dem Tag der Erlassung einer Zwangsstrafverfügung nach diesem Absatz und dem Tag der Erlassung einer vorangegangenen Zwangsstrafverfügung, die denselben Adressaten und denselben Bilanzstichtag betrifft, müssen mindestens sechs Wochen liegen.
 (5) Richtet sich die Zwangsstrafverfügung gemäß Abs. 4 gegen ein in Abs. 1 genanntes Organ einer mittelgroßen (§ 221 Abs. 2) Kapitalgesellschaft, so erhöhen sich die damit zu verhängenden Zwangsstrafen sowie die in Abs. 1 und 3 angedrohten Zwangsstrafen im ordentlichen Verfahren jeweils auf das Dreifache. Wird das Zwangsstrafenverfahren gegen ein in Abs. 1 genanntes Organ einer großen (§ 221 Abs. 3) Kapitalgesellschaft geführt, so erhöhen sich diese Beträge jeweils auf das Sechsfache. Als Grundlage für die Größenklasse kann der zuletzt vorgelegte Jahresabschluss herangezogen werden.
 (6) Die Zwangsstrafen sind auch dann zu vollstrecken, wenn die Bestraften ihrer Pflicht nachkommen oder deren Erfüllung unmöglich geworden ist.
-(7) Die den gesetzlichen Vertretern in den §§ 244, 245, 247, 270, 272 und 277 bis 280a auferlegten Pflichten treffen auch die Gesellschaft. Kommt die Gesellschaft diesen Pflichten durch ihre Organe nicht nach, so ist gleichzeitig auch mit der Verhängung von Zwangsstrafen unter sinngemäßer Anwendung der Abs. 1 bis 6 auch gegen die Gesellschaft vorzugehen.
+(7) Die den gesetzlichen Vertretern in den §§ 277 und 280 auferlegten Pflichten treffen auch die Gesellschaft. Kommt die Gesellschaft diesen Pflichten durch ihre Organe nicht nach, so ist gleichzeitig auch mit der Verhängung von Zwangsstrafen unter sinngemäßer Anwendung der Abs. 1 bis 6 auch gegen die Gesellschaft vorzugehen.
+
+## § 284
+<!-- {"label":"§ 284","id":"NOR40167729","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
+
+§ 284. Die gesetzlichen Vertreter der Gesellschaft und die Gesellschaft selbst sind, unbeschadet der allgemeinen unternehmensrechtlichen Vorschriften, zur Befolgung der §§ 222 Abs. 1, 244, 245, 247, 270, 272, 281 und 283, die Aufsichtsratsmitglieder zur Befolgung des § 270 und im Fall einer inländischen Zweigniederlassung einer ausländischen Kapitalgesellschaft die für diese im Inland vertretungsbefugten Personen zur Befolgung des § 280a vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten. § 24 Abs. 2 bis 5 FBG ist anzuwenden.
+
+## § 285
+<!-- {"label":"§ 285","id":"NOR40167730","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
+
+**Ausnahmen, Stundung und Nachlass**
+§ 285. (1) Während der Dauer eines Insolvenzverfahrens mit Ausnahme eines Sanierungsverfahrens mit Eigenverwaltung sind keine Zwangsstrafverfügungen nach § 283 zu erlassen. Rechte von Gesellschaftern und Dritten, die Offenlegung einzufordern, bleiben unberührt.
+(2) Auf Antrag des Adressaten einer Zwangsstrafe kann das Firmenbuchgericht den Zeitpunkt der Entrichtung einer Zwangsstrafe auch über mehr als sechs Monate hinausschieben (Stundung) oder die Entrichtung in Raten bewilligen, wenn die sofortige oder die sofortige volle Entrichtung der Strafe für den Antragsteller mit besonderer Härte verbunden wäre und die Einbringlichkeit der Zwangsstrafe durch den Aufschub nicht gefährdet wird. Die Entrichtung in Raten darf nur mit der Maßgabe gestattet werden, dass alle noch aushaftenden Teilbeträge sofort fällig werden, wenn der Zahlungspflichtige mit mindestens zwei Raten in Verzug ist.
+(3) Auf Antrag des Adressaten einer Zwangsstrafe kann das Firmenbuchgericht bis zur vollständigen Entrichtung eine Zwangsstrafe ganz oder teilweise nachlassen, wenn alle folgenden Voraussetzungen vorliegen:
+- 1. die Einbringung ist für den Antragsteller mit besonderer Härte verbunden,
+- 2. alle Offenlegungspflichten sind inzwischen erfüllt oder ihre Erfüllung ist für den Antragsteller nicht mehr möglich,
+- 3. dem Antragsteller oder seinen vertretungsbefugten Organen ist nur ein geringes Verschulden an dem Verstoß zur Last zu legen, und
+- 4. es bedarf der Einbringung nicht oder nicht in voller Höhe, um den Adressaten oder andere Unternehmen zur künftigen zeitgerechten Offenlegung anzuhalten.
 
 ## § 343
 <!-- {"label":"§ 343","id":"NOR40069956","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
@@ -5588,7 +5610,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (2) Die Verjährung beginnt mit dem Ablaufe des Jahres, in welchem die versicherte Reise beendigt ist, und bei der Versicherung auf Zeit mit dem Ablaufe des Tages, an welchem die Versicherungszeit endet. Sie beginnt, wenn das Schiff verschollen ist, mit dem Ablaufe des Tages, an welchem die Verschollenheitsfrist endet.
 
 ## § 906
-<!-- {"label":"§ 906","id":"NOR40167731","since":"2015-01-14","amended_by":"BGBl. I Nr. 22/2015"} -->
+<!-- {"label":"§ 906","id":"NOR40181544","since":"2015-07-20","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **Inkrafttreten**
 § 906. (1) § 17 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1999 in Kraft.
