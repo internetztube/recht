@@ -13,13 +13,13 @@ language_status: "official"
 # Genossenschaftsrevisionsgesetz 1997
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40070318","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40167768","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
 
 **Erster Abschnitt**
 **Revision**
 **Pflicht zur Revision**
 § 1. (1) Genossenschaften sind durch einen unabhängigen und weisungsfreien Revisor mindestens in jedem zweiten Geschäftsjahr auf die Rechtmäßigkeit, Ordnungsmäßigkeit und Zweckmäßigkeit ihrer Einrichtungen, ihrer Rechnungslegung und ihrer Geschäftsführung, insbesondere auf die Erfüllung des Förderungsauftrags und die Wirtschaftlichkeit, sowie auf Zweckmäßigkeit, Stand und Entwicklung ihrer Vermögens-, Finanz- und Ertragslage zu prüfen. Bei Genossenschaften, die mindestens zwei der in § 221 Abs. 1 UGB bezeichneten Merkmale überschreiten, und bei Genossenschaften, die nach § 24 des Gesetzes über Erwerbs- und Wirtschaftsgenossenschaften, RGBl. Nr. 70/1873, einen Aufsichtsrat zu bestellen haben, ist die Revision in jedem Geschäftsjahr durchzuführen.
-(2) Stehen Unternehmen unter der einheitlichen Leitung einer Genossenschaft (Mutterunternehmen) mit Sitz im Inland und gehört dem Mutterunternehmen eine Beteiligung gemäß § 228 UGB an dem oder den anderen unter der einheitlichen Leitung stehenden Unternehmen (Tochterunternehmen), so hat sich die Revision auch auf diese Unternehmen zu erstrecken. Dasselbe gilt, wenn der Genossenschaft bei einem Unternehmen die Rechte nach § 244 Abs. 2 UGB zustehen. Ist das Tochterunternehmen durch einen Abschlußprüfer zu prüfen, so hat sich die Revision auf die Gebarung der Tochter einschließlich ihrer Förderungsleistung für die Mitglieder des Mutterunternehmens zu beschränken.
+(2) Stehen Unternehmen unter der einheitlichen Leitung einer Genossenschaft (Mutterunternehmen) mit Sitz im Inland, so hat sich die Revision auch auf diese Unternehmen zu erstrecken. Dasselbe gilt, wenn der Genossenschaft bei einem Unternehmen die Rechte nach § 244 Abs. 2 UGB zustehen. Ist das Tochterunternehmen durch einen Abschlußprüfer zu prüfen, so hat sich die Revision auf die Gebarung der Tochter einschließlich ihrer Förderungsleistung für die Mitglieder des Mutterunternehmens zu beschränken.
 
 ## Art. 1 § 2
 <!-- {"label":"Art. 1 § 2","id":"NOR12039178","since":"1998-01-01"} -->
