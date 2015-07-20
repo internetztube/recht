@@ -118,10 +118,10 @@ language_status: "official"
 § 8. Staatsangehörige von Syrien benötigen auf Grundlage des Art. 3 Abs. 2 Visakodex (§ 2 Abs. 4 Z 22 FPG) zur Durchreise durch die internationalen Transitzonen der im Hoheitsgebiet von Österreich gelegenen Flughäfen ein Visum für den Flughafentransit.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40160288","since":"2014-01-01","amended_by":"BGBl. II Nr. 497/2013"} -->
+<!-- {"label":"§ 9","id":"NOR40172699","since":"2015-07-20","amended_by":"BGBl. II Nr. 201/2015"} -->
 
 **Ausnahmen von der Visumspflicht im öffentlichen Interesse**
-§ 9. (1) Von der Visumspflicht sind Drittstaatsangehörige, die Inhaber eines Diplomaten-, Dienst-, Amts- oder Sonderpasses im Sinne des Art. 4 Abs. 1 lit. a der Verordnung (EG) Nr. 539/2001 zur Aufstellung der Liste der Drittländer, deren Staatsangehörige beim Überschreiten der Außengrenzen im Besitz eines Visums sein müssen, sowie der Liste der Drittländer, deren Staatsangehörige von dieser Visumpflicht befreit sind, ABl. Nr. L 81 vom 21.03.2001, zuletzt geändert durch die Verordnung (EU) Nr. 610/2013, ABl. Nr. L 182 vom 29.06.2013 S. 1, für die Dauer einer Reise ausgenommen,
+§ 9. (1) Von der Visumspflicht sind Drittstaatsangehörige, die Inhaber eines Diplomaten-, Dienst-, Amts- oder Sonderpasses im Sinne des Art. 4 Abs. 1 lit. a Visumpflichtverordnung (§ 2 Abs. 4 Z 20 FPG 2005) für die Dauer einer Reise ausgenommen,
 - 1. zu der sie vom Bundespräsidenten, einem Präsidenten des Nationalrates, dem Präsidenten des Bundesrates, der Bundesregierung, einem Mitglied der Bundesregierung oder einem Landeshauptmann eingeladen wurden oder
 - 2. während der sie eine nach Z 1 eingeladene Person begleiten.
 (2) Von der Visumspflicht sind Drittstaatsangehörige für die Dauer der Durchreise ausgenommen, die
@@ -138,31 +138,17 @@ language_status: "official"
 - 5. Inhaber von Diplomatenpässen des Souveränen Malteser Ritterordens.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR40170803","since":"2015-05-29","amended_by":"BGBl. II Nr. 143/2015"} -->
+<!-- {"label":"§ 9a","id":"NOR40172700","since":"2015-07-20","amended_by":"BGBl. II Nr. 201/2015"} -->
 
 **Grundsätze bei der Vollziehung des 7., 8. und 11. Hauptstückes des FPG**
-§ 9a. (1) Für die Durchsetzung der gemäß dem 7., 8. und 11. Hauptstück eingeräumten Befugnisse und der durch das Bundesamt für Fremdenwesen und Asyl erteilten Auftrage gilt für die Organe des öffentlichen Sicherheitsdienstes § 13 Abs. 3 FPG sinngemäß.
-(2) Als Rückübernahmeabkommen gemäß § 52 Abs. 3 FPG gelten nur solche, die bereits zum 13. Jänner 2009 in Geltung gestanden haben.
-(3) Im Rahmen von Abschiebungen gemäß § 46 FPG, die auf dem Luftweg durchgeführt werden, ist der Entscheidung des Rates 2004/573/EG betreffend die Organisation von Sammelflügen zur Rückführung von Drittstaatsangehörigen, die individuellen Rückführungsmaßnahmen aus dem Hoheitsgebiet von zwei oder mehr Mitgliedstaaten, ABl. Nr. L 261 vom 6.08.2004 S. 28, Rechnung zu tragen.
-(4) Sicherungsbedarf und Fluchtgefahr im Sinne des § 76 FPG liegen vor, wenn bestimmte Tatsachen die Annahme rechtfertigen, dass sich der Fremde dem Verfahren vor dem Bundesamt für Fremdenwesen und Asyl oder der Abschiebung entziehen wird oder dass der Fremde die Abschiebung wesentlich erschweren wird. Dabei ist insbesondere zu berücksichtigen,
-- 1. ob der Fremde an dem Verfahren zur Erlassung einer aufenthaltsbeendenden Maßnahme mitwirkt oder die Rückkehr oder Abschiebung umgeht oder behindert;
-- 2. ob der Fremde entgegen einem aufrechten Einreiseverbot, einem aufrechten Aufenthaltsverbot oder während einer aufrechten Anordnung zur Außerlandesbringung neuerlich in das Bundesgebiet eingereist ist;
-- 3. ob eine durchsetzbare aufenthaltsbeendende Maßnahme besteht oder der Fremde sich dem Verfahren zur Erlassung einer aufenthaltsbeendenden Maßnahme oder über einen Antrag auf internationalen Schutz bereits entzogen hat;
-- 4. ob der faktische Abschiebeschutz bei einem Folgeantrag (§ 2 Abs. 1 Z 23 Asylgesetz 2005 (AsylG 2005), BGBl. I Nr. 100) aufgehoben wurde oder dieser dem Fremden nicht zukommt;
-- 5. ob gegen den Fremden zum Zeitpunkt der Stellung eines Antrages auf internationalen Schutz eine durchsetzbare aufenthaltsbeendende Maßnahme bestand, insbesondere, wenn er sich zu diesem Zeitpunkt bereits in Schubhaft befand oder aufgrund § 34 Abs. 3 Z 1 bis 3 BFA-Verfahrensgesetz (BFA-VG), BGBl. I Nr. 87/2012, angehalten wurde;
-- 6. ob aufgrund des Ergebnisses der Befragung, der Durchsuchung oder der erkennungsdienstlichen Behandlung anzunehmen ist, dass ein anderer Mitgliedstaat nach der Verordnung (EU) Nr. 604/2013 zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines von einem Drittstaatsangehörigen oder Staatenlosen in einem Mitgliedstaat gestellten Antrags auf internationalen Schutz zuständig ist (Neufassung), ABl. L 180 vom 29.06.2013, S. 31, zuständig ist, insbesondere sofern
-  - a. der Fremde bereits mehrere Anträge auf internationalen Schutz in den Mitgliedstaaten gestellt hat oder der Fremde falsche Angaben hierüber gemacht hat,
-  - b. der Fremde versucht hat, in einen dritten Mitgliedstaat weiterzureisen, oder
-  - c. es aufgrund der Ergebnisse der Befragung, der Durchsuchung, der erkennungsdienstlichen Behandlung oder des bisherigen Verhaltens des Fremden wahrscheinlich ist, dass der Fremde die Weiterreise in einen dritten Mitgliedstaat beabsichtigt;
-- 7. ob der Fremde seiner Verpflichtung aus dem gelinderen Mittel nicht nachkommt;
-- 8. ob Auflagen, Mitwirkungspflichten, Gebietsbeschränkungen oder Meldeverpflichtungen gemäß §§ 56 oder 71 FPG, § 13 Abs. 2 BFA-VG oder 15a AsylG 2005 verletzt wurden, insbesondere bei Vorliegen einer aktuell oder zum Zeitpunkt der Stellung eines Antrags auf internationalen Schutzes durchsetzbaren aufenthaltsbeendenden Maßnahme;
-- 9. der Grad der sozialen Verankerung in Österreich, insbesondere das Bestehen familiärer Beziehungen, das Ausüben einer legalen Erwerbstätigkeit beziehungsweise das Vorhandensein ausreichender Existenzmittel sowie die Existenz eines gesicherten Wohnsitzes.
+§ 9a. (1) Als Rückübernahmeabkommen gemäß § 52 Abs. 7 FPG gelten nur solche, die bereits zum 13. Jänner 2009 in Geltung gestanden haben.
+(2) Im Rahmen von Abschiebungen gemäß § 46 FPG, die auf dem Luftweg durchgeführt werden, ist der Entscheidung des Rates 2004/573/EG betreffend die Organisation von Sammelflügen zur Rückführung von Drittstaatsangehörigen, die individuellen Rückführungsmaßnahmen aus dem Hoheitsgebiet von zwei oder mehr Mitgliedstaaten, ABl. Nr. L 261 vom 6.08.2004 S. 28, Rechnung zu tragen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40160289","since":"2014-01-01","amended_by":"BGBl. II Nr. 497/2013"} -->
+<!-- {"label":"§ 10","id":"NOR40172701","since":"2015-07-20","amended_by":"BGBl. II Nr. 201/2015"} -->
 
 **Aufgaben des Menschenrechtsbeobachters bei Abschiebungen**
-§ 10. (1) Bei Abschiebungen, die das Bundesministerium für Inneres organisiert oder mitorganisiert hat oder bei Joint Return Operations gemäß Art. 9 der Verordnung (EG) Nr. 2007/2004 des Rates vom 26. Oktober 2004 zur Errichtung einer Europäischen Agentur für die operative Zusammenarbeit an den Außengrenzen der Mitgliedstaaten der Europäischen Union, hat ein Menschenrechtsbeobachter ab dem Kontaktgespräch teilzunehmen. Dieser hat die Beobachtung der Abschiebung bis zur Ankunft des Fremden im Herkunftsstaat wahrzunehmen, sofern es sich nicht um einen Linienflug handelt.
+§ 10. (1) Bei Abschiebungen, die das Bundesministerium für Inneres organisiert oder mitorganisiert hat oder bei Joint Return Operations gemäß Art. 9 der Verordnung (EG) Nr. 2007/2004 zur Errichtung einer Europäischen Agentur für die operative Zusammenarbeit an den Außengrenzen der Mitgliedstaaten der Europäischen Union, ABl. L 349 vom 25.11.2004 S. 1, in der geltenden Fassung, hat ein Menschenrechtsbeobachter ab dem Kontaktgespräch teilzunehmen. Dieser hat die Beobachtung der Abschiebung bis zur Ankunft des Fremden im Herkunftsstaat wahrzunehmen, sofern es sich nicht um einen Linienflug handelt.
 (2) Der Menschenrechtsbeobachter hat binnen einer Woche über den Ablauf der durchgeführten Abschiebung einen Bericht zu verfassen und der Bundesministerin für Inneres vorzulegen. Die Bundesministerin für Inneres übermittelt den Bericht binnen drei Wochen nach Erhalt in anonymisierter Form an die Volksanwaltschaft.
 (3) Der Bundesministerin für Inneres obliegt die Auswahl der Menschenrechtsbeobachter. Es können auch juristische Personen mit den Aufgaben gemäß Abs. 1 und Abs. 2 betraut werden.
 
@@ -195,10 +181,10 @@ language_status: "official"
 (4) Die finanzielle Sicherheit verfällt zugunsten des Bundes, wenn sich der Fremde dem Verfahren oder einer Maßnahme nach dem FPG entzieht. Der Fremde ist hierüber bei der Hinterlegung der finanziellen Sicherheit nachweislich zu informieren.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40160291","since":"2014-01-01","amended_by":"BGBl. II Nr. 497/2013"} -->
+<!-- {"label":"§ 14","id":"NOR40172702","since":"2015-07-20","amended_by":"BGBl. II Nr. 201/2015"} -->
 
 **Form und Inhalt von Fremdenpässen**
-§ 14. Fremdenpässe werden gemäß der Passverordnung (PassV), BGBl. Nr. 861/1995, zuletzt geändert durch die Verordnung BGBl. II Nr. 450/2012, gestaltet. Abweichend vom Reisepass führt der Fremdenpass den Titel ‚Fremdenpass’ und zusätzlich wird der Titel am Umschlag in englischer und französischer Sprache angeführt; die Farbe des Einbandes ist braun.
+§ 14. Fremdenpässe werden gemäß der Passverordnung (PassV), BGBl. Nr. 861/1995, zuletzt geändert durch die Verordnung BGBl. II Nr. 42/2014, gestaltet. Abweichend vom Reisepass führt der Fremdenpass den Titel ‚Fremdenpass’ und zusätzlich wird der Titel am Umschlag in englischer und französischer Sprache angeführt; die Farbe des Einbandes ist braun.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40129662","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
@@ -228,7 +214,7 @@ language_status: "official"
 (3) Die Behörde hat über Verlangen des Beförderungsunternehmers über die Zurückweisung eines Fremden den internationalen Gepflogenheiten entsprechend ein Dokument auszustellen und dem Beförderungsunternehmer zu übergeben.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40160293","since":"2014-01-01","amended_by":"BGBl. II Nr. 497/2013"} -->
+<!-- {"label":"§ 19","id":"NOR40172703","since":"2015-07-20","amended_by":"BGBl. II Nr. 201/2015"} -->
 
 **Kosten**
 § 19. (1) Als Kosten, die der Behörde oder dem Bund bei der Durchsetzung einer Zurückschiebung oder bei der Vollziehung der Schubhaft entstehen (§ 113 Abs. 1 FPG), kommen insbesondere in Betracht:
@@ -236,7 +222,7 @@ language_status: "official"
 - 2. Kosten für die Begleitung durch Organe des öffentlichen Sicherheitsdienstes;
 - 3. Kosten für medizinische Versorgung während der Schubhaft und
 - 4. Kosten für Sachaufwendungen (zB Verpflegung).
-(2) Als Beitrag zu Kosten des Vollzuges der Schubhaft (§ 113 Abs. 1 FPG) ist für jeden angefangenen Tag jener Betrag zu entrichten, den Verwaltungsverwahrungshäftlinge für den Vollzug von Verwaltungsfreiheitsstrafen zu entrichten haben. Als Beitrag zu den Kosten der Unterkunft in von der Behörde bestimmten Räumen ist für jeden angefangenen Tag jener Betrag zu entrichten, den die Behörde hiefür aufzuwenden hat.
+(2) Als Beitrag zu Kosten des Vollzuges der Schubhaft (§ 113 Abs. 1 FPG) ist für jeden angefangenen Tag ein Betrag in Höhe von 70 Euro zu entrichten; § 54d Abs. 2 VStG gilt nicht. Als Beitrag zu den Kosten der Unterkunft in von der Behörde bestimmten Räumen ist für jeden angefangenen Tag jener Betrag zu entrichten, den die Behörde hiefür aufzuwenden hat.
 (3) Für die Kosten einer Durchbeförderung ist das jeweils anzuwendende Durchbeförderungsabkommen maßgeblich.
 
 ## § 20
