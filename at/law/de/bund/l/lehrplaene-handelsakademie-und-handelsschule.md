@@ -37,7 +37,7 @@ language_status: "official"
 § 3. Soweit an einer Schule die erforderlichen schulautonomen Lehrplanbestimmungen nicht getroffen werden, sind diese von der Schulbehörde erster Instanz zu erlassen.
 
 ## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"NOR40170974","since":"2015-06-04","amended_by":"BGBl. II Nr. 152/2015"} -->
+<!-- {"label":"Art. 1 § 4","id":"NOR40172718","since":"2015-07-22","amended_by":"BGBl. II Nr. 205/2015"} -->
 
 § 4. (1) Diese Verordnung tritt wie folgt in Kraft:
 - 1. Artikel I § 2 Z 1 sowie die Anlage B 1 treten mit 1. September 1994 in Kraft,
@@ -73,6 +73,7 @@ in Kraft.
 (8) Die nachstehend genannten Bestimmungen dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 152/2015 treten wie folgt in Kraft:
 - 1. Die Anlagen A4 und A4B treten (mit Ausnahme der Lehrpläne für den Religionsunterricht) hinsichtlich der 1. Semester mit 1. September 2015, hinsichtlich der 2. Semester mit 1. Februar 2016 und hinsichtlich der weiteren Semester jeweils mit 1. September bzw. 1. Februar der Folgejahre semesterweise aufsteigend in Kraft,
 - 2. Die Änderungen der Anlagen A1, A2 und A3 sowie B1 treten mit Ablauf des Tages der Kundmachung dieser Verordnung im Bundesgesetzblatt in Kraft.
+(9) Anlage A1B in der Fassung der Verordnung BGBl. II Nr. 205/2015 tritt (mit Ausnahme der Lehrpläne für den Religionsunterricht) hinsichtlich der 1. Semester mit 1. September 2015, hinsichtlich der 2. Semester mit 1. Februar 2016 und hinsichtlich der weiteren Semester jeweils mit 1. September bzw. 1. Februar der Folgejahre semesterweise aufsteigend in Kraft.
 
 ## Art. 1 § 5
 <!-- {"label":"Art. 1 § 5","id":"NOR40012100","since":"2000-10-04","amended_by":"BGBl. II Nr. 325/2000"} -->
