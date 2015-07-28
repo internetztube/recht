@@ -81,7 +81,7 @@ Zur Erreichung der in diesem Gesetz definierten Ziele (§§ 1 und 2) sind als F�
 vorzusehen.
 
 ## Art. 1 § 6
-<!-- {"label":"Art. 1 § 6","id":"LBG40017002","since":"2015-03-07","amended_by":"LGBl. Nr. 13/2015"} -->
+<!-- {"label":"Art. 1 § 6","id":"LBG40017254","since":"2015-07-28","amended_by":"LGBl. Nr. 38/2015"} -->
 
 **3. Abschnitt**
 **Durchführung der Förderung**
@@ -90,26 +90,25 @@ vorzusehen.
 (1) Die Landesregierung hat sich zur Durchführung der Förderungsmaßnahmen gemäß § 5 dieses Gesetzes der Wirtschaft Burgenland Gesellschaft mit beschränkter Haftung - WiBuG zu bedienen, welche sich mittelbar zu 100% im Eigentum des Landes befindet. Der Gesellschaftsvertrag der Wirtschaft Burgenland Gesellschaft mit beschränkter Haftung - WiBuG hat im Unternehmensgegenstand als Zweck der Gesellschaft die Durchführung der Förderungsmaßnahmen gemäß § 5 des Landes Wirtschaftsförderungsgesetz 1994 - WiföG zu bestimmen.
 (2) Die Wirtschaft Burgenland Gesellschaft mit beschränkter Haftung - WiBuG ist in Erfüllung ihrer gesellschaftsvertraglichen Aufgaben mit der Durchführung der Maßnahmen gemäß § 5 Z 1 und 2, insbesondere der Begutachtung, der Abwicklung und der Kontrolle, zu betrauen, dabei sind Förderungsansuchen oder sonstige Unterlagen, die als Entscheidungsgrundlage herangezogen werden können, bei dieser Gesellschaft einzubringen. Die Wirtschaft Burgenland Gesellschaft mit beschränkter Haftung - WiBuG hat dafür Vorschläge der Förderkommission einzuholen. Die näheren Bestimmungen über die Voraussetzungen für die Gewährung einer Förderung und die vom Förderungswerber vorzulegenden Unterlagen sind von der Wirtschaft Burgenland Gesellschaft mit beschränkter Haftung - WiBuG in Richtlinien festzulegen. Die Erlassung sowie die Änderung dieser Richtlinien erfolgt nach vorheriger Genehmigung durch die Landesregierung und sind im Landesamtsblatt für das Burgenland zu verlautbaren. Die erstmalige Erlassung dieser Richtlinien kann durch die Landesregierung erfolgen.
 (3) Die Entscheidung über Maßnahmen im Sinne des § 5 Abs. 1 Z 1 und 2 obliegt der Landesregierung. Die Entscheidung über Maßnahmen im Sinne des § 5 Abs. 1 Z 3 bis 5 und die Durchführung aller Maßnahmen im Sinne des § 5 obliegt der WiBuG, die sich dabei auch anderer Rechtsträger bedienen kann. Sämtliche Entscheidungen erfolgen unter Beachtung der Zielsetzungen der §§ 1 und 2 und der Schwerpunkte des § 3.
-(4) Über die gemäß den Bestimmungen dieses Gesetzes durchgeführten Maßnahmen hat die Wirtschaftsservice Burgenland Aktiengesellschaft - WiBAG der Landesregierung jährlich zu berichten.
+(4) Über die gemäß den Bestimmungen dieses Gesetzes durchgeführten Maßnahmen hat die Wirtschaft Burgenland Gesellschaft mit beschränkter Haftung - WiBuG der Landesregierung jährlich zu berichten.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"LBG40017003","since":"2015-03-07","amended_by":"LGBl. Nr. 13/2015"} -->
+<!-- {"label":"Art. 1 § 7","id":"LBG40017255","since":"2015-07-28","amended_by":"LGBl. Nr. 38/2015"} -->
 
 **§ 7**
 **Förderkommission**
 (1) Die Förderkommission hat für die Gewährung von Förderungen Vorschläge über die einzelnen Förderungsmaßnahmen gemäß § 5 Z 1 und Z 2 zu erstatten.
-(2) Die Förderkommission besteht aus dem Vorsitzenden und fünf weiteren Mitgliedern. Für alle Mitglieder sind Ersatzmitglieder zu bestellen.
+(2) Die Förderkommission besteht aus dem Vorsitzenden und vier weiteren Mitgliedern. Für alle Mitglieder sind Ersatzmitglieder zu bestellen.
 (3) Der Förderkommission gehören als Mitglieder mit beschließender Stimme an:
 - 1. der Landeshauptmann,
 - 2. jenes Mitglied der Landesregierung, dem nach der Referatseinteilung der Burgenländischen Landesregierung die Finanzangelegenheiten zugewiesen sind,
-- 3. jenes Mitglied der Landesregierung, dem nach der Referatseinteilung der Burgenländischen Landesregierung die Wirtschaftsangelegenheiten zugewiesen sind,
-- 4. jenes Mitglied der Landesregierung, dem nach der Referatseinteilung der Burgenländischen Landesregierung die Tourismusangelegenheiten zugewiesen sind,
-- 5. ein Experte für die Belange und Interessen der Arbeitgeber und
-- 6. ein Experte für die Belange und Interessen der Arbeitnehmer.
+- 3. jenes Mitglied der Landesregierung, dem nach der Referatseinteilung der Burgenländischen Landesregierung die Wirtschafts- und Tourismusangelegenheiten zugewiesen sind,
+- 4. ein Experte für die Belange und Interessen der Arbeitgeber und,
+- 5. ein Experte für die Belange und Interessen der Arbeitnehmer.
 (4) Unterstehen dem Landeshauptmann auch die Finanzangelegenheiten, so hat die Landesregierung ein anderes Mitglied gemäß Abs. 3 Z 2 zu bestellen.
 (5) Der Vorsitzende der Förderkommission ist der Landeshauptmann. Im Falle seiner Verhinderung führt das gemäß Abs. 3 Z 2 zuständige Mitglied der Landesregierung den Vorsitz.
-(6) Die Mitglieder gemäß Abs. 3 Z 5 und 6 und deren Ersatzmitglieder sind von der Landesregierung zu bestellen. Ebenso sind die Ersatzmitglieder der übrigen Mitglieder der Förderkommission auf Vorschlag der jeweiligen Mitglieder (Abs. 3 Z 1 bis 4) von der Landesregierung zu bestellen.
-(7) Die Förderkommission ist beschlussfähig, wenn der Vorsitzende oder im Falle seiner Verhinderung das gemäß Abs. 5 zuständige Mitglied der Landesregierung und mindestens drei weitere Mitglieder (Ersatzmitglieder) anwesend sind. Die Vorschläge sind mit einfacher Stimmenmehrheit zu beschließen. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
+(6) Die Mitglieder gemäß Abs. 3 Z 4 und 5 und deren Ersatzmitglieder sind von der Landesregierung zu bestellen. Ebenso sind die Ersatzmitglieder der übrigen Mitglieder der Förderkommission auf Vorschlag der jeweiligen Mitglieder (Abs. 3 Z 1 bis 3) von der Landesregierung zu bestellen.
+(7) Die Förderkommission ist beschlussfähig, wenn der Vorsitzende oder im Falle seiner Verhinderung das gemäß Abs. 5 zuständige Mitglied der Landesregierung und mindestens zwei weitere Mitglieder (Ersatzmitglieder) anwesend sind. Die Vorschläge sind mit einfacher Stimmenmehrheit zu beschließen. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
 (8) Die Aufgaben der Förderkommission sind:
 - 1. Die Beratung und Erstattung eines Vorschlages zu der Vergabe von Landesförderungsmittel.
 - 2. Die Beratung und Erstattung eines Vorschlages zu von der Europäischen Union und/oder vom Bund kofinanzierten Projekten.

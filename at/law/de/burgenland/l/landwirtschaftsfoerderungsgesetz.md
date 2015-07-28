@@ -105,13 +105,13 @@ Förderungsmitteln;
 (3) Die Mitgliedschaft zum Beirat ist ein Ehrenamt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG12003082","since":"1988-01-01"} -->
+<!-- {"label":"§ 8","id":"LBG40017256","since":"2015-07-28","amended_by":"LGBl. Nr. 38/2015"} -->
 
 **§ 8**
 **Zusammensetzung und Bestellung**
-(1) Der Beirat besteht aus sieben Mitgliedern. Die Zusammensetzung des Beirates hat dem Stärkeverhältnis der im Landtag vertretenen Parteien zu entsprechen. Vorsitzender ist das nach der Referatseinteilung der Landesregierung mit den Angelegenheiten der Land- und Forstwirtschaft betraute Mitglied der Landesregierung. Die übrigen Mitglieder des Beirates werden von der Landesregierung auf Vorschlag der im Landtag vertretenen Parteien bestellt. Der Vorsitzende wird seiner Partei eingerechnet.
+(1) Der Beirat besteht aus sieben Mitgliedern. Vorsitzender ist das nach der Referatseinteilung der Landesregierung mit den Angelegenheiten der Land- und Forstwirtschaft betraute Mitglied der Landesregierung. Die übrigen Mitglieder des Beirates werden von der Landesregierung auf Vorschlag der in der Landesregierung vertretenen Parteien nach deren Stärkeverhältnis in der Landesregierung bestellt. Der Vorsitzende wird seiner Partei eingerechnet.
 (2) Die Amtszeit des Beirates ist dieselbe wie die der Landesregierung. Nach Ablauf der Amtszeit sind die Geschäfte weiterzuführen, bis der neubestellte Beirat zusammentritt.
-(3) Die Landesregierung hat die im Landtag vertretenen Parteien einzuladen, innerhalb einer angemessenen Frist, die nicht kürzer als einen Monat sein darf, eine ihrem Stärkeverhältnis im Landtag entsprechende Anzahl von Mitgliedern nach den Grundsätzen des Art. 53 Abs. 7 L-VG vorzuschlagen. Scheidet ein Mitglied (Ersatzmitglied) vor Ablauf der Amtszeit aus dem Amt, so hat die in Betracht kommende Partei binnen zwei Wochen ein neues Mitglied (Ersatzmitglied) vorzuschlagen.
+(3) Die Landesregierung hat die in der Landesregierung vertretenen Parteien einzuladen, innerhalb einer angemessenen Frist, die nicht kürzer als einen Monat sein darf, eine ihrem Stärkeverhältnis in der Landesregierung entsprechende Anzahl von Mitgliedern vorzuschlagen. Scheidet ein Mitglied (Ersatzmitglied) vor Ablauf der Amtszeit aus dem Amt, so hat die in Betracht kommende Partei binnen zwei Wochen ein neues Mitglied (Ersatzmitglied) vorzuschlagen.
 (4) Auf schriftlichen Antrag der im Abs. 1 genannten Parteien sind auf ihren Vorschlag bestellte Mitglieder (Ersatzmitglieder) vor Ablauf der Amtszeit des Beirates von der Landesregierung abzuberufen und an deren Stelle die neu vorgeschlagenen Mitglieder (Ersatzmitglieder) zu bestellen. Abs. 3 gilt sinngemäß.
 (5) Für jedes Mitglied ist in gleicher Weise ein Ersatzmitglied zu bestellen, welches das Mitglied oder ein anderes von der gleichen Partei vorgeschlagenes Mitglied bei dessen Verhinderung oder Befangenheit zu vertreten hat.
 
@@ -136,14 +136,14 @@ Förderungsmitteln;
 (2) Das befragte Mitglied der Landesregierung ist verpflichtet, die Fragen innerhalb von 6 Wochen schriftlich zu beantworten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG12003085","since":"1988-01-01"} -->
+<!-- {"label":"§ 11","id":"LBG40017257","since":"2015-07-28","amended_by":"LGBl. Nr. 38/2015"} -->
 
 **III. Abschnitt**
 **Bericht über die Land- und Forstwirtschaft**
 **§ 11**
 **Erstellung**
-(1) Die Landesregierung hat dem Landtag jährlich bis längstens 30. September einen Bericht über die wirtschaftliche und soziale Lage der Land- und Forstwirtschaft im Burgenland zu erstatten. Dieser Bericht hat eine Zusammenstellung aller im Vorjahr auf Grund dieses Gesetzes durchgeführten Förderungsmaßnahmen zu enthalten. Insbesondere hat aus diesem Bericht hervorzugehen, inwieweit die Zielsetzungen (§ 1) erreicht und die Arbeitsprogramme (§ 5) erfüllt wurden.
-(2) Der Bericht ist dem Landwirtschaftsförderungsbeirat bis längstens 1. September zur Beratung vorzulegen.
+(1) Die Landesregierung hat dem Landtag jährlich bis längstens 31. Dezember einen Bericht über die wirtschaftliche und soziale Lage der Land- und Forstwirtschaft im Burgenland zu erstatten. Dieser Bericht hat jedenfalls eine Zusammenfassung und einen Überblick über die im Vorjahr auf Grund dieses Gesetzes durchgeführten Förderungsmaßnahmen zu enthalten. Insbesondere hat aus diesem Bericht hervorzugehen, inwieweit die Zielsetzungen (§ 1) erreicht und die Arbeitsprogramme (§ 5) erfüllt wurden.
+(2) Der Bericht ist dem Landwirtschaftsförderungsbeirat bis längstens 1. Dezember zur Beratung vorzulegen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG12003086","since":"1988-01-01"} -->
@@ -157,8 +157,9 @@ Förderungsmitteln;
 (3) Der erste Bericht über die wirtschaftliche und soziale Lage der Landwirtschaft ist für das dem Inkrafttreten dieses Gesetzes folgende Kalenderjahr zu erstatten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG12003087","since":"1988-01-01"} -->
+<!-- {"label":"§ 13","id":"LBG40017258","since":"2015-07-28","amended_by":"LGBl. Nr. 38/2015"} -->
 
 **§ 13**
 **Inkrafttreten**
-Dieses Gesetz tritt am 1. Jänner 1988 in Kraft.
+(1) Dieses Gesetz tritt am 1. Jänner 1988 in Kraft.
+(2) § 8 Abs. 1 und 3 sowie § 11 in der Fassung des Gesetzes LGBl. Nr. 38/2015 treten mit dem der Kundmachung folgenden Tag in Kraft.

@@ -88,13 +88,13 @@ Burgenländische Seniorinnen und Senioren sind jene österreichischen Staatsbür
 (4) Auf die Gewährung einer Förderung im Rahmen der Besonderen Seniorenförderung besteht kein Rechtsanspruch.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40003084","since":"2002-08-08"} -->
+<!-- {"label":"§ 6","id":"LBG40017240","since":"2015-07-28","amended_by":"LGBl. Nr. 38/2015"} -->
 
 **§ 6**
 **Einrichtung eines Landes-Seniorenbeirats**
 (1) Zur Wahrnehmung der in § 7 genannten Aufgaben ist beim Amt der Burgenländischen Landesregierung ein Landes-Seniorenbeirat einzurichten.
 (2) Die Funktionsperiode des Landes-Seniorenbeirats fällt mit der jeweiligen Gesetzgebungsperiode des Landtags zusammen. Der Landes-Seniorenbeirat bleibt auch nach Ablauf der Gesetzgebungsperiode solange im Amt, bis alle neuen Mitglieder (Ersatzmitglieder) gültig bestellt worden sind.
-(3) Der Landes-Seniorenbeirat besteht aus der von der Landesregierung zu bestimmenden Anzahl von Mitgliedern, die jedoch neun nicht übersteigen darf und die von der Landesregierung für die Dauer seiner Funktionsperiode auf Vorschlag der Seniorenvereinigungen (§ 3) bestellt werden. Die Anzahl der auf die vorschlagsberechtigten Seniorenvereinigungen jeweils entfallenden Mitglieder bestimmt sich nach dem Stärkeverhältnis der im Landtag vertretenen Parteien, denen die einzelne Seniorenorganisation aufgrund ihrer Zielsetzungen zuzuordnen ist, wobei jeder Seniorenorganisation, die einer im Landtag vertretenen Partei zuzuordnen ist, jedenfalls die Entsendung eines Mitglieds zusteht. Dabei darf jeder im Landtag vertretenen Partei jeweils nur eine Seniorenorganisation zugeordnet werden.
+(3) Der Landes-Seniorenbeirat besteht aus der von der Landesregierung zu bestimmenden Anzahl von Mitgliedern, die jedoch neun nicht übersteigen darf und die von der Landesregierung für die Dauer seiner Funktionsperiode auf Vorschlag der Seniorenvereinigungen (§ 3) bestellt werden. Jede Seniorenvereinigung, die einer im Landtag vertretenen Partei auf Grund ihrer Zielsetzung zuzuordnen ist, darf die Entsendung eines Mitglieds in den Landes-Seniorenbeirat vorschlagen. Dabei darf jeder im Landtag vertretenen Partei jeweils nur eine Seniorenorganisation zugeordnet werden. Die weiteren Mitglieder des Landes-Seniorenbeirates werden von der Landesregierung auf Vorschlag der in der Landesregierung vertretenen Parteien nach deren Stärkeverhältnis in der Landesregierung bestellt.
 (4) Für jedes Mitglied ist nach den Vorschriften des Abs. 3 ein Ersatzmitglied zu bestellen, das im Falle der Verhinderung eines Mitglieds an dessen Stelle tritt.
 (5) Bei Bedarf können vom Beirat weitere Experten und Auskunftspersonen mit beratender Stimme beigezogen werden.
 (6) Vertreter von nicht im Beirat vertretenen Seniorenorganisationen können mit beratender Stimme vom Beirat kooptiert werden, wenn dies der Beirat mit qualifizierter Mehrheit (zwei Drittel) beschließt.

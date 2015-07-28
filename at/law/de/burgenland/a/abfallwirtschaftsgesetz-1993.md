@@ -826,7 +826,7 @@ Durch dieses Gesetz werden folgende Richtlinien der Europäischen Gemeinschaften
 - 2. Richtlinie 2003/35/EG über die Beteiligung der Öffentlichkeit bei der Ausarbeitung bestimmter umweltbezogener Pläne und Programme und zur Änderung der Richtlinien 85/337/EWG und 96/61/EG des Rates in Bezug auf die Öffentlichkeitsbeteiligung und den Zugang zu Gerichten, ABl. Nr. L 156 vom 25. 06. 2003 S. 17.
 
 ## § 71
-<!-- {"label":"§ 71","id":"LBG40015411","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 71","id":"LBG40017242","since":"2015-07-28","amended_by":"LGBl. Nr. 38/2015"} -->
 
 **§ 71**
 **Schlußbestimmungen**
@@ -837,6 +837,7 @@ Durch dieses Gesetz werden folgende Richtlinien der Europäischen Gemeinschaften
 (3) Der Landes-Abfallwirtschaftsplan (§ 7) ist längstens innerhalb von zwei Jahren ab Inkrafttreten dieses Gesetzes zu erstellen und zu veröffentlichen.
 (4) Die Neufassung des § 7 Abs. 1 und 6 sowie die Einfügung des § 7 Abs. 7 und des § 70a durch die Novelle LGBl. Nr. 7/2008 treten mit 1. Jänner 2008 in Kraft.
 (5) Der Einleitungssatz des § 69 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 tritt mit 1. Jänner 2014 in Kraft; gleichzeitig entfällt § 60.
+(6) § 8 tritt auf Grund des Gesetzes LGBl. Nr. 38/2015 mit dem der Kundmachung folgenden Tag außer Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40007497","since":"2000-07-01","amended_by":"LGBl. Nr. 43/2001"} -->

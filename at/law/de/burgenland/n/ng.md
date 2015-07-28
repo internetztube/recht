@@ -840,16 +840,15 @@ In Bewilligungsverfahren nach § 5 lit. a bis g kommt den Gemeinden, in deren Ge
 (2) Der Naturschutzbeirat kann von sich aus Vorschläge und Anregungen an die Landesregierung erstatten. Ersuchen der Landesregierung um Stellungnahme oder um sonstige Meinungsäußerung sind jedoch bevorzugt zu beraten.
 
 ## § 58
-<!-- {"label":"§ 58","id":"LBG40004578","since":"2004-10-09","amended_by":"LGBl. Nr. 58/2004"} -->
+<!-- {"label":"§ 58","id":"LBG40017261","since":"2015-07-28","amended_by":"LGBl. Nr. 38/2015"} -->
 
 **§ 58**
 **Mitglieder**
-(1) Die Mitglieder des Naturschutzbeirates sind nach dem Stärkeverhältnis der im Landtag vertretenen Parteien von der Landesregierung auf Vorschlag der Landtagsklubs zu bestellen. Nimmt ein Landtagsklub das ihm zukommende Vorschlagsrecht nicht wahr, bestellt die Landesregierung die entsprechenden Mitglieder ohne Vorschlag. Die Mitglieder des Naturschutzbeirates müssen in den Landtag wählbar sein.
+(1) Die Mitglieder des Naturschutzbeirates sind von der Landesregierung auf Vorschlag der in der Landesregierung vertretenen Parteien nach deren Stärkeverhältnis in der Landesregierung zu bestellen. Nimmt eine in der Landesregierung vertretene Partei das ihr zukommende Vorschlagsrecht nicht wahr, bestellt die Landesregierung die entsprechenden Mitglieder ohne Vorschlag. Die Mitglieder des Naturschutzbeirates müssen in den Landtag wählbar sein.
 (2) Für den Verhinderungsfall - ausgenommen im Vorsitz - ist für jedes Mitglied des Naturschutzbeirates in gleicher Weise ein Ersatzmitglied zu bestellen.
 (3) Die oder der Vorsitzende und die Stellvertreterin oder der Stellvertreter sind in der konstituierenden Sitzung vom Naturschutzbeirat aus seiner Mitte zu wählen. Die konstituierende Sitzung beruft das zur Vollziehung dieses Gesetzes nach der Geschäftsverteilung zuständige Mitglied der Landesregierung ein.
 (4) Die Mitglieder (Ersatzmitglieder) des Naturschutzbeirates sind für die Dauer einer Gesetzgebungsperiode des Landtages zu bestellen. Sie bleiben jedoch jeweils bis zur Neubestellung der Mitglieder im Amt. Durch Ausscheiden frei gewordene Stellen sind neu zu besetzen.
-(5) Das für die Vollziehung dieses Gesetzes nach der Geschäftsverteilung zuständige Mitglied der Landesregierung und die zuständige Abteilungsvorständin oder der zuständige Abteilungsvorstand beim Amt der Landesregierung sowie die Burgenländische Landesumweltanwaltschaft nehmen an
-den Sitzungen des Naturschutzbeirates mit beratender Stimme teil. Der Naturschutzbeirat kann seinen Sitzungen weitere fachkundige Personen und Auskunftspersonen mit beratender Stimme beiziehen.
+(5) Das für die Vollziehung dieses Gesetzes nach der Geschäftsverteilung zuständige Mitglied der Landesregierung und die zuständige Abteilungsvorständin oder der zuständige Abteilungsvorstand beim Amt der Landesregierung sowie die Burgenländische Landesumweltanwaltschaft nehmen an den Sitzungen des Naturschutzbeirates mit beratender Stimme teil. Der Naturschutzbeirat kann seinen Sitzungen weitere fachkundige Personen und Auskunftspersonen mit beratender Stimme beiziehen.
 (6) Die Mitgliedschaft zum Naturschutzbeirat ist ein unbesoldetes Ehrenamt. Die Mitglieder (Ersatzmitglieder) haben jedoch Anspruch auf Ersatz der notwendigen Reisekosten.
 (7) Die Beratungen und Beschlussfassungen des Naturschutzbeirates sind nach einer von der Mehrheit der Mitglieder in der konstituierenden Sitzung zu beschließenden Geschäftsordnung vorzunehmen.
 
@@ -1114,7 +1113,7 @@ Werden durch die Einleitung eines Verfahrens nach landesrechtlichen Vorschriften
 Soweit in diesem Gesetz auf landesgesetzliche Vorschriften, die Rote Liste, Richtlinien und Anhänge von Richtlinien verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 80
-<!-- {"label":"§ 80","id":"LBG40015732","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 80","id":"LBG40017262","since":"2015-07-28","amended_by":"LGBl. Nr. 38/2015"} -->
 
 **§ 80**
 **Inkrafttreten, Außerkrafttreten**
@@ -1125,6 +1124,7 @@ Soweit in diesem Gesetz auf landesgesetzliche Vorschriften, die Rote Liste, Rich
 (3) Verordnungen auf Grund dieses Gesetzes können bereits ab dem der Kundmachung dieses Gesetzes folgenden Tag erlassen werden. Sie dürfen frühestens gleichzeitig mit diesem Gesetz in Kraft gesetzt werden.
 (4) Die Neufassung des § 16 Abs. 1 bis 4, die Änderung des § 3 lit. b, c und d, des § 11 Abs. 3 lit. b, des § 15a Abs. 3, des § 22e Abs. 5, des § 31 Abs. 4, des § 50 Abs. 5, der §§ 52 und 55 Abs. 1, § 56 Abs. 2, des § 60 Abs. 1, des § 78 Abs. 1 lit. a und b, des § 78 Abs. 3 und des § 82 Z 1 und 2 sowie die Anfügung des § 82 Z 3 durch die Novelle LGBl. Nr. 35/2008 treten mit dem der Verlautbarung folgenden Monatsersten in Kraft.
 (5) § 48 Abs. 7, §§ 52, 54 Abs. 2, § 78 Abs. 1, die Überschrift des § 80 und § 81 Abs. 17 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfällt § 48 Abs. 6.
+(6) § 58 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 38/2015 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 81
 <!-- {"label":"§ 81","id":"LBG40015733","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->

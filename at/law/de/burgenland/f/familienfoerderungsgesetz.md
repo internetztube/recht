@@ -230,14 +230,14 @@ grundlegender Bedeutung sind
 zu beraten.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40007762","since":"2007-04-27","amended_by":"LGBl. Nr. 29/2007"} -->
+<!-- {"label":"§ 14","id":"LBG40017249","since":"2015-07-28","amended_by":"LGBl. Nr. 38/2015"} -->
 
 **§ 14**
 **Zusammensetzung**
 (1) Dem Familienbeirat gehören an
 - 1. das nach der Referatseinteilung für Familienangelegenheiten zuständige Mitglied der Landesregierung als Vorsitzende oder Vorsitzender,
 - 2. die Vorständin oder der Vorstand der nach der Geschäftseinteilung des Amtes der Landesregierung für die Vollziehung der Familienangelegenheiten zuständigen Abteilung als Stellvertreterin oder Stellvertreter der oder des Vorsitzenden,
-- 3. neun von der Landesregierung auf Vorschlag der im Landtag vertretenen politischen Parteien zu bestellende Mitglieder, wobei die Zuteilung nach dem Stimmenanteil der jeweiligen Partei bei der letzten Landtagswahl vorzunehmen ist,
+- 3. neun von der Landesregierung auf Vorschlag der in der Landesregierung vertretenen politischen Parteien zu bestellende Mitglieder, wobei die Zuteilung nach dem Stärkeverhältnis der Parteien in der Landesregierung vorzunehmen ist,
 - 4. je eine Vertreterin oder ein Vertreter der römisch-katholischen Kirche und der evangelischen Kirche AB sowie
 - 5. die Vorständin oder der Vorstand der nach der Geschäftsteinteilung des Amtes der Landesregierung für Finanzen zuständigen Abteilung.
 (2) Für den Verhinderungsfall, ausgenommen im Vorsitz, ist für jedes Mitglied des Familienbeirats in gleicher Weise ein Ersatzmitglied zu bestellen.
@@ -289,7 +289,7 @@ zu beraten.
 (3) Jedem Mitglied und Ersatzmitglied des Familienbeirats ist eine Ausfertigung des Sitzungsprotokolls zu übermitteln.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40009317","since":"2009-09-01","amended_by":"LGBl. Nr. 44/2009"} -->
+<!-- {"label":"§ 20","id":"LBG40017250","since":"2015-07-28","amended_by":"LGBl. Nr. 38/2015"} -->
 
 **4. Abschnitt**
 **Schlußbestimmungen**
@@ -300,6 +300,7 @@ zu beraten.
 (3) Die Neufassung der § 2 Abs. 1, § 3 Z 2, §§ 6 bis 8, § 8a Abs. 2, § 8b Abs. 2, §§ 8c und 8d, § 9 Abs. 1 und 4 bis 6, §§ 10 bis 12, § 14 und §§ 16 bis 19, § 20 Abs. 3 und 4, § 21 sowie der Entfall von § 3 Z 3 und der Anlage zu § 8 in der Fassung des Gesetzes LGBl. Nr. 29/2007 treten am Tag nach der Kundmachung im Landesgesetzblatt in Kraft. Die Novelle gilt nicht für Förderungen gemäß § 8, die vor dem Inkrafttreten bewilligt wurden.
 (4) Im Schuljahr 2006/2007 können Anträge auf Förderungen gemäß § 8a bis spätestens 30. Juni 2007 gestellt werden.
 (5) Die Neufassung des § 2 Abs. 1 Z 5, der §§ 6, 7, 8d, 9 Abs. 5 bis 7 und des § 20 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 44/2009 tritt am 1. September 2009 in Kraft.
+(6) § 14 Abs. 1 Z 3 in der Fassung des Gesetzes LGBl. Nr. 38/2015 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 21
 <!-- {"label":"§ 21","id":"LBG40007768","since":"2007-04-27","amended_by":"LGBl. Nr. 29/2007"} -->

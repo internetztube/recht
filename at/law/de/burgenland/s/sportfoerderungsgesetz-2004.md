@@ -69,7 +69,7 @@ mit Sitz (Wohnsitz) im Burgenland.
 (4) Auf die Gewährung von Förderungsmitteln besteht kein Rechtsanspruch.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40003907","since":"2004-01-01"} -->
+<!-- {"label":"§ 6","id":"LBG40017236","since":"2015-07-28","amended_by":"LGBl. Nr. 38/2015"} -->
 
 **§ 6**
 **Landessportbeirat**
@@ -82,7 +82,7 @@ mit Sitz (Wohnsitz) im Burgenland.
 - 1. dem Allgemeinen Sportverband Österreichs (ASVÖ);
 - 2. der Arbeitsgemeinschaft für Sport und Körperkultur in Österreich (ASKÖ), Landesverband Burgenland; sowie
 - 3. der Sportunion (UNION), Landesverband Burgenland.
-Weitere fünf Mitglieder sind auf Vorschlag der und entsprechend dem Stärkeverhältnis der im Landtag vertretenen politischen Parteien zu bestellen.
+Weitere fünf Mitglieder sind auf Vorschlag der und entsprechend dem Stärkeverhältnis der in der Landesregierung vertretenen politischen Parteien zu bestellen.
 (4) Für jedes Mitglied ist ein Ersatzmitglied zu bestellen, das im Falle der Verhinderung des Mitgliedes an seine Stelle tritt.
 
 ## § 7
@@ -151,9 +151,10 @@ einen handelsüblichen Radhelm oder einen für die jeweilige Radsportart entwick
 Der zum Zeitpunkt des In-Kraft-Tretens dieses Gesetzes bestehende Landessportbeirat behält bis zur Einrichtung eines Landessportbeirates gemäß § 6 seine Funktion.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40012811","since":"2011-12-22","amended_by":"LGBl. Nr. 75/2011"} -->
+<!-- {"label":"§ 13","id":"LBG40017237","since":"2015-07-28","amended_by":"LGBl. Nr. 38/2015"} -->
 
 **§ 13**
 **In-Kraft-Treten**
 (1) Dieses Gesetz tritt mit 1. Jänner 2004 in Kraft.
 (2) Mit In-Kraft-Treten dieses Gesetzes tritt das Bgld. Sportförderungsgesetz, LGBl. Nr. 33/1985, außer Kraft.
+(3) § 6 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 38/2015 tritt mit dem der Kundmachung folgenden Tag in Kraft.
