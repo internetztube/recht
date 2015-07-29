@@ -135,24 +135,10 @@ Bestehen begründete Zweifel, ob eine Sache Abfall im Sinne dieses Gesetzes ist 
 (7) Der von der Landesregierung beschlossene Landes-Abfallwirtschaftsplan und die Verordnung gemäß Abs. 3 sind beim Amt der Burgenländischen Landesregierung zur allgemeinen Einsicht während der Amtsstunden aufzulegen und im Internet auf der Homepage des Amtes der Burgenländischen Landesregierung für die Allgemeinheit abrufbar zu halten. Im Amtsblatt für das Land Burgenland ist auf die Auflage beim Amt der Burgenländischen Landesregierung und die Fundstelle im Internet hinzuweisen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40000593","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
+<!-- {"label":"§ 8","id":"LBG40017241","since":"2015-07-29","amended_by":"LGBl. Nr. 38/2015"} -->
 
 **§ 8**
-**Abfallwirtschaftsbeirat**
-(1) Zur Beratung der Landesregierung bei der Vollziehung der ihr nach diesem Gesetz übertragenen Aufgaben ist beim Amt der Burgenländischen Landesregierung ein Abfallwirtschaftsbeirat, im folgenden kurz Beirat genannt, einzurichten.
-(2) Dem Beirat gehören an:
-- 1. zwei von der Landesregierung auf Vorschlag der im Landtag vertretenen Parteien zu bestellende Mitglieder,
-- 2. zwei Mitglieder der Burgenländischen Landesregierung,
-- 3. ein Vertreter der Kammer für Arbeiter und Angestellte für das Burgenland,
-- 4. ein Vertreter der Wirtschaftskammer Burgenland,
-- 5. ein Vertreter der Burgenländischen Landwirtschaftskammer,
-- 6. ein Vertreter des Österreichischen Gewerkschaftsbundes - Landesexekutive Burgenland,
-- 7. zwei Vertreter des Burgenländischen Müllverbandes und
-- 8. je ein Vertreter der Interessenvertretungen der Gemeinden.
-(3) Die Mitglieder des Beirates sind von der Landesregierung, im Falle des Abs. 2 Z 1, Z 3 bis 8 auf Vorschlag der genannten Rechtsträger zu bestellen. Im Falle des Abs. 2 Z 1 ist bei der Bestellung der Mitglieder darauf Bedacht zu nehmen, daß die Zusammensetzung der zwei Mitglieder dem Stärkeverhältnis der Parteien im Landtag entspricht.
-(4) Für jedes Mitglied ist nach den Vorschriften des Abs. 3 ein Ersatzmitglied zu bestellen, das im Falle der Verhinderung eines Mitgliedes an dessen Stelle tritt.
-(5) Bei Bedarf können vom Beirat weitere Experten und Auskunftspersonen beigezogen werden.
-(6) Das Nähere über die Geschäftsordnung des Beirates, insbesondere über die Einberufung, den Vorsitz und die Beschlußfassung, ist durch Verordnung der Landesregierung zu regeln.
+(Anm: entfallen mit LGBl. Nr. 38/2015)
 
 ## § 9
 <!-- {"label":"§ 9","id":"LBG12004949","since":"1994-01-01"} -->
