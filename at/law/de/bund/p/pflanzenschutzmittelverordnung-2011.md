@@ -13,29 +13,30 @@ language_status: "official"
 # Pflanzenschutzmittelverordnung 2011
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40162182","since":"2014-01-01","amended_by":"BGBl. II Nr. 198/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40172792","since":"2015-07-30","amended_by":"BGBl. II Nr. 212/2015"} -->
 
 **Abgabe, Erwerb und Lagerung**
-§ 1. (1) (Anm.: Abs. 1 bis 3 treten mit 26.11.2015 in Kraft)
+§ 1. (Anm.: Abs. 1 bis 3 treten mit 26.11.2015 in Kraft)
 (4) Vertreiber, die Pflanzenschutzmittel für den Haus- und Kleingartenbereich verkaufen, haben den Kunden Informationen im Sinne des Art. 6 Abs. 3 der Richtlinie 2009/128/EG über die Risiken der Verwendung von Pflanzenschutzmitteln für die menschliche Gesundheit und die Umwelt, insbesondere über die Gefahren, die Exposition, die sachgemäße Lagerung, Handhabung, Anwendung und sichere Entsorgung sowie Alternativen mit geringem Risiko, zur Verfügung zu stellen. Die Zulassungs- und Genehmigungsinhaber von Pflanzenschutzmitteln haben den Vertreibern die entsprechenden Informationen zur Verfügung zu stellen.
-(Anm.: Abs. 5 tritt mit 26.11.2015 in Kraft)
+(5) Vertreiber, die Pflanzenschutzmittel an nicht berufliche Verwender verkaufen, haben den Kunden Informationen im Sinne des Art. 6 Abs. 3 der Richtlinie 2009/128/EG über die Risiken der Verwendung von Pflanzenschutzmitteln für die menschliche Gesundheit und die Umwelt, insbesondere über die Gefahren, die Exposition, die sachgemäße Lagerung, Handhabung, Anwendung und sichere Entsorgung sowie Alternativen mit geringem Risiko, zur Verfügung zu stellen. Die Zulassungs- und Genehmigungsinhaber von Pflanzenschutzmitteln haben den Vertreibern die entsprechenden Informationen zur Verfügung zu stellen.
 (6) Vertreiber im Sinne des Abs. 3, bei denen es aus technischen Gründen (zum Beispiel Platzmangel auf Rechnungen beziehungsweise Kassenbelegen) nicht möglich ist, alle Angaben im Sinne des § 11 Abs. 2 des Pflanzenschutzmittelgesetzes 2011 vollständig anzuführen, haben durch entsprechende innerbetriebliche Aufzeichnungen in nachvollziehbarer Weise sicherzustellen, dass über die verwendeten Bezeichnungen (zum Beispiel Artikelnummer oder Sachbezeichnung) eine eindeutige Zuordnung des Produkts zum zugelassenen Pflanzenschutzmittel gegeben ist.
-(7) Pflanzenschutzmittel sind von Vertreibern so zu lagern, dass es zu keiner unbeabsichtigten Freisetzung oder Vermischung mit anderen Produkten, insbesondere Lebens- und Futtermitteln, kommen kann.
-(8) Pflanzenschutzmittel dürfen nicht
-- 1. in Betrieben, die ausschließlich oder überwiegend Lebensmittel in Verkehr bringen (Lebensmitteleinzelhandel), oder
+(7) Vertreiber im Sinne des Abs. 4, bei denen es aus technischen Gründen (zum Beispiel Platzmangel auf Rechnungen beziehungsweise Kassenbelegen) nicht möglich ist, alle Angaben im Sinne des § 11 Abs. 2 des Pflanzenschutzmittelgesetzes 2011 vollständig anzuführen, haben durch entsprechende innerbetriebliche Aufzeichnungen in nachvollziehbarer Weise sicherzustellen, dass über die verwendeten Bezeichnungen (zum Beispiel Artikelnummer oder Sachbezeichnung) eine eindeutige Zuordnung des Produkts zum zugelassenen Pflanzenschutzmittel gegeben ist.(8) Pflanzenschutzmittel sind von Vertreibern so zu lagern, dass es zu keiner unbeabsichtigten Freisetzung oder Vermischung mit anderen Produkten, insbesondere Lebens- und Futtermitteln, kommen kann.
+(9) Pflanzenschutzmittel dürfen nicht
+- 1. in Lebensmittelunternehmen, die im Einzelhandel tätig sind (Lebensmitteleinzelhandel – solche Unternehmen, die ausschließlich oder überwiegend Lebensmittel in Verkehr bringen), oder
 - 2. in Form der Selbstbedienung
 verkauft werden.
+(Anm.: Abs. 10 tritt mit 26.11.2015 in Kraft)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40130293","since":"2011-06-14"} -->
+<!-- {"label":"§ 2","id":"NOR40172793","since":"2015-07-30","amended_by":"BGBl. II Nr. 212/2015"} -->
 
 **Aus- und Weiterbildung**
-§ 2. (1) Die Durchführung der Aus- und Weiterbildung gemäß Anhang I der Richtlinie 2009/128/EG für Vertreiber und Berater im Vertrieb zum Zweck der Erlangung der Bescheinigung obliegt dem Bundesamt für Ernährungssicherheit und der Wirtschaftskammer Österreich. Diese sind ermächtigt, diese Aufgabe an fachlich befähigte Personen, die Aus- und Weiterbildungskurse im Sinne des Abs. 2 anbieten und nachweislich im vorgesehenen Umfang durchführen, zu übertragen.
+§ 2. (1) Die Durchführung der Aus- und Weiterbildung gemäß Anhang I der Richtlinie 2009/128/EG für Vertreiber und Berater im Vertrieb von Pflanzenschutzmitteln zum Zweck der Erlangung einer Bescheinigung im Sinne des § 3 obliegt dem Bundesamt für Ernährungssicherheit. Kurse zur entsprechenden Aus- und Weiterbildung (Abs. 2) sind von dieser Behörde durchzuführen und dürfen überdies von der Wirtschaftskammer Österreich angeboten werden. Von der Behörde und der Wirtschaftskammer Österreich dürfen auch andere fachlich befähigte Personen und Einrichtungen für Aus- und Weiterbildungskurse herangezogen werden, unter der Voraussetzung, dass sie dem Bundesamt für Ernährungssicherheit nachweisen, dass sie Aus- und Weiterbildungskurse im Sinne des Abs. 2 anbieten und im vorgesehenen Umfang durchführen können.
 (2) Die Gesamtdauer der Ausbildung hat sechzehn Stunden und jene der Weiterbildung acht Stunden zu betragen, wobei eine ausgewogene Vermittlung der Themen gemäß Anhang I der Richtlinie 2009/128/EG vorzusehen ist, deren Inhalt und Umfang vom Bundesamt für Ernährungssicherheit festgelegt wird. Über den erfolgten Kursbesuch ist eine Bestätigung auszustellen.
 (3) Die Aus- und Weiterbildung von Staatsangehörigen eines Mitgliedstaats der Europäischen Union oder eines Vertragsstaats des Europäischen Wirtschaftsraums gemäß Art. 5 der Richtlinie 2009/128/EG in einem Mitgliedstaat der Europäischen Union oder einem Vertragsstaat des Europäischen Wirtschaftsraums gilt als Aus- und Weiterbildung im Sinne der Verordnung, wenn sie im Original vorgelegt und gegebenenfalls in beglaubigter Übersetzung nachgewiesen werden kann. Auf Antrag kann eine Bescheinigung gemäß § 3 ausgestellt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40130294","since":"2011-06-14"} -->
+<!-- {"label":"§ 3","id":"NOR40172794","since":"2015-07-30","amended_by":"BGBl. II Nr. 212/2015"} -->
 
 **Bescheinigung**
 § 3. (1) Die Bescheinigung ist vom Bundesamt für Ernährungssicherheit nach Vorlage der Bestätigung eines erfolgten Kursbesuchs (§ 2 Abs. 2) auszustellen; sie hat insbesondere folgende Angaben zu enthalten:
@@ -46,7 +47,7 @@ verkauft werden.
 - 5. Ausstellungsdatum und
 - 6. Ablaufdatum.
 (2) Die Bescheinigung ist für die Dauer von sechs Jahren gültig. Wird die Aus- und Weiterbildung vor dem 26. November 2015 oder vor Ablauf der sechsjährigen Frist absolviert, verlängert sich die Gültigkeit der Bescheinigung – abgesehen im Falle des Abs. 3 – um diesen Zeitraum.
-(3) Bei Verhängung einer Verwaltungsstrafe nach § 15 des Pflanzenschutzmittelgesetzes 2011 ist binnen einem Jahr ein Weiterbildungskurs im Mindestausmaß von acht Stunden zu absolvieren, ansonsten ist die Bescheinigung mit Bescheid vom Bundesamt für Ernährungssicherheit zu entziehen. Entzogene Bescheinigungen sind dem Bundesamt für Ernährungssicherheit zu übermitteln. Bei Verhängung einer weiteren Verwaltungsstrafe nach § 15 des Pflanzenschutzmittelgesetzes 2011 gegen den Bescheinigungsinhaber innerhalb von drei Jahren kann die Bescheinigung sofort entzogen werden.
+(3) Bei Verhängung einer Verwaltungsstrafe im Wiederholungsfall nach § 15 Abs. 1 Z 1 und 2 des Pflanzenschutzmittelgesetzes 2011 ist binnen einem Jahr ein Weiterbildungskurs im Mindestausmaß von acht Stunden zu absolvieren, ansonsten ist die Bescheinigung mit Bescheid vom Bundesamt für Ernährungssicherheit zu entziehen. Entzogene Bescheinigungen sind dem Bundesamt für Ernährungssicherheit zu übermitteln. Bei Verhängung einer weiteren Verwaltungsstrafe nach § 15 des Pflanzenschutzmittelgesetzes 2011 gegen den Bescheinigungsinhaber innerhalb von drei Jahren kann die Bescheinigung sofort entzogen werden, wenn zu befürchten ist, dass die Einhaltung pflanzenschutzmittelrechtlicher Vorschriften auch in Hinkunft nicht gewährleistet ist.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40130295","since":"2011-06-14"} -->
@@ -84,12 +85,12 @@ verkauft werden.
 (3) Die Registrierungsinhaber haben dem Bundesamt für Ernährungssicherheit eine Änderung der Daten gemäß § 4 Abs. 1 unverzüglich schriftlich zu melden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40130298","since":"2011-06-14"} -->
+<!-- {"label":"§ 7","id":"NOR40172795","since":"2015-07-30","amended_by":"BGBl. II Nr. 212/2015"} -->
 
 **Kennzeichnung**
 § 7. (1) Die Kennzeichnung muss den Anforderungen des Art. 65 der Verordnung (EG) Nr. 1107/2009 entsprechen und allgemein verständlich in deutscher Sprache, deutlich sicht- und lesbar sowie dauerhaft angebracht sein. Andere als in der Verordnung (EG) Nr. 1107/2009 vorgesehene Angaben oder Aufmachungen müssen von der Kennzeichnung deutlich abgesetzt und dürfen nicht irreführend sein.
 (2) Pflanzenschutzmittel gemäß Art. 52 der Verordnung (EG) Nr. 1107/2009 dürfen mit einer neuen Kennzeichnung nur dann in Verkehr gebracht werden, wenn durch entsprechende innerbetriebliche Aufzeichnungen der Angaben gemäß Art. 52 Abs. 4 lit. a bis c der Verordnung (EG) Nr. 1107/2009 sowie der Chargennummer des Originalprodukts eine Zuordnung des Produkts zu dem im Ursprungsmitgliedstaat zugelassenen Pflanzenschutzmittel in nachvollziehbarer Weise sichergestellt ist. Die Chargennummer der Formulierung des Originalproduktes und das Herstellungsdatum müssen auf der Verpackung weiterhin deutlich sichtbar und lesbar sein.
-(3) Auf Überverpackungen ist zusätzlich die Anzahl der enthaltenen Fertigpackungen anzugeben.
+(3) Auf Überverpackungen ist die Anzahl der enthaltenen Fertigpackungen anzugeben. Andere Kennzeichnungsvorschriften, insbesondere betreffend die chemikalienrechtliche Gefahrenkennzeichnung, bleiben unberührt.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40130299","since":"2011-06-14"} -->
@@ -118,22 +119,31 @@ verkauft werden.
 (2) Liegen Informationen vor, dass von Pflanzenschutzmitteln ein nicht vertretbares Risiko für die menschliche oder tierische Gesundheit ausgeht, so hat das Bundesamt für Ernährungssicherheit die beteiligten Verkehrskreise in geeigneter Weise zu informieren.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40130302","since":"2011-06-14"} -->
+<!-- {"label":"§ 11","id":"NOR40172796","since":"2015-07-30","amended_by":"BGBl. II Nr. 212/2015"} -->
 
 **Zulassung für den Haus- und Kleingartenbereich**
-§ 11. (1) Pflanzenschutzschutzmittel, die im Haus- und Kleingartenbereich verwendet werden, unterliegen besonderen Zulassungsanforderungen.
-(2) Pflanzenschutzmittel für den Haus- und Kleingartenbereich müssen so beschaffen sein, dass sie ohne spezielle pflanzenschützerische Kenntnisse durch nicht berufliche Verwender sicher verwendet werden können. Die Packungsgrößen sind auf die Anwendung im Haus- und Kleingartenbereich abzustellen und auf eine maximale Einsatzfläche von 500 m² zu beschränken. Die Pflanzenschutzmittel müssen von ihren Eigenschaften her rasch abbauen, unbedenklich für den Anwender und die Umwelt sein und dürfen zumindest nicht als T+ (sehr giftig), T (giftig) oder C (ätzend) sowie „krebserregend“, „erbgutschädigend“ oder „fortpflanzungsgefährdend“ gemäß der Richtlinie 1999/45/EG eingestuft oder gekennzeichnet sein. Pflanzenschutzmittel, die als Xn (gesundheitsschädlich) oder Xi (reizend) eingestuft oder gekennzeichnet sind oder ein besonderes Gefährdungspotential für den Naturhaushalt und das Grundwasser aufweisen, können für den Haus- und Kleingartenbereich geeignet sein (Einzelfallprüfung), wenn durch die Art der Formulierung, Dosiereinrichtung, Verpackung und Anwendeform sichergestellt wird, dass bei bestimmungsgemäßer und sachgerechter Anwendung oder als Folge einer solchen Anwendung eine Gefährdung von Mensch, Tier, Naturhaushalt und Grundwasser ausgeschlossen wird.
-(3) Das Bundesamt für Ernährungssicherheit hat über die Anforderungen des Abs. 2 hinaus weitere Einschränkungen und Auflagen im Rahmen der Zulassung für den Haus- und Kleingartenbereich vorzunehmen, soweit dies im Einzelfall auf Grund der Eigenschaften des Pflanzenschutzmittels und der darin enthaltenen Wirkstoffe erforderlich ist. Dazu zählen insbesondere auch die Art der Verpackung und die Form der Anwendung sowie die Vorschreibung spezieller Dosiersysteme oder Anwendungshilfen.
-(4) Pflanzenschutzmittel für den Haus- und Kleingartenbereich sind in der Kennzeichnung speziell mit „Für die Verwendung im Haus- und Kleingartenbereich zulässig“ zu kennzeichnen.
+§ 11. (1) Pflanzenschutzschutzmittel für den Haus- und Kleingartenbereich zur Anwendung durch den nicht beruflichen Verwender dürfen nur bei Vorliegen der Anforderungen der Abs. 2 bis 5 zugelassen werden und müssen speziell für die Verwendung im Haus- und Kleingartenbereich gekennzeichnet sein.
+(2) Pflanzenschutzschutzmittel für den Haus- und Kleingartenbereich müssen so beschaffen sein, dass sie ohne pflanzenschutzmittelspezifische Kenntnisse sicher verwendet werden können. Die Packungsgrößen sind auf die Anwendung im Haus- und Kleingartenbereich abzustimmen und auf eine behandelbare Anwendungsfläche von höchstens 500 m2 zu beschränken.
+(3) Das Bundesamt für Ernährungssicherheit hat, wenn eine Zulassung eines Pflanzenschutzmittels für den Haus- und Kleingartenbereich beantragt wird, die Erteilung einer solchen Zulassung – zusätzlich zum Vorliegen der allgemeinen Zulassungsvoraussetzungen – davon abhängig zu machen, ob nachgewiesen werden kann, dass das Pflanzenschutzmittel unbedenklich für die Umwelt und den Anwender ist. Pflanzenschutzmittel, die eine oder mehrere der im Folgenden angeführten gefährlichen Eigenschaften im Sinne des § 3 des Chemikaliengesetzes 1996 – ChemG 1996, BGBl. I Nr. 53/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2015, haben oder die einer oder mehreren der im Folgenden angeführten Gefahrenkategorien gemäß der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. Nr. L 353 vom 31.12.2008 S. 1 (CLP-Verordnung) zuzuordnen sind, dürfen nicht für den Haus- und Kleingartenbereich zugelassen werden:
+- 1. „sehr giftig“ oder „giftig“ (ChemG 1996) bzw. „akute Toxizität“, Kategorie 1 oder 2 oder 3 (oral, dermal oder inhalativ) oder „spezifische Zielorgan-Toxizität bei einmaliger Exposition“, Kategorie 1 oder 2, oder „spezifische Zielorgan-Toxizität bei wiederholter Exposition“ Kategorie 1 oder 2 (CLP-Verordnung),
+- 2. „ätzend“ (ChemG 1996) bzw. „hautätzend“, Kategorie 1, oder „schwere Augenschädigung/Augenreizung“, Kategorie 1 (CLP-Verordnung),
+- 3. „krebserzeugend“ (ChemG 1996) bzw. „Karzinogenität“, Kategorie 1A, 1B oder 2 (CLP-Verordnung),
+- 4. „fortpflanzungsgefährdend“ (ChemG 1996) bzw. „Keimzellmutagenität“, Kategorie 1A, 1B oder 2 (CLP-Verordnung), oder
+- 5. „erbgutverändernd“ (ChemG 1996) bzw. „Reproduktionstoxizität“, Kategorie 1A, 1B oder 2 (CLP-Verordnung).
+(4) Pflanzenschutzmittel, die die gefährliche Eigenschaft „gesundheitsschädlich“ oder „reizend“ im Sinne des § 3 ChemG 1996, BGBl. I Nr. 53/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2015, aufweisen, oder die einer oder mehreren der Gefahrenkategorien „akute Toxizität“, Kategorie 4 (oral, dermal oder inhalativ), „Ätz-/Reizwirkung auf die Haut“, Kategorie 2, „schwere Augenschädigung/Augenreizung“, Kategorie 2, oder „Aspirationsgefahr“, Kategorie 1, gemäß der CLP-Verordnung zuzuordnen sind, oder die ein besonderes Gefährdungspotenzial für den Naturhaushalt oder das Grundwasser aufweisen können, dürfen nur dann für den Haus- und Kleingartenbereich zugelassen werden, wenn es – gegebenenfalls durch Vorsehung geeigneter Auflagen und Bedingungen – insbesondere im Hinblick auf die Art der Formulierung, Dosiereinrichtung, Verpackung und Anwendungsform als sichergestellt gelten kann, dass bei bestimmungs- und sachgemäßer Anwendung eine Gefährdung von Mensch, Tier, Naturhaushalt und Grundwasser ausgeschlossen ist.
+(5) Das Bundesamt für Ernährungssicherheit hat über die Anforderungen der Abs. 2 und 3 hinaus weitere Bedingungen und Auflagen im Rahmen der Zulassung von Pflanzenschutzmitteln für den Haus- und Kleingartenbereich vorzunehmen, soweit dies im Einzelfall auf Grund der Eigenschaften des Pflanzenschutzmittels und der darin enthaltenen Wirkstoffe zur Gewährleistung der sicheren Anwendung erforderlich ist. Dazu zählen insbesondere auch Anforderungen an die Art der Verpackung und die Form der Anwendung sowie die Vorschreibung spezieller Dosiersysteme oder Anwendungshilfen. Jedenfalls ist bei der Zulassung von Pflanzenschutzschutzmitteln für den Haus- und Kleingartenbereich vorzuschreiben, dass die Kennzeichnung ausdrücklich den Hinweis: „Für die Verwendung im Haus- und Kleingartenbereich zulässig“ zu enthalten hat.
+(6) Pflanzenschutzschutzmittel, die für die Anwendung durch berufliche Verwender zugelassen sind, dürfen dann auch für die Anwendung durch berufliche Verwender im Haus- und Kleingartenbereich zugelassen werden, wenn die in Abs. 3 bis 5 festgelegten Anforderungen erfüllt sind.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40130303","since":"2011-06-14"} -->
+<!-- {"label":"§ 12","id":"NOR40172797","since":"2015-07-30","amended_by":"BGBl. II Nr. 212/2015"} -->
 
 **Zulassung von Nützlingen**
 § 12. (1) Makroorganismen – ausgenommen Wirbeltiere – sowie deren Inhaltsstoffe mit allgemeiner oder spezifischer Wirkung gegen Schadorganismen an Pflanzen, Pflanzenteilen oder Pflanzenerzeugnissen gelten als Pflanzenschutzmittel („Nützlinge“).
 (2) Das Inverkehrbringen von Nützlingen, die für einen nach Art. 2 Abs. 1 der Verordnung (EG) Nr. 1107/2009 angeführten Verwendungszweck bestimmt sind, ist nur zulässig, wenn hierfür eine Zulassung des Bundesamts für Ernährungssicherheit vorliegt.
 (3) Dem Antrag auf Zulassung sind insbesondere die zur Prüfung der Zulassungsvoraussetzungen erforderlichen Angaben, Unterlagen und Proben im Hinblick auf unannehmbare negative Auswirkungen und Risiken auf die Umwelt (unter besonderer Berücksichtigung einer allfälligen Einschleppung oder Ausbreitung invasiver Arten) sowie auf die Biodiversität anzuschließen. Hinsichtlich sonstiger Zulassungsvoraussetzungen können je nach Eigenschaften des Nützlings Erleichterungen von den Anforderungen vorgesehen werden.
 (4) Die Zulassung ist mit höchstens 15 Jahren befristet.
+(5) Einem Antrag auf Änderung der Zulassung ist stattzugeben, wenn sich aus der Beurteilung des Abänderungsantrags ergibt, dass die Zulassungsvoraussetzungen vorliegen.
+(6) Eine Zulassung ist auf Antrag zu erneuern, wenn die Zulassungsvoraussetzungen weiterhin erfüllt sind. Der Antrag ist spätestens sechs Monate vor Ablauf der Zulassung einzubringen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40130304","since":"2011-06-14"} -->
@@ -162,7 +172,7 @@ verkauft werden.
 (7) Werden durch das Aufsichtsorgan bei einer Vor-Ort-Kontrolle Mängel festgestellt, die die Setzung einer Maßnahme nach § 10 Abs. 5 des Pflanzenschutzmittelgesetzes 2011 erfordert, so hat das Aufsichtsorgan den Verantwortlichen über die Rechtswidrigkeit aufzuklären und die festgestellten Mängel und die angeordneten Maßnahmen in der Niederschrift festzuhalten.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40152963","since":"2013-07-05","amended_by":"BGBl. II Nr. 198/2013"} -->
+<!-- {"label":"§ 15","id":"NOR40172798","since":"2015-07-30","amended_by":"BGBl. II Nr. 212/2015"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 15. (1) Diese Verordnung, ausgenommen § 1 Abs. 1 bis 5, tritt am 14. Juni 2011 in Kraft.
@@ -176,17 +186,20 @@ verkauft werden.
 (9) Bewilligungen für wissenschaftliche Versuche gemäß § 26 des Pflanzenschutzmittelgesetzes 1997 und Bestätigungen für die Einfuhr gemäß § 27 des Pflanzenschutzmittelgesetzes 1997 bleiben aufrecht.
 (10) Anträge auf vorläufige Zulassung von Pflanzenschutzmitteln gemäß § 9 des Pflanzenschutzmittelgesetzes 1997, die einen neuen Wirkstoff enthalten, auf den die Übergangsbestimmung des Art. 80 Abs. 1 lit. a der Verordnung (EG) Nr. 1107/2009 anzuwenden ist, sind auch nach dem 14. Juni 2011 möglich.
 (11) § 1 Abs. 8 in der Fassung der Verordnung BGBl. II Nr. 198/2013 tritt mit 1. Jänner 2014 in Kraft.
+(12) § 1 Abs. 1, 2, 3, 4, 6, 8 zweiter Satz und 10 in der Fassung der Verordnung BGBl. II Nr. 212/2015 tritt am 26. November 2015 in Kraft.
+(13) Pflanzenschutzmittel, welche die Voraussetzungen des § 11 Abs. 1 bis 3 in der Fassung der Verordnung BGBl. II Nr. 233/2011, geändert durch die Verordnung BGBl. II Nr. 198/2013, erfüllen, dürfen weiterhin abverkauft werden, wenn das erstmalige Inverkehrbringen vor dem 26. November 2015 erfolgt ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40130307","since":"2011-06-14"} -->
+<!-- {"label":"§ 16","id":"NOR40172799","since":"2015-07-30","amended_by":"BGBl. II Nr. 212/2015"} -->
 
 **Bezugnahme auf Rechtsvorschriften**
-§ 16. Durch diese Verordnung werden folgende Richtlinie und Verordnungen der Europäischen Union sowie die darauf beruhende Durchführungsverordnungen, soweit sie den Anwendungsbereich des Pflanzenschutzmittelgesetzes 2011 betreffen, in der jeweils geltenden Fassung umgesetzt und vollzogen:
+§ 16. Diese Verordnung dient der Vollziehung der im Folgenden angeführten Verordnungen der Europäischen Union und der Umsetzung der ebenfalls im Folgenden angeführten Richtlinien der Europäischen Union:
 - 1. Verordnung (EG) Nr. 1107/2009 über das Inverkehrbringen von Pflanzenschutzmitteln und die Aufhebung der Richtlinien 79/117/EWG und 91/414/EWG, ABl. Nr. L 309 vom 24.11.2009 S 1;
-- 2. Richtlinie 2009/128/EG über einen Aktionsrahmen der Gemeinschaft für die nachhaltige Verwendung von Pestiziden, ABl. Nr. L 309 vom 24.11.2009 S. 71, ausgenommen Biozidprodukte nach dem Biozid-Produkte-Gesetz, BGBl. I Nr. 105/2000;
+- 2. Richtlinie 2009/128/EG über einen Aktionsrahmen der Gemeinschaft für die nachhaltige Verwendung von Pestiziden, ABl. Nr. L 309 vom 24.11.2009 S. 71, berichtigt durch ABl. Nr. L 161 vom 29.06.2010 S. 11;
 - 3. Verordnung (EG) 178/2002 zur Festlegung der allgemeinen Grundsätze und Anforderungen des Lebensmittelrechts, zur Errichtung der Europäischen Behörde für Lebensmittelsicherheit und zur Festlegung von Verfahren zur Lebensmittelsicherheit, ABl. Nr. L 31 vom 1.2.2002 S. 1;
 - 4. Durchführungsverordnung (EU) Nr. 540/2011 zur Durchführung der Verordnung (EG) Nr. 1107/2009 hinsichtlich der Liste zugelassener Wirkstoffe, ABl. Nr. L 153 vom 11.6.2011 S. 1;
 - 5. Verordnung (EU) Nr. 544/2011 zur Durchführung der Verordnung (EG) Nr. 1107/2009 hinsichtlich der Datenanforderungen für Wirkstoffe, ABl. Nr. L 155 vom 11.6.2011 S. 1;
 - 6. Verordnung (EU) Nr. 545/2011 zur Durchführung der Verordnung (EG) Nr. 1107/2009 hinsichtlich der Datenanforderungen für Pflanzenschutzmittel, ABl. Nr. L 155 vom 11.6.2011 S. 67;
 - 7. Verordnung (EU) Nr. 546/2011 zur Durchführung der Verordnung (EG) Nr. 1107/2009 hinsichtlich einheitlicher Grundsätze für die Bewertung und Zulassung von Pflanzenschutzmitteln, ABl. Nr. L 155 vom 11.6.2011 S. 127;
-- 8. Verordnung (EU) Nr. 547/2011 zur Durchführung der Verordnung (EG) Nr. 1107/2009 hinsichtlich der Kennzeichnungsanforderungen für Pflanzenschutzmittel, ABl. Nr. L 155 vom 11.6.2011 S. 176.
+- 8. Verordnung (EU) Nr. 547/2011 zur Durchführung der Verordnung (EG) Nr. 1107/2009 hinsichtlich der Kennzeichnungsanforderungen für Pflanzenschutzmittel, ABl. Nr. L 155 vom 11.6.2011 S. 176;
+- 9. Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinie 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. Nr. L 353 vom 31.12.2008 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 1297/2014, ABl. Nr. L 350 vom 06.12.2014 S. 1, und in der Fassung der Berichtigung ABl. Nr. L 16 vom 20.01.2011 S. 1.
