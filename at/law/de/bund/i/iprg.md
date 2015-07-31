@@ -319,7 +319,7 @@ language_status: "official"
 (3) Versagt auch die im Abs. 2 vorgesehene Anknüpfung, so ist das Recht des Staates maßgebend, in dem der Stellvertreter tätig wird.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40154197","since":"2013-08-01","amended_by":"BGBl. I Nr. 158/2013"} -->
+<!-- {"label":"§ 50","id":"NOR40173201","since":"2015-07-31","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **ABSCHNITT 8**
 **SCHLUSSBESTIMMUNGEN**
@@ -329,6 +329,7 @@ language_status: "official"
 (4) Auf außervertragliche Schadenersatzansprüche aus einem Ereignis, das nach dem 11. Jänner 2009 eingetreten ist, ist § 48 in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2009 anzuwenden; § 48 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 109/1978 ist auf solche Schadenersatzansprüche nicht mehr anzuwenden. Die §§ 46 und 47 sind nicht anzuwenden, wenn das Ereignis, welches das außervertragliche Schuldverhältnis begründet, nach dem 11. Jänner 2009 eingetreten ist. Auf Verträge, die nach dem 17. Dezember 2009 geschlossen werden, ist § 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2009 anzuwenden; § 53 Abs. 2 ist auf solche Verträge nicht mehr anzuwenden.
 (5) Die §§ 27a bis 27d in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
 (6) § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2013 tritt mit 1. November 2013 in Kraft.
+(7) Die Aufhebung der §§ 28 bis 30 tritt mit 17. August 2015 in Kraft. Sie sind jedoch weiterhin anzuwenden, sofern der Verstorbene vor dem 17. August 2015 gestorben ist und soweit die EuErbVO nicht das maßgebende Recht bestimmt.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12031337","since":"1979-01-01"} -->
