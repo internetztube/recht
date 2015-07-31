@@ -2008,6 +2008,13 @@ begeht eine Standespflichtverletzung.
 (2) Der Delegiertentag der Österreichischen Notariatskammer hat für die Schiedsgerichte nach Abs. 1 eine einheitliche Schiedsgerichtsordnung zu erlassen.
 (3) Die Organe der Schiedsgerichte sind bei der Ausübung ihrer Funktion unabhängig und an keine Weisungen gebunden.
 
+## § 189
+<!-- {"label":"§ 189","id":"NOR40173227","since":"2015-07-31","amended_by":"BGBl. I Nr. 87/2015"} -->
+
+**XIII. Hauptstück**
+**Inkrafttreten und Übergangsbestimmungen ab 2015**
+§ 189. §§ 70, 71, 72, 96 und 148 in der Fassung des Erbrechts-Änderungsgesetzes 2015, BGBl. I Nr. 87/2015, treten mit 1. Jänner 2017 in Kraft. § 70 ist auf letztwillige Verfügungen anzuwenden, die nach dem 31. Dezember 2016 errichtet wurden.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40015640","since":"1871-09-14"} -->
 
