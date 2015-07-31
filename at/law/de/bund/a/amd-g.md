@@ -838,7 +838,7 @@ nicht nachkommt.
 § 68. Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler betraut.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40150482","since":"2013-05-24","amended_by":"BGBl. I Nr. 84/2013"} -->
+<!-- {"label":"§ 69","id":"NOR40172772","since":"2015-07-31","amended_by":"BGBl. I Nr. 86/2015"} -->
 
 **In-Kraft-Treten**
 § 69. (1) Dieses Bundesgesetz tritt mit 1. August 2001 in Kraft.
@@ -851,3 +851,4 @@ nicht nachkommt.
 (8) §§ 36, 44, 45 und 46 samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2009 treten mit 1. März 2009 in Kraft.
 (9) §§ 1 bis 23, 25 bis 45, 49 bis 54, 56, 59 bis 64 und 67 samt Abschnittsbezeichnungen, Abschnittsüberschriften, Paragraphenbezeichnungen und Paragraphenüberschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 treten mit 1. Oktober 2010 in Kraft.
 (10) §§ 1, 2, 4, 5, 6, 9, 11, 21, 23, 25, 25a und 64 sowie die Änderungen in den Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2013 treten mit 1. Jänner 2014 in Kraft.
+(11) § 2, § 10 Abs. 7, § 20 Abs. 3, § 21 Abs. 6, § 31 Abs. 3, § 43 Abs. 3, § 45 Abs. 1 und Abs. 4 und § 64 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2015 treten mit 1. August 2015 in Kraft.
