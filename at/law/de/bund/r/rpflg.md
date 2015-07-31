@@ -472,7 +472,7 @@ language_status: "official"
 § 44. (Anm.: Änderung des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896)
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40168815","since":"2015-02-21","amended_by":"BGBl. I Nr. 34/2015"} -->
+<!-- {"label":"§ 45","id":"NOR40173229","since":"2015-07-31","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **Inkrafttreten**
 § 45. (1) Dieses Bundesgesetz tritt am 1. Jänner 1986 in Kraft.
@@ -485,6 +485,7 @@ language_status: "official"
 (8) § 19 Abs. 2 Z 2 in der Fassung des Kindschafts- und Namensrechts-Änderungsgesetzes 2013, BGBl. I Nr. 15/2013, tritt mit 1. Februar 2013 in Kraft.
 (9) § 19 in der Fassung der EO-Nov. 2014, BGBl. I Nr. 69/2014 tritt mit 1. Jänner 2015 in Kraft; die Bestimmung ist anzuwenden, wenn der verfahrenseinleitende Schriftsatz nach dem 31. Dezember 2014 bei Gericht einlangt.
 (10) § 22 Abs. 2 Z 4 lit. a und b in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
+(10) § 18 in der Fassung des Erbrechts-Änderungsgesetzes 2015 (ErbRÄG 2015), BGBl. I Nr. 87/2015, tritt mit 1. Jänner 2017 in Kraft.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40105093","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
