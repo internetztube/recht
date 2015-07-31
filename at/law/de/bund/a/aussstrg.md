@@ -1947,6 +1947,14 @@ Der Beglaubigungsvermerk ist entsprechend dem Antrag entweder auf der Papierurku
 **Inkrafttreten und Übergangsbestimmung zum Bundesgesetz BGBl. I Nr. 158/2013**
 § 207j. Der 9a. Abschnitt in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2013 tritt mit 1. November 2013 in Kraft. Er ist auch auf die Anerkennung, Vollstreckbarerklärung und Vollstreckung von Entscheidungen, die vor seinem Inkrafttreten getroffen wurden, sowie auf im Zeitpunkt ihres Inkrafttretens bereits anhängige Verfahren anzuwenden.
 
+## § 207k
+<!-- {"label":"§ 207k","id":"NOR40173175","since":"2015-07-31","amended_by":"BGBl. I Nr. 87/2015"} -->
+
+**Inkrafttreten und Übergangsbestimmung zum Bundesgesetz BGBl. I Nr. 87/2015**
+§ 207k. (1) Die §§ 59, 123, 145, 145a, 151, 152, 155, 156, 158, 165 Abs. 1 Z 2 und Abs. 2, 166, 168, 174, 174a, 178 und 181 in der Fassung des Erbrechts-Änderungsgesetzes 2015 (ErbRÄG 2015), BGBl. I Nr. 87/2015, treten mit 1. Jänner 2017 in Kraft.
+(2) Die §§ 59, 123 145, 145a, 155, 156, 158, 165 Abs. 1 Z 2 und Abs. 2, 166, 168, 174, 174a, 178, und 181 in der Fassung des ErbRÄG 2015 sind auf Verlassenschaftsverfahren anzuwenden, die nach dem 31. Dezember 2016 anhängig werden.
+(3) §§ 143 Abs. 2, 147 Abs. 4, 150, 153, 154 Abs. 1, 160a, 165 Abs. 1 Z 6 und 7, 181a, 181b, 182 Abs. 4, 182a, 184 Abs. 1 erster Satz, 184a und 191 in der Fassung des ErbRÄG 2015 treten mit 17. August 2015 in Kraft und sind anzuwenden, wenn der Verstorbene an oder nach diesem Tag gestorben ist.
+
 ## § 208
 <!-- {"label":"§ 208","id":"NOR40046836","since":"2005-01-01"} -->
 
