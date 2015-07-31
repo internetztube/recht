@@ -177,10 +177,10 @@ language_status: "official"
 (3) § 23 Abs. 4 gilt für die in den Abs. 1 und 2 genannten Ansprüche des überlebenden Ehegatten sinngemäß. Das Fruchtgenußrecht (Abs. 2) ist jedoch als Dienstbarkeit einzuverleiben.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12035062","since":"1990-01-01","amended_by":"BGBl. Nr. 657/1989"} -->
+<!-- {"label":"§ 25","id":"NOR40173256","since":"2015-07-31","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **Nachtragserbteilung**
-§ 25. (1) Überträgt der Anerbe innerhalb von zehn Jahren nach dem Tod des Erblassers oder, falls er minderjährig ist, nach dem Eintritt der Volljährigkeit das Eigentum am ganzen Hof oder an dessen Teilen durch ein oder mehrere Rechtsgeschäfte unter Lebenden auf einen anderen, so hat er jenen Betrag zur Nachtragserbteilung herauszugeben, um den der bei einem Verkauf erzielbare Erlös den Übernahmswert übersteigt. Der Ersatz für Teile des Hofes ist nach dem Verhältnis ihres Übernahmswertes zu jenem des ganzen Hofes zu berechnen. Vom erzielbaren Erlös ist der Wert allfälliger vom Anerben bewirkter Verbesserungen abzuziehen.
+§ 25. (1) Überträgt der Anerbe innerhalb von zehn Jahren nach dem Tod des Verstorbenen oder, falls er minderjährig ist, nach dem Eintritt der Volljährigkeit das Eigentum am ganzen Hof oder an dessen Teilen durch ein oder mehrere Rechtsgeschäfte unter Lebenden auf einen anderen, so hat er jenen Betrag zur Nachtragserbteilung herauszugeben, um den der bei einem Verkauf erzielbare Erlös den Übernahmswert übersteigt. Der Ersatz für Teile des Hofes ist nach dem Verhältnis ihres Übernahmswertes zu jenem des ganzen Hofes zu berechnen. Vom erzielbaren Erlös ist der Wert allfälliger vom Anerben bewirkter Verbesserungen abzuziehen.
 (2) Abs. 1 ist bei einer Zwangsversteigerung des Hofes oder seiner Teile sinngemäß anzuwenden, soweit ein den Übernahmswert übersteigender Teil des Meistbotes dem Verpflichteten aus der Verteilungsmasse zugewiesen wird.
 (3) Die Abs. 1 und 2 gelten nicht für den Erwerb des Eigentums am Hof oder an dessen Teilen durch den Ehegatten, einen Elternteil oder ein Kind des Anerben, wohl aber für die Übertragung des von diesen erworbenen Eigentums auf einen anderen.
 (4) Eine Nachtragserbteilung unterbleibt insoweit, als der Anerbe
@@ -208,12 +208,13 @@ Durch das gegenwärtige Gesetz werden die bestehenden gesetzlichen Bestimmungen 
 Auf Güter, die mit dem Fideicommiss- oder Lehenbande behaftet sind, findet dieses Gesetz keine Anwendung.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12022784","since":"1947-05-29","amended_by":"BGBl. Nr. 85/1947"} -->
+<!-- {"label":"§ 28","id":"NOR40173258","since":"2015-07-31","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **§ 28.**
 Dieses Gesetz tritt in den Gemeinden in denen das Grundbuch bereits eröffnet ist, sofort mit seiner Kundmachung, in den anderen Gemeinden jeweilig mit dem Tage der Eröffnung des Grundbuches in Wirksamkeit.
 Auf die Auseinandersetzung solcher Erbschaften, die vor der Wirksamkeit dieses Gesetzes anfallen, finden die darin enthaltenen Erbtheilungs-Vorschriften keine Anwendung.
 Mit der Wirksamkeit dieses Gesetzes treten alle bisherigen Vorschriften, die Gegenstände desselben betreffen, insbesondere das Patent vom 11. August 1770, das Patent vom 9. October 1795 und die Statthalterei Kundmachungen vom 1. Jänner 1852 und vom 11. März 1856 außer Kraft.
+(4) §§ 15, 16, 19, 20, 21, 23, 24, und 26 in der Fassung des Erbrechts-Änderungsgesetzes 2015, BGBl. I Nr. 87/2015, treten mit 1. Jänner 2017 in Kraft.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12022785","since":"1947-05-29","amended_by":"BGBl. Nr. 85/1947"} -->
