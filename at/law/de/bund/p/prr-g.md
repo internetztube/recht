@@ -439,6 +439,28 @@ zulässig.
 (4) Nach rechtskräftiger Erteilung einer bundesweiten Zulassung können Inhaber bestehender Zulassungen zur Veranstaltung von terrestrischem Hörfunk, wenn der Zulassungsinhaber seit mindestens zwei Jahren seinen Sendebetrieb ausgeübt hat, zugunsten der Erweiterung des bisherigen Versorgungsgebietes einer bundesweiten Zulassung ihre Zulassung auf den Inhaber der bundesweiten Zulassung übertragen. § 3 Abs. 4 findet keine Anwendung. Die Regulierungsbehörde hat dazu die bundesweite Zulassung bei unveränderter Zulassungsdauer dahingehend abzuändern, dass unter Berücksichtigung des § 10 Abs. 2 jene Übertragungskapazitäten zugeordnet werden, die bisher von der übertragenen Zulassung umfasst waren.
 (5) Behebt der Verwaltungs- oder Verfassungsgerichtshof eine Entscheidung über die Zuordnung von Übertragungskapazitäten, die Gegenstand einer Übertragung zugunsten einer bundesweiten Zulassung waren und sinkt dadurch der Versorgungsgrad der bundesweiten Zulassung unter 60 vH der österreichischen Bevölkerung (§ 28b Abs. 1), so bleibt die bundesweite Zulassung nach Ausspruch der Regulierungsbehörde über die von der Aufhebung nicht betroffenen, verbleibenden Übertragungskapazitäten unberührt. Betrifft die Aufhebung eine Entscheidung über die Erweiterung oder Verbesserung eines Versorgungsgebietes, so sind zudem die betreffenden Übertragungskapazitäten gemäß § 13 Abs. 2 neu auszuschreiben. Sinkt der Versorgungsgrad der bundesweiten Zulassung aus vom Zulassungsinhaber zu vertretenden Gründen unter diese Grenze, so hat die Regulierungsbehörde das Verfahren zum Entzug der Zulassung einzuleiten.
 
+## § 28f
+<!-- {"label":"§ 28f","id":"NOR40172744","since":"2015-07-31","amended_by":"BGBl. I Nr. 86/2015"} -->
+
+**Formelle und materielle Voraussetzungen für die Erteilung der Zulassung**
+§ 28f. (1) Der Regulierungsbehörde ist darzulegen, welche Zulassungen zusammengefasst oder übertragen werden sollen und die Verbindlichkeit der Übertragungen nachzuweisen. Der Behörde sind weiters für den Inhaber der zusammengefassten Zulassung die Nachweise zu § 5 Abs. 2 zu erbringen, die Voraussetzungen zu § 5 Abs. 3 darzulegen sowie die weiteren Urkunden zu § 5 Abs. 3 vorzulegen. Für den Nachweis zu § 9 ist diese Bestimmung mit der Maßgabe anzuwenden, dass beginnend mit dem Zeitpunkt der Wirksamkeit der Entscheidung Personen und Personengesellschaften desselben Medienverbundes denselben Ort des Bundesgebietes, abgesehen von technisch unvermeidbaren Überschneidungen (spill over), im Wege der zusammengefassten Zulassung nur einmal versorgen dürfen.
+(2) Gegenstand einer Zusammenfassung nach § 28e Abs. 1 können nur solche Zulassungen sein, aufgrund derer der Zulassungsinhaber seit mindestens zwei Jahren seinen Sendebetrieb ausgeübt hat und deren verbleibende Dauer im Zeitpunkt der Antragstellung noch zumindest ein Jahr beträgt.
+(3) Eine Zusammenfassung ist ferner nur dann zulässig, wenn die von den einzelnen zu übertragenden Zulassungen umschriebenen Versorgungsgebiete
+- 1. entweder innerhalb desselben Bundeslandes liegen oder
+- 2. an ihren einander nächstgelegenen Punkten nicht weiter als zehn Kilometer voneinander entfernt sind.
+Überschreitet das Versorgungsgebiet einer Zulassung die Grenzen eines Bundeslandes, gilt es für die Zwecke der Z 1 als in jenem Bundesland gelegen, in dem bereits bisher die größere technische Reichweite erzielt wird.
+(4) Das Versorgungsgebiet einer zusammengefassten Zulassung darf nicht mehr als 45 vH der österreichischen Bevölkerung umfassen.
+
+## § 28g
+<!-- {"label":"§ 28g","id":"NOR40172745","since":"2015-07-31","amended_by":"BGBl. I Nr. 86/2015"} -->
+
+**Sonderbestimmungen für zusammengefasste Zulassungen**
+§ 28g. (1) Personen und Personengesellschaften desselben Medienverbundes dürfen denselben Ort des Bundesgebietes, abgesehen von technisch unvermeidbaren Überschneidungen (spill over) nur einmal versorgen.
+(2) Auf zusammengefasste Zulassungen finden die §§ 3 Abs. 5 und 6 und § 17 Abs. 1 keine Anwendung. Eine zusammengefasste Zulassung wird für die Dauer jener einzelnen Zulassung (§ 28e Abs. 1 Satz 2), die zum Zeitpunkt der Antragstellung die größte technische Reichweite erzielt, erteilt, mindestens aber für fünf Jahre. In weiterer Folge bestimmt sich die Dauer nach § 3 Abs. 1 Satz 3.
+(3) Nach Wirksamkeit der Erteilung einer zusammengefassten Zulassung können Inhaber bestehender Zulassungen, wenn sie seit mindestens zwei Jahren ihren Sendebetrieb ausgeübt haben, zugunsten der Erweiterung (§ 10 Abs. 1 Z 4) des bisherigen Versorgungsgebietes einer zusammengefassten Zulassung ihre Zulassung auf den Inhaber dieser Zulassung übertragen, solange der in § 28f Abs. 4 genannte Vomhundertsatz nicht überschritten wird. § 3 Abs. 4 findet keine Anwendung. Die Regulierungsbehörde hat dazu die zusammengefasste Zulassung bei unveränderter Zulassungsdauer dahingehend abzuändern, dass unter Berücksichtigung des § 10 Abs. 2 jene Übertragungskapazitäten zugeordnet werden, die bisher von der zu übertragenden Zulassung umfasst waren. Kommt die Behörde bei der Prüfung der Voraussetzungen zur Auffassung, dass das Programm der zusammengefassten Zulassung schwerwiegende nachteilige Auswirkungen auf die Wettbewerbssituation, die Wirtschaftlichkeit bestehender Hörfunkveranstalter oder die Angebotsvielfalt für die Hörer im von der zu übertragenden Zulassung erfassten Versorgungsgebiet erwarten lässt, so hat sie unter sinngemäßer Anwendung von § 28e Abs. 3 die zusammengefasste Zulassung durch Erteilung von Auflagen abzuändern oder die Übertragung zu versagen.
+(4) Sendeausstiege aus dem Programm für die Ausstrahlung von Werbung und Informationssendungen sind nur bis zu einer Dauer von maximal 10 vH der täglichen Sendezeit und jeweils nur für alle Übertragungskapazitäten innerhalb eines Bundeslandes zulässig. In der Zulassung erteilte Auflagen nach § 3 Abs. 2 oder § 28e Abs. 3 bleiben von dieser Einschränkung unberührt.
+(5) Die Zusammenfassung einer Zulassung gemäß § 28e mit einer anderen derartigen Zulassung oder mit einer bundesweiten Zulassung oder der Ausbau einer bundesweiten Zulassung um eine zusammengefasste Zulassung sind unzulässig.
+
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40054416","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
 
@@ -474,7 +496,7 @@ zulässig.
 (6) Zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 50/2010 bestehende Zulassungen für Satellitenhörfunk oder für digitale Hörfunkprogramme, die nach den bis zu diesem Zeitpunkt in Geltung stehenden Vorschriften des PrTV-G erteilt wurden, gelten für die verbleibende Zulassungsdauer als gemäß § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 erteilt. Bis zu diesem Zeitpunkt nach § 9 PrTV-G angezeigte Kabelhörfunkveranstaltungen gelten als gemäß § 6a PrR-G in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 angezeigt.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40119601","since":"2010-07-20","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 33","id":"NOR40172742","since":"2015-07-31","amended_by":"BGBl. I Nr. 86/2015"} -->
 
 **Inkrafttreten**
 § 33. (1) Dieses Bundesgesetz tritt mit 1. April 2001 in Kraft. Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Bundesgesetz, mit dem Regelungen über regionalen und lokalen Hörfunk erlassen werden, BGBl. Nr. 506/1993, in der Fassung BGBl. I Nr. 51/2000 außer Kraft.
@@ -484,3 +506,4 @@ zulässig.
 (5) § 7 Abs. 4 und § 19 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 169/2004 treten mit 1. Jänner 2005 in Kraft.
 (6) § 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2009 tritt mit 1. März 2009 in Kraft.
 (7) Die Bestimmungen der §§ 1 bis 16, 19, 25 bis 28, 28b und 32 samt Abschnittsbezeichnungen, Abschnittsüberschriften, Paragraphenbezeichnungen und Paragraphenüberschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 treten mit 1. Oktober 2010 in Kraft.
+(8) § 5 Abs. 5, § 6 Abs. 1, § 9 Abs. 3, § 16 Abs. 4, die Überschrift zu § 19, § 19 Abs. 1, 2, 4 und 5, § 22 Abs. 4, § 27 Abs. 1, § 28b, § 28e samt Überschrift und § 29 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2015 treten mit 1. August 2015 in Kraft.
