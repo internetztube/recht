@@ -26,7 +26,7 @@ language_status: "official"
 (3) Auf die Tätigkeit des Österreichischen Rundfunks und seiner Tochtergesellschaften als Fernsehveranstalter (Abs. 1 Z 1) oder Mediendiensteanbieter (Abs. 1 Z 2) findet ausschließlich das ORF-Gesetz, BGBl. Nr. 379/1984, Anwendung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40150471","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40172764","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Gesetzes ist:
@@ -40,6 +40,7 @@ dienen. Diese Bilder sind einer Sendung gegen Entgelt oder eine ähnliche Gegenl
 - 5. Basispaket: jene Rundfunkprogramme, die über eine Multiplex-Plattform für mobilen terrestrischen Rundfunk verbreitet werden und unter Aufwendungen für ein Zugangsberechtigungssystem, jedoch unabhängig davon, mit welchem Programmaggregator eine diesbezügliche Vereinbarung besteht, empfangen werden können;
 - 6. Betreiber: ein Unternehmen, das ein öffentliches Kommunikationsnetz oder eine zugehörige Einrichtung zur Übertragung von Rundfunk oder Zusatzdiensten bereitstellt oder zur Bereitstellung hievon befugt ist;
 - 7. bundesweite Zulassung (bundesweites Versorgungsgebiet): die Zulassung zur Ausstrahlung von analogem terrestrischem Fernsehen für ein Versorgungsgebiet, das unter Nutzung von analogen Übertragungskapazitäten und unter Einrechnung der Verbreitung über Kabelnetze mindestens 70 vH der österreichischen Bevölkerung umfasst;
+- 7a. Dauerwerbesendung: Werbung im Sinne von § 2 Z 40 erster Satz in Form redaktionell gestalteter Beiträge mit einer ununterbrochenen Dauer von mehr als zwölf Minuten;
 - 8. digitales Programm: ein über eine Multiplex-Plattform verbreitetes Rundfunkprogramm;
 - 9. Doppel- und Mehrfachversorgung: die Nutzung einer terrestrischen Übertragungskapazität, die technisch nicht zwingend zur Versorgung eines Versorgungsgebietes oder für eine Versorgung im Sinne des § 3 ORF-G notwendig ist;
 - 10. Eigenwerbeprogramm: Rundfunkprogramm, das dem Vertrieb eigener Produkte, Dienstleistungen, Sendungen oder Programme des Rundfunkveranstalters dient;
@@ -184,7 +185,7 @@ hat sie im Fall der Z 1 die Anzeige mit Bescheid zurückzuweisen. In den Fällen
 (8) Die Regulierungsbehörde hat auf Antrag festzustellen, ob ein angezeigter Mediendienst unter § 2 Z 3 fällt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40136880","since":"2012-03-28","amended_by":"BGBl. I Nr. 16/2012"} -->
+<!-- {"label":"§ 10","id":"NOR40172765","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
 
 **4. Abschnitt**
 **Zulassungsvoraussetzungen**
@@ -206,7 +207,7 @@ hat sie im Fall der Z 1 die Anzeige mit Bescheid zurückzuweisen. In den Fällen
 (4) Ist der Mediendiensteanbieter in der Rechtsform einer Kapitalgesellschaft, Personengesellschaft oder Genossenschaft organisiert, dürfen höchstens 49 vH der Anteile im Eigentum Fremder oder im Eigentum von juristischen Personen oder Personengesellschaften stehen, die unter der einheitlichen Leitung eines Fremden oder eines Unternehmens mit Sitz im Ausland stehen oder bei welchem Fremde oder juristische Personen oder Personengesellschaften mit Sitz im Ausland die in § 244 Abs. 2 in Verbindung mit Abs. 4 und 5 des Unternehmensgesetzbuches geregelten Einflussmöglichkeiten haben.
 (5) Angehörige von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind österreichischen Staatsbürgern, juristische Personen und Personengesellschaften mit Sitz im Hoheitsgebiet einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind solchen mit Sitz im Inland gleichgestellt.
 (6) Aktien des Mediendiensteanbieters eines zulassungspflichtigen Mediendienstes (§ 3) und seiner Gesellschafter haben auf Namen zu lauten. Treuhandverhältnisse sind offen zu legen. Treuhändisch gehaltene Anteile werden Anteilen des Treugebers gleichgehalten. Anteile einer Privatstiftung nach dem Privatstiftungsgesetz, BGBl. Nr. 694/1993, werden Anteilen des Stifters gleichgehalten, sofern dem Stifter auf Grund faktischer Verhältnisse ein Einfluss auf die Tätigkeit der Stiftung zukommt, der einem in § 11 Abs. 5 angeführten Einfluss vergleichbar ist. Diese Bestimmung gilt auch für ausländische Rechtspersonen, die einer Stiftung gleichzuhalten sind.
-(7) Der Mediendiensteanbieter hat die zum Zeitpunkt der Antragstellung um eine Zulassung oder einer Anzeige bestehenden Eigentumsverhältnisse oder Mitgliederverhältnisse zusammen mit dem Antrag oder der Anzeige sowie alle diesbezüglichen Änderungen binnen zwei Wochen ab Rechtswirksamkeit der Abtretung oder Anteilsübertragung der Regulierungsbehörde mitzuteilen. Stehen Anteile des Mediendiensteanbieters im direkten oder indirekten Eigentum von Kapitalgesellschaften, Personengesellschaften oder Genossenschaften, so sind auch deren Eigentumsverhältnisse bekannt zu geben, Treuhandverhältnisse sind offen zu legen. Diese Verpflichtungen lassen andere gesetzliche Offenlegungsverpflichtungen unberührt.
+(7) Der Mediendiensteanbieter hat die zum Zeitpunkt der Antragstellung um eine Zulassung oder einer Anzeige bestehenden Eigentumsverhältnisse oder Mitgliederverhältnisse zusammen mit dem Antrag oder der Anzeige der Regulierungsbehörde mitzuteilen. Stehen Anteile des Mediendiensteanbieters im direkten oder indirekten Eigentum von Kapitalgesellschaften, Personengesellschaften oder Genossenschaften, so sind auch deren Eigentumsverhältnisse bekannt zu geben, Treuhandverhältnisse sind offen zu legen. Diese Verpflichtungen lassen andere gesetzliche Offenlegungsverpflichtungen unberührt. Änderungen der Eigentums- oder Mitgliederverhältnisse gegenüber dem Zeitpunkt der Zulassung sind vom Fernsehveranstalter binnen zwei Wochen ab Rechtswirksamkeit der Abtretung oder Anteilsübertragung der Regulierungsbehörde anzuzeigen; für anzeigepflichtige Mediendienste gilt § 9 Abs. 4.
 (8) Werden mehr als 50 vH der Anteile, wie sie zum Zeitpunkt der Erteilung der Zulassung oder einer Feststellung nach diesem Absatz beim Fernsehveranstalter bestehen, an Dritte übertragen, hat der Fernsehveranstalter diese Übertragung der Regulierungsbehörde im Vorhinein anzuzeigen. Mehrere Übertragungen sind zusammenzurechnen. Die Regulierungsbehörde hat spätestens innerhalb einer Frist von acht Wochen ab der Anzeige festzustellen, ob unter den geänderten Verhältnissen weiterhin den Bestimmungen des § 4 Abs. 3, §§ 10 und 11 entsprochen wird. Die Zulassung ist nach Durchführung einer öffentlichen mündlichen Verhandlung zu widerrufen, wenn der Fernsehveranstalter entgegen dieser Feststellung eine Übertragung der Anteile vorgenommen hat.
 
 ## § 11
@@ -260,12 +261,12 @@ Für die Zwecke dieses Absatzes ist es einer direkten Kapitalbeteiligung von meh
 (3) Im Frequenzbuch sind weiters jene Übertragungskapazitäten zu vermerken, die nach § 12 Abs. 3 für andere Dienste zur Verfügung stehen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40119535","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 20","id":"NOR40172766","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
 
 **Verbreitungsauftrag in Kabelnetzen**
 § 20. (1) Kabelnetzbetreiber haben die Hörfunk- und Fernsehprogramme des Österreichischen Rundfunks (§ 3 ORF-G) weiter zu verbreiten, sofern dies ohne unverhältnismäßig großen Aufwand möglich ist.
 (2) Kabelnetzbetreiber haben Fernsehprogramme, die einen besonderen Beitrag zur Meinungsvielfalt im Verbreitungsgebiet leisten, auf Nachfrage zu jenen Bedingungen zu verbreiten, die für die überwiegende Anzahl an sonstigen im Kabelnetz verbreiteten Programme gelten.
-(3) Bei der Beurteilung des besonderen Beitrages zur Meinungsvielfalt sind der Anteil an eigengestalteten, eigen- oder auftragsproduzierten Sendungsformaten mit überwiegend österreichischem, regionalem oder lokalem Bezug sowie die bestehende Programmbelegung und die Zahl der verfügbaren Programmplätze zu berücksichtigen.
+(3) Bei der Beurteilung des besonderen Beitrages zur Meinungsvielfalt sind der Anteil an eigengestalteten, eigen- oder auftragsproduzierten Sendungsformaten mit kultureller, politischer oder gesellschaftspolitischer Relevanz für Österreich, insbesondere solche mit überwiegend österreichischem, regionalem oder lokalem Bezug sowie deren Beitrag zur österreichischen Identität, ferner die bestehende Programmbelegung und die Zahl der verfügbaren Programmplätze zu berücksichtigen.
 (4) Kommt zwischen einem Kabelnetzbetreiber und einem Fernsehveranstalter innerhalb von sechs Wochen ab dem Einlangen einer Nachfrage keine vertragliche Vereinbarung über eine Verbreitung oder Weiterverbreitung zu Stande, kann von den Beteiligten die Regulierungsbehörde angerufen werden.
 (5) Die Regulierungsbehörde entscheidet, sofern keine gütliche Einigung zu Stande kommt, innerhalb von zwei Monaten nach Anrufung durch die Beteiligten über die Verpflichtung zur Verbreitung oder Weiterverbreitung oder die Höhe des Entgelts.
 (6) Die Regulierungsbehörde hat die Dauer der Verbreitung oder Weiterverbreitung des Programms in dem Kabelnetz und ein angemessenes Entgelt für den Kabelnetzbetreiber festzulegen. Bei Festlegung des Entgelts ist auf die geltenden Bedingungen des betroffenen Kabelnetzbetreibers für die Übernahme von Programmen Rücksicht zu nehmen, sollten derartige nicht vorhanden sein, ist auf vergleichbare Bedingungen abzustellen. Dem Kabelnetzbetreiber dürfen höchstens drei Übertragungspflichten nach den Abs. 2 und 3 auferlegt werden.
@@ -273,7 +274,7 @@ Für die Zwecke dieses Absatzes ist es einer direkten Kapitalbeteiligung von meh
 (8) Kabelrundfunkveranstalter im Sinne der vorstehenden Bestimmungen ist auch ein zukünftiger Anbieter von Fernsehprogrammen, wenn er glaubhaft macht, dass er über die fachlichen, finanziellen und organisatorischen Voraussetzungen verfügt, das geplante Programm spätestens innerhalb von sechs Monaten nach Erlassung eines Verbreitungsauftrages zu veranstalten. Wird die Verbreitung aus vom Kabelrundfunkveranstalter zu vertretenden Gründen nicht innerhalb dieses Zeitraums aufgenommen, ist der Verbreitungsauftrag auf Antrag des Kabelnetzbetreibers von der Regulierungsbehörde aufzuheben.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40150477","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
+<!-- {"label":"§ 21","id":"NOR40172767","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
 
 **6. Abschnitt**
 **Digitalisierung**
@@ -283,7 +284,7 @@ Für die Zwecke dieses Absatzes ist es einer direkten Kapitalbeteiligung von meh
 (3) Personen aus den in Abs. 2 genannten Kreisen oder aus für diese repräsentativen Organisationen können jederzeit ihr Interesse an einer Teilnahme an der „Digitalen Plattform Austria“ gegenüber der Regulierungsbehörde bekannt geben.
 (4) Die Teilnahme an der „Digitalen Plattform Austria“ erfolgt auf Einladung der Regulierungsbehörde. Die Geschäftsführung der Arbeitsgemeinschaft besorgt die Regulierungsbehörde.
 (5) Die Regulierungsbehörde hat mit Unterstützung der „Digitalen Plattform Austria“ und in Zusammenarbeit mit dem Bundeskanzler durch Verordnung ein Digitalisierungskonzept zur Einführung, zum Ausbau und zur Weiterentwicklung von digitalem Rundfunk (Fernsehen und Hörfunk) und anderer Mediendienste in Österreich zu erstellen. Dabei sind insbesondere ein zeitlicher und technischer Rahmenplan für die Planung und Ausschreibung von Multiplex-Plattformen und Versorgungsgebieten unter Berücksichtigung der verfügbaren Übertragungskapazitäten und unter Bedachtnahme auf europäische Entwicklungen festzulegen. Zu berücksichtigen sind weiters die nutzer- und veranstalterseitige Nachfrage nach digitalen Rundfunk- und Mediendiensten, die Zielsetzungen größtmöglicher Meinungsvielfalt, Wirtschaftlichkeit und Frequenzökonomie sowie die technische Weiterentwicklung von Übertragungstechnologien, einschließlich nutzerfreundlicher Umstellungsszenarien.
-(6) Das Digitalisierungskonzept hat einen jeweils zweijährigen Zeitraum zu umfassen und kann, soweit dies erforderlich ist, auch vor Ablauf dieses Zeitraumes abgeändert werden. Der Entwurf des Digitalisierungskonzepts ist den Mitgliedern der „Digitalen Plattform Austria“ zur Stellungnahme binnen einer Frist von vier Wochen zu übermitteln. Die Regulierungsbehörde hat die eingelangten Stellungnahmen soweit wie möglich und wie mit den Zielsetzungen des vorstehenden Absatzes im Einklang stehend zu berücksichtigen. Das Digitalisierungskonzept ist auf der Website der Regulierungsbehörde zu veröffentlichen. Auf Basis des Digitalisierungskonzepts hat die Regulierungsbehörde die weiteren zur Planung und Ausschreibung von Multiplex-Plattformen notwendigen Frequenzplanungs- und Koordinierungsarbeiten durchzuführen.
+(6) Das Digitalisierungskonzept hat eine Vorausschau auf einen Zeitraum von zumindest zwei Jahren zu beinhalten; soweit dies erforderlich ist, kann die Regulierungsbehörde das Digitalisierungskonzept unter Berücksichtigung der Marktentwicklung und der Entwicklung auf europäischer Ebene ergänzen oder abändern. Der Entwurf des Digitalisierungskonzepts ist den Mitgliedern der „Digitalen Plattform Austria“ zur Stellungnahme binnen einer Frist von vier Wochen zu übermitteln. Die Regulierungsbehörde hat die eingelangten Stellungnahmen soweit wie möglich und wie mit den Zielsetzungen des vorstehenden Absatzes im Einklang stehend zu berücksichtigen. Das Digitalisierungskonzept ist auf der Website der Regulierungsbehörde zu veröffentlichen. Auf Basis des Digitalisierungskonzepts hat die Regulierungsbehörde die weiteren zur Planung und Ausschreibung von Multiplex-Plattformen notwendigen Frequenzplanungs- und Koordinierungsarbeiten durchzuführen.
 (7) Die Regulierungsbehörde erstellt mit Unterstützung der „Digitalen Plattform Austria“ und in Zusammenarbeit mit dem Bundeskanzler regelmäßig, jedenfalls aber alle zwei Jahre einen Bericht über Stand und Entwicklung des digitalen Rundfunks. Im Bericht kann die „Digitale Plattform Austria“ Empfehlungen zur weiteren Vorgangsweise zur Einführung, zum Ausbau und zur Weiterentwicklung von digitalem Rundfunk aussprechen. In diesen Empfehlungen ist auf eine technologieneutrale Einführung, Ausbau und Weiterentwicklung von digitalem Rundfunk auf allen Übertragungsplattformen besonders Bedacht zu nehmen.
 
 ## § 22
@@ -463,7 +464,7 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 (3) Audiovisuelle Mediendienste sollen schrittweise für hör- und sehbehinderte Personen barrierefrei zugänglich gemacht werden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40119545","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 31","id":"NOR40172768","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
 
 **Allgemeine Anforderungen an die audiovisuelle kommerzielle Kommunikation**
 § 31. (1) Audiovisuelle kommerzielle Kommunikation muss leicht als solche erkennbar sein.
@@ -473,7 +474,8 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 - 2. Diskriminierungen nach Geschlecht, Rasse oder ethnischer Herkunft, Nationalität, Religion oder Glauben, Behinderung, Alter oder sexueller Ausrichtung enthalten oder fördern;
 - 3. Verhaltensweisen fördern, die die Gesundheit oder die Sicherheit gefährden;
 - 4. Verhaltensweisen fördern, die den Schutz der Umwelt in hohem Maße gefährden;
-- 5. rechtswidrige Praktiken fördern.
+- 5. rechtswidrige Praktiken fördern;
+- 6. irreführen oder den Interessen der Verbraucher schaden.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40119546","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
@@ -592,11 +594,12 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 § 42a. Jede Form der audiovisuellen kommerziellen Kommunikation für Spirituosen ist untersagt.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40119557","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 43","id":"NOR40172769","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
 
 **Erkennbarkeit und Trennung**
 § 43. (1) Fernsehwerbung und Teleshopping müssen leicht als solche erkennbar und somit vom redaktionellen Inhalt unterscheidbar sein.
 (2) Fernsehwerbung und Teleshopping müssen durch optische, akustische oder räumliche Mittel eindeutig von anderen Sendungs- und Programmteilen getrennt sein.
+(3) Dauerwerbesendungen sind zusätzlich zu den Anforderungen nach den vorstehenden Absätzen während ihrer gesamten Dauer mit dem eindeutig erkennbaren Schriftzug „Dauerwerbesendung“ zu kennzeichnen.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40119550","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
@@ -609,10 +612,10 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 50/2010)
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40119558","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 45","id":"NOR40172770","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
 
 **Werbe- und Teleshoppingdauer**
-§ 45. (1) Die Dauer von Werbespots und Teleshopping-Spots im Fernsehen darf innerhalb eines Einstundenzeitraumes, gerechnet ab der letzten vollen Stunde, insgesamt 20 vH nicht überschreiten.
+§ 45. (1) Die Dauer von Werbespots und Teleshopping-Spots – das sind Erscheinungsformen audiovisueller kommerzieller Kommunikation gemäß § 2 Z 40 erster Satz und § 2 Z 33 mit einer Dauer von bis zu zwölf Minuten – darf innerhalb eines Einstundenzeitraumes, gerechnet ab der letzten vollen Stunde, insgesamt 20 vH nicht überschreiten.
 (2) Nicht in die höchstzulässige Dauer einzurechnen sind
 - 1. Hinweise des Rundfunkveranstalters auf eigene Sendungen und auf Begleitmaterialien, die direkt von diesen Sendungen abgeleitet sind;
 - 2. Beiträge im Dienst der Öffentlichkeit;
@@ -621,6 +624,7 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 - 5. Produktplatzierungen;
 - 6. Sendezeiten für ideelle Werbung.
 (3) Ein Teleshopping-Fenster muss mindestens 15 Minuten ohne Unterbrechung dauern. Es muss optisch und akustisch klar als solches gekennzeichnet sein.
+(4) Zusätzlich zur Zeitdauer nach Abs. 1 darf in einem Fernsehprogramm, solange dieses weder unmittelbar noch mittelbar in einem anderen Mitgliedstaat der Europäischen Union öffentlich empfangen werden kann, die für Werbespots eingeräumte Sendezeit innerhalb eines Einstundenzeitraums, gerechnet ab der letzten vollen Stunde, höchstens 20 vH betragen.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40119559","since":"2010-07-20","amended_by":"BGBl. I Nr. 50/2010"} -->
@@ -781,7 +785,7 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 (5) Die Regulierungsbehörde hat einen audiovisuellen Mediendienst gemäß § 9 Abs. 1 jedenfalls bis zu einer Dauer von fünf Jahren zu untersagen, wenn bei der Anzeige bewusst unrichtige Angaben gemacht wurden.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40150481","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
+<!-- {"label":"§ 64","id":"NOR40172771","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
 
 **Verwaltungsstrafbestimmungen**
 § 64. (1) Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 4 000 Euro zu bestrafen, wer
@@ -791,8 +795,9 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 - 4. der Anzeigepflicht nach § 25 Abs. 6 oder 7 oder § 25a Abs. 10 oder 11,
 - 5. der Anzeigepflicht nach § 28 Abs. 1 oder 3,
 - 6. einem Verbreitungsauftrag gemäß § 20 Abs. 5,
-- 7. der Verpflichtung gemäß § 20 Abs. 1, oder
-- 8. der Verpflichtung gemäß § 52 oder § 40 Abs. 2
+- 7. der Verpflichtung gemäß § 20 Abs. 1,
+- 8. der Verpflichtung nach § 29 Abs. 1 oder
+- 9. der Verpflichtung gemäß § 52 oder § 40 Abs. 2
 nicht nachkommt.
 (2) Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 8 000 Euro zu bestrafen, wer die Anforderungen des § 30 Abs. 1 und 2, § 31, § 32, § 33, § 34, § 35, § 36, § 37, § 38, § 39, § 42, § 42a, § 43, § 44, § 45 oder § 46 verletzt.
 (3) Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 40 000 Euro zu bestrafen, wer
