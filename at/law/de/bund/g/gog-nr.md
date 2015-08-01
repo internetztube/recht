@@ -118,12 +118,12 @@ Jeder Abgeordnete, dessen Wahlschein in der Parlamentsdirektion hinterlegt ist, 
 (6) Die Immunität der Abgeordneten endigt mit dem Tag des Zusammentrittes des neugewählten Nationalrates, bei Organen des Nationalrates, deren Funktion über diesen Zeitpunkt hinausgeht, mit dem Erlöschen dieser Funktion.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12012430","since":"1989-01-01","amended_by":"BGBl. Nr. 720/1988"} -->
+<!-- {"label":"§ 11","id":"NOR40170786","since":"2015-08-01","amended_by":"BGBl. I Nr. 62/2015"} -->
 
 § 11. (1) Jeder Abgeordnete ist verpflichtet, an den Sitzungen des Nationalrates und der Ausschüsse, in die er gewählt ist, teilzunehmen.
 (2) Ist ein Abgeordneter verhindert, an einer oder mehreren aufeinanderfolgenden Sitzungen des Nationalrates teilzunehmen, so hat er oder der Klub, dem er angehört, dies der Parlamentsdirektion vor Beginn der Sitzung beziehungsweise der ersten von mehreren aufeinanderfolgenden Sitzungen mitzuteilen.
 (3) Der Präsident hat am Beginn jeder Sitzung mitzuteilen, welche Abgeordneten verhindert sind.
-(4) Dauert die Verhinderung jedoch 30 Tage oder länger, hat der betreffende Abgeordnete dies dem Präsidenten schriftlich unter Angabe des Grundes mitzuteilen. Ist eine solche Verhinderung nicht durch Krankheit begründet, hat der Präsident den Sachverhalt dem Nationalrat bekanntzugeben. Wird gegen die Triftigkeit des Grundes eine Einwendung erhoben, hat der Nationalrat ohne Debatte zu entscheiden, ob der Abgeordnete aufzufordern ist, unverzüglich an den Sitzungen des Nationalrates wieder teilzunehmen.
+(4) Dauert die Verhinderung jedoch 30 Tage oder länger, hat der betreffende Abgeordnete dies dem Präsidenten schriftlich unter Angabe des Grundes mitzuteilen. Ist eine solche Verhinderung nicht medizinisch begründet, hat der Präsident den Sachverhalt dem Nationalrat bekannt zu geben. Wird gegen die Triftigkeit des Grundes eine Einwendung erhoben, hat der Nationalrat ohne Debatte zu entscheiden, ob der Abgeordnete aufzufordern ist, unverzüglich an den Sitzungen des Nationalrates wieder teilzunehmen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12012431","since":"1989-01-01","amended_by":"BGBl. Nr. 720/1988"} -->
@@ -176,9 +176,9 @@ Die Schriftführer haben den Präsidenten bei der Erfüllung seiner Obliegenheit
 Die Ordner unterstützen den Präsidenten bei der Leitung der Verhandlungen und bei der Aufrechterhaltung der Ruhe und Ordnung im Sitzungssaal.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12015905","since":"1996-09-15","amended_by":"BGBl. Nr. 438/1996"} -->
+<!-- {"label":"§ 18","id":"NOR40170787","since":"2015-08-01","amended_by":"BGBl. I Nr. 62/2015"} -->
 
-**IV. Allgemeine Rechte und Pflichten der Mitglieder der Bundesregierung, des Präsidenten des Rechnungshofes sowie der Mitglieder der Volksanwaltschaft**
+**IV. Allgemeine Rechte und Pflichten der Mitglieder der Bundesregierung, des Präsidenten des Rechnungshofes sowie der Mitglieder der Volksanwaltschaft sowie Stellung sonstiger Personen**
 **§ 18**
 (1) Die Mitglieder der Bundesregierung sowie die Staatssekretäre sind berechtigt, an allen Verhandlungen des Nationalrates, seiner Ausschüsse und deren Unterausschüsse — ausgenommen jene des Ständigen Unterausschusses des Hauptausschusses und der Untersuchungsausschüsse — teilzunehmen.
 (2) Die im Abs. 1 genannten Personen sind berechtigt, zu allen Sitzungen des Nationalrates, seiner Ausschüsse und deren Unterausschüsse — ausgenommen jene des Ständigen Unterausschusses des Hauptausschusses und der Untersuchungsausschüsse — Bedienstete der Ressorts beizuziehen, sofern nicht für einzelne Sitzungen oder Abschnitte einer Sitzung das Gegenteil beschlossen wird.
@@ -190,6 +190,11 @@ Die Ordner unterstützen den Präsidenten bei der Leitung der Verhandlungen und 
 **§ 19**
 (1) Die Mitglieder der Bundesregierung sowie die Staatssekretäre können in den Debatten des Nationalrates, seiner Ausschüsse und deren Unterausschüsse — ausgenommen jene des Ständigen Unterausschusses des Hauptausschusses und der Untersuchungsausschüsse — zu einem in Verhandlung stehenden Gegenstand auch wiederholte Male, jedoch ohne Unterbrechung eines Redners, das Wort nehmen. Den Staatssekretären kommt dieses Recht in Abwesenheit jenes Mitgliedes der Bundesregierung zu, dem sie beigegeben sind, sowie bei dessen Anwesenheit im Einvernehmen mit diesem.
 (2) Die Mitglieder der Bundesregierung sind berechtigt, in den Sitzungen des Nationalrates auch zu Gegenständen, die nicht in Verhandlung stehen, mündliche Erklärungen abzugeben. In einem solchen Falle hat das Mitglied der Bundesregierung seine diesbezügliche Absicht dem Präsidenten nach Möglichkeit vor Beginn der Sitzung bekanntzugeben. Der Präsident macht hievon dem Nationalrat Mitteilung und bestimmt, in welchem Zeitpunkt während der Sitzung die Erklärung abgegeben wird. Werden gegen diese Entscheidung des Präsidenten Einwendungen erhoben, so entscheidet der Nationalrat über den Zeitpunkt ohne Debatte.
+
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR40170792","since":"2015-08-01","amended_by":"BGBl. I Nr. 62/2015"} -->
+
+§ 19a. Der Präsident kann nach Beratung in der Präsidialkonferenz herausragende Persönlichkeiten der europäischen und internationalen Politik einladen, in einer Sitzung des Nationalrates eine Erklärung zu einem bestimmten Thema abzugeben. Im Anschluss an die Erklärung findet in der Regel eine Debatte statt, deren Dauer und Form ebenfalls vom Präsidenten nach Beratung in der Präsidialkonferenz festgelegt wird. Genauso kann festgelegt werden, dass jeder Klub ein in Österreich gewähltes Mitglied des Europäischen Parlaments namhaft machen kann, das an dieser Debatte mit beratender Stimme teilnimmt; § 74b Abs. 6 2. Satz gilt sinngemäß. In dieser Debatte dürfen keine Anträge gestellt werden; tatsächliche Berichtigungen sind unzulässig.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40141039","since":"2012-07-26","amended_by":"BGBl. I Nr. 66/2012"} -->
@@ -219,7 +224,7 @@ Die Ordner unterstützen den Präsidenten bei der Leitung der Verhandlungen und 
 § 20c. Das stellvertretende österreichische Mitglied des Gouverneursrats des Europäischen Stabilitätsmechanismus, das österreichische Mitglied im Direktorium des Europäischen Stabilitätsmechanismus und dessen Stellvertreter sind zur Teilnahme an den Verhandlungen der Ständigen Unterausschüsse in Angelegenheiten des Europäischen Stabilitätsmechanismus gemäß § 32f berechtigt. Sie können in den Debatten auch wiederholte Male, jedoch ohne Unterbrechung eines Redners, das Wort nehmen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40166713","since":"2015-01-01","amended_by":"BGBl. I Nr. 99/2014"} -->
+<!-- {"label":"§ 21","id":"NOR40170788","since":"2015-08-01","amended_by":"BGBl. I Nr. 62/2015"} -->
 
 **V. Gegenstände der Verhandlung**
 **§ 21**
@@ -229,6 +234,7 @@ Vorlagen der Bundesregierung;
 Vorlagen über Initiativen und Beschlüsse des Europäischen Rates und des Rates gemäß Art. 23i Abs. 1, 3 und 4 B-VG sowie Art. 23j Abs. 1 B-VG;
 Vorlagen über Vorschläge für Beschlüsse des Europäischen Stabilitätsmechanismus gemäß Art. 50b B-VG;
 Berichte und Anträge des Hauptausschusses gemäß § 31d Abs. 5 und von dessen Ständigem Unterausschuss in Angelegenheiten der Europäischen Union gemäß § 31e Abs. 1;
+Berichte des Hauptausschusses gemäß § 31d Abs. 5a und von dessen Ständigem Unterausschuss gemäß § 31e Abs. 1;
 Anträge von Abgeordneten auf Erhebung einer Klage gemäß § 26a beim Gerichtshof der Europäischen Union;
 Anträge von Abgeordneten auf Ablehnung einer Initiative oder eines Vorschlags gemäß Art. 23i Abs. 2 B-VG gemäß § 26b;
 Gesetzesanträge des Bundesrates;
@@ -433,7 +439,7 @@ Die Bundesregierung kann ihre Vorlagen bis zum Beginn der Abstimmung im Ausschu�
 (14) Der Hauptausschuss kann durch den Präsidenten vom zuständigen Bundesminister eine Äußerung gemäß Art. 23g Abs. 2 B-VG zur Vereinbarkeit von Entwürfen eines Gesetzgebungsakts im Rahmen der Europäischen Union mit dem Subsidiaritätsprinzip anfordern.
 
 ## § 31d
-<!-- {"label":"§ 31d","id":"NOR40133181","since":"2012-01-01","amended_by":"BGBl. I Nr. 114/2011"} -->
+<!-- {"label":"§ 31d","id":"NOR40170789","since":"2015-08-01","amended_by":"BGBl. I Nr. 62/2015"} -->
 
 § 31d. (1) Der Hauptausschuss kann
 - 1. zu Vorhaben im Rahmen der Europäischen Union auch wiederholt Stellungnahmen gemäß Art. 23e Abs. 1 B-VG abgeben und Mitteilungen an die Organe der Europäischen Union gemäß Art. 23f Abs. 4 B-VG beschließen sowie eine begründete Stellungnahme gemäß Art. 23g Abs. 1 B-VG abgeben;
@@ -450,6 +456,7 @@ Die Bundesregierung kann ihre Vorlagen bis zum Beginn der Abstimmung im Ausschu�
 - 3. begründete Stellungnahmen gemäß Art. 23g Abs. 1 B-VG unverzüglich an die Präsidenten des Europäischen Parlaments, des Rates und der Kommission zu übermitteln.
 Wenn der Hauptausschuss nichts anderes beschließt, sind Stellungnahmen und Beschlüsse weiters an den Präsidenten des Bundesrates, alle Mitglieder des Nationalrates sowie die österreichischen Mitglieder des Europäischen Parlaments zu verteilen.
 (5) Der Hauptausschuss kann beschließen, dass ein Vorhaben oder ein Bericht in Angelegenheiten der Europäischen Union vom Nationalrat verhandelt wird. In diesem Fall hat der Hauptausschuss einen Bericht zu erstatten, der Anträge gemäß Abs. 1 sowie Anträge gemäß § 27 Abs. 1 und 3 enthalten kann. Der Bericht und darin enthaltene Anträge sind Gegenstand der Verhandlungen des Nationalrates.
+(5a) Der Hauptausschuss kann weiters einen Bericht zu einem Vorhaben in Angelegenheiten der Europäischen Union beschließen, der einem anderen Ausschuss zur Vorberatung zugewiesen werden soll. Für die Erstattung eines solchen Berichts gilt § 42 sinngemäß. Dieser Bericht ist dem genannten Ausschuss vom Präsidenten unmittelbar zur Vorberatung zuzuweisen. Nach Zuweisung kann der Hauptausschuss keinen Antrag gemäß § 27 Abs. 1 und 3 zum gegenständlichen Vorhaben in Angelegenheiten der Europäischen Union mehr beschließen; Beschlüsse gemäß Abs. 1 sind weiterhin möglich.
 (6) Der Hauptausschuss kann beschließen, auf welche Weise eine neuerliche Befassung des Hauptausschusses durch den zuständigen Bundesminister, der von einer Stellungnahme des Nationalrates gemäß Art. 23e Abs. 3 B-VG abweichen will, zu erfolgen hat. Hiebei kann der Hauptausschuss auch die Befassung des Ständigen Unterausschusses in Angelegenheiten der Europäischen Union bzw. die Konsultierung des Komitees gemäß § 31e Abs. 3 beschließen.
 
 ## § 31e
@@ -629,10 +636,14 @@ Die Erörterung einer anhängigen Gebarungsüberprüfung im Rechnungshofausschu�
 (3) Das Erlöschen des Ausschußmandates wird außer im Falle des § 32 Abs. 1 mit dem Einlangen der diesbezüglichen Mitteilung beim Präsidenten des Nationalrates wirksam. Dieser hat hievon dem Obmann des Ausschusses Mitteilung zu machen und erforderlichenfalls die Nominierung eines neuen Mitgliedes zu veranlassen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40166725","since":"2015-01-01","amended_by":"BGBl. I Nr. 99/2014"} -->
+<!-- {"label":"§ 37","id":"NOR40170790","since":"2015-08-01","amended_by":"BGBl. I Nr. 62/2015"} -->
 
 § 37. (1) Der Präsident des Nationalrates ist berechtigt, den Verhandlungen auch jener Ausschüsse, denen er nicht als Mitglied angehört, mit beratender Stimme beizuwohnen. Andere Abgeordnete dürfen als Zuhörer anwesend sein.
 (2) Es steht den Ausschüssen frei, auch andere Abgeordnete zur Teilnahme an Sitzungen mit beratender Stimme beizuziehen.
+(2a) Die Ausschüsse haben bei
+- 1. Verhandlungen über Berichte eines Bundesministers in EU-Angelegenheiten gemäß Art 23f Abs. 2 B-VG sowie über Berichte des Hauptausschusses gemäß § 31d Abs. 5a und von dessen Ständigem Unterausschuss in Angelegenheiten der Europäischen Union gemäß § 31e Abs. 2 und
+- 2. einer „Aussprache über aktuelle Fragen in Angelegenheiten der Europäischen Union“ im Zusammenhang mit dem Arbeitsbereich des Ausschusses gemäß § 34 Abs. 6
+in Österreich gewählte Mitglieder des Europäischen Parlaments mit beratender Stimme beizuziehen, sofern ein im jeweiligen Ausschuss vertretener Klub dies verlangt. Die jeweiligen Mitglieder des Europäischen Parlaments haben dem selben parlamentarischen Klub im Sinne des Klubfinanzierungsgesetzes 1985, BGBl. Nr. 156/1985, anzugehören wie die Abgeordneten des verlangenden Klubs.
 (3) Die Bundesräte sind berechtigt, bei den Verhandlungen der Ausschüsse als Zuhörer anwesend zu sein.
 (4) Die Ausschüsse sind verpflichtet, jenen Teilen ihrer Sitzungen, die der Vorberatung eines Volksbegehrens dienen, den Bevollmächtigten im Sinne des Volksbegehrengesetzes 1973 sowie zwei weitere, von diesem zu nominierende Stellvertreter gemäß § 3 Abs. 3 Z 3 des Volksbegehrengesetzes 1973 beizuziehen.
 (5) Personen, die weder gemäß den Abs. 1 bis 4 noch nach den §§ 18 Abs. 1 oder 20 Abs. 1 und 5 zur Teilnahme an einer Sitzung des Ausschusses berechtigt sind, dürfen nur auf Grund einer Genehmigung (Weisung) des Präsidenten des Nationalrates oder des weisungsberechtigten Mitgliedes der Bundesregierung, Präsidenten des Rechnungshofes oder Vorsitzenden der Volksanwaltschaft anwesend sein.
@@ -680,7 +691,7 @@ Die Erörterung einer anhängigen Gebarungsüberprüfung im Rechnungshofausschu�
 (4) Im Zusammenhang mit der Vorberatung eines Verhandlungsgegenstandes kann der Ausschußobmann mit Zustimmung des Präsidenten die Mitglieder des Ausschusses zu Besichtigungen an Ort und Stelle innerhalb des Bundesgebietes einladen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12015921","since":"1996-09-15","amended_by":"BGBl. Nr. 438/1996"} -->
+<!-- {"label":"§ 41","id":"NOR40170791","since":"2015-08-01","amended_by":"BGBl. I Nr. 62/2015"} -->
 
 **§ 41**
 (1) Jeder Ausschuß ist beschlußfähig, wenn mehr als die Hälfte der Mitglieder anwesend ist. Die Anwesenheit der zur Beschlußfähigkeit erforderlichen Anzahl der Mitglieder ist nur bei Abstimmungen und Wahlen notwendig. Kann eine Abstimmung oder eine Wahl wegen Beschlußunfähigkeit nicht vorgenommen werden, so unterbricht der Obmann die Sitzung auf bestimmte oder unbestimmte Zeit.
@@ -689,6 +700,7 @@ Die Erörterung einer anhängigen Gebarungsüberprüfung im Rechnungshofausschu�
 (4) Liegen mehrere Gesamtanträge vor, beschließt der Ausschuß, welcher derselben der Debatte und Abstimmung zugrunde zu legen ist. Vor der Beschlußfassung kann eine allgemeine Debatte stattfinden. Enthält der schriftliche Bericht eines Unterausschusses die Neufassung des gesamten Textes eines Entwurfes im Sinne des § 35a Abs. 2, ist dieser Verhandlungsgrundlage.
 (5) Der Obmann des Ausschusses erteilt den zum Wort gemeldeten Sitzungsteilnehmern in der Reihenfolge ihrer Anmeldung das Wort.
 (6) Auf Vorschlag des Obmannes kann ein Ausschuß für einzelne seiner Verhandlungen mit Zweidrittelmehrheit der anwesenden Mitglieder beschließen, daß die Redezeit eines jeden zum Wort gemeldeten Abgeordneten ein bestimmtes Ausmaß nicht überschreiten darf. In keinem Falle darf jedoch die Redezeit auf weniger als eine Viertelstunde herabgesetzt werden.
+(6a) Werden bei Verhandlungen gemäß § 37 Abs. 2a in Österreich gewählte Mitglieder des Europäischen Parlaments mit beratender Stimme beigezogen, so gilt Abs. 6 mit der Maßgabe, dass ein solcher Beschluss auch für zu Wort gemeldete Mitglieder des Europäischen Parlaments gilt und die Redezeit eines jeden Redners auf zehn Minuten pro Redner beschränkt werden kann. Ein derartiger Beschluss kann abweichend von Abs. 6 auch während der Debatte gefasst werden.
 (7) Der Antrag auf Schluß der Debatte kann, nachdem wenigstens drei zum Wort gemeldete Abgeordnete gesprochen haben, jederzeit, jedoch ohne Unterbrechung eines Redners, gestellt werden und ist vom Obmann ohne Debatte sofort zur Abstimmung zu bringen. Nach Annahme eines solchen Antrages kommen jedoch die eingeschriebenen Redner noch zum Wort. Sind zu diesem Zeitpunkt keine Redner beim Obmann angemeldet, so kann jeder im Ausschuß vertretene Klub (§ 32) noch einen Redner aus seiner Mitte bestimmen.
 (8) Abänderungs- und Zusatzanträge können von jedem in der Sitzung stimmberechtigten Abgeordneten gestellt werden; sie sind dem Obmann schriftlich zu übergeben. Den Anträgen kann eine Begründung beigefügt werden. Abgeordnete, die einen Abänderungs- oder Zusatzantrag stellen wollen, können, falls Schluß der Debatte beschlossen wurde, ihren Antrag sogleich nach ausgesprochenem Schlusse dem Obmann übergeben, der ihn dem Ausschuß mitteilt.
 (9) Jeder Beschluß des Ausschusses wird — soweit nicht ausdrücklich anderes bestimmt ist — mit Stimmenmehrheit der anwesenden Ausschußmitglieder gefaßt. Der Obmann übt sein Stimmrecht gleich den anderen Mitgliedern aus. Auf die Ausübung des Stimmrechtes findet § 64 sinngemäß Anwendung. Bei Stimmengleichheit gilt der Antrag als abgelehnt.
@@ -1060,7 +1072,7 @@ Im Fall der Z 3 ist die Verhandlung erledigt.
 (7) Nach Beendigung der Debatte sind die Anträge abzustimmen. Der Präsident kann die Abstimmungen an den Beginn der nächsten Sitzung verlegen.
 
 ## § 74b
-<!-- {"label":"§ 74b","id":"NOR40170793","since":"2015-05-30","amended_by":"BGBl. I Nr. 62/2015"} -->
+<!-- {"label":"§ 74b","id":"NOR40170794","since":"2015-08-01","amended_by":"BGBl. I Nr. 62/2015"} -->
 
 **Xb. Besondere Bestimmungen zur Erörterung von EU-Themen**
 § 74b. (1) Der Erörterung von EU-Themen sind
@@ -1129,13 +1141,14 @@ zuzustimmen oder sich bei der Beschlussfassung zu enthalten. Ohne Ermächtigung 
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 99/2014)
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40166733","since":"2015-01-01","amended_by":"BGBl. I Nr. 99/2014"} -->
+<!-- {"label":"§ 76","id":"NOR40170795","since":"2015-08-01","amended_by":"BGBl. I Nr. 62/2015"} -->
 
 **§ 76**
 (1) Vorlagen der Bundesregierung, die keine Gesetzesvorschläge enthalten, sowie Vorlagen über Initiativen und Beschlüsse des Europäischen Rates und des Rates gemäß Art. 23i Abs. 1, 3 und 4 B-VG sowie Art. 23j Abs. 1 B-VG werden vom Präsidenten in der auf die Verteilung nächstfolgenden Sitzung einem Ausschuß zur Vorberatung zugewiesen.
 (2) Der Vorberatung durch den Ausschuß folgen die Debatte und Abstimmung gemäß den Allgemeinen Bestimmungen über die Geschäftsbehandlung in den Sitzungen des Nationalrates.
 (3) Anlässlich der Genehmigung des Abschlusses eines Staatsvertrages gemäß Art. 50 Abs. 1 Z 1 B-VG kann der Nationalrat beschließen, in welchem Umfang dieser Staatsvertrag durch Erlassung von Gesetzen zu erfüllen ist (Art. 50 Abs. 2 Z 4 B-VG). Weiters kann der Nationalrat beschließen, daß der Staatsvertrag oder einzelne genau bezeichnete Teile desselben nicht im Bundesgesetzblatt, sondern in anderer zweckentsprechender Weise kundzumachen sind (Art. 49 Abs. 2 B-VG).
 (4) Sieht ein Staatsvertrag seine vereinfachte Änderung (Art. 50 Abs. 2 Z 1 B-VG) vor, so kann sich der Nationalrat die Genehmigung dieser Änderungen vorbehalten. Anträge auf Fassung von Beschlüssen nach Abs. 3 bzw. Abs. 4 können auch im Zuge der Vorberatung gestellt werden. Ein Antrag auf Fassung eines diesbezüglichen Beschlusses des Nationalrates kann als Antrag eines Ausschusses gemäß § 27 Abs. 3 oder in Form eines Zusatzantrages im Rahmen der Debatte des Nationalrates gestellt werden.
+(5) Bei Debatten des Nationalrates über die Genehmigung von Staatsverträgen gemäß Art. 50 Abs. 1 Z 2 B-VG, durch welche die vertraglichen Grundlagen der Europäischen Union geändert werden, kann jeder Klub ein in Österreich gewähltes Mitglied des Europäischen Parlaments namhaft machen, das an den Verhandlungen mit beratender Stimme teilnimmt, sofern er dies spätestens 48 Stunden vor der Debatte – Samstage, Sonntage und gesetzliche Feiertage nicht eingerechnet – schriftlich ankündigt. § 74b Abs. 6 gilt sinngemäß.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12011659","since":"1986-09-01","amended_by":"BGBl. Nr. 353/1986"} -->
