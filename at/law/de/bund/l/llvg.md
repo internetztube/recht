@@ -133,6 +133,25 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 - 6. in die Entlohnungsstufe 7 sechs Jahre.
 (5) Während der Dauer einer Ausbildungsphase gemäß § 7 Abs. 2 Z 2 lit. c gebührt das Monatsentgelt im Ausmaß von 85% der Beträge gemäß Abs. 1.
 
+## § 20
+<!-- {"label":"§ 20","id":"NOR40171985","since":"2015-08-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+
+**Dienstzulagen für bestimmte Funktionen**
+§ 20. (1) Einer Landesvertragslehrperson, die nach Absolvierung der einschlägigen Ausbildung mit der Wahrnehmung einer der folgenden Spezialfunktionen betraut ist, gebührt eine Dienstzulage:
+(Anm.: Z 1 tritt mit 1.9.2019 in Kraft)
+- 2. Bildungsberatung (Abs. 2),
+- 3. Sonder- und Heilpädagogik (Abs. 3).
+(2) Die mit der Funktion Bildungsberatung beauftragte Landesvertragslehrperson hat über Bildungswege und Weiterbildungsmöglichkeiten zu informieren und bei Lern- und Verhaltensschwierigkeiten zu beraten und Hilfe zu vermitteln.
+(3) Eine Betrauung mit der Funktion Sonder- und Heilpädagogik liegt vor, wenn die Landesvertragslehrperson zu Unterrichtstätigkeiten in Bezug auf Schülerinnen und Schüler mit sonderpädagogischem Förderbedarf oder von körper- und sinnesbehinderten Schülerinnen und Schülern herangezogen wird.
+(Anm.: Abs. 4 tritt mit 1.9.2019 in Kraft)
+(5) Die Dienstzulage gemäß Abs. 1 Z 2 und 3 beträgt jeweils 153 €.
+(6) Landesvertragslehrpersonen, auf die § 8 Abs. 17 Z 2 anzuwenden ist, gebührt eine Dienstzulage in Höhe von 306,1 €, ab einer Funktionsdauer von fünf Jahren 459,1 €.
+(7) Landesvertragslehrpersonen, die mit der verwaltungsmäßigen Unterstützung und Vertretung der Schulleitung betraut sind, gebührt eine Dienstzulage in der Höhe von
+- 1. im Fall des § 8 Abs. 17a Z 1: 408,1 €,
+- 2. im Fall des § 8 Abs. 17a Z 2: 612,1 €,
+- 3. im Fall des § 8 Abs. 17a Z 3: 734,5 €.
+(8) Bezüglich der Dienstzulagen gemäß Abs. 1 Z 1 und 2 und gemäß Abs. 6 und Abs. 7 ist § 21 Abs. 1 VBG nicht anzuwenden.
+
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40179248","since":"2015-02-12","amended_by":"BGBl. I Nr. 164/2015"} -->
 
