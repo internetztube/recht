@@ -49,36 +49,38 @@ der Landeshauptmann (§ 24 LMSVG).
 - 4. bei Wasser aus Tankfahrzeugen an der Entnahmestelle am Tankfahrzeug.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40079604","since":"2006-07-07","amended_by":"BGBl. II Nr. 254/2006"} -->
+<!-- {"label":"§ 5","id":"NOR40172722","since":"2015-08-01","amended_by":"BGBl. II Nr. 208/2015"} -->
 
 **Eigenkontrolle**
 § 5. Der Betreiber einer Wasserversorgungsanlage hat
 - 1. die Wasserversorgungsanlage dem Stand der Technik entsprechend zu errichten, in ordnungsgemäßem Zustand zu halten und vorzusorgen, dass eine negative Beeinflussung des Wassers hintangehalten wird;
 - a) zu diesem Zweck ist die Anlage fachgerecht von geschulten Personen zu errichten, zu warten und instand zu halten;
 - b) über Maßnahmen gemäß lit. a sind Aufzeichnungen zu führen, insbesondere über
-  - - Baupläne und Planungsunterlagen,
-  - - Wartungsarbeiten und
-  - - Schulungen der für die Instandhaltung und Wartung eingesetzten Personen oder
-  - - gegebenenfalls Nachweise über die durchgeführten Tätigkeiten einschlägiger Betriebe.
+  - – Baupläne und Planungsunterlagen,
+  - – Wartungsarbeiten und
+  - – Schulungen der für die Instandhaltung und Wartung eingesetzten Personen oder
+  - – gegebenenfalls Nachweise über die durchgeführten Tätigkeiten einschlägiger Betriebe.
 Diese Aufzeichnungen sind solange aufzubewahren, dass der Betreiber einer Wasserversorgungsanlage jederzeit die Erfüllung der Aufgaben nach lit. a nachweisen kann. Sie sind jedenfalls fünf Jahre aufzubewahren und jederzeit auf Verlangen der zuständigen Behörde vorzuweisen. Baupläne und Planungsunterlagen sind unbegrenzt aufzubewahren;
 - 2. Untersuchungen des Wassers gemäß dem Untersuchungsumfang und den Untersuchungshäufigkeiten nach Anhang II von der Agentur gemäß § 65 LMSVG, den Untersuchungsanstalten der Länder gemäß § 72 LMSVG oder von einer gemäß § 73 LMSVG hiezu berechtigten Person durchführen zu lassen;
 diese haben
-- - bei der Probenahme auch die Überprüfung der Wasserversorgungsanlage (Lokalaugenschein; einschließlich der Wasserspende mit Fassungszone) vorzunehmen,
-- - Proben zu entnehmen und
-- - die in Anhang III aufgeführten Spezifikationen für die Analysen anzuwenden.
+- – bei der Probenahme auch die Überprüfung der Wasserversorgungsanlage (Lokalaugenschein; einschließlich der Wasserspende mit Fassungszone) vorzunehmen,
+- – Proben zu entnehmen und
+- – die in Anhang III aufgeführten Spezifikationen für die Analysen anzuwenden.
 Andere als die in Anhang III Z 1 genannten Verfahren dürfen angewendet werden, wenn die erzielten Ergebnisse nachweislich mindestens genauso zuverlässig sind, wie die mit den vorgegebenen Verfahren ermittelten Ergebnisse;
 - 3. die Proben
-- - im Falle einer Wasserversorgungsanlage, die ≤ 10 m3 Wasser pro Tag (siehe Anhang II Teil B Anmerkung 1) liefert, an der Stelle oder an den Stellen entnehmen zu lassen, die eine Beurteilung der Qualität des Wassers an den in § 4 genannten Stellen ermöglichen. Werden Desinfektionsverfahren angewandt, sind zur Überprüfung der Wirksamkeit einer Desinfektionsmaßnahme über die in Anhang II Teil B festgelegte Mindestprobenzahl hinaus, weitere Proben entnehmen zu lassen.
-- - im Falle einer Wasserversorgungsanlage, die 10 m3 Wasser pro Tag (siehe Anhang II Teil B Anmerkung 2) liefert, für die Untersuchungen gemäß Z 2 zumindest an den von der zuständigen Behörde gemäß § 7 Z 1 festgelegten Probenahmestellen entnehmen zu lassen;
+- – im Falle einer Wasserversorgungsanlage, die ≤ 10 m3 Wasser pro Tag (siehe Anhang II Teil B Anmerkung 1) liefert, an der Stelle oder an den Stellen entnehmen zu lassen, die eine Beurteilung der Qualität des Wassers an den in § 4 genannten Stellen ermöglichen. Werden Desinfektionsverfahren angewandt, sind zur Überprüfung der Wirksamkeit einer Desinfektionsmaßnahme über die in Anhang II Teil B festgelegte Mindestprobenzahl hinaus, weitere Proben entnehmen zu lassen.
+- – im Falle einer Wasserversorgungsanlage, die 10 m3 Wasser pro Tag (siehe Anhang II Teil B Anmerkung 2) liefert, für die Untersuchungen gemäß Z 2 zumindest an den von der zuständigen Behörde gemäß § 7 Z 1 festgelegten Probenahmestellen entnehmen zu lassen;
 Sind aus Gründen der Sicherung der einwandfreien Beschaffenheit des Wassers an weiteren Stellen oder zusätzliche Probenahmen erforderlich, oder besteht Grund zur Annahme, dass Stoffe oder Mikroorganismen, für die keine Parameterwerte festgesetzt wurden, in einer Menge oder Anzahl vorhanden sind, die eine potentielle Gefährdung der menschlichen Gesundheit darstellen, sind entsprechende zusätzliche Proben entnehmen zu lassen oder zusätzliche Untersuchungen durchführen zu lassen;
 - 4. Befunde und Gutachten über die gemäß Anhang II durchgeführten Untersuchungen
 - - unverzüglich an die zuständige Behörde weiterzuleiten und
 - - fünf Jahre lang zur Kontrolle aufzubewahren, ausgenommen die Befunde und Gutachten der Vollanalyse, die zehn Jahre aufzubewahren sind;
+Befund und Gutachten sind fünf Jahre lang zur Kontrolle aufzubewahren, ausgenommen die Befunde und Gutachten der Vollanalyse, die zehn Jahre aufzubewahren sind. Das Ergebnis des einmalig zu ermittelnden Indikatorparameters für die Radioaktivität ist bis zu einer neuerlichen Untersuchung zu dokumentieren;
 - 5. soweit bei Untersuchungen gemäß den Z 2 und 3 die Nichteinhaltung der mikrobiologischen oder chemischen Anforderungen gemäß Anhang I Teil A und B festgestellt wurde, unverzüglich
 - – Maßnahmen zur Wiederherstellung der einwandfreien Qualität Des abgegebenen Wassers zu ergreifen, um spätestens innerhalb von 30 Tagen den Parameterwerten zu entsprechen;
 - – die Abnehmer über den (die) betreffenden Parameter sowie den
 dazugehörigen Parameterwert gemäß Anhang I Teil A und B zu informieren und auf etwaige Vorsichtsmaßnahmen (zB Nutzungsbeschränkungen für das Wasser oder bestimmte Behandlungsverfahren wie zB bei Nichteinhaltung der mikrobiologischen Anforderungen das Kochen bei Siedetemperatur, die zumindest drei Minuten gehalten werden muss) hinzuweisen. Weiters sind die Abnehmer darauf hinzuweisen, dass diese Informationen allen Verbrauchern (zB durch Aushang im Gebäude) in geeigneter Weise zur Kenntnis zu bringen sind.
-- – die zuständige Behörde zu informieren und ihr alle erforderlichen Informationen zur Verfügung zu stellen.
+- – die zuständige Behörde zu informieren und ihr alle erforderlichen Informationen zur Verfügung zu stellen;
+- 6. soweit bei Untersuchungen gemäß den Z 2 und 3 die 10-fache Überschreitung eines Indikatorparameters für die Radioaktivität gemäß Anhang I Teil C festgestellt wird, unverzüglich die erforderlichen Abhilfemaßnahmen zu treffen, insbesondere die Abnehmer zu informieren und auf etwaige Vorsichtsmaßnahmen in Bezug auf radioaktive Stoffe hinzuweisen. Die zuständige Behörde ist darüber zu informieren und ihr alle erforderlichen Informationen zur Verfügung zu stellen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40143159","since":"2012-10-31","amended_by":"BGBl. II Nr. 359/2012"} -->
@@ -161,7 +163,7 @@ Wenn auf Grund der Anforderungen gemäß Anhang II keine Untersuchung auf Pestiz
 (2) Abs. 1 darf nicht angewendet werden, wenn ein Parameterwert während der vorangegangenen zwölf Monate über insgesamt mehr als 30 Tage nicht eingehalten worden ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40021627","since":"2001-09-01"} -->
+<!-- {"label":"§ 10","id":"NOR40172723","since":"2015-08-01","amended_by":"BGBl. II Nr. 208/2015"} -->
 
 **Schlussbestimmungen**
 § 10. (1) Diese Verordnung tritt mit dem ihrer Kundmachung folgenden Monatsersten in Kraft.
@@ -173,14 +175,15 @@ Wenn auf Grund der Anforderungen gemäß Anhang II keine Untersuchung auf Pestiz
 - 5. Trinkwasser-Informationsverordnung, BGBl. II Nr. 352/1999,
 außer Kraft.
 (3) Befristete Bescheide gemäß der Trinkwasser-Ausnahmeverordnung, BGBl. Nr. 384/1993, in der Fassung der Verordnung BGBl. Nr. 287/1996 bleiben bis zum Ablauf ihrer Befristung, längstens jedoch bis zum 1. Dezember 2003, in Kraft.
+(4) Die Verordnung BGBl. II Nr. 208/2015 tritt mit dem ihrer Kundmachung folgenden Monatsersten in Kraft, ausgenommen § 5 Z 4 erster Satz, welcher mit 1. Juli 2016 in Kraft tritt. Die Indikatorparameter für die Radioaktivität gemäß Anhang I Teil C sind für Wasserversorgungsanlagen, die aufgrund der bisher geltenden Bestimmungen untersucht wurden, innerhalb einer Frist von fünf Jahren ab Inkrafttreten der Verordnung BGBl. II Nr. 208/2015 zu ermitteln.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40021628","since":"2001-09-01"} -->
+<!-- {"label":"§ 11","id":"NOR40172724","since":"2015-08-01","amended_by":"BGBl. II Nr. 208/2015"} -->
 
-§ 11. Durch diese Verordnung wird die Richtlinie 98/83/EG, ABl. Nr. L 330 vom 5. Dezember 1998, in österreichisches Recht umgesetzt.
+§ 11. Durch diese Verordnung werden die Richtlinie 98/83/EG, ABl. Nr. L 330 vom 5. Dezember 1998, und die Richtlinie 2013/51/Euratom, ABl. Nr. L 296 vom 7. November 2013, in österreichisches Recht umgesetzt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40143161","since":"2012-10-31","amended_by":"BGBl. II Nr. 359/2012"} -->
+<!-- {"label":"Anl. 1","id":"NOR40172725","since":"2015-08-01","amended_by":"BGBl. II Nr. 208/2015"} -->
 
 **Anhang I**
 **Parameter und Parameterwerte**
@@ -238,89 +241,83 @@ Für Wasser, das in Flaschen oder sonstigen Behältnissen in Verkehr gebracht wi
 | Anmerkung 3: | Der Wert gilt für eine Probe von Wasser für den menschlichen Gebrauch, die mit einem geeigneten Probenahmeverfahren an der Wasserentnahmestelle in der Weise entnommen wird, dass sich eine für die durchschnittliche wöchentliche Wasseraufnahme durch Verbraucher repräsentative Probe ergibt. |
 | Anmerkung 4: | Im Fall von Wasser gemäß § 4 Z 1 und 3 ist der Wert spätestens ab 1. Dezember 2013 einzuhalten. Der Parameterwert für Blei beträgt bis 1. Dezember 2003 50 µg/l und für den Zeitraum zwischen 1. Dezember 2003 und 1. Dezember 2013 25 µg/l. |
 | Anmerkung 5: | Es ist die Bedingung, [Nitrat]/50 + [Nitrit]/3 ≤ 1 einzuhalten (die eckigen Klammern stehen für Konzentrationen in mg/l, und zwar für Nitrate [NO3] und für Nitrite [NO2]). |
-| Anmerkung 6: | “Pestizide” bedeuten: |
-| - organische Insektizide, |
-| - organische Herbizide, |
-| - organische Fungizide, |
-| - organische Nematizide, |
-| - organische Akarizide, |
-| - organische Algizide, |
-| - organische Rodentizide, |
-| - organische Schleimbekämpfungsmittel, |
-| - verwandte Produkte (ua. Wachstumsregulatoren) und die relevanten Metaboliten, Abbau- und Reaktionsprodukte. |
-| Es brauchen nur solche Pestizide überwacht werden, deren Vorhandensein in einer bestimmten Wasserversorgung anzunehmen ist. Das Vorhandensein folgender Pestizide ist anzunehmen: |
-| 1. Alachlor |
-| 2. Aldrin und Dieldrin |
-| 3. Amidosulfuron |
+| Anmerkung 6: | „Pestizide“ bedeuten: |
+| – organische Insektizide, |
+| – organische Herbizide, |
+| – organische Fungizide, |
+| – organische Nematizide, |
+| – organische Akarizide, |
+| – organische Algizide, |
+| – organische Rodentizide, |
+| – organische Schleimbekämpfungsmittel, |
+| – verwandte Produkte (ua. Wachstumsregulatoren) |
+| und die relevanten Metaboliten, Abbau- und Reaktionsprodukte. |
+| Es brauchen nur solche Pestizide überwacht werden, deren Vorhandensein in einer bestimmten Wasserversorgung anzunehmen ist. Das Vorhandensein folgender Pestizide (einschließlich der relevanten Metaboliten, Abbau- und Reaktionsprodukte) ist anzunehmen: |
+| 1. 2,4-D |
+| 2. Alachlor |
+| 3. Aldrin |
 | 4. Atrazin |
-| 5. Bentazone |
-| 6. Bromoxynil |
-| 7. Buturon |
-| 8. 4-(4-Chlor-2-methylphenoxy)-buttersäure (MCPB) einschließlich Salze und Ester - insgesamt als MCPB |
-| 9. (4-Chlor-2-methylphenoxy)-essigsäure (MCPA) einschließlich Salze und Ester - insgesamt als MCPA |
-| 10. 2-(4-Chlor-2-methylphenoxy)-propionsäure(Mecoprop, MCPP) einschließlich Salze und Ester - insgesamt als Mecoprop |
-| 11. Chlorbromuron |
-| 12. Chlordan |
-| 13. Chlortoluron |
-| 14. CL 9673 (als Metabolit von Pyridate) |
-| 15. Cyanazin |
-| 16. Deltamethrin |
-| 17. Desethylatrazin |
-| 18. Desisopropylatrazin |
-| 19. Dicamba |
-| 20. (2,4-Dichlorphenoxy)-essigsäure(2,4-D) einschließlich Salze und Ester - insgesamt als 2,4-D |
-| 21. 2-(2,4-Dichlorphenoxy)-propionsäure(Dichlorprop, 2,4-DP) einschließlich Salze und Ester - insgesamt als Dichlorprop |
-| 22. Dinoseb |
-| 23. Dinoseb-Acetat |
-| 24. Diuron |
-| 25. Gluphosinat |
-| 26. Glyphosat |
-| 27. Heptachlor |
-| 28. Heptachlorepoxid |
-| 29. Hexachlorbenzol |
-| 30. Isoproturon |
-| 31. Ioxynil |
-| 32. Lindan |
-| 33. Linuron |
-| 34. Metazachlor |
-| 35. Metobromuron |
-| 36. Metolachlor |
-| 37. Metoxuron |
-| 38. Metsulfuron |
-| 39. Monolinuron |
-| 40. Neburon |
-| 41. Nicosulfuron |
-| 42. Orbencarb |
-| 43. Primisulfuron |
-| 44. Prometryn |
-| 45. Propazin |
-| 46. Pyridate |
-| 47. Rimsulfuron |
-| 48. Sebuthylazin |
-| 49. Simazin |
-| 50. Terbutryn |
-| 51. Terbuthylazin |
-| 52. Thifensulfuron |
-| 53. Triasulfuron |
-| 54. (2,4,5-Trichlorphenoxy)-essigsäure (2,4,5-T) einschließlich Salze und Ester - insgesamt als 2,4,5-T |
-| 55. Trifluralin |
-| 56. Triflusulfuron-methyl |
-| 57. Vinclozolin |
+| 5. Azoxystrobin |
+| 6. Bentazon |
+| 7. Bromacil |
+| 8. Chloridazon |
+| 9. Clopyralid |
+| 10. Clothianidin |
+| 11. Dicamba |
+| 12. Dichlorprop |
+| 13. Dieldrin |
+| 14. Dimethachlor |
+| 15. Dimethenamid-P |
+| 16. Diuron |
+| 17. Ethofumesat |
+| 18. Flufenacet |
+| 19. Glufosinat |
+| 20. Glyphosat |
+| 21. Heptachlor |
+| 22. Heptachlorepoxid |
+| 23. Hexazinon |
+| 24. Imidacloprid |
+| 25. Iodosulfuron-methyl |
+| 26. Isoproturon |
+| 27. MCPA |
+| 28. MCPB |
+| 29. Mecoprop |
+| 30. Mesosulfuron-methyl |
+| 31. Metalaxyl-M |
+| 32. Metamitron |
+| 33. Metazachlor |
+| 34. Metolachlor |
+| 35. Metribuzin |
+| 36. Metsulfuron-methyl |
+| 37. Nicosulfuron |
+| 38. Pethoxamid |
+| 39. Propazin |
+| 40. Propiconazol |
+| 41. Simazin |
+| 42. Terbuthylazin |
+| 43. Thiacloprid |
+| 44. Thiamethoxam |
+| 45. Thifensulfuron-methyl |
+| 46. Tolylfluanid |
+| 47. Tribenuron-methyl |
+| 48. Triclopyr |
+| 49. Triflusulfuron-methyl |
+| 50. Tritosulfuron |
 | Anmerkung 7: | Der Parameterwert gilt jeweils für die einzelnen Pestizide. Für Aldrin, Dieldrin, Heptachlor und Heptachlorepoxid ist der Parameterwert 0,030 µg/l. |
-| Anmerkung 8: | “Pestizide insgesamt” bezeichnet die Summe aller einzelnen Pestizide, die bestimmt wurden. |
+| Anmerkung 8: | „Pestizide insgesamt“ bezeichnet die Summe aller einzelnen Pestizide, die bestimmt wurden. |
 | Anmerkung 9: | Bei den spezifizierten Verbindungen handelt es sich um: |
-| - Benzo-(b)-fluoranthen, |
-| - Benzo-(k)-fluoranthen, |
-| - Benzo-(ghi)-perylen, |
-| - Inden-(1,2,3-cd)-pyren. |
+| – Benzo-(b)-fluoranthen, |
+| – Benzo-(k)-fluoranthen, |
+| – Benzo-(ghi)-perylen, |
+| – Inden-(1,2,3-cd)-pyren. |
 | Anmerkung 10: | Die spezifizierten Verbindungen sind Chloroform, Bromoform, Dibromchlormethan, Bromdichlormethan. |
 | Anmerkung 11: | Dieser Wert gilt jedenfalls am Ausgang der Wasserwerke. Für einen begrenzten Zeitraum, dermaximal sechs Monate nicht übersteigen darf, ist eine Überschreitung des Parameterwertes bis 0,5 mg/l zulässig, |
-| - falls sie technisch bedingt ist (zB bei Verwendung von verzinkten Werkstoffen bis zur Bildung einer entsprechenden Schutzschicht) und |
-| - wenn sichergestellt ist, dass dieses Wasser nicht für die Zubereitung von Nahrung für Säuglinge verwendet wird. |
+| – falls sie technisch bedingt ist (zB bei Verwendung von verzinkten Werkstoffen bis zur Bildung einer entsprechenden Schutzschicht) und |
+| – wenn sichergestellt ist, dass dieses Wasser nicht für die Zubereitung von Nahrung für Säuglinge verwendet wird. |
 | Anmerkung 12: | Der Parameterwert ist spätestens ab 1. Dezember 2003 einzuhalten. Der Parameterwert beträgt bis zum 30. November 2003 für Antimon 10 µg/l und für Arsen 50 µg/l. |
 **Teil C**
 Parameter mit Indikatorfunktion (Indikatorparameter)
-Werte von Indikatorparametern stellen Konzentrationen an Inhaltsstoffen, Mikroorganismen oder Strahlenaktivitäten dar, bei deren Überschreitung die Ursache zu prüfen und festzustellen ist, ob bzw. welche Maßnahmen zur Aufrechterhaltung einer einwandfreien Wasserqualität erforderlich sind. Natürliche Gehalte sind, auch wenn sie weit unter dem jeweiligen Wert liegen, vor unerwünschten Veränderungen zu schützen.
+Werte von Indikatorparametern stellen Konzentrationen an Inhaltsstoffen, Mikroorganismen, Radioaktivität oder Strahlendosen dar, bei deren Überschreitung die Ursache zu prüfen und festzustellen ist, ob bzw. welche Maßnahmen zur Aufrechterhaltung einer einwandfreien Wasserqualität erforderlich sind. Natürliche Gehalte sind, auch wenn sie weit unter dem jeweiligen Wert liegen, vor unerwünschten Veränderungen zu schützen.
 Chemische und physikalische Indikatorparameter
 | Indikatorparameter | Wert | Einheit | Anmerkungen |
 | Aluminium | 200 | µg/l |
@@ -359,11 +356,13 @@ Für Wasser, das in Flaschen oder sonstigen Behältnissen in Verkehr gebracht wi
 Anmerkung 1: Dieser Parameter braucht nur bestimmt zu werden, wenn das Wasser von Oberflächenwasser stammt oder von Oberflächenwasser beeinflusst wird. Ist dieser Parameterwert überschritten, so sind Nachforschungen in der Wasserversorgungsanlage vorzunehmen, um festzustellen, ob eine Gefährdung der menschlichen Gesundheit durch krankheitserregende Mikroorganismen oder Parasiten (wie zB Cryptosporidium) besteht. Die zuständige Behörde ist jedenfalls gemäß § 5 Z 5 dritter Gedankenstrich zu informieren.
 Radioaktivität (Indikatorparameter)
 | Indikatorparameter | Wert | Einheit | Anmerkungen |
+| Radon | 100 | Bq/l |
 | Tritium | 100 | Bq/l |
-| Gesamtrichtdosis | 0,10 | mSv/Jahr | Mit Ausnahme von Tritium, Kalium-40, Radon und Radonzer- fallsprodukten. |
+| Richtdosis | 0,10 | mSv | Richtdosis: Die effektive Folgedosis für die Aufnahme während eines Jahres, die sich aus allen Radionukliden sowohl natürlichen als auch künstlichen Ursprungs ergibt, welche in einem Versorgungssystem für Wasser für den menschlichen Gebrauch nachgewiesen wurden, mit Ausnahme von Tritium, Kalium–40, Radon und kurzlebigen Radon-Zerfallsprodukten.*) |
+*) alle Radon-Zerfallsprodukte außer Blei-210 und Polonium-210.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40143162","since":"2012-10-31","amended_by":"BGBl. II Nr. 359/2012"} -->
+<!-- {"label":"Anl. 2","id":"NOR40172726","since":"2015-08-01","amended_by":"BGBl. II Nr. 208/2015"} -->
 
 **Anhang II**
 **Überwachung**
@@ -457,7 +456,7 @@ Bei der Probenahme und der Beurteilung der Probe sind die verschiedenen Stufen d
 | Menge des abgegebenen Wassers in m3 pro Tag (Anmerkung 1) | Routinemäßige Kontrollen Anzahl der Proben pro Jahr (Anmerkung 2) | Umfassende Kontrollen (Volluntersuchung) Anzahl der Proben pro Jahr |
 | ≤ 10 | – | 1 (Anmerkung 3, 4 und 6) |
 | 10 bis ≤ 100 | 1 | 1 (Anmerkung 4) |
-| 100 bis ≤ 1 000 | 4 | 1 |
+| 100 bis ≤ 1 000 | 4 | 1 (Anmerkung 5) |
 | 1 000 bis ≤ 10 000 | 4 + 3 pro 1 000 m3 pro Tag und Teile davon bezogen auf die Gesamtmenge | 1 + 1 pro 3 300 m3 pro Tag und Teile davon bezogen auf die Gesamtmenge (Anmerkung 5) |
 | 10 000 bis ≤ 100 000 | 3 + 1 pro 10 000 m3 pro Tag und Teile davon bezogen auf die Gesamtmenge (Anmerkung 5) |
 | 100 000 | 10 + 1 pro 25 000 m3 pro Tag und Teile davon bezogen auf die Gesamtmenge (Anmerkung 5) |
@@ -479,7 +478,7 @@ Anmerkung 6: Wird weniger als 10 m³ Wasser pro Tag aus einer Wasserversorgungsa
 Anmerkung 1: Für die Berechnung der Mengen werden Durchschnittswerte – ermittelt über ein Kalenderjahr – zugrunde gelegt.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40143163","since":"2012-10-31","amended_by":"BGBl. II Nr. 359/2012"} -->
+<!-- {"label":"Anl. 3","id":"NOR40172727","since":"2015-08-01","amended_by":"BGBl. II Nr. 208/2015"} -->
 
 **Anhang III**
 Spezifikationen für die Analyse der Parameter
@@ -488,9 +487,9 @@ Die nachstehenden Verfahrensgrundsätze für mikrobiologische Parameter haben, s
 Coliforme Bakterien und Escherichia coli (E. coli) (ÖNORM ISO 9308-1)
 Enterokokken (ÖNORM ISO 7899-2)
 Pseudomonas aeruginosa (ÖNORM EN 12780)
-Bestimmung kultivierbarer Mikroorganismen - Koloniezahl bei
+Bestimmung kultivierbarer Mikroorganismen Koloniezahl bei
 22°C (ÖNORM EN ISO 6222)
-Bestimmung kultivierbarer Mikroorganismen - Koloniezahl bei 37°C (ÖNORM EN ISO 6222)
+Bestimmung kultivierbarer Mikroorganismen Koloniezahl bei 37°C (ÖNORM EN ISO 6222)
 Clostridium perfringens (einschließlich Sporen) Membranfiltration, dann anaerobe Bebrütung der Membran auf m-CP-Agar (siehe Anmerkung 1) bei 44 ± 1°C über 21 ± 3 Stunden. Auszählen aller dunkelgelben Kolonien, die nach einer Bedampfung mit Ammoniumhydroxid über eine Dauer von 20 bis 30 Sekunden rosafarben oder rot werden.
 Anmerkung 1: Zusammensetzung des m-CP-Agar:
 | Basismedium |
@@ -566,3 +565,25 @@ Geschmack
 Organisch gebundener Kohlenstoff
 Trübung (Anmerkung 1)
 | Anmerkung 1: | Für die Kontrolle der Trübung von aufbereitetem Oberflächenwasser sollen die spezifizierten Verfahrenskennwerte gewährleisten, dass das angewandte Analyseverfahren mindestens geeignet ist, dem Parameterwert entsprechende Konzentrationen mit einer Richtigkeit von 25%, einer Präzision von 25% und einer Nachweisgrenze von 25% zu messen. |
+4. Leistungsmerkmale der Analysemethoden für Radionuklide:
+| Radionuklide | Nachweisgrenze (Anm. 1, 2) | Anmerkungen |
+| Tritium | 10 Bq/l | Anm. 3 |
+| Radon | 10 Bq/l | Anm. 3 |
+| U-238 | 0,02 Bq/l |
+| U-234 | 0,02 Bq/l |
+| Ra-226 | 0,04 Bq/l |
+| Ra-228 | 0,02 Bq/l | Anm. 4 |
+| Pb-210 | 0,02 Bq/l |
+| Po-210 | 0,01 Bq/l |
+| C-14 | 20 Bq/l |
+| Sr-90 | 0,4 Bq/l |
+| Pu-239/Pu-240 | 0,04 Bq/l |
+| Am-241 | 0,06 Bq/l |
+| Co-60 | 0,5 Bq/l |
+| Cs-134 | 0,5 Bq/l |
+| Cs-137 | 0,5 Bq/l |
+| I-131 | 0,5 Bq/l |
+Anmerkung 1: Die Nachweisgrenze ist zu berechnen nach der Norm ISO 11929: „Determination of the characteristic limits (decision threshold, detection limit and limits of the confidence interval) for measurements of ionizing radiation – Fundamentals and application“ mit Abweichungswahrscheinlichkeiten der 1. und 2. Art von jeweils 0,05.
+Anmerkung 2: Messunsicherheiten sind zu berechnen und zu melden als vollständige Standardunsicherheiten oder als erweiterte Standardunsicherheiten mit einem Erweiterungsfaktor von 1,96 gemäß dem ISO-Leitfaden „Guide for the Expression of Uncertainty in Measurement“.
+Anmerkung 3: Die Nachweisgrenze für Tritium und Radon liegt bei 10 % des Parameterwerts von 100 Bq/l.
+Anmerkung 4: Diese Nachweisgrenze gilt nur für die Erstprüfung im Hinblick auf die Richtdosis für eine neue Wasserquelle. Falls die Erstprüfung keinen plausiblen Grund dafür ergibt, dass Ra-228 20 % der abgeleiteten Konzentration überschreitet, kann die Nachweisgrenze auf 0,08 Bq/l für spezifische Routinemessungen für das Nuklid Ra-228 erhöht werden, bis eine anschließende erneute Kontrolle erforderlich ist.
