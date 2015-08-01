@@ -23,7 +23,7 @@ language_status: "official"
 (3) Der KommAustria obliegt schließlich die Kontrolle der Bekanntgabepflicht von Medienkooperationen, Werbeaufträgen und Förderungen nach Maßgabe bundesgesetzlicher Vorschriften.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40134534","since":"2011-12-28","amended_by":"BGBl. I Nr. 125/2011"} -->
+<!-- {"label":"§ 2","id":"NOR40172780","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
 
 **Aufgaben und Ziele der KommAustria**
 § 2. (1) Die Verwaltungsführung und Besorgung der Regulierungsaufgaben im Sinne des § 1 Abs. 1 umfasst die der KommAustria durch gesonderte bundesgesetzliche Vorschriften zugewiesenen Aufgaben, insbesondere:
@@ -33,7 +33,7 @@ language_status: "official"
 - 4. Erteilung von Bewilligungen zum Betrieb der für die Veranstaltung von Rundfunk notwendigen technischen Einrichtungen sowie Frequenzverwaltung nach dem TKG 2003, BGBl. I Nr. 70,
 - 5. sonstige Verfahren gemäß § 120 TKG 2003,
 - 6. Wahrnehmung der Rechtsaufsicht über private Rundfunkveranstalter und Mediendiensteanbieter sowie Verwaltungsstrafverfahren nach den Bestimmungen des PrR-G und des AMD-G,
-- 7. Beobachtung der Einhaltung der Bestimmungen des 3. Abschnitts des ORF-Gesetzes sowie der werberechtlichen Bestimmungen der §§ 9 bis 9b und 18 ORF-G durch den Österreichischen Rundfunk und seine Tochtergesellschaften sowie der Einhaltung der Bestimmungen der §§ 31 bis 38 und 42a bis 45 AMD-G und der §§ 19 und 20 PrR-G durch private Rundfunkveranstalter und Mediendiensteanbieter. Zur Erfüllung dieser Aufgabe hat die KommAustria in regelmäßigen, zumindest aber monatlichen Abständen bei allen Rundfunkveranstaltern und Mediendiensteanbietern Auswertungen von Sendungen und Mediendiensten, die kommerzielle Kommunikation beinhalten, durchzuführen. Im Fall des Österreichischen Rundfunks sind auch die Online-Angebote erfasst. Binnen vier Wochen, gerechnet vom Zeitpunkt der Ausstrahlung der Sendung oder der Bereitstellung, sind jene Ergebnisse, bei denen sie eine Verletzung der genannten Bestimmungen vermutet, dem Österreichischen Rundfunk (seiner Tochtergesellschaft) oder dem privaten Rundfunkveranstalter bzw. Mediendiensteanbieter zur Stellungnahme binnen einer Frist von zwei Wochen zu übermitteln. Unter Berücksichtigung der eingelangten Stellungnahme hat die KommAustria bei begründetem Verdacht die Verletzung von Amts wegen weiter zu verfolgen,
+- 7. Beobachtung der Einhaltung der Bestimmungen des 3. Abschnitts des ORF-Gesetzes sowie der werberechtlichen Bestimmungen der §§ 9 bis 9b und 18 ORF-G durch den Österreichischen Rundfunk und seine Tochtergesellschaften sowie der Einhaltung der Bestimmungen der §§ 31 bis 38 und 42a bis 45 AMD-G und der §§ 19 und 20 PrR-G durch private Rundfunkveranstalter und Mediendiensteanbieter. Zur Erfüllung dieser Aufgabe hat die KommAustria in regelmäßigen, zumindest aber monatlichen Abständen bei allen Rundfunkveranstaltern und Mediendiensteanbietern Auswertungen von Sendungen und Mediendiensten, die kommerzielle Kommunikation beinhalten, durchzuführen. Im Fall des Österreichischen Rundfunks sind auch die Online-Angebote erfasst. Binnen vier Wochen, gerechnet vom Zeitpunkt der Ausstrahlung der Sendung oder der Bereitstellung, hat die Regulierungsbehörde jene Sachverhalte, bei denen der begründete Verdacht einer Verletzung der genannten Bestimmungen vorliegt, von Amts wegen weiter zu verfolgen,
 - 8. Verfahren nach dem KartG 2005, BGBl. I Nr. 61, und dem WettbewerbsG, BGBl. I Nr. 62/2002, soweit der KommAustria die Stellung einer Amtspartei zukommt,
 - 9. Wahrnehmung der Rechtsaufsicht über den Österreichischen Rundfunk und seine Tochtergesellschaften sowie Führen von Verwaltungsstrafverfahren nach Maßgabe des ORF-Gesetzes,
 - 10. Wahrnehmung der Aufgaben nach dem FERG, BGBl. I Nr. 85/2001,
@@ -151,7 +151,7 @@ language_status: "official"
 (3) Die Geschäftsordnung und die Geschäftsverteilung sind in geeigneter Weise zu veröffentlichen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40134537","since":"2012-01-01","amended_by":"BGBl. I Nr. 125/2011"} -->
+<!-- {"label":"§ 13","id":"NOR40172781","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
 
 **Zuständigkeit**
 § 13. (1) Die KommAustria besorgt jene Aufgaben, die ihr in § 2 dieses Bundesgesetzes sowie auf Grund gesonderter bundesgesetzlicher Regelungen zugewiesen sind.
@@ -159,7 +159,7 @@ language_status: "official"
 (3) Folgende Angelegenheiten sind jedenfalls durch Senate zu erledigen:
 - 1. Zuordnungs- und Zulassungsverfahren nach dem PrR-G und nach dem AMD-G, sofern es sich um Mehrparteienverfahren handelt;
 - 2. Verfahren zur Mitbenutzung von Sendeanlagen;
-- 3. Rechtsaufsicht über Rundfunkveranstalter, Mediendiendiensteanbieter (Anm.: richtig: Mediendiensteanbieter) und Multiplex-Betreiber, mit Ausnahme der Aufgaben hinsichtlich der Einhaltung der Werbebestimmungen (§ 2 Abs. 1 Z 7);
+- 3. Rechtsaufsicht über Rundfunkveranstalter, Mediendiendiensteanbieter (Anm.: richtig: Mediendiensteanbieter) und Multiplex-Betreiber, mit Ausnahme der Bestimmungen zur kommerziellen Kommunikation (§§ 31 bis 38 und 42a bis 45 AMDG sowie §§ 19 und 20 PrRG);
 - 4. Verfahren aufgrund von Beschwerden (§ 25 PrR-G, § 61 AMD-G);
 - 5. Angelegenheiten der Frequenzverwaltung im Bereich des Rundfunks, einschließlich Überprüfung von Zuordnungen und Entzugsverfahren;
 - 6. Planung und Umsetzung der Digitalisierung, einschließlich der Erarbeitung des Digitalisierungskonzepts und Erstellung des Digitalisierungsberichts;
@@ -169,7 +169,7 @@ language_status: "official"
 - 10. Wahrnehmung der Aufgaben in Verfahren nach dem KartellG und dem WettbewerbsG;
 - 11. Wahrnehmung der Aufgaben nach dem Verbraucherbehörden-Kooperationsgesetz;
 - 12. Wahrnehmung der behördlichen Aufgaben nach dem FERG;
-- 13. Rechtsaufsicht über den Österreichischen Rundfunk und seine Tochtergesellschaften nach Maßgabe des ORF-Gesetzes mit Ausnahme der Aufgaben hinsichtlich der Einhaltung der Werbebestimmungen (§ 2 Abs. 1 Z 7), insbesondere
+- 13. Rechtsaufsicht über den Österreichischen Rundfunk und seine Tochtergesellschaften nach Maßgabe des ORF-Gesetzes mit Ausnahme der Bestimmungen zur kommerziellen Kommunikation (3. Abschnitt des ORFG, die werberechtlichen Bestimmungen der §§ 9 bis 9b und des § 18 sowie des § 31 Abs. 19 erster bis fünfter Satz ORF-G), insbesondere
   - a) Verfahren betreffend die Einhaltung der Programmgrundsätze und des Objektivitätsgebots;
   - b) Angelegenheiten des Unternehmensgegenstandes und der Erfüllung der gesetzlichen Aufträge;
   - c) Einsprüche gegen Listen für Redakteurssprecherwahlen;
@@ -179,7 +179,7 @@ language_status: "official"
 (4) Folgende Angelegenheiten sind jedenfalls durch Einzelmitglieder zu erledigen:
 - 1. bei elektronischen Audiomedien und elektronischen audiovisuelle Medien:
   - a) Zuordnungs- und Zulassungsverfahren nach dem PrR-G und AMD-G, sofern es sich um Einparteienverfahren handelt, sowie Ausschreibungen von Amts wegen;
-  - b) Rechtsaufsicht im Rahmen der Werbebeobachtung (§ 2 Abs. 1 Z 7), einschließlich der Rechtsaufsicht über den Österreichischen Rundfunk und seine Tochtergesellschaften;
+  - b) Rechtsaufsicht hinsichtlich der Bestimmungen zur kommerziellen Kommunikation (§§ 31 bis 38 und 42a bis 45 AMDG, §§ 19 und 20 PrRG sowie 3. Abschnitt des ORFG, die werberechtlichen Bestimmungen der §§ 9 bis 9b und des § 18 sowie des § 31 Abs. 19 erster bis fünfter Satz ORF-G);
   - c) Angelegenheiten der anzeigepflichtigen Dienste außerhalb der Rechtsaufsicht;
   - d) Erteilung der fernmelderechtlichen Bewilligungen für Rundfunk nach dem TKG 2003, soweit es sich um Einparteienverfahren handelt;
   - e) Bewilligung von Versuchsbetrieben, Ereignis- und Ausbildungsrundfunk;
@@ -189,10 +189,10 @@ language_status: "official"
   - b) Regionalförderung (Abschnitt III PresseFG 2004);
   - c) Qualitätsförderung/Zukunftssicherung (Abschnitt IV PresseFG 2004);
   - d) Publizistikförderung (Abschnitt II PubFG);
-  - e. Förderungen aus dem Fonds nach § 33.
+  - e) Förderungen aus dem Fonds nach § 33.
 - 3. Wahrnehmung der Aufgaben nach dem MedKF-TG.
 (5) Soweit Angelegenheiten aufgrund der vorstehenden Absätze nicht ausdrücklich der Zuständigkeit eines Einzelmitgliedes oder eines Senates zugeordnet werden, ist in der Geschäftsordnung die Zuständigkeit eines Senates vorzusehen. Ergibt sich in einem anhängigen Verfahren vor einem Einzelmitglied zu einem späteren Zeitpunkt die Zuständigkeit eines Senates, ist das Verfahren vor dem Senat fortzuführen.
-(6) Die Zuständigkeitsverteilung in Verwaltungsstrafverfahren folgt der Zuständigkeitsverteilung in Abs. 3 und Abs. 4 Z 1.
+(6) Die Zuständigkeitsverteilung in Verwaltungsstrafverfahren und Abschöpfungsverfahren folgt der Zuständigkeitsverteilung in Abs. 3 und 4.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40119421","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
@@ -437,7 +437,7 @@ Die Förderung ist hinsichtlich der Z 1 mit 80 %, hinsichtlich der Z 2 und 3 mit
 (3) Aus den Mitteln des Fonds können nur nichtkommerzielle Hörfunkveranstalter nach dem PrR-G und nichtkommerzielle Fernsehveranstalter nach dem AMD-G, die audiovisuelle Rundfunkprogramme im Sinne des Artikels I Abs. 1 des Bundesverfassungsgesetzes über die Sicherung der Unabhängigkeit des Rundfunks veranstalten (Veranstalter), gefördert werden, ebenso nichtkommerzielle Veranstalter, die nicht der österreichischen Rechtshoheit unterliegen, aber ein speziell auf österreichisches Publikum ausgerichtetes Rundfunkprogramm ausstrahlen. Nichtkommerzielle Veranstalter sind solche, die nicht auf Gewinn ausgerichtet sind und deren Programm keine Werbung beinhaltet und die einen offenen Zugang der Allgemeinheit zur Gestaltung von Sendungen ihres Programms gewährleisten. Von der Förderung ausgeschlossen sind nicht der österreichischen Rechtshoheit unterliegende Veranstalter, die von der Veranstaltung von Rundfunk nach § 10 Abs. 2 Z 4 AMD-G oder § 8 Z 4 PrR-G ausgeschlossen wären. Im Rahmen der Ausbildungsförderung können auch Rechtsträger von Veranstaltern gefördert werden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40150512","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
+<!-- {"label":"§ 30","id":"NOR40172782","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
 
 **Fonds zur Förderung des privaten Rundfunks**
 § 30. (1) Zur Förderung der Vielfalt der privaten Rundfunkprogramme und ihrer Inhalte sind der RTR-GmbH jährlich 15 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG zu überweisen, wobei 50 vH der Mittel per 30. Jänner und jeweils 25 vH der Mittel per 30. Juni und per 30. Dezember zu überweisen sind. Diese Mittel sind von der RTR-GmbH unter einem Konto mit der Bezeichnung „Fonds zur Förderung des privaten Rundfunks“ („Privatrundfunkfonds“) nutzbringend anzulegen und vom Geschäftsführer für den Fachbereich Rundfunk nach Maßgabe dieser Bestimmung und der hierzu erlassenen Richtlinien zu verwenden.
@@ -445,7 +445,7 @@ Die Förderung ist hinsichtlich der Z 1 mit 80 %, hinsichtlich der Z 2 und 3 mit
 (3) Aus den Mitteln des Privatrundfunkfonds können Hörfunkveranstalter nach dem PrR-G und Fernsehveranstalter nach dem AMD-G, die audiovisuelle Rundfunkprogramme im Sinne des Artikels I Abs. 1 des Bundesverfassungsgesetzes über die Sicherung der Unabhängigkeit des Rundfunks veranstalten (Veranstalter), gefördert werden, ebenso Veranstalter, die nicht der österreichischen Rechtshoheit unterliegen, aber ein speziell auf österreichisches Publikum ausgerichtetes Rundfunkprogramm ausstrahlen. Von der Förderung ausgeschlossen sind Veranstalter im Sinne des § 29 Abs. 3 sowie nicht der österreichischen Rechtshoheit unterliegende Veranstalter, die von der Veranstaltung von Rundfunk nach § 10 Abs. 2 Z 4 AMD-G oder § 8 Z 4 PrR-G ausgeschlossen wären. Im Rahmen der Ausbildungsförderung können auch Rechtsträger von Veranstaltern gefördert werden.
 (4) Die Förderung in Bezug auf Programme und Sendungen,
 - 1. die Teleshopping- und Eigenwerbeprogramme im Sinne des § 45 AMD-G darstellen, oder
-- 2. die nicht im Sinne von § 3 Abs. 2 FERG frei zugänglich sind, oder
+- 2. die nicht im Sinne von § 3 Abs. 4 FERG frei zugänglich sind, oder
 - 3. die überwiegend aus Sendungen zur Vermittlung von Erotik oder Sendungen mit Darstellungen sexueller Handlungen bestehen, oder
 - 4. für welche die Veranstalter über eine Zulassung verfügen, welche auf eine Dauer von weniger als einem Jahr befristet ist,
 ist nicht zulässig.
@@ -562,21 +562,21 @@ ist nicht zulässig.
 § 37. Soweit in Bundesgesetzen der KommAustria in erster Instanz Aufgaben und Befugnisse als Regulierungsbehörde zugewiesen sind, stehen diese auch dem Bundesverwaltungsgericht im Rahmen der Wahrnehmung seiner Aufgaben zu.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40150515","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
+<!-- {"label":"§ 39","id":"NOR40172783","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
 
 **6. Abschnitt**
 **Verfahrensvorschriften, Schluss- und Übergangsbestimmungen**
 **Verfahrensvorschriften**
-§ 39. (1) Rechtsmittel gegen Entscheidungen der KommAustria nach § 8 ORF-G, nach den § 6b Abs. 3, §§ 11, 12, 15, § 15b Abs. 4, § 28b Abs. 2 und 28d Abs. 4 PrR-G, nach den § 6 Abs. 3, §§ 12, 14, 20, 22, 25 Abs. 5 und 6, § 25a Abs. 9 und 10, §§ 26, 27, 27a und 27b AMD-G sowie nach § 120 TKG 2003 haben abweichend von § 13 VwGVG keine aufschiebende Wirkung. Das Bundesverwaltungsgericht kann die aufschiebende Wirkung im betreffenden Verfahren auf Antrag zuerkennen, wenn nach Abwägung aller berührten Interessen mit dem Vollzug des Bescheides oder mit der Ausübung der mit dem Bescheid eingeräumten Berechtigung für den Beschwerdeführer ein schwerer und nicht wieder gutzumachender Schaden verbunden wäre.
+§ 39. (1) Rechtsmittel gegen Entscheidungen der KommAustria nach § 8 ORF-G, nach den § 6b Abs. 3, §§ 11, 12, 15, § 15b Abs. 4, § 28b Abs. 2 und 28d Abs. 4 PrR-G, nach den § 6 Abs. 3, §§ 12, 14, 20, 22, 25 Abs. 5 und 6, § 25a Abs. 9 und 10, §§ 26, 27, 27a und 27b AMD-G sowie nach dem TKG 2003 haben abweichend von § 13 VwGVG keine aufschiebende Wirkung. Das Bundesverwaltungsgericht kann die aufschiebende Wirkung im betreffenden Verfahren auf Antrag zuerkennen, wenn nach Abwägung aller berührten Interessen mit dem Vollzug des Bescheides oder mit der Ausübung der mit dem Bescheid eingeräumten Berechtigung für den Beschwerdeführer ein schwerer und nicht wieder gutzumachender Schaden verbunden wäre.
 (2) Dem Generaldirektor des Österreichischen Rundfunks oder einem von ihm bestellten Vertreter kommt im Verfahren vor der KommAustria und vor dem Bundesverwaltungsgericht, soweit es sich um ein Verfahren auf Grund der Bestimmungen des ORF-Gesetzes handelt, jedenfalls Parteistellung zur Wahrung der Rechte des Österreichischen Rundfunks zu.
 (3) Bei Beschwerden an die KommAustria werden die Tage des Postenlaufs in die Frist nicht eingerechnet.
 (4) Bei der Beurteilung von behaupteten Verletzungen der werberechtlichen Bestimmungen der §§ 34, 37 bis 42 und 46 AMD-G sowie des 3. Abschnitts des ORF-Gesetzes ist auf die Spruchpraxis allgemein anerkannter unabhängiger Selbstregulierungseinrichtungen Bedacht zu nehmen. Als allgemein anerkannte Selbstregulierungseinrichtungen gelten insbesondere solche, die eine breite Repräsentanz der betroffenen Berufsgruppen und hinreichende Transparenz im Hinblick auf Entscheidungsgrundlage, Verfahren und Durchsetzung von Entscheidungen gewährleisten.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40132541","since":"2011-11-22","amended_by":"BGBl. I Nr. 102/2011"} -->
+<!-- {"label":"§ 40","id":"NOR40172784","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
 
 **Großverfahren**
-§ 40. (1) Sind an einem Verfahren vor einer der in § 39 Abs. 1 genannten Regulierungsbehörden voraussichtlich mehr als 100 Personen beteiligt, so kann die Behörde die Einleitung des Verfahrens durch Edikt kundmachen.
+§ 40. (1) Sind an einem Verfahren vor der KommAustria, der Telekom-Control-Kommission, der Post-Control-Kommission oder der RTR-GmbH voraussichtlich mehr als 100 Personen beteiligt, so kann die Behörde die Einleitung des Verfahrens durch Edikt kundmachen.
 (2) Wurde die Einleitung eines Verfahrens mit Edikt kundgemacht, so hat dies zur Folge, dass jemand seine Stellung als Partei verliert, wenn er nicht innerhalb einer Frist von sechs Wochen ab Veröffentlichung des Edikts seine Betroffenheit schriftlich glaubhaft macht. § 42 Abs. 3 AVG ist sinngemäß anzuwenden.
 (3) Das Edikt hat zu enthalten:
 - 1. die Beschreibung des Verfahrensgegenstandes;
