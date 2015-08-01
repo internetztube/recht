@@ -70,7 +70,7 @@ Zulassungen nach Z 1 können für die Dauer der Veranstaltung längstens für ei
 (4) Die Bewilligungen der vorstehenden Absätze sind von der Regulierungsbehörde jeweils auf höchstens ein Jahr zu befristen und können auf Antrag jeweils um höchstens ein Jahr verlängert werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40119582","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 5","id":"NOR40172734","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
 
 **Antrag auf Zulassung**
 § 5. (1) Anträge auf Erteilung einer Zulassung können jederzeit, sofern nicht § 13 zur Anwendung kommt, bei der Regulierungsbehörde eingebracht werden.
@@ -83,15 +83,16 @@ Zulassungen nach Z 1 können für die Dauer der Veranstaltung längstens für ei
   - c) im Fall des Satellitenhörfunks: Angaben, über welchen Satelliten und welche Erd-Satelliten-Sendestationen das Programm verbreitet werden soll, Angaben über das versorgte Gebiet sowie Angaben darüber, dass der Antragsteller bereits Vereinbarungen zur Nutzung dieses Satelliten mit dem Satellitenbetreiber für den Fall der Zulassungserteilung getroffen hat;
 (3) Der Antragsteller hat zusammen mit dem Nachweis der Zulassungsvoraussetzungen gemäß Abs. 2 glaubhaft zu machen, dass er fachlich, finanziell und organisatorisch die Voraussetzungen für eine regelmäßige Veranstaltung und Verbreitung des geplanten Programms erfüllt und dass die Programmgrundsätze gemäß § 16 eingehalten werden, dies insbesondere durch Vorlage eines Programmkonzepts und des geplanten Programmschemas sowie des vom Zulassungswerber in Aussicht genommenen Redaktionsstatutes.
 (4) Die Regulierungsbehörde kann den Antragsteller im Zuge der Prüfung des Antrages zur Ergänzung seiner Angaben auffordern und insbesondere eine Offenlegung der Eigentumsverhältnisse sowie der Rechtsbeziehungen zu Gebietskörperschaften, Hörfunkveranstaltern und Unternehmen im Medienbereich verlangen.
-(5) Der Antragsteller hat die zum Zeitpunkt der Antragstellung um eine Zulassung bestehenden Eigentums- oder Mitgliederverhältnisse zusammen mit dem Antrag sowie alle diesbezüglichen Änderungen binnen 7 Tagen ab Rechtswirksamkeit der Abtretung oder Anteilsübertragung der Regulierungsbehörde mitzuteilen. Stehen Anteile des Antragstellers im direkten oder indirekten Eigentum von Kapitalgesellschaften, Personengesellschaften oder Genossenschaften, so sind auch deren Eigentumsverhältnisse bekannt zu geben, Treuhandverhältnisse sind offen zu legen. Diese Verpflichtungen lassen andere gesetzliche Offenlegungspflichten unberührt.
+(5) Der Antragsteller hat die zum Zeitpunkt der Antragstellung um eine Zulassung bestehenden Eigentums- oder Mitgliederverhältnisse zusammen mit dem Antrag sowie alle diesbezüglichen Änderungen unverzüglich, spätestens aber 14 Tage ab Rechtswirksamkeit der Abtretung oder Anteilsübertragung der Regulierungsbehörde mitzuteilen. Stehen Anteile des Antragstellers im direkten oder indirekten Eigentum von Kapitalgesellschaften, Personengesellschaften oder Genossenschaften, so sind auch deren Eigentumsverhältnisse bekannt zu geben, Treuhandverhältnisse sind offen zu legen. Diese Verpflichtungen lassen andere gesetzliche Offenlegungspflichten unberührt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40119583","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 6","id":"NOR40172735","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
 
 **Auswahlgrundsätze für analogen terrestrischen Hörfunk**
 § 6. (1) Bewerben sich mehrere Antragsteller, die die gesetzlichen Voraussetzungen (§ 5 Abs. 2 und 3) erfüllen, um eine Zulassung, so hat die Regulierungsbehörde dem Antragsteller den Vorrang einzuräumen,
 - 1. bei dem auf Grund der vorgelegten Unterlagen sowie der Ergebnisse des Verfahrens die Zielsetzungen dieses Gesetzes am besten gewährleistet erscheinen, insbesondere indem insgesamt eine bessere Gewähr für eine größere Meinungsvielfalt geboten wird sowie ein eigenständiges, auf die Interessen im Verbreitungsgebiet Bedacht nehmendes Programmangebot zu erwarten ist oder im Fall von Spartenprogrammen im Hinblick auf das bereits bestehende Gesamtangebot an nach diesem Bundesgesetz verbreiteten Programmen von dem geplanten Programm ein besonderer Beitrag zur Meinungsvielfalt im Versorgungsgebiet zu erwarten ist und
 - 2. von dem zu erwarten ist, dass das Programm den größeren Umfang an eigengestalteten Beiträgen aufweist.
+Beabsichtigt ein Antragsteller, im technischen, organisatorischen oder administrativen Bereich der Hörfunkveranstaltung mit anderen Hörfunkveranstaltern auf vertraglicher Basis oder mittels einer gemeinsamen Betriebsgesellschaft zusammenzuarbeiten, so hat dies für den die Meinungsvielfalt betreffenden Teil der Prognoseentscheidung der Regulierungsbehörde insoweit unberücksichtig zu bleiben, als die redaktionelle Unabhängigkeit der Veranstalter gewahrt bleibt und sich auch sonst bei dieser Zusammenarbeit keine Anhaltspunkte für die Regulierungsbehörde ergeben, dass die Meinungsvielfalt im Versorgungsgebiet beeinträchtigt wird.
 (2) Die Behörde hat auch zu berücksichtigen, ob einer der Antragsteller bereits bisher die zu vergebende Zulassung entsprechend dem Gesetz ausgeübt hat und bei dieser Beurteilung insbesondere darauf Bedacht zu nehmen, inwieweit sich daraus verlässlichere Prognosen für die Dauerhaftigkeit der Hörfunkveranstaltung ableiten lassen.
 
 ## § 6a
@@ -134,7 +135,7 @@ Zulassungen nach Z 1 können für die Dauer der Veranstaltung längstens für ei
 - 5. juristische Personen oder Personengesellschaften, an denen die in Z 1 bis 4 genannten Rechtsträger unmittelbar beteiligt sind.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40119586","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 9","id":"NOR40172736","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
 
 **Beteiligungen von Medieninhabern**
 § 9. (1) Eine Person oder Personengesellschaft kann Inhaber mehrerer Zulassungen für analogen terrestrischen Hörfunk sein, solange sich die von den Zulassungen umfassten Versorgungsgebiete nicht überschneiden. Ferner dürfen sich die einer Person oder Personengesellschaft zuzurechnenden analogen terrestrischen Versorgungsgebiete nicht überschneiden. Weiters kann eine Person oder Personengesellschaft Inhaber mehrerer Zulassungen für digitalen terrestrischen Hörfunk sein, solange sich nicht mehr als zwei von den Zulassungen umfasste Versorgungsgebiete überschneiden. Ferner dürfen sich nicht mehr als zwei einer Person oder Personengesellschaft zuzurechnenden digitalen terrestrischen Versorgungsgebiete überschneiden. Ein Versorgungsgebiet ist einer Person dann zuzurechnen, wenn sie bei einem Zulassungsinhaber unmittelbar über Beteiligungen oder Einflussmöglichkeiten im Sinne des Abs. 4 Z 1 verfügt.
@@ -142,14 +143,14 @@ Zulassungen nach Z 1 können für die Dauer der Veranstaltung längstens für ei
 (3) Personen oder Personengesellschaften desselben Medienverbundes dürfen denselben Ort des Bundesgebietes, abgesehen von technisch unvermeidbaren Überschneidungen (spill over),
 - 1. mit nicht mehr als zwei analogen terrestrischen Hörfunkprogrammen,
 - 2. mit nicht mehr als zwei digitalen terrestrischen Hörfunkprogrammen und
-- 3. mit nicht mehr als einem terrestrischen Hörfunkprogramm und zwei terrestrischen Fernsehprogrammen versorgen. Diese Bestimmung gilt nicht für Fernsehprogramme, die über eine Multiplex-Plattform für mobilen terrestrischen Rundfunk verbreitet werden.
+- 3. mit nicht mehr als einem terrestrischen Hörfunkprogramm und mit nicht mehr als einem Drittel der an diesem Ort empfangbaren terrestrischen Fernsehprogramme versorgen.
 (4) Als mit einem Medieninhaber verbunden gelten Personen oder Personengesellschaften,
 - 1. die bei einem Medieninhaber mehr als 25 vH der Kapitalanteile oder Stimmrechte halten oder einen beherrschenden Einfluss haben oder über eine der in § 244 Abs. 2 in Verbindung mit Abs. 4 und 5 des Unternehmensgesetzbuches geregelten Einflussmöglichkeiten verfügen;
 - 2. bei welchen eine der in Z 1 genannten Personen oder Personengesellschaften mehr als 25 vH der Kapitalanteile oder Stimmrechte hält oder einen beherrschenden Einfluss hat oder über eine der in § 244 Abs. 2 in Verbindung mit Abs. 4 und 5 des Unternehmensgesetzbuches geregelten Einflussmöglichkeiten verfügt;
 - 3. bei welchen ein Medieninhaber mehr als 25 vH der Kapitalanteile oder Stimmrechte hält oder einen beherrschenden Einfluss hat oder über eine der in § 244 Abs. 2 in Verbindung mit Abs. 4 und 5 des Unternehmensgesetzbuches aufgezählten Einflussmöglichkeiten verfügt.
 Für die Zwecke dieses Absatzes ist es einer direkten Kapitalbeteiligung von mehr als 25 vH gleichgestellt, wenn eine oder mehrere mittelbare Beteiligungen bestehen und die Beteiligung auf jeder Stufe mehr als 25 vH erreicht. Beteiligungen von Medieninhabern oder von mit diesen gemäß diesem Absatz verbundenen Personen auf derselben Stufe sind für die Ermittlung der 25 vH Grenze zusammenzurechnen.
 (5) Ein Medieninhaber darf nicht Mitglied eines als Verein organisierten Hörfunkveranstalters sein.
-(6) (Anm.: aufgehoben durch BGBl. I Nr. 97/2004)
+(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 97/2004)
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40119587","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
@@ -259,14 +260,14 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 (6) Werden mehr als 50 vH der Anteile, wie sie zum Zeitpunkt der Erteilung der Zulassung oder einer Feststellung nach diesem Absatz beim Multiplex-Betreiber bestehen, an Dritte übertragen, hat der Fernsehveranstalter diese Übertragung der Regulierungsbehörde im Vorhinein anzuzeigen. Mehrere Übertragungen sind zusammenzurechnen. Die Regulierungsbehörde hat spätestens innerhalb einer Frist von acht Wochen ab der Anzeige festzustellen, ob unter den geänderten Verhältnissen weiterhin den Bestimmungen dieses Bundesgesetzes entsprochen wird. Die Zulassung ist nach Durchführung einer öffentlichen mündlichen Verhandlung zu widerrufen, wenn der Multiplex-Betreiber entgegen dieser Feststellung eine Übertragung der Anteile vorgenommen hat.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40119593","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 16","id":"NOR40172737","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
 
 **5. Abschnitt**
 **Programmgrundsätze**
 § 16. (1) Die auf Grund dieses Bundesgesetzes veranstalteten Programme haben den Grundsätzen der Objektivität und Meinungsvielfalt zu entsprechen.
 (2) Die Veranstalter haben in ihren Programmen in angemessener Weise insbesondere das öffentliche, kulturelle und wirtschaftliche Leben im Versorgungsgebiet darzustellen. Dabei ist den im Versorgungsgebiet wesentlichen gesellschaftlichen Gruppen und Organisationen nach Maßgabe redaktioneller Möglichkeiten Gelegenheit zur Darstellung ihrer Meinungen zu geben.
 (3) Sendungen dürfen keinen pornographischen oder gewaltverherrlichenden Inhalt haben.
-(4) Alle Sendungen müssen im Hinblick auf ihre Aufmachung und ihren Inhalt die Menschenwürde und die Grundrechte anderer achten und dürfen nicht zu Hass auf Grund von Rasse, Geschlecht, Behinderung Religion und Nationalität aufstacheln.
+(4) Alle Sendungen müssen im Hinblick auf ihre Aufmachung und ihren Inhalt die Menschenwürde und die Grundrechte anderer achten und dürfen nicht zu Hass auf Grund von ethnischer Herkunft, Geschlecht, Behinderung, Religion und Nationalität aufreizen.
 (5) Berichterstattung und Informationssendungen haben den anerkannten journalistischen Grundsätzen zu entsprechen. Nachrichten sind vor ihrer Verbreitung mit der nach den Umständen gebotenen Sorgfalt auf Wahrheit und Herkunft zu prüfen.
 (6) Abs. 2 gilt nicht für Programme, die auf im Wesentlichen gleichartige Inhalte (Spartenprogramme) oder Zielgruppen beschränkt sind.
 
@@ -284,23 +285,22 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 § 18. Den Bundes- und Landesbehörden und den Behörden der im jeweiligen Versorgungsgebiet gelegenen Gemeinden ist für Aufrufe in Krisen- und Katastrophenfällen und für andere wichtige Meldungen an die Allgemeinheit sowie Privaten für Aufrufe in begründeten und dringenden Notfällen zur Vermeidung von Gefahren für Gesundheit und Leben von Menschen zu jeder Zeit die notwendige und zweckentsprechende Sendezeit kostenlos zur Verfügung zu stellen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40119594","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 19","id":"NOR40172746","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
 
-**Werbung**
-§ 19. (1) Werbesendungen (Spots, Kurzsendungen und gestaltete Werbesendungen einschließlich gestalteter An- und Absagen von Patronanzsendungen) dürfen im Jahresdurchschnitt die tägliche Dauer von insgesamt 172 Minuten nicht überschreiten, wobei Abweichungen von höchstens 20 vH pro Tag zulässig sind. Nicht in die höchstzulässige Dauer einzurechnen sind Hinweise des Hörfunkveranstalters auf eigene Sendungen und auf Begleitmaterialien, die direkt von diesen Sendungen abgeleitet sind, sowie Beiträge im Dienst der Öffentlichkeit, kostenlose Spendenaufrufe zu wohltätigen Zwecken und ungestaltete An- und Absagen von Patronanzsendungen.
-(2) Werbesendungen für Tabakwaren und Spirituosen sowie unter der Wahrnehmungsgrenze liegende Werbung sind unzulässig.
+**Werbung, Sponsoring**
+§ 19. (1) Werbung (Spots, Kurzsendungen und gestaltete Werbesendungen einschließlich gestalteter An- und Absagen von gesponserten Sendungen) darf im Jahresdurchschnitt die tägliche Dauer von insgesamt 172 Minuten nicht überschreiten, wobei Abweichungen von höchstens 20 vH pro Tag zulässig sind. Nicht in die höchstzulässige Dauer einzurechnen sind Hinweise des Hörfunkveranstalters auf eigene Sendungen und auf Begleitmaterialien, die direkt von diesen Sendungen abgeleitet sind, sowie Beiträge im Dienst der Öffentlichkeit, kostenlose Spendenaufrufe zu wohltätigen Zwecken und ungestaltete An- und Absagen von gesponserten Sendungen.
+(2) Werbung für Tabakwaren und Spirituosen sowie unter der Wahrnehmungsgrenze liegende Werbung sind unzulässig.
 (3) Werbung muss leicht als solche erkennbar und durch akustische Mittel eindeutig von anderen Programmteilen getrennt sein.
 (4) a) Werbung darf nicht irreführen und den Interessen der Verbraucher nicht schaden.
 - b) Schleichwerbung ist unzulässig. Schleichwerbung ist die Erwähnung von Waren, Dienstleistungen, Namen, Marken oder Tätigkeiten eines Herstellers von Waren oder eines Erbringers von Dienstleistungen in Programmen, wenn sie vom Hörfunkveranstalter absichtlich zu Werbezwecken vorgesehen ist und die Allgemeinheit hinsichtlich des eigentlichen Zweckes dieser Erwähnung oder Darstellung irreführen kann. Eine Erwähnung oder Darstellung gilt insbesondere dann als beabsichtigt, wenn sie gegen Entgelt oder eine ähnliche Gegenleistung erfolgt.
-- c) In der Werbung dürfen keine Personen auftreten, die regelmäßig Nachrichtensendungen und Sendungen zum politischen Zeitgeschehen vorstellen.
-- d) Ein Werbetreibender darf keinen redaktionellen Einfluss auf den Programminhalt ausüben.
-(5) a) Eine Patronanzsendung liegt vor, wenn ein nicht im Bereich der Produktion von Hörfunkprogrammen tätiges öffentliches oder privates Unternehmen einen Beitrag zur Finanzierung solcher Werke mit dem Ziel leistet, den Namen, die Marke, das Erscheinungsbild, die Tätigkeit oder die Leistung des Unternehmens zu fördern.
-- b) Patronanzsendungen müssen folgenden Anforderungen genügen:
-  - 1. Inhalt und Programmplatz einer Patronanzsendung dürfen vom Auftraggeber auf keinen Fall in der Weise beeinflusst werden, dass die Verantwortung und die redaktionelle Unabhängigkeit des Hörfunkveranstalters in Bezug auf die Sendungen angetastet werden.
-  - 2. Sie sind als Patronanzsendung durch den Namen des Auftraggebers oder einen Hinweis auf seine Produkte oder Dienstleistungen oder ein entsprechendes unterscheidungskräftiges Zeichen am Programmanfang oder am Programmende eindeutig zu kennzeichnen (An- oder Absage).
+- c) Ein Werbetreibender darf keinen redaktionellen Einfluss auf den Programminhalt ausüben.
+(5) a) Eine gesponserte Sendung liegt vor, wenn ein nicht im Bereich der Produktion von Hörfunkprogrammen tätiges öffentliches oder privates Unternehmen einen Beitrag zur Finanzierung solcher Werke mit dem Ziel leistet, den Namen, die Marke, das Erscheinungsbild, die Tätigkeit oder die Leistung des Unternehmens zu fördern.
+- b) Gesponserte Sendungen müssen folgenden Anforderungen genügen:
+  - 1. Inhalt und Programmplatz einer gesponserten Sendung dürfen vom Auftraggeber auf keinen Fall in der Weise beeinflusst werden, dass die Verantwortung und die redaktionelle Unabhängigkeit des Hörfunkveranstalters in Bezug auf die Sendungen angetastet werden.
+  - 2. Sie sind als gesponserte Sendung durch den Namen des Auftraggebers oder einen Hinweis auf seine Produkte oder Dienstleistungen oder ein entsprechendes unterscheidungskräftiges Zeichen am Programmanfang oder am Programmende eindeutig zu kennzeichnen (An- oder Absage).
   - 3. Sie dürfen nicht zu Kauf, Miete oder Pacht von Erzeugnissen oder zur Inanspruchnahme von Dienstleistungen des Auftraggebers oder eines Dritten, insbesondere durch spezifische verkaufsfördernde Hinweise auf diese Erzeugnisse oder Dienstleistungen anregen.
-- c) Patronanzsendungen dürfen nicht von natürlichen Personen oder juristischen Personen in Auftrag gegeben werden, deren Haupttätigkeit die Herstellung oder der Verkauf von Erzeugnissen oder die Erbringung von Dienstleistungen ist, für die die Werbung gemäß Abs. 2 oder nach anderen gesetzlichen Bestimmungen verboten ist.
-- d) Bei Patronanzsendungen von Unternehmen, deren Tätigkeit die Herstellung oder den Verkauf von Arzneimitteln bzw. das Anbieten medizinischer Leistungen umfasst, darf nur auf den Namen oder das Erscheinungsbild des Unternehmens hingewiesen werden, nicht aber auf therapeutische Behandlungen oder auf Arzneimittel, die nur auf ärztliche Verordnung erhältlich sind.
+- c) Gesponserte Sendungen dürfen nicht von natürlichen Personen oder juristischen Personen in Auftrag gegeben werden, deren Haupttätigkeit die Herstellung oder der Verkauf von Erzeugnissen oder die Erbringung von Dienstleistungen ist, für die die Werbung gemäß Abs. 2 oder nach anderen gesetzlichen Bestimmungen verboten ist.
+- d) Bei gesponserten Sendungen von Unternehmen, deren Tätigkeit die Herstellung oder den Verkauf von Arzneimitteln bzw. das Anbieten medizinischer Leistungen umfasst, darf nur auf den Namen oder das Erscheinungsbild des Unternehmens hingewiesen werden, nicht aber auf therapeutische Behandlungen oder auf Arzneimittel, die nur auf ärztliche Verordnung erhältlich sind.
 - e) Nachrichtensendungen und Sendungen zur politischen Information dürfen nicht im Sinne von Abs. 5 lit. a finanziell unterstützt werden.
 (6) Die Übertragung von Gottesdiensten und Sendungen religiösen Inhalts darf nicht durch Werbung unterbrochen werden. Nachrichtensendungen dürfen für jeden programmierten Zeitraum von mindestens 30 Minuten höchstens einmal für Werbung unterbrochen werden. Die Übertragung von Kindersendungen darf für jeden programmierten Zeitraum von mindestens 30 Minuten höchstens einmal unterbrochen werden, jedoch nur wenn die Gesamtdauer der Sendung nach dem Sendeplan mehr als 30 Minuten beträgt.
 (7) Der Hörfunkveranstalter hat für sein Sendegebiet ein Tarifwerk des Werbefunks festzusetzen.
@@ -319,13 +319,13 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 § 21. Die Hörfunkveranstalter haben die Unabhängigkeit der redaktionellen Mitarbeiter zu gewährleisten. Sofern im Betrieb des Hörfunkveranstalters dauernd mindestens fünf redaktionelle Mitarbeiter beschäftigt werden, ist insbesondere innerhalb eines Jahres nach Zulassung des Hörfunkveranstalters ein Redaktionsstatut nach den in § 5 des Mediengesetzes geregelten Grundsätzen zu vereinbaren und dieses zu veröffentlichen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40054404","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+<!-- {"label":"§ 22","id":"NOR40172738","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
 
 **Sonstige Pflichten des Hörfunkveranstalters**
 § 22. (1) Die Hörfunkveranstalter haben auf ihre Kosten von allen ihren Sendungen Aufzeichnungen herzustellen und diese mindestens zehn Wochen lang aufzubewahren. Über Verlangen haben sie der Regulierungsbehörde die gewünschten Aufzeichnungen zur Verfügung zu stellen. Überdies haben sie jedermann, der ein rechtliches Interesse daran darzutun vermag, Einsicht in die Aufzeichnungen zu gewähren.
 (2) Ist wegen einer Sendung ein Verfahren vor der Regulierungsbehörde anhängig, so besteht die Aufbewahrungspflicht bezüglich dieser Sendung bis zum Abschluss des Verfahrens.
 (3) Die Aufnahme des Sendebetriebs und die Inbetriebnahme einzelner Sendestandorte ist der Regulierungsbehörde innerhalb einer Woche anzuzeigen.
-(4) Treten Änderungen in den Eigentumsverhältnissen nach Erteilung der Zulassung ein, so hat der Veranstalter diese unverzüglich, spätestens aber 14 Tage nach Rechtswirksamkeit der Abtretung oder Anteilsübertragung der Regulierungsbehörde anzuzeigen. Stehen Anteile des Veranstalters im direkten oder indirekten Eigentum von Kapitalgesellschaften, Personengesellschaften oder Genossenschaften, so sind auch Änderungen bei deren Eigentumsverhältnissen anzuzeigen.
+(4) Treten Änderungen in den Eigentums- oder Mitgliederverhältnissen nach Erteilung der Zulassung ein, so hat der Veranstalter diese unverzüglich, spätestens aber 14 Tage nach Rechtswirksamkeit der Abtretung oder Anteilsübertragung der Regulierungsbehörde anzuzeigen. Stehen Anteile des Veranstalters im direkten oder indirekten Eigentum von Kapitalgesellschaften, Personengesellschaften oder Genossenschaften, so sind auch Änderungen bei deren Eigentums- oder Mitgliederverhältnissen anzuzeigen.
 (5) Werden mehr als 50 vH der Anteile, wie sie zum Zeitpunkt der Erteilung der Zulassung oder einer Feststellung nach diesem Absatz beim Hörfunkveranstalter bestehen, an Dritte übertragen, hat der Hörfunkveranstalter diese Übertragung der Regulierungsbehörde im Vorhinein anzuzeigen. Mehrere Übertragungen sind zusammenzurechnen. Die Regulierungsbehörde hat spätestens innerhalb einer Frist von acht Wochen ab der Anzeige festzustellen, ob unter den geänderten Verhältnissen den Bestimmungen des § 5 Abs. 3 sowie der §§ 7 bis 9 entsprochen wird. Die Zulassung ist nach Durchführung einer öffentlichen mündlichen Verhandlung zu widerrufen, wenn der Hörfunkveranstalter entgegen dieser Feststellung eine Übertragung der Anteile vorgenommen hat.
 
 ## § 23
@@ -363,7 +363,7 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 (2) Die Regulierungsbehörde kann auf Veröffentlichung ihrer Entscheidung erkennen und dem Hörfunkveranstalter auftragen, wann und in welcher Form diese Veröffentlichung zu erfolgen hat.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40119597","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 27","id":"NOR40172739","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
 
 **Verwaltungsstrafbestimmungen**
 § 27. (1) Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 2 180 Euro zu bestrafen, wer
@@ -371,7 +371,8 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 - 2. die Anzeigepflicht nach § 22 Abs. 3 oder Abs. 4 verletzt,
 - 3. die Anzeigepflicht nach § 6a verletzt,
 - 4. die Anzeigepflicht nach § 6b verletzt, oder
-- 5. die Anzeigepflicht nach § 15b Abs. 5 oder 6 verletzt.
+- 5. die Anzeigepflicht nach § 15b Abs. 5 oder 6 verletzt oder
+- 6. die Verpflichtung nach § 22 Abs. 1, Abs. 2 oder Abs. 5 verletzt.
 (2) Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 3 600 Euro zu bestrafen, wer die Anforderungen des § 19 Abs. 1, 2 oder 4 lit. a und b oder § 20 verletzt.
 (3) Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 7 260 Euro zu bestrafen, wer Hörfunk ohne Zulassung veranstaltet, soweit dafür eine Zulassung nach diesem Bundesgesetz notwendig ist.
 (4) Eine Verwaltungsübertretung gemäß Abs. 1 bis 3 liegt nicht vor, wenn die Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist.
@@ -409,11 +410,11 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 Bei der Entscheidung ist zu berücksichtigen, inwieweit sich für die Tätigkeit des Hörfunkveranstalters maßgebliche Umstände seit der Erteilung der Zulassung ohne dessen Zutun geändert haben. Vor der Entscheidung ist der Landesregierung, in deren Gebiet sich das Versorgungsgebiet des Zulassungsinhabers befindet, Gelegenheit zur Stellungnahme zu geben.
 
 ## § 28b
-<!-- {"label":"§ 28b","id":"NOR40119599","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 28b","id":"NOR40172740","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
 
 **8. Abschnitt**
 **Bundesweite Zulassung für analogen terrestrischen Hörfunk**
-§ 28b. (1) Zur Schaffung einer Zulassung zur Veranstaltung von bundesweitem privaten terrestrischen Hörfunk (bundesweite Zulassung) zur Versorgung von mindestens 60 vH der österreichischen Bevölkerung kann erstmals befristet bis zum 30. April 2005 der Antrag auf Erteilung einer Zulassung gestellt werden. In weiterer Folge hat die Regulierungsbehörde vorausgesetzt, dass eine den Erfordernissen des § 28c Abs. 2 entsprechende bundesweite Zulassung geschaffen werden könnte in regelmäßigen zumindest zweijährigen Intervallen durch Bekanntmachung unter Einräumung einer mindestens sechsmonatigen Frist die Möglichkeit zur Antragstellung für die Erteilung einer bundesweiten Zulassung einzuräumen. Zu diesem Zweck können abweichend von § 3 Abs. 4 Inhaber bestehender Zulassungen zur Veranstaltung von terrestrischem Hörfunk, wenn der Zulassungsinhaber seit mindestens zwei Jahren seinen Sendebetrieb ausgeübt hat, zum Zweck der Erteilung einer Zulassung an eine Kapitalgesellschaft für die Veranstaltung von bundesweitem terrestrischem Hörfunk ihre Zulassung an diese übertragen.
+§ 28b. (1) Zur Schaffung einer Zulassung zur Veranstaltung von bundesweitem privaten terrestrischen Hörfunk (bundesweite Zulassung) zur Versorgung von mindestens 60 vH der österreichischen Bevölkerung kann erstmals befristet bis zum 30. April 2005 der Antrag auf Erteilung einer Zulassung gestellt werden. In weiterer Folge hat die Regulierungsbehörde – soweit ihr glaubhaft dargelegt wird, dass eine den Erfordernissen des § 28c Abs. 2 entsprechende bundesweite Zulassung geschaffen werden könnte – durch Bekanntmachung unter Einräumung einer mindestens sechsmonatigen Frist die Möglichkeit zur Antragstellung für die Erteilung einer bundesweiten Zulassung einzuräumen. Zu diesem Zweck können abweichend von § 3 Abs. 4 Inhaber bestehender Zulassungen zur Veranstaltung von terrestrischem Hörfunk, wenn der Zulassungsinhaber seit mindestens zwei Jahren seinen Sendebetrieb ausgeübt hat, zum Zweck der Erteilung einer Zulassung an eine Kapitalgesellschaft für die Veranstaltung von bundesweitem terrestrischem Hörfunk ihre Zulassung an diese übertragen.
 (2) Die Regulierungsbehörde hat binnen 10 Wochen ab Einlangen des Antrages nach Abs. 1 zu prüfen, ob bei der Kapitalgesellschaft den Voraussetzungen des § 28c entsprochen ist. Im Falle des Vorliegens dieser Voraussetzungen hat sie der Kapitalgesellschaft unter Anwendung des § 3 Abs. 1 und Abs. 2 erster und zweiter Satz eine Zulassung nach Maßgabe des § 28d zu erteilen, die unter Berücksichtigung des § 10 Abs. 2 jene Übertragungskapazitäten zuordnet, die bisher von den Zulassungen, für welche die Übertragung erklärt wurde, umfasst waren. Die Regulierungsbehörde kann dabei auch eine Frist festlegen, innerhalb derer der Sendebetrieb mit dem nach § 28d genehmigten Programm aufzunehmen ist.
 (3) Im Verfahren nach Abs. 2 kommt jenen Zulassungsinhabern, die die Übertragung ihrer Zulassung erklärt haben, Parteistellung zu.
 (4) Mit Rechtskraft einer stattgebenden Entscheidung der Regulierungsbehörde werden die Übertragungen wirksam und erlöschen die bisher bestehenden einzelnen Zulassungen.
@@ -439,6 +440,20 @@ zulässig.
 (4) Nach rechtskräftiger Erteilung einer bundesweiten Zulassung können Inhaber bestehender Zulassungen zur Veranstaltung von terrestrischem Hörfunk, wenn der Zulassungsinhaber seit mindestens zwei Jahren seinen Sendebetrieb ausgeübt hat, zugunsten der Erweiterung des bisherigen Versorgungsgebietes einer bundesweiten Zulassung ihre Zulassung auf den Inhaber der bundesweiten Zulassung übertragen. § 3 Abs. 4 findet keine Anwendung. Die Regulierungsbehörde hat dazu die bundesweite Zulassung bei unveränderter Zulassungsdauer dahingehend abzuändern, dass unter Berücksichtigung des § 10 Abs. 2 jene Übertragungskapazitäten zugeordnet werden, die bisher von der übertragenen Zulassung umfasst waren.
 (5) Behebt der Verwaltungs- oder Verfassungsgerichtshof eine Entscheidung über die Zuordnung von Übertragungskapazitäten, die Gegenstand einer Übertragung zugunsten einer bundesweiten Zulassung waren und sinkt dadurch der Versorgungsgrad der bundesweiten Zulassung unter 60 vH der österreichischen Bevölkerung (§ 28b Abs. 1), so bleibt die bundesweite Zulassung nach Ausspruch der Regulierungsbehörde über die von der Aufhebung nicht betroffenen, verbleibenden Übertragungskapazitäten unberührt. Betrifft die Aufhebung eine Entscheidung über die Erweiterung oder Verbesserung eines Versorgungsgebietes, so sind zudem die betreffenden Übertragungskapazitäten gemäß § 13 Abs. 2 neu auszuschreiben. Sinkt der Versorgungsgrad der bundesweiten Zulassung aus vom Zulassungsinhaber zu vertretenden Gründen unter diese Grenze, so hat die Regulierungsbehörde das Verfahren zum Entzug der Zulassung einzuleiten.
 
+## § 28e
+<!-- {"label":"§ 28e","id":"NOR40172743","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
+
+**8a. Abschnitt**
+**Zusammenfassung von Zulassungen für analogen terrestrischen Hörfunk**
+§ 28e. (1) Zur Schaffung einer einheitlichen Zulassung zur Veranstaltung von privatem terrestrischem Hörfunk (zusammengefasste Zulassung) kann der Antrag auf Zusammenfassung zumindest zweier Zulassungen gestellt werden. Zu diesem Zweck können abweichend von § 3 Abs. 4
+- 1. die einem bestehenden Zulassungsinhaber erteilten Zulassungen zusammengefasst oder
+- 2. eine oder mehrere Zulassungen unterschiedlicher Zulassungsinhaber auf einen einzigen anderen Zulassungsinhaber zum Zweck der Zusammenfassung übertragen
+werden.
+(2) Die Regulierungsbehörde hat binnen drei Monaten zu prüfen, ob den Voraussetzungen des § 28f entsprochen ist. Liegen diese vor, hat sie – allenfalls erst nach Durchführung eines Verfahrens nach Abs. 3 – unter Anwendung des § 3 Abs. 1 und Abs. 2 erster und zweiter Satz eine zusammengefasste Zulassung nach Maßgabe des § 28g zu erteilen, die unter Berücksichtigung des § 10 Abs. 2 jene Übertragungskapazitäten zuordnet, die bisher von den einzelnen Zulassungen umfasst waren.
+(3) Gelangt die Behörde zur Auffassung, dass sich das für die zusammengefasste Zulassung geplante und im Antrag dargestellte Programm gegenüber einem solchen Programm, das bisher auf Grundlage einer im Sinne von Abs. 1 Z 1 und 2 zusammenzufassenden Zulassung veranstaltet wurde, grundlegend ändert (§ 28a), so verlängert sich die Entscheidungsfrist nach Abs. 2 um weitere vier Monate und es sind jene Hörfunkveranstalter, deren Programme im betreffenden Versorgungsgebiet empfangbar sind, anzuhören. Die Zulassung ist zu versagen und der Antrag abzuweisen, wenn mit der Änderung des Programms schwerwiegende nachteilige Auswirkungen auf die Wettbewerbssituation, die Wirtschaftlichkeit bestehender Hörfunkveranstalter im Versorgungsgebiet oder die Angebotsvielfalt für die Hörer zu erwarten sind, die auch mittels geeigneter Auflagen nicht reduziert werden können. Solche Auflagen können sich auch nur auf die bisherigen Versorgungsgebiete einer zusammengefassten Zulassung beziehen.
+(4) Im Verfahren nach Abs. 2 und 3 kommt jenen Zulassungsinhabern, die die Übertragung ihrer Zulassung erklärt haben, Parteistellung zu.
+(5) Mit Wirksamkeit einer stattgebenden Entscheidung der Regulierungsbehörde werden auch die Übertragungen wirksam und erlöschen die bisher bestehenden einzelnen Zulassungen. Andernfalls bleiben sämtliche Zulassungen, für welche die Übertragung erklärt wurde, in ihrem Bestand unberührt.
+
 ## § 28f
 <!-- {"label":"§ 28f","id":"NOR40172744","since":"2015-07-31","amended_by":"BGBl. I Nr. 86/2015"} -->
 
@@ -462,13 +477,13 @@ zulässig.
 (5) Die Zusammenfassung einer Zulassung gemäß § 28e mit einer anderen derartigen Zulassung oder mit einer bundesweiten Zulassung oder der Ausbau einer bundesweiten Zulassung um eine zusammengefasste Zulassung sind unzulässig.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40054416","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+<!-- {"label":"§ 29","id":"NOR40172741","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
 
 **9. Abschnitt**
 **Anwendung anderer Bundesgesetze**
-§ 29. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, bleiben das Kartellgesetz 1988, BGBl. Nr. 600, und das Mediengesetz, BGBl. Nr. 314/1981, unberührt.
+§ 29. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, bleiben das Kartellgesetz 2005, BGBl. I Nr. 61/2005, und das Mediengesetz, BGBl. Nr. 314/1981, unberührt.
 (2) Auf die Veranstaltung von Hörfunkprogrammen nach diesem Bundesgesetz findet die Gewerbeordnung 1994, BGBl. Nr. 194/1994, keine Anwendung.
-(3) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese soweit in diesem Bundesgesetz nicht anderes bestimmt ist in ihrer jeweils geltenden Fassung anzuwenden.
+(3) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese – soweit in diesem Bundesgesetz nicht anderes bestimmt ist – in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40017274","since":"2001-04-01"} -->
