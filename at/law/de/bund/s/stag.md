@@ -189,11 +189,11 @@ language_status: "official"
 § 33. Alle staatsanwaltschaftlichen Behörden sind berechtigt, zur Wahrnehmung ihrer Aufgaben in die gerichtlichen Akten Einsicht zu nehmen und Auskünfte über deren Inhalt einzuholen. In Beratungsprotokolle darf jedoch nur dann Einsicht genommen werden, wenn dies zur Prüfung einer behaupteten Gesetzesverletzung erforderlich ist.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40110141","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
+<!-- {"label":"§ 34","id":"NOR40173115","since":"2015-08-04","amended_by":"BGBl. I Nr. 96/2015"} -->
 
 **Tagebuch**
 § 34. (1) Für jede Strafsache soll bei den Staatsanwaltschaften ab Einbringen der Anklage nach Maßgabe des § 34a ein Tagebuch geführt werden. Der Leiter kann jedoch für bestimmte Fälle anordnen, dass Tagebücher auch für das Ermittlungsverfahren zu führen sind.
-(2) Die Gründe für die Einstellung, Abbrechung und Fortführung des Ermittlungsverfahrens, für eine diversionelle Erledigung, die Zurückziehung eines Strafantrags, einer Anklage sowie eines Antrags auf Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher sind in das Tagebuch einzutragen.
+(2) Die Gründe für das Absehen von der Einleitung eines Ermittlungsverfahrens (§ 35c), die Einstellung, Abbrechung und Fortführung des Ermittlungsverfahrens, für eine diversionelle Erledigung, die Zurückziehung eines Strafantrags, einer Anklage sowie eines Antrags auf Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher sind in das Tagebuch einzutragen.
 (3) Von Strafanträgen, Anklageschriften, Anträgen auf Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher und Rechtsmittelschriften ist die Urschrift, von Berichten und Anordnungen von Zwangsmaßnahmen eine Ausfertigung dem Tagebuch anzuschließen. Die Ergebnisse der Hauptverhandlung sowie allfällige Rechtsmittelerklärungen sind im Tagebuch festzuhalten.
 (4) Bei Einbringung eines Strafantrages sind Umstände, die für die Anklageerhebung, die Beweisführung und die Strafzumessung wichtig sind, stichwortartig zu vermerken.
 
@@ -295,7 +295,7 @@ language_status: "official"
 § 41. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40164062","since":"2014-08-12","amended_by":"BGBl. I Nr. 71/2014"} -->
+<!-- {"label":"§ 42","id":"NOR40173117","since":"2015-08-04","amended_by":"BGBl. I Nr. 96/2015"} -->
 
 **Inkrafttreten**
 § 42. (1) Dieses Bundesgesetz tritt mit 1. Juli 1986 in Kraft.
@@ -319,6 +319,7 @@ language_status: "official"
 (16) § 5 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2011 tritt mit 1. April 2012 in Kraft.
 (17) § 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2012 tritt mit 1. Juli 2016 mit der Maßgabe in Kraft, dass nur für die ab dem 1. Juli 2016 neu angefallenen Strafsachen im Bereich der niederösterreichischen Gemeinden nach § 4 des Bezirksgerichts-Organisationsgesetzes für Wien, BGBl. Nr. 203/1985, die Staatsanwaltschaft Wien bzw. deren Organe nach § 4 zuständig sind.
 (18) § 34c Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 tritt mit dem der Kundmachung folgenden Tag, die §§ 5 Abs. 5, 6 Abs. 2, 8a Abs. 4, 35a Abs. 1 und 2, 35b und 35c in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 treten mit 1. Jänner 2015 in Kraft.
+(19) Die §§ 2a Abs. 3 und 6, 3 Abs. 2, 6 Abs. 3 und 4, 8 Abs. 1, 1a, 2 und 3, 8a Abs. 1 und 2, 10 Abs. 3, 29 Abs. 2, 29a Abs. 1 und 1a, 29b, 29c und 34a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2015 treten mit 1.1.2016 in Kraft.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12014817","since":"1994-07-09","amended_by":"BGBl. Nr. 507/1994"} -->
