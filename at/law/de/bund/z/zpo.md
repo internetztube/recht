@@ -1353,11 +1353,11 @@ Wenn die Fortsetzung einer bereits begonnenen Verhandlung auf eine spätere Tags
 Der Senat kann anordnen, dass über mehrere in derselben Klage erhobene Ansprüche getrennt verhandelt werde. Ebenso kann eine getrennte Verhandlung über die vom Beklagten geltend gemachten Gegenforderungen angeordnet werden.
 
 ## § 189
-<!-- {"label":"§ 189","id":"NOR12020322","since":"1898-01-01"} -->
+<!-- {"label":"§ 189","id":"NOR40172757","since":"2015-08-04","amended_by":"BGBl. I Nr. 94/2015"} -->
 
 **§. 189.**
 (1) Ergeben sich bei der Begründung oder bei der Bekämpfung eines und desselben Anspruches mehrere selbständige Streitpunkte, oder werden in Ansehung desselben Anspruches mehrere selbständige Angriffs- oder Vertheidigungsmittel geltend gemacht, so kann der Senat anordnen, dass die Verhandlung zunächst auf einen oder einige dieser Streitpunkte beschränkt werde.
-(2) Insbesondere kann, wenn die Einrede der Unzuständigkeit des Gerichtes, der Streitanhängigkeit oder der rechtskräftigen entschiedenen Streitsache erhoben wird, vom Senate verfügt werden, dass zunächst über diese Einreden abgesondert verhandelt werde.
+(2) Insbesondere kann, wenn Einreden nach § 239 Abs. 3 Z 1 erhoben werden, vom Senat verfügt werden, dass zunächst über diese Einreden abgesondert verhandelt wird.
 
 ## § 190
 <!-- {"label":"§ 190","id":"NOR40046904","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
@@ -1851,11 +1851,11 @@ Die in §. 237 bezeichneten Rechtsfolgen treten auch dann ein, wenn eine Klage i
 Anm. 1: Es wird davon ausgegangen, dass diese seit der Stammfassung existierende Zwischenüberschrift nicht durch die Neufassung der §§ 257 und 258 „samt Überschriften“ (Art. II Z 40 der Zivilverfahrens-Novelle 2002, BGBl. I Nr. 76/2002) entfallen ist. Dies ist aber nicht unstrittig.)
 
 ## § 258
-<!-- {"label":"§ 258","id":"NOR40030238","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+<!-- {"label":"§ 258","id":"NOR40172758","since":"2015-08-04","amended_by":"BGBl. I Nr. 94/2015"} -->
 
 **Vorbereitende Tagsatzung**
 § 258. (1) Die vorbereitende Tagsatzung als Teil der mündlichen Streitverhandlung dient
-- 1. der Entscheidung über die Prozesseinreden, soweit darüber nicht schon nach § 189 Abs. 2 abgesondert verhandelt und entschieden wurde,
+- 1. der Entscheidung über die Prozesseinreden, soweit darüber nicht schon entschieden wurde,
 - 2. dem Vortrag der Parteien (§§ 177 bis 179),
 - 3. der Erörterung des Sach- und Rechtsvorbringens auch in rechtlicher Hinsicht,
 - 4. der Vornahme eines Vergleichsversuchs sowie bei dessen Scheitern der Erörterung des weiteren Fortgangs des Prozesses und der Bekanntgabe des Prozessprogramms und
@@ -1872,24 +1872,21 @@ Anm. 1: Es wird davon ausgegangen, dass diese seit der Stammfassung existierende
 (3) In der Verhandlung vor dem Einzelrichter eines Landesgerichtes kann der Antrag gestellt werden, in das Urteil einen Beisatz aufzunehmen, daß es in Ausübung der besonderen Gerichtsbarkeit in Handelsrechtssachen in der Verhandlung vor dem Einzelrichter eines selbständigen Handelsgerichtes, daß es in Ausübung der allgemeinen Gerichtsbarkeit gefällt wird. Der beantragte Beisatz ist in das Urteil aufzunehmen, wenn ihn der Richter für zutreffend erachtet.
 
 ## § 260
-<!-- {"label":"§ 260","id":"NOR40030240","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+<!-- {"label":"§ 260","id":"NOR40172759","since":"2015-08-04","amended_by":"BGBl. I Nr. 94/2015"} -->
 
 **§. 260.**
-(1) Die Partei, welche eine der im § 239 Abs. 3, bezeichneten Einreden erhebt, ist nicht berechtigt, deshalb die Einlassung in die Verhandlung zur Hauptsache zu verweigern. Der Senat kann schon vor Beginn der mündlichen Streitverhandlung die abgesonderte Verhandlung über solche Einreden anordnen; in diesem Falle ist zugleich die Tagsatzung zur Verhandlung über die Einrede von amtswegen anzuberaumen.
-(2) In Bezug auf diese Anordnungen gelten die Vorschriften des §. 192.
-(3) Die vorstehenden Bestimmungen haben auch Anwendung zu finden, wenn eine Partei erst während der mündlichen Streitverhandlung das Fehlen der inländischen Gerichtsbarkeit oder der sachlichen oder örtlichen Zuständigkeit, die Unzulässigkeit des Rechtsweges, die Streitanhängigkeit oder das Vorhandensein einer rechtskräftigen Entscheidung über den Klagsanspruch geltend macht (§ 240). Die Partei kann deshalb nicht die weitere Teilnahme an der Verhandlung zur Hauptsache verweigern.
-(4) Daß das Gericht nicht den §§ 7 bis 8 JN entsprechend besetzt oder ein nach der Geschäftsverteilung nicht dazu berufener Richter am Verfahren beteiligt ist, kann nicht mehr berücksichtigt werden, wenn sich beide Parteien in die mündliche Streitverhandlung oder in die im Abs. 1 vorgesehene Verhandlung eingelassen haben, ohne diesen Umstand geltend zu machen.
+(1) Die Partei, welche eine der in Abs. 2 oder in § 239 Abs. 3 Z 1 bezeichneten Einreden erhebt, ist nicht berechtigt, deshalb die Einlassung in die Verhandlung zur Hauptsache oder, wenn die Einreden erst während der mündlichen Streitverhandlung geltend gemacht werden, die weitere Teilnahme an der Verhandlung zur Hauptsache zu verweigern.
+(2) Daß das erkennende Gericht nicht vorschriftsmäßig besetzt ist (§ 477 Abs. 1 Z 2) kann nicht mehr berücksichtigt werden, wenn sich beide Parteien in die mündliche Streitverhandlung eingelassen haben, ohne diesen Umstand geltend zu machen.
 
 ## § 261
-<!-- {"label":"§ 261","id":"NOR40030241","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+<!-- {"label":"§ 261","id":"NOR40172760","since":"2015-08-04","amended_by":"BGBl. I Nr. 94/2015"} -->
 
-**§. 261.**
-(1) Über die wegen des Fehlens der inländischen Gerichtsbarkeit, wegen der Unzulässigkeit des Rechtsweges, wegen des Fehlens der sachlichen oder örtlichen Zuständigkeit, wegen der Streitanhängigkeit oder der Rechtskraft vorgebrachten Einreden oder Anträge ist nach vorgängiger mündlicher Verhandlung zu entscheiden. Die Entscheidung hat mittels Beschlusses zu erfolgen; wurde jedoch über diese Einreden und Anträge in Verbindung mit der Hauptsache verhandelt, so ist die Entscheidung, womit dieselben abgewiesen werden, nicht besonders auszufertigen, sondern in die über die Hauptsache ergehende Entscheidung aufzunehmen.
-(2) Wenn die Einrede oder der Antrag zwar bei der mündlichen Streitverhandlung, jedoch auf Grund abgesonderter Verhandlung verworfen wird, so kann der Senat nach Verkündung des Beschlusses auf Antrag oder von amtswegen anordnen, dass die Verhandlung zur Hauptsache sogleich aufgenommen werde. In diesem Falle ist die verkündete Entscheidung über die inländische Gerichtsbarkeit, die Zulässigkeit des Rechtsweges, die sachliche oder örtliche Zuständigkeit, die Streitanhängigkeit oder die Rechtskraft nicht besonders auszufertigen, sondern gleichfalls in die Entscheidung aufzunehmen, welche in der Hauptsache gefällt wird. Gegen die wegen Aufnahme der Verhandlung zur Hauptsache ergehende Anordnung ist ein Rechtsmittel nicht zulässig.
-(3) Sofern der Ausspruch über die inländische Gerichtsbarkeit, die Zulässigkeit des Rechtsweges, die sachliche oder örtliche Zuständigkeit, die Streitanhängigkeit oder die Rechtskraft in die über die Hauptsache ergehende Entscheidung aufgenommen wird, kann derselbe nur mittels des gegen die Entscheidung in der Hauptsache offen stehenden Rechtsmittels angefochten werden.
-(4) Wenn eine der obgedachten Einreden oder Anträge durch eine abgesonderte Entscheidung abgewiesen wird, ohne dass sogleich zur Verhandlung der Hauptsache übergegangen würde, kann jede Partei nach Rechtskraft des Beschlusses die Anberaumung einer Tagsatzung zur mündlichen Streitverhandlung in der Hauptsache beantragen.
-(5) Die vorstehenden Bestimmungen haben auch Anwendung zu finden, wenn der Senat die Frage der inländischen Gerichtsbarkeit, der Zulässigkeit des Rechtsweges, der Streitanhängigkeit oder der Rechtskraft einer über den Klagsanspruch ergangenen Entscheidung von Amts wegen aufwirft und zum Gegenstand der mündlichen Verhandlung macht.
-(6) Wenn der Beklagte das Fehlen der sachlichen oder örtlichen Zuständigkeit einwendet oder das Gericht seine Zuständigkeit von Amts wegen prüft, kann der Kläger den Antrag stellen, daß das Gericht für den Fall, daß es seine Unzuständigkeit ausspricht, die Klage an das vom Kläger namhaft gemachte Gericht überweise. Diesem Antrage hat das Gericht stattzugeben, wenn es das andere Gericht nicht für offenbar unzuständig erachtet. Die Überweisung ist mit dem Beschlusse über die Unzuständigkeit zu verbinden. Gegen diesen Beschluß ist mit Ausnahme der Entscheidung über die Kosten des Zuständigkeitsstreites ein Rechtsmittel nicht zulässig. Die Streitanhängigkeit wird durch diese Überweisung nicht aufgehoben. Die neue Verhandlung ist mit Benützung des über die erste Verhandlung aufgenommenen Verhandlungsprotokolles und aller sonstigen Prozeßakten durchzuführen und im Sinne des § 138 einzuleiten. Die Einrede des Fehlens der inländischen Gerichtsbarkeit oder der sachlichen oder örtlichen Zuständigkeit kann der Beklagte bei dieser Verhandlung nur erheben, bevor er sich in die Verhandlung über die Hauptsache einläßt (§ 104 JN), und nicht auf Gründe stützen, die mit seinen früheren Behauptungen in Widerspruch stehen.
+§ 261. (1) Über Einreden nach § 239 Abs. 3 Z 1 oder nach § 260 Abs. 2 hat das Gericht mit Beschluss zu entscheiden. Die Entscheidung kann in die über die Hauptsache ergehende Entscheidung aufgenommen werden.
+(2) Eine mündliche Verhandlung über die Einrede ist nur anzuberaumen, wenn das Gericht dies im einzelnen Fall für erforderlich hält.
+(3) Wird der Ausspruch über die Einrede in die über die Hauptsache ergehende Entscheidung aufgenommen, so kann er nur mittels des gegen die Entscheidung in der Hauptsache offen stehenden Rechtsmittels angefochten werden.
+(4) Verwirft das Gericht die Einrede mit abgesondertem Beschluss, ohne sogleich zur Verhandlung in der Hauptsache überzugehen, so hat es nach Rechtskraft des Beschlusses von Amts wegen eine Tagsatzung zur mündlichen Streitverhandlung in der Hauptsache anzuberaumen.
+(5) Die vorstehenden Absätze sind auch anzuwenden, wenn das Gericht Fragen des Vorliegens von Prozessvoraussetzungen nach Streitanhängigkeit von Amts wegen aufwirft und zum Gegenstand der Erörterung macht.
+(6) Wenn der Beklagte das Fehlen der sachlichen oder örtlichen Zuständigkeit einwendet oder das Gericht seine Zuständigkeit von Amts wegen prüft, kann der Kläger den Antrag stellen, dass das Gericht für den Fall, dass es seine Unzuständigkeit ausspricht, die Klage an das vom Kläger namhaft gemachte Gericht überweise. Diesem Antrag hat das Gericht stattzugeben, wenn es das andere Gericht nicht für offenbar unzuständig erachtet. Die Überweisung ist mit dem Beschluss über die Unzuständigkeit zu verbinden. Gegen diesen Beschluss ist mit Ausnahme der Entscheidung über die Kosten des Zuständigkeitsstreites ein Rechtsmittel nicht zulässig. Die Streitanhängigkeit wird durch diese Überweisung nicht aufgehoben. Die neue Verhandlung ist mit Benützung des über die erste Verhandlung aufgenommenen Verhandlungsprotokolls und aller sonstigen Prozessakten durchzuführen und im Sinne des § 138 einzuleiten. Die Einrede des Fehlens der inländischen Gerichtsbarkeit oder der sachlichen oder örtlichen Zuständigkeit kann der Beklagte bei dieser Verhandlung nur erheben, bevor er sich in die Verhandlung zur Hauptsache einlässt (§ 104 JN), und nicht auf Gründe stützen, die mit seinen früheren Behauptungen in Widerspruch stehen.
 
 ## § 265
 <!-- {"label":"§ 265","id":"NOR12020400","since":"1898-01-01"} -->
@@ -3430,7 +3427,7 @@ Die Berufungsschrift muss nebst den allgemeinen Erfordernissen eines vorbereiten
 § 470. Nach dem Einlangen der Berufungsakten beim Berufungsgericht hat der mit den Verrichtungen eines Vorsitzenden des Berufungssenates betraute Richter die Berufungsakten zu prüfen.
 
 ## § 471
-<!-- {"label":"§ 471","id":"NOR12039813","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 471","id":"NOR40172761","since":"2015-08-04","amended_by":"BGBl. I Nr. 94/2015"} -->
 
 **§. 471.**
 Auf Grund dieser Prüfung ist die Berufung, ohne dass zunächst eine Tagsatzung zur mündlichen Verhandlung anberaumt würde, vor den Berufungssenat zu bringen:
@@ -3439,7 +3436,7 @@ Auf Grund dieser Prüfung ist die Berufung, ohne dass zunächst eine Tagsatzung 
 - 3. wenn in der Berufungsschrift das Urtheil nicht angegeben ist, wider welches Berufung erhoben wird, wenn die Berufungsschrift keinen oder keinen bestimmten Berufungsantrag enthält, oder wenn die Berufungsgründe weder ausdrücklich noch durch deutliche Hinweisung einzeln angeführt sind;
 - 4. wenn sich die Berufung gegen ein wegen Säumnis einer Partei gefälltes Urtheil darauf gründet, daß eine Versäumung nicht vorliege;
 - 5. wenn das Urtheil oder das der Urtheilsfällung vorangegangene Verfahren als nichtig angefochten wird;
-- 6. wenn der in das Urteil aufgenommene Ausspruch über die Einrede des Fehlens der inländischen Gerichtsbarkeit oder der sachlichen oder örtlichen Zuständigkeit, über die Unzulässigkeit des Rechtsweges, die Streitanhängigkeit oder die Rechtskraft angefochten wird;
+- 6. wenn der in das Urteil aufgenommene Ausspruch über die Einreden nach § 239 Abs. 3 Z 1 angefochten wird;
 - 7. wenn der mit der Prüfung der Berufungsacten betraute Richter der Ansicht ist, dass das Urtheil oder das demselben vorangegangene Verfahren an einer vom Berufungswerber nicht geltend gemachten Nichtigkeit leide.
 
 ## § 472
