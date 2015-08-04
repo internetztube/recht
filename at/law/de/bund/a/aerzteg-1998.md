@@ -935,13 +935,19 @@ eines entsprechenden Versicherungsvertrags nachzuweisen. Die Versicherer sind ve
 (2) Für den Fall des Bestehens einer Haftpflichtversicherung begründet die Mitwirkung des ersatzpflichtigen Versicherungsnehmers an der objektiven Sachverhaltsfeststellung keine Obliegenheitsverletzung, die zur Leistungsfreiheit des Versicherers führt.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40170091","since":"2015-07-01","amended_by":"BGBl. I Nr. 56/2015"} -->
+<!-- {"label":"§ 59","id":"NOR40172730","since":"2015-08-04","amended_by":"BGBl. I Nr. 90/2015"} -->
 
 **Erlöschen und Ruhen der Berechtigung zur Berufsausübung, Streichung aus der Ärzteliste**
 § 59. (1) Die Berechtigung zur Ausübung des ärztlichen Berufes erlischt:
 - 1. durch den Wegfall einer für die ärztliche Berufsausübung erforderlichen Voraussetzung,
 - 2. wenn hervorkommt, daß eine für die Eintragung in die Ärzteliste erforderliche Voraussetzung schon ursprünglich nicht bestanden hat,
-- 3. auf Grund einer länger als sechs Monate dauernden Einstellung der Berufsausübung, wobei eine krankheitsbedingte Nichtausübung keine Einstellung der Berufsausübung darstellt,
+- 3. auf Grund einer länger als sechs Monate dauernden Einstellung der Berufsausübung, wobei
+  - a) eine krankheitsbedingte Nichtausübung,
+  - b) ein Beschäftigungsverbot gemäß Mutterschutzgesetz 1979 (MSchG), BGBl. Nr. 221/1979,
+  - c) eine Karenz gemäß MSchG, Väter-Karenzgesetz (VKG), BGBl. Nr. 651/1989, oder anderer gleichartiger landes- oder bundesgesetzlicher Vorschriften,
+  - d) Zeiten, in denen Leistungen gemäß Kinderbetreuungsgeldgesetz (KBGG), BGBl. I Nr. 103/2002, bezogen werden sowie
+  - e) auslandsbedingte Studienaufenthalte für die Dauer von maximal einem Jahr, in begründeten Ausnahmefällen von maximal zwei Jahren,
+keine Einstellung der Berufsausübung darstellen.
 - 4. auf Grund eines Disziplinarerkenntnisses, mit dem die Berufsausübung befristet untersagt worden ist,
 - 5. auf Grund eines Disziplinarerkenntnisses, mit dem die Streichung aus der Ärzteliste ausgesprochen worden ist, oder
 - 6. auf Grund eines Verzichtes auf die Berufsausübung.
