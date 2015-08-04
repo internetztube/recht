@@ -72,12 +72,12 @@ Die Feststellung über den Entfall von Einstufungsprüfungen trifft der das betr
 (4) Abs. 2 zweiter Satz und Abs. 3 gelten nicht für Privatschulen, für deren Personalaufwand der Bund keinen Beitrag leistet.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40119681","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
+<!-- {"label":"§ 7","id":"NOR40173230","since":"2015-08-04","amended_by":"BGBl. I Nr. 97/2015"} -->
 
 **Aufnahmsverfahren**
 § 7. (1) Für die Aufnahme hat der Schulleiter eine Frist zur Anmeldung festzulegen und für jedes Halbjahr in geeigneter Weise bekanntzumachen. Eine Aufnahme von nach der Frist angemeldeten Studierenden ist zulässig, wenn dadurch keine zusätzlichen Raum-, Ausstattungs- oder Personalaufwendungen verursacht werden.
 (2) Über die Aufnahme der angemeldeten Aufnahmsbewerber hat der Schulleiter zu entscheiden. Die Aufnahme ist durch Anschlag an der Amtstafel der Schule oder in anderer geeigneter Weise bekanntzumachen. Der Schulgemeinschaftsausschuß hat für den Fall, daß nicht alle Aufnahmsbewerber aufgenommen werden können, für alle Studierende in gleicher Weise geltende Aufnahmekriterien festzulegen. Die Ablehnung der Aufnahme darf nur nach diesen Kriterien erfolgen und ist dem Aufnahmsbewerber schriftlich unter Angabe der Gründe mitzuteilen.
-(3) Abweichend von Abs. 1 erfolgt die Aufnahme in das Realgymnasium für Berufstätige an der Theresianischen Militärakademie durch Zuweisung eines Studienplatzes durch den Schulerhalter. Die Zuweisung ist nur dann rechtswirksam, wenn der Aufnahmsbewerber die gesetzlichen Aufnahmsvoraussetzungen erfüllt.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 97/2015)
 (4) Die vorstehenden Absätze gelten nicht für Privatschulen. Die Aufnahme in eine Privatschule erfolgt durch einen Vertrag des bürgerlichen Rechts zwischen dem Studierenden und dem Privatschulerhalter. Wird jedoch ein Aufnahmsbewerber trotz Nichterfüllung der schulrechtlichen Aufnahmsvoraussetzungen aufgenommen, so ist der Aufnahmevertrag rechtsunwirksam.
 
 ## § 8
@@ -115,13 +115,13 @@ Die Feststellung über den Entfall von Einstufungsprüfungen trifft der das betr
 (3) Die Lehrfächerverteilung ist der zuständigen Schulbehörde zur Kenntnis zu bringen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40119684","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
+<!-- {"label":"§ 12","id":"NOR40173231","since":"2015-08-04","amended_by":"BGBl. I Nr. 97/2015"} -->
 
 **Stundenplan, individuelle Modulwahl**
 § 12. (1) Der Schulleiter hat einen Plan über die Aufteilung der in den jeweiligen Semestern lehrplanmäßig vorgesehenen Unterrichtsgegenstände auf die einzelnen Unterrichtsstunden zu erstellen und in geeigneter Weise kundzumachen (Stundenplan).
 (2) Die Studierenden sowie Aufnahmsbewerber können binnen einer vom Schulleiter festzulegenden Frist vom Lehrplan des betreffenden Semesters abweichende Module wählen, wenn diese im betreffenden Halbjahr geführt werden (individuelle Modulwahl). Der Schulleiter hat weiters festzulegen, ob oder welche Module der Ausbildung erfolgreich abgeschlossen sein müssen, um ein Modul unter Abweichung vom Lehrplan rechtsgültig wählen und besuchen zu können. Individuelle Modulwahlen sind bei der Modulbildung (§ 11) zu berücksichtigen.
 (3) Der Schulleiter hat, wenn dies aus didaktischen oder anderen wichtigen Gründen (zB bei Verhinderung des Lehrers) erforderlich ist, vorübergehende Änderungen des Stundenplanes (Stundentausch, Fachsupplierung, Entfall von Unterrichtsstunden) anzuordnen. Die Studierenden sind von jeder Änderung des Stundenplanes rechtzeitig in Kenntnis zu setzen.
-(4) Am Realgymnasium für Berufstätige an der Theresianischen Militärakademie findet Abs. 2 nicht Anwendung.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 97/2015)
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40136190","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
@@ -147,11 +147,11 @@ Eine Befreiung gemäß Z 1 ist nur zulässig, wenn die Bildungsziele einschließ
 (2) Sofern ein Förderunterricht vorgesehen ist, können sich Studierende nach Feststellung der Förderungsbedüftigkeit durch den das betreffende Modul unterrichtenden Lehrer zur Teilnahme am Förderunterricht anmelden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40136191","since":"2012-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
+<!-- {"label":"§ 15","id":"NOR40173232","since":"2015-08-04","amended_by":"BGBl. I Nr. 97/2015"} -->
 
 **Schulveranstaltungen**
 § 15. (1) Schulveranstaltungen dienen der Ergänzung des lehrplanmäßigen Unterrichtes durch unmittelbaren und anschaulichen Kontakt zum beruflichen, wirtschaftlichen, gesellschaftlichen und kulturellen Leben, durch die Förderung der musischen Anlagen der Studierenden und durch die körperliche Ertüchtigung.
-(2) Für die Durchführung von Schulveranstaltungen stehen fünf Tage pro Halbjahr, am Realgymnasium für Berufstätige an der Theresianischen Militärakademie jedoch zehn Tage pro Halbjahr zur Verfügung, welche nach der Anzahl der Halbjahre zusammengefasst und während der gesamten Ausbildung beliebig konsumiert werden können.
+(2) Für die Durchführung von Schulveranstaltungen stehen fünf Tage pro Halbjahr zur Verfügung, welche nach der Anzahl der Halbjahre zusammengefasst und während der gesamten Ausbildung beliebig konsumiert werden können.
 (3) Die näheren Festlegungen (Art, Dauer, Durchführungsbestimmungen, Entscheidungskompetenzen) werden durch den Schulgemeinschaftsausschuß getroffen. Hiebei ist auf die Gewährleistung der Sicherheit der Studierenden und auf eine allfällige Berufstätigkeit der Studierenden Bedacht zu nehmen.
 (4) An Schulveranstaltungen können auch andere geeignete Begleitpersonen, die nicht in einem Dienstverhältnis zum Bund stehen, teilnehmen.
 (5) Schulveranstaltungen dürfen nicht durchgeführt werden, wenn
@@ -245,10 +245,10 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 (4) Die Verständigungen gemäß Abs. 1 bis 3 haben ausschließlich Informationscharakter.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40119694","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
+<!-- {"label":"§ 23","id":"NOR40173233","since":"2015-08-04","amended_by":"BGBl. I Nr. 97/2015"} -->
 
 **Kolloquien**
-§ 23. (1) Jeder Studierende, der in einem oder in mehreren Modulen nicht oder mit „Nicht genügend“ beurteilt wurde, ist berechtigt, in diesen Pflichtgegenständen außerhalb des lehrplanmäßigen Unterrichtes ein Kolloquium abzulegen.
+§ 23. (1) Jeder Studierende, der in einem oder in mehreren Modulen nicht oder mit „Nicht genügend“ beurteilt wurde, ist berechtigt, in diesen Modulen außerhalb des lehrplanmäßigen Unterrichtes ein Kolloquium abzulegen.
 (2) Prüfer ist der das Modul zuletzt unterrichtende Lehrer oder im Verhinderungsfall ein vom Schulleiter (bei Abteilungsgliederung an berufsbildenden Schulen vom Abteilungsvorstand) zu bestellender fachkundiger Lehrer.
 (3) Die Prüfungstermine für Kolloquien sind auf Antrag des Studierenden vom Prüfer anzuberaumen. Einem Terminwunsch ist nach Möglichkeit zu entsprechen.
 (4) Die Aufgabenstellungen sowie die Prüfungsformen sind durch den Prüfer (die Prüfer) festzusetzen, wobei die Form der schriftlichen Prüfung neben der mündlichen Prüfung nur im Fall lehrplanmäßig vorgesehener Schularbeiten zulässig ist.
@@ -291,13 +291,12 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 (3) § 24 Abs. 2 Z 1 bis 3 und 9 sowie Abs. 4 finden Anwendung.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40136193","since":"2012-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
+<!-- {"label":"§ 26","id":"NOR40173234","since":"2015-08-04","amended_by":"BGBl. I Nr. 97/2015"} -->
 
 **6. ABSCHNITT**
 **Aufsteigen, Erfolgreicher Abschluss, Wiederholen, Anrechnungen**
 **Aufsteigen**
-§ 26. (1) Ein Studierender ist zum Aufsteigen in das nächste Semester berechtigt. Am Realgymnasium für Berufstätige an der Theresianischen Militärakademie ist ein Studierender nicht zum Aufsteigen berechtigt, wenn er über Pflichtgegenstände, in denen er im unmittelbar vorangegangenen Semester nicht oder mit „Nicht genügend“ beurteilt worden ist, keinen positiven Abschluss eines Kolloquiums nachweisen kann oder in mehr als drei Pflichtgegenständen nicht oder mit „Nicht genügend“ beurteilt wurde.
-(2) Über die Nichtberechtigung zum Aufsteigen hat der Schulleiter schriftlich zu entscheiden.
+§ 26. Ein Studierender oder eine Studierende ist zum Aufsteigen in das nächste Semester berechtigt.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40119698","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
@@ -307,12 +306,12 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 (2) Wenn ein Studierender an einer berufsbildenden mittleren oder höheren Schule im praktischen Unterricht oder an einer Bildungsanstalt für Kindergartenpädagogik oder für Sozialpädagogik in Kindergarten-, Hort- oder Heimpraxis oder Leibeserziehung oder Bewegungserziehung; Bewegung und Sport mehr als das Vierfache der wöchentlichen Stundenzahl eines Moduls ohne eigenes Verschulden versäumt, ist ihm Gelegenheit zu geben, die in diesem Modul geforderten Kenntnisse und Fertigkeiten durch ein Kolloquium nachzuweisen, sofern er die Versäumnisse durch eine facheinschlägige praktische Tätigkeit nachgeholt hat. Bei Versäumnis des Unterrichtes im genannten Ausmaß oder bei Nichtablegen des Kolloquiums ist der Studierende in diesem Modul nicht zu beurteilen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40136194","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
+<!-- {"label":"§ 28","id":"NOR40173235","since":"2015-08-04","amended_by":"BGBl. I Nr. 97/2015"} -->
 
 **Wiederholen**
 § 28. (1) Ein nicht erfolgreich abgeschlossenes Modul darf auf Antrag höchstens ein Mal in einem weiteren Halbjahr besucht werden. Werden die Leistungen in diesem Modul nach dessen Wiederholung nicht oder mit „Nicht genügend“ beurteilt, so entfällt die zweite Wiederholungsmöglichkeit eines allenfalls negativ beurteilten Kolloquiums.
 (2) In besonders berücksichtigungswürdigen Fällen kann der Schulleiter eine weitere Wiederholung eines gemäß Abs. 1 besuchten und nicht erfolgreich abgeschlossenen Moduls bewilligen. Werden die Leistungen in diesem Modul abermals nicht oder mit „Nicht genügend“ beurteilt, so entfallen sämtliche Wiederholungsmöglichkeiten eines allenfalls negativ beurteilten Kolloquiums.
-(3) Am Realgymnasium für Berufstätige an der Theresianischen Militärakademie ist ein Studierender, der in einem Modul nicht oder mit „Nicht genügend” beurteilt wurde, zum höchstens zweimaligen Wiederholen des betreffenden Semesters oder des nicht oder mit „Nicht genügend” beurteilten Moduls berechtigt. Eine dritte Wiederholung kann auf Ansuchen des Studierenden vom Schulleiter bei Vorliegen wichtiger Gründe bewilligt werden. Wenn das betreffende Modul im folgenden Halbjahr nicht geführt wird, dann ist der Studierende berechtigt, das unmittelbar vorangegangene Semester freiwillig zu wiederholen, sofern dadurch zusätzliche Raum-, Ausstattungs- und Personalressourcen nicht erforderlich werden.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 97/2015)
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40136195","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
@@ -329,7 +328,7 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 § 31. Die Höchstdauer des Schulbesuches beträgt das Zweifache der vorgesehenen Ausbildungsdauer.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40119701","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
+<!-- {"label":"§ 32","id":"NOR40173236","since":"2015-08-04","amended_by":"BGBl. I Nr. 97/2015"} -->
 
 **Beendigung des Schulbesuches**
 § 32. (1) Die Eigenschaft als Studierender einer Ausbildung endet:
@@ -341,7 +340,7 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 - 6. bei Fernbleiben vom Unterricht mit dem ungenützten Ablauf der zweiwöchigen Frist seit der Zustellung der schriftlichen Aufforderung gemäß § 45, sofern diese nicht aus rücksichtswürdigen Gründen unterblieben ist oder
 - 7. mit dem Eintritt der Rechtskraft eines Ausschlusses (§ 46 Abs. 1).
 (2) Der Zeitpunkt der Beendigung des Schulbesuches ist dem Studierenden mittels schriftlicher Entscheidung nachweislich mitzuteilen und auf dem Zeugnis (§ 24) bzw. auf der Schulbesuchsbestätigung (§ 25) ersichtlich zu machen.
-(3) Am Realgymnasium für Berufstätige an der Theresianischen Militärakademie endet die Eigenschaft als Studierender bei Entzug des Studienplatzes durch den Schulerhalter.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 97/2015)
 (4) Auf Privatschulen finden die vorstehenden Absätze mit der Maßgabe Anwendung, daß der Privatschulerhalter darüber hinausgehende Gründe für die Beendigung des Schulbesuches anläßlich der Aufnahme vereinbaren kann, soweit dadurch nicht § 4 Abs. 3 des Schulorganisationsgesetzes berührt wird.
 
 ## § 33
@@ -461,12 +460,6 @@ Z 1 findet nicht Anwendung, wenn die Klausurprüfung wegen vorgetäuschter Leist
 (2) Personen, die eine Reifeprüfung, eine Reife- und Diplomprüfung oder eine Reife- und Befähigungsprüfung einer höheren Schule bereits erfolgreich abgelegt haben, sind auf ihr Ansuchen vom Schulleiter einer in Betracht kommenden höheren Schule zur Ablegung von Zusatzprüfungen zur Reifeprüfung zuzulassen. Eine solche Zusatzprüfung kann auch außerhalb der Termine für die abschließende Prüfung der betreffenden Schule stattfinden.
 (3) Die §§ 34 bis 40 finden auf die Zusatzprüfungen zur Reifeprüfung sinngemäß Anwendung.
 
-## § 41a
-<!-- {"label":"§ 41a","id":"NOR40136199","since":"2012-09-01"} -->
-
-**Schulversuche zur teilzentralen standardisierten Reifeprüfung**
-§ 41a. An von diesem Bundesgesetz umfassten mittleren und höheren Schulen (einschließlich deren Sonderformen), welche mit einer abschließenden Prüfung beendet werden, sind ab dem Schuljahr 2012/13 unter sinngemäßer Anwendung des Abschnittes 8 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986 in der Fassung der Bundesgesetze BGBl. I Nr. 52/2010 und BGBl. I Nr. 9/2012, neue Formen der Reifeprüfung, der Reife- und Diplomprüfung, der Diplomprüfung und der Abschlussprüfung zu erproben. Auf solche Schulversuche findet § 7 des Schulorganisationsgesetzes mit der Maßgabe Anwendung, dass keine zahlenmäßige Beschränkung besteht.
-
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40136196","since":"2012-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
 
@@ -518,10 +511,10 @@ abzulegen.
 § 45. Wenn ein Studierender länger als zwei Wochen ununterbrochen dem gesamten Unterricht in den Sozialphasen fernbleibt, ohne sein Fernbleiben zu begründen, ist er schriftlich aufzufordern, innerhalb von zwei Wochen sein Fernbleiben zu rechtfertigen und eine Erklärung darüber abzugeben, ob er Studierender der Schule bleiben will.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40150785","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 46","id":"NOR40173246","since":"2015-08-04","amended_by":"BGBl. I Nr. 97/2015"} -->
 
 **Ausschluß von der Schule**
-§ 46. (1) Wenn ein Studierender durch schuldhaftes Fehlverhalten seine Pflichten (§ 43) in schwerwiegender Weise verletzt oder wenn das Verhalten des Studierenden eine dauernde Gefährdung der Sittlichkeit, der körperlichen Sicherheit oder des Eigentums von anderen Studierenden oder von an der Schule tätigen Lehrern oder sonstigen Bediensteten darstellt, ist der Studierende von der Schule auszuschließen. Bei Vorliegen der Voraussetzungen für einen Ausschluß aus der Schule hat die Schulkonferenz (Abteilungskonferenz) einen Antrag auf Ausschluß des Studierenden an die zuständigen Schulbehörde zu stellen. Vor der Antragstellung ist dem Studierenden Gelegenheit zur Rechtfertigung zu geben. Bei Gefahr im Verzug hat der Schulleiter die Suspendierung des Studierenden vom weiteren Schulbesuch auszusprechen.
+§ 46. (1) Wenn ein Studierender durch schuldhaftes Fehlverhalten seine Pflichten (§ 43) in schwerwiegender Weise verletzt oder wenn das Verhalten des Studierenden eine dauernde Gefährdung der Sittlichkeit, der körperlichen Sicherheit oder des Eigentums von anderen Studierenden oder von an der Schule tätigen Lehrern oder sonstigen Bediensteten darstellt, ist der Studierende von der Schule auszuschließen. Bei Vorliegen der Voraussetzungen für einen Ausschluß aus der Schule hat die Schulkonferenz (Abteilungskonferenz) einen Antrag auf Ausschluß des Studierenden an die zuständige Schulbehörde zu stellen. Vor der Antragstellung ist dem Studierenden Gelegenheit zur Rechtfertigung zu geben. Bei Gefahr im Verzug hat der Schulleiter die Suspendierung des Studierenden vom weiteren Schulbesuch auszusprechen.
 (2) Die Zulassung zu einer Externistenprüfung (§ 42) wird vom Ausschluß von der Schule nicht berührt.
 (3) Der Ausschluß ist von der zuständigen Schulbehörde, die ihn rechtskräftig ausgesprochen hat, auf Antrag des Studierenden einzuschränken oder aufzuheben, wenn und soweit die Gründe für seine Verhängung weggefallen sind oder der mit der Verhängung angestrebte Sicherungszweck auf andere Weise erreicht werden kann.
 
@@ -715,7 +708,7 @@ abzulegen.
 (2) Die Bestimmungen des Religionsunterrichtsgesetzes bleiben unberührt.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40150794","since":"2013-05-24","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 69","id":"NOR40173247","since":"2015-08-04","amended_by":"BGBl. I Nr. 97/2015"} -->
 
 **Inkrafttreten**
 § 69. (1) Dieses Bundesgesetz tritt mit 1. März 1997 in Kraft.
@@ -731,9 +724,15 @@ abzulegen.
 - 1. § 5 Abs. 1 Z 3, § 13 Abs. 5 Z 2, § 28 Abs. 3 sowie § 30 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
 - 2. der Titel (samt Kurztitel und Abkürzung), das Inhaltsverzeichnis, § 1 samt Überschrift, § 2 samt Überschrift, § 15 Abs. 3, § 18 Abs. 1, § 26 Abs. 1, § 30 sowie § 41a samt Überschrift, § 42 Abs. 1 sowie § 44 Abs. 1 treten mit 1. September 2012 in Kraft.
 (8) § 17 Abs. 3, § 37 Abs. 2 Z 1 und 4 sowie Abs. 6 Z 1, § 57 Abs. 6, § 61 Abs. 4 Z 6, § 62 Abs. 1 erster Satz und Abs. 3 erster Satz, § 63 Abs. 1 zweiter Satz, § 63 Abs. 4, § 65, § 11 Abs. 3, § 34 Abs. 1, § 37 Abs. 2 Z 3, § 46 Abs. 1 und 3, § 58 Abs. 7, § 59 Abs. 3, § 63 Abs. 1 dritter Satz, § 61 Abs. 1 und 3, die Überschrift des § 62, § 62 Abs. 1, 2, 3 und 4, § 63 Abs. 3, 4 und 5 und § 64 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2013 treten mit 1. Jänner 2014 in Kraft.
+(9) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 97/2015 geänderten oder eingefügten Bestimmungen und das Außerkrafttreten der durch dieses Bundesgesetz entfallenen Bestimmungen sowie für den Übergang zur neuen Rechtslage gilt Folgendes:
+- 1. § 15 Abs. 2, § 23 Abs. 1, § 26 samt Überschrift, § 46 Abs. 1, und § 70 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig treten § 7 Abs. 3, § 12 Abs. 4, § 28 Abs. 3 und § 32 Abs. 3 außer Kraft;
+- 2. §§ 33 bis 41 samt Überschriften treten mit 1. September 2015 in Kraft und finden abweichend von diesem Zeitpunkt
+  - a) auf abschließende Prüfungen mit Haupttermin ab 2017 jedoch
+  - b) nach Maßgabe einer auf die Kompetenzorientierung der Lehrpläne der betreffenden Schule (Schulart, Schulform) abstellenden und gemäß § 66 kundzumachenden Verordnung des zuständigen Regierungsmitglieds auf abschließende Prüfungen mit einem späteren Haupttermin
+Anwendung. Mit Zustimmung des Schulgemeinschaftsausschusses können die Bestimmungen der §§ 33 bis 41 über die abschließende Prüfung zur Gänze oder – auch im Anwendungsfall der lit. b – hinsichtlich einzelner Prüfungsgebiete bereits ab dem Schuljahr 2015/16 zur Anwendung gelangen. Eine solche Zustimmungserklärung ist bis spätestens Ende September des betreffenden Schuljahres der zuständigen Schulbehörde gegenüber vorzulegen, welche die vorgezogene Anwendung der für die Durchführung der abschließenden Prüfung relevanten Bestimmungen gemäß § 66 kundzumachen hat. Die §§ 33 bis 41 in der Fassung vor der Novelle BGBl. I Nr. 97/2015 finden auf abschließende Prüfungen bis zum Wirksamwerden der korrespondierenden Bestimmungen sowie auf die Wiederholung von solchen abschließenden Prüfungen auch über den Zeitpunkt dieses Wirksamwerdens hinaus weiterhin Anwendung.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40119720","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
+<!-- {"label":"§ 70","id":"NOR40173248","since":"2015-08-04","amended_by":"BGBl. I Nr. 97/2015"} -->
 
 **Vollziehung**
-§ 70. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 67 der Bundesminister für Finanzen, hinsichtlich des § 52 der Bundesminister für Unterricht, Kunst und Kultur im Einvernehmen mit dem Bundesminister für Finanzen, im übrigen der Bundesminister für Unterricht, Kunst und Kultur betraut.
+§ 70. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 67 der Bundesminister für Finanzen, hinsichtlich des § 52 der Bundesminister für Bildung und Frauen im Einvernehmen mit dem Bundesminister für Finanzen, im übrigen der Bundesminister für Bildung und Frauen betraut.
