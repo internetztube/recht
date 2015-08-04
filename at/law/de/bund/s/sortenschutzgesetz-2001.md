@@ -312,7 +312,7 @@ Der Sortenschutzinhaber ist in diesen Fällen vom Bundesamt für Ernährungssich
 (3) Auf die Senatszusammensetzung im Verfahren gemäß Abs. 1 Z 1 und 2 ist das Patentgesetz 1970 mit der Maßgabe anzuwenden, dass jedem Senat der Nichtigkeitsabteilung ein Mitglied anzugehören hat, das vom Bundesminister für Verkehr, Innovation und Technologie auf Vorschlag des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ernannt worden ist. Es dürfen nur Personen ernannt werden, die in Angelegenheiten des Sortenschutzes fachkundig sind. Auf die Senatszusammensetzung in den Rechtsmittelinstanzen ist § 146 Abs. 3 Patentgesetz 1970 anzuwenden. Auf die Senatszusammensetzung im Verfahren gemäß Abs. 1 Z 3 ist das Markenschutzgesetz 1970 anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40033407","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
+<!-- {"label":"§ 21","id":"NOR40173095","since":"2015-08-04","amended_by":"BGBl. I Nr. 93/2015"} -->
 
 **Sorten- und Saatgutblatt**
 § 21. (1) Das Bundesamt für Ernährungssicherheit hat ein mindestens vierteljährlich erscheinendes Sorten- und Saatgutblatt herauszugeben.
@@ -329,7 +329,8 @@ Der Sortenschutzinhaber ist in diesen Fällen vom Bundesamt für Ernährungssich
   - b) internationale Entwicklungen im Rahmen der UPOV,
   - c) relevantes Gemeinschaftsrecht,
   - d) Entscheidungen von Gerichten und Verwaltungsbehörden,
-  - e) sonstige Angelegenheiten von allgemeinem Interesse, die das Sorten- und Saatgutwesen betreffen.
+  - e) sonstige Angelegenheiten von allgemeinem Interesse, die das Sorten- und Saatgutwesen betreffen,
+- 9. eine Liste der in der EU zugelassenen Sorten, die genetisch veränderte Organismen enthalten, welche für den Anbau in Österreich nicht zugelassen oder nicht zulässig sind.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40152783","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
