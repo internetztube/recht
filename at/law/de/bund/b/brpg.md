@@ -178,7 +178,7 @@ Der zuständige Bundesminister kann, wenn es im Hinblick auf die Gleichwertigkei
 § 11c. Prüfungskandidaten, die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 32/2011 bereits zur Berufsreifeprüfung zugelassen wurden, sind hinsichtlich des § 3 Abs. 1a berechtigt, die Berufsreifeprüfung nach der zum Zeitpunkt der Zulassung geltenden Rechtslage zu absolvieren oder im Wege über den Vorsitzenden der zulassenden Prüfungskommission eine neuerliche Zulassung nach Maßgabe der Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2011 zu begehren. Zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 32/2011 noch nicht zugelassene Prüfungskandidaten sind berechtigt, bis zum Ablauf des 31. Dezember 2011 den Antrag zu stellen, die Berufsreifeprüfung nach der am 1. Jänner 2011 geltenden Rechtslage zu absolvieren.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40150796","since":"2013-05-24","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 12","id":"NOR40173185","since":"2015-08-04","amended_by":"BGBl. I Nr. 97/2015"} -->
 
 **Inkrafttreten**
 § 12. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
@@ -189,11 +189,12 @@ Der zuständige Bundesminister kann, wenn es im Hinblick auf die Gleichwertigkei
 (6) § 1 Abs. 1 Z 10 und § 8 Abs. 1 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2010 treten mit 1. September 2010 in Kraft.
 (7) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2011 treten wie folgt in Kraft:
 - 1. § 1 Abs. 1 Z 10 bis 13, § 1 Abs. 2, § 8 Abs. 1 und 1a, § 8b Abs. 2, § 11 Abs. 1 sowie § 11c treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
-- 2. § 6 Abs. 1 sowie § 8a Abs. 3, 4, 4a und 4b treten mit 1. April 2016 in Kraft,
+- 2. § 6 Abs. 1 sowie § 8a Abs. 3, 4, 4a und 4b treten mit 1. April 2017 in Kraft,
 - 3. § 3 Abs. 1a tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
 (8) § 8 Abs. 1a und § 8b Abs. 2 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2012 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. § 1 Abs. 1 Z 10 in der genannten Fassung tritt mit 1. September 2013 in Kraft.
 (9) § 1 Abs. 1 Z 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2012 tritt mit 1. Jänner 2013 in Kraft.
 (10) Der Titel sowie § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2013 treten mit 1. Jänner 2014 in Kraft.
+(11) § 3 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2015 tritt mit 1. April 2017 in Kraft. § 1 Abs. 1 Z 1, 2, 6, 7 und 8, § 7 Abs. 4 sowie § 8a Abs. 5 in der genannten Fassung treten mit 1. September 2015 in Kraft; § 7 Abs. 4 und § 8a Abs. 5 gelten für Prüfungen, die ab diesem Zeitpunkt abgelegt wurden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40119275","since":"2010-07-16","amended_by":"BGBl. I Nr. 45/2010"} -->
