@@ -62,19 +62,19 @@ language_status: "official"
 - 5. den Verbrauch der natürlichen Ressourcen Wasser, Luft oder Boden in aggregierter oder statistisch dargestellter Form.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40062556","since":"2005-02-14","amended_by":"BGBl. I Nr. 6/2005"} -->
+<!-- {"label":"§ 5","id":"NOR40173087","since":"2015-08-04","amended_by":"BGBl. I Nr. 95/2015"} -->
 
 **Mitteilungspflicht**
-§ 5. (1) Das Begehren auf Mitteilung von Umweltinformationen kann schriftlich oder soweit es der Natur der Sache nach tunlich erscheint, mündlich gestellt werden. Dies kann in jeder technischen Form geschehen, die die informationspflichtige Stelle zu empfangen in der Lage ist. Geht aus einem angebrachten Begehren der Inhalt oder der Umfang der gewünschten Mitteilung nicht ausreichend klar hervor, so ist dem/der Informationssuchenden innerhalb einer zwei Wochen nicht übersteigenden Frist eine schriftliche Präzisierung des Ansuchens aufzutragen. Der/Die Informationssuchende ist dabei zu unterstützen.
+§ 5. (1) Das Begehren auf Mitteilung von Umweltinformationen kann schriftlich oder soweit es der Natur der Sache nach tunlich erscheint, mündlich gestellt werden. Dies kann in jeder technischen Form geschehen, die die informationspflichtige Stelle zu empfangen in der Lage ist. Geht aus einem angebrachten Begehren der Inhalt oder der Umfang der gewünschten Mitteilung nicht ausreichend klar hervor, so ist dem/der Informationssuchenden innerhalb einer zwei Wochen nicht übersteigenden Frist eine schriftliche Präzisierung des Ansuchens aufzutragen. Der/Die Informationssuchende ist dabei zu unterstützen. Bei Entsprechung dieses Präzisierungsauftrags gilt das Begehren als an dem Tag des Einlangens des präzisierten Ansuchens bei der informationspflichtigen Stelle eingebracht.
 (2) Wird das Begehren an eine informationspflichtige Stelle gerichtet, die nicht über die Umweltinformationen verfügt, so hat sie es – falls ihr bekannt ist, dass eine andere informationspflichtige Stelle über die Informationen verfügt – möglichst rasch an diese weiterzuleiten oder den/die Informationssuchende/n auf andere ihr bekannte informationspflichtige Stellen hinzuweisen, die über diese Informationen verfügen könnten, sofern dies sachlich geboten ist oder im Interesse des/der Informationssuchenden liegt. Der/Die Informationssuchende ist von der Weiterleitung seines/ihres Begehrens jedenfalls zu verständigen.
 (3) Die informationspflichtigen Stellen haben Umweltinformationen unter Bedachtnahme auf die Mitteilungsschranken und Ablehnungsgründe (§ 6) sowie in möglichst aktueller, exakter, vergleichbarer und allgemein verständlicher Form mitzuteilen. Auf Antrag teilen die informationspflichtigen Stellen dem/der Informationssuchenden mit, wo – sofern verfügbar – Informationen über die zur Erhebung der Informationen bezüglich Anfragen gemäß § 2 Z 2 angewandten Messverfahren, einschließlich der Verfahren zur Analyse, Probenahme und Vorbehandlung der Proben, gefunden werden können oder weisen auf ein angewandtes standardisiertes Verfahren hin.
 (4) Die begehrte Mitteilung ist in jener Form zu erteilen, die im Einzelfall vom/von der Informationssuchenden verlangt wird oder in einer anderen Form, wenn dies zweckmäßig ist, wobei der elektronischen Datenübermittlung, nach Maßgabe vorhandener Mittel, der Vorzug zu geben ist. Insbesondere kann der/die Informationssuchende auf andere, öffentlich verfügbare Informationen (§ 9), die in einer anderen Form oder einem anderen Format vorliegen, verwiesen werden, sofern diese dem Informationssuchenden leicht zugänglich sind und dadurch der freie Zugang zu den bei den informationspflichtigen Stellen vorhandenen oder für diese bereitgehaltenen Umweltinformationen gewährleistet ist. Die Gründe für die Wahl eines anderen Formates oder einer anderen Form sind anzugeben und dem/der Informationssuchenden so bald wie möglich, spätestens jedoch innerhalb eines Monats nach Eingang des Antrags bei der informationspflichtigen Stelle mitzuteilen.
 (5) Der Zugang zu öffentlichen Verzeichnissen oder Listen und die Einsichtnahme in die beantragten Umweltinformationen an Ort und Stelle sind unentgeltlich. Kaufpreise oder Schutzgebühren für Publikationen bleiben davon unberührt. Für die Bereitstellung von Umweltinformationen kann die Bundesregierung mit Verordnung Kostenersätze festlegen. Kaufpreise, Schutzgebühren und Kostenersätze für die Bereitstellung von Umweltinformationen dürfen jedoch eine angemessene Höhe nicht überschreiten.
 (6) Dem Begehren ist ohne unnötigen Aufschub unter Berücksichtigung etwaiger vom/von der Informationssuchenden angegebener Termine, spätestens aber innerhalb eines Monats zu entsprechen. Kann diese Frist auf Grund des Umfanges oder der Komplexität der begehrten Information nicht eingehalten werden, besteht die Möglichkeit, diese Frist auf bis zu zwei Monate zu erstrecken. In diesem Fall ist der/die Informationssuchende von der Verlängerung der Frist unter Angabe von Gründen so bald wie möglich, spätestens jedoch vor Ablauf der einmonatigen Frist zu verständigen.
-(7) Wird dem Begehren nicht entsprochen, so ist dies in der Verständigung zu begründen und der/die Informationssuchende über das Rechtsschutzverfahren (§ 8) zu unterrichten.
+(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 95/2015)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40062557","since":"2005-02-14","amended_by":"BGBl. I Nr. 6/2005"} -->
+<!-- {"label":"§ 6","id":"NOR40173088","since":"2015-08-04","amended_by":"BGBl. I Nr. 95/2015"} -->
 
 **Mitteilungsschranken und Ablehnungsgründe**
 § 6. (1) Die Mitteilung von Umweltinformationen darf unterbleiben, wenn
@@ -83,7 +83,7 @@ language_status: "official"
 - 3. das Informationsbegehren zu allgemein geblieben ist;
 - 4. das Informationsbegehren Material, das gerade vervollständigt wird, noch nicht abgeschlossene Schriftstücke oder noch nicht aufbereitete Daten betrifft.
 (2) Andere als die in § 4 Abs. 2 genannten Umweltinformationen sind unbeschadet der Mitteilungsschranken des Abs. 1 mitzuteilen, sofern ihre Bekanntgabe keine negativen Auswirkungen hätte auf:
-- 1. die Aufrechterhaltung der öffentlichen Sicherheit oder die umfassende Landesverteidigung;
+- 1. internationale Beziehungen, die Aufrechterhaltung der öffentlichen Sicherheit oder die umfassende Landesverteidigung;
 - 2. den Schutz von Umweltbereichen, auf die sich die Informationen beziehen;
 - 3. die Vertraulichkeit personenbezogener Daten, sofern ein schutzwürdiges Interesse an der Geheimhaltung im Sinne des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, besteht;
 - 4. Geschäfts- oder Betriebsgeheimnisse, sofern diese durch innerstaatliches oder gemeinschaftliches Recht geschützt sind, um berechtigte wirtschaftliche Interessen, einschließlich des öffentlichen Interesses an der Wahrung der Geheimhaltung von statistischen Daten und des Steuergeheimnisses, zu schützen;
@@ -106,15 +106,15 @@ oder
 (2) Hat sich der/die Betroffene gegen eine Mitteilung ausgesprochen und werden die begehrten Informationen nach Prüfung der Begründung des Geheimhaltungsinteresses und Vornahme der Interessensabwägung gemäß § 6 Abs. 2, 3 und 4 mitgeteilt, so ist der/die Betroffene von der Mitteilung an den/die Informationssuchende/n schriftlich zu verständigen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40151693","since":"2014-01-01","amended_by":"BGBl. I Nr. 97/2013"} -->
+<!-- {"label":"§ 8","id":"NOR40173089","since":"2015-08-04","amended_by":"BGBl. I Nr. 95/2015"} -->
 
 **Rechtsschutz**
-§ 8. (1) Werden die verlangten Umweltinformationen nicht oder nicht im begehrten Umfang mitgeteilt, so ist auf Antrag des/der Informationssuchenden hierüber ein Bescheid zu erlassen. Zuständig zur Erlassung des Bescheides ist die informationspflichtige Stelle soweit sie behördliche Aufgaben besorgt. Über gleichgerichtete Anträge kann unter einem entschieden werden.
+§ 8. (1) Werden die verlangten Umweltinformationen nicht oder nicht im begehrten Umfang mitgeteilt, so ist hierüber ohne unnötigen Aufschub, spätestens aber zwei Monate nach Einlangen des Informationsbegehrens, ein Bescheid zu erlassen. Zuständig zur Erlassung des Bescheides ist die informationspflichtige Stelle soweit sie behördliche Aufgaben besorgt. Über gleichgerichtete Anträge kann unter einem entschieden werden.
 (2) Als Verfahrensordnung, nach der der Bescheid zu erlassen ist, gilt das Allgemeine Verwaltungsverfahrensgesetz 1991 (AVG), sofern nicht für die Sache, in der die Auskunft erteilt wird, ein anderes Verfahrensgesetz anzuwenden ist.
 (3) Eine informationspflichtige Stelle im Sinne des § 3 Abs. 1, die zur Erlassung von Bescheiden nicht befugt ist, hat Anträge im Sinne des Abs. 1 ohne unnötigen Aufschub an die für die Führung der sachlichen Aufsicht zuständige Stelle, in sonstigen Fällen an die Bezirksverwaltungsbehörde, in deren Sprengel die informationspflichtige Stelle ihren Sitz hat, weiterzuleiten oder den/die Informationssuchende/n an diese zu verweisen.
 (4) Über Beschwerden in Rechtssachen in den Angelegenheiten des Art. 131 Abs. 2 B-VG (unmittelbare Bundesverwaltung) erkennt das Verwaltungsgericht des Bundes; über Beschwerden in Rechtssachen in den übrigen Angelegenheiten erkennen die Verwaltungsgerichte der Länder.
 (5) Behauptet ein/eine Betroffene/r, durch die Mitteilung in seinen/ihren Rechten verletzt worden zu sein, so ist auf dessen/deren Antrag von der informationspflichtigen Stelle, soweit sie behördliche Aufgaben besorgt, hierüber ein Bescheid zu erlassen. Abs. 2 bis 4 sind sinngemäß anzuwenden.
-(6) (Anm.: aufgehoben durch BGBl. I Nr. 97/2013)
+(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 97/2013)
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40062561","since":"2005-02-14","amended_by":"BGBl. I Nr. 6/2005"} -->
@@ -181,10 +181,10 @@ oder
 § 11. Auf Verlangen haben die informationspflichtigen Stellen Umweltinformationen, über die sie in Wahrnehmung bundesgesetzlich übertragener Aufgaben im Bereich des Umweltschutzes verfügen, den Organen des Bundes, der Länder oder der Gemeinden zur Wahrnehmung von gesetzlich übertragenen Aufgaben im Bereich des Umweltschutzes kostenlos zu übermitteln. Davon ausgenommen sind die Landespolizeidirektionen hinsichtlich jener Umweltinformationen, die sie von anderen Organen der Verwaltung erhalten haben.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40062564","since":"2005-02-14","amended_by":"BGBl. I Nr. 6/2005"} -->
+<!-- {"label":"§ 12","id":"NOR40173090","since":"2015-08-04","amended_by":"BGBl. I Nr. 95/2015"} -->
 
 **Meldepflicht**
-§ 12. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann im Einvernehmen mit dem jeweils sachlich zuständigen Bundesminister mit Verordnung festlegen, dass die Inhaber/innen von bestimmten, nach bundesgesetzlichen Vorschriften zu genehmigenden Typen von Anlagen dem Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft bestimmte Umweltinformationen zu melden haben, die zur Beurteilung der Auswirkungen der Anlage auf die Umwelt im Normalbetrieb oder im Störfall (§ 14 Abs. 1a) oder zur Erfüllung nationaler Berichtspflichten im Rahmen der Europäischen Integration erforderlich sind. Andere gesetzliche Meldepflichten bleiben unberührt.
+§ 12. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann im Einvernehmen mit dem jeweils sachlich zuständigen Bundesminister mit Verordnung festlegen, dass die Inhaber/innen von bestimmten, nach bundesgesetzlichen Vorschriften zu genehmigenden Typen von Anlagen dem Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft bestimmte Umweltinformationen zu melden haben, die zur Beurteilung der Auswirkungen der Anlage auf die Umwelt im Normalbetrieb oder im Fall eines schweren Unfalls (§ 14 Abs. 1a) oder zur Erfüllung nationaler Berichtspflichten im Rahmen der Europäischen Integration erforderlich sind. Andere gesetzliche Meldepflichten bleiben unberührt.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12136659","since":"1993-07-01"} -->
@@ -194,27 +194,32 @@ oder
 (2) Wer eine nach bundesrechtlichen Vorschriften genehmigte Betriebsanlage betreibt, hat unverzüglich die nach diesen Vorschriften erteilten und der Verhinderung oder Verringerung von Umweltbelastungen dienenden Auflagen und Bedingungen schriftlich dem Betriebsrat mitzuteilen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40044437","since":"2003-09-01","amended_by":"BGBl. I Nr. 76/2003"} -->
+<!-- {"label":"§ 14","id":"NOR40173091","since":"2015-08-04","amended_by":"BGBl. I Nr. 95/2015"} -->
 
-**Information über die Gefahr von Störfällen**
-§ 14. (1) Der/die Inhaber/in einer informationspflichtigen Anlage im Sinne des Abs. 2, die nach bundesgesetzlichen Vorschriften einer Genehmigungspflicht unterliegt, hat die von einem Störfall möglicherweise betroffene Öffentlichkeit sowie die sachlich zuständige(n) Behörde(n) - insbesondere auch die örtlich zuständigen Raumplanungs- und Baubehörden - unaufgefordert in regelmäßigen - fünf Jahre nicht übersteigenden - Zeitabständen über die Gefahren und Auswirkungen von Störfällen und über die dabei notwendigen Verhaltensmaßnahmen im Störfall in geeigneter Weise zu informieren und diese Information ständig zugänglich zu machen. Diese Informationen sind alle drei Jahre zu überprüfen, erforderlichenfalls zu aktualisieren und gegenüber der betroffenen Öffentlichkeit zu erneuern. Bei möglichen grenzüberschreitenden Auswirkungen von Störfällen muss der/die Inhaber/in einer informationspflichtigen Anlage eine Information mit besonderer Berücksichtigung dieses Umstandes der für Katastrophenschutz oder Katastrophenhilfe und für allgemeine Gefahrenabwehr zuständigen Stelle übermitteln. Die Informationspflicht gilt nicht für Anlagen nach § 84a Abs. 2 Z 2 GewO 1994, für die eine Informationspflicht nach § 84c Abs. 10 GewO 1994 besteht.
-(1a) Ein Störfall im Sinne dieses Bundesgesetzes ist ein Ereignis, das sich aus unkontrollierten Vorgängen in einer Anlage ergibt (etwa eine Emission, ein Brand, eine Explosion größeren Ausmaßes, der Bruch einer Talsperre oder die Freisetzung gefährlicher Organismen) und das unmittelbar oder später zu einer ernsten Gefahr für die menschliche Gesundheit oder Umwelt führt.
-(2) Informationspflichtige Anlagen im Sinne dieses Bundesgesetzes sind Anlagen, bei denen wegen der Verwendung von Maschinen oder Geräten, Lagerung, Verwendung oder Produktion von Chemikalien, Abfällen oder gefährlichen Organismen, wegen der Betriebsweise, Ausstattung oder sonst die Gefahr von Störfällen besteht.
+**Information über die Gefahr von schweren Unfällen**
+§ 14. (1) Der Inhaber/die Inhaberin einer informationspflichtigen Anlage im Sinne des Abs. 2, die nach bundesgesetzlichen Vorschriften einer Genehmigungspflicht unterliegt, hat die von einem schweren Unfall möglicherweise betroffenen Personen sowie die sachlich zuständigen Behörden – insbesondere auch die örtlich zuständigen Raumplanungs- und Baubehörden – unaufgefordert in regelmäßigen, fünf Jahre nicht übersteigenden Zeitabständen über die Gefahren und Auswirkungen von schweren Unfällen und über die dabei notwendigen Verhaltensmaßnahmen im Falle eines schweren Unfalls in geeigneter Weise zu informieren und diese Information ständig im Internet zugänglich zu machen. Diese Informationen sind alle drei Jahre zu überprüfen, erforderlichenfalls zu aktualisieren und gegenüber den möglicherweise betroffenen Personen zu erneuern. Bei möglichen grenzüberschreitenden Auswirkungen von schweren Unfällen muss der Inhaber/die Inhaberin einer informationspflichtigen Anlage eine Information mit besonderer Berücksichtigung dieses Umstandes der für Katastrophenschutz oder Katastrophenhilfe und für allgemeine Gefahrenabwehr zuständigen Stelle sowie der für die Koordination des Staatlichen Krisen- und Katastrophenschutzmanagements zuständigen Stelle des Bundesministeriums für Inneres übermitteln.
+(1a) Ein schwerer Unfall im Sinne dieses Bundesgesetzes ist ein Ereignis – z. B. eine Emission, ein Brand oder eine Explosion größeren Ausmaßes, der Bruch einer Talsperre oder die Freisetzung gefährlicher Organismen –, das sich aus unkontrollierten Vorgängen in einer unter dieses Bundesgesetz fallenden Anlage ergibt, das unmittelbar oder später innerhalb oder außerhalb der Anlage zu einer ernsten Gefahr für die menschliche Gesundheit oder die Umwelt führt.
+(2) Informationspflichtige Anlagen im Sinne dieses Bundesgesetzes sind Anlagen, bei denen wegen der Verwendung von Maschinen oder Geräten, Lagerung, Verwendung oder Produktion von Chemikalien, Abfällen oder gefährlichen Organismen, wegen der Betriebsweise, Ausstattung oder sonst die Gefahr von schweren Unfällen besteht.
 (3) Die Information gemäß Abs. 1 hat folgende Angaben zu enthalten:
-- 1. Bezeichnung (Name, Firma) der Anlage und Angabe des Standortes;
-- 2. Bekanntgabe einer Auskunftsperson und außerbetrieblicher Stellen, bei denen nähere Informationen eingeholt werden können;
-- 3. Beschreibung der Anlage, insbesondere der sicherheitstechnisch bedeutsamen Anlagenteile, und der Tätigkeit, die an dem Standort ausgeführt wird;
-- 4. Angaben über die Gefahren, die die Anlage zu einer informationspflichtigen Anlage werden lassen, insbesondere die Faktoren, die einen Störfall herbeiführen können; im Falle des Vorhandenseins gefährlicher Stoffe im Sinne des § 84b Z 3 der Gewerbeordnung 1994 in einer in Anlage 5 zur Gewerbeordnung 1994 angeführten Menge die gebräuchliche Bezeichnung oder, bei gefährlichen Stoffen im Sinne des Teiles 2 der Anlage 5 zur Gewerbeordnung 1994, die Bezeichnung der Kategorien der im Betrieb vorhandenen gefährlichen Stoffe und ihrer Gefahreneigenschaften und die sich daraus ergebenden möglichen Auswirkungen sowie das Verzeichnis der gefährlichen Stoffe;
-- 5. Informationen über die möglichen Gefahrenquellen sowie die Voraussetzungen, unter denen ein Störfall eintreten kann;
-- 6. allgemeine Unterrichtung über die Art der Gefahren, die von Störfällen ausgehen können, und über die Auswirkungen auf Leben oder Gesundheit von Personen oder auf die Umwelt;
-- 7. Auskunft über die bei Eintritt eines Störfalles zu treffenden Verhaltensmaßnahmen der betroffenen Bevölkerung; im Falle des Vorhandenseins gefährlicher Stoffe im Sinne des § 84b Z 3 der Gewerbeordnung 1994 in einer in Anlage 5 zur Gewerbeordnung 1994 angeführten Menge müssen sich diese Informationen auf die Eigenschaften der gefährlichen Stoffe und die zu erwartende Dauer der möglichen Gefährdung beziehen und
-- 8. Information über die am Standort der Anlage seitens des Inhabers/der Inhaberin im Störfall zu veranlassenden Maßnahmen unter Einschluß der Abstimmungsmaßnahmen mit den für die allgemeine Katastrophenhilfe zuständigen Behörden und Einrichtungen.
-(3a) Die Information der von einem Störfall möglicherweise betroffenen Personen kann aus Gründen der Zweckmäßigkeit auch mehrere unter die Informationspflicht fallende Anlagen eines/einer Inhabers/in oder mehrere in einem räumlichen und sachlichen Zusammenhang stehende der Informationspflicht unterliegende Anlagen mehrer Inhaber/innen umfassen. Eine Zusammenarbeit der berührten Inhaber/innen hat jedenfalls dann zu erfolgen, wenn zwischen benachbarten Anlagen auf Grund ihres Standortes und ihrer Nähe zueinander eine erhöhte Wahrscheinlichkeit von Störfällen besteht oder solche folgenschwerer sein könnten (Domino-Effekte).
-(4) Die Einhaltung der Informationspflicht gemäß Abs. 1 ist durch die über die Gefahr von Störfällen zu informierenden Behörden (Abs. 1) in regelmäßigen Zeitabständen zu überprüfen.
-(5) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat im Einvernehmen mit dem jeweils sachlich zuständigen Bundesminister innerhalb von sechs Monaten nach Inkrafttreten dieses Bundesgesetzes durch Verordnung die informationspflichtigen Anlagen gemäß Abs. 2 sowie Art und Weise der Information über die Gefahr von Störfällen einschließlich der Mitwirkung der über die Gefahr von Störfällen zu informierenden Behörden (Abs. 1) näher zu bestimmen.
+- 1. für alle unter Abs. 2 fallenden informationspflichtigen Anlagen:
+  - a) Name und Firma des Inhabers/der Inhaberin sowie vollständige Anschrift der betreffenden Anlage;
+  - b) bei Anlagen, die der Gewerbeordnung 1994, BGBl. Nr. 194/1994, unterliegen, eine Bestätigung, dass diese den Bestimmungen des Abschnitts 8a der Gewerbeordnung unterliegen und dass die Mitteilung gemäß § 84d Abs. 1 GewO 1994 bzw. der Sicherheitsbericht gemäß § 84f GewO 1994 der zuständigen Behörde vorgelegt wurde; dies gilt sinngemäß für Anlagen, die anderen bundesrechtlichen Vorschriften auf dem Gebiet des Anlagenrechts zur Vermeidung schwerer Unfälle unterliegen (§ 59 Abfallwirtschaftsgesetz 2002, BGBl. I Nr. 102/2002, § 30a Eisenbahngesetz 1957, BGBl. Nr. 60/1957, § 39 Emissionsschutzgesetz für Kesselanlagen 2013, BGBl. I Nr. 127/2013, § 146 Gaswirtschaftsgesetz 2011, BGBl. I Nr. 107/2011, § 80a Luftfahrtgesetz, BGBl. Nr. 253/1957, § 182 Mineralrohstoffgesetz, BGBl. I Nr. 38/1999, alle in der jeweils geltenden Fassung);
+  - c) Beschreibung der Anlage, insbesondere der sicherheitsrelevanten Betriebsteile, und der Tätigkeit, die an dem Standort ausgeführt wird;
+  - d) Angaben über die Gefahren, die die Anlage zu einer informationspflichtigen Anlage werden lassen, insbesondere die Faktoren, die einen schweren Unfall herbeiführen können; im Falle des Vorhandenseins gefährlicher Stoffe im Sinne des Art. 3 Nummer 10 der Richtlinie 2012/18/EU in einer im Anhang I zur Richtlinie 2012/18/EU angeführten Menge gebräuchliche Bezeichnungen oder – bei gefährlichen Stoffen im Sinne von Anhang I Teil 1 der Richtlinie 2012/18/EU – Gattungsbezeichnung oder Gefahreneinstufung der in der Anlage vorhandenen gefährlichen Stoffe, von denen ein schwerer Unfall ausgehen könnte, sowie Angabe ihrer wesentlichen Gefahreneigenschaften in einfachen Worten;
+  - e) Unterrichtung darüber, wie die betroffene Öffentlichkeit erforderlichenfalls gewarnt wird; und angemessene Informationen über das entsprechende Verhalten bei einem schweren Unfall;
+  - f) Angabe der Internetadresse, wo diese Information (Abs.1) elektronisch ständig zugänglich ist;
+  - g) Einzelheiten darüber, wo weitere Informationen eingeholt werden können.
+- 2. für Anlagen, die Betriebe der oberen Klasse im Sinne von Art. 3 Z 3 der Richtlinie 2012/18/EU sind, zusätzlich auch:
+  - a) allgemeine Informationen betreffend die Art der Gefahren schwerer Unfälle einschließlich ihrer möglichen Auswirkungen auf die menschliche Gesundheit und die Umwelt und Zusammenfassung der Einzelheiten der Hauptarten der Szenarien schwerer Unfälle – mit deren Auswirkungen und Reichweite auch außerhalb der Anlage – nebst den Maßnahmen, mit denen ihnen gegengesteuert werden soll;
+  - b) Bestätigung, dass der Inhaber/die Inhaberin verpflichtet ist, auf dem Betriebsgelände – auch in Zusammenarbeit mit den Notfall- und Rettungsdiensten – geeignete Maßnahmen zur Bekämpfung von Unfällen und größtmöglichen Begrenzung ihrer Auswirkungen zu treffen;
+  - c) Hinweis darauf, wo in den externen Notfallplan und den Sicherheitsbericht Einsicht genommen werden kann; die Information gemäß Abs. 1 ist mit dem entsprechenden externen Notfallplan abzustimmen;
+  - d) Angabe, ob die Anlage bei einem schweren Unfall mit dessen Auswirkungsbereich das Hoheitsgebiet eines anderen Mitgliedstaats beeinträchtigt und damit die Möglichkeit eines schweren Unfalls mit grenzüberschreitenden Auswirkungen gemäß dem Übereinkommen über die grenzüberschreitenden Auswirkungen von Industrieunfällen der Wirtschaftskommission der Vereinten Nationen für Europa vorliegt.
+(4) Die Information der von einem schweren Unfall möglicherweise betroffenen Personen darf aus Gründen der Zweckmäßigkeit auch mehrere unter die Informationspflicht fallende Anlagen eines Inhabers/einer Inhaberin oder mehrere in einem räumlichen und sachlichen Zusammenhang stehende, der Informationspflicht unterliegende Anlagen mehrerer Inhaber/Inhaberinnen umfassen. Eine Zusammenarbeit der berührten Inhaber/Inhaberinnen hat jedenfalls dann zu erfolgen, wenn zwischen benachbarten Anlagen aufgrund ihres Standortes und ihrer Nähe zueinander eine erhöhte Wahrscheinlichkeit von schweren Unfällen besteht oder solche folgenschwerer sein können (Domino-Effekte). Dabei sind auch im Auswirkungsbereich von unter die Informationspflicht fallenden Anlagen liegende und nicht von der Richtlinie 2012/18/EU erfasste Anlagen zu berücksichtigen.
+(5) Die Einhaltung der Informationspflicht gemäß Abs. 1 ist durch die über die Gefahr von schweren Unfällen zu informierenden Behörden (Abs. 1) in regelmäßigen Zeitabständen zu überprüfen.
+(6) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat im Einvernehmen mit dem jeweils sachlich zuständigen Bundesminister durch Verordnung die informationspflichtigen Anlagen gemäß Abs. 2 sowie Art und Weise der Information über die Gefahr von schweren Unfällen einschließlich der Mitwirkung der über die Gefahr von schweren Unfällen zu informierenden Behörden (Abs. 1) näher zu bestimmen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40113751","since":"2009-12-31","amended_by":"BGBl. I Nr. 128/2009"} -->
+<!-- {"label":"§ 15","id":"NOR40173092","since":"2015-08-04","amended_by":"BGBl. I Nr. 95/2015"} -->
 
 **Strafbestimmung**
 § 15. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde zu bestrafen
@@ -222,7 +227,7 @@ oder
 - 2. mit Geldstrafe bis zu 3 630€, im Wiederholungsfall bis zu 7 270€, wer
 - a) der Meldepflicht entgegen einer gemäß § 12 erlassenen Verordnung oder
 - b) der Pflicht zur Bekanntmachung von Emissionsdaten gemäß § 13 nicht nachkommt, bzw.
-- 3. mit Geldstrafe bis zu 7 270 €, im Wiederholungsfall bis zu 14 530 €, wer der Informationspflicht über die Gefahr von Störfällen gemäß § 14 nicht nachkommt.
+- 3. mit Geldstrafe bis zu 7 270 €, im Wiederholungsfall bis zu 14 530 €, wer der Informationspflicht über die Gefahr von schweren Unfällen gemäß § 14 nicht nachkommt.
 (2) Stellt die Bezirksverwaltungsbehörde einen Verstoß gegen § 9b Abs. 1 fest, so hat sie den Betreiber der Betriebseinrichtung zu beraten und formlos schriftlich aufzufordern, den der Rechtsordnung entsprechenden Zustand binnen angemessener Frist herzustellen. Kommt der Betreiber dieser Aufforderung in der von der Behörde vorgegebenen Frist nach, so hat die Behörde von der Verhängung einer Strafe abzusehen. § 21 VStG bleibt unberührt.
 
 ## § 16
@@ -232,10 +237,10 @@ oder
 § 16. Begehren auf Mitteilung und Mitteilungen von Umweltinformationen nach diesem Bundesgesetz unterliegen nicht der Pflicht zur Entrichtung von Stempelgebühren des Bundes und von Bundesverwaltungsabgaben.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40113752","since":"2009-12-31","amended_by":"BGBl. I Nr. 128/2009"} -->
+<!-- {"label":"§ 17","id":"NOR40173093","since":"2015-08-04","amended_by":"BGBl. I Nr. 95/2015"} -->
 
 **Vollziehung**
-§ 17. (1) Mit der Vollziehung dieses Bundesgesetzes ist, sofern die Abs. 2 bis 6 nicht anderes bestimmen, der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut, hinsichtlich der gemäß § 9a Abs. 1, § 12 und § 14 Abs. 5 zu erlassenden Verordnungen im Einvernehmen mit dem jeweils sachlich zuständigen Bundesminister.
+§ 17. (1) Mit der Vollziehung dieses Bundesgesetzes ist, sofern die Abs. 2 bis 6 nicht anderes bestimmen, der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut, hinsichtlich der gemäß § 9a Abs. 1, § 12 und § 14 Abs. 6 zu erlassenden Verordnungen im Einvernehmen mit dem jeweils sachlich zuständigen Bundesminister.
 (2) Hinsichtlich der gemäß § 5 Abs. 5 zu erlassenden Verordnung ist die Bundesregierung zuständig.
 (3) Mit der Vollziehung des § 9a Abs. 1 ist hinsichtlich des nationalen PRTR der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Wirtschaft, Familie und Jugend betraut.
 (4) Mit der Vollziehung des § 16 ist hinsichtlich der Stempelgebühren der Bundesminister für Finanzen betraut.
@@ -256,7 +261,7 @@ oder
 (8) § 8 Abs. 4 und Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2013 tritt mit 1. Jänner 2014 in Kraft; gleichzeitig tritt § 8 Abs. 6 außer Kraft.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40062568","since":"2005-02-09","amended_by":"BGBl. I Nr. 6/2005"} -->
+<!-- {"label":"§ 19","id":"NOR40173094","since":"2015-08-04","amended_by":"BGBl. I Nr. 95/2015"} -->
 
-**Bezugnahme auf Gemeinschaftsrecht**
-§ 19. Durch dieses Bundesgesetz wird die Richtlinie 2003/4/EG des Europäischen Parlaments und des Rates vom 28. Jänner 2003 über den Zugang der Öffentlichkeit zu Umweltinformationen und zur Aufhebung der Richtlinie 90/313/EWG des Rates, ABl. Nr. L 41/26 vom 14.2.2003, CELEX-Nr. 32003L0004, in österreichisches Recht umgesetzt.
+**Bezugnahme auf Unionsrecht**
+§ 19. „Durch dieses Bundesgesetz werden die Richtlinie 2003/4/EG über den Zugang der Öffentlichkeit zu Umweltinformationen und zur Aufhebung der Richtlinie 90/313/EWG des Rates, ABl. Nr. L 41 vom 14.02.2003 S 26, CELEX-Nr. 32003L0004, und die Richtlinie 2012/18/EU zur Beherrschung der Gefahren schwerer Unfälle mit gefährlichen Stoffen, zur Änderung und anschließenden Aufhebung der Richtlinie 96/82/EG, ABl. Nr. L 197 vom 24.07.2012 S 1, CELEX-Nr. 32012L0018, in österreichisches Recht umgesetzt.
