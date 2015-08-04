@@ -834,6 +834,16 @@ festzulegen. In der Verordnung kann auch angeordnet werden, dass diese Unterlage
 (2) Die Bundesregierung hat auf Vorschlag des Bundesministers für Gesundheit und Frauen das gewerbsmäßige Inverkehrbringen solcher Erzeugnisse gemäß § 54 Abs. 1 durch Verordnung zu untersagen, deren Inverkehrbringen eine soziale Unverträglichkeit erwarten läßt.
 (3) Der Bundesminister für Gesundheit und Frauen hat nach Anhörung der Gentechnikkommission einen Vorschlag gemäß Abs. 2 zu erstatten, sobald abzusehen ist, daß solche Erzeugnisse in Österreich gewerbsmäßig in den Verkehr gebracht werden könnten.
 
+## § 63a
+<!-- {"label":"§ 63a","id":"NOR40172774","since":"2015-08-04","amended_by":"BGBl. I Nr. 92/2015"} -->
+
+**Einschränkung der Zulassung von GVO**
+§ 63a. (1) Die Bundesministerin für Gesundheit kann während des Verfahrens der Zulassung eines bestimmten GVO gemäß der Richtlinie 2001/18/EG oder der Verordnung (EG) Nr. 1829/2003 oder während der Erneuerung einer Zustimmung bzw. Zulassung den Anmelder/Antragsteller im Wege der Europäischen Kommission dazu auffordern, dass der geographische Geltungsbereich der schriftlichen Zustimmung bzw. Zulassung so geändert wird, dass das Bundesgebiet insgesamt oder teilweise vom Anbau ausgeschlossen ist.
+(2) Die Bundesministerin für Gesundheit hat eine Aufforderung gemäß Abs. 1 spätestens 45 Tage nach Weiterleitung des Bewertungsberichtes gemäß Art. 14 Abs. 2 der Richtlinie 2001/18/EG bzw. nach Erhalt der Stellungnahme der Europäischen Behörde für Lebensmittelsicherheit gemäß Art. 6 Abs. 6 und Art. 18 Abs. 6 der Verordnung (EG) Nr. 1829/2003 der Europäischen Kommission zur Weiterleitung an den Anmelder oder Antragsteller sowie die anderen Mitgliedstaaten zu übermitteln.
+(3) Erfolgt binnen 30 Tagen nach Übermittlung der Aufforderung keine Bestätigung des geografischen Geltungsbereiches der ursprünglichen Anmeldung oder des ursprünglichen Antrages, so wird die Anpassung des geografischen Geltungsbereiches der Anmeldung bzw. des Antrages in der aufgrund der Richtlinie 2001/18/EG erteilten schriftlichen Zustimmung und, falls angezeigt, durch eine Entscheidung gemäß Art. 19 der Richtlinie 2001/18/EG und durch eine Entscheidung über die Zulassung gemäß den Artikeln 7 und 19 der Verordnung (EG) Nr. 1829/2003 umgesetzt.
+(4) Sollen das gesamte Bundesgebiet oder Teile davon wieder in den geografischen Geltungsbereich der Zustimmung/Zulassung, von dem es vorher gemäß Abs. 3 ausgeschlossen wurde, aufgenommen werden, so hat die Bundesministerin für Gesundheit ein entsprechendes Ansuchen an die zuständige Behörde, die die schriftliche Zustimmung gemäß Richtlinie 2001/18/EG erteilt hat, oder an die Europäische Kommission, wenn der GVO nach der Verordnung (EG) Nr. 1829/2003 zugelassen wurde, zu richten.
+(5) Nach dieser Bestimmung erlassene Maßnahmen berühren nicht den freien Verkehr von GVO als Erzeugnis oder in Erzeugnissen.
+
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40070592","since":"2005-11-19","amended_by":"BGBl. I Nr. 127/2005"} -->
 
@@ -1513,6 +1523,16 @@ berührt werden, die Daten angeben, die vertraulich behandelt und somit der Öff
 (6) Werden die Anmeldungen oder Anträge gemäß Abs. 1 bis 5 nicht oder nicht fristgerecht eingebracht, so erlöschen die Berechtigungen nach Ablauf der jeweils genannten Frist.
 (7) Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes (Art. III Abs. 1) bereits begonnene klinische Prüfungen zum Zweck der somatischen Gentherapie sind weiterhin bis zu ihrer Beendigung zulässig. Wer solche klinische Prüfungen durchführt, hat diesen Umstand binnen zwölf Monaten ab Inkrafttreten dieses Bundesgesetzes der Behörde schriftlich zu melden.
 
+## § 108a
+<!-- {"label":"§ 108a","id":"NOR40172775","since":"2015-08-04","amended_by":"BGBl. I Nr. 92/2015"} -->
+
+**Einschränkung der Zulassung von GVO – Übergangsbestimmungen**
+§ 108a. (1) Ab dem 2. April 2015 bis zum 3. Oktober 2015 kann die Bundesministerin für Gesundheit den Anmelder/Antragsteller im Wege der Europäischen Kommission dazu auffordern, dass der geografische Geltungsbereich einer Anmeldung oder eines Antrages bzw. einer Zulassung, die gemäß der Richtlinie 2001/18/EG oder der Verordnung (EG) Nr. 1829/2003 vor dem 2. April 2015 vorgelegt bzw. erteilt wurde, angepasst wird.
+(2) Wurde über die Anmeldung bzw. den Antrag noch nicht entschieden und hat der Anmelder/Antragsteller binnen 30 Tagen ab Übermittlung der Aufforderung gemäß Abs. 1 die Anpassung des geografischen Geltungsbereiches seiner ursprünglichen Anmeldung bzw. seines ursprünglichen Antrags nicht bestätigt, so ist der geografische Geltungsbereich der Anmeldung bzw. des Antrages entsprechend anzupassen. Die gemäß der Richtlinie 2001/18/EG erteilte schriftliche Zustimmung und, falls angezeigt, die Entscheidung gemäß Artikel 19 der Richtlinie 2001/18/EG und die Entscheidung über die Zulassung gemäß den Artikeln 7 und 19 der Verordnung (EG) Nr. 1829/2003 erfolgen dann auf der Grundlage des vom Anmelder/Antragsteller angepassten geografischen Geltungsbereichs der Anmeldung bzw. des Antrages.
+(3) Wurde die Zulassung bereits erteilt und hat der Inhaber der Zulassung binnen 30 Tagen ab Übermittlung der Aufforderung gemäß Abs. 1 den geografischen Geltungsbereich der Zulassung nicht bestätigt, so wird die Zulassung entsprechend geändert. Bei einer schriftlichen Zustimmung gemäß der Richtlinie 2001/18/EG ändert die zuständige Behörde, die die ursprüngliche Zulassung erteilt hat, bei einer Zulassung gemäß der Verordnung (EG) Nr. 1829/2003 die Europäische Kommission die Entscheidung über die Zustimmung bzw. Zulassung.
+(4) Die Bestimmungen der Absätze 1 bis 3 berühren nicht den Anbau von jeglichem zugelassenen gentechnisch verändertem Saatgut und Pflanzenvermehrungsmaterial, das rechtmäßig angebaut wurde, bevor der Anbau des GVO beschränkt oder untersagt wurde.
+(5) Nach dieser Bestimmung erlassene Maßnahmen berühren nicht den freien Verkehr von GVO als Erzeugnis oder in Erzeugnissen.
+
 ## § 109
 <!-- {"label":"§ 109","id":"NOR40070654","since":"2005-12-01","amended_by":"BGBl. I Nr. 127/2005"} -->
 
@@ -1616,10 +1636,10 @@ soweit der Bund gemäß Art. 10 Abs. 1 Z 12 B-VG zuständig ist, sowie in Angele
 - 17. im übrigen der Bundesminister für Gesundheit und Frauen.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR40057861","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
+<!-- {"label":"§ 112","id":"NOR40172773","since":"2015-08-04","amended_by":"BGBl. I Nr. 92/2015"} -->
 
 **Umsetzungshinweis**
-§ 112. Durch dieses Bundesgesetz werden die Richtlinie 90/219/EWG in der Fassung der Richtlinie 98/81/EG und die Richtlinie 2001/18/EG des Europäischen Parlaments und des Rates vom 12. März 2001 über die absichtliche Freisetzung genetisch veränderter Organismen in die Umwelt und zur Aufhebung der Richtlinie 90/220/EWG des Rates, ABl. Nr. L 106 vom 17. April 2001, in der Fassung der Verordnungen (EG) Nr. 1829/2003 und (EG) Nr. 1830/2003, ABl. Nr. L 268 vom 18. Oktober 2003, umgesetzt.
+§ 112. Durch dieses Bundesgesetz werden die Richtlinie 90/219/EWG in der Fassung der Richtlinie 98/81/EG und die Richtlinie 2001/18/EG des Europäischen Parlaments und des Rates vom 12. März 2001 über die absichtliche Freisetzung genetisch veränderter Organismen in die Umwelt und zur Aufhebung der Richtlinie 90/220/EWG des Rates, ABl. Nr. L 106 vom 17. April 2001, in der Fassung der Verordnungen (EG) Nr. 1829/2003 und (EG) Nr. 1830/2003, ABl. Nr. L 268 vom 18. Oktober 2003, sowie der Richtlinie (EU) 2015/412 zur Änderung der Richtlinie 2001/18/EG zu der den Mitgliedstaaten eingeräumten Möglichkeit, den Anbau von gentechnisch veränderten Organismen (GVO) in ihrem Hoheitsgebiet zu beschränken oder zu untersagen, ABl. Nr. L 68 vom 13.03. 2015, umgesetzt.
 
 ## § 113
 <!-- {"label":"§ 113","id":"NOR40143417","since":"2012-12-15","amended_by":"BGBl. I Nr. 111/2012"} -->
