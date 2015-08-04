@@ -460,10 +460,10 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 § 64. Neben § 43 StPO ist auf die Richter und Anwaltsrichter auch der Ausschließungsgrund des § 26 Abs. 1 Z 1 anzuwenden. Ausgeschlossen ist ferner, wer am vorangegangenen Verfahren als Kammeranwalt oder Vertreter eines sonst Beteiligten mitgewirkt hat.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40153006","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+<!-- {"label":"§ 65","id":"NOR40172762","since":"2015-08-04","amended_by":"BGBl. I Nr. 94/2015"} -->
 
-§ 65. (1) Die beim Obersten Gerichtshof und bei der Generalprokuratur im Rahmen deren Tätigwerden in berufs- und disziplinarrechtlichen Angelegenheiten der Rechtsanwälte und Rechtsanwaltsanwärter nach diesem Bundesgesetz erwachsenden Kosten sind vom Österreichischen Rechtsanwaltskammertag zu tragen.
-(2) Diese Kosten, zu denen auch der tatsächliche Aufwand für Personal und Infrastruktur zählt und die der Bundesminister für Justiz dem Österreichischen Rechtsanwaltskammertag jährlich für das abgelaufene Kalenderjahr bekannt zu geben hat, sind dem Bund durch Zahlung an den Bundesminister für Justiz zu ersetzen. Die Zahlung hat bis zum 30. September des auf das Kalenderjahr, in dem die Kosten entstanden sind, folgenden Jahres zu erfolgen.
+§ 65. (1) Der Österreichische Rechtsanwaltskammertag hat zu den beim Obersten Gerichtshof und bei der Generalprokuratur im Rahmen deren Tätigwerden in berufs- und disziplinarrechtlichen Angelegenheiten der Rechtsanwälte und Rechtsanwaltsanwärter nach diesem Bundesgesetz erwachsenden Kosten mit einem angemessenen Pauschalbetrag beizutragen.
+(2) Der zu leistende Pauschalbetrag ist dem Österreichischen Rechtsanwaltskammertag vom Bundesminister für Justiz bis längstens 31. August des auf das Kalenderjahr, in dem die Kosten entstanden sind, folgenden Jahres bekanntzugeben; die Zahlung durch den Österreichischen Rechtsanwaltskammertag hat bis zum darauffolgenden 30. September zu erfolgen.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12035307","since":"1991-01-01"} -->
