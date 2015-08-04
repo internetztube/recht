@@ -50,10 +50,10 @@ language_status: "official"
 (4) Der Bund kann den Ankauf von Kunstwerken durch Landes- und Gemeindegalerien durch Zuschüsse fördern, wenn dies im gesamtösterreichischen Kunstinteresse gelegen ist. § 5 Abs. 1 und 2 ist anzuwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12122373","since":"1988-03-19"} -->
+<!-- {"label":"§ 4","id":"NOR40173101","since":"2015-08-04","amended_by":"BGBl. I Nr. 91/2015"} -->
 
 **Allgemeine Voraussetzungen für die Förderung**
-§ 4. (1) Voraussetzung für die Gewährung der in § 3 Z 1, 3, 4, 5 und 8 genannten Förderungen ist die Einbringung eines Ansuchens beim Bundesministerium für Unterricht, Kunst und Sport.
+§ 4. (1) Voraussetzung für die Gewährung der in § 3 Z 1, 3, 4, 5 und 8 genannten Förderungen ist die Einbringung eines Ansuchens beim Bundeskanzleramt.
 (2) Eine Förderung darf nur erfolgen, wenn das Vorhaben (Projekt) ohne sie nicht oder nicht zur Gänze in Angriff genommen oder durchgeführt werden kann und bei Gewährung der Förderung finanziell gesichert ist. Nach Maßgabe seiner wirtschaftlichen Leistungsfähigkeit hat der Förderungswerber eine finanzielle oder sachliche Eigenleistung zu erbringen. Ist dem Förderungswerber eine Eigenleistung wirtschaftlich nicht zumutbar, kann davon abgesehen werden.
 (3) Das Förderungsansuchen hat Angaben darüber zu enthalten, ob der Förderungswerber für dasselbe Vorhaben bei einem anderen Organ des Bundes oder einem anderen Rechtsträger um Gewährung von Förderungsmitteln angesucht hat oder ansuchen will. Gegebenenfalls sind die gewährten oder in Aussicht gestellten Mittel bei der Bemessung der Höhe der Förderung aus Bundesmitteln zu berücksichtigen. Werden durch eine beabsichtigte Förderungsmaßnahme Interessen (Aufgaben) anderer Gebietskörperschaften berührt, ist eine angemessene Beteiligung dieser Gebietskörperschaften an der Durchführung der Förderungsmaßnahmen unter weitestmöglicher Koordinierung des beiderseitigen Mitteleinsatzes anzustreben. Weiters ist nach Möglichkeit eine Kostenbeteiligung privater Förderer anzustreben und der Förderungswerber diesbezüglich zu beraten und zu unterstützen.
 (4) Dieses Bundesgesetz räumt keinen individuellen Anspruch auf die Gewährung einer Förderung ein.
@@ -72,29 +72,30 @@ language_status: "official"
 § 6. Für den Fall, daß der Vertrag aus Gründen, für die der Förderungswerber verantwortlich ist, von diesem in wesentlichen Punkten nicht eingehalten wird, ist in diesem gemäß § 5 abzuschließenden Vertrag zu vereinbaren, daß Geldzuwendungen und Zuschüsse nach § 3 Abs. 1, Z 1, 4, 5 und 8 zurückzuerstatten oder noch nicht zurückgezahlte Darlehen nach Kündigung vorzeitig fällig zu stellen und vom Tage der Auszahlung an mit 3 vH über dem jeweils geltenden Zinsfuß für Eskontierungen der Oesterreichischen Nationalbank (Anm.: Basiszinssatz) pro Jahr zu verzinsen sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12122376","since":"1988-03-19"} -->
+<!-- {"label":"§ 7","id":"NOR40173102","since":"2015-08-04","amended_by":"BGBl. I Nr. 91/2015"} -->
 
 **Mittelbare Förderung**
-§ 7. (1) Der Bundesminister für Unterricht, Kunst und Sport ist ermächtigt, mit sachlich in Betracht kommenden Rechtsträgern mit Ausnahme der Gebietskörperschaften Verträge des Inhalts abzuschließen, daß Förderungen aus Bundesmitteln durch diese Rechtsträger im Namen und für Rechnung des Bundes nach Maßgabe dieses Bundesgesetzes verteilt werden können, wenn die Besonderheiten bestimmter Förderungen eine Mitwirkung solcher bevollmächtigter Rechtsträger geboten erscheinen lassen und durch diese Mitwirkung die Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit des Einsatzes der Bundesmittel verbessert wird. Nach Möglichkeit sind mit der Durchführung der mittelbaren Förderung Rechtsträger zu beauftragen, die sich an den Kosten des Vorhabens beteiligen.
+§ 7. (1) Der Bundeskanzler ist ermächtigt, mit sachlich in Betracht kommenden Rechtsträgern mit Ausnahme der Gebietskörperschaften Verträge des Inhalts abzuschließen, daß Förderungen aus Bundesmitteln durch diese Rechtsträger im Namen und für Rechnung des Bundes nach Maßgabe dieses Bundesgesetzes verteilt werden können, wenn die Besonderheiten bestimmter Förderungen eine Mitwirkung solcher bevollmächtigter Rechtsträger geboten erscheinen lassen und durch diese Mitwirkung die Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit des Einsatzes der Bundesmittel verbessert wird. Nach Möglichkeit sind mit der Durchführung der mittelbaren Förderung Rechtsträger zu beauftragen, die sich an den Kosten des Vorhabens beteiligen.
 (2) Verträge gemäß Abs. 1 sind im jährlichen Kunstbericht darzustellen und zu begründen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12122377","since":"1988-03-19"} -->
+<!-- {"label":"§ 8","id":"NOR40173103","since":"2015-08-04","amended_by":"BGBl. I Nr. 91/2015"} -->
 
 **Förderungsrichtlinien**
-§ 8. Der Bundesminister für Unterricht, Kunst und Sport hat die näheren Vorkehrungen, die bei der Gewährung von Förderungen nach diesem Bundesgesetz zu treffen sind, nach Vorberatung mit den Beiräten im Einvernehmen mit dem Bundesminister für Finanzen durch Richtlinien festzulegen.
+§ 8. Der Bundeskanzler hat die näheren Vorkehrungen, die bei der Gewährung von Förderungen nach diesem Bundesgesetz zu treffen sind, nach Vorberatung mit den Beiräten im Einvernehmen mit dem Bundesminister für Finanzen durch Richtlinien festzulegen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12122378","since":"1988-03-19"} -->
+<!-- {"label":"§ 9","id":"NOR40173104","since":"2015-08-04","amended_by":"BGBl. I Nr. 91/2015"} -->
 
 **Beiräte**
-§ 9. Der Bundesminister für Unterricht, Kunst und Sport kann zur Vorbereitung und Vorberatung von Förderungsangelegenheiten einzelner Kunstsparten Beiräte oder Jurien einsetzen, in die Fachleute der jeweiligen Sparte zu berufen sind.
+§ 9. (1) Der Bundeskanzler kann zur Vorbereitung und Vorberatung von Förderungsangelegenheiten einzelner Kunstsparten Beiräte oder Jurien einsetzen, in die Fachleute der jeweiligen Sparte zu berufen sind.
+(2) Die Mitglieder der Beiräte und Jurys haben Anspruch auf Ersatz der Reisekosten entsprechend der Reisegebührenvorschrift 1955, BGBl Nr. 133/1955, in der jeweils geltenden Fassung, und Barauslagen sowie auf ein Sitzungsgeld, das vom Bundeskanzler unter Bedachtnahme auf die Bedeutung und den Umfang der von den Beiräten und Jurys wahrzunehmenden Aufgaben durch Verordnung festzusetzen ist. In der Verordnung kann der Reisekosten- und Barauslagenersatz pauschaliert festgelegt werden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12122379","since":"1988-03-19"} -->
+<!-- {"label":"§ 10","id":"NOR40173105","since":"2015-08-04","amended_by":"BGBl. I Nr. 91/2015"} -->
 
 **Kunstbericht**
-§ 10. Der Bundesminister für Unterricht, Kunst und Sport hat dem Nationalrat im Wege der Bundesregierung einen jährlichen Bericht über die Tätigkeit des Bundes auf dem Gebiet der Kunstförderung vorzulegen.
+§ 10. Der Bundeskanzler hat dem Nationalrat im Wege der Bundesregierung einen jährlichen Bericht über die Tätigkeit des Bundes auf dem Gebiet der Kunstförderung vorzulegen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12122380","since":"1988-03-19"} -->
