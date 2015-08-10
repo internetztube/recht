@@ -2292,7 +2292,7 @@ festzusetzen und den gemäß den zur Verfügung gestellten Notfallplänen (§ 18
 (3) Die von einer in der Anlage 3 der Gewerbeordnung 1994 angeführten Aufbereitungsanlage ausgehenden Lärmemissionen sind als Lden (Tag-Abend-Nacht-Lärmindex) und als Lnight (Nachtlärmindex) im Sinne der Verordnung gemäß § 11 Bundes-LärmG jeweils an der Aufbereitungsanlagengrenze anzugeben. Die Angabe des jeweiligen Wertes ist nur für jene Punkte der Aufbereitungsanlagengrenze erforderlich, an denen der Lden den Wert von 55 dB, A-bewertet, und bzw. oder der Lnight den Wert von 50 dB, A-bewertet, erreicht bzw. übersteigt; sonst genügt die begründete Angabe, dass der Lden den Wert von 55 dB, A-bewertet, und bzw. oder der Lnight den Wert von 50 dB, A-bewertet, unterschreitet. Es sind auf Verlangen der Behörde die für die Ausbreitungsrechnung erforderlichen weiteren schalltechnischen auf die Aufbereitungsanlage bezogenen Angaben (zB Schallleistungspegel, Schalldruckpegel, Emissionspunkte und Angaben über auf dem Betriebsgelände befindliche relevante Schallhindernisse) anzugeben.
 
 ## § 222b
-<!-- {"label":"§ 222b","id":"NOR40172337","since":"2015-07-10","amended_by":"BGBl. I Nr. 80/2015"} -->
+<!-- {"label":"§ 222b","id":"NOR40172338","since":"2015-08-10","amended_by":"BGBl. I Nr. 80/2015"} -->
 
 **Berichte bei Offshore-Erdöl- und –Erdgasaktivitäten**
 § 222b. (1) Für die folgenden Absätze gelten folgende Begriffsbestimmungen:
@@ -2307,7 +2307,7 @@ festzusetzen und den gemäß den zur Verfügung gestellten Notfallplänen (§ 18
 (2) In Österreich registrierte Unternehmen, die selbst oder über Tochterunternehmen Offshore-Erdöl- und –Erdgasaktivitäten außerhalb der Europäischen Union als Lizenzinhaber oder Betreiber durchführen, haben dem Bundesminister für Wissenschaft, Forschung und Wirtschaft auf Anfrage über die Umstände eines schweren Unfalls, bei dem sie beteiligt waren, binnen einem Monat Bericht zu erstatten. In der Berichtsanfrage ist anzugeben, welche Informationen im Einzelnen erforderlich sind. Die Berichtsanfrage hat sich nicht auf personenbezogene Daten im Sinne des § 4 Z 1 des Datenschutzgesetzes 2000 zu beziehen.
 (3) Kommen für die Berichtspflicht nach Abs. 2 mehrere Unternehmen in Betracht, ist vorrangig das in Österreich registrierte Tochterunternehmen, das die Offshore-Erdöl- und –Erdgasaktivitäten als Lizenzinhaber oder Betreiber ausübt, selbst berichtspflichtig.
 (4) Der Bundesminister für Wissenschaft, Forschung und Wirtschaft hat einen Bericht nach Abs. 2 an die Europäische Kommission weiterzuleiten.
-(Anm.: Abs. 5 tritt mit 10.8.2015 in Kraft).
+(5) Ein Unternehmen hat dem Bundesminister für Wissenschaft, Forschung und Wirtschaft unverzüglich zu melden, dass es selbst oder über Tochterunternehmen Tätigkeiten ausübt, für die eine Berichtspflicht nach Abs. 2 in Betracht kommt, sowie den Ort der Ausübung und die Angabe, ob das Unternehmen selbst oder über Tochterunternehmen als Lizenzinhaber oder Betreiber Offshore-Erdöl- und –Erdgasaktivitäten außerhalb der Europäischen Union durchführt. Änderungen der für die Berichtspflicht maßgeblichen Verhältnisse sind dem Bundesminister für Wissenschaft, Forschung und Wirtschaft ebenso zu melden.
 
 ## § 223
 <!-- {"label":"§ 223","id":"NOR40172332","since":"2015-07-10","amended_by":"BGBl. I Nr. 80/2015"} -->
