@@ -362,13 +362,15 @@ solchen Falle verhalten, den der Rechtsanschauung der Aufsichtsbehörde entsprec
 § 28. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird und nichts anderes bestimmt ist, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40053678","since":"2004-09-01","amended_by":"BGBl. I Nr. 73/2004"} -->
+<!-- {"label":"§ 29","id":"NOR40173540","since":"2015-08-14","amended_by":"BGBl. I Nr. 110/2015"} -->
 
 **In- und Außer-Kraft-Treten**
 § 29. (1) § 11 Abs. 1 lit. c letzter Halbsatz, § 17 Abs. 4 lit. b, § 25 Abs. 1 erster Satz, § 25 Abs. 4 sowie § 28 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 treten mit 1. Jänner 1995 in Kraft.
 (2) § 11a Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 treten mit 1. Jänner 2002 in Kraft.
 (3) §§ 16a bis 16e in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit 1. Juli 2003 in Kraft.
 (4) Die § 1, § 2, § 3, § 4, § 4a, § 5 lit. d, § 5a, § 6, § 7, § 8, § 9, § 10, § 16b Abs. 1, § 16b Abs. 2 Z 1 bis 3 und Z 5, § 16e, § 16f, § 17, § 17a, § 17b, § 17c, § 17d, § 17e, § 17f, § 17g, § 18, § 19, § 21, § 22, § 24, § 25 und der V. Abschnitt in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2004, treten mit 1. September 2004 in Kraft.
+(5) Die §§ 1 bis 10, §§ 18 bis 25 sowie § 27 samt Überschrift in der Fassung des Budgetbegleitgesetzes 2009, BGBl. I Nr. 52/2009, treten mit Ablauf des 30. September 2015 außer Kraft.
+(6) Die §§ 1 bis 9c, die Überschrift des § 26, § 30 sowie § 31 in der Fassung der Wissenschaftsfonds-Novelle 2015, BGBl. I Nr. 110/2015, treten mit 1. Oktober 2015 in Kraft.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40106197","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
