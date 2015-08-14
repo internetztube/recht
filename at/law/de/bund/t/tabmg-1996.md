@@ -31,7 +31,7 @@ language_status: "official"
 § 3. Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, obliegt die Verwaltung des Tabakmonopols der Monopolverwaltung GmbH (§ 13).
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12054686","since":"1996-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40174271","since":"2015-08-14","amended_by":"BGBl. I Nr. 111/2015"} -->
 
 **Handel mit Tabakerzeugnissen**
 § 5. (1) Der Großhandel mit Tabakerzeugnissen ist den nach § 6 berechtigten Personen oder Personenvereinigungen vorbehalten. Großhandel im Sinne dieses Bundesgesetzes ist der gewerbliche Vertrieb von Tabakerzeugnissen im Monopolgebiet, der nicht auf Grund eines Bestellungsvertrages (§ 34 Abs. 1) betrieben wird oder nicht gemäß Abs. 5 oder § 40 Abs. 1 erlaubt ist.
@@ -39,6 +39,7 @@ language_status: "official"
 (3) Der Handel mit Tabakerzeugnissen ist verboten, soweit er nicht auf Grund einer Bestellung zum Tabaktrafikanten oder einer Bewilligung als Großhändler (§ 6) betrieben wird oder nicht gemäß Abs. 5 oder § 40 Abs. 1 erlaubt ist.
 (4) Handel im Sinne des Abs. 3 ist das gewerbsmäßige Inverkehrbringen von Tabakerzeugnissen im Monopolgebiet.
 (5) Kann die Abgabe von Tabakerzeugnissen unter Freilassung von der Tabaksteuer erfolgen, dürfen solche Tabakerzeugnisse im Rahmen der diplomatischen und berufskonsularischen Beziehungen und zur Durchführung zwischenstaatlicher Verträge sowie auf Flughäfen, in Flugzeugen und auf Donauschiffen an Reisende und als Bordvorrat abgegeben werden.
+(Anm.: Abs. 6 aufgehoben durch VfGH, BGBl. I Nr. 111/2015)
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40043957","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -545,7 +546,7 @@ Dieser Zuschlag ist jeweils dem Solidaritäts- und Strukturfonds für Tabaktrafi
 (2) Der Bundesminister für Finanzen kann in Angelegenheiten des Tabakmonopols, die in seine Zuständigkeit fallen, erforderliche Ermittlungen auch durch die ihm unterstellten Abgabenbehörden vornehmen lassen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12054722","since":"1996-01-01"} -->
+<!-- {"label":"§ 42","id":"NOR40174273","since":"2015-08-14","amended_by":"BGBl. I Nr. 111/2015"} -->
 
 **Strafbestimmungen**
 § 42. Vorsätzliche Zuwiderhandlungen gegen die Bestimmungen des § 5 Abs. 3, soweit sie nicht Finanzvergehen nach §§ 44 oder 46 des Finanzstrafgesetzes darstellen, und vorsätzliche Zuwiderhandlungen gegen die Bestimmungen der §§ 8 Abs. 7, 11, 36 Abs. 11 und 14 und § 40 sind Finanzordnungswidrigkeiten und nach § 51 Abs. 2 des Finanzstrafgesetzes zu bestrafen.
@@ -620,7 +621,7 @@ Dieser Zuschlag ist jeweils dem Solidaritäts- und Strukturfonds für Tabaktrafi
 § 47f. § 38 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2012, tritt mit 1. Jänner 2013 in Kraft.
 
 ## § 47g
-<!-- {"label":"§ 47g","id":"NOR40166817","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 47g","id":"NOR40174274","since":"2015-08-14","amended_by":"BGBl. I Nr. 111/2015"} -->
 
-§ 47g. (1) § 1 Abs. 1, § 1 Abs. 2a bis 2c, § 5 Abs. 2 und 6 und § 42, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2014, treten mit 1. Oktober 2015 in Kraft. § 7 Abs. 5, § 8 Abs. 1, 4 und 8, § 9 Abs. 1 und 2, § 11 Abs. 1, 3 und 4, sowie § 14a Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2014, treten mit 1. April 2015 in Kraft. § 38a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2014, tritt mit Ablauf des 31. Dezember 2014 in Kraft.
+§ 47g. (1) § 1 Abs. 1, in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2014, treten mit 1. Oktober 2015 in Kraft. § 7 Abs. 5, § 8 Abs. 1, 4 und 8, § 9 Abs. 1 und 2, § 11 Abs. 1, 3 und 4, sowie § 14a Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2014, treten mit 1. April 2015 in Kraft. § 38a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2014, tritt mit Ablauf des 31. Dezember 2014 in Kraft.
 (2) § 8 Abs. 1 und 8, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2014, sind auf Fälle anzuwenden, in denen der Bestellungseingang nach dem 31. März 2015 erfolgt. § 8 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2014 ist auf Fälle anzuwenden, in denen die Zustellung nach dem 31. März 2015 erfolgt.
