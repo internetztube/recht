@@ -1431,10 +1431,11 @@ Staatsbürgern mit Hauptwohnsitz im Ausland sind auf deren Ansuchen vom zuständ
 (BGBl. Nr. 231/1977, Art. I Z 33)
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40170519","since":"2015-06-19","amended_by":"BGBl. I Nr. 67/2015"} -->
+<!-- {"label":"§ 82","id":"NOR40173375","since":"2015-08-14","amended_by":"BGBl. I Nr. 104/2015"} -->
 
 **Inkrafttreten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
+(1a) Verordnungen auf Grund der Änderungen durch die in den vorstehenden Absätzen genannten Bundesgesetze können bereits von dem ihrer Kundmachung folgenden Tag an erlassen werden. Sie treten frühestens mit dem jeweils in den nachstehenden Absätzen genannten Zeitpunkt in Kraft.
 (2) Die folgenden Paragraphen in der Fassung des Bundesgesetzes BGBl. Nr. 455/1992 treten wie folgt in Kraft:
 - 1. § 2a, § 18 Abs. 12, § 22 Abs. 8 und 11, § 48, § 57 Abs. 5, § 70 Abs. 1, § 71 Abs. 1 und 2, § 74 Abs. 4 sowie die Änderung der Bezeichnung des Bundesministers und des Bundesministeriums für Unterricht, Kunst und Sport mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt;
 - 2. § 3 Abs. 6 und 7a, § 18 Abs. 1 und 11, § 19 Abs. 2, § 21, § 22 Abs. 2 lit. e und g bis k, § 26, § 29 Abs. 5 und 5a, § 30, § 31b Abs. 1, § 35 Abs. 1 und 2, § 42 Abs. 6, 6a, 8 und 9 sowie § 78 Abs. 1 mit 1. September 1992;
@@ -1527,8 +1528,8 @@ Anwendung.
 - 1. § 17 Abs. 1, § 19 Abs. 3a und § 23 Abs. 1a in der Fassung der Z 3, § 44a samt Überschrift, § 65a Abs. 1 und § 82d samt Überschrift treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. § 23 Abs. 1a in der Fassung der Z 4 und § 55b Abs. 3 treten mit 1. September 2015 in Kraft; gleichzeitig tritt § 23 Abs. 1a in der Fassung der Z 3 außer Kraft;
 - 3. § 33 Abs. 2 und 3 tritt mit 1. September 2017 in Kraft.
-(6) Verordnungen auf Grund der Änderungen durch die in den vorstehenden Absätzen genannten Bundesgesetze können bereits von dem ihrer Kundmachung folgenden Tag an erlassen werden. Sie treten frühestens mit dem jeweils in den vorstehenden Absätzen genannten Zeitpunkt in Kraft.
 (6) § 31a Abs. 2 sowie § 82 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2015 treten mit 1. September 2015 in Kraft.
+(7) § 19 Abs. 2, § 20 Abs. 8, § 22 Abs. 4 und 8, § 25 Abs. 6, § 59 Abs. 4 und § 82c in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2015 treten mit 1. September 2015 in Kraft.
 
 ## § 82a
 <!-- {"label":"§ 82a","id":"NOR40019439","since":"2002-09-01","amended_by":"BGBl. I Nr. 78/2001"} -->
