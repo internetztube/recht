@@ -10619,6 +10619,13 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 (4) Personen, die am 31. Dezember 2016 nach den §§ 461 bis 471 pflichtversichert sind, bleiben weiterhin nach diesen Bestimmungen pflichtversichert, und zwar so lange, als die unständige Beschäftigung in der Land- und Forstwirtschaft ausgeübt wird und keine Änderung des maßgeblichen Sachverhaltes eintritt.
 (5) Die auf Grund des § 361 Abs. 3 erlassenen Bestimmungen der Satzung sind gleichzeitig mit Inkrafttreten der monatlichen Beitragsgrundlagenmeldung nach § 34 unter Berücksichtigung der sodann beim Versicherungsträger vorliegenden Datenlage auf das für die Vollziehung unumgänglich notwendige Ausmaß einzuschränken.
 
+## § 692
+<!-- {"label":"§ 692","id":"NOR40174086","since":"2015-08-14","amended_by":"BGBl. I Nr. 113/2015"} -->
+
+**Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 113/2015**
+§ 692. (1) Die §§ 11 Abs. 7, 23 Abs. 7, 31 Abs. 5 Z 12, 32a samt Überschrift, 32b samt Überschrift, 33 Abs. 1b, 35a samt Überschrift, 41 Abs. 4, 42 Abs. 1a, 42b samt Überschrift, 43 Abs. 4, 67a Abs. 6 und 6a, 111 Abs. 1, 111a, 148 Z 6, 149 Abs. 2, 338 Abs. 5 und 342 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2015 sowie die Überschrift zum 6. Unterabschnitt des Abschnittes III des Ersten Teiles und die Anlage 14 treten mit 1. Jänner 2016 in Kraft.
+(2) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu den §§ 148 Z 6 und 149 Abs. 2 innerhalb von sechs Monaten zu erlassen.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 

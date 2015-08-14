@@ -489,7 +489,7 @@ Im Falle der Z 1 ist vor der Bestätigung der Regionalbeirat anzuhören.
 - 2. die Geltungsdauer des Aufenthaltstitels.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40149358","since":"2014-01-01","amended_by":"BGBl. I Nr. 72/2013"} -->
+<!-- {"label":"§ 28","id":"NOR40173996","since":"2015-08-14","amended_by":"BGBl. I Nr. 113/2015"} -->
 
 **Strafbestimmungen**
 § 28. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet (§ 28c), begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde zu bestrafen,
@@ -515,7 +515,7 @@ mit Geldstrafe bis 2 000 Euro;
   - b) entgegen § 18 Abs. 12 die Arbeitsleistungen eines Ausländers, der von einem Unternehmen mit Betriebssitz in einem anderen Mitgliedstaat des Europäischen Wirtschaftsraumes zur Arbeitsleistung nach Österreich entsandt wird, in Anspruch nimmt,
 obwohl § 18 Abs. 12 Z 1 oder 2 nicht erfüllt ist und – im Fall der lit. b – auch keine EU-Entsendebestätigung ausgestellt wurde, bei unberechtigter Beschäftigung von höchstens drei Ausländern für jeden unberechtigt beschäftigten Ausländer mit Geldstrafe von 1 000 Euro bis 10 000 Euro, im Falle der erstmaligen und weiteren Wiederholung von 2 000 Euro bis 20 000 Euro, bei unberechtigter Beschäftigung von mehr als drei Ausländern für jeden unberechtigt beschäftigten Ausländer mit Geldstrafe von 2 000 Euro bis 20 000 Euro, im Falle der erstmaligen und weiteren Wiederholung von 4 000 Euro bis 50 000 Euro;
 - 5. wer entgegen § 32a Abs. 4 einen Ausländer, der gemäß § 32a Abs. 2 oder 3 unbeschränkten Arbeitsmarktzugang hat, ohne Freizügigkeitsbestätigung beschäftigt, mit Geldstrafe bis 1 000 Euro.
-(2) Die Verjährungsfrist (§ 31 Abs. 2 des Verwaltungsstrafgesetzes VStG 1950, BGBl. Nr. 172) für Verwaltungsübertretungen gemäß Abs. 1 beträgt ein Jahr.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 113/2015)
 (3) Die Eingänge aus den gemäß Abs. 1 verhängten Geldstrafen fließen dem Arbeitsmarktservice zu.
 (4) Abs. 1 ist nicht anzuwenden, wenn die Zuwiderhandlung vom Organ einer Gebietskörperschaft begangen worden ist. Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein solches Organ, so hat sie, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtige Organ untersteht (Art. 20 Abs. 1 erster Satz B-VG), zu erstatten, in allen anderen Fällen aber an die Aufsichtsbehörde.
 (5) Die Bezirksverwaltungsbehörde hat bei Übertretungen nach Abs. 1 Z 1 die unberechtigte Beschäftigung eines Ausländers zu schlechteren Lohn- und Arbeitsbedingungen als sie die jeweils anzuwendenden Normen der kollektiven Rechtsgestaltung vorsehen, bei der Strafbemessung als besonders erschwerend zu berücksichtigen.
@@ -523,6 +523,7 @@ obwohl § 18 Abs. 12 Z 1 oder 2 nicht erfüllt ist und – im Fall der lit. b �
 - 1. die Übertretung des von ihm unmittelbar beauftragten oder – im Fall der Auftragsweitergabe – jedes weiteren beauftragten Unternehmens bei der Auftragserfüllung wissentlich geduldet hat, oder
 - 2. seiner Verpflichtung gemäß § 26 Abs. 6 nicht nachgekommen ist.
 (7) Wird ein Ausländer in Betriebsräumen, an Arbeitsplätzen oder auf auswärtigen Arbeitsstellen eines Unternehmens angetroffen, die im allgemeinen Betriebsfremden nicht zugänglich sind, ist das Vorliegen einer nach diesem Bundesgesetz unberechtigten Beschäftigung von der Bezirksverwaltungsbehörde ohne weiteres anzunehmen, wenn der Beschäftiger nicht glaubhaft macht, daß eine unberechtigte Beschäftigung nicht vorliegt.
+(8) Bei Betriebsentsendung oder grenzüberschreitender Überlassung gilt die Verwaltungsübertretung als in dem Sprengel der Bezirksverwaltungsbehörde begangen, in dem der Arbeits(Einsatz)ort der nach Österreich entsandten oder überlassenen Arbeitnehmer liegt, bei wechselnden Arbeits(Einsatz)orten am Ort der Kontrolle.
 
 ## § 28a
 <!-- {"label":"§ 28a","id":"NOR40149359","since":"2014-01-01","amended_by":"BGBl. I Nr. 72/2013"} -->
