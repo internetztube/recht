@@ -5335,6 +5335,13 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 - 1. mit 1. Jänner 2016 § 35 Abs. 2a, 5b und 6;
 - 2. mit 1. Jänner 2017 die §§ 35 Abs. 5 und 132 Abs. 5.
 
+## § 360
+<!-- {"label":"§ 360","id":"NOR40174397","since":"2015-08-14","amended_by":"BGBl. I Nr. 113/2015"} -->
+
+**Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 113/2015**
+§ 360. (1) § 98 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2015 tritt mit 1. Jänner 2016 in Kraft.
+(2) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu § 98 Abs. 2 innerhalb von sechs Monaten zu erlassen.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
