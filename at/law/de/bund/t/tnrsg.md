@@ -13,11 +13,17 @@ language_status: "official"
 # Tabak- und Nichtraucherinnen- bzw. Nichtraucherschutzgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40059196","since":"2005-07-31","amended_by":"BGBl. I Nr. 167/2004"} -->
+<!-- {"label":"§ 1","id":"NOR40173512","since":"2015-08-14","amended_by":"BGBl. I Nr. 101/2015"} -->
 
 **Begriffsbestimmungen**
 § 1. Im Sinne dieses Bundesgesetzes gilt als
 - 1. „Tabakerzeugnis“ jedes Erzeugnis, das zum Rauchen, Schnupfen, Lutschen oder Kauen bestimmt ist, sofern es ganz oder teilweise aus Tabak, und zwar unabhängig davon, ob es sich um Tabak in gentechnisch veränderter oder unveränderter Form handelt, besteht,
+- 1a. „neuartiges Tabakerzeugnis“ jedes Tabakerzeugnis, das nicht in eine der Kategorien Zigaretten, Tabak zum Selbstdrehen, Pfeifentabak, Wasserpfeifentabak, Zigarren, Zigarillos, Kautabak, Schnupftabak und Tabak zum oralen Gebrauch fällt und erstmals nach dem 19. Mai 2014 in Verkehr gebracht wurde,
+- 1b. „elektronische Zigarette“ ein Erzeugnis, das zum Konsum nikotinhältigen oder nikotinfreien Dampfes (Nebels) mittels eines Mundstücks verwendet werden kann, oder jeder Bestandteil dieses Produkts, einschließlich einer Kartusche, eines Tanks, und des Gerätes ohne Kartusche oder Tank. Elektronische Zigaretten können Einwegprodukte oder mittels eines Nachfüllbehälters oder Tanks nachfüllbar sein oder mit Einwegkartuschen nachgeladen werden,
+- 1c. „Nachfüllbehälter“ ein Behältnis, das eine nikotinhältige oder nikotinfreie Flüssigkeit enthält, die zum Nachfüllen einer elektronischen Zigarette verwendet werden kann,
+- 1d. „pflanzliches Raucherzeugnis“ ein Erzeugnis auf der Grundlage von Pflanzen, Kräutern oder Früchten, das keinen Tabak enthält und mittels eines Verbrennungsprozesses konsumiert werden kann,
+- 1e. „verwandtes Erzeugnis“ jedes neuartige Tabakerzeugnis, pflanzliches Raucherzeugnis und die elektronische Zigarette,
+- 1f. „Wasserpfeifentabak“ ein Tabakerzeugnis, das mit Hilfe einer Wasserpfeife verwendet werden kann. Kann ein Erzeugnis sowohl in Wasserpfeifen als auch als Tabak zum Selbstdrehen verwendet werden, so gilt es als Tabak zum Selbstdrehen,
 - 2. „Inverkehrbringen“ das im Hinblick auf eine Abgabe an den Verbraucher erforderliche, gewerbsmäßige Vorrätig- und Feilhalten sowie die gewerbsmäßige Abgabe von Tabakerzeugnissen im Inland, wobei ein Inverkehrbringen dann nicht vorliegt, wenn durch geeignete Maßnahmen sichergestellt ist, daß ein Tabakerzeugnis, das den Vorschriften dieses Bundesgesetzes oder der auf seiner Grundlage erlassenen Verordnungen nicht entspricht, nicht an den Verbraucher gelangt,
 - 3. „Nikotin“ das beim Konsumieren von Tabakerzeugnissen aufgenommene Hauptalkaloid der Gruppe der Tabakalkaloide,
 - 4. „Packung“ die verkaufsfertige, zur Abgabe an den Verbraucher bestimmte Endverpackung von Tabakerzeugnissen,
@@ -293,7 +299,7 @@ haben für die Einhaltung der Bestimmungen der §§ 12 bis 13b einschließlich e
 § 16. Soweit dieses Bundesgesetz auf andere Bundesgesetze oder Rechtsakte der Europäischen Union verweist, sind deren Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40100935","since":"2008-08-12","amended_by":"BGBl. I Nr. 120/2008"} -->
+<!-- {"label":"§ 17","id":"NOR40173518","since":"2015-08-14","amended_by":"BGBl. I Nr. 101/2015"} -->
 
 § 17. (1) Die Bestimmungen der § 1 Z 11, § 2 Abs. 2 und 3, § 13 und § 13a treten mit 1. Jänner 2005 in Kraft.
 (2) Die Bestimmungen der § 1 Z 7 und 7a sowie § 11 treten mit 31. Juli 2005 in Kraft.
@@ -302,6 +308,8 @@ haben für die Einhaltung der Bestimmungen der §§ 12 bis 13b einschließlich e
 (5) § 5 Abs. 2 Z 10 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 105/2007 tritt mit 1. Juli 2008 in Kraft.
 (6) § 7a und § 14 Abs. 1 Z 1a dieses Bundesgesetzes in der Fassung BGBl. I Nr. 105/2007 treten mit 1. Jänner 2008 in Kraft und mit Ablauf des 31. Dezember 2010 außer Kraft.
 (7) Die §§ 13 Abs. 1 und 4, 13a, 13b, 13c sowie 14 Abs. 4 und 5 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 120/2008 treten mit 1. Januar 2009 in Kraft. Die §§ 13a und 14a dieses Bundesgesetzes in der Fassung vor der Novelle BGBl. I Nr. 120/2008 treten mit Ablauf des 31. Dezember 2008 außer Kraft.
+(Anm.: Abs. 8 wurde nicht vergeben)
+(9) § 12 samt Überschrift, § 13 samt Überschrift, § 13c, § 14 Abs. 4 und 5 sowie § 14a in der Fassung BGBl. I Nr. 101/2015 treten mit 1. Mai 2018 in Kraft. § 13a samt Überschrift und § 13b Abs. 4 in der Fassung vor der Novelle BGBl. I Nr. 101/2015 treten mit Ablauf des 30. April 2018 außer Kraft. § 13d in der Fassung BGBl. I Nr. 101/2015 tritt mit 20. Mai 2016 in Kraft und mit Ablauf des 30. April 2018 außer Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40167566","since":"2015-01-14","amended_by":"BGBl. I Nr. 5/2015"} -->
