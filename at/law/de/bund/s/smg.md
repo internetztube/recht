@@ -570,7 +570,7 @@ enthalten, sofern es sich nicht um eine die Grenzmenge (§ 31b) übersteigende M
 (2) Über Suchtmittel und in § 27 Abs. 1 Z 2 und 3 genannte Pflanzen und Pilze, die sichergestellt wurden und nicht für Beweiszwecke benötigt werden, kann die Staatsanwaltschaft nach Durchführung des in § 445a Abs. 1 der Strafprozessordnung, BGBl. 631/1975, vorgesehenen Verfahrens die Einziehung anordnen. Verlangt der Beschuldigte oder ein Haftungsbeteiligter die Entscheidung des Gerichts, so hat der Ankläger einen selbständigen Antrag auf Einziehung zu stellen, über den der Einzelrichter des Landesgerichts im Ermittlungsverfahren mit Beschluss zu entscheiden hat.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40124589","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 35","id":"NOR40173756","since":"2015-08-14","amended_by":"BGBl. I Nr. 112/2015"} -->
 
 **Vorläufiger Rücktritt von der Verfolgung durch die Staatsanwaltschaft**
 § 35. (1) Die Staatsanwaltschaft hat unter den in den Abs. 3 bis 7 genannten Voraussetzungen und Bedingungen von der Verfolgung einer Straftat nach den §§ 27 Abs. 1 und 2 oder 30, die ausschließlich für den eigenen persönlichen Gebrauch oder den persönlichen Gebrauch eines anderen begangen worden ist, ohne dass der Beschuldigte daraus einen Vorteil gezogen hat, unter Bestimmung einer Probezeit von einem Jahr bis zu zwei Jahren vorläufig zurückzutreten.
@@ -590,6 +590,7 @@ Eine Stellungnahme ist jedoch einzuholen, wenn gegen den Beschuldigten innerhalb
 (6) Bedarf der Beschuldigte einer gesundheitsbezogenen Maßnahme gemäß § 11 Abs. 2, so hat die Staatsanwaltschaft den vorläufigen Rücktritt von der Verfolgung davon abhängig zu machen, dass sich der Beschuldigte – hat er einen gesetzlichen Vertreter, mit dessen Zustimmung – bereit erklärt, sich einer solchen Maßnahme, gegebenenfalls einschließlich einer bis zu sechs Monate dauernden stationären Aufnahme, zu unterziehen. Ist eine solche Maßnahme trotz der Bereitschaft des Beschuldigten, sich dieser zu unterziehen, nicht zweckmäßig, nach den Umständen nicht möglich oder nicht zumutbar oder offenbar aussichtslos, so hat die Staatsanwaltschaft, soweit dies möglich und zweckmäßig ist, den vorläufigen Rücktritt davon abhängig zu machen, dass sich der Beschuldigte – hat er einen gesetzlichen Vertreter, mit dessen Zustimmung – bereit erklärt, während der Probezeit bestimmte Pflichten zu erfüllen, die als Weisungen (§ 51 StGB) erteilt werden könnten.
 (7) Der vorläufige Rücktritt von der Verfolgung kann, wenn dies zweckmäßig ist, auch davon abhängig gemacht werden, dass sich der Beschuldigte – hat er einen gesetzlichen Vertreter, mit dessen Zustimmung – bereit erklärt, sich durch einen Bewährungshelfer betreuen zu lassen.
 (8) Die Staatsanwaltschaft hat dem Beschuldigten mitzuteilen, dass die Durchführung eines Strafverfahrens gegen ihn unter den festgesetzten Bedingungen für eine Probezeit von einem Jahr bis zu zwei Jahren vorläufig unterbleibe, und ihn in sinngemäßer Anwendung des § 207 StPO zu belehren. Vom Rücktritt von der Verfolgung ist der Beschuldigte, das Bundesministerium für Gesundheit, Familie und Jugend und, wenn die Bezirksverwaltungsbehörde gemäß § 14 Abs. 1 Strafanzeige oder eine Stellungnahme erstattet hat, auch diese unverzüglich zu verständigen. Die Verständigung über den vorläufigen Rücktritt von der Verfolgung ist dem Beschuldigten zu eigenen Handen zuzustellen. Der Lauf der Probezeit beginnt mit der Zustellung der Verständigung. Die Probezeit wird in die Verjährungsfrist nicht eingerechnet. Im Übrigen sind die §§ 208 Abs. 3, 209 und 388 StPO sinngemäß anzuwenden.
+(9) Im Fall eines Abtretungsberichts (§ 13 Abs. 2b) hat die Staatsanwaltschaft, sofern sie nicht noch eine weitere Klärung des Sachverhalts für erforderlich hält, von der Verfolgung unmittelbar vorläufig zurückzutreten. Dies ist dem Beschuldigten unter Hinweis auf die Fortsetzungsgründe (§ 38 Abs. 1a) mitzuteilen; die Mitteilung ist zu eigenen Handen zuzustellen.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40093195","since":"2008-01-01","amended_by":"BGBl. I Nr. 110/2007"} -->
@@ -722,7 +723,7 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 § 46. Wird in anderen Bundesgesetzen auf eine Bestimmung des Suchtgiftgesetzes 1951 verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes eine neue Bestimmung wirksam wird, so ist dieser Verweis auf die entsprechende neue Bestimmung zu beziehen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40164054","since":"2014-08-12","amended_by":"BGBl. I Nr. 71/2014"} -->
+<!-- {"label":"§ 47","id":"NOR40173758","since":"2015-08-14","amended_by":"BGBl. I Nr. 112/2015"} -->
 
 § 47. (1) Dieses Bundesgesetz tritt, sofern Abs. 2 nicht anderes bestimmt, mit 1. Jänner 1998 in Kraft.
 (2) § 10 Abs. 2 tritt mit 1. Jänner 1998 oder, sofern Artikel 75 des Schengener Durchführungsübereinkommens von 1990 am 1. Jänner 1998 noch nicht in Kraft gesetzt ist, gleichzeitig mit dessen Inkraftsetzung in Kraft.
@@ -737,6 +738,7 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (11) § 6 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2011 tritt am 1. Jänner 2011, §§ 24c Abs. 1 Z 2 und 42 Abs. 1 treten am Tag nach der Kundmachung des Bundesgesetzes BGBl. I Nr. 21/2011 in Kraft.
 (12) § 42 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 (13) § 34 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 tritt mit 1. Jänner 2015 in Kraft.
+(14) § 12 Abs. 3, § 13 Abs. 2, 2a, 2b und 3, § 14 Abs. 1, § 24a Abs. 1 Z 1 sowie § 38 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2015 treten mit 1. Jänner 2016 in Kraft.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12141057","since":"1998-01-01"} -->
