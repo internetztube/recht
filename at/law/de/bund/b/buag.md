@@ -342,24 +342,24 @@ Die Summe der Zahl der Monatsentgelte aus zwei- oder mehrmaliger Geltendmachung 
 (3) Die Urlaubs- und Abfertigungskasse, Sachbereich Winterfeiertagsvergütung, hat einen Beitrag an die Gebarung Arbeitsmarktpolitik zu zahlen, der der Summe der Abschläge gemäß Abs. 1 Z 2 in einem Geschäftsjahr entspricht. Der Beitrag ist mit Abschluß des Geschäftsjahres (1. April) zu entrichten.
 
 ## § 13k
-<!-- {"label":"§ 13k","id":"NOR40153934","since":"2014-01-01","amended_by":"BGBl. I Nr. 137/2013"} -->
+<!-- {"label":"§ 13k","id":"NOR40173980","since":"2015-08-14","amended_by":"BGBl. I Nr. 113/2015"} -->
 
 **Zuschlag für Winterfeiertage**
-§ 13k. (1) Der Arbeitgeber hat für jeden Arbeitnehmer in den Zuschlagszeiträumen von April bis November (§ 22 Abs. 4) einen Zuschlag zum Lohn für den Sachbereich der Winterfeiertagsregelung zu entrichten.
+§ 13k. (1) Der Arbeitgeber hat für jeden Arbeitnehmer in den Zuschlagszeiträumen von April bis November (§ 22 Abs. 4) einen Zuschlag zum Lohn für den Sachbereich der Winterfeiertagsregelung zu entrichten. Der Zuschlag ist bargeldlos zu entrichten.
 (2) Die Zuschläge sind für jede in diesen Zeitraum fallende Anwartschaftswoche, zu entrichten. Die vom Arbeitgeber nicht zu leistenden Zuschläge sind von der Urlaubs- und Abfertigungskasse selbst zu entrichten.
 (3) Für die Berechnung, Vorschreibung und Einhebung des Zuschlages für den Sachbereich der Winterfeiertagsregelung gelten im übrigen die Bestimmungen für den Zuschlag für den Sachbereich der Urlaubsregelung (§§ 21a Abs. 2 letzter Satz und Abs. 3 bis 7, 22, 23, 25, 25a, 27, 28, 29) sinngemäß.
 (4) Der Zuschlag gemäß Abs. 1 ist auf Antrag der zuständigen kollektivvertragsfähigen Körperschaften der Arbeitnehmer und der Arbeitgeber durch Verordnung des Bundesministers für Arbeit, Soziales und Konsumentenschutz so festzulegen, dass aus der Summe der Eingänge an Zuschlägen der Aufwand der Urlaubs- und Abfertigungskasse für den Sachbereich der Winterfeiertagsregelung einschließlich des Verwaltungsaufwands gedeckt werden kann. Hinsichtlich der zeitlichen Lage der Winterfeiertage und des daraus resultierenden Aufwands kann eine mehrjährige Durchschnittsbetrachtung angestellt werden. Erfordert es die Gebarung, so ist durch Verordnung des Bundesministers für Arbeit, Soziales und Konsumentenschutz die Höhe des Zuschlages für den Sachbereich der Winterfeiertagsregelung entsprechend zu ändern.
 (5) Zur Durchführung der Winterfeiertagsregelung hat die Urlaubs- und Abfertigungskasse einen eigenen Sachbereich einzurichten. Als Geschäftsjahr gilt in diesem Sachbereich jeweils der Zeitraum von 1. April bis 31. März.
 
 ## § 13l
-<!-- {"label":"§ 13l","id":"NOR40163625","since":"2014-07-01","amended_by":"BGBl. I Nr. 68/2014"} -->
+<!-- {"label":"§ 13l","id":"NOR40173982","since":"2015-08-14","amended_by":"BGBl. I Nr. 113/2015"} -->
 
 **Abschnitt IIIb**
 **Überbrückungsgeld**
 **Anspruch auf Überbrückungsgeld**
 § 13l. (1) Arbeitnehmer haben nach Vollendung des 58. Lebensjahres, sofern sie in keinem Arbeitsverhältnis mehr stehen und im Anschluss an den Bezug von Überbrückungsgeld Anspruch auf eine Alterspension (Alters-, Korridor- oder Schwerarbeitspension) haben, einen einmaligen Anspruch auf Überbrückungsgeld bei Vorliegen von:
 - 1. mindestens 520 Beschäftigungswochen nach Vollendung des 40. Lebensjahres in einem Arbeitsverhältnis, das diesem Bundesgesetz sowie der Versicherungspflicht nach dem Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 189/1955 – ASVG unterliegt, und
-- 2. mindestens 30 Beschäftigungswochen in einem solchen Arbeitsverhältnis in den letzten zwei Jahren vor Inanspruchnahme des Überbrückungsgeldes.
+- 2. mindestens 30 Beschäftigungswochen in einem solchen Arbeitsverhältnis nach Vollendung des 56. Lebensjahres.
 Dies gilt auch für Arbeitnehmer im Sinne des § 33d Abs. 2.
 (2) Die monatliche Höhe des Überbrückungsgeldes beträgt das 169,5-fache des kollektivvertraglichen Stundenlohns, der sich aus der überwiegenden Einstufung des Arbeitnehmers in den letzten 52 Wochen vor Beendigung des Arbeitsverhältnisses ergibt. Kollektivvertragliche Lohnerhöhungen sind zu berücksichtigen. Dies gilt auch für den Zeitraum des Bezugs von Überbrückungsgeld. Mangels einer kollektivvertraglichen Regelung des Stundenlohns gilt der im letzten Arbeitsverhältnis vereinbarte und der Urlaubs- und Abfertigungskasse gemeldete Stundenlohn (§ 21a Abs. 3 letzter Satz) als Berechnungsgrundlage.
 (2a) Bei Arbeitnehmern, deren vereinbarte Wochenarbeitszeit ab der Vollendung des 40. Lebensjahres die gesetzliche Normalarbeitszeit oder eine durch Normen der kollektiven Rechtsgestaltung festgelegte kürzere Normalarbeitszeit unterschritten hat (Teilzeitarbeit), ist das 169,5-fache des kollektivvertraglichen Stundenlohns, der sich aus der überwiegenden Einstufung des Arbeitnehmers in den letzten 52 Wochen vor Beendigung des Arbeitsverhältnisses ergibt, mit der Anzahl der für den Arbeitnehmer auf Grund der Vereinbarung geltenden wöchentlichen Arbeitsstunden zu multiplizieren und das Produkt durch die Anzahl der für die übrigen Arbeitnehmer des Betriebes geltenden regelmäßigen wöchentlichen Arbeitsstunden zu dividieren. Fallen ab dem 40. Lebensjahr sowohl Beschäftigungszeiten mit kollektivvertraglicher oder gesetzlicher Normalarbeitszeit als auch Beschäftigungszeiten mit vertraglich vereinbarter kürzerer Arbeitszeit oder tatsächlich längerer Arbeitszeit an, so ist als Stundenzahl für die Berechnung des Überbrückungsgeldes die durchschnittliche sich aus dem Verhältnis der jeweiligen Beschäftigungszeiten zur Summe der Beschäftigungszeiten ergebende Stundenzahl heranzuziehen. Liegen mehr als 520 Beschäftigungswochen ab dem 40. Lebensjahr vor, so sind für die Berechnung jene Beschäftigungswochen mit der höchsten wöchentlichen Arbeitszeit heranzuziehen.
@@ -390,10 +390,10 @@ Dies gilt auch für Arbeitnehmer im Sinne des § 33d Abs. 2.
 (2) Der Antrag auf Gewährung einer Überbrückungsabgeltung bei Nichtinanspruchnahme von Überbrückungsgeld gemäß § 13m kann vom Arbeitnehmer oder vom Arbeitgeber nur binnen sechs Monaten nach Antritt der Alterspension (Alters-, Korridor- oder Schwerarbeitspension) des Arbeitnehmers gestellt werden. Der Arbeitnehmer hat die Erfüllung der Voraussetzungen für dessen Bezug, der Arbeitgeber die Beschäftigung eines solchen Arbeitnehmers nachzuweisen. Stellt nur einer der beiden einen Antrag, so hat die Urlaubs- und Abfertigungskasse dem jeweils anderen, den ihm gebührenden Anspruch auf Überbrückungsabgeltung unabhängig von einer Antragstellung zu gewähren.
 
 ## § 13o
-<!-- {"label":"§ 13o","id":"NOR40163635","since":"2014-07-01","amended_by":"BGBl. I Nr. 68/2014"} -->
+<!-- {"label":"§ 13o","id":"NOR40173983","since":"2015-08-14","amended_by":"BGBl. I Nr. 113/2015"} -->
 
 **Zuschlag**
-§ 13o. (1) Der Arbeitgeber hat für jeden Arbeitnehmer für alle Beschäftigungswochen ausgenommen Zeiten des Urlaubs einen Zuschlag zum Lohn zur Bestreitung des Aufwandes für das Überbrückungsgeld einschließlich der anteiligen Verwaltungskosten zu entrichten. Dieser beträgt für eine Kalenderwoche (Beschäftigungswoche) das 1,5fache des kollektivvertraglichen Stundenlohns. Unterschreitet die vereinbarte Wochenarbeitszeit im Durchschnitt die gesetzliche Normalarbeitszeit oder eine durch Normen der kollektiven Rechtsgestaltung festgelegte kürzere Normalarbeitszeit (Teilzeitarbeit), so ist das 1,5fache des kollektivvertraglichen Stundenlohns mit der Anzahl der für den Arbeitnehmer auf Grund der Vereinbarung geltenden wöchentlichen Arbeitsstunden zu multiplizieren und das Produkt durch die Anzahl der für die übrigen Arbeitnehmer des Betriebes geltenden regelmäßigen wöchentlichen Arbeitsstunden zu dividieren.
+§ 13o. (1) Der Arbeitgeber hat für jeden Arbeitnehmer für alle Beschäftigungswochen ausgenommen Zeiten des Urlaubs einen Zuschlag zum Lohn zur Bestreitung des Aufwandes für das Überbrückungsgeld einschließlich der anteiligen Verwaltungskosten zu entrichten. Dieser beträgt für eine Kalenderwoche (Beschäftigungswoche) das 1,5fache des kollektivvertraglichen Stundenlohns. Unterschreitet die vereinbarte Wochenarbeitszeit im Durchschnitt die gesetzliche Normalarbeitszeit oder eine durch Normen der kollektiven Rechtsgestaltung festgelegte kürzere Normalarbeitszeit (Teilzeitarbeit), so ist das 1,5fache des kollektivvertraglichen Stundenlohns mit der Anzahl der für den Arbeitnehmer auf Grund der Vereinbarung geltenden wöchentlichen Arbeitsstunden zu multiplizieren und das Produkt durch die Anzahl der für die übrigen Arbeitnehmer des Betriebes geltenden regelmäßigen wöchentlichen Arbeitsstunden zu dividieren. Der Zuschlag ist bargeldlos zu entrichten.
 (2) Der Zuschlag ist auch von Arbeitgebern mit Sitz außerhalb Österreichs zu entrichten, sofern sie einen Arbeitnehmer im Sinne des § 33d Abs. 2 beschäftigen. Kommt ein solcher Arbeitgeber dieser Verpflichtung nicht nach, gilt § 33h Abs. 2, 2a und 3. Im Übrigen gelten die §§ 22 Abs. 2a, Abs. 4 bis 6, 23, 23a, 23b Abs. 2 und 3, 25 Abs. 1, 1b und 2.
 (3) Der Zuschlag kann auf gemeinsamen Antrag der zuständigen kollektivvertragsfähigen Körperschaften durch Verordnung des Bundesministers für Arbeit, Soziales und Konsumentenschutz in einer geänderten Höhe so festgesetzt werden, dass aus der Summe der Eingänge an Zuschlägen der Aufwand der Urlaubs- und Abfertigungskasse für den Sachbereich Überbrückungsgeld einschließlich des Verwaltungsaufwandes gedeckt werden kann und darüber hinaus finanzielle Reserven in Höhe der Hälfte der jährlichen Auszahlungen für den Sachbereich aufgebaut werden können.
 
@@ -511,10 +511,10 @@ zu fördern.
 (4) Die Urlaubs- und Abfertigungskasse hat der Betrieblichen Vorsorgekasse nach § 33b von den eingehobenen Zuschlägen nach Abs. 3 binnen zwei Wochen nach deren Fälligkeit die Abfertigungsbeiträge zu überweisen.
 
 ## § 21a
-<!-- {"label":"§ 21a","id":"NOR40153942","since":"2015-01-01","amended_by":"BGBl. I Nr. 137/2013"} -->
+<!-- {"label":"§ 21a","id":"NOR40173984","since":"2015-08-14","amended_by":"BGBl. I Nr. 113/2015"} -->
 
 **Zuschlagsentrichtung**
-§ 21a. (1) Der Arbeitgeber hat für jeden Arbeitnehmer die gemäß § 21 festgesetzten Zuschläge nach Maßgabe der Abs. 2 bis 8 zu entrichten.
+§ 21a. (1) Der Arbeitgeber hat für jeden Arbeitnehmer die gemäß § 21 festgesetzten Zuschläge nach Maßgabe der Abs. 2 bis 8 bargeldlos zu entrichten.
 (2) Für den Sachbereich der Urlaubsregelung sind die Zuschläge für jede Anwartschaftswoche, ausgenommen für Zeiten des Urlaubes (§ 4) und Zeiten, für die eine Urlaubsersatzleistung (§ 9) gewährt wird, für den Sachbereich der Abfertigungsregelung die Zuschläge für jede Kalenderwoche (Beschäftigungswoche), ausgenommen für Zeiten des Grundwehr- oder Ausbildungs- oder ordentlichen Zivildienstes (§ 4 Abs. 3 lit. b) und Zeiten, für die eine Urlaubsersatzleistung (§ 9) gewährt wird, zu entrichten. Die vom Arbeitgeber nicht zu leistenden Zuschläge sind von der Urlaubs- und Abfertigungskasse selbst zu leisten. Für Teile von Anwartschaftswochen (Beschäftigungswochen) nach § 6 Abs. 3 sowie Teile von Anwartschaftswochen, die aus dem Ende oder Beginn des Kalendermonats in dieser Woche entstehen, sind tageweise Zuschläge zu leisten, wobei für jeden Arbeitstag ein Fünftel des Wochenzuschlags zu leisten ist.
 (3) Der Berechnung der für den einzelnen Arbeitnehmer zu leistenden Zuschläge ist, soweit es den Zuschlag
 - 1. für den Sachbereich der Urlaubsregelung betrifft,
@@ -850,7 +850,7 @@ zu übermitteln.
 - 2. Die Durchführungsverordnung zum Bauarbeiter-Urlaubsgesetz vom 26. Mai 1946, BGBl. Nr. 114, in der Fassung der Verordnungen BGBl. Nr. 192/1946, 260/1956 und 445/1971.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40166376","since":"2014-12-17","amended_by":"BGBl. I Nr. 94/2014"} -->
+<!-- {"label":"§ 40","id":"NOR40173989","since":"2015-08-14","amended_by":"BGBl. I Nr. 113/2015"} -->
 
 **Wirksamkeitsbeginn**
 § 40. (1) Dieses Bundesgesetz tritt am 1. Jänner 1973 in Kraft. §§ 13a Abs. 1 Z 5 und 5a, 13e Abs. 1 erster Satz und Abs. 3, 13f Abs. 2, 25a Abs. 7 und 29 Abs. 1 lit. a in der Fassung des Bundesgesetzes BGBl. Nr. 835/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -897,6 +897,7 @@ zu übermitteln.
 (27) § 17 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 tritt mit 1. Jänner 2015 in Kraft.
 (28) § 2 Abs. 1 und 3, § 4a Abs. 1 und 2, § 8 Abs. 7, § 9 Abs. 1, 2, 5 und 6, § 13a Abs. 1 und 1a, § 13c Abs. 5, § 13l Abs. 1 bis 4, 7 und 8, § 13m Abs. 1 und 2, 13n Abs. 2, § 13o, die Überschrift des § 19, § 19 Abs. 2a und 6, § 25 Abs. 1b, § 25a Abs. 7, § 31 Abs. 4 und § 40 Abs. 26 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2014 treten mit 1. Juli 2014 in Kraft. Endet das Arbeitsverhältnis im Zeitraum vom 1. Juli 2014 und 31. Oktober 2014 kann der Antrag auf Urlaubsersatzleistung jedenfalls bis 5. November 2014 bei der Urlaubs- und Abfertigungskasse eingebracht werden. Die Verrechnung der Urlaubsersatzleistung hat durch die Urlaubs- und Abfertigungskasse mit 10. November 2014 zu erfolgen; die Sozialversicherung beginnt abweichend von § 11 Abs. 2 ASVG mit 1. November 2014. Der Zuschlag gemäß § 13o beträgt im Jahr 2014 für eine Kalenderwoche (Beschäftigungswoche) das 0,8fache des kollektivvertraglichen Stundenlohns.
 (29) § 24 Z 3, § 31 Abs. 3, § 32, § 33d Abs. 1, § 33g Abs. 1, 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2014 treten mit 1. Jänner. 2015 in Kraft. § 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2014 ist auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2014 ereignen.
+(30) § 13k Abs. 1, § 13l Abs. 1 Z 2, § 13o Abs. 1 und § 21a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2015 treten mit dem der Kundmachung folgenden Tag in Kraft. § 22 Abs. 5, § 23b Abs. 4, § 23c, 23d, § 31a Abs. 1a und § 33h Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2015 treten mit 1. Jänner 2016 in Kraft. § 13l Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2015 gilt für Antragstellungen, die sich auf einen Bezugsbeginn nach dem 31. Dezember 2015 beziehen; für Antragstellungen, die sich auf einen Bezugsbeginn vor dem 1. Jänner 2016 beziehen, gilt § 13l Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2014.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40040313","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
