@@ -393,7 +393,7 @@ Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen
 - 4. im übrigen der Bundesminister für Unterricht, Kunst und Kultur.
 
 ## Art. 2 § 26
-<!-- {"label":"Art. 2 § 26","id":"NOR40153557","since":"2013-08-01","amended_by":"BGBl. I Nr. 154/2013"} -->
+<!-- {"label":"Art. 2 § 26","id":"NOR40173384","since":"2015-08-14","amended_by":"BGBl. I Nr. 104/2015"} -->
 
 § 26. (1) § 1 Abs. 7, § 3 Abs. 2, § 8 Abs. 2, § 11 Abs. 1, § 12 Abs. 9 und 11, § 13, § 16 Abs. 2, § 18 Abs. 2 sowie § 25 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 186/1993 treten gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *) in Kraft.
 (2) § 1 Abs. 7, § 3, § 4 Abs. 2, § 5 Z 2, § 6, § 9 Abs. 1, § 10, § 11 Abs. 2, § 12 Abs. 2 bis 6 und 8 bis 10, § 18 Abs. 2 und 3 sowie § 24a dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 640/1994 treten mit 1. September 1994 in Kraft.
@@ -427,6 +427,7 @@ Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen
 (15) Bis 31. Dezember 2016 sind § 9 Abs. 1, § 13 Z 3 und § 25 Z 3 auch auf Schulen für den medizinisch-technischen Fachdienst anzuwenden.
 (16) Der Einleitungssatz zu § 13 sowie § 13 Z 2, 3 und 4, § 14 Abs. 3 sowie § 16 Abs. 2 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2013 treten mit 1. Jänner 2014 in Kraft. Gleichzeitig tritt § 16 Abs. 4 außer Kraft.
 (17) § 1b Abs. 1, § 2 samt Überschrift, § 3 Abs. 6, § 10 Abs. 6, § 11 Abs. 1, § 12 Abs. 5 Z 1, § 12 Abs. 9, § 14 Abs. 3 und 6, § 15 Abs. 5 bis 10, § 16 Abs. 3 und 8 sowie § 17 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 154/2013 treten mit 1. September 2013 in Kraft. Gleichzeitig treten § 1b Abs. 4 letzter Satz, § 8 und § 12 Abs. 4 außer Kraft.
+(18) § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2015 tritt mit 1. September 2015 in Kraft. Gleichzeitig tritt § 3 Abs. 1a außer Kraft.
 _____________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
