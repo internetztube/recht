@@ -133,11 +133,12 @@ language_status: "official"
 - 4. hinsichtlich der übrigen Bestimmungen die Bundesministerin für Justiz.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40162148","since":"2014-05-27","amended_by":"BGBl. I Nr. 33/2014"} -->
+<!-- {"label":"§ 14","id":"NOR40173497","since":"2015-08-14","amended_by":"BGBl. I Nr. 105/2015"} -->
 
 **In-Kraft-Treten**
 § 14. (1) Dieses Bundesgesetz tritt mit 29. Dezember 2006 in Kraft.
 (2) Z 1 des Anhangs in der Fassung des Verbraucherrechte-Richtlinie-Umsetzungsgesetzes, BGBl. I Nr. 33/2014, tritt mit 13. Juni 2014 in Kraft.
+(3) Z 1 lit. j und k des Anhangs in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2015 tritt mit 9. Jänner 2016 in Kraft.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40081269","since":"2006-12-29"} -->
