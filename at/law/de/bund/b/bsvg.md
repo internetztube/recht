@@ -5737,6 +5737,13 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 **Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 79/2015**
 § 349. Die §§ 23 Abs. 10 und 123 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2015 treten mit 1. Jänner 2017 in Kraft.
 
+## § 352
+<!-- {"label":"§ 352","id":"NOR40174423","since":"2015-08-14","amended_by":"BGBl. I Nr. 113/2015"} -->
+
+**Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 113/2015**
+§ 352. (1) § 92 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2015 tritt mit 1. Jänner 2016 in Kraft.
+(2) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu § 92 Abs. 2 innerhalb von sechs Monaten zu erlassen.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
