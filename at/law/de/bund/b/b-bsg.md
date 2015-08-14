@@ -1421,10 +1421,10 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 - 2. die auf Grund des Bundes-Bedienstetenschutzgesetzes erlassenen Verordnungen.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40168610","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
+<!-- {"label":"§ 107","id":"NOR40173527","since":"2015-08-14","amended_by":"BGBl. I Nr. 101/2015"} -->
 
 **Inkrafttreten**
-§ 107. (1) (Anm.: Durch Art. 2 § 2 Abs. 2 Z 69, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
+§ 107. (Anm.: Abs. 1 durch Art. 2 § 2 Abs. 2 Z 69, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (2) Die übrigen Bestimmungen dieses Bundesgesetzes treten mit 1. Juni 1999 in Kraft, soweit im 9. Abschnitt nicht anderes bestimmt wird.
 (3) Verordnungen auf Grund dieses Bundesgesetzes können bereits vor dem in Abs. 1 und 2 genannten Zeitpunkt erlassen werden, sie treten aber frühestens mit diesem Zeitpunkt in Kraft.
 (4) § 56 Abs. 1 und 2, § 63 Abs. 1 Z 2 und 3, § 73 Abs. 1 Z 3 und Abs. 2, § 76 Abs. 2, § 90 Abs. 1 und 2, § 91 Abs. 4, § 92, § 99 Abs. 3 und § 108 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 treten mit 1. April 2000 in Kraft.
@@ -1437,6 +1437,7 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 (9) § 19 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2012 tritt mit 1. Juli 2013 in Kraft.
 (10) Die § 4 und § 82 betreffenden Zeilen des Inhaltsverzeichnisses, § 2 Abs. 10, 11, 11a und 13, § 3 Abs. 1, die Überschrift zu § 4, § 4 Abs. 1, 5 und 6, § 7 Z 4a und 7, § 10 Abs. 1, § 15 Abs. 1, § 23 Abs. 5, § 40 Abs. 7, § 41 Abs. 4 Z 1, § 52 Z 5, § 56 Abs. 1 und 2, § 57 Abs. 6, § 60 Abs. 2, § 62 Abs. 5 und 7, § 67 Abs. 5 Z 4, § 73 Abs. 1 Z 3 und Abs. 2, § 76 Abs. 3, § 80 Abs. 1 und 3, die Überschrift zu § 82, § 82 Abs. 1 und 3, § 84 Abs. 3 Z 3, § 98 Abs. 2, § 99 Abs. 5 sowie § 101 Abs. 5 Z 1, 3 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 210/2013 treten mit 1. Jänner 2014 in Kraft. § 101 Abs. 3 und 5 Z 4 tritt mit 1. Jänner 2014 außer Kraft.
 (11) § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2015 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(12) § 92 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2015 tritt mit 1. September 2015 in Kraft und ist bereits auf den Bericht für das Jahr 2015 anzuwenden.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR40115515","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
