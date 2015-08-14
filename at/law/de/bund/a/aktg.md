@@ -2462,7 +2462,7 @@ die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erh
 § 260. Für Aktiengesellschaften, die auf Grund der hiefür geltenden gesetzlichen Bestimmungen als gemeinnützige Bauvereinigungen anerkannt sind, gelten die §§ 201 bis 211, 260, 274 und 275 UGB sinngemäß, die §§ 268 bis 273 und 276 UGB gelten nicht.
 
 ## § 262
-<!-- {"label":"§ 262","id":"NOR40167759","since":"2015-01-14","amended_by":"BGBl. I Nr. 22/2015"} -->
+<!-- {"label":"§ 262","id":"NOR40173819","since":"2015-08-14","amended_by":"BGBl. I Nr. 112/2015"} -->
 
 **FÜNFZEHNTER TEIL**
 **Übergangs- und Schlußbestimmungen**
@@ -2501,6 +2501,7 @@ die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erh
 (32) § 61 Abs. 5 und § 258 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, treten mit 1. Oktober 2014 in Kraft. § 61 Abs. 5 ist auf Dividendenansprüche aus Gewinnverwendungsbeschlüssen anzuwenden, die nach dem 30. September 2014 gefasst werden. § 258 Abs. 1 in der nunmehrigen Fassung ist auf Sachverhalte anzuwenden, die sich nach dem 30. September 2014 ereignen.
 (33) Ausgegebene Urkunden über Inhaberaktien oder Zwischenscheine, die aufgrund des Gesellschaftsrechts-Änderungsgesetzes 2011, BGBl. I Nr. 53/2011, oder wegen des genannten Bundesgesetzes beschlossener Änderungen der Satzung unzulässig geworden sind, gelten mit Ablauf des 30. September 2014 als gemäß § 67 für kraftlos erklärt.
 (34) § 45 Abs. 1, § 51 Abs. 2 und 3, § 65 Abs. 2 und 5, § 66 Abs. 1 und 2, § 66a, § 79, § 86 Abs. 2 und 3, § 90 Abs. 1, § 95 Abs. 5, § 96 Abs. 2 und 3, § 118 Abs. 1, § 192 Abs. 3, § 211 Abs. 2 und § 258 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2015 treten mit 20. Juli 2015 in Kraft und sind erstmalig auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen. Auf Geschäftsjahre, die vor dem 1. Jänner 2016 begonnen haben, sind die Bestimmungen in der Fassung vor dem Bundesgesetzes BGBl. I Nr. 22/2015 weiterhin anzuwenden. § 258 Abs. 1 ist auf Verstöße gegen die in § 258 Abs. 1 genannten Pflichten anzuwenden, die nach dem 19. Juli 2015 gesetzt werden oder fortdauern.
+(35) § 84 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2015 tritt mit 1. Jänner 2016 in Kraft; § 255 tritt mit Ablauf des 31. Dezember 2015 außer Kraft.
 
 ## § 266
 <!-- {"label":"§ 266","id":"NOR40109421","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->

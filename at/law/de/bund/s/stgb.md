@@ -3517,6 +3517,16 @@ Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen 
 (1) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
 (2) Die §§ 53 und 54 des Strafgesetzbuches in der Fassung dieses Bundesgesetzes sind auch auf vor dem In-Kraft-Treten begangene Taten anzuwenden, sofern die bedingte Entlassung nach dem In-Kraft-Treten ausgesprochen wird.
 
+## Art. 13
+<!-- {"label":"Art. 13","id":"NOR40173749","since":"2015-08-14"} -->
+
+**Artikel 13**
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 112/2015, zu den §§ 19a, 33, 64, 120, 126a, 126b, 128 und 289, BGBl. Nr. 60/1974)**
+(1) Artikel 1 Z 2 und Artikel 3 Z 28 dieses Bundesgesetzes dient der Umsetzung der Richtlinie 2014/42/EU des Europäischen Parlaments und des Rates über die Sicherstellung und Einziehung von Erträgen aus Straftaten in der EU ABl. Nr. L 127 vom 29.04.2014 S 39 in der Fassung der Berichtigung ABl. Nr. L 138 vom 13.05.2014 S 114.
+(2) Artikel 1 Z 13 und 182 dieses Bundesgesetzes dienen der Umsetzung der Richtlinie 2014/62/EU des Europäischen Parlaments und des Rates zum strafrechtlichen Schutz des Euro und anderer Währungen gegen Geldfälschung und zur Ersetzung des Rahmenbeschlusses 2000/383/JI des Rates, ABl. Nr. L 151 vom 21.05.2014 S 1.
+(3) Artikel 1 Z 6, 54, 65 bis 69 dieses Bundesgesetzes dienen der Umsetzung Richtlinie des Europäischen Parlaments und des Rates über Angriffe auf Informationssysteme und zur Aufhebung des Rahmenbeschlusses 2005/222/JI des Rates ABl. Nr. L 218 vom 14.08.2013 S 8.
+
 ## Art. 14
 <!-- {"label":"Art. 14","id":"NOR40105226","since":"2009-04-09"} -->
 

@@ -1445,7 +1445,7 @@ erforderlich scheint.
 - 4. „Obduktion“ die Öffnung einer Leiche durch einen Sachverständigen zum Zweck der Feststellung von Anlass und Ursache des Todes oder von anderen für die Aufklärung einer Straftat wesentlichen Umständen.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40164024","since":"2015-01-01","amended_by":"BGBl. I Nr. 71/2014"} -->
+<!-- {"label":"§ 126","id":"NOR40173764","since":"2015-08-14","amended_by":"BGBl. I Nr. 112/2015"} -->
 
 **Sachverständige und Dolmetscher**
 § 126. (1) Sachverständige sind zu bestellen, wenn für Ermittlungen oder für Beweisaufnahmen besonderes Fachwissen erforderlich ist, über welches die Strafverfolgungsbehörden durch ihre Organe, besondere Einrichtungen oder bei ihnen dauernd angestellte Personen nicht verfügen. Dolmetscher sind im Rahmen der Übersetzungshilfe und dann zu bestellen, wenn eine Person vernommen wird, die der Verfahrenssprache nicht kundig ist (§ 56), oder für die Ermittlungen wesentliche Schriftstücke in die Verfahrenssprache zu übersetzen sind.
@@ -1454,7 +1454,7 @@ erforderlich scheint.
 (2b) Steht eine geeignete Person nach Abs. 2a nicht oder nicht rechtzeitig zur Verfügung oder besteht Grund zur Annahme, dass hinsichtlich aller nach Abs. 2a in Betracht kommenden Personen einer der Gründe des Abs. 4 vorliegt, so kann auch eine andere geeignete Person als Dolmetscher bestellt werden. Dabei ist vorrangig eine in die Gerichtssachverständigen- und Gerichtsdolmetscherliste (§ 2 Abs. 1 SDG) eingetragene Person zu bestellen, im Übrigen jedoch nach Abs. 2 letzter Satz vorzugehen. Wird eine solche Person durch die Kriminalpolizei als Dolmetscher bestellt, so richtet sich ihr Anspruch auf Abgeltung nach § 53b des Allgemeinen Verwaltungsverfahrensgesetzes (AVG), BGBl. Nr. 51/1991.
 (2c) Bei der Wahl von Sachverständigen oder Dolmetschern und der Bestimmung des Umfangs ihres Auftrags ist nach den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit vorzugehen.
 (3) Sachverständige sind von der Staatsanwaltschaft, für gerichtliche Ermittlungen oder Beweisaufnahmen (§§ 104, 105) und für das Hauptverfahren (§ 210 Abs. 2) jedoch vom Gericht zu bestellen. Werden Angehörige des wissenschaftlichen Personals einer Universitätseinheit als Sachverständige bestellt, so ist eine Ausfertigung des Auftrags auch dem Leiter der Einheit zuzustellen. Dem Beschuldigten ist eine Ausfertigung der Bestellung samt einer Information über seine Rechte nach Abs. 5 zuzustellen.
-(4) Für Sachverständige und Dolmetscher gelten die Befangenheitsgründe des § 47 Abs. 1 sinngemäß. Soweit sie befangen sind oder ihre Sachkunde in Zweifel steht, sind sie von der Staatsanwaltschaft, im Fall einer Bestellung durch das Gericht von diesem, von Amts wegen oder auf Grund von Einwänden (Abs. 5) ihres Amtes zu entheben, bei Vorliegen eines Befangenheitsgrundes gemäß § 47 Abs. 1 Z 1 und 2 bei sonstiger Nichtigkeit. Im Hauptverfahren kann die Befangenheit eines Sachverständigen oder Dolmetschers nicht bloß mit der Begründung geltend gemacht werden, dass er bereits im Ermittlungsverfahren tätig gewesen ist.
+(4) Für Sachverständige und Dolmetscher gelten die Befangenheitsgründe des § 47 Abs. 1 sinngemäß. Soweit sie befangen sind oder ihre Sachkunde in Zweifel steht, sind sie von der Staatsanwaltschaft, im Fall einer Bestellung durch das Gericht von diesem, von Amts wegen oder auf Grund von Einwänden (Abs. 5) ihres Amtes zu entheben, bei Vorliegen eines Befangenheitsgrundes gemäß § 47 Abs. 1 Z 1 und 2 bei sonstiger Nichtigkeit. Im Hauptverfahren kann die Befangenheit eines Dolmetschers nicht bloß mit der Begründung geltend gemacht werden, dass er bereits im Ermittlungsverfahren tätig gewesen ist.
 (5) Im Ermittlungsverfahren hat der Beschuldigte das Recht, binnen 14 Tagen ab Zustellung (Abs. 3), Kenntnis eines Befangenheitsgrundes oder Vorliegen begründeter Zweifel an der Sachkunde des Sachverständigen einen Antrag auf dessen Enthebung zu stellen, er kann auch die Bestellung im Rahmen gerichtlicher Beweisaufnahme verlangen und eine andere, nach den Kriterien der Sachkunde (Abs. 2) besser qualifizierte Person zur Bestellung vorschlagen. Will die Staatsanwaltschaft dem Begehren auf Umbestellung keine Folge geben oder wurde gerichtliche Beweisaufnahme verlangt, so hat sie den Antrag unverzüglich samt einer Stellungnahme dem Gericht vorzulegen. Wurde der Sachverständige durch das Gericht bestellt, so entscheidet es über einen Antrag nach dem ersten Satz mit Beschluss.
 
 ## § 127
@@ -4496,7 +4496,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 § 513. Bei den Erhebungen im Gnadenverfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sinngemäß anzuwenden. Dem Verurteilten ist auf Verlangen Einsicht in die Ergebnisse der Erhebungen zu gewähren.
 
 ## § 514
-<!-- {"label":"§ 514","id":"NOR40168821","since":"2015-02-21","amended_by":"BGBl. I Nr. 34/2015"} -->
+<!-- {"label":"§ 514","id":"NOR40173779","since":"2015-08-14","amended_by":"BGBl. I Nr. 112/2015"} -->
 
 **6. TEIL**
 **Schlussbestimmungen**
@@ -4529,10 +4529,11 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 (24) Die §§ 18, 20a Abs. 1 Z 6, 50, 52 Abs. 1, 56, 66 Abs. 1 Z 5, 106 Abs. 1, Abs. 3 und Abs. 5, 107 Abs. 1, 126 Abs. 2a und 2b, 164 Abs. 1, 171 Abs. 3 und Abs. 4, 198 Abs. 3, 381 Abs. 6 und § 393 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2013 treten mit 1. Jänner 2014 in Kraft.
 (25) § 76 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 tritt mit 1. November 2014, die §§ 1 Abs. 2 und 3, 2 Abs. 1, 26 Abs. 2, 31 Abs. 1, 32 Abs. 1 und 1a, 37 Abs. 2, 41 Abs. 1 bis 3, 42 Abs. 2 und 3, 48 Abs. 1 und 2, 91 Abs. 2, 100 Abs. 3a, 104 Abs. 1, 108 Abs. 2, 108a, 110 Abs. 1 und 3, 115 Abs. 1, 126 Abs. 3, 4 und 5, 175 Abs. 5, 178 Abs. 3, 194 Abs. 2, 204 Abs. 1 und 3, 205 Abs. 2 und 5, 222 Abs. 3, 232 Abs. 2, 249 Abs. 3, 266 Abs. 1, 393 Abs. 1a, 393a Abs. 1, 395 Abs. 5, 438, 451 Abs. 1, 489 Abs. 1 und 491 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 treten mit 1. Jänner 2015 in Kraft. § 75 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 tritt mit 31. Oktober 2014 außer Kraft.
 (26) §§ 285j, 294 Abs. 4, 467 Abs. 5 und 470 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2014 treten mit 1. Jänner 2015 in Kraft.
-(26) § 155 Abs. 1 Z 3 und § 157 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2014 treten mit 1. Jänner 2015 in Kraft.
-(26) § 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2014 tritt mit 1. Jänner 2015 in Kraft.
-(26) § 183 Abs. 2 und Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2015 treten mit 1. Juli 2015 in Kraft.
-(27) § 20a Abs. 1 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
+(27) § 155 Abs. 1 Z 3 und § 157 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2014 treten mit 1. Jänner 2015 in Kraft.
+(28) § 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2014 tritt mit 1. Jänner 2015 in Kraft.
+(29) § 183 Abs. 2 und Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2015 treten mit 1. Juli 2015 in Kraft.
+(30) § 20a Abs. 1 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
+(31) § 126 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2015 tritt mit dem der Kundmachung folgenden Tag, §§ 20a Abs. 1 und Abs. 3, 30 Abs. 1, 31 Abs. 2 und Abs. 3, 32 Abs. 1a und Abs. 1b, 61 Abs. 1, 155 Abs. 1, 156 Abs. 1, 161 Abs. 1, 172a Abs. 3, 192 Abs. 1, 198 Abs. 2 und 3, 204 Abs. 2 und 3, 206 Abs. 1, 230 Abs. 2, 355, 409a Abs. 2, 445 Abs. 2a, 489 Abs. 1, 492 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2015 treten mit 1. Jänner 2016 in Kraft.
 
 ## § 515
 <!-- {"label":"§ 515","id":"NOR40050676","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -4559,11 +4560,12 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 (10) Die Bestimmungen der § 32 Abs. 1 und Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 sind in Strafverfahren nicht anzuwenden, in denen vor ihrem Inkrafttreten Anklage eingebracht wurde. Die Bestimmung des § 108a in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 ist in jenen Strafverfahren anzuwenden, die nach ihrem Inkrafttreten beginnen (§ 1 Abs. 2).
 
 ## § 516a
-<!-- {"label":"§ 516a","id":"NOR40153726","since":"2013-09-24","amended_by":"BGBl. I Nr. 195/2013"} -->
+<!-- {"label":"§ 516a","id":"NOR40173780","since":"2015-08-14","amended_by":"BGBl. I Nr. 112/2015"} -->
 
 **Umsetzung von Richtlinien der Europäischen Union**
 § 516a. (1) §§ 50, 171 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2013 dienen der Umsetzung der Richtlinie 2012/13/EU über das Recht auf Belehrung und Unterrichtung in Strafverfahren ABl. Nr. L 142 vom 01. 06. 2012 S 1.
 (2) §§ 56, 164 Abs. 1, 381 Abs. 6 und 393 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2013 dienen der Umsetzung der Richtlinie 2010/64/EU über das Recht auf Dolmetschleistungen und Übersetzungen in Strafverfahren, ABl. Nr. L 280 vom 26. 10.2010 S 1.
+(3) § 445 Abs. 2a in der Fassung des Bundesgesetzblattes BGBl. I Nr. 112/2015 dient der Umsetzung der Richtlinie 2014/42/EU des Europäischen Parlaments und des Rates über die Sicherstellung und Einziehung von Erträgen aus Straftaten in der EU ABl. Nr. L 127 vom 29.04.2014 S 39 in der Fassung der Berichtigung ABl. Nr. L 138 vom 13.05.2014 S 114.
 
 ## § 517
 <!-- {"label":"§ 517","id":"NOR40050678","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -4629,6 +4631,17 @@ Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen 
 **(Anm.: aus BGBl. I Nr. 130/2001, zu den §§ 46, 108, 119, 143, 149d, 149e, 149f, 149h, 149i, 149j, 149k, 149o, 159, 160, 233, 235, 236, 242, 260, 326, 376, 381, 388, 393, 393a, 408, 414a, 445a, 494a, 495 und 497, BGBl. Nr. 631/1975)**
 (1) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
 (2) (Anm.: betrifft das Strafgesetzbuch)
+
+## Art. 13
+<!-- {"label":"Art. 13","id":"NOR40173781","since":"2015-08-14"} -->
+
+**Artikel 13**
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 112/2015, zu den §§ 19a,64,118a,126a,126b und 233, BGBl. Nr. 60/1974)**
+**(Anm.: aus BGBl. I Nr. 112/2015, zu § 355, BGBl. Nr. 631/1975)**
+(1) Artikel 1 Z 2 und Artikel 3 Z 28 dieses Bundesgesetzes dient der Umsetzung der Richtlinie 2014/42/EU des Europäischen Parlaments und des Rates über die Sicherstellung und Einziehung von Erträgen aus Straftaten in der EU ABl. Nr. L 127 vom 29.04.2014 S 39 in der Fassung der Berichtigung ABl. Nr. L 138 vom 13.05.2014 S 114.
+(2) Artikel 1 Z 13 und 182 dieses Bundesgesetzes dienen der Umsetzung der Richtlinie 2014/62/EU des Europäischen Parlaments und des Rates zum strafrechtlichen Schutz des Euro und anderer Währungen gegen Geldfälschung und zur Ersetzung des Rahmenbeschlusses 2000/383/JI des Rates, ABl. Nr. L 151 vom 21.05.2014 S 1.
+(3) Artikel 1 Z 6, 54, 65 bis 69 dieses Bundesgesetzes dienen der Umsetzung Richtlinie des Europäischen Parlaments und des Rates über Angriffe auf Informationssysteme und zur Aufhebung des Rahmenbeschlusses 2005/222/JI des Rates ABl. Nr. L 218 vom 14.08.2013 S 8.
 
 ## Art. 20
 <!-- {"label":"Art. 20","id":"NOR12160234","since":"1988-03-01"} -->
