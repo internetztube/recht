@@ -541,6 +541,12 @@ Anm. 1: vgl. BGBl. II Nr. 216/2009)
 **Inkrafttreten der Novelle BGBl. I Nr. 34/2015**
 § 31. § 1 Abs. 3 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
 
+## § 32
+<!-- {"label":"§ 32","id":"NOR40173995","since":"2015-08-14"} -->
+
+**Inkrafttreten der Novelle BGBl. I Nr. 113/2015**
+§ 32. § 3d Abs. 3, § 5 Abs. 1 und 2 sowie § 7 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2015 treten mit 1. Jänner 2016 in Kraft. Eine Verordnung gemäß § 5 Abs. 2 kann bereits ab dem Tag nach der Kundmachung dieses Bundesgesetzes erlassen werden, aber frühestens mit 1. Jänner 2016 in Kraft treten. Bis zum Inkrafttreten dieser Verordnung gelten § 5 Abs. 1 und 2 in der Fassung vor diesem Bundesgesetz weiter.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40168777","since":"2015-02-21"} -->
 
