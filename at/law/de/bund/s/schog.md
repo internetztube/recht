@@ -477,7 +477,7 @@ Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörun
 (4) Sonderschulen können als ganztägige Sonderschulen geführt werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40138335","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 25","id":"NOR40173367","since":"2015-08-14","amended_by":"BGBl. I Nr. 104/2015"} -->
 
 **§ 25. Organisationsformen der Sonderschule.**
 (1) Sonderschulen sind je nach den örtlichen Erfordernissen zu führen
@@ -493,7 +493,7 @@ Auf Sonderschulen, die nach dem Lehrplan der Volksschule geführt werden, findet
 - f) Sonderschule für sehbehinderte Kinder;
 - g) Sonderschule für blinde Kinder (Blindeninstitut);
 - h) Sondererziehungsschule (für erziehungsschwierige Kinder);
-- i) Sonderschule für schwerstbehinderte Kinder;
+- i) Sonderschule für Kinder mit erhöhtem Förderbedarf;
 (Anm.: lit. j aufgehoben durch BGBl. Nr. 323/1975)
 (3) Die im Abs. 2 unter lit. b bis h angeführten Sonderschulen tragen unter Bedachtnahme auf den Lehrplan, nach dem sie geführt werden, die Bezeichnung „Volksschule“, „Hauptschule“, „Neue Mittelschule“ bzw. „Polytechnische Schule“ in den Fällen der lit. b bis g unter Beifügung der Art der Behinderung; dies gilt sinngemäß für derartige Sonderschulklassen.
 (4) In Krankenanstalten und ähnlichen Einrichtungen könnnen für schulpflichtige Kinder nach Maßgabe der gesundheitlichen Voraussetzungen Klassen bzw. ein kursmäßiger Unterricht nach dem Lehrplan der Volksschule, der Hauptschule, der Neuen Mittelschule, der Polytechnischen Schule oder einer Sonderschule eingerichtet werden. Unter der Voraussetzung einer entsprechenden Anzahl solcher Klassen und Kurse können auch „Heilstättenschulen“ eingerichtet werden.
@@ -507,10 +507,10 @@ Auf Sonderschulen, die nach dem Lehrplan der Volksschule geführt werden, findet
 Die Vorschriften der §§ 13 und 20 finden unter Bedachtnahme auf die Organisationsform der Sonderschule sinngemäß Anwendung.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40100885","since":"2008-08-09","amended_by":"BGBl. I Nr. 116/2008"} -->
+<!-- {"label":"§ 27","id":"NOR40173368","since":"2015-08-14","amended_by":"BGBl. I Nr. 104/2015"} -->
 
 **§ 27. Klassenschülerzahl**
-(1) Die Zahl der Schüler in einer Klasse in einer Sonderschule für blinde Kinder, einer Sonderschule für Gehörlose und einer Sonderschule für schwerstbehinderte Kinder darf 8, die Zahl der Schüler in einer Klasse einer Sonderschule für sehbehinderte Kinder, einer Sonderschule für schwerhörige Kinder und einer Heilstättenschule darf 10 und die Zahl der Schüler in einer Klasse einer sonstigen Sonderschule darf 13 nicht übersteigen.
+(1) Die Zahl der Schüler in einer Klasse in einer Sonderschule für blinde Kinder, einer Sonderschule für Gehörlose und einer Sonderschule für Kinder mit erhöhtem Förderbedarf darf 8, die Zahl der Schüler in einer Klasse einer Sonderschule für sehbehinderte Kinder, einer Sonderschule für schwerhörige Kinder und einer Heilstättenschule darf 10 und die Zahl der Schüler in einer Klasse einer sonstigen Sonderschule darf 13 nicht übersteigen.
 (2) Die Schülerzahl in Klassen für mehrfach behinderte Kinder richtet sich je nach den vorliegenden Behinderungen der Schüler nach Abs. 1 mit der Maßgabe, daß sie jedenfalls 10 nicht übersteigen darf.
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 323/1993)
 (4) Die Zahl der Schüler in einer Vorschulklasse darf 8, in einer Vorschulklasse an einer Sonderschule für blinde Kinder und an einer Sonderschule für Gehörlose jedoch 6 nicht unterschreiten und die Zahl gemäß Abs. 1 nicht übersteigen.
@@ -1294,7 +1294,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 (3) Die Anzahl der Klassen an öffentlichen Hauptschulen und an privaten Hauptschulen mit Öffentlichkeitsrecht, die als Neue Mittelschule geführt werden, darf ab den Schuljahren 2012/13 660 zusätzliche erste Klassen, 2013/2014 496 zusätzliche erste Klassen und 2014/15 314 zusätzliche erste Klassen im Bundesgebiet nicht überschreiten. Im Schuljahr 2015/16 ist die Neue Mittelschule an den restlichen ersten Klassen der Hauptschule zu führen, sodass mit Beginn des Schuljahres 2018/19 die Hauptschule durch die Neue Mittelschule ersetzt wird.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40170504","since":"2015-06-19","amended_by":"BGBl. I Nr. 67/2015"} -->
+<!-- {"label":"§ 131","id":"NOR40173369","since":"2015-08-14","amended_by":"BGBl. I Nr. 104/2015"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 131. (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1426,6 +1426,7 @@ Verordnungen auf Grund der in Z 1, 2, 3, 5 und 6 genannten Bestimmungen können 
 - 2. § 6 Abs. 4a, § 8 lit. j sublit. aa bis cc und § 42 Abs. 2a treten mit 1. September 2015 in Kraft,
 - 3. (Grundsatzbestimmung) § 13 Abs. 2a tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2015 in Kraft zu setzen.
 (32) (Grundsatzbestimmung) § 21g Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2015 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2015 in Kraft zu setzen.
+(33) (Grundsatzbestimmung) § 25 Abs. 2 lit. i und § 27 Abs. 1 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2015 in Kraft zu setzen.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR40136134","since":"2013-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
