@@ -606,7 +606,7 @@ Kann die Erklärung nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG
 § 66. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40167772","since":"2015-01-14","amended_by":"BGBl. I Nr. 22/2015"} -->
+<!-- {"label":"§ 67","id":"NOR40173822","since":"2015-08-14","amended_by":"BGBl. I Nr. 112/2015"} -->
 
 **In-Kraft-Treten**
 § 67. (1) Dieses Bundesgesetz tritt am 8. Oktober 2004 in Kraft.
@@ -617,6 +617,7 @@ Kann die Erklärung nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG
 (6) § 65 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, ist auf Verstöße gegen die in § 65 Abs. 1 genannten Pflichten anzuwenden, die nach dem 1. Jänner 2011 gesetzt werden.
 (7) § 19 Abs. 1, § 24 Abs. 1 und § 59 Abs. 2 in der Fassung des Gesellschaftsrechts-Änderungsgesetzes 2011, BGBl. I Nr. 53/2011, treten mit 1. August 2011 in Kraft. Auf Gründungen durch Verschmelzung, bei denen vor diesem Zeitpunkt die Bereitstellung der Unterlagen (§ 221a Abs. 2 AktG) erfolgte, sind die bis dahin geltenden Bestimmungen weiter anzuwenden.
 (8) § 65 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2015 tritt mit 20. Juli 2015 in Kraft und ist auf Verstöße gegen die in § 65 genannten Pflichten anzuwenden, die nach dem 19. Juli 2015 gesetzt werden oder fortdauern.
+(9) § 64 tritt mit Ablauf des 31. Dezember 2015 außer Kraft.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40053108","since":"2004-10-08"} -->
