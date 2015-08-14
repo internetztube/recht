@@ -230,7 +230,7 @@ bestmöglich zur Geltung kommen und sichergestellt sind.
 (3) Die Einleitung eines Verfahrens gemäß Abs. 2 ist auf Antrag der Behörde im Grundbuch anzumerken. Die Anmerkung hat die Wirkung, daß bücherliche Rechte, die nach der Überreichung des Anmerkungsantrages erwirkt wurden, die Wiederherstellung des früheren Grundbuchsstandes nicht hindern.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40029312","since":"2002-06-01","amended_by":"BGBl. I Nr. 59/2002"} -->
+<!-- {"label":"§ 16","id":"NOR40172729","since":"2015-08-14","amended_by":"BGBl. I Nr. 102/2015"} -->
 
 **Waldverwüstung**
 § 16. (1) Jede Waldverwüstung ist verboten. Dieses Verbot richtet sich gegen jedermann.
@@ -243,6 +243,7 @@ bestmöglich zur Geltung kommen und sichergestellt sind.
 (4) Wurde Abfall im Wald abgelagert (Abs. 2 lit. d) oder weggeworfen (§ 174 Abs. 3 lit. c), so hat die Behörde die Person, die die Ablagerung des Abfalls vorgenommen hat oder die hiefür verantwortlich ist, festzustellen und ihr die Entfernung des Abfalls aus dem Wald aufzutragen. Läßt sich eine solche Person nicht feststellen, so hat die Behörde der Gemeinde, in deren örtlichem Bereich die Ablagerung des Abfalls im Wald erfolgt ist, die Entfernung des Abfalls auf deren Kosten aufzutragen. Wird die Person nachträglich festgestellt, so hat ihr die Behörde den Ersatz dieser Kosten vorzuschreiben. Die von der Gemeinde zu besorgende Aufgabe ist eine solche des eigenen Wirkungsbereiches.
 (5) (Verfassungsbestimmung) Wurde eine durch jagdbare Tiere verursachte flächenhafte Gefährdung des Bewuchses festgestellt, so sind durch das zuständige Organ des Forstaufsichtsdienstes ein Gutachten über Ursachen, Art und Ausmaß der Gefährdung und Vorschläge zur Abstellung der Gefährdung an die Jagdbehörde und an den Leiter des Forstaufsichtsdienstes beim Amt der Landesregierung zu erstatten. Diesem kommt in den landesgesetzlich vorgesehenen Verfahren zum Schutz des Waldes gegen waldgefährdende Wildschäden Antragsrecht und Parteistellung zu.
 (6) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat jährlich einen Bericht über Art und Ausmaß der Waldverwüstungen und insbesondere der flächenhaften Gefährdungen des Bewuchses durch Wild, die Gutachtertätigkeit der Forstbehörden und die Maßnahmen der Jagdbehörden sowie deren Erfolg, gegliedert nach Bundesländern, im Internet zu veröffentlichen.
+(7) Dieser Bericht ist bis zum 1. September jedes Folgejahres dem Nationalrat zur Behandlung vorzulegen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40029313","since":"2002-06-01","amended_by":"BGBl. I Nr. 59/2002"} -->
