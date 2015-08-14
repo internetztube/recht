@@ -22,7 +22,7 @@ language_status: "official"
 (2) Zur Erreichung dieses Zieles haben Hersteller, Importeure und sonstige Registrierungspflichtige gemäß der Verordnung (EG) Nr. 1907/2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission, ABl. Nr. L 369 vom 30.12.2006 S. 1 (im Folgenden: REACH-V), nachgeschaltete Anwender im Sinne des Art. 3 Z 13 sowie Händler im Sinne des Art. 3 Z 14 der REACH-V (Vertreiber) von Stoffen, Gemischen oder Erzeugnissen nach Maßgabe dieses Bundesgesetzes und seiner Verordnungen und in Übereinstimmung mit den einschlägigen Rechtsakten der Europäischen Union und Chemikalien betreffenden internationalen Übereinkommen in Eigenverantwortung durch eine Selbstkontrolle zu prüfen oder prüfen zu lassen, ob die von ihnen hergestellten, in Verkehr gebrachten oder verwendeten Stoffe, Gemische oder Erzeugnisse zu schädlichen Einwirkungen führen können und durch welche Maßnahmen diesen Einwirkungen wirksam im Sinne eines höchstmöglichen Schutzes nach Abs. 1 begegnet werden kann.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40167879","since":"2015-01-14","amended_by":"BGBl. I Nr. 14/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40173586","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
 
 **Begriffsbestimmungen**
 § 2. Für dieses Bundesgesetz gelten die folgenden Begriffsbestimmungen:
@@ -40,13 +40,14 @@ language_status: "official"
   - b) Wäscheweichspüler zur Veränderung des Griffs von Textilien in Prozessen, die die Textilwäsche ergänzen,
   - c) Putzmittel, wie Haushaltsallzweckreiniger oder andere Mittel zur Reinigung von Oberflächen (beispielsweise Werkstoffe, Produkte, Maschinen, Geräte, Transportmittel und entsprechende Ausrüstung, Instrumente, Apparate) und
   - d) andere Wasch- und Reinigungsmittel für alle anderen Wasch- und Reinigungsprozesse.
+- 9. Für den Begriff „Biozidprodukt“ gilt die in Artikel 3 Abs. 1 lit. a der Verordnung (EU) Nr. 528/2012 über die Bereitstellung auf dem Markt und die Verwendung von Biozidprodukten (im Folgenden: Biozidprodukteverordnung), ABl. Nr. L 167 vom 27.06.2012 S. 1 verwendete Definition.
 Wird in diesem Bundesgesetz oder auf ihm basierenden Verwaltungsakten auf EU-Rechtsakte Bezug genommen oder werden Durchführungs- oder Ausführungsvorschriften zu EU-Rechtsakten erlassen, gilt auch für die auf diesem Bundesgesetz beruhenden Verwaltungsakte die in den jeweiligen EU-Rechtsakten festgelegte Begriffsbestimmung, sofern sich nicht ausdrücklich anderes ergibt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40136268","since":"2012-03-01","amended_by":"BGBl. I Nr. 7/2012"} -->
+<!-- {"label":"§ 3","id":"NOR40173587","since":"2015-08-14"} -->
 
 **Gefährliche Eigenschaften gemäß der RL 67/548/EWG**
-§ 3. (1) Sofern gemäß Art. 61 der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. Nr. L 235 vom 5. 9. 2009, S. 1 (im Folgenden: CLP-V) nicht die Vorschriften der CLP-V für die Bewertung der Gefährlichkeit von Stoffen oder Gemischen zur Anwendung gelangen, sind Stoffe oder Gemische „gefährlich“ im Sinne dieses Bundesgesetzes, wenn sie eine oder mehrere der nachfolgend angeführten gefährlichen Eigenschaften aufweisen:
+§ 3. (1) Sofern gemäß Art. 61 der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. Nr. L 353 vom 31.12.2008 S. 1 (im Folgenden: CLP-V) nicht die Vorschriften der CLP-V für die Bewertung der Gefährlichkeit von Stoffen oder Gemischen zur Anwendung gelangen, sind Stoffe oder Gemische „gefährlich“ im Sinne dieses Bundesgesetzes, wenn sie eine oder mehrere der nachfolgend angeführten gefährlichen Eigenschaften aufweisen:
 - 1. „explosionsgefährlich“, wenn sie, ohne gasförmig zu sein, auch ohne Beteiligung von Luftsauerstoff exotherm und unter schneller Entwicklung von Gasen reagieren können und wenn sie unter festgelegten Prüfbedingungen detonieren, schnell deflagrieren oder beim Erhitzen unter teilweisem Einschluss explodieren;
 - 2. „brandfördernd“, wenn sie in Berührung mit anderen, insbesondere entzündlichen Stoffen stark exotherm reagieren können;
 - 3. „hochentzündlich“, wenn sie
@@ -65,14 +66,14 @@ Wird in diesem Bundesgesetz oder auf ihm basierenden Verwaltungsakten auf EU-Rec
 - 10. „reizend“, wenn sie – ohne ätzend zu sein – durch kurzfristigen, längeren oder wiederholten Kontakt mit der Haut oder den Schleimhäuten Entzündungen hervorrufen können;
 - 11. „sensibilisierend“, wenn sie durch Einatmen oder durch Hautkontakt Überempfindlichkeitsreaktionen hervorrufen können, so dass bei künftiger Exposition gegenüber dem Stoff oder dem Gemisch charakteristische Störungen auftreten;
 - 12. „krebserzeugend“, wenn sie durch Einatmen, Verschlucken oder Aufnahme über die Haut Krebs verursachen oder die Krebshäufigkeit erhöhen können;
-- 13. „fortpflanzungsgefährdend“ („reproduktionstoxisch“), wenn sie durch Einatmen, Verschlucken oder Aufnahme über die Haut nicht vererbbare Schäden der Leibesfrucht hervorrufen oder die Häufigkeit solcher Schäden erhöhen (fruchtschädigend), zu einer Beeinträchtigung der geistigen oder körperlichen Entwicklung der Nachkommenschaft nach der Geburt führen oder eine Beeinträchtigung der männlichen oder weiblichen Fortpflanzungsfunktionen oder fähigkeit zur Folge haben können;
+- 13. „fortpflanzungsgefährdend“ („reproduktionstoxisch“), wenn sie durch Einatmen, Verschlucken oder Aufnahme über die Haut nicht vererbbare Schäden der Leibesfrucht hervorrufen oder die Häufigkeit solcher Schäden erhöhen (fruchtschädigend), zu einer Beeinträchtigung der geistigen oder körperlichen Entwicklung der Nachkommenschaft nach der Geburt führen oder eine Beeinträchtigung der männlichen oder weiblichen Fortpflanzungsfunktionen oder -fähigkeit zur Folge haben können;
 - 14. „erbgutverändernd“, wenn sie durch Einatmen, Verschlucken oder Aufnahme über die Haut eine Änderung des genetischen Materials bewirken können;
 - 15. „umweltgefährlich“, wenn sie im Fall des Eintritts in die Umwelt eine sofortige oder spätere Gefahr für die Umwelt (Wasser, Boden, Luft), für Lebewesen (Menschen, Tiere, Pflanzen, Mikroorganismen) im einzelnen oder für deren Beziehungen untereinander zur Folge haben oder haben können.
 (2) Erzeugnisse sind „gefährlich“ im Sinne dieses Bundesgesetzes, sofern sie einen gefährlichen Stoff oder ein gefährliches Gemisch enthalten und deshalb bei ihrer bestimmungsgemäßen oder einer nach den Erfahrungen des täglichen Lebens vorhersehbaren Verwendung oder bei ihrer Behandlung als Abfall eine Gefahr für das Leben oder die Gesundheit von Menschen oder für die Umwelt herbeiführen können.
 (3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung die in Abs. 1 bezeichneten Eigenschaften nach Maßgabe des Standes der wissenschaftlichen Erkenntnisse näher zu bestimmen, sofern dies im Hinblick auf die Schutzziele dieses Bundesgesetzes erforderlich ist. In dieser Verordnung kann weiters festgelegt werden, dass Stoffe und Gemische auch dann als „gefährlich“ gelten, wenn sie Bestandteile mit Eigenschaften im Sinne des Abs. 1 enthalten. Bei der Erlassung der Verordnung ist auf einschlägige Regelungen der Europäischen Union sowie auf vergleichbare Regelungen anderer Staaten und internationaler Organisationen Bedacht zu nehmen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40167880","since":"2015-01-14","amended_by":"BGBl. I Nr. 14/2015"} -->
+<!-- {"label":"§ 4","id":"NOR40173588","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
 
 **Gefahrenklassen gemäß der CLP-V**
 § 4. (1) Gelangen nach den in der CLP-V festgelegten Vorgaben für die Bewertung der Gefährlichkeit von Stoffen oder Gemischen die in der CLP-V festgelegten Anforderungen zur Anwendung, so gelten diese als „gefährlich“ gemäß Art. 3 der CLP-V, wenn sie den in Anhang I Teil 2 bis 5 der CLP-V angeführten Gefahrenklassen und Gefahrenkategorien sowie weiteren Unterteilungen zugeordnet werden können:
@@ -81,9 +82,9 @@ Wird in diesem Bundesgesetz oder auf ihm basierenden Verwaltungsakten auf EU-Rec
   - b) Erzeugnisse mit Explosivstoff, ausgenommen Vorrichtungen, die explosive Stoffe oder Gemische in solcher Menge oder von solcher Art enthalten, dass ihre unbeabsichtigte oder zufällige Entzündung oder Zündung außerhalb der Vorrichtung keine Wirkung durch Splitter, Spreng- und Wurfstücke, Feuer, Rauch, Wärme oder starken Schall entfaltet, und
   - c) Stoffe, Gemische und Erzeugnisse, die nicht unter den lit. a und b genannt wurden, jedoch hergestellt worden sind, um eine praktische Wirkung durch Explosion oder eine pyrotechnische Wirkung hervorzurufen.
 - 2. Gefahrenklasse: Entzündbare Gase
-- 3. Gefahrenklasse: Entzündbare Aerosole
+- 3. Gefahrenklasse: Aerosole
 - 4. Gefahrenklasse: Entzündend (oxidierend) wirkende Gase
-- 5. Gefahrenklasse: Unter Druck stehende Gase
+- 5. Gefahrenklasse: Gase unter Druck
 - 6. Gefahrenklasse: Entzündbare Flüssigkeiten
 - 7. Gefahrenklasse: Entzündbare Feststoffe
 - 8. Gefahrenklasse: Selbstzersetzliche Stoffe oder Gemische
@@ -91,15 +92,15 @@ Wird in diesem Bundesgesetz oder auf ihm basierenden Verwaltungsakten auf EU-Rec
 - 10. Gefahrenklasse: Selbstentzündliche (pyrophore) Feststoffe
 - 11. Gefahrenklasse: Selbsterhitzungsfähige Stoffe oder Gemische
 - 12. Gefahrenklasse: Stoffe oder Gemische, die in Berührung mit Wasser entzündbare Gase entwickeln
-- 13. Gefahrenklasse: Entzündend (oxidierend) wirkende Flüssigkeiten
-- 14. Gefahrenklasse: Entzündend (oxidierend) wirkende Feststoffe
+- 13. Gefahrenklasse: Oxidierende Flüssigkeiten
+- 14. Gefahrenklasse: Oxidierende Feststoffe
 - 15. Gefahrenklasse: Organische Peroxide
-- 16. Gefahrenklasse: Auf Metalle korrosiv wirkende Stoffe oder Gemische
+- 16. Gefahrenklasse: Korrosiv gegenüber Metallen
 - 17. Gefahrenklasse: akute Toxizität, differenziert nach Wirkungsstärke in vier Kategorien für die nachstehenden Aufnahmewege unterteilt:
   - a) akut oral,
   - b) akut dermal,
   - c) akut inhalativ
-- 18. Gefahrenklasse: Ätzung/Reizung der Haut
+- 18. Gefahrenklasse: Ätz-/Reizwirkung auf die Haut
 - 19. Gefahrenklasse: Schwere Augenschädigung/Augenreizung
 - 20. Gefahrenklasse: Sensibilisierung von Atemwegen oder der Haut
 - 21. Gefahrenklasse: Keimzell-Mutagenität
@@ -109,12 +110,12 @@ Wird in diesem Bundesgesetz oder auf ihm basierenden Verwaltungsakten auf EU-Rec
 - 25. Gefahrenklasse: Zielorgan-Toxizität (wiederholte Exposition)
 - 26. Gefahrenklasse: Aspirationsgefahr
 - 27. Gefahrenklasse: Gewässergefährdend
-- 28. Gefahrenklasse: Ozonschichtschädigung
+- 28. Gefahrenklasse: Die Ozonschicht schädigend
 (2) Stoffe und Gemische, die nach Art. 3 in Verbindung mit Anhang I der CLP-V als gefährlich gelten, sind „gefährlich“ im Sinne dieses Bundesgesetzes. Sofern die Anwendung der CLP-V insbesondere hinsichtlich der zweifelsfreien Anwendung von Einstufungskriterien einer näheren Regelung bedarf, kann der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft diese mit Verordnung im Einvernehmen mit dem Bundesminister für Gesundheit, dem Bundesminister für Wissenschaft, Forschung und Wirtschaft und dem Bundesminister für Arbeit, Soziales und Konsumentenschutz vornehmen, sofern dies unter Bedachtnahme auf die Schutzziele dieses Bundesgesetzes erforderlich erscheint.
 (3) Sofern dieses Bundesgesetz oder darauf beruhende Verwaltungsakte auf bestimmte gefährliche Eigenschaften gemäß § 3 abstellen, treten ab den für Stoffe und Gemische in den jeweils in § 77 Abs. 8 festgelegten Zeitpunkten an Stelle der gefährlichen Eigenschaften gemäß § 3 die entsprechenden gefährlichen Eigenschaften gemäß Art. 3 in Verbindung mit Anhang I der CLP-V.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40167881","since":"2015-01-14","amended_by":"BGBl. I Nr. 14/2015"} -->
+<!-- {"label":"§ 5","id":"NOR40173589","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
 
 **Geltungsbereich**
 § 5. (1) Dieses Bundesgesetz bezieht sich auf Stoffe, Gemische und Erzeugnisse und legt Anforderungen für diese hinsichtlich Herstellung, Inverkehrbringen und Verwendung sowie Umgangsmodalitäten und Qualifikationsanforderungen für Personen fest, die mit Chemikalien umgehen. Soweit dieses Bundesgesetz brandverhütende Maßnahmen und Maßnahmen zum Schutz der Umwelt vorsieht oder auf die Prüfung der Brandgefährlichkeit oder Umweltgefährlichkeit oder die Bedachtnahme auf den Umweltschutz abstellt, ist es nur auf Stoffe, Gemische und Erzeugnisse anzuwenden, die berufsmäßig hergestellt oder in Verkehr gebracht werden. Weiters stellt dieses Bundesgesetz die Durchführung und Vollziehung der in den folgenden EU-Verordnungen:
@@ -130,23 +131,28 @@ dem Mitgliedstaat übertragenen Aufgaben sicher und regelt die Ausübung der ihm
 (2) Bezüglich derjenigen Regelungen in diesem Bundesgesetz, in denen auf EU-Rechtsakte verwiesen oder Bezug genommen wird oder mit denen EU-Rechtsakte umgesetzt sind, gilt auch der jeweils dort festgelegte Anwendungsbereich einschließlich der diesbezüglich normierten Ausnahmen. Soweit dieses Bundesgesetz auf die REACH-V oder die CLP-V verweist oder Bezug nimmt oder mit diesem Bundesgesetz die Regelungen der Richtlinie 67/548/EWG zur Angleichung der Rechts- und Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe, ABl. Nr. L 196 vom 16.8.1967, S. 1 und der Richtlinie 1999/45/EG zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für die Einstufung, Verpackung und Kennzeichnung gefährlicher Zubereitungen, ABl. Nr. L 200 vom 30.7.1999, S. 1 umgesetzt sind, gilt dieses Bundesgesetz nicht für
 - 1. Stoffe und Gemische, die der zollamtlichen Überwachung unterliegen, sofern sie weder behandelt noch verarbeitet werden, und die sich in vorübergehender Verwahrung oder in Freizonen oder in Freilagern zur Wiederausfuhr oder im Transitverkehr befinden,
 - 2. die Beförderung gefährlicher Güter im Luft-, See-, Straßen-, Eisenbahn- oder Binnenschiffsverkehr – ausgenommen Regelungen betreffend die Kennzeichnung von Verpackungen gemäß Art. 33 der CLP-V,
-- 3. Abfall im Sinne der Richtlinie 2006/12/EG über Abfälle, ABl. Nr. L 114 vom 27.4.2006, S. 9, insoweit nicht in den im zweiten Satz des Einleitungsteils genannten Rechtsakten Bezug auf Abfall genommen wird,
+- 3. Abfall im Sinne der Richtlinie 2008/98/EG über Abfälle und zur Aufhebung bestimmter Richtlinien, ABl. Nr. L 312 vom 22.11.2008 S. 3, zuletzt geändert durch die Verordnung (EU) Nr. 1357/2014, ABl. Nr. L 365 vom 19.12.2014 S. 89, insoweit nicht in den im zweiten Satz des Einleitungsteils genannten Rechtsakten Bezug auf Abfall genommen wird,
 - 4. radioaktive Stoffe und Gemische im Anwendungsbereich der Richtlinie 96/29/Euratom zur Festlegung der grundlegenden Sicherheitsnormen für den Schutz der Gesundheit der Arbeitskräfte und der Bevölkerung gegen die Gefahren durch ionisierende Strahlungen, ABl. Nr. L 159 vom 29.6.1996, S. 1.
 (3) Der III. Abschnitt findet keine Anwendung auf
 - 1. Stoffe und Gemische, die der zollamtlichen Überwachung unterliegen, sofern sie weder behandelt noch verarbeitet werden, und die sich in vorübergehender Verwahrung oder in Freizonen oder in Freilagern zur Wiederausfuhr oder im Transitverkehr befinden,
 - 2. die Beförderung gefährlicher Güter im Luft-, See-, Straßen-, Eisenbahn- oder Binnenschiffsverkehr,
-- 3. Abfall im Sinne der Richtlinie 2006/12/EG, unbeschadet der in § 47 geregelten Rücknahmeverpflichtung und des § 48, insoweit Abfall betroffen ist,
+- 3. Abfall im Sinne der Richtlinie 2008/98/EG, unbeschadet der in § 47 geregelten Rücknahmeverpflichtung und des § 48, insoweit Abfall betroffen ist,
 - 4. radioaktive Stoffe und Gemische im Anwendungsbereich der Richtlinie 96/29/Euratom, Schieß- und Sprengmittel im Sinne des Sprengmittelgesetzes 2010, BGBl. I Nr. 121/2009, pyrotechnische Gegenstände im Sinne des Pyrotechnikgesetzes 2010, BGBl. I Nr. 131/2009, Saatgut im Sinne des Saatgutgesetzes 1997, BGBl. I Nr. 72/1997, Tabakerzeugnisse im Sinne des Tabakgesetzes, BGBl. Nr. 431/1995 und Suchtgifte im Sinne des Suchtmittelgesetzes, BGBl. I Nr. 112/1997,
 - 5. die folgenden für den Endverbraucher bestimmten Stoffe und Gemische in Form von Fertigerzeugnissen im Sinne des Art. 2 Abs. 6 der REACH-V:
   - a) Arzneimittel im Sinne der Richtlinie 2001/83/EG zur Schaffung eines Gemeinschaftskodexes für Humanarzneimittel, ABl. Nr. L 311 vom 28.11.2001, S. 67,
   - b) Tierarzneimittel im Sinne der Richtlinie 2001/82/EG zur Schaffung eines Gemeinschaftskodexes für Tierarzneimittel, ABl. Nr. L 311 vom 28.11.2001, S. 1,
-  - c) kosmetische Mittel im Sinne der Richtlinie 76/768/EWG zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über kosmetische Mittel, ABl. Nr. L 262 vom 27.9.1976, S. 169,
+  - c) kosmetische Mittel im Sinne der Verordnung (EG) Nr. 1223/2009 über kosmetische Mittel, ABl. Nr. L 342 vom 22.12.2009 S. 59,
   - d) Medizinprodukte und medizinische Geräte im Sinne der Richtlinien 90/385/EWG zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über aktive implantierbare medizinische Geräte, ABl. Nr. L 189 vom 20.7.1990, S. 17 und 93/42/EWG über Medizinprodukte, ABl. Nr. L 169 vom 12.7.1993, S. 1, die invasiv oder unter Körperberührung verwendet werden, sowie im Sinne der Richtlinie 98/79/EG über In-vitro-Diagnostika, ABl. Nr. L 331 vom 7.12.1998, S. 1 und
-  - e) Lebensmittel oder Futtermittel im Sinne der Verordnung (EG) Nr. 178/2002 zur Festlegung der allgemeinen Grundsätze und Anforderungen des Lebensmittelrechts, zur Errichtung der Europäischen Behörde für Lebensmittelsicherheit und zur Festlegung von Verfahren zur Lebensmittelsicherheit, ABl. Nr. L 31 vom 1.2.2002, S. 1.
-(4) Der III. Abschnitt findet keine Anwendung auf Heizöle. Kraftstoffe für Verbrennungsmotoren sind von der Anwendung des III. Abschnittes dieses Bundesgesetzes dann ausgenommen, wenn sie nicht zum Betrieb von Modellen (Modellflugzeuge, Modellautos usw.) bestimmt sind. Dies gilt auch dann für Kraftstoffe, die zum Betrieb von Brennstoffzellen bestimmt sind, wenn auf Grund der normalen oder vernünftigerweise vorhersehbaren Verwendungsbedingungen einschließlich der Entsorgung eine Gefährdung des Menschen ausgeschlossen werden kann. Zum Betrieb von Modellen bestimmte Kraftstoffe, die Gifte im Sinne des § 35 Z 1 sind, sind von der Anwendung der §§ 41 bis 44 ausgenommen. Bezugsberechtigt sind hierfür volljährige eigenberechtigte Personen; mündige minderjährige Personen jedoch nur dann, wenn eine schriftliche Bestätigung des Erziehungsberechtigten vorliegt, dass er dem Bezug dieser Gifte zustimmt.
+  - e) Lebensmittel oder Futtermittel im Sinne der Verordnung (EG) Nr. 178/2002 zur Festlegung der allgemeinen Grundsätze und Anforderungen des Lebensmittelrechts, zur Errichtung der Europäischen Behörde für Lebensmittelsicherheit und zur Festlegung von Verfahren zur Lebensmittelsicherheit, ABl. Nr. L 31 vom 1.2.2002 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 652/2014, ABl. Nr. L 189 vom 27.06.2014 S. 1, einschließlich der Verwendung
+    - aa) als Lebensmittelzusatzstoff im Anwendungsbereich der Verordnung (EG) Nr. 1333/2008 über Lebensmittelzusatzstoffe, ABl. Nr. L 354 vom 31.12.2008 S. 16, zuletzt geändert durch die Verordnung (EU) Nr. 1093/2014, ABl. Nr. L 299 vom 17.10.2014 S. 22,
+    - bb) als Aroma in Lebensmitteln im Anwendungsbereich der Verordnung (EG) Nr. 1334/2008 über Aromen und bestimmte Lebensmittelzutaten mit Aromaeigenschaften zur Verwendung in und auf Lebensmitteln sowie zur Änderung der Verordnung (EWG) Nr. 1601/91 des Rates, der Verordnungen (EG) Nr. 2232/96 und (EG) Nr. 110/2008 und der Richtlinie 2000/13/EG, ABl. Nr. 354 vom 31.12. 2008 S. 34, zuletzt geändert durch die Verordnung (EU) Nr. 1098/2014, ABl. Nr. L 300 vom 18.10.2014 S. 41,
+    - cc) als Futtermittelzusatzstoffe im Anwendungsbereich der Verordnung (EG) Nr. 1831/2003 über Zusatzstoffe zur Verwendung in der Tierernährung, ABl. Nr. L 268 vom 18.10.2003 S. 29, zuletzt geändert durch die Verordnung (EU) 2015/327, ABl. Nr. L 58 vom 03.03.2015 S. 46 oder
+    - dd) in Futtermitteln im Anwendungsbereich der Verordnung (EG) Nr. 767/2009 über das Inverkehrbringen und die Verwendung von Futtermitteln, zur Änderung der Verordnung (EG) Nr. 1831/2003 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinien 79/373/EWG des Rates, 80/511/EWG der Kommission, 82/471/EWG des Rates, 83/228/EWG des Rates, 93/74/EWG des Rates, 93/113/EG des Rates und 96/25/EG des Rates und der Entscheidung 2004/217/EG der Kommission, ABl. Nr. L 229 vom 01.09.2009 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 939/2010, ABl. Nr. L 277 vom 21.10.2010 S. 4.
+(4) Der III. Abschnitt findet keine Anwendung auf Heizöle. Kraftstoffe für Verbrennungsmotoren sind von der Anwendung des III. Abschnittes dieses Bundesgesetzes dann ausgenommen, wenn sie nicht zum Betrieb von Modellen (Modellflugzeuge, Modellautos usw.) bestimmt sind. Dies gilt auch dann für Kraftstoffe, die zum Betrieb von Brennstoffzellen bestimmt sind, wenn auf Grund der normalen oder vernünftigerweise vorhersehbaren Verwendungsbedingungen einschließlich der Entsorgung eine Gefährdung des Menschen ausgeschlossen werden kann. Zum Betrieb von Modellen bestimmte Kraftstoffe, die Gifte im Sinne des § 35 sind, sind von der Anwendung der §§ 41 bis 44 ausgenommen. Bezugsberechtigt sind hierfür volljährige eigenberechtigte Personen; mündige minderjährige Personen jedoch nur dann, wenn eine schriftliche Bestätigung des Erziehungsberechtigten vorliegt, dass er dem Bezug dieser Gifte zustimmt.
+(5) Auf Stoffe und Gemische, die als Biozidprodukte zu qualifizieren sind, ist dieses Bundesgesetz insoweit nicht anzuwenden, als Regelungen gemäß Biozidprodukteverordnung bzw. Biozidproduktegesetz, BGBl. I Nr. 105/2013 bestehen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40167882","since":"2015-01-14","amended_by":"BGBl. I Nr. 14/2015"} -->
+<!-- {"label":"§ 6","id":"NOR40173590","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
 
 **Zuständige Behörde gemäß der REACH-V und Mitwirkung der Umweltbundesamt GmbH im Rahmen der Durchführung**
 § 6. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ist die zuständige Behörde gemäß Art. 121 der REACH-V.
@@ -169,20 +175,22 @@ dem Mitgliedstaat übertragenen Aufgaben sicher und regelt die Ausübung der ihm
 - 16. Entscheidungen im Sinne des § 8 über Ausnahmen gemäß Art. 2 Abs. 3 der REACH-V und
 - 17. Nominierung von Personen für den Ausschuss für Risikobeurteilung gemäß Art. 76 Abs. 1 lit. c der REACH-V, für den Ausschuss für sozioökonomische Analyse gemäß Art. 76 Abs. 1 lit. d der REACH-V, für den Ausschuss der Mitgliedstaaten gemäß Art. 76 Abs. 1 lit. e der REACH-V und für das Forum gemäß Art. 86 der REACH-V auf Basis eines Vorschlages der Landeshauptleute.
 (3) In Angelegenheiten der Nominierung von Personen für den Ausschuss für Risikobeurteilung gemäß Art. 76 Abs. 1 lit. c der REACH-V und für den Ausschuss für sozioökonomische Analyse gemäß Art. 76 Abs. 1 lit. d der REACH-V, in Angelegenheiten der Nominierung von Mitgliedern für den Ausschuss der Mitgliedstaaten gemäß Art. 76 Abs. 1 lit. e der REACH-V sowie in Angelegenheiten der REACH-V, zu denen Verordnungen des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft erlassen werden, ist das Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Wirtschaft sowie mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz herzustellen.
-(4) Wenn der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Hinblick auf die Aufnahme eines Stoffes in Anhang XVII der REACH-V ein Dossier gemäß Abs. 2 Z 5 ausarbeitet, so hat er bezüglich des Stoffes und der betroffenen Verwendungen das Einvernehmen mit dem Bundesminister für Gesundheit, dem Bundesminister für Wissenschaft, Forschung und Wirtschaft und dem Bundesminister für Arbeit, Soziales und Konsumentenschutz herzustellen.
-(5) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat für die Ermittlung eines Stoffes für das Zulassungsverfahren gemäß Abs. 2 Z 6 erforderlichenfalls entsprechende Nachforschungen anzustellen; ergeben sich aus den dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft vorliegenden Informationen, insbesondere aus den Daten von Registrierungsdossiers und zugehörigen Stoffsicherheitsberichten und vorliegenden Informationen über Verwendungen am Arbeitsplatz, Hinweise darauf, dass ein bestimmter Stoff von Herstellern, Importeuren oder nachgeschalteten Anwendern in Österreich verwendet wird, haben diese dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft auf Verlangen mitzuteilen, ob sie diesen Stoff verwenden und gegebenenfalls nähere Informationen über die eingesetzten Mengen und Verwendungszwecke zur Verfügung zu stellen. Auf Basis der vorliegenden Daten hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Gesundheit, dem Bundesminister für Wissenschaft, Forschung und Wirtschaft und mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz zu entscheiden, ob für einen Stoff ein Dossier gemäß Abs. 2 Z 7 ausgearbeitet wird; ein solches Dossier kann auch gemeinsam mit anderen Mitgliedstaaten ausgearbeitet werden. Im Sinne einer aktiven Beteiligung Österreichs an dem Zulassungsverfahren ist unter Berücksichtigung der verfügbaren Ressourcen die Ausarbeitung von jährlich zwei an die ECHA zu übermittelnden Dossiers sicherzustellen, wobei die Einbringung auch gemeinsam mit anderen Mitgliedstaaten in federführender oder mitwirkender Rolle erfolgen kann.
+(4) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat für die Ermittlung eines Stoffes für eine Maßnahme gemäß Abs. 2 Z 5, 6 oder 7 oder § 7 Abs. 2 Z 1 lit. a erforderlichenfalls entsprechende Nachforschungen anzustellen; ergeben sich aus den dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft vorliegenden Informationen, insbesondere aus den Daten von Registrierungsdossiers und zugehörigen Stoffsicherheitsberichten und vorliegenden Informationen über Verwendungen am Arbeitsplatz, Hinweise darauf, dass ein bestimmter Stoff von Herstellern, Importeuren oder nachgeschalteten Anwendern in Österreich verwendet wird, haben diese dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft auf Verlangen mitzuteilen, ob sie diesen Stoff verwenden und gegebenenfalls nährere Informationen über die eingesetzten Mengen und Verwendungszwecke zur Verfügung zu stellen. Auf Basis der vorliegenden Daten oder als angemessene Folgemaßnahme einer Stoffbewertung gemäß Abs. 2 Z 3 hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Gesundheit, dem Bundesminister für Wissenschaft, Forschung und Wirtschaft und dem Bundesminister für Arbeit, Soziales und Konsumentenschutz zu entscheiden, ob für einen Stoff ein Dossier gemäß Abs. 2 Z 5, 6 oder 7 oder § 7 Abs. 2 Z 1 lit. a ausgearbeitet wird; ein solches Dossier kann auch gemeinsam mit anderen EWR-Vertragsstaaten ausgearbeitet werden.
+(5) Im Sinne einer aktiven Beteiligung an der Durchführung der REACH-Verordnung ist unter Berücksichtigung der verfügbaren Ressourcen die Ausarbeitung von jährlich mindestens einem an die ECHA zu übermittelnden Dossier aus den Kategorien gemäß Abs. 2 Z 5, 6 oder 7 sicherzustellen. Soweit zur Erreichung dieses Zieles die vorhergehende Einbringung eines Dossiers gemäß §7 Abs. 2 Z 1 lit. a erforderlich ist, ist dessen rechtzeitige Einbringung sicherzustellen. Die Einbringung eines Dossiers kann auch gemeinsam mit anderen EWR-Vertragsstaaten in federführender oder mitwirkender Rolle erfolgen.
 (6) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann sich zur Erfüllung seiner aus der REACH-V sich ergebenden Aufgaben und der daraus resultierenden Kommunikationsanforderungen (zB „REACH-IT“) der Mitwirkung der Umweltbundesamt GmbH im Rahmen des § 6 Abs. 2 und 3 des Umweltkontrollgesetzes, BGBl. I Nr. 152/1998 bedienen. Die Mitwirkung an den Aufgaben gemäß Abs. 2 Z 1 bis 4 schließt auch die Überlassung zur selbständigen Besorgung dieser Aufgaben ein; die selbständige Besorgung im Einzelfall setzt voraus, dass der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft vorab informiert wurde und ausdrücklich seine Zustimmung erteilt hat. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann sich der Umweltbundesamt GmbH als nationaler Auskunftsstelle („Helpdesk“) gemäß Abs. 2 Z 14 bedienen. Die Umweltbundesamt GmbH ist verpflichtet, auf Verlangen dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft die zur Erfüllung seiner Aufgaben gemäß Abs. 2 notwendigen Auskünfte, insbesondere auch über den Stand der jeweils durchgeführten Arbeiten, zu geben und entsprechende Unterlagen zu übermitteln.
 (7) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat für die Berichterstellung gemäß Abs. 2 Z 10 die von den Überwachungsbehörden eingelangten Daten (§ 64) in einem Bericht zusammenzufassen und diesen im Einklang mit den in Art. 117 der REACH-V genannten Fristen der ECHA zu übermitteln.
 (8) Stellen die Überwachungsbehörden im Zuge ihrer Überwachungstätigkeit fest, dass das Risiko für die menschliche Gesundheit oder die Umwelt durch Maßnahmen für die Kontrolle isolierter Zwischenprodukte gemäß Art. 49 der REACH-V nicht ausreichend beherrscht wird oder dass in Fällen des Art. 124 der REACH-V bei der Verwendung des betreffenden Stoffes ein Verdacht des Risikos für die menschliche Gesundheit oder die Umwelt besteht, so haben sie hierüber unverzüglich den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu informieren.
 (9) Werden einer nach der REACH-V verpflichteten Person ergänzende Prüfungen aufgrund einer Bewertung von Registrierungsdossiers gemäß Titel VI der REACH-V von der ECHA auferlegt und werden diese vom hiefür Verpflichteten nicht innerhalb der von der ECHA gesetzten Frist durchgeführt oder werden Informationen nach Art. 49 lit. a der REACH-V trotz Setzung einer Nachfrist nicht übermittelt, hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft nach Sachverhaltsprüfung ein hiefür qualifiziertes Prüflabor mit der Durchführung der aufgetragenen Prüfungen zu beauftragen und hiefür dem Verpflichteten die für die Vornahme dieser Prüfung aufgelaufenen Kosten mit Bescheid vorzuschreiben.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40167883","since":"2015-01-14","amended_by":"BGBl. I Nr. 14/2015"} -->
+<!-- {"label":"§ 7","id":"NOR40173591","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
 
 **Zuständige Behörde gemäß der CLP-V**
 § 7. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ist die zuständige Behörde gemäß Art. 43 der CLP-V.
 (2) Soweit im Folgenden nicht anderes bestimmt ist, hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft die gemäß der CLP-V und den darauf beruhenden Rechtsakten notwendigen Aufgaben wahrzunehmen. Diese Aufgaben umfassen insbesondere folgende Tätigkeiten:
-- 1. Einbringung von Vorschlägen zur harmonisierten Einstufung und Kennzeichnung gemäß Art. 36 in Verbindung mit Art. 37 Abs. 1 der CLP-V; dies umfasst auch die Zuleitung der vorläufigen Einstufungsdossiers für Wirkstoffe von Pflanzenschutzmitteln und Biozidprodukten gemäß Art. 36 Abs. 2 der CLP-V an die ECHA, die von den nach Pflanzenschutzmittelrecht („Bundesamt für Ernährungssicherheit – BAES“) und Biozidrecht national zuständigen Institutionen im Rahmen der Wirkstoffbewertung erstellt und dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft in dem nach Art. 37 Abs. 1 letzter Satz der CLP-V erforderlichen Format zur Verfügung gestellt werden.
+- 1. Maßnahmen zur Einstufung:
+  - a) Einbringung von Vorschlägen zur harmonisierten Einstufung und Kennzeichnung gemäß Art. 36 Abs. 1 oder 3 in Verbindung mit Art. 37 Abs. 1 der CLP-V,
+  - b) Zuleitung der vorläufigen Einstufungsdossiers für Wirkstoffe von Pflanzenschutzmitteln und Biozidprodukten gemäß Art. 36 Abs. 2 der CLP-V an die ECHA, die von den nach Pflanzenschutzmittelrecht („Bundesamt für Ernährungssicherheit – BAES“) und Biozidrecht national zuständigen Institutionen im Rahmen der Wirkstoffbewertung erstellt und dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft in dem nach Art. 37 Abs. 1 letzter Satz der CLP-V erforderlichen Format zur Verfügung gestellt werden,
 - 2. Entgegennahme von Vorschlägen der Hersteller, Importeure oder nachgeschalteten Anwender zur Änderung der harmonisierten Einstufungs- und Kennzeichnungselemente eines Stoffes auf Grund neuer Informationen gemäß Art. 37 Abs. 6 der CLP-V,
 - 3. Wahrnehmung der Funktion der nationalen Auskunftsstelle gemäß Art. 44 der CLP-V,
 - 4. Erstellung von Berichten an die Europäische Kommission gemäß Art. 46 Abs. 2 der CLP-V,
@@ -282,9 +290,9 @@ eine oder mehrere Verpflichtungen gemäß Abs. 3 zu erfüllen haben.
 (4) Wer gefährliche Gemische in Verkehr bringt, ist nach Maßgabe seiner Verantwortlichkeit gemäß § 27 verpflichtet, dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft auf Verlangen die diesbezüglichen, in § 22 genannten Daten und Nachforschungsergebnisse bekanntzugeben.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40167885","since":"2015-01-14","amended_by":"BGBl. I Nr. 14/2015"} -->
+<!-- {"label":"§ 20","id":"NOR40173593","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
 
-**Aus- und Einfuhr von gefährlichen Chemikalien, persistenten organischen Schadstoffen und Quecksilber**
+**Aus- und Einfuhr gefährlicher Chemikalien; persistente organische Schadstoffe und Quecksilber**
 § 20. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ist als „Bezeichnete nationale Behörde“ für die Republik Österreich im Sinne des Art. 4 der PIC-V für die Vollziehung dieser Verordnung (EU) zuständig und benannte „zuständige Behörde“ im Sinne des Art. 15 der Verordnung (EG) Nr. 850/2004 über persistente organische Schadstoffe sowie für die Vollziehung dieser Verordnung (EG) zuständig, soweit in den Abs. 2 und 3 nicht anderes bestimmt ist. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat der Kommission gemäß Art. 22 Abs. 1 der PIC-V über das Funktionieren der vorgesehenen Verfahren, einschließlich Angaben über Zollkontrollen, Verstöße, Sanktionen und Abhilfemaßnahmen regelmäßig Bericht zu erstatten.
 (2) Die Maßnahmen gemäß der Verordnung (EG) Nr. 850/2004, die zur Erstellung von Verzeichnissen für die Freisetzung in Luft, Gewässer oder Böden oder für Aktionspläne oder für den nationalen Durchführungsplan zu setzen sind, sind vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft festzulegen. Soweit diese Maßnahmen Betriebsanlagen im Sinne des § 74 der Gewerbeordnung 1994, BGBl. Nr. 194, oder Anlagen, die der behördlichen Aufsicht nach dem Mineralrohstoffgesetz unterstehen, betreffen, hat er dazu das Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Wirtschaft herzustellen.
 (3) Mit der Vollziehung dieses Bundesgesetzes hinsichtlich der Erfassung von Emissionen gemäß Art. 6 der Verordnung (EG) Nr. 850/2004 aus Betriebsanlagen im Sinne des § 74 der Gewerbeordnung 1994, BGBl. Nr. 194, oder aus Anlagen, die der behördlichen Aufsicht nach dem Mineralrohstoffgesetz unterstehen, und mit der Vollziehung der diese Anlagen betreffenden Maßnahmen gemäß Art. 6 Abs. 3 der Verordnung (EG) Nr. 850/2004 ist der Bundesminister für Wissenschaft, Forschung und Wirtschaft betraut. Der Bundesminister für Wissenschaft, Forschung und Wirtschaft hat im Rahmen dieser Aufgaben erhobene Daten dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu übermitteln, soweit dies zur Vollziehung der Verordnung (EG) Nr. 850/2004 durch den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft notwendig ist.
@@ -384,12 +392,12 @@ eine Gefahr für das Leben oder die Gesundheit von Menschen oder die Umwelt herb
 § 29. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ist die in Österreich für die Vollziehung der Verordnung (EG) Nr. 648/2004 über Detergenzien, ABl. Nr. L 104 vom 8.4.2004 S. 1, zuständige Behörde.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40167888","since":"2015-01-14","amended_by":"BGBl. I Nr. 14/2015"} -->
+<!-- {"label":"§ 30","id":"NOR40173594","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
 
 **In-Verkehr-Setzen und Kennzeichnung von Detergenzien und Tensiden**
 § 30. (1) Detergenzien (Wasch- und Reinigungsmittel) und für Detergenzien bestimmte Tenside im Sinne des Artikels 2 Z 5 der Verordnung (EG) Nr. 648/2004 über Detergenzien dürfen nur in Verkehr gebracht werden, wenn sie den Bestimmungen der Verordnung (EG) Nr. 648/2004 über Detergenzien entsprechen. Soweit Detergenzien und Tenside gemäß § 24 und gemäß Art. 11 der genannten Verordnung (EG) zu kennzeichnen sind, ist die Kennzeichnung auf den Verpackungen deutlich sicht- und lesbar und dauerhaft, und wenn die Detergenzien oder Tenside zur Abgabe im Inland bestimmt sind, in deutscher Sprache, anzubringen.
 (2) Ist ein Detergens auf Grund seiner gefährlichen Eigenschaften (§ 3 Abs. 1) nach den Vorschriften des § 24 zu kennzeichnen, so genügt es, wenn die gemäß Abs. 1 vorgeschriebenen Kennzeichnungsangaben einmal in der Kennzeichnung enthalten sind.
-(3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann unter Bedachtnahme auf die Ziele dieses Bundesgesetzes sowie auf die Bestimmungen der Verordnung (EG) Nr. 648/2004 über Detergenzien im Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Wirtschaft nähere Bestimmungen über die Kennzeichnung von Detergenzien sowie über die Abgabe von Dosierungsempfehlungen, die Beigabe von Messbechern oder die Ausrüstung mit Dosiereinrichtungen erlassen. Bei der Erlassung dieser Vorschriften ist auf den jeweiligen Stand der Technik (§ 2 Abs. 7) Bedacht zu nehmen.
+(3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann unter Bedachtnahme auf die Ziele dieses Bundesgesetzes sowie auf die Bestimmungen der Verordnung (EG) Nr. 648/2004 über Detergenzien im Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Wirtschaft nähere Bestimmungen über die Kennzeichnung von Detergenzien sowie über die Abgabe von Dosierungsempfehlungen, die Beigabe von Messbechern oder die Ausrüstung mit Dosiereinrichtungen erlassen. Bei der Erlassung dieser Vorschriften ist auf den jeweiligen Stand der Technik (§ 2 Z 7) Bedacht zu nehmen.
 (4) Wasserversorgungsunternehmen sind verpflichtet, ihren Wasserabnehmern und sofern diese nicht zugleich Wasserabnehmer sind den Wasserletztverbrauchern auf Anfrage, mindestens aber einmal jährlich, den Härtegrad des Wassers in deutschen Härtegraden bekannt zu geben. Wenn es aus technischen Gründen nicht anders möglich ist, ist bloß eine Bandbreite der zu erwartenden Wasserhärte in deutschen Härtegraden bekannt zu geben.
 
 ## § 31
@@ -399,10 +407,10 @@ eine Gefahr für das Leben oder die Gesundheit von Menschen oder die Umwelt herb
 § 31. Anträge auf Ausnahmegenehmigungen im Sinne des Art. 5 der Verordnung (EG) Nr. 648/2004 über Detergenzien sind samt den erforderlichen Unterlagen beim Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft einzubringen. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft prüft die Anträge hinsichtlich der in Art. 6 der genannten Verordnung (EG) festgelegten Bedingungen und informiert die Europäische Kommission binnen sechs Monaten nach Eingang eines vollständigen Antrages über die Ergebnisse der Prüfung.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40167889","since":"2015-01-14","amended_by":"BGBl. I Nr. 14/2015"} -->
+<!-- {"label":"§ 32","id":"NOR40173595","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
 
 **Beschränkungen von Inhaltsstoffen**
-§ 32. (1) Zum Schutz der Umwelt von Gefahren oder Belastungen durch Inhaltsstoffe von Detergenzien hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, wenn dies nach dem Stand der Technik (§ 2 Abs. 7) und gemäß der Verordnung (EG) Nr. 648/2004 erforderlich ist, im Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Wirtschaft für bestimmte Inhaltsstoffe von Detergenzien oder bestimmte Tenside im Sinne des Art. 2 Abs. 6 der genannten Verordnung (EG) mit Verordnung Beschränkungen vorzusehen oder Inhaltsstoffe zu bezeichnen und für diese Inhaltsstoffe Höchstmengen in Detergenzien festzusetzen.
+§ 32. (1) Zum Schutz der Umwelt von Gefahren oder Belastungen durch Inhaltsstoffe von Detergenzien hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, wenn dies nach dem Stand der Technik (§ 2 Z 7) und gemäß der Verordnung (EG) Nr. 648/2004 erforderlich ist, im Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Wirtschaft für bestimmte Inhaltsstoffe von Detergenzien oder bestimmte Tenside im Sinne des Art. 2 Abs. 6 der genannten Verordnung (EG) mit Verordnung Beschränkungen vorzusehen oder Inhaltsstoffe zu bezeichnen und für diese Inhaltsstoffe Höchstmengen in Detergenzien festzusetzen.
 (2) In einer Verordnung nach Abs. 1 ist erforderlichenfalls auch das zur Bestimmung der betroffenen Inhaltsstoffe anzuwendende Verfahren festzulegen.
 
 ## § 33
@@ -419,28 +427,31 @@ eine Gefahr für das Leben oder die Gesundheit von Menschen oder die Umwelt herb
 (2) In dieses Verzeichnis sind jene Labors aufzunehmen, die dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft nachgewiesen haben, dass sie die in Abs. 1 festgelegten Anforderungen erfüllen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40136298","since":"2012-03-01","amended_by":"BGBl. I Nr. 7/2012"} -->
+<!-- {"label":"§ 35","id":"NOR40173596","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
 
 **III. Abschnitt**
 **Besondere Bestimmungen über den Verkehr mit Giften**
 **Begriffsbestimmung**
-§ 35. Gifte im Sinne dieses Abschnittes sind Stoffe und Gemische, die
-- 1. bis zum jeweiligen in § 77 Abs. 8 festgelegten Zeitpunkt nach der Richtlinie 67/548/EWG oder der Richtlinie 1999/45/EG als sehr giftig (T+) oder giftig (T) eingestuft und gekennzeichnet sind; ab dem in § 77 Abs. 8 jeweils festgelegten Zeitpunkt sind Gifte im Sinne dieses Abschnittes
-  - a) Stoffe, wenn sie
-    - aa) gemäß Art. 3 in Verbindung mit Anhang I der CLP-V oder im Anhang VI Teil 3 Tabelle 3.1 der CLP-V als akut toxisch der Kategorien 1 oder 2 mit den H-Sätzen H300, H310 oder H330 oder als spezifische Zielorgan-Toxizität der Kategorie 1 mit den H-Sätzen H370 (einmalige Exposition) oder H372 (wiederholte Exposition) eingestuft und gekennzeichnet sind oder
-    - bb) gemäß Art. 3 in Verbindung mit Anhang I der CLP-V als akut toxisch der Kategorie 3 mit den H-Sätzen H301, H311 oder H331 eingestuft und gekennzeichnet sind und im Anhang VI Teil 3 Tabelle 3.2 der CLP-V oder gemäß Abschnitt 2 des Sicherheitsdatenblattes sachgemäß als sehr giftig (T+) oder giftig (T) eingestuft sind.
-  - b) Gemische, wenn sie gemäß Art. 3 in Verbindung mit Anhang I der CLP-V als akut toxisch der Kategorien 1 oder 2 (mit den H-Sätzen H300, H310 oder H330) oder als spezifische Zielorgan-Toxizität der Kategorie 1 mit den H-Sätzen H370 (einmalige Exposition) oder H372 (wiederholte Exposition) eingestuft und gekennzeichnet sind.
-- 2. bis zum jeweiligen in § 77 Abs. 8 festgelegten Zeitpunkt nach Richtlinie 67/548/EWG oder Richtlinie 1999/45/EG als gesundheitsschädlich (mindergiftig) (Xn) eingestuft sind; ab dem in § 77 Abs. 8 jeweils festgelegten Zeitpunkt sind Gifte im Sinne dieses Abschnittes
-  - a) Stoffe, wenn sie nach Art. 3 in Verbindung mit Anhang I der CLP-V oder im Anhang VI Teil 3 Tabelle 3.1 der CLP-V als akut toxisch der Kategorien 3 oder 4 mit den H-Sätzen H301, H311, H331, H302, H312 oder H332, als spezifische Zielorgan-Toxizität der Kategorie 2 mit den H-Sätzen H371 (einmalige Exposition) oder H373 (wiederholte Exposition), als aspirationstoxisch (Aspirationsgefahr) mit dem H-Satz H304 oder als atemwegssensibilisierend mit dem H-Satz H334 eingestuft und gekennzeichnet sind, sofern sie nicht unter die jeweils in Z 1 festgelegten Kriterien fallen;
-  - b) Gemische, wenn sie nach Art. 3 in Verbindung mit Anhang I der CLP-V als akut toxisch der Kategorien 3 oder 4 mit den H-Sätzen H301, H311, H331, H302, H312 oder H 332, als spezifische Zielorgan-Toxizität der Kategorie 2 mit den H-Sätzen H371 (einmalige Exposition) oder H373 (wiederholte Exposition), als aspirationstoxisch (Aspirationsgefahr) mit dem H-Satz H304 oder als atemwegssensibilisierend mit dem H-Satz H334 eingestuft und gekennzeichnet sind, sofern sie nicht unter die jeweils in Z 1 festgelegten Kriterien fallen.
-Sofern Stoffe oder Gemische bereits vor den in § 77 Abs. 8 festgelegten Zeitpunkten nach der CLP-V (Art. 61 Abs. 2) eingestuft und gekennzeichnet sind, gilt als Kriterium bezüglich der Zuordnung zu Giften im Sinne der Z 1 bis zu dem jeweiligen Zeitpunkt die Einstufung als sehr giftig oder giftig nach der Richtlinie 67/548/EWG oder der Richtlinie 1999/45/EWG, die im Sicherheitsdatenblatt gemäß Art. 31 der REACH-V enthalten sein muss.
+§ 35. Gifte im Sinne dieses Abschnittes sind Stoffe und Gemische, die gemäß Art. 4 der CLP-V folgendermaßen einzustufen und zu kennzeichnen sind:
+- 1. „Akute Toxizität“ der Kategorien 1 oder 2 mit dem Piktogramm GHS06 (Symbol „Totenkopf mit gekreuzten Knochen“) und mindestens einem der folgenden Gefahrenhinweise
+  - – „Lebensgefahr bei Verschlucken“ (H300)
+  - – „Lebensgefahr bei Hautkontakt“ (H310)
+  - – „Lebensgefahr bei Einatmen“ (H330),
+- 2. „Akute Toxizität“ der Kategorie 3 mit dem Piktogramm GHS06 (Symbol „Totenkopf mit gekreuzten Knochen“) und mindestens einem der folgenden Gefahrenhinweise
+  - – „Giftig bei Verschlucken“ (H301)
+  - – „Giftig bei Hautkontakt“ (H311)
+  - – „Giftig bei Einatmen“ (H331)
+oder
+- 3. „Spezifische Zielorgan-Toxizität (einmalige Exposition)“ der Kategorie 1 mit dem Piktogramm GHS08 (Symbol „Gesundheitsgefahr“) und dem Gefahrenhinweis
+  - – „Schädigt die Organe (alle betroffenen Organe nennen, sofern bekannt) (Expositionsweg angeben, sofern schlüssig nachgewiesen ist, dass diese Gefahr bei keinem anderen Expositionsweg besteht)“ (H370).
+Gemische, die auf Grund der Übergangsbestimmung des § 61 Abs. 4 der CLP-V sachgemäß noch mit sehr giftig und giftig eingestuft und gekennzeichnet sind, gelten bis zum 31. Mai 2017 als Gifte im Sinne des § 35.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40136299","since":"2012-03-01","amended_by":"BGBl. I Nr. 7/2012"} -->
+<!-- {"label":"§ 37","id":"NOR40173597","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
 
 **Meldepflichten für Gifte und für bestimmte gefährliche Gemische**
 § 37. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 7/2012)
-(2) Wer Gemische, die Gifte im Sinne des § 35 Z 1 oder bis zum 1. Juni 2015 gefährlich im Sinne des § 3 Abs. 1 Z 9 oder ab dem 1. Juni 2015 als hautätzend gemäß Art. 3 in Verbindung mit Anhang I der CLP-V und im Einzelhandel erhältlich sind, herstellt oder erstmalig im Bundesgebiet in Verkehr bringt, hat diese Gemische dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft oder einer gemäß § 39 Abs. 1 herangezogenen Einrichtung oder fachkundigen Person schriftlich zu melden. Zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes im Einzelhandel erhältliche ätzende Gemische (§ 3 Abs. 1 Z 9) sind bis spätestens neun Monate nach In-Kraft-Treten dieses Bundesgesetzes dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft oder einer gemäß § 39 Abs. 1 herangezogenen Einrichtung oder fachkundigen Person schriftlich zu melden. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung nähere Bestimmungen über Art. Inhalt, Umfang und Form der Meldungen zu erlassen, soweit dies zum Zwecke der Ermittlung und Hintanhaltung von Gefahren für das Leben und die Gesundheit von Menschen erforderlich ist. Dies gilt nicht für Stoffe und Gemische, die bereits vor dem in § 77 Abs. 8 genannten Zeitpunkt auf Grundlage der Stoff- oder Zubereitungsrichtlinie gemeldet worden sind und für Pflanzenschutzmittel, deren Inverkehrbringen nach dem Pflanzenschutzmittelgesetz 2011 (Art. 1 des Bundesgesetzes, mit dem ein Pflanzenschutzmittelgesetz 2011 und ein Pflanzenschutzgesetz 2011 erlassen werden – Agrarrechtsänderungsgesetz 2010, BGBl. I Nr. 10/2011) zulässig ist.
+(2) Wer Gemische, die Gifte im Sinne des § 35 oder bis zum 1. Juni 2015 gefährlich im Sinne des § 3 Abs. 1 Z 9 oder ab dem 1. Juni 2015 als hautätzend gemäß Art. 3 in Verbindung mit Anhang I der CLP-V und im Einzelhandel erhältlich sind, herstellt oder erstmalig im Bundesgebiet in Verkehr bringt, hat diese Gemische dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft oder einer gemäß § 39 Abs. 1 herangezogenen Einrichtung oder fachkundigen Person schriftlich zu melden. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung nähere Bestimmungen über Art. Inhalt, Umfang und Form der Meldungen zu erlassen, soweit dies zum Zwecke der Ermittlung und Hintanhaltung von Gefahren für das Leben und die Gesundheit von Menschen erforderlich ist. Dies gilt nicht für Stoffe und Gemische, die bereits vor dem in § 77 Abs. 8 genannten Zeitpunkt auf Grundlage der Stoff- oder Zubereitungsrichtlinie gemeldet worden sind und für Pflanzenschutzmittel, deren Inverkehrbringen nach dem Pflanzenschutzmittelgesetz 2011 (Art. 1 des Bundesgesetzes, mit dem ein Pflanzenschutzmittelgesetz 2011 und ein Pflanzenschutzgesetz 2011 erlassen werden – Agrarrechtsänderungsgesetz 2010, BGBl. I Nr. 10/2011) zulässig ist.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40136300","since":"2012-02-15","amended_by":"BGBl. I Nr. 7/2012"} -->
@@ -449,112 +460,150 @@ Sofern Stoffe oder Gemische bereits vor den in § 77 Abs. 8 festgelegten Zeitpun
 § 38. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann durch Verordnung Ärzte, die zur Behandlung oder zur Beurteilung der Folgen einer Erkrankung hinzugezogen werden, bei der zumindest der begründete Verdacht besteht, daß sie durch Stoffe oder Gemische verursacht worden ist, verpflichten, diese Krankheitsfälle schriftlich mitzuteilen. In der Verordnung sind Art. Inhalt, Umfang und Form der Mitteilungen näher zu bestimmen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40136301","since":"2012-03-01","amended_by":"BGBl. I Nr. 7/2012"} -->
+<!-- {"label":"§ 39","id":"NOR40173598","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
 
 **Datenverwertung**
-§ 39. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat die von Meldepflichtigen gemäß § 37 Abs. 2 und die auf Grund einer Verordnung gemäß § 38 von Ärzten übermittelten Daten automationsunterstützt zu erfassen und zu bewerten. Er kann hiefür auch geeignete Einrichtungen oder fachkundige Personen, insbesondere die Vergiftungszentrale, als Sachverständige heranziehen.
+§ 39. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat die von Meldepflichtigen gemäß § 37 Abs. 2 und die auf Grund einer Verordnung gemäß § 38 von Ärzten übermittelten Daten automationsunterstützt zu erfassen und zu bewerten. Er kann hiefür auch geeignete Einrichtungen oder fachkundige Personen, insbesondere die Vergiftungsinformationszentrale, als Sachverständige heranziehen.
 (2) Soweit dies zur toxikologischen Bewertung der auf Grund einer Verordnung gemäß § 38 von Ärzten als Ursache von Krankheitsfällen angegebenen Stoffe und Gemische erforderlich ist, haben die für das Inverkehrbringen Verantwortlichen dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft auf Verlangen die hiefür maßgeblichen Daten, insbesondere über die Identität, Zusammensetzung und Kennzeichnung bekanntzugeben. Dies gilt nicht für Stoffe oder Gemische, die bereits gemäß § 37 Abs. 1 oder 2 gemeldet worden sind und für Pflanzenschutzmittel, deren Inverkehrbringen nach dem Pflanzenschutzmittelgesetz 2011, zulässig ist.
 (3) Beim Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft oder bei einer gemäß Abs. 1 herangezogenen Einrichtung oder fachkundigen Person ist auf der Grundlage der Meldungen gemäß § 37 Abs. 2 sowie der gemäß einer Verordnung nach § 38 von Ärzten übermittelten Meldungen und Mitteilungen eine Datenbank für in- und ausländische Giftinformationszentren einzurichten.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40136304","since":"2012-03-01","amended_by":"BGBl. I Nr. 7/2012"} -->
+<!-- {"label":"§ 41","id":"NOR40173599","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
 
 **Abgabe und Erwerb von Giften**
-§ 41. (1) Wer Gifte gemäß § 35 Z 1 abgibt oder erwirbt, muß hiezu berechtigt sein.
+§ 41. (1) Wer Gifte gemäß § 35 abgibt oder erwirbt, muß hiezu berechtigt sein.
 (2) Zum Erwerb und zur Abgabe von Giften im Sinne des Abs. 1 sind berechtigt:
 - 1. zur Ausübung von reglementierten Gewerben gemäß § 104 oder § 116 der Gewerbeordnung 1994, BGBl. Nr. 194, berechtigte Gewerbetreibende im Umfang ihrer jeweiligen Berechtigung und
 - 2. Apotheken.
 (3) Zum Erwerb sind weiters berechtigt:
-- 1. Inhaber einer Giftbezugsbewilligung gemäß § 42,
+- 1. Inhaber
+  - a) eines Giftbezugsscheines gemäß § 42,
+  - b) einer Giftbezugsbewilligung gemäß § 42 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2015 oder gemäß § 1 Abs. 4 des Biozidproduktegesetzes BGBl. I Nr. 105/2013, in der Fassung vor der Novelle BGBl. I Nr. 109/2015 in Verbindung mit § 42 Abs. 1 in der Fassung des Chemikaliengesetzes BGBl. I Nr. 14/2015 oder
+  - c) einer Bescheinigung für den Bezug von Giften gemäß § 41 Abs. 3 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2015 oder gemäß § 1 Abs. 4 des Biozidproduktegesetzes, BGBl. I Nr. 105/2013, in der Fassung vor der Novelle BGBl. I Nr. 109/2015 in Verbindung mit § 41 Abs. 3 Z 6 in der Fassung des Chemikaliengesetzes BGBl. I Nr. 14/2015,
 - 2. gegen Vorlage einer Bestätigung, daß sie die Gifte zur Erfüllung der ihnen übertragenen Aufgaben benötigen,
-  - a) Universitäten,
+  - a) Universitäten, Privatuniversitäten, Pädagogische Hochschulen, private Pädagogische Hochschulen und Fachhochschulen,
   - b) wissenschaftlich tätige Anstalten und Laboratorien der Gebietskörperschaften,
   - c) gesetzlich autorisierte wissenschaftliche Einrichtungen, die der Aufsicht einer Gebietskörperschaft unterliegen,
-  - d) Anstalten der Gebietskörperschaften, die der Gewässerreinhaltung und Abwasserbeseitigung dienen, sowie von Gebietskörperschaften hiezu errichtete Zweckverbände und
+  - d) Dienststellen im Ressortbereich des Bundesministeriums für Landesverteidigung und Sport, soweit sie zur Erfüllung ihrer gesetzlichen Aufgaben Gifte benötigen und
   - e) öffentliche Schulen und Privatschulen mit Öffentlichkeitsrecht,
 - 3. Ärzte, Tierärzte oder Dentisten, soweit sie diese Gifte in Erfüllung ihrer Aufgaben benötigen,
 - 4. Chemische Laboratorien gemäß § 103 der Gewerbeordnung 1994, sofern sie diese Gifte in Erfüllung ihrer Aufgaben benötigen,
-- 5. zur Ausübung des Handwerks der Schädlingsbekämpfung (§ 128 der Gewerbeordnung 1994) befugte Gewerbetreibende, soweit sie diese Gifte zur Erfüllung ihrer Aufgaben benötigen und
-- 6. Betriebe, die Gifte im Sinne des § 35 Z 1 zur Erfüllung der Aufgaben im Rahmen der Gewerbeausübung oder einer land- oder forstwirtschaftlichen Tätigkeit benötigen und in denen zumindest eine im Betriebsbereich, in dem Gifte eingesetzt werden, dauernd beschäftigte Person, die bezüglich dieses Bereiches eine fachlich entsprechende Berufsausbildung bezüglich des Umgangs mit dem verwendeten Gift nachweislich absolviert hat und die notwendigen Kenntnisse der Ersten Hilfe besitzt oder sachkundig im Sinne des § 42 Abs. 5 ist, gegen Vorlage einer von der Bezirksverwaltungsbehörde gemäß Abs. 5 ausgestellten Bescheinigung.
-(4) Bestätigungen gemäß Abs. 3 Z 2 lit. a sind vom Rektorat oder einer von diesem ermächtigten Person, Bestätigungen gemäß Abs. 3 Z 2 lit. b bis e von der zuständigen Aufsichtsbehörde auszustellen. Eine Abschrift der Bestätigung ist der Bezirksverwaltungsbehörde zu übermitteln.
-(5) Zur Erlangung einer Bescheinigung der Bezirksverwaltungsbehörde gemäß Abs. 3 Z 6 ist eine von der den Betrieb nach außen vertretungsbefugten Person unterfertigte Meldung an die Bezirksverwaltungsbehörde zu machen, die nachstehende Angaben einschließlich bestimmter Unterlagen enthält:
-- 1. die Geschäftssparte einschließlich der Gewerbeberechtigung bzw. des Nachweises der Ausübung eines bestimmten land- oder forstwirtschaftlichen Betriebszweiges,
-- 2. den Verwendungszweck des Giftes; falls Gifte ausschließlich für Analysezwecke verwendet werden, ist dies ausdrücklich anzuführen,
-- 3. die Bezeichnung des Giftes (chemische Bezeichnung, Handelsbezeichnung); wenn die benötigten Gifte ausschließlich für Analysezwecke verwendet werden, kann die Angabe der Gifte entfallen; und
-- 4. den Namen und die Funktionsbezeichnung einer im Betriebsbereich, in dem Gifte eingesetzt werden, dauernd beschäftigten und zum Empfang des Giftes bevollmächtigten Person, die eine dem jeweiligen Gewerbe oder dem jeweiligen land- oder forstwirtschaftlichen Betriebszweig fachlich entsprechende Berufsausbildung bezüglich des Umgangs mit dem verwendeten Gift nachweislich absolviert hat und die notwendigen Kenntnisse der Ersten Hilfe besitzt oder sachkundig gemäß § 42 Abs. 5 ist.
-Das entsprechende Zeugnis für die Berufsausbildung oder der Sachkundenachweis, zB die Kursbestätigung über einen Sachkundekurs oder der Nachweis einer als gleichwertig anerkannten Ausbildung, und ein Nachweis über Kenntnisse der Ersten Hilfe sind anzuschließen.
-Die Bezirksverwaltungsbehörde hat unverzüglich – bei Vorliegen der erforderlichen Informationen – dem Betrieb eine Bescheinigung auszustellen. Sind die vom Betrieb vorgelegten Informationen oder Unterlagen mangelhaft, hat die Bezirksverwaltungsbehörde dies dem Melder unter Angabe der erforderlichen Ergänzungen und Berichtigungen mitzuteilen und ihm eine angemessene Frist für die Behebung des Mangels zu gewähren. In der Bescheinigung ist ausdrücklich festzuhalten, dass der Betrieb zum Bezug von bestimmten Giften berechtigt ist, welche Gifte bei namentlicher Anführung der Gifte für welchen Verwendungszweck bezogen werden dürfen und welche im Betrieb beschäftigte Person bei namentlicher Anführung zum Empfang der Gifte bevollmächtigt ist. Sofern die obgenannten Angaben nicht mehr zutreffen und der Betrieb weiterhin Gifte im Rahmen seiner Gewerbeausübung oder einer land- oder forstwirtschaftlichen Tätigkeit benötigt, hat er die geänderten Voraussetzungen der Bezirksverwaltungsbehörde zu melden und diese hat eine neue Bescheinigung unter gleichzeitiger Rücknahme der vormaligen Bescheinigung auszustellen. Die Bezirksverwaltungsbehörde hat über mitgeteilte Änderungen eine entsprechende Adaptierung im Register gemäß § 42 Abs. 10 vorzunehmen. Eine Bescheinigung ist durch die Bezirksverwaltungsbehörde auch dann zu entziehen, wenn die obigen Voraussetzungen nicht mehr vorliegen. Aufrechte Giftbezugsbewilligungen gemäß § 42 gelten bis zum Ablauf ihrer Gültigkeit.
+- 5. zur Ausübung des Handwerks der Schädlingsbekämpfung (§ 128 der Gewerbeordnung 1994) befugte Gewerbetreibende, soweit sie diese Gifte zur Erfüllung ihrer Aufgaben benötigen,
+- 5a. Anstalten und sonstige Einrichtungen der Gebietskörperschaften, die der Gewässerreinhaltung und der Abwasserbeseitigung dienen sowie dazu errichtete Zweckverbände, sofern sie diese Gifte für Analysezwecke benötigen und
+- 6. gegen Vorlage einer von der Bezirksverwaltungsbehörde gemäß § 41a ausgestellten Bescheinigung Betriebe bzw. andere selbständige berufsmäßige Verwender,
+  - a) die Gifte im Sinne des § 35 zur Erfüllung der Aufgaben im Rahmen der Gewerbeausübung oder einer land- oder forstwirtschaftlichen Tätigkeit oder einer anderen selbständigen berufsmäßigen Tätigkeit benötigen und
+  - b) für die im Bereich, in dem Gifte eingesetzt werden, zumindest eine dauernd beschäftigte Person verfügbar ist:
+    - aa) die bezüglich dieses Bereiches eine fachlich entsprechende Berufsausbildung für den Umgang mit dem verwendeten Gift nachweislich absolviert hat oder die im Hinblick auf den sachgerechten und sicheren Umgang mit Giften erforderlichen Kenntnisse gemäß § 41b Abs. 1 Z 1 in Verbindung mit § 41b Abs. 2 besitzt;
+    - bb) die Kenntnisse von Maßnahmen der Ersten Hilfe gemäß § 41b Abs. 1 Z 2 besitzt.
+(4) Bestätigungen gemäß Abs. 3 Z 2 lit. a sind vom Rektorat der Universität bzw. dem Rektorat der pädagogischen Hochschule, von der Leitung der Privatuniversität bzw. von der Leitung der Fachhochschule oder von einer vom Rektorat bzw. von der Leitung ermächtigten Person, Bestätigungen gemäß Abs. 3 Z 2 lit. b bis e von der zuständigen Aufsichtsbehörde auszustellen. Eine Abschrift der Bestätigung gemäß Abs. 3 Z 2 lit. a, b, c und e ist der Bezirksverwaltungsbehörde zu übermitteln.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 109/2015
+
+## § 41a
+<!-- {"label":"§ 41a","id":"NOR40173600","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
+
+**Giftbezugsbescheinigung – Verfahren**
+§ 41a. (1) Zur Erlangung einer Bescheinigung gemäß § 41 Abs. 3 Z 6 hat der Betrieb bzw. der selbständige berufsmäßige Verwender eine Meldung an die gemäß Abs. 5 zuständige Bezirksverwaltungsbehörde zu erstatten. Die Meldung muss von der nach außen vertretungsbefugten Person unterfertigt sein und hat nachstehende Angaben unter Anschluss der Unterlagen gemäß Abs. 2 zu enthalten:
+- 1. die Geschäftssparte bzw. die Bezeichnung der ausgeübten berufsmäßigen Tätigkeit (zB Art des Gewerbes, Ziviltechniker);
+- 2. den Verwendungszweck des Giftes; wenn die benötigten Gifte ausschließlich für Analysezwecke verwendet werden, ist dies ausdrücklich anzuführen;
+- 3. die Bezeichnung des Giftes (bei Stoffen: chemische Bezeichnung oder Bezeichnung der Stoffgruppe; bei Gemischen: die Produktart (zB Extraktionsmittel, Beizpaste) und technische Funktion (zB Korrosionsinhibitor) unter Angabe des „giftigen“ Inhaltsstoffes bzw. der „giftigen“ Inhaltsstoffe gemäß § 35); wenn die benötigten Gifte ausschließlich für Analysezwecke verwendet werden, kann an Stelle der Bezeichnung der einzelnen Gifte eine Sammelbezeichnung (zB Analysestandards) verwendet werden;
+- 4. den Namen und die Funktionsbezeichnung zumindest einer im Betriebsbereich, in dem Gifte eingesetzt werden, dauernd beschäftigten Person:
+  - a) die bezüglich dieses Bereiches eine fachlich entsprechende Berufsausbildung bezüglich des Umgangs mit dem verwendeten Gift nachweislich absolviert hat oder die im Hinblick auf den sachgerechten und sicheren Umgang mit Giften erforderlichen Kenntnisse gemäß § 41b Abs. 1 Z 1 in Verbindung mit § 41b Abs. 2 besitzt;
+  - b) die Kenntnisse von Maßnahmen der Ersten Hilfe gemäß § 41b Abs. 1 Z 2 besitzt.
+(2) Der Meldung gemäß Abs. 1 sind anzuschließen:
+- 1. der Nachweis der Qualifikation zur Berufsausübung (zB Gewerbeberechtigung, Nachweis der Ausübung eines bestimmten land- oder forstwirtschaftlichen Betriebszweiges, Ziviltechnikerbefugnis);
+- 2. für die gemäß Abs. 1 Z 4 diesbezüglich benannte Person der entsprechende Nachweis der im Hinblick auf den sachgerechten und sicheren Umgang mit Giften erforderlichen Kenntnisse gemäß § 41b Abs. 1 Z 1 (Nachweis für den Abschluss einer geeigneten schulischen oder universitären Ausbildung; Nachweis für den Abschluss eines Kurses über die erforderlichen Sachkenntnisse) oder der Nachweis der Absolvierung einer entsprechenden Berufsausbildung bezüglich des Umgangs mit dem verwendeten Gift gemäß § 41 Abs. 3 Z 6 lit. b sublit. aa bzw. einer als gleichwertig anerkannten Ausbildung;
+- 3. für die gemäß Abs. 1 Z 4 diesbezüglich benannte Person der Nachweis von Kenntnissen über Maßnahmen der Ersten Hilfe; alternativ kann dieser Nachweis auch für eine andere im Betriebsbereich dauernd beschäftigte und verfügbare Person beigebracht werden, die ausreichende Kenntnisse über Maßnahmen der Ersten Hilfe gemäß § 41b Abs. 1 Z 2 besitzt (zB auch Ausbildung als Ersthelfer gemäß § 26 Abs. 3 des Bundesgesetzes über Sicherheit und Gesundheitsschutz bei der Arbeit (ArbeitnehmerInnenschutzgesetz – ASchG), BGBl. Nr. 450/1995 idF BGBl. Nr. 457/1995 (DFB) oder eine andere gleichwertige Ausbildung);
+- 4. die bezüglich Identifizierung, Einstufung und Zusammensetzung des gemäß Abs. 1 Z 3 zu bezeichnenden Giftes relevanten Abschnitte des Sicherheitsdatenblattes (zumindest Abschnitte 1 bis 3). Dies gilt dann nicht, wenn benötigten Gifte ausschließlich für Analysezwecke verwendet werden.
+(3) Die Bezirksverwaltungsbehörde hat
+- 1. nach Prüfung – bei Vorliegen der erforderlichen Informationen und Unterlagen dem Betrieb bzw. dem selbständigen berufsmäßigen Verwender unverzüglich eine Bescheinigung gemäß § 41 Abs. 3 Z 6 auszustellen;
+- 2. bei Vorlage mangelhafter Informationen oder Unterlagen dies dem Melder unter Angabe der erforderlichen Ergänzungen und Berichtigungen mitzuteilen und ihm eine angemessene Frist für die Behebung des Mangels zu gewähren;
+- 3. in der Bescheinigung ausdrücklich festzuhalten, dass der Betrieb bzw. der selbständige berufsmäßige Verwender zum Bezug von bestimmten Giften berechtigt ist, welche Gifte – bei namentlicher Anführung der Gifte – für welchen Verwendungszweck bezogen werden dürfen, sowie den Namen der gemäß Abs. 1 Z 4 lit. a gemeldeten Person; wenn die benötigten Gifte ausschließlich für Analysezwecke verwendet werden, kann an Stelle der Bezeichnung der einzelnen Gifte eine Sammelbezeichnung (zB Analysestandards) verwendet werden;
+- 4. die Bescheinigung zu entziehen, wenn der Betrieb bzw. der selbständige berufsmäßige Verwender die Gifte nicht mehr benötigt und der Bezirksverwaltungsbehörde die Bescheinigung nicht zurückgestellt wird;
+- 5. nach einer Meldung geänderter Voraussetzungen gemäß Abs. 4 eine entsprechende Änderung der Bescheinigung vorzunehmen;
+- 6. das Register gemäß § 42 Abs. 10 auf dem aktuellen Stand zu halten.
+(4) Sofern die in Abs. 1 Z 1 bis 4 genannten Angaben nicht mehr zutreffen und der Betrieb bzw. andere selbständige berufsmäßige Verwender weiterhin Gifte im Rahmen seiner berufsmäßigen Verwendung benötigt, sind die geänderten Voraussetzungen der Bezirksverwaltungsbehörde unverzüglich zu melden.
+(5) Zuständig ist die Bezirksverwaltungsbehörde, in deren örtlichem Wirkungsbereich der Betrieb liegt bzw. der selbständige berufsmäßige Verwender seine dauernde berufliche Tätigkeit ausübt; im Falle mehrerer Betriebsstätten ist dies die für die jeweilige Betriebsstätte örtlich zuständige Bezirksverwaltungsbehörde.
+
+## § 41b
+<!-- {"label":"§ 41b","id":"NOR40173834","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
+
+**Sachkunde**
+§ 41b. (1) Eine Person ist als sachkundig anzusehen, wenn sie nachweislich
+- 1. die im Hinblick auf den sachgerechten und sicheren Umgang mit Giften erforderlichen Kenntnisse besitzt und
+- 2. über die Kenntnisse von Maßnahmen der Ersten Hilfe verfügt.
+(2) Über die erforderlichen Kenntnisse gemäß Abs. 1 Z 1 verfügt eine Person, wenn sie
+- 1. eine geeignete schulische, universitäre oder qualifiziert berufsspezifische Ausbildung erfolgreich abgeschlossen hat oder
+- 2. diese Kenntnisse durch Absolvierung eines Kurses erworben hat.
+Für den Bezug und die Verwendung von Giften im Sinne des § 35 als Weinbehandlungsmittel gelten auch entsprechende Ausbildungen und Kurse für die Weinwirtschaft, die von den einschlägigen Institutionen des Bundes oder Landes (Landwirtschaftskammern der Länder) und einschlägigen Fachschulen angeboten werden, als Nachweis der gemäß Abs. 1 Z 1 erforderlichen Kenntnisse.
+(3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann im Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Wirtschaft und dem Bundesminister für Arbeit, Soziales und Konsumentenschutz durch Verordnung näher festlegen,
+- 1. welche Anforderungen an einen Kurs gemäß Abs. 2 Z 2 und gegebenenfalls an Maßnahmen zur Auffrischung gestellt werden; dabei ist er auch ermächtigt, für bestimmte berufsmäßige Tätigkeiten – insofern dies fachlich gerechtfertigt ist – spezifische, auf die einschlägige Berufssituation zugeschnittene Kurse bezüglich der typischerweise im jeweiligen Bereich eingesetzten Gifte festzulegen und bestimmte Qualifikationsnachweise als gleichwertig anzuerkennen,
+- 2. welche schulischen, universitären und qualifiziert berufsspezifischen Ausbildungen gemäß Abs. 2 Z 1 als Nachweis anzuerkennen sind und
+- 3. die Kenntnisse von Maßnahmen der Ersten Hilfe und die Art ihres Nachweises, insbesondere auch in Form von einschlägigen Kursen.
+(4) Für den Bezug von Giften im Sinne des § 35 in der Landwirtschaft als Mittel zum Schutz von Pflanzen und Pflanzenerzeugnissen gilt der in den Ausführungsgesetzen der Länder zu § 49 geregelte Qualifikationsnachweis für die Verwendung von Giften auch als Nachweis der erforderlichen Kenntnisse gemäß Abs. 1. Dies gilt für berufliche Verwender im Sinne des Art. 3 der Richtlinie 2009/128/EG über einen Aktionsrahmen der Gemeinschaft für die nachhaltige Verwendung von Pestiziden, ABl. Nr. L 309 vom 24.11.2009 S. 71, zuletzt geändert durch die Verordnung (EU) Nr. 652/2014, ABl. Nr. L 189 vom 27.06.2014 S. 1, bis zur Einführung einer entsprechenden Ausbildungsbescheinigung (für die Verwendung von Pflanzenschutzmitteln) im Sinne des Art. 5 dieser Richtlinie gemäß den Ausführungsgesetzen der Länder zu der grundsatzgesetzlichen Bestimmung des § 13 des Pflanzenschutzmittelgesetzes 2011. Ab diesem Zeitpunkt bis zum Ablauf des 25. November 2015 gilt diese Ausbildungsbescheinigung für den beruflichen Verwender als Nachweis der erforderlichen Kenntnisse.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40136305","since":"2012-03-01","amended_by":"BGBl. I Nr. 7/2012"} -->
+<!-- {"label":"§ 42","id":"NOR40173828","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
 
-**Giftbezugsbewilligung**
-§ 42. (1) Die Giftbezugsbewilligung ist
-- 1. ein Giftbezugsschein, wenn sie zum einmaligen Bezug einer bestimmten Menge eines oder mehrerer Gifte gemäß § 35 Z 1 berechtigt, oder
-- 2. eine Giftbezugslizenz, wenn sie zum mehrmaligen Bezug einer unbestimmten Menge eines oder mehrerer Gifte gemäß § 35 Z 1 berechtigt. Abs. 7 bleibt unberührt.
-An private Verwender darf nur ein Giftbezugsschein ausgestellt werden.
-(2) Die Erteilung einer Giftbezugsbewilligung ist bei der örtlich zuständigen Bezirksverwaltungsbehörde zu beantragen. Der Antrag hat jedenfalls zu enthalten:
-- 1. den Namen, die Anschrift sowie den Beruf des Antragstellers, bei Antragstellung im Auftrag eines Betriebes auch den Namen (Firma) und die Anschrift des Betriebes,
-- 2. die Bezeichnung des Giftes,
+**Berechtigungen zum Giftbezug und ihre Evidenzhaltung**
+§ 42. (1) Private Verwender benötigen für den Bezug von Giften im Sinne des § 35 einen von der Behörde ausgestellten Giftbezugsschein. Dieser berechtigt zum einmaligen Bezug einer bestimmten Menge eines oder mehrerer Gifte gemäß § 35. Für Biozidprodukte (Art. 3 Abs. 1 lit. a der Biozidprodukteverordnung), die Gifte im Sinne des § 35 sind, darf kein Giftbezugsschein ausgestellt werden.
+(2) Die Erteilung eines Giftbezugsscheines gemäß Abs. 1 ist bei der örtlich zuständigen Bezirksverwaltungsbehörde zu beantragen. Der Antrag hat jedenfalls zu enthalten:
+- 1. den Namen und die Anschrift des Antragstellers,
+- 2. die Bezeichnung des Giftes (bei Stoffen: chemische Bezeichnung oder Bezeichnung der Stoffgruppe; bei Gemischen: die Produktart (zB Extraktionsmittel, Beizpaste) und technische Funktion (zB Korrosionsinhibitor) unter Angabe des „giftigen“ Inhaltsstoffes bzw. der „giftigen“ Inhaltsstoffe gemäß § 35),
 - 3. Angaben über die beabsichtigte Verwendung des Giftes und die Notwendigkeit des Bezugs sowie Angaben zur Beurteilung der Voraussetzungen gemäß Abs. 4,
-- 4. im Falle eines Giftbezugsscheines die benötigte Menge des Giftes und
-- 5. im Falle einer Giftbezugslizenz Angaben über die Notwendigkeit des mehrmaligen Bezuges.
-(3) Örtlich zuständig ist die Bezirksverwaltungsbehörde des Wohnortes des Antragstellers, bei Betrieben die Bezirksverwaltungsbehörde des Ortes der Niederlassung des Betriebes. Im Falle mehrerer Betriebsstätten ist der Antrag bei der für die jeweilige Betriebsstätte örtlich zuständigen Bezirksverwaltungsbehörde einzubringen.
-(4) Die Giftbezugsbewilligung darf nur erteilt werden, wenn
+- 4. die benötigte Menge des Giftes und
+- 5. den Nachweis der erforderlichen Sachkenntnisse und notwendigen Kenntnisse von Maßnahmen der Ersten Hilfe gemäß § 41b.
+(3) Örtlich zuständig ist die Bezirksverwaltungsbehörde des Wohnortes des Antragstellers.
+(4) Der Giftbezugsschein darf nur erteilt werden, wenn
 - 1. der Antragsteller
-  - a) das 19. Lebensjahr vollendet hat und eigenberechtigt ist,
-  - b) sachkundig und verläßlich ist,
+  - a) das 18. Lebensjahr vollendet hat und eigenberechtigt ist,
+  - b) sachkundig gemäß § 41b und verläßlich ist,
   - c) die technische Notwendigkeit für die beabsichtigte Verwendung des Giftes glaubhaft gemacht hat und
-- 2. im Hinblick auf die Interessen des Schutzes des Lebens und der Gesundheit von Menschen und Tieren keine Bedenken gegen die beabsichtigte Verwendung der von der Giftbezugsbewilligung erfaßten Gifte bestehen. Die Verwendung von Giften im Rahmen der rechtlich zulässigen Bekämpfung tierischer Schädlinge bleibt davon unberührt.
-(5) Der Antragsteller ist als sachkundig anzusehen, wenn er nachweislich
-- 1. über die im Hinblick auf den sachgerechten und sicheren Umgang mit Giften erforderlichen Kenntnisse und
-- 2. über die notwendigen Kenntnisse von Maßnahmen der Ersten Hilfe verfügt.
-Für den Bezug von Giften im Sinne des § 35 Z 1 in der Landwirtschaft als Mittel zum Schutz von Pflanzen und Pflanzenerzeugnissen gilt der in den Ausführungsgesetzen der Länder zu § 49 geregelte Qualifikationsnachweis für die Verwendung von Giften auch als Nachweis der erforderlichen Kenntnisse (Sachkunde). Dies gilt für berufliche Verwender im Sinne des Art. 3 der Richtlinie 2009/128/EG über einen Aktionsrahmen der Gemeinschaft für die nachhaltige Verwendung von Pestiziden, ABl. Nr. L 309 vom 24.11.2009, S. 71, bis zur Einführung einer entsprechenden Ausbildungsbescheinigung (für die Verwendung von Pflanzenschutzmitteln) im Sinne des Art. 5 dieser Richtlinie gemäß den Ausführungsgesetzen der Länder zu der grundsatzgesetzlichen Bestimmung des § 13 des Pflanzenschutzmittelgesetzes 2011. Ab diesem Zeitpunkt gilt diese Ausbildungsbescheinigung für den beruflichen Verwender als Nachweis der erforderlichen Kenntnisse (Sachkunde) bis zum 25. November 2015. Für den Bezug und die Verwendung von Giften im Sinne des § 35 Z 1 als Weinbehandlungsmittel gelten auch entsprechende Ausbildungen und Kurse für die Weinwirtschaft, die von den einschlägigen Institutionen des Bundes oder Landes (Landwirtschaftskammern der Länder) und einschlägigen Fachschulen angeboten werden, als Nachweis der gemäß Z 1 erforderlichen Kenntnisse.
-(6) Der Antragsteller ist als verläßlich anzusehen, wenn Tatsachen die Annahme rechtfertigen, daß er die Gifte nicht mißbräuchlich oder fahrlässig verwenden und mit ihnen sorgfältig umgehen wird. Nicht als verläßlich gilt jedenfalls eine Person, die wegen einer strafbaren Handlung oder Unterlassung gemäß den §§ 180 bis 183 des Strafgesetzbuches, BGBl. Nr. 60/1974, oder nach dem Suchtmittelgesetz rechtskräftig verurteilt worden ist.
-(7) Die Giftbezugsbewilligung kann mit Bedingungen und Auflagen hinsichtlich der Verwendung und Behandlung des Giftes als Abfall nach den abfallrechtlichen Vorschriften erteilt werden. Sofern dies im Hinblick auf die Art des Giftes oder seine beabsichtigte Verwendung erforderlich ist, kann bei der Erteilung einer Giftbezugslizenz auch eine bestimmte Höchstmenge des Bezuges festgelegt werden.
-(8) Die Gültigkeit eines Giftbezugsscheines erlischt nach Ablauf von drei Monaten, die Gültigkeit einer Giftbezugslizenz nach Ablauf von fünf Jahren nach dem Ausstellungstag. In begründeten Fällen kann für die Gültigkeit einer Giftbezugslizenz ein kürzerer Zeitraum festgelegt werden.
-(9) Die Bezirksverwaltungsbehörde kann von Amts wegen die Giftbezugslizenz abändern oder entziehen, wenn die Voraussetzungen für ihre Erteilung nicht mehr vorliegen oder vorgeschriebene Auflagen nicht erfüllt werden.
-(10) Die Bezirksverwaltungsbehörde hat ein Register über alle ausgestellten Giftbezugsbewilligungen und die Bestätigungen gemäß § 41 Abs. 3 Z 2 und Bescheinigungen gemäß § 41 Abs. 3 Z 6 sowie ein Verzeichnis über alle im § 41 Abs. 2 Z 1 und Abs. 3 Z 4 genannten Bewilligungen, aus dem der genaue Wortlaut der Bewilligungen ersichtlich ist, zu führen.
-(11) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung nähere Bestimmungen über Form und Inhalt der Giftbezugsbewilligungen, der hiefür erforderlichen Anträge, der Bestätigungen gemäß § 41 Abs. 3 Z 2 und Bescheinigungen gemäß § 41 Abs. 3 Z 6 und der gemäß Abs. 10 zu führenden Register zu erlassen.
+- 2. im Hinblick auf die Interessen des Schutzes des Lebens und der Gesundheit von Menschen und Tieren keine Bedenken gegen die beabsichtigte Verwendung der von dem Giftbezugsschein erfaßten Gifte bestehen. Die Verwendung von Giften im Rahmen der rechtlich zulässigen Bekämpfung tierischer Schädlinge bleibt davon unberührt.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 109/2015)
+(6) Der Antragsteller ist als verläßlich anzusehen, wenn Tatsachen die Annahme rechtfertigen, daß er die Gifte nicht mißbräuchlich oder fahrlässig verwenden und mit ihnen sorgfältig umgehen wird. Nicht als verläßlich gilt jedenfalls eine Person, die wegen einer strafbaren Handlung gegen Leib und Leben gemäß den §§ 75 bis 95 des Strafgesetzbuches, BGBl. Nr. 60/1974, oder nach dem Suchtmittelgesetz rechtskräftig verurteilt worden ist.
+(7) Der Giftbezugsschein kann mit Bedingungen und Auflagen hinsichtlich der Verwendung und Behandlung des Giftes als Abfall nach den abfallrechtlichen Vorschriften erteilt werden.
+(8) Die Gültigkeit eines Giftbezugsscheines erlischt nach Ablauf von drei Monaten nach dem Ausstellungstag.
+(9) Giftbezugslizenzen im Sinne des § 42 Abs. 1 in der Fassung BGBl. I Nr. 14/2015 und Bestätigungen gemäß § 41 Abs. 3 Z 2 behalten ihre Gültigkeit bis zum jeweiligen Ablauf ihrer Geltungsdauer. Die Bezirksverwaltungsbehörde kann von Amts wegen auch eine solche Giftbezugslizenz abändern oder entziehen, wenn die Voraussetzungen für ihre Erteilung nicht mehr vorliegen oder vorgeschriebene Auflagen nicht erfüllt werden.
+(10) Die Bezirksverwaltungsbehörde hat ein Register über alle ausgestellten Giftbezugsbewilligungen im Sinne des § 42 in der Fassung BGBl. I Nr. 14/2015 und die Bestätigungen gemäß § 41 Abs. 3 Z 2 lit. a bis c und e und Bescheinigungen gemäß § 41 Abs. 3 Z 6 sowie ein Verzeichnis über alle im § 41 Abs. 2 Z 1 sowie Abs. 3 Z 4 und 5a genannten, nach den jeweiligen Rechtsvorschriften erworbenen Bewilligungen zu führen.
+(11) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat im Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Wirtschaft, dem Bundesminister für Gesundheit und dem Bundesminister für Arbeit, Soziales und Konsumentenschutz durch Verordnung nähere Bestimmungen über Form und Inhalt der Meldungen und Bescheinigungen gemäß § 41a, des Giftbezugsscheines gemäß § 42 und des hiefür erforderlichen Antrags, der Bestätigungen gemäß § 41 Abs. 3 Z 2 und der gemäß Abs. 10 zu führenden Register zu erlassen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40136306","since":"2012-03-01","amended_by":"BGBl. I Nr. 7/2012"} -->
+<!-- {"label":"§ 43","id":"NOR40173829","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
 
 **Aufzeichnungspflicht**
-§ 43. (1) Wer Gifte gemäß § 35 Z 1 herstellt, in das Bundesgebiet verbringt oder erwirbt, hat für jedes Kalenderjahr genaue und fortlaufende Aufzeichnungen über Art, Menge, Herkunft und Verbleib der von ihm hergestellten, eingeführten, erworbenen oder abgegebenen Gifte zu führen. Die Aufzeichnungen sind sieben Jahre, gerechnet vom Tag der letzten Eintragung, aufzubewahren. Von der Aufzeichnungspflicht über den Verbleib von Giften sind Land- und Forstwirte ausgenommen, wenn es sich bei den Giften um Pflanzenschutzmittel handelt, deren Inverkehrbringen nach dem Pflanzenschutzmittelgesetz 2011, zulässig ist, und diese Gifte ausschließlich im eigenen Betrieb verwendet werden. Aufzeichnungspflichten auf Grund von Landesgesetzen gemäß § 49 bleiben davon unberührt.
+§ 43. (1) Wer Gifte gemäß § 35 herstellt, in das Bundesgebiet verbringt oder erwirbt, hat für jedes Kalenderjahr genaue und fortlaufende Aufzeichnungen über Art, Menge, Herkunft und Verbleib der von ihm hergestellten, eingeführten, erworbenen oder abgegebenen Gifte zu führen. Die Aufzeichnungen sind sieben Jahre, gerechnet vom Tag der letzten Eintragung, aufzubewahren. Von der Aufzeichnungspflicht über den Verbleib von Giften sind Land- und Forstwirte ausgenommen, wenn es sich bei den Giften um Pflanzenschutzmittel handelt, deren Inverkehrbringen nach dem Pflanzenschutzmittelgesetz 2011, zulässig ist, und diese Gifte ausschließlich im eigenen Betrieb verwendet werden. Aufzeichnungspflichten auf Grund von Landesgesetzen gemäß § 49 bleiben davon unberührt.
 (2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann durch Verordnung nähere Bestimmungen über Form, Inhalt und Umfang dieser Aufzeichnungen sowie über die Empfangsbestätigungen gemäß § 46 Abs. 1 erlassen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40136307","since":"2012-03-01","amended_by":"BGBl. I Nr. 7/2012"} -->
+<!-- {"label":"§ 44","id":"NOR40173830","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
 
 **Beauftragter für den Giftverkehr**
-§ 44. (1) In jedem Betrieb, der Gifte gemäß § 35 Z 1 herstellt oder in Verkehr bringt, ist vom Betriebsinhaber ein Beauftragter zu bestellen, der die Einhaltung der Vorschriften dieses Bundesgesetzes oder darauf beruhender Verwaltungsakte bezüglich dieser Gifte zu überwachen hat. Er hat dieser Bestellung nachweislich zuzustimmen. Er hat den Betriebsinhaber über seine Wahrnehmungen, insbesondere über festgestellte Mängel, unverzüglich zu informieren. Er hat mit den Sicherheitsvertrauenspersonen und Präventivfachkräften im Betrieb zusammenzuarbeiten. Der Beauftragte muss sachkundig im Sinne des § 42 Abs. 5 oder bezüglich des Bereiches des Betriebes, in dem Gifte eingesetzt werden, eine dem jeweiligen Gewerbe oder dem jeweiligen land- oder forstwirtschaftlichen Betriebszweig fachlich entsprechende Berufsausbildung bezüglich des Umgangs mit dem verwendeten Gift nachweislich absolviert haben und die notwendigen Kenntnisse der Ersten Hilfe besitzen, im Betrieb dauernd beschäftigt und in dem Bereich, in dem die Gifte eingesetzt werden, während der üblichen Geschäfts- oder Betriebsstunden anwesend oder zumindest leicht erreichbar sein. Für den Fall seiner Verhinderung ist ein sachkundiger Stellvertreter zu bestellen.
-(2) Ist die Bestellung eines Beauftragten für den Giftverkehr einem Betrieb wirtschaftlich nicht zumutbar, so ist der Betriebsinhaber oder ein allenfalls auf Grund anderer Rechtsvorschriften bestellter Geschäftsführer berechtigt, die Aufgaben des Beauftragten wahrzunehmen, sofern er die Voraussetzungen gemäß Abs. 1 dritter Satz erfüllt.
+§ 44. (1) In jedem Betrieb, der Gifte gemäß § 35 herstellt oder in Verkehr bringt, ist vom Betriebsinhaber ein Beauftragter zu bestellen, der die Einhaltung der Vorschriften dieses Bundesgesetzes oder darauf beruhender Verwaltungsakte bezüglich dieser Gifte zu überwachen hat. Er hat dieser Bestellung nachweislich zuzustimmen. Er hat den Betriebsinhaber über seine Wahrnehmungen, insbesondere über festgestellte Mängel, unverzüglich zu informieren. Er hat mit den Sicherheitsvertrauenspersonen und Präventivfachkräften im Betrieb zusammenzuarbeiten. Der Beauftragte muss sachkundig im Sinne des § 41b oder bezüglich des Bereiches des Betriebes, in dem Gifte eingesetzt werden, eine dem jeweiligen Gewerbe oder dem jeweiligen land- oder forstwirtschaftlichen Betriebszweig fachlich entsprechende Berufsausbildung bezüglich des Umgangs mit dem verwendeten Gift nachweislich absolviert haben und die notwendigen Kenntnisse der Ersten Hilfe besitzen, im Betrieb dauernd beschäftigt und in dem Bereich, in dem die Gifte eingesetzt werden, während der üblichen Geschäfts- oder Betriebsstunden anwesend oder zumindest leicht erreichbar sein. Für den Fall seiner Verhinderung ist ein sachkundiger Stellvertreter zu bestellen.
+(2) Ist die Bestellung eines Beauftragten für den Giftverkehr einem Betrieb wirtschaftlich nicht zumutbar, so ist der Betriebsinhaber oder ein allenfalls auf Grund anderer Rechtsvorschriften bestellter Geschäftsführer berechtigt, die Aufgaben des Beauftragten wahrzunehmen, sofern er die Voraussetzungen gemäß Abs. 1 fünfter Satz erfüllt.
 (3) Durch die Bestellung eines Beauftragten für den Giftverkehr wird die Verantwortung des Betriebsinhabers für die Einhaltung der Vorschriften dieses Bundesgesetzes und darauf beruhender Verwaltungsakte nicht berührt.
 (4) Die Abs. 1 und 2 gelten nicht für Apotheken.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40167890","since":"2015-01-14","amended_by":"BGBl. I Nr. 14/2015"} -->
+<!-- {"label":"§ 45","id":"NOR40173831","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
 
 **Abgabe an Letztverbraucher**
-§ 45. (1) Gifte gemäß § 35 Z 1 dürfen nur an gemäß § 41 Berechtigte und an von diesen ermächtigte Personen abgegeben werden. Gifte gemäß § 35 Z 2 dürfen auch an andere Personen abgegeben werden, es sei denn, daß der Empfänger die zum Schutz vor Mißbrauch oder fahrlässiger Verwendung erforderliche Urteilsfähigkeit offenkundig nicht besitzt.
+§ 45. (1) Gifte gemäß § 35 dürfen nur an gemäß § 41 Berechtigte und an von diesen ermächtigte Personen abgegeben werden.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 7/2012)
-(3) Die Abgabe von Giften außerhalb von Betriebsstätten, insbesondere im Versandhandel oder durch sonstige Direktvertriebsmethoden, durch Automaten sowie durch andere Formen der Selbstbedienung ist verboten.
-(4) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann im Einvernehmen mit dem Bundesminister für Gesundheit, dem Bundesminister für Wissenschaft, Forschung und Wirtschaft und dem Bundesminister für Arbeit, Soziales und Konsumentenschutz durch Verordnung Ausnahmen bezüglich der Abgabe von Giften gemäß § 35 Z 2 außerhalb von Betriebsstätten, insbesondere im Versandhandel oder durch sonstige Direktvertriebsmethoden, durch Automaten sowie durch andere Formen der Selbstbedienung zulassen, wenn dadurch eine Gefährdung des Lebens oder der Gesundheit von Menschen nicht zu erwarten ist, und erforderlichenfalls besondere Sicherheitsvorkehrungen hierfür festlegen. In dieser Verordnung können die Maßnahmen gemäß Abs. 3 erforderlichenfalls – soweit es den Schutzzielen dieses Bundesgesetzes entspricht – auch auf andere gefährliche Stoffe und auf Gemische, die das Leben oder die Gesundheit des Menschen gefährden, erstreckt und erforderlichenfalls bezüglich dieser Stoffe und Gemische auch Ausnahmen, wenn dadurch eine Gefährdung des Lebens oder der Gesundheit von Menschen nicht zu erwarten ist, sowie besondere Sicherheitsvorkehrungen für die Abgabe im Wege der Selbstbedienung festgelegt werden.
+(3) Die Abgabe von Giften gemäß § 35 an die breite Öffentlichkeit im Versandhandel oder durch sonstige Direktvertriebsmethoden, durch Automaten sowie durch andere Formen der Selbstbedienung ist verboten. Diesbezügliche Regelungen für Pflanzenschutzmittel im Pflanzenschutzmittelrecht bleiben davon unberührt.
+(4) Soweit es unter Berücksichtigung des Standes der Technik (§ 2 Z 7) der Vermeidung von Gefahren und Risiken für das Leben oder die Gesundheit von Menschen im Sinne der Schutzziele dieses Bundesgesetzes dient, kann der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Gesundheit, dem Bundesminister für Wissenschaft, Forschung und Wirtschaft und dem Bundesminister für Arbeit, Soziales und Konsumentenschutz durch Verordnung auch für bestimmte andere als die in Abs. 3 angeführten gefährlichen Stoffe und Gemische Beschränkungen der Abgabe in Selbstbedienung sowie unter bestimmten Bedingungen für sie auch Ausnahmen vorsehen. Erforderlichenfalls können auch besondere Sicherheitsvorkehrungen, insbesondere eine Kennzeichnung von Verkaufsflächen oder –bereichen, für eine zulässige Abgabe im Wege der Selbstbedienung festgelegt werden. Diesbezügliche Regelungen für Pflanzenschutzmittel im Pflanzenschutzmittelrecht bleiben davon unberührt.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40136309","since":"2012-03-01","amended_by":"BGBl. I Nr. 7/2012"} -->
+<!-- {"label":"§ 46","id":"NOR40173832","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
 
 **Besondere Schutzmaßnahmen beim Verkehr und dem Umgang mit Giften**
-§ 46. (1) Der Erwerber von Giften gemäß § 35 Z 1 darf zur Empfangnahme nur solche Personen ermächtigen, bei denen weder Mißbrauch noch fahrlässiger Umgang zu befürchten ist. Der Empfänger dieser Gifte hat dem Abgeber seine Identität nachzuweisen, die erforderliche Berechtigung im Sinne des § 41 Abs. 3 vorzulegen und den Empfang schriftlich zu bestätigen.
-(2) Gifte im Sinne des § 35 Z 1 dürfen nur von einer Person, die im Rahmen des § 41 Abs. 3 Z 6 eine dem jeweiligen Gewerbe oder vorbehaltlich der in § 42 Abs. 5 angeführten Ausführungsgesetze der Länder bezüglich der Qualifikationsanforderungen für die Verwendung von Pflanzenschutzmitteln in der Landwirtschaft dem jeweiligen land- oder forstwirtschaftlichen Betriebszweig fachlich entsprechende Berufsausbildung bezüglich des Umgangs mit dem verwendeten Gift nachweislich absolviert hat und die notwendigen Kenntnisse der Ersten Hilfe nachweislich besitzt oder sachkundig gemäß § 42 Abs. 5 ist, verwendet werden. Eine Person, die diese Voraussetzungen nicht erfüllt, darf diese Gifte nur dann verwenden, wenn sie bezogen auf die konkreten Gifte nachweislich von einer Person im Sinne des ersten Satzes dabei unterwiesen wird; die Unterweisung ist zumindest einmal jährlich zu wiederholen.
+§ 46. (1) Der Erwerber von Giften gemäß § 35 darf zur Empfangnahme nur solche Personen ermächtigen, bei denen weder Mißbrauch noch fahrlässiger Umgang zu befürchten ist. Der Empfänger dieser Gifte hat dem Abgeber seine Identität nachzuweisen, die erforderliche Berechtigung im Sinne des § 41 Abs. 3 vorzulegen und den Empfang schriftlich zu bestätigen.
+(2) Gifte gemäß § 35 dürfen nur von einer Person verwendet werden, die nachweislich im Rahmen des § 41 Abs. 3 Z 6 eine fachlich entsprechende Berufsausbildung bezüglich des Umgangs mit dem verwendeten Gift erworben hat oder die erforderlichen Kenntnisse gemäß § 41b Abs. 1 Z 1 in Verbindung mit § 41b Abs. 2 und die – unbeschadet der in § 41a Abs. 2 Z 3 vorgesehenen Option – Kenntnisse von Maßnahmen der Ersten Hilfe gemäß § 41b Abs. 1 Z 2 besitzt. Eine Person, die diese Voraussetzungen nicht erfüllt, darf diese Gifte nur dann verwenden, wenn sie bezogen auf die konkreten Gifte nachweislich von einer Person im Sinne des ersten Satzes dabei unterwiesen wird. Die Unterweisung ist angepasst an den Wissensstand regelmäßig, jedoch zumindest einmal jährlich zu wiederholen. § 14 Abs. 4 des ASchG ist sinngemäß anzuwenden. Die Unterweisung kann auch schriftlich (zB auch anhand einer schriftlichen Betriebsanweisung, die die vom Gift ausgehenden Gefahren, die notwendigen Schutzmaßnahmen und Verhaltensregeln sowie Erste Hilfe Maßnahmen beinhaltet) erfolgen. Bei schriftlichen Anweisungen ist § 14 Abs. 5 des ASchG sinngemäß anzuwenden. Bei der Verwendung von Giften ist sicherzustellen, dass im gegenständlichen Bereich eine Person anwesend ist, die über entsprechende Kenntnisse von Maßnahmen der Ersten Hilfe im Sinne des § 41b Abs. 2 verfügt.
 (3) Sofern dies zum Schutz des Lebens oder der Gesundheit von Menschen vor den besonderen Gefahren beim Verkehr und Umgang mit Giften erforderlich ist, hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mit Verordnung nähere Bestimmungen zu erlassen über
 (Anm.: Z 1 und Z 2 aufgehoben durch BGBl. I Nr. 7/2012)
 - 3. besondere Vorsichtsmaßnahmen beim Erwerb, bei der Abgabe und bei der Verwendung von Giften,
-- 4. besondere Anforderungen an Geräte, die mit Giften in Berührung kommen, sowie an für Gifte bestimmte Verpackungen und Behältnisse,
-- 5. die erforderliche Sachkunde gemäß § 42 Abs. 5 und
-- 6. Maßnahmen der Ersten Hilfe oder sonstige beim Umgang mit Giften erforderliche Maßnahmen.
-In dieser Verordnung können Ausnahmen von bestimmten Schutzmaßnahmen und Erleichterungen für den Verkehr und den Umgang mit Giften gemäß § 35 Z 2 im Hinblick auf bestimmte Verwenderkreise, insbesondere in der Land- und Forstwirtschaft, festgelegt werden, sofern dadurch eine Gefährdung des Lebens oder der Gesundheit von Menschen nicht zu erwarten ist.
+- 4. besondere Anforderungen an Geräte, die mit Giften in Berührung kommen, sowie an für Gifte bestimmte Verpackungen und Behältnisse und
+(Anm.: Z 5 aufgehoben durch BGBl. I Nr. 109/2015)
+- 6. sonstige beim Umgang mit Giften erforderliche Maßnahmen.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40136310","since":"2012-03-01","amended_by":"BGBl. I Nr. 7/2012"} -->
@@ -564,10 +613,10 @@ In dieser Verordnung können Ausnahmen von bestimmten Schutzmaßnahmen und Erlei
 (2) Letztverbraucher, die Gifte von zur Abgabe Berechtigten im Einzelhandel bezogen haben, sind berechtigt, die zu beseitigenden Gifte ohne Anspruch auf Entgelt dem Abgeber zurückzugeben. Der Abgeber ist zur kostenlosen Rücknahme der Gifte einschließlich ihrer Verpackungen verpflichtet, sofern die Rückgabe der Gifte in deren Originalverpackungen ohne weitere Beigabe anderer Stoffe, Gemische oder Erzeugnisse erfolgt und der Letztverbraucher dem Abgeber über dessen Verlangen seine Identität nachgewiesen hat.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40138894","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 48","id":"NOR40173833","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
 
 **Besondere Meldepflicht**
-§ 48. Jeder, der Gifte gemäß § 35 Z 1 herstellt, in Verkehr bringt, erwirbt, verwendet oder als Abfall behandelt, hat den Verlust oder die irrtümliche Abgabe solcher Gifte unverzüglich der Bezirksverwaltungsbehörde oder im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, der Landespolizeidirektion zu melden. Sofern es die Umstände erfordern, hat die Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion, die Bevölkerung über die von den Giften ausgehenden Gefahren zu informieren.
+§ 48. Jeder, der Gifte gemäß § 35 herstellt, in Verkehr bringt, erwirbt, verwendet oder als Abfall behandelt, hat den Verlust oder die irrtümliche Abgabe solcher Gifte unverzüglich der Bezirksverwaltungsbehörde oder im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, der Landespolizeidirektion zu melden. Sofern es die Umstände erfordern, hat die Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion, die Bevölkerung über die von den Giften ausgehenden Gefahren zu informieren.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40136312","since":"2012-03-01"} -->
@@ -757,7 +806,7 @@ Die Bestimmungen der §§ 58 Abs. 2 und 4, 61, 62 und 63 sind sinngemäß anzuwe
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 98/2004)
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40151706","since":"2014-01-01","amended_by":"BGBl. I Nr. 97/2013"} -->
+<!-- {"label":"§ 67","id":"NOR40173841","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
 
 **Beschlagnahme**
 § 67. (1) Die Überwachungsorgane können unter Bedachtnahme auf die Schutzziele dieses Bundesgesetzes, der darauf beruhenden Verwaltungsakte oder der nachstehend genannten Verordnungen der Europäischen Union Stoffe, Gemische oder Erzeugnisse einschließlich ihrer Verpackung (im Folgenden: Gegenstände) vorläufig beschlagnahmen, wenn der begründete Verdacht besteht, dass sie
@@ -769,10 +818,10 @@ Die Bestimmungen der §§ 58 Abs. 2 und 4, 61, 62 und 63 sind sinngemäß anzuwe
 - 6. entgegen Art. 5 der REACH-V hergestellt oder in Verkehr gebracht werden,
 - 7. entgegen Art. 56 der REACH-V hergestellt, in Verkehr gebracht oder verwendet werden,
 - 8. entgegen dem Art. 67 in Verbindung mit Anhang XVII der REACH-V hergestellt, in Verkehr gebracht oder verwendet werden,
-- 9. grobe Kennzeichnungs- oder Verpackungsmängel aufweisen,
+- 9. grobe Kennzeichnungs- oder Verpackungsmängel gemäß diesem Bundesgesetz oder der CLP-V aufweisen,
 - 10. als Wasch- oder Reinigungsmittel (Detergenzien) oder Tenside entgegen der Verordnung (EG) Nr. 648/2004 über Detergenzien oder entgegen einer Verordnung gemäß § 30 oder § 32 in Verkehr gebracht werden,
-- 11. als Gifte gemäß § 35 Z 1 ohne die erforderliche Berechtigung (§ 41) abgegeben oder erworben werden oder
-- 12. als Gifte gemäß § 35 Z 1 entgegen § 45 Abs. 3 außerhalb von Betriebsstätten, durch Automaten oder im Wege der Selbstbedienung abgegeben werden.
+- 11. als Gifte gemäß § 35 ohne die erforderliche Berechtigung (§ 41) abgegeben oder erworben werden oder
+- 12. als Gifte gemäß § 35 entgegen § 45 Abs. 3 an die breite Öffentlichkeit im Versandhandel oder durch sonstige Direktvertriebsmethoden, durch Automaten oder im Wege der Selbstbedienung abgegeben werden.
 Die Überwachungsorgane haben die vorläufige Beschlagnahme dem Landeshauptmann jenes Bundeslandes, in dem die vorläufige Beschlagnahme erfolgt ist, unverzüglich anzuzeigen. Die vorläufige Beschlagnahme tritt außer Kraft, wenn der Landeshauptmann nicht binnen zwei Wochen nach Einlangen der Anzeige die Beschlagnahme mit Bescheid gemäß § 69 anordnet.
 (2) Das Verfügungsrecht über die gemäß Abs. 1 vorläufig beschlagnahmten Gegenstände steht dem Landeshauptmann zu.
 (3) Über die vorläufige Beschlagnahme hat das Überwachungsorgan dem bisher Verfügungsberechtigten eine Bescheinigung auszuhändigen, in welcher der Ort der Lagerung sowie die Art und die Menge der beschlagnahmten Gegenstände anzugeben sind. In dieser Bescheinigung ist auch auf die strafgerichtlichen Folgen der Verbringung oder Veränderung der beschlagnahmten Gegenstände sowie der Verletzung des Dienstsiegels aufmerksam zu machen.
@@ -783,9 +832,9 @@ Die Überwachungsorgane haben die vorläufige Beschlagnahme dem Landeshauptmann 
 (8) Für die zwangsweise Durchsetzung einer vorläufigen Beschlagnahme ist § 62 Abs. 2 anzuwenden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40136326","since":"2012-03-01","amended_by":"BGBl. I Nr. 7/2012"} -->
+<!-- {"label":"§ 68","id":"NOR40173842","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
 
-§ 68. (1) Besteht der begründete Verdacht, dass Vorschriften dieses Bundesgesetzes und der darauf beruhenden Verwaltungsakte, einschlägige Verordnungen der Europäischen Union oder Entscheidungen der Organe der Europäischen Union in Bezug auf Gegenstände (§ 67 Abs. 1) nicht eingehalten werden, hat – sofern nicht einer der in § 67 Abs. 1 angeführten Fälle vorliegt das Überwachungsorgan dem Verfügungsberechtigten die Gründe mitzuteilen und ihn aufzufordern, innerhalb einer angemessenen Frist den mitgeteilten Gründen entgegenzutreten oder den rechtmäßigen Zustand herzustellen. Wenn nach Ablauf der gesetzten Frist der begründete Verdacht aufrecht bleibt, hat das Überwachungsorgan die betroffenen Gegenstände vorläufig zu beschlagnahmen, wenn dies unter Bedachtnahme auf die Schutzziele dieses Bundesgesetzes erforderlich ist. Ist eine vorläufige Beschlagnahme nicht erforderlich, so kann der Landeshauptmann mit Bescheid die Herstellung des rechtmäßigen Zustandes anordnen. § 21 VStG ist sinngemäß anzuwenden.
+§ 68. (1) Besteht der begründete Verdacht, dass Vorschriften dieses Bundesgesetzes und der darauf beruhenden Verwaltungsakte, einschlägige Verordnungen der Europäischen Union oder Entscheidungen der Organe der Europäischen Union in Bezug auf Gegenstände (§ 67 Abs. 1) nicht eingehalten werden, hat – sofern nicht einer der in § 67 Abs. 1 angeführten Fälle vorliegt das Überwachungsorgan dem Verfügungsberechtigten die Gründe mitzuteilen und ihn aufzufordern, innerhalb einer angemessenen Frist den mitgeteilten Gründen entgegenzutreten oder den rechtmäßigen Zustand herzustellen. Wenn nach Ablauf der gesetzten Frist der begründete Verdacht aufrecht bleibt, hat das Überwachungsorgan die betroffenen Gegenstände vorläufig zu beschlagnahmen, wenn dies unter Bedachtnahme auf die Schutzziele dieses Bundesgesetzes erforderlich ist. Ist eine vorläufige Beschlagnahme nicht erforderlich, so kann der Landeshauptmann mit Bescheid die Herstellung des rechtmäßigen Zustandes anordnen. § 50 Abs. 5a VStG ist sinngemäß anzuwenden.
 (2) Die Überwachungsorgane haben die vorläufige Beschlagnahme gemäß Abs. 1 zweiter Satz dem Landeshauptmann jenes Bundeslandes, in dem die vorläufige Beschlagnahme erfolgt ist, unverzüglich anzuzeigen. Die vorläufige Beschlagnahme tritt außer Kraft, wenn der Landeshauptmann nicht binnen zwei Wochen nach Einlangen der Anzeige die Beschlagnahme mit Bescheid gemäß § 69 anordnet. § 67 Abs. 2 bis 8 ist anzuwenden.
 
 ## § 69
@@ -800,16 +849,16 @@ Die Überwachungsorgane haben die vorläufige Beschlagnahme dem Landeshauptmann 
 (3) Das Verfügungsrecht über die gemäß Abs. 1 beschlagnahmten Gegenstände steht dem Landeshauptmann zu. § 67 Abs. 4 bis 7 ist sinngemäß anzuwenden.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40136329","since":"2012-02-15","amended_by":"BGBl. I Nr. 7/2012"} -->
+<!-- {"label":"§ 70","id":"NOR40173843","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
 
 **Vorläufige Zwangs- und Sicherheitsmaßnahmen**
-§ 70. (1) In Fällen drohender Gefahr für das Leben oder die Gesundheit von Menschen oder der Umwelt, die durch gefährliche Stoffe, gefährliche Gemische oder gefährliche Erzeugnisse verursacht worden ist, hat die für die Überwachung zuständige Behörde entsprechend dem Ausmaß der Gefährdung mit Bescheid die zur Hintanhaltung oder Beseitigung der Gefährdung notwendigen Maßnahmen zu verfügen. Derartige Maßnahmen, insbesondere die Verpflichtung zur Rücknahme bereits in Verkehr gebrachter Chemikalien oder die Veröffentlichung von Rückrufaktionen können auch angeordnet werden, wenn die Einstufung, Verpackung oder Kennzeichnung von Stoffen, Gemischen oder Erzeugnissen den Vorschriften der §§ 21 bis 26 in einer Weise zuwiderlaufen, die geeignet ist, falsche Vorstellungen über die Gefährlichkeit zu erwecken, oder wenn die nach § 24 gebotene Kennzeichnung fehlt.
+§ 70. (1) In Fällen drohender Gefahr für das Leben oder die Gesundheit von Menschen oder der Umwelt, die durch gefährliche Stoffe, gefährliche Gemische oder gefährliche Erzeugnisse verursacht worden ist, hat die für die Überwachung zuständige Behörde entsprechend dem Ausmaß der Gefährdung mit Bescheid die zur Hintanhaltung oder Beseitigung der Gefährdung notwendigen Maßnahmen zu verfügen. Derartige Maßnahmen, insbesondere die Verpflichtung zur Rücknahme bereits in Verkehr gebrachter Chemikalien oder die Veröffentlichung von Rückrufaktionen können auch angeordnet werden, wenn die Einstufung, Verpackung oder Kennzeichnung von Stoffen, Gemischen oder Erzeugnissen den Vorschriften der §§ 21 bis 25 in einer Weise zuwiderlaufen, die geeignet ist, falsche Vorstellungen über die Gefährlichkeit zu erwecken, oder wenn die nach § 24 gebotene Kennzeichnung fehlt.
 (2) In Fällen unmittelbar drohender Gefahr können die Überwachungsorgane auch ohne vorausgegangenes Verfahren und vor Erlassung eines Bescheides solche Maßnahmen an Ort und Stelle treffen; hierüber ist jedoch binnen zwei Wochen ein schriftlicher Bescheid zu erlassen, widrigenfalls die getroffenen Maßnahmen als aufgehoben gelten.
 (3) Bescheide gemäß Abs. 1 sind sofort vollstreckbar; wenn sie nicht kürzer befristet sind, treten sie mit Ablauf von sechs Monaten ab dem Tag ihrer Rechtskraft außer Wirksamkeit.
 (4) Wenn die Voraussetzungen für die Erlassung eines Bescheides gemäß Abs. 1 nicht mehr vorliegen und zu erwarten ist, daß der vom Bescheid Betroffene in Hinkunft die Vorschriften dieses Bundesgesetzes und darauf beruhender Verwaltungsakte einhalten wird, hat die Behörde auf dessen Antrag die mit Bescheid getroffene Maßnahme zu widerrufen.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40167894","since":"2015-01-14","amended_by":"BGBl. I Nr. 14/2015"} -->
+<!-- {"label":"§ 71","id":"NOR40173844","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
 
 **VI. Abschnitt**
 **Strafbestimmungen**
@@ -839,11 +888,12 @@ Die Überwachungsorgane haben die vorläufige Beschlagnahme dem Landeshauptmann 
 - 23. Art. 1 der EU-QuecksilberV zuwiderhandelt,
 - 24. der Verordnung (EG) Nr. 850/2004 über persistente organische Schadstoffe zuwiderhandelt,
 - 25. Wasch- oder Reinigungsmittel (Detergenzien) oder Tenside entgegen der Verordnung (EG) Nr. 648/2004 über Detergenzien oder entgegen den Anforderungen einer Verordnung gemäß § 30 oder 32, oder ohne Erfüllung der Verpflichtung gemäß § 33 in Verkehr bringt,
-- 26. Gifte gemäß § 35 Z 1 abgibt oder erwirbt, ohne hiezu gemäß den §§ 41 oder 42 berechtigt zu sein,
-- 27. als Inhaber eines Betriebes, der Gifte gemäß § 35 Z 1 herstellt oder in Verkehr bringt, entgegen § 44 keinen Beauftragten für den Giftverkehr bestellt,
+- 26. Gifte gemäß § 35 abgibt oder erwirbt, ohne hiezu gemäß den §§ 41 oder 42 berechtigt zu sein,
+- 27. als Inhaber eines Betriebes, der Gifte gemäß § 35 herstellt oder in Verkehr bringt, entgegen § 44 keinen Beauftragten für den Giftverkehr bestellt,
 - 28. als Beauftragter für den Giftverkehr seinen Pflichten gemäß § 44 Abs. 1 nicht nachkommt,
-- 29. Gifte entgegen § 45 oder einer durch Verordnung gemäß § 45 Abs. 3 vorgeschriebenen besonderen Sicherheitsvorkehrung an Letztverbraucher abgibt,
-- 30. Gifte gemäß § 35 Z 1 entgegen § 46 Abs. 2 oder einer gemäß § 46 Abs. 3 erlassenen Verordnung in Verkehr bringt oder verwendet,
+- 29. Gifte entgegen § 45 an Letztverbraucher abgibt oder einer gemäß § 45 Abs. 4 erlassenen Verordnung zuwiderhandelt,
+- 30. Gifte gemäß § 35 entgegen § 46 Abs. 2 oder einer gemäß § 41b Abs. 3 oder § 46 Abs. 3 erlassenen Verordnung in Verkehr bringt oder verwendet,
+- 30a. die Meldepflicht gemäß § 41a Abs. 4 nicht befolgt,
 - 31. Prüfstellen entgegen § 50 oder einer gemäß § 51 erlassenen Verordnung betreibt,
 - 32. den Pflichten des § 62 Abs. 1 zuwiderhandelt,
 - 33. Stoffe, Gemische oder Erzeugnisse in Verkehr bringt, über die die vorläufige Beschlagnahme gemäß § 67 oder mit Bescheid die Beschlagnahme gemäß § 69 verhängt worden ist,
@@ -854,8 +904,8 @@ Die Überwachungsorgane haben die vorläufige Beschlagnahme dem Landeshauptmann 
 - 38. als Wirtschaftsteilnehmer es unterlässt, seiner Prüfpflicht (Art. 9 Abs. 3 der Verordnung (EU) Nr. 98/2013) bezüglich des Vorliegens einer verdächtigen Transaktion nachzukommen, oder eine Meldung gemäß Art. 9 Abs. 3 bei Vorliegen des begründeten Verdachts einer verdächtigen Transaktion, sowie gemäß Art. 9 Abs. 4 bei Abhandenkommen erheblicher Mengen oder Diebstahl erheblicher Mengen an die nationale Kontaktstelle zu erstatten,
 - 39. Kennzeichnungsvorschriften einer gemäß § 10 Abs. 3 erlassenen Verordnung zuwiderhandelt, oder
 - 40. sonstigen Bestimmungen einer nach § 10 Abs. 3 erlassenen Verordnung zuwiderhandelt,
-begeht, wenn die Tat nicht mit gerichtlicher Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe von mindestens 500 € bis zu 20180 €, im Wiederholungsfall bis zu 40375 € zu bestrafen. Der Versuch ist strafbar.
-(2) Wer diesem Bundesgesetz, den auf Grund dieses Bundesgesetzes erlassenen Verordnungen, Bescheiden oder sonstigen Anordnungen einschlägigen Verordnungen der Europäischen Union oder darauf basierenden, unmittelbar anwendbaren EU-Rechtsakten zuwiderhandelt, begeht, wenn die Tat nicht mit gerichtlicher Strafe bedroht und nicht bereits nach Abs. 1 strafbar ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 5 090 Euro, im Wiederholungsfall bis zu 10 170 Euro zu bestrafen. Der Versuch ist strafbar.
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit Geldstrafe von mindestens 500 € bis zu 20180 €, im Wiederholungsfall bis zu 40375 € zu bestrafen. Der Versuch ist strafbar.
+(2) Wer diesem Bundesgesetz, den auf Grund dieses Bundesgesetzes erlassenen Verordnungen, Bescheiden oder sonstigen Anordnungen einschlägigen Verordnungen der Europäischen Union oder darauf basierenden, unmittelbar anwendbaren EU-Rechtsakten zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet und nicht bereits nach Abs. 1 strafbar ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 5 090 Euro, im Wiederholungsfall bis zu 10 170 Euro zu bestrafen. Der Versuch ist strafbar.
 (3) Wurde die Tat gemäß Abs. 1 oder 2 durch das Verbringen eines Stoffes, eines Gemisches oder eines Erzeugnisses in den Geltungsbereich dieses Bundesgesetzes begangen, so gilt als Tatort der Sitz (die Niederlassung) jenes Vertreibers, der den Stoff, das Gemisch oder das Erzeugnis in den Geltungsbereich dieses Bundesgesetzes verbracht oder aus dem Ausland bezogen hat.
 
 ## § 71a
@@ -872,12 +922,12 @@ begeht, wenn die Tat nicht mit gerichtlicher Strafe bedroht ist, eine Verwaltung
 (2) Wird ein verantwortlicher Beauftragter im Sinne des § 9 Abs. 2 VStG bestellt, so ist dessen Bestellung dem Landeshauptmann des Landes, in dem die beauftragende Person oder Personengemeinschaft ihren Sitz hat, schriftlich bekanntzugeben. Die Bestellung wird erst mit Eingang beim Landeshauptmann wirksam. Ihr Eingang ist vom Landeshauptmann auf Verlangen schriftlich zu bestätigen.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40055447","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
+<!-- {"label":"§ 73","id":"NOR40173845","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
 
 **Verfall**
 § 73. (1) Der Landeshauptmann hat die von ihm gemäß § 69 beschlagnahmten Gegenstände einschließlich ihrer Verpackungen und Beipacktexte als Sicherungsmaßnahme für verfallen zu erklären, wenn der Betroffene nicht durch nachweisliche Maßnahmen gewährleistet, daß nach Freigabe der Gegenstände den Vorschriften dieses Bundesgesetzes Rechnung getragen wird.
 (2) Der Verfall darf nicht ausgesprochen werden, wenn der Wert der Gegenstände außer Verhältnis zur Bedeutung der Tat oder zu dem den Täter treffenden Vorwurf steht und mit der Freigabe der Gegenstände keine Gefahr für die Gesundheit von Menschen oder für die Umwelt verbunden ist.
-(3) Solange die verfallenen Gegenstände noch keinen Maßnahmen gemäß Abs. 4 zugeführt worden sind, kann der Verfall vom Landeshauptmann widerrufen werden, wenn der frühere Eigentümer nachträglich nachweisen kann, zwischenzeitlich alle notwendigen Vorkehrungen getroffen zu haben, um nach einer Freigabe der Gegenstände den Vorschriften dieses Bundesgesetzes, der darauf beruhenden Verordnungen und der Verordnungen der Europäischen Union, die in § 71 angeführt sind, Rechnung zu tragen.
+(3) Solange die verfallenen Gegenstände noch keinen Maßnahmen gemäß Abs. 4 zugeführt worden sind, kann der Verfall vom Landeshauptmann widerrufen werden, wenn der frühere Eigentümer nachträglich nachweisen kann, zwischenzeitlich alle notwendigen Vorkehrungen getroffen zu haben, um nach einer Freigabe der Gegenstände den Vorschriften dieses Bundesgesetzes, der darauf beruhenden Verordnungen und der Verordnungen der Europäischen Union, die in § 67 Abs. 1 angeführt sind, Rechnung zu tragen.
 (4) Die verfallenen Gegenstände sind bestmöglich zu verwerten oder, sofern dies nicht möglich ist, auf Kosten des früheren Eigentümers schadlos als Abfall zu behandeln. Ein sich aus der Verwertung ergebender Erlös ist nach Abzug der Transport-, Lager- und Verwertungskosten dem früheren Eigentümer der Gegenstände auszufolgen.
 
 ## § 74
@@ -917,7 +967,7 @@ begeht, wenn die Tat nicht mit gerichtlicher Strafe bedroht ist, eine Verwaltung
 (5) Bis zum Inkrafttreten des Bundesgesetzes BGBl I Nr. 109/2015 können Betriebe und andere selbständige berufsmäßige Verwender für Stoffe und Gemische, die mit „Akute Toxizität“ der Kategorie 3 eingestuft sind, eine Meldung gemäß § 41 Abs. 5 in der Fassung BGBl. I Nr. 14/2015 unter den dort festgelegten Bedingungen machen.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40167895","since":"2015-01-14","amended_by":"BGBl. I Nr. 14/2015"} -->
+<!-- {"label":"§ 77","id":"NOR40173850","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
 
 **Inkrafttreten**
 § 77. (1) Dieses Bundesgesetz tritt mit 1. März 1997 in Kraft. Gleichzeitig treten das Chemikaliengesetz, BGBl. Nr. 326/1987, und das Waschmittelgesetz, BGBl. Nr. 300/1984, außer Kraft.
@@ -928,11 +978,16 @@ begeht, wenn die Tat nicht mit gerichtlicher Strafe bedroht ist, eine Verwaltung
 (6) Den in diesem Bundesgesetz verwendeten personenbezogenen Begriffen kommt keine geschlechtsspezifische Bedeutung zu; sie sind bei der Anwendung auf bestimmte Personen in der geschlechtsspezifischen Form zu verwenden.
 (7) Das Inhaltsverzeichnis, die Überschrift des I. Abschnitts, die §§ 1 bis 9 samt Überschriften, § 17 samt Überschrift, § 18, § 19 Abs. 1 und 3, die Überschrift des § 20, § 20 Abs. 1 bis 6, § 21 Abs. 1 bis 6, § 22 Abs. 2 Z 3, der Einleitungsteil des § 23 Abs. 1, § 24 Abs. 1 und 5, § 25 Abs. 1 bis 5 und 7, § 27, § 30 Abs. 3, § 32 Abs. 1, § 33, § 35, § 37 Abs. 2, § 39 Abs. 2, § 41 Abs. 3 Z 5 und 6, § 41 Abs. 4 und 5, § 42 Abs. 1, 5, 10 und 11, § 43 Abs. 1, § 44 Abs. 1, § 45 Abs. 3 und 4, § 46 Abs. 2 und 3, § 49, der Einleitungsteil des § 50, § 52 Abs. 1, die Überschrift des § 54, § 54 Abs. 1 zweiter Satz, § 54 Abs. 2, 4 und 5, der Einleitungsteil des § 55 Abs. 2, § 55 Abs. 2 Z 6 und 9, § 55 Abs. 4 Z 1 und 3, § 57 Abs. 1 und 3, § 58 Abs. 1, § 61 Abs. 1, 4, 5 und 6, § 62 Abs. 1, § 63, § 64, § 64a samt Überschrift, § 66 Abs. 1 und 2, § 67 Abs. 1, § 68 Abs. 1, der Einleitungsteil des § 69 Abs. 1, § 69 Abs. 1 Z 4, § 71 Abs. 1 und 2, § 77 Abs. 1 und 6 bis 9 und § 78 Abs. 1, 2, 2a, 4 und 6 in der Fassung der Chemikaliengesetz-Novelle 2011, BGBl. I Nr. 7/2012 treten mit dem der Kundmachung folgenden Monatsersten in Kraft; gleichzeitig treten § 3 Abs. 3, § 26 samt Überschrift, § 28 samt Überschrift, § 36 samt Überschrift, § 37 Abs. 1, § 40 samt Überschrift, § 45 Abs. 2, § 46 Abs. 3 Z 1 und 2, § 47 Abs. 1, § 76 Abs. 1 und 2 und § 77 Abs. 2 außer Kraft. Gleichzeitig tritt das Bundesgesetz zur Durchführung des REACH-Verordnung, BGBl. I Nr. 88/2009 (Artikel I), außer Kraft.
 (8) Die Einstufung, Kennzeichnung und Verpackung von Stoffen erfolgt bis zum 1. Dezember 2010 nach den Bestimmungen der Richtlinie 67/548/EWG; ab diesem Zeitpunkt nach den entsprechenden Bestimmungen der CLP-V; dessen ungeachtet wird gemäß Art. 61 Abs. 3 der CLP-V bis zum 1. Juni 2015 auch die Einstufung von Stoffen nach den Bestimmungen der Richtlinie 67/548/EWG durchgeführt und wird diese im Sicherheitsdatenblatt des Stoffes und des Gemisches, in dem der Stoff enthalten ist, gemäß Art. 31 Abs. 10 der REACH-V ausgewiesen. Die Einstufung, Kennzeichnung und Verpackung von Gemischen erfolgt bis zum 1. Juni 2015 nach den Bestimmungen der Richtlinie 1999/45/EG; ab diesem Zeitpunkt nach den entsprechenden Bestimmungen der CLP-V. Neben anderen Ermächtigungen des Art. 61 der CLP-V, insbesondere Art. 61 Abs. 4 (Abverkaufsregelungen), bleibt auch die Ermächtigung gemäß Art. 61. Abs. 2 der CLP-V, vor den obgenannten Zeitpunkten Stoffe und Gemische nach der CLP-V einzustufen, zu kennzeichnen und zu verpacken, davon unbeschadet. Diesfalls findet neben Art. 61 der CLP-V auch Art. 31 Abs. 10 der REACH-V Anwendung.
-(9) In Bezug auf Pflanzenschutzmittel als Gifte im Sinne des § 35 Z 1 finden die §§ 41 und 42 für berufliche Verwender im Sinne des Art. 3 der Richtlinie 2009/128/EG über einen Aktionsrahmen der Gemeinschaft für die nachhaltige Verwendung von Pestiziden ab 26. November 2015 keine Anwendung, insoweit die in § 41 Abs. 3 angeführten Berufe bezüglich des verpflichtenden Besitzes einer Ausbildungsbescheinigung im Sinne des Art. 5 der oben genannten Richtlinie (EG) in den Ausführungsgesetzen der Länder zu § 13 des Pflanzenschutzmittelgesetzes 2011 (Grundsatzbestimmung) erfasst sind.
-(6) (Anm.: richtig.: (10) ) § 57 Abs. 3 letzter Satz in der Fassung vor dem 2. Stabilitätsgesetz 2012, BGBl. I Nr. 35/2012, tritt mit Ablauf des 30. Juni 2012 außer Kraft.
+(9) In Bezug auf Pflanzenschutzmittel als Gifte im Sinne des § 35 finden die §§ 41 und 42 für berufliche Verwender im Sinne des Art. 3 der Richtlinie 2009/128/EG über einen Aktionsrahmen der Gemeinschaft für die nachhaltige Verwendung von Pestiziden ab 26. November 2015 keine Anwendung, insoweit die in § 41 Abs. 3 angeführten Berufe bezüglich des verpflichtenden Besitzes einer Ausbildungsbescheinigung im Sinne des Art. 5 der oben genannten Richtlinie (EG) in den Ausführungsgesetzen der Länder zu § 13 des Pflanzenschutzmittelgesetzes 2011 (Grundsatzbestimmung) erfasst sind.
+(10) § 57 Abs. 3 letzter Satz in der Fassung vor dem 2. Stabilitätsgesetz 2012, BGBl. I Nr. 35/2012, tritt mit Ablauf des 30. Juni 2012 außer Kraft.
 (11) § 48 und § 62 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 (12) § 67 Abs. 6 sowie die §§ 75, 75a und 75b samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2013 treten mit 1. Jänner 2014 in Kraft. Mit Ablauf des 31. Dezember 2013 tritt § 61 Abs. 5 letzter Satz außer Kraft.
 (13) Das Inhaltsverzeichnis, §2 Z 6, § 4 Abs. 2, § 5 Abs. 1 Z 6 bis 8 samt Schlussteil, § 6 Abs. 3 bis 5, § 7 Abs. 3, § 10 samt Überschrift, § 17 Abs. 1, 2, 5 und 8, § 20 Abs. 1 bis 5, § 25 Abs. 5, § 30 Abs. 3, § 32 Abs. 1, § 45 Abs. 4, § 57 Abs. 1 Z 6 bis 8, § 60 Abs. 2, § 64 Abs. 3, § 71 Abs. 1 Z 18, 33 und 35 bis 40, § 71a samt Überschrift, § 77 Abs. 13, § 77a samt Überschrift sowie § 78 Abs. 1, 2, 4, 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2015 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(14) Die Einträge zu § 20, § 41a, § 41b und § 42 des Inhaltsverzeichnisses, § 2 Z 9, der Einleitungsteil des § 3 Abs. 1, § 4 Abs. 1 Z 3, 5, 13, 14, 16, 18 und 28, § 5 Abs. 2 Z 3, § 5 Abs. 3 Z 3, § 5 Abs. 3 Z 5 lit. c und e, § 5 Abs. 4 und 5, § 6 Abs. 4 und 5, § 7 Abs. 2 Z 1, die Überschrift zu § 20, § 30 Abs. 3, § 32 Abs. 1, § 35, § 37 Abs. 2 erster Satz, § 39 Abs. 1, § 41 Abs. 1 und Abs. 3 Z 1, Z 2 lit. a und d, § 41 Abs. 3 Z 5, 5a und 6, § 41 Abs. 4, § 41a samt Überschrift, § 41b samt Überschrift, die Überschrift zu § 42, § 42 Abs. 1 bis 3, der Einleitungsteil von § 42 Abs. 4, § 42 Abs. 4 Z 1 lit. a und b sowie Z 2, § 42 Abs. 6, § 42 Abs. 7 erster Satz, § 42 Abs. 8 bis 11, § 43 Abs. 1 erster Satz, § 44 Abs. 1 und 2, § 45 Abs. 1 erster Satz, § 45 Abs. 3 und 4, § 46 Abs. 1 und 2 sowie Abs. 3 Z 4 und 6, § 48, § 67 Abs. 1 Z 9, 11 und 12, § 68 Abs. 1 letzter Satz, § 70 Abs. 1, § 71 Abs. 1 Z 26, 27, 29, 30 und 30a, der Schlussteil von § 71 Abs. 1, § 71 Abs. 2, § 73 Abs. 3, § 77 Abs. 9, 10 und 17, sowie § 78 Abs. 2 Z 9 und 9a, Abs. 2a Z 6 und 6a und Abs. 2b Z 2 und 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2015 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig treten § 37 Abs. 2 zweiter Satz, § 41 Abs. 5, § 42 Abs. 5, § 42 Abs. 7 zweiter Satz, 45 Abs. 1 zweiter Satz und § 46 Abs. 3 Z 5 und § 46 Abs. 3 letzter Satz außer Kraft.
+(15) § 5 Abs. 3 Z 4a, § 37 Abs. 2 letzter Satz und § 39 Abs. 2 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2015 treten mit dem 26. November 2015 in Kraft. Gleichzeitig treten der Eintrag zu § 49 des Inhaltsverzeichnisses, § 41b Abs. 4, § 43 Abs. 1 dritter und vierter Satz, § 49 samt Überschrift und § 77 Abs. 9 in der Fassung BGBl. I Nr. 109/2015 außer Kraft.
+(16) § 76 Abs. 5 tritt rückwirkend mit 1. Juni 2015 in Kraft.
+(17) Giftbezugslizenzen und Giftbezugsscheine gemäß § 42 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2015 gelten bis zum rechtlich festgelegten Ablauf ihrer Geltungsfrist weiter.
+(18) Die Giftliste-Meldeverordnung, BGBl. II Nr. 129/1999 und die Giftliste-Verordnung 2002, BGBl. II Nr. 126/2003 treten mit dem der Kundmachung folgenden Tag außer Kraft.
 
 ## § 77a
 <!-- {"label":"§ 77a","id":"NOR40167899","since":"2015-01-14","amended_by":"BGBl. I Nr. 14/2015"} -->
@@ -941,7 +996,7 @@ begeht, wenn die Tat nicht mit gerichtlicher Strafe bedroht ist, eine Verwaltung
 § 77a. Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits ab dem auf die Kundmachung der durchzuführenden Gesetzesbestimmung folgenden Tag erlassen werden; sie dürfen jedoch nicht früher als die betreffende Gesetzesbestimmung in Kraft treten.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40167896","since":"2015-01-14","amended_by":"BGBl. I Nr. 14/2015"} -->
+<!-- {"label":"§ 78","id":"NOR40173852","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
 
 **Vollziehungsklausel**
 § 78. (1) Mit der Vollziehung dieses Bundesgesetzes, der REACH-V, der CLP-V und der sonstigen in § 5 Abs. 1 genannten Verordnungen (EG) sowie der zu diesen Verordnungen (EG) ergangenen Durchführungsrechtsakte der Europäischen Union ist, soweit Abs. 4, 5, 7 und 8 nichts anderes bestimmen, der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
@@ -955,7 +1010,8 @@ begeht, wenn die Tat nicht mit gerichtlicher Strafe bedroht ist, eine Verwaltung
 - 6. gemäß § 24 Abs. 6 und 7,
 - 7. gemäß § 25 Abs. 5,
 - 8. gemäß § 30 Abs. 3,
-- 9. gemäß § 32 Abs. 1 und
+- 9. gemäß § 32 Abs. 1,
+- 9a. gemäß § 42 Abs. 11 und
 - 10. gemäß § 45 Abs. 4
 das Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Wirtschaft herzustellen.
 (2a) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat bei der Erlassungen von Verordnungen
@@ -964,12 +1020,14 @@ das Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Wirtsch
 - 3. gemäß § 20 Abs. 4,
 - 4. gemäß § 23 Abs. 2,
 - 5. gemäß § 24 Abs. 6 und 7,
-- 6. gemäß § 25 Abs. 5 und
+- 6. gemäß § 25 Abs. 5,
+- 6a. gemäß § 42 Abs. 11 und
 - 7. gemäß § 45 Abs. 4
 das Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz herzustellen.
 (2b) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat bei der Erlassungen von Verordnungen
 - 1. gemäß § 4 Abs. 2,
-- 2. gemäß § 17 Abs. 1 und
+- 2. gemäß § 17 Abs. 1,
+- 2a. gemäß § 42 Abs. 11 und
 - 3. gemäß § 45 Abs. 4
 das Einvernehmen mit dem Bundesminister für Gesundheit herzustellen.
 (3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat bei der Erlassung von Verordnungen gemäß § 60 Abs. 1 und 2 und § 66 Abs. 2 das Einvernehmen mit dem Bundesminister für Finanzen herzustellen.
