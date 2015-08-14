@@ -498,12 +498,13 @@ gilt nicht als neue Rundfunksendung. Im übrigen gilt die gleichzeitige, vollst�
 - 3. wenn es sich um eine Vervielfältigung nach § 42 Abs. 3 handelt.
 
 ## § 42b
-<!-- {"label":"§ 42b","id":"NOR40074745","since":"2006-01-01","amended_by":"BGBl. I Nr. 22/2006"} -->
+<!-- {"label":"§ 42b","id":"NOR40173391","since":"2015-08-14","amended_by":"BGBl. I Nr. 99/2015"} -->
 
 § 42b. (1) Ist von einem Werk, das durch Rundfunk gesendet, der Öffentlichkeit zur Verfügung gestellt oder auf einem zu Handelszwecken hergestellten Bild- oder Schallträger festgehalten worden ist, seiner Art nach zu erwarten, dass es durch Festhalten auf einem Bild- oder Schallträger nach § 42 Abs. 2 bis 7 zum eigenen oder privaten Gebrauch vervielfältigt wird, so hat der Urheber Anspruch auf eine angemessene Vergütung (Leerkassettenvergütung), wenn Trägermaterial im Inland gewerbsmäßig entgeltlich in den Verkehr kommt; als Trägermaterial gelten unbespielte Bild- oder Schallträger, die für solche Vervielfältigungen geeignet sind, oder andere Bild- oder Schallträger, die hiefür bestimmt sind.
 (2) Ist von einem Werk seiner Art nach zu erwarten, daß es mit Hilfe reprographischer oder ähnlicher Verfahren zum eigenen Gebrauch vervielfältigt wird, so hat der Urheber Anspruch auf eine angemessene Vergütung (Reprographievergütung),
 - 1. wenn ein Gerät, das seiner Art nach zur Vornahme solcher Vervielfältigungen bestimmt ist (Vervielfältigungsgerät), im Inland gewerbsmäßig entgeltlich in den Verkehr kommt (Gerätevergütung) und
 - 2. wenn ein Vervielfältigungsgerät in Schulen, Hochschulen, Einrichtungen der Berufsbildung oder der sonstigen Aus- und Weiterbildung, Forschungseinrichtungen, öffentlichen Bibliotheken oder in Einrichtungen betrieben wird, die Vervielfältigungsgeräte entgeltlich bereithalten (Betreibervergütung).
+(2a) Die Ansprüche nach Abs. 1 und 2 entfallen, soweit nach den Umständen erwartet werden kann, dass den Urhebern durch die Vervielfältigung zum eigenen oder privaten Gebrauch nur ein geringfügiger Nachteil entsteht.
 (3) Folgende Personen haben die Vergütung zu leisten:
 - 1. die Leerkassetten- beziehungsweise Gerätevergütung derjenige, der das Trägermaterial beziehungsweise das Vervielfältigungsgerät von einer im In- oder im Ausland gelegenen Stelle aus als erster gewerbsmäßig entgeltlich in den Verkehr bringt; wer das Trägermaterial beziehungsweise das Vervielfältigungsgerät im Inland gewerbsmäßig entgeltlich, jedoch nicht als erster in den Verkehr bringt oder feil hält, haftet wie ein Bürge und Zahler; von der Haftung für die Leerkassettenvergütung ist jedoch ausgenommen, wer im Halbjahr Schallträger mit nicht mehr als 5.000 Stunden Spieldauer und Bildträger mit nicht mehr als 10.000 Stunden Spieldauer bezieht; hat der Beklagte im Inland keinen allgemeinen Gerichtsstand, so sind die Gerichte, in deren Sprengel der erste Wiener Gemeindebezirk liegt, zuständig;
 - 2. die Betreibervergütung der Betreiber des Vervielfältigungsgeräts.
@@ -1366,14 +1367,29 @@ Die Aufsichtsbehörde für Verwertungsgesellschaften hat diese Informationen unv
 (3) Auf Grund dieses Bundesgesetzes können Verordnungen von dem auf seine Kundmachung folgenden Tag an erlassen werden; doch treten sie frühestens mit diesem Gesetz in Kraft.
 
 ## § 115
-<!-- {"label":"§ 115","id":"NOR40167954","since":"2015-01-14","amended_by":"BGBl. I Nr. 11/2015"} -->
+<!-- {"label":"§ 115","id":"NOR40173341","since":"2015-08-14","amended_by":"BGBl. I Nr. 99/2015"} -->
 
 **Verhältnis zum Recht der Europäischen Union**
 § 115. (1) Mit § 60 Abs. 2, § 67 Abs. 1 sowie § 76 Abs. 5 und 7 bis 9 und § 116 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2013 wird die Richtlinie 2011/77/EU zur Änderung der Richtlinie 2006/116/EG über die Schutzdauer des Urheberrechts und bestimmter verwandter Schutzrechte (kodifizierte Fassung) umgesetzt.
-(2) Mit § 56e und § 57 Abs. 3a Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2015 und den Verweisen auf diese Bestimmungen in § 72 Abs. 2, § 74 Abs. 7, § 76 Abs. 6 und § 76a Abs. 5 wird die Richtlinie 2012/28/EU über bestimmte zulässige Formen der Nutzung verwaister Werke umgesetzt.
+(2) Mit § 56e und § 57 Abs. 3a Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2015 und den Verweisen auf diese Bestimmungen in § 72 Abs. 2, § 74 Abs. 7, § 76 Abs. 6 und § 76a Abs. 5 wird die Richtlinie 2012/28/EU über bestimmte zulässige Formen der Nutzung verwaister Werke, ABl. Nr. L 299 vom 27.10.2012 S. 5 umgesetzt.
+(3) Die §§ 38, 42, 42a, 42b, 42d bis 42g, 57, 59a und 59c in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2015 sind Rechtsvorschriften, die in den Anwendungsbereich
+- 1. der Richtlinie 93/83/EWG zur Koordinierung bestimmter urheber- und leistungsschutzrechtlicher Vorschriften betreffend Satellitenrundfunk und Kabelweiterverbreitung, ABl. Nr. L 248 vom 06.10.1993 S. 15, und
+- 2. der Richtlinie 2001/29/EG zur Harmonisierung bestimmter Aspekte des Urheberrechts und der verwandten Schutzrechte in der Informationsgesellschaft, ABl. Nr. L 167 vom 22.06.2001 S. 10, in der Fassung der Berichtigung ABl. Nr. L 6 vom 10.01.2002 S. 71
+fallen.
+(4) Die §§ 60, 61 und 68 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2015 sind Rechtsvorschriften, die in den Anwendungsbereich der Richtlinie 2006/116/EG über die Schutzdauer des Urheberrechts und bestimmter verwandter Schutzrechte (kodifizierte Fassung), ABl. Nr. L 372 vom 27.12.2006 S. 12, zuletzt geändert durch die Richtlinie 2011/77/EU, ABl. Nr. L 265 vom 11.10.2011 S. 1, fallen.
+(5) Die §§ 66 bis 72, 74, 76 und 76a in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2015 sind Rechtsvorschriften, die in den Anwendungsbereich
+- 1. der Richtlinie 2001/29/EG,
+- 2. der Richtlinie 2006/115/EG zum Vermietrecht und Verleihrecht sowie zu bestimmten dem Urheberrecht verwandten Schutzrechten im Bereich des geistigen Eigentums (kodifizierte Fassung), ABl. Nr. L 376 vom 27.12.2006 S. 28,
+- 3. der Richtlinie 2006/116/EG, und
+- 4. der Richtlinie 2012/28/EU
+fallen.
+(6) Die §§ 86 und 87 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2015 sind Rechtsvorschriften, die in den Anwendungsbereich
+- 1. der Richtlinie 2001/29/EG und
+- 2. der Richtlinie 2004/48/EG zur Durchsetzung der Rechte des geistigen Eigentums ABl. Nr. L 157 vom 30.04.2004 S. 45, zuletzt geändert durch die Verordnung (EG) Nr. 219/2009, ABl. Nr. L 87 vom 31.03.2009 S. 109,
+fallen.
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR40167955","since":"2015-01-14","amended_by":"BGBl. I Nr. 11/2015"} -->
+<!-- {"label":"§ 116","id":"NOR40173342","since":"2015-08-14","amended_by":"BGBl. I Nr. 99/2015"} -->
 
 **Inkrafttreten von Novellen**
 § 116. (1) §§ 60, 67 Abs. 1 und 1a, § 76 Abs. 5 und 7 bis 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2013 treten mit 1. November 2013 in Kraft.
@@ -1384,6 +1400,9 @@ Die Aufsichtsbehörde für Verwertungsgesellschaften hat diese Informationen unv
 (6) Hat eine im § 66 Abs. 1 bezeichnete Person ihre ausschließlichen Rechte dem Hersteller vor dem 1. November 2013 eingeräumt, so erstreckt sich diese Verfügung im Zweifel auf den Zeitraum der durch das Bundesgesetz BGBl. I Nr. 150/2013 bewirkten Verlängerung der Schutzfrist. Im Übrigen ist Abs. 3 sinngemäß anzuwenden.
 (7) Die Verlängerung der Schutzdauer durch das Bundesgesetz BGBl. I Nr. 150/2013 rechtfertigt weder eine Erhöhung der Tarife der Verwertungsgesellschaften für die Vergütungen nach § 42b in Verbindung mit § 76 Abs. 4 oder nach § 76 Abs. 3 noch eine Änderung der Verteilung der Einnahmen aus diesen Vergütungen zwischen verschiedenen Rechteinhabergruppen.
 (8) § 56e, § 57 Abs. 3a Z 4, § 72 Abs. 2, § 74 Abs. 7, § 76 Abs. 6 und 76a Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2015 treten mit 29. Oktober 2014 in Kraft.
+(9) § 37a, § 38 Abs. 1 und die Überschrift zu § 38, § 42 Abs. 5 bis 8, § 42a, § 42b Abs. 1, Abs. 3 Z 1, Abs. 4, Abs. 6 bis 9, §§ 42d bis 42g, § 57 Abs. 2 und 3a, §§ 59, 59a Abs. 2, die Abschnittsüberschrift vor § 59c, § 59c, § 60 Abs. 1, § 61, §§ 66 bis 72 und die Überschrift des I. Abschnitts des II. Hauptstücks, § 74 Abs. 7 und 8, § 76 Abs. 3, 4 und 6, § 76a Abs. 5, § 86 Abs. 1 und 2, § 87 Abs. 4, § 90a und § 97 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2015 treten mit 1. Oktober 2015 in Kraft; §§ 46, 52, 54 Abs. 1 Z 3a und 4, §§ 61a bis 61c treten mit 30. September 2015 außer Kraft.
+(10) Das vom Bundesminister für Justiz geführte Urheberregister ist mit dem Tag des Inkrafttretens dieses Bundesgesetzes abzuschließen und nicht fortzuführen. § 60 Abs. 1 und § 61 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2015 gelten für alle Werke, deren Schutzdauer am Tag des Inkrafttretens dieses Bundesgesetzes noch nicht abgelaufen ist. Die Schutzfrist von Werken, für die vor dem Inkrafttreten dieses Bundesgesetzes die Eintragung des Urhebers im Amtsblatt zur Wiener Zeitung gemäß § 61c öffentlich bekanntgemacht wurde, ist weiterhin nach § 60 zu bemessen.
+(11) Für die Jahre 2016 bis 2019 sollen die Einnahmen aus der Speichermedienvergütung und der Reprographievergütung insgesamt den Richtwert von 29 Millionen Euro vor Abzug der Rückerstattungen am jährlichen Gesamtaufkommen nicht übersteigen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40078178","since":"2006-06-22"} -->
