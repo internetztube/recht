@@ -652,6 +652,11 @@ Früher errichtete Vereine, welche eine Concession zu den im §. 93 bezeichneten
 
 § 94f. § 22 Abs. 5 und § 24e Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2015 treten mit 20. Juli 2015 in Kraft und sind erstmalig auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen. Auf Geschäftsjahre, die vor dem 1. Jänner 2016 begonnen haben, sind die Bestimmungen in der Fassung vor dem Bundesgesetzes BGBl. I Nr. 22/2015 weiterhin anzuwenden.
 
+## § 94g
+<!-- {"label":"§ 94g","id":"NOR40173823","since":"2015-08-14","amended_by":"BGBl. I Nr. 112/2015"} -->
+
+§ 94g. § 89 tritt mit Ablauf des 31. Dezember 2015 außer Kraft.
+
 ## § 95
 <!-- {"label":"§ 95","id":"NOR12019958","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
