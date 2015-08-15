@@ -1003,6 +1003,11 @@ Diese Verpflichtungen gelten vorbehaltlich des Abs. 7 nicht, wenn die technische
 
 § 64o. § 5 Abs. 5 Z 1a, § 9 Abs. 4, § 17 Abs. 1, § 21 Abs. 3 und Abs. 4 Z 6, § 22 Abs. 1 Z 3, 3a, 5 und 6, § 28 Abs. 2 Z 1a und 1b und § 33 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2014 treten mit 1. Jänner 2015 in Kraft.
 
+## § 64p
+<!-- {"label":"§ 64p","id":"NOR40173971","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
+
+§ 64p. § 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 tritt mit 1. Jänner 2016 in Kraft.
+
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12053747","since":"1995-01-01"} -->
 
