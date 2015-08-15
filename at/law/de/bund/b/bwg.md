@@ -79,7 +79,7 @@ sofern der Handel nicht für das Privatvermögen erfolgt;
 (2) Auf Kreditinstitute, die keine CRR-Kreditinstitute sind, sind unbeschadet des § 3 die Vorgaben der Verordnung (EU) Nr. 575/2013 und der auf deren Grundlage erlassenen Rechtsakte anzuwenden, so als ob diese Kreditinstitute CRR-Kreditinstitute wären. Werden auf Kreditinstitute, die keine CRR-Kreditinstitute sind, die Vorgaben der Verordnung (EU) Nr. 575/2013 angewandt, sind diese von anderen Kreditinstituten und innerhalb der eigenen Kreditinstitutsgruppe als CRR-Kreditinstitute zu behandeln.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40171374","since":"2015-06-19","amended_by":"BGBl. I Nr. 69/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40174428","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes sind:
@@ -169,7 +169,7 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 (Anm.: Z 76 aufgehoben durch BGBl. I Nr. 184/2013)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40171375","since":"2015-07-20","amended_by":"BGBl. I Nr. 69/2015"} -->
+<!-- {"label":"§ 3","id":"NOR40174429","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
 
 **Ausnahmen**
 § 3. (1) Die Bestimmungen dieses Bundesgesetzes und der Verordnung (EU) Nr. 575/2013 finden keine Anwendung auf
@@ -228,7 +228,7 @@ und für die nicht auf deren Antrag mit Bescheid der FMA festgestellt wurde, das
 (10) Für Kreditinstitute, die keine CRR-Kreditinstitute sind, sind hinsichtlich der Entgegennahme von Geldern aus notariellen Treuhandschaften gemäß § 109a Notariatsordnung, RGBl. Nr. 75/1871, der Durchführung des in diesem Zusammenhang stehenden Girogeschäfts sowie der Veranlagung dieser Gelder Teil 3, 4, 6 und 7 der Verordnung (EU) Nr. 575/2013 sowie die §§ 22 bis 24a nicht anzuwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40156117","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 4","id":"NOR40174430","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
 
 **II. Konzession**
 **Konzessionserteilung**
@@ -333,7 +333,7 @@ als nur eine Tätigkeit. Tätigkeiten in geschäftsführender Funktion oder als 
 (6) Die Abwickler haben die Gläubiger jährlich durch Veröffentlichung in den Bekanntmachungsblättern gemäß Abs. 3 über den Stand der Abwicklung zu unterrichten. Bekannte Gläubiger, die ihren gewöhnlichen Aufenthalt, ihren Wohnsitz oder ihren Sitz in einem anderen Mitgliedstaat als Österreich haben, sind einzeln zu unterrichten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40156120","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 8","id":"NOR40174431","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
 
 **Konzessionsmitteilungen**
 § 8. Die FMA hat der Europäischen Bankaufsichtsbehörde – EBA (Verordnung (EU) Nr. 1093/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/78/E der Kommission, ABl. Nr. L 331 vom 15.12.2010 S. 12) mitzuteilen:
@@ -343,7 +343,7 @@ als nur eine Tätigkeit. Tätigkeiten in geschäftsführender Funktion oder als 
 Zulassungen von Zweigstellen, die Kreditinstituten mit Sitz in einem Drittland erteilt werden, hat die FMA der Europäischen Kommission, der EBA und dem Europäischen Bankenausschuss (EBC) unverzüglich mitzuteilen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40166924","since":"2015-01-01","amended_by":"BGBl. I Nr. 98/2014"} -->
+<!-- {"label":"§ 9","id":"NOR40174432","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
 
 **III. Niederlassungs- und Dienstleistungsfreiheit**
 **Kreditinstitute aus Mitgliedstaaten in Österreich**
@@ -440,7 +440,7 @@ In gleicher Weise sind je nach der ausgeübten Geschäftstätigkeit die übrigen
 In gleicher Weise sind je nach der ausgeübten Geschäftstätigkeit die übrigen in § 69 genannten Bundesgesetze und Verordnungen und die auf Grund der vorgenannten Bestimmungen erlassenen Verordnungen und Bescheide einzuhalten.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40166925","since":"2015-01-01","amended_by":"BGBl. I Nr. 98/2014"} -->
+<!-- {"label":"§ 15","id":"NOR40174433","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
 
 **Aufsicht im Rahmen der Niederlassungs- und Dienstleistungsfreiheit**
 § 15. (1) Verletzt ein Kreditinstitut, das seine Tätigkeiten in Österreich durch eine Zweigstelle gemäß Art. 4 Abs. 1 Nummer 17 der Verordnung (EU) Nr. 575/2013 oder im Wege des freien Dienstleistungsverkehrs erbringt, Bestimmungen der Verordnung (EU) Nr. 575/2013, der §§ 27a, 31 bis 41, 44 Abs. 3 bis 6, 60 bis 63, 65 Abs. 3a, 66 bis 68, 74 bis 75, 93 Abs. 8 und 8a, 94 und 95 Abs. 3 und 4 oder der übrigen in § 69 genannten Bundesgesetze und Verordnungen oder auf Grund der vorgenannten Vorschriften erlassene Verordnungen und Bescheide, oder besteht ein erhebliches Risiko einer solchen Verletzung, so hat die FMA, unbeschadet der Anwendung der §§ 96 bis 98 und 99 Z 7, die zuständigen Behörden des Herkunftsmitgliedstaates unverzüglich davon in Kenntnis zu setzen und dazu aufzufordern, unverzüglich geeignete Maßnahmen zu setzen, damit das betroffene Kreditinstitut den rechtswidrigen Zustand beendet oder Maßnahmen ergreift, um dem Risiko einer Rechtsverletzung entgegen zu wirken.
@@ -828,7 +828,7 @@ als nur eine Tätigkeit. Tätigkeiten in geschäftsführender Funktion oder als 
 (6) Das Kreditinstitut hat über angemessene personelle und finanzielle Ressourcen zu verfügen, um die Einschulung der Geschäftsleiter und Mitglieder des Aufsichtsrates oder des sonst nach Gesetz oder Satzung zuständigen Aufsichtsorgans in ihr Amt zu erleichtern und deren laufende Schulung sicherzustellen.
 
 ## § 28b
-<!-- {"label":"§ 28b","id":"NOR40163719","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
+<!-- {"label":"§ 28b","id":"NOR40174434","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
 
 **Besondere Pflichten der Organe bei Krediten**
 § 28b. (1) Jeder gemäß Art. 392 der Verordnung (EU) Nr. 575/2013 ermittelte Großkredit, der mindestens 500 000 Euro beträgt, bedarf unbeschadet der Wirksamkeit des Rechtsgeschäftes der ausdrücklichen vorherigen Zustimmung des Aufsichtsrates oder des sonst nach Gesetz oder Satzung zuständigen Aufsichtsorgans des Kreditinstitutes. Vorratsbeschlüsse sind hierbei unzulässig. Dem Aufsichtsrat oder dem sonst nach Gesetz oder Satzung zuständigen Aufsichtsorgan des Kreditinstitutes ist über jeden Großkredit mindestens einmal jährlich zu berichten.
@@ -1005,7 +1005,7 @@ Die Auszahlung nach vorstehenden Bestimmungen ist nur zulässig, wenn nicht eine
 (3) Das Kreditinstitut hat mittels Kontoauszug dem Verbraucher zumindest einmal vierteljährlich den Kontostand bekanntzugeben.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40117775","since":"2010-06-11","amended_by":"BGBl. I Nr. 28/2010"} -->
+<!-- {"label":"§ 35","id":"NOR40174435","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
 
 **Preisaushang**
 § 35. (1) Kreditinstitute haben im Kassensaal auszuhängen:
@@ -1042,7 +1042,7 @@ Der Betrag ist unverzüglich nach Einlangen beim Empfängerinstitut am Verbrauch
 (2) In allen übrigen Fällen des Geldverkehrs mit Verbrauchern, die weder unter Abs. 1 noch unter den Anwendungsbereich des ZaDiG fallen, haben Kreditinstitute die Beträge spätestens am auf die Verfügbarkeit folgenden Werktag auf dem Empfängerkonto zu berücksichtigen oder am auf die Verfügbarkeit folgenden Bankarbeitstag weiterzuleiten. Die Verfügbarkeit tritt sofort bei Erhalt des Betrages oder bei Erhalt des Zahlungsauftrages unter Berücksichtigung allfälliger Valutierungsaufträge ein.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40094662","since":"2008-01-01","amended_by":"BGBl. I Nr. 108/2007"} -->
+<!-- {"label":"§ 38","id":"NOR40174426","since":"2015-08-15","amended_by":"BGBl. I Nr. 116/2015"} -->
 
 **IX. Bankgeheimnis**
 § 38. (1) Kreditinstitute, ihre Gesellschafter, Organmitglieder, Beschäftigte sowie sonst für Kreditinstitute tätige Personen dürfen Geheimnisse, die ihnen ausschließlich auf Grund der Geschäftsverbindungen mit Kunden oder auf Grund des § 75 Abs. 3 anvertraut oder zugänglich gemacht worden sind, nicht offenbaren oder verwerten (Bankgeheimnis). Werden Organen von Behörden sowie der Oesterreichischen Nationalbank bei ihrer dienstlichen Tätigkeit Tatsachen bekannt, die dem Bankgeheimnis unterliegen, so haben sie das Bankgeheimnis als Amtsgeheimnis zu wahren, von dem sie nur in den Fällen des Abs. 2 entbunden werden dürfen. Die Geheimhaltungsverpflichtung gilt zeitlich unbegrenzt.
@@ -1055,7 +1055,11 @@ Der Betrag ist unverzüglich nach Einlangen beim Empfängerinstitut am Verbrauch
 - 6. für allgemein gehaltene bankübliche Auskünfte über die wirtschaftliche Lage eines Unternehmens, wenn dieses der Auskunftserteilung nicht ausdrücklich widerspricht;
 - 7. soweit die Offenbarung zur Klärung von Rechtsangelegenheiten aus dem Verhältnis zwischen Kreditinstitut und Kunden erforderlich ist;
 - 8. hinsichtlich der Meldepflicht des § 25 Abs. 1 des Erbschafts- und Schenkungssteuergesetzes;
-- 9. im Fall der Verpflichtung zur Auskunftserteilung an die FMA gemäß dem WAG und dem BörseG.
+- 9. im Fall der Verpflichtung zur Auskunftserteilung an die FMA gemäß dem WAG und dem BörseG;
+- 10. für Zwecke des automatischen Informationsaustausches von Informationen über Finanzkonten gemäß dem Gemeinsamer Meldestandard-Gesetz – GMSG, BGBl. I Nr. 116/2015;
+- 11. gegenüber Abgabenbehörden des Bundes auf ein Auskunftsverlangen gemäß § 8 des Kontenregister- und Konteneinschaugesetzes – KontRegG, BGBl. I Nr. 116/2015;
+- 12. hinsichtlich der Übermittlungspflicht des § 3 KontRegG und der Auskunftserteilung nach § 4 KontRegG;
+- 13. Hinsichtlich der Meldepflicht der §§ 3 und 5 des Kapitalabfluss-Meldegesetzes, BGBl. I Nr. 116/2015.
 (3) Ein Kreditinstitut kann sich auf das Bankgeheimnis insoweit nicht berufen, als die Offenbarung des Geheimnisses zur Feststellung seiner eigenen Abgabepflicht erforderlich ist.
 (4) Die Bestimmungen der Abs. 1 bis 3 gelten auch für Finanzinstitute und Unternehmen der Vertragsversicherung bezüglich § 75 Abs. 3 und für Sicherungseinrichtungen, ausgenommen die gemäß den §§ 93 bis 93b erforderliche Zusammenarbeit mit anderen Sicherungssystemen sowie Einlagensicherungseinrichtungen und Anlegerentschädigungssystemen.
 (5) (Verfassungsbestimmung) Die Abs. 1 bis 4 können vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Abgeordneten und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen abgeändert werden.
@@ -1477,7 +1481,7 @@ Die Behörde (Abs. 1) hat den Kredit- und Finanzinstituten Zugang zu aktuellen I
 (5) Zum Handel an einer anerkannten Börse zugelassene Wertpapiere, die nicht die Eigenschaft von Finanzanlagen haben, können zum höheren Marktwert am Bilanzstichtag bilanziert werden. Der Unterschiedsbetrag zwischen den Anschaffungskosten und dem höheren Marktwert ist im Anhang anzugeben.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40166929","since":"2015-01-01","amended_by":"BGBl. I Nr. 98/2014"} -->
+<!-- {"label":"§ 57","id":"NOR40174449","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
 
 § 57. (1) Forderungen von Kreditinstituten, Wertpapiere mit Ausnahme jener, die wie Anlagevermögen bewertet sind oder Teil des Handelsbestandes sind, Forderungen an Kreditinstitute sowie Ausleihungen an Nichtbanken können zu einem niedrigeren Wert angesetzt werden, als sich aus der Anwendung der Bestimmungen der §§ 203, 206 und 207 UGB ergeben würde, soweit dies aus Gründen der Vorsicht in Anbetracht der besonderen bankgeschäftlichen Risiken erforderlich ist. Die Abweichung zu den Wertansätzen gemäß den §§ 203, 206, und 207 UGB darf 4 vH des Gesamtbetrages der angeführten Vermögensgegenstände nicht übersteigen. § 201 Abs. 2 Z 4 UGB ist unter Berücksichtigung der Besonderheiten des Bankgeschäftes anzuwenden.
 (2) Der nach Abs. 1 gebildete Wertansatz darf so lange beibehalten werden, bis das Kreditinstitut beschließt, den Wertansatz anzupassen.
@@ -1518,7 +1522,7 @@ Die Behörde (Abs. 1) hat den Kredit- und Finanzinstituten Zugang zu aktuellen I
 (3) Die Auskunfts-, Vorlage- und Einschaurechte (§ 272 UGB) des Bankprüfers erstrecken sich auf alle Unterlagen und Datenträger auch dann, wenn diese von einem Dritten geführt oder bei diesem verwahrt werden oder wenn sie im Ausland geführt oder verwahrt werden. Werden zu prüfende Unterlagen, insbesondere die Buchhaltung, im Ausland geführt oder verwahrt, so hat das Kreditinstitut unbeschadet der vorstehenden Einschaurechte des Bankprüfers für die jederzeitige Verfügbarkeit der Unterlagen des laufenden Geschäftsjahres und mindestens dreier vorhergehender Geschäftsjahre im Inland zu sorgen. Das Kreditinstitut hat dem Bankprüfer die Prüfungspläne und Prüfungsberichte der internen Revision zur Verfügung zu stellen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40156158","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 61","id":"NOR40174450","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
 
 § 61. (1) Bankprüfer sind die zum Abschlußprüfer bestellten beeideten Wirtschaftsprüfer oder Wirtschaftsprüfungsgesellschaften und die Prüfungsorgane (Revisoren, Prüfungsstelle des Sparkassen-Prüfungsverbandes) gesetzlich zuständiger Prüfungseinrichtungen. Die genossenschaftlichen Prüfungsverbände und die Prüfungsstelle des Sparkassen-Prüfungsverbandes haben in Verbindung mit der Sicherungseinrichtung gemäß § 93 Aufgaben im Rahmen eines Früherkennungssystems bei den ihnen angeschlossenen Kreditinstituten wahrzunehmen. Für Kreditinstitute, die dem Fachverband der Banken und Bankiers oder dem Fachverband der Landes-Hypothekenbanken angehören, sind die Aufgaben des Früherkennungssystems von den Sicherungseinrichtungen dieser Fachverbände wahrzunehmen; die Bankprüfer dieser Kreditinstitute haben mit der betroffenen Sicherungseinrichtung für Zwecke des Früherkennungssystems zusammenzuarbeiten. Die Oesterreichische Nationalbank wird ermächtigt, Datenmeldungen der Kreditinstitute, die die vorgenannten Sicherungseinrichtungen für Zwecke des Früherkennungssystems benötigen, an die betroffenen Sicherungseinrichtungen weiterzuleiten.
 (2) Zu Bankprüfern dürfen Personen, bei denen Ausschließungsgründe gemäß § 62 dieses Bundesgesetzes vorliegen oder eine Befangenheit oder Ausgeschlossenheit gemäß §§ 271, 271a oder 271b UGB besteht, nicht bestellt werden; bei Wirtschaftsprüfern und Wirtschaftsprüfungsgesellschaften dürfen auch Ausschlussgründe nach anderen bundesgesetzlichen Bestimmungen nicht vorliegen; bei Kreditgenossenschaften und Aktiengesellschaften gemäß § 92 Abs. 7 ist § 268 Abs. 4 UGB nicht anzuwenden. Auf die Prüfungsstelle des Sparkassen-Prüfungsverbandes ist § 271a UGB mit der Maßgabe anzuwenden, dass die dort genannten Ausschließungsgründe für jene Mitarbeiter gelten, die eine leitende Funktion im Prüfungsteam ausüben.
@@ -1562,7 +1566,7 @@ Die Behörde (Abs. 1) hat den Kredit- und Finanzinstituten Zugang zu aktuellen I
 je geprüftem Kreditinstitut. Bei Vorsatz ist die Ersatzpflicht unbegrenzt. Im Übrigen ist für die Ersatzpflicht von Bankprüfern § 275 Abs. 2 UGB anzuwenden.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40171368","since":"2015-07-20","amended_by":"BGBl. I Nr. 68/2015"} -->
+<!-- {"label":"§ 63","id":"NOR40174451","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
 
 § 63. (1) Die Bestellung von Bankprüfern mit Ausnahme von solchen, die Prüfungsorgane gesetzlich zuständiger Prüfungseinrichtungen sind, hat vor Beginn des zu prüfenden Geschäftsjahres zu erfolgen und ist der FMA unverzüglich schriftlich anzuzeigen; wenn eine Wirtschaftsprüfungsgesellschaft zum Bankprüfer bestellt ist, so sind in der Anzeige auch die nach § 88 Abs. 7 WTBG für den Prüfungsauftrag namhaft gemachten natürlichen Personen anzugeben. Jede Änderung dieser Personen ist der FMA unverzüglich anzuzeigen. Die FMA kann gegen die Bestellung eines Bankprüfers oder gegen eine bestimmte nach § 88 Abs. 7 WTBG namhaft gemachte natürliche Person Widerspruch im Sinne des § 270 Abs. 3 UGB erheben, wenn der begründete Verdacht des Vorliegens eines Ausschließungsgrundes gemäß § 61 Abs. 2 oder einer sonstigen Befangenheit besteht; soweit die Bestellung anzeigepflichtig war, hat der Widerspruch innerhalb eines Monats zu erfolgen. Über den Widerspruch hat das Gericht unter Berücksichtigung der Ausschließungsgründe zu entscheiden; bis zur rechtskräftigen gerichtlichen Entscheidung darf der Bankprüfer oder die nach § 88 Abs. 7 WTBG namhaft gemachte natürliche Person weder Prüfungshandlungen vornehmen noch dürfen diesen dem Bankgeheimnis unterliegende Auskünfte durch das Kreditinstitut erteilt werden.
 (Anm.: Abs. 1a und 1b aufgehoben durch BGBl. I Nr. 33/2005)
@@ -1730,7 +1734,7 @@ Z 4 und 7 finden keine Anwendung auf Institute, deren Bankprüfer gesetzlich zus
   - b) die Form der Ausweisung hereingenommener Mündelgeldspareinlagen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40171376","since":"2015-06-19","amended_by":"BGBl. I Nr. 69/2015"} -->
+<!-- {"label":"§ 69","id":"NOR40174452","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
 
 **XIV. Abschnitt: Aufsicht**
 **Zuständigkeit der FMA**
@@ -1798,7 +1802,7 @@ zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktio
 (3) Die FMA hat die gemäß Art. 450 Abs. 1 lit. g, h und i der Verordnung (EU) Nr. 575/2013 von Kreditinstituten offenzulegenden Informationen zur Vergütungspolitik zu sammeln und zur Feststellung von Tendenzen in diesem Bereich zu verwenden. Die Ergebnisse dieser Feststellungen sind von der FMA an die EBA zu übermitteln. Zusätzlich hat die FMA Informationen über die Anzahl jener Mitarbeiter eines Kreditinstitutes deren Vergütung mindestens eine Million Euro pro Geschäftsjahr beträgt, aufgeschlüsselt nach Vergütungsstufen von einer Million Euro, einschließlich deren Tätigkeit, den betreffenden Geschäftsbereich und die wesentlichen Bestandteile des Gehalts sowie Bonuszahlungen, langfristige Prämien und Pensionsbeiträge zu sammeln und an die EBA zu übermitteln.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40166932","since":"2015-01-01","amended_by":"BGBl. I Nr. 98/2014"} -->
+<!-- {"label":"§ 70","id":"NOR40174453","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
 
 **Auskunfts- und Informationseinholungbefugnisse**
 § 70. (1) In ihrem Zuständigkeitsbereich als Bankenaufsichtsbehörde (§ 69 Abs. 1 Z 1 und 2) kann die FMA unbeschadet der ihr auf Grund anderer Bestimmungen dieses Bundesgesetzes zustehenden Befugnisse jederzeit zur Beaufsichtigung der Kreditinstitute, Kreditinstitute-Verbünde und der Kreditinstitutsgruppen
@@ -1965,7 +1969,7 @@ Repräsentanzen von Kreditinstituten aus Drittländern haben darüber hinaus der
 (Anm.: Abs. 7 aufgehoben durch Art. 3 Z 17, BGBl. I Nr. 107/2010)
 
 ## § 73a
-<!-- {"label":"§ 73a","id":"NOR40166933","since":"2015-01-01","amended_by":"BGBl. I Nr. 98/2014"} -->
+<!-- {"label":"§ 73a","id":"NOR40174454","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
 
 **Elektronische Übermittlung**
 § 73a. Die FMA kann nach Anhörung der Oesterreichischen Nationalbank durch Verordnung vorschreiben, dass die Anzeigen, Übermittlungen, Unterrichtungen, das Zur-Kenntnis-Bringen und das Vorlegen gemäß § 9 Abs. 5, § 10 Abs. 2, 5 und 6, § 11 Abs. 3 letzter Satz, § 13 Abs. 3, § 20 Abs. 3, § 28a Abs. 4, § 63 Abs. 1, § 70a Abs. 5, § 73 Abs. 1 Z 1 bis 18, Abs. 1a, Abs. 2, Abs. 3, Abs. 4, Abs. 4a und Abs. 5 und § 93a Abs. 8 dieses Bundesgesetzes, gemäß § 21 Abs. 1 des Bundesgesetzes über die Sanierung und Abwicklung von Banken – BaSAG, BGBl. I Nr. 98/2014, gemäß § 2 Abs. 2 der Mündelsicherheitsverordnung, BGBl. Nr. 650/1993 in der Fassung der Verordnung BGBl. II Nr. 219/2003 sowie gemäß Art. 143 Abs. 4, Art. 312 Abs. 1 und 3, Art. 363 Abs. 3, Art. 366 Abs. 5 und Art. 396 Abs. 1 der Verordnung (EU) Nr. 575/2013, ausschließlich in elektronischer Form zu erfolgen sowie bestimmten Gliederungen, technischen Mindestanforderungen und Übermittlungsmodalitäten zu entsprechen haben. Die FMA hat sich dabei an den Grundsätzen der Wirtschaftlichkeit und Zweckmäßigkeit zu orientieren und dafür zu sorgen, dass die jederzeitige elektronische Verfügbarkeit der Daten für die FMA und die OeNB gewährleistet bleibt und Aufsichtsinteressen nicht beeinträchtigt werden. Weiters kann die FMA in dieser Verordnung Bankprüfern für Bescheinigungen und Berichte gemäß § 63 Abs. 1c und § 63 Abs. 3 eine fakultative Teilnahme an dem elektronischen System der Übermittlung gemäß dem ersten Satz ermöglichen. Die FMA hat geeignete Vorkehrungen dafür zu treffen, dass sich die Meldepflichtigen oder gegebenenfalls ihre Einbringungsverantwortlichen während eines angemessenen Zeitraums im System über die Richtigkeit und Vollständigkeit der von ihnen oder ihren Einbringungsverantwortlichen erstatteten Meldedaten vergewissern können.
@@ -2449,7 +2453,7 @@ mit der für Verschmelzungen vorgesehenen Mehrheit zu fassen.
 (10) Sind bei dem einbringenden Kreditinstitut ein Staatskommissär und dessen Stellvertreter bestellt, so werden diese mit der Eintragung der Aktiengesellschaft in das Firmenbuch deren Staatskommissär und dessen Stellvertreter. Bei mehreren einbringenden Kreditinstituten, bei denen ein Staatskommissär und dessen Stellvertreter bestellt sind, werden der Staatskommissär der aufnehmenden Aktiengesellschaft und dessen Stellvertreter mit deren Eintragung der Aktiengesellschaft in das Firmenbuch deren Staatskommissär und dessen Stellvertreter. Die bei den anderen einbringenden Kreditinstituten bestellten Staatskommissäre und deren Stellvertreter sind vom Bundesminister für Finanzen zum Zeitpunkt der Eintragung der Einbringung in das Firmenbuch abzuberufen.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40171371","since":"2015-07-20","amended_by":"BGBl. I Nr. 68/2015"} -->
+<!-- {"label":"§ 93","id":"NOR40174455","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
 
 **XIX. Einlagensicherung und Anlegerentschädigung**
 § 93. (1) Kreditinstitute, die sicherungspflichtige Einlagen gemäß Abs. 2 entgegennehmen oder sicherungspflichtige Wertpapierdienstleistungen gemäß Abs. 2a durchführen, haben der Sicherungseinrichtung im Rahmen ihres Fachverbandes anzugehören. Gehört ein solches Kreditinstitut der Sicherungseinrichtung nicht an, so erlischt seine Berechtigung (Konzession) zur Entgegennahme sicherungspflichtiger Einlagen gemäß Abs. 2 und zur Durchführung sicherungspflichtiger Wertpapierdienstleistungen gemäß Abs. 2a; § 7 Abs. 2 ist anzuwenden.
@@ -2509,7 +2513,7 @@ die Einlagen auf Verlangen des Einlegers und nach Legitimierung innerhalb von zw
 (11) Die Werbung mit der Zugehörigkeit zu einem Einlagensicherungs- oder Anlegerentschädigungssystem ist nur insoweit zulässig, als sich diese auf die Nennung des Sicherungssystems beschränkt, dem das betreffende Kreditinstitut oder die Wertpapierfirma als Mitglied angehört.
 
 ## § 93a
-<!-- {"label":"§ 93a","id":"NOR40163744","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
+<!-- {"label":"§ 93a","id":"NOR40174456","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
 
 § 93a. (1) Die Sicherungseinrichtungen haben ihre Mitgliedsinstitute zu verpflichten, für den Fall einer Auszahlung gesicherter Einlagen oder von Entschädigungen für gesicherte Wertpapierdienstleistungen unverzüglich anteilsmäßige Beiträge zu leisten; die Beitragsaufbringung für nach Maßgabe der §§ 93 bis 93c gesicherte Einlagen beschränkt sich auf das Ausmaß von höchstens 50 000 Euro je Einleger. Die Sicherungseinrichtungen haben jene organisatorischen Vorkehrungen zu treffen, die die unverzügliche Bemessung und Auszahlung der gesicherten Forderungen ermöglichen. Sofern nicht Abs. 4 anzuwenden ist, gilt die Beitragspflicht zunächst, unbeschadet des Abs. 2, nur für die Mitgliedsinstitute der Sicherungseinrichtung des betroffenen Fachverbandes. Die Beiträge der Mitgliedsinstitute sind im Fall einer Auszahlung gesicherter Einlagen nach dem Anteil der gesicherten Einlagen (§ 93 Abs. 2 bis 5) an der Summe der gesamten gesicherten Einlagen (nach Maßgabe der entsprechenden Bestimmungen gemäß § 93 Abs. 2 bis 5) zum vorhergehenden Bilanzstichtag zu bemessen. Im Fall einer Auszahlung einer Entschädigung für gesicherte Wertpapierdienstleistungen erfolgt die Bemessung nach § 93b. Die Mitgliedsinstitute sind jedoch im Geschäftsjahr insgesamt höchstens zu Beitragsleistungen im Ausmaß von 1,5 vH der Bemessungsgrundlage gemäß Art. 92 Abs. 3 lit. a der Verordnung (EU) Nr. 575/2013, zuzüglich des 12,5-fachen des Eigenmittelerfordernisses für das Positionsrisiko (Teil 3 Titel IV Kapitel 2 der Verordnung (EU) Nr. 575/2013) bei Kreditinstituten, die ihre Eigenmittelanforderungen für das Marktrisiko gemäß Teil 3 Titel IV der Verordnung (EU) Nr. 575/2013 ermitteln, zum letzten Bilanzstichtag verpflichtet, wobei sich bei mehrfacher Inanspruchnahme innerhalb eines Zeitraumes von fünf Geschäftsjahren die Bemessungsgrundlage gemäß Art. 92 Abs. 3 lit. a der Verordnung (EU) Nr. 575/2013 um die bereits in Anspruch genommenen Beträge multipliziert mit dem Faktor 40 reduziert; dies gilt sinngemäß für freiwillig ergänzend angeschlossene Kreditinstitute und Wertpapierfirmen gemäß § 93 Abs. 7 und 7a. Im selben Ausmaß haften die Mitgliedsinstitute auch für gegen die Sicherungseinrichtung gerichtlich festgestellte Schadenersatzansprüche; dies gilt sinngemäß für freiwillig ergänzend angeschlossene Kreditinstitute und Wertpapierfirmen gemäß § 93 Abs. 7 und 7a.
 (2) Kann die betroffene Sicherungseinrichtung die Auszahlung gesicherter Einlagen oder Forderungen nicht voll leisten, so sind die Sicherungseinrichtungen der übrigen Fachverbände verpflichtet, zur Deckung des Fehlbetrages unverzüglich anteilsmäßige Beiträge zu leisten. Bei der Bemessung der Anteile sind Abs. 1 und § 93b sinngemäß anzuwenden. Diesen Sicherungseinrichtungen stehen Rückgriffsansprüche in der Höhe der geleisteten Beiträge auf eine Sicherungssumme bis 20 000 Euro pro gesichertem Anspruch und der nachgewiesenen Kosten gegen die erstbetroffene Sicherungseinrichtung zu.
@@ -2530,7 +2534,7 @@ haben alle Sicherungseinrichtungen unverzüglich anteilsmäßige Beiträge zu le
 (10) Die Sicherungseinrichtungen haben ihre Systeme regelmäßig Tests zu unterziehen und die FMA hat die Sicherungseinrichtungen gegebenenfalls zu unterrichten, wenn die FMA Probleme in einem Kreditinstitut festgestellt hat, die voraussichtlich zu einer Auslösung der Einlagensicherung führen werden.
 
 ## § 93b
-<!-- {"label":"§ 93b","id":"NOR40163745","since":"2014-08-02"} -->
+<!-- {"label":"§ 93b","id":"NOR12057721","since":"1999-05-01","amended_by":"BGBl. I Nr. 63/1999"} -->
 
 § 93b. (1) Für die Feststellung von Forderungen gemäß § 93 Abs. 3b, die gemäß § 93 Abs. 3c angemeldet wurden, die Bemessung der Beitragsleistung der Mitgliedsinstitute und die Auszahlung von Entschädigungsbeträgen sind die folgenden Abs. 2 bis 5 anzuwenden.
 (2) Die Höhe der Forderung ist nach dem Marktwert der Instrumente im Zeitpunkt des Eintritts des Sicherungsfalles gemäß § 93 Abs. 3 und 3a zu bestimmen. Die Forderung umfaßt auch Zinsen und Dividenden, die im Zeitraum zwischen dem Eintritt des Sicherungsfalles (§ 93 Abs. 3 und 3a) und der Auszahlung der Entschädigung angefallen sind.
@@ -2539,7 +2543,7 @@ haben alle Sicherungseinrichtungen unverzüglich anteilsmäßige Beiträge zu le
 (5) Stehen der Feststellung der Forderungen oder der Aufbringung der Entschädigungswerte außergewöhnliche Hindernisse entgegen, oder teilt der gemäß § 23 Abs. 7 DepG bestellte Kurator mit, daß die Feststellung der Höhe der Sondermasse gemäß § 23 Abs. 6 DepG auf ungewöhnliche Schwierigkeiten stößt, und kann auf Grund dessen die Frist gemäß § 93 Abs. 3a nicht eingehalten werden, so verlängert sich diese Frist um weitere drei Monate. Der Bundesminister für Finanzen ist weiters auf Antrag der betroffenen Sicherungseinrichtung berechtigt, nach Anhörung der FMA und der Oesterreichischen Nationalbank die Verlängerung der Frist um drei Monate zu bewilligen, wenn dies auf Grund besonderer Umstände zur Abwehr eines volkswirtschaftlichen Schadens, insbesondere durch die Gefährdung der Stabilität des Finanzsystems, erforderlich ist.
 
 ## § 93c
-<!-- {"label":"§ 93c","id":"NOR40089794","since":"2007-11-01"} -->
+<!-- {"label":"§ 93c","id":"NOR40020694","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 § 93c. Die §§ 93 bis 93b gelten bei Kreditinstituten gemäß § 1 Abs. 1 und § 9 und Wertpapierfirmen gemäß § 12 WAG 2007, denen die Konzession oder Berechtigung zur Entgegennahme sicherungspflichtiger Einlagen oder zur Durchführung sicherungspflichtiger Wertpapierdienstleistungen entzogen wurde oder deren diesbezügliche Konzession oder Berechtigung erloschen ist, für alle Einlagen und Forderungen, die bis zum Zeitpunkt des Entzugs oder des Erlöschens dieser Konzession oder Berechtigung entgegengenommen wurden oder entstanden sind, auch dann, wenn der Sicherungsfall gemäß § 93 Abs. 3 Z 1 bis 4 nach dem Entzug oder Erlöschen dieser Konzession oder Berechtigung eingetreten ist. Solche Institute haben alle in den §§ 93 bis 93b genannten Verpflichtungen gegenüber der Sicherungseinrichtung ungeachtet des Entzugs oder Erlöschens der Konzession oder Berechtigung zu erfüllen.
 
@@ -2578,7 +2582,7 @@ berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die d
 § 96. Für die Vollstreckung eines Bescheides nach diesem Bundesgesetz tritt an die Stelle des im § 5 Abs. 3 VVG vorgesehenen Betrages von 10 000 S der Betrag von 30 000 Euro. Die Vollstreckung solcher Bescheide durch Geldstrafen als Zwangsstrafe ist auch gegen Körperschaften des öffentlichen Rechts zulässig.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR40161322","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"§ 97","id":"NOR40174457","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
 
 § 97. (1) Die FMA hat den Kreditinstituten und der Zentralorganisation bei einem Kreditinstitute-Verbund gemäß § 30a für folgende Beträge Zinsen vorzuschreiben:
 - 1. 2 vH der Unterschreitung der erforderlichen Eigenmittel gemäß Art. 92 der Verordnung (EU) Nr. 575/2013 und § 70 Abs. 4a Z 1, gerechnet pro Jahr, für 30 Tage, ausgenommen bei Aufsichtsmaßnahmen nach § 70 Abs. 2 oder bei Überschuldung des Kreditinstitutes;
@@ -2588,7 +2592,7 @@ berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die d
 (2) Die nach Abs. 1 zu zahlenden Zinsen sind an den Bund abzuführen.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40166937","since":"2015-01-01","amended_by":"BGBl. I Nr. 98/2014"} -->
+<!-- {"label":"§ 98","id":"NOR40174458","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
 
 § 98. (1) Wer Bankgeschäfte gemäß Art. 4 Abs. 1 Nummer 1 der Verordnung (EU) Nr. 575/2013 ohne die erforderliche Berechtigung betreibt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 5 Millionen Euro oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, zu bestrafen.
 (1a) Wer andere als die in Abs. 1 angeführten Bankgeschäfte ohne die erforderliche Berechtigung betreibt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 100 000 Euro zu bestrafen.
@@ -2643,7 +2647,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (6) Bei Verletzung einer Verpflichtung gemäß § 10 Abs. 5 über die Anzeige von Änderungen der Bedingungen der Angaben nach § 10 Abs. 2 Z 2 bis 4 und Abs. 4 Z 2, § 10 Abs. 6, § 20 Abs. 3, § 73 Abs. 1 Z 1 hinsichtlich Satzungsänderungen, § 73 Abs. 1 Z 4 und 7, § 73 Abs. 1 Z 11 und 14 sowie § 73 Abs. 2 hat die FMA von der Einleitung und Durchführung eines Verwaltungsstrafverfahrens abzusehen, wenn die nicht ordnungsgemäß erstattete Anzeige nachgeholt wurde, bevor die FMA oder die Oesterreichische Nationalbank Kenntnis von dieser Übertretung erlangt hat. Dies gilt auch für Verfahren nach § 99d Abs. 1 und 2.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40163749","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
+<!-- {"label":"§ 99","id":"NOR40174459","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
 
 § 99. (1) Wer
 - 1. als Verantwortlicher (§ 9 VStG) einer Finanzholdinggesellschaft oder einer gemischten Finanzholdinggesellschaft die schriftliche Anzeige gemäß § 73 Abs. 1a unterlässt;
@@ -2752,7 +2756,7 @@ Die Bestimmungen des VStG bleiben durch diesen Absatz unberührt.
 (2) Der Täter ist im Falle des Abs. 1 nur mit Ermächtigung des in seinem Interesse an der Geheimhaltung Verletzten zu verfolgen.
 
 ## § 101a
-<!-- {"label":"§ 101a","id":"NOR40163751","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
+<!-- {"label":"§ 101a","id":"NOR40174460","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
 
 § 101a. Die von der FMA gemäß § 98 Abs. 1, § 98 Abs. 3 Z 3, § 98 Abs. 5, § 98 Abs. 5a Z 4 bis 10, § 99 Abs. 1 Z 1 und § 99d verhängten Geldstrafen fließen dem Bund zu.
 
@@ -3207,7 +3211,7 @@ Haben die zuständigen Behörden eines Mitgliedstaats eine mit diesem Absatz ver
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40171373","since":"2015-06-19","amended_by":"BGBl. I Nr. 68/2015"} -->
+<!-- {"label":"§ 107","id":"NOR40174425","since":"2015-08-15","amended_by":"BGBl. I Nr. 116/2015"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3309,6 +3313,8 @@ Haben die zuständigen Behörden eines Mitgliedstaats eine mit diesem Absatz ver
 (85) § 21 Abs. 4 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2015 tritt mit Ablauf des Tages seiner Kundmachung im Bundesgesetzblatt, jedoch frühestens mit 27. März 2015, in Kraft. Die Daten, die ab diesem Zeitpunkt im von der FMA nicht mehr weiterzuführenden dezentralen Gewerberegister für die Tätigkeit von Kreditinstituten als Versicherungsvermittler bereits vorhanden sind, sind von der FMA oder auf Veranlassung der FMA bis spätestens zwei Monate nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 18/2015 in das GISA zu übertragen. Die FMA hat das dezentrale Gewerberegister für die Tätigkeit von Kreditinstituten als Versicherungsvermittler nach dem Ablauf von zwei Monaten nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 18/2015 aufzulassen.
 (86) § 30d Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
 (87) § 3 Abs. 4a Z 1, § 3 Abs. 7 lit. c, § 5 Abs. 1 Z 9a lit. a sublit. bb, § 28a Abs. 5 Z 5 lit. a sublit. bb, § 43 Abs. 1 und 1a, § 54a, § 63 Abs. 3a, § 64, § 65 Abs. 2 Z 1 und § 93 Abs. 5 Z 6 lit. e und Z 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 treten mit 20. Juli 2015 in Kraft. § 64 Abs. 5 tritt mit Ablauf des 19. Juli 2015 außer Kraft. Die Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 sind auf Unterlagen der Rechnungslegung erstmalig für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen. Auf Unterlagen der Rechnungslegung für Geschäftsjahre, die vor dem 1. Jänner 2016 begonnen haben, sind weiterhin die Bestimmungen in der Fassung vor dem Bundesgesetz BGBl. I Nr. 68/2015 anzuwenden, wobei in diesen Fällen bei Verweisen auf Bestimmungen des UGB das UGB in der Fassung vor dem Bundesgesetz BGBl. I Nr. 22/2015 anzuwenden ist.
+(88) § 38 Abs. 2 Z 1 in der Fassung des Bundesgesetzes, BGBl. I Nr. 116/2015, tritt mit 1. Jänner 2016 in Kraft.
+(89) (Verfassungsbestimmung) § 38 Abs. 2 Z 11 und 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2015 sind erstmals für Zeiträume ab 1. März 2015 anzuwenden.
 ______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
@@ -3326,7 +3332,7 @@ ______________
 - 6. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40171378","since":"2015-06-19"} -->
+<!-- {"label":"Art. 1","id":"NOR40174437","since":"2015-08-15"} -->
 
 **Artikel 1**
 **Umsetzungshinweis**
@@ -3367,7 +3373,7 @@ Dieses Bundesgesetz dient dem Wirksamwerden der Verordnung (EU) Nr. 909/2014 zur
 § 1. Durch dieses Bundesgesetz werden die Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates vom 17.5.2006 über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, zur Änderung der Richtlinien 78/660/EWG und 83/349/EWG des Rates und zur Aufhebung der Richtlinie 48/253/EWG des Rates, ABl. Nr. L 157 S. 87 vom 9.6.2006, sowie die Richtlinie 2006/46/EG des Europäischen Parlaments und des Rates vom 14.6.2006 zur Änderung der Richtlinien des Rats 78/660/EWG über den Jahresabschluss von Gesellschaften bestimmter Rechtsformen, 83/349/EWG über den konsolidierten Abschluss, 86/635/EWG über den Jahresabschluss und den konsolidierten Abschluss von Banken und anderen Finanzinstituten und 91/674/EWG über den Jahresabschluss und den konsolidierten Abschluss von Versicherungsunternehmen, ABl. Nr. L 224 S. 1 vom 16.8.2006, umgesetzt.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40156187","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"Anl. 4","id":"NOR40174464","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
 
 **Anlage**
 **zu § 39b**
