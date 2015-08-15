@@ -13,10 +13,10 @@ language_status: "official"
 # Amtshilfe-Durchführungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40110213","since":"2009-09-09"} -->
+<!-- {"label":"§ 1","id":"NOR40174269","since":"2015-08-15","amended_by":"BGBl. I Nr. 116/2015"} -->
 
 **Anwendungsbereich des Gesetzes**
-§ 1. Dieses Bundesgesetz regelt die Umsetzung der OECD-Grundsätze für bilateralen Informationsaustausch in Steuerfragen.
+§ 1. Dieses Bundesgesetz regelt die Umsetzung der OECD-Grundsätze für bilateralen Informationsaustausch im Bereich der Besteuerung. Es berührt jedoch nicht die im Gemeinsamer Meldestandard-Gesetz – GMSG, BGBl. I Nr. 116/2015, enthaltenen Bestimmungen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40162377","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
