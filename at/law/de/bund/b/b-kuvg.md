@@ -2883,6 +2883,17 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 **Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 79/2015**
 § 241. Die §§ 2 Abs. 1 Z 5, 8 Abs. 4, 12 samt Überschrift, 15a Abs. 1 und 19 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2015 treten mit 1. Jänner 2017 in Kraft.
 
+## § 242
+<!-- {"label":"§ 242","id":"NOR40174446","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
+
+**Schlussbestimmung zu Art. 17 des Bundesgesetzes BGBl. I Nr. 118/2015**
+§ 242. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 in Kraft:
+- 1. mit 1. Jänner 2016 die §§ 20 Abs. 3, 20d Abs. 1, 21 Abs. 2 sowie 22b Abs. 1 erster Satz;
+- 2. mit 1. Jänner 2016 die §§ 20 Abs. 1 in der Fassung der Z 1 sowie 22 Abs. 1 in der Fassung der Z 8 und mit Ablauf des 31. Dezember 2016 außer Kraft;
+- 3. mit 1. Jänner 2017 die §§ 20 Abs. 1 in der Fassung der Z 2 sowie 22 Abs. 1 in der Fassung der Z 9;
+- 4. mit dem nach § 675 Abs. 3 ASVG durch Verordnung der Bundesministerin für Gesundheit festgestellten Zeitpunkt, jedoch jedenfalls nicht vor 1. Jänner 2016, die §§ 20 Abs. 1 in der Fassung der Z 3 sowie 22 Abs. 1 in der Fassung der Z 10.
+(2) Die §§ 20a und 20c samt Überschriften treten mit Ablauf des 31. Dezember 2015 außer Kraft.
+
 ## § 243
 <!-- {"label":"§ 243","id":"NOR40174447","since":"2015-08-14","amended_by":"BGBl. I Nr. 113/2015"} -->
 
