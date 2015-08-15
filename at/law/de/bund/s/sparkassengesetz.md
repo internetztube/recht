@@ -255,10 +255,10 @@ language_status: "official"
 (Anm.: Abs. 4 aufgehoben durch Art. I Z 26, BGBl. Nr. 326/1986.)
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40081225","since":"2006-08-12","amended_by":"BGBl. I Nr. 141/2006"} -->
+<!-- {"label":"§ 24","id":"NOR40174405","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
 
 **Sparkassen-Prüfungsverband**
-§ 24. (1) Der nach diesem Bundesgesetz zu errichtende Sparkassen-Prüfungsverband (Prüfungsverband) ist eine Körperschaft des öffentlichen Rechts mit Sitz in Wien. Dem Prüfungsverband gehören alle Sparkassen, Sparkassen Aktiengesellschaften und Privatstiftungen gemäß § 27a als seine ausschließlichen Mitglieder an; er hat den Zweck, eine Prüfungsstelle (§ 1 der Anlage zu § 24 – Prüfungsordnung) zur Durchführung von Prüfungen nach Abs. 2, sonstigen Prüfungen, prüfungsnahen Tätigkeiten und Prüfungen, die ihm nach anderen bundesgesetzlichen Bestimmungen aufgetragen sind, zu unterhalten. Die Prüfungsstelle hat darüber hinaus in Verbindung mit der Einlagensicherung gemäß § 93 BWG Aufgaben im Rahmen eines Früherkennungssystems der Sparkassen wahrzunehmen.
+§ 24. (1) Der nach diesem Bundesgesetz zu errichtende Sparkassen-Prüfungsverband (Prüfungsverband) ist eine Körperschaft des öffentlichen Rechts mit Sitz in Wien. Dem Prüfungsverband gehören alle Sparkassen, Sparkassen Aktiengesellschaften und Privatstiftungen gemäß § 27a als seine ausschließlichen Mitglieder an; er hat den Zweck, eine Prüfungsstelle (§ 1 der Anlage zu § 24 – Prüfungsordnung) zur Durchführung von Prüfungen nach Abs. 2, sonstigen Prüfungen, prüfungsnahen Tätigkeiten und Prüfungen, die ihm nach anderen bundesgesetzlichen Bestimmungen aufgetragen sind, zu unterhalten. Die Prüfungsstelle hat darüber hinaus mit den für ihre Mitglieder zuständigen Sicherungseinrichtungen im Rahmen des Frühwarnsystems gemäß § 1 Abs. 4 des Einlagensicherungs- und Anlegerentschädigungsgesetzes (ESAEG), BGBl. I Nr. 117/2015 zusammenzuarbeiten und die hierfür erforderlichen Informationen mit diesen Sicherungseinrichtungen auszutauschen.
 (2) Prüfungen im Sinne dieses Bundesgesetzes sind:
 - 1. die Prüfung des Jahresabschlusses;
 - 2. Sonderprüfungen;
@@ -266,13 +266,13 @@ language_status: "official"
 - 4. Prüfungen gemäß § 27a Abs. 4 Z 7.
 (3) Die Mitglieder haben den gesamten Aufwand des Prüfungsverbands durch ausreichende Beiträge sowie durch Wert- und Zeitgebühren zu decken.
 (4) Die Höhe der Beiträge bestimmt sich nach der Bilanzsumme des einzelnen Mitglieds zum 31. Dezember des letzten Jahres, für das sämtliche geprüften Jahresabschlüsse der Mitglieder vorliegen.
-(5) (Anm.: aufgehoben durch BGBl. I Nr. 15/2001)
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 15/2001)
 (6) Die Organe des Prüfungsverbands sind der Vorstand und die Hauptversammlung.
 (7) Der Vorstand hat unter eigener Verantwortung die Geschäfte des Prüfungsverbands zu führen und die Prüfungsstelle zu leiten. Der Vorstand besteht aus zwei oder drei Mitgliedern, die von der Hauptversammlung für einen Zeitraum von höchstens fünf Jahren zu bestellen sind; wiederholte Bestellungen sind zulässig. Die Mitglieder des Vorstands müssen hauptberuflich beim Prüfungsverband tätig sein und die Erfordernisse des § 2 Abs. 2 der Prüfungsordnung erfüllen.
-(8) (Anm.: aufgehoben durch BGBl. I Nr. 141/2006)
+(Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 141/2006)
 (9) Die Satzung hat vorzusehen, dass bestimmte Arten von Geschäften sowie die Bestellung von Prokuristen und die Beschlussfassung der Geschäftsordnung für den Vorstand einschließlich der Geschäftsverteilung der vorherigen Begutachtung durch den Beirat bedürfen. Im Falle der nicht uneingeschränkt positiven Begutachtung durch den Beirat darf der Vorstand das Geschäft bzw. die Maßnahme nur nach Zustimmung durch die Hauptversammlung durchführen. Maßnahmen der Geschäftsführung können dem Beirat nicht übertragen werden.
 (10) Der Beirat hat aus mindestens drei und maximal neun Mitgliedern zu bestehen. Die Mitglieder des Beirats sind durch die Hauptversammlung für einen Zeitraum von höchstens fünf Jahren zu wählen.
-(11) (Anm.: aufgehoben durch BGBl. I Nr. 141/2006)
+(Anm.: Abs. 11 aufgehoben durch BGBl. I Nr. 141/2006)
 (12) Der Hauptversammlung obliegen insbesondere:
 - 1. die Feststellung und die Änderung der Satzung des Prüfungsverbandes;
 - 2. die Wahl des Vorsitzenden der Hauptversammlung und seiner Stellvertreter;
@@ -389,11 +389,11 @@ language_status: "official"
 § 30. Der Vorstand hat die Änderung jeder in das Firmenbuch eingetragenen Tatsache und jede Änderung der Satzung dem Firmenbuchgericht unverzüglich bekanntzugeben; die FMA hat diesbezügliche Bescheide dem Firmenbuchgericht abschriftlich zu übermitteln. § 204 zweiter Satz des Aktiengesetzes 1965 gilt sinngemäß.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40076179","since":"2006-03-31","amended_by":"BGBl. I Nr. 48/2006"} -->
+<!-- {"label":"§ 31","id":"NOR40174406","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
 
 **Zwangsstrafe**
 § 31. (1) Erfüllt eine Sparkasse eine in diesem Bundesgesetz begründete Verpflichtung nicht, so ist sie mit Bescheid aufzufordern, ihrer Verpflichtung innerhalb einer angemessenen Frist nachzukommen.
-(2) Für die Vollstreckung eines Bescheides nach Abs. 1 tritt an die Stelle des im § 5 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1950, BGBl. Nr. 172, vorgesehenen Betrags der Betrag von 30 000 Euro.
+(2) Für die Vollstreckung eines Bescheides nach Abs. 1 tritt an die Stelle des im § 5 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1991 – VVG, BGBl. Nr. 53/1991, vorgesehenen Betrags der Betrag von 30 000 Euro.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40020792","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
@@ -460,11 +460,15 @@ im § 2 Abs. 1, § 17 Abs. 3 und 5, § 18 Abs. 4 und § 39 Abs. 3 werden die Wor
 in § 2 Abs. 1 entfällt der Klammerausdruck „(§ 8a KWG)“, in § 17 Abs. 3 und 5, § 18 Abs. 4 und § 79 Abs. 3 (Anm.: richtig: § 39 Abs. 3) wird der Verweis auf „§ 8a“ durch „§ 92 BWG“ ersetzt; im § 22 Abs. 2 werden die Verweise auf „§ 12 Abs. 2 KWG“ durch „§ 22 Abs. 1 BWG“ und die Ausdrücke „das Haftkapital“ durch „die Eigenmittel“ ersetzt.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40155718","since":"2013-08-08"} -->
+<!-- {"label":"Art. 1","id":"NOR40174404","since":"2015-08-15"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 184/2013, zu den §§ 1, 17, 19, 22 und 27a, sowie § 9 (Prüfungsordnung für Sparkassen), BGBl. Nr. 64/1979)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.6.2013 S. 338, und zur Anpassung des Aufsichtsrechts an die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.6.2013 S. 1, sowie der Umsetzung der Richtlinie 2011/89/EU zur Änderung der Richtlinien 98/78/EG, 2002/87/EG, 2006/48/EG und 2009/138/EG hinsichtlich der zusätzlichen Beaufsichtigung der Finanzunternehmen eines Finanzkonglomerats, ABl. Nr. L 326 vom 8.12.2011 S. 113.
+**Umsetzungshinweis**
+**(Anm..: aus BGBl. I Nr. 117/2015, zu den §§ 24 und 31, BGBl. Nr. 64/1979)**
+Mit diesem Bundesgesetz werden
+- 1. die Richtlinie 2014/49/EU über Einlagensicherungssysteme, ABl. Nr. L 173 vom 12.06.2014 S. 149, zuletzt berichtigt durch ABl. Nr. L 309 vom 30.10.2014 S. 37, und
+- 2. die Richtlinie 97/9/EG über Systeme für die Entschädigung der Anleger, ABl. Nr. L 84 vom 26.03.1997 S. 22
+umgesetzt.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160536","since":"1987-01-01"} -->
