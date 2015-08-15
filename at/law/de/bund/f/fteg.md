@@ -27,13 +27,14 @@ language_status: "official"
 § 2. Die Stiftung dient ausschließlich gemeinnützigen Zwecken. Aufgabe der Stiftung ist die Förderung von Forschung, Technologie und Entwicklung in Österreich, insbesondere langfristig verwertbarer, interdisziplinärer Forschungsmaßnahmen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40048169","since":"2003-12-31"} -->
+<!-- {"label":"§ 3","id":"NOR40173978","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Begünstigte**
-§ 3. Die Fördermittel der Stiftung sind nach Maßgabe der Beschlüsse des Stiftungsrats gemäß § 11 Abs. 1 Z 1 an vom Bund getragene Fördereinrichtungen auszuschütten.
+§ 3. (1) Die Fördermittel der Stiftung sind nach Maßgabe der Beschlüsse des Stiftungsrats gemäß § 11 Abs. 1 Z 1 an vom Bund getragene Fördereinrichtungen auszuschütten.
+(2) Die Fördermittel gemäß § 4 Abs. 6 des Österreich-Fonds nach Abzug der Länder- und Gemeindeanteile sollen für den Zeitraum seines Bestehens 2016-2020 für die Förderung im Bereich der Grundlagenforschung sowie für Förderung der angewandten Forschung und der Technologie- und Innovationsentwicklung verwendet werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40048170","since":"2003-12-31"} -->
+<!-- {"label":"§ 4","id":"NOR40173979","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Stiftungsvermögen und Fördermittelaufbringung**
 § 4. (1) Die Stiftung hat ein Stiftungskapital von einer Million Euro, welches ertragbringend anzulegen ist. Als Fördermittel sind die Erträgnisse aus dem Stiftungskapital vorbehaltlich des § 13 Abs. 1 und die Dotierungen gemäß Abs. 2 und 3 an die Begünstigten gemäß § 3 auszuschütten.
@@ -46,6 +47,8 @@ zu dotieren.
 (5) Die Oesterreichische Nationalbank wird ermächtigt,
 - 1. Rücklagen des Allgemeinen Reservefonds sowie der freien Reserve in Höhe von 1,5 Milliarden Euro aufzulösen und direkt einem gesonderten Rechnungskreis des bei der Oesterreichischen Nationalbank eingerichteten Fonds zur Förderung der Forschungs- und Lehraufgaben der Wissenschaft zu widmen sowie
 - 2. 75 Millionen Euro jährlich an die Stiftung auszuschütten.
+(6) Die Stiftung ist mit dem Betrag der Mehreinzahlungen aus dem erhöhten Steuersatz von 55% gemäß § 33 Abs. 1 des Einkommensteuergesetzes 1988 – EStG 1988, BGBl. Nr. 400/1988, in Verbindung mit § 9 Abs. 2 Z 4 des Finanzausgleichsgesetzes 2008 – FAG 2008, BGBl. I Nr. 103/2007, (Österreich-Fonds nach Abzug der Mittel für die Länder und Gemeinden) zu dotieren. Diese Dotierung ist befristet mit dem Zeitraum und jenen Mitteln, für den der erhöhte Steuersatz gemäß § 33 EStG 1988 eingehoben wird bzw. die Mittel aus dem erhöhten Steuersatz zur Verfügung stehen.
+Eine Änderung des FAG 2008 wird bei der Mittelaufteilung (Bund/Länder/Gemeinden) ab 2016 entsprechend berücksichtigt.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40048171","since":"2003-12-31"} -->
