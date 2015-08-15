@@ -140,7 +140,7 @@ Eine Situation, in der zwei oder mehr natürliche oder juristische Personen durc
 - 2. der AIF selbst, wenn die Rechtsform des AIF eine interne Verwaltung zulässt und das Leitungsgremium des AIF entscheidet, keinen externen AIFM zu bestellen; in diesem Fall wird der AIF als AIFM zugelassen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40163803","since":"2014-08-12","amended_by":"BGBl. I Nr. 70/2014"} -->
+<!-- {"label":"§ 4","id":"NOR40174402","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
 
 **2. Teil**
 **Konzessionierung von AIFM**
@@ -159,7 +159,7 @@ Eine Situation, in der zwei oder mehr natürliche oder juristische Personen durc
 - 2. die unter Abs. 4 Z 2 genannten Nebendienstleistungen zu erbringen, ohne auch für die Erbringung der Dienstleistungen gemäß Abs. 4 Z 1 zugelassen zu sein,
 - 3. ausschließlich die in Anlage 1 Z 2 genannten Tätigkeiten zu erbringen, oder
 - 4. die in Anlage 1 Z 1 lit. a genannten Dienstleistungen zu erbringen, ohne auch die in Anlage 1 Z 1 lit. b genannten zu erbringen; dasselbe gilt im umgekehrten Fall.
-(6) Für die Erteilung und Rücknahme einer Konzession gemäß Abs. 4 gelten § 3 Abs. 5 Z 3 und 4, Abs. 8 und 9, §§ 5, 9 und 75 bis 78 WAG 2007 sinngemäß. AIFM, die auch zur Erbringung von Dienstleistungen gemäß Abs. 4 berechtigt sind, haben weiters hinsichtlich dieser Tätigkeiten die Bestimmungen gemäß §§ 16 bis 26 und 29 bis 51, 52 Abs. 2 bis 4, 54 Abs. 1 und 94 bis 96 WAG 2007 einzuhalten. Eine OGAW Verwaltungsgesellschaft, deren Konzession sich auch auf Abs. 4 erstreckt, unterliegt in Bezug auf jene Dienstleistungen den Vorschriften gemäß § 93 Abs. 2a BWG.
+(6) Für die Erteilung und Rücknahme einer Konzession gemäß Abs. 4 gelten § 3 Abs. 5 Z 3 und 4, Abs. 8 und 9, §§ 5, 9 und 75 bis 78 WAG 2007 sinngemäß. AIFM, die auch zur Erbringung von Dienstleistungen gemäß Abs. 4 berechtigt sind, haben weiters hinsichtlich dieser Tätigkeiten die Bestimmungen gemäß §§ 16 bis 26 und 29 bis 51, 52 Abs. 2 bis 4, 54 Abs. 1 und 94 bis 96 WAG 2007 einzuhalten. Eine OGAW Verwaltungsgesellschaft, deren Konzession sich auch auf Abs. 4 erstreckt, unterliegt in Bezug auf jene Dienstleistungen den Vorschriften gemäß § 44 Abs. 1 des Einlagensicherungs- und Anlegerentschädigungsgesetzes (ESAEG), BGBl. I Nr. 117/2015.
 (7) Die AIFM haben der FMA die erforderlichen Angaben vorzulegen, damit sie die Einhaltung der in diesem Bundesgesetz genannten Voraussetzungen zu jeder Zeit überwachen kann.
 (8) Wertpapierfirmen gemäß § 1 Z 1 WAG 2007 und Kreditinstitute gemäß § 1 Abs. 1 und § 9 Abs. 1 BWG sind im Rahmen ihrer Berechtigung für die Erbringung von Wertpapierdienstleistungen gemäß Anhang I der Richtlinie 2004/39/EG nicht dazu verpflichtet, eine Konzession nach diesem Bundesgesetz zu erhalten. Wertpapierfirmen und Kreditinstitute sind entsprechend dem jeweiligen Konzessionsumfang ihrer Bankgeschäfte oder Wertpapierdienstleistungen berechtigt, Anteile an AIF direkt oder indirekt Anlegern in der Union anzubieten oder bei ihnen zu platzieren, soweit diese Anteile gemäß diesem Bundesgesetz vertrieben werden dürfen.
 
@@ -241,7 +241,7 @@ zu verfügen.
 (3) Wird die Konzession des AIFM von der FMA entzogen, so geht das Recht zur Verwaltung des AIF auf die Verwahrstelle über. Mit dem Übergang des Rechts zur Verwaltung des AIF auf die Verwahrstelle ist die Auszahlung von Anteilen unzulässig. Die Verwahrstelle hat den AIF unverzüglich abzuwickeln und das Vermögen an die Anleger zu verteilen. Die für den AIF gehaltenen Vermögenswerte sind so rasch, als dies bei Wahrung der Interessen der Anteilinhaber möglich ist, in Geld umzusetzen. Die Verteilung des Vermögens auf die Anteilinhaber ist erst nach Erfüllung der Verbindlichkeiten des AIF sowie der nach den Fondsbestimmungen zulässigen Zahlungen an den AIFM und die Verwahrstelle vorzunehmen. Während der Abwicklung gilt § 22 Abs. 1 bis 4 für die Verwahrstelle sinngemäß. Mit Bewilligung der FMA kann die Verwahrstelle von der Abwicklung des AIF und der Verteilung des Vermögens absehen und binnen eines Monats nach dem Übergang des Rechts zur Verwaltung des AIF auf die Verwahrstelle einem anderen AIFM die Verwaltung des AIF nach Maßgabe der Anlagebedingungen übertragen. Die FMA kann die Bewilligung mit entsprechenden Bedingungen und Auflagen versehen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40153855","since":"2013-07-22"} -->
+<!-- {"label":"§ 10","id":"NOR40174403","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
 
 **3. Teil**
 **Bedingungen für die Ausübung der Tätigkeit des AIFM**
@@ -256,7 +256,7 @@ zu verfügen.
 - 5. alle auf die Ausübung ihrer Geschäftstätigkeit anwendbaren regulatorischen Anforderungen zu erfüllen, um das beste Interesse der von ihm verwalteten AIF oder der Anleger dieser AIF und die Integrität des Marktes zu fördern;
 - 6. alle Anleger der AIF fair zu behandeln.
 Der AIFM hat Anleger der von ihm verwalteten AIF gleich zu behandeln und die Interessen einer bestimmten Gruppe von Anlegern nicht über die Interessen einer anderen Gruppe von Anlegern zu stellen, es sei denn, eine solche Vorzugsbehandlung ist in den Vertragsbedingungen oder in der Satzung des entsprechenden AIF vorgesehen.
-(2) Ein AIFM, dessen Konzession sich auch auf die individuelle Portfolioverwaltung mit Ermessensspielraum gemäß § 4 Abs. 4 Z 1 erstreckt, darf das Portfolio des Kunden weder ganz noch teilweise in Anteilen der von ihm verwalteten AIF anlegen, es sei denn, er hat zuvor eine allgemeine Zustimmung des Kunden erhalten und unterliegt in Bezug auf die Dienstleistungen gemäß § 4 Abs. 4 den Vorschriften der §§ 75 bis 78 WAG 2007. Hält der AIFM zusätzlich eine Konzession gemäß § 1 Abs. 1 Z 13 BWG in Verbindung mit § 6 Abs. 2 InvFG 2011, so ist stattdessen § 93 Abs. 2a BWG beachtlich.
+(2) Ein AIFM, dessen Konzession sich auch auf die individuelle Portfolioverwaltung mit Ermessensspielraum gemäß § 4 Abs. 4 Z 1 erstreckt, darf das Portfolio des Kunden weder ganz noch teilweise in Anteilen der von ihm verwalteten AIF anlegen, es sei denn, er hat zuvor eine allgemeine Zustimmung des Kunden erhalten und unterliegt in Bezug auf die Dienstleistungen gemäß § 4 Abs. 4 den Vorschriften der §§ 75 bis 78 WAG 2007. Hält der AIFM zusätzlich eine Konzession gemäß § 1 Abs. 1 Z 13 BWG in Verbindung mit § 6 Abs. 2 InvFG 2011, so ist stattdessen § 45 Abs. 1 ESAEG beachtlich.
 (3) Die §§ 40, 40a, 40b und 41 BWG sind auf AIFM anzuwenden. § 40 Abs. 2 und 2a Z 1 BWG ist auch auf jene Personen anzuwenden, die Anteilsscheine oder Anteile vom AIFM erwerben.
 
 ## § 11
@@ -1182,14 +1182,14 @@ Die FMA als zuständige Behörde hat die ersuchenden zuständigen Behörden übe
 (5) § 2 Abs. 1, § 22 Abs. 6 und § 71 Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 treten mit 20. Juli 2015 in Kraft. Bei Unterlagen der Rechnungslegung für Geschäftsjahre, die vor dem 1. Jänner 2016 begonnen haben, ist § 22 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 mit der Maßgabe anzuwenden, dass die Bestimmungen des BWG gemäß den Vorgaben des § 107 Abs. 87 BWG anzuwenden sind.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40167399","since":"2014-12-30"} -->
+<!-- {"label":"Art. 1","id":"NOR40174401","since":"2015-08-15"} -->
 
 **Artikel 1**
 **Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 98/2014, zu den §§ 2, 32 und 33, BGBl. I Nr. 135/2013)**
+**(Anm..: aus BGBl. I Nr. 117/2015, zu den §§ 4 und 10, BGBl. I Nr. 135/2013)**
 Mit diesem Bundesgesetz werden
-- 1. die Richtlinie 2014/59/EU zur Festlegung eines Rahmens für die Sanierung und Abwicklung von Kreditinstituten und Wertpapierfirmen und zur Änderung der Richtlinie 82/891/EWG, der Richtlinien 2001/24/EG, 2002/47/EG, 2004/25/EG, 2005/56/EG, 2007/36/EG, 2011/35/EU, 2012/30/EU und 2013/36/EU sowie der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.6.2014 S. 190, und
-- 2. Artikel 92 der Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.6.2014 S. 349,
+- 1. die Richtlinie 2014/49/EU über Einlagensicherungssysteme, ABl. Nr. L 173 vom 12.06.2014 S. 149, zuletzt berichtigt durch ABl. Nr. L 309 vom 30.10.2014 S. 37, und
+- 2. die Richtlinie 97/9/EG über Systeme für die Entschädigung der Anleger, ABl. Nr. L 84 vom 26.03.1997 S. 22
 umgesetzt.
 
 ## Anl. 1
