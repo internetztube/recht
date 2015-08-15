@@ -13,12 +13,12 @@ language_status: "official"
 # EU-Amtshilfegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40144720","since":"2013-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40174266","since":"2015-08-15","amended_by":"BGBl. I Nr. 116/2015"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Anwendungsbereich und anzuwendendes Recht**
-§ 1. (1) Dieses Bundesgesetz regelt die Durchführung der Amtshilfe zwischen Österreich und den anderen Mitgliedstaaten der Europäischen Union (Mitgliedstaaten) beim Austausch von Informationen, die für die Anwendung und Durchsetzung des innerstaatlichen Rechts der Mitgliedstaaten über die in Abs. 2 genannten Steuern auf Grund der Richtlinie 2011/16/EU über die Zusammenarbeit der Verwaltungsbehörden im Bereich der Besteuerung und zur Aufhebung der Richtlinie 77/799/EWG (Amtshilferichtlinie), ABl. Nr. L 64 vom 11.03.2011 S. 1, voraussichtlich erheblich sind. Soweit in diesem Bundesgesetz, ausgenommen in § 4 Abs. 6, auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+§ 1. (1) Dieses Bundesgesetz regelt die Durchführung der Amtshilfe zwischen Österreich und den anderen Mitgliedstaaten der Europäischen Union (Mitgliedstaaten) beim Austausch von Informationen, die für die Anwendung und Durchsetzung des innerstaatlichen Rechts der Mitgliedstaaten über die in Abs. 2 genannten Steuern auf Grund der Richtlinie 2011/16/EU über die Zusammenarbeit der Verwaltungsbehörden im Bereich der Besteuerung und zur Aufhebung der Richtlinie 77/799/EWG, ABl. Nr. L 64 vom 11.03.2011 S. 1, zuletzt geändert durch die Richtlinie 2014/107/EU, ABl. Nr. L 359 vom 16.12.2014 S. 1 (im Folgenden: Amtshilferichtlinie), voraussichtlich erheblich sind. Soweit in diesem Bundesgesetz, ausgenommen in § 4 Abs. 6, auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (2) Steuern im Sinne dieses Bundesgesetzes sind Steuern aller Art, die von einem oder für einen Mitgliedstaat oder dessen gebiets- oder verwaltungsmäßigen Gliederungseinheiten, einschließlich der lokalen Behörden, erhoben werden.
 (3) Ungeachtet des Abs. 2 gilt dieses Bundesgesetz nicht für
 - 1. die Umsatzsteuer;
@@ -31,7 +31,7 @@ language_status: "official"
 (5) Soweit dieses Bundesgesetz nicht etwas anderes bestimmt, richtet sich die Beschaffung erbetener Informationen oder die Durchführung erbetener behördlicher Ermittlungen nach den Vorschriften des Amtshilfe-Durchführungsgesetzes – ADG, BGBl. I Nr. 102/2009.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40144721","since":"2013-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40174267","since":"2015-08-15","amended_by":"BGBl. I Nr. 116/2015"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Im Sinne dieses Bundesgesetzes bedeutet der Ausdruck
@@ -44,7 +44,7 @@ language_status: "official"
 - 7. „ersuchte Behörde“ das zentrale Verbindungsbüro, eine Verbindungsstelle oder jeden zuständigen Bediensteten eines Mitgliedstaats, der im Namen der zuständigen Behörde ein Amtshilfeersuchen entgegennimmt;
 - 8. „behördliche Ermittlungen“ alle von den Mitgliedstaaten in Ausübung ihrer Aufgaben vorgenommenen Kontrollen, Nachprüfungen und andere Handlungen mit dem Ziel, die ordnungsgemäße Anwendung der Steuervorschriften sicherzustellen;
 - 9. „Informationsaustausch auf Ersuchen“ den Austausch von Informationen auf der Grundlage eines Ersuchens, das der ersuchende Mitgliedstaat an den ersuchten Mitgliedstaat in einem bestimmten Fall stellt;
-- 10. „automatischer Informationsaustausch“ die systematische Übermittlung zuvor festgelegter Informationen an einen anderen Mitgliedstaat ohne dessen vorheriges Ersuchen in regelmäßigen, im Voraus bestimmten Abständen. Im Sinne des Art. 8 der Amtshilferichtlinie sind verfügbare Informationen solche, die in den Steuerakten des die Informationen übermittelnden Mitgliedstaats enthalten sind und die im Einklang mit den Verfahren für die Erhebung und Verarbeitung von Informationen des betreffenden Mitgliedstaats abgerufen werden können;
+- 10. „automatischer Informationsaustausch“ die systematische Übermittlung zuvor festgelegter Informationen über in anderen Mitgliedstaaten ansässige Personen an den entsprechenden Ansässigkeitsmitgliedstaat ohne dessen vorheriges Ersuchen in regelmäßigen, im Voraus bestimmten Abständen. Im Sinne des § 7 sind verfügbare Informationen solche, die in den Steuerakten des die Informationen übermittelnden Mitgliedstaats enthalten sind und die im Einklang mit den Verfahren für die Erhebung und Verarbeitung von Informationen des betreffenden Mitgliedstaats abgerufen werden können;
 - 11. „spontaner Informationsaustausch“ die nicht systematische Übermittlung von Informationen zu jeder Zeit an einen anderen Mitgliedstaat ohne dessen vorheriges Ersuchen;
 - 12. „Person“
   - a) eine natürliche Person;
@@ -99,7 +99,7 @@ language_status: "official"
 (2) Das zentrale Verbindungsbüro stellt ein Ersuchen gemäß Abs. 1 nur unter der Voraussetzung, dass die zuständigen Abgabenbehörden die üblichen Informationsquellen ausgeschöpft haben, die ihnen zur Erlangung der erbetenen Informationen zur Verfügung stehen, ohne dabei die Erreichung des Ziels zu gefährden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40144726","since":"2013-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40174268","since":"2015-08-15","amended_by":"BGBl. I Nr. 116/2015"} -->
 
 **3. Abschnitt**
 **Weiterer Informationsaustausch**
@@ -112,6 +112,7 @@ language_status: "official"
 - 5. Eigentum an unbeweglichem Vermögen und Einkünfte daraus.
 (2) Von anderen Mitgliedstaaten im Rahmen des automatischen Informationsaustausches eingehende Informationen werden vom zentralen Verbindungsbüro unverzüglich an die zuständigen Abgabenbehörden weiter geleitet.
 (3) Die näheren Einzelheiten des in Abs. 1 vorgesehenen verpflichtenden automatischen Informationsaustausches werden durch Verordnung des Bundesministers für Finanzen bestimmt.
+(4) Die Durchführung des durch die Richtlinie 2014/107/EU zur Änderung der Richtlinie 2011/16/EU bezüglich der Verpflichtung zum automatischen Austausch von Informationen im Bereich der Besteuerung, ABl. Nr. L 359 vom 16.12.2014 S. 1, eingeführten verpflichtenden automatischen Informationsaustausches zur Umsetzung des globalen Standards für den automatischen Informationsaustausch über Finanzkonten in Steuersachen richtet sich nach den Bestimmungen des Gemeinsamer Meldestandard-Gesetzes – GMSG, BGBl. I Nr. 116/2015.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40144727","since":"2013-01-01"} -->
