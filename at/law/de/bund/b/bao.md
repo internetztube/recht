@@ -923,9 +923,9 @@ Wird durch einen anzeigepflichtigen Vorgang die Betragsgrenze der lit. a oder b 
 § 123. In Abgabenvorschriften enthaltene besondere Bestimmungen über die Anzeige von für die Abgabenerhebung maßgebenden Tatsachen bleiben unberührt.
 
 ## § 124
-<!-- {"label":"§ 124","id":"NOR40078652","since":"2006-06-27","amended_by":"BGBl. I Nr. 100/2006"} -->
+<!-- {"label":"§ 124","id":"NOR40173915","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
 
-**3. Führung von Büchern und Aufzeichnungen.**
+**3. Führung von Büchern und Aufzeichnungen, Belegerteilungsverpflichtung**
 § 124. Wer nach dem Unternehmensgesetzbuch oder anderen gesetzlichen Vorschriften zur Führung und Aufbewahrung von Büchern oder Aufzeichnungen verpflichtet ist, hat diese Verpflichtungen auch im Interesse der Abgabenerhebung zu erfüllen.
 
 ## § 125
@@ -991,10 +991,10 @@ Die gemäß den §§ 124 oder 125 zu führenden Bücher und Aufzeichnungen sowie
 (3) Zur Führung von Büchern und Aufzeichnungen können Datenträger verwendet werden, wenn die inhaltsgleiche, vollständige und geordnete Wiedergabe bis zum Ablauf der gesetzlichen Aufbewahrungsfrist jederzeit gewährleistet ist; die vollständige und richtige Erfassung und Wiedergabe aller Geschäftsvorfälle soll durch entsprechende Einrichtungen gesichert werden. Wer Eintragungen in dieser Form vorgenommen hat, muß, soweit er zur Einsichtgewährung verpflichtet ist, auf seine Kosten innerhalb angemessener Frist diejenigen Hilfsmittel zur Verfügung stellen, die notwendig sind, um die Unterlagen lesbar zu machen, und, soweit erforderlich, ohne Hilfsmittel lesbare, dauerhafte Wiedergaben beibringen. Werden dauerhafte Wiedergaben erstellt, so sind diese auf Datenträgern zur Verfügung zu stellen.
 
 ## § 131a
-<!-- {"label":"§ 131a","id":"NOR40104657","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 131a","id":"NOR40173927","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 § 131a. Für Landes- und Gemeindeabgaben gilt Folgendes:
-- 1. Die Bestimmungen des § 131 Abs. 1 Z 2 vorletzter und letzter Satz gelten nicht. Im Übrigen gilt § 131 auch für Bücher und Aufzeichnungen, die nach landesgesetzlichen Bestimmungen zu führen sind oder ohne eine solche gesetzliche Verpflichtung geführt werden.
+- 1. Die Bestimmungen des § 131 Abs. 1 Z 2 lit. c gelten nicht. Im Übrigen gilt § 131 auch für Bücher und Aufzeichnungen, die nach landesgesetzlichen Bestimmungen zu führen sind oder ohne eine solche gesetzliche Verpflichtung geführt werden.
 - 2. Die Abgabenbehörde kann Erleichterungen von der Pflicht zur Führung von Büchern und Aufzeichnungen bewilligen, wenn die Bücher und Aufzeichnungen des Abgabepflichtigen die Gewähr für eine leichte Überprüfbarkeit bieten.
 
 ## § 132
@@ -1605,7 +1605,7 @@ Liegen die Voraussetzungen für eine bescheidmäßige Festsetzung gemäß § 201
 (6) Soweit eine Abgabe nur deswegen als nicht entrichtet anzusehen ist, weil vor dem Ablauf einer zur Entrichtung einer anderen Abgabenschuldigkeit zur Verfügung stehenden Zahlungsfrist eine Verrechnung gemäß § 214 auf diese andere Abgabenschuldigkeit erfolgte, steht dem Abgabepflichtigen für die Entrichtung der erstgenannten Abgabe eine Nachfrist bis zum Ablauf der später endenden Zahlungsfrist für eine der genannten Abgaben zu.
 
 ## § 211
-<!-- {"label":"§ 211","id":"NOR12055713","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 211","id":"NOR40173933","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 § 211. (1) Abgaben gelten in nachstehend angeführten Fällen als entrichtet:
 - a) bei Barzahlungen am Tag der Zahlung, bei Abnahme von Bargeld durch den Vollstrecker am Tag der Abnahme;
@@ -1621,6 +1621,7 @@ Liegen die Voraussetzungen für eine bescheidmäßige Festsetzung gemäß § 201
 (2) Erfolgt in den Fällen des Abs. 1 lit. c die Auszahlung oder Überweisung durch das Abgabepostamt oder in den Fällen des Abs. 1 lit. d die Gutschrift auf dem Postscheckkonto oder dem sonstigen Konto der empfangsberechtigten Kasse zwar verspätet, aber noch innerhalb von drei Tagen nach Ablauf der zur Entrichtung einer Abgabe zustehenden Frist, so hat die Verspätung ohne Rechtsfolgen zu bleiben; in den Lauf der dreitägigen Frist sind Samstage, Sonntage, gesetzliche Feiertage, der Karfreitag und der 24. Dezember nicht einzurechnen.
 (3) Erfolgt in den Fällen des Abs. 1 lit. f die Gutschrift auf Grund eines Schecks im Verrechnungsweg, so gilt Abs. 2 sinngemäß.
 (4) Die Entrichtung von Abgaben durch Hingabe von Wechseln ist unzulässig.
+(5) Erfolgt die Entrichtung im Wege der Überweisung gemäß Abs. 1 lit. c oder d, so hat die Beauftragung mittels Electronic-Banking zu erfolgen, wenn dies dem Abgabepflichtigen zumutbar ist. Die nähere Regelung kann der Bundesminister für Finanzen durch Verordnung treffen. In der Verordnung kann auch festgelegt werden, dass bestimmte Formen einer Electronic-Banking-Überweisung zu verwenden sind.
 
 ## § 212
 <!-- {"label":"§ 212","id":"NOR40145073","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
@@ -2648,7 +2649,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40166806","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 323","id":"NOR40173934","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 § 323. (1) Dieses Bundesgesetz tritt am 1. Jänner 1962 in Kraft.
 (2) § 44 Abs. 2 und die Bezeichnung des früheren § 323 Abs. 2 als § 324 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -2700,6 +2701,7 @@ Die §§ 212 Abs. 2 und 212a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr
 (42) Wurde eine Berufung vor dem 1. Jänner 2014, ohne vorher eine Berufungsvorentscheidung zu erlassen, der Abgabenbehörde zweiter Instanz vorgelegt, so ist § 262 (Erlassung einer Beschwerdevorentscheidung) nicht anwendbar.
 (43) § 125 Abs. 1 lit. a in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, ist erstmals auf in den Jahren 2013 und 2014 ausgeführte Umsätze anzuwenden.
 (44) § 188 Abs. 4 lit. d in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2014 ist erstmals auf Feststellungen anzuwenden, die Wirtschaftsjahre betreffen, die nach dem 31. Dezember 2014 beginnen, wenn die Vereinbarung des Auftragswertes bei Auftragsvergabe nach dem 31. Dezember 2014 erfolgt. § 240a in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2014 ist erstmals für nach dem 31. Dezember 2014 erfolgte Einbehaltungen anzuwenden.
+(45) § 131 Abs. 1 und 4, § 131b Abs. 1 und Abs. 3, soweit sich dieser auf Abs. 1 bezieht, und Abs. 5 Z 2, § 132a Abs. 1 bis 7 und § 163 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 treten mit 1. Jänner 2016 in Kraft. § 131b Abs. 2, Abs. 3, soweit sich dieser auf Abs. 2 bezieht, und Abs. 4 und Abs. 5 Z 1, 3 und 4 und § 132a Abs. 8 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 treten mit 1. Jänner 2017 in Kraft. Die §§ 131b und 132a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015, treten, soweit sie sich auf Umsätze unter Verwendung von Warenausgabe- und Dienstleistungsautomaten beziehen, erst mit 1. Jänner 2017 in Kraft; sie gelten jedoch für vor dem 1. Jänner 2016 in Betrieb genommene Warenausgabe- und Dienstleistungsautomaten, soweit sie nicht den Anforderungen der §§ 131b und 132a entsprechen, erst ab 1. Jänner 2027. Verordnungen auf Grund der §§ 131 Abs. 4, 131b Abs. 5 und 132a Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 können bereits ab dem auf die Kundmachung des Steuerreformgesetzes 2015/2016, BGBl. I Nr. 118/2015, folgenden Tag erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen gesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen gesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## § 323a
 <!-- {"label":"§ 323a","id":"NOR40118966","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->

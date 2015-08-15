@@ -10619,6 +10619,25 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 (4) Personen, die am 31. Dezember 2016 nach den §§ 461 bis 471 pflichtversichert sind, bleiben weiterhin nach diesen Bestimmungen pflichtversichert, und zwar so lange, als die unständige Beschäftigung in der Land- und Forstwirtschaft ausgeübt wird und keine Änderung des maßgeblichen Sachverhaltes eintritt.
 (5) Die auf Grund des § 361 Abs. 3 erlassenen Bestimmungen der Satzung sind gleichzeitig mit Inkrafttreten der monatlichen Beitragsgrundlagenmeldung nach § 34 unter Berücksichtigung der sodann beim Versicherungsträger vorliegenden Datenlage auf das für die Vollziehung unumgänglich notwendige Ausmaß einzuschränken.
 
+## § 690
+<!-- {"label":"§ 690","id":"NOR40174292","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
+
+**Schlussbestimmungen zu Art. 14 Teil 1 des Bundesgesetzes BGBl. I Nr. 118/2015**
+§ 690. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 in Kraft:
+- 1. mit 1. Jänner 2016 die §§ 11 Abs. 2 letzter Satz, 52 Abs. 2, 53a Abs. 3 lit. a, 54 Abs. 5, 73a Abs. 1 erster Satz, 77 Abs. 1, 447f Abs. 11 Z 1 und 2, 479d Abs. 3 sowie 658 Abs. 4;
+- 2. mit 1. Jänner 2016 die §§ 51 Abs. 1 Z 1 lit. a bis g in der Fassung der Z 2, 4, 6, 8, 10, 12 und 14, 51 Abs. 3 Z 1 in der Fassung der Z 16, 73 Abs. 1 und 2 in der Fassung der Z 23 und 26, 472a Abs. 2 erster und zweiter Satz in der Fassung der Z 32 und 34, 474 Abs. 1 zweiter und dritter Satz in der Fassung der Z 36 sowie 479d Abs. 2 in der Fassung der Z 38;
+- 3. mit dem nach § 675 Abs. 3 durch Verordnung der Bundesministerin für Gesundheit festgestellten Zeitpunkt, jedoch jedenfalls nicht vor 1. Jänner 2016, die §§ 51 Abs. 1 Z 1 lit. a bis g in der Fassung der Z 3. 5, 7, 9, 11, 13 und 15, 51 Abs. 3 Z 1 in der Fassung der Z 17, 73 Abs. 1 und 2 in der Fassung der Z 24 und 27, 472a Abs. 2 erster und zweiter Satz in der Fassung der Z 33 und 35, 474 Abs. 1 zweiter und dritter Satz in der Fassung der Z 37 sowie 479d Abs. 2 in der Fassung der Z 39.
+(2) Die §§ 51b und 51c samt Überschriften, 51e samt Überschrift, 73 Abs. 1a, und 634 Abs. 1 Z 2 treten mit Ablauf des 31. Dezember 2015 außer Kraft.
+(3) § 57a tritt mit Ablauf des 31. Dezember 2015 außer Kraft. Auf Lehrverhältnisse, die vor dem 1. Jänner 2016 begonnen wurden, sind die §§ 51 Abs. 1 Z 1, 51b Abs. 1, 51e und 57a in der am 31. Dezember 2015 geltenden Fassung weiterhin anzuwenden.
+(4) Abweichend von § 73 Abs. 2 in der Fassung der Z 25 beträgt der für die Versicherungsanstalt für Eisenbahnen und Bergbau anzuwendende Prozentsatz für das Jahr 2016 305%.
+
+## § 691
+<!-- {"label":"§ 691","id":"NOR40174293","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
+
+**Schlussbestimmung zu Art. 14 Teil 2 des Bundesgesetzes BGBl. I Nr. 118/2015**
+§ 691. (1) Die §§ 49 Abs. 3 Z 11, 12, 16, 17, 20, 28 und 29 sowie Abs. 9, 50 und 108 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 treten mit 1. Jänner 2016 in Kraft.
+(2) § 49 Abs. 3 Z 3, 6, 8, 10, 14, 15, 24 und 25 tritt mit Ablauf des 31. Dezember 2015 außer Kraft.
+
 ## § 692
 <!-- {"label":"§ 692","id":"NOR40174086","since":"2015-08-14","amended_by":"BGBl. I Nr. 113/2015"} -->
 
