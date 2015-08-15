@@ -5737,6 +5737,24 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 **Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 79/2015**
 § 349. Die §§ 23 Abs. 10 und 123 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2015 treten mit 1. Jänner 2017 in Kraft.
 
+## § 350
+<!-- {"label":"§ 350","id":"NOR40174421","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
+
+**Schlussbestimmung zu Art. 16 Teil 1 des Bundesgesetzes BGBl. I Nr. 118/2015**
+§ 350. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 in Kraft:
+- 1. mit 1. Jänner 2016 die §§ 26a Abs. 1 erster Satz sowie 27 Abs. 4;
+- 2. mit 1. Jänner 2016 die §§ 24 Abs. 1 in der Fassung der Z 1 sowie 26 Abs. 1 und 2 in der Fassung der Z 4 und 7;
+- 3. mit dem nach § 675 Abs. 3 ASVG durch Verordnung der Bundesministerin für Gesundheit festgestellten Zeitpunkt, jedoch jedenfalls nicht vor 1. Jänner 2016, die §§ 24 Abs. 1 in der Fassung der Z 2 sowie 26 Abs. 1 und 2 in der Fassung der Z 5 und 8.
+(2) Die §§ 24a und 24d samt Überschriften, 26 Abs. 1a sowie 309 Abs. 1 Z 2 treten mit Ablauf des 31. Dezember 2015 außer Kraft.
+
+## § 351
+<!-- {"label":"§ 351","id":"NOR40174422","since":"2015-08-15"} -->
+
+**Schlussbestimmungen zu Art. 16 Teil 2 des Bundesgesetzes BGBl. I Nr. 118/2015**
+§ 351. (1) Der § 24d in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 tritt mit 1. Jänner 2017 in Kraft.
+(2) Der Zuschuss nach § 24d in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 ist erstmals bei der Beitragsvorschreibung für das vierte Quartal 2018 für die Jahre 2016 bis 2018 gemeinsam durch Gegenverrechnung flüssig zu machen.
+(3) Je Kalenderjahr werden die Aufwendungen für die Rückerstattung von Beiträgen nach § 24d in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 in der Höhe von 15 Mio. Euro aus dem Aufkommen an veranlagter Einkommensteuer getragen. Darüber hinaus sind diese Aufwendungen aus Mitteln der Krankenversicherung nach diesem Bundesgesetz zu tragen.
+
 ## § 352
 <!-- {"label":"§ 352","id":"NOR40174423","since":"2015-08-14","amended_by":"BGBl. I Nr. 113/2015"} -->
 
