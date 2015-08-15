@@ -193,7 +193,7 @@ Dabei ist der Art, dem Umfang und der Komplexität der Geschäftstätigkeit der 
 (3) Die Verwaltungsgesellschaft hat angemessene Vorkehrungen zu treffen, um die Kontinuität und Regelmäßigkeit der Geschäftstätigkeit zu gewährleisten. Zu diesem Zweck hat sie geeignete und angemessene Systeme, Ressourcen und Verfahren einzurichten und sonstige angemessene Vorkehrungen zu treffen, die bei einer Unterbrechung ihrer Systeme und Verfahren gewährleisten, dass wesentliche Daten und Funktionen erhalten bleiben und Dienstleistungen und Tätigkeiten fortgeführt werden können. Sollte dies nicht möglich sein, müssen diese Daten und Funktionen rechtzeitig wieder hergestellt werden können, damit die Dienstleistungen und Tätigkeiten rechtzeitig wieder aufgenommen werden können.
 (4) Die Angemessenheit und Wirksamkeit der nach Abs. 1 bis 3 geschaffenen Systeme, internen Kontrollmechanismen und Vorkehrungen sind zu überwachen, regelmäßig zu bewerten und die zur Behebung etwaiger Mängel erforderlichen Maßnahmen sind zu ergreifen.
 (5) Verwaltungsgesellschaften, die auch zur Erbringungen von Dienstleistungen gemäß § 5 Abs. 2 Z 3 oder 4 berechtigt sind, haben weiters hinsichtlich dieser Tätigkeiten die Bestimmungen gemäß §§ 16 bis 26 und 29 bis 51, 52 Abs. 2 bis 4, 54 Abs. 1 und 94 bis 96 WAG 2007 einzuhalten. Verwaltungsgesellschaften, die auch Anteile vertreiben, die nicht von ihnen selbst verwaltet werden, haben weiters hinsichtlich dieser Tätigkeit die §§ 36, 38 bis 59 sowie 61 bis 66 WAG 2007 einzuhalten.
-(6) Verwaltungsgesellschaften haben die §§ 2, 20 bis 21, 28 bis 28b, 29 bis 30, 35 bis 39, 39b, 40 bis 41, 43 Abs. 1, 2 und 3, 44 bis 68, 70a, 74 bis 76, 81 bis 91, 93 bis 93c und 103q BWG sowie Teil 1, 2 und 4 der Verordnung (EU) Nr. 575/2013 einzuhalten. Die §§ 39 Abs. 3 und Abs. 4, 57 Abs. 5 und 74 Abs. 1 in Verbindung mit 74 Abs. 6 Z 3 lit. a BWG finden keine Anwendung.
+(6) Verwaltungsgesellschaften haben die §§ 2, 20 bis 21, 28 bis 28b, 29 bis 30, 35 bis 39, 39b, 40 bis 41, 43 Abs. 1, 2 und 3, 44 bis 68, 70a, 74 bis 76, 81 bis 91 und 103q BWG sowie Teil 1, 2 und 4 der Verordnung (EU) Nr. 575/2013 und den 3. Teil des Einlagensicherungs- und Anlegerentschädigungsgesetzes (ESAEG), BGBl. I Nr. 117/2015 einzuhalten. Die §§ 39 Abs. 3 und Abs. 4, 57 Abs. 5 und 74 Abs. 1 in Verbindung mit 74 Abs. 6 Z 3 lit. a BWG finden keine Anwendung.
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 59/2014)
 
 ## § 11
@@ -433,7 +433,7 @@ Dabei ist der Art, dem Umfang und der Komplexität der Geschäfte sowie der Art 
 **Anlegerschutz bei individueller Portfolioverwaltung**
 § 27. Eine Verwaltungsgesellschaft, deren Konzession sich auch auf die Portfolioverwaltung mit Ermessensspielraum gemäß § 5 Abs. 2 Z 3 erstreckt,
 - 1. darf das Vermögen des Anlegers weder ganz noch teilweise in Anteilen der von ihr verwalteten OGAW anlegen, es sei denn, der Kunde hat zuvor eine allgemeine Zustimmung gegeben; und
-- 2. unterliegt in Bezug auf die Dienstleistungen gemäß § 5 Abs. 2 Z 3 den Vorschriften gemäß § 93 Abs. 2a BWG.
+- 2. unterliegt in Bezug auf die Dienstleistungen gemäß § 5 Abs. 2 Z 3 den Vorschriften gemäß § 45 Abs. 1 ESAEG.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40130777","since":"2011-07-01"} -->
@@ -2606,9 +2606,12 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 <!-- {"label":"Art. 1","id":"NOR40174377","since":"2015-08-15"} -->
 
 **Artikel 1**
-**Umsetzung von Richtlinien der Europäischen Union**
-**(Anm.: aus BGBl. I Nr. 34/2015, zu den §§ 171 und 195, BGBl. I Nr. 77/2011)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) (Neufassung), (ABl. Nr. L 335 vom 17.12.2009 S. 1), zuletzt geändert durch die Richtlinie 2014/51/EU ABl. Nr. L 153 vom 22.05.2014 S. 1.
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 117/2015, zu den §§ 10 und 27, BGBl. I Nr. 77/2011)**
+Mit diesem Bundesgesetz werden
+- 1. die Richtlinie 2014/49/EU über Einlagensicherungssysteme, ABl. Nr. L 173 vom 12.06.2014 S. 149, zuletzt berichtigt durch ABl. Nr. L 309 vom 30.10.2014 S. 37, und
+- 2. die Richtlinie 97/9/EG über Systeme für die Entschädigung der Anleger, ABl. Nr. L 84 vom 26.03.1997 S. 22
+umgesetzt.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40130950","since":"2011-09-01"} -->
