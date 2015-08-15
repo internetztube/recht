@@ -170,7 +170,7 @@ für 2014: 115 €, vgl. BGBl. II Nr. 429/2013)
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 3 Abs. 1 der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit, Soziales und Konsumentenschutz betraut.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40172217","since":"2015-07-10","amended_by":"BGBl. I Nr. 75/2015"} -->
+<!-- {"label":"§ 10","id":"NOR40174092","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Inkrafttreten**
 § 10. (1) Dieses Bundesgesetz tritt am 1. Jänner 1995 in Kraft.
@@ -230,7 +230,8 @@ für 2014: 115 €, vgl. BGBl. II Nr. 429/2013)
 (54) § 1 Abs. 3, § 13, § 14 und § 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2014 treten mit 1. Mai 2014 in Kraft.
 (55) § 13 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, tritt mit 1. Jänner 2014 in Kraft. § 13 Abs. 2 und § 19 samt Überschrift in der Fassung des genannten Bundesgesetzes treten mit 1. Juli 2014 in Kraft.
 (56) § 13 Abs. 1 in der Fassung des Bundesgesetzes, BGBl. I Nr. 90/2014, tritt mit 1. Jänner 2015 in Kraft.
-(Anm.: Abs. 57 bis 59 wurden nicht vergeben)
+(57) § 2 Abs. 1 und 2 sowie § 2a Abs. 1 in der Fassung des Steuerreformgesetzes 2015/2016, BGBl. I Nr. 118/2015, treten mit 1. Jänner 2016 in Kraft und gelten für Lehrlinge auf Grund von Lehrverträgen, deren Laufzeit nach Ablauf des 31. Dezember 2015 begonnen hat.
+(Anm.: Abs. 58 und 59 wurden nicht vergeben)
 (60) § 13 Abs. 1 erster Satz und Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2015 tritt mit 1. Jänner 2016 in Kraft.
 
 ## § 11
