@@ -486,7 +486,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 24. Die Mittel der Kranken- und Pensionsversicherung sind durch Beiträge der Versicherten, in der Pensionsversicherung auch durch einen Beitrag des Bundes aufzubringen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40165819","since":"2015-01-01","amended_by":"BGBl. II Nr. 288/2014"} -->
+<!-- {"label":"§ 25","id":"NOR40178341","since":"2015-08-15","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Beitragsgrundlage**
 § 25. (1) Für die Ermittlung der Beitragsgrundlage für Pflichtversicherte gemäß § 2 Abs. 1 sind, soweit im folgenden nichts anderes bestimmt wird, die im jeweiligen Kalenderjahr auf einen Kalendermonat der Erwerbstätigkeit im Durchschnitt entfallenden Einkünfte aus einer oder mehreren Erwerbstätigkeiten, die der Pflichtversicherung nach diesem Bundesgesetz, unbeschadet einer Ausnahme gemäß § 4 Abs. 1 Z 5 und 6, unterliegen, heranzuziehen; als Einkünfte gelten die Einkünfte im Sinne des Einkommensteuergesetzes 1988. Als Einkünfte aus einer die Pflichtversicherung begründenden Erwerbstätigkeit gelten auch die Einkünfte als Geschäftsführer und die Einkünfte des zu einem Geschäftsführer bestellten Gesellschafters der Gesellschaft mit beschränkter Haftung.
@@ -5334,6 +5334,44 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 § 357. Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2015 in Kraft:
 - 1. mit 1. Jänner 2016 § 35 Abs. 2a, 5b und 6;
 - 2. mit 1. Jänner 2017 die §§ 35 Abs. 5 und 132 Abs. 5.
+
+## § 358
+<!-- {"label":"§ 358","id":"NOR40174398","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
+
+**Schlussbestimmung zu Art. 15 Teil 1 des Bundesgesetzes BGBl. I Nr. 118/2015**
+§ 358. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 in Kraft:
+- 1. mit 1. Jänner 2016 die §§ 29a Abs. 1 erster Satz, 30 Abs. 4, 32 Abs. 2 erster und zweiter Satz sowie 339 Abs. 4;
+- 2. mit 1. Jänner 2016 die §§ 14f in der Fassung der Z 1, 27 Abs. 1 Z 1 in der Fassung der Z 3 sowie 29 Abs. 1 und 2 in der Fassung der Z 6 und 9;
+- 3. mit dem nach § 675 Abs. 3 ASVG durch Verordnung der Bundesministerin für Gesundheit festgestellten Zeitpunkt, jedoch jedenfalls nicht vor 1. Jänner 2016, die §§ 14f Abs. 1 in der Fassung der Z 2, 27 Abs. 1 Z 1 in der Fassung der Z 4 sowie 29 Abs. 1 und 2 in der Fassung der Z 7 und 10.
+(2) Die §§ 27a und 27d samt Überschriften, 29 Abs. 1a sowie 319 Abs. 1 Z 2 treten mit Ablauf des 31. Dezember 2015 außer Kraft.
+(3) Abweichend von § 29 Abs. 2 in der Fassung der Z 9 beträgt der anzuwendende Prozentsatz für das Jahr 2016 192%.
+
+## § 359
+<!-- {"label":"§ 359","id":"NOR40174399","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
+
+**Schlussbestimmungen zu Art. 15 Teil 2 des Bundesgesetzes BGBl. I Nr. 118/2015**
+§ 359. (1) Die §§ 2 Abs. 1 Z 4, 4 Abs. 1 Z 5 und 7, 6 Abs. 4 Z 1, 7 Abs. 4 Z 3, 25 Abs. 1 und 4 sowie 25a Abs. 1 Z 1 und Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 treten mit 1. Jänner 2016 in Kraft.
+(2) § 4 Abs. 1 Z 6 tritt mit Ablauf des 31. Dezember 2015 außer Kraft.
+(3) Personen, die erstmals durch das Inkrafttreten des § 4 Abs. 1 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 der Pflichtversicherung in der Pensionsversicherung unterliegen, die jedoch am 1. Jänner 2016 das 50. Lebensjahr bereits vollendet und zu diesem Zeitpunkt noch nicht 180 Beitragsmonate der Pflichtversicherung in einer gesetzlichen Pensionsversicherung erworben haben, sind auf Antrag von der Pflichtversicherung in der Pensionsversicherung zu befreien, wenn dieser Antrag binnen einem Jahr ab Verständigung durch den Versicherungsträger, spätestens jedoch bis 31. Dezember 2019, beim Versicherungsträger gestellt wird. Die Befreiung gilt rückwirkend ab 1. Jänner 2016 für jene Zeiten, in denen die AntragstellerInnen nach diesem Bundesgesetz pflichtversichert wären.
+(3a) Abweichend von § 25 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 gelten für die Pflichtversicherten nach § 2 Abs. 1 Z 1 bis 3 bis zum Ablauf des 31.Dezember 2021 in der Pensionsversicherung folgende Beträge:
+| – | ab 1. Jänner 2016 | mindestens | 706,56 € (Anm. 1), |
+| – | ab 1. Jänner 2018 | mindestens | 606,36 € (Anm. 2), |
+| – | ab 1. Jänner 2020 | mindestens | 506,19 € (Anm. 3). |
+An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2016 und mit Ausnahme der Beträge vorangegangener Jahre, die unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachten Beträge. Diese Beträge gelten auch dann, wenn in einem Kalendermonat Pflichtversicherungen nach § 2 Abs. 1 Z 1 bis 3 sowie nach § 2 Abs. 1 Z 4 bestehen.
+(4) Je Kalenderjahr werden die Aufwendungen für die Senkung der Mindestbeitragsgrundlage im Ausmaß der Beitragsgutschrift in der Höhe von 40 Mio. Euro aus dem Aufkommen an veranlagter Einkommensteuer getragen. Darüber hinaus sind die Aufwendungen für die Beitragsgutschrift aus Mitteln der Krankenversicherung nach diesem Bundesgesetz zu tragen.
+(__________________
+Anm. 1: gemäß BGBl. II Nr. 417/2015 für 2016: 723,52 €
+gemäß BGBl. II Nr. 391/2016 für 2017: gleichbleibend 723,52 €
+Anm. 2: für 2016: 620,91 €
+für 2017: 635,81 €
+gemäß BGBl. II Nr. 339/2017 für 2018: 654,25 €
+gemäß BGBl. II Nr. 329/2018 für 2019: gleichbleibend 654,25 €
+Anm. 3: für 2016: 518,34 €
+für 2017: 530,78 €
+für 2018: 546,17 €
+für 2019: 557,09 €
+gemäß BGBl. II Nr. 348/2019 für 2020: 574,36 €
+gemäß BGBl. II Nr. 576/2020 idF BGBl. II Nr. 36/2021für 2021: gleichbleibend 574,36 €)
 
 ## § 360
 <!-- {"label":"§ 360","id":"NOR40174397","since":"2015-08-14","amended_by":"BGBl. I Nr. 113/2015"} -->
