@@ -120,10 +120,10 @@ Art. 4. (1) Bei dem innergemeinschaftlichen Erwerb sind Verbrauchsteuern, die vo
 (3) § 4 Abs. 9 gilt auch für den innergemeinschaftlichen Erwerb.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40125875","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"Art. 6","id":"NOR40173899","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Steuerbefreiungen**
-Art. 6. (1) Steuerfrei sind die innergemeinschaftlichen Lieferungen (Art. 7).
+Art. 6. (1) Steuerfrei sind die innergemeinschaftlichen Lieferungen (Art. 7). Dies gilt nicht, wenn der Unternehmer wusste oder wissen musste, dass die betreffende Lieferung im Zusammenhang mit Umsatzsteuerhinterziehungen oder sonstigen, die Umsatzsteuer betreffenden Finanzvergehen steht.
 (2) Steuerfrei ist der innergemeinschaftliche Erwerb
 - 1. der in § 6 Abs. 1 Z 8 lit. f bis j, in Abs. 1 Z 20 und der in Abs. 1 Z 21 angeführten Gegenstände;
 - 2. der in § 6 Abs. 1 Z 4, Z 8 lit. b und d, in § 9 Abs. 1 Z 1, 2 und 3 sowie in § 9 Abs. 2 Z 1, 2 und 3 angeführten Gegenstände unter den in diesen Bestimmungen genannten Voraussetzungen;
@@ -269,7 +269,7 @@ Art. 24a. Die Bestimmungen des § 24a Abs. 1 lit. b und § 24a Abs. 2 lit. a gel
 Art. 24b. Die Verordnungsermächtigung des § 24b gilt sinngemäß für Erwerbe von Gegenständen, die in eine im § 24b Abs. 1 Z 2 genannte Regelung überführt werden sollen.
 
 ## Art. 25
-<!-- {"label":"Art. 25","id":"NOR40143633","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"Art. 25","id":"NOR40173901","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Dreiecksgeschäft**
 Begriff
@@ -295,7 +295,7 @@ Pflichten des Erwerbers
 (6) Zur Erfüllung seiner Erklärungspflicht im Sinne des Abs. 2 hat der Unternehmer in der Zusammenfassenden Meldung folgende Angaben zu machen:
 - – die Umsatzsteuer-Identifikationsnummer im Inland, unter der er den innergemeinschaftlichen Erwerb und die nachfolgende Lieferung der Gegenstände bewirkt hat;
 - – die Umsatzsteuer-Identifikationsnummer des Empfängers der vom Unternehmer bewirkten nachfolgenden Lieferung, die diesem im Bestimmungsmitgliedstaat der versandten oder beförderten Gegenstände erteilt worden ist;
-- – für jeden einzelnen dieser Empfänger die Summe der Entgelte der auf diese Weise vom Unternehmer im Bestimmungsmitgliedstaat der versandten oder beförderten Gegenstände bewirkten Lieferungen. Diese Beträge sind für das Kalendervierteljahr anzugeben, in dem die Steuerschuld entstanden ist.
+- – für jeden einzelnen dieser Empfänger die Summe der Entgelte der auf diese Weise vom Unternehmer im Bestimmungsmitgliedstaat der versandten oder beförderten Gegenstände bewirkten Lieferungen. Diese Beträge sind für den Meldezeitraum gemäß Art. 21 Abs. 3 anzugeben, in dem die Steuerschuld entstanden ist.
 Pflichten des Empfängers
 (7) Bei der Berechnung der Steuer gemäß § 20 ist dem ermittelten Betrag der nach Abs. 5 geschuldete Betrag hinzuzurechnen.
 
