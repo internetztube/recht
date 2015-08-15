@@ -13,13 +13,14 @@ language_status: "official"
 # Normverbrauchsabgabegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40119028","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
+<!-- {"label":"§ 1","id":"NOR40173912","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Steuerbare Vorgänge**
 § 1. Der Normverbrauchsabgabe unterliegen die folgenden Vorgänge:
 - 1. Die Lieferung von bisher im Inland nicht zum Verkehr zugelassenen Kraftfahrzeugen, die ein Unternehmer (§ 2 UStG 1994) im Inland gegen Entgelt im Rahmen seines Unternehmens ausführt, ausgenommen die Lieferung an einen anderen Unternehmer zur gewerblichen Weiterveräußerung.
 - 2. Der innergemeinschaftliche Erwerb (Art. 1 UStG 1994) von Kraftfahrzeugen, ausgenommen der Erwerb durch befugte Fahrzeughändler zur Weiterlieferung.
-- 3. Die erstmalige Zulassung von Kraftfahrzeugen zum Verkehr im Inland, sofern die Steuerpflicht nicht bereits nach Z 1 oder Z 2 eingetreten ist oder nach Eintreten der Steuerpflicht eine Vergütung nach § 12 oder § 12a erfolgt ist. Als erstmalige Zulassung gilt auch die Zulassung eines Fahrzeuges, das bereits im Inland zugelassen war, aber nicht der Normverbrauchsabgabe unterlag oder befreit war sowie die Verwendung eines Fahrzeuges im Inland, wenn es nach dem Kraftfahrgesetz zuzulassen wäre, ausgenommen es wird ein Nachweis über die Entrichtung der Normverbrauchsabgabe erbracht.
+  - 3. a) Die erstmalige Zulassung von Kraftfahrzeugen zum Verkehr im Inland, sofern die Steuerpflicht nicht bereits nach Z 1 oder Z 2 eingetreten ist oder nach Eintreten der Steuerpflicht eine Vergütung nach § 12 oder § 12a erfolgt ist.
+  - b) Als erstmalige Zulassung gilt auch die Zulassung eines Fahrzeuges, das bereits im Inland zugelassen war, aber nicht der Normverbrauchsabgabe unterlag oder befreit war, sowie die Verwendung eines Fahrzeuges im Inland, wenn es nach dem Kraftfahrgesetz zuzulassen wäre, ausgenommen es wird ein Nachweis der Entrichtung der Normverbrauchsabgabe in jener Höhe erbracht, die im Zeitpunkt der erstmaligen Verwendung im Inland zu entrichten gewesen wäre.
 - 4. Die Lieferung, der Eigenverbrauch durch Entnahme (§ 3 Abs. 2 UStG 1994) und die Änderung der begünstigten Nutzung von nach § 3 Z 3 befreiten Kraftfahrzeugen, weiters der Wegfall der Voraussetzungen für die Steuerbefreiung nach § 3 Z 4.
 Inland ist das Bundesgebiet, ausgenommen das Gebiet der Gemeinden Mittelberg und Jungholz.
 
@@ -143,16 +144,14 @@ Wird vom Antragsteller der entsprechende CO2-Emissionswert oder Kraftstoffverbra
 (3) Der Antrag kann binnen fünf Jahren ab der Verwirklichung des Vergütungstatbestandes gestellt werden.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40143929","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 12a","id":"NOR40173913","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 § 12a. (1) Wird ein Fahrzeug
-- – durch den Zulassungsbesitzer selbst nachweisbar ins Ausland verbracht
-- – nach Beendigung der gewerblichen Vermietung im Inland durch den Vermieter nachweisbar ins Ausland verbracht oder geliefert
-- – durch einen befugten Fahrzeughändler nachweisbar ins Ausland verbracht oder geliefert
-- – durch einen Unternehmer, der das Fahrzeug überwiegend betrieblich genutzt hat, nachweisbar ins Ausland verbracht oder geliefert,
-dann wird auf Antrag die Abgabe vom gemeinen Wert zum Zeitpunkt der Beendigung der Zulassung zum Verkehr im Inland vergütet.
-Voraussetzung für die Vergütung ist die Bekanntgabe der Fahrgestellnummer (der Fahrzeugidentifizierungsnummer) und die Sperre des Fahrzeuges in der Genehmigungsdatenbank nach § 30a KFG 1967.
-(2) Zuständig für die Vergütung gemäß Abs. 1 erster Teilstrich ist das Finanzamt, in dessen Amtsbereich der Antragsteller seinen bisherigen inländischen (Haupt-)Wohnsitz oder gewöhnlichen Aufenthalt hatte, für die Vergütung gemäß Abs. 1 zweiter bis vierter Teilstrich jenes Finanzamt, das für die Erhebung der Umsatzsteuer des Antragstellers zuständig ist.
+- – durch den Zulassungsbesitzer selbst nachweislich ins Ausland verbracht oder geliefert
+- – durch einen befugten Fahrzeughändler nachweislich ins Ausland verbracht oder geliefert
+- – nach Beendigung der gewerblichen Vermietung im Inland durch den Vermieter nachweislich ins Ausland verbracht oder geliefert,
+dann wird auf Antrag die Abgabe vom nachweisbaren gemeinen Wert zum Zeitpunkt der Beendigung der Zulassung zum Verkehr im Inland vergütet, wenn die Fahrgestellnummer (die Fahrzeugidentifizierungsnummer) bekanntgegeben wird und wenn das Fahrzeug im Zeitpunkt des Antrages in der Genehmigungsdatenbank gemäß § 30a KFG 1967 gesperrt und nicht im Inland zum Verkehr zugelassen ist. Die Höhe der Vergütung ist mit dem Betrag der tatsächlich für das Fahrzeug entrichteten Normverbrauchsabgabe begrenzt.
+(2) Zuständig für die Vergütung ist jenes Finanzamt, das für die Erhebung der Umsatzsteuer des Antragstellers zuständig ist oder wäre.
 (3) Der Antrag kann binnen fünf Jahren ab der Verwirklichung des Vergütungstatbestandes gestellt werden.
 
 ## § 13
@@ -171,7 +170,7 @@ Ist der Vorgang gemäß § 3 Z 4 lit. c befreit, darf eine Zulassung nur dann vo
 § 14. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40161299","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"§ 15","id":"NOR40173914","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Inkrafttreten, Übergangsregelungen**
 § 15. (1) Dieses Bundesgesetz ist auf Vorgänge nach dem 31. Dezember 1991 anzuwenden.
@@ -189,6 +188,7 @@ Ist der Vorgang gemäß § 3 Z 4 lit. c befreit, darf eine Zulassung nur dann vo
 (13) § 6a Abs. 1 Z 2a und 2b in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, ist auf Vorgänge nach dem 28. Februar 2011 anzuwenden.
 (14) § 6a Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2012, tritt mit 1. September 2012 in Kraft.
 (15) § 6 und § 8 Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014 sind auf Vorgänge nach dem 28. Februar 2014 anzuwenden. § 6a und § 8 Abs. 4 treten mit Ablauf des 28. Februar 2014 außer Kraft. Bei Fahrzeugen, für die ein unwiderruflicher schriftlicher Kaufvertrag vor dem 16. Februar 2014 abgeschlossen wurde und deren Lieferung gemäß § 1 Z 1 oder 2 vor dem 1. Oktober 2014 erfolgt, kann die bis zum 28. Februar 2014 geltende Rechtslage angewendet werden.
+(16) § 12a Abs. 1 und 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015, ist auf Vorgänge nach dem 31. Dezember 2015 anzuwenden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40043818","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
