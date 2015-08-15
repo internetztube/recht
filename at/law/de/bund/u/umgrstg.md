@@ -50,7 +50,7 @@ in der Zeit zwischen dem Verschmelzungsstichtag und dem Tag des Abschlusses des 
 (5) Verschmelzungsstichtag ist der Tag, zu dem die Schlußbilanz aufgestellt ist, die der Verschmelzung zugrunde gelegt wird. Zum Verschmelzungsstichtag ist weiters eine Verschmelzungsbilanz aufzustellen, in der die nach Abs. 1 oder 2 steuerlich maßgebenden Buchwerte oder Werte und das sich daraus ergebende Verschmelzungskapital unter Berücksichtigung nachträglicher Veränderungen im Sinne des Abs. 4 darzustellen sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40166749","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 3","id":"NOR40173856","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Übernehmende Körperschaft**
 § 3. (1) Für die übernehmende Körperschaft gilt Folgendes:
@@ -58,7 +58,7 @@ in der Zeit zwischen dem Verschmelzungsstichtag und dem Tag des Abschlusses des 
 - 2. Soweit das Besteuerungsrecht der Republik Österreich hinsichtlich des übernommenen Vermögens entsteht, gilt Folgendes:
   - – Das übernommene Vermögen ist mit dem gemeinen Wert anzusetzen.
   - – Wird Vermögen ganz oder teilweise übernommen, für das die Steuerschuld bei der übernehmenden Körperschaft oder einer konzernzugehörigen Körperschaft der übernehmenden Körperschaft auf Grund einer Umgründung im Sinne dieses Bundesgesetzes nicht festgesetzt worden ist, nicht gemäß § 16 Abs. 1 zweiter Teilstrich entstanden ist oder auf Grund des § 6 Z 6 des Einkommensteuergesetzes 1988 nicht festgesetzt worden ist, sind die fortgeschriebenen Buchwerte vor der Umgründung oder Verlegung anzusetzen. Die spätere Veräußerung oder das sonstige Ausscheiden gilt nicht als rückwirkendes Ereignis im Sinn des § 295a der Bundesabgabenordnung. Weist die übernehmende Körperschaft nach, dass Wertsteigerungen im übrigen EU/EWR-Raum eingetreten sind, sind diese vom Veräußerungserlös oder vom gemeinen Wert im Zeitpunkt des Ausscheidens abzuziehen.
-- 3. Ist die übernehmende Körperschaft oder ein konzernzugehöriges Unternehmen der übernehmenden Körperschaft am Verschmelzungsstichtag an der übertragenden ausländischen Körperschaft beteiligt und würden die Gewinnanteile der übertragenden Körperschaft bei der übernehmenden Körperschaft oder dem konzernzugehörigen Unternehmen am Verschmelzungsstichtag § 10 Abs. 4 oder Abs. 5 des Körperschaftsteuergesetzes 1988 unterliegen, gilt der Unterschiedsbetrag zwischen dem Verschmelzungskapital im Sinne des § 2 Abs. 5 und den vorhandenen Einlagen im Sinne des § 4 Abs. 12 des Einkommensteuergesetzes 1988 zum Verschmelzungsstichtag mit dem Beginn des auf den Verschmelzungsstichtag folgenden Tages als offen ausgeschüttet. Der Steuerpflichtige hat nachzuweisen, dass die Einlagen nicht aus Gesellschaftsmitteln stammen.
+- 3. Ist die übernehmende Körperschaft oder ein konzernzugehöriges Unternehmen der übernehmenden Körperschaft am Verschmelzungsstichtag an der übertragenden ausländischen Körperschaft beteiligt und würden die Gewinnanteile der übertragenden Körperschaft bei der übernehmenden Körperschaft oder dem konzernzugehörigen Unternehmen am Verschmelzungsstichtag § 10 Abs. 4 oder Abs. 5 des Körperschaftsteuergesetzes 1988 unterliegen, gilt der Unterschiedsbetrag zwischen dem Verschmelzungskapital im Sinne des § 2 Abs. 5 und dem Stand der Einlagen im Sinne des § 4 Abs. 12 Z 2 lit. b des Einkommensteuergesetzes 1988 zum Verschmelzungsstichtag mit dem Beginn des auf den Verschmelzungsstichtag folgenden Tages als offen ausgeschüttet. Der Steuerpflichtige hat nachzuweisen, dass die Einlagen nicht aus Gesellschaftsmitteln stammen.
 - 4. § 2 Abs. 3 gilt mit dem Beginn des auf den Verschmelzungsstichtag folgenden Tages.
 (2) Buchgewinne und Buchverluste bleiben bei der Gewinnermittlung außer Ansatz.
 (3) Unabhängig vom Vorliegen eines Buchgewinnes oder verlustes sind Veränderungen des Betriebsvermögens, die aus der Vereinigung von Aktiven und Passiven (Confusio) stammen, in dem dem Verschmelzungsstichtag folgenden Wirtschaftsjahr zu berücksichtigen.
@@ -94,7 +94,7 @@ in der Zeit zwischen dem Verschmelzungsstichtag und dem Tag des Abschlusses des 
 - 2. Geht durch eine Verschmelzung im Sinne des § 1 Abs. 1 die Eigenschaft einer Beteiligung als internationale Schachtelbeteiligung unter, gilt, soweit für sie keine Option zugunsten der Steuerwirksamkeit erklärt worden ist, der höhere Teilwert zum Verschmelzungsstichtag, abzüglich auf Grund einer Umgründung nach diesem Bundesgesetz von § 10 Abs. 3 erster Satz des Körperschaftsteuergesetzes 1988 ausgenommener Beträge, als Buchwert.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40087663","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 6","id":"NOR40173857","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Sonstige Rechtsfolgen der Verschmelzung**
 § 6. (1) Die übertragende Körperschaft bleibt bis zu ihrem Erlöschen Arbeitgeber im Sinne des § 47 des Einkommensteuergesetzes 1988. Dies gilt auch für die Beurteilung von Tätigkeitsvergütungen als solche im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988.
@@ -102,7 +102,7 @@ in der Zeit zwischen dem Verschmelzungsstichtag und dem Tag des Abschlusses des 
 (3) Die Annahme eines Abfindungsangebotes gilt als Anteilsveräußerung. Beim Erwerber gilt der Beginn des dem Verschmelzungsstichtag folgenden Tages als Anschaffungstag der Anteile.
 (4) Verschmelzungen nach § 1 gelten nicht als steuerbare Umsätze im Sinne des Umsatzsteuergesetzes 1994; die übernehmende Körperschaft tritt für den Bereich der Umsatzsteuer unmittelbar in die Rechtsstellung der übertragenden Körperschaft ein.
 (5) Verschmelzungen nach § 1 sind von den Kapitalverkehrsteuern befreit wenn die übertragende Körperschaft am Tag der Anmeldung des Verschmelzungsbeschlusses zur Eintragung in das Firmenbuch länger als zwei Jahre besteht.
-(6) Werden auf Grund einer Verschmelzung nach § 1 Erwerbsvorgänge nach § 1 Abs. 1 oder 2 des Grunderwerbsteuergesetzes 1987 verwirklicht, so ist die Grunderwerbsteuer vom Zweifachen des Einheitswertes zu berechnen.
+(6) Werden auf Grund einer Verschmelzung nach § 1 Erwerbsvorgänge nach § 1 des Grunderwerbsteuergesetzes 1987 verwirklicht, so ist die Grunderwerbsteuer gemäß § 4 in Verbindung mit § 7 des Grunderwerbsteuergesetzes 1987 zu berechnen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40143783","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
@@ -139,7 +139,7 @@ in der Zeit zwischen dem Umwandlungsstichtag und dem Tag des Umwandlungsbeschlus
 (5) Umwandlungsstichtag ist der Tag, zu dem die Schlußbilanz aufgestellt ist, die der Umwandlung zugrunde gelegt wird. Zum Umwandlungsstichtag ist weiters eine Umwandlungsbilanz aufzustellen, in der die nach Abs. 1 oder 2 steuerlich maßgebenden Buchwerte oder Werte und das sich daraus ergebende Umwandlungskapital unter Berücksichtigung nachträglicher Veränderungen im Sinne des Abs. 4 darzustellen sind.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40166751","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 9","id":"NOR40173858","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Rechtsnachfolger**
 § 9. (1) Für die Rechtsnachfolger gilt Folgendes:
@@ -155,8 +155,8 @@ in der Zeit zwischen dem Umwandlungsstichtag und dem Tag des Umwandlungsbeschlus
 - 1. Entsteht durch die Umwandlung eine internationale Schachtelbeteiligung oder wird ihr Ausmaß erweitert, ist hinsichtlich der bisher nicht steuerbegünstigten Beteiligungsquoten auf den Unterschiedsbetrag zwischen den Buchwerten und den höheren Teilwerten § 10 Abs. 3 erster Satz des Körperschaftsteuergesetzes 1988 nicht anzuwenden.
 - 2. Geht durch die Umwandlung die Eigenschaft einer Beteiligung als internationale Schachtelbeteiligung unter, gilt, soweit für sie keine Option zugunsten der Steuerwirksamkeit erklärt worden ist, der höhere Teilwert zum Umwandlungsstichtag, abzüglich auf Grund einer Umgründung nach diesem Bundesgesetz von § 10 Abs. 3 erster Satz des Körperschaftsteuergesetzes 1988 ausgenommener Beträge, als Buchwert.
 (5) Forderungen und Verbindlichkeiten eines Anteilsinhabers der übertragenden Körperschaft aus Leistungsbeziehungen, die nicht unter Abs. 2 fallen, gelten spätestens mit dem Tag der Anmeldung des Umwandlungsbeschlusses zur Eintragung in das Firmenbuch im Rahmen der betreffenden Einkunftsart nach § 19 des Einkommensteuergesetzes 1988 als vereinnahmt oder verausgabt.
-(6) Mit dem Tag der Anmeldung des Umwandlungsbeschlusses zur Eintragung in das Firmenbuch gilt das Gewinnkapital der übertragenden Körperschaft als offen an die Rechtsnachfolger ausgeschüttet. Gewinnkapital ist der Unterschiedsbetrag zwischen dem Umwandlungskapital im Sinne des § 8 Abs. 5 und den vorhandenen Einlagen im Sinne des § 4 Abs. 12 des Einkommensteuergesetzes 1988 zum Umwandlungsstichtag. Wurde im Zuge von Umgründungen innerhalb von zehn Jahren vor dem Umwandlungsstichtag Vermögen mit negativem Buchwert übernommen, erhöht sich das Gewinnkapital um diesen Betrag, soweit er nicht im Rahmen des § 18 Abs. 2 als ausgeschüttet gilt. Der Tag der Anmeldung des Umwandlungsbeschlusses zur Eintragung in das Firmenbuch gilt als Tag des Zufließens im Sinne des § 95 Abs. 3 Z 1 des Einkommensteuergesetzes 1988.
-(7) (Anm.: aufgehoben durch BGBl. I Nr. 112/2012)
+(6) Mit dem Tag der Anmeldung des Umwandlungsbeschlusses zur Eintragung in das Firmenbuch gilt das Gewinnkapital der übertragenden Körperschaft als offen an die Rechtsnachfolger ausgeschüttet. Gewinnkapital ist der Unterschiedsbetrag zwischen dem Umwandlungskapital im Sinne des § 8 Abs. 5 und dem Stand der Einlagen im Sinne des § 4 Abs. 12 Z 2 lit. b des Einkommensteuergesetzes 1988 zum Umwandlungsstichtag. Wurde im Zuge von Umgründungen innerhalb von zehn Jahren vor dem Umwandlungsstichtag Vermögen mit negativem Buchwert übernommen, erhöht sich das Gewinnkapital um diesen Betrag, soweit er nicht im Rahmen des § 18 Abs. 2 als ausgeschüttet gilt. Der Tag der Anmeldung des Umwandlungsbeschlusses zur Eintragung in das Firmenbuch gilt als Tag des Zufließens im Sinne des § 95 Abs. 3 Z 1 des Einkommensteuergesetzes 1988.
+(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 112/2012)
 (8) Mindeststeuern der übertragenden Körperschaft im Sinne des § 24 Abs. 4 des Körperschaftsteuergesetzes 1988, die bis zum Umwandlungsstichtag entstanden und noch nicht verrechnet sind, sind den Rechtsnachfolgern ab dem dem Umwandlungsstichtag folgenden Wirtschaftsjahr in jenem Ausmaß zuzurechnen, das sich aus der Höhe der Beteiligung an der umgewandelten Körperschaft im Zeitpunkt der Eintragung des Umwandlungsbeschlusses in das Firmenbuch ergibt. Dabei sind die Anteile abfindungsberechtigter Anteilsinhaber den Rechtsnachfolgern quotenmäßig zuzurechnen. § 24 Abs. 4 Z 4 des Körperschaftsteuergesetzes 1988 gilt für natürliche Personen als Rechtsnachfolger, wenn der Betrieb nach § 7 Abs. 1 am Ende des Jahres, für das die Anrechnung erfolgen soll, noch vorhanden ist; unabhängig von diesem Betriebserfordernis ist auf die Einkommensteuer, die auf Veräußerungsgewinne gemäß § 24 des Einkommensteuergesetzes 1988 dieses Betriebes entfällt, eine Anrechnung vorzunehmen. § 46 Abs. 2 des Einkommensteuergesetzes 1988 ist nicht anzuwenden.
 (9) Entfällt durch die Umwandlung die Befreiung von nach dem Umwandlungsstichtag angefallenen Kapitalerträgen gemäß § 94 Z 2 oder § 94 Z 5 des Einkommensteuergesetzes 1988, gilt Folgendes:
 - 1. Kapitalerträge im Sinne des § 94 Z 2 des Einkommensteuergesetzes 1988 gelten mit dem Tag der Anmeldung des Umwandlungsbeschlusses zur Eintragung in das Firmenbuch als zugeflossen.
@@ -181,14 +181,14 @@ erworben worden sind, sofern die Verluste nicht erst in Wirtschaftsjahren entsta
 - 3. § 4 Z 2 ist auf Verluste der übertragenden und der übernehmenden Körperschaft anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12055750","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 11","id":"NOR40173859","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Sonstige Rechtsfolgen der Umwandlung**
 § 11. (1) Die übertragende Körperschaft bleibt bis zu ihrem Erlöschen Arbeitgeber im Sinne des § 47 des Einkommensteuergesetzes 1988. Dies gilt auch für die Beurteilung von Tätigkeitsvergütungen als solche im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988.
 (2) Die Anteile abfindungsberechtigter Anteilsinhaber gelten am Tag der Eintragung des Umwandlungsbeschlusses in das Firmenbuch als veräußert.
 (3) Umwandlungen nach § 7 gelten nicht als steuerbare Umsätze im Sinne des Umsatzsteuergesetzes 1994; die Rechtsnachfolger treten für den Bereich der Umsatzsteuer unmittelbar in die Rechtsstellung der übertragenden Körperschaft ein.
 (4) Umwandlungen nach § 7 sind von den Kapitalverkehrsteuern befreit, wenn die übertragende Körperschaft am Tag der Anmeldung des Umwandlungsbeschlusses zur Eintragung in das Firmenbuch länger als zwei Jahre besteht.
-(5) Werden auf Grund einer Umwandlung nach § 7 Erwerbsvorgänge nach § 1 Abs. 1 oder 2 des Grunderwerbsteuergesetzes 1987 verwirklicht, so ist die Grunderwerbsteuer vom Zweifachen des Einheitswertes zu berechnen.
+(5) Werden auf Grund einer Umwandlung nach § 7 Erwerbsvorgänge nach § 1 des Grunderwerbsteuergesetzes 1987 verwirklicht, so ist die Grunderwerbsteuer gemäß § 4 in Verbindung mit § 7 des Grunderwerbsteuergesetzes 1987 zu berechnen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40143786","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
@@ -272,7 +272,7 @@ Der sich ergebende Betrag gilt mit Ablauf des Einbringungsstichtages als entnomm
 - 2. Kapitalanteile, bei denen am Einbringungsstichtag ein Besteuerungsrecht der Republik Österreich auf Grund einer Ausnahme von der unbeschränkten Körperschaftsteuerpflicht nicht besteht, sind mit dem höheren gemeinen Wert anzusetzen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40166753","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 18","id":"NOR40173860","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Die übernehmende Körperschaft**
 § 18. (1) Für die übernehmende Körperschaft gilt Folgendes:
@@ -300,7 +300,7 @@ abzuführen. Die Ausschüttungsfiktion nach dem ersten Satz entfällt, soweit An
 (5) Für zum Buchwert übernommene Grundstücke im Sinne des § 30 Abs. 1 des Einkommensteuergesetzes 1988 gilt Folgendes:
 - 1. Der Teilwert von Grund und Boden ist in Evidenz zu nehmen, wenn beim Rechtsvorgänger im Falle einer Veräußerung am Einbringungsstichtag § 30 Abs. 4 des Einkommensteuergesetzes 1988 auf den gesamten Grund und Boden anwendbar wäre. Bei späterer Veräußerung des Grund und Bodens ist wie folgt vorzugehen:
   - – Für Wertveränderungen bis zum Einbringungsstichtag kann § 30 Abs. 4 des Einkommensteuergesetzes 1988 angewendet werden, wobei an Stelle des Veräußerungserlöses der in Evidenz genommene Teilwert tritt.
-  - – Für Wertveränderungen nach dem Einbringungsstichtag tritt der in Evidenz genommene Teilwert an die Stelle des Buchwerts. Für einen Inflationsabschlag ist auf den Einbringungsstichtag abzustellen.
+  - – Für Wertveränderungen nach dem Einbringungsstichtag tritt der in Evidenz genommene Teilwert an die Stelle des Buchwerts.
 - 2. § 30 Abs. 4 des Einkommensteuergesetzes 1988 kann bei der übernehmenden Körperschaft insoweit angewendet werden, als beim Rechtsvorgänger im Falle einer Veräußerung am Einbringungsstichtag § 30 Abs. 4 des Einkommensteuergesetzes 1988 aufgrund eines Wechsels der Gewinnermittlungsart oder einer Einlage (§ 4 Abs. 3a Z 3 lit. c oder Z 4 des Einkommensteuergesetzes 1988) nur eingeschränkt anwendbar wäre.
 (6) Auf Buchgewinne und Buchverluste ist § 3 Abs. 2 und 3 anzuwenden.
 
@@ -350,19 +350,14 @@ abzuführen. Die Ausschüttungsfiktion nach dem ersten Satz entfällt, soweit An
 - 3. Die Bestimmung des § 4 Z 2 über den Mantelkauf ist zu beachten.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40043784","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 22","id":"NOR40173861","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Sonstige Rechtsfolgen der Einbringung**
 § 22. (1) Weichen die Beteiligungsverhältnisse nach der Einbringung von den Wertverhältnissen ab, ist § 6 Abs. 2 mit der Maßgabe anzuwenden, dass der Unterschiedsbetrag mit Beginn des dem Einbringungsstichtag folgenden Tages als unentgeltlich zugewendet gilt.
 (2) Entsteht auf Grund der Einbringung von Vermögen im Sinne des § 12 Abs. 2 durch einen Arbeitnehmer einer Körperschaft in diese als Gegenleistung eine wesentliche Beteiligung im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988, bleiben die Bezüge und Vorteile aus dem Dienstverhältnis abweichend von § 14 Abs. 2 bis zur Eintragung der Einbringung in das Firmenbuch, andernfalls bis zum Tag der Meldung im Sinne des § 13 Einkünfte aus nichtselbständiger Arbeit, soweit sie sich auf diese Zeit beziehen.
 (3) Einbringungen nach § 12 gelten nicht als steuerbare Umsätze im Sinne des Umsatzsteuergesetzes 1994; die übernehmende Körperschaft tritt für den Bereich der Umsatzsteuer unmittelbar in die Rechtsstellung des Einbringenden ein.
 (4) Einbringungen nach § 12 und dafür gewährte Gegenleistungen nach § 19 sind von den Kapitalverkehrsteuern und von den Gebühren nach § 33 TP 21 des Gebührengesetzes 1957 befreit, wenn das zu übertragende Vermögen am Tag des Abschlusses des Einbringungsvertrages länger als zwei Jahre als Vermögen des Einbringenden besteht.
-(5) Werden auf Grund einer Einbringung nach § 12 Erwerbsvorgänge nach § 1 Abs. 1 oder 2 des Grunderwerbsteuergesetzes 1987 verwirklicht, so ist die Grunderwerbsteuer vom Zweifachen des Einheitswertes zu berechnen (Anm. 1).
-(________________
-Anm. 1: Der Verfassungsgerichtshof hat mit Erkenntnis vom 4. Dezember 2019, G 156/2019-8 der Bundeskanzlerin zugestellt am 30. Dezember 2019, zu Recht erkannt:
-„I. Abs. 5 in der Fassung BGBl. I Nr. 71/2003 wird als verfassungswidrig aufgehoben.
-II. Frühere gesetzliche Bestimmungen treten nicht wieder in Kraft.“
-Vgl. BGBl. I Nr. 1/2020, kundgemacht am 2.1.2020.)
+(5) Werden auf Grund einer Einbringung nach § 12 Erwerbsvorgänge nach § 1 des Grunderwerbsteuergesetzes 1987 verwirklicht, so ist die Grunderwerbsteuer gemäß § 4 in Verbindung mit § 7 des Grunderwerbsteuergesetzes 1987 zu berechnen.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40072175","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
@@ -388,7 +383,7 @@ Vgl. BGBl. I Nr. 1/2020, kundgemacht am 2.1.2020.)
 (3) Grund und Boden, auf den im Falle einer Veräußerung am Zusammenschlussstichtag § 30 Abs. 4 des Einkommensteuergesetzes 1988 ganz oder eingeschränkt anwendbar wäre, kann zur Gänze mit den nach § 6 Z 14 des Einkommensteuergesetzes 1988 maßgebenden Werten angesetzt werden. Dies ist im Zusammenschlussvertrag festzuhalten. Dies gilt auch für nicht zum Betriebsvermögen gehörenden Grund und Boden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40166755","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 25","id":"NOR40173862","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Die übernehmende Personengesellschaft**
 § 25. (1) Für die übernehmende Personengesellschaft gilt Folgendes:
@@ -405,12 +400,12 @@ Vgl. BGBl. I Nr. 1/2020, kundgemacht am 2.1.2020.)
 (5) Für zum Buchwert übernommene Grundstücke im Sinne des § 30 Abs. 1 des Einkommensteuergesetzes 1988 gilt Folgendes:
 - 1. Der Teilwert von Grund und Boden ist in Evidenz zu nehmen, wenn im Falle einer Veräußerung am Zusammenschlussstichtag § 30 Abs. 4 des Einkommensteuergesetzes 1988 beim Übertragenden auf den gesamten Grund und Boden anwendbar wäre. Bei späterer Veräußerung des Grund und Bodens ist wie folgt vorzugehen:
   - – Für Wertveränderungen bis zum Zusammenschlussstichtag kann § 30 Abs. 4 des Einkommensteuergesetzes 1988 beim Übertragenden angewendet werden, wobei an Stelle des Veräußerungserlöses der in Evidenz genommene Teilwert tritt.
-  - – Für Wertveränderungen nach dem Zusammenschlussstichtag kann § 30 Abs. 4 des Einkommensteuergesetzes 1988 beim Übertragenden insoweit angewendet werden, als diesem der Grund und Boden weiterhin zuzurechnen ist. Darüber hinaus ist § 30 Abs. 4 des Einkommensteuergesetzes 1988 nicht anwendbar. Für einen Inflationsabschlag ist auf den Zusammenschlussstichtag abzustellen.
+  - – Für Wertveränderungen nach dem Zusammenschlussstichtag kann § 30 Abs. 4 des Einkommensteuergesetzes 1988 beim Übertragenden insoweit angewendet werden, als diesem der Grund und Boden weiterhin zuzurechnen ist. Darüber hinaus ist § 30 Abs. 4 des Einkommensteuergesetzes 1988 nicht anwendbar.
 - 2. § 30 Abs. 4 des Einkommensteuergesetzes 1988 kann insoweit beim Übertragenden angewendet werden, als bei diesem im Falle einer Veräußerung am Zusammenschlussstichtag § 30 Abs. 4 des Einkommensteuergesetzes 1988 aufgrund eines Wechsels der Gewinnermittlungsart oder einer Einlage (§ 4 Abs. 3a Z 3 lit. c oder Z 4 des Einkommensteuergesetzes 1988) nur eingeschränkt anwendbar wäre.
 Dies gilt sinngemäß für nicht zum Betriebsvermögen gehörende Grundstücke, soweit auf diese § 6 Z 5 des Einkommensteuergesetzes 1988 angewendet wird.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40062023","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 26","id":"NOR40173863","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Sonstige Rechtsfolgen des Zusammenschlusses**
 § 26. (1) Es sind anzuwenden:
@@ -418,7 +413,7 @@ Dies gilt sinngemäß für nicht zum Betriebsvermögen gehörende Grundstücke, 
 - 2. § 22 Abs. 3 hinsichtlich der Umsatzsteuer.
 (2) Nimmt ein Arbeitnehmer des zu übertragenden Betriebes am Zusammenschluß teil, bleiben die Bezüge und Vorteile aus diesem Dienstverhältnis abweichend von § 14 Abs. 2 bis zur Eintragung des Zusammenschlusses in das Firmenbuch, andernfalls bis zum Tag der Meldung im Sinne des § 24 Abs. 1 Einkünfte aus nichtselbständiger Arbeit, soweit sie sich auf diese Zeit beziehen.
 (3) Zusammenschlüsse nach § 23 sind hinsichtlich des übertragenen Vermögens (§ 23 Abs. 2) von den Kapitalverkehrsteuern und von den Gebühren nach § 33 TP 21 des Gebührengesetzes 1957 befreit, wenn das zu übertragene Vermögen am Tag des Abschlusses des Zusammenschlußvertrages länger als zwei Jahre als Vermögen des Übertragenden besteht.
-(4) Werden auf Grund eines Zusammenschlusses nach § 23 Erwerbsvorgänge nach § 1 Abs. 1 oder 2 des Grunderwerbsteuergesetzes 1987 verwirklicht, so ist die Grunderwerbsteuer vom Zweifachen des Einheitswertes zu berechnen.
+(4) Werden auf Grund eines Zusammenschlusses nach § 23 Erwerbsvorgänge nach § 1 des Grunderwerbsteuergesetzes 1987 verwirklicht, so ist die Grunderwerbsteuer gemäß § 4 in Verbindung mit § 7 des Grunderwerbsteuergesetzes 1987 zu berechnen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40118920","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
@@ -441,19 +436,19 @@ Dies gilt sinngemäß für nicht zum Betriebsvermögen gehörende Grundstücke, 
 § 28. Hinsichtlich des Teilungsstichtages, der Behandlung der zu teilenden Personengesellschaft und der zum Zweck der Darstellung des Vermögens erstellten Teilungsbilanz sind die §§ 13 bis 15 anzuwenden. § 13 Abs. 1 ist mit der Maßgabe anzuwenden, daß sich die Firmenbuchzuständigkeit auf die teilungsbedingte Löschung einer eingetragenen Personengesellschaft und das teilungsbedingte Ausscheiden eines Gesellschafters aus einer solchen bezieht und die Meldung bei dem für die Feststellung der Einkünfte der zu teilenden Personengesellschaft zuständigen Finanzamt zu erfolgen hat.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40166756","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 29","id":"NOR40173864","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Bewertung des Betriebsvermögens in der Teilungsbilanz**
 § 29. (1) Für der Bewertung des Betriebsvermögens in der Teilungsbilanz gilt Folgendes:
 - 1. Es sind § 14 Abs. 1 und § 16 Abs. 5 anzuwenden.
 - 2. Die Teilung zu Buchwerten (Buchwertteilung) ist nur zulässig, wenn für die weitere Gewinnermittlung Vorsorge getroffen wird, daß es bei den an der Teilung beteiligten Steuerpflichtigen durch den Vorgang der Teilung zu keiner endgültigen Verschiebung der Steuerbelastung kommt. Die dafür bei den Nachfolgeunternehmern eingestellten Ausgleichsposten sind ab dem dem Teilungsstichtag folgenden Wirtschaftsjahr gleichmäßig verteilt auf fünfzehn Wirtschaftsjahre abzusetzen oder aufzulösen. § 24 Abs. 2 letzter Satz ist anzuwenden.
-- 2a. Für Wirtschaftsgüter, auf deren Erträge bzw. Wertsteigerungen der besondere Steuersatz gemäß § 27a Abs. 1 oder § 30a Abs. 1 des Einkommensteuergesetzes 1988 anwendbar ist, ist ein gesonderter Ausgleichsposten im Sinne der Z 2 zu bilden. Dieser ist zum besonderen Steuersatz gemäß § 27a Abs. 1 oder § 30a Abs. 1 des Einkommensteuergesetzes 1988 aufzulösen oder unter sinngemäßer Anwendung von § 6 Z 2 lit. c und d des Einkommensteuergesetzes 1988 abzusetzen. Abweichend davon kann, wenn am Teilungsstichtag § 30 Abs. 4 des Einkommensteuergesetzes 1988 ganz oder eingeschränkt anwendbar wäre, Grund und Boden zur Gänze mit den nach § 6 Z 14 des Einkommensteuergesetzes 1988 maßgebenden Werten angesetzt werden. Dies ist im Teilungsvertrag festzuhalten.
+- 2a. Für Wirtschaftsgüter, auf deren Erträge bzw. Wertsteigerungen ein besonderer Steuersatz gemäß § 27a Abs. 1 oder der besondere Steuersatz gemäß § 30a Abs. 1 des Einkommensteuergesetzes 1988 anwendbar ist, sind gesonderte Ausgleichsposten im Sinne der Z 2 zu bilden. Diese sind zum jeweiligen besonderen Steuersatz gemäß § 27a Abs. 1 oder § 30a Abs. 1 des Einkommensteuergesetzes 1988 aufzulösen oder jeweils unter sinngemäßer Anwendung von § 6 Z 2 lit. c oder d des Einkommensteuergesetzes 1988 abzusetzen. Abweichend davon kann, wenn am Teilungsstichtag § 30 Abs. 4 des Einkommensteuergesetzes 1988 ganz oder eingeschränkt anwendbar wäre, Grund und Boden zur Gänze mit den nach § 6 Z 14 des Einkommensteuergesetzes 1988 maßgebenden Werten angesetzt werden. Dies ist im Teilungsvertrag festzuhalten.
 - 3. Soweit im Rahmen der Realteilung auf einen ausländischen Nachfolgeunternehmer das Besteuerungsrecht der Republik Österreich hinsichtlich des Vermögens eingeschränkt wird, ist § 1 Abs. 2 sinngemäß anzuwenden.
 - 4. Für den Fall der Übertragung von ausländischen Betrieben, Teilbetrieben und Anteilen an ausländischen Mitunternehmerschaften in Personengesellschaften ist § 16 Abs. 3 mit der Maßgabe anzuwenden, dass an die Stelle des gemeinen Wertes die höheren Teilwerte einschließlich selbstgeschaffener unkörperlicher Wirtschaftsgüter treten.
 (2) Sind im Hinblick auf die Wertverhältnisse des übertragenen Vermögens Ausgleichszahlungen erforderlich, dürfen sie ein Drittel des Wertes des empfangenen Vermögens des Zahlungsempfängers nicht übersteigen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40166757","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 30","id":"NOR40173865","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Der Nachfolgeunternehmer**
 § 30. (1) Für den Nachfolgeunternehmer gilt Folgendes:
@@ -468,17 +463,17 @@ Dies gilt sinngemäß für nicht zum Betriebsvermögen gehörende Grundstücke, 
 - 2. Geht durch die Realteilung die Eigenschaft einer Beteiligung als internationale Schachtelbeteiligung unter, gilt, soweit für sie keine Option zugunsten der Steuerwirksamkeit erklärt worden ist, der höhere Teilwert zum Teilungsstichtag, abzüglich auf Grund einer Umgründung nach diesem Bundesgesetz von § 10 Abs. 3 erster Satz des Körperschaftsteuergesetzes 1988 ausgenommener Beträge, als Buchwert.
 (4) Soweit im Fall der Veräußerung eines Grundstücks im Sinne des § 30 Abs. 1 des Einkommensteuergesetzes 1988 am Teilungsstichtag § 30 Abs. 4 des Einkommensteuergesetzes 1988 anwendbar wäre, kann dies bei der Bildung der Ausgleichposten (§ 29 Abs. 1 Z 2a) einheitlich berücksichtigt werden. Bei späterer Veräußerung des Grundstücks ist wie folgt vorzugehen:
 - – Für Wertveränderungen bis zum Teilungsstichtag ist § 30 Abs. 4 des Einkommensteuergesetzes 1988 anzuwenden, soweit dies bei der Bildung der Ausgleichposten berücksichtigt wurde.
-- – Für Wertveränderungen nach dem Teilungsstichtag kann § 30 Abs. 4 des Einkommensteuergesetzes 1988 bei dem das Grundstück übernehmenden Nachfolgeunternehmer insoweit weiter angewendet werden, als ihm das Grundstück schon vor dem Teilungsstichtag zuzurechnen war; bei der Übertragung einer Mehrzahl von Grundstücken ist dabei eine verkehrswertmäßige Betrachtung anzuwenden. Darüber hinaus ist § 30 Abs. 4 des Einkommensteuergesetzes 1988 nicht anwendbar. Für einen Inflationsabschlag ist auf den Teilungsstichtag abzustellen.
+- – Für Wertveränderungen nach dem Teilungsstichtag kann § 30 Abs. 4 des Einkommensteuergesetzes 1988 bei dem das Grundstück übernehmenden Nachfolgeunternehmer insoweit weiter angewendet werden, als ihm das Grundstück schon vor dem Teilungsstichtag zuzurechnen war; bei der Übertragung einer Mehrzahl von Grundstücken ist dabei eine verkehrswertmäßige Betrachtung anzuwenden. Darüber hinaus ist § 30 Abs. 4 des Einkommensteuergesetzes 1988 nicht anwendbar.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40062026","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 31","id":"NOR40173866","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Sonstige Rechtsfolgen der Realteilung**
 § 31. (1) Es sind anzuwenden:
 - 1. § 6 Abs. 2 hinsichtlich einer im Zuge der Teilung auftretenden Verschiebung im Verhältnis der zuzurechnenden Werte mit der Maßgabe, dass der Unterschiedsbetrag mit Beginn des dem Teilungsstichtag folgenden Tages als unentgeltlich zugewendet gilt.
 - 2. § 22 Abs. 3 hinsichtlich der Umsatzsteuer.
 (2) Realteilungen nach § 27 sind von den Kapitalverkehrsteuern und von den Gebühren nach § 33 TP 21 des Gebührengesetzes 1957 befreit, wenn das zu teilende Vermögen am Tag des Abschlusses des Teilungsvertrages länger als zwei Jahre als Vermögen der zu teilenden Personengesellschaft besteht.
-(3) Werden auf Grund einer Realteilung nach § 27 Erwerbsvorgänge nach § 1 Abs. 1 oder 2 des Grunderwerbsteuergesetzes 1987 verwirklicht, so ist die Grunderwerbsteuer vom Zweifachen des Einheitswertes zu berechnen, sofern diese Grundstücke nicht innerhalb der letzten drei Jahre Gegenstand eines nach diesem Bundesgesetz begünstigten Erwerbsvorganges waren.
+(3) Werden auf Grund einer Realteilung nach § 27 Erwerbsvorgänge nach § 1 des Grunderwerbsteuergesetzes 1987 verwirklicht, so ist die Grunderwerbsteuer gemäß § 4 in Verbindung mit § 7 des Grunderwerbsteuergesetzes 1987 zu berechnen, sofern diese Grundstücke nicht innerhalb der letzten drei Jahre Gegenstand eines nach diesem Bundesgesetz begünstigten Erwerbsvorganges waren.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40043797","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -558,7 +553,7 @@ in der Zeit zwischen dem Spaltungsstichtag und dem Tag des Spaltungsbeschlusses.
 (4) Zuzahlungen von Anteilsinhabern sind nicht wesentlich, wenn sie ein Drittel des gemeinen Wertes der in Anteilen empfangenen Gegenleistung des Zahlungsempfängers nicht übersteigen. Abweichend von Abs. 2 gilt in diesem Fall die Zahlung beim Empfänger als Veräußerungsentgelt und beim Leistenden als Anschaffung.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12055773","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 38","id":"NOR40173867","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Sonstige Rechtsfolgen der Spaltung**
 § 38. (1) Die spaltende Körperschaft bleibt bis zur Eintragung der Spaltung in das Firmenbuch Arbeitgeber im Sinne des § 47 des Einkommensteuergesetzes 1988. Dies gilt auch für die Beurteilung von Tätigkeitsvergütungen als solche im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988.
@@ -568,7 +563,7 @@ in der Zeit zwischen dem Spaltungsstichtag und dem Tag des Spaltungsbeschlusses.
 (5) Spaltungen nach § 32 sind von den Kapitalverkehrsteuern befreit, wenn
 - – bei Aufspaltungen die spaltende Körperschaft am Tag der Anmeldung der Spaltung zur Eintragung in das Firmenbuch länger als zwei Jahre besteht und
 - – bei Abspaltungen das zu übertragende Vermögen am Tag der Anmeldung der Spaltung zur Eintragung in das Firmenbuch länger als zwei Jahre als Vermögen der spaltenden Körperschaft besteht.
-(6) Werden auf Grund einer Spaltung im Sinne des § 32 Erwerbsvorgänge nach § 1 Abs. 1 oder 2 des Grunderwerbsteuergesetzes 1987 verwirklicht, ist die Grunderwerbsteuer vom Zweifachen des Einheitswertes zu berechnen.
+(6) Werden auf Grund einer Spaltung im Sinne des § 32 Erwerbsvorgänge nach § 1 des Grunderwerbsteuergesetzes 1987 verwirklicht, so ist die Grunderwerbsteuer gemäß § 4 in Verbindung mit § 7 des Grunderwerbsteuergesetzes 1987 zu berechnen.
 
 ## § 38a
 <!-- {"label":"§ 38a","id":"NOR40143794","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
@@ -713,7 +708,7 @@ Das Umgründungssteuergesetz, BGBl. Nr. 699/1991, zuletzt geändert durch das Bu
 - 3. Der 3. Teil Z 4 lit. a tritt mit 31. Dezember 2000 außer Kraft. Der nach Abzug der auf die Jahre bis einschließlich 2000 entfallenden Fünfzehntel verbleibende Restbetrag eines Firmenwertes auf Grund einer Umgründung auf einen Stichtag vor dem 1. Jänner 1996 kann vom anspruchsberechtigten Steuerpflichtigen in den nach dem 31. Dezember 2000 endenden Wirtschaftsjahren mit je einem Dreißigstel des Firmenwertes geltend gemacht werden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40168824","since":"2015-02-21","amended_by":"BGBl. I Nr. 34/2015"} -->
+<!-- {"label":"Anl. 1","id":"NOR40173868","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **3. TEIL**
 **ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN**
@@ -766,6 +761,7 @@ Die Art. I, III und V bis VII des Strukturverbesserungsgesetzes, BGBl. Nr. 69/19
   - a) § 3 Abs. 1 Z 2 zweiter Teilstrich, § 9 Abs. 1 Z 3 zweiter Teilstrich, § 18 Abs. 1 Z 3 zweiter Teilstrich, § 24 Abs. 3, § 25 Abs. 5, § 29 Abs. 1 Z 2a und § 30 Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2014, sind erstmals auf Umgründungen anzuwenden, die nach dem Tag der Kundmachung dieses Bundesgesetzes im BGBl. I Nr. 105/2014 beschlossen oder vertraglich unterfertigt werden.
   - b) § 3 Abs. 1 Z 2 zweiter Teilstrich, § 9 Abs. 1 Z 3 zweiter Teilstrich und § 18 Abs. 1 Z 3 zweiter Teilstrich sind sinngemäß anzuwenden, wenn eine Beteiligung übernommen wird, an der das Besteuerungsrecht der Republik Österreich aufgrund einer Umgründung mit einem Stichtag vor dem 8. Oktober 2004 oder der Verlegung eines Betriebes vor dem 1. Jänner 2005 eingeschränkt worden ist. Dies gilt für Umgründungen, die nach dem Tag der Kundmachung dieses Bundesgesetzes im BGBl. I Nr. 105/2014 beschlossen oder vertraglich unterfertigt werden.
 - 28. § 1 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
+- 29. § 6 Abs. 6, § 11 Abs. 5, § 18 Abs. 5 Z 1, § 22 Abs. 5, § 25 Abs. 5 Z 1, § 26 Abs. 4, § 30 Abs. 4, § 31 Abs. 3 und § 38 Abs. 6, jeweils in der Fassung BGBl. I Nr. 118/2015 sind erstmals auf Umgründungen mit einem Stichtag nach dem 31. Dezember 2015 anzuwenden.
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR12051018","since":"1991-12-31"} -->
