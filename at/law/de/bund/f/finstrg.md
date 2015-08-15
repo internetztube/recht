@@ -991,16 +991,15 @@ Die Anwendung gelinderer Mittel ist aufzuheben, sobald ihre Voraussetzungen nich
 § 97. Die den Organen der Zollämter zur Ausübung ihres Dienstes in den Zollvorschriften eingeräumten Befugnisse bleiben unberührt.
 
 ## Art. 1 § 98
-<!-- {"label":"Art. 1 § 98","id":"NOR40099543","since":"2008-06-27","amended_by":"BGBl. I Nr. 85/2008"} -->
+<!-- {"label":"Art. 1 § 98","id":"NOR40173958","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
 
-**V. Hauptstück.**
-**Beweise und deren Durchführung.**
-**A. Beweismittel.**
-**1. Allgemeines.**
+**V. Hauptstück. Beweise und deren Durchführung.**
+**A. Beweismittel. 1. Allgemeines.**
 § 98. (1) Als Beweismittel im Finanzstrafverfahren kommt unbeschadet des Abs. 4 alles in Betracht, was zur Feststellung des maßgebenden Sachverhalts geeignet und nach der Lage des einzelnen Falles zweckdienlich ist.
 (2) Tatsachen, die bei der Behörde offenkundig sind und solche, für deren Vorhandensein das Gesetz eine Vermutung aufstellt, bedürfen keines Beweises.
 (3) Die Finanzstrafbehörde hat unter sorgfältiger Berücksichtigung der Ergebnisse des Verfahrens nach freier Überzeugung zu beurteilen, ob eine Tatsache erwiesen ist oder nicht; bleiben Zweifel bestehen, so darf die Tatsache nicht zum Nachteil des Beschuldigten oder der Nebenbeteiligten als erwiesen angenommen werden.
 (4) Beweismittel, die unter Verletzung der Bestimmungen des § 84 Abs. 4 erster und letzter Satz, des § 89 Abs. 3, 4, 8 oder 9, des § 103 lit. a bis c oder des § 106 Abs. 2 gewonnen wurden, dürfen zur Fällung des Erkenntnisses (der Strafverfügung) zum Nachteil des Beschuldigten oder der Nebenbeteiligten nicht herangezogen werden.
+(5) Die Kriminalpolizei, Staatsanwaltschaften und Gerichte sind unter den Bedingungen des § 76 Abs. 4 erster und zweiter Satz StPO ermächtigt, nach der StPO erlangte personenbezogene Daten, die für die Durchführung eines Finanzstrafverfahrens erforderlich sind, den Finanzstrafbehörden für Zwecke der Finanzstrafrechtspflege zu übermitteln.
 
 ## Art. 1 § 99
 <!-- {"label":"Art. 1 § 99","id":"NOR40166769","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
@@ -2292,7 +2291,7 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 - 6. § 34 Abs. 3 des Gebührengesetzes 1957, BGBl. Nr. 267.
 
 ## Art. 4 § 265
-<!-- {"label":"Art. 4 § 265","id":"NOR40163385","since":"2014-08-12","amended_by":"BGBl. I Nr. 65/2014"} -->
+<!-- {"label":"Art. 4 § 265","id":"NOR40173961","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 § 265. (1) Dieses Bundesgesetz tritt am 1. Jänner 1959, die Regelung der Abs. 3 und 6 jedoch am 30. Juni 1958 in Kraft.
 (1a) § 176 Abs. 4 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -2321,6 +2320,7 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 (1u) Die §§ 67 Abs. 2, 70 Abs. 1, 71a Abs. 1 (Anm.: richtig: Abs. 2) und 73 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2013 treten mit 1. Jänner 2014 in Kraft.
 (1v) Wurde eine Erklärung über die Bereitschaft zur Erbringung von gemeinnützigen Leistungen vor Inkrafttreten des § 179 Abs. 3 FinStrG in der Fassung BGBl. I Nr. 155/2013 gegenüber der Finanzstrafbehörde abgegeben, so beginnt die Monatsfrist gemäß § 3a Abs. 2 StVG zur Erreichung eines Einvernehmens mit einer geeigneten Einrichtung erst ab der Kontaktaufnahme mit einem Vermittler gemäß § 3a Abs. 1 StVG, spätestens jedoch mit Inkrafttreten dieses Bundesgesetzes zu laufen.
 (1w) § 29 Abs. 3 und 6 treten mit 1. Oktober 2014 in Kraft. § 29 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2014 ist auf Selbstanzeigen, die nach dem 30. September 2014 erstattet werden, anzuwenden.
+(1x) Die §§ 8 Abs. 3, 9, 34, 36, 39 Abs. 1 lit. b und c, 51 Abs. 1 lit. c, f und g, 51a, 58, 74a, 74b, 83 Abs. 2, 99 Abs. 3a bis 6 und 120 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 treten mit 1. Jänner 2016 in Kraft. § 98 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (2) Das Bundesministerium für Finanzen kann die zur Vollziehung diese Bundesgesetzes erforderlichen Verordnungen schon vor den im Abs. 1 genannten Zeitpunkten erlassen. Solche Verordnungen treten jedoch frühestens mit dem gemäß Abs. 1 in Betracht kommenden Wirksamkeitsbeginn ihrer gesetzlichen Grundlage in Kraft.
 (3) Im Art. I des Bundesgesetzes vom 17. Dezember 1957, BGBl. Nr. 286, betreffend die Verlängerung der Geltungsdauer des Bundesgesetzes, womit der Dritte Teil der Abgabenordnung abgeändert und das gerichtliche Steuerstrafverfahren geregelt wird, treten an die Stelle der Worte „30. Juni 1958“ die Worte „31. Dezember 1958“.
 (Anm.: Abs. 4 wurde durch Art. 2 § 2 Abs. 2 Z 2, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
