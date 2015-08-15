@@ -37,7 +37,7 @@ Auf Rechtsträger gemäß Z 2 bis 4 ist dieses Bundesgesetz nur dann anzuwenden,
 - 9. ob es Wertpapierdienstleistungen oder Anlagetätigkeiten gemäß Art. 4 Abs. 1 Nr. 2 der Richtlinie 2014/65/EU erbringt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40175678","since":"2015-07-01","amended_by":"BGBl. I Nr. 127/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40175679","since":"2015-08-15","amended_by":"BGBl. I Nr. 127/2015"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes gelten folgende Begriffsbestimmungen:
@@ -1865,7 +1865,7 @@ wobei eine gattungsmäßige Bezeichnung jeweils ausreicht;
 (3) Ein Insolvenzverfahren über das Vermögen eines Instituts oder eines Unternehmens gemäß § 1 Abs. 1 Z 2 bis 4 lässt die erfolgte Anwendung eines Abwicklungsinstruments und die Ausübung von Abwicklungsbefugnissen und deren jeweilige Rechtswirkungen unberührt. Eine Anfechtung der Anwendung von Abwicklungsinstrumenten oder der Ausübung von Abwicklungsbefugnissen nach der IO oder der Anfechtungsordnung – AnfO, RGBl. Nr. 337/1914, ist ausgeschlossen.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40167068","since":"2015-01-01"} -->
+<!-- {"label":"§ 120","id":"NOR40174409","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
 
 **8. Hauptstück**
 **Geheimhaltung und Informationsaustausch**
@@ -1878,7 +1878,7 @@ wobei eine gattungsmäßige Bezeichnung jeweils ausreicht;
 - 5. dem gemäß diesem Bundesgesetz bestellten vorläufigen Verwalter und Abwicklungsverwalter;
 - 6. potenziellen Erwerbern, die von den zuständigen Behörden kontaktiert oder von den Abwicklungsbehörden angesprochen wurden, unabhängig davon, ob die Kontaktaufnahme in Vorbereitung der Anwendung des Instruments der Unternehmensveräußerung erfolgt ist, und unabhängig davon, ob die Kontaktaufnahme zu einem Erwerb geführt hat;
 - 7. Rechnungsprüfern, Wirtschaftsprüfern, Rechtsberatern, sonstigen professionellen Berater, Bewertern und anderen von Abwicklungsbehörden, zuständigen Behörden, zuständigen Ministerien oder den unter Z 6 genannten potenziellen Erwerbern unmittelbar oder mittelbar hinzugezogenen Experten;
-- 8. Sicherungseinrichtungen gemäß § 93 Abs. 3 BWG;
+- 8. Sicherungseinrichtungen gemäß ESAEG;
 - 9. der Entschädigungseinrichtung gemäß § 75 WAG 2007;
 - 10. der für die Finanzierungsmechanismen im Rahmen der Abwicklung zuständige Stelle;
 - 11. anderen am Abwicklungsprozess beteiligte Behörden;
@@ -1968,12 +1968,12 @@ Eine Offenlegung gemäß diesem Absatz darf nur dann erfolgen, wenn zuvor eine B
 (3) Die Mittel aus dem Abwicklungsfinanzierungsmechanismus sind nicht direkt zu verwenden, um die Verluste eines Instituts oder eines Unternehmens gemäß § 1 Abs. 1 Z 2 bis 4 auszugleichen oder um ein solches Institut oder Unternehmen zu rekapitalisieren. Führt die Verwendung der Mittel aus dem Abwicklungsfinanzierungsmechanismus für die in Abs. 1 genannten Maßnahmen indirekt dazu, dass Teile der Verluste eines Instituts oder eines Unternehmens gemäß § 1 Abs. 1 Z 2 bis 4 auf den Abwicklungsfinanzierungsmechanismus abgewälzt werden, so gelten die Grundsätze für die Inanspruchnahme des Abwicklungsfinanzierungsmechanismus gemäß § 87.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40167073","since":"2015-01-01"} -->
+<!-- {"label":"§ 125","id":"NOR40174410","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
 
 **Zielausstattung des Abwicklungsfinanzierungsmechanismus**
 § 125. (1) Die Institute haben in dem Ausmaß Beiträge zu leisten und die Abwicklungsbehörde hat dafür Sorge zu tragen, dass die im Rahmen des Abwicklungsfinanzierungsmechanismus verfügbaren Mittel bis zum 31. Dezember 2015 zumindest 0,1 vH der gesicherten Einlagen aller in Österreich zugelassenen Institute entsprechen. Bis zum 31. Dezember 2024 haben die im Rahmen des Abwicklungsfinanzierungsmechanismus verfügbaren Mittel zumindest 1 vH der gesicherten Einlagen aller in Österreich zugelassenen Institute zu entsprechen.
 (2) In der Aufbauphase gemäß Abs. 1 hat die Abwicklungsbehörde die gemäß § 126 eingehobenen Beiträge zeitlich so gleichmäßig wie möglich, aber unter entsprechender Berücksichtigung der Konjunkturphase und etwaiger Auswirkungen prozyklischer Beiträge auf die Finanzlage der beitragenden Institute zu staffeln, bis die Zielausstattung erreicht ist.
-(3) Hat der Abwicklungsfinanzierungsmechanismus insgesamt Auszahlungen von mehr als 0,5 vH der gemäß der Richtlinie 2014/49/EU abgesicherten Einlagen aller in Österreich zugelassenen Institute vorgenommen, so kann die Aufbauphase um höchstens vier Jahre verlängert werden.
+(3) Hat der Abwicklungsfinanzierungsmechanismus insgesamt Auszahlungen von mehr als 0,5 vH der Summe der gesicherten Einlagen aller in Österreich zugelassenen Institute vorgenommen, so kann die Aufbauphase um höchstens vier Jahre verlängert werden.
 (4) Liegt nach der in Abs. 1 genannten Aufbauphase der Betrag der verfügbaren Mittel unter der Zielausstattung, so hat die Abwicklungsbehörde im Einklang mit § 126 erneut reguläre Beiträge einzuheben, bis die Zielausstattung erreicht ist. Nachdem die Zielausstattung das erste Mal erreicht wurde und daraufhin die verfügbaren Finanzmittel auf weniger als zwei Drittel der Zielausstattung reduziert wurden, sind diese Beiträge in einer Höhe festzulegen, die es ermöglicht, die Zielausstattung binnen sechs Jahren zu erreichen.
 (5) Der reguläre Beitrag ist unter Berücksichtigung der Konjunkturphase und der Auswirkungen festzulegen, die prozyklische Beiträge im Zusammenhang mit der Festlegung von Jahresbeiträgen im Rahmen des Abs. 4 haben könnten.
 
@@ -2054,11 +2054,11 @@ Eine Offenlegung gemäß diesem Absatz darf nur dann erfolgen, wenn zuvor eine B
 (8) Erträge oder sonstige Vorteile, die sich aus der Inanspruchnahme der Gruppenabwicklungsfinanzierungsmechanismen ergeben, sind von der Abwicklungsbehörde allen nationalen Abwicklungsfinanzierungsmechanismen entsprechend ihren gemäß Abs. 2 festgelegten Beiträgen zur Finanzierung der Abwicklung zuzuteilen.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40167079","since":"2015-01-01"} -->
+<!-- {"label":"§ 131","id":"NOR40174411","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
 
 **Rang der Einlagen in der Insolvenzrangfolge**
 § 131. (1) Folgende Forderungen haben im Konkursverfahren denselben Rang, der höher ist als der Rang von Forderungen von nicht abgesicherten und nicht bevorzugten Gläubigern:
-- 1. der Teil erstattungsfähiger Einlagen von natürlichen Personen, Kleinstunternehmen und kleinen und mittleren Unternehmen, der die in Art. 6 der Richtlinie 2014/49/EU festgelegte Deckungssumme überschreitet;
+- 1. der Teil erstattungsfähiger Einlagen von natürlichen Personen, Kleinstunternehmen und kleinen und mittleren Unternehmen, der die gedeckten Einlagen gemäß § 7 Abs. 1 Z 5 ESAEG überschreitet;
 - 2. Einlagen, die als erstattungsfähige Einlagen von natürlichen Personen, Kleinstunternehmen und kleinen und mittleren Unternehmen gelten würden, wenn sie nicht auf Zweigstellen von Instituten mit Sitz in der Union zurückgehen würden, die sich außerhalb der Union befinden.
 (2) Folgende Forderungen haben im Konkursverfahren denselben Rang, der höher als der Rang gemäß Abs. 1 ist:
 - 1. gesicherte Einlagen;
@@ -2067,7 +2067,7 @@ Eine Offenlegung gemäß diesem Absatz darf nur dann erfolgen, wenn zuvor eine B
 (4) Die Forderungsanmeldung braucht keine Angabe der Rangordnung zu enthalten.
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR40167080","since":"2015-01-01"} -->
+<!-- {"label":"§ 132","id":"NOR40174412","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
 
 **Inanspruchnahme von Einlagensicherungseinrichtungen im Rahmen einer Abwicklung**
 § 132. (1) Falls die Abwicklungsbehörde eine Abwicklungsmaßnahme ergreift und vorausgesetzt, dass durch diese Maßnahme sichergestellt ist, dass Einleger weiterhin auf ihre Einlagen zugreifen können, haftet die Einlagensicherungseinrichtung, der das Institut angehört, für Folgendes:
@@ -2079,8 +2079,8 @@ Eine Offenlegung gemäß diesem Absatz darf nur dann erfolgen, wenn zuvor eine B
 (5) Die Einlagensicherungseinrichtungen haben der Abwicklungsbehörde die für die Berechnung nach Abs. 1 erforderlichen Informationen zur Verfügung zu stellen.
 (6) Die Festlegung des Betrags, für den die Einlagensicherungseinrichtung gemäß Abs. 1 haftet, hat den in § 57 genannten Bedingungen zu entsprechen.
 (7) Der Beitrag aus der Einlagensicherungseinrichtung für den Zweck des Abs. 1 ist in Aktiva gemäß Z 1 der Anlage 2 zu § 43, Teil 1 BWG zu zahlen.
-(8) Werden erstattungsfähige Einlagen bei einem in Abwicklung befindlichen Institut an einen anderen Rechtsträger anhand des Instruments für die Unternehmensveräußerung oder des Instruments des Brückeninstituts übertragen, haben die Einleger keinen Anspruch gegenüber der Einlagensicherungseinrichtung gemäß den §§ 93 ff BWG in Bezug auf die Teile ihrer Einlagen bei dem in Abwicklung befindlichen Institut, die nicht übertragen werden, vorausgesetzt, dass die Höhe der übertragenen Mittel dem in Art. 6 der Richtlinie 2014/49/EU festgelegten Gesamtdeckungsniveau entspricht oder es übersteigt.
-(9) Die Haftung der Einlagensicherungseinrichtung geht jedenfalls nicht über den Betrag hinaus, der 50 vH seiner Zielausstattung gemäß Art. 10 der Richtlinie 2014/49/EU entspricht.
+(8) Werden erstattungsfähige Einlagen bei einem in Abwicklung befindlichen Institut an einen anderen Rechtsträger anhand des Instruments für die Unternehmensveräußerung oder des Instruments des Brückeninstituts übertragen, haben die Einleger keinen Anspruch gegenüber der Sicherungseinrichtung gemäß dem 2. Teil des ESAEG in Bezug auf die Teile ihrer Einlagen bei dem in Abwicklung befindlichen Institut, die nicht übertragen werden, vorausgesetzt, dass die Höhe der übertragenen Mittel der Erstattungssumme gemäß § 13 Abs. 1 ESAEG entspricht oder diese übersteigt.
+(9) Die Haftung der Sicherungseinrichtung geht jedenfalls nicht über den Betrag hinaus, der 0,4 vH der Summe der gesicherten Einlagen seiner Mitgliedsinstitute entspricht.
 
 ## § 133
 <!-- {"label":"§ 133","id":"NOR40167081","since":"2015-01-01"} -->
@@ -2515,13 +2515,14 @@ Das Vorliegen der Voraussetzung gemäß Z 1 bis 3 ist durch den Bankprüfer zu b
 § 167. Dieses Bundesgesetz tritt mit 1. Jänner 2015 in Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40166948","since":"2015-01-01"} -->
+<!-- {"label":"Art. 1","id":"NOR40174407","since":"2015-08-15"} -->
 
 **Artikel 1**
 **Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 117/2015, zu den §§ 2, 120, 125, 131 und 132, BGBl. I Nr. 98/2014)**
 Mit diesem Bundesgesetz werden
-- 1. die Richtlinie 2014/59/EU zur Festlegung eines Rahmens für die Sanierung und Abwicklung von Kreditinstituten und Wertpapierfirmen und zur Änderung der Richtlinie 82/891/EWG, der Richtlinien 2001/24/EG, 2002/47/EG, 2004/25/EG, 2005/56/EG, 2007/36/EG, 2011/35/EU, 2012/30/EU und 2013/36/EU sowie der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.6.2014 S. 190, und
-- 2. Artikel 92 der Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.6.2014 S. 349,
+- 1. die Richtlinie 2014/49/EU über Einlagensicherungssysteme, ABl. Nr. L 173 vom 12.06.2014 S. 149, zuletzt berichtigt durch ABl. Nr. L 309 vom 30.10.2014 S. 37, und
+- 2. die Richtlinie 97/9/EG über Systeme für die Entschädigung der Anleger, ABl. Nr. L 84 vom 26.03.1997 S. 22
 umgesetzt.
 
 ## Anl. 1
