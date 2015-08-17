@@ -655,11 +655,11 @@ Für Personen, die weder im Inland noch anderswo einen Wohnsitz oder einen gewö
 § 76a. Das Gericht, bei dem eine im § 76 Abs. 1 genannte Streitigkeit anhängig ist oder gleichzeitig anhängig gemacht wird, ist für die aus dem gegenseitigen Verhältnis der Ehegatten oder eingetragenen Partner entspringenden sonstigen Streitigkeiten einschließlich jener über den gesetzlichen Unterhalt (§ 49 Abs. 2 Z 2, 2b und 2d sowie Abs. 3) ausschließlich zuständig. Das gilt nicht, wenn die Verhandlung über die Scheidung, die Aufhebung, die Auflösung, die Nichtigerklärung oder das Bestehen oder Nichtbestehen in erster Instanz bereits geschlossen ist.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40046890","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
+<!-- {"label":"§ 77","id":"NOR40173203","since":"2015-08-17","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **Verlassenschaftsangelegenheiten.**
-§ 77. (1) Der Gerichtsstand für Klagen, durch die Ansprüche aus Vermächtnissen oder sonstigen Verfügungen auf den Todesfall geltend gemacht werden, sowie für Klagen der Verlassenschaftsgläubiger aus Ansprüchen gegen den Erblasser oder die Erben als solche bestimmt sich, solange die Verlassenschaft nicht rechtskräftig eingeantwortet wurde, nach dem Sitz des Gerichtes, bei dem das Verlassenschaftsverfahren anhängig ist.
-(2) Klagen auf Teilung der Erbschaft gehören vor das Gericht, bei dem die Verlassenschaftsabhandlung anhängig ist; dies gilt auch nach Rechtskraft der Einantwortung der Verlassenschaft.
+§ 77. (1) Der Gerichtsstand für Klagen, durch die Ansprüche aus Vermächtnissen oder sonstigen Verfügungen auf den Todesfall geltend gemacht werden, sowie für Klagen der Verlassenschaftsgläubiger aus Ansprüchen gegen den Verstorbenen oder die Erben als solche bestimmt sich, solange das Verlassenschaftsverfahren nicht rechtskräftig beendet wurde, nach dem Sitz des Gerichtes, bei dem das Verlassenschaftsverfahren anhängig ist.
+(2) Klagen auf Teilung der Erbschaft gehören vor das Gericht, bei dem die Verlassenschaftsabhandlung anhängig ist; dies gilt auch nach rechtskräftiger Beendigung des Verlassenschaftsverfahrens.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12020860","since":"1898-01-01"} -->
@@ -902,29 +902,24 @@ Die Vereinbarung muß urkundlich nachgewiesen werden; eine sonstige Voraussetzun
 § 104a. Soweit nicht anderes bestimmt ist, sind in Geschäften außer Streitsachen die Bezirksgerichte sachlich zuständig.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40046891","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
+<!-- {"label":"§ 105","id":"NOR40173204","since":"2015-08-17","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **Verlassenschaftsabhandlung.**
-§ 105. Die Verlassenschaftsverfahren (§§ 143 bis 185 AußStrG) gehören vor das Gericht, in dessen Sprengel der Verstorbene seinen allgemeinen Gerichtsstand in Streitsachen hatte. Lässt sich ein solcher im Inland nicht ermitteln oder ist er bei mehreren Gerichten begründet, so gehören sie vor das Gericht, in dessen Sprengel sich der größte Teil des im Inland gelegenen Vermögens des Verstorbenen befindet, sonst vor das Bezirksgericht Innere Stadt Wien.
+§ 105. (1) Die Verlassenschaftsverfahren (§§ 143 bis 185 AußStrG) gehören vor das Gericht, in dessen Sprengel der Verstorbene seinen allgemeinen Gerichtsstand in Streitsachen hatte. Lässt sich ein solcher im Inland nicht ermitteln oder ist er bei mehreren Gerichten begründet, so gehören sie vor das Gericht, in dessen Sprengel sich der größte Teil des im Inland gelegenen Vermögens des Verstorbenen befindet, sonst vor das Bezirksgericht Innere Stadt Wien.
+(2) Für die Anpassung nach Art. 31 EuErbVO ist jedes Gericht zuständig, in dessen Sprengel sich eine der Sachen befindet, an der das anzupassende Recht geltend gemacht wird.
+(3) Für einstweilige Maßnahmen und Maßnahmen zur Sicherung der Verlassenschaft im Sinn des Art. 19 EuErbVO ist das Gericht zuständig, in dessen Sprengel sich der Teil der Verlassenschaft befindet, den die Maßnahme betrifft.
+(4) Für die Entgegennahme einer Erklärung im Sinn des Art. 13 EuErbVO über ihre Annahme oder Ausschlagung der Erbschaft, eines Vermächtnisses oder ihres Pflichtteils oder einer Erklärung über die Begrenzung ihrer Haftung für Verbindlichkeiten der Verlassenschaft für Zwecke eines ausländischen Verlassenschaftsverfahrens ist das Gericht zuständig, in dessen Sprengel die Person, die die Erklärung abgibt, ihren gewöhnlichen Aufenthalt hat.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40046892","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
+<!-- {"label":"§ 106","id":"NOR40173205","since":"2015-08-17","amended_by":"BGBl. I Nr. 87/2015"} -->
 
-§ 106. (1) Die inländische Gerichtsbarkeit für die Abhandlung einer Verlassenschaft und für diese ersetzende Verfahren (§§ 153 ff AußStrG) ist gegeben
-- 1. über das im Inland gelegene unbewegliche Vermögen;
-- 2. über das im Inland gelegene bewegliche Vermögen, wenn
-  - a) der Verstorbene zuletzt österreichischer Staatsbürger war oder
-  - b) der Verstorbene seinen letzten gewöhnlichen Aufenthalt im Inland hatte oder
-  - c) die Durchsetzung aus dem Erbrecht, Pflichtteilsrecht oder einer letztwilligen Erklärung abgeleiteter Rechte im Ausland unmöglich ist;
-- 3. über das im Ausland gelegene bewegliche Vermögen, wenn der Verstorbene zuletzt österreichischer Staatsbürger war und
-  - a) seinen letzten gewöhnlichen Aufenthalt im Inland hatte oder
-  - b) die Durchsetzung aus dem Erbrecht, Pflichtteilsrecht oder einer letztwilligen Erklärung abgeleiteter Rechte im Ausland unmöglich ist.
-(2) Die inländische Gerichtsbarkeit nach Abs. 1 erstreckt sich auch auf eine Substitutionsabhandlung.
+§ 106. Die inländische Gerichtsbarkeit für die Abhandlung einer Verlassenschaft im Inland und für ein dieses ersetzendes Verfahren (§§ 153 ff. AußStrG) ist gegeben, soweit dies erforderlich ist, um einem internationalen Übereinkommen im Sinn des Art. 75 Abs. 1 EuErbVO zu entsprechen.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40046893","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
+<!-- {"label":"§ 107","id":"NOR40173206","since":"2015-08-17","amended_by":"BGBl. I Nr. 87/2015"} -->
 
-§ 107. Die inländische Gerichtsbarkeit für die Todesfallaufnahme, das Ausfolgungsverfahren und jeweils damit zusammenhängende Sicherungsmaßnahmen ist stets gegeben.
+**Einwände gegen die Authentizität einer öffentlichen Urkunde in Verlassenschaftssachen**
+§ 107. Zur Entscheidung über Einwände gegen die Authentizität einer öffentlichen Urkunde (Art. 59 Abs. 2 EuErbVO) ist das Gericht zuständig, in dessen Sprengel die Urkunde ausgestellt worden ist.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR40046894","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->

@@ -3738,9 +3738,12 @@ daß jede spätere Anordnung überhaupt, oder, wenn sie nicht mit einem bestimmt
 (2) Fehlen die Großelternpaare des einen Elternteiles des Erblassers, so sind zu der auf sie entfallenden Nachlaßhälfte die Großelternpaare des anderen Elternteiles in demselben Ausmaß wie zu der ihnen unmittelbar zufallenden Nachlaßhälfte berufen.
 
 ## § 750
-<!-- {"label":"§ 750","id":"NOR12018475","since":"1812-01-01"} -->
+<!-- {"label":"§ 750","id":"NOR40172968","since":"2015-08-17","amended_by":"BGBl. I Nr. 87/2015"} -->
 
-§ 750. Wenn jemand mit dem Erblasser von mehr als einer Seite verwandt ist; so genießt er von jeder Seite dasjenige Erbrecht, welches ihm, als einem Verwandten von dieser Seite ins besondere betrachtet, gebührt (§. 736).
+**(Anm.: Aneignung durch den Bund**
+tritt mit 1.1.2017 in Kraft)
+§ 750. (Anm.: Abs. 1 tritt mit 1.1.2017 in Kraft)
+(2) Soweit eine Verlassenschaft, die sich im Zeitpunkt des Todes des Verstorbenen in Österreich befindet, weder auf einen durch Verfügung von Todes wegen eingesetzten Erben oder Vermächtnisnehmer noch auf eine natürliche Person als gesetzlicher Erbe übergeht, hat der Bund das Recht, sie sich anzueignen, auch wenn sich die Erbfolge nicht nach österreichischem Recht richtet.
 
 ## § 751
 <!-- {"label":"§ 751","id":"NOR12018476","since":"1991-01-01","amended_by":"BGBl. Nr. 656/1989"} -->
