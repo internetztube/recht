@@ -226,27 +226,6 @@ language_status: "official"
 - 2. nach dem im Zeitpunkt der Auflösung gemeinsamen, mangels eines solchen nach dem davor letzten gemeinsamen Personalstatut der eingetragenen Partner, sofern es einer von ihnen beibehalten hat, wenn die Voraussetzungen für die Anwendung des in Z 1 bestimmten Rechts nicht vorliegen oder wenn die eingetragene Partnerschaft nach diesem Recht auf Grund der geltend gemachten Tatsachen nicht aufgelöst werden kann;
 - 3. sonst nach österreichischem Recht; dieses ist auch anzuwenden, wenn nach dem nach Z 2 maßgebenden Recht die eingetragene Partnerschaft auf Grund der geltend gemachten Tatsachen nicht aufgelöst werden kann.
 
-## § 28
-<!-- {"label":"§ 28","id":"NOR12031314","since":"1979-01-01"} -->
-
-**ABSCHNITT 4**
-**ERBRECHT**
-**Rechtsnachfolge von Todes wegen**
-§ 28. (1) Die Rechtsnachfolge von Todes wegen ist nach dem Personalstatut des Erblassers im Zeitpunkt seines Todes zu beurteilen.
-(2) Wird eine Verlassenschaftsabhandlung in Österreich durchgeführt, so sind der Erbschaftserwerb und die Haftung für Nachlaßschulden nach österreichischem Recht zu beurteilen.
-
-## § 29
-<!-- {"label":"§ 29","id":"NOR12031315","since":"1979-01-01"} -->
-
-§ 29. Ist der Nachlaß nach dem im § 28 Abs. 1 bezeichneten Recht erblos oder würde er einer Gebietskörperschaft als gesetzlichem Erben zukommen, so tritt an die Stelle dieses Rechtes das Recht jeweils des Staates, in dem sich Vermögen des Erblassers im Zeitpunkt seines Todes befindet.
-
-## § 30
-<!-- {"label":"§ 30","id":"NOR12031316","since":"1979-01-01"} -->
-
-**Gültigkeit einer Verfügung von Todes wegen**
-§ 30. (1) Die Testierfähigkeit und die sonstigen Erfordernisse für die Gültigkeit einer letztwilligen Verfügung, eines Erbvertrags oder eines Erbverzichtsvertrags sind nach dem Personalstatut des Erblassers im Zeitpunkt der Rechtshandlung zu beurteilen. Wäre danach die Gültigkeit nicht gegeben, wohl aber nach dem Personalstatut des Erblassers im Zeitpunkt seines Todes, so gilt dieses.
-(2) Für den Widerruf bzw. die Aufhebung dieser Rechtshandlungen gilt der Abs. 1 sinngemäß.
-
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12031317","since":"1979-01-01"} -->
 
