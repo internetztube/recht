@@ -112,25 +112,25 @@ language_status: "official"
 § 12a. Soweit in den §§ 13 und 14 innerhalb eines betragsmäßig umgrenzten Bemessungsgrundlagenrahmens eine Steigerung der Entlohnung in Abhängigkeit von einem angefangenen weiteren Eurobetrag angeordnet wird, tritt eine weitere Steigerung dann nicht mehr ein, wenn die sich rechnerisch ergebende letzte Steigerungsstufe dieses Rahmens weniger als 50 vH des Steigerungsbetrags ausmacht. In diesem Fall erhöht sich die letzte Bemessungsgrundlagenstufe um den jeweiligen Restbetrag.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40095057","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 13","id":"NOR40173196","since":"2015-08-17","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **Durchführung des Verlassenschaftsverfahrens**
-§ 13. (1) Für die Durchführung aller oder doch des größten Teils der zur Einantwortung, zur Feststellung der Erblosigkeit, zur Überlassung an Zahlungs statt an mehrere Gläubiger oder zur Ausfolgung des Nachlasses erforderlichen Amtshandlungen sowie für die Durchführung der Abhandlung gemäß § 183 Abs. 1 bis 3 AußStrG beträgt die Gebühr bei einer Bemessungsgrundlage
+§ 13. (1) Für die Durchführung aller oder doch des größten Teils der zur Einantwortung, zur Feststellung der Erblosigkeit, zur Überlassung an Zahlungs statt an mehrere Gläubiger oder zur Ausfolgung der Verlassenschaft erforderlichen Amtshandlungen sowie für die Durchführung der Abhandlung gemäß § 183 Abs. 1 bis 3 AußStrG beträgt die Gebühr bei einer Bemessungsgrundlage
 - 1. – vorbehaltlich des § 7 – bis einschließlich 70 Euro 10,90 Euro (Anm. 1),
 - 2. über 70 Euro bis einschließlich 110 Euro 16,40 Euro (Anm. 2),
 - 3. über 110 Euro bis einschließlich 150 Euro 21,80 Euro (Anm. 3),
 - 4. über 150 Euro bis einschließlich 1 090 Euro für je angefangene weitere 70 Euro um 8,20 Euro (Anm. 4) mehr,
 - 5. über 1 090 Euro bis einschließlich 2 180 Euro für je angefangene weitere 180 Euro um 14,20 Euro (Anm. 5) mehr,
-- 6. über 2 180 Euro bis einschließlich 4 360 Euro für je angefangene weitere 360 Euro um 21,80 (Anm.3) Euro mehr,
+- 6. über 2 180 Euro bis einschließlich 4 360 Euro für je angefangene weitere 360 Euro um 21,80 Euro (Anm. 3) mehr,
 - 7. über 4 360 Euro bis einschließlich 5 090 Euro um 29 Euro (Anm. 6) mehr,
 - 8. über 5 090 Euro bis einschließlich 5 810 Euro um 93,20 Euro (Anm. 7) und 36,20 Euro (Anm. 8) mehr,
-- 9. über 5 810 Euro bis einschließlich 7 270 Euro für je angefangene weitere 730 Euro um 36,20 Euro (Anm.8) mehr,
+- 9. über 5 810 Euro bis einschließlich 7 270 Euro für je angefangene weitere 730 Euro um 36,20 Euro (Anm. 8) mehr,
 - 10. über 7 270 Euro bis einschließlich 36 340 Euro für je angefangene weitere 1 820 Euro um 45,10 Euro (Anm. 9) mehr,
 - 11. über 36 340 Euro bis einschließlich 50 870 Euro für je angefangene weitere 3 630 Euro um 37,50 Euro (Anm. 10) mehr,
 - 12. über 50 870 Euro bis einschließlich 72 670 Euro für je angefangene weitere 3 630 Euro um 34,80 Euro (Anm. 11) mehr,
 - 13. über 72 670 Euro bis einschließlich 363 360 Euro für je angefangene weitere 7 270 Euro um 35,50 Euro (Anm. 12) mehr,
 - 14. über 363 360 Euro für je angefangene weitere 7 270 Euro um 36,20 Euro (Anm. 8) mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 3 633 640 Euro entspräche.
-(2) Betrifft jedoch die im Abs. 1 genannte Tätigkeit hauptsächlich Liegenschaften, die der Land- oder Forstwirtschaft gewidmet und überwiegend vom Erblasser selbst bewirtschaftet worden sind, so beträgt die Gebühr bei einer Bemessungsgrundlage
+(2) Betrifft jedoch die im Abs. 1 genannte Tätigkeit hauptsächlich Liegenschaften, die der Land- oder Forstwirtschaft gewidmet und überwiegend vom Verstorbenen selbst bewirtschaftet worden sind, so beträgt die Gebühr bei einer Bemessungsgrundlage
 - 1. – vorbehaltlich des § 7 – bis einschließlich 70 Euro 6,90 Euro (Anm. 13),
 - 2. über 70 Euro bis einschließlich 110 Euro 10,30 Euro (Anm. 14),
 - 3. über 110 Euro bis einschließlich 150 Euro 13,70 Euro (Anm. 15),
@@ -143,34 +143,54 @@ language_status: "official"
 (3) Die Gebühr erfasst alle Amtshandlungen nach Abs. 1 einschließlich der Todesfallaufnahme und der Erbteilung.
 (_____________
 Anm. 1: gemäß BGBl. II Nr. 217/2010 ab 1.8.2010: 13,10 Euro
+gemäß BGBl. II Nr. 133/2023 ab 1.5.2023: 17,10 Euro
 Anm. 2: ab 1.8.2010: 19,70 Euro
+ab 1.5.2023: 25,70 Euro
 Anm. 3: ab 1.8.2010: 26,20 Euro
+ab 1.5.2023: 34,10 Euro
 Anm. 4: ab 1.8.2010: 9,90 Euro
+ab 1.5.2023: 12,90 Euro
 Anm. 5: ab 1.8.2010: 17,10 Euro
+ab 1.5.2023: 22,30 Euro
 Anm. 6: ab 1.8.2010: 34,80 Euro
+ab 1.5.2023: 45,30 Euro
 Anm. 7: ab 1.8.2010: 111,90 Euro
+ab 1.5.2023: 145,50 Euro
 Anm. 8: ab 1.8.2010: 43,50 Euro
+ab 1.5.2023: 56,60 Euro
 Anm. 9: ab 1.8.2010: 54,20 Euro
+ab 1.5.2023: 70,50 Euro
 Anm. 10: ab 1.8.2010: 45 Euro
+ab 1.5.2023: 58,50 Euro
 Anm. 11: ab 1.8.2010: 41,80 Euro
+ab 1.5.2023: 54,40 Euro
 Anm. 12: ab 1.8.2010: 42,60 Euro
+ab 1.5.2023: 55,40 Euro
 Anm. 13: ab 1.8.2010: 8,30 Euro
+ab 1.5.2023: 10,80 Euro
 Anm. 14: ab 1.8.2010: 12,40 Euro
+ab 1.5.2023: 16,20 Euro
 Anm. 15: ab 1.8.2010: 16,50 Euro
+ab 1.5.2023: 21,50 Euro
 Anm. 16: ab 1.8.2010: 6,60 Euro
+ab 1.5.2023: 8,60 Euro
 Anm. 17: ab 1.8.2010: 20,30 Euro
+ab 1.5.2023: 26,40 Euro
 Anm. 18: ab 1.8.2010: 98,20 Euro
+ab 1.5.2023: 127,70 Euro
 Anm. 19: ab 1.8.2010: 122,80 Euro
-Anm. 20: ab 1.8.2010: 245,30 Euro)
+ab 1.5.2023: 159,70 Euro
+Anm. 20: ab 1.8.2010: 245,30 Euro
+ab 1.5.2023: 318,90 Euro)
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40095059","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 14","id":"NOR40173197","since":"2015-08-17","amended_by":"BGBl. I Nr. 87/2015"} -->
 
-Todesfallaufnahme
+**Todesfallaufnahme**
 § 14. (1) Für die Todesfallaufnahme allein beträgt die Gebühr bei einer Bemessungsgrundlage
 - 1. – vorbehaltlich des § 7 – bis einschließlich 360 Euro 1,70 Euro, (Anm. 1)
 - 2. über 360 Euro bis einschließlich 730 Euro 2,80 Euro, (Anm.2)
-- 3. über 730 Euro bis einschließlich 1 450 Euro 5,50 Euro, (Anm. 3)
+- 3. über 730 Euro bis einschließlich 1 450 Euro 5,50 Euro, (Anm.3)
 - 4. über 1 450 Euro bis einschließlich 3 630 Euro 8,20 Euro, (Anm. 4)
 - 5. über 3 630 Euro bis einschließlich 5 090 Euro 10,40 Euro, (Anm. 5)
 - 6. über 5 090 Euro bis einschließlich 7 270 Euro 13 Euro, (Anm. 6)
@@ -178,19 +198,29 @@ Todesfallaufnahme
 - 8. über 10 900 Euro bis einschließlich 14 530 Euro 34,80 Euro, (Anm. 8)
 - 9. über 14 530 Euro bis einschließlich 363 360 Euro für je angefangene weitere 7 270 Euro um 17,80 Euro (Anm. 9) mehr,
 - 10. über 363 360 Euro für je angefangene weitere 7 270 Euro um 9 Euro (Anm. 10) mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 1 816 820 Euro entspräche.
-(2) Betrifft die Todesfallaufnahme hauptsächlich Liegenschaften, die der Land- oder Forstwirtschaft gewidmet und überwiegend vom Erblasser selbst bewirtschaftet worden sind, so beträgt die Gebühr 75 vH der Gebühr nach dem Abs. 1.
+(2) Betrifft die Todesfallaufnahme hauptsächlich Liegenschaften, die der Land- oder Forstwirtschaft gewidmet und überwiegend vom Verstorbenen selbst bewirtschaftet worden sind, so beträgt die Gebühr 75 vH der Gebühr nach dem Abs. 1.
 (3) Hat ein anderer Notar als derjenige, der zur Durchführung des Verlassenschaftsverfahrens zuständig ist, die Todesfallaufnahme errichtet, so ist die Gebühr des § 13 um die sich für die Todesfallaufnahme allein im Regelfall ergebende Gebühr zu kürzen.
 (_____________
 Anm. 1: gemäß BGBl. II Nr. 217/2010 ab 1.8.2010: 2,10 Euro
+gemäß BGBl. II Nr. 133/2023 ab 1.5.2023: 2,80 Euro
 Anm. 2: ab 1.8.2010: 3,40 Euro
+ab 1.5.2023: 4,50 Euro
 Anm. 3: ab 1.8.2010: 6,60 Euro
+ab 1.5.2023: 8,60 Euro
 Anm. 4: ab 1.8.2010: 9,90 Euro
+ab 1.5.2023: 12,90 Euro
 Anm. 5: ab 1.8.2010: 12,50 Euro
+ab 1.5.2023: 16,30 Euro
 Anm. 6: ab 1.8.2010: 15,60 Euro
+ab 1.5.2023: 20,30 Euro
 Anm. 7: ab 1.8.2010: 25,50 Euro
+ab 1.5.2023: 33,20 Euro
 Anm. 8: ab 1.8.2010: 41,80 Euro
+ab 1.5.2023: 54,40 Euro
 Anm. 9: ab 1.8.2010: 21,40 Euro
-Anm. 10: ab 1.8.2010: 10,80 Euro)
+ab 1.5.2023: 27,90 Euro
+Anm. 10: ab 1.8.2010: 10,80 Euro
+ab 1.5.2023: 14,10 Euro)
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12028912","since":"1971-04-01"} -->
@@ -199,10 +229,10 @@ Anm. 10: ab 1.8.2010: 10,80 Euro)
 § 15. Für die Sperre oder die Versiegelung allein beträgt die Gebühr das Doppelte der sich nach dem § 14 ergebenden Gebühr.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40095061","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 16","id":"NOR40173198","since":"2015-08-17","amended_by":"BGBl. I Nr. 87/2015"} -->
 
-**Übernahmeprotokoll und Amtsbestätigung**
-§ 16. Für das Übernahmeprotokoll nach § 152 Abs. 1 AußStrG allein sowie für die Ausstellung einer Amtsbestätigung nach § 172 AußStrG allein beträgt die Gebühr jeweils 30 vH der sich nach dem § 14 ergebenden Gebühr. Die Herstellung beglaubigter Abschriften ist gesondert nach dem Notariatstarifgesetz zu entlohnen.
+**Übernahmeprotokoll, Amtsbestätigung und Europäisches Nachlasszeugnis**
+§ 16. Für das Übernahmeprotokoll nach § 152 Abs. 1 AußStrG allein sowie für die Ausstellung einer Amtsbestätigung nach § 172 AußStrG oder eines Europäischen Nachlasszeugnisses nach § 181b AußStrG allein beträgt die Gebühr jeweils 30 vH der sich nach dem § 14 ergebenden Gebühr. Die Herstellung beglaubigter Abschriften ist gesondert nach dem Notariatstarifgesetz zu entlohnen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40095063","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
@@ -211,10 +241,10 @@ Anm. 10: ab 1.8.2010: 10,80 Euro)
 § 17. Für die Vornahme einer sonstigen Amtshandlung im Verlassenschaftsverfahren allein, wie der Schätzung, der Aufnahme einer Erbantrittserklärung, der Verfassung einer Vermögenserklärung, eines Pflichtteils-, eines Substitutions-, eines Erbteilungs- oder eines anderen Nachweises beträgt die Gebühr 30 vH, für die Errichtung eines Inventars allein aber 40 vH der sich nach § 13 ergebenden Gebühr; die mit der Errichtung eines Inventars verbundenen Schätzungen werden nicht gesondert entlohnt.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40095065","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 18","id":"NOR40173199","since":"2015-08-17","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **Unterbleiben der Abhandlung, Überlassung an Zahlungs statt**
-§ 18. Für die Vorbereitung eines Beschlusses gemäß § 153 AußStrG sowie zur Überlassung eines Nachlasses an Zahlungs statt an nur einen Gläubiger beträgt die Gebühr 30 vH der sich nach dem § 13 ergebenden Gebühr. Kann diese Amtshandlung im Zuge der Todesfallaufnahme vorgenommen werden, so wird die Todesfallaufnahme nicht gesondert entlohnt.
+§ 18. Für die Vorbereitung eines Beschlusses gemäß § 153 AußStrG sowie zur Überlassung einer Verlassenschaft an Zahlungs statt an nur einen Gläubiger beträgt die Gebühr 30 vH der sich nach dem § 13 ergebenden Gebühr. Kann diese Amtshandlung im Zuge der Todesfallaufnahme vorgenommen werden, so wird die Todesfallaufnahme nicht gesondert entlohnt.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40095067","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
@@ -235,15 +265,16 @@ Anm. 10: ab 1.8.2010: 10,80 Euro)
 § 21. Nimmt der Notar im Zug eines Verlassenschaftsverfahrens eine Amtshandlung zu einer im § 5 Abs. 2 genannten Zeit und unter den dort angeführten Voraussetzungen vor, so hat er außer der Gebühr nach dem § 13 Anspruch auf die Hälfte der sich nach den §§ 14 bis 17 für diese Amtshandlung, wäre sie allein vorgenommen worden, ergebenden Gebühr.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40097937","since":"2009-01-01","amended_by":"BGBl. I Nr. 68/2008"} -->
+<!-- {"label":"§ 22","id":"NOR40173200","since":"2015-08-17","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **III. Abschnitt**
 **Amtshandlungen in anderen Sachen**
-§ 22. Für die nachstehenden Amtshandlungen beträgt die Gebühr die jeweils genannten Hundertsätze der sich nach dem § 13 ergebenden Gebühr:
+§ 22. (1) Für die nachstehenden Amtshandlungen beträgt die Gebühr die jeweils genannten Hundertsätze der sich nach dem § 13 ergebenden Gebühr:
 - 1. Errichtung eines Inventars, Verfassung einer Rechnung, eines Ausweises, Durchführung einer Vermögensteilung 40 vH;
 der § 17 letzter Halbsatz und der § 20 gelten sinngemäß;
 (Anm.: Z 2 aufgehoben durch BGBl. I Nr. 68/2008)
-- 3. Überprüfung einer Rechnung oder eines Ausweises . 15 vH.
+- 3. Überprüfung einer Rechnung oder eines Ausweises 15 vH.
+(2) Im Fall der Sicherung der Verlassenschaft und einstweiligen Maßnahmen bei ausländischer Zuständigkeit (§ 147 Abs. 4 AußStrG) beträgt die Gebühr für die Amtshandlung 30 vH der sich nach dem § 13 ergebenden Gebühr, wobei als Wert des Gegenstandes (§ 3 Abs. 1) der Wert der zu sichernden Verlassenschaft heranzuziehen ist.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40095072","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
