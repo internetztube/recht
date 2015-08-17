@@ -1416,7 +1416,7 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 § 142. In Verfahren nach diesem Hauptstück, die in einem gemeinschaftlichen Gerichtsakt zusammengefasst sind, haben alle weiteren Zustellungen an einen als Bevollmächtigten namhaft gemachten Rechtsanwalt oder Notar zu geschehen, soweit die Bevollmächtigung nicht eindeutig beschränkt ist.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40046771","since":"2005-01-01"} -->
+<!-- {"label":"§ 143","id":"NOR40173146","since":"2015-08-17","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **III. Hauptstück**
 **Verlassenschaftsverfahren**
@@ -1424,7 +1424,7 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 **Vorverfahren**
 **Einleitung des Verfahrens**
 § 143. (1) Das Verlassenschaftsverfahren ist von Amts wegen einzuleiten, sobald ein Todesfall durch eine öffentliche Urkunde oder sonst auf unzweifelhafte Weise bekannt wird.
-(2) Die Abhandlung einer Verlassenschaft über im Ausland gelegenes bewegliches Vermögen (§ 106 JN) ist nur auf Antrag einer Partei einzuleiten, die ihre Erbenstellung bescheinigt. Ergibt sich, dass dem Antragsteller keine Erbenstellung zukommt und ist das Verfahren nicht auf Grund anderer Anträge fortzusetzen, so ist es mit Beschluss einzustellen.
+(2) Befindet sich die Verlassenschaft ausschließlich im Ausland oder besteht für bewegliches Vermögen im Inland die Abhandlungszuständigkeit nach Art. 10 Abs. 2 oder Art. 11 der Verordnung (EU) Nr. 650/2012 über die Zuständigkeit, das anzuwendende Recht, die Anerkennung und Vollstreckung öffentlicher Urkunden in Erbsachen sowie zur Einführung eines Europäischen Nachlasszeugnisses (im Folgenden: EuErbVO), ABl. Nr. L vom 27.7.2012 S. 107, so ist die Abhandlung nur auf Antrag einer Partei einzuleiten, die ihre Erbenstellung bescheinigt. Ergibt sich, dass dem Antragsteller keine Erbberechtigung zukommt und ist das Verfahren nicht auf Grund anderer Anträge fortzusetzen, so ist es mit Beschluss einzustellen.
 
 ## § 144
 <!-- {"label":"§ 144","id":"NOR40046772","since":"2005-01-01"} -->
@@ -1458,12 +1458,13 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (4) Unterlag der Verstorbene einem Amts- oder Berufsgeheimnis, so ist der Gerichtskommissär verpflichtet, alles zu unterlassen, was die dadurch geschützten Geheimhaltungsinteressen beeinträchtigen oder gefährden könnte.
 
 ## § 147
-<!-- {"label":"§ 147","id":"NOR40046775","since":"2005-01-01"} -->
+<!-- {"label":"§ 147","id":"NOR40173149","since":"2015-08-17","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **Sicherung der Verlassenschaft**
 § 147. (1) Besteht die Gefahr, dass Vermögensbestandteile der Verlassenschaftsabhandlung entzogen werden, oder sind die vermutlichen Erben, nahen Angehörigen oder Mitbewohner zur Verwahrung nicht fähig oder doch nicht bereit, so hat der Gerichtskommissär die Verlassenschaft auf geeignete Weise zu sichern.
 (2) Als Sicherungsmaßnahme kommt neben dem Versperren insbesondere die Versiegelung der Verlassenschaft oder ihre Verwahrung beim Gerichtskommissär oder einem Verwahrer in Betracht. Die Kosten der Sicherung hat die Verlassenschaft zu tragen.
 (3) Dritte Personen, insbesondere Angehörige und Mitbewohner des Verstorbenen, haben, auch wenn sie die Verlassenschaft verwahren, jede Verfügung über sie zu unterlassen.
+(4) Ist im Sinn des Art. 3 Abs. 2 EuErbVO ein ausländisches Gericht zuständig, so sind zur Sicherung von Verlassenschaftsvermögen, das sich in Österreich befindet, die Abs. 1 und 2 sowie § 146 Abs. 1 entsprechend anzuwenden.
 
 ## § 148
 <!-- {"label":"§ 148","id":"NOR40046776","since":"2005-01-01"} -->
@@ -1479,10 +1480,10 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 § 149. Sofern die Rechtsgrundlagen eines Vertrages zwischen einem Kreditinstitut und dem Verstorbenen vorsehen, dass nach dessen Tod hinsichtlich bestimmter Verfügungen, insbesondere Kontoauszahlungen oder Zutritt zu einem Schrankfach, eine Sperre eintritt, kann der Gerichtskommissär die Freigabe (§ 148) erklären; diese Erklärung bedarf keiner Genehmigung des Gerichtes.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40046778","since":"2005-01-01"} -->
+<!-- {"label":"§ 150","id":"NOR40173150","since":"2015-08-17","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **Ausfolgungsverfahren**
-§ 150. Ist über das im Inland gelegene bewegliche Vermögen nicht abzuhandeln (§ 106 JN), so hat es das Gericht auf Antrag einer Person, die auf Grund einer Erklärung der Heimatbehörde des Verstorbenen oder der Behörde des Staates, in dem der Verstorbene seinen letzten gewöhnlichen Aufenthalt hatte, zur Übernahme berechtigt ist, mit Beschluss auszufolgen.
+§ 150. Im Fall des Art. 10 Abs. 2 EuErbVO hat das Gericht das im Inland gelegene bewegliche Vermögen auf Antrag einer Person, die auf Grund einer Erklärung der Heimatbehörde des Verstorbenen oder der Behörde des Staates, in dem der Verstorbene seinen letzten gewöhnlichen Aufenthalt hatte, zur Übernahme berechtigt ist, mit Beschluss auszufolgen, wenn eine Abhandlung unterbleibt.
 
 ## § 151
 <!-- {"label":"§ 151","id":"NOR40046779","since":"2005-01-01"} -->
@@ -1499,17 +1500,17 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (4) Wird das Vorliegen einer mündlichen Erklärung des letzten Willens behauptet, so hat der Gerichtskommissär die Zeugen über den Inhalt der Erklärung und über die Umstände, von denen ihre Gültigkeit abhängt, zu befragen und dies im Übernahmeprotokoll anzuführen.
 
 ## § 153
-<!-- {"label":"§ 153","id":"NOR40046781","since":"2005-01-01"} -->
+<!-- {"label":"§ 153","id":"NOR40173153","since":"2015-08-17","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **Unterbleiben der Abhandlung**
-§ 153. (1) Sind Aktiven der Verlassenschaft nicht vorhanden oder übersteigen sie nicht den Wert von 4 000 Euro und sind keine Eintragungen in die öffentlichen Bücher erforderlich, so unterbleibt die Abhandlung, wenn kein Antrag auf Fortsetzung des Verlassenschaftsverfahrens gestellt wird. Einer Verständigung bedarf es nicht.
-(2) Auf Antrag hat das Gericht denjenigen, deren Anspruch nach der Aktenlage bescheinigt ist, die Ermächtigung zu erteilen, das Verlassenschaftsvermögen ganz oder zu bestimmten Teilen zu übernehmen, dazu gehörende Rechte geltend zu machen oder aufzugeben, über erhaltene Leistungen rechtswirksam zu quittieren und Löschungserklärungen auszustellen.
+§ 153. (1) Sind Aktiven der Verlassenschaft nicht vorhanden oder übersteigen sie nicht den Wert von 5 000 Euro oder tritt die Rechtsnachfolge nach dem maßgebenden Recht von Gesetzes wegen ein und sind keine Eintragungen in die öffentlichen Bücher erforderlich, so unterbleibt die Abhandlung, wenn kein Antrag auf Fortsetzung des Verlassenschaftsverfahrens gestellt wird. Einer Verständigung bedarf es nicht.
+(2) Ist auf die Rechtsnachfolge von Todes wegen österreichisches Recht anzuwenden, so hat das Gericht auf Antrag denjenigen, deren Anspruch nach der Aktenlage bescheinigt ist, die Ermächtigung zu erteilen, das Verlassenschaftsvermögen ganz oder zu bestimmten Teilen zu übernehmen, dazu gehörende Rechte geltend zu machen oder aufzugeben, über erhaltene Leistungen rechtswirksam zu quittieren und Löschungserklärungen auszustellen.
 
 ## § 154
-<!-- {"label":"§ 154","id":"NOR40120170","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 154","id":"NOR40173154","since":"2015-08-17","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **Überlassung an Zahlungs statt**
-§ 154. (1) Das Gericht hat die Aktiven einer überschuldeten Verlassenschaft auf Antrag den Gläubigern zu überlassen, wenn nicht schon eine unbedingte Erbantrittserklärung oder ein Antrag auf Überlassung als erblos vorliegt und kein Verlassenschaftsinsolvenzverfahren eröffnet wurde.
+§ 154. (1) Ist auf die Rechtsnachfolge von Todes wegen österreichisches Recht anzuwenden, so hat das Gericht die Aktiven einer überschuldeten Verlassenschaft auf Antrag den Gläubigern zu überlassen, wenn nicht schon eine unbedingte Erbantrittserklärung oder ein Antrag auf Überlassung als erblos vorliegt und kein Verlassenschaftsinsolvenzverfahren eröffnet wurde.
 (2) Das Vermögen ist zu verteilen:
 - 1. zunächst in sinngemäßer Anwendung der §§ 46 und 47 IO;
 - 2. sodann an den Sachwalter des Verstorbenen, soweit ihm für das letzte Jahr Beträge zuerkannt wurden;
@@ -1569,6 +1570,12 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 **Widersprechende Erbantrittserklärungen**
 § 160. Stehen Erbantrittserklärungen im Widerspruch zu einander oder zu einer Erklärung der Finanzprokuratur (§ 184), so hat der Gerichtskommissär darauf hinzuwirken, dass das Erbrecht zwischen den Parteien anerkannt wird; gelingt dies nicht, so hat er den Akt dem Gericht vorzulegen.
 
+## § 160a
+<!-- {"label":"§ 160a","id":"NOR40173167","since":"2015-08-17","amended_by":"BGBl. I Nr. 87/2015"} -->
+
+**Einwände mit Bezug auf die in einer öffentlichen Urkunde beurkundeten Rechtsgeschäfte oder Rechtsverhältnisse und Bestreitung des Erbrechts bei fremdem Erbstatut**
+§ 160a. Für das Verfahren zur Entscheidung über Einwände mit Bezug auf die in einer öffentlichen Urkunde beurkundeten Rechtsgeschäfte oder Rechtsverhältnisse nach Art. 59 Abs. 3 EuErbVO sowie über Einwände gegen den Erbrechtstitel, wenn das Erbstatut fremdes Recht ist, sind die §§ 161 bis 163 entsprechend anzuwenden.
+
 ## § 161
 <!-- {"label":"§ 161","id":"NOR40046789","since":"2005-01-01"} -->
 
@@ -1593,7 +1600,7 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 § 164. Gibt eine Partei erst nach Feststellung des Erbrechts, aber bevor das Gericht an den Beschluss über die Einantwortung gebunden ist, eine Erbantrittserklärung ab, so ist neuerlich im Sinne der §§ 160 bis 163 vorzugehen, wobei auch eine Abweisung der Erbantrittserklärung, die Grundlage der früheren Entscheidung über das Erbrecht war, zulässig ist. Später sind erbrechtliche Ansprüche nur noch mit Klage geltend zu machen.
 
 ## § 165
-<!-- {"label":"§ 165","id":"NOR40046793","since":"2005-01-01"} -->
+<!-- {"label":"§ 165","id":"NOR40173158","since":"2015-08-17","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **Inventar**
 § 165. (1) Ein Inventar ist zu errichten,
@@ -1602,7 +1609,8 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 - 3. wenn die Absonderung der Verlassenschaft (§ 812 ABGB) bewilligt wurde;
 - 4. soweit auf eine Nacherbschaft Bedacht zu nehmen ist oder letztwillig eine Privatstiftung errichtet wurde;
 - 5. wenn die Verlassenschaft dem Staat als erblos zufallen könnte (§ 184);
-- 6. soweit eine dazu berechtigte Person oder der Verlassenschaftskurator dies beantragt.
+- 6. soweit eine dazu berechtigte Person oder der Verlassenschaftskurator dies beantragt;
+- 7. wenn das Erbstatut die Haftung des Erben auf den Wert der Verlassenschaft beschränkt oder der Erbe durch Erklärung die Haftung darauf beschränkt.
 (2) In den Fällen des Abs. 1 Z 1 sind von Amts wegen die Verlassenschaftsgläubiger einzuberufen (§ 174).
 
 ## § 166
@@ -1717,8 +1725,21 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (2) Sind Pflegebefohlene beteiligt, so bedarf die Vereinbarung der Genehmigung durch das Pflegschaftsgericht.
 (3) Die vorstehenden Bestimmungen gelten sinngemäß auch für auf die Verlassenschaft bezogene Vereinbarungen mit sonstigen am Verlassenschaftsverfahren beteiligten Personen.
 
+## § 181a
+<!-- {"label":"§ 181a","id":"NOR40173170","since":"2015-08-17","amended_by":"BGBl. I Nr. 87/2015"} -->
+
+**Verfahren bei ausländischem Erbstatut**
+§ 181a. Richten sich der Erbschaftserwerb und die Haftung für Schulden der Verlassenschaft nach fremdem Recht, so sind die Bestimmungen über die Erbantrittserklärung und über die Einantwortung nur insoweit anzuwenden, als es der Schutz der Rechte der Beteiligten und der Rechtsübergang nach dem maßgebenden Erbrecht erfordern.
+
+## § 181b
+<!-- {"label":"§ 181b","id":"NOR40173171","since":"2015-08-17","amended_by":"BGBl. I Nr. 87/2015"} -->
+
+**Europäisches Nachlasszeugnis**
+§ 181b. (1) Soweit nicht in der EuErbVO geregelt, ist das Europäische Nachlasszeugnis nach den Bestimmungen dieses Bundesgesetzes auszustellen.
+(2) Der Gerichtskommissär hat den Antrag auf Ausstellung des Europäischen Nachlasszeugnisses dem Gericht vorzulegen, wenn er der Ansicht ist, dass die Rechtsstellung, deren Bestätigung beantragt wird, nicht besteht.
+
 ## § 182
-<!-- {"label":"§ 182","id":"NOR40046810","since":"2005-01-01"} -->
+<!-- {"label":"§ 182","id":"NOR40173164","since":"2015-08-17","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **3. Abschnitt**
 **Verfahren außerhalb der Abhandlung**
@@ -1726,6 +1747,13 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 § 182. (1) Über Anträge auf Eintragungen in das Grundbuch, die auf Grund der Einantwortung erforderlich werden, hat das Grundbuchsgericht zu entscheiden.
 (2) Stellen die Berechtigten innerhalb angemessener, ein Jahr nicht erheblich übersteigender Frist nach Rechtskraft des Einantwortungsbeschlusses keinen Antrag, so hat der Gerichtskommissär an ihrer Stelle die geeigneten Anträge beim Grundbuchsgericht einzubringen.
 (3) Erwerben Personen Rechte auf bücherlich zu übertragende Sachen nicht auf Grund der Einantwortung, sondern als Vermächtnisnehmer oder rechtsgeschäftlich, so hat das Verlassenschaftsgericht auf deren Antrag und mit Zustimmung aller Erben mit Beschluss zu bestätigen, dass sie in den öffentlichen Büchern als Eigentümer eingetragen werden können. Für Bestätigungen zur Eintragung in das Firmenbuch gilt dies ebenso.
+(4) Richtet sich der Erwerb von bücherlich zu übertragenden Sachen auf Grund der EuErbVO nach fremdem Recht, so gelten die Abs. 1 und 2 entsprechend.
+
+## § 182a
+<!-- {"label":"§ 182a","id":"NOR40173172","since":"2015-08-17","amended_by":"BGBl. I Nr. 87/2015"} -->
+
+**Verfahren zur Anpassung eines ausländischen Erbrechtstitels**
+§ 182a. Über den Antrag einer Person, die in Österreich ein dem österreichischen Recht unbekanntes dingliches Recht geltend machen will, das ihr nach dem auf die Rechtsnachfolge von Todes wegen anzuwendenden Recht zusteht, ist mit Beschluss nach Art. 31 EuErbVO zu entscheiden.
 
 ## § 183
 <!-- {"label":"§ 183","id":"NOR40046811","since":"2005-01-01"} -->
@@ -1737,12 +1765,18 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (4) Werden Urkunden im Sinne des § 151 nach Beendigung des Verlassenschaftsverfahrens vorgefunden, so ist neuerlich nach § 152 vorzugehen.
 
 ## § 184
-<!-- {"label":"§ 184","id":"NOR40046812","since":"2005-01-01"} -->
+<!-- {"label":"§ 184","id":"NOR40173165","since":"2015-08-17","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **Erblose Verlassenschaft**
-§ 184. (1) Nach Ablauf der nach § 157 Abs. 2 gesetzten Frist und Errichtung des Inventars ist eine erblos (§ 760 ABGB) verbliebene Verlassenschaft auf Antrag der Finanzprokuratur der Republik Österreich zu übergeben. Auf ihren Antrag ist, wenn dies bisher unterblieben ist, eine Schätzung (§ 167) von Vermögensgegenständen vorzunehmen.
+§ 184. (1) Nach Ablauf der nach § 157 Abs. 2 gesetzten Frist und Errichtung des Inventars ist die Verlassenschaft, soweit sie sich der Bund aneignet, auf Antrag der Finanzprokuratur zu übergeben. Auf ihren Antrag ist, wenn dies bisher unterblieben ist, eine Schätzung (§ 167) von Vermögensgegenständen vorzunehmen.
 (2) Der Übergabebeschluss hat sinngemäß die nach § 178 erforderlichen Angaben zu enthalten.
 (3) Vor Fassung dieses Beschlusses ist das Inventar jenen Personen zuzustellen, die zur Abgabe einer Erbantrittserklärung aufgefordert worden waren, aber nur einen Antrag auf Zustellung des Inventars gestellt hatten.
+
+## § 184a
+<!-- {"label":"§ 184a","id":"NOR40173173","since":"2015-08-17","amended_by":"BGBl. I Nr. 87/2015"} -->
+
+**Anerkennung von Entscheidungen nach der EuErbVO**
+§ 184a. Über einen Antrag auf Feststellung, dass eine Entscheidung im Sinn des Art. 3 Abs. 1 lit. g EuErbVO anzuerkennen ist (Art. 39 Abs. 2 EuErbVO), ist nach den Bestimmungen dieses Bundesgesetzes zu entscheiden, soweit das Verfahren nicht durch die Art. 45 bis 58 EuErbVO geregelt ist.
 
 ## § 185
 <!-- {"label":"§ 185","id":"NOR40046813","since":"2005-01-01"} -->
@@ -1809,6 +1843,12 @@ Der Beglaubigungsvermerk ist entsprechend dem Antrag entweder auf der Papierurku
 **Beglaubigung von Übersetzungen**
 § 190. (1) Die genaue Übereinstimmung einer Übersetzung mit dem Original ist von einem allgemein beeideten und gerichtlich zertifizierten Dolmetsch unter Beifügung des Datums der Übersetzung, der Unterschrift und des Siegels des Dolmetsches (§§ 14, 8 Abs. 5 SDG) zu beglaubigen. Der Bundesminister für Justiz wird ermächtigt, mit Verordnung nähere Regelungen über Form und Gestaltung derartiger Übersetzungen sowie der Beglaubigungsvermerke zu erlassen.
 (2) Kann ein allgemein beeideter und gerichtlich zertifizierter Dolmetsch nicht beigezogen werden, so hat das Gericht eine dazu befähigte Person als Dolmetsch zu beeiden.
+
+## § 191
+<!-- {"label":"§ 191","id":"NOR40173174","since":"2015-08-17","amended_by":"BGBl. I Nr. 87/2015"} -->
+
+**Einwände gegen die Authentizität einer öffentlichen Urkunde in Verlassenschaftssachen**
+§ 191. Über Einwände gegen die Authentizität einer öffentlichen Urkunde nach Art. 59 Abs. 2 EuErbVO ist nach den Bestimmungen dieses Bundesgesetzes zu entscheiden.
 
 ## § 199
 <!-- {"label":"§ 199","id":"NOR40079150","since":"2006-06-24","amended_by":"BGBl. I Nr. 92/2006"} -->
