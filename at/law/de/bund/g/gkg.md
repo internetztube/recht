@@ -13,13 +13,15 @@ language_status: "official"
 # Gerichtskommissärsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40097933","since":"2009-01-01","amended_by":"BGBl. I Nr. 68/2008"} -->
+<!-- {"label":"§ 1","id":"NOR40173193","since":"2015-08-17","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **Umfang der Tätigkeit**
 § 1. (1) Die Notare haben im Verfahren außer Streitsachen folgende Amtshandlungen zu besorgen:
 - 1. in Verlassenschaftssachen
   - a) die Todesfallaufnahme und die mit dieser im Zusammenhang stehenden unaufschiebbaren Maßnahmen;
   - b) die anderen im Zug einer Verlassenschaftsabhandlung erforderlichen Amtshandlungen;
+  - c) die Sicherung der in Österreich gelegenen Verlassenschaft, auch wenn ein ausländisches Gericht im Sinn des Art. 3 Abs. 2 EuErbVO zuständig ist;
+  - d) die Ausstellung eines Europäischen Nachlasszeugnisses nach Art. 62 EuErbVO;
 - 2. außerhalb einer Verlassenschaftsabhandlung die Errichtung eines Inventars und die Verfassung und Prüfung einer Rechnung oder eines Ausweises, einschließlich eines Ausweises über eine Vermögensteilung.
 (2) Von den im Abs. 1 genannten Amtshandlungen bleiben jedoch ausgenommen
 - 1. richterliche Entscheidungen;
@@ -145,10 +147,10 @@ language_status: "official"
 (3) In den Fällen des § 8 hat der Substitut oder der Amtsnachfolger das Geschäftsregister und das Namensverzeichnis sowie die Akten zu übernehmen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12028609","since":"1970-12-01"} -->
+<!-- {"label":"§ 11","id":"NOR40173194","since":"2015-08-17","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **Gebührenermäßigung**
-§ 11. (1) Ist ein Nachlaß mit Schulden schwer belastet und ein minderjähriger oder sonst pflegebefohlener Erbe oder Pflichtteilsberechtigter daran beteiligt, für den die Belastung mit der auf ihn entfallenden tarifmäßigen Gebühr, besonders im Hinblick auf seine wirtschaftlichen Verhältnisse, eine besondere Härte darstellen würde, so gelten bezüglich der Bestimmung der Gebühr des Gerichtskommissärs folgende Besonderheiten:
+§ 11. (1) Ist eine Verlassenschaft mit Schulden schwer belastet und ein minderjähriger oder sonst pflegebefohlener Erbe oder Pflichtteilsberechtigter daran beteiligt, für den die Belastung mit der auf ihn entfallenden tarifmäßigen Gebühr, besonders im Hinblick auf seine wirtschaftlichen Verhältnisse, eine besondere Härte darstellen würde, so gelten bezüglich der Bestimmung der Gebühr des Gerichtskommissärs folgende Besonderheiten:
 - 1. Die Gebühr des Gerichtskommissärs ist auf der Grundlage der vollen tarifmäßigen Gebühr für jeden Zahlungspflichtigen gesondert nach dem Verhältnis zu bestimmen, in dem diese Zahlungspflichtigen untereinander zur Tragung der Gebühren verpflichtet wären; bei dem minderjährigen oder sonst pflegebefohlenen Erben oder Pflichtteilsberechtigten ist jedoch je nach den oben genannten Umständen ein niedrigerer Betrag festzusetzen oder von einer Zahlungsverpflichtung abzusehen.
 - 2. Mehrere Zahlungspflichtige, ausgenommen die in der Z 1 genannten begünstigten Erben und Pflichtteilsberechtigten, haften gegenüber dem Gerichtskommissär zur ungeteilten Hand für die gesamte Gebühr.
 - 3. Die Grundsätze der Z 1 und 2, soweit sie die gesonderte Bestimmung der Ersatzpflicht und die Haftung zur ungeteilten Hand regeln, gelten auch für den Ersatz der Barauslagen.
