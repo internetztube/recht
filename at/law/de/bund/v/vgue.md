@@ -163,7 +163,7 @@ sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der T
 Arbeitnehmer/innen dürfen mit Tätigkeiten, die mit gesundheitsgefährlicher Lärmeinwirkung verbunden sind, auch beschäftigt werden, wenn Tonschwellenaudiogramme im Rahmen der Untersuchungen gemäß § 50 Abs. 2 ASchG von qualifizierten Bediensteten der Träger der Unfallversicherung unter der Verantwortung eines Arztes durchgeführt werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40172377","since":"2015-07-01","amended_by":"BGBl. II Nr. 186/2015"} -->
+<!-- {"label":"§ 11","id":"NOR40174526","since":"2015-08-19","amended_by":"BGBl. II Nr. 230/2015"} -->
 
 **Schlußbestimmungen**
 § 11. (1) § 5 Abs. 3 dieser Verordnung tritt mit 1. Februar 1997 in Kraft.
@@ -177,11 +177,12 @@ Arbeitnehmer/innen dürfen mit Tätigkeiten, die mit gesundheitsgefährlicher L�
 - 3. Staubschädenbekämpfungsverordnung, BGBl. Nr. 185/1954, in der Fassung des Bundesgesetzes BGBl. Nr. 259/1975.
 (7) Durch diese Verordnung wird hinsichtlich der Tätigkeit in mineralgewinnenden Betrieben Art. 8 der Richtlinie 92/104/EWG in österreichisches Recht umgesetzt.
 (8) § 5 Abs. 3 Z 2 und Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 343/2002 treten mit 1. August 2002 in Kraft.
-(9) § 3a und § 5 Abs. 1 Z 1 in der Fassung der Verordnung BGBl. II Nr. 343/2002 sowie die Ergänzung des Inhaltsverzeichnisses der Anlage 2, Teil I um “Beschäftigung von Arbeitnehmer/innen unter 21 Jahren unter Tage im Bergbau” und die Ergänzung der Anlage 2, Teil I um die Untersuchungsrichtlinien für die Beschäftigung von Arbeitnehmer/innen unter 21 Jahren unter Tage im Bergbau treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
+(9) § 3a und § 5 Abs. 1 Z 1 in der Fassung der Verordnung BGBl. II Nr. 343/2002 sowie die Ergänzung des Inhaltsverzeichnisses der Anlage 2, Teil I um „Beschäftigung von Arbeitnehmer/innen unter 21 Jahren unter Tage im Bergbau“ und die Ergänzung der Anlage 2, Teil I um die Untersuchungsrichtlinien für die Beschäftigung von Arbeitnehmer/innen unter 21 Jahren unter Tage im Bergbau treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
 (10) § 4 Abs. 1 und 3, § 8, in Anlage 1 die Tabelle „Einwirkungen nach § 50“ und in Anlage 2 Teil II die Überschrift, jeweils in der Fassung der Verordnung BGBl. II Nr. 22/2006, treten für Arbeitsstätten und auswärtige Arbeitsstellen im Musik- oder Unterhaltungssektor (einschließlich Musikdarbietungen im Gastgewerbe) erst am 15. Februar 2008 in Kraft.
 (11) Der Titel der Verordnung und die § 2 Abs. 1 und 2, § 3 Abs. 1 Z 2, § 3b samt Überschrift, § 6 Abs. 6 und 7, § 6a samt Überschrift, § 7 Abs. 1, § 9, Anlage 1 und Anlage 2 in der Fassung der Verordnung BGBl. II Nr. 224/2007 treten sechs Monate nach dem der Kundmachung folgenden Monatsersten in Kraft. Abs. 10 bleibt unberührt.
 (12) Der Titel der Verordnung und § 2 Abs. 1 Z 9, Z 17 und Z 21, § 2 Abs. 2, 3, 4 und 5, § 3 Abs. 1 Z 1 und Z 3 sowie Abs. 2, § 3b Abs. 2, § 4 Abs. 3, § 5 Abs. 1 Z 1, § 5 Abs. 4, § 6 samt Überschrift, § 6a samt Überschrift, § 8 Abs. 1 Z 2, 3 und 4 sowie Abs. 2 und Anlage 1 und Anlage 2 in der Fassung der Verordnung BGBl. II Nr. 26/2014 treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
 (13) § 5 Abs. 1 Z 2 und die Überschrift in Anlage 2 Teil IV Z 2 in der Fassung BGBl. II Nr. 186/2015 treten mit dem ihrer Kundmachung folgenden Tag in Kraft.
+(13) Anlage 2 Teil II Punkt 1. in der Fassung der Verordnung BGBl. II Nr. 230/2015 tritt mit dem der Kundmachung folgenden Monatsersten in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40161238","since":"2014-03-01","amended_by":"BGBl. II Nr. 26/2014"} -->
