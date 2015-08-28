@@ -68,7 +68,8 @@ language_status: "official"
 (3) Eine Ausweisleistung nach Abs. 1 und Abs. 2 kann unterbleiben, sofern dadurch die Erfüllung der Aufgabenstellung oder der Zwecke des Einschreitens gefährdet wäre.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40161537","since":"2014-04-01"} -->
+<!-- {"label":"§ 8","id":"NOR40174555","since":"2015-08-28","amended_by":"BGBl. II Nr. 239/2015"} -->
 
 **Schlussbestimmung**
-§ 8. Diese Verordnung tritt mit 1. April 2014 in Kraft.
+§ 8. (1) Diese Verordnung tritt mit 1. April 2014 in Kraft.
+(2) § 2 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 239/2015 tritt mit 1. September 2015 in Kraft.
