@@ -13,12 +13,12 @@ language_status: "official"
 # Aufstellung von Durchschnittssätzen für Werbungskosten
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40024651","since":"2001-11-01"} -->
+<!-- {"label":"§ 1","id":"NOR40174587","since":"2015-08-29","amended_by":"BGBl. II Nr. 240/2015"} -->
 
 § 1. Für nachstehend genannte Gruppen von Steuerpflichtigen werden nach den jeweiligen Erfahrungen der Praxis anstelle des Werbungskostenpauschbetrages gemäß § 16 Abs. 3 EStG 1988 folgende Werbungskosten auf die Dauer des aufrechten Dienstverhältnisses festgelegt:
 **1. Artisten**
 5% der Bemessungsgrundlage, höchstens 2 628 Euro jährlich.
-**2. Bühnenangehörige, soweit sie dem Schauspielergesetz unterliegen, andere auf Bühnen auftretende Personen, Filmschauspieler**
+**2. Bühnenangehörige, die § 1 Abs. 1 Theaterarbeitsgesetz, BGBl. I Nr. 100/2010, unterliegen, andere auf Bühnen auftretende Personen, Filmschauspieler**
 5% der Bemessungsgrundlage, höchstens 2 628 Euro jährlich.
 **3. Fernsehschaffende, die regelmäßig (mehrmals im Monat) auf dem Bildschirm erscheinen**
 7,5% der Bemessungsgrundlage, höchstens 3 942 Euro jährlich.
@@ -40,11 +40,18 @@ Für Forstarbeiter mit Motorsäge:
 Der Arbeitnehmer muss ausschließlich Vertretertätigkeit ausüben. Zur Vertretertätigkeit gehört sowohl die Tätigkeit im Außendienst als auch die für konkrete Aufträge erforderliche Tätigkeit im Innendienst. Von der Gesamtarbeitszeit muss dabei mehr als die Hälfte im Außendienst verbracht werden.
 **10. Mitglieder einer Stadt-, Gemeinde- oder Ortsvertretung**
 15% der Bemessungsgrundlage, mindestens 438 Euro jährlich, höchstens 2 628 Euro jährlich. Der Mindestbetrag kann nicht zu negativen Einkünften führen.
+**11. Expatriates**
+20% der Bemessungsgrundlage, höchstens 5 000 Euro jährlich.
+Expatriates sind Arbeitnehmer,
+- a) die im Auftrag eines ausländischen Arbeitgebers in Österreich im Rahmen eines Dienstverhältnisses zu einem österreichischen Arbeitgeber (Konzerngesellschaft oder inländische Betriebsstätte im Sinne des § 81 EStG 1988) für höchstens fünf Jahre beschäftigt werden,
+- b) die während der letzten zehn Jahre keinen Wohnsitz im Inland hatten,
+- c) die ihren bisherigen Wohnsitz im Ausland beibehalten und
+- d) für deren Einkünfte Österreich das Besteuerungsrecht zukommt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40024652","since":"2001-11-01"} -->
+<!-- {"label":"§ 2","id":"NOR40174588","since":"2015-08-29","amended_by":"BGBl. II Nr. 240/2015"} -->
 
-§ 2. Bemessungsgrundlage für die Ermittlung der Pauschbeträge sind die Bruttobezüge abzüglich der steuerfreien Bezüge und abzüglich der sonstigen Bezüge, soweit diese nicht wie ein laufender Bezug nach dem Lohnsteuertarif zu versteuern sind (Bruttobezüge gemäß Kennzahl 210 abzüglich der Bezüge gemäß Kennzahlen 215 und 220 des amtlichen Lohnzettelvordruckes L 16). Bei nicht ganzjähriger Tätigkeit sind die sich aus § 1 ergebenden Beträge anteilig zu berücksichtigen; hiebei gelten angefangene Monate als volle Monate. Die Berücksichtigung der Pauschbeträge erfolgt im Veranlagungsverfahren bzw. im Wege eines Freibetragsbescheides gemäß § 63 EStG 1988.
+§ 2. Bemessungsgrundlage für die Ermittlung der Pauschbeträge sind die Bruttobezüge abzüglich der steuerfreien Bezüge und abzüglich der sonstigen Bezüge, soweit diese nicht wie ein laufender Bezug nach dem Lohnsteuertarif zu versteuern sind (Bruttobezüge gemäß Kennzahl 210 abzüglich der Bezüge gemäß Kennzahlen 215 und 220 des amtlichen Lohnzettelvordruckes L 16). Bei nicht ganzjähriger Tätigkeit sind die sich aus § 1 ergebenden Beträge anteilig zu berücksichtigen; hiebei gelten angefangene Monate als volle Monate. Die Berücksichtigung der Pauschbeträge erfolgt im Veranlagungsverfahren. Im Rahmen der Lohnverrechnung können die Pauschbeträge nur im Wege eines Freibetragsbescheides gemäß § 63 EStG 1988 berücksichtigt werden; ausgenommen davon ist jener nach § 1 Z 11 (Expatriates).
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40024653","since":"2001-11-01"} -->
@@ -65,8 +72,12 @@ Die Wortfolge „,ausgenommen jene nach § 1 Z 9 (Vertreter)“ in § 4 Verordnu
 § 5. Werden die Pauschbeträge in Anspruch genommen, dann können daneben keine anderen Werbungskosten aus dieser Tätigkeit geltend gemacht werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40024656","since":"2001-11-01"} -->
+<!-- {"label":"§ 6","id":"NOR40174589","since":"2015-08-29","amended_by":"BGBl. II Nr. 240/2015"} -->
 
-§ 6. Diese Verordnung ist anzuwenden,
+§ 6. (1) Diese Verordnung ist anzuwenden,
 - 1. wenn die Einkommensteuer im Wege des Abzugs vom Arbeitslohn erhoben wird, erstmalig für Lohnzahlungszeiträume, die nach dem 31. Dezember 2001 enden,
 - 2. wenn die Einkommensteuer veranlagt wird, erstmalig bei der Veranlagung für das Kalenderjahr 2002.
+(2) Die Verordnung des Bundesministers für Finanzen über die Aufstellung von Durchschnittssätzen für Werbungskosten von Angehörigen bestimmter Berufsgruppen, BGBl. Nr. 32/1993 in der Fassung der Verordnung BGBl. II Nr. 383/2001, tritt außer Kraft.
+(3) § 1 Z 11 in der Fassung der Verordnung BGBl. II Nr. 240/2015 ist anzuwenden, wenn
+- 1. die Einkommensteuer veranlagt wird, erstmalig bei der Veranlagung 2016,
+- 2. die Einkommensteuer (Lohnsteuer) durch Abzug eingehoben oder durch Veranlagung festgesetzt wird, erstmalig für Lohnzahlungszeiträume, die nach dem 31. Dezember 2015 enden.
