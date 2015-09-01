@@ -13,7 +13,7 @@ language_status: "official"
 # Medizinischer Masseur- und Heilmasseur-Ausbildungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40041063","since":"2003-04-01"} -->
+<!-- {"label":"§ 1","id":"NOR40174923","since":"2015-09-01","amended_by":"BGBl. II Nr. 270/2015"} -->
 
 **1. Hauptstück**
 **Gemeinsame Bestimmungen**
@@ -26,6 +26,7 @@ language_status: "official"
 - 2. Ausbildung zum Heilmasseur,
 - 3. Spezialqualifikationsausbildung Elektrotherapie,
 - 4. Spezialqualifikationsausbildung Hydro- und Balneotherapie,
+- 4a. Spezialqualifikationsausbildung Basismobilisation,
 - 5. Ausbildung für Lehraufgaben.
 (3) Modulteilnehmer im Sinne dieser Verordnung sind Teilnehmer an Ausbildungen gemäß Abs. 2.
 
@@ -746,39 +747,39 @@ mindestens zehn Jahre ab Ablegung der kommissionellen Abschlussprüfung für Leh
 § 63. §§ 40 bis 42 gelten auch für die Ausbildung für Lehraufgaben.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40041126","since":"2003-04-01"} -->
+<!-- {"label":"§ 64","id":"NOR40174931","since":"2015-09-01","amended_by":"BGBl. II Nr. 270/2015"} -->
 
-**5. Hauptstück**
-**Ausbildungen in den Spezialqualifikationen**
-**1. Abschnitt**
-**Ausbildungen**
+**5. Hauptstück Ausbildungen in den Spezialqualifikationen**
+**1. Abschnitt Ausbildungen**
 **Theoretische und praktische Ausbildung**
 § 64. (1) Die Spezialqualifikationsausbildung in Elektrotherapie umfasst eine theoretische und praktische Ausbildung in der Dauer von insgesamt 140 Stunden und beinhaltet die in Anlage 6 angeführten Unterrichtsfächer.
 (2) Die Spezialqualifikationsausbildung in Hydro- und Balneotherapie umfasst eine theoretische und praktische Ausbildung in der Dauer von insgesamt 120 Stunden und beinhaltet die in Anlage 7 angeführten Unterrichtsfächer.
-(3) Für die Durchführung der theoretischen und der praktischen Ausbildung gelten die §§ 29 und 30. Der Unterricht im Rahmen der theoretischen Ausbildung ist von Lehrkräften durchzuführen, die über eine der in der Anlage 6 und 7 für das betreffende Unterrichtsfach festgelegten Qualifikationen verfügen. Die praktische Ausbildung ist von Fachkräften durchzuführen, die über eine Berechtigung zur Ausübung der jeweiligen Spezialqualifikation verfügen.
+(2a) Die Spezialqualifikationsausbildung in der Basismobilisation umfasst eine theoretische und praktische Ausbildung in der Dauer von insgesamt 80 Stunden und beinhaltet das in Anlage 8 angeführte Unterrichtsfach.
+(3) Für die Durchführung der theoretischen und der praktischen Ausbildung gelten die §§ 29 und 30. Der Unterricht im Rahmen der theoretischen Ausbildung ist von Lehrkräften durchzuführen, die über eine der in der Anlage 6 bis 8 für das betreffende Unterrichtsfach festgelegten Qualifikationen verfügen. Die praktische Ausbildung ist von Fachkräften durchzuführen, die über eine Berechtigung zur Ausübung der jeweiligen Spezialqualifikation verfügen.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40041127","since":"2003-04-01"} -->
+<!-- {"label":"§ 65","id":"NOR40174936","since":"2015-09-01","amended_by":"BGBl. II Nr. 270/2015"} -->
 
-**2. Abschnitt**
-**Kommissionelle Abschlussprüfung**
-Kommissionelle Abschlussprüfung für Spezialqualifikationen
-§ 65. (1) Nach Absolvierung der Spezialqualifikationsausbildung für Elektrotherapie bzw. Hydro- und Balneotherapie ist die kommissionelle Abschlussprüfung für Elektrotherapie bzw. Hydro- und Balneotherapie abzulegen.
+**2. Abschnitt Kommissionelle Abschlussprüfung**
+**Kommissionelle Abschlussprüfung für Spezialqualifikationen**
+§ 65. (1) Nach Absolvierung der Spezialqualifikationsausbildung für Elektrotherapie bzw. Hydro- und Balneotherapie bzw. Basismobilisation ist die kommissionelle Abschlussprüfung für Elektrotherapie bzw. Hydro- und Balneotherapie bzw. Basismobilisation abzulegen.
 (2) Die kommissionelle Abschlussprüfung für Elektrotherapie umfasst die Unterrichtsfächer gemäß Anlage 6. Im Rahmen von praktischen Demonstrationen sind die Kenntnisse und Fertigkeiten bei der Anwendung der Elektrotherapie zu überprüfen. Dabei ist auf die Integration von Theorie und Praxis unter besonderer Berücksichtigung von klinischen Fragestellungen Bedacht zu nehmen.
 (3) Die kommissionelle Abschlussprüfung für Hydro- und Balneotherapie umfasst die Unterrichtsfächer gemäß Anlage 7. Im Rahmen von praktischen Demonstrationen sind die Kenntnisse und Fertigkeiten bei der Anwendung der Hydro- und Balneotherapie zu überprüfen. Dabei ist auf die Integration von Theorie und Praxis unter besonderer Berücksichtigung von klinischen Fragestellungen Bedacht zu nehmen.
+(4) Die kommissionelle Abschlussprüfung für die Basismobilisation umfasst das Unterrichtsfach gemäß Anlage 8. Im Rahmen der praktischen Demonstrationen sind die Kenntnisse und Fertigkeiten bei der Anwendung der Basismobilisation zu überprüfen. Dabei ist auf die Integration von Theorie und Praxis unter besonderer Berücksichtigung von klinischen Fragestellungen Bedacht zu nehmen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40041128","since":"2003-04-01"} -->
+<!-- {"label":"§ 66","id":"NOR40174937","since":"2015-09-01","amended_by":"BGBl. II Nr. 270/2015"} -->
 
 **Zulassung zur kommissionellen Abschlussprüfung für Spezialqualifikationen**
-§ 66. (1) Ein Modulteilnehmer ist vom fachspezifischen und organisatorischen Leiter zur kommissionellen Abschlussprüfung “Elektrotherapie” zuzulassen, wenn alle in der Anlage 6 für die Ausbildung vorgesehenen Unterrichtsfächer erfolgreich absolviert wurden und die praktische Ausbildung erfolgreich abgeschlossen wurde.
-(2) Ein Modulteilnehmer ist vom fachspezifischen und organisatorischen Leiter zur kommissionellen Abschlussprüfung “Hydro- und Balneotherapie” zuzulassen, wenn alle in der Anlage 7 für die Ausbildung vorgesehenen Unterrichtsfächer erfolgreich absolviert wurden und die praktische Ausbildung erfolgreich abgeschlossen wurde.
+§ 66. (1) Ein Modulteilnehmer ist vom fachspezifischen und organisatorischen Leiter zur kommissionellen Abschlussprüfung „Elektrotherapie“ zuzulassen, wenn er am theoretischen Unterricht gemäß der Anlage 6 teilgenommen und die praktische Ausbildung erfolgreich abgeschlossen hat.
+(2) Ein Modulteilnehmer ist vom fachspezifischen und organisatorischen Leiter zur kommissionellen Abschlussprüfung „Hydro- und Balneotherapie“ zuzulassen, wenn er am theoretischen Unterricht gemäß der Anlage 7 teilgenommen und die praktische Ausbildung erfolgreich abgeschlossen hat.
+(3) Ein Modulteilnehmer ist vom fachspezifischen und organisatorischen Leiter zur kommissionellen Abschlussprüfung „Basismobilisation“ zuzulassen, wenn er am theoretischen Unterricht gemäß der Anlage 8 teilgenommen und die praktische Ausbildung erfolgreich abgeschlossen hat.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40041129","since":"2003-04-01"} -->
+<!-- {"label":"§ 67","id":"NOR40174932","since":"2015-09-01","amended_by":"BGBl. II Nr. 270/2015"} -->
 
 **Abschlussprüfungskommission für Spezialqualifikationen**
-§ 67. (1) Der Abschlussprüfungskommission für Elektrotherapie bzw. Hydro- und Balneotherapie gehören folgende Personen an:
+§ 67. (1) Der Abschlussprüfungskommission für Elektrotherapie bzw. Hydro- und Balneotherapie bzw. Basismobilisation gehören folgende Personen an:
 - 1. ein vom Landeshauptmann entsandter fachkundiger Arzt oder dessen Stellvertreter als Vorsitzender,
 - 2. der medizinisch-wissenschaftliche Leiter der jeweiligen Ausbildung für Spezialqualifikationen oder dessen Stellvertreter,
 - 3. der fachspezifische und organisatorische Leiter der jeweiligen Ausbildung für Spezialqualifikationen oder dessen Stellvertreter sowie
@@ -790,25 +791,25 @@ Kommissionelle Abschlussprüfung für Spezialqualifikationen
 (4) Die Abschlussprüfungskommission ist beschlussfähig, wenn alle Mitglieder oder deren Stellvertreter gemäß § 68 geladen wurden und neben dem Vorsitzenden oder dessen Stellvertreter mindestens drei weitere Kommissionsmitglieder anwesend sind.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40041130","since":"2003-04-01"} -->
+<!-- {"label":"§ 68","id":"NOR40174933","since":"2015-09-01","amended_by":"BGBl. II Nr. 270/2015"} -->
 
 **Ablauf der kommissionellen Abschlussprüfung für Spezialqualifikationen, Abschlussprüfungsprotokoll**
-§ 68. §§ 36 und 37 gelten auch für den Ablauf der kommissionellen Abschlussprüfung für Elektrotherapie bzw. Hydro- und Balneotherapie.
+§ 68. §§ 36 und 37 gelten auch für den Ablauf der kommissionellen Abschlussprüfung für Elektrotherapie bzw. Hydro- und Balneotherapie bzw. Basismobilisation.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40041131","since":"2003-04-01"} -->
+<!-- {"label":"§ 69","id":"NOR40174934","since":"2015-09-01","amended_by":"BGBl. II Nr. 270/2015"} -->
 
 **Beurteilung der kommissionellen Abschlussprüfung für Spezialqualifikationen**
-§ 69. (1) Die kommissionelle Abschlussprüfung für Elektrotherapie bzw. Hydro- und Balneotherapie ist mit “ausgezeichnet bestanden”, “bestanden” oder “nicht bestanden” zu beurteilen.
-(2) Die Gesamtbeurteilung “ausgezeichnet bestanden” ist gegeben, wenn alle Sachgebiete der Prüfung mit “ ausgezeichnet bestanden” beurteilt wurden.
-(3) Die Gesamtbeurteilung “bestanden” ist gegeben, wenn alle Sachgebiete der kommissionellen Prüfung zumindest mit “bestanden” beurteilt wurden.
+§ 69. (1) Die kommissionelle Abschlussprüfung für Elektrotherapie bzw. Hydro- und Balneotherapie bzw. Basismobilisation ist mit „ausgezeichnet bestanden“, „bestanden“ oder „nicht bestanden“ zu beurteilen.
+(2) Die Gesamtbeurteilung „ausgezeichnet bestanden“ ist gegeben, wenn alle Sachgebiete der Prüfung mit „ ausgezeichnet bestanden“ beurteilt wurden.
+(3) Die Gesamtbeurteilung „bestanden“ ist gegeben, wenn alle Sachgebiete der kommissionellen Prüfung zumindest mit „bestanden“ beurteilt wurden.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40041132","since":"2003-04-01"} -->
+<!-- {"label":"§ 70","id":"NOR40174935","since":"2015-09-01","amended_by":"BGBl. II Nr. 270/2015"} -->
 
 **Zeugnis für Spezialqualifikationen**
-§ 70. (1) Über die Beurteilung der Leistungen im Rahmen der kommissionellen Abschlussprüfung für Elektrotherapie bzw. Hydro- und Balneotherapie hat die Abschlussprüfungskommission für Elektrotherapie bzw. Hydro- und Balneotherapie ein Zeugnis für die jeweilige Spezialqualifikation auszustellen.
-(2) Das Zeugnis für Elektrotherapie bzw. Hydro- und Balneotherapie ist den Absolventen der Ausbildung für Elektrotherapie bzw. Hydro- und Balneotherapie spätestens vier Wochen nach der Prüfung für Elektrotherapie bzw. Hydro- und Balneotherapie auszufolgen.
+§ 70. (1) Über die Beurteilung der Leistungen im Rahmen der kommissionellen Abschlussprüfung für Elektrotherapie bzw. Hydro- und Balneotherapie bzw. Basismobilisation hat die Abschlussprüfungskommission für Elektrotherapie bzw. Hydro- und Balneotherapie bzw. Basismobilisation ein Zeugnis für die jeweilige Spezialqualifikation auszustellen.
+(2) Das Zeugnis für Elektrotherapie bzw. Hydro- und Balneotherapie bzw. Basismobilisation ist den Absolventen der Ausbildung für Elektrotherapie bzw. Hydro- und Balneotherapie bzw. Basismobilisation spätestens vier Wochen nach der Prüfung für Elektrotherapie bzw. Hydro- und Balneotherapie bzw. Basismobilisation auszufolgen.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR40041133","since":"2003-04-01"} -->
