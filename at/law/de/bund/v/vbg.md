@@ -3424,6 +3424,12 @@ des Gehaltsgesetzes 1956.
 - 5. Die datums- und uhrzeitmäßige Festlegung nach § 29g Abs. 5 ist nicht erforderlich, wenn die Zeit der Dienstfreistellung auf Grund der Lehrfächerverteilung im Stundenplan bereits berücksichtigt ist.
 (2) § 29g ist auf Vertragslehrer, die eine im § 8 Abs. 1 BDG 1979 angeführte Leitungsfunktion ausüben, und auf Klassenlehrer nicht anzuwenden.
 
+## § 91f
+<!-- {"label":"§ 91f","id":"NOR40168550","since":"2015-09-01","amended_by":"BGBl. I Nr. 32/2015"} -->
+
+**Kündigung der Vertragslehrer des Entlohnungsschemas I L**
+§ 91f. Bei Vertragslehrern des Entlohnungsschemas I L mit einer Gesamtverwendungsdauer als Lehrkraft an einer im § 90c Abs. 3 angeführten Einrichtung von weniger als sieben Jahren ist der Kündigungsgrund des § 32 Abs. 4 auch dann erfüllt, wenn der Vertragslehrer nicht mehr innerhalb des Landesschulratsbereiches an einer Schule (oder an mehreren Schulen) zumindest im Ausmaß seiner gesicherten Stunden beschäftigt werden kann. Die im § 32 Abs. 4 enthaltene Kündigungsbeschränkung ist auch in diesem Fall anzuwenden.
+
 ## § 91g
 <!-- {"label":"§ 91g","id":"NOR40160577","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
 
