@@ -30,6 +30,7 @@ language_status: "official"
 - 1. die Bestimmungen dieses Abschnittes oder
 - 2. die Bestimmungen des 3. Abschnittes
 Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werden, sie ist Voraussetzung für das Zustandekommen des Dienstvertrages und nicht widerruflich. Die Festlegung wirkt auch für alle später begründeten Dienstverhältnisse als Landesvertragslehrperson zum selben oder zu einem anderen Land. Eine gemäß § 37 Abs. 2 des Vertragsbedienstetengesetzes 1948 (VBG), BGBl. Nr. 86, für ein Dienstverhältnis als Vertragslehrperson des Bundes getroffene Festlegung wirkt auch für ein später begründetes Dienstverhältnis als Landesvertragslehrperson.
+(2a) Auf Landesvertragslehrpersonen ist § 37 Abs. 2a VBG anzuwenden.
 (3) Personen, die vor dem Beginn des Schuljahres 2014/2015 schon einmal in einem öffentlich-rechtlichen oder in einem vertraglichen Dienstverhältnis zum Bund oder zu einem Land als Lehrperson gestanden sind, unterliegen den Bestimmungen des 3. Abschnitts.
 (4) Auf Landesvertragslehrpersonen ist der Abschnitt I des VBG in der jeweils geltenden Fassung (einschließlich der in Novellen enthaltenen Bestimmungen), insoweit mit den in Abs. 5 vorgesehenen Maßgaben anzuwenden, als dieser Abschnitt nicht anderes bestimmt. Nicht anzuwenden sind jedoch jene Bestimmungen des Abschnittes I des VBG, die sich ausschließlich auf Vertragsbedienstete anderer Entlohnungsschemata beziehen.
 (5) An die Stelle des Dienstverhältnisses zum Bund tritt das Dienstverhältnis zu dem betreffenden Bundesland. Sofern auf ein früheres oder gleichzeitiges Dienstverhältnis zu einem Bundesland Bezug genommen wird, ist an dessen Stelle ein früheres oder gleichzeitiges Dienstverhältnis zu einem anderen Bundesland oder zum Bund zu verstehen. Die Zuständigkeit als Dienstgeber richtet sich nach § 27. Die Zuständigkeit für die Auswahl der Mitarbeitervorsorgekasse richtet sich nach § 27. Bezüglich der Erlassung von Verordnungen (Art. 14a Abs. 3 letzter Satz des Bundes-Verfassungsgesetzes in der Fassung von 1929) richtet sich die Zuständigkeit nach § 32 Abs. 2.
@@ -38,6 +39,7 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (8) Auf den Schutz der Sicherheit, des Lebens und der Gesundheit der Landesvertragslehrpersonen ist der 9a. Abschnitt des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes – LLDG 1985, BGBl. Nr. 296, anzuwenden.
 (9) Auf Landesvertragslehrpersonen sind die §§ 118 und 119 des land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes – LLDG 1985, BGBl. Nr. 296, mit der Maßgabe anzuwenden, dass an die Stelle des Ausdrucks „Lehrer des Aktiv- und Ruhestandes“ der Ausdruck „Landesvertragslehrpersonen sowie Personen, die aufgrund eines Dienstverhältnisses nach dem LLVG eine Pension nach dem Allgemeinen Sozialversicherungsgesetz – ASVG, BGBl. Nr. 189/1955, oder nach dem Allgemeinen Pensionsgesetz, BGBl. I Nr. 142/2004, oder, wenn eine Pension gemäß § 86 Abs. 3 Z 2 letzter Satz ASVG nicht angefallen ist und sie nicht gemäß § 4 Abs. 1 Z 8 ASVG versichert sind, Übergangsgeld gemäß § 306 ASVG beziehen“ tritt.
 (10) Auf Landesvertragslehrpersonen ist die Reisegebührenvorschrift 1955, BGBl. Nr. 133, anzuwenden.
+(10a) Für Abgeltungen im Zusammenhang mit abschließenden Prüfungen an land- und forstwirtschaftlichen Fachschulen ist § 47b VBG sinngemäß anzuwenden, sofern in den landesgesetzlichen Schulgesetzen vergleichbare Regelungen für Abschlussprüfungen festgelegt sind.
 (11) § 6 ist auch auf Landeslehrer gemäß § 1 LLDG 1985 und auf Landesvertragslehrpersonen im Sinne des § 27 Abs. 1a anzuwenden, wenn sie der Bestellung zur Mentorin oder zum Mentor zustimmen.
 (12) Auf Landesvertragslehrpersonen ist § 124f LLDG 1985 anzuwenden.
 (13) Solange der Bund ganz oder teilweise die Kosten der Besoldung der Landeslehrpersonen trägt (Art. IV des Bundesverfassungsgesetzes vom 28. April 1975, BGBl. Nr. 316/1975), darf den Landesvertragslehrpersonen die Tätigkeit der Landesvertragslehrperson, die mit der verwaltungsmäßigen Unterstützung und Vertretung der Schulleitung betraut ist (§ 8 Abs. 17a) und die Funktion der Abteilungsvorstehung nur im Einvernehmen mit dem Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft übertragen werden.
@@ -190,6 +192,36 @@ auf die Unterrichtsverpflichtung anzurechnen.
 § 10. (1) Auf Landesvertragslehrpersonen, die Privatschulen zur Dienstleistung zugewiesen sind, ist § 46 BDG 1979 mit der Maßgabe anzuwenden, dass sie auch über Tatsachen, deren Geheimhaltung im Interesse der Privatschule geboten ist, Stillschweigen zu bewahren haben.
 (2) Die während der Hauptferien beurlaubte Landesvertragslehrperson hat für ihre Erreichbarkeit angemessene Vorsorge zu treffen. Eine Landesvertragslehrperson in der Funktion Schulleitung hat diese Vorsorge auch für die Zeit der Weihnachts-, Semester- und Osterferien zu treffen. Die gerechtfertigt vom Dienst abwesende Landesvertragslehrperson hat die Aufenthaltnahme außerhalb des Wohnsitzes der unmittelbar vorgesetzten Dienststelle zu melden.
 (3) § 56 BDG 1979 ist auf Landesvertragslehrpersonen mit der Maßgabe anzuwenden, dass der Betrieb einer Privatschule oder einer Privatlehr- und Erziehungsanstalt sowie die Erteilung des Privatunterrichtes an Schülerinnen oder Schüler der eigenen Schule und die Aufnahme solcher Schülerinnen und Schüler in Kost und Quartier der vorhergehenden Genehmigung der Personalstelle bedarf.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40185807","since":"2015-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
+
+**Sabbatical**
+§ 11. Die §§ 20a und 20b VBG sind auf Landesvertragslehrpersonen mit folgenden Abweichungen anzuwenden:
+- 1. Die Rahmenzeit und die Freistellung haben grundsätzlich volle Schuljahre zu umfassen. Als Schuljahr gilt dabei jeweils der Zeitraum vom 1. September bis zum 31. August.
+- 1a. Bei Enden des Dienstverhältnisses während des letzten Schuljahres der Rahmenzeit tritt, wenn zum Zeitpunkt des Endens die Anspruchsvoraussetzungen für eine Pensionsleistung wegen Erreichens des gesetzlichen Pensionsalters nach dem ASVG erfüllt sind, an die Stelle des vollen Schuljahres der Zeitraum vom 1. September bis zum Ende des Dienstverhältnisses. Die Rahmenzeit (samt der Zeit der Freistellung) kann in diesem Fall bis zum 31. Dezember des Jahres, in dem das Dienstverhältnis endet, erstreckt werden.
+- 2. Auf die nach den §§ 20, 21 und 22 gebührenden Dienstzulagen ist die Aliquotierungsbestimmung des § 20b Abs. 1 VBG nicht anzuwenden.
+- 3. Während der Freistellung gebühren die in Z 2 angeführten Zulagen nicht.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40185808","since":"2015-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
+
+**Ferien und Urlaub, Pflegefreistellung, Karenzurlaub**
+§ 12. (1) An Stelle der §§ 27 bis 28b VBG sind auf die Ferien und den Urlaub der Landesvertragslehrpersonen die folgenden Abs. 2 bis 5 anzuwenden.
+(2) Landesvertragslehrpersonen haben, wenn für die klaglose Erledigung dringender Amtsgeschäfte vorgesorgt ist und nicht besondere dienstliche Rücksichten (Abhaltung von Prüfungen und dergleichen) die persönliche Anwesenheit am Dienstort erfordern, Anspruch auf einen Urlaub während der Hauptferien, der frühestens nach Abwicklung der sie betreffenden Schlussgeschäfte beginnt und mit dem Montag vor Beginn des folgenden Schuljahres endet.
+(3) Während der sonstigen Ferien haben Landesvertragslehrpersonen gegen Meldung bei ihren Vorgesetzten die Befugnis zur Entfernung vom Dienstort, wenn nicht besondere dienstliche Verhältnisse ihre Anwesenheit an der Schule erfordern.
+(4) Eine Landesvertragslehrperson kann aus wichtigen dienstlichen Gründen während eines Ferienurlaubes zur Dienstleistung zurückberufen werden. In diesem Falle ist ihr, sobald es der Dienst gestattet, die Fortsetzung des Ferienurlaubes zu ermöglichen.
+(5) Ist die Landesvertragslehrperson aus dem Urlaub zurückberufen worden, sind ihr die hierdurch entstandenen unvermeidlichen Mehrauslagen zu ersetzen, soweit sie nicht gemäß § 15 der Reisegebührenvorschrift 1955, BGBl. Nr. 133, zu ersetzen sind. Die Ersatzpflicht umfasst auch die entstandenen unvermeidlichen Mehrauslagen für die mit ihr im gemeinsamen Haushalt lebenden nahen Angehörigen im Sinne des § 29f Abs. 2 VBG, wenn ihnen eine Fortsetzung des Urlaubes ohne die Landesvertragslehrperson nicht zumutbar ist.
+(6) § 29f VBG ist auf Landesvertragslehrpersonen mit folgenden Abweichungen anzuwenden:
+- 1. Die Pflegefreistellung ist in vollen Unterrichtsstunden zu verbrauchen.
+- 2. Durch den Verbrauch
+  - a) der Pflegefreistellung nach § 29f Abs. 1 VBG dürfen je Schuljahr nicht mehr als 24 Wochenstunden,
+  - b) der Pflegefreistellung nach § 29f Abs. 4 VBG dürfen je Schuljahr nicht mehr als 24 weitere Wochenstunden
+an Dienstleistung entfallen.
+- 3. Diese Zahl vermindert sich entsprechend, wenn die Landesvertragslehrperson nicht vollbeschäftigt ist. Die Zahl erhöht sich entsprechend, wenn das Ausmaß der Unterrichtsverpflichtung überschritten wird.
+- 4. Bei der Anwendung des § 29f Abs. 6 erster Satz VBG tritt an die Stelle des Kalenderjahres das Schuljahr.
+- 5. § 29f Abs. 6 zweiter Satz, Abs. 7 und 8 VBG sind nicht anzuwenden.
+(7) § 13e GehG ist auf Landesvertragslehrpersonen mit der Maßgabe sinngemäß anzuwenden, dass an die Stelle des gesetzlichen Pensionsalters das Regelpensionsalter nach § 253 ASVG tritt.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40159393","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
@@ -372,9 +404,36 @@ Auf die Fünfjahresfrist ist § 32 Abs. 3 VBG sinngemäß anzuwenden.
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40185809","since":"2015-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
 
-§ 27. (Anm.: Abs. 1 und 1a treten mit 1.9.2015 in Kraft. Bis zum Ablauf des 31.8.2015 sind diese Bestimmungen in § 1 Abs. 1 und 1b in Geltung.)
+**3. Abschnitt**
+**Übergangsbestimmungen**
+§ 27. (1) Auf die Landesvertragslehrpersonen für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen finden folgende Vorschriften Anwendung:
+- a) das Vertragsbedienstetengesetz 1948 (VBG), BGBl. Nr. 86,
+- b) die Reisegebührenvorschrift 1955, BGBl. Nr. 133,
+- c) die §§ 118 und 119 sowie § 124f des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296.
+(1a) Die Bestimmungen dieses Abschnittes gelten für Landesvertragslehrpersonen, die vor dem Beginn des Schuljahres 2019/2020 in ein Dienstverhältnis als Landesvertragslehrperson aufgenommen werden, wenn nicht anlässlich ihrer Anstellung die Anwendung der Sonderbestimmungen für Vertragslehrpersonen im Pädagogischen Dienst schriftlich festgelegt worden ist (§ 2 Abs. 2).
 (1b) Die den Bestimmungen dieses Bundesgesetzes unterliegenden Landesvertragslehrpersonen werden in das durch Bundesgesetz BGBl. I Nr. 32/2015 neu geschaffene Besoldungssystem gemäß § 94a VBG in Verbindung mit den §§ 169c und 169d GehG übergeleitet.
-(Anm.: Abs. 2bis 4 treten mit 1.9.2015 in Kraft. Bis zum Ablauf des 31.8.2015 sind diese Bestimmungen in § 1 Abs. 2 bis 4 in Geltung.)
+(2) Die im Sinne des Abs. 1 anzuwendenden gesetzlichen Vorschriften finden in ihrer jeweils geltenden Fassung (einschließlich der in den Novellen zu diesen Vorschriften sonst enthaltenen Bestimmungen), soweit sie für Bundesvertragslehrer gelten, mit der Maßgabe Anwendung, daß
+- a) an die Stelle des Dienstverhältnisses zum Bund das Dienstverhältnis zu dem betreffenden Bundesland tritt; bei der Anwendung des § 90k Abs. 1 VBG sind die bei mehreren Bundesländern oder beim Bund zurückgelegten Zeiten zusammenzuzählen;
+- b) sofern in diesen Vorschriften auf ein früheres oder gleichzeitiges Dienstverhältnis zu einem Bundesland Bezug genommen wird, an dessen Stelle ein früheres oder gleichzeitiges Dienstverhältnis zu einem anderen Bundesland oder zum Bund zu verstehen ist,
+- c) bezüglich der Erlassung von Verordnungen (§ 1 Abs. 3 des Lehrerdienstrechts-Kompetenzgesetzes, BGBl. Nr. 88/1948) sich die Zuständigkeit nach § 32 Abs. 2 richtet,
+- d) sich die Zuständigkeiten als Dienstgeber nach § 28 richten und
+- e) abweichend von den Bestimmungen des § 91c Abs. 1 VBG sich der Erholungsurlaub der Landesvertragslehrpersonen nach den Urlaubsvorschriften für die unter die Bestimmungen des land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsüberleitungsgesetzes, BGBl. Nr. 176/1966, fallenden land- und forstwirtschaftlichen Landeslehrer bestimmt,
+- f) abweichend von § 90a VBG sich die Aufnahme von Landesvertragslehrpersonen für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen nach den für die Bewerbung und Auswahl im Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetz 1985, BGBl. Nr. 296, vorgesehenen Regelungen bestimmt,
+- g) abweichend von § 35 Abs. 1 Z 2 VBG sich die Zuständigkeit für die Auswahl der Mitarbeitervorsorgekasse nach § 28 richtet,
+- h) an die Stelle des Ausdrucks „Lehrer“ in den §§ 118 und 119 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296, der Ausdruck „Land- und forstwirtschaftliche Landesvertragslehrpersonen sowie Personen, die aufgrund eines Dienstverhältnisses nach dem Land- und forstwirtschaftlichen Landesvertragslehrergesetz eine Pension nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, oder, wenn die Pension gemäß § 86 Abs. 3 Z 2 letzter Satz ASVG nicht angefallen ist und sie nicht gemäß § 4 Abs. 1 Z 8 ASVG versichert sind, Übergangsgeld gemäß § 306 ASVG beziehen“ tritt,
+- i) bezüglich
+  - aa) der vorübergehenden Verwendung von Landesvertragslehrpersonen bei einer Dienststelle der Landesverwaltung (einschließlich des land- und forstwirtschaftlichen Förderungsdienstes) oder einer in der Verwaltung des Bundes stehenden Schule (einschließlich der Land- und forstwirtschaftlichen berufspädagogischen Akademie) § 22 Abs. 1 erster Satz,
+  - bb) der Mitverwendung für Unterrichtstätigkeiten im Bereich der Lehreraus- und Lehrerfortbildung § 22 Abs. 1 zweiter Satz,
+  - cc) der vorübergehenden Mitverwendung von Berufsschullehrpersonen an einer Berufsschule eines anderen Landes § 22 Abs. 1a,
+sowie § 22 Abs. 2 bis 4 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes anzuwenden sind,
+- j) bezüglich der Voraussetzungen für die Einreihung in die Entlohnungsgruppen Artikel II der Anlage zum Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetz 1985 anzuwenden ist.
+- k) sich die Betrauung mit der Leitung bzw. die Besetzung von Leiterinnen- und Leiterstellen nach den für die Betrauung bzw. Bewerbung und Auswahl im Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetz vorgesehenen Regelungen bestimmt. An die Stelle des Reihungskriteriums „Leistungsfeststellung“ tritt für Landesvertragslehrpersonen die bisherige Bewährung bei der Erfüllung pädagogischer Aufgaben (Erfolge im Unterricht und in der Erziehung) und administrativer Aufgaben an Schulen.
+- l) Für Abgeltungen im Zusammenhang mit abschließenden Prüfungen an land- und forstwirtschaftlichen Fachschulen ist § 47b VBG sinngemäß anzuwenden, sofern in den landesgesetzlichen Schulgesetzen vergleichbare Regelungen für Abschlussprüfungen festgelegt sind.
+(3) Landesvertragslehrpersonen führen:
+- 1. in der Entlohnungsgruppe l 1 die Verwendungsbezeichnung „Professorin d. (unter Hinzufügung der Bezeichnung der Schule)“ oder „Professor d. (unter Hinzufügung der Bezeichnung der Schule)“,
+- 2. in der Entlohnungsgruppe l 2 je nach Verwendung die Verwendungsbezeichnung „Berufsschullehrerin“ oder „Berufsschullehrer“ oder „Fachschullehrerin“ oder „Fachschullehrer“ sowie
+- 3. als Lehrperson für einzelne Gegenstände die Verwendungsbezeichnung mit einem den betreffenden Unterrichtsgegenstand bezeichnenden Zusatz: zB „Religionslehrerin“ oder „Religionslehrer“, „Sprachlehrerin“ oder „Sprachlehrer“, „Lehrerin für Musikerziehung“ oder „Lehrer für Musikerziehung“ sowie „Lehrerin für Werkerziehung“ oder „Lehrer für Werkerziehung“.
+(4) Abweichend von Abs. 3 führt die Leiterin oder der Leiter einer Fachschule die Verwendungsbezeichnung „Fachschuldirektorin“ oder „Fachschuldirektor“ bzw. einer Berufsschule die Verwendungsbezeichnung „Berufsschuldirektorin“ oder „Berufsschuldirektor“.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40171987","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
