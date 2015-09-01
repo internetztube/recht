@@ -141,12 +141,12 @@ Mit Pflichtschulen verbundene Schulpatronate sind aufgehoben und können nicht n
 (5) Über die Organisationsform gemäß Abs. 2 zweiter Satz, Abs. 3 Z 1 und 2 und Abs. 4 entscheidet nach den örtlichen Verhältnissen die Landesregierung nach Anhörung des Schulforums, des Schulerhalters und des Landesschulrates (Kollegium).
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40014510","since":"2011-09-01","amended_by":"LGBl. Nr. 35/2013"} -->
+<!-- {"label":"§ 12","id":"LBG40018219","since":"2015-09-01","amended_by":"LGBl. Nr. 67/2016"} -->
 
 **§ 12**
 **Lehrer**
 (1) Der Unterricht in jeder Volksschulklasse ist - abgesehen von einzelnen Unterrichtsgegenständen und einzelnen Unterrichtsstunden - durch einen Klassenlehrer zu erteilen. Für noch nicht schulreife Kinder (bei gemeinsamer Führung von Schulstufen der Grundstufe I), für Kinder mit sonderpädagogischem Förderbedarf sowie für Kinder mit nicht deutscher Muttersprache, welche die Unterrichtssprache nicht ausreichend beherrschen, kann ein entsprechend ausgebildeter Lehrer zusätzlich eingesetzt werden.
-(2) Für jede Volksschule sind ein Leiter, für jede Volksschulklasse ein Klassenlehrer und die erforderlichen Lehrer für einzelne Gegenstände zu bestellen. An ganztägigen Schulformen kann für die Leitung der Tagesbetreuung eine Lehrerin bzw. ein Lehrer oder eine Erzieherin bzw. ein Erzieher vorgesehen werden; für die gegenstandsbezogene Lernzeit sind die erforderlichen Lehrerinnen und Lehrer, für die individuelle Lernzeit die erforderlichen Lehrerinnen und Lehrer oder Erzieherinnen und Erzieher sowie für die Freizeit die erforderlichen Lehrerinnen und Lehrer, Erzieherinnen und Erzieher oder Freizeitpädagoginnen und Freizeitpädagogen zu bestellen.
+(2) Für jede Volksschule sind ein Leiter, für jede Volksschulklasse ein Klassenlehrer und die erforderlichen Lehrer für einzelne Gegenstände zu bestellen. An ganztägigen Schulformen kann für die Leitung der Tagesbetreuung eine Lehrerin bzw. ein Lehrer oder eine Erzieherin bzw. ein Erzieher vorgesehen werden; für die gegenstandsbezogene Lernzeit sind die erforderlichen Lehrerinnen und Lehrer, für die individuelle Lernzeit die erforderlichen Lehrerinnen und Lehrer oder Erzieherinnen und Erzieher sowie für die Freizeit die erforderlichen Lehrerinnen und Lehrer, Erzieherinnen und Erzieher oder Freizeitpädagoginnen und Freizeitpädagogen zu bestellen. Für die Freizeit können auch andere auf Grund besonderer Qualifikation zur Erfüllung der Aufgaben im Freizeitteil geeignete Personen (§ 8 lit. j sublit. cc Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Gesetzes BGBl. I Nr. 104/2015) bestellt werden. Der Einsatz solcher qualifizierter Personen ist auch dann zulässig, wenn diese nicht Bedienstete einer Gebietskörperschaft oder eines Gemeindeverbandes sind und durch diese Personen der Nachweis über das Nichtvorliegen einer strafrechtlichen Verurteilung oder Eintragung durch Vorlage von Bescheinigungen nach § 10 Abs. 1 und 1a Strafregistergesetz 1968, BGBl. Nr. 277/1968, in der Fassung des Gesetzes BGBl. I Nr. 107/2014, erbracht wird.
 (3) Hiedurch werden die Vorschriften des Lehrerdienstrechtes, bei Religionslehrern auch jene des Religionsunterrichtsrechtes, nicht berührt.
 (4) In Klassen, in denen Schülerinnen oder Schüler mit sonderpädagogischem Förderbedarf unterrichtet werden, sind zusätzliche Planstellen für Lehrerinnen oder Lehrer vorzusehen. Dabei ist auf Art und Ausmaß der Behinderung der Schülerinnen oder Schüler mit sonderpädagogischem Förderbedarf Rücksicht zu nehmen. Benötigt eine Schülerin oder ein Schüler bloß pflegerische Hilfe, dürfen keine zusätzlichen Planstellen für Lehrerinnen oder Lehrer vorgesehen werden.
 
@@ -193,12 +193,12 @@ Die in Z 3 genannte Hauptschule und die in Z 4 genannten Hauptschulklassen dürf
 (4) Über die Organisationsform gemäß Abs. 1 Z 1 und 2 sowie Abs. 2 und 3 entscheidet die Landesregierung nach Anhörung des Schulforums, des Schulerhalters und des Landesschulrates (Kollegium).
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40007955","since":"2007-09-01","amended_by":"LGBl. Nr. 56/2007"} -->
+<!-- {"label":"§ 16","id":"LBG40018220","since":"2015-09-01","amended_by":"LGBl. Nr. 67/2016"} -->
 
 **§ 16**
 **Lehrer**
 (1) Der Unterricht in den Hauptschulklassen ist durch Fachlehrerinnen oder Fachlehrer zu erteilen. Für den Unterricht von Schülerinnen oder Schülern mit sonderpädagogischem Förderbedarf sind entsprechend ausgebildete Lehrerinnen oder Lehrer zusätzlich einzusetzen; für einzelne Unterrichtsgegenstände dürfen mit ihrer Zustimmung auch Lehrerinnen oder Lehrer eingesetzt werden, die keine besondere Ausbildung zur sonderpädagogischen Förderung besitzen. In Klassen, in denen Schülerinnen oder Schüler mit sonderpädagogischem Förderbedarf unterrichtet werden, sind zusätzliche Planstellen für Lehrerinnen oder Lehrer vorzusehen. Dabei ist auf Art und Ausmaß der Behinderung der Schülerinnen oder Schüler mit sonderpädagogischem Förderbedarf Rücksicht zu nehmen. Benötigt eine Schülerin oder ein Schüler bloß pflegerische Hilfe, dürfen keine zusätzlichen Planstellen für Lehrerinnen oder Lehrer vorgesehen werden.
-(2) Für jede Hauptschule sind ein Leiter und die erforderlichen weiteren Lehrer zu bestellen.
+(2) Für jede Hauptschule sind ein Leiter und die erforderlichen weiteren Lehrer zu bestellen. An ganztägigen Schulformen kann für die Leitung der Tagesbetreuung eine Lehrerin bzw. ein Lehrer oder eine Erzieherin bzw. ein Erzieher vorgesehen werden; für die gegenstandsbezogene Lernzeit sind die erforderlichen Lehrerinnen und Lehrer, für die individuelle Lernzeit die erforderlichen Lehrerinnen und Lehrer oder Erzieherinnen und Erzieher sowie für die Freizeit die erforderlichen Lehrerinnen und Lehrer, Erzieherinnen und Erzieher oder Freizeitpädagoginnen und Freizeitpädagogen zu bestellen. Für die Freizeit können auch andere auf Grund besonderer Qualifikation zur Erfüllung der Aufgaben im Freizeitteil geeignete Personen (§ 8 lit. j sublit. cc Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Gesetzes BGBl. I Nr. 104/2015) bestellt werden. Der Einsatz solcher qualifizierter Personen ist auch dann zulässig, wenn diese nicht Bedienstete einer Gebietskörperschaft oder eines Gemeindeverbandes sind und durch diese Personen der Nachweis über das Nichtvorliegen einer strafrechtlichen Verurteilung oder Eintragung durch Vorlage von Bescheinigungen nach § 10 Abs. 1 und 1a Strafregistergesetz 1968, BGBl. Nr. 277/1968, in der Fassung des Gesetzes BGBl. I Nr. 107/2014, erbracht wird.
 (3) Die Bestimmungen des § 12 Abs. 2 zweiter Satz und Abs. 3 sind anzuwenden.
 
 ## § 17
@@ -242,12 +242,12 @@ Die in Z 3 genannte Neue Mittelschule und die in Z 4 genannten Klassen der Neuen
 (4) Über die Organisationsform gemäß Abs. 1 Z 1 und 2 sowie Abs. 2 und 3 entscheidet die Landesregierung nach Anhörung des Schulforums, des Schulerhalters und des Landesschulrates (Kollegium) sowie des beim Bundeskanzleramt eingerichteten Volksgruppenbeirats für die kroatische bzw. ungarische Volksgruppe.
 
 ## § 17c
-<!-- {"label":"§ 17c","id":"LBG40014534","since":"2012-09-01","amended_by":"LGBl. Nr. 35/2013"} -->
+<!-- {"label":"§ 17c","id":"LBG40018221","since":"2015-09-01","amended_by":"LGBl. Nr. 67/2016"} -->
 
 **§ 17c**
 **Lehrerinnen und Lehrer**
-(1) Der Unterricht in den Klassen der Neuen Mittelschule ist durch Fachlehrerinnen oder Fachlehrer zu erteilen. Für den Unterricht von Schülerinnen oder Schülern mit sonderpädagogischem Förderbedarf sind entsprechend ausgebildete Lehrerinnen oder Lehrer zusätzlich einzusetzen. Dabei ist auf Art und Ausmaß der Behinderung der Schülerinnen oder Schüler mit sonderpädagogischem Förderbedarf sowie auf die vorhandenen Ressourcen Rücksicht zu nehmen.
-(2) Für jede Neue Mittelschule sind eine Leiterin oder ein Leiter und die erforderlichen weiteren Lehrerinnen und Lehrer zu bestellen.
+(1) Der Unterricht in den Klassen der Neuen Mittelschule ist durch Fachlehrerinnen oder Fachlehrer zu erteilen. Für den Unterricht von Schülerinnen oder Schülern mit sonderpädagogischem Förderbedarf sind entsprechend ausgebildete Lehrerinnen oder Lehrer zusätzlich einzusetzen. Dabei ist auf Art und Ausmaß der Behinderung der Schülerinnen oder Schüler mit sonderpädagogischem Förderbedarf sowie auf die vorhandenen Ressourcen Rücksicht zu nehmen. Weiters können im Rahmen des genehmigten Stellenplanes in den Pflichtgegenständen Deutsch, Lebende Fremdsprache und Mathematik sowie bei Bedarf in Pflichtgegenständen eines (schulautonomen) Schwerpunktbereiches entsprechend ausgebildete Lehrerinnen und Lehrer zusätzlich eingesetzt werden.
+(2) Für jede Neue Mittelschule sind eine Leiterin oder ein Leiter und die erforderlichen weiteren Lehrerinnen und Lehrer zu bestellen. An ganztägigen Schulformen kann für die Leitung der Tagesbetreuung eine Lehrerin bzw. ein Lehrer oder eine Erzieherin bzw. ein Erzieher vorgesehen werden; für die gegenstandsbezogene Lernzeit sind die erforderlichen Lehrerinnen und Lehrer, für die individuelle Lernzeit die erforderlichen Lehrerinnen und Lehrer oder Erzieherinnen und Erzieher sowie für die Freizeit die erforderlichen Lehrerinnen und Lehrer, Erzieherinnen und Erzieher oder Freizeitpädagoginnen und Freizeitpädagogen zu bestellen. Für die Freizeit können auch andere auf Grund besonderer Qualifikation zur Erfüllung der Aufgaben im Freizeitteil geeignete Personen (§ 8 lit. j sublit. cc Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Gesetzes BGBl. I Nr. 104/2015) bestellt werden. Der Einsatz solcher qualifizierter Personen ist auch dann zulässig, wenn diese nicht Bedienstete einer Gebietskörperschaft oder eines Gemeindeverbandes sind und durch diese Personen der Nachweis über das Nichtvorliegen einer strafrechtlichen Verurteilung oder Eintragung durch Vorlage von Bescheinigungen nach § 10 Abs. 1 und 1a Strafregistergesetz 1968, BGBl. Nr. 277/1968, in der Fassung des Gesetzes BGBl. I Nr. 107/2014, erbracht wird.
 (3) Die Bestimmungen des § 12 Abs. 2 zweiter Satz und Abs. 3 sind anzuwenden.
 
 ## § 17d
@@ -272,7 +272,7 @@ Die in Z 3 genannte Neue Mittelschule und die in Z 4 genannten Klassen der Neuen
 (4) Sonderschulen können als ganztägige Sonderschulen geführt werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40016239","since":"2014-08-01","amended_by":"LGBl. Nr. 32/2014"} -->
+<!-- {"label":"§ 19","id":"LBG40018222","since":"2015-09-01","amended_by":"LGBl. Nr. 67/2016"} -->
 
 **§ 19**
 **Organisationsformen**
@@ -289,7 +289,7 @@ Auf Sonderschulen, die nach dem Lehrplan der Volksschule geführt werden, findet
 - f) Sonderschule für sehbehinderte Kinder;
 - g) Sonderschule für blinde Kinder (Blindeninstitut);
 - h) Sondererziehungsschule (für erziehungsschwierige Kinder);
-- i) Sonderschule für schwerstbehinderte Kinder.
+- i) Sonderschule für Kinder mit erhöhtem Förderbedarf.
 (3) Die im Absatz 2 unter lit. b bis h angeführten Sonderschulen tragen unter Bedachtnahme auf den Lehrplan, nach dem sie geführt werden, die Bezeichnung “Volksschule”, “Hauptschule”, “Neue Mittelschule“ oder “Polytechnische Schule”, in den Fällen der lit. b bis g unter Beifügung der Art der Behinderung; dies gilt sinngemäß für derartige Sonderschulklassen.
 (4) In Krankenanstalten und ähnlichen Einrichtungen können für schulpflichtige Kinder nach Maßgabe der gesundheitlichen Voraussetzungen Klassen oder ein kursmäßiger Unterricht nach dem Lehrplan der Volksschule, der Hauptschule, der Neuen Mittelschule, des Polytechnischen Lehrganges oder einer Sonderschule eingerichtet werden. Unter der Voraussetzung einer entsprechenden Anzahl solcher Klassen und Kurse können auch “Heilstättenschulen” eingerichtet werden.
 (5) Den im Abs. 2 angeführten Arten von Sonderschulen können Klassen für mehrfach behinderte Kinder angeschlossen werden. Unter der Voraussetzung einer entsprechenden Anzahl solcher Klassen können auch Sonderschulen für mehrfach behinderte Kinder geführt werden.
@@ -297,18 +297,18 @@ Auf Sonderschulen, die nach dem Lehrplan der Volksschule geführt werden, findet
 (7) Über die Organisationsform entscheidet die Landesregierung nach Anhörung des Schulerhalters und des Landesschulrates (Kollegium). Bei Sonderschulen, die nach dem Lehrplan der Volksschule geführt werden, hat die Landesregierung vor der Entscheidung über die Organisationsform gemäß § 11 Abs. 2 das Schulforum, den Schulerhalter und den Landesschulrat (Kollegium) anzuhören.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG12005264","since":"1995-06-23"} -->
+<!-- {"label":"§ 20","id":"LBG40018223","since":"2015-09-01","amended_by":"LGBl. Nr. 67/2016"} -->
 
 **§ 20**
 **Lehrer**
-Die Vorschriften der §§ 12 und 16 finden unter Bedachtnahme auf die Organisationsform der Sonderschule sinngemäß Anwendung.
+Die Vorschriften der §§ 12, 16 und 17c finden unter Bedachtnahme auf die Organisationsform der Sonderschule sinngemäß Anwendung.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40014514","since":"2012-09-01","amended_by":"LGBl. Nr. 35/2013"} -->
+<!-- {"label":"§ 21","id":"LBG40018224","since":"2015-09-01","amended_by":"LGBl. Nr. 67/2016"} -->
 
 **§ 21**
 **Klassenschülerzahl**
-(1) Die Zahl der Schülerinnen oder Schüler in einer Klasse in einer Sonderschule für blinde Kinder, einer Sonderschule für Gehörlose und einer Sonderschule für schwerstbehinderte Kinder darf 6, die Zahl der Schülerinnen oder Schüler in einer Klasse in einer Sonderschule für sehbehinderte Kinder, einer Sonderschule für schwerhörige Kinder und einer Heilstättenschule darf 8 und die Zahl der Schülerinnen oder Schüler in einer Klasse in einer sonstigen Sonderschule darf 8 nicht übersteigen.
+(1) Die Zahl der Schülerinnen oder Schüler in einer Klasse in einer Sonderschule für blinde Kinder, einer Sonderschule für Gehörlose und einer Sonderschule für Kinder mit erhöhtem Förderbedarf darf 6, die Zahl der Schülerinnen oder Schüler in einer Klasse in einer Sonderschule für sehbehinderte Kinder, einer Sonderschule für schwerhörige Kinder und einer Heilstättenschule darf 8 und die Zahl der Schülerinnen oder Schüler in einer Klasse in einer sonstigen Sonderschule darf 8 nicht übersteigen.
 (2) Die Schülerzahl in Klassen für mehrfach behinderte Kinder richtet sich je nach den vorliegenden Behinderungen der Schüler nach Abs. 1 mit der Maßgabe, daß sie 8 nicht übersteigen darf.
 (3) Der Landesschulrat für Burgenland hat nach Maßgabe der sich aus den vom Bund gemäß Art. IV Abs. 2 des Bundesverfassungsgesetzes, BGBl. Nr. 215/1962, genehmigten Landeslehrerinnen- und Landeslehrerstellenplanes ergebenden Lehrerinnen- und Lehrerwochenstunden zu bestimmen unter welchen Voraussetzungen bestimmte Unterrichtsgegenstände in Schülerinnen- und Schülergruppen zu teilen sind. Dabei können Schülerinnen und Schüler mehrerer Klassen einer oder mehrerer Schulen zusammengefasst werden, soweit die auf Grund der Abs. 1 und 2 bestimmte Schülerinnen- und Schülerzahl nicht überschritten wird.
 (4) (Anm.: Abs. 4 entfallen mit LGBl. Nr. 35/2013)
@@ -341,12 +341,12 @@ Die Vorschriften der §§ 12 und 16 finden unter Bedachtnahme auf die Organisati
 (3) Über die Organisationsform gemäß Abs. 1 Z 1 und 2 sowie Abs. 2 entscheidet die Landesregierung nach Anhörung des Schulforums, des Schulerhalters und des Landesschulrates (Kollegium).
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG12006512","since":"1997-09-01","amended_by":"LGBl. Nr. 61/1997"} -->
+<!-- {"label":"§ 24","id":"LBG40018225","since":"2015-09-01","amended_by":"LGBl. Nr. 67/2016"} -->
 
 **§ 24**
 **Lehrer**
 (1) Der Unterricht in den Klassen des Polytechnischen Lehrganges ist durch Fachlehrer zu erteilen.
-(2) Für die Polytechnischen Schulen sind die erforderlichen Lehrer zu bestellen. Für Polytechnische Schulen, die als selbständige Schule geführt werden, ist überdies ein Leiter zu bestellen.
+(2) Für die Polytechnischen Schulen sind die erforderlichen Lehrer zu bestellen. Für Polytechnische Schulen, die als selbständige Schule geführt werden, ist überdies ein Leiter zu bestellen. An ganztägigen Schulformen kann für die Leitung der Tagesbetreuung eine Lehrerin bzw. ein Lehrer oder eine Erzieherin bzw. ein Erzieher vorgesehen werden; für die gegenstandsbezogene Lernzeit sind die erforderlichen Lehrerinnen und Lehrer, für die individuelle Lernzeit die erforderlichen Lehrerinnen und Lehrer oder Erzieherinnen und Erzieher sowie für die Freizeit die erforderlichen Lehrerinnen und Lehrer, Erzieherinnen und Erzieher oder Freizeitpädagoginnen und Freizeitpädagogen zu bestellen. Für die Freizeit können auch andere auf Grund besonderer Qualifikation zur Erfüllung der Aufgaben im Freizeitteil geeignete Personen (§ 8 lit. j sublit. cc Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Gesetzes BGBl. I Nr. 104/2015) bestellt werden. Der Einsatz solcher qualifizierter Personen ist auch dann zulässig, wenn diese nicht Bedienstete einer Gebietskörperschaft oder eines Gemeindeverbandes sind und durch diese Personen der Nachweis über das Nichtvorliegen einer strafrechtlichen Verurteilung oder Eintragung durch Vorlage von Bescheinigungen nach § 10 Abs. 1 und 1a Strafregistergesetz 1968, BGBl. Nr. 277/1968, in der Fassung des Gesetzes BGBl. I Nr. 107/2014, erbracht wird.
 (3) Die Bestimmungen des § 12 Abs. 2 zweiter Satz und Abs. 3 sind anzuwenden.
 
 ## § 25
@@ -549,7 +549,7 @@ würde.
 (5) Zu den Schulliegenschaften im Sinne dieses Gesetzes zählen insbesondere der Schulgrund, die Schulgebäude und die zur Schule gehörenden Nebengebäude, einzelne Schulräume, Lehrwerkstätten, Schulbauplätze, Turn- und Spielplätze, Pausenhöfe, Schulgärten, die im Schulgebäude oder in einem zur Schule gehörenden Nebengebäude untergebrachten Wohnungen für den Schulleiter, für die Lehrer und für den Schulwart sowie die öffentlichen Schülerheime.
 
 ## § 42
-<!-- {"label":"§ 42","id":"LBG40016243","since":"2014-08-01","amended_by":"LGBl. Nr. 32/2014"} -->
+<!-- {"label":"§ 42","id":"LBG40018226","since":"2015-09-01","amended_by":"LGBl. Nr. 67/2016"} -->
 
 **§ 42**
 **Schulerhaltungsbeiträge**
@@ -572,7 +572,7 @@ dies gilt auch für Schüler, deren Hauptwohnsitz in einem anderen Bundesland li
 (5) Für die Ermittlung der Schulerhaltungsbeiträge hat der ordentliche Schulsachaufwand zur Gänze und der außerordentliche Schulsachaufwand zur Hälfte als Grundlage zu dienen.
 (6) Die Aufteilung der Schulerhaltungsbeiträge nach Abs. 2 und 5 auf die beitragspflichtigen Gebietskörperschaften erfolgt im Verhältnis der Anzahl der am 1. Jänner eingeschriebenen Schülerinnen und Schüler zur Anzahl der in den beitragspflichtigen Gebietskörperschaften wohnhaften Schülerinnen und Schüler. Bei Berufsschulen ist für die Ermittlung der Schülerinnen- und Schülerzahl die Gesamtzahl der in den beitragspflichtigen Gebietskörperschaften beschäftigten Lehrlingen und wohnhaften berufsschulpflichtigen Personen in Ausbildungsverhältnissen und Personen, die zum Besuch der Berufsschule berechtigt sind, maßgeblich, die im Kalenderjahr die Berufsschule besucht haben.
 (7) Bei Hauptschulen und Klassen an Hauptschulen (§ 15 Abs. 1 bis 3), Neuen Mittelschulen und Klassen an Neuen Mittelschulen (§ 17b Abs. 1 bis 3) sowie bei Polytechnischen Schulen oder Klassen an Polytechnischen Schulen nach § 23 Abs. 2 mit eigenem Berechtigungssprengel sind die Beiträge zum außerordentlichen und ordentlichen Schulsachaufwand hinsichtlich der dem Berechtigungssprengel angehörenden Gebietskörperschaften ausgehend von einer um 50% verminderten Berechnungsquote (Abs. 6) zu ermitteln. Die gesetzlichen Schulerhalter der Schulen des Pflichtsprengels haben diesen Gebietskörperschaften gegenüber Anspruch auf zusätzliche Beiträge zum außerordentlichen und ordentlichen Schulsachaufwand. Diese Beiträge sind ausgehend von der Zahl der Schülerinnen und Schüler der betreffenden Schule für die die jeweilige Gebietskörperschaft beitragspflichtig ist, und der um 50% verminderten Berechnungsquote (Abs. 6) für die jeweilige Schule des Pflichtsprengels zu ermitteln. Die gesetzlichen Schulerhalter haben einander die für die Abrechnung des Schulsachaufwandes nach dieser Bestimmung erforderlichen Informationen und Daten bis spätestens 31. Jänner zur Verfügung zu stellen.
-(8) Bei ganztägigen Schulformen sind - ausgehend von der Zahl der Schülerinnen und Schüler, die am 1. Jänner für die Tagesbetreuung angemeldet waren - die Beiträge für den ordentlichen Schulsachaufwand, der sich im Freizeitbereich der Tagesbetreuung durch die Bereitstellung der erforderlichen Lehrerinnen oder Lehrer, Erzieherinnen oder Erzieher und Freizeitpädagoginnen und Freizeitpädagogen sowie die Vorsorge für die Verpflegung abzüglich der hiefür eingehobenen Beiträge ergibt, gesondert zu ermitteln.
+(8) Bei ganztägigen Schulformen sind - ausgehend von der Zahl der Schülerinnen und Schüler, die am 1. Jänner für die Tagesbetreuung angemeldet waren - die Beiträge für den ordentlichen Schulsachaufwand, der sich im Freizeitbereich der Tagesbetreuung durch die Bereitstellung der erforderlichen Lehrerinnen oder Lehrer, Erzieherinnen oder Erzieher, Freizeitpädagoginnen oder Freizeitpädagogen und anderen auf Grund besonderer Qualifikation zur Erfüllung der Aufgaben im Freizeitteil geeigneten Personen (§ 8 lit. j sublit. cc Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Gesetzes BGBl. I Nr. 104/2015) sowie die Vorsorge für die Verpflegung abzüglich der hiefür eingehobenen Beiträge ergibt, gesondert zu ermitteln.
 (9) Die Beiträge zum ordentlichen Schulsachaufwand für Sonderschulen sind im Falle des Abs. 4 lit. a jeweils zur Hälfte in sinngemäßer Anwendung des Abs. 6 zu ermitteln.
 (10) Gehört das Land ganz oder teilweise zum Sprengel einer öffentlichen Pflichtschule außerhalb des Landes, an deren gesetzliche Schulerhalterin oder gesetzlichen Schulerhalter es auf Grund von Vereinbarungen vorschussweise für die verpflichteten Gemeinden Schulerhaltungsbeiträge zum Schulsachaufwand leistet, kann es sich die vorschussweise geleisteten Beiträge von diesen Gemeinden ersetzen lassen. Die verpflichteten Gemeinden haben diesfalls innerhalb eines Monats nach Zustellung der Vorschreibung die anteiligen Beiträge zu entrichten. Im Übrigen finden die Bestimmungen dieses Gesetzes auf eine allfällige Beitragsleistung zum Schulsachaufwand für öffentliche Pflichtschulen außerhalb des Landes keine Anwendung.
 (11) Wenn für Gebietskörperschaften, die Schulerhaltungsbeiträge zum außerordentlichen Schulsachaufwand geleistet haben, durch eine nachträgliche Änderung in der Errichtung oder Erhaltung öffentlicher Pflichtschulen eine Unbilligkeit entsteht, kann die Landesregierung zum Ausgleich solcher Härten im Einzelfall durch Bescheid in angemessener Weise eine Rückerstattung geleisteter Schulerhaltungsbeiträge verfügen.
