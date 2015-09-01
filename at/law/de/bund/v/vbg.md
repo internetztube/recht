@@ -1162,16 +1162,26 @@ so gilt das Dienstverhältnis mit dem Zeitpunkt des Eintritts der Rechtskraft de
 <!-- {"label":"§ 37","id":"NOR40185888","since":"2015-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **ABSCHNITT II**
-**Sonderbestimmungen für Vertragsbedienstete im Lehramt**
+**Sonderbestimmungen für Vertragsbedienstete im Pädagogischen Dienst**
 **Anwendungsbereich**
-§ 37. (1) Die Bestimmungen dieses Abschnittes gelten für Vertragslehrer des Bundes. Vertragslehrer im Sinne dieses Abschnittes sind Vertragsbedienstete, die im Lehramt oder an Bundeserziehungsanstalten, Bundeskonvikten, Blindeninstituten, Taubstummeninstituten oder an gleichartigen Anstalten als Erzieher verwendet werden.
-(2) Auf Vertragslehrer ist der Abschnitt I anzuwenden, soweit Abschnitt II nicht anderes bestimmt. Nicht anzuwenden sind jedoch jene Bestimmungen des Abschnittes I, die sich ausschließlich auf Vertragsbedienstete anderer Entlohnungsschemata beziehen. Soweit die Bestimmungen der §§ 50a bis 50e BDG 1979 über die Herabsetzung der regelmäßigen Wochendienstzeit gemäß § 20 für Vertragsbedienstete gelten, sind sie auf Vertragslehrer mit den Abweichungen anzuwenden, die sich aus § 213 BDG 1979 ergeben.
+§ 37. (1) Die Bestimmungen dieses Abschnittes gelten, soweit sich aus Abs. 2 und 3 nicht Abweichendes ergibt, für Vertragslehrpersonen des Bundes, deren Dienstverhältnis mit Beginn des Schuljahres 2019/2020 oder danach beginnt.
+(2) Personen, die während der Schuljahre 2014/2015, 2015/2016, 2016/2017, 2017/2018 oder 2018/2019 erstmals in ein Dienstverhältnis als Vertragslehrperson des Bundes aufgenommen werden, haben bei der ersten in den Schuljahren 2015/2016 bis 2018/2019 (Übergangszeitraum) erfolgenden Anstellung das Recht festzulegen, ob auf ihr Dienstverhältnis
+- 1. die Sonderbestimmungen für Vertragsbedienstete im Pädagogischen Dienst oder
+- 2. die Bestimmungen über Vertragsbedienstete im Lehramt gemäß Abschnitt VIII 3. Unterabschnitt
+Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werden, sie ist Voraussetzung für das Zustandekommen des Dienstvertrages und nicht widerruflich. Die Festlegung wirkt auch für alle später begründeten Dienstverhältnisse als Vertragslehrperson. Eine gemäß § 2 Abs. 2 des Landesvertragslehrpersonengesetzes 1966 ̶ LVG, BGBl. Nr. 172/1966, für ein Dienstverhältnis als Landesvertragslehrperson getroffene Festlegung wirkt auch für ein später begründetes Bundesdienstverhältnis als Vertragslehrperson.
 (2a) Bei einer Vertragslehrperson, die nach § 94a übergeleitet wurde und die danach eine wirksame Festlegung gemäß § 37 Abs. 2 Z 1 vorgenommen hat, findet die allgemeine Übergangsbestimmung nach § 169d Abs. 9 GehG keine Anwendung. Ihr Besoldungsdienstalter wird bei der Überstellung in die Entlohnungsgruppe pd
 - 1. unverändert beibehalten, wenn die Überstellung aus der Entlohnungsgruppe l 1 erfolgt, oder
 - 2. um zwei Jahre vermindert, wenn die Überstellung aus der Entlohnungsgruppe l 2a 2 erfolgt.
 Wenn die Vertragslehrperson bis zum Tag der Wirksamkeit der Überstellung die Überleitungsstufe gemäß § 169c Abs. 7 GehG noch nicht erreicht hat, wird ihr Besoldungsdienstalter mit diesem Tag um eineinhalb Jahre verbessert. Ab der Wirksamkeit der Überstellung gilt die Zielstufe nach § 169c Abs. 1 GehG als erreicht, es findet keine weitere Verbesserung des Besoldungsdienstalters nach 169c Abs. 7 GehG statt und es gebühren keine Wahrungszulagen mehr.
-(3) Soll ein Vertragslehrer der Entlohnungsgruppe l 1 des Entlohnungsschemas I L an Schulen bzw. Schülerheimen auch an Universitäten oder Universitäten der Künste verwendet werden, so ist § 201 BDG 1979 sinngemäß anzuwenden.
-(4) Die §§ 47a bis 50 (Dienstzeit) des BDG 1979 sind auf Vertragslehrer nicht anzuwenden.
+(3) Personen, die vor dem Beginn des Schuljahres 2014/2015 schon einmal in einem öffentlich-rechtlichen oder in einem vertraglichen Dienstverhältnis zum Bund oder zu einem Land als Lehrperson gestanden sind, unterliegen den Bestimmungen über Vertragsbedienstete im Lehramt gemäß Abschnitt VIII 3. Unterabschnitt.
+(4) Vertragslehrpersonen sind Vertragsbedienstete, die im Lehramt an mittleren und höheren Schulen, an Pädagogischen Hochschulen eingegliederten Praxisschulen, am Bundes-Blindenerziehungsinstitut in Wien, am Bundesinstitut für Gehörlosenbildung und an der Uhrmacherfachschule in Karlstein verwendet werden.
+(5) Auf Vertragslehrpersonen ist der Abschnitt I anzuwenden, soweit dieser Abschnitt nicht anderes bestimmt. Nicht anzuwenden sind jedoch jene Bestimmungen des Abschnittes I, die sich ausschließlich auf Vertragsbedienstete anderer Entlohnungsschemata beziehen.
+(6) Die §§ 47a bis 50 BDG 1979 sind auf Vertragslehrpersonen nicht anzuwenden.
+(7) Soweit die Bestimmungen der §§ 50a bis 50e BDG 1979 über die Herabsetzung der regelmäßigen Wochendienstzeit gemäß § 20 für Vertragsbedienstete gelten, sind sie auf Vertragslehrpersonen mit den Abweichungen anzuwenden, die sich aus § 213 BDG 1979 ergeben, wobei eine Werteinheit 1,2 Wochenstunden entspricht.
+(8) Auf Vertragslehrpersonen ist das Bundeslehrer-Lehrverpflichtungsgesetz – BLVG, BGBl. Nr. 244/1965, nicht anzuwenden.
+(9) Das Prüfungstaxengesetz – Schulen/Pädagogische Hochschulen, BGBl. Nr. 314/1976, ist auf Vertragslehrpersonen insoweit anzuwenden, als es sich auf Prüfungen an mittleren und höheren Schulen ab der neunten Schulstufe und auf Vergütungen für Externistenprüfungen bezieht.
+(10) § 39a ist auch auf Bundeslehrer gemäß dem 7. Abschnitt des Besonderen Teiles des BDG 1979 und auf Vertragsbedienstete im Lehramt im Sinne des Abschnittes VIII 3. Unterabschnitt anzuwenden, wenn sie der Bestellung zur Mentorin oder zum Mentor zustimmen.
+(11) §§ 48a bis 48d sind auch auf Lehrpersonen im Sinne des Abschnittes VIII 3. Unterabschnitt anzuwenden.
 
 ## § 37a
 <!-- {"label":"§ 37a","id":"NOR40160591","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
@@ -1713,9 +1723,9 @@ gewährt werden. Die Zeit der Freistellung nach Z 2 ist für Rechte, die von der
 
 **Monatsentgelt und Dienstzulagen**
 § 48o. (1) Auf das Monatsentgelt der Vertragshochschullehrperson sind anzuwenden:
-- 1. in der Entlohnungsgruppe ph 1 die Bestimmungen des § 41 Abs. 1 über das Monatsentgelt der Entlohnungsgruppe l ph,
-- 2. in der Entlohnungsgruppe ph 2 die Bestimmungen des § 41 Abs. 1 über das Monatsentgelt der Entlohnungsgruppe l 1,
-- 3. in der Entlohnungsgruppe ph 3 die Bestimmungen des § 41 Abs. 1 über das Monatsentgelt der Entlohnungsgruppe l 2a 2.
+- 1. in der Entlohnungsgruppe ph 1 die Bestimmungen des § 90e Abs. 1 über das Monatsentgelt der Entlohnungsgruppe l ph,
+- 2. in der Entlohnungsgruppe ph 2 die Bestimmungen des § 90e Abs. 1 über das Monatsentgelt der Entlohnungsgruppe l 1,
+- 3. in der Entlohnungsgruppe ph 3 die Bestimmungen des § 90e Abs. 1 über das Monatsentgelt der Entlohnungsgruppe l 2a 2.
 (2) Vertragshochschullehrpersonen in der Funktion Assistenz gebührt abweichend von Abs. 1 ein Fixentgelt im Ausmaß von 80% des Monatsentgelts der Entlohnungsgruppe l 1, Entlohnungsstufe 1. Mit dem Fixentgelt sind alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Die § 16 bis 18 GehG sind nicht anzuwenden.
 (3) Der Vertragshochschullehrperson, auf die Abs. 2 nicht anzuwenden ist, gebührt eine Dienstzulage. Sie beträgt
 - 1. in der Entlohnungsgruppe ph 1: 459,1 €,
@@ -2967,7 +2977,7 @@ gilt § 4a Abs. 4 mit der Maßgabe, daß Zeiten, die vor dem Beginn des Jahres 1
 **Abfertigung**
 § 84. (1) Auf die nachstehend angeführten Vertragsbediensteten sind die folgenden Abs. 1a bis 8 anzuwenden:
 - 1. auf Vertragsbedienstete der Entlohnungsschemata v, h, I, II, k und der Entlohnungsgruppe u1, wenn ihr Dienstverhältnis vor dem 1. Jänner 2003 begonnen hat,
-- 2. auf Vertragslehrer, soweit sich aus § 92c nicht anderes ergibt und ihr Dienstverhältnis vor dem 1. Jänner 2003 begonnen hat,
+- 2. auf Vertragslehrer, soweit sich aus § 91l nicht anderes ergibt und ihr Dienstverhältnis vor dem 1. Jänner 2003 begonnen hat,
 - 2a. auf Vertragshochschullehrpersonen, wenn ihr Dienstverhältnis vor dem 1. Jänner 2003 begonnen hat,
 - 3. auf Universitätslehrer gemäß Abschnitt IIb, 2. und 3. Unterabschnitt, soweit sich für bestimmte Universitätslehrer aus den §§ 49k und 49r nicht anderes ergibt,
 - 4. auf Universitätslehrer gemäß den Abschnitten III und IV, soweit sich aus den §§ 54f und 58c für bestimmte Universitätslehrer nicht anderes ergibt,
@@ -3278,7 +3288,9 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie
 <!-- {"label":"§ 90f","id":"NOR40179093","since":"2015-09-01","amended_by":"BGBl. I Nr. 164/2015"} -->
 
 **Überstellung**
-§ 90f. (Anm.: Abs. 1 bis 3 treten mit 1.9.2015 in Kraft. Bis zum Ablauf des 31.8.2015 sind diese Bestimmungen in § 42 Abs. 1 bis 3 in Geltung.)
+§ 90f. (1) Wird ein Vertragslehrer aus dem Entlohnungsschema II L in ein anderes Entlohnungsschema überstellt, so ist das für die neue Entlohnungsgruppe geltende Besoldungsdienstalter so zu ermitteln, als ob der Vertragsbedienstete bzw. Vertragslehrer in diesem Zeitpunkt in die neue Entlohnungsgruppe aufgenommen worden wäre.
+(2) Für die Ermittlung einer allfälligen Ergänzungszulage nach § 15a ist als Vergleichsbezug der bisherigen Einstufung anstelle des Entgelts, das dem Vertragslehrer im Entlohnungsschema II L gebührt, jenes Monatsentgelt heranzuziehen, das dem Vertragslehrer in seiner Einstufung im Entlohnungsschema II L gebührt hätte, wenn auf dieses Schema die für das Entlohnungsschema I L maßgebenden Entlohnungsvorschriften anzuwenden wären.
+(3) Wird aus Anlaß der Überstellung das Beschäftigungsausmaß herabgesetzt oder lag das bisherige Beschäftigungsausmaß über der für Vollbeschäftigung im Entlohnungsschema I L vorgeschriebenen Höchstwochenstundenzahl, ist für die Ermittlung einer allfälligen Ergänzungszulage das gemäß Abs. 2 für die bisherige Verwendung heranzuziehende Monatsentgelt unter Zugrundelegung des neuen Beschäftigungsausmaßes, höchstens jedoch des für Vollbeschäftigung vorgeschriebenen Beschäftigungsausmaßes heranzuziehen.
 (4) Bei der Überstellung einer Vertragslehrperson der Entlohnungsgruppe l 2a 2 oder l 2a 1 in die Entlohnungsgruppe l 1 ist abweichend von den Bestimmungen über den Vorbildungsausgleich nach § 15 Abs. 4 zusätzlich zu einem allenfalls bereits in Abzug gebrachten Vorbildungsausgleich folgender Vorbildungsausgleich in Abzug zu bringen:
 - 1. vier Jahre, wenn die Voraussetzung für die Einreihung lediglich nach Z 23.3 Abs. 2 lit. a oder Z 23.6 Abs. 2 der Anlage 1 zum BDG 1979 erfüllt wird, oder wenn die Voraussetzung für die Einreihung der Z 23.2 der Anlage 1 zum BDG 1979 lediglich durch Erwerb zweier Bachelorgrade erfüllt wird, oder
 - 2. zwei Jahre in allen anderen Fällen.
@@ -4077,7 +4089,7 @@ wenn die Auflösung des Dienstverhältnisses spätestens bis zum 31. Mai 2012 wi
 - 2. § 1b mit 1. August 2013,
 - 3. § 1 Abs. 3 Z 3, § 20 Abs. 1, 2 und 3, § 28b Abs. 6, § 29e Abs. 1, 1a, 2 und 3, § 30 Abs. 1 Z 7, § 32 Abs. 2 Z 7, § 36a Abs. 2, § 36b Abs. 1 und 3, § 37 Abs. 2, § 78a Abs. 10, § 84 Abs. 4a und § 84b samt Überschrift mit 1. Jänner 2014.
 (67) In der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013 treten in Kraft:
-- 1. Die Änderungen des Inhaltsverzeichnisses, § 15 Abs. 2 Z 1, § 15 Abs. 3, § 26 Abs. 2 Z 5a, 6 und 8, Abs. 2a Z 1a und Abschnitt II (ausgenommen § 39, § 39a, § 46a Abs. 1 Z 1 und Abs. 8), die Neubezeichnung der bisherigen §§ 37 bis 48, § 48a Abs. 1, § 48b Abs. 2, § 48c zweiter Satz, § 50 Abs. 2 Z 2, § 84 Abs. 1 Z 2, die Überschrift zu § 90, § 90 Abs. 1 erster Satz, die Neubezeichnung der bisherigen §§ 90 bis 92a und des bisherigen § 92c, § 90g, § 90i Abs. 1 und 3, § 90j Abs. 2, § 90k Abs. 2, § 90l Abs. 1, § 90m Abs. 1, 1a und 2, § 90p Abs. 5, § 91a Abs. 8 § 91l Abs. 4, die Bezeichnung „Anlage 1“ zu § 26 Abs. 2a Z 6, die Anlage 2 zu § 38 und die Anlage 3 zu § 40a mit 1. September 2015,
+- 1. Die Änderungen des Inhaltsverzeichnisses, § 15 Abs. 2 Z 1, § 15 Abs. 3, § 26 Abs. 2 Z 5a, 6 und 8, Abs. 2a Z 1a und Abschnitt II (ausgenommen § 39, § 39a, § 46a Abs. 1 Z 1 und Abs. 8), die Neubezeichnung der bisherigen §§ 37 bis 48, § 48a Abs. 1, § 48b Abs. 2, § 48c zweiter Satz, § 50 Abs. 2 Z 2, § 84 Abs. 1 Z 2, die Überschrift zu § 90, § 90 Abs. 1 erster und zweiter Satz, § 90c Abs. 1, die Neubezeichnung der bisherigen §§ 90 bis 92a und des bisherigen § 92c, § 90g, § 90i Abs. 1 und 3, § 90j Abs. 2, § 90k Abs. 2, § 90l Abs. 1, § 90m Abs. 1, 1a und 2, § 90p Abs. 5, § 91a Abs. 8 § 91l Abs. 4, die Bezeichnung „Anlage 1“ zu § 26 Abs. 2a Z 6, die Anlage 2 zu § 38 und die Anlage 3 zu § 40a mit 1. September 2015,
 - 2. § 39, § 39a, § 46a Abs. 1 Z 1 und Abs. 8 und § 90e Abs. 4 Z 3 mit 1. September 2019.
 Der bisherige § 92b tritt mit 1. September 2015 außer Kraft. Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältnis als Vertragslehrperson des Bundes aufgenommen werden, haben, wenn ihr Dienstverhältnis auf unbestimmte Zeit eingegangen worden ist, das Recht auf Festlegung im Sinne des § 37 Abs. 2 erster Satz; diese Festlegung wird mit 1. September 2015 wirksam. Die Nichterfüllung der Voraussetzungen gemäß § 38 Abs. 2 Z 2 steht bis zum Ablauf des 31. August 2029 einer Einreihung in die Entlohnungsgruppe pd nicht entgegen, wenn die Vertragslehrperson sich verpflichtet, das Masterstudium innerhalb von fünf Jahren berufsbegleitend zu absolvieren.
 (68) In der Fassung des Bundesgesetzes BGBl. I Nr. 8/2014 treten in Kraft:
