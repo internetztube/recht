@@ -222,10 +222,10 @@ language_status: "official"
 § 18a. Das Arbeitsinspektorat hat der zuständigen gesetzlichen Interessenvertretung der Arbeitgeber Gelegenheit zu geben, an Besichtigungen teilzunehmen, die gemäß § 5 Abs. 1 Z 1 des Arbeiterkammergesetzes 1992 – AKG, BGBl. Nr. 626/1991, mit der zuständigen Arbeiterkammer durchgeführt werden. Erfolgt auf Grund einer Besichtigung nach § 5 Abs. 1 Z 1 AKG, an der auch die zuständige gesetzliche Interessenvertretung der Arbeitgeber teilgenommen hat, eine Strafanzeige nach § 9 Abs. 2 oder 3, hat das Arbeitsinspektorat eine Ablichtung dieser Strafanzeige auch der zuständigen gesetzlichen Interessenvertretung der Arbeitgeber zu übermitteln.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40115084","since":"2009-12-31","amended_by":"BGBl. I Nr. 150/2009"} -->
+<!-- {"label":"§ 19","id":"NOR40173523","since":"2015-09-01","amended_by":"BGBl. I Nr. 101/2015"} -->
 
 **Berichte und Gutachten**
-§ 19. (1) Die Arbeitsinspektorate haben über jedes Kalenderjahr dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz Bericht über ihre Tätigkeit und ihre Wahrnehmungen zu erstatten. Diese Berichte sind vom Bundesminister für Arbeit, Soziales und Konsumentenschutz in zusammenfassender Darstellung dem Nationalrat vorzulegen und zu veröffentlichen.
+§ 19. (1) Die Arbeitsinspektorate haben über jedes Kalenderjahr dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz Bericht über ihre Tätigkeit und ihre Wahrnehmungen zu erstatten. Diese Berichte sind vom Bundesminister für Arbeit, Soziales und Konsumentenschutz in zusammenfassender Darstellung zu veröffentlichen und alle zwei Jahre dem Nationalrat vorzulegen.
 (2) Die Arbeitsinspektorate können vom Bundesministerium für Arbeit, Soziales und Konsumentenschutz zur Erstattung von Gutachten und Vorschlägen in Angelegenheiten des Arbeitnehmerschutzes herangezogen werden. Solche Gutachten und Vorschläge können die Arbeitsinspektorate auch ohne besondere Aufforderung erstatten.
 
 ## § 20
