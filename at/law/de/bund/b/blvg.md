@@ -13,11 +13,11 @@ language_status: "official"
 # Bundeslehrer-Lehrverpflichtungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40139749","since":"2013-09-01","amended_by":"BGBl. I Nr. 55/2012"} -->
+<!-- {"label":"§ 1","id":"NOR40159112","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
 
 **Anwendungsbereich**
 § 1. (1) Dieses Bundesgesetz findet auf die in einem öffentlich-rechtlichen Dienstverhältnis zum Bund stehenden Lehrer (Bundeslehrer) an Schulen und an Pädagogischen Hochschulen eingegliederten Praxisschulen sowie an Schülerheimen Anwendung.
-(2) Die Bestimmungen dieses Bundesgesetzes sind ferner über die im Abs. 1 genannten Bundeslehrer hinaus auf Personen anzuwenden, die an den unter Abs. 1 fallenden Schulen im Unterricht verwendet werden.
+(2) Die Bestimmungen dieses Bundesgesetzes sind ferner über die im Abs. 1 genannten Bundeslehrer hinaus auf Personen anzuwenden, die an den unter Abs. 1 fallenden Schulen im Unterricht verwendet werden, sofern sie nicht dem Entlohnungsschema Pädagogischer Dienst angehören.
 (3) Dieses Bundesgesetz findet überdies auf die in einem öffentlich-rechtlichen Dienstverhältnis zum Bund stehenden Lehrer (Bundeslehrer), die an Schulen im Ausland mit Ausnahme der Universitäten sowie an Schülerheimen im Ausland verwendet werden, Anwendung.
 
 ## § 2
