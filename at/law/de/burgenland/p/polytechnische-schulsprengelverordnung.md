@@ -47,20 +47,20 @@ Der Schulsprengel der Polytechnischen Schule Oberpullendorf umfasst:
 die Gemeinden des Bezirkes Oberpullendorf.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40016298","since":"2014-09-01"} -->
+<!-- {"label":"§ 5","id":"LBG40017292","since":"2015-09-01","amended_by":"LGBl. Nr. 43/2015"} -->
 
 **§ 5**
 **Bezirk Oberwart**
 Der Schulsprengel der Polytechnischen Schule Oberwart umfasst:
-die Gemeinden des Bezirkes Oberwart ohne die Gemeinden Deutsch Schützen-Eisenberg und Litzelsdorf.
+die Gemeinden des Bezirkes Oberwart ohne die Gemeinde Litzelsdorf.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40016299","since":"2014-09-01"} -->
+<!-- {"label":"§ 6","id":"LBG40017293","since":"2015-09-01","amended_by":"LGBl. Nr. 43/2015"} -->
 
 **§ 6**
 **Bezirk Güssing**
 Der Schulsprengel der Polytechnischen Schule Stegersbach umfasst:
-die Gemeinden des Bezirkes Güssing, die Gemeinden Deutsch Schützen-Eisenberg und Litzelsdorf (Bezirk Oberwart) sowie die Gemeinde Deutsch Kaltenbrunn (Bezirk Jennersdorf).
+die Gemeinden des Bezirkes Güssing, die Gemeinde Litzelsdorf (Bezirk Oberwart) sowie die Gemeinde Deutsch Kaltenbrunn (Bezirk Jennersdorf).
 
 ## § 7
 <!-- {"label":"§ 7","id":"LBG40016300","since":"2014-09-01"} -->
@@ -71,9 +71,10 @@ Der Schulsprengel der an die Neue Mittelschule Jennersdorf angeschlossenen Polyt
 die Gemeinden des Bezirkes Jennersdorf ohne die Gemeinde Deutsch Kaltenbrunn.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40016301","since":"2014-09-01"} -->
+<!-- {"label":"§ 8","id":"LBG40017294","since":"2015-09-01","amended_by":"LGBl. Nr. 43/2015"} -->
 
 **§ 8**
 **Inkrafttreten, Außerkrafttreten**
 (1) Diese Verordnung tritt mit 1. September 2014 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung über die Festsetzung der Schulsprengel für die öffentlichen Polytechnischen Schulen, LGBl. Nr. 40/1998, in der Fassung der Verordnung LGBl. Nr. 86/2002, außer Kraft.
+(3) § 5 und 6 in der Fassung der Verordnung LGBl. Nr. 43/2015 treten mit 1. September 2015 in Kraft.
