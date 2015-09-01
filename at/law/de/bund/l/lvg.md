@@ -203,6 +203,37 @@ Eine volle Lehrverpflichtung (§ 8 Abs. 3; § 43, §§ 52 und 53 LDG 1984) entsp
 (2) Die während der Hauptferien beurlaubte Landesvertragslehrperson hat für ihre Erreichbarkeit angemessene Vorsorge zu treffen. Eine Vertragslehrperson in der Funktion Schulleitung hat diese Vorsorge auch für die Zeit der Weihnachts-, Semester- und Osterferien zu treffen. Die gerechtfertigt vom Dienst abwesende Vertragslehrperson hat die Aufenthaltnahme außerhalb des Wohnsitzes der unmittelbar vorgesetzten Dienststelle zu melden.
 (3) § 56 BDG 1979 ist auf Landesvertragslehrpersonen mit der Maßgabe anzuwenden, dass der Betrieb einer Privatschule oder einer Privatlehr- und Erziehungsanstalt sowie die Erteilung des Privatunterrichtes an Schülerinnen oder Schüler der eigenen Schule und die Aufnahme solcher Schülerinnen oder Schüler in Kost und Quartier der vorhergehenden Genehmigung der Personalstelle bedarf.
 
+## § 11
+<!-- {"label":"§ 11","id":"NOR40185796","since":"2015-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
+
+**Sabbatical**
+§ 11. Die §§ 20a und 20b VBG sind auf Landesvertragslehrpersonen mit folgenden Abweichungen anzuwenden:
+- 1. Die Rahmenzeit und die Freistellung haben grundsätzlich volle Schuljahre zu umfassen. Als Schuljahr gilt dabei jeweils der Zeitraum vom 1. September bis zum 31. August.
+- 1a. Bei Enden des Dienstverhältnisses während des letzten Schuljahres der Rahmenzeit tritt, wenn zum Zeitpunkt des Endens die Anspruchsvoraussetzungen für eine Pensionsleistung wegen Erreichens des gesetzlichen Pensionsalters nach dem ASVG erfüllt sind, an die Stelle des vollen Schuljahres der Zeitraum vom 1. September bis zum Ende des Dienstverhältnisses. Die Rahmenzeit (samt der Zeit der Freistellung) kann in diesem Fall bis zum 31. Dezember des Jahres, in dem das Dienstverhältnis endet, erstreckt werden.
+- 2. Auf die nach den §§ 19 bis 21 gebührenden Dienstzulagen ist die Aliquotierungsbestimmung des § 20b Abs. 1 VBG nicht anzuwenden.
+- 3. Während der Freistellung gebühren die in Z 2 angeführten Zulagen nicht.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40185797","since":"2015-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
+
+**Ferien und Urlaub, Pflegefreistellung, Karenzurlaub**
+§ 12. (1) An Stelle der §§ 27 bis 28b VBG sind auf die Ferien und den Urlaub der Landesvertragslehrpersonen die folgenden Abs. 2 bis 5 anzuwenden.
+(2) Landesvertragslehrpersonen haben, wenn für die klaglose Erledigung dringender Amtsgeschäfte vorgesorgt ist und nicht besondere dienstliche Rücksichten (Abhaltung von Prüfungen u. dgl.) die persönliche Anwesenheit am Dienstort erfordern, Anspruch auf einen Urlaub während der Hauptferien, der frühestens nach Abwicklung der sie betreffenden Schlussgeschäfte beginnt und mit dem Montag vor Beginn des folgenden Schuljahres endet.
+(3) Während der sonstigen Ferien haben Landesvertragslehrpersonen gegen Meldung bei ihren Vorgesetzten die Befugnis zur Entfernung vom Dienstort, wenn nicht besondere dienstliche Verhältnisse ihre Anwesenheit an der Schule erfordern.
+(4) Eine Landesvertragslehrperson kann aus wichtigen dienstlichen Gründen während eines Ferienurlaubes zur Dienstleistung zurückberufen werden. In diesem Falle ist ihr, sobald es der Dienst gestattet, die Fortsetzung des Ferienurlaubes zu ermöglichen.
+(5) Ist die Landesvertragslehrperson aus dem Urlaub zurückberufen worden, sind ihr die hierdurch entstandenen unvermeidlichen Mehrauslagen zu ersetzen, soweit sie nicht gemäß § 15 der Reisegebührenvorschrift 1955 zu ersetzen sind. Die Ersatzpflicht umfasst auch die entstandenen unvermeidlichen Mehrauslagen für die mit ihr im gemeinsamen Haushalt lebenden nahen Angehörigen im Sinne des § 29f Abs. 2 VBG, wenn ihnen eine Fortsetzung des Urlaubes ohne die Landesvertragslehrperson nicht zumutbar ist.
+(6) § 29f VBG ist auf Landesvertragslehrpersonen mit folgenden Abweichungen anzuwenden:
+- 1. Die Pflegefreistellung ist in vollen Unterrichtsstunden zu verbrauchen.
+- 2. Durch den Verbrauch
+  - a) der Pflegefreistellung nach § 29f Abs. 1 VBG dürfen je Schuljahr nicht mehr als 24 Wochenstunden (an Schulen gemäß § 8 Abs. 3 nicht mehr als 22 Wochenstunden),
+  - b) der Pflegefreistellung nach § 29f Abs. 4 VBG dürfen je Schuljahr nicht mehr als 24 (an Schulen gemäß § 8 Abs. 3 nicht mehr als 22 Wochenstunden) weitere Wochenstunden
+an Dienstleistung entfallen.
+- 3. Diese Zahl vermindert sich entsprechend, wenn die Landesvertragslehrperson nicht vollbeschäftigt ist. Die Zahl erhöht sich entsprechend, wenn das Ausmaß der Unterrichtsverpflichtung überschritten wird.
+- 4. Bei der Anwendung des § 29f Abs. 6 erster Satz VBG tritt an die Stelle des Kalenderjahres das Schuljahr.
+- 5. § 29f Abs. 6 zweiter Satz, Abs. 7 und 8 VBG sind nicht anzuwenden.
+(7) Verwendungen als Lehrkraft in Vollbeschäftigung an einer Schule im Ausland im Rahmen eines Lehrervermittlungs- und -austauschprogrammes aufgrund einer zwischenstaatlichen Vereinbarung sind Fällen des § 29c Abs. 4 Z 2 VBG gleichzuhalten.
+(8) § 13e GehG ist auf Landesvertragslehrpersonen mit der Maßgabe sinngemäß anzuwenden, dass an die Stelle des gesetzlichen Pensionsalters das Regelpensionsalter nach § 253 ASVG tritt.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40159342","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
 
