@@ -89,6 +89,12 @@ Für die Abgeltung von Prüfungen von Studierenden, die ein Lehramtsstudium an e
   - a) im Rahmen des Optionenmodells gemäß § 82c SchUG in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2012 für den Haupttermin der Reife- und Diplomprüfung (Diplomprüfung) 2015,
   - b) für Termine der Reife- und Diplomprüfungen (Diplomprüfungen) 2016 und danach.
 
+## § 6b
+<!-- {"label":"§ 6b","id":"NOR40182237","since":"2015-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+
+**Übergangsbestimmung zur Novelle BGBl. I Nr. 56/2016**
+§ 6b. Die Abgeltungen gemäß Anlage I in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2016 sind abweichend von § 6 Abs. 14 Z 2 auf die im Schuljahr 2015/16 zum Haupttermin abgehaltenen neuen Reifeprüfungen, neuen Reife- und Diplomprüfungen, neuen Diplomprüfungen sowie neuen Abschlussprüfungen (BGBl. I Nr. 52/2010 und BGBl. I Nr. 38/2015) anzuwenden. Hierbei finden für die an Bildungsanstalten für Kindergartenpädagogik und an Bildungsanstalten für Sozialpädagogik abzunehmenden Prüfungen die in Anlage I Abschnitt III für die berufsbildenden höheren Schulen vorgesehenen Abgeltungen mit der Maßgabe Anwendung, dass an die Stelle der Jahrgangsvorständin oder des Jahrgangsvorstandes die Klassenvorständin oder der Klassenvorstand treten.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40100915","since":"2007-03-01","amended_by":"BGBl. I Nr. 119/2008"} -->
 
