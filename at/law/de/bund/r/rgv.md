@@ -766,12 +766,13 @@ verbunden sind, haben Lehrer abweichend von den Bestimmungen dieses Bundesgesetz
 § 73. Die Teilnahme an Lehrveranstaltungen (Kursen) zum Zwecke der eigenen Aus- und Fortbildung begründet nur dann einen Anspruch auf Leistungen nach diesem Bundesgesetz, wenn diese Teilnahme auf Grund eines Dienstauftrages und darüber hinaus außerhalb des Dienst- oder Wohnortes erfolgt. Wird dem Teilnehmer die Verpflegung unentgeltlich beigestellt, ist § 17 Abs. 3 anzuwenden. Wird dem Teilnehmer eine unentgeltliche Nächtigungsmöglichkeit zur Verfügung gestellt, entfällt der Anspruch auf Nächtigungsgebühr.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40125148","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 74","id":"NOR40172139","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **III. HAUPTSTÜCK**
 **Vertragsbedienstete**
 § 74. (1) Dieses Bundesgesetz ist – mit Ausnahme des § 27 Abs. 2 – auch auf die Vertragsbediensteten nach § 1 des Vertragsbedienstetengesetzes 1948 anzuwenden.
 (2) § 25c Abs. 1 ist mit der Maßgabe anzuwenden, dass an die Stelle des § 3 Abs. 1 in der bis zum 31. Dezember 2010 geltenden Fassung § 74 in der bis zum 31. Dezember 2010 geltenden Fassung tritt.
+(3) Vertragslehrpersonen der Entlohnungsgruppe pd sind bei Dienstreisen in das Ausland in die Gebührenstufe 2a gemäß § 74 in der bis zum 31. Dezember 2010 geltenden Fassung einzureihen.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12104837","since":"1990-01-01","amended_by":"BGBl. Nr. 447/1990"} -->
