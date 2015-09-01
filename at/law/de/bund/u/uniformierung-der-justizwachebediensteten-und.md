@@ -20,9 +20,9 @@ language_status: "official"
 (2) Bei Auftritten mit Außenwirkung als Repräsentanten des Bundesministeriums für Justiz, der Justizwache, des Straf- und Maßnahmenvollzuges oder bei feierlichen Anlässen außerhalb der Dienststelle ist das Tragen einer Repräsentationsuniform verpflichtend.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40161531","since":"2014-04-01"} -->
+<!-- {"label":"§ 2","id":"NOR40174554","since":"2015-09-01","amended_by":"BGBl. II Nr. 239/2015"} -->
 
-§ 2. (1) Bediensteten anderer Verwendungs- oder Entlohnungsgruppen kann in Fällen, in denen sie als Repräsentanten der Justizwache mit Außenwirkung auftreten, von der Dienstbehörde (Personalstelle) im Einzelfall das Tragen der Repräsentationsuniform entsprechend ihrer dienstlichen Stellung bewilligt werden. Dies gilt sinngemäß für Gastmusiker und Gastmusikerinnen der Justizwachmusik.
+§ 2. (1) Anderen Bediensteten, die im Bereich des Strafvollzuges und des Vollzuges freiheitsentziehender Maßnahmen tätig sind, kann in Fällen, in denen sie als Repräsentantinnen und Repräsentanten des Bundesministeriums für Justiz mit Außenwirkung auftreten und eine dienstliche Notwendigkeit gegeben ist, vom Bundesminister für Justiz im Einzelfall das Tragen der Repräsentationsuniform gestattet werden. Dies gilt sinngemäß für Gastmusikerinnen und Gastmusiker der Justizwachmusik.
 (2) Die in Abs. 1 genannten Bediensteten sind in den von der Trageermächtigung umfassten Obliegenheiten zum Tragen der Uniform verpflichtet.
 
 ## § 3
