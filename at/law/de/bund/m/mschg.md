@@ -489,16 +489,16 @@ Anm. 1: Art. 20 Z 1 der Dienstrechts-Novelle 2025, BGBl. I Nr. 100/2025, lautet:
 § 22a. Beamtinnen und Vertragsbedienstete, die gemäß § 3 Abs. 3 nicht beschäftigt werden dürfen, haben keinen Anspruch nach § 14 Abs. 2 für Zeiten, während derer ein Anspruch nach § 13d Gehaltsgesetz 1956 (GehG), BGBl Nr. 54 oder § 24b VBG besteht.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40146723","since":"2013-09-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 23","id":"NOR40172062","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 § 23. (1) § 15 Abs. 3 letzter Satz und § 15a Abs. 3 letzter Satz sind mit der Maßgabe anzuwenden, dass Karenz gewährt werden kann, sofern nicht zwingende dienstliche Gründe entgegenstehen.
 (2) § 15b ist mit der Maßgabe anzuwenden, dass die Beamtin aufgeschobene Karenz zu dem von ihr gewünschten Zeitpunkt in Anspruch nehmen kann.
-(3) § 15b Abs. 3 zweiter bis letzter Satz und Abs. 4 zweiter Satz ist auf Bundesbeamtinnen, Landeslehrerinnen (§ 1 LDG 1984), Land- und forstwirtschaftliche Landeslehrerinnen (§ 1 LLDG 1985), Klassenlehrerinnen, Richteramtsanwärterinnen und Richterinnen nicht anzuwenden.
+(3) § 15b Abs. 3 zweiter bis letzter Satz und Abs. 4 zweiter Satz ist auf Bundesbeamtinnen, Landeslehrerinnen (§ 1 Abs. 1 LDG 1984), Land- und forstwirtschaftliche Landeslehrerinnen (§ 1 Abs. 1 LLDG 1985), Klassenlehrerinnen, Richteramtsanwärterinnen und Richterinnen nicht anzuwenden.
 (4) Lehrerinnen können aufgeschobene Karenz nicht in den letzten vier Monaten des Schuljahres in Anspruch nehmen.
 (5) § 15f Abs. 1 dritter Satz ist nicht anzuwenden. Soweit in dienst- und besoldungsrechtlichen Vorschriften nicht anderes bestimmt ist, bleiben Zeiten einer Karenz nach diesem Bundesgesetz bei Rechtsansprüchen der Dienstnehmerin, die sich nach der Dauer der Dienstzeit richten, außer Betracht.
 (6) § 15e Abs. 2 ist auf Lehrerinnen, die eine im § 8 Abs. 1 BDG 1979, BGBl. Nr. 333, im § 55 Abs. 4 oder 5 LDG 1984, BGBl. Nr. 302, oder im § 56 LLDG 1985, BGBl. Nr. 296, angeführte Leitungsfunktion ausüben oder mit einer Schulaufsichtsfunktion betraut sind, und auf Beamtinnen des Schulaufsichtsdienstes nicht anzuwenden.
 (7) Eine Beschäftigung im Sinne des § 15e Abs. 3 bedarf der Genehmigung durch die Dienstbehörde (Personalstelle). § 56 Abs. 4 BDG 1979 ist anzuwenden.
-(8) § 15h Abs. 1 ist auf Bundesbeamtinnen, Landeslehrerinnen (§ 1 LDG 1984), Land- und forstwirtschaftliche Landeslehrerinnen (§ 1 LLDG 1985) und Klassenlehrerinnen mit der Maßgabe anzuwenden, dass diese Beamtinnen einen Anspruch auf Teilzeitbeschäftigung längstens bis zum Ablauf des siebenten Lebensjahres oder einem späteren Schuleintritt des Kindes haben. Die Bestimmungen des § 15h Abs. 1 betreffend Ausmaß und Lage der Teilzeitbeschäftigung und § 15j Abs. 5 und 6 sind mit folgenden Abweichungen anzuwenden:
+(8) § 15h Abs. 1 ist auf Bundesbeamtinnen, Landeslehrerinnen (§ 1 Abs. 1 LDG 1984), Land- und forstwirtschaftliche Landeslehrerinnen (§ 1 Abs. 1 LLDG 1985) und Klassenlehrerinnen mit der Maßgabe anzuwenden, dass diese Beamtinnen einen Anspruch auf Teilzeitbeschäftigung längstens bis zum Ablauf des siebenten Lebensjahres oder einem späteren Schuleintritt des Kindes haben. Die Bestimmungen des § 15h Abs. 1 betreffend Ausmaß und Lage der Teilzeitbeschäftigung und § 15j Abs. 5 und 6 sind mit folgenden Abweichungen anzuwenden:
 - 1. Eine Teilzeitbeschäftigung ist im Ausmaß einer Herabsetzung
   - a) bis auf die Hälfte der für eine Vollbeschäftigung vorgesehenen Wochendienstzeit (Lehrverpflichtung bzw. Jahresnorm) oder
   - b) unter die Hälfte der für eine Vollbeschäftigung vorgesehenen Wochendienstzeit (Lehrverpflichtung bzw. Jahresnorm) für die beantragte Dauer, während der die Mutter Anspruch auf Kinderbetreuungsgeld hat,
