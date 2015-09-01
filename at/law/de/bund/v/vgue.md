@@ -237,7 +237,7 @@ ____________________________
 3 Bei zeitlich begrenzten Saisonarbeiten, die kürzer als 1 Jahr dauern.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40172378","since":"2015-07-01","amended_by":"BGBl. II Nr. 186/2015"} -->
+<!-- {"label":"Anl. 2","id":"NOR40174527","since":"2015-09-01","amended_by":"BGBl. II Nr. 230/2015"} -->
 
 **Anlage 2**
 Richtlinien zur Durchführung der ärztlichen Untersuchungen
@@ -313,7 +313,6 @@ Für die Belastungsprüfung ist das Fahrradergometer heranzuziehen. Zur Beurteil
 **Teil II**
 **Eignungs- und Folgeuntersuchungen**
 **1. Einwirkung durch BLEI, seine Legierungen oder Verbindungen**
-Bei der Beschäftigung von Frauen mit Tätigkeiten, bei denen eine Einwirkung von Blei besteht, ist die Verordnung über Beschäftigungsverbote und –beschränkungen für Arbeitnehmerinnen zu beachten.
 **a. Allgemeine Anamnese, Beschwerden:**
 Es ist besonders zu achten auf:
 Beschwerden oder Erkrankungen im Bereich des erythropoetischen und des gastrointestinalen Systems (insbesondere Hautblässe, Abgeschlagenheit, Appetitlosigkeit, Obstipation, Koliken),
@@ -922,7 +921,7 @@ Reizerscheinungen in den Atemwegen und Augen,
 chronischer Husten,
 vermehrter Auswurf,
 Atemnot.
-Die Schneidekanten der Zähne zeigen bei erhöhter Fluoraufnahme frühzeitige Abnützung. Mitunter zeigen sich weiße Flecken (“mottled teeth”).
+Die Schneidekanten der Zähne zeigen bei erhöhter Fluoraufnahme frühzeitige Abnützung. Mitunter zeigen sich weiße Flecken („mottled teeth“).
 Harn:
 * Kreatinin
 * Fluoridausscheidung quantitativ
@@ -1161,7 +1160,7 @@ Zu berücksichtigen sind:
 Motorik,
 Sensibilität,
 Verhalten der Sehnenreflexe.
-Bei Arbeiten mit Trichlorethen (Trichlorethylen) ist auf Zeichen einer “Tri-Sucht” besonders zu achten.
+Bei Arbeiten mit Trichlorethen (Trichlorethylen) ist auf Zeichen einer „Tri-Sucht“ besonders zu achten.
 Blut:
 * Bestimmung der Serum-Transaminasen SGOT, SGPT sowie GGT
 Harn:
@@ -1336,7 +1335,7 @@ Kurzatmigkeit,
 Haut- und Schleimhautreizungen,
 allergische Dermatosen, Ekzeme und Asthma bronchiale.
 Bei Arbeiten mit Aminoverbindungen ist zusätzlich zu achten auf:
-Miktionsstörungen bzw. -beschwerden.
+Miktionsstörungen bzw. beschwerden.
 **b. Arbeitsanamnese:**
 Es ist gezielt zu fragen nach:
 der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
@@ -1494,7 +1493,7 @@ Bestimmung der:
 * Forcierten Vitalkapazität (FVC)
 * 1-Sekundenkapazität (FEV1)
 * FEV1%FVC
-* MEF tief 50 (max. exspir. Flusswert bei 50% der VC)
+* MEF50 (max. exspir. Flusswert bei 50% der VC)
 Durchführung der Spirometrie: siehe Teil I/2 Allgemeine Bestimmungen zur Durchführung von Untersuchungen.
 Bei Exposition gegenüber Diphenylmethan-4,4´-diisocyanat (MDI)
 sind zusätzlich folgende Untersuchungen durchzuführen:
@@ -1893,10 +1892,7 @@ Vorliegen peripherer Durchblutungsstörungen und Nervenfunktionsstörungen im Be
 Hände, wie eine beginnende Durchblutungsstörung im Sinne eines primären und sekundären Raynaud-Syndroms oder von Sensibilitätsstörungen der Haut,
 Symptome irreversibler, degenerativer Veränderungen von Knorpel und Knochen an Hand- und
 Armgelenken, wobei die schmerzfreie Funktionsweise der Hand-, Ellbogen- und Schultergelenke einzubeziehen ist,
-vorübergehende Ermüdungs- und Reizerscheinungen im Hand-Arm-Bereich,
-Gelenkschmerzen zunächst bei Arbeitsbeginn, später auch in Ruhe,
-kalte, steife und gefühllose Finger, wodurch es zu einer Behinderung der feinmotorischen
-Tätigkeit kommt,
+vorübergehende Ermüdungs- und Reizerscheinungen im Hand-Arm-Bereich, Gelenkschmerzen zunächst bei Arbeitsbeginn, später auch in Ruhe, kalte, steife und gefühllose Finger, wodurch es zu einer Behinderung der feinmotorischen Tätigkeit kommt,
 Gefäßspasmen: Minuten bis Stunden anhaltende distal beginnende zyanotische oder
 typischerweise weiße Verfärbung (Weißfingerkrankheit) bevorzugt des 2. bis 5. Fingers, provoziert durch Kälte (z. B. im Freien, im Schwimmbad) oder Emotionen, anfallsartig auftretend, Schmerzen nach dem Anfall (durch Dilatation der Gefäße).
 Bei Schmerzsymptomatik ist der Beginn, das Intensitätsmuster und Einflussfaktoren (Kälte, Schlaf, körperliche Anstrengung und Nikotineinfluss) zu erheben.
@@ -1913,7 +1909,7 @@ Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzma�
 Alle Untersuchungen sind bei Zimmertemperatur durchzuführen.
 | * | Blutdruckmessung am rechten und am linken Arm |
 | * | Inspektion, Palpation, Funktionsprüfungen und orientierender neurologischer Status |
-| * | Hand-Arm-Bereich: Druckdolenz, Radialispuls, Hautkolorit, -temperatur und -trophik, Sensibilität, Schmerz- und Temperaturempfindung, |
+| * | Hand-Arm-Bereich: Druckdolenz, Radialispuls, Hautkolorit, –temperatur und trophik, Sensibilität, Schmerz- und Temperaturempfindung, |
 | aktive Beweglichkeit: Faustschluss, Strecken der Langfinger, |
 | Handgelenk Beweglichkeitsprüfung (funktionelle Einschränkung der Handgelenksfunktion), |
 | Schmerzen in Ruhe oder nächtlich, weiters beim Aufstützen, |
@@ -1935,9 +1931,9 @@ Der empfohlene Zeitabstand zwischen den Untersuchungen beträgt vier Jahre.
 **4. NACHTARBEIT**
 **a. Allgemeine Anamnese, Beschwerden:**
 Es ist besonders zu achten auf:
-Appetitlosigkeit, Magen-Darm-Erkrankungen oder -Beschwerden,
+Appetitlosigkeit, Magen-Darm-Erkrankungen oder Beschwerden,
 Diabetes mellitus,
-Bluthochdruck, Herz-Kreislauf-Erkrankungen oder -Beschwerden,
+Bluthochdruck, Herz-Kreislauf-Erkrankungen oder Beschwerden,
 Schlafstörungen,
 Kopfschmerzen,
 innere Unruhe, Nervosität, Anfallsleiden,
@@ -1987,24 +1983,24 @@ Der empfohlene Zeitabstand zwischen den Untersuchungen beträgt zwei Jahre.
 **Regressionsgleichungen**
 Männer: n = 4.928, 18 – 90 Jahre, 1,44 – 2,00 m
 | r2 | se |
-| FVC | = -11.606 + 8172H – 0.0339 A x H + 1.2869 In(A) | 0.594 | 0.628 |
-| FEV1 | = -8.125 + 6.212H – 0.0300 A x H + 0.9770 In(A) | 0.611 | 0.533 |
-| /Dokumente/Bundesnormen/NOR40172378/hauptdokument.img1is.png | = 1.798 + 2.311 In(H) + 0.0159A – 0,000248A2 | 0.312 | 0.269 |
-| /Dokumente/Bundesnormen/NOR40172378/hauptdokument.img2is.png | = 1.581 + 1.854 In(H) + 0.0213A – 0.000283A2 | 0.193 | 0.300 |
-| /Dokumente/Bundesnormen/NOR40172378/hauptdokument.img3is.png | = 1.490 + 1.290 In(H) + 0.0125A – 0.000218A2 | 0.206 | 0.314 |
-| /Dokumente/Bundesnormen/NOR40172378/hauptdokument.img4is.png | = 1.314 + 0.898In(H) – 0.0083A – 0.000026A2 | 0.396 | 0.231 |
+| FVC | = 11.606 + 8172H – 0.0339 A x H + 1.2869 In(A) | 0.594 | 0.628 |
+| FEV1 | = 8.125 + 6.212H – 0.0300 A x H + 0.9770 In(A) | 0.611 | 0.533 |
+| /Dokumente/Bundesnormen/NOR40174527/hauptdokument.img1is.png | = 1.798 + 2.311 In(H) + 0.0159A – 0,000248A2 | 0.312 | 0.269 |
+| /Dokumente/Bundesnormen/NOR40174527/hauptdokument.img2is.png | = 1.581 + 1.854 In(H) + 0.0213A – 0.000283A2 | 0.193 | 0.300 |
+| /Dokumente/Bundesnormen/NOR40174527/hauptdokument.img3is.png | = 1.490 + 1.290 In(H) + 0.0125A – 0.000218A2 | 0.206 | 0.314 |
+| /Dokumente/Bundesnormen/NOR40174527/hauptdokument.img4is.png | = 1.314 + 0.898In(H) – 0.0083A – 0.000026A2 | 0.396 | 0.231 |
 | FEV1%FVC | = 101.99 – 1.191H2 – 3.962 In(A) | 0.257 | 5.45 |
 | TLC = (1.134 + 0.0053A)VC | se = 1.36se(VC) |
 **TABELLE 2**
 **Regressionsgleichungen**
 Frauen: n= 6.633, 16 – 90 Jahre, 1,40 – 1,90 m
 | r2 | se |
-| FVC | = -10. 815 + 6.640H – 0.0408 A x H + 1.7293 In(A) | 0.658 | 0.450 |
-| FEV1 | = -6.995 +5.174H – 0.0314A x H + 1.0251 In (A) | 0.711 | 0.384 |
-| /Dokumente/Bundesnormen/NOR40172378/hauptdokument.img5is.png | = 1.832 + 1.838 In(H) + 0.0078A – 0.000172A2 | 0.391 | 0.236 |
-| /Dokumente/Bundesnormen/NOR40172378/hauptdokument.img6is.png | = 1.779 + 1.421 In(H) + 0.0096A – 0.000179A2 | 0.295 | 0.247 |
-| /Dokumente/Bundesnormen/NOR40172378/hauptdokument.img7is.png | = 1.561 + 1.177 In(H) + 0.0045A – 0.000140A2 | 0.304 | 0.268 |
-| /Dokumente/Bundesnormen/NOR40172378/hauptdokument.img8is.png | = 1.372 + 0.938 In(H) – 0.0152A – 0.000036A2 | 0.545 | 0.212 |
+| FVC | = 10. 815 + 6.640H – 0.0408 A x H + 1.7293 In(A) | 0.658 | 0.450 |
+| FEV1 | = 6.995 +5.174H – 0.0314A x H + 1.0251 In (A) | 0.711 | 0.384 |
+| /Dokumente/Bundesnormen/NOR40174527/hauptdokument.img5is.png | = 1.832 + 1.838 In(H) + 0.0078A – 0.000172A2 | 0.391 | 0.236 |
+| /Dokumente/Bundesnormen/NOR40174527/hauptdokument.img6is.png | = 1.779 + 1.421 In(H) + 0.0096A – 0.000179A2 | 0.295 | 0.247 |
+| /Dokumente/Bundesnormen/NOR40174527/hauptdokument.img7is.png | = 1.561 + 1.177 In(H) + 0.0045A – 0.000140A2 | 0.304 | 0.268 |
+| /Dokumente/Bundesnormen/NOR40174527/hauptdokument.img8is.png | = 1.372 + 0.938 In(H) – 0.0152A – 0.000036A2 | 0.545 | 0.212 |
 | FEV1%FVC | = 118.993 – 3.0320H2 – 6.9053 In(A) | 0.249 | 5.318 |
 | TLC = (1.2413 + 0.0036A)VC | se 136se (VC) |
 | H = Größe [m], A = Alter[J] |
@@ -2020,7 +2016,7 @@ Haben Sie jemals gearbeitet in
 | Kohlenbergwerken | ◻ | Asbestbetrieben | ◻ |
 | Steinbrüchen u. ähnl. | ◻ | anderen Staubberufen | ◻ |
 | Gießereien, Eisen- u. Stahlwerken | ◻ | anderen Baumwollbetrieben | ◻ |
-**Wenn ”ja”, in welchem**
+**Wenn „ja“, in welchem**
 | Betrieb | Abteilung | von – bis | Jahre |
 | derzeit |
 **Krankheitsvorgeschichte:**
@@ -2033,12 +2029,12 @@ Haben Sie jemals gearbeitet in
 | 2. Hatten Sie in den vergangenen drei Jahren irgendeine Lungenerkrankung, | Ja | Nein |
 | welcheArbeitsunfähigkeit bedingt hat oder einen Krankenhausaufenthalt | ◻ | ◻ |
 | notwendig machte? |
-| Wenn ”ja”: |
+| Wenn „ja“: |
 | Jahr | Krankheitsdauer | Auswurf | Ärztliche Diagnose |
 | weniger als 1 Woche | 1 Woche oder mehr | ja/nein |
 | Ja | Nein |
 | 3. Gibt es Lungenerkrankungen in Ihrer Familie? | ◻ | ◻ |
-| Wenn”ja”, welche: |
+| Wenn“ja“, welche: |
 Husten:
 | nie | geleg. | öfter | meistens |
 | 4. Husten Sie in der Früh beim Aufstehen |
@@ -2054,21 +2050,21 @@ Husten:
 **Auswurf:**
 | nie | geleg. | öfter | meistens |
 | 10. Haben Sie Auswurf in der Früh beim Aufstehen |
-| (z.B.nach der ersten Zigarette)? | ◻ | ◻ | ◻ | ◻ |
+| (z. B.nach der ersten Zigarette)? | ◻ | ◻ | ◻ | ◻ |
 | 11. Haben Sie Auswurf beim Gang ins Freie? | ◻ | ◻ | ◻ | ◻ |
 | 12. Haben Sie Auswurf während der Nacht? | ◻ | ◻ | ◻ | ◻ |
 | 13. Haben Sie Auswurf während des Tages? | ◻ | ◻ | ◻ | ◻ |
 | 14. Haben Sie in den vergangenen Jahren drei Wochen oder länger an Husten bzw. Auswurf gelitten? | Ja ◻ | Nein ◻ |
-| Wenn ”ja”: |
+| Wenn „ja“: |
 | 15. Haben Sie in einem Jahr drei Monate oder länger an Husten und Auswurf gelitten? | ◻ | ◻ |
 Atemnot (Beklemmung)
 | - ohne erkältet (verkühlt) zu sein: |
 | nie | geleg. | öfter | meistens |
 | 16. Haben Sie ein Gefühl der Beklemmung oder Atemnot? | ◻ | ◻ | ◻ | ◻ |
-| Wenn ”öfter” oder ”meistens”: |
+| Wenn „öfter“ oder „meistens“: |
 | 17. Haben Sie diese Beschwerden nur an einem oder mehreren | nein | manchmal | immer |
 | bestimmten Tagen in der Woche? | ◻ | ◻ | ◻ |
-| Wenn ”manchmal” oder ”immer”: |
+| Wenn „manchmal“ oder „immer“: |
 | 18. An welchem Tag der Woche treten diese | Mo | Di | Mi | Do | Fr | Sa | So |
 | Beschwerden auf? | ◻ | ◻ | ◻ | ◻ | ◻ | ◻ | ◻ |
 | 19. Zu welcher Zeit treten am Montag diese Beschwerden auf |
