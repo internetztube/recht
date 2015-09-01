@@ -307,7 +307,7 @@ Bei der Entscheidung gemäß lit. a und b ist anzustreben, daß der Schüler die
 (13) Pflichtpraktika und Praktika außerhalb des schulischen Unterrichtes, verbindliche und unverbindliche Übungen sowie therapeutische und funktionelle Übungen sowie Kurse im Zusammenhang mit der Feststellung des sonderpädagogischen Förderbedarfes (§ 8 Abs. 2 und 3 des Schulpflichtgesetzes 1985) sind nicht zu beurteilen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40169442","since":"2015-03-26","amended_by":"BGBl. I Nr. 38/2015"} -->
+<!-- {"label":"§ 19","id":"NOR40173919","since":"2015-09-01","amended_by":"BGBl. I Nr. 104/2015"} -->
 
 **Information der Erziehungsberechtigten und der Lehrberechtigten**
 § 19. (1) Die Erziehungsberechtigten sind von der Beurteilung der Leistungen des Schülers durch Schulnachrichten im Sinne der folgenden Bestimmungen in Kenntnis zu setzen. Darüber hinaus ist den Erziehungsberechtigten an allgemeinbildenden Pflichtschulen durch zwei Sprechtage im Unterrichtsjahr, an allen anderen Schularten ausgenommen an Berufsschulen durch die wöchentliche Sprechstunde des einzelnen Lehrers sowie bei Bedarf durch Sprechtage Gelegenheit zu Einzelaussprachen zu geben. An allgemeinbildenden Pflichtschulen haben die Lehrer den Erziehungsberechtigten, an Berufsschulen den Erziehungsberechtigten und den Lehrberechtigten auf deren Verlangen zu Einzelaussprachen zur Verfügung zu stehen.
@@ -326,7 +326,7 @@ Bei der Entscheidung gemäß lit. a und b ist anzustreben, daß der Schüler die
 (9) Ist ein Fernbleiben des Schülers vom Unterricht in besonderer Weise gegeben, ist mit den Erziehungsberechtigten Verbindung aufzunehmen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40150910","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 20","id":"NOR40173371","since":"2015-09-01","amended_by":"BGBl. I Nr. 104/2015"} -->
 
 **Leistungsbeurteilung für eine Schulstufe**
 § 20. (1) Der Beurteilung der Leistungen eines Schülers in einem Unterrichtsgegenstand auf einer ganzen Schulstufe hat der Lehrer alle in dem betreffenden Unterrichtsjahr erbrachten Leistungen (§ 18) zugrunde zu legen, wobei dem zuletzt erreichten Leistungsstand das größere Gewicht zuzumessen ist. Dabei sind die fachliche Eigenart des Unterrichtsgegenstandes und der Aufbau des Lehrstoffes zu berücksichtigen.
@@ -350,7 +350,7 @@ Bei der Entscheidung gemäß lit. a und b ist anzustreben, daß der Schüler die
 (4) Die Beurteilung ist durch die Klassenkonferenz auf Antrag des Klassenvorstandes zu beschließen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40138353","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 22","id":"NOR40173379","since":"2015-09-01","amended_by":"BGBl. I Nr. 104/2015"} -->
 
 **Jahreszeugnis, Abschlußzeugnis, Schulbesuchsbestätigung**
 § 22. (1) Am Ende des Unterrichtsjahres, ausgenommen der 10. bis 13. Schulstufe von zumindest dreijährigen mittleren und höheren Schulen, bei lehrgangs- und saisonmäßigen Berufsschulen am Ende des Lehrganges, ist für jeden Schüler ein Jahreszeugnis über die betreffende Schulstufe auszustellen. Am Ende der 10. bis 13. Schulstufe von zumindest dreijährigen mittleren und höheren Schulen ist nach Maßgabe der Bestimmungen des § 22a ein Semesterzeugnis über das betreffende Sommersemester auszustellen.
@@ -391,7 +391,7 @@ an Berufsschulen ist ein „Befriedigend“ in einem Pflichtgegenstand mit erwei
 (11) Schulpflichtigen außerordentlichen Schülern ist im Zeitpunkt ihres Ausscheidens bzw. am Ende eines jeden Unterrichtsjahres eine Schulbesuchsbestätigung über die Dauer ihres Schulbesuches bzw. über das Unterrichtsjahr auszustellen, die die Beurteilung ihrer Leistungen in den einzelnen Pflichtgegenständen enthält. Hiebei ist eine Leistungsbeurteilung in den Fällen des § 4 Abs. 2 lit. a insoweit nicht aufzunehmen, als der Schüler wegen mangelnder Kenntnis der Unterrichtssprache im Sinne des § 3 Abs. 1 lit. b die erforderlichen Leistungen nicht erbringt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40169666","since":"2015-03-26","amended_by":"BGBl. I Nr. 38/2015"} -->
+<!-- {"label":"§ 23","id":"NOR40169667","since":"2015-09-01","amended_by":"BGBl. I Nr. 38/2015"} -->
 
 **Wiederholungsprüfung**
 § 23. (1) Ein Schüler darf ausgenommen in der Grundschule sowie in Sonderschulen mit Klassenlehrersystem in einem Pflichtgegenstand oder in zwei Pflichtgegenständen eine Wiederholungsprüfung ablegen, wenn im Jahreszeugnis
@@ -417,7 +417,7 @@ hiebei darf die Gesamtanzahl der Beurteilungen mit „Nicht genügend“ gemäß
 (2) Wenn nicht schulpflichtige außerordentliche Schüler innerhalb der ersten beiden Monate beantragen, daß ihre Leistungen in den von ihnen besuchten Unterrichtsgegenständen beurteilt werden, sind die §§ 17 bis 21 und § 23 sinngemäß anzuwenden. In diesem Fall hat die Schulbesuchsbestätigung auch die Beurteilung der Leistungen in den Unterrichtsgegenständen zu enthalten.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40163288","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 25","id":"NOR40173373","since":"2015-09-01","amended_by":"BGBl. I Nr. 104/2015"} -->
 
 **6. ABSCHNITT**
 **AUFSTEIGEN, WIEDERHOLEN VON SCHULSTUFEN**
@@ -527,7 +527,7 @@ Ferner ist der erfolgreiche Abschluß der 8. Schulstufe bzw. die Erfüllung der 
 (2) Der Übertritt von einer mittleren berufsbildenden Schule in eine höhere berufsbildende Schule vergleichbarer Schulart (Fachrichtung) kann auch nach Abschluß des 1. Semesters der 1. Stufe der berufsbildenden mittleren Schule erfolgen, wenn die Schulnachricht in den allgemeinbildenden Pflichtgegenständen (ausgenommen Bewegung und Sport) und in den fachtheoretischen Pflichtgegenständen keine schlechtere Beurteilung als „Befriedigend“ enthält und die Pflichtgegenstände hinsichtlich des Umfanges annähernd dem Umfang der in der höheren Lehranstalt vorgesehenen Pflichtgegenstände entsprechen. Sofern Pflichtgegenstände des I. Jahrganges der höheren berufsbildenden Schule in der 1. Klasse der berufsbildenden mittleren Schule nicht geführt werden, sind einschlägige Freigegenstände, die der Schüler besucht hat, Pflichtgegenständen gleichgestellt.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR40163293","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 31a","id":"NOR40170518","since":"2015-09-01","amended_by":"BGBl. I Nr. 67/2015"} -->
 
 **Differenzierung an der Neuen Mittelschule**
 § 31a. (1) In der 7. und 8. Schulstufe der Neuen Mittelschule hat der den betreffenden differenzierten Pflichtgegenstand unterrichtende Lehrer in Hinblick auf die Anforderungen des Lehrplans jeden Schüler bei grundsätzlicher Orientierung am Bildungsziel der Vertiefung nach Maßgabe seiner individuellen Lern- und Leistungsfähigkeit zu fördern.
@@ -914,11 +914,12 @@ Die den Fachkoordinatoren im einzelnen obliegenden Pflichten sind durch Dienstan
 (2) Außer den erzieherischen Aufgaben hat er auch die mit seiner Erziehertätigkeit verbundenen administrativen Aufgaben zu übernehmen und an Lehrerkonferenzen, die Angelegenheiten des Betreuungsteiles betreffen, teilzunehmen. § 51 Abs. 3 ist insoweit anzuwenden, als er den Betreuungsteil betrifft.
 
 ## § 55b
-<!-- {"label":"§ 55b","id":"NOR40130089","since":"2011-09-01","amended_by":"BGBl. I Nr. 73/2011"} -->
+<!-- {"label":"§ 55b","id":"NOR40169445","since":"2015-09-01","amended_by":"BGBl. I Nr. 38/2015"} -->
 
 **Freizeitpädagoge**
 § 55b. (1) Der Freizeitpädagoge an ganztägigen Schulformen hat das Recht und die Pflicht, an der Gestaltung des Betreuungsteiles unter Bedachtnahme auf freizeitpädagogische Erfordernisse mitzuwirken. Seine Hauptaufgabe ist die dem § 2 Abs. 3 des Schulorganisationsgesetzes entsprechende Erziehungsarbeit.
 (2) Außer den erzieherischen Aufgaben hat er auch die mit seiner Erziehertätigkeit verbundenen administrativen Aufgaben zu übernehmen und auf Anordnung des Schulleiters an Lehrerkonferenzen, die Angelegenheiten der Freizeit im Betreuungsteil ganztägiger Schulformen betreffen, teilzunehmen. § 51 Abs. 3 ist insoweit anzuwenden, als er den Betreuungsteil betrifft.
+(3) Abs. 1 und 2 gelten auch für andere auf Grund besonderer Qualifikation zur Erfüllung der Aufgaben im Freizeitteil geeignete Personen (§ 8 lit. j sublit. cc des Schulorganisationsgesetzes), unabhängig davon, ob sie Bedienstete einer Gebietskörperschaft oder eines Gemeindeverbandes sind, oder nicht.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40128604","since":"2011-05-21","amended_by":"BGBl. I Nr. 29/2011"} -->
@@ -975,7 +976,7 @@ Die in Z 1 lit. d und Z 2 genannten Rechte stehen erst ab der 9. Schulstufe zu.
 (5) Die Schulleiter haben die Tätigkeit der Schülervertreter zu unterstützen und zu fördern.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40150917","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 59","id":"NOR40173374","since":"2015-09-01","amended_by":"BGBl. I Nr. 104/2015"} -->
 
 **Schülervertreter; Versammlung der Schülervertreter**
 § 59. (1) Zur Interessenvertretung (§ 58 Abs. 2) und zur Mitgestaltung des Schullebens (§ 58 Abs. 3) sind an allen Schulen, ausgenommen die Grundschule der Volksschule sowie die Grundstufen der Sonderschule, Schülervertreter zu bestellen. Werden an einer Schule mehrere Schularten geführt, so ist nur eine Schülervertretung zu bestellen, deren Tätigkeitsbereich sich auf die gesamte Schule erstreckt.
@@ -1546,7 +1547,7 @@ Anwendung.
 - „2. im Übrigen innerhalb der ersten sieben Wochen des Schuljahres, innerhalb von sieben Wochen nach den Weihnachtsferien und innerhalb der letzten neun Wochen des Unterrichtsjahres.“
 
 ## § 82c
-<!-- {"label":"§ 82c","id":"NOR40141366","since":"2012-09-01","amended_by":"BGBl. I Nr. 73/2012"} -->
+<!-- {"label":"§ 82c","id":"NOR40173376","since":"2015-09-01","amended_by":"BGBl. I Nr. 104/2015"} -->
 
 **Optionenmodell „Neue Reifeprüfung“ bzw. „Neue Reife- und Diplomprüfung“**
 § 82c. (1) Mit Zustimmung des Schulgemeinschaftsausschusses können die Bestimmungen über die teilzentrale standardisierte Reifeprüfung bzw. Reife- und Diplomprüfung bereits ein Schuljahr vor dem Inkrafttreten bzw. Wirksamwerden gemäß § 82 Abs. 5p Z 2 und Z 4 sowie Abs. 5s Z 9 zur Anwendung gelangen. Eine solche Zustimmungserklärung bedarf der besonderen Beschlusserfordernisse gemäß § 64 Abs. 11 letzter Satz und ist bis spätestens zum Ende des ersten Semesters des Schuljahres 2012/13 (hinsichtlich der in § 82 Abs. 5p Z 2 lit. a genannten Schulen) bzw. 2013/14 (hinsichtlich der in § 82 Abs. 5p Z 2 lit. b genannten Schulen) der zuständigen Schulbehörde erster Instanz gegenüber vorzulegen, welche die vorgezogene Anwendung der für die Durchführung der teilzentralen standardisierten Reifeprüfung bzw. Reife- und Diplomprüfung relevanten Bestimmungen gemäß § 79 kundzumachen hat.
