@@ -1281,10 +1281,10 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 (4) Handelt es sich bei den Beanstandungen um Mißstände, deren Beseitigung in den Wirkungsbereich des Bundesministeriums für Wirtschaft, Familie und Jugend fällt, so hat der Dienststellenleiter eine Stellungnahme der für die Aufgaben des staatlichen Hochbaues in dieser Dienststelle zuständigen nachgeordneten Dienststelle des Bundesministeriums für Wirtschaft, Familie und Jugend einzuholen und diese Stellungnahme dem zuständigen Leiter der Zentralstelle bekanntzugeben und darüber das zuständige Arbeitsinspektorat zu verständigen.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40115514","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 92","id":"NOR40173526","since":"2015-09-01","amended_by":"BGBl. I Nr. 101/2015"} -->
 
 **Berichte**
-§ 92. Die Arbeitsinspektorate haben zu Jahresbeginn der Bundesministerin oder dem Bundesminister für Arbeit, Soziales und Konsumentenschutz Bericht über ihre Tätigkeit und ihre Wahrnehmungen im vorangegangenen Jahr auf dem Gebiete des Bundesbedienstetenschutzes zu erstatten. Diese Berichte sind von der Bundesministerin oder dem Bundesminister für Arbeit, Soziales und Konsumentenschutz in zusammenfassender Darstellung im Wege der Bundesregierung dem Nationalrat vorzulegen. Den Berichten ist eine Dringlichkeitsreihung der auf Grund der Beanstandungen zu treffenden Maßnahmen anzuschließen.
+§ 92. Die Arbeitsinspektorate haben zu Jahresbeginn der Bundesministerin oder dem Bundesminister für Arbeit, Soziales und Konsumentenschutz Bericht über ihre Tätigkeit und ihre Wahrnehmungen im vorangegangenen Jahr auf dem Gebiete des Bundesbedienstetenschutzes zu erstatten. Diese Berichte sind von der Bundesministerin oder dem Bundesminister für Arbeit, Soziales und Konsumentenschutz in zusammenfassender Darstellung alle zwei Jahre dem Nationalrat vorzulegen.
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR12117127","since":"1999-06-01"} -->
