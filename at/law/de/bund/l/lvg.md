@@ -44,20 +44,6 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (12) Auf Landesvertragslehrpersonen ist § 121 Abs. 1 Z 2 und 3 LDG 1984 anzuwenden.
 (13) § 6 ist auch auf Landeslehrer gemäß § 1 LDG 1984 und auf Landesvertragslehrpersonen im Sinne des § 26 Abs. 1a anzuwenden, wenn sie der Bestellung zur Mentorin oder zum Mentor zustimmen.
 
-## § 2a
-<!-- {"label":"§ 2a","id":"NOR40018215","since":"2001-09-01","amended_by":"BGBl. I Nr. 47/2001"} -->
-
-§ 2a. (1) Für Landesvertragslehrpersonen des Entlohnungsschemas II L an allgemein bildenden Pflichtschulen sind bei Anwendung der §§ 44 und 44a des Vertragsbedienstetengesetzes 1948 der dreiundzwanzigste Teil der Jahresnorm gemäß § 43 Abs. 1 des Landeslehrerdienstrechtsgesetzes 1984 einer Jahreswochenstunde gleichzuhalten.
-(2) Landesvertragslehrpersonen des Entlohnungsschemas II L an allgemein bildenden Pflichtschulen gebührt für jede gemäß § 50 Abs. 4 LDG gehaltene Unterrichtsstunde 1,92 vH der für eine entsprechende Jahreswochenstunde gebührenden Jahresentlohnung.
-
-## § 2b
-<!-- {"label":"§ 2b","id":"NOR40061828","since":"2004-09-01","amended_by":"BGBl. I Nr. 176/2004"} -->
-
-§ 2b. Landesvertragslehrpersonen mit Ausnahme der Landesvertragslehrpersonen, die in das Entlohnungsschema II L eingereiht sind, die
-- 1. für einen längstens zweimonatigen Zeitraum die Schulleiterin oder Schulleiter vertreten, oder die
-- 2. an Berufsschulen für einen längstens zweimonatigen Zeitraum die Direktorin-Stellvertreterin oder den Direktorin-Stellvertreter oder die Direktor-Stellvertreterin oder den Direktor-Stellvertreter vertreten,
-gebührt für jeden Tag der Vertretung eine Vergütung in Höhe des verhältnismäßigen Teils der Dienstzulage gemäß § 106 Abs. 2 Z 9 des Landeslehrer-Dienstrechtsgesetzes mit der Maßgabe, dass an die Stelle der jeweiligen Gehaltsstufe die entsprechende Entlohnungsstufe tritt.
-
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40159332","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
 
@@ -88,43 +74,6 @@ gebührt für jeden Tag der Vertretung eine Vergütung in Höhe des verhältnism
 § 4. (1) Das Dienstverhältnis gilt auch dann auf bestimmte Zeit eingegangen (§ 4 Abs. 3 VBG), wenn es von vornherein auf Unterrichtsperioden (zB Schuljahr, Semester) abgestellt ist.
 (2) Das Dienstverhältnis ist jedenfalls auf die Zeit der Absolvierung der Induktionsphase (§ 5) und im Fall des § 3 Abs. 11 auf die Zeit der Ausbildungsphase (§ 7) befristet.
 (3) § 4 Abs. 4 VBG ist nicht anzuwenden. Übersteigt die Dauer der mit einer Landesvertragslehrperson aufeinanderfolgend eingegangenen befristeten Dienstverhältnisse fünf Jahre, gilt das zuletzt eingegangene Dienstverhältnis ab diesem Zeitpunkt als unbefristetes Dienstverhältnis, soweit nicht § 5 Abs. 7 letzter Satz entgegensteht.
-
-## § 5
-<!-- {"label":"§ 5","id":"NOR40214444","since":"2019-09-01","amended_by":"BGBl. I Nr. 51/2019"} -->
-
-§ 5. Mit dem Inkrafttreten dieses Bundesgesetzes ist auf die nach § 1 Abs. 1 unter dieses Bundesgesetz fallenden Personen das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, nicht mehr anzuwenden.
-
-## § 6
-<!-- {"label":"§ 6","id":"NOR40220019","since":"2019-09-01","amended_by":"BGBl. I Nr. 112/2019"} -->
-
-§ 6. (1) Dieses Bundesgesetz tritt am 1. September 1966 in Kraft.
-(2) Der Titel sowie § 1, § 2 Abs. 2 lit. d bis i und § 4 in der Fassung des Bundesgesetzes BGBl. Nr. 644/1994 treten mit 1. September 1994 in Kraft.
-(3) In der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 treten in Kraft:
-- 1. § 7 Abs. 2 erster Satz mit 15. Februar 1997,
-- 2. § 2 Abs. 2 mit 1. September 1997.
-(4) § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 tritt mit 1. April 2000 in Kraft.
-(5) § 2 Abs. 2 lit. k und § 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2001 treten mit 1. September 2001 in Kraft.
-(6) § 2 Abs. 1 lit. a und Abs. 2 lit. a und f in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2002 tritt mit 1. September 2002 in Kraft.
-(7) § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 tritt mit 1. Juli 2002 in Kraft.
-(8) § 2 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2004 tritt mit 1. September 2004 in Kraft.
-(Anm.: Abs. 9 wurde durch Art. 2 § 2 Abs. 2 Z 8, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
-(10) § 2 Abs. 2 lit. a und § 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004 treten mit 1. September 2004 in Kraft.
-(11) § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2005 tritt mit 1. September 2005 in Kraft.
-(12) § 2 Abs. 2 lit. h und n bis q sowie § 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 treten mit 1. September 2006 in Kraft.
-(13) § 2 Abs. 2 lit. h in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2011 tritt mit 1. September 2011 in Kraft.
-(14) Der Titel, § 1 und § 2 Abs. 2 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2013 treten mit 1. September 2012 in Kraft.
-(15) In der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013 treten in Kraft:
-- 1. der Gesetzestitel, § 1 samt Überschriften, der 2. Abschnitt (ausgenommen § 5 (neu), § 6 (neu), § 19 Abs. 1 Z 1 und Abs. 8 (neu)), die Neubezeichnung der bisherigen §§ 2 bis 7, die Überschriften zu § 26 (neu), § 26 Abs. 1a (neu), § 26 Abs. 2 lit. a, c, d, e, f, j, l, p (neu), § 27 Abs. 1 (neu) und die Anlage zu § 8 mit 1. September 2015,
-- 2. § 5 (neu), § 6 (neu) und § 19 Abs. 1 Z 1 (neu) mit 1. September 2019.
-Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältnis als Landesvertragslehrperson aufgenommen werden, haben, wenn ihr Dienstverhältnis auf unbestimmte Zeit eingegangen worden ist, das Recht auf Festlegung im Sinne des § 2 Abs. 2 erster Satz; diese Festlegung wird mit 1. September 2015 wirksam. Die Nichterfüllung der Voraussetzungen gemäß § 3 Abs. 2 Z 2 steht bis zum Ablauf des 31. August 2029 einer Einreihung in die Entlohnungsgruppe pd nicht entgegen, wenn die Landesvertragslehrperson sich verpflichtet, das Masterstudium innerhalb von fünf Jahren berufsbegleitend zu absolvieren.
-(16) In der Fassung des Bundesgesetzes BGBl. I Nr. 10/2014 treten in Kraft:
-- 1. § 18 Abs. 1, § 19 Abs. 9 und 10, § 20 Abs. 2, § 21 Abs. 2, § 22 Abs. 2, § 23 Abs. 4 und § 24 mit 1. September 2015,
-- 2. § 19 Abs. 8 mit 1. September 2019.
-(17) § 2 Abs. 1a und Abs. 2 lit. o in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2015 treten mit dem der Kundmachung folgenden Tag in Kraft.
-(18) In der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015 treten in Kraft:
-- 1. § 2 Abs. 2 lit. o mit 12. Februar 2015,
-- 2. § 14 Abs. 1, § 17a Abs. 1, § 18 samt Überschrift, § 19 Abs. 10, § 29 Abs. 1, § 33 Abs. 2 und die Anlage zu § 8 mit 1. September 2015,
-- 3. der bisherige § 7 sowie der Entfall des § 32 Abs. 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013, des § 32 Abs. 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2014 und des § 32 Abs. 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2015 mit dem der Kundmachung folgenden Tag.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40159336","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
