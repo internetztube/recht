@@ -374,7 +374,7 @@ erfolgreich absolviert wurden, sind auf die Prüfungen und Praktika einer Ausbil
 (4) Eine Anrechnung auf die kommissionelle Prüfung ist nicht zulässig.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40168330","since":"2015-02-21","amended_by":"BGBl. I Nr. 33/2015"} -->
+<!-- {"label":"§ 26","id":"NOR40168331","since":"2015-09-01","amended_by":"BGBl. I Nr. 33/2015"} -->
 
 **Verkürzte Ausbildung für Masseure**
 § 26. (1) Personen, die
@@ -817,7 +817,7 @@ festzulegen.
 festzulegen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40037470","since":"2003-04-01"} -->
+<!-- {"label":"§ 60","id":"NOR40168332","since":"2015-09-01","amended_by":"BGBl. I Nr. 33/2015"} -->
 
 **4. Hauptstück**
 **Spezialqualifikationen**
@@ -825,23 +825,26 @@ festzulegen.
 **Berufsrechtliche Vorschriften**
 **Spezialqualifikationen – Tätigkeitsbereiche**
 § 60. (1) Medizinische Masseure und Heilmasseure können die Berechtigung zur berufsmäßigen Durchführung folgender Spezialqualifikationen nach ärztlicher Anordnung erwerben:
-- 1. Elektrotherapie und
-- 2. Hydro- und Balneotherapie.
+- 1. Elektrotherapie,
+- 2. Hydro- und Balneotherapie,
+- 3. Basismobilisation.
 (2) Die Elektrotherapie umfasst die Anwendung von elektrischem Strom zu Heilzwecken, wie insbesondere durch Nieder-, Mittel- und Hochfrequenztherapie.
 (3) Die Hydro- und Balneotherapie umfasst
 - 1. die Anwendung natürlicher Heilvorkommen, wie insbesondere Heilwässer und Peloide,
 - 2. Medizinalbäder,
 - 3. Unterwassermassagen und
 - 4. Unterwasserdruckstrahlmassagen.
+(4) Die Basismobilisation umfasst die Unterstützung der Patienten bei der Verbesserung ihrer Mobilität und im sicheren Umgang mit Gehhilfen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40037471","since":"2003-04-01"} -->
+<!-- {"label":"§ 61","id":"NOR40168333","since":"2015-09-01","amended_by":"BGBl. I Nr. 33/2015"} -->
 
 **Zusatzbezeichnungen**
 § 61. (1) Medizinische Masseure und Heilmasseure, die zur Durchführung einer Spezialqualifikation gemäß § 62 Abs. 1 berechtigt sind, dürfen nach ihrer Berufsbezeichnung in Klammer die Zusatzbezeichnung „Elektrotherapie“ anfügen.
 (2) Medizinische Masseure und Heilmasseure, die zur Durchführung einer Spezialqualifikation gemäß § 62 Abs. 2 berechtigt sind, dürfen nach ihrer Berufsbezeichnung in Klammer die Zusatzbezeichnung „medizinischer Bademeister“/“medizinische Bademeisterin“ anfügen.
-(3) Staatsangehörige eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum (EWR-Staatsangehörige), die auf Grund dieses Bundesgesetzes zur Ausübung von Spezialqualifikationen berechtigt sind, dürfen an Stelle der Bezeichnungen gemäß Abs. 1 bis 2 die im Heimat- oder Herkunftsstaat gültigen rechtmäßigen Ausbildungsbezeichnungen bzw. deren Abkürzungen führen, sofern
-- 1. diese nicht mit den Zusatzbezeichnungen gemäß Abs. 1 bis 2 identisch sind und nicht mit einer Bezeichnung verwechselt werden können, die in Österreich eine zusätzliche oder andere Ausbildung voraussetzt, und
+(2a) Medizinische Masseure und Heilmasseure, die zur Durchführung einer Spezialqualifikation gemäß § 62 Abs. 2a berechtigt sind, dürfen nach ihrer Berufsbezeichnung in Klammer die Zusatzbezeichnung „Basismobilisation“ anfügen.
+(3) Staatsangehörige eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum (EWR-Staatsangehörige), die auf Grund dieses Bundesgesetzes zur Ausübung von Spezialqualifikationen berechtigt sind, dürfen an Stelle der Bezeichnungen gemäß Abs. 1 bis 2a die im Heimat- oder Herkunftsstaat gültigen rechtmäßigen Ausbildungsbezeichnungen bzw. deren Abkürzungen führen, sofern
+- 1. diese nicht mit den Zusatzbezeichnungen gemäß Abs. 1 bis 2a identisch sind und nicht mit einer Bezeichnung verwechselt werden können, die in Österreich eine zusätzliche oder andere Ausbildung voraussetzt, und
 - 2. neben der Bezeichnung Name und Ort der Lehranstalt oder des Prüfungsausschusses, der diese Ausbildungsbezeichnung verliehen hat, angeführt werden.
 (4) Die Führung
 - 1. einer Bezeichnung gemäß Abs. 1 bis 3 durch hiezu nicht berechtigte Personen oder
@@ -850,7 +853,7 @@ festzulegen.
 ist verboten.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40037472","since":"2003-04-01"} -->
+<!-- {"label":"§ 62","id":"NOR40168334","since":"2015-09-01","amended_by":"BGBl. I Nr. 33/2015"} -->
 
 **Berufsberechtigung – Spezialqualifikationen**
 § 62. (1) Zur berufsmäßigen Durchführung der Elektrotherapie sind Personen berechtigt, die zur Berufsausübung als medizinischer Masseur oder Heilmasseur berechtigt sind, und
@@ -863,17 +866,23 @@ ist verboten.
 - 2. einen gleichwertigen Qualifikationsnachweis gemäß §§ 63 oder 64 besitzen, oder
 - 3. eine Berufsberechtigung im physiotherapeutischen Dienst oder
 - 4. eine Berufsberechtigung im medizinisch-technischen Fachdienst besitzen.
-(3) Medizinische Masseure mit einer Berechtigung gemäß Abs. 1 oder 2 dürfen die entsprechenden Spezialqualifikationen nach ärztlicher Anordnung und unter Anleitung und Aufsicht eines Arztes oder eines Angehörigen des physiotherapeutischen Dienstes durchführen.
-(4) Heilmasseure mit einer Berechtigung gemäß Abs. 1 oder 2 dürfen die entsprechenden Spezialqualifikationen nach ärztlicher Anordnung eigenverantwortlich durchführen.
+(2a) Zur berufsmäßigen Durchführung der Basismobilisation sind Personen berechtigt, die zur Berufsausübung als medizinischer Masseur oder Heilmasseur berechtigt sind, und
+- 1. einen Qualifikationsnachweis über eine erfolgreich absolvierte Ausbildung gemäß § 70a oder
+- 2. eine gleichwertigen Qualifikationsnachweis gemäß § 63 oder § 64 besitzen, oder
+- 3. eine Berufsberechtigung im physiotherapeutischen Dienst, oder
+- 4. eine Berufsberechtigung im medizinisch-technischen Fachdienst besitzen, sofern und soweit sie über die erforderlichen Kenntnisse und Fertigkeiten verfügen.
+(3) Medizinische Masseure mit einer Berechtigung gemäß Abs. 1, 2 oder 2a dürfen die entsprechenden Spezialqualifikationen nach ärztlicher Anordnung und unter Anleitung und Aufsicht eines Arztes oder eines Angehörigen des physiotherapeutischen Dienstes durchführen.
+(4) Heilmasseure mit einer Berechtigung gemäß Abs. 1, 2 oder 2a dürfen die entsprechenden Spezialqualifikationen nach ärztlicher Anordnung eigenverantwortlich durchführen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40161816","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 63","id":"NOR40168335","since":"2015-09-01","amended_by":"BGBl. I Nr. 33/2015"} -->
 
 **Spezialqualifikationen – EWR**
-§ 63. (1) Der Bundesminister für Gesundheit hat Personen, denen von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ein Qualifikationsnachweis in der Elektrotherapie oder in der Hydro- und Balneotherapie ausgestellt wurde, ist auf Antrag die Berechtigung zur Durchführung
-- 1. der Spezialaufgabe Elektrotherapie oder
-- 2. der Spezialaufgabe Hydro- und Balneotherapie
-zu erteilen. Voraussetzung für eine Anerkennung gemäß Z 1 und 2 ist eine Berufsberechtigung als medizinischer Masseur oder als Heilmasseur.
+§ 63. (1) Der Bundesminister für Gesundheit hat Personen, denen von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ein Qualifikationsnachweis in der Elektrotherapie, in der Hydro- und Balneotherapie oder in der Basismobilisation ausgestellt wurde, auf Antrag die Berechtigung zur Durchführung
+- 1. der Spezialqualifikation Elektrotherapie,
+- 2. der Spezialqualifikation Hydro- und Balneotherapie oder
+- 3. der Spezialqualifikation Basismobilisation
+zu erteilen. Voraussetzung für eine Anerkennung gemäß Z 1 bis 3 ist eine Berufsberechtigung als medizinischer Masseur oder als Heilmasseur.
 (2) (Anm.: aufgehoben durch BGBl. I Nr. 32/2014)
 (3) § 10 Abs. 2 und 5 bis 11 ist anzuwenden.
 
@@ -951,14 +960,15 @@ ist die Berechtigung auf Antrag der Person, der die Berechtigung gemäß Abs. 1 
 sind auch allfällige Berechtigungen zur Durchführung von Spezialqualifikationen durch die Bezirksverwaltungsbehörde zu entziehen.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40037478","since":"2003-04-01"} -->
+<!-- {"label":"§ 68","id":"NOR40168336","since":"2015-09-01","amended_by":"BGBl. I Nr. 33/2015"} -->
 
 **2. Abschnitt**
 **Ausbildungen – Spezialqualifikationen**
 **Spezialqualifikationsausbildungen**
 § 68. (1) Medizinische Masseure und Heilmasseure können Spezialqualifikationsausbildungen in folgenden Gebieten absolvieren:
-- 1. Elektrotherapie und
-- 2. Hydro- und Balneotherapie.
+- 1. Elektrotherapie,
+- 2. Hydro- und Balneotherapie,
+- 3. Basismobilisation.
 Spezialqualifikationsausbildungen haben die zur Ausübung von Spezialqualifikationen gemäß § 60 erforderlichen theoretischen und praktischen Kenntnisse und Fertigkeiten zu vermitteln.
 (2) Spezialqualifikationsausbildungen gemäß Abs. 1 können
 - 1. im Rahmen eines Ausbildungsverhältnisses oder
@@ -990,6 +1000,15 @@ absolviert werden. Eine Teilzeitausbildung ist zulässig.
 - 5. Hydrotherapie,
 - 6. Unterwasserdruckstrahlmassage.
 (3) Die Spezialqualifikationsausbildung in Hydro- und Balneotherapie darf frühestens nach Absolvierung des Moduls A, sofern die Ausbildung zum medizinischen Masseur in einem durchgeführt wird, nach Absolvierung der Ausbildungsinhalte des Moduls A, begonnen werden. Voraussetzung für die Absolvierung der praktischen Ausbildung ist die Absolvierung der theoretischen Ausbildung.
+(4) Im Rahmen der praktischen Ausbildung sind die Auszubildenden berechtigt, die zu erlernenden Tätigkeiten unter Anleitung und Aufsicht der Lehr- und Fachkräfte an Patienten durchzuführen.
+
+## § 70a
+<!-- {"label":"§ 70a","id":"NOR40168337","since":"2015-09-01","amended_by":"BGBl. I Nr. 33/2015"} -->
+
+**Spezialqualifikationsausbildung Basismobilisation**
+§ 70a. (1) Die Spezialqualifikationsausbildung in Basismobilisation umfasst eine theoretische und praktische Ausbildung von insgesamt 80 Stunden. Die theoretische Ausbildung umfasst 40 Unterrichtsstunden, die praktische Ausbildung umfasst 40 Stunden Pflichtpraktika an Patienten.
+(2) Die theoretische Ausbildung beinhaltet insbesondere das Fach „Grundzüge der Rehabilitation und Mobilisation“.
+(3) Die Spezialqualifikationsausbildung in der Basismobilisation darf frühestens nach Absolvierung des Moduls A, sofern die Ausbildung zum medizinischen Masseur in einem durchgeführt wird, nach Absolvierung der Ausbildungsinhalte des Moduls A, begonnen werden. Voraussetzung für die Absolvierung der praktischen Ausbildung ist die Absolvierung der theoretischen Ausbildung.
 (4) Im Rahmen der praktischen Ausbildung sind die Auszubildenden berechtigt, die zu erlernenden Tätigkeiten unter Anleitung und Aufsicht der Lehr- und Fachkräfte an Patienten durchzuführen.
 
 ## § 71
