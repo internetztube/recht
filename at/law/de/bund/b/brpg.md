@@ -13,18 +13,18 @@ language_status: "official"
 # Berufsreifeprüfungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40141388","since":"2013-09-01","amended_by":"BGBl. I Nr. 89/2012"} -->
+<!-- {"label":"§ 1","id":"NOR40173181","since":"2015-09-01","amended_by":"BGBl. I Nr. 97/2015"} -->
 
 **Allgemeine Bestimmungen**
 § 1. (1) Personen ohne Reifeprüfung können nach Maßgabe dieses Bundesgesetzes durch die Ablegung der Berufsreifeprüfung die mit der Reifeprüfung einer höheren Schule verbundenen Berechtigungen erwerben, wenn sie eine der nachstehend genannten Prüfungen bzw. Ausbildungen erfolgreich abgelegt bzw. absolviert haben:
-- 1. Lehrabschlussprüfung gemäß § 21 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969,
-- 2. Facharbeiterprüfung gemäß § 7 des Land- und forstwirtschaftlichen Berufsausbildungsgesetzes, BGBl. Nr. 298/1990,
+- 1. Lehrabschlussprüfung nach dem Berufsausbildungsgesetz, BGBl. Nr. 142/1969,
+- 2. Facharbeiterprüfung nach dem Land- und forstwirtschaftlichen Berufsausbildungsgesetz, BGBl. Nr. 298/1990,
 - 3. mindestens dreijährige mittlere Schule,
 - 4. mindestens dreijährige Ausbildung nach dem Gesundheits- und Krankenpflegegesetz, BGBl. I Nr. 108/1997,
 - 5. mindestens 30 Monate umfassende Ausbildung nach dem Bundesgesetz über die Regelung des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste (MTF-SHD-G), BGBl. Nr. 102/1961,
-- 6. Meisterprüfung gemäß § 20 der Gewerbeordnung 1994, BGBl. Nr. 194,
-- 7. Befähigungsprüfung gemäß § 22 der Gewerbeordnung 1994, BGBl. Nr. 194,
-- 8. land- und forstwirtschaftliche Meisterprüfung gemäß § 12 des Land- und forstwirtschaftlichen Berufsausbildungsgesetzes, BGBl. Nr. 298/1990,
+- 6. Meisterprüfung nach der Gewerbeordnung 1994, BGBl. Nr. 194,
+- 7. Befähigungsprüfung nach der Gewerbeordnung 1994, BGBl. Nr. 194,
+- 8. land- und forstwirtschaftliche Meisterprüfung nach dem Land- und forstwirtschaftlichen Berufsausbildungsgesetz, BGBl. Nr. 298/1990,
 - 9. Dienstprüfung gemäß § 28 des Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333/1979 bzw. § 67 des Vertragsbedienstetengesetzes 1948 (VBG), BGBl. Nr. 86/1948, in Verbindung mit § 28 BDG 1979 für eine entsprechende oder höhere Einstufung in die Verwendungs- bzw. Entlohnungsgruppen A 4, D, E 2b, W 2, M BUO 2, d oder die Bewertungsgruppe v4/2, jeweils gemeinsam mit einer tatsächlich im Dienstverhältnis verbrachten Dienstzeit von mindestens drei Jahren nach Vollendung des 18. Lebensjahres,
 - 10. erfolgreicher Abschluss sämtlicher Pflichtgegenstände in allen Semestern der 10. und 11. Schulstufe einer berufsbildenden höheren Schule oder einer höheren Anstalt der Lehrer- und Erzieherbildung jeweils gemeinsam mit einer mindestens dreijährigen beruflichen Tätigkeit sowie erfolgreicher Abschluss aller Module über Pflichtgegenstände der ersten vier Semester einer berufsbildenden höheren Schule für Berufstätige oder einer höheren Anstalt der Lehrer- und Erzieherbildung für Berufstätige,
 - 11. erfolgreicher Abschluss eines gemäß § 5 Abs. 3 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, durch Verordnung des zuständigen Bundesministers genannten Hauptstudienganges an einem Konservatorium,
@@ -90,13 +90,13 @@ Im Falle der beabsichtigten Ablegung der Teilprüfung über den Fachbereich in F
 (4) Die mündliche Prüfung ist öffentlich. Dem Vorsitzenden obliegt die Leitung der Prüfung. Der Schulleiter hat einen Schriftführer mit der Anfertigung eines Prüfungsprotokolls zu betrauen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40100905","since":"2008-09-01","amended_by":"BGBl. I Nr. 118/2008"} -->
+<!-- {"label":"§ 7","id":"NOR40173183","since":"2015-09-01","amended_by":"BGBl. I Nr. 97/2015"} -->
 
 **Beurteilung und Wiederholung der Teilprüfungen**
 § 7. (1) Der Vorsitzende der Prüfungskommission für die einzelnen Teilprüfungen hat die allfällige schriftliche und die allfällige mündliche Prüfung nach Abgabe eines Beurteilungsvorschlages durch den Prüfer zu beurteilen und eine Gesamtbeurteilung für die Teilprüfung auszusprechen. Die Beurteilungsstufen sind: „Sehr gut“, „Gut“, „Befriedigend“, „Genügend“ und „Nicht genügend“. Grundlage für die Beurteilung sind die vom Prüfungskandidaten bei der Lösung der Aufgaben erwiesene Kenntnis des Prüfungsgebietes, die dabei gezeigte Einsicht in die Zusammenhänge zwischen verschiedenen Sachgebieten des Prüfungsgebietes, die Eigenständigkeit im Denken und in der Anwendung des Inhaltes des Prüfungsgebietes, die Erreichung der Bildungs- und Lehraufgabe sowie der Lernziele des betreffenden Prüfungsgebietes und die im Rahmen der Präsentation und Diskussion (§ 3 Abs. 1 Z 1 und 4) nachgewiesenen Kompetenzen in der Ausdrucks- und Diskursfähigkeit in der deutschen Sprache.
 (2) Nach Entgegennahme der Aufgabenstellung ist ein Rücktritt nicht mehr zulässig. Die Teilprüfung ist zu beurteilen.
 (3) Vorgetäuschte Leistungen sind nicht zu beurteilen.
-(4) Nicht bestandene Teilprüfungen oder Teilprüfungen, die gemäß Abs. 3 nicht beurteilt wurden, dürfen jeweils nach Ablauf von drei Monaten höchstens zweimal wiederholt werden.
+(4) Nicht bestandene Teilprüfungen oder Teilprüfungen, die gemäß Abs. 3 nicht beurteilt wurden, dürfen jeweils nach Ablauf von zwei Monaten höchstens dreimal wiederholt werden.
 (5) Über die Gesamtbeurteilung der einzelnen Teilprüfungen ist ein Zeugnis auszustellen, wobei im Zeugnis über die Teilprüfung im Fachbereich gemäß § 3 Abs. 1 Z 4 die Themenstellung dieser Prüfung und im Falle der Ablegung der Teilprüfung über den Fachbereich in Form einer projektorientierten Arbeit gemäß § 3 Abs. 3 Z 2 das Thema der Projektarbeit anzugeben ist. Zeugnisse über die einzelnen Teilprüfungen sind nicht auszustellen, sofern alle Teilprüfungen im Rahmen eines Prüfungstermines abgelegt werden und sofort ein Zeugnis über die Berufsreifeprüfung gemäß § 9 ausgestellt werden kann.
 
 ## § 8
@@ -115,14 +115,14 @@ Der zuständige Bundesminister kann, wenn es im Hinblick auf die Gleichwertigkei
 (3) Die Anerkennung erfolgt durch Bescheid. Vor der Anerkennung ist der Landesschulrat zu hören. Die Anerkennung ist gemeinsam mit dem Lehr- oder Studienplan oder mit dem verordneten Curriculum, der bzw. das dem anerkannten Lehrgang zu Grunde liegt, durch den Rechtsträger gemäß Abs. 1 auf geeignete Weise kund zu machen.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40100907","since":"2008-09-01","amended_by":"BGBl. I Nr. 118/2008"} -->
+<!-- {"label":"§ 8a","id":"NOR40173184","since":"2015-09-01","amended_by":"BGBl. I Nr. 97/2015"} -->
 
 **Durchführung der Prüfungen an Lehrgängen zur Vorbereitung auf die Berufsreifeprüfung**
 § 8a. (1) Die Abschlussprüfungen an anerkannten Lehrgängen gemäß § 8 finden vor einer Prüfungskommission unter der Vorsitzführung eines fachkundigen Experten mit einschlägigen Erfahrungen in der Durchführung von abschließenden Prüfungen statt. Der Rechtsträger des anerkannten Lehrganges hat spätestens drei Monate vor dem voraussichtlichen Prüfungstermin dem Landesschulrat gegenüber die für die Vorsitzführung in Aussicht genommene Person vorzuschlagen. Der Landesschulrat hat binnen vier Wochen nach Einlangen des Vorschlages die namhaft gemachte Person oder einen anderen fachkundigen Experten des öffentlichen Schulwesens mit der Vorsitzführung zu betrauen. Auf Antrag eines Rechtsträgers gemäß § 8 Abs. 1 hat der Landesschulrat auch fachkundige Experten des öffentlichen Schulwesens als Prüfer beizustellen.
 (2) Der Prüfung sind die Lehr- oder Studienpläne des anerkannten Lehrganges zu Grunde zu legen. Sie hat unter sinngemäßer Anwendung der Prüfungsordnung der entsprechenden höheren Schulart zu erfolgen. Die Beurteilung jeder einzelnen Teilprüfung erfolgt durch den Prüfer im Einvernehmen mit dem Vorsitzenden. Eine Wiederholung nicht bestandener oder nicht beurteilter Teilprüfungen darf frühestens nach Ablauf von drei Monaten erfolgen.
 (3) Die Rechtsträger gemäß § 8 Abs. 1 haben gemeinsam mit dem Vorsitzenden (Abs. 1) unverzüglich, längstens jedoch binnen vier Wochen nach dessen Bestellung die konkreten Prüfungstermine festzulegen.
 (4) Gleichzeitig mit dem Vorschlag des für die Vorsitzführung in Aussicht genommenen fachkundigen Experten (Abs. 1) sind dem Landesschulrat die Aufgabenstellungen der schriftlichen Klausurarbeiten und die Themenstellungen der Projektarbeiten einschließlich der Abgrenzung des fachlichen Umfeldes gemäß § 3 Abs. 3 Z 2 zu übermitteln. Findet der Landesschulrat die vorgelegten Aufgabenstellungen im Hinblick auf den für das Prüfungsgebiet maßgeblichen Lehrplan und im Hinblick auf die geforderte Gleichwertigkeit ungeeignet, hat er unter Setzung einer angemessenen Frist die Vorlage neuer Aufgabenstellungen zu verlangen. Die Aufgabenstellungen der mündlichen Teilprüfungen sind dem Vorsitzenden am Prüfungstag vor Beginn der Prüfung zur Genehmigung vorzulegen.
-(5) Nicht bestandene Abschlussprüfungen oder Abschlussprüfungen, die wegen vorgetäuschter Leistungen nicht beurteilt wurden, dürfen jeweils nach Ablauf von drei Monaten höchstens zweimal wiederholt werden.
+(5) Nicht bestandene Abschlussprüfungen oder Abschlussprüfungen, die wegen vorgetäuschter Leistungen nicht beurteilt wurden, dürfen jeweils nach Ablauf von zwei Monaten höchstens dreimal wiederholt werden.
 
 ## § 8b
 <!-- {"label":"§ 8b","id":"NOR40136202","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
