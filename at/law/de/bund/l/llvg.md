@@ -13,37 +13,14 @@ language_status: "official"
 # Land- und forstwirtschaftliches Landesvertragslehrpersonengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40168592","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
+<!-- {"label":"§ 1","id":"NOR40159381","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
 
-§ 1. (1) Auf die Landesvertragslehrpersonen für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen finden folgende Vorschriften Anwendung:
-- a) das Vertragsbedienstetengesetz 1948 (VBG), BGBl. Nr. 86,
-- b) die Reisegebührenvorschrift 1955, BGBl. Nr. 133,
-- c) die §§ 118 und 119 sowie § 124f des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296.
-(1a) Die den Bestimmungen dieses Bundesgesetzes unterliegenden Landesvertragslehrpersonen werden in das durch Bundesgesetz, BGBl. I Nr. 32/2015 neu geschaffene Besoldungssystem gemäß § 94a VBG in Verbindung mit den §§ 169c und 169d GehG übergeleitet.
-(2) Die im Sinne des Abs. 1 anzuwendenden gesetzlichen Vorschriften finden in ihrer jeweils geltenden Fassung (einschließlich der in den Novellen zu diesen Vorschriften sonst enthaltenen Bestimmungen), soweit sie für Bundesvertragslehrer gelten, mit der Maßgabe Anwendung, daß
-- a) an die Stelle des Dienstverhältnisses zum Bund das Dienstverhältnis zu dem betreffenden Bundesland tritt; bei der Anwendung des § 42e Abs. 1 VBG sind die bei mehreren Bundesländern oder beim Bund zurückgelegten Zeiten zusammenzuzählen;
-- b) sofern in diesen Vorschriften auf ein früheres oder gleichzeitiges Dienstverhältnis zu einem Bundesland Bezug genommen wird, an dessen Stelle ein früheres oder gleichzeitiges Dienstverhältnis zu einem anderen Bundesland oder zum Bund zu verstehen ist,
-- c) bezüglich der Erlassung von Verordnungen (§ 1 Abs. 3 des Lehrerdienstrechts-Kompetenzgesetzes, BGBl. Nr. 88/1948) sich die Zuständigkeit nach § 6 Abs. 2 richtet,
-- d) sich die Zuständigkeiten als Dienstgeber nach § 2 richten und
-- e) abweichend von den Bestimmungen des § 47 Abs. 1 des Vertragsbedienstetengesetzes 1948 sich der Erholungsurlaub der Landesvertragslehrpersonen nach den Urlaubsvorschriften für die unter die Bestimmungen des land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsüberleitungsgesetzes, BGBl. Nr. 176/1966, fallenden land- und forstwirtschaftlichen Landeslehrer bestimmt,
-- f) abweichend von § 37a des Vertragsbedienstetengesetzes 1948 sich die Aufnahme von Landesvertragslehrpersonen für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen nach den für die Bewerbung und Auswahl im Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetz 1985, BGBl. Nr. 296, vorgesehenen Regelungen bestimmt,
-- g) abweichend von § 35 Abs. 1 Z 2 VBG sich die Zuständigkeit für die Auswahl der Mitarbeitervorsorgekasse nach § 2 richtet,
-- h) an die Stelle des Ausdrucks „Lehrer“ in den §§ 118 und 119 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296, der Ausdruck „Land- und forstwirtschaftliche Landesvertragslehrpersonen sowie Personen, die aufgrund eines Dienstverhältnisses nach dem Land- und forstwirtschaftlichen Landesvertragslehrergesetz eine Pension nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, oder, wenn die Pension gemäß § 86 Abs. 3 Z 2 letzter Satz ASVG nicht angefallen ist und sie nicht gemäß § 4 Abs. 1 Z 8 ASVG versichert sind, Übergangsgeld gemäß § 306 ASVG beziehen“ tritt,
-- i) bezüglich
-  - aa) der vorübergehenden Verwendung von Landesvertragslehrpersonen bei einer Dienststelle der Landesverwaltung (einschließlich des land- und forstwirtschaftlichen Förderungsdienstes) oder einer in der Verwaltung des Bundes stehenden Schule (einschließlich der Land- und forstwirtschaftlichen berufspädagogischen Akademie) § 22 Abs. 1 erster Satz,
-  - bb) der Mitverwendung für Unterrichtstätigkeiten im Bereich der Lehreraus- und Lehrerfortbildung § 22 Abs. 1 zweiter Satz,
-  - cc) der vorübergehenden Mitverwendung von Berufsschullehrpersonen an einer Berufsschule eines anderen Landes § 22 Abs. 1a,
-sowie § 22 Abs. 2 bis 4 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes anzuwenden sind,
-- j) bezüglich der Voraussetzungen für die Einreihung in die Entlohnungsgruppen Artikel II der Anlage zum Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetz 1985 anzuwenden ist.
-- k) sich die Betrauung mit der Leitung bzw. die Besetzung von Leiterinnen- und Leiterstellen nach den für die Betrauung bzw. Bewerbung und Auswahl im Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetz vorgesehenen Regelungen bestimmt. An die Stelle des Reihungskriteriums „Leistungsfeststellung“ tritt für Landesvertragslehrpersonen die bisherige Bewährung bei der Erfüllung pädagogischer Aufgaben (Erfolge im Unterricht und in der Erziehung) und administrativer Aufgaben an Schulen.
-(3) Landesvertragslehrpersonen führen:
-- 1. in der Entlohnungsgruppe l 1 die Verwendungsbezeichnung „Professorin d. (unter Hinzufügung der Bezeichnung der Schule)“ oder „Professor d. (unter Hinzufügung der Bezeichnung der Schule)“,
-- 2. in der Entlohnungsgruppe l 2 je nach Verwendung die Verwendungsbezeichnung „Berufsschullehrerin“ oder „Berufsschullehrer“ oder „Fachschullehrerin“ oder „Fachschullehrer“ sowie
-- 3. als Lehrperson für einzelne Gegenstände die Verwendungsbezeichnung mit einem den betreffenden Unterrichtsgegenstand bezeichnenden Zusatz: zB „Religionslehrerin“ oder „Religionslehrer“, „Sprachlehrerin“ oder „Sprachlehrer“, „Lehrerin für Musikerziehung“ oder „Lehrer für Musikerziehung“ sowie „Lehrerin für Werkerziehung“ oder „Lehrer für Werkerziehung“.
-(4) Abweichend von Abs. 3 führt die Leiterin oder der Leiter einer Fachschule die Verwendungsbezeichnung „Fachschuldirektorin“ oder „Fachschuldirektor“ bzw. einer Berufsschule die Verwendungsbezeichnung „Berufsschuldirektorin“ oder „Berufsschuldirektor“.
+**1. Abschnitt**
+**Anwendungsbereich**
+§ 1. Dieses Bundesgesetz ist auf Landesvertragslehrpersonen an land- und forstwirtschaftlichen Fach- und Berufsschulen anzuwenden, sofern diese Schulen nicht vom Bund erhalten werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40159382","since":"2015-02-12","amended_by":"BGBl. I Nr. 211/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40185805","since":"2015-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **2. Abschnitt**
 **Pädagogischer Dienst**
@@ -66,17 +43,37 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (13) Solange der Bund ganz oder teilweise die Kosten der Besoldung der Landeslehrpersonen trägt (Art. IV des Bundesverfassungsgesetzes vom 28. April 1975, BGBl. Nr. 316/1975), darf den Landesvertragslehrpersonen die Tätigkeit der Landesvertragslehrperson, die mit der verwaltungsmäßigen Unterstützung und Vertretung der Schulleitung betraut ist (§ 8 Abs. 17a) und die Funktion der Abteilungsvorstehung nur im Einvernehmen mit dem Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft übertragen werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40115617","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 3","id":"NOR40159383","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
 
-§ 3. Landesvertragslehrpersonen ist für die Ausbildung zum Bachelor of Education unter Berücksichtigung der für die Agrar- und Umweltpädagogik erforderlichen Kenntnisse auf ihr Ansuchen ein Urlaub für die Dauer der gemäß Hochschulgesetz 2005, BGBl. I Nr. 30/2006, in Verbindung mit der in der Hochschul-Curriculaverordnung, BGBl. II Nr. 495/2006, vorgesehenen Studiengänge, jedoch höchstens bis zu einem Jahr zu gewähren, wenn die Voraussetzung für eine solche Ausbildung gegeben ist und wichtige dienstliche Gründe (Aufrechterhaltung eines geordneten Unterrichtsbetriebes, Vertretungsverpflichtungen u. dgl.) nicht entgegenstehen.
+**Zuordnung**
+§ 3. (1) Für Landesvertragslehrpersonen im Pädagogischen Dienst ist die Entlohnungsgruppe pd vorgesehen.
+(2) Voraussetzung für die Zuordnung zur Entlohnungsgruppe pd an land- und forstwirtschaftlichen Fach- und Berufsschulen ist eine der Verwendung (den Unterrichtsgegenständen/ dem Unterrichtsgegenstand) entsprechende Lehrbefähigung. Diese ist nachzuweisen durch:
+- 1. den Erwerb eines Bachelorgrades nach Abschluss eines Lehramtsstudiums im Ausmaß von mindestens 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 HG, BGBl. I Nr. 30/2006, oder § 87 Abs. 1 des Universitätsgesetzes 2002 – UG, BGBl. I Nr. 120, und
+- 2. den Erwerb eines auf diesen Bachelorgrad aufbauenden Masterstudiums im Ausmaß von mindestens 60 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 HG oder § 87 Abs. 1 UG.
+(3) Bei einer Verwendung in Unterrichtsgegenständen der Fachpraxis, der Fachtheorie, in Unterrichtsgegenständen, in denen eine Lehramtsausbildung im Sinne des Abs. 2 Z 1 nicht angeboten wird sowie in allgemein bildenden Unterrichtsgegenständen, für die neben dem Lehramtsstudium ein diesem inhaltlich verwandtes Studium angeboten wird, werden die Zuordnungsvoraussetzungen gemäß Abs. 2 auch erfüllt durch:
+  - 1. a) den Erwerb eines Bachelorgrades nach Abschluss eines der Verwendung entsprechenden Lehramtsstudiums im Ausmaß von mindestens 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 HG oder
+  - b) eine der Verwendung entsprechende abgeschlossene Hochschulbildung gemäß Z 1.12 der Anlage 1 bzw. § 235 BDG 1979 und
+- 2. eine nach dem Erwerb eines Bachelorgrades bzw. Diplomgrades zurückzulegende erforderliche Lehr- oder Berufspraxis sowie
+- 3. eine für die Verwendung erforderliche universitäre oder hochschulische ergänzende Lehramtsausbildung im Ausmaß von mindestens 60 ECTS-Anrechnungspunkten.
+(4) Die Nichterfüllung der Voraussetzungen gemäß Abs. 3 Z 3 steht einer Einreihung in die Entlohnungsgruppe pd nicht entgegen, wenn die Landesvertragslehrperson sich verpflichtet, die ergänzende Lehramtsausbildung innerhalb von fünf Jahren berufsbegleitend zu absolvieren.
+(5) Bei einer Verwendung in fachpraktischen Unterrichtsgegenständen kann die erforderliche Berufspraxis gemäß Abs. 3 Z 2 auch vor dem Studium zurückgelegt werden und das Erfordernis gemäß Abs. 3 Z 1 berufsbegleitend absolviert werden.
+(6) Die zuständige Bundesministerin oder der zuständige Bundesminister hat im Einvernehmen mit der Bundeskanzlerin oder dem Bundeskanzler Art und Ausmaß der im Hinblick auf die Anforderungen des Lehrplans erforderlichen Lehr- oder Berufspraxis gemäß Abs. 3 Z 2 in einem Rahmen von einem Jahr bis zu vier Jahren durch Verordnung festzulegen sowie jene Verwendungen zu bezeichnen, bei denen die ergänzende Lehramtsausbildung gemäß Abs. 3 Z 3 entfallen kann.
+(7) Landesvertragslehrpersonen, die nach den am 31. August 2015 in Geltung stehenden Bestimmungen die für ihre Verwendung vorgesehenen Einreihungsvoraussetzungen in die Entlohnungsgruppe l 1 oder in die Entlohnungsgruppe l 2a 2 (Anlage Art. II zum LLDG 1985) erfüllen, erfüllen auch die Zuordnungserfordernisse zur Entlohnungsgruppe pd.
+(8) Zuordnungsvoraussetzung für Landesvertragslehrpersonen für Religion ist ergänzend zu Abs. 2 oder 3 die kirchlich oder religionsgesellschaftlich erklärte Befähigung und Ermächtigung für die Erteilung des entsprechenden Unterrichtes an der betreffenden Schulart nach den hiefür geltenden kirchlichen oder religionsgesellschaftlichen Vorschriften.
+(9) Landesvertragslehrpersonen an zweisprachigen Schulen oder Klassen sowie an Schulen oder Klassen mit einer anderen als der deutschen Sprache als Unterrichtssprache haben die der Schulart entsprechende Befähigung zur Erteilung des Unterrichtes auch in der betreffenden Unterrichtssprache nachzuweisen, sofern sie in dieser Unterrichtssprache tatsächlich Unterricht zu erteilen haben.
+(10) Die in Anlage Art. I Abs. 5 bis 9 LLDG 1985 enthaltenen Bestimmungen gelten als Bestimmungen über die Voraussetzungen für die Zuordnung.
+(11) Solange geeignete Personen, die die für ihre Verwendung vorgeschriebenen Zuordnungsvoraussetzungen erfüllen, trotz Ausschreibung der Planstelle nicht gefunden werden, dürfen auch Personen aufgenommen werden, die den Nachweis der Zuordnungsvoraussetzungen nicht zur Gänze erbringen, wenn zu erwarten ist, dass sie die Zuordnungsvoraussetzungen erfüllen werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12095833","since":"1969-09-01"} -->
+<!-- {"label":"§ 4","id":"NOR40159384","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
 
-§ 4. Mit dem Inkrafttreten dieses Bundesgesetzes wird das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, aufgehoben.
+**Dienstvertrag**
+§ 4. (1) Das Dienstverhältnis gilt auch dann auf bestimmte Zeit eingegangen (§ 4 Abs. 3 VBG), wenn es von vornherein auf Unterrichtsperioden (zB Schuljahr, Semester) abgestellt ist.
+(2) Das Dienstverhältnis ist jedenfalls auf die Zeit der Absolvierung der Induktionsphase (§ 5) und im Fall des § 3 Abs. 11 auf die Zeit der Ausbildungsphase (§ 7) befristet.
+(3) § 4 Abs. 4 VBG ist nicht anzuwenden. Übersteigt die Dauer der mit einer Landesvertragslehrperson aufeinanderfolgend eingegangenen befristeten Dienstverhältnisse fünf Jahre, gilt das zuletzt eingegangene Dienstverhältnis ab diesem Zeitpunkt als unbefristetes Dienstverhältnis, soweit nicht § 5 Abs. 7 letzter Satz entgegensteht.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40171979","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 5","id":"NOR40205848","since":"2019-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 § 5. (1) Dieses Bundesgesetz tritt am 1. September 1969 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Sie treten jedoch frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
@@ -102,10 +99,97 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 - 2. § 8 Abs. 9, 10 und 17a, § 14 Abs. 1 und 4, § 19 samt Überschrift, § 20 Abs. 8, § 28 Abs. 1 und § 32 Abs. 2 mit 1. September 2015.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40115618","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 6","id":"NOR40220131","since":"2019-09-01","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 § 6. (1) Mit der Wahrnehmung der dem Bund gemäß Art. 15 Abs. 8 des Bundes-Verfassungsgesetzes in der Fassung von 1929 zustehenden Rechte ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 (2) Verordnungen auf Grund dieses Bundesgesetzes sind vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu erlassen. Sofern der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft für die Erlassung von Verordnungen auf Grund von Bundesgesetzen, die auf Bundesvertragslehrpersonen anwendbar sind, das Einvernehmen mit dem Bundeskanzler herzustellen hat, gilt dies auch im Anwendungsbereich dieses Bundesgesetzes. Sofern für die Erlassung von Verordnungen auf Grund von Bundesgesetzen, die gemäß § 1 auf Landesvertragslehrpersonen anwendbar sind, die Bundesregierung oder die Bundesregierung im Einvernehmen mit dem Hauptausschuss des Nationalrates zuständig ist, gilt dies auch im Anwendungsbereich dieses Bundesgesetzes.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40159387","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+**Ausbildungsphase**
+§ 7. (1) Landesvertragslehrpersonen, die die Voraussetzungen für die Zuordnung in die Entlohnungsgruppe pd gemäß § 3 Abs. 3 (allenfalls in Verbindung mit § 3 Abs. 4 und 5) oder gemäß § 3 Abs. 11 erfüllen, beginnen ihr Dienstverhältnis mit der Ausbildungsphase.
+(2) Die Landesvertragslehrperson in der Ausbildungsphase hat:
+- 1. eine möglichst vor Aufnahme der Tätigkeit anzubietende Einführung in die Strukturen und Rechtsgrundlagen des Schulwesens, die Methoden der Planung, Durchführung und Auswertung von Unterricht im Ausmaß von mindestens einer Woche und
+- 2. berufsbegleitend
+  - a) im Falle des § 3 Abs. 3 Z 1 lit. b (Fachtheorie, allgemein bildende Unterrichtsgegenstände) die erforderliche ergänzende Lehramtsausbildung gemäß § 3 Abs. 3 Z 3,
+  - b) in den Fällen des § 3 Abs. 5 (Fachpraxis) das Studium gemäß § 3 Abs. 3 Z 1 lit. a,
+  - c) in den Fällen des § 3 Abs. 11 das Lehramtsstudium gemäß § 3 Abs. 2 Z 1
+zu absolvieren.
+(3) Die Ausbildungsphase endet mit Ablauf des Monates, in dem das Studium gemäß Abs. 2 Z 2 erfolgreich abgeschlossen worden ist.
+(4) Anschließend an die Ausbildungsphase ist in den Fällen des Abs. 2 Z 2 lit. c das auf das berufsbegleitend abzuschließende Lehramtsstudium aufbauende Masterstudium gemäß § 3 Abs. 2 Z 2 zu absolvieren.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40159389","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+**Verwendung, Dienstzuteilung und Mitverwendung**
+§ 9. (1) Die Landesvertragslehrperson ist entweder unmittelbar einer Schule oder der Lehrerreserve zur Dienstleistung zuzuweisen. Die Verwendung in der Lehrerreserve darf ohne Zustimmung der Landesvertragslehrperson zwei Jahre nicht überschreiten.
+(2) Die Landesvertragslehrperson kann aus wichtigen dienstlichen Gründen vorübergehend auch zur Erteilung des Unterrichtes in Unterrichtsgegenständen verhalten werden, für die sie nicht lehrbefähigt ist, wobei dies bei einem ein Semester übersteigenden Zeitraum der Zustimmung der Landesvertragslehrperson bedarf.
+(3) Als andere Dienststelle im Sinne des § 6a Abs. 1 VBG kommt auch eine nicht öffentliche Schule oder Pädagogische Hochschule, eine in der Verwaltung des Bundes stehende Schule oder eine Dienststelle der Bundes- oder Landesverwaltung in Betracht.
+(4) Die Landesvertragslehrperson kann aus wichtigen dienstlichen Gründen im Auftrag der Personalstelle auch an einer anderen Schule oder an einer Pädagogischen Hochschule verwendet werden (Mitverwendung), wobei dies bei einem ein Schuljahr übersteigenden Zeitraum der Zustimmung der Landesvertragslehrperson bedarf. Die Mitverwendung an einer Pädagogischen Hochschule darf bis zum halben Ausmaß einer vollen Unterrichtsverpflichtung (§ 8 Abs. 3 erster Satz) erfolgen.
+(5) Landesvertragslehrpersonen an Berufsschulen können mit ihrer Zustimmung vorübergehend an einer Berufsschule eines anderen Landes mitverwendet werden, wenn dies zur Erfüllung der vollen Unterrichtsverpflichtung erforderlich und vom unterrichtlichen Standpunkt zweckmäßig ist.
+(6) Der Landesvertragslehrperson unterliegt für die Dauer einer solchen Verwendung, soweit sie nicht in der Ausübung des Lehramtes besteht, den für die Bediensteten dieser Dienststelle geltenden Bestimmungen über die dienstliche Tätigkeit, die Pflichten, die Feiertagsruhe und den Urlaub.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40159390","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+**Amtsverschwiegenheit, Meldepflichten, Nebenbeschäftigung**
+§ 10. (1) Auf Landesvertragslehrpersonen, die Privatschulen zur Dienstleistung zugewiesen sind, ist § 46 BDG 1979 mit der Maßgabe anzuwenden, dass sie auch über Tatsachen, deren Geheimhaltung im Interesse der Privatschule geboten ist, Stillschweigen zu bewahren haben.
+(2) Die während der Hauptferien beurlaubte Landesvertragslehrperson hat für ihre Erreichbarkeit angemessene Vorsorge zu treffen. Eine Landesvertragslehrperson in der Funktion Schulleitung hat diese Vorsorge auch für die Zeit der Weihnachts-, Semester- und Osterferien zu treffen. Die gerechtfertigt vom Dienst abwesende Landesvertragslehrperson hat die Aufenthaltnahme außerhalb des Wohnsitzes der unmittelbar vorgesetzten Dienststelle zu melden.
+(3) § 56 BDG 1979 ist auf Landesvertragslehrpersonen mit der Maßgabe anzuwenden, dass der Betrieb einer Privatschule oder einer Privatlehr- und Erziehungsanstalt sowie die Erteilung des Privatunterrichtes an Schülerinnen oder Schüler der eigenen Schule und die Aufnahme solcher Schülerinnen und Schüler in Kost und Quartier der vorhergehenden Genehmigung der Personalstelle bedarf.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40159393","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+**Verwendungsbezeichnung**
+§ 13. Landesvertragslehrpersonen führen die Verwendungsbezeichnung Professorin oder Professor.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40159395","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+**Bestellung der Schulleitung**
+§ 15. (1) Wird eine Landesvertragslehrperson zur Schulleiterin oder zum Schulleiter bestellt, sind auf sie anstelle der §§ 26 und 26a LLDG 1985 die nachstehenden Absätze anzuwenden.
+(2) Voraussetzung für die Bestellung zur Schulleiterin oder zum Schulleiter ist eine mindestens sechsjährige Berufserfahrung als Lehrperson an einer Schule, deren Schulart im Schulorganisationsgesetz, im Land- und forstwirtschaftlichen Bundesschulgesetz, im Bundesgesetz betreffend die Grundsätze für land- und forstwirtschaftliche Berufsschulen oder im Bundesgesetz betreffend die Grundsätze für land- und forstwirtschaftliche Fachschulen geregelt ist, und die Absolvierung des Hochschullehrganges „Schulmanagement: Professionell führen – nachhaltig entwickeln“ im Umfang von 90 ECTS.
+(3) Die Bestellung einer Landesvertragslehrperson zur Schulleiterin oder zum Schulleiter ist für einen Zeitraum von fünf Jahren wirksam. Die Personalstelle kann die Landesvertragslehrperson in der Funktion Schulleitung bei Nichtbewährung vorzeitig abberufen.
+(4) Eine Wiederbestellung ist zulässig. Die Personalstelle hat der zur Schulleiterin oder zum Schulleiter bestellten Landesvertragslehrperson frühestens sechs und spätestens drei Monate vor Ablauf der Frist gemäß Abs. 3 schriftlich mitzuteilen, ob sie wiederbestellt wird. Eine Wiederbestellung bedarf keines Ausschreibungs- und Besetzungsverfahrens; sie ist auf unbestimmte Zeit wirksam. Wird von einer Wiederbestellung abgesehen, wird das Dienstverhältnis in ein Dienstverhältnis als Landesvertragslehrperson ohne Schulleitungsfunktion umgewandelt und ist die Schulleitungsplanstelle auszuschreiben, soweit die Voraussetzungen gemäß § 14 Abs. 1 erster Satz vorliegen.
+(5) Abweichend von Abs. 2 dürfen bis zum Schuljahr 2029/2030 auch Lehrpersonen als Schulleiterinnen oder als Schulleiter eingesetzt werden, die einen einschlägigen Lehrgang im Umfang von 30 ECTS absolviert haben.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40159396","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+**Pflichten und Rechte der Schulleitung**
+§ 16. (1) Der Schulleiterin oder dem Schulleiter obliegt die Leitung der Schule (Schulmanagement) in pädagogischer Hinsicht, in rechtlich-organisatorisch-administrativer Hinsicht, in personeller und in wirtschaftlicher Hinsicht sowie die Vertretung der Schule nach außen. Die Landesvertragslehrperson in der Funktion Schulleitung hat alle ihr aus dem Schul- und Dienstrecht zukommenden Aufgaben und die sonstigen sich aus der Leitungsfunktion ergebenden Aufgaben umsichtig und sorgfältig wahrzunehmen.
+(2) Die Landesvertragslehrperson in der Funktion Schulleitung hat in der Regel während der Unterrichtszeit in der Schule anwesend zu sein. Im Falle einer vorübergehenden Abwesenheit während der Unterrichtszeit hat sie für ihre Vertretung vorzusorgen. Die Personalstelle kann die Anwesenheitspflicht der Landesvertragslehrperson in der Funktion Schulleitung unter Bedachtnahme auf die Erfordernisse der Schule einschränken.
+(3) Die Landesvertragslehrperson in der Funktion Schulleitung ist von der Unterrichtsverpflichtung befreit.
+(4) Die Landesvertragslehrperson in der Funktion Schulleitung führt die Verwendungsbezeichnung „Direktorin“ oder „Direktor“.
+(5) Die Landesvertragslehrperson in der Funktion Schulleitung hat bezüglich der an der Schule zu besetzenden Stellen das Recht, zu den Bewerbungen Stellung zu nehmen und der Personalstelle Vorschläge zu übermitteln.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40159397","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+**Abteilungsvorstehung**
+§ 17. (1) Wird eine Landesvertragslehrperson im Sinne dieses Abschnittes für die Funktion Abteilungsvorstehung an land- und forstwirtschaftlichen Fachschulen ausgewählt und bestellt, sind auf sie die Abs. 2 und 3 und § 22 anzuwenden.
+(2) Die Bestellung einer Landesvertragslehrperson zur Abteilungsvorstehung ist für einen Zeitraum von fünf Jahren wirksam. Die Personalstelle kann die Landesvertragslehrperson in der Funktion Abteilungsvorstehung bei Nichtbewährung vorzeitig abberufen.
+(3) Eine Wiederbestellung ist zulässig. Die Personalstelle hat der zur Abteilungsvorstehung bestellten Landesvertragslehrperson frühestens sechs und spätestens drei Monate vor Ablauf der Frist gemäß Abs. 2 schriftlich mitzuteilen, ob sie wiederbestellt wird. Eine Wiederbestellung bedarf keines Ausschreibungs- und Besetzungsverfahrens; sie ist auf unbestimmte Zeit wirksam. Wird von einer Wiederbestellung abgesehen, wird das Dienstverhältnis in ein Dienstverhältnis als Landesvertragslehrperson ohne Abteilungsvorstehungsfunktion umgewandelt und ist die Abteilungsvorstehungsfunktion auszuschreiben.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40159398","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+**Pflichten und Rechte der Abteilungsvorstehung**
+§ 18. (1) Landesvertragslehrpersonen in der Funktion Abteilungsvorstehung haben die Schulleitung im Qualitätsmanagement zu unterstützen und nach Maßgabe der Größe und des Organisationsplans der Schule in Unterordnung unter die Schulleiterin oder den Schulleiter Leitungs- und Koordinationsaufgaben im jeweiligen Team wahrzunehmen. Sie sind Vorgesetzte der Lehrkräfte des jeweiligen Teams.
+(2) Bei Ausübung der Funktion Abteilungsvorstehung vermindert sich die Verpflichtung in folgendem Ausmaß:
+- 1. um sechs Wochenstunden bei bis zu sechs unterstellten Klassen,
+- 2. um zwölf Wochenstunden bei sieben bis elf unterstellten Klassen,
+- 3. um achtzehn Wochenstunden bei zwölf oder mehr unterstellten Klassen.
+(3) Bei Ausübung der Funktion Abteilungsvorstehung sind je Wochenstunde der verbleibenden Unterrichtsverpflichtung im Verlauf des Unterrichtsjahres 3,273 Beratungsstunden (§ 8 Abs. 4) zu erbringen.
+(4) Die Landesvertragslehrperson im Sinne des Abs. 1 führt die Verwendungsbezeichnung Abteilungsvorständin oder Abteilungsvorstand.
+
+## § 18a
+<!-- {"label":"§ 18a","id":"NOR40159399","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+**Mit der Leitung teilbetraute Landesvertragslehrperson**
+§ 18a. (1) Wird für eine Landesvertragslehrperson in der Funktion Schulleitung oder Fachvorstehung die Lehrverpflichtung herabgesetzt, ist eine geeignete Landeslehrperson mit der (dem Ausmaß der Herabsetzung entsprechenden) Vertretung der Inhaberin oder des Inhabers der Leitungsfunktion zu betrauen. Die mit der Leitung teilbetraute Landesvertragslehrperson hat während der Abwesenheit der Inhaberin oder des Inhabers der Leitungsfunktion – gegebenenfalls entsprechend den von dieser oder diesem erteilten Weisungen – die anfallenden Leitungsaufgaben wahrzunehmen.
+(2) Die Inhaberin oder der Inhaber der Leitungsfunktion hat für ihre oder seine Vertretung eine Diensteinteilung dahingehend zu treffen, dass während ihrer oder seiner Abwesenheit eine dauernde Vertretung sicher gestellt ist.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40171984","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
@@ -152,12 +236,39 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 - 3. im Fall des § 8 Abs. 17a Z 3: 734,5 €.
 (8) Bezüglich der Dienstzulagen gemäß Abs. 1 Z 1 und 2 und gemäß Abs. 6 und Abs. 7 ist § 21 Abs. 1 VBG nicht anzuwenden.
 
+## § 22a
+<!-- {"label":"§ 22a","id":"NOR40159404","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+**Vertretungsabgeltung für Landesvertragslehrpersonen**
+§ 22a. Der mit Leitungsaufgaben teilbetrauten Landesvertragslehrperson (§ 18a Abs. 1) gebührt für die Dauer dieser Teilbetrauung eine Vergütung. Diese ist nach den Bestimmungen über die Dienstzulage nach § 20 Abs. 6 oder § 21 und dem Ausmaß der Teilbetrauung zu bemessen.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR40159408","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+**Kündigung**
+§ 26. Ein Grund, der den Dienstgeber zur Kündigung berechtigt, liegt auch vor, wenn die Landesvertragslehrperson aus Gründen, die sie zu vertreten hat oder die in ihrer Person gelegen sind,
+- 1. das in § 3 Abs. 2 Z 2 vorgeschriebene Masterstudium nicht innerhalb von fünf Jahren ab dem Zeitpunkt der erstmaligen Anstellung erfolgreich absolviert hat,
+- 2. das in § 3 Abs. 2 Z 2 vorgeschriebene Masterstudium in den Fällen des § 7 Abs. 2 Z 2 lit. c nicht innerhalb von fünf Jahren ab der Beendigung der Ausbildungsphase erfolgreich absolviert hat,
+- 3. die ergänzende Lehramtsausbildung (§ 3 Abs. 3 Z 3) entgegen der gemäß § 3 Abs. 4 übernommenen Verpflichtung nicht innerhalb von fünf Jahren ab Beginn des Dienstverhältnisses erfolgreich absolviert hat oder
+- 4. das in § 7 Abs. 2 Z 2 lit. b oder c vorgeschriebene Studium nicht innerhalb von fünf Jahren ab Beginn des Dienstverhältnisses erfolgreich absolviert hat.
+Auf die Fünfjahresfrist ist § 32 Abs. 3 VBG sinngemäß anzuwenden.
+
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40179248","since":"2015-02-12","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 27","id":"NOR40185809","since":"2015-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 § 27. (Anm.: Abs. 1 und 1a treten mit 1.9.2015 in Kraft. Bis zum Ablauf des 31.8.2015 sind diese Bestimmungen in § 1 Abs. 1 und 1b in Geltung.)
 (1b) Die den Bestimmungen dieses Bundesgesetzes unterliegenden Landesvertragslehrpersonen werden in das durch Bundesgesetz BGBl. I Nr. 32/2015 neu geschaffene Besoldungssystem gemäß § 94a VBG in Verbindung mit den §§ 169c und 169d GehG übergeleitet.
 (Anm.: Abs. 2bis 4 treten mit 1.9.2015 in Kraft. Bis zum Ablauf des 31.8.2015 sind diese Bestimmungen in § 1 Abs. 2 bis 4 in Geltung.)
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR40159376","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+§ 29. Landesvertragslehrpersonen ist für die Ausbildung zum Bachelor of Education unter Berücksichtigung der für die Agrar- und Umweltpädagogik erforderlichen Kenntnisse auf ihr Ansuchen ein Urlaub für die Dauer der gemäß Hochschulgesetz 2005, BGBl. I Nr. 30/2006, in Verbindung mit der in der Hochschul-Curriculaverordnung, BGBl. II Nr. 495/2006, vorgesehenen Studiengänge, jedoch höchstens bis zu einem Jahr zu gewähren, wenn die Voraussetzung für eine solche Ausbildung gegeben ist und wichtige dienstliche Gründe (Aufrechterhaltung eines geordneten Unterrichtsbetriebes, Vertretungsverpflichtungen u. dgl.) nicht entgegenstehen.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR40159377","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+§ 30. Mit dem Inkrafttreten dieses Bundesgesetzes wird das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, aufgehoben.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40159380","since":"2013-12-28","amended_by":"BGBl. I Nr. 211/2013"} -->
