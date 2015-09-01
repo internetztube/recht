@@ -79,7 +79,7 @@ Ablauf des 31. August 2002 und hinsichtlich der 4. Klasse mit Ablauf des 31. Aug
 Die jeweils im Vierten Teil der Anlagen 1 bis 3 wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiemit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes in der Fassung der Religionsunterrichtsgesetz-Novelle 1962, BGBl. Nr. 243, bekannt gemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40041600","since":"2003-09-01","amended_by":"BGBl. II Nr. 283/2003"} -->
+<!-- {"label":"Anl. 1","id":"NOR40172731","since":"2015-09-01","amended_by":"BGBl. II Nr. 174/2015"} -->
 
 **Anlage 1**
 **LEHRPLAN DER VOLKSSCHULEN (VOLKSSCHULKLASSEN, VOLKSSCHULABTEILUNGEN) MIT DEUTSCHER UND SLOWENISCHER UNTERRICHTSSPRACHE**
@@ -281,37 +281,72 @@ Sofern durch die schulautonomen Lehrplanbestimmungen ein höheres Stundenausmaß
 - 2. Allgemeinbildung schließt eine zu frühe, einengende Ausrichtung an möglichen Schul- und Berufslaufbahnen durch spezielle Vorbereitungs- und Qualifikationsangebote aus. Dies steht nicht im Widerspruch zum Bedarf nach erweiterten und intensivierten Angeboten zur Berufsorientierung und Schullaufbahnberatung.
 - 3. Auf die Bildungsaufgabe der Volksschule und die Übertrittsmöglichkeiten ist Bedacht zu nehmen.
 - 4. Bei der Erweiterung des Lernangebotes im Rahmen bestehender Unterrichtsgegenstände hat es sich um eine vertiefende, besondere Interessen und Begabungen der Schülerinnen und Schüler berücksichtigende Erweiterung zu handeln, die nicht Bildungsinhalte anderer Schularten in wesentlichen Bereichen vorwegnehmen darf.
-Durch schulautonome Lehrplanbestimmungen kann das im Betreuungsplan für ganztägige Schulformen (Z 15) festgelegte Ausmaß der gegenstandsbezogenen Lernzeit unter Bedachtnahme auf pädagogische, räumliche und ausstattungsgemäße Gegebenheiten mit zwei oder vier Wochenstunden festgesetzt werden. Bei zwei Wochenstunden gegenstandsbezogener Lernzeit beträgt das Ausmaß der individuellen Lernzeit sechs Wochenstunden; bei vier Wochenstunden gegenstandsbezogener Lernzeit beträgt das Ausmaß der individuellen Lernzeit zwei Wochenstunden.
 **15. Betreuungsplan für ganztägige Schulformen**
-**a) Vorschulstufe**
-Abschnitt I Z 14 (Schulautonome Lehrplanbestimmungen) letzter Absatz und lit. b [Grundstufe I (einschließlich gemeinsamer Führung) und Grundstufe II] finden mit der Maßgabe Anwendung, dass sich die gegenstandsbezogene Lernzeit im Sinne eines zeitgemäßen Vorschulunterrichtes primär auf verbindliche Übungen bezieht.
-**b) Grundstufe I (einschließlich gemeinsamer Führung) und Grundstufe II**
-An ganztägigen Schulformen (§ 8d des Schulorganisationsgesetzes) hat der Betreuungsteil wie der Unterrichtsteil zur Erfüllung der Aufgabe der österreichischen Schule gemäß § 2 des Schulorganisationsgesetzes beizutragen. Er umfasst die Bereiche gegenstandsbezogene Lernzeit, individuelle Lernzeit sowie Freizeit (einschließlich Verpflegung).
-Folgende Ziele sind im Rahmen der ganztägigen Schulform anzustreben:
-- – Lernmotivation und Lernunterstützung,
-- – Soziales Lernen,
-- – Kreativität,
-- – Anregung zu sinnvoller Freizeitgestaltung und
-- – Rekreation.
-**Lernmotivation und Lernunterstützung:**
-Die Lernbereitschaft und Lernmotivation der Schülerinnen und Schüler soll sowohl durch gezielte individuelle Förderung als auch durch partnerschaftliche Lernformen erhöht werden. Dabei ist auf ihre jeweiligen Interessen und Möglichkeiten Bedacht zu nehmen. Lern- und Arbeitstechniken sind situationsbezogen einzuüben bzw. anzuwenden.
-**Soziales Lernen:**
-Die ganztägige Schulform soll durch ihr vielgestaltiges Schulleben mehr Gelegenheit für soziales Lernen bieten und die Kontakte zwischen den Schülerinnen und Schülern (verschiedener Gesellschaftsschichten, Religionen, Kulturen uä.) intensivieren. Kontaktfähigkeit, Toleranz und sozial angemessene Begegnungsformen sollen weiterentwickelt und gefördert werden. Dabei sind die vor- und außerschulischen Erfahrungen der Schülerinnen und Schüler zu berücksichtigen.
-**Kreativität:**
-Die ganztägige Schulform soll zusätzliche Möglichkeiten zur Entfaltung der Kreativität bieten.
-**Anregung zu sinnvoller Freizeitgestaltung:**
-Die ganztägige Schulform soll zu einem sinnvollen Freizeitverhalten (zB spielerische und sportliche Aktivitäten, Umgang mit den Medien) führen. Dabei sollen vermehrt Haltungen und Einstellungen, aber auch Fähigkeiten und Fertigkeiten erworben und gefördert werden, die über die Schulzeit hinaus positive Wirkung haben sollen.
-**Rekreation:**
-Die Schülerinnen und Schüler sollen ihre elementaren Bedürfnisse nach Bewegung, Sich-zurückziehen-Können und Erholung auch bei geringeren räumlichen und zeitlichen Möglichkeiten erfüllen können. Dies setzt allerdings ein Mindestmaß an Raum und Ausstattung voraus. Wo die Möglichkeit besteht, sollte auch für Aufenthalt im Freien gesorgt werden.
-**Zur Verwirklichung dieser Ziele sind folgende Grundsätze zu beachten:**
-Auf die unterschiedlichen Interessen und Fähigkeiten aller Schülerinnen und Schüler ist durch Differenzierung und individuelle Zuwendung einzugehen. Sowohl lernschwache als auch überdurchschnittlich lernbefähigte Kinder sollten möglichst gezielt gefördert werden.
-Die biologische Leistungskurve ist bei der Abfolge der Lern- und Freizeiteinheiten zu berücksichtigen.
-Der Zusammenarbeit der Lehrerinnen und Lehrer sowie der Erzieherinnen und Erzieher des Betreuungsteiles mit den Erziehungsberechtigten sowie bezüglich der Lernzeiten mit den Lehrerinnen und Lehrern des Unterrichtsteiles kommt in ganztägigen Schulformen besondere Bedeutung zu.
-Die gegenstandsbezogene Lernzeit umfasst drei Wochenstunden (sofern gemäß Z 14 letzter Absatz schulautonom keine andere Festlegung erfolgt), wobei nicht mehrere Stunden an einem Tag vorgesehen werden sollten. Im Sinne eines zeitgemäßen Grundschulunterrichtes bezieht sich die gegenstandsbezogene Lernzeit primär auf Pflichtgegenstände. Sie dient der Festigung und Förderung des Unterrichtsertrages, nicht jedoch der Erarbeitung neuer Lehrstoffe. Hiebei ist auf vollständiges und möglichst eigenständiges Arbeiten Wert zu legen. Arbeitsaufträge an einzelne Schülerinnen und Schüler sind unerlässlich und sollen zu einer ökonomischen Nutzung der Lernzeit führen.
-Die individuelle Lernzeit umfasst vier Wochenstunden (sofern sich aus Z 14 letzter Absatz nicht anderes ergibt). In der individuellen Lernzeit kommt den Lehrerinnen und Lehrern sowie den Erzieherinnen und Erziehern die Aufgabe zu, die Schülerinnen und Schüler zu zweckmäßigen und zeitökonomischen Verfahrensweisen des selbstständigen Lernens (Aneignung des Lehrstoffes, Vorbereitung auf Leistungsfeststellungen, Hausübungen usw.) anzuleiten.
-Während der individuellen Lernzeit sind möglichst alle Hausübungen zu erledigen. Auf den unterschiedlichen Umfang der Hausübungen und das unterschiedliche Lerntempo ist zu achten.
-**c) Volksschuloberstufe**
-Für die Volksschuloberstufe siehe Anlage 1 zur Verordnung über die Lehrpläne der Hauptschulen, BGBl. II Nr. 134/2000, in der jeweils geltenden Fassung.
+Der Betreuungsteil an ganztägigen Schulformen umfasst die Bereiche gegenstandsbezogene Lernzeit, individuelle Lernzeit sowie Freizeit (einschließlich Verpflegung). Der Betreuungsteil kann sowohl in zeitlicher Trennung vom Unterricht als auch mit diesem verschränkt organisiert werden.
+**Aufgaben des Betreuungsteils:**
+Allgemein:
+- – Individuelle Interessens- und Begabungsförderung
+- – Soziales Lernen, Bestärken des Zusammenlebens und Persönlichkeitsbildung
+- – sprachliche Förderung
+- – Leseförderung
+- – Förderung des Gesundheitsbewusstseins
+Freizeit:
+- – Erholung
+- – individueller Freiraum
+- – Motivation zu körperlicher Bewegung – ergänzende Bewegungseinheiten
+- – Förderung der Kreativität
+- – Anregung zu sinnvoller Freizeitgestaltung
+Lernzeiten:
+- – Förderung der Lernmotivation
+- – Festigung des Unterrichtsertrages
+- – Unterstützung des schulischen Erfolgs
+- – Anleitung zu eigenständiger Lernorganisation
+**Zur Verwirklichung dieser Aufgaben sind folgende Grundsätze zu beachten:**
+**Pädagogisches Konzept und Planung:**
+Das Zusammenwirken von Unterricht, Lern- und Freizeit sowie die konkreten Angebote sind durch mittel- und langfristige Planung inhaltlich und organisatorisch-konzeptionell abzustimmen und in einem standortspezifischen pädagogischen Konzept festzuhalten. In der Planung ist auf die Heterogenität (zB Entwicklungsstand, Alter, Schulstufen) der Gruppen sowie auf die unterschiedlichen Interessen und Fähigkeiten aller Schülerinnen und Schüler durch ein gefächertes Bildungsangebot und Differenzierung einzugehen. Dabei sind die vor- und außerschulischen Erfahrungen und Potentiale (Mehrsprachigkeit, Interkulturalität usw.) der Schülerinnen und Schüler einzubeziehen.
+**Kommunikation und Austausch:**
+Bezüglich der zu erreichenden Lernziele und Lernfortschritte der einzelnen Schülerinnen und Schüler sowie hinsichtlich der Quantität und Qualität der Aufgabenstellungen aus dem Unterricht (zB Hausübungen) hat in regelmäßigen Abständen ein Austausch zwischen den Pädagoginnen und Pädagogen des Unterrichtsteils und jenen des Betreuungsteils zu erfolgen, um eine optimale Förderung in beiden Phasen zu ermöglichen.
+Eine sinnvolle und zweckmäßige Kommunikation zwischen Pädagoginnen und Pädagogen des Unterrichtsteils und des Betreuungsteils mit den Erziehungsberechtigten, insbesondere hinsichtlich der Lernfortschritte und der zu erledigenden Aufgaben, ist sicherzustellen.
+Der Ablauf von Lern-, Ruhe-, Bewegungs-, Spiel-, Förder- und Essenszeiten ist unter Berücksichtigung der Leistungskurve altersgemäß differenziert zu gestalten. Rückzugsmöglichkeiten und Freiräume sollen in ausreichendem Ausmaß vorgesehen werden. Als notwendige Erholungsphase vor der Lernzeit soll nach Möglichkeit Freizeit eingeplant werden. Die Schülerinnen und Schüler erhalten in der Lernzeit individuelle Unterstützung bei der Bearbeitung von Aufgabenstellungen aus dem Unterricht (zB Hausübungen) und der Festigung der Lerninhalte des Unterrichtsteils. Bestandteile des Freizeitteils sind die individuelle Förderung und Entdeckung kreativer, musischer sowie sportlicher Begabungen und Interessen. Damit die schulische Tagesbetreuung ein qualitativ hochwertiges Angebot sein kann, ist die Anwesenheit bis zumindest 16:00 Uhr erforderlich.
+Es sind Möglichkeiten für die Schülerinnen und Schüler zu schaffen, soziale Kontakte über die Zugehörigkeit zu Gesellschaftsschichten, Religionen, Kulturen uä. hinweg zu knüpfen und zu pflegen sowie in der Gruppe zu lernen und sich gemeinsam weiter zu entwickeln.
+Umfassende, fächerübergreifende sprachliche Bildung sowie eine nachhaltige Sprach- und Lesekultur sind zentrale Aufgaben in allen Bereichen der ganztägigen Schulform und somit fixer Bestandteil des Angebotes sowohl in der Lernzeit als auch in der Freizeit. Der Leseförderung ist als Teil der sprachlichen Bildung Platz einzuräumen.
+Projekte sollen das Angebot an ganztägigen Schulen ergänzen. Diese können in weniger intensiven Phasen des Unterrichtsjahres über einen längeren Zeitraum und auch übergreifend zwischen Freizeit und Lernzeiten auf Basis der mittel- und langfristigen Planung stattfinden.
+Wo die Möglichkeit besteht, sollen Aktivitäten im Freien vorgesehen werden und soll die Betreuung auch an dislozierten Betreuungsorten (Ausflüge und Exkursionen) Teil des Angebotes sein.
+**Lernzeiten:**
+Die Lernzeiten müssen strukturiert sein und dienen der Festigung und der Förderung der Unterrichtsarbeit aus dem Unterrichtsteil (zB durch Hausübungen) sowie der individuellen Förderung der Schülerinnen und Schüler, nicht jedoch der Erarbeitung neuer Lerninhalte. Der Lernbetreuung kommt die Aufgabe der Unterstützung und nicht die Kompensation des Unterrichts zu. Dabei muss auf angepasste Angebote geachtet werden und angeregt werden, Schritte in Richtung Weiterentwicklung zu tun. Es soll ermutigt werden, Energie und Zeit in das eigene Lernen (Schülerinnen- und Schülerinvolvement) zu investieren. Pädagoginnen und Pädagogen haben dabei nach Bedarf Unterstützung zu leisten.
+Durch eine offene und anregende Gestaltung ist eine positive Lernatmosphäre sicherzustellen, die die Entwicklung der Schülerinnen und Schüler unterstützt. Der Vermittlung von Lerntechniken ist Raum zu geben.
+Die Schülerinnen und Schüler sollen befähigt werden, eigenverantwortlich individuelle Lernarbeit zu bewältigen. Das individuelle Lernziel (Lenkung), die selbstständige Lernkontrolle (Steuerung), die eigenverantwortliche Energieeinteilung (Lernökonomie) sowie die individuelle Nutzung von Begabungen werden gefördert. Dabei ist darauf zu achten, dass fehlende Unterstützung der Entwicklung und des Lernfortschrittes durch die Erziehungsberechtigten durch das ganztägige schulische Angebot nach Möglichkeit ausgeglichen werden soll.
+Im Sinne der individuellen Betreuung sind innere Differenzierung und häufiges Arbeiten in kleinen Gruppen oder in Einzelarbeitsphasen vorzunehmen, vor allem wenn Schülerinnen und Schüler verschiedener Klassen gemeinsam betreut werden.
+**Aufgabenstellungen aus dem Unterricht:**
+Aufgabenstellungen aus dem Unterricht (zB Hausübungen) dienen dazu, das im Unterricht Erarbeitete durch Üben und die selbstständige Auseinandersetzung zu festigen, einzuprägen und anzuwenden, Lernvorgänge selbst zu organisieren sowie Arbeitsmittel und Arbeitstechniken selbst zu wählen und einzusetzen. Es liegt im Ermessen und im Erfahrungsbereich der Lehrkraft des Unterrichtsteils, Hausübungen qualitativ und quantitativ sinnvoll und gezielt einzusetzen. Es ist darauf zu achten, dass diese Aufgaben in Absprache zwischen den Pädagoginnen und Pädagogen des Unterrichtsteils und des Betreuungsteils (Lernzeit) grundsätzlich so zu stellen sind, dass sie im zeitlichen Ausmaß der im Betreuungsteil für die individuelle Lernzeit anberaumten Wochenstunden erledigt werden können.
+**Gegenstandsbezogene Lernzeit:**
+Die gegenstandsbezogene Lernzeit umfasst drei Wochenstunden (sofern schulautonom keine andere Festlegung erfolgt), wobei nicht mehrere Stunden an einem Tag vorgesehen werden sollen. In der gegenstandsbezogenen Lernzeit ist der Ertrag der Unterrichtsarbeit zu sichern und durch entsprechende Übungen zu festigen. Dabei soll nicht die Menge, sondern die Wesentlichkeit der Bildungsinhalte im Vordergrund stehen. Neue Lernstoffe dürfen nicht erarbeitet werden. Im Sinne der Individualisierung ist offenen Arbeitsformen mit gezielt zusammengestellten Aufgabenpaketen der Vorzug zu geben. Die Unterstützung durch die Pädagogin und den Pädagogen darf nur so weit gehen, dass die Erledigung der gestellten Aufgabe die selbstständige Leistung der Schülerin und des Schülers bleibt. Vorbereitete Lernimpulse sind zur Vertiefung und zur Förderung der Talente zu setzen.
+**Individuelle Lernzeit:**
+Die individuelle Lernzeit umfasst vier Wochenstunden (sofern schulautonom keine andere Festlegung erfolgt). Im Mittelpunkt der individuellen Lernzeit steht die eigenständige Vertiefung. Zweckmäßige und zeitökonomische Verfahrensweisen des selbstständigen Lernens (Erledigung der Aufgabenstellungen aus dem Unterricht wie zB Hausübungen, Aneignung des Lernstoffes, Vermittlung von Lerntechniken, Vorbereitung auf Leistungsfeststellungen usw.) stehen im Vordergrund. Jede Schülerin und jeder Schüler ist in der individuellen Lernzeit von den betreuenden Pädagoginnen und Pädagogen durch individuelle Lernunterstützung bestmöglich zu begleiten. Die Organisation und Struktur der Lernzeit soll eigenständiges Lernen begünstigen und den Schülerinnen und Schülern nach Bedarf Hilfestellungen zukommen lassen.
+**Schulautonome Gestaltung der gegenstandsbezogenen und der individuellen Lernzeiten:**
+Durch schulautonome Lehrplanbestimmungen kann das Ausmaß der gegenstandsbezogenen Lernzeit und der individuellen Lernzeit unter Bedachtnahme auf pädagogische, räumliche und ausstattungsmäßige Gegebenheiten entsprechend der nachfolgenden Tabelle festgesetzt werden:
+| Lernzeiten | Wochenstunde(n) |
+| Gegenstandsbezogene Lernzeit | 1 | 2 | 3 | 4 |
+| Individuelle Lernzeit | 8 | 6 | 4 | 2 |
+Wenn es in Ermangelung des erforderlichen Personals nicht möglich ist, individuelle Lernzeit im Ausmaß von zumindest zwei Wochenstunden vorzusehen, dann ist statt der individuellen Lernzeit die gegenstandsbezogene Lernzeit mit fünf Wochenstunden festzulegen.
+Sowohl in der gegenstandsbezogenen als auch in der individuellen Lernzeit sollen die Möglichkeiten von Informations- und Kommunikationstechnologien genutzt werden.
+Ebenso können therapeutische und funktionelle Übungen – auch unter Einbeziehung von geeigneten Computerprogrammen – vorgesehen werden, die wichtige psychische und physische Grundfunktionen stärken und damit die Voraussetzungen zur Erreichung der Lehrplanziele verbessern.
+Bei Schülerinnen und Schülern mit erhöhtem Förderbedarf ist dem richtigen Einüben von Alltagshandlungen im Sinne eines lebenspraktischen Trainings besonderes Augenmerk zu schenken.
+Bei der Gestaltung des Betreuungsteiles soll gegebenenfalls eine Koordinierung mit außerschulischen Therapiemaßnahmen für einzelne Schülerinnen und Schüler oder Gruppen von Schülerinnen und Schülern vorgenommen werden.
+**Freizeit:**
+Im Freizeitteil ist verstärkt auf individuelle Interessen und Begabungen der Schülerinnen und Schüler einzugehen und Erholungsphasen sind einzubauen. Freiräume zur selbstbestimmten Planung durch Schülerinnen und Schüler sind einzuplanen. Es sollen auch Anreize geboten werden, sich mit neuen Bereichen auseinanderzusetzen. Auch dem Bedürfnis nach Sich-Zurückziehen und Erholung sowie Bewegung im Freien ist ausreichend Raum zu geben. Projekte können unter Wahrung der Zeiteinheiten übergreifend in Lern- und Freizeit organisiert werden.
+Die Schülerinnen und Schüler sollen zu einem sinnvollen Freizeitverhalten geführt werden, indem sie Einstellungen, Kompetenzen und Fähigkeiten erwerben, die über die Schulzeit hinaus positive Wirkung haben.
+Das Angebot unterschiedlicher Aktivitäten ist unter Einbeziehung und Mitgestaltung der Schülerinnen und Schüler zu erstellen. Es sollten, sofern es die Rahmenbedingungen zulassen, Wahlmöglichkeiten geboten werden, um bedürfnisorientierte Entscheidungen zu ermöglichen.
+Teil der Freizeit ist das Mittagessen mit einem altersgerechten Speisenangebot und einem abwechslungsreichen Speiseplan. Durch richtige Ernährung wird ein wichtiger Beitrag zur körperlichen Gesundheit geleistet. Aspekte der Ernährungspädagogik sind dabei zu berücksichtigen.
+**An ganztägigen Schulformen hat die Angebotspalette insbesondere folgende Bereiche zu berücksichtigen:**
+- – Physische Fitness durch ausreichende Bewegung, um Bewegungsmangel auszugleichen und die motorische Entwicklung zu unterstützen; insbesondere an jenen Tagen, an denen im Stundenplan kein Unterricht in „Bewegung und Sport“ vorgesehen ist, sind die Angebote im Bereich der Freizeit nach Möglichkeit so zu setzen, dass eine Bewegungseinheit angeboten wird. Dafür sind geeignete und zur Verfügung stehende Außen- und Innenbereiche einzubeziehen.
+- – Schulische Kulturarbeit zur Entfaltung von Kreativität und sozialen Kompetenzen: Theater, Instrumentalmusik, Chor, Tanz, Spielpädagogik, Medienpädagogik, Erlebnispädagogik, kreatives Gestalten, Werken, Malen, Zeichnen usw.
+- – Soziales Lernen: Entwicklung von Kontaktfähigkeit, Toleranz, Konfliktmanagement, Interreligiosität usw. als Beiträge zu Inklusion, Friedenserziehung, Gewaltprävention, politischer Bildung uä. Peer-Mediation kann in das Angebot integriert werden.
+- – Lesen: Die Kulturtechnik „Lesen“ ist durch eine positive Lesekultur und Leseatmosphäre, ein altersadäquates Literaturangebot und Bibliotheksnutzung zu fördern.
+- – Persönlichkeitsbildung: Stärkung von Selbstvertrauen, Selbstwertgefühl, Stärkung des Selbstkonzepts, eigene Stärken und Schwächen erkennen, Umgang mit Gefühlen usw.
+- – Geschlechterbewusste Pädagogik: Unterschiedliche Rollen und Verhaltensweisen von Männern und Frauen in unserer Gesellschaft einbeziehen und reflektieren; Stereotypen begegnen und mit entsprechenden Angeboten entgegenwirken.
+- – Freizeitverhalten: Ohne Leistungs- und Konkurrenzdruck zu einem sinnvollen Freizeitverhalten führen (zB spielerische und sportliche Aktivitäten, Umgang mit den Medien und Social Media, Lesen).
+- – Erholung: Für die Schülerinnen und Schüler sind Freiräume (in den Außen- und Innenbereichen) und Erholungsphasen zur selbstständigen Ausgestaltung vorzusehen.
 **II. ALLGEMEINE BESTIMMUNGEN FÜR DIE VOLKSSCHULOBERSTUFE**
 Die verhältnismäßig gleichartige Zusammensetzung der Schülerjahrgänge der 1. bis 4. Schulstufe ist auf der Oberstufe der Volksschule nicht mehr gegeben. Der Übertritt von Schülerinnen bzw. Schülern in Hauptschulen und in allgemein bildende höhere Schulen bedingt sehr veränderte Leistungssituationen, besonders im Zusammenhang mit den verschiedenen Organisationsformen der wenig gegliederten Schulen. Da die örtlichen Gegebenheiten der einzelnen Oberstufen der Volksschule sehr verschieden sind, wird die Festlegung der Bildungs- und Lehraufgaben sowie des Lehrstoffes der einzelnen Pflichtgegenstände den Landesschulräten übertragen, wobei sich diese am Lehrplan der Hauptschule, Anlage 1 zur Verordnung über die Lehrpläne der Hauptschulen, BGBl. II Nr. 134/2000, in der jeweils geltenden Fassung zu orientieren haben. In den Pflichtgegenständen Deutsch, Mathematik und Lebende Fremdsprache hat diese Orientierung an den Anforderungen für die II. Leistungsgruppe zu erfolgen. In Klassen, die mehrere Schulstufen in sich vereinigen, ist der Lehrstoff so weit wie möglich in gleichwertigen Jahreswechselfolgen durchzunehmen. Auf diese Weise soll ein Zersplittern des Unterrichts vermieden werden. Das Lehrgut ist dabei so aufzuteilen, dass die jeweils neu hinzutretenden Schülerinnen bzw. Schüler den Anschluss an den jeweiligen Abschnitt der Wechselfolge ohne Schwierigkeiten finden können.
 Im Hinblick auf eine abgerundete Bildung können zur Behandlung einzelner Bildungseinheiten alle Entlassungsschüler zeitweise zusammengefasst werden.
@@ -330,7 +365,7 @@ Mit den folgenden didaktischen Grundsätzen sollen wesentliche und kennzeichnend
 Die Grundschullehrerin bzw. der Grundschullehrer hat den Unterricht grundsätzlich am Kind zu orientieren, an seinen Lernmöglichkeiten und -grenzen im Spannungsfeld von dem, was es braucht, und dem, was es will. Dies bedeutet auch, dass den Kindern ein ihrem Alter und ihrer Entwicklung entsprechendes Maß an Mitwirkung bei der Vorbereitung und Durchführung des Unterrichts wie bei der Gestaltung des Schullebens insgesamt eingeräumt wird.
 Individualisierung verlangt von der Lehrerin bzw. vom Lehrer, dass sie bzw. er trotz der vereinheitlichenden Tendenz jedes Klassenunterrichts die Verschiedenartigkeit der kindlichen Persönlichkeiten und ihrer Bedingtheiten ernst nimmt und ihnen zu entsprechen versucht. Dabei wird sie bzw. er die unterschiedlichen Entwicklungsstufen und Individuallagen der Schülerinnen bzw. der Schüler im Allgemeinen sowie den sachstrukturellen Entwicklungsstand auf einem umschriebenen Sachgebiet auf Grund bisheriger Lernerfahrungen im Besonderen, also die verschiedenen Bildungsvoraussetzungen der Kinder, berücksichtigen.
 Die Unterschiedlichkeiten der Kinder betreffen im Einzelnen ihr Lerntempo, ihre Lernbereitschaft und Lernfähigkeit, ihre Interessen, ihre Vorerfahrungen, ihre Kooperationsbereitschaft und Kooperationsfähigkeit, ihre Zugehörigkeit zu einem bestimmten Kulturkreis, ihre Kommunikationsfähigkeit, ihre Selbstständigkeit und anderes. Diesen Unterschiedlichkeiten der Kinder soll die Lehrerin bzw. der Lehrer durch differenzierende und individualisierende Maßnahmen entsprechen. In diesem Sinne sind auch die wahrgenommenen Lernfortschritte des Kindes zu berücksichtigen. Ein besonderes Augenmerk gilt auch jenen Kindern, die nach dem Lehrplan der Vorschulstufe unterrichtet werden.
-Bei der Unterrichtsgestaltung ist darauf zu achten, dass dem besonderen Bewegungsbedürfnis des Kindes Rechnung getragen wird. Es gibt zahlreiche Lernsituationen, die keinerlei Sitzzwang erfordern. Schulkurzturnen wie gymnastische Übungen, Bewegungsspiele und andere motorische Aktivitäten sind in den Unterricht einzubauen. Besondere Bedeutung kommt auch der Pausengestaltung zu. Bei der Bemessung der Hausübungen muss darauf Bedacht genommen werden, dass auch langsamen und lernschwachen Kindern genügend Zeit für Bewegung und Spiel bleibt.
+Bei der Unterrichtsgestaltung ist darauf zu achten, dass dem besonderen Bewegungsbedürfnis des Kindes Rechnung getragen wird. Es gibt zahlreiche Lernsituationen, die keinerlei Sitzzwang erfordern. Schulkurzturnen wie gymnastische Übungen, Bewegungsspiele und andere motorische Aktivitäten sind in den Unterricht einzubauen. Besondere Bedeutung kommt auch der Pausengestaltung zu. Bei der Bemessung der Hausübungen muss darauf Bedacht genommen werden, dass auch langsamen und lernschwachen Kindern genügend Zeit für Bewegung und Spiel bleibt. An ganztägigen Schulen sollen die Aufgabenstellungen aus dem Unterricht (zB Hausübungen) hinsichtlich Quantität und Qualität in Abstimmung mit den Pädagoginnen und Pädagogen des Betreuungsteils erfolgen. Die Aufgaben sind so zu stellen, dass sie nach Möglichkeit im zeitlichen Ausmaß der im Betreuungsteil für die individuelle Lernzeit anberaumten Wochenstunden erledigt werden können.
 **2. Soziales Lernen**
 Soziales Lernen hat wie alles Lernen in der Schule Gegenwarts- und Zukunftsbedeutung. Die Entwicklung der sozialen Fähigkeiten spielt im Lebensvollzug des Kindes und des Erwachsenen eine ebenso bedeutende Rolle wie seine Kenntnisse und Fertigkeiten. Zielorientiertes soziales Lernen greift geeignete Situationen auf und ist um eine kontinuierliche Lernentwicklung bemüht.
 In Verbindung mit und neben dem sachlichen Lernen hat die Lehrerin bzw. der Lehrer auch das soziale Lernen der Kinder anzuregen, zu fördern und es damit weiter zu entfalten.
@@ -401,15 +436,15 @@ Die didaktischen Grundsätze der Volksschuloberstufe orientieren sich an jenen d
 **a) Stundentafel der Vorschulstufe**
 | Verbindliche Übungen/obvezne vaje | Klasse |
 | Religion/verouk | 2 |
-| Sachbegegnung/sre /Dokumente/Bundesnormen/NOR40041600/image001.png anje s stvarnim svetom | 1,5–2 1) |
+| Sachbegegnung/sre /Dokumente/Bundesnormen/NOR40172731/image001.png anje s stvarnim svetom | 1,5–2 1) |
 | Verkehrserziehung/prometna vzgoja | 0,5 |
 | Sprache und Sprechen, Vorbereitung auf Lesen und Schreiben/jezik in govor, priprava na branje in pisanje | 3,5 |
 | Mathematische Früherziehung/matematicna predvzgoja | 1,5 |
 | Singen und Musizieren/petje in muziciranje | 1,5 |
-| Rhythmisch-musikalische Erziehung/ritmi /Dokumente/Bundesnormen/NOR40041600/image001.png noglasbena vzgoja | 1–1,5 1) |
+| Rhythmisch-musikalische Erziehung/ritmi /Dokumente/Bundesnormen/NOR40172731/image001.png noglasbena vzgoja | 1–1,5 1) |
 | Bildnerisches Gestalten/likovno oblikovanje | 1 |
-| Werkerziehung/ro /Dokumente/Bundesnormen/NOR40041600/image001.png no delo | 1 |
-| Leibesübungen/telovadba | /Dokumente/Bundesnormen/NOR40041600/image002.png | 6–7 1) |
+| Werkerziehung/ro /Dokumente/Bundesnormen/NOR40172731/image001.png no delo | 1 |
+| Leibesübungen/telovadba | /Dokumente/Bundesnormen/NOR40172731/image002.png | 6–7 1) |
 | Spiel/igra |
 | Gesamtwochenstundenzahl/tedensko število ur | 20 |
 | Förderunterricht/pospeševalni pouk 2) |
@@ -425,19 +460,19 @@ ___________________
 | 1. | 2. | 3. | 4. |
 | Religion/verouk | 2 | 2 | 2 |
 | Sachunterricht/stvarni pouk | 3 | 3 | 3 | 3 |
-| Deutsch, Slowenisch, Lesen, Schreiben/ nem /Dokumente/Bundesnormen/NOR40041600/image003.png ina, slovens /Dokumente/Bundesnormen/NOR40041600/image004.png c /Dokumente/Bundesnormen/NOR40041600/image004.png ina,branje, pisanje | 7 | 7 | 7 | 9–11 |
+| Deutsch, Slowenisch, Lesen, Schreiben/ nem /Dokumente/Bundesnormen/NOR40172731/image003.png ina, slovens /Dokumente/Bundesnormen/NOR40172731/image004.png c /Dokumente/Bundesnormen/NOR40172731/image004.png ina,branje, pisanje | 7 | 7 | 7 | 9–11 |
 | Mathematik/matematika | 4 | 4 | 4 | 4 |
 | Musikerziehung/glasbena vzgoja | 1 | 1 | 1 | 1 |
 | Bildnerische Erziehung/likovna vzgoja | 1 | 1 | 1 | 1–2 |
-| Technisches Werken/ tehnicno oblikovanje | /Dokumente/Bundesnormen/NOR40041600/image005.png | 1 | 1 | 2 | 1–2 |
+| Technisches Werken/ tehnicno oblikovanje | /Dokumente/Bundesnormen/NOR40172731/image005.png | 1 | 1 | 2 | 1–2 |
 | Textiles Werken/ tekstilno |
 | Leibesübungen/telovadbaoblikovanje | 3 | 3 | 2 | 2 |
 | Verbindliche Übung/obvezna vaja |
 | Verkehrserziehung/prometna vzgoja | x 2) | x 2) | x 2) | x 2) |
-| Gesamtwochenstundenzahl/tedensko /Dokumente/Bundesnormen/NOR40041600/image006.png tevilo ur 1) | 20-23 | 20-23 | 22-25 | 22-25 | 90 |
-| Förderunterricht/pospe /Dokumente/Bundesnormen/NOR40041600/image006.png evalni pouk 3) |
+| Gesamtwochenstundenzahl/tedensko /Dokumente/Bundesnormen/NOR40172731/image006.png tevilo ur 1) | 20-23 | 20-23 | 22-25 | 22-25 | 90 |
+| Förderunterricht/pospe /Dokumente/Bundesnormen/NOR40172731/image006.png evalni pouk 3) |
 | – fächerübergreifend/medpredmetno | 1 | 1 | 1 | 1 |
-| – Slowenisch/sloven /Dokumente/Bundesnormen/NOR40041600/image003.png ina | 1 | 1 | 1 | 1 |
+| – Slowenisch/sloven /Dokumente/Bundesnormen/NOR40172731/image003.png ina | 1 | 1 | 1 | 1 |
 | Unverbindliche Übungen/neobvezne vaje |
 | 1. | Ermächtigung für schulautonome Lehrplanbestimmungen 4): |
 | Chorgesang/zborovsko petje | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
@@ -446,9 +481,9 @@ ___________________
 | Darstellendes Spiel/igra | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
 | Musikalisches Gestalten/glasbeno oblikovanje | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
 | Bildnerisches Gestalten/likovno oblikovanje | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
-| Lebende Fremdsprache/ /Dokumente/Bundesnormen/NOR40041600/image007.png ivi tuji jezik | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
-| Interessen- und Begabungsförderung/ pospe /Dokumente/Bundesnormen/NOR40041600/image008.png evanje interesov in nadarjenosti | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
-| Muttersprachlicher Unterricht/pouk v materin /Dokumente/Bundesnormen/NOR40041600/image003.png ini | 2-6 | 2-6 | 2-6 | 2-6 |
+| Lebende Fremdsprache/ /Dokumente/Bundesnormen/NOR40172731/image007.png ivi tuji jezik | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
+| Interessen- und Begabungsförderung/ pospe /Dokumente/Bundesnormen/NOR40172731/image008.png evanje interesov in nadarjenosti | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
+| Muttersprachlicher Unterricht/pouk v materin /Dokumente/Bundesnormen/NOR40172731/image003.png ini | 2-6 | 2-6 | 2-6 | 2-6 |
 | 2. | Soweit keine schulautonomen Lehrplanbestimmungen bestehen: |
 | Chorgesang/zborovsko petje | 2 | 2 | 2 | 2 |
 | Spielmusik/instrumentalna glasba | 1 | 1 | 1 | 1 |
@@ -456,9 +491,9 @@ ___________________
 | Darstellendes Spiel/igra | 1 | 1 | 1 | 1 |
 | Musikalisches Gestalten/glasbeno oblikovanje | 2 | 2 | 2 | 2 |
 | Bildnerisches Gestalten/likovno oblikovanje | 2 | 2 | 2 | 2 |
-| Lebende Fremdsprache/ /Dokumente/Bundesnormen/NOR40041600/image007.png ivi tuji jezik | x 5) | x 5) | 1 | 1 |
-| Interessen- und Begabungsförderung/ pospe /Dokumente/Bundesnormen/NOR40041600/image008.png evanje interesov in nadarjenosti | 2 | 2 | 2 |
-| Muttersprachlicher Unterricht/pouk v materin /Dokumente/Bundesnormen/NOR40041600/image003.png ini | 2–6 | 2–6 | 2–6 | 2–6 |
+| Lebende Fremdsprache/ /Dokumente/Bundesnormen/NOR40172731/image007.png ivi tuji jezik | x 5) | x 5) | 1 | 1 |
+| Interessen- und Begabungsförderung/ pospe /Dokumente/Bundesnormen/NOR40172731/image008.png evanje interesov in nadarjenosti | 2 | 2 | 2 |
+| Muttersprachlicher Unterricht/pouk v materin /Dokumente/Bundesnormen/NOR40172731/image003.png ini | 2–6 | 2–6 | 2–6 | 2–6 |
 ______________
 1) Durch schulautonome Lehrplanbestimmungen können innerhalb des vorgesehenen Rahmens die Wochenstunden in den einzelnen Pflichtgegenständen (ausgenommen ist der Pflichtgegenstand „Religion“) pro Schulstufe um höchstens eine Wochenstunde, insgesamt um höchstens zwei Wochenstunden, erhöht bzw. verringert werden. Die gänzliche Streichung eines Unterrichtsgegenstandes auf einer Schulstufe ist nicht zulässig. Siehe zweiter Teil, Abschnitt I Z 14 (Schulautonome Lehrplanbestimmungen).
 2) Zehn Jahresstunden, die im Rahmen der zur Verfügung stehenden Gesamtwochenstundenzahl der Unterrichtsgegenstände zu berücksichtigen sind. Die Gesamtwochenstundenzahl wird dadurch nicht verändert.
@@ -475,9 +510,9 @@ ______________
 | Pflichtgegenstände/obvezni predmeti | Schulstufen und Wochenstunden 1) | Gesamt |
 | 5. | 6. | 7. | 8. |
 | Religion/verouk | 2 | 2 | 2 | 2 |
-| Deutsch/nem /Dokumente/Bundesnormen/NOR40041600/image003.png ina | /Dokumente/Bundesnormen/NOR40041600/image009.png | 25-29 | 25-29 | 26-31 | 28-32 |
-| Slowenisch/sloven /Dokumente/Bundesnormen/NOR40041600/image003.png ina |
-| Geschichte und Sozialkunde/zgodovina in dru /Dokumente/Bundesnormen/NOR40041600/image007.png boslovje |
+| Deutsch/nem /Dokumente/Bundesnormen/NOR40172731/image003.png ina | /Dokumente/Bundesnormen/NOR40172731/image009.png | 25-29 | 25-29 | 26-31 | 28-32 |
+| Slowenisch/sloven /Dokumente/Bundesnormen/NOR40172731/image003.png ina |
+| Geschichte und Sozialkunde/zgodovina in dru /Dokumente/Bundesnormen/NOR40172731/image007.png boslovje |
 | Geographie und Wirtschaftskunde/zemljepis in gospodarstvo |
 | Mathematik/matematika |
 | Geometrisches Zeichnen/geometrijsko risanje |
@@ -485,15 +520,15 @@ ______________
 | Physik und Chemie/fizika in kemija |
 | Musikerziehung/glasbena vzgoja |
 | Bildnerische Erziehung/ likovna vzgoja |
-| Technisches Werken/tehni /Dokumente/Bundesnormen/NOR40041600/image008.png ko oblikovanje 1) |
+| Technisches Werken/tehni /Dokumente/Bundesnormen/NOR40172731/image008.png ko oblikovanje 1) |
 | Textiles Werken/tekstilno oblikovanje 1) |
 | Ernährung und Haushalt/prehrana in gospodinjstvo |
 | Leibesübungen/telovadba |
 | Berufsorientierung/poklicna orientacija | – | 0–1 | 0–1 | 1–2 | 1–4 2) |
 | Gesamtwochenstundenzahl/tedensko stevilo ur | 27-31 | 27-31 | 28-33 | 30-34 | 120 |
-| Förderunterricht/pospe /Dokumente/Bundesnormen/NOR40041600/image008.png evalni pouk |
+| Förderunterricht/pospe /Dokumente/Bundesnormen/NOR40172731/image008.png evalni pouk |
 | – fächerübergreifend/medpredmetno | 1 | 1 | 1-2 | 1-2 |
-| – Slowenisch/sloven /Dokumente/Bundesnormen/NOR40041600/image008.png cina | 1 | 1 | 1 | 1 |
+| – Slowenisch/sloven /Dokumente/Bundesnormen/NOR40172731/image008.png cina | 1 | 1 | 1 | 1 |
 | Freigegenstand/prosti predmet |
 | Lebende Fremdsprache/zivi tuji jezik |
 __________________
@@ -546,18 +581,18 @@ Im Einzelnen geht es darum, in Deutsch und Slowenisch
 - – einfache Arbeits- und Lerntechniken zu vermitteln, die in zunehmendem Maße zu selbstständigem Bildungserwerb befähigen.
 Der Unterrichtsgegenstand Deutsch, Slowenisch, Lesen gliedert sich in folgende Teilbereiche:
 - – Sprechen/Ustno sporo
-/Dokumente/Bundesnormen/NOR40041600/image010.png
+/Dokumente/Bundesnormen/NOR40172731/image010.png
   anje
 - – Lesen/Branje
 - – Schreiben/Pisanje
 - – Verfassen von Texten/Pisno sporo
-/Dokumente/Bundesnormen/NOR40041600/image010.png
+/Dokumente/Bundesnormen/NOR40172731/image010.png
   anje
 - – Rechtschreiben/Pravopis
 - – Sprachbetrachtung/Spoznavanje jezika
 Diese Aufgliederung in Teilbereiche verdeutlicht Sachstrukturen und die stoffliche Linienführung des Lehrplans, soll aber keinesfalls einer sinnvollen Vernetzung von Lernbereichen entgegenstehen und ermöglicht daher dem Lehrer einen kindgemäßen und sachgerechten Unterricht. Dies gilt auch für den die Grundleistungen der Kinder sichernden Lehrplanteil “Elementarer Spracherwerb”, der ebenfalls in die oben angeführten Teilbereiche zu integrieren ist.
 Sprechen/Ustno sporo
-/Dokumente/Bundesnormen/NOR40041600/image010.png
+/Dokumente/Bundesnormen/NOR40172731/image010.png
 anje:
 Sprechen ist einer der wichtigsten Teilbereiche des Deutsch- und Slowenischunterrichts, gliedert sich in fünf Aufgabenfelder und umfasst grundlegende und langfristige Ziele. Wesentliche Aufgabe des Teilbereiches Sprechen ist es, die Bereitschaft und Fähigkeit der Schülerinnen und Schüler zur mündlichen Kommunikation in beiden Sprachen allmählich zu erhöhen und sie zu einem möglichst sicheren Gebrauch beider Standardsprachen zu führen.
 Es sind natürliche Sprechsituationen zu schaffen, in denen sich die Schülerinnen und Schüler auch der slowenischen Sprache spontan bedienen.
@@ -568,7 +603,7 @@ Die vielfältige Begegnung und Auseinandersetzung mit Texten verschiedenster Art
 Schreiben/Pisanje:
 Aufgabe des Schreibunterrichts ist es, die Schülerinnen und Schüler zum Gebrauch grundlegender konventioneller grafischer Zeichensysteme anzuleiten. Dabei sollen sie erfahren, dass Schreiben eine Form der Kommunikation und Dokumentation ist. Es geht aber auch um einfache Möglichkeiten des Lay-outs sowie um fantasievolles Anwenden von Schrift, Schriftzeichen und Skripturalem. Im Besonderen soll der Schreibunterricht zur sicheren Beherrschung beider Schriftsysteme führen.
 Verfassen von Texten/Pisno sporo
-/Dokumente/Bundesnormen/NOR40041600/image010.png
+/Dokumente/Bundesnormen/NOR40172731/image010.png
 anje:
 Im Teilbereich Verfassen von Texten sollen sich die Schülerinnen und Schüler auf der Grundlage ihrer Mitteilungsbereitschaft und der erworbenen Fähigkeiten im Sprechen, Schreiben und Rechtschreiben in beiden Sprachen zunehmend selbstständig schriftlich äußern, und zwar sowohl ichbezogen, zB über Erlebnisse, Beobachtungen, als auch partnerbezogen, zB Wünsche, Fragen; auf der Grundstufe II auch sachbezogen.
 Rechtschreiben/Pravopis:
@@ -613,7 +648,7 @@ bei der Sprechübung (Deutliches Sprechen)
 | Richtige Satzmuster üben | Sätze mit gleichem Satzbau analog bilden Üben von Satzmustern, die häufig fehlerhaft verwendet werden, insbesondere Fehlformen, die sich aus dem Unterschied zwischen Mundart- und Standardsprache ergeben |
 | Sprechübung (Deutliches Sprechen): |
 | Natürlich und ausdrucksvoll sprechen | Fördern und Verstärken des natürlichen Sprechens der Kinder Sprache ausdrucksvoll gestalten (zB Emotionen, Meinungen, Interessen durch sprachliche Ausdrucksmittel unterstützen, zB etwa mittels Rollenspiel) |
-| Deutlich sprechen | Bewußtes Beachten der Artikulation beim Sprechen; Zungenbrecher und ähnliche Texte artikuliert nachsprechen; Sprachspiele, lautliche Eigenheiten beider Sprachen beachten lernen Übungen zur Lautunterscheidung in deutscher (zB Singen – sinken, reden – retten, Liebe – Lippe) sowie in slowenischer Sprache (zB pod – pot, /Dokumente/Bundesnormen/NOR40041600/image011.png iv – /Dokumente/Bundesnormen/NOR40041600/image012.png iv, kosa – koza, svet - cvet) |
+| Deutlich sprechen | Bewußtes Beachten der Artikulation beim Sprechen; Zungenbrecher und ähnliche Texte artikuliert nachsprechen; Sprachspiele, lautliche Eigenheiten beider Sprachen beachten lernen Übungen zur Lautunterscheidung in deutscher (zB Singen – sinken, reden – retten, Liebe – Lippe) sowie in slowenischer Sprache (zB pod – pot, /Dokumente/Bundesnormen/NOR40172731/image011.png iv – /Dokumente/Bundesnormen/NOR40172731/image012.png iv, kosa – koza, svet - cvet) |
 | Texte nachgestaltend und sinngestaltend sprechen | Sprechen von Reimen, Versen und Gedichten; Reimwörter finden Verse und kurze Gedichte frei vortragen |
 | Mundart – Standardsprache | Mundart und Standardsprache im Deutschen und Slowenischen vergleichen; Gemeinsamkeiten und Unterschiede feststellen |
 Lesen/Branje
@@ -694,7 +729,7 @@ Bei der Unterrichtsarbeit ist anzustreben, dass die Schüler bis zum Ende der 2.
 | Von gesicherten Wörtern zur Schreibung anderer Wortformen bzw. anderer Wörter gelangen (Stammprinzip im Deutschen; Wortfamilien) | Beispiele: |
 | Straße – Straßen Baum – Bäume kalt – kälter gehen – geht essen – isst fahren – mitfahren – wegfahren Bahn, Autobahn, Eisenbahn Stange – Stängel |
 | Primeri: |
-| cesta – ceste drevo – drevesa lep – lep /Dokumente/Bundesnormen/NOR40041600/image012.png i hoditi – hodi jesti – jé peljati – pripeljati - odpeljati cesta, cestar, avtocesta; |
+| cesta – ceste drevo – drevesa lep – lep /Dokumente/Bundesnormen/NOR40172731/image012.png i hoditi – hodi jesti – jé peljati – pripeljati - odpeljati cesta, cestar, avtocesta; |
 | Besonderheiten der Rechtschreibung: |
 | – Großschreibung | Aus vielen Analogiebildungen erfassen, dass |
 | – | im Deutschen alle Namenwörter, im Slowenischen nur die Eigennamen groß zu schreiben sind, |
@@ -709,14 +744,14 @@ Bei der Unterrichtsarbeit ist anzustreben, dass die Schüler bis zum Ende der 2.
 Sprachbetrachtung/Spoznavanje jezika
 Bei der Unterrichtsarbeit ist anzustreben, daß die Schüler bis zum Ende der 2. Schulstufe
 - – Interesse am bewußten Umgang mit beiden Sprachen entwickeln.
-| Einsicht in Sprache durch Entdecken, Vergleichen und Betrachten | Im Zusammenhang mit dem Erstleseunterricht können viele sprachliche Erscheinungen (in den Bereichen Satz, Wort, Buchstabe) bewußtgemacht werden, zB die Gliederung von gedruckten oder geschriebenen Texten in Wörter; Buchstaben in verschiedenen Positionen eines Wortes Wiederholtes Vergleichen und Betrachten am anschaulich vorliegenden Sprachmaterial führen zunehmend zum Erfassen (in Teilbereichen zum Benennen) sprachlicher Erscheinungen Unterschiede und Besonderheiten in beiden Sprachen sind bewußtzumachen (zB Gute Nacht!/Lahko no /Dokumente/Bundesnormen/NOR40041600/image013.png !) Es kann auch die Erkenntnis angebahnt oder unterstützt werden, daß sich durch die geänderte Bedeutung die grafische Gestalt und die Lautgestalt eines Wortes meist ändern (Puppe – Puppen, Maus – Mäuschen) Im Slowenischen ist auf ähnliche Beispiele einzugehen (pu /Dokumente/Bundesnormen/NOR40041600/image011.png a – pu /Dokumente/Bundesnormen/NOR40041600/image011.png e, hi /Dokumente/Bundesnormen/NOR40041600/image012.png a – hi /Dokumente/Bundesnormen/NOR40041600/image012.png ica) |
+| Einsicht in Sprache durch Entdecken, Vergleichen und Betrachten | Im Zusammenhang mit dem Erstleseunterricht können viele sprachliche Erscheinungen (in den Bereichen Satz, Wort, Buchstabe) bewußtgemacht werden, zB die Gliederung von gedruckten oder geschriebenen Texten in Wörter; Buchstaben in verschiedenen Positionen eines Wortes Wiederholtes Vergleichen und Betrachten am anschaulich vorliegenden Sprachmaterial führen zunehmend zum Erfassen (in Teilbereichen zum Benennen) sprachlicher Erscheinungen Unterschiede und Besonderheiten in beiden Sprachen sind bewußtzumachen (zB Gute Nacht!/Lahko no /Dokumente/Bundesnormen/NOR40172731/image013.png !) Es kann auch die Erkenntnis angebahnt oder unterstützt werden, daß sich durch die geänderte Bedeutung die grafische Gestalt und die Lautgestalt eines Wortes meist ändern (Puppe – Puppen, Maus – Mäuschen) Im Slowenischen ist auf ähnliche Beispiele einzugehen (pu /Dokumente/Bundesnormen/NOR40172731/image011.png a – pu /Dokumente/Bundesnormen/NOR40172731/image011.png e, hi /Dokumente/Bundesnormen/NOR40172731/image012.png a – hi /Dokumente/Bundesnormen/NOR40172731/image012.png ica) |
 | Einsicht in Sprache durch spielerischen Umgang mit sprachlichen Elementen | Neue Wörter durch Weglassen, Hinzufügen oder Austauschen eines Buchstabens oder eines Lautes bilden Reimwörter Unsinnige Wörter |
 | Der Satz als Sinneinheit | Sätze bauen und umbauen Unvollständige Sätze ergänzen bzw. Lückensätze vervollständigen Satzschlußzeichen anwenden: Punkt, Fragezeichen, Rufzeichen |
 | Die Wortart „Namenwort” | Sammeln und Ordnen von Namen aus der Lebenswelt des Schülers (Namen von Menschen, Tieren, Pflanzen, Dingen) Die Begriffe „Namenwort” und „Eigenname” im Hinblick auf die Rechtschreibung unterscheiden lernen Suchen von Namenwörtern in Sätzen Den meisten Namenwörtern können im Deutschen die Begleiter der, die oder das zugeordnet werden Entdecken und Erkennen, daß es im Slowenischen keine derartigen Begleiter gibt |
 | Sprachbezogene Begriffe | Die Begriffe „Buchstabe”, „Wort”, „Satz” anhand von Beispielen verstehen (nicht definieren) und im Umgang mit Sprache anwenden |
 **Grundstufe II (3. und 4. Schulstufe)**
 Sprechen/Ustno sporo
-/Dokumente/Bundesnormen/NOR40041600/image013.png
+/Dokumente/Bundesnormen/NOR40172731/image013.png
 anje
 Als Schwerpunkte innerhalb der einzelnen Aufgabenfelder gelten bis zum Ende der 4. Schulstufe in beiden Sprachen:
 Erzählen, Informieren, Zuhören
@@ -814,7 +849,7 @@ Bei der Unterrichtsarbeit ist anzustreben, dass die Schülerinnen und Schüler b
 | Bewusstes Wahrnehmen von Schrift Schrift und Schriftzeichen in der engeren Umwelt | Plakate, Lichtreklamen, Geschäftsaufschriften, Zeitungsköpfe, Embleme, Fernsehsignets, ... |
 | Fantasievolles Anwenden von Schrift, Schriftzeichen und Skripturalem | Skripturale Kritzeleien; übernommene, variierte oder frei erfundene Schriftzeichen; unterschiedlichste Materialien und Werkzeuge; ein- und mehrfärbig |
 Verfassen von Texten/Pisno sporo
-/Dokumente/Bundesnormen/NOR40041600/image013.png
+/Dokumente/Bundesnormen/NOR40172731/image013.png
 anje
 Als Schwerpunkt bis zum Ende der 4. Schulstufe gelten in beiden Sprachen:
 - – eine anhaltende Freude am Verfassen von Texten entwickelt haben;
@@ -878,14 +913,14 @@ Bei der Unterrichtsarbeit ist anzustreben, dass die Schülerinnen und Schüler b
 | – | Wortschreibungen festigen, Schreibstrate-gien bewusst anwenden | Wörter, Wortgruppen und Sätze mit zunehmender Sprachbewusstheit schreiben, dabei erworbenes Regelwissen anwenden |
 | Von rechtschreibmäßig gesicherten Wörtern zur Schreibung anderer Wortformen bzw. anderer Wörter gelangen | Wortzusammensetzungen, Wortableitungen, Analogien; Wortfamilien; der Wortstamm als Hilfe |
 | Besonderheiten der Rechtschreibung: |
-| – | Großschreibung | Anredefürwort “Sie” und das entsprechende besitzanzeigende Fürwort “Ihr” sowie deren Ableitungen im Deutschen Großschreibung der Anredefürwörter “Ti, Vidva/Vedve, Vi/Ve” und der entsprechenden besitzanzeigenden Fürwörter “Tvoj, Vajin, Vaš” sowie deren Ableitungen (auf individuellen Wunsch des Schreibenden auch Kleinschreibung) Das erste Wort einer wörtlichen Rede Einfache Fälle nominalisierter Verben (das Lesen, beim Schreiben und dergleichen) Einfache Fälle nominalisierter Adjektive (etwas Neues, alles Liebe und Gute) Besondere Fälle der Großschreibung von Eigennamen im Slowenischen (zB Dobrla vas, /Dokumente/Bundesnormen/NOR40041600/image014.png elezna Kapla) |
+| – | Großschreibung | Anredefürwort “Sie” und das entsprechende besitzanzeigende Fürwort “Ihr” sowie deren Ableitungen im Deutschen Großschreibung der Anredefürwörter “Ti, Vidva/Vedve, Vi/Ve” und der entsprechenden besitzanzeigenden Fürwörter “Tvoj, Vajin, Vaš” sowie deren Ableitungen (auf individuellen Wunsch des Schreibenden auch Kleinschreibung) Das erste Wort einer wörtlichen Rede Einfache Fälle nominalisierter Verben (das Lesen, beim Schreiben und dergleichen) Einfache Fälle nominalisierter Adjektive (etwas Neues, alles Liebe und Gute) Besondere Fälle der Großschreibung von Eigennamen im Slowenischen (zB Dobrla vas, /Dokumente/Bundesnormen/NOR40172731/image014.png elezna Kapla) |
 | – | Bezeichnung der Vokallänge im Deutschen | Wörter mit bezeichneter und nicht bezeichneter Vokallänge rechtschreibmäßig sichern Bezeichnungsformen der Vokallänge kennen und zunehmend selbstständig richtig anwenden (Verdopplung, “ie”, Dehnungs-h, “ß”) |
 | – | Bezeichnung der Vokalkürze im Deutschen | Wörter mit bezeichneter und nichtbezeichneter Vokalkürze rechtschreibmäßig sichern Bezeichnungsformen der Vokalkürze kennen und zunehmend selbstständig richtig anwenden (Verdopplung, “tz”, “ck”) |
-| – | Besonderheiten der Schreibung von Vokalen im Slowenischen | Wörter mit Zentralvokal (“polglasnik”) bzw. mit einem anderen Vokal (zB pes – psi; hiter – hitra bzw. bolan – bolna, mo /Dokumente/Bundesnormen/NOR40041600/image013.png an – mo /Dokumente/Bundesnormen/NOR40041600/image011.png na) üben und ordnen |
+| – | Besonderheiten der Schreibung von Vokalen im Slowenischen | Wörter mit Zentralvokal (“polglasnik”) bzw. mit einem anderen Vokal (zB pes – psi; hiter – hitra bzw. bolan – bolna, mo /Dokumente/Bundesnormen/NOR40172731/image013.png an – mo /Dokumente/Bundesnormen/NOR40172731/image011.png na) üben und ordnen |
 | – | aufeinander folgende Mitlautzeichen | Wörter rechtschreibmäßig sichern, bei denen eine Häufung von aufeinander folgenden Mitlautzeichen (zB “Arzt”, “schnell”, odpreti – odprl, knjiga) und stimmhafte und stimmlose Konsonanten bzw. die Konsonantenpaare nj und lj, die Buchstaben l und v auftreten bzw. die Vorwörter s / z und k / h üben |
 | – | Trennung | Die Trennung von Wörtern des Schreibwortschatzes sichern (zB Vorsilben, Wortbestandteile) |
 | – | Interpunktion | Zeichen bei einfachen Formen der wörtlichen Rede (zB “...!”, rief Markus. “...”, sagte Markus.) im Deutschen und im Slowenischen (zB “...!” je zaklical Marko. “...,” je rekel Marko.) |
-| Hilfen für das Rechtschreiben | Erworbenes Sprachwissen bewusst anwenden Wörter alphabetisch ordnen, auch nach dem dritten (zB Maler, Mann, Maus; milo, miš, miza) und nach dem vierten Buchstaben (zB schauen, schief, schreiben; hla /Dokumente/Bundesnormen/NOR40041600/image013.png e, hlapec, hladen) Übungen zum Erwerb einer möglichst geläufigen Nachschlagetechnik im Wörterbuch und am Computer Die Verwendung des Wörterbuches ist bei allen schriftlichen Arbeiten, bei der Überarbeitung von Diktaten und auch bei den Schularbeiten zu ermöglichen |
+| Hilfen für das Rechtschreiben | Erworbenes Sprachwissen bewusst anwenden Wörter alphabetisch ordnen, auch nach dem dritten (zB Maler, Mann, Maus; milo, miš, miza) und nach dem vierten Buchstaben (zB schauen, schief, schreiben; hla /Dokumente/Bundesnormen/NOR40172731/image013.png e, hlapec, hladen) Übungen zum Erwerb einer möglichst geläufigen Nachschlagetechnik im Wörterbuch und am Computer Die Verwendung des Wörterbuches ist bei allen schriftlichen Arbeiten, bei der Überarbeitung von Diktaten und auch bei den Schularbeiten zu ermöglichen |
 Sprachbetrachtung/Spoznavanje jezika
 Bei der Unterrichtsarbeit ist anzustreben, dass die Schülerinnen und Schüler bis zum Ende der 4. Schulstufe in beiden Sprachen
 - – Satzglieder durch die Verschiebeprobe ermitteln können;
@@ -902,7 +937,7 @@ Bei der Unterrichtsarbeit ist anzustreben, dass die Schülerinnen und Schüler b
 | – | Artikel als mögliche Begleiter des Namenwortes | Namenwörter nach dem Artikel ordnen Namenwörter im Slowenischen nach der Endung ordnen |
 | Eigenschaftswörter zur Kennzeichnung von Eigenschaften | Eigenschaftswörter als Mittel zur genaueren Beschreibung von Eigenschaften, von Lebewesen und Dingen Zu Namenwörtern inhaltlich passende Eigenschaftswörter suchen |
 | Einblick in Wortbildung und Wortbedeutung: |
-| – | Zusammensetzen von Wörtern | Einfache Zusammensetzungen aus Namenwörtern bilden Genauere Bezeichnungen durch Zusammensetzen von Wörtern finden (zB Tiergarten, hellgelb, fingerbreit) Unterschiede der Wortzusammensetzung im Deutschen und Slowenischen beachten Vorsicht bei wortwörtlichen Übersetzungen (zB /Dokumente/Bundesnormen/NOR40041600/image011.png ivalski vrt – Tiergarten) |
+| – | Zusammensetzen von Wörtern | Einfache Zusammensetzungen aus Namenwörtern bilden Genauere Bezeichnungen durch Zusammensetzen von Wörtern finden (zB Tiergarten, hellgelb, fingerbreit) Unterschiede der Wortzusammensetzung im Deutschen und Slowenischen beachten Vorsicht bei wortwörtlichen Übersetzungen (zB /Dokumente/Bundesnormen/NOR40172731/image011.png ivalski vrt – Tiergarten) |
 | – | Sammelnamen | Zusammenfassen von Personen, Speisen, Pflanzen, Tieren und Gegenständen durch Sammelnamen |
 | – | Wortfamilien | Zu einem Wortstamm gehörende Wörter sammeln, ihre Bedeutung besprechen |
 **4. Schulstufe**
@@ -916,9 +951,9 @@ Bei der Unterrichtsarbeit ist anzustreben, dass die Schülerinnen und Schüler b
 | – | Zeitwörter | Die wichtigsten sprachlichen Zeitformen einander gegenüberstellen, Formveränderungen besprechen Im Deutschen unterscheiden der Vergangenheitsform beim mündlichen Erzählen (Vergangenheit – ich habe gespielt) und in schriftlichen Erzählungen (Mitvergangenheit – ich spielte) Im Slowenischen Wortstellung des Hilfszeitwortes und des Mittelworts bei der Bildung der Zeitformen erkennen und anwenden Die Person des Zeitworts erkennen und anwenden (zB vidim, greva) |
 | – | Namenwörter | Verschiedene Formen (Fälle) des Namenwortes in Texten entdecken Im Deutschen vier, im Slowenischen sechs Fälle des Namenwortes (unter Berücksichtigung der Einzahl und Mehrzahl bzw. Einzahl, Zweizahl und Mehrzahl) anwenden |
 | – | Fürwörter als Stellvertreter für Namenwörter | In Spielen und Gesprächen Fürwörter durch Gesten ersetzen Namenwörter durch Fürwörter ersetzen Das Zeitwort im Slowenischen überwiegend ohne Fürwort verwenden |
-| – | Eigenschaftswörter | Lebewesen und Dingen bestimmte Eigenschaften zuordnen Gleichheit und Unterschiede mit Hilfe von Eigenschaftswörtern feststellen Veranschaulichen der Vergleichsformen (Grundstufe, Mehrstufe, Meiststufe; osnovnik, primernik, prese /Dokumente/Bundesnormen/NOR40041600/image011.png nik) |
+| – | Eigenschaftswörter | Lebewesen und Dingen bestimmte Eigenschaften zuordnen Gleichheit und Unterschiede mit Hilfe von Eigenschaftswörtern feststellen Veranschaulichen der Vergleichsformen (Grundstufe, Mehrstufe, Meiststufe; osnovnik, primernik, prese /Dokumente/Bundesnormen/NOR40172731/image011.png nik) |
 | Einblick in Wortbildung und Wortbedeutung: |
-| – | Zusammensetzen von Wörtern | Bilden zusammengesetzter Wörter aus verschiedenen Wortarten (zB kaufen – Haus: Kaufhaus; Kohle – schwarz: kohlschwarz; knjiga – vezati: knjigovez; dolg – /Dokumente/Bundesnormen/NOR40041600/image013.png as: dolg /Dokumente/Bundesnormen/NOR40041600/image013.png as) |
+| – | Zusammensetzen von Wörtern | Bilden zusammengesetzter Wörter aus verschiedenen Wortarten (zB kaufen – Haus: Kaufhaus; Kohle – schwarz: kohlschwarz; knjiga – vezati: knjigovez; dolg – /Dokumente/Bundesnormen/NOR40172731/image013.png as: dolg /Dokumente/Bundesnormen/NOR40172731/image013.png as) |
 | – | Vor- und Nachsilben | Neue Wörter durch Nachsilben bzw. Vorsilben bilden |
 | – | Wortfamilien | Zu einem Wortstamm gehörende Wörter sammeln und nach schon bekannten Wortarten ordnen |
 | – | Wortfelder | Sinnverwandte Wörter sammeln (zB sich fortbewegen) Bedeutungsunterschiede beschreiben |
@@ -951,9 +986,9 @@ Ausgehend von Unterrichtssituationen und einfachen Alltagssituationen, die sich 
 Hörverstehen und Sprechfertigkeit müssen sich vorerst am Unterrichtsgeschehen orientieren (Anweisungen, Anleitungen, Fragen zum Unterricht usw.). In weiterer Folge können sie im Rahmen der im Lehrplan vorgesehenen Erfahrungs- und Lernbereiche realisiert werden: Unterricht, Klassenzimmer, Schulsachen; Familie und Freunde, Alltag zu Hause, Feste; Einkaufen; Arbeit und Freizeit; Essen und Trinken; Kleidung; Zeit; Wetter; Reisen; Tiere u.ä.
 Sprechabsichten:
 | Kontakteaufnehmen | Grüßen |
-| Dobro jutro!/Doberdan/Dober ve /Dokumente/Bundesnormen/NOR40041600/image013.png er! |
+| Dobro jutro!/Doberdan/Dober ve /Dokumente/Bundesnormen/NOR40172731/image013.png er! |
 | Sich verabschieden |
-| Sre /Dokumente/Bundesnormen/NOR40041600/image013.png no!/Lahko no /Dokumente/Bundesnormen/NOR40041600/image013.png ! |
+| Sre /Dokumente/Bundesnormen/NOR40172731/image013.png no!/Lahko no /Dokumente/Bundesnormen/NOR40172731/image013.png ! |
 | Sich vorstellen |
 | Jaz sem... |
 | Andere vorstellen |
@@ -970,13 +1005,13 @@ Sprechabsichten:
 | Lahko pomagam? |
 | Jemanden ersuchen, etwas zu tun |
 | Prosim, daj mi ... |
-| poka /Dokumente/Bundesnormen/NOR40041600/image011.png i mi ... |
+| poka /Dokumente/Bundesnormen/NOR40172731/image011.png i mi ... |
 | prinesi mi ... |
 | Informationen einholen und geben | Identifizieren eines bestimmten Gegenstandes |
 | Kaj je to? |
 | Bedeutung, Schreibweise und Aussprache eines slowenischen Wortes erfragen |
 | Kaj je ... po slovensko? |
-| Kako to pi /Dokumente/Bundesnormen/NOR40041600/image012.png em? |
+| Kako to pi /Dokumente/Bundesnormen/NOR40172731/image012.png em? |
 | Kako naj to povem? |
 | Ali je to prav? |
 | Ali so napake? |
@@ -987,8 +1022,8 @@ Sprechabsichten:
 | Imam ... |
 | Doma sem v /,na / pri ... |
 | Angaben über Namen, Alter usw. vom Partner oder über eine dritte Person erfragen |
-| Kdo si? / Kdo je to? / Kaj dela /Dokumente/Bundesnormen/NOR40041600/image012.png (dela ...)? |
-| Ali ima /Dokumente/Bundesnormen/NOR40041600/image012.png ...? |
+| Kdo si? / Kdo je to? / Kaj dela /Dokumente/Bundesnormen/NOR40172731/image012.png (dela ...)? |
+| Ali ima /Dokumente/Bundesnormen/NOR40172731/image012.png ...? |
 | Koliko si star (stara)? |
 | Sagen, daß man etwas nicht weiß |
 | Ne vem! |
@@ -997,23 +1032,23 @@ Sprechabsichten:
 | ... v/na/pri ... |
 | Zeitangaben erfragen und Zeitangaben machen |
 | Koliko je ura?/Kdaj ...? |
-| ob .../ zjutraj / opoldne / zve /Dokumente/Bundesnormen/NOR40041600/image013.png er ... |
+| ob .../ zjutraj / opoldne / zve /Dokumente/Bundesnormen/NOR40172731/image013.png er ... |
 | Angaben über Tätigkeiten erfragen bzw. machen |
-| Kaj dela /Dokumente/Bundesnormen/NOR40041600/image012.png ? |
-| Pi /Dokumente/Bundesnormen/NOR40041600/image012.png em ... |
+| Kaj dela /Dokumente/Bundesnormen/NOR40172731/image012.png ? |
+| Pi /Dokumente/Bundesnormen/NOR40172731/image012.png em ... |
 | Fragen nach der Menge/dem Preis |
 | Koliko je ...? |
 | Koliko stane ...? |
 | Sagen, daß man etwas nicht versteht, um Wiederholungersuchen |
 | Ne razumem! |
-| /Dokumente/Bundesnormen/NOR40041600/image015.png e enkrat, prosim |
+| /Dokumente/Bundesnormen/NOR40172731/image015.png e enkrat, prosim |
 | Stellungnahmen abgeben | Zustimmung bzw. Ablehnung äußern |
 | Dobro!/To ni dobro! |
 | Ja, prosim! |
 | Ne, hvala! |
 | Etwas verneinen |
 | Nimam! |
-| No /Dokumente/Bundesnormen/NOR40041600/image013.png em. |
+| No /Dokumente/Bundesnormen/NOR40172731/image013.png em. |
 | Um Erlaubnis bitten und darauf reagieren |
 | Ali smem ...? |
 | Anerkennung äußern |
@@ -1032,23 +1067,23 @@ Sprechabsichten:
 | Anweisungen verstehen | Anweisungen für Tätigkeiten am eigenen Platz verstehen und darauf reagieren |
 | Vstani! Pospravi! Sedi |
 | Vzemi zvezek (knjigo)! |
-| Poka /Dokumente/Bundesnormen/NOR40041600/image011.png i (poka /Dokumente/Bundesnormen/NOR40041600/image011.png ite) |
+| Poka /Dokumente/Bundesnormen/NOR40172731/image011.png i (poka /Dokumente/Bundesnormen/NOR40172731/image011.png ite) |
 | Pozdravi (pozdravite)! |
 | Ponovi! |
 | Preberi! |
 | Allgemeine Anweisungen für den Arbeitsrahmen sowie Ermahnungen verstehen und darauf reagieren |
 | Tiho! Glasneje! Dvigni roko! |
 | Pridi k tabli! Pomagaj! Pazi! |
-| Polu /Dokumente/Bundesnormen/NOR40041600/image012.png aj! Po /Dokumente/Bundesnormen/NOR40041600/image013.png asi, prosim! |
+| Polu /Dokumente/Bundesnormen/NOR40172731/image012.png aj! Po /Dokumente/Bundesnormen/NOR40172731/image013.png asi, prosim! |
 | Povej! |
 | Vsi skupaj! Delajte v skupinah! |
 | Po dva, tri ... |
 | Allgemeine Anweisungen zur Klassenordnung verstehen und darauf reagieren |
 | Odpri duri (vrata)! Zapri duri (vrata)! Zapri okno! Odpri okno! |
-| Ugasni lu /Dokumente/Bundesnormen/NOR40041600/image013.png ! Prizgi lu /Dokumente/Bundesnormen/NOR40041600/image013.png ! |
+| Ugasni lu /Dokumente/Bundesnormen/NOR40172731/image013.png ! Prizgi lu /Dokumente/Bundesnormen/NOR40172731/image013.png ! |
 | Razdeli zvezke! Poberi liste! |
-| Daj odpadke v ko /Dokumente/Bundesnormen/NOR40041600/image012.png ! Daj stol na mizo! Umij si roke! Zbri /Dokumente/Bundesnormen/NOR40041600/image012.png i tablo! |
-| Fragen verstehen | Kdo manjka? Kdo nima doma /Dokumente/Bundesnormen/NOR40041600/image013.png e naloge? Kdo zna? Kdo ne ve? Ste razumeli?/Kdo /Dokumente/Bundesnormen/NOR40041600/image012.png e ni gotov? Kdo si upa? Kdo ho /Dokumente/Bundesnormen/NOR40041600/image013.png e ...? Ali si popravil (popravila)? |
+| Daj odpadke v ko /Dokumente/Bundesnormen/NOR40172731/image012.png ! Daj stol na mizo! Umij si roke! Zbri /Dokumente/Bundesnormen/NOR40172731/image012.png i tablo! |
+| Fragen verstehen | Kdo manjka? Kdo nima doma /Dokumente/Bundesnormen/NOR40172731/image013.png e naloge? Kdo zna? Kdo ne ve? Ste razumeli?/Kdo /Dokumente/Bundesnormen/NOR40172731/image012.png e ni gotov? Kdo si upa? Kdo ho /Dokumente/Bundesnormen/NOR40172731/image013.png e ...? Ali si popravil (popravila)? |
 Wortschatz:
 Die Unterrichtsarbeit hat sich an einem Grundwortschatz zu orientieren, der nach den Kriterien der Themenbezogenheit, des leicht Erlernbaren sowie unter Berücksichtigung des für den Aufbau mündlicher Kommunikationsfähigkeit notwendigen Zeitaufwandes festzulegen ist. Die Erweiterung des Wortschatzes erfolgt im zweisprachigen Unterricht bzw. Slowenischunterricht.
 Sprachbetrachtung:
@@ -1145,24 +1180,24 @@ Die unrichtige Artikulation von Phonemen kann zur Störung der Verständigung f�
 lang: kurz;
 eng: breit (immer lang)
 zB brát: bràt; péti: p
-/Dokumente/Bundesnormen/NOR40041600/image016.png
+/Dokumente/Bundesnormen/NOR40172731/image016.png
 ti
 - – bei Konsonanten:
 stimmlos: stimmhaft
 zB polje: bolje; tam: dam; kos: gos; kosa: koza;
-/Dokumente/Bundesnormen/NOR40041600/image017.png
+/Dokumente/Bundesnormen/NOR40172731/image017.png
 apa:
-/Dokumente/Bundesnormen/NOR40041600/image018.png
+/Dokumente/Bundesnormen/NOR40172731/image018.png
 aba
 Besondere Beachtung ist folgenden Lauten zu schenken:
 z: stimmhaftes /s/, wie im Deutschen „Sonne”, „Rose”, oder engl. „zero”
-/Dokumente/Bundesnormen/NOR40041600/image018.png
+/Dokumente/Bundesnormen/NOR40172731/image018.png
 : stimmhaftes /sch/, wie in „Genie”
 s: stimmloses /s/, wie in „Gast”
-/Dokumente/Bundesnormen/NOR40041600/image017.png
+/Dokumente/Bundesnormen/NOR40172731/image017.png
 : stimmloses /sch/, wie in „Schüssel”
 c: wie /z/, vgl. „zehn”
-/Dokumente/Bundesnormen/NOR40041600/image010.png
+/Dokumente/Bundesnormen/NOR40172731/image010.png
 : wie in „tschechisch”
 Zu beachten ist, daß die Schüler im Lehrplanteil „Elementarer Spracherwerb” vor allem durch Nachsprechen lernen sollen. Der Lehrer spricht im normalen Sprechtempo vor, die Schüler hören zu, beobachten die Mundstellung des Lehrers und sprechen nach. Eine gute Möglichkeit, Ausspracheschulung attraktiv zu gestalten, ergibt sich durch die Verwendung von kurzen Reimen, die eine größere Anzahl der zu übenden Laute enthalten. Auch das Zusammenstellen von Reimpaaren oder das Erfinden von Klangbildern bereitet den Schülern viel Spaß. Ergänzend dazu sind Rollenspiele (zB mit Handpuppen) zur Schulung der Sprachmelodie (Fragen, Verwunderung, Begeisterung usw.) nützlich; gleichzeitig werden die Schüler dadurch auf Kommunikationssituationen vorbereitet.
 Lesen und Schreiben:
@@ -1189,7 +1224,7 @@ Anlage 1 zur Verordnung über die Lehrpläne der Hauptschulen, BGBl. II Nr. 134/
 Für die Freigegenstände und unverbindlichen Übungen gelten die Bestimmungen des jeweiligen Lehrplanes der Volksschule, neunter Teil, mit der Maßgabe, dass dieser Unterricht gemäß dem Minderheiten-Schulgesetz für Kärnten in annähernd gleichem Ausmaß in deutscher und slowenischer Sprache zu erteilen ist. Für die unverbindliche Übung “Lebende Fremdsprache” gelten die Bestimmungen des achten Teils des jeweiligen Lehrplans der Volksschule. Für den Freigegenstand “Lebende Fremdsprache” in der Volksschuloberstufe gelten die Bestimmungen für den gleichen Pflichtgegenstand.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40164385","since":"2014-08-01","amended_by":"BGBl. II Nr. 190/2014"} -->
+<!-- {"label":"Anl. 2","id":"NOR40172788","since":"2015-09-01","amended_by":"BGBl. II Nr. 174/2015"} -->
 
 **Anlage 2**
 **LEHRPLAN DER VOLKSSCHULEN (VOLKSSCHULKLASSEN) MIT KROATISCHER ODER MIT KROATISCHER UND DEUTSCHER UNTERRICHTSSPRACHE**
@@ -1217,7 +1252,7 @@ Zum Beobachten, Erkunden und Klären von Sachverhalten kommt den unmittelbaren B
 Im Hinblick auf die Aufgaben der Vorschulstufe ist der enge Kontakt zwischen Lehrer und Eltern besonders wichtig. Hiebei hat der Lehrer die Eltern insbesondere über Maßnahmen zu beraten, die die Gesamtentwicklung des Kindes fördern, sodaß die Schulfreie im vollen Ausmaß erreicht werden kann. Diese Zusammenarbeit wird in besonderem Maße gefördert, wenn die Eltern auch an der Gestaltung schulischer Aktivitäten mitwirken.
 Für die individuelle Förderung der Kinder in der Vorschulstufe ist auch die Kooperation der Lehrer mit anderen Einrichtungen erforderlich. Besonders wichtig ist die Kontaktnahme mit dem Kindergarten und der ersten Schulstufe der Grundschule. Wertvolle Hilfestellung kann durch den schulpsychologischen Dienst, den Schularzt und gegebenenfalls durch den Sprachheillehrer erfolgen.
 **7. Betreuungsplan für ganztägige Schulformen**
-Abschnitt II Z 12 (schulautonome Lehrplanbestimmungen) letzter Absatz und Z 13 (Betreuungsplan für ganztägige Schulformen) finden mit der Maßgabe Anwendung, daß sich die gegenstandsbezogene Lernzeit im Sinne eines zeitgemäßen Vorschulunterrichtes primär auf verbindliche Übungen bezieht.
+Abschnitt II Z 13 (Betreuungsplan für ganztägige Schulformen) findet Anwendung.
 **II. ALLGEMEINE BESTIMMUNGEN FÜR DIE GRUNDSCHULE (MIT AUSNAHME DER VORSCHULSTUFE)**
 **1. Art und Gliederung des Lehrplanes**
 Der Lehrplan der Grundschule mit kroatischer bzw. mit kroatischer und deutscher Unterrichtssprache ist ein Lehrplan mit Rahmencharakter. Dieser äußert sich in der allgemeinen Festlegung des Bildungsziels, der Bildungs- und Lehraufgaben und des Lehrstoffs für die einzelnen Unterrichtsgegenstände sowie der fächerübergreifenden Lernbereiche. Der Lehrplan bildet die Grundlage für die eigenverantwortliche Planung und Durchführung des Unterrichts durch den Lehrer.
@@ -1311,9 +1346,8 @@ Sofern durch die schulautonomen Lehrplanbestimmungen ein höheres Stundenausmaß
 - 2. Allgemeinbildung schließt eine zu frühe, einengende Ausrichtung an möglichen Schul- und Berufslaufbahnen durch spezielle Vorbereitungs- und Qualifikationsangebote aus. Dies steht nicht im Widerspruch zum Bedarf nach erweiterten und intensivierten Angeboten zur Berufsorientierung und Schullaufbahnberatung.
 - 3. Auf die Bildungsaufgabe der Volksschule und die Übertrittsmöglichkeiten ist Bedacht zu nehmen.
 - 4. Bei der Erweiterung des Lernangebotes im Rahmen bestehender Unterrichtsgegenstände hat es sich um eine vertiefende, besondere Interessen und Begabungen der Schüler berücksichtigende Erweiterung zu handeln, die nicht Bildungsinhalte anderer Schularten in wesentlichen Bereichen vorwegnehmen darf.
-Durch schulautonome Lehrplanbestimmungen kann das im Betreuungsplan für ganztägige Schulformen (Z 13) festgelegte Ausmaß der gegenstandsbezogenen Lernzeit unter Bedachtnahme auf pädagogische, räumliche und ausstattungsmäßige Gegebenheiten mit zwei oder vier Wochenstunden festgesetzt werden. Bei zwei Wochenstunden gegenstandsbezogener Lernzeit beträgt das Ausmaß der individuellen Lernzeit sechs Wochenstunden; bei vier Wochenstunden gegenstandsbezogener Lernzeit beträgt das Ausmaß der individuellen Lernzeit zwei Wochenstunden.
 **13. Betreuungsplan für ganztägige Schulformen**
-Abschnitt II Z 14 des ersten Teiles der Verordnung über die Lehrpläne der Volksschule und der Sonderschulen, BGBl. Nr. 134/1963, in der jeweils geltenden Fassung findet Anwendung.
+Anlage A zweiter Teil Abschnitt I Z 15 der Verordnung über die Lehrpläne der Volksschule und der Sonderschulen, BGBl. Nr. 134/1963, in der jeweils geltenden Fassung findet Anwendung.
 **ZWEITER TEIL**
 **ALLGEMEINES BILDUNGSZIEL**
 Die Volksschule hat – wie alle österreichischen Schulen – im Sinne des § 2 des Schulorganisationsgesetzes die Aufgabe, an der Entwicklung der Anlagen der Jugend nach sittlichen, religiösen und sozialen Werten sowie nach den Werten des Wahren, Guten und Schönen durch einen ihrer Entwicklungsstufe und ihrem Bildungsweg entsprechenden Unterricht mitzuwirken. Sie hat die Jugend mit dem für das Leben und den künftigen Beruf erforderlichen Wissen und Können auszustatten und zum selbsttätigen Bildungserwerb zu erziehen.
@@ -1363,20 +1397,20 @@ Ausgangspunkte für methodisch-didaktische Überlegungen sind daher einerseits d
 **VIERTER TEIL**
 **GESAMTSTUNDENZAHL UND STUNDENAUSMASS DER PFLICHTGEGENSTÄNDE, DER VERBINDLICHEN ÜBUNGEN, DES FÖRDERUNTERRICHTES UND DER UNVERBINDLICHEN ÜBUNGEN**
 **a) Stundentafel der Vorschulstufe**
-| Verbindliche Übungen/Obavezne vje /Dokumente/Bundesnormen/NOR40164385/image001.png be | Klasse |
+| Verbindliche Übungen/Obavezne vje /Dokumente/Bundesnormen/NOR40172788/image001.png be | Klasse |
 | Religion/Vjeronauk ..................................................... | 2 |
 | Sachbegegnung/Predmetna nastava ............................. | 1,5-2 1) |
 | Verkehrserziehung/Prometni odgoj ............................. | 0,5 |
-| Sprache und Sprechen, Vorbereitung auf Lesen und Schreiben/Jezik i govor, Pripravljanje na /Dokumente/Bundesnormen/NOR40164385/image002.png itanje i pisanje .......................................................................... |
+| Sprache und Sprechen, Vorbereitung auf Lesen und Schreiben/Jezik i govor, Pripravljanje na /Dokumente/Bundesnormen/NOR40172788/image002.png itanje i pisanje .......................................................................... |
 | 3,5 |
-| Mathematische Früherziehung/Rani matemati /Dokumente/Bundesnormen/NOR40164385/image002.png ki |
+| Mathematische Früherziehung/Rani matemati /Dokumente/Bundesnormen/NOR40172788/image002.png ki |
 | odgoj ............................................................................ | 1,5 |
 | Singen und Musizieren/Pjevanje i muziciranje ........... | 1,5 |
-| Rhythmisch-musikalische Erziehung/ Ritmi /Dokumente/Bundesnormen/NOR40164385/image002.png ko-muzi /Dokumente/Bundesnormen/NOR40164385/image002.png ki odgoj ............................................................. |
+| Rhythmisch-musikalische Erziehung/ Ritmi /Dokumente/Bundesnormen/NOR40172788/image002.png ko-muzi /Dokumente/Bundesnormen/NOR40172788/image002.png ki odgoj ............................................................. |
 | 1-1,5 1) |
 | Bildnerisches Gestalten/Likovno oblikovanje ............ | 1 |
-| Werkerziehung/Ru /Dokumente/Bundesnormen/NOR40164385/image002.png ni rad .......................................... | 1 |
-| Leibesübungen/Tjelovjeba .................................... | /Dokumente/Bundesnormen/NOR40164385/image003.png |
+| Werkerziehung/Ru /Dokumente/Bundesnormen/NOR40172788/image002.png ni rad .......................................... | 1 |
+| Leibesübungen/Tjelovjeba .................................... | /Dokumente/Bundesnormen/NOR40172788/image003.png |
 | Spiel/Igranje .......................................................... | 6-7 1) |
 | Gesamtwochenstundenzahl | 20 |
 | Förderunterricht/Dopunska nastava 2) |
@@ -1392,27 +1426,27 @@ _______________
 | 1. | 2. | 3. | 4. | Gesamt |
 | Religion/Vjeronauk ............................................ | 2 | 2 | 2 | 2 |
 | Sachunterricht/Predmetna nastava ..................... | 3 | 3 | 3 | 3 |
-| Deutsch, Lesen, Schreiben/Nim /Dokumente/Bundesnormen/NOR40164385/image004.png ki, /Dokumente/Bundesnormen/NOR40164385/image005.png itanje, pisanje ................................................................ | 5 | 5 | 6 | 6 |
-| Kroatisch, Lesen, Schreiben/Hrvatski, /Dokumente/Bundesnormen/NOR40164385/image005.png itanje, pisanje | 3 | 3 | 3 | 3 |
+| Deutsch, Lesen, Schreiben/Nim /Dokumente/Bundesnormen/NOR40172788/image004.png ki, /Dokumente/Bundesnormen/NOR40172788/image005.png itanje, pisanje ................................................................ | 5 | 5 | 6 | 6 |
+| Kroatisch, Lesen, Schreiben/Hrvatski, /Dokumente/Bundesnormen/NOR40172788/image005.png itanje, pisanje | 3 | 3 | 3 | 3 |
 | Mathematik/Matematika .................................... | 4 | 4 | 4 | 4 |
 | Musikerziehung/Muzicki odgoj ......................... | 1 | 1 | 1 | 1 |
 | Bildnerische Erziehung/ Likovni odgoj ............ | 1 | 1 | 1 | 1 |
-| Technisches Werken/ Tehni /Dokumente/Bundesnormen/NOR40164385/image005.png ki odgoj ... | /Dokumente/Bundesnormen/NOR40164385/image006.png |
-| Textiles Werken/Ru /Dokumente/Bundesnormen/NOR40164385/image005.png ni rad .................... | 1 | 1 | 1 | 1 |
-| Leibesübungen/ Tjelovje /Dokumente/Bundesnormen/NOR40164385/image007.png ba .............. | 2 | 2 | 2 | 2 |
-| Verbindliche Übung/ Obavezna vje /Dokumente/Bundesnormen/NOR40164385/image008.png ba |
+| Technisches Werken/ Tehni /Dokumente/Bundesnormen/NOR40172788/image005.png ki odgoj ... | /Dokumente/Bundesnormen/NOR40172788/image006.png |
+| Textiles Werken/Ru /Dokumente/Bundesnormen/NOR40172788/image005.png ni rad .................... | 1 | 1 | 1 | 1 |
+| Leibesübungen/ Tjelovje /Dokumente/Bundesnormen/NOR40172788/image007.png ba .............. | 2 | 2 | 2 | 2 |
+| Verbindliche Übung/ Obavezna vje /Dokumente/Bundesnormen/NOR40172788/image008.png ba |
 | Verkehrserziehung/ Prometni odgoj ................. | x 2) | x 2) | x 2) | x 2) |
 | Gesamtwochenstundenzahl 1) | 20-23 | 20-23 | 22-25 | 22-25 | 90 |
 | Förderunterricht/ Dopunska nastava 3) |
-| - fächerübergreifend/ za razli /Dokumente/Bundesnormen/NOR40164385/image002.png ne predmete | 1 | 1 | 1 | 1 |
+| - fächerübergreifend/ za razli /Dokumente/Bundesnormen/NOR40172788/image002.png ne predmete | 1 | 1 | 1 | 1 |
 | - Kroatisch/Hrvatski | 1 | 1 | 1 | 1 |
-| Unverbindliche Übungen/ Neobavezne vje /Dokumente/Bundesnormen/NOR40164385/image008.png be |
+| Unverbindliche Übungen/ Neobavezne vje /Dokumente/Bundesnormen/NOR40172788/image008.png be |
 | 1. | Ermächtigung für schulautonome Lehrplanbestimmungen 4): |
 | Chorgesang/ Pjevanje u zboru .................. | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
 | Spielmusik/ Muziciranje ........................... | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
-| Leibesübungen/ Tjelovje /Dokumente/Bundesnormen/NOR40164385/image009.png ba ..................... | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
-| Darstellendes Spiel/ Dramske vje /Dokumente/Bundesnormen/NOR40164385/image009.png be ........ | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
-| Musikalisches Gestalten/ Muzi /Dokumente/Bundesnormen/NOR40164385/image005.png ko oblikovanje ............................................... | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
+| Leibesübungen/ Tjelovje /Dokumente/Bundesnormen/NOR40172788/image009.png ba ..................... | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
+| Darstellendes Spiel/ Dramske vje /Dokumente/Bundesnormen/NOR40172788/image009.png be ........ | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
+| Musikalisches Gestalten/ Muzi /Dokumente/Bundesnormen/NOR40172788/image005.png ko oblikovanje ............................................... | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
 | Bildnerisches Gestalten/ Likovno oblikovanje | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
 | Lebende Fremdsprache/ Tudji jezik ........... | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
 | Interessen- und Begabungsförderung/ Podupiranje zanimanj i razvijanja nadarenosti | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
@@ -1420,9 +1454,9 @@ _______________
 | 2. | Soweit keine schulautonomen Lehrplanbestimmungen bestehen: |
 | Chorgesang/Pjevanje u zboru .................... | 2 | 2 | 2 | 2 |
 | Spielmusik/Muziciranje ............................. | 1 | 1 | 1 | 1 |
-| Leibesübungen/Tjelovje /Dokumente/Bundesnormen/NOR40164385/image009.png ba ....................... | 2 | 2 | 2 | 2 |
-| Darstellendes Spiel/Dramske vje /Dokumente/Bundesnormen/NOR40164385/image009.png be ......... | 1 | 1 | 1 | 1 |
-| Musikalisches Gestalten/Muzi /Dokumente/Bundesnormen/NOR40164385/image005.png ko oblikovanje ................................................ | 2 | 2 | 2 | 2 |
+| Leibesübungen/Tjelovje /Dokumente/Bundesnormen/NOR40172788/image009.png ba ....................... | 2 | 2 | 2 | 2 |
+| Darstellendes Spiel/Dramske vje /Dokumente/Bundesnormen/NOR40172788/image009.png be ......... | 1 | 1 | 1 | 1 |
+| Musikalisches Gestalten/Muzi /Dokumente/Bundesnormen/NOR40172788/image005.png ko oblikovanje ................................................ | 2 | 2 | 2 | 2 |
 | Bildnerisches Gestalten/Likovno oblikovanje | 2 | 2 | 2 | 2 |
 | Lebende Fremdsprache/Tudji jezik ........... | x 5) | x 5) | 1 | 1 |
 | Interessen- und Begabungsförderung/ Podupiranje zanimanj i razvijanja nadarenosti | 2 | 2 | 2 | 2 |
@@ -1476,20 +1510,20 @@ und in der Grundstufe II:
 Der Kroatischunterricht gliedert sich in folgende Teilbereiche:
 - – Sprechen/Govor
 - – Lesen/
-/Dokumente/Bundesnormen/NOR40164385/image010.png
+/Dokumente/Bundesnormen/NOR40172788/image010.png
   itanje
 - – Schreiben/Pisanje
 - – Verfassen von Texten/Sastavljanje tekstov
 - – Rechtschreiben/Pravopis
 - – Sprachbetrachtung/Razmi
-/Dokumente/Bundesnormen/NOR40164385/image011.png
+/Dokumente/Bundesnormen/NOR40172788/image011.png
   ljanje o jeziku.
 Diese Aufgliederung in Teilbereiche verdeutlicht Sachstrukturen und die stoffliche Linienführung des Lehrplans, soll aber keinesfalls einer sinnvollen Vernetzung von Lernbereichen entgegenstehen und ermöglicht daher dem Lehrer einen kindgemäßen und sachgerechten Unterricht. Gleiches gilt für den die Grundleistungen der Kinder sichernden Lehrplanteil „Elementarer Spracherwerb”, der ebenfalls in die oben angeführten Teilbereiche zu integrieren ist.
 Sprechen/Govor:
 Bei Schülern mit Vorkenntnissen in Kroatisch soll die Erhöhung der Bereitschaft zur mündlichen Kommunikation im Vordergrund stehen. Sie sollen bis zum Ende der Grundschule zum sicheren Gebrauch der kroatischen Sprache geführt werden. Daneben beginnt für alle Schüler die systematische Arbeit mit einfachen Übungen im mündlichen Ausdruck.
 Alle Schüler sollen bis zum Ende der Grundschule in der Lage sein, sich in kroatischer Sprache zu verständigen.
 Lesen/
-/Dokumente/Bundesnormen/NOR40164385/image012.png
+/Dokumente/Bundesnormen/NOR40172788/image012.png
 itanje:
 Der Leseunterricht auf der Grundstufe I soll den Schülern die grundlegende Lesefertigkeit vermitteln und damit die Begegnung und Auseinandersetzung mit Texten ermöglichen. Im Leseunterricht auf der Grundstufe II soll der Schwerpunkt auf dem sinnentnehmenden Lesen liegen. Die Lesefertigkeit ist zu erweitern.
 Schreiben/Pisanje:
@@ -1499,7 +1533,7 @@ Auf der Grundstufe I sollen die Schüler im Einklang mit den Inhalten aus dem Te
 Rechtschreiben/Pravopis:
 Das richtige Schreiben soll von Anfang an geübt und das Rechtschreibkönnen kontinuierlich erweitert werden. Auf der Grundstufe II werden die Schüler an den Gebrauch des Wörterbuches gewöhnt.
 Sprachbetrachtung/Razmi
-/Dokumente/Bundesnormen/NOR40164385/image013.png
+/Dokumente/Bundesnormen/NOR40172788/image013.png
 ljanje o jeziku:
 Allmählich wachsende Einsichten in Funktion und Struktur der kroatischen Sprache sind parallel zur deutschen Sprache zu vermitteln und zunehmend begrifflich zu sichern.
 **Lehrstoff:**
@@ -1539,7 +1573,7 @@ Bis zum Ende der 2. Schulstufe sollen auch die Aussprache und das Schreiben der 
 | Texte sinngestaltend sprechen | – | Reimwörter finden; Reime, einfache Gedichte sprechen, memorieren |
 | – | kurze Gedichte frei vortragen |
 Lesen/
-/Dokumente/Bundesnormen/NOR40164385/image012.png
+/Dokumente/Bundesnormen/NOR40172788/image012.png
 itanje
 Die Schüler sollen bis zum Ende der 2. Schulstufe eine möglichst anhaltende Lesemotivation entwickelt haben und kurze Texte geläufig lesen können. Dem sinnerfassenden und sinngestaltenden Lesen ist ebensoviel Aufmerksamkeit zu schenken wie dem Üben der Fertigkeit im fließenden und ausdrucksvollen Lesen.
 Erstlesen (Grundleistungen):
@@ -1547,7 +1581,7 @@ Den nachfolgend genannten Grundleistungen kommt als Voraussetzung für den Erstl
 | Lesemotivation | zur Weckung des Lesewillens und zur Erhaltung der Lesefreude |
 | Sprachförderung | Umfassende und gezielte Maßnahmen zur Sprachentwicklung; wechselseitige Unterstützung von mündlichem Sprachunterricht und Lesenlernen |
 | Sprechmotorik | Artikulierendes Sprechen, Beobachten der Lautbildung (Vokale, Konsonanten, individuelle Fehlerkorrektur, diphtongfreies Sprechen), richtige Satzintonation |
-| Akustische Gliederungs- und Merkfähigkeit | Gehörte Sprache in Wörter gliedern; Wörter von ähnlich klingenden anderen unterscheiden und später wiedererkennen (muka – muka); Einzellaute erkennen, von anderen unterscheiden und später wiedererkennen; stimmhafte und stimmlose Konsonantenpaare (zB p-b, k-g, ...) sowie das z-s; /Dokumente/Bundesnormen/NOR40164385/image014.png - /Dokumente/Bundesnormen/NOR40164385/image015.png ; /Dokumente/Bundesnormen/NOR40164385/image016.png - /Dokumente/Bundesnormen/NOR40164385/image016.png ; d /Dokumente/Bundesnormen/NOR40164385/image014.png -dj; j; nj; l-lj; die Aussprache des h (kruh), des vokalen r (vrt) und des aus dem Konsonanten l abgeleiteten Vokals o am Silben- oder Wortende (zB rekao, ...); einfache Reime erkennen, sich merken, selbst bilden |
+| Akustische Gliederungs- und Merkfähigkeit | Gehörte Sprache in Wörter gliedern; Wörter von ähnlich klingenden anderen unterscheiden und später wiedererkennen (muka – muka); Einzellaute erkennen, von anderen unterscheiden und später wiedererkennen; stimmhafte und stimmlose Konsonantenpaare (zB p-b, k-g, ...) sowie das z-s; /Dokumente/Bundesnormen/NOR40172788/image014.png - /Dokumente/Bundesnormen/NOR40172788/image015.png ; /Dokumente/Bundesnormen/NOR40172788/image016.png - /Dokumente/Bundesnormen/NOR40172788/image016.png ; d /Dokumente/Bundesnormen/NOR40172788/image014.png -dj; j; nj; l-lj; die Aussprache des h (kruh), des vokalen r (vrt) und des aus dem Konsonanten l abgeleiteten Vokals o am Silben- oder Wortende (zB rekao, ...); einfache Reime erkennen, sich merken, selbst bilden |
 | Visuelle Gliederungs- und Merkfähigkeit | Auf Bildern Einzelheiten erkennen und später wiedererkennen; die Gliederung von gedruckten und geschriebenen Texten in Wörter wahrnehmen, einige Wörter von anderen unterscheiden und später wiedererkennen |
 | Symbolcharakter der Schrift und anderer Zeichen | Erfassen, daß Schrift und andere Zeichen (zB Verkehrszeichen) etwas bedeuten und daß man ihre Bedeutung durch „Lesen” finden kann |
 | Grundlegende Begriffe | Wort, Laut, Schrift, Buchstabe links, rechts, oben unten, vorne, hinten und dergleichen |
@@ -1555,7 +1589,7 @@ Erstleseunterricht (Lehrgang):
 Unabhängig von der gewählten Methode und Ausgangsschrift umfaßt der Erstleseunterricht im eigentlichen Sinn der Grundstufe I mehrere Teilschritte, wobei ihre Reihenfolge keine bindende methodische Abfolge ausdrückt.
 | Übungen zum akustischen, sprechmotorischen und visuellen Durchgliedern von Sätzen und Wörtern | Durchgliedern von Sätzen in Wörter Ähnlich klingende Wörter sprechen, vergleichen und unterscheiden Laute und Lautgruppen heraushören und sprechen Gleiche Buchstabengruppen in verschiedenen Wörtern feststellen, von anderen unterscheiden und kennzeichnen Durchgliedern von Wörtern durch Ab- und Aufbauübungen Laute und Buchstaben austauschen und neue Wörter entstehen lassen |
 | Erfassen der Laut-Buchstaben-Zuordnung in ihren verschiedenen Varianten und Qualitäten; Beherrschen der Buchstaben | In vielseitigen Übungen jedem Buchstaben den ihm entsprechenden Buchstaben den ihm entsprechenden (zB Buchstaben suchen, feststellen, benennen, sortieren, unterscheiden) |
-| Kennenlernen der spezifischen Laute und Buchstaben der kroatischen Sprache | z-s, /Dokumente/Bundesnormen/NOR40164385/image016.png - /Dokumente/Bundesnormen/NOR40164385/image016.png , /Dokumente/Bundesnormen/NOR40164385/image014.png - /Dokumente/Bundesnormen/NOR40164385/image015.png , d /Dokumente/Bundesnormen/NOR40164385/image014.png -dj, l-lj, n-nj |
+| Kennenlernen der spezifischen Laute und Buchstaben der kroatischen Sprache | z-s, /Dokumente/Bundesnormen/NOR40172788/image016.png - /Dokumente/Bundesnormen/NOR40172788/image016.png , /Dokumente/Bundesnormen/NOR40172788/image014.png - /Dokumente/Bundesnormen/NOR40172788/image015.png , d /Dokumente/Bundesnormen/NOR40172788/image014.png -dj, l-lj, n-nj |
 | Speichern und Wiedergeben von Wörtern und Buchstabengruppen | Einprägen von ausgewählten Wörtern durch oftmaliges Anbieten ihres Schrift- und Klangbildes und sprechmotorisches Wiedergeben Übungen zum raschen Wiedererkennen von Wörtern und Wortgruppen |
 | Aufbauendes Zusammenlesen | Aufbauendes Zusammenlesen zunächst von bekannten, dann von unbekannten Wörtern, Erfassen ihrer Bedeutung Vielfältige Auf- und Abbauübungen Durch Austauschen, Weglassen und Hinzufügen von Buchstaben bei bekannten und später bei unbekannten Wörtern, die Bedeutung eines Wortes verändern (zB kost-gost-most-radost-dosta) In neuen Wörtern bekannte Elemente erkennen und als Lesehilfe verwenden Sätze mit bekannten und neu gelernten Wörtern bauen und umbauen Erfassen ihrer Bedeutung bzw. ihrer Bedeutungsänderung |
 | Weiterführendes Lesen: |
@@ -1591,7 +1625,7 @@ Bei der Unterrichtsarbeit ist anzustreben, daß die Schüler bis zum Ende der 2.
 | – | daß das erste Wort im Satz und das erste Wort einer Überschrift groß zu schreiben sind |
 | – | Interpunktion | Die Satzschlußzeichen Punkt, Fragezeichen und Rufzeichen in leicht erfaßbaren Beispielen richtig anwenden |
 Sprachbetrachtung/Razmi
-/Dokumente/Bundesnormen/NOR40164385/image013.png
+/Dokumente/Bundesnormen/NOR40172788/image013.png
 ljanje o jeziku
 Bei der Unterrichtsarbeit ist anzustreben, daß die Schüler bis zum Ende der 2. Schulstufe
 - – Interesse am bewußten Umgang mit Sprache entwickeln.
@@ -1629,7 +1663,7 @@ Ebenso sind die in der Schule erworbenen Sprech- und Sprachformen im Gespräch a
 | Ausdrucksvoll und deutlich sprechen | Verschiedene Ausdrucksmöglichkeiten sprachlichen Handelns für bestimmte Situationen erproben (Rollenspiele) Übungen zur Schulung der Artikulation: Wörter und Texte bewußt artikuliert sprechen (Sprechspiele) Erhöhte Anforderungen bei der Schulung der Artikulation (Flüstersprache) Übungen zum sicheren Gebrauch unterschiedlicher Mittel des ausdrucksvollen Sprechens (Lautstärke, Tempo, Pause, Mimik, Gestik) Sicherung der Lautbildung und Übungen zur Lautunterscheidung |
 | Texte nachgestaltend und umgestaltend sprechen | Durch unterschiedliches Sprechen von Texten (fröhlich, weinerlich...) verschiedene Stimmungen ausdrücken |
 Lesen/
-/Dokumente/Bundesnormen/NOR40164385/image012.png
+/Dokumente/Bundesnormen/NOR40172788/image012.png
 itanje
 Bei der Unterrichtsarbeit ist anzustreben, daß die Schüler bis zum Ende der 4. Schulstufe
 - – ihr Lesen zunehmend an persönlichen Interessen orientieren;
@@ -1675,13 +1709,13 @@ Bei der Unterrichtsarbeit ist anzustreben, daß die Schüler bis zum Ende der 4.
 - – gleichartige Formen zusammenstellen, gemeinsame Merkmale beachten;
 - – einfache Regeln formulieren und anwenden;
 - – die Konsonantenangleichung folgender Paare beachten: b-p, d-t, g-k, z-s,
-/Dokumente/Bundesnormen/NOR40164385/image017.png
+/Dokumente/Bundesnormen/NOR40172788/image017.png
   -
-/Dokumente/Bundesnormen/NOR40164385/image018.png
+/Dokumente/Bundesnormen/NOR40172788/image018.png
   , d
-/Dokumente/Bundesnormen/NOR40164385/image017.png
+/Dokumente/Bundesnormen/NOR40172788/image017.png
   -
-/Dokumente/Bundesnormen/NOR40164385/image011.png
+/Dokumente/Bundesnormen/NOR40172788/image011.png
   .
 3. und 4. Schulstufe
 | Ständige Pflege der Rechtschreibhaltung | Die Verantwortung für richtiges Schreiben erhalten und festigen; sich in Zweifelsfällen des Wörterbuches bedienen |
@@ -1690,7 +1724,7 @@ Bei der Unterrichtsarbeit ist anzustreben, daß die Schüler bis zum Ende der 4.
 | – | Großschreibung | Großschreibung von Namenwörtern, des ersten Wortes im Satz und des ersten Wortes einer Überschrift Großschreibung der Anredefürwörter in Briefen |
 | – | Häufungen von aufeinanderfolgenden Konsonantenzeichen | Wörter üben, bei denen eine Häufung von aufeinanderfolgenden Mitlautzeichen auftritt (zB krt, skrbiti) |
 | – | Wörter mit „h” | Wörter mit „h” üben (zB kruh, hvala, suho) |
-| – | Palatale | Wörter mit Palatallauten besonders üben ( /Dokumente/Bundesnormen/NOR40164385/image016.png , /Dokumente/Bundesnormen/NOR40164385/image016.png , /Dokumente/Bundesnormen/NOR40164385/image015.png , /Dokumente/Bundesnormen/NOR40164385/image014.png , lj, nj, ...) |
+| – | Palatale | Wörter mit Palatallauten besonders üben ( /Dokumente/Bundesnormen/NOR40172788/image016.png , /Dokumente/Bundesnormen/NOR40172788/image016.png , /Dokumente/Bundesnormen/NOR40172788/image015.png , /Dokumente/Bundesnormen/NOR40172788/image014.png , lj, nj, ...) |
 | – | Aussprache von s und z | Gegenüberstellung der Schreibung und Aussprache von s und z im Deutschen und Kroatischen (Vase, vaza; Nasen, nosi) |
 | – | Interpunktion | Sichere Anwendung der Satzschlußzeichen Punkt, Fragezeichen und Rufzeichen in einfachen Fällen Einfache Fälle der Beistrichsetzung zB in Aufzählungen Zeichen bei der einfachsten Form der wörtlichen Rede (zB Eva pita: „_____________?”) |
 | Hilfen für das Rechtschreiben | Wörter alphabetisch ordnen, auch nach dem zweiten und dritten Buchstaben Übungen im Gebrauch des Wörterbuches Verwendung des Wörterbuches bei allen schriftlichen Arbeiten, auch bei den Schularbeiten |
@@ -1706,7 +1740,7 @@ Bei der Unterrichtsarbeit ist anzustreben, daß die Schüler bis zum Ende der 4.
 | – | Satzglieder als umstellbare Elemente erkennen | Umstellung erproben und dabei Unterschiede hinsichtlich Bedeutung oder Wirkung angeben („zerschnittene” Sätze) |
 | Die wichtigsten Wortarten kennen: |
 | – | Zeitwörter als Wörter zur Benennung von Tätigkeiten, Vorgängen und Zuständen | ZB Tätigkeiten ausführen und benennen Zu bestimmten Sachbereichen Tätigkeiten finden Hinführen zu den Zeitstufen (Gegenwärtiges, Vergangenes, Zukünftiges) in möglichst natürlichen Situationen |
-| – | Namenwörter als Wörter zur Benennung von Menschen, Tieren, Pflanzen, Dingen, Gedanken und Vorstellungen | Wortreihen aus verschiedenen Sachbereichen zusammenstellen (Benennung von Tieren, Pflanzen und Dingen) Abstraktes mit Namenwörtern bezeichnen, zB radost, strah, sri /Dokumente/Bundesnormen/NOR40164385/image016.png a Namenwörter nach Einzahl und Mehrzahl unterscheiden und ordnen Namenwörter in die Mehrzahl setzen Namenwörter in die Einzahl setzen Namenwörter nach dem Geschlecht ordnen Zusammenfassen von Personen, Speisen, Pflanzen, Tieren und Gegenständen durch Sammelnamen Zu einem Wortstamm gehörende Wörter sammeln, ihre Bedeutung besprechen |
+| – | Namenwörter als Wörter zur Benennung von Menschen, Tieren, Pflanzen, Dingen, Gedanken und Vorstellungen | Wortreihen aus verschiedenen Sachbereichen zusammenstellen (Benennung von Tieren, Pflanzen und Dingen) Abstraktes mit Namenwörtern bezeichnen, zB radost, strah, sri /Dokumente/Bundesnormen/NOR40172788/image016.png a Namenwörter nach Einzahl und Mehrzahl unterscheiden und ordnen Namenwörter in die Mehrzahl setzen Namenwörter in die Einzahl setzen Namenwörter nach dem Geschlecht ordnen Zusammenfassen von Personen, Speisen, Pflanzen, Tieren und Gegenständen durch Sammelnamen Zu einem Wortstamm gehörende Wörter sammeln, ihre Bedeutung besprechen |
 | – | Eigenschaftswörter zur Kennzeichnung von Eigenschaften | Eigenschaftswörter als Mittel zur genaueren Beschreibung von Eigenschaften von Lebewesen und Dingen Zu Namenwörtern inhaltlich passende Eigenschaftswörter suchen |
 **4. Schulstufe**
 | Einsichten in Funktion und Bau von Sätzen gewinnen: |
@@ -1721,7 +1755,7 @@ Bei der Unterrichtsarbeit ist anzustreben, daß die Schüler bis zum Ende der 4.
 | Einblick in Wortbildung und Wortbedeutung: |
 | – | Vor- und Nachsilben | Neue Wörter durch Nachsilben bzw. Vorsilben bilden |
 | – | Wortfamilien | Zu einem Wortstamm gehörende Wörter sammeln und nach schon bekannten Wortarten ordnen |
-| – | Wortfelder | Allenfalls sinnverwandte Wörter sammeln (zB hoditi, bi /Dokumente/Bundesnormen/NOR40164385/image014.png ati, pa /Dokumente/Bundesnormen/NOR40164385/image019.png iti se, ...) |
+| – | Wortfelder | Allenfalls sinnverwandte Wörter sammeln (zB hoditi, bi /Dokumente/Bundesnormen/NOR40172788/image014.png ati, pa /Dokumente/Bundesnormen/NOR40172788/image019.png iti se, ...) |
 **Elementarer Spracherwerb**
 Für jene Schüler, die mit geringen Kenntnissen der kroatischen Sprache in die Volksschule mit kroatischer oder mit kroatischer und deutscher Unterrichtssprache eintreten, sind zunächst folgende Grundleistungen zu sichern.
 Im Sinne des elementaren Spracherwerbs sind
@@ -1751,25 +1785,25 @@ Ausgehend von Unterrichtssituationen und einfachen Alltagssituationen, die sich 
 Hörverstehen und Sprechfertigkeit müssen sich vorerst am Unterrichtsgeschehen orientieren (Anweisungen, Anleitungen, Fragen zum Unterricht usw.). In weiterer Folge können sie im Rahmen der im Lehrplan vorgesehenen Erfahrungs- und Lernbereiche realisiert werden: Unterricht, Klassenzimmer, Schulsachen; Familie und Freunde, Alltag zu Hause, Feste; Einkaufen; Arbeit und Freizeit; Essen und Trinken; Kleidung; Zeit; Wetter; Reisen; Tiere uä.
 | Mündliches Sprachhandeln: |
 | Kontakteaufnehmen | Grüßen |
-| Dobro jutro! Dobar dan! Dobar ve /Dokumente/Bundesnormen/NOR40164385/image016.png er! |
-| Hvaljen budi Jezu /Dokumente/Bundesnormen/NOR40164385/image015.png Kristu /Dokumente/Bundesnormen/NOR40164385/image015.png ! |
+| Dobro jutro! Dobar dan! Dobar ve /Dokumente/Bundesnormen/NOR40172788/image016.png er! |
+| Hvaljen budi Jezu /Dokumente/Bundesnormen/NOR40172788/image015.png Kristu /Dokumente/Bundesnormen/NOR40172788/image015.png ! |
 | Sich verabschieden |
-| Zbogom! Dovidjenja! Laku no /Dokumente/Bundesnormen/NOR40164385/image020.png ! |
+| Zbogom! Dovidjenja! Laku no /Dokumente/Bundesnormen/NOR40172788/image020.png ! |
 | Zdravo! Zdravi bili! |
 | Sich vorstellen |
 | Ja sam, ... Zovem se, ... Ja se zovem ... |
 | Ja stanujem ... Ja sam ... ljet star(a) |
-| Ja sam di /Dokumente/Bundesnormen/NOR40164385/image016.png ak ( /Dokumente/Bundesnormen/NOR40164385/image015.png kolar), Ja sam divi /Dokumente/Bundesnormen/NOR40164385/image016.png ica ( /Dokumente/Bundesnormen/NOR40164385/image015.png kolarica) |
+| Ja sam di /Dokumente/Bundesnormen/NOR40172788/image016.png ak ( /Dokumente/Bundesnormen/NOR40172788/image015.png kolar), Ja sam divi /Dokumente/Bundesnormen/NOR40172788/image016.png ica ( /Dokumente/Bundesnormen/NOR40172788/image015.png kolarica) |
 | Andere vorstellen |
 | To je ... Ovo je ... |
 | Einladen |
-| More /Dokumente/Bundesnormen/NOR40164385/image015.png dojti ...? Da, rado. Ne, ne morem. |
+| More /Dokumente/Bundesnormen/NOR40172788/image015.png dojti ...? Da, rado. Ne, ne morem. |
 | Befinden erfragen |
-| Kako Ti (Vam) ide? Kako si? Kako se ima /Dokumente/Bundesnormen/NOR40164385/image015.png ? |
+| Kako Ti (Vam) ide? Kako si? Kako se ima /Dokumente/Bundesnormen/NOR40172788/image015.png ? |
 | Über ein Befinden Auskunft geben |
-| Dobro! /Dokumente/Bundesnormen/NOR40164385/image021.png emerno! |
+| Dobro! /Dokumente/Bundesnormen/NOR40172788/image021.png emerno! |
 | Jemanden ansprechen |
-| Prosim, more /Dokumente/Bundesnormen/NOR40164385/image015.png (morete) mi pomo /Dokumente/Bundesnormen/NOR40164385/image020.png ? |
+| Prosim, more /Dokumente/Bundesnormen/NOR40172788/image015.png (morete) mi pomo /Dokumente/Bundesnormen/NOR40172788/image020.png ? |
 | Kamo pelja ova cesta? |
 | Kade je ...? |
 | Sich entschuldigen |
@@ -1777,18 +1811,18 @@ Hörverstehen und Sprechfertigkeit müssen sich vorerst am Unterrichtsgeschehen 
 | Handlungen anbahnen bzw. veranlassen | Um Hilfe bitten |
 | Prosim, pomozi(te) mi! |
 | Hilfe anbieten |
-| Kako Ti (Vam) morem pomo /Dokumente/Bundesnormen/NOR40164385/image020.png ? |
+| Kako Ti (Vam) morem pomo /Dokumente/Bundesnormen/NOR40172788/image020.png ? |
 | Jemanden ersuchen, etwas zu tun |
 | Prosim, daj mi ... |
-| Poka /Dokumente/Bundesnormen/NOR40164385/image014.png i(te) mi ... |
+| Poka /Dokumente/Bundesnormen/NOR40172788/image014.png i(te) mi ... |
 | Prosim(te), donesi(te) mi ... |
 | Posudi(te) mi ... |
 | Informationen einholen und geben | Identifizieren eines bestimmten Gegenstandes |
-| Je ovo tvoje ...? /Dokumente/Bundesnormen/NOR40164385/image021.png a ( /Dokumente/Bundesnormen/NOR40164385/image022.png to) je ovo? |
-| /Dokumente/Bundesnormen/NOR40164385/image021.png iji ( /Dokumente/Bundesnormen/NOR40164385/image021.png ija, /Dokumente/Bundesnormen/NOR40164385/image021.png ije) je ovo ...? |
+| Je ovo tvoje ...? /Dokumente/Bundesnormen/NOR40172788/image021.png a ( /Dokumente/Bundesnormen/NOR40172788/image022.png to) je ovo? |
+| /Dokumente/Bundesnormen/NOR40172788/image021.png iji ( /Dokumente/Bundesnormen/NOR40172788/image021.png ija, /Dokumente/Bundesnormen/NOR40172788/image021.png ije) je ovo ...? |
 | Bedeutung, Schreibweise und Aussprache eines |
 | kroatischen Wortes erfragen |
-| Kako je to po hrvatsku? Kako se to pi /Dokumente/Bundesnormen/NOR40164385/image015.png e? |
+| Kako je to po hrvatsku? Kako se to pi /Dokumente/Bundesnormen/NOR40172788/image015.png e? |
 | Je ovako dobro? |
 | Angaben über sich und andere machen |
 | Ja sam ... Star(a) sam ... ljet |
@@ -1796,27 +1830,27 @@ Hörverstehen und Sprechfertigkeit müssen sich vorerst am Unterrichtsgeschehen 
 | Imam ... |
 | Angaben über Alter, Namen usw. vom Partner oder über eine dritte Person erfragen |
 | Gdo/Ki si? Gdo/Ki je to? |
-| Gdje/Kade djela /Dokumente/Bundesnormen/NOR40164385/image015.png ? |
-| Ima /Dokumente/Bundesnormen/NOR40164385/image015.png brata (sestru)? Kako star(a) si? |
-| /Dokumente/Bundesnormen/NOR40164385/image021.png a ( /Dokumente/Bundesnormen/NOR40164385/image022.png to) se rado igra /Dokumente/Bundesnormen/NOR40164385/image015.png ? |
+| Gdje/Kade djela /Dokumente/Bundesnormen/NOR40172788/image015.png ? |
+| Ima /Dokumente/Bundesnormen/NOR40172788/image015.png brata (sestru)? Kako star(a) si? |
+| /Dokumente/Bundesnormen/NOR40172788/image021.png a ( /Dokumente/Bundesnormen/NOR40172788/image022.png to) se rado igra /Dokumente/Bundesnormen/NOR40172788/image015.png ? |
 | Sagen, daß man etwas nicht weiß |
 | Neznam! |
 | Auskünfte über Lieblingstiere, Spielsachen, Kleidungsstücke usw. geben bzw. erfragen Fragen bzw. feststellen, wo sich etwas befindet |
 | u, na, za, pred, uz, blizu ... |
 | Zeitangaben erfragen und Zeitangaben machen |
 | Koliko uri je? Kada ...? |
-| jutro, otpodne, napodne, dopodne, nave /Dokumente/Bundesnormen/NOR40164385/image016.png er |
+| jutro, otpodne, napodne, dopodne, nave /Dokumente/Bundesnormen/NOR40172788/image016.png er |
 | Angaben über Tätigkeiten erfragen bzw. machen |
-| /Dokumente/Bundesnormen/NOR40164385/image021.png a ( /Dokumente/Bundesnormen/NOR40164385/image022.png to) djela /Dokumente/Bundesnormen/NOR40164385/image015.png ? Pi /Dokumente/Bundesnormen/NOR40164385/image015.png em. |
+| /Dokumente/Bundesnormen/NOR40172788/image021.png a ( /Dokumente/Bundesnormen/NOR40172788/image022.png to) djela /Dokumente/Bundesnormen/NOR40172788/image015.png ? Pi /Dokumente/Bundesnormen/NOR40172788/image015.png em. |
 | Fragen nach dem Preis |
 | Koliko stoji? |
 | Sagen, daß man etwas nicht versteht/um Wiederholung ersuchen |
-| Ne razumim! Prosim, reci(te) jo /Dokumente/Bundesnormen/NOR40164385/image015.png jedno /Dokumente/Bundesnormen/NOR40164385/image016.png ! |
+| Ne razumim! Prosim, reci(te) jo /Dokumente/Bundesnormen/NOR40172788/image015.png jedno /Dokumente/Bundesnormen/NOR40172788/image016.png ! |
 | Stellungnahmen abgeben | Zustimmung bzw. Ablehnung äußern |
 | Dobro! To nije dobro! |
 | Da, prosim! Ne, hvala! |
 | Etwas verneinen |
-| Nimam! Ne /Dokumente/Bundesnormen/NOR40164385/image020.png u! Ne morem! |
+| Nimam! Ne /Dokumente/Bundesnormen/NOR40172788/image020.png u! Ne morem! |
 | Um Erlaubnis bitten und darauf reagieren |
 | Smim ...? |
 | Anerkennungen äußern |
@@ -1824,32 +1858,32 @@ Hörverstehen und Sprechfertigkeit müssen sich vorerst am Unterrichtsgeschehen 
 | Wünsche und Gefühle ausdrücken bzw. erfragen | Gefallen und Mißfallen äußern |
 | Rado imam ... Vidi mi se ... Nimam rado |
 | Wünsche äußern und danach fragen |
-| /Dokumente/Bundesnormen/NOR40164385/image023.png eljim ... Ne vidi mi se ... Prosim ... |
-| /Dokumente/Bundesnormen/NOR40164385/image023.png ivio, /Dokumente/Bundesnormen/NOR40164385/image023.png ivila, /Dokumente/Bundesnormen/NOR40164385/image023.png ivili! |
-| Sri /Dokumente/Bundesnormen/NOR40164385/image020.png an put! Na zdravlje! /Dokumente/Bundesnormen/NOR40164385/image021.png estitam! |
-| Sve dobro! Dobro ra /Dokumente/Bundesnormen/NOR40164385/image016.png enje! |
+| /Dokumente/Bundesnormen/NOR40172788/image023.png eljim ... Ne vidi mi se ... Prosim ... |
+| /Dokumente/Bundesnormen/NOR40172788/image023.png ivio, /Dokumente/Bundesnormen/NOR40172788/image023.png ivila, /Dokumente/Bundesnormen/NOR40172788/image023.png ivili! |
+| Sri /Dokumente/Bundesnormen/NOR40172788/image020.png an put! Na zdravlje! /Dokumente/Bundesnormen/NOR40172788/image021.png estitam! |
+| Sve dobro! Dobro ra /Dokumente/Bundesnormen/NOR40172788/image016.png enje! |
 | Bog Vam blagoslovi! |
 | Sich bedanken |
 | Hvala! Bog plati! |
 | Mitleid, Bedauern ausdrücken |
-| /Dokumente/Bundesnormen/NOR40164385/image023.png ao mi je! Moje su /Dokumente/Bundesnormen/NOR40164385/image014.png alovanje! |
+| /Dokumente/Bundesnormen/NOR40172788/image023.png ao mi je! Moje su /Dokumente/Bundesnormen/NOR40172788/image014.png alovanje! |
 | Äußerungen anderer verstehen: |
 | Anweisungen verstehen | Anweisungen für Tätigkeiten am eigenen Platz verstehen und darauf reagieren |
 | Stani(te) se! Sjedi(te) se! |
-| Zami(te) knjigu! Poka /Dokumente/Bundesnormen/NOR40164385/image014.png i(te)! Slu /Dokumente/Bundesnormen/NOR40164385/image015.png aj(te)! |
+| Zami(te) knjigu! Poka /Dokumente/Bundesnormen/NOR40172788/image014.png i(te)! Slu /Dokumente/Bundesnormen/NOR40172788/image015.png aj(te)! |
 | Pozdravi(te)! Ponovi(te)! |
 | Allgemeine Anweisungen für den Arbeitsrahmen sowie Ermahnungen verstehen und darauf reagieren |
-| Tiho! Govori(te) [ /Dokumente/Bundesnormen/NOR40164385/image021.png itaj(te)] glasnije! |
+| Tiho! Govori(te) [ /Dokumente/Bundesnormen/NOR40172788/image021.png itaj(te)] glasnije! |
 | Digni ruku! Dojdi k tabli! Pomozi! |
-| Pazi! Poslu /Dokumente/Bundesnormen/NOR40164385/image015.png aj! Svi skupa! |
-| Umiri(te) se! Pro /Dokumente/Bundesnormen/NOR40164385/image016.png itaj, /Dokumente/Bundesnormen/NOR40164385/image016.png a si napisao! Izbri /Dokumente/Bundesnormen/NOR40164385/image015.png i plo /Dokumente/Bundesnormen/NOR40164385/image016.png u! Djelaj(te) po dva (svi skupa)! Zatvori(te) knjigu! Otvori(te) knjigu! |
+| Pazi! Poslu /Dokumente/Bundesnormen/NOR40172788/image015.png aj! Svi skupa! |
+| Umiri(te) se! Pro /Dokumente/Bundesnormen/NOR40172788/image016.png itaj, /Dokumente/Bundesnormen/NOR40172788/image016.png a si napisao! Izbri /Dokumente/Bundesnormen/NOR40172788/image015.png i plo /Dokumente/Bundesnormen/NOR40172788/image016.png u! Djelaj(te) po dva (svi skupa)! Zatvori(te) knjigu! Otvori(te) knjigu! |
 | Allgemeine Anweisungen zur Klassenordnung verstehen und darauf reagieren |
 | Otpri(te) vrata! Zapri(te) vrata! |
 | Poberi(te) pisanke! |
 | Razdili(te) pisanke! Ugasi(te) svitlo! |
-| Na /Dokumente/Bundesnormen/NOR40164385/image014.png gi(te) [upali(te)] svitlo! |
-| Fragen verstehen | Gdo/Ki fali! Gdo/Ki zna ...? Gdo/Ki jo /Dokumente/Bundesnormen/NOR40164385/image015.png nije gotov? |
-| Gdo/Ki /Dokumente/Bundesnormen/NOR40164385/image020.png e ...? Si popravio/popravila? |
+| Na /Dokumente/Bundesnormen/NOR40172788/image014.png gi(te) [upali(te)] svitlo! |
+| Fragen verstehen | Gdo/Ki fali! Gdo/Ki zna ...? Gdo/Ki jo /Dokumente/Bundesnormen/NOR40172788/image015.png nije gotov? |
+| Gdo/Ki /Dokumente/Bundesnormen/NOR40172788/image020.png e ...? Si popravio/popravila? |
 Sprachbetrachtung:
 Redemittel werden ganzheitlich erfahren und erlebt. Von einer Vorgabe grammatikalischer Regeln ist abzusehen.
 Wortschatz:
