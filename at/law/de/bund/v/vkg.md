@@ -223,7 +223,7 @@ angetreten werden. In diesem Fall hat der Arbeitnehmer dies dem Arbeitgeber eins
 § 9a. Der Arbeitnehmer kann bei Inanspruchnahme einer Karenz nach §§ 2, 3, 5, 6 oder 9 bis spätestens drei Monate vor Ende der Karenz seinen vorzeitigen Austritt aus dem Arbeitsverhältnis erklären. Dauert die Karenz weniger als drei Monate hat der Arbeitnehmer seinen vorzeitigen Austritt spätestens zwei Monate vor dem Ende der Karenz zu erklären.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40146677","since":"2013-09-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 10","id":"NOR40172064","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Abschnitt 5**
 **Sonderbestimmungen für Bedienstete des öffentlichen Dienstes**
@@ -236,11 +236,11 @@ stehen, gelten die Abweichungen der folgenden Absätze.
 (3) Lehrer können aufgeschobene Karenz nicht in den letzten vier Monaten des Schuljahres in Anspruch nehmen.
 (4) § 2 Abs. 8 ist nicht anzuwenden. Wird der gemeinsame Haushalt des Vaters mit dem Kind aufgehoben, so endet die Karenz nach diesem Bundesgesetz. Der Bedienstete gilt ab diesem Zeitpunkt bis zum Ende der ursprünglich nach diesem Bundesgesetz gewährten Karenz als gegen Entfall der Bezüge im Sinne der dienstrechtlichen Vorschriften beurlaubt. Wenn es der Dienstgeber jedoch begehrt, hat der Bedienstete vorzeitig den Dienst anzutreten.
 (5) § 4 ist mit der Maßgabe anzuwenden, dass der Beamte aufgeschobene Karenz zu dem von ihm gewünschten Zeitpunkt in Anspruch nehmen kann.
-(6) § 4 Abs. 3 zweiter bis letzter Satz und Abs. 4 zweiter Satz ist auf Bundesbeamte, Landeslehrer (§ 1 LDG 1984), Land- und forstwirtschaftliche Landeslehrer (§ 1 LLDG 1985), Klassenlehrer, Richteramtsanwärter und Richter nicht anzuwenden.
+(6) § 4 Abs. 3 zweiter bis letzter Satz und Abs. 4 zweiter Satz ist auf Bundesbeamte, Landeslehrer (§ 1 Abs. 1 LDG 1984), Land- und forstwirtschaftliche Landeslehrer (§ 1 Abs. 1 LLDG 1985), Klassenlehrer, Richteramtsanwärter und Richter nicht anzuwenden.
 (7) Statt § 7 Abs. 3 sind die §§ 20 bis 22 MSchG anzuwenden.
 (8) § 7b Abs. 2 ist auf Lehrer, die eine im § 8 Abs. 1 BDG 1979, BGBl. Nr. 333, im § 55 Abs. 4 oder 5 LDG 1984, BGBl. Nr. 302, oder im § 56 LLDG 1985, BGBl. Nr. 296, angeführte Leitungsfunktion ausüben oder mit einer Schulaufsichtsfunktion betraut sind, und auf Beamte des Schulaufsichtsdienstes nicht anzuwenden.
 (9) Eine Beschäftigung im Sinne des § 7b Abs. 3 bedarf der Genehmigung durch die Dienstbehörde (Personalstelle). § 56 Abs. 4 BDG 1979 ist anzuwenden.
-(10) § 8 Abs. 1 ist auf Bundesbeamte, Landeslehrer (§ 1 LDG 1984), Land- und forstwirtschaftliche Landeslehrer (§ 1 LLDG 1985) und Klassenlehrer mit der Maßgabe anzuwenden, dass diese Beamten einen Anspruch auf Teilzeitbeschäftigung längstens bis zum Ablauf des siebenten Lebensjahres oder einem späteren Schuleintritt des Kindes haben. Die Bestimmungen des § 8 Abs. 1 betreffend Ausmaß und Lage der Teilzeitbeschäftigung und § 8b Abs. 5 und 6 sind mit folgenden Abweichungen anzuwenden:
+(10) § 8 Abs. 1 ist auf Bundesbeamte, Landeslehrer (§ 1 Abs. 1 LDG 1984), Land- und forstwirtschaftliche Landeslehrer (§ 1 Abs. 1 LLDG 1985) und Klassenlehrer mit der Maßgabe anzuwenden, dass diese Beamten einen Anspruch auf Teilzeitbeschäftigung längstens bis zum Ablauf des siebenten Lebensjahres oder einem späteren Schuleintritt des Kindes haben. Die Bestimmungen des § 8 Abs. 1 betreffend Ausmaß und Lage der Teilzeitbeschäftigung und § 8b Abs. 5 und 6 sind mit folgenden Abweichungen anzuwenden:
 - 1. Eine Teilzeitbeschäftigung ist im Ausmaß einer Herabsetzung
   - a) bis auf die Hälfte der für eine Vollbeschäftigung vorgesehenen Wochendienstzeit (Lehrverpflichtung bzw. Jahresnorm) oder
   - b) unter die Hälfte der für eine Vollbeschäftigung vorgesehenen Wochendienstzeit (Lehrverpflichtung bzw. Jahresnorm) für die beantragte Dauer, während der der Vater Anspruch auf Kinderbetreuungsgeld hat,
