@@ -954,7 +954,7 @@ zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwi
 (7) Die Inanspruchnahme eines Frühkarenzurlaubs durch eine Person für dasselbe Kind (dieselben Kinder) ist nur einmal zulässig.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40168533","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
+<!-- {"label":"§ 30","id":"NOR40179068","since":"2015-09-01","amended_by":"BGBl. I Nr. 164/2015"} -->
 
 **Enden des Dienstverhältnisses**
 § 30. (1) Das Dienstverhältnis des Vertragsbediensteten endet
@@ -1159,7 +1159,7 @@ so gilt das Dienstverhältnis mit dem Zeitpunkt des Eintritts der Rechtskraft de
 § 36e. Die Begründung eines unentgeltlichen Ausbildungs- oder Beschäftigungsverhältnisses zum Bund ist unzulässig.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40185712","since":"2015-02-12","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 37","id":"NOR40185888","since":"2015-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **ABSCHNITT II**
 **Sonderbestimmungen für Vertragsbedienstete im Lehramt**
@@ -1174,27 +1174,49 @@ Wenn die Vertragslehrperson bis zum Tag der Wirksamkeit der Überstellung die Ü
 (4) Die §§ 47a bis 50 (Dienstzeit) des BDG 1979 sind auf Vertragslehrer nicht anzuwenden.
 
 ## § 37a
-<!-- {"label":"§ 37a","id":"NOR40089034","since":"2007-10-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 37a","id":"NOR40160591","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
 
-**Ausschreibung und Besetzung freier Planstellen für Vertragslehrer**
-§ 37a. (1) Der Besetzung einer freien Planstelle (einschließlich Leiterstellen) eines Vertragslehrers des Entlohnungsschemas I L oder II L hat ein Ausschreibungs- und Bewerbungsverfahren voranzugehen. Auf dieses Verfahren sind die §§ 203 bis 203l und 207 bis 207m BDG 1979 nach Maßgabe der folgenden Absätze sinngemäß anzuwenden.
-(2) Ist eine Planstelle unvorhergesehen frei geworden und ist sie so rasch zu besetzen, daß zuvor ein Ausschreibungs- und Bewerbungsverfahren nicht mehr durchführbar ist, kann sie bis zum Ende des laufenden Unterrichtsjahres auch ohne Durchführung eines solchen Verfahrens mit einem Vertragslehrer besetzt werden. Dabei sind Personen nach sinngemäßer Anwendung der Kriterien der §§ 203h bis 203l BDG 1979 heranzuziehen.
-(3) Nach Abs. 2 aufgenommene Vertragslehrer dürfen jedoch über das Ende des laufenden Unterrichtsjahres hinaus nur auf Grund des Ergebnisses eines Ausschreibungs- und Bewerbungsverfahrens gemäß Abs. 1 verwendet werden.
-(4) Bewerben sich um eine ausgeschriebene Planstelle ausschließlich Personen, die die vorgeschriebenen Einreihungsvoraussetzungen nicht aufweisen, dürfen auch solche Personen als Vertragslehrer aufgenommen werden, wenn sie die Erfordernisse des Art. X des Bundesgesetzes BGBl. Nr. 350/1982 erfüllen. Unter mehreren solcher Personen sind zur Aufnahme heranzuziehen:
-- 1. zunächst jene mit einer mindestens zweijährigen erfolgreichen Verwendung als Lehrer,
-- 2. sodann jene, die die höchst- und bestmögliche einschlägige Qualifikation für die vorgesehene Verwendung besitzen.
-(5) Abs. 1 bis 4 ist auf Vertragslehrer an Pädagogischen Hochschulen und auf Vertragslehrer im Bereich der Justizanstalten nicht anzuwenden.
+**Ausschreibung freier Planstellen für Vertragsbedienstete im Pädagogischen Dienst**
+§ 37a. (1) Der Besetzung einer freien Planstelle eines Vertragsbediensteten im Pädagogischen Dienst hat ein Ausschreibungs- und Bewerbungsverfahren voranzugehen. Auf dieses Verfahren sind die §§ 203 bis 203l und § 207m BDG 1979 sinngemäß anzuwenden.
+(2) Ist eine Planstelle unvorhergesehen frei geworden und ist sie so rasch zu besetzen, dass zuvor ein Ausschreibungs- und Bewerbungsverfahren nicht mehr durchführbar ist, kann sie bis zum Ende des laufenden Unterrichtsjahres auch ohne Durchführung eines solchen Verfahrens mit einer Vertragslehrperson besetzt werden. Solche Vertragslehrpersonen dürfen jedoch über das Ende des laufenden Unterrichtsjahres hinaus nur aufgrund des Ergebnisses eines Ausschreibungs- und Bewerbungsverfahrens gemäß Abs. 1 verwendet werden.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12116824","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 38","id":"NOR40160592","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+**Zuordnung**
+§ 38. (1) Für Vertragsbedienstete im Pädagogischen Dienst (Vertragslehrpersonen) ist die Entlohnungsgruppe pd vorgesehen.
+(2) Voraussetzung für die Zuordnung zur Entlohnungsgruppe pd ist eine der Verwendung (den Unterrichtsgegenständen/dem Unterrichtsgegenstand) entsprechende Lehrbefähigung. Diese ist nachzuweisen durch:
+- 1. den Erwerb eines Bachelorgrades nach Abschluss eines Lehramtsstudiums im Ausmaß von mindestens 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 HG oder § 87 Abs. 1 des Universitätsgesetzes 2002 – UG, BGBl. I Nr. 120, und
+- 2. den Erwerb eines auf diesen Bachelorgrad aufbauenden Masterstudiums im Ausmaß von mindestens 60 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 HG oder § 87 Abs. 1 UG,
+- 3. sowie bei einer Verwendung als Praxislehrperson an einer Pädagogischen Hochschule die erforderliche Lehrpraxis.
+(2a) Bei einer Verwendung in Unterrichtsgegenständen der Fachtheorie ist die Lehrbefähigung nachzuweisen durch
+- 1. den Erwerb eines Mastergrades (Diplomgrades) gemäß § 87 Abs. 1 UG nach Abschluss eines polyvalenten kombinierten Bachelor- und Masterstudiums (eines polyvalenten Diplomstudiums), das für pädagogische und außerpädagogische Berufsfelder qualifiziert, im Ausmaß von mindestens 270 ECTS-Anrechnungspunkten und
+- 2. die nach dem Erwerb eines facheinschlägigen Mastergrades (Diplomgrades) zurückzulegende erforderliche Berufspraxis.
+(3) Bei einer Verwendung in Unterrichtsgegenständen der Fachpraxis, in Unterrichtsgegenständen der Fachtheorie, in denen ein Studium im Sinne des Abs. 2a Z 1 nicht angeboten wird, in Unterrichtsgegenständen, in denen eine Lehramtsausbildung im Sinne des Abs. 2 Z 1 nicht angeboten wird, sowie in allgemein bildenden Unterrichtsgegenständen, für die neben dem Lehramtsstudium ein diesem inhaltlich verwandtes Studium angeboten wird, werden die Zuordnungsvoraussetzungen gemäß Abs. 2 (auch) erfüllt durch
+  - 1. a) den Erwerb eines Bachelorgrades nach Abschluss eines der Verwendung entsprechenden Lehramtsstudiums im Ausmaß von mindestens 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 HG oder
+  - b) eine der Verwendung entsprechende abgeschlossene Hochschulbildung gemäß Z 1.12 der Anlage 1 bzw. § 235 BDG 1979 und
+- 2. eine nach dem Erwerb eines Bachelorgrades bzw. Diplomgrades zurückzulegende erforderliche Lehr- oder Berufspraxis sowie
+- 3. eine für die Verwendung erforderliche universitäre oder hochschulische ergänzende Lehramtsausbildung im Ausmaß von mindestens 60 ECTS-Anrechnungspunkten.
+(4) Die Nichterfüllung der Voraussetzungen gemäß Abs. 3 Z 3 steht einer Einreihung in die Entlohnungsgruppe pd nicht entgegen, wenn die Vertragslehrperson sich verpflichtet, die ergänzende Lehramtsausbildung innerhalb von fünf Jahren berufsbegleitend zu absolvieren.
+(5) Bei einer Verwendung in fachpraktischen Unterrichtsgegenständen kann die erforderliche Berufspraxis gemäß Abs. 3 Z 2 auch vor dem Studium zurückgelegt werden und das Erfordernis gemäß Abs. 3 Z 1 lit. a berufsbegleitend absolviert werden.
+(6) Die zuständige Bundesministerin oder der zuständige Bundesminister hat im Einvernehmen mit der Bundeskanzlerin oder dem Bundeskanzler Art und Ausmaß der im Hinblick auf die Anforderungen des Lehrplans erforderlichen Lehr- oder Berufspraxis gemäß Abs. 2 Z 3, Abs. 2a Z 2 und Abs. 3 Z 2 in einem Rahmen von einem Jahr bis zu vier Jahren durch Verordnung festzulegen sowie jene Verwendungen zu bezeichnen, bei denen die ergänzende Lehramtsausbildung gemäß Abs. 3 Z 3 entfallen kann.
+(7) Vertragslehrpersonen, die nach den am 31. August 2015 in Geltung stehenden Bestimmungen die für ihre Verwendung vorgesehenen Einreihungsvoraussetzungen in die Entlohnungsgruppe l 1 oder in die Entlohnungsgruppe l 2a 2 (§ 90d Abs. 2) erfüllen, erfüllen auch die Zuordnungserfordernisse zur Entlohnungsgruppe pd.
+(8) Zuordnungsvoraussetzung für Vertragslehrpersonen für Religion ist ergänzend zu Abs. 2 oder 3 die kirchlich oder religionsgesellschaftlich erklärte Befähigung und Ermächtigung für die Erteilung des entsprechenden Unterrichtes an der betreffenden Schulart nach den hiefür geltenden kirchlichen oder religionsgesellschaftlichen Vorschriften.
+(9) Vertragslehrpersonen an zweisprachigen Schulen oder Klassen sowie an Schulen oder Klassen mit einer anderen als der deutschen Sprache als Unterrichtssprache haben die der Schulart entsprechende Befähigung zur Erteilung des Unterrichtes auch in der betreffenden Unterrichtssprache nachzuweisen, sofern sie in dieser Unterrichtssprache tatsächlich Unterricht zu erteilen haben.
+(10) Die in § 4a BDG 1979 enthaltenen Bestimmungen gelten als Bestimmungen über die Voraussetzungen für die Zuordnung.
+(11) Solange geeignete Personen, die die für ihre Verwendung vorgeschriebenen Zuordnungsvoraussetzungen erfüllen, trotz Ausschreibung der Planstelle nicht gefunden werden, dürfen auch Personen aufgenommen werden, die den Nachweis der Zuordnungsvoraussetzungen nicht zur Gänze erbringen, wenn zu erwarten ist, dass sie die Zuordnungsvoraussetzungen erfüllen werden.
+(12) Das zur Aufnahme in die Entlohnungsgruppe pd erforderliche Lehramtsstudium hat die in Anlage 2 festgelegten Wissensgebiete zu enthalten.
+
+## § 38a
+<!-- {"label":"§ 38a","id":"NOR40160593","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
 
 **Dienstvertrag**
-§ 38. (1) Der Vertragslehrer gilt als vollbeschäftigt (§ 4 Abs. 2 Z 6), wenn seine Wochenstundenanzahl das Ausmaß der Lehrverpflichtung erreicht, die für seine Fachgruppe oder für die seiner Entlohnungsgruppe entsprechende Verwendungsgruppe der im öffentlich-rechtlichen Dienstverhältnis stehenden Lehrer jeweils festgesetzt ist. Bei Vertragslehrern, die als Erzieher verwendet werden, ist das Ausmaß der ihrer Tätigkeit entsprechenden Wochenstundenanzahl eines Lehrers im Dienstvertrag festzulegen. Für diese Festlegung ist § 10 BLVG, BGBl. Nr. 244/1965 anzuwenden.
-(2) Das Dienstverhältnis gilt auch dann auf bestimmte Zeit eingegangen (§ 4 Abs. 3), wenn es von vornherein auf Unterrichtsperioden (Schuljahr, Semester, Trimester und dergleichen) abgestellt ist.
-(3) (Anm.: aufgehoben durch BGBl. Nr. 522/1995)
+§ 38a. (1) Das Dienstverhältnis gilt auch dann auf bestimmte Zeit eingegangen (§ 4 Abs. 3), wenn es von vornherein auf Unterrichtsperioden (zB Schuljahr, Semester) abgestellt ist.
+(2) Das Dienstverhältnis ist jedenfalls auf die Zeit der Absolvierung der Induktionsphase (§ 39) und im Fall des § 38 Abs. 11 auf die Zeit der Ausbildungsphase (§ 40) befristet.
+(3) § 4 Abs. 4 ist nicht anzuwenden. Übersteigt die Dauer der mit einer Vertragslehrperson aufeinanderfolgend eingegangenen befristeten Dienstverhältnisse fünf Jahre, gilt das zuletzt eingegangene Dienstverhältnis ab diesem Zeitpunkt als unbefristetes Dienstverhältnis, soweit nicht § 39 Abs. 7 letzter Satz entgegensteht.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40168535","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
+<!-- {"label":"§ 39","id":"NOR40189313","since":"2019-09-01","amended_by":"BGBl. I Nr. 119/2016"} -->
 
 **Einreihung in das Entlohnungsschema I L**
 § 39. (1) Die Vertragslehrer sind, sofern im § 42b nicht anderes bestimmt ist, in das Entlohnungsschema I L einzureihen.
@@ -1205,117 +1227,40 @@ getrennt festzulegen.
 (3) Bei Vertragslehrpersonen mit einer Gesamtverwendung als Lehrperson an einer inländischen öffentlichen Schule, Universität oder Hochschule, an der Akademie der bildenden Künste, an einer mit Öffentlichkeitsrecht ausgestatteten inländischen privaten Schule, Universität oder Hochschule oder an einer Pädagogischen Hochschule oder der Hochschule für Agrar- und Umweltpädagogik Wien im Ausmaß von weniger als fünf Jahren können die Stunden der nicht gesicherten Verwendung vom Dienstgeber ohne Zustimmung der Dienstnehmerin oder des Dienstnehmers in Wegfall gebracht werden, wobei sich das Monatsgehalt entsprechend ändert.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40089035","since":"2007-10-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 40","id":"NOR40160596","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
 
-**Entlohnungsgruppen des Entlohnungsschemas I L**
-§ 40. (1) Das Entlohnungsschema I L umfasst die Entlohnungsgruppen l ph, l 1, l 2a 2, l 2a 1, l 2b 1 und l 3.
-(2) Die im § 4a, im § 202 BDG 1979 und in der Anlage 1 zum BDG 1979 sowie in den hiezu ergangenen Übergangsregelungen enthaltenen Bestimmungen über die Ernennungserfordernisse für Lehrer gelten als Bestimmungen über die Voraussetzungen für die Einreihung in die Entlohnungsgruppen l ph, l 1, l 2 und l 3. Hiebei entsprechen
-der Verwendungsgruppe L PH die Entlohnungsgruppe l ph,
-der Verwendungsgruppe L 1 die Entlohnungsgruppe l 1,
-der Verwendungsgruppe L 2a 2 die Entlohnungsgruppe l 2a 2,
-der Verwendungsgruppe L 2a 1 die Entlohnungsgruppe l 2a 1,
-der Verwendungsgruppe L 2b 1 die Entlohnungsgruppe l 2b 1 und
-der Verwendungsgruppe L 3 die Entlohnungsgruppe l 3.
-(3) Wenn es für sie günstiger ist, sind Vertragslehrer des Entlohnungsschemas I L abweichend vom Abs. 2 in die Entlohnungsgruppe l 2b 1 einzureihen:
-- 1. bei Verwendung als Lehrer an Berufsschulen, für den Fachunterricht an gewerblichen, technischen und kunstgewerblichen Fachschulen, an höheren technischen und gewerblichen Lehranstalten sowie für Werken und den praktischen Unterricht an Werkschulheimen: Personen, die die entsprechende Lehrbefähigung noch nicht erlangt haben, jedoch die Zulassungsvoraussetzungen nach § 51 des Hochschulgesetzes 2005 erfüllen,
-- 2. bei Verwendung als
-  - a) Lehrer für Unterrichtsgegenstände der Didaktik und Praxis an Bildungsanstalten für Kindergartenpädagogik und an Bildungsanstalten für Sozialpädagogik oder
-  - b) Übungskindergärtnerinnen oder Übungshorterzieherinnen an Übungskindergärten oder Übungshorten oder
-  - c) Sonderkindergärtnerinnen in der qualifizierten Betreuung behinderter Kinder an Übungskindergärten:
-Personen, die je nach Verwendung die Befähigungsprüfung für Kindergärtnerinnen (und Horterzieherinnen) oder die Reife- und Befähigungsprüfung für Kindergärten (und Horte) oder die Befähigungsprüfung für Erzieher oder die Reife- und Befähigungsprüfung für Erzieher aufweisen.
-(4) Wenn es für sie günstiger ist, sind Vertragslehrer des Entlohnungsschemas I L abweichend vom Abs. 2 in die Entlohnungsgruppe l 2a 1 einzureihen, wenn sie
-- 1. als Sonderkindergärtnerinnen in der qualifizierten Betreuung behinderter Kinder an Übungskindergärten verwendet werden und
-  - 2. a) eine Befähigungsprüfung für Kindergärtnerinnen (und Horterzieherinnen) gemeinsam mit einer Reife- und Diplomprüfung bzw. Reifeprüfung an einer höheren Schule oder eine Reife- und Befähigungsprüfung für Kindergärten (und Horte) und
-  - b) eine Befähigungsprüfung für Sonderkindergärtnerinnen oder für Sonderkindergärten und Frühförderung
-aufweisen.
-(5) Die Nichterfüllung nachstehender gemäß Abs. 2 vorgeschriebener Voraussetzungen für die Einreihung in die Entlohnungsgruppen kann aus dienstlichen Gründen nachgesehen werden, wenn ein gleich geeigneter Bewerber, der allen Erfordernissen entspricht, nicht vorhanden ist:
-- 1. Zurücklegung einer Berufspraxis nach Abschluss der vorgeschriebenen Ausbildung gemäß § 202 Abs. 1 BDG 1979,
-- 2. Berufspraxis gemäß Anlage 1 Z 23.1 Abs. 2 und 3 BDG 1979,
-- 3. Berufspraxis gemäß Anlage 1 Z 23.1 Abs. 5 lit. b BDG 1979,
-- 4. Unterrichtspraktikum gemäß Anlage 1 Z 23.1 Abs. 7 BDG 1979,
-- 5. Berufspraxis gemäß Anlage 1 Z 24.1 Abs. 3 BDG 1979.
+**Ausbildungsphase**
+§ 40. (1) Vertragslehrpersonen, die die Voraussetzungen für die Zuordnung in die Entlohnungsgruppe pd gemäß § 38 Abs. 3 (allenfalls in Verbindung mit § 38 Abs. 4 und 5) oder gemäß § 38 Abs. 11 erfüllen, beginnen ihr Dienstverhältnis mit der Ausbildungsphase.
+(2) Die Vertragslehrperson in der Ausbildungsphase hat
+- 1. eine möglichst vor Aufnahme der Tätigkeit anzubietende Einführung in die Strukturen und Rechtsgrundlagen des Schulwesens, die Methoden der Planung, die Durchführung und Auswertung von Unterricht im Ausmaß von mindestens einer Woche und
+- 2. berufsbegleitend
+  - a) in den Fällen des § 38 Abs. 3 Z 1 lit. b (Fachtheorie, allgemein bildende Unterrichtsgegenstände) die erforderliche ergänzende Lehramtsausbildung gemäß § 38 Abs. 3 Z 3,
+  - b) in den Fällen des § 38 Abs. 5 (Fachpraxis) das Studium gemäß § 38 Abs. 3 Z 1 lit. a,
+  - c) in den Fällen des § 38 Abs. 11 das Lehramtsstudium gemäß § 38 Abs. 2 Z 1
+zu absolvieren.
+(3) Die Ausbildungsphase endet mit Ablauf des Monates, in dem das Studium gemäß Abs. 2 Z 2 erfolgreich abgeschlossen worden ist.
+(4) Anschließend an die Ausbildungsphase ist in den Fällen des Abs. 2 Z 2 lit. c das auf das berufsbegleitend abzuschließende Lehramtsstudium aufbauende Masterstudium gemäß § 38 Abs. 2 Z 2 zu absolvieren.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40172473","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 41","id":"NOR40160598","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
 
-**Monatsentgelt, Dienstzulagen, Erzieherzulage und Vergütungen für Schul- und Unterrichtspraktika im Entlohnungsschema I L**
-§ 41. (1) Das Monatsentgelt der Vertragslehrer des Entlohnungsschemas I L beträgt:
-| in der | in der |
-| Entloh- | Entlohnungsgruppe |
-| nungs- | l ph | l 1 | l 2a 2 | l 2a 1 | l 2b 1 | l 3 |
-| stufe | Euro |
-| 1 | 2 504 | 2 359 | 2 144 | 2 007 | 1 798 | 1 613 |
-| 2 | 2 555 | 2 433 | 2 205 | 2 063 | 1 830 | 1 639 |
-| 3 | 2 762 | 2 536 | 2 265 | 2 120 | 1 864 | 1 665 |
-| 4 | 2 968 | 2 711 | 2 342 | 2 191 | 1 899 | 1 691 |
-| 5 | 3 175 | 2 893 | 2 472 | 2 307 | 1 976 | 1 725 |
-| 6 | 3 383 | 3 074 | 2 619 | 2 426 | 2 069 | 1 777 |
-| 7 | 3 592 | 3 252 | 2 773 | 2 549 | 2 162 | 1 842 |
-| 8 | 3 801 | 3 436 | 2 943 | 2 684 | 2 254 | 1 911 |
-| 9 | 4 010 | 3 619 | 3 114 | 2 821 | 2 346 | 1 982 |
-| 10 | 4 220 | 3 790 | 3 287 | 2 959 | 2 439 | 2 053 |
-| 11 | 4 431 | 3 972 | 3 460 | 3 096 | 2 556 | 2 125 |
-| 12 | 4 641 | 4 154 | 3 633 | 3 234 | 2 683 | 2 196 |
-| 13 | 4 851 | 4 337 | 3 806 | 3 373 | 2 810 | 2 268 |
-| 14 | 5 082 | 4 518 | 3 974 | 3 507 | 2 936 | 2 354 |
-| 15 | 5 371 | 4 708 | 4 130 | 3 630 | 3 052 | 2 452 |
-| 16 | 5 650 | 4 881 | 4 295 | 3 760 | 3 167 | 2 550 |
-| 17 | 5 929 | 4 967 | 4 463 | 3 894 | 3 291 | 2 647 |
-| 18 | 6 137 | 5 226 | 4 582 | 3 988 | 3 409 | 2 745 |
-| 19 | 3 437 | 2 794 |
-(2) Den Vertragslehrpersonen des Entlohnungsschemas I L gebühren Dienstzulagen, die Vertretungsabgeltung und die Erzieherzulage im Ausmaß der um 5 vH erhöhten Dienstzulagen bzw. Erzieherzulage oder Vertretungsabgeltung, auf die die vergleichbaren Lehrpersonen, die im öffentlich-rechtlichen Dienstverhältnis stehen, nach den §§ 57 bis 60b GehG, Anspruch haben. Hiebei ist § 60a Abs. 1 Z 2 und Abs. 5 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß die dort angeführte Erziehertätigkeit nicht neben einer unterrichtlichen Verwendung ausgeübt werden muß. § 17 bleibt unberührt. Die Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5 oder 5a, § 59b oder § 60 Abs. 6 bis 8 des Gehaltsgesetzes 1956 anzuwenden sind, und die Erzieherzulage bleiben vom § 21 unberührt.
-(3) Vertragslehrer des Entlohnungsschemas I L, die an land- und forstwirtschaftlichen Lehranstalten zwar für eine dauernde Beschäftigung aufgenommen werden, aber nur während eines Teiles des Schuljahres zur Unterrichtserteilung herangezogen werden oder deren Beschäftigungsausmaß sich während des Schuljahres ändert, gebührt während der Zeit der Unterrichtserteilung das Monatsentgelt nach dem tatsächlichen Beschäftigungsausmaß. In den Monaten Juli und August gebührt ein Monatsentgelt in der Höhe von je einem Zehntel der Summe der während der Unterrichtserteilung im betreffenden Schuljahr bezogenen Monatsentgelte.
-(4) Den Vertragslehrern des Entlohnungsschemas I L gebühren bei Vorliegen der gesetzlichen Voraussetzungen
-- 1. die Vergütung für die Führung der Klassenvorstandsgeschäfte nach den §§ 61a, 61c und 61e Abs. 1 Z 1 und Abs. 2 Z 1,
-- 2. die Vergütung für Kustodiate und Nebenleistungen nach den §§ 61b, 61d und 61e Abs. 1 Z 2 und 3 und Abs. 2 Z 2 bis 4,
-- 3. die Vergütungen für Schul- und Unterrichtspraktika nach den §§ 62 bis 63,
-- 4. die Abgeltung für mehrtägige Schulveranstaltungen nach § 63a,
-- 5. die Abgeltungen im Zusammenhang mit abschließenden Prüfungen nach § 63b in Verbindung mit § 116e und
-- 6. die Abgeltung für die individuelle Lernbegleitung nach § 63c
-des Gehaltsgesetzes 1956.
-(5) Kindergärtnerinnen und Horterzieherinnen der Entlohnungsgruppe l 2b 1 sowie Erzieher der Entlohnungsgruppe l 2b 1, die
-  - 1. a) eine Befähigungsprüfung für Kindergärtnerinnen (und Horterzieherinnen) oder eine Befähigungsprüfung für Erzieher oder
-  - b) eine Reife- und Befähigungsprüfung für Kindergärten (und Horte) oder eine Reife- und Befähigungsprüfung für Erzieher aufweisen und
-- 2. als
-  - a) Lehrer für Unterrichtsgegenstände der Didaktik und Praxis an Bildungsanstalten für Kindergartenpädagogik und an Bildungsanstalten für Sozialpädagogik oder
-  - b) Übungskindergärtnerinnen oder Übungshorterzieherinnen an Übungskindergärten oder Übungshorten oder Erzieher an Übungs(schüler)heimen oder Übungshorten oder
-  - c) Sonderkindergärtnerinnen mit Befähigungsprüfung für Sonderkindergärtnerinnen oder für Sonderkindergärten und Frühförderung in der qualifizierten Betreuung behinderter Kinder an Übungskindergärten, Blindeninstituten oder Instituten für Gehörlosenbildung
-verwendet werden,
-gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage nach den Abs. 6 und 7. Abs. 2 ist nicht anzuwenden.
-(6) Die Dienstzulage nach Abs. 5 beträgt bei einer Verwendung gemäß Abs. 5 Z 2 lit. a oder b
-- 1. im Fall des Abs. 5 Z 1 lit. a
-  - a) 350% der im § 58 Abs. 6 des Gehaltsgesetzes 1956 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage, wenn die Zusatzprüfung aus Didaktik abgelegt und eine vierjährige einschlägige Berufs- oder Lehrpraxis zurückgelegt wurde,
-  - b) 200% der im § 58 Abs. 6 des Gehaltsgesetzes 1956 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage, wenn die Erfordernisse der lit. a nicht erfüllt werden;
-- 2. im Fall des Abs. 5 Z 1 lit. b 400% der im § 58 Abs. 6 des Gehaltsgesetzes 1956 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage.
-(7) Die Dienstzulage nach Abs. 5 beträgt bei einer Verwendung gemäß Abs. 5 Z 2 lit. c 400% der im § 58 Abs. 6 des Gehaltsgesetzes 1956 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage.
-(8) Erziehern der Entlohnungsgruppe l 2b 1, die
-- 1. eine Befähigungsprüfung für Erzieher aufweisen und
-- 2. als Sondererzieher mit Befähigungsprüfung für Sondererzieher in der Betreuung behinderter Kinder und Jugendlicher verwendet werden,
-gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage im Ausmaß von 400% der im § 58 Abs. 6 des Gehaltsgesetzes 1956 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage. Die Aliquotierungsbestimmungen des § 58 Abs. 7 des Gehaltsgesetzes 1956 sind anzuwenden. Abs. 2 ist nicht anzuwenden.
-(9) Kindergärtnerinnen der Entlohnungsgruppe l 2a 1, die
-  - 1. a) eine Befähigungsprüfung für Kindergärtnerinnen (und Horterzieherinnen) gemeinsam mit einer Reife- und Diplomprüfung bzw. Reifeprüfung an einer höheren Schule oder
-  - b) eine Reife- und Befähigungsprüfung für Kindergärten (und Horte) aufweisen,
-- 2. eine Befähigungsprüfung für Sonderkindergärtnerinnen oder für Sonderkindergärten und Frühförderung abgelegt haben und
-  - 3. a) als Sonderkindergärtnerinnen in der qualifizierten Betreuung behinderter Kinder an Übungskindergärten, Blindeninstituten oder Instituten für Gehörlosenbildung (mit ausbildender Tätigkeit jeweils im Mindestausmaß von zwölf Wochenstunden) oder
-  - b) als Lehrer im Lehrgang für Sonderkindergartenpädagogik
-verwendet werden,
-gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage nach Abs. 10. Abs. 2 ist nicht anzuwenden.
-(10) Die Dienstzulage nach Abs. 9 beträgt
-- 1. 400% der im § 58 Abs. 6 des Gehaltsgesetzes 1956 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage, wenn die Zusatzprüfung aus Didaktik abgelegt und eine vierjährige einschlägige Berufs- oder Lehrpraxis zurückgelegt wurde,
-- 2. 100% der im § 58 Abs. 6 des Gehaltsgesetzes 1956 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage, wenn die Erfordernisse der Z 1 nicht erfüllt werden,
-wobei die Zulagenstufe 2 ab einem Besoldungsdienstalter von 5 Jahren und 6 Monaten und die Zulagenstufe 3 ab einem Besoldungsdienstalter von 17 Jahren und 6 Monaten gebührt.
-(11) Erziehern der Entlohnungsgruppe l 2a 1, die
-  - 1. a) eine Befähigungsprüfung für Erzieher gemeinsam mit einer Reife- und Diplomprüfung bzw. Reifeprüfung an einer höheren Schule oder
-  - b) eine Reife- und Befähigungsprüfung für Erzieher aufweisen,
-- 2. eine Befähigungsprüfung für Sondererzieher abgelegt haben,
-  - 3. a) als Sondererzieher in der Betreuung behinderter Kinder und Jugendlicher oder
-  - b) als Lehrer im Lehrgang für die Ausbildung von Erziehern zu Sondererziehern
-verwendet werden,
-gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie eine vierjährige einschlägige Berufspraxis, davon eine zweijährige Praxis an Sonderhorten oder Sonderheimen, zurückgelegt haben. Die Dienstzulage beträgt 50% der im § 58 Abs. 6 des Gehaltsgesetzes 1956 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage, wobei die Zulagenstufe 2 ab einem Besoldungsdienstalter von 5 Jahren und 6 Monaten und die Zulagenstufe 3 ab einem Besoldungsdienstalter von 17 Jahren und 6 Monaten gebührt. Abs. 2 ist nicht anzuwenden.
-(12) Die Aliquotierungsbestimmungen des § 58 Abs. 7 des Gehaltsgesetzes 1956 sind auf die Dienstzulagen nach den Abs. 5 bis 11 anzuwenden.
+**Verwendung, Dienstzuteilung und Mitverwendung**
+§ 41. (1) Voraussetzung für den Einsatz in allgemein bildenden Unterrichtsgegenständen in der Sekundarstufe 2 ist der Abschluss des Masterstudiums gemäß § 38 Abs. 2 Z 2 oder § 38 Abs. 3 Z 1 lit. b.
+(2) Die Vertragslehrperson kann aus wichtigen dienstlichen Gründen vorübergehend auch zur Erteilung des Unterrichtes in Unterrichtsgegenständen verhalten werden, für die sie nicht lehrbefähigt ist, wobei dies bei einem ein Semester übersteigenden Zeitraum der Zustimmung der Vertragslehrperson bedarf.
+(3) Als andere Dienststelle im Sinne des § 6a Abs. 1 kommt auch eine Privatschule oder eine öffentliche oder private Pädagogische Hochschule, eine in der Verwaltung eines anderen gesetzlichen Schulerhalters stehende Schule oder eine Dienststelle der Bundes- oder Landesverwaltung in Betracht.
+(4) Die Vertragslehrperson kann aus wichtigen dienstlichen Gründen im Auftrag der Personalstelle auch an einer anderen Schule oder an einer Pädagogischen Hochschule verwendet werden (Mitverwendung), wobei dies bei einem ein Schuljahr übersteigenden Zeitraum der Zustimmung der Vertragslehrperson bedarf.
+(5) Die Vertragslehrperson unterliegt für die Dauer einer Verwendung gemäß Abs. 3, soweit sie nicht in der Ausübung des Lehramtes besteht, den für die Bediensteten dieser Dienststelle geltenden Bestimmungen über die dienstliche Tätigkeit, die Pflichten, die Feiertagsruhe und den Urlaub.
+
+## § 41a
+<!-- {"label":"§ 41a","id":"NOR40160599","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+**Amtsverschwiegenheit, Meldepflichten, Nebenbeschäftigung**
+§ 41a. (1) Auf Lehrpersonen, die Privatschulen zur Dienstleistung zugewiesen sind, ist § 46 BDG 1979 mit der Maßgabe anzuwenden, dass sie auch über Tatsachen, deren Geheimhaltung im Interesse der Privatschule geboten ist, Stillschweigen zu bewahren haben.
+(2) Die während der Hauptferien beurlaubte Vertragslehrperson hat für ihre Erreichbarkeit angemessene Vorsorge zu treffen. Eine Vertragslehrperson in der Funktion Schulleitung hat diese Vorsorge auch für die Zeit der Weihnachts-, Semester- und Osterferien zu treffen. Die gerechtfertigt vom Dienst abwesende Vertragslehrperson hat die Aufenthaltnahme außerhalb des Wohnsitzes der unmittelbar vorgesetzten Dienststelle zu melden.
+(3) § 56 BDG 1979 ist auf Vertragslehrpersonen mit der Maßgabe anzuwenden, dass der Betrieb einer Privatschule oder einer Privatlehr- und Erziehungsanstalt sowie die Erteilung des Privatunterrichtes an Schülerinnen oder Schüler der eigenen Schule und die Aufnahme solcher Schüler in Kost und Quartier der vorhergehenden Genehmigung der Personalstelle bedarf.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40168539","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
+<!-- {"label":"§ 42","id":"NOR40185717","since":"2015-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Überstellung**
 § 42. (1) Wird ein Vertragslehrer aus dem Entlohnungsschema II L in ein anderes Entlohnungsschema überstellt, so ist das für die neue Entlohnungsgruppe geltende Besoldungsdienstalter so zu ermitteln, als ob der Vertragsbedienstete bzw. Vertragslehrer in diesem Zeitpunkt in die neue Entlohnungsgruppe aufgenommen worden wäre.
@@ -1323,12 +1268,12 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie
 (3) Wird aus Anlaß der Überstellung das Beschäftigungsausmaß herabgesetzt oder lag das bisherige Beschäftigungsausmaß über der für Vollbeschäftigung im Entlohnungsschema I L vorgeschriebenen Höchstwochenstundenzahl, ist für die Ermittlung einer allfälligen Ergänzungszulage das gemäß Abs. 2 für die bisherige Verwendung heranzuziehende Monatsentgelt unter Zugrundelegung des neuen Beschäftigungsausmaßes, höchstens jedoch des für Vollbeschäftigung vorgeschriebenen Beschäftigungsausmaßes heranzuziehen.
 
 ## § 42a
-<!-- {"label":"§ 42a","id":"NOR12104120","since":"1992-01-01","amended_by":"BGBl. Nr. 372/1989"} -->
+<!-- {"label":"§ 42a","id":"NOR40185718","since":"2015-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 § 42a. § 64a des Gehaltsgesetzes ist auf Lehrer an Volksschulen und Religionslehrer an Volksschulen des Entlohnungsschemas I L der Entlohnungsgruppe l 2a 2 mit der Maßgabe anzuwenden, daß an die Stelle der angeführten Verwendungsgruppen die gemäß § 40 Abs. 2 entsprechenden Entlohnungsgruppen treten.
 
 ## § 42b
-<!-- {"label":"§ 42b","id":"NOR40139652","since":"2012-06-15","amended_by":"BGBl. I Nr. 55/2012"} -->
+<!-- {"label":"§ 42b","id":"NOR12098125","since":"1961-07-01","amended_by":"BGBl. Nr. 663/1977"} -->
 
 **Einreihung in das Entlohnungsschema II L**
 § 42b. (1) Eine Einreihung in das Entlohnungsschema II L ist für Vertragslehrer vorgesehen, die ausschließlich in nicht gesicherter Verwendung stehen. Ebenso sind Vertragslehrer an Volksschulen, Neuen Mittelschulen, Haupt- und Sonderschulen, an Polytechnischen Schulen und an Berufsschulen, die nicht für eine dauernde Beschäftigung mit mehr als zehn Wochenstunden aufgenommen werden, in das Entlohnungsschema II L einzureihen.
@@ -1344,7 +1289,7 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie
 (4) § 4 Abs. 4 ist auf Vertragslehrer des Entlohnungsschemas II L nicht anzuwenden.
 
 ## § 42c
-<!-- {"label":"§ 42c","id":"NOR40066761","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 42c","id":"NOR12110785","since":"1996-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
 
 **Vertretung**
 § 42c. (1) Eine Vertretung gemäß § 42b Abs. 2 Z 1 liegt vor, wenn die vertretene Person
@@ -1361,14 +1306,14 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie
 (2) Abs. 1 gilt nicht für eine Vertretung gemäß § 42b Abs. 2 Z 1, wenn anzunehmen ist, daß der Anlaß für die Vertretung während der Hauptferien entfällt und ein Dienstverhältnis für eine andere Verwendung ab dem Beginn des anschließenden Unterrichtsjahres nicht vorgesehen ist.
 
 ## § 42e
-<!-- {"label":"§ 42e","id":"NOR40168540","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
+<!-- {"label":"§ 42e","id":"NOR12110787","since":"1996-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
 
 **Gesamtverwendungsdauer im Entlohnungsschema II L für Lehrer in nicht gesicherter Verwendung**
 § 42e. (1) Die Zeiträume einer Verwendung als Vertragslehrer des Entlohnungsschemas II L an einer im § 39 Abs. 3 angeführten Einrichtung oder mehrerer solcher Verwendungen beim selben Dienstgeber dürfen für einen Vertragslehrer insgesamt fünf Jahre nicht übersteigen. Vorangegangene Zeiträume einer Verwendung als Vertragslehrer des Entlohnungsschemas I L oder in einem öffentlich-rechtlichen Dienstverhältnis an einer im § 39 Abs. 3 angeführten Einrichtung oder mehrerer solcher Verwendungen sind für diesen Zeitraum anzurechnen.
 (2) Abs. 1 ist auf Vertragslehrer des Entlohnungsschemas II L im Sinne des § 42b Abs. 1 letzter Satz nicht anzuwenden.
 
 ## § 42f
-<!-- {"label":"§ 42f","id":"NOR40031231","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 42f","id":"NOR12110788","since":"1996-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
 
 **Einrechnung in die Gesamtverwendungsdauer**
 § 42f. (1) In die im § 39 Abs. 3, im § 42e Abs. 1 und im § 47e angeführte Gesamtverwendungsdauer sind bis zum Höchstausmaß von insgesamt zwei Jahren einzurechnen:
@@ -1378,7 +1323,7 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie
 (2) Voraussetzung für die Einrechnung in die Höchstdauer ist, daß der Vertragslehrer im letzten Unterrichtsjahr seiner Einreihung in das Entlohnungsschema II L mindestens während eines Semesters tatsächlich Unterricht erteilt hat.
 
 ## § 42g
-<!-- {"label":"§ 42g","id":"NOR40060266","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 42g","id":"NOR12110789","since":"1996-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
 
 **Einreihung von Vertragslehrern des Entlohnungsschemas II L in das Entlohnungsschema I L**
 § 42g. (1) Nach Ablauf der Gesamtverwendungsdauer nach § 42e Abs. 1 ist der Vertragslehrer in das Entlohnungsschema I L einzureihen wenn er
@@ -1390,64 +1335,33 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie
 (4) Stehen mehrere Vertragslehrer des Entlohnungsschemas II L gleichzeitig zur Einreihung in das Entlohnungsschema I L heran und können nicht alle verwendet werden, so sind zunächst jene in das Entlohnungsschema I L einzureihen, die die längere Verwendungsdauer als Lehrer aufweisen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40072740","since":"2007-10-01","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 43","id":"NOR40160602","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
 
-**Entlohnungsgruppen des Entlohnungsschemas II L**
-§ 43. (1) Das Entlohnungsschema II L umfasst die Entlohnungsgruppen l ph, l 1, l 2a 2, l 2a 1, l 2b 1 und l 3.
-(2) § 40 Abs. 2 bis 5 ist auf die Einreihung in die Entlohnungsgruppen des Entlohnungsschemas II L anzuwenden.
+**Verwendungsbezeichnung**
+§ 43. Vertragslehrpersonen führen die Verwendungsbezeichnung Professorin oder Professor.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40172476","since":"2015-03-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 44","id":"NOR40160604","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
 
-**Jahresentlohnung des Entlohnungsschemas II L**
-§ 44. Die Jahresentlohnung der Vertragslehrer des Entlohnungsschemas II L beträgt:
-| in der Entlohnungsgruppe | für Unterrichtsgegen-stände der Lehr-verpflichtungsgruppe | für jede Jahreswochenstunde Euro |
-| l ph | 2 316,0 |
-| I | 1 776,0 |
-| II | 1 682,4 |
-| III | 1 598,4 |
-| l 1 | IV | 1 389,6 |
-| IV a | 1 453,2 |
-| IV b | 1 486,8 |
-| V | 1 332,0 |
-| l 2a 2 | 1 176,0 |
-| l 2a 1 | 1 100,4 |
-| l 2b 1 | 970,8 |
-| l 3 | 888,0 |
+**Schulleitung**
+§ 44. (1) Wird eine Vertragslehrperson zur Schulleiterin oder zum Schulleiter bestellt, sind auf sie anstelle der §§ 207h bis 207k BDG 1979 die nachstehenden Absätze anzuwenden.
+(2) Voraussetzung für die Bestellung zur Schulleiterin oder zum Schulleiter ist eine mindestens sechsjährige Berufserfahrung als Lehrperson an einer Schule, deren Schulart im Schulorganisationsgesetz, im Land- und forstwirtschaftlichen Bundesschulgesetz, im Bundesgesetz betreffend die Grundsätze für land- und forstwirtschaftliche Berufsschulen oder im Bundesgesetz betreffend die Grundsätze für land- und forstwirtschaftliche Fachschulen geregelt ist, und die Absolvierung des Hochschullehrgangs Schulmanagement: Professionell führen – nachhaltig entwickeln im Umfang von 90 ECTS.
+(3) Die Bestellung einer Vertragslehrperson zur Schulleiterin oder zum Schulleiter ist für einen Zeitraum von fünf Jahren wirksam. Die Personalstelle kann die Vertragslehrperson in der Funktion Schulleitung bei Nichtbewährung vorzeitig abberufen.
+(4) Eine Wiederbestellung ist zulässig. Die Personalstelle hat der zur Schulleiterin oder zum Schulleiter bestellten Vertragslehrperson frühestens sechs und spätestens drei Monate vor Ablauf der Frist gemäß Abs. 1 schriftlich mitzuteilen, ob sie wiederbestellt wird. Eine Wiederbestellung bedarf keines Ausschreibungs- und Besetzungsverfahrens; sie ist auf unbestimmte Zeit wirksam. Wird von einer Wiederbestellung abgesehen, wird das Dienstverhältnis in ein Dienstverhältnis als Vertragslehrperson ohne Schulleitungsfunktion umgewandelt und ist die Schulleitungsplanstelle auszuschreiben, soweit die Voraussetzungen gemäß § 43a Abs. 2 erster Satz vorliegen.
+(5) Abweichend von Abs. 2 dürfen bis zum Schuljahr 2029/2030 auch Vertragslehrpersonen als Schulleiterin und als Schulleiter bestellt werden, die einen einschlägigen Lehrgang im Umfang von 30 ECTS absolviert haben.
 
 ## § 44a
-<!-- {"label":"§ 44a","id":"NOR40161055","since":"2014-03-01","amended_by":"BGBl. I Nr. 8/2014"} -->
+<!-- {"label":"§ 44a","id":"NOR40160605","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
 
-**Dienstzulagen und Erzieherzulage der Vertragslehrer des Entlohnungsschemas II L**
-§ 44a. (1) Den nachstehend angeführten Gruppen von Vertragslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L gebührt für jede Jahreswochenstunde eine Dienstzulage:
-- 1. Fremdsprachlehrern an Neuen Mittelschulen, Hauptschulen und Polytechnischen Schulen,
-- 2. Musiklehrern an mittleren und höheren Schulen sowie an den Akademien mit der Lehrbefähigungsprüfung (Staatsprüfung) aus Gesang,
-- 3. Lehrern für Werkerziehung an Neuen Mittelschulen, Hauptschulen, Sonderschulen oder Polytechnischen Schulen mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Hauptschulen,
-- 4. Lehrerinnen für Werkerziehung (für Mädchen) oder für Hauswirtschaft an mittleren und höheren Schulen (einschließlich der Übungsschulen) mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Hauptschulen.
-(2) Vertragslehrern des Entlohnungsschemas II L, die auf den in Abs. 1 Z 3 und 4 angeführten Arbeitsplätzen verwendet werden und die auch die dort angeführte Befähigung aufweisen, gebührt eine Dienstzulage auch dann, wenn sie der Entlohnungsgruppe l 2b 1 angehören. Die Dienstzulage beträgt für jede Jahreswochenstunde
-in der Entlohnungsgruppe l 3 ..................... 60,7 €,
-in der Entlohnungsgruppe l 2b 1 .................. 18,4 €.
-In der Entlohnungsgruppe l 3 erhöht sich diese Dienstzulage bei den in Abs. 1 Z 1 genannten Fremdsprachlehrern an Polytechnischen Schulen und bei den in Abs. 1 Z 3 genannten Lehrern für Werkerziehung an Polytechnischen Schulen um 22,0 € jährlich. In der Entlohnungsgruppe l 2b 1 erhöht sich die im zweiten Satz angeführte Dienstzulage bei den in Abs. 1 Z 3 genannten Lehrern für Werkerziehung an Polytechnischen Schulen um 6,6 € jährlich.
-(3) Vertragslehrern der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die an Neuen Mittelschulen oder Hauptschulen Fremdsprachen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 40,7 € jährlich. Vertragslehrern der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die an Polytechnischen Schulen Fremdsprachen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 74,6 € jährlich.
-(4) Vertragslehrern des Entlohnungsschemas II L
-- 1. der Entlohnungsgruppe l 2a 1, die, ohne die Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2a 2 zu erfüllen, an Neuen Mittelschulen, Hauptschulen, Sonderschulen, Polytechnischen Schulen oder an Berufsschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 40,7 € jährlich;
-- 2. der Entlohnungsgruppe l 2b 1, die, ohne die bis zum 31. Dezember 1977 geltenden Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2b 2 zu erfüllen, an Neuen Mittelschulen, Hauptschulen oder Sonderschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 40,7 € jährlich;
-- 3. der Entlohnungsgruppe l 2b 1, die, ohne die bis zum 31. Dezember 1977 geltenden Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2b 3 zu erfüllen, an Polytechnischen Schulen oder an Berufsschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 74,6 € jährlich.
-- 4. (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
-(5) Für jede Jahreswochenstunde gebührt eine Dienstzulage von 26,6 € jährlich:
-- 1. Vertragslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L, die, ohne die im Abs. 1 Z 3 oder 4 angeführten Befähigungen aufzuweisen, in einer der in diesen Bestimmungen angeführten Verwendungen beschäftigt werden, und
-- 2. Religionslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L, die an Neuen Mittelschulen, Hauptschulen, Sonderschulen oder Polytechnischen Schulen verwendet werden;
-die Dienstzulage erhöht sich bei den an Polytechnischen Schulen verwendeten Vertragslehrern um 22,0 €. Der erste Satz ist auf Vertragslehrer der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die die gemäß § 43 Abs. 2 auf Vertragslehrer der Entlohnungsgruppe l 2b 1 anzuwendenden Erfordernisse der Anlage 1 zum BDG 1979 ausschließlich nach Z 26.2 lit. b oder Z 26.8 in der gemäß § 248a Abs. 1 BDG 1979 anzuwendenden Fassung dieser Anlage erfüllen, sinngemäß mit der Maßgabe anzuwenden, daß die Dienstzulage 8,1 € und die für die Verwendung an Polytechnischen Schulen vorgesehene Erhöhung der Dienstzulage 6,6 € beträgt; Abs. 4 ist auf diese Lehrer nicht anzuwenden.
-(6) Vertragslehrern des Entlohnungsschemas II L an zweisprachigen Schulklassen mit der Befähigung zur Unterrichtserteilung in beiden Sprachen gebührt, wenn sie den Unterricht tatsächlich in beiden Sprachen zu erteilen haben, für die Dauer dieser Verwendung für jede Jahreswochenstunde eine Dienstzulage von 45,4 € jährlich.
-(7) Vertragslehrern des Entlohnungsschemas II L im Sinne des § 16a Z 3 des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr. 101/1959, mit Zusatzausbildung in Slowenisch gebührt, wenn Abs. 6 auf sie nicht anzuwenden ist, für jede Jahreswochenstunde eine Dienstzulage von 9,7 € jährlich.
-(8) Vertragslehrern des Entlohnungsschemas II L gebührt für die Dauer einer Verwendung als Klassenlehrer an Volksschulen (Sonderschulklassen) mit mehreren Schulstufen eine Dienstzulage. Die Dienstzulage beträgt für jede Jahreswochenstunde der Verwendung als Klassenlehrer
-- 1. an Volksschulklassen (Sonderschulklassen) mit mehreren Schulstufen in mehrklassigen Volksschulen (Sonderschulen), soweit nicht Z 2 anzuwenden ist, 44,1 € und
-- 2. an ungeteilten einklassigen Volksschulen (Sonderschulen) und an geteilten Klassen zweiklassiger Volksschulen (Sonderschulen) 67,2 €
-jährlich.
-(9) Vertragslehrern des Entlohnungsschemas II L an der Höheren technischen Bundeslehranstalt, Bundes-Handelsakademie und Bundes-Handelsschule Wien III, an Blindeninstituten und an Instituten für Gehörlosenbildung, die in Klassen zu unterrichten oder als Erzieher oder Sonderkindergärtnerinnen Gruppen zu betreuen haben, in denen sich Schüler mit verschiedenen Arten von Behinderungen befinden, gebührt für die Dauer einer solchen Verwendung für jede Jahreswochenstunde eine Dienstzulage von 78,1 € jährlich.
+**Pflichten und Rechte der Schulleitung**
+§ 44a. (1) Der Schulleiterin oder dem Schulleiter obliegt die Leitung der Schule (Schulmanagement) in pädagogischer Hinsicht, in rechtlich-organisatorisch-administrativer Hinsicht, in personeller und in wirtschaftlicher Hinsicht sowie die Vertretung der Schule nach außen. Die Vertragslehrperson in der Funktion Schulleitung hat alle ihr aus dem Schul- und Dienstrecht zukommenden Aufgaben und die sonstigen sich aus der Leitungsfunktion ergebenden Aufgaben umsichtig und sorgfältig wahrzunehmen.
+(2) Die Vertragslehrperson in der Funktion Schulleitung hat in der Regel während der Unterrichtszeit in der Schule anwesend zu sein. Im Falle einer vorübergehenden Abwesenheit während der Unterrichtszeit hat sie für ihre Vertretung vorzusorgen. Die Personalstelle kann die Anwesenheitspflicht der Vertragslehrperson in der Funktion Schulleitung unter Bedachtnahme auf die Erfordernisse der Schule und die Belastung, insbesondere an Schulen mit Tages- und Abendunterricht, einschränken.
+(3) Die Vertragslehrperson in der Funktion Schulleitung ist von der Unterrichtsverpflichtung befreit.
+(4) Die Vertragslehrperson in der Funktion Schulleitung führt die Verwendungsbezeichnung „Direktorin“ oder „Direktor“.
+(5) Die Vertragslehrperson in der Funktion Schulleitung hat bezüglich der an der Schule zu besetzenden Stellen das Recht, zu den Bewerbungen Stellung zu nehmen und der Personalstelle Vorschläge zu übermitteln.
 
 ## § 44b
-<!-- {"label":"§ 44b","id":"NOR40161056","since":"2014-03-01","amended_by":"BGBl. I Nr. 8/2014"} -->
+<!-- {"label":"§ 44b","id":"NOR12094496","since":"1961-01-01","amended_by":"BGBl. Nr. 282/1960"} -->
 
 § 44b. (1) An Hauptschulen, an Sonderschulen, die nach dem Lehrplan einer Hauptschule geführt werden, und in Polytechnischen Schulen gebührt Vertragslehrern des Entlohnungsschemas II L, die in den Unterrichtsgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache leistungsdifferenzierten Unterricht erteilen, für die Dauer dieser Verwendung eine Dienstzulage. Diese Dienstzulage beträgt jährlich
 - 1. 727,6 €, wenn sie in einer Schülergruppe oder Klasse,
@@ -1466,7 +1380,7 @@ An Schulen, an denen im Zeitraum vom 1. September 2012 bis 31. August 2018 sowoh
 Schülergruppen je Schuljahr leistungsdifferenzierten Unterricht erteilen. Abweichend vom ersten Satz gebührt die Dienstzulage an lehrgangsmäßigen Berufsschulen für die Dauer des betreffenden Schuljahres.
 
 ## § 44c
-<!-- {"label":"§ 44c","id":"NOR40161057","since":"2014-03-01","amended_by":"BGBl. I Nr. 8/2014"} -->
+<!-- {"label":"§ 44c","id":"NOR12101790","since":"1985-01-01","amended_by":"BGBl. Nr. 268/1985"} -->
 
 § 44c. (1) Vertragslehrern (Vertragserziehern) des Entlohnungsschemas II L, die im Ausmaß von mindestens drei Viertel ihrer Lehrverpflichtung als Erzieher an Internatsschulen oder Schülerheimen des Bundes oder an gleichartigen Anstalten verwendet werden, gebührt sofern nicht § 10 Abs. 9 BLVG anzuwenden ist für die Dauer der Verwendung eine Erzieherzulage. Die Erzieherzulage beträgt jährlich
 - in der Entlohnungsgruppe l 1 4 357,4 €,
@@ -1478,7 +1392,7 @@ Schülergruppen je Schuljahr leistungsdifferenzierten Unterricht erteilen. Abwei
 (3) Vertragslehrern des Entlohnungsschemas II L, die mit weniger als dem Ausmaß von drei Achtel ihrer Lehrverpflichtung als Erzieher verwendet werden, gebührt keine Erzieherzulage.
 
 ## § 44d
-<!-- {"label":"§ 44d","id":"NOR40134012","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 44d","id":"NOR12101791","since":"1985-01-01","amended_by":"BGBl. Nr. 268/1985"} -->
 
 **Auszahlung der Jahresentlohnung und der Zulagen**
 § 44d. (1) Die Jahresentlohnung ist in zwölf gleich hohen Teilbeträgen als Monatsentgelt auszuzahlen.
@@ -1489,7 +1403,7 @@ Schülergruppen je Schuljahr leistungsdifferenzierten Unterricht erteilen. Abwei
 (6) Dem Vertragslehrer des Entlohnungsschemas II L gebühren auch Sonderzahlungen nach § 8a Abs. 2.
 
 ## § 44e
-<!-- {"label":"§ 44e","id":"NOR40146642","since":"2013-09-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 44e","id":"NOR12116656","since":"1998-09-01","amended_by":"BGBl. I Nr. 6/1999"} -->
 
 **Vergütungen und Abgeltungen**
 § 44e. Den Vertragslehrern des Entlohnungsschemas II L gebühren bei Vorliegen der gesetzlichen Voraussetzungen
@@ -1501,15 +1415,47 @@ Schülergruppen je Schuljahr leistungsdifferenzierten Unterricht erteilen. Abwei
 des Gehaltsgesetzes 1956.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40031232","since":"2001-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 45","id":"NOR40160606","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
 
-**Vergütung für Mehrdienstleistung**
-§ 45. (1) Soweit die folgenden Absätze nicht anderes bestimmen, ist § 61 des Gehaltsgesetzes 1956 auf Vertragslehrer sinngemäß anzuwenden.
-(2) Teilbeschäftigte Vertragslehrer des Entlohnungsschemas I L und Vertragslehrer des Entlohnungsschemas II L können, wenn der Unterricht sonst nicht sichergestellt ist, in einem ihre vertraglich bestimmte Lehrverpflichtung überschreitenden Ausmaß zur Vertretung eines vorübergehend an der Erfüllung seiner lehramtlichen Pflichten oder seiner Erziehertätigkeit gehinderten Lehrers herangezogen werden.
-(3) Einem Vertragslehrer des Entlohnungsschemas II L gebührt für jede gemäß § 61 Abs. 1 des Gehaltsgesetzes 1956 zu bezahlende Stunde einer solchen Vertretung 1,92 vH der für eine entsprechende Jahreswochenstunde gebührenden Jahresentlohnung. Für die Berechnung der Vergütung sind Teuerungszulagen und die Dienstzulagen gemäß § 44a der Jahresentlohnung zuzurechnen.
+**Abteilungsvorstehung und Fachvorstehung**
+§ 45. (1) Wird eine Vertragslehrperson im Sinne dieses Abschnittes für die Funktion Abteilungsvorstehung oder Fachvorstehung ausgewählt und bestellt, sind auf sie die Abs. 2 bis 4 und § 46c anzuwenden. Wird ein Lehrer im Sinne des § 2 Z 4 GehG für die Abteilungsvorstehung oder Fachvorstehung ausgewählt und ernannt, sind auf ihn die Bestimmungen über die Besetzung von Planstellen für leitende Funktionen (7. Abschnitt 5. Unterabschnitt des Besonderen Teiles des BDG 1979) sowie § 3 BLVG und § 58 GehG anzuwenden. Wird eine Vertragslehrperson im Sinne des § 90 für die Abteilungsvorstehung oder Fachvorstehung ausgewählt und bestellt, sind auf sie § 90a sowie § 3 BLVG und § 90e Abs. 2 anzuwenden.
+(2) Wird eine Vertragslehrperson in die Funktion Abteilungsvorstehung oder Fachvorstehung bestellt, sind auf sie anstelle der §§ 207h bis 207k BDG 1979 die Abs. 3 und 4 anzuwenden.
+(3) Die Bestellung einer Vertragslehrperson zur Abteilungsvorstehung oder Fachvorstehung ist für einen Zeitraum von fünf Jahren wirksam. Die Personalstelle kann die Vertragslehrperson in der Funktion Abteilungsvorstehung oder Fachvorstehung bei Nichtbewährung vorzeitig abberufen.
+(4) Eine Wiederbestellung ist zulässig. Die Personalstelle hat der zur Abteilungsvorstehung oder Fachvorstehung bestellten Vertragslehrperson frühestens sechs und spätestens drei Monate vor Ablauf der Frist gemäß Abs. 3 schriftlich mitzuteilen, ob sie wiederbestellt wird. Eine Wiederbestellung bedarf keines Ausschreibungs- und Besetzungsverfahrens; sie ist auf unbestimmte Zeit wirksam. Wird von einer Wiederbestellung abgesehen, wird das Dienstverhältnis in ein Dienstverhältnis als Vertragslehrperson ohne Abteilungsvorstehungsfunktion oder Fachvorstehungsfunktion umgewandelt und ist die Abteilungsvorstehungsfunktion oder Fachvorstehungsfunktion auszuschreiben.
+
+## § 45a
+<!-- {"label":"§ 45a","id":"NOR40160607","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+**Pflichten und Rechte der Abteilungs- und Fachvorstehung**
+§ 45a. (1) Vertragslehrpersonen in der Funktion Abteilungsvorstehung und Fachvorstehung haben die Schulleitung im Qualitätsmanagement zu unterstützen und nach Maßgabe der Größe und des Organisationsplans der Schule in Unterordnung unter die Schulleiterin oder den Schulleiter Leitungs- und Koordinationsaufgaben im jeweiligen Team wahrzunehmen. Sie sind Vorgesetzte der Lehrkräfte des jeweiligen Teams.
+(2) Bei Ausübung der Funktion Abteilungsvorstehung an berufsbildenden mittleren und höheren Schulen vermindert sich die Verpflichtung in folgendem Ausmaß:
+- 1. um sechs Wochenstunden bei bis zu sechs unterstellten Klassen,
+- 2. um zwölf Wochenstunden bei sieben bis elf unterstellten Klassen,
+- 3. um achtzehn Wochenstunden bei zwölf oder mehr unterstellten Klassen.
+(3) Bei Ausübung der Funktion Abteilungsvorstehung an Bildungsanstalten für Kindergartenpädagogik und für Sozialpädagogik vermindert sich die Verpflichtung in folgendem Ausmaß:
+- 1. um zwölf Wochenstunden bei bis zu elf Klassen,
+- 2. um achtzehn Wochenstunden bei zwölf und mehr Klassen.
+(4) Bei Ausübung der Funktion Abteilungsvorstehung an Bundesanstalten für Leibeserziehung vermindert sich die Verpflichtung in folgendem Ausmaß:
+- 1. um zwölf Wochenstunden bei weniger als 250 in der Abteilung betreuten Kurstagen,
+- 2. um achtzehn Wochenstunden bei 250 oder mehr in der Abteilung betreuten Kurstagen.
+(5) Bei Ausübung der Funktion Fachvorstehung vermindert sich die Verpflichtung:
+- 1. um sechs Wochenstunden bei bis zu sechs Klassen,
+- 2. um zwölf Wochenstunden bei sieben bis zwölf Klassen,
+- 3. um achtzehn Wochenstunden bei dreizehn und mehr Klassen.
+(6) Bei Ausübung der Funktion Abteilungsvorstehung oder Fachvorstehung sind je Wochenstunde der verbleibenden Unterrichtsverpflichtung im Verlauf des Unterrichtsjahres 3,273 Beratungsstunden (§ 40a Abs. 4) zu erbringen.
+(7) Die Vertragslehrperson führt
+- 1. in der Funktion Abteilungsvorstehung die Verwendungsbezeichnung Abteilungsvorständin oder Abteilungsvorstand,
+- 2. in der Funktion Fachvorstehung die Verwendungsbezeichnung Fachvorständin oder Fachvorstand.
+
+## § 45b
+<!-- {"label":"§ 45b","id":"NOR40160608","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+**Mit der Leitung teilbetraute Vertragslehrperson**
+§ 45b. (1) Wird für eine Vertragslehrperson in der Funktion Schulleitung, Abteilungsvorstehung oder Fachvorstehung die Lehrverpflichtung herabgesetzt, ist eine geeignete Lehrperson mit der (dem Ausmaß der Herabsetzung entsprechenden) Vertretung der Inhaberin oder des Inhabers der Leitungsfunktion zu betrauen. Die mit der Leitung teilbetraute Vertragslehrperson hat während der Abwesenheit der Inhaberin oder des Inhabers der Leitungsfunktion – gegebenenfalls entsprechend den von dieser oder diesem erteilten Weisungen – die anfallenden Leitungsaufgaben wahrzunehmen.
+(2) Die Inhaberin oder der Inhaber der Leitungsfunktion hat für ihre oder seine Vertretung eine Diensteinteilung dahingehend zu treffen, dass während ihrer oder seiner Abwesenheit eine dauernde Vertretung sicher gestellt ist.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40145425","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 46","id":"NOR40172477","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Ansprüche bei Dienstverhinderung**
 § 46. (1) Für die Vertragslehrer des Entlohnungsschemas II L treten folgende Bestimmungen an die Stelle des § 24.
@@ -1522,7 +1468,7 @@ des Gehaltsgesetzes 1956.
 (8) Die Bestimmungen des § 24a sind mit der Abweichung anzuwenden, daß die Dienstbefreiung als Dienstverhinderung im Sinne des § 46 Abs. 2 bis 6 gilt.
 
 ## § 46a
-<!-- {"label":"§ 46a","id":"NOR40103757","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 46a","id":"NOR40161081","since":"2015-09-01","amended_by":"BGBl. I Nr. 8/2014"} -->
 
 **Verwendungsbezeichnung**
 § 46a. (1) Vertragslehrer führen:
@@ -1535,8 +1481,14 @@ des Gehaltsgesetzes 1956.
 - 4. der Erziehungsleiter an einer Internatsschule des Bundes die Verwendungsbezeichnung „Erziehungsleiter“.
 (3) Vertragslehrerinnen führen die Verwendungsbezeichnungen, soweit dies sprachlich möglich ist, in der weiblichen Form.
 
+## § 46d
+<!-- {"label":"§ 46d","id":"NOR40160614","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+**Vertretungsabgeltung für Vertragslehrpersonen**
+§ 46d. Der mit Leitungsaufgaben teilbetrauten Vertragslehrperson (§ 45b Abs. 1) gebührt für die Dauer dieser Teilbetrauung eine Vergütung. Diese ist nach den Bestimmungen über die Dienstzulage nach § 46a Abs. 10 oder § 46b und dem Ausmaß der Teilbetrauung zu bemessen.
+
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40185905","since":"2015-02-12","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 47","id":"NOR40161083","since":"2015-09-01","amended_by":"BGBl. I Nr. 8/2014"} -->
 
 **Ferien und Urlaub**
 § 47. (1) An Stelle der §§ 27 bis 28c ist auf die Ferien und den Urlaub der Vertragslehrer § 219 Abs. 1 bis 5 BDG 1979 anzuwenden.
@@ -1553,7 +1505,7 @@ im Sinne des § 2 Abs. 1 Satz 1 BLVG an Dienstleistung entfallen.
 (3) § 13e GehG ist auf Vertragslehrpersonen mit der Maßgabe sinngemäß anzuwenden, dass an die Stelle des gesetzlichen Pensionsalters das Regelpensionsalter nach § 253 ASVG tritt. Wurde das Monatsentgelt einer Vertragslehrperson nach § 90s Abs. 4 ausbezahlt (Jahreszehntel), ist nach Endigung ihres Dienstverhältnisses die Zeit der Hauptferien bei der Bemessung ihrer Urlaubsersatzleistung in jenem Ausmaß zu berücksichtigen, das dem Verhältnis der Dauer des Dienstverhältnisses zur Dauer des Unterrichtsjahrs entspricht.
 
 ## § 47a
-<!-- {"label":"§ 47a","id":"NOR40172480","since":"2015-03-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 47a","id":"NOR40161084","since":"2015-09-01","amended_by":"BGBl. I Nr. 8/2014"} -->
 
 **Sabbatical**
 § 47a. Die §§ 20a und 20b sind auf Vertragslehrer des Entlohnungsschemas I L mit folgenden Abweichungen anzuwenden:
@@ -1572,7 +1524,7 @@ im Sinne des § 2 Abs. 1 Satz 1 BLVG an Dienstleistung entfallen.
 - 2. der Zuschlag gemäß Abs. 8 24,5 € beträgt.
 
 ## § 47d
-<!-- {"label":"§ 47d","id":"NOR12112917","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1997"} -->
+<!-- {"label":"§ 47d","id":"NOR40246087","since":"2022-07-29","amended_by":"BGBl. I Nr. 137/2022"} -->
 
 **Dienstfreistellung für Gemeindemandatare**
 § 47d. (1) § 29g ist auf Vertragslehrer mit folgenden Abweichungen anzuwenden:
@@ -1584,39 +1536,43 @@ im Sinne des § 2 Abs. 1 Satz 1 BLVG an Dienstleistung entfallen.
 (2) § 29g ist auf Vertragslehrer, die eine im § 8 Abs. 1 BDG 1979 angeführte Leitungsfunktion ausüben, und auf Klassenlehrer nicht anzuwenden.
 
 ## § 47e
-<!-- {"label":"§ 47e","id":"NOR40168542","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
+<!-- {"label":"§ 47e","id":"NOR12112918","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1997"} -->
 
 **Kündigung der Vertragslehrer des Entlohnungsschemas I L**
 § 47e. Bei Vertragslehrern des Entlohnungsschemas I L mit einer Gesamtverwendungsdauer als Lehrkraft an einer im § 39 Abs. 3 angeführten Einrichtung von weniger als sieben Jahren ist der Kündigungsgrund des § 32 Abs. 4 auch dann erfüllt, wenn der Vertragslehrer nicht mehr innerhalb des Landesschulratsbereiches an einer Schule (oder an mehreren Schulen) zumindest im Ausmaß seiner gesicherten Stunden beschäftigt werden kann. Die im § 32 Abs. 4 enthaltene Kündigungsbeschränkung ist auch in diesem Fall anzuwenden.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12116827","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 48","id":"NOR40160619","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
 
-**Kündigung der Vertragslehrer des Entlohnungsschemas II L**
-§ 48. (1) Die Kündigungsbeschränkung des § 32 Abs. 4 gilt nicht für teilbeschäftigte Vertragslehrer.
-(2) Die Kündigungsfrist beträgt für beide Teile einen Monat und hat mit dem Ablauf eines Kalendermonates zu enden. § 33a ist auf die Vertragslehrer des Entlohnungsschemas II L nicht anzuwenden.
+**Kündigung**
+§ 48. Ein Grund, der den Dienstgeber zur Kündigung berechtigt, liegt auch vor, wenn die Vertragslehrperson aus Gründen, die sie zu vertreten hat oder die in ihrer Person gelegen sind,
+- 1. das in § 38 Abs. 2 Z 2 vorgeschriebene Masterstudium nicht innerhalb von fünf Jahren ab dem Zeitpunkt der erstmaligen Anstellung erfolgreich absolviert hat,
+- 2. das in § 38 Abs. 2 Z 2 vorgeschriebene Masterstudium in den Fällen des § 40 Abs. 2 Z 2 lit. c nicht innerhalb von fünf Jahren ab der Beendigung der Ausbildungsphase erfolgreich absolviert hat,
+- 3. die ergänzende Lehramtsausbildung (§ 38 Abs. 3 Z 3) entgegen der gemäß § 38 Abs. 4 übernommenen Verpflichtung nicht innerhalb von fünf Jahren ab Beginn des Dienstverhältnisses erfolgreich absolviert hat oder
+- 4. das in § 40 Abs. 2 Z 2 lit. b oder c vorgeschriebene Studium nicht innerhalb von fünf Jahren ab Beginn des Dienstverhältnisses erfolgreich absolviert hat.
+Auf die Fünfjahresfrist ist § 32 Abs. 3 sinngemäß anzuwenden.
 
 ## § 48a
-<!-- {"label":"§ 48a","id":"NOR40139722","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
+<!-- {"label":"§ 48a","id":"NOR40160578","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
 
 **Lehrpersonen an Pädagogischen Hochschulen eingegliederten Praxisschulen**
-§ 48a. (1) § 37a Abs. 1 ist auf Lehrpersonen an (privaten) Pädagogischen Hochschulen eingegliederten Praxisschulen nicht anzuwenden.
+§ 48a. (1) §§ 37a Abs. 1 bzw. 90a Abs. 1 sind auf Lehrpersonen an (privaten) Pädagogischen Hochschulen eingegliederten Praxisschulen nicht anzuwenden.
 (2) Eine Verwendung an der Pädagogischen Hochschule außerhalb der Praxisschule ist, soweit sie nicht im Rahmen eines Lehrbeauftragtenverhältnisses erbracht wird, nach den Bestimmungen des § 48c zu behandeln, wobei die Zuweisung der Rektorin oder dem Rektor obliegt.
 (3) Die Leitung der einer Pädagogischen Hochschule eingegliederten Praxisschule gemäß § 22 Abs. 1 Hochschulgesetz 2005 erfolgt im Rahmen einer auf die Dauer von bis zu fünf Schuljahren vorzunehmenden Betrauung. Neuerliche Betrauungen sind zulässig. Die mit der Leitung betraute Lehrperson führt die Verwendungsbezeichnung „Direktorin“ oder „Direktor“.
 
 ## § 48b
-<!-- {"label":"§ 48b","id":"NOR40139723","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
+<!-- {"label":"§ 48b","id":"NOR40160579","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
 
 **An Pädagogische Hochschulen dienstzugeteilte Lehrpersonen**
 § 48b. (1) Auf Lehrpersonen, die einer Pädagogischen Hochschule außerhalb der Praxisschule oder einer privaten Pädagogischen Hochschule außerhalb der Praxisschule, einem Studiengang, Hochschullehrgang oder Lehrgang gemäß § 4 Hochschulgesetz 2005 zur vorübergehenden Dienstleistung zugewiesen sind (§ 6a), sind die §§ 48g, 48h, 48j, 48k, 48l, 48m und § 48n Abs. 2 Z 1 bis 4, Abs. 4 bis 6 sowie gegebenenfalls § 48i anzuwenden. Weiters sind die urlaubsrechtlichen Bestimmungen mit den sich aus § 48n Abs. 2 Z 3 ergebenden Maßgaben anzuwenden; das Ausmaß des Erholungsurlaubes beträgt für Lehrpersonen, deren Dienstzuteilung gemäß Satz 1 vor dem 1. September 2013 begonnen hat und seit diesem Zeitpunkt ununterbrochen andauert, in jedem Kalenderjahr 240 Stunden.
-(2) Das BLVG ist auf gemäß Abs. 1 verwendete Lehrpersonen nicht anzuwenden.
+(2) § 40a bzw. das BLVG sind auf gemäß Abs. 1 verwendete Lehrpersonen nicht anzuwenden.
 (3) Auf gemäß Abs. 1 dienstzugeteilte Lehrpersonen und auf einer Pädagogischen Hochschule oder einer privaten Pädagogischen Hochschule, einem Studiengang oder Lehrgang gemäß § 4 Hochschulgesetz 2005 außerhalb der Praxisschule dienstzugeteilte Landesvertragslehrpersonen sind § 48o Abs. 3 bis 6 und die §§ 48p und 48q anzuwenden.
 
 ## § 48c
-<!-- {"label":"§ 48c","id":"NOR40140350","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
+<!-- {"label":"§ 48c","id":"NOR40160622","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
 
 **An Pädagogischen Hochschulen mitverwendete Lehrpersonen**
-§ 48c. Die Zuweisung zur Mitverwendung an einer Pädagogischen Hochschule ist auf Antrag des Rektorats jeweils für die Periode vom 1. September bis zum 31. August des Folgejahres zulässig, in begründeten Fällen auch für einen Teil dieser Periode.
+§ 48c. Die Zuweisung zur Mitverwendung an einer Pädagogischen Hochschule ist auf Antrag des Rektorats jeweils für die Periode vom 1. September bis zum 31. August des Folgejahres zulässig, in begründeten Fällen auch für einen Teil dieser Periode. Die Zuweisung darf höchstens im Ausmaß von 50% des Beschäftigungsausmaßes einer vollbeschäftigten Lehrperson erfolgen.
 
 ## § 48d
 <!-- {"label":"§ 48d","id":"NOR40189323","since":"2013-10-01","amended_by":"BGBl. I Nr. 119/2016"} -->
@@ -1733,7 +1689,7 @@ gewährt werden. Die Zeit der Freistellung nach Z 2 ist für Rechte, die von der
 (2) Die Vertragshochschullehrperson hat das Recht, eigene wissenschaftlich-berufsfeldbezogene Arbeiten selbstständig zu veröffentlichen. Soweit jedoch die Veröffentlichung unter Berufung auf seine Zugehörigkeit zur Pädagogischen Hochschule erfolgen soll, ist hiefür die Zustimmung des Institutsleiters erforderlich.
 
 ## § 48n
-<!-- {"label":"§ 48n","id":"NOR40172578","since":"2013-10-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 48n","id":"NOR40172580","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Sonderbestimmungen**
 § 48n. (1) Auf Vertragshochschullehrpersonen ist § 27a Abs. 4 nicht anzuwenden.
@@ -1750,7 +1706,7 @@ gewährt werden. Die Zeit der Freistellung nach Z 2 ist für Rechte, die von der
 (7) Das Ausmaß des Erholungsurlaubes beträgt für Vertragshochschullehrpersonen, die vor dem 1. September 2013 in ein (nunmehr) der Pädagogischen Hochschule zugeordnetes Dienstverhältnis aufgenommen worden sind und seit diesem Zeitpunkt ununterbrochen in einem solchen Dienstverhältnis stehen, in jedem Kalenderjahr 240 Stunden.
 
 ## § 48o
-<!-- {"label":"§ 48o","id":"NOR40206306","since":"2015-02-12","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 48o","id":"NOR40206308","since":"2015-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Monatsentgelt und Dienstzulagen**
 § 48o. (1) Auf das Monatsentgelt der Vertragshochschullehrperson sind anzuwenden:
@@ -2129,7 +2085,7 @@ der Semesterstunde anzurechnen.
 (7) Im Falle der Überstellung in die Entlohnungsgruppe u1 richten sich die Entlohnungsstufe und der nächste Vorrückungstermin nach dem Besoldungsdienstalter und der Zeit, die für die Vorrückung gemäß Abs. 2 dritter Satz maßgebend gewesen wäre. Zeiten, in denen die Vorrückung in der früheren Entlohnungsgruppe gehemmt gewesen ist, sind nicht zu berücksichtigen. Abweichend von Abs. 2 beträgt die Verweildauer in der Entlohnungsstufe 1 für neu in die Entlohnungsgruppe u1 überstellte Vertragsbedienstete lediglich ein Jahr.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40047724","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 50","id":"NOR40160581","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
 
 **Abschnitt III**
 **Sonderbestimmungen für Vertragslehrer und Vertragsassistenten an Universitäten**
@@ -2137,7 +2093,7 @@ der Semesterstunde anzurechnen.
 § 50. (1) Die §§ 155 bis 160a, der Unterabschnitt E des 6. Abschnittes des Besonderen Teiles sowie die Anlage 1 Z 21a des BDG 1979 sind auf Vertragslehrer, die ausschließlich an Universitäten verwendet werden, sinngemäß mit der Maßgabe anzuwenden, daß der Verwendungsgruppe L 1 die Entlohnungsgruppe l 1 des Entlohnungsschemas I L entspricht.
 (2) Auf die im Abs. 1 angeführten Vertragslehrer sind, soweit in diesem Abschnitt nicht anderes bestimmt ist, folgende Bestimmungen anzuwenden:
 - 1. Abschnitt I ausgenommen § 1 Abs. 3 Z 2 und § 30 Abs. 5 und 6 ,
-- 2. die für Vertragslehrer der Entlohnungsgruppe l 1 des Entlohnungsschemas I L geltenden Bestimmungen der §§ 38, 41, 45 und 92c.
+- 2. die für Vertragslehrer der Entlohnungsgruppe l 1 des Entlohnungsschemas I L geltenden Bestimmungen der §§ 90b, 90e, 91 und 91l.
 - 3. (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
 (3) Die §§ 47a bis 50 (Dienstzeit) des BDG 1979 sind auf die im Abs. 1 angeführten Vertragslehrer nicht anzuwenden.
 
@@ -3003,7 +2959,7 @@ gilt § 4a Abs. 4 mit der Maßgabe, daß Zeiten, die vor dem Beginn des Jahres 1
 § 83b. § 29c Abs. 4 Z 2 lit. e gilt nur für am 1. Jänner 2005 noch nicht beendete und nach dem 31. Dezember 2004 neu angetretene Karenzurlaube.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40172488","since":"2014-01-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 84","id":"NOR40172487","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Abfertigung**
 § 84. (1) Auf die nachstehend angeführten Vertragsbediensteten sind die folgenden Abs. 1a bis 8 anzuwenden:
@@ -3164,7 +3120,7 @@ gebühren für die Dauer einer im Abs. 3 umschriebenen Verwendung eine Ergänzun
 (11) Auf Überleitungserklärungen, die auf Grund des § 89 in der bis zum Ablauf des 31. Dezember 2001 geltenden Fassung abgegeben worden sind, ist § 89 in der bis zum Ablauf des 30. Juni 2002 geltenden Fassung weiterhin anzuwenden.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12116856","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 90","id":"NOR40172489","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **3. Unterabschnitt**
 **Vertragslehrer**
@@ -3180,8 +3136,59 @@ so gebührt ihm unter den Voraussetzungen der Abs. 2 oder 3 eine Ergänzungszula
 - 2. der Dienstzulage, die ihm in diesem Fall gemäß § 60 Abs. 1 Z 1 des Gehaltsgesetzes 1956 in Verbindung mit § 41 Abs. 2 gebührt hätte.
 (4) Im übrigen teilt die Ergänzungszulage das rechtliche Schicksal der Dienstzulage, die im Fall des Verbleibens in der Entlohnungsgruppe l 2a 1 gemäß den §§ 59 Abs. 5 Z 1 und 60 Abs. 1 Z 1 des Gehaltsgesetzes 1956 in Verbindung mit § 41 Abs. 2 gebührt hätte.
 
+## § 90a
+<!-- {"label":"§ 90a","id":"NOR40160550","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+**Ausschreibung und Besetzung freier Planstellen für Vertragslehrer**
+§ 90a. (1) Der Besetzung einer freien Planstelle (einschließlich Leiterstellen) eines Vertragslehrers des Entlohnungsschemas I L oder II L hat ein Ausschreibungs- und Bewerbungsverfahren voranzugehen. Auf dieses Verfahren sind die §§ 203 bis 203l und 207 bis 207m BDG 1979 nach Maßgabe der folgenden Absätze sinngemäß anzuwenden.
+(2) Ist eine Planstelle unvorhergesehen frei geworden und ist sie so rasch zu besetzen, daß zuvor ein Ausschreibungs- und Bewerbungsverfahren nicht mehr durchführbar ist, kann sie bis zum Ende des laufenden Unterrichtsjahres auch ohne Durchführung eines solchen Verfahrens mit einem Vertragslehrer besetzt werden. Dabei sind Personen nach sinngemäßer Anwendung der Kriterien der §§ 203h bis 203l BDG 1979 heranzuziehen.
+(3) Nach Abs. 2 aufgenommene Vertragslehrer dürfen jedoch über das Ende des laufenden Unterrichtsjahres hinaus nur auf Grund des Ergebnisses eines Ausschreibungs- und Bewerbungsverfahrens gemäß Abs. 1 verwendet werden.
+(4) Bewerben sich um eine ausgeschriebene Planstelle ausschließlich Personen, die die vorgeschriebenen Einreihungsvoraussetzungen nicht aufweisen, dürfen auch solche Personen als Vertragslehrer aufgenommen werden, wenn sie die Erfordernisse des Art. X des Bundesgesetzes BGBl. Nr. 350/1982 erfüllen. Unter mehreren solcher Personen sind zur Aufnahme heranzuziehen:
+- 1. zunächst jene mit einer mindestens zweijährigen erfolgreichen Verwendung als Lehrer,
+- 2. sodann jene, die die höchst- und bestmögliche einschlägige Qualifikation für die vorgesehene Verwendung besitzen.
+(5) Abs. 1 bis 4 ist auf Vertragslehrer an Pädagogischen Hochschulen und auf Vertragslehrer im Bereich der Justizanstalten nicht anzuwenden.
+
+## § 90b
+<!-- {"label":"§ 90b","id":"NOR40160551","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+**Dienstvertrag**
+§ 90b. (1) Der Vertragslehrer gilt als vollbeschäftigt (§ 4 Abs. 2 Z 6), wenn seine Wochenstundenanzahl das Ausmaß der Lehrverpflichtung erreicht, die für seine Fachgruppe oder für die seiner Entlohnungsgruppe entsprechende Verwendungsgruppe der im öffentlich-rechtlichen Dienstverhältnis stehenden Lehrer jeweils festgesetzt ist. Bei Vertragslehrern, die als Erzieher verwendet werden, ist das Ausmaß der ihrer Tätigkeit entsprechenden Wochenstundenanzahl eines Lehrers im Dienstvertrag festzulegen. Für diese Festlegung ist § 10 BLVG, BGBl. Nr. 244/1965 anzuwenden.
+(2) Das Dienstverhältnis gilt auch dann auf bestimmte Zeit eingegangen (§ 4 Abs. 3), wenn es von vornherein auf Unterrichtsperioden (Schuljahr, Semester, Trimester und dergleichen) abgestellt ist.
+(3) (Anm.: aufgehoben durch BGBl. Nr. 522/1995)
+
+## § 90d
+<!-- {"label":"§ 90d","id":"NOR40160553","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+**Entlohnungsgruppen des Entlohnungsschemas I L**
+§ 90d. (1) Das Entlohnungsschema I L umfasst die Entlohnungsgruppen l ph, l 1, l 2a 2, l 2a 1, l 2b 1 und l 3.
+(2) Die im § 4a, im § 202 BDG 1979 und in der Anlage 1 zum BDG 1979 sowie in den hiezu ergangenen Übergangsregelungen enthaltenen Bestimmungen über die Ernennungserfordernisse für Lehrer gelten als Bestimmungen über die Voraussetzungen für die Einreihung in die Entlohnungsgruppen l ph, l 1, l 2 und l 3. Hiebei entsprechen
+der Verwendungsgruppe L PH die Entlohnungsgruppe l ph,
+der Verwendungsgruppe L 1 die Entlohnungsgruppe l 1,
+der Verwendungsgruppe L 2a 2 die Entlohnungsgruppe l 2a 2,
+der Verwendungsgruppe L 2a 1 die Entlohnungsgruppe l 2a 1,
+der Verwendungsgruppe L 2b 1 die Entlohnungsgruppe l 2b 1 und
+der Verwendungsgruppe L 3 die Entlohnungsgruppe l 3.
+(3) Wenn es für sie günstiger ist, sind Vertragslehrer des Entlohnungsschemas I L abweichend vom Abs. 2 in die Entlohnungsgruppe l 2b 1 einzureihen:
+- 1. bei Verwendung als Lehrer an Berufsschulen, für den Fachunterricht an gewerblichen, technischen und kunstgewerblichen Fachschulen, an höheren technischen und gewerblichen Lehranstalten sowie für Werken und den praktischen Unterricht an Werkschulheimen: Personen, die die entsprechende Lehrbefähigung noch nicht erlangt haben, jedoch die Zulassungsvoraussetzungen nach § 51 des Hochschulgesetzes 2005 erfüllen,
+- 2. bei Verwendung als
+  - a) Lehrer für Unterrichtsgegenstände der Didaktik und Praxis an Bildungsanstalten für Kindergartenpädagogik und an Bildungsanstalten für Sozialpädagogik oder
+  - b) Übungskindergärtnerinnen oder Übungshorterzieherinnen an Übungskindergärten oder Übungshorten oder
+  - c) Sonderkindergärtnerinnen in der qualifizierten Betreuung behinderter Kinder an Übungskindergärten:
+Personen, die je nach Verwendung die Befähigungsprüfung für Kindergärtnerinnen (und Horterzieherinnen) oder die Reife- und Befähigungsprüfung für Kindergärten (und Horte) oder die Befähigungsprüfung für Erzieher oder die Reife- und Befähigungsprüfung für Erzieher aufweisen.
+(4) Wenn es für sie günstiger ist, sind Vertragslehrer des Entlohnungsschemas I L abweichend vom Abs. 2 in die Entlohnungsgruppe l 2a 1 einzureihen, wenn sie
+- 1. als Sonderkindergärtnerinnen in der qualifizierten Betreuung behinderter Kinder an Übungskindergärten verwendet werden und
+  - 2. a) eine Befähigungsprüfung für Kindergärtnerinnen (und Horterzieherinnen) gemeinsam mit einer Reife- und Diplomprüfung bzw. Reifeprüfung an einer höheren Schule oder eine Reife- und Befähigungsprüfung für Kindergärten (und Horte) und
+  - b) eine Befähigungsprüfung für Sonderkindergärtnerinnen oder für Sonderkindergärten und Frühförderung
+aufweisen.
+(5) Die Nichterfüllung nachstehender gemäß Abs. 2 vorgeschriebener Voraussetzungen für die Einreihung in die Entlohnungsgruppen kann aus dienstlichen Gründen nachgesehen werden, wenn ein gleich geeigneter Bewerber, der allen Erfordernissen entspricht, nicht vorhanden ist:
+- 1. Zurücklegung einer Berufspraxis nach Abschluss der vorgeschriebenen Ausbildung gemäß § 202 Abs. 1 BDG 1979,
+- 2. Berufspraxis gemäß Anlage 1 Z 23.1 Abs. 2 und 3 BDG 1979,
+- 3. Berufspraxis gemäß Anlage 1 Z 23.1 Abs. 5 lit. b BDG 1979,
+- 4. Unterrichtspraktikum gemäß Anlage 1 Z 23.1 Abs. 7 BDG 1979,
+- 5. Berufspraxis gemäß Anlage 1 Z 24.1 Abs. 3 BDG 1979.
+
 ## § 90f
-<!-- {"label":"§ 90f","id":"NOR40179404","since":"2015-02-12","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 90f","id":"NOR40179093","since":"2015-09-01","amended_by":"BGBl. I Nr. 164/2015"} -->
 
 **Überstellung**
 § 90f. (Anm.: Abs. 1 bis 3 treten mit 1.9.2015 in Kraft. Bis zum Ablauf des 31.8.2015 sind diese Bestimmungen in § 42 Abs. 1 bis 3 in Geltung.)
@@ -3199,16 +3206,148 @@ bei der Anwendung des § 15 Abs. 4 und 5 als Vertragsbedienstete, die eine Hochs
 - 2. in der Entlohnungsgruppe l 1 insgesamt das Ausmaß von fünf Jahren
 nicht überschreiten.
 
+## § 90g
+<!-- {"label":"§ 90g","id":"NOR40160556","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+§ 90g. § 64a des Gehaltsgesetzes ist auf Lehrer an Volksschulen und Religionslehrer an Volksschulen des Entlohnungsschemas I L der Entlohnungsgruppe l 2a 2 mit der Maßgabe anzuwenden, daß an die Stelle der angeführten Verwendungsgruppen die gemäß § 90d Abs. 2 entsprechenden Entlohnungsgruppen treten.
+
+## § 90h
+<!-- {"label":"§ 90h","id":"NOR40160557","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+**Einreihung in das Entlohnungsschema II L**
+§ 90h. (1) Eine Einreihung in das Entlohnungsschema II L ist für Vertragslehrer vorgesehen, die ausschließlich in nicht gesicherter Verwendung stehen. Ebenso sind Vertragslehrer an Volksschulen, Neuen Mittelschulen, Haupt- und Sonderschulen, an Polytechnischen Schulen und an Berufsschulen, die nicht für eine dauernde Beschäftigung mit mehr als zehn Wochenstunden aufgenommen werden, in das Entlohnungsschema II L einzureihen.
+(2) Als nicht gesicherte Verwendung gelten
+- 1. Verwendung zur Vertretung einer konkret bestellten Person (konkret bestellter Personen),
+- 2. Verwendung im Rahmen eines Schulversuches, wenn dessen Änderung oder Wegfall zu einem Entfall von Werteinheiten oder zum Entfall von Stunden eines bestimmten Unterrichtsgegenstandes führen kann,
+- 3. Verwendung in Gegenständen, die an einer Schule im Rahmen ihrer Schulautonomie geschaffen wurden,
+- 4. Verwendung in Freigegenständen und unverbindlichen Übungen,
+- 5. Verwendung in der Nachmittagsbetreuung,
+- 6. Verwendung in der Lehrerreserve,
+- 7. sonstige Verwendung, die als solche aus wichtigen organisatorischen Gründen nur für einen von vornherein begrenzten Zeitraum vorgesehen ist.
+(3) In den Fällen des Abs. 1 erster Satz ist im Dienstvertrag anzugeben, für welche der im Abs. 2 angeführten Verwendungen das Dienstverhältnis eingegangen wird.
+(4) § 4 Abs. 4 ist auf Vertragslehrer des Entlohnungsschemas II L nicht anzuwenden.
+
+## § 90i
+<!-- {"label":"§ 90i","id":"NOR40160558","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+**Vertretung**
+§ 90i. (1) Eine Vertretung gemäß § 90h Abs. 2 Z 1 liegt vor, wenn die vertretene Person
+- 1. zur Gänze abwesend oder deren Lehrverpflichtung herabgesetzt oder ermäßigt ist oder diese Person eine Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG ausübt oder
+- 2. einen Teil oder alle der ursprünglich für sie in Betracht gekommenen Stunden nicht unterrichtet, weil sie ihrerseits eine Vertretung nach Z 1 oder eine Vertretung übernommen hat, die durch einen solchen Vertretungsfall oder mehrere solcher Vertretungsfälle erforderlich geworden ist.
+(2) Abs. 1 Z 2 gilt auch für den Fall, daß eine Vertretung über mehrere Zwischenvertreter erfolgt, setzt aber in allen Fällen voraus, daß die Vertretung letztlich auf einen Vertretungsfall nach Abs. 1 Z 1 an derselben Schule zurückzuführen ist.
+(3) Im Fall des § 90h Abs. 2 Z 1 hat der Dienstvertrag den Namen der vertretenen Person (die Namen der vertretenen Personen) zu enthalten.
+
+## § 90j
+<!-- {"label":"§ 90j","id":"NOR40160559","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+**Dauer des Dienstverhältnisses im Entlohnungsschema II L**
+§ 90j. (1) Dienstverträge für Unterrichtstätigkeiten, die vor dem 1. Februar des betreffenden Unterrichtsjahres beginnen und mit dem Unterrichtsjahr enden, haben als Ende des Dienstverhältnisses an Stelle des Endes des Unterrichtsjahres das Ende des betreffenden Schuljahres vorzusehen.
+(2) Abs. 1 gilt nicht für eine Vertretung gemäß § 90h Abs. 2 Z 1, wenn anzunehmen ist, daß der Anlaß für die Vertretung während der Hauptferien entfällt und ein Dienstverhältnis für eine andere Verwendung ab dem Beginn des anschließenden Unterrichtsjahres nicht vorgesehen ist.
+
+## § 90l
+<!-- {"label":"§ 90l","id":"NOR40160561","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+**Einrechnung in die Gesamtverwendungsdauer**
+§ 90l. (1) In die im § 90c Abs. 3, im § 90k Abs. 1 und im § 91f angeführte Gesamtverwendungsdauer sind bis zum Höchstausmaß von insgesamt zwei Jahren einzurechnen:
+- 1. Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG,
+- 2. Zeiten einer Karenz nach dem MSchG oder dem VKG und
+- 3. Zeiten eines Präsenz- oder Ausbildungs- oder Zivildienstes.
+(2) Voraussetzung für die Einrechnung in die Höchstdauer ist, daß der Vertragslehrer im letzten Unterrichtsjahr seiner Einreihung in das Entlohnungsschema II L mindestens während eines Semesters tatsächlich Unterricht erteilt hat.
+
+## § 90s
+<!-- {"label":"§ 90s","id":"NOR40160568","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+**Auszahlung der Jahresentlohnung und der Zulagen**
+§ 90s. (1) Die Jahresentlohnung ist in zwölf gleich hohen Teilbeträgen als Monatsentgelt auszuzahlen.
+(2) Wechselt das vertragliche Beschäftigungsausmaß, so ist dies bei der Bemessung des Monatsentgelts anteilsmäßig zu berücksichtigen.
+(3) Hat das Dienstverhältnis nicht während des gesamten Unterrichtsjahres angedauert oder hat das vertragliche Beschäftigungsausmaß während des Unterrichtsjahres gewechselt, so ist dies bei der Bemessung des Monatsentgeltes in den Hauptferien entsprechend zu berücksichtigen. Dies gilt nicht, wenn der Vertragslehrer spätestens ab Oktober des folgenden Schuljahres wieder als Lehrkraft beim selben Dienstgeber tätig ist.
+(4) Endet das Dienstverhältnis vor Ablauf des Unterrichtsjahres, so gebührt dem Vertragslehrer für die Zeit seiner Verwendung in diesem Unterrichtsjahr an Stelle des Monatsentgeltes nach Abs. 1 ein Monatsentgelt in der Höhe von einem Zehntel der Jahresentlohnung.
+(5) Die Abs. 1 bis 4 gelten auch für die Berechnung der monatlichen Teilbeträge der im § 8a Abs. 1 Satz 2 angeführten Zulagen. Soweit Zulagen nach diesem Bundesgesetz nicht in Form einer Jahresentlohnung, sondern in monatlichen Beträgen ausgedrückt sind, ist vom zwölffachen Monatsbetrag auszugehen.
+(6) Dem Vertragslehrer des Entlohnungsschemas II L gebühren auch Sonderzahlungen nach § 8a Abs. 2.
+
+## § 90t
+<!-- {"label":"§ 90t","id":"NOR40160569","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+**Vergütungen und Abgeltungen**
+§ 90t. Den Vertragslehrern des Entlohnungsschemas II L gebühren bei Vorliegen der gesetzlichen Voraussetzungen
+- 1. die Vergütung für die Führung der Klassenvorstandsgeschäfte nach den §§ 61a, 61c und 61e Abs. 1 Z 1 und Abs. 2 Z 1,
+- 2. die Vergütung für Kustodiate und Nebenleistungen nach den §§ 61b, 61d und 61e Abs. 1 Z 2 und 3 und Abs. 2 Z 2 bis 4,
+- 3. die Abgeltung für mehrtägige Schulveranstaltungen nach § 63a,
+- 4. die Abgeltungen im Zusammenhang mit abschließenden Prüfungen nach § 63b in Verbindung mit § 116e und
+- 5. die Abgeltung für die individuelle Lernbegleitung nach § 63c
+des Gehaltsgesetzes 1956.
+
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40125787","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 91","id":"NOR40172493","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 § 91. (1) § 39 Abs. 2 und 3 und § 47e sind auf Vertragslehrer nicht anzuwenden, die
 - 1. schon vor dem 1. Jänner 1996 dem Entlohnungsschema I L angehört haben und
 - 2. seither ununterbrochen in einem Dienstverhältnis (in Dienstverhältnissen) zu einer inländischen Gebietskörperschaft (zu inländischen Gebietskörperschaften) stehen.
 (2) Zeiten einer Gesamtverwendungsdauer als Lehrkraft gemäß § 39 Abs. 3, § 42e Abs. 1 und § 47e können auch vor dem 1. Jänner 1996 zurückgelegt worden sein.
 
+## § 91a
+<!-- {"label":"§ 91a","id":"NOR40160571","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+**Ansprüche bei Dienstverhinderung**
+§ 91a. (1) Für die Vertragslehrer des Entlohnungsschemas II L treten folgende Bestimmungen an die Stelle des § 24.
+(2) Ist der Vertragslehrer nach Antritt des Dienstes durch Unfall oder Krankheit an der Dienstleistung verhindert, ohne daß er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er den Anspruch auf das Monatsentgelt bis zur Dauer von 42 Kalendertagen. In besonderen Ausnahmefällen kann dem Vertragslehrer über den angegebenen Zeitraum hinaus bis zur Dauer von weiteren 42 Kalendertagen das Monatsentgelt in voller Höhe zuerkannt werden, wenn seine weitere Verwendung infolge seiner besonderen Eignung für die ihm übertragenen Pflichten oder mangels eines anderen Bewerbers unbedingt nötig ist.
+(3) Dauert die Dienstverhinderung über den im Abs. 2 bestimmten Zeitraum hinaus an, so gebührt dem Vertragslehrer für den gleichen Zeitraum 50 vH des Monatsentgeltes. Der zweite Satz des Abs. 2 findet mit der Abweichung Anwendung, daß an Stelle des vollen Monatsentgeltes 50 vH des Monatsentgeltes gewährt werden können.
+(4) Die Leistungen des Dienstgebers nach den Abs. 2 und 3 sind in jedem Falle mit dem Ende des Dienstverhältnisses einzustellen.
+(5) Tritt innerhalb von sechs Monaten nach Wiederantritt des Dienstes abermals eine Dienstverhinderung durch Krankheit oder infolge desselben Unfalles ein, so gilt sie als Fortsetzung der früheren Dienstverhinderung.
+(6) Das Dienstverhältnis endet mit dem Ablauf des Zeitraumes, für welchen der Vertragslehrer auf Grund der Bestimmungen der Abs. 2 und 3 entlohnt wird, es sei denn, daß vorher seine Fortsetzung vereinbart wurde.
+(7) (Anm.: aufgehoben durch BGBl. I Nr. 111/2010)
+(8) Die Bestimmungen des § 24a sind mit der Abweichung anzuwenden, daß die Dienstbefreiung als Dienstverhinderung im Sinne des § 91a Abs. 2 bis 6 gilt.
+
+## § 91b
+<!-- {"label":"§ 91b","id":"NOR40160572","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+**Verwendungsbezeichnung**
+§ 91b. (1) Vertragslehrer führen:
+- 1. in den Entlohnungsgruppen l ph und l 1 die Verwendungsbezeichnung „Professor“,
+- 2. in den Entlohnungsgruppen l 2 und l 3 je nach Verwendung die Verwendungsbezeichnung „Berufsschullehrer“, „Erzieher“, „Fachlehrer“, „Kindergärtner“, „Sonderkindergärtner“, „Sonderschullehrer“ oder „Praxisschullehrer“.
+(2) Abweichend von Abs. 1 führt:
+- 1. der Leiter einer Schule oder eines Bundeskonvikts die Verwendungsbezeichnung „Direktor“,
+- 2. der Vorstand einer Abteilung einer Lehranstalt im Sinne schulrechtlicher Vorschriften die Verwendungsbezeichnung „Abteilungsvorstand“,
+- 3. der Fachvorstand im Sinne schulrechtlicher Vorschriften die Verwendungsbezeichnung „Fachvorstand“,
+- 4. der Erziehungsleiter an einer Internatsschule des Bundes die Verwendungsbezeichnung „Erziehungsleiter“.
+(3) Vertragslehrerinnen führen die Verwendungsbezeichnungen, soweit dies sprachlich möglich ist, in der weiblichen Form.
+
+## § 91e
+<!-- {"label":"§ 91e","id":"NOR40160575","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+**Dienstfreistellung für Gemeindemandatare**
+§ 91e. (1) § 29g ist auf Vertragslehrer mit folgenden Abweichungen anzuwenden:
+- 1. Durch die Gewährung der erforderlichen freien Zeit gemäß § 29g Abs. 2 Z 2 dürfen nicht mehr als 36 und bei Bürgermeistern nicht mehr als 72 Unterrichtsstunden je Schuljahr entfallen.
+- 2. Die Gewährung der erforderlichen freien Zeit soll im Monatsdurchschnitt eines Semesters vier Unterrichtsstunden, bei Bürgermeistern acht Unterrichtsstunden nicht überschreiten.
+- 3. Die Dienstfreistellung darf das Ausmaß von 90 Unterrichtsstunden je Semester nicht übersteigen und ist in vollen Unterrichtsstunden zu gewähren. Sie soll im Monatsdurchschnitt innerhalb eines Semesters 20 Stunden nicht überschreiten. In einer Kalenderwoche darf höchstens die Hälfte der als Monatsdurchschnitt festgelegten Dienstfreistellung in Anspruch genommen werden.
+- 4. Für die Tätigkeit als Gemeindemandatar darf eine über die Maßnahmen nach Z 1 bis 3 hinausgehende Lehrpflichtermäßigung nicht gewährt werden.
+- 5. Die datums- und uhrzeitmäßige Festlegung nach § 29g Abs. 5 ist nicht erforderlich, wenn die Zeit der Dienstfreistellung auf Grund der Lehrfächerverteilung im Stundenplan bereits berücksichtigt ist.
+(2) § 29g ist auf Vertragslehrer, die eine im § 8 Abs. 1 BDG 1979 angeführte Leitungsfunktion ausüben, und auf Klassenlehrer nicht anzuwenden.
+
+## § 91g
+<!-- {"label":"§ 91g","id":"NOR40160577","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+**Kündigung der Vertragslehrer des Entlohnungsschemas II L**
+§ 91g. (1) Die Kündigungsbeschränkung des § 32 Abs. 4 gilt nicht für teilbeschäftigte Vertragslehrer.
+(2) Die Kündigungsfrist beträgt für beide Teile einen Monat und hat mit dem Ablauf eines Kalendermonates zu enden. § 33a ist auf die Vertragslehrer des Entlohnungsschemas II L nicht anzuwenden.
+
+## § 91j
+<!-- {"label":"§ 91j","id":"NOR40160585","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+§ 91j. Eine befristete Fortsetzung des Dienstverhältnisses mit einem Vertragslehrer, dem der Bund die Möglichkeit einräumt, im Rahmen eines Abkommens mit einem ausländischen Rechtsträger
+- 1. an einer zweisprachigen Schule im Ausland zu unterrichten oder
+- 2. in der Betreuung und Unterstützung von Deutschlehrern im Unterricht an Schulen im Ausland oder in der Aus- und Fortbildung solcher Lehrer oder in der Betreuung von Bildungsprojekten tätig zu sein,
+gilt nicht als Verlängerung des Dienstverhältnisses nach § 4 Abs. 4.
+
+## § 91k
+<!-- {"label":"§ 91k","id":"NOR40160586","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+**Lehrer an Akademien für Sozialarbeit**
+§ 91k. (1) § 248b Abs. 1 bis 3 BDG 1979 ist auf Vertragslehrer der Entlohnungsgruppen l 2, l 1 und l pa an Akademien für Sozialarbeit anzuwenden. Auf Lehrer der Entlohnungsgruppe l pa sind die für Lehrer der Entlohnungsgruppe l ph geltenden Entgeltansätze anzuwenden.
+(2) Der Rechtsträger des Fachhochschul-Studienganges hat dem Bund den dem Ausmaß der Verwendung des Vertragslehrers am Fachhochschul-Studiengang entsprechenden Aktivitätsaufwand samt Nebenkosten zu erstatten.
+
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40066764","since":"2005-08-10","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 92","id":"NOR12116858","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
 § 92. Eine befristete Fortsetzung des Dienstverhältnisses mit einem Vertragslehrer, dem der Bund die Möglichkeit einräumt, im Rahmen eines Abkommens mit einem ausländischen Rechtsträger
 - 1. an einer zweisprachigen Schule im Ausland zu unterrichten oder
@@ -3216,20 +3355,14 @@ nicht überschreiten.
 gilt nicht als Verlängerung des Dienstverhältnisses nach § 4 Abs. 4.
 
 ## § 92a
-<!-- {"label":"§ 92a","id":"NOR40072806","since":"2007-10-01","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 92a","id":"NOR40031301","since":"2002-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 **Lehrer an Akademien für Sozialarbeit**
 § 92a. (1) § 248b Abs. 1 bis 3 BDG 1979 ist auf Vertragslehrer der Entlohnungsgruppen l 2, l 1 und l pa an Akademien für Sozialarbeit anzuwenden. Auf Lehrer der Entlohnungsgruppe l pa sind die für Lehrer der Entlohnungsgruppe l ph geltenden Entgeltansätze anzuwenden.
 (2) Der Rechtsträger des Fachhochschul-Studienganges hat dem Bund den dem Ausmaß der Verwendung des Vertragslehrers am Fachhochschul-Studiengang entsprechenden Aktivitätsaufwand samt Nebenkosten zu erstatten.
 
-## § 92b
-<!-- {"label":"§ 92b","id":"NOR40034719","since":"2002-09-01"} -->
-
-**Entlohnungsgruppen l 2b 2 und l 2b 3**
-§ 92b. Die Entlohnungsgruppen l 2b 2 und l 2b 3 werden aufgelassen. Vertragslehrer, die am 31. August 2002 einer dieser Entlohnungsgruppen angehören und nicht mit Ablauf dieses Tages aus dem Dienstverhältnis ausscheiden, sind mit Wirksamkeit vom 1. September 2002 Vertragslehrer der Entlohnungsgruppe l 2a 1 des betreffenden Entlohnungsschemas. Auf diese Überleitung sind bei Lehrern des Entlohnungsschemas I L die Überstellungsbestimmungen des § 15 anzuwenden.
-
 ## § 92c
-<!-- {"label":"§ 92c","id":"NOR40134046","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 92c","id":"NOR40033163","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 **Abfertigung der Vertragslehrer**
 § 92c. (1) § 84 Abs. 2 Z 1 ist nicht anzuwenden, wenn das Dienstverhältnis auf die Dauer von Unterrichtsperioden (§ 38 Abs. 2) eingegangen und ohne Unterbrechung erneuert oder verlängert wurde. Schulferien gelten dabei nicht als Unterbrechung im Sinne dieser Bestimmung.
@@ -3239,7 +3372,7 @@ gilt nicht als Verlängerung des Dienstverhältnisses nach § 4 Abs. 4.
 (5) Ist ein Vertragslehrer des Entlohnungsschemas II L aus dem Dienstverhältnis ausgeschieden und wird er innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in ein öffentlichrechtliches Dienstverhältnis zu einer inländischen Gebietskörperschaft aufgenommen, so hat er dem Bund die anlässlich der Beendigung des bisherigen Dienstverhältnisses erhaltene Abfertigung zurückzuerstatten.
 
 ## § 92d
-<!-- {"label":"§ 92d","id":"NOR40139746","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
+<!-- {"label":"§ 92d","id":"NOR40172497","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **3a. Unterabschnitt**
 **Vertragshochschullehrpersonen**
@@ -3466,7 +3599,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40172502","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 100","id":"NOR40172503","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
@@ -3857,3 +3990,31 @@ im Sinne des Abschnittes IV des Vertragsbedienstetengesetzes 1948.
 **(Anm.: aus BGBl. I Nr. 135/2009, zu den §§ 1b, 29f und 29k, BGBl. Nr. 86/1948)**
 (1) Art. 2 (Änderung des Allgemeinen Bürgerlichen Gesetzbuchs), Art. 3 (Änderung des Ehegesetzes), Art. 4 (Änderung des Fortpflanzungsmedizingesetzes), Art. 6 (Änderung der Jurisdiktionsnorm), Art. 7 (Änderung des Strafgesetzbuches), Art. 27 (Änderung des Einkommensteuergesetzes 1988), Art. 28 (Änderung des Körperschaftsteuergesetzes 1988), Art. 29 (Änderung des Umsatzsteuergesetzes 1994), Art. 30 (Änderung des Bewertungsgesetzes 1955), Art. 31 (Änderung des Gebührengesetzes 1957), Art. 33 (Änderung der Bundesabgabenordnung), Art. 34 (Änderung des Alkoholsteuergesetzes), Art. 61 (Änderung des Ärztegesetzes 1998), Art. 62 (Änderung des Gehaltskassengesetzes 2002), Art. 63 (Änderung des Apothekengesetzes), Art. 72 (Änderung des Studienförderungsgesetzes), Art. 76 (Änderung des Entwicklungshelfergesetzes), Art. 77 (Änderung des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes – Statut) und Art. 78 (Bundesgesetz über die Einräumung von Privilegien und Immunitäten an internationale Organisationen) treten mit 1. Jänner 2010 in Kraft.
 (2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40160620","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+**Anlage 2 zu § 38**
+(1) Das Lehramtsstudium im Bereich der Allgemeinbildung hat einen Arbeitsaufwand von zumindest 300 ECTS-Anrechnungspunkte zu umfassen. Davon abweichend hat das Lehramtsstudium im Bereich der Berufsbildung in den dafür festgelegten Einsatzbereichen zumindest 240 ECTS-Anrechnungspunkte zu umfassen.
+(2) Im Rahmen des Lehramtsstudiums nach Abs. 1 hat die Entwicklung professionsorientierter Kompetenzen wie allgemeine pädagogische Kompetenzen, fachliche und didaktische Kompetenzen, Diversitäts- und Genderkompetenzen, soziale Kompetenzen und Professionsverständnis zu erfolgen. Im Rahmen des Studiums nach Abs. 1 sind nachweislich angemessene Kenntnisse in den in Abs. 3 bis 5 angeführten Studienbereichen zu erwerben.
+(3) Für den Einsatz an Volksschulen ein Bachelor- und Masterstudium zur Erlangung eines Lehramtes im Bereich der Primarstufe im Gesamtausmaß von zumindest 300 ECTS-Anrechnungspunkten:
+- 1. allgemeine bildungswissenschaftliche Grundlagen im Ausmaß von zumindest 60 ECTS-Anrechnungspunkten,
+- 2. Elementar- und Primarstufenpädagogik und – didaktik mit Schwerpunkt im jeweiligen Altersbereich (Elementar- oder Primarstufe) im Ausmaß von 120 bis 130 ECTS-Anrechnungspunkten, wobei der Anteil der Fachdidaktik zumindest 20 % zu umfassen hat,
+- 3. Schwerpunkt (z. B. in einem fachlichen Bildungsbereich oder einem pädagogischen Schwerpunkt) im Ausmaß von 60 bis 80 ECTS-Anrechnungspunkten sowie
+- 4. die Absolvierung von pädagogisch-praktischen Studienanteilen im Gesamtstudium im Ausmaß von zumindest 40 ECTS-Anrechnungspunkten.
+(4) Für den Einsatz in allgemeinbildenden Unterrichtsgegenständen an allen Schulen der Sekundarsstufe ein Bachelor- und Masterstudium zur Erlangung eines Lehramtes im Bereich der Sekundarstufe (Allgemeinbildung) im Gesamtausmaß von zumindest 330 ECTS-Anrechnungspunkten:
+- 1. allgemeine bildungswissenschaftliche Grundlagen im Ausmaß von zumindest 60 ECTS-Anrechnungspunkten,
+- 2. pro Unterrichtsgegenstand im Ausmaß von 95 bis 115 ECTS-Anrechnungspunkten für unterrichtsgegenstandsbezogene Fachwissenschaften und Fachdidaktik bzw. für mehr als zwei sich gegenseitig inhaltlich überschneidende Unterrichtsgegenstände (kohärentes Fächerbündel) im Ausmaß von 190 bis 230 ECTS-Anrechnungspunkten, wobei der Anteil der Fachdidaktik vom Gesamtausmaß der unterrichtsgegenstandsbezogenen Fachwissenschaften und Fachdidaktik zumindest 20 % zu umfassen hat, oder
+- 3. statt des zweiten Unterrichtsgegenstandes eine pädagogische Spezialisierung im Umfang von 95 bis 115 ECTS-Anrechnungspunkte sowie
+- 4. die Absolvierung von pädagogisch-praktischen Studienanteilen im Gesamtstudium im Ausmaß von zumindest 40 ECTS-Anrechnungspunkten.
+(5) Im Rahmen der allgemeinen bildungswissenschaftlichen Grundlagen gemäß Abs. 3 Z 1 und Abs. 4 Z 1 sind nachweislich angemessene Kenntnisse über jedenfalls folgende Wissensgebiete zu erwerben:
+- 1. Erziehungs- und bildungswissenschaftliche Grundlagen,
+- 2. Bildung in Österreich und ihre Organisation (Schule und andere Bildungsorganisationen),
+- 3. Diagnostik und Förderung,
+- 4. Individualisierung und Personalisierung des Lernens,
+- 5. Unterrichtsführung und Entwicklung von Lernumgebungen,
+- 6. Gestaltung und Evaluation von Bildungsprozessen, Instrumente der Qualitätssicherung an österreichischen Schulen,
+- 7. Pädagogische Qualitätsentwicklung und Professionalitätsentwicklung und
+- 8. Kommunikation und Elternarbeit.
+Der Nachweis der Kenntnisse ist durch positiv abgelegte Prüfungen und/oder positiv beurteilte schriftliche Arbeiten einschließlich der Arbeit nach Abs. 6 zu erbringen, wobei der Gegenstand der Prüfung oder Arbeit jeweils auch mehreren Wissensgebieten entnommen sein kann.
+(6) Der Nachweis der Fähigkeit zum selbständigen pädagogischen Arbeiten ist im Rahmen des Studiums auch durch eine schriftliche positiv beurteilte Arbeit zu erbringen, deren inhaltlicher Schwerpunkt auf einem oder mehreren der in Abs. 2 genannten Gebiete gelegen sein muss.
