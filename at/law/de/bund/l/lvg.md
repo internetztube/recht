@@ -229,6 +229,15 @@ Eine volle Lehrverpflichtung (§ 8 Abs. 3; § 43, §§ 52 und 53 LDG 1984) entsp
 **Verwendungsbezeichnung**
 § 13. Landesvertragslehrpersonen führen die Verwendungsbezeichnung Professorin oder Professor.
 
+## § 14
+<!-- {"label":"§ 14","id":"NOR40172147","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+
+**Schulleitung**
+§ 14. (1) Wenn die Zahl der der Schule (den Schulen) zugewiesenen Lehrkräfte in Vollbeschäftigungsäquivalenten (§ 8 Abs. 17 vorletzter Satz) mindestens zehn beträgt, ist eine Schulleitung einzurichten. Mit der Ausübung der Schulleitung in den übrigen Fällen hat die Personalstelle eine geeignete Lehrkraft zu betrauen (§ 8 Abs. 17).
+(2) Auf die Ausschreibung von Planstellen für die Schulleitung sind die §§ 26 und 26a LDG 1984 sinngemäß anzuwenden.
+(3) Wird eine Landesvertragslehrperson im Sinne dieses Abschnittes für die Schulleitung (Abs. 1 erster Satz) ausgewählt und bestellt, sind auf sie die §§ 15, 16 und 20 anzuwenden. Wird eine Lehrperson im Sinne des § 2 Z 4 Gehaltsgesetz 1956 – GehG, BGBl. Nr. 54, für die Schulleitung (Abs. 1 erster Satz) ausgewählt und ernannt, sind auf sie die Bestimmungen über die Besetzung von Planstellen für leitende Funktionen (§§ 26 und 26a LDG 1984) sowie die §§ 51 und 52 LDG 1984 und § 106 Abs. 2 Z 9 LDG 1984 anzuwenden. Wird eine Landesvertragslehrperson im Sinne des § 26 Abs. 1a für die Schulleitung (Abs. 1 erster Satz) ausgewählt und bestellt, sind auf sie § 26 Abs. 2 lit. j sowie die §§ 51 und 52 LDG 1984 und § 26 Abs. 2 lit. p anzuwenden.
+(4) Wird eine Landesvertragslehrperson im Sinne dieses Abschnittes mit der Schulleitung (Abs. 1 zweiter Satz) betraut, sind auf sie § 8 Abs. 17 und gegebenenfalls § 19 Abs. 4 anzuwenden. Wird eine Lehrperson im Sinne des § 2 Z 4 GehG mit der Schulleitung (Abs. 1 zweiter Satz) betraut, sind auf sie §§ 51 und 52 LDG 1984 sowie § 106 Abs. 2 Z 9 LDG 1984 anzuwenden. Wird eine Landesvertragslehrperson im Sinne des § 26 Abs. 1a mit der Schulleitung (Abs. 1 zweiter Satz) betraut, sind auf sie § 106 Abs. 1 Z 1 LDG 1984 in Verbindung mit § 59 GehG und § 26 Abs. 2 lit. p anzuwenden.
+
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40159344","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
 
@@ -258,6 +267,14 @@ Eine volle Lehrverpflichtung (§ 8 Abs. 3; § 43, §§ 52 und 53 LDG 1984) entsp
 - 1. um zwölf Wochenstunden, wenn die Zahl der an der Berufsschule geführten Klassen 30 bis 45 beträgt,
 - 2. um 24 Wochenstunden, wenn die Zahl der an der Berufsschule geführten Klassen 46 oder mehr beträgt.
 (3) Die Landesvertragslehrperson in der Funktion Stellvertretung der Leitung an Berufsschulen führt die Verwendungsbezeichnung „Berufsschuldirektorin-Stellvertreterin“ oder „Berufsschuldirektor-Stellvertreter“ oder „Berufsschuldirektor-Stellvertreterin“ oder „Berufsschuldirektorin-Stellvertreter“.
+
+## § 17a
+<!-- {"label":"§ 17a","id":"NOR40172148","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+
+**Mit der Leitung teilbetraute Landesvertragslehrperson**
+§ 17a. (1) Wird für eine Landesvertragslehrperson in der Funktion Schulleitung die Lehrverpflichtung herabgesetzt, ist eine geeignete Landeslehrperson mit der (dem Ausmaß der Herabsetzung entsprechenden) Vertretung der Inhaberin oder des Inhabers der Leitungsfunktion zu betrauen. Die mit der Leitung teilbetraute Landesvertragslehrperson hat während der Abwesenheit der Inhaberin oder des Inhabers der Leitungsfunktion – gegebenenfalls entsprechend den von dieser oder diesem erteilten Weisungen – die anfallenden Leitungsaufgaben wahrzunehmen.
+(2) Die Inhaberin oder der Inhaber der Leitungsfunktion hat für ihre oder seine Vertretung eine Diensteinteilung dahingehend zu treffen, dass während ihrer oder seiner Abwesenheit eine dauernde Vertretung sicher gestellt ist.
+(3) Soweit für den Bereich der Berufsschulen eine Stellvertretung für die Leiterin oder den Leiter bestellt ist, übt diese oder dieser die teilweise Vertretung gemäß Abs. 1 aus. Sofern durch die Maßnahme die Stellvertreterin oder der Stellvertreter mehr als eine volle Freistellung aufweisen würde, ist für die aus Anlass der Vertretung anfallenden zusätzlichen Abzugsstunden eine Landesvertragslehrperson mit der zusätzlichen Unterstützung zu betrauen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40172150","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
@@ -399,6 +416,12 @@ Auf die Fünfjahresfrist ist § 32 Abs. 3 VBG sinngemäß anzuwenden.
 - 2. an Berufsschulen für einen längstens zweimonatigen Zeitraum die Direktorin-Stellvertreterin oder den Direktorin-Stellvertreter oder die Direktor-Stellvertreterin oder den Direktor-Stellvertreter vertreten,
 gebührt für jeden Tag der Vertretung eine Vergütung in Höhe des verhältnismäßigen Teils der Dienstzulage gemäß § 106 Abs. 2 Z 9 des Landeslehrer-Dienstrechtsgesetzes mit der Maßgabe, dass an die Stelle der jeweiligen Gehaltsstufe die entsprechende Entlohnungsstufe tritt.
 
+## § 29
+<!-- {"label":"§ 29","id":"NOR40172152","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+
+§ 29. (1) Die nach den im § 26 Abs. 1 genannten gesetzlichen Vorschriften den Dienststellen des Bundes als Dienstgeber zukommenden Zuständigkeiten fallen hinsichtlich der Landesvertragslehrpersonen den entsprechenden Organen der Vollziehung der Länder zu.
+(2) Die Bestimmungen des Art. IV Abs. 3 des Bundesverfassungsgesetzes vom 18. Juli 1962, BGBl. Nr. 215, werden hiedurch nicht berührt.
+
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40159362","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
 
@@ -408,3 +431,50 @@ gebührt für jeden Tag der Vertretung eine Vergütung in Höhe des verhältnism
 <!-- {"label":"§ 31","id":"NOR40159363","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
 
 § 31. Mit dem Inkrafttreten dieses Bundesgesetzes ist auf die nach § 1 Abs. 1 unter dieses Bundesgesetz fallenden Personen das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, nicht mehr anzuwenden.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR40172197","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+
+§ 32. (1) Dieses Bundesgesetz tritt am 1. September 1966 in Kraft.
+(2) Der Titel sowie § 1, § 2 Abs. 2 lit. d bis i und § 4 in der Fassung des Bundesgesetzes BGBl. Nr. 644/1994 treten mit 1. September 1994 in Kraft.
+(3) In der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 treten in Kraft:
+- 1. § 7 Abs. 2 erster Satz mit 15. Februar 1997,
+- 2. § 2 Abs. 2 mit 1. September 1997.
+(4) § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 tritt mit 1. April 2000 in Kraft.
+(5) § 2 Abs. 2 lit. k und § 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2001 treten mit 1. September 2001 in Kraft.
+(6) § 2 Abs. 1 lit. a und Abs. 2 lit. a und f in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2002 tritt mit 1. September 2002 in Kraft.
+(7) § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 tritt mit 1. Juli 2002 in Kraft.
+(8) § 2 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2004 tritt mit 1. September 2004 in Kraft.
+(Anm.: Abs. 9 wurde durch Art. 2 § 2 Abs. 2 Z 8, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
+(10) § 2 Abs. 2 lit. a und § 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004 treten mit 1. September 2004 in Kraft.
+(11) § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2005 tritt mit 1. September 2005 in Kraft.
+(12) § 2 Abs. 2 lit. h und n bis q sowie § 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 treten mit 1. September 2006 in Kraft.
+(13) § 2 Abs. 2 lit. h in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2011 tritt mit 1. September 2011 in Kraft.
+(14) Der Titel, § 1 und § 2 Abs. 2 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2013 treten mit 1. September 2012 in Kraft.
+(15) In der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013 treten in Kraft:
+- 1. der Gesetzestitel, § 1 samt Überschriften, der 2. Abschnitt (ausgenommen § 5 (neu), § 6 (neu), § 19 Abs. 1 Z 1 und Abs. 8 (neu)), die Neubezeichnung der bisherigen §§ 2 bis 7, die Überschriften zu § 26 (neu), § 26 Abs. 1a (neu), § 26 Abs. 2 lit. a, c, d, e, f, j, l, p (neu), § 27 Abs. 1 (neu) und die Anlage zu § 8 mit 1. September 2015,
+- 2. § 5 (neu), § 6 (neu) und § 19 Abs. 1 Z 1 (neu) mit 1. September 2019.
+Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältnis als Landesvertragslehrperson aufgenommen werden, haben, wenn ihr Dienstverhältnis auf unbestimmte Zeit eingegangen worden ist, das Recht auf Festlegung im Sinne des § 2 Abs. 2 erster Satz; diese Festlegung wird mit 1. September 2015 wirksam. Die Nichterfüllung der Voraussetzungen gemäß § 3 Abs. 2 Z 2 steht bis zum Ablauf des 31. August 2029 einer Einreihung in die Entlohnungsgruppe pd nicht entgegen, wenn die Landesvertragslehrperson sich verpflichtet, das Masterstudium innerhalb von fünf Jahren berufsbegleitend zu absolvieren.
+(16) In der Fassung des Bundesgesetzes BGBl. I Nr. 10/2014 treten in Kraft:
+- 1. § 18 Abs. 1, § 19 Abs. 9 und 10, § 20 Abs. 2, § 21 Abs. 2, § 22 Abs. 2, § 23 Abs. 4 und § 24 mit 1. September 2015,
+- 2. § 19 Abs. 8 mit 1. September 2019.
+(17) § 2 Abs. 1a und Abs. 2 lit. o in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2015 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(18) In der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015 treten in Kraft:
+- 1. § 2 Abs. 2 lit. o mit 12. Februar 2015,
+- 2. § 14 Abs. 1, § 17a Abs. 1, § 18 samt Überschrift, § 19 Abs. 10, § 29 Abs. 1, § 33 Abs. 2 und die Anlage zu § 8 mit 1. September 2015,
+- 3. der bisherige § 7 sowie der Entfall des § 32 Abs. 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013, des § 32 Abs. 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2014 und des § 32 Abs. 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2015 mit dem der Kundmachung folgenden Tag.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR40172153","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+
+§ 33. (1) Mit der Wahrnehmung der dem Bund gemäß Art. 14 Abs. 8 des Bundes-Verfassungsgesetzes in der Fassung von 1929 zustehenden Rechte ist der Bundesminister für Bildung, Wissenschaft und Kultur betraut.
+(2) Verordnungen auf Grund dieses Bundesgesetzes sind vom Bundesminister für Bildung, Wissenschaft und Kultur zu erlassen. Sofern der Bundesminister für Bildung, Wissenschaft und Kultur für die Erlassung von Verordnungen auf Grund von Bundesgesetzen, die auf Bundesvertragslehrpersonen anwendbar sind, das Einvernehmen mit dem Bundeskanzler herzustellen hat, gilt dies auch im Anwendungsbereich dieses Bundesgesetzes. Sofern für die Erlassung von Verordnungen auf Grund von Bundesgesetzen, die gemäß § 26 auf Landesvertragslehrpersonen anwendbar sind, die Bundesregierung oder die Bundesregierung im Einvernehmen mit dem Hauptausschuss des Nationalrates zuständig ist, gilt dies auch im Anwendungsbereich dieses Bundesgesetzes.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40172154","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+
+**Anlage zu § 8**
+- 1. Verwaltung von Lehrmittelsammlungen im Sinne des § 52 SchUG (Anlage 5 zum GehG)
+- 2. Wahrnehmung der Aufgaben des Qualitätsmanagements auf Schulebene (Qualitätsinitiative Berufsbildung- QIBB, Schulqualität Allgemeinbildung – SQA) im Sinne des § 18 Bundes-Schulaufsichtsgesetz, BGBl. Nr. 240/1962
+- 3. Fachkoordination im Sinne des § 54a Abs. 1 lit. b SchUG
+- 4. Koordination an Neuen Mittelschulen (§ 59b Abs. 1a Z 2 GehG)
