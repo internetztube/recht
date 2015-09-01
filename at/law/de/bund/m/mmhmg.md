@@ -378,7 +378,7 @@ erfolgreich absolviert wurden, sind auf die Prüfungen und Praktika einer Ausbil
 
 **Verkürzte Ausbildung für Masseure**
 § 26. (1) Personen, die
-- 1. die Befähigung für das reglementierte Gewerbe der Massage gemäß der Verordnung über den Befähigungsnachweis für das gebundene Gewerbe der Masseure, BGBl. Nr. 618/1993, auf Grund einer erfolgreich abgelegten Prüfung nach dem 1. Oktober 1986 nachgewiesen haben und
+- 1. zur Ausübung des Gewerbes der Massage gemäß § 94 Z 48 GewO 1994, ausgenommen ganzheitlich in sich geschlossener Systeme im Sinne der Massage-Verordnung BGBl. II Nr. 68/2003, berechtigt sind oder die Befähigungsprüfung nach dem 1. Oktober 1986 erfolgreich abgeschlossen haben und
 - 2. die zur Erfüllung der Berufspflichten als medizinischer Masseur erforderliche gesundheitliche Eignung sowie Vertrauenswürdigkeit besitzen,
 sind berechtigt, eine verkürzte Ausbildung zum medizinischen Masseur zu absolvieren.
 (2) Die Ausbildung besteht aus einer praktischen Ausbildung im Rahmen der Ausbildung zum medizinischen Masseur im Gesamtumfang von 580 Stunden.
