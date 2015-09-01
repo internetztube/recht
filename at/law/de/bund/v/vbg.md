@@ -1315,15 +1315,33 @@ auf die Unterrichtsverpflichtung anzurechnen.
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40185717","since":"2015-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
 
-**Überstellung**
-§ 42. (1) Wird ein Vertragslehrer aus dem Entlohnungsschema II L in ein anderes Entlohnungsschema überstellt, so ist das für die neue Entlohnungsgruppe geltende Besoldungsdienstalter so zu ermitteln, als ob der Vertragsbedienstete bzw. Vertragslehrer in diesem Zeitpunkt in die neue Entlohnungsgruppe aufgenommen worden wäre.
-(2) Für die Ermittlung einer allfälligen Ergänzungszulage nach § 15a ist als Vergleichsbezug der bisherigen Einstufung anstelle des Entgelts, das dem Vertragslehrer im Entlohnungsschema II L gebührt, jenes Monatsentgelt heranzuziehen, das dem Vertragslehrer in seiner Einstufung im Entlohnungsschema II L gebührt hätte, wenn auf dieses Schema die für das Entlohnungsschema I L maßgebenden Entlohnungsvorschriften anzuwenden wären.
-(3) Wird aus Anlaß der Überstellung das Beschäftigungsausmaß herabgesetzt oder lag das bisherige Beschäftigungsausmaß über der für Vollbeschäftigung im Entlohnungsschema I L vorgeschriebenen Höchstwochenstundenzahl, ist für die Ermittlung einer allfälligen Ergänzungszulage das gemäß Abs. 2 für die bisherige Verwendung heranzuziehende Monatsentgelt unter Zugrundelegung des neuen Beschäftigungsausmaßes, höchstens jedoch des für Vollbeschäftigung vorgeschriebenen Beschäftigungsausmaßes heranzuziehen.
+**Sabbatical**
+§ 42. Die §§ 20a und 20b sind auf Vertragslehrpersonen mit folgenden Abweichungen anzuwenden:
+- 1. Die Rahmenzeit und die Freistellung haben grundsätzlich volle Schuljahre zu umfassen. Als Schuljahr gilt dabei jeweils der Zeitraum vom 1. September bis zum 31. August.
+- 1a. Bei Enden des Dienstverhältnisses während des letzten Schuljahres der Rahmenzeit tritt, wenn zum Zeitpunkt des Endens die Anspruchsvoraussetzungen für eine Pensionsleistung wegen Erreichens des gesetzlichen Pensionsalters nach dem ASVG erfüllt sind, an die Stelle des vollen Schuljahres der Zeitraum vom 1. September bis zum Ende des Dienstverhältnisses. Die Rahmenzeit (samt der Zeit der Freistellung) kann in diesem Fall bis zum 31. Dezember des Jahres, in dem das Dienstverhältnis endet, erstreckt werden.
+- 2. Auf die nach den §§ 46a bis 46c gebührenden Dienstzulagen ist die Aliquotierungsbestimmung des § 20b Abs. 1 nicht anzuwenden.
+- 3. Während der Freistellung gebühren die in Z 2 angeführten Zulagen nicht.
 
 ## § 42a
 <!-- {"label":"§ 42a","id":"NOR40185718","since":"2015-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
 
-§ 42a. § 64a des Gehaltsgesetzes ist auf Lehrer an Volksschulen und Religionslehrer an Volksschulen des Entlohnungsschemas I L der Entlohnungsgruppe l 2a 2 mit der Maßgabe anzuwenden, daß an die Stelle der angeführten Verwendungsgruppen die gemäß § 40 Abs. 2 entsprechenden Entlohnungsgruppen treten.
+**Ferien und Urlaub, Pflegefreistellung, Karenzurlaub**
+§ 42a. (1) An Stelle der §§ 27 bis 28c sind auf die Ferien und den Urlaub der Vertragslehrpersonen die folgenden Abs. 2 bis 5 anzuwenden.
+(2) Vertragslehrpersonen haben, wenn für die klaglose Erledigung dringender Amtsgeschäfte vorgesorgt ist und nicht besondere dienstliche Rücksichten (Abhaltung von Prüfungen u. dgl.) die persönliche Anwesenheit am Dienstort erfordern, Anspruch auf einen Urlaub während der Hauptferien, der frühestens nach Abwicklung der sie betreffenden Schlussgeschäfte beginnt und mit dem Montag vor Beginn des folgenden Schuljahres endet.
+(3) Während der sonstigen Ferien haben Vertragslehrpersonen gegen Meldung bei ihrem Vorgesetzten die Befugnis zur Entfernung vom Dienstort, wenn nicht besondere dienstliche Verhältnisse ihre Anwesenheit an der Schule erfordern.
+(4) Eine Vertragslehrperson kann aus wichtigen dienstlichen Gründen während eines Ferienurlaubes zur Dienstleistung zurückberufen werden. In diesem Falle ist ihr, sobald es der Dienst gestattet, die Fortsetzung des Ferienurlaubes zu ermöglichen.
+(5) Ist die Vertragslehrperson aus dem Urlaub zurückberufen worden, sind ihr die hierdurch entstandenen unvermeidlichen Mehrauslagen zu ersetzen, soweit sie nicht gemäß § 15 der Reisegebührenvorschrift 1955, BGBl. Nr. 133, zu ersetzen sind. Die Ersatzpflicht umfasst auch die entstandenen unvermeidlichen Mehrauslagen für die mit ihr im gemeinsamen Haushalt lebenden nahen Angehörigen im Sinne des § 29f Abs. 2, wenn ihnen eine Fortsetzung des Urlaubes ohne die Vertragslehrperson nicht zumutbar ist.
+(6) § 29f ist auf Vertragslehrpersonen mit folgenden Abweichungen anzuwenden:
+- 1. Die Pflegefreistellung ist in vollen Unterrichtsstunden zu verbrauchen.
+- 2. Durch den Verbrauch
+  - a) der Pflegefreistellung nach § 29f Abs. 1 dürfen je Schuljahr nicht mehr als 24 Wochenstunden,
+  - b) der Pflegefreistellung nach § 29f Abs. 4 dürfen je Schuljahr nicht mehr als 24 weitere Wochenstunden
+an Dienstleistung entfallen.
+- 3. Diese Zahl vermindert sich entsprechend, wenn die Vertragslehrperson nicht vollbeschäftigt ist. Die Zahl erhöht sich entsprechend, wenn das Ausmaß der Unterrichtsverpflichtung überschritten wird.
+- 4. Bei der Anwendung des § 29f Abs. 6 erster Satz tritt an die Stelle des Kalenderjahres das Schuljahr.
+- 5. § 29f Abs. 6 zweiter Satz, Abs. 7 und 8 sind nicht anzuwenden.
+(7) Verwendungen als Lehrkraft in Vollbeschäftigung im Ausland im Rahmen eines Lehrervermittlungs- und austauschprogrammes aufgrund einer zwischenstaatlichen Vereinbarung sind Fällen des § 29c Abs. 4 Z 2 lit. a gleichzuhalten.
+(8) § 13e GehG ist auf Vertragsbedienstete im Pädagogischen Dienst mit der Maßgabe sinngemäß anzuwenden, dass an die Stelle des gesetzlichen Pensionsalters das Regelpensionsalter nach § 253 ASVG tritt.
 
 ## § 42b
 <!-- {"label":"§ 42b","id":"NOR12098125","since":"1961-07-01","amended_by":"BGBl. Nr. 663/1977"} -->
@@ -3632,6 +3650,23 @@ des Gehaltsgesetzes 1956.
 - 3. der Fachvorstand im Sinne schulrechtlicher Vorschriften die Verwendungsbezeichnung „Fachvorstand“,
 - 4. der Erziehungsleiter an einer Internatsschule des Bundes die Verwendungsbezeichnung „Erziehungsleiter“.
 (3) Vertragslehrerinnen führen die Verwendungsbezeichnungen, soweit dies sprachlich möglich ist, in der weiblichen Form.
+
+## § 91c
+<!-- {"label":"§ 91c","id":"NOR40185725","since":"2015-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
+
+**Ferien und Urlaub**
+§ 91c. (1) An Stelle der §§ 27 bis 28c ist auf die Ferien und den Urlaub der Vertragslehrer § 219 Abs. 1 bis 5 BDG 1979 anzuwenden.
+(2) § 29f ist auf Vertragslehrer mit folgenden Abweichungen anzuwenden:
+- 1. Die Pflegefreistellung ist in vollen Unterrichtsstunden zu verbrauchen.
+- 2. Durch den Verbrauch
+  - a) der Pflegefreistellung nach § 29f Abs. 1 dürfen je Schuljahr nicht mehr als 20 Wochenstunden,
+  - b) der Pflegefreistellung nach § 29f Abs. 4 dürfen je Schuljahr nicht mehr als 20 weitere Wochenstunden
+im Sinne des § 2 Abs. 1 Satz 1 BLVG an Dienstleistung entfallen.
+- 3. Diese Zahl vermindert sich entsprechend, wenn der Vertragslehrer nicht vollbeschäftigt ist. Die Zahl erhöht sich entsprechend, wenn das Ausmaß der Lehrverpflichtung aus den im § 61 Abs. 1 des Gehaltsgesetzes 1956 angeführten Gründen überschritten wird.
+- 4. Entfallen durch die Pflegefreistellung Zeiten einer Verwaltungstätigkeit, die in die Lehrverpflichtung einzurechnen ist, so ist jede Stunde als halbe Wochenstunde auf die Höchstdauer nach den Z 2 und 3 anzurechnen.
+- 5. Bei der Anwendung des § 29f Abs. 6 Satz 1 tritt an die Stelle des Kalenderjahres das Schuljahr.
+- 6. § 29f Abs. 6 Satz 2, Abs. 7 und 8 sind nicht anzuwenden.
+(3) § 13e GehG ist auf Vertragslehrpersonen mit der Maßgabe sinngemäß anzuwenden, dass an die Stelle des gesetzlichen Pensionsalters das Regelpensionsalter nach § 253 ASVG tritt. Wurde das Monatsentgelt einer Vertragslehrperson nach § 90s Abs. 4 ausbezahlt (Jahreszehntel), ist nach Endigung ihres Dienstverhältnisses die Zeit der Hauptferien bei der Bemessung ihrer Urlaubsersatzleistung in jenem Ausmaß zu berücksichtigen, das dem Verhältnis der Dauer des Dienstverhältnisses zur Dauer des Unterrichtsjahrs entspricht.
 
 ## § 91d
 <!-- {"label":"§ 91d","id":"NOR40172614","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
