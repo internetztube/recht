@@ -13,15 +13,16 @@ language_status: "official"
 # Medizinischer Masseur- und Heilmasseur-Zeugnisverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40085118","since":"2006-12-01"} -->
+<!-- {"label":"§ 1","id":"NOR40174837","since":"2015-09-01","amended_by":"BGBl. II Nr. 271/2015"} -->
 
 **Allgemeine Bestimmungen**
 § 1. (1) Diese Verordnung regelt Form und Inhalt der Zeugnisse und Ausbildungsbestätigungen für die
 - 1. Ausbildung zum medizinischen Masseur/zur medizinischen Masseurin,
 - 2. Ausbildung zum Heilmasseur/zur Heilmasseurin,
 - 3. Ausbildung für Lehraufgaben,
-- 4. Spezialqualifikationsausbildung Elektrotherapie und
-- 5. Spezialqualifikationsausbildung Hydro- und Balneotherapie.
+- 4. Spezialqualifikationsausbildung Elektrotherapie,
+- 5. Spezialqualifikationsausbildung Hydro- und Balneotherapie,
+- 6. Spezialqualifikationsausbildung Basismobilisation.
 (2) Die Ausstellung der Ausbildungsbestätigungen und Zeugnisse gemäß den Anlagen 1 bis 21 kann mittels automationsunterstützter Datenverarbeitung erfolgen, wobei das Datenverarbeitungsregister (DVR-Nummer) anzuführen ist. Die nicht zutreffenden geschlechtsspezifischen Bezeichnungen in den Anlagen 1 bis 21 sind zu streichen oder wegzulassen.
 
 ## § 2
@@ -84,6 +85,16 @@ language_status: "official"
 (3) Das Zeugnis ist vom/von der Vorsitzenden der Prüfungskommission und vom fachspezifischen und organisatorischen Leiter/von der fachspezifischen und organisatorischen Leiterin sowie vom medizinisch-wissenschaftlichen Leiter/der medizinisch-wissenschaftlichen Leiterin zu unterzeichnen und mit dem Rundsiegel des Rechtsträgers der Ausbildungseinrichtung zu versehen.
 (4) Die Ausbildungsbestätigung und das Zeugnis sind den Absolventen und Absolventinnen durch den fachspezifischen und organisatorischen Leiter/die fachspezifische und organisatorische Leiterin spätestens vier Wochen nach Abschluss der Ausbildung bzw. der erfolgreichen Absolvierung der Abschlussprüfung auszufolgen.
 (5) Personen, die eine Spezialqualifikationsausbildung für Hydro- und Balneotherapie nicht erfolgreich abgeschlossen haben, ist über Verlangen durch den fachspezifischen und organisatorischen Leiter/die fachspezifische und organisatorische Leiterin und/oder den medizinisch-wissenschaftlichen Leiter/die medizinisch-wissenschaftliche Leiterin eine Bestätigung über die absolvierte theoretische und praktische Ausbildung einschließlich absolvierter Prüfungen auszustellen.
+
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40174840","since":"2015-09-01","amended_by":"BGBl. II Nr. 271/2015"} -->
+
+**Ausbildungsbestätigung und Zeugnis – Spezialqualifikation Basismobilisation**
+§ 7a. (1) Nach erfolgreich abgelegter kommissioneller Abschlussprüfung für die Basismobilisation sind eine Ausbildungsbestätigung und ein Zeugnis gemäß dem Muster der Anlagen 14a und 14b auszustellen.
+(2) Die Ausbildungsbestätigung ist durch den fachspezifischen und organisatorischen Leiter/die fachspezifische und organisatorische Leiterin sowie den medizinisch-wissenschaftlichen Leiter/die medizinisch-wissenschaftliche Leiterin zu unterzeichnen und mit dem Rundsiegel des Rechtsträgers der Ausbildungseinrichtung zu versehen.
+(3) Das Zeugnis ist vom/von der Vorsitzenden der Prüfungskommission und vom fachspezifischen und organisatorischen Leiter/von der fachspezifischen und organisatorischen Leiterin sowie vom medizinisch-wissenschaftlichen Leiter/der medizinisch-wissenschaftlichen Leiterin zu unterzeichnen und mit dem Rundsiegel des Rechtsträgers der Ausbildungseinrichtung zu versehen.
+(4) Die Ausbildungsbestätigung und das Zeugnis sind den Absolventen und Absolventinnen durch den fachspezifischen und organisatorischen Leiter/die fachspezifische und organisatorische Leiterin spätestens vier Wochen nach Abschluss der Ausbildung bzw. der erfolgreichen Absolvierung der Abschlussprüfung auszufolgen.
+(5) Personen, die eine Spezialqualifikationsausbildung für Basismobilisation nicht erfolgreich abgeschlossen haben, ist über Verlangen durch den fachspezifischen und organisatorischen Leiter/die fachspezifische und organisatorische Leiterin und/oder den medizinisch-wissenschaftlichen Leiter/die medizinisch-wissenschaftliche Leiterin eine Bestätigung über die absolvierte theoretische und praktische Ausbildung einschließlich absolvierter Prüfungen auszustellen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40085125","since":"2006-12-01"} -->
