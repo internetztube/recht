@@ -74,38 +74,6 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (2) Das Dienstverhältnis ist jedenfalls auf die Zeit der Absolvierung der Induktionsphase (§ 5) und im Fall des § 3 Abs. 11 auf die Zeit der Ausbildungsphase (§ 7) befristet.
 (3) § 4 Abs. 4 VBG ist nicht anzuwenden. Übersteigt die Dauer der mit einer Landesvertragslehrperson aufeinanderfolgend eingegangenen befristeten Dienstverhältnisse fünf Jahre, gilt das zuletzt eingegangene Dienstverhältnis ab diesem Zeitpunkt als unbefristetes Dienstverhältnis, soweit nicht § 5 Abs. 7 letzter Satz entgegensteht.
 
-## § 5
-<!-- {"label":"§ 5","id":"NOR40205848","since":"2019-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
-
-§ 5. (1) Dieses Bundesgesetz tritt am 1. September 1969 in Kraft.
-(2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Sie treten jedoch frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
-(3) In der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 treten in Kraft:
-- 1. § 6 Abs. 2 erster Satz mit 15. Februar 1997,
-- 2. § 1 Abs. 2 mit 1. September 1997.
-(4) § 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 tritt mit 1. April 2000 in Kraft.
-(5) § 1 Abs. 1 lit. a und Abs. 2 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2002 tritt mit 1. Jänner 2002 in Kraft.
-(6) § 1 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 tritt mit 1. Juli 2002 in Kraft.
-(7) § 1 Abs. 2 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004 tritt mit 1. September 2004 in Kraft.
-(8) § 1 Abs. 1 lit. c und § 1 Abs. 2 lit. h in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2005 treten mit 1. September 2005 in Kraft.
-(9) § 1 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 tritt mit 1. September 2006 in Kraft.
-(10) In der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013 treten in Kraft:
-- 1. Der 1. und 2. Abschnitt (ausgenommen § 5 (neu), § 6 (neu), § 20 Abs. 1 Z 1 und Abs. 4 (neu)), die Neubezeichnung der bisherigen §§ 1 bis 6, die Überschrift zu § 27 (neu), § 27 Abs. 1a (neu), § 27 Abs. 2 lit. a, c, d, e, f, g (neu) mit 1. September 2015,
-- 2. § 5 (neu), § 6 (neu) und § 20 Abs. 1 Z 1 (neu) mit 1. September 2019.
-Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältnis als Landesvertragslehrperson aufgenommen werden, haben, wenn ihr Dienstverhältnis auf unbestimmte Zeit eingegangen worden ist, das Recht auf Festlegung im Sinne des § 2 Abs. 2 erster Satz; diese Festlegung wird mit 1. September 2015 wirksam. Die Nichterfüllung der Voraussetzungen gemäß § 3 Abs. 2 Z 2 steht bis zum Ablauf des 31. August 2029 einer Einreihung in die Entlohnungsgruppe pd nicht entgegen, wenn die Landesvertragslehrperson sich verpflichtet, das Masterstudium innerhalb von fünf Jahren berufsbegleitend zu absolvieren.
-(11) In der Fassung des Bundesgesetzes BGBl. I Nr. 10/2014 treten in Kraft:
-- 1. § 19 Abs. 1, § 20 Abs. 5 bis 7, § 21 Abs. 2, § 22 Abs. 2, § 23 Abs. 2, § 24 Abs. 4 und § 25 mit 1. September 2015,
-- 2. § 20 Abs. 4 mit 1. September 2019.
-(12) § 1 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2015 tritt mit dem der Kundmachung folgenden Tag in Kraft.
-(13) In der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015 treten in Kraft:
-- 1. der Entfall des § 31 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013, des § 31 Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2014 und des § 31 Abs. 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2015 mit dem der Kundmachung folgenden Tag,
-- 2. § 8 Abs. 9, 10 und 17a, § 14 Abs. 1 und 4, § 19 samt Überschrift, § 20 Abs. 8, § 28 Abs. 1 und § 32 Abs. 2 mit 1. September 2015.
-
-## § 6
-<!-- {"label":"§ 6","id":"NOR40220131","since":"2019-09-01","amended_by":"BGBl. I Nr. 112/2019"} -->
-
-§ 6. (1) Mit der Wahrnehmung der dem Bund gemäß Art. 15 Abs. 8 des Bundes-Verfassungsgesetzes in der Fassung von 1929 zustehenden Rechte ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
-(2) Verordnungen auf Grund dieses Bundesgesetzes sind vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu erlassen. Sofern der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft für die Erlassung von Verordnungen auf Grund von Bundesgesetzen, die auf Bundesvertragslehrpersonen anwendbar sind, das Einvernehmen mit dem Bundeskanzler herzustellen hat, gilt dies auch im Anwendungsbereich dieses Bundesgesetzes. Sofern für die Erlassung von Verordnungen auf Grund von Bundesgesetzen, die gemäß § 1 auf Landesvertragslehrpersonen anwendbar sind, die Bundesregierung oder die Bundesregierung im Einvernehmen mit dem Hauptausschuss des Nationalrates zuständig ist, gilt dies auch im Anwendungsbereich dieses Bundesgesetzes.
-
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40159387","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
 
