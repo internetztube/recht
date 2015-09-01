@@ -81,15 +81,15 @@ ist sie bei der Anwendung dieses Bundesgesetzes so zu behandeln, als ob das Öff
 höchstens jedoch um insgesamt fünf Jahre.
 
 ## Art. 2 § 3
-<!-- {"label":"Art. 2 § 3","id":"NOR40153547","since":"2013-09-01","amended_by":"BGBl. I Nr. 154/2013"} -->
+<!-- {"label":"Art. 2 § 3","id":"NOR40173383","since":"2015-09-01","amended_by":"BGBl. I Nr. 104/2015"} -->
 
 **Beurteilung der Bedürftigkeit**
 § 3. (1) Maßgebend für die Bedürftigkeit im Sinne dieses Bundesgesetzes sind
 - 1. Einkommen
 - 2. Familienstand und
 - 3. Familiengröße
-des Schülers, seiner Eltern und seines Ehegatten.
-(1a) Maßgebend für die Bedürftigkeit im Sinne dieses Bundesgesetzes ist auch das Einkommen des eingetragenen Partners des Schülers.
+des Schülers, seiner Eltern und seines Ehegatten oder eingetragenen Partners.
+(Anm.: Abs. 1a aufgehoben durch BGBl. I Nr. 104/2015)
 (2) Für die Beurteilung von Einkommen, Familienstand und Familiengröße ist der Zeitpunkt der Antragstellung entscheidend.
 (3) Das Einkommen im Sinne dieses Bundesgesetzes ist wie folgt nachzuweisen:
 - 1. grundsätzlich durch die Vorlage des Einkommensteuerbescheides über das zuletzt veranlagte Kalenderjahr,
