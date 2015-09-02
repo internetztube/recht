@@ -68,16 +68,27 @@ und
   - - die Beleuchtung mit 10%.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40161221","since":"2014-02-20","amended_by":"BGBl. II Nr. 29/2014"} -->
+<!-- {"label":"§ 4","id":"NOR40174610","since":"2015-09-02","amended_by":"BGBl. II Nr. 243/2015"} -->
 
 **Privatnutzung des arbeitgebereigenen Kraftfahrzeuges**
-§ 4. (1) Besteht für den Arbeitnehmer die Möglichkeit, ein arbeitgebereigenes Kraftfahrzeug für nicht beruflich veranlasste Fahrten einschließlich Fahrten zwischen Wohnung und Arbeitsstätte zu benützen, dann ist ein Sachbezug von 1,5% der tatsächlichen Anschaffungskosten des Kraftfahrzeuges (einschließlich Umsatzsteuer und Normverbrauchsabgabe), maximal 720 Euro monatlich, anzusetzen. Die Anschaffungskosten umfassen auch Kosten für Sonderausstattungen. Selbständig bewertbare Sonderausstattungen gehören nicht zu den Anschaffungskosten.
-(2) Beträgt die monatliche Fahrtstrecke für Fahrten im Sinne des Abs. 1 im Jahr nachweislich nicht mehr als 500 km, ist ein Sachbezugswert im halben Betrag (0,75% der tatsächlichen Anschaffungskosten, maximal 360 Euro monatlich) anzusetzen. Unterschiedliche Fahrtstrecken in den einzelnen Lohnzahlungszeiträumen sind unbeachtlich.
-(3) Ergibt sich bei Ansatz von 0,50 Euro (Fahrzeugbenützung ohne Chauffeur) bzw. 0,72 Euro (Fahrzeugbenützung mit Chauffeur) pro Kilometer Fahrtstrecke im Sinne des Abs. 1 ein um mehr als 50% geringerer Sachbezugswert als nach Abs. 2, ist der geringere Sachbezugswert anzusetzen. Voraussetzung ist, dass sämtliche Fahrten lückenlos in einem Fahrtenbuch aufgezeichnet werden.
-(4) Bei Gebrauchtfahrzeugen ist für die Sachbezugsbewertung der Listenpreis im Zeitpunkt der erstmaligen Zulassung des Fahrzeuges maßgebend. Sonderausstattungen bleiben dabei unberücksichtigt. Anstelle dieses Betrages können die nachgewiesenen tatsächlichen Anschaffungskosten (einschließlich allfälliger Sonderausstattungen und Rabatte) im Sinne des Abs. 1 des ersten Erwerbes des Kraftfahrzeuges zu Grunde gelegt werden.
+§ 4. (1) Besteht für den Arbeitnehmer die Möglichkeit, ein arbeitgebereigenes Kraftfahrzeug für nicht beruflich veranlasste Fahrten einschließlich Fahrten zwischen Wohnung und Arbeitsstätte zu benützen, gilt Folgendes:
+- 1. Es ist ein Sachbezug von 2% der tatsächlichen Anschaffungskosten des Kraftfahrzeuges (einschließlich Umsatzsteuer und Normverbrauchsabgabe), maximal 960 Euro monatlich, anzusetzen.
+- 2. Abweichend von Z 1 ist für Kraftfahrzeuge mit einem CO2-Emissionswert von nicht mehr als 130 Gramm pro Kilometer ein Sachbezug von 1,5% der tatsächlichen Anschaffungskosten des Kraftfahrzeuges (einschließlich Umsatzsteuer und Normverbrauchsabgabe), maximal 720 Euro monatlich, anzusetzen. Dabei gilt:
+  - a) Der maßgebliche CO2-Emissionswert pro Kilometer verringert sich beginnend mit dem Kalenderjahr 2017 bis zum Jahr 2020 um jährlich 3 Gramm. Ab dem Jahr 2021 ist der CO2-Emissionswert des Jahres 2020 von 118 Gramm maßgeblich. Für die Ermittlung des Sachbezugs ist die CO2-Emissionswert-Grenze im Kalenderjahr der Anschaffung des Kraftfahrzeuges maßgeblich.
+  - b) Sofern für ein Kraftfahrzeug kein CO2-Emissionswert vorliegt, ist Z 1 anzuwenden.
+- 3. Abweichend von Z 1 und Z 2 ist für Kraftfahrzeuge mit einem CO2-Emissionswert von 0 Gramm pro Kilometer ab dem Kalenderjahr 2016 ein Sachbezugswert von Null anzusetzen.
+- 4. Der maßgebliche CO2-Emissionswert ergibt sich aus dem CO2-Emissionswert des kombinierten Verbrauches laut Typen- bzw. Einzelgenehmigung gemäß Kraftfahrgesetz 1967 oder aus der EG-Typengenehmigung.
+Die Anschaffungskosten umfassen auch Kosten für Sonderausstattungen. Sonderausstattungen, die selbständige Wirtschaftsgüter darstellen, gehören nicht zu den Anschaffungskosten.
+(2) Beträgt die monatliche Fahrtstrecke für Fahrten im Sinne des Abs. 1 im Jahr nachweislich nicht mehr als 500 km, ist ein Sachbezug im Ausmaß des halben Sachbezugswertes gemäß Abs. 1 anzusetzen. Unterschiedliche Fahrtstrecken in den einzelnen Lohnzahlungszeiträumen sind dabei unbeachtlich.
+(3) Ergibt sich für ein Fahrzeug mit einem Sachbezug
+- 1. von 2% (Abs. 1 Z 1) bei Ansatz von 0,67 Euro (Fahrzeugbenützung ohne Chauffeur) bzw. 0,96 Euro (Fahrzeugbenützung mit Chauffeur),
+- 2. von 1,5% (Abs. 1 Z 2) bei Ansatz von 0,50 Euro (Fahrzeugbenützung ohne Chauffeur) bzw. 0,72 Euro (Fahrzeugbenützung mit Chauffeur)
+pro Kilometer Fahrtstrecke im Sinne des Abs. 1 ein um mehr als 50% geringerer Sachbezugswert als nach Abs. 2, ist der geringere Sachbezugswert anzusetzen. Voraussetzung ist, dass sämtliche Fahrten lückenlos in einem Fahrtenbuch aufgezeichnet werden.
+(4) Bei Gebrauchtfahrzeugen ist für die Sachbezugsbewertung der Listenpreis und die CO2-Emmissionswert-Grenze im Zeitpunkt der erstmaligen Zulassung des Fahrzeuges maßgebend. Sonderausstattungen bleiben dabei unberücksichtigt. Anstelle dieses Betrages können die nachgewiesenen tatsächlichen Anschaffungskosten (einschließlich allfälliger Sonderausstattungen und Rabatte) im Sinne des Abs. 1 des ersten Erwerbes des Kraftfahrzeuges zu Grunde gelegt werden.
 (5) Bei geleasten Kraftfahrzeugen ist der Sachbezugswert von jenen Anschaffungskosten im Sinne des Abs. 1 zu berechnen, die der Berechnung der Leasingrate zu Grunde gelegt wurden.
 (6) Bei Vorführkraftfahrzeugen sind die um 20% erhöhten tatsächlichen Anschaffungskosten im Sinne des Abs. 1 anzusetzen.
-(7) Kostenbeiträge des Arbeitnehmers an den Arbeitgeber mindern den Sachbezugswert. Bei einem einmaligen Kostenbeitrag besteht ein Wahlrecht, diesen auf acht Jahre verteilt vom laufend ermittelten Sachbezugswert abzuziehen oder den Sachbezugswert von den um den Kostenbeitrag geminderten Anschaffungskosten zu berechnen. Trägt der Arbeitnehmer Treibstoffkosten selbst, so ist der Sachbezugswert nicht zu kürzen.
+(6a) Besteht für Arbeitnehmer die Möglichkeit abwechselnd verschiedene arbeitgebereigene Fahrzeuge zu benützen, ist der Durchschnittswert der Anschaffungskosten aller Fahrzeuge und der Durchschnittswert des auf die Fahrzeuge anzuwendenden Prozentsatzes maßgebend. Ist unter diesen Fahrzeugen ein Fahrzeug mit einem Sachbezug von 2% (Abs. 1 Z 1), ist ein Sachbezug von maximal 960 Euro anzusetzen. In allen anderen Fällen ist ein Sachbezug von maximal 720 Euro anzusetzen.
+(7) Kostenbeiträge des Arbeitnehmers an den Arbeitgeber mindern den Sachbezugswert. Bei einem einmaligen Kostenbeitrag ist der Sachbezugswert von den um den Kostenbeitrag geminderten Anschaffungskosten zu berechnen. Trägt der Arbeitnehmer Treibstoffkosten selbst, so ist der Sachbezugswert nicht zu kürzen.
 
 ## § 4a
 <!-- {"label":"§ 4a","id":"NOR40025090","since":"2001-12-01"} -->
@@ -88,19 +99,19 @@ und
 (3) Parkraumbewirtschaftung im Sinne des Abs. 1 liegt vor, wenn das Abstellen von Kraftfahrzeugen auf öffentlichen Verkehrsflächen für einen bestimmten Zeitraum gebührenpflichtig ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40143881","since":"2012-12-01","amended_by":"BGBl. II Nr. 396/2012"} -->
+<!-- {"label":"§ 5","id":"NOR40174611","since":"2015-09-02","amended_by":"BGBl. II Nr. 243/2015"} -->
 
 **Zinsenersparnisse bei unverzinslichen oder zinsverbilligten Gehaltsvorschüssen und Arbeitgeberdarlehen**
 § 5. (1) Die Zinsenersparnis bei unverzinslichen Gehaltsvorschüssen und Arbeitgeberdarlehen ist im Kalenderjahr mit dem gemäß Abs. 2 ermittelten Prozentsatz anzusetzen. Bei zinsverbilligten Gehaltsvorschüssen und Arbeitgeberdarlehen ist die Differenz zwischen dem tatsächlichen Zinssatz und dem gemäß Abs. 2 ermittelten Prozentsatz anzusetzen. Der Prozentsatz ist vom Bundesminister für Finanzen spätestens zum 30. November jeden Jahres für das Folgejahr festzusetzen und im Rechts- und Fachinformationssystem des Finanzressorts (http://findok.bmf.gv.at/findok) zu veröffentlichen.
 (2) Dieser Prozentsatz wird in dem diesem Kalenderjahr vorangehenden Berechnungsjahr wie folgt ermittelt:
 - 1. Auf Grund der vom Europäischen Bankenverband veröffentlichten Monatsdurchschnittstabelle des Euribor für zwölf Monate ist für den Zeitraum vom 1. Oktober des Vorjahres bis zum 30. September des laufenden Jahres ein Durchschnittswert zu ermitteln, der um 0,75 Prozentpunkte erhöht wird.
 - 2. Der sich nach Z 1 ergebende Prozentsatz ist auf halbe Prozentpunkte kaufmännisch zu runden.
-(3) Die Höhe der Raten und die Rückzahlungsdauer haben keinen Einfluss auf das Ausmaß des Sachbezuges. Die Zinsenersparnis ist vom aushaftenden Kapital zu berechnen. Die Zinsenersparnis ist ein sonstiger Bezug gemäß § 67 Abs. 10 des Einkommensteuergesetzes 1988, BGBl. Nr. 400. Für Zinsenersparnisse aus Gehaltsvorschüssen und Arbeitgeberdarlehen bis zu insgesamt 7 300 Euro ist kein Sachbezug anzusetzen. Übersteigen Gehaltsvorschüsse und Arbeitgeberdarlehen den Betrag von 7 300 Euro, ist ein Sachbezug nur vom übersteigenden Betrag zu ermitteln.
+(3) Die Höhe der Raten und die Rückzahlungsdauer haben keinen Einfluss auf das Ausmaß des Sachbezuges. Die Zinsenersparnis ist vom aushaftenden Kapital zu berechnen. Die Zinsenersparnis ist ein sonstiger Bezug gemäß § 67 Abs. 10 des Einkommensteuergesetzes 1988, BGBl. Nr. 400. Übersteigen Gehaltsvorschüsse und Arbeitgeberdarlehen insgesamt den gemäß § 3 Abs. 1 Z 20 Einkommensteuergesetz 1988 steuerfreien Betrag von 7 300 Euro, ist ein Sachbezug nur vom übersteigenden Betrag zu ermitteln.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40025092","since":"2001-12-01"} -->
+<!-- {"label":"§ 6","id":"NOR40174612","since":"2015-09-02","amended_by":"BGBl. II Nr. 243/2015"} -->
 
-**Sonstige Sachbezugswerte**
+**Sonstige Sachbezugswerte in der Land- und Forstwirtschaft**
 § 6. (1)
 - 1. Holzdeputate (Brennholz), je Raummeter:
   - a) Hartholz (ungeschnitten) 21,80 Euro
@@ -143,7 +154,7 @@ Unentgeltlich oder verbilligt bereitgestellte landwirtschaftliche Maschinen und 
 § 7. Der Wert von an Mitarbeiter kostenlos oder verbilligt abgegebenen Optionen, die Wirtschaftsgüter darstellen, zum Erwerb von Beteiligungen (zB Aktien) ist mit dem gemeinen Wert der Option anzusetzen. Bei Optionen, die an einer Börse notieren, entspricht der gemeine Wert dem Börsenkurs am Tag des Überganges der Verfügungsmacht (der Einräumung der Option). Notiert die Option nicht an der Börse, ist der Wert der Option unter Berücksichtigung des inneren Wertes und des Zeitwertes zu ermitteln. Der innere Wert der Option ergibt sich aus der Differenz des gemeinen Wertes der Beteiligung (bei börsenotierten Wertpapieren der Börsenkurs) zum Zeitpunkt der Einräumung der Option und des (niedrigeren) Ausübungspreises. Bei einem über dem Tageskurs liegenden Ausübungspreis ergibt sich ein negativer innerer Wert. Der Zeitwert der Option ist in Höhe eines Prozentsatzes pro Kalendermonat der Laufzeit der Option vom gemeinen Wert der Beteiligung (bei börsenotierten Wertpapieren der Börsenkurs) zum Zeitpunkt der Einräumung der Option anzusetzen. Dieser Prozentsatz berücksichtigt den nicht erforderlichen Kapitaleinsatz für das Halten der Beteiligung sowie den Ausschluss eines Kursrisikos unter Abzug einer allfälligen Dividendenzahlung während der Laufzeit der Option. Für die ersten zwölf Monate der Laufzeit beträgt der Prozentsatz 1,4% pro Kalendermonat, für die restliche Laufzeit 1% pro Kalendermonat. Der gemeine Wert ergibt sich aus der Summe des inneren Wertes und des Zeitwertes, wobei durch einen negativen inneren Wert der Zeitwert maximal auf ein Drittel reduziert werden kann.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40161222","since":"2014-02-20","amended_by":"BGBl. II Nr. 29/2014"} -->
+<!-- {"label":"§ 8","id":"NOR40174613","since":"2015-09-02","amended_by":"BGBl. II Nr. 243/2015"} -->
 
 § 8. (1) Die Verordnung ist erstmals für Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 2001 enden. § 5 Abs. 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 582/2003 ist erstmals für Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 2003 enden. § 4 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 467/2004 sowie § 4 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 467/2004 ist anzuwenden, wenn
 - – die Einkommensteuer veranlagt wird, erstmals bei der Veranlagung für das Kalenderjahr 2005,
@@ -161,3 +172,6 @@ Unentgeltlich oder verbilligt bereitgestellte landwirtschaftliche Maschinen und 
 (5) § 4 Abs. 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 29/2014 sind anzuwenden, wenn
 - 1. die Einkommensteuer veranlagt wird, erstmals bei der Veranlagung für das Kalenderjahr 2014 für Zeiträume, die nach dem 28. Februar 2014 enden.
 - 2. die Einkommensteuer (Lohnsteuer) durch Abzug eingehoben wird, erstmals für Lohnzahlungszeiträume die nach dem 28. Februar 2014 enden.
+(6) § 4, § 5 und § 6, jeweils in der Fassung der Verordnung BGBl. II Nr. 243/2015, sind anzuwenden, wenn
+- 1. die Einkommensteuer veranlagt wird, erstmals bei der Veranlagung für das Kalenderjahr 2016,
+- 2. die Einkommensteuer (Lohnsteuer) durch Abzug eingehoben wird, erstmals für Lohnzahlungszeiträume die nach dem 31. Dezember 2015 enden.
