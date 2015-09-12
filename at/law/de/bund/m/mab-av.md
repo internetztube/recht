@@ -792,7 +792,7 @@ Die verbleibende Differenz von 158 Stunden auf den Mindestausbildungsumfang (= 1
 | Krankenanstalt | Operationssaal - für Traumatologie/Orthopädie, - für Viszeral-/Gefäßchirurgie, - nach Wahl | 550 |
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40156421","since":"2013-10-01"} -->
+<!-- {"label":"Anl. 7","id":"NOR40174756","since":"2015-09-12","amended_by":"BGBl. II Nr. 254/2015"} -->
 
 **Anlage 7**
 **ORDINATIONSASSISTENZ**
@@ -812,26 +812,26 @@ Die verbleibende Differenz von 40 Stunden auf den Mindestausbildungsumfang (= 65
 | Mindeststunden | 165 |
 **Praktische Ausbildung**
 | Praktikumsstellen | Mindeststunden |
-| ärztliche Ordinationsstätte, ärztliche Gruppenpraxis, selbständiges Ambulatorium, Sanitätsbehörde | 325 |
+| ärztliche Ordinationsstätte, ärztliche Gruppenpraxis, selbständiges Ambulatorium, Sanitätsbehörde, nicht bettenführende Organisationseinheit einer Krankenanstalt | 325 |
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR40156422","since":"2013-10-01"} -->
+<!-- {"label":"Anl. 8","id":"NOR40174757","since":"2015-09-12","amended_by":"BGBl. II Nr. 254/2015"} -->
 
 **Anlage 8**
 **RÖNTGENASSISTENZ**
 **MAB-Basismodul (Anlage 1) und MAB-Aufbaumodul**
 **= 1 300 Mindeststunden GESAMT**
-Der Gesamtumfang der Ausbildung in der Röntgenassistenz hat mindestens 1 300 Stunden zu umfassen. Von den 1 300 Stunden müssen mindestens 650 Stunden auf die praktische Ausbildung und mindestens 417 Stunden auf die theoretische Ausbildung einschließlich MAB-Basismodul entfallen.
-Die verbleibende Differenz von 233 Stunden auf den Mindestausbildungsumfang (= 1 300 – 650 – 297 – 120) ist durch das Curriculum (§ 17) bzw. die Leitung des Lehrgangs bzw. der Schule entweder den Unterrichtsfächern bzw. Inhalten der theoretischen Ausbildung oder der praktischen Ausbildung des MAB-Aufbaumoduls zuzuordnen.
+Der Gesamtumfang der Ausbildung in der Röntgenassistenz hat mindestens 1 300 Stunden zu umfassen. Von den 1 300 Stunden müssen mindestens 650 Stunden auf die praktische Ausbildung und mindestens 433 Stunden auf die theoretische Ausbildung einschließlich MAB-Basismodul entfallen.
+Die verbleibende Differenz von 217 Stunden auf den Mindestausbildungsumfang (= 1 300-650-313-120) ist durch das Curriculum (§ 17) bzw. die Leitung des Lehrgangs bzw. der Schule entweder den Unterrichtsfächern bzw. Inhalten der theoretischen Ausbildung oder der praktischen Ausbildung des MAB-Aufbaumoduls zuzuordnen.
 **MAB-Aufbaumodul**
 **Theoretische Ausbildung**
 | Unterrichtsfächer/Inhalte | Mindeststunden | Leistungsfeststellung und –beurteilung durch |
 | Anatomie und (Patho-)Physiologie: Organsystem | 40 | Lehrkraft |
 | Anatomie und (Patho-)Physiologie: Skeletto-muskuläres System | 40 | Lehrkraft |
-| Röntgen- und MRT-Geräte, Röntgen- und MRTUntersuchungen und Strahlenschutz | 180 | Prüfungskommission |
+| Röntgen- und MRT-Geräte, Röntgen- und MRTUntersuchungen und Strahlenschutz | 196 | Prüfungskommission |
 | Grundlagen der Infektionslehre und Hygiene einschließlich Desinfektion und Sterilisation | 30 | Lehrkraft |
 | Berufsspezifische Rechtsgrundlagen | 7 | Lehrkraft |
-| Mindeststunden | 297 |
+| Mindeststunden | 313 |
 **Praktische Ausbildung**
 | Praktikumsstellen | Fachbereich | Mindeststunden |
 | Krankenanstalt fachärztliche Ordinationsstätte, fachärztliche Gruppenpraxis | Radiologie | 650 (davon mindestens 450 Stunden in den Bereichen gemäß § 10 Abs. 2 Z 1 bis 4 MABG) |
@@ -897,7 +897,7 @@ Der/Die Absolvent/in
 - 11. wendet die Basisfertigkeiten der Kommunikation im Patientenkontakt und im Team an.
 
 ## Anl. 12
-<!-- {"label":"Anl. 12","id":"NOR40156426","since":"2013-10-01"} -->
+<!-- {"label":"Anl. 12","id":"NOR40174758","since":"2015-09-12","amended_by":"BGBl. II Nr. 254/2015"} -->
 
 **Anlage 12**
 **Qualifikationsprofil GIPSASSISTENT/IN**
@@ -905,15 +905,15 @@ Der/Die Absolvent/in
 - 1. hat Grundkenntnisse in Anatomie und (Patho-)Physiologie und versteht die einschlägige medizinische Terminologie;
 - 2. findet sich in einer Linienorganisation/Krankenanstalt zurecht;
 - 3. kennt typische Aufbau- und Ablauforganisationen im und rund um das Gipszimmer (einschließlich Reinigungs- und Entsorgungsplan) sowie die Rolle und Funktion von Gipsassistenten/-innen in diesem Bereich;
-- 4. kennt die unterschiedlichen Arten von starren und ruhigstellenden Verbänden (z.B. Gips- Kunstharz- und thermoplastische Verbände) sowie deren Bereitstellungs-, Lagerungs- und Entsorgungserfordernisse;
+- 4. kennt die unterschiedlichen Arten von starren und ruhigstellenden Verbänden (z. B. Gips- Kunstharz- und thermoplastische Verbände) sowie deren Bereitstellungs-, Lagerungs- und Entsorgungserfordernisse;
 - 5. kann im Regelfall bei der Vorbereitung der Patienten/-innen, der Reposition und anschließender Ruhigstellung assistieren;
 - 6. kann die patientenferne Vorbereitung und Wartung der starren und ruhigstellenden Verbände, Materialien, Geräte und Instrumente durchführen;
-- 7. kann einfache Gipstechniken (z.B. bei stabilen Frakturen in achsengerechter Stellung, Muskel- und Bandverletzungen) anwenden;
+- 7. kann einfache Gipstechniken (z. B. bei stabilen Frakturen in achsengerechter Stellung, Muskel- und Bandverletzungen) anwenden;
 - 8. kann starre und ruhigstellende Verbände ausbessern sowie abnehmen;
-- 9. erkennt nicht erwünschte Begleiterscheinungen und Komplikationen (z.B. Fehlstellungen, Schwellungen, Entzündungen, Ekzeme, Rötungen) von starren und ruhigstellenden Verbänden und kennt den Handlungsbedarf;
+- 9. erkennt nicht erwünschte Begleiterscheinungen und Komplikationen (z. B. Fehlstellungen, Schwellungen, Entzündungen, Ekzeme, Rötungen) von starren und ruhigstellenden Verbänden und kennt den Handlungsbedarf;
 - 10. handelt gemäß den Vorgaben bezüglich Sterilität und Hygiene;
 - 11. erkennt in Handlungssituationen die Bedeutung einer kultursensiblen und patientenorientierten Haltung;
-- 11. wendet die Basisfertigkeiten der Kommunikation im Patientenkontakt und im Team an.
+- 12. wendet die Basisfertigkeiten der Kommunikation im Patientenkontakt und im Team an.
 
 ## Anl. 13
 <!-- {"label":"Anl. 13","id":"NOR40156427","since":"2013-10-01"} -->
@@ -1053,12 +1053,13 @@ Der/die Absolvent/in
 (Anm.: Anlage 19 ist als PDF dokumentiert.)
 
 ## Anl. 20
-<!-- {"label":"Anl. 20","id":"NOR40156434","since":"2013-10-01"} -->
+<!-- {"label":"Anl. 20","id":"NOR40174759","since":"2015-09-12","amended_by":"BGBl. II Nr. 254/2015"} -->
 
 **Anlage 20**
 **Bezeichnung und Adresse des Lehrgangs bzw. der Schule, Rechtsträger sowie DVR-Nummer**
 **DIPLOM**
-(Anm.: Anlage 20 ist als PDF dokumentiert.)
+(Anm.: Anlage 20 ist als PDF dokumentiert.
+Die Novellierungsanweisung der Novelle BGBl. II Nr. 254/2015 konnte nicht eingearbeitet werden und lautet: „In der Anlage 20 wird die Wortfolge „MEDIZINISCHE FACHASSISTENZ“ durch die Wortfolge „DIPLOMIERTER MEDIZINISCHER FACHASSISTENT (MFA) / DIPLOMIERTE MEDIZINISCHE FACHASSISTENTIN (MFA)“ ersetzt.“.)
 
 ## Anl. 21
 <!-- {"label":"Anl. 21","id":"NOR40156435","since":"2013-10-01"} -->
