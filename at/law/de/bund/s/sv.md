@@ -89,7 +89,7 @@ erteilt werden.
 (4) Auf den Erwerb und Besitz von Suchtgift durch Ärzte, Zahnärzte, Tierärzte, Dentisten, Krankenanstalten, sonstige Einrichtungen, die über ein Arzneimitteldepot verfügen (§ 9 Abs. 1 Suchtmittelgesetz) sowie Personen, an die es von einer Apotheke auf Grund ärztlicher oder zahnärztlicher Verschreibung abgegeben worden ist, ist § 2 Abs. 1 nicht anzuwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40113814","since":"2009-12-24","amended_by":"BGBl. II Nr. 485/2009"} -->
+<!-- {"label":"§ 8","id":"NOR40174761","since":"2015-09-15","amended_by":"BGBl. II Nr. 257/2015"} -->
 
 **Dokumentation**
 § 8. (1) Erzeuger von Suchtgift einschließlich Zubereitungen aus Suchtgift sind verpflichtet, gesonderte Vormerkungen über Suchtgift einschließlich der Zubereitungen zu führen. Diese haben zu umfassen
@@ -101,6 +101,7 @@ erteilt werden.
 - 6. die Art und Menge entsorgten Suchtgiftes,
 - 7. den Lagerbestand zum Ende jedes Jahres.
 (2) Arzneimittelgroßhändler sind verpflichtet, gesonderte Vormerkungen über Suchtgift einschließlich Zubereitungen aus Suchtgift zu führen. Diese haben alle Angaben gemäß Abs. 1 Z 1 bis 3 und 5 bis 7 zu umfassen.
+(2a) Aus Cannabisextrakten isoliertes Delta-9-Tetrahydrocannabinol (Anhang I.1.a.) ist mit dem Zusatz „Cannabisextrakt“ zu kennzeichnen und von Delta-9-Tetrahydrocannabinol synthetischen Ursprungs (Anhang IV.1.) gesondert auszuweisen.
 (3) Personen, die zur Herstellung von Erzeugnissen, die keine psychotrope Wirkung entfalten, unter Verwendung von Suchtgift berechtigt sind (§ 2 Abs. 3), sind verpflichtet, hinsichtlich Suchtgift einschließlich Zubereitungen aus Suchtgift gesonderte Vormerkungen zu führen. Diese haben zu umfassen
 - 1. alle Angaben gemäß Abs. 1 Z 1 und 4 bis 7,
 - 2. jeden Bezug im Inland samt Datum sowie Bezugsquelle,
@@ -116,7 +117,7 @@ erteilt werden.
 (2) Das Vormerkbuch, welches auch automationsunterstützt geführt werden kann, ist drei Jahre, gerechnet von der letzten Eintragung, aufzubewahren. Belege hiezu sind drei Jahre ab deren Eintragung aufzubewahren. § 8 Abs. 6 zweiter und dritter Satz ist sinngemäß anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40113815","since":"2009-12-24","amended_by":"BGBl. II Nr. 485/2009"} -->
+<!-- {"label":"§ 10","id":"NOR40174762","since":"2015-09-15","amended_by":"BGBl. II Nr. 257/2015"} -->
 
 **Nachweisungen**
 § 10. (1) Die im § 2 Abs. 2 genannten Erzeuger und Arzneimittelgroßhändler haben bis zum 31. Jänner jeden Jahres dem Bundesamt für Sicherheit im Gesundheitswesen in zweifacher Ausfertigung Nachweisungen über den Verkehr mit Suchtgift sowie die Erzeugung, Verarbeitung und Umwandlung von Suchtgift im abgelaufenen Kalenderjahr vorzulegen. Die im § 2 Abs. 3 Genannten haben bis zum 31. Jänner jeden Jahres dem Bundesamt für Sicherheit im Gesundheitswesen in zweifacher Ausfertigung Nachweisungen über den Bezug von Suchtgift sowie die Erzeugung, Verarbeitung und Umwandlung von Suchtgift im abgelaufenen Kalenderjahr vorzulegen.
@@ -127,7 +128,7 @@ erteilt werden.
 - 4. Suchtgiftzugänge einschließlich der Einfuhren von Suchtgift nach Österreich und
 - 5. bei Erzeugern und Arzneimittelgroßhändlern (§ 2 Abs. 2) auch die Suchtgiftabgänge einschließlich der Ausfuhr von Suchtgift aus Österreich.
 (3) Für die Nachweisungen sind die hiefür vom Bundesministerium für Gesundheit aufgelegten Formblätter zu verwenden.
-(4) Das Bundesamt für Sicherheit im Gesundheitswesen hat dem Bundesministerium für Gesundheit bis längstens 10. Juni jeden Jahres die zur Berichterstattung über Suchtgifte an den Kontrollrat der Vereinten Nationen erforderlichen statistischen Daten vorzulegen.
+(4) Das Bundesamt für Sicherheit im Gesundheitswesen hat dem Bundesministerium für Gesundheit bis längstens 10. Juni jeden Jahres die zur Berichterstattung über Suchtgifte an den Kontrollrat der Vereinten Nationen erforderlichen statistischen Daten vorzulegen. § 8 Abs. 2a ist anzuwenden.
 
 ## § 10a
 <!-- {"label":"§ 10a","id":"NOR40103151","since":"2008-12-20","amended_by":"BGBl. II Nr. 480/2008"} -->
@@ -166,12 +167,14 @@ erteilt werden.
 § 13. Suchtgifthaltige Arzneimittel dürfen nur nach den Erkenntnissen und Erfahrungen der medizinischen, zahnmedizinischen oder der veterinärmedizinischen Wissenschaft, insbesondere auch für Schmerz- sowie für Entzugs- und Substitutionsbehandlungen, verschrieben, abgegeben oder im Rahmen einer ärztlichen, zahnärztlichen oder tierärztlichen Behandlung am oder im menschlichen oder tierischen Körper unmittelbar zur Anwendung gebracht werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40143091","since":"2012-10-31","amended_by":"BGBl. II Nr. 357/2012"} -->
+<!-- {"label":"§ 14","id":"NOR40174763","since":"2015-09-15","amended_by":"BGBl. II Nr. 257/2015"} -->
 
 § 14. Nicht verschrieben werden dürfen:
 - 1. Suchtgifte in Substanz;
 - 2. Arzneimittel, die mehr als ein Suchtgift enthalten, ausgenommen zugelassene Spezialitäten;
-- 3. Zubereitungen aus Heroin, Cannabis (ausgenommen Zubereitungen aus Cannabisextrakten, die als Arzneispezialitäten zugelassen sind), Cocablättern, Ecgonin und den im Anhang V dieser Verordnung angeführten Stoffen.
+- 3. Zubereitungen aus Heroin, Cannabis, Cocablättern, Ecgonin und den im Anhang V dieser Verordnung angeführten Stoffen; ausgenommen sind
+  - a) Zubereitungen aus Cannabisextrakten, die als Arzneispezialitäten zugelassen sind,
+  - b) der aus Cannabisextrakten isolierte Wirkstoff Delta-9-Tetrahydrocannabinol mit einem standardisierten Reinheitsgrad von mehr als 95% für magistrale Zubereitungen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40143092","since":"2012-10-31","amended_by":"BGBl. II Nr. 357/2012"} -->
@@ -477,13 +480,13 @@ Thiofentanyl.
 (3) Eine Bewilligung nach Abs. 1 und 2 ist bei Auslandseinsätzen des Bundesheeres gemäß § 2 Abs. 1 lit. d des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146/2001, zur Sicherstellung der ärztlichen oder zahnärztlichen Versorgung der Angehörigen des Bundesheeres oder der veterinärmedizinischen Behandlung der im Bundesheer in Verwendung stehenden Tiere nicht erforderlich.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40113827","since":"2009-12-24","amended_by":"BGBl. II Nr. 485/2009"} -->
+<!-- {"label":"§ 26","id":"NOR40174764","since":"2015-09-15","amended_by":"BGBl. II Nr. 257/2015"} -->
 
 § 26. (1) Im Einfuhrantrag ist anzugeben:
 - 1. der Name und die Anschrift des Importeurs;
 - 2. der Name und die Anschrift des Exporteurs;
 - 3. das Ausfuhrland;
-  - 4. a) die Art und Menge der Suchtgifte und das Gewicht der darin enthaltenen Base in Gramm, bei Mohnstroh in Kilogramm; bei Zubereitungen des Anhanges III dieser Verordnung muß das Gewicht der Base nicht angegeben werden;
+  - 4. a) die Art und Menge der Suchtgifte und das Gewicht der darin enthaltenen Base in Gramm, bei Mohnstroh in Kilogramm; aus Cannabisextrakten isoliertes Delta-9-Tetrahydrocannabinol ist mit dem Zusatz „Cannabisextrakt“ zu kennzeichnen; bei Zubereitungen des Anhanges III dieser Verordnung muß das Gewicht der Base nicht angegeben werden;
   - b) bei Zubereitungen die Zulassungsnummer, die Anzahl der Packungen, die Packungsgröße oder Stückzahl; bei Bulkware das Nettogewicht, der Suchtgiftgehalt pro Stück in Milligramm;
 bei unaufgeteilten Zubereitungen wie insbesondere Ampullen oder Durchstichflaschen die nominelle Füllmenge pro Stück, der Suchtgiftgehalt pro 1 Milliliter in Milligramm;
 - 5. der Verwendungszweck;
@@ -495,14 +498,14 @@ bei unaufgeteilten Zubereitungen wie insbesondere Ampullen oder Durchstichflasch
 (6) Der Eingang der eingeführten Sendung beim Empfänger im Inland ist von diesem unter Angabe von Art und Menge des eingeführten Stoffes unverzüglich dem Bundesministerium für Gesundheit mit dem von diesem hiefür aufgelegten Formblatt bekanntzugeben.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40113828","since":"2009-12-24","amended_by":"BGBl. II Nr. 485/2009"} -->
+<!-- {"label":"§ 27","id":"NOR40174765","since":"2015-09-15","amended_by":"BGBl. II Nr. 257/2015"} -->
 
 § 27. (1) Im Ausfuhrantrag sind anzugeben:
 - 1. der Name und die Anschrift des Exporteurs;
 - 2. der Name und die Anschrift des ausländischen Importeurs;
 - 3. das Bestimmungsland samt Bezeichnung und Anschrift der im Bestimmungsland für die Einfuhr zuständigen Behörde;
 - 4. die Einfuhrbewilligung der Behörde des Bestimmungslandes samt Geschäftszahl und Datum;
-  - 5. a) die Art und Menge der Suchtgifte und das Gewicht der darin enthaltenen Base in Gramm, bei Mohnstroh in Kilogramm;
+  - 5. a) die Art und Menge der Suchtgifte und das Gewicht der darin enthaltenen Base in Gramm, bei Mohnstroh in Kilogramm; aus Cannabisextrakten isoliertes Delta-9-Tetrahydrocannabinol ist durch den Zusatz „Cannabisextrakt“ zu kennzeichnen;
   - b) bei Zubereitungen die Zulassungsnummer, die Anzahl der Packungen, die Packungsgröße oder Stückzahl; bei Bulkware das Nettogewicht, der Suchtgiftgehalt pro Stück in Milligramm;
 bei unaufgeteilten Zubereitungen wie insbesondere Ampullen oder Durchstichflaschen die nominelle Füllmenge pro Stück, der Suchtgiftgehalt pro 1 Milliliter in Milligramm;
 - 6. Ort und Datum des Antrags sowie die Unterschrift des Zeichnungsberechtigten.
@@ -791,13 +794,13 @@ Zubereitungen von Difenoxin, wenn diese je Einzeldosis nicht mehr als 0,5 mg Dif
 Zubereitungen von Diphenoxylat, wenn diese je Einzeldosis nicht mehr als 2,5 mg Diphenoxylat (berechnet als Base) und mindestens 1 Prozent dieser Menge Atropinsulfat enthalten
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40164911","since":"2015-01-01","amended_by":"BGBl. II Nr. 242/2014"} -->
+<!-- {"label":"Anl. 4","id":"NOR40174766","since":"2015-09-15","amended_by":"BGBl. II Nr. 257/2015"} -->
 
 **Anhang IV**
 **IV.1. Stoffe und Zubereitungen des Anhangs II des Übereinkommens der Vereinten Nationen über psychotrope Stoffe (§ 2 Abs. 2 Suchtmittelgesetz):**
 Amphetamin
 Dexamphetamin
-Delta-9-Tetrahydrocannabinol und dessen stereochemischen Varianten
+Delta-9-Tetrahydrocannabinol synthetischen Ursprungs und dessen stereochemischen Varianten
 Fenetyllin
 Gamma-Hydroxybuttersäure (GHB), ausgenommen in Zubereitungen, wenn sie kein weiteres Suchtmittel enthalten und, ohne am menschlichen oder tierischen Körper angewendet zu werden, nicht mehr als 1 Prozent Gamma-Hydroxybuttersäure (GHB) enthalten
 Levamfetamin
@@ -818,7 +821,6 @@ sämtliche Zubereitungen der unter IV.1. angeführten Suchtgifte, wenn sie nicht
 * ausgenommen Butyro-1,4-lacton (GBL)
 **IV.2. Stoffe und Zubereitungen, die auf Grund ihrer Wirkung und Verbreitung ein den Suchtgiften nach IV.1. vergleichbares Gefährdungspotential aufweisen und daher diesen gleichgestellt sind (§ 2 Abs. 3 Suchtmittelgesetz):**
 Buprenorphin
-Cannabis nur in Form von Zubereitungen aus Cannabisextrakten, die als Arzneispezialitäten zugelassen sind
 Pentazocin
 Tramadol
 abgesehen von den in Anhang III bezeichneten Zubereitungen
