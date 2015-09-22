@@ -13,12 +13,12 @@ language_status: "official"
 # 4. Derivate-Risikoberechnungs- und Meldeverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40131279","since":"2011-09-01"} -->
+<!-- {"label":"§ 1","id":"NOR40174821","since":"2015-09-22","amended_by":"BGBl. II Nr. 267/2015"} -->
 
 **1. Hauptstück**
 **Derivate-Meldungen**
 **Meldepflicht**
-§ 1. Die Verwaltungsgesellschaften haben der Finanzmarktaufsichtsbehörde (FMA) nach den Vorschriften dieser Verordnung quartalsweise in standardisierter elektronisch lesbarer Form Meldungen mit den Stichtagen 31. März, 30. Juni, 30. September und 31. Dezember zu erstatten; diese sind der FMA innerhalb eines Monats zu übermitteln. Die Datenträger oder sonstigen Übermittlungsarten müssen den in der Derivate-Meldesystemverordnung 2011 – BGBl. II Nr. 267/2011 in der jeweils geltenden Fassung – festgelegten Anforderungen entsprechen. Das meldepflichtige Institut hat sich mit seiner Bankleitzahl zu identifizieren.
+§ 1. Die Verwaltungsgesellschaften haben der Finanzmarktaufsichtsbehörde (FMA) nach den Vorschriften dieser Verordnung quartalsweise in standardisierter elektronisch lesbarer Form Meldungen mit den Stichtagen 31. März, 30. Juni, 30. September und 31. Dezember zu erstatten; diese sind der FMA innerhalb eines Monats zu übermitteln.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40131280","since":"2011-09-01"} -->
