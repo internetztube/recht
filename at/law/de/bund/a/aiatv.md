@@ -99,10 +99,11 @@ für den 19. Aufsichtsbezirk in Wels.
 (4) In Verwaltungsstrafverfahren wegen Übertretung des Heimarbeitsgesetzes 1960, die ohne Anzeige eines Arbeitsinspektorates eingeleitet wurden, ist im Sinne des § 15 Abs. 6 ArbIG jenes Arbeitsinspektorat zuständig, in dessen Aufsichtsbezirk bzw. örtlichem Wirkungsbereich der Auftraggeber/die Auftraggeberin, auf die sich das Verfahren bezieht, seinen/ihren Standort hat. Ist in einem Verwaltungsstrafverfahren nicht das Arbeitsinspektorat für den 3. Aufsichtsbezirk zu beteiligen, sondern ein anderes Arbeitsinspektorat, und findet im Berufungsverfahren eine mündliche Verhandlung in Wien statt, so kann sich das zuständige Arbeitsinspektorat durch ein Organ des Arbeitsinspektorates für den 3. Aufsichtsbezirk vertreten lassen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40145651","since":"2012-12-22","amended_by":"BGBl. II Nr. 470/2012"} -->
+<!-- {"label":"§ 5","id":"NOR40174834","since":"2015-09-23","amended_by":"BGBl. II Nr. 269/2015"} -->
 
 **Inkrafttreten**
 § 5. (1) Diese Verordnung tritt mit 1. April 1993 in Kraft.
 (2) Die Ausführungen in § 1 zum 4. und 5. Aufsichtsbezirk in der Fassung BGBl. Nr. 693/1995 treten mit 1. Jänner 1996 in Kraft.
 (3) Die Änderungen zu den Ausführungen in § 1 zum 12. Aufsichtsbezirk in der Fassung BGBl. II Nr. 451/2011 treten mit 1. Jänner 2012 in Kraft.
 (4) Die Änderungen zu den Ausführungen in § 1 zum 11. und 12. Aufsichtsbezirk in der Fassung BGBl. II Nr. 470/2012 treten mit 1. Jänner 2013 in Kraft.
+(5) § 4a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 269/2015 tritt mit 1. Oktober 2015 in Kraft. Die Parteistellung des Zentral-Arbeitsinspektorates in Verwaltungsstrafverfahren, Verwaltungsverfahren und Verfahren vor den Verwaltungsgerichten, die im Zeitpunkt des Inkrafttretens der Verordnung BGBl. II Nr. 269/2015 in Zusammenhang mit Betriebsstätten und Arbeitsstellen nach § 4a Abs. 2 anhängig sind, ist ab 1. Oktober 2015 von den Arbeitsinspektoraten wahrzunehmen.
