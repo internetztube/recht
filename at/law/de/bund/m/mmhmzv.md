@@ -13,7 +13,7 @@ language_status: "official"
 # Medizinischer Masseur- und Heilmasseur-Zeugnisverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40174837","since":"2015-09-01","amended_by":"BGBl. II Nr. 271/2015"} -->
+<!-- {"label":"§ 1","id":"NOR40174841","since":"2015-09-23","amended_by":"BGBl. II Nr. 271/2015"} -->
 
 **Allgemeine Bestimmungen**
 § 1. (1) Diese Verordnung regelt Form und Inhalt der Zeugnisse und Ausbildungsbestätigungen für die
@@ -36,15 +36,13 @@ language_status: "official"
 (5) Personen, die eine Ausbildung zum medizinischen Masseur/zur medizinischen Masseurin nicht erfolgreich abgeschlossen haben, ist über Verlangen durch den fachspezifischen und organisatorischen Leiter/die fachspezifische und organisatorische Leiterin und/oder den medizinisch-wissenschaftlichen Leiter/die medizinisch-wissenschaftliche Leiterin eine Bestätigung über die absolvierte theoretische und praktische Ausbildung einschließlich absolvierter Prüfungen auszustellen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40085120","since":"2006-12-01"} -->
+<!-- {"label":"§ 3","id":"NOR40174838","since":"2015-09-23","amended_by":"BGBl. II Nr. 271/2015"} -->
 
-**Ausbildungsbestätigung und Zeugnis – verkürzte Ausbildungen zum medizinischen Masseur/zur medizinischen Masseurin**
+**Ausbildungsbestätigung und Zeugnis – verkürzte Ausbildung zum medizinischen Masseur/zur medizinischen Masseurin**
 § 3. (1) Nach erfolgreich absolvierter verkürzter Ausbildung für Masseure/Masseurinnen gemäß § 26 MMHmG sind eine Ausbildungsbestätigung und ein Zeugnis gemäß dem Muster der Anlagen 3 und 4 auszustellen.
 (2) Die Ausbildungsbestätigung sowie das Zeugnis gemäß Abs. 1 sind durch den fachspezifischen und organisatorischen Leiter/die fachspezifische und organisatorische Leiterin zu unterzeichnen und mit dem Rundsiegel des Rechtsträgers der Ausbildungseinrichtung zu versehen. § 2 Abs. 4 gilt sinngemäß.
 (3) Personen, die eine verkürzte Ausbildung für Masseure/Masseurinnen gemäß § 26 MMHmG nicht erfolgreich absolviert haben, ist über Verlangen durch den fachspezifischen und organisatorischen Leiter/die fachspezifische und organisatorische Leiterin eine Bestätigung über die absolvierte praktische Ausbildung auszustellen.
-(4) Nach erfolgreich absolvierter verkürzter Ausbildung für diplomierte medizinisch-technische Fachkräfte gemäß § 27 MMHmG sind eine Ausbildungsbestätigung und ein Zeugnis gemäß dem Muster der Anlagen 5 und 6 auszustellen.
-(5) Die Ausbildungsbestätigung gemäß Abs. 4 ist durch den fachspezifischen und organisatorischen Leiter/die fachspezifische und organisatorische Leiterin und den medizinisch-wissenschaftlichen Leiter/die medizinisch-wissenschaftliche Leiterin zu unterzeichnen und mit dem Rundsiegel des Rechtsträgers der Ausbildungseinrichtung zu versehen.
-(6) Das Zeugnis gemäß Abs. 4 ist vom Vorsitzenden/von der Vorsitzenden der Prüfungskommission und vom fachspezifischen und organisatorischen Leiter/von der fachspezifischen und organisatorischen Leiterin sowie vom medizinisch-wissenschaftlichen Leiter/der medizinisch-wissenschaftlichen Leiterin zu unterzeichnen und mit dem Rundsiegel des Rechtsträgers der Ausbildungseinrichtung zu versehen. § 2 Abs. 4 und 5 gelten sinngemäß.
+(Anm.: Abs. 4 bis 6 aufgehoben durch BGBl. II Nr. 271/2015)
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40085121","since":"2006-12-01"} -->
@@ -111,21 +109,10 @@ language_status: "official"
 (2) Die Bestätigung gemäß Abs. 1 hat die Beurteilung des im Zulassungsbescheid vorgeschriebenen Anpassungslehrgangs oder der Eignungsprüfung zu enthalten. Die Bestätigung über den Anpassungslehrgang ist vom fachspezifischen und organisatorischen Leiter/von der fachspezifischen und organisatorischen Leiterin zu unterzeichnen. Die Bestätigung über die Eignungsprüfung ist vom/von der Vorsitzenden der Prüfungskommission und vom fachspezifischen und organisatorischen Leiter/von der fachspezifischen und organisatorischen Leiterin zu unterzeichnen. Jede Bestätigung ist mit dem Rundsiegel des Rechtsträgers der Ausbildungseinrichtung zu versehen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40085127","since":"2006-12-01"} -->
+<!-- {"label":"§ 10","id":"NOR40174839","since":"2015-09-23","amended_by":"BGBl. II Nr. 271/2015"} -->
 
-**Bestätigung und Zeugnis – Prüfung Elektrotherapie gemäß § 81 MMHmG**
-§ 10. (1) Nach einer bis zum Ablauf des 31. Dezember 2006 erfolgreich abgelegten kommissionellen Prüfung gemäß § 81 MMHmG sind eine Bestätigung und ein Zeugnis gemäß dem Muster der Anlagen 18 und 19 auszustellen.
-(2) Die Bestätigung und das Zeugnis sind von der Österreichischen Ärztekammer auszustellen, durch den/die von der Österreichischen Ärztekammer namhaft gemachten Facharzt/Fachärztin für physikalische Medizin zu unterfertigen und mit dem Rundsiegel der Österreichischen Ärztekammer zu versehen.
-
-## § 11
-<!-- {"label":"§ 11","id":"NOR40085128","since":"2006-12-01"} -->
-
-**Ausbildungsbestätigung und Zeugnis – Aufschulung zum Heilmasseur/zur Heilmasseurin gemäß § 84 Abs. 3 MMHmG**
-§ 11. (1) Nach einer bis zum Ablauf des 31. Dezember 2009 erfolgreich abgelegten kommissionellen Prüfung gemäß § 84 Abs. 3 MMHmG sind eine Ausbildungsbestätigung und ein Zeugnis gemäß dem Muster der Anlagen 20 und 21 auszustellen.
-(2) Die Ausbildungsbestätigung ist durch den fachspezifischen und organisatorischen Leiter/die fachspezifische und organisatorische Leiterin sowie den medizinisch-wissenschaftlichen Leiter/die medizinisch-wissenschaftliche Leiterin zu unterzeichnen und mit dem Rundsiegel des Rechtsträgers der Ausbildungseinrichtung zu versehen.
-(3) Das Zeugnis ist vom/von der Vorsitzenden der Prüfungskommission zu unterzeichnen und mit dem Rundsiegel des Rechtsträgers der Ausbildungseinrichtung zu versehen.
-(4) Die Ausbildungsbestätigung und das Zeugnis sind den Absolventen und Absolventinnen durch den fachspezifischen und organisatorischen Leiter/die fachspezifische und organisatorische Leiterin spätestens vier Wochen nach Abschluss der Ausbildung bzw. der erfolgreichen Absolvierung der kommissionellen Prüfung auszufolgen.
-(5) Personen, die eine Aufschulung zum Heilmasseur/zur Heilmasseurin gemäß § 84 Abs. 3 MMHmG bis zum Ablauf des 31. Dezember 2009 nicht erfolgreich abgeschlossen haben, ist über Verlangen durch den fachspezifischen und organisatorischen Leiter/die fachspezifische und organisatorische Leiterin und/oder den medizinisch-wissenschaftlichen Leiter/die medizinisch-wissenschaftliche Leiterin eine Bestätigung über die absolvierte theoretische und praktische Ausbildung einschließlich absolvierter Prüfungen auszustellen.
+**Inkrafttreten**
+§ 10. Die § 1 Abs. 1 und § 7a in der Fassung der Verordnung BGBl. II Nr. 271/2015 treten mit 1. September 2015 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40085129","since":"2006-12-01"} -->
@@ -245,62 +232,6 @@ ____________________
 _______________________
 1 Nichtzutreffendes streichen oder weglassen.
 2 „ausgezeichnet bestanden“ oder „bestanden“ gemäß § 15 Abs. 3 MMHm-AV – Zutreffendes einfügen.
-
-## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40128381","since":"2006-12-01"} -->
-
-| Anlage 5 |
-| Bezeichnung und Adresse des Rechtsträgers der |
-| Ausbildungseinrichtung sowie DVR-Nummer |
-| AUSBILDUNGSBESTÄTIGUNG |
-| Herr/Frau1...................................................................................................................................................., geboren am ........................................................ in .................................................................................., hat an der verkürzten Ausbildung zum medizinischen Masseur / zur medizinischen Masseurin1 für diplomierte medizinisch-technische Fachkräfte gemäß § 27 Medizinischer Masseur- und Heilmasseurgesetz (MMHmG), BGBl. I Nr. 169/2002, in Verbindung mit der Medizinischer Masseur- und Heilmasseur-Ausbildungsverordnung (MMHm-AV), BGBl. II Nr. 250/2003, in der Zeit von ........................... bis .............................. teilgenommen und nachstehende Beurteilungen erlangt: |
-| Einzelprüfungen |
-| Unterrichtsfach | Beurteilung2 |
-| Pathologie |
-| Massagetechniken zu Heilzwecken einschließlich vertiefender spezieller Anatomie und Pathologie |
-| Praktische Ausbildung |
-| Die Leistung im Rahmen der praktischen Ausbildung wurde mit ................................................3 beurteilt. |
-| Kommissionelle Prüfung |
-| Beurteilung4 |
-| Anatomie und Physiologie Pathologie Thermotherapie, Ultraschalltherapie und Packungsanwendung Massagetechniken zu Heilzwecken |
-| Diese Bestätigung berechtigt nicht zur Berufsausübung als „medizinischer Masseur“ / „medizinische Masseurin“5. |
-| ......................................., am ......................................... |
-| .................................................................... | .................................................................... |
-| (Der/Die fachspezifische und organisatorische Leiter/in5) | (Der/Die medizinisch-wissenschaftliche Leiter/in5) |
-| Rundsiegel |
-| des Rechtsträgers |
-| der Ausbildungseinrichtung |
-_________________________________
-1 Nichtzutreffendes streichen oder weglassen.
-2 „ausgezeichnet bestanden“, „bestanden“ oder „nicht bestanden“ gemäß § 13 Abs. 5 MMHm-AV oder angerechnet gemäß § 25 MMHmG – Zutreffendes einfügen.
-3 „ausgezeichnet bestanden“, „bestanden“ oder „nicht bestanden“ gemäß § 15 Abs. 3 MMHm-AV – Zutreffendes einfügen.
-4 „ausgezeichnet bestanden“, „bestanden“ oder „nicht bestanden“ gemäß § 38 Abs. 1 MMHm-AV – Zutreffendes einfügen.
-5 Nichtzutreffendes streichen oder weglassen.
-
-## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40128382","since":"2006-12-01"} -->
-
-| Anlage 6 |
-| Bezeichnung und Adresse des Rechtsträgers der |
-| Ausbildungseinrichtung sowie DVR-Nummer |
-| ZEUGNIS |
-| Herr/Frau1 ......................................................................................................................................................, geboren am .............................................................. in ............................................................................, hat die verkürzte Ausbildung zum medizinischen Masseur / zur medizinischen Masseurin1 für diplomierte medizinisch-technische Fachkräfte gemäß § 27 Medizinischer Masseur- und Heilmasseurgesetz (MMHmG), BGBl. I Nr. 169/2002, in Verbindung mit der Medizinischer Masseur- und Heilmasseur-Ausbildungsverordnung (MMHm-AV), BGBl. II Nr. 250/2003, absolviert und die kommissionelle Prüfung |
-| ..........................................................2. |
-| Er/Sie1 hat hiermit die Berechtigung zur Berufsausübung als medizinischer Masseur / medizinische Masseurin1 erlangt und ist zur Führung der Berufsbezeichnung |
-| „medizinischer Masseur“ / „medizinische Masseurin“1 |
-| berechtigt. |
-| .............................................., am ............................................. |
-| Für die Prüfungskommission: |
-| Der/Die1 Vorsitzende: |
-| .................................................... |
-| ........................................................................ | ........................................................................ |
-| (Der/Die fachspezifische und organisatorische Leiter/in1) | (Der/Die medizinisch-wissenschaftliche Leiter/in1) |
-| Rundsiegel |
-| des Rechtsträgers |
-| der Ausbildungseinrichtung |
-____________________________
-1 Nichtzutreffendes streichen oder weglassen.
-2 „ausgezeichnet bestanden“ oder „bestanden“ gemäß § 38 Abs. 2 und 3 MMHm-AV – Zutreffendes einfügen.
 
 ## Anl. 7
 <!-- {"label":"Anl. 7","id":"NOR40128397","since":"2006-12-01"} -->
@@ -540,6 +471,57 @@ _________________________________
 1 Nichtzutreffendes streichen oder weglassen.
 2 „ausgezeichnet bestanden“ oder „bestanden“ gemäß § 69 Abs. 2 und 3 MMHm-AV – Zutreffendes einfügen.
 
+## Anl. 14a
+<!-- {"label":"Anl. 14a","id":"NOR40174842","since":"2015-09-23","amended_by":"BGBl. II Nr. 271/2015"} -->
+
+**Anlage 14a**
+| Bezeichnung und Adresse des Rechtsträgers |
+| der Ausbildungseinrichtung sowie DVR-Nummer |
+| AUSBILDUNGSBESTÄTIGUNG |
+| Herr/Frau1......................................................................................................................................................, |
+| geboren am .................................................... in ........................................................................................., |
+| hat an der Spezialqualifikationsausbildung Basismobilisation gemäß der Medizinischer Masseur- und Heilmasseur-Ausbildungsverordnung (MMHm-AV), BGBl. II Nr. 250/2003, in der Zeit von |
+| ............................. bis .................................... teilgenommen und nachstehende Beurteilungen erlangt: |
+| Praktische Ausbildung |
+| Die Leistung im Rahmen der praktischen Ausbildung wurde mit ................................................2 beurteilt. |
+| Kommissionelle Abschlussprüfung |
+| Beurteilung3 |
+| Grundzüge der Rehabilitation und Mobilisation |
+| Diese Bestätigung berechtigt nicht zur berufsmäßigen Durchführung der Spezialqualifikation Basismobilisation. |
+| ......................................., am ......................................... |
+| ..................................................................... | ................................................................... |
+| (Der/Die fachspezifische und organisatorische Leiter/in1) | (Der/Die medizinisch-wissenschaftliche Leiter/in1) |
+| Rundsiegel des Rechtsträgers der Ausbildungseinrichtung |
+______________________
+1 Nichtzutreffendes streichen oder weglassen.
+2 „ausgezeichnet bestanden“, „bestanden“ oder „nicht bestanden“ gemäß § 15 Abs. 3 MMHm-AV – Zutreffendes einfügen.
+3 „ausgezeichnet bestanden“, „bestanden“ oder „nicht bestanden“ gemäß § 69 Abs. 1 MMHm-AV – Zutreffendes einfügen
+
+## Anl. 14b
+<!-- {"label":"Anl. 14b","id":"NOR40174845","since":"2015-09-23","amended_by":"BGBl. II Nr. 271/2015"} -->
+
+**Anlage 14b**
+| Bezeichnung und Adresse des Rechtsträgers |
+| der Ausbildungseinrichtung sowie DVR-Nummer |
+| ZEUGNIS |
+| Herr/Frau1 ......................................................................................................................................................., |
+| geboren am ............................................................ in .............................................................................., |
+| hat die Spezialqualifikationsausbildung Basismobilisation gemäß der Medizinischer Masseur- und Heilmasseur-Ausbildungsverordnung (MMHm-AV), BGBl. II Nr. 250/2003, absolviert und die kommissionelle Abschlussprüfung |
+| .............................................................2. |
+| Er/Sie1 hat hiermit die Berechtigung zur berufsmäßigen Durchführung der Spezialqualifikation Basismobilisation erlangt und ist berechtigt, nach seiner/ihrer1 Berufsbezeichnung in Klammer die Zusatzbezeichnung |
+| „Basismobilisation“ |
+| anzufügen. |
+| .........................................., am ....................................... |
+| Für die Prüfungskommission: |
+| Der/Die1 Vorsitzende: |
+| ...................................................... |
+| .................................................................... | .................................................................... |
+| (Der/Die fachspezifische und organisatorische Leiter/in1) | (Der/Die medizinisch-wissenschaftliche Leiter/in1) |
+| Rundsiegel des Rechtsträgers der Ausbildungseinrichtung |
+____________________
+1 Nichtzutreffendes streichen oder weglassen.
+2 „ausgezeichnet bestanden“ oder „bestanden“ gemäß § 69 Abs. 2 und 3 MMHm-AV – Zutreffendes einfügen.
+
 ## Anl. 15
 <!-- {"label":"Anl. 15","id":"NOR40128409","since":"2006-12-01"} -->
 
@@ -621,118 +603,3 @@ _________________________________
 2 „ausgezeichnet bestanden“, „bestanden“ oder „nicht bestanden“ gemäß § 15 Abs. 3 MMHm-AV bzw. § 13 Abs. 5 MMHm-AV bzw. „ausgezeichnet teilgenommen“, „teilgenommen“ oder „nicht erfolgreich teilgenommen“ gemäß § 13 Abs. 6 MMHm-AV – Zutreffendes einfügen.
 3 „medizinischer Masseur“ / „medizinische Masseurin“ bei Zulassung gemäß § 10 MMHmG;
 „Heilmasseur“/„Heilmasseurin“ bei Zulassung gemäß § 39 MMHmG; „Lehraufgaben“ bei Zulassung gemäß § 40 MMHmG; „Elektrotherapie“ bzw. „Hydro- und Balneotherapie“ bei Zulassung gemäß § 63 MMHmG – jeweils Zutreffendes einfügen.
-
-## Anl. 18
-<!-- {"label":"Anl. 18","id":"NOR40128412","since":"2006-12-01"} -->
-
-| Anlage 18 |
-| Bezeichnung und Adresse der Österreichischen Ärztekammer |
-| sowie DVR-Nummer |
-| BESTÄTIGUNG |
-| Herr/Frau1....................................................................................................................................................., |
-| geboren am ............................................................. in ............................................................................, ist |
-| auf Grundlage des § 81 Abs. 1 Medizinischer Masseur- und Heilmasseurgesetz (MMHmG), BGBl. I Nr. 169/2002, berechtigt bis zum 31. Dezember 2006 zur kommissionellen Prüfung im Bereich der Spezialqualifikation Elektrotherapie gemäß der Medizinischer Masseur- und Heilmasseur-Ausbildungsverordnung (MMHm-AV), BGBl. II Nr. 250/2003, anzutreten und hat im Rahmen dieser kommissionellen Prüfung nachstehende Beurteilungen erlangt: |
-| Kommissionelle Prüfung |
-| Beurteilung2 |
-| Spezielle Anatomie und Pathologie |
-| Grundlagen der Elektrotherapie einschließlich Physik und Anlagetechniken |
-| Diese Bestätigung berechtigt nicht zur berufsmäßigen Durchführung der Spezialqualifikation Elektrotherapie. |
-| .........................................., am ......................................... |
-| Für die Österreichische Ärztekammer: |
-| .................................................................. |
-| Rundsiegel |
-| der Österreichischen Ärztekammer |
-_________________________________
-1 Nichtzutreffendes streichen oder weglassen.
-2 „ausgezeichnet bestanden“, „bestanden“ oder „nicht bestanden“ gemäß § 81 Abs. 1 MMHm-AV – Zutreffendes einfügen.
-
-## Anl. 19
-<!-- {"label":"Anl. 19","id":"NOR40128588","since":"2006-12-01"} -->
-
-| Anlage 19 |
-| Bezeichnung und Adresse der Österreichischen Ärztekammer |
-| sowie DVR-Nummer |
-| ZEUGNIS |
-| Herr/Frau1...................................................................................................................................................., geboren am ............................................................... in ............................................................................., ist auf Grundlage des § 81 Abs. 1 Medizinischer Masseur- und Heilmasseurgesetz (MMHmG), BGBl. I Nr. 169/2002, berechtigt, zur kommissionellen Prüfung im Bereich der Spezialqualifikation Elektrotherapie, anzutreten und hat diese kommissionelle Prüfung |
-| .............................................................2. |
-| Er/Sie1 hat hiermit die Berechtigung zur berufsmäßigen Durchführung der Spezialqualifikation Elektrotherapie erlangt und ist berechtigt, nach seiner/ihrer1 Berufsbezeichnung in Klammer die Zusatzbezeichnung |
-| „Elektrotherapie“ |
-| anzufügen. |
-| ........................................., am ....................................... |
-| Für die Österreichische Ärztekammer: |
-| ................................. |
-| Rundsiegel |
-| der Österreichischen Ärztekammer |
-_________________________________
-1 Nichtzutreffendes streichen oder weglassen.
-2 „ausgezeichnet bestanden“ oder „bestanden“ – Zutreffendes gemäß § 81 Abs. 2 und 3 MMHm-AV einfügen.
-
-## Anl. 20
-<!-- {"label":"Anl. 20","id":"NOR40128971","since":"2006-12-01"} -->
-
-| Anlage 20 |
-| Bezeichnung und Adresse des Rechtsträgers |
-| der Ausbildungseinrichtung sowie DVR-Nummer |
-| AUSBILDUNGSBESTÄTIGUNG |
-| Herr/Frau1...................................................................................................................................................., |
-| geboren am .................................................... in ......................................................................................., |
-| hat an der Aufschulung zum Heilmasseur / zur Heilmasseurin1 für gewerbliche Masseure/Masseurinnen1 gemäß § 84 Medizinischer Masseur- und Heilmasseurgesetz (MMHmG), BGBl. I Nr. 169/2002, in Verbindung mit der Medizinischer Masseur- und Heilmasseur-Ausbildungsverordnung (MMHm-AV), BGBl. II Nr. 250/2003, in der Zeit von ................................................... bis ........................................... teilgenommen und nachstehende Beurteilungen erlangt: |
-| Einzelprüfungen |
-| Unterrichtsfach | Beurteilung2 |
-| Recht und Ethik |
-| Anatomie und Physiologie |
-| Pathologie |
-| Hygiene |
-| Erste Hilfe |
-| Physik |
-| Dokumentation |
-| Massagetechniken zu Heilzwecken |
-| Teilnahme |
-| Unterrichtsfach | Beurteilung3 |
-| Kommunikation |
-| Praktische Ausbildung |
-| Die Leistung im Rahmen der praktischen Ausbildung wurde mit ................................................4 beurteilt. |
-| Kommissionelle Abschlussprüfung |
-| Beurteilung5 |
-| Anatomie und Physiologie |
-| Pathologie |
-| Massagetechniken zu Heilzwecken |
-| Diese Bestätigung berechtigt nicht zur Berufsausübung als Heilmasseur/Heilmasseurin6. |
-| ........................................, am ....................................... |
-| .................................................................... | .................................................................... |
-| (Der/Die fachspezifische und organisatorische Leiter/in6) | (Der/Die medizinisch-wissenschaftliche Leiter/in6) |
-| Rundsiegel |
-| des Rechtsträgers |
-| der Ausbildungseinrichtung |
-_________________________________
-1 Nichtzutreffendes streichen oder weglassen.
-2 „ausgezeichnet bestanden“, „bestanden“ oder „nicht bestanden“ gemäß § 13 Abs. 5 MMHm-AV – Zutreffendes einfügen.
-3 „ausgezeichnet teilgenommen“, „teilgenommen“ oder „nicht erfolgreich teilgenommen“ gemäß § 13 Abs. 6 MMHm-AV – Zutreffendes einfügen.
-4 „ausgezeichnet bestanden“, „bestanden“ oder „nicht bestanden“ gemäß § 15 Abs. 3 MMHm-AV – Zutreffendes einfügen.
-5 „ausgezeichnet bestanden“, „bestanden“ oder „nicht bestanden“ gemäß § 50 Abs. 1 MMHm-AV – Zutreffendes einfügen.
-6 Nichtzutreffendes streichen oder weglassen.
-
-## Anl. 21
-<!-- {"label":"Anl. 21","id":"NOR40128972","since":"2006-12-01"} -->
-
-| Anlage 21 |
-| Bezeichnung und Adresse des Rechtsträgers |
-| der Ausbildungseinrichtung sowie DVR-Nummer |
-| ZEUGNIS |
-| Herr/Frau1 ...................................................................................................................................................., geboren am .................................................... in ........................................................................................, hat die Aufschulung zum Heilmasseur/zur Heilmasseurin1 für gewerbliche Masseure/Masseurinnen gemäß § 84 Medizinischer Masseur- und Heilmasseurgesetz (MMHmG), BGBl. I Nr. 169/2002, in Verbindung mit der Medizinischer Masseur- und Heilmasseur-Ausbildungsverordnung (MMHm-AV), BGBl. II Nr. 250/2003, absolviert und die kommissionelle Abschlussprüfung |
-| .............................................................2. |
-| Er/Sie1 hat hiermit die Berechtigung zur Berufsausübung als Heilmasseur/Heilmasseurin1 erlangt und ist zur Führung der Berufsbezeichnung |
-| „Heilmasseur“/„Heilmasseurin“1 |
-| berechtigt. |
-| ........................................., am ....................................... |
-| Für die Prüfungskommission: |
-| Der/Die1 Vorsitzende: |
-| ................................................................................. |
-| .................................................................... | .................................................................... |
-| (Der/Die fachspezifische und organisatorische Leiter/in1) | (Der/Die medizinisch-wissenschaftliche Leiter/in1) |
-| Rundsiegel |
-| des Rechtsträgers |
-| der Ausbildungseinrichtung |
-_________________________________
-1 Nichtzutreffendes streichen oder weglassen.
-2 „ausgezeichnet bestanden“ oder „bestanden“ – Zutreffendes gemäß § 50 Abs. 2 und 3 MMHm-AV einfügen.
