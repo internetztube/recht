@@ -31,7 +31,7 @@ language_status: "official"
 (3) Modulteilnehmer im Sinne dieser Verordnung sind Teilnehmer an Ausbildungen gemäß Abs. 2.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40041064","since":"2003-04-01"} -->
+<!-- {"label":"§ 2","id":"NOR40174924","since":"2015-09-23","amended_by":"BGBl. II Nr. 270/2015"} -->
 
 **Ausbildungsziele, Qualitätssicherung**
 § 2. (1) Ziele der Ausbildungen im Sinne dieser Verordnung sind
@@ -46,6 +46,7 @@ language_status: "official"
 - 3. die Ausbildungsleiter der Spezialqualifikationsausbildungen und
 - 4. den Ausbildungsleiter der Ausbildung für Lehraufgaben
 zum Zweck der Qualitätssicherung zu evaluieren.
+(3) Der/Die Bundesminister/in für Gesundheit kann zur Sicherung der Ausbildungsqualität ein Curriculum, in dem ein theoretisches und praktisches Ausbildungsprogramm zur Erreichung der Ausbildungsziele festgelegt wird, empfehlen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40041065","since":"2003-04-01"} -->
@@ -62,7 +63,7 @@ zum Zweck der Qualitätssicherung zu evaluieren.
 - 8. Die Lehrinhalte gemäß den Anlagen 1 bis 8 sowie die Modulordnung sind dem Unterricht zu Grunde zu legen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40041066","since":"2003-04-01"} -->
+<!-- {"label":"§ 4","id":"NOR40174925","since":"2015-09-23","amended_by":"BGBl. II Nr. 270/2015"} -->
 
 **Fachspezifische und organisatorische Leitung**
 § 4. (1) Der Rechtsträger
@@ -70,7 +71,7 @@ zum Zweck der Qualitätssicherung zu evaluieren.
 - 2. des Aufschulungsmoduls zum Heilmasseur,
 - 3. der Spezialqualifikationsausbildungen,
 - 4. der Ausbildung für Lehraufgaben und
-- 5. der verkürzten Ausbildung gemäß den §§ 26 und 84 MMHmG
+- 5. der verkürzten Ausbildung gemäß § 26 MMHmG
 hat einen fachspezifischen und organisatorischen Leiter und einen Stellvertreter als Mitglied der Ausbildungsleitung bzw. der Modulleitung zu bestellen.
 (2) Die fachspezifische und organisatorische Leitung umfasst insbesondere folgende Aufgaben:
 - 1. Planung, Organisation, Koordination und Kontrolle der Ausbildung,
@@ -86,14 +87,14 @@ hat einen fachspezifischen und organisatorischen Leiter und einen Stellvertreter
 - 11. Vertretung der Ausbildung nach außen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40041067","since":"2003-04-01"} -->
+<!-- {"label":"§ 5","id":"NOR40174926","since":"2015-09-23","amended_by":"BGBl. II Nr. 270/2015"} -->
 
 **Medizinisch-wissenschaftliche Leitung**
 § 5. (1) Der Rechtsträger
 - 1. der Ausbildung zum medizinischen Masseur,
 - 2. des Aufschulungsmoduls zum Heilmasseur,
 - 3. der Spezialqualifikationsausbildungen und
-- 4. der verkürzten Ausbildung gemäß den §§ 26 und 84 MMHmG hat einen medizinisch-wissenschaftlichen Leiter und einen Stellvertreter als Mitglied der Ausbildungsleitung bzw. der Modulleitung zu bestellen.
+- 4. der verkürzten Ausbildung gemäß § 26 MMHmG
 (2) Die medizinisch-wissenschaftliche Leitung umfasst insbesondere folgende Aufgaben:
 - 1. Aktualisierung und Kontrolle der Inhalte der Unterrichtsfächer,
 - 2. Information und Beratung des fachspezifischen und organisatorischen Leiters, der Lehr- und Fachkräfte und der Modulteilnehmer in medizinischen Belangen,
@@ -149,7 +150,7 @@ die über die erforderliche fachliche und pädagogische Eignung verfügen.
 - 4. Räume für die Administration der Ausbildungen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40041072","since":"2003-04-01"} -->
+<!-- {"label":"§ 10","id":"NOR40174927","since":"2015-09-23","amended_by":"BGBl. II Nr. 270/2015"} -->
 
 **Modulordnung**
 § 10. (1) Der fachspezifische und organisatorische Leiter
@@ -157,7 +158,7 @@ die über die erforderliche fachliche und pädagogische Eignung verfügen.
 - 2. des Aufschulungsmoduls zum Heilmasseur,
 - 3. der Ausbildungen für Spezialqualifikationen,
 - 4. der Ausbildung für Lehraufgaben und
-- 5. der verkürzten Ausbildung gemäß den §§ 26 und 84 MMHmG hat den im Rahmen der Ausbildung durchzuführenden Dienst- und Unterrichtsbetrieb in einer Modulordnung festzulegen und für deren Einhaltung zu sorgen. Die Modulordnung ist im Sinne der Sicherung der Ausbildungsqualität zu gestalten.
+- 5. der verkürzten Ausbildung gemäß § 26 MMHmG
 (2) Die Modulordnung hat insbesondere festzulegen:
 - 1. Die Rechte und Pflichten der Ausbildungs- bzw. Modulleitung, der Lehr- und Fachkräfte,
 - 2. das Verhalten sowie die Rechte und Pflichten der Modulteilnehmer im Rahmen der Ausbildung einschließlich Regelungen über die Teilnahmeverpflichtung und das Versäumen von Ausbildungszeiten,
@@ -411,27 +412,21 @@ beurteilt wird, ist der Anpassungslehrgang oder die Eignungsprüfung ohne Erfolg
 (7) Medizinische Masseure können im Rahmen der praktischen Ausbildung zur Unterstützung der Fachkräfte herangezogen werden. Gleiches gilt für Heilmasseure, die im Rahmen der praktischen Ausbildung nicht als Fachkräfte eingesetzt werden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40041093","since":"2003-04-01"} -->
+<!-- {"label":"§ 31","id":"NOR40174928","since":"2015-09-23","amended_by":"BGBl. II Nr. 270/2015"} -->
 
 **2. Abschnitt**
-**Verkürzte Ausbildungen - Ausbildungsablauf**
+**Verkürzte Ausbildung – Ausbildungsablauf**
 **Verkürzte Ausbildung für Masseure**
-§ 31. (1) Die verkürzte Ausbildung für Masseure umfasst die praktische Ausbildung im Rahmen der Ausbildung zum medizinischen Masseur im Gesamtumfang von 875 Stunden gemäß der Anlage 2.
-(2) Personen, die die praktische Ausbildung gemäß Abs. 1 mit Erfolg abgelegt haben, ist durch den fachspezifischen und organisatorischen Leiter der Ausbildung ein Zeugnis, in dem der Erfolg sowie die Berufsbezeichnung “medizinischer Masseur”/”medizinische Masseurin” anzuführen sind, auszustellen.
-
-## § 32
-<!-- {"label":"§ 32","id":"NOR40041094","since":"2003-04-01"} -->
-
-**Verkürzte Ausbildung für diplomierte medizinisch-technische Fachkräfte**
-§ 32. Die verkürzte Ausbildung für diplomierte medizinisch-technische Fachkräfte umfasst eine theoretische und praktische Ausbildung im Rahmen der Ausbildung zum medizinischen Masseur in der Dauer von insgesamt 800 Stunden. Die theoretische Ausbildung einschließlich praktischer Übungen umfasst 370 Stunden und beinhaltet die in Anlage 3 angeführten Unterrichtsfächer im festgelegten Ausmaß, die praktische Ausbildung umfasst 430 Stunden.
+§ 31. (1) Die verkürzte Ausbildung für Masseure umfasst eine praktische Ausbildung im Rahmen der Ausbildung zum medizinischen Masseur im Ausmaß von 580 Stunden gemäß der Anlage 3. § 30 ist anzuwenden.
+(2) Personen, die die praktische Ausbildung gemäß Abs. 1 mit Erfolg abgelegt haben, ist durch den fachspezifischen und organisatorischen Leiter der Ausbildung ein Zeugnis, in dem der Erfolg sowie die Berufsbezeichnung „medizinischer Masseur“/“medizinische Masseurin“ anzuführen sind, auszustellen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40041095","since":"2003-04-01"} -->
+<!-- {"label":"§ 33","id":"NOR40174929","since":"2015-09-23","amended_by":"BGBl. II Nr. 270/2015"} -->
 
 **3. Abschnitt**
 **Kommissionelle Prüfung**
 **Kommissionelle Prüfung zum medizinischen Masseur**
-§ 33. (1) Nach Abschluss der Gesamtausbildung zum medizinischen Masseur bzw. der verkürzten Ausbildung für diplomierte medizinisch-technische Fachkräfte ist eine kommissionelle Prüfung abzulegen.
+§ 33. (1) Nach Abschluss der Gesamtausbildung zum medizinischen Masseur ist eine kommissionelle Prüfung abzulegen.
 (2) Die kommissionelle Prüfung umfasst folgende Bereiche:
 - 1. Anatomie und Physiologie,
 - 2. Pathologie,
@@ -440,10 +435,10 @@ beurteilt wird, ist der Anpassungslehrgang oder die Eignungsprüfung ohne Erfolg
 (3) Bei der kommissionellen Prüfung ist zur Beurteilung der praktischen Kenntnisse und Fertigkeiten der medizinischen Masseure in Ausbildung ihr Wissen auch an mindestens drei praktischen Fällen umfassend und integrierend zu überprüfen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40041096","since":"2003-04-01"} -->
+<!-- {"label":"§ 34","id":"NOR40174930","since":"2015-09-23","amended_by":"BGBl. II Nr. 270/2015"} -->
 
 **Zulassung zur kommissionellen Prüfung**
-§ 34. Ein medizinischer Masseur in Ausbildung bzw. eine diplomierte medizinisch-technische Fachkraft ist vom fachspezifischen und organisatorischen Leiter zur kommissionellen Prüfung zuzulassen, wenn alle in den Anlagen 1 bis 3 vorgesehenen Unterrichtsfächer und die praktische Ausbildung erfolgreich abgeschlossen wurden.
+§ 34. Ein medizinischer Masseur in Ausbildung ist vom fachspezifischen und organisatorischen Leiter zur kommissionellen Prüfung zuzulassen, wenn alle in den Anlagen 1 und 2 vorgesehenen Unterrichtsfächer und die praktische Ausbildung erfolgreich abgeschlossen wurden.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40041097","since":"2003-04-01"} -->
@@ -818,12 +813,12 @@ mindestens zehn Jahre ab Ablegung der kommissionellen Abschlussprüfung für Leh
 § 71. §§ 40 bis 42 gelten auch für die Ausbildung in den Spezialqualifikationen.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40041146","since":"2003-04-01"} -->
+<!-- {"label":"§ 84","id":"NOR40174938","since":"2015-09-23","amended_by":"BGBl. II Nr. 270/2015"} -->
 
-**8. Hauptstück**
-**Schlussbestimmungen**
+**8. Hauptstück Schlussbestimmungen**
 **In-Kraft-Treten**
-§ 84. Diese Verordnung tritt mit In-Kraft-Treten des Bundesgesetzes über die Berufe und die Ausbildungen zum medizinischen Masseur und zum Heilmasseur (Medizinischer Masseur- und Heilmasseurgesetz - MMHmG) in Kraft.
+§ 84. (1) Diese Verordnung tritt mit In-Kraft-Treten des Bundesgesetzes über die Berufe und die Ausbildungen zum medizinischen Masseur und zum Heilmasseur (Medizinischer Masseur- und Heilmasseurgesetz – MMHmG) in Kraft.
+(2) § 1 Abs. 2 Z 4a, § 64 Abs. 2a, § 64 Abs. 3, § 65 Abs. 1 und 4, § 66, § 67 Abs. 1, § 68, § 69 Abs. 1 sowie § 70 in der Fassung der Verordnung BGBl. II Nr. 270/2015 treten mit 1. September 2015 in Kraft.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR40041147","since":"2003-04-01"} -->
@@ -833,11 +828,11 @@ mindestens zehn Jahre ab Ablegung der kommissionellen Abschlussprüfung für Leh
 (2) Das 7. Hauptstück dieser Verordnung tritt mit Ablauf des dritten dem In-Kraft-Treten des MMHmG folgenden Jahres außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40041148","since":"2003-04-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40174964","since":"2015-09-23","amended_by":"BGBl. II Nr. 270/2015"} -->
 
 **Anlage 1**
 **Ausbildung zum medizinischen Masseur**
-**Ausbildungsinhalte - Modul A**
+**Ausbildungsinhalte – Modul A**
 | Unterrichtsfach | Lehrinhalte | Std. | Lehrkraft | Art der Prüfung |
 | 1. Anatomie und Physiologie | Anatomie: | 120 | Arzt gemäß § 6 Abs. 2 Z 3 MMHm-AV | Einzelprüfung Kommissionelle Prüfung |
 | – | Allgemeine Anatomie: |
@@ -891,7 +886,7 @@ mindestens zehn Jahre ab Ablegung der kommissionellen Abschlussprüfung für Leh
 | – | Störungen der immunologischen Reaktionen |
 | – | allgemeine und örtliche Kreislaufstörungen, Blutungen |
 | – | Störungen des Gasaustausches und der Sauerstoffversorgung |
-| 5. Thermotherapie, Ultraschalltherapie, Packungsanwendung | Thermotherapie in den verschiedenen Anwendungsformen wie Ultraschalltherapie oder Packungsanwendung: | 40 | Physiotherapeut/ Heilmasseur/ Arzt gemäß § 6 Abs. 2 Z 3 MMHm-AV | Einzelprüfung Kommissionelle Prüfung |
+| 5. Thermotherapie, Ultraschalltherapie, Packungsanwendung | Thermotherapie, Ultraschalltherapie, Packungsanwendung: | 40 | Physiotherapeut/ Heilmasseur/ Arzt gemäß § 6 Abs. 2 Z 3 MMHm-AV | Einzelprüfung Kommissionelle Prüfung |
 | – | Grundlagen und Begriffsbestimmungen |
 | – | physikalische Grundlagen |
 | – | physiologische Reaktionen auf Wärme- und Kälteanwendungen |
@@ -911,7 +906,7 @@ mindestens zehn Jahre ab Ablegung der kommissionellen Abschlussprüfung für Leh
 | GESAMT | 360 |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40041149","since":"2003-04-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40174976","since":"2015-09-23","amended_by":"BGBl. II Nr. 270/2015"} -->
 
 **Anlage 2**
 **Ausbildung zum medizinischen Masseur**
@@ -942,7 +937,7 @@ mindestens zehn Jahre ab Ablegung der kommissionellen Abschlussprüfung für Leh
 | – | Bandagierung, Kompressionsverbände und -strümpfe |
 | – | Palliativbehandlung |
 | – | Verhaltensregeln für Patienten |
-| Reflextherapeutische Massage-techniken: |
+| Reflexzonentherapeutische Massagetechniken: |
 | – | Grundlagen und Begriffsbestimmungen |
 | – | Meridianlehre |
 | – | Lehre der 5 Elemente |
@@ -956,21 +951,19 @@ mindestens zehn Jahre ab Ablegung der kommissionellen Abschlussprüfung für Leh
 | Segmenttherapie |
 | Tiefenmassage |
 | Chinesische Massagetechniken, wie Akupunktmassage und Tuina |
-| Kombinierte Massagetechniken, sowie Massagetechniken in Verbindung mit anderen physikalisch-therapeutischen Verfahren |
 | Anwendungsmöglichkeiten von klassischer Massage und Spezialmassagetechniken unter besonderer Berücksichtigung spezieller Krankheitsbilder: |
 | – | Behandlungsdauer, -intervalle und -intensität bei pathologischen Befunden |
 | – | Kontraindikationen und Nebenwirkungen |
 | GESAMT | 250 |
 | Praktische Übungen | Lehrinhalte | Std. |
-| Thermotherapie in den verschiedenen Anwendungsformen wie Ultraschall-therapie oder Packungsanwendung | 205 |
+| Thermotherapie, Ultraschalltherapie, Packungsanwendung | 205 |
 | Anwendung von klassischer Massage und Spezialmassagetechniken unter besonderer Berücksichtigung spezieller Krankheitsbilder |
 | Praktische Ausbildung | Fachbereiche | Std. |
-| Praktische Ausbildung | Thermotherapie in den verschiedenen Anwendungsformen wie Ultraschall-therapie oder Packungsanwendung | 875 |
+| Praktische Ausbildung | Thermotherapie, Ultraschalltherapie, Packungsanwendung | 875 |
 | Massagetechniken: |
 | – | Klassische Massage |
 | – | Manuelle Lymphdrainage |
-| – | Reflextherapeutische Massagetechniken |
-| – | Kombinierte Techniken |
+| – | Reflexzonentherapeutische Massagetechniken |
 | unter besonderer Berücksichtigung von Krankheitsbildern aus den klinischen Bereichen: |
 | – | Chirurgie |
 | – | Unfallchirurgie |
@@ -979,143 +972,14 @@ mindestens zehn Jahre ab Ablegung der kommissionellen Abschlussprüfung für Leh
 | – | Geriatrie |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40041150","since":"2003-04-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR40174941","since":"2015-09-23","amended_by":"BGBl. II Nr. 270/2015"} -->
 
-Anlage 3
-Verkürzte Ausbildung für diplomierte medizinisch-technische
-Fachkräfte gemäß § 27 MMHmG
-____________________________________________________________________
-Unterrichts- Lehrinhalte Std. Lehrkraft Art der
-fach Prüfung
-____________________________________________________________________
-1. Pathologie - Spezielle 40 Arzt gemäß Einzel-
-Pathologie § 6 Abs. 2 prüfung
-- Pathologie des Z 3 MMHm-AV Kommis-
-Lymphsystems, des sionelle
-Nervensystems, des Prüfung
-Bewegungsappara-
-tes, des Stoff-
-wechselsystems
-- Pathologie der
-Haut- und Hautan-
-hangsgebilde, der
-inneren Organe
-sowie des
-Herz-Kreislauf-
-systems
-____________________________________________________________________
-2. Massagetech- Manuelle 115 Physiothe- Einzel-
-niken zu Lymphdrainage: rapeut/ prüfung
-Heilzwecken - Klassifikation Heilmasseur/ Kommis-
-einschließ- der Ödeme Facharzt sionelle
-lich - Regenerations- eines ein- Prüfung
-vertiefender prozesse schlägigen
-spezieller - Grund- und
-Anatomie und Spezialgriffe
-Pathologie - Ödemmessmethoden
-- Bandagierung,
-Kompressionsver-
-bände und
--strümpfe
-- Palliativ-
-behandlung
-- Verhaltensregeln
-für PatientInnen
-Reflextherapeuti-
-sche Massage-
-techniken:
-- Grundlagen und
-Begriffsbe-
-stimmungen
-- Meridianlehre
-- Lehre der
-5 Elemente
-- Energielehre,
-Energiekreislauf
-- Regellehre,
-Pulslehre
-Bindegewebs-
-massage:
-- Sicht- und
-Tastbefund
-- Hauttechnik,
-Unterhauttechnik
-und
-Faszientechnik
-Fußreflexzonen-
-massage
-Reflexzonenmassage
-Segmenttherapie
-Tiefenmassage
-Chinesische
-Massagetechniken,
-wie
-Akupunktmassage
-und Tuina
-Kombinierte
-Massagetechniken,
-sowie
-Massagetechniken
-in Verbindung mit
-anderen
-physikalisch-
-therapeutischen
-Verfahren
-Anwendungsmöglich-
-keiten von
-Spezialmassage-
-techniken unter
-besonderer
-Berücksichtigung
-spezieller
-Krankheitsbilder:
-- Behandlungs-
-dauer,
--intervalle und
--intensität bei
-pathologischen
-Befunden
-- Kontraindika-
-tionen und
-Nebenwirkungen
-____________________________________________________________________
-GESAMT 250
-____________________________________________________________________
-_____________________________________________
-Praktische
-Übungen Lehrinhalte Std.
-_____________________________________________
-Anwendung von 75
-Spezialmassage-
-techniken unter
-besonderer
-Berücksichtigung
-spezieller
-Krankheitsbilder
-_____________________________________________
-_____________________________________________
-Praktische
-Ausbildung Fachbereiche Std.
-_____________________________________________
-Praktische Massagetechniken: 430
-Ausbildung - Manuelle
-Lymphdrainage
-- Reflextherapeu-
-tische
-Massagetechniken
-- Kombinierte
-Techniken
-unter besonderer
-Berücksichtigung von
-Krankheitsbildern
-aus den klinischen
-Bereichen:
-- Chirurgie
-- Unfallchirurgie
-- Orthopädie
-- Rheumatologie
-- Geriatrie
-_____________________________________________
+**Anlage 3**
+**Verkürzte Ausbildung für Masseure**
+**gemäß § 26 MMHmG**
+| Praktische Ausbildung | Fachbereiche | Std. |
+| Praktische Ausbildung | Thermotherapie, Ultraschalltherapie, Packungsanwendung Massagetechniken: – Klassische Massage – Manuelle Lymphdrainage – Reflexzonentherapeutische Massagetechniken unter besonderer Berücksichtigung von Krankheitsbildern aus den klinischen Bereichen: – Chirurgie – Unfallchirurgie – Orthopädie – Rheumatologie – Geriatrie |
+| GESAMT | 580 |
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR40041151","since":"2003-04-01"} -->
@@ -1183,166 +1047,12 @@ _____________
 | Hydrotherapie Balneotherapie Unterwasserdruckstrahlmassage | 65 |
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR40041155","since":"2003-04-01"} -->
+<!-- {"label":"Anl. 8","id":"NOR40174942","since":"2015-09-23","amended_by":"BGBl. II Nr. 270/2015"} -->
 
-Anlage 8
-Aufschulung für gewerbliche Masseure
-gemäß § 27 MMHmG
-____________________________________________________________________
-Unterrichts- Lehrinhalte Std. Lehrkraft Art der
-fach Prüfung
-____________________________________________________________________
-1. Recht und - Grundzüge des 20 *1) Jurist/ Einzel-
-Ethik Sanitätsrechts Fachkompe- prüfung
-- Berufsrecht der tente
-Gesundheits- Person
-berufe
-- Berufsspezifi-
-sche Rechts-
-grundlagen
-unter
-besonderer
-Berücksichti-
-gung des Tätig-
-keitsbereiches
-und der
-Berufspflichten
-der
-Heilmasseure
-- Abgrenzung zu
-anderen Berufen
-- Patientenrechte
-- Grundzüge des
-Haftungsrechts
-Berufsethik
-____________________________________________________________________
-2. Anatomie und - Klinische und 70 *1) Arzt gemäß Einzel-
-Physiologie funktionelle § 6 Abs. 2 prüfung
-Anatomie des Z 3 MMHm-AV Kommis-
-Bewegungs- sionelle
-apparates Ab-
-- Anatomie in schluss-
-vivo prüfung
-- Kreislaufsystem
-- Nervensystem und
-Sinnesorgane
-- Lymphsystem
-____________________________________________________________________
-3. Pathologie - Indikationen, 150 *1) Facharzt Einzel-
-Nebenwirkungen eines prüfung
-- Dosierung bei einschlä- Kommis-
-pathologischen gigen sionelle
-Befunden Sonder- Ab-
-- Spezielle faches schluss-
-Pathologie mit prüfung
-Schwerpunkt auf
-klinische
-Inhalte
-- Lymphsystem
-- Nervensystem
-- Traumatologie
-- Onkologie
-____________________________________________________________________
-4. Hygiene - Grundlagen zum 20 *1) Arzt gemäß Einzel-
-Vorkommen und § 6 Abs. 2 prüfung
-zur Verbreitung Z 3 MMHm-AV
-von
-Mikroorganismen
-- Entstehung und
-Verhütung von
-Infektionen
-- Maßnahmen zur
-Sterilisation
-und Desinfektion
-____________________________________________________________________
-5. Erste Hilfe - Verpflichtung 10 *1) Arzt gemäß Einzel-
-zur Ersten § 6 Abs. 2 prüfung
-Hilfe Z 3 MMHm-
-- Rechtliche AV/Dipl.
-Situation für Gesund-
-Helfer und heits- und
-Hilfsbedürftige Kranken-
-bei Schäden pfleger/
-durch Erste Lehrsani-
-Hilfe täter
-- Sofortmaßnahmen
-- Arbeitsunfälle
-und
-Unfallverhütung
-____________________________________________________________________
-6. Physik Grundlagen der 30 *1) Fachkompe- Einzel-
-Mechanik: tente prüfung
-- Grundbegriffe Person
-- Newtonsche
-Axiome
-- Arbeit und
-Energie
-- Teilchensysteme
-- Gleichgewicht
-- Gravitation
-- Mechanik
-deformierbarer
-Körper
-- Elektrizitäts-
-lehre
-- Strahlungslehre
-- Magnetismus
-- Wärmelehre
-____________________________________________________________________
-7. Kommuni- - Grundlagen der 10 Fachkompe- Teilnahme
-kation Psychologie tente
-- Umgang mit Person
-Kranken
-- Grundlagen der
-Kommunikation
-- Kommunikations-
-training
-____________________________________________________________________
-8. Dokumen- - Grundlagen von 20 *1) Fachkompe- Einzel-
-tation EDV und tente prüfung
-Statistik Person
-- Qualitätssi-
-chernde
-Maßnahmen
-- Sammeln,
-Auswerten und
-Präsentieren von
-Daten
-____________________________________________________________________
-9. Massage- Angewandte 30 Physiothe- Einzel-
-techniken zu Massagetechniken rapeut/ prüfung
-Heilzwecken angepasst an Heil- Kommis-
-Krankheitsbilder masseur/ sionelle
-aus den Facharzt Ab-
-klinischen eines schluss-
-Bereichen: einschlägi- prüfung
-- Chirurgie gen Sonder-
-- Unfallchirurgie, faches
-Sportmedizin
-- Orthopädie
-- Innere Medizin,
-Rheumatologie
-- Gynäkologie
-- Pädiatrie
-- Neurologie
-- Psychiatrie
-- Intensivmedizin
-- Geriatrie
-____________________________________________________________________
-GESAMT 360
-____________________________________________________________________
-_____________________________________________
-Praktische
-Ausbildung Fachbereiche Std.
-_____________________________________________
-Massagetechniken zu 80
-Heilzwecken unter
-besonderer
-Berücksichtigung
-spezieller
-Krankheitsbilder aus
-den oben genannten
-klinischen Bereichen
-_____________________________________________
-____________________________________________________________________
-*1) Der Unterricht kann im Höchstausmaß von 50 vH der Unterrichtsstunden in Form von EDV-unterstützten Lehr- und Lernmethoden durchgeführt werden.
+**Anlage 8**
+**Spezialqualifikationsausbildung Basismobilisation**
+| Unterrichts- fach | Lehrinhalte | Std. | Lehrkraft | Art der Prüfung |
+| Grundzüge der Rehabilitation und Mobilisation | – Einführung in die Rehabilitation – Physiologische Körperhaltung und Bewegungsmuster – Theoretische Grundlagen und praktische Umsetzung von Lagerung und Transfer, Einsatz von Gehhilfen sowie Gehtraining | 10 10 20 | Arzt gemäß § 6 Abs. 2 Z 3 MMHm-AV / Physiotherapeut | Kommissionelle Abschlussprüfung |
+| GESAMT | 40 |
+| Praktische Ausbildung | Std. |
+| Praktische Ausbildung in Einrichtungen, die der stationären Betreuung dienen | 40 |
