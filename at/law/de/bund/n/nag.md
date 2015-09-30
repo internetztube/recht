@@ -306,7 +306,7 @@ Die Erfüllung des Moduls 2 (§ 14b) beinhaltet das Modul 1.
 (2) Der Bundesminister für Inneres ist im Einvernehmen mit dem Bundesminister für Finanzen ermächtigt, durch Verordnung den Höchstsatz festzulegen, den der Bund nach Abs. 1 ersetzt. Der Höchstsatz hat sich an den Kosten der zur Verfügung stehenden Deutsch-Integrationskurse zu orientieren.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40128759","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 16","id":"NOR40174779","since":"2015-09-30"} -->
 
 **Kursangebot**
 § 16. (1) Die angebotenen Deutsch-Integrationskurse haben jedenfalls vertiefte elementare Kenntnisse der deutschen Sprache zur Kommunikation und zum Lesen alltäglicher Texte sowie von Themen des Alltags mit staatsbürgerschaftlichen Elementen und Themen zur Vermittlung der europäischen und demokratischen Grundwerte zu enthalten, um den Drittstaatsangehörigen zur Teilnahme am gesellschaftlichen, wirtschaftlichen und kulturellen Leben in Österreich zu befähigen.
@@ -314,6 +314,7 @@ Die Erfüllung des Moduls 2 (§ 14b) beinhaltet das Modul 1.
 (3) Auf die Bereitschaft der Länder und Gemeinden, die schon vor In-Kraft-Treten dieses Bundesgesetzes Kurse im Sinne des Abs. 1 durchgeführt und finanziert haben und sich bereit erklären, diese weiterhin durchzuführen, ist bei der Zertifizierung Bedacht zu nehmen. Kostenbeteiligungen der Länder und Gemeinden vermindern Beiträge gemäß § 15 nicht.
 (4) Die Inhalte der Kurse in Bezug auf Lernziele, Lehrmethode und Qualifikation des Lehrpersonals, die Anzahl der Unterrichtseinheiten sowie Form und Inhalt der Kursbestätigung werden durch Verordnung des Bundesministers für Inneres festgelegt.
 (5) Der Österreichische Integrationsfonds kann die Zertifizierung während der Gültigkeit entziehen, wenn die Lernziele, die Lehrmethode oder die Qualifikationen des Lehrpersonals nicht Abs. 1 oder der nach Abs. 4 erlassenen Verordnung entsprechen. Nach einem Entzug der Zertifizierung ist eine neuerliche Zertifizierung frühestens nach Ablauf von sechs Monaten zulässig.
+(6) Der Österreichische Integrationsfonds ist in Wahrnehmung der ihm gemäß §§ 14 bis 16 übertragenen Aufgaben dem Bundesminister für Inneres gegenüber weisungsgebunden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40162436","since":"2014-06-13"} -->
@@ -1179,7 +1180,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 (35) Die Bestellungen der Mitglieder des Integrationsbeirates, die gemäß § 18 Abs. 2 in der Fassung vor dem Budgetbegleitgesetz 2014, BGBl. I Nr. 40/2014, vorgenommen wurden, gelten bis zum Ende ihrer Funktionsdauer weiter, sofern sie nicht vorher anderweitig enden.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40171303","since":"2015-06-19","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 82","id":"NOR40174780","since":"2015-09-30","amended_by":"BGBl. I Nr. 122/2015"} -->
 
 **In-Kraft-Treten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
@@ -1202,6 +1203,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 (18) Die §§ 3 Abs. 2 bis 5, 3a, 8 Abs. 1 Z 3, 4, 7 und 8, 10 Abs. 2 und 3 Z 3 und 4, 11 Abs. 3, 12 Abs. 5 und 7, 13 Abs. 2 Z 5, 19 Abs. 8, 20 Abs. 3, 4a und 5, 21 Abs. 3, 21a Abs. 5, 24 Abs. 4, 25 Abs. 1, 28 Abs. 1, 33 Abs. 2, 37 Abs. 3 und 4, die Zitatanpassung in § 41 Abs. 1, §§ 41 Abs. 2 bis 4, 41a Abs. 1 Z 3 und Abs. 2 Z 3 sowie Abs. 7, 8, 9 und 11, die §§ 42 Abs. 1 bis 3, 43 Abs. 1, 3 und 4, die Überschrift des § 45, die §§ 45 Abs. 1, 2, 8, 10 und 12, 46 Abs. 1 Z 2 lit. a, 47 Abs. 4 und 5, die Überschrift des § 49, die §§ 49 Abs. 1 bis 5, die Überschrift des § 50, die §§ 50 Abs. 1, 56 Abs. 3, 61, 64 Abs. 4, die Überschrift des § 65, die §§ 65 und 81 Abs. 23 bis 27 und 29 bis 33 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2013 treten mit 1. Jänner 2014 in Kraft. Die §§ 8 Abs. 1 Z 9, 48 samt Überschrift und 78 samt Überschrift in der Fassung vor dem Bundesgesetz BGBl. I Nr. 68/2013 treten mit Ablauf des 31. Dezember 2013 außer Kraft.
 (19) Die Anordnungen des Bundesgesetzes BGBl. I Nr. 68/2013 sind so zu verstehen, dass sie sich auf jene Fassung der Bestimmungen dieses Bundesgesetzes beziehen, die sie durch das Fremdenbehördenneustrukturierungsgesetz – FNG, BGBl. I Nr. 87/2012, erhalten würden.
 (20) Das Inhaltsverzeichnis, § 5, § 7, die Überschrift des 5. Hauptstückes des 1. Teiles, § 17 Abs. 1a, 2 und 4, § 18 Abs. 2 und 4, § 21a Abs. 7, § 81 Abs. 35 und § 83 in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, treten mit Ablauf des Tages der Kundmachung in Kraft.
+(20a) § 16 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2015 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (21) Die §§ 2 Abs. 6, 3 Abs. 2, 3a, 3b samt Überschrift, 4, 10 Abs. 3 Z 4, 11 Abs. 1 Z 1 und 3, Abs. 3 und 5, 12 Abs. 2, 5 und 6, 13 Abs. 2 Z 3 und Abs. 7, 14b Abs. 1, 19 Abs. 1, 7 und 12, 21 Abs. 2 Z 6 bis 10 und Abs. 6, 23 Abs. 2, 33 Abs. 2, 37 Abs. 5, 41a Abs. 6 Z 2, 45 Abs. 4a, 49 Abs. 4, 50 Abs. 1, 55 Abs. 3, 64 Abs. 4, 67 Abs. 1 Z 1 bis 3, 68 Z 3, 77 Abs. 2 Z 2 und 3, 83 Z 1 und 3 sowie der Eintrag zu § 3b im Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2015 treten mit 20. Juli 2015 in Kraft. § 67 Abs. 2 tritt mit Ablauf des 19. Juli 2015 außer Kraft.
 
 ## § 83
