@@ -88,11 +88,11 @@ jeweils mit einer Bauartgeschwindigkeit von nicht mehr als 50 km/h sowie
   - f) Einachszugmaschinen, die mit einem anderen Fahrzeug oder Gerät so verbunden sind, dass sie mit diesem ein einziges Kraftfahrzeug bilden, das nach seiner Eigenmasse und seiner Bauartgeschwindigkeit einer Zugmaschine mit einer Bauartgeschwindigkeit von nicht mehr als 25 km/h entspricht und
   - g) Sonderkraftfahrzeuge.
 (2) Das Ziehen eines Anhängers mit Kraftfahrzeugen der nachfolgend genannten Klassen ist in folgendem Umfang gestattet:
-- 1. Klasse A: ein Anhänger gemäß § 104 Abs. 5 KFG 1967;
+- 1. Klassen AM, A1, A2, A: ein Anhänger gemäß § 104 Abs. 5 KFG 1967;
 - 2. mit einem Zugfahrzeug der Klasse B:
-  - a) einen leichten Anhänger,
-  - b) falls bei der Genehmigung der Fahrzeuge nichts anderes festgelegt worden ist einen anderen als leichten Anhänger, sofern die höchste zulässige Gesamtmasse der Fahrzeugkombination 3500 kg nicht übersteigt,
-  - c) falls bei der Genehmigung der Fahrzeuge nichts anderes festgelegt worden ist einen anderen als leichten Anhänger, sofern die höchste zulässige Gesamtmasse der Fahrzeugkombination mehr als 3500 kg aber nicht mehr als 4250 kg beträgt; zum Ziehen solcher Anhänger ist die Absolvierung einer theoretischen und praktischen Ausbildung im Ausmaß von insgesamt sieben Unterrichtseinheiten erforderlich;
+- a) einen leichten Anhänger,
+- b) falls bei der Genehmigung der Fahrzeuge nichts anderes festgelegt worden ist einen anderen als leichten Anhänger, sofern die höchste zulässige Gesamtmasse der Fahrzeugkombination 3500 kg nicht übersteigt,
+- c) falls bei der Genehmigung der Fahrzeuge nichts anderes festgelegt worden ist einen anderen als leichten Anhänger, sofern die höchste zulässige Gesamtmasse der Fahrzeugkombination mehr als 3500 kg aber nicht mehr als 4250 kg beträgt; zum Ziehen solcher Anhänger ist die Absolvierung einer theoretischen und praktischen Ausbildung im Ausmaß von insgesamt sieben Unterrichtseinheiten erforderlich;
 - 3. Klassen C1, C, D1 und D: leichte Anhänger;
 - 4. Klasse F: in Verbindung mit einem in Abs. 1 Z 15 lit. a, b oder d genannten Zugfahrzeug: alle Anhänger; in Verbindung mit einem in Abs. 1 Z 15 lit. c und g genannten Zugfahrzeug: Anhänger mit einer höchst zulässigen Gesamtmasse von nicht mehr als 3 500 kg.
 (3) Für die in Abs. 1 genannten Klassen von Lenkberechtigungen werden folgende Äquivalenzen festgelegt:
@@ -101,7 +101,7 @@ jeweils mit einer Bauartgeschwindigkeit von nicht mehr als 50 km/h sowie
 - 3. die Lenkberechtigung für die Klasse C umfasst auch die Klasse C1, die Klasse CE die Klasse C1E, die Klasse D die Klasse D1 und die Klasse DE die Klasse D1E,
 - 4. die Lenkberechtigungen für die Klassen C1 und C umfassen jeweils auch die Lenkberechtigung für die Klasse F,
 - 5. die Lenkberechtigungen für die Klassen C1E, CE, D1E und DE umfassen jeweils auch die Lenkberechtigung für die Klasse BE,
-- 6. die Lenkberechtigung für die Klasse CE umfasst auch die Lenkberechtigung für die Klasse DE(D1E), wenn der Lenker die Lenkberechtigung für die Klasse D(D1) besitzt,
+- 6. die Lenkberechtigung für die Klasse CE umfasst auch die Lenkberechtigung für die Klasse DE, wenn der Lenker die Lenkberechtigung für die Klasse D besitzt,
 - 7. die Lenkberechtigung jeder der in Abs. 1 Z 2 bis 15 genannten Klassen umfassen die Lenkberechtigung für die Klasse AM,
 - 8. für die Anwendung des Abs. 1 gilt ein Gelenkkraftfahrzeug als Kraftwagen,
 - 9. Personen, die seit mindestens drei Jahren im Besitz einer gültigen Lenkberechtigung für die Klassen B und F sind, darf eine Lenkberechtigung für die Klasse BE erteilt werden, wenn
@@ -110,7 +110,7 @@ jeweils mit einer Bauartgeschwindigkeit von nicht mehr als 50 km/h sowie
   - c) der Antragsteller die praktische Fahrprüfung erfolgreich abgelegt hat; § 10 Abs. 2 ist nicht anzuwenden,
 - 10. Personen, die im Besitz einer Lenkberechtigung für die Klasse B sind und den Code 96 im Führerschein eingetragen haben, darf eine Lenkberechtigung für die Klasse BE ohne theoretische und praktische Ausbildung in der Fahrschule erteilt werden.
 (4) Folgende (Lenk-)Berechtigungen gelten nur für den Verkehr in Österreich und in jenen Staaten, die diese (Lenk-)Berechtigungen anerkannt haben:
-- 1. die Berechtigung, dreirädrige Kraftfahrzeuge mit einer Leistung von mehr als 15 kW mit einer Lenkberechtigung für die Klasse B zu lenken (Abs. 1 Z 5 lit. b),
+- 1. die Berechtigung, dreirädrige Kraftfahrzeuge mit einer Lenkberechtigung für die Klasse B zu lenken (Abs. 1 Z 5 lit. b),
 - 2. die vorgezogene Lenkberechtigung für die Klasse B (§ 19) bis zur Vollendung des 18. Lebensjahres,
 - 3. die Klasse F sowie
 - 4. die Berechtigung, Krafträder der Klasse A1 mit einer Lenkberechtigung für die Klasse B zu lenken (Abs. 1 Z 5 lit. c).
