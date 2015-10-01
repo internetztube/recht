@@ -28,12 +28,13 @@ language_status: "official"
 
 **Begriffsbestimmungen**
 § 2. Im Anwendungsbereich dieser Verordnung sind zu verstehen:
-- 1. Unter „Lehramt“ die mit dem erfolgreichen Abschluss von sechssemestrigen Lehramts-Studien verbundene grundsätzliche Befähigung zur Ausübung des Lehrberufes (eingeschränkt auf Schularten oder Fachbereiche oder Unterrichtsfächer);
+- 1. unter „Lehramt“ die mit dem erforderlichen Studienabschluss verbundene grundsätzliche Befähigung zur Ausübung eines Lehrberufes (§ 8 Abs. 2 des Hochschulgesetzes 2005);
 - 2. unter „Lehrbefähigung“ die mit dem entsprechenden Lehramt verbundene Berechtigung zur Ausübung des Lehrberufes in bestimmten
   - a) Unterrichtsgegenständen an Hauptschulen,
   - b) Unterrichtsgegenständen und Fachbereichen an Polytechnischen Schulen sowie
   - c) Fachgruppen bzw. Fachbereichen an Berufsschulen sowie an berufsbildenden mittleren und höheren Schulen;
-  - 3. unter „Eignung“ das Vorliegen jener Dispositionen und Kompetenzen, die es erwarten lassen, dass die Aufnahmewerberin bzw. der Aufnahmewerber die Ausbildung erfolgreich durchlaufen, auf Grundlage dieser Ausbildung den Lehrberuf kompetent und berufszufrieden ausüben und sich kontinuierlich im Beruf weiter entwickeln wird;
+- 3. unter „Eignung“ das Vorliegen jener Dispositionen und Kompetenzen, die es erwarten lassen, dass die Aufnahmewerberin bzw. der Aufnahmewerber die Ausbildung erfolgreich durchlaufen, auf Grundlage dieser Ausbildung den Lehrberuf kompetent und berufszufrieden ausüben und sich kontinuierlich im Beruf weiter entwickeln wird;
+- 4. unter „Bachelorstudium“ jene Studien gemäß § 35 Z 1 und 1b des Hochschulgesetzes 2005, die als Voraussetzung für die Zulassung zu einem Masterstudium für die Erlangung eines Lehramtes (§ 38 Abs. 2 des Hochschulgesetzes 2005) oder der Erlangung eines Lehramtes (nach Maßgabe einer Verordnung gemäß § 8 Abs. 2 des Hochschulgesetzes 2005) dienen;
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40158232","since":"2015-01-01","amended_by":"BGBl. II Nr. 336/2013"} -->
