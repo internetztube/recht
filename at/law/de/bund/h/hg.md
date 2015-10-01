@@ -318,21 +318,32 @@ Ausnahme der Beschlüsse des Hochschulrates zurückverweisen, wenn diese Entsche
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40168223","since":"2015-10-01","amended_by":"BGBl. I Nr. 21/2015"} -->
 
-**Studienkommission**
-§ 17. (1) Die Studienkommission besteht aus 12 Mitgliedern, und zwar
-- 1. neun von den Lehrenden aus deren Kreis zu wählende Mitglieder und
-- 2. drei von der Studierendenvertretung zu entsendende Mitglieder.
-(2) An der Hochschule für Agrar- und Umweltpädagogik Wien gehört der Studienkommission neben den in Abs. 1 genannten Mitgliedern ein von der Bundesministerin oder vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu entsendendes Mitglied an.
-(3) Neben den auf Grund anderer gesetzlicher Bestimmungen übertragenen Entscheidungsbefugnissen obliegt der Studienkommission insbesondere die Beratung über pädagogische Fragen der Pädagogischen Hochschule sowie über Maßnahmen der Qualitätssicherung. Die Studienkommission hat folgende Aufgaben:
-- 1. Erlassung des Curriculums sowie der Prüfungsordnung,
-- 2. Stellungnahme zu Beschwerdevorentscheidungen gemäß § 14 des Verwaltungsgerichtsverfahrensgesetzes – VwGVG, BGBl. I Nr. 33/2013 bei Beschwerden in Studienangelegenheiten, welche im Fall der Vorlage an das Verwaltungsgericht der Beschwerde anzuschließen ist,
-- 3. Erstellung von Maßnahmen der Evaluation und der Qualitätssicherung der Studienangebote,
-- 4. Einrichtung eines Arbeitskreises für Gleichbehandlungsfragen.
-(4) Die Funktionsperiode der Studienkommission beträgt drei Studienjahre.
-(5) Die Vertreter des Lehrpersonals sind innerhalb der ersten drei Monate des ersten Studienjahres der Funktionsperiode in gleicher, unmittelbarer, geheimer und persönlicher Verhältniswahl zu wählen; gleichzeitig ist eine entsprechende Anzahl von Stellvertreterinnen oder Stellvertretern zu wählen. Das Wahlergebnis ist unverzüglich und auf geeignete Weise in der Pädagogischen Hochschule kundzumachen.
-(6) Jedem Mitglied der Studienkommission kommt eine beschließende Stimme zu. Stimmenthaltung ist unzulässig. Der Rektor bzw. die Rektorin und die Vizerektoren bzw. die Vizerektorinnen bzw. der Vizerektor und die Vizerektorin haben das Recht, an den Sitzungen der Studienkommission mit beratender Stimme teilzunehmen. Erforderlichenfalls können andere Personen als Fachleute mit beratender Stimme beigezogen und Ausschüsse (insbesondere für die vorgesehenen Studienangebote) eingerichtet werden.
-(7) Die Studienkommission ist beschlussfähig, wenn mehr als die Hälfte der Mitglieder sowie mindestens ein Mitglied aus dem Bereich der Studierenden und zwei Mitglieder aus dem Bereich der Lehrenden anwesend sind. Für einen Beschluss ist die unbedingte Mehrheit der abgegebenen gültigen Stimmen erforderlich. Bei Stimmengleichheit entscheidet der oder die Vorsitzende. Die Sitzungen der Studienkommission sind nicht öffentlich.
-(8) Die Studienkommission hat eine Geschäftsordnung zu beschließen, die die näheren Bestimmungen über die Geschäftsführung festzulegen hat.
+**Hochschulkollegium**
+§ 17. (1) Neben den durch andere gesetzliche Bestimmungen übertragenen Entscheidungsbefugnissen obliegen dem Hochschulkollegium folgende Aufgaben:
+- 1. Stellungnahme in Fragen der Entwicklung der inneren Organisation und Kommunikation (Organisationsplan, Satzung),
+- 2. Stellungnahme im Rahmen des Auswahlverfahrens zur Bestellung des Rektors bzw. der Rektorin und des Vizerektors bzw. der Vizerektorin,
+- 3. Stellungnahme bei der Abberufung des Rektors bzw. der Rektorin oder des Vizerektors bzw. der Vizerektorin,
+- 4. Erlassung des Curriculums sowie der Prüfungsordnung,
+- 5. Beratung in pädagogischen Fragen und über Maßnahmen der Qualitätssicherung,
+- 6. Stellungnahme zu Beschwerden und Beschwerdevorentscheidungen gemäß § 14 des Verwaltungsgerichtsverfahrensgesetzes – VwGVG, BGBl. I Nr. 33/2013, bei Beschwerden in Studienangelegenheiten, welche im Fall der Vorlage an das Verwaltungsgericht der Beschwerde anzuschließen ist,
+- 7. Erstellung von Maßnahmen der Evaluation und der Qualitätssicherung der Studienangebote,
+- 8. Einrichtung eines Arbeitskreises für Gleichbehandlungsfragen und
+- 9. Genehmigung der Geschäftsordnung des Hochschulkollegiums.
+(2) Das Hochschulkollegium besteht aus elf Mitgliedern, und zwar aus
+- 1. sechs Vertretern bzw. Vertreterinnen des Lehrpersonals aus dem Kreis der Lehrpersonen gemäß § 18 Abs. 1 Z 1 und 2, auch in der Funktion von Leitern und Leiterinnen von Organisationseinheiten der Pädagogischen Hochschule,
+- 2. drei Vertretern bzw. Vertreterinnen der Hochschülerinnen- und Hochschülerschaft bzw. der Hochschulvertretung der Pädagogischen Hochschule und
+- 3. zwei Vertretern bzw. Vertreterinnen des Verwaltungspersonals der Pädagogischen Hochschule.
+(3) An der Hochschule für Agrar- und Umweltpädagogik Wien gehört dem Hochschulkollegium neben den in Abs. 2 genannten Mitgliedern ein vom Bundesminister oder von der Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu entsendendes Mitglied an.
+(4) Die Funktionsperiode des Hochschulkollegiums beträgt drei Studienjahre. Die Vertreter und Vertreterinnen gemäß Abs. 2 Z 1 bis 3 sind folgendermaßen zu bestellen:
+- 1. die Vertreter bzw. Vertreterinnen des Lehrpersonals sind von allen Lehrpersonen gemäß § 18 Abs. 1 Z 1 und 2 zu wählen,
+- 2. die Vertreter bzw. Vertreterinnen der Hochschülerinnen- und Hochschülerschaft bzw. der Hochschulvertretung sind durch die Hochschülerinnen- und Hochschülerschaft bzw. die Hochschulvertretung zu entsenden,
+- 3. die Vertreter bzw. die Vertreterinnen des Verwaltungspersonals sind von allen Angehörigen des Verwaltungspersonals zu wählen.
+(5) Die Vertreter und Vertreterinnen gemäß Abs. 2 Z 1 und 3 sind in gleicher, unmittelbarer, geheimer und persönlicher Verhältniswahl zu wählen. Gleichzeitig ist eine entsprechende Anzahl von Stellvertretern oder Stellvertreterinnen zu wählen. Das Wahlergebnis ist unverzüglich und auf geeignete Weise in der Pädagogischen Hochschule kundzumachen.
+(6) Die Wahl der Vertreter und Vertreterinnen gemäß Abs. 2 Z 1 und 3 ist so rechtzeitig auszuschreiben, dass eine lückenlose Fortführung der Geschäfte durch das neu bestellte Hochschulkollegium gewährleistet ist. Nach Ablauf der Funktionsperiode oder nach allfälligem vorzeitigem Rücktritt aller gewählten Mitglieder des Hochschulkollegiums sowie deren Stellvertreter oder Stellvertreterinnen haben die bisherigen Mitglieder bzw. deren Stellvertreter oder Stellvertreterinnen die Geschäfte bis zur Konstituierung des neu bestellten Hochschulkollegiums fortzuführen.
+(7) Jedem Mitglied des Hochschulkollegiums kommt eine beschließende Stimme zu. Stimmenthaltung ist unzulässig. Der Rektor bzw. die Rektorin und die Vizerektoren bzw. die Vizerektorinnen haben das Recht, an den Sitzungen des Hochschulkollegiums mit beratender Stimme teilzunehmen. Mit Mehrheitsbeschluss kann die Teilnahme der Mitglieder des Rektorats zu einzelnen Tagesordnungspunkten ausgeschlossen werden. Erforderlichenfalls können andere Personen als Fachleute mit beratender Stimme beigezogen und Kommissionen (insbesondere für die vorgesehenen Studienangebote) eingerichtet werden. Das Hochschulkollegium kann für die Besetzung der Kommissionen auch fachkundige Personen heranziehen, die keine Mitglieder des Hochschulkollegiums sind.
+(8) Für die Erlassung und Änderung der Curricula gemäß § 42 sind entscheidungsbefugte Curricularkommissionen einzusetzen. Jede Curricularkommission setzt sich zusammen aus sechs Vertretern bzw. Vertreterinnen des Lehrpersonals der Pädagogischen Hochschule und drei Vertretern bzw. Vertreterinnen der Studierenden. Die Curricularkommission ist beschlussfähig, wenn mehr als die Hälfte der Mitglieder sowie mindestens zwei Mitglieder aus dem Bereich des Lehrpersonals und ein Mitglied aus dem Bereich der Studierenden anwesend sind. Die Curricularkommissionen sind längstens für die Dauer der Funktionsperiode des Hochschulkollegiums einzurichten. Die Curricularkommissionen sind an die Richtlinien des Hochschulkollegiums gebunden, ihre Beschlüsse bedürfen der Genehmigung des Hochschulkollegiums.
+(9) Das Hochschulschulkollegium ist beschlussfähig, wenn mehr als die Hälfte der Mitglieder sowie mindestens zwei Mitglieder aus dem Bereich des Lehrpersonals und je ein Mitglied aus dem Bereich der Studierenden sowie des Verwaltungspersonals anwesend sind. Das Hochschulkollegium entscheidet mit Stimmenmehrheit. Bei Stimmengleichheit entscheidet der oder die Vorsitzende. Die Sitzungen des Hochschulkollegiums sind nicht öffentlich.
+(10) Das Hochschulschulkollegium hat eine Geschäftsordnung zu beschließen, die die näheren Bestimmungen über die Geschäftsführung, die Richtlinien für die Kommissionen und die Wahl des bzw. der Vorsitzenden sowie dessen bzw. deren Vertretung festzulegen hat.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40168224","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
@@ -351,9 +362,20 @@ Ausnahme der Beschlüsse des Hochschulrates zurückverweisen, wenn diese Entsche
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40168225","since":"2015-10-01","amended_by":"BGBl. I Nr. 21/2015"} -->
 
-**Verwaltungsdirektor bzw. direktorin und sonstiges Verwaltungspersonal**
-§ 19. (1) Der Verwaltungsdirektor bzw. die Verwaltungsdirektorin und das sonstige Verwaltungspersonal haben die Organe der Pädagogischen Hochschule bei der Erfüllung ihrer Aufgaben zu unterstützen. Der Rektor bzw. die Rektorin kann nach Maßgabe der Größe und Aufgabenfülle der Pädagogischen Hochschule den Verwaltungsdirektor bzw. die Verwaltungsdirektorin mit der selbstständigen Erledigung bestimmter Angelegenheiten betrauen; dieser unterliegt auch dabei allfälligen Weisungen des Rektors bzw. der Rektorin.
-(2) Die Besetzung der Arbeitsplätze für den Verwaltungsdirektor bzw. für die Verwaltungsdirektorin und das sonstige Verwaltungspersonal erfolgt durch das zuständige Regierungsmitglied gemäß den dienstrechtlichen Bestimmungen.
+**Rektoratsdirektor bzw. Rektoratsdirektorin und sonstiges Verwaltungspersonal**
+§ 19. (1) Der Rektoratsdirektor bzw. die Rektoratsdirektorin und das sonstige Verwaltungspersonal haben die Organe der Pädagogischen Hochschule bei der Erfüllung ihrer Aufgaben insbesondere in folgenden Bereichen zu unterstützen:
+- 1. Studien- und Prüfungsverwaltung,
+- 2. Personalverwaltung,
+- 3. Haushalts- und Finanzverwaltung,
+- 4. Gebäudebetrieb und technische Dienste,
+- 5. Beschaffungswesen, Inventar und Materialverwaltung,
+- 6. Rechtsangelegenheiten,
+- 7. Informationswesen, Veranstaltungswesen,
+- 8. Drittmittelangelegenheiten,
+- 9. Planungsvorbereitung sowie
+- 10. allgemeine administrative Angelegenheiten.
+Der Rektor bzw. die Rektorin kann nach Maßgabe der Größe und Aufgabenfülle der Pädagogischen Hochschule den Rektoratsdirektor bzw. die Rektoratsdirektorin mit der selbstständigen Erledigung bestimmter Angelegenheiten betrauen. Dieser bzw. diese unterliegt auch dabei allfälligen Weisungen des Rektors bzw. der Rektorin.
+(2) Die Besetzung der Arbeitsplätze für den Rektoratsdirektor bzw. für die Rektoratsdirektorin und das sonstige Verwaltungspersonal erfolgt durch das zuständige Regierungsmitglied gemäß den dienstrechtlichen Bestimmungen, wobei hinsichtlich des Rektoratsdirektors bzw. der Rektoratsdirektorin dem Rektor bzw. der Rektorin ein Anhörungsrecht zukommt.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40168226","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
@@ -752,7 +774,7 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40168263","since":"2015-10-01","amended_by":"BGBl. I Nr. 21/2015"} -->
 
-**Anerkennung von Bachelorarbeiten**
+**Anerkennung als Bachelorarbeit**
 § 57. Bachelorarbeiten, Diplom-, Magister- und Masterarbeiten sowie Dissertationen, die an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung positiv beurteilt wurden, sind vom für die studienrechtlichen Angelegenheiten zuständigen Organ auf Antrag anzuerkennen, wenn sie den Anforderungen einer Bachelorarbeit an der Pädagogischen Hochschule inhaltlich entsprechen.
 
 ## § 58
