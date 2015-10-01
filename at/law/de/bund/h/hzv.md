@@ -13,18 +13,18 @@ language_status: "official"
 # Hochschul-Zulassungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40131475","since":"2011-09-01","amended_by":"BGBl. II Nr. 290/2011"} -->
+<!-- {"label":"§ 1","id":"NOR40158226","since":"2015-10-01","amended_by":"BGBl. II Nr. 336/2013"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
 § 1. Diese Verordnung gilt für die in § 1 Abs. 1 Z 1 bis 9 des Hochschulgesetzes 2005, BGBl. I Nr. 30/2006, genannten öffentlichen Pädagogischen Hochschulen. Sie regelt die Grundsätze für
-- 1. das Verfahren zur Feststellung der Eignung zum Bachelorstudium sowie besondere Voraussetzungen für die Zulassung zu Studiengängen für Lehrämter im Bereich der Berufsbildung (Abschnitte 2 und 3),
+- 1. das Verfahren zur Feststellung der Eignung zum Bachelorstudium sowie besondere Voraussetzungen für die Zulassung zu Bachelorstudien für Lehrämter im Bereich der Berufsbildung (Abschnitte 2 und 3),
 - 2. die Festlegung von Voraussetzungen zum Studium von (Hochschul)Lehrgängen (Abschnitt 3a und 4) sowie
 - 3. das Aufnahmeverfahren (Abschnitt 5).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40158227","since":"2013-11-08","amended_by":"BGBl. II Nr. 336/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40158230","since":"2015-10-01","amended_by":"BGBl. II Nr. 336/2013"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Anwendungsbereich dieser Verordnung sind zu verstehen:
