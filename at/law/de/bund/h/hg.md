@@ -13,7 +13,7 @@ language_status: "official"
 # Hochschulgesetz 2005
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40075772","since":"2007-10-01"} -->
+<!-- {"label":"§ 1","id":"NOR40153426","since":"2015-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **1. Hauptstück**
 **Organisationsrecht**
@@ -32,7 +32,7 @@ language_status: "official"
 - 9. Hochschule für Agrar- und Umweltpädagogik Wien.
 (2) Dieses Bundesgesetz regelt weiters die staatliche Anerkennung von
 - 1. Bildungseinrichtungen als private Pädagogische Hochschulen und
-- 2. Studienangeboten als private Studiengänge, private Hochschullehrgänge oder private Lehrgänge.
+- 2. Studienangeboten als private Bachelor- und Masterstudien, private Hochschullehrgänge oder private Lehrgänge.
 Die Bestimmungen des Bundesgesetzes über die Akkreditierung von Privatuniversitäten (Universitäts-Akkreditierungsgesetz UniAkkG, BGBl. I Nr. 168/1999) bleiben unberührt.
 
 ## § 2
@@ -69,20 +69,20 @@ Die Bestimmungen des Bundesgesetzes über die Akkreditierung von Privatuniversit
 (14) Alle dem Bund auf Grund bundesgesetzlicher Bestimmungen eingeräumten abgaben- und gebührenrechtlichen Begünstigungen finden auch auf die Pädagogischen Hochschulen Anwendung, soweit diese in Erfüllung ihrer gesetzlichen Aufgaben im Rahmen der eigenen Rechtspersönlichkeit tätig werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40119312","since":"2010-10-01","amended_by":"BGBl. I Nr. 47/2010"} -->
+<!-- {"label":"§ 4","id":"NOR40153427","since":"2015-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **2. Abschnitt**
 **Private Pädagogische Hochschulen bzw. private Studienangebote**
-**Anerkennung als private Pädagogische Hochschule bzw. als privater Studiengang, privater Hochschullehrgang oder privater Lehrgang**
+**Anerkennung als private Pädagogische Hochschule bzw. als privates Bachelor- oder Bachelor- und Masterstudium, als privater Hochschullehrgang oder als privater Lehrgang**
 § 4. (1) Auf Antrag einer vom Bund verschiedenen Rechtsperson ist
 - 1. eine Bildungseinrichtung als private Pädagogische Hochschule bzw.
-- 2. ein Studienangebot als privater Studiengang, privater Hochschullehrgang oder privater Lehrgang
+- 2. ein Studienangebot als privates Bachelor- oder Bachelor- und Masterstudium, privater Hochschullehrgang oder privater Lehrgang
 anzuerkennen. Z 2 ist auch auf Studienangebote im Rahmen der eigenen Rechtspersönlichkeit (§ 3 Abs. 1 Z 4) anzuwenden. Z 2 ist jedoch nicht auf Studienangebote (Lehrgänge) in der Dauer von weniger als einem Semester anzuwenden.
-(2) Die Anerkennung einer Bildungseinrichtung (Abs. 1 Z 1) ist in der beantragten Dauer auszusprechen. Die Anerkennung eines Studienangebotes (Abs. 1 Z 2) ist in der beantragten Dauer, längstens jedoch auf die zweifache Dauer des Studienganges, Hochschullehrganges oder Lehrganges auszusprechen; eine darüber hinausgehende Anerkennung hat auf neuerlichen Antrag für längstens denselben Zeitraum zu erfolgen.
+(2) Die Anerkennung einer Bildungseinrichtung (Abs. 1 Z 1) ist in der beantragten Dauer auszusprechen. Die Anerkennung eines Studienangebotes (Abs. 1 Z 2) ist in der beantragten Dauer, längstens jedoch auf die zweifache Dauer des Bachelor- oder des Bachelor- und Masterstudiums, Hochschullehrganges oder Lehrganges auszusprechen; eine darüber hinausgehende Anerkennung hat auf neuerlichen Antrag für längstens denselben Zeitraum zu erfolgen.
 (3) Sofern nach erfolgter Anerkennung die für diese maßgeblichen Umstände nicht mehr vorliegen, ist das Erlöschen der Anerkennung mit Bescheid auszusprechen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40153459","since":"2013-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
+<!-- {"label":"§ 5","id":"NOR40153460","since":"2015-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **Voraussetzungen für die Anerkennung**
 § 5. (1) Die Anerkennung als private Pädagogische Hochschule bzw. als privates Studienangebot (Studiengang, Hochschullehrgang oder Lehrgang) darf nur bei Vorliegen folgender Voraussetzungen erfolgen:
@@ -97,13 +97,13 @@ anzuerkennen. Z 2 ist auch auf Studienangebote im Rahmen der eigenen Rechtspers�
 (2) Bei der Errichtung einer Pädagogischen Hochschule im Burgenland ist abweichend von Abs. 1 Z 2 zumindest eines der genannten Lehrämter auf Dauer einzurichten und zu führen. Darüber hinaus ist zur Heranbildung von Lehrern und Lehrerinnen für Volksschulen und für Neue Mittelschulen gemäß § 3 und § 8 des Minderheiten-Schulgesetzes für das Burgenland, BGBl. Nr. 641/1994, je ein ergänzendes Studium in kroatischer und ungarischer Sprache und ein entsprechendes zusätzliches Angebot im Bereich der Unterrichtspraxis anzubieten und zu führen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40075777","since":"2006-04-01"} -->
+<!-- {"label":"§ 6","id":"NOR40153429","since":"2015-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **Anerkennungsverfahren**
 § 6. (1) Über einen Antrag auf Anerkennung bzw. über das Erlöschen der Anerkennung hat das zuständige Regierungsmitglied durch Bescheid zu erkennen. Der Anerkennungsbescheid hat jedenfalls zu beinhalten:
 - 1. Bezeichnung der Rechtsperson, bei natürlichen Personen deren Personalien,
 - 2. Bezeichnung und Standort der Bildungseinrichtung,
-- 3. Bezeichnung der Studiengänge, Hochschullehrgänge oder Lehrgänge,
+- 3. Bezeichnung der Bachelor- und Masterstudien, Hochschullehrgänge oder Lehrgänge,
 - 4. Bezeichnung des akademischen Grades bzw. der akademischen Bezeichnung, der bzw. die nach Abschluss des Studiums verliehen werden soll,
 - 5. Dauer der Anerkennung.
 (2) Das zuständige Regierungsmitglied hat im Rahmen des Verfahrens zur Anerkennung einer privaten Pädagogischen Hochschule jedenfalls den örtlich zuständigen Landesschulrat und die Landesregierung anzuhören.
@@ -111,18 +111,18 @@ anzuerkennen. Z 2 ist auch auf Studienangebote im Rahmen der eigenen Rechtspers�
 (4) Im Übrigen sind auf das Anerkennungsverfahren die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40119313","since":"2010-10-01","amended_by":"BGBl. I Nr. 47/2010"} -->
+<!-- {"label":"§ 7","id":"NOR40153430","since":"2015-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **Rechtswirkungen der Anerkennung**
-§ 7. (1) Anerkannte Bildungseinrichtungen sind zur Führung der Bezeichnung „Private Pädagogische Hochschule“ berechtigt. Anerkannte Studienangebote sind als „Private Studiengänge“, „Private Hochschullehrgänge“ bzw. „Private Lehrgänge“ zu bezeichnen.
-(2) Der Rechtsträger einer privaten Pädagogischen Hochschule, eines privaten Studienganges oder eines privaten Hochschullehrganges ist berechtigt, akademische Grade und akademische Bezeichnungen gleichlautend mit den in diesem Bundesgesetz geregelten akademischen Graden und akademischen Bezeichnungen zu verleihen.
-(3) Private Pädagogische Hochschulen sowie private Studienangebote (Studiengänge, Hochschullehrgänge oder Lehrgänge) unterliegen der Aufsicht des zuständigen Regierungsmitglieds.
+§ 7. (1) Anerkannte Bildungseinrichtungen sind zur Führung der Bezeichnung „Private Pädagogische Hochschule“ berechtigt. Anerkannte Studienangebote sind als „Private Bachelorstudien“ oder „Private Masterstudien“ oder „Private Bachelor- und Masterstudien“, „Private Hochschullehrgänge“ bzw. „Private Lehrgänge“ zu bezeichnen.
+(2) Der Rechtsträger einer privaten Pädagogischen Hochschule, eines privaten Bachelor- oder Bachelor- und Masterstudiums oder eines privaten Hochschullehrganges ist berechtigt, akademische Grade und akademische Bezeichnungen gleichlautend mit den in diesem Bundesgesetz geregelten akademischen Graden und akademischen Bezeichnungen zu verleihen.
+(3) Private Pädagogische Hochschulen sowie private Studienangebote (Bachelor- und Masterstudien, Hochschullehrgänge oder Lehrgänge) unterliegen der Aufsicht des zuständigen Regierungsmitglieds.
 (4) Konfessionellen privaten Pädagogischen Hochschulen sind die zur Erfüllung der Aufgaben nach diesem Bundesgesetz erforderlichen Subventionen zum Personalaufwand des Lehrpersonals (einschließlich der Aus-, Fort- und Weiterbildung der Religionslehrer) wie sie dem Aufwand öffentlicher Pädagogischer Hochschulen vergleichbarer Art und Größe entsprechen, zu gewähren.
 (5) Die Subventionierung kann dabei durch die Zuweisung von Planstellen sowie durch die Bereitstellung von Mitteln für Leistungen Dritter, wie sie öffentlichen Pädagogischen Hochschulen für personalkapazitätswirksame Leistungen zur Verfügung stehen, erfolgen.
 (6) Im Bereich der Fort- und Weiterbildung sind die zur Erfüllung dieser Aufgaben erforderlichen Subventionen zum Personalaufwand des Lehrpersonals unter sinngemäßer Anwendung der §§ 30 und 31 nach Maßgabe einer jährlich im Einvernehmen mit dem zuständigen Regierungsmitglied festzulegenden Planung zu gewähren. Dies gilt nicht für die religionspädagogische Fort- und Weiterbildung.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40153461","since":"2013-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
+<!-- {"label":"§ 8","id":"NOR40153462","since":"2015-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **3. Abschnitt**
 **Aufgaben und leitende Grundsätze**
@@ -144,7 +144,7 @@ zu erstellen.
 (9) Im Rahmen der eigenen Rechtspersönlichkeit (§ 3) ist die Pädagogische Hochschule berechtigt, weitere Bildungsangebote in pädagogischen Berufsfeldern anzubieten und durchzuführen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40153463","since":"2013-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
+<!-- {"label":"§ 9","id":"NOR40153464","since":"2015-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **Leitende Grundsätze**
 § 9. (1) Die Pädagogischen Hochschulen und sämtliche im Rahmen dieses Bundesgesetzes angebotenen Studiengänge und Studienangebote haben durch die Vermittlung von fundiertem, auf den neuesten wissenschaftlichen Erkenntnissen basierendem Fachwissen und umfassenden Lehrkompetenzen sicher zu stellen, dass die österreichische Lehrerinnen- und Lehrerbildung die Unterrichtsqualität an den österreichischen Schulen gewährleistet.
@@ -316,7 +316,7 @@ Ausnahme der Beschlüsse des Hochschulrates zurückverweisen, wenn diese Entsche
 (2) Betrauungen gemäß Abs. 1 erfolgen für einen Zeitraum von höchstens fünf Studienjahren. Neuerliche Betrauungen sind zulässig. Im Fall einer Änderung des Organisationsplans, die zu einer Änderung der Institutsgliederung führt, hat eine neue Betrauung der betroffenen Institutsleitungen zu erfolgen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40150425","since":"2014-01-01","amended_by":"BGBl. I Nr. 78/2013"} -->
+<!-- {"label":"§ 17","id":"NOR40168223","since":"2015-10-01","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **Studienkommission**
 § 17. (1) Die Studienkommission besteht aus 12 Mitgliedern, und zwar
@@ -349,7 +349,7 @@ Ausnahme der Beschlüsse des Hochschulrates zurückverweisen, wenn diese Entsche
 (5) Dem Lehrpersonal gemäß Abs. 1 Z 1 bis 3 obliegt neben den unmittelbar mit der Lehre in der Aus-, Fort- und Weiterbildung verbundenen Pflichten die Mitwirkung an den weiteren Aufgaben der Pädagogischen Hochschule. Es hat überdies seine Lehre mit berufsfeldbezogener Forschung und Entwicklung zu verbinden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40075790","since":"2007-10-01"} -->
+<!-- {"label":"§ 19","id":"NOR40168225","since":"2015-10-01","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **Verwaltungsdirektor bzw. direktorin und sonstiges Verwaltungspersonal**
 § 19. (1) Der Verwaltungsdirektor bzw. die Verwaltungsdirektorin und das sonstige Verwaltungspersonal haben die Organe der Pädagogischen Hochschule bei der Erfüllung ihrer Aufgaben zu unterstützen. Der Rektor bzw. die Rektorin kann nach Maßgabe der Größe und Aufgabenfülle der Pädagogischen Hochschule den Verwaltungsdirektor bzw. die Verwaltungsdirektorin mit der selbstständigen Erledigung bestimmter Angelegenheiten betrauen; dieser unterliegt auch dabei allfälligen Weisungen des Rektors bzw. der Rektorin.
@@ -484,12 +484,13 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 (4) Sämtliche Organe der Pädagogischen Hochschule sind verpflichtet, dem zuständigen Regierungsmitglied alle zweckdienlichen Auskünfte zu erteilen, Unterlagen vorzulegen und von ihm angeordnete Erhebungen durchzuführen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40102142","since":"2009-03-01","amended_by":"BGBl. I Nr. 134/2008"} -->
+<!-- {"label":"§ 32","id":"NOR40153435","since":"2015-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **Mitteilungsblatt**
 § 32. (1) Jede Pädagogische Hochschule hat ein Mitteilungsblatt herauszugeben und im Internet auf einer einzurichtenden Homepage der Pädagogischen Hochschule öffentlich zugänglich zu machen.
 (2) Im Mitteilungsblatt sind kundzumachen:
 - 1. die Satzung, der Organisationsplan und andere Verordnungen (generelle Richtlinien) von Organen der Pädagogischen Hochschule,
+- 1a. Ziel- und Leistungsplan unverzüglich nach deren Genehmigung durch das zuständige Regierungsmitglied,
 - 2. ein Verzeichnis der Lehrveranstaltungen als Information über den Titel, die Art, die Zeit und den Ort der Abhaltung der Lehrveranstaltungen,
 - 3. Verordnungen und Geschäftsordnungen von Organen,
 - 4. die Curricula und Prüfungsordnungen,
@@ -516,7 +517,7 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 (3) Die Pädagogischen Hochschulen unterliegen der Kontrolle durch den Rechnungshof.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40153436","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
+<!-- {"label":"§ 35","id":"NOR40153465","since":"2015-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **2. Hauptstück**
 **Studienrecht**
@@ -547,15 +548,21 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 § 37. Die Curricula können vorsehen, dass einzelne Studien bzw. Studienteile unter Einbeziehung von Formen des Fernstudiums sowie unter Berücksichtigung und Einbeziehung von elektronischen Lernumgebungen geführt werden können. Diesfalls haben sie die Aufgliederung der vorgesehenen Unterrichtseinheiten auf unterrichtliche Betreuung und Selbststudium zu enthalten. Dabei ist die Erreichung des Lehrzieles durch die planmäßige Abfolge von Präsenzstudium und Selbststudium der Studierenden mittels geeigneter Lernmaterialien sicher zu stellen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40119324","since":"2010-10-01","amended_by":"BGBl. I Nr. 47/2010"} -->
+<!-- {"label":"§ 38","id":"NOR40153437","since":"2015-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **2. Abschnitt**
 **Studien**
-**Studiengänge**
-§ 38. (1) An den Pädagogischen Hochschulen sind Studiengänge (§ 35 Z 1) einzurichten.
-(2) Studiengänge schließen mit dem akademischen Grad „Bachelor of Education“ („BEd“) ab.
-(3) Studiengänge können auch als gemeinsame Studienprogramme angeboten und geführt werden.
-(4) An Hochschulen für Agrar- und Umweltpädagogik Wien umfasst der akademische Grad des „Bachelor of Education“ auch die „Befähigung für den land- und forstwirtschaftlichen Beratungs- und Förderungsdienst“.
+**Bachelor- und Masterstudien zur Erlangung eines Lehramtes**
+§ 38. (1) An den Pädagogischen Hochschulen sind Bachelor- und Masterstudien (§ 35 Z 1 und 1a) zur Erlangung eines Lehramtes einzurichten.
+(2) Bachelorstudien schließen mit dem akademischen Grad „Bachelor of Education“ („BEd“) ab. Bachelorstudien werden nach folgender Bildungshöhe angeboten:
+- 1. Primarstufe und
+- 2. Sekundarstufe (Allgemeinbildung oder Berufsbildung).
+(2a) Bachelorstudien im Bereich der Primarstufe haben Schwerpunktsetzungen vorzusehen (zB inklusive Pädagogik, Sonder- und Heilpädagogik, Sozialpädagogik, Berufsorientierung, Elementarpädagogik, Mehrsprachigkeit), aus welchen einer zu wählen ist. Inklusive Pädagogik ist in sämtlichen Studien gemäß Abs. 2 jedenfalls als Schwerpunkt anzubieten. Bachelorstudien im Rahmen der Sekundarstufe (Allgemeinbildung und Berufsbildung) können darüber hinaus Schwerpunktsetzungen vorsehen. Im Bereich der Allgemeinbildung ist nur dann ein Schwerpunkt zu wählen, sofern kein zweites Studienfach oder mehr als zwei sich gegenseitig inhaltlich überschneidende Fächer (kohärentes Fächerbündel) belegt werden. Im Bereich der Berufsbildung kann ein Schwerpunkt gewählt werden. Die im Schulorganisationsgesetz, BGBl. Nr. 242/1962 in der jeweils geltenden Fassung, genannten Aufgaben der Schularten sind entsprechend zu berücksichtigen.
+(2b) Masterstudien zur Erlangung eines Lehramtes bauen auf einschlägigen Bachelorstudien gemäß Abs. 2 auf und schließen mit dem akademischen Grad „Master of Education („MEd“) ab. Sie haben fachliche Vertiefungen der Inhalte des Bachelorstudiums oder Erweiterungen vorzusehen. Im Fall einer Erweiterung hat deren Umfang anstelle von 60 ECTS-Credits mindestens 90 ECTS-Credits zu betragen. Die im Schulorganisationsgesetz genannten Aufgaben der Schularten sind entsprechend zu berücksichtigen
+(2c) Die Zuständigkeit für das jeweilige Lehramt richtet sich nach der zum Zeitpunkt der Beschlussfassung schon bestandenen bisherigen Kompetenzverteilung. Neue Studien zur Erlangung eines Lehramtes im Bereich der Sekundarstufe (Allgemeinbildung), die darüber hinausgehen, können nur in Kooperation mit einer (oder mehreren) Universität(en) und bzw. oder ausländischen Hochschulen angeboten werden. Angebote von Masterstudien zur Erlangung eines Lehramtes im Bereich der Sekundarstufe (Allgemeinbildung) können daher nur in Form eines mit einer (oder mehreren) Universität(en) bzw. ausländischen Hochschulen – jeweils mit dem Recht zur Verleihung von Doktorgraden in facheinschlägigen Studien – gemeinsam eingerichteten Studiums im Sinn des § 35 Z 4a angeboten und geführt werden und haben mindestens 90 ECTS-Credits zu umfassen. § 64 Abs. 5 des Universitätsgesetzes, BGBl. I Nr. 120/2002, findet auf die von den Universitäten angebotenen Masterstudien Anwendung.
+(3) Bachelor- oder Masterstudien können auch als gemeinsame Studienprogramme oder als gemeinsam eingerichtete Studien angeboten und geführt werden. Davon unberührt bleibt die Kooperationsverpflichtung gemäß Abs. 2c.
+(3a) Die Curricula der Bachelor- und Masterstudien haben die Zielsetzungen von Art. 24 der UN-Behindertenrechtskonvention zu beachten und Inklusive Pädagogik in einem angemessenen Ausmaß zu berücksichtigen.
+(4) An der Hochschule für Agrar- und Umweltpädagogik Wien umfasst der akademische Grad des „Bachelor of Education“ auch die „Befähigung für den land- und forstwirtschaftlichen Beratungs- und Förderungsdienst“.
 
 ## § 38a
 <!-- {"label":"§ 38a","id":"NOR40168235","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
@@ -593,7 +600,7 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 (3) Zur studienbegleitenden Beratung sind Anfängertutorien einzurichten, welche die Studierenden bei der Bewältigung der leistungsmäßigen, organisatorischen und sozialen Anforderungen des Studiums unterstützen. Es ist zulässig, diese Tutorien im Zusammenwirken mit anderen Rechtsträgern, insbesondere mit der Österreichischen Hochschülerinnen- und Hochschülerschaft zu veranstalten.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40168236","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
+<!-- {"label":"§ 42","id":"NOR40168269","since":"2015-10-01","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **Curriculum**
 § 42. (1) An den Pädagogischen Hochschulen sind für die einzelnen Studien (ausgenommen Fortbildungslehrgänge mit weniger als 30 ECTS-Credits) Curricula durch das Hochschulkollegium zu verordnen.
@@ -720,44 +727,44 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 (2) Der Rektor bzw. die Rektorin hat hinsichtlich der zum Studium an der Pädagogischen Hochschule zugelassenen Studierenden eine Evidenz zu führen, die neben der Matrikelnummer als bildungseinrichtungsspezifisches Personenkennzeichen die gemäß dem Bildungsdokumentationsgesetz, BGBl. I Nr. 12/2002, zu erfassenden Daten zu enthalten hat.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40119329","since":"2010-10-01","amended_by":"BGBl. I Nr. 47/2010"} -->
+<!-- {"label":"§ 54","id":"NOR40153446","since":"2015-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **Studienbuch, Studienausweis**
-§ 54. (1) Den ordentlichen und außerordentlichen Studierenden von Studiengängen ist deren Angehörigkeit zur Pädagogischen Hochschule (§ 73) durch die Aushändigung eines Studienbuches für das (die) gewählte(n) Studium (Studien) sowie durch die Ausstellung eines Studienausweises zu bestätigen.
+§ 54. (1) Den ordentlichen und außerordentlichen Studierenden von Bachelor- und Masterstudien ist deren Angehörigkeit zur Pädagogischen Hochschule (§ 73) durch die Aushändigung eines Studienbuches für das (die) gewählte(n) Studium (Studien) sowie durch die Ausstellung eines Studienausweises zu bestätigen.
 (2) Im Studienbuch sind alle für das Studium maßgeblichen Umstände zu vermerken.
 (3) Der Studienausweis ist als Lichtbildausweis auszugestalten und hat Namen, Geburtsdatum, Matrikelnummer des oder der Studierenden, die Gültigkeitsdauer und die Bezeichnung der Pädagogischen Hochschule zu enthalten. Der Studienausweis kann über ein Speichermedium mit weiteren Funktionalitäten ausgestattet sein, deren Einsatz jedoch der Zustimmung jedes bzw. jeder Studierenden bedarf. Die Zustimmung ist bei erstmaliger Ausstellung des Studienausweises schriftlich zu erteilen und kann jederzeit widerrufen werden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40119330","since":"2010-10-01","amended_by":"BGBl. I Nr. 47/2010"} -->
+<!-- {"label":"§ 55","id":"NOR40153447","since":"2015-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **Inskription**
-§ 55. (1) Die Studierenden von Studiengängen haben sich zu Beginn eines jeden Semesters innerhalb der Zulassungsfrist anzumelden (Inskription).
+§ 55. (1) Die Studierenden von Bachelor- und Masterstudien haben sich zu Beginn eines jeden Semesters innerhalb der Zulassungsfrist anzumelden (Inskription).
 (2) Die Inskription ist in der Studierendenevidenz (§ 53) sowie im Studienbuch und im Studienausweis (§ 54) zu vermerken.
 (3) Bei Vorliegen einer Studienbeitragspflicht (§ 69) ist die Inskription erst mit Einlangen des Studienbeitrages rechtswirksam.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40169448","since":"2015-09-01","amended_by":"BGBl. I Nr. 38/2015"} -->
+<!-- {"label":"§ 56","id":"NOR40169449","since":"2015-10-01","amended_by":"BGBl. I Nr. 38/2015"} -->
 
 **Anrechnungen**
 § 56. (1) An Pädagogischen Hochschulen oder sonstigen anerkannten postsekundären Bildungseinrichtungen sowie an berufsbildenden höheren Schulen und höheren Anstalten der Lehrer- und Erzieherbildung erfolgreich absolvierte Studien (Teile von Studien) sind auf Antrag auf die vorgesehene Ausbildungsdauer von Studiengängen, Hochschullehrgängen und Lehrgängen (einschließlich solcher zur hochschulischen Nachqualifizierung gemäß § 65a) unter Anerkennung der entsprechenden Prüfungen anzurechnen, wenn die absolvierten Studien (Studienteile) mit dem Studium an der Pädagogischen Hochschule gleichwertig sind. Weiters sind Ausbildungen bzw. Ausbildungsteile, die an allgemein bildenden höheren Schulen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung, an kunstgewerblichen Fachschulen sowie an Schulen zur Ausbildung von Leibeserziehern und Sportlehrern erfolgreich abgelegt wurden, auf Antrag auf die vorgesehene Ausbildungsdauer von Hochschullehrgängen für Freizeitpädagogik unter Anerkennung der entsprechenden Prüfungen anzurechnen, wenn die absolvierten Ausbildungen bzw. Ausbildungsteile mit dem Studium des Hochschullehrgangs für Freizeitpädagogik gleichwertig sind. Der zuständige Bundesminister hat durch Verordnung festzulegen, welche Ausbildungen oder Teile von Ausbildungen jedenfalls auf den Hochschullehrgang für Freizeitpädagogik anzurechnen sind. Im Bereich der Berufspädagogik und bei Studiengängen für das Lehramt an Polytechnischen Schulen sind einschlägige berufliche Vorkenntnisse auf entsprechende praxisorientierte Studienteile anzurechnen. Bei Anrechnung von im Ausland absolvierten Studien (Teilen von Studien) bzw. bei im Ausland erworbenen beruflichen Vorkenntnissen ist zumindest das letzte Semester an der Pädagogischen Hochschule zu inskribieren. Über den Antrag auf Anrechnung hat das für die studienrechtlichen Angelegenheiten zuständige Organ zu erkennen.
 (2) Die Anrechnung von Studien (Teilen von Studien) ist in der Studierendenevidenz (§ 53) sowie im Studienbuch und im Studienausweis (§ 54) zu vermerken.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40119332","since":"2010-10-01","amended_by":"BGBl. I Nr. 47/2010"} -->
+<!-- {"label":"§ 57","id":"NOR40168263","since":"2015-10-01","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **Anerkennung von Bachelorarbeiten**
 § 57. Bachelorarbeiten, Diplom-, Magister- und Masterarbeiten sowie Dissertationen, die an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung positiv beurteilt wurden, sind vom für die studienrechtlichen Angelegenheiten zuständigen Organ auf Antrag anzuerkennen, wenn sie den Anforderungen einer Bachelorarbeit an der Pädagogischen Hochschule inhaltlich entsprechen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40075829","since":"2007-10-01"} -->
+<!-- {"label":"§ 58","id":"NOR40153450","since":"2015-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **Beurlaubung**
-§ 58. (1) Auf Antrag von Studierenden von Studiengängen sind diese aus besonderen Gründen von der Inskriptionspflicht für ein oder für mehrere Semester zu befreien (Beurlaubung).
+§ 58. (1) Auf Antrag von Studierenden von Bachelor- und Masterstudien sind diese aus besonderen Gründen von der Inskriptionspflicht für ein oder für mehrere Semester zu befreien (Beurlaubung).
 (2) Während der Beurlaubung bleibt die Zulassung zum Studium aufrecht. Die Teilnahme an Lehrveranstaltungen, die Ablegung von Prüfungen sowie die Einreichung und Beurteilung wissenschaftlich-berufsfeldbezogener Arbeiten ist unzulässig. Die näheren Bestimmungen über die Beurlaubung sind in der Satzung festzulegen.
 (3) Die Beurlaubung ist in der Studierendenevidenz (§ 53) sowie im Studienbuch und im Studienausweis (§ 54) zu vermerken.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40168264","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
+<!-- {"label":"§ 59","id":"NOR40168410","since":"2015-10-01","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **Beendigung des Studiums**
 § 59. (1) Das Studium an einer Pädagogischen Hochschule ist erfolgreich beendet, wenn alle Pflichtveranstaltungen inskribiert und alle im Curriculum vorgesehenen Prüfungen erfolgreich abgelegt worden sind.
@@ -825,7 +832,7 @@ Die vorzeitige Beendigung des Studiums ist bei der vorzeitigen Beendigung von St
 (2) Wenn Abs. 1 nicht zur Anwendung kommt, darf die akademische Bezeichnung „Akademischer bzw. Akademische …“ mit einem die Inhalte des jeweiligen Hochschullehrganges charakterisierenden Zusatz festgelegt werden, die bei Abschluss jener Hochschullehrgänge zu verleihen ist, die mindestens 60 ECTS-Credits umfassen.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40168246","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
+<!-- {"label":"§ 65","id":"NOR40168374","since":"2015-10-01","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **Verleihung des akademischen Grades bzw. der akademischen Bezeichnung nach Abschluss von Studiengängen und Hochschullehrgängen**
 § 65. (1) Der Rektor bzw. die Rektorin der Pädagogischen Hochschule hat Studierenden von Lehramtsstudien nach der positiven Beurteilung aller im jeweiligen Curriculum vorgeschriebenen Prüfungen und nach Ablieferung der positiv beurteilten wissenschaftlich-berufsfeldbezogenen Bachelorarbeit den akademischen Grad „Bachelor of Education (BEd)“ durch einen schriftlichen Bescheid unverzüglich, jedoch spätestens einen Monat nach Erfüllung aller Voraussetzungen von Amts wegen zu verleihen. Davon unberührt bleibt die Bestimmung des § 65a.
@@ -865,10 +872,10 @@ nach den vor dem Inkrafttreten dieses Bundesgesetzes geltenden Studienrechtsvors
 § 67. Der akademische Grad bzw. die Bezeichnung nach Abschluss von Hochschullehrgängen sowie die Verleihungsurkunden gemäß § 65 Abs. 1 und 2 sowie § 65a Abs. 1 ist vom Rektor bzw. von der Rektorin aufzuheben und einzuziehen, wenn sich nachträglich ergibt, dass der akademische Grad bzw. die akademische Bezeichnung insbesondere durch gefälschte Zeugnisse erschlichen worden ist.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40119341","since":"2010-10-01","amended_by":"BGBl. I Nr. 47/2010"} -->
+<!-- {"label":"§ 68","id":"NOR40153455","since":"2015-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **Nostrifizierung**
-§ 68. (1) Die Antragstellung betreffend die Anerkennung eines ausländischen Studienabschlusses als Abschluss eines inländischen Studienganges oder Lehramtsstudiums (Nostrifizierung) setzt den Nachweis voraus, dass die Nostrifizierung zwingend für die Berufsausübung oder die Fortsetzung der Ausbildung der antragstellenden Person in Österreich erforderlich ist. Nähere Bestimmungen sind in der Satzung festzulegen.
+§ 68. (1) Die Antragstellung betreffend die Anerkennung eines ausländischen Studienabschlusses als Abschluss eines inländischen Bachelor- oder Masterstudiums (Nostrifizierung) setzt den Nachweis voraus, dass die Nostrifizierung zwingend für die Berufsausübung oder die Fortsetzung der Ausbildung der antragstellenden Person in Österreich erforderlich ist. Nähere Bestimmungen sind in der Satzung festzulegen.
 (2) Der Antrag ist an einer Pädagogischen Hochschule einzubringen, an der das entsprechende inländische Hochschulstudium eingerichtet ist. Es ist unzulässig, denselben Nostrifizierungsantrag gleichzeitig an einer anderen Pädagogischen Hochschule einzubringen.
 (3) Die Nostrifizierung ist vom Rektor bzw. von der Rektorin auszusprechen. Dabei ist festzulegen, welchem inländischen Hochschulstudienabschluss der ausländische Studienabschluss entspricht und welchen inländischen akademischen Grad bzw. welche inländische akademische Bezeichnung die Antragstellerin bzw. der Antragsteller an Stelle des ausländischen akademischen Grades auf Grund der Nostrifizierung zu führen berechtigt ist. Die Ausfertigung der Nostrifizierung ist auf der Urkunde, die als Nachweis des ausländischen Studienabschlusses vorgelegt wurde, zu vermerken.
 (3a) Soweit den Anforderungen nach Abs. 3 nur zum Teil entsprochen wird, ist die Nostrifizierung von der erfolgreichen Absolvierung von Prüfungen abhängig zu machen.
