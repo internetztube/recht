@@ -1373,7 +1373,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 5 000 Euro bis zu
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 87/2012)
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR40154400","since":"2013-08-01","amended_by":"BGBl. I Nr. 144/2013"} -->
+<!-- {"label":"§ 114","id":"NOR40174971","since":"2015-10-01","amended_by":"BGBl. I Nr. 121/2015"} -->
 
 **2. Abschnitt**
 **Strafbestimmungen**
@@ -1382,7 +1382,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 5 000 Euro bis zu
 (2) Wer innerhalb der letzten fünf Jahre schon einmal wegen Schlepperei im Sinne des Abs. 1 verurteilt worden ist, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen. Als eine Verurteilung gilt auch eine solche durch ein ausländisches Gericht in einem den Grundsätzen des Art. 6 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten entsprechenden Verfahren.
 (3) Wer die Tat nach Abs. 1
 - 1. gewerbsmäßig (§ 70 StGB),
-- 2. in Bezug auf eine größere Zahl von Fremden, oder
+- 2. in Bezug auf mindestens drei Fremde, oder
 - 3. auf eine Art und Weise, durch die der Fremde, insbesondere während der Beförderung, längere Zeit hindurch in einen qualvollen Zustand versetzt wird,
 begeht, ist vom Gericht mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 (4) Wer die Tat nach Abs. 1 als Mitglied einer kriminellen Vereinigung oder auf eine Art und Weise begeht, dass dabei das Leben des Fremden, auf den sich die strafbare Handlung bezieht, gefährdet wird, ist vom Gericht mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
