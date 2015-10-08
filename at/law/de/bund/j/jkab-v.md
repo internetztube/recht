@@ -44,6 +44,11 @@ language_status: "official"
 (2) Die Übermittlung muss bestimmten, von der FMA nach Anhörung der Oesterreichischen Nationalbank bekannt gegebenen Mindestanforderungen entsprechen.
 (3) Eine Übermittlung der Meldungen an die FMA ist nur auf deren ausdrückliches Verlangen erforderlich.
 
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40175162","since":"2015-10-08","amended_by":"BGBl. II Nr. 302/2015"} -->
+
+§ 6a. Die §§ 4 und 6 sind nicht anzuwenden auf übergeordnete Kreditinstitute, die zur Meldung gemäß Art. 5 der Verordnung (EU) 2015/534 über die Meldung aufsichtlicher Finanzinformationen (EZB/2015/13), ABl. Nr. L 86 vom 31.03.2015 S. 13, verpflichtet sind.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40085427","since":"2007-01-01"} -->
 
@@ -51,12 +56,13 @@ language_status: "official"
 (2) Fremdwährungspositionen sind unter Zugrundelegung des EuroReferenzkurses der Europäischen Zentralbank (EZB) zum Meldestichtag in Euro umzurechnen. Ist für eine Währung kein EuroReferenzkurs der EZB verfügbar, so sind die Devisenmittelkurse zum Meldestichtag heranzuziehen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40166506","since":"2014-12-12","amended_by":"BGBl. II Nr. 342/2014"} -->
+<!-- {"label":"§ 8","id":"NOR40175161","since":"2015-10-08","amended_by":"BGBl. II Nr. 302/2015"} -->
 
 § 8. (1) Diese Verordnung tritt mit 1. Jänner 2007 in Kraft und ist auf Meldungen zu einem nach dem 31. Dezember 2007 endenden Geschäftsjahr anzuwenden.
 (2) Die Anlagen in der Fassung der Verordnung BGBl. II Nr. 88/2010 treten mit dem der Kundmachung folgenden Tag in Kraft und sind erstmals auf die Meldungen zu einem nach dem 31. Dezember 2009 endenden Geschäftsjahr anzuwenden.
 (3) § 5b in der Fassung der Verordnung BGBl. II Nr. 218/2012 tritt mit 30. Juni 2012 in Kraft und ist auf Meldungen zu einem nach dem 31. Dezember 2011 endenden Geschäftsjahr anzuwenden.
 (4) § 3, § 5a, § 6 Abs. 1 und die Anlagen A1, A3 und B1 in der Fassung der Verordnung BGBl. II Nr. 342/2014 treten mit dem der Kundmachung folgenden Tag in Kraft. Die Anlagen A1, A3 und B1 in der Fassung der Verordnung BGBl. II Nr. 342/2014 sind auf Meldungen zu einem nach dem 30. Dezember 2014 endenden Geschäftsjahr anzuwenden. Die §§ 5 und 5b sowie die Anlage B2 in der Fassung der Verordnung BGBl. II Nr. 218/2012 treten mit Ablauf des 30. Dezember 2014 außer Kraft.
+(5) § 6a in der Fassung der Verordnung BGBl. II Nr. 302/2015 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1/1
 <!-- {"label":"Anl. 1/1","id":"NOR40166507","since":"2014-12-12","amended_by":"BGBl. II Nr. 342/2014"} -->
