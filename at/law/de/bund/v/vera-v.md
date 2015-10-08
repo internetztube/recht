@@ -57,9 +57,14 @@ Die Meldung gemäß der Anlage A3c hat ab dem ersten Meldestichtag des auf den B
 (2) Kreditinstitute aus Mitgliedstaaten, die in Österreich gemäß § 9 Abs. 1 BWG über eine Zweigstelle tätig werden, haben nur Anlage A3d, Kapitel 1A. (Restlaufzeitenstatistik/Aktiva), ausgenommen die Positionen „bis 1 Jahr“, „über 2 Jahre“ und „Aktiva der ausländischen Geschäftsstellen gegenüber dem Sitzland in Sitzlandwährung“, und Kapitel 1B. (Restlaufzeitenstatistik/Passiva) ausgenommen die Position „Passiva der ausländischen Geschäftsstellen gegenüber dem Sitzland in Sitzlandwährung“ unter Einbeziehung sämtlicher Auslandsaktiva und -passiva zu melden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40144438","since":"2012-12-31","amended_by":"BGBl. II Nr. 425/2012"} -->
+<!-- {"label":"§ 6","id":"NOR40175145","since":"2015-10-08","amended_by":"BGBl. II Nr. 301/2015"} -->
 
-§ 6. (1) Der Risikoausweis gemäß den Anlagen A3a, A3b, A3c und A3d ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum zwanzigsten Bankarbeitstag des Folgemonats zu übermitteln.
+§ 6. (1) Der Risikoausweis gemäß
+- 1. Anlage A3a;
+- 2. Anlage A3b;
+- 3. Anlage A3c;
+- 4. Anlage A3d
+ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum zwanzigsten Bankarbeitstag des Folgemonats zu übermitteln.
 (2) Der Risikoausweis gemäß den Anlagen A3e und A3f ist unverzüglich nach Ablauf jenes Kalendervierteljahres zu melden, das sechs Monate nach Abschluss des Geschäftsjahres endet.
 
 ## § 7
@@ -97,9 +102,15 @@ Die Meldung gemäß der Anlage A3c hat ab dem ersten Meldestichtag des auf den B
 § 10a. Übergeordnete Kreditinstitute haben den Risikoausweis für die Kreditinstitutsgruppe gemäß § 30 BWG entsprechend den Anlagen F3e und F3f zu gliedern.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40162788","since":"2014-07-01","amended_by":"BGBl. II Nr. 144/2014"} -->
+<!-- {"label":"§ 11","id":"NOR40175147","since":"2015-10-08","amended_by":"BGBl. II Nr. 301/2015"} -->
 
-§ 11. (1) Der Risikoausweis gemäß den Anlagen B3a, B3b, B3c, B3d und C3b ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber zwei Monate nach dem Meldestichtag zu übermitteln.
+§ 11. (1) Der Risikoausweis gemäß
+- 1. Anlage B3a;
+- 2. Anlage B3b;
+- 3. Anlage B3c;
+- 4. Anlage B3d;
+- 5. Anlage C3b
+ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber zwei Monate nach dem Meldestichtag zu übermitteln.
 (2) Der Risikoausweis gemäß den Anlagen F3e und F3f ist unverzüglich nach Ablauf jenes Kalendervierteljahres zu melden, das sechs Monate nach Abschluss des Geschäftsjahres endet.
 
 ## § 11a
@@ -132,6 +143,13 @@ hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiv
 
 § 14. Der Vermögens-, Erfolgs- und Risikoausweis gemäß den Anlagen D1, D3 und E3b ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum fünfzehnten Kalendertag des zweiten Folgemonats, zum vierten Quartal spätestens innerhalb von zwei Monaten nach Abschluss des Kalenderjahres zu übermitteln.
 
+## § 14b
+<!-- {"label":"§ 14b","id":"NOR40175159","since":"2015-10-08","amended_by":"BGBl. II Nr. 301/2015"} -->
+
+**Meldungen gemäß der Verordnung (EU) 2015/534**
+§ 14b. (1) Kreditinstitute, die gemäß Art. 6, 7, 13 oder 14 der Verordnung (EU) 2015/534 zur Meldung aufsichtlicher Finanzinformationen verpflichtet sind, haben diese Meldungen nach den Meldestichtagen gemäß der Verordnung (EU) 2015/534 zu den in Art. 3 der Durchführungsverordnung (EU) Nr. 680/2014 zur Festlegung technischer Durchführungsstandards für die aufsichtlichen Meldungen der Institute gemäß der Verordnung (EU) Nr. 575/2013, ABl. Nr. L 191 vom 28.06.2014 S. 1, festgelegten Einreichungsterminen an die Oesterreichische Nationalbank zu übermitteln.
+(2) Übergeordnete Kreditinstitute, die gemäß Art. 11 Abs. 4 oder 6 der Verordnung (EU) 2015/534 zur Meldung aufsichtlicher Finanzinformationen verpflichtet sind, haben diese Meldungen unverzüglich, spätestens aber zwei Monate nach dem Meldestichtag gemäß der Verordnung (EU) 2015/534 an die Oesterreichische Nationalbank zu übermitteln.
+
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40085479","since":"2007-01-01"} -->
 
@@ -146,7 +164,7 @@ hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiv
 (2) Eine Übermittlung der Meldungen an die FMA ist nur auf deren ausdrückliches Verlangen erforderlich.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40166540","since":"2014-12-12","amended_by":"BGBl. II Nr. 343/2014"} -->
+<!-- {"label":"§ 17","id":"NOR40175149","since":"2015-10-08","amended_by":"BGBl. II Nr. 301/2015"} -->
 
 **Übergangs- und Schlussbestimmungen**
 § 17. (1) Diese Verordnung tritt mit 1. Jänner 2007 in Kraft. § 5 Abs. 1 Z 1 sowie die §§ 7 bis 14, ausgenommen § 9 Abs. 1 Z 4 in Verbindung mit § 10, und § 13 Abs. 1 Z 3 sind erstmalig auf Meldungen zum Stichtag 31. März 2008 anzuwenden.
@@ -161,6 +179,7 @@ hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiv
 (10) § 7 Abs. 1, § 8, § 9, § 10 Abs. 1, § 11 Abs. 1, § 12 Abs. 1, § 13 und § 14 sowie die Anlagen A3b, B3b, C3b, D3b und E3b in der Fassung der Verordnung BGBl. II Nr. 144/2014 treten mit 1. Juli 2014 in Kraft und sind erstmals auf Meldungen zum Meldestichtag 30. September 2014 anzuwenden.
 (11) Die Anlagen C1, C3a, C3c, C3d, E1, E3a und E3d treten mit Ablauf des 30. Juni 2014 außer Kraft; sie sind letztmalig auf Meldungen zum Meldestichtag 30. Juni 2014 anzuwenden.
 (12) Die Anlagen A3e, A3f, F3e und F3f in der Fassung der Verordnung BGBl. II Nr. 343/2014 treten mit 31. Dezember 2014 in Kraft. Die Anlage B1 in der Fassung der Verordnung BGBl. II Nr. 343/2014 tritt mit 1. Jänner 2015 in Kraft und ist erstmals auf Meldungen zum Meldestichtag 31. März 2015 anzuwenden.
+(13) § 6 Abs. 1, § 11 Abs. 1 und § 14b samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 301/2015 treten mit dem der Kundmachung folgenden Tag in Kraft. § 14a samt Überschrift tritt mit 31. Dezember 2015 in Kraft und ist erstmalig auf Meldungen zum Meldestichtag 31. Dezember 2015 anzuwenden. § 1 Abs. 1, § 2 sowie die Anlagen A1a und A1c treten mit 31. März 2016 in Kraft und sind erstmalig auf Meldungen zum Meldestichtag 31. März 2016 anzuwenden. § 5 Abs. 1 Z 1, § 6 Abs. 1 Z 1, § 9 Abs. 1 Z 1 und 3, § 11 Abs. 1 Z 1 und 3, § 13 Abs. 1 Z 1 sowie die Anlagen A3a, B3a, B3c und D3a treten mit Ablauf des 30. Dezember 2015 außer Kraft und sind letztmalig auf Meldungen zum Meldestichtag 30. September 2015 anzuwenden. § 5 Abs. 1 Z 4 und Abs. 2, § 6 Abs. 1 Z 4, § 9 Abs. 1 Z 4, § 11 Abs. 1 Z 4, § 13 Abs. 1 Z 3 sowie die Anlagen A3d, B3d und D3d treten mit Ablauf des 29. September 2016 außer Kraft und sind letztmalig auf Meldungen zum Meldestichtag 30. Juni 2016 anzuwenden.
 
 ## Anl. 1/1a
 <!-- {"label":"Anl. 1/1a","id":"NOR40161215","since":"2014-02-20","amended_by":"BGBl. II Nr. 28/2014"} -->
@@ -226,7 +245,7 @@ hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiv
 (Anm.: Anlage A3d als PDF dokumentiert)
 
 ## Anl. 1/3e
-<!-- {"label":"Anl. 1/3e","id":"NOR40144442","since":"2012-12-31","amended_by":"BGBl. II Nr. 425/2012"} -->
+<!-- {"label":"Anl. 1/3e","id":"NOR40166541","since":"2014-12-31","amended_by":"BGBl. II Nr. 343/2014"} -->
 
 **Anlage A3e**
 **Vergütungspolitik – Allgemeine Daten**
@@ -235,7 +254,7 @@ hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiv
 (Anm.: Anlage A3e als PDF dokumentiert)
 
 ## Anl. 1/3f
-<!-- {"label":"Anl. 1/3f","id":"NOR40144443","since":"2012-12-31","amended_by":"BGBl. II Nr. 425/2012"} -->
+<!-- {"label":"Anl. 1/3f","id":"NOR40166542","since":"2014-12-31","amended_by":"BGBl. II Nr. 343/2014"} -->
 
 **Anlage A3f**
 **Vergütungspolitik – Höchstverdiener**
@@ -245,7 +264,7 @@ hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiv
 (Anm.: Anlage A3f als PDF dokumentiert)
 
 ## Anl. 2/1
-<!-- {"label":"Anl. 2/1","id":"NOR40161217","since":"2014-02-20","amended_by":"BGBl. II Nr. 28/2014"} -->
+<!-- {"label":"Anl. 2/1","id":"NOR40166543","since":"2015-01-01","amended_by":"BGBl. II Nr. 343/2014"} -->
 
 **Anlage B1**
 **Vermögens- und Erfolgsausweis der Bankkonzerne nach § 59 BWG**
@@ -317,7 +336,7 @@ hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiv
 (Anm.: Anlage D3d und E3d als PDF dokumentiert)
 
 ## Anl. 6/3e
-<!-- {"label":"Anl. 6/3e","id":"NOR40144444","since":"2012-12-31","amended_by":"BGBl. II Nr. 425/2012"} -->
+<!-- {"label":"Anl. 6/3e","id":"NOR40166544","since":"2014-12-31"} -->
 
 **Anlage F3e**
 **Vergütungspolitik – Allgemeine Daten**
@@ -326,7 +345,7 @@ hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiv
 (Anm.: Anlage F3e als PDF dokumentiert)
 
 ## Anl. 6/3f
-<!-- {"label":"Anl. 6/3f","id":"NOR40144445","since":"2012-12-31","amended_by":"BGBl. II Nr. 425/2012"} -->
+<!-- {"label":"Anl. 6/3f","id":"NOR40166545","since":"2014-12-31","amended_by":"BGBl. II Nr. 343/2014"} -->
 
 **Anlage F3f**
 **Vergütungspolitik – Höchstverdiener**
