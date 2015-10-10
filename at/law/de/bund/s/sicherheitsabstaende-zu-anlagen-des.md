@@ -41,10 +41,10 @@ language_status: "official"
 - 2. Zum Bohrloch einer Sonde, über die giftige oder unatembare Medien in geologische Strukturen eingebracht wurden oder in der solche Medien angefallen sind, ist ein Sicherheitsabstand von 5 m einzuhalten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40074930","since":"2006-02-01"} -->
+<!-- {"label":"§ 3","id":"NOR40175193","since":"2015-10-10","amended_by":"BGBl. II Nr. 304/2015"} -->
 
 **Erhöhte Sicherheitsabstände**
-§ 3. (1) Wurden dem/der Bergbauberechtigten oder dem/der einem/einer Bergbauberechtigten Gleichgestellten (§ 2 Abs. 4 MinroG) von der Behörde gemäß § 29 der Bohrlochbergbau-Verordnung, BGBl. II Nr. 367/2005, in der jeweils geltenden Fassung, mit Bescheid höhere Sicherheitsabstände vorgeschrieben, sind abweichend von §§ 1 und 2 diese höheren Sicherheitsabstände maßgeblich.
+§ 3. (1) Wurden dem/der Bergbauberechtigten oder dem/der einem/einer Bergbauberechtigten Gleichgestellten (§ 2 Abs. 4 MinroG) von der Behörde gemäß § 29 der Bohrlochbergbau-Verordnung, BGBl. II Nr. 367/2005, in der jeweils geltenden Fassung, mit Bescheid höhere Sicherheitsabstände vorgeschrieben oder wurden dem/der Bergbauberechtigten gemäß § 182 Abs. 3 MinroG aufgetragen, einen bestimmten höheren Schutzabstand einzuhalten, sind abweichend von §§ 1 und 2 diese höheren Sicherheitsabstände oder der gemäß § 182 Abs. 3 MinroG aufgetragene Schutzabstand maßgeblich.
 (2) Die Behörde hat im Einzelfall unbeschadet des Abs. 1 von Amts wegen oder auf Antrag des/der Bergbauberechtigten oder des/der einem/einer Bergbauberechtigten Gleichgestellten (§ 2 Abs. 2 Z 1 MinroG) höhere als im § 1 Abs. 1 oder § 2 vorgesehene Sicherheitsabstände vorzuschreiben, falls dies zur Vermeidung von Gefahren für Menschen oder Sachen erforderlich ist.
 
 ## § 4
@@ -61,10 +61,11 @@ language_status: "official"
 § 5. Behörde im Sinne dieser Verordnung ist der Bundesminister für Wirtschaft und Arbeit.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40074933","since":"2006-02-01"} -->
+<!-- {"label":"§ 6","id":"NOR40175194","since":"2015-10-10","amended_by":"BGBl. II Nr. 304/2015"} -->
 
 **In-Kraft-Treten**
-§ 6. Diese Verordnung tritt am 1. Februar 2006 in Kraft. Sie ist auf Bauten und andere Anlagen anzuwenden, mit deren Errichtung zu diesem Zeitpunkt noch nicht begonnen wurde.
+§ 6. (1) Diese Verordnung tritt am 1. Februar 2006 in Kraft. Sie ist auf Bauten und andere Anlagen anzuwenden, mit deren Errichtung zu diesem Zeitpunkt noch nicht begonnen wurde.
+(2) § 3 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 304/2015 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40074934","since":"2006-02-01"} -->
