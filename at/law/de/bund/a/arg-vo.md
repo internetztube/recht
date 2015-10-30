@@ -31,7 +31,7 @@ language_status: "official"
 § 3. Diese Verordnung tritt am 1. Juli 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40162125","since":"2014-05-07","amended_by":"BGBl. II Nr. 100/2014"} -->
+<!-- {"label":"Anl. 1","id":"NOR40175584","since":"2015-10-30","amended_by":"BGBl. II Nr. 322/2015"} -->
 
 **Anlage**
 **Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)**
@@ -590,7 +590,7 @@ Unbedingt erforderliche Tätigkeiten zur Aufrechterhaltung des Straßenbetriebes
 - 6. Kraftfahrschulen
 Erteilung des Fahrunterrichtes an Samstagen bis 16 Uhr.
 - 7. Schiffsführerschulen (Motorbootfahrschulen und Segelschulen) im Sinne des Schifffahrtsgesetzes 1997, BGBl. I Nr. 62 Alle Tätigkeiten zur privaten Ausbildung an Samstagen bis 18 Uhr, an Sonn- und Feiertagen in der Zeit vom 1. April bis 30. September bis 12 Uhr.
-- 8. (Anm.: aufgehoben durch BGBl. II Nr. 27/2011)
+(Anm.: Z 8 aufgehoben durch BGBl. II Nr. 27/2011)
 - 9. Zustelldienste der Mineralölwirtschaft
   - a) Vor Feiertagen, die auf einen Montag fallen, darf am vorhergehenden Samstag eine zweite Schicht gefahren werden, die spätestens um 22 Uhr zu enden hat;
   - b) bei Doppelfeiertagen ist die ausschließliche Belieferung von Tankstellen am ersten Feiertag zulässig;
@@ -724,7 +724,7 @@ an Samstagen bis 20 Uhr, an Sonn- und Feiertagen von 8 bis 13 Uhr jeweils einsch
   - c) an Samstagen bis 19 Uhr und an 15 Sonn- bzw. Feiertagen im Jahr alle Tätigkeiten, die zur Herstellung des Konsenses bei Vermittlung von Bestandverträgen über Wohnungen und Geschäftsräume sowie bei Vermittlung des Kaufes, Verkaufes und Tausches von bebauten und unbebauten Grundstücken notwendig sind.
 - 8. Wirtschaftsprüfer und Steuerberater sowie Buchprüfer und Steuerberater
 Unbedingt erforderliche Tätigkeiten zur Durchführung gesetzlicher Pflichtprüfungen durch angestellte Wirtschaftstreuhänder, Revisoren und Revisionsassistenten in der ersten Hälfte des Kalenderjahres.
-- 9. Ziviltechniker
+- 9. Ziviltechniker/innen, Ingenieurbüros gemäß § 134 Gewerbeordnung, BGBl. Nr. 194/1994, und akkreditierte Prüf- und Inspektionsstellen nach dem Akkreditierungsgesetz, BGBl. I Nr. 28/2012
   - a) Ausführung von Tätigkeiten, die im Auftrag einer Gebietskörperschaft oder im öffentlichen Interesse zufolge gesetzlicher Anordnung, soweit es die Aufgabenstellung erfordert, nur während des Wochenendes durchgeführt werden können;
   - b) Ausführung von Messungs- bzw. Vermessungsarbeiten, die nicht im Zusammenhang mit der Bauwirtschaft stehen und bei denen nur während des Wochenendes meßtechnisch einwandfreie Ergebnisse erzielt werden können.
 - 10. Reparaturen
@@ -799,7 +799,7 @@ Die zur Aufrechterhaltung des Betriebes unbedingt erforderlichen Tätigkeiten zu
   - d) die Anleitung der Eltern zur Abwicklung der Übergabe und Rückgabe des Kindes, wenn diese Anleitung außerhalb der Wochenend- bzw. Feiertagsruhe nicht möglich ist;
   - e) die Kontaktaufnahme und die Kontaktbeobachtung im Rahmen von Erhebungen aufgrund eines richterlichen Auftrags oder infolge besonderer Lebensumstände, wie etwa Fremdunterbringung des Kindes oder auswärtiger Wohnumgebung des Elternteils, der mit dem Kind nicht im gemeinsamen Haushalt lebt.
 **XVII. Handel**
-- 1. (Anm.: aufgehoben durch BGBl. I Nr. 5/1997)
+(Anm.: Z 1 aufgehoben durch BGBl. I Nr. 5/1997)
 - 1a. Inventurarbeiten an Samstagen
 Arbeiten zur Erstellung und Überprüfung von
   - a) Inventuren zum Ende eines Kalender(Wirtschafts)jahres
