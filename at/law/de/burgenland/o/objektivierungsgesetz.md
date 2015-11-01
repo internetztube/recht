@@ -13,15 +13,16 @@ language_status: "official"
 # Objektivierungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40009254","since":"2009-04-18","amended_by":"LGBl. Nr. 32/2009"} -->
+<!-- {"label":"§ 1","id":"LBG40017516","since":"2015-11-01","amended_by":"LGBl. Nr. 52/2015"} -->
 
 **§ 1**
-(1) Jeder Erstaufnahme einer oder eines vom Geltungsbereich des Landesvertragsbedienstetengesetzes 1985, LGBl. Nr. 49, in der jeweils geltenden Fassung, oder des Landesbeamten-Dienstrechtsgesetzes 1997, LGBl. Nr. 17/1998, in der jeweils geltenden Fassung, erfaßten oder nach einem Kollektivvertrag entlohnten Bediensteten in den Landesdienst hat eine öffentliche Ausschreibung voranzugehen.
+(1) Jeder Erstaufnahme einer oder eines vom Geltungsbereich des Burgenländischen Landesvertragsbedienstetengesetzes 2013 - Bgld. LVBG 2013, LGBl. Nr. 57/2013, in der jeweils geltenden Fassung, oder des Landesbeamten-Dienstrechtsgesetzes 1997, LGBl. Nr. 17/1998, in der jeweils geltenden Fassung, erfaßten oder nach einem Kollektivvertrag entlohnten Bediensteten in den Landesdienst hat eine öffentliche Ausschreibung voranzugehen.
 (2) Eine Ausschreibung ist nicht einzuleiten:
 - 1. für die Begründung eines befristeten Dienstverhältnisses, wenn Gegenstand eine Verwendung im Büro eines Mitgliedes der Landesregierung oder im Büro eines Landtagsklubs ist,
 - 2. bei Besetzung einer Planstelle mit einer oder einem geeigneten Bediensteten einer inländischen Gebietskörperschaft oder eines Gemeindeverbandes oder mit einer oder einem geeigneten Bediensteten eine juristischen Person des privaten oder öffentlichen Rechts, deren Anteile überwiegend im Eigentum des Landes Burgenland stehen, oder
 - 3. wenn nach einer Ausschreibung weniger Bewerberinnen oder Bewerber, die die Ausschreibungsbedingungen gemäß § 2 Abs. 1 und 2 erfüllen, vorhanden sind, als Planstellen zu besetzen sind; dies gilt für die Besetzung einer solchen Planstelle und für die Dauer eines Jahres ab dem Zeitpunkt des Ablaufes der Bewerbungsfrist oder
-- 4. für die Begründung eines befristeten, die Dauer von einem Jahr nicht übersteigenden Dienstverhältnisses im Falle eines dringenden Personalbedarfs zur Vermeidung von Beeinträchtigungen im Dienstbetrieb.
+- 4. für die Begründung eines befristeten, die Dauer von einem Jahr nicht übersteigenden Dienstverhältnisses im Falle eines dringenden Personalbedarfs zur Vermeidung von Beeinträchtigungen im Dienstbetrieb oder
+- 5. bei Besetzung einer Planstelle mit einer Teilnehmerin oder einem Teilnehmer an einem Verwaltungspraktikum nach Abschnitt 1a des Bgld. LVBG 2013, LGBl. Nr. 57/2013, in der jeweils geltenden Fassung.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG40008361","since":"2008-03-01","amended_by":"LGBl. Nr. 28/2008"} -->
@@ -36,14 +37,15 @@ language_status: "official"
 (3) Die Ausschreibung ist im Landesamtsblatt für das Burgenland und allenfalls in sonstiger geeigneter Form kundzumachen. Für die Überreichung der schriftlich einzubringenden Bewerbungsgesuche ist eine Frist zu setzen, die nicht weniger als zwei Wochen ab dem Tag, der der Herausgabe und Versendung des Landesamtsblattes folgt, betragen darf.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40008362","since":"2008-03-01","amended_by":"LGBl. Nr. 28/2008"} -->
+<!-- {"label":"§ 3","id":"LBG40017517","since":"2015-11-01","amended_by":"LGBl. Nr. 52/2015"} -->
 
 **§ 3**
 (1) Dem nachfolgenden Verfahren zur Feststellung der Eignung sind jene Bewerberinnen und Bewerber zu unterziehen, die
 - 1. sich im Rahmen einer Ausschreibung beworben haben, die Tätigkeiten zum Inhalt hat, deren Dauer drei Monate übersteigt, und die die im § 2 Abs. 1 Z 2 und 3 angeführten Erfordernisse für die angestrebte Verwendung erfüllen sowie sich spätestens am letzten Tag der in der Ausschreibung angeführten Bewerbungsfrist beworben haben oder
 - 2. als Bedienstete gemäß § 1 Abs. 2 Z 1 ein unbefristetes Dienstverhältnis oder eine Verwendung, die in der genannten Bestimmung nicht angeführt ist, anstreben, oder
 - 3. sich gemäß § 1 Abs. 2 Z 3 außerhalb einer Ausschreibung bewerben oder
-- 4. als Bedienstete gemäß § 1 Abs. 2 Z 4 eine befristete oder unbefristete Verlängerung ihres Dienstverhältnisses anstreben.
+- 4. als Bedienstete gemäß § 1 Abs. 2 Z 4 eine befristete oder unbefristete Verlängerung ihres Dienstverhältnisses anstreben oder
+- 5. sich seit mindestens sechs Monaten in einem Verwaltungspraktikum nach Abschnitt 1a des Bgld. LVBG 2013, LGBl. Nr. 57/2013, in der jeweils geltenden Fassung, befinden, ein befristetes oder unbefristetes Dienstverhältnis anstreben und sich auf Grund einer öffentlichen Bekanntmachung für das Ausbildungsverhältnis beworben haben.
 (2) Zur Feststellung der Eignung von Bewerberinnen und Bewerbern ist beim Amt der Burgenländischen Landesregierung eine Kommission einzurichten (Objektivierungskommission).
 
 ## § 4
@@ -159,10 +161,11 @@ Die Objektivierungskommission kann bei Bedarf Sachverständige oder Auskunftsper
 Die Landesregierung hat dem Landtag jährlich über die auf Grund dieses Gesetzes unter Befassung der Objektivierungskommission getätigten Erstaufnahmen, über Erstaufnahmen gemäß § 1 Abs. 2 Z 2 und über Bestellungen und Weiterbestellungen gemäß §§ 12 und 13 zu berichten. Insbesonders sind in diesem Bericht, im Fall der Abweichung von der durch die Objektivierungskommission vorgenommenen Reihung (§ 8), oder im Falle der Abweichung von dem von der Objektivierungskommission erstatteten Gutachten (§ 13a Abs. 2) die hiefür maßgebenden Gründe anzuführen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40008375","since":"2008-03-01","amended_by":"LGBl. Nr. 28/2008"} -->
+<!-- {"label":"§ 15","id":"LBG40017518","since":"2015-11-01","amended_by":"LGBl. Nr. 52/2015"} -->
 
 **§ 15**
-§ 1 Abs. 1 und Abs. 2 Z 2, 3 und 4, § 2 Abs. 1 Z 2 und 3, Abs. 2 und Abs. 3, § 3 Abs. 1 Z 3 und 4 und Abs. 2, § 4 Abs. 1, 2, 3 und 7a, § 5 Abs. 1, § 7 Abs. 1, 4, 5 und 6, § 8 Abs. 1, § 9 Abs. 1, 3 und 5, § 10 Abs. 1, §§ 11 und 12 Abs. 1 und 3 und §§ 13, 13a, 13b und 14 in der Fassung des Gesetzes LGBl. Nr. 28/2008 treten mit 1. März 2008 in Kraft.
+(1) § 1 Abs. 1 und Abs. 2 Z 2, 3 und 4, § 2 Abs. 1 Z 2 und 3, Abs. 2 und Abs. 3, § 3 Abs. 1 Z 3 und 4 und Abs. 2, § 4 Abs. 1, 2, 3 und 7a, § 5 Abs. 1, § 7 Abs. 1, 4, 5 und 6, § 8 Abs. 1, § 9 Abs. 1, 3 und 5, § 10 Abs. 1, §§ 11 und 12 Abs. 1 und 3 und §§ 13, 13a, 13b und 14 in der Fassung des Gesetzes LGBl. Nr. 28/2008 treten mit 1. März 2008 in Kraft.
+(2) § 1 Abs. 1, § 1 Abs. 2 und § 3 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 52/2015 treten mit 1. November 2015 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40007967","since":"1997-10-01","amended_by":"LGBl. Nr. 57/1997"} -->
