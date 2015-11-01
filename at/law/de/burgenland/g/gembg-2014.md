@@ -66,7 +66,7 @@ Zuständiges Organ zur Vertretung der Gemeinden in Dienstrechtsangelegenheiten d
 (3) Die befristete oder unbefristete Verlängerung des Dienstverhältnisses einer oder eines nicht länger als sechs Monate befristet aufgenommenen Gemeindebediensteten ist nicht ausschreibungspflichtig.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40016365","since":"2015-01-01"} -->
+<!-- {"label":"§ 6","id":"LBG40017456","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
 
 **§ 6**
 **Aufnahme in das Dienstverhältnis**
@@ -81,13 +81,13 @@ Zuständiges Organ zur Vertretung der Gemeinden in Dienstrechtsangelegenheiten d
 - 2. die Wahrnehmung allgemeiner Belange des Staates
 beinhalten.
 (3) Die Voraussetzung der fachlichen Eignung gemäß Abs. 1 Z 3 umfasst auch die Beherrschung der deutschen Sprache in Wort und Schrift. Bei Verwendungen, für deren Ausübung die Beherrschung der deutschen Sprache in geringerem Umfang genügt, ist ihre Beherrschung in dem für diese Verwendung erforderlichen Ausmaß nachzuweisen.
-(4) Wenn geeignete Bewerberinnen und Bewerber, die das betreffende Erfordernis erfüllen, nicht zur Verfügung stehen, können die Gemeinden von den Erfordernissen des Abs. 1 Z 1 und 3 in begründeten Ausnahmefällen absehen.
-(5) Eine vor Vollendung des 18. Lebensjahres im Dienstverhältnis zurückgelegte Zeit ist für Rechte, die von der Dauer des Dienstverhältnisses oder von der Dauer einer bestimmten Dienstzeit abhängen, nur in den Fällen der §§ 66, 67, 71, 92 und 131 zu berücksichtigen.
+(4) (Anm.: entfallen mit LGBl. Nr. 48/2015)
+(5) (Anm.: entfallen mit LGBl. Nr. 48/2015)
 (6) Die Gemeinden sind ermächtigt, vor jeder Neuaufnahme eine Strafregisterauskunft gemäß § 9 des Strafregistergesetzes 1968 einzuholen. Soll die Verwendung an einer Einrichtung zur Betreuung, Erziehung oder Unterrichtung von Kindern und Jugendlichen erfolgen, so sind die Gemeinden ermächtigt, zusätzlich eine Auskunft gemäß § 9a des Strafregistergesetzes 1968 einzuholen.
 (7) Strafregisterauskünfte gemäß Abs. 6 sind nach ihrer Überprüfung unverzüglich zu löschen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40016366","since":"2015-01-01"} -->
+<!-- {"label":"§ 7","id":"LBG40017438","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
 
 **§ 7**
 **Personalverzeichnis**
@@ -95,7 +95,7 @@ beinhalten.
 (2) Die Gemeindebediensteten sind im Personalverzeichnis getrennt nach Entlohnungsgruppen anzuführen.
 (3) Im Personalverzeichnis sind folgende Personaldaten anzuführen:
 - 1. Name und Geburtsdatum,
-- 2. Vorrückungsstichtag,
+- 2. (Anm.: entfallen mit LGBl. Nr. 48/2015)
 - 3. Dienstantrittstag,
 - 4. Tag der Wirksamkeit der Aufnahme in die Entlohnungsgruppe, der die Gemeindebediensteten angehören,
 - 5. Entlohnungsstufe und Tag der Vorrückung in die nächsthöhere Entlohnungsstufe,
@@ -671,7 +671,7 @@ Die Gemeindebediensteten bedürfen für die außergerichtliche Abgabe eines Sach
 (7) Die Vergütung für Dienstkleider kann ermäßigt oder auch erlassen werden, wenn es das Interesse der Gemeinde geboten erscheinen lässt. Eine unentgeltliche Überlassung von Dienstkleidern in das Eigentum der Gemeindebediensteten ist jedoch nur zulässig, wenn die Tragdauer abgelaufen ist.
 
 ## § 55
-<!-- {"label":"§ 55","id":"LBG40016414","since":"2015-01-01"} -->
+<!-- {"label":"§ 55","id":"LBG40017457","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
 
 **III. HAUPTSTÜCK**
 **Rechte der Gemeindebediensteten**
@@ -683,7 +683,7 @@ Die Gemeindebediensteten bedürfen für die außergerichtliche Abgabe eines Sach
 (2) Soweit in diesem Gesetz Ansprüche nach dem Monatsentgelt zu bemessen sind, sind Dienstzulagen, Funktionszulagen und Ergänzungszulagen dem Monatsentgelt zuzuzählen.
 (3) Außer dem Monatsentgelt gebührt den Gemeindebediensteten für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50% des Monatsentgelts (und der Kinderzulage), die ihnen für den Monat der Auszahlung zustehen. Stehen Gemeindebediensteten während des Kalendervierteljahres, für das ihnen die Sonderzahlung gebührt, nicht ununterbrochen im Genuss des vollen Monatsentgelts, so gebührt ihnen als Sonderzahlung nur der entsprechende Teil. Als Monat der Auszahlung gilt beim Ausscheiden aus dem Dienstverhältnis jedenfalls der Monat des Ausscheidens.
 (4) Das Monatsentgelt bestimmt sich nach dem Entlohnungsschema und der Entlohnungsgruppe, in welche die Gemeindebediensteten eingereiht sind.
-(5) Die Gemeindebediensteten sind bei ihrer Einstellung in jene Entlohnungsstufe einzureihen, die sich für die jeweilige Entlohnungsgruppe unter Zugrundelegung des Dienstalters (Vorrückungsstichtag) ergibt.
+(5) (Anm.: entfallen mit LGBl. Nr. 48/2015)
 
 ## § 56
 <!-- {"label":"§ 56","id":"LBG40016415","since":"2015-01-01"} -->
@@ -705,7 +705,7 @@ der Verwendungsgruppe P4 die Entlohnungsgruppe gh4,
 der Verwendungsgruppe P5 die Entlohnungsgruppe gh5.
 
 ## § 57
-<!-- {"label":"§ 57","id":"LBG40017433","since":"2015-03-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 57","id":"LBG40017439","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
 
 **§ 57**
 **Monatsentgelt des Entlohnungsschemas I**
@@ -727,7 +727,7 @@ der Verwendungsgruppe P5 die Entlohnungsgruppe gh5.
 (2) Das Monatsentgelt beginnt mit der Entlohnungsstufe 1.
 
 ## § 58
-<!-- {"label":"§ 58","id":"LBG40017434","since":"2015-03-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 58","id":"LBG40017440","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
 
 **§ 58**
 **Monatsentgelt des Entlohnungsschemas II**
@@ -757,16 +757,13 @@ der Verwendungsgruppe P5 die Entlohnungsgruppe gh5.
 Nicht vollbeschäftigte Gemeindebedienstete erhalten den ihrer Arbeitszeit entsprechenden Teil des Monatsentgelts; die Kinderzulage gebührt jedoch in ungekürzter Höhe.
 
 ## § 60
-<!-- {"label":"§ 60","id":"LBG40016419","since":"2015-01-01"} -->
+<!-- {"label":"§ 60","id":"LBG40017441","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
 
 **§ 60**
 **Monatsentgelt in der Ausbildungsphase**
 (1) In der Ausbildungsphase gebührt das jeweilige Monatsentgelt (§ 55 Abs. 2) in einem um 5% verminderten Ausmaß.
 (2) Als Ausbildungsphase gelten in den Entlohnungsgruppen gv1 und gv2 die ersten vier Jahre und in den Entlohnungsgruppen gv3 und gv4 die ersten zwei Jahre des Dienstverhältnisses.
-(3) Auf die Zeit der Ausbildungsphase können
-- 1. Zeiten, die die Gemeindebediensteten vor Beginn des Dienstverhältnisses in einem anderen Dienstverhältnis zu einer inländischen Gebietskörperschaft oder zu einem inländischen Gemeindeverband oder zu einer gemäß § 67 Abs. 9 gleichzuhaltenden Gebietskörperschaft zurückgelegt haben und
-- 2. Zeiten einer Tätigkeit oder eines Studiums, die nach § 67 Abs. 10 oder 11 zur Gänze für die Festsetzung des Vorrückungsstichtags berücksichtigt worden sind,
-angerechnet werden, soweit sie für die Verwendung der Gemeindebediensteten von besonderer Bedeutung und dazu geeignet sind, die erforderliche Ausbildungszeit ganz oder teilweise zu ersetzen.
+(3) Auf die Zeit der Ausbildungsphase können gemäß § 67 für das Besoldungsdienstalter anrechenbare Vordienstzeiten angerechnet werden, soweit sie für die Verwendung der Gemeindebediensteten von besonderer Bedeutung und dazu geeignet sind, die erforderliche Ausbildungszeit ganz oder teilweise zu ersetzen.
 (4) Der Ablauf der Ausbildungsphase wird gehemmt, solange die Gemeindebediensteten eine für ihre gegenwärtige Verwendung vorgeschriebene Grundausbildung noch nicht erfolgreich absolviert haben.
 (5) Die Gemeinden haben die Gemeindebediensteten der jeweils in Betracht kommenden Grundausbildung zuzuweisen. Erfolgt die Zuweisung nicht so rechtzeitig, dass die Gemeindebediensteten die Grundausbildung innerhalb der nach Abs. 2 für ihre Entlohnungsgruppe vorgesehenen Frist abschließen können, gilt die Ausbildungsphase abweichend von Abs. 4 als mit dem Tag vollendet, der sich aus Abs. 2 ergibt.
 
@@ -851,15 +848,15 @@ Sind diese Tage keine Arbeitstage, so ist die Sonderzahlung am vorhergehenden Ar
 (4) Die Gemeindebediensteten sind verpflichtet, für die Möglichkeit vorzusorgen, dass die ihnen gebührenden Geldleistungen unbar auf ein Konto überwiesen werden können. Die Überweisung hat so zu erfolgen, dass das Monatsentgelt, die Kinderzulage und die Sonderzahlung spätestens an den in den Abs. 1 und 2 angeführten Auszahlungstagen zur Verfügung stehen. Die im ersten Satz angeführte Verpflichtung gilt nicht für Gemeindebedienstete, die für einen vorübergehenden Bedarf aufgenommen werden.
 
 ## § 66
-<!-- {"label":"§ 66","id":"LBG40016425","since":"2015-01-01"} -->
+<!-- {"label":"§ 66","id":"LBG40017442","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
 
 **§ 66**
-**Vorrückung in höhere Entlohnungsstufen**
-(1) Für die Vorrückung ist der Vorrückungsstichtag (§ 67) maßgebend. Soweit im Folgenden nichts anderes bestimmt ist, beträgt der für die Vorrückung in die zweite in jeder Entlohnungsgruppe in Betracht kommende Entlohnungsstufe erforderliche Zeitraum sieben Jahre, ansonsten vier Jahre.
-(2) Die Vorrückung findet an dem auf die Vollendung des siebenjährigen Zeitraums folgenden 1. Jänner oder 1. Juli statt (Vorrückungstermin). Die vier- oder siebenjährige Frist gilt auch dann als am Vorrückungstermin vollstreckt, wenn sie vor dem Ablauf des dem Vorrückungstermin folgenden 31. März bzw. 30. September endet.
+**Einstufung und Vorrückung**
+(1) Das Monatsentgelt beginnt in der Entlohnungsstufe 1. Wenn für die Entlohnungsstufe der Gemeindebediensteten kein Betrag angeführt ist, gebührt ihnen das Monatsentgelt der niedrigsten Entlohnungsstufe derselben Entlohnungsgruppe, für die ein Betrag angeführt ist. Die Einstufung der Gemeindebediensteten und ihre weitere Vorrückung bleiben davon unberührt. Für die Einstufung und die weitere Vorrückung ist das Besoldungsdienstalter maßgebend.
+(2) Die Vorrückung in die nächsthöhere Entlohnungsstufe erfolgt mit dem ersten Tag jenes Monats, der auf den Tag folgt, an dem die Gemeindebediensteten weitere vier Jahre ihres Besoldungsdienstalters vollenden (Vorrückungstermin). Ebenso werden Maßnahmen und Ansprüche, die sich aus der Vollendung eines bestimmten Besoldungsdienstalters ergeben, mit dem ersten Tag des auf die Vollendung folgenden Monats wirksam. Jede Änderung des Besoldungsdienstalters, ob durch tatsächlichen Zeitablauf oder durch rechtliche Anordnung, wird unmittelbar für die Einstufung und für die Verweildauer in der sich aus dem Besoldungsdienstalter ergebenden Entlohnungsstufe wirksam.
 
 ## § 67
-<!-- {"label":"§ 67","id":"LBG40016426","since":"2015-01-01"} -->
+<!-- {"label":"§ 67","id":"LBG40019169","since":"2015-11-01","amended_by":"LGBl. Nr. 32/2017"} -->
 
 **§ 67**
 **Vorrückungsstichtag**
@@ -948,7 +945,7 @@ Die Einschränkung der Z 2 gilt nicht für Zeiten, die nur deshalb nicht voll f�
 erst nach ihrer Einstufung in diese Entlohnungsgruppe, ist ihr Vorrückungsstichtag mit Wirkung vom Tag des Abschlusses des betreffenden Studiums insoweit zu verbessern, als sich aus der Anwendung des Abs. 3 Z 8 oder der Abs. 4 bis 8, 13 oder 14 ein günstigerer Vorrückungsstichtag ergeben hätte, wenn dieses Studium bereits am Beginn des Dienstverhältnisses abgeschlossen gewesen wäre.
 
 ## § 68
-<!-- {"label":"§ 68","id":"LBG40016427","since":"2015-01-01"} -->
+<!-- {"label":"§ 68","id":"LBG40019170","since":"2015-11-01","amended_by":"LGBl. Nr. 32/2017"} -->
 
 **§ 68**
 **Überstellung**
@@ -974,7 +971,7 @@ erst nach ihrer Einstufung in diese Entlohnungsgruppe, ist ihr Vorrückungsstich
 (3) Bei der Ermittlung der Ergänzungszulage sind die im § 55 Abs. 1 angeführten Zulagen dem Monatsentgelt zuzurechnen. Nicht zuzurechnen ist jedoch die Funktionszulage.
 
 ## § 70
-<!-- {"label":"§ 70","id":"LBG40016429","since":"2015-01-01"} -->
+<!-- {"label":"§ 70","id":"LBG40017445","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
 
 **§ 70**
 **Vorschuss und Geldaushilfe**
@@ -986,7 +983,7 @@ Die Gewährung eines Vorschusses kann von Sicherstellungen abhängig gemacht wer
 (3) Die Abs. 1 und 2 sind auf Gemeindebedienstete, mit denen ein Dienstverhältnis auf bestimmte Zeit eingegangen wurde, nicht anzuwenden.
 (4) Sind Gemeindebedienstete unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihnen auch eine Geldaushilfe gewährt werden.
 (5) Geldaushilfen anlässlich der Geburt eines Kindes (Geburtsaushilfe), anlässlich der Eheschließung (Heiratsaushilfe) oder anlässlich des Weihnachtsfestes (Weihnachtsbeihilfe) dürfen nur unter jenen Voraussetzungen und höchstens in jenem Ausmaß gewährt werden, wie sie für Landesbedienstete vorgesehen sind. Eine Pauschalierung oder Umwandlung in Sachbezüge ist hiebei zulässig.
-(6) Den Gemeindebediensteten, gegen die Anzeige wegen des Verdachtes einer in Ausübung des Dienstes begangenen gerichtlich strafbaren Handlung erstattet worden ist, sind für die ihnen nachweislich zu ihrer zweckentsprechenden Rechtsverteidigung entstandenen notwendigen Kosten auf deren Antrag eine Geldaushilfe bis zur Höhe des dreifachen Gehalts (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Landesbeamtinnen und Landesbeamten der Allgemeinen Verwaltung zu gewähren, wenn das Strafverfahren eingestellt oder ein Freispruch gefällt worden ist.
+(6) Den Gemeindebediensteten, gegen die Anzeige wegen des Verdachtes einer in Ausübung des Dienstes begangenen gerichtlich strafbaren Handlung erstattet worden ist, sind für die ihnen nachweislich zu ihrer zweckentsprechenden Rechtsverteidigung entstandenen notwendigen Kosten auf deren Antrag eine Geldaushilfe bis zur Höhe des dreifachen Referenzbetrags gemäß § 4 Abs. 4 LBBG 2001 zu gewähren, wenn das Strafverfahren eingestellt oder ein Freispruch gefällt worden ist.
 
 ## § 71
 <!-- {"label":"§ 71","id":"LBG40016430","since":"2015-01-01"} -->
@@ -1025,7 +1022,7 @@ Die Gewährung eines Vorschusses kann von Sicherstellungen abhängig gemacht wer
 (5) Bringen die Gemeindebediensteten innerhalb von drei Monaten nach Erhalt einer endgültigen abschlägigen Entscheidung oder - falls die Gemeinde binnen zwölf Monaten keine endgültige Entscheidung trifft - nach Ablauf dieser Frist keine Klage ein, so gilt die Unterbrechung als nicht eingetreten.
 
 ## § 74
-<!-- {"label":"§ 74","id":"LBG40016433","since":"2015-01-01"} -->
+<!-- {"label":"§ 74","id":"LBG40017446","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
 
 **2. Abschnitt**
 **Nebengebühren**
@@ -1047,8 +1044,8 @@ Die Gewährung eines Vorschusses kann von Sicherstellungen abhängig gemacht wer
 (2) Die unter Abs. 1 Z 1, 4 bis 6 und 8 bis 11 angeführten Nebengebühren sowie die im Abs. 1 Z 3 angeführte Sonn- und Feiertagsvergütung können pauschaliert werden, wenn die Dienstleistungen, die einen Anspruch auf eine solche Nebengebühr begründen, dauernd oder so regelmäßig erbracht werden, dass die Ermittlung monatlicher Durchschnittswerte möglich ist (Einzelpauschale). Die Festsetzung einheitlicher Pauschale für im Wesentlichen gleichartige Dienste ist zulässig (Gruppenpauschale). Bei pauschalierten Nebengebühren für zeitliche Mehrleistungen ist zu bestimmen, welcher Teil der Vergütung den Überstundenzuschlag darstellt.
 (3) Das Pauschale hat den ermittelten Durchschnittswerten unter Bedachtnahme auf Abs. 5 angemessen zu sein und ist
 - 1. bei Einzelpauschalierung der Überstundenvergütung und der Sonn- und Feiertagsvergütung in einem Prozentsatz des Monatsentgelts,
-- 2. bei Gruppenpauschalierung der Überstundenvergütung und der Sonn- und Feiertagsvergütung in einem Prozentsatz des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Landesbeamtinnen und Landesbeamten der Allgemeinen Verwaltung,
-- 3. bei Pauschalierung von Nebengebühren gemäß Abs. 1 Z 2, 4 bis 6, 8 und 9 in einem Prozentsatz des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Landesbeamtinnen und Landesbeamten der Allgemeinen Verwaltung und
+- 2. bei Gruppenpauschalierung der Überstundenvergütung und der Sonn- und Feiertagsvergütung in einem Prozentsatz des Referenzbetrags gemäß § 4 Abs. 4 LBBG 2001,
+- 3. bei Pauschalierung von Nebengebühren gemäß Abs. 1 Z 2, 4 bis 6, 8 und 9 in einem Prozentsatz des Referenzbetrags gemäß § 4 Abs. 4 LBBG 2001 und
 - 4. bei den übrigen Nebengebühren in einem Eurobetrag
 festzusetzen.
 (4) Pauschalierte Nebengebühren sind mit dem jeweiligen Monatsentgelt im Voraus auszuzahlen.
@@ -1106,7 +1103,7 @@ der Grundvergütung.
 (3) Auf die Pauschalvergütung ist § 74 Abs. 2 letzter Satz und Abs. 3 bis 7 anzuwenden.
 
 ## § 78
-<!-- {"label":"§ 78","id":"LBG40016437","since":"2015-01-01"} -->
+<!-- {"label":"§ 78","id":"LBG40017447","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
 
 **§ 78**
 **Sonn- und Feiertagsvergütung (Sonn- und Feiertagszulage)**
@@ -1114,7 +1111,7 @@ der Grundvergütung.
 (2) Die Sonn- und Feiertagsvergütung besteht aus der Grundvergütung nach § 76 Abs. 3 und einem Zuschlag. Der Zuschlag beträgt für Dienstleistungen bis einschließlich der achten Stunde 100% und ab der neunten Stunde 200% der Grundvergütung.
 (3) Für Zeiten zusätzlicher Dienstleistungen teilzeitbeschäftigter Gemeindebediensteter und Zeiten zusätzlicher Dienstleistungen nach § 45 Abs. 3 beträgt der Zuschlag abweichend von Abs. 2 für Dienstleistungen bis einschließlich der achten Stunde 25% und ab der neunten Stunde 50%.
 (4) Ist bei Schicht- oder Wechseldienst regelmäßig an Sonn- und Feiertagen Dienst zu leisten und werden die Gemeindebediensteten turnusweise zu solchen Sonn- und Feiertagsdiensten unter Gewährung einer entsprechenden Ersatzruhezeit eingeteilt, so gilt der Dienst an dem Sonn- und Feiertag als Werktagsdienst; werden die Gemeindebediensteten während der Ersatzruhezeit zur Dienstleistung herangezogen, so gilt dieser Dienst als Sonntagsdienst.
-(5) Den unter Abs. 4 fallenden Gemeindebediensteten, die an einem Sonntag oder gesetzlichen Feiertag Dienst leisten, gebühren für jede Stunde einer solchen Dienstleistung eine Sonn- und Feiertagszulage im Ausmaß von 1,5‰ des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Landesbeamtinnen und Landesbeamten der Allgemeinen Verwaltung.
+(5) Den unter Abs. 4 fallenden Gemeindebediensteten, die an einem Sonntag oder gesetzlichen Feiertag Dienst leisten, gebühren für jede Stunde einer solchen Dienstleistung eine Sonn- und Feiertagszulage im Ausmaß von 1,5‰ des Referenzbetrags gemäß § 4 Abs. 4 LBBG 2001.
 (6) § 76 Abs. 7 bis 9 ist anzuwenden.
 
 ## § 79
@@ -1194,7 +1191,7 @@ Nach Maßgabe der vorhandenen Mittel können Gemeindebediensteten für besondere
 (5) Die Abs. 1 bis 4 sind auf Gemeindebedienstete, die eine Dienstzulage gemäß § 6 Abs. 2 des Bgld. Kindergarten- und Hortedienstrechtsgesetzes beziehen, und auf Gemeindebedienstete, die die Sprache einer Volksgruppe im Sinne des Abs. 1 ausschließlich in ihrer Eigenschaft als hiefür bestellte Dolmetscherinnen oder Dolmetscher oder Übersetzerinnen oder Übersetzer verwenden, nicht anzuwenden.
 
 ## § 88
-<!-- {"label":"§ 88","id":"LBG40016447","since":"2015-01-01"} -->
+<!-- {"label":"§ 88","id":"LBG40017448","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
 
 **3. Abschnitt**
 **Sonstige Zuwendungen**
@@ -1205,14 +1202,14 @@ Nach Maßgabe der vorhandenen Mittel können Gemeindebediensteten für besondere
 - 2. sie diese Wegstrecke an den Arbeitstagen regelmäßig zurücklegen.
 (2) Der Fahrtkostenzuschuss beträgt für jeden vollen Kalendermonat 1,21 Euro pro Kilometer der kürzesten einfachen Wegstrecke nach Abs. 1 Z 1 und darf jenen Betrag nicht übersteigen, der für eine Wegstrecke nach Abs. 1 Z 1 von 80 km gebührt.
 (3) Für die Ermittlung der Kilometerzahl ist die Wegstrecke im Sinne des Abs. 1 Z 1 - mit Ausnahme einer Wegstrecke von weniger als elf Kilometern - auf volle Kilometer kaufmännisch zu runden.
-(4) Der Betrag nach Abs. 2 ändert sich um den Prozentsatz, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V der Landesbeamtinnen und Landesbeamten der Allgemeinen Verwaltung ändert. Der geänderte Betrag ist nötigenfalls auf ganze Cent kaufmännisch zu runden.
+(4) Der Betrag nach Abs. 2 ändert sich um den Prozentsatz, um den sich der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 ändert. Der geänderte Betrag ist nötigenfalls auf ganze Cent kaufmännisch zu runden.
 (5) Auf den Anspruch und das Ruhen des Fahrtkostenzuschusses ist § 74 Abs. 1, 5, 6 und 7 sinngemäß anzuwenden.
 (6) Die Gemeindebediensteten haben alle Tatsachen, die für das Entstehen oder den Wegfall des Anspruchs auf Fahrtkostenzuschuss oder für die Änderung seiner Höhe von Bedeutung sind, binnen einer Woche schriftlich zu melden. Wird die Meldung später erstattet, so gebührt der Fahrtkostenzuschuss oder seine Erhöhung von dem der Meldung folgenden Monatsersten oder, wenn die Meldung an einem Monatsersten erstattet wurde, von diesem Tag an. In den übrigen Fällen wird die Neubemessung des Fahrtkostenzuschusses mit dem auf die Änderung folgenden Monatsersten oder, wenn die Änderung an einem Monatsersten erfolgte, mit diesem Tag wirksam.
 (7) Der Fahrtkostenzuschuss ist mit dem jeweiligen Monatsentgelt im Voraus auszuzahlen. Bereits ausgezahlte, nicht gebührende Beträge sind hereinzubringen.
 (8) Der Fahrtkostenzuschuss gilt als Aufwandsentschädigung.
 
 ## § 89
-<!-- {"label":"§ 89","id":"LBG40016448","since":"2015-01-01"} -->
+<!-- {"label":"§ 89","id":"LBG40019174","since":"2015-11-01","amended_by":"LGBl. Nr. 32/2017"} -->
 
 **§ 89**
 **Jubiläumszuwendung**
@@ -1252,7 +1249,7 @@ In diesen Fällen ist der Jubiläumszuwendung das Monatsentgelt, das der besoldu
 Gemeindebedienstete haben in jedem Kalenderjahr Anspruch auf Erholungsurlaub.
 
 ## § 92
-<!-- {"label":"§ 92","id":"LBG40016451","since":"2015-01-01"} -->
+<!-- {"label":"§ 92","id":"LBG40019175","since":"2015-11-01","amended_by":"LGBl. Nr. 32/2017"} -->
 
 **§ 92**
 **Ausmaß des Erholungsurlaubs**
@@ -1439,14 +1436,17 @@ längstens bis zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
 - 3. die kraft Gesetzes eintreten.
 
 ## § 107
-<!-- {"label":"§ 107","id":"LBG40016466","since":"2015-01-01"} -->
+<!-- {"label":"§ 107","id":"LBG40017451","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
 
 **§ 107**
-**Frühkarenzurlaub für Väter**
-(1) Den Gemeindebediensteten ist auf ihr Ansuchen für den Zeitraum von der Geburt ihres Kindes oder, im Fall von Mehrlingsgeburten, ihrer Kinder bis längstens zum Ende des Beschäftigungsverbots der Mutter gemäß § 7 Abs. 1 und 2 Bgld. MVKG, gleichartiger österreichischer Rechtsvorschriften oder gleichartiger Rechtsvorschriften der Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum ein Urlaub unter Entfall der Bezüge (Karenzurlaub) im Ausmaß von bis zu vier Wochen zu gewähren, wenn sie mit dem Kind (den Kindern) und der Mutter im gemeinsamen Haushalt leben. Wenn keine der genannten Bestimmungen auf die Mutter anzuwenden sind, gelten die im § 7 Abs. 1 und 2 Bgld. MVKG festgelegten Fristen sinngemäß.
-(2) Die Gemeindebediensteten haben Beginn und Dauer des Karenzurlaubs spätestens eine Woche vor dem beabsichtigten Antritt zu melden und die anspruchsbegründenden sowie die anspruchsbeendenden Umstände unverzüglich darzulegen.
-(3) Der Karenzurlaub endet vorzeitig, wenn der gemeinsame Haushalt mit dem Kind (den Kindern) und der Mutter aufgehoben wird.
-(4) Die Zeit des Karenzurlaubs ist in dienst- und besoldungsrechtlicher Hinsicht wie eine Karenz nach dem Bgld. MVKG zu behandeln.
+**Frühkarenzurlaub**
+(1) Den Gemeindebediensteten ist auf ihr oder sein Ansuchen für den Zeitraum von der Geburt eines Kindes oder, im Fall von Mehrlingsgeburten, mehrerer Kinder bis längstens zum Ende des Beschäftigungsverbotes der Mutter gemäß § 7 Abs. 1 und 2 Bgld. MVKG, gleichartiger österreichischer Rechtsvorschriften oder gleichartiger Rechtsvorschriften der Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum ein Urlaub unter Entfall der Bezüge (Frühkarenzurlaub) im Ausmaß von bis zu vier Wochen zu gewähren, wenn sie oder er mit der Mutter in einer Ehe, eingetragenen Partnerschaft oder Lebensgemeinschaft und der Mutter und dem Kind (den Kindern) im gemeinsamen Haushalt lebt. Wenn keine der genannten Bestimmungen auf die Mutter anzuwenden sind, gelten die im § 7 Abs. 1 und 2 Bgld. MVKG festgelegten Fristen sinngemäß.
+(2) Einem Beamten, der in einer eingetragenen Partnerschaft oder gleichgeschlechtlichen Lebensgemeinschaft lebt, ist auf sein Ansuchen für den Zeitraum von der Geburt seines Kindes (seiner Kinder) oder des Kindes (der Kinder) des Partner bis zur Vollendung des dritten Lebensmonats des Kindes (der Kinder) ein Frühkarenzurlaub im Ausmaß von bis zu vier Wochen zu gewähren, wenn er mit dem Partner und dem Kind (den Kindern) im gemeinsamen Haushalt lebt.
+(3) Gemeindebediensteten, die ein Kind, welches das zweite Lebensjahr noch nicht vollendet hat, adoptiert oder in der Absicht, ein Kind an Kindes Statt anzunehmen, dieses in unentgeltliche Pflege genommen haben und mit dem Kind im gemeinsamen Haushalt leben, ist auf ihr Ansuchen ein Frühkarenzurlaub im Ausmaß von bis zu vier Wochen zu gewähren. Der Frühkarenzurlaub beginnt mit dem Tag der Annahme an Kindes Statt oder der Übernahme in unentgeltliche Pflege.
+(4) Die Gemeindebediensteten haben Beginn und Dauer des Frühkarenzurlaubs spätestens eine Woche vor dem beabsichtigten Antritt bzw. spätestens am Tag der Annahme an Kindes Statt oder der Übernahme in unentgeltliche Pflege zu melden und die anspruchsbegründenden sowie die anspruchsbeendenden Umstände unverzüglich darzulegen.
+(5) Der Frühkarenzurlaub endet vorzeitig, wenn der gemeinsame Haushalt mit dem Kind und der Mutter bzw. dem Partner, im Fall des Abs. 3 der gemeinsame Haushalt mit dem Kind, aufgehoben wird.
+(6) Die Zeit des Frühkarenzurlaubs ist in dienst-, besoldungs- und pensionsrechtlicher Hinsicht wie eine Karenz nach dem Bgld. MVKG zu behandeln.
+(7) Die Inanspruchnahme eines Frühkarenzurlaubs durch eine Person für dasselbe Kind (dieselben Kinder) ist nur einmal zulässig.
 
 ## § 108
 <!-- {"label":"§ 108","id":"LBG40016467","since":"2015-01-01"} -->
@@ -1674,7 +1674,7 @@ Auf Gemeindebedienstete, die zum Ausbildungs- oder Präsenzdienst einberufen ode
 Folgende Bestimmungen dieses Gesetzes sind auf eingetragene Partnerinnen und Partner von Gemeindebediensteten nach dem Bundesgesetz über die eingetragene Partnerschaft (Eingetragene Partnerschaft-Gesetz - EPG) sinngemäß anzuwenden: § 112 Abs. 4 und 6, § 113 Abs. 2, § 130 Abs. 3 und 4.
 
 ## § 125
-<!-- {"label":"§ 125","id":"LBG40017427","since":"2015-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 125","id":"LBG40017452","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
 
 **IV. HAUPTSTÜCK**
 **Beendigung des Dienstverhältnisses**
@@ -1929,13 +1929,13 @@ Zuständiges Organ zur Vertretung der Gemeinde in Dienstrechtsangelegenheiten de
 (2) Auf Gemeindebedienstete-Eisenstadt, Rust sind die Hauptstücke I. bis V., VII., IX. und X. anzuwenden, soweit das VI. Hauptstück nicht anderes bestimmt. Nicht anzuwenden sind jedoch jene Bestimmungen, die sich ausdrücklich auf Leiterinnen und Leiter von Gemeindeämtern beziehen.
 
 ## § 139
-<!-- {"label":"§ 139","id":"LBG40016498","since":"2015-01-01"} -->
+<!-- {"label":"§ 139","id":"LBG40017453","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
 
 **§ 139**
 **Funktionszulage**
 (1) Auf die Gemeindebediensteten-Eisenstadt, Rust sind anstelle des § 62 die folgenden Abs. 2 bis 4 anzuwenden.
 (2) Jenen Gemeindebediensteten-Eisenstadt, Rust, die ein besonderes Maß an Verantwortung für die Führung der Geschäfte der Allgemeinen Verwaltung zu tragen haben, gebührt eine Funktionszulage, wenn diese Verantwortung über dem Ausmaß an Verantwortung liegt, das Gemeindebedienstete-Eisenstadt, Rust in gleicher entgeltrechtlicher Stellung zu tragen haben.
-(3) Die Funktionszulage ist in einem Prozentsatz des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Landesbeamtinnen und Landesbeamten der Allgemeinen Verwaltung zu bemessen. Sie darf 50% dieses Gehaltes nicht übersteigen. Innerhalb dieser Grenze ist die Funktionszulage nach dem Grad der höheren Verantwortung zu bemessen.
+(3) Die Funktionszulage ist in einem Prozentsatz des Referenzbetrags gemäß § 4 Abs. 4 LBBG 2001 zu bemessen. Sie darf 50% dieses Gehaltes nicht übersteigen. Innerhalb dieser Grenze ist die Funktionszulage nach dem Grad der höheren Verantwortung zu bemessen.
 (4) Bei der Gewährung der Funktionszulage kann auch festgelegt werden, dass mit der Funktionszulage alle Mehrleistungen der oder des Gemeindebediensteten-Eisenstadt, Rust in zeitlicher und mengenmäßiger Hinsicht als abgegolten gelten. In diesem Fall ist bei der Bemessung der Funktionszulage auch auf die von der oder dem Gemeindebediensteten-Eisenstadt, Rust in zeitlicher oder mengenmäßiger Hinsicht zu erbringenden Mehrleistungen Bedacht zu nehmen.
 
 ## § 140
@@ -1983,7 +1983,7 @@ Die Betreuungspersonen sind in das Entlohnungsschema IL einzureihen.
 - 3. Im Fall des Abs. 3 Z 2 ist § 5 Bgld. LVBG 2013 mit der Maßgabe sinngemäß anzuwenden, dass für die Anerkennung die Bürgermeisterin oder der Bürgermeister zuständig ist.
 
 ## § 144
-<!-- {"label":"§ 144","id":"LBG40017437","since":"2015-03-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 144","id":"LBG40017454","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
 
 **§ 144**
 **Monatsentgelt**
@@ -2049,14 +2049,14 @@ In die im § 145 Abs. 2 und 3 und im § 151 angeführte Gesamtverwendungsdauer s
 (3) Bei teilzeitbeschäftigten Betreuungspersonen verringert sich die Gruppenarbeit und die übrige Zeit der Dienstverpflichtung entsprechend dem Ausmaß der Teilzeitbeschäftigung.
 
 ## § 149
-<!-- {"label":"§ 149","id":"LBG40016508","since":"2015-01-01"} -->
+<!-- {"label":"§ 149","id":"LBG40017455","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
 
 **§ 149**
 **Erholungsurlaub**
 (1) Das Urlaubsausmaß der Betreuungspersonen beträgt in jedem Schuljahr (§ 150) einschließlich der gesetzlichen Beurlaubung (Abs. 2):
-- 1. 38 Arbeitstage bei einem Dienstalter von weniger als 28 Jahren und
-- 2. 43 Arbeitstage bei einem Dienstalter von 28 Jahren.
-§ 154 Abs. 11 ist anzuwenden.
+- 1. 38 Arbeitstage bei einem Dienstalter von weniger als 25 Jahren und
+- 2. 43 Arbeitstage bei einem Dienstalter von 25 Jahren.
+(1a) § 98 ist mit der Maßgabe anzuwenden, dass die Datumsangabe „31. Dezember“ durch die Datumsangabe „31. August“ ersetzt wird.
 (2) Die in Abs. 1 genannten Personen gelten an Arbeitstagen, an denen eine schulische Tagesbetreuung nicht angeboten wird, insoweit als beurlaubt, als das in Abs. 1 angeführte Urlaubsausmaß nicht überschritten wird.
 
 ## § 150
@@ -2105,7 +2105,7 @@ Bei Betreuungspersonen mit einer Gesamtverwendungsdauer von weniger als fünf Ja
 (3) Bis zum Inkrafttreten der in § 15 Abs. 3 vorgesehenen Verordnung der Landesregierung sind auf die Grundausbildung der Gemeindebediensteten die Grundausbildungsverordnungen für die Landesbediensteten, hinsichtlich der Gemeindebediensteten der Entlohnungsgruppe gv2 zusätzlich auch der 3. Abschnitt des I. Teils des Gemeindebedienstetengesetzes 1971, mit der Maßgabe weiterhin sinngemäß anzuwenden, dass die Besonderheiten des Gemeindedienstes, insbesondere bei der Gestaltung der Ausbildungs- und Prüfungsinhalte, der Ausbildungslehrgänge und des Prüfungsverfahrens, zu berücksichtigen sind.
 
 ## § 155
-<!-- {"label":"§ 155","id":"LBG40017430","since":"2015-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 155","id":"LBG40017458","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
 
 **§ 155**
 **Vorrückungsstichtag**
@@ -2149,6 +2149,38 @@ sinngemäß anzuwenden.
 **§ 157**
 **Gemeindeverbände nach dem Gemeindebedienstetengesetz 1971**
 In Gemeindeverbänden nach dem Gemeindebedienstetengesetz 1971 tritt an die Stelle der Verbandsobfrau oder des Verbandsobmannes die Obfrau oder der Obmann des Gemeindeverbandsausschusses und an die Stelle der Verbandsversammlung der Gemeindeverbandsausschuss (§ 135 Abs. 1).
+
+## § 157b
+<!-- {"label":"§ 157b","id":"LBG40017461","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
+
+**§ 157b**
+**Besoldungsreform 2015 - Gruppenüberleitung**
+(1) Für die Überleitung der Gemeindebediensteten ist ihre Entlohnungsgruppe im Überleitungsmonat maßgeblich. Es werden die Gemeindebediensteten (§ 1 Abs. 1 und 2) der Entlohnungsschemata I, II und IL übergeleitet. Ist der Überleitungsbetrag jedoch geringer als der für die erste Entlohnungsstufe der Entlohnungsgruppe der jeweiligen Gemeindebediensteten angeführte Betrag, so werden sie nicht nach § 157a in das neue Besoldungssystem übergeleitet, sondern ihr Besoldungsdienstalter wird nach § 67 wie bei erstmaliger Begründung eines Gemeindedienstverhältnisses bemessen. Die sich aus dem so bemessenen Besoldungsdienstalter ergebende besoldungsrechtliche Stellung wird nur für die Bemessung jener Bezüge wirksam, die ab dem 1. November 2015 gebühren.
+(2) Für die besoldungsrechtliche Stellung jener Gemeindebeamtinnen, Gemeindebeamten und Gemeindevertragsbediensteten, die später nach dem GemBÜG 2014 in eine neue Entlohnungsgruppe (§§ 57, 58) übergeleitet wurden, ist ab dem Tag der Wirksamkeit dieser Überleitung jenes Besoldungsdienstalter maßgeblich, das sich nach § 157a ergeben hätte, wenn die Überleitung in die neuere Entlohnungsgruppe bereits mit Beginn des Überleitungsmonats bewirkt worden wäre. Die Zeiten vom Ablauf des Überleitungsmonats bis zum Wirksamwerden der Überleitung in die neuere Entlohnungsgruppe sind nach Maßgabe des § 67 für das Anwachsen des Besoldungsdienstalters zu berücksichtigen.
+(3) Bei Gemeindebediensteten, für die bis zum Ablauf des 31. Oktober 2015
+- 1. der Vorrückungsstichtag nicht festgesetzt wurde oder
+- 2. wegen noch erforderlicher wesentlicher Ermittlungen bloß eine vorläufige Einstufung erfolgt ist,
+unterbleibt eine pauschale Überleitung nach § 157a. Ihr Besoldungsdienstalter zum Beginn des Dienstverhältnisses wird mit der Dauer der anrechenbaren Vordienstzeiten nach den Bestimmungen des § 67 wie bei erstmaliger Begründung eines Gemeindedienstverhältnisses festgesetzt. Die seit Beginn des Dienstverhältnisses vergangenen für die Vorrückung wirksamen Zeiten sind nach § 109 für das Anwachsen des Besoldungsdienstalters zu berücksichtigen. Sofern für das Monatsentgelt dieser Gemeindebediensteten im Überleitungsmonat der Vorrückungsstichtag maßgeblich war, sind ihre oder seine Bezüge abweichend von § 162 Abs. 7 bereits ab dem Tag des Beginns des Dienstverhältnisses nach den am 1. November 2015 geltenden Bestimmungen zu bemessen. Für vor dem November 2015 gebührende Monatsentgelte sind dabei die Beträge entsprechend den bis dahin erfolgten Entgeltanpassungen zu vermindern. Sich allenfalls ergebende Übergenüsse beim Monatsentgelt sind nicht zurückzufordern.
+(4) Bei Gemeindebediensteten, bei denen der Vorrückungsstichtag für das Monatsentgelt nicht maßgeblich war, ist, sofern nicht Abs. 3 anzuwenden ist, jener Monat als Überleitungsmonat heranzuziehen, in dem zuletzt ein Monatsentgelt einer Entlohnungsgruppe bezogen wurde, für welches der Vorrückungsstichtag der Gemeindebediensteten maßgeblich war. Das so ermittelte Besoldungsdienstalter wird unter Berücksichtigung der seit dem Ablauf des Überleitungsmonats vergangenen für die Vorrückung wirksamen Zeiten einer späteren Einstufung zugrunde gelegt, sofern diese infolge einer Überstellung in eine andere Entlohnungsgruppe erforderlich wird. Haben die Gemeindebediensteten noch nie ein Monatsentgelt bezogen, für das ihr Vorrückungsstichtag maßgeblich war, unterbleibt eine pauschale Überleitung nach § 157a und ihr Besoldungsdienstalter zum Beginn des Dienstverhältnisses wird mit der Dauer der anrechenbaren Vordienstzeiten nach den Bestimmungen des § 67 wie bei erstmaliger Begründung eines Gemeindedienstverhältnisses festgesetzt. Die seit Beginn des Dienstverhältnisses vergangenen für die Vorrückung wirksamen Zeiten sind nach § 109 für das Anwachsen des Besoldungsdienstalters zu berücksichtigen.
+(5) Bei Gemeindebediensteten, die auf Grund eines Sondervertrags bzw. einer sondervertraglichen Vereinbarung gemäß § 14 in eine von §§ 57, 58 oder 144 erfasste Entlohnungsgruppe eingestuft sind, ist der Überleitungsbetrag das volle Monatsentgelt gemäß § 55 Abs. 1 ohne allfällige Zulagen, das der Bemessung ihres sondervertraglichen Monatsentgelts im Überleitungsmonat zugrunde gelegt wurde. Die sich daraus nach § 157a ergebende besoldungsrechtliche Stellung ist der Bemessung der sondervertraglichen Entlohnung ab 1. November 2015 zugrunde zu legen.
+(6) War im Fall des Abs. 5 für das sondervertragliche Monatsentgelt ein von § 67 in der bis zum 31. Oktober 2015 geltenden Fassung abweichend festgesetzter Vorrückungsstichtag oder eine abweichend von den gesetzlichen Bestimmungen vorgenommene besoldungsrechtliche Einstufung maßgebend und war vor Beginn der Wirksamkeit des Sondervertrags bzw. der sondervertraglichen Vereinbarung noch kein Vorrückungsstichtag nach § 67 in der bis zum 31. Oktober 2015 geltenden Fassung festgesetzt und für die Entlohnung maßgebend, wird im Falle des Endens des Sondervertrags bzw. der sondervertraglichen Vereinbarung und Verbleiben im Dienststand das Besoldungsdienstalter nach den Bestimmungen des § 67 wie bei erstmaliger Begründung eines Dienstverhältnisses festgesetzt.
+(7) War im Fall des Abs. 5 für das sondervertragliche Monatsentgelt ein von § 67 in der bis zum 31. Oktober 2015 geltenden Fassung abweichend festgesetzter Vorrückungsstichtag oder eine abweichend von den gesetzlichen Bestimmungen vorgenommene besoldungsrechtliche Einstufung maßgebend und bestand vor Beginn der Wirksamkeit des Sondervertrags bzw. der sondervertraglichen Vereinbarung eine Einstufung in eine Entlohnungsgruppe, für die ein gemäß § 67 in der bis zum 31. Oktober 2015 geltenden Fassung festgesetzter Vorrückungsstichtag maßgeblich war, ist für die Ermittlung des für die Einstufung nach Enden des Sondervertrags bzw. der sondervertraglichen Vereinbarung maßgeblichen Besoldungsdienstalters jener Monat als Überleitungsmonat heranzuziehen, in dem zuletzt vor Wirksamwerden des Sondervertrags bzw. der sondervertraglichen Vereinbarung ein Monatsentgelt bezogen wurde, für das der Vorrückungsstichtag gemäß § 67 in der bis zum 31. Oktober 2015 geltenden Fassung maßgebend war. Beim so ermittelten Besoldungsdienstalter sind die seit dem Ablauf des Überleitungsmonats vergangenen für die Vorrückung wirksamen Zeiten zu berücksichtigen.
+(8) Bei Gemeindebediensteten, die sich im Überleitungsmonat in der Ausbildungsphase befinden, ist bei der Ermittlung des Überleitungsbetrags die in § 60 Abs. 1 vorgesehene Entgeltkürzung nicht zu berücksichtigen.
+(9) Werden die Gemeindebediensteten vor der Vorrückung in die Zielstufe in eine andere Entlohnungsgruppe überstellt, ist ihre Wahrungszulage ab dem Tag der Wirksamkeit der Überstellung so zu bemessen, als wäre die Überstellung bereits zum ersten Tag des Überleitungsmonats wirksam geworden.
+
+## § 157d
+<!-- {"label":"§ 157d","id":"LBG40017465","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
+
+**§ 157d**
+**Besoldungsreform 2015 - Jubiläumszuwendung**
+Auf die am 31. Oktober 2015 in einem Dienstverhältnis der Gemeinde stehenden Gemeindebediensteten sind die Bestimmungen über die Jubiläumszuwendung (§ 89) mit der Maßgabe anzuwenden, dass an die Stelle des Erfordernisses der Vollendung eines Besoldungsdienstalters von 25 bzw. 40 oder 35 Jahren das Erfordernis des Erreichens jenes Tages tritt, der 25 bzw. 40 oder 35 Jahre nach dem bereits von der Gemeinde ermittelten Stichtag liegt. Die Bestimmungen über die Hemmung der Vorrückung (§ 109) sind auf die vor Erreichen des Dienstjubiläums liegenden Zeiten sinngemäß anzuwenden.
+
+## § 157e
+<!-- {"label":"§ 157e","id":"LBG40017463","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
+
+**§ 157e**
+**Besoldungsreform 2015 - Erholungsurlaub**
+Auf die am 31. Oktober 2015 in einem Dienstverhältnis zur Gemeinde stehenden Gemeindebediensteten sind die Bestimmungen über das Ausmaß des Erholungsurlaubs (§ 92) mit der Maßgabe anzuwenden, dass an die Stelle des Erfordernisses eines Besoldungsdienstalters von 25 Jahren das Erfordernis des Erreichens jenes Tages tritt, der 28 Jahre, in den Fällen des § 155 Abs. 11 in der bis zum Inkrafttreten des Gesetzes LGBl. Nr. 48/2015 geltenden Fassung 25 Jahre, nach dem bereits von der Gemeinde ermittelten Stichtag liegt.
 
 ## § 158
 <!-- {"label":"§ 158","id":"LBG40016517","since":"2015-01-01"} -->
@@ -2207,7 +2239,7 @@ In Gemeindeverbänden nach dem Gemeindebedienstetengesetz 1971 tritt an die Stel
 (2) Auf die in einem privatrechtlichen Dienstverhältnis zum Land, zu einer Gemeinde, einem Gemeindeverband oder zu den Freistädten Eisenstadt oder Rust stehenden Personen, die in den Anwendungsbereich des Bgld. Kindergarten- und Hortedienstrechtsgesetzes, LGBl. Nr. 30/1993, fallen, sind - abweichend von § 1 Abs. 2 Z 1 des Bgld. Kindergarten- und Hortedienstrechtsgesetzes - das VII. Hauptstück mit den aus dem Bgld. Kindergarten- und Hortedienstrechtsgesetz sich ergebenden Abweichungen sinngemäß anzuwenden. Anstelle der §§ 142, 143 Abs. 2 und 3, §§ 145, 146, 148 und 149 sind die §§ 39, 42b, 42c, 42d, 42e, 42f, 42g, 43, 44, 44d und 46 des Vertragsbedienstetengesetzes 1948 (VBG) sinngemäß anzuwenden.
 
 ## § 160
-<!-- {"label":"§ 160","id":"LBG40017432","since":"2015-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 160","id":"LBG40017459","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
 
 **§ 160**
 **Umsetzungshinweise**
@@ -2238,7 +2270,7 @@ In Gemeindeverbänden nach dem Gemeindebedienstetengesetz 1971 tritt an die Stel
 Die in diesem Gesetz geregelten Aufgaben der Gemeinden sind solche des eigenen Wirkungsbereiches.
 
 ## § 162
-<!-- {"label":"§ 162","id":"LBG40017431","since":"2015-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 162","id":"LBG40017488","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
 
 **§ 162**
 **Inkrafttreten, Außerkrafttreten**
@@ -2251,7 +2283,7 @@ Die in diesem Gesetz geregelten Aufgaben der Gemeinden sind solche des eigenen W
 Auf § 57 Abs. 1 in der Fassung LGBl. Nr. 42/2014 beruhenden Rückforderungsansprüchen der Gemeinde kann die Einrede des gutgläubigen Verbrauchs nicht entgegengehalten werden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40016522","since":"2015-01-01"} -->
+<!-- {"label":"Anl. 1","id":"LBG40018083","since":"2015-11-01"} -->
 
 **Anlage zu § 67 Abs. 4 Z 6**
 Das Höchstausmaß für die Berücksichtigung der Zeit des Hochschulstudiums nach § 67 Abs. 4 Z 6 des Gemeindebedienstetengesetzes 2014 beträgt:
