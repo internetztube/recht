@@ -307,7 +307,7 @@ Das Landesverwaltungsgericht hat alle zwei Jahre einen Bericht über seine Täti
 Für die Mitglieder des Landesverwaltungsgerichtes gelten - bei voller Wahrung ihrer Unabhängigkeit - die Bestimmungen des Dienst-, Besoldungs- und Pensionsrechts der Landesbeamtinnen und Landesbeamten sinngemäß, soweit in diesem Landesgesetz nicht anderes bestimmt ist.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40017497","since":"2015-03-01","amended_by":"LGBl. Nr. 50/2015"} -->
+<!-- {"label":"§ 24","id":"LBG40017498","since":"2015-11-01","amended_by":"LGBl. Nr. 50/2015"} -->
 
 **§ 24**
 **Anwendbarkeit des Burgenländischen Landesbeamten-Besoldungsrechtsgesetzes 2001**
@@ -336,25 +336,21 @@ Für die Mitglieder des Landesverwaltungsgerichtes gelten - bei voller Wahrung i
 (12) Ein Mitglied des Landesverwaltungsgerichtes, dem nach seiner Amtsenthebung eine Verwendung in einer anderen Dienststelle des Landes zugewiesen wird, hat Anspruch auf Ernennung zur Beamtin oder zum Beamten der Verwendungsgruppe A.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40016650","since":"2014-01-01","amended_by":"LGBl. Nr. 57/2014"} -->
+<!-- {"label":"§ 25","id":"LBG40017499","since":"2015-11-01","amended_by":"LGBl. Nr. 50/2015"} -->
 
 **§ 25**
 **Besoldungsrechtliche Übergangsbestimmungen**
 (1) Die besoldungsrechtliche Stellung jener Landesbeamtinnen und Landesbeamten, die mit Wirksamkeit vom 1. Jänner 2014 zu Mitgliedern des Landesverwaltungsgerichtes ernannt werden, ändert sich durch die Ernennung zum Mitglied des Landesverwaltungsgerichtes nicht. Anstelle des § 24 Abs. 3 bis 10 sind auf diese Mitglieder die §§ 33, 41 bis 43 und 48 bis 50 LBBG 2001 anzuwenden.
-(2) Die in Abs. 1 angeführten Mitglieder des Landesverwaltungsgerichtes haben Anspruch auf eine Dienstzulage, die an die Stelle einer bis 31. Dezember 2013 als Mitglied des Unabhängigen Verwaltungssenats Burgenland bezogene Verwendungszulage gemäß § 44 Abs. 1 Z 3 LBBG 2001 und Aufwandsentschädigung gemäß § 28 LBBG 2001 tritt. Die Dienstzulage beträgt für die Präsidentin oder den Präsidenten 75%, für die Vizepräsidentin oder den Vizepräsidenten 50% und für die sonstigen Mitglieder des Landesverwaltungsgerichtes 25% des jeweiligen Gehalts einer Landesbeamtin oder eines Landesbeamten der Gehaltsstufe 2, Dienstklasse V, einschließlich allfälliger Teuerungszulagen. Die Dienstzulage ist Teil des Monatsbezugs (§ 4 Abs. 2 LBBG 2001) und ruhegenussfähig. § 44 Abs. 5 LBBG 2001 ist auf die Dienstzulage anzuwenden.
-(3) Die im Abs. 1 angeführten Mitglieder des Landesverwaltungsgerichtes sind gemäß § 50 LBBG 2001 zu befördern, wenn ihre Leistungsfeststellung auf „überdurchschnittlich“ oder „durchschnittlich“ lautet und folgende für die Vorrückung in höhere Bezüge zu berücksichtigenden Zeiten vorliegen:
-| Leistungsfeststellung „überdurchschnittlich“ |
-| nach einer Gesamtdienstzeit von | Beförderung in die Dienstklasse |
-| 7 Jahren 6 Monaten | V |
-| 12 Jahren | VI |
-| 16 Jahren | VII |
-| 21 Jahren | VIII |
-| Leistungsfeststellung „durchschnittlich“ |
-| nach einer Gesamtdienstzeit von | Beförderung in die Dienstklasse |
-| 8 Jahren 6 Monaten | V |
-| 13 Jahren | VI |
-| 17 Jahren | VII |
+(2) Die in Abs. 1 angeführten Mitglieder des Landesverwaltungsgerichtes haben Anspruch auf eine Dienstzulage, die an die Stelle einer bis 31. Dezember 2013 als Mitglied des Unabhängigen Verwaltungssenats Burgenland bezogene Verwendungszulage gemäß § 44 Abs. 1 Z 3 LBBG 2001 und Aufwandsentschädigung gemäß § 28 LBBG 2001 tritt. Die Dienstzulage beträgt für die Präsidentin oder den Präsidenten 75%, für die Vizepräsidentin oder den Vizepräsidenten 50% und für die sonstigen Mitglieder des Landesverwaltungsgerichtes 25% des Referenzbetrags gemäß § 4 Abs. 4 LBBG 2001. Die Dienstzulage ist Teil des Monatsbezugs (§ 4 Abs. 2 LBBG 2001) und ruhegenussfähig. § 44 Abs. 5 LBBG 2001 ist auf die Dienstzulage anzuwenden.
+(3) (Anm.: entfallen mit LGBl. Nr. 50/2015)
 (4) Die in Abs. 1 angeführten Mitglieder des Landesverwaltungsgerichtes können bis zum Ablauf des 31. Jänner 2014 schriftlich erklären, dass auf sie an Stelle der Abs. 1 bis 3 ab 1. Jänner 2014 § 24 Abs. 3 bis 11 anzuwenden ist. Die schriftliche Erklärung kann nicht widerrufen werden.
+
+## § 25a
+<!-- {"label":"§ 25a","id":"LBG40017501","since":"2015-11-01","amended_by":"LGBl. Nr. 50/2015"} -->
+
+**§ 25a**
+**Besoldungsreform 2015 - Überleitung bestehender Dienstverhältnisse**
+Die Mitglieder des Landesverwaltungsgerichtes der Verwendungsgruppe R werden nach den §§ 120a, 120b und 120c LBBG 2001 übergeleitet. Abweichend von diesen Bestimmungen wird das Ausmaß der nach § 120a Abs. 9 LBBG 2001 gebührenden Wahrungszulage mit 60% des Fehlbetrags vom Überleitungsbetrag auf das Gehalt der Überleitungsstufe bemessen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"LBG40016651","since":"2014-01-01","amended_by":"LGBl. Nr. 57/2014"} -->
