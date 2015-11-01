@@ -2182,6 +2182,15 @@ Auf die am 31. Oktober 2015 in einem Dienstverhältnis der Gemeinde stehenden Ge
 **Besoldungsreform 2015 - Erholungsurlaub**
 Auf die am 31. Oktober 2015 in einem Dienstverhältnis zur Gemeinde stehenden Gemeindebediensteten sind die Bestimmungen über das Ausmaß des Erholungsurlaubs (§ 92) mit der Maßgabe anzuwenden, dass an die Stelle des Erfordernisses eines Besoldungsdienstalters von 25 Jahren das Erfordernis des Erreichens jenes Tages tritt, der 28 Jahre, in den Fällen des § 155 Abs. 11 in der bis zum Inkrafttreten des Gesetzes LGBl. Nr. 48/2015 geltenden Fassung 25 Jahre, nach dem bereits von der Gemeinde ermittelten Stichtag liegt.
 
+## § 157f
+<!-- {"label":"§ 157f","id":"LBG40018079","since":"2015-11-01","amended_by":"LGBl. Nr. 52/2016"} -->
+
+**§ 157f**
+**Übergangsbestimmungen zur Novelle LGBl. Nr. 48/2015**
+(1) Pädagogische Fachkräfte (VIIa. Hauptstück), die vor dem 1. November 2008 in einem Dienstverhältnis zu einem öffentlichen oder privaten Rechtsträger in einer Verwendung als pädagogische Fachkraft gestanden sind, gebührt - abweichend von §§ 151h und 149 Abs. 1 Z 1 - ein Urlaubsausmaß von 41 Arbeitstagen.
+(2) Auf pädagogische Fachkräfte (VIIa. Hauptstück), die im Zeitpunkt des Inkrafttretens des Gesetzes LGBl. Nr. 48/2015 dem Entlohnungsschema IIL angehören, sind anstelle des § 151c der § 90c Abs. 3 und die §§ 90h bis 90o, 90s und 91a VBG sinngemäß anzuwenden.
+(3) § 143 Abs. 4 und § 144a Abs. 3, jeweils in der Fassung des Gesetzes LGBl. Nr. 48/2015, sind auf Freizeitpädagoginnen und Freizeitpädagogen (VII. Hauptstück), deren Dienstverhältnis zur Gemeinde bereits vor dem 1. Jänner 2016 begonnen hat, nicht anzuwenden.
+
 ## § 158
 <!-- {"label":"§ 158","id":"LBG40016517","since":"2015-01-01"} -->
 
