@@ -215,7 +215,7 @@ Die Landesregierung hat für die Disziplinarkommission aus dem Stande der rechts
 Die Strafe der Entlassung kann nur dann verhängt werden, wenn sich in der Disziplinarkommission fünf Mitglieder dafür aussprechen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG40016555","since":"2015-01-01","amended_by":"LGBl. Nr. 43/2014"} -->
+<!-- {"label":"§ 22","id":"LBG40018514","since":"2015-11-01","amended_by":"LGBl. Nr. 84/2016"} -->
 
 **5. Abschnitt**
 **Kostentragung**
@@ -317,7 +317,7 @@ Gemeindeamtfrauen und Gemeindeamtmänner im Sinne des Landesgesetzes vom 4. Deze
 (2) Dieser Teil des Gesetzes findet auf Vertragsbedienstete der Freistädte Eisenstadt und Rust keine Anwendung.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40017490","since":"2015-01-01","amended_by":"LGBl. Nr. 49/2015"} -->
+<!-- {"label":"§ 32","id":"LBG40017494","since":"2015-11-01","amended_by":"LGBl. Nr. 49/2015"} -->
 
 **§ 32**
 **Anwendung anderer landesgesetzlicher Vorschriften**
@@ -502,10 +502,10 @@ Disziplinarbehörden sind
 (3) § 154 Bgld. GemBG 2014 ist auf die dienstliche Ausbildung der Gemeindebeamtinnen und Gemeindebeamten mit der Maßgabe anzuwenden, dass an die Stelle der in § 15 Abs. 3 Bgld. GemBG 2014 vorgesehenen Verordnung die in § 11 Abs. 3 dieses Gesetzes vorgesehene Verordnung und an die Stelle der Entlohnungsgruppe gv2 (§ 154 Abs. 3 Bgld. GemBG 2014) die Verwendungsgruppe B tritt.
 
 ## § 47
-<!-- {"label":"§ 47","id":"LBG40016568","since":"2015-01-01","amended_by":"LGBl. Nr. 43/2014"} -->
+<!-- {"label":"§ 47","id":"LBG40017495","since":"2015-11-01","amended_by":"LGBl. Nr. 49/2015"} -->
 
 **§ 47**
-**In-Kraft-Treten, Außer-Kraft-Treten**
+**Inkrafttreten, Außerkrafttreten**
 (1) In der Fassung des Gesetzes LGBl. Nr. 27/2008 treten in Kraft:
 - 1. § 3 Abs. 3 und § 38 Abs. 3 mit 1. Jänner 2006,
 - 2. der Titel, die Überschrift des I. Teils, § 1, § 3 Abs. 1 und 2, §§ 4, 5, die Überschrift zu § 6, § 6 Abs. 1, 2, 3 und 4, § 7 Abs. 1, §§ 8, 9, 10 Abs. 3, §§ 11 bis 18, § 19 samt Überschrift, § 20 Abs. 2, § 22 Abs. 1, 2 und 3, § 23 Abs. 2, §§ 25, 26, 27 Abs. 2, § 29 samt Überschrift, § 32 Abs. 1a, 1b und 2, § 33 Abs. 1, § 34 Abs. 1 und 3, § 35 Abs. 1, 3 und 4, die Überschrift zu § 36, § 36 Abs. 1 und 2, § 37 Abs. 1, 3 und 4, § 38 Abs. 1, 2 und 4 und die Überschrift zu § 38, die Überschrift des 2. Abschnitts des IV. Teils, § 41, § 42 Abs. 2, § 46, § 47 sowie der Entfall des § 39 Abs. 2 und 3, des § 30 und des § 45 mit 1. Jänner 2007.
@@ -518,6 +518,9 @@ Disziplinarbehörden sind
 (6) In der Fassung des Gesetzes LGBl. Nr. 43/2014 treten in Kraft:
 - 1. § 1 Abs. 1, die Überschrift des 3. Abschnittes, §§ 11 bis 13, § 22 Abs. 2 und 3, § 31 Abs. 1, §§ 32, 38 Abs. 1, §§ 39, 46 und 46a Abs. 2 und 3 mit 1. Jänner 2015; gleichzeitig entfallen die §§ 5 bis 7, 14 bis 16a und 25 Abs. 2 Z 3,
 - 2. § 46a Abs. 1 mit 1. Jänner 2016; gleichzeitig entfällt der III Teil mit den §§ 33 bis 37.
+(7) In der Fassung des Gesetzes LGBl. Nr. 49/2015 treten in Kraft:
+- 1. §§ 4, 32 Abs. 1 in der Fassung der Z 3 dieses Gesetzes und § 46a Abs. 4 mit 1. Jänner 2015,
+- 2. § 22 Abs. 2 lit. b, § 32 Abs. 1 in der Fassung der Z 4 dieses Gesetzes und die Überschrift zu § 47 mit 1. November 2015.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG12007431","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
