@@ -290,7 +290,7 @@ Hinsichtlich des Ersatzes zu Unrecht empfangener Leistungen (Übergenüsse) und 
 (2) Abweichend von den Bestimmungen des Abs. 1 besteht kein Anspruch auf Ruhe- bzw. Versorgungsgenuß, wenn die in einem Dienstverhältnis zu einer oder mehreren Gemeinden bzw. Sanitätskreisen verbrachten Zeiten im Zeitpunkte des Ausscheidens aus dem Dienststand weniger als volle fünf Jahre betragen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40005226","since":"2005-06-01","amended_by":"LGBl. Nr. 36/2005"} -->
+<!-- {"label":"§ 26","id":"LBG40018518","since":"2015-11-01","amended_by":"LGBl. Nr. 85/2016"} -->
 
 **§ 26**
 **Bemessungsgrundlage der Ruhe- und Versorgungsbezüge, der Abfertigung der Witwe und Waise**
@@ -498,7 +498,7 @@ Der Instanzenzug gegen Bescheide des Obmannes des Sanitätsausschusses in Angele
 Verordnungen auf Grund dieses Gesetzes dürfen auch rückwirkend, frühestens jedoch mit 1. Jänner 2014, in Kraft gesetzt werden.
 
 ## § 47
-<!-- {"label":"§ 47","id":"LBG40015918","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 47","id":"LBG40017523","since":"2015-11-01","amended_by":"LGBl. Nr. 53/2015"} -->
 
 **§ 47**
 **Inkrafttreten des Gesetzes und Aufhebung älteren Rechtes**
@@ -506,6 +506,10 @@ Verordnungen auf Grund dieses Gesetzes dürfen auch rückwirkend, frühestens je
 (2) (Verfassungsbestimmung) Mit dem Inkrafttreten dieses Gesetzes wird § 3 Abs. 2 des Gemeindesanitätsgesetzes 1955, LGBl. Nr. 17, aufgehoben.
 (3) Die Änderungen von § 7 Abs. 2, § 9 Abs. 2, § 37 Abs. 1 und § 38 Abs. 2 zweiter, dritter und letzter Satz in der Fassung des Gesetzes LGBl. Nr. 76/2009 treten mit 1. Jänner 2009 in Kraft.
 (4) § 35, § 37 Abs. 3 und § 38 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 79/2013 tritt mit 1. Jänner 2014 in Kraft; gleichzeitig entfallen §§ 34 und 43.
+(5) In der Fassung des Gesetzes LGBl. Nr. 53/2015 treten in Kraft:
+- 1. § 25 Abs. 1 und § 36 mit 1. Jänner 2014,
+- 2. § 26 Abs. 1 Z 1 und 2 mit 1. November 2015,
+- 3. § 49 mit 1. Jänner 2016.
 
 ## § 48
 <!-- {"label":"§ 48","id":"LBG12007434","since":"1996-05-21","amended_by":"LGBl. Nr. 53/1996"} -->
