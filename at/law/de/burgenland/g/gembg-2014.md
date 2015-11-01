@@ -859,105 +859,48 @@ Sind diese Tage keine Arbeitstage, so ist die Sonderzahlung am vorhergehenden Ar
 <!-- {"label":"§ 67","id":"LBG40019169","since":"2015-11-01","amended_by":"LGBl. Nr. 32/2017"} -->
 
 **§ 67**
-**Vorrückungsstichtag**
-(1) Der Vorrückungsstichtag ist dadurch zu ermitteln, dass Zeiten nach dem 30. Juni des Jahres, in dem nach der Aufnahme in die erste Schulstufe neun Schuljahre absolviert worden sind oder worden wären, unter Beachtung der einschränkenden Bestimmungen der Abs. 12 bis 15 dem Tag der Anstellung vorangesetzt werden:
-- 1. die im Abs. 3 angeführten Zeiten zur Gänze,
-- 2. sonstige Zeiten, die
-  - a) die Erfordernisse der Abs. 10 oder 11 erfüllen, zur Gänze,
-  - b) die die Erfordernisse der Abs. 10 oder 11 nicht erfüllen,
-    - aa) bis zu drei Jahren zur Gänze und
-    - bb) bis zu weiteren elf Jahren zur Hälfte.
-(2) Das Ausmaß der gemäß Abs. 1 Z 2 lit. b sublit. aa und Abs. 3 Z 6 vorangesetzten Zeiten und der gemäß Abs. 3 Z 4 lit. d vorangesetzten Lehrzeiten darf insgesamt drei Jahre nicht übersteigen. Wurde jedoch
-- 1. eine Ausbildung gemäß Abs. 3 Z 6 abgeschlossen, die auf Grund der jeweiligen schulrechtlichen Vorschriften mehr als zwölf Schulstufen erforderte, so verlängert sich dieser Zeitraum um ein Jahr für jede über zwölf hinaus gehende Schulstufe;
-- 2. eine Lehre gemäß Abs. 3 Z 4 lit. d abgeschlossen, die auf Grund der jeweiligen Vorschriften eine Lehrzeit von mehr als 36 Monaten erforderte, so verlängert sich dieser Zeitraum um einen Monat für jeden über 36 Monate hinaus gehenden Monat der Lehrzeit.
-(3) Gemäß Abs. 1 Z 1 sind voranzusetzen:
-- 1. die Zeit, die
-  - a) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft oder zu einem inländischen Gemeindeverband oder
-  - b) als Lehrkraft
-    - aa) an einer inländischen öffentlichen Schule, Universität oder Hochschule oder
-    - bb) an der Akademie der bildenden Künste oder
-    - cc) an einer mit Öffentlichkeitsrecht ausgestatteten inländischen privaten Schule, Universität oder Hochschule oder
-    - dd) an einer Pädagogischen Hochschule oder Hochschule für Agrar- und Umweltpädagogik Wien
-zurückgelegt worden ist;
-- 2. die Zeit der Leistung des Präsenz- oder Ausbildungsdienstes nach dem Wehrgesetz 2001 und des Zivildienstes nach dem Zivildienstgesetz 1986 sowie die Zeit der Tätigkeit als Fachkraft der Entwicklungshilfe im Sinne des Entwicklungshelfergesetzes;
-- 3. die Zeit, in der auf Grund des Heeresversorgungsgesetzes ein Anspruch auf eine Beschädigtenrente entsprechend einer Minderung der Erwerbsfähigkeit von mindestens 90% bestanden hat;
-- 4. die Zeit
-  - a) des Unterrichtspraktikums im Sinne des Unterrichtspraktikumsgesetzes oder der Einführung in das praktische Lehramt,
-  - b) der Gerichtspraxis (Rechtspraktikantenzeit),
-  - c) der nach dem Ärztegesetz 1998 zur ärztlichen Berufsausübung vorgeschriebenen praktischen Tätigkeit an einer zugelassenen Ausbildungsstätte,
-  - d) der Eignungsausbildung nach den §§ 2b bis 2d VBG in der bis zum Ablauf des 31. Dezember 2003 geltenden Fassung, des Verwaltungspraktikums gemäß Abschnitt Ia VBG oder nach dem 1a. Abschnitt des Bgld. LVBG 2013 oder in einem Ausbildungsverhältnis zu einer inländischen Gebietskörperschaft als Lehrling,
-  - e) einer Tätigkeit oder Ausbildung bei einer inländischen Gebietskörperschaft, soweit auf sie die arbeitsmarktpolitischen Förderungsmaßnahmen des Arbeitsmarktförderungsgesetzes anzuwenden waren,
-  - f) in einem Dienstverhältnis, das im Rahmen der Rechtsfähigkeit einer inländischen öffentlichen Universität oder inländischen öffentlichen Universität der Künste, der Akademie der Wissenschaften, der Österreichischen Nationalbibliothek oder einer sonstigen wissenschaftlichen Einrichtung gemäß Forschungsorganisationsgesetz oder eines Bundesmuseums oder des Österreichischen Patentamtes eingegangen worden ist;
-- 5. die Zeit einer Verwendung oder Ausbildung, wenn sie für entsprechend eingestufte Beamtinnen und Beamte in der Anlage 1 des LBDG 1997 für die Verwendung der Beamtin oder des Beamten
-  - a) in der Verwendungsgruppe A über das Erfordernis der abgeschlossenen Hochschulbildung hinaus,
-  - b) in der Verwendungsgruppe B über das Erfordernis der erfolgreichen Ablegung der Reife- und Diplomprüfung bzw. Reifeprüfung an einer höheren Schule hinaus
-vorgeschrieben ist;
-- 6. bei Gemeindebediensteten, die in die Entlohnungsgruppen gv1, gv2 oder l2 aufgenommen werden, die Zeit des erfolgreichen Studiums
-  - a) an einer höheren Schule oder
-  - b) - solange die Gemeindebediensteten damals noch keine Reife- und Diplomprüfung bzw. Reifeprüfung erfolgreich abgelegt haben - an einer Akademie für Sozialarbeit
-bis zu dem Zeitpunkt, an dem die Gemeindebediensteten den Abschluss dieser Ausbildung auf Grund der schulrechtlichen Vorschriften frühestens hätten erreichen können; mögliche schulrechtliche Ausnahmegenehmigungen sind nicht zu berücksichtigen. Als Zeitpunkt des möglichen Schulabschlusses ist bei Studien, die mit dem Schuljahr enden, der 30. Juni und bei Studien, die mit dem Kalenderjahr enden, der 31. Dezember anzunehmen;
-- 7. die Zeit eines abgeschlossenen Studiums an einer Akademie oder an einer den Akademien verwandten Lehranstalt, das für die Gemeindebediensteten Aufnahmeerfordernis gewesen ist bis zum Höchstausmaß von insgesamt zwei Jahren, sofern jedoch das Studium lehrplanmäßig länger dauert, bis zum Höchstausmaß des lehrplanmäßig vorgesehenen Studiums;
-- 8. die Zeit eines abgeschlossenen Studiums an einer Universität (wissenschaftlichen Hochschule), Universität der Künste, Kunsthochschule oder einer staatlichen Kunstakademie oder einer Fachhochschule (Bundesgesetz über Fachhochschul-Studiengänge), das für die Gemeindebediensteten in der Entlohnungsgruppe gv1 Aufnahmeerfordernis ist.
-(4) Die Anrechnung eines Studiums gemäß Abs. 3 Z 8 umfasst
-- 1. bei Bakkalaureats- und Magisterstudien, auf die ausschließlich das Universitätsgesetz 2002 oder das FHStG anzuwenden sind, höchstens die Studiendauer, die sich bei Teilung der in den für die betreffenden Bakkalaureats- und Magisterstudien erlassenen Curricula insgesamt vorgesehenen ECTS-Anrechnungspunkte durch 60 ergibt. Sollten Curricula einer inländischen Universität für die Bakkalaureats- und Magisterstudien der entsprechenden Studienrichtung insgesamt eine geringere Anzahl an ECTS-Anrechnungspunkten vorsehen, so sind diese durch 60 zu teilen;
-- 2. bei Diplomstudien gemäß § 54 Abs. 2 des Universitätsgesetzes 2002, die in der Anlage 1 des UniStG für die betreffende Studienrichtung vorgesehene Studiendauer;
-- 3. bei Studien, auf die ausschließlich das UniStG und die auf Grund des UniStG zu beschließenden Studienpläne anzuwenden sind, höchstens die in der Anlage 1 des UniStG für die betreffende Studienrichtung vorgesehene Studiendauer;
-- 4. bei Studien, auf die das Allgemeine Hochschul-Studiengesetz und die nach ihm erlassenen besonderen Studiengesetze anzuwenden sind, und bei Studien, auf die die nach dem Allgemeinen Hochschul-Studiengesetz erlassenen besonderen Studiengesetze auf Grund des § 77 Abs. 2 UniStG anzuwenden sind, höchstens die in den besonderen Studiengesetzen und Studienordnungen für die betreffende Studienrichtung oder den betreffenden Studienzweig vorgesehene Studiendauer;
-- 5. bei Doktoratsstudien, für die die Zulassung aufgrund eines fachlich in Frage kommenden Fachhochschul-Diplomstudienganges oder Fachhochschul-Magisterstudienganges oder eines anderen gleichwertigen Studiums an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung erfolgte, höchstens die Studiendauer, die sich aufgrund der Z 1 bis Z 4 ergeben würde;
-- 6. bei Studien, auf die keine der Z 1 bis Z 5 zutrifft, höchstens das in der Anlage festgesetzte Ausmaß.
-(5) Haben die Gemeindebediensteten nach einem Diplomstudium, auf das das Universitätsgesetz 2002, das UniStG oder das Allgemeine Hochschul-Studiengesetz anzuwenden war, das zugehörige Doktorratsstudium erfolgreich abgeschlossen und
-  - 1. a) war auf dieses Doktoratsstudium weder das Universitätsgesetz 2002, das UniStG noch das Allgemeine Hochschul-Studiengesetz anzuwenden oder
-  - b) wird die Dauer des Doktoratsstudiums in den Studienvorschriften nicht genau festgelegt,
-ist gemäß Abs. 3 Z 8 die tatsächliche Dauer des Doktoratsstudiums bis zum Höchstausmaß von einem Jahr,
-- 2. wird die Dauer des Doktoratsstudiums in den Studienvorschriften genau festgelegt, ist gemäß Abs. 3 Z 8 die tatsächliche Dauer des Doktoratsstudiums bis zu der in den Studienvorschriften festgelegten Dauer
-für die Ermittlung des Vorrückungsstichtags zu berücksichtigen.
-(6) Haben die Gemeindebediensteten nach einem Diplomstudium, auf das weder das Universitätsgesetz 2002, das UniStG noch das Allgemeine Hochschul-Studiengesetz anzuwenden war, das zugehörige Doktoratsstudium erfolgreich abgeschlossen, zählen beide Studien gemeinsam auf das in der Anlage 1 des UniStG vorgesehene Höchstausmaß.
-(7) Das Doktoratsstudium ist gemäß Abs. 3 Z 8 in der nach den Abs. 5 oder 6 maßgebenden Dauer auch dann zu berücksichtigen, wenn die Ernennungserfordernisse für gleichartig eingestufte Landesbeamtinnen und Landesbeamte lediglich den Abschluss des entsprechenden Diplom- oder Magisterstudiums vorschreiben.
-(8) Bei der Berücksichtigung von Studienzeiten nach Abs. 3 Z 7 und 8 gilt als Laufzeit des Sommersemesters die Zeit vom 1. Jänner bis zum 30. Juni, als Laufzeit des Wintersemesters die Zeit vom 1. Juli bis zum 31. Dezember. Hat das Studium mit einem Trimester begonnen, so ist als Beginn des Studiums, wenn das erste Trimester ein Sommer- oder Herbsttrimester war, der 1. Juli, wenn das erste Trimester ein Wintertrimester war, der 1. Jänner des betreffenden Jahres anzusehen.
-(9) Soweit Abs. 3 die Berücksichtigung von Dienstzeiten oder Zeiten als Lehrkraft von der Zurücklegung bei einer inländischen Gebietskörperschaft, einer inländischen Schule oder sonst genannten inländischen Einrichtung abhängig macht, sind diese Zeiten auch dann zur Gänze für den Vorrückungsstichtag zu berücksichtigen, wenn sie
-- 1. bei einer vergleichbaren Einrichtung eines Staates zurückgelegt worden sind, deren oder dessen Rechtsnachfolger nunmehr Mitgliedstaat des Europäischen Wirtschaftsraumes oder der Europäischen Union ist, oder
-- 2. nach dem 31. Dezember 1979 bei einer vergleichbaren Einrichtung des Staates zurückgelegt worden sind, mit dem das Assoziierungsabkommen vom 29.12.1964, 1229/1964, mit der Türkei, geschlossen worden ist, oder
-- 3. bei einer vergleichbaren Einrichtung der Schweiz (Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, BGBl. III Nr. 133/2002) zurückgelegt worden sind,
-- 4. bei einer Einrichtung der Europäischen Union oder bei einer sonstigen zwischenstaatlichen Einrichtung, der Österreich angehört, zurückgelegt worden sind.
-(10) Zeiten gemäß Abs. 1 Z 2, in denen die Gemeindebediensteten eine Tätigkeit ausgeübt oder ein Studium betrieben haben, können im öffentlichen Interesse insoweit zur Gänze berücksichtigt werden, als die Tätigkeit oder das Studium für die erfolgreiche Verwendung der Gemeindebediensteten von besonderer Bedeutung ist. Solche Zeiten können jedoch höchstens in folgendem Ausmaß zur Gänze berücksichtigt werden:
-- 1. in den Entlohnungsgruppen gv1, gv2 oder in gleichwertigen Entlohnungsgruppen fünf Jahre,
-- 2. in den Entlohnungsgruppen gv3, h1 oder in gleichwertigen Entlohnungsgruppen drei Jahre und
-- 3. in allen anderen Entlohnungsgruppen zwei Jahre.
-(11) Zeiten gemäß Abs. 10 sind jedenfalls zur Gänze zu berücksichtigen,
-- 1. soweit sie bereits im unmittelbar vorangegangenen Dienstverhältnis zu einer Gemeinde oder einem Gemeindeverband nach Abs. 10 oder nach einer gleichartigen Bestimmung einer anderen Rechtsvorschrift zur Gänze berücksichtigt worden sind und
-- 2. die Gemeindebediensteten bei Beginn des nunmehrigen Dienstverhältnisses nach wie vor die hiefür maßgebende Verwendung ausüben.
-(12) Zeiträume, in die die nachstehend angeführten Zeiten fallen, sind von einer Voransetzung nach Abs. 1 ausgeschlossen:
-- 1. die Zeit, die nach Abs. 3 Z 1 oder Z 4 lit. e, f oder g oder nach Abs. 9 zu berücksichtigen wäre, wenn die Gemeindebediensteten auf Grund einer solchen Beschäftigung einen Ruhegenuss beziehen, es sei denn, dass der Ruhegenuss nach den hiefür geltenden Bestimmungen wegen des bestehenden vertraglichen Dienstverhältnisses zur Gemeinde zur Gänze ruht oder infolge der Berücksichtigung der Dienstzeit für die Ermittlung des Vorrückungsstichtages ruhen würde,
-- 2. die Dienstzeit in einem öffentlichen Dienstverhältnis, soweit sie nach den Vorschriften, die für dieses Dienstverhältnis gegolten haben, für die Vorrückung in höhere Bezüge nicht wirksam gewesen ist,
-- 3. die Zeit, die im Zustand der Ämterunfähigkeit zurückgelegt worden ist.
+**Besoldungsdienstalter**
+(1) Das Besoldungsdienstalter umfasst die Dauer der im Dienstverhältnis verbrachten für die Vorrückung wirksamen Zeiten zuzüglich der Dauer der anrechenbaren Vordienstzeiten.
+(2) Als Vordienstzeiten auf das Besoldungsdienstalter anzurechnen sind die zurückgelegten Zeiten
+- 1. in einem Dienstverhältnis zu einer Gebietskörperschaft oder zu einem Gemeindeverband eines Mitgliedstaats des Europäischen Wirtschaftsraums, der Türkischen Republik oder der Schweizerischen Eidgenossenschaft;
+- 2. in einem Dienstverhältnis zu einer Einrichtung der Europäischen Union oder zu einer zwischenstaatlichen Einrichtung, der Österreich angehört;
+- 3. in denen die Gemeindebediensteten auf Grund des Heeresversorgungsgesetzes, BGBl. Nr. 27/1964, Anspruch auf eine Beschädigtenrente entsprechend einer Minderung der Erwerbsfähigkeit von mindestens 90% hatte, sowie
+- 4. der Leistung:
+  - a) des Grundwehrdienstes nach § 20 Wehrgesetz 2001 - WG 2001, BGBl. I Nr. 146/2001,
+  - b) des Ausbildungsdienstes nach § 37 Abs. 1 WG 2001,
+  - c) des Zivildienstes nach § 1 Abs. 5 Z 1 Zivildienstgesetz 1986 - ZDG, BGBl. Nr. 679/1986, oder eines anderen Dienstes nach § 12a Abs. 1 oder § 12c Abs. 1 ZDG, aufgrund dessen der Zivildienstpflichtige nicht mehr zur Leistung des ordentlichen Zivildienstes heranzuziehen ist,
+  - d) eines militärischen Pflichtdienstes, eines vergleichbaren militärischen Ausbildungsdienstes oder eines zivilen Ersatzpflichtdienstes in einem Mitgliedstaat des Europäischen Wirtschaftsraumes, in der Türkischen Republik oder in der Schweizerischen Eidgenossenschaft.
+Zeiten der militärischen Dienstleistung nach lit. a, b und d sind bis zur Dauer von insgesamt höchstens sechs Monaten, Zeiten einer zivilen oder sonstigen Ersatzdienstleistung nach lit. c und d bis zur Dauer von insgesamt höchstens neun Monaten anzurechnen.
+(3) Über die in Abs. 2 angeführten Zeiten hinaus sind Zeiten der Ausübung einer einschlägigen Berufstätigkeit oder eines einschlägigen Verwaltungspraktikums bis zum Ausmaß von insgesamt höchstens zehn Jahren als Vordienstzeiten anrechenbar. Eine Berufstätigkeit oder ein Verwaltungspraktikum ist einschlägig, insoweit eine fachliche Erfahrung vermittelt wird, durch die
+- 1. eine fachliche Einarbeitung auf dem neuen Arbeitsplatz überwiegend unterbleiben kann oder
+- 2. ein erheblich höherer Arbeitserfolg durch die vorhandene Routine zu erwarten ist.
+(4) Ausgeschlossen von einer Anrechnung sind die Zeiten
+- 1. die nach Abs. 2 Z 1 und 2 zu berücksichtigen wären, wenn die Gemeindebediensteten aufgrund einer solchen Beschäftigung einen Ruhegenuss beziehen, es sei denn, dass der Ruhegenuss nach den hiefür geltenden Bestimmungen wegen des bestehenden vertraglichen Dienstverhältnisses zur Gemeinde zur Gänze ruht oder infolge der Berücksichtigung der Dienstzeit für die Ermittlung des Besoldungsdienstalters ruhen würde,
+- 2. in einem Dienstverhältnis nach Abs. 2 Z 1 und 2, soweit sie nach den Vorschriften, die für dieses Dienstverhältnis gegolten haben, für die Vorrückung in höhere Bezüge nicht wirksam gewesen sind, oder
+- 3. welche im Zustand der Ämterunfähigkeit zurückgelegt wurden.
 Die Einschränkung der Z 2 gilt nicht für Zeiten, die nur deshalb nicht voll für die Vorrückung in höhere Bezüge wirksam waren, weil sie in einem Beschäftigungsausmaß zurückgelegt wurden, das unter der Hälfte des für eine Vollbeschäftigung vorgeschriebenen Beschäftigungsausmaßes lag. Waren solche Zeiten aus anderen Gründen für die Vorrückung nicht oder nicht voll wirksam (zB wegen eines Karenzurlaubs), ist die Z 2 hingegen anzuwenden.
-(13) Die im Abs. 3 Z 1 und 4 lit. d bis g angeführten Zeiten sind in dem Ausmaß voranzusetzen, in dem sie im Falle einer Überstellung aus der entsprechenden niedrigeren Entlohnungsgruppe in die höhere Entlohnungsgruppe gemäß § 68 für die Vorrückung anrechenbar wären, wenn sie
-- 1. in den Fällen, in denen das gegenwärtige Dienstverhältnis in einer der Entlohnungsgruppen l2a begonnen hat, vor Erfüllung des Erfordernisses der erfolgreichen Absolvierung einer Akademie oder den Akademien verwandten Lehranstalt oder eines Erfordernisses liegen, das dieses Erfordernis ersetzt oder an seine Stelle tritt;
-- 2. in den Fällen, in denen das gegenwärtige Dienstverhältnis in der Entlohnungsgruppen gv1 begonnen hat, vor der Erfüllung des für entsprechend eingestufte Landesbeamtinnen und Landesbeamte vorgeschriebenen Ernennungserfordernisses der abgeschlossenen Hochschulbildung oder der Erfüllung eines Anstellungserfordernisses liegen, das bei entsprechend eingestuften Landesbeamtinnen und Landesbeamten das erstgenannte Ernennungserfordernis ersetzt oder an seine Stelle tritt;
-- 3. in den Fällen der Z 1 und 2 zwar nach der Erfüllung der angeführten Erfordernisse liegen, aber in einer Einstufung zurückgelegt worden sind, die der Entlohnungsgruppe, in der das gegenwärtige Dienstverhältnis begonnen hat, nicht mindestens gleichwertig ist.
-(14) Die gemäß Abs. 1 Z 2 lit. b, Abs. 3 Z 7 und 8 und Abs. 10 und 11 berücksichtigten Zeiträume sind in dem Ausmaß voranzusetzen, in dem sie im Falle einer Überstellung aus der entsprechenden niedrigeren Entlohnungsgruppe in die höhere Entlohnungsgruppe für die Vorrückung anrechenbar wären, wenn auf sie die Voraussetzungen des Abs. 13 Z 1 oder 2 zutreffen.
-(15) Die mehrfache Berücksichtigung ein und desselben Zeitraumes ist - abgesehen von den Fällen des § 6 Abs. 6 des Opferfürsorgegesetzes - unzulässig. Nicht voranzusetzen sind ferner die in Abs. 3 Z 2 und 3 angeführten Zeiten, soweit sie in einen gemäß Abs. 3 Z 7 oder 8 zu berücksichtigenden Zeitraum fallen.
-(16) Der Vorrückungsstichtag ist im Dienstvertrag oder in einem Nachtrag zum Dienstvertrag anzuführen und soll möglichst gleichzeitig mit der Aufnahme der Gemeindebediensteten festgestellt werden.
-(17) Werden Gemeindebedienstete in eine der im Abs. 3 Z 6 angeführten Entlohnungsgruppen überstellt, so ist deren Vorrückungsstichtag mit Wirkung vom Tag der Überstellung insoweit zu verbessern, als sich aus der Anwendung des Abs. 3 Z 5 bis 8 eine Verbesserung für ihre neue Entlohnungsgruppe ergibt. Soweit sie in Betracht kommen, sind hiebei die Abs. 12, 14 und 15 anzuwenden.
-(18) Vollenden Gemeindebedienstete der Entlohnungsgruppe gv1
-- 1. das Studium, das für eine entsprechende Einstufung als Landesbeamtin oder Landesbeamter als Ernennungserfordernis vorgeschrieben ist, oder
-- 2. das Doktoratsstudium zu einem solchen Studium
-erst nach ihrer Einstufung in diese Entlohnungsgruppe, ist ihr Vorrückungsstichtag mit Wirkung vom Tag des Abschlusses des betreffenden Studiums insoweit zu verbessern, als sich aus der Anwendung des Abs. 3 Z 8 oder der Abs. 4 bis 8, 13 oder 14 ein günstigerer Vorrückungsstichtag ergeben hätte, wenn dieses Studium bereits am Beginn des Dienstverhältnisses abgeschlossen gewesen wäre.
+(5) Die Gemeindebediensteten sind bei Dienstantritt von der Gemeinde nachweislich über die Bestimmungen zur Anrechnung von Vordienstzeiten zu belehren. Sie haben sodann alle vor Beginn des Dienstverhältnisses zurückgelegten Vordienstzeiten nach Abs. 2 und 3 mitzuteilen. Die Gemeinde hat aufgrund dieser Mitteilung und bei Vorliegen entsprechender Nachweise die Dauer der anrechenbaren Vordienstzeiten festzustellen, um welche die für die Aufstufung wirksame Dienstzeit bei der Ermittlung der Einstufung zu verlängern ist.
+(6) Teilen die Gemeindebediensteten eine Vordienstzeit nicht innerhalb von drei Monaten nach dem Tag der in Abs. 5 genannten Belehrung mit, ist ein späterer Antrag auf Anrechnung dieser Vordienstzeit unzulässig. Der Nachweis über eine Vordienstzeit ist spätestens bis zum Ablauf eines Jahres nach dem Tag der Belehrung zu erbringen. Wird der Nachweis nicht fristgerecht erbracht, ist die Vordienstzeit nicht anrechenbar.
+(7) Vordienstzeiten sind jedenfalls anzurechnen, wenn sie bereits im unmittelbar vorangegangenen Gemeindedienstverhältnis zur selben Gemeinde angerechnet worden sind. Wurde beim unmittelbar vorangegangenen Gemeindedienstverhältnis das Besoldungsdienstalter infolge einer Überleitung nach den Bestimmungen des § 157a pauschal bemessen, so unterbleibt eine Ermittlung und die Einstufung hat auf Grundlage des bisherigen pauschal bemessenen Besoldungsdienstalters zu erfolgen.
+(8) Die mehrfache Anrechnung ein und desselben Zeitraumes ist nicht zulässig.
 
 ## § 68
 <!-- {"label":"§ 68","id":"LBG40019170","since":"2015-11-01","amended_by":"LGBl. Nr. 32/2017"} -->
 
 **§ 68**
-**Überstellung**
-(1) Überstellung ist die Einreihung von Gemeindebediensteten in eine andere Entlohnungsgruppe.
-(2) Für die Ermittlung des in der neuen Entlohnungsgruppe gebührenden Monatsentgelts werden die Entlohnungsgruppen wie folgt zusammengefasst:
-- 1. Entlohnungsgruppen gv2, gv3, gv4, gv5, gh1 bis gh5;
-- 2. Entlohnungsgruppe gv1.
-(3) Werden Gemeindebedienstete aus einer Entlohnungsgruppe in eine gleichwertige oder höhere Entlohnungsgruppe derselben Ziffer des Abs. 2 überstellt, so ändern sich deren Entlohnungsstufen und Vorrückungstermine nicht.
-(4) Werden Gemeindebedienstete aus einer Entlohnungsgruppe in eine höhere Entlohnungsgruppe einer anderen Ziffer des Abs. 2 überstellt, so gebühren ihnen diejenige Entlohnungsstufe und derjenige Vorrückungstermin, die sich ergeben würden, wenn sie die Zeiten, die für die Vorrückung in ihrer bisherigen Entlohnungsgruppe maßgebend waren, in einem um sechs Jahre übersteigenden Ausmaß in der neuen Entlohnungsgruppe zurückgelegt hätten; für Gemeindebedienstete mit abgeschlossener Hochschulbildung gemäß Anlage 1 Z 1.1 LBDG 1997 beträgt dieses Ausmaß vier Jahre.
-(5) Erfüllen Gemeindebediensteten das im Abs. 4 angeführte Erfordernis der abgeschlossenen Hochschulbildung gemäß Anlage 1 Z 1.1 LBDG 1997 erst nach der Überstellung in die Entlohnungsgruppe a, sind ihre Entlohnungsstufe und ihr Vorrückungstermin mit Wirkung vom Tag des Erfüllung dieses Erfordernisses entsprechend dem Abs. 4 neu festzusetzen.
-(6) Werden Gemeindebedienstete in eine niedrigere Entlohnungsgruppe überstellt, so gebühren ihnen die Entlohnungsstufe und Vorrückungstermin, die sich ergeben hätten, wenn sie die Zeit, die für die Vorrückung in der bisherigen Entlohnungsgruppe maßgebend war, als Gemeindebedienstete der niedrigeren Entlohnungsgruppe zurückgelegt hätten.
-(7) Sind Gemeindebedienstete in eine höhere Entlohnungsgruppe überstellt worden und werden sie nachher in eine niedrigere Entlohnungsgruppe überstellt, so sind sie so zu behandeln, als ob sie bis zur Überstellung in die niedrigere Entlohnungsgruppe in der Entlohnungsgruppe geblieben wären, aus der sie in die höhere Entlohnungsgruppe überstellt worden sind.
+**Überstellung und Vorbildungsausgleich**
+(1) Überstellung ist die Einreihung von Gemeindebediensteten in eine andere Entlohnungsgruppe. Das Besoldungsdienstalter der Gemeindebediensteten ändert sich anlässlich einer Überstellung nicht. Bei der Überstellung in die Entlohnungsgruppe gv1 sowie bei der erstmaligen Einreihung in diese Entlohnungsgruppe ist jedoch nach Maßgabe der folgenden Bestimmungen ein Vorbildungsausgleich beim Besoldungsdienstalter in Abzug zu bringen, wenn die Gemeindebediensteten die Studien, die zur Erfüllung der mit einem solchen Arbeitsplatz verbundenen Aufgaben üblicherweise benötigt werden, nicht vor Beginn des Dienstverhältnisses abgeschlossen haben.
+(2) Anlässlich einer weiteren Überstellung ist derselbe Vorbildungsausgleich nicht mehrfach beim Besoldungsdienstalter in Abzug zu bringen.
+(3) Schließen die Gemeindebediensteten das Studium gemäß Z 1.1. oder Z 1.1a. der Anlage 1 zum LBDG 1997 nach dem Zeitpunkt des erstmaligen Eintritts in ein Gemeindedienstverhältnis zur selben Gemeinde ab und
+- 1. werden sie anschließend von einer anderen Entlohnungsgruppe in die Entlohnungsgruppe gv1 überstellt oder
+- 2. befinden sie sich im Zeitpunkt des Abschlusses bereits in der Entlohnungsgruppe gv1,
+erfolgt ein Vorbildungsausgleich im Ausmaß von fünf Jahren. Schließen Gemeindebedienstete gemäß Z 2, die bereits das Studium gemäß Z 1.1a. der Anlage 1 zum LBDG 1997 abgeschlossen haben, das Master-Studium gemäß Z 1.1. der Anlage 1 zum LBDG 1997 ab, so beträgt der Vorbildungsausgleich ein Jahr, wenn das Bachelor-Studium zumindest 240 ECTS-Anrechnungspunkte umfasst, ansonsten zwei Jahre. In all diesen Fällen ist das Ausmaß des Vorbildungsausgleichs mit dem Besoldungsdienstalter im Zeitpunkt des Studienabschlusses begrenzt.
+(4) Solange die Gemeindebediensteten der Entlohnungsgruppe gv1 keine Hochschulbildung gemäß Z 1.1. oder Z 1.1a. der Anlage 1 zum LBDG 1997 aufweisen, ist bei ihrem Besoldungsdienstalter ein Vorbildungsausgleich im Ausmaß von drei Jahren in Abzug zu bringen. Darüber hinaus ist, solange die Gemeindebediensteten keine Hochschulbildung oder eine Hochschulbildung ausschließlich gemäß Z 1.1a. der Anlage 1 zum LBDG 1997 aufweisen, ein Vorbildungsausgleich im Ausmaß von
+- 1. einem Jahr, wenn das abgeschlossene Bachelor-Studium zumindest 240 ECTS-Anrechnungspunkte umfasst, oder
+- 2. von zwei Jahren in den übrigen Fällen
+beim Besoldungsdienstalter in Abzug zu bringen.
+(5) Werden die Gemeindebediensteten in eine niedrigere Entlohnungsgruppe überstellt, so ändern sich ihr Besoldungsdienstalter und ihr Vorrückungstermin nur insoweit, als die Voraussetzungen für einen Vorbildungsausgleich nach Abs. 4 nach der Überstellung nicht mehr gegeben sind oder eine Verbesserung nach Abs. 6 zu erfolgen hat.
+(6) Wurde bei Gemeindebediensteten nach Abs. 3 ein Vorbildungsausgleich in Abzug gebracht und werden sie später in eine niedrigere Entlohnungsgruppe überstellt, ist ihr Besoldungsdienstalter um die zuvor nach Abs. 3 in Abzug gebrachten Zeiten zu verbessern.
 
 ## § 69
 <!-- {"label":"§ 69","id":"LBG40016428","since":"2015-01-01"} -->
@@ -1213,21 +1156,16 @@ Nach Maßgabe der vorhandenen Mittel können Gemeindebediensteten für besondere
 
 **§ 89**
 **Jubiläumszuwendung**
-(1) Gemeindebediensteten kann aus Anlass der Vollendung einer Dienstzeit von 25 und 40 Jahren für treue Dienste eine Jubiläumszuwendung gewährt werden. Die Jubiläumszuwendung beträgt bei einer Dienstzeit von 25 Jahren 200% und bei einer Dienstzeit von 40 Jahren 400% des Monatsentgelts, das der besoldungsrechtlichen Stellung der Gemeindebediensteten in dem Monat entspricht, in den das Dienstjubiläum fällt, einschließlich der Kinderzulage.
-(2) Zur Dienstzeit im Sinne des Abs. 1 zählen:
-- 1. die im bestehenden Dienstverhältnis zurückgelegte Zeit, soweit sie für die Vorrückung wirksam ist,
-- 2. die im § 67 Abs. 3 angeführten Zeiten, soweit sie für die Ermittlung des Vorrückungsstichtags berücksichtigt wurden,
-- 3. die im Ausbildungs- oder Dienstverhältnis zu einer inländischen Gebietskörperschaft, einem inländischen Gemeindeverband oder einer gemäß § 67 Abs. 9 diesen Einrichtungen gleichzuhaltenden Einrichtung zurückgelegten Zeiten, die für die Vorrückung bloß deshalb nicht wirksam sind, weil sie vor der Vollendung des 18. Lebensjahres liegen oder durch die Anwendung der Überstellungsbestimmungen für die Vorrückung unwirksam geworden sind;
-- 4. die in einem Unternehmen zurückgelegte Zeit, wenn das Unternehmen von der Gemeinde übernommen worden und die Gemeinde gegenüber den Bediensteten in die Rechte der Dienstgeberin oder des Dienstgebers eingetreten ist.
-(3) Die in einem Dienstverhältnis zu einer anderen inländischen Gebietskörperschaft als der Gemeinde oder bei einer den angeführten Einrichtungen vergleichbaren Einrichtung nach § 67 Abs. 9 zurückgelegten Zeiten zählen jedoch nicht zur Dienstzeit im Sinne des Abs. 1, wenn sie bei dieser Gebietskörperschaft oder dieser vergleichbaren Einrichtung einen Anspruch auf eine vergleichbare Jubiläumszuwendung bewirkt haben oder für einen künftigen derartigen Anspruch zählen.
-(4) Die Jubiläumszuwendung im Ausmaß von 400% des Monatsentgelts und der Kinderzulage kann auch gewährt werden, wenn
-- 1. Gemeindebedienstete durch Tod aus dem Dienstverhältnis ausscheiden oder
-- 2. das Dienstverhältnis endet und zum Zeitpunkt des Endens des Dienstverhältnisses die Anspruchsvoraussetzungen auf eine Pensionsleistung nach § 253 oder § 253b in der am 31. Dezember 2003 geltenden Fassung in Verbindung mit § 607 Abs. 10 ASVG erfüllt sind
-und die Gemeindebediensteten beim Ausscheiden aus dem Dienstverhältnis eine Dienstzeit von mindestens 35 Jahren aufweisen.
-In diesen Fällen ist der Jubiläumszuwendung das Monatsentgelt, das der besoldungsrechtlichen Stellung im Zeitpunkt des Endens des Dienstverhältnisses entspricht, einschließlich der Kinderzulage zugrunde zu legen.
-(5) Haben Gemeindebedienstete die Voraussetzung für die Gewährung einer Jubiläumszuwendung erfüllt und konnte diese infolge ihres Todesfalls nicht ausgezahlt werden, so kann die Jubiläumszuwendung deren versorgungsberechtigten Hinterbliebenen zur ungeteilten Hand ausgezahlt werden.
-(6) Die Jubiläumszuwendung ist im Monat Jänner oder Juli auszuzahlen, der dem Monat der Vollendung des betreffenden Dienstjubiläums als nächster folgt. Scheiden jedoch Gemeindebedienstete aus dem Dienstverhältnis aus, wird ein allfälliger Anspruch auf Jubiläumszuwendung spätestens mit dem Ausscheiden der Gemeindebediensteten aus dem Dienstverhältnis fällig.
-(7) Die Jubiläumszuwendung für teilbeschäftigte Gemeindebedienstete ist jedoch nach jenem Teil des ihrer Einstufung entsprechenden Monatsentgelts zu bemessen, der ihrem durchschnittlichen Beschäftigungsausmaß in ihrem bisherigen Dienstverhältnis entspricht.
+(1) Gemeindebediensteten kann aus Anlass der Vollendung eines Besoldungsdienstalters von 25 Jahren sowie von 40 Jahren für treue Dienste eine Jubiläumszuwendung gewährt werden.
+(2) Die Jubiläumszuwendung beträgt bei einem Besoldungsdienstalter von 25 Jahren das Doppelte, bei 40 Jahren das Vierfache des Monatsentgelts, das der besoldungsrechtlichen Stellung im Monat des Dienstjubiläums entspricht, einschließlich der Kinderzulage.
+(3) Die Jubiläumszuwendung im Ausmaß des vierfachen Monatsentgelts einschließlich Kinderzulage kann bereits ab einem Besoldungsdienstalter von 35 Jahren gewährt werden, wenn
+- 1. die Gemeindebediensteten durch Tod aus dem Dienstverhältnis ausscheiden oder
+- 2. das Dienstverhältnis endet und zum Zeitpunkt des Endens des Dienstverhältnisses die Anspruchsvoraussetzungen auf eine Pensionsleistung nach § 253 oder § 253b in der am 31. Dezember 2003 geltenden Fassung in Verbindung mit § 607 Abs. 10 ASVG erfüllt sind.
+In diesen Fällen ist der Jubiläumszuwendung das Monatsentgelt, welches der vollen besoldungsrechtlichen Stellung im Zeitpunkt des Ausscheidens aus dem Dienstverhältnis entspricht, einschließlich der Kinderzulage zugrunde zu legen.
+(4) Haben die Gemeindebediensteten die Voraussetzung für die Gewährung einer Jubiläumszuwendung erfüllt und sind sie gestorben, ehe die Jubiläumszuwendung ausgezahlt worden ist, so kann die Jubiläumszuwendung ihren versorgungsberechtigten Hinterbliebenen zur ungeteilten Hand ausgezahlt werden.
+(5) Die Jubiläumszuwendung ist im Monat Jänner oder Juli auszuzahlen, der dem Monat der Vollendung des betreffenden Dienstjubiläums als nächster folgt. Scheiden jedoch Gemeindebedienstete aus dem Dienstverhältnis aus, wird ein allfälliger Anspruch auf Jubiläumszuwendung spätestens mit dem Ausscheiden aus dem Dienstverhältnis fällig.
+(6) Die Jubiläumszuwendung für teilbeschäftigte Gemeindebedienstete ist jedoch nach jenem Teil des ihrer Einstufung entsprechenden Monatsentgelts zu bemessen, der ihrem durchschnittlichen Beschäftigungsausmaß in ihrem bisherigen Dienstverhältnis entspricht.
+(7) Das Besoldungsdienstalter im Sinne des Abs. 1 bis 3 ist um die Zeit eines allfälligen Vorbildungsausgleichs zu verbessern.
 
 ## § 90
 <!-- {"label":"§ 90","id":"LBG40016449","since":"2015-01-01"} -->
@@ -1254,8 +1192,8 @@ Gemeindebedienstete haben in jedem Kalenderjahr Anspruch auf Erholungsurlaub.
 **§ 92**
 **Ausmaß des Erholungsurlaubs**
 (1) Das Urlaubsausmaß beträgt in jedem Kalenderjahr
-- 1. 28 Arbeitstage bei einem Dienstalter von weniger als 28 Jahren,
-- 2. 33 Arbeitstage bei einem Dienstalter von 28 Jahren.
+- 1. 28 Arbeitstage bei einem Dienstalter von weniger als 25 Jahren,
+- 2. 33 Arbeitstage bei einem Dienstalter von 25 Jahren.
 (2) In dem Kalenderjahr, in dem das Dienstverhältnis der Gemeindebediensteten begründet wurde, beträgt das Urlaubsausmaß für jeden begonnenen Monat des Dienstverhältnisses ein Zwölftel des jährlichen Ausmaßes. Hat das Dienstverhältnis in diesem Kalenderjahr ununterbrochen sechs Monate gedauert, so gebührt der volle Erholungsurlaub.
 (3) Fallen in ein Kalenderjahr Zeiten
 - 1. eines Karenzurlaubs, einer Außerdienststellung gemäß § 102, einer Dienstfreistellung gemäß § 114 oder § 116 Abs. 1,
@@ -1264,7 +1202,7 @@ Gemeindebedienstete haben in jedem Kalenderjahr Anspruch auf Erholungsurlaub.
 so gebührt ein Erholungsurlaub, soweit er noch nicht verbraucht worden ist, in dem Ausmaß, das dem um die Dauer dieser Zeiten verkürzten Kalenderjahr entspricht. In den Fällen der Z 1 tritt die Aliquotierung bereits ab dem Zeitpunkt der jeweiligen Verfügung und im Fall der Z 2 ab Antritt ein.
 (4) Ergeben sich bei der Ermittlung des Urlaubsausmaßes Teile von Tagen, so sind sie auf ganze Tage aufzurunden.
 (5) Stichtag für die Ermittlung des Urlaubsausmaßes ist jeweils der 1. Juli. Das für das höhere Urlaubsausmaß maßgebende Dienstalter gilt auch dann als am 1. Juli erreicht, wenn es vor Ablauf des dem Stichtag folgenden 30. September vollendet wird.
-(6) Unter Dienstalter im Sinne der Abs. 1 bis 5 ist die Zeit zu verstehen, die für die Vorrückung in höhere Bezüge maßgebend ist; zum Dienstalter zählt für die Ermittlung des Urlaubsausmaßes auch eine vor dem 18. Lebensjahr in einem Dienstverhältnis zu einer Gebietskörperschaft (oder einem Gemeindeverband) zurückgelegte Zeit. Zeiten, die den Gemeindebediensteten wegen der Überstellung in eine höhere Entlohnungsgruppe nicht angerechnet wurden, sind für den Urlaub in dem Ausmaß anzurechnen, in dem sie in einer niedrigeren Entlohnungsgruppe anrechenbar wären. Den Gemeindebediensteten, die ein abgeschlossenes Hochschulstudium aufweisen und einer Entlohnungsgruppe angehören, für die die volle Hochschulbildung vorgeschrieben ist, ist die Zeit dieses Studiums für die Bemessung des Urlaubsausmaßes bis zu einem Höchstausmaß von fünf Jahren anzurechnen. Der für das Studium angerechnete Zeitraum vermindert sich insoweit, als den Gemeindebediensteten die Zeit des Studiums bei der Feststellung des Dienstalters bereits berücksichtigt wurde.
+(6) Unter Dienstalter im Sinne der Abs. 1 und 5 ist das um die Zeit eines allfälligen Vorbildungsausgleich verbesserte Besoldungsdienstalter zu verstehen.
 (7) Ist dem Dienstverhältnis ein Dienst-, Ausbildungs- oder Lehrverhältnis zum Land, zu einer Gemeinde oder zu einem Gemeindeverband unmittelbar vorangegangen, ist bei der Anwendung des Abs. 2 so vorzugehen, als ob das Dienstverhältnis mit dem ersten Tag des früheren Dienst-, Ausbildungs- oder Lehrverhältnisses begonnen hätte. Der im vorangegangenen Dienst-, Ausbildungs- oder Lehrverhältnis zum Land, zu einer Gemeinde oder zu einem Gemeindeverband verbrauchte Erholungsurlaub oder vergleichbare Freistellungsanspruch ist vom gesamten Urlaubsanspruch abzuziehen.
 
 ## § 93
@@ -2149,6 +2087,45 @@ sinngemäß anzuwenden.
 **§ 157**
 **Gemeindeverbände nach dem Gemeindebedienstetengesetz 1971**
 In Gemeindeverbänden nach dem Gemeindebedienstetengesetz 1971 tritt an die Stelle der Verbandsobfrau oder des Verbandsobmannes die Obfrau oder der Obmann des Gemeindeverbandsausschusses und an die Stelle der Verbandsversammlung der Gemeindeverbandsausschuss (§ 135 Abs. 1).
+
+## § 157a
+<!-- {"label":"§ 157a","id":"LBG40019185","since":"2015-11-01","amended_by":"LGBl. Nr. 32/2017"} -->
+
+**§ 157a**
+**Besoldungsreform 2015 - Überleitung bestehender Dienstverhältnisse**
+(1) Alle Gemeindebediensteten, die sich am 31. Oktober 2015 in einem Dienstverhältnis zur Gemeinde befinden, werden nach Maßgabe der folgenden Bestimmungen alleine auf Grundlage ihrer bisherigen Monatsentgelte in das durch dieses Gesetz neu geschaffene Besoldungssystem übergeleitet. Die Gemeindebediensteten werden zunächst aufgrund ihres bisherigen Monatsentgelts in eine Entlohnungsstufe des neuen Besoldungssystems eingereiht, in welcher das bisherige Monatsentgelt gewahrt wird. Nach spätestens vier Jahren bzw. bei bestimmten Entlohnungsgruppen zwei Jahren rücken sie in die nächsthöhere Entlohnungsstufe des neuen Besoldungssystems vor (Überleitungsstufe), in der zur Wahrung ihrer bisherigen Erwerbsaussichten der Zeitpunkt der nächsten Vorrückung einmalig vorgezogen wird. Ab dieser einmalig vorgezogenen Vorrückung befinden sich die übergeleiteten Gemeindebediensteten in der Zielstufe des neuen Besoldungssystems, ab der sie regulär vorrücken. Ausgehend von der Zielstufe rücken die übergeleiteten Gemeindebediensteten ebenso wie alle neu eintretenden Gemeindebediensteten ausschließlich aufgrund ihrer wachsenden Erfahrung in höhere Entlohnungsstufen vor.
+(2) Soweit in den §§ 157a bis 157c auf das Monatsentgelt Bezug genommen wird, ist darunter das Monatsentgelt gemäß § 55 Abs. 1 ohne allfällige Zulagen zu verstehen.
+(2a) Als Überleitungsbetrag wird der Entgeltansatz für jene Entlohnungsstufe herangezogen, die für die ausbezahlten Bezüge für den Überleitungsmonat tatsächlich maßgebend war (Einstufung laut Bezugszettel). Eine Beurteilung der Gebührlichkeit der Bezüge hat dabei sowohl dem Grunde als auch der Höhe nach zu unterbleiben. Eine nachträgliche Berichtigung der ausbezahlten Bezüge ist nur insoweit bei der Bemessung des Überleitungsbetrags zu berücksichtigen, als
+- 1. dadurch Fehler tatsächlicher Natur berichtigt werden, welche bei der Eingabe in ein automatisches Datenverarbeitungssystem unterlaufen sind, und
+- 2. die fehlerhafte Eingabe offenkundig von der beabsichtigten Eingabe abweicht, wie sie durch im Zeitpunkt der Eingabe bereits bestehende Urkunden belegt ist.
+(2b) Wenn die tatsächliche Einstufung laut Bezugszettel betragsmäßig geringer ist als die gesetzlich geschützte Einstufung, so wird, wenn nicht wegen Vorliegens einer bloß vorläufigen Einstufung nach § 157b Abs. 3 vorzugehen ist, auf Antrag der Gemeindebediensteten die gesetzlich geschützte Einstufung für die Bemessung des Überleitungsbetrags herangezogen. Die gesetzlich geschützte Einstufung ist jene Entlohnungsstufe, die sich nach Maßgabe des Stichtags ergibt. Der Stichtag ist jener Tag, der sich bei Voranstellung folgender Zeiten vor den ersten Tag des Überleitungsmonats ergibt.
+Voranzustellen sind:
+- 1. die bis zum Zeitpunkt des Beginns des Überleitungsmonats als Vordienstzeiten rechtskräftig angerechneten Zeiten, soweit sie nach Vollendung des 18. Lebensjahres zurückgelegt wurden und soweit sie für die Vorrückung wirksam geworden sind, sowie
+- 2. die seit dem Tag der Anstellung zurückgelegten Zeiten, soweit sie für die Vorrückung wirksam geworden sind.
+Die Voranstellung weiterer Zeiten ist ausgeschlossen. Für jeweils zwei seit dem Stichtag vergangene Jahre gilt die jeweils nächsthöhere Entlohnungsstufe als gesetzlich geschützte Einstufung. Eine Entlohnungsstufe gilt mit dem auf die Vollendung des zweijährigen Zeitraumes folgenden 1. Jänner oder 1. Juli als erreicht, sofern nicht an diesem Tag die Vorrückung aufgeschoben oder gehemmt war. Die zweijährige Frist gilt auch dann als am jeweiligen 1. Jänner beziehungsweise 1. Juli vollstreckt, wenn sie vor dem Ablauf des jeweils folgenden 31. März beziehungsweise 30. September endet.
+(2c) Mit Abs. 2a und 2b werden die Art. 2 und 6 der Richtlinie 2000/78/EG zur Festlegung eines allgemeinen Rahmens für Verwirklichung der Gleichbehandlung in Beschäftigung und Beruf, ABl. Nr. L 303 vom 02.12.2000 S. 16, für den Bereich des Dienstrechts der Gemeindebediensteten so durch Bestimmungen im österreichischen Recht umgesetzt, wie sie durch den Europäischen Gerichtshof in seinem Urteil vom 19. Juni 2014, C-501/12 bis C-506/12, C-540/12 und C-541/12, ausgelegt wurden. Demzufolge werden die Modalitäten der Überleitung von Gemeindebediensteten, die vor dem Inkrafttreten der Besoldungsreform 2015 in das neue Besoldungssystem festgelegt und vorgesehen, dass zum einen die Entlohnungsstufe, der sie nunmehr zugeordnet werden, allein auf der Grundlage des unter dem alten Besoldungssystem erworbenen Monatsentgelts ermittelt wird, obgleich dieses alte System auf einer Diskriminierung wegen des Alters der Gemeindebediensteten beruhte, und dass sich zum anderen die weitere Vorrückung in eine höhere Entlohnungsstufe nunmehr allein nach der seit dem Inkrafttreten der Besoldungsreform 2015 erworbenen Berufserfahrung bemisst.
+(3) Die Überleitung der Gemeindebediensteten in das neue Besoldungssystem erfolgt durch eine pauschale Festsetzung ihres Besoldungsdienstalters. Für die pauschale Festsetzung ist der Überleitungsbetrag maßgeblich. Der Überleitungsbetrag ist das volle Monatsentgelt, welches bei der Bemessung des Monatsentgelts (§ 55 Abs. 2) der Gemeindebediensteten für den Oktober 2015 (Überleitungsmonat) zugrunde gelegt wurde. Haben die Gemeindebediensteten für den Oktober 2015 kein Monatsentgelt erhalten oder wurden sie während des Monats in eine andere Entlohnungsgruppe überstellt, ist als Überleitungsmonat jener vor Oktober 2015 gelegene Monat heranzuziehen, in welchem die Gemeindebediensteten zuletzt ein Monatsentgelt einer einzigen Entlohnungsgruppe erhalten haben. Der Überleitungsbetrag erhöht sich dabei entsprechend dem Ausmaß der erfolgten Anpassungen der für die Gemeindebediensteten maßgebenden Entgeltansätze durch Gesetz oder Verordnung zwischen dem Überleitungsmonat und Oktober 2015.
+(4) Das Besoldungsdienstalter der übergeleiteten Gemeindebediensteten wird mit jenem Zeitraum festgesetzt, der für die Vorrückung von der ersten Entlohnungsstufe (Beginn des 1. Tags) in jene Entlohnungsstufe derselben Entlohnungsgruppe erforderlich ist, für die in der am 1. November 2015 geltenden Fassung das betraglich zum Überleitungsbetrag nächstniedrigere Monatsentgelt angeführt ist. Gleicht der Überleitungsbetrag dem niedrigsten für eine Entlohnungsstufe in derselben Entlohnungsgruppe angeführten Betrag, so ist diese Entlohnungsstufe maßgeblich.
+(5) Das nach Abs. 3 festgesetzte Besoldungsdienstalter wird um den Zeitraum verlängert, der zwischen dem Zeitpunkt der letzten Vorrückung und dem Ablauf des Überleitungsmonats vergangen ist, sofern er für die Vorrückung wirksam ist.
+(6) Das nach den Abs. 4 und 5 festgesetzte Besoldungsdienstalter gilt als das Besoldungsdienstalter der Gemeindebediensteten zum Zeitpunkt des Ablaufs des Überleitungsmonats. Die sich aus diesem Besoldungsdienstalter ergebende besoldungsrechtliche Stellung ist der Bemessung des Monatsentgelts ab 1. November 2015 zugrunde zu legen, wobei ein allfälliger Vorbildungsausgleich als bereits in Abzug gebracht gilt. Sonstige besoldungsrechtliche Maßnahmen, die mit Beginn des Monats wirksam werden, bleiben davon unberührt. Wenn als Überleitungsmonat ein vor dem Oktober 2015 liegender Monat herangezogen wurde, sind die Zeiten vom Ablauf des Überleitungsmonats bis zum Ablauf des Oktober 2015 nach Maßgabe des § 9 für das Anwachsen des Besoldungsdienstalters zu berücksichtigen. Wenn das neue Monatsentgelt der Gemeindebediensteten geringer ist als der Überleitungsbetrag, erhalten sie bis zur Vorrückung in eine den Überleitungsbetrag übersteigende Entlohnungsstufe eine Wahrungszulage im Ausmaß des Differenzbetrags als Ergänzungszulage nach § 55 Abs. 2. In der Ausbildungsphase (§ 60 Abs. 1) sind für die Ermittlung der Wahrungszulage das neue Monatsentgelt und der Überleitungsbetrag um jeweils 5% zu kürzen.
+(6a) Das nach den Abs. 4 bis 6 festgesetzte Besoldungsdienstalter ist auch der Bemessung der Bezüge für Zeiten vor dem 1. November 2015 zugrunde zu legen. Eine Neubemessung der gebührenden Bezüge und Nebengebühren durch die Gemeinde hat gemäß Abs. 6 für Zeiten vor dem 1. November 2015 ausschließlich auf Antrag der Gemeindebediensteten zu erfolgen. Alle vor dem Inkrafttreten der Besoldungsreform 2015 (1. November 2015) geltenden Bestimmungen über die Beträge für Bezüge und Vergütungen und die weiteren besoldungsrechtlichen Bestimmungen sind dabei in der jeweils geltenden Fassung unverändert anzuwenden, soweit ihre Anwendung nicht durch das Gesetz LGBl. Nr. 48/2015 ausgeschlossen wurde. § 66 ist daher ausschließlich in der Fassung des Gesetzes LGBl. Nr. 48/2015 anzuwenden, für die Einstufung und Vorrückung ist somit auch für Zeiten vor dem 1. November 2015 ausschließlich das nach den Abs. 4 bis 6 festgesetzte Besoldungsdienstalter maßgebend.
+(6b) Bei der Neubemessung von Bezügen und Nebengebühren für Zeiten vor dem 1. November 2015 ist das nach den Abs. 4 bis 6 festgesetzte Besoldungsdienstalter jeweils entsprechend um die Dauer der vor dem 1. November 2015 liegenden für die Vorrückung wirksam gewordenen Zeiten zu vermindern. Zusätzlich ist zur Wahrung der bereits empfangenen Bezüge und Nebengebühren von einem nach Maßgabe der folgenden Bestimmungen verbesserten Besoldungsdienstalter auszugehen:
+- 1. um vier Jahre verbessert in den Entlohnungsgruppen gv1 bis gv5 und gh1 bis gh5,
+- 2. um zwei Jahre verbessert in den Entlohnungsgruppen l2b1 und l3.
+Diese Verbesserung des Besoldungsdienstalters ist ausschließlich für die besoldungsrechtliche Stellung vor dem 1. November 2015 maßgebend und hat keine Auswirkungen auf die bereits erfolgte Überleitung und die ab dem 1. November 2015 gebührenden Bezüge.
+- (7) Zur Wahrung der Erwerbsaussichten der übergeleiteten Gemeindebediensteten erhöht sich ihr Besoldungsdienstalter mit der Vorrückung in die nächste Entlohnungsstufe (Überleitungsstufe)
+- 1. in der Entlohnungsgruppe gv1 um ein Jahr und sechs Monate,
+- 2. in der Entlohnungsgruppe gv2 um zwei Jahre und sechs Monate,
+- 3. in den Entlohnungsgruppen gv3 bis gv5 und gh1 bis gh5 um drei Jahre,
+- 4. in der Entlohnungsgruppe l2b1 um sechs Monate und
+- 5. in der Entlohnungsgruppe l3 um ein Jahr.
+(8) Zur Wahrung der erwarteten nächsten Vorrückung gebührt den Gemeindebediensteten ab der Vorrückung in die Überleitungsstufe eine Wahrungszulage als Ergänzungszulage nach § 55 Abs. 2 im Ausmaß von monatlich
+- 1. in der Entlohnungsgruppe gv1 drei Fünftel,
+- 2. in der Entlohnungsgruppe gv2 fünf Drittel,
+- 3. in den Entlohnungsgruppen nach Abs. 7 Z 3 dem Dreifachen,
+- 4. in der Entlohnungsgruppe l2b1 einem Drittel sowie
+- 5. in der Entlohnungsgruppe l3 dem Einfachen
+des Differenzbetrags vom Überleitungsbetrag auf das Monatsentgelt der Überleitungsstufe bis zur Vorrückung in die Zielstufe. In der Ausbildungsphase (§ 60 Abs. 1) sind für die Ermittlung der Wahrungszulage der Überleitungsbetrag und das Monatsentgelt der Überleitungsstufe um jeweils 5% zu kürzen.
 
 ## § 157b
 <!-- {"label":"§ 157b","id":"LBG40017461","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
