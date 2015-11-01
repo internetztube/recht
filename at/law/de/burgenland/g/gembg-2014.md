@@ -709,22 +709,21 @@ der Verwendungsgruppe P5 die Entlohnungsgruppe gh5.
 
 **§ 57**
 **Monatsentgelt des Entlohnungsschemas I**
-(1) Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungsschemas I beträgt:
+Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungsschemas I beträgt:
 | in der Entlohnungs- stufe | in der Entlohnungsgruppe |
 | gv1 | gv2 | gv3 | gv4 | gv5 |
-| 1 | 3.126,20 | 2.410,40 | 1.975,20 | 1.847,60 | 1.785,50 |
-| 2 | 3.291,10 | 2.520,00 | 2.028,00 | 1.879,60 | 1.811,40 |
-| 3 | 3.456,20 | 2.629,60 | 2.081,00 | 1.911,60 | 1.837,30 |
-| 4 | 3.621,20 | 2.739,20 | 2.133,90 | 1.943,60 | 1.863,20 |
-| 5 | 3.786,10 | 2.848,80 | 2.186,80 | 1.975,60 | 1.889,10 |
-| 6 | 3.951,20 | 2.958,50 | 2.239,90 | 2.007,60 | 1.915,00 |
-| 7 | 4.116,20 | 3.068,10 | 2.292,80 | 2.039,60 | 1.940,90 |
-| 8 | 4.281,30 | 3.177,60 | 2.345,70 | 2.071,50 | 1.966,80 |
-| 9 | 4.446,20 | 3.287,20 | 2.398,60 | 2.103,60 | 1.992,70 |
-| 10 | 4.611,20 | 3.396,80 | 2.451,50 | 2.135,50 | 2.018,60 |
-| 11 | 4.776,30 | 3.506,40 | 2.504,50 | 2.167,50 | 2.044,50 |
+| 1 | 3.229,30 | 2.451,50 | 1.988,40 | 1.855,60 | 1.792,00 |
+| 2 | 3.394,30 | 2.561,10 | 2.041,30 | 1.887,60 | 1.817,90 |
+| 3 | 3.559,30 | 2.670,70 | 2.094,20 | 1.919,60 | 1.843,80 |
+| 4 | 3.724,30 | 2.780,30 | 2.147,10 | 1.951,60 | 1.869,70 |
+| 5 | 3.889,30 | 2.889,90 | 2.200,10 | 1.983,60 | 1.895,60 |
+| 6 | 4.054,30 | 2.999,60 | 2.253,10 | 2.015,60 | 1.921,50 |
+| 7 | 4.219,40 | 3.109,20 | 2.306,00 | 2.047,60 | 1.947,40 |
+| 8 | 4.384,40 | 3.218,70 | 2.358,90 | 2.079,50 | 1.973,30 |
+| 9 | 4.549,30 | 3.328,30 | 2.411,80 | 2.111,60 | 1.999,20 |
+| 10 | 4.714,40 | 3.437,90 | 2.464,80 | 2.143,50 | 2.025,10 |
+| 11 | 4.776,30 | 3.547,50 | 2.517,80 | 2.175,50 | 2.051,00 |
 | 12 | - | 3.616,00 | 2.557,50 | 2.199,60 | 2.070,40 |
-(2) Das Monatsentgelt beginnt mit der Entlohnungsstufe 1.
 
 ## § 58
 <!-- {"label":"§ 58","id":"LBG40017440","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
@@ -734,20 +733,19 @@ der Verwendungsgruppe P5 die Entlohnungsgruppe gh5.
 (1) Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungsschemas II beträgt:
 | in der Entlohnungs- stufe | in der Entlohnungsgruppe |
 | gh1 | gh2 | gh3 | gh4 | gh5 |
-| 1 | 1.931,80 | 1.852,40 | 1.819,30 | 1.785,50 | 1.750,30 |
-| 2 | 1.979,30 | 1.891,80 | 1.852,70 | 1.811,40 | 1.764,70 |
-| 3 | 2.026,70 | 1.931,10 | 1.886,20 | 1.837,30 | 1.779,00 |
-| 4 | 2.074,20 | 1.970,40 | 1.919,60 | 1.863,20 | 1.793,40 |
-| 5 | 2.121,70 | 2.009,80 | 1.953,10 | 1.889,10 | 1.807,70 |
-| 6 | 2.169,10 | 2.049,00 | 1.986,40 | 1.915,00 | 1.822,10 |
-| 7 | 2.216,70 | 2.088,30 | 2.019,90 | 1.940,90 | 1.836,40 |
-| 8 | 2.264,10 | 2.127,70 | 2.053,40 | 1.966,80 | 1.850,80 |
-| 9 | 2.311,60 | 2.167,00 | 2.086,80 | 1.992,70 | 1.865,10 |
-| 10 | 2.359,00 | 2.206,30 | 2.120,30 | 2.018,60 | 1.879,50 |
-| 11 | 2.406,50 | 2.245,70 | 2.153,70 | 2.044,50 | 1.893,80 |
+| 1 | 1.943,70 | 1.862,30 | 1.827,70 | 1.792,00 | 1.753,90 |
+| 2 | 1.991,20 | 1.901,60 | 1.861,10 | 1.817,90 | 1.768,30 |
+| 3 | 2.038,60 | 1.940,90 | 1.894,60 | 1.843,80 | 1.782,60 |
+| 4 | 2.086,10 | 1.980,30 | 1.928,00 | 1.869,70 | 1.797,00 |
+| 5 | 2.133,60 | 2.019,60 | 1.961,40 | 1.895,60 | 1.811,30 |
+| 6 | 2.181,00 | 2.058,80 | 1.994,80 | 1.921,50 | 1.825,70 |
+| 7 | 2.228,60 | 2.098,20 | 2.028,30 | 1.947,40 | 1.840,00 |
+| 8 | 2.276,00 | 2.137,50 | 2.061,80 | 1.973,30 | 1.854,40 |
+| 9 | 2.323,50 | 2.176,80 | 2.095,20 | 1.999,20 | 1.868,70 |
+| 10 | 2.370,90 | 2.216,20 | 2.128,70 | 2.025,10 | 1.883,10 |
+| 11 | 2.406,50 | 2.255,50 | 2.162,10 | 2.051,00 | 1.897,40 |
 | 12 | 2.454,00 | 2.284,90 | 2.187,10 | 2.070,40 | 1.908,20 |
-(2) Das Monatsentgelt beginnt mit der Entlohnungsstufe 1.
-(3) Ergibt sich die Notwendigkeit, Gemeindebedienstete des Entlohnungsschemas II vorübergehend zu Arbeiten heranzuziehen, die von Gemeindebediensteten einer höheren Entlohnungsgruppe des Entlohnungsschemas II versehen werden, so gebührt ihnen für die Dauer dieser Verwendung eine Ergänzungszulage auf das Monatsentgelt, auf das sie in der höheren Entlohnungsgruppe Anspruch hätten, jedoch nur dann, wenn die vorübergehende Verwendung ununterbrochen länger als einen Monat dauert. Die Dauer dieser Verwendung darf sechs Monate nicht überschreiten.
+(2) Ergibt sich die Notwendigkeit, Gemeindebedienstete des Entlohnungsschemas II vorübergehend zu Arbeiten heranzuziehen, die von Gemeindebediensteten einer höheren Entlohnungsgruppe des Entlohnungsschemas II versehen werden, so gebührt ihnen für die Dauer dieser Verwendung eine Ergänzungszulage auf das Monatsentgelt, auf das sie in der höheren Entlohnungsgruppe Anspruch hätten, jedoch nur dann, wenn die vorübergehende Verwendung ununterbrochen länger als einen Monat dauert. Die Dauer dieser Verwendung darf sechs Monate nicht überschreiten.
 
 ## § 59
 <!-- {"label":"§ 59","id":"LBG40016418","since":"2015-01-01"} -->
@@ -1632,7 +1630,7 @@ Folgende Bestimmungen dieses Gesetzes sind auf eingetragene Partnerinnen und Par
 (5) Gemeindebedienstete haben der Gemeinde im Fall des Endens des Dienstverhältnisses durch einverständliche Lösung (Abs. 1 Z 2), durch vorzeitige Auflösung (§ 126) oder durch Kündigung (§ 127) die Ausbildungskosten zu ersetzen. Der Ersatz der Ausbildungskosten reduziert sich pro vollendetem Monat des Dienstverhältnisses nach der Beendigung der Ausbildung um ein Sechzigstel. Der Ersatz der Ausbildungskosten entfällt, wenn
 - 1. das Dienstverhältnis vom Dienstgeber aus den im § 127 Abs. 2 Z 2 und 5 und Abs. 3 angeführten Gründen gekündigt worden ist oder
 - 2. die Gemeindebediensteten aus den im § 126 Abs. 5 angeführten wichtigen Gründen aus dem Dienstverhältnis ausgetreten sind oder
-- 3. die Ausbildungskosten für die betreffende Verwendung das Sechsfache des Gehalts der Gehaltsstufe 2 der Dienstklasse V einer Landesbeamtin oder eines Landesbeamten der Allgemeinen Verwaltung zuzüglich allfälliger Teuerungszulagen nicht übersteigen.
+- 3. die Ausbildungskosten für die betreffende Verwendung das Sechsfache des Referenzbetrags gemäß § 4 Abs. 4 LBBG 2001 zuzüglich allfälliger Teuerungszulagen nicht übersteigen.
 (6) Bei der Ermittlung der Ausbildungskosten sind
 - 1. die Kosten einer Grundausbildung,
 - 2. die Kosten, die der Gemeinde aus Anlass der Vertretung der Gemeindebediensteten während der Ausbildung erwachsen sind, und
@@ -1929,26 +1927,26 @@ Die Betreuungspersonen sind in das Entlohnungsschema IL einzureihen.
 | in der Entlohnungsstufe | in der Entlohnungsgruppe |
 | l2b1 | l3 |
 | Euro |
-| 1 | 1.805,90 | 1.630,10 |
-| 2 | 1.837,70 | 1.656,50 |
-| 3 | 1.871,10 | 1.682,90 |
-| 4 | 1.904,80 | 1.709,30 |
-| 5 | 1.941,00 | 1.735,80 |
-| 6 | 2.033,90 | 1.776,80 |
-| 7 | 2.128,60 | 1.840,80 |
-| 8 | 2.223,20 | 1.908,90 |
-| 9 | 2.316,90 | 1.980,20 |
-| 10 | 2.411,30 | 2.052,60 |
-| 11 | 2.505,30 | 2.125,90 |
-| 12 | 2.635,50 | 2.197,80 |
-| 13 | 2.765,90 | 2.271,40 |
-| 14 | 2.895,70 | 2.344,80 |
-| 15 | 3.025,40 | 2.445,30 |
-| 16 | 3.140,40 | 2.546,20 |
-| 17 | 3.260,70 | 2.646,10 |
-| 18 | 3.390,20 | 2.746,50 |
+| 1 | 1.829,80 | 1.643,30 |
+| 2 | 1.862,80 | 1.669,70 |
+| 3 | 1.896,40 | 1.696,10 |
+| 4 | 1.932,00 | 1.722,60 |
+| 5 | 2.010,70 | 1.756,30 |
+| 6 | 2.104,90 | 1.808,80 |
+| 7 | 2.199,60 | 1.874,90 |
+| 8 | 2.293,50 | 1.944,60 |
+| 9 | 2.387,70 | 2.016,40 |
+| 10 | 2.481,80 | 2.089,30 |
+| 11 | 2.603,00 | 2.161,90 |
+| 12 | 2.733,30 | 2.234,60 |
+| 13 | 2.863,30 | 2.308,10 |
+| 14 | 2.993,00 | 2.395,10 |
+| 15 | 3.111,70 | 2.495,80 |
+| 16 | 3.230,60 | 2.596,20 |
+| 17 | 3.357,80 | 2.696,30 |
+| 18 | 3.478,60 | 2.796,60 |
 | 19 | 3.508,10 | 2.846,70 |
-(2) Abweichend von § 66 betragen die Vorrückungszeiträume fünf Jahre (statt sieben Jahren) und zwei Jahre (statt vier Jahren).
+(2) Abweichend von § 66 Abs. 2 beträgt der Vorrückungszeitraum zwei Jahre.
 
 ## § 145
 <!-- {"label":"§ 145","id":"LBG40016504","since":"2015-01-01"} -->
@@ -2046,32 +2044,7 @@ Bei Betreuungspersonen mit einer Gesamtverwendungsdauer von weniger als fünf Ja
 <!-- {"label":"§ 155","id":"LBG40017458","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
 
 **§ 155**
-**Vorrückungsstichtag**
-(1) Auf Gemeindebedienstete, die
-- 1. vor dem 1. September 1995 in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft eingetreten und
-- 2. seither ohne Unterbrechung in einem Dienstverhältnis oder in mehreren Dienstverhältnissen zu einer inländischen Gebietskörperschaft oder zu inländischen Gebietskörperschaften gestanden sind,
-sind die Regelungen des § 26 VBG oder des § 12 GehG über die Berücksichtigung sonstiger Zeiten in der bis zum Ablauf des 31. August 1995 nach dem Landesvertragsbedienstetengesetz 1985 oder dem Landesbeamtengesetz 1985, jeweils in Verbindung mit dem Gemeindebedienstetengesetz 1971, für die Gemeindebediensteten geltenden Fassung weiterhin anzuwenden.
-(2) Auf Aufnahmen in das Dienstverhältnis, die vor dem 1. September 2002 erfolgten, ist anstelle des § 67 Abs. 10 und 11 § 26 Abs. 3 VBG, § 12 Abs. 3 GehG oder § 10 Abs. 9 LBBG 2001 in der bis zum 31. August 2002 für die Gemeindebediensteten geltenden Fassung weiterhin anzuwenden.
-(3) Eine Neufestsetzung des Vorrückungsstichtages und der daraus resultierenden besoldungs(entgelt)rechtlichen Stellung aufgrund der §§ 66 und 67 erfolgt nur auf Antrag.
-(4) Auf Personen, die keinen korrekten Antrag nach Abs. 3 und 6 stellen,
-- 1. sind § 3 Abs. 3 sowie §§ 19 und 26 Abs. 1 VBG oder §§ 8 und 10 Abs. 1 LBBG 2001 weiterhin in der am 31. Dezember 2003 für die Gemeindebediensteten geltenden Fassung mit der Maßgabe anzuwenden, dass für nach dem Bgld. GemBÜG übergeleitete Gemeindebedienstete an die Stelle eines zweijährigen Vorrückungszeitraumes ein vierjähriger Vorrückungszeitraum tritt, und
-- 2. ist § 67 Abs. 2 nicht anzuwenden.
-(5) Auf Personen, die am Tag der Kundmachung des Gesetzes LGBl. Nr. 80/2001 (23. Dezember 2011) in einem Dienstverhältnis zur Gemeinde standen, sind die Abs. 3 und 4
-- 1. sowohl bei der erstmaligen Festsetzung ihres Vorrückungsstichtages
-- 2. als auch bei dessen Festsetzung anlässlich ihrer Überleitung aus einem öffentlich-rechtlichen oder privatrechtlichen Dienstverhältnis zur Gemeinde in ein Dienstverhältnis nach diesem Gesetz
-sinngemäß anzuwenden.
-(6) Anträge gemäß Abs. 3 sind unter Verwendung des in der Anlage 2 zu § 113 Abs. 10 LBBG 2001 festgelegten Formulars zu stellen. Vertragsbediensteten, die einen Antrag gemäß Abs. 10 ohne Verwendung des Formulars stellen oder vor dem Tag der Kundmachung des Gesetzes LGBl. Nr. 80/2011 (23. Dezember 2011) die Neufestsetzung ihres Vorrückungsstichtages oder ihrer entgeltrechtlichen Stellung aufgrund von Vordienstzeiten vor dem Tag der Vollendung des 18. Lebensjahres oder die Nachzahlung von Bezügen aus diesem Anlass beantragt haben, ist aufzutragen, den Antrag unter Verwendung des Formulars binnen angemessener Frist erneut einzubringen. Wird der Antrag unter Verwendung des Formulars innerhalb der gesetzten Frist neu eingebracht, gilt er als zum ursprünglichen Zeitpunkt richtig eingebracht, ansonsten als zurückgezogen. Der Antrag kann binnen sechs Wochen nach Erhalt der Mitteilung über die Neufestsetzung der entgeltrechtlichen Stellung widerrufen werden.
-(7) Für besoldungs(entgelt)rechtliche Ansprüche, die sich aus einer Neufestsetzung des Vorrückungsstichtages ergeben, ist der Zeitraum vom 18. Juni 2009 bis zum Tag der Kundmachung des Gesetzes LGBl. Nr. 80/2011 (23. Dezember 2011) nicht auf die dreijährige Verjährungsfrist gemäß § 73 dieses Gesetzes anzurechnen.
-(8) Auf Personen, deren Vorrückungsstichtag gemäß Abs. 1 weiterhin nach § 26 VBG oder § 12 GehG in der am 31. August 1995 für Gemeindebedienstete geltenden Fassung festgesetzt ist, ist im Fall korrekter Antragstellung nach Abs. 3 und 6
-- 1. § 67 Abs. 1 mit der Maßgabe anzuwenden, dass bei der Anwendung der Z 2 lit. b sublit. bb die Obergrenze von elf Jahren entfällt, und
-- 2. § 67 Abs. 2 anzuwenden.
-(9) Für Personen, deren Vorrückungsstichtag nicht gemäß § 3b Abs. 2 des Landesvertragsbedienstetengesetzes 1985 oder gemäß § 113 Abs. 3 LBBG 2001 verbessert wurde, sind sonstige Zeiten nach § 67 Abs. 1 Z 2 lit. b sublit. bb nur bis zu weiteren drei Jahren zur Hälfte anzurechnen.
-(10) Bei der Berechnung der Dienstzeit gemäß § 89 Abs. 2 Z 2 ist bei Personen, die am 23. Dezember 2011 in einem Dienstverhältnis zur Gemeinde standen
-- 1. § 10 Abs. 1 LBBG 2001 weiterhin in der am 31. Dezember 2003 geltenden Fassung und
-- 2. § 10 Abs. 1a nicht anzuwenden.
-(11) Den in Abs. 4 angeführten Personen gebührt das höhere Urlaubsausmaß im Sinne des § 92 Abs. 1 Z 2 bereits bei einem Dienstalter von 25 Jahren. Zum Dienstalter zählt für die Ermittlung des Urlaubsausmaßes auch eine vor dem 18. Lebensjahr in einem Dienstverhältnis zur Gemeinde zurückgelegte Zeit.
-(12) § 117 Bgld. LVBG 2013 ist sinngemäß anzuwenden.
-(13) Für besoldungs(entgelt)rechtliche Ansprüche, die aus einer Verbesserung der besoldungsrechtlichen Stellung wegen einer zusätzlichen Berücksichtigung von Zeiten vor Vollendung des 18. Lebensjahres erwachsen, ist der Zeitraum ab 11. November 2014 nicht auf die dreijährige Verjährungsfrist gemäß § 73 dieses Gesetzes anzurechnen.
+(Anm.: entfallen mit LGBl. Nr. 48/2015)
 
 ## § 156
 <!-- {"label":"§ 156","id":"LBG40016515","since":"2015-01-01"} -->
@@ -2245,7 +2218,7 @@ Auf die am 31. Oktober 2015 in einem Dienstverhältnis zur Gemeinde stehenden Ge
 
 **§ 160**
 **Umsetzungshinweise**
-(1) Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
+Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 1. Richtlinie 89/391/EWG über die Durchführung von Maßnahmen zur Verbesserung der Sicherheit und des Gesundheitsschutzes der Arbeitnehmer bei der Arbeit, ABI. Nr. L 183 vom 29.06.1989 S. 1, in der Fassung der Verodnung (EG) Nr. 1137/2008, ABl. Nr. L 311 vom 21.11.2008 S. 1,
 - 2. (entfallen mit LGBl. Nr. 48/2015)
 - 3. Richtlinie 97/81/EG zu der von UNICE, CEEP und EGB geschlossenen Rahmenvereinbarung über Teilzeitarbeit, ABl. Nr. L 014 vom 20.01.1998 S. 9,
@@ -2262,7 +2235,6 @@ Auf die am 31. Oktober 2015 in einem Dienstverhältnis zur Gemeinde stehenden Ge
 - 14. Richtlinie 2011/51/EU zur Änderung der Richtlinie 2003/109/EG zur Erweiterung ihres Anwendungsbereiches auf Personen, die internationalen Schutz genießen, ABl. Nr. L 132 vom 19.05.2011 S. 1,
 - 15. Richtlinie 2011/95/EU über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Personen mit Anspruch auf internationalen Schutz, für einen einheitlichen Status für Flüchtlinge oder für Personen mit Anrecht auf subsidiären Schutz und für den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 337 vom 20.12.2011 S. 9,
 - 16. Richtlinie 2011/98/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaats aufzuhalten und zu arbeiten, sowie ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. Nr. L 343 vom 23.12.2011 S. 1.
-(2) Durch die §§ 66, 67 und 155 Abs. 3 bis 11 dieses Gesetzes wird für den Bereich der Vorrückung im Gemeindedienstverhältnis die Richtlinie 2000/78/EG zur Festlegung eines allgemeinen Rahmens für die Verwirklichung der Gleichbehandlung in Beschäftigung und Beruf, ABl. Nr. L 303 vom 02.12.2000 S. 16, im Landesrecht umgesetzt.
 
 ## § 161
 <!-- {"label":"§ 161","id":"LBG40016520","since":"2015-01-01"} -->
@@ -2283,6 +2255,17 @@ Die in diesem Gesetz geregelten Aufgaben der Gemeinden sind solche des eigenen W
 - 1. § 155 Abs. 13 mit 11. November 2014,
 - 2. § 57 Abs. 1 und § 155 Abs. 7 mit 1. Jänner 2015.
 Auf § 57 Abs. 1 in der Fassung LGBl. Nr. 42/2014 beruhenden Rückforderungsansprüchen der Gemeinde kann die Einrede des gutgläubigen Verbrauchs nicht entgegengehalten werden.
+(5) Mit 1. Jänner 2015 treten der den § 162 betreffende Eintrag im Inhaltsverzeichnis, § 18 Abs. 3 und 7, § 53 Abs. 3, § 62 Abs. 2, 4, 8 und 10, § 64 Abs. 5 und 6, § 76 Abs. 3, § 112 Abs. 1, § 118 Abs. 3, § 125 Abs. 3, § 127 Abs. 4, § 134 Z 1, § 155 Abs. 4 Z 1 und die Überschrift zu § 162 in der Fassung des Gesetzes LGBl. Nr. 48/2015 in Kraft; gleichzeitig tritt § 160 Abs. 1 Z 2 außer Kraft.
+(6) Mit 1. März 2015 treten
+- 1. § 62 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 48/2015 sowie
+- 2. § 57 Abs. 1 in der Fassung der Z 13 dieses Gesetzes, § 58 Abs. 1 in der Fassung der Z 16 dieses Gesetzes und § 144 Abs. 1 in der Fassung der Z 51 dieses Gesetzes
+in Kraft.
+(7) Mit 1. November 2015 treten
+- 1. die die §§ 66, 67, 68, 107, 155, 157a, 157b, 157c, 157d, 157e und 157f betreffenden Einträge im Inhaltsverzeichnis, § 7 Abs. 3, § 60 Abs. 3, §§ 66, 67, 68, 70 Abs. 6, § 74 Abs. 3, § 78 Abs. 5, § 88 Abs. 4, §§ 89, 92 Abs. 1 und 6, §§ 107, 125 Abs. 5, § 139 Abs. 3, § 144 Abs. 2, § 149 Abs. 1 und 1a und §§ 157a, 157b, 157c, 157d, 157e und 157f in der Fassung des Gesetzes LGBl. Nr. 48/2015 sowie
+- 2. § 57 in der Fassung der Z 14 und 15 dieses Gesetzes, § 58 in der Fassung der Z 17 und 18 dieses Gesetzes und § 144 Abs. 1 in der Fassung der Z 52 dieses Gesetzes
+in Kraft; gleichzeitig treten § 6 Abs. 4 und 5, § 7 Abs. 3 Z 2, § 55 Abs. 5, § 58 Abs. 2, §§ 155 und 160 Abs. 2 außer Kraft. §§ 66 und 67 sind in allen früheren Fassungen in laufenden und künftigen Verfahren nicht mehr anzuwenden. §§ 155 und 160 Abs. 2 sind in laufenden und künftigen Verfahren nicht mehr anzuwenden.
+(8) Mit 1. Jänner 2016 treten die die §§ 93, 139a, 144a und das VIIa. Hauptstück betreffenden Einträge im Inhaltsverzeichnis, § 1 Abs. 2, § 15 Abs. 2, 3a und 6, § 18 Abs. 5, die Überschrift zu § 93, § 118 Abs. 1 und 2, §§ 139a, 143 Abs. 4, §§ 144a, 147 Abs. 1, das VIIa. Hauptstück, § 158 Abs. 2 und § 159 in der Fassung des Gesetzes LGBl. Nr. 48/2015 in Kraft.
+(9) Das Bgld. Kindergarten- und Hortedienstrechtsgesetz, LGBl. Nr. 30/1993, in der Fassung des Gesetzes LGBl. Nr. 79/2013, tritt mit 31. Dezember 2015 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40018083","since":"2015-11-01"} -->
