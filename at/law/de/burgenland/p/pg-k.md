@@ -57,9 +57,10 @@ language_status: "official"
 Die mit den Aufgaben der Dienstbehörde oder des Dienstgebers sowie mit den Aufgaben der oder des Vorgesetzten betrauten Organe der KRAGES und die mit den Aufgaben der oder des Vorgesetzten betrauten Organe des Rechtsträgers sind in diesen Angelegenheiten an die Weisungen der Landesregierung gebunden. Wird eine Weisung im Sinne des ersten Satzes von einem Organ der KRAGES oder eines Rechtsträgers nicht befolgt, so geht die Zuständigkeit in dieser konkreten Angelegenheit auf die Landesregierung über. Die vom Zuständigkeitsübergang betroffenen Bediensteten sowie das im zweiten Satz angeführte Organ der KRAGES oder des Rechtsträgers sind vom Zuständigkeitsübergang unverzüglich schriftlich zu verständigen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40009059","since":"2009-01-01","amended_by":"LGBl. Nr. 10/2009"} -->
+<!-- {"label":"§ 3","id":"LBG40017525","since":"2015-11-06","amended_by":"LGBl. Nr. 54/2015"} -->
 
 **§ 3**
 **In-Kraft-Treten**
 (1) Dieses Gesetz tritt mit 1. Jänner 1993 in Kraft.
 (2) Der Titel und §§ 1, 2, 2a und 2b in der Fassung des Gesetzes LGBl. Nr. 10/2009 treten mit 1. Jänner 2009 in Kraft.
+(3) § 2a Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 54/2015 tritt mit 1. Jänner 2014 in Kraft.
