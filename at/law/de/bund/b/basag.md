@@ -1333,12 +1333,12 @@ In der Übertragungsanordnung ist die Möglichkeit einer Rückübertragung angem
 (9) Die Anwendung des Instruments der Ausgliederung von Vermögenswerten bringt keinerlei Verpflichtungen oder Verantwortung gegenüber den Anteilseignern oder Gläubigern des in Abwicklung befindlichen Instituts oder Unternehmens gemäß § 1 Abs. 1 Z 2 bis 4 mit sich. Die Organe der Abbaueinheit haften den Anteilseignern oder Gläubigern gegenüber nicht für Handlungen und Unterlassungen im Rahmen der Ausübung ihrer Pflichten, es sei denn, es liegt grobe Fahrlässigkeit vor, die zu einer unmittelbaren Beeinträchtigung der Rechte dieser Anteilseigner oder Gläubiger führt.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40167031","since":"2015-01-01"} -->
+<!-- {"label":"§ 83","id":"NOR40175671","since":"2015-11-07","amended_by":"BGBl. I Nr. 127/2015"} -->
 
 **Die Abbaueinheit**
 § 83. (1) Die Abwicklungsbehörde, der Bund oder mit Zustimmung des Bundesministers für Finanzen die FIMBAG können Kapitalgesellschaften gründen, die als Abbaueinheiten fungieren können. Das Grund- oder Stammkapital kann durch Übertragung von Anteilen oder Vermögenswerten eines oder mehrerer in Abwicklung befindlicher Institute oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 oder Brückeninstitute gemäß § 82 aufgebracht werden. Der Bewertung dieser Anteile oder Vermögenswerte für die Gründung sowie für die Eröffnungsbilanz der Abbaueinheit ist die abschließende Bewertung gemäß § 57 Abs. 2, wenn eine solche zum Zeitpunkt der Errichtung der Gesellschaft noch nicht existiert, die vorläufige Bewertung gemäß § 57 Abs. 1 soweit wie möglich zugrunde zu legen. Eine Gründungsprüfung kann unterbleiben.
 (2) Die Abbaueinheit muss folgende Anforderungen erfüllen:
-- 1. Ihre Anteile werden entweder ganz oder mehrheitlich vom Bund, der FIMBAG, der Abwicklungsbehörde oder einer anderen öffentlichen Stelle gehalten,
+- 1. Ihre Anteile werden entweder ganz oder mehrheitlich vom Bund, der FIMBAG, ABBAG, der Abwicklungsbehörde oder einer anderen öffentlichen Stelle gehalten,
 - 2. sie wird aufgrund gesellschaftsrechtlicher oder vertraglicher Einflussmöglichkeiten oder durch eine Anordnung gemäß § 67 ausschließlich von der Abwicklungsbehörde gesteuert und
 - 3. sie wird eigens gegründet für die Entgegennahme und den Besitz bestimmter oder aller Anteile oder anderer Eigentumstitel, die von einem in Abwicklung befindlichen Institut oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 ausgegeben wurden, oder bestimmter oder aller Vermögenswerte, Rechte oder Verbindlichkeiten eines oder mehrerer in Abwicklung befindlicher Institute oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 im Hinblick auf die Aufrechterhaltung kritischer Funktionen und der Veräußerung des Instituts oder Unternehmens gemäß § 1 Abs. 1 Z 2 bis 4.
 (3) Mit Zustimmung des Bundesministers für Finanzen können die Anteile der Abbaueinheit auf den Bund oder auf die FIMBAG übertragen werden.
@@ -1934,7 +1934,7 @@ Eine Offenlegung gemäß diesem Absatz darf nur dann erfolgen, wenn zuvor eine B
 (3) Soweit die Voraussetzungen gemäß Abs. 1 Z 1 und 2 erfüllt sind, umfasst die Befugnis zum Informationsaustausch auch die Behandlung und Übertragung von personenbezogenen Daten an Drittlandsbehörden.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40167071","since":"2015-01-01"} -->
+<!-- {"label":"§ 123","id":"NOR40175674","since":"2015-11-07","amended_by":"BGBl. I Nr. 127/2015"} -->
 
 **5. Teil**
 **Abwicklungsfinanzierungsmechanismus**
@@ -1946,7 +1946,7 @@ Eine Offenlegung gemäß diesem Absatz darf nur dann erfolgen, wenn zuvor eine B
 - 3. Nachträglich außerordentliche Beiträge gemäß § 127 einzuheben, wenn die unter Z 1 genannten Beiträge nicht ausreichen.
 (3) Die Abwicklungsbehörde ist berechtigt, Kreditvereinbarungen zu schließen und andere Formen der Unterstützung gemäß § 128 zu vereinbaren.
 (4) Beiträge zu Einlagensicherungseinrichtungen sind nicht als Beiträge für die Zielausstattung des Abwicklungsfinanzierungsmechanismus gemäß § 125 anzurechnen.
-(5) Sämtliche Beiträge sind von der Abwicklungsbehörde per Bescheid vorzuschreiben.
+(5) Sämtliche Beiträge sind von der Abwicklungsbehörde per Bescheid vorzuschreiben. Vorschreibungen von Beiträgen und Sonderbeiträgen durch die Abwicklungsbehörde sind mit Fälligkeit vollstreckbar, auch wenn sie dem Grunde und der Höhe nach bestritten werden.
 (6) Die Abwicklungsbehörde hat sämtliche Beiträge über die Österreichische Bundesfinanzierungsagentur (ÖBFA) zu veranlagen. Zu diesem Zweck hat die Abwicklungsbehörde bis zum 30.6.2015 ein Konto bei der ÖBFA einzurichten. Die ÖBFA hat nach Aufforderung des Bundesministers für Finanzen gemäß § 2 Abs. 1 Z 10 Bundesgesetz über die Verwaltung und Koordination der Finanz- und sonstigen Bundesschulden – Bundesfinanzierungsgesetz, BGBl. I Nr. 763/192, die Veranlagungen sämtlicher Beiträge für die Abwicklungsbehörde durchzuführen.
 (7) Die Abwicklungsbehörde hat dem Bundesminister für Finanzen jährlich oder auf dessen Ersuchen Informationen über die eingehobenen Beiträge und den Stand der Mittelausstattung des Abwicklungsfinanzierungsmechanismus zu übermitteln.
 (8) Die FMA ist berechtigt, auf Ersuchen der Abwicklungsbehörde durch Verordnung gemäß § 74 Abs. 6 BWG den Instituten und Zweigstellen die für die Bemessung der Beiträge erforderliche aussagekräftige Ausweisung der Berechnungsgrundlage vorzuschreiben.
@@ -2443,7 +2443,7 @@ kostenpflichtig sind. Die FMA hat zu diesem Zweck im Rechnungskreis Bankenaufsic
 (2) Die Vorschreibungen der Vorauszahlungen für das Geschäftsjahr 2015 für die Kostenpflichtigen dieses Bundesgesetzes haben bis zum 15. Juni 2015 durch die FMA zu erfolgen. Aufgrund dieser Vorschreibungen haben die Kostenpflichtigen den vorgeschriebenen Betrag abweichend von § 19 Abs. 5 FMABG in zwei gleichen Teilen jeweils bis spätestens 15. Juli und 15. Oktober 2015 zu leisten.
 
 ## § 161
-<!-- {"label":"§ 161","id":"NOR40167109","since":"2015-01-01"} -->
+<!-- {"label":"§ 161","id":"NOR40175676","since":"2015-11-07","amended_by":"BGBl. I Nr. 127/2015"} -->
 
 **Übergangsbestimmungen**
 § 161. (1) Auf Institute,
@@ -2467,6 +2467,13 @@ ist der 2. Teil dieses Bundesgesetzes mit der Maßgabe anzuwenden, dass sich der
 - 13. eine Beschreibung der Optionen für die Aufrechterhaltung des Zugangs zu Zahlungsverkehrs- und Clearingdiensten und anderen Infrastrukturen und eine Bewertung der Übertragbarkeit von Kundenpositionen;
 - 14. eine Beschreibung der wesentlichen Prozesse und Systeme zur Fortführung des Geschäftsbetriebs des Instituts.
 (3) Die Abwicklungsbehörde kann im Rahmen ihrer Festlegung gemäß § 4 für die in Abs. 1 genannten Institute geringere als die in Abs. 2 angeführten Anforderungen betreffend den Abwicklungsplan vorsehen.
+(4) Der Bundesminister für Finanzen kann auf Antrag der Abwicklungsbehörde finanzielle Mittel für Rechtsträger, auf die Abwicklungsmaßnahmen gemäß diesem Bundesgesetz anwendbar sind, zur Verfügung stellen (Maßnahme der Sicherstellung der Abwicklungsziele), wenn
+- 1. dadurch sichergestellt wird, dass Abwicklungsziele erreicht und Abwicklungsmaßnahmen gesetzt werden;
+- 2. die Abwicklungsmaßnahme, die die Abwicklungsbehörde zu setzen beabsichtigt, bestmöglich dazu geeignet ist, die Abwicklungsziele zu erreichen;
+- 3. es nach dem Rechtsrahmen der Europäischen Union für staatliche Beihilfen zulässig ist;
+- 4. dem Einsatz dieser Maßnahme kein Beschluss der Abwicklungsbehörde oder des Ausschusses entgegensteht; und
+- 5. die Abwicklungsmaßnahme nicht durch finanzielle Mittel aus dem Einheitlichen Abwicklungsfonds (Art. 67 der Verordnung (EU) Nr. 806/2014) zu finanzieren ist.
+Maßnahmen gemäß diesem Absatz sind auf den Gesamtbetrag gemäß § 2 Abs. 4 Finanzmarktstabilitätsgesetz, BGBl. I Nr. 136/2008, anzurechnen. Die Entscheidung des Bundesministers für Finanzen ist der Abwicklungsbehörde mitzuteilen.
 
 ## § 162
 <!-- {"label":"§ 162","id":"NOR40167110","since":"2015-01-01"} -->
@@ -2509,10 +2516,11 @@ Das Vorliegen der Voraussetzung gemäß Z 1 bis 3 ist durch den Bankprüfer zu b
 § 166. Mit der Vollziehung dieses Bundesgesetzes ist bezüglich der Befreiung von Gebühren nach dem GGG 1984 der Bundesminister für Justiz, hinsichtlich § 32 Abs. 4, § 59, § 60, § 117, § 118 Abs. 5 und § 119 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz und hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR40167115","since":"2015-01-01"} -->
+<!-- {"label":"§ 167","id":"NOR40175677","since":"2015-11-07","amended_by":"BGBl. I Nr. 127/2015"} -->
 
 **Inkrafttreten**
-§ 167. Dieses Bundesgesetz tritt mit 1. Jänner 2015 in Kraft.
+§ 167. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2015 in Kraft.
+(2) Das Inhaltsverzeichnis hinsichtlich des § 99, § 2 Z 109, § 74 Abs. 6 und 7, § 84 Abs. 8a, § 99 und § 126 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 127/2015 treten mit 1. Juli 2015 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40174407","since":"2015-08-15"} -->
