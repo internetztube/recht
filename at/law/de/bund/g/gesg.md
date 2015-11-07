@@ -368,7 +368,7 @@ können binnen eines Jahres nach Erlassung einer Verordnung gemäß § 19 Abs. 2
 (10) Die Bestimmungen des ArbIG finden auf die Arbeitsstätten der Agentur, die im Zusammenhang mit dem Bereich nach § 8 Abs. 2 Z 13 bis 15 stehen, erst ab 1. Jänner 2007 Anwendung.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40151935","since":"2013-07-01","amended_by":"BGBl. I Nr. 104/2013"} -->
+<!-- {"label":"§ 19","id":"NOR40175749","since":"2015-11-07","amended_by":"BGBl. I Nr. 130/2015"} -->
 
 **Schlussbestimmungen**
 § 19. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
@@ -383,7 +383,7 @@ können binnen eines Jahres nach Erlassung einer Verordnung gemäß § 19 Abs. 2
 (10) Für die Agentur gelten die Bestimmungen des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, mit folgenden Maßgaben:
 - 1. eine Unterteilung in Arbeiter- und Angestelltenbetriebsrat findet nicht statt;
 - 2. die der Agentur zugewiesenen Bundesbeamten gehören darüber hinaus weiterhin dem Wirkungsbereich des zuständigen Zentralausschusses und Fachausschusses an.
-(11) Auf die Dienstnehmer der Agentur sind die Bestimmungen des Bundes-Gleichbehandlungsgesetzes - B-GBG, BGBl. Nr. 100/1993, anzuwenden.
+(11) Auf die Dienstnehmer der Agentur sind die Bestimmungen des Bundes-Gleichbehandlungsgesetzes – B-GBG, BGBl. Nr. 100/1993, anzuwenden.
 (12) Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung bei der Bezeichnung bestimmter natürlicher Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 (13) Die Agentur stellt eine gemeinnützige Körperschaft zur Gesundheitspflege im Sinne des § 8 Z 2 des Kommunalsteuergesetzes 1993 dar.
 (14) Die Bestimmungen des Bundesbediensteten-Sozialplangesetzes, BGBl. I Nr. 6/2001, finden auf die Vertragsbediensteten gemäß § 13 Abs. 7 bis 9 sinngemäß Anwendung.
@@ -400,6 +400,7 @@ können binnen eines Jahres nach Erlassung einer Verordnung gemäß § 19 Abs. 2
 (25) § 12 Abs. 1a und Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2011 tritt mit 1. Jänner 2012 in Kraft.
 (26) § 6a Abs. 2, 3 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 treten mit 1. Jänner 2014 in Kraft.
 (26) Die Methoden für Saatgut und Sorten gemäß § 5 Saatgutgesetz 1997 sind Verordnungen des Bundesamtes für Ernährungssicherheit. Diese sind gemäß § 6 Abs. 7 in den Amtlichen Nachrichten des Bundesamtes für Ernährungssicherheit kundzumachen. Die Bestimmung des § 19 Abs. 26 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2013 tritt mit 1. Juli 2013 in Kraft.
+(27) § 8 Abs. 2 Z 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2015 tritt mit 1. Jänner 2016 in Kraft.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40151936","since":"2013-06-21","amended_by":"BGBl. I Nr. 104/2013"} -->
