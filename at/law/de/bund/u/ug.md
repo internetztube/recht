@@ -292,11 +292,11 @@ Für die Durchführung der Aufnahme- oder Auswahlverfahren ist § 41 B-GlBG anzu
 (7) Die Universitäten unterliegen dem Beteiligungs- und Finanzcontrolling gemäß § 15b des Bundeshaushaltsgesetzes – BHG, BGBl. Nr. 213/1986.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40148599","since":"2013-03-21","amended_by":"BGBl. I Nr. 52/2013"} -->
+<!-- {"label":"§ 16","id":"NOR40175794","since":"2015-11-07","amended_by":"BGBl. I Nr. 131/2015"} -->
 
 **Rechnungswesen und Berichte**
 § 16. (1) An jeder Universität ist unter der Verantwortung und Leitung des Rektorats ein Rechnungswesen, einschließlich einer Kosten- und Leistungsrechnung, sowie ein Berichtswesen einzurichten, die den Aufgaben der Universität entsprechen. Für das Rechnungswesen ist der erste Abschnitt des dritten Buches des Handelsgesetzbuches sinngemäß anzuwenden.
-(2) Jede Universität kann darüber hinaus weitere Abschnitte des dritten Buches des Bundesgesetzes über besondere zivilrechtliche Vorschriften für Unternehmen (Unternehmensgesetzbuch – UGB), dRGBl. S 219/1897, zuletzt geändert durch das Unternehmensrechts-Änderungsgesetz 2008 – URÄG 2008, BGBl. I Nr. 70/2008, anwenden, um damit ihrer Verpflichtung zur Rechnungslegung bei Wahrung der Vergleichbarkeit mit den anderen Universitäten nachzukommen. Die Bundesministerin oder der Bundesminister hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen durch Verordnung die erforderlichen Regelungen, Anpassungen und Ergänzungen für die Gliederung des Rechnungsabschlusses, bestehend aus Bilanz sowie Gewinn- und Verlustrechnung, für die Bewertung der Vermögensgegenstände und Schulden, für die Anwendung von Bewertungsvereinfachungsverfahren, für die Prüfung des Rechnungsabschlusses, für die Aufnahme entsprechender Erläuterungen und für eine einheitliche Anwendung dieser Grundsätze festzulegen.
+(2) Jede Universität kann darüber hinaus weitere Abschnitte des dritten Buches des Bundesgesetzes über besondere zivilrechtliche Vorschriften für Unternehmen (Unternehmensgesetzbuch – UGB), dRGBl. S 219/1897, zuletzt geändert durch das Rechnungslegungs-Änderungsgesetz 2014 – RÄG 2014, BGBl. I Nr. 22/2015, anwenden, um damit ihrer Verpflichtung zur Rechnungslegung bei Wahrung der Vergleichbarkeit mit den anderen Universitäten nachzukommen. Die Bundesministerin oder der Bundesminister hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen durch Verordnung die erforderlichen Regelungen, Anpassungen und Ergänzungen für die Gliederung des Rechnungsabschlusses, bestehend aus Bilanz sowie Gewinn- und Verlustrechnung, für die Bewertung der Vermögensgegenstände und Schulden, für die Anwendung von Bewertungsvereinfachungsverfahren, für die Prüfung des Rechnungsabschlusses, für die Aufnahme entsprechender Erläuterungen und für eine einheitliche Anwendung dieser Grundsätze festzulegen.
 (2a) Die Bundesministerin oder der Bundesminister hat nach Anhörung der Universitäten im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen durch Verordnung einheitliche Standards für die Kosten- und Leistungsrechnung gemäß Abs. 1 sicherzustellen.
 (3) Das Rechnungsjahr der Universitäten entspricht dem Kalenderjahr, soweit nicht in der Verordnung gemäß Abs. 2 etwas anderes angeordnet wird.
 (4) Das Rektorat hat dem Universitätsrat bis 30. April einen Rechnungsabschluss über das abgelaufene Rechnungsjahr zusammen mit einem Bericht einer Abschlussprüferin oder eines Abschlussprüfers vorzulegen. Die Abschlussprüferin oder der Abschlussprüfer ist vom Universitätsrat längstens sechs Monate vor Ablauf des Rechnungsjahres mit der Prüfung des Rechnungswesens und des Rechnungsabschlusses zu beauftragen. Die Abschlussprüferin oder der Abschlussprüfer muss eine von der Universität unabhängige beeidete Wirtschaftsprüferin und Steuerberaterin oder ein von der Universität unabhängiger beeideter Wirtschaftsprüfer und Steuerberater oder eine Wirtschaftsprüfungs- und Steuerberatungsgesellschaft sein.
@@ -2197,7 +2197,7 @@ oder dem Bundesminister nicht rechtzeitig vor, beträgt das Budget für das betr
 (3) Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem In-Kraft-Treten dieses Bundesgesetzes neue Bestimmungen wirksam werden, sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40168198","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
+<!-- {"label":"§ 143","id":"NOR40175838","since":"2015-11-07","amended_by":"BGBl. I Nr. 131/2015"} -->
 
 **In-Kraft-Treten und Außer-Kraft-Treten von Rechtsvorschriften**
 § 143. (1) Die Bestimmungen dieses Bundesgesetzes treten mit 1. Oktober 2002 in Kraft, soweit im Folgenden nicht anderes bestimmt ist.
@@ -2239,6 +2239,9 @@ oder dem Bundesminister nicht rechtzeitig vor, beträgt das Budget für das betr
 (35) § 13 Abs. 9 und 10, § 13a Abs. 6, § 25 Abs. 1 Z 12, § 43 Abs. 7, § 45 Abs. 7, § 46 Abs. 1 und 2, § 79 Abs. 1, § 92 Abs. 8, § 103 Abs. 9 und § 125 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 (35) § 63 Abs. 1 Z 5a und Abs. 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2013 sind auf Studierende, die das Studium ab dem Wintersemester 2014/2015 beginnen, anzuwenden.
 (36) Kollegialorgane und Gremien, die am 1. März 2015 konstituiert sind, gelten bis zum Ende ihrer Funktionsperiode im Hinblick auf § 20a als gesetzeskonform zusammengesetzt.
+(Anm.: Abs. 37 bis 44 treten mit 1.1.2016 in Kraft.)
+(45) Die Verordnung der Bundesregierung über die Festsetzung einer Zahl an Studienplätzen für Studienanfängerinnen und Studienanfänger und über die Ermächtigung an Rektorate zur Festlegung eines qualitativen Aufnahmeverfahrens, BGBl. II Nr. 133/2010, tritt mit Ablauf des 31. Dezember 2015 außer Kraft.
+(46) § 71c Abs. 6 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2015 ist mit der Maßgabe anzuwenden, dass für die Zulassung zum Studium bis zum Wintersemester 2019/2020 die Zurverfügungstellung des Prüfungsstoffes auf der Homepage der Universität oder in anderer geeigneter Form erfolgen kann.
 
 ## § 144
 <!-- {"label":"§ 144","id":"NOR40034038","since":"2002-10-01"} -->
