@@ -13,7 +13,7 @@ language_status: "official"
 # Finanzmarktstabilitätsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40175686","since":"2015-07-01","amended_by":"BGBl. I Nr. 127/2015"} -->
+<!-- {"label":"§ 1","id":"NOR40175687","since":"2015-11-07","amended_by":"BGBl. I Nr. 127/2015"} -->
 
 **Grundlagen für Stabilisierungsmaßnahmen**
 § 1. (1) Der Bundesminister für Finanzen ist ermächtigt, zur Behebung einer beträchtlichen Störung im Wirtschaftsleben Österreichs, zur Sicherstellung des gesamtwirtschaftlichen Gleichgewichts sowie zum Zweck des Schutzes der österreichischen Volkswirtschaft Maßnahmen zur Rekapitalisierung von betroffenen Rechtsträgern zu ergreifen. Betroffene Rechtsträger im Sinne dieses Gesetzes sind:
@@ -27,8 +27,22 @@ language_status: "official"
 zu ergreifen, sofern diese Maßnahmen nach dem Rechtsrahmen der Europäischen Union für staatliche Beihilfen zulässig sind.
 (4) Auf Maßnahmen nach diesem Bundesgesetz besteht kein Rechtsanspruch.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40175704","since":"2015-11-07","amended_by":"BGBl. I Nr. 127/2015"} -->
+
+§ 1a. (1) Der Bundesminister für Finanzen ist ermächtigt, mit dem Freistaat Bayern eine Vereinbarung abzuschließen, mit der alle durch die Bayerische Landesbank, Anstalt des öffentlichen Rechts, im Zusammenhang mit der Hypo Alpe-Adria-Bank International AG (FN 108415i), vor in- und ausländischen Gerichten entweder gegen den Bund, die HETA Asset Resolution AG (FN 108415i), das Land Kärnten oder die Kärntner Landes- und Hypothekenbank Holding (FN 321737v) erhobenen Ansprüche bis spätestens 31. Dezember 2015 endgültig bereinigt werden. Zu diesem Zweck ist der Bundesminister für Finanzen ermächtigt, an den Freistaat Bayern eine Zahlung in Höhe von 1.230.000.000 Euro (in Worten: eine Milliarde zweihundertdreißig Millionen Euro) zu leisten sowie auf die von der Republik Österreich (Bund) gegen die Bayerische Landesbank, Anstalt des öffentlichen Rechts, bereits gerichtlich geltend gemachten Ansprüche aus dem Aktienkaufvertrag vom 29. Dezember 2009 zu verzichten, wenn dadurch sichergestellt wird, dass die Bayerische Landesbank, Anstalt öffentlichen Rechts, auf die Geltendmachung aller erdenklicher Ansprüche im Zusammenhang mit der Hypo Alpe-Adria-Bank International AG gegen
+- 1. die Republik Österreich (Bund),
+- 2. das Land Kärnten,
+- 3. die Kärntner Landes- und Hypothekenbank Holding,
+- 4. alle weiteren ehemaligen Gesellschafter der Hypo Alpe-Adria-Bank International AG,
+- 5. Vermögensmassen, die im Eigentum der HETA Asset Resolution AG standen oder stehen oder aus dieser hervorgegangen sind, sowie gegen
+- 6. die HETA Asset Resolution AG, soweit diese Ansprüche den Betrag von 2.400.000.000 Euro (in Worten zwei Milliarden vierhundert Millionen Euro) übersteigen,
+endgültig und unwiderruflich verzichtet. Mit der Vereinbarung ist der Freistaat Bayern zur Rückerstattung der an ihn von der Republik Österreich geleisteten Zahlung zu verpflichten, soweit die Bayerische Landesbank, Anstalt öffentlichen Rechts, im Rahmen der Abwicklung der HETA Asset Resolution AG Zahlungen erlangt. Die Rückerstattung ist mit dem von der Republik Österreich an den Freistaat Bayern geleisteten Betrag begrenzt.
+(2) Rückerstattungen des Freistaates Bayern aus der Vereinbarung gemäß Abs. 1 sind in den gemäß § 7a Abs. 3 Stabilitätsabgabegesetz – StabAbgG, BGBl. I Nr. 111/2010, eingerichteten Fonds für Maßnahmen gemäß FinStaG einzustellen.
+(3) Zahlungen gemäß Abs. 1 und Rückerstattungen gemäß Abs. 2 sind auf den Gesamtbetrag gemäß § 2 Abs. 4 Finanzmarktstabilitätsgesetz, BGBl. I Nr. 136/2008, anzurechnen.
+
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40169469","since":"2015-03-20","amended_by":"BGBl. I Nr. 37/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40175705","since":"2015-11-07","amended_by":"BGBl. I Nr. 127/2015"} -->
 
 **Instrumente**
 § 2. (1) Dem Bundesminister für Finanzen stehen nachstehende Instrumente zum Zwecke der Rekapitalisierung zur Verfügung:
@@ -38,7 +52,7 @@ zu ergreifen, sofern diese Maßnahmen nach dem Rechtsrahmen der Europäischen Un
 - 4. der Erwerb von Gesellschaftsanteilen oder Wandelanleihen in Zusammenhang mit Kapitalerhöhungen;
 - 5. der Erwerb von bestehenden Gesellschaftsanteilen durch Rechtsgeschäft;
 - 6. die Übernahme des Gesellschaftsvermögens im Wege der Verschmelzung nach § 235 Aktiengesetz (AktG), BGBl. Nr. 98/1965.
-Für Maßnahmen gemäß Z 1 bis 6 sind ein marktkonformes Entgelt und Zinsen vorzusehen. Bei der Ausübung der Instrumente gemäß Z 1 bis 6 ist mit dem Bundeskanzler das Einvernehmen herzustellen.
+Bei der Ausübung der Instrumente gemäß Z 1 bis 6 ist mit dem Bundeskanzler das Einvernehmen herzustellen.
 (2) Bei Gefahr für die Erfüllung der Verpflichtungen eines Kreditinstitutes oder eines Versicherungsunternehmens gegenüber ihren Gläubigern steht dem Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler, sofern mit den Instrumenten des Abs. 1 nicht das Auslangen gefunden werden kann oder diese nicht oder nicht rechtzeitig eingesetzt werden können, zur Abwendung eines schweren volkswirtschaftlichen Schadens weiters das Instrument der Übernahme von Eigentumsrechten des betroffenen Rechtsträgers zur Verfügung. Die Übernahme von Eigentumsrechten erfolgt durch Verordnung des Bundesministers für Finanzen. Mit Inkrafttreten dieser Verordnung werden die Eigentümerrechte verbriefende Wertpapiere gegenstandslos. Die Verordnung hat die näheren Einzelheiten für die Geltendmachung von Entschädigungsansprüchen zu bestimmen. Für die Anteilseigner ist über Antrag durch Bescheid des Bundesministers für Finanzen eine angemessene Entschädigung festzusetzen. Gegen diesen Bescheid ist kein Rechtsmittel zulässig. Er tritt jedoch außer Kraft, wenn binnen vier Wochen ab Zustellung beim zuständigen Gericht ein Antrag auf Neufestsetzung der Entschädigung gestellt wird. Auf das Neufestsetzungsverfahren sind die diesbezüglichen verfahrensrechtlichen Bestimmungen des Eisenbahn-Enteignungsentschädigungsgesetzes (EisbEG), BGBl. Nr. 71/1954, sinngemäß anzuwenden.
 (3) Die nach den Bestimmungen dieses Bundesgesetzes erworbenen Gesellschaftsanteile sind nach Erreichen des Zwecks der Maßnahme nach § 1 unter Bedachtnahme auf die Kapitalmarktsituation zu privatisieren. Für Privatisierungen durch die Österreichische Bundes- und Industriebeteiligungen GmbH (ÖBIB) oder eine andere Gesellschaft gemäß § 3 Abs. 5 gelten §§ 7 und 8 ÖIAG-Gesetz 2000, BGBl. I Nr. 24/2000; hinsichtlich der Privatisierungserlöse gilt für die ÖBIB § 13 ÖIAG-Gesetz 2000. Für eine andere Gesellschaft gemäß § 3 Abs. 5 sind Regelungen hinsichtlich der Privatisierungserlöse im Privatisierungsauftrag der Bundesregierung vorzusehen.
 (4) Maßnahmen nach diesem Bundesgesetz dürfen den jeweils ausstehenden Gesamtbetrag von 22 Milliarden Euro nicht übersteigen. Zinsen und Kosten sind auf den Höchstbetrag nicht anzurechnen.
@@ -55,12 +69,39 @@ Für Maßnahmen gemäß Z 1 bis 6 sind ein marktkonformes Entgelt und Zinsen vor
 - 10. den Inhalt und den Umfang der zu veröffentlichenden Erklärung, die von den vertretungsberechtigten Organen und dem Aufsichtsrat abzugeben ist und die Verpflichtung zur Einhaltung festgelegten Bedingungen enthalten muss,
 betreffen. Weiters können in dieser Verordnung auch Rechtsfolgen für den Fall der Nichteinhaltung von Bedingungen und Auflagen festgelegt werden.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40175707","since":"2015-11-07","amended_by":"BGBl. I Nr. 127/2015"} -->
+
+§ 2a. (1) Der Bundesminister für Finanzen ist ermächtigt, Schuldtitel rechtsgeschäftlich zu erwerben, wenn dies nach den in § 1 genannten öffentlichen Interessen geboten ist und dadurch nach Art. 13 Bundes-Verfassungsgesetz (B-VG), BGBl. Nr 1/1930, zur Herstellung oder Sicherstellung des gesamtwirtschaftlichen Gleichgewichts sowie zu nachhaltig geordneten Haushalten beigetragen werden kann. Schuldtitel im Sinne dieses Paragraphen sind Forderungsrechte, die eine zumindest nachrangige Verbindlichkeit eines Rechtsträgers nach § 1 begründen und unmittelbar durch eine durch Landesgesetz angeordnete Haftung besichert sind.
+(2) Der Erwerb ist durch die öffentliche Bekanntmachung der Angebote einzuleiten. Für Schuldtitel, die Verbindlichkeiten gleichen Rangs begründen und für die die identen Rechtspersonen unmittelbar durch Landesgesetz zur Haftung verpflichtet sind, ist jeweils ein Angebot bekanntzumachen. Die Angebote haben die wirtschaftliche Leistungsfähigkeit des Rechtsträgers und der gesetzlich zur Haftung verpflichteten Rechtspersonen angemessen zu berücksichtigen. Sofern die dem Schuldtitel zugrundeliegenden vertraglichen Bedingungen eine bestimmte Form der Bekanntmachung vorsehen, hat die öffentliche Bekanntmachung auch dieser zu entsprechen. Der öffentlichen Bekanntmachung müssen nachfolgende Angaben zum Angebot entnommen werden können:
+- 1. Die genaue Bezeichnung der vom Angebot erfassten Schuldtitel und der Rang der dadurch jeweils begründeten Verbindlichkeit samt Bezeichnung der vertraglichen Grundlage,
+- 2. die Gegenleistungen für den Erwerb der Schuldtitel und der darauf entfallende Anteil, der als Ausgleichszahlung für den Übergang der durch Gesetz angeordneten Haftungen geleistet wird,
+- 3. der Zeitpunkt der Fälligkeit der Gegenleistung und der darauf entfallenden Ausgleichszahlung,
+- 4. die Erklärung, dass ein im Angebot festgesetzter angemessener Anteil an der Differenz zwischen der Gegenleistung nach Z 2, abzüglich der Ausgleichszahlung, und den Zahlungen aus der Abwicklung des Rechtsträgers nach § 1 von dem Erwerber an die Inhaber der Schuldtitel, die das Angebot angenommen haben, binnen vier Wochen nach rechtskräftiger Beendigung der Abwicklung des Rechtsträgers geleistet wird,
+- 5. der Hinweis, dass alle Haftungs- und Sicherungsansprüche, die zwischen dem Inhaber des Schuldtitels und den haftenden Rechtspersonen bestehen, im Erwerbsfall auf den Erwerber übergehen,
+- 6. die Frist nach Abs. 3, die zur Annahme des Angebotes zur Verfügung steht, und jene Stelle, der die Annahme innerhalb dieser Frist zugehen muss,
+- 7. Angaben, in welcher Weise das Recht zur Verfügung über den Schuldtitel nachzuweisen ist,
+- 8. allfällige weitere Bedingungen, von denen der Erwerb der Schuldtitel zur Sicherstellung der Gleichbehandlung aller Inhaber der Schuldtitel abhängig gemacht wird,
+- 9. die Erklärung der Rechtspersonen, die für die vom Angebot erfassten Schuldtitel unmittelbar auf Grund landesgesetzlicher Anordnungen haften, mit dem Angebot und dem darin festgesetzten Ausgleichsbetrag einverstanden zu sein,
+- 10. die Erklärung der Rechtspersonen, die für die vom Angebot erfassten Schuldtitel unmittelbar auf Grund landesgesetzlicher Anordnungen haften, dass die im Angebot enthaltene Ausgleichszahlung ihrer wirtschaftlichen Leistungsfähigkeit entspricht, und eine Bestätigung des gesetzlich zur Prüfung der Gebarung des Rechtsträgers bestimmten Organs oder eines Wirtschaftsprüfers, dass die Angaben in der Erklärung der Rechtsperson vollständig sind und
+- 11. ein ausdrücklicher Hinweis auf die Bedingung nach Abs. 4 und die Rechtsfolgen nach Abs. 5.
+(3) Die Inhaber der Schuldtitel können sich nach öffentlicher Bekanntmachung binnen einer in der Bekanntmachung zwischen vier und acht Wochen zu bestimmenden Frist zum Angebot äußern und schriftlich erklären, ob sie das Angebot annehmen oder ablehnen. Das Beifügen einer Bedingung zur Erklärung der Annahme ist unwirksam und macht die Annahme ungültig. Eine Erklärung kann bis zum Ablauf der Frist zurückgezogen oder geändert werden.
+(4) Der Erwerb der Schuldtitel erfordert, dass
+- 1. jedes Angebot jeweils von zumindest einem Viertel des Gesamtnominales der vom Angebot erfassten Schuldtitel angenommen wird und
+- 2. dadurch auch eine qualifizierte Mehrheit von zumindest zwei Drittel des kumulierten Gesamtnominales der von allen Angeboten erfassten Schuldtitel zustimmt.
+Schuldtitel, für die keine oder eine ungültige Erklärung innerhalb der Frist des Abs. 3 abgegeben wurde, sind dabei als Ablehnung des Angebotes zu berücksichtigen. Die Annahme der Angebote durch eine qualifizierte Mehrheit ist nach Abs. 2 öffentlich bekanntzumachen. Mit dem Zeitpunkt der Bekanntmachung erfolgt der Erwerb der Schuldtitel der qualifizierten Mehrheit und es treten die nach den Bestimmungen dieses Bundesgesetzes damit verbundenen Rechtswirkungen ein.
+(5) Nach Eintritt der Bedingungen des Abs. 4 können die Inhaber von Schuldtiteln von den unmittelbar aufgrund eines Gesetzes zur Haftung verpflichteten Rechtspersonen den die Ausgleichszahlung übersteigende Ausfall, den die Inhaber von Schuldtiteln beim Rechtsträger nach § 1 erleiden, nicht mehr fordern. Eine Zwangsvollstreckung durch den Erwerber und jene Inhaber, die das Angebot abgelehnt haben, ist gegen die unmittelbar auf Grund eines Gesetzes zur Haftung verpflichteten Rechtspersonen nur mehr bis zur Höhe der Ausgleichszahlung zulässig, die nach Abs. 2 Z 2 im Angebot ausgewiesen wurde. Die Rechtswirkungen treten auch ein, wenn eine Rechtsperson durch Bundes- oder Landesgesetz zum Erwerb der Schuldtitel ermächtigt wird und der Erwerb der Schuldtitel durch diese nach den vorstehenden Bestimmungen erfolgt.
+(6) Auf Antrag des Erwerbers der Schuldtitel, eines Inhabers eines Schuldtitels oder einer zur Haftung verpflichteten Rechtsperson hat das für die unmittelbar gesetzlich haftende Rechtsperson örtlich zuständige Gericht nach dem Bundesgesetz über das gerichtliche Verfahren in Rechtsangelegenheiten außer Streitsachen (Außerstreitgesetz – AußStrG), BGBl. I Nr. 111/2003, mit nach Abs. 2 auch öffentlich bekanntzumachendem Beschluss festzustellen, dass
+- 1. die nach dem Gesetz erforderliche qualifizierte Mehrheit der Inhaber das Angebot zum Erwerb der Schuldtitel angenommen hat,
+- 2. den Inhabern, die das Angebot abgelehnt haben, weiterhin gegen den Rechtsträger, der aus dem jeweiligen Schuldtitel vertraglich verpflichtet ist, ein Anspruch in Höhe dieses Schuldtitels zukommt und ihnen gegen die unmittelbar auf Grund eines Gesetzes zur Haftung verpflichteten Rechtspersonen zur gesamten Hand ein Anspruch auf die im Angebot nach Abs. 2 Z 2 ausgewiesene Ausgleichszahlung zusteht und
+- 3. in Bezug auf die Schuldtitel, für die das Angebot zum Erwerb von der qualifizierten Mehrheit angenommen wurde, die unmittelbar auf Grund eines Gesetzes zur Haftung verpflichteten Rechtspersonen von ihren Verbindlichkeiten gegenüber dem Erwerber und allen anderen Inhabern befreit sind, für einen die Ausgleichszahlung übersteigenden Ausfall aus den Schuldtiteln zu haften, gleichgültig ob die Inhaber das Angebot angenommen oder abgelehnt haben.
+
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40169471","since":"2015-03-20","amended_by":"BGBl. I Nr. 37/2015"} -->
+<!-- {"label":"§ 3","id":"NOR40175708","since":"2015-11-07","amended_by":"BGBl. I Nr. 127/2015"} -->
 
 **Abwicklung**
-§ 3. (1) Die Haftungsübernahmen nach § 2 Abs. 1 Z 1 und 2 können nur durch schriftliche Vereinbarung erfolgen.
-(2) Der Bundesminister für Finanzen wird ermächtigt, die Durchführung konkreter Maßnahmen nach § 2 Abs. 1 Z 1 bis 3 und 6 an die ÖBIB als Bevollmächtigte des Bundes nach §§ 1002 ff ABGB zu übertragen. Die näheren Grundsätze für die Ausgestaltung der Maßnahmen, insbesondere Bestimmungen über ein Entgelt, sind vom Bundesminister für Finanzen mit der Übertragung der Durchführung der Maßnahme zu bestimmen. In diesen Vereinbarungen sind von § 66 BHG abweichende Regelungen zulässig; Rechte im Sinne des § 66 Abs. 2 Z 1 BHG sind jedenfalls vorzusehen.
+§ 3. (1) Für sämtliche Maßnahmen nach diesem Bundesgesetz, die eine staatliche Beihilfe darstellen, ist ein dem Rechtsrahmen der Europäischen Union für staatliche Beihilfen entsprechendes Entgelt und Zinsen vorzusehen. Die Haftungsübernahmen gemäß § 2 Abs. 1 Z 1 und 2 können nur durch schriftliche Vereinbarung erfolgen. In diesen Vereinbarungen sind von § 83 Bundeshaushaltsgesetz 2013, BGBl. I Nr. 139/2009 (BHG 2013), abweichende Regelungen zulässig; Rechte im Sinne des § 83 Abs. 2 Z 1 BHG 2013 sind jedenfalls vorzusehen.
+(2) Der Bundesminister für Finanzen wird ermächtigt, die Durchführung konkreter Maßnahmen nach § 2 Abs. 1 Z 1 bis 3 und 6 an die ÖBIB als Bevollmächtigte des Bundes nach §§ 1002 ff ABGB zu übertragen. Die näheren Grundsätze für die Ausgestaltung der Maßnahmen, insbesondere Bestimmungen über ein Entgelt, sind vom Bundesminister für Finanzen mit der Übertragung der Durchführung der Maßnahme zu bestimmen.
 (3) Ebenso können Maßnahmen nach § 2 Abs. 1 Z 4 und 5 durch die Erteilung entsprechender Aufträge an die ÖBIB umgesetzt werden; diesfalls erwirbt die ÖBIB die Gesellschaftsanteile in eigenem Namen und auf eigene Rechnung.
 (4) Die vom Bund nach § 2 Abs. 2 übernommenen Gesellschaftsanteile können an die ÖBIB übertragen werden.
 (5) Über Auftrag des Bundesministers für Finanzen hat die ÖBIB eine Gesellschaft nach den Bestimmungen des AktG zu gründen und zu errichten, deren Stammkapital zur Gänze im Eigentum der ÖBIB steht. Der Unternehmensgegenstand hat ausschließlich die Durchführung von Maßnahmen zu umfassen, die der ÖBIB nach den Abs. 2 bis 4 übertragen werden können. Bei dieser Gesellschaft ist ein Aufsichtsrat einzurichten. Der nicht auf die Arbeitnehmer entfallende Teil der Mitglieder des Aufsichtsrates und die Vorstände sind nach Vorschlag der Bundesregierung zu bestellen. Sofern in diesem Bundesgesetz auf die ÖBIB Bezug genommen wird, ist darunter auch diese Tochtergesellschaft zu verstehen.
@@ -74,10 +115,11 @@ betreffen. Weiters können in dieser Verordnung auch Rechtsfolgen für den Fall 
 § 4. Soweit nach § 2 Abs. 1 Z 1 bis 3 Ansprüche gegen den Bund begründet werden, können diese weder durch Rechtsgeschäft, wie insbesondere Abtretung oder Verpfändung, ohne Zustimmung des Bundes an Dritte übertragen werden, noch unterliegen sie der Pfändung.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40102178","since":"2008-10-27"} -->
+<!-- {"label":"§ 5","id":"NOR40175722","since":"2015-11-07","amended_by":"BGBl. I Nr. 127/2015"} -->
 
 **Gebühren und Abgaben**
-§ 5. Die zur Durchführung dieses Bundesgesetzes erforderlichen Rechtsgeschäfte, Schriften und Amtshandlungen sind von den bundesgesetzlich geregelten Abgaben, den Bundesverwaltungsabgaben sowie den im Gerichts- und Justizverwaltungsgebührengesetz (GGG 1984), BGBl. Nr. 501/1984, geregelten Gebühren befreit.
+§ 5. (1) Die zur Durchführung dieses Bundesgesetzes erforderlichen Rechtsgeschäfte, Schriften und Amtshandlungen sind von den bundesgesetzlich geregelten Abgaben, den Bundesverwaltungsabgaben sowie den im Gerichtsgebührengesetz – GGG, BGBl. Nr. 501/1984, geregelten Gerichts- und Justizverwaltungsgebühren befreit.
+(2) Der Bund und die Gesellschaft nach § 3 Abs. 5 sind überdies von der Entrichtung der im GGG geregelten Gebühren in Verfahren vor den ordentlichen Gerichten befreit, die Angelegenheiten des Vollzugs dieses Bundesgesetzes zum Gegenstand haben.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40102179","since":"2008-10-27"} -->
@@ -98,16 +140,17 @@ betreffen. Weiters können in dieser Verordnung auch Rechtsfolgen für den Fall 
 § 8. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40102182","since":"2008-10-27"} -->
+<!-- {"label":"§ 9","id":"NOR40175723","since":"2015-11-07","amended_by":"BGBl. I Nr. 127/2015"} -->
 
 **Vollziehung**
-§ 9. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der Befreiung von Gebühren nach dem GGG 1984 sowie hinsichtlich § 2 Abs. 2 betreffend der Durchführung des gerichtlichen Neufestsetzungsverfahrens der Bundesminister für Justiz, hinsichtlich der Erlassung einer Verordnung gemäß § 2 Abs. 2 der Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler, mit der Vollziehung der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
+§ 9. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der Befreiung von Gebühren nach dem GGG 1984 sowie hinsichtlich § 2 Abs. 2 betreffend der Durchführung des gerichtlichen Neufestsetzungsverfahrens der Bundesminister für Justiz, hinsichtlich der Erlassung einer Verordnung gemäß § 2 Abs. 2 der Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler, hinsichtlich § 2a der Bundesminister für Finanzen und der Bundesminister für Justiz gemeinsam, mit der Vollziehung der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40168740","since":"2015-02-21","amended_by":"BGBl. I Nr. 34/2015"} -->
+<!-- {"label":"§ 10","id":"NOR40175724","since":"2015-11-07","amended_by":"BGBl. I Nr. 127/2015"} -->
 
 § 10. (1) § 2 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 tritt mit 1. Jänner 2014 in Kraft.
 (2) § 1 Z 2, § 2 Abs. 1 Z 3 und § 3 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 treten mit 1. Jänner 2016 in Kraft.
+(3) § 1 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 127/2015 tritt mit 1. Juli 2015 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40168741","since":"2015-02-21"} -->
