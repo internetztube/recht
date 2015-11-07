@@ -17,7 +17,7 @@ language_status: "official"
 
 **Grundlagen für Stabilisierungsmaßnahmen**
 § 1. (1) Der Bundesminister für Finanzen ist ermächtigt, zur Behebung einer beträchtlichen Störung im Wirtschaftsleben Österreichs, zur Sicherstellung des gesamtwirtschaftlichen Gleichgewichts sowie zum Zweck des Schutzes der österreichischen Volkswirtschaft Maßnahmen zur Rekapitalisierung von betroffenen Rechtsträgern zu ergreifen. Betroffene Rechtsträger im Sinne dieses Gesetzes sind:
-- 1. Kreditinstitute gemäß § 1 Abs. 1 Bankwesengesetz (BWG), BGBl. Nr. 532/1993, und
+- 1. Kreditinstitute gemäß § 1 Abs. 1 Bankwesengesetz (BWG), BGBl. Nr. 532/1993, auf welche die Bestimmungen des Sanierungs- und Abwicklungsgesetzes (BaSAG), BGBl. I Nr. 98/2014 nicht anwendbar sind, und
 - 2. inländische Versicherungsunternehmen im Sinne des Versicherungsaufsichtsgesetzes (VAG), BGBl. Nr. 569/1978.
 (2) Der Bundesminister für Finanzen ist ermächtigt, Maßnahmen gemäß § 2 Abs. 1 Z 1 bis 6 für eine Abbaueinheit gemäß § 3 des Bundesgesetzes zur Schaffung einer Abbaueinheit (GSA), BGBl. I Nr. 51/2014, zu ergreifen, wenn dies zur Erreichung der Abbauziele erforderlich ist. Er ist unter dieser Voraussetzung weiters zur Übernahme von Haftungen für vertragliche Zusagen der Hypo Alpe-Adria-Bank International AG ermächtigt.
 (3) Der Bundesminister für Finanzen ist weiters ermächtigt, Maßnahmen gemäß § 2 Abs. 1 Z 1 bis 6
