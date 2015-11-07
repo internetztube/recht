@@ -65,3 +65,9 @@ language_status: "official"
 
 **Vollziehung**
 § 6. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der Befreiung von Gebühren nach dem GGG 1984 gemäß § 5 der Bundesminister für Justiz, hinsichtlich des § 3 der Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler und hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40175658","since":"2015-11-07","amended_by":"BGBl. I Nr. 127/2015"} -->
+
+**Inkrafttreten**
+§ 7. §§ 1, 2, 3 und 5 treten mit 1. Juli 2015 in Kraft.
