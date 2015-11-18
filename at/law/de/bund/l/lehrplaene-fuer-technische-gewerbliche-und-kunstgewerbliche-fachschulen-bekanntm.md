@@ -90,7 +90,7 @@ Zugleich tritt Artikel I § 2 außer Kraft.
 - 2. Anlage 1D tritt mit 1. September 2009 in Kraft.
 
 ## Art. 3 § 2
-<!-- {"label":"Art. 3 § 2","id":"NOR40129099","since":"2011-05-27","amended_by":"BGBl. II Nr. 170/2011"} -->
+<!-- {"label":"Art. 3 § 2","id":"NOR40176859","since":"2015-11-18","amended_by":"BGBl. II Nr. 340/2015"} -->
 
 § 2. (1) Mit dem Inkrafttreten dieser Verordnung treten die in der Verordnung über die Lehrpläne für gewerbliche, technische und kunstgewerbliche Fachschulen, BGBl. Nr. 162/1963, in der Fassung der Verordnungen BGBl. Nr. 125/1964, 280/1965, 176/1969, 416/1979, 517/1982 und 88/1984 enthaltenen Lehrpläne der Fachschulen für Elektrotechnik (Anlage A 36) und der Fachschule für elektrische Nachrichtentechnik und Elektronik (Anlage A 37) außer Kraft.
 (2) Mit dem Inkrafttreten der in § 1 Abs. 2 genannten Bestimmungen treten folgende in der Verordnung über die Lehrpläne für gewerbliche, technische und kunstgewerbliche Fachschulen, BGBl. Nr. 162/1963, in der Fassung der Verordnungen BGBl. Nr. 125/1964, BGBl. Nr. 280/1965, BGBl. Nr. 176/1969; BGBl. Nr. 416/1979, BGBl. Nr. 517/1982, BGBl. Nr. 88/1984, BGBl. Nr. 592/1986, BGBl. Nr. 631/1987, BGBl. Nr. 452/1989 und BGBl. Nr. 762/1990, enthaltene Lehrpläne wie folgt außer Kraft:
@@ -125,6 +125,7 @@ Metallbearbeitung und Werkzeugbau, Motoren- und Kraftfahrzeugbau, Motoren und La
 (7) Die in den Anlagen 1A.1.3 und 1A.1.4 enthaltenen Lehrpläne der Fachschule für Zimmerer und der Fachschule für Holzwirtschaft und Sägetechnik treten jeweils hinsichtlich der 1. Klasse mit Ablauf des 31. August 2008 und hinsichtlich der weiteren Klassen klassenweise auslaufend außer Kraft.
 (8) § 1 Z 28 bis 33, 35, 36, 38, 39, 40 und 42 sowie die in den Anlagen 1C, 1C.1.1 bis 1C.1.6, 1C.1.8, 1C.1.9, 1C.2.2 bis 1C.2.4 sowie 1C.2.6 enthaltenen Lehrpläne treten jeweils hinsichtlich der 1. Klasse mit Ablauf des 31. August 2009 und hinsichtlich der weiteren Klassen jeweils mit Ablauf des 31. August der Folgejahre klassenweise auslaufend außer Kraft:
 (9) § 1 Z 13 und 16 sowie die Anlagen 1A.6.1 und 1A.6.4 treten hinsichtlich der 1. Klassen mit Ablauf des 31. August 2011 und hinsichtlich der weiteren Klassen jeweils mit Ablauf des 31. August der Folgejahre klassenweise auslaufend außer Kraft.
+(10) § 1 Z 26, 44 und 45 sowie die Anlagen 1.B.5.6, 1D und 1E treten jeweils hinsichtlich der 1. Klassen mit Ablauf des 31. August 2016 und hinsichtlich der weiteren Klassen mit Ablauf des 31. August der Folgejahre klassenweise auslaufend außer Kraft.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12106815","since":"1993-10-16","amended_by":"BGBl. Nr. 702/1993"} -->
