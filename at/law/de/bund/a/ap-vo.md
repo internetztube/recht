@@ -31,7 +31,7 @@ language_status: "official"
 § 4. Die Anlage zum Prüfungsbericht über den Jahresabschluss gem. § 63 Abs. 5 BWG bzw. die Anlage zum Prüfungsbericht gemäß § 63 Abs. 7 BWG als Ergebnis der Prüfung gemäß § 63 Abs. 6 BWG ist der FMA und der Oesterreichischen Nationalbank innerhalb der Fristen des § 44 Abs. 1 und 4 BWG vorzulegen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40164869","since":"2014-09-25","amended_by":"BGBl. II Nr. 239/2014"} -->
+<!-- {"label":"§ 5","id":"NOR40175996","since":"2015-11-19","amended_by":"BGBl. II Nr. 343/2015"} -->
 
 **In-Kraft-Treten**
 § 5. (1) Diese Verordnung tritt mit 29. September 2005 in Kraft und ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 29. September 2005 enden.
@@ -53,6 +53,7 @@ zu beantworten.
 (9) § 3 und die Anlage in der Fassung der Verordnung BGBl. II Nr. 298/2010 sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2010 enden.
 (10) Die Anlage in der Fassung der Verordnung BGBl. II Nr. 344/2011 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2011 enden.
 (11) § 1 Abs. 1, § 3 sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 239/2014 sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2014 enden.
+(12) Die Anlage in der Fassung der Verordnung BGBl. II Nr. 343/2015 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2015 enden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40069361","since":"2005-09-29"} -->
@@ -61,7 +62,7 @@ zu beantworten.
 § 6. Die Verordnung des Bundesministers für Finanzen über den bankaufsichtlichen Prüfungsbericht, BGBl. Nr. 119/1994, zuletzt geändert durch BGBl. II Nr. 410/2004, tritt mit 30. September 2005 außer Kraft; sie ist aber auf Geschäftsjahre, die vor dem 30. September 2005 enden, weiterhin anzuwenden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40164870","since":"2014-09-25","amended_by":"BGBl. II Nr. 239/2014"} -->
+<!-- {"label":"Anl. 1","id":"NOR40176024","since":"2015-11-19","amended_by":"BGBl. II Nr. 343/2015"} -->
 
 **Anlage gemäß § 63 Abs. 5 und 7 BWG zum Prüfungsbericht (AzP)**
-(Anm.: Die Anlage ist als PDF dokumentiert.)
+(Anm.: Die Anlage und die Änderung, BGBl. II Nr. 343/2015, sind als PDF dokumentiert.)
