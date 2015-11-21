@@ -24,6 +24,6 @@ language_status: "official"
 (2) Ausgenommen von der Anwendung dieser Verordnung sind übersteigende Wohnungswerte im Sinne des § 33 des Bewertungsgesetzes 1955 und Grundbesitz, der bisher als land- und forstwirtschaftliches Vermögen oder als Betriebsgrundstück gemäß § 60 Abs. 1 Z 2 des Bewertungsgesetzes 1955 bewertet ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40165430","since":"2014-11-05","amended_by":"BGBl. II Nr. 277/2014"} -->
+<!-- {"label":"§ 3","id":"NOR40176122","since":"2015-11-21","amended_by":"BGBl. II Nr. 364/2015"} -->
 
-§ 3. Diese Verordnung tritt mit Ablauf des 31. Dezember 2015 außer Kraft.
+§ 3. Diese Verordnung tritt mit Ablauf des 31. Dezember 2017 außer Kraft.
