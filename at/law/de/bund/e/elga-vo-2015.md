@@ -332,12 +332,13 @@ zu erfassen.
 (7) Gemäß § 28 Abs. 2 Z 1 lit. d GTelG 2012 wird für Medikationsdaten (§ 2 Z 9 lit. b GTelG 2012) die ELGA-Interoperabilitätsstufe EIS Full Support als Standard ab 1. Dezember 2015 festgelegt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40170401","since":"2015-05-15"} -->
+<!-- {"label":"§ 22","id":"NOR40176239","since":"2015-11-25","amended_by":"BGBl. II Nr. 373/2015"} -->
 
 **6. Abschnitt**
 **Schlussbestimmungen**
 **In- und Außerkrafttreten**
 § 22. (1) Diese Verordnung tritt mit 15. Mai 2015 in Kraft.
+(1a) § 2 Z 2a, 3a, 3b und 6, § 4 Abs. 6 und 8, § 11 Abs. 3, § 13 Abs. 1 Z 3 und 4 sowie Abs 1a bis 1c, § 16, § 17 Abs. 3, die §§ 17a bis 17k samt Überschriften, § 18 Abs. 5, § 19, § 21 Abs. 1a und 8, § 23 sowie die Anlage, in der Fassung der ELGA-Verordnungsnovelle 2015, BGBl. II Nr. 373/2015, treten mit 27. November 2015 in Kraft.
 (2) Die ELGA-Verordnung (ELGA-VO), BGBl. II Nr. 505/2013, tritt mit Ablauf des 14. Mai 2015 außer Kraft.
 
 ## § 23
