@@ -115,7 +115,7 @@ Wird in diesem Bundesgesetz oder auf ihm basierenden Verwaltungsakten auf EU-Rec
 (3) Sofern dieses Bundesgesetz oder darauf beruhende Verwaltungsakte auf bestimmte gefährliche Eigenschaften gemäß § 3 abstellen, treten ab den für Stoffe und Gemische in den jeweils in § 77 Abs. 8 festgelegten Zeitpunkten an Stelle der gefährlichen Eigenschaften gemäß § 3 die entsprechenden gefährlichen Eigenschaften gemäß Art. 3 in Verbindung mit Anhang I der CLP-V.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40173589","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
+<!-- {"label":"§ 5","id":"NOR40173592","since":"2015-11-26","amended_by":"BGBl. I Nr. 109/2015"} -->
 
 **Geltungsbereich**
 § 5. (1) Dieses Bundesgesetz bezieht sich auf Stoffe, Gemische und Erzeugnisse und legt Anforderungen für diese hinsichtlich Herstellung, Inverkehrbringen und Verwendung sowie Umgangsmodalitäten und Qualifikationsanforderungen für Personen fest, die mit Chemikalien umgehen. Soweit dieses Bundesgesetz brandverhütende Maßnahmen und Maßnahmen zum Schutz der Umwelt vorsieht oder auf die Prüfung der Brandgefährlichkeit oder Umweltgefährlichkeit oder die Bedachtnahme auf den Umweltschutz abstellt, ist es nur auf Stoffe, Gemische und Erzeugnisse anzuwenden, die berufsmäßig hergestellt oder in Verkehr gebracht werden. Weiters stellt dieses Bundesgesetz die Durchführung und Vollziehung der in den folgenden EU-Verordnungen:
@@ -447,11 +447,11 @@ oder
 Gemische, die auf Grund der Übergangsbestimmung des § 61 Abs. 4 der CLP-V sachgemäß noch mit sehr giftig und giftig eingestuft und gekennzeichnet sind, gelten bis zum 31. Mai 2017 als Gifte im Sinne des § 35.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40173597","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
+<!-- {"label":"§ 37","id":"NOR40174023","since":"2015-11-26"} -->
 
 **Meldepflichten für Gifte und für bestimmte gefährliche Gemische**
 § 37. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 7/2012)
-(2) Wer Gemische, die Gifte im Sinne des § 35 oder bis zum 1. Juni 2015 gefährlich im Sinne des § 3 Abs. 1 Z 9 oder ab dem 1. Juni 2015 als hautätzend gemäß Art. 3 in Verbindung mit Anhang I der CLP-V und im Einzelhandel erhältlich sind, herstellt oder erstmalig im Bundesgebiet in Verkehr bringt, hat diese Gemische dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft oder einer gemäß § 39 Abs. 1 herangezogenen Einrichtung oder fachkundigen Person schriftlich zu melden. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung nähere Bestimmungen über Art. Inhalt, Umfang und Form der Meldungen zu erlassen, soweit dies zum Zwecke der Ermittlung und Hintanhaltung von Gefahren für das Leben und die Gesundheit von Menschen erforderlich ist. Dies gilt nicht für Stoffe und Gemische, die bereits vor dem in § 77 Abs. 8 genannten Zeitpunkt auf Grundlage der Stoff- oder Zubereitungsrichtlinie gemeldet worden sind und für Pflanzenschutzmittel, deren Inverkehrbringen nach dem Pflanzenschutzmittelgesetz 2011 (Art. 1 des Bundesgesetzes, mit dem ein Pflanzenschutzmittelgesetz 2011 und ein Pflanzenschutzgesetz 2011 erlassen werden – Agrarrechtsänderungsgesetz 2010, BGBl. I Nr. 10/2011) zulässig ist.
+(2) Wer Gemische, die Gifte im Sinne des § 35 oder bis zum 1. Juni 2015 gefährlich im Sinne des § 3 Abs. 1 Z 9 oder ab dem 1. Juni 2015 als hautätzend gemäß Art. 3 in Verbindung mit Anhang I der CLP-V und im Einzelhandel erhältlich sind, herstellt oder erstmalig im Bundesgebiet in Verkehr bringt, hat diese Gemische dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft oder einer gemäß § 39 Abs. 1 herangezogenen Einrichtung oder fachkundigen Person schriftlich zu melden. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung nähere Bestimmungen über Art. Inhalt, Umfang und Form der Meldungen zu erlassen, soweit dies zum Zwecke der Ermittlung und Hintanhaltung von Gefahren für das Leben und die Gesundheit von Menschen erforderlich ist. Dies gilt nicht für Stoffe und Gemische, die bereits vor dem in § 77 Abs. 8 genannten Zeitpunkt auf Grundlage der Stoff- oder Zubereitungsrichtlinie gemeldet worden sind.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40136300","since":"2012-02-15","amended_by":"BGBl. I Nr. 7/2012"} -->
@@ -460,7 +460,7 @@ Gemische, die auf Grund der Übergangsbestimmung des § 61 Abs. 4 der CLP-V sach
 § 38. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann durch Verordnung Ärzte, die zur Behandlung oder zur Beurteilung der Folgen einer Erkrankung hinzugezogen werden, bei der zumindest der begründete Verdacht besteht, daß sie durch Stoffe oder Gemische verursacht worden ist, verpflichten, diese Krankheitsfälle schriftlich mitzuteilen. In der Verordnung sind Art. Inhalt, Umfang und Form der Mitteilungen näher zu bestimmen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40173598","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
+<!-- {"label":"§ 39","id":"NOR40173827","since":"2015-11-26","amended_by":"BGBl. I Nr. 109/2015"} -->
 
 **Datenverwertung**
 § 39. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat die von Meldepflichtigen gemäß § 37 Abs. 2 und die auf Grund einer Verordnung gemäß § 38 von Ärzten übermittelten Daten automationsunterstützt zu erfassen und zu bewerten. Er kann hiefür auch geeignete Einrichtungen oder fachkundige Personen, insbesondere die Vergiftungsinformationszentrale, als Sachverständige heranziehen.
@@ -525,7 +525,7 @@ Gemische, die auf Grund der Übergangsbestimmung des § 61 Abs. 4 der CLP-V sach
 (5) Zuständig ist die Bezirksverwaltungsbehörde, in deren örtlichem Wirkungsbereich der Betrieb liegt bzw. der selbständige berufsmäßige Verwender seine dauernde berufliche Tätigkeit ausübt; im Falle mehrerer Betriebsstätten ist dies die für die jeweilige Betriebsstätte örtlich zuständige Bezirksverwaltungsbehörde.
 
 ## § 41b
-<!-- {"label":"§ 41b","id":"NOR40173834","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
+<!-- {"label":"§ 41b","id":"NOR40173601","since":"2015-11-26","amended_by":"BGBl. I Nr. 109/2015"} -->
 
 **Sachkunde**
 § 41b. (1) Eine Person ist als sachkundig anzusehen, wenn sie nachweislich
@@ -568,7 +568,7 @@ Für den Bezug und die Verwendung von Giften im Sinne des § 35 als Weinbehandlu
 (11) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat im Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Wirtschaft, dem Bundesminister für Gesundheit und dem Bundesminister für Arbeit, Soziales und Konsumentenschutz durch Verordnung nähere Bestimmungen über Form und Inhalt der Meldungen und Bescheinigungen gemäß § 41a, des Giftbezugsscheines gemäß § 42 und des hiefür erforderlichen Antrags, der Bestätigungen gemäß § 41 Abs. 3 Z 2 und der gemäß Abs. 10 zu führenden Register zu erlassen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40173829","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
+<!-- {"label":"§ 43","id":"NOR40173835","since":"2015-11-26","amended_by":"BGBl. I Nr. 109/2015"} -->
 
 **Aufzeichnungspflicht**
 § 43. (1) Wer Gifte gemäß § 35 herstellt, in das Bundesgebiet verbringt oder erwirbt, hat für jedes Kalenderjahr genaue und fortlaufende Aufzeichnungen über Art, Menge, Herkunft und Verbleib der von ihm hergestellten, eingeführten, erworbenen oder abgegebenen Gifte zu führen. Die Aufzeichnungen sind sieben Jahre, gerechnet vom Tag der letzten Eintragung, aufzubewahren. Von der Aufzeichnungspflicht über den Verbleib von Giften sind Land- und Forstwirte ausgenommen, wenn es sich bei den Giften um Pflanzenschutzmittel handelt, deren Inverkehrbringen nach dem Pflanzenschutzmittelgesetz 2011, zulässig ist, und diese Gifte ausschließlich im eigenen Betrieb verwendet werden. Aufzeichnungspflichten auf Grund von Landesgesetzen gemäß § 49 bleiben davon unberührt.
@@ -617,16 +617,6 @@ Für den Bezug und die Verwendung von Giften im Sinne des § 35 als Weinbehandlu
 
 **Besondere Meldepflicht**
 § 48. Jeder, der Gifte gemäß § 35 herstellt, in Verkehr bringt, erwirbt, verwendet oder als Abfall behandelt, hat den Verlust oder die irrtümliche Abgabe solcher Gifte unverzüglich der Bezirksverwaltungsbehörde oder im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, der Landespolizeidirektion zu melden. Sofern es die Umstände erfordern, hat die Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion, die Bevölkerung über die von den Giften ausgehenden Gefahren zu informieren.
-
-## § 49
-<!-- {"label":"§ 49","id":"NOR40136312","since":"2012-03-01"} -->
-
-**Gifte in der Landwirtschaft**
-§ 49. (Grundsatzbestimmung) Sofern nicht durch Ausführungsregelungen der Länder zu § 13 des Pflanzenschutzmittelgesetzes 2011 die nachstehenden Anforderungen abgedeckt sind, sind bei der Regelung der Verwendung von Giften in der Landwirtschaft als Mittel zum Schutz von Pflanzen und Pflanzenerzeugnissen durch die Landesgesetzgebung insbesondere vorzusehen:
-- 1. Maßnahmen oder Beschränkungen, die zum Schutz des Lebens und der Gesundheit von Menschen und der Umwelt bei der Verwendung von Giften in der Landwirtschaft erforderlich sind;
-- 2. Informationspflichten gegenüber dem Verwender der Gifte, insbesondere ausdrückliche Hinweise auf die gefährlichen Eigenschaften des betreffenden Giftes und die entsprechenden Vorsichtsmaßnahmen. Diese Hinweise müssen zumindest die Gefahrenpiktogramme (Gefahrensymbole), die Signalworte (Gefahrenbezeichnungen), die Gefahrenhinweise (R-Sätze) und die Sicherheitshinweise (S-Sätze) enthalten;
-- 3. Informationspflichten gegenüber dem Verwender der Gifte betreffend deren bestimmungsgemäßen Gebrauch bei der Behandlung von Pflanzen oder Pflanzenerzeugnissen, insbesondere solchen, die zum Verzehr durch Menschen oder Nutztiere bestimmt sind;
-- 4. Informationspflichten gegenüber dem Erwerber von Pflanzen oder Pflanzenerzeugnissen, die mit Giften behandelt worden sind und deshalb nicht zum Verzehr durch Menschen oder Nutztiere bestimmt sind.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40136313","since":"2012-03-01","amended_by":"BGBl. I Nr. 7/2012"} -->
@@ -967,7 +957,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (5) Bis zum Inkrafttreten des Bundesgesetzes BGBl I Nr. 109/2015 können Betriebe und andere selbständige berufsmäßige Verwender für Stoffe und Gemische, die mit „Akute Toxizität“ der Kategorie 3 eingestuft sind, eine Meldung gemäß § 41 Abs. 5 in der Fassung BGBl. I Nr. 14/2015 unter den dort festgelegten Bedingungen machen.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40173850","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
+<!-- {"label":"§ 77","id":"NOR40173851","since":"2015-11-26","amended_by":"BGBl. I Nr. 109/2015"} -->
 
 **Inkrafttreten**
 § 77. (1) Dieses Bundesgesetz tritt mit 1. März 1997 in Kraft. Gleichzeitig treten das Chemikaliengesetz, BGBl. Nr. 326/1987, und das Waschmittelgesetz, BGBl. Nr. 300/1984, außer Kraft.
