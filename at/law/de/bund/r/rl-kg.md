@@ -13,11 +13,11 @@ language_status: "official"
 # Rechnungslegungs-Kontrollgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40146523","since":"2013-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40173270","since":"2015-11-26","amended_by":"BGBl. I Nr. 98/2015"} -->
 
 **1. Abschnitt: Kontrollbehörde**
 **FMA**
-§ 1. (1) Die FMA ist Kontrollbehörde für die Einhaltung von Rechnungslegungsvorschriften durch Unternehmen, deren Wertpapiere zum Handel an einem geregelten Markt im Inland zugelassen sind (Unternehmen). Sie hat nach Maßgabe des öffentlichen Interesses an der Richtigkeit der Finanzberichterstattung eine Prüfung der Rechnungslegung eines Unternehmens selbst vorzunehmen oder durch die Prüfstelle gemäß § 3 Abs. 3 anzuordnen. Der Prüfungsumfang für die Prüfstelle ist in der Prüfungsanordnung festzulegen.
+§ 1. (1) Die FMA ist Kontrollbehörde für die Einhaltung von Rechnungslegungsvorschriften durch Unternehmen, deren Herkunftsmitgliedstaat gemäß § 81a Abs. 1 Z 7 BörseG Österreich ist. Sie hat nach Maßgabe des öffentlichen Interesses an der Richtigkeit der Finanzberichterstattung eine Prüfung der Rechnungslegung eines Unternehmens selbst vorzunehmen oder durch die Prüfstelle gemäß § 3 Abs. 3 anzuordnen. Der Prüfungsumfang für die Prüfstelle ist in der Prüfungsanordnung festzulegen.
 (2) Die FMA hat einen jährlichen Prüfplan für Prüfungen gemäß § 2 Abs. 1 Z 2 zu erstellen. Sie hat jährliche Prüfungsschwerpunkte festzulegen und diese zu veröffentlichen. Die Prüfstelle hat der FMA hierfür Vorschläge zu erstatten.
 (3) Die FMA hat die Vollziehung dieses Bundesgesetzes in der Geschäftsordnung gemäß § 6 FMABG zu berücksichtigen.
 
