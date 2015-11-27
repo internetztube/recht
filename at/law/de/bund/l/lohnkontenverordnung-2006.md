@@ -13,7 +13,7 @@ language_status: "official"
 # Lohnkontenverordnung 2006
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40148897","since":"2013-03-27","amended_by":"BGBl. II Nr. 84/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40176371","since":"2015-11-27","amended_by":"BGBl. II Nr. 383/2015"} -->
 
 § 1. (1) Folgende Daten sind fortlaufend in das Lohnkonto einzutragen:
 - 1. Der gezahlte Arbeitslohn (einschließlich sonstiger Bezüge und Vorteile im Sinne des § 25 EStG 1988) ohne jeden Abzug unter Angabe des Zahltages und des Lohnzahlungszeitraumes,
@@ -28,20 +28,23 @@ language_status: "official"
 - 10. sofern der Arbeitgeber Betriebsstätten in mehreren Gemeinden hat, die Betriebsstätte gemäß § 4 des Kommunalsteuergesetzes 1993 und der Zeitraum, in dem der Arbeitnehmer bei dieser Betriebsstätte tätig ist, sowie die jeweils erhebungsberechtigte Gemeinde gemäß § 7 des Kommunalsteuergesetzes 1993,
 - 11. die Bemessungsgrundlage für den Dienstgeberbeitrag gemäß § 41 des Familienlastenausgleichsgesetzes 1967 und für den Zuschlag zum Dienstgeberbeitrag gemäß § 122 des Wirtschaftskammergesetzes 1998 sowie die geleisteten Beiträge,
 - 12. die Bezeichnung des für den Arbeitnehmer zuständigen Sozialversicherungsträgers,
-- 13. die Kalendermonate in denen der Arbeitnehmer im Werkverkehr (§ 26 Z 5 EStG 1988) befördert wird und die Kalendermonate in denen dem Arbeitnehmer ein arbeitgebereigenes Kraftfahrzeug für Fahrten zwischen Wohnung und Arbeitsstätte zur Verfügung gestellt wird, und
-- 14. der erhöhte Pensionistenabsetzbetrag (§ 33 Abs. 6 Z 1 EStG 1988).
+- 13. die Kalendermonate in denen der Arbeitnehmer im Werkverkehr (§ 26 Z 5 EStG 1988) befördert wird und die Kalendermonate in denen dem Arbeitnehmer ein arbeitgebereigenes Kraftfahrzeug für Fahrten zwischen Wohnung und Arbeitsstätte zur Verfügung gestellt wird,
+- 14. der erhöhte Pensionistenabsetzbetrag (§ 33 Abs. 6 Z 1 EStG 1988),
+- 15. Mitarbeiterrabatte gemäß § 3 Abs. 1 Z 21 EStG 1988, die im Einzelfall 20% übersteigen,
+- 16. der Pauschbetrag für Werbungskosten gemäß § 17 Abs. 6 EStG 1988 iVm § 1 Z 11 der Verordnung des Bundesministers für Finanzen über die Aufstellung von Durchschnittssätzen für Werbungskosten.
 (2) Die Daten der Z 1 bis 4 sind getrennt nach
-- - Bezügen, die nach dem Tarif (§ 66 EStG 1988), und
-- - Bezügen, die nach festen Steuersätzen (§ 67 EStG 1988) zu versteuern sind,
+- – Bezügen, die nach dem Tarif (§ 66 EStG 1988), und
+- – Bezügen, die nach festen Steuersätzen (§ 67 EStG 1988) zu versteuern sind,
 einzutragen.
-(3) Die in § 46 des Familienlastenausgleichsgesetzes 1967 genannten Gebietskörperschaften und Krankenanstalten haben im Lohnkonto einzutragen, ob sie für den Arbeitnehmer im Kalendermonat den Aufwand an Familienbeihilfe aus eigenen Mitteln zu tragen haben oder zu tragen hätten.
+(Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 383/2015)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40127675","since":"2011-03-15","amended_by":"BGBl. II Nr. 92/2011"} -->
+<!-- {"label":"§ 2","id":"NOR40176372","since":"2015-11-27","amended_by":"BGBl. II Nr. 383/2015"} -->
 
 § 2. Folgende Bezüge, die nicht zum steuerpflichtigen Arbeitslohn gehören (§§ 3 und 26 EStG 1988), sind in das Lohnkonto aufzunehmen:
-- 1. Die steuerfreien Bezüge gemäß §§ 3 Abs. 1 Z 4 lit. a, 5 lit. a und c, 8, 9, 10, 11, 12, 15 lit. a, b und c, 16, soweit es sich um freiwillige Zuwendungen zur Beseitigung von Katastrophenschäden handelt, 22, 23, 24 und 30 EStG 1988 und
-- 2. die steuerfreien Bezüge gemäß § 3 Abs. 1 Z 16b EStG 1988, die nicht steuerbaren Leistungen gemäß § 26 Z 4 EStG 1988, soweit es sich um Tagesgelder, Kilometergelder und pauschale Nächtigungsgelder handelt, sowie gemäß § 26 Z 6 und 7 lit. a EStG 1988.
+- 1. Die steuerfreien Bezüge gemäß §§ 3 Abs. 1 Z 4 lit. a, 5 lit. a und c, 8, 9, 10, 11, 12, 15 lit. a, b und c, 16, soweit es sich um freiwillige Zuwendungen zur Beseitigung von Katastrophenschäden handelt, 22, 23, 24 und 30 EStG 1988,
+- 2. die steuerfreien Bezüge gemäß § 3 Abs. 1 Z 16b EStG 1988, die nicht steuerbaren Leistungen gemäß § 26 Z 4 EStG 1988, soweit es sich um Tagesgelder, Kilometergelder und pauschale Nächtigungsgelder handelt, sowie gemäß § 26 Z 6 und 7 lit. a EStG 1988,
+- 3. steuerfreie Mitarbeiterrabatte gemäß § 3 Abs. 1 Z 21 EStG 1988, die im Einzelfall 20% übersteigen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40067433","since":"2005-08-24"} -->
@@ -54,6 +57,7 @@ einzutragen.
 § 4. Die Daten gemäß § 76 Abs. 1 EStG 1988 sowie gemäß Abs. 1 und 2 dieser Verordnung brauchen für Arbeitnehmer, die im Inland weder der beschränkten noch der unbeschränkten Steuerpflicht unterliegen, insoweit nicht in einem Lohnkonto angeführt werden, als sie aus anderen Aufzeichnungen des Arbeitgebers hervorgehen. Dies gilt nicht für Arbeitnehmer, die von inländischen Arbeitgebern ins Ausland entsendet werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40067436","since":"2005-08-24"} -->
+<!-- {"label":"§ 5","id":"NOR40176373","since":"2015-11-27","amended_by":"BGBl. II Nr. 383/2015"} -->
 
-§ 5. Diese Verordnung ist auf Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 2005 enden.
+§ 5. (1) Diese Verordnung ist auf Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 2005 enden.
+(2) Die Verordnung des Bundesministers für Finanzen, mit der Daten, die in ein Lohnkonto einzutragen sind, sowie Erleichterungen bei der Lohnkontenführung für das Kalenderjahr 2005 festgelegt werden (Lohnkontenverordnung 2005), BGBl. II Nr. 116/2005, tritt außer Kraft.
