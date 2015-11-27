@@ -30,7 +30,7 @@ language_status: "official"
   - e) der Betreiber des Berechtigungs- und Protokollierungssystems (§ 20).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40170381","since":"2015-05-15"} -->
+<!-- {"label":"§ 2","id":"NOR40176230","since":"2015-11-27","amended_by":"BGBl. II Nr. 373/2015"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung bedeuten:
@@ -40,6 +40,7 @@ language_status: "official"
   - b) „EIS Structured“ jene ELGA-Interoperabilitätsstufe bezeichnet wird, bei der der Kopfteil standardkonform (Z 1) gemäß § 16 Abs. 1 strukturiert und codiert ist und die in den Hauptteil eingebundenen ELGA-Gesundheitsdaten eine einheitliche Gliederung der Inhalte aufweisen, die mit den Vorgaben von „EIS Enhanced“ oder „EIS Full Support“ übereinstimmt.
   - c) „EIS Enhanced“ jene ELGA-Interoperabilitätsstufe bezeichnet wird, bei der sowohl Kopfteil als auch Hauptteil von ELGA-Gesundheitsdaten standardkonform (Z 1) strukturiert sind, der Hauptteil jedoch nicht oder nicht vollständig gemäß § 16 Abs. 1 codiert ist.
   - d) „EIS Full Support“ jene ELGA-Interoperabilitätsstufe bezeichnet wird, bei der sowohl Kopfteil als auch Hauptteil von ELGA-Gesundheitsdaten standardkonform (Z 1) strukturiert sind und auch die im Hauptteil enthaltenen Informationen gemäß § 16 Abs. 1 vollständig codiert sind.
+- 2a. „Komponentenverfügbarkeit“: die Verfügbarkeit aller Funktionen einer ELGA-Komponente am Ausgang des Rechenzentrums des Betreibers.
 - 3. „Konformitätskriterium“: die in den Implementierungsleitfäden enthaltenen Angaben, ob Felder verwendet werden müssen, verwendet werden dürfen oder verboten sind, wobei mit
   - a) „Konformitätskriterium [M]“ jene Felder bezeichnet werden, für die
     - aa) tatsächliche Werte angegeben werden müssen und
@@ -63,11 +64,18 @@ angegeben werden dürfen,
     - bb) Gründe, weshalb keine tatsächlichen Werte angegeben werden können,
 angegeben werden dürfen,
   - f) „Konformitätskriterium [C]“ jene Felder bezeichnet werden, deren zulässige Verwendung von weiteren, in der Folge angegebenen Voraussetzungen, abhängig ist.
+- 3a. „Sicherheitstoken“: indirekt personenbezogene Datenstrukturen, die die korrekte Authentifizierung
+  - a) bei der Zuweisung (§ 14 Abs. 2 Z 1 lit. b GTelG 2012) oder
+  - b) innerhalb eines bestimmten Zeitraumes ohne neuerliche Identitätsprüfung gemäß § 18 Abs. 4 GTelG 2012 (§ 18 Abs. 6 GTelG 2012)
+sicherstellen.
+- 3b. „Wiederherstellungspunkt“: der Zeitpunkt einer Sicherungskopie in Bezug auf die zu sichernden Daten.
 - 4. „Terminologie“: eine Sammlung von Fachausdrücken und zulässigen Werten eines Fachgebietes in einer Form, die automationsunterstützt verwendet werden kann.
 - 5. „Widerspruch“ („Opt-Out“): Willenserklärung gemäß § 15 Abs. 2 des Gesundheitstelematikgesetzes 2012 (GTelG 2012), BGBl. I Nr. 111/2012, in der Fassung der DSG-Novelle 2014, BGBl. I Nr. 83/2013, ungeachtet dessen, ob sie
   - a) schriftlich vor der Widerspruchstelle oder elektronisch im Wege des Zugangsportals eingebracht wurde und
   - b) sich auf alle oder einzelne Arten von ELGA-Gesundheitsdaten (§ 2 Z 9 GTelG 2012) bezieht.
-- 6. „Widerruf“: Willenserklärung gemäß § 15 Abs. 4 GTelG 2012, mit der ein Widerspruch (§ 2 Z 5) rückgängig gemacht wird.
+- 6. „Widerruf“: Willenserklärung gemäß § 15 Abs. 4 GTelG 2012, mit der ein Widerspruch (§ 2 Z 5) rückgängig gemacht wird, ungeachtet dessen, ob sie
+  - a) schriftlich vor der Widerspruchstelle oder elektronisch im Wege des Zugangsportals eingebracht wurde und
+  - b) sich auf den gesamten Widerspruch oder einen Teil des Widerspruchs (§ 2 Z 5) bezieht.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40170382","since":"2015-05-15"} -->
@@ -87,7 +95,7 @@ angegeben werden dürfen,
 - 8. Anfragen, die nicht in den Aufgabenbereich der Widerspruchstelle fallen, an die richtige Stelle gemäß § 6 Abs. 1 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 (AVG), BGBl. I Nr. 51/1991, in der Fassung des Verwaltungsgerichtsbarkeits-Anpassungsgesetzes-Inneres, BGBl. I Nr. 161/2013, zu verweisen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40170383","since":"2015-05-15"} -->
+<!-- {"label":"§ 4","id":"NOR40176231","since":"2015-11-27","amended_by":"BGBl. II Nr. 373/2015"} -->
 
 **Form von Widersprüchen und Widerrufen**
 § 4. (1) Widersprüche können über das Zugangsportal gemäß § 23 Abs. 2 Z 2 GTelG 2012 abgegeben werden. Für Widersprüche, die schriftlich abgegeben werden, kann schriftlich oder telefonisch ein Formular bei der Serviceline (§ 8) angefordert werden. Die Bundesministerin für Gesundheit kann dieses Formular auch unter www.gesundheit.gv.at zur Verfügung stellen.
@@ -109,8 +117,9 @@ angegeben werden dürfen,
 - 1. ein Nachweis der Vertretungsvollmacht bzw. der Eigenschaft als berufsmäßige Parteienvertreterin/berufsmäßiger Parteienvertreter dem Widerspruchformular, das postalisch an die Widerspruchstelle übermittelt wird, beigelegt sein,
 - 2. zur eindeutigen Identifizierung der Vertreterin/des Vertreters eine Kopie ihres/seines amtlichen Lichtbildausweises beigelegt sein sowie
 - 3. die Willenserklärung eigenhändig von der Vertreterin/vom Vertreter unterschrieben sein.
-(6) Eine Willenserklärung, die elektronisch ohne qualifizierte Signatur gemäß § 2 Z 3a des Signaturgesetzes, BGBl. I Nr. 190/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2010, abgegeben wird, ist nicht geeignet den Nachweis der eindeutigen Identität zu erbringen.
+(6) Eine Willenserklärung, die elektronisch ohne qualifizierte Signatur gemäß § 2 Z 3a des Signaturgesetzes (SigG), BGBl. I Nr. 190/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2010, abgegeben wird, ist nicht geeignet den Nachweis der eindeutigen Identität zu erbringen.
 (7) Bei Zweifeln über die Identität einer ELGA-Teilnehmerin/eines ELGA-Teilnehmers bzw. der Vertreterin/des Vertreters sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991, insbesondere dessen § 13, anzuwenden. Zur Überprüfung der Identität sind gemäß § 17 E-GovG die Angaben zu verwenden, die in den nach den Regeln der Amtshilfe (Art. 22 B-VG) zur Verfügung stehenden Registern enthalten sind.
+(8) Widersprüche gemäß § 15 Abs. 2 GTelG 2012 und Widerrufe gemäß § 15 Abs. 4 GTelG 2012 können nur ausdrücklich erklärt werden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40170384","since":"2015-05-15"} -->
@@ -183,13 +192,14 @@ angegeben werden dürfen,
 (4) Die ELGA-Ombudsstelle hat so rechtzeitig ihren Betrieb aufzunehmen, dass die Aufgaben gemäß Abs. 3 erfüllt werden können, sobald ELGA-Gesundheitsdaten in ELGA verfügbar sind. Dabei kann es gemäß § 21 Abs. 1 bis 3 regional zu zeitlich unterschiedlichen Inbetriebnahmen kommen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40170390","since":"2015-05-15"} -->
+<!-- {"label":"§ 11","id":"NOR40176232","since":"2015-11-27","amended_by":"BGBl. II Nr. 373/2015"} -->
 
 **Koordinierungsstelle**
 § 11. (1) Für die Mitarbeiter/innen der ELGA-Ombudsstelle wird eine Koordinierungsstelle im Bundesministerium für Gesundheit eingerichtet.
 (2) Die Aufgaben der Koordinierungsstelle sind insbesondere:
 - 1. Ansprechstelle für die Angelegenheiten der ELGA-Ombudsstelle sowie
 - 2. Erstellen eines jährlichen Tätigkeitsberichts für das vorangegangene Kalenderjahr.
+(3) Der Tätigkeitsbericht ist den ELGA-Systempartnern (§ 2 Z 11 GTelG 2012) und den dezentralen Standorten der ELGA-Ombudsstelle zur Kenntnisnahme zu übermitteln sowie auf www.bmg.gv.at zu veröffentlichen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40170391","since":"2015-05-15"} -->
@@ -206,7 +216,7 @@ angegeben werden dürfen,
 (6) Die Zugriffe auf ELGA-Gesundheitsdaten durch Mitarbeiter/innen der ELGA-Ombudsstelle sind vom Protokollierungssystem gemäß § 22 Abs. 2 GTelG 2012 zu erfassen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40170392","since":"2015-05-15"} -->
+<!-- {"label":"§ 13","id":"NOR40176233","since":"2015-11-27","amended_by":"BGBl. II Nr. 373/2015"} -->
 
 **Überprüfung der Identität von ELGA-Teilnehmer/inne/n bzw. ihren Stellvertreter/inne/n**
 § 13. (1) Die eindeutige Identität von ELGA-Teilnehmer/inne/n bzw. ihren Vertreter/inne/n ist der ELGA-Ombudsstelle nachzuweisen:
@@ -217,14 +227,18 @@ angegeben werden dürfen,
   - c) der eindeutigen Identität der/des Vertretenen mittels Kopie eines amtlichen Lichtbildausweises der /des Vertretenen oder
 - 3. schriftlich auf dem Postweg von ELGA-Teilnehmer/inne/n durch Angabe
   - a) des Namens sowie allfälliger akademischer Grade der ELGA-Teilnehmerin/des ELGA-Teilnehmers,
-  - b) des Geschlechtes und des Geburtsdatums der ELGA-Teilnehmerin/des ELGA-Teilnehmers,
-  - c) der Anschrift der ELGA-Teilnehmerin/des ELGA-Teilnehmers für die Zustellung von Schriftstücken auf postalischem Weg sowie
-  - d) der Telefonnummer, Anschrift oder E-Mailadresse der ELGA-Teilnehmerin/des ELGA-Teilnehmers für Rückfragen oder
-- 4. schriftlich auf dem Postweg von Vertreter/inne/n
-  - a) durch Nachweis ihrer eigenen eindeutigen Identität mittels Kopie eines amtlichen Lichtbildausweises und eigenhändiger Unterschrift,
-  - b) durch Nachweis der ihnen eingeräumten Vertretungsmacht durch Vorlage entsprechender Dokumente,
-  - c) durch Nachweis der eindeutigen Identität der/des Vertretenen mittels Kopie eines amtlichen Lichtbildausweises der/des Vertretenen sowie
-  - d) durch Angabe ihrer Telefonnummer, Anschrift oder E-Mailadresse für Rückfragen.
+  - b) des Geschlechts, des Geburtsdatums und des Geburtsortes der ELGA-Teilnehmerin/des ELGA-Teilnehmers sowie
+  - c) der Telefonnummer, Anschrift oder E-Mailadresse der ELGA-Teilnehmerin/des ELGA-Teilnehmers für Rückfragen oder
+- 4. schriftlich auf dem Postweg von Vertreter/inne/n durch Angabe
+  - a) des Namens sowie allfälliger akademischer Grade der Vertreterin/des Vertreters,
+  - b) des Geschlechts, des Geburtsdatums und des Geburtsortes der Vertreterin/des Vertreters sowie
+  - c) der Telefonnummer, Anschrift oder E-Mailadresse der Vertreterin/des Vertreters für Rückfragen.
+(1a) Der Anfrage, die postalisch an die ELGA-Ombudsstelle übermittelt wird, muss zur eindeutigen Identifizierung der ELGA-Teilnehmerin/des ELGA-Teilnehmers eine Kopie eines amtlichen Lichtbildausweises beigelegt werden. Die Anfrage muss darüber hinaus eigenhändig unterschrieben sein.
+(1b) Im Falle der Vertretung müssen
+- 1. ein Nachweis der Vertretungsvollmacht bzw. der Eigenschaft als berufsmäßige Parteienvertreterin/berufsmäßiger Parteienvertreter der Anfrage, die postalisch an die ELGA-Ombudsstelle übermittelt wird, beigelegt sein,
+- 2. zur eindeutigen Identifizierung der Vertreterin/des Vertreters eine Kopie ihres/seines amtlichen Lichtbildausweises beigelegt sein sowie
+- 3. die Anfrage eigenhändig von der Vertreterin/vom Vertreter unterschrieben sein.
+(1c) Eine Anfrage, die elektronisch ohne qualifizierte Signatur gemäß § 2 Z 3a SigG abgegeben wird, ist nicht geeignet den Nachweis der eindeutigen Identität zu erbringen.
 (2) Über die Identitätsfeststellungen gemäß Abs. 1 hat die ELGA-Ombudsstelle schriftliche Aufzeichnungen zu führen. Diese sind vom Bundesministerium für Gesundheit regelmäßig risikobasierten Kontrollen zu unterziehen.
 (3) Auskünfte über ELGA-Gesundheitsdaten sowie Protokolldaten gemäß § 22 GTelG 2012, die gemäß Abs. 1 Z 3 und 4 angefragt werden, dürfen nur erteilt werden, wenn sich die ELGA-Ombudsstelle – soweit organisatorisch möglich – unter Wahrung eines Vier-Augen-Prinzips von der eindeutigen Identität der anfragenden ELGA-Teilnehmerin/des anfragenden ELGA-Teilnehmers überzeugt hat. Sind in der ELGA-Ombudsstelle regelmäßig weniger als zwei Personen tätig, so hat die ELGA-Ombudsstelle mittels eines adäquaten innerorganisatorischen und schriftlich festgelegten Kontrollmechanismus die Durchführung der Identitätsfeststellungen gemäß Abs. 1 zu kontrollieren und sicherzustellen. Über die Identitätsfeststellungen sowie über die Durchführung eines innerorganisatorischen Kontrollmechanismus hat die ELGA-Ombudsstelle schriftliche Aufzeichnungen zu führen. Die Bundesministerin für Gesundheit hat dafür zu sorgen, dass regelmäßig risikobasierte Kontrollen durchgeführt werden.
 
@@ -265,31 +279,168 @@ zu erfassen.
 (4) Aktualisierungen der Liste nicht verschreibungspflichtiger Arzneimittel sind von der Bundesministerin für Gesundheit unter www.gesundheit.gv.at zu veröffentlichen. Aktualisierte Listen dürfen ab dem Tag ihrer Veröffentlichung verwendet werden, spätestens sechs Monate nach ihrer Veröffentlichung müssen sie verwendet werden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40170395","since":"2015-05-15"} -->
+<!-- {"label":"§ 16","id":"NOR40176234","since":"2015-11-27","amended_by":"BGBl. II Nr. 373/2015"} -->
 
 **Implementierungsleitfäden**
 § 16. (1) Inhalt, Struktur, Format und Codierung von ELGA-Gesundheitsdaten (§ 2 Z 9 lit. a und b GTelG 2012) sind in den folgenden Implementierungsleitfäden festgelegt:
-- 1. Allgemeiner CDA-Implementierungsleitfaden (Version 2.05),
-- 2. Implementierungsleitfaden Entlassungsbrief Ärztlich (Version 2.05),
-- 3. Implementierungsleitfaden Entlassungsbrief Pflege (Version 2.05),
-- 4. Implementierungsleitfaden Laborbefund (Version 2.05),
-- 5. Implementierungsleitfaden Befund bildgebender Diagnostik (Version 2.05),
-- 6. Implementierungsleitfaden XDS Metadaten (Version 2.05) sowie
-- 7. Implementierungsleitfaden E-Medikation (Version 2.05).
-(2) Die Implementierungsleitfäden gemäß Abs. 1, deren Prüfsummen sowie ihre eindeutigen Kennungen (OID gemäß § 10 Abs. 5 GTelG 2012) sind von der Bundesministerin für Gesundheit unter www.gesundheit.gv.at zu veröffentlichen. Der Zeitpunkt der Veröffentlichung sowie die Aktualisierung im Gesundheitsportal sind im Amtsblatt der Wiener Zeitung zu publizieren.
-(3) Medizinische Dokumente und Medikationsdaten haben alle Felder zu enthalten, die in den Implementierungsleitfäden mit den Konformitätskriterien „Mandatory“ (M) „Required“ (R) bezeichnet sind. Die eingehaltene ELGA-Interoperabilitätsstufe ergibt sich aus der tatsächlichen Verwendung von Feldern, die in den Implementierungsleitfäden mit den Konformitätskriterien „Mandatory“ (M) und „Required“ (R) bezeichnet sind.
-(4) Aktualisierungen der Implementierungsleitfäden einschließlich ihrer neuen Versionsbezeichnungen sind von der Bundesministerin für Gesundheit gemäß Abs. 2 jeweils zum Beginn oder zur Mitte eines Kalenderjahres zu veröffentlichen. Aktualisierte Implementierungsleitfäden dürfen ab dem Tag ihrer Veröffentlichung verwendet werden, spätestens 18 Monate nach ihrer Veröffentlichung müssen sie verwendet werden, sofern dies gemäß Abs. 3 erforderlich ist.
+- 1. Allgemeiner CDA-Implementierungsleitfaden (Version 2.06),
+- 2. Implementierungsleitfaden Entlassungsbrief Ärztlich (Version 2.06),
+- 3. Implementierungsleitfaden Entlassungsbrief Pflege (Version 2.06),
+- 4. Implementierungsleitfaden Laborbefund (Version 2.06),
+- 5. Implementierungsleitfaden Befund bildgebender Diagnostik (Version 2.06),
+- 6. Implementierungsleitfaden XDS Metadaten (Version 2.06),
+- 7. Implementierungsleitfaden E-Medikation (Version 2.06) sowie
+- 8. Implementierungsleitfaden Pflegesituationsbericht (Version 2.06).
+(2) Medizinische Dokumente und Medikationsdaten haben alle Felder zu enthalten, die in den Implementierungsleitfäden mit den Konformitätskriterien „Mandatory“ (M) „Required“ (R) bezeichnet sind. Die eingehaltene ELGA-Interoperabilitätsstufe ergibt sich aus der tatsächlichen Verwendung von Feldern, die in den Implementierungsleitfäden mit den Konformitätskriterien „Mandatory“ (M) und „Required“ (R) bezeichnet sind.
+(3) Die Implementierungsleitfäden gemäß Abs. 1, deren Prüfsummen sowie ihre eindeutigen Kennungen (OID gemäß § 10 Abs. 5 GTelG 2012) sind von der Bundesministerin für Gesundheit unter www.gesundheit.gv.at zu veröffentlichen.
+(4) Aktualisierungen, die Konformitätskriterien „Mandatory“ (M) und „Required“ (R) betreffen („Hauptversionen“) sind im Rahmen dieser Verordnung kundzumachen. Andere Aktualisierungen („Nebenversionen“) dürfen auch ohne Änderung dieser Verordnung unter www.gesundheit.gv.at veröffentlicht und verwendet werden. Hauptversionen und erstmalig in die Verordnung aufgenommene Implementierungsleitfäden dürfen mit Inkrafttreten dieser Verordnung verwendet werden, spätestens nach einer Übergangsfrist von 18 Monaten müssen sie verwendet werden, sofern dies gemäß Abs. 2 erforderlich ist.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40170396","since":"2015-05-15"} -->
+<!-- {"label":"§ 17","id":"NOR40176235","since":"2015-11-27","amended_by":"BGBl. II Nr. 373/2015"} -->
 
 **Terminologien**
 § 17. (1) Terminologien sowie ihre eindeutigen Kennungen (OID gemäß § 10 Abs. 5 GTelG 2012) werden als kontrollierte Vokabulare in elektronischer Form von der Bundesministerin für Gesundheit unter www.gesundheit.gv.at veröffentlicht.
 (2) Aktualisierte Terminologien sind von der Bundesministerin für Gesundheit gemäß Abs. 1 zu veröffentlichen.
-(3) Sofern eine Pflicht zur Verwendung von Daten im Sinne von § 14 oder § 16 Abs. 3 besteht, sind auch die dafür erforderlichen Terminologien verpflichtend zu verwenden.
+(3) Sofern eine Pflicht zur Verwendung von Daten im Sinne von § 14 oder § 16 Abs. 2 besteht, sind auch die dafür erforderlichen Terminologien verpflichtend zu verwenden.
+
+## § 17a
+<!-- {"label":"§ 17a","id":"NOR40176241","since":"2015-11-27"} -->
+
+**Zeitliche Verfügbarkeit**
+§ 17a. (1) Beim Betrieb von ELGA-Komponenten (§ 24 GTelG 2012) ist darauf zu achten, dass die Verfügbarkeit von ELGA, insbesondere auch außerhalb der Kernzeit (Abs. 2 Z 1), so hoch wie möglich ist.
+(2) Die Betreiber von ELGA-Komponenten (§ 24 GTelG 2012) haben dafür zu sorgen, dass
+- 1. die Komponentenverfügbarkeit (§ 2 Z 2a) während der Kernzeit, d.h. an Werktagen, die
+  - a) ein Montag, Dienstag, Mittwoch oder Donnerstag sind, in der Zeit von 8:30 Uhr bis 16:30 Uhr oder
+  - b) ein Freitag sind, in der Zeit von 8:30 Uhr bis 13:30 Uhr
+bis auf maximal elf Stunden pro Kalendervierteljahr immer gegeben ist und
+- 2. die Reaktion auf Störungen und sonstige Anfragen so schnell wie möglich zu erfolgen hat.
+(3) Die Betreiber von ELGA-Komponenten (§ 24 GTelG 2012) haben dafür zu sorgen, dass der Zeitraum zwischen zwei Wiederherstellungspunkten so gering wie möglich ist, jedenfalls aber 30 Stunden nicht übersteigt.
+(4) Die Betreiber von ELGA-Komponenten (§ 24 GTelG 2012) haben die Wiederherstellung gesicherter Daten mindestens einmal jährlich zu testen. Dies ist gemäß § 8 GTelG 2012 zu dokumentieren.
+
+## § 17b
+<!-- {"label":"§ 17b","id":"NOR40176242","since":"2015-11-27"} -->
+
+**Sicherheitsanforderungen und Zugriffsschutz**
+§ 17b. (1) Zur Einhaltung der Sicherheitsanforderungen und Gewährleistung des erforderlichen Zugriffsschutzes bedarf es der Einhaltung von
+- 1. organisatorischen Sicherheitsanforderungen (§§ 17c bis 17e),
+- 2. technischen Sicherheitsanforderungen (§ 17f),
+- 3. Sicherheitsanforderungen an die Identifikation (§ 17g),
+- 4. Sicherheitsanforderungen für Testumgebungen (§ 17h),
+- 5. baulichen Sicherheitsanforderungen (§ 17i) sowie
+- 6. Sicherheitsanforderungen an das Personal (§ 17j).
+(2) Die Betreiber von ELGA-Komponenten (§ 24 GTelG 2012) haben
+- 1. die in den §§ 17c bis 17j vorgesehenen Sicherheitsanforderungen auch hinsichtlich aller Dienste, die zur Kommunikation zwischen den ELGA-Komponenten (§ 24 GTelG 2012) erforderlich sind, einzuhalten sowie
+- 2. die Einhaltung der genannten Sicherheitsanforderungen laufend zu überwachen.
+
+## § 17c
+<!-- {"label":"§ 17c","id":"NOR40176243","since":"2015-11-27","amended_by":"BGBl. II Nr. 373/2015"} -->
+
+**Beauftragte/r für die Informationssicherheit**
+§ 17c. (1) Die Betreiber von ELGA-Komponenten (§ 24 GTelG 2012) haben aus ihren Mitarbeiter/innen eine/n Beauftragte/n für die Informationssicherheit zu benennen.
+(2) Mitarbeiter/innen haben Sicherheitszwischenfälle und -probleme, die direkt oder indirekt eine Gefährdung von ELGA bedingen können, unmittelbar der/dem Beauftragten für die Informationssicherheit zu melden, die/der diese Informationen gegebenenfalls den Beauftragten anderer Betreiber übermittelt.
+(3) Die Betreiber von ELGA-Komponenten (§ 24 GTelG 2012) dürfen folgende Informationen auch mit Koordinationsnetzen zur IT-Sicherheit, die von Auftraggebern des öffentlichen Bereichs (§ 5 DSG 2000) betrieben werden, austauschen:
+- 1. Warnungen vor Sicherheitslücken sowie
+- 2. Lösungsansätze zur Schließung von Sicherheitslücken.
+
+## § 17d
+<!-- {"label":"§ 17d","id":"NOR40176244","since":"2015-11-27"} -->
+
+**Risikomanagement**
+§ 17d. (1) Zur Einhaltung eines Risikomanagements sind alle Betreiber von ELGA-Komponenten (§ 24 GTelG 2012) verpflichtet.
+(2) Das Risikomanagement umfasst insbesondere:
+- 1. die Erfassung von Sicherheitsrisiken,
+- 2. die Bewertung von Sicherheitsrisiken,
+- 3. die angemessene Reaktion auf Sicherheitsrisiken sowie
+- 4. die Dokumentation der Reaktion gemäß § 8 GTelG 2012.
+
+## § 17e
+<!-- {"label":"§ 17e","id":"NOR40176245","since":"2015-11-27"} -->
+
+**Sicherheitsanforderungen an Prozesse**
+§ 17e. (1) Die Betreiber von ELGA-Komponenten (§ 24 GTelG 2012) haben am Ticket-System der Serviceline (§ 8) teilzunehmen. Die Serviceline (§ 8) hat auf eine möglichst effiziente Abwicklung zu achten.
+(2) Die Betreiber von ELGA-Komponenten (§ 24 GTelG 2012) haben die Betriebsprozesse zur
+- 1. Erfassung von IT-Sicherheitszwischenfällen,
+- 2. Reaktion auf IT-Sicherheitsprobleme,
+- 3. Änderung der technischen Infrastruktur von ELGA-Komponenten,
+- 4. Eingliederung und Ausrollung neuer Software,
+- 5. Authentifizierung von Benutzern sowie
+- 6. Aufrechterhaltung der Betriebskontinuität
+gemäß § 8 GTelG 2012 zu dokumentieren.
+
+## § 17f
+<!-- {"label":"§ 17f","id":"NOR40176246","since":"2015-11-27","amended_by":"BGBl. II Nr. 373/2015"} -->
+
+**Technische Sicherheitsanforderungen**
+§ 17f. (1) Die Betreiber von ELGA-Komponenten (§ 24 GTelG 2012) haben für die Aktualität der für Zwecke von ELGA eingesetzten Software zu sorgen.
+(2) Die Betreiber von ELGA-Komponenten (§ 24 GTelG 2012) haben durch geeignete technische Maßnahmen dafür zu sorgen, dass die von ihnen weitergegebenen Daten frei von Viren oder anderer Schadsoftware sind.
+(3) ELGA-Gesundheitsdiensteanbieter und Betreiber von ELGA-Komponenten (§ 24 GTelG 2012) dürfen, bei der Weitergabe von Gesundheitsdaten an Betreiber von ELGA-Komponenten (§ 24 GTelG 2012), nur die von diesen Betreibern zur Verfügung gestellten Zertifikate verwenden.
+(4) Die Betreiber von ELGA-Komponenten (§ 24 GTelG 2012) haben die Ausführungsbestimmungen der in Abs. 3 angeführten Zertifikate gemäß § 8 GTelG 2012 zu dokumentieren.
+(5) Die Betreiber von ELGA-Komponenten (§ 24 GTelG 2012) haben die zeitliche Synchronität der ELGA-Komponenten zu gewährleisten.
+(6) Zu entsorgende Datenträger und Unterlagen sind so zu zerstören, dass sie nicht mehr gelesen werden können. Die verwendete Methode ist gemäß § 8 GTelG 2012 zu dokumentieren.
+(7) Endgeräte, über die ELGA genutzt werden kann, sind vor unbefugtem Zugang und Gebrauch zu schützen.
+
+## § 17g
+<!-- {"label":"§ 17g","id":"NOR40176247","since":"2015-11-27","amended_by":"BGBl. II Nr. 373/2015"} -->
+
+**Sicherheitsanforderungen an die Authentifizierung**
+§ 17g. (1) Zur Sicherstellung der bereits erfolgten Authentifizierung dürfen indirekt personenbezogene Sicherheitstoken verwendet werden.
+(2) Sicherheitstoken gemäß Abs. 1 dürfen folgende Datenarten umfassen:
+- 1. die eindeutige Kennung des Softwareservices, das den Sicherheitstoken ausgestellt hat,
+- 2. das Datum sowie den Zeitpunkt der Identitätsfeststellung,
+- 3. das bereichsspezifische Personenkennzeichen „GH“ oder eine eindeutige Kennung (OID) des ELGA-Gesundheitsdiensteanbieters,
+- 4. das bereichsspezifische Personenkennzeichen „GH“ oder eine eindeutige Kennung der ELGA-Teilnehmerin/des ELGA-Teilnehmers,
+- 5. die Qualität der Identifikation sowie
+- 6. den Status des Sicherheitstokens.
+(3) Sicherheitstoken dürfen
+- 1. in Netzen gemäß § 6 Abs. 1 Z 1 GTelG 2012 nicht länger als vier Stunden und
+- 2. in allen andere Netzen nicht länger als 20 Minuten
+gültig sein.
+
+## § 17h
+<!-- {"label":"§ 17h","id":"NOR40176248","since":"2015-11-27"} -->
+
+**Sicherheitsanforderungen für Testumgebungen**
+§ 17h. (1) Die Verwendung von ELGA zu Testzwecken darf nicht mit personenbezogenen Echtdaten von Personen gemäß § 15 Abs. 1 Z 1 GTelG 2012 durchgeführt werden.
+(2) Testsysteme sind von Produktivsystemen zu trennen. Die Haltung von Produktivsystemen zu Zwecken der Fehlerbehebung sowie zur Sicherung der Datenqualität und Betriebsstabilität ist zulässig.
+
+## § 17i
+<!-- {"label":"§ 17i","id":"NOR40176249","since":"2015-11-27"} -->
+
+**Bauliche Sicherheitsanforderungen**
+§ 17i. Die Betreiber von ELGA-Komponenten (§ 24 GTelG 2012) haben dafür zu sorgen, dass
+- 1. alle Zutrittsmöglichkeiten zu Räumlichkeiten, in denen sich technische Infrastruktur von ELGA-Komponenten (§ 24 GTelG 2012) befindet, dem technischen Stand entsprechend überwacht werden sowie
+- 2. ein angemessener baulicher und technischer Einbruchsschutz für Räumlichkeiten im Sinne der Z 1 vorgesehen ist.
+
+## § 17j
+<!-- {"label":"§ 17j","id":"NOR40176250","since":"2015-11-27","amended_by":"BGBl. II Nr. 373/2015"} -->
+
+**Sicherheitsanforderungen an das Personal**
+§ 17j. (1) Die Betreiber von ELGA-Komponenten (§ 24 GTelG 2012) haben
+- 1. ihre Mitarbeiter/innen über die einschlägigen Rechtsvorschriften zu belehren,
+- 2. technisch zu gewährleisten, dass es keine Verwendung von Gesundheitsdaten außerhalb der zulässigen Rollen gibt,
+- 3. bei der Vergabe von Benutzerberechtigungen sicherzustellen, dass Mitarbeiter/inne/n nicht einander ausschließende Rollen zugeteilt werden und
+- 4. bei Austritt und Wechsel von Mitarbeiter/inne/n dafür zu sorgen, dass eine vollständige Rücksetzung der Berechtigungen erfolgt.
+(2) Bei der Weitergabe von Authentifizierungsdaten haftet derjenige, der die Authentifizierungsdaten weitergegeben hat.
+(3) Bei Beendigung der Tätigkeit sind allfällige Betriebsmittel, die ELGA-Gesundheitsdaten enthalten können, zurückzustellen.
+(4) Die Mitarbeiter/innen der Betreiber von ELGA-Komponenten (§ 24 GTelG 2012) sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufes anvertrauten oder bekannt gewordenen Tatsachen verpflichtet. Diese Pflicht besteht auch nach Beendigung ihrer Tätigkeit bei dem jeweiligen Betreiber. Insbesondere ist für die Einhaltung der Datenverwendungsgrundsätze gemäß § 6 DSG 2000 sowie der Datensicherheitsmaßnahmen gemäß § 14 DSG 2000 zu sorgen.
+
+## § 17k
+<!-- {"label":"§ 17k","id":"NOR40176251","since":"2015-11-27"} -->
+
+**Meldung**
+§ 17k. (1) Vor Aufnahme des Betriebes von Datenspeichern und Verweisregistern ist der Bundesministerin für Gesundheit eine Meldung mit folgendem Inhalt zu erstatten:
+- 1. Name(n) oder Bezeichnung des Betreibers,
+- 2. die Bezeichnung des Rechtsträgers, wenn der Betreiber keine natürliche Person ist,
+- 3. Identifikatoren des Betreibers einschließlich der eindeutigen elektronischen Kennzeichen gemäß § 8 E-GovG,
+- 4. Angaben zur beruflichen, postalischen und elektronischen Erreichbarkeit des Betreibers,
+- 5. Name und Kontaktdaten der von dem Betreiber berechtigten Personen, die die Ausstellung von Zertifikaten gemäß § 17f Abs. 3 im Namen des Betreibers beantragen dürfen sowie
+- 6. Angaben zur geografischen Lokalisierung des Betreibers.
+(2) Der Meldung gemäß Abs. 1 ist das IT-Sicherheitskonzept gemäß § 8 GTelG 2012 beizulegen.
+(3) Die Bundesministerin für Gesundheit hat Betreibern von Datenspeichern und Verweisregistern gemäß § 24 Abs. 2 GTelG 2012 den Betrieb mit Bescheid zu untersagen, wenn die Voraussetzungen dieser Verordnung nicht eingehalten werden.
+(4) Auf Verfahren zur Untersagung gemäß Abs. 3 ist das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51/1991, anzuwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40170397","since":"2015-05-15"} -->
+<!-- {"label":"§ 18","id":"NOR40176236","since":"2015-11-27","amended_by":"BGBl. II Nr. 373/2015"} -->
 
 **5. Abschnitt**
 **Sonstiges**
@@ -302,13 +453,13 @@ zu erfassen.
 - 3. Option, einen ELGA-Gesundheitsdiensteanbieter des Vertrauens festzulegen, sowie
 - 4. der Aufnahme von ELGA-Gesundheitsdaten gegenüber dem jeweils behandelnden bzw. betreuenden ELGA-Gesundheitsdiensteanbieter im konkreten Anlassfall situativ zu widersprechen, wobei der situative Widerspruch im Aushang ebenfalls erklärt werden muss.
 (4) Gemäß § 16 Abs. 4 GTelG 2012 haben die gesetzlichen Interessenvertretungen für Angehörige von Gesundheitsberufen, die ihren Beruf als Gesundheitsdiensteanbieter freiberuflich ausüben, einen verständlichen, gut sichtbaren und leicht zugänglichen Aushang im Rahmen ihres übertragenen Wirkungsbereiches den jeweiligen ELGA-Gesundheitsdiensteanbietern zur Verfügung zu stellen, wobei die Mindestinhalte gemäß Abs. 3 jedenfalls einzuhalten sind. Dieser Aushang hat zu dem in § 27 Abs. 3 GTelG 2012 definierten Zeitpunkt fertig und verfügbar zu sein.
-(5) Die Bundesministerin für Gesundheit hat den ELGA-Gesundheitsdiensteanbietern Muster für einen Aushang zur Verfügung zu stellen.
+(5) Die Bundesministerin für Gesundheit hat den ELGA-Gesundheitsdiensteanbietern sowie den gesetzlichen Interessenvertretungen gemäß Abs. 4 Muster für einen Aushang gemäß der Anlage zu dieser Verordnung zur Verfügung zu stellen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40170398","since":"2015-05-15"} -->
+<!-- {"label":"§ 19","id":"NOR40176237","since":"2015-11-27","amended_by":"BGBl. II Nr. 373/2015"} -->
 
 **Zugriff auf ELGA für unmündige Minderjährige**
-§ 19. Obsorgeberechtigte dürfen die ELGA ihrer Kinder bis zur Vollendung des 14. Lebensjahres zu den in § 14 Abs. 2 GTelG 2012 genannten Zwecken der Gesundheitsversorgung sowie der Wahrnehmung der Teilnehmer/innen/rechte verwenden.
+§ 19. Obsorgeberechtigte dürfen die ELGA von Kindern, für die sie obsorgeberechtigt sind, bis zur Vollendung des 14. Lebensjahres zu den in § 14 Abs. 2 GTelG 2012 genannten Zwecken der Gesundheitsversorgung sowie der Wahrnehmung der Teilnehmer/innen/rechte verwenden.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40170399","since":"2015-05-15"} -->
@@ -317,10 +468,11 @@ zu erfassen.
 § 20. Das Berechtigungssystem (§ 21 GTelG 2012) sowie das Protokollierungssystem (§ 22 GTelG 2012) sind von der Bundesrechenzentrum Gesellschaft mit beschränkter Haftung im Sinne des § 28 Abs. 2 Z 11 GTelG 2012 zu betreiben.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40170400","since":"2015-05-15"} -->
+<!-- {"label":"§ 21","id":"NOR40176238","since":"2015-11-27","amended_by":"BGBl. II Nr. 373/2015"} -->
 
 **Übergangsbestimmungen**
 § 21. (1) Beginnend mit 1. Dezember 2015 haben gemäß § 27 Abs. 2 GTelG 2012 in Verbindung mit § 13 Abs. 3 GTelG 2012 Krankenanstalten gemäß § 3 Abs. 2b KAKuG, die über Landesgesundheitsfonds abgerechnet werden, die Allgemeine Unfallversicherungsanstalt, soweit sie gemäß § 24 Abs. 2 ASVG Krankenanstalten betreibt, sowie Einrichtungen der Pflege gemäß § 2 Z 10 lit. e GTelG 2012 ELGA zu verwenden, soweit die Nutzung der ELGA-Komponenten (§ 24 GTelG 2012) zur Verwendung von ELGA-Gesundheitsdaten technisch möglich ist.
+(1a) ELGA-Gesundheitsdaten gemäß § 16 Abs. 1 Z 8 sind nicht von der Pflicht gemäß Abs. 1 umfasst.
 (2) Der Beginn einer Verwendung von ELGA gemäß Abs. 1 kann regional und zeitlich, soweit die Nutzung der ELGA-Komponenten (§ 24 GTelG 2012) zur Verwendung von ELGA-Gesundheitsdaten technisch möglich ist, gestaffelt erfolgen. ELGA-Gesundheitsdiensteanbieter gemäß Abs. 1 dürfen nach den im Gesundheitstelematikgesetz 2012 geltenden Regeln ELGA regional erproben (Testphasen), bevor ELGA im Echtbetrieb eingesetzt wird.
 (3) Abs. 1 und 2 gelten nur für stationäre Einrichtungen der Pflege (Anlage 1 Teil 2 Z 10 der Gesundheitstelematikverordnung 2013 [GTelV 2013], BGBl. II Nr. 506/2013). § 27 Abs. 2 GTelG 2012 in Verbindung mit § 13 Abs. 3 GTelG 2012 ist bis zur Festlegung des Verwendungsbeginns von ELGA auf die mobile Pflege nicht anzuwenden.
 (4) Sobald ELGA in einer Region erprobt wird bzw. der Echtbetrieb startet, hat auch die ELGA-Ombudsstelle gemäß § 10 ihren Betrieb in dieser Region aufzunehmen.
@@ -330,6 +482,7 @@ zu erfassen.
 - 2. EIS Enhanced ab 1. Jänner 2017 sowie
 - 3. EIS Full Support ab 1. Jänner 2018.
 (7) Gemäß § 28 Abs. 2 Z 1 lit. d GTelG 2012 wird für Medikationsdaten (§ 2 Z 9 lit. b GTelG 2012) die ELGA-Interoperabilitätsstufe EIS Full Support als Standard ab 1. Dezember 2015 festgelegt.
+(8) Bis zum Ablauf des 30. Juni°2016 gelten Meldungen gemäß § 17k Abs. 1 auch dann als vollständig, wenn sie die Voraussetzungen des § 17k Abs. 2 nicht erfüllen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40176239","since":"2015-11-25","amended_by":"BGBl. II Nr. 373/2015"} -->
@@ -342,7 +495,13 @@ zu erfassen.
 (2) Die ELGA-Verordnung (ELGA-VO), BGBl. II Nr. 505/2013, tritt mit Ablauf des 14. Mai 2015 außer Kraft.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40170402","since":"2015-05-15"} -->
+<!-- {"label":"§ 23","id":"NOR40176240","since":"2015-11-27","amended_by":"BGBl. II Nr. 373/2015"} -->
 
 **Hinweis zur Notifikation**
-§ 23. Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S. 37, zuletzt geändert durch die Richtlinie 2006/96/EG, ABl. Nr. L 363 vom 20.12.2006 S. 81, der Europäischen Kommission unter Notifikationsnummer 2014/629/A, notifiziert.
+§ 23. Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S. 37, zuletzt geändert durch die Richtlinie 2006/96/EG, ABl. Nr. L 363 vom 20.12.2006 S. 81, der Europäischen Kommission unter den Notifikationsnummern 2014/629/A und 2015/414/A, notifiziert.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40176252","since":"2015-11-27","amended_by":"BGBl. II Nr. 373/2015"} -->
+
+**Anlage**
+/Dokumente/Bundesnormen/NOR40176252/image001.png
