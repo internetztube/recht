@@ -13,7 +13,7 @@ language_status: "official"
 # Aufstellung von Durchschnittssätzen für Werbungskosten
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40174587","since":"2015-08-29","amended_by":"BGBl. II Nr. 240/2015"} -->
+<!-- {"label":"§ 1","id":"NOR40176367","since":"2015-11-27","amended_by":"BGBl. II Nr. 382/2015"} -->
 
 § 1. Für nachstehend genannte Gruppen von Steuerpflichtigen werden nach den jeweiligen Erfahrungen der Praxis anstelle des Werbungskostenpauschbetrages gemäß § 16 Abs. 3 EStG 1988 folgende Werbungskosten auf die Dauer des aufrechten Dienstverhältnisses festgelegt:
 **1. Artisten**
@@ -41,7 +41,7 @@ Der Arbeitnehmer muss ausschließlich Vertretertätigkeit ausüben. Zur Vertrete
 **10. Mitglieder einer Stadt-, Gemeinde- oder Ortsvertretung**
 15% der Bemessungsgrundlage, mindestens 438 Euro jährlich, höchstens 2 628 Euro jährlich. Der Mindestbetrag kann nicht zu negativen Einkünften führen.
 **11. Expatriates**
-20% der Bemessungsgrundlage, höchstens 5 000 Euro jährlich.
+20% der Bemessungsgrundlage, höchstens 10 000 Euro jährlich.
 Expatriates sind Arbeitnehmer,
 - a) die im Auftrag eines ausländischen Arbeitgebers in Österreich im Rahmen eines Dienstverhältnisses zu einem österreichischen Arbeitgeber (Konzerngesellschaft oder inländische Betriebsstätte im Sinne des § 81 EStG 1988) für höchstens fünf Jahre beschäftigt werden,
 - b) die während der letzten zehn Jahre keinen Wohnsitz im Inland hatten,
@@ -59,12 +59,13 @@ Expatriates sind Arbeitnehmer,
 § 3. Wird eine Tätigkeit teils nichtselbständig, teils selbständig ausgeübt und werden bei der selbständig ausgeübten Tätigkeit Betriebsausgaben geltend gemacht, können Pauschbeträge im Sinne dieser Verordnung nicht in Anspruch genommen werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40024654","since":"2001-11-01"} -->
+<!-- {"label":"§ 4","id":"NOR40176368","since":"2015-11-27","amended_by":"BGBl. II Nr. 382/2015"} -->
 
-§ 4. Kostenersätze gemäß § 26 EStG 1988 kürzen die jeweiligen Pauschbeträge, ausgenommen jene nach § 1 Z 9 (Vertreter) (Anm. 1).
-_____________________
-(Anm. 1: Der Verfassungsgerichtshof hat mit Erkenntnis vom 26. Februar 2018, V 45/2017-6, dem Bundesminister für Finanzen zugestellt am 15. März 2018, zu Recht erkannt:
-Die Wortfolge „,ausgenommen jene nach § 1 Z 9 (Vertreter)“ in § 4 Verordnung der Durchschnittssätze für Werbungskosten, BGBl. II 382,2001, wird als gesetzwidrig aufgehoben.(vgl. BGBl. II Nr. 48/2018)
+§ 4. (1) Kostenersätze gemäß § 26 EStG 1988 kürzen die jeweiligen Pauschbeträge, ausgenommen jene nach § 1 Z 9 (Vertreter).(Anm. 1)
+(2) Bei Expatriates gemäß § 1 Z 11 kürzen Kostenersätze gemäß § 26 Z 4 EStG 1988 nicht den Pauschbetrag.
+__________________
+(Anm. 1: Der Verfassungsgerichtshof hat mit Erkenntnis vom 24. September 2018, V 60/2018-4, dem Bundesminister für Finanzen zugestellt am 11. Oktober 2018, zu Recht erkannt:
+Die Wortfolge „,ausgenommen jene nach § 1 Z 9 (Vertreter)“ in Abs. 1 wird als gesetzwidrig aufgehoben.)
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40024655","since":"2001-11-01"} -->
@@ -72,12 +73,13 @@ Die Wortfolge „,ausgenommen jene nach § 1 Z 9 (Vertreter)“ in § 4 Verordnu
 § 5. Werden die Pauschbeträge in Anspruch genommen, dann können daneben keine anderen Werbungskosten aus dieser Tätigkeit geltend gemacht werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40174589","since":"2015-08-29","amended_by":"BGBl. II Nr. 240/2015"} -->
+<!-- {"label":"§ 6","id":"NOR40176369","since":"2015-11-27","amended_by":"BGBl. II Nr. 382/2015"} -->
 
 § 6. (1) Diese Verordnung ist anzuwenden,
 - 1. wenn die Einkommensteuer im Wege des Abzugs vom Arbeitslohn erhoben wird, erstmalig für Lohnzahlungszeiträume, die nach dem 31. Dezember 2001 enden,
 - 2. wenn die Einkommensteuer veranlagt wird, erstmalig bei der Veranlagung für das Kalenderjahr 2002.
 (2) Die Verordnung des Bundesministers für Finanzen über die Aufstellung von Durchschnittssätzen für Werbungskosten von Angehörigen bestimmter Berufsgruppen, BGBl. Nr. 32/1993 in der Fassung der Verordnung BGBl. II Nr. 383/2001, tritt außer Kraft.
-(3) § 1 Z 11 in der Fassung der Verordnung BGBl. II Nr. 240/2015 ist anzuwenden, wenn
+(3)
+§ 1 Z 11 und § 4 Abs. 2, jeweils in der Fassung der Verordnung BGBl. II Nr. 382/2015, sind anzuwenden, wenn
 - 1. die Einkommensteuer veranlagt wird, erstmalig bei der Veranlagung 2016,
 - 2. die Einkommensteuer (Lohnsteuer) durch Abzug eingehoben oder durch Veranlagung festgesetzt wird, erstmalig für Lohnzahlungszeiträume, die nach dem 31. Dezember 2015 enden.
