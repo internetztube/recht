@@ -35,11 +35,11 @@ language_status: "official"
 § 3. Die Leiter der Staatsanwaltschaften haben im Rahmen ihrer allgemeinen, dienstrechtlich bestimmten Leitungsaufgaben insbesondere dafür Sorge zu tragen, daß sie über den Anfall aller wichtigen, schwierigen oder außergewöhnlichen Strafsachen, auch soweit diese nicht unter § 8 StAG fallen, unverzüglich unterrichtet werden und daß in solchen Strafsachen vor ihrer Unterrichtung tunlichst keine Verfügung getroffen wird.
 
 ## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"NOR40128489","since":"2011-05-01","amended_by":"BGBl. II Nr. 150/2011"} -->
+<!-- {"label":"Art. 1 § 4","id":"NOR40176357","since":"2015-11-28","amended_by":"BGBl. II Nr. 388/2015"} -->
 
 **Referate und Gruppen**
 § 4. (1) Zum Zwecke der Verteilung der staatsanwaltschaftlichen Geschäfte haben die Leiter der Staatsanwaltschaften Referate zu bilden, denen bestimmte Tätigkeitsbereiche zugewiesen werden.
-(2) Die staatsanwaltschaftlichen Geschäfte sind nach dem Anfangsbuchstaben des Familiennamens des Beschuldigten (Erstbeschuldigten) oder mit Rücksicht auf den Tatort nach örtlich abgegrenzten Gebieten oder unter Zugrundelegung eines festen Verteilungsschlüssels, gegebenenfalls unter Verwendung eines zufallsabhängigen elektronischen Verteilungssystems, auf die Referate zu verteilen. In Verfahren gegen unbekannte Täter hat die Zuteilung der Akten in den Registern BAZ und UT (§ 18 Abs. 1 Z 3 und 4) zu einem bestimmten Referat jedenfalls unter Verwendung eines zufallsabhängigen elektronischen Verteilungssystems zu erfolgen.
+(2) Die staatsanwaltschaftlichen Geschäfte sind nach dem Anfangsbuchstaben des Familiennamens des Angezeigten (Erstangezeigten), Verdächtigen (Erstverdächtigen) oder Beschuldigten (Erstbeschuldigten) oder mit Rücksicht auf den Tatort nach örtlich abgegrenzten Gebieten oder unter Zugrundelegung eines festen Verteilungsschlüssels, gegebenenfalls unter Verwendung eines zufallsabhängigen elektronischen Verteilungssystems, auf die Referate zu verteilen. In Verfahren gegen unbekannte Täter hat die Zuteilung der Akten in den Registern BAZ und UT (§ 18 Abs. 1 Z 3 und 4) zu einem bestimmten Referat jedenfalls unter Verwendung eines zufallsabhängigen elektronischen Verteilungssystems zu erfolgen.
 (3) Wenn es zweckmäßig ist, haben die Leiter der Staatsanwaltschaften staatsanwaltschaftliche Geschäfte bestimmter Art in einem Referat zu vereinigen. Bestimmte staatsanwaltschaftliche Geschäfte, insbesondere Jugend-, Militär-, Suchtmittel-, Umwelt- und Wirtschaftsstrafsachen sowie Auslieferungs- und Mediensachen, ferner die Mitwirkung in Verfahren über bedingte Entlassungen und in bürgerlichen Rechtssachen sollen jeweils einem Staatsanwalt (§ 3 StAG), bei großem Umfang der Geschäfte mehreren Staatsanwälten übertragen werden.
 (3a) Bei Staatsanwaltschaften mit zumindest zehn systemisierten staatsanwaltschaftlichen Planstellen hat der Leiter der Staatsanwaltschaft die Bearbeitung von Verfahren wegen Gewalt im sozialen Nahraum (Gewalt in der Familie, Gewalt an Kindern) einem oder mehreren besonders geschulten Staatsanwälten zu übertragen.
 (4) Die Referate sind mit fortlaufenden Zahlen und die nach § 5 Abs. 3 StAG zu bildenden Gruppen mit Großbuchstaben zu bezeichnen.
@@ -73,23 +73,23 @@ language_status: "official"
 (9) Die Dienstaufsicht des Bundesministeriums für Justiz sowie die innere Revision nach einer Revisionsordnung des Bundesministeriums für Justiz bleiben unberührt.
 
 ## Art. 1 § 8
-<!-- {"label":"Art. 1 § 8","id":"NOR40121939","since":"2010-10-01","amended_by":"BGBl. II Nr. 300/2010"} -->
+<!-- {"label":"Art. 1 § 8","id":"NOR40176358","since":"2015-11-28","amended_by":"BGBl. II Nr. 388/2015"} -->
 
 **DRITTER ABSCHNITT**
 **Behandlung der Strafsachen**
 **Besondere Bestimmungen über die Behandlung von Berichten und Anzeigen**
-§ 8. (1) Die Staatsanwaltschaft hat alle ihr zugehenden Anzeigen und Berichte wegen strafbarer Handlungen, deren Begehung nicht nur auf Verlangen des Opfers zu verfolgen ist, entgegenzunehmen und nach Maßgabe des § 34 Abs. 1 StAG ein Tagebuch und unter einem einen Ermittlungsakt (§ 34c StAG) anzulegen. Bei Erstberichten und Neuanzeigen ist aus dem Register mit Hilfe der Namenverzeichnisse zu ermitteln, ob gegen den oder die Beschuldigten bei dieser Staatsanwaltschaft bereits ein Strafverfahren anhängig und die gemeinsame Führung (§ 26 Abs. 1 StPO) möglich ist. Berichte, die einen oder mehrere Beschuldigte betreffen, gegen den oder die bereits ein Strafverfahren anhängig ist, sind zu diesem Verfahren zu nehmen. Sie sind nur dann im Register unter einer neuen Zahl einzutragen, wenn von vornherein klar ist, dass eine gemeinsame Verfahrensführung nicht oder nicht mehr möglich ist.
+§ 8. (1) Die Staatsanwaltschaft hat alle ihr zugehenden Anzeigen und Berichte wegen strafbarer Handlungen, deren Begehung nicht nur auf Verlangen des Opfers zu verfolgen ist, entgegenzunehmen und nach Maßgabe des § 34 Abs. 1 StAG ein Tagebuch und unter einem einen Ermittlungsakt (§ 34c StAG) anzulegen. Bei Erstberichten und Neuanzeigen ist aus dem Register mit Hilfe der Namenverzeichnisse zu ermitteln, ob gegen den oder die Angezeigten, Verdächtigen oder Beschuldigten bei dieser Staatsanwaltschaft bereits ein Strafverfahren anhängig und die gemeinsame Führung (§ 26 Abs. 1 StPO) möglich ist. Berichte, die einen oder mehrere Personen betreffen, gegen den oder die bereits ein Strafverfahren anhängig ist, sind zu diesem Verfahren zu nehmen. Sie sind nur dann im Register unter einer neuen Zahl einzutragen, wenn von vornherein klar ist, dass eine gemeinsame Verfahrensführung nicht oder nicht mehr möglich ist.
 (2) Werden Anzeigen mündlich vorgebracht, so hat der Staatsanwalt, wenn er sie für begründet hält oder wenn der Anzeiger darauf besteht, über die Anzeige einen Amtsvermerk aufzunehmen. Sodann ist gemäß § 4 Abs. 2 zu verfahren. Gleiches gilt, wenn Anzeigen samt Ermächtigung zur Verfolgung wegen strafbarer Handlungen, deren Begehung sonst nur auf Verlangen des Opfers verfolgt werden kann, gegen Jugendliche (§ 44 Abs. 1 des Jugendgerichtsgesetzes 1988) mündlich vorgebracht werden, wenn dies aus pädagogischen Gründen oder um berechtigter, über das Vergeltungsbedürfnis hinausgehender Interessen des Opfers willen geboten ist.
 (3) Wird eine Anzeige fernmündlich erstattet, so ist zunächst dahin zu wirken, dass sie schriftlich ausgeführt, elektronisch übermittelt oder zu Protokoll gegeben werde. Ist ein solcher Versuch aussichts- oder erfolglos, so ist nach Abs. 2 vorzugehen.
 (4) Fällt die weitere Behandlung einer Anzeige oder eines Berichts in die Zuständigkeit einer anderen Staatsanwaltschaft, so ist der Ermittlungsakt an diese abzutreten.
 
 ## Art. 1 § 8a
-<!-- {"label":"Art. 1 § 8a","id":"NOR40121940","since":"2010-10-01","amended_by":"BGBl. II Nr. 300/2010"} -->
+<!-- {"label":"Art. 1 § 8a","id":"NOR40176359","since":"2015-11-28","amended_by":"BGBl. II Nr. 388/2015"} -->
 
 **Führung des Ermittlungsakts**
 § 8a. (1) Wird ein Ermittlungsakt angelegt, so sind in diesem in einem Aktendeckel nach StPOForm. A1 (rote Farbe) zu führenden Akt alle Berichte und Geschäftsstücke, die dieselbe Sache betreffen, auf Bogen und Blättern im amtlich eingeführten Papierausmaß zu vereinigen; Haftsachen sind mit dem Wort „Haft“ zu kennzeichnen. Geschäftsstücke, die aus mehr als einem Bogen bestehen, sind zu heften. Es gilt der Grundsatz der Aktenbildung nach der Zeitfolge, der in einer Aktenübersicht (StPOForm. AÜ1) darzustellen ist. Werden Mappen gebildet (Abs. 7), so ist deren Gegenstand und Bezeichnung durch eine Mappenübersicht (StPOForm. MÜ1) auszuweisen.
 (2) Der Aktendeckel des Ermittlungsaktes ist auf der Vorderseite
-- 1. mit der Bezeichnung der zuständigen Staatsanwaltschaft, dem Aktenzeichen der Staatsanwaltschaft und des Gerichts, dem Namen und Geburtsdatum des Beschuldigten, der gesetzlichen Kurzbezeichnung der zur Last gelegten Tat sowie dem Namen des Verteidigers zu versehen;
+- 1. mit der Bezeichnung der zuständigen Staatsanwaltschaft, dem Aktenzeichen der Staatsanwaltschaft und des Gerichts, dem Namen und Geburtsdatum des Verdächtigen oder Beschuldigten, der gesetzlichen Kurzbezeichnung der zur Last gelegten Tat sowie dem Namen des Verteidigers zu versehen;
 - 2. in Haftsachen mit dem Wort „Haft“ in roter Farbe zu kennzeichnen, wobei der Zeitpunkt der Festnahme, des Ablaufs einer Haftfrist und das Ende der Untersuchungshaft jeweils unter Anführung des genauen Datums zu vermerken und stets zu aktualisieren sind (nach Beendigung der Haft ist dieser Vermerk zu streichen). Ausschreibungen zur Aufenthaltsermittlung oder zur Festnahme und deren Widerruf sind unter Angabe der entsprechenden Ordnungsnummer samt Seitenzahl einzutragen und bei Widerruf zu streichen.
 - 3. in Verfahren wegen strafbarer Handlungen, zu deren Begehungszeit der Beschuldigte
   - a) Jugendlicher war, mit einem farbigen „J“, oder
@@ -99,7 +99,7 @@ language_status: "official"
 (4) Auf der Innenseite des Aktendeckels sind die im Laufe des Verfahrens entstehenden Gebühren und Kosten sowie die Anordnung zu deren Auszahlung zu verzeichnen. Wenn in einem Ermittlungsverfahren Gegenstände oder Vermögenswerte beschlagnahmt worden sind (§§ 109 Z 2, 115 StPO), ist der Vermerk „Beschlagnahme ON ...“ (es folgt die Angabe der Ordnungsnummer, unter der die Gegenstände, das Verzeichnis der Gegenstände oder die Erlagsberichte der Verwahrungsstelle im Akt liegen, allenfalls nach Bezeichnung der Mappe) anzubringen; dieser Vermerk ist durchzustreichen, sobald über alle Gegenstände oder Vermögenswerte die notwendigen Anordnungen getroffen und durchgeführt sind.
 (5) Jedes Geschäftsstück ist rechts oben mit der Ordnungsnummer (ON) und – soweit vorhanden – davor mit dem Buchstaben der entsprechenden Mappe zu versehen. Seiten sind innerhalb jeder Ordnungsnummer jeweils mit der Zahl „1“ beginnend unter ausschließlicher Verwendung ungerader Zahlen für die Vorderseiten zu nummerieren. Eine durchgehende Nummerierung der Seiten des gesamten Aktes findet nicht statt. Das bei der ersten Vernehmung einer Person aufgenommene Protokoll ist bei einer späteren Vernehmung fortzusetzen, auch wenn inzwischen andere Aktenstücke zum Akt genommen worden sind.
 (6) Für den Verkehr mit dem Gericht im Ermittlungsverfahren und für die Anordnungen gegenüber der Kriminalpolizei ist ein Anordnungs- und Bewilligungsbogen (§ 15a) zu führen.
-(7) Berichte und Geschäftsstücke können je nach Umfang des Aktes nach thematischen Kriterien (zB Anordnungs- und Bewilligungsbogen, Haftangelegenheiten, Gebühren und Kosten, Berichte, Beweismittel, Verschlusssachen, etc.) in Mappen vereinigt werden, die - inhaltlich chronologisch - grundsätzlich in einem Umschlag in weißer Farbe (StPOForm. M1) zu führen sind, der mit einem Großbuchstaben zu kennzeichnen ist. Wird eine Mappe für den Anordnungs- und Bewilligungsbogen angelegt, so ist diese in einem Umschlag in blauer Farbe (StPOForm. M2) zu führen und mit „A“ zu kennzeichnen. Eine für Haftangelegenheiten angelegte Mappe ist in einem Umschlag in roter Farbe (StPOForm. M3) zu führen und mit „H“ zu kennzeichnen und eine für Gebühren- und Kostenangelegenheiten angelegte Mappe in einem Umschlag in gelber Farbe (StPOForm. M4) zu führen und mit „G“ zu kennzeichnen.
+(7) Berichte und Geschäftsstücke können je nach Umfang des Aktes nach thematischen Kriterien (zB Anordnungs- und Bewilligungsbogen, Haftangelegenheiten, Gebühren und Kosten, Berichte, Beweismittel, Verschlusssachen, etc.) in Mappen vereinigt werden, die – inhaltlich chronologisch – grundsätzlich in einem Umschlag in weißer Farbe (StPOForm. M1) zu führen sind, der mit einem Großbuchstaben zu kennzeichnen ist. Wird eine Mappe für den Anordnungs- und Bewilligungsbogen angelegt, so ist diese in einem Umschlag in blauer Farbe (StPOForm. M2) zu führen und mit „A“ zu kennzeichnen. Eine für Haftangelegenheiten angelegte Mappe ist in einem Umschlag in roter Farbe (StPOForm. M3) zu führen und mit „H“ zu kennzeichnen und eine für Gebühren- und Kostenangelegenheiten angelegte Mappe in einem Umschlag in gelber Farbe (StPOForm. M4) zu führen und mit „G“ zu kennzeichnen.
 (8) Werden für umfangreichere Akten Aktenbände gebildet, so sind der Anordnungs- und Bewilligungsbogen, die Aktenübersicht und – soweit vorhanden – die Mappenübersicht oder das Einlageblatt stets im jeweils letzten Aktenband zu führen. Gleiches gilt für die Mappe für Haftangelegenheiten. Werden Mappen in anderen Aktenbänden geführt oder diesen angeschlossen, so ist dies in der Mappenübersicht und am Aktendeckel des betreffenden Bandes ersichtlich zu machen.
 (9) Wird ein Verfahren in ein anderes einbezogen (§ 26 StPO), so wird dessen Ermittlungsakt unter einer besonderen Ordnungsnummer oder als eigene Mappe dem Akt des Verfahrens, zu dem die gemeinsame Führung angeordnet wird, einverleibt, dem auch die Geschäftsstücke einzuordnen sind, die zum einbezogenen Verfahren einlangen. Bei der Trennung von Verfahren (§ 27 StPO) ist nur dann ein neuer Ermittlungsakt anzulegen, wenn mehrere Strafverfahren gleichzeitig durchzuführen sind und daher an mehr als einer Stelle ein Ermittlungsakt benötigt wird. In diesem Falle sind die Geschäftsstücke, welche das getrennte Verfahren betreffen, dem ursprünglichen Ermittlungsakt zu entnehmen (in der Aktenübersicht zu vermerken), bzw. allenfalls hievon die nötigen Auszüge oder Kopien herzustellen.
 (10) Im Übrigen gelten die allgemeinen Vorschriften für die Bildung von Akten, insbesondere §§ 371 bis 384 der Geschäftsordnung für die Gerichte erster und zweiter Instanz (Geo.) sinngemäß.
@@ -177,38 +177,39 @@ language_status: "official"
 (2) Kann der Staatsanwalt, bevor er eine bürgerliche Rechtssache anhängig macht, die notwendigen Erkundigungen wegen der räumlichen Entfernung oder aus anderen Gründen nicht selbst durchführen, so kann er darum den Vorsteher des örtlich zuständigen Gerichtes ersuchen.
 
 ## Art. 1 § 18
-<!-- {"label":"Art. 1 § 18","id":"NOR40128490","since":"2011-05-01","amended_by":"BGBl. II Nr. 150/2011"} -->
+<!-- {"label":"Art. 1 § 18","id":"NOR40176361","since":"2015-11-28","amended_by":"BGBl. II Nr. 388/2015"} -->
 
 **Register**
 § 18. (1) Bei den Staatsanwaltschaften sind folgende Register zu führen:
 - 1. „Jv“ für Justizverwaltungsangelegenheiten,
-- 2. „St“ (Hauptregister der Staatsanwaltschaft) für Anzeigen und Berichte gegen bestimmte Personen oder Verbände im Verfahren wegen Straftaten, für die im Hauptverfahren das Landesgericht zuständig wäre und deren Begehung nicht nur auf Verlangen des Opfers zu verfolgen ist, entsprechende selbständige (objektive) Verfahren sowie für Auslieferungs- und Übergabeverfahren,
+- 2. „St“ (Hauptregister der Staatsanwaltschaft) für Anzeigen und Berichte gegen bestimmte Personen oder Verbände im Verfahren wegen Straftaten, für die im Hauptverfahren das Landesgericht zuständig wäre und deren Begehung nicht nur auf Verlangen des Opfers zu verfolgen ist, entsprechende selbständige (objektive) Verfahren,
 - 3. „BAZ“ für Anzeigen und Berichte gegen bestimmte Personen oder gegen unbekannte Täter im Verfahren wegen Straftaten, für die im Hauptverfahren das Bezirksgericht zuständig wäre und deren Begehung nicht nur auf Verlangen des Opfers zu verfolgen ist, sowie entsprechende selbständige (objektive) Verfahren,
 - 4. „UT“ für alle Anzeigen und Berichte gegen unbekannte Täter wegen Straftaten, für die im Hauptverfahren das Landesgericht zuständig wäre und deren Begehung nicht nur auf Verlangen des Opfers zu verfolgen ist,
-- 5. „HSt“ für inländische und ausländische Rechtshilfeersuchen, Akteneinsicht und Aktenübersendung,
+- 5. „HSt“ für inländische und ausländische Rechtshilfeersuchen, Auslieferungs- und Übergabeverfahren sowie Akteneinsicht und Aktenübersendung,
 - 6. „Pers“ für Personalangelegenheiten und
 - 7. „NSt“ (Allgemeines Register) für alle nicht in ein anderes Register verwiesenen Geschäfte.
-(1a) Kann in Verfahren gegen unbekannte Täter das Verfahren unverzüglich nach Anfall gemäß § 197 Abs. 2 StPO abgebrochen werden, so ist die Geschäftsordnung für die Gerichte erster und zweiter Instanz (Geo.) mit der Maßgabe anzuwenden, dass das Aktenzeichen aus einer fortlaufenden Zahl gebildet wird. Eine Eintragung in die Register BAZ oder UT nach Abs. 1 Z 3 und 4 erfolgt, sobald eine Verfügung, eine Anordnung oder ein Antrag durch die Staatsanwaltschaft vorzunehmen ist.
+(Anm.: Abs. 1a aufgehoben durch BGBl. II Nr. 388/2015)
 (2) Bei den Oberstaatsanwaltschaften sind folgende Register zu führen:
 - 1. „Jv“ für Justizverwaltungsangelegenheiten,
 - 2. „Pers“ für Personalangelegenheiten,
-- 3. „HSt“ für Aktenübersendungen,
-- 4. „OstA“ für alle übrigen Angelegenheiten.
+- 3. „HSt“ für inländische und ausländische Rechtshilfeersuchen, Auslieferungs- und Übergabeverfahren sowie Aktenübersendungen,
+- 4. „OStA“ für alle Angelegenheiten nach Abs. 1 Z 2 bis 4,
+- 5. „NSt“ für alle sonstigen Angelegenheiten.
 
 ## Art. 1 § 19
-<!-- {"label":"Art. 1 § 19","id":"NOR40094325","since":"2008-01-01","amended_by":"BGBl. II Nr. 396/2007"} -->
+<!-- {"label":"Art. 1 § 19","id":"NOR40176362","since":"2015-11-28","amended_by":"BGBl. II Nr. 388/2015"} -->
 
 **Besondere Bestimmungen für das Hauptregister der Staatsanwaltschaft („St“)**
 § 19. Für das Register „St“ gelten folgende Bestimmungen:
-- 1. Das Register ist nach Straffällen zu führen; auch wenn an einer Straftat mehrere Personen beteiligt sind oder einem Beschuldigten mehrere Straftaten zur Last gelegt werden, ist der Fall unter einer Registerzahl einzutragen; unter dieser Zahl sind die Beschuldigten unter fortlaufenden Zahlen und sämtliche Straftaten jedes einzelnen Beschuldigten durch Anführung der Gesetzesstellen in der üblichen Abkürzung anzugeben.
+- 1. Das Register ist nach Straffällen zu führen; auch wenn an einer Straftat mehrere Personen beteiligt sind oder einer Person mehrere Straftaten zur Last gelegt werden, ist der Fall unter einer Registerzahl einzutragen; unter dieser Zahl sind die Angezeigten, Verdächtigen oder Beschuldigten unter fortlaufenden Zahlen und sämtliche Straftaten jedes einzelnen Verdächtigen oder Beschuldigten durch Anführung der Gesetzesstellen in der üblichen Abkürzung anzugeben.
 - 2. Weitere Berichte oder Nachtraganzeigen sind bis zur gerichtlichen Erledigung des Straffalles in erster Instanz stets durch Ergänzung der bisherigen Eintragung zu verzeichnen. Nach Einbringen der Anklage hat der Staatsanwalt jedoch die gesonderte Eintragung des Berichts oder der Nachtragsanzeige zu verfügen, wenn eine Ausdehnung der Anklage nicht in Betracht kommt.
-- 3. Beschuldigte, auf die zumindest teilweise das Jugendgerichtsgesetz 1988 anzuwenden ist, sind mit der entsprechenden Kennung für Jugendliche bzw. für Junge Erwachsene zu erfassen.
+- 3. Angezeigte, Verdächtige oder Beschuldigte, auf die zumindest teilweise das Jugendgerichtsgesetz 1988 anzuwenden ist, sind mit der entsprechenden Kennung für Jugendliche bzw. für Junge Erwachsene zu erfassen.
 - 4. Die gerichtliche Beschlagnahme ist in der Bemerkungsspalte durch das Wort „Beschlagnahme“ ersichtlich zu machen. Die Entscheidung über den Antrag auf Einziehung nach § 33 Mediengesetz ist neben den sonst vorgeschriebenen Eintragungen ersichtlich zu machen.
 - 5. Auslieferungs- und Übergabeverfahren sind durch die entsprechenden Verfahrensschritte zu erfassen.
 - 6. Wird ein Strafverfahren zugleich gegen bekannte und unbekannte Täter geführt, so ist für alle unbekannten Täter der Vermerk „UT“ bzw. die Checkbox „Name unbekannt“ zu setzen.
 - 7. Bei Haftsachen ist der Tag zu erfassen, an dem der Beschuldigte festgenommen wurde, sowie der Tag, an dem die Untersuchungshaft verhängt worden ist. Wird der Beschuldigte freigelassen, so sind die dafür vorgesehenen Verfahrensschritte zu erfassen.
 - 8. Bei Beendigung des Ermittlungsverfahrens nach dem 10. oder 11. Hauptstück der StPO ist die angewendete gesetzliche Bestimmung anzuführen und der Straffall als beendet zu kennzeichnen (abzustreichen).
-- 9. Ist das Verfahren gegen einen Beschuldigten infolge Ablebens zu beenden, so ist dies unter Eintragung des Datums des Ablebens ersichtlich zu machen.
+- 9. Ist das Verfahren gegen einen Angezeigten, Verdächtigen oder Beschuldigten infolge Ablebens zu beenden, so ist dies unter Eintragung des Datums des Ablebens ersichtlich zu machen.
 - 10. Die Anmeldung und Ausführung von Rechtsmitteln gegen das Urteil ist durch Angabe des Tages der Anmeldung und Ausführung, die Entscheidung zweiter Instanz durch Angabe des Tages und der Geschäftszahl ersichtlich zu machen.
 
 ## Art. 1 § 20
@@ -250,15 +251,15 @@ language_status: "official"
 § 22a. Im Übrigen gelten für die Registerführung bei den Staatsanwaltschaften die Anweisungen im „VJ-Online-Handbuch“ des Bundesministeriums für Justiz (§ 80 Abs. 3 GOG).
 
 ## Art. 1 § 23
-<!-- {"label":"Art. 1 § 23","id":"NOR40094331","since":"2008-01-01","amended_by":"BGBl. II Nr. 396/2007"} -->
+<!-- {"label":"Art. 1 § 23","id":"NOR40176363","since":"2015-11-28","amended_by":"BGBl. II Nr. 388/2015"} -->
 
 **Unterfertigung von Ausfertigungen**
 § 23. (1) Für die Ausfertigungen der von Staatsanwälten erledigten Stücke gelten hinsichtlich der Unterfertigung folgende Bestimmungen:
 - 1. Amtszeugnisse sowie Ausfolgungs- und Auszahlungsanordnungen, die an die Verwahrungsstelle, Verwahrungsabteilung oder an den Rechnungsführer gerichtet sind, sind vom Staatsanwalt eigenhändig zu unterschreiben;
-- 2. Berichte an die Oberstaatsanwaltschaft oder das Bundesministerium für Justiz und alle Schreiben an eine ausländische Behörde, an eine ausländische Vertretungsbehörde im Inland oder an eine österreichische Vertretungsbehörde im Ausland sind vom Leiter der Staatsanwaltschaft, bei den Oberstaatsanwaltschaften vom Leiter der Oberstaatsanwaltschaft eigenhändig zu unterschreiben. Sofern Berichtsausfertigungen nicht vom Verfasser und vom Gruppenleiter mitgefertigt werden, sind auf ihnen deren Namen ersichtlich zu machen.
-- 3. Soweit nicht eine eigenhändige Unterfertigung vorgesehen ist (zB im ARHG oder in der ARHV), sind Ausfertigungen von Anordnungen, Anklageschriften, Strafanträgen, Anträgen auf Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher und Rechtsmittelschriften sowie Ausfertigungen in Justizverwaltungsangelegenheiten unter dem Abdruck der Unterfertigungsstampiglie des Leiters der Staatsanwaltschaft oder des Gruppenleiters, alle sonstigen Ausfertigungen unter dem Abdruck der Unterfertigungsstampiglie des Staatsanwaltes, der das Stück erledigt hat, vom Vorsteher der Geschäftsstelle (Leiter der Geschäftsabteilung) zu unterschreiben. Wird die Unterfertigungsstampiglie des Leiters der Staatsanwaltschaft oder des Gruppenleiters verwendet, so soll der Name des Staatsanwaltes, der Sachbearbeiter ist, in der Ausfertigung ersichtlich gemacht werden. Die Unterfertigungsstampiglie des Staatsanwaltes ist auch zu verwenden, wenn die Erledigung im Rahmen der selbständigen Behandlung bestimmter Geschäfte (§ 5 Abs. 4 StAG) erfolgt.
+- 2. Alle Schreiben an eine ausländische Behörde, an eine ausländische Vertretungsbehörde im Inland oder an eine österreichische Vertretungsbehörde im Ausland sind vom Leiter der Staatsanwaltschaft, bei den Oberstaatsanwaltschaften vom Leiter der Oberstaatsanwaltschaft eigenhändig zu unterschreiben. Sofern Berichtsausfertigungen nicht vom Verfasser und vom Gruppenleiter mitgefertigt werden, sind auf ihnen deren Namen ersichtlich zu machen.
+- 3. Soweit nicht eine eigenhändige Unterfertigung vorgesehen ist (zB im ARHG oder in der ARHV), sind Ausfertigungen von Berichten an die Oberstaatsanwaltschaft oder das Bundesministerium für Justiz, Anordnungen, Anklageschriften, Strafanträgen, Anträgen auf Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher und Rechtsmittelschriften sowie Ausfertigungen in Justizverwaltungsangelegenheiten unter dem Abdruck der Unterfertigungsstampiglie des Leiters der Staatsanwaltschaft oder des Gruppenleiters, alle sonstigen Ausfertigungen unter dem Abdruck der Unterfertigungsstampiglie des Staatsanwaltes, der das Stück erledigt hat, vom Vorsteher der Geschäftsstelle (Leiter der Geschäftsabteilung) zu unterschreiben. Wird die Unterfertigungsstampiglie des Leiters der Staatsanwaltschaft oder des Gruppenleiters verwendet, so soll der Name des Staatsanwaltes, der Sachbearbeiter ist, in der Ausfertigung ersichtlich gemacht werden. Die Unterfertigungsstampiglie des Staatsanwaltes ist auch zu verwenden, wenn die Erledigung im Rahmen der selbständigen Behandlung bestimmter Geschäfte (§ 5 Abs. 4 StAG) erfolgt.
 (2) Der Vorsteher der Geschäftsstelle (Leiter der Geschäftsabteilung) hat in den Fällen des Abs. 1 Z 3 die Unterfertigungsstampiglie zu unterschreiben. Wird die Ausfertigung vervielfältigt, so kann die Unterschrift gleichfalls vervielfältigt werden.
-(3) Wenn die Geschäftsstelle (Geschäftsabteilung) im Auftrag des Staatsanwaltes Akten oder Auskünfte über Vorstrafen einholt oder sonstige Anfragen verfaßt oder Anträge stellt, hat der Bedienstete der Geschäftsstelle (Geschäftsabteilung) die selbst entworfenen, urschriftlich abzufertigenden Schreiben nach der Angabe der Bezeichnung der Staatsanwaltschaft mit der Beifügung „Geschäftsstelle” („Geschäftsabteilung”) und des Erledigungstages zu unterschreiben.
+(3) Wenn die Geschäftsstelle (Geschäftsabteilung) im Auftrag des Staatsanwaltes Akten oder Auskünfte über Vorstrafen einholt oder sonstige Anfragen verfaßt oder Anträge stellt, hat der Bedienstete der Geschäftsstelle (Geschäftsabteilung) die selbst entworfenen, urschriftlich abzufertigenden Schreiben nach der Angabe der Bezeichnung der Staatsanwaltschaft mit der Beifügung „Geschäftsstelle“ („Geschäftsabteilung“) und des Erledigungstages zu unterschreiben.
 
 ## Art. 1 § 24
 <!-- {"label":"Art. 1 § 24","id":"NOR12011608","since":"1986-07-01"} -->
@@ -273,7 +274,7 @@ language_status: "official"
 § 25. Die Herstellung eigener Formblätter der Staatsanwaltschaften bedarf der Zustimmung der Oberstaatsanwaltschaft. § 64 Abs. 4 Geo. bleibt unberührt.
 
 ## Art. 1 § 26
-<!-- {"label":"Art. 1 § 26","id":"NOR40094334","since":"2008-01-01","amended_by":"BGBl. II Nr. 396/2007"} -->
+<!-- {"label":"Art. 1 § 26","id":"NOR40176364","since":"2015-11-28","amended_by":"BGBl. II Nr. 388/2015"} -->
 
 **Stampiglien**
 § 26. (1) Häufig wiederkehrende kurze Vermerke, Schreiben, Weisungen für die Geschäftsbehandlung usw. sind tunlichst mit Stampiglien herzustellen. Ebenso sind Stampiglien zu verwenden, um in Protokollen, Urschriften und Ausfertigungen die Bezeichnung der Staatsanwaltschaft sowie deren Anschrift, den Namen des Staatsanwaltes, das Gattungszeichen und dergleichen anzubringen.
@@ -283,24 +284,24 @@ language_status: "official"
 - 3. für den Abfertigungsvermerk (§ 134 Geo.).
 (3) Beim Beglaubigungsvermerk (§ 431 Geo.) darf von der Verwendung einer Stampiglie nur dann abgesehen werden, wenn eine solche ausnahmsweise nicht zur Verfügung steht.
 (4) Die Abdrucke der Stampiglien müssen vollkommen leserlich sein und an der vorgeschriebenen Stelle angebracht werden. Ist der Abdruck undeutlich oder fehlerhaft oder wurde eine unrichtige Stampiglie benützt, so muß die Stelle sorgfältig durchgestrichen, bei Ausfertigungen aber überklebt und der Stampiglienabdruck erneuert werden.
-(5) Für jeden Staatsanwalt wird die erforderliche Anzahl von Unterfertigungsstampiglien angeschafft. Sie haben jedenfalls den Vor- und den Familiennamen des Staatsanwaltes sowie die Wendung „Für die Richtigkeit der Ausfertigung der Vorsteher der Geschäftsstelle” („ .... Leiter der Geschäftsabteilung”) zu enthalten.
+(5) Für jeden Staatsanwalt wird die erforderliche Anzahl von Unterfertigungsstampiglien angeschafft. Sie haben jedenfalls den Vor- und den Familiennamen des Staatsanwaltes sowie die Wendung „Für die Richtigkeit der Ausfertigung der Vorsteher der Geschäftsstelle“ („ .... Leiter der Geschäftsabteilung“) zu enthalten.
 (6) Wird ein Staatsanwalt zu einer anderen Staatsanwaltschaft ernannt oder ihr für längere Zeit zugeteilt, so sind die Stampiglien dieser Staatsanwaltschaft zu übersenden. Scheidet er aus dem staatsanwaltschaftlichen Dienst aus, so sind die Stampiglien zu vernichten.
-(7) Bei jeder Oberstaatsanwaltschaft und Staatsanwaltschaft ist in einem Buch oder Heft eine vollständige Sammlung der Abdrucke aller in Verwendung stehenden Stampiglien laufend zu führen und jährlich zu erneuern.
+(Anm.: Abs. 7 aufgehoben durch BGBl. II Nr. 388/2015)
 
 ## Art. 1 § 27
-<!-- {"label":"Art. 1 § 27","id":"NOR40122387","since":"2010-10-01","amended_by":"BGBl. II Nr. 330/2010"} -->
+<!-- {"label":"Art. 1 § 27","id":"NOR40176365","since":"2015-11-28","amended_by":"BGBl. II Nr. 388/2015"} -->
 
 **Aufbewahrungsfristen**
 § 27. (1) Sofern im folgenden nichts anderes bestimmt ist, sind Akten, Tagebücher, Behelfe und Unterlagen nach 30 Jahren auszuscheiden.
 (2) Für Personalakten beginnen die Aufbewahrungsfristen mit dem Tage des Ausscheidens des Bediensteten aus dem Dienst. Für alle Ermittlungsakten, Tagebücher, Behelfe und Unterlagen beginnen diese Fristen mit dem 1. Jänner des auf ihre Abgabe an das Aktenlager folgenden Jahres die nach Beendigung des Strafverfahrens zulässig ist. Unterlagen über bedingte Entlassungen sind erst nach erfolgter Entlassung an das Aktenlager abzugeben.
 (3) Vor der im Abs. 1 genannten Frist können ausgeschieden werden:
-- 1. nach 10 Jahren Tagebücher, Behelfe und Unterlagen über Strafsachen, wenn kein Ermittlungsverfahren eingeleitet worden ist, und Akten der Oberstaatsanwaltschaften,
+- 1. Nach 10 Jahren Tagebücher, Behelfe und Unterlagen über Strafsachen, wenn von der Einleitung eines Ermittlungsverfahrens abgesehen (§ 35c StAG) oder das Verfahren ohne Ermittlung der Staatsanwaltschaft eingestellt (§ 190 StPO) worden ist, und Akten der Oberstaatsanwaltschaften,
 - 2. nach 6 Jahren
   - a) Tagebücher, Behelfe und Unterlagen des allgemeinen Sammelregisters NSt,
   - b) Aktenstücke, deren Abschriften sich in gerichtlichen Strafakten befinden,
   - c) periodische Berichte und Ausweise einschließlich der Geschäftsausweise, und
   - d) Tagebücher, Akten, Behelfe und Unterlagen, die im Register „BAZ“ (§ 20a) angefallen sind.
-- 3. (Anm.: aufgehoben durch BGBl. II Nr. 330/2010)
+(Anm.: Z 3 aufgehoben durch BGBl. II Nr. 330/2010)
 (4) Von einer weiteren Aufbewahrung schriftlicher Unterlagen nach Abs. 1 bis 3 ist abzusehen, soweit diese in elektronischer Form aufbewahrt werden. Für die Löschung solcher Daten gilt § 75 StPO sinngemäß.
 
 ## Art. 1 § 28
@@ -518,15 +519,16 @@ language_status: "official"
 § 52. Die Ausgabemittel für die Generalprokuratur werden auf Grund einer Bedarfsnachweisung vom Präsidenten des Obersten Gerichtshofes festgesetzt. Das Anweisungsrecht steht dem Leiter der Generalprokuratur zu. Die Auszahlung nimmt der Rechnungsführer des Obersten Gerichtshofes vor.
 
 ## Art. 2 § 53
-<!-- {"label":"Art. 2 § 53","id":"NOR40153489","since":"2013-07-11","amended_by":"BGBl. II Nr. 204/2013"} -->
+<!-- {"label":"Art. 2 § 53","id":"NOR40176366","since":"2015-11-28","amended_by":"BGBl. II Nr. 388/2015"} -->
 
 **Artikel II**
 **Schlußbestimmungen**
 § 53. (1) Diese Verordnung tritt mit Ausnahme der Bestimmungen über die Registerführung mit 1. Juli 1986 in Kraft; die Bestimmungen über die Registerführung erlangen mit 1. Jänner 1987 ihre Wirksamkeit.
 (2) § 40 Z 1, 2, 4 und 5 in der Fassung der Verordnung BGBl. II Nr. 331/2001 treten mit 1. Oktober 2001 in Kraft. Amtskleider, die vor dem 1. Oktober 2001 beigestellt worden sind, können weiterverwendet werden.
 (3) Mit dem Inkrafttreten der Bestimmungen dieser Verordnung verlieren alle bisherigen Vorschriften über die darin geregelten Angelegenheiten ihre Geltung; insbesondere verlieren die im Einvernehmen mit dem Bundesministerium für Inneres erlassene Verordnung des Bundesministeriums für Justiz vom 22. Oktober 1951, BGBl. Nr. 267, über die innere Einrichtung und Geschäftsordnung der Oberstaatsanwaltschaften und Staatsanwaltschaften und über die Besorgung des staatsanwaltschaftlichen Dienstes bei den Bezirksgerichten (StaGeo.) sowie die Verordnung der Bundesregierung vom 26. Juni 1979, BGBl. Nr. 275, über die Beschaffenheit, das Tragen und die Tragdauer des Amtskleides der Staatsanwälte ihre Wirksamkeit.
-(3) Die Bestimmungen der §§ 1 bis 8a, 11, 12, 14 bis 23, 26 bis 29, 30a, 30b, 31, 33, 34, 36, 41 bis 44, 46, 49 und 50 sowie die Überschrift des Neunten Abschnitts in der Fassung der Verordnung der Bundesministerin für Justiz, BGBl. II Nr. 396/2007, sowie der Entfall der §§ 9, 10, 13, 32 und 45 treten mit 1. Jänner 2008 in Kraft.
-(4) Die Bestimmungen der §§ 8, 8a, 16, 27, 43 und 46 in der Fassung der Verordnung der Bundesministerin für Justiz, BGBl. II Nr. 300/2010 treten mit 1. Oktober 2010 in Kraft.
-(5) Die Bestimmung des § 27 Abs. 3 in der Fassung der Verordnung der Bundesministerin für Justiz, BGBl. II Nr. 330/2010 tritt mit 1. Oktober 2010 in Kraft.
-(6) Die Bestimmungen der §§ 4 Abs. 5 und 18 Abs. 1a in der Fassung des Bundesgesetzes BGBl. II Nr. 150/2011 treten mit 1. Mai 2011 in Kraft.
+(4) Die Bestimmungen der §§ 1 bis 8a, 11, 12, 14 bis 23, 26 bis 29, 30a, 30b, 31, 33, 34, 36, 41 bis 44, 46, 49 und 50 sowie die Überschrift des Neunten Abschnitts in der Fassung der Verordnung der Bundesministerin für Justiz, BGBl. II Nr. 396/2007, sowie der Entfall der §§ 9, 10, 13, 32 und 45 treten mit 1. Jänner 2008 in Kraft.
+(5) Die Bestimmungen der §§ 8, 8a, 16, 27, 43 und 46 in der Fassung der Verordnung der Bundesministerin für Justiz, BGBl. II Nr. 300/2010 treten mit 1. Oktober 2010 in Kraft.
+(6) Die Bestimmung des § 27 Abs. 3 in der Fassung der Verordnung der Bundesministerin für Justiz, BGBl. II Nr. 330/2010 tritt mit 1. Oktober 2010 in Kraft.
+(7) Die Bestimmungen der §§ 4 Abs. 5 und 18 Abs. 1a in der Fassung des Bundesgesetzes BGBl. II Nr. 150/2011 treten mit 1. Mai 2011 in Kraft.
 (7) § 30a Abs. 3 in der Fassung der Verordnung der Bundesministerin für Justiz, BGBl. II Nr. 204/2013 tritt mit 1. Juli 2013 in Kraft.
+(8) Die Bestimmungen der §§ 4 Abs. 2, 8 Abs. 1, 8a Abs. 2, 18 Abs. 1 und 2, 19, 23 Abs. 1, 26 sowie 27 Abs. 3 in der Fassung der Verordnung des Bundesministers für Justiz, BGBl. II Nr. 388/2015, treten mit dem der Kundmachung folgenden Tag, die Bestimmungen des § 14 Abs. 3 bis 5 in der Fassung der Verordnung des Bundesministers für Justiz, BGBl. II Nr. 388/2015, mit 1. Jänner 2016 in Kraft.
