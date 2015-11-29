@@ -392,11 +392,6 @@ Tarifpost
 (4) Die gemäß Abs. 3 vergebührten Schriften sind von der Gebührenpflicht gemäß § 14 Tarifpost 4, 13 und 14 befreit.
 (5) Die Gebührenschuld entsteht mit der Einbringung des Antrages auf Ermittlung der Fähigkeit, eine eingetragene Partnerschaft begründen zu können. Gebührenschuldner sind die Antragsteller zur ungeteilten Hand.
 
-## § 14a
-<!-- {"label":"§ 14a","id":"NOR40087680","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
-
-§ 14a. Der Bundesminister für Finanzen wird ermächtigt, zur Abgeltung der Inflation die festen Gebührensätze des § 14 einmal jährlich im Verordnungsweg zu erhöhen. Der Vergleichsstichtag für die erste Inflationsanpassung ist der 31. Dezember 2005. Die Verordnung ist bis spätestens 30. Juni eines jeden Kalenderjahres im Bundesgesetzblatt kundzumachen und gilt für die jeweiligen Gebühren ab 1. Juli des Jahres der Kundmachung.
-
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40105812","since":"2009-08-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
