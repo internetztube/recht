@@ -493,15 +493,6 @@ Disziplinarbehörden sind
 - 3. Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013,
 - 4. Mutterschutzgesetz 1979 - MSchG, BGBl. Nr. 221/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013.
 
-## § 46a
-<!-- {"label":"§ 46a","id":"LBG40016569","since":"2015-01-01","amended_by":"LGBl. Nr. 43/2014"} -->
-
-**§ 46a**
-**Übergangsbestimmungen zur 8. Novelle, LGBl. Nr. 43/2014**
-(1) Die auf Grund des § 33 in der am 31. Dezember 2015 geltenden Fassung gebildeten Gemeindeverbände sind nach diesem Zeitpunkt Gemeindeverbände im Sinne des Bgld. Gemeindeverbandsgesetzes, LGBl. Nr. 20/1987.
-(2) § 5 in der am 31. Dezember 2015 geltenden Fassung ist auch nach diesem Zeitpunkt auf Gemeinden und Gemeindeverbände anzuwenden, solange deren Dienststand zumindest eine Beamtin oder ein Beamter angehört. Die Zahl der Dienstposten darf gegenüber der am 31. Dezember 2014 systemisierten Zahl nicht erhöht werden. Im Dienstpostenplan ist ein Dienstposten für eine Leiterin oder einen Leiter des Gemeindeamtes nur vorzusehen, wenn eine Beamtin oder ein Beamter zur Leiterin oder zum Leiter des Gemeindeamtes bestellt ist oder bestellt werden soll.
-(3) § 154 Bgld. GemBG 2014 ist auf die dienstliche Ausbildung der Gemeindebeamtinnen und Gemeindebeamten mit der Maßgabe anzuwenden, dass an die Stelle der in § 15 Abs. 3 Bgld. GemBG 2014 vorgesehenen Verordnung die in § 11 Abs. 3 dieses Gesetzes vorgesehene Verordnung und an die Stelle der Entlohnungsgruppe gv2 (§ 154 Abs. 3 Bgld. GemBG 2014) die Verwendungsgruppe B tritt.
-
 ## § 47
 <!-- {"label":"§ 47","id":"LBG40017495","since":"2015-11-01","amended_by":"LGBl. Nr. 49/2015"} -->
 
