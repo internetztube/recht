@@ -61,6 +61,7 @@ language_status: "official"
 (4) Der Vermittlungsvertrag ist in schriftlicher Form abzuschließen und dem Vertragspartner abschriftlich auszufolgen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40091393","since":"2007-10-15"} -->
+<!-- {"label":"§ 6","id":"NOR40176666","since":"2015-12-02","amended_by":"BGBl. II Nr. 396/2015"} -->
 
-§ 6. Diese Verordnung tritt mit 15. Oktober 2007 in Kraft.
+§ 6. (1) Diese Verordnung tritt mit 15. Oktober 2007 in Kraft.
+(2) § 1 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 396/2015 (Anm.: richtig: BGBl. II Nr. 397/2015) tritt mit Inkrafttreten der Verordnung des Bundesministers für Wissenschaft, Forschung und Wirtschaft über Standes- und Ausübungsregeln für die Organisation von Personenbetreuung, BGBl. II Nr. 396/2015, in Kraft; gleichzeitig tritt § 5 außer Kraft.
