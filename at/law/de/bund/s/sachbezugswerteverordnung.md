@@ -31,14 +31,14 @@ language_status: "official"
 (3) Werden im Zusammenhang mit der Gewährung der vollen freien Station Kostenersätze durch den Arbeitnehmer geleistet, vermindert sich der Betrag von 196,20 Euro um den entsprechenden Anteilswert im Sinne des Abs. 1.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40143164","since":"2012-11-01","amended_by":"BGBl. II Nr. 366/2012"} -->
+<!-- {"label":"§ 2","id":"NOR40176620","since":"2015-12-02","amended_by":"BGBl. II Nr. 395/2015"} -->
 
 § 2. (1) Stellt der Arbeitgeber seinem Arbeitnehmer Wohnraum kostenlos oder verbilligt zur Verfügung, ist als monatlicher Quadratmeterwert der jeweils am 31. Oktober des Vorjahres geltende Richtwert gemäß § 5 des Richtwertgesetzes, BGBl. Nr. 800/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2008, bezogen auf das Wohnflächenausmaß gemäß Abs. 5 anzusetzen. Kostenbeiträge des Arbeitnehmers vermindern den Sachbezugswert.
 (2) Der Quadratmeterwert gemäß Abs. 1 ist auf einen Wohnraum anzuwenden, der hinsichtlich der Ausstattung unabhängig vom Ausmaß der Nutzfläche der mietrechtlichen Normwohnung gemäß § 2 des Richtwertgesetzes entspricht.
 (3) Der Wert gemäß Abs. 1 verändert sich folgendermaßen:
 - 1. Für Wohnraum, der den Standard der mietrechtlichen Normwohnung nicht erreicht, ist der Wert gemäß Abs. 1 um 30% zu vermindern.
 - 2. Bei Dienstwohnungen für Hausbesorger, Hausbetreuer und Portiere ist der Wert gemäß Abs. 1 in Verbindung mit Z 1 um 35% zu vermindern.
-(4) Für Wohnraum, dessen um 25% verminderter üblicher Mittelpreis des Verbrauchsortes um mehr als 50% niedriger oder um mehr als 100% höher ist als der sich aus Abs. 1 und 3 ergebende Wert, ist der um 25% verminderte fremdübliche Mietzins anzusetzen.
+(4) Für Wohnraum, dessen um 25% verminderter üblicher Endpreis des Abgabeortes um mehr als 50% niedriger oder um mehr als 100% höher ist als der sich aus Abs. 1 und 3 ergebende Wert, ist der um 25% verminderte fremdübliche Mietzins anzusetzen.
 (5) Die Ermittlung des Wohnflächenausmaßes ist im Sinne des § 17 Abs. 2 und 3 des Mietrechtsgesetzes BGBl. Nr. 520/1981, in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2006 vorzunehmen.
 (6) Die Quadratmeterwerte beinhalten auch die Betriebskosten im Sinne des § 21 des Mietrechtsgesetzes. Werden die Betriebskosten vom Arbeitnehmer getragen, ist von den Quadratmeterwerten ein Abschlag von 25% vorzunehmen.
 (7) Bei einer vom Arbeitgeber gemieteten Wohnung sind die Quadratmeterwerte gemäß Abs. 1 und 3 der um 25% gekürzten tatsächlichen Miete (samt Betriebskosten, exklusive Heizkosten) einschließlich der vom Arbeitgeber getragenen Betriebskosten gegenüberzustellen; der höhere Wert bildet den maßgeblichen Sachbezug.
@@ -68,13 +68,13 @@ und
   - - die Beleuchtung mit 10%.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40174610","since":"2015-09-02","amended_by":"BGBl. II Nr. 243/2015"} -->
+<!-- {"label":"§ 4","id":"NOR40176621","since":"2015-12-02","amended_by":"BGBl. II Nr. 395/2015"} -->
 
 **Privatnutzung des arbeitgebereigenen Kraftfahrzeuges**
 § 4. (1) Besteht für den Arbeitnehmer die Möglichkeit, ein arbeitgebereigenes Kraftfahrzeug für nicht beruflich veranlasste Fahrten einschließlich Fahrten zwischen Wohnung und Arbeitsstätte zu benützen, gilt Folgendes:
 - 1. Es ist ein Sachbezug von 2% der tatsächlichen Anschaffungskosten des Kraftfahrzeuges (einschließlich Umsatzsteuer und Normverbrauchsabgabe), maximal 960 Euro monatlich, anzusetzen.
 - 2. Abweichend von Z 1 ist für Kraftfahrzeuge mit einem CO2-Emissionswert von nicht mehr als 130 Gramm pro Kilometer ein Sachbezug von 1,5% der tatsächlichen Anschaffungskosten des Kraftfahrzeuges (einschließlich Umsatzsteuer und Normverbrauchsabgabe), maximal 720 Euro monatlich, anzusetzen. Dabei gilt:
-  - a) Der maßgebliche CO2-Emissionswert pro Kilometer verringert sich beginnend mit dem Kalenderjahr 2017 bis zum Jahr 2020 um jährlich 3 Gramm. Ab dem Jahr 2021 ist der CO2-Emissionswert des Jahres 2020 von 118 Gramm maßgeblich. Für die Ermittlung des Sachbezugs ist die CO2-Emissionswert-Grenze im Kalenderjahr der Anschaffung des Kraftfahrzeuges maßgeblich.
+  - a) Für Kalenderjahre bis 2016 ist als CO2-Emissionswert 130 Gramm pro Kilometer maßgeblich. Dieser Wert verringert sich beginnend ab dem Kalenderjahr 2017 bis zum Kalenderjahr 2020 um jährlich 3 Gramm. Ab dem Jahr 2021 ist der CO2-Emissionswert des Jahres 2020 von 118 Gramm maßgeblich. Für die Ermittlung des Sachbezugs ist die CO2-Emissionswert-Grenze im Kalenderjahr der Anschaffung des Kraftfahrzeuges oder seiner Erstzulassung (Abs. 4) maßgeblich.
   - b) Sofern für ein Kraftfahrzeug kein CO2-Emissionswert vorliegt, ist Z 1 anzuwenden.
 - 3. Abweichend von Z 1 und Z 2 ist für Kraftfahrzeuge mit einem CO2-Emissionswert von 0 Gramm pro Kilometer ab dem Kalenderjahr 2016 ein Sachbezugswert von Null anzusetzen.
 - 4. Der maßgebliche CO2-Emissionswert ergibt sich aus dem CO2-Emissionswert des kombinierten Verbrauches laut Typen- bzw. Einzelgenehmigung gemäß Kraftfahrgesetz 1967 oder aus der EG-Typengenehmigung.
