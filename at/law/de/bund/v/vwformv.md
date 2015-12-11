@@ -94,7 +94,7 @@ language_status: "official"
 (2) § 13 Abs. 1 des Volksgruppengesetzes – VoGrG, BGBl. Nr. 396/1976, bleibt unberührt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40158683","since":"2014-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40176797","since":"2015-12-11","amended_by":"BGBl. II Nr. 405/2015"} -->
 
 § 3. (1) Diese Verordnung tritt mit 1. Jänner 2014 in Kraft. Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung der Bundesregierung über die bei der Handhabung der Verwaltungsverfahrensgesetze zu verwendenden Formulare (Verwaltungsformularverordnung – VwFormV), BGBl. II Nr. 508/1999, außer Kraft.
 (2) An Stelle der nachstehend genannten, durch diese Verordnung festgesetzten Formulare können bis zum Ablauf des 31. Juli 2015 folgende durch die Verwaltungsformularverordnung, BGBl. II Nr. 508/1999, festgesetzte Formulare verwendet werden:
@@ -125,6 +125,8 @@ language_status: "official"
 | Formular 50 | Formular 38.3 |
 | Formular 52 | Formular 39 |
 | Formular 56 | Formular 41 |
+(3) § 1, § 2, die Formulare 1 bis 57 und G 1 bis G 3 und die Formulare in kroatischer, slowenischer und ungarischer Sprache in der Fassung der Verordnung BGBl. II Nr. 405/2015 treten mit Ablauf des Monats der Kundmachung dieser Verordnung in Kraft.
+(4) Unbeschadet des Abs. 2 können an Stelle der durch die Verordnung BGBl. II Nr. 405/2015 festgesetzten Formulare die durch die Verwaltungsformularverordnung, BGBl. II Nr. 400/2013, festgesetzten Formulare gleicher Nummer aufbrauchend weiterverwendet werden. Dies gilt nicht für die Formulare 22, 40 bis 43, 46, 47, 53 und 55.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40158684","since":"2014-01-01"} -->
