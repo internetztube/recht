@@ -13,7 +13,7 @@ language_status: "official"
 # Land- und forstwirtschaftliche Berufsausbildungsordnung 1993
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG12004634","since":"1993-06-28"} -->
+<!-- {"label":"§ 1","id":"LBG40017541","since":"2015-12-11","amended_by":"LGBl. Nr. 58/2015"} -->
 
 **1. Abschnitt**
 **Allgemeines**
@@ -21,8 +21,8 @@ language_status: "official"
 **Geltungsbereich**
 (1) Dieses Gesetz regelt die Berufsausbildung der in Betrieben der Land- und Forstwirtschaft (§ 5 Burgenländische Landarbeitsordnung 1977 - LArbO, LGBl. Nr. 37 in der jeweils geltenden Fassung) beschäftigten
 - a) Land- und Forstarbeiter (§ 2 Abs. 1 und 2 LArbO) und
-- b) familieneigenen Arbeitskräfte, soweit sie im § 3 Abs. 2 lit. a bis c LArbO angeführt sind.
-(2) Die Bestimmungen dieses Gesetzes, inbesondere § 19 Abs. 3, gelten auch für in der Landwirtschaft selbständig Erwerbstätige.
+- b) familieneigene Dienstnehmerinnen und Dienstnehmer, soweit sie im § 3 Abs. 1 Z 1 und 2 LArbO angeführt sind.
+(2) Nach Maßgabe der Bestimmungen des 3. Abschnittes erstreckt sich der Geltungsbereich dieses Gesetzes auch auf die in der Land- und Forstwirtschaft Beschäftigten, die nicht dem Personenkreis des Abs. 1 angehören, insbesondere auch auf die in der Landwirtschaft selbständig Erwerbstätigen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG40010728","since":"2010-11-27","amended_by":"LGBl. Nr. 60/2010"} -->
@@ -50,25 +50,26 @@ language_status: "official"
 (3) Bei den folgenden Bestimmungen sind durch Anführung der bloß männlichen Formen beide Geschlechter gemeint.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG12004637","since":"1993-06-28"} -->
+<!-- {"label":"§ 4","id":"LBG40017542","since":"2015-12-11","amended_by":"LGBl. Nr. 58/2015"} -->
 
 **§ 4**
 **Lehrberufe**
-Die Berufsausbildung umfaßt die Ausbildung in folgenden Lehrberufen:
-- 1. Landwirtschaft;
-- 2. Ländliche Hauswirtschaft;
-- 3. Gartenbau;
-- 4. Feldgemüsebau;
-- 5. Obstbau und Obstverwertung;
-- 6. Weinbau und Kellerwirtschaft;
-- 7. Molkerei und Käsereiwirtschaft;
-- 8. Pferdewirtschaft;
-- 9. Fischereiwirtschaft;
-- 10. Geflügelwirtschaft;
-- 11. Imkerei (Bienenwirtschaft);
-- 12. Forstwirtschaft;
-- 13. Forstgarten- und Forstpflegewirtschaft;
-- 14. Landwirtschaftliche Lagerhaltung.
+Die Berufsausbildung umfasst die Ausbildung
+- 1. in der Landwirtschaft;
+- 2. im ländlichen Betriebs- und Haushaltsmanagement;
+- 3. im Gartenbau;
+- 4. im Feldgemüsebau;
+- 5. im Obstbau und in der Obstverwertung;
+- 6. im Weinbau und in der Kellerwirtschaft;
+- 7. in der Molkerei- und Käsereiwirtschaft;
+- 8. in der Pferdewirtschaft;
+- 9. in der Fischereiwirtschaft;
+- 10. in der Geflügelwirtschaft;
+- 11. in der Bienenwirtschaft;
+- 12. in der Forstwirtschaft;
+- 13. in der Forstgarten- und Forstpflegewirtschaft;
+- 14. in der landwirtschaftlichen Lagerhaltung;
+- 15. in der Biomasseproduktion und land- und forstwirtschaftlichen Bioenergiegewinnung.
 
 ## § 5
 <!-- {"label":"§ 5","id":"LBG40010731","since":"2010-11-27","amended_by":"LGBl. Nr. 60/2010"} -->
@@ -95,7 +96,7 @@ Die Ausbildung zur Facharbeiterin oder zum Facharbeiter erfolgt durch:
 (3) Die Lehre kann in mehreren Betrieben zurückgelegt werden; eine gleichzeitige Ausbildung in mehreren Betrieben ist jedoch nicht zulässig. Zum Erwerb besonderer Fertigkeiten und Kenntnisse kann einvernehmlich unter Beibehaltung des Lehrvertrages mit Zustimmung der land- und forstwirtschaftlichen Lehrlings- und Fachausbildungsstelle eine ergänzende Ausbildung in der Dauer von höchstens zwölf Monaten in einem in- oder ausländischen Betrieb, der nach den einschlägigen Vorschriften als Lehrbetrieb anerkannt ist, ohne Verlängerung der Lehrzeit vereinbart werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40010733","since":"2010-11-27","amended_by":"LGBl. Nr. 60/2010"} -->
+<!-- {"label":"§ 7","id":"LBG40017543","since":"2015-12-11","amended_by":"LGBl. Nr. 58/2015"} -->
 
 **§ 7**
 **Anrechnung von Lehr- und Schulzeiten**
@@ -123,33 +124,40 @@ angerechnet werden können. Dabei hat sie zu berücksichtigen:
 (8) Lehrgänge gemäß § 3 des Jugendausbildungs-Sicherungsgesetzes sind wie folgt auf die Lehrzeit anzurechnen:
 - 1. die Teilnahme an einem Lehrgang zum Erwerb von Fertigkeiten und Kenntnissen eines im § 4 angeführten Lehrberufs im 1. Lehrjahr zur Gänze und darüber hinaus aliquot im Vergleich der Dauer und des Inhalts des Lehrgangs mit dem Inhalt der Ausbildungs- und Prüfungsordnung;
 - 2. bei anderen Lehrgängen unter Anwendung der Abs. 3 und 5.
+(9) Wird ein Lehrberuf im Zusammenhang mit einer anderen Ausbildung, deren gleichzeitige oder dazwischen erfolgende Absolvierung mit der Erreichung des Lehrzieles vereinbar ist, erlernt, kann auf Antrag, der in Verbindung mit der Anmeldung oder Abänderung des Lehrvertrages zu stehen hat, im Lehrvertrag eine gegenüber der für den Lehrberuf festgesetzten Dauer der Lehrzeit jeweils um bis zu 18 Monate längere Dauer des Lehrverhältnisses vereinbart werden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40010734","since":"2010-11-27","amended_by":"LGBl. Nr. 60/2010"} -->
+<!-- {"label":"§ 8","id":"LBG40017544","since":"2015-12-11","amended_by":"LGBl. Nr. 58/2015"} -->
 
 **§ 8**
 **Lehrbetrieb und Lehrberechtigte, Anerkennung**
-(1) Ein land- und forstwirtschaftlicher Betrieb darf nur dann als Lehrbetrieb anerkannt werden, wenn er durch seine Größe, seine Art und seine den Vorschriften der §§ 77 bis 94 LArbO entsprechenden betrieblichen Einrichtungen eine zweckentsprechende und ausreichende Ausbildung in jenem Lehrberuf gewährleistet, in dem Lehrlinge ausgebildet werden sollen.
-(2) Als Lehrberechtigter darf nur jemand anerkannt werden, dessen Lebenswandel in staatsbürgerlicher und sittlicher Hinsicht einwandfrei ist und der die erforderliche fachliche Eignung (Abs. 3 bis 3) aufweist.
-(3) Als für die Lehrlingsausbildung fachlich geeignet sind anzusehen:
-- a) Absolventen der Universität für Bodenkultur oder einer sonstigen Universität mit einer einschlägigen Studienrichtung;
-- b) Absolventen einschlägiger höherer land- und forstwirtschaftlicher Lehranstalten;
-- c) Personen, die in dem jeweiligen Ausbildungszweig die Meisterprüfung abgelegt haben;
-- d) Absolventen der Bundesförsterschule für den Ausbildungszweig “Forstwirtschaft”;
-- e) Facharbeiterinnen (Gehilfinnen) oder Facharbeiter (Gehilfen), die nach dem 1. Jänner 1971 einen land- und forstwirtschaftlichen Betrieb übernommen haben oder übernehmen, wenn eine einschlägige praktische Tätigkeit in der Mindestdauer von drei Jahren und der erfolgreiche Besuch eines mindestens dreißigstündigen einschlägigen Ausbildungslehrgangs nachgewiesen wird.
-(4) Führt eine Person gemäß Abs. 3 lit. c einen Betrieb, der für zwei oder mehrere Lehrberufe anerkannt ist, so ist für die fachliche Eignung in allen anerkannten Zweigen die Ablegung der Meisterprüfung in einem Zweig ausreichend, wenn für die anderen Zweige hinreichende tatsächliche Befähigung angenommen werden kann.
-(5) Ist der Eigentümer eines land- und forstwirtschaftlichen Betriebes eine juristische Person oder liegt sonst die Leitung des Betriebes nicht in den Händen des Eigentümers oder Pächters, darf der Dienstgeber nur unter der Voraussetzung als Lehrberechtigter anerkannt werden, daß im Betrieb ein Dienstnehmer oder eine sonstige im Betrieb tätige Person mit der Ausbildung von Lehrlingen beauftragt ist (Ausbilder). Der Ausbilder hat die persönlichen Voraussetzungen nach Abs. 3 oder 4 zu erfüllen.
-(6) Personen, die einen land- oder forstwirtschaftlichen Betrieb führen, den sie vor dem 31. Dezember 1970 übernommen haben, können auch ohne Vorliegen der Voraussetzungen des Abs. 3 oder 4 als Lehrberechtigte anerkannt werden, wenn eine hinreichende tatsächliche fachliche Eignung zur zweckentsprechenden Ausbildung von Lehrlingen angenommen werden kann.
-(7) Eine Anerkennung als Lehrbetrieb oder als Lehrberechtigter ist zu widerrufen, wenn die Voraussetzungen hiefür nicht mehr gegeben sind. Insbesondere ist einem Lehrberechtigten die Berechtigung zur Lehrlingsausbildung abzuerkennen, wenn er sich grober Pflichtverletzungen gegenüber dem Lehrling schuldig gemacht hat oder wenn Tatsachen hervorkommen, die den Lehrberechtigten in sittlicher oder fachlicher Hinsicht zur Ausbildung von Lehrlingen ungeeignet erscheinen lassen. Eine gerichtliche Verurteilung des Lehrberechtigten wegen einer vorsätzlichen, mit mehr als einjähriger Freiheitsstrafe bedrohten Handlung, wegen einer mit Bereicherungsvorsatz oder einer gegen die Sittlichkeit begangenen strafbaren Handlung zieht den Verlust des Rechtes auf Ausbildung von Lehrlingen durch Erlöschen der Anerkennung als Lehrberechtigter nach sich.
+(1) Ein land- und forstwirtschaftlicher Betrieb darf nur dann als Lehrbetrieb für einen oder mehrere Lehrberufe anerkannt werden, wenn er durch seine Führung, seine Größe, seine Art und seine den §§ 76 bis 94h LArbO entsprechenden betrieblichen Einrichtungen eine zweckentsprechende und ausreichende Ausbildung in jenem Lehrberuf gewährleistet, in dem Lehrlinge ausgebildet werden sollen.
+(2) Voraussetzung für die Anerkennung von Lehrberechtigten oder Ausbilderinnen und Ausbildern ist die persönliche und fachliche Eignung zur Ausbildung von Lehrlingen. Die persönliche Eignung ist unter Bedachtnahme auf die bisherige Lebensführung zu beurteilen. Sie ist jedenfalls bei Personen nicht gegeben, die wegen einer vorsätzlich begangenen Straftat aufgrund eines Offizialdeliktes von einem Gericht verurteilt worden sind, wenn diese Verurteilung weder getilgt worden ist noch der beschränkten Auskunft nach dem Tilgungsgesetz 1972 unterliegt.
+(3) Fachlich geeignet sind Personen, die
+- 1. eine höhere land- und forstwirtschaftliche Lehranstalt, eine Universität, Fachhochschule oder Hochschule mit einschlägiger Fachrichtung absolviert haben, sofern
+  - a) pädagogisch-didaktische Inhalte und rechtlich relevante Bestimmungen für die Lehrausbildung vermittelt wurden oder
+  - b) Ausbilderkurse oder Ausbildungslehrgänge mit Inhalten nach lit. a absolviert worden sind oder
+- 2. im betreffenden Ausbildungsgebiet die Prüfung zur Meisterin oder zum Meister abgelegt haben, oder
+- 3. bei denen eine hinreichende tatsächliche fachliche Eignung zur zweckentsprechenden und ausreichenden Ausbildung von Lehrlingen angenommen werden kann und der erfolgreiche Besuch von mindestens vierzigstündigen Ausbilderkursen oder Ausbildungslehrgängen, die auch pädagogisch-didaktische Fähigkeiten vermitteln, nachgewiesen wird. Eine hinreichende tatsächliche fachliche Eignung liegt jedenfalls vor, wenn ein einschlägiger land- und forstwirtschaftlicher Betrieb geführt wird oder wenn eine einschlägige Prüfung zur Facharbeiterin oder zum Facharbeiter im betreffenden Ausbildungsgebiet oder eine gleichwertige Ausbildung nachgewiesen wird.
+(4) Ist die Eigentümerin oder der Eigentümer eines land- und forstwirtschaftlichen Betriebes eine juristische Person oder wird der Betrieb nicht durch die Eigentümerin oder den Eigentümer geleitet oder erfüllt die Eigentümerin oder der Eigentümer nicht die Voraussetzungen gemäß Abs. 2 und 3, kann eine Anerkennung als lehrberechtigte Person nur dann erfolgen, wenn im Betrieb eine fachliche geeignete Dienstnehmerin oder ein fachlich geeigneter Dienstnehmer oder eine sonst fachlich geeignete im Betrieb tätige Person mit der Ausbildung von Lehrlingen beauftragt ist (Ausbilderin oder Ausbilder).
+(5) Wenn in einem Lehrbetrieb die für den Lehrberuf wesentlichen Fertigkeiten und Kenntnisse nicht in vollem Umfang vermittelt werden können, ist die Ausbildung von Lehrlingen dann zulässig, wenn eine ergänzende Ausbildung durch Ausbildungsmaßnahmen in einem anderen geeigneten und anerkannten Lehrbetrieb oder einer anderen geeigneten oder ermächtigten Einrichtung erfolgt. Eine solche ergänzende Ausbildung ist nur dann zulässig, wenn im Lehrbetrieb die für den Lehrberuf wesentlichen Fertigkeiten und Kenntnisse überwiegend selbst ausgebildet werden können.
+(6) Die ergänzende Ausbildung darf höchstens zwölf Monate betragen.
+(7) Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle hat die ergänzende Ausbildung bezogen auf die Fertigkeiten und Kenntnisse gemäß dem Berufsbild sowie bezogen auf das Lehrjahr festzulegen. Eine die ergänzende Ausbildung betreffende Vereinbarung ist Bestandteil des Lehrvertrages; sie ist entweder im Lehrvertrag zu treffen oder dem Lehrvertrag als Anhang anzuschließen und bei der Anmeldung des Lehrvertrages zur Eintragung vorzulegen. Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle darf einen Lehrvertrag, in dem die Durchführung einer ergänzenden Ausbildung in einem anderen geeigneten Betrieb oder in einer anderen geeigneten Einrichtung vereinbart wird, nur genehmigen, wenn dieser Betrieb oder diese Einrichtung die Voraussetzungen des Abs. 1 erfüllt.
+(8) Wurde festgestellt, dass die Ausbildung von Lehrlingen nur dann zulässig ist, wenn eine ergänzende Ausbildung gemäß Abs. 7 erfolgt, und wird ein Lehrvertrag bei der land- und forstwirtschaftlichen Lehrlings- und Fachausbildungsstelle angemeldet, der keine solche ergänzende Ausbildung vorsieht, so hat diese festzustellen, ob und inwieweit diese ergänzende Ausbildung noch erforderlich ist, wenn der Lehrvertrag nicht innerhalb angemessener Frist ergänzt wurde.
+(9) Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle hat bei Anerkennung eines Betriebes als Lehrbetrieb festzustellen, ob in diesem eine schwerpunktmäßige Ausbildung im Sinne des § 24 Abs. 1a erfolgen kann. Sie ist bei der Anerkennung als Lehrberechtigter oder als Lehrbetrieb festzulegen und in die Lehrverträge aufzunehmen.
+(10) Zur Sicherung einer sachgemäßen Ausbildung sind folgende Verhältniszahlen betreffend das Verhältnis der Anzahl der Lehrlinge zur Zahl der im Betrieb beschäftigten Ausbilderinnen und Ausbildern einzuhalten:
+- 1. auf je fünf Lehrlinge zumindest eine Ausbilderin oder ein Ausbilder, die oder der nicht ausschließlich mit Ausbildungsaufgaben betraut ist;
+- 2. auf je 15 Lehrlinge zumindest eine Ausbilderin oder ein Ausbilder, die oder der ausschließlich mit Ausbildungsaufgaben betraut ist.
+Weiters darf jede im Betrieb beschäftigte, fachlich einschlägig ausgebildete Person höchstens zwei Lehrlinge ausbilden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40007873","since":"2007-06-26","amended_by":"LGBl. Nr. 42/2007"} -->
+<!-- {"label":"§ 9","id":"LBG40017545","since":"2015-12-11","amended_by":"LGBl. Nr. 58/2015"} -->
 
 **§ 9**
 **Anerkennungsverfahren**
-(1) Die Anerkennung als Lehrbetrieb oder als Lehrberechtigte oder Lehrberechtigter hat erforderlichenfalls unter Vorschreibung von Bedingungen und Auflagen durch die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle zu erfolgen. Sie hat vor der Entscheidung über ein Ansuchen um Anerkennung die Land- und Forstwirtschaftsinspektion des Amtes der Landesregierung anzuhören, ob die Voraussetzungen des § 8 Abs. 1 bis 6 gegeben sind.
+(1) Die Anerkennung als Lehrberechtigte oder Lehrberechtigter und als Lehrbetrieb ist schriftlich bei der land- und forstwirtschaftlichen Lehrlings- und Fachausbildungsstelle zu beantragen und erfolgt durch diese nach Anhörung der Land- und Forstwirtschaftsinspektion, sofern die Voraussetzungen des § 8 Abs. 1 bis 4 eingehalten werden.
 (2) Im Anerkennungsbescheid ist auszusprechen, für welchen Lehrberuf die Anerkennung gilt.
-(3) Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle hat eine Anerkennung als Lehrbetrieb und/oder Lehrberechtigter zu widerrufen, wenn die Voraussetzungen für die Anerkennung nach § 8 Abs. 1 bis 6 nicht gegeben sind.
+(3) Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle hat eine Anerkennung als Lehrbetrieb und/oder Lehrberechtigter zu widerrufen, wenn die Voraussetzungen für die Anerkennung nach § 8 Abs. 1 bis 4 nicht gegeben sind.
 (4) Die Anerkennung als Lehrbetrieb erlischt, wenn über einen Zeitraum von zehn Jahren kein Lehrling im Betrieb ausgebildet worden ist.
 
 ## § 10
@@ -168,11 +176,11 @@ Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle hat ein 
 (2) Naturalleistungen sind unter Bedachtnahme auf die für Zwecke der Sozialversicherung geltenden Sätze auf die Bargeldentschädigung anzurechnen.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"LBG40010738","since":"2010-11-27","amended_by":"LGBl. Nr. 60/2010"} -->
+<!-- {"label":"§ 11a","id":"LBG40017546","since":"2015-12-11","amended_by":"LGBl. Nr. 58/2015"} -->
 
 **§ 11a**
 **Ausbildungseinrichtungen**
-(1) Die Berufsausbildung in besonderen selbständigen Ausbildungseinrichtungen, die nicht in Form eines Lehrbetriebs geführt werden, kann durch die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle bei Vorliegen der Voraussetzungen gemäß Abs. 2 bewilligt werden.
+(1) Die Berufsausbildung in besonderen selbständigen Ausbildungseinrichtungen, die nicht in Form eines Lehrbetriebs geführt werden, kann durch die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle bei Vorliegen der Voraussetzungen gemäß Abs. 2 bewilligt werden. Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle hat die Land- und Forstwirtschaftsinspektion von der Bewilligung zu informieren.
 (1a) Eine Bewilligung ist nicht erforderlich, wenn
 - 1. das zuständige Arbeitsmarktservice entsprechend den Richtlinien des Verwaltungsrates für die überbetriebliche Lehrausbildung, die § 11a Abs. 2, 3 und 5 vergleichbare Qualitätsstandards enthalten, eine Ausbildungseinrichtung mit der überbetrieblichen Lehrlingsausbildung beauftragt, oder
 - 2. im Auftrag des zuständigen Arbeitsmarktservice einzelne Personen zusätzlich in einer Ausbildungseinrichtung in einem bestimmten Lehrberuf ausgebildet werden, auch wenn dadurch die in der Bewilligung nach § 11a Abs. 1 allenfalls festgesetzte oder ursprünglich nach Z 1 vertraglich vereinbarte Anzahl der Ausbildungsplätze für diesen Lehrberuf überschritten wird.
@@ -190,6 +198,50 @@ gewährleistet und durch eine entsprechende Ausstattung der Ausbildungseinrichtu
 (6) Wenn nur eine integrative Berufsausbildung (Teilqualifikation) erfolgt, ist Abs. 2 mit der Maßgabe anzuwenden, dass bei der Beurteilung der Bewilligungsvoraussetzungen nur auf die Vermittlung der entsprechenden Teilqualifikation gemäß § 18b Bedacht zu nehmen ist. Die Bewilligung darf nur erteilt werden, wenn eine Erklärung gemäß § 18e Z 2 vorliegt.
 (7) Auf die Ausbildung in Ausbildungseinrichtungen ist der 6. Abschnitt der LArbO, mit Ausnahme von § 123 Abs. 6 und 7 und § 133 anzuwenden.
 
+## § 11b
+<!-- {"label":"§ 11b","id":"LBG40017565","since":"2015-12-11","amended_by":"LGBl. Nr. 58/2015"} -->
+
+**§ 11b**
+**Vertrauensrat in Ausbildungseinrichtungen**
+(1) Personen, die in Ausbildungseinrichtungen ausgebildet werden, haben für jeden Standort einen Vertrauensrat zu wählen. Der Vertrauensrat hat die Aufgabe, die wirtschaftlichen, sozialen, gesundheitlichen und kulturellen Interessen der Auszubildenden wahrzunehmen. Er
+- 1. hat die Inhaberin oder den Inhaber der Ausbildungseinrichtung auf allfällige Mängel aufmerksam zu machen und entsprechende Maßnahmen anzuregen;
+- 2. kann Vorschläge zu allen die Ausbildung betreffenden Fragen machen.
+Werden den Mitgliedern des Vertrauensrates persönliche Verhältnisse oder Angelegenheiten der von ihnen vertretenen Auszubildenden bekannt, die ihrer Bedeutung oder ihren Inhalt nach einer vertraulichen Behandlung bedürfen, so haben sie darüber Verschwiegenheit zu bewahren.
+(2) Die Inhaberin oder der Inhaber der Ausbildungseinrichtung hat dem Vertrauensrat für seine Aufgaben die erforderliche Zeit zu gewähren und die notwendigen Mittel und Sacherfordernisse unentgeltlich zur Verfügung zu stellen. Sie oder er ist verpflichtet,
+- 1. mit dem Vertrauensrat vierteljährlich, auf dessen Verlangen auch monatlich, gemeinsame Beratungen über laufende Angelegenheiten der Ausbildung zu führen,
+- 2. ihn über alle wichtigen Angelegenheiten zu informieren,
+- 3. ihm die zur Erfüllung seiner Aufgaben erforderlichen Auskünfte zu erteilen und
+- 4. ihn in die Planung der Ausbildung einzubeziehen.
+Die Mitglieder des Vertrauensrates dürfen in der Ausübung ihrer Tätigkeit nicht beschränkt und nicht benachteiligt werden.
+(3) Der Vertrauensrat besteht für jeden Standort der Ausbildungseinrichtung
+- 1. mit bis zu 30 Auszubildenden aus einem Mitglied, das aus dem Kreis der Auszubildenden kommen muss,
+- 2. mit 31 bis 50 Auszubildenden an einem Standort aus zwei Mitgliedern,
+- 3. mit 51 bis 100 Auszubildenden an einem Standort aus drei Mitgliedern.
+Für je weitere bis zu 100 Auszubildende an einem Standort erhöht sich die Zahl der Mitglieder um je ein weiteres Mitglied.
+(4) Die Tätigkeit der Mitglieder des Vertrauensrates beginnt mit dem Zeitpunkt ihrer Wahl und endet
+- 1. mit dem Zeitpunkt der Wahl einer Nachfolgerin oder eines Nachfolgers oder
+- 2. des Ausscheidens aus der Ausbildungseinrichtung sowie
+- 3. bei Rücktritt von der Funktion.
+Im Fall des Ausscheidens ober bei Rücktritt von der Funktion übernimmt die auf Grund des Wahlergebnisses nächstgereihte Person die Funktion.
+(5) Die Wahl der Mitglieder des Vertrauensrates erfolgt jährlich in freier, gleicher und geheimer Wahl durch alle am Standort der Ausbildungseinrichtung zum Zeitpunkt der Wahl in einem Ausbildungsverhältnis befindlichen Personen im vierten Quartal jeden Jahres in einer Versammlung der Auszubildenden. Die Inhaberin oder der Inhaber der Ausbildungseinrichtung ist verpflichtet, die für die Durchführung der Wahl erforderliche Infrastruktur zur Verfügung zu stellen. Die Wahl kann binnen eines Monats bei der Einigungskommission durch jede Wahlberechtigte oder jeden Wahlberechtigten angefochten werden, wenn wesentliche Bestimmungen des Wahlverfahrens oder leitende Grundsätze des Wahlrechts, insbesondere des freien, gleichen und geheimen Wahlrechts, verletzt werden und dadurch das Wahlergebnis beeinflusst wird.
+(6) Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle hat durch Verordnung
+- 1. weitere Regelungen über die Rechte und Pflichten der Mitglieder des Vertrauensrates festzulegen. Dabei ist den Mitgliedern des Vertrauensrates die Möglichkeit einzuräumen, innerhalb der Ausbildungszeit Beratungsgespräche mit der Interessenvertretung zu führen und jedem Mitglied des Vertrauensrates Bildungsfreistellung bis zum Höchstausmaß von fünf Arbeitstagen zu gewähren. Dem Vertrauensrat ist einmal pro Funktionsperiode das Recht einzuräumen, mit der Auftraggeberin oder dem Auftraggeber oder der überwiegenden Fördergeberin oder dem überwiegenden Fördergeber der Ausbildungseinrichtung, sofern diese vorhanden sind, ein Gespräch über Qualitätssicherung der Ausbildung zu führen;
+- 2. eine Wahlordnung festzulegen, die nähere Bestimmungen zu enthalten hat über
+  - a) die Einberufung der Wahl, wobei die Versammlung der Auszubildenden die Wahlkommission zu bestellen, die Inhaberin oder der Inhaber der Ausbildungseinrichtung für jeden Standort eine Wählerliste zu erstellen und die Wahlkommission Zeit und Ort festzulegen hat,
+  - b) die Erstellung von Wahlvorschlägen, wobei das Vorschlagsrecht jeder oder jedem Wahlberechtigten zusteht,
+  - c) die Auflage einheitlicher Stimmzettel durch die Wahlkommission,
+  - d) die Leitung der Wahl, den Wahlvorgang im Wahllokal, die Ermittlung des Wahlergebnisses und die Gültigkeit der Stimmzettel und
+  - e) die erforderlichen Quoren nach dem Mehrheitsprinzip, die Annahme der Wahl und die unverzügliche Kundmachung des Wahlergebnisses.
+
+## § 11c
+<!-- {"label":"§ 11c","id":"LBG40017569","since":"2015-12-11","amended_by":"LGBl. Nr. 58/2015"} -->
+
+**§ 11c**
+**Teilnahme an internationalen Ausbildungsprogrammen**
+(1) Die Zeit der Teilnahme an internationalen Ausbildungsprogrammen ist von der land- und forstwirtschaftlichen Lehrlings- und Fachausbildungsstelle bis zu vier Monate pro Lehrjahr auf die Lehrzeit anzurechnen.
+(2) Die Zeit der Teilnahme an internationalen Ausbildungsprogrammen, bei denen eine dem Berufsbild des Lehrberufs für die Ausbildung im entsprechenden Lehrjahr entsprechende Ausbildung absolviert wird, ist von der land- und forstwirtschaftlichen Lehrlings- und Fachausbildungsstelle bis zu sechs Monate pro Lehrjahr auf die Lehrzeit anzurechnen. Diese angerechneten Zeiten verringern die gemäß Abs. 1 anzurechnende Zeit nicht.
+(3) Die Lehrberechtigte oder der Lehrberechtigte hat der land- und forstwirtschaftlichen Lehrlings- und Fachausbildungsstelle ohne unnötigen Aufschub, spätestens jedoch binnen vier Wochen nach dem Abschluss, die Teilnahme an einem internationalen Ausbildungsprogramm gemäß Abs. 1 oder 2 anzuzeigen.
+
 ## § 12
 <!-- {"label":"§ 12","id":"LBG12004645","since":"1993-06-28"} -->
 
@@ -200,25 +252,23 @@ gewährleistet und durch eine entsprechende Ausstattung der Ausbildungseinrichtu
 (3) Ist die Durchführung eines Fachkurses in einem Lehrberuf nicht möglich, so hat der Lehrling nach Anordnung der land- und forstwirtschaftlichen Lehrlings- und Fachausbildungsstelle einen fachlich verwandten Kurs im Rahmen der bäuerlichen Erwachsenenbildung zu besuchen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40010740","since":"2010-11-27","amended_by":"LGBl. Nr. 60/2010"} -->
+<!-- {"label":"§ 13","id":"LBG40017547","since":"2015-12-11","amended_by":"LGBl. Nr. 58/2015"} -->
 
 **§ 13**
-**Zulassung zur Prüfung zur Facharbeiterin oder zum Facharbeiter, Berufsbezeichnung**
+**Zulassung zur Prüfung zur Facharbeiterin oder zum Facharbeiter**
 (1) Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle hat über Antrag zur Facharbeiterprüfung zuzulassen:
 - 1. Lehrlinge nach ordnungsgemäßer Beendigung der Lehrzeit und erfolgreichem Besuch der Berufsschule oder von Fachkursen;
 - 2. Fachschüler mit einer Ausbildung, durch die gemäß § 15 Abs. 2 die Lehre ersetzt wird;
-- 3. Prüfungswerber, die das 20. Lebensjahr vollendet haben und insgesamt eine mindestens zweijährige praktische Tätigkeit in dem einschlägigen Zweig der Land- und Forstwirtschaft glaubhaft machen sowie erfolgreich einen Vorbereitungslehrgang von mindestens 140 Stunden besucht haben.
+- 3. Prüfungswerber, die das 20. Lebensjahr vollendet haben und insgesamt eine mindestens zweijährige praktische Tätigkeit in dem einschlägigen Zweig der Land- und Forstwirtschaft glaubhaft machen sowie erfolgreich einen Vorbereitungslehrgang von mindestens 200 Stunden besucht haben.
 (2) Der Lehrling ist auch zur Facharbeiterprüfung innerhalb der letzten zehn Wochen der festgesetzten Lehrzeit, jedoch nach dem erfolgreichen Besuch der vorgeschriebenen Berufsschule oder Fachkurse, zuzulassen.
 (3) Weiters können Prüfungswerber, die die Berufsschule erfolgreich abgeschlossen haben, bereits ab Beginn ihres letzten Lehrjahres die Zulassung zur Facharbeiterprüfung beantragen und auch antreten, wenn der Lehrberechtigte dem Antrag auf Zulassung zur vorzeitigen Ablegung der Facharbeiterprüfung zustimmt oder das Lehrverhältnis einvernehmlich gelöst wurde oder vor Ablauf der vereinbarten Lehrzeit geendet hat.
-(4) Die erfolgreiche Ablegung der Facharbeiterprüfung berechtigt zur Berufsbezeichnung “Facharbeiter” in Verbindung mit der Bezeichnung des Lehrberufs (§ 4).
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40001284","since":"2001-06-20","amended_by":"LGBl. Nr. 19/2001"} -->
+<!-- {"label":"§ 14","id":"LBG40017548","since":"2015-12-11","amended_by":"LGBl. Nr. 58/2015"} -->
 
 **§ 14**
-**Nachsicht von den Zulassungsvoraussetzungen**
-(1) Die Landesregierung hat die für die Zulassung zur Facharbeiterprüfung geforderte dreijährige Lehrzeit nachzusehen, wenn der Nachsichtswerber nach Erfüllung der allgemeinen Schulpflicht wenigstens vier Jahre im betreffenden Ausbildungsgebiet in einer Weise praktisch tätig war, die eine hinreichende tatsächliche Befähigung als gegeben erscheinen lässt und er den erfolgreichen Besuch eines Vorbereitungskurses mit einer Gesamtdauer von mindestens 140 Unterrichtsstunden nachweisen kann.
-(2) Vor Erteilung der Nachsicht ist die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle zu hören.
+**Nachsicht zu den Zulassungsvoraussetzungen**
+Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle hat auf Antrag eine Person zur Prüfung zur Facharbeiterin oder zum Facharbeiter zuzulassen, wenn diese Person das 20. Lebensjahr vollendet hat und glaubhaft macht, dass sie auf andere Weise die im betreffenden Lehrberuf erforderlichen Fertigkeiten und Kenntnisse erworben hat. Ein solcher Erwerb liegt vor, wenn die Person nach Erfüllung der allgemeinen Schulpflicht wenigstens vier Jahre im betreffenden Ausbildungsgebiet der Land- und Forstwirtschaft in einer Weise praktisch tätig war, die eine hinreichende tatsächliche Befähigung als gegeben erscheinen lässt und einen Vorbereitungskurs von mindestens 200 Unterrichtsstunden erfolgreich besucht hat.
 
 ## § 14a
 <!-- {"label":"§ 14a","id":"LBG40010742","since":"2010-11-27","amended_by":"LGBl. Nr. 60/2010"} -->
@@ -230,7 +280,7 @@ gewährleistet und durch eine entsprechende Ausstattung der Ausbildungseinrichtu
 (3) Wurde eine Teilprüfung erfolgreich abgelegt, ist dieser Teil des Berufsbildes im Rahmen der Facharbeiterprüfung nach § 13 nicht mehr zu prüfen. Durch Teilprüfungen in allen Teilen des Berufsbildes gilt die Facharbeiterprüfung nach § 13 als abgelegt.
 
 ## § 14b
-<!-- {"label":"§ 14b","id":"LBG40010743","since":"2010-11-27","amended_by":"LGBl. Nr. 60/2010"} -->
+<!-- {"label":"§ 14b","id":"LBG40017549","since":"2015-12-11","amended_by":"LGBl. Nr. 58/2015"} -->
 
 **§ 14b**
 **Ausbildungsversuche**
@@ -249,23 +299,46 @@ gewährleistet und durch eine entsprechende Ausstattung der Ausbildungseinrichtu
 (4) Der Lehrberechtigte oder die Ausbildungseinrichtung hat
 - 1. der land- und forstwirtschaftlichen Lehrlings- und Fachausbildungsstelle auf Verlangen Auskunft über die nähere Gestaltung und Ergebnisse der Maßnahmen zu erteilen, die im Rahmen des betreffenden Ausbildungsversuchs durchgeführt wurden, und
 - 2. die Beobachtung dieser Maßnahmen durch die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle zuzulassen.
-(5) Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle hat der Landesregierung für die Dauer des Ausbildungsversuchs jährlich einen Bericht über die beim Ausbildungsversuch und den Abschlussprüfungen gemachten Erfahrungen vorzulegen. Ein Abschlussbericht ist spätestens fünf Monate nach Abschluss des Ausbildungsversuchs vorzulegen. Die Landesregierung hat diese Berichte dem Bundesminister für Wirtschaft und Arbeit und dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu übermitteln.
+(5) Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle hat der Landesregierung für die Dauer des Ausbildungsversuchs jährlich einen Bericht über die beim Ausbildungsversuch und den Abschlussprüfungen gemachten Erfahrungen vorzulegen. Ein Abschlussbericht ist spätestens fünf Monate nach Abschluss des Ausbildungsversuchs vorzulegen. Die Landesregierung hat diese Berichte dem Bundesminister für Arbeit, Soziales und Konsumentenschutz und dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu übermitteln.
 (6) Werden die den Gegenstand eines Ausbildungsversuchs bildenden Tätigkeiten nach Abschluss des Ausbildungsversuchs als Lehrberuf in die Lehrberufsliste nach § 4 aufgenommen, gilt die erfolgreich abgelegte Abschlussprüfung als Facharbeiterprüfung nach § 13.
 
+## § 14c
+<!-- {"label":"§ 14c","id":"LBG40017566","since":"2015-12-11","amended_by":"LGBl. Nr. 58/2015"} -->
+
+**§ 14c**
+**Berufsbezeichnung der Facharbeiterin oder des Facharbeiters**
+Die erfolgreiche Ablegung der Prüfung zur Facharbeiterin oder zum Facharbeiter oder eine die Prüfung zur Facharbeiterin oder zum Facharbeiter ersetzende Ausbildung (§ 15 Abs. 1) berechtigt je nach Lehrberuf zur Führung einer der folgenden Berufsbezeichnungen:
+- 1. Facharbeiterin oder Facharbeiter Landwirtschaft;
+- 2. Facharbeiterin oder Facharbeiter ländliches Betriebs- und Haushaltsmanagement;
+- 3. Facharbeiterin oder Facharbeiter Gartenbau;
+- 4. Facharbeiterin oder Facharbeiter Feldgemüsebau;
+- 5. Facharbeiterin oder Facharbeiter Obstbau und Obstverwertung;
+- 6. Facharbeiterin oder Facharbeiter Weinbau und Kellerwirtschaft;
+- 7. Facharbeiterin oder Facharbeiter Molkerei und Käsereiwirtschaft;
+- 8. Facharbeiterin oder Facharbeiter Pferdewirtschaft;
+- 9. Facharbeiterin oder Facharbeiter Fischereiwirtschaft;
+- 10. Facharbeiterin oder Facharbeiter Geflügelwirtschaft;
+- 11. Facharbeiterin oder Facharbeiter Bienenwirtschaft;
+- 12. Facharbeiterin oder Facharbeiter Forstwirtschaft;
+- 13. Facharbeiterin oder Facharbeiter Forstgarten- und Forstpflegewirtschaft;
+- 14. Facharbeiterin oder Facharbeiter landwirtschaftliche Lagerhaltung;
+- 15. Facharbeiterin oder Facharbeiter Biomasseproduktion und land- und forstwirtschaftliche Bioenergiegewinnung.
+
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40010744","since":"2010-11-27","amended_by":"LGBl. Nr. 60/2010"} -->
+<!-- {"label":"§ 15","id":"LBG40017550","since":"2015-12-11","amended_by":"LGBl. Nr. 58/2015"} -->
 
 **§ 15**
 **Ersatz der Lehre und/oder der Prüfung zur Facharbeiterin oder zum Facharbeiter**
-(1) Die Lehre und die Facharbeiterprüfung werden ersetzt durch
-- 1. den erfolgreichen Besuch einer mindestens dreijährigen land- und forstwirtschaftlichen Fachschule und eine mindestens einjährige einschlägige praktische Tätigkeit in der Hauptfachrichtung;
-- 2. den erfolgreichen Besuch einer höheren land- und forstwirtschaftlichen Lehranstalt oder der Universität für Bodenkultur in den einschlägigen Ausbildungsbereichen.
+(1) Die Lehre und die Prüfung zur Facharbeiterin oder zum Facharbeiter werden ersetzt durch
+- 1. den erfolgreichen Besuch einer dreijährigen land- und forstwirtschaftlichen Fachschule in der Hauptfachrichtung;
+- 2. den erfolgreichen Besuch einer höheren land- und forstwirtschaftlichen Lehranstalt, einschlägiger Universitäten oder Fachhochschulen in den einschlägigen Ausbildungsbereichen, wenn die Ausbildungsbereiche an diesen höheren land- und forstwirtschaftlichen Lehranstalten, Universitäten oder Fachhochschulen den einzelnen Ausbildungsberufen entsprechen.
 (2) Die Lehre wird durch den Besuch einer land- und forstwirtschaftlichen Fachschule ersetzt, soweit mit diesem der erfolgreiche Besuch einer Berufsschule erfüllt wird, wenn die Zeiten des Fachschulbesuches nach der allgemeinen Schulpflicht und der einschlägigen praktischen Tätigkeit oder Lehrzeit zusammen mindestens 36 Monate umfassen.
 (3) Der theoretische Teil der Facharbeiterprüfung wird durch den erfolgreichen Besuch
 - 1. von mindestens drei Schulstufen einer höheren land- und forstwirtschaftlichen Lehranstalt oder
 - 2. einer land- und forstwirtschaftlichen Fachschule, soweit damit die Berufsschulpflicht erfüllt wird,
 ersetzt.
-(4) Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle hat die Hauptfachrichtung (Abs. 1 Z 1) und einschlägigen Ausbildungsbereiche (Abs. 1 Z 2) durch Verordnung zu bestimmen; dabei ist auf die Lehrpläne, Ausbildungsinhalte, Studienordnungen und abgelegte Prüfungen Bedacht zu nehmen.
+(4) Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle kann nach Anhörung der Bundes-Lehrlings- und Fachausbildungsstelle mit Verordnung die einschlägigen Universitäten und Fachhochschulen und einschlägigen Ausbildungsbereiche (Abs. 1 Z 2) näher bestimmen. Maßgebend sind die Lehr- und Studienpläne, abgelegte Prüfungen und der Ausbildungsbereich.
+(5) Ist eine Verordnung nach Abs. 4 nicht erlassen worden oder der Abschluss einer Bildungseinrichtung darin nicht berücksichtigt, so hat die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle auf Antrag, nach Anhörung der Bundes-Lehrlings- und Fachausbildungsstelle, unter Bedachtnahme auf den jeweiligen Lehr- und Studienplan, abgelegte Prüfungen und den Ausbildungsbereich, mit Bescheid zu entscheiden, ob der erfolgreiche Besuch der Bildungsreinrichtung gemäß Abs. 1 Z 2 einschlägig für den beantragten Ausbildungsbereich ist und die Lehre und die Prüfung zur Facharbeiterin oder zum Facharbeiter ersetzt.
 
 ## § 16
 <!-- {"label":"§ 16","id":"LBG12004649","since":"1993-06-28"} -->
@@ -329,49 +402,54 @@ Für die Ausbildung in einer integrativen Berufsausbildung kommen Personen in Be
 - 4. Personen, von denen im Rahmen einer Berufsorientierungsmaßnahme oder auf Grund einer nicht erfolgreichen Vermittlung in ein Lehrverhältnis nach § 6 dieses Gesetzes oder nach § 1 Berufsausbildungsgesetz angenommen werden muss, dass für sie aus ausschließlich in der Person gelegenen Gründen in absehbarer Zeit keine solche Lehrstelle gefunden werden kann.
 
 ## § 18d
-<!-- {"label":"§ 18d","id":"LBG40007883","since":"2007-06-26","amended_by":"LGBl. Nr. 42/2007"} -->
+<!-- {"label":"§ 18d","id":"LBG40017551","since":"2015-12-11","amended_by":"LGBl. Nr. 58/2015"} -->
 
 **§ 18d**
 **Ausbildungsinhalte**
 (1) Die Ausbildungsinhalte, das Ausbildungsziel und die Zeitdauer der integrativen Berufsausbildung sind durch die Vertragsparteien gemeinsam mit der Berufsausbildungsassistenz unter Einbeziehung der land- und forstwirtschaftlichen Lehrlings- und Fachausbildungsstelle, der Schulbehörde und des Schulerhalters vor Beginn der Ausbildung festzulegen.
 (2) Dabei sind auch pädagogische Begleitmaßnahmen bzw. die Form der Einbindung in den Berufsschulunterricht unter Berücksichtigung der persönlichen Fähigkeiten und Bedürfnisse festzulegen.
+(3) Bei Personen gemäß § 18c Z 3 kann bei Vorliegen gesundheitlicher Gründe sowohl in Lehrverträgen gemäß § 18a als auch in Ausbildungsverträgen gemäß § 18b eine Reduktion der regulären täglichen und wöchentlichen Normalarbeitszeit vereinbart werden.
+(4) Lehrverhältnisse gemäß § 18a müssen jedenfalls im Ausmaß der Reduktion der Normalarbeitszeit verlängert werden. Die Gesamtdauer der verlängerten Lehrzeit darf die gemäß § 18a Abs. 2 zulässige Dauer nicht überschreiten.
+(5) Bei Ausbildungsverhältnissen gemäß § 18b ist eine Reduktion um bis zur Hälfte der Normalarbeitszeit zulässig, wobei sich die Mindestdauer der Ausbildungszeit gemäß § 18b im Ausmaß der Reduktion der Normalarbeitszeit verlängert. Die Gesamtdauer der Ausbildungszeit darf drei Jahre nicht übersteigen.
+(6) Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle hat vor Eintragung des Lehrvertrages oder des Ausbildungsvertrages ärztliche Gutachten oder sonstige ärztliche Unterlagen zu berücksichtigen.
 
 ## § 18e
-<!-- {"label":"§ 18e","id":"LBG40007884","since":"2007-06-26","amended_by":"LGBl. Nr. 42/2007"} -->
+<!-- {"label":"§ 18e","id":"LBG40017552","since":"2015-12-11","amended_by":"LGBl. Nr. 58/2015"} -->
 
 **§ 18e**
 **Genehmigung der Ausbildungsverhältnisse**
-Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle darf einen Lehrvertrag nach § 18a oder einen Ausbildungsvertrag nach § 18b nur genehmigen, wenn
+(1) Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle darf einen Lehrvertrag nach § 18a oder einen Ausbildungsvertrag nach § 18b nur genehmigen, wenn
 - 1. die Voraussetzungen des § 18c vorliegen und
-- 2. eine verbindliche Erklärung des Arbeitsmarktservice, des Bundessozialamts, einer Gebietskörperschaft oder einer Einrichtung einer Gebietskörperschaft über die Durchführung der Berufsausbildungsassistenz vorliegt.
+- 2. eine verbindliche Erklärung des Arbeitsmarktservice, des Sozialministeriumservices, einer Gebietskörperschaft oder einer Einrichtung einer Gebietskörperschaft über die Durchführung der Berufsausbildungsassistenz vorliegt.
+(2) Bei einem Wechsel in eine andere Ausbildungsform gemäß § 18h entfällt die in § 18c vorgesehene Voraussetzung eines Vermittlungsversuches durch das Arbeitsmarktservice.
 
 ## § 18f
-<!-- {"label":"§ 18f","id":"LBG40010753","since":"2010-11-27","amended_by":"LGBl. Nr. 60/2010"} -->
+<!-- {"label":"§ 18f","id":"LBG40017553","since":"2015-12-11","amended_by":"LGBl. Nr. 58/2015"} -->
 
 **§ 18f**
 **Berufsausbildungsassistenz**
-(1) Die Ausbildung in einer integrativen Berufsausbildung gemäß §§ 18a und 18b ist durch eine Berufsausbildungsassistenz zu begleiten und zu unterstützen. Diese hat durch bewährte Einrichtungen auf dem Gebiet der sozialpädagogischen Betreuung und Begleitung zu erfolgen, die vom Arbeitsmarktservice, vom Bundessozialamt oder einer Gebietskörperschaft mit der Durchführung der Berufsausbildungsassistenz betraut wurde.
+(1) Die Ausbildung in einer integrativen Berufsausbildung gemäß §§ 18a und 18b ist durch eine Berufsausbildungsassistenz zu begleiten und zu unterstützen. Diese hat durch bewährte Einrichtungen auf dem Gebiet der sozialpädagogischen Betreuung und Begleitung zu erfolgen, die vom Arbeitsmarktservice, vom Sozialministeriumservice oder einer Gebietskörperschaft mit der Durchführung der Berufsausbildungsassistenz betraut wurde.
 (2) Die Berufsausbildungsassistenz hat im Zuge ihrer Unterstützungstätigkeit sozialpädagogische, psychologische und didaktische Probleme von Personen, die ihr im Rahmen der integrativen Berufsausbildung anvertraut sind, mit Vertretern von Lehrbetrieben, Ausbildungseinrichtungen und Berufsschulen zu erörtern, um zur Lösung dieser Probleme beizutragen.
 (3) Die Berufsausbildungsassistenz hat an der Festlegung der Ausbildungsinhalte der integrativen Berufsausbildung (§ 18d) sowie an Abschlussprüfungen gemäß § 18g mitzuwirken.
 (4) Die Berufsausbildungsassistenz hat bei einem Ausbildungswechsel das Einvernehmen mit den an der integrativen Berufsausbildung Beteiligten herzustellen und diesbezüglich besondere Beratungen durchzuführen.
 
 ## § 18g
-<!-- {"label":"§ 18g","id":"LBG40007886","since":"2007-06-26","amended_by":"LGBl. Nr. 42/2007"} -->
+<!-- {"label":"§ 18g","id":"LBG40017554","since":"2015-12-11","amended_by":"LGBl. Nr. 58/2015"} -->
 
 **§ 18g**
 **Abschlussprüfung bei Teilqualifikation**
-(1) Zur Feststellung der in einer Ausbildung nach § 18b erworbenen Qualifikation kann innerhalb der letzten zwölf Wochen der Ausbildung eine Abschlussprüfung durchgeführt werden. Diese ist von einer oder einem von der land- und forstwirtschaftlichen Lehrlings- und Fachausbildungsstelle zu nominierenden Expertin oder Experten des betreffenden Berufsbereichs und einem Mitglied der Berufsausbildungsassistenz durchzuführen.
+(1) Die Feststellung der in einer Ausbildung nach § 18b erworbenen Qualifikationen erfolgt durch eine Abschlussprüfung am Ende der Ausbildungszeit, frühestens jedoch zwölf Wochen vor dem regulären Ende der Ausbildung. Die Abschlussprüfung ist von einer oder einem von der land- und forstwirtschaftlichen Lehrlings- und Fachausbildungsstelle zu nominierenden Expertin oder Experten des betreffenden Berufsbereichs und einem Mitglied der Berufsausbildungsassistenz durchzuführen und findet im Lehrbetrieb oder einer sonst geeigneten Einrichtung statt.
 (2) Anhand der im Ausbildungsvertrag vereinbarten Ausbildungsinhalte und Ausbildungsziele ist bei der Abschlussprüfung festzustellen, welcher Ausbildungsstand erreicht und welche Fertigkeiten und Kenntnisse erworben wurden.
-(3) Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle hat darüber ein Abschlussprüfungszeugnis auszustellen. Gegebenenfalls ist im Abschlussprüfungszeugnis zu bestätigen, dass und welche wesentlichen Teile eines Lehrberufs erlernt wurden, soweit dies zur Verbesserung der Chancen auf dem Arbeitsmarkt sinnvoll ist.
+(3) Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle hat darüber ein Abschlussprüfungszeugnis auszustellen. Im Abschlussprüfungszeugnis sind die festgestellten Fertigkeiten und Kenntnisse zu dokumentieren.
 (4) Der nähere Ablauf der Abschlussprüfung und die Gestaltung des Abschlussprüfungszeugnisses sind entsprechend den Erfordernissen des jeweiligen Berufsbereichs von der land- und forstwirtschaftlichen Lehrlings- und Fachausbildungsstelle festzulegen.
 (5) Teilprüfungen zur Abschlussprüfung über einzelne Teile der zu vermittelnden Fertigkeiten und Kenntnisse können bereits vor dem in Abs. 1 genannten Zeitraum abgehalten werden. § 14a Abs. 2 und 3 ist mit der Maßgabe anzuwenden, dass von den Voraussetzungen des § 14a Abs. 2 abgewichen werden kann, soweit dies auf Grund der zu vermittelnden Fertigkeiten und Kenntnisse sinnvoll erscheint.
 
 ## § 18h
-<!-- {"label":"§ 18h","id":"LBG40007887","since":"2007-06-26","amended_by":"LGBl. Nr. 42/2007"} -->
+<!-- {"label":"§ 18h","id":"LBG40017555","since":"2015-12-11","amended_by":"LGBl. Nr. 58/2015"} -->
 
 **§ 18h**
 **Wechsel der Ausbildung**
-(1) Ein Wechsel zwischen der Ausbildung in einem Lehrverhältnis nach § 6, einem Lehrverhältnis nach § 18a und einem Ausbildungsverhältnis nach § 18b ist durch eine Vereinbarung zwischen der oder dem Lehrberechtigten bzw. der Ausbildungseinrichtung einerseits und dem Lehrling bzw. der oder dem Auszubildenden andererseits im Einvernehmen mit der Berufsausbildungsassistenz und unter Einbeziehung der Schulbehörde und des Schulerhalters zulässig.
+(1) Ein Wechsel zwischen der Ausbildung in einem Lehrverhältnis nach § 6, einem Lehrverhältnis nach § 18a und einem Ausbildungsverhältnis nach § 18b ist durch eine Vereinbarung zwischen der oder dem Lehrberechtigten bzw. der Ausbildungseinrichtung einerseits und dem Lehrling bzw. der oder dem Auszubildenden andererseits im Einvernehmen mit der Berufsausbildungsassistenz und unter Einbeziehung der Schulbehörde und des Schulerhalters zulässig. Beim Wechsel von einem Lehrverhältnis nach § 6 in ein Lehrverhältnis nach § 18a oder in ein Ausbildungsverhältnis nach § 18b hat die Berufsausbildungsassistenz zu bestätigen, dass die von der betreffenden Person begonnene Lehre in der regulären Form voraussichtlich nicht erfolgreich abgeschlossen werden kann. Die sonstigen Voraussetzungen des § 18c Z 4 entfallen.
 (2) Der Wechsel hat durch Abschluss eines neuen Lehrvertrags bzw. Ausbildungsvertrags, bei Wechsel zwischen einem Lehrverhältnis nach § 6 und einem Lehrverhältnis nach § 18a auch durch Änderung des Lehrvertrags zu erfolgen. Im Einvernehmen mit der Berufsausbildungsassistenz und der land- und forstwirtschaftlichen Lehrlings- und Fachausbildungsstelle sind die in der Folge noch erforderlichen Ausbildungsinhalte und die noch erforderliche Ausbildungsdauer festzulegen.
 (3) Die Probezeit nach § 124 Abs. 2 LArbO beginnt bei einem Wechsel der Ausbildung im selben Lehrbetrieb oder in der selben Ausbildungseinrichtung nicht von neuem zu laufen.
 (4) Wurde im Rahmen einer Ausbildung nach § 18b sowohl das Ausbildungsziel nach § 18g im Sinne einer erfolgreichen Ablegung der Abschlussprüfung als auch das berufsfachliche Bildungsziel der ersten Schulstufe der Berufsschule weitgehend erreicht, so ist bei einer anschließenden Ausbildung in einem Lehrberuf nach § 6 oder § 18a zumindest das erste Lehrjahr auf die Dauer der Lehrzeit anzurechnen, sofern nicht die Vereinbarung nach Abs. 2 eine weitergehende Anrechnung vorsieht.
@@ -384,37 +462,32 @@ Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle darf ein
 Auf Personen, die in einer Teilqualifikation nach § 18b ausgebildet werden, kommen, soweit in diesem Abschnitt nichts anderes bestimmt wird, die übrigen Abschnitte dieses Gesetzes sowie der 6. Abschnitt der LArbO zur Anwendung.
 
 ## § 18j
-<!-- {"label":"§ 18j","id":"LBG40007889","since":"2007-06-26","amended_by":"LGBl. Nr. 42/2007"} -->
+<!-- {"label":"§ 18j","id":"LBG40017556","since":"2015-12-11","amended_by":"LGBl. Nr. 58/2015"} -->
 
 **§ 18j**
-**Evaluierung**
-Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle hat die Maßnahmen dieses Abschnitts und deren Auswirkungen bis 30. Dezember 2008 einer Evaluierung zu unterziehen und das Ergebnis der Landesregierung und dem Bundesminister für Wirtschaft und Arbeit vorzulegen.
+(Anm.: entfallen mit LGBl. Nr. 58/2015)
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40010758","since":"2010-11-27","amended_by":"LGBl. Nr. 60/2010"} -->
+<!-- {"label":"§ 19","id":"LBG40017557","since":"2015-12-11","amended_by":"LGBl. Nr. 58/2015"} -->
 
 **3. Abschnitt**
 **Ausbildung zur Meisterin oder zum Meister**
 **§ 19**
 **Zulassung zur Prüfung zur Meisterin oder zum Meister**
-(1) Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle hat Absolventen der Universität für Bodenkultur zur Meisterprüfung in dem Lehrberuf zuzulassen, der ihrer absolvierten Studienrichtung entspricht.
-(2) Die land- und forstwirtschaftliche Lehrlings-und Fachausbildungsstelle hat Facharbeiter nach Vollendung des 21. Lebensjahres und nach einer mindestens dreijährigen Verwendung als Facharbeiter und dem erfolgreichen Besuch eines Vorbereitungslehrganges mit einer Gesamtdauer von mindestens 240 Unterrichtsstunden oder eine mindestens zweijährigen Verwendung als Facharbeiter nach dem erfolgreichen Besuch einer höheren land- und forstwirtschaftlichen Lehranstalt zur Meisterprüfung zuzulassen.
-(3) Weiters hat die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle in der Land- und Forstwirtschaft selbständig erwerbstätige Prüfungswerber zur Meisterprüfung zuzulassen, wenn sie
-- 1. das 21. Lebensjahr vollendet haben und eine mindestens zweijährige Praxis nach dem erfolgreichen Besuch einer höheren land- und forstwirtschaftlichen Lehranstalt nachweisen oder
-- 2. das 25. Lebensjahr vollendet haben und mindestens vier Jahre einen land- und forstwirtschaftlichen Betrieb zumindest im Nebenerwerb geführt sowie erfolgreich eine land- und forstwirtschaftliche Fachschule oder einen einschlägigen Vorbereitungslehrgang (Abs. 2) besucht haben.
-(4) Ist die Durchführung eines Vorbereitungslehrganges (Abs. 2) in einem Ausbildungsberuf nicht möglich, so ist der Prüfungswerber zuzulassen, wenn er einen fachlich verwandten Kurs im Rahmen der bäuerlichen Erwachsenenbildung besucht hat.
-(5) Die erfolgreiche Ablegung der Meisterprüfung berechtigt zur Führung der Berufsbezeichnung “Meister” in Verbindung mit der Bezeichnung des Ausbildungsberufes.
+Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle hat folgende Personen zur Prüfung zur Meisterin oder zum Meister zuzulassen, wenn sie
+- 1. mindestens drei Jahre als Facharbeiterin oder Facharbeiter tätig waren und einen Vorbereitungslehrgang von mindestens 360 Stunden erfolgreich besucht haben und das 20. Lebensjahr vollendet haben;
+- 2. mindestens drei Jahre einen land- und forstwirtschaftlichen Betrieb geführt haben und einen Vorbereitungslehrgang von mindestens 360 Stunden erfolgreich besucht haben und das 24. Lebensjahr vollendet haben;
+- 3. ein Studium an einer einschlägigen Universität oder Fachhochschule abgeschlossen haben oder Absolventin oder Absolvent einer höheren land- und forstwirtschaftlichen Lehranstalt sind, wenn die Ausbildungsbereiche an diesen Universitäten, Fachhochschulen oder höheren land- und forstwirtschaftlichen Lehranstalten den einzelnen Ausbildungsberufen entsprechen. Bei Zulassung sind Umfang und Ausmaß der anzurechnenden Fachbereiche einschließlich der schriftlichen Arbeiten festzulegen;
+- 4. eine Nachsicht gemäß § 20 erhalten haben.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG12004653","since":"1993-06-28"} -->
+<!-- {"label":"§ 20","id":"LBG40017558","since":"2015-12-11","amended_by":"LGBl. Nr. 58/2015"} -->
 
 **§ 20**
 **Nachsicht von den Zulassungsvoraussetzungen**
-(1) Die Landesregierung hat eine Nachsicht von den Zulassungsvoraussetzungen zur Meisterprüfung zu erteilen, wenn die Nachsichtswerber
-- 1. nach Erfüllung der allgemeinen Schulpflicht eine mindestens siebenjährige Praxis in dem entsprechenden Ausbildungsgebiet aufweist;
-- 2. eine hinreichende tatsächliche Befähigung besitzt und
-- 3. den erfolgreichen Besuch eines Vorbereitungslehrganges mit einer Gesamtdauer von mindestens 240 Unterrichtsstunden nachweisen kann.
-(2) Vor Erteilung der Nachsicht ist die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle zu hören.
+Die Landesregierung hat nach Anhörung der Lehrlings- und Fachausbildungsstelle bei Vorliegen einer hinreichenden Befähigung eine Nachsicht von den Zulassungsvoraussetzungen zur Prüfung zur Meisterin oder zum Meister zu erteilen, wenn die nachsichtswerbende Person
+- 1. nach Erfüllung der allgemeinen Schulpflicht eine mindestens siebenjährige praktische Tätigkeit in dem betreffenden Ausbildungsgebiet der Land- und Forstwirtschaft aufweist und
+- 2. einen Vorbereitungslehrgang für Meisterinnen und Meister im Ausmaß von mindestens 360 Stunden erfolgreich besucht hat.
 
 ## § 20a
 <!-- {"label":"§ 20a","id":"LBG40007890","since":"2007-06-26","amended_by":"LGBl. Nr. 42/2007"} -->
@@ -434,6 +507,29 @@ Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle hat die 
 **Erwerb und Nachweise besonderer Fähigkeiten**
 (1) Dem landwirtschaftlichen Meister sind von der land- und forstwirtschaftlichen Lehrlings-und Fachausbildungsstelle besondere Fähigkeiten in einem Fachgebiet zu bescheinigen, wenn er besondere Fähigkeiten im Sinne des § 18 erworben hat, § 18 gilt sinngemäß.
 (2) Hat ein Facharbeiter besondere Fähigkeiten im Sinne des § 18 erworben und kann er neben allgemeinen Kenntnissen in seinem Ausbildungsberuf besondere Kenntnisse auf diesem Fachgebiet nachweisen, so erwirbt er die Bezeichnung “Meister” mit der Bezeichnung des betreffenden Fachgebietes.
+
+## § 21a
+<!-- {"label":"§ 21a","id":"LBG40017567","since":"2015-12-11","amended_by":"LGBl. Nr. 58/2015"} -->
+
+**§ 21a**
+**Berufsbezeichnung der Meisterin oder des Meisters**
+(1) Eine Prüfung zur Meisterin oder zum Meister gilt als erfolgreich abgelegt, wenn alle in der Prüfungsordnung vorgesehenen Teilprüfungen sowie die Abschlussprüfung positiv beurteilt wurden. Die Hausarbeit für die Meisterin oder den Meister ist vor einer Prüfungskommission zu präsentieren.
+(2) Die erfolgreiche Ablegung der Prüfung zur Meisterin oder zum Meister berechtigt je nach Ausbildungsgebiet zur Führung einer der folgenden Berufsbezeichnungen:
+- 1. Meisterin oder Meister Landwirtschaft;
+- 2. Meisterin oder Meister ländliches Betriebs- und Haushaltsmanagement;
+- 3. Meisterin oder Meister Gartenbau;
+- 4. Meisterin oder Meister Feldgemüsebau;
+- 5. Meisterin oder Meister Obstbau und Obstverwertung;
+- 6. Meisterin oder Meister Weinbau und Kellerwirtschaft;
+- 7. Meisterin oder Meister Molkerei und Käsereiwirtschaft;
+- 8. Meisterin oder Meister Pferdewirtschaft;
+- 9. Meisterin oder Meister Fischereiwirtschaft;
+- 10. Meisterin oder Meister Geflügelwirtschaft;
+- 11. Meisterin oder Meister Bienenwirtschaft;
+- 12. Meisterin oder Meister Forstwirtschaft;
+- 13. Meisterin oder Meister Forstgarten- und Forstpflegewirtschaft;
+- 14. Meisterin oder Meister landwirtschaftliche Lagerhaltung;
+- 15. Meisterin oder Meister Biomasseproduktion und land- und forstwirtschaftliche Bioenergiegewinnung.
 
 ## § 22
 <!-- {"label":"§ 22","id":"LBG40007891","since":"2007-06-26","amended_by":"LGBl. Nr. 42/2007"} -->
@@ -472,7 +568,7 @@ nichtbestandenen Facharbeiterprüfung oder Wiederholung einer Berufsschulklasse;
 (2) Verordnungen der land- und forstwirtschaftlichen Lehrlings- und Fachausbildungsstelle bedürfen der Zustimmung der Landesregierung. Die Zustimmung ist zu versagen, wenn eine solche Verordnung gesetzwidrig ist. Die Verordnungen sind unter Hinweis auf die erfolgte Zustimmung im Landesamtsblatt für das Burgenland kundzumachen. Sie werden, wenn in der Verordnung nichts anderes bestimmt ist, rechtswirksam nach Ablauf des Tages, an dem das Stück des Landesamtsblattes, das die Verordnung enthält, herausgegeben und versendet wird.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG12004657","since":"1993-06-28"} -->
+<!-- {"label":"§ 24","id":"LBG40017559","since":"2015-12-11","amended_by":"LGBl. Nr. 58/2015"} -->
 
 **5. Abschnitt**
 **Ausbildungs- und Prüfungsvorschriften**
@@ -484,6 +580,7 @@ nichtbestandenen Facharbeiterprüfung oder Wiederholung einer Berufsschulklasse;
 - 3. die Art und Dauer der zu besuchenden Fachkurse, wobei der Fachkurs geeignet sein muß, das für die Ablegung der Prüfung erforderliche Fachwissen unter Berücksichtigung der in der Lehre erworbenen praktischen Kenntnisse zu vermitteln;
 - 4. Maßnahmen, die zur Vermehrung und Vertiefung des Fachwissens erforderlich sind, wie etwa die Verpflichtung zur Führung eines Tages- oder Arbeitsheftes bzw. Erarbeitung einer Projektarbeit;
 - 5. Anrechnung der Dauer der Kurse auf die Ausbildungszeit (Lehrzeit, Facharbeiterzeit).
+(1a) In der Ausbildungsordnung können für bestimmte Lehrberufe auch zusätzlich schwerpunktmäßig auszubildende Kenntnisse und Fertigkeiten festgelegt werden, die entsprechend der Anerkennung als Lehrbetrieb durch den Lehrbetrieb zu vermitteln sind. Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle hat vor Festlegung des Inhaltes und der Bezeichnung eines Schwerpunktes die Bundes-Lehrlings- und Fachausbildungsstelle zu hören. Die Lehrzeitdauer in der Ausbildung in unterschiedlichen Schwerpunkten eines Lehrberufes ist gleich. Die Aufnahme der Bezeichnung des Schwerpunktes in das Zeugnis über die mit Erfolg abgelegte Prüfung zur Facharbeiterin oder zum Facharbeiter oder zur Meisterin oder zum Meister ist nur zulässig, wenn das in der Ausbildungsordnung vorgesehen ist.
 (2) Die land- und forstwirtschaftliche Lehrlings-und Fachausbildungsstelle hat unter Berücksichtigung der einzelnen Lehr- bzw. Ausbildungsberufe für die Facharbeiterprüfung und die Meisterprüfung eine Prüfungsordnung zu erlassen; darin sind insbesondere zu regeln:
 - 1. die Gegenstände der schriftlichen, mündlichen und praktischen Teile der Prüfung;
 - 2. die Form und Art der Anmeldung der Prüfung;
@@ -512,7 +609,7 @@ Bedacht zu nehmen.
 (6) Die Tätigkeit als Vorsitzender oder Prüfer ist ein Ehrenamt, doch gebührt der Ersatz der notwendigen Reisekosten und eine Aufwandsentschädigung, die durch Verordnung der land- und forstwirtschaftlichen Lehrlings- und Fachausbildungsstelle festzusetzen ist.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG12004659","since":"1993-06-28"} -->
+<!-- {"label":"§ 26","id":"LBG40017560","since":"2015-12-11","amended_by":"LGBl. Nr. 58/2015"} -->
 
 **§ 26**
 **Prüfungskommission**
@@ -523,7 +620,7 @@ Bedacht zu nehmen.
 - 4. der erforderlichen Anzahl von weiteren Prüfern.
 (2) Als Vorsitzender oder Prüfer ist im Einzelfall ausgeschlossen:
 - 1. wer Lehrberechtigter oder Dienstgeber des Prüfungskandidaten war oder ist;
-- 2. wer mit dem Prüfungskandidaten verheiratet, in auf- oder absteigender Linie verwandt oder verschwägert, dessen Geschwisterkind oder mit ihm noch näher verwandt oder im gleichen Grad verschwägert ist;
+- 2. wer Ehegattin oder Ehegatte oder eingetragene Partnerin oder eingetragener Partner der Prüfungskandidatin oder des Prüfungskandidaten, in auf- oder absteigender Linie verwandt oder verschwägert, dessen Geschwisterkind oder mit ihm noch näher verwandt oder im gleichen Grad verschwägert ist;
 - 3. wer Wahl- oder Pflegeelternteil oder Vormund des Prüfungskandidaten ist;
 - 4. wenn sonstige wichtige Gründe vorliegen, die geeignet sind, seine volle Unbefangenheit gegenüber dem Prüfungskandidaten in Zweifel zu ziehen.
 
@@ -611,44 +708,60 @@ Wer eine in diesem Gesetz vorgesehene Berufsbezeichnung unbefugt führt, begeht,
 Ansuchen, Bestätigungen, Bescheide oder Zeugnisse auf Grund dieses Gesetzes oder der hiezu erlassenen Verordnung sind von der Entrichtung von Landesverwaltungsabgaben befreit.
 
 ## § 32a
-<!-- {"label":"§ 32a","id":"LBG40010776","since":"2010-11-27","amended_by":"LGBl. Nr. 60/2010"} -->
+<!-- {"label":"§ 32a","id":"LBG40017561","since":"2015-12-11","amended_by":"LGBl. Nr. 58/2015"} -->
 
 **§ 32a**
 **Verweise**
 (1) Verweise in diesem Gesetz auf Bundesgesetze sind als Verweise auf folgende Fassungen zu verstehen:
-- 1. Berufsausbildungsgesetz - BAG, BGBl. I Nr. 142/1969, zuletzt geändert durch das Gesetz BGBl. I Nr. 40/2010;
-- 2. Land- und forstwirtschaftliches Berufsausbildungsgesetz - LFBAG, BGBl. Nr. 298/1990, zuletzt geändert durch das Gesetz BGBl. I Nr. 82/2008;
-- 3. Jugendausbildungs-Sicherungsgesetz - JASG, BGBl. I Nr. 91/1998, zuletzt geändert durch das Gesetz BGBl. I Nr. 84/2008;
-- 4. Behinderteneinstellungsgesetz - BEinstG, BGBl. Nr. 22/1970, zuletzt geändert durch das Gesetz BGBl. I Nr. 67/2008;
-- 5. Niederlassungs- und Aufenthaltsgesetz - NAG, BGBl. I Nr. 100/2005, zuletzt geändert durch das Gesetz BGBl. I Nr. 135/2009.
+- 1. Berufsausbildungsgesetz - BAG, BGBl. Nr. 142/1969, in der Fassung des Gesetzes BGBl. I Nr. 78/2015;
+- 2. Land- und forstwirtschaftliches Berufsausbildungsgesetz - LFBAG, BGBl. Nr. 298/1990, in der Fassung des Gesetzes BGBl. I Nr. 157/2013;
+- 3. Jugendausbildungs-Sicherungsgesetz - JASG, BGBl. I Nr. 91/1998, in der Fassung des Gesetzes BGBl. I Nr. 82/2008;
+- 4. Behinderteneinstellungsgesetz - BEinstG, BGBl. Nr. 22/1970, in der Fassung des Gesetzes BGBl. I Nr. 57/2015;
+- 5. Niederlassungs- und Aufenthaltsgesetz - NAG, BGBl. I Nr. 100/2005, in der Fassung des Gesetzes BGBl. I Nr. 119/2015;
+- 6. Tilgungsgesetz 1972, BGBl. Nr. 68/1972, in der Fassung des Gesetzes BGBl. I Nr. 87/2012.
 (2) Verweise in diesem Gesetz auf Richtlinien sind als Verweise auf folgende Fassungen zu verstehen:
-- 1. Richtlinie 2005/36/EG: Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Verordnung (EG) Nr. 279/2009 zur Änderung des Anhanges II der Richtlinie 2005/36/EG, ABl. Nr. L 93 vom 07.04.2009 S. 11;
-- 2. Richtlinie 2004/38/EG: Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/630/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG, 90/365/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004 S. 77, in der berichtigten Fassung, ABl. Nr. L 204 vom 04.08.2007 S. 28;
-- 3. Richtlinie 2003/109/EG: Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 16 vom 23.01.2004 S. 44.
+- 1. Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22;
+- 2. Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, ABl. Nr. L 158 vom 30.04.2004 S. 77;
+- 3. Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 16 vom 23.01.2004 S. 44;
+- 4. Richtlinie 2009/50/EG über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hochqualifizierten Beschäftigung, ABl. Nr. L 155 vom 18.06.2009 S. 17;
+- 5. Richtlinie 2011/51/EU zur Änderung der Richtlinie 2003/109/EG zur Erweiterung ihres Anwendungsbereichs auf Personen, die internationalen Schutz genießen, ABl. Nr. L 123 vom 19.05.2011 S. 1;
+- 6. Richtlinie 2011/95/EU über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Personen mit Anspruch auf internationalen Schutz, für einen einheitlichen Status für Flüchtlinge oder für Personen mit Anrecht auf subsidiären Schutz und für den Inhalt des zu gewährenden Schutzes über ein einheitliches Verfahren, ABl. Nr. L 337 vom 20.12.2011 S. 9;
+- 7. Richtlinie 2011/98/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaats aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. Nr. L 343 vom 23.12.2011 S. 1;
+- 8. Richtlinie 2013/25/EU zur Anpassung bestimmter Richtlinien im Bereich des Niederlassungsrechts und des freien Dienstleistungsverkehrs aufgrund des Beitritts der Republik Kroatien, ABl. Nr. L 158 vom 10.06.2013 S. 368.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG12004665","since":"1993-06-28"} -->
+<!-- {"label":"§ 33","id":"LBG40017562","since":"2015-12-11","amended_by":"LGBl. Nr. 58/2015"} -->
 
 **§ 33**
 **Übergangs- und Schlußbestimmungen**
 (1) Alle aufgrund der bisherigen einschlägigen Rechtsvorschriften erworbenen Zeugnisse über abgelegte Prüfungen behalten ihre Gültigkeit. Anstelle der bisherigen Berufsbezeichnung “Gehilfe” tritt die Berufsbezeichnung “Facharbeiter” in Verbindung mit der Bezeichnung des Lehrberufes (§ 4). Bisher erworbene Berufsbezeichnungen können jedoch beibehalten werden.
 (2) Der im Zeitpunkt des Inkrafttretens dieses Gesetzes bestellte Ausschuß der land- und forstwirtschaftlichen Lehrlings- und Fachausbildungsstelle bleibt bis zum Ablauf seiner Funktionsperiode im Amt.
 (3) Die im Zeitpunkt des Inkrafttretens dieses Gesetzes bestellten Prüfungskommissäre und Vorsitzenden der Prüfungskommission bleiben bis zum Ablauf ihrer Funktionsperiode im Amt.
+(4) § 15 Abs. 1 Z 1 in der Fassung des Gesetzes LGBl. Nr. 58/2015 gilt für Absolventinnen und Absolventen von mindestens dreijährigen pflichtschulersetzenden Fachschulen ab dem Schuljahr 2011/2012.
+(5) Personen, die zum Zeitpunkt des Inkrafttretens des Gesetzes LGBl. Nr. 58/2015 als anerkannte Lehrberechtigte oder anerkannter Lehrberechtigter oder Ausbilderin oder Ausbilder von Lehrlingen fachlich geeignet sind, sind weiterhin zur Ausbildung von Lehrlingen fachlich geeignet.
+(6) Personen, die ab dem Schuljahr 2011/2012 die Berufsbezeichnung „Facharbeiterin der ländlichen Hauswirtschaft“ oder „Facharbeiter der ländlichen Hauswirtschaft“ erworben haben, haben die Berufsbezeichnung „Facharbeiterin ländliches Betriebs- und Haushaltsmanagement“ oder „Facharbeiter ländliches Betriebs- und Haushaltsmanagement“ zu führen.
+(7) Personen, die ab dem Schuljahr 2011/2012 die Berufsbezeichnung „Meisterin der ländlichen Hauswirtschaft“ oder „Meister der ländlichen Hauswirtschaft“ erworben haben, haben die Berufsbezeichnung „Meisterin ländliches Betriebs- und Haushaltsmanagement“ oder „Meister ländliches Betriebs- und Haushaltsmanagement“ zu führen.
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"LBG40010777","since":"2010-11-27","amended_by":"LGBl. Nr. 60/2010"} -->
+<!-- {"label":"§ 33a","id":"LBG40017563","since":"2015-12-11","amended_by":"LGBl. Nr. 58/2015"} -->
 
 **§ 33a**
 **Umsetzungshinweise**
-Durch § 30a in der Fassung des Gesetzes LGBl. Nr. 60/2010 werden folgende Richtlinien der Europäischen Gemeinschaft umgesetzt:
+Mit diesem Gesetz werden folgende Richtlinien umgesetzt:
 - 1. Richtlinie 2005/36/EG;
-- 2. Richtlinie 2003/109/EG;
-- 3. Richtlinie 2004/38/EG.
+- 2. Richtlinie 2004/38/EG;
+- 3. Richtlinie 2003/109/EG;
+- 4. Richtlinie 2009/50/EG;
+- 5. Richtlinie 2011/51/EU;
+- 6. Richtlinie 2011/95/EU;
+- 7. Richtlinie 2011/98/EU;
+- 8. Richtlinie 2013/25/EU.
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG40015896","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 34","id":"LBG40017564","since":"2015-12-11","amended_by":"LGBl. Nr. 58/2015"} -->
 
 **§ 34**
 **Inkrafttreten, Außerkrafttreten**
 (1) Mit dem Inkrafttreten dieses Gesetzes tritt die land- und forstwirtschaftliche Berufsausbildungsverordnung 1968, LGBl. Nr. 5/1969, in der Fassung des Landesgesetzes LGBl. Nr. 26/1980, außer Kraft.
 (2) § 23 Abs. 1 und § 25 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
+(3) Die Änderungen im Inhaltsverzeichnis, § 1 Abs. 1 und 2, §§ 4, 7 Abs. 9, §§ 8, 9 Abs. 1 und 3, § 11a Abs. 1, §§ 11b und 11c, die Überschrift zu § 13, § 13 Abs. 1, §§ 14, 14b Abs. 5, §§ 14c, 15 Abs. 1, 4 und 5, § 18d Abs. 3 bis 6, § 18e Abs. 1 und 2, § 18f Abs. 1, § 18g Abs. 1 und 3, § 18h Abs. 1, §§ 19, 20, 21a, 24 Abs. 1a, § 26 Abs. 2, §§ 32a, 33 Abs. 4 bis 7 und § 33a in der Fassung des Gesetzes LGBl. Nr. 58/2015 treten mit dem auf die Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen § 13 Abs. 4 und § 18j.
