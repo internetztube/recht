@@ -13,45 +13,45 @@ language_status: "official"
 # ÖAeC-Zuständigkeitsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40141592","since":"2012-09-15","amended_by":"BGBl. II Nr. 261/2012"} -->
+<!-- {"label":"§ 1","id":"NOR40176876","since":"2015-12-12","amended_by":"BGBl. II Nr. 409/2015"} -->
 
-§ 1. (1) Die Zuständigkeit für die Durchführung von Verwaltungsverfahren einschließlich der Entscheidungsbefugnis für die
-- 1. Ausstellung von Flugschülerausweisen (§ 1 der Zivilluftfahrt-Personalverordnung – ZLPV 2006),
-- 2. Ausstellung von Scheinen (einschließlich Erteilung von mit solchen Scheinen verbundenen Berechtigungen sowie Durchführung von Beurkundungen) für Ultraleichtpiloten, Segelflieger, Fallschirmspringer, Freiballonfahrer und Piloten von Hänge- beziehungsweise Paragleitern und von motorisierten Hänge- beziehungsweise Paragleitern (§ 1 ZLPV 2006) sowie Widerrufe und Untersagungen in Bezug auf diese Scheine (§ 43 des Luftfahrtgesetzes – LFG),
-- 3. Ausstellung von Tauglichkeitszeugnissen gemäß § 35 Abs. 2 LFG für die in Z 2 genannten Kategorien,
-- 4. Festlegung und Kundmachung von Veröffentlichungen in Bezug auf die in Z 2 genannten Scheine einschließlich der Festlegung und Kundmachung von Ausbildungsinhalten und Lehrplänen gemäß § 44 Abs. 3 LFG sowie von Zivilluftfahrtpersonal-Hinweisen (ZPH) und Zivilluftfahrtpersonal-Anweisungen (ZPA) gemäß § 1b ZLPV 2006,
-- 5. Anerkennung ausländischer Scheine für die in Z 2 genannten Kategorien (§ 40 LFG),
-- 6. Verlängerung von Scheinen und mit solchen verbundenen Berechtigungen für die in Z 2 genannten Kategorien (§ 9 ZLPV 2006),
-- 7. Erneuerung ruhender Berechtigungen für die in Z 2 genannten Kategorien (§ 11 ZLPV 2006),
-- 8. Ausstellung der Lehrberechtigung für die in Z 2 genannten Kategorien,
-- 9. Bildung der Prüfungskommissionen und Ernennung der Prüfer für die in den Z 2 und 8 genannten Kategorien (§§ 37 und 38 LFG),
-- 10. Erteilung der Genehmigung für Zivilluftfahrerschulen gemäß § 119 ZLPV 2006, Untersagung des Ausbildungsbetriebes (§ 47 LFG) und Widerruf der Genehmigung (§ 48 LFG) jeweils für Zivilluftfahrerschulen für Ultraleichtpiloten, Segelflieger, Piloten für Hänge- und Paragleiter, Fallschirmspringer und Freiballonfahrer,
-- 11. Führung des Luftfahrzeugregisters für Segelflugzeuge, Freiballone, Ultraleichtflugzeuge und motorisierte Hänge- und Paragleiter (§ 16 LFG),
-- 12. Beurkundung der Lufttüchtigkeit für motorisierte Hänge- und Paragleiter (§ 68 der Zivilluftfahrzeug- und Luftfahrtgerät-Verordnung 2010 – ZLLV 2010) und Ausstellung des Lärmzeugnisses für motorisierte Hänge- und Paragleiter (§ 4 der Zivilluftfahrzeug-Lärmzulässigkeitsverordnung 2005 – ZLZV 2005),
-- 13. Nachprüfung von motorisierten Hänge- und Paragleitern und Festlegung von kürzeren Abständen für die periodische Nachprüfung (§ 69 ZLLV 2010),
-- 14. Anerkennung ausländischer Bestätigungen der zulässigen Verwendung im Fluge, Widerruf dieser Anerkennung (§§ 18 Abs. 2 und 19 Abs. 2 LFG) sowie Bewilligung der Fristverlängerung gemäß § 15 Abs. 4 LFG für motorisierte Hänge- und Paragleiter,
-- 15. Feststellung der mangelnden Voraussetzung für die Verwendung im Fluge (§ 70 ZLLV 2010) für motorisierte Hänge- und Paragleiter,
-- 16. Nachprüfung von Segelflugzeugen (§ 40 Abs. 1 Z 1, 2, 3, 4, 5 und 7 ZLLV 2010),
-- 17. Nachprüfung von Ultraleichtflugzeugen (§ 40 Abs. 1 Z 1, 2, 3, 4, 5 und 7 ZLLV 2010),
-- 18. periodische Nachprüfung (§ 40 Abs. 1 Z 4 ZLLV 2010) von Motorseglern, die nicht im Rahmen von Luftfahrtunternehmen (§ 102 Abs. 2 LFG) verwendet werden,
-- 19. Bewilligung von Instandhaltungs- und Instandhaltungshilfsbetrieben für motorisierte Hänge- und Paragleiter (§§ 72 ZLLV 2010) und deren Instandhaltungsbetriebshandbücher und
-- 20. Veröffentlichung von Lufttüchtigkeitshinweisen, Vorschreibung und Kundmachung von Lufttüchtigkeitsanweisungen gemäß § 76 ZLLV 2010 sowie Durchführung der Aufgaben als Aufsichtsbehörde gemäß § 79 ZLLV 2010 für Fallschirme, Hänge- und Paragleiter sowie motorisierte Hänge- und Paragleiter
-wird dem Österreichischen Aero Club übertragen. Für diese Aufgaben besteht Betriebspflicht.
-(2) Durch die Übertragung gemäß Abs. 1 Z 13, 16, 17 und 18 werden die gemäß § 40 Abs. 4 bzw. § 69 Abs. 2 ZLLV 2010 übertragenen Zuständigkeiten nicht berührt.
-(3) Eine Durchschrift der Nachprüfungsbescheinigungen und gegebenenfalls der Verwendungsbescheinigungen nach Durchführung der Nachprüfungen gemäß Abs. 1 Z 16 bis 18 sind der Austro Control GmbH spätestens bis zum Ende des Folgemonates zu übermitteln. Festgestellte Mängel, welche die Lufttüchtigkeit beeinträchtigen und vom Luftfahrzeughalter nicht fristgerecht behoben wurden, sind der Austro Control GmbH unverzüglich zu melden.
-(4) (Anm.: aufgehoben durch BGBl. Nr. 145/2010)
+§ 1. (1) Die Zuständigkeit für folgende Amtshandlungen wird dem Österreichischen Aero Club übertragen:
+- 1. Ausstellung von Scheinen (einschließlich Erteilung von mit solchen Scheinen verbundenen Berechtigungen sowie Durchführung von Beurkundungen) für Ultraleichtpiloten, Segelflieger, Fallschirmspringer, Freiballonfahrer, Piloten von Hänge- beziehungsweise Paragleitern und Piloten von motorisierten Hänge- beziehungsweise Paragleitern (§ 1 Zivilluftfahrt-Personalverordnung 2006, BGBl. II Nr. 205/2006 – ZLPV 2006) sowie Widerrufe und Untersagungen in Bezug auf diese Scheine (§ 43 Luftfahrtgesetz – LFG),
+- 2. Festlegung und Kundmachung von Veröffentlichungen in Bezug auf die in Z 1 genannten Scheine einschließlich der Festlegung und Kundmachung von Ausbildungsinhalten und Lehrplänen gemäß § 44 Abs. 3 LFG sowie von Zivilluftfahrtpersonal-Hinweisen (ZPH) und Zivilluftfahrtpersonal-Anweisungen (ZPA) gemäß § 1b ZLPV 2006,
+- 3. Anerkennung ausländischer Scheine für die in Z 1 genannten Kategorien (§ 40 LFG),
+- 4. Verlängerung von Scheinen und mit solchen verbundenen Berechtigungen für die in Z 1 genannten Kategorien (§ 9 ZLPV 2006),
+- 5. Erneuerung ruhender Berechtigungen für die in Z 1 genannten Kategorien (§ 11 ZLPV 2006),
+- 6. Ausstellung der Lehrberechtigung für die in Z 1 genannten Kategorien,
+- 7. Bildung der Prüfungskommissionen und Ernennung der Prüfer für die in den Z 1 und 6 genannten Kategorien (§§ 37 und 38 LFG),
+- 8. Erteilung der Genehmigung für Zivilluftfahrerschulen gemäß § 119 ZLPV 2006, Untersagung des Ausbildungsbetriebes (§ 47 LFG) und Widerruf der Genehmigung (§ 48 LFG) jeweils für Zivilluftfahrerschulen für Ultraleichtpiloten, Segelflieger, Piloten von Hänge- beziehungsweise Paragleitern, Piloten von motorisierten Hänge- beziehungsweise Paragleitern, Fallschirmspringer und Freiballonfahrer,
+- 9. Führung des Luftfahrzeugregisters für Segelflugzeuge, Freiballone, Ultraleichtflugzeuge und motorisierte Hänge- und Paragleiter (§ 16 LFG),
+- 10. Beurkundung der Lufttüchtigkeit für motorisierte Hänge- und Paragleiter (§ 68 der Zivilluftfahrzeug- und Luftfahrtgerät-Verordnung 2010, BGBl. II Nr. 143/2010 – ZLLV 2010) und Ausstellung des Lärmzeugnisses für motorisierte Hänge- und Paragleiter (§ 4 der Zivilluftfahrzeug-Lärmzulässigkeitsverordnung 2005, BGBl. II Nr. 425/2005 – ZLZV 2005),
+- 11. Nachprüfung von motorisierten Hänge- und Paragleitern und Festlegung von kürzeren Abständen für die periodische Nachprüfung (§ 69 ZLLV 2010),
+- 12. Anerkennung ausländischer Bestätigungen der zulässigen Verwendung im Fluge, Widerruf dieser Anerkennung (§§ 18 Abs. 2 und 19 Abs. 2 LFG) sowie Bewilligung der Fristverlängerung gemäß § 15 Abs. 4 LFG für motorisierte Hänge- und Paragleiter,
+- 13. Feststellung der mangelnden Voraussetzung für die Verwendung im Fluge (§ 70 ZLLV 2010) für motorisierte Hänge- und Paragleiter,
+- 14. Nachprüfung von Segelflugzeugen gemäß Anhang II der Verordnung (EG) Nr. 216/2008 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Europäischen Agentur für Flugsicherheit, zur Aufhebung der Richtlinie 91/670/EWG des Rates, der Verordnung (EG) Nr. 1592/2002 und der Richtlinie 2004/36/EG, ABl. Nr. L 79 vom 19.3.2008 S.1, in der jeweils geltenden Fassung (§ 40 Abs. 1 Z 1, 2, 3, 4, 5 und 7 ZLLV 2010),
+- 15. Nachprüfung von Ultraleichtflugzeugen (§ 40 Abs. 1 Z 1, 2, 3, 4, 5 und 7 ZLLV 2010),
+- 16. Bewilligung von Instandhaltungs- und Instandhaltungshilfsbetrieben für motorisierte Hänge- und Paragleiter (§§ 72 ZLLV 2010) und deren Instandhaltungsbetriebshandbücher,
+- 17. Veröffentlichung von Lufttüchtigkeitshinweisen, Vorschreibung und luftfahrtübliche Kundmachung von Lufttüchtigkeitsanweisungen gemäß § 76 ZLLV 2010 sowie Durchführung der Aufgaben als Aufsichtsbehörde gemäß § 79 ZLLV 2010 für Fallschirme, Hänge- und Paragleiter sowie motorisierte Hänge- und Paragleiter,
+- 18. Durchführung der Aufgaben als Aufsichtsbehörde gemäß § 141 Abs. 4 LFG im Hinblick auf Hänge- beziehungsweise Paragleiter, Fallschirme und motorisierte Hänge- beziehungsweise Paragleiter,
+- 19. Erteilung der Betriebsbewilligung für Flugmodelle über 25 kg (§ 24c Abs. 3 LFG), Erteilung von Ausnahmebewilligungen für Flugmodelle gemäß § 24c Abs. 5 LFG, Erlassung und luftfahrtübliche Kundmachung von Lufttüchtigkeits- und Betriebstüchtigkeitshinweisen für Flugmodelle über 25 kg (§ 24h LFG),
+- 20. Erstellung von Gutachten über die Luft- und Betriebstüchtigkeit von Unbemannten Luftfahrzeugen der Klasse 1 (§ 24f LFG) für die Austro Control GmbH.
+Für diese Aufgaben besteht Betriebspflicht. Die luftfahrtüblichen Kundmachungen haben im Internet auf der Homepage des Österreichischen Aero Clubs allgemein zugänglich und dauerhaft zu erfolgen.
+(2) Durch die Übertragung gemäß Abs. 1 Z 11, 14 und 15 werden die gemäß § 40 Abs. 4 bzw. § 69 Abs. 2 ZLLV 2010 übertragenen Zuständigkeiten nicht berührt.
+(3) Eine Durchschrift der Nachprüfungsbescheinigungen und gegebenenfalls der Verwendungsbescheinigungen nach Durchführung der Nachprüfungen gemäß Abs. 1 Z 14 und 15 sind der Austro Control GmbH spätestens bis zum Ende des Folgemonates zu übermitteln. Festgestellte Mängel, welche die Lufttüchtigkeit beeinträchtigen und vom Luftfahrzeughalter nicht fristgerecht behoben wurden, sind der Austro Control GmbH unverzüglich zu melden.
+(Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 145/2010)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40117906","since":"2010-05-25","amended_by":"BGBl. II Nr. 145/2010"} -->
+<!-- {"label":"§ 2","id":"NOR40176877","since":"2015-12-12","amended_by":"BGBl. II Nr. 409/2015"} -->
 
 § 2. (1) Bei Durchführung der Aufgaben gemäß § 1 Abs. 1 sind die jeweils maßgeblichen Bestimmungen des Luftfahrtgesetzes, der Zivilluftfahrt-Personalverordnung 2006, der Zivilluftfahrzeug- und Luftfahrtgerät-Verordnung 2010 und der Zivilluftfahrzeug-Lärmzulässigkeitsverordnung 2005, in der jeweils geltenden Fassung, anzuwenden.
-(2) Alle Eintragungen in das gemäß § 1 Abs. 1 Z 11 geführte Register sind binnen zwei Monaten der Austro Control GmbH bekannt zu geben.
+(2) Alle Eintragungen in das gemäß § 1 Abs. 1 Z 9 geführte Register sind binnen zwei Monaten der Austro Control GmbH bekannt zu geben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40073922","since":"2006-01-20","amended_by":"BGBl. II Nr. 12/2006"} -->
+<!-- {"label":"§ 3","id":"NOR40176878","since":"2015-12-12","amended_by":"BGBl. II Nr. 409/2015"} -->
 
-**Rechtsmittel**
-§ 3. (1) Der Bundesminister für Verkehr, Innovation und Technologie ist in Verfahren auf Grund dieser Verordnung im Verhältnis zum Österreichischen Aero Club die sachlich in Betracht kommende Oberbehörde und im Instanzenzug unmittelbar übergeordnet.
+**Oberbehörde**
+§ 3. Der Bundesminister für Verkehr, Innovation und Technologie ist in Verfahren auf Grund dieser Verordnung im Verhältnis zum Österreichischen Aero Club die sachlich in Betracht kommende Oberbehörde.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40073923","since":"2006-01-20","amended_by":"BGBl. II Nr. 12/2006"} -->
@@ -89,8 +89,14 @@ wird dem Österreichischen Aero Club übertragen. Für diese Aufgaben besteht Be
 § 8. (1) Der Österreichische Aero Club hat vor Aufnahme seiner Tätigkeit einen Organisationsplan, aus dem die verantwortlichen und zeichnungsberechtigten Personen, deren fachliche Qualifikation sowie ihr örtlicher und sachlicher Zuständigkeitsbereich ersichtlich sind, dem Bundesminister für Verkehr, Innovation und Technologie zur Genehmigung vorzulegen.
 (2) Jede Änderung des in Abs. 1 genannten Organisationsplanes ist spätestens vier Wochen vor ihrem geplanten Inkrafttreten dem Bundesminister für Verkehr, Innovation und Technologie zur Genehmigung vorzulegen.
 
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR40176880","since":"2015-12-12","amended_by":"BGBl. II Nr. 409/2015"} -->
+
+**Sprachliche Gleichbehandlung**
+§ 8a. Soweit sich die in dieser Verordnung verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter. Bei der Anwendung dieser Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40141593","since":"2012-08-03","amended_by":"BGBl. II Nr. 261/2012"} -->
+<!-- {"label":"§ 9","id":"NOR40176879","since":"2015-12-12","amended_by":"BGBl. II Nr. 409/2015"} -->
 
 **Inkrafttreten**
 § 9. (1) § 1 tritt hinsichtlich der Regelungen für Fallschirme, Segelflieger und Freiballone am 1. Juli 1994 in Kraft.
@@ -102,3 +108,4 @@ wird dem Österreichischen Aero Club übertragen. Für diese Aufgaben besteht Be
 (7) § 1 und § 2 in der Fassung der Verordnung BGBl. II Nr. 207/2006 treten mit 1. Juni 2006 in Kraft.
 (8) § 1 und § 2 in der Fassung der Verordnung BGBl. II Nr. 145/2010 treten mit 25. Mai 2010 in Kraft.
 (9) § 1 Abs. 1 Z 2, Z 4 und Z 10 in der Fassung der Verordnung BGBl. II Nr. 261/2012 tritt mit 15. September 2012 in Kraft.
+(10) § 1, § 2 Abs. 2, die Überschrift zu § 3, § 3 sowie § 8a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 209/2015 treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
