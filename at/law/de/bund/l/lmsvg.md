@@ -607,7 +607,7 @@ Die Zulassung kann bis zum Nachweis der Voraussetzung nach Z 1 befristet erteilt
 (3) Die Kontrolle bei der Einfuhr aus Drittstaaten ist durch vom Bundesminister für Gesundheit bestellte Organe, die für die Grenzkontrolle besonders geschult sind, auszuüben. Die fachliche Aufsicht ist vom Bundesminister für Gesundheit wahrzunehmen. Bei der dienstlichen Tätigkeit haben diese Organe ein Dienstabzeichen sichtbar zu tragen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40163929","since":"2014-08-12","amended_by":"BGBl. I Nr. 67/2014"} -->
+<!-- {"label":"§ 48","id":"NOR40176709","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Maßnahmen bei der Einfuhr**
 § 48. (1) Waren sind unter amtliche Aufsicht (amtliche Inverwahrnahme gemäß Art. 2 Z 13 der Verordnung (EG) Nr. 882/2004) der Organe gemäß § 47 Abs. 3 zu stellen bei
@@ -615,7 +615,7 @@ Die Zulassung kann bis zum Nachweis der Voraussetzung nach Z 1 befristet erteilt
 - 2. Zweifel hinsichtlich der Nämlichkeit der Sendung oder ihrer tatsächlichen Bestimmung oder
 - 3. Zweifel hinsichtlich der durch die Bescheinigungen gegebenen Garantien im Zusammenhang mit der Sendung.
 (2) Die Organe gemäß § 47 Abs. 3 leiten die notwendigen Kontrollschritte gemäß Art. 15 und 16 der Verordnung (EG) Nr. 882/2004 ein, gegebenenfalls unter Anordnung von Maßnahmen gemäß Art. 18 ff der Verordnung (EG) Nr. 882/2004, und führen die erforderlichen Probenahmen im Sinne des § 36 durch.
-(3) Wenn Waren aus Drittstaaten im Gemeinschaftsmarkt auf Grund von Rechtsakten der Europäischen Union nur nach Maßgabe verstärkter Kontrollen in Verkehr gebracht werden dürfen, sind die Kosten der Probenziehung, der Untersuchung und Begutachtung vom Verfügungsberechtigten zu bezahlen. Die Kosten der Untersuchung sind nach Maßgabe eines Tarifs gemäß § 66 zu berechnen und können im Verwaltungsweg eingebracht werden.
+(3) Wenn Waren aus Drittstaaten auf Grund von Rechtsakten der Europäischen Union nur nach Maßgabe verstärkter Kontrollen in der Europäischen Union in Verkehr gebracht oder nach Kontrollen gemäß der Verordnung (EG) Nr. 1235/2008 vom 8. Dezember 2008 mit Durchführungsvorschriften zur Verordnung (EG) Nr. 834/2007 des Rates hinsichtlich der Regelung der Einfuhren von ökologischen/biologischen Erzeugnissen aus Drittländern, ABl. Nr. L 334 vom 12. Dezember 2013, in den zollrechtlich freien Verkehr überführt werden dürfen, sind die daraus resultierenden Kosten vom Anmelder im Sinne der zollrechtlichen Vorschriften zu bezahlen. Die Kosten der Untersuchung sind nach Maßgabe eines Tarifs gemäß § 66 zu berechnen und können im Verwaltungsweg eingebracht werden.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40163930","since":"2014-08-12","amended_by":"BGBl. I Nr. 67/2014"} -->
@@ -1123,7 +1123,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 § 94. Gegen Erkenntnisse und Beschlüsse der Verwaltungsgerichte der Länder, die in Verwaltungsstrafverfahren auf Grund dieses Bundesgesetzes erlassen worden sind, steht dem Landeshauptmann zu, Revision beim Verwaltungsgerichtshof zu erheben.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40163944","since":"2014-08-12","amended_by":"BGBl. I Nr. 67/2014"} -->
+<!-- {"label":"§ 95","id":"NOR40176716","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **5. Hauptstück**
 **Schlussbestimmungen**
@@ -1181,6 +1181,7 @@ Das Kontrollsystem für Erzeugnisse aus biologischer Landwirtschaft gemäß Z 1 
 - 4. Verordnung über andere Zusatzstoffe als Farbstoffe und Süßungsmittel (ZuV), BGBl. II Nr. 383/1998.
 (23) Die Verordnung über die Nährwertkennzeichnung von Lebensmitteln (NWKV), BGBl. Nr. 896/1995, tritt mit Ablauf des 12. Dezember 2016 außer Kraft.
 (24) § 45 Abs. 4 vorletzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2014 tritt rückwirkend mit 1. Jänner 2011 in Kraft.
+(21) § 48 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2016, BGBl. I Nr. 144/2015, tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft; § 48 Abs. 4 in der Fassung des Budgetbegleitgesetzes 2016, BGBl. I Nr. 144/2015, tritt mit 1. Juni 2016 in Kraft; § 61 Abs. 4, § 61a Abs. 3, § 62 Abs. 3, § 63 Abs. 4, § 64 Abs. 6 und § 66 in der Fassung des genannten Bundesgesetzes treten mit 1. Jänner 2016 in Kraft. Grundlage für die erstmalige Valorisierung ist der Verbraucherpreisindex für den Monat Juni 2015.
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR40074193","since":"2006-01-21"} -->
