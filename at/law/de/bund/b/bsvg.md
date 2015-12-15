@@ -5762,6 +5762,14 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 § 352. (1) § 92 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2015 tritt mit 1. Jänner 2016 in Kraft.
 (2) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu § 92 Abs. 2 innerhalb von sechs Monaten zu erlassen.
 
+## § 353
+<!-- {"label":"§ 353","id":"NOR40176674","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
+
+**Schlussbestimmungen zu Art. 11 des Bundesgesetzes BGBl. I Nr. 144/2015**
+§ 353. (1) Die §§ 4a Abs. 1 Z 2, 6 Abs. 3a, 7 Abs. 3a, 16 Abs. 5, 23a und 24e in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2015 treten mit 1. Jänner 2016 in Kraft.
+(2) Auf Personen, die am 31. Dezember 2015 einen Auslandsdienst nach § 12b des Zivildienstgesetzes 1986 leisten, sind die §§ 4a Abs. 1 Z 2, 6 Abs. 3a Z 2, 7 Abs. 3a und 16 Abs. 5 Z 2 in der an diesem Tag geltenden Fassung weiterhin anzuwenden.
+(3) § 81 Abs. 4 tritt mit Ablauf des 31. Dezember 2015 außer Kraft. Der Kostenersatz nach § 81 Abs. 4 für das Kalenderjahr 2015 ist nicht zu entrichten.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
