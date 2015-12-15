@@ -2901,6 +2901,12 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 § 243. (1) § 68 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2015 tritt mit 1. Jänner 2016 in Kraft.
 (2) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu § 68 Abs. 2 innerhalb von sechs Monaten zu erlassen.
 
+## § 244
+<!-- {"label":"§ 244","id":"NOR40176681","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
+
+**Schlussbestimmungen zu Art. 13 des Bundesgesetzes BGBl. I Nr. 144/2015**
+§ 244. § 117 samt Überschrift tritt mit Ablauf des 31. Dezember 2015 außer Kraft. Die Ersatzleistung nach § 117 für das Kalenderjahr 2015 ist nicht zu entrichten.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
