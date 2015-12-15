@@ -18,7 +18,7 @@ language_status: "official"
 § 1. Zur Herbeiführung eines Lastenausgleiches im Interesse der Familie werden die nach diesem Bundesgesetz vorgesehenen Leistungen gewährt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40162119","since":"2014-05-27","amended_by":"BGBl. I Nr. 35/2014"} -->
+<!-- {"label":"§ 2","id":"NOR40176587","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **ABSCHNITT I**
 **Familienbeihilfe**
@@ -29,7 +29,7 @@ language_status: "official"
 - d) für volljährige Kinder, die das 24. Lebensjahr noch nicht vollendet haben, für die Zeit zwischen dem Abschluss der Schulausbildung und dem Beginn einer weiteren Berufsausbildung, wenn die weitere Berufsausbildung zum frühestmöglichen Zeitpunkt nach Abschluss der Schulausbildung begonnen wird,
 - e) für volljährige Kinder, die das 24. Lebensjahr noch nicht vollendet haben, für die Zeit zwischen der Beendigung des Präsenz- oder Ausbildungs- oder Zivildienstes und dem Beginn oder der Fortsetzung der Berufsausbildung, wenn die Berufsausbildung zum frühestmöglichen Zeitpunkt nach dem Ende des Präsenz- oder Zivildienstes begonnen oder fortgesetzt wird,
 (Anm.: lit. f aufgehoben durch BGBl. I Nr. 111/2010)
-- g) für volljährige Kinder, die in dem Monat, in dem sie das 24. Lebensjahr vollenden, den Präsenz- oder Ausbildungsdienst oder Zivildienst leisten oder davor geleistet haben, bis längstens zur Vollendung des 25. Lebensjahres, sofern sie nach Ableistung des Präsenz- oder Ausbildungsdienstes oder Zivildienstes für einen Beruf ausgebildet oder in einem erlernten Beruf in einer Fachschule fortgebildet werden, wenn ihnen durch den Schulbesuch die Ausübung ihres Berufes nicht möglich ist; für Kinder, die eine in § 3 des Studienförderungsgesetzes 1992 genannte Einrichtung besuchen, jedoch nur im Rahmen der in § 2 Abs. 1 lit. b vorgesehenen Studiendauer,
+- g) für volljährige Kinder, die in dem Monat, in dem sie das 24. Lebensjahr vollenden, den Präsenz- oder Ausbildungsdienst oder Zivildienst leisten oder davor geleistet haben, bis längstens zur Vollendung des 25. Lebensjahres, sofern sie nach Ableistung des Präsenz- oder Ausbildungsdienstes oder Zivildienstes für einen Beruf ausgebildet oder in einem erlernten Beruf in einer Fachschule fortgebildet werden, wenn ihnen durch den Schulbesuch die Ausübung ihres Berufes nicht möglich ist; für Kinder, die eine in § 3 des Studienförderungsgesetzes 1992 genannte Einrichtung besuchen, jedoch nur im Rahmen der in § 2 Abs. 1 lit. b vorgesehenen Studiendauer. Diese Regelung findet in Bezug auf jene Kinder keine Anwendung, für die vor Vollendung des 24. Lebensjahres Familienbeihilfe nach lit. l gewährt wurde und die nach § 12c des Zivildienstgesetzes nicht zum Antritt des ordentlichen Zivildienstes herangezogen werden,
 - h) für volljährige Kinder, die erheblich behindert sind (§ 8 Abs. 5), das 25 Lebensjahr noch nicht vollendet haben und die für einen Beruf ausgebildet oder in einem erlernten Beruf in einer Fachschule fortgebildet werden, wenn ihnen durch den Schulbesuch die Ausübung ihres Berufes nicht möglich ist; § 2 Abs. 1 lit. b zweiter bis letzter Satz sind nicht anzuwenden,
 - i) für volljährige Kinder, die sich in dem Monat, in dem sie das 24. Lebensjahr vollenden, in Berufsausbildung befinden und die vor Vollendung des 24. Lebensjahres ein Kind geboren haben oder an dem Tag, an dem sie das 24. Lebensjahr vollenden, schwanger sind, bis längstens zur Vollendung des 25. Lebensjahres; für Kinder, die eine in § 3 des Studienförderungsgesetzes 1992 genannte Einrichtung besuchen, jedoch nur im Rahmen der in § 2 Abs. 1 lit. b vorgesehenen Studiendauer,
 - j) für volljährige Kinder, die das 24. Lebensjahr vollendet haben bis zur Vollendung des 25. Lebensjahres, bis längstens zum erstmöglichen Abschluss eines Studiums, wenn sie
@@ -97,7 +97,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (4) Kein Anspruch auf Familienbeihilfe besteht für Kinder, für die Anspruch auf eine gleichartige ausländische Beihilfe besteht. Die Gewährung einer Ausgleichszahlung (§ 4 Abs. 2) wird dadurch nicht ausgeschlossen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40154140","since":"2013-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"§ 6","id":"NOR40176588","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 § 6. (1) Anspruch auf Familienbeihilfe haben auch minderjährige Vollwaisen, wenn
 - a) sie im Inland einen Wohnsitz oder ihren gewöhnlichen Aufenthalt haben,
@@ -109,7 +109,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 - c) das 24. Lebensjahr noch nicht vollendet haben, für die Zeit zwischen Beendigung des Präsenz- oder Zivildienstes und dem Beginn oder der Fortsetzung der Berufsausbildung, wenn die Berufsausbildung zum frühestmöglichen Zeitpunkt nach dem Ende des Präsenz- oder Ausbildungs- oder Zivildienstes begonnen oder fortgesetzt wird, oder
 - d) wegen einer vor Vollendung des 21. Lebensjahres oder während einer späteren Berufsausbildung, jedoch spätestens vor Vollendung des 25. Lebensjahres, eingetretenen körperlichen oder geistigen Behinderung voraussichtlich dauernd außerstande sind, sich selbst den Unterhalt zu verschaffen, und sich in keiner Anstaltspflege befinden, oder
 (Anm.: lit. e aufgehoben durch BGBl. I Nr. 111/2010)
-- f) In dem Monat, in dem sie das 24. Lebensjahr vollenden, den Präsenz- oder Ausbildungsdienst oder Zivildienst leisten oder davor geleistet haben, bis längstens zur Vollendung des 25. Lebensjahres, sofern sie nach Ableistung des Präsenz- oder Ausbildungsdienstes oder Zivildienstes für einen Beruf ausgebildet oder in einem erlernten Beruf in einer Fachschule fortgebildet werden, wenn ihnen durch den Schulbesuch die Ausübung ihres Berufes nicht möglich ist; Vollwaisen die eine in § 3 des Studienförderungsgesetzes 1992 genannte Einrichtung besuchen, jedoch nur im Rahmen der in § 2 Abs. 1 lit. b vorgesehenen Studiendauer,
+- f) In dem Monat, in dem sie das 24. Lebensjahr vollenden, den Präsenz- oder Ausbildungsdienst oder Zivildienst leisten oder davor geleistet haben, bis längstens zur Vollendung des 25. Lebensjahres, sofern sie nach Ableistung des Präsenz- oder Ausbildungsdienstes oder Zivildienstes für einen Beruf ausgebildet oder in einem erlernten Beruf in einer Fachschule fortgebildet werden, wenn ihnen durch den Schulbesuch die Ausübung ihres Berufes nicht möglich ist; Vollwaisen die eine in § 3 des Studienförderungsgesetzes 1992 genannte Einrichtung besuchen, jedoch nur im Rahmen der in § 2 Abs. 1 lit. b vorgesehenen Studiendauer. Diese Regelung findet in Bezug auf jene Vollwaisen keine Anwendung, für die vor Vollendung des 24. Lebensjahres Familienbeihilfe nach lit. k gewährt wurde und die nach § 12c des Zivildienstgesetzes nicht zum Antritt des ordentlichen Zivildienstes herangezogen werden,
 - g) erheblich behindert sind (§ 8 Abs. 5), das 25. Lebensjahr noch nicht vollendet haben und für einen Beruf ausgebildet oder in einem erlernten Beruf in einer Fachschule fortgebildet werden, wenn ihnen durch den Schulbesuch die Ausübung ihres Berufes nicht möglich ist; § 2 Abs. 1 lit. b zweiter bis letzter Satz sind nicht anzuwenden,
 - h) sich in dem Monat, in dem sie das 24. Lebensjahr vollenden, in Berufsausbildung befinden und die vor Vollendung des 24. Lebensjahres ein Kind geboren haben oder an dem Tag, an dem sie das 24. Lebensjahr vollenden, schwanger sind, bis längstens zur Vollendung des 25. Lebensjahres; Kinder, die eine in § 3 des Studienförderungsgesetzes 1992 genannte Einrichtung besuchen, jedoch nur im Rahmen der in § 2 Abs. 1 lit. b vorgesehenen Studiendauer,
 - i) das 24. Lebensjahr vollendet haben bis zur Vollendung des 25. Lebensjahres, bis längstens zum erstmöglichen Abschluss eines Studiums, wenn sie
@@ -644,7 +644,7 @@ in Anspruch nehmen, in besonderen Härtefällen eine Geldzuwendung gewähren.
 (3) Der Bundesminister für soziale Sicherheit und Generationen hat Richtlinien zu erlassen, in denen das Nähere bestimmt wird. Die Richtlinien sind im Amtsblatt zur Wiener Zeitung zu veröffentlichen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40162505","since":"2014-01-01","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 39","id":"NOR40176589","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **ABSCHNITT III**
 **Aufbringung der Mittel**
@@ -656,7 +656,8 @@ in Anspruch nehmen, in besonderen Härtefällen eine Geldzuwendung gewähren.
 - d) durch Beiträge von land- und forstwirtschaftlichen Betrieben;
 (Anm.: lit. e aufgehoben durch BGBl. I Nr. 40/2014)
 - f) der/die Bundesminister/in für Arbeit, Soziales und Konsumentenschutz hat bis zum 31. Dezember 2013 einen Pauschalbetrag von 600 000 Euro für den Aufwand an Familienbeihilfen gemäß §§ 2 Abs. 1 lit. l und 6 Abs. 2 lit. k an den Ausgleichsfonds für Familienbeihilfen zu überweisen;
-- g) die Bundesministerin für Inneres hat bis zum 31. März eines jeden Jahres einen Pauschalbetrag von 200 000 Euro für den Mehraufwand an Familienbeihilfen zu überweisen, der dadurch entsteht, dass Zivildienstpflichtige, die gemäß § 12c des Zivildienstgesetzes 1986 – ZDG, BGBl. Nr. 679/1986, auf Grund der Teilnahme an einem durchgehend 12 Monate dauernden Freiwilligen Sozialjahr, Freiwilligen Umweltschutzjahr oder Gedenkdienst, Friedens- und Sozialdienst im Ausland nach dem Freiwilligengesetz – FreiwG, BGBl. I Nr. 17/2012, nicht zum Antritt des ordentlichen Zivildienstes herangezogen wurden. Die Höhe dieses Pauschalbetrages ist im Jahr 2017 zu evaluieren.
+- g) die Bundesministerin für Inneres hat bis zum 31. März eines jeden Jahres einen Pauschalbetrag von 200 000 Euro für den Mehraufwand an Familienbeihilfen zu überweisen, der dadurch entsteht, dass Zivildienstpflichtige, die gemäß § 12c des Zivildienstgesetzes 1986 – ZDG, BGBl. Nr. 679/1986, auf Grund der Teilnahme an einem durchgehend 12 Monate dauernden Freiwilligen Sozialjahr, Freiwilligen Umweltschutzjahr oder Gedenkdienst, Friedens- und Sozialdienst im Ausland nach dem Freiwilligengesetz – FreiwG, BGBl. I Nr. 17/2012, nicht zum Antritt des ordentlichen Zivildienstes herangezogen wurden. Die Höhe dieses Pauschalbetrages ist im Jahr 2017 zu evaluieren;
+- h) der/die Bundesminister/in für Arbeit, Soziales und Konsumentenschutz hat bis zum 31. Dezember 2015 einen Pauschalbetrag von 30 000 Euro für den Aufwand an Familienbeihilfen gemäß §§ 2 Abs. 1 lit. l und 6 Abs. 2 lit. k an den Ausgleichsfonds für Familienbeihilfen zu überweisen.
 (3) Die im Abs. 2 lit. a und lit. d angeführten Beiträge sind ausschließliche Bundesabgaben im Sinne des § 6 Abs. 1 Z 1 des Finanz-Verfassungsgesetzes 1948.
 (4) Die Mittel des Ausgleichsfonds für Familienbeihilfen sind zweckgebunden für den Aufwand an den nach diesem Bundesgesetz vorgesehenen Leistungen.
 (5) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen sind die nach dem Unterhaltsvorschussgesetz 1985, BGBl. Nr. 451/1985, zu leistenden Vorschüsse auf den gesetzlichen Unterhalt zu zahlen. Die Rückzahlungen für die Vorschüsse fließen dem Ausgleichsfonds für Familienbeihilfen zu.
@@ -797,7 +798,7 @@ Diese Forderungen sind ausschließlich zur Aufrechnung gegen Abgänge des Ausgle
 Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40188453","since":"2012-01-01","amended_by":"BGBl. I Nr. 109/2016"} -->
+<!-- {"label":"§ 41","id":"NOR40188452","since":"2015-12-15","amended_by":"BGBl. I Nr. 109/2016"} -->
 
 § 41. (1) Den Dienstgeberbeitrag haben alle Dienstgeber zu leisten, die im Bundesgebiet Dienstnehmer beschäftigen; als im Bundesgebiet beschäftigt gilt ein Dienstnehmer auch dann, wenn er zur Dienstleistung ins Ausland entsendet ist.
 (2) Dienstnehmer sind Personen, die in einem Dienstverhältnis im Sinne des § 47 Abs. 2 des Einkommensteuergesetzes 1988 stehen, freie Dienstnehmer im Sinne des § 4 Abs. 4 ASVG, sowie an Kapitalgesellschaften beteiligte Personen im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988.
@@ -1123,7 +1124,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40169867","since":"2015-04-23","amended_by":"BGBl. I Nr. 50/2015"} -->
+<!-- {"label":"§ 55","id":"NOR40176591","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 § 55. (1) Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
 (2) §§ 39i und 39m Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2006 treten mit 1. Jänner 2006 in Kraft.
@@ -1187,6 +1188,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 - c) § 39g Abs. 3 und § 39k Abs. 2 treten mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft.
 (29) § 8 Abs. 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2014 tritt mit dem der Veröffentlichung dieses Bundesgesetzes folgenden Tag in Kraft.
 (30) §§ 10 Abs. 1 und 10a in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2015 treten mit 1. Mai 2015 in Kraft und sind in Bezug auf Kinder anzuwenden, die nach dem 30. April 2015 geboren werden. § 39g Abs. 4 in der Fassung des genannten Bundesgesetzes tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(31) § 2 Abs. 1 lit. g, § 6 Abs. 2 lit. f, § 39 Abs. 2 lit. g und h und § 41 Abs. 5 in der Fassung des Budgetbegleitgesetzes 2016, BGBl. I Nr. 144/2015, treten mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft. § 41 Abs. 5a in der Fassung des Budgetbegleitgesetzes 2016, BGBl. I Nr. 144/2015, ist hinsichtlich des Beitrages in Höhe von 3,8 v.H. erstmals in Bezug auf das Kalenderjahr 2018 anzuwenden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161582","since":"1994-07-13"} -->
