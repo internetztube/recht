@@ -5376,6 +5376,14 @@ gemäß BGBl. II Nr. 576/2020 idF BGBl. II Nr. 36/2021für 2021: gleichbleibend 
 § 360. (1) § 98 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2015 tritt mit 1. Jänner 2016 in Kraft.
 (2) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu § 98 Abs. 2 innerhalb von sechs Monaten zu erlassen.
 
+## § 361
+<!-- {"label":"§ 361","id":"NOR40176680","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
+
+**Schlussbestimmungen zu Art. 12 des Bundesgesetzes BGBl. I Nr. 144/2015**
+§ 361. (1) Die §§ 3 Abs. 3 Z 2, 6 Abs. 3 Z 4 lit. b, 7 Abs. 2 Z 4 und 18 Abs. 3a Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2015 treten mit 1. Jänner 2016 in Kraft.
+(2) Auf Personen, die am 31. Dezember 2015 einen Auslandsdienst nach § 12b des Zivildienstgesetzes 1986 leisten, sind die §§ 3 Abs. 3 Z 2, 6 Abs. 3 Z 4 lit. b, 7 Abs. 2 Z 4 und 18 Abs. 3a Z 2 in der an diesem Tag geltenden Fassung weiterhin anzuwenden.
+(3) § 88 Abs. 4 tritt mit Ablauf des 31. Dezember 2015 außer Kraft. Der Kostenersatz nach § 88 Abs. 4 für das Kalenderjahr 2015 ist nicht zu entrichten.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
