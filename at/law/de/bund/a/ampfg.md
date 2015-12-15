@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitsmarktpolitik-Finanzierungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40161697","since":"2014-05-01","amended_by":"BGBl. I Nr. 30/2014"} -->
+<!-- {"label":"§ 1","id":"NOR40176622","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Gebarung Arbeitsmarktpolitik**
 § 1. (1) Durch die Einnahmen aus
@@ -43,6 +43,7 @@ language_status: "official"
 - 16. für sonstige in diesem Bundesgesetz vorgesehene Überweisungen.
 (3) Beihilfen bei Kurzarbeit gemäß § 37b AMSG und Beihilfen bei Kurzarbeit mit Qualifizierung gemäß § 37c AMSG sowie sonstige Beihilfen nach dem AMSG wie insbesondere Aktivierungsbeihilfen und Fachkräftestipendien gemäß § 34b AMSG können aus dem für Leistungen nach dem AlVG vorgesehenen Aufwand bedeckt werden. Insbesondere sind Beihilfen und Maßnahmen für Personen, die das 50. Lebensjahr vollendet haben und länger als 180 Tage beim Arbeitsmarktservice vorgemerkt sind, aus dem für Leistungen nach dem AlVG vorgesehenen Aufwand zu bedecken.
 (4) Abgänge in der Gebarung Arbeitsmarktpolitik sind vom Bund zu tragen.
+(5) Die Mittel der Gebarung Arbeitsmarktpolitik sind insbesondere auch zur Förderung der Beschäftigung älterer Personen mit dem Ziel, eine dem Anteil älterer Personen an der Bevölkerung im erwerbsfähigen Alter entsprechende Beschäftigungsquote älterer Personen zu erreichen, einzusetzen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40138046","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
@@ -170,7 +171,7 @@ für 2014: 115 €, vgl. BGBl. II Nr. 429/2013)
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 3 Abs. 1 der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit, Soziales und Konsumentenschutz betraut.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40174092","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"§ 10","id":"NOR40176623","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Inkrafttreten**
 § 10. (1) Dieses Bundesgesetz tritt am 1. Jänner 1995 in Kraft.
@@ -231,8 +232,9 @@ für 2014: 115 €, vgl. BGBl. II Nr. 429/2013)
 (55) § 13 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, tritt mit 1. Jänner 2014 in Kraft. § 13 Abs. 2 und § 19 samt Überschrift in der Fassung des genannten Bundesgesetzes treten mit 1. Juli 2014 in Kraft.
 (56) § 13 Abs. 1 in der Fassung des Bundesgesetzes, BGBl. I Nr. 90/2014, tritt mit 1. Jänner 2015 in Kraft.
 (57) § 2 Abs. 1 und 2 sowie § 2a Abs. 1 in der Fassung des Steuerreformgesetzes 2015/2016, BGBl. I Nr. 118/2015, treten mit 1. Jänner 2016 in Kraft und gelten für Lehrlinge auf Grund von Lehrverträgen, deren Laufzeit nach Ablauf des 31. Dezember 2015 begonnen hat.
-(Anm.: Abs. 58 und 59 wurden nicht vergeben)
-(60) § 13 Abs. 1 erster Satz und Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2015 tritt mit 1. Jänner 2016 in Kraft.
+(58) § 13 Abs. 1 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2015 und § 13 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2016, BGBl. I Nr. 144/2015, treten mit 1. Jänner 2016 in Kraft.
+(59) § 1 Abs. 2 Z 15 bis 17 in der Fassung des Budgetbegleitgesetzes 2016, BGBl. I Nr. 144/2015, tritt mit 1. Jänner 2016 in Kraft.
+(60) § 1a in der Fassung des Budgetbegleitgesetzes 2016, BGBl. I Nr. 144/2015, tritt mit 1. Jänner 2017 in Kraft.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40108792","since":"2009-08-19","amended_by":"BGBl. I Nr. 90/2009"} -->
