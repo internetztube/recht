@@ -811,7 +811,8 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 - e) Arbeitslöhne, die an Dienstnehmer gewährt werden, die als begünstigte Personen gemäß den Vorschriften des Behinderteneinstellungsgesetzes beschäftigt werden,
 - f) Arbeitslöhne von Personen, die ab dem Kalendermonat gewährt werden, der dem Monat folgt, in dem sie das 60. Lebensjahr vollendet haben.
 Übersteigt die Beitragsgrundlage in einem Kalendermonat nicht den Betrag von 1 460 €, so verringert sie sich um 1 095 €.
-(5) Der Beitrag beträgt 4,5 vH der Beitragsgrundlage.
+(5) Der Beitrag beträgt 4,5 v.H. der Beitragsgrundlage. Im Kalenderjahr 2017 beträgt der Beitrag 4,1 v.H. und ab dem Kalenderjahr 2018 3,9 v.H. der Beitragsgrundlage.
+(5a) Bei Unterschreitung eines oder mehrerer Zielwerte gemäß § 1a Abs. 3 des Arbeitsmarktpolitik-Finanzierungsgesetzes – AMPFG, BGBl. Nr. 315/1994, beträgt der Beitrag für Dienstgeber, die durchschnittlich mindestens 25 vollversicherte (freie) Dienstnehmer/innen, ausgenommen Rehabilitationsgeldbezieher/innen und Lehrlinge, beschäftigen und deren Dienstgeberquote gemäß § 31 Abs. 14 Z 3 ASVG die für das davor liegende Jahr festgestellte Branchenquote gemäß § 31 Abs. 14 Z 2 ASVG erreicht oder überschreitet, in Bezug auf das der Feststellung der Dienstgeberquote nachfolgende Kalenderjahr 3,8 v.H. der Beitragsgrundlage.
 (6) Der Dienstgeberbeitrag wird nach Maßgabe des Bundesgesetzes, mit dem die Neugründung von Betrieben gefördert wird, BGBl. I Nr. 106/1999, nicht erhoben.
 (7) Die Steuerbefreiung nach § 50 Abs. 2 des Bundesbahngesetzes, BGBl. Nr. 825/1992, ist in Bezug auf den Dienstgeberbeitrag nicht anzuwenden.
 
