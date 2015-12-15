@@ -89,7 +89,7 @@ zu verstehen.
 (3) Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40162417","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 8","id":"NOR40176565","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 § 8. (1) § 6 Abs. 1 und § 7 Abs. 2 treten mit Ablauf des Tages ihrer Kundmachung in Kraft. Die übrigen Bestimmungen dieses Bundesgesetzes treten mit 1. Jänner 2012 in Kraft.
 (2) Mit Ablauf des 31. Dezember 2011 treten außer Kraft:
@@ -101,6 +101,7 @@ zu verstehen.
 - 6. das Bundesgesetz betreffend die Haftungsübernahme zur Zukunftssicherung der BAWAG P.S.K. Bank für Arbeit und Wirtschaft und Österreichische Postsparkasse AG (BAWAG P.S.K.-Sicherungsgesetz), BGBl. I Nr. 61/2006.
 (3) § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 (4) § 1 Abs. 1, 3 und 4 in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, tritt mit 1. Jänner 2015 in Kraft.
+(5) § 1 Abs. 1 und Abs. 3 Z 2, § 2 Abs. 3, § 3 Abs. 1, Abs. 3 Z 1 und 2 und Abs. 4, § 4 Abs. 2 sowie § 6 Abs. 4 in der Fassung des Budgetbegleitgesetzes 2016, BGBl. I Nr. 144/2015, treten mit 1. Jänner 2016 in Kraft; gleichzeitig treten § 2 Abs. 3 und § 3 Abs. 4 in der Fassung vor dem genannten Bundesgesetz außer Kraft.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40134830","since":"2012-01-01"} -->
