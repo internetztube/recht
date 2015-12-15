@@ -13,12 +13,12 @@ language_status: "official"
 # Gesundheits- und Ernährungssicherheitsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40068986","since":"2005-09-15","amended_by":"BGBl. I Nr. 107/2005"} -->
+<!-- {"label":"§ 1","id":"NOR40176693","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Erstes Hauptstück**
 **Allgemeine Bestimmungen**
 **Ziel des Gesetzes**
-§ 1. (1) Zur Wahrung des Schutzes der Gesundheit von Menschen, Tieren und Pflanzen, zur wirksamen und effizienten Evaluierung und Bewertung der Ernährungssicherheit und zur epidemiologischen Überwachung übertragbarer und nicht übertragbarer Krankheiten beim Menschen werden mit 1. Juni 2002 die „Österreichische Agentur für Gesundheit und Ernährungssicherheit GmbH“ (im Folgenden als Agentur bezeichnet) errichtet und mit 1. Juni 2002 das Bundesamt für Ernährungssicherheit sowie mit 1. Jänner 2006 das Bundesamt für Sicherheit im Gesundheitswesen eingerichtet.
+§ 1. (1) Zur Wahrung des Schutzes der Gesundheit von Menschen, Tieren und Pflanzen, zur wirksamen und effizienten Evaluierung und Bewertung der Ernährungssicherheit und zur epidemiologischen Überwachung übertragbarer und nicht übertragbarer Krankheiten beim Menschen werden mit 1. Juni 2002 die „Österreichische Agentur für Gesundheit und Ernährungssicherheit GmbH“ (im Folgenden als Agentur bezeichnet) errichtet und mit 1. Juni 2002 das Bundesamt für Ernährungssicherheit sowie mit 1. Jänner 2006 das Bundesamt für Sicherheit im Gesundheitswesen eingerichtet. Mit 1. Jänner 2016 wird zur Unterstützung des Bundesministeriums für Gesundheit und des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft das Büro für veterinärbehördliche Zertifizierung eingerichtet.
 (2) Zur Wahrung der Sicherheit und der Qualität der Ernährung ist ein hohes Niveau des Gesundheitsschutzes und des Schutzes der Verbraucherinteressen unter Berücksichtigung des Vorsorgeprinzips und unter Beachtung des Standes der Wissenschaften anzustreben.
 (3) Zur Wahrung der Wirksamkeit, Sicherheit und Qualität von Arzneimitteln, Gewebe und Medizinprodukten sowie zur Bekämpfung übertragbarer und nicht übertragbarer Krankheiten ist ein hohes Niveau des Gesundheitsschutzes unter Beachtung des Standes der Wissenschaften anzustreben.
 
@@ -63,10 +63,10 @@ language_status: "official"
 - 2. auf die berechtigte Verbrauchererwartung hinsichtlich Zusammensetzung, Qualität, Aufmachung, Kennzeichnung und Art des Inverkehrbringens des Lebensmittels Bedacht zu nehmen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40151938","since":"2014-01-01","amended_by":"BGBl. I Nr. 189/2013"} -->
+<!-- {"label":"§ 6","id":"NOR40176694","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Zweites Hauptstück**
-**Einrichtung des Bundesamtes für Ernährungssicherheit, des Bundesamtes für Sicherheit im Gesundheitswesen und Errichtung der Agentur**
+**Einrichtung des Bundesamtes für Ernährungssicherheit, des Bundesamtes für Sicherheit im Gesundheitswesen, Einrichtung des Büros für veterinärbehördliche Zertifizierung und Errichtung der Agentur**
 **Erster Abschnitt**
 **Bundesamt für Ernährungssicherheit**
 § 6. (1) Dem Bundesamt für Ernährungssicherheit obliegt die Vollziehung derjenigen Aufgaben, die ihm in den nachfolgenden Bundesgesetzen zugewiesen sind:
@@ -90,7 +90,7 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 (8) Sachverständige der Kommission und des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft können die Kontrollorgane bei der Durchführung von Tätigkeiten im Rahmen der in Abs. 1 angeführten Bundesgesetze begleiten.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40202181","since":"2014-01-01","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 6a","id":"NOR40202182","since":"2015-12-15","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Bundesamt für Sicherheit im Gesundheitswesen**
 § 6a. (1) Die Vollziehung folgender Aufgaben obliegt dem Bundesamt für Sicherheit im Gesundheitswesen:
@@ -118,10 +118,39 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 (9) Sachverständige der Kommission und Bedienstete des Bundesministeriums für Gesundheit und Frauen oder von diesem namhaft gemachte Sachverständige sind berechtigt, Kontrollorgane bei der Durchführung von Tätigkeiten im Rahmen der in Abs. 1 angeführten Bundesgesetze zu begleiten.
 (10) Das Bundesamt für Sicherheit im Gesundheitswesen hat Parteistellung einschließlich Rechtsmittelbefugnis in Verfahren, die vor den Bezirksverwaltungsbehörden oder Landesverwaltungsgerichten durchgeführt werden, in den in Abs. 1 angeführten Gesetzen, soweit nach diesen Gesetzen die Vollziehung dem Bundesamt für Sicherheit im Gesundheitswesen zukommt. Die Bescheide bzw. Erkenntnisse und Beschlüsse sind dem Bundesamt für Sicherheit im Gesundheitswesen zuzustellen. Dem Bundesamt für Sicherheit im Gesundheitswesen steht das Recht auf Erhebung der Revision an den Verwaltungsgerichtshof zu.
 
-## § 7
-<!-- {"label":"§ 7","id":"NOR40044426","since":"2003-08-27","amended_by":"BGBl. I Nr. 78/2003"} -->
+## § 6b
+<!-- {"label":"§ 6b","id":"NOR40176702","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Zweiter Abschnitt**
+**Büro für veterinärbehördliche Zertifizierung**
+**Einrichtung und Aufgaben des Büros für veterinärbehördliche Zertifizierung**
+§ 6b. (1) Als gemeinsame Einrichtung des Bundesministeriums für Gesundheit, des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft sowie der Agentur wird ein Büro für veterinärbehördliche Zertifizierung (in der Folge „Büro“ genannt) eingerichtet.
+(2) Vom Büro sind im Auftrag des Bundesministeriums für Gesundheit folgende Aufgaben wahrzunehmen:
+- 1. Beobachtung und Veranlassung der Aktualisierung der Export-Seite auf der Homepage des Bundesministeriums für Gesundheit (www.kvg.gv.at);
+- 2. Evidenthaltung der einschlägigen Zeugnisformulare sowie der bilateralen Vereinbarungen zwischen der Republik Österreich und Drittstaaten;
+- 3. Bearbeitung von Eingaben und Anfragen von Drittstaaten, wie Fragebögen, Exportanfragen und Schriftwechsel aller Art;
+- 4. Koordinierung und organisatorische Vorbereitung von Inspektionsbesuchen durch Kontrollorgane aus Drittstaaten;
+- 5. Erstellung von Arbeitsanleitungen sowie Checklisten zur Koordinierung der Kontrolle der einschlägigen spezifischen Anforderungen von Drittstaaten durch die zuständigen Behörden;
+- 6. Erarbeitung von Richtlinien zur besseren Vernetzung der involvierten Kontrollorgane und Abstimmung der Vorgehensweise zwischen den Kontrollorganen auf Landesebene;
+- 7. Erarbeitung von Richtlinien zur ordnungsgemäßen Zertifizierung von Sendungen lebender Tiere oder einschlägiger zum Export in einen Drittstaat bestimmter Waren;
+- 8. Abhaltung von Vorträgen, Veranstaltungen, Seminaren und Exkursionen für exportinteressierte Verkehrskreise;
+- 9. Unterstützung bei der Durchführung von Audits und Präaudits in exportierenden Betrieben;
+- 10. Bereitstellung von Sachverständigen für Behörden bei Verfahren gemäß §§ 3 und 4 Tiergesundheitsgesetz (TGG), BGBl. I Nr. 133/1999, und § 51 Lebensmittelsicherheits- und Verbraucherschutzgesetz (LMSVG), BGBl. I Nr. 13/2016, oder bei der Kontrolle von Betrieben, die nach den genannten Bestimmungen zugelassen wurden;
+- 11. Festlegung von Entgelten für die oben genannten Tätigkeiten, wenn diese für Dritte erbracht werden oder in Verfahren erbracht werden, für die von Parteien Gebühren zu entrichten sind;
+- 12. Erstellen eines mehrjährigen Arbeitsplanes sowie – alle zwei Jahre – Veröffentlichung eines Tätigkeitsberichtes.
+(3) Die Leitung des Büros besteht aus:
+- 1. zwei von der Bundesministerin für Gesundheit ernannten Bediensteten des Bundesministeriums für Gesundheit sowie
+- 2. dem/der Geschäftsführer/-in der Agentur als administrativem Leiter/administrativer Leiterin.
+(4) Das Büro hat zur Erfüllung der in Abs. 2 angeführten Aufgaben eine ausreichende Anzahl fachlich befähigter Mitarbeiter und Mitarbeiterinnen einzusetzen sowie sich auch der der Agentur zu Gebote stehenden Mittel zu bedienen. Wenn es zweckmäßig und kostensparend ist, kann das Büro zur Erfüllung seiner Aufgaben auch externe von der Bundesministerin für Gesundheit hiefür benannte Sachverständige anderer Ministerien oder Behörden bzw. selbständig tätige Sachverständige mit einschlägiger Vorbildung heranziehen.
+(5) Für Tätigkeiten des Büros und der Agentur, die ausschließlich oder überwiegend in Erfüllung der in Abs. 2 angeführten Aufgaben erfolgen, können Entgelte verlangt werden, die entsprechend den erfahrungsgemäß im Durchschnitt hiebei erwachsenden Kosten vom Büro festzusetzen und von der Agentur einzuheben sind. Die veranschlagten Entgelte bedürfen der Zustimmung der Bundesministerin für Gesundheit und des Bundesministers für Finanzen. Die Zustimmung gilt als erteilt, sofern innerhalb einer Frist von einem Monat ab Einlangen im jeweiligen Bundesministerium kein schriftlicher Widerspruch durch zumindest einen der angeführten Bundesminister erfolgt. Die Entgelte sind auf der Internetseite des Bundesministeriums für Gesundheit einschließlich des Datums der Veröffentlichung allgemein zugänglich kundzumachen.
+(6) Mitarbeiter des Büros und des Bundesministeriums für Gesundheit sowie gemäß Abs. 4 namhaft gemachte Personen sind berechtigt, im Rahmen ihrer Tätigkeit Kontrollorgane der Landesbehörden bei ihren Kontrollen in für den Export in ein Drittland zugelassenen oder zuzulassenden Betrieben zu begleiten und deren Tätigkeiten zu auditieren.
+(7) Die Bundesministerin für Gesundheit kann Bestimmungen über die Voraussetzungen und Anforderungen an Personen, die als Sachverständige gemäß Abs. 4 tätig sein wollen, mittels Verordnung erlassen.
+(8) Zur Beratung und Sicherstellung der Funktionsfähigkeit des Büros sowie des Meinungsaustausches mit den involvierten Behörden, Bundesministerien, gesetzlichen Interessenvertretungen der Wirtschaftsbeteiligten und interessierten Wirtschaftsbeteiligten ist ein Beirat einzurichten. Den Vorsitz in diesem Beirat führt ein/eine von der Bundesministerin für Gesundheit ernannter Bediensteter/ernannte Bedienstete des Bundesministeriums für Gesundheit. Der Beirat hat in regelmäßigen Abständen, jedenfalls einmal pro Jahr, zu tagen. Das Büro hat für den Beirat eine Geschäftsordnung zu erstellen und diese auf der Internetseite des Bundesministeriums für Gesundheit einschließlich des Datums der Veröffentlichung allgemein zugänglich kundzumachen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40176704","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
+
+**Dritter Abschnitt**
 **Errichtung der Agentur**
 **Grundsätze der Agentur**
 § 7. (1) Es wird eine Gesellschaft mit beschränkter Haftung mit dem Firmenwortlaut „Österreichische Agentur für Gesundheit und Ernährungssicherheit GmbH“ errichtet. Die Agentur entsteht unter Ausschluss des § 2 Abs. 1 des Gesetzes vom 6. März 1906 über Gesellschaften mit beschränkter Haftung, RGBl. Nr. 58/1906, mit 1. Juni 2002. Auf diese Agentur sind die Bestimmungen des genannten Gesetzes anzuwenden, soweit in diesem Bundesgesetz nicht anderes bestimmt ist. Die Agentur ist unverzüglich von der Geschäftsführung zur Eintragung in das Firmenbuch anzumelden und vom Gericht in das Firmenbuch einzutragen. Soweit in diesem Bundesgesetz die in § 4 des Gesetzes vom 6. März 1906 über Gesellschaften mit beschränkter Haftung, RGBl. Nr. 58/1906, geforderten Angaben nicht enthalten sind, sind diese in die Erklärung über die Errichtung der Agentur aufzunehmen.
@@ -133,7 +162,7 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 (7) Die Agentur ist zu allen Geschäften und Maßnahmen berechtigt, die zur Erfüllung der Aufgaben notwendig oder nützlich erscheinen, so auch zur Gründung von Tochtergesellschaften und zum Erwerb von Beteiligungen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40154468","since":"2013-08-15","amended_by":"BGBl. I Nr. 189/2013"} -->
+<!-- {"label":"§ 8","id":"NOR40176696","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Aufgaben der Agentur**
 § 8. (1) Die Agentur hat die zur Erfüllung ihrer Aufgaben erforderliche Forschung zu betreiben und einschlägige wissenschaftliche Erkenntnisse zu vermitteln.
@@ -143,7 +172,7 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 - 3. Durchführung von mikrobiologisch-hygienischen, serologischen und physikalisch-chemischen Untersuchungen sowie Erhebung von Antibiotikaresistenzen und Immunitätsdaten;
 - 4. Qualitätssicherung, insbesondere durch die Erstellung von Qualitätskriterien für mikrobiologische Labors sowie durch die Führung von Referenzzentren zur technischen Qualitätssicherung im Rahmen der Anwendung von ionisierender Strahlung auf den Menschen zu medizinischen Zwecken;
 - 5. Verarbeitung von Badegewässerdaten;
-- 6. Untersuchungen und Begutachtungen von Proben nach dem LMSVG 2006 und der unmittelbar anzuwendenden lebensmittelrechtlichen Vorschriften der EU;
+- 6. Untersuchungen und Begutachtungen von Proben nach dem LMSVG und den unmittelbar anzuwendenden lebensmittelrechtlichen Vorschriften der EU;
 - 7. Mitwirkung, Untersuchung, Diagnose und Begutachtung im Rahmen der Tierseuchen- und Zoonosenbekämpfung und Überwachung der Tiergesundheit sowie im Rahmen der Schlachttier und Fleischuntersuchung, veterinärmedizinische Untersuchungen von Proben und Materialien tierischer Herkunft sowie die Herstellung und Prüfung von Sera, Impfstoffen gegen Tierkrankheiten, Bakterienpräparaten, Hämoderivaten, Arzneimitteln und von Desinfektionsmitteln, Lagerung und In-Verkehr-Bringen von Sera und Impfstoffen gegen Tierkrankheiten;
 - 8. Untersuchung und Begutachtung von Saat- oder Pflanzgut oder Sorten von Saat- oder Pflanzgut im Sinne des Saatgutgesetzes 1997, des Pflanzgutgesetzes 1997 sowie des Sortenschutzgesetzes 2001;
 - 9. Untersuchung und Begutachtung von Futtermitteln, Vormischungen und Zusatzstoffen im Sinne des Futtermittelgesetzes 1999;
@@ -158,7 +187,8 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 - 18. Erarbeitung und Umsetzung von Maßnahmen zur Erhaltung und Verbesserung der Bienengesundheit, des Bienenschutzes und der Produktion qualitativ hochwertiger Bienenprodukte;
 - 19. Ermittlung von Radioaktivität in Lebensmitteln gemäß Strahlenschutzgesetz;
 - 20. Radioaktivitätsuntersuchungen gemäß § 37 Abs. 1 Strahlenschutzgesetz soweit nicht von Z 19 erfasst;
-- 21. Mitwirkung bei der Erarbeitung und Umsetzung von Maßnahmen zur Erhaltung und Förderung der biologischen Vielfalt.
+- 21. Mitwirkung bei der Erarbeitung und Umsetzung von Maßnahmen zur Erhaltung und Förderung der biologischen Vielfalt,
+- 22. Mitwirkung bei den Aufgaben des Büros für veterinärbehördliche Zertifizierung.
 (2a) Die Agentur hat zur Erreichung der im Internationalen Vertrag über Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft, BGBl. III Nr. 98/2006, festgelegten Ziele folgende Aufgaben zu erfüllen, soweit nicht nachgeordnete Dienststellen des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft dafür zuständig sind:
 - 1. Exploration, Sammlung, Charakterisierung, Evaluierung, Dokumentation, Erhaltung und Bereitstellung von pflanzengenetischen Ressourcen für Ernährung und Landwirtschaft sowie Verwaltung in öffentlich zugänglichen Gendatenbanken und Koordination der Dokumentation pflanzengenetischer Ressourcen für Ernährung und Landwirtschaft;
 - 2. Informationsaustausch, Mitwirkung an der nationalen und internationalen Zusammenarbeit und an der Forschung sowie Mitarbeit an einem Globalen Informationssystem.
@@ -171,23 +201,23 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 - 6. die Weitergabe von Kenntnissen, insbesondere im Rahmen von Ausbildungsprogrammen, Kursen, Seminaren, sonstigen eigenen und fremden Veranstaltungen und der Beratung;
 - 7. die Vorhaltung von Laborkapazitäten für Krisen und Notstandsfälle;
 - 8. die fachliche Zusammenarbeit in nationalen und internationalen Organisationen.
-(4) Die Agentur hat dem Bundesamt für Ernährungssicherheit und dem Bundesamt für Sicherheit im Gesundheitswesen sämtliche erforderliche Mittel zur Wahrnehmung der Aufgaben gemäß §§ 6 und 6a zur Verfügung zu stellen.
+(4) Die Agentur hat dem Bundesamt für Ernährungssicherheit, dem Bundesamt für Sicherheit im Gesundheitswesen und dem Büro für veterinärbehördliche Gesundheitszertifizierung sämtliche erforderliche Mittel zur Wahrnehmung der Aufgaben gemäß §§ 6, und 6a und 6b zur Verfügung zu stellen.
 (5) Die Tätigkeiten der Agentur auf Grund dieses Bundesgesetzes oder des Suchtmittelgesetzes unterliegen nicht den Bestimmungen der Gewerbeordnung 1994, BGBl. Nr. 194.
 (6) Die Agentur hat im Rahmen der ihr übertragenen Aufgaben über Aufforderung des Bundesministers für Gesundheit und Frauen oder des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft die folgenden Tätigkeiten zu erbringen:
 - 1. fachliche Stellungnahmen zu Entwürfen von Richtlinien, Verordnungen, Beschlüssen, Empfehlungen oder Mitteilungen der Organe der Europäischen Union und anderer internationaler Organisationen, unbeschadet gleicher Rechte anderer Stellen;
 - 2. Vertretung der fachlichen Stellungnahmen im Rahmen der österreichischen Position in den Einrichtungen der Europäischen Union und in anderen internationalen Organisationen;
 - 3. fachliche Stellungnahmen zu innerstaatlichen Gesetzes- und Verordnungsentwürfen;
 - 4. Vertretung der fachlichen Stellungnahmen auf innerstaatlicher Ebene.
-(7) Die Agentur kann, soweit es im Allgemeininteresse gelegen ist und es die Erfüllung der Aufgaben gemäß §§ 6 und 6a und gemäß Abs. 1 bis 6 zulässt, gegenüber Dritten gegen ein zumindest kostendeckendes Entgelt einschlägige Leistungen erbringen. Im Bereich des Abs. 2 Z 13 dürfen Leistungen für Dritte durch den Bereich nach § 8 Abs. 2 Z 13 bis 16 nicht erbracht werden.
+(7) Die Agentur kann, soweit es im Allgemeininteresse gelegen ist und es die Erfüllung der Aufgaben gemäß §§ 6 und 6a und gemäß Abs. 1 bis 6 zulässt, gegenüber Dritten gegen ein zumindest den marktüblichen Preisen entsprechendes Entgelt einschlägige Leistungen erbringen. Im Bereich des Abs. 2 Z 13 dürfen Leistungen für Dritte durch den Bereich nach § 8 Abs. 2 Z 13 bis 16 nicht erbracht werden.
 (8) Wenn es zur Erreichung der in § 1 angeführten Ziele oder der in Abs. 1 bis 6 genannten Aufgaben erforderlich und im Sinne einer sparsamen und zweckmäßigen Verwaltungsführung gelegen ist, kann der Bundesminister für Gesundheit und Frauen der Agentur durch Verordnung weitere Aufgaben übertragen.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40106209","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 8a","id":"NOR40176697","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Arbeitsprogramm zur Aufgabenwahrnehmung**
 § 8a. (1) Die Agentur hat dem Bundesminister für Gesundheit und dem Bundesminister für Land- und Forstwirtschaft, Umwelt- und Wasserwirtschaft jährlich ein Arbeitsprogramm zur Aufgabenwahrnehmung vorzulegen. Das Arbeitsprogramm hat sich auf die nach § 12 zur Verfügung gestellten Mittel zu beziehen und ist vom Bundesminister für Gesundheit und vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft fristgerecht jedes Jahr nach Vorschlag der Agentur festzulegen und der Geschäftsführung zur Budgeterstellung zu übermitteln. Die inhaltliche Abstimmung des Arbeitsprogramms inklusive etwaiger Themenschwerpunkte im Arbeitsprogramm ist mit den Eigentümerministerien zeitgerecht vorzunehmen. Arbeitsprogramm und Budgeterstellung müssen die strategische Grundausrichtung der Agentur umfassen.
 (2) Der Bundesminister für Gesundheit und Frauen kann durch Verordnung, auf Vorschlag der Agentur den sachlichen und örtlichen Wirkungsbereich der Standorte zur Erfüllung der Aufgaben gemäß § 8 Abs. 2 Z 6 und 7 unter Bedachtnahme auf die Grundsätze der Zweckmäßigkeit, Wirtschaftlichkeit und Sparsamkeit festlegen.
-(3) Der Bundesminister für Gesundheit und Frauen hat die Höhe der zu entrichtenden Entgelte für die durch Verwaltungsvorschriften vorgeschriebene Inanspruchnahme der Tätigkeiten gemäß § 8 Abs. 2 Z 6 und 7 auf Vorschlag der Agentur, der den Grundsatz der Vollkostendeckung berücksichtigt, in Form von Tarifen im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen. Die Tarife sind von der Agentur im Internet auf der Home-Page der Agentur einschließlich des Datums der Veröffentlichung zu veröffentlichen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 144/2015)
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40106210","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
@@ -204,12 +234,12 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 (6) Die Agentur ist verpflichtet, Befunde, die im Hinblick auf Rechtsvorschriften zur Bekämpfung übertragbarer Krankheiten relevant sind, sowie alle sonstigen damit zusammehängenden Informationen den zuständigen Behörden umgehend zu übermitteln.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40103172","since":"2008-12-20","amended_by":"BGBl. I Nr. 143/2008"} -->
+<!-- {"label":"§ 10","id":"NOR40176698","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Organe der Agentur**
 § 10. (1) Die Geschäftsführung der Agentur besteht aus bis zu drei Mitgliedern, die unter Anwendung der Bestimmungen des Stellenbesetzungsgesetzes, BGBl. I Nr. 26/1998, zu bestellen sind. Die Funktionsperiode beträgt fünf Jahre. Geht ein Bundesbeamter als Geschäftsführer ein Dienstverhältnis mit der Agentur ein, so ist dieser Bundesbeamte für die Dauer dieses Dienstverhältnisses gegen Entfall der Bezüge beurlaubt. Die Geschäftsführung hat bis Mai 2003 ein Unternehmenskonzept vorzulegen, das der Genehmigung des Bundesministers für Gesundheit und Frauen und des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft bedarf. Das Unternehmenskonzept hat insbesondere die von der Agentur angestrebten Strategien und die angestrebte Organisation sowie die Pläne für den Personal- und Sachmitteleinsatz, für die Investitionsvorhaben und die Finanzierung zu enthalten.
 (2) In Bezug auf Angelegenheiten
-- 1. gemäß § 6a Abs. 1 sowie § 8 Abs. 2 Z 1 bis 7 und Z 13 bis 17, einschließlich der diesbezüglich gemäß § 8 Abs. 3, 6 und 7 wahrzunehmenden Aufgaben, oder
+- 1. gemäß § 6a Abs. 1, § 6b Abs. 2 sowie § 8 Abs. 2 Z 1 bis 7 und Z 13 bis 17, einschließlich der diesbezüglich gemäß § 8 Abs. 3, 6 und 7 wahrzunehmenden Aufgaben, oder
 - 2. gemäß § 6 Abs. 1 sowie § 8 Abs. 2 Z 8 bis 12, einschließlich der diesbezüglich gemäß § 8 Abs. 3, 6 und 7 wahrzunehmenden Aufgaben,
 sind im Falle der Z 1 dem Bundesminister für Gesundheit und Frauen, im Falle der Z 2 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft alle zur Erfüllung seiner Aufgaben erforderlichen Auskünfte zu erteilen und auf entsprechende Aufforderung alle entsprechenden Unterlagen zu übermitteln. Im Falle des ersten Satzes Z 1 kann der Bundesminister für Gesundheit und Frauen der Geschäftsführung, insbesondere in Erfüllung seines Aufsichtsrechtes, allgemeine Weisungen oder Weisungen im Einzelfall erteilen. Im Falle des ersten Satzes Z 2 kann der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft der Geschäftsführung, insbesondere in Erfüllung seines Aufsichtsrechtes, allgemeine Weisungen oder Weisungen im Einzelfall erteilen. Diese Weisungen sind schriftlich zu erteilen und zu begründen.
 (2a) Die Bundesministerin für Gesundheit, Familie und Jugend kann der Agentur oder einer Tochtergesellschaft gemäß § 6a Abs. 1 des Suchtmittelgesetzes hinsichtlich ihrer Aufgaben gemäß § 8 Abs. 2 Z 17 zum Zweck der sicheren Gebarung mit den Cannabispflanzen und dem daraus gewonnenen Cannabis sowie zur Verhinderung deren Missbrauchs Auflagen erteilen oder den Anbau von Cannabispflanzen untersagen und die Vernichtung des Bestandes an Cannabispflanzen oder Cannabis anordnen, wenn
@@ -240,10 +270,10 @@ Die Mitglieder des Aufsichtsrates sind gegenüber dem jeweils bestellenden Bunde
 (8) Zur Beratung der Agentur, des Bundesministers für Gesundheit und Frauen sowie des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft in fachübergreifenden Angelegenheiten kann eine Konferenz der wissenschaftlichen Beiräte für Gesundheit und Ernährungssicherheit einberufen werden, in die jeder Beirat zwei Mitglieder entsendet.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40153068","since":"2013-08-03","amended_by":"BGBl. I Nr. 162/2013"} -->
+<!-- {"label":"§ 12","id":"NOR40176699","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Bundesmittel**
-§ 12. (1) Der Bund hat der Agentur für Aufwendungen, die ihr im Zusammenhang mit der Erfüllung der in den §§ 6 und 8 Abs. 1, Abs. 2 Z 1 bis 12 einschließlich der diesbezüglich gemäß § 8 Abs. 3, 6 und 7 wahrzunehmenden Aufgaben entstehen, für das Jahr 2006 eine Basiszuwendung in der Höhe von 55,2313 Millionen Euro und ab dem Jahr 2007 eine Basiszuwendung in der Höhe von 54,5046 Millionen Euro jährlich zu leisten.
+§ 12. (1) Der Bund hat der Agentur für Aufwendungen, die ihr im Zusammenhang mit der Erfüllung der in den §§ 6, 6b Abs. 2 und 8 Abs. 1, Abs. 2 Z 1 bis 12 einschließlich der diesbezüglich gemäß § 8 Abs. 3, 6 und 7 wahrzunehmenden Aufgaben entstehen, für das Jahr 2006 eine Basiszuwendung in der Höhe von 55,2313 Millionen Euro und ab dem Jahr 2007 eine Basiszuwendung in der Höhe von 54,5046 Millionen Euro jährlich zu leisten.
 (1a) Die in Abs. 1 genannte Basiszuwendung wird für das Jahr 2012 um 15,8 Millionen Euro und ab dem Jahre 2013 um jeweils 19,8 Millionen Euro erhöht.
 (2) Der Bund hat der Agentur jeweils ein Zwölftel der Basiszuwendung zum ersten Tag jeden Monats im Voraus zu überweisen.
 (3) Die in den Abs. 1, 2 und 8 genannten Beträge sind bis zum Ablauf des 31. Dezember 2006 jeweils zur Hälfte vom Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und vom Bundesministerium für Gesundheit und Frauen zu tragen. Ab 1. Jänner 2007 sind diese Beträge zu 40 vH Teilen vom Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und zu 60 vH Teilen vom Bundesministerium für Gesundheit und Frauen zu tragen. Die Erhöhung der Basiszuwendung gemäß Abs. 1a dient auch für Aufwände aus den Aufgaben nach den §§ 6a und 8 Abs. 2 Z 13 bis 16 und den diesbezüglichen Aufgaben aus § 8 Abs. 3, 6 und 7 und ist ausschließlich vom Bundesministerium für Gesundheit zu tragen, wobei das erste Zwölftel dieser Erhöhung im Jahr 2012 – abweichend von Abs. 2 – erst am 1. Februar 2012 zu überweisen ist.
@@ -254,20 +284,32 @@ Die Mitglieder des Aufsichtsrates sind gegenüber dem jeweils bestellenden Bunde
 (8) In regelmäßigen Abständen ist die wirtschaftliche Entwicklung der Agentur anhand geeigneter von der Agentur vorzulegender Unterlagen zu überprüfen. Entsprechend dem Ergebnis der Bewertung der wirtschaftlichen Entwicklung, die durch den Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Gesundheit und dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft vorzunehmen ist, hat erforderlichenfalls eine Kürzung oder Erhöhung der Basiszuwendung zu erfolgen.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40148156","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
+<!-- {"label":"§ 12a","id":"NOR40176700","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Weitere Mittel der Agentur**
-§ 12a. (1) Zweckgebunden zur anteiligen Bedeckung der Aufgaben der Medizinproduktevigilanz und Marktüberwachung des Medizinproduktemarktes wird von Personen, die gegen Entgelt Medizinprodukte an Letztverbraucher abgeben (Abgabepflichtige), für jedes im Inland in Verkehr gebrachte Medizinprodukt eine ausschließliche Bundesabgabe eingehoben. Die Abgabe wird erstmals für das Jahr 2011 eingehoben. Die Abgabe ist selbst zu berechnen und zu entrichten. Das Bundesamt für Sicherheit im Gesundheitswesen ist für die Einhebung dieser Abgabe erste und letzte Instanz.
+§ 12a. (1) Zweckgebunden zur anteiligen Bedeckung der Aufgaben der Medizinproduktevigilanz und Marktüberwachung des Medizinproduktemarktes wird von Personen, die gegen Entgelt Medizinprodukte an Letztverbraucher abgeben (Abgabepflichtige), für jedes im Inland in Verkehr gebrachte Medizinprodukt eine ausschließliche Bundesabgabe eingehoben. Die Abgabe wird erstmals für das Jahr 2011 eingehoben. Die Abgabe ist selbst zu berechnen und zu entrichten.
 (1a) Abs. 1 hinsichtlich der Entrichtung der Abgabe durch Selbstberechnung findet keine Anwendung, sofern die jeweilige gesetzliche Interessenvertretung der Abgabepflichtigen auf Grund einer Vereinbarung mit dem Bundesamt für Sicherheit im Gesundheitswesen die Abgabe für ihre Mitglieder in Form einer Jahrespauschale entrichtet. Die Höhe der Jahrespauschale hat sich dabei an den im Wege der Selbstberechnung voraussichtlich zu erzielenden Einnahmen zu orientieren.
 (2) Das Bundesamt für Sicherheit im Gesundheitswesen hat mit Verordnung die Höhe der Abgabe in einem solchen Ausmaß festzusetzen, wie diese zur Sicherstellung einer umfassenden Medizinproduktevigilanz und Marktüberwachung des Medizinproduktemarktes unter Berücksichtigung der rechtlichen Vorgaben sowie unter Beachtung der Grundsätze von Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit notwendig ist. In dieser Verordnung sind Vorschriften über die näheren Modalitäten der Abgabe, die zur Abgabe Verpflichteten, Details des Verfahrens zu ihrer Einhebung, sowie den Zeitpunkt ihrer Entrichtung zu treffen. Sofern der damit einhergehende Verwaltungsaufwand im Verhältnis zur Höhe der Abgabe nicht vertretbar erscheint, kann diese auch in Form einer Jahrespauschale festgesetzt werden.
 (3) Das Bundesministerium für Wirtschaft, Familie und Jugend und das Bundesministerium für Finanzen haben dem Bundesamt für Sicherheit im Gesundheitswesen auf Anfrage alle relevanten Daten, die zur Vollziehung dieser Bestimmung und der Verordnung nach Abs. 2 notwendig sind, auf Anfrage zu übermitteln.
 (4) Dem Bundesamt für Sicherheit im Gesundheitswesen sind auf Aufforderung alle Unterlagen zu übermitteln, die nach Ansicht des Bundesamtes zur Kontrolle der Einhaltung dieser Bestimmung erforderlich sind. Organe des Bundesamtes für Sicherheit im Gesundheitswesen und die von diesem beauftragten Sachverständigen sind berechtigt, alle Räumlichkeiten zu betreten und Einsicht in alle Unterlagen zu nehmen und davon Kopien anzufertigen, wie dies zur Kontrolle und Ermittlung der Abgaben erforderlich ist. Die Kontrollen sind, außer bei Gefahr im Verzug, während der Betriebszeiten durchzuführen. Zur Durchführung der Amtshandlungen sind ein geeigneter Raum sowie die notwendigen Hilfsmittel unentgeltlich beizustellen.
-(5) Erscheint die Selbstberechnung der Abgabenschuld nicht schlüssig, oder wurde diese unterlassen, so hat das Bundesamt für Sicherheit im Gesundheitswesen ein Ermittlungsverfahren gemäß dem Allgemeinen Verwaltungsverfahrensgesetz 1991 – AVG, durchzuführen und die Abgabe mit Bescheid vorzuschreiben. In diesem Verfahren zur Festsetzung der Abgabenschuld ist das Bundesamt für Sicherheit im Gesundheitswesen Behörde erster und letzter Instanz.
-(6) Erfolgt die Selbstberechnung und Mitteilung der Abgabenschuld nicht innerhalb der Fristen der gemäß Abs. 2 erlassenen Verordnung, so hat das Bundesamt für Sicherheit im Gesundheitswesen einen Zuschlag von 2%, sofern erforderlich, nach der nach Abs. 5 festzusetzenden Abgabe, mit Bescheid vorzuschreiben. Gleiches gilt für Abgaben, die auf Grund unrichtiger Angaben in der Abgabenerklärung nicht entrichtet wurden ab dem Zeitpunkt, zu dem sie bei richtiger Erklärung hätten entrichtet werden müssen.
-(7) Der Abgabepflichtige hat innerhalb von vier Wochen ab Zustellung des Bescheides die vorgeschriebene Abgabe und den Zuschlag zu entrichten.
-(8) Erfolgt die Einzahlung nicht fristgerecht, so ist ein Säumniszuschlag von 2% des nicht zeitgerecht entrichteten Abgabebetrages für den damit in Zusammenhang stehenden Verwaltungsaufwand zu entrichten. Rückständige Gebühren sind im Verwaltungsweg einzubringen. Das Bundesamt ist zur Ausstellung von Rückstandsausweisen berechtigt.
-(9) Auf Grund eines mit der Bestätigung des Bundesamtes, dass er einem die Vollstreckbarkeit hemmenden Rechtszug nicht unterliegt, versehenen Rückstandsausweises kann das Bundesamt die Eintreibung unmittelbar beim zuständigen Gericht beantragen.
-(10) Für die Einbringung von rückständigen Beiträgen hat die Agentur überdies einen pauschalen Bearbeitungsbetrag in der Höhe von 25 Euro einzuheben. Für dessen Vorschreibung und Einhebung finden Abs. 1 bis 9 Anwendung.
+(5) Wurde die Selbstberechnung der Abgabenschuld unterlassen oder erscheint die Selbstberechnung der Abgabenschuld nicht schlüssig und wird die Selbstberechnung nach Aufforderung durch das Bundesamt für Sicherheit im Gesundheitswesen nicht nachgeholt bzw. schlüssig abgeändert, ist eine Pauschalabgabe in der Höhe gemäß lit. d. der Anlage der Verordnung des Bundesamtes für Sicherheit im Gesundheitswesen im Sinne des Abs. 2 bescheidmäßig vorzuschreiben.
+(6) Der Abgabepflichtige hat innerhalb von vier Wochen ab Zustellung des Bescheides die vorgeschriebene Abgabe und den Zuschlag zu entrichten.
+(7) Erfolgt die Einzahlung nicht fristgerecht, so ist ein Säumniszuschlag von 2% des nicht zeitgerecht entrichteten Abgabebetrages für den damit in Zusammenhang stehenden Verwaltungsaufwand zu entrichten. Rückständige Gebühren sind im Verwaltungsweg einzubringen. Das Bundesamt ist zur Ausstellung von Rückstandsausweisen berechtigt.
+(8) Auf Grund eines mit der Bestätigung des Bundesamtes, dass er einem die Vollstreckbarkeit hemmenden Rechtszug nicht unterliegt, versehenen Rückstandsausweises kann das Bundesamt die Eintreibung unmittelbar beim zuständigen Gericht beantragen.
+(9) Für die Einbringung von rückständigen Beiträgen hat die Agentur überdies einen pauschalen Bearbeitungsbetrag in der Höhe von 25 Euro einzuheben. Für dessen Vorschreibung und Einhebung finden Abs. 1 bis 9 Anwendung.
+
+## § 12b
+<!-- {"label":"§ 12b","id":"NOR40176703","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
+
+§ 12b. (1) Zweckgebunden zur anteiligen Finanzierung der Aufgaben der Agentur nach § 6a Abs. 5 und § 8 Abs. 2 Z 13 und 15 haben die öffentlichen Apotheken für die Abgabe von Arzneimitteln für die Jahre 2016 bis 2018 eine jährliche Abgabe von jeweils 3,5 Millionen Euro zu entrichten.
+(2) Die Österreichische Apothekerkammer hat von den abgabepflichtigen Konzessionsinhabern bzw. Fortbetriebsberechtigten gemäß § 15 des Apothekengesetzes, im Fall der Verpachtung von den Pächtern, sowie für juristische Personen, die gemäß § 61 des Apothekengesetzes die Berechtigung zum Betrieb einer öffentlichen Apotheke besitzen, im Wege eines Zuschlags zur Kammerumlage den auf die Abgabepflichtigen entfallenden Betrag einzuheben. Die Abgabe ist von der Österreichischen Apothekerkammer auf der Grundlage des Umsatzes der öffentlichen Apotheke des Abgabepflichtigen im jeweils vorangegangenen Jahr in Relation zum gesamten Umsatz aller öffentlichen Apotheken zu ermitteln und dem Abgabepflichtigen mit dem Umlagenbescheid vorzuschreiben.
+(3) Die Österreichische Apothekerkammer ist verpflichtet, die Daten so aufbereitet bereit zu halten, dass die Höhe der Abgabe im Wege einer aufsichtsbehördlichen Einschau jederzeit nachvollzogen werden kann. Die Abgabepflichtigen sind verpflichtet, der Österreichischen Apothekerkammer die für die Bemessung der Abgabe erforderlichen Daten bekannt zu geben und die notwendigen Auskünfte zu erteilen sowie die erforderlichen Unterlagen zur Verfügung zu stellen.
+(4) Diese Abgabe ist eine ausschließliche Bundesabgabe und durch die Österreichische Apothekerkammer bis längstens 30. September eines jeden Jahres an die Agentur unter gleichzeitiger Verständigung des Bundesamtes für Sicherheit im Gesundheitswesen abzuführen.
+(5) Kommt die Österreichische Apothekerkammer der Verpflichtung gemäß Abs. 3 nicht, nicht fristgerecht oder nicht in vollständiger Höhe nach, ist das Bundesamt für Sicherheit im Gesundheitswesen berechtigt, den sich aus den Berechungsunterlagen ergebenden Abgabenbetrag bescheidmäßig vorzuschreiben und im Verwaltungsweg einzubringen.
+(6) Das Bundesamt für Sicherheit im Gesundheitswesen hat zur Eintreibung nicht rechtzeitig entrichteter Abgaben einen an die Österreichische Apothekerkammer gerichteten Rückstandsausweis auszufertigen. Dieser Ausweis hat den rückständigen Betrag samt Nebengebühren, den Zeitraum, auf den die rückständigen Abgaben entfallen, allenfalls vorgeschriebene Verzugszinsen, Abgabenzuschläge und sonstige Nebengebühren sowie den Vermerk zu enthalten, dass der Rückstandsausweis einem die Vollstreckbarkeit hemmenden Rechtszug nicht unterliegt. Der Rückstandsausweis ist Exekutionstitel im Sinne des § 1 der Exekutionsordnung.
+(7) Vor Ausstellung eines Rückstandsausweises ist der rückständige Betrag einzumahnen. Die Mahnung wird durch Zustellung eines Mahnschreibens (Postauftrages) vollzogen, in dem die Österreichische Apothekerkammer unter Hinweis auf die eingetretene Vollstreckbarkeit aufgefordert wird, den Abgabenrückstand binnen zwei Wochen, von der Zustellung an gerechnet, zu bezahlen. Ein Nachweis der Zustellung des Mahnschreibens ist nicht erforderlich; bei Postversand wird die Zustellung des Mahnschreibens am dritten Tag nach der Aufgabe zur Post vermutet.
+(8) Als Nebengebühren kann das Bundesamt für Sicherheit im Gesundheitswesen in den Rückstandsausweis einen pauschalierten Kostenersatz für die durch die Einleitung und Durchführung der zwangsweisen Eintreibung bedingten Verwaltungsauslagen mit Ausnahme der im Verwaltungsweg oder im gerichtlichen Weg zuzusprechenden Kosten aufnehmen; der Anspruch auf die im Verwaltungsweg oder im gerichtlichen Weg zuzusprechenden Kosten wird hiedurch nicht berührt. Der pauschalierte Kostenersatz beträgt ein Halbes vom Hundert des einzutreibenden Betrages, mindestens jedoch 1,45 €. Der Ersatz kann für dieselbe Schuldigkeit nur einmal vorgeschrieben werden. Allfällige Anwaltskosten des Verfahrens zur Eintreibung der Abgabe dürfen nur insoweit beansprucht werden, als sie im Verfahren über Rechtsmittel auflaufen.
+(9) Hinsichtlich der Verjährung der Abgaben ist § 238 der Bundesabgabenordnung anzuwenden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40106212","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
@@ -368,7 +410,7 @@ können binnen eines Jahres nach Erlassung einer Verordnung gemäß § 19 Abs. 2
 (10) Die Bestimmungen des ArbIG finden auf die Arbeitsstätten der Agentur, die im Zusammenhang mit dem Bereich nach § 8 Abs. 2 Z 13 bis 15 stehen, erst ab 1. Jänner 2007 Anwendung.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40175749","since":"2015-11-07","amended_by":"BGBl. I Nr. 130/2015"} -->
+<!-- {"label":"§ 19","id":"NOR40176701","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Schlussbestimmungen**
 § 19. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
@@ -387,7 +429,7 @@ können binnen eines Jahres nach Erlassung einer Verordnung gemäß § 19 Abs. 2
 (12) Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung bei der Bezeichnung bestimmter natürlicher Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 (13) Die Agentur stellt eine gemeinnützige Körperschaft zur Gesundheitspflege im Sinne des § 8 Z 2 des Kommunalsteuergesetzes 1993 dar.
 (14) Die Bestimmungen des Bundesbediensteten-Sozialplangesetzes, BGBl. I Nr. 6/2001, finden auf die Vertragsbediensteten gemäß § 13 Abs. 7 bis 9 sinngemäß Anwendung.
-(15) Einnahmen aus Tätigkeiten gemäß den §§ 6, 6a und 8, wie insbesondere Gebühreneinnahmen, sind Einnahmen der Agentur. Die Agentur hat die Bücher in Bezug auf die Aufgaben gemäß § 8 Abs. 7, in Bezug auf die Aufgaben gemäß §§ 6a und 8 Abs. 2 Z 13 bis 16 sowie in Bezug auf die Aufgabe nach § 8 Abs. 2 Z 17 jeweils in einem gesonderten Rechnungskreis und kostenrechnungsmäßig gesondert zu führen. Außerdem sind im Jahresabschluss der Agentur diese Aufgabenbereiche jeweils in einem gesonderten Abschnitt auszuweisen. Die Geschäftsführung der Agentur hat sicherzustellen, dass Einnahmen nach § 6a ausschließlich zur Finanzierung der in den §§ 6a und 8 Abs. 2 Z 13 bis 16 genannten Aufgaben verwendet werden.
+(15) Einnahmen aus Tätigkeiten gemäß den §§ 6, 6a, 6b und 8, wie insbesondere Gebühreneinnahmen, sind Einnahmen der Agentur. Die Agentur hat die Bücher in Bezug auf die Aufgaben gemäß § 8 Abs. 7, in Bezug auf die Aufgaben gemäß §§ 6a, 6b Abs. 2 und 8 Abs. 2 Z 13 bis 16 sowie in Bezug auf die Aufgabe nach § 8 Abs. 2 Z 17 jeweils in einem gesonderten Rechnungskreis und kostenrechnungsmäßig gesondert zu führen. Außerdem sind im Jahresabschluss der Agentur diese Aufgabenbereiche jeweils in einem gesonderten Abschnitt auszuweisen. Die Geschäftsführung der Agentur hat sicherzustellen, dass Einnahmen nach § 6a ausschließlich zur Finanzierung der in den §§ 6a und 8 Abs. 2 Z 13 bis 16 genannten Aufgaben sowie Einnahmen nach § 6b ausschließlich zur Finanzierung der in den § 6b genannten Aufgaben verwendet werden.
 (16) Die Agentur hat sicherzustellen, dass die Entlohnung ihrer Dienstnehmer nicht von der Anzahl oder dem Ergebnis von oder von den Einnahmen aus Untersuchungen für Privatpersonen gemäß § 45 Lebensmittelgesetz 1975 (Anm.: ab 21.1.2006: Lebensmittelsicherheits- und Verbraucherschutzgesetz – LMSVG, BGBl. I Nr. 13/2006) oder aus vergleichbarer Untersuchungstätigkeit im Veterinärbereich (§ 8 Abs. 2 Z 7) abhängt.
 (17) Die Untersuchung und Begutachtung von Proben, die nach den aufgrund des Pflanzenschutzgrundsatzgesetzes, BGBl. I Nr. 140/1999, erlassenen Pflanzenschutzgesetzen der Länder in amtlicher Probenahme gezogen und an die Agentur zur Untersuchung und Begutachtung übermittelt werden, gilt als amtliche Feststellung im Sinne des Artikels 2 Abs. 1 lit. i der Richtlinie 2000/29/EG über Maßnahmen zum Schutz der Gemeinschaft gegen die Einschleppung und Ausbreitung von Schadorganismen der Pflanzen und Pflanzenerzeugnisse (ABl. Nr. L 169 vom 10. Juli 2000, S 1).
 (18) Die Überschrift vor § 3, § 3a samt Überschrift, die Überschriften vor § 4 und § 5, die Überschrift des Zweiten Hauptstückes, die Überschrift vor § 6, § 6a samt Überschrift, § 8 Abs. 2 Z 1 bis 3 und Z 13 bis 15, Abs. 3 Z 2, Abs. 4 und Abs. 7, § 9 Abs. 3, 5 und 6, § 10 Abs. 2 Z 1, § 11 Abs. 5a, § 12 Abs. 1 Einleitungssatz, Abs. 3a, Abs. 7 und Abs. 8, § 13 Abs. 1a, 2a, 7a, 8a, 13 und 14, § 14 Abs. 1 zweiter Satz, Abs. 3 und Abs. 4, § 17 Abs. 1 zweiter Satz und Abs. 2, § 18 Abs. 1a und Abs. 5a, § 19 Abs. 15, 18, 19 und 20 sowie § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2005 treten mit 1. Jänner 2006 in Kraft.
@@ -400,6 +442,7 @@ können binnen eines Jahres nach Erlassung einer Verordnung gemäß § 19 Abs. 2
 (25) § 12 Abs. 1a und Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2011 tritt mit 1. Jänner 2012 in Kraft.
 (26) § 6a Abs. 2, 3 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 treten mit 1. Jänner 2014 in Kraft.
 (26) Die Methoden für Saatgut und Sorten gemäß § 5 Saatgutgesetz 1997 sind Verordnungen des Bundesamtes für Ernährungssicherheit. Diese sind gemäß § 6 Abs. 7 in den Amtlichen Nachrichten des Bundesamtes für Ernährungssicherheit kundzumachen. Die Bestimmung des § 19 Abs. 26 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2013 tritt mit 1. Juli 2013 in Kraft.
+(27) Abweichend von § 12 Abs. 1a beträgt die Erhöhung der Basiszuwendung für die Jahre 2016 bis 2019 17,175 Millionen Euro.
 (27) § 8 Abs. 2 Z 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2015 tritt mit 1. Jänner 2016 in Kraft.
 
 ## § 20
