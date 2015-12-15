@@ -999,7 +999,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40174018","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40176619","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1152,6 +1152,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (148) § 1 Abs. 1, § 6 Abs. 1 Z 6a, § 23 Abs. 3, § 25 Abs. 1, § 27 Abs. 3 und 8, § 27a, § 47 Abs. 2, § 49 Abs. 1, § 51 Abs. 2 und 3, § 55 Abs. 2, § 70 Abs. 2, § 78 und § 84 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2015 treten mit 1. Jänner 2016 in Kraft.
 (149) § 15 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 tritt mit 1. Jänner 2016 in Kraft.
 (150) § 1 Abs. 1 lit. b in der Fassung des Steuerreformgesetzes 2015/2016, BGBl. I Nr. 118/2015, tritt mit 1. Jänner 2016 in Kraft und gilt für Lehrlinge auf Grund von Lehrverträgen, deren Laufzeit nach Ablauf des 31. Dezember 2015 begonnen hat.
+(151) § 1 Abs. 2 lit. f und g sowie § 15 Abs. 1 Z 12 und 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2015 treten mit 1. Jänner 2016 in Kraft.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR40150342","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
