@@ -423,10 +423,13 @@ sein.
 § 45. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40154361","since":"2013-08-03","amended_by":"BGBl. I Nr. 163/2013"} -->
+<!-- {"label":"§ 46","id":"NOR40176581","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 § 46. (1) Dieses Bundesgesetz tritt mit 1. Juni 2012 in Kraft.
 (2) § 9 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2013 tritt mit 1. Oktober 2013 in Kraft; der Ausdruck „Rettungswesen,“ in § 9 Abs. 1 tritt mit Ablauf des 31. Dezember 2017 außer Kraft.
+(3) Das Inhaltsverzeichnis, § 1 Abs. 2 Z 2, § 2 Abs. 2 letzter Satz, § 25, § 26, § 27 Z 3 bis 8, § 27a samt Überschrift und Abschnitt 4a in der Fassung des Budgetbegleitgesetzes 2016,BGBl. I Nr. 144/2015, treten mit 1. Jänner 2016 in Kraft.
+(4) Bis zur Gründung eines Vereines gemäß § 27a gilt der aufgrund von § 12b Abs. 8 ZDG 1986 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2013 gegründete Verein als Verein nach § 27a.
+(5) Die am 31. Dezember 2015 gemäß § 12b Abs. 4 und 5 ZDG 1986 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2013 anerkannten Träger gelten bis zum 31. Dezember 2018 als Träger nach Abschnitt 4.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40137478","since":"2012-06-01"} -->
