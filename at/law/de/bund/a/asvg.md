@@ -10646,6 +10646,17 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 § 692. (1) Die §§ 11 Abs. 7, 23 Abs. 7, 31 Abs. 5 Z 12, 32a samt Überschrift, 32b samt Überschrift, 33 Abs. 1b, 35a samt Überschrift, 41 Abs. 4, 42 Abs. 1a, 42b samt Überschrift, 43 Abs. 4, 67a Abs. 6 und 6a, 111 Abs. 1, 111a, 148 Z 6, 149 Abs. 2, 338 Abs. 5 und 342 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2015 sowie die Überschrift zum 6. Unterabschnitt des Abschnittes III des Ersten Teiles und die Anlage 14 treten mit 1. Jänner 2016 in Kraft.
 (2) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu den §§ 148 Z 6 und 149 Abs. 2 innerhalb von sechs Monaten zu erlassen.
 
+## § 693
+<!-- {"label":"§ 693","id":"NOR40176647","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
+
+**Schlussbestimmungen zu Art. 10 des Bundesgesetzes BGBl. I Nr. 144/2015**
+§ 693. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2015 in Kraft:
+- 1. mit 1. Jänner 2016 die §§ 3 Abs. 2 lit. e, 8 Abs. 1 Z 2 lit. e sowie Z 4 und 4a, 10 Abs. 5c und 6b Z 5, 12 Abs. 4c und 5b, 17 Abs. 5 lit. e, 30 Abs. 3, 31 Abs. 14 bis 16, 35 Abs. 2, 36 Abs. 1 Z 15, 44 Abs. 1 Z 16 und 19a, 52 Abs. 2 und 2a, 122 Abs. 2 Z 2 lit. a, 132b Abs. 6, 138 Abs. 2 lit. e und 143 Abs. 1 Z 5;
+- 2. rückwirkend mit 1. November 2015 § 31d Abs. 3 und 4.
+(2) Die §§ 36 Abs. 1 Z 9, 74a Abs. 2 und 132a Abs. 4 treten mit Ablauf des 31. Dezember 2015 außer Kraft.
+(3) Auf Personen, die am 31. Dezember 2015 einen Auslandsdienst nach § 12b des Zivildienstgesetzes 1986 leisten, sind die §§ 3 Abs. 2 lit. e, 8 Abs. 1 Z 2 lit. e und Z 4, 10 Abs. 6b Z 5, 12 Abs. 5b, 17 Abs. 5 lit. e, 30 Abs. 3, 36 Abs. 1 Z 9 und 15, 44 Abs. 1 Z 16, 52 Abs. 2, 122 Abs. 2 Z 2 lit. a und 143 Abs. 1 Z 5 in der an diesem Tag geltenden Fassung weiterhin anzuwenden.
+(4) Der für das Jahr 2015 fällig werdende Bundesbeitrag nach § 74a Abs. 2 und der Kostenersatz nach § 132a Abs. 4 sind vom Bund nicht mehr zu leisten. § 132b Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2015 ist bereits auf im Jahr 2015 durchgeführte Vorsorgeuntersuchungen anzuwenden.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
