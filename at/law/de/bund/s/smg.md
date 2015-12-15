@@ -429,7 +429,7 @@ die diesen Behandelten betreffenden Daten aus dem bundesweiten Substitutionsregi
 (14) Die Verpflichtung zur Löschung gemäß Abs. 11 bis 13 besteht nicht, soweit die Daten für die Auswertung gemäß § 24d erforderlich sind und ausschließlich in pseudonymisierter Form verarbeitet werden. Zu diesem Zweck ist ein eigenes Statistik-Register mit ausschließlich pseudonymisierten Daten zu führen, in das die Daten der Register gemäß §§ 24a und 24b nach der Ersetzung der Identifikationsdaten durch das nicht-rückführbar verschlüsselte bereichsspezifische Personenkennzeichen des Eingetragenen zu übernehmen sind. Nicht der Pseudonymisierung unterliegen das Geschlecht, Geburtsjahr, der Geburtsstaat, die Staatsbürgerschaft und der Bezirk, in dem der Eingetragene gemeldet ist. Das Bundesministerium für Gesundheit, Familie und Jugend hat für alle Auswertungen aus dem Statistik-Register eigens einen Dienstleister heranzuziehen, dem unter keinen Umständen Zugriff auf die Register gemäß §§ 24a oder 24b eingeräumt werden darf. Der Dienstleister stellt dem Bundesministerium für Gesundheit, Familie und Jugend ausschließlich die anonymisierten Auswertungsergebnisse zur Verfügung.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40103145","since":"2008-12-20","amended_by":"BGBl. I Nr. 143/2008"} -->
+<!-- {"label":"§ 26","id":"NOR40176831","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Datenübermittlung**
 § 26. (1) Das Bundesministerium für Gesundheit, Familie und Jugend darf die nach § 24a an das Suchtmittelregister gemeldeten Daten einschließlich personenbezogener Daten nur übermitteln an
@@ -440,7 +440,7 @@ die diesen Behandelten betreffenden Daten aus dem bundesweiten Substitutionsregi
 - 5. die Bezirksverwaltungsbehörde als Gewerbebehörde und das Bundesministerium für Wirtschaft und Arbeit, soweit für diese die Daten im Einzelfall zur Vollziehung der gewerberechtlichen Vorschriften erforderlich sind.
 (2) Soweit die Übermittlung von Daten aus dem Suchtmittelregister nach Abs. 1 gestattet ist, darf sie umfassen
 - 1. im Falle der Staatsanwaltschaften und Gerichte die gemäß § 24a Abs. 1 Z 1 bis 4 gemeldeten Daten,
-- 2. im Falle der Bezirksverwaltungsbehörden als Verwaltungsstrafbehörden die gemäß § 24a Abs. 1 Z 5 gemeldeten Daten,
+- 2. im Falle der Bezirksverwaltungsbehörden als Verwaltungsstrafbehörden die gemäß § 24a Abs. 2a gemeldeten Daten.
 - 3. im Falle des Bundesministeriums für Landesverteidigung, der zuständigen Militärkommanden, des Heerespersonalamtes oder des Bundesministeriums für Inneres nur die Mitteilung, ob wegen des Verdachtes einer Straftat nach den §§ 27 bis 32
   - a) die Erstattung eines Berichts (§ 100 Abs. 2 der Strafprozessordnung) oder einer Anzeige an die Staatsanwaltschaft, oder
   - b) die Verurteilung wegen einer solchen Straftat gemeldet worden ist. Zugleich mit der Mitteilung gemäß lit. a ist bekannt zu geben, ob eine gemäß § 35 Abs. 3 Z 2 bei der Bezirksverwaltungsbehörde als Gesundheitsbehörde eingeholte Stellungnahme ergeben hat, dass die Person einer
@@ -448,7 +448,7 @@ gesundheitsbezogenen Maßnahme bedarf oder dass sie keiner
 gesundheitsbezogenen Maßnahme bedarf,
 - 4. im Falle der Bezirksverwaltungsbehörde als Gewerbebehörde und des Bundesministeriums für Wirtschaft und Arbeit nur die Mitteilung, ob wegen einer Straftat nach den §§ 27 bis 32 eine Verurteilung gemeldet worden ist.
 (3) Nicht der Übermittlung unterliegen die Daten gemäß § 24a Abs. 3 Z 5 und 6.
-(4) Das Bundesministerium für Gesundheit, Familie und Jugend darf die gemäß § 24b Abs. 1 an das bundesweite Substitutionsregister gemeldeten Daten einschließlich personenbezogener Daten nur übermitteln an die Bezirksverwaltungsbehörden als Gesundheitsbehörden, soweit für diese die Daten im Einzelfall zur Vollziehung der ihnen im Rahmen dieses Bundesgesetzes oder einer gemäß § 10 erlassenen Verordnung eine wesentliche Voraussetzung bilden. Nicht der Übermittlung unterliegen die für statistische und wissenschaftliche Untersuchungen erforderlichen Daten gemäß § 24b Abs. 2. Die Bezirksverwaltungsbehörde als Gesundheitsbehörde darf, nach Maßgabe der Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 über die örtliche Zuständigkeit, die nach Z 1 erhaltenen Daten nur an andere Bezirksverwaltungsbehörden als Gesundheitsbehörden sowie an Ärzte oder Apotheker übermitteln, soweit dies im Einzelfall zur Hintanhaltung der Mehrfachbehandlung eines Suchtkranken erforderlich ist.
+(4) Das Bundesministerium für Gesundheit darf die gemäß § 24b Abs. 1 an das bundesweite Substitutionsregister gemeldeten Daten einschließlich personenbezogener Daten nur übermitteln an die Bezirksverwaltungsbehörden als Gesundheitsbehörden, soweit für diese die Daten im Einzelfall zur Vollziehung der ihnen im Rahmen dieses Bundesgesetzes oder einer gemäß § 10 erlassenen Verordnung eine wesentliche Voraussetzung bilden. Nicht der Übermittlung unterliegen die für statistische und wissenschaftliche Untersuchungen erforderlichen Daten gemäß § 24b Abs. 2. Die Bezirksverwaltungsbehörde als Gesundheitsbehörde darf, nach Maßgabe der Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 über die örtliche Zuständigkeit, die nach Z 1 erhaltenen Daten nur an andere Bezirksverwaltungsbehörden als Gesundheitsbehörden sowie an Ärzte oder Apotheker übermitteln, soweit dies im Einzelfall zur Hintanhaltung der Mehrfachbehandlung eines Suchtkranken erforderlich ist.
 (5) Eine Übermittlung der aus dem Suchtmittelregister oder aus dem bundesweiten Substitutionsregister erhaltenen Daten durch die im Abs. 1 oder 4 genannten Stellen an Dritte ist unzulässig, soweit sich aus diesem Bundesgesetz nichts anderes ergibt.
 
 ## § 26a
@@ -570,7 +570,7 @@ enthalten, sofern es sich nicht um eine die Grenzmenge (§ 31b) übersteigende M
 (2) Über Suchtmittel und in § 27 Abs. 1 Z 2 und 3 genannte Pflanzen und Pilze, die sichergestellt wurden und nicht für Beweiszwecke benötigt werden, kann die Staatsanwaltschaft nach Durchführung des in § 445a Abs. 1 der Strafprozessordnung, BGBl. 631/1975, vorgesehenen Verfahrens die Einziehung anordnen. Verlangt der Beschuldigte oder ein Haftungsbeteiligter die Entscheidung des Gerichts, so hat der Ankläger einen selbständigen Antrag auf Einziehung zu stellen, über den der Einzelrichter des Landesgerichts im Ermittlungsverfahren mit Beschluss zu entscheiden hat.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40173756","since":"2015-08-14","amended_by":"BGBl. I Nr. 112/2015"} -->
+<!-- {"label":"§ 35","id":"NOR40176836","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Vorläufiger Rücktritt von der Verfolgung durch die Staatsanwaltschaft**
 § 35. (1) Die Staatsanwaltschaft hat unter den in den Abs. 3 bis 7 genannten Voraussetzungen und Bedingungen von der Verfolgung einer Straftat nach den §§ 27 Abs. 1 und 2 oder 30, die ausschließlich für den eigenen persönlichen Gebrauch oder den persönlichen Gebrauch eines anderen begangen worden ist, ohne dass der Beschuldigte daraus einen Vorteil gezogen hat, unter Bestimmung einer Probezeit von einem Jahr bis zu zwei Jahren vorläufig zurückzutreten.
@@ -589,7 +589,7 @@ Eine Stellungnahme ist jedoch einzuholen, wenn gegen den Beschuldigten innerhalb
 (5) Die in Abs. 3 Z 2 genannten Stellen haben vor Abgabe ihrer Stellungnahme die Begutachtung des Beschuldigten durch einen mit Fragen des Suchtmittelmissbrauchs hinreichend vertrauten Arzt, der erforderlichenfalls mit zur selbständigen Berufsausübung berechtigten Angehörigen des klinischpsychologischen oder psychotherapeutischen Berufes zusammenzuarbeiten hat, zu veranlassen.
 (6) Bedarf der Beschuldigte einer gesundheitsbezogenen Maßnahme gemäß § 11 Abs. 2, so hat die Staatsanwaltschaft den vorläufigen Rücktritt von der Verfolgung davon abhängig zu machen, dass sich der Beschuldigte – hat er einen gesetzlichen Vertreter, mit dessen Zustimmung – bereit erklärt, sich einer solchen Maßnahme, gegebenenfalls einschließlich einer bis zu sechs Monate dauernden stationären Aufnahme, zu unterziehen. Ist eine solche Maßnahme trotz der Bereitschaft des Beschuldigten, sich dieser zu unterziehen, nicht zweckmäßig, nach den Umständen nicht möglich oder nicht zumutbar oder offenbar aussichtslos, so hat die Staatsanwaltschaft, soweit dies möglich und zweckmäßig ist, den vorläufigen Rücktritt davon abhängig zu machen, dass sich der Beschuldigte – hat er einen gesetzlichen Vertreter, mit dessen Zustimmung – bereit erklärt, während der Probezeit bestimmte Pflichten zu erfüllen, die als Weisungen (§ 51 StGB) erteilt werden könnten.
 (7) Der vorläufige Rücktritt von der Verfolgung kann, wenn dies zweckmäßig ist, auch davon abhängig gemacht werden, dass sich der Beschuldigte – hat er einen gesetzlichen Vertreter, mit dessen Zustimmung – bereit erklärt, sich durch einen Bewährungshelfer betreuen zu lassen.
-(8) Die Staatsanwaltschaft hat dem Beschuldigten mitzuteilen, dass die Durchführung eines Strafverfahrens gegen ihn unter den festgesetzten Bedingungen für eine Probezeit von einem Jahr bis zu zwei Jahren vorläufig unterbleibe, und ihn in sinngemäßer Anwendung des § 207 StPO zu belehren. Vom Rücktritt von der Verfolgung ist der Beschuldigte, das Bundesministerium für Gesundheit, Familie und Jugend und, wenn die Bezirksverwaltungsbehörde gemäß § 14 Abs. 1 Strafanzeige oder eine Stellungnahme erstattet hat, auch diese unverzüglich zu verständigen. Die Verständigung über den vorläufigen Rücktritt von der Verfolgung ist dem Beschuldigten zu eigenen Handen zuzustellen. Der Lauf der Probezeit beginnt mit der Zustellung der Verständigung. Die Probezeit wird in die Verjährungsfrist nicht eingerechnet. Im Übrigen sind die §§ 208 Abs. 3, 209 und 388 StPO sinngemäß anzuwenden.
+(8) Die Staatsanwaltschaft hat dem Beschuldigten mitzuteilen, dass die Durchführung eines Strafverfahrens gegen ihn unter den festgesetzten Bedingungen für eine Probezeit von einem Jahr bis zu zwei Jahren vorläufig unterbleibe, und ihn in sinngemäßer Anwendung des § 207 StPO zu belehren. Vom Rücktritt von der Verfolgung ist der Beschuldigte und, wenn die Bezirksverwaltungsbehörde gemäß § 14 Abs. 1 Strafanzeige oder eine Stellungnahme erstattet hat, auch diese unverzüglich zu verständigen. Die Verständigung über den vorläufigen Rücktritt von der Verfolgung ist dem Beschuldigten zu eigenen Handen zuzustellen. Der Lauf der Probezeit beginnt mit der Zustellung der Verständigung. Die Probezeit wird in die Verjährungsfrist nicht eingerechnet. Im Übrigen sind die §§ 208 Abs. 3, 209 und 388 StPO sinngemäß anzuwenden.
 (9) Im Fall eines Abtretungsberichts (§ 13 Abs. 2b) hat die Staatsanwaltschaft, sofern sie nicht noch eine weitere Klärung des Sachverhalts für erforderlich hält, von der Verfolgung unmittelbar vorläufig zurückzutreten. Dies ist dem Beschuldigten unter Hinweis auf die Fortsetzungsgründe (§ 38 Abs. 1a) mitzuteilen; die Mitteilung ist zu eigenen Handen zuzustellen.
 
 ## § 36
@@ -723,7 +723,7 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 § 46. Wird in anderen Bundesgesetzen auf eine Bestimmung des Suchtgiftgesetzes 1951 verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes eine neue Bestimmung wirksam wird, so ist dieser Verweis auf die entsprechende neue Bestimmung zu beziehen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40173758","since":"2015-08-14","amended_by":"BGBl. I Nr. 112/2015"} -->
+<!-- {"label":"§ 47","id":"NOR40176840","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 § 47. (1) Dieses Bundesgesetz tritt, sofern Abs. 2 nicht anderes bestimmt, mit 1. Jänner 1998 in Kraft.
 (2) § 10 Abs. 2 tritt mit 1. Jänner 1998 oder, sofern Artikel 75 des Schengener Durchführungsübereinkommens von 1990 am 1. Jänner 1998 noch nicht in Kraft gesetzt ist, gleichzeitig mit dessen Inkraftsetzung in Kraft.
@@ -739,6 +739,7 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (12) § 42 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 (13) § 34 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 tritt mit 1. Jänner 2015 in Kraft.
 (14) § 12 Abs. 3, § 13 Abs. 2, 2a, 2b und 3, § 14 Abs. 1, § 24a Abs. 1 Z 1 sowie § 38 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2015 treten mit 1. Jänner 2016 in Kraft.
+(15) § 2 Abs. 1 bis 3, § 3 Abs. 1 und 2, § 4, § 6 Abs. 1 Z 1 und Abs. 5, § 9 Abs. 3, § 10 Abs. 1 und 2, § 13 Abs. 2b, § 14 Abs. 1 und 2, § 15 Abs. 1, 3, 4 und 6, § 19 Abs. 1 Z 2 und Abs. 4, § 23 Abs. 1 bis 7, § 24 Einleitungssatz, Z 1 und Z 1a, § 24a Abs. 1 bis 3, § 24b Abs. 1, § 24c Abs. 1 und 2, § 24d, § 25 Abs. 1 bis 5, 7, 9 bis 11, 13 und 14, § 26 Abs. 1 sowie Abs. 2 Z 1 und 4, § 26a, § 28 Abs. 1 zweiter Satz, § 28b, § 31b, § 35 Abs. 1 sowie Abs. 3 Z 1 und 8, § 41 Abs. 3, § 44 Abs. 2 bis 5, § 45 sowie § 50 Abs. 2 Z 5a in der Fassung des Budgetbegleitgesetzes 2016, BGBl. I Nr. 144/2015, treten mit 1. Jänner 2016 in Kraft; zugleich treten § 25 Abs. 12 sowie § 26 Abs. 2 Z 3 und 4 außer Kraft. Das Bundesministerium für Gesundheit hat alle sich auf Meldungen der Staatsanwaltschaften und Gerichte an das Suchtmittelregister (§§ 24 bis 26) beziehenden, im Suchtmittelregister gespeicherten Daten mit Ablauf des 31. Dezember 2015 zu löschen.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12141057","since":"1998-01-01"} -->
@@ -751,30 +752,26 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 § 49. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40103160","since":"2008-12-20","amended_by":"BGBl. I Nr. 143/2008"} -->
+<!-- {"label":"§ 50","id":"NOR40176841","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
 
-§ 50. (1) Mit der Vollziehung ist, sofern Abs. 2 nicht anderes bestimmt, die Bundesministerin für Gesundheit, Familie und Jugend betraut, und zwar
-- 1. hinsichtlich §§ 6 Abs. 1 Z 1, 6a Abs. 1 Z 2 und 3 und Abs. 3 sowie 17 im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit,
-- 2. hinsichtlich § 6 Abs. 1 Z 2 im Einvernehmen mit dem jeweils als Aufsichtsbehörde in Betracht kommenden Bundesminister,
-- 2a. hinsichtlich § 6a Abs. 1 Z 1 im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung,
-- 3. hinsichtlich § 10 Abs. 1 Z 1 im Einvernehmen mit dem Bundesminister für Finanzen,
-- 4. hinsichtlich der §§ 19 Abs. 1 bis 3 und 21 im Einvernehmen mit dem Bundesminister für Inneres und dem Bundesminister für Finanzen,
-- 4a. hinsichtlich § 25 Abs. 3 Z 1 in Verbindung mit der Meldepflicht nach § 24a Abs. 1 Z 1 sowie hinsichtlich § 26 Abs. 1 Z 4 im Einvernehmen mit dem Bundesminister für Inneres,
-- 5. hinsichtlich § 25 Abs. 2 Z 1 lit.a, Abs. 3 Z 1, Abs. 4 Z 1 und Abs. 5, jeweils in Verbindung mit der Meldepflicht nach § 24a Abs. 1 Z 3 oder 4, sowie hinsichtlich §§ 26 Abs. 1 Z 1 und Abs. 2 Z 1, 28b, 31b, 35 Abs. 5 sowie 36 Abs. 1 im Einvernehmen mit der Bundesministerin für Justiz,
-- 6. hinsichtlich § 26 Abs. 1 Z 3 im Einvernehmen mit dem Bundesminister für Landesverteidigung.
+§ 50. (1) Mit der Vollziehung ist, sofern Abs. 2 nicht anderes bestimmt, der Bundesminister oder die Bundesministerin für Gesundheit betraut, und zwar
+- 1. hinsichtlich § 6 Abs. 1 Z 1, § 6a Abs. 1 Z 2 und 3 und Abs. 3 sowie § 17 im Einvernehmen mit dem Bundesminister oder der Bundesministerin für Wissenschaft, Forschung und Wirtschaft,
+- 2. hinsichtlich § 6 Abs. 1 Z 2 im Einvernehmen mit dem/der jeweils als Aufsichtsbehörde in Betracht kommenden Bundesminister/Bundesministerin,
+- 3. hinsichtlich § 6a Abs. 1 Z 1 im Einvernehmen mit dem Bundesminister oder der Bundesministerin für Wissenschaft, Forschung und Wirtschaft,
+- 4. hinsichtlich § 10 Abs. 1 Z 1 im Einvernehmen mit dem Bundesminister oder der Bundesministerin für Finanzen,
+- 5. hinsichtlich der § 19 Abs. 1 bis 3 und § 21 im Einvernehmen mit dem Bundesminister oder der Bundesministerin für Inneres und dem Bundesminister für Finanzen.
 (2) Mit der Vollziehung der übrigen Bestimmungen sind betraut:
-- 1. der Bundesminister für Land- und Forstwirtschaft hinsichtlich § 6 Abs. 2, hinsichtlich § 13 Abs. 1, soweit es sich um land- oder forstwirtschaftliche Schulen handelt,
-- 2. der Bundesminister für Unterricht und kulturelle Angelegenheiten hinsichtlich § 13 Abs. 1, soweit es sich nicht um land- oder forstwirtschaftliche Schulen handelt,
-- 3. der Bundesminister für Landesverteidigung hinsichtlich der §§ 9 Abs. 3 und 13 Abs. 2,
-- 3a. im Rahmen seines Wirkungsbereiches der Bundesminister für Wissenschaft und Forschung hinsichtlich § 24c Abs. 1 Z 2,
-- 3b. der Bundeskanzler hinsichtlich § 24c Abs. 1 Z 3,
-- 3c. im Rahmen ihres jeweiligen Wirkungsbereiches der Bundesminister für Inneres, für Wissenschaft und Forschung sowie der Bundeskanzler hinsichtlich § 24c Abs. 3,
-- 4. der Bundesminister für Justiz hinsichtlich der §§ 27, 28 Abs. 1 bis 5, 29, 30, 31 Abs. 1 und 2, 32, 34, 35 Abs. 1 bis 4 und 6 bis 8, 36 Abs. 2 und 3, 37 bis 41 und 42 Abs. 2, hinsichtlich § 33 im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 24a Abs. 1 Z 3 und 4, § 24a Abs. 2 in Verbindung mit der Meldepflicht gemäß § 24a Abs. 1 Z 3 oder 4 im Einvernehmen mit der Bundesministerin für Gesundheit, Familie und Jugend,
-- 5. der Bundesminister für Finanzen hinsichtlich § 19 Abs. 4, hinsichtlich § 43 Abs. 5 im Einvernehmen mit dem Bundesminister für Inneres,
-- 5a. im Rahmen ihres jeweiligen Wirkungsbereiches der Bundesminister für Inneres und für Finanzen hinsichtlich § 23 Abs. 6,
-- 6. der Bundesminister für Inneres hinsichtlich der §§ 24c Abs. 1 Z 1 und Abs. 2, 42 Abs. 1 und 43 Abs. 1 bis 4, hinsichtlich § 18 im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit, hinsichtlich § 24a Abs. 1 Z 1 und § 24a Abs. 2 in Verbindung mit der Meldepflicht nach § 24a Abs.1 Z 1 im Einvernehmen mit der Bundesministerin für Gesundheit, Familie und Jugend,
-- 7. im Rahmen ihres Wirkungsbereiches der Bundesminister für Inneres, für Landesverteidigung sowie die Bundesministerin für Justiz hinsichtlich § 26 Abs. 5 im Rahmen ihres Wirkungsbereiches der Bundesminister für Inneres, für Landesverteidigung sowie die Bundesministerin für Justiz hinsichtlich § 26 Abs. 5,
-- 8. § 24a Abs. 1 Z 2 sowie § 24a Abs. 2 in Verbindung mit der Meldepflicht nach § 24a Abs. 1 Z 2 der jeweils zuständige Bundesminister, dem die meldepflichtige Behörde untersteht, im Einvernehmen mit der Bundesministerin für Gesundheit, Familie und Jugend.
+- 1. der Bundesminister oder die Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hinsichtlich § 6 Abs. 2, sowie hinsichtlich § 13 Abs. 1, soweit es sich um land- oder forstwirtschaftliche Schulen handelt,
+- 2. der Bundesminister oder die Bundesministerin für Bildung und Frauen hinsichtlich § 13 Abs. 1, soweit es sich nicht um land- oder forstwirtschaftliche Schulen handelt,
+- 3. der Bundesminister oder die Bundesministerin für Landesverteidigung und Sport hinsichtlich der §§ 9 Abs. 3 und 13 Abs. 2,
+- 4. der Bundesminister oder die Bundesministerin im Rahmen seines/ihres jeweiligen Wirkungsbereiches hinsichtlich § 13 Abs. 2a,
+- 5. im Rahmen seines/ihres Wirkungsbereiches der Bundesminister oder die Bundesministerin für Finanzen und für Inneres hinsichtlich § 23 Abs. 3 zweiter Satz, Abs. 4 zweiter Satz sowie Abs. 5 zweiter Satz,
+- 6. im Rahmen seines/ihres Wirkungsbereiches der Bundesminister oder die Bundesministerin für Wissenschaft, Forschung und Wirtschaft hinsichtlich § 24c Abs. 1 Z 2,
+- 7. der Bundeskanzler oder die Bundeskanzlerin hinsichtlich § 24c Abs. 1 Z 3,
+- 8. im Rahmen ihres jeweiligen Wirkungsbereiches der Bundesminister oder die Bundesministerin für Inneres, für Wissenschaft, Forschung und Wirtschaft sowie der Bundeskanzler oder die Bundeskanzlerin hinsichtlich § 24c Abs. 3,
+- 9. der Bundesminister oder die Bundesministerin für Justiz hinsichtlich der §§ 27, 28 Abs. 1 bis 5, 29, 30, 31 Abs. 1 und 2, 32, 34, 35 Abs. 1 bis 4 und 6 bis 8, 36 Abs. 2 und 3, 37 bis 41 und 42 Abs. 2, hinsichtlich § 33 im Einvernehmen mit dem Bundesminister oder der Bundesministerin für Finanzen,
+- 10. der Bundesminister oder die Bundesministerin für Finanzen hinsichtlich § 19 Abs. 4 sowie § 43 Abs. 6 und 7, hinsichtlich § 43 Abs. 5 im Einvernehmen mit dem Bundesminister oder der Bundesministerin für Inneres,
+der Bundesminister oder die Bundesministerin für Inneres hinsichtlich der §§ 24a Abs. 1 erster Satz, 24c Abs. 1 Z 1 und Abs. 2, 42 Abs. 1 und 43 Abs. 1 bis 4, hinsichtlich § 18 im Einvernehmen mit dem Bundesminister oder der Bundesministerin für Wissenschaft, Forschung und Wirtschaft, hinsichtlich § 24a Abs. 2 im Einvernehmen mit dem Bundesminister oder der Bundesministerin für Gesundheit.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR40033882","since":"2002-08-14"} -->
