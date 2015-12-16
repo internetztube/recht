@@ -26,12 +26,13 @@ language_status: "official"
 § 2. Die Offenlegung der Bilanz und des Anhangs von Gesellschaften gemäß § 1 Abs. 1 und 2, deren Umsatzerlöse gemäß § 277 Abs. 6 UGB 70 000 Euro nicht übersteigen, darf auch ohne Verwendung der Formblätter nach den Anlagen 1 bis 3 in Papierform vorgenommen werden, sofern sichergestellt ist, dass deren Inhalt in derselben Gliederung oder in der Gliederung gemäß § 9 Abs. 3 ERV 2006 enthalten und entweder gedruckt, maschinenschriftlich oder sonst maschinell hergestellt ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40157562","since":"2013-10-28","amended_by":"BGBl. II Nr. 320/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40176882","since":"2015-12-16","amended_by":"BGBl. II Nr. 412/2015"} -->
 
 § 3. (1) Diese Verordnung tritt mit 1. November 2008 in Kraft. Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Justiz über die Verwendung von Formblättern für die offenzulegende Bilanz und den offenzulegenden Anhang von kleinen Gesellschaften mit beschränkter Haftung (3. Formblatt-V), BGBl. II Nr. 197/2001, außer Kraft. Die nach dieser Verordnung ausgegebenen Formblätter Form 2 und 3 dürfen jedoch weiter verwendet werden.
-(2) Die Anlagen 1 und 3 in der Fassung der Verordnung BGBl. II Nr. 9/2009 treten mit 1. Februar 2009 in Kraft. Die nach der Stammfassung der UGB-Formblatt-V ausgegebenen Formblätter “UGB-Form 2” und “UGBForm 4” dürfen aufbrauchend weiter verwendet werden.
+(2) Die Anlagen 1 und 3 in der Fassung der Verordnung BGBl. II Nr. 9/2009 treten mit 1. Februar 2009 in Kraft. Die nach der Stammfassung der UGB-Formblatt-V ausgegebenen Formblätter „UGB-Form 2“ und „UGBForm 4“ dürfen aufbrauchend weiter verwendet werden.
 (3) Die Anlagen 2 und 3 in der Fassung der Verordnung BGBl. II Nr. 320/2013 treten mit 1. November 2013 in Kraft. Die entsprechenden Anlagen nach der bisherigen Fassung der Verordnung können für die Einreichung der Jahresabschlüsse für jene Geschäftsjahre weiter verwendet werden, die vor dem 1. Jänner 2013 begonnen haben.
 (4) Die Offenlegung mittels Online-Formularen in elektronischer Form (§ 9 Abs. 3 ERV 2006) hat ab dem 1. Jänner 2014 in Form der Anlagen 2 und 3 in der Fassung der Verordnung BGBl. II Nr. 320/2013 zu erfolgen.
+(5) § 1 Abs. 1 und 2 und die Anlagen in der Fassung der Verordnung BGBl. II Nr. 412/2015 treten mit 1. Jänner 2016 in Kraft und sind für die Einreichung der Jahresabschlüsse für jene Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen. Die entsprechenden Anlagen nach der bisherigen Fassung der Verordnung sind für die Einreichung der Jahresabschlüsse für jene Geschäftsjahre weiter zu verwenden, die vor dem 1. Jänner 2016 begonnen haben. Die Offenlegung mittels Online-Formularen in elektronischer Form (§ 9 Abs. 3 ERV 2006) hat für Jahresabschlüsse für Geschäftsjahre, die nach dem 31. Dezember 2015 beginnen, in Form der Anlagen in der Fassung der Verordnung BGBl. II Nr. 412/2015 zu erfolgen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40103980","since":"2009-02-01","amended_by":"BGBl. II Nr. 9/2009"} -->
