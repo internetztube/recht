@@ -446,7 +446,7 @@ Für Drehkolbengaszähler welche als intelligentes Messgerät Verwendung finden,
 - a) für den Netzbereich Vorarlberg die Vorarlberger Energienetze GmbH 264,3.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40161644","since":"2014-05-01","amended_by":"BGBl. II Nr. 69/2014"} -->
+<!-- {"label":"§ 20","id":"NOR40178235","since":"2015-12-18","amended_by":"BGBl. II Nr. 427/2015"} -->
 
 **5. Teil**
 **Schlussbestimmungen**
@@ -454,10 +454,10 @@ Für Drehkolbengaszähler welche als intelligentes Messgerät Verwendung finden,
 § 20. (1) Diese Verordnung findet auch auf die den Netzbetrieb übernehmenden Rechtsnachfolger der von dieser Verordnung erfassten Erdgasunternehmen Anwendung.
 (2) Die Zahlungen des § 14 Abs. 7 Z 2 und 3 in der Fassung der GSNE-VO 2013 – Novelle 2013 sind abweichend zu § 14 Abs. 7 zweiter Satz Werte für den Zeitraum von Oktober 2013 bis Dezember 2013 und sind ab 1. Oktober 2013 in gleichen Teilbeträgen monatlich in Rechnung zu stellen.“
 (3) Die in §§ 9, 10, 15 und 18 GSNE-VO 2013-Novelle 2013 festgelegten Systemnutzungsentgelte gelten in den Marktgebieten Tirol und Vorarlberg ab dem 1. Jänner 2013, 0 Uhr. Die in den §§ 9 bis 13, § 15 und § 18 GSNE-VO 2013-Novelle 2013 gelten im Marktgebiet Ost ab dem 1. Jänner 2013, 6 Uhr.
-(4) Das Speicherunternehmen ist verpflichtet, dem Netzbetreiber den von einem unabhängigen Wirtschaftsprüfer bestätigten Ist-Wert des Speicherstandkontos per 1. Mai 2014, 6.00 Uhr pro Bilanzgruppe zu melden, wobei Einspeisenominierungen in die Speicheranlage von einem angrenzenden Marktgebiet in das Marktgebiet Ost bei der erstmaligen Kontostandsermittlung pro Bilanzgruppe nicht berücksichtigt werden dürfen. Kommt das Speicherunternehmen dieser Verpflichtung nicht nach, wird ein Ist-Wert des Speicherstandkontos von Null angesetzt.
+(4) Das Speicherunternehmen ist verpflichtet, dem Netzbetreiber den von einem unabhängigen Wirtschaftsprüfer bestätigten Ist-Wert des Speicherstandkontos pro Speicherkunde per 1. April 2016, 6.00 Uhr zu melden. Dabei hat die Summe der Speicherstandkonten der Speicherkunden der Summe der Speicherstandkonten der Bilanzgruppen zu entsprechen. Kommt das Speicherunternehmen dieser Verpflichtung bis zum 20. April 2016 nicht nach, wird ein Ist-Wert des Speicherstandkontos pro Speicherkunden von Null angesetzt.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40168373","since":"2015-01-29","amended_by":"BGBl. II Nr. 12/2015"} -->
+<!-- {"label":"§ 21","id":"NOR40178236","since":"2015-12-18","amended_by":"BGBl. II Nr. 427/2015"} -->
 
 **Inkrafttreten**
 § 21. (1) Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
@@ -469,6 +469,7 @@ Für Drehkolbengaszähler welche als intelligentes Messgerät Verwendung finden,
 (7) Die § 4 Abs. 1 und Abs. 6 bis 11, § 12 Abs. 4 und Abs. 5 sowie § 20 Abs. 4 in der Fassung der 3. GSNE-VO 2013-Novelle 2014 treten mit 1. Mai 2014, 6 Uhr in Kraft.
 (8) Die § 2 Abs. 1 Z 13, § 3 Abs. 8, § 4 Abs. 5, § 4 Abs. 9 Z 1, § 7 Abs. 2, § 10 Abs. 6c, § 10 Abs. 7, § 10 Abs. 8 Z 1 und Z 2, § 12 Abs. 2, § 12 Abs. 4, § 13 Abs. 2, § 14 Abs. 7, § 15 Abs. 8 Z 3, § 17 und § 19 in der Fassung der GSNE-VO 2013 – Novelle 2015 treten mit 1. Jänner 2015, 6 Uhr in Kraft.
 (9) Die § 3 Abs. 2 Z 5, § 3 Abs. 4 Z 2, § 3 Abs. 6a, § 3 Abs. 9, § 4 Abs. 2a, § 4 Abs. 6 Z 1 und § 8 Abs. 4 in der Fassung der GSNE-VO 2013 – 2. Novelle 2015 treten mit 1. Februar 2015, 6 Uhr in Kraft.
+(10) Die § 2 Abs. 1 Z 13, § 3 Abs. 2 Z 6, § 3 Abs. 6a Z 1 und Z 2, § 8 Abs. 1 und Abs. 3, § 10 Abs. 3, § 10 Abs. 8 Z 1 und Z 2, § 11 Abs. 2 Z 2,§ 12 Abs.2, § 13 Abs. 2 Z 1 bis 3, § 14 Abs. 7, § 17 und § 19 in der Fassung der GSNE-VO 2013 – Novelle 2016, BGBl. II Nr. 427/2015, treten mit 1. Jänner 2016, 6 Uhr in Kraft. § 4 Abs. 6, Abs. 7, Abs. 9, Abs. 10 und Abs. 11 sowie § 10 Abs. 6 und 6b in der Fassung der GSNE-VO 2013 – Novelle 2016, BGBl. II Nr. 427/2015, treten mit 1. April 2016, 6 Uhr in Kraft, § 11 Abs. 3 Z 6 in der Fassung der GSNE-VO 2013 – Novelle 2016 tritt mit 1. Oktober 2016, BGBl. II Nr. 427/2015, 6 Uhr in Kraft. § 3 Abs. 4 Z 1, § 4 Abs. 2a, § 11 Abs. 2 Z 3 und Z 4 treten mit 1. Jänner 2016, 6 Uhr außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40142408","since":"2013-01-01"} -->
