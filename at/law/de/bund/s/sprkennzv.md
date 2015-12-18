@@ -48,7 +48,8 @@ language_status: "official"
 § 3. Personen, welche die Kennzeichnungspflicht gemäß § 11 Abs. 1 und 2 SprG trifft, können aufklebbare, ablösbare Kopien des Originaletiketts zur eindeutigen Kennzeichnung durch ihre Kunden an den Schieß- und Sprengmitteln übergeben. Solchermaßen beigegebene Kopien sind deutlich als Kopien des Originaletiketts zu kennzeichnen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40148862","since":"2013-04-05"} -->
+<!-- {"label":"§ 4","id":"NOR40178124","since":"2015-12-18","amended_by":"BGBl. II Nr. 431/2015"} -->
 
 **Inkrafttreten**
-§ 4. Diese Verordnung tritt mit 5. April 2013 in Kraft.
+§ 4. (1) Diese Verordnung tritt mit 5. April 2013 in Kraft.
+(2) Die § 1 Abs. 1 Z 1 und 1a sowie § 2a in der Fassung der Verordnung BGBl. II Nr. 431/2015 treten mit 1. April 2016 in Kraft.
