@@ -20,9 +20,9 @@ language_status: "official"
 | 2. Lehrplan für den Alevitischen Religionsunterricht an Hauptschulen, Neuen Mittelschulen und den Unterstufen allgemeinbildender höherer Schulen | Anlage 2 |
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40170156","since":"2015-04-28","amended_by":"BGBl. II Nr. 89/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40178117","since":"2015-12-23","amended_by":"BGBl. II Nr. 447/2015"} -->
 
-§ 2. Die nachstehend genannten Lehrpläne für den Alevitischen Religionsunterricht wurden von der Islamischen Alevitischen Glaubensgemeinschaft in Österreich hinsichtlich der 5. Klassen der Oberstufen allgemein bildender höherer Schulen, der 1. Klassen berufsbildender mittlerer Schulen und der I. Jahrgänge berufsbildender höherer Schulen mit Wirksamkeit vom 1. September 2015 und hinsichtlich der weiteren Klassen bzw. Jahrgänge jeweils mit Wirksamkeit vom 1. September der Folgejahre klassen- bzw. jahrgangsweise aufsteigend erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes bekannt gemacht:
+§ 2. Die nachstehend genannten Lehrpläne für den Alevitischen Religionsunterricht wurden von der Islamischen Alevitischen Glaubensgemeinschaft in Österreich hinsichtlich der Oberstufen allgemein bildender höherer Schulen, berufsbildenden mittleren Schulen und berufsbildenden höheren Schulen mit Wirksamkeit ab dem Schuljahr 2015/16 erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes bekannt gemacht:
 | 3. Lehrplan für den Alevitischen Religionsunterricht an den Oberstufen allgemein bildender höherer Schulen | Anlage 3 |
 | 4. Lehrplan für den Alevitischen Religionsunterricht an berufsbildenden mittleren Schulen | Anlage 4 |
 | 5. Lehrplan für den Alevitischen Religionsunterricht an berufsbildenden höheren Schulen | Anlage 5 |
