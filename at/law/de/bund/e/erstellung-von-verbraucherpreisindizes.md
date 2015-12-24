@@ -13,12 +13,12 @@ language_status: "official"
 # Erstellung von Verbraucherpreisindizes
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40125116","since":"2010-12-24","amended_by":"BGBl. II Nr. 468/2010"} -->
+<!-- {"label":"§ 1","id":"NOR40178825","since":"2015-12-24","amended_by":"BGBl. II Nr. 457/2015"} -->
 
 **Anordnung zur Erstellung von Verbraucherpreisindizes**
 § 1. Die Bundesanstalt Statistik Österreich (Bundesanstalt) hat zur Erfüllung der Verpflichtungen Österreichs auf Grund der Verordnung (EG) Nr. 2494/95 über harmonisierte Verbraucherpreisindizes gemäß dieser Verordnung Preiserhebungen durchzuführen und auf Grundlage der erhobenen Daten
 - 1. harmonisierte Verbraucherpreisindizes in Entsprechung der Verordnung (EG) Nr. 2494/95 und
-- 2. für die Jahre 2011 bis 2015 nationale Verbraucherpreisindizes in Entsprechung des Konzeptes “Inländer im Inland”
+- 2. für die Jahre 2016 bis 2020 nationale Verbraucherpreisindizes in Entsprechung des Konzeptes „Inländer im Inland“
 zu erstellen.
 
 ## § 2
@@ -121,11 +121,11 @@ des Anhanges zur Verordnung (EWG) Nr. 3037/90 betreffend die statistische System
 (8) Die monatlichen Veröffentlichungstermine für den VPI sind bis 31. Dezember des dem Index vorangehenden Jahres der Öffentlichkeit bekannt zu geben.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40125117","since":"2010-12-24","amended_by":"BGBl. II Nr. 468/2010"} -->
+<!-- {"label":"§ 12","id":"NOR40178826","since":"2015-12-24","amended_by":"BGBl. II Nr. 457/2015"} -->
 
 **Aufwand- und Kostenersatz**
 § 12. (1) Die Bundesanstalt hat den Städten und Gemeinden die bei der Mitwirkung an den Erhebungen entstandenen Kosten jährlich pauschal unter Zugrundelegung der Gesamtpauschalentschädigung von 266 500 € und des jeweiligen Prozentanteils gemäß Anlage I abzufinden. Dieser Basiswert wird, beginnend mit dem Jahr 2003, jährlich mit dem für die Bezüge des öffentlichen Dienstes des Bundes maßgeblichen Valorisierungssatz, zuhöchst mit 1%, valorisiert.
-(2) Der Bundesminister für Wirtschaft, Familie und Jugend leistet der Bundesanstalt für die Erstellung des nationalen Verbraucherpreisindizes und für die damit zusammenhängenden Erhebungen der Merkmale gemäß § 4 Abs. 1 Z 2 jährlich einen Kostenersatz in der Höhe von 39.730 €. Dieser Betrag ist jährlich mit 3% zu valorisieren.
+(2) Der Bundesminister für Wissenschaft, Forschung und Wirtschaft leistet der Bundesanstalt für die Erstellung des nationalen Verbraucherpreisindizes und für die damit zusammenhängenden Erhebungen der Merkmale gemäß § 4 Abs. 1 Z 2 jährlich einen Kostenersatz in der Höhe von 46.058 €. Dieser Betrag ist jährlich mit 2,5% zu valorisieren.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40042653","since":"2003-08-01"} -->
