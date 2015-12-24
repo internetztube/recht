@@ -258,13 +258,14 @@ zulässig.
 (4) Ergibt die gemäß Abs. 1 Z 2 durchgeführte Untersuchung auf irreguläre erythrozytäre Antikörper ein positives Untersuchungsergebnis, so darf das Plasma zur Herstellung von Plasmaderivaten verwendet werden, die korpuskulären Bestandteile sind entsprechend zu kennzeichnen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40114880","since":"2010-01-15","amended_by":"BGBl. II Nr. 17/2010"} -->
+<!-- {"label":"§ 13","id":"NOR40178846","since":"2015-12-24","amended_by":"BGBl. II Nr. 461/2015"} -->
 
 **Übergangs- und Schlußbestimmungen 1)**
 § 13. (1) Die Verwendung von Formblättern und Vordrucken ist zulässig.
 (2) Formblätter und Vordrucke müssen ehestmöglich, spätestens jedoch am 1. Juli 1999 dieser Verordnung entsprechen.
 (3) § 12a tritt mit Ablauf des 30. Juni 2010 außer Kraft.
-________________________________________
+(4) § 6 Abs. 2 Z 34, der Einleitungssatz zu § 14 und § 14 Z 4 in der Fassung der Verordnung BGBl. II Nr. 461/2015 treten mit 1. Jänner 2016 in Kraft.
+___________________
 1) Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG des Europäischen Parlaments und des Rates vom 22. Juni 1998, Richtlinie, die das 83/189/EWG-Verfahren auf dem Gebiet der Normen und technischen Vorschriften in der Fassung der Richtlinien 88/182/EWG und 94/10/EG der Europäischen Kommission kodifiziert, unter Notifikationsnummer 98/536/A notifiziert.
 
 ## § 14
