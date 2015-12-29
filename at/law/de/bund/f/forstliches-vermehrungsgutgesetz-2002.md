@@ -629,8 +629,9 @@ betraut.
 § 47. Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40151901","since":"2013-08-15","amended_by":"BGBl. I Nr. 189/2013"} -->
+<!-- {"label":"§ 48","id":"NOR40178616","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **In-Kraft-Treten**
 § 48. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2003 in Kraft.
 (2) § 42 und § 45 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2013 treten mit 1. Jänner 2014 in Kraft.
+(3) § 2 Z 12 und § 29 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015 treten mit 1. Mai 2016 in Kraft.
