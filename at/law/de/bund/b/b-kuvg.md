@@ -2907,6 +2907,20 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 **Schlussbestimmungen zu Art. 13 des Bundesgesetzes BGBl. I Nr. 144/2015**
 § 244. § 117 samt Überschrift tritt mit Ablauf des 31. Dezember 2015 außer Kraft. Die Ersatzleistung nach § 117 für das Kalenderjahr 2015 ist nicht zu entrichten.
 
+## § 245
+<!-- {"label":"§ 245","id":"NOR40178560","since":"2015-12-29","amended_by":"BGBl. I Nr. 162/2015"} -->
+
+**Schlussbestimmungen zu Art. 4 Teil 1 des Bundesgesetzes BGBl. I Nr. 162/2015 (42. Novelle)**
+§ 245. (1) Die §§ 7 Abs. 2 Z 2, 152 samt Überschrift und 241 in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015 treten mit 1. Jänner 2016 in Kraft.
+(2) Auf Immobilienfonds, in die vor dem 1. Jänner 2016 veranlagt worden ist, ist § 152 in der am 31. Dezember 2015 geltenden Fassung weiterhin anzuwenden.
+
+## § 246
+<!-- {"label":"§ 246","id":"NOR40178561","since":"2015-12-29","amended_by":"BGBl. I Nr. 162/2015"} -->
+
+**Schlussbestimmung zu Art. 4 Teil 2 des Bundesgesetzes BGBl. I Nr. 162/2015 (42. Novelle)**
+§ 246. (1) Die §§ 9 Abs. 3 lit. a, 19 Abs. 4 und 6, 26 Abs. 4, 26a Abs. 3, 49 Abs. 1, 53a Abs. 2, 56 Abs. 3 Z 3, 63 Abs. 1 Z 2 und Abs. 4, 66 Abs. 4, 70a Abs. 2 Z 2 bis 4, 93 Abs. 4, 113 Abs. 4 und 118a Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015 treten mit 1. Jänner 2016 in Kraft.
+(2) Die in den §§ 19 Abs. 4, 26 Abs. 4, 26a Abs. 3, 93 Abs. 4 und 113 Abs. 4 vorgesehenen Neuanpassungen auf Grund des Referenzbetrages erfolgen erstmals ab 1. Jänner 2017 für das Kalenderjahr 2017.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
