@@ -857,6 +857,13 @@ In der Umlagenordnung kann ferner vorgesehen werden, dass die Beiträge der Rech
 (2) Für die Schiedsgerichte der Rechtsanwaltskammern hat der jeweilige Ausschuss, für das Schiedsgericht des Österreichischen Rechtsanwaltskammertags die Vertreterversammlung eine Schiedsgerichtsordnung zu erlassen. Die Vertreterversammlung des Österreichischen Rechtsanwaltskammertags ist darüber hinaus befugt, eine Rahmenschiedsgerichtsordnung zu beschließen, in der die wesentlichen Grundsätze für die von den Rechtsanwaltskammern zu erlassenden Schiedsgerichtsordnungen festgelegt werden können.
 (3) Die Organe der Schiedsgerichte sind bei der Ausübung ihrer Funktion unabhängig und an keine Weisungen gebunden.
 
+## § 60
+<!-- {"label":"§ 60","id":"NOR40177134","since":"2015-12-29","amended_by":"BGBl. I Nr. 156/2015"} -->
+
+**X. Abschnitt**
+**Inkrafttreten und Übergangsbestimmungen ab 1. Jänner 2016**
+§ 60. § 2 Abs. 3 und § 28 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2015 treten mit 1. Jänner 2016 in Kraft. § 2 Abs. 3 Z 3 ist auf praktische Verwendungen anzuwenden, die nach dem 31. Dezember 2015 begonnen worden sind.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40063244","since":"2005-03-01"} -->
 
@@ -945,6 +952,14 @@ Mit der Vollziehung dieses Gesetzes ist der Justizminister beauftragt.
 **Umsetzung von Gemeinschaftsrecht**
 **(Anm.: aus BGBl. I Nr. 93/2003, zu den §§ 8a, 8b, 8c, 9, 9a, 12 und 21b, RGBl. Nr. 96/1868)**
 Durch Art. I (§§ 8a, 8b, 8c, 9 Abs. 4 und 5, 9a, 12 Abs. 3 und 4 sowie 21b Abs. 2 RAO) dieses Bundesgesetzes im Verein mit dem geltenden § 23 RAO und dem Bundesgesetz vom 28. Juni 1990, BGBl. Nr. 474, über das Disziplinarrecht der Rechtsanwälte und Rechtsanwaltsanwärter (Disziplinarstatut für Rechtsanwälte und Rechtsanwaltsanwärter) sowie durch Art. V (§§ 36a, 36b, 36c, 37 Abs. 4 und 5, 37a, 49 Abs. 3 und 4 sowie 117 Abs. 1 NO) dieses Bundesgesetzes im Verein mit den geltenden Bestimmungen des X. Hauptstücks der NO wird die Richtlinie 91/308/EWG des Rates, ABl. Nr. L 166 vom 28. Juni 1991, in der Fassung der Richtlinie 2001/97/EG des Europäischen Parlaments und des Rates vom 4. Dezember 2001 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche, ABl. Nr. L 344 vom 28. Dezember 2001, für den Bereich der Notare und Rechtsanwälte umgesetzt.
+
+## Art. 7
+<!-- {"label":"Art. 7","id":"NOR40177135","since":"2015-12-29"} -->
+
+**Artikel 7**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 156/2015, zu den §§ 2 und 28, RGBl. Nr. 96/1988)**
+Mit Art. 5 und 6 dieses Bundesgesetzes wird die Richtlinie 2013/55/EU zur Änderung der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen und der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems („IMI-Verordnung“), ABl. Nr. L 354 vom 28. Dezember 2013, S. 132, umgesetzt.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR40114113","since":"2009-12-31"} -->
