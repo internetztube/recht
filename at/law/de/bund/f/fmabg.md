@@ -21,16 +21,16 @@ language_status: "official"
 (3) Die Bestimmungen der Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994, sind auf die FMA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40174359","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40178073","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
-§ 2. (1) Zur Bankenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Bankwesengesetz – BWG, BGBl. Nr. 532/1993 Art. I, im Sparkassengesetz – SpG, BGBl. Nr. 64/1979, im Bausparkassengesetz – BSpG, BGBl. Nr. 532/1993 Art. III, in der Einführungsverordnung zum Hypothekenbank- und zum Pfandbriefgesetz, dRGBl. 1938 I S 1574, im Hypothekenbankgesetz, dRGBL 1899 S 375, im Pfandbriefgesetz, dRGBl. 1927 I S 492, im Bankschuldverschreibungsgesetz, RGBl. Nr. 213/1905, im Depotgesetz, BGBl. Nr. 424/1969, im E-Geldgesetz 2010, BGBl. I Nr. 107/2010 im Finanzkonglomerategesetz, BGBl. I Nr. 70/2004, im Ratingagenturenvollzugsgesetz – RAVG, BGBl. I Nr. 68/2010, im Bundesgesetz über die Sanierung und Abwicklung von Banken – BaSAG, BGBl. I Nr. 98/2014, im Einlagensicherungs- und Anlegerentschädigungsgesetz – ESAEG, BGBl. I Nr. 117/2015, im 2. Teil des Zentralverwahrer-Vollzugsgesetzes – ZvVG, BGBl. I Nr. 69/2015, Gesetz zur Schaffung einer Abbaueinheit – GSA, BGBl. I Nr. 51/2014, Bundesgesetz über Sanierungsmaßnahmen für die HYPO ALPE ADRIA BANK INTERNATIONAL AG – HaaSanG, BGBl. I Nr. 51/2014 und im Zahlungsdienstegesetz – ZaDiG, BGBl. I Nr. 66/2009 geregelt und der FMA zugewiesen sind.
-(2) Zur Versicherungsaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Versicherungsaufsichtsgesetz – VAG, BGBl. Nr. 569/1978, im Kraftfahrzeug-Haftpflichtversicherungsgesetz 1994, BGBl. Nr. 651/1994, im Bundesgesetz über die Entschädigung von Verkehrsopfern (Verkehrsopfer-Entschädigungsgesetz – VOEG), BGBl. I Nr. 37/2007, im Bundesgesetz über die zivilrechtliche Haftung für Schäden durch Radioaktivität (Atomhaftungsgesetz 1999, AtomHG 1999), BGBl. I Nr. 170/1998 im Finanzkonglomerategesetz, BGBl. I Nr. 70/2004, und im Ratingagenturenvollzugsgesetz – RAVG, BGBl. I Nr. 68/2010, geregelt und der FMA zugewiesen sind.
+§ 2. (1) Zur Bankenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Bankwesengesetz – BWG, BGBl. Nr. 532/1993 Art. I, im Sparkassengesetz – SpG, BGBl. Nr. 64/1979, im Bausparkassengesetz – BSpG, BGBl. Nr. 532/1993 Art. III, in der Einführungsverordnung zum Hypothekenbank- und zum Pfandbriefgesetz, dRGBl. 1938 I S 1574, im Hypothekenbankgesetz, dRGBL 1899 S 375, im Pfandbriefgesetz, dRGBl. 1927 I S 492, im Bankschuldverschreibungsgesetz, RGBl. Nr. 213/1905, im Depotgesetz, BGBl. Nr. 424/1969, im E-Geldgesetz 2010, BGBl. I Nr. 107/2010 im Finanzkonglomerategesetz, BGBl. I Nr. 70/2004, im Ratingagenturenvollzugsgesetz – RAVG, BGBl. I Nr. 68/2010, im Bundesgesetz über die Sanierung und Abwicklung von Banken – BaSAG, BGBl. I Nr. 98/2014, im Einlagensicherungs- und Anlegerentschädigungsgesetz – ESAEG, BGBl. I Nr. 117/2015, im 2. Teil des Zentralverwahrer-Vollzugsgesetzes – ZvVG, BGBl. I Nr. 69/2015, Gesetz zur Schaffung einer Abbaueinheit – GSA, BGBl. I Nr. 51/2014 und im Zahlungsdienstegesetz – ZaDiG, BGBl. I Nr. 66/2009 geregelt und der FMA zugewiesen sind.
+(2) Zur Versicherungsaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Versicherungsaufsichtsgesetz 2016 (VAG 2016), BGBl. I Nr. 34/2015, im Kraftfahrzeug-Haftpflichtversicherungsgesetz 1994, BGBl. Nr. 651/1994, im Bundesgesetz über die Entschädigung von Verkehrsopfern (Verkehrsopfer-Entschädigungsgesetz – VOEG), BGBl. I Nr. 37/2007, im Bundesgesetz über die zivilrechtliche Haftung für Schäden durch Radioaktivität (Atomhaftungsgesetz 1999, AtomHG 1999), BGBl. I Nr. 170/1998 im Finanzkonglomerategesetz, BGBl. I Nr. 70/2004, und im Ratingagenturenvollzugsgesetz – RAVG, BGBl. I Nr. 68/2010, geregelt und der FMA zugewiesen sind.
 (3) Zur Wertpapieraufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Wertpapieraufsichtsgesetz 2007 – WAG 2007, BGBl. I Nr. 60/2007, im Börsegesetz 1989 – BörseG, BGBl. Nr. 555/1989, im Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetz – BMSVG, BGBl. I Nr. 100/2002, im Immobilien-Investmentfondsgesetz – ImmoInvFG, BGBl. I Nr. 80/2003, im Finanzkonglomerategesetz, BGBl. I Nr. 70/2004, im Ratingagenturenvollzugsgesetz – RAVG, BGBl. I Nr. 68/2010,im Investmentfondsgesetz 2011 – InvFG 2011, BGBl. I Nr. 77/2011 Art. II, im Zentrale Gegenparteien-Vollzugsgesetz – ZGVG, BGBl. I Nr. 97/2012, im Rechnungslegungs-Kontrollgesetz – RL-KG, BGBl. I Nr. 21/2013, im Alternative Investmentfonds Manager-Gesetz – AIFMG, BGBl. I Nr. 135/2013, im 1. Teil des ZvVG, und im Kapitalmarktgesetz, BGBl. Nr. 625/1991, geregelt und der FMA zugewiesen sind.
 (4) Zur Pensionskassenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Pensionskassengesetz – PKG, BGBl. Nr. 281/1990, und im Betriebspensionsgesetz – BPG, BGBl. Nr. 282/1990, geregelt und der FMA zugewiesen sind.
 (5) Wenn die FMA erkennt, dass im Bezug auf einen Rechtsträger gemäß § 1 Finanzmarktstabilitätsgesetz (FinStaG), BGBl. I Nr. 136/2008, die Voraussetzungen des § 1 FinStaG vorliegen könnten, hat sie dies dem Bundesminister für Finanzen umgehend mitzuteilen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40163771","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
+<!-- {"label":"§ 3","id":"NOR40178074","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Haftung für die Tätigkeit der FMA**
 § 3. (1) Für die von Organen und Bediensteten der FMA in Vollziehung der in § 2 genannten Bundesgesetze zugefügten Schäden haftet der Bund nach den Bestimmungen des Amtshaftungsgesetzes – AHG, BGBl. Nr. 20/1949. Schäden im Sinne dieser Bestimmung sind solche, die Rechtsträgern unmittelbar zugefügt wurden, die der Aufsicht nach diesem Bundesgesetz unterliegen. Die FMA sowie deren Bedienstete und Organe haften dem Geschädigten nicht.
@@ -42,6 +42,10 @@ language_status: "official"
 - 1. Handlungen in Vollziehung einer Weisung oder Erfüllung eines Auftrages der Europäischen Zentralbank;
 - 2. Handlungen in Vorbereitung oder Durchführung von Entscheidungen der Europäischen Zentralbank;
 - 3. Zusammenarbeit, Informationsaustausch oder sonstige Unterstützung der Europäischen Zentralbank.
+(7) Ein auf bundesgesetzlicher Vorschrift beruhender Ersatzanspruch aus Handlungen der FMA, ihrer Organe oder ihrer Bediensteten sowie Handlungen der Abwicklungsbehörde oder ihrer Bediensteten, die im Rahmen der Verordnung (EU) Nr. 806/2014 zur Festlegung einheitlicher Vorschriften und eines einheitlichen Verfahrens für die Abwicklung von Kreditinstituten und bestimmten Wertpapierfirmen im Rahmen eines einheitlichen Abwicklungsmechanismus und eines einheitlichen Abwicklungsfonds sowie zur Änderung der Verordnung (EU) Nr. 1093/2010, ABl. Nr. L 225 vom 30.07.2014, S. 1, tätig werden, ist in folgenden Fällen ausgeschlossen:
+- 1. Handlungen aufgrund einer Weisung des Ausschusses gemäß § 2 Z 18a BaSAG;
+- 2. Handlungen in Vorbereitung oder Durchführung von Beschlüssen des Ausschusses gemäß § 2 Z 18a BaSAG;
+- 3. Handlungen im Bereich Zusammenarbeit, Informationsaustausch oder sonstige Unterstützung des Ausschusses gemäß § 2 Z 18a BaSAG.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40020489","since":"2001-08-08"} -->
@@ -144,19 +148,18 @@ Der Bundesminister für Finanzen hat vor der Abberufung eines von der Oesterreic
 § 12. Der Aufsichtsrat hat sich eine Geschäftsordnung zu geben, die der Genehmigung des Bundesministers für Finanzen bedarf. Der Aufsichtsrat hat die Dienstverträge mit den Vorstandsmitgliedern abzuschließen und den Abschlussprüfer zu bestellen. Der Aufsichtsrat ist weiters für die Entlastung der Mitglieder des Vorstandes im Zusammenhang mit der Genehmigung des Jahresabschlusses (§ 10 Abs. 2 Z 4) zuständig.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40163772","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
+<!-- {"label":"§ 13","id":"NOR40178075","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Finanzmarktstabilitätsgremium**
-§ 13. (1) Zur Stärkung der Finanzmarktstabilität, Minderung von Systemgefährdung und Reduzierung des systemischen und prozyklisch wirkenden Risikos wird beim Bundesministerium für Finanzen ein Finanzmarktstabilitätsgremium eingerichtet. Die Mitglieder und deren Stellvertreter sind durch die Bundesregierung auf Vorschlag des Bundesministers für Finanzen zu bestellen. Der Bundesminister für Finanzen hat dabei die Nominierungsrechte gemäß Abs. 4 zu beachten.
+§ 13. (1) Zur Stärkung der Finanzmarktstabilität und Reduzierung des systemischen und prozyklisch wirkenden Risikos wird beim Bundesministerium für Finanzen ein Finanzmarktstabilitätsgremium eingerichtet. Die Mitglieder und deren Stellvertreter sind durch die Bundesregierung auf Vorschlag des Bundesministers für Finanzen zu bestellen. Der Bundesminister für Finanzen hat dabei die Nominierungsrechte gemäß Abs. 4 zu beachten.
 (2) Für die Zwecke der §§ 13 bis 13b dieses Bundesgesetzes und des § 44c des Nationalbankgesetzes 1984, BGBl. Nr. 50/1984, gilt als:
 - 1. systemisches Risiko: Risiko gemäß § 2 Z 41 BWG;
 - 2. prozyklisch wirkendes Risiko: Risiko im Sinne von Art. 136 der Richtlinie 2013/36/EU;
-- 3. Bestandsgefährdung: Risiko gemäß § 22 Abs. 1 BWG;
-- 4. Systemgefährdung: Risiko gemäß § 22 Abs. 2 BWG.
+(Anm.: Z 3 und 4 aufgehoben durch BGBl. I Nr. 159/2015)
 (3) Zu den Aufgaben des Finanzmarktstabilitätsgremiums gehören insbesondere
 - 1. die Erörterung der für die Finanzmarktstabilität maßgeblichen Sachverhalte,
 - 2. die Förderung der Zusammenarbeit und des Meinungsaustausches der im Ausschuss vertretenen Institutionen in Normal- und Krisenzeiten,
-- 3. gutachterliche Äußerungen, Empfehlungen und Aufforderungen im Zusammenhang mit der Bestandsgefährdung von Instituten und einer daraus resultierenden Systemgefährdung (§ 22 Abs. 1 und 2 BWG),
+- 3. gutachterliche Äußerungen, Empfehlungen und Aufforderungen im Zusammenhang mit merklichen Änderungen in der Intensität des systemischen Risikos (§ 2 Z 41 BWG) oder von prozyklisch wirkenden Risiken (Art. 136 der Richtlinie 2013/36/EU) und zur Einschätzung möglicher erheblicher Auswirkungen auf die Finanzstabilität gemäß § 48 Abs. 2 Z 2 BaSAG oder Art. 14 Abs. 2 lit. b der Verordnung (EU) Nr. 806/2014,
 - 4. die Abgabe von Risikohinweisen und Empfehlungen gemäß § 13a Abs. 1 und 2 sowie deren Veröffentlichung gemäß § 13a Abs. 4,
 - 5. die Beratung über den Umgang mit Warnungen und Empfehlungen des Europäischen Ausschusses für Systemrisiken,
 - 6. eine jährliche Berichterstattung an den Nationalrat.
@@ -173,15 +176,15 @@ Für jeden Vertreter haben die genannten Institutionen einen im Sinne des Abs. 3
 (8) Die Mitglieder des Finanzmarktstabilitätsgremiums und die beigezogenen Sachverständigen
 - 1. sind über alle ihnen ausschließlich aus ihrer Tätigkeit im Finanzmarktstabilitätsgremium bekannt gewordenen Tatsachen, deren Geheimhaltung im Interesse der Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit, der auswärtigen Beziehungen, im wirtschaftlichen Interesse einer Körperschaft des öffentlichen Rechts, zur Vorbereitung einer Entscheidung oder im überwiegenden Interesse der Parteien eines Verwaltungsverfahrensgeboten ist, gegenüber jedermann zur Verschwiegenheit verpflichtet;
 - 2. unterliegen der Verpflichtung zur Wahrung des Bankgeheimnisses als Amtsgeheimnis gemäß § 38 Abs. 1 BWG. Die Entbindung von der Verschwiegenheitspflicht obliegt dem Bundesminister für Finanzen; § 46 Abs. 2, 3 und 4 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333/1979 sind anzuwenden.
-(9) Der Vertreter der FMA unterrichtet das Finanzmarktstabilitätsgremium regelmäßig über Beschlüsse und sonstige Entscheidungen mit Relevanz für die Finanzmarktstabilität, die Identifizierung systemischer und prozyklisch wirkender Risiken und Hinweise auf Bestands- oder Systemgefährdung und stellt auf Verlangen die erforderlich erscheinenden sachlichen Aufklärungen, Daten und Unterlagen zur Verfügung.
+(9) Der Vertreter der FMA, einschließlich in ihrer Eigenschaft als Abwicklungsbehörde, unterrichtet das Finanzmarktstabilitätsgremium regelmäßig über Beschlüsse und sonstige Entscheidungen mit Relevanz für die Finanzmarktstabilität, die Identifizierung systemischer und prozyklisch wirkender Risiken und Hinweise auf erhebliche Auswirkungen auf die Finanzstabilität gemäß § 48 Abs. 2 Z 2 BaSAG oder Art. 14 Abs. 2 lit. b der Verordnung (EU) Nr. 806/2014 und stellt auf Verlangen die erforderlich erscheinenden sachlichen Aufklärungen, Daten und Unterlagen zur Verfügung.
 (10) Das Finanzmarktstabilitätsgremium hat dem Finanzausschuss des Nationalrats und dem Bundesminister für Finanzen binnen vier Monaten nach Ende jedes Kalenderjahres einen Bericht in aggregierter Form über die Lage und Entwicklung der Finanzmarktstabilität sowie über seine Tätigkeiten im abgelaufenen Kalenderjahr zu erstatten.
 (11) Die Kosten des Finanzmarktstabilitätsgremiums werden von der Oesterreichischen Nationalbank getragen, die auch das erforderliche Personal und den Sachaufwand zur Verfügung zu stellen hat. Für die Mitgliedschaft im Finanzmarktstabilitätsgremium erfolgt kein Aufwandersatz.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40155653","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 13a","id":"NOR40178076","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Risikohinweise und Empfehlungen**
-§ 13a. (1) Stellt das Finanzmarktstabilitätsgremium Risiken im Finanzsektor fest, die eine nachteilige Rückwirkung auf die Finanzmarktstabilität haben können, hat es diese in Risikohinweisen zu adressieren. Gefahrenmomente für die Finanzmarktstabilität sind unter anderem der Aufbau und die Änderung von Systemrisiken, die Bestandsgefährdung von Instituten, eine mögliche Systemgefährdung oder prozyklisch wirkende Risiken. Risikohinweise sind konkret zu begründen.
+§ 13a. (1) Stellt das Finanzmarktstabilitätsgremium Risiken im Finanzsektor fest, die eine nachteilige Rückwirkung auf die Finanzmarktstabilität haben können, hat es diese in Risikohinweisen zu adressieren. Gefahrenmomente für die Finanzmarktstabilität sind unter anderem der Aufbau und die Änderung des systemischen Risikos (§ 2 Z 41 BWG), prozyklisch wirkender Risiken (Art. 136 der Richtlinie 2013/36/EU) oder erheblicher Auswirkungen auf die Finanzstabilität gemäß § 48 Abs. 2 Z 2 BaSAG oder Art. 14 Abs. 2 lit. b der Verordnung (EU) Nr. 806/2014. Risikohinweise sind konkret zu begründen.
 (2) Das Finanzmarktstabilitätsgremium kann die FMA in Empfehlungen auf Risiken gemäß Abs. 1 hinweisen und Maßnahmen aufzeigen, deren Durchführung für geeignet und erforderlich erachtet werden, um Gefahren für die Finanzmarktstabilität abzuwenden und das Entstehen von Risiken gemäß Abs. 1 einzudämmen.
 (3) Die FMA hat dem Finanzmarktstabilitätsgremium baldigst möglich, längstens innerhalb von drei Monaten mitzuteilen, auf welche Weise sie beabsichtigt, eine Empfehlung gemäß Abs. 2 umzusetzen. Die FMA hat das Finanzmarktstabilitätsgremium regelmäßig über den Stand der Umsetzung zu unterrichten. Sofern die FMA nicht beabsichtigt, die Empfehlung umzusetzen, hat sie dies eingehend zu begründen.
 (4) Das Finanzmarktstabilitätsgremium kann beschließen, Empfehlungen an die FMA und Risikohinweise zu veröffentlichen. Über die beabsichtigte Veröffentlichung einer Empfehlung hat es die FMA vorab zu informieren und der FMA Gelegenheit zur Stellungnahme zu geben. Von einer Veröffentlichung ist abzusehen, wenn diese die Stabilität der Finanzmärkte ernsthaft gefährden würde.
@@ -481,11 +484,11 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 § 27. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40174364","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
+<!-- {"label":"§ 28","id":"NOR40178078","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **In-Kraft-Treten und Vollziehung**
 § 28. (1) Die Bestimmungen der § 2, § 12, § 13, § 15 Abs. 1 Z 1 und Abs. 2 bis 9, § 18, § 19, § 20, § 21, § 22 und § 23 dieses Bundesgesetzes samt Überschriften treten mit 1. April 2002 in Kraft.
-(2) (Anm.: Durch Art. 2 § 2 Abs. 2 Z 78, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt.)
+(Anm.: Abs. 2 durch Art. 2 § 2 Abs. 2 Z 78, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt.)
 (3) Der Entfall von § 3, § 5 Abs. 3 und § 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2002 treten mit 1. April 2002 in Kraft.
 (4) § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2002 tritt mit 2. April 2002 in Kraft.
 (5) § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 tritt mit 1. Juli 2002 in Kraft.
@@ -512,6 +515,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 (27) § 2 Abs. 1, § 18 Abs. 1 und § 19 Abs. 1, 5 und 5c in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2014 treten mit 1. Jänner 2015 in Kraft.
 (28) § 2 Abs. 2, § 18 Abs. 1, § 19 Abs. 1, 4, 5 und 5b, § 22a Z 1 lit. g bis i, Z 2 lit. d und e, der Entfall des § 22a Z 2 lit. f, § 22a Z 3, § 22b Abs. 1, § 22c Abs. 1, § 22d Abs. 1 und § 26 Abs. 3 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 treten mit 1. Jänner 2016 in Kraft.
 (29) § 18 Abs. 1 und § 19 Abs. 1, 4, 5 und 5d in der Fassung des BGBl. I Nr. 117/2015 treten mit 1. Jänner 2016 in Kraft und sind auf Geschäftsjahre der FMA anzuwenden, die nach dem 31. Dezember 2015 beginnen.
+(30) § 19 Abs. 1, 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2015 tritt mit 1. Jänner 2016 in Kraft und ist auf Geschäftsjahre der FMA anzuwenden, die nach dem 31. Dezember 2015 beginnen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40020515","since":"2001-08-08"} -->
@@ -522,12 +526,14 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 betraut.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40174368","since":"2015-08-15"} -->
+<!-- {"label":"Art. 1","id":"NOR40178079","since":"2015-12-29"} -->
 
 **Artikel 1**
 **Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 117/2015, zu den §§ 2, 18 und 19, BGBl. I Nr. 97/2001)**
-Mit diesem Bundesgesetz werden
-- 1. die Richtlinie 2014/49/EU über Einlagensicherungssysteme, ABl. Nr. L 173 vom 12.06.2014 S. 149, zuletzt berichtigt durch ABl. Nr. L 309 vom 30.10.2014 S. 37, und
-- 2. die Richtlinie 97/9/EG über Systeme für die Entschädigung der Anleger, ABl. Nr. L 84 vom 26.03.1997 S. 22
-umgesetzt.
+**(Anm.: aus BGBl. I Nr. 159/2015, zu den §§ 2, 3, 13, 13a und 19, BGBl. I Nr. 97/2001)**
+Dieses Bundesgesetz dient dem Wirksamwerden
+- 1. der Verordnung (EU) Nr. 806/2014 zur Festlegung einheitlicher Vorschriften und eines einheitlichen Verfahrens für die Abwicklung von Kreditinstituten und bestimmten Wertpapierfirmen im Rahmen eines einheitlichen Abwicklungsmechanismus und eines einheitlichen Abwicklungsfonds sowie zur Änderung der Verordnung (EU) 1093/2010, ABl. Nr. L 225 vom 30.07.2014, S. 1,
+- 2. der Durchführungsverordnung (EU) 2015/81 des Rates vom 19. Dezember 2014 zur Festlegung einheitlicher Modalitäten für die Anwendung der Verordnung (EU) Nr. 806/2014 des Europäischen Parlaments und des Rates im Hinblick auf im Voraus erhobene Beiträge zum einheitlichen Abwicklungsfonds, ABl. Nr. L 15 vom 22.01.2015, S. 8,
+- 3. der Delegierten Verordnung (EU) 2015/63 der Kommission vom 21. Oktober 2014 zur Ergänzung der Richtlinie 2014/59/EU im Hinblick auf im Voraus erhobene Beiträge zu Abwicklungsfinanzierungsmechanismen, ABl. Nr. L 11 vom 17.01.2015, S. 44,
+- 4. und des Übereinkommens über die Übertragung von Beiträgen auf den Einheitlichen Abwicklungsfonds und über die gemeinsame Nutzung dieser Beiträge,
+- 5. und der teilweisen Umsetzung der Richtlinie 2014/17/EU über Wohnimmobilienkreditverträge für Verbraucher und zur Änderung der Richtlinien 2008/48/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010, ABl. Nr. L 60 vom 28.02.2014 S. 34, zuletzt berichtigt durch ABl. Nr. L 246 vom 23.09.2015 S. 11, hinsichtlich der aufsichtsrechtlichen Vorschriften für Kreditinstitute.
