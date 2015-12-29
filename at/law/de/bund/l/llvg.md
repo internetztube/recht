@@ -420,7 +420,7 @@ sowie § 22 Abs. 2 bis 4 des Land- und forstwirtschaftlichen Landeslehrer-Dienst
 § 30. Mit dem Inkrafttreten dieses Bundesgesetzes wird das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, aufgehoben.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40171998","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 31","id":"NOR40179109","since":"2015-12-29","amended_by":"BGBl. I Nr. 164/2015"} -->
 
 § 31. (1) Dieses Bundesgesetz tritt am 1. September 1969 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Sie treten jedoch frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
@@ -443,7 +443,13 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 (12) § 1 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2015 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (13) In der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015 treten in Kraft:
 - 1. der Entfall des § 31 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013, des § 31 Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2014 und des § 31 Abs. 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2015 mit dem der Kundmachung folgenden Tag,
-- 2. § 8 Abs. 9, 10 und 17a, § 14 Abs. 1 und 4, § 19 samt Überschrift, § 20 Abs. 8, § 28 Abs. 1 und § 32 Abs. 2 mit 1. September 2015.
+- 2. § 8 Abs. 9, 10 und 17a, § 14 Abs. 1 und 4, § 20 Abs. 8, § 28 Abs. 1 und § 32 Abs. 2 mit 1. September 2015,
+- 3. § 19 samt Überschrift mit 12. Februar 2015.
+(14) In der Fassung des Bundesgesetzes BGBl. I Nr. 164/2015 treten in Kraft:
+- 1. § 27 Abs. 1b (§ 1 Abs. 1b in der bis zum Ablauf des 31. August 2015 geltenden Fassung) mit 12. Februar 2015,
+- 2. § 2 Abs. 2a mit 1. September 2015,
+- 3. § 19 Abs. 1, § 20 Abs. 5 bis 7, § 21 Abs. 2, § 22 Abs. 2, § 23 Abs. 2, § 24 Abs. 4 und § 25 Abs. 1 und 2 mit 1. Jänner 2016,
+- 4. § 20 Abs. 4 mit 1. September 2019.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40171988","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
