@@ -13,11 +13,17 @@ language_status: "official"
 # Nationalbankgesetz 1984
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40155703","since":"2013-08-08"} -->
+<!-- {"label":"Art. 1","id":"NOR40178096","since":"2015-12-29"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 184/2013, zu den §§ 38 und 44c, BGBl. Nr. 50/1984)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.6.2013 S. 338, und zur Anpassung des Aufsichtsrechts an die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.6.2013 S. 1, sowie der Umsetzung der Richtlinie 2011/89/EU zur Änderung der Richtlinien 98/78/EG, 2002/87/EG, 2006/48/EG und 2009/138/EG hinsichtlich der zusätzlichen Beaufsichtigung der Finanzunternehmen eines Finanzkonglomerats, ABl. Nr. L 326 vom 8.12.2011 S. 113.
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 159/2015, zu § 44c, BGBl. Nr. 50/1984)**
+Dieses Bundesgesetz dient dem Wirksamwerden
+- 1. der Verordnung (EU) Nr. 806/2014 zur Festlegung einheitlicher Vorschriften und eines einheitlichen Verfahrens für die Abwicklung von Kreditinstituten und bestimmten Wertpapierfirmen im Rahmen eines einheitlichen Abwicklungsmechanismus und eines einheitlichen Abwicklungsfonds sowie zur Änderung der Verordnung (EU) 1093/2010, ABl. Nr. L 225 vom 30.07.2014, S. 1,
+- 2. der Durchführungsverordnung (EU) 2015/81 des Rates vom 19. Dezember 2014 zur Festlegung einheitlicher Modalitäten für die Anwendung der Verordnung (EU) Nr. 806/2014 des Europäischen Parlaments und des Rates im Hinblick auf im Voraus erhobene Beiträge zum einheitlichen Abwicklungsfonds, ABl. Nr. L 15 vom 22.01.2015, S. 8,
+- 3. der Delegierten Verordnung (EU) 2015/63 der Kommission vom 21. Oktober 2014 zur Ergänzung der Richtlinie 2014/59/EU im Hinblick auf im Voraus erhobene Beiträge zu Abwicklungsfinanzierungsmechanismen, ABl. Nr. L 11 vom 17.01.2015, S. 44,
+- 4. und des Übereinkommens über die Übertragung von Beiträgen auf den Einheitlichen Abwicklungsfonds und über die gemeinsame Nutzung dieser Beiträge,
+- 5. und der teilweisen Umsetzung der Richtlinie 2014/17/EU über Wohnimmobilienkreditverträge für Verbraucher und zur Änderung der Richtlinien 2008/48/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010, ABl. Nr. L 60 vom 28.02.2014 S. 34, zuletzt berichtigt durch ABl. Nr. L 246 vom 23.09.2015 S. 11, hinsichtlich der aufsichtsrechtlichen Vorschriften für Kreditinstitute.
 
 ## Art. 1 § 1
 <!-- {"label":"Art. 1 § 1","id":"NOR40130219","since":"2011-08-01","amended_by":"BGBl. I Nr. 50/2011"} -->
@@ -328,15 +334,21 @@ zu erstatten und die diesbezüglich geforderten Unterlagen vorzulegen.
 (3) Die Oesterreichische Nationalbank hat auf dem Gebiet der Finanzmarktstabilität dem Bundesminister für Finanzen und der FMA Beobachtungen und Feststellungen grundsätzlicher Art oder besonderer Bedeutung mitzuteilen und auf Verlangen die erforderlich erscheinenden sachlichen Aufklärungen zu geben und Unterlagen zur Verfügung zu stellen sowie Gutachten zu erstatten.
 
 ## Art. 8 § 44c
-<!-- {"label":"Art. 8 § 44c","id":"NOR40155702","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"Art. 8 § 44c","id":"NOR40178095","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Wahrung der Finanzmarktstabilität**
-§ 44c. Die Oesterreichische Nationalbank trägt unbeschadet § 44b im Inland zur Wahrung der Finanzmarktstabilität, Minderung der Systemgefährdung und Reduzierung des systemischen und prozyklisch wirkenden Risikos bei, indem sie insbesondere
+§ 44c. (1) Die Oesterreichische Nationalbank trägt unbeschadet § 44b im Inland zur Wahrung der Finanzmarktstabilität und Reduzierung des systemischen und prozyklisch wirkenden Risikos bei, indem sie insbesondere
 - 1. für die Finanzmarktstabilität und die Reduzierung des systemischen Risikos maßgebliche Sachverhalte im Finanzmarkt analysiert und Gefahren identifiziert, die die Finanzmarktstabilität beeinträchtigen könnten,
-- 2. dem Finanzmarktstabilitätsgremium Beobachtungen und Feststellungen grundsätzlicher Art oder besonderer Bedeutung mitteilt und auf Verlangen die erforderlich erscheinenden sachlichen Aufklärungen gibt, Unterlagen zur Verfügung stellt sowie Gutachten erstellt,
+- 2. dem Finanzmarktstabilitätsgremium Beobachtungen und Feststellungen grundsätzlicher Art oder von besonderer Bedeutung mitteilt und auf Verlangen die erforderlich erscheinenden sachlichen Aufklärungen gibt, Unterlagen zur Verfügung stellt sowie Gutachten erstellt,
 - 3. dem Finanzmarktstabilitätsgremium die Abgabe von Empfehlungen an die FMA (§ 13a des Finanzmarktaufsichtsbehördengesetzes (FMABG), BGBl. Nr. 97/2001) und Risikohinweisen vorschlägt,
 - 4. die Umsetzungsmaßnahmen der FMA analysiert und dem Finanzmarktstabilitätsgremium ihre Einschätzung mitteilt,
 - 5. jährlich einen Bericht über die Lage und die Entwicklung der Finanzmarktstabilität vorbereitet und dem Finanzmarktstabilitätsgremium zur Erfüllung seiner Berichtspflicht gemäß § 13 Abs. 10 FMABG zur Verfügung stellt.
+(2) Die Oesterreichische Nationalbank kann im Internet folgende allgemeinen Informationen veröffentlichen und regelmäßig aktualisieren:
+- 1. Vorgaben, an denen sich die Oesterreichischen Nationalbank bei der Analyse und der Erstellung von Gutachten zu systemisch und prozyklisch wirkenden Risiken orientiert;
+- 2. Kriterien und Parameter, die bei der Ermittlung und Messung systemischer und prozyklisch wirkender Risiken berücksichtigt werden und deren Gewichtung;
+- 3. Schwellenwerte und Indizes, die als Indikatoren für die Ausprägung von Risiken als Referenzwerte dienen;
+- 4. Risikoarten, die geeignet sind, quantitative und qualitative Aussagen zur Ausprägung des systemischen und prozyklisch wirkenden Risikos zu treffen; und
+- 5. Verweise auf Vorgaben, Leitlinien und Empfehlungen des FMSG, der EBA, dem ESRB, der EK, der EZB oder dem Ausschuss (§ 2 Z 18a BaSAG) die in den Veröffentlichungen zu den Z 1 bis 4 berücksichtigt wurden.
 
 ## Art. 8 § 44d
 <!-- {"label":"Art. 8 § 44d","id":"NOR40171493","since":"2015-06-19","amended_by":"BGBl. I Nr. 68/2015"} -->
