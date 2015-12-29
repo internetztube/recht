@@ -1383,7 +1383,7 @@ Die in Z 1 bis 3 genannten Daten werden für jede Person oder jedes Unternehmen 
 § 119q. Der Bundesminister für Finanzen kann durch Verordnung im Einvernehmen mit dem jeweils in seinem Wirkungsbereich berührten Bundesminister auch andere Behörden ermächtigen, Daten im Zollinformationssystem und Aktennachweissystem zu verwenden, sofern und in dem Umfang diese im Rahmen ihrer gesetzlichen Aufgaben zur Verhinderung, Ermittlung und Verfolgung von Handlungen, die der Zoll- oder Agrarregelung zuwiderlaufen, tätig werden.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40166823","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 120","id":"NOR40178692","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **Abschnitt H**
 **Inkrafttreten, Übergangs- und Schlußbestimmungen**
@@ -1409,6 +1409,7 @@ Die in Z 1 bis 3 genannten Daten werden für jede Person oder jedes Unternehmen 
 (1s) § 29 Abs. 1 und § 35 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 (1t) Die §§ 85a bis 85f in der Fassung des BGBl. I Nr. 14/2013 treten mit 1. Jänner 2014 in Kraft.
 (1u) Die §§ 6a, 54a, 55, 85b, 98, 101 und 119a bis 119q in der Fassung des BGBl. I Nr. 105/2014 und die Aufhebung des § 15a treten mit 1. Jänner 2015 in Kraft.
+(1v) § 1 Abs. 1, 2 und 4, § 2 Abs. 1 und 2, § 2a Abs. 1 und 4, § 4 Abs. 1 und 2, § 8 Abs. 2, § 10 Abs. 1 und 3, § 11 Abs. 7, 8, 9 sowie die Überschrift, § 13 Abs. 1, § 20 Abs. 2 und Abs. 5, § 21 Abs. 1, § 23 Abs. 1 und 2, § 24 Abs. 1, die Überschrift zu § 26, § 27 Abs. 1, § 30 Abs. 2, § 31 Abs. 3, § 32 Abs. 2 und 5, § 33 Abs. 1, die Überschrift zu § 34, der Abschnitt D, § 86 Abs. 1 und 3, § 87 Abs. 4, § 96, § 98 Abs. 1, 2, 4 und 5, § 99 Abs. 1, § 104 Abs. 1, § 105, § 106 Abs. 1, 2, 3 sowie die Überschrift, § 108 Abs. 1 und 2, sowie § 119, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015, treten mit 1. Mai 2016 in Kraft. Die §§ 121 bis 133 treten mit 1. Mai 2016 außer Kraft.
 (2) Gleichzeitig treten außer Kraft:
 - 1. das Zollgesetz 1988, BGBl. Nr. 644, in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993,
 - 2. das Wertzollgesetz 1980, BGBl. Nr. 221/1980, in der Fassung des Bundesgesetzes BGBl. Nr. 377/1989,
