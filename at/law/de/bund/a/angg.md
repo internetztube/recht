@@ -330,22 +330,22 @@ Trifft beide Teile ein Verschulden an dem Rücktritt oder der vorzeitigen Lösun
 (2) Die Frist beginnt bei Ansprüchen der erstgenannten Art mit dem Ablaufe des Tages, an dem der Austritt oder die Entlassung stattfand, bei Ansprüchen der letztgenannten Art mit dem Ablaufe des Tages, an dem der Dienstantritt hätte erfolgen sollen.
 
 ## Art. 1 § 36
-<!-- {"label":"Art. 1 § 36","id":"NOR40075899","since":"2006-03-17","amended_by":"BGBl. I Nr. 35/2006"} -->
+<!-- {"label":"Art. 1 § 36","id":"NOR40177169","since":"2015-12-29","amended_by":"BGBl. I Nr. 152/2015"} -->
 
 **Konkurrenzklausel.**
 § 36. (1) Eine Vereinbarung, durch die der Angestellte für die Zeit nach der Beendigung des Dienstverhältnisses in seiner Erwerbstätigkeit beschränkt wird (Konkurrenzklausel), ist nur insoweit wirksam, als:
 - 1. der Angestellte im Zeitpunkt des Abschlusses der Vereinbarung nicht minderjährig ist;
 - 2. sich die Beschränkung auf die Tätigkeit des Angestellten in dem Geschäftszweig des Dienstgebers bezieht und den Zeitraum eines Jahres nicht übersteigt; und
 - 3. die Beschränkung nicht nach Gegenstand, Zeit oder Ort und im Verhältnis zu dem geschäftlichen Interesse, das der Dienstgeber an ihrer Einhaltung hat, eine unbillige Erschwerung des Fortkommens des Angestellten enthält.
-(2) Eine Vereinbarung nach Abs. 1 ist unwirksam, wenn sie im Rahmen eines Dienstverhältnisses getroffen wird, bei dem das für den letzten Monat des Dienstverhältnisses gebührende Entgelt das Siebzehnfache der Höchstbeitragsgrundlage nach § 45 ASVG nicht übersteigt.
+(2) Eine Vereinbarung nach Abs. 1 ist unwirksam, wenn sie im Rahmen eines Dienstverhältnisses getroffen wird, bei dem das für den letzten Monat des Dienstverhältnisses gebührende Entgelt das Zwanzigfache der Höchstbeitragsgrundlage nach § 45 ASVG nicht übersteigt. Allfällige Sonderzahlungen sind bei der Ermittlung des Entgelts im Sinne des ersten Satzes außer Acht zu lassen.
 
 ## Art. 1 § 37
-<!-- {"label":"Art. 1 § 37","id":"NOR12092406","since":"1921-07-01"} -->
+<!-- {"label":"Art. 1 § 37","id":"NOR40177170","since":"2015-12-29","amended_by":"BGBl. I Nr. 152/2015"} -->
 
 **§ 37.**
 (1) Hat der Dienstgeber durch schuldbares Verhalten dem Angestellten begründeten Anlaß zum vorzeitigen Austritt oder zur Kündigung des Dienstverhältnisses gegeben, so kann er die durch die Konkurrenzklausel begründeten Rechte gegen den Angestellten nicht geltend machen.
 (2) Das gleiche gilt, wenn der Dienstgeber das Dienstverhältnis löst, es sei denn, daß der Angestellte durch schuldbares Verhalten hiezu begründeten Anlaß gegeben oder daß der Dienstgeber bei der Auflösung des Dienstverhältnisses erklärt hat, während der Dauer der Beschränkung dem Angestellten das ihm zuletzt zukommende Entgelt zu leisten.
-(3) Hat der Angestellte für den Fall des Zuwiderhandelns gegen die Konkurrenzklausel eine Konventionalstrafe versprochen, so kann der Dienstgeber nur die verwirkte Konventionalstrafe verlangen. Der Anspruch auf Erfüllung oder auf Ersatz eines weiteren Schadens ist ausgeschlossen.
+(3) Eine für den Fall des Zuwiderhandelns gegen die Konkurrenzklausel vereinbarte Konventionalstrafe ist nur insoweit wirksam, als diese das Sechsfache des für den letzten Monat des Dienstverhältnisses gebührenden Nettomonatsentgelts nicht übersteigt. Allfällige Sonderzahlungen sind bei der Berechnung des Nettoentgelts im Sinne des ersten Satzes außer Acht zu lassen. Hat der/die Angestellte für den Fall des Zuwiderhandelns gegen die Konkurrenzklausel eine Konventionalstrafe versprochen, so kann der/die Dienstgeber/in nur die verwirkte Konventionalstrafe verlangen. Der Anspruch auf Erfüllung oder auf Ersatz eines weiteren Schadens ist ausgeschlossen.
 
 ## Art. 1 § 38
 <!-- {"label":"Art. 1 § 38","id":"NOR12092407","since":"1921-07-01"} -->
@@ -417,7 +417,7 @@ Unberührt bleiben:
 - 2. Die Bestimmungen des Gesetzes vom 30. Juli 1919, St. G. Bl. Nr. 410, betreffend die Schaffung einer Gehaltskasse zur Sicherung von Dienstaltersbezügen der in den öffentlichen und Anstaltsapotheken angestellten Pharmazeuten.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR40119879","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"Art. 10","id":"NOR40177171","since":"2015-12-29","amended_by":"BGBl. I Nr. 152/2015"} -->
 
 **Artikel X.**
 (1) Dieses Gesetz tritt am 1. Juli 1921 in Wirksamkeit. Es findet auf die an diesem Tage bestehenden Dienstverhältnisse auch dann Anwendung, wenn die Kündigung nach Kundmachung des Gesetzes erfolgt ist.
@@ -432,6 +432,8 @@ Unberührt bleiben:
 - 9. § 23a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2004 tritt mit 1. Jänner 2005 in Kraft.
 - 10. § 36 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2006 tritt mit dem der Kundmachung folgenden Tag in Kraft und gilt für nach dem In-Kraft-Treten dieses Bundesgesetzes neu abgeschlossene Vereinbarungen über eine Konkurrenzklausel.
 - 11. Die §§ 30 Abs. 4 und 31 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft.
+- 12. Die §§ 8 Abs. 4 und 23a Abs. 1 Z 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2015 treten mit 1. Jänner 2016 in Kraft.
+- 13. Die §§ 36 Abs. 2 und 37 Abs. 3 der Fassung des Bundesgesetzes BGBl. I Nr. 152/2015 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft und gelten für nach dem Inkrafttreten neu abgeschlossene Vereinbarungen über eine Konkurrenzklausel.
 ______________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 

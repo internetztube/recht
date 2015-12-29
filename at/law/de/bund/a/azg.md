@@ -1007,7 +1007,7 @@ S. 415/1944.
 (4) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz ist auch mit der Vollziehung der Verordnung (EG) Nr. 561/2006 und der Verordnung (EWG) Nr. 3821/85 betraut.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40166358","since":"2014-12-17","amended_by":"BGBl. I Nr. 94/2014"} -->
+<!-- {"label":"§ 34","id":"NOR40177209","since":"2015-12-29","amended_by":"BGBl. I Nr. 152/2015"} -->
 
 **Inkrafttreten von Novellen**
 § 34. (1) § 11 in der Fassung des Bundesgesetzes BGBl. Nr. 473/1992 tritt mit 1. Jänner 1993 in Kraft.
@@ -1039,3 +1039,5 @@ S. 415/1944.
 (27) § 26 Abs. 3, 5, 5a, 8 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2014 tritt mit 1. Jänner 2015 in Kraft. Mit diesem Zeitpunkt entfällt § 11 Abs. 8 bis 10.
 (28) § 13 Abs. 1 Z 4 und 5 sowie § 32c Abs. 9 treten mit 2. März 2015 in Kraft.
 (29) § 13 Abs. 1 Z 2 sowie Abs. 3, § 15e Abs. 1, § 17 Abs. 1, § 17a Abs. 1 Z 2 und Abs. 2, § 24 Z 4, § 28 Abs. 5 Z 6 und 8 sowie § 33 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2014 treten am Tag des Inkrafttretens der Durchführungsrechtsakte der Kommission der Europäischen Union gemäß Art. 4 Abs. 8, 6 Abs. 5, 11 Abs. 1, 12 Abs. 7, 14, 21 Abs. 3, 22 Abs. 5, 31 Abs. 5 sowie 39 Abs. 3 der Verordnung (EU) Nr. 165/2014 in Kraft, frühestens jedoch mit 2. März 2016. Gleiches gilt für das Außerkrafttreten von § 32c Abs. 9. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat den Zeitpunkt des Inkrafttretens der genannten Durchführungsrechtsakte im Bundesgesetzblatt I kundzumachen. (Anm.: vgl. K, BGBl. I Nr. 42/2016)
+(30) § 12, § 15 Abs. 1 (Anm.: richtig: Abs. 1a), § 15d, § 19d Abs. 2a, § 20 Abs. 1, § 20b Abs. 1 und 6, § 26 Abs. 2a, § 27 Abs. 3 sowie § 28 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2015 treten mit 1. Jänner 2016 in Kraft.
+(31) § 18e Abs. 1 Z 1 und 1a, Abs. 2 Z 1 und 2 sowie Abs. 3 und 4, § 24 Z 5 und § 28 Abs. 7 Z 2 in der Fassung BGBl. I Nr. 152/2015 treten mit 18. Februar 2016 in Kraft. Gleichzeitig tritt § 18e Abs. 5 außer Kraft.
