@@ -172,7 +172,7 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 (Anm.: Z 76 aufgehoben durch BGBl. I Nr. 184/2013)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40174429","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
+<!-- {"label":"§ 3","id":"NOR40178008","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Ausnahmen**
 § 3. (1) Die Bestimmungen dieses Bundesgesetzes und der Verordnung (EU) Nr. 575/2013 finden keine Anwendung auf
@@ -216,19 +216,19 @@ und für die nicht auf deren Antrag mit Bescheid der FMA festgestellt wurde, das
 - 7. AIFM gemäß Art. 2 Abs. 1 Buchstaben a bis c der Richtlinie 2011/61/EU, soweit sie den Umfang ihrer Zulassung gemäß dieser Richtlinie nicht überschreiten.
 (4) Auf Kreditinstitute, die zum Betrieb des Investmentgeschäftes berechtigt sind, sind die §§ 4 und 5 sowie die übrigen Bestimmungen dieses Bundesgesetzes nur soweit anzuwenden, wie das InvFG 2011 dies anordnet; Abs. 8 ist anzuwenden.
 (4a) Für Kreditinstitute, die zum Betrieb des Immobilienfondsgeschäfts gemäß § 1 Abs. 1 Z 13a berechtigt sind, gilt, dass
-- 1. die §§ 22 bis 24a, 27a, 39 Abs. 3 und Abs. 4, 39a, 43 Abs. 1a, 57 Abs. 5 sowie 74 Abs. 1 in Verbindung mit 74 Abs. 6 Z 3 lit. a dieses Bundesgesetzes und die Teile 3, 5, 6, 7 und 8 der Verordnung (EU) Nr. 575/2013 nicht anwendbar sind;
+- 1. die §§ 22a bis 24a, 27a, 39 Abs. 3 und Abs. 4, 39a, 43 Abs. 1a, 57 Abs. 5 sowie 74 Abs. 1 in Verbindung mit 74 Abs. 6 Z 3 lit. a dieses Bundesgesetzes und die Teile 3, 5, 6, 7 und 8 der Verordnung (EU) Nr. 575/2013 nicht anwendbar sind;
 - 2. die Eigenmittel unabhängig von der Eigenmittelanforderung zu keiner Zeit unter den gemäß § 9 Abs. 5 Z 1 WAG 2007 zu ermittelnden Betrag absinken dürfen.
 (5) Soweit die ausschließliche Geschäftstätigkeit einer Verbriefungsspezialgesellschaft in der Ausgabe von Schuldverschreibungen, in der Aufnahme von Krediten, im Abschluss von Sicherungsgeschäften sowie im Abschluss auf diese Geschäftstätigkeit bezogener Hilfsgeschäfte besteht, um Forderungen gemäß Art. 5 Nummer 1 der Verordnung (EU) Nr. 575/2013 eines Originators zu erwerben oder mit solchen Forderungen verbundene Risiken zu übernehmen, stellt diese Geschäftstätigkeit kein Bankgeschäft dar; jedoch hat die Verbriefungsspezialgesellschaft hinsichtlich Forderungen gemäß Art. 5 Nummer 1 der Verordnung (EU) Nr. 575/2013, deren Originator ein Kreditinstitut ist, § 38 in gleicher Weise einzuhalten wie das als Originator fungierende Kreditinstitut und das Kreditinstitut, dem die Verwaltung der Forderungen übertragen ist.
 (6) Auf Kreditinstitute, die aufgrund ihrer Satzung ausschließlich Schuldverschreibungen treuhändig für Rechnung anderer Kreditinstitute ausgeben, wobei das emittierende Kreditinstitut nur das Gestionsrisiko trägt, sind § 1a Abs. 2 und die §§ 23 bis 24a nicht anzuwenden.
 (7) Für Kreditinstitute, die zum Betrieb des Betrieblichen Vorsorgekassengeschäfts berechtigt sind, gilt, dass
 - a) § 5 Abs. 1 Z 5 mit der Maßgabe anzuwenden ist, dass an die Stelle von 5 Millionen Euro Anfangskapital 1,5 Millionen Euro treten;
 - b) § 69a Abs. 2 mit der Maßgabe anzuwenden ist, dass bei der Berechnung der Kostenzahl das im Quartalsausweis gemäß § 39 BMSVG für das letztvorangegangene vierte Quartal eines Kalenderjahres ausgewiesene Eigenmittelerfordernis gemäß § 20 BMSVG mitheranzuziehen ist;
-- c) § 1 Abs. 3, §§ 22 bis 24a, § 27a, § 39a, § 43 Abs. 1a, § 57 Abs. 5, § 74 Abs. 1 in Verbindung mit Abs. 6 Z 3 lit. a dieses Bundesgesetzes und Art. 89 bis 91 sowie Teil 3, 5, 6, 7 und 8 der Verordnung (EU) Nr. 575/2013 nicht anzuwenden sind sowie Teil 4 der Verordnung (EU) Nr. 575/2013 nicht auf die Aktiva der Veranlagungsgemeinschaft anzuwenden ist;
+- c) § 1 Abs. 3, §§ 22a bis 24a, § 27a, § 39a, § 43 Abs. 1a, § 57 Abs. 5, § 74 Abs. 1 in Verbindung mit Abs. 6 Z 3 lit. a dieses Bundesgesetzes und Art. 89 bis 91 sowie Teil 3, 5, 6, 7 und 8 der Verordnung (EU) Nr. 575/2013 nicht anzuwenden sind sowie Teil 4 der Verordnung (EU) Nr. 575/2013 nicht auf die Aktiva der Veranlagungsgemeinschaft anzuwenden ist;
 - d) unabhängig von den Eigenmittelanforderungen gemäß lit. a und § 20 BMSVG die Eigenmittel der BV-Kasse zu keiner Zeit unter den gemäß § 9 Abs. 5 Z 1 WAG 2007 zu ermittelnden Betrag absinken dürfen, wobei zur Ermittlung der Betriebsaufwendungen Anlage 1 zu § 40 BMSVG, Formblatt B, Position B.2. heranzuziehen ist;
 - e) § 5 Abs. 1 Z 9a, § 28a Abs. 5 Z 5, § 29 und § 42 Abs. 6 mit der Maßgabe anzuwenden sind, dass bei der Ermittlung der Bilanzsumme das der Veranlagungsgemeinschaft zugeordnete Vermögen nicht einzurechnen ist.
 (8) Für Kreditinstitute, die zum Betrieb des Investmentgeschäfts, des Immobilienfondsgeschäfts oder des Betrieblichen Vorsorgekassengeschäfts berechtigt sind, findet § 70 Abs. 1 Z 3 derart Anwendung, dass Vor-Ort-Prüfungen von der FMA durchzuführen sind; die Vor-Ort-Prüfung umfasst auch die jeweiligen Depotbanken im Hinblick auf die Einhaltung der Bestimmungen des InvFG 2011, ImmoInvFG oder BMSVG. § 70 Abs. 1a und 1b und § 79 Abs. 4 sind für diese Kreditinstitute nicht anwendbar. § 79 Abs. 4a ist mit der Maßgabe anwendbar, dass nur Satz eins bis drei und der letzte Satz gelten.
 (9) In Bezug auf die Einhaltung der § 39 Abs. 2b Z 11, §§ 40 bis 41 sowie der Verordnung (EG) 1781/2006 findet § 70 Abs. 1 Z 3 derart Anwendung, dass Vor-Ort-Prüfungen von der FMA durchzuführen sind. § 70 Abs. 1a und 1b sowie § 79 Abs. 4 sind diesbezüglich nicht anwendbar.
-(10) Für Kreditinstitute, die keine CRR-Kreditinstitute sind, sind hinsichtlich der Entgegennahme von Geldern aus notariellen Treuhandschaften gemäß § 109a Notariatsordnung, RGBl. Nr. 75/1871, der Durchführung des in diesem Zusammenhang stehenden Girogeschäfts sowie der Veranlagung dieser Gelder Teil 3, 4, 6 und 7 der Verordnung (EU) Nr. 575/2013 sowie die §§ 22 bis 24a nicht anzuwenden.
+(10) Für Kreditinstitute, die keine CRR-Kreditinstitute sind, sind hinsichtlich der Entgegennahme von Geldern aus notariellen Treuhandschaften gemäß § 109a Notariatsordnung, RGBl. Nr. 75/1871, der Durchführung des in diesem Zusammenhang stehenden Girogeschäfts sowie der Veranlagung dieser Gelder Teil 3, 4, 6 und 7 der Verordnung (EU) Nr. 575/2013 sowie die §§ 22a bis 24a nicht anzuwenden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40174430","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
@@ -446,7 +446,7 @@ In gleicher Weise sind je nach der ausgeübten Geschäftstätigkeit die übrigen
 In gleicher Weise sind je nach der ausgeübten Geschäftstätigkeit die übrigen in § 69 genannten Bundesgesetze und Verordnungen und die auf Grund der vorgenannten Bestimmungen erlassenen Verordnungen und Bescheide einzuhalten.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40174433","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
+<!-- {"label":"§ 15","id":"NOR40178009","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Aufsicht im Rahmen der Niederlassungs- und Dienstleistungsfreiheit**
 § 15. (1) Verletzt ein Kreditinstitut, das seine Tätigkeiten in Österreich durch eine Zweigstelle gemäß Art. 4 Abs. 1 Nummer 17 der Verordnung (EU) Nr. 575/2013 oder im Wege des freien Dienstleistungsverkehrs erbringt, Bestimmungen der Verordnung (EU) Nr. 575/2013, der §§ 27a, 31 bis 41, 44 Abs. 3 bis 6, 60 bis 63, 65 Abs. 3a, 66 bis 68, 74 bis 75, 93 Abs. 1, 94 und 95 Abs. 3 und 4 oder der übrigen in § 69 genannten Bundesgesetze und Verordnungen oder auf Grund der vorgenannten Vorschriften erlassene Verordnungen und Bescheide, oder besteht ein erhebliches Risiko einer solchen Verletzung, so hat die FMA, unbeschadet der Anwendung der §§ 96 bis 98 und 99 Z 7, die zuständigen Behörden des Herkunftsmitgliedstaates unverzüglich davon in Kenntnis zu setzen und dazu aufzufordern, unverzüglich geeignete Maßnahmen zu setzen, damit das betroffene Kreditinstitut den rechtswidrigen Zustand beendet oder Maßnahmen ergreift, um dem Risiko einer Rechtsverletzung entgegen zu wirken.
@@ -454,7 +454,7 @@ In gleicher Weise sind je nach der ausgeübten Geschäftstätigkeit die übrigen
 (2) Verletzt das Kreditinstitut gemäß Abs. 1 trotz der vom Herkunftmitgliedstaat gesetzten oder zu setzenden Maßnahmen weiter die im Abs. 1 genannten Bestimmungen, so hat die FMA unter gleichzeitiger Verständigung der zuständigen Behörden des Herkunftmitgliedstaates, der Europäischen Kommission und der EBA
 - 1. den verantwortlichen Leitern der Zweigstelle des Kreditinstitutes die Geschäftsführung ganz oder teilweise zu untersagen und/oder
 - 2. bei weiteren Verstößen die Aufnahme neuer Geschäftstätigkeiten in Österreich zu untersagen.
-(3) Bei dringender Gefahr für die Erfüllung der Verpflichtungen des Kreditinstitutes gemäß Abs. 1 gegenüber seinen Gläubigern, insbesondere für die Sicherheit der ihm anvertrauten Vermögenswerte, den Schutz der gemeinsamen Interessen der Einleger oder Anleger, bei systemischem Risiko, Bestands- oder Systemgefährdung oder zur Gewährleistung der Stabilität des österreichischen Finanzsystems, kann die FMA, sofern die zuständigen Behörden des Herkunftsmitgliedstaates noch keine Maßnahmen ergriffen oder Sanierungsmaßnahmen gemäß Art. 2 der Richtlinie 2001/24/EG über die Sanierung und Liquidation von Kreditinstituten, ABl. Nr. L 125 vom 05.05.2001 S. 15 gesetzt haben, zur Abwendung dieser Gefahr befristete Maßnahmen nach Abs. 2 Z 1 und 2 durch Bescheid unter gleichzeitiger Information der zuständigen Behörden des Herkunftsmitgliedstaates, der Europäischen Kommission und der EBA anordnen, die spätestens 18 Monate nach Wirksamkeitsbeginn außer Kraft treten. Die Sicherungsmaßnahmen
+(3) Bei dringender Gefahr für die Erfüllung der Verpflichtungen des Kreditinstitutes gemäß Abs. 1 gegenüber seinen Gläubigern, insbesondere für die Sicherheit der ihm anvertrauten Vermögenswerte, den Schutz der gemeinsamen Interessen der Einleger oder Anleger, bei systemischem oder prozyklisch wirkendem Risiko oder zur Gewährleistung der Stabilität des österreichischen Finanzsystems, kann die FMA, sofern die zuständigen Behörden des Herkunftsmitgliedstaates noch keine Maßnahmen ergriffen oder Sanierungsmaßnahmen gemäß Art. 2 der Richtlinie 2001/24/EG über die Sanierung und Liquidation von Kreditinstituten, ABl. Nr. L 125 vom 05.05.2001 S. 15 gesetzt haben, zur Abwendung dieser Gefahr befristete Maßnahmen nach Abs. 2 Z 1 und 2 durch Bescheid unter gleichzeitiger Information der zuständigen Behörden des Herkunftsmitgliedstaates, der Europäischen Kommission und der EBA anordnen, die spätestens 18 Monate nach Wirksamkeitsbeginn außer Kraft treten. Die Sicherungsmaßnahmen
 - 1. dürfen keine diskriminierende oder restriktive Behandlung aufgrund der Zulassung des Kreditinstitutes in einem anderen Mitgliedstaat enthalten;
 - 2. müssen in einem angemessenen Verhältnis gemäß dem im ersten Satz des Abs. 3 verfolgten Zweck stehen;
 - 3. dürfen nicht zu einer Bevorzugung der Gläubiger des Kreditinstitutes in Österreich gegenüber den Gläubigern in anderen Mitgliedstaaten führen;
@@ -603,32 +603,10 @@ Die FMA hat bei der Erlassung einer Verordnung gemäß erstem Satz Art. 101 Abs.
 (2) Die FMA hat durch Verordnung die Prozentsätze und Faktoren nach Art. 465 Abs. 2, Art. 467 Abs. 3, Art. 468 Abs. 2 UA 1, Art. 468 Abs. 3, Art. 478 Abs. 3, Art. 479 Abs. 4, Art. 480 Abs. 3, Art. 481 Abs. 5 und Art. 486 Abs. 6 der Verordnung (EU) Nr. 575/2013 festzulegen und dabei auf das volkswirtschaftliche Interesse an einem funktionsfähigen Bankwesen und auf die Finanzmarktstabilität Bedacht zu nehmen. Vor Erlassung einer solchen Verordnung hat die FMA die Zustimmung des Bundesministers für Finanzen einzuholen.
 (3) Die FMA hat bei der Erlassung einer Verordnung technische Regulierungs- und Durchführungsstandards gemäß Art. 10 und 15 der Verordnung (EU) Nr. 1093/2010 zu berücksichtigen, die im inhaltlichen Zusammenhang mit den in Abs. 1 und 2 angeführten Bestimmungen der Verordnung (EU) Nr. 575/2013 stehen.
 
-## § 22
-<!-- {"label":"§ 22","id":"NOR40166926","since":"2015-01-01"} -->
+## § 22a
+<!-- {"label":"§ 22a","id":"NOR40234645","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **V. Abschnitt: Makroprudenzielle Aufsicht**
-**Bestands- und Systemgefährdung**
-§ 22. (1) Bestandsgefährdung ist die Gefahr eines insolvenzbedingten Zusammenbruchs des Kreditinstituts für den Fall des Unterbleibens korrigierender Maßnahmen. Eine Bestandsgefährdung ist anzunehmen, wenn
-- 1. das verfügbare harte Kernkapital gemäß Art. 50 der Verordnung (EU) Nr. 575/2013 das Erfordernis für das harte Kernkapital zu weniger als 90 vH erfüllt;
-- 2. die verfügbaren Eigenmittel gemäß Art. 92 der Verordnung (EU) Nr. 575/2013 das Erfordernis für die Eigenmittel zu weniger als 90 vH erfüllen;
-- 3. (Anm.: aufgehoben durch BGBl. I Nr. 98/2014)
-- 4. die Liquiditätsdeckungsanforderung für einen Zeitraum von zumindest einer Meldeperiode gemäß Art. 412 Abs. 1 der Verordnung (EU) Nr. 575/2013 nicht mehr erfüllt wird oder vom bevorstehenden Eintritt einer Nichterfüllung auszugehen ist;
-- 5. Tatsachen vorliegen, die die Annahme rechtfertigen, dass eine Unterdeckung gemäß Z 1 bis 3 eintreten wird, wenn keine korrigierenden Maßnahmen ergriffen werden; dies ist insbesondere dann der Fall, wenn nach der Ertragslage des Kreditinstituts mit einem Verlust zu rechnen ist und dies dazu führen könnte, dass die Tatbestände gemäß Z 1 bis 3 eintreten.
-Bei der Prüfung der Voraussetzungen einer Bestandsgefährdung sind mögliche zusätzliche Mindesteigenmittelerfordernisse oder zusätzliche Liquiditätsanforderungen gemäß § 70 Abs. 4a Z 1 und 11 zu berücksichtigen.
-(2) Eine Systemgefährdung liegt vor, wenn anzunehmen ist, dass die Bestandsgefährdung eines Kreditinstituts in der konkreten Marktsituation in erheblicher Weise negative Auswirkungen auf andere Unternehmen der Finanzbranche (Art. 4 Abs. 1 Nummer 27 der Verordnung (EU) Nr. 575/2013), die Finanzmarktstabilität oder das allgemeine Vertrauen der Einleger oder anderer Marktteilnehmer in die Funktionsfähigkeit des Finanzsystems hat. Dabei sind insbesondere folgende Kriterien zu berücksichtigen:
-- 1. Art und Umfang der Verbindlichkeiten des Kreditinstituts gegenüber anderen Kreditinstituten und sonstigen Unternehmen der Finanzbranche (Art. 4 Abs. 1 Nummer 27 der Verordnung (EU) Nr. 575/2013;
-- 2. der Umfang der von einem Kreditinstitut entgegengenommenen Einlagen;
-- 3. die Art, der Umfang und die Zusammensetzung der von einem Kreditinstitut eingegangenen Risiken sowie die Rahmenbedingungen auf den Märkten, auf denen entsprechende Positionen gehandelt werden;
-- 4. die Vernetzung mit anderen Finanzmarktteilnehmern;
-- 5. die Verhältnisse auf den Finanzmärkten, insbesondere die von den Marktteilnehmern erwarteten Folgen eines Zusammenbruchs des Kreditinstituts auf andere Unternehmen des Finanzsektors, auf den Finanzmarkt, das Vertrauen der Einleger und von Marktteilnehmern in die Funktionsfähigkeit des Finanzmarktes und die Realwirtschaft;
-- 6. die Ersetzbarkeit der von einem Kreditinstitut angebotenen Dienstleistungen und technischen Systeme;
-- 7. die Komplexität der vom Kreditinstitut mit anderen Marktteilnehmern abgeschlossenen Geschäfte;
-- 8. die Art, der Umfang und die Komplexität der vom Kreditinstitut grenzüberschreitend abgeschlossenen Geschäfte sowie die Ersetzbarkeit der grenzüberschreitend angebotenen Dienstleistungen und technischen Systeme.
-(3) Die FMA hat bei der Beurteilung der Bestands- und Systemgefährdung (Abs. 1 und 2) eine gutachtliche Äußerung der Oesterreichischen Nationalbank einzuholen und die getroffene Einschätzung schriftlich zu dokumentieren. Bei Vorliegen einer Systemgefährdung sind der Bundesminister für Finanzen, das Finanzmarktstabilitätsgremium und bei CRR-Instituten die EBA unter Beilage maßgeblicher Unterlagen unverzüglich zu informieren. Bei Vorliegen einer Bestandsgefährdung, die nicht zugleich eine Systemgefährdung darstellt, ist der Bundesminister für Finanzen unter Beilage maßgeblicher Unterlagen unverzüglich zu informieren.
-
-## § 22a
-<!-- {"label":"§ 22a","id":"NOR40163713","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
-
 **Maßnahmen zur Begrenzung des systemischen Risikos**
 § 22a. (1) Stellt das Finanzmarktstabilitätsgremium Veränderungen in der Intensität des systemischen Risikos (§ 2 Z 41) fest, die zu einer Krisensituation mit bedeutenden negativen Auswirkungen auf das nationale Finanzsystem und die Realwirtschaft im Inland führen können, und beschließt das Finanzmarktstabilitätsgremium eine Empfehlung für nationale Maßnahmen gemäß Art. 458 Abs. 2 lit. d der Verordnung (EU) Nr. 575/2013, empfiehlt das Finanzmarktstabilitätsgremium der FMA, entsprechende Maßnahmen zu ergreifen.
 (2) Die FMA ist die zuständige Behörde im Sinne des Art. 458 Abs. 1 der Verordnung (EU) Nr. 575/2013.
@@ -860,7 +838,7 @@ als nur eine Tätigkeit. Tätigkeiten in geschäftsführender Funktion oder als 
 Bei der Wahrnehmung seiner Aufgaben kann der Nominierungsausschuss auf alle Ressourcen zurückgreifen, die er für angemessen hält und ist hierfür durch das Kreditinstitut mit angemessenen Finanzmitteln auszustatten.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40163759","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
+<!-- {"label":"§ 30","id":"NOR40178010","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **4. Unterabschnitt: Gruppenbetrachtung**
 **Kreditinstitutsgruppe**
@@ -868,7 +846,7 @@ Bei der Wahrnehmung seiner Aufgaben kann der Nominierungsausschuss auf alle Ress
 - 1. die gesetzlichen Voraussetzungen gemäß § 244 Abs. 1 UGB für die Erstellung eines Konzernabschlusses erfüllt,
 - 2. über die Mehrheit der Stimmrechte der Gesellschaft verfügt,
 - 3. das Recht besitzt, die Mehrheit der Mitglieder des Verwaltungs-, Leitungs- oder Aufsichtsorgans zu bestellen oder abzuberufen, und gleichzeitig Gesellschafter ist,
-- 4. (Anm.: aufgehoben durch BGBl. I Nr. 59/2014)
+(Anm.: Z 4 aufgehoben durch BGBl. I Nr. 59/2014)
 - 5. beherrschenden Einfluss ausüben kann oder tatsächlich ausübt,
 - 6. auf Grund eines Vertrages mit einem oder mehreren Gesellschaftern des Unternehmens das Recht zur Entscheidung besitzt, wie Stimmrechte der Gesellschafter, soweit sie mit seinen eigenen Stimmrechten zur Erreichung der Mehrheit aller Stimmen erforderlich sind, bei Bestellung oder Abberufung der Mehrheit der Mitglieder des Leitungs- oder eines Aufsichtsorgans auszuüben sind, oder
 - 7. eine Beteiligung gemäß Art. 4 Abs. 1 Nummer 35 der Verordnung (EU) Nr. 575/2013 am nachgeordneten Institut hält, und diese Beteiligung von einem gruppenangehörigen Unternehmen gemeinsam mit einem oder mehreren Unternehmen geleitet wird, die nicht der Kreditinstitutsgruppe angehören, wenn die Haftung der betreffenden Unternehmen auf ihren Kapitalanteil beschränkt ist.
@@ -884,8 +862,8 @@ Ist die Einstufung als Kreditinstitutsgruppe in Hinblick auf die relative Bedeut
 Erfüllen mehrere nachgeordnete Institute die Voraussetzungen der Z 1 oder 2 und sind diese zusammengenommen für die Ziele der Aufsicht über Kreditinstitute nicht von untergeordneter Bedeutung, so sind die Bestimmungen dieses Bundesgesetzes, die für Kreditinstitutsgruppen gelten, anzuwenden.
 (3) Mittelbar gehaltene Beteiligungen sind nur einzubeziehen, wenn sie über ein Tochterunternehmen gemäß Art. 4 Abs. 1 Nummer 16 der Verordnung (EU) Nr. 575/2013 gehalten werden. § 244 Abs. 4 und 5 UGB ist anzuwenden.
 (4) Eine Kreditinstitutsgruppe liegt hinsichtlich folgender übergeordneter Institute nicht vor:
-- 1. Das Kreditinstitut mit Sitz im Inland ist gleichzeitig einem anderen Kreditinstitut mit Sitz im Inland nachgeordnet;
-- 2. (Anm.: aufgehoben durch BGBl. I Nr. 59/2014)
+- 1. Das Kreditinstitut mit Sitz im Inland ist gleichzeitig einem anderen Kreditinstitut, einer anderen Finanzholdinggesellschaft oder einer anderen gemischten Finanzholdinggesellschaft, jeweils mit Sitz im Inland, nachgeordnet;
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 59/2014)
 - 3. das Kreditinstitut mit Sitz im Inland, ausgenommen die Zentralorganisation, ist Mitglied eines Kreditinstitute-Verbundes (§ 30a).
 (5) Übergeordnetes Kreditinstitut einer Kreditinstitutsgruppe ist jenes Kreditinstitut mit Sitz im Inland, das selbst keinem anderen gruppenangehörigen Kreditinstitut mit Sitz im Inland nachgeordnet ist. Erfüllen mehrere Kreditinstitute diese Voraussetzung, so gilt dasjenige von ihnen als übergeordnetes Kreditinstitut, das die höchste Bilanzsumme hat.
 (6) Das übergeordnete Kreditinstitut ist für die Einhaltung der Bestimmungen dieses Bundesgesetzes, die für die Kreditinstitutsgruppe gelten, verantwortlich.
@@ -1133,12 +1111,12 @@ zu entsprechen. Hinsichtlich jener Aspekte dieser Verordnung, die von den genann
 An der Spitze der Risikomanagementabteilung steht eine Führungskraft, die eigens für diese Funktion zuständig ist. Wenn Art, Umfang und Komplexität der Geschäfte des Instituts es nicht rechtfertigen, ausschließlich für diesen Zweck eine Person zu benennen, kann eine andere Führungskraft des Instituts diese Funktion wahrnehmen, sofern kein Interessenskonflikt besteht. Der Leiter der Risikomanagementabteilung kann seines Amtes nicht ohne die vorherige Information des Aufsichtsrates enthoben werden.
 
 ## § 39a
-<!-- {"label":"§ 39a","id":"NOR40081136","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
+<!-- {"label":"§ 39a","id":"NOR40178012","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Kreditinstitutseigene Verfahren zur Bewertung der Eigenkapitalausstattung**
 § 39a. (1) Die Kreditinstitute haben über wirksame Pläne und Verfahren zu verfügen, um die Höhe, die Zusammensetzung und die Verteilung des Kapitals, welches zur quantitativen und qualitativen Absicherung aller wesentlichen bankgeschäftlichen und bankbetrieblichen Risiken zur Verfügung steht, regelmäßig zu ermitteln und Kapital im erforderlichen Ausmaß zu halten. Die Pläne und Verfahren haben sich an der Art, dem Umfang und der Komplexität der betriebenen Bankgeschäfte zu orientieren.
 (2) Die Kreditinstitute haben die Zweckmäßigkeit und Anwendung der Strategien und Verfahren gemäß Abs. 1 in regelmäßigen Abständen, jedenfalls aber jährlich umfassend zu überprüfen und gegebenenfalls anzupassen.
-(3) Das übergeordnete Kreditinstitut kommt der Verpflichtung nach Abs. 1 ausschließlich auf konsolidierter Basis nach. Ist der Kreditinstitutsgruppe eine Finanz-Holdinggesellschaft mit Sitz im Inland übergeordnet, so ist die konsolidierte Finanzlage der Finanz-Holdinggesellschaft maßgeblich.
+(3) Das übergeordnete Kreditinstitut hat der Verpflichtung nach Abs. 1 ausschließlich auf Grundlage der konsolidierten Finanzlage der Kreditinstitutsgruppe nachzukommen.
 (4) Nachgeordnete Kreditinstitute im Sinn von § 30 Abs. 1 und 2, deren übergeordnetes Kreditinstitut den Anforderungen gemäß Abs. 1 und 2 auf Grundlage der konsolidierten Finanzlage nachkommt, müssen Abs. 1 und 2 nicht anwenden.
 (5) Abweichend von Abs. 3 und 4 haben nachgeordnete Kreditinstitute Abs. 1 und 2 ausschließlich auf teilkonsolidierter Ebene nachzukommen, wenn diese als Tochterunternehmen Kredit- oder Finanzinstitute oder Vermögensverwaltungsgesellschaften im Sinne von Art. 2 Nummer 5 der Richtlinie 2002/87/EG mit Sitz in einem Drittland haben.
 
@@ -1533,11 +1511,11 @@ Die Behörde (Abs. 1) hat den Kredit- und Finanzinstituten Zugang zu aktuellen I
 § 59a. Ein übergeordnetes Kreditinstitut, das einen Konzernabschluss nach international anerkannten Rechnungslegungsgrundsätzen gemäß § 245a Abs. 1 oder 2 UGB aufstellt, hat die Anforderungen des § 245a Abs. 1 und 3 UGB zu erfüllen sowie die Angaben gemäß § 64 Abs. 1 Z 1 bis 19 und Abs. 2 in den Konzernanhang aufzunehmen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40156157","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 60","id":"NOR40178013","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Bankprüfer**
 § 60. (1) Der Jahresabschluß jedes Kreditinstitutes und jedes Kreditinstitute-Verbundes und der Konzernabschluß jeder Kreditinstitutsgruppe nach § 59 Abs. 1 sowie jedes Kreditinstitutskonzerns nach § 59a sind unter Einbeziehung der Buchführung, des Lageberichtes und des Konzernlageberichtes nach § 59 und § 59a durch Bankprüfer zu prüfen.
-(2) Bei einem Kreditinstitut in der Rechtsform einer Genossenschaft hat das nach den genossenschaftsrechtlichen Regeln bestellte Prüfungsorgan (Revisor) seiner gesetzlichen Prüfungseinrichtung die Aufgaben des Bankprüfers nach § 60 wahrzunehmen. Dies gilt auch für Aktiengesellschaften, in die der Bankbetrieb oder der bankgeschäftliche Teilbetrieb einer Genossenschaft gemäß § 92 Abs. 7 eingebracht wurde.
+(2) Bei einem Kreditinstitut in der Rechtsform einer Genossenschaft hat das nach den genossenschaftsrechtlichen Regeln bestellte Prüfungsorgan (Revisor) seiner gesetzlichen Prüfungseinrichtung die Aufgaben des Bankprüfers nach § 60 wahrzunehmen. Dies gilt auch für Aktiengesellschaften, in die der Bankbetrieb oder der bankgeschäftliche Teilbetrieb einer Genossenschaft gemäß § 92 Abs. 7 eingebracht wurde, mit Ausnahme von Zentralorganisationen gemäß § 30a. Der Bankprüfer einer Zentralorganisation gemäß dem zweiten Satz dieses Absatzes und die Bankprüfer der einer solchen Zentralorganisation zugeordneten Kreditinstitute haben bei der Ausübung ihrer Aufgaben als Bankprüfer zusammenzuarbeiten und die für die Ausübung ihrer Aufgaben als Bankprüfer notwendigen Informationen untereinander auszutauschen.
 (3) Die Auskunfts-, Vorlage- und Einschaurechte (§ 272 UGB) des Bankprüfers erstrecken sich auf alle Unterlagen und Datenträger auch dann, wenn diese von einem Dritten geführt oder bei diesem verwahrt werden oder wenn sie im Ausland geführt oder verwahrt werden. Werden zu prüfende Unterlagen, insbesondere die Buchhaltung, im Ausland geführt oder verwahrt, so hat das Kreditinstitut unbeschadet der vorstehenden Einschaurechte des Bankprüfers für die jederzeitige Verfügbarkeit der Unterlagen des laufenden Geschäftsjahres und mindestens dreier vorhergehender Geschäftsjahre im Inland zu sorgen. Das Kreditinstitut hat dem Bankprüfer die Prüfungspläne und Prüfungsberichte der internen Revision zur Verfügung zu stellen.
 
 ## § 61
@@ -1585,7 +1563,7 @@ Die Behörde (Abs. 1) hat den Kredit- und Finanzinstituten Zugang zu aktuellen I
 je geprüftem Kreditinstitut. Bei Vorsatz ist die Ersatzpflicht unbegrenzt. Im Übrigen ist für die Ersatzpflicht von Bankprüfern § 275 Abs. 2 UGB anzuwenden.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40174451","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
+<!-- {"label":"§ 63","id":"NOR40178014","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 § 63. (1) Die Bestellung von Bankprüfern mit Ausnahme von solchen, die Prüfungsorgane gesetzlich zuständiger Prüfungseinrichtungen sind, hat vor Beginn des zu prüfenden Geschäftsjahres zu erfolgen und ist der FMA unverzüglich schriftlich anzuzeigen; wenn eine Wirtschaftsprüfungsgesellschaft zum Bankprüfer bestellt ist, so sind in der Anzeige auch die nach § 88 Abs. 7 WTBG für den Prüfungsauftrag namhaft gemachten natürlichen Personen anzugeben. Jede Änderung dieser Personen ist der FMA unverzüglich anzuzeigen. Die FMA kann gegen die Bestellung eines Bankprüfers oder gegen eine bestimmte nach § 88 Abs. 7 WTBG namhaft gemachte natürliche Person Widerspruch im Sinne des § 270 Abs. 3 UGB erheben, wenn der begründete Verdacht des Vorliegens eines Ausschließungsgrundes gemäß § 61 Abs. 2 oder einer sonstigen Befangenheit besteht; soweit die Bestellung anzeigepflichtig war, hat der Widerspruch innerhalb eines Monats zu erfolgen. Über den Widerspruch hat das Gericht unter Berücksichtigung der Ausschließungsgründe zu entscheiden; bis zur rechtskräftigen gerichtlichen Entscheidung darf der Bankprüfer oder die nach § 88 Abs. 7 WTBG namhaft gemachte natürliche Person weder Prüfungshandlungen vornehmen noch dürfen diesen dem Bankgeheimnis unterliegende Auskünfte durch das Kreditinstitut erteilt werden.
 (Anm.: Abs. 1a und 1b aufgehoben durch BGBl. I Nr. 33/2005)
@@ -1601,11 +1579,11 @@ erkennen lassen, hat er begründete Zweifel an der Richtigkeit von Unterlagen od
 (3a) Abs. 3 ist auch anzuwenden, wenn der Bankprüfer bei einem verbundenen Unternehmen (§ 189a Z 8 UGB) des Kreditinstitutes als Abschlußprüfer tätig ist.
 (3b) Erstattet der Bankprüfer in gutem Glauben Anzeige nach Abs. 3 oder 3a, so gilt dies nicht als Verletzung einer vertraglich oder durch Rechts- oder Verwaltungsvorschriften geregelten Bekanntmachungsbeschränkung und zieht für ihn keine Haftung nach sich.
 (4) Der Bankprüfer hat die Gesetzmäßigkeit des Jahresabschlusses zu prüfen. Die Prüfung hat auch zu umfassen:
-- 1. die Beachtung der Art. 18, 19, 92, 395 und 412 der Verordnung (EU) Nr. 575/2013;
+- 1. Die Beachtung der Art. 18, 19, 92, 395, 412 und 413 der Verordnung (EU) Nr. 575/2013;
 - 2. die Beachtung der §§ 27a und 30 bis 30c dieses Bundesgesetzes;
 - 3. die Beachtung der §§ 39, 39a und 40 bis 42 dieses Bundesgesetzes;
 - 4. die Beachtung der Art. 89 bis 91 und 405 der Verordnung (EU) Nr. 575/2013;
-- 5. die Beachtung von § 6 Abs. 3 bis 5 des Bankeninterventions- und restrukturierungsgesetzes;
+- 5. die Beachtung des § 10 Abs. 1, 2 und 4 BaSAG;
 - 6. die Zuordnung von Positionen zum Handelsbuch sowie etwaige Umbuchungen gemäß den internen Kriterien für ihre Einbeziehung in das Handelsbuch;
 - 7. bei Kreditinstituten, die Teil 3 Titel I Kapitel 3 der Verordnung (EU) Nr. 575/2013 anwenden:
   - a) die Kriterien für die Festlegung der qualifizierten Aktiva;
@@ -1702,12 +1680,12 @@ Z 4 und 7 finden keine Anwendung auf Institute, deren Bankprüfer gesetzlich zus
 (6) Bei Kreditgenossenschaften ist § 239 Abs. 1 Z 4 UGB mit der Maßgabe anzuwenden, daß neben den gemeinsamen Bezügen der Mitglieder des Vorstands und des Aufsichtsrats auch die Gesamtbezüge der Geschäftsleiter nach § 2 Z 1 lit. b im Anhang anzugeben sind. Wenn ein Vorstandsmitglied gleichzeitig als Geschäftsleiter gemäß § 2 Z 1 lit. b namhaft gemacht wurde, sind dessen Bezüge als Vorstand in der Kategorie der Geschäftsleiterbezüge auszuweisen. Betrifft die Aufschlüsselung gemäß § 239 Abs. 1 Z 4 UGB weniger als drei Personen, so kann sie unterbleiben.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40171370","since":"2015-07-20","amended_by":"BGBl. I Nr. 68/2015"} -->
+<!-- {"label":"§ 65","id":"NOR40178015","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Veröffentlichung**
 § 65. (1) Die Kreditinstitute haben den Jahresabschluss und den Konzernabschluss nach §§ 59 und 59a unverzüglich nach der Feststellung im Amtsblatt zur Wiener Zeitung oder in einem allgemein erhältlichen Bekanntmachungsblatt zu veröffentlichen. Dies gilt nicht für die Anlage zum Prüfungsbericht über den Jahresabschluss gemäß § 63 Abs. 5. Der Jahresabschluss, der Lagebericht sowie der Konzernabschluss und der Konzernlagebericht gemäß §§ 59 und 59a sind bis zum Ende des dritten dem Geschäftsjahr folgenden Kalenderjahres am Sitz des Kreditinstitutes für jedermann zur Einsichtnahme bereitzuhalten.
 (2) Nachstehende Angaben des Anhanges sind zu veröffentlichen:
-- 1. Die Angaben gemäß den § 237 Abs. 1 Z 1 und 239 UGB;
+- 1. Die Angaben gemäß den § 237 Abs. 1 Z 1 und § 239 UGB;
 - 2. die Angaben gemäß § 64 Abs. 1;
 - 3. die Angaben gemäß den §§ 222 Abs. 2, 223 Abs. 1 und 2 sowie 226 Abs. 1 UGB.
 (2a) Nachstehende Angaben des Konzernanhanges (§ 59 Abs. 1 und § 59a) sind zu veröffentlichen:
@@ -1754,7 +1732,7 @@ Z 4 und 7 finden keine Anwendung auf Institute, deren Bankprüfer gesetzlich zus
   - b) die Form der Ausweisung hereingenommener Mündelgeldspareinlagen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40174452","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
+<!-- {"label":"§ 69","id":"NOR40178016","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **XIV. Abschnitt: Aufsicht**
 **Zuständigkeit der FMA**
@@ -1772,7 +1750,7 @@ zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktio
 - 2. das systemische Risiko (§ 2 Z 41), die von einem Kreditinstitut für die Stabilität des Finanzsystems unter Berücksichtigung des systemischen Risikos oder gegebenenfalls der Empfehlung des Europäischen Ausschusses für Systemrisiken (ESRB) ausgeht;
 - 3. unter Berücksichtigung der Art, des Umfangs und der Komplexität der betriebenen Bankgeschäfte der Kreditinstitute und der Kreditinstitutsgruppen die anhand von Stresstests ermittelten Risiken.
 (3) Die Aufsichtstätigkeit der FMA hat auch die Begrenzung des Zinsänderungsrisikos zu umfassen, dem die Kreditinstitute bei nicht unter das Handelsbuch fallenden Geschäften ausgesetzt sind. Bei Kreditinstituten, deren wirtschaftlicher Wert bei einer plötzlichen und unerwarteten Zinsänderung, deren Höhe von der FMA festzulegen ist und die nicht von Kreditinstitut zu Kreditinstitut variieren darf, um mehr als 20 vH ihrer Eigenmittel absinkt, hat die FMA Maßnahmen zu ergreifen.
-(3a) Stellt die FMA im Rahmen ihrer Aufsichtstätigkeit nach § 69 Abs. 2 und 3 fest, dass Kreditinstitute mit ähnlichen Risikoprofilen ähnlichen Risiken ausgesetzt sind oder sein könnten oder für das Finanzsystem ein ähnliches Risiko darstellen, kann sie für diese Kreditinstitute ihre Aufsichtstätigkeit gemäß § 69 Abs. 2 und 3 in ähnlicher oder gleicher Weise durchführen. Die FMA kann gegenüber derartigen Kreditinstituten auch ähnliche oder gleiche Maßnahmen gemäß § 70 Abs. 4a bis 4d und Art. 106 der Richtlinie 2013/36/EU ergreifen. Die FMA hat die EBA zu informieren, wenn sie von den Befugnissen nach diesem Absatz Gebrauch macht.
+(3a) Stellt die FMA im Rahmen ihrer Aufsichtstätigkeit nach § 69 Abs. 2 und 3 fest, dass Kreditinstitute mit ähnlichen Risikoprofilen ähnlichen Risiken ausgesetzt sind oder sein könnten oder für das Finanzsystem ein ähnliches Risiko darstellen, kann sie für diese Kreditinstitute ihre Aufsichtstätigkeit gemäß § 69 Abs. 2 und 3 in ähnlicher oder gleicher Weise durchführen. Die FMA kann gegenüber derartigen Kreditinstituten auch ähnliche oder gleiche Maßnahmen gemäß § 70 Abs. 4a bis 4d und Art. 106 der Richtlinie 2013/36/EU ergreifen. Die FMA hat die EBA zu informieren, wenn sie von den Befugnissen nach diesem Absatz Gebrauch macht. Weiters hat die FMA die EBA unverzüglich zu informieren, wenn sie feststellt, dass von einem Kreditinstitut ein Systemrisiko gemäß Art. 23 der Verordnung (EU) Nr. 1093/2010 ausgeht.
 (3b) Die FMA hat einmal jährlich einen aussagekraftigen Vergleich der Qualität der von Kreditinstituten verwendeten Ansätze und Methoden zur Ermittlung des Kredit- und Marktrisikos vorzunehmen und auf signifikante Aspekte zu untersuchen. Stellt die FMA eine Unterschätzung der Eigenmittelanforderungen eines Kreditinstitutes fest, hat sie angemessene Maßnahmen zur Wiederherstellung des rechtmäßigen Zustands zu ergreifen.
 (4) Die FMA hat bei der Ausübung ihrer Aufgaben in gebührender Weise die möglichen Auswirkungen ihrer Entscheidungen auf die Stabilität des Finanzsystems in allen anderen betroffenen Mitgliedstaaten und insbesondere in Krisensituationen zu berücksichtigen, wobei sie die zum jeweiligen Zeitpunkt verfügbaren Informationen zugrunde zu legen hat. Die allgemeine Zielsetzung der Berücksichtigung der gemeinschaftsweiten Stabilität des Finanzsystems begründet keine rechtliche Verpflichtung der FMA, ein bestimmtes Ergebnis zu erreichen und es können daher Schadenersatzansprüche auf Grund der Erzielung oder Nichterzielung bestimmter Ergebnisse nicht begründet werden. Insbesondere stellen solche Ergebnisse keine Schäden im Sinne des Amtshaftungsgesetzes – AHG, BGBl. Nr. 20/1949, dar.
 (5) Die FMA hat bei der Vollziehung der Bestimmungen dieses Bundesgesetzes und der Verordnung (EU) Nr. 575/2013, einschließlich der Erlassung und Vollziehung der auf diesen Grundlagen erlassenen nationalen und EU-Verordnungen, der europäischen Konvergenz der Aufsichtsinstrumente und Aufsichtsverfahren Rechnung zu tragen. Zu diesem Zweck hat sich die FMA an den Tätigkeiten der EBA zu beteiligen, mit dem ESRB zusammenzuarbeiten, die Leitlinien und Empfehlungen und andere von der EBA beschlossenen Maßnahmen anzuwenden sowie den vom ESRB gemäß Artikel 16 der Verordnung (EU) Nr. 1092/2010 ausgesprochenen Warnungen und Empfehlungen nachzukommen. Die FMA kann von diesen Leitlinien und Empfehlungen abweichen, sofern dafür berechtigte Gründe, insbesondere Widerspruch zu bundesgesetzlichen Vorschriften, vorliegen.
@@ -2243,7 +2221,7 @@ Für Fälle, bei denen diese Voraussetzungen zwischen dem Kreditinstitut und dem
 sind, sofern der Betrag sich auf mindestens 100 000 Euro oder Euro-Gegenwert beläuft, vom österreichischen Kredit- oder Finanzinstitut unverzüglich der Behörde (Geldwäschemeldestelle (§ 4 Abs. 2 des Bundeskriminalamt-Gesetzes, BGBl. I Nr. 22/2002)) zu melden; § 41 ist anzuwenden. Die Meldepflicht gilt unabhängig davon, ob die Transaktion in einem einzigen Vorgang oder in mehreren Vorgängen, zwischen denen eine Verbindung offenkundig gegeben ist, getätigt wird; ist der Betrag zu Beginn der Transaktion nicht bekannt, so ist die Meldung zu erstatten, sobald der Betrag bekannt ist und festgestellt wird, dass er mindestens 100 000 Euro oder Euro-Gegenwert beträgt.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40163742","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
+<!-- {"label":"§ 79","id":"NOR40178018","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **XVI. Oesterreichische Nationalbank**
 § 79. (1) Die Oesterreichische Nationalbank hat auf dem Gebiete des Bankwesens dem Bundesminister für Finanzen und der FMA Beobachtungen und Feststellungen grundsätzlicher Art oder besonderer Bedeutung mitzuteilen und auf Verlangen die erforderlich scheinenden sachlichen Aufklärungen zu geben und Unterlagen zur Verfügung zu stellen sowie Gutachten zu erstatten.
@@ -2267,6 +2245,10 @@ Die Oesterreichische Nationalbank und die FMA sind bezüglich dieser Datenbank, 
 - 1. Handlungen in Vollziehung einer Weisung oder Erfüllung eines Auftrages der Europäischen Zentralbank;
 - 2. Handlungen in Vorbereitung oder Durchführung von Entscheidungen der Europäischen Zentralbank;
 - 3. Zusammenarbeit, Informationsaustausch oder sonstige Unterstützung der Europäischen Zentralbank.
+(8) Ein auf bundesgesetzlicher Vorschrift beruhender Ersatzanspruch aus Handlungen der Oesterreichischen Nationalbank, ihrer Organe oder ihrer Bediensteten, die im Rahmen der Verordnung (EU) Nr. 806/2014 zur Festlegung einheitlicher Vorschriften und eines einheitlichen Verfahrens für die Abwicklung von Kreditinstituten und bestimmten Wertpapierfirmen im Rahmen eines einheitlichen Abwicklungsmechanismus und eines einheitlichen Abwicklungsfonds sowie zur Änderung der Verordnung (EU) Nr. 1093/2010, ABl. Nr. L 225 vom 30.07.2014, S. 1, tätig werden, ist in folgenden Fällen ausgeschlossen:
+- 1. Handlungen aufgrund einer Weisung des Ausschusses gemäß § 2 Z 18a BaSAG;
+- 2. Handlungen in Vorbereitung oder Durchführung von Beschlüssen des Ausschusses gemäß § 2 Z 18a BaSAG;
+- 3. Handlungen im Bereich Zusammenarbeit, Informationsaustausch oder sonstige Unterstützung des Ausschusses gemäß § 2 Z 18a BaSAG.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40020681","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
@@ -2587,7 +2569,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (6) Bei Verletzung einer Verpflichtung gemäß § 10 Abs. 5 über die Anzeige von Änderungen der Bedingungen der Angaben nach § 10 Abs. 2 Z 2 bis 4 und Abs. 4 Z 2, § 10 Abs. 6, § 20 Abs. 3, § 73 Abs. 1 Z 1 hinsichtlich Satzungsänderungen, § 73 Abs. 1 Z 4 und 7, § 73 Abs. 1 Z 11 und 14 sowie § 73 Abs. 2 hat die FMA von der Einleitung und Durchführung eines Verwaltungsstrafverfahrens abzusehen, wenn die nicht ordnungsgemäß erstattete Anzeige nachgeholt wurde, bevor die FMA oder die Oesterreichische Nationalbank Kenntnis von dieser Übertretung erlangt hat. Dies gilt auch für Verfahren nach § 99d Abs. 1 und 2.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40174459","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
+<!-- {"label":"§ 99","id":"NOR40178019","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 § 99. (1) Wer
 - 1. als Verantwortlicher (§ 9 VStG) einer Finanzholdinggesellschaft oder einer gemischten Finanzholdinggesellschaft die schriftliche Anzeige gemäß § 73 Abs. 1a unterlässt;
@@ -2604,7 +2586,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 10. als Bankprüfer entgegen § 63 Abs. 3 von ihm festgestellte Tatsachen oder begründete Zweifel gemäß § 63 Abs. 3 nicht unverzüglich, bei kurzfristigen behebbaren, geringfügigen Mängeln erst dann, wenn die Bank die Mängel nicht binnen einer von ihm bestimmten Frist von längstens drei Monaten behoben hat, mit Erläuterungen der FMA und der Oesterreichischen Nationalbank schriftlich anzeigt oder es nicht anzeigt, wenn die Geschäftsleiter eine von ihm geforderte Auskunft nicht innerhalb der von ihm gesetzten Frist erteilen; dies gilt in Fällen, in denen eine Wirtschaftsprüfungsgesellschaft als Bankprüfer bestellt wird, auch für die nach § 88 Abs. 7 WTBG namhaft gemachten natürlichen Personen;
 - 11. als Verantwortlicher (§ 9 VStG) einer Repräsentanz seinen Meldepflichten gemäß § 73 Abs. 2 nicht binnen eines Monats nachkommt;
 - 12. als Verantwortlicher (§ 9 VStG) eines Finanzinstitutes oder eines Unternehmens der Vertragsversicherung der Meldepflicht gemäß § 75 nicht entspricht;
-- 13. es als Verantwortlicher (§ 9 VStG) einer Sicherungseinrichtung unterläßt, der FMA den Jahresabschluß der Sicherungseinrichtung gemäß § 93a Abs. 8 innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres vorzulegen;
+(Anm.: Z 13 aufgehoben durch BGBl. I Nr. 159/2015)
 (Anm.: Z 14 aufgehoben durch BGBl. I Nr. 117/2015)
 - 15. ohne hiezu berechtigt zu sein die Bezeichnung „Geldinstitut“, „Kreditinstitut“, „Finanzinstitut“, „Finanz-Holdinggesellschaft, Wertpapierfirma“, „Kreditunternehmung“, „Kreditunternehmen“, „Bank“, „Bankier“, „Sparkasse“, „Bausparkasse“, „Volksbank“, „Landes-Hypothekenbank“, „Raiffeisen“ oder eine Bezeichnung in der eines dieser Wörter enthalten ist, entgegen § 94 führt;
 - 16. als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes oder als Prüfungsorgan nach § 216 ABGB die Bestimmungen über den Deckungsstock gemäß § 216 ABGB (§§ 66 bis 68) verletzt;
@@ -3015,7 +2997,7 @@ Die Oesterreichische Nationalbank hat die Kostenschätzung gemäß § 79 Abs. 4b
 Kreditinstitute können im Rahmen der Gründung eines Kreditinstitute-Verbundes den zentralorganisatorischen Teilbetrieb in eine Kapitalgesellschaft oder Genossenschaft einbringen. Die Einbringenden haften, sofern sie bestehen bleiben, weiterhin mit ihrem gesamten Vermögen für alle eingebrachten Verbindlichkeiten, die bis zum Zeitpunkt der Einbringung entstanden sind, einschließlich von dem Grunde nach schon bestehenden vertraglichen Verpflichtungen aus Anwartschaften. § 92 Abs. 4 bis 7 und 10 sind mit der Maßgabe anzuwenden, dass auch Aktiengesellschaften einbringen können, und dass die juristische Person, in die eingebracht wird (Zentralorganisation) die Rechtsform einer Kapitalgesellschaft oder Genossenschaft haben kann.
 
 ## § 103q
-<!-- {"label":"§ 103q","id":"NOR40166938","since":"2015-01-01","amended_by":"BGBl. I Nr. 98/2014"} -->
+<!-- {"label":"§ 103q","id":"NOR40178020","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 § 103q. Nach Kundmachung des Bundesgesetzes BGBl. I Nr. 184/2013 gelten folgende Übergangsbestimmungen:
 - 1. Ab Kundmachung der Verordnung (EU) Nr. 575/2013 können Anträge auf Bewilligung nach den Bewilligungstatbeständen gemäß der Verordnung (EU) Nr. 575/2013 gestellt und Bewilligungen erteilt werden.
@@ -3030,10 +3012,11 @@ Kreditinstitute können im Rahmen der Gründung eines Kreditinstitute-Verbundes 
     - ee) Vermögenswerte, die Forderungen und sonstige Risiken darstellen, gegenüber Instituten, sofern diese Risikopositionen keine Eigenmittel gemäß Teil 2 der Verordnung (EU) Nr. 575/2013 darstellen, höchstens bis zum folgenden Geschäftstag bestehen und nicht auf eine wichtige Handelswährung lauten;
     - ff) Vermögenswerte, die Forderungen gegenüber Zentralstaaten aufgrund von zur Erfüllung der gesetzlichen Liquiditätsanforderungen gehaltenen Staatsschuldtiteln darstellen, die auf die Währung des betreffenden Staates der Zentralbank lauten und in dieser Währung refinanziert sind, sofern diese Zentralstaaten von einer externen Ratingagentur (ECAI) gemäß Artikel 4 Abs. 1 Nummer 100 der Verordnung (EU) Nr. 575/2013 mit „Investment Grade“ bewertet wurden;
     - gg) rechtlich vorgeschriebene Garantien, die zur Anwendung kommen, wenn ein über die Emission von Hypothekenanleihen refinanzierter Hypothekenkredit vor Eintragung der Hypothek im Grundbuch an den Darlehensnehmer ausgezahlt wird, sofern die Garantie nicht dazu verwendet wird, bei der Berechnung der risikogewichteten Aktiva das Risiko zu verringern; Garantien umfassen in diesem Fall auch die gemäß Teil 3 Titel II Kapitel 4 der Verordnung (EU) Nr. 575/2013 anerkannten Kreditderivate, ausgenommen Credit Linked Notes (CLN);
-    - hh) Vermögenswerte, die Forderungen und sonstige Risikopositionen gegenüber anerkannten Börsen darstellen; und
-    - ii) Treuhandkredite und durchlaufende Kredite, soweit das Kreditinstitut nur das Gestionsrisiko trägt;
+    - hh) Vermögenswerte, die Forderungen und sonstige Risikopositionen gegenüber anerkannten Börsen darstellen;
+    - ii) Treuhandkredite und durchlaufende Kredite, soweit das Kreditinstitut nur das Gestionsrisiko trägt; und
+    - jj) Vermögenswerte, die Forderungen gegenüber Gebietskörperschaften der Mitgliedstaaten darstellen, denen nach Teil 3 Titel II Kapitel 2 der Verordnung (EU) Nr. 575/2013 ein Risikogewicht von 20 vH zugewiesen würde, sowie sonstige, gegenüber diesen Gebietskörperschaften bestehende oder von ihnen abgesicherte Risikopositionen, denen nach Teil 3 Titel II Kapitel 2 der Verordnung (EU) Nr. 575/2013 ein Risikogewicht von 20 vH zugewiesen würde;
   - b) Indem sie mit einem Gewicht von 20 vH versehen werden:
-    - aa) Vermögenswerte, die Forderungen gegenüber Gebietskörperschaften der Mitgliedstaaten darstellen, denen nach Teil 3 Titel II Kapitel 2 der Verordnung (EU) Nr. 575/2013 ein Risikogewicht von 20 vH zugewiesen würde, sowie sonstige gegenüber diesen Gebietskörperschaften bestehende bzw. von ihnen abgesicherte Risikopositionen, denen nach Teil 3 Titel II Kapitel 2 der Verordnung (EU) Nr. 575/2013 ein Risikogewicht von 20 vH zugewiesen würde;
+(Anm.: sublit. aa aufgehoben durch BGBl. I Nr. 159/2015)
     - bb) Vermögenswerte, die Forderungen gegenüber Zentralbanken aufgrund des bei den Zentralbanken zu haltenden Mindestreservesolls darstellen, die auf die Währung des betreffenden Staates der Zentralbank lauten und soweit diese nicht gemäß Artikel 400 Abs. 1 lit. a der Verordnung (EU) Nr. 575/2013 von der Anwendung des Artikel 395 Abs. 1 der Verordnung (EU) Nr. 575/2013 ausgenommen sind; und
     - cc) Garantien, die keine Kreditgarantien sind und die auf Rechts- oder Verwaltungsvorschriften beruhen und von Kreditgarantiegemeinschaften, die den Status eines Kreditinstitutes besitzen, den ihnen angeschlossenen Kunden geboten werden; Garantien umfassen in diesem Fall auch die gemäß Teil 3 Titel II Kapitel 4 der Verordnung (EU) Nr. 575/2013 anerkannten Kreditderivate, ausgenommen Credit Linked Notes (CLN).
   - c) Folgende Forderungen werden von der Anwendung des Art. 395 Abs. 1 der Verordnung (EU) Nr. 575/2013 teilweise ausgenommen, indem sie mit einem Gewicht von 50 vH versehen werden:
@@ -3147,7 +3130,7 @@ Haben die zuständigen Behörden eines Mitgliedstaats eine mit diesem Absatz ver
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40174425","since":"2015-08-15","amended_by":"BGBl. I Nr. 116/2015"} -->
+<!-- {"label":"§ 107","id":"NOR40178021","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3184,7 +3167,7 @@ Haben die zuständigen Behörden eines Mitgliedstaats eine mit diesem Absatz ver
 (27) Das Inhaltsverzeichnis hinsichtlich der folgenden Bestimmungen, § 2 Z 57, § 4 Abs. 1, 3 und 5 bis 7, § 5, § 6, § 7 Abs. 1 und 2, § 8 Abs. 1, 2, 3 und 5, § 9 Abs. 2, 3 und 5 bis 8, § 9a Abs. 3 und 4, § 10 Abs. 2 bis 8, § 11 Abs. 1, 3 und 4, § 13 Abs. 2 und 3, § 15, § 16, § 17, § 20 Abs. 1 bis 3 und 5 bis 8, § 21 Abs. 1 und 3, § 22 Abs. 3, 6b, 6c, 7, 9 und 10, § 22b Abs. 4, § 22e Abs. 3 bis 5, § 25 Abs. 1 Z 5, Abs. 7 Z 1 und 2, Abs. 10 Z 9, Abs. 12 und 14, § 26 Abs. 3 Z 1 und 5, § 26a Abs. 4 und 6, § 26b Abs. 2 Z 2 und Abs. 3 bis 7, § 27 Abs. 3 Z 1, Abs. 10 und 11, § 30 Abs. 8 und 8a, § 41 Abs. 5 und 8, § 42 Abs. 3 und 4 Z 1, § 43 Abs. 2, § 44, § 59a Abs. 2, § 60 Abs. 3, § 61 Abs. 2, § 63a, § 65 Abs. 4, § 69, § 69a, § 70, § 70a, § 71 Abs. 1 und 2, § 73, § 74 Abs. 1 bis 3 und 5 bis 8, § 75 Abs. 1 und 3 bis 6, § 76, § 77 Abs. 1, 2, 4 bis 6 und der Entfall von Abs. 8, § 77a Abs. 1, 2 und Abs. 3 Z 1, § 78 Abs. 4, § 79, § 80, der Entfall von § 81, § 82 Abs. 2, 3, 5 und 6, § 83 Abs. 1, § 90 Abs. 2 Z 2 und Abs. 5, § 91, § 92 Abs. 10, § 93 Abs. 3, 9 und 10, § 93a Abs. 8, § 93b Abs. 5, § 93c, § 94 Abs. 1 und 2, § 97 Abs. 1, § 98, § 99, § 99a Abs. 1 und 2 und § 103c Z 1 bis 12, Anlage 2 zu § 43 Teil 1 Z 7 unter dem Strich passivseitig sowie die Anlage zu § 73 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten mit 1. April 2002 in Kraft.
 (28) § 26b Abs. 3 und Abs. 4, § 70 Abs. 1 Z 3 und Z 4 letzter Halbsatz, § 70a Abs. 2, § 77a Abs. 1 erster Satz und § 79 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten nicht in Kraft.
 (29) § 26b Abs. 3 und Abs. 4, § 70 Abs. 1 Z 3 und Z 4 letzter Halbsatz, § 70a Abs. 2, § 77a Abs. 1 erster Satz, § 78 Abs. 8 und 9 und § 79 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2002 treten mit 1. April 2002 in Kraft.
-(Anm.: Abs. 30 wurde durch Art. 2 § 2 Abs. 2 Z 49, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt.)
+(Anm.: Abs. 30 wurde durch Art. 2 § 2 Abs. 2 Z 49, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (31) § 1 Abs. 1 Z 20, § 2 Z 58, § 3 Abs. 6, § 5 Abs. 4, § 9 Abs. 1, § 69 und § 70 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2002 treten mit 2. April 2002 in Kraft und § 103 Z 21 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2002 tritt mit 2. April 2002 außer Kraft.
 (32) § 1 Abs. 1 Z 21, § 2 Z 59, § 3 Abs. 6 und 7, § 5 Abs. 5, § 69, § 70 Abs. 4, § 93 Abs. 2a Z 3 und 4 und § 93 Abs. 3d Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 treten mit 1. Juli 2002 in Kraft.
 (33) Die Bestimmungen der §§ 30 Abs. 2a und 5 sowie 73 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2002 treten mit 1. September 2002 in Kraft.
@@ -3251,6 +3234,8 @@ Haben die zuständigen Behörden eines Mitgliedstaats eine mit diesem Absatz ver
 (87) § 3 Abs. 4a Z 1, § 3 Abs. 7 lit. c, § 5 Abs. 1 Z 9a lit. a sublit. bb, § 28a Abs. 5 Z 5 lit. a sublit. bb, § 43 Abs. 1 und 1a, § 54a, § 63 Abs. 3a, § 64, § 65 Abs. 2 Z 1 und § 93 Abs. 5 Z 6 lit. e und Z 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 treten mit 20. Juli 2015 in Kraft. § 64 Abs. 5 tritt mit Ablauf des 19. Juli 2015 außer Kraft. Die Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 sind auf Unterlagen der Rechnungslegung erstmalig für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen. Auf Unterlagen der Rechnungslegung für Geschäftsjahre, die vor dem 1. Jänner 2016 begonnen haben, sind weiterhin die Bestimmungen in der Fassung vor dem Bundesgesetz BGBl. I Nr. 68/2015 anzuwenden, wobei in diesen Fällen bei Verweisen auf Bestimmungen des UGB das UGB in der Fassung vor dem Bundesgesetz BGBl. I Nr. 22/2015 anzuwenden ist.
 (88) § 38 Abs. 2 Z 1 in der Fassung des Bundesgesetzes, BGBl. I Nr. 116/2015, tritt mit 1. Jänner 2016 in Kraft.
 (89) (Verfassungsbestimmung) § 38 Abs. 2 Z 11 und 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2015 sind erstmals für Zeiträume ab 1. März 2015 anzuwenden.
+(90) § 69a Abs. 4 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2015 tritt mit 1. Jänner 2016 in Kraft und ist auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen.
+(91) Das Inhaltsverzeichnis hinsichtlich des § 33 und § 33 in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2015 treten mit 21. März 2016 in Kraft.
 ______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
@@ -3268,15 +3253,17 @@ ______________
 - 6. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40174437","since":"2015-08-15"} -->
+<!-- {"label":"Art. 1","id":"NOR40178023","since":"2015-12-29"} -->
 
 **Artikel 1**
 **Umsetzungshinweis**
-**(Anm..: aus BGBl. I Nr. 117/2015, zu den §§ 2, 3, 4, 8, 9, 15, 28b, 35, 37a, 57, 61, 63, 69, 70, 73a, 93, 93a, 97, 98, 99, 101a, 103t, Anlagen 4 und 7, BGBl. Nr. 532/1993)**
-Mit diesem Bundesgesetz werden
-- 1. die Richtlinie 2014/49/EU über Einlagensicherungssysteme, ABl. Nr. L 173 vom 12.06.2014 S. 149, zuletzt berichtigt durch ABl. Nr. L 309 vom 30.10.2014 S. 37, und
-- 2. die Richtlinie 97/9/EG über Systeme für die Entschädigung der Anleger, ABl. Nr. L 84 vom 26.03.1997 S. 22
-umgesetzt.
+**(Anm.: aus BGBl. I Nr. 159/2015, zu den §§ 3, 15, 30, 33, 39, 60, 63, 65, 69, 69a, 79, 99, 103q und Anlage 7, BGBl. Nr. 532/1993)**
+Dieses Bundesgesetz dient dem Wirksamwerden
+- 1. der Verordnung (EU) Nr. 806/2014 zur Festlegung einheitlicher Vorschriften und eines einheitlichen Verfahrens für die Abwicklung von Kreditinstituten und bestimmten Wertpapierfirmen im Rahmen eines einheitlichen Abwicklungsmechanismus und eines einheitlichen Abwicklungsfonds sowie zur Änderung der Verordnung (EU) 1093/2010, ABl. Nr. L 225 vom 30.07.2014, S. 1,
+- 2. der Durchführungsverordnung (EU) 2015/81 des Rates vom 19. Dezember 2014 zur Festlegung einheitlicher Modalitäten für die Anwendung der Verordnung (EU) Nr. 806/2014 des Europäischen Parlaments und des Rates im Hinblick auf im Voraus erhobene Beiträge zum einheitlichen Abwicklungsfonds, ABl. Nr. L 15 vom 22.01.2015, S. 8,
+- 3. der Delegierten Verordnung (EU) 2015/63 der Kommission vom 21. Oktober 2014 zur Ergänzung der Richtlinie 2014/59/EU im Hinblick auf im Voraus erhobene Beiträge zu Abwicklungsfinanzierungsmechanismen, ABl. Nr. L 11 vom 17.01.2015, S. 44,
+- 4. und des Übereinkommens über die Übertragung von Beiträgen auf den Einheitlichen Abwicklungsfonds und über die gemeinsame Nutzung dieser Beiträge,
+- 5. und der teilweisen Umsetzung der Richtlinie 2014/17/EU über Wohnimmobilienkreditverträge für Verbraucher und zur Änderung der Richtlinien 2008/48/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010, ABl. Nr. L 60 vom 28.02.2014 S. 34, zuletzt berichtigt durch ABl. Nr. L 246 vom 23.09.2015 S. 11, hinsichtlich der aufsichtsrechtlichen Vorschriften für Kreditinstitute.
 
 ## Art. 6 § 1
 <!-- {"label":"Art. 6 § 1","id":"NOR12160752","since":"1999-03-27"} -->
@@ -3467,22 +3454,7 @@ Verbindlichkeiten aus Pensionsgeschäften
 - 7. (Anm.: aufgehoben durch BGBl. I Nr. 184/2013)
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40163755","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
-
-**Anlage 2**
-**zu Artikel I § 43, Teil 2**
-| Gliederung der Gewinn- und Verlustrechnung 1. Zinsen und ähnliche Erträge darunter: aus festverzinslichen Wertpapieren 2. Zinsen und ähnliche Aufwendungen |
-| I. NETTOZINSERTRAG 3. Erträge aus Wertpapieren und Beteiligungen a) Erträge aus Aktien, anderen Anteilsrechten und nicht festverzinslichen Wertpapieren b) Erträge aus Beteiligungen c) Erträge aus Anteilen an verbundenen Unternehmen 4. Provisionserträge 5. Provisionsaufwendungen 6. Erträge/Aufwendungen aus Finanzgeschäften 7. Sonstige betriebliche Erträge |
-| II. BETRIEBSERTRÄGE 8. Allgemeine Verwaltungsaufwendungen a) Personalaufwand darunter: aa) Löhne und Gehälter bb) Aufwand für gesetzlich vorgeschriebene soziale Abgaben und vom Entgelt abhängige Abgaben und Pflichtbeiträge cc) sonstiger Sozialaufwand dd) Aufwendungen für Altersversorgung und Unterstützung ee) Dotierung der Pensionsrückstellung ff) Aufwendungen für Abfertigungen und Leistungen an betriebliche Mitarbeitervorsorgekassen b) sonstige Verwaltungsaufwendungen (Sachaufwand) 9. Wertberichtigungen auf die in den Aktivposten 9 und 10 enthaltenen Vermögensgegenstände 10. Sonstige betriebliche Aufwendungen |
-| III. BETRIEBSAUFWENDUNGEN |
-| IV. BETRIEBSERGEBNIS 11. Wertberichtigungen auf Forderungen und Zuführungen zu Rückstellungen für Eventualverbindlichkeiten und für Kreditrisiken 12. Erträge aus der Auflösung von Wertberichtigungen auf Forderungen und aus Rückstellungen für Eventualverbindlichkeiten und für Kreditrisiken 13. Wertberichtigungen auf Wertpapiere, die wie Finanzanlagen bewertet sind, sowie auf Beteiligungen und Anteile an verbundenen Unternehmen 14. Erträge aus Wertberichtigungen auf Wertpapiere, die wie Finanzanlagen bewertet werden, sowie auf Beteiligungen und Anteile an verbundenen Unternehmen |
-| V. ERGEBNIS DER GEWÖHNLICHEN GESCHÄFTSTÄTIGKEIT 15. Außerordentliche Erträge darunter: Entnahmen aus dem Fonds für allgemeine Bankrisiken 16. Außerordentliche Aufwendungen darunter: Zuweisungen zum Fonds für allgemeine Bankrisiken 17. Außerordentliches Ergebnis (Zwischensumme aus Posten 15 und 16) 18. Steuern vom Einkommen und Ertrag 19. Sonstige Steuern, soweit nicht in Posten 18 auszuweisen |
-| VI. JAHRESÜBERSCHUSS/JAHRESFEHLBETRAG 20. Rücklagenbewegung darunter: Dotierung der Haftrücklage Auflösung der Haftrücklage |
-| VII. JAHRESGEWINN/JAHRESVERLUST 21. Gewinnvortrag/Verlustvortrag |
-| VIII. BILANZGEWINN/BILANZVERLUST |
-
-## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40174462","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
+<!-- {"label":"Anl. 6","id":"NOR40178022","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Anlage zu § 37a**
 **INFORMATIONSBOGEN FÜR DEN EINLEGER**
@@ -3497,4 +3469,4 @@ Verbindlichkeiten aus Pensionsgeschäften
 | Weitere Informationen: | [Website der einschlägigen Sicherungseinrichtung einfügen] |
 | Empfangsbestätigung durch den Einleger: |
 | Zusätzliche Informationen (für alle oder einige der nachstehenden Punkte) |
-| (1) Für die Sicherung Ihrer Einlage zuständiges Einlagensicherungssystem: [Nur wenn zutreffend:] Ihre Einlage wird von einem vertraglichen Einlagensicherungssystem gedeckt, das als Einlagensicherungssystem amtlich anerkannt ist. Im Falle einer Insolvenz Ihres Kreditinstituts werden Ihre Einlagen bis zu 100 000 EUR oder Gegenwert in fremder Währung erstattet. [Nur wenn zutreffend:] Ihr Kreditinstitut ist Teil eines institutsbezogenen Sicherungssystems, das als Einlagensicherungssystem amtlich anerkannt ist. Das heißt, alle Institute, die Mitglied dieses Einlagensicherungssystems sind, unterstützen sich gegenseitig, um eine Insolvenz zu vermeiden. Im Falle einer Insolvenz werden Ihre Einlagen bis zu 100 000 EUR oder Gegenwert in fremder Währung erstattet. [Nur wenn zutreffend:] Ihre Einlage wird von einem gesetzlichen Einlagensicherungssystem und einem vertraglichen Einlagensicherungssystem gedeckt. Im Falle einer Insolvenz Ihres Kreditinstituts werden Ihre Einlagen in jedem Fall bis zu 100 000 EUR oder Gegenwert in fremder Währung erstattet. [Nur wenn zutreffend:] Ihre Einlage wird von einem gesetzlichen Einlagensicherungssystem gedeckt. Außerdem ist Ihr Kreditinstitut Teil eines institutsbezogenen Sicherungssystems, in dem sich alle Mitglieder gegenseitig unterstützen, um eine Insolvenz zu vermeiden. Im Falle einer Insolvenz werden Ihre Einlagen bis zu 100 000 EUR oder Gegenwert in fremder Währung vom Einlagensicherungssystem erstattet. (2) Allgemeine Sicherungsobergrenze: Sollte eine Einlage nicht verfügbar sein, weil ein Kreditinstitut seinen finanziellen Verpflichtungen nicht nachkommen kann, so werden die Einleger von dem Einlagensicherungssystem entschädigt. Die betreffende Deckungssumme beträgt maximal 100 000 EUR oder Gegenwert in fremder Währung pro Kreditinstitut. Das heißt, dass bei der Ermittlung dieser Summe alle bei demselben Kreditinstitut gehaltenen Einlagen addiert werden. Hält ein Einleger beispielsweise 90 000 EUR auf einem Sparkonto und 20 000 EUR auf einem Girokonto, so werden ihm lediglich 100 000 EUR erstattet. [Nur wenn zutreffend:] Diese Methode wird auch angewandt, wenn ein Kreditinstitut unter unterschiedlichen Marken auftritt. Die [Name des kontoführenden Kreditinstituts einfügen] ist auch unter dem Namen [alle anderen Marken desselben Kreditinstituts einfügen] tätig. Das heißt, dass die Gesamtsumme aller Einlagen bei einem oder mehreren dieser Marken in Höhe von bis zu 100 000 EUR gedeckt ist. (3) Sicherungsobergrenze für Gemeinschaftskonten: Bei Gemeinschaftskonten gilt die Obergrenze von 100 000 EUR für jeden Einleger. [Nur wenn zutreffend:] Einlagen auf einem Konto, über das zwei oder mehrere Personen als Mitglieder einer Personengesellschaft oder Sozietät, einer Vereinigung oder eines ähnlichen Zusammenschlusses ohne Rechtspersönlichkeit verfügen können, werden bei der Berechnung der Obergrenze von 100 000 EUR oder Gegenwert in fremder Währung allerdings zusammengefasst und als Einlage eines einzigen Einlegers behandelt. In einigen Fällen [Fälle nach Maßgabe des nationalen Rechts einfügen] sind Einlagen über 100 000 EUR oder Gegenwert in fremder Währung hinaus gesichert. Weitere Informationen sind erhältlich über [Website des einschlägigen Einlagensicherungssystems einfügen]. (4) Erstattung [ist anzupassen]: Das zuständige Einlagensicherungssystem ist [Name, Adresse, Telefon, E-Mail und Website einfügen]. Es wird Ihnen Ihre Einlagen (bis zu 100 000 EUR oder Gegenwert in fremder Währung) spätestens innerhalb von [Erstattungsfrist nach Maßgabe des nationalen Rechts einfügen], ab dem [31. Dezember 2023] innerhalb von [7 Arbeitstagen] erstatten. [Informationen zu Sofortauszahlung/Zwischenzahlung einfügen, falls der zu erstattende Betrag/die zu erstattenden Beträge nicht innerhalb von 7 Arbeitstagen verfügbar sind.] Haben Sie die Erstattung innerhalb dieser Fristen nicht erhalten, sollten Sie mit dem Einlagensicherungssystem Kontakt aufnehmen, da der Gültigkeitszeitraum für Erstattungsforderungen nach einer bestimmten Frist abgelaufen sein kann. Weitere Informationen sind erhältlich über [Website des zuständigen Einlagensicherungssystems einfügen]. Weitere wichtige Informationen: Einlagen von Privatkunden und Unternehmen sind im Allgemeinen durch Einlagensicherungssysteme gedeckt. Für bestimmte Einlagen geltende Ausnahmen werden auf der Website des zuständigen Einlagensicherungssystems mitgeteilt. Ihr Kreditinstitut wird Sie auf Anfrage auch darüber informieren, ob bestimmte Produkte gedeckt sind oder nicht. Wenn Einlagen erstattungsfähig sind, wird das Kreditinstitut dies auch auf dem Kontoauszug bestätigen. |
+| (1) Für die Sicherung Ihrer Einlage zuständiges Einlagensicherungssystem: [Nur wenn zutreffend:] Ihre Einlage wird von einem vertraglichen Einlagensicherungssystem gedeckt, das als Einlagensicherungssystem amtlich anerkannt ist. Im Falle einer Insolvenz Ihres Kreditinstituts werden Ihre Einlagen bis zu 100 000 EUR erstattet. [Nur wenn zutreffend:] Ihr Kreditinstitut ist Teil eines institutsbezogenen Sicherungssystems, das als Einlagensicherungssystem amtlich anerkannt ist. Das heißt, alle Institute, die Mitglied dieses Einlagensicherungssystems sind, unterstützen sich gegenseitig, um eine Insolvenz zu vermeiden. Im Falle einer Insolvenz werden Ihre Einlagen bis zu 100 000 EUR erstattet. [Nur wenn zutreffend:] Ihre Einlage wird von einem gesetzlichen Einlagensicherungssystem und einem vertraglichen Einlagensicherungssystem gedeckt. Im Falle einer Insolvenz Ihres Kreditinstituts werden Ihre Einlagen in jedem Fall bis zu 100 000 EUR erstattet. [Nur wenn zutreffend:] Ihre Einlage wird von einem gesetzlichen Einlagensicherungssystem gedeckt. Außerdem ist Ihr Kreditinstitut Teil eines institutsbezogenen Sicherungssystems, in dem sich alle Mitglieder gegenseitig unterstützen, um eine Insolvenz zu vermeiden. Im Falle einer Insolvenz werden Ihre Einlagen bis zu 100 000 EUR vom Einlagensicherungssystem erstattet. (2) Allgemeine Sicherungsobergrenze: Sollte eine Einlage nicht verfügbar sein, weil ein Kreditinstitut seinen finanziellen Verpflichtungen nicht nachkommen kann, so werden die Einleger von dem Einlagensicherungssystem entschädigt. Die betreffende Deckungssumme beträgt maximal 100 000 EUR pro Kreditinstitut. Das heißt, dass bei der Ermittlung dieser Summe alle bei demselben Kreditinstitut gehaltenen Einlagen addiert werden. Hält ein Einleger beispielsweise 90 000 EUR auf einem Sparkonto und 20 000 EUR auf einem Girokonto, so werden ihm lediglich 100 000 EUR erstattet. [Nur wenn zutreffend:] Diese Methode wird auch angewandt, wenn ein Kreditinstitut unter unterschiedlichen Marken auftritt. Die [Name des kontoführenden Kreditinstituts einfügen] ist auch unter dem Namen [alle anderen Marken desselben Kreditinstituts einfügen] tätig. Das heißt, dass die Gesamtsumme aller Einlagen bei einem oder mehreren dieser Marken in Höhe von bis zu 100 000 EUR gedeckt ist. Falls Konten in einer anderen Währung als Euro geführt werden, wird für die Berechnung der zu erstattenden Summe der Devisenmittelkurs des Tages verwendet, an dem der Sicherungsfall eingetreten ist. (3) Sicherungsobergrenze für Gemeinschaftskonten: Bei Gemeinschaftskonten gilt die Obergrenze von 100 000 EUR für jeden Einleger. [Nur wenn zutreffend:] Einlagen auf einem Konto, über das zwei oder mehrere Personen als Mitglieder einer Personengesellschaft oder Sozietät, einer Vereinigung oder eines ähnlichen Zusammenschlusses ohne Rechtspersönlichkeit verfügen können, werden bei der Berechnung der Obergrenze von 100 000 EUR allerdings zusammengefasst und als Einlage eines einzigen Einlegers behandelt. In einigen Fällen [Fälle nach Maßgabe des nationalen Rechts einfügen] sind Einlagen über 100 000 EUR hinaus gesichert. Weitere Informationen sind erhältlich über [Website des einschlägigen Einlagensicherungssystems einfügen]. (4) Erstattung [ist anzupassen]: Das zuständige Einlagensicherungssystem ist [Name, Adresse, Telefon, E-Mail und Website einfügen]. Es wird Ihnen Ihre Einlagen (bis zu 100 000 EUR) spätestens innerhalb von [Erstattungsfrist nach Maßgabe des nationalen Rechts einfügen], ab dem [31. Dezember 2023] innerhalb von [7 Arbeitstagen] erstatten. [Informationen zu Sofortauszahlung/Zwischenzahlung einfügen, falls der zu erstattende Betrag/die zu erstattenden Beträge nicht innerhalb von 7 Arbeitstagen verfügbar sind.] Haben Sie die Erstattung innerhalb dieser Fristen nicht erhalten, sollten Sie mit dem Einlagensicherungssystem Kontakt aufnehmen, da der Gültigkeitszeitraum für Erstattungsforderungen nach einer bestimmten Frist abgelaufen sein kann. Weitere Informationen sind erhältlich über [Website des zuständigen Einlagensicherungssystems einfügen]. Weitere wichtige Informationen: Einlagen von Privatkunden und Unternehmen sind im Allgemeinen durch Einlagensicherungssysteme gedeckt. Für bestimmte Einlagen geltende Ausnahmen werden auf der Website des zuständigen Einlagensicherungssystems mitgeteilt. Ihr Kreditinstitut wird Sie auf Anfrage auch darüber informieren, ob bestimmte Produkte gedeckt sind oder nicht. Wenn Einlagen erstattungsfähig sind, wird das Kreditinstitut dies auch auf dem Kontoauszug bestätigen. |
