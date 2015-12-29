@@ -404,7 +404,7 @@ vorsehen, bleiben unberührt.
 - 3. der/die Arbeitnehmer/in nicht die Übertragung dieser Versicherung gemäß § 6c Abs. 3 zweiter Satz verlangen kann.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40168640","since":"2015-02-21","amended_by":"BGBl. I Nr. 34/2015"} -->
+<!-- {"label":"Art. 6","id":"NOR40177196","since":"2015-12-29","amended_by":"BGBl. I Nr. 152/2015"} -->
 
 **Artikel VI**
 **Inkrafttreten und Vollziehung**
@@ -422,6 +422,7 @@ vorsehen, bleiben unberührt.
 - 12. § 3 Abs. 4 und § 6a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2013 treten mit 1. Juli 2013 in Kraft.
 - 13. Die §§ 3 Abs. 4 und 6a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013 treten mit 1. Jänner 2014 in Kraft.
 - 14. § 2 Z 1, § 5 Abs. 5, § 5a Abs. 1, § 6a Abs. 1, § 6c Abs. 5 und § 6e Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 treten mit 1. Jänner 2016 in Kraft.
+- 14. § 16a Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2015 tritt mit 1. Jänner 2016 in Kraft.
 (2) Mit der Vollziehung sind betraut:
 - 1. hinsichtlich Artikel I § 4, § 11 Abs. 1 Satz 1 und 2 sowie Abs. 2 und § 12 Abs. 2 der Bundesminister für Justiz;
 - 2. hinsichtlich Artikel I § 11 Abs. 3 der Bundesminister für Finanzen;
