@@ -5770,6 +5770,25 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 (2) Auf Personen, die am 31. Dezember 2015 einen Auslandsdienst nach § 12b des Zivildienstgesetzes 1986 leisten, sind die §§ 4a Abs. 1 Z 2, 6 Abs. 3a Z 2, 7 Abs. 3a und 16 Abs. 5 Z 2 in der an diesem Tag geltenden Fassung weiterhin anzuwenden.
 (3) § 81 Abs. 4 tritt mit Ablauf des 31. Dezember 2015 außer Kraft. Der Kostenersatz nach § 81 Abs. 4 für das Kalenderjahr 2015 ist nicht zu entrichten.
 
+## § 354
+<!-- {"label":"§ 354","id":"NOR40178533","since":"2015-12-29","amended_by":"BGBl. I Nr. 162/2015"} -->
+
+**Schlussbestimmungen zu Art. 3 Teil 1 des Bundesgesetzes BGBI. I Nr. 162/2015 (44. Novelle)**
+§ 354. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015 in Kraft:
+- 1. mit 1. Jänner 2016 die §§ 1c, 2 Abs. 2, 20 Abs. 5, 23 Abs. 3a, 3b, 4 und 5, 106 Abs. 1 Z 2a, 124 Abs. 4, 206 samt Überschrift, 217 Abs. 2 und 349;
+- 2. mit 1. Jänner 2017 der Abs. 2 sowie die §§ 23 Abs. 3, 23c samt Überschrift, 337 und 338.
+(2) Erfolgt eine Betriebsaufgabe oder wesentliche Betriebsverringerung im Sinne des § 23c Abs. 1 Z 4 vor dem 1. Jänner 2017, ohne dass der Wegfall von Zuschlägen für öffentliche Gelder nach § 35 BewG 1955 bzw. von Zuschlägen nach § 40 BewG 1955 bzw. von Zuschlägen nach § 48 Abs. 4 Z 3 BewG 1955 in einem Einheitswertbescheid berücksichtigt wurde, so hat die Anrechnung dieser Zuschläge – ausgenommen grundstücksbezogener Zuschläge für Dauerkulturen (Sonder-und Obstkulturen nach § 32 Abs. 4 in Verbindung mit § 40 BewG 1955) – bei Bildung des Versicherungswertes nach § 23 Abs. 2 und 3 und bei Feststellung des Anspruchs aus Ausgleichzulage nach § 140 Abs. 5, 7, 9 und 10 ab dem 1. Jänner 2017 zu unterbleiben, wenn dieser Sachverhalt von der betriebsführenden Person gemeldet wird.
+(3) Auf Immobilienfonds, in die vor dem 1. Jänner 2016 veranlagt worden ist, ist § 206 in der am 31. Dezember 2015 geltenden Fassung weiterhin anzuwenden.
+
+## § 355
+<!-- {"label":"§ 355","id":"NOR40178534","since":"2015-12-29","amended_by":"BGBl. I Nr. 162/2015"} -->
+
+**Schlussbestimmung zu Art. 3 Teil 2 des Bundesgesetzes BGBl. I Nr. 162/2015 (44. Novelle)**
+§ 355. Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015 in Kraft:
+- 1. mit 1. Jänner 2016 die §§ 8 Abs. 1 lit. a, 13 Abs. 2 lit. a, 26a Abs. 1 und 3, 76a Abs. 2, 78 Abs. 4 Z 3, 85 Abs. 1 Z 2, 89 Abs. 4, 97 Abs. 7, 100 Abs. 2 Z 2 bis 5, 148a Z 2 lit. b, 161 Abs. 2 Z 1 bis 5 und 170a Überschrift;
+- 2. rückwirkend mit 1. Juni 2012 § 60 Abs. 3;
+- 3. rückwirkend mit 1. Jänner 2015 § 218 Abs. 1a.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
