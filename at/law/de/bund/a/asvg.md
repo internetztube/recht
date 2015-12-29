@@ -10657,6 +10657,31 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 (3) Auf Personen, die am 31. Dezember 2015 einen Auslandsdienst nach § 12b des Zivildienstgesetzes 1986 leisten, sind die §§ 3 Abs. 2 lit. e, 8 Abs. 1 Z 2 lit. e und Z 4, 10 Abs. 6b Z 5, 12 Abs. 5b, 17 Abs. 5 lit. e, 30 Abs. 3, 36 Abs. 1 Z 9 und 15, 44 Abs. 1 Z 16, 52 Abs. 2, 122 Abs. 2 Z 2 lit. a und 143 Abs. 1 Z 5 in der an diesem Tag geltenden Fassung weiterhin anzuwenden.
 (4) Der für das Jahr 2015 fällig werdende Bundesbeitrag nach § 74a Abs. 2 und der Kostenersatz nach § 132a Abs. 4 sind vom Bund nicht mehr zu leisten. § 132b Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2015 ist bereits auf im Jahr 2015 durchgeführte Vorsorgeuntersuchungen anzuwenden.
 
+## § 694
+<!-- {"label":"§ 694","id":"NOR40178799","since":"2015-12-29","amended_by":"BGBl. I Nr. 162/2015"} -->
+
+**Schlussbestimmungen zu Art. 1 Teil 1 des Bundesgesetzes BGBl. I Nr. 162/2015 (86. Novelle)**
+§ 694. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015 in Kraft:
+- 1. mit 1. Jänner 2016 die §§ 3b, 11 Abs. 3 lit. b, 14 Abs. 1 Z 1, 31 Abs. 9a, 42b Abs. 5, 49 Abs. 3 Z 26a, 51 Abs. 1 Z 1 lit. a, 225 Abs. 1 Z 2a, 255 Abs. 7, 308 Abs. 1a, 3a und 4, 311 Abs. 9, 347 Abs. 5, 446 samt Überschrift, 631 Abs. 2 sowie 689 Abs. 1, 1a, 2 und 4;
+- 2. mit 1. Jänner 2017 § 3 Abs. 2 lit. f.
+(2) Es treten außer Kraft:
+- 1. mit Ablauf des 31. Dezember 2015 § 67d;
+- 2. mit Ablauf des 31. Dezember 2016 § 5 Abs. 1 Z 9.
+(3) War eine Person nach § 3 Abs. 2 lit. f oder nach § 5 Abs. 1 Z 9 in der am 31. Dezember 2016 geltenden Fassung pflichtversichert oder von der Pflichtversicherung befreit und würde § 3 Abs. 2 lit. f in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015 oder die Aufhebung des § 5 Abs. 1 Z 9 eine bestehende Pflichtversicherung oder Befreiung von der Pflichtversicherung beenden, so bleibt die bisherige Pflichtversicherung oder Befreiung von der Pflichtversicherung so lange aufrecht, als das zugrunde liegende Dienstverhältnis fortbesteht, es sei denn, die betreffende Person wünscht die Anwendung der Rechtslage in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015; eine solche Erklärung ist bis zum 31. März 2017 abzugeben und bewirkt die Anwendung der neuen Rechtslage ab dem 1. Jänner 2017.
+(4) Auf Immobilienfonds, in die vor dem 1. Jänner 2016 veranlagt worden ist, ist § 446 in der am 31. Dezember 2015 geltenden Fassung weiterhin anzuwenden.
+
+## § 695
+<!-- {"label":"§ 695","id":"NOR40178800","since":"2015-12-29","amended_by":"BGBl. I Nr. 162/2015"} -->
+
+**Schlussbestimmung zu Art. 1 Teil 2 des Bundesgesetzes BGBl. I Nr. 162/2015 (85. Novelle)**
+§ 695. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015 in Kraft:
+- 1. mit 1. Jänner 2016 die §§ 7 Z 1 lit. e, 8 Abs. 1 Z 3 lit. k, 8 Abs. 2 lit. e und Abs. 4, 16 Abs. 2a und 2b, 23 Abs. 6 lit. a, 26 Abs. 1 Z 4 lit. f und g, 31 Abs. 4 Z 6, 31 Abs. 5 Z 21, 31 Abs. 5 Z 25, 31c Abs. 3 Z 3 lit. f, 52 Abs. 2, 53b, 73a Abs. 1 und 3, 74 Abs. 6 erster Satz, 75a Abs. 1 bis 4, 76 Abs. 1 Z 3, 77 Abs. 7, 117 Z 4 lit. c, 120 Z 1, 120a Abs. 2, 121 Abs. 4 Z 3 lit. c, 122 Abs. 2 Z 1 lit. c, 122 Abs. 2 Z 3, 123 Abs. 4 Z 3, 124 Abs. 1 und 2, 135 Abs. 1 Z 2, 138 Abs. 1, 139 Abs. 2a und 2b, 143a Abs. 2, 144 Abs. 4, 154a Abs. 3, 155 Abs. 2 Z 2 bis 4, 157, 161 Überschrift und Abs. 1, 234 Abs. 1 Z 5, 307d Abs. 2 Z 1 bis 5, 322 Abs. 1, 322a Überschrift sowie Abs. 3 und 4, 343e Abs. 3, 347 Abs. 3a, 349 Abs. 2, 363, 420 Abs. 2 und 3, 423 Abs. 1 Z 3, 441d Abs. 2 Einleitung, 441e Abs. 2, 472 Abs. 2 Z 4 und 5, 680 Abs. 3 und 690 Abs. 3 und 4;
+- 2. rückwirkend mit 1. Jänner 2011 § 28 Z 2 lit. i;
+- 3. rückwirkend mit 1. Juni 2012 § 97 Abs. 3;
+- 4. rückwirkend mit 1. Jänner 2015 § 71 Abs. 2 und 2a.
+(2) Die §§ 447 Abs. 3 und 472 Abs. 2 Z 2 treten mit Ablauf des 31. Dezember 2015 außer Kraft.
+(3) Für Personen, denen bis 31. Dezember 2015 ein Rehabilitationsgeld zuerkannt wurde, für dessen Berechnung ausschließlich eine Erwerbstätigkeit berücksichtigt wurde, die nur eine Teilversicherung in der Unfallfallversicherung begründet hat, ist die Höhe des Rehabilitationsgeldes rückwirkend mit Zuerkennung von Amts wegen neu festzusetzen, wenn das bereits zuerkannte Rehabilitationsgeld niedriger ist als dies auf Grund der Berechnung nach § 143a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015 der Fall wäre.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
