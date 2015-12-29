@@ -76,12 +76,12 @@ Der Begriff „Geldstrafen oder Geldbuße“ umfasst weder Anordnungen über die
 § 4. Die Zuständigkeit für die Erledigung eines Amts- oder Rechtshilfeersuchens richtet sich nach § 58 Abs. 3 des Finanzstrafgesetzes (FinStrG), BGBl. Nr. 129/1958.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40167178","since":"2014-12-30"} -->
+<!-- {"label":"§ 5","id":"NOR40178602","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **3. Abschnitt**
 **Informationsaustausch zwischen Strafverfolgungsbehörden in Umsetzung des Rahmenbeschlusses 2006/960/JI des Rates**
 **Übermittlung von Informationen und Ergebnissen einer Ermittlung**
-§ 5. (1) Die Finanzstrafbehörden sind berechtigt, auf Ersuchen einer zuständigen Strafverfolgungsbehörde eines anderen Mitgliedstaats der Europäischen Union Informationen und sonstige Ergebnisse aus einem inländischen Finanzstrafverfahren ohne Vorliegen eines Rechtshilfeersuchens zu übermitteln,
+§ 5. (1) Die Finanzstrafbehörden sind berechtigt, auf Ersuchen einer zuständigen Strafverfolgungsbehörde eines anderen Mitgliedstaats der Europäischen Union Informationen und sonstige Ergebnisse aus einem inländischen Abgaben- oder Finanzstrafverfahren ohne Vorliegen eines Rechtshilfeersuchens zu übermitteln,
 - 1. wenn sich das Ersuchen auf eine strafbare Handlung bezieht, die in Österreich nach den §§ 33, 35, 37, 38 oder 38a FinStrG strafbar und gemäß § 53 FinStrG von den Finanzstrafbehörden zu ahnden wäre und
 - 2. gemäß § 58 Abs. 2 lit. a FinStrG die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses einem Spruchsenat als Organ der Finanzstrafbehörde obliegen würde.
 (2) In die Erledigung des Auskunftsersuchens hat die Finanzstrafbehörde eine Erklärung über die Zustimmung zur Verwendung der übermittelten Informationen und Ergebnisse einer Ermittlung als Beweismittel in einem Strafverfahren im ersuchenden Mitgliedstaat aufzunehmen. Informationen oder sonstige Ergebnisse aus einem inländischen Finanzstrafverfahren, die durch Ermittlungshandlungen und Beweisaufnahmen erlangt wurden, die einen Bescheid oder eine Anordnung des Vorsitzenden des Spruchsenates, dem gemäß § 58 Abs. 2 die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegen würde, erfordern, dürfen nur aufgrund eines Rechtshilfeersuchens übermittelt werden, wenn sie als Beweismittel in einem Strafverfahren verwendet werden sollen.
