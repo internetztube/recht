@@ -13,7 +13,7 @@ language_status: "official"
 # Sanierungs- und Abwicklungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40166949","since":"2015-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40177857","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **1. Teil**
 **Allgemeine Bestimmungen**
@@ -35,15 +35,19 @@ Auf Rechtsträger gemäß Z 2 bis 4 ist dieses Bundesgesetz nur dann anzuwenden,
 - 7. den Umfang und die Komplexität seiner Tätigkeiten,
 - 8. seine Mitgliedschaft in einem institutsbezogenen Sicherungssystem, das die Anforderungen von Art. 113 Abs. 7 der Verordnung (EU) Nr. 575/2013 erfüllt, oder in anderen gemeinsamen Systemen der wechselseitigen Solidarität gemäß Art. 113 Abs. 6 der Verordnung (EU) Nr. 575/2013 und
 - 9. ob es Wertpapierdienstleistungen oder Anlagetätigkeiten gemäß Art. 4 Abs. 1 Nr. 2 der Richtlinie 2014/65/EU erbringt.
+(3) Bei jenen Instituten und gruppenangehörigen Unternehmen, die gemäß Art. 2 der Verordnung (EU) Nr. 806/2014 zur Festlegung einheitlicher Vorschriften und eines einheitlichen Verfahrens für die Abwicklung von Kreditinstituten und bestimmten Wertpapierfirmen im Rahmen eines einheitlichen Abwicklungsmechanismus und eines einheitlichen Abwicklungsfonds sowie zur Änderung der Verordnung (EU) 1093/2010, ABl. Nr. L 225 vom 30.07.2014, S. 1, in den Anwendungsbereich dieser Verordnung fallen, sind die Vorschriften dieses Gesetzes nur insoweit anzuwenden, als die Vorschriften dieser Verordnung nicht anzuwenden sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40175679","since":"2015-08-15","amended_by":"BGBl. I Nr. 127/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40177858","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes gelten folgende Begriffsbestimmungen:
 - 1. Abwicklung: Anwendung eines Abwicklungsinstruments, um ein oder mehrere Abwicklungsziele gemäß § 48 Abs. 2 zu erreichen;
+- 1a. Einheitlicher Abwicklungsmechanismus: Der durch die Verordnung (EU) Nr. 806/2014 geschaffene einheitliche Abwicklungsmechanismus, der einheitliche Vorschriften und ein einheitliches Verfahren für die Abwicklung von Unternehmen gemäß Art. 2 der Verordnung (EU) Nr. 806/2014 vorsieht und durch einen einheitlichen Abwicklungsfonds unterstützt wird;
+- 1b. Einheitlicher Abwicklungsfonds: Der Fonds, der gemäß Art. 67 Abs. 1 der Verordnung (EU) Nr. 806/2014 errichtet wird, und im Übergangszeitraum gemäß den im Übereinkommen verankerten Regelungen über die Übertragung der auf nationaler Ebene erhobenen Mittel gemäß Art. 8 der Durchführungsverordnung (EU) Nr. 2015/81, ABl. Nr. L 15 vom 22.01.2015, S. 1, befüllt wird;
 - 2. CRR-Kreditinstitute: Kreditinstitute gemäß Art. 4 Abs. 1 Nr. 1 der Verordnung (EU) Nr. 575/2013, mit Ausnahme der Unternehmen gemäß Art. 2 Abs. 5 der Richtlinie 2013/36 über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG des Europäischen Parlaments und des Rates, ABl. Nr. L 176 vom 27.6.2013 S. 338;
 - 3. CRR-Wertpapierfirmen: Wertpapierfirmen gemäß Art. 4 Abs. 1 Nr. 2 der Verordnung (EU) Nr. 575/2013, die den in § 3 Abs. 6 Z 3 Wertpapieraufsichtsgesetzes 2007 – WAG 2007, BGBl. I Nr. 60/2007, festgelegten Anforderungen bezüglich des Anfangskapitals unterliegen;
+- 3a. Bestimmte Wertpapierfirmen: CRR-Wertpapierfirmen, die nicht in den Anwendungsbereich der Verordnung (EU) Nr. 806/2014 fallen;
 - 4. CRR-Finanzinstitut: ein Finanzinstitut gemäß Art. 4 Abs. 1 Nr. 26 der Verordnung (EU) Nr. 575/2013;
 - 5. Tochterunternehmen: ein Tochterunternehmen gemäß Art. 4 Abs. 1 Nr. 16 der Verordnung (EU) Nr. 575/2013;
 - 6. Mutterunternehmen: ein Mutterunternehmen gemäß Art. 4 Abs. 1 Nr. 15 lit. a der Verordnung (EU) Nr. 575/2013;
@@ -59,6 +63,7 @@ Auf Rechtsträger gemäß Z 2 bis 4 ist dieses Bundesgesetz nur dann anzuwenden,
 - 16. Abwicklungsziele: die in § 48 Abs. 2 genannten Abwicklungsziele;
 - 17. Zweigstelle: eine Zweigstelle gemäß Art. 4 Abs. 1 Nr. 17 der Verordnung (EU) Nr. 575/2013;
 - 18. Abwicklungsbehörde: die gemäß § 3 Abs. 1 benannte Behörde;
+- 18a. Ausschuss: Der Ausschuss für einheitliche Abwicklung gemäß Art. 42 der Verordnung (EU) Nr. 806/2014;
 - 19. Abwicklungsinstrument: eines der in § 74 Abs. 2 genannten Abwicklungsinstrumente;
 - 20. Abwicklungsbefugnis: eine der in den §§ 58 bis 69 genannten Befugnisse;
 - 21. zuständige Behörde: eine zuständige Behörde gemäß Art. 4 Abs. 1 Nr. 40 der Verordnung (EU) Nr. 575/2013 und die Europäische Zentralbank bei der Wahrnehmung der ihr durch die Verordnung (EU) Nr. 1024/2013 zur Übertragung besonderer Aufgaben im Zusammenhang mit der Aufsicht über Kreditinstitute auf die Europäische Zentralbank des Rates, ABl. Nr. L 287 vom 29.10.2013 S. 63, übertragenen besonderen Aufgaben;
@@ -166,24 +171,48 @@ Auf Rechtsträger gemäß Z 2 bis 4 ist dieses Bundesgesetz nur dann anzuwenden,
 - 106. Kleinstunternehmen sowie kleine und mittlere Unternehmen: Kleinstunternehmen sowie kleine und mittlere Unternehmen in der Definition anhand des Jahresumsatzkriteriums gemäß Art. 2 Abs. 1 des Anhangs der Empfehlung 2003/361/EG der Europäischen Kommission betreffend die Definition der Kleinstunternehmen sowie der kleinen und mittleren Unternehmen; ABl. Nr. L 124 vom 20.5.2003 S. 36;
 - 107. geregelter Markt: ein geregelter Markt gemäß § 1 Z 8 WAG 2007;
 - 108. EBA: die Europäische Bankenaufsichtsbehörde im Sinne der Verordnung (EU) Nr. 1093/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/78/EG der Kommission des Europäischen Parlaments und des Rates, ABl. Nr. L 331 vom 15.12.2010 S. 12;
-- 109. Stabilisierungsmaßnahmen: Das Instrument der staatlichen Eigenkapitalunterstützung (§ 99 Abs. 3) und das Instrument der vorübergehenden staatlichen Übernahme (§ 99 Abs. 4).
+- 109. Stabilisierungsmaßnahmen: Das Instrument der staatlichen Eigenkapitalunterstützung (§ 99 Abs. 3) und das Instrument der vorübergehenden staatlichen Übernahme (§ 99 Abs. 4);
+- 110. Übereinkommen: Das Übereinkommen über die Übertragung von Beiträgen auf den einheitlichen Abwicklungsfonds und über die gemeinsame Nutzung dieser Beiträge, auf dessen Grundlage die auf nationaler Ebene erhobenen Beiträge auf den Einheitlichen Abwicklungsfonds übertragen werden;
+- 111. Übergangszeitraum: Der Zeitraum, der mit Anwendung des Übereinkommens gemäß Art. 12 Abs. 2 des Übereinkommens beginnt und zu dem Zeitpunkt endet, an dem der Einheitliche Abwicklungsfonds die in Art. 69 der Verordnung (EU) Nr. 806/2014 festgelegte Zielausstattung erreicht hat, höchstens jedoch acht Jahre nach dem Beginn der Anwendung dieses Übereinkommens;
+- 112. jährlicher nationaler Beitrag: der jährliche Beitrag gemäß Art. 3 Nr. 3 der Durchführungsverordnung (EU) Nr. 2015/81, der im Beitragszeitraum gemäß Art. 3 Nr. 4 der Durchführungsverordnung (EU) Nr. 2015/81 durch die Abwicklungsbehörde von Instituten und Unternehmen, die in den Anwendungsbereich der Verordnung (EU) Nr. 806/2014 fallen, zu erheben und auf den Einheitlichen Abwicklungsfonds zu übertragen ist;
+- 113. nationale Sonderbeiträge: die außerordentlichen nachträglich eingehobenen Beiträge, die gemäß Art. 71 Abs. 1 der Verordnung (EU) Nr. 806/2014 von Unternehmen, die in den Anwendungsbereich der Verordnung (EU) Nr. 806/2014 fallen, zu erheben und auf den Einheitlichen Abwicklungsfonds zu übertragen sind;
+- 114. Verfügbare Finanzmittel: Finanzmittel im Sinne des Art. 3 Abs. 1 Nr. 34 der Verordnung (EU) Nr. 806/2014;
+- 115. nationale Kammer: Kammer einer Vertragspartei, die aufgrund des Art. 4 des Übereinkommens eingerichtet wird.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40166951","since":"2015-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40177859","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Die Abwicklungsbehörde und das zuständige Ministerium**
-§ 3. (1) Die FMA ist die Abwicklungsbehörde für Österreich für die Zwecke dieses Bundesgesetzes. Soweit der FMA durch dieses Bundesgesetz abwicklungsbehördliche Aufgaben, Befugnisse und Pflichten eingeräumt werden, hat sie diese unter Einhaltung der Voraussetzungen gemäß Abs. 3 und 4 wahrzunehmen und sie wird in diesem Bundesgesetz als „Abwicklungsbehörde“ bezeichnet.
-(2) Das Bundesministerium für Finanzen ist zuständiges Ministerium für Österreich gemäß Art. 3 Abs. 5 der Richtlinie 2014/59/EU.
+§ 3. (1) Die FMA ist die Abwicklungsbehörde für die Zwecke dieses Bundesgesetzes und die nationale Abwicklungsbehörde (Art. 3 Abs. 1 Nr. 3 der Verordnung (EU) Nr. 806/2014) und betreffende nationale Abwicklungsbehörde (Art. 3 Abs. 1 Nr. 4 der Verordnung (EU) Nr. 806/2014) für die Zwecke der Verordnung (EU) Nr. 806/2014. Soweit der FMA durch dieses Bundesgesetz oder durch die Verordnung (EU) Nr. 806/2014 abwicklungsbehördliche Aufgaben, Befugnisse und Pflichten eingeräumt werden, hat sie diese unter Einhaltung der Voraussetzungen gemäß Abs. 3 und 4 wahrzunehmen und wird als „Abwicklungsbehörde“ bezeichnet.
+(1a) Die FMA ist die zuständige nationale Behörde gemäß Art. 2 Nr. 2 der Verordnung (EU) Nr. 1024/2013 (Art. 3 Abs. 1 Nr. 1 der Verordnung (EU) Nr. 806/2014) und die zuständige Behörde im Sinne von Art. 4 Nr. 2 lit. i der Verordnung (EU) Nr. 1093/2010 (Art. 3 Abs. 1 Nr. 2 Verordnung (EU) Nr. 806/2014) für die Zwecke der Verordnung (EU) Nr. 806/2014, sofern nicht die EZB zuständig ist.
+(2) Das Bundesministerium für Finanzen ist das zuständige Ministerium für Österreich gemäß Art. 3 Abs. 5 der Richtlinie 2014/59/EU und für die Zwecke der Verordnung (EU) Nr. 806/2014.
 (3) Die FMA hat für die Erfüllung ihrer Aufgaben als Abwicklungsbehörde gemäß Abs. 1 eine eigene Organisationseinheit innerhalb ihrer Organisationsstruktur zu bilden. Dabei hat die FMA im Rahmen ihrer Aufbauorganisation sicherzustellen, dass diese Organisationseinheit operativ gänzlich unabhängig von allen anderen Organisationseinheiten der FMA handeln kann und keine Interessenkonflikte zwischen der Abwicklungstätigkeit und der im FMABG festgelegten sonstigen Tätigkeiten der FMA auftreten können. Der Leiter der mit der Abwicklungstätigkeit betrauten Organisationseinheit ist im Rahmen der Aufbauorganisation direkt dem Vorstand der FMA zu unterstellen und nur diesem gegenüber berichtspflichtig. Die FMA hat sicherzustellen, dass Mitarbeiter der mit der Abwicklungstätigkeit betrauten Organisationseinheit nicht zeitgleich Funktionen oder Aufgaben im Rahmen sonstiger im FMABG festgelegten Tätigkeiten der FMA wahrnehmen.
 (4) Die FMA hat sicherzustellen, dass die mit der Abwicklungstätigkeit betraute Organisationseinheit und die Organisationseinheiten, die die im FMABG festgelegten sonstigen Tätigkeiten der FMA ausführen, bei der Vorbereitung, Planung und Anwendung von Abwicklungsentscheidungen eng miteinander zusammenarbeiten. Die Oesterreichische Nationalbank hat der Abwicklungsbehörde den gemäß § 79 Abs. 3 BWG vorgesehenen jederzeitigen automationsunterstützten Zugriff auf die gemeinsame Datenbank zu ermöglichen. Weiters hat die Oesterreichische Nationalbank der Abwicklungsbehörde auf Aufforderung alle Analyseergebnisse und Informationen aus ihrer laufenden Einzelbankanalyse gemäß § 79 Abs. 4a BWG zur Verfügung zu stellen.
-(5) Die FMA, die Abwicklungsbehörde und die Oesterreichische Nationalbank arbeiten zur wirksamen Erfüllung ihrer jeweiligen Aufgaben nach Maßgabe dieses Bundesgesetzes eng zusammen. § 79 BWG ist mit der Maßgabe anzuwenden, dass die dort für den Bereich der Bankenaufsicht geregelten Aufgaben der Oesterreichischen Nationalbank für die Zwecke dieses Bundesgesetzes für den Bereich der Sanierung und Abwicklung von Unternehmen gemäß § 1 Abs. 1 gelten; davon ausgenommen sind die §§ 54 bis 79, 81 bis 83, 85 bis 92, 95 bis 98, 114 bis 131 und 152 bis 159 dieses Bundesgesetzes. Die Abwicklungsbehörde kann in Ausnahmefällen auch Bankprüfer, Wirtschaftsprüfer, Wirtschaftsprüfungsgesellschaften und sonstige Sachverständige alle erforderlichen Prüfungen, Gutachten und Analysen vornehmen lassen; die Erteilung von Auskünften durch die Abwicklungsbehörde an die von ihr Beauftragten ist zulässig, soweit dies zur Erfüllung des Auftrags zweckdienlich ist.
-(6) Die Abwicklungsbehörde hat den Bundesminister für Finanzen über von ihr getroffene Entscheidungen zu informieren. Bei Entscheidungen, die mit unmittelbaren fiskalischen Auswirkungen oder mit systemischen Auswirkungen verbunden sind, hat die Abwicklungsbehörde vor der Durchführung der Entscheidung die Zustimmung des Bundesministers für Finanzen einzuholen.
+(4a) Soweit die FMA interne Vorschriften erlässt, um den Vorgaben der Abs. 3 bis 4 zu entsprechen, hat sie diese zu veröffentlichen.
+(5) Die FMA, die Abwicklungsbehörde und die Oesterreichische Nationalbank arbeiten zur wirksamen Erfüllung ihrer jeweiligen Aufgaben nach Maßgabe dieses Bundesgesetzes oder der Verordnung (EU) Nr. 806/2014 eng zusammen. § 79 BWG ist mit der Maßgabe anzuwenden, dass die dort für den Bereich der Bankenaufsicht geregelten Aufgaben der Oesterreichischen Nationalbank für die Zwecke dieses Bundesgesetzes oder der Verordnung (EU) Nr. 806/2014 für den Bereich der Sanierung und Abwicklung von Unternehmen gemäß § 1 Abs. 1 gelten; davon ausgenommen sind die §§ 54 bis 79, 81 bis 83, 85 bis 92, 95 bis 98, 114 bis 131 und 152 bis 159 dieses Bundesgesetzes und die Art. 20 bis 22, 24 bis 27 und 67 bis 79 der Verordnung (EU) Nr. 806/2014. Die Abwicklungsbehörde kann in Ausnahmefällen auch Bankprüfer, Wirtschaftsprüfer, Wirtschaftsprüfungsgesellschaften und sonstige Sachverständige alle erforderlichen Prüfungen, Gutachten und Analysen vornehmen lassen; die Erteilung von Auskünften durch die Abwicklungsbehörde an die von ihr Beauftragten ist zulässig, soweit dies zur Erfüllung des Auftrags zweckdienlich ist.
+(6) Die Abwicklungsbehörde hat den Bundesminister für Finanzen über von ihr oder dem Ausschuss getroffene Entscheidungen zu informieren. Bei Entscheidungen, die mit unmittelbaren fiskalischen Auswirkungen oder mit systemischen Auswirkungen verbunden sind, hat die Abwicklungsbehörde vor der Durchführung der Entscheidung die Zustimmung des Bundesministers für Finanzen einzuholen.
 (7) Bei allen Entscheidungen, die die FMA oder die Abwicklungsbehörde gemäß diesem Bundesgesetz treffen, sind die potenziellen Auswirkungen der Entscheidung in allen Mitgliedstaaten, in denen das betroffene Institut oder die betroffene Gruppe tätig ist, zu berücksichtigen und darauf Bedacht zu nehmen, dass die negativen Auswirkungen auf die finanzielle Stabilität und die negativen wirtschaftlichen und gesellschaftlichen Folgen in den Mitgliedstaaten möglichst gering gehalten werden.
 (8) Die Abwicklungsbehörde hat der EBA mitzuteilen, dass sie in Österreich als Abwicklungsbehörde gemäß Art. 3 Abs. 1 der Richtlinie 2014/59/EU bestimmt wurde. Diese Mitteilung hat auch eine Beschreibung der Funktionen und Zuständigkeiten zu beinhalten, die durch die Abwicklungsbehörde ausgeübt werden.
-(9) Abweichend von § 3 Abs. 1 Amtshaftungsgesetz – AHG, BGBl. Nr. 20/1949, kann von Organen und Bediensteten der FMA, einschließlich der Bediensteten der Abwicklungsbehörde, und von Organen und Bediensteten der Oesterreichischen Nationalbank, die Aufgaben nach diesem Bundesgesetz wahrnehmen, nur Rückersatz begehrt werden, wenn diese die Rechtsverletzung vorsätzlich verübt haben.
+(9) Abweichend von § 3 Abs. 1 Amtshaftungsgesetz – AHG, BGBl. Nr. 20/1949 kann von Organen und Bediensteten der FMA, einschließlich der Bediensteten der Abwicklungsbehörde, und von Organen und Bediensteten der Oesterreichischen Nationalbank, die Aufgaben nach diesem Bundesgesetz, nach der Verordnung (EU) Nr. 806/2014 oder aufgrund eines delegierten Rechtsaktes, der aufgrund der Richtlinie 2014/59/EU oder der Verordnung (EU) Nr. 806/2014 erlassen wurde, wahrnehmen, nur Rückersatz begehrt werden, wenn diese die Rechtsverletzung vorsätzlich verübt haben.
 (10) Die FMA hat die ihr als zuständige Behörde gemäß § 2 Z 21 jeweils mit diesem Bundesgesetz übertragenen Aufgaben, Befugnisse und Pflichten nur soweit wahrzunehmen, als deren Ausübung aufgrund der Bestimmungen der Verordnung (EU) Nr. 1024/2013 nicht der Europäischen Zentralbank vorbehalten ist.
-(11) Die FMA und die Abwicklungsbehörde haben für die Zwecke dieses Bundesgesetzes gemäß der Verordnung (EU) Nr. 1093/2010 mit der EBA zusammenzuarbeiten. Insbesondere haben die FMA und die Abwicklungsbehörde der EBA gemäß Art. 35 der Verordnung (EU) Nr. 1093/2010 alle für die Wahrnehmung ihrer Aufgaben erforderlichen Informationen zur Verfügung zu stellen.
-(12) Die FMA hat bei der Vollziehung der Bestimmungen dieses Bundesgesetzes, einschließlich der Erlassung und Vollziehung der auf diesen Grundlagen erlassenen nationalen Verordnungen, der europäischen Konvergenz der Aufsichtsinstrumente und Aufsichtsverfahren Rechnung zu tragen. Zu diesem Zweck hat sich die FMA an den Tätigkeiten der EBA zu beteiligen, mit dem ESRB zusammenzuarbeiten, die Leitlinien und Empfehlungen und andere von der EBA beschlossenen Maßnahmen anzuwenden sowie den vom ESRB gemäß Art. 16 der Verordnung (EU) Nr. 1092/2010 über die Finanzaufsicht der Europäischen Union auf Makroebene und zur Errichtung eines Europäischen Ausschusses für Systemrisiken, ABl. Nr. L 331 vom 15.12.2010 S. 1, ausgesprochenen Warnungen und Empfehlungen nachzukommen. Die FMA kann von diesen Leitlinien und Empfehlungen abweichen, sofern dafür berechtigte Gründe, insbesondere Widerspruch zu bundesgesetzlichen Vorschriften, vorliegen.
+(Anm.: Abs. 11 aufgehoben durch BGBl. I Nr. 159/2015)
+(12) Die FMA hat bei der Vollziehung der Bestimmungen dieses Bundesgesetzes, einschließlich der Erlassung und Vollziehung der auf diesen Grundlagen erlassenen nationalen Verordnungen und bei der Vollziehung der Bestimmungen der Verordnung (EU) Nr. 806/2014 und der auf Grundlage dieser Verordnung und der Richtlinie 2014/59/EU erlassenen delegierten Rechtsakte, der europäischen Konvergenz der Aufsichtsinstrumente und Aufsichtsverfahren Rechnung zu tragen. Zu diesem Zweck hat sich die FMA an den Tätigkeiten der EBA zu beteiligen, mit dem ESRB zusammenzuarbeiten, die Leitlinien und Empfehlungen und andere von der EBA beschlossenen Maßnahmen anzuwenden sowie den vom ESRB gemäß Art. 16 der Verordnung (EU) Nr. 1092/2010 über die Finanzaufsicht der Europäischen Union auf Makroebene und zur Errichtung eines Europäischen Ausschusses für Systemrisiken, ABl. Nr. L 331 vom 15.12.2010 S. 1, ausgesprochenen Warnungen und Empfehlungen nachzukommen. Die FMA kann von diesen Leitlinien und Empfehlungen abweichen, sofern dafür berechtigte Gründe, insbesondere Widerspruch zu bundesgesetzlichen Vorschriften, vorliegen.
+(13) Der Bundesminister für Finanzen hat für die Zwecke des Art. 43 Abs. 1 lit. c der Verordnung (EU) Nr. 806/2014 ein Mitglied sowie dessen Stellvertreter auf Vorschlag der Abwicklungsbehörde zu benennen, die die Abwicklungsbehörde im Ausschuss zu vertreten haben.
+
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40177892","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
+
+**Zusammenarbeit im Einheitlichen Abwicklungsmechanismus**
+§ 3a. (1) Die Abwicklungsbehörde hat die ihr jeweils mit diesem Bundesgesetz übertragenen Aufgaben, Befugnisse und Pflichten nur soweit wahrzunehmen, als deren Ausübung aufgrund der Bestimmungen der Verordnung (EU) Nr. 806/2014 nicht dem Ausschuss vorbehalten ist.
+(2) Die Abwicklungsbehörde ist für Zwecke dieses Bundesgesetzes gemäß der Verordnung (EU) Nr. 806/2014 zur Zusammenarbeit mit dem Ausschuss, der Europäischen Kommission und der Europäischen Zentralbank (EZB) verpflichtet. Insbesondere hat die Abwicklungsbehörde dem Ausschuss, der Europäischen Kommission und der EZB alle für die Wahrnehmung ihrer Aufgaben im Rahmen der Verordnung (EU) Nr. 806/2014 erforderlichen Informationen zur Verfügung zu stellen.
+(3) Die Abwicklungsbehörde hat die erforderlichen Maßnahmen zur Umsetzung von Beschlüssen des Ausschusses zu treffen.
+(4) Die Abwicklungsbehörde hat bei der Ausführung ihrer Aufgaben die aufgrund der Verordnung (EU) Nr. 806/2014 ergangenen Leitlinien und allgemeinen Anweisungen des Ausschusses zu beachten. Die Abwicklungsbehörde hat Empfehlungen des Ausschusses umzusetzen oder zu begründen, wenn sie Empfehlungen des Ausschusses nicht umsetzt.
+(5) Die Abwicklungsbehörde unterstützt den Ausschuss gemäß den Vorschriften der Verordnung (EU) Nr. 806/2014 und kann hiefür Amtshilfe gemäß § 21 Abs. 1, 2 und 4 FMABG in Anspruch nehmen.
+(6) Zur Befolgung eines an die Abwicklungsbehörde gerichteten Beschlusses der Europäischen Kommission gemäß Art. 19 Abs. 3 oder Abs. 5 der Verordnung (EU) Nr. 806/2014 kann die Abwicklungsbehörde von einem Begünstigten im Sinne des Art. 19 der Verordnung (EU) Nr. 806/2014 alle erforderlichen Informationen einholen sowie Maßnahmen gemäß Abs. 7 mit Bescheid anordnen, um die Einhaltung der im Beschluss der Europäischen Kommission festgelegten Bedingungen und Auflagen sicherzustellen.
+(7) Für die Zwecke des Abs. 6 kann die Abwicklungsbehörde
+- 1. dem Begünstigten die Rückzahlung der von der Europäischen Kommission gemäß Art. 19 Abs. 5 der Verordnung (EU) Nr. 806/2014 festgesetzten Beträge samt Zinsen mit Bescheid vorschreiben und die eingezogenen Beträge an den Ausschuss überführen;
+- 2. dem Begünstigten unter Androhung einer Zwangsstrafe auftragen, dem Beschluss der Europäischen Kommission nach Art. 19 Abs. 3 der Verordnung (EU) Nr. 806/2014 binnen angemessener Frist nachzukommen;
+- 3. einen Rechtsanwalt, einen Wirtschaftsprüfer, eine Wirtschaftsprüfungsgesellschaft oder einen sonstigen fachlich geeigneten Sachverständigen zur Überwachung der von der Europäischen Kommission auferlegten Pflichten im Rahmen des Art. 19 Abs. 3 der Verordnung (EU) Nr. 806/2014 als Treuhänder oder andere unabhängige Person beauftragen. Diese Personen handeln diesfalls als Organe der Abwicklungsbehörde.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40166952","since":"2015-01-01"} -->
@@ -285,11 +314,11 @@ Bei der Festlegung der Planinhalte haben die FMA und die Abwicklungsbehörde auf
 (4) Die FMA hat der Abwicklungsbehörde den Sanierungsplan zu übermitteln. Die Abwicklungsbehörde kann den Sanierungsplan prüfen, um Maßnahmen im Sanierungsplan zu ermitteln, die sich nachteilig auf die Abwicklungsfähigkeit des Instituts auswirken können, und der FMA diesbezüglich Empfehlungen geben.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40166961","since":"2015-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40177860","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Verbesserung des Sanierungsplans**
 § 13. (1) Ergibt die Prüfung des Sanierungsplans, dass dieser wesentliche Mängel aufweist, oder dass der Durchführung wesentliche Hindernisse entgegenstehen, hat die FMA das Institut oder das EU-Mutterunternehmen der Gruppe zur Verbesserung des Sanierungsplans aufzufordern. § 13 Abs. 3 des Allgemeinen Verwaltungsverfahrensgesetzes – AVG, BGBl. Nr. 51/1991, ist sinngemäß anzuwenden. Im Verbesserungsauftrag hat die FMA dem Institut mitzuteilen, welche Teile des Sanierungsplans mangelhaft sind.
-(2) Die Frist für die Verbesserung beträgt zwei Monate, die FMA kann die Frist auf Antrag des Instituts oder des EU-Mutterunternehmens um einen weiteren Monat verlängern.
+(2) Die Frist für die Verbesserung beträgt zwei Monate, die FMA kann die Frist um einen weiteren Monat verlängern.
 (3) Vor der Erteilung eines Verbesserungsauftrages hat die FMA dem Institut oder dem EU-Mutterunternehmen die Möglichkeit einzuräumen, zum vorläufigen Bewertungsergebnis Stellung zu nehmen.
 
 ## § 14
@@ -321,7 +350,7 @@ Die Anordnung dieser Maßnahmen hat mit Bescheid zu erfolgen. In der Begründung
 - 4. die Abwicklungsbehörden der Tochterunternehmen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40166964","since":"2015-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40177861","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Inhalt des Gruppensanierungsplans**
 § 16. (1) Der Gruppensanierungsplan hat darzulegen, mit welchen Maßnahmen im Falle einer Belastung
@@ -331,6 +360,7 @@ Die Anordnung dieser Maßnahmen hat mit Bescheid zu erfolgen. In der Begründung
 Bei der Erstellung des Gruppensanierungsplans ist gleichzeitig die Finanzlage anderer Unternehmen der Gruppe zu berücksichtigen.
 (2) Der Gruppensanierungsplan hat Regelungen vorzusehen, die für die Koordinierung und Kohärenz der Maßnahmen sorgen, die auf der Ebene des EU-Mutterunternehmens, auf der Ebene der Unternehmen gemäß § 1 Abs. 1 Z 3 und 4, auf der Ebene der Tochterunternehmen und auf Ebene bedeutender Zweigstellen zu treffen sind.
 (3) Der Gruppensanierungsplan und jene Sanierungspläne, die für einzelne Tochterunternehmen innerhalb der Gruppe erstellt werden, haben die Anforderungen an einen Sanierungsplans gemäß den §§ 8 und 9 zu erfüllen sowie gegebenenfalls Regelungen für eine gruppeninterne finanzielle Unterstützung, die aufgrund einer nach Maßgabe des dritten Hauptstücks getroffenen Vereinbarung über gruppeninterne finanzielle Unterstützung vorgesehen ist, zu enthalten.
+(4) Der Gruppensanierungsplan hat für jedes der Szenarien gemäß § 9 Abs. 2 Angaben dazu zu enthalten, ob innerhalb der Gruppe, auch auf Ebene der einzelnen von dem Plan erfassten Unternehmen, Hindernisse für die Durchführung von Sanierungsmaßnahmen bestehen und ob es wesentliche Hindernisse praktischer oder rechtlicher Art gibt, die einer umgehenden Übertragung von Eigenmitteln, der Rückzahlung von Verbindlichkeiten oder der Rückerstattung von Vermögenswerten innerhalb der Gruppe entgegenstehen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40166965","since":"2015-01-01"} -->
@@ -682,15 +712,15 @@ Ist die FMA zugleich die konsolidierende Aufsichtsbehörde, hat sie die anderen 
 § 43. Jedes Unternehmen einer Gruppe hat offenzulegen, ob es Partei einer Vereinbarung über gruppeninterne finanzielle Unterstützung ist. Jede Partei einer Vereinbarung über gruppeninterne finanzielle Unterstützung hat darüber hinaus die allgemeinen Bedingungen der Vereinbarung sowie die Namen der beteiligten Unternehmen der Gruppe offenzulegen. Die offenzulegenden Angaben sind mindestens einmal jährlich zu aktualisieren. Die Bestimmungen der Art. 431 und 434 der Verordnung (EU) Nr. 575/2013 sind anzuwenden.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40166992","since":"2015-01-01"} -->
+<!-- {"label":"§ 44","id":"NOR40177862","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **3. Teil**
 **Frühzeitiges Eingreifen**
 **Frühinterventionsmaßnahmen**
 § 44. (1) Besteht für ein Institut Frühinterventionsbedarf gemäß Abs. 2, kann die FMA eine oder mehrere der folgenden Frühinterventionsmaßnahmen anordnen. Die FMA kann insbesondere:
 - 1. von den Geschäftsleitern des Instituts verlangen, dass eine oder mehrere der im Sanierungsplan genannten Regelungen oder Maßnahmen durchgeführt werden oder der Sanierungsplan gemäß § 11 aktualisiert wird, wenn sich die Umstände, die zu einem Frühinterventionsbedarf geführt haben, von den Annahmen im ursprünglichen Sanierungsplan unterscheiden;
-- 2. von den Geschäftsleitern des Instituts verlangen, dass sie eine oder mehrere der im gemäß Z 1 aktualisierten Plan dargelegten Regelungen oder Maßnahmen in einem bestimmten Zeitrahmen durchführt;
-- 3. von den Geschäftsleitern des Instituts verlangen, dass sie eine Analyse der Situation vornimmt, Maßnahmen zur Überwindung etwaiger ermittelter Probleme festlegt und ein Aktionsprogramm zur Überwindung dieser Probleme sowie einen Zeitplan für die Durchführung aufstellt;
+- 2. von den Geschäftsleitern des Instituts verlangen, dass sie eine oder mehrere der im gemäß Z 1 aktualisierten Plan dargelegten Regelungen oder Maßnahmen in einem bestimmten Zeitrahmen durchführen;
+- 3. von den Geschäftsleitern des Instituts verlangen, dass sie eine Analyse der Situation vornehmen, Maßnahmen zur Überwindung etwaiger ermittelter Probleme festlegen und ein Aktionsprogramm zur Überwindung dieser Probleme sowie einen Zeitplan für die Durchführung aufstellen;
 - 4. von den Geschäftsleitern des Instituts verlangen, eine Gesellschafterversammlung des Instituts einzuberufen, oder – falls die Geschäftsleiter dieser Aufforderung nicht nachkommen – die Versammlung selbst einberufen und in beiden Fällen die Tagesordnung festlegen und verlangen, dass den Anteilseignern bestimmte Vorlagen zur Beschlussfassung unterbreitet werden;
 - 5. verlangen, dass ein oder mehrere der Mitglieder der Geschäftsleitung, des Aufsichtsrates oder des höheren Managements aus ihrer Funktion abberufen und ersetzt werden, sofern die FMA aufgrund von Art. 13 der Richtlinie 2013/36/EU oder Art. 9 der Richtlinie 2014/65/EU zur Auffassung gelangt ist, dass die betreffenden Personen nicht zur Ausübung ihrer Funktionen geeignet sind;
 - 6. von den Geschäftsleitern des Instituts verlangen, dass – gegebenenfalls gemäß Sanierungsplan – ein Plan für Verhandlungen mit einigen oder allen Gläubigern des Instituts über eine Umschuldung erstellt wird;
@@ -698,7 +728,7 @@ Ist die FMA zugleich die konsolidierende Aufsichtsbehörde, hat sie die anderen 
 - 8. eine Änderung der rechtlichen oder operativen Strukturen des Instituts verlangen;
 - 9. im Rahmen von Vor-Ort-Kontrollen, wofür die FMA die Oesterreichische Nationalbank gemäß § 70 Abs. 1 Z 3 BWG oder geeignete Sachverständige beauftragen kann, alle Informationen beschaffen, die von der Abwicklungsbehörde benötigt werden, um den Abwicklungsplan zu aktualisieren, gegebenenfalls die Abwicklung des Instituts vorzubereiten und eine Bewertung der Vermögenswerte und Verbindlichkeiten des Instituts gemäß § 54 vorzunehmen, und diese Informationen der Abwicklungsbehörde zur Verfügung stellen.
 (2) Frühinterventionsbedarf liegt insbesondere dann vor, wenn ein Institut gegen eine der Anforderungen der Verordnung (EU) Nr. 575/2013, der Richtlinie 2013/36/EU oder des Titels II der Richtlinie 2014/65/EU oder einen der Art. 3 bis 7, 14 bis 17 und 24, 25 und 26 der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates, ABl. Nr. L 173 vom 12.6.2014 S. 84, verstößt oder in naher Zukunft zu verstoßen droht.
-(3) Ein drohender Verstoß gemäß Abs. 2 kann festgestellt werden, wenn sich aufgrund einer Bewertung mehrerer maßgeblicher Faktoren, zu denen die Eigenmittelanforderungen des Instituts oder Unternehmens gemäß § 1 Abs. 1 Z 2 bis 4 zuzüglich 1,5 Prozentpunkten zählen können, ergibt, dass das Institut in naher Zukunft gegen eine Anforderung gemäß Abs. 2 verstoßen wird, weil sich beispielsweise seine Finanzlage, einschließlich Liquiditätssituation, Fremdkapitalquote, Kreditausfällen oder Klumpenrisiken, dramatisch verschlechtert.
+(3) Ein drohender Verstoß gemäß Abs. 2 kann festgestellt werden, wenn sich aufgrund einer Bewertung mehrerer maßgeblicher Faktoren, zu denen die Eigenmittelanforderungen des Instituts zuzüglich 1,5 Prozentpunkten zählen können, ergibt, dass das Institut in naher Zukunft gegen eine Anforderung gemäß Abs. 2 verstoßen wird, weil sich beispielsweise seine Finanzlage, einschließlich Liquiditätssituation, Fremdkapitalquote, Kreditausfällen oder Klumpenrisiken, dramatisch verschlechtert.
 (4) Die FMA hat die Abwicklungsbehörde über die Maßnahmen unverzüglich zu unterrichten und der Abwicklungsbehörde mitzuteilen, dass die Abwicklungsbehörde das Recht hat, das entsprechende Institut zu verpflichten, unter Beachtung der gemäß § 77 Abs. 2 und 3 festgelegten Bedingungen und der Geheimhaltungsvorschriften gemäß den §§ 120 bis 122 an potenzielle Käufer heranzutreten, um eine Abwicklung des Instituts vorzubereiten.
 (5) Für jede der in Abs. 1 genannten Maßnahmen hat die FMA eine angemessene Durchführungsfrist festzulegen, die der FMA ermöglicht, die Wirksamkeit der Maßnahmen zu bewerten.
 (6) Die Hauptversammlung eines Instituts in der Rechtsform der Aktiengesellschaft kann mit einer Mehrheit von zwei Dritteln der abgegebenen gültigen Stimmen eine Änderung der Satzung des Inhalts beschließen, dass die Einberufung einer außerordentlichen Hauptversammlung zur Beschlussfassung über eine Kapitalerhöhung später als am 21. Tag, jedoch nicht später als am 11. Tag vor der Hauptversammlung bekannt gemacht werden kann, sofern von der FMA ein Frühinterventionsbedarf festgestellt wurde und wenn die Kapitalerhöhung erforderlich ist, um zu verhindern, dass die Voraussetzungen für eine Abwicklung eintreten. Die Satzungsänderung hat Regelungen zu enthalten, die an die Stelle der gemäß Abs. 7 nicht anwendbaren Bestimmungen treten.
@@ -718,14 +748,14 @@ Die anschließende Bestellung der neuen Mitglieder der Geschäftsleitung oder de
 (2) Soweit die zur Vertretung des Instituts erforderlichen Geschäftsleiter fehlen, hat diese in dringenden Fällen der für den Sitz des Instituts zuständige, zur Ausübung der Gerichtsbarkeit in Handelssachen berufenen Gerichtshof erster Instanz im Verfahren außer Streitsachen auf Antrag der FMA für die Zeit bis zur Behebung des Mangels zu bestellen. Der Beschluss über die Bestellung des Geschäftsleiters ist mit dessen Zustimmung sowie, sofern im Beschluss nicht anderes angeordnet ist, mit Zustellung an den Geschäftsleiter wirksam.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40166994","since":"2015-01-01"} -->
+<!-- {"label":"§ 46","id":"NOR40177863","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Vorläufiger Verwalter**
 § 46. (1) Reicht die Neubesetzung der Geschäftsleitung, des Aufsichtsrates oder des höheren Managements des Instituts gemäß § 45 nicht aus, um den Frühinterventionsbedarf gemäß § 44 Abs. 2 zu beheben, kann die FMA einen oder mehrere vorläufige Verwalter für das Institut bestellen. Ein vorläufiger Verwalter hat über die für die Ausübung seiner Funktionen erforderlichen Qualifikationen, Fähigkeiten und Kenntnisse zu verfügen und es darf kein Interessenkonflikt bestehen.
 (2) Die FMA hat bei der Bestellung festzulegen, ob der vorläufige Verwalter die Geschäftsleiter vorübergehend ersetzt oder ob diese vorübergehend mit dem vorläufigen Verwalter zusammenzuarbeiten haben. Bestellt die FMA einen vorläufigen Verwalter, der mit den Geschäftsleitern zusammen arbeitet, hat sie zum Zeitpunkt der Bestellung die Funktion, die Aufgaben und die Befugnisse dieses Verwalters festzulegen. Die FMA kann den Geschäftsleitern die Verpflichtung auferlegen, den Verwalter anzuhören und seine Einwilligung einzuholen, bevor bestimmte Beschlüsse gefasst oder Maßnahmen ergriffen werden.
 (3) Die FMA hat zum Zeitpunkt der Bestellung auf der Grundlage dessen, was den jeweiligen Umständen angemessen ist, die Aufgaben und Befugnisse des vorläufigen Verwalters zu bestimmen. Die Befugnisse können einige oder sämtliche Befugnisse umfassen, über die die Geschäftsleiter des Instituts gemäß dessen Satzung und aufgrund der für das entsprechende Institut geltenden gesellschaftsrechtlichen Bestimmungen verfügen, unter anderem die Befugnis, einige oder sämtliche Verwaltungsfunktionen der Geschäftsleiter auszuüben.
 (4) Die FMA hat zum Zeitpunkt der Bestellung die Rolle und Funktionen des vorläufigen Verwalters und allfällige Beschränkungen der Rolle und Funktionen zu bestimmen. Darunter fällt unter anderem, dass der vorläufige Verwalter die Finanzlage des Instituts ermittelt, die Geschäfte oder einen Teil der Geschäfte des Instituts mit dem Ziel führt, die finanzielle Stabilität des Instituts zu erhalten oder wiederherzustellen, und Maßnahmen ergreift, mit denen eine solide, umsichtige Leitung der Geschäfte des Instituts wiederhergestellt werden soll.
-(5) Die Anordnung, dass ein vorläufiger Verwalter bestellt wird, hat die FMA öffentlich bekannt zu machen, es sei denn, der betreffende vorläufige Verwalter ist nicht befugt, das Institut zu vertreten. Die Bestellung eines vorläufigen Verwalters wird mit der Rechtskraft der Bestellungsanordnung wirksam. Die erfolgte Bestellung eines vorläufigen Verwalters, gegebenenfalls seine Vertretungsbefugnis sowie allfällige Änderungen der Vertretungsbefugnisse der Mitglieder der Geschäftsleitung sind von der FMA zum Firmenbuch anzumelden.
+(5) Die Anordnung, dass ein vorläufiger Verwalter bestellt wird, hat die FMA öffentlich bekannt zu machen, es sei denn, der betreffende vorläufige Verwalter ist nicht befugt, das Institut zu vertreten. Die Bestellung eines vorläufigen Verwalters wird mit der Zustellung der Bestellungsanordnung an das Institut wirksam. Die erfolgte Bestellung eines vorläufigen Verwalters, gegebenenfalls seine Vertretungsbefugnis sowie allfällige Änderungen der Vertretungsbefugnisse der Mitglieder der Geschäftsleitung sind von der FMA zum Firmenbuch anzumelden.
 (6) Die FMA kann festlegen, dass bestimmte Handlungen eines vorläufigen Verwalters der vorherigen Zustimmung der FMA bedürfen. Die Befugnis zur Einberufung einer Versammlung der Anteilseigner des Instituts und die Festlegung der Tagesordnung dafür darf nur nach vorheriger Zustimmung der FMA ausgeübt werden. Der vorläufige Verwalter hat der FMA in von dieser im Vorhinein festgelegten Abständen und am Ende seines Mandats über
 - 1. die Finanzlage des Instituts und
 - 2. die im Zuge seiner Bestellung unternommenen Handlungen
@@ -739,7 +769,7 @@ Sofern es die Umstände notwendig machen, kann die FMA die Aufgaben, Befugnisse 
 (9) Soweit nicht in Abs. 1 bis 8 anderes bestimmt wird, lässt die Bestellung eines vorläufigen Verwalters die bestehenden Rechte der Anteilseigner nach dem Gesellschaftsrecht der Union oder dem nationalen Gesellschaftsrecht unberührt.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40166995","since":"2015-01-01"} -->
+<!-- {"label":"§ 47","id":"NOR40177864","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Koordinierung der Frühinterventionsbefugnisse und Bestellung eines vorläufigen Verwalters bei Gruppen**
 § 47. (1) Liegen bei einem EU-Mutterunternehmen die Voraussetzungen gemäß § 44 oder § 46 vor, hat die FMA als konsolidierende Aufsichtsbehörde die EBA und die anderen zuständigen Behörden innerhalb des Aufsichtskollegiums zu unterrichten und anzuhören. Im Anschluss an die Unterrichtung und Anhörung hat die FMA als konsolidierende Aufsichtsbehörde zu entscheiden, ob in Bezug auf das EU-Mutternunternehmen eine Frühinterventionsmaßnahme gemäß § 44 oder § 46 ergriffen werden soll. Bei der Entscheidung hat die FMA als konsolidierende Aufsichtsbehörde die Auswirkungen der etwaigen Frühinterventionsmaßnahme auf die Unternehmen der Gruppe in anderen Mitgliedstaaten zu berücksichtigen. Die FMA als konsolidierende Aufsichtsbehörde hat die anderen zuständigen Behörden innerhalb des Aufsichtskollegiums und die EBA über die Entscheidung zu unterrichten.
@@ -750,7 +780,7 @@ Sofern es die Umstände notwendig machen, kann die FMA die Aufgaben, Befugnisse 
 - 2. Frühinterventionsmaßnahmen hinsichtlich der Erstellung eines Plans für Verhandlungen über eine Umschuldung oder
 - 3. Frühinterventionsmaßnahmen hinsichtlich der Änderung der rechtlichen oder operativen Strukturen eines Instituts.
 (5) Die Entscheidung jeder zuständigen Behörde ist zu begründen. Sie hat den von den anderen zuständigen Behörden während der Anhörungsphase nach Abs. 1 oder Abs. 2 oder vor Ablauf der Fünftagesfrist nach Abs. 3 geäußerten Standpunkten und Vorbehalten sowie den potenziellen Auswirkungen der Entscheidung auf die Finanzstabilität in den betroffenen Mitgliedstaaten Rechnung zu tragen. Die Entscheidungen sind dem EU-Mutterunternehmen von der konsolidierenden Aufsichtsbehörde und den Tochterunternehmen von den jeweils zuständigen Behörden zu übermitteln.
-(6) In den Fällen gemäß Abs. 4, in denen eine der betroffenen zuständigen Behörden vor Ende der Anhörungsphase nach den Abs. 1 und 2 oder nach Ablauf der Fünftagesfrist nach Abs. 3 die EBA gemäß Art. 19 Abs. 3 der Verordnung (EU) Nr. 1093/2010 mit der Angelegenheit befasst, haben die konsolidierende Aufsichtsbehörde und die übrigen zuständigen Behörden ihre Entscheidungen zurückzustellen, bis ein Beschluss der EBA gemäß Art. 19 Abs. 3 der Verordnung (EU) Nr. 1093/2010 ergangen ist, und haben ihre Entscheidung im Einklang mit dem Beschluss der EBA zu treffen. Die Fünftagesfrist ist als Schlichtungsphase im Sinne der Verordnung (EU) Nr. 1093/2010 zu betrachten. Die EBA fasst ihren Beschluss innerhalb von drei Tagen. Nach Ablauf der Fünftagesfrist oder nachdem eine gemeinsame Entscheidung getroffen wurde, kann die EBA nicht mehr mit der Angelegenheit befasst werden.
+(6) In den Fällen gemäß Abs. 4, in denen eine der betroffenen zuständigen Behörden vor Ende der Anhörungsphase nach den Abs. 1 und 2 oder bis zum Ablauf der Fünftagesfrist gemäß Abs. 3 die EBA gemäß Art. 19 Abs. 3 der Verordnung (EU) Nr. 1093/2010 mit der Angelegenheit befasst, haben die konsolidierende Aufsichtsbehörde und die übrigen zuständigen Behörden ihre Entscheidungen zurückzustellen, bis ein Beschluss der EBA gemäß Art. 19 Abs. 3 der Verordnung (EU) Nr. 1093/2010 ergangen ist, und haben ihre Entscheidung im Einklang mit dem Beschluss der EBA zu treffen. Die Fünftagesfrist ist als Schlichtungsphase im Sinne der Verordnung (EU) Nr. 1093/2010 zu betrachten. Die EBA fasst ihren Beschluss innerhalb von drei Tagen. Nach Ablauf der Fünftagesfrist oder nachdem eine gemeinsame Entscheidung getroffen wurde, kann die EBA nicht mehr mit der Angelegenheit befasst werden.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40166996","since":"2015-01-01"} -->
@@ -897,13 +927,13 @@ Fällt die im Rahmen der abschließenden Bewertung durchgeführte Schätzung des
 (5) Die Abwicklungsbehörde haftet nicht für die Richtigkeit und Vollständigkeit der vorläufigen Bewertung.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40167006","since":"2015-01-01"} -->
+<!-- {"label":"§ 58","id":"NOR40177865","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **3. Hauptstück**
 **Abwicklungsbefugnisse**
 **Allgemeine Befugnisse**
 § 58. (1) Die Abwicklungsbehörde hat folgende Befugnisse, die sie nach Maßgabe der Bestimmungen des 5. Hauptstücks im Rahmen oder zur Vorbereitung der Anwendung eines Abwicklungsinstruments einzeln oder in Kombination auf Institute und auf Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 anwenden kann:
-- 1. Die Befugnis, von jeder Person sämtliche Informationen zu verlangen, die benötigt werden, um eine Abwicklungsmaßnahme zu beschließen und vorzubereiten, einschließlich Aktualisierungen und Nachträgen zu den in den Abwicklungsplänen gelieferten Angaben sowie die Anforderung von Informationen, die durch Vor-Ort- Prüfungen beschafft werden;
+- 1. Die Befugnis, von jeder Person sämtliche Informationen zu verlangen, die benötigt werden, um eine Abwicklungsmaßnahme zu beschließen und vorzubereiten, einschließlich Aktualisierungen und Nachträgen zu den in den Abwicklungsplänen gelieferten Angaben sowie die Anforderung von Informationen, die durch Vor-Ort-Prüfungen beschafft werden;
 - 2. die Befugnis, die Kontrolle über ein in Abwicklung befindliches Institut zu übernehmen und sämtliche den Anteilseignern, anderen Eigentümern und den Geschäftsleitern des in Abwicklung befindlichen Instituts übertragenen Rechte und Befugnisse auszuüben;
 - 3. die Befugnis, Anteile und andere von einem in Abwicklung befindlichen Institut ausgegebene Eigentumstitel zu übertragen;
 - 4. die Befugnis, Rechte, Vermögenswerte und Verbindlichkeiten eines in Abwicklung befindlichen Instituts auf ein anderes Unternehmen zu übertragen, soweit das andere Unternehmen dem zustimmt;
@@ -935,17 +965,19 @@ Die Anwendung dieser Befugnisse durch die Abwicklungsbehörde ist nur zulässig,
 - 2. vorbehaltlich der Bestimmungen gemäß den §§ 64, 65 und 66 alle etwaigen Rechte einer Vertragspartei, von den in diesem Vertrag vorgesehenen Rechten Gebrauch zu machen, einschließlich des Rechts auf Kündigung, wenn der Vertrag dies bei einer Handlung oder Unterlassung des in Abwicklung befindlichen Instituts oder Unternehmens gemäß § 1 Abs. 1 Z 2 bis 4 vor der entsprechenden Übertragung oder des übernehmenden Rechtsträgers nach der Übertragung vorsieht.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40167007","since":"2015-01-01"} -->
+<!-- {"label":"§ 59","id":"NOR40177866","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Unterbrechung eines gerichtlichen Verfahrens in Zivilsachen und Aussetzung einer Entscheidung eines Zivilgerichts**
 § 59. (1) Ein Zivilverfahren, an dem ein in Abwicklung befindliches Institut beteiligt ist, ist für einen bestimmten Zeitraum vom Gericht zu unterbrechen, wenn die Abwicklungsbehörde dies beantragt. Ein unterbrochenes Verfahren ist nach Ablauf des festgelegten Zeitraums von Amts wegen fortzusetzen.
 (2) Eine von einem Zivilgericht erlassene Maßnahme, die ein in Abwicklung befindliches Institut betrifft, ist für einen bestimmten Zeitraums auszusetzen, wenn die Abwicklungsbehörde dies beantragt.
+(3) Das Verfahren gemäß §§ 116 und 116a kommt nicht zur Anwendung.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40167008","since":"2015-01-01"} -->
+<!-- {"label":"§ 60","id":"NOR40177867","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Parteiwechsel**
-§ 60. In einem Zivilverfahren, an dem ein in Abwicklung befindliches Institut beteiligt ist, hat das Gericht anzuordnen, dass der übernehmende Rechtsträger im Verfahren an die Stelle des in Abwicklung befindlichen Instituts tritt, wenn die Abwicklungsbehörde dies beantragt, weil sie eine entsprechende Kontinuitätsmaßnahme gemäß § 58 Abs. 4 angeordnet hat.
+§ 60. (1) In einem Zivilverfahren, an dem ein in Abwicklung befindliches Institut beteiligt ist, hat das Gericht anzuordnen, dass der übernehmende Rechtsträger im Verfahren an die Stelle des in Abwicklung befindlichen Instituts tritt, wenn die Abwicklungsbehörde dies beantragt, weil sie eine entsprechende Kontinuitätsmaßnahme gemäß § 58 Abs. 4 angeordnet hat.
+(2) Das Verfahren gemäß den §§ 116 und 116a kommt nicht zur Anwendung.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40167009","since":"2015-01-01"} -->
@@ -1043,6 +1075,22 @@ sofern die Hauptleistungspflichten aus dem Vertrag, einschließlich Zahlungs- un
 Die Abwicklungsbehörde kann diese Befugnisse selbst ausüben oder sie einem Abwicklungsverwalter gemäß § 68 anvertrauen. Stimmrechte von Anteilen oder anderen Eigentumstiteln des Instituts oder Unternehmens gemäß § 1 Abs. 1 Z 2 bis 4 können während einer Abwicklung nur auf diese Weise ausgeübt werden.
 (2) Die Vornahme von Abwicklungsmaßnahmen ist auch ohne eine Steuerungsübernahme gemäß Abs. 1 zulässig. Bei der Ausübung des Ermessens gemäß Abs. 1 hat die Abwicklungsbehörde im Rahmen einer Einzelfallentscheidung zu entscheiden, ob eine Steuerungsübernahme erforderlich ist, dabei ist den Abwicklungszielen und allgemeinen Abwicklungsgrundsätzen, der spezifischen Situation des betreffenden Instituts oder Unternehmens gemäß § 1 Abs. 1 Z 2 bis 4 und der Erforderlichkeit, die effektive Abwicklung grenzübergreifend tätiger Gruppen zu erleichtern, Rechnung zu tragen.
 (3) Die Abwicklungsbehörde und der Abwicklungsverwalter gelten nicht als Geschäftsleiter gemäß § 2 Z 1 BWG. Ebenso gelten sie nicht als faktischer Geschäftsführer.
+
+## § 67a
+<!-- {"label":"§ 67a","id":"NOR40177893","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
+
+**Steuerungsmaßnahmen**
+§ 67a. (1) Die Abwicklungsbehörde kann auch ohne Steuerungsübernahme gemäß § 67 in Bezug auf einen in Abwicklung befindlichen Rechtsträger einzelne Maßnahmen anordnen, wenn
+- 1. dies zur Erreichung der Abwicklungsziele gemäß § 48 erforderlich ist oder
+- 2. Bestimmungen dieses Bundesgesetzes oder der Verordnung (EU) Nr. 806/2014 verletzt werden.
+§ 67 Abs. 3 ist anzuwenden.
+(2) Die Abwicklungsbehörde kann durch Bescheid insbesondere
+- 1. einzelne Geschäfte auftragen,
+- 2. einzelne Geschäfte untersagen oder
+- 3. die Fortführung der Geschäfte ganz oder teilweise untersagen und in diesem Fall einzelne Geschäfte erlauben.
+(3) Liegt eine Verletzung gemäß Abs.1 Z 2 durch einen in Abwicklung befindlicher Rechtsträger vor, hat die Abwicklungsbehörde
+- 1. diesem unter Androhung einer Zwangsstrafe aufzutragen, den rechtmäßigen Zustand binnen jener Frist herzustellen, die im Hinblick auf die Umstände des Falles angemessen ist und
+- 2. im Wiederholungs- oder Fortsetzungsfall die erstverhängte Zwangsstrafe zu vollziehen und den Auftrag unter Androhung einer höheren Zwangsstrafe zu wiederholen.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40167016","since":"2015-01-01"} -->
@@ -1269,7 +1317,7 @@ In der Übertragungsanordnung ist die Möglichkeit einer Rückübertragung angem
 (5) Die Abwicklungsbehörde bestellt den ersten Aufsichtsrat des Brückeninstituts. Die Bestellung und Abberufung der Geschäftsleiter sowie die Vereinbarung über deren Vergütung bedarf zu ihrer Wirksamkeit einer Genehmigung der Abwicklungsbehörde. Die Genehmigung der Vereinbarung über die Vergütung hat zu erfolgen, wenn diese nach den Kriterien des § 78 Abs. 1 AktG und unter Berücksichtigung der besonderen Schwierigkeiten der Abwicklungssituation angemessen ist.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40167028","since":"2015-01-01"} -->
+<!-- {"label":"§ 80","id":"NOR40177868","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Betrieb des Brückeninstituts**
 § 80. (1) Beim Betrieb des Brückeninstituts sind folgende Anforderungen einzuhalten:
@@ -1277,7 +1325,7 @@ In der Übertragungsanordnung ist die Möglichkeit einer Rückübertragung angem
 - 2. das Brückeninstitut verfügt über die zum Betrieb von Bankgeschäften oder zur Erbringung von Wertpapierdienstleistungen erforderlichen Konzessionen, die von den Geschäftsleitern des Brückeninstituts unverzüglich zu beantragen sind;
 - 3. das Brückeninstitut hat den Anforderungen der Verordnung (EU) Nr. 575/2013, des BWG und des WAG 2007 zu genügen und unterliegt einer Beaufsichtigung im Einklang mit diesen Rechtsvorschriften;
 - 4. der Betrieb des Brückeninstituts muss mit dem Rechtsrahmen der Union für staatliche Beihilfen in Einklang stehen, wozu die Abwicklungsbehörde Einschränkungen ihres Betriebs festlegen kann.
-Falls es zur Verwirklichung der Abwicklungsziele erforderlich ist, kann das Brückeninstitut eingerichtet werden, auch wenn es zum Zeitpunkt der Aufnahme seines Betriebs nicht den Anforderungen der Verordnung (EU) Nr. 575/2013, des BWG oder des WAG 2007 genügt. Die Abwicklungsbehörde hat der FMA unverzüglich die Gründe für die Nichteinhaltung darzulegen. Die FMA kann bei der Erteilung der erforderlichen Konzessionen von einzelnen oder mehreren Anforderungen absehen. Sie hat im Bescheid den Zeitraum der Freistellung des Brückeninstituts von der Erfüllung der Anforderungen anzugeben.
+Falls es zur Verwirklichung der Abwicklungsziele erforderlich ist, kann das Brückeninstitut eingerichtet werden, auch wenn es zum Zeitpunkt der Aufnahme seines Betriebs nicht den Anforderungen des BWG oder des WAG 2007 genügt. Die Abwicklungsbehörde hat der FMA unverzüglich die Gründe für die Nichteinhaltung darzulegen. Die FMA kann bei der Erteilung der erforderlichen Konzessionen von einzelnen oder mehreren Anforderungen absehen. Sie hat im Bescheid den Zeitraum der Freistellung des Brückeninstituts von der Erfüllung der Anforderungen anzugeben.
 (2) Die Geschäftsleiter haben das Brückeninstitut im Bestreben zu betreiben,
 - 1. den Zugang zu kritischen Funktionen zu erhalten und
 - 2. das Institut, seine Vermögenswerte, Rechte oder Verbindlichkeiten unter angemessenen Bedingungen und innerhalb des in Abs. 5 genannten Zeitraums an einen oder mehrere private Erwerber zu veräußern.
@@ -1291,10 +1339,10 @@ Falls es zur Verwirklichung der Abwicklungsziele erforderlich ist, kann das Brü
 - 1. eine sachlich richtige Darstellung erfolgt und dass
 - 2. die potenziellen Erwerber nicht in unzulässiger Weise begünstigt oder diskriminiert werden.
 Ein Verkauf muss unter Berücksichtigung der Umstände des Einzelfalls und im Einklang mit dem Rechtsrahmen der Union für staatliche Beihilfen einem Drittvergleich standhalten.
-(5) Sofern kein Umstand gemäß Abs. 3 Z 1 bis 4 eintritt, hat die Abwicklungsbehörde den Betrieb des Brückeninstituts so bald wie möglich einzustellen, spätestens jedoch zwei Jahre nach der letzten Übertragung, die von einem in Abwicklung befindlichen Institut im Rahmen des Instruments des Brückeninstituts erfolgt ist. Nach diesem Zeitraum kann die Fortführung des Betriebs von der Abwicklungsbehörde um jeweils ein Jahr verlängert werden, wenn
+(5) Sofern kein Umstand gemäß Abs. 3 Z 1 bis 3 und 5 eintritt, hat die Abwicklungsbehörde den Betrieb des Brückeninstituts so bald wie möglich einzustellen, spätestens jedoch zwei Jahre nach der letzten Übertragung, die von einem in Abwicklung befindlichen Institut im Rahmen des Instruments des Brückeninstituts erfolgt ist. Nach diesem Zeitraum kann die Fortführung des Betriebs von der Abwicklungsbehörde um jeweils ein Jahr verlängert werden, wenn
 - 1. durch die Verlängerung die gemäß Abs. 3 Z 1 bis 4 genannten Ergebnisse unterstützt werden oder
 - 2. eine Verlängerung erforderlich ist, um die Fortführung grundlegender Bank- oder Finanzdienstleistungen sicherzustellen.
-Die Abwicklungsbehörde hat jede Verlängerung zu begründen. Die Begründung muss eine detaillierte Beurteilung der Lage, einschließlich der Marktkonditionen und aussichten, enthalten, welche die Verlängerung rechtfertigt.
+Die Abwicklungsbehörde hat jede Verlängerung zu begründen. Die Begründung muss eine detaillierte Beurteilung der Lage, einschließlich der Marktkonditionen und -aussichten, enthalten, welche die Verlängerung rechtfertigt.
 (6) Wird die Tätigkeit eines Brückeninstituts eingestellt, weil ein Umstand gemäß Abs. 3 Z 3 oder 4 eingetreten ist, ist das Brückeninstitut im Wege eines Konkursverfahrens zu liquidieren. Allfällige Erlöse aus dem Betrieb des Brückeninstituts fließen den Anteilseignern des Brückeninstituts zu.
 (7) Wird ein Brückeninstitut zum Zweck der Übertragung von Vermögenswerten und Verbindlichkeiten von mehr als einem in Abwicklung befindlichen Institut genutzt, bezieht sich die Verpflichtung gemäß Abs. 6 auf die Vermögenswerte und Verbindlichkeiten, die jeweils von den einzelnen in Abwicklung befindlichen Instituten übertragen wurden, und nicht auf das Brückeninstitut selbst.
 (8) Die Abwicklungsbehörde hat das Recht, an Sitzungen des Aufsichtsrates des Brückeninstituts oder seiner Ausschüsse teilzunehmen. Sie ist zu diesem Zweck möglichst frühzeitig von den Sitzungsterminen und der Tagesordnung in Kenntnis zu setzen. Beschlüsse, die durch schriftliche Stimmabgabe erfolgt sind, sind der Abwicklungsbehörde zu übermitteln.
@@ -1437,7 +1485,7 @@ Alternativ oder zusätzlich kann der Abwicklungsfinanzierungsmechanismus – sof
 - 3. das betroffene Institut oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 auf konsolidierter Basis über Vermögenswerte von unter 900 Mrd. Euro verfügt.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40167036","since":"2015-01-01"} -->
+<!-- {"label":"§ 88","id":"NOR40177869","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Bewertung des Betrags der Gläubigerbeteiligung**
 § 88. (1) Bei Anwendung des Instruments der Gläubigerbeteiligung hat die Abwicklungsbehörde entsprechend den Anforderungen gemäß den §§ 54 bis 57 folgende aggregierten Beträge zu bewerten:
@@ -1445,6 +1493,7 @@ Alternativ oder zusätzlich kann der Abwicklungsfinanzierungsmechanismus – sof
 - 2. den Betrag, in dessen Höhe die berücksichtigungsfähigen Verbindlichkeiten in Anteile oder andere Arten von Kapitalinstrumenten umzuwandeln sind, um die Quote für das harte Kernkapital eines in Abwicklung befindlichen Instituts oder Unternehmens gemäß § 1 Abs. 1 Z 2 bis 4 oder eines Brückeninstituts wiederherzustellen.
 (2) Bei der Bewertung gemäß Abs. 1 ist der Betrag festzulegen, um den die berücksichtigungsfähigen Verbindlichkeiten herabgeschrieben oder umgewandelt werden müssen, um bei dem in Abwicklung befindlichen Institut oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 die erforderliche Quote für das harte Kernkapital wiederherzustellen oder die erforderliche Quote für das Brückeninstitut festzulegen, wobei etwaige Kapitalzuführungen durch den Abwicklungsfinanzierungsmechanismus gemäß § 124 Abs. 1 Z 4 zu berücksichtigen sind, und um ausreichendes Vertrauen des Marktes in das in Abwicklung befindliche Institut oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 oder das Brückeninstitut sicherzustellen und es in die Lage zu versetzen, für mindestens ein Jahr die Zulassungsvoraussetzungen weiterhin zu erfüllen und die Tätigkeiten, für die es gemäß BWG oder WAG 2007 konzessioniert ist, fortzuführen. Beabsichtigt die Abwicklungsbehörde, das Instrument der Ausgliederung von Vermögenswerten gemäß § 82 anzuwenden, ist bei der Bestimmung des Betrags, um den die berücksichtigungsfähigen Verbindlichkeiten gesenkt werden müssen, eine vorsichtige Schätzung des Kapitalbedarfs der Abbaueinheit zu berücksichtigen.
 (3) Wenn die Abwicklungsbehörde, nachdem sie Kapital gemäß den §§ 70 bis 73 herabgeschrieben und das Instrument der Gläubigerbeteiligung gemäß § 85 angewandt hat, feststellt, dass die Höhe der Herabschreibungen auf der Grundlage der vorläufigen Bewertung gemäß § 57 im Vergleich mit der endgültigen Bewertung gemäß den §§ 54 bis 56 über das erforderliche Ausmaß hinausgeht, kann sie Aufwertungsmechanismen anwenden, um die Ansprüche der Gläubiger und anschließend der Anteilseigner im erforderlichen Umfang zu befriedigen.
+(3a) Sofern ein Sicherungsgeber einen Gläubiger im Zusammenhang mit der Anwendung des Instruments der Gläubigerbeteiligung schadlos gehalten hat, gehen Ansprüche, die bei der Anwendung eines Aufwertungsmechanismus entstehen, auf den Sicherungsgeber über. Die Abwicklungsbehörde hat dieses Regressrecht des Sicherungsgebers im Rahmen der Anwendung eines Aufwertungsmechanismus zu berücksichtigen, sofern der Sicherungsgeber der Abwicklungsbehörde glaubhaft macht, dass Gläubiger schadlos gehalten wurden.
 (4) Die Abwicklungsbehörde hat Verfahren festzulegen, um dafür zu sorgen, dass die Angaben über die Vermögenswerte und Verbindlichkeiten des in Abwicklung befindlichen Instituts oder Unternehmens gemäß § 1 Abs. 1 Z 2 bis 4, auf die sich die Bewertung stützt, so aktuell und umfassend wie möglich sind.
 
 ## § 89
@@ -1480,7 +1529,7 @@ Kommt die Umwandlung gemäß Z 2 lit. b zur Anwendung, hat die Abwicklungsbehör
 (2) Bei der Anwendung der Herabschreibungs- und Umwandlungsbefugnisse durch die Abwicklungsbehörde hat sie die gemäß § 89 Abs. 3 Z 2 und 3 ausgedrückten Verluste gleichmäßig den Anteilen oder anderen Eigentumstiteln und berücksichtigungsfähigen Verbindlichkeiten des gleichen Rangs zuzuweisen, indem sie den Nennwert dieser Anteile oder anderen Eigentumstitel und berücksichtigungsfähigen Verbindlichkeiten oder den in Bezug auf diese noch ausstehenden Restbetrag im gleichen Umfang proportional zu ihrem Wert herabsetzt; es sei denn, eine unterschiedliche Zuweisung von Verlusten auf Verbindlichkeiten gleichen Rangs ist aufgrund der gemäß § 86 Abs. 4 genannten Umstände zulässig. Dies gilt unbeschadet der Möglichkeit, dass Verbindlichkeiten, die gemäß § 86 Abs. 4 von einer Gläubigerbeteiligung ausgeschlossen wurden, eine günstigere Behandlung als berücksichtigungsfähige Verbindlichkeiten erfahren, die im Rahmen eines Konkursverfahrens den gleichen Rang haben.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40167039","since":"2015-01-01"} -->
+<!-- {"label":"§ 91","id":"NOR40177870","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Anwendung des Instruments der Gläubigerbeteiligung auf Verbindlichkeiten aus Derivaten**
 § 91. (1) Die Abwicklungsbehörde kann das Instrument der Gläubigerbeteiligung auf Verbindlichkeiten aus Derivaten nur nach oder gleichzeitig mit der Glattstellung der Derivate anwenden.
@@ -1491,6 +1540,7 @@ Kommt die Umwandlung gemäß Z 2 lit. b zur Anwendung, hat die Abwicklungsbehör
 - 2. Grundsätzen für die Festlegung des Zeitpunkts, zu dem der Wert einer Derivateposition festzustellen ist und
 - 3. geeigneten Methoden für den Vergleich der Wertvernichtung, die aus der Glattstellung und der Anwendung des Instruments der Gläubigerbeteiligung auf Derivate resultieren würde, mit der Höhe der Verluste, die für die Derivate bei Anwendung des Instruments der Gläubigerbeteiligung entstehen würden
 zu bestimmen.
+(5) Abs. 1 bis 4 gelten auch für andere Finanzkontrakte, wenn diese unter einem Rahmenvertrag abgeschlossen wurden, der eine Saldierungsvereinbarung enthält. Dies gilt insbesondere für die in § 20 Abs. 4 Z 1 bis 4 IO angeführten Geschäfte.
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR40167040","since":"2015-01-01"} -->
@@ -1501,14 +1551,14 @@ zu bestimmen.
 (3) Wenn unterschiedliche Umwandlungsquoten gemäß Abs. 1 von der Abwicklungsbehörde festgelegt werden, hat sie auf Verbindlichkeiten, die nach dem anwendbaren Insolvenzrecht als vorrangig eingestuft werden, eine höhere Umwandlungsquote anzuwenden als auf nachrangige Verbindlichkeiten.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40167041","since":"2015-01-01"} -->
+<!-- {"label":"§ 93","id":"NOR40177871","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Erstellung, Genehmigung und Umsetzung eines Reorganisationsplans**
 § 93. (1) Im Fall der Anwendung des Instruments der Gläubigerbeteiligung zur Rekapitalisierung gemäß § 85 Abs. 2 Z 1 durch die Abwicklungsbehörde haben die Geschäftsleiter des Instituts oder des Unternehmens gemäß § 1 Abs. 1 Z 2 bis 4 binnen eines Monats einen Reorganisationsplan gemäß § 94 zu erstellen und der Abwicklungsbehörde zur Genehmigung vorzulegen.
 (2) Die Abwicklungsbehörde kann für die Erstellung und Umsetzung eines Restrukturierungsplans auch einen oder mehrere Abwicklungsverwalter gemäß § 68 Abs. 1 bestellen.
 (3) In Ausnahmefällen kann die Abwicklungsbehörde die in Abs. 1 genannte Frist um einen weiteren Monat verlängern, wenn dies erforderlich ist, um die Abwicklungsziele zu erreichen. Besteht gemäß den Vorschriften des Unionsrechts für staatliche Beihilfen eine Pflicht zur Notifizierung des Reorganisationsplans, kann die Frist gemäß Abs. 1 entsprechend der im Beihilfeverfahren bestehenden Frist verlängert werden, höchstens jedoch um einen Monat.
 (4) Die Abwicklungsbehörde hat den Reorganisationsplan innerhalb eines Monats zu prüfen und zu genehmigen. Sie hat bei ihrer Prüfung nach Maßgabe des § 68 die Wahrscheinlichkeit zu beurteilen, ob die langfristige Existenzfähigkeit des Instituts oder des Unternehmens gemäß § 1 Abs. 1 Z 2 bis 4 bei Durchführung des Plans wiederhergestellt werden kann. Die Bewertung wird im Einvernehmen mit der FMA vorgenommen. Kommt die Abwicklungsbehörde bei ihrer Prüfung zum Ergebnis, dass die Wiederherstellung der langfristigen Existenzfähigkeit unwahrscheinlich ist, hat sie einen Verbesserungsauftrag zu erteilen, dem binnen zwei Wochen zu entsprechen ist. Spätere Änderungen des Reorganisationsplans bedürfen einer Genehmigung der Abwicklungsbehörde.
-(5) Wird das Instrument der Gläubigerbeteiligung gemäß § 85 Abs. 2 Z 1 auf zwei oder mehr als zwei Unternehmen einer Gruppe angewendet, ist der Restrukturierungsplan vom Unionsmutterinstitut zu erstellen und hat im Einklang mit den Verfahren gemäß den §§ 15 ff sämtliche Institute der Gruppe abzudecken. Der Restrukturierungsplan ist bei der für die Abwicklung auf Gruppenebene zuständigen Behörde einzureichen. Ist die Abwicklungsbehörde für die Gruppenabwicklung zuständig, hat sie den Restrukturierungsplan an die für die anderen Gruppenunternehmen zuständigen Abwicklungsbehörden und die EBA zu übermitteln.
+(5) Wird das Instrument der Gläubigerbeteiligung gemäß § 85 Abs. 2 Z 1 auf zwei oder mehr als zwei Unternehmen einer Gruppe angewendet, ist der Restrukturierungsplan vom EU-Mutterinstitut zu erstellen und hat im Einklang mit den Verfahren gemäß den §§ 15 ff sämtliche Institute der Gruppe abzudecken. Der Restrukturierungsplan ist bei der für die Abwicklung auf Gruppenebene zuständigen Behörde einzureichen. Ist die Abwicklungsbehörde für die Gruppenabwicklung zuständig, hat sie den Restrukturierungsplan an die für die anderen Gruppenunternehmen zuständigen Abwicklungsbehörden und die EBA zu übermitteln.
 (6) Der genehmigte Reorganisationsplan ist von den Geschäftsleitern oder dem Abwicklungsverwalter umzusetzen. Über die Fortschritte bei der Durchführung ist der Abwicklungsbehörde mindestens halbjährlich zu berichten. Die Abwicklungsbehörde kann dem Institut oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 Änderungen des Reorganisationsplans innerhalb einer nach den Umständen angemessenen Frist auftragen, wenn dies aufgrund einer wesentlichen Veränderung der Verhältnisse erforderlich ist.
 
 ## § 94
@@ -1528,15 +1578,16 @@ zu bestimmen.
 - 5. die Veräußerung von Vermögenswerten oder Geschäftsbereichen.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40167043","since":"2015-01-01"} -->
+<!-- {"label":"§ 95","id":"NOR40177872","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **6. Abschnitt**
 **Weitere Bestimmungen**
 **Wirksamwerden**
 § 95. (1) Erlässt die Abwicklungsbehörde eine Anordnung, mit der sie vom Instrument der Gläubigerbeteiligung oder vom Instrument der Beteiligung von Inhabern relevanter Kapitalinstrumente Gebrauch macht, ist die Herabsetzung des Nennwerts oder des ausstehenden Restbetrags, die Umwandlung oder die Löschung unmittelbar wirksam und für das in Abwicklung befindliche Institut oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 sowie für die betroffenen Gläubiger und Anteilseigner bindend.
-(2) Kürzt die Abwicklungsbehörde den Nennwert oder ausstehenden Restbetrag einer Verbindlichkeit im Rahmen der Anwendung der in Abs. 2 genannten Instrumente nur teilweise,
+(2) Kürzt die Abwicklungsbehörde den Nennwert oder ausstehenden Restbetrag einer Verbindlichkeit im Rahmen der Anwendung der in Abs. 1 genannten Instrumente teilweise oder ganz,
 - 1. gilt die Schuld als in Höhe des gekürzten Betrags beglichen und
 - 2. ist die Urkunde oder die Vereinbarung, durch die die ursprüngliche Verbindlichkeit begründet wurde, weiterhin auf den verbleibenden Nennwert oder den noch ausstehenden Restbetrag der Verbindlichkeit anwendbar, vorbehaltlich einer der Kürzung des Nennwerts entsprechenden Änderung des zahlbaren Zinsbetrags und etwaiger weiterer Änderungen der Bedingungen, die die Abwicklungsbehörde in Ausübung der gemäß § 58 Abs. 1 Z 10 genannten Befugnis vorsehen könnte.
+(3) Die Rechte der Gläubiger berücksichtigungsfähiger Verbindlichkeiten gegen Mitschuldner, Bürgen und sonstige Dritte, die für Verbindlichkeiten des abzuwickelnden Rechtsträgers haften, werden durch die Anwendung des Instruments der Gläubigerbeteiligung oder des Instruments der Beteiligung von Inhabern relevanter Kapitalinstrumente nicht berührt. Der abzuwickelnde Rechtsträger wird jedoch durch die Anwendung dieser Instrumente gegenüber Mitschuldnern, Bürgen, sonstigen Dritten oder anderen Regressberechtigten in gleicher Weise befreit wie gegenüber den Gläubigern berücksichtigungsfähiger Verbindlichkeiten.
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR40167044","since":"2015-01-01"} -->
@@ -1552,6 +1603,14 @@ zu bestimmen.
 § 97. (1) Wertpapiere, die im Rahmen der Anwendung des Instruments der Beteiligung von Inhabern relevanter Kapitalinstrumente oder des Instruments der Gläubigerbeteiligung emittiert werden, sind auf Anordnung der Abwicklungsbehörde an jeder inländischen Wertpapierbörse gemäß § 1 Abs. 1 BörseG zum Handel im geregelten Markt zuzulassen. Bei ihrer Entscheidung hat die Abwicklungsbehörde auf die Erreichung der Abwicklungsziele sowie darauf Bedacht zu nehmen, ob Wertpapiere des in Abwicklung befindlichen Instituts oder des Unternehmens gemäß § 1 Abs. 1 Z 2 bis 4 bereits an einem oder mehreren geregelten Märkten gehandelt wurden. Die Prospektpflicht für die Börsezulassung gemäß § 74 BörseG und jene für ein öffentliches Angebot gemäß § 2 KMG entfällt.
 (2) Die Abwicklungsbehörde hat den Geschäftsleitern des Börseunternehmens die Merkmale des Wertpapiers mitzuteilen, die gemäß Abs. 1 zum Handel zugelassen werden.
 (3) Die mit der Zulassung zum Handel an einem geregelten Markt verbundenen Pflichten sind durch das Institut oder das Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 zu erfüllen.
+
+## § 97a
+<!-- {"label":"§ 97a","id":"NOR40177894","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
+
+**Anerkennung von Krisenpräventions- und Krisenmanagementmaßnahmen anderer Mitgliedstaaten**
+§ 97a. (1) Überträgt eine Abwicklungsbehörde in einem anderen Mitgliedstaat in Anwendung einer Krisenmanagementmaßnahme gemäß Art. 2 Abs. 1 Nr. 102 der Richtlinie 2014/59/EU Anteile oder andere Eigentumstitel oder Vermögenswerte, Rechte oder Verbindlichkeiten und betrifft die Übertragung im Inland belegene Vermögenswerte oder österreichischem Recht unterliegende Rechte oder Verbindlichkeiten, wirkt eine solche Übertragung wie eine Übertragung durch die Abwicklungsbehörde selbst auch im Inland.
+(2) Gleiches gilt für die Ausübung von Herabschreibungs- und Umwandlungsbefugnissen im Sinne des Art. 2 Abs. 1 Nr. 66 der Richtlinie 2014/59/EU durch eine Abwicklungsbehörde in einem anderen Mitgliedstaat, sofern die betroffenen Verbindlichkeiten oder Kapitalinstrumente österreichischem Recht unterliegen oder gegenüber Gläubigern mit Sitz im Inland bestehen.
+(3) Die Abwicklungsbehörde unterstützt die Abwicklungsbehörde in einem anderen Mitgliedstaat bei der Übertragung, der Herabschreibung und der Umwandlung gemäß Abs. 1 und 2.
 
 ## § 98
 <!-- {"label":"§ 98","id":"NOR40167046","since":"2015-01-01"} -->
@@ -1658,10 +1717,10 @@ Für die Zwecke der Z 4 gilt, dass bei einer Verbindlichkeit, die ihrem Inhaber 
 - 2. einer verbindlichen Nachrangvereinbarung unterliegt, wonach es im Fall eines Konkursverfahrens gegenüber anderen berücksichtigungsfähigen Verbindlichkeiten nachrangig ist und nicht vor anderen zu dem betreffenden Zeitpunkt noch ausstehenden berücksichtigungsfähigen Verbindlichkeiten – mit Ausnahme anderer vertraglicher Instrumente im Sinne dieser Bestimmung – zurückerstattet werden darf.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40167053","since":"2015-01-01"} -->
+<!-- {"label":"§ 105","id":"NOR40177873","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Überprüfung des Einhaltens des Mindestbetrags**
-§ 105. (1) Die Abwicklungsbehörde hat im Einvernehmen mit der FMA zu überprüfen, dass Institute den Mindestbetrag an Eigenmitteln berücksichtigungsfähigen Verbindlichkeiten gemäß § 100 Abs. 1 und gegebenenfalls die Anforderung gemäß § 104 Abs. 1 einhalten.
+§ 105. (1) Die Abwicklungsbehörde hat im Einvernehmen mit der FMA zu überprüfen, dass Institute den Mindestbetrag an Eigenmitteln und berücksichtigungsfähigen Verbindlichkeiten gemäß § 100 Abs. 1, § 101 Abs. 1 und § 102 Abs. 1 und gegebenenfalls die Anforderung gemäß § 104 Abs. 1 einhalten.
 (2) Die Abwicklungsbehörde hat – im Einvernehmen mit der FMA – der EBA den Mindestbetrag an Eigenmitteln und berücksichtigungsfähigen Verbindlichkeiten und gegebenenfalls die Anforderung gemäß § 104 Abs. 1 mitzuteilen, den sie für jedes einzelne Institut in ihrem Zuständigkeitsbereich festgelegt hat.
 
 ## § 106
@@ -1726,12 +1785,12 @@ zu vermeiden.
 - 2. diese Vermögenswerte, Rechte oder Verpflichtungen übertragen, ändern oder beenden, ohne dass auch die gesicherten Einlagen übertragen werden.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR40167059","since":"2015-01-01"} -->
+<!-- {"label":"§ 111","id":"NOR40177874","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Schutz von Sicherungsvereinbarungen**
 § 111. (1) Zum Zwecke des angemessenen Schutzes von unter eine Sicherungsvereinbarung fallenden Verbindlichkeiten ist Folgendes zu vermeiden:
 - 1. Übertragung von Vermögenswerten, durch die die Verbindlichkeit besichert ist, es sei denn, die Verbindlichkeit und der Gewinn aus der Sicherheit werden ebenfalls übertragen;
-- 2. Übertragung einer besicherten Verbindlichkeit, es sei denn, der Gewinn aus der Verbindlichkeit wird ebenfalls übertragen;
+- 2. Übertragung einer besicherten Verbindlichkeit, es sei denn, der Gewinn aus der Sicherheit wird ebenfalls übertragen;
 - 3. Übertragung des Gewinns aus der Sicherheit, es sei denn, die besicherte Verbindlichkeit wird ebenfalls übertragen oder
 - 4. Änderung oder Beendigung einer Sicherungsvereinbarung durch Rückgriff auf zusätzliche Befugnisse, wenn diese Änderung oder Beendigung ein Ende der Besicherung der Verbindlichkeit bewirkt.
 (2) Ungeachtet von Abs. 1 und soweit es erforderlich ist, um die Verfügbarkeit der gesicherten Einlagen sicherzustellen, kann die Abwicklungsbehörde
@@ -1739,10 +1798,10 @@ zu vermeiden.
 - 2. diese Vermögenswerte, Rechte oder Verpflichtungen übertragen, ändern oder beenden, ohne dass auch die gesicherten Einlagen übertragen werden.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR40167060","since":"2015-01-01"} -->
+<!-- {"label":"§ 112","id":"NOR40177875","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Schutz strukturierter Finanzierungsmechanismen und gedeckter Schuldverschreibungen**
-§ 112. (1) Zum Zwecke des angemessenen Schutzes von strukturierten Abwicklungsfinanzierungsmechanismen, einschließlich Vereinbarungen gemäß § 109 Abs. 2 Z 5 und 6, ist Folgendes zu vermeiden:
+§ 112. (1) Zum Zwecke des angemessenen Schutzes von strukturierten Finanzierungsmechanismen, einschließlich Vereinbarungen gemäß § 109 Abs. 2 Z 5 und 6, ist Folgendes zu vermeiden:
 - 1. Übertragung eines Teils, nicht aber der Gesamtheit der Vermögenswerte, Rechte oder Verbindlichkeiten, die einen strukturierten Finanzierungsmechanismus – zu dem auch Vereinbarungen gemäß § 109 Abs. 2 Z 5 und 6 gehören können –, an dem das in Abwicklung befindliche Institut oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 beteiligt ist, ausmachen oder die Teil davon sind;
 - 2. Beendigung oder Änderung durch Rückgriff auf zusätzliche Befugnisse der Vermögenswerte, Rechte oder Verbindlichkeiten, die einen strukturierten Finanzierungsmechanismus – zu dem auch Vereinbarungen gemäß § 109 Abs. 2 Z 5 und 6 gehören können –, an dem das in Abwicklung befindliche Institut oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 beteiligt ist, ausmachen oder die Teil davon sind.
 (2) Ungeachtet von Abs. 1 und soweit es erforderlich ist, um die Verfügbarkeit der gesicherten Einlagen sicherzustellen, kann die Abwicklungsbehörde
@@ -1750,16 +1809,30 @@ zu vermeiden.
 - 2. diese Vermögenswerte, Rechte oder Verpflichtungen übertragen, ändern oder beenden, ohne dass auch die gesicherten Einlagen übertragen werden.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40167061","since":"2015-01-01"} -->
+<!-- {"label":"§ 113","id":"NOR40177876","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Partielle Übertragungen: Schutz von Handels-, Clearing- und Abwicklungssystemen**
 § 113. (1) Die Anwendung eines Abwicklungsinstruments darf die Funktionsweise von unter die Richtlinie 98/26/EG fallenden Systemen oder Bestimmungen nicht berühren, wenn die Abwicklungsbehörde
 - 1. einen Teil, nicht aber die Gesamtheit der Vermögenswerte, Rechte oder Verbindlichkeiten eines in Abwicklung befindlichen Instituts oder Unternehmens gemäß § 1 Abs. 1 Z 2 bis 4 auf ein anderes Unternehmen überträgt oder
-- 2. Befugnisse gemäß § 83 nutzt, um die Bedingungen eines Vertrags, bei dem das in Abwicklung befindliche Institut oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 Vertragspartei ist, aufzuheben oder zu ändern oder einen Begünstigten zur Vertragspartei zu machen.
+- 2. Befugnisse gemäß § 58 Abs. 3 nutzt, um die Bedingungen eines Vertrags, bei dem das in Abwicklung befindliche Institut oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 Vertragspartei ist, aufzuheben oder zu ändern oder einen Begünstigten zur Vertragspartei zu machen.
 (2) Eine in Abs. 1 genannte Übertagung, Aufhebung oder Änderung darf insbesondere keinen Übertragungsauftrag entgegen Art. 5 der Richtlinie 98/26/EG widerrufen und darf nicht die in Art. 3 und Art. 5 der Richtlinie 98/26/EG geforderte rechtliche Verbindlichkeit von Übertragungsaufträgen und Aufrechnungen, die Verwendung von Guthaben, Wertpapieren oder Kreditfazilitäten gemäß Art. 4 der Richtlinie 98/26/EG oder den Schutz dinglicher Sicherheiten gemäß Art. 9 der Richtlinie 98/26/EG ändern oder in Frage stellen.
 
+## § 113a
+<!-- {"label":"§ 113a","id":"NOR40177895","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
+
+**7. Hauptstück**
+**Verfahren**
+**Auskunfts- und Informationseinholungsbefugnisse sowie Vor-Ort-Prüfungen**
+§ 113a. (1) Die Abwicklungsbehörde kann in ihrem Zuständigkeitsbereich jederzeit
+- 1. von Instituten und von Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4, deren Organen sowie den für sie zuständigen Prüfungseinrichtungen Auskünfte über alle Geschäftsangelegenheiten einholen;
+- 2. in die Bücher, Schriftstücke und Datenträger von Instituten und von Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 Einsicht nehmen;
+- 3. Instituten und Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 die Vorlage von Zwischenabschlüssen, von Ausweisen in bestimmter Form und Gliederung und von Prüfungsberichten vorschreiben und
+- 4. Vor-Ort-Prüfungen bei Instituten und Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 selbst durchführen oder gemäß Abs. 2 durchführen lassen.
+Der Umfang der Auskunfts-, Vorlage- und Einschaurechte der Abwicklungsbehörde gemäß Z 1 bis 4 und die Verpflichtung zur Bereithaltung von Unterlagen im Inland bestimmt sich nach § 60 Abs. 3 BWG.
+(2) Die FMA und die Abwicklungsbehörde können für die Zwecke dieses Bundesgesetzes oder der Verordnung (EU) Nr. 806/2014 in ihrem jeweiligen Zuständigkeitsbereich geeignete Sachverständige oder, sofern Vor-Ort-Prüfungen in einen Zuständigkeitsbereich der Oesterreichischen Nationalbank gemäß § 3 Abs. 5 fallen, die Oesterreichische Nationalbank mit der Durchführung von Vor-Ort-Prüfungen beauftragen.
+
 ## § 114
-<!-- {"label":"§ 114","id":"NOR40167062","since":"2015-01-01"} -->
+<!-- {"label":"§ 114","id":"NOR40178130","since":"2015-12-29"} -->
 
 **7. Hauptstück**
 **Verfahren**
@@ -1792,7 +1865,7 @@ Die Abwicklungsbehörde kann abweichend von § 3 Abs. 5 zur Auswahl der gemäß 
 (3) Die Abwicklungsbehörde dokumentiert das Ergebnis und die wesentlichen Erwägungen zur Prüfung gemäß Abs. 1 und 2 sowie das geplante weitere Vorgehen.
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR40167064","since":"2015-01-01"} -->
+<!-- {"label":"§ 116","id":"NOR40177877","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Verfahren vor der Abwicklungsbehörde**
 § 116. (1) Die Anordnung von Abwicklungsmaßnahmen gemäß § 50 erfolgt durch Bescheid ohne vorausgegangenes Ermittlungsverfahren (Mandatsbescheid).
@@ -1836,6 +1909,15 @@ wobei eine gattungsmäßige Bezeichnung jeweils ausreicht;
 (11) Die Abwicklungsbehörde hat alle Vorstellungen gegen den Mandatsbescheid, einschließlich der Vorstellungen gemäß Abs. 10 mit Bescheid zu erledigen (Vorstellungsbescheid). Der Bescheid ist durch Edikt kundzumachen (Vorstellungsedikt). Die Bestimmungen der Abs. 2 Z 1 bis 4, Abs. 3 und 4 sind anzuwenden.
 (12) Sobald ein Mandatsbescheid gemäß Abs. 1 oder ein Bescheid gemäß Abs. 11 in Rechtskraft erwachsen ist, hat die Abwicklungsbehörde den Bescheid sowie gegebenenfalls den Hinweis, dass gegen den Bescheid in offener Frist keine Beschwerde eingelegt worden ist, durch Edikt kundzumachen (Rechtskraftedikt). Abs. 3 ist anzuwenden.
 (13) Die Abwicklungsbehörde hat bis zur Kundmachung eines Edikts gemäß Abs. 12 die Bescheide gemäß Abs. 1 und 11 während der Amtsstunden zur öffentlichen Einsicht aufzulegen.
+(14) Die Aufforderung zu einer zügigen Bewertung gemäß § 58 Abs. 1 Z 13 hat nicht in Bescheidform zu ergehen; die in Abs. 5 bis 7 geregelten Publizitätspflichten sind anzuwenden.
+
+## § 116a
+<!-- {"label":"§ 116a","id":"NOR40177896","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
+
+**Vereinfachtes Verfahren bei Kenntnis des betroffenen Personenkreises**
+§ 116a. (1) Abweichend von § 116 kann die Abwicklungsbehörde Abwicklungsmaßnahmen gemäß § 50 durch Bescheid gemäß AVG anordnen, wenn alle in ihren Rechten betroffenen natürlichen und juristischen Personen bekannt sind.
+(2) § 116 Abs. 5 bis 7 ist mit der Maßgabe anzuwenden, dass der Bescheid gemäß Abs. 1 an die Stelle des Maßnahmenedikts tritt. Den in § 116 Abs. 5 genannten Stellen ist zugleich mit der Übermittlung der Ausfertigungen des Bescheids mitzuteilen, ab welchem Zeitpunkt die Abwicklungsmaßnahmen wirksam werden.
+(3) Die Abs. 1 und 2 sind nicht auf Abwicklungsinstrumente gemäß § 74 Abs. 2 anzuwenden.
 
 ## § 117
 <!-- {"label":"§ 117","id":"NOR40167065","since":"2015-01-01"} -->
@@ -1863,6 +1945,12 @@ wobei eine gattungsmäßige Bezeichnung jeweils ausreicht;
 § 119. (1) Wird in Bezug auf ein Institut oder ein Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 ein Antrag auf Einleitung eines Insolvenzverfahrens eingebracht, hat das Insolvenzgericht die Abwicklungsbehörde unverzüglich darüber zu informieren. Diese Informationspflicht entfällt, wenn die FMA den Insolvenzantrag gestellt hat.
 (2) Ein Insolvenzverfahren über das Vermögen eines Unternehmens gemäß § 1 Abs. 1 Z 2 bis 4 darf nur dann eröffnet werden, wenn die Mitteilung gemäß Abs. 1 erfolgt ist und die Abwicklungsbehörde nicht innerhalb von sieben Tagen ab dem Eingang der Mitteilung das Insolvenzgericht darüber unterrichtet, dass sie in Bezug auf das Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 eine Abwicklungsmaßnahme plant.
 (3) Ein Insolvenzverfahren über das Vermögen eines Instituts oder eines Unternehmens gemäß § 1 Abs. 1 Z 2 bis 4 lässt die erfolgte Anwendung eines Abwicklungsinstruments und die Ausübung von Abwicklungsbefugnissen und deren jeweilige Rechtswirkungen unberührt. Eine Anfechtung der Anwendung von Abwicklungsinstrumenten oder der Ausübung von Abwicklungsbefugnissen nach der IO oder der Anfechtungsordnung – AnfO, RGBl. Nr. 337/1914, ist ausgeschlossen.
+
+## § 119a
+<!-- {"label":"§ 119a","id":"NOR40177897","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
+
+**Einschränkung der Rechtskraft von Bescheiden der Abwicklungsbehörde**
+§ 119a. Sobald der Ausschuss gemäß Art. 29 Abs. 2 der Verordnung (EU) Nr. 806/2014 einen direkt an ein in Abwicklung befindliches Institut gemäß Art. 3 Abs. 1 Nr. 14 der Verordnung (EU) Nr. 806/2014 gerichteten Beschluss erlässt, treten in der gleichen Sache erlassene Bescheide der Abwicklungsbehörde außer Kraft.
 
 ## § 120
 <!-- {"label":"§ 120","id":"NOR40174409","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
@@ -1892,7 +1980,7 @@ wobei eine gattungsmäßige Bezeichnung jeweils ausreicht;
 (6) Sonstige bundesgesetzliche Bestimmungen über die Weitergabe von Informationen für die Zwecke strafrechtlicher oder zivilrechtlicher Verfahren bleiben durch diesen Paragraphen unberührt.
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR40167069","since":"2015-01-01"} -->
+<!-- {"label":"§ 121","id":"NOR40177878","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Zulässiger Informationsaustausch**
 § 121. (1) Abweichend von § 120 können die Abwicklungsbehörde und die FMA Informationen, soweit dies für die Erfüllung ihrer Aufgaben nach diesem Bundesgesetz erforderlich ist, untereinander sowie mit den folgenden Behörden, Personen und Stellen austauschen:
@@ -1900,8 +1988,8 @@ wobei eine gattungsmäßige Bezeichnung jeweils ausreicht;
 - 2. zuständigen Behörden im EWR;
 - 3. dem Bundesministerium für Finanzen und anderen zuständigen Ministerien;
 - 4. der Oesterreichische Nationalbank und anderen Zentralbanken des Europäischen Systems der Zentralbanken und anderen Einrichtungen in den Mitgliedstaaten mit ähnlichen Aufgaben;
-- 5. Einlagensicherungssystemen gemäß der Richtlinie 94/19/EG über Einlagensicherungssysteme des Europäischen Parlaments und des Rates, ABl. Nr. L 135 vom 31.5.1994 S. 5;
-- 6. Anlegerentschädigungssystemen gemäß der Richtlinie 97/9/EG;
+- 5. Einlagensicherungssystemen gemäß § 7 Abs. 1 Z 1 ESAEG;
+- 6. Anlegerentschädigungssystemen gemäß § 44 Z 9 ESAEG;
 - 7. für Konkursverfahren und regulären Insolvenzverfahren zuständigen Gerichten oder Behörden;
 - 8. dem Finanzmarktstabilitätsgremium und Behörden, die durch die Anwendung von makroprudenziellen Bestimmungen für die Erhaltung der Stabilität des Finanzsystems in Mitgliedstaaten zu sorgen haben;
 - 9. mit der Durchführung von Abschlussprüfungen betrauten Personen;
@@ -1934,57 +2022,106 @@ Eine Offenlegung gemäß diesem Absatz darf nur dann erfolgen, wenn zuvor eine B
 (3) Soweit die Voraussetzungen gemäß Abs. 1 Z 1 und 2 erfüllt sind, umfasst die Befugnis zum Informationsaustausch auch die Behandlung und Übertragung von personenbezogenen Daten an Drittlandsbehörden.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40175674","since":"2015-11-07","amended_by":"BGBl. I Nr. 127/2015"} -->
+<!-- {"label":"§ 123","id":"NOR40177879","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **5. Teil**
-**Abwicklungsfinanzierungsmechanismus**
+**Abwicklungsfinanzierungsmechanismus und Einheitlicher Abwicklungsfonds**
 **Einrichtung eines Abwicklungsfinanzierungsmechanismus**
-§ 123. (1) Der Abwicklungsfinanzierungsmechanismus ist durch die Abwicklungsbehörde einzurichten, um eine effektive Anwendung der Abwicklungsinstrumente und befugnisse sicherzustellen. Die Inanspruchnahme des Abwicklungsfinanzierungsmechanismus ist nach Maßgabe der in den §§ 48 und 53 genannten Abwicklungsziele und grundsätze und für die in § 124 Abs. 1 aufgezählten Maßnahmen durch die Abwicklungsbehörde auszulösen. Der Abwicklungsfinanzierungsmechanismus hat über eine angemessene Mittelausstattung zu verfügen.
-(2) Zum Zwecke der angemessenen Mittelausstattung hat die Abwicklungsbehörde:
+§ 123. (1) Der Abwicklungsfinanzierungsmechanismus ist durch die Abwicklungsbehörde einzurichten, um eine effektive Anwendung der Abwicklungsinstrumente und -befugnisse bei Bestimmten Wertpapierfirmen und EU-Zweigstellen sicherzustellen. Die Inanspruchnahme des Abwicklungsfinanzierungsmechanismus ist nach Maßgabe der in den §§ 48 und 53 genannten Abwicklungsziele und -grundsätze und für die in § 124 Abs. 1 aufgezählten Maßnahmen bei Bestimmten Wertpapierfirmen und EU-Zweigstellen durch die Abwicklungsbehörde auszulösen. Der Abwicklungsfinanzierungsmechanismus hat über eine angemessene Mittelausstattung zu verfügen.
+(2) Zum Zwecke der angemessenen Mittelausstattung des Abwicklungsfinanzierungsmechanismus hat die Abwicklungsbehörde:
 - 1. Im Voraus Beiträge gemäß § 126 und nachträglich außerordentliche Beiträge gemäß § 127 zu berechnen;
 - 2. im Voraus Beiträge gemäß § 126 einzuheben, um die Zielausstattung gemäß § 125 zu erreichen und
 - 3. Nachträglich außerordentliche Beiträge gemäß § 127 einzuheben, wenn die unter Z 1 genannten Beiträge nicht ausreichen.
-(3) Die Abwicklungsbehörde ist berechtigt, Kreditvereinbarungen zu schließen und andere Formen der Unterstützung gemäß § 128 zu vereinbaren.
+(3) Die Abwicklungsbehörde kann auf Rechnung des Abwicklungsfinanzierungsmechanismus Kreditvereinbarungen schließen und andere Formen der Unterstützung gemäß § 128 vereinbaren.
 (4) Beiträge zu Einlagensicherungseinrichtungen sind nicht als Beiträge für die Zielausstattung des Abwicklungsfinanzierungsmechanismus gemäß § 125 anzurechnen.
 (5) Sämtliche Beiträge sind von der Abwicklungsbehörde per Bescheid vorzuschreiben. Vorschreibungen von Beiträgen und Sonderbeiträgen durch die Abwicklungsbehörde sind mit Fälligkeit vollstreckbar, auch wenn sie dem Grunde und der Höhe nach bestritten werden.
-(6) Die Abwicklungsbehörde hat sämtliche Beiträge über die Österreichische Bundesfinanzierungsagentur (ÖBFA) zu veranlagen. Zu diesem Zweck hat die Abwicklungsbehörde bis zum 30.6.2015 ein Konto bei der ÖBFA einzurichten. Die ÖBFA hat nach Aufforderung des Bundesministers für Finanzen gemäß § 2 Abs. 1 Z 10 Bundesgesetz über die Verwaltung und Koordination der Finanz- und sonstigen Bundesschulden – Bundesfinanzierungsgesetz, BGBl. I Nr. 763/192, die Veranlagungen sämtlicher Beiträge für die Abwicklungsbehörde durchzuführen.
+(6) Die Abwicklungsbehörde hat sämtliche Beiträge zum Abwicklungsfinanzierungsmechanismus über die Österreichische Bundesfinanzierungsagentur (ÖBFA) zu veranlagen. Zu diesem Zweck hat die Abwicklungsbehörde ein Konto bei der OeNB einzurichten. Die ÖBFA hat nach Aufforderung des Bundesministers für Finanzen gemäß § 2 Abs. 1 Z 10 des Bundesgesetzes über die Verwaltung und Koordination der Finanz- und sonstigen Bundesschulden – Bundesfinanzierungsgesetz, BGBl. I Nr. 763/1992, die Veranlagungen sämtlicher Beiträge für den Abwicklungsfinanzierungsmechanismus durchzuführen.
 (7) Die Abwicklungsbehörde hat dem Bundesminister für Finanzen jährlich oder auf dessen Ersuchen Informationen über die eingehobenen Beiträge und den Stand der Mittelausstattung des Abwicklungsfinanzierungsmechanismus zu übermitteln.
-(8) Die FMA ist berechtigt, auf Ersuchen der Abwicklungsbehörde durch Verordnung gemäß § 74 Abs. 6 BWG den Instituten und Zweigstellen die für die Bemessung der Beiträge erforderliche aussagekräftige Ausweisung der Berechnungsgrundlage vorzuschreiben.
+(8) Die FMA ist berechtigt, auf Ersuchen der Abwicklungsbehörde durch Verordnung gemäß § 74 Abs. 6 BWG den Bestimmten Wertpapierfirmen und EU-Zweigstellen die für die Bemessung der Beiträge erforderliche aussagekräftige Ausweisung der Berechnungsgrundlage vorzuschreiben.
+
+## § 123a
+<!-- {"label":"§ 123a","id":"NOR40177898","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
+
+**Nationaler Beitrag zum Einheitlichen Abwicklungsfonds**
+§ 123a. (1) Institute mit Sitz im Inland, von denen gemäß Art. 70 der Verordnung (EU) Nr. 806/2014 Beiträge zu erheben sind, haben die regulären Beiträge und außerordentlichen nachträglich eingehobenen Beiträge durch finanzielle Mittel zu leisten. Die Summe der regulären Beiträge in einem Beitragsjahr entspricht der Beitragsvorschreibung des jährlichen nationalen Beitrags zum Einheitlichen Abwicklungsfonds durch den Ausschuss.
+(2) Die Abwicklungsbehörde hat die regulären Beiträge und außerordentlichen nachträglich eingehobenen Beiträge zum Einheitlichen Abwicklungsfonds von Instituten, von denen gemäß Art. 70 der Verordnung (EU) Nr. 806/2014 reguläre Beiträge und außerordentliche nachträglich eingehobene Beiträge zu erheben sind, zu erheben. Hierzu hat sie diesen Instituten per Bescheid den jeweiligen regulären Beitrag, außerordentlichen nachträglich eingehobenen Beitrag und die nötigen Zahlungskonditionen vorzuschreiben. Die Institute haben die vorgeschriebenen Beiträge zeitgerecht auf ein von der Abwicklungsbehörde angegebenes Konto zu übertragen. Vorschreibungen sind dabei mit Fälligkeit vollstreckbar, auch wenn sie dem Grunde oder der Höhe nach bestritten werden. Berichtigungen regulärer und außerordentlicher nachträglich eingehobener Beiträge sind mit der nächstfolgenden Beitragsvorschreibung vorzunehmen.
+(3) Die Abwicklungsbehörde hat im Sinne des Art. 1 Abs. 1 des Übereinkommens den jährlichen nationalen regulären Beitrag und die nationalen außerordentlichen nachträglich eingehobenen Beiträge ab Anwendbarkeit des Übereinkommens und soweit diese nicht im Einklang mit Art. 3 Abs. 4 des Übereinkommens für nationale Abwicklungsmaßnahmen (§ 124 Abs. 1) verwendet wurden, gesamthaft auf die der Republik Österreich vom Ausschuss zugewiesene nationale Kammer des Einheitlichen Abwicklungsfonds zu übertragen. Die Abwicklungsbehörde hat mit Ausnahme der Beiträge, die in Einklang mit Art. 3 Abs. 4 des Übereinkommens für nationale Abwicklungsmaßnahmen verwendet wurden, nationale reguläre Beiträge und außerordentliche nachträglich eingehobene Beiträge nicht für eigene Maßnahmen zu verwenden.
+(4) Die Abwicklungsbehörde hat die jährlichen nationalen regulären Beiträge und außerordentlichen nachträglich eingehobenen Beiträge gemäß Abs. 3 jeweils in Einklang mit den in Art. 3 des Übereinkommens festgelegten Fristen zu übertragen. Dabei hat die Abwicklungsbehörde die gemäß den §§ 126 und 127 BaSAG in der Fassung des BGBl. I Nr. 98/2014 für das Jahr 2015 erhobenen Beiträge in Einklang mit den in Art. 3 Abs. 2 des Übereinkommens festgelegten Fristen auf den Einheitlichen Abwicklungsfonds zu übertragen.
+(5) Wurden die Beiträge in Form von unwiderruflichen Zahlungsverpflichtungen gemäß Art. 70 Abs. 3 der Verordnung (EU) Nr. 806/2014 erbracht, so sind diese Zahlungsverpflichtungen einschließlich der zugehörigen Sicherheiten auf den Einheitlichen Abwicklungsfonds zu übertragen.
+(6) Wurden gemäß Art. 7 Abs. 1 des Übereinkommens vorübergehend Finanzmittel auf die der Republik Österreich zugewiesene Kammer übertragen, so überträgt die Abwicklungsbehörde vor Ablauf des Übergangszeitraums nationale außerordentliche nachträglich eingehobene Beiträge auf den Einheitlichen Abwicklungsfonds. Die Höhe der zu übertragenden außerordentlichen nachträglich eingehobenen Beiträge richtet sich nach Art. 7 Abs. 1 Satz 2 des Übereinkommens.
+(7) Werden Finanzmittel, die vorübergehend auf die der Republik Österreich zugewiesene Kammer übertragen wurden, nach Maßgabe des Art. 7 Abs. 5 des Übereinkommens zurückgefordert, überträgt die Abwicklungsbehörde die Finanzmittel gemäß Art. 7 Abs. 5 Satz 3 des Übereinkommens nach Maßgabe der Bedingungen, die der Ausschuss unter Anwendung des Art. 7 Abs. 5 UAbs. 2 des Übereinkommens festgelegt hat, auf den Einheitlichen Abwicklungsfonds.
+(8) Die Abwicklungsbehörde hat dem Bundesminister für Finanzen jährlich und auf dessen Ersuchen Informationen über die eingehobenen regulären Beiträge und außerordentlichen nachträglich eingehobenen Beiträge und im Übergangszeitraum über den Stand der Mittelausstattung der der Republik Österreich zugewiesenen Kammer zu übermitteln.
+(9) Die FMA kann auf Ersuchen der Abwicklungsbehörde und durch Verordnung gemäß § 74 Abs. 6 BWG von Instituten mit Sitz im Inland, von denen gemäß Art. 70 der Verordnung (EU) Nr. 806/2014 Beiträge zu erheben sind, die für die Bemessung der regulären Beiträge und außerordentlichen nachträglich eingehobenen Beiträge erforderliche aussagekräftige Ausweisung der Berechnungsgrundlage, in Einklang mit der Delegierten Verordnung (EU) 2015/63, vorschreiben.
+
+## § 123b
+<!-- {"label":"§ 123b","id":"NOR40177899","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
+
+**Ausübung der Befugnisse aus dem Übereinkommen**
+§ 123b. (1) Die Abwicklungsbehörde hat den Bundesminister für Finanzen unverzüglich zu informieren über
+- 1. den Eingang eines Antrags zur vorübergehenden Übertragung von Finanzmitteln aus der der Republik Österreich zugeordneten Kammer auf eine andere Kammer;
+- 2. einen Beschluss des Ausschusses über einen Antrag gemäß Z 1 und
+- 3. sonstige Umstände, die für die Ausübung der Befugnisse gemäß Abs. 1 und 2 von Bedeutung sind;
+und diesem einen begründeten Vorschlag zur weiteren Vorgehensweise zu unterbreiten.
+(2) Die Abwicklungsbehörde kann mit Zustimmung des Bundesministers für Finanzen zur gesamten Vorgehensweise:
+- 1. beim Ausschuss eine vorübergehende Übertragung von Finanzmitteln anderer nationaler Kammern auf die der Republik Österreich zugewiesene Kammer gemäß Art. 7 Abs. 1 des Übereinkommens beantragen;
+- 2. Einwände gegen die vorübergehende Übertragung von Finanzmitteln von der der Republik Österreich zugewiesenen Kammer auf eine andere nationale Kammer gemäß Art. 7 Abs. 4 des Übereinkommens erheben;
+- 3. die Rückübertragung von finanziellen Mitteln, die von der der Republik Österreich zugewiesenen Kammer auf eine andere nationale Kammer übertragen wurden, gemäß Art. 7 Abs. 5 des Übereinkommens beantragen;
+- 4. an den Ausschuss einen Antrag gemäß Art. 10 Abs. 2 des Übereinkommens stellen, um durch den Ausschuss überprüfen zu lassen, ob eine andere Vertragspartei des Übereinkommens ihre Verpflichtung zur Übertragung von Beiträgen auf den einheitlichen Abwicklungsfonds erfüllt hat; und
+- 5. an den Ausschuss das Ersuchen gemäß Art. 5 Abs. 1 lit. a des Übereinkommens, die Kriterien gemäß Art. 107 Abs. 5 lit. b der Richtlinie 2014/59/EU zu berücksichtigen, stellen.
+(3) Wird ein Antrag auf Grundlage des Art. 7 Abs. 1 lit. a des Übereinkommens durch eine andere Vertragspartei gestellt und wurden finanzielle Mittel auf die der Republik Österreich zugewiesene Kammer aus der dieser Vertragspartei zugeordneten Kammer übertragen, hat der Bundesminister für Finanzen die Rückzahlung der finanziellen Mittel sicherzustellen, um den sich aus Art. 7 Abs. 5 des Übereinkommens ergebenden Verpflichtungen nachzukommen.
+
+## § 123c
+<!-- {"label":"§ 123c","id":"NOR40177900","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
+
+**Brückenfinanzierung**
+§ 123c. (1) Um die Finanzierung von Abwicklungsmaßnahmen bei beitragspflichtigen Instituten gemäß § 123a oder gruppenangehörigen Unternehmen beitragspflichtiger Institute, die in den Anwendungsbereich der Verordnung (EU) Nr. 806/2014 fallen, sicher zu stellen, wird der Bundesminister für Finanzen ermächtigt, im Übergangszeitraum gemäß § 2 Z 110 dem Ausschuss gemäß § 2 Z 18a befristete, rückzuzahlende, entgeltliche Darlehen (Brückenfinanzierung) bei Vorliegen der folgenden Voraussetzungen zu gewähren:
+- 1. Die Ausschöpfung aller sonstigen, in der Verordnung (EU) Nr. 806/2014 oder dem Übereinkommen gemäß § 2 Z 109 vorgesehenen und im Anlassfall dem Ausschuss zur Verfügung stehenden Finanzierungsmöglichkeiten durch den Ausschuss;
+- 2. das Vorliegen einer vertraglichen Vereinbarung über die Brückenfinanzierung, die auf Grundlage der Art. 73 und 74 der Verordnung (EU) Nr. 806/2014 vom Bundesminister für Finanzen mit dem Ausschuss abgeschlossen wurde und
+- 3. die Vergabe des Darlehens zu Konditionen, die in der vertraglichen Vereinbarung festgelegt sind und die insbesondere auch die zeitgerechte, wertgesicherte Rückzahlung der Brückenfinanzierung sicherstellen.
+(2) Die Ermächtigung zur Brückenfinanzierung gemäß Abs. 1 im Übergangszeitraum an den Ausschuss durch den Bundesminister für Finanzen ist mit dem jeweils ausstehenden Gesamtbetrag auf 1 600 000 000 Euro begrenzt.
+
+## § 123d
+<!-- {"label":"§ 123d","id":"NOR40177901","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
+
+**Beitragsgebarung und -verwaltung**
+§ 123d. (Anm.: Abs. 1 und 2 treten mit 31.12.2015 in Kraft)
+(3) Der Vorstand hat dem Aufsichtsrat der FMA regelmäßig, zumindest aber einmal jährlich, Bericht über die Dotierung des Abwicklungsfinanzierungsmechanismus und die Anlagestrategie zu erstatten. Weiters hat die FMA regelmäßig, zumindest aber jährlich, Bericht über die nationalen Beiträge zum Einheitlichen Abwicklungsfonds und den Gesamtwert der der nationalen Kammer zugewiesenen Vermögenswerte zum Abschlussstichtag zu erstatten.
+(4) Die im Voraus erhobenen Beiträge zum Abwicklungsfinanzierungsmechanismus und zum Einheitlichen Abwicklungsfonds werden einen Monat nach ihrer Vorschreibung an das beitragspflichtige Institut oder an den beitragspflichtigen Rechtsträger fällig, sofern die Abwicklungsbehörde nicht bescheidmäßig einen anderen Zeitpunkt bestimmt. Die außerordentlichen nachträglich erhobenen Beiträge zum Abwicklungsfinanzierungsmechanismus und zum Einheitlichen Abwicklungsfonds werden mit Vorschreibung an das beitragspflichtige Institut oder an den beitragspflichtigen Rechtsträger fällig, sofern die Abwicklungsbehörde bescheidmäßig nicht einen späteren Zeitpunkt bestimmt.
 
 ## § 124
-<!-- {"label":"§ 124","id":"NOR40167072","since":"2015-01-01"} -->
+<!-- {"label":"§ 124","id":"NOR40177880","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Nutzung des Abwicklungsfinanzierungsmechanismus**
-§ 124. (1) Der Abwicklungsfinanzierungsmechanismus ist ausschließlich in dem für die wirksame Anwendung der Abwicklungsinstrumente erforderlichen Umfang für folgende Maßnahmen zu verwenden:
-- 1. Besicherung der Vermögenswerte oder Verbindlichkeiten des in Abwicklung befindlichen Instituts, seiner Tochterunternehmen, eines Brückeninstituts oder einer Abbaueinheit;
-- 2. Gewährung von Darlehen an das in Abwicklung befindliche Institut, seine Tochterunternehmen, ein Brückeninstitut oder eine Abbaueinheit;
-- 3. Erwerb von Vermögenswerten des in Abwicklung befindlichen Instituts;
+§ 124. (1) Der Abwicklungsfinanzierungsmechanismus ist ausschließlich in dem für die wirksame Anwendung der Abwicklungsinstrumente bei Bestimmten Wertpapierfirmen und EU-Zweigstellen erforderlichen Umfang für folgende Maßnahmen zu verwenden:
+- 1. Besicherung der Vermögenswerte oder Verbindlichkeiten der in Abwicklung befindlichen Bestimmten Wertpapierfirma, ihrer Tochterunternehmen, eines Brückeninstituts oder einer Abbaueinheit;
+- 2. Gewährung von Darlehen an eine in Abwicklung befindliche Bestimmte Wertpapierfirma, ihre Tochterunternehmen, ein Brückeninstitut oder eine Abbaueinheit;
+- 3. Erwerb von Vermögenswerten einer in Abwicklung befindlichen Bestimmten Wertpapierfirma;
 - 4. Bereitstellung von Kapital für ein Brückeninstitut oder eine Abbaueinheit;
 - 5. Entschädigungszahlungen an Anteilseigner oder Gläubiger gemäß § 108;
-- 6. Beitragsleistungen an das in Abwicklung befindliche Institut anstelle der Herabschreibung oder Umwandlung der Verbindlichkeiten bestimmter Gläubiger, wenn das Instrument der Gläubigerbeteiligung angewandt wird und die Abwicklungsbehörde entscheidet, bestimmte Gläubiger vom Anwendungsbereich des Instruments der Gläubigerbeteiligung gemäß § 86 Abs. 4 und § 87 auszuschließen;
+- 6. Beitragsleistungen an die in Abwicklung befindliche Bestimmte Wertpapierfirma anstelle der Herabschreibung oder Umwandlung der Verbindlichkeiten bestimmter Gläubiger, wenn das Instrument der Gläubigerbeteiligung angewandt wird und die Abwicklungsbehörde entscheidet, bestimmte Gläubiger vom Anwendungsbereich des Instruments der Gläubigerbeteiligung gemäß § 86 Abs. 4 und § 87 auszuschließen;
 - 7. Kreditvergabe an andere Abwicklungsfinanzierungsmechanismen in der Union auf freiwilliger Basis gemäß § 129 oder
 - 8. Kombination der in den Z 1 bis 7 genannten Maßnahmen.
 (2) Im Falle der Anwendung des Abwicklungsinstruments der Unternehmensveräußerung gemäß § 75 durch die Abwicklungsbehörde können die Mittel aus dem Abwicklungsfinanzierungsmechanismus auch für die vorgenannten Maßnahmen in Bezug auf den Erwerber eingesetzt werden.
-(3) Die Mittel aus dem Abwicklungsfinanzierungsmechanismus sind nicht direkt zu verwenden, um die Verluste eines Instituts oder eines Unternehmens gemäß § 1 Abs. 1 Z 2 bis 4 auszugleichen oder um ein solches Institut oder Unternehmen zu rekapitalisieren. Führt die Verwendung der Mittel aus dem Abwicklungsfinanzierungsmechanismus für die in Abs. 1 genannten Maßnahmen indirekt dazu, dass Teile der Verluste eines Instituts oder eines Unternehmens gemäß § 1 Abs. 1 Z 2 bis 4 auf den Abwicklungsfinanzierungsmechanismus abgewälzt werden, so gelten die Grundsätze für die Inanspruchnahme des Abwicklungsfinanzierungsmechanismus gemäß § 87.
+(3) Die Mittel aus dem Abwicklungsfinanzierungsmechanismus sind nicht direkt zu verwenden, um die Verluste einer Bestimmten Wertpapierfirma oder einer EU-Zweigstelle auszugleichen oder um eine Bestimmte Wertpapierfirma oder EU-Zweigstelle zu rekapitalisieren. Führt die Verwendung der Mittel aus dem Abwicklungsfinanzierungsmechanismus für die in Abs. 1 genannten Maßnahmen indirekt dazu, dass Teile der Verluste einer Bestimmten Wertpapierfirma oder EU-Zweigstelle auf den Abwicklungsfinanzierungsmechanismus abgewälzt werden, so gelten die Grundsätze für die Inanspruchnahme des Abwicklungsfinanzierungsmechanismus gemäß § 87.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40174410","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
+<!-- {"label":"§ 125","id":"NOR40177881","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Zielausstattung des Abwicklungsfinanzierungsmechanismus**
-§ 125. (1) Die Institute haben in dem Ausmaß Beiträge zu leisten und die Abwicklungsbehörde hat dafür Sorge zu tragen, dass die im Rahmen des Abwicklungsfinanzierungsmechanismus verfügbaren Mittel bis zum 31. Dezember 2015 zumindest 0,1 vH der gesicherten Einlagen aller in Österreich zugelassenen Institute entsprechen. Bis zum 31. Dezember 2024 haben die im Rahmen des Abwicklungsfinanzierungsmechanismus verfügbaren Mittel zumindest 1 vH der gesicherten Einlagen aller in Österreich zugelassenen Institute zu entsprechen.
+§ 125. (1) Bestimmte Wertpapierfirmen und EU-Zweigstellen haben Beiträge und außerordentliche Beiträge zu leisten. Bis zum 31. Dezember 2024 haben die im Rahmen des Abwicklungsfinanzierungsmechanismus verfügbaren Mittel unter Berücksichtigung der Beiträge, die an den Einheitlichen Abwicklungsfonds gemäß § 123a übertragen werden, 1 vH der gesicherten Einlagen aller in Österreich zugelassenen Institute zu betragen.
 (2) In der Aufbauphase gemäß Abs. 1 hat die Abwicklungsbehörde die gemäß § 126 eingehobenen Beiträge zeitlich so gleichmäßig wie möglich, aber unter entsprechender Berücksichtigung der Konjunkturphase und etwaiger Auswirkungen prozyklischer Beiträge auf die Finanzlage der beitragenden Institute zu staffeln, bis die Zielausstattung erreicht ist.
-(3) Hat der Abwicklungsfinanzierungsmechanismus insgesamt Auszahlungen von mehr als 0,5 vH der Summe der gesicherten Einlagen aller in Österreich zugelassenen Institute vorgenommen, so kann die Aufbauphase um höchstens vier Jahre verlängert werden.
+(3) Hat der Abwicklungsfinanzierungsmechanismus insgesamt Auszahlungen von mehr als 0,5 vH der Summe der gesicherten Einlagen aller in Österreich EU-Zweigstellen und in Österreich zugelassenen Bestimmten Wertpapierfirmen vorgenommen, so kann die Aufbauphase um höchstens vier Jahre verlängert werden.
 (4) Liegt nach der in Abs. 1 genannten Aufbauphase der Betrag der verfügbaren Mittel unter der Zielausstattung, so hat die Abwicklungsbehörde im Einklang mit § 126 erneut reguläre Beiträge einzuheben, bis die Zielausstattung erreicht ist. Nachdem die Zielausstattung das erste Mal erreicht wurde und daraufhin die verfügbaren Finanzmittel auf weniger als zwei Drittel der Zielausstattung reduziert wurden, sind diese Beiträge in einer Höhe festzulegen, die es ermöglicht, die Zielausstattung binnen sechs Jahren zu erreichen.
 (5) Der reguläre Beitrag ist unter Berücksichtigung der Konjunkturphase und der Auswirkungen festzulegen, die prozyklische Beiträge im Zusammenhang mit der Festlegung von Jahresbeiträgen im Rahmen des Abs. 4 haben könnten.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40175675","since":"2015-07-01","amended_by":"BGBl. I Nr. 127/2015"} -->
+<!-- {"label":"§ 126","id":"NOR40177882","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
-**Erreichung der Zielausstattung**
-§ 126. (1) Sofern dies erforderlich ist, um die in § 125 genannte Zielausstattung zu erreichen, hat die Abwicklungsbehörde die Beiträge den in Österreich zugelassenen Instituten und Zweigstellen vorzuschreiben und die Beiträge einzuheben.
-(2) Die Abwicklungsbehörde hat die Beiträge von den einzelnen Instituten anteilig zur Höhe ihrer Verbindlichkeiten (ohne Eigenmittel) minus gesicherte Einlagen im Verhältnis zu den aggregierten Verbindlichkeiten (ohne Eigenmittel) minus gesicherte Einlagen aller in Österreich zugelassenen Institute einzuheben. Diese Beiträge sind entsprechend dem Risikoprofil der Institute anzupassen, wobei die in Abs. 5 festgelegten Kriterien zugrunde zu legen sind.
+**Beiträge zum Abwicklungsfinanzierungsmechanismus**
+§ 126. (1) Sofern dies erforderlich ist, um die in § 125 genannte Zielausstattung zu erreichen, hat die Abwicklungsbehörde zugelassenen Bestimmten Wertpapierfirmen und EU-Zweigstellen Beiträge vorzuschreiben und diese zu erheben.
+(2) Die Abwicklungsbehörde hat die Beiträge von den einzelnen Bestimmten Wertpapierfirmen und EU-Zweigstellen anteilig zur Höhe ihrer Verbindlichkeiten (ohne Eigenmittel) minus gesicherte Einlagen im Verhältnis zu den aggregierten Verbindlichkeiten (ohne Eigenmittel) minus gesicherte Einlagen aller in Österreich zugelassenen Institute einzuheben. Diese Beiträge sind entsprechend dem Risikoprofil der Bestimmten Wertpapierfirmen und EU-Zweigstellen anzupassen, wobei die in Abs. 5 festgelegten Kriterien zugrunde zu legen sind.
 (3) Die verfügbaren Finanzmittel, die mit Blick auf die Erreichung der Zielausstattung gemäß § 125 zu berücksichtigen sind, können mit Genehmigung der Abwicklungsbehörde unwiderrufliche Zahlungsverpflichtungen umfassen, die in vollem Umfang durch Sicherheiten mit niedrigem Risiko abgesichert sind, welche nicht durch Rechte Dritter belastet, frei verfügbar und ausschließlich der Verwendung durch die Abwicklungsbehörde für die in § 124 Abs. 1 genannten Maßnahmen vorbehalten sind. Der Anteil unwiderruflicher Zahlungsverpflichtungen darf 30 vH des Gesamtbetrags der eingehobenen Beiträge nicht übersteigen.
-(4) Die von dem in Abwicklung befindlichen Institut oder dem Brückeninstitut erhaltenen Beträge, Zinsen und sonstigen Erträge aus Anlagen und etwaigen weiteren Einnahmen können dem Abwicklungsfinanzierungsmechanismus zugeführt werden.
+(4) Die von in Abwicklung befindlichen Bestimmten Wertpapierfirmen oder von EU-Zweigstellen oder dem Brückeninstitut erhaltenen Beträge, Zinsen und sonstigen Erträge aus Anlagen und etwaigen weiteren Einnahmen können dem Abwicklungsfinanzierungsmechanismus zugeführt werden.
 (5) Die Bemessung der Beiträge hat nach folgenden Kriterien zu erfolgen:
 - 1. Risikoexponiertheit des Instituts, einschließlich Umfang seiner Handelstätigkeiten, seiner außerbilanziellen Positionen und seines Fremdfinanzierungsanteils;
 - 2. Stabilität und Diversifizierung der Finanzierungsquellen des Unternehmens sowie unbelastete hochliquide Vermögensgegenstände;
@@ -1997,28 +2134,28 @@ Eine Offenlegung gemäß diesem Absatz darf nur dann erfolgen, wenn zuvor eine B
 (6) Die FMA kann auf Ersuchen der Abwicklungsbehörde unter Anwendung der Delegierten Verordnung (EU) 2015/63, ABl. Nr. L 11 vom 17.01.2015 S. 44, durch Verordnung bestimmen, welche Parameter im Rahmen der Kriterien gemäß Abs. 5 für die Bemessung der Beiträge im Jahr 2015 zu berücksichtigen sind.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40167075","since":"2015-01-01"} -->
+<!-- {"label":"§ 127","id":"NOR40177883","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Außerordentliche nachträglich eingehobene Beiträge**
-§ 127. (1) Reichen die verfügbaren Finanzmittel nicht aus, um Verluste, Kosten und sonstige Aufwendungen im Zusammenhang mit der Nutzung des Abwicklungsfinanzierungsmechanismus zu decken, so hat die Abwicklungsbehörde von den in Österreich zugelassenen Instituten und Zweigstellen außerordentliche nachträglich erhobene Beiträge einzuheben, um die zusätzlichen Aufwendungen zu decken. Die Berechnung der Höhe der auf die einzelnen Institute entfallenden außerordentlichen nachträglich eingehobenen Beiträge hat gemäß den in § 126 Absatz 2 festgelegten Regeln zu erfolgen. Die außerordentlichen nachträglich eingehobenen Beiträge dürfen den dreifachen Jahresbetrag der gemäß § 126 festgelegten Beiträge nicht überschreiten.
+§ 127. (1) Reichen die verfügbaren Finanzmittel nicht aus, um Verluste, Kosten und sonstige Aufwendungen im Zusammenhang mit der Nutzung des Abwicklungsfinanzierungsmechanismus zu decken, so hat die Abwicklungsbehörde von EU-Zweigstellen und den in Österreich zugelassenen Bestimmten Wertpapierfirmen nachträglich außerordentliche Beiträge einzuheben, um die zusätzlichen Aufwendungen zu decken. Die Berechnung der Höhe der auf die einzelnen Bestimmten Wertpapierfirmen und EU-Zweigstellen entfallenden außerordentlichen nachträglich eingehobenen Beiträge hat gemäß den in § 126 Abs. 2 festgelegten Regeln zu erfolgen. Die außerordentlichen nachträglich eingehobenen Beiträge dürfen den dreifachen Jahresbetrag der gemäß § 126 festgelegten Beiträge nicht überschreiten.
 (2) Für die gemäß diesem Paragraphen eingehobenen Beiträge gilt § 126 Absätze 4 und 5.
-(3) Die Abwicklungsbehörde kann die Pflicht eines Instituts zur Zahlung außerordentlicher nachträglich eingehobener Beiträge an den Abwicklungsfinanzierungsmechanismus ganz oder teilweise aufschieben, wenn durch die Entrichtung dieser Beiträge die Liquidität oder die Solvenz des Instituts gefährdet würde. Ein solcher Aufschub ist für höchstens sechs Monate zu gewähren, kann jedoch auf Antrag des Instituts verlängert werden. Der gemäß diesem Absatz aufgeschobene Beitrag ist zu entrichten, sobald die Liquidität oder die Solvenz des Instituts durch die Entrichtung des Betrags nicht länger gefährdet wird.
+(3) Die Abwicklungsbehörde kann die Pflicht einer Bestimmten Wertpapierfirma oder EU-Zweigstelle zur Zahlung außerordentlicher nachträglich eingehobener Beiträge an den Abwicklungsfinanzierungsmechanismus ganz oder teilweise aufschieben, wenn durch die Entrichtung dieser Beiträge die Liquidität oder die Solvenz der Bestimmten Wertpapierfirma oder EU-Zweigstelle gefährdet würde. Ein solcher Aufschub ist für höchstens sechs Monate zu gewähren, kann jedoch auf Antrag der Bestimmten Wertpapierfirma oder EU-Zweigstelle verlängert werden. Der gemäß diesem Absatz aufgeschobene Beitrag ist zu entrichten, sobald die Liquidität oder die Solvenz der Bestimmten Wertpapierfirma oder EU-Zweigstelle durch die Entrichtung des Betrags nicht länger gefährdet wird.
 
 ## § 128
-<!-- {"label":"§ 128","id":"NOR40167076","since":"2015-01-01"} -->
+<!-- {"label":"§ 128","id":"NOR40177884","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Alternative Finanzierungsmöglichkeiten**
-§ 128. Die Abwicklungsbehörde kann Kredite aufnehmen oder andere Formen der Unterstützung durch Institute, CRR-Finanzinstitute oder sonstige Dritte in Anspruch nehmen, falls die gemäß § 126 eingehobenen Beiträge nicht ausreichen, um die durch Inanspruchnahme der Abwicklungsfinanzierungsmechanismen entstehenden Verluste, Kosten oder sonstigen Aufwendungen zu decken, und wenn die in gemäß § 127 vorgesehenen außerordentlichen nachträglich eingehobenen Beiträge nicht unmittelbar verfügbar oder ausreichend sind.
+§ 128. Die Abwicklungsbehörde kann auf Rechnung des Abwicklungsfinanzierungsmechanismus Kredite aufnehmen oder andere Formen der Unterstützung durch Institute, CRR-Finanzinstitute oder sonstige Dritte in Anspruch nehmen, falls die gemäß § 126 eingehobenen regulären Beiträge nicht ausreichen, um die durch Inanspruchnahme der Abwicklungsfinanzierungsmechanismen entstehenden Verluste, Kosten oder sonstigen Aufwendungen zu decken, und wenn die in gemäß § 127 vorgesehenen außerordentlichen nachträglich eingehobenen Beiträge nicht unmittelbar verfügbar oder ausreichend sind.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR40167077","since":"2015-01-01"} -->
+<!-- {"label":"§ 129","id":"NOR40177885","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Kreditaufnahme unter Abwicklungsfinanzierungsmechanismen**
-§ 129. (1) Die Abwicklungsbehörde kann beantragen, bei anderen Abwicklungsfinanzierungsmechanismen in der Union Kredite aufzunehmen, falls
+§ 129. (1) Die Abwicklungsbehörde kann auf Rechnung des Abwicklungsfinanzierungsmechanismus bei anderen Abwicklungsfinanzierungsmechanismen in der Union Kredite aufnehmen, falls
 - 1. die gemäß § 126 eingehobenen Beiträge nicht ausreichen, um die durch Inanspruchnahme des Abwicklungsfinanzierungsmechanismus entstehenden Verluste, Kosten oder sonstigen Ausgaben zu decken;
 - 2. die gemäß § 127 vorgesehenen außerordentlichen nachträglich eingehobenen Beiträge nicht unmittelbar verfügbar sind und
 - 3. die gemäß § 128 vorgesehenen alternativen Finanzierungsmöglichkeiten zu vertretbaren Bedingungen nicht unmittelbar verfügbar sind.
-(2) Die Abwicklungsbehörde ist berechtigt, in den in Abs. 1 genannten Fällen anderen Abwicklungsfinanzierungsmechanismen in der Union Kredite zu gewähren.
+(2) Die Abwicklungsbehörde kann anderen Abwicklungsfinanzierungsmechanismen in der Union Kredite aus dem Abwicklungsfinanzierungsmechanismus gewähren, sofern diese die Bedingungen von Abs. 1 Z 1 bis 3 erfüllen und wenn nach Kreditgewährung der Abwicklungsfinanzierungsmechanismus weiterhin über ausreichende Finanzmittel verfügt.
 (3) Erhält die Abwicklungsbehörde einen Antrag eines anderen Abwicklungsfinanzierungsmechanismus auf Gewährung eines Kredits, so hat sie den Bundesminister für Finanzen unverzüglich darüber zu informieren und die Zustimmung des Bundesministers für Finanzen einzuholen, wenn sie die Kreditgewährung beabsichtigt. Die Abwicklungsbehörde hat bei der Entscheidung über die Gewährung eines Kredits an einen anderen Abwicklungsfinanzierungsmechanismus in der Union folgendes zu beachten:
 - 1. das volkswirtschaftliche Interesse an der österreichischen und europäischen Finanzmarktstabilität;
 - 2. die Tatsache, ob und wieweit Mittel des Abwicklungsfinanzierungsmechanismus schon selbst verbraucht oder außerordentliche nachträgliche Beiträge eingehoben wurden sowie
@@ -2028,11 +2165,11 @@ Eine Offenlegung gemäß diesem Absatz darf nur dann erfolgen, wenn zuvor eine B
 (6) Die Forderung aus Kreditgewährung an einen anderen Abwicklungsfinanzierungsmechanismus gemäß den vorstehenden Absätzen ist auf die Zielausstattung des Abwicklungsfinanzierungsmechanismus anzurechnen.
 
 ## § 130
-<!-- {"label":"§ 130","id":"NOR40167078","since":"2015-01-01"} -->
+<!-- {"label":"§ 130","id":"NOR40177886","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Gegenseitige Unterstützung der nationalen Abwicklungsfinanzierungsmechanismen bei Gruppenabwicklung**
-§ 130. (1) Im Fall einer Gruppenabwicklung gemäß den §§ 139 bis 146 hat der Abwicklungsfinanzierungsmechanismus eines in Österreich zugelassenen Instituts, das Teil der Gruppe ist, zur Finanzierung der Gruppenabwicklung nach Maßgabe der folgenden Absätze beizutragen.
-(2) Ist die Abwicklungsbehörde die für die Gruppenabwicklung zuständige Behörde, so hat sie nach Anhörung der Abwicklungsbehörden der Institute, die Teil der Gruppe sind, erforderlichenfalls vor Ergreifen einer Abwicklungsmaßnahme als Teil des Gruppenabwicklungskonzepts gemäß den §§ 139 bis 146 einen Finanzierungsplan vorzuschlagen. Der Finanzierungsplan ist nach dem Entscheidungsfindungsverfahren gemäß den §§ 139 bis 146 zu vereinbaren.
+§ 130. (1) Im Fall einer Gruppenabwicklung gemäß den §§ 139 bis 146 hat der Abwicklungsfinanzierungsmechanismus einer Bestimmten Wertpapierfirma, die Teil der Gruppe ist, zur Finanzierung der Gruppenabwicklung nach Maßgabe der folgenden Absätze beizutragen.
+(2) Ist die Abwicklungsbehörde die für die Gruppenabwicklung zuständige Behörde, so hat sie nach Anhörung der Abwicklungsbehörden der Bestimmten Wertpapierfirmen, die Teil der Gruppe sind, erforderlichenfalls vor Ergreifen einer Abwicklungsmaßnahme als Teil des Gruppenabwicklungskonzepts gemäß den §§ 139 bis 146 einen Finanzierungsplan vorzuschlagen. Der Finanzierungsplan ist nach dem Entscheidungsfindungsverfahren gemäß den §§ 139 bis 146 zu vereinbaren.
 (3) Der Finanzierungsplan hat Folgendes zu umfassen:
 - 1. Eine Bewertung gemäß den §§ 54 bis 57 in Bezug auf die betroffenen Unternehmen der Gruppe;
 - 2. die Verluste, die von jedem betroffenen Unternehmen der Gruppe zum Zeitpunkt der Anwendung der Abwicklungsinstrumente auszuweisen sind;
@@ -2045,8 +2182,8 @@ Eine Offenlegung gemäß diesem Absatz darf nur dann erfolgen, wenn zuvor eine B
 - 9. einen Zeitrahmen für die Inanspruchnahme der Abwicklungsfinanzierungsmechanismen der Mitgliedstaaten, in denen die betroffenen Unternehmen der Gruppe ansässig sind; die Abwicklungsbehörde kann den Zeitrahmen verlängern, wenn und insoweit dies erforderlich ist.
 (4) Die Grundlage für den in Abs. 3 Z 6 genannten Beitrag hat im Einklang mit Abs. 5 sowie den Grundsätzen des Gruppenabwicklungsplans gemäß § 23 Abs. 2 Z 6 zu stehen, es sei denn, im Finanzierungsplan wurde etwas anderes vereinbart.
 (5) Sofern im Finanzierungsplan nichts anderes vereinbart wurde, ist bei der Grundlage für die Berechnung des Beitrags jedes nationalen Abwicklungsfinanzierungsmechanismus insbesondere Folgendes zu berücksichtigen:
-- 1. Der Anteil an den risikogewichteten Vermögenswerten der Gruppe, die bei Instituten und Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 gehalten werden, die in dem Mitgliedstaat des betreffenden Abwicklungsfinanzierungsmechanismus ansässig sind;
-- 2. der Anteil an den Vermögenswerten der Gruppe, die bei Instituten und Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 gehalten werden, die in dem Mitgliedstaat des betreffenden Abwicklungsfinanzierungsmechanismus ansässig sind;
+- 1. Der Anteil an den risikogewichteten Vermögenswerten der Gruppe, die bei Bestimmten Wertpapierfirmen gehalten werden, die in dem Mitgliedstaat des betreffenden Abwicklungsfinanzierungsmechanismus ansässig sind;
+- 2. der Anteil an den Vermögenswerten der Gruppe, die bei Bestimmten Wertpapierfirmen gehalten werden, die in dem Mitgliedstaat des betreffenden Abwicklungsfinanzierungsmechanismus ansässig sind;
 - 3. der Anteil an den Verlusten, die die Gruppenabwicklung erforderlich machen, die in den Unternehmen der Gruppe entstanden sind, die unter der Aufsicht der zuständigen Behörden in dem Mitgliedstaat des betreffenden Abwicklungsfinanzierungsmechanismus stehen, und
 - 4. der Anteil an den Mitteln der Gruppenabwicklungsfinanzierungsmechanismen, die im Rahmen des Finanzierungsplans voraussichtlich so verwendet werden, dass sie unmittelbar den Unternehmen der Gruppe zugutekommen, die in dem Mitgliedstaat des betreffenden Abwicklungsfinanzierungsmechanismus ansässig sind.
 (6) Für die Zwecke dieses Paragraphen ist es den Gruppenabwicklungsfinanzierungsmechanismen unter den in § 128 festgelegten Voraussetzungen gestattet, bei Instituten, CRR-Finanzinstituten oder sonstigen Dritten Kredite aufzunehmen oder von ihnen sonstige Formen der Unterstützung anzunehmen.
@@ -2083,7 +2220,7 @@ Eine Offenlegung gemäß diesem Absatz darf nur dann erfolgen, wenn zuvor eine B
 (9) Die Haftung der Sicherungseinrichtung geht jedenfalls nicht über den Betrag hinaus, der 0,4 vH der Summe der gesicherten Einlagen seiner Mitgliedsinstitute entspricht.
 
 ## § 133
-<!-- {"label":"§ 133","id":"NOR40167081","since":"2015-01-01"} -->
+<!-- {"label":"§ 133","id":"NOR40177887","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **6. Teil**
 **Grenzüberschreitende Gruppenabwicklung**
@@ -2099,8 +2236,8 @@ Eine Offenlegung gemäß diesem Absatz darf nur dann erfolgen, wenn zuvor eine B
 - 6. Die Interessen der einzelnen Mitgliedstaaten, in denen sich bedeutende Zweigstellen befinden, sind angemessen zu berücksichtigen, insbesondere im Hinblick auf die Auswirkungen einer Entscheidung oder Maßnahme oder deren Unterlassung auf die finanzielle Stabilität dieser Mitgliedstaaten betrifft.
 - 7. Die Ziele des Interessenausgleichs zwischen den verschiedenen beteiligten Mitgliedstaaten und der Vermeidung einer unfairen Bevorzugung oder Benachteiligung der Interessen bestimmter Mitgliedstaaten, einschließlich der Vermeidung einer unfairen Verteilung der Lasten auf die Mitgliedstaaten, werden angemessen berücksichtigt.
 - 8. Bestehen nach diesem Bundesgesetz Verpflichtungen, andere Behörde anzuhören, bevor eine Entscheidung oder Maßnahme getroffen wird, sind diese Behörden zumindest zu denjenigen Aspekten der vorgeschlagenen Entscheidung oder Maßnahme anzuhören,
-  - a) die entweder Auswirkungen auf das Unionsmutterunternehmen, das Tochterunternehmen oder gegebenenfalls die Zweigstelle haben oder wahrscheinlich haben werden und
-  - b) die Auswirkungen auf die Stabilität des Mitgliedstaats, in dem das Unionsmutterunternehmen, das Tochterunternehmen oder gegebenenfalls die Zweigstelle niedergelassen ist oder sich befindet, haben oder wahrscheinlich haben werden.
+  - a) die entweder Auswirkungen auf das EU-Mutterunternehmen, das Tochterunternehmen oder gegebenenfalls die Zweigstelle haben oder wahrscheinlich haben werden und
+  - b) die Auswirkungen auf die Stabilität des Mitgliedstaats, in dem das EU-Mutterunternehmen, das Tochterunternehmen oder gegebenenfalls die Zweigstelle niedergelassen ist oder sich befindet, haben oder wahrscheinlich haben werden.
 - 9. Wenn Abwicklungsmaßnahmen getroffen werden, hat die Abwicklungsbehörde die vorhandenen Abwicklungspläne zu berücksichtigen und zu befolgen, es sei denn, die Abwicklungsbehörde gelangt unter Berücksichtigung der Sachlage zu der Einschätzung, dass die Ziele der Abwicklung mit Maßnahmen, die in den Abwicklungsplänen nicht enthalten sind, besser zu erreichen sind.
 - 10. Das Transparenzgebot ist in jenen Fällen, in denen sich eine vorgeschlagene Entscheidung oder Maßnahme wahrscheinlich auf die finanzielle Stabilität, die Finanzmittel, den Abwicklungsfinanzierungsmechanismus, das Einlagensicherungs- oder das Anlegerentschädigungssystem eines anderen Mitgliedstaats auswirkt, einzuhalten.
 - 11. Das Ziel der Koordinierung und Zusammenarbeit ist eine Senkung der Gesamtkosten der Abwicklung.
@@ -2424,11 +2561,26 @@ Liegen Gründe für eine anonyme Veröffentlichung gemäß Z 1 bis 4 vor, ist je
 - 8. alle potenziellen systemrelevanten Auswirkungen des Verstoßes.
 Die Bestimmungen des VStG bleiben durch diesen Absatz unberührt.
 
+## § 158a
+<!-- {"label":"§ 158a","id":"NOR40177903","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
+
+**Empfehlungen des Ausschusses**
+§ 158a. Die Abwicklungsbehörde hat Empfehlungen des Ausschusses gemäß Art. 38 Abs. 8 der Verordnung (EU) Nr. 806/2014 zu prüfen und bei Vorliegen der gesetzlichen Voraussetzungen Verwaltungssanktionen und andere Maßnahmen nach Maßgabe der §§ 152 bis 158 zu verhängen.
+
+## § 158b
+<!-- {"label":"§ 158b","id":"NOR40177904","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
+
+**Vollstreckung von Geldbußen und Zwangsgeldern des Ausschusses**
+§ 158b. (1) Die vom Ausschuss gemäß den Art. 38 und 39 der Verordnung (EU) Nr. 806/2014 mittels Beschluss verhängten Geldbußen und Zwangsgelder sind, sofern ein Bescheid gemäß Abs. 2 erlassen wurde, von den Bezirksverwaltungsbehörden in Anwendung des Verwaltungsvollstreckungsgesetzes 1991 – VVG, BGBl. Nr. 53/1991, zu vollstrecken.
+(2) Die FMA hat im Zuge einer Vollstreckung einen Beschluss des Ausschusses gemäß den Art. 38 und 39 der Verordnung (EU) Nr. 806/2014 auf seine Echtheit hin zu prüfen. Ist der Beschluss echt, hat die FMA dies mit Bescheid festzustellen. Dieser Bescheid bildet den Vollstreckungstitel gemäß Art. 41 Abs. 3 der Verordnung (EU) Nr. 806/2014.
+(3) Für die Vollstreckung eines Bescheides gemäß Abs. 2 tritt an die Stelle des in § 5 Abs. 3 VVG vorgesehenen Betrags der Betrag von 30 000 Euro.
+
 ## § 159
-<!-- {"label":"§ 159","id":"NOR40167107","since":"2015-01-01"} -->
+<!-- {"label":"§ 159","id":"NOR40177888","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Verwendung von eingenommenen Geldstrafen**
-§ 159. Die von der FMA gemäß diesem Bundesgesetz verhängten Geldstrafen fließen dem Bund zu.
+§ 159. (1) Die von der FMA gemäß diesem Bundesgesetz verhängten Geldstrafen fließen dem Bund zu.
+(2) Abweichend von Abs. 1 fließen Beträge aus Geldbußen und Zwangsgeldern, die aufgrund eines Beschlusses des Ausschusses gemäß den Art. 38 und 39 der Verordnung (EU) Nr. 806/2014 verhängt werden, dem Einheitlichen Abwicklungsfonds zu.
 
 ## § 160
 <!-- {"label":"§ 160","id":"NOR40167108","since":"2015-01-01"} -->
@@ -2504,10 +2656,11 @@ Das Vorliegen der Voraussetzung gemäß Z 1 bis 3 ist durch den Bankprüfer zu b
 § 164. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 165
-<!-- {"label":"§ 165","id":"NOR40167113","since":"2015-01-01"} -->
+<!-- {"label":"§ 165","id":"NOR40177889","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Gebühren und Abgaben**
-§ 165. Die zur Durchführung dieses Bundesgesetzes erforderlichen Rechtsgeschäfte, Schriften und Amtshandlungen sind von den bundesgesetzlich geregelten Abgaben, den Bundesverwaltungsabgaben sowie den im Gerichts- und Justizverwaltungsgebührengesetz – GGG 1984, BGBl. Nr. 501/1984, geregelten Gebühren befreit.
+§ 165. (1) Die zur Durchführung dieses Bundesgesetzes erforderlichen Rechtsgeschäfte, Schriften und Amtshandlungen sind von den bundesgesetzlich geregelten Abgaben, den Bundesverwaltungsabgaben sowie den im Gerichtsgebührengesetz – GGG, BGBl. Nr. 501/1984, geregelten Gerichts- und Justizverwaltungsgebühren befreit.
+(2) Der Bund, die Abwicklungsbehörde, der Abwicklungsfinanzierungsmechanismus und der Ausschuss sowie ein Brückeninstitut, eine Abbaueinheit, die FIMBAG und die Abbaubeteiligungsaktiengesellschaft des Bundes (ABBAG) sind überdies von der Entrichtung der im GGG geregelten Gebühren in Verfahren vor den ordentlichen Gerichten befreit, die Angelegenheiten des Vollzugs dieses Bundesgesetzes zum Gegenstand haben.
 
 ## § 166
 <!-- {"label":"§ 166","id":"NOR40167114","since":"2015-01-01"} -->
@@ -2516,22 +2669,25 @@ Das Vorliegen der Voraussetzung gemäß Z 1 bis 3 ist durch den Bankprüfer zu b
 § 166. Mit der Vollziehung dieses Bundesgesetzes ist bezüglich der Befreiung von Gebühren nach dem GGG 1984 der Bundesminister für Justiz, hinsichtlich § 32 Abs. 4, § 59, § 60, § 117, § 118 Abs. 5 und § 119 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz und hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR40175677","since":"2015-11-07","amended_by":"BGBl. I Nr. 127/2015"} -->
+<!-- {"label":"§ 167","id":"NOR40177890","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Inkrafttreten**
 § 167. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2015 in Kraft.
 (2) Das Inhaltsverzeichnis hinsichtlich des § 99, § 2 Z 109, § 74 Abs. 6 und 7, § 84 Abs. 8a, § 99 und § 126 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 127/2015 treten mit 1. Juli 2015 in Kraft.
+(3) § 123d Abs. 1 und 2 treten mit 31. Dezember 2015 in Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40174407","since":"2015-08-15"} -->
+<!-- {"label":"Art. 1","id":"NOR40177891","since":"2015-12-29"} -->
 
 **Artikel 1**
 **Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 117/2015, zu den §§ 2, 120, 125, 131 und 132, BGBl. I Nr. 98/2014)**
-Mit diesem Bundesgesetz werden
-- 1. die Richtlinie 2014/49/EU über Einlagensicherungssysteme, ABl. Nr. L 173 vom 12.06.2014 S. 149, zuletzt berichtigt durch ABl. Nr. L 309 vom 30.10.2014 S. 37, und
-- 2. die Richtlinie 97/9/EG über Systeme für die Entschädigung der Anleger, ABl. Nr. L 84 vom 26.03.1997 S. 22
-umgesetzt.
+**(Anm.: aus BGBl. I Nr. 159/2015, zu den §§ 1 bis 3a, 13, 16, 44, 46, 47, 58 bis 60, 67a, 80, 88, 91, 93, 95, 97a, 105, 111 bis 113a, 116, 116a, 119a, 121, 123 bis 130, 133, 158a bis 159 und 165, BGBl. I Nr. 98/2014)**
+Dieses Bundesgesetz dient dem Wirksamwerden
+- 1. der Verordnung (EU) Nr. 806/2014 zur Festlegung einheitlicher Vorschriften und eines einheitlichen Verfahrens für die Abwicklung von Kreditinstituten und bestimmten Wertpapierfirmen im Rahmen eines einheitlichen Abwicklungsmechanismus und eines einheitlichen Abwicklungsfonds sowie zur Änderung der Verordnung (EU) 1093/2010, ABl. Nr. L 225 vom 30.07.2014, S. 1,
+- 2. der Durchführungsverordnung (EU) 2015/81 des Rates vom 19. Dezember 2014 zur Festlegung einheitlicher Modalitäten für die Anwendung der Verordnung (EU) Nr. 806/2014 des Europäischen Parlaments und des Rates im Hinblick auf im Voraus erhobene Beiträge zum einheitlichen Abwicklungsfonds, ABl. Nr. L 15 vom 22.01.2015, S. 8,
+- 3. der Delegierten Verordnung (EU) 2015/63 der Kommission vom 21. Oktober 2014 zur Ergänzung der Richtlinie 2014/59/EU im Hinblick auf im Voraus erhobene Beiträge zu Abwicklungsfinanzierungsmechanismen, ABl. Nr. L 11 vom 17.01.2015, S. 44,
+- 4. und des Übereinkommens über die Übertragung von Beiträgen auf den Einheitlichen Abwicklungsfonds und über die gemeinsame Nutzung dieser Beiträge,
+- 5. und der teilweisen Umsetzung der Richtlinie 2014/17/EU über Wohnimmobilienkreditverträge für Verbraucher und zur Änderung der Richtlinien 2008/48/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010, ABl. Nr. L 60 vom 28.02.2014 S. 34, zuletzt berichtigt durch ABl. Nr. L 246 vom 23.09.2015 S. 11, hinsichtlich der aufsichtsrechtlichen Vorschriften für Kreditinstitute.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40167116","since":"2015-01-01"} -->
