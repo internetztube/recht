@@ -636,7 +636,7 @@ liegen.
 (5) Soweit § 35 Abs. 3 eine Befreiung von den Stempelgebühren vorsieht, ist der Bundesminister für Finanzen und soweit diese Bestimmung eine Befreiung von den Bundesverwaltungsabgaben vorsieht, der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen mit der Vollziehung betraut.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40172063","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 40","id":"NOR40178147","since":"2015-12-29","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 § 40. (1) Die §§ 3 Abs. 4, 6 und 7, 4 Abs. 2 Z 2, 4, 9 und 10, 4 Abs. 5 und 6, 5 Abs. 1 und 5, 8, 10 Abs. 4 und 6, 10a, 11, 12, 14 Abs. 1 und 4, 15 Abs. 2, 15c Abs. 2 bis 6, 15d Abs. 1, 19, 21, 22, 23 Abs. 2, 24, 25, 27, 29 Abs. 1, 35, 36, 37 Abs. 1, 39 Abs. 1 Z 4 lit. c und 38a sowie der Entfall der §§ 26 und 28, in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
 (2) § 36 und die Bezeichnung des früheren § 39 Abs. 6 als § 40 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -678,3 +678,6 @@ liegen.
 (21) § 15c, § 15d, § 15o sowie § 15q in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013 treten mit 1. August 2013 in Kraft und gelten für Mütter, deren Kinder nach dem 31. Juli 2013 adoptiert oder in unentgeltliche Pflege genommen werden.
 (22) § 2a Abs. 2 Z 7, § 3 Abs. 6 und § 4 Abs. 2 Z 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2015 treten mit 1. Juni 2015 in Kraft. § 2a Abs. 2 Z 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2015 tritt mit Ablauf des 31. Mai 2015 außer Kraft.
 (23) § 23 Abs. 3 und 8 in der Fassung des Bundesgesetzes BGBl I Nr. 65/2015 tritt mit 1. September 2015 in Kraft.
+(24) § 15c Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015 tritt mit 1. Jänner 2016 in Kraft.
+(25) § 1 Abs. 5, § 10 Abs. 1a und 8, § 12 Abs. 1 und 3, § 14 Abs. 2, § 15 Abs. 3 und 4, § 15c Abs. 2 sowie § 20 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2015 treten mit 1. Jänner 2016 in Kraft.
+(26) § 15h Abs. 1, § 15i, § 15j Abs. 2, 5, 6 und 10, § 15k Abs. 1, § 15l Abs. 1 sowie § 23 Abs. 9a, 12 und 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2015 treten mit 1. Jänner 2016 in Kraft und gelten für Mütter (Adoptiv- oder Pflegemütter), deren Kinder ab diesem Zeitpunkt geboren (adoptiert oder in unentgeltliche Pflege genommen) werden.
