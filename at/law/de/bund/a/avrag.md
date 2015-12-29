@@ -26,7 +26,7 @@ language_status: "official"
 (4) Auf Arbeitsverhältnisse, für die das Hausgehilfen- und Hausangestelltengesetz (HGHAG), BGBl. Nr. 235/1962, gilt, finden die §§ 2, 2c, 2d, 11 bis 14b, für Hausgehilfen und Hausangestellte von physischen Personen finden auch die §§ 3 bis 6 keine Anwendung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40142985","since":"2013-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
+<!-- {"label":"§ 2","id":"NOR40177159","since":"2015-12-29","amended_by":"BGBl. I Nr. 152/2015"} -->
 
 **Schriftliche Aufzeichnung des Inhalts des Arbeitsvertrages**
 § 2. (1) Der Arbeitgeber hat dem Arbeitnehmer unverzüglich nach Beginn des Arbeitsverhältnisses eine schriftliche Aufzeichnung über die wesentlichen Rechte und Pflichten aus dem Arbeitsvertrag (Dienstzettel) auszuhändigen. Solche Aufzeichnungen sind von Stempel- und unmittelbaren Gebühren befreit.
@@ -39,7 +39,7 @@ language_status: "official"
 - 6. gewöhnlicher Arbeits(Einsatz)ort, erforderlichenfalls Hinweis auf wechselnde Arbeits(Einsatz)orte,
 - 7. allfällige Einstufung in ein generelles Schema,
 - 8. vorgesehene Verwendung,
-- 9. Anfangsbezug (Grundgehalt, lohn, weitere Entgeltbestandteile wie zB Sonderzahlungen), Fälligkeit des Entgelts,
+- 9. die betragsmäßige Höhe des Grundgehalts oder -lohns, weitere Entgeltbestandteile wie z. B. Sonderzahlungen, Fälligkeit des Entgelts,
 - 10. Ausmaß des jährlichen Erholungsurlaubes,
 - 11. vereinbarte tägliche oder wöchentliche Normalarbeitszeit des Arbeitnehmers, sofern es sich nicht um Arbeitsverhältnisse handelt, auf die das Hausbesorgergesetz, BGBl. Nr. 16/1970, anzuwenden ist, und
 - 12. Bezeichnung der auf den Arbeitsvertrag allenfalls anzuwendenden Normen der kollektiven Rechtsgestaltung (Kollektivvertrag, Satzung, Mindestlohntarif, festgesetzte Lehrlingsentschädigung, Betriebsvereinbarung) und Hinweis auf den Raum im Betrieb, in dem diese zur Einsichtnahme aufliegen,
@@ -53,8 +53,10 @@ language_status: "official"
 - 1. die Dauer des Arbeitsverhältnisses höchstens einen Monat beträgt oder
 - 2. ein schriftlicher Arbeitsvertrag ausgehändigt wurde, der alle in Abs. 2 und 3 genannten Angaben enthält, oder
 - 3. bei Auslandstätigkeit die in Abs. 3 genannten Angaben in anderen schriftlichen Unterlagen enthalten sind.
-(5) Die Angaben gemäß Abs. 2 Z 5, 6 und 9 bis 11 und Abs. 3 Z 2 bis 4 können auch durch Verweisung auf die für das Arbeitsverhältnis geltenden Bestimmungen in Gesetzen oder in Normen der kollektiven Rechtsgestaltung oder in betriebsüblich angewendeten Reiserichtlinien erfolgen.
-(6) Jede Änderung der Angaben gemäß Abs. 2 und 3 ist dem Arbeitnehmer unverzüglich, spätestens jedoch einen Monat nach ihrem Wirksamkeitsbeginn schriftlich mitzuteilen, es sei denn, die Änderung erfolgte durch Änderung von Gesetzen oder Normen der kollektiven Rechtsgestaltung, auf die gemäß Abs. 5 verwiesen wurde.
+(5) Die Angaben gemäß Abs. 2 Z 5, 6, 9 (ausgenommen die Angaben zum Grundgehalt oder -lohn), 10 und 11 und Abs. 3 Z 2 bis 4 können auch durch Verweisung auf die für das Arbeitsverhältnis geltenden Bestimmungen in Gesetzen oder in Normen der kollektiven Rechtsgestaltung oder in betriebsüblich angewendeten Reiserichtlinien erfolgen.
+(6) Jede Änderung der Angaben gemäß Abs. 2 und 3 ist dem Arbeitnehmer unverzüglich, spätestens jedoch einen Monat nach ihrer Wirksamkeit schriftlich mitzuteilen, es sei denn, die Änderung
+- 1. erfolgte durch Änderung von Gesetzen oder Normen der kollektiven Rechtsgestaltung, auf die gemäß Abs. 5 verwiesen wurde oder die den Grundgehalt oder -lohn betreffen oder
+- 2. ergibt sich unmittelbar aus der dienstzeitabhängigen Vorrückung in der selben Verwendungs- oder Berufsgruppe der anzuwendenden Norm der kollektiven Rechtsgestaltung.
 (7) Hat das Arbeitsverhältnis bereits bei Inkrafttreten dieses Bundesgesetzes bestanden, so ist dem Arbeitnehmer auf sein Verlangen binnen zwei Monaten ein Dienstzettel gemäß Abs. 1 bis 3 auszuhändigen. Eine solche Verpflichtung des Arbeitgebers besteht nicht, wenn ein früher ausgestellter Dienstzettel oder ein schriftlicher Arbeitsvertrag alle nach diesem Bundesgesetz erforderlichen Angaben enthält.
 (8) § 2 gilt nicht für Arbeitsverhältnisse, auf die § 11 des Arbeitskräfteüberlassungsgesetzes (AÜG), BGBl. Nr. 196/1988, anzuwenden ist.
 
@@ -70,29 +72,28 @@ language_status: "official"
 (2) Der Arbeitgeber hat Arbeitnehmer mit einem auf bestimmte Zeit abgeschlossenen Arbeitsverhältnis über im Unternehmen oder Betrieb frei werdende Arbeitsverhältnisse auf unbestimmte Zeit zu informieren. Die Information kann durch allgemeine Bekanntgabe an einer geeigneten, für den Arbeitnehmer leicht zugänglichen Stelle im Unternehmen oder Betrieb erfolgen.
 
 ## § 2c
-<!-- {"label":"§ 2c","id":"NOR40075982","since":"2006-03-18","amended_by":"BGBl. I Nr. 36/2006"} -->
+<!-- {"label":"§ 2c","id":"NOR40177160","since":"2015-12-29","amended_by":"BGBl. I Nr. 152/2015"} -->
 
 **Konkurrenzklausel**
-§ 2c. (1) Eine Vereinbarung, durch die der Arbeitnehmer, auf dessen Arbeitsverhältnis das Angestelltengesetz (AngG), BGBl. Nr. 292/1921, nicht anzuwenden ist, für die Zeit nach der Beendigung des Arbeitsverhältnisses in seiner Erwerbstätigkeit beschränkt wird (Konkurrenzklausel), ist nur insoweit wirksam, als:
-- 1. der Arbeitnehmer im Zeitpunkt des Abschlusses der Vereinbarung nicht minderjährig ist;
-- 2. sich die Beschränkung auf die Tätigkeit des Arbeitnehmers in dem Geschäftszweig des Arbeitgebers bezieht und den Zeitraum eines Jahres nicht übersteigt; und
-- 3. die Beschränkung nicht nach Gegenstand, Zeit oder Ort und im Verhältnis zu dem geschäftlichen Interesse, das der Arbeitgeber an ihrer Einhaltung hat, eine unbillige Erschwerung des Fortkommens des Arbeitnehmers enthält.
-(2) Eine Vereinbarung nach Abs. 1 ist unwirksam, wenn sie im Rahmen eines Arbeitsverhältnisses getroffen wird, bei dem das für den letzten Monat des Arbeitsverhältnisses gebührende Entgelt das Siebzehnfache der Höchstbeitragsgrundlage nach § 45 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, nicht übersteigt.
-(3) Hat der Arbeitgeber durch schuldbares Verhalten dem Arbeitnehmer begründeten Anlass zum vorzeitigen Austritt oder zur Kündigung des Arbeitsverhältnisses gegeben, so kann er die durch die Konkurrenzklausel begründeten Rechte gegen den Arbeitnehmer nicht geltend machen.
-(4) Das gleiche gilt, wenn der Arbeitgeber das Arbeitsverhältnis löst, es sei denn, dass der Arbeitnehmer durch schuldbares Verhalten hiezu begründeten Anlass gegeben oder dass der Arbeitgeber bei der Auflösung des Arbeitsverhältnisses erklärt hat, während der Dauer der Beschränkung dem Arbeitnehmer das ihm zuletzt zukommende Entgelt zu leisten.
-(5) Hat der Arbeitnehmer für den Fall des Zuwiderhandelns gegen die Konkurrenzklausel eine Konventionalstrafe versprochen, so kann der Arbeitgeber nur die verwirkte Konventionalstrafe verlangen. Der Anspruch auf Erfüllung oder auf Ersatz eines weiteren Schadens ist ausgeschlossen.
-(6) Konventionalstrafen unterliegen dem richterlichen Mäßigungsrecht.
+§ 2c. (1) Eine Vereinbarung, durch die der/die Arbeitnehmer/in, auf dessen/deren Arbeitsverhältnis das Angestelltengesetz (AngG), BGBl. Nr. 292/1921, nicht anzuwenden ist, für die Zeit nach der Beendigung des Arbeitsverhältnisses in der Erwerbstätigkeit beschränkt wird (Konkurrenzklausel), ist nur insoweit wirksam, als:
+- 1. der/die Arbeitnehmer/in im Zeitpunkt des Abschlusses der Vereinbarung nicht minderjährig ist;
+- 2. sich die Beschränkung auf die Tätigkeit des Arbeitnehmers oder der Arbeitnehmerin in dem Geschäftszweig des Arbeitgebers oder der Arbeitgeberin bezieht und den Zeitraum eines Jahres nicht übersteigt; und
+- 3. die Beschränkung nicht nach Gegenstand, Zeit oder Ort und im Verhältnis zu dem geschäftlichen Interesse, das der/die Arbeitgeber/in an ihrer Einhaltung hat, eine unbillige Erschwerung des Fortkommens des Arbeitnehmers oder der Arbeitnehmerin enthält.
+(2) Eine Vereinbarung nach Abs. 1 ist unwirksam, wenn sie im Rahmen eines Arbeitsverhältnisses getroffen wird, bei dem das für den letzten Monat des Arbeitsverhältnisses gebührende Entgelt das Zwanzigfache der Höchstbeitragsgrundlage nach § 45 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, nicht übersteigt. Allfällige Sonderzahlungen sind bei der Ermittlung des Entgelts im Sinne des ersten Satzes außer Acht zu lassen.
+(3) Hat der/die Arbeitgeber/in durch schuldbares Verhalten dem/der Arbeitnehmer/in begründeten Anlass zum vorzeitigen Austritt oder zur Kündigung des Arbeitsverhältnisses gegeben, so kann er/sie die durch die Konkurrenzklausel begründeten Rechte gegen den/die Arbeitnehmer/in nicht geltend machen.
+(4) Das gleiche gilt, wenn der/die Arbeitgeber/in das Arbeitsverhältnis löst, es sei denn, dass der/die Arbeitnehmer/in durch schuldbares Verhalten hiezu begründeten Anlass gegeben oder dass der/die Arbeitgeber/in bei der Auflösung des Arbeitsverhältnisses erklärt hat, während der Dauer der Beschränkung dem/der Arbeitnehmer/in das ihm/ihr zuletzt zukommende Entgelt zu leisten.
+(5) Eine für den Fall des Zuwiderhandelns gegen die Konkurrenzklausel vereinbarte Konventionalstrafe ist nur insoweit wirksam, als diese das Sechsfache des für den letzten Monat des Arbeitsverhältnisses gebührenden Nettomonatsentgelts nicht übersteigt. Allfällige Sonderzahlungen sind bei der Berechnung des Nettoentgelts im Sinne des ersten Satzes außer Acht zu lassen. Hat der/die Arbeitnehmer/in für den Fall des Zuwiderhandelns gegen die Konkurrenzklausel eine Konventionalstrafe versprochen, so kann der/die Arbeitgeber/in nur die verwirkte Konventionalstrafe verlangen. Der Anspruch auf Erfüllung oder auf Ersatz eines weiteren Schadens ist ausgeschlossen.
 
 ## § 2d
-<!-- {"label":"§ 2d","id":"NOR40075983","since":"2006-03-18","amended_by":"BGBl. I Nr. 36/2006"} -->
+<!-- {"label":"§ 2d","id":"NOR40177161","since":"2015-12-29","amended_by":"BGBl. I Nr. 152/2015"} -->
 
 **Ausbildungskostenrückersatz**
 § 2d. (1) Ausbildungskosten sind die vom Arbeitgeber tatsächlich aufgewendeten Kosten für jene erfolgreich absolvierte Ausbildung, die dem Arbeitnehmer Spezialkenntnisse theoretischer und praktischer Art vermittelt, die dieser auch bei anderen Arbeitgebern verwerten kann. Einschulungskosten sind keine Ausbildungskosten.
 (2) Eine Rückerstattung ist nur hinsichtlich von Ausbildungskosten nach Abs. 1 in einer schriftlichen Vereinbarung zwischen Arbeitgeber und Arbeitnehmer zulässig. Die Vereinbarung der Rückforderung des während einer Ausbildung nach Abs. 1 fortgezahlten Entgelts ist hingegen zulässig, sofern der Arbeitnehmer für die Dauer der Ausbildung von der Dienstleistung freigestellt ist.
 (3) Eine Verpflichtung zur Rückerstattung von Ausbildungskosten besteht insbesondere dann nicht, wenn:
 - 1. der Arbeitnehmer im Zeitpunkt des Abschlusses der Vereinbarung minderjährig ist und nicht die Zustimmung des gesetzlichen Vertreters des Minderjährigen dazu vorliegt;
-- 2. das Arbeitsverhältnis nach mehr als fünf Jahren, in besonderen Fällen nach mehr als acht Jahren nach dem Ende der Ausbildung nach Abs. 1 oder vorher durch Fristablauf (Befristung) geendet hat, und
-- 3. die Höhe der Rückerstattungsverpflichtung nicht aliquot, berechnet vom Zeitpunkt der Beendigung der Ausbildung bis zum Ende der zulässigen Bindungsdauer, vereinbart wird.
+- 2. das Arbeitsverhältnis nach mehr als vier Jahren, in besonderen Fällen nach mehr als acht Jahren nach dem Ende der Ausbildung nach Abs. 1 oder vorher durch Fristablauf (Befristung) geendet hat, und
+- 3. die Höhe der Rückerstattungsverpflichtung nicht aliquot, berechnet für jedes zurückgelegte Monat vom Zeitpunkt der Beendigung der Ausbildung bis zum Ende der zulässigen Bindungsdauer, vereinbart wird.
 (4) Der Anspruch auf Ausbildungskostenrückersatz besteht dann nicht, wenn das Arbeitsverhältnis
 - 1. während der Probezeit im Sinne des § 19 Abs. 2 AngG oder gleichlautender sonstiger gesetzlicher Regelungen,
 - 2. durch unbegründete Entlassung,
@@ -100,6 +101,12 @@ language_status: "official"
 - 4. durch Entlassung wegen dauernder Arbeitsunfähigkeit nach § 27 Z 2 AngG oder § 82 lit. b. Gewerbeordnung 1859, RGBl. Nr. 227, oder
 - 5. durch Kündigung durch den Arbeitgeber, es sei denn, der Arbeitnehmer hat durch schuldhaftes Verhalten dazu begründeten Anlass gegeben,
 endet.
+
+## § 2e
+<!-- {"label":"§ 2e","id":"NOR40177163","since":"2015-12-29","amended_by":"BGBl. I Nr. 152/2015"} -->
+
+**Konventionalstrafen**
+§ 2e. Konventionalstrafen unterliegen dem richterlichen Mäßigungsrecht.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40118123","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
@@ -549,7 +556,7 @@ begründet ist.
 § 18a. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen noch nicht geschlechtsneutral formuliert sind, gilt die gewählte Form für beide Geschlechter.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40173969","since":"2015-08-14","amended_by":"BGBl. I Nr. 113/2015"} -->
+<!-- {"label":"§ 19","id":"NOR40177162","since":"2015-12-29","amended_by":"BGBl. I Nr. 152/2015"} -->
 
 **Inkrafttreten und Vollziehung**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum 1) in Kraft.
@@ -585,6 +592,11 @@ begründet ist.
 - 29. § 7e Abs. 6, § 7i Abs. 6 bis 8, § 7k Abs. 5, § 7l Abs. 1 erster Satz, § 7l Abs. 2 und Abs. 3 sowie Abs. 4 dritter und vierter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 treten mit 1. Jänner 2014 in Kraft.
 - 30. Die §§ 1 Abs. 4, 11 Abs. 3, 14c und 14d samt Überschriften sowie § 15 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013 treten mit 1. Jänner 2014 in Kraft.
 - 31. Die §§ 7a, 7b und 7d bis 7o samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2014 treten mit 1. Jänner 2015 in Kraft. In Verwaltungs(straf)verfahren nach den §§ 7b Abs. 8, 7i und 7k sind auf Sachverhalte, die sich vor dem 1. Jänner 2015 ereignet haben, die vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 94/2014 geltenden Bestimmungen weiterhin anzuwenden. § 7i Abs. 8 und § 7k Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2014 sind auf Verwaltungsstrafverfahren anzuwenden, deren zugrunde liegendes Anbringen nach dem 31. Dezember 2014 bei der Behörde einlangt.
+- 32. § 2 Abs. 2 Z 9, Abs. 5 und 6, § 2c, § 2d Abs. 3 Z 2 und 3 und § 2e samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2015 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft und gelten für nach dem Inkrafttreten neu auszustellende Dienstzettel oder neu abgeschlossene Vereinbarungen über eine Konkurrenzklausel oder über den Ausbildungskostenrückersatz;
+- 33. § 2f samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2015 tritt mit 1. Jänner 2016 in Kraft;
+- 34. § 2g samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2015 tritt mit 1. Jänner 2016 in Kraft und gilt für nach dem Inkrafttreten neu abgeschlossene Pauschalentgeltvereinbarungen;
+- 35. § 15b in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2015 tritt mit 1. Jänner 2016 in Kraft;
+- 36. §§ 2 Abs. 2 Z 9 und 2g sind im Regelungsbereich des § 14 Bundesforste-Dienstordnung, BGBl. Nr. 298/1986, nicht anzuwenden.
 - 32. § 7n Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2015 gilt für nach dem Inkrafttreten dieses Bundesgesetzes gestellte Auskunftsverlangen öffentlicher Auftraggeber/innen. § 7m Abs. 2 und Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2015 gilt für nach dem Inkrafttreten dieses Bundesgesetzes beantragte Sicherheitsleistungen.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 1 letzter Satz, § 7b Abs. 3 und 6 sowie des § 7f der/die Bundesminister/in für Finanzen;
