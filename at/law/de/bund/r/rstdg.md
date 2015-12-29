@@ -1915,7 +1915,7 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 § 166c. Im Zeitpunkt des In-Kraft-Tretens dieser Bestimmung aufrechte Sonderurlaube, welche nach § 74 für eine drei Monate übersteigende Dauer gewährt wurden, enden spätestens mit Ablauf des 31. August 2002. Danach wirksam werdende, nach § 74 für eine drei Monate übersteigende Dauer gewährte Sonderurlaube enden jedenfalls mit Ablauf der Dauer von drei Monaten.
 
 ## § 166d
-<!-- {"label":"§ 166d","id":"NOR40168555","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
+<!-- {"label":"§ 166d","id":"NOR40179158","since":"2015-12-29","amended_by":"BGBl. I Nr. 164/2015"} -->
 
 **Übergangsbestimmungen zur Novelle BGBl. I Nr. 86/2001**
 **Versetzung in den Ruhestand von vor 1954 geborenen Richterinnen und Richtern mit langer beitragsgedeckter Gesamtdienstzeit**
@@ -1923,6 +1923,7 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 (2) Zur beitragsgedeckten Gesamtdienstzeit im Sinne des Abs. 1 zählen
 - 1. die ruhegenussfähige Bundesdienstzeit, wobei Teilbeschäftigungszeiten immer voll zu zählen sind,
 - 2. bedingt oder unbedingt angerechnete Ruhegenussvordienstzeiten, für die ein Überweisungsbetrag nach § 308 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, nach § 172 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, oder nach § 164 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr. 559/1978, in Höhe von 7% der Berechnungsgrundlage nach § 308 Abs. 6 ASVG, § 172 Abs. 6 GSVG oder § 164 Abs. 6 BSVG zu leisten war oder ist oder für die die Richterin oder der Richter einen besonderen Pensionsbeitrag geleistet oder noch zu leisten hat,
+- 2a. bei Richterinnen und Richtern, auf die § 1 Abs. 14 Pensionsgesetz 1965 anzuwenden ist: Zeiten, für die ein Überweisungsbetrag nach § 308 ASVG, nach § 172 GSVG oder nach § 164 BSVG in Höhe von 7% der Berechnungsgrundlage nach § 308 Abs. 6 ASVG, § 172 Abs. 6 GSVG oder § 164 Abs. 6 BSVG zu leisten war oder ist, oder für die die Richterin oder der Richter einen besonderen Pensionsbeitrag geleistet oder noch zu leisten hat,
 - 3. Zeiten des Präsenz- oder Zivildienstes bis zum Höchstausmaß von 30 Monaten,
 - 4. Zeiten der Kindererziehung im Sinne der §§ 8 Abs. 1 Z 2 lit. g bzw. 227a ASVG, soweit sich diese Zeiten nicht mit Zeiten nach Z 1 bis 3 sowie 5 und 6 decken, bis zum Höchstausmaß von 60 Monaten; dieses Höchstausmaß verkürzt sich um beitragsfrei zur ruhegenussfähigen Bundesdienstzeit zählende Zeiten einer Karenz nach dem MSchG oder dem VKG oder entsprechenden Bestimmungen,
 - 5. Zeiten mit Anspruch auf Wochengeld (§ 227 Abs. 1 Z 3 ASVG),
@@ -2013,13 +2014,14 @@ Das in der Tabelle angeführte Mindestalter ist das gesetzliche Pensionsalter de
 § 166g. § 75a Abs. 2 Z 2 lit. e gilt nur für am 1. Jänner 2005 noch nicht beendete und nach dem 31. Dezember 2004 neu angetretene Karenzurlaube.
 
 ## § 166h
-<!-- {"label":"§ 166h","id":"NOR40168556","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
+<!-- {"label":"§ 166h","id":"NOR40179159","since":"2015-12-29","amended_by":"BGBl. I Nr. 164/2015"} -->
 
 **Versetzung in den Ruhestand von nach 1953 geborenen Richterinnen und Richtern mit langer beitragsgedeckter Gesamtdienstzeit**
 § 166h. (1) § 87 ist – auch nach seinem Außerkrafttreten – auf nach dem 31. Dezember 1953 geborene Richterinnen und Richter weiterhin mit der Maßgabe anzuwenden, dass eine Versetzung in den Ruhestand durch Erklärung frühestens mit Ablauf des Monats erfolgen kann, in dem die Richterin oder der Richter ihr oder sein 62. Lebensjahr vollendet, wenn sie oder er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine beitragsgedeckte Gesamtdienstzeit von 42 Jahren aufweist.
 (2) Zur beitragsgedeckten Gesamtdienstzeit im Sinne des Abs. 1 zählen
 - 1. die ruhegenussfähige Bundesdienstzeit, wobei Teilbeschäftigungszeiten immer voll zu zählen sind,
 - 2. bedingt oder unbedingt als Ruhegenussvordienstzeiten angerechnete Zeiten einer Erwerbstätigkeit, für die ein Überweisungsbetrag nach § 308 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, nach § 172 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, oder nach § 164 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr. 559/1978, in Höhe von 7% der Berechnungsgrundlage nach § 308 Abs. 6 ASVG, § 172 Abs. 6 GSVG oder § 164 Abs. 6 BSVG zu leisten war oder ist oder für die die Richterin oder der Richter einen besonderen Pensionsbeitrag geleistet oder noch zu leisten hat,
+- 2a. bei Richterinnen und Richtern, auf die § 1 Abs. 14 Pensionsgesetz 1965 anzuwenden ist: Zeiten einer Erwerbstätigkeit, für die ein Überweisungsbetrag nach § 308 ASVG, nach § 172 GSVG oder nach § 164 BSVG in Höhe von 7% der Berechnungsgrundlage nach § 308 Abs. 6 ASVG, § 172 Abs. 6 GSVG oder § 164 Abs. 6 BSVG zu leisten war oder ist, oder für die die Richterin oder der Richter einen besonderen Pensionsbeitrag geleistet oder noch zu leisten hat,
 - 3. Zeiten des Präsenz- oder Zivildienstes bis zum Höchstausmaß von 30 Monaten,
 - 4. Zeiten der Kindererziehung im Sinne der §§ 8 Abs. 1 Z 2 lit. g bzw. 227a ASVG, soweit sich diese Zeiten nicht mit Zeiten nach Z 1 bis 3 und 5 decken, bis zum Höchstausmaß von 60 Monaten; dieses Höchstausmaß verkürzt sich um beitragsfrei zur ruhegenussfähigen Bundesdienstzeit zählende Zeiten einer Karenz nach dem MSchG oder dem VKG oder entsprechenden Bestimmungen,
 - 5. Zeiten mit Anspruch auf Wochengeld (§ 227 Abs. 1 Z 3 ASVG) sowie
@@ -2696,7 +2698,7 @@ Es beträgt:
 § 211b. Bei Bediensteten, bei denen das Besoldungsdienstalter nach § 12 GehG festgesetzt wird, sind Zeiten der Gerichtspraxis als Zeiten nach § 12 Abs. 3 GehG anrechenbar, soweit sie die Dauer nach § 5 Abs. 2 des Rechtspraktikantengesetzes (RPG), BGBl. Nr. 644/1987, überschreiten.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40171967","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 212","id":"NOR40179175","since":"2015-12-29","amended_by":"BGBl. I Nr. 164/2015"} -->
 
 **7. Teil**
 **Inkrafttreten und Vollziehung**
@@ -2856,6 +2858,14 @@ anzuwenden und
 - 1. § 66 Abs. 1, 10 und 12, § 190 Abs. 1 und 5, § 211a, § 211b samt Überschrift und § 212 Abs. 63 sowie der Entfall des § 66 Abs. 11, § 69 Abs. 2 Z 2 und § 190 Abs. 6 mit 12. Februar 2015,
 - 2. § 40, § 43, § 63a Abs. 1, § 101 Abs. 2, § 205 Abs. 1, § 206 und die Anlagen 1 und 2 mit 1. Juli 2015,
 - 3. § 64b Abs. 2 Z 2, § 68a, § 75d Abs. 1, § 75f samt Überschrift und § 194 mit dem der Kundmachung folgenden Tag.
+(65) Es treten in Kraft:
+- 1. § 211a in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2015 mit 12. Februar 2015,
+- 2. § 66 Abs. 12 in der Fassung des Art. 4 Z 1a lit. a des Bundesgesetzes BGBl. I Nr. 164/2015, § 170 Abs. 1 in der Fassung des Art. 4 Z 4 lit. a des Bundesgesetzes BGBl. I Nr. 164/2015, § 190 Abs. 7 in der Fassung des Art. 4 Z 5 lit. a des Bundesgesetzes BGBl. I Nr. 164/2015 und § 200 Abs. 1 in der Fassung des Art. 4 Z 7 lit. a des Bundesgesetzes BGBl. I Nr.164/2015 mit 12. Februar 2015,
+- 3. der Entfall des § 191 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2015 mit 1. März 2015,
+- 4. die Anlagen 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2015 mit 1. Juli 2015,
+- 5. § 66 Abs. 1, § 67, § 68, § 168 Abs. 2, § 169a, § 190 Abs. 1, § 192, § 197 Abs. 2, § 198 und § 210 sowie der Entfall des § 168a samt Überschrift jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2015 mit 1. Jänner 2016,
+- 6. § 66 Abs. 12 in der Fassung des Art. 4 Z 1a lit. b des Bundesgesetzes BGBl. I Nr. 164/2015, § 170 Abs. 1 in der Fassung des Art. 4 Z 4 lit. b des Bundesgesetzes BGBl. I Nr. 164/2015, § 190 Abs. 7 in der Fassung des Art. 4 Z 5 lit. b des Bundesgesetzes BGBl. I Nr. 164/2015 und § 200 Abs. 1 in der Fassung des Art. 4 Z 7 lit. b des Bundesgesetzes BGBl. I Nr. 164/2015 mit 1. Jänner 2016,
+- 7. § 166d Abs. 2 Z 2a und § 166h Abs. 2 Z 2a jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2015 mit dem der Kundmachung folgenden Tag.
 
 ## § 212a
 <!-- {"label":"§ 212a","id":"NOR40168568","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
