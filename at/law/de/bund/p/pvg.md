@@ -200,17 +200,14 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
 (3) Die Einsichtnahme in einen Personalakt und in automationsunterstützt aufgezeichnete Dienstnehmerdaten, die über die im Personalverzeichnis enthaltenen Daten hinausgehen, ist nur mit Zustimmung des betroffenen Bediensteten zulässig.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40164080","since":"2014-09-01","amended_by":"BGBl. I Nr. 58/2014"} -->
+<!-- {"label":"§ 11","id":"NOR40179116","since":"2015-12-29","amended_by":"BGBl. I Nr. 164/2015"} -->
 
 **Fachausschüsse**
 § 11. (1) Am Sitz folgender Dienststellen sind Fachausschüsse einzurichten:
 - 1. bei den Landespolizeidirektionen für die der Landespolizeidirektion oder deren nachgeordneten Dienststellen angehörenden Bediensteten im Sinne des § 13 Abs. 1 Z 1 lit. a (Fachausschuss für die Bediensteten des öffentlichen Sicherheitswesens bei der Landespolizeidirektion),
 - 2. bei der Landespolizeidirektion Wien ein weiterer, und zwar für die der Landespolizeidirektion Wien angehörenden Bediensteten der Sicherheitsverwaltung gemäß § 13 Abs. 1 Z 1 lit. b (Fachausschuss für die Bediensteten der Sicherheitsverwaltung bei der Landespolizeidirektion),
 - 3. beim Bundesamt für Fremdenwesen und Asyl für die Bediensteten des Bundesamts für Fremdenwesen und Asyl sowie der diesem nachgeordneten Dienststellen (Fachausschuss für die Bediensteten des Bundesamts für Fremdenwesen und Asyl),
-- 4. im Bereich des Bundesministeriums für Justiz
-  - a) bei den Oberlandesgerichten je einer für die Beamtinnen oder Beamten des Allgemeinen Verwaltungsdienstes und die Vertragsbediensteten der Gerichte und Staatsanwaltschaften,
-  - b) bei der Vollzugsdirektion einer für die Bediensteten des Exekutivdienstes des Planstellenbereiches Justizanstalten,
-  - c) hinsichtlich der im § 13 Abs. 1 Z 2 lit. d genannten Bediensteten hat, sofern nicht gemäß § 4 für den gesamten Zuständigkeitsbereich der nachgeordneten Dienstbehörde ein einziger gemeinsamer Dienststellenausschuss bei dieser nachgeordneten Dienstbehörde gebildet wird, der nach § 13 Abs. 1 Z 2 lit. d eingerichtete Zentralausschuss auch die Aufgaben eines Fachausschusses wahrzunehmen,
+- 4. bei jedem Oberlandesgericht einer für die Beamtinnen und Beamten des Allgemeinen Verwaltungsdienstes und die Vertragsbediensteten der Gerichte und Staatsanwaltschaften,
 - 5. bei den Landesschulräten je drei, und zwar je einer für
   - a) die beim Landesschulrat und den nachgeordneten Dienststellen verwendeten Bundesbediensteten, ausgenommen die an Schulen und Schülerheimen verwendeten Bundeslehrerinnen oder Bundeslehrer und,Bundeserzieherinnen oder Bundeserzieher
   - b) die Bundeslehrerinnen oder Bundeslehrer an den dem Landesschulrat unterstehenden allgemeinbildenden Schulen und die Bundeserzieherinnen oder Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schülerinnen oder Schüler dieser Schulen bestimmt sind,
@@ -247,7 +244,7 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
 (2) Im Falle des Abs. 1 lit. a und e ist § 10 anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40164081","since":"2014-09-01","amended_by":"BGBl. I Nr. 58/2014"} -->
+<!-- {"label":"§ 13","id":"NOR40179117","since":"2015-12-29","amended_by":"BGBl. I Nr. 164/2015"} -->
 
 **Zentralausschüsse**
 § 13. (1) Am Sitz der Zentralstellen sind folgende Zentralausschüsse einzurichten:
@@ -256,7 +253,7 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
   - b) die sonstigen Bediensteten bei der Zentralleitung des Bundesministeriums für Inneres, soweit diese nicht unter lit. a fallen, die Bediensteten der dem Geschäftsbereich B zugeordneten Büros, der sicherheits- und verwaltungspolizeilichen Abteilungen, der Polizeikommissariate der Landespolizeidirektionen, der Personalabteilung und der nicht der Besoldungsgruppen Exekutivdienst oder Wachebeamte angehörenden oder nicht in vertraglicher Verwendung als Exekutivbedienstete stehenden Bediensteten der Logistikabteilung der Landespolizeidirektion Wien, sowie die Bediensteten des Bundesamts für Fremdenwesen und Asyl (Zentralausschuss für die Bediensteten der Sicherheitsverwaltung),
 - 2. beim Bundesministerium für Justiz vier, und zwar je einer für
   - a) die Staatsanwältinnen oder Staatsanwälte,
-  - b) die Beamtinnen oder Beamten des Allgemeinen Verwaltungsdienstes und die Vertragsbediensteten der Planstellenbereiche Justizbehörden in den Ländern und Zentralleitung,
+  - b) die Beamtinnen oder Beamten des Allgemeinen Verwaltungsdienstes und des Exekutivdienstes sowie die Vertragsbediensteten der Planstellenbereiche Justizbehörden in den Ländern und Zentralleitung,
   - c) die Bediensteten des Exekutivdienstes der Justizanstalten,
   - d) die nicht dem Exekutivdienst zugeordneten Bediensteten des Planstellenbereiches Justizanstalten und die Beamtinnen oder Beamten der Bewährungshilfe,
 - 3. beim Bundesministerium für Bildung und Frauen vier, und zwar je einer für
@@ -816,7 +813,7 @@ ist.
 (2) Mit der Vollziehung des Abschnittes V ist, soweit sie nicht den Ländern obliegt, die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Kultur, sofern aber Landeslehrerinnen oder Landeslehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen betroffen sind, die Bundesministerin oder der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40172053","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 45","id":"NOR40179118","since":"2015-12-29","amended_by":"BGBl. I Nr. 164/2015"} -->
 
 **Inkrafttreten**
 § 45. (1) § 1 Abs. 2 und § 11 Abs. 1 Z 15 und 16 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
@@ -879,6 +876,7 @@ Der nach § 11 Abs. 1 Z 4 lit. b in der bisherigen Fassung eingerichtete Fachaus
 - 2. § 13 Abs. 1 Z 1 lit. a und die §§ 41b, 42j, 42k samt Überschriften mit 1. Jänner 2014.
 (37) § 11 Abs. 1 Z 8, § 13 Abs. 1 Z 3, 4 und 6, § 13 Abs. 2, § 15 Abs. 5 Z 1, § 15 Abs. 5a, § 20 Abs. 2, § 22 Abs. 9, § 43 und der Entfall des § 42c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2014 sowie der Entfall des § 13 Abs. 1 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 210/2013 treten mit 1. September 2014 in Kraft.
 (38) § 21 Abs. 3 lit. d, § 41 Abs. 6 Z 4, § 41b Abs. 2 und 4, § 41c Abs. 5 und 6 und § 41h samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(39) § 11 Abs. 1 Z 4 und § 13 Abs. 1 Z 2 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2015 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40053727","since":"2004-07-15","amended_by":"BGBl. I Nr. 76/2004"} -->
