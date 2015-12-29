@@ -797,7 +797,7 @@ verbunden sind, haben Lehrer abweichend von den Bestimmungen dieses Bundesgesetz
 § 76. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40172141","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 77","id":"NOR40179115","since":"2015-12-29","amended_by":"BGBl. I Nr. 164/2015"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 77. (1) § 21 Abs. 1 und § 25c Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 256/1993 treten mit 1. Juli 1993 in Kraft.
@@ -874,6 +874,7 @@ Mit Ablauf des 31. Juli 1999 tritt § 62 samt Überschrift in der bis zu diesem 
 - 3. § 7 Abs. 3 in der Fassung des Art. 9 Z 1a mit 1. Jänner 2016 sowie
 - 4. § 75a Abs. 3 und 4 mit dem der Kundmachung folgenden Tag.
 (37) § 7a und die Anlage zu § 7a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015, treten mit 14. Dezember 2014 in Kraft und mit 31. Dezember 2015 außer Kraft.
+(38) Art. 9 Z 1a der Dienstrechts-Novelle 2015, BGBl. I Nr. 65/2015, tritt mit dem auf die Kundmachung des Bundesgesetzes BGBl. I Nr. 164/2015 folgenden Tag außer Kraft. § 5 Abs. 3, § 7 Abs. 3, § 7a, § 72a und § 75a Abs. 3 sowie der Entfall des § 75a Abs. 4 in der Fassung des BGBl. I Nr. 164/2015 treten mit 1. Jänner 2016 in Kraft.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12107159","since":"1993-04-21","amended_by":"BGBl. Nr. 256/1993"} -->
