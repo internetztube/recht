@@ -351,9 +351,9 @@ Ein Rechtsanspruch auf Gewährung einer Förderung besteht nicht.
 (4) Die Förderung erstreckt sich nicht auf allfällige Tätigkeiten der in Abs. 1 bezeichneten Stellen, die diese gegenüber Personen nach Ablauf des ersten auf den Tag der letzten Entlassung folgenden Jahres entfalten.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40168026","since":"2015-01-14","amended_by":"BGBl. I Nr. 13/2015"} -->
+<!-- {"label":"§ 30","id":"NOR40177272","since":"2015-12-29","amended_by":"BGBl. I Nr. 154/2015"} -->
 
-**Achter Abschnitt**
+**NEUNTER ABSCHNITT**
 **Schlußbestimmungen**
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 30. (1) Dieses Bundesgesetz tritt mit 1. Juli 1969 in Kraft.
@@ -365,6 +365,7 @@ Ein Rechtsanspruch auf Gewährung einer Förderung besteht nicht.
 (7) Die §§ 12 Abs. 4 und 17 Abs. 3 in der Fassung des Bundesgesetzes, BGBl. I Nr. 2/2013, treten mit 1. Jänner 2013 in Kraft. § 12 Abs. 5 und 6 treten mit Ablauf des 31. Dezember 2012 außer Kraft.
 (Anm.: Abs. 8 wurde nicht vergeben)
 (9) §§ 26 Abs. 1 Z 3 und 26a in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2015 treten mit 1. Juli 2015 in Kraft.
+(10) § 29e in der Fassung des Bundesgesetzes BGBl. I Nr. 154/2015 tritt mit 1. Jänner 2016 in Kraft.
 
 ## § 30a
 <!-- {"label":"§ 30a","id":"NOR40059111","since":"2004-12-31","amended_by":"BGBl. I Nr. 164/2004"} -->
