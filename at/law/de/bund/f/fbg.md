@@ -374,7 +374,7 @@ bei eingetragenen Personengesellschaften außerdem:
 § 42. Die §§ 39 bis 41 finden auf Erwerbs- und Wirtschaftsgenossenschaften mit der Maßgabe Anwendung, daß bei Genossenschaften, die einem Revisionsverband angeschlossen sind, im Fall des § 40 Abs. 1 und 2 der Revisionsverband an die Stelle der gesetzlichen Interessenvertretung tritt.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40173973","since":"2015-08-14","amended_by":"BGBl. I Nr. 113/2015"} -->
+<!-- {"label":"§ 43","id":"NOR40177118","since":"2015-12-29","amended_by":"BGBl. I Nr. 156/2015"} -->
 
 **In-Kraft-Treten**
 § 43. (1) §§ 5a, 6 Z 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2006 treten am 18. August 2006 in Kraft.“
@@ -388,6 +388,7 @@ bei eingetragenen Personengesellschaften außerdem:
 (9) § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014 tritt mit 1. März 2014 in Kraft.
 (10) § 7 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
 (11) § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2015 tritt mit 1. Jänner 2016 in Kraft.
+(11) Die §§ 25 und 34 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2015 treten mit 1. Jänner 2016 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40168754","since":"2015-02-21"} -->

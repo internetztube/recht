@@ -13,7 +13,7 @@ language_status: "official"
 # Gerichtliches Einbringungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40167957","since":"2015-07-01","amended_by":"BGBl. I Nr. 19/2015"} -->
+<!-- {"label":"§ 1","id":"NOR40177057","since":"2015-12-29","amended_by":"BGBl. I Nr. 156/2015"} -->
 
 **1. Abschnitt**
 **Anwendungsbereich, Allgemeines**
@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Von Amts wegen sind folgende Beträge einzubringen:
 - 1. Gerichts- und Justizverwaltungsgebühren;
 - 2. Geldstrafen und Geldbußen aller Art mit Ausnahme jener nach Z 3, Zwangsgelder, Zwangs- und Beugestrafen, die von ordentlichen Gerichten (ausgenommen in Disziplinarangelegenheiten der Rechtsanwälte und Rechtsanwaltsanwärter) verhängt worden sind oder deren Einbringung nach besonderen Vorschriften den ordentlichen Gerichten obliegt, von ordentlichen Gerichten und Justizbehörden verhängte Ordnungs- und Mutwillensstrafen sowie die Kosten des elektronisch überwachten Hausarrests (§ 156b Abs. 3 StVG);
-- 3. von ordentlichen Gerichten in Strafsachen verhängte Geldstrafen aller Art sowie für verfallen erklärte Geldbeträge;
+- 3. von ordentlichen Gerichten in Strafsachen verhängte Geldstrafen aller Art, konfiszierte Ersatzwerte sowie für verfallen erklärte Geldbeträge;
 - 4. Kosten des Strafverfahrens und des Disziplinarverfahrens (ausgenommen in Disziplinarangelegenheiten der Rechtsanwälte und Rechtsanwaltsanwärter), die nicht bereits durch Einhebung gemäß § 32 Abs. 3 StVG hereingebrachten Beiträge zu den Kosten des Strafvollzugs und der Unterbringung nach § 21 Abs. 1 oder 2, § 22 oder § 23 StGB, sofern sie nicht für uneinbringlich erklärt worden sind, sowie die Kosten der Vollstreckung einer Haftstrafe, die von einem ordentlichen Gericht als Ordnungs-, Zwangs- oder Sicherungsmittel oder nach der Verordnung betreffend die Behandlung der Winkelschreiber, RGBl. Nr. 114/1857, verhängt worden ist;
 - 5. in bürgerlichen Rechtssachen alle Kosten, die aus Amtsgeldern berichtigt oder sonst vom Bund vorläufig getragen wurden, sofern sie von einer Partei zu ersetzen sind. Solche Kosten sind insbesondere
   - a) die Kosten von Amtshandlungen außerhalb des Gerichtes,
@@ -73,12 +73,12 @@ Das Zurückbehaltungsrecht steht dem Bund schon vor dem Entstehen der Zahlungspf
 (4) Nach fruchtlosem Ablauf der im Zahlungsauftrag bestimmten Leistungsfrist (§ 6a) verwandelt sich das Zurückbehaltungsrecht in ein gesetzliches Pfandrecht im Range des Zurückbehaltungsrechts.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40167963","since":"2015-01-14","amended_by":"BGBl. I Nr. 19/2015"} -->
+<!-- {"label":"§ 6","id":"NOR40177058","since":"2015-12-29","amended_by":"BGBl. I Nr. 156/2015"} -->
 
 **2. Abschnitt**
 **Vorschreibungsverfahren, Stundung und Nachlass**
 **Zuständigkeit**
-§ 6. (1) Zuständige Behörde für die Vorschreibung der nach § 1 einzubringenden Beträge aus Verfahren, die im Zeitpunkt der Vorschreibung der Beträge in erster Instanz anhängig sind oder zuletzt in erster Instanz anhängig waren (Grundverfahren), sowie für die Entscheidung über sonstige mit deren Einbringung zusammenhängende Anträge, einschließlich Rückzahlungsanträge (§ 30 GGG) und Einwendungen nach § 35 EO, ist
+§ 6. (1) Zuständige Behörde für die Vorschreibung der nach § 1 einzubringenden Beträge aus Verfahren, die im Zeitpunkt der Vorschreibung der Beträge in erster Instanz anhängig sind oder zuletzt in erster Instanz anhängig waren (Grundverfahren), sowie für die Entscheidung über sonstige mit deren Einbringung zusammenhängende Anträge, einschließlich Rückzahlungsanträge und Einwendungen nach § 35 EO, ist
 - 1. der Präsident des Gerichtshofs erster Instanz für Beträge aus Grundverfahren bei seinem Gericht oder den ihm unterstellten Bezirksgerichten;
 - 2. der Präsident des Gerichtshofs erster Instanz, in Wien und Graz jedoch nur der Präsident des Landesgerichts für Strafsachen, auch für Beträge aus Grundverfahren bei den Staatsanwaltschaften oder Justizanstalten im Sprengel seines Gerichts;
 - 3. der Präsident des Oberlandesgerichts für Beträge aus Grundverfahren sowie aus Rechtsmittelverfahren gegen Entscheidungen von Verwaltungsbehörden bei seinem Oberlandesgericht oder bei der Oberstaatsanwaltschaft seines Sprengels;
@@ -211,7 +211,7 @@ Insbesondere verlieren ihre Wirksamkeit:
   - h) vom 28. März 1935, Deutsche Justiz S. 480, in der Fassung der Allgemeinen Verfügungen vom 7. Februar 1942, Deutsche Justiz S. 117, vom 24. Juli 1944, Deutsche Justiz S. 219, und vom 8. September 1944, Deutsche Justiz S. 238, sowie die Allgemeinen Verfügungen vom 25. Oktober 1941, Deutsche Justiz S. 1022, vom 7. April 1943, Deutsche Justiz S. 231, und vom 6. August 1943, Deutsche Justiz S. 405, über den Erlaß von Gerichtskosten und anderen Justizverwaltungsabgaben.
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR40167977","since":"2015-01-14","amended_by":"BGBl. I Nr. 19/2015"} -->
+<!-- {"label":"§ 19a","id":"NOR40177060","since":"2015-12-29","amended_by":"BGBl. I Nr. 156/2015"} -->
 
 § 19a. (1) § 6 Abs. 1 und § 14 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Mai 1996 in Kraft.
 (2) § 1 Z 2 bis 4, § 2 Abs. 2, § 6 Abs. 1, § 6a, § 7 Abs. 2 und 7, § 9 Abs. 1 bis 4, § 11 Abs. 3 und 4, § 13 Abs. 1a, § 14a und § 18 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2001 treten mit 1. Jänner 2002 in Kraft. § 9 Abs. 1 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2001 ist anzuwenden, wenn der Stundungs- oder Nachlassantrag nach dem 31. Dezember 2001 eingebracht wird.
@@ -231,6 +231,7 @@ Insbesondere verlieren ihre Wirksamkeit:
 Jeder Bescheid, der nach Ablauf des 30. September 2013 genehmigt wird, hat einen Hinweis auf diese Rechtsfolgen zu enthalten.
 (13) Ist der Bescheid einer Einbringungsbehörde, die mit Ende des 31. Dezember 2013 zur Erlassung dieses Bescheides zuständig war, die mit 1. Jänner 2014 jedoch nicht mehr dafür zuständig ist, vor Ablauf des 31. Dezember 2013 ergangen (Genehmigungsdatum), und wurde dieser Bescheid der Partei nicht bis zum Ablauf des 30. Juni 2014 gültig zugestellt, so tritt der Bescheid in Ansehung dieser Partei von Gesetzes wegen außer Kraft. Die Zuständigkeit zur Weiterführung der bei den Einbringungsbehörden nach diesem Bundesgesetz in der Fassung vor dem Bundesgesetz BGBl. I Nr. 190/2013 mit Ablauf des 31. Dezember 2013 anhängigen oder wieder anhängig gewordenen Rechtsmittelverfahren geht nach Maßgabe des Art. 151 Abs. 51 Z 8 B-VG in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2012 auf das Bundesverwaltungsgericht über; in Verfahren, die bis zum Ablauf des 31. Dezember 2013 vom Kostenbeamten geführt wurden, entscheidet nach Ablauf des 31. Dezember 2013 die nach § 6 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 190/2013 zuständige Behörde; diese Behörde entscheidet auch in allen noch oder wieder in erster Instanz anhängigen Verfahren und über die Wiederaufnahme von und die Wiedereinsetzung in den vorigen Stand in solchen Verfahren.
 (14) § 1, § 2 Abs. 1, § 4, § 5, § 6a Abs. 3, § 6b Abs. 3, § 6c, § 8 Abs. 1 und 4, § 9 Abs. 2 und 5, § 10, § 11 Abs. 1, § 12, § 13 in der Fassung der Gerichtsgebühren-Novelle 2014, BGBl. I Nr. 19/2015 treten mit 1. Juli 2015 in Kraft. § 11 Abs. 3 und 4, § 11a, § 14a und § 18 treten mit Ablauf des 30. Juni 2015 außer Kraft. § 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 19/2015 ist auf Ansprüche anzuwenden, die nach dem 30. Juni 2015 entstanden sind; auf Ansprüche, die vor diesem Zeitpunkt entstanden sind, ist § 8 in der bis dahin geltenden Fassung weiterhin anzuwenden.
+(15) § 7 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2015 tritt mit 1. Jänner 2016 in Kraft und ist auf Vorschreibungsverfahren anzuwenden, in denen die Vorstellung nach dem 31. Dezember 2015 erhoben wird. § 6 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2015 tritt mit 1. Jänner 2017 in Kraft und ist auf Vorschreibungsverfahren für Beträge aus Grund- oder Rechtsmittelverfahren anzuwenden, die nach dem 31. Dezember 2016 beim Obersten Gerichtshof anhängig gemacht werden. Für Vorschreibungsverfahren für Beträge aus Grund- oder Rechtsmittelverfahren, die vor dem 1. Jänner 2017 beim Obersten Gerichtshof anhängig gemacht wurden, bleibt der Präsident des Oberlandesgerichts Wien zuständige Behörde.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12027001","since":"1962-11-01"} -->
