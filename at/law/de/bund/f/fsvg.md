@@ -347,6 +347,12 @@ Die §§ 119 und 119a Abs. 2 GSVG (§ 233 Abs. 2 ASVG, § 110a Abs. 2 BSVG) sind
 (9) Abweichend von § 20c gebührt die Leistung des Pensionsfonds nicht schon ab 1. Februar 2014 als Besondere Pensionsleistung nach diesem Bundesgesetz, wenn die Voraussetzungen für die Erlassung des im § 20c Z 1 genannten Feststellungsbescheides erst nach diesem Zeitpunkt erfüllt und der Bescheid aus diesem Grund erst zu einem späteren Zeitpunkt erlassen wird; die Besondere Pensionsleistung gebührt in diesen Fällen ab dem der Bescheiderlassung folgenden Monatsersten.
 (10) Beitragsrückstände, die in einem Feststellungsbescheid nach § 36 Abs. 2 des Statuts der Wohlfahrtseinrichtungen festgestellt werden, können nach § 71 GSVG von der Sozialversicherungsanstalt der gewerblichen Wirtschaft gegen die zu erbringenden Geldleistungen aufgerechnet werden.
 
+## § 34
+<!-- {"label":"§ 34","id":"NOR40178162","since":"2015-12-29","amended_by":"BGBl. I Nr. 162/2015"} -->
+
+**Schlussbestimmung zu Art. 5 des Bundesgesetzes BGBl. I Nr. 162/2015**
+§ 34. § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015 tritt mit 1. Jänner 2016 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161953","since":"1985-01-01","amended_by":"BGBl. Nr. 114/1986"} -->
 
