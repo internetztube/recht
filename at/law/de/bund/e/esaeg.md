@@ -64,14 +64,14 @@ Die FMA hat hiezu ein Gutachten der Oesterreichischen Nationalbank einzuholen.
 (3) Scheidet ein Mitgliedsinstitut freiwillig aus einem anerkannten institutsbezogenen Sicherungssystem aus, so ist § 8 Abs. 1 und § 39 anzuwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40174299","since":"2015-08-15"} -->
+<!-- {"label":"§ 4","id":"NOR40178080","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Widerruf der Anerkennung als Einlagensicherungs- und Anlegerentschädigungssystem**
 § 4. (1) Die FMA hat die Anerkennung eines institutsbezogenen Sicherungssystems als Einlagensicherungs- und Anlegerentschädigungssystem in den folgenden Fällen zu widerrufen:
 - 1. eine der Voraussetzungen gemäß § 3 Abs. 1 Z 1 bis 4 liegt nicht mehr vor,
 - 2. die Sicherungseinrichtung des anerkannten institutsbezogenen Sicherungssystems verletzt trotz Anwendung des § 5 Abs. 4 weiterhin Bestimmungen des 1. oder 2. Teils dieses Bundesgesetzes oder
 - 3. ein als Einlagensicherungs- und Anlegerentschädigungssystem anerkanntes institutsbezogenes Sicherungssystem stellt einen Antrag auf Widerruf der Anerkennung.
-Abweichend von Z 1 ist die FMA nicht verpflichtet, die Anerkennung eines institutsbezogenen Sicherungssystems alleine deshalb zu widerrufen, weil der Anteil der gedeckten Einlagen der Mitgliedsinstitute eines institutsbezogenen Sicherungssystems aufgrund von Änderungen in der Zusammensetzung des institutsbezogenen Sicherungssystems oder der Erstattung von gedeckten Einlagen nach diesem Bundesgesetz oder durch Anwendung des BaSAG unter den in § 3 Abs. 1 Z 4 festgelegten Wert fällt; in diesen Fällen hat die betroffene Sicherungseinrichtung der FMA unverzüglich alle Informationen zu erteilen, die die FMA für die Beurteilung der künftigen Leistungsfähigkeit des institutsbezogenen Sicherungssystems als Einlagensicherungs- und Anlegerentschädigungssystem benötigt. Die FMA hat hiezu ein Gutachten der Oesterreichischen Nationalbank einzuholen.
+Abweichend von Z 1 ist die FMA nicht verpflichtet, die Anerkennung eines institutsbezogenen Sicherungssystems alleine deshalb zu widerrufen, weil der Anteil der gedeckten Einlagen der Mitgliedsinstitute eines institutsbezogenen Sicherungssystems aufgrund von Änderungen in der Zusammensetzung des institutsbezogenen Sicherungssystems oder der Erstattung von gedeckten Einlagen nach diesem Bundesgesetz oder durch Anwendung des BaSAG oder der Verordnung (EU) Nr. 806/2014 unter den in § 3 Abs. 1 Z 4 festgelegten Wert fällt; in diesen Fällen hat die betroffene Sicherungseinrichtung der FMA unverzüglich alle Informationen zu erteilen, die die FMA für die Beurteilung der künftigen Leistungsfähigkeit des institutsbezogenen Sicherungssystems als Einlagensicherungs- und Anlegerentschädigungssystem benötigt. Die FMA hat hiezu ein Gutachten der Oesterreichischen Nationalbank einzuholen.
 (2) Wird die Anerkennung des institutsbezogenen Sicherungssystems als Einlagensicherungs- und Anlegerentschädigungssystem durch die FMA widerrufen, so hat das institutsbezogene Sicherungssystem seine Mitgliedsinstitute über den Widerruf der Anerkennung zu informieren und ihnen mitzuteilen, dass sie sich spätestens mit Rechtskraft des Widerrufs gemäß den §§ 8 und 45 Abs. 1 der einheitlichen Sicherungseinrichtung gemäß § 1 Abs. 1 Z 1 anzuschließen haben. Ebenso hat das institutsbezogene Sicherungssystem auch die einheitliche Sicherungseinrichtung über den Widerruf der Anerkennung zu informieren.
 (3) Die Sicherungseinrichtung des institutsbezogenen Sicherungssystems hat nach Rechtskraft des Widerrufs der Anerkennung des institutsbezogenen Sicherungssystems als Einlagensicherungs- und Anlegerentschädigungssystem seine verfügbaren Finanzmittel, einschließlich noch offener Forderungen gegen seine Mitgliedsinstitute, innerhalb von fünf Arbeitstagen an die einheitliche Sicherungseinrichtung zu übertragen.
 
@@ -107,7 +107,7 @@ Im Prüfungsprogramm sind jeweils die Prüfungsschwerpunkte bezogen auf die jewe
 (11) Die FMA hat bei der Vollziehung der Bestimmungen dieses Bundesgesetzes der europäischen Konvergenz der Aufsichtsinstrumente und Aufsichtsverfahren Rechnung zu tragen. Zu diesem Zweck hat sich die FMA an den Tätigkeiten der EBA zu beteiligen, mit dem Europäischen Ausschuss für Systemrisiken (ESRB) zusammenzuarbeiten, die Leitlinien und Empfehlungen und andere von der EBA beschlossenen Maßnahmen anzuwenden sowie den vom ESRB gemäß Art. 16 der Verordnung (EU) Nr. 1092/2010 über die Finanzaufsicht der Europäischen Union auf Makroebene und zur Errichtung eines Europäischen Ausschusses für Systemrisiken, ABl. Nr. L 331 vom 15.12.2010 S. 1, ausgesprochenen Warnungen und Empfehlungen nachzukommen. Die FMA kann von diesen Leitlinien und Empfehlungen abweichen, sofern dafür ein berechtigter Grund, insbesondere ein Widerspruch zu bundesgesetzlichen Vorschriften, vorliegt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40174301","since":"2015-08-15"} -->
+<!-- {"label":"§ 6","id":"NOR40178081","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Zusammenarbeit mit der Oesterreichischen Nationalbank und zwischen den Behörden**
 § 6. (1) Die FMA und die Oesterreichische Nationalbank arbeiten zur wirksamen Erfüllung ihrer jeweiligen Aufgaben nach Maßgabe dieses Bundesgesetzes eng zusammen.
@@ -120,10 +120,10 @@ Im Prüfungsprogramm sind jeweils die Prüfungsschwerpunkte bezogen auf die jewe
 - 2. die geprüfte Aufstellung der FMA bis zum 30. April des jeweils folgenden Geschäftsjahres zu übermitteln;
 - 3. die geschätzten direkten Kosten aus Vor-Ort-Prüfungen und aus der Einzelanalyse für das jeweils folgende Geschäftsjahr der FMA bis zum 30. September jeden Jahres mitzuteilen;
 - 4. den Bundesminister für Finanzen und die FMA einmal jährlich über die Anzahl der mit Aufgaben der Vor-Ort-Prüfungen und Einzelanalysen im Jahresdurchschnitt beschäftigten Bediensteten zu informieren; diese Information kann auch im Wege einer Veröffentlichung erfolgen.
-(7) Die FMA und die Abwicklungsbehörde haben zur wirksamen Erfüllung ihrer jeweiligen Aufgaben nach dem 2. Teil dieses Bundesgesetzes eng zusammenzuarbeiten. Zudem haben die FMA und die Abwicklungsbehörde mit den Behörden anderer Mitgliedstaaten im Sinne des Art. 3 Abs. 2 der Richtlinie 2014/49/EU, der Europäischen Zentralbank im Rahmen der Verordnung (EU) Nr. 1024/2013 und dem Ausschuss für die einheitliche Abwicklung im Rahmen der Verordnung (EU) Nr. 806/2014 zusammenzuarbeiten und alle zur Erfüllung unionsrechtlicher Aufgaben im Bereich Finanzaufsicht erforderlichen Informationen auszutauschen.
+(7) Die FMA und die Abwicklungsbehörde haben zur wirksamen Erfüllung ihrer jeweiligen Aufgaben nach dem 2. Teil dieses Bundesgesetzes eng zusammenzuarbeiten. Zudem haben die FMA und die Abwicklungsbehörde mit den Behörden anderer Mitgliedstaaten im Sinne des Art. 3 Abs. 2 der Richtlinie 2014/49/EU, der Europäischen Zentralbank im Rahmen der Verordnung (EU) Nr. 1024/2013 und dem Ausschuss (§ 2 Z 18a BaSAG) im Rahmen der Verordnung (EU) Nr. 806/2014 zusammenzuarbeiten und alle zur Erfüllung unionsrechtlicher Aufgaben im Bereich Finanzaufsicht erforderlichen Informationen auszutauschen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40174302","since":"2015-08-15"} -->
+<!-- {"label":"§ 7","id":"NOR40178082","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **2. Teil**
 **Einlagensicherung**
@@ -145,7 +145,7 @@ Im Prüfungsprogramm sind jeweils die Prüfungsschwerpunkte bezogen auf die jewe
 - 6. Einleger: der Inhaber oder, im Falle eines Gemeinschaftskontos, jeder Inhaber einer Einlage;
 - 7. Gemeinschaftskonto: ein Konto, das im Namen von zwei oder mehreren Personen eröffnet wurde oder an dem zwei oder mehrere Personen Rechte haben, die von einer oder mehreren dieser Personen ausgeübt werden können;
 - 8. nichtverfügbare Einlage: eine Einlage bei einem CRR-Kreditinstitut, bei dem ein Sicherungsfall gemäß § 9 eingetreten ist;
-- 9. CRR-Kreditinstitut: ein Kreditinstitut im Sinne des Art. 4 Abs. 1 Nr. 1 der Verordnung (EU) Nr. 575/2013 sowie ein Kreditinstitut gemäß § 3 Abs. 10 BWG;
+- 9. CRR-Kreditinstitut: ein Kreditinstitut gemäß Art. 4 Abs. 1 Nr. 1 der Verordnung (EU) Nr. 575/2013 sowie ein Kreditinstitut gemäß § 1 Abs. 1 BWG, welches Einlagen gemäß § 7 Abs. 1 Z 3 entgegennimmt;
 - 10. Zweigstelle: eine Betriebsstelle in einem Mitgliedstaat, die einen rechtlich unselbständigen Teil eines CRR-Kreditinstituts bildet und sämtliche Geschäfte oder einen Teil der Geschäfte, die mit der Tätigkeit eines CRR-Kreditinstituts verbunden sind, unmittelbar betreibt;
 - 11. Zielausstattung: die verfügbaren Finanzmittel, die eine Sicherungseinrichtung gemäß § 18 Abs. 1 aufbauen muss, berechnet auf Basis eines Prozentsatzes der gedeckten Einlagen ihrer Mitgliedsinstitute;
 - 12. verfügbare Finanzmittel: Bargeld, Einlagen und risikoarme Schuldtitel, die innerhalb des in § 13 Abs. 1 genannten Zeitraums liquidiert werden können, und Zahlungsverpflichtungen bis zu der in § 21 Abs. 3 festgesetzten Obergrenze;
@@ -417,8 +417,27 @@ haben abweichend von § 24 alle Sicherungseinrichtungen unverzüglich der Sicher
 - 3. die kreditgebende Sicherungseinrichtung hat die EBA über den vereinbarten Zinssatz und die Laufzeit des Kredites informiert und
 - 4. im Einlagensicherungsfonds der kreditgebenden Sicherungseinrichtung sind nach Kreditgewährung verfügbare Finanzmittel in einer Höhe von mindestens 0,8 vH der gedeckten Einlagen der Mitgliedsinstitute vorhanden.
 
+## § 30
+<!-- {"label":"§ 30","id":"NOR40178083","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
+
+**Stützungsmaßnahmen innerhalb eines institutsbezogenen Sicherungssystems**
+§ 30. (1) Die Sicherungseinrichtung eines als Einlagensicherungs- und Anlegerentschädigungssystem anerkannten institutsbezogenenen Sicherungssystem kann ihre verfügbaren Finanzmittel für Stützungsmaßnahmen verwenden, wenn dies den Ausfall eines Mitgliedsinstituts verhindert und folgende Voraussetzungen vorliegen:
+- 1. Die Abwicklungsbehörde hat keine Abwicklungsmaßnahmen getroffen;
+- 2. die Sicherungseinrichtung verfügt über organisatorische Vorkehrungen und Verfahren, die für die Auswahl und Durchführung von Stützungsmaßnahmen und die Überwachung und Steuerung der damit verbundenen Risiken für die Sicherungseinrichtung und für die Bedeckung von Ansprüchen im Sicherungsfall geeignet sind;
+- 3. die Kosten der Stützungsmaßnahmen sind geringer als die Kosten, die sich aus einem Sicherungsfall für die Sicherungseinrichtung ergeben würden;
+- 4. die Sicherungseinrichtung schreibt dem Mitgliedsinstitut strenge Auflagen vor, darunter zumindest eine strenge Risikoüberwachung und umfassende Prüfungsrechte für die Sicherungseinrichtung;
+- 5. das zu stützende Mitgliedsinstitut verpflichtet sich, den Zugang zu den gedeckten Einlagen zu gewährleisten;
+- 6. die FMA hat die Fähigkeit der anderen Mitgliedsinstitute zur Zahlung von Sonderbeiträgen gemäß Abs. 3 bestätigt und
+- 7. alle vorhandenen sofort verfügbaren Mittel gemäß Art. 113 Abs. 7 lit. b der Verordnung (EU) Nr. 575/2013 wurden bereits für die notwendige Unterstützung des Mitgliedsinstituts verwendet.
+Die FMA hat hiezu ein Gutachten der Oesterreichischen Nationalbank einzuholen. Vor der Anwendung von Stützungsmaßnahmen hat sich die Sicherungseinrichtung des als Einlagensicherungs- und Anlegerentschädigungssystem anerkannten institutsbezogenen Sicherungssystems mit der FMA und der Abwicklungsbehörde über die Maßnahmen und Auflagen für das zu stützende Mitgliedsinstitut abzustimmen.
+(2) Wenn die FMA nach Abstimmung mit der Abwicklungsbehörde zum Ergebnis gelangt, dass die Voraussetzungen für die Anwendung von Abwicklungsmaßnahmen erfüllt sind, so hat sie die Vornahme der in Abs. 1 genannten Stützungsmaßnahmen zu untersagen.
+(3) Werden verfügbare Finanzmittel gemäß Abs. 1 verwendet, so haben die Mitgliedsinstitute des als Sicherungseinrichtung anerkannten institutsbezogenen Sicherungssystems unverzüglich Finanzmittel in der Höhe des Betrages, der für Stützungsmaßnahmen verwendet wurde, erforderlichenfalls in Form von Sonderbeiträgen, zur Verfügung zu stellen, falls zumindest eine der folgenden Voraussetzungen zutrifft:
+- 1. Einleger sind zu entschädigen und die verfügbaren Finanzmittel im Einlagensicherungsfonds betragen weniger als 0,54 vH der gedeckten Einlagen aller Mitgliedsinstitute der Sicherungseinrichtung oder
+- 2. die verfügbaren Finanzmittel im Einlagensicherungsfonds sinken aufgrund der Stützungsmaßnahmen auf weniger als 0,5 vH der gedeckten Einlagen aller Mitgliedsinstitute der Sicherungseinrichtung.
+(Anm.: Abs. 4 tritt mit 1.1.2018 in Kraft)
+
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40174326","since":"2015-08-15"} -->
+<!-- {"label":"§ 31","id":"NOR40178084","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **4. Abschnitt**
 **Geschäftsbericht, Meldungen und Anzeigen**
@@ -427,7 +446,7 @@ haben abweichend von § 24 alle Sicherungseinrichtungen unverzüglich der Sicher
 (2) Die Sicherungseinrichtung hat die Angemessenheit und Wirksamkeit von Grundsätzen, Methoden und Vorschriften für den Jahresabschluss und den Rechenschaftsbericht zu überwachen und regelmäßig zu bewerten. Sie hat die zur Behebung etwaiger Mängel erforderlichen Maßnahmen unverzüglich zu ergreifen.
 (3) Die Sicherungseinrichtung hat dem Aufsichtsrat oder sonstigen zuständigen Aufsichtsorgan regelmäßig, mindestens aber viermal jährlich, Bericht über Anlagestrategie, interne Verfahren für Anlageentscheidungen und etwaige Interessenskonflikte Bericht zu erstatten. Werden Mängel festgestellt, hat die Sicherungseinrichtung Abhilfemaßnahmen zur Beseitigung der Mängel zu ergreifen und hierüber ebenfalls dem Aufsichtsrat oder sonstigen zuständigen Aufsichtsorgan zu berichten.
 (4) Bei der Ermittlung des Gesamtwertes der dem Einlagensicherungsfonds zugeordneten Vermögenswerte zum Abschlussstichtag sind erkennbare Risiken und drohende Verluste, die in dem Geschäftsjahr oder in einem früheren Geschäftsjahr entstanden sind, zu berücksichtigen, selbst wenn diese Umstände erst zwischen dem Abschlussstichtag und dem Tag der Aufstellung des Jahresabschlusses bekannt geworden sind. Notwendige Wertberichtigungen sind bei der Bewertung der einzelnen Vermögensgegenstände selbst zu berücksichtigen.
-(5) Die Geschäftsleiter der Sicherungseinrichtung haben für die Gesetzmäßigkeit der Jahresabschlüsse und Rechenschaftsberichte der Sicherungseinrichtung zu sorgen. Die Jahresabschlüsse jeder Sicherungseinrichtung sind durch einen Abschlussprüfer gemäß den §§ 268 bis 276 UGB zu prüfen. Diese Prüfung hat auch die Beachtung des 3. Hauptstücks dieses Bundesgesetzes durch die Sicherungseinrichtung zu umfassen, wobei das Ergebnis dieser Prüfung in einer Anlage zum Prüfungsbericht über den Jahresabschluss gesondert darzustellen und mit einer negativen Zusicherung zu verbinden ist. Die FMA hat Form und Gliederung dieser Anlage durch Verordnung festzusetzen. Der Jahresabschluss ist so rechtzeitig aufzustellen, dass die Vorlagefrist des Abs. 6 eingehalten wird.
+(5) Die Geschäftsleiter der Sicherungseinrichtung haben für die Gesetzmäßigkeit der Jahresabschlüsse und Rechenschaftsberichte der Sicherungseinrichtung zu sorgen. Die Jahresabschlüsse jeder Sicherungseinrichtung sind durch einen Abschlussprüfer gemäß den §§ 268 bis 276 UGB zu prüfen. Diese Prüfung hat auch die Beachtung des 3. Hauptstücks dieses Bundesgesetzes durch die Sicherungseinrichtung zu umfassen, wobei das Ergebnis dieser Prüfung in einer Anlage zum Prüfungsbericht über den Jahresabschluss gesondert darzustellen ist. Diese Prüfung umfasst die Organisationsstruktur und die Verwaltungs-, Rechnungs- und Kontrollverfahren (§ 2 Abs. 2), die die Sicherungseinrichtung im Hinblick auf die im 3. Hauptstück dieses Bundesgesetzes angeführten Bestimmungen eingerichtet hat. Das Ergebnis dieser Prüfung ist mit einer negativen Zusicherung zu verbinden. Die FMA hat Form und Gliederung dieser Anlage durch Verordnung festzusetzen. Der Jahresabschluss ist so rechtzeitig aufzustellen, dass die Vorlagefrist des Abs. 6 eingehalten wird.
 (6) Der geprüfte Jahresabschluss, der geprüfte Rechenschaftsbericht über das Vermögen des Einlagensicherungsfonds sowie die Prüfungsberichte über Jahresabschluss und Rechenschaftsbericht einschließlich der in Abs. 5 genannten Anlage zum Prüfungsbericht über den Jahresabschluss sind von der Sicherungseinrichtung längstens innerhalb von sechs Monaten nach Abschluss des Geschäftsjahres der FMA vorzulegen, der Jahresabschluss ist zudem zu veröffentlichen.
 
 ## § 32
@@ -439,11 +458,11 @@ haben abweichend von § 24 alle Sicherungseinrichtungen unverzüglich der Sicher
 (3) Der geprüfte Rechenschaftsbericht über das Vermögen des Einlagensicherungsfonds und der Prüfungsbericht über den Rechenschaftsbericht ist dem Aufsichtsrat oder dem sonstigen zuständigen Aufsichtsorgan der Sicherungseinrichtung unverzüglich zu übermitteln. Der Rechenschaftsbericht ist so rechtzeitig aufzustellen, dass die Vorlagefrist gemäß § 31 Abs. 6 eingehalten wird.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40174328","since":"2015-08-15"} -->
+<!-- {"label":"§ 33","id":"NOR40178085","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Meldungen**
 § 33. (1) Die Mitgliedsinstitute haben ihrer Sicherungseinrichtung bis zum 31. Jänner jeden Jahres die Höhe der Summe ihrer gedeckten Einlagen zum Stand 31. Dezember des Vorjahres mitzuteilen. Die Sicherungseinrichtungen haben der FMA bis 28. Februar jeden Jahres die Höhe der Summe der gedeckten Einlagen ihrer Mitgliedsinstitute, sämtliche für die Berechnung der Beiträge und Sonderbeiträge notwendigen Informationen sowie die Höhe und Zusammensetzung der verfügbaren Finanzmittel des Einlagensicherungsfonds zum 31. Dezember des Vorjahres mitzuteilen. Die FMA hat die Summe der gedeckten Einlagen aller Mitgliedsinstitute sowie die Höhe und Zusammensetzung der verfügbaren Finanzmittel aller Einlagensicherungsfonds bis zum 31. März jeden Jahres an die EBA zu übermitteln.
-(2) Meldungen von Sicherungseinrichtungen gemäß Abs. 1 sind in standardisierter Form mittels elektronischer Übermittlung oder elektronischer Datenträger zu erstatten. Die Übermittlung muss bestimmten, von der FMA nach Anhörung der Oesterreichischen Nationalbank bekannt zu gebenden technischen Anforderungen entsprechen. Die FMA hat durch Verordnung Umfang und Form sowie den Inhalt und die Gliederung für Meldungen von Sicherungseinrichtungen gemäß Abs. 1 festzusetzen.
+(2) Meldungen von Sicherungseinrichtungen gemäß Abs. 1 sind in standardisierter Form mittels elektronischer Übermittlung oder elektronischer Datenträger zu erstatten. Die Übermittlung muss bestimmten, von der FMA nach Anhörung der Oesterreichischen Nationalbank bekannt zu gebenden technischen Anforderungen entsprechen. Die FMA hat durch Verordnung Umfang und Form sowie den Inhalt und die Gliederung für Meldungen von Sicherungseinrichtungen gemäß Abs. 1 festzusetzen. Die FMA kann dabei vorsehen, dass die Meldungen gemäß Abs. 1 ausschließlich an die Oesterreichische Nationalbank zu übermitteln sind, soweit die FMA dadurch in der Wahrnehmung ihrer Aufgaben nach diesem oder anderen Bundesgesetzen nicht beeinträchtigt wird.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40174631","since":"2015-08-15"} -->
@@ -783,20 +802,24 @@ Während der Übergangszeiträume gemäß lit. a bis c haben die Sicherungseinri
 § 60. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 16 der Bundesminister für Justiz, hinsichtlich des § 20 Abs. 5 der Bundesminister für Justiz gemeinsam mit dem Bundesminister für Finanzen und hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40174356","since":"2015-08-15"} -->
+<!-- {"label":"§ 61","id":"NOR40178086","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Inkrafttreten**
-§ 61. § 1 Abs. 2 und § 59 Z 2 treten mit 1. Jänner 2018 in Kraft. § 1 Abs. 3, § 28 Abs. 1 Z 6, § 30 und § 34 Z 11 treten mit 1. Jänner 2019 in Kraft.
+§ 61. (1) § 1 Abs. 2 und § 59 Z 2 treten mit 1. Jänner 2018 in Kraft. § 1 Abs. 3, § 28 Abs. 1 Z 6, § 30 und § 34 Z 11 treten mit 1. Jänner 2019 in Kraft.
+(2) § 30 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2015 tritt mit 1. Jänner 2018 in Kraft. § 31 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2015 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen. Auf Geschäftsjahre, die vor dem 1. Jänner 2016 begonnen haben, ist § 31 Abs. 5 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 159/2015 anzuwenden.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40174295","since":"2015-08-15"} -->
+<!-- {"label":"Art. 1","id":"NOR40178087","since":"2015-12-29"} -->
 
 **Artikel 1**
 **Umsetzungshinweis**
-Mit diesem Bundesgesetz werden
-- 1. die Richtlinie 2014/49/EU über Einlagensicherungssysteme, ABl. Nr. L 173 vom 12.06.2014 S. 149, zuletzt berichtigt durch ABl. Nr. L 309 vom 30.10.2014 S. 37, und
-- 2. die Richtlinie 97/9/EG über Systeme für die Entschädigung der Anleger, ABl. Nr. L 84 vom 26.03.1997 S. 22
-umgesetzt.
+**(Anm.: aus BGBl. I Nr. 159/2015, zu den §§ 4, 6, 7, 30, 31 und 33, BGBl. I Nr. 117/2015)**
+Dieses Bundesgesetz dient dem Wirksamwerden
+- 1. der Verordnung (EU) Nr. 806/2014 zur Festlegung einheitlicher Vorschriften und eines einheitlichen Verfahrens für die Abwicklung von Kreditinstituten und bestimmten Wertpapierfirmen im Rahmen eines einheitlichen Abwicklungsmechanismus und eines einheitlichen Abwicklungsfonds sowie zur Änderung der Verordnung (EU) 1093/2010, ABl. Nr. L 225 vom 30.07.2014, S. 1,
+- 2. der Durchführungsverordnung (EU) 2015/81 des Rates vom 19. Dezember 2014 zur Festlegung einheitlicher Modalitäten für die Anwendung der Verordnung (EU) Nr. 806/2014 des Europäischen Parlaments und des Rates im Hinblick auf im Voraus erhobene Beiträge zum einheitlichen Abwicklungsfonds, ABl. Nr. L 15 vom 22.01.2015, S. 8,
+- 3. der Delegierten Verordnung (EU) 2015/63 der Kommission vom 21. Oktober 2014 zur Ergänzung der Richtlinie 2014/59/EU im Hinblick auf im Voraus erhobene Beiträge zu Abwicklungsfinanzierungsmechanismen, ABl. Nr. L 11 vom 17.01.2015, S. 44,
+- 4. und des Übereinkommens über die Übertragung von Beiträgen auf den Einheitlichen Abwicklungsfonds und über die gemeinsame Nutzung dieser Beiträge,
+- 5. und der teilweisen Umsetzung der Richtlinie 2014/17/EU über Wohnimmobilienkreditverträge für Verbraucher und zur Änderung der Richtlinien 2008/48/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010, ABl. Nr. L 60 vom 28.02.2014 S. 34, zuletzt berichtigt durch ABl. Nr. L 246 vom 23.09.2015 S. 11, hinsichtlich der aufsichtsrechtlichen Vorschriften für Kreditinstitute.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40174357","since":"2015-08-15"} -->
