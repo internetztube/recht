@@ -999,7 +999,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40176619","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40178439","since":"2015-12-29","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1148,11 +1148,13 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (144) § 12 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2014 tritt rückwirkend mit 1. Jänner 2014 in Kraft.
 (145) § 14 Abs. 4 lit. b und § 18 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2014 treten mit 1. Jänner 2015 in Kraft.
 (146) § 12 Abs. 6 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2015 tritt mit 1. Jänner 2017 in Kraft.
-(147) Die Überschrift vor § 21 sowie § 21 Abs. 1 und Abs. 2 in der Fassung des Meldepflicht-Änderungsgesetzes, BGBl. I Nr. 79/2015, und des Steuerreformgesetzes 2015/2016, BGBl. I Nr. 118/2015, treten mit 1. Juli 2018 in Kraft und gelten für die Geltendmachung von Ansprüchen nach Ablauf des 30. Juni 2018. Liegen keine monatlichen Beitragsgrundlagen, sondern nur Jahresbeitragsgrundlagen vor, so ist § 21 Abs. 1 und Abs. 2 weiterhin in der vor diesen Änderungen geltenden Fassung anzuwenden.
-(148) § 1 Abs. 1, § 6 Abs. 1 Z 6a, § 23 Abs. 3, § 25 Abs. 1, § 27 Abs. 3 und 8, § 27a, § 47 Abs. 2, § 49 Abs. 1, § 51 Abs. 2 und 3, § 55 Abs. 2, § 70 Abs. 2, § 78 und § 84 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2015 treten mit 1. Jänner 2016 in Kraft.
+(147) Die Überschrift vor § 21 sowie § 21 Abs. 1 und Abs. 2 in der Fassung des Meldepflicht-Änderungsgesetzes, BGBl. I Nr. 79/2015, und des Steuerreformgesetzes 2015/2016, BGBl. I Nr. 118/2015, treten mit 1. Juli 2019 in Kraft und gelten für die Geltendmachung von Ansprüchen nach Ablauf des 30. Juni 2019. Liegen keine monatlichen Beitragsgrundlagen, sondern nur Jahresbeitragsgrundlagen vor, so ist § 21 Abs. 1 und Abs. 2 weiterhin in der vor diesen Änderungen geltenden Fassung anzuwenden.
+(148) § 1 Abs. 1, § 6 Abs. 1 Z 6a, § 23 Abs. 3, § 25 Abs. 1, § 27 Abs. 3 und 8, § 27a, § 47 Abs. 2, § 49 Abs. 1, § 51 Abs. 2 und 3, § 55 Abs. 2, § 70 Abs. 2, § 78 und § 84 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2015 treten mit 1. Jänner 2016 in Kraft. Für § 70 Abs. 2 (Z 13 dieses Bundesgesetzes) gilt dies mit der Maßgabe, dass der zu ersetzende Ausdruck statt „§§ 76 und 78 des AVG 1950“ richtig „§§ 76 bis 78 des AVG 1950“ lautet.
 (149) § 15 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 tritt mit 1. Jänner 2016 in Kraft.
 (150) § 1 Abs. 1 lit. b in der Fassung des Steuerreformgesetzes 2015/2016, BGBl. I Nr. 118/2015, tritt mit 1. Jänner 2016 in Kraft und gilt für Lehrlinge auf Grund von Lehrverträgen, deren Laufzeit nach Ablauf des 31. Dezember 2015 begonnen hat.
 (151) § 1 Abs. 2 lit. f und g sowie § 15 Abs. 1 Z 12 und 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2015 treten mit 1. Jänner 2016 in Kraft.
+(152) § 16 Abs. 1 lit. o in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015 tritt mit 1. Jänner 2016 in Kraft.
+(153) § 26 Abs. 3 und § 26a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015 treten mit 1. Jänner 2016 in Kraft und gelten für Anträge auf Weiterbildungsgeld und auf Bildungsteilzeitgeld, die nach Ablauf des 31. Dezember 2015 gestellt werden.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR40150342","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
