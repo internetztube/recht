@@ -218,7 +218,7 @@ Ist nach besoldungsrechtlichen Vorschriften für einen bestimmten Zeitraum trotz
 § 23a. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40160158","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 24","id":"NOR40177220","since":"2015-12-29","amended_by":"BGBl. I Nr. 147/2015"} -->
 
 **Inkrafttreten**
 § 24. (1) Dieses Bundesgesetz tritt mit 1. Mai 1996 in Kraft. § 11 Abs. 3 und § 14 Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 treten mit 1. Mai 1996 in Kraft.
@@ -234,3 +234,5 @@ Ist nach besoldungsrechtlichen Vorschriften für einen bestimmten Zeitraum trotz
 (7) § 17 Abs. 9 Z 2 und Z 5 und § 17 Abs. 10 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
 (8) § 17 Abs. 7c und Abs. 7d in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2011 treten mit 1. Jänner 2012 in Kraft.
 (9) § 17 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 210/2013 tritt mit 1. Jänner 2014 in Kraft. § 17 Abs. 10 tritt mit 1. Jänner 2014 außer Kraft.
+(10) Der Entfall von § 17 Abs. 7d tritt mit 1. Jänner 2016 in Kraft.
+(11) § 17 Abs. 2, 7 und 8 sowie der Entfall von § 17 Abs. 7a treten mit 1. Jänner 2017 in Kraft. Im Zeitpunkt des Inkrafttretens anhängige Verfahren sind von der BVA weiterzuführen.
