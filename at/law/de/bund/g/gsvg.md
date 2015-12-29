@@ -5384,6 +5384,27 @@ gemäß BGBl. II Nr. 576/2020 idF BGBl. II Nr. 36/2021für 2021: gleichbleibend 
 (2) Auf Personen, die am 31. Dezember 2015 einen Auslandsdienst nach § 12b des Zivildienstgesetzes 1986 leisten, sind die §§ 3 Abs. 3 Z 2, 6 Abs. 3 Z 4 lit. b, 7 Abs. 2 Z 4 und 18 Abs. 3a Z 2 in der an diesem Tag geltenden Fassung weiterhin anzuwenden.
 (3) § 88 Abs. 4 tritt mit Ablauf des 31. Dezember 2015 außer Kraft. Der Kostenersatz nach § 88 Abs. 4 für das Kalenderjahr 2015 ist nicht zu entrichten.
 
+## § 362
+<!-- {"label":"§ 362","id":"NOR40178477","since":"2015-12-29","amended_by":"BGBl. I Nr. 162/2015"} -->
+
+**Schlussbestimmungen zu Art. 2 Teil 1 des Bundesgesetzes BGBl. I Nr. 162/2015 (44. Novelle)**
+§ 362. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015 in Kraft:
+- 1. mit 1. Jänner 2016 die §§ 1c, 4 Abs. 1 Z 5, 6 Abs. 4 und 5, 7 Abs. 4 Z 4 und 5 sowie Abs. 5 Z 2 und 3, 25 Abs. 2 Z 3, 25a Abs. 1 Z 1 sowie Abs. 4 und 5, 33 Abs. 7, 35 Abs. 1, 2a und 4a, 40 Abs. 2, 115 Abs. 1 Z 2a, 133 Abs. 6, 145 Abs. 5b, 218 samt Überschrift und 357;
+- 2. mit 1. Jänner 2017 § 195 Abs. 3.
+(2) Es treten außer Kraft:
+- 1. mit Ablauf des 31. Dezember 2015 § 25 Abs. 2 Z 1;
+- 2. mit Ablauf des 14. August 2015 § 25 Abs. 4a.
+(3) Auf Immobilienfonds, in die vor dem 1. Jänner 2016 veranlagt worden ist, ist § 218 in der am 31. Dezember 2015 geltenden Fassung weiterhin anzuwenden.
+
+## § 363
+<!-- {"label":"§ 363","id":"NOR40178478","since":"2015-12-29","amended_by":"BGBl. I Nr. 162/2015"} -->
+
+**Schlussbestimmung zu Art. 2 Teil 2 des Bundesgesetzes BGBl. I Nr. 162/2015 (44. Novelle)**
+§ 363. Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015 in Kraft:
+- 1. mit 1. Jänner 2016 die §§ 2 Abs. 1 Z 3, 4 Abs. 3 Z 2, 8 Abs. 1 lit. a, 14a Abs. 3 bis 5, 14c Abs. 2 Z 1 und 2, 14d Abs. 2, 15 Abs. 2 lit. a, 29a Abs. 1 und 3, 79 Abs. 1 Z 3a und 4, 80a Abs. 2, 82 Abs. 1, 3 und 5, 83 Abs. 4 Z 3, 86 Abs. 3, Abs. 5 lit. a und d sowie Abs. 6 lit. d, 91 Abs. 1 Z 2, 95 Abs. 2, 99a Abs. 3, 100 Abs. 2 Z 2 bis 5, 102 Abs. 4, 169 Abs. 2 Z 1 bis 5 und 182a Überschrift;
+- 2. rückwirkend mit 1. Juni 2012 § 64 Abs. 2;
+- 3. rückwirkend mit 1. Jänner 2015 § 230 Abs. 1a.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
