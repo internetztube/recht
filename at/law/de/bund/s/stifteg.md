@@ -13,7 +13,7 @@ language_status: "official"
 # Stiftungseingangssteuergesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40143668","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 1","id":"NOR40178354","since":"2015-12-29","amended_by":"BGBl. I Nr. 160/2015"} -->
 
 § 1. (1) Der Stiftungseingangssteuer nach diesem Bundesgesetz unterliegen unentgeltliche Zuwendungen an eine privatrechtliche Stiftung oder an damit vergleichbare Vermögensmassen.
 (2) Die Steuerpflicht ist gegeben, wenn
@@ -25,11 +25,11 @@ im Zeitpunkt der Zuwendung einen Wohnsitz, den gewöhnlichen Aufenthalt, den Sit
 (5) Die Steuer ist vom zugewendeten Vermögen nach Abzug von Schulden und Lasten, die in wirtschaftlicher Beziehung zum zugewendeten Vermögen stehen, zu berechnen. Für die Wertermittlung ist der Zeitpunkt des Entstehens der Steuerschuld maßgeblich. Die Bewertung richtet sich nach den Vorschriften des Ersten Teiles des Bewertungsgesetzes (Allgemeine Bewertungsvorschriften).
 (6) Steuerfrei bleiben
 - 1. Zuwendungen unter Lebenden von körperlichen beweglichen Sachen und Geldforderungen an
-  - - inländische juristische Personen, die gemeinnützige, mildtätige oder kirchliche Zwecke verfolgen,
-  - - inländische Institutionen gesetzlich anerkannter Kirchen und Religionsgesellschaften, wenn diese eine Stiftung oder vergleichbare Vermögensmasse sind,
-  - - vergleichbare ausländische juristische Personen aus dem EU/EWR-Raum, die die Verfolgung gemeinnütziger, mildtätiger oder kirchlicher Zwecke durch Vorlage eines jährlichen Tätigkeitsberichts und eines Jahresabschlusses nachweisen;
+  - – inländische juristische Personen, die gemeinnützige, mildtätige oder kirchliche Zwecke verfolgen,
+  - – inländische Institutionen gesetzlich anerkannter Kirchen und Religionsgesellschaften, wenn diese eine Stiftung oder vergleichbare Vermögensmasse sind,
+  - – vergleichbare ausländische juristische Personen aus dem EU/EWR-Raum, die die Verfolgung gemeinnütziger, mildtätiger oder kirchlicher Zwecke durch Vorlage eines jährlichen Tätigkeitsberichts und eines Jahresabschlusses nachweisen;
 - 2. Zuwendungen öffentlich-rechtlicher Körperschaften;
-- 3. Zuwendungen von Todes wegen von Kapitalvermögen im Sinne des § 27 Abs. 3 und 4 des Einkommensteuergesetzes 1988, ausgenommen Anteile an in- und ausländischen Kapitalgesellschaften, wenn auf die daraus bezogenen Einkünfte der besondere Steuersatz des § 27a Abs. 1 des Einkommensteuergesetzes 1988 anwendbar ist.
+- 3. Zuwendungen von Todes wegen von Kapitalvermögen im Sinne des § 27 Abs. 3 und 4 des Einkommensteuergesetzes 1988, ausgenommen Anteile an in- und ausländischen Kapitalgesellschaften, wenn auf die daraus bezogenen Einkünfte ein besonderer Steuersatz gemäß § 27a Abs. 1 des Einkommensteuergesetzes 1988 anwendbar ist.
 - 4. Zuwendungen an Privatstiftungen im Sinne des § 4 Abs. 11 Z 1 Einkommensteuergesetz 1988.
 - 5. Zuwendungen von Grundstücken im Sinne des § 2 des Grunderwerbsteuergesetzes 1987.
 
@@ -58,7 +58,7 @@ im Zeitpunkt der Zuwendung einen Wohnsitz, den gewöhnlichen Aufenthalt, den Sit
 § 4. Für die Erhebung der Steuer ist das Finanzamt mit erweitertem Aufgabenkreis (§ 8 AVOG) zuständig, in dessen Bereich der Erwerber seinen Sitz – oder bei Fehlen eines Sitzes im Inland – seinen Ort der Geschäftsleitung hat. Hat der Erwerber weder den Sitz noch den Ort der Geschäftsleitung im Inland, obliegt die Erhebung der Steuer dem Finanzamt Wien 1/23.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40148820","since":"2013-04-18","amended_by":"BGBl. I Nr. 62/2013"} -->
+<!-- {"label":"§ 5","id":"NOR40178355","since":"2015-12-29","amended_by":"BGBl. I Nr. 160/2015"} -->
 
 § 5. Dieses Bundesgesetz ist anzuwenden:
 - 1. bei Zuwendungen von Todes wegen, wenn der Todestag nach dem 31. Juli 2008 liegt und
@@ -66,6 +66,7 @@ im Zeitpunkt der Zuwendung einen Wohnsitz, den gewöhnlichen Aufenthalt, den Sit
 - 3. § 1 Abs. 6 Z 1 in der Fassung BGBl. I Nr. 52/2009 ist auf Zuwendungen unter Lebenden anzuwenden, wenn die Steuerschuld nach dem 31. Juli 2008 entstehen würde.
 - 4. § 1 Abs. 5 und Abs. 6 Z 5 in der Fassung des BGBl. I Nr. 112/2011 tritt mit 1. Jänner 2012 in Kraft und ist auf Zuwendungen anzuwenden, für die die Steuerschuld nach dem 31. Dezember 2011 entsteht oder entstehen würde. § 2 Abs. 2 und § 3 Abs. 4 und 5 treten mit Ablauf des 31. Dezember 2011 außer Kraft.
 - 5. § 2 Abs. 1 tritt mit 1.1.2014 in Kraft und ist ab diesem Zeitpunkt auf Zuwendungen anzuwenden, wenn die Steuerschuld nach dem 31.12.2013 entsteht.
+- 6. § 1 Abs. 6 Z 1 in der Fassung des Gemeinnützigkeitsgesetzes 2015, BGBl. I Nr. 160/2015 tritt mit 1. Jänner 2016 in Kraft und ist auf Zuwendungen anzuwenden, für die die Steuerschuld nach dem 31. Dezember 2015 entsteht oder entstehen würde.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40099508","since":"2008-06-27"} -->
