@@ -485,10 +485,10 @@ Außerdem sind die Bestimmungen der §§ 33, 35 und 37 über den Verfall anzuwen
 (4) Die Monopolhehlerei ist ohne Rücksicht darauf strafbar, ob der Eingriff in Monopolrechte geahndet werden kann.
 
 ## Art. 1 § 47
-<!-- {"label":"Art. 1 § 47","id":"NOR12054020","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"Art. 1 § 47","id":"NOR40178606","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **Strafschärfung bei Rückfall.**
-§ 47. (1) Ist der Täter schon zweimal wegen eines der in den §§ 44 oder 46 Abs. 1 bezeichneten Finanzvergehen bestraft worden und wurden die Strafen wenigstens zum Teil, wenn auch nur durch Anrechnung einer Vorhaft, vollzogen, so kann, wenn er nach Vollendung des neunzehnten Lebensjahres neuerlich ein solches Finanzvergehen begeht, das Höchstmaß der angedrohten Freiheitsstrafe oder Geldstrafe um die Hälfte überschritten werden.
+§ 47. (1) Ist der Täter schon zweimal wegen eines der in den §§ 44 oder 46 Abs. 1 bezeichneten Finanzvergehen bestraft worden und wurden die Strafen wenigstens zum Teil, wenn auch nur durch Anrechnung einer Vorhaft, vollzogen, so kann, wenn er nach Vollendung des neunzehnten Lebensjahres neuerlich ein solches Finanzvergehen begeht, das Höchstmaß der angedrohten Geldstrafe um die Hälfte überschritten werden.
 (2) Eine frühere Strafe bleibt außer Betracht, wenn seit ihrem Vollzug bis zur folgenden Tat mehr als fünf Jahre vergangen sind. In diese Frist werden Zeiten, in denen der Bestrafte auf behördliche Anordnung angehalten worden ist, nicht eingerechnet. Ist die Strafe nur durch Anrechnung einer Vorhaft vollzogen worden, so beginnt die Frist erst mit Rechtskraft der Entscheidung.
 (3) Die Strafschärfung gilt nur für diejenigen Beteiligten, bei denen die Voraussetzungen des Abs. 1 vorliegen.
 
@@ -592,14 +592,14 @@ vorsätzlich oder fahrlässig unrichtige oder unvollständige Angaben macht oder
 (6) Wird das gerichtliche Verfahren anders als durch Unzuständigkeitsentscheidung rechtskräftig beendet, so hat die Finanzstrafbehörde ihr Verfahren und den Strafvollzug endgültig einzustellen und eine bereits ergangene Entscheidung außer Kraft zu setzen. Eine bereits vollstreckte Strafe hat das Gericht auf die gerichtliche Strafe wegen des Finanzvergehens anzurechnen.
 
 ## Art. 1 § 56
-<!-- {"label":"Art. 1 § 56","id":"NOR40143686","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"Art. 1 § 56","id":"NOR40178607","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **ZWEITER UNTERABSCHNITT.**
 **Verwaltungsbehördliches Finanzstrafverfahren.**
 **I. Hauptstück.**
 **Allgemeine Bestimmungen.**
 § 56. (1) Eine Bestrafung wegen eines Finanzvergehens, ein Verfall im selbständigen Verfahren (§ 18), eine Inanspruchnahme aus der Haftung gemäß § 28 und eine Verhängung einer Verbandsgeldbuße gemäß § 28a dürfen nur auf Grund eines nach den folgenden Vorschriften durchgeführten Verfahrens erfolgen.
-(2) Für Anbringen, Niederschriften, Aktenvermerke, Vorladungen, Erledigungen, Fristen sowie Zwangs- und Ordnungsstrafen gelten, soweit dieses Bundesgesetz nicht anderes bestimmt, die Bestimmungen des 3. Abschnittes sowie § 114 Abs. 3 der Bundesabgabenordnung sinngemäß.
+(2) Für Anbringen, Niederschriften, Aktenvermerke, Vorladungen, Erledigungen, Fristen sowie Zwangs- und Ordnungsstrafen gelten, soweit dieses Bundesgesetz nicht anderes bestimmt, die Bestimmungen des 3. Abschnittes sowie § 114 Abs. 3 der Bundesabgabenordnung sinngemäß. Eine automationsunterstützte Übermittlung von Anbringen an die Finanzstrafbehörde ist nur insoweit zulässig, als dies in einer Verordnung des Bundesministers für Finanzen unter Bestimmung der Übermittlungsmodalität ausdrücklich zugelassen wird.
 (3) Für Zustellungen gelten das Zustellgesetz, BGBl. Nr. 200/1982, und sinngemäß die Bestimmungen des 3. Abschnittes der Bundesabgabenordnung. Zustellungen in Verfahren nach den §§ 147 und 148 können auch durch öffentliche Bekanntmachung nach § 25 des Zustellgesetzes erfolgen.
 (4) Zwangs- und Ordnungsstrafen fließen dem Bund zu.
 (5) Für Verfahren wegen Finanzvergehen gegen Verbände gelten die Bestimmungen über das verwaltungsbehördliche Finanzstrafverfahren, soweit sie nicht ausschließlich auf natürliche Personen anwendbar sind, mit folgender Maßgabe:
@@ -662,13 +662,13 @@ vorsätzlich oder fahrlässig unrichtige oder unvollständige Angaben macht oder
 (2) Von einer Verbindung nach Abs. 1 kann abgesehen werden, wenn dies zur Vermeidung von Verzögerungen oder Erschwerungen des Verfahrens oder zur Verkürzung der Verwahrung oder der Untersuchungshaft eines Beschuldigten dienlich scheint.
 
 ## Art. 1 § 62
-<!-- {"label":"Art. 1 § 62","id":"NOR40144883","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"Art. 1 § 62","id":"NOR40178608","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 § 62. (1) Über Beschwerden entscheidet das Bundesfinanzgericht.
 (2) Die Durchführung der mündlichen Verhandlung und die Entscheidung über die Beschwerde obliegt einem Senat des Bundesfinanzgerichtes,
 - a) wenn die Beschwerde sich gegen ein Erkenntnis oder einen sonstigen Bescheid eines Spruchsenates richtet,
 - b) wenn der Beschuldigte oder ein Nebenbeteiligter dies in der Beschwerde gegen ein Erkenntnis oder in der Beschwerde gegen einen Bescheid gemäß § 149 Abs. 4 begehrt.
-Die Durchführung des Beschwerdeverfahrens vor der mündlichen Verhandlung obliegt dem Senatsvorsitzenden.
+Die Durchführung des Beschwerdeverfahrens vor der mündlichen Verhandlung obliegt dem Senatsvorsitzenden. Diesem obliegt auch die Entscheidung über die Beschwerde, wenn eine mündliche Verhandlung aus den Gründen des § 160 Abs. 1 nicht stattfindet und die Parteien des Beschwerdeverfahrens Gelegenheit hatten, dazu Stellung zu nehmen.
 (3) Die Entscheidung über alle anderen Rechtsmittel obliegt einem Richter eines Senates für Finanzstrafrecht beim Bundesfinanzgericht als Einzelrichter.
 
 ## Art. 1 § 64
@@ -1368,12 +1368,12 @@ Die Öffentlichkeit ist auszuschließen:
 (5) Ist ein Einspruch nicht mehr zulässig, so hat die Strafverfügung die Wirkung eines rechtskräftigen Erkenntnisses.
 
 ## Art. 1 § 146
-<!-- {"label":"Art. 1 § 146","id":"NOR40143693","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"Art. 1 § 146","id":"NOR40178609","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 § 146. (1) Die Zollämter können bei geringfügigen Finanzvergehen auf Grund eines Geständnisses durch Strafverfügung Geldstrafen nach Maßgabe der Strafsätze der §§ 33 bis 37, 44 bis 46 und 51, jedoch nur bis zu einem Höchstausmaß von 2 000 Euro, verhängen und, soweit dies in den §§ 33, 35, 37, 44 und 46 vorgesehen ist, den Verfall aussprechen (vereinfachte Strafverfügung). Gegen diese Strafverfügung ist ein Einspruch unzulässig. Eine solche Strafverfügung darf nur erlassen werden, wenn sich der Beschuldigte nach Bekanntgabe der in Aussicht genommenen Strafe und nach Belehrung, daß ein Einspruch unzulässig sei, mit der Erlassung der vereinfachten Strafverfügung einverstanden erklärt. Kosten des Strafverfahrens sind nicht zu ersetzen.
 (2) Als geringfügige Finanzvergehen gelten:
 - a) Finanzordnungswidrigkeiten,
-- b) die Finanzvergehen nach den §§ 33 bis 37, §§ 45 und 46, wenn der strafbestimmende Wertbetrag oder die Summe der strafbestimmenden Wertbeträge (§ 53 Abs. 1) 1 000 Euro nicht übersteigt;
+- b) die Finanzvergehen nach den §§ 33 bis 37, §§ 44 bis 46, wenn der strafbestimmende Wertbetrag oder die Summe der strafbestimmenden Wertbeträge (§ 53 Abs. 1) 1 000 Euro nicht übersteigt;
 als strafbestimmender Wertbetrag hat der auf die Ware entfallende Abgabenbetrag oder der verkürzte Abgabenbetrag zu gelten.
 
 ## Art. 1 § 147
@@ -1474,9 +1474,9 @@ als strafbestimmender Wertbetrag hat der auf die Ware entfallende Abgabenbetrag 
 (5) Die Bestimmungen der Abs. 1 bis 4 gelten sinngemäß für Beschwerden gegen Bescheide des Bundesministeriums für Finanzen.
 
 ## Art. 1 § 157
-<!-- {"label":"Art. 1 § 157","id":"NOR40166771","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"Art. 1 § 157","id":"NOR40178610","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
 
-§ 157. Soweit für das Beschwerdeverfahren nicht besondere Regelungen getroffen werden, sind die für das verwaltungsbehördliche Finanzstrafverfahren geltenden Bestimmungen sinngemäß anzuwenden. Das Bundesfinanzgericht hat insoweit dieselben Befugnisse wie die Finanzstrafbehörden. Über Ersatzansprüche von Zeugen und Sachverständigen entscheidet der Einzelrichter, in Senatsverfahren der Vorsitzende. Für die vom Bundesfinanzgericht mit Beschluss festzusetzenden Zwangs-, Ordnungs- und Mutwillensstrafen sowie deren Einhebung und zwangsweise Einbringung gilt § 287 BAO sinngemäß. Die Bestimmung des § 131 ist mit der Maßgabe sinngemäß anzuwenden, dass die fachkundigen Laienrichter ihre Stimmen in alphabetischer Reihenfolge abgeben.
+§ 157. Soweit für das Beschwerdeverfahren nicht besondere Regelungen getroffen werden, sind die für das verwaltungsbehördliche Finanzstrafverfahren geltenden Bestimmungen sinngemäß anzuwenden. Das Bundesfinanzgericht hat insoweit dieselben Befugnisse wie die Finanzstrafbehörden. Über Ersatzansprüche von Zeugen, Dolmetschern und Sachverständigen entscheidet der Einzelrichter, in Senatsverfahren der Vorsitzende. Für die vom Bundesfinanzgericht mit Beschluss festzusetzenden Zwangs-, Ordnungs- und Mutwillensstrafen sowie deren Einhebung und zwangsweise Einbringung gilt § 287 BAO sinngemäß. Die Bestimmung des § 131 ist mit der Maßgabe sinngemäß anzuwenden, dass die fachkundigen Laienrichter ihre Stimmen in alphabetischer Reihenfolge abgeben.
 
 ## Art. 1 § 158
 <!-- {"label":"Art. 1 § 158","id":"NOR40144935","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
@@ -1489,14 +1489,14 @@ als strafbestimmender Wertbetrag hat der auf die Ware entfallende Abgabenbetrag 
 § 159. Die Bestellung des Amtsbeauftragten gemäß § 124 Abs. 2 gilt auch für das Beschwerdeverfahren. Ist die Bestellung eines anderen Amtsbeauftragten erforderlich oder zweckmäßig oder ist noch kein Amtsbeauftragter bestellt worden, so hat der Vorstand der Finanzstrafbehörde anlässlich der Vorlage der Beschwerde an das Bundesfinanzgericht einen Amtsbeauftragten für das Beschwerdeverfahren zu bestellen.
 
 ## Art. 1 § 160
-<!-- {"label":"Art. 1 § 160","id":"NOR40161304","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"Art. 1 § 160","id":"NOR40178611","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
 
-§ 160. (1) Über Beschwerden ist nach vorangegangener mündlicher Verhandlung zu entscheiden, es sei denn, die Beschwerde ist zurückzuweisen oder der angefochtene Bescheid bereits aufgrund der Aktenlage aufzuheben oder es ist nach § 161 Abs. 4 vorzugehen.
+§ 160. (1) Über Beschwerden ist nach vorangegangener mündlicher Verhandlung zu entscheiden, es sei denn, die Beschwerde ist zurückzuweisen oder der angefochtene Bescheid bereits aufgrund der Aktenlage aufzuheben, das Verfahren einzustellen oder es ist nach § 161 Abs. 4 vorzugehen.
 (2) Das Bundesfinanzgericht kann von der Durchführung einer mündlichen Verhandlung absehen, wenn
-  - a) in der Beschwerde nur eine unrichtige rechtliche Beurteilung behauptet wird oder
-  - b) nur die Höhe der Strafe bekämpft wird oder
-  - c) im angefochtenen Bescheid eine 500 Euro nicht übersteigende Geldstrafe verhängt wurde oder
-  - d) sich die Beschwerde nicht gegen ein Erkenntnis richtet
+- a) in der Beschwerde nur eine unrichtige rechtliche Beurteilung behauptet wird oder
+- b) nur die Höhe der Strafe bekämpft wird oder
+- c) im angefochtenen Bescheid eine 500 Euro nicht übersteigende Geldstrafe verhängt wurde oder
+- d) sich die Beschwerde nicht gegen ein Erkenntnis richtet
 und keine Partei die Durchführung einer mündlichen Verhandlung in der Beschwerde beantragt hat. Ein solcher Antrag kann nur mit Zustimmung der anderen Parteien zurückgezogen werden.
 (3) Das Bundesfinanzgericht kann von der Durchführung oder Fortsetzung einer mündlichen Verhandlung absehen, wenn die Parteien ausdrücklich darauf bis zum Beginn der (fortgesetzten) Verhandlung verzichten.
 (4) Die mündliche Verhandlung ist öffentlich. Die Öffentlichkeit ist unter den Voraussetzungen des § 127 Abs. 2 auszuschließen. Die §§ 127 Abs. 4 und 134 sind sinngemäß anzuwenden.
@@ -2291,7 +2291,7 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 - 6. § 34 Abs. 3 des Gebührengesetzes 1957, BGBl. Nr. 267.
 
 ## Art. 4 § 265
-<!-- {"label":"Art. 4 § 265","id":"NOR40173961","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"Art. 4 § 265","id":"NOR40178613","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 § 265. (1) Dieses Bundesgesetz tritt am 1. Jänner 1959, die Regelung der Abs. 3 und 6 jedoch am 30. Juni 1958 in Kraft.
 (1a) § 176 Abs. 4 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -2321,6 +2321,7 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 (1v) Wurde eine Erklärung über die Bereitschaft zur Erbringung von gemeinnützigen Leistungen vor Inkrafttreten des § 179 Abs. 3 FinStrG in der Fassung BGBl. I Nr. 155/2013 gegenüber der Finanzstrafbehörde abgegeben, so beginnt die Monatsfrist gemäß § 3a Abs. 2 StVG zur Erreichung eines Einvernehmens mit einer geeigneten Einrichtung erst ab der Kontaktaufnahme mit einem Vermittler gemäß § 3a Abs. 1 StVG, spätestens jedoch mit Inkrafttreten dieses Bundesgesetzes zu laufen.
 (1w) § 29 Abs. 3 und 6 treten mit 1. Oktober 2014 in Kraft. § 29 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2014 ist auf Selbstanzeigen, die nach dem 30. September 2014 erstattet werden, anzuwenden.
 (1x) Die §§ 8 Abs. 3, 9, 34, 36, 39 Abs. 1 lit. b und c, 51 Abs. 1 lit. c, f und g, 51a, 58, 74a, 74b, 83 Abs. 2, 99 Abs. 3a bis 6 und 120 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 treten mit 1. Jänner 2016 in Kraft. § 98 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(1y) Die §§ 22 Abs. 4, 38 und 203, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015, treten mit 1. Jänner 2016 in Kraft. Der § 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015 tritt am 1. Mai 2016 in Kraft. Die §§ 47 Abs. 1, 146 Abs. 2 lit. b, 157 und 160 Abs. 1 treten am Tag nach der Kundmachung in Kraft.
 (2) Das Bundesministerium für Finanzen kann die zur Vollziehung diese Bundesgesetzes erforderlichen Verordnungen schon vor den im Abs. 1 genannten Zeitpunkten erlassen. Solche Verordnungen treten jedoch frühestens mit dem gemäß Abs. 1 in Betracht kommenden Wirksamkeitsbeginn ihrer gesetzlichen Grundlage in Kraft.
 (3) Im Art. I des Bundesgesetzes vom 17. Dezember 1957, BGBl. Nr. 286, betreffend die Verlängerung der Geltungsdauer des Bundesgesetzes, womit der Dritte Teil der Abgabenordnung abgeändert und das gerichtliche Steuerstrafverfahren geregelt wird, treten an die Stelle der Worte „30. Juni 1958“ die Worte „31. Dezember 1958“.
 (Anm.: Abs. 4 wurde durch Art. 2 § 2 Abs. 2 Z 2, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
