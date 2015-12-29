@@ -13,7 +13,7 @@ language_status: "official"
 # Aufstellung und Betrieb von Dampfkesseln
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12156101","since":"1995-05-24"} -->
+<!-- {"label":"§ 1","id":"NOR40178025","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Geltungsbereich und Begriffsbestimmungen**
 § 1. (1) Diese Verordnung gilt für die in § 2 angeführten, ortsfest betriebenen Dampfkessel und regelt
@@ -28,7 +28,7 @@ language_status: "official"
 (5) Eine Dampfkesselanlage im Sinne dieser Verordnung umfaßt insbesondere im engen räumlichen Zusammenhang stehende Dampfkessel, deren Ausrüstung, Ausdehnungsgefäße sowie die Anlageteile verbindenden Rohrleitungen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12156102","since":"1995-05-24"} -->
+<!-- {"label":"§ 2","id":"NOR40178026","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Einteilung der Dampfkessel**
 § 2. (1) Dampfkessel der Gruppe I sind Dampfkessel mit einem festgesetzten höchsten Betriebsdruck größer 0,5 bar und kleiner gleich 32 bar und einem Rauminhalt größer 2 l und kleiner gleich 10 l.
@@ -37,10 +37,10 @@ language_status: "official"
 (4) Dampfkessel der Gruppe IV sind alle übrigen Dampfkessel mit einem Rauminhalt größer 2 l.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12156103","since":"1995-05-24"} -->
+<!-- {"label":"§ 3","id":"NOR40178027","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Betrieb von Dampfkesseln ohne ständige Beaufsichtigung**
-§ 3. (1) Die ständige Anwesenheit des Betriebswärters (§ 3 Abs. 4 und § 5 des Dampfkesselbetriebsgesetzes - DKBG, BGBl. Nr. 212/1992) bei Dampfkesseln ist nicht erforderlich, wenn die Dampfkessel mit zusätzlichen Regel- und Sicherheitseinrichtungen ausgerüstet sind, die die Dampfkesselanlage bei gefährlichen Betriebszuständen automatisch und sicher abstellen. Diese Anforderung ist bei Einhaltung dieser Verordnung erfüllt.
+§ 3. (1) Die ständige Anwesenheit des Betriebswärters (§ 3 Abs. 4 und § 5 des Dampfkesselbetriebsgesetzes – DKBG, BGBl. Nr. 212/1992) bei Dampfkesseln ist nicht erforderlich, wenn die Dampfkessel mit zusätzlichen Regel- und Sicherheitseinrichtungen ausgerüstet sind, die die Dampfkesselanlage bei gefährlichen Betriebszuständen automatisch und sicher abstellen. Diese Anforderung ist bei Einhaltung dieser Verordnung erfüllt.
 (2) Derart ausgerüstete Dampfkessel sowie ihre Ausrüstung sind von entsprechend befugten Personen (Dampfkesselwärtern) zu beaufsichtigen und zu bedienen und periodisch zu überprüfen. Vom Dampfkesselwärter ist ein Betriebsbuch zu führen.
 (3) Die zusätzlichen Regel- und Sicherheitseinrichtungen müssen folgenden grundlegenden Anforderungen genügen:
 - 1. Die wesentlichen Sicherheitseinrichtungen müssen redundant ausgeführt sein,
@@ -53,7 +53,7 @@ language_status: "official"
 (5) Die in der Anlage 1 Abschnitt 1 (BOSB für Dampfkessel ausgenommen Heißwasserkessel) und Abschnitt 2 (BOSB für Heißwasserkessel) angeführten technischen Regeln stellen spezifizierte Mindestanforderungen zur Erfüllung der in den Absätzen 1 bis 4 angeführten grundlegenden Sicherheitsanforderungen dar.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12156104","since":"1995-05-24"} -->
+<!-- {"label":"§ 4","id":"NOR40178028","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Erleichterungen für Dampfkessel mit geringerem Gefahrenpotential**
 § 4. (1) Für die nachstehend angeführten Dampfkessel, ausgenommen Dampfkessel mit Überhitzer, gelten die in Abs. 2 angeführten Erleichterungen. Es sind dies:
@@ -68,7 +68,7 @@ language_status: "official"
 (3) Die in der Anlage 1 Abschnitt 1 Z 7 und Abschnitt 2 Z 7 angeführten technischen Regeln stellen spezifizierte Mindestanforderungen zur Erfüllung der grundsätzlichen Sicherheitsanforderungen des Absatzes 2 dar.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12156105","since":"1995-05-24"} -->
+<!-- {"label":"§ 5","id":"NOR40178029","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Zeitweiliger Betrieb von Dampfkesseln mit herabgesetzten Werten der Betriebsparameter**
 § 5. (1) Dampfkessel dürfen zeitweilig unbeaufsichtigt mit einem festgesetzten höchsten Betriebsdruck von höchstens 1 bar oder bei Heißwasserkesseln mit einer festgesetzten höchsten Betriebstemperatur von höchstens 120 ºC betrieben werden, wenn nachstehende Anforderungen erfüllt sind:
@@ -77,14 +77,14 @@ language_status: "official"
 (2) Die in Anlage 1 Abschnitt 3 (Dampfkessel ausgenommen Heißwasserkessel) und Abschnitt 4 (Heißwasserkessel) angeführten technischen Regeln stellen spezifizierte Mindestanforderungen zur Erfüllung der im Absatz 1 angeführten grundsätzlichen Sicherheitsanforderungen dar.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12156106","since":"1995-05-24"} -->
+<!-- {"label":"§ 6","id":"NOR40178030","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Betrieb von Dampfkesseln mit Fernüberwachung**
 § 6. (1) Dampfkessel, die mittels Fernüberwachung betrieben werden, sind mit zusätzlichen Einrichtungen zu versehen, die eine sichere Überwachung und Eingriffsmöglichkeiten gewährleisten.
 (2) Die in Anlage 2 angeführten technischen Regeln stellen spezifizierte Mindestanforderungen zur Erfüllung der grundsätzlichen Sicherheitsanforderungen des Absatzes 1 dar.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12156107","since":"1995-05-24"} -->
+<!-- {"label":"§ 7","id":"NOR40178031","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Speise- und Kesselwasser**
 § 7. (1) Dampfkessel dürfen nur mit geeignetem, entsprechend aufbereitetem Wasser betrieben werden.
@@ -92,7 +92,7 @@ language_status: "official"
 (3) Das Speise- und Kesselwasser ist von sachkundigen Personen periodisch zu überprüfen und zu beurteilen. Die darüber anzulegenden Aufzeichnungen sind von der Kessel- oder Werksprüfstelle im Rahmen der wiederkehrenden äußeren Untersuchungen zu überprüfen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12156108","since":"1995-05-24"} -->
+<!-- {"label":"§ 8","id":"NOR40178032","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **AUFSTELLUNG**
 **Sicherheitsziele und Anforderungen**
@@ -101,7 +101,7 @@ language_status: "official"
 (3) Die in Anlage 4 angeführten technischen Regeln stellen spezifizierte Mindestanforderungen zur Erfüllung der in Abs. 1 und 2 genannten grundsätzlichen Sicherheitsanforderungen für Dampfkessel gemäß § 9 Abs. 1 Z 2 und 3 dar.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12156109","since":"1995-05-24"} -->
+<!-- {"label":"§ 9","id":"NOR40178033","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Einteilung der Dampfkessel hinsichtlich der Aufstellung**
 § 9. (1) Dampfkessel werden hinsichtlich ihrer Aufstellung wie folgt eingeteilt:
@@ -114,7 +114,7 @@ language_status: "official"
 (3) Für Heißwasserkessel ist an Stelle des festgesetzten höchsten Betriebsdruckes der Sattdampfdruck bei der festgesetzten höchsten Betriebstemperatur heranzuziehen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12156110","since":"1995-05-24"} -->
+<!-- {"label":"§ 10","id":"NOR40178034","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Aufstellungsmöglichkeiten**
 § 10. (1) Kleine Dampfkessel (§ 9 Abs. 1 Z 1) dürfen nicht in Räumen, die Wohnzwecken dienen, aufgestellt werden. Sie dürfen bis zu einem gemeinsamen Druckvolumenprodukt von 6 000 in Gruppen in einem Raum aufgestellt werden, der nicht Wohnzwecken dient.
@@ -123,13 +123,13 @@ language_status: "official"
 (4) Dampfkessel dürfen im Freien aufgestellt werden, wenn abhängig von der Dampfkesselgröße (§ 9) ausreichende Abstände oder bauliche Maßnahmen zum Schutz von zum ständigen Aufenthalt von Personen dienenden Bereichen vorgesehen sind.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40139096","since":"2012-05-03","amended_by":"BGBl. II Nr. 147/2012"} -->
+<!-- {"label":"§ 11","id":"NOR40178035","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Übergangsbestimmung**
 § 11. Die Bestimmungen des § 1 Abs. 1 Z 1 bis 4 und der §§ 3 bis 7 sind auf Dampfkessel, die nach Inkrafttreten der Verordnung des Bundesministers für Wirtschaft, Familie und Jugend über den automatisierten Betrieb von Dampfkesseln – ABDV, BGBl. II Nr. 147/2012, rechtmäßig in Betrieb genommen werden, nicht anzuwenden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12156113","since":"1995-05-24"} -->
+<!-- {"label":"Anl. 1","id":"NOR40178036","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Anlage 1**
 **ABSCHNITT 1**
@@ -422,7 +422,7 @@ language_status: "official"
 | 4.12 | Der Dampfkesselwärter darf beim Verlassen des Kesselaufstellungsraumes dessen Türen abschließen, sofern die Möglichkeit des schnellen Öffnens im Gefahrenfalle sichergestellt ist und nachdem er sich davon überzeugt hat, daß sich niemand mehr in der Heißwasserkesselanlage befindet. |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12156114","since":"1995-05-24"} -->
+<!-- {"label":"Anl. 2","id":"NOR40178037","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Anlage 2**
 **Betrieb von Dampf- und Heißwasserkesseln bei Beaufsichtigung mittels Fernüberwachung**
@@ -461,7 +461,7 @@ language_status: "official"
 | 4.2 | Die Einrichtung der Fernüberwachung und der Betrieb sind sinngemäß zu Z 1 bis 3 dieser Anlage auszuführen und vorzunehmen. Sonderregelungen können im Rahmen der betrieblichen Notwendigkeiten oder Zweckmäßigkeiten mit der Kesselprüfstelle oder der Werksprüfstelle vereinbart werden. |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12156115","since":"1995-05-24"} -->
+<!-- {"label":"Anl. 3","id":"NOR40178038","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Anlage 3**
 **Beschaffenheit von Speisewasser und Kesselwasser für Dampfkesseln**
@@ -482,51 +482,51 @@ language_status: "official"
 **TABELLE 1**
 Richtwerte für salzhaltiges Speisewasser für Umlaufkessel (Großwasserraum- und Wasserrohrkessel)
 | Festgesetzter höchster Betriebsdruck (p) | bar | p ≤ 1 | 1 p ≤ 22 | 22 p ≤ 68 |
-| Allgemeine Anforderungen | - | farblos, klar, frei von ungelösten Stoffen und Schaumbildnern |
-| pH-Wert bei 25 °C | - | 9 | 9 | 9 |
+| Allgemeine Anforderungen | – | farblos, klar, frei von ungelösten Stoffen und Schaumbildnern |
+| pH-Wert bei 25 °C | – | 9 | 9 | 9 |
 | Summe Erdalkalien (Ca2+ + Mg2+) 2) | mmol/l | 0,02 | 0,02 | 0,01 |
 | Leitfähigkeit bei 25 °C 1) | µS/cm | nur Richtwerte für Kesselwasser maßgebend |
 | Sauerstoff (O2) 1) | mg/l | 0,1 | 0,02 | 0,02 |
 | Kohlensäure (CO2) gebunden 1) | mg/l | 25 | 25 | 25 |
-| Eisen, gesamt (Fe) 1) | mg/l | - | 0,05 | 0,03 |
-| Kupfer, gesamt (Cu) 1) | mg/l | - | 0,01 | 0,005 |
+| Eisen, gesamt (Fe) 1) | mg/l | – | 0,05 | 0,03 |
+| Kupfer, gesamt (Cu) 1) | mg/l | – | 0,01 | 0,005 |
 | Kieselsäure (SiO2) 1) | mg/l | nur Richtwerte für Kesselwasser maßgebend |
 | Oxidierbarkeit (MnVII-MnII) als KMnO4 1) | mg/l | 10 | 10 | 10 |
 | Öl, Fett 1) | mg/l | 3 | 1 | 1 |
 ____________
 1) Richtwerte, welche nicht regelmäßig überprüft werden müssen.
-2) Früher angegeben in Grad d. H. - Umrechnung: 1 mmol/l entspricht etwa 5,6 Grad d. H. (deutsche Härte).
+2) Früher angegeben in Grad d. H. – Umrechnung: 1 mmol/l entspricht etwa 5,6 Grad d. H. (deutsche Härte).
 **TABELLE 2**
 **Richtwerte für salzhaltiges Kesselwasser aus salzhaltigem Speisewasser für Umlaufkessel (Großwasserraum- und Wasserrohrkessel)**
 | Festgesetzter höchster Betriebsdruck (p) | bar | p ≤ 1 | 1 p ≤ 22 | 22 p ≤ 44 | 44 p ≤ 68 |
-| Allgemeine Anforderungen | - | farblos, klar, frei von ungelösten Stoffen und Schaumbildnern |
-| pH-Wert bei 25 °C | - | 10,5-12 | 10,5-12 | 10-11,8 | 10-11 |
+| Allgemeine Anforderungen | – | farblos, klar, frei von ungelösten Stoffen und Schaumbildnern |
+| pH-Wert bei 25 °C | – | 10,5-12 | 10,5-12 | 10-11,8 | 10-11 |
 | Leitfähigkeit bei 25 °C | µS/cm | 50002) | 50002) | 20002) | 5002) |
 | Summe Erdalkalien (Ca2+ + Mg2+) 3) | mmol/l | 0,02 | 0,02 | 0,01 | 0,01 |
 | Säurekapazität KS8,2 4) | mmol/l | 1-12 | 1-12 | 0,5-6 | 0,1-1 |
 | Kieselsäure (SiO2) 1) | mg/l | 150 | 100 | 50 | 10 |
 | Phosphat (P2 O4) 5) | mg/l | 10-20 | 5-10 | 5-10 | 5-10 |
-| Natriumsulfit (Na2 SO3) 5) | mg/l | 5-10 | 5-10 | 3-5 | - |
-| (Polyamine) 6) | (mg/l) | (3-5) | (3-5) | - | - |
+| Natriumsulfit (Na2 SO3) 5) | mg/l | 5-10 | 5-10 | 3-5 | – |
+| (Polyamine) 6) | (mg/l) | (3-5) | (3-5) | – | – |
 Generell gilt für Kessel mit Überhitzer, daß jeweils die niedrigeren Werte zu verwenden sind.
 ___________
 1) Richtwerte, weiche nicht regelmäßig überprüft werden müssen.
-2) Die zulässigen Säurekapazitätswerte dürfen nicht überschritten werden - daher vielfach Leitfähigkeit niedriger.
-3) Früher angegeben in Grad d. H. - Umrechnung: 1 mmol/l entspricht etwa 5,6 Grad d. H. (deutsche Härte).
-4) Früher angegeben als p-Wert - Umrechnung KS8,2 = 1 entspricht etwa p-Wert 1.
+2) Die zulässigen Säurekapazitätswerte dürfen nicht überschritten werden – daher vielfach Leitfähigkeit niedriger.
+3) Früher angegeben in Grad d. H. – Umrechnung: 1 mmol/l entspricht etwa 5,6 Grad d. H. (deutsche Härte).
+4) Früher angegeben als p-Wert – Umrechnung KS8,2 = 1 entspricht etwa p-Wert 1.
 5) Nachweis nur erforderlich, wenn betreffende Dosierchemikalien eingesetzt werden.
 6) Filmbildende Amine sollen (an Stelle anderer Dosierchemikalien) nur bei Kessel mit geringer Heizflächenbelastung und bis höchstens 16 bar Betriebsdruck eingesetzt werden. Wegen der Gefahr von Schaumbildung ist jede Überdosierung zu vermeiden.
-Zu bestimmen ist entweder nur laufend die Säurekapazität KS8,2 oder laufend die Leitfähigkeit bei 25 Grad C und fallweise zur Kontrolle zusätzlich die Säurekapazität KS8,2.
+Zu bestimmen ist entweder nur laufend die Säurekapazität KS8,2 oder laufend die Leitfähigkeit bei 25 °C und fallweise zur Kontrolle zusätzlich die Säurekapazität KS8,2.
 **TABELLE 3**
 **Richtwerte für salzfreies Speisewasser bei alkalischer Fahrweise für Umlaufkessel (Wasserrohr- und Großwasserraumkessel)**
 | Festgesetzter höchster Betriebsdruck (p) | bar | p ≤ 1 | 1 p ≤ 68 2) |
-| Allgemeine Anforderungen | - | farblos, klar, frei von ungelösten Stoffen und Schaumbildnern |
-| pH-Wert bei 25 °C | - | 9 | 9 |
+| Allgemeine Anforderungen | – | farblos, klar, frei von ungelösten Stoffen und Schaumbildnern |
+| pH-Wert bei 25 °C | – | 9 | 9 |
 | Leitfähigkeit bei 25 °C 3) | µS/cm | 0,2 | 0,2 |
 | Sauerstoff (O2) 1) | mg/l | 0,1 | 0,1 |
-| Eisen, gesamt (Fe) 1) | mg/l | - | 0,03 |
-| Kupfer, gesamt (Cu) 1) | mg/l | - | 0,005 |
-| Kieselsäure (SiO2) 1) | mg/l | - | 0,02 |
+| Eisen, gesamt (Fe) 1) | mg/l | – | 0,03 |
+| Kupfer, gesamt (Cu) 1) | mg/l | – | 0,005 |
+| Kieselsäure (SiO2) 1) | mg/l | – | 0,02 |
 | Oxidierbarkeit (MnVII-MnII) als KMnO4 1) | mg/l | 10 | 3 |
 | Öl, Fett 1) | mg/l | 3 | 1 |
 ______________
@@ -537,23 +537,23 @@ ______________
 **Richtwerte für Kesselwasser aus salzfreiem Speisewasser für Umlaufkessel (Wasserrohr- und Großwasserraumkessel)**
 | bei Zusatz von festen und flüchtigen Alkalisierungsmitteln | bei Zusatz von nur flüchtigen Alkalisierungsmitteln |
 | Festgesetzter höchster Betriebsdruck (p) | bar | p ≤ 68 |
-| Allgemeine Anforderungen | - | farblos, klar, frei von ungelösten Stoffen und Schaumbildnern |
-| pH-Wert bei 25 °C | - | 9,5-10,5 | 7,5 |
+| Allgemeine Anforderungen | – | farblos, klar, frei von ungelösten Stoffen und Schaumbildnern |
+| pH-Wert bei 25 °C | – | 9,5-10,5 | 7,5 |
 | Leitfähigkeit bei 25 °C 1) | µS/cm | 150 | 3 |
-| Leitfähigkeit bei 25 °C 2) | µS/cm | 50 | - |
+| Leitfähigkeit bei 25 °C 2) | µS/cm | 50 | – |
 | Kieselsäure (SiO2) | mg/l | 4 | 4 |
-| Phosphat (P2 O4) | mg/l | 6 | - |
+| Phosphat (P2 O4) | mg/l | 6 | – |
 _________
 1) Gemessen hinter starksaurem Probeentnahme-Kationenaustauscher.
 2) Gemessen ohne starksaurem Kationenaustauscher.
 **TABELLE 5**
 **Richtwerte für salzfreies Speisewasser für Durchlaufkessel (auch Einspritzwasser)**
 | Konditionierung mit flüchtigen Alkalisierungs-mitteln | Konditionierung mit Oxidationsmitteln | Konditionierung mit Ammoniak und Sauerstoff |
-| Allgemeine Anforderungen | - | farblos, klar, frei von ungelösten Stoffen und Schaumbildnern |
-| pH-Wert bei 25 °C | - | 9 | 6,5 | 8-8,5 |
+| Allgemeine Anforderungen | – | farblos, klar, frei von ungelösten Stoffen und Schaumbildnern |
+| pH-Wert bei 25 °C | – | 9 | 6,5 | 8-8,5 |
 | Leitfähigkeit bei 25 °C 2) | µS/cm | 0,2 | 0,2 | 0,2 |
-| Leitfähigkeit bei 25 °C 3) | µS/cm | - | 0,25 | - |
-| Sauerstoff (O2) | mg/l | - | 0,05 | 0,15-0,3 |
+| Leitfähigkeit bei 25 °C 3) | µS/cm | – | 0,25 | – |
+| Sauerstoff (O2) | mg/l | – | 0,05 | 0,15-0,3 |
 | Eisen, gesamt (Fe) 1) | mg/l | 0,02 | 0,02 | 0,02 |
 | Kupfer, gesamt (Cu) 1) | mg/l | 0,003 | 0,003 | 0,003 |
 | Kieselsäure (SiO2) | mg/l | 0,02 | 0,02 | 0,02 |
@@ -567,7 +567,7 @@ ______________
 **Richtwerte für salzhaltiges Speisewasser für Schnelldampferzeuger**
 | Festgesetzter höchster Betriebsdruck (p) | bar | 6 p ≤ 25 |
 | Allgemeine Anforderungen | farblos, klar, frei von ungelösten Stoffen und Schaumbildnern |
-| pH-Wert bei 25 °C | - | 9 |
+| pH-Wert bei 25 °C | – | 9 |
 | Leitfähigkeit bei 25 °C | µS/cm | 500 |
 | Summe Erdalkalien (Ca2+ + Mg2+) 2) | mmol/l | 0,02 |
 | Sauerstoff (O2) 1) | mg/l | 0,02 |
@@ -578,12 +578,12 @@ ______________
 | Öl, Fett 1) | mg/l | 1 |
 __________
 1) Richtwerte, welche nicht regelmäßig überprüft werden müssen.
-2) Früher angegeben in Grad d. H. - Umrechnung: 1 mmol/l entspricht etwa 5,6 Grad d. H. (deutsche Härte).
+2) Früher angegeben in Grad d. H. – Umrechnung: 1 mmol/l entspricht etwa 5,6 Grad d. H. (deutsche Härte).
 **TABELLE 7**
 **Richtwerte für Kessel- und Kreislaufwasser von Heißwasseranlagen aus salzhaltigem Speisewasser für Umlaufkessel (Großwasserraum- und Wasserrohrkessel)**
 | Festgesetzter höchster Betriebsdruck (p) | bar | 0,5 p ≤ 25 |
-| Allgemeine Anforderungen | - | farblos, klar, frei von ungelösten Stoffen und Schaumbildnern |
-| pH-Wert bei 25 °C | - | 9-10 |
+| Allgemeine Anforderungen | – | farblos, klar, frei von ungelösten Stoffen und Schaumbildnern |
+| pH-Wert bei 25 °C | – | 9-10 |
 | Leitfähigkeit bei 25 °C | µS/cm | 1 000 |
 | Summe Erdalkalien (Ca2+ + Mg2+) 2) | mmol/l | 0,02 |
 | Säurekapazität KS8,2 | mmol/l | 1-5 |
@@ -592,11 +592,11 @@ __________
 | Natriumsulfit (Na2 SO3) 3) | mg/l | 5-10 |
 __________
 1) Richtwerte, welche nicht regelmäßig überprüft werden müssen.
-2) Früher angegeben in Grad d. H. - Umrechnung: 1 mmol/l entspricht etwa 5,6 Grad d. H. (deutsche Härte).
+2) Früher angegeben in Grad d. H. – Umrechnung: 1 mmol/l entspricht etwa 5,6 Grad d. H. (deutsche Härte).
 3) Nachweis nur erforderlich, wenn betreffende Dosierchemikalien eingesetzt werden.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR12156116","since":"1995-05-24"} -->
+<!-- {"label":"Anl. 4","id":"NOR40178039","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Anlage 4**
 **AUFSTELLUNG**
