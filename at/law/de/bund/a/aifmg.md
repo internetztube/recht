@@ -140,7 +140,7 @@ Eine Situation, in der zwei oder mehr natürliche oder juristische Personen durc
 - 2. der AIF selbst, wenn die Rechtsform des AIF eine interne Verwaltung zulässt und das Leitungsgremium des AIF entscheidet, keinen externen AIFM zu bestellen; in diesem Fall wird der AIF als AIFM zugelassen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40174402","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
+<!-- {"label":"§ 4","id":"NOR40177449","since":"2015-12-29","amended_by":"BGBl. I Nr. 150/2015"} -->
 
 **2. Teil**
 **Konzessionierung von AIFM**
@@ -159,7 +159,7 @@ Eine Situation, in der zwei oder mehr natürliche oder juristische Personen durc
 - 2. die unter Abs. 4 Z 2 genannten Nebendienstleistungen zu erbringen, ohne auch für die Erbringung der Dienstleistungen gemäß Abs. 4 Z 1 zugelassen zu sein,
 - 3. ausschließlich die in Anlage 1 Z 2 genannten Tätigkeiten zu erbringen, oder
 - 4. die in Anlage 1 Z 1 lit. a genannten Dienstleistungen zu erbringen, ohne auch die in Anlage 1 Z 1 lit. b genannten zu erbringen; dasselbe gilt im umgekehrten Fall.
-(6) Für die Erteilung und Rücknahme einer Konzession gemäß Abs. 4 gelten § 3 Abs. 5 Z 3 und 4, Abs. 8 und 9, §§ 5, 9 und 75 bis 78 WAG 2007 sinngemäß. AIFM, die auch zur Erbringung von Dienstleistungen gemäß Abs. 4 berechtigt sind, haben weiters hinsichtlich dieser Tätigkeiten die Bestimmungen gemäß §§ 16 bis 26 und 29 bis 51, 52 Abs. 2 bis 4, 54 Abs. 1 und 94 bis 96 WAG 2007 einzuhalten. Eine OGAW Verwaltungsgesellschaft, deren Konzession sich auch auf Abs. 4 erstreckt, unterliegt in Bezug auf jene Dienstleistungen den Vorschriften gemäß § 44 Abs. 1 des Einlagensicherungs- und Anlegerentschädigungsgesetzes (ESAEG), BGBl. I Nr. 117/2015.
+(6) Für die Erteilung und Rücknahme einer Konzession gemäß Abs. 4 gelten § 3 Abs. 5 Z 3 und 4, Abs. 8 und 9, §§ 5, 9 und 75 bis 78 WAG 2007 sinngemäß. AIFM, die auch zur Erbringung von Dienstleistungen gemäß Abs. 4 berechtigt sind, haben weiters hinsichtlich dieser Tätigkeiten die Bestimmungen gemäß §§ 16 bis 26 und 29 bis 51, 52 Abs. 2 bis 4, 54 Abs. 1 und 94 bis 96 WAG 2007 einzuhalten. Eine OGAW Verwaltungsgesellschaft, deren Konzession sich auch auf Abs. 4 erstreckt, unterliegt in Bezug auf jene Dienstleistungen den Vorschriften gemäß § 45 Abs. 1 des Einlagensicherungs- und Anlegerentschädigungsgesetzes (ESAEG), BGBl. I Nr. 117/2015.
 (7) Die AIFM haben der FMA die erforderlichen Angaben vorzulegen, damit sie die Einhaltung der in diesem Bundesgesetz genannten Voraussetzungen zu jeder Zeit überwachen kann.
 (8) Wertpapierfirmen gemäß § 1 Z 1 WAG 2007 und Kreditinstitute gemäß § 1 Abs. 1 und § 9 Abs. 1 BWG sind im Rahmen ihrer Berechtigung für die Erbringung von Wertpapierdienstleistungen gemäß Anhang I der Richtlinie 2004/39/EG nicht dazu verpflichtet, eine Konzession nach diesem Bundesgesetz zu erhalten. Wertpapierfirmen und Kreditinstitute sind entsprechend dem jeweiligen Konzessionsumfang ihrer Bankgeschäfte oder Wertpapierdienstleistungen berechtigt, Anteile an AIF direkt oder indirekt Anlegern in der Union anzubieten oder bei ihnen zu platzieren, soweit diese Anteile gemäß diesem Bundesgesetz vertrieben werden dürfen.
 
@@ -849,7 +849,7 @@ Darüber hinaus hat der AIFM, der den betreffenden AIF verwaltet, den Vorstand d
 eingesetzt wird. § 52 findet keine Anwendung.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40163818","since":"2014-08-12","amended_by":"BGBl. I Nr. 70/2014"} -->
+<!-- {"label":"§ 49","id":"NOR40177450","since":"2015-12-29","amended_by":"BGBl. I Nr. 150/2015"} -->
 
 **Vertrieb von EU-AIF aus anderen Mitgliedstaaten und Nicht-EU-AIF durch österreichische AIFM oder von AIF durch EU-AIFM mit Sitz in einem anderen Mitgliedstaat oder durch Nicht-EU-AIFM an Privatkunden und qualifizierte Privatkunden**
 § 49. (1) Inländische AIFM können EU-AIF aus anderen Mitgliedstaaten sowie gemäß der Richtlinie 2011/61/EU verwaltete Nicht-EU-AIF, EU-AIFM mit Sitz in einem anderen Mitgliedstaat sowie Nicht-EU-AIFM können von ihnen gemäß der Richtlinie 2011/61/EU verwaltete EU-AIF und Nicht-EU-AIF in Österreich an Privatkunden vertreiben, wenn:
@@ -861,7 +861,7 @@ eingesetzt wird. § 52 findet keine Anwendung.
   - c) AIF in Immobilien gemäß § 48 Abs. 1 Z 3,
   - d) AIF gemäß § 48 Abs. 7, 8a und 8c oder
   - e) der AIF ein AIF ist, der materiell einem OGAW der Richtlinie 2009/65/EU gleichwertig ist, jedoch von einem Nicht-EU-AIFM verwaltet wird.
-(2) Beabsichtigt ein AIFM, Anteile solcher AIF in Österreich an Privatkunden zu vertreiben, so hat er der FMA für jeden AIF, den er zu vertreiben beabsichtigt, ein Anzeigeschreiben zu übermitteln. Sind Angaben und Unterlagen gegenüber der gemäß §§ 21, 38 oder 47 erstatteten Anzeige unverändert, kann unter Verweis auf jene Anzeige eine erneute Übermittlung unterbleiben.
+(2) Beabsichtigt ein AIFM, Anteile solcher AIF in Österreich an Privatkunden zu vertreiben, so hat er der FMA für jeden AIF, den er zu vertreiben beabsichtigt, ein Anzeigeschreiben zu übermitteln. Sind Angaben und Unterlagen gegenüber der gemäß §§ 31, 38 oder 47 erstatteten Anzeige unverändert, kann unter Verweis auf jene Anzeige eine erneute Übermittlung unterbleiben.
 (3) Der Anzeige sind beizufügen:
 - 1. die Dokumentation und die Angaben gemäß Anlage 3;
 - 2. eine Bestätigung der zuständigen Behörde des Herkunftsstaates des Nicht-EU-AIFM oder Nicht-EU-AIF, dass dieser alle in der Richtlinie 2011/61/EU, mit Ausnahme derer im 6. Kapitel, sowie auf Basis dieser Richtlinie erlassenen delegierten Rechtsakten festgelegten Anforderungen erfüllt, sowie, im Falle des Abs. 1 Z 3 lit. e, dass der AIF materiell einem OGAW gemäß der Richtlinie 2009/65/EU gleichwertig ist;
@@ -921,7 +921,7 @@ eingesetzt wird.
 § 53. Der AIFM und der AIF dürfen dieselben allgemeinen Bezeichnungen verwenden, die sie in dem Staat, in dem sie ihren Sitz haben, berechtigterweise führen. Der AIFM muss jedoch solchen Bezeichnungen geeignete klarstellende Zusätze beifügen, wenn die Gefahr der Irreführung besteht.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40163820","since":"2014-08-12","amended_by":"BGBl. I Nr. 70/2014"} -->
+<!-- {"label":"§ 54","id":"NOR40177451","since":"2015-12-29","amended_by":"BGBl. I Nr. 150/2015"} -->
 
 **9.Teil**
 **Zuständige Behörden**
@@ -932,7 +932,8 @@ eingesetzt wird.
 (2) Die FMA ist die für Österreich zuständige Behörde gemäß
 - 1. Art. 3 lit. m der Verordnung (EU) Nr. 345/2013 über Europäische Risikokapitalfonds und
 - 2. Art. 3 lit. m der Verordnung (EU) Nr. 346/2013 über Europäische Fonds für soziales Unternehmertum und
-unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben mit der Registrierung von Verwaltern von Organismen für gemeinsame Anlagen gemäß diesen Verordnungen betraut. Die FMA hat die Einhaltung der Vorschriften dieser Verordnungen durch Verwalter eines qualifizierten Risikokapitalfonds und Verwalter eines qualifizierten Fonds für soziales Unternehmertum zu überwachen. Dazu stehen der FMA unbeschadet der Befugnisse, die ihr in diesen Verordnungen zugewiesen werden, insbesondere die Befugnisse gemäß § 56 Abs. 2 Z 1, 2, 5, 8, 9 und 11 zu.
+- 3. Art. 2 Z 10 der Verordnung (EU) 2015/760 über europäische langfristige Investmentfonds und
+unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben mit der Registrierung von Verwaltern von Organismen für gemeinsame Anlagen gemäß diesen Verordnungen betraut. Die FMA hat die Einhaltung der Vorschriften dieser Verordnungen durch Verwalter eines qualifizierten Risikokapitalfonds, Verwalter eines qualifizierten Fonds für soziales Unternehmertum und Verwalter eines europäischen langfristigen Investmentfonds zu überwachen. Dazu stehen der FMA unbeschadet der Befugnisse, die ihr in diesen Verordnungen zugewiesen werden, insbesondere die Befugnisse gemäß § 56 Abs. 2 Z 1, 2, 3, 5, 8, 9 und 11 zu.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40153900","since":"2013-07-22"} -->
@@ -954,26 +955,26 @@ Die Art der Maßnahmen gemäß Z 1 und Z 2 ist von der FMA den zuständigen Beh�
 (11) Besteht zwischen den betreffenden zuständigen Behörden keine Einigkeit in Bezug auf eine von einer zuständigen Behörde nach den Abs. 4 bis 10 getroffene Maßnahme, so kann die FMA die Angelegenheit ESMA zur Kenntnis bringen, die im Rahmen der ihr durch Art. 19 der Verordnung (EU) Nr. 1095/2010 übertragenen Befugnisse tätig werden kann.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40163821","since":"2014-08-12","amended_by":"BGBl. I Nr. 70/2014"} -->
+<!-- {"label":"§ 56","id":"NOR40177452","since":"2015-12-29","amended_by":"BGBl. I Nr. 150/2015"} -->
 
 **Befugnisse und Kosten der FMA**
 § 56. (1) Die FMA hat unbeschadet der ihr in anderen Bundesgesetzen oder EU-Verordnungen zugewiesenen Aufgaben gegenüber AIF, gemäß § 4 Abs. 1 konzessionierte oder gemäß § 1 Abs. 5 Z 1 registrierte AIFM, EU-AIFM aus anderen Mitgliedstaaten im Rahmen des § 55, Nicht-EU-AIFM, Dritte im Rahmen des § 18 sowie Verwahrstellen gemäß § 19 die Einhaltung dieses Bundesgesetzes, sowie der auf Basis der Richtlinie 2011/61/EU erlassenen delegierten Rechtsakte zu überwachen und alle erforderlichen Maßnahmen zu treffen, um das ordnungsgemäße Funktionieren der Märkte in den Fällen zu gewährleisten, in denen die Tätigkeit eines oder mehrerer AIF am Markt für ein Finanzinstrument das ordnungsgemäße Funktionieren dieses Marktes gefährden könnte.
 (2) Die FMA ist in ihrem Zuständigkeitsbereich gemäß Abs. 1 und § 54 Abs. 2 insbesondere befugt,
 - 1. Unterlagen aller Art einzusehen und eine Kopie von ihnen zu erhalten,
-- 2. von jeder mit den Tätigkeiten des AIFM, des Verwalters eines qualifizierten Risikokapitalfonds, des Verwalters eines qualifizierten Fonds für soziales Unternehmertum oder des AIF in Verbindung stehenden Person Auskünfte zu verlangen und gegebenenfalls eine Person zum Zwecke der Informationserlangung vorzuladen und zu vernehmen,
+- 2. von jeder mit den Tätigkeiten des AIFM, des Verwalters eines qualifizierten Risikokapitalfonds, des Verwalters eines qualifizierten Fonds für soziales Unternehmertum, des Verwalters eines europäischen langfristigen Investmentfonds oder des AIF in Verbindung stehenden Person Auskünfte zu verlangen und gegebenenfalls eine Person zum Zwecke der Informationserlangung vorzuladen und zu vernehmen,
 - 3. angekündigte und unangekündigte Ermittlungen vor Ort durchzuführen,
 - 4. bereits existierende Aufzeichnungen von Telefongesprächen und Datenübermittlungen zu verlangen,
-- 5. vorzuschreiben, dass Praktiken, die gegen dieses Bundesgesetz, die Richtlinie 2011/61/EU, die auf Basis dieser Richtlinie erlassene delegierte Rechtsakte, die Verordnung (EU) Nr. 345/2013 oder die Verordnung (EU) Nr. 346/2013 verstoßen, unterlassen werden,
+- 5. vorzuschreiben, dass Praktiken, die gegen dieses Bundesgesetz, die Richtlinie 2011/61/EU, auf Basis dieser Richtlinie erlassene delegierte Rechtsakte, die Verordnung (EU) Nr. 345/2013, die Verordnung (EU) Nr. 346/2013 oder die Verordnung (EU) 2015/760 verstoßen, unterlassen werden,
 - 6. bei der zuständigen Staatsanwaltschaft zu beantragen, dass diese bei Gericht einen Antrag auf Sicherstellung gemäß §§ 109 Z 1 und 110 Abs. 1 Z 3 oder Beschlagnahme gemäß §§ 109 Z 2 und 115 Abs. 1 Z 3 Strafprozessordnung 1975 – StPO (BGBl. Nr. 631/1975) stellt,
 - 7. ein vorübergehendes Verbot der Ausübung der Berufstätigkeit zu verhängen,
-- 8. von AIFM, Verwahrstellen, Abschlussprüfern, Verwaltern eines qualifizierten Risikokapitalfonds oder Verwaltern eines qualifizierten Fonds für soziales Unternehmertum Auskünfte zu verlangen,
-- 9. jegliche Art von Maßnahmen zu ergreifen, um sicherzustellen, dass AIFM, Verwahrstellen, Verwalter eines qualifizierten Risikokapitalfonds oder Verwalter eines qualifizierten Fonds für soziales Unternehmertum sich weiterhin an die auf sie anwendbaren Anforderungen dieses Bundesgesetzes, der auf Basis der Richtlinie 2011/61/EU erlassenen delegierten Rechtsakte, der Verordnung (EU) Nr. 345/2013 oder der Verordnung (EU) Nr. 346/2013 halten,
+- 8. von AIFM, Verwahrstellen, Abschlussprüfern, Verwaltern eines qualifizierten Risikokapitalfonds, Verwaltern eines qualifizierten Fonds für soziales Unternehmertum oder Verwaltern eines europäischen langfristigen Investmentfonds Auskünfte zu verlangen,
+- 9. jegliche Art von Maßnahmen zu ergreifen, um sicherzustellen, dass AIFM, Verwahrstellen, Verwalter eines qualifizierten Risikokapitalfonds, Verwalter eines qualifizierten Fonds für soziales Unternehmertum oder Verwalter eines europäischen langfristigen Investmentfonds sich weiterhin an die auf sie anwendbaren Anforderungen dieses Bundesgesetzes, der auf Basis der Richtlinie 2011/61/EU erlassenen delegierten Rechtsakte, der Verordnung (EU) Nr. 345/2013, der Verordnung (EU) Nr. 346/2013 und der Verordnung (EU) 2015/760 halten,
 - 10. im Interesse der Anteilinhaber oder der Öffentlichkeit die Aussetzung der Ausgabe, Rücknahme oder Auszahlung von Anteilen zu verlangen,
-- 11. die weitere Tätigkeit eines AIFM, eines Verwalters eines qualifizierten Risikokapitalfonds, eines Verwalters eines qualifizierten Fonds für soziales Unternehmertum oder einer Verwahrstelle im Inland zu untersagen,
+- 11. die weitere Tätigkeit eines AIFM, eines Verwalters eines qualifizierten Risikokapitalfonds, eines Verwalters eines qualifizierten Fonds für soziales Unternehmertum, eines Verwalters eines europäischen langfristigen Investmentfonds oder einer Verwahrstelle im Inland zu untersagen,
 - 12. Überprüfungen oder Ermittlungen durch Wirtschaftsprüfer oder Sachverständige vornehmen zu lassen.
 (3) Gelangt die FMA als zuständige Behörde des Referenzmitgliedstaats zu der Auffassung, dass ein zugelassener Nicht-EU-AIFM seinen Pflichten gemäß diesem Bundesgesetz, der Richtlinie 2011/61/EU oder auf Basis dieser Richtlinie erlassenen delegierten Rechtsakten nicht nachkommt, so setzt die FMA ESMA hiervon so bald wie möglich und unter vollständiger Angabe der Gründe in Kenntnis.
 (4) Die FMA kann die Verwaltung von AIF durch natürliche oder juristische Personen ohne eine Konzession gemäß § 4 Abs. 1 oder eine Registrierung gemäß § 1 Abs. 5 Z 1 untersagen. Zu diesem Zweck sowie zur Verfolgung der in § 60 Abs. 1 Z 2 genannten Übertretungen durch diese Personen stehen der FMA die Befugnisse gemäß §§ 22b bis 22e Finanzmarktaufsichtsbehördengesetz – FMABG (BGBl. I Nr. 97/2001) zu.
-(5) Die Kosten der FMA aus dem Rechnungskreis Wertpapieraufsicht (§ 19 Abs. 1 Z 3 und Abs. 4 FMABG) sind von gemäß § 4 Abs. 1 konzessionierten oder gemäß § 1 Abs. 5 Z 1 registrierten AIFM, von gemäß § 32 Abs. 3 errichteten Zweigstellen, von Nicht-EU-AIFM gemäß § 39 Abs. 3, von gemäß Art. 14 der Verordnung (EU) Nr. 345/2013 registrierten Verwalter eines qualifizierten Risikokapitalfonds sowie von gemäß Art. 15 der Verordnung (EU) Nr. 346/2013 registrierten Verwalter eines qualifizierten Fonds für soziales Unternehmertum zu tragen. Die FMA hat zu diesem Zweck einen zusätzlichen gemeinsamen Subrechnungskreis für AIFM, Verwalter eines qualifizierten Risikokapitalfonds, Verwalter eines qualifizierten Fonds für soziales Unternehmertum, Verwaltungsgesellschaften (InvFG 2011), Kapitalanlagegesellschaften für Immobilien (ImmoInvFG) und BV-Kassen (BMSVG) zu bilden.
+(5) Die Kosten der FMA aus dem Rechnungskreis Wertpapieraufsicht (§ 19 Abs. 1 Z 3 und Abs. 4 FMABG) sind von gemäß § 4 Abs. 1 konzessionierten oder gemäß § 1 Abs. 5 Z 1 registrierten AIFM, von gemäß § 32 Abs. 3 errichteten Zweigstellen, von Nicht-EU-AIFM gemäß § 39 Abs. 3, von gemäß Art. 14 der Verordnung (EU) Nr. 345/2013 registrierten Verwaltern eines qualifizierten Risikokapitalfonds, von gemäß Art. 15 der Verordnung (EU) Nr. 346/2013 registrierten Verwaltern eines qualifizierten Fonds für soziales Unternehmertum sowie von Verwaltern eines gemäß Art. 5 der Verordnung (EU) 2015/760 zugelassenen europäischen langfristigen Investmentfonds zu tragen. Die FMA hat zu diesem Zweck einen zusätzlichen gemeinsamen Subrechnungskreis für AIFM, Verwalter eines qualifizierten Risikokapitalfonds, Verwalter eines qualifizierten Fonds für soziales Unternehmertum, Verwalter eines europäischen langfristigen Investmentfonds, Verwaltungsgesellschaften (InvFG 2011), Kapitalanlagegesellschaften für Immobilien (ImmoInvFG) und BV-Kassen (BMSVG) zu bilden.
 (6) Die auf Kostenpflichtige gemäß Abs. 5 entfallenden Beträge sind von der FMA mit Bescheid vorzuschreiben; die Festsetzung von Pauschalbeträgen ist zulässig. Die FMA hat nähere Regelungen über diese Kostenaufteilung und ihre Vorschreibung mit Verordnung festzusetzen. Hierbei sind insbesondere zu regeln:
 - 1. Die Bemessungsgrundlagen der einzelnen Arten von Kostenvorschreibungen;
 - 2. die Termine für die Kostenbescheide und die Fristen für die Zahlungen der Kostenpflichtigen.
@@ -987,10 +988,10 @@ Die AIFM haben der FMA alle erforderlichen Auskünfte über die Grundlagen der K
 (2) Falls die Anforderungen dieses Bundesgesetzes weiterhin nicht eingehalten werden, hat die FMA anzuordnen, dass der AIFM die Bestellung für die Verwaltung des betroffenen AIF zurücklegt, sofern es sich um einen EU-AIFM oder einen EU-AIF handelt. In diesem Fall darf der AIF nicht mehr in der Union vertrieben werden. Im Falle eins Nicht-EU-AIFM, der einen Nicht-EU-AIF verwaltet, darf der AIF nicht weiter in der Union vertrieben werden. Die FMA hat unverzüglich die zuständigen Behörden der Aufnahmemitgliedstaaten des AIFM von der Anordnung in Kenntnis zu setzen. § 9 Abs. 3 ist sinngemäß anzuwenden.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40163822","since":"2014-08-12","amended_by":"BGBl. I Nr. 70/2014"} -->
+<!-- {"label":"§ 58","id":"NOR40177453","since":"2015-12-29","amended_by":"BGBl. I Nr. 150/2015"} -->
 
 **Form der Kommunikation mit der FMA elektronische Übermittlung**
-§ 58. Die FMA kann durch Verordnung vorschreiben, dass die Anzeigen und Übermittlungen gemäß § 1 Abs. 5 Z 4, § 8 Abs. 1, § 18 Abs. 1 Z 1, § 20 Abs. 1, § 22 Abs. 1 bis 5 und 7, § 25 Abs. 1, § 29 Abs. 2, § 30 Abs. 2 und 6, § 32 Abs. 2, 3 und 6, § 35 Abs. 2 und 6, § 36 Abs. 2 und 7, § 38 Abs. 2, 6 und 7, § 39 Abs. 1 und 9, § 40 Abs. 2, 4 und 9, § 42 Abs. 3, 5 und 10, § 44 Abs. 2, 3 und 5, § 47 Abs. 3, 7 und 8, § 48 Abs. 6, 8, 8b und 8d, § 49 Abs. 2, 3, 9 und 11 ausschließlich in elektronischer Form zu erfolgen haben sowie bestimmten Gliederungen, technischen Mindestanforderungen und Übermittlungsmodalitäten zu entsprechen haben. Die FMA hat sich dabei an den Grundsätzen der Wirtschaftlichkeit und Zweckmäßigkeit zu orientieren und dafür zu sorgen, dass die jederzeitige elektronische Verfügbarkeit der Daten für die FMA gewährleistet bleibt und Aufsichtsinteressen nicht beeinträchtigt werden. Die FMA hat geeignete Vorkehrungen dafür zu treffen, dass sich die Meldepflichtigen oder gegebenenfalls ihre Einbringungsverantwortlichen während eines angemessenen Zeitraums im System über die Richtigkeit und Vollständigkeit der von ihnen oder ihren Einbringungsverantwortlichen erstatteten Meldedaten vergewissern können.
+§ 58. Die FMA kann durch Verordnung vorschreiben, dass die Anzeigen und Übermittlungen gemäß § 1 Abs. 5 Z 4 und 5, § 8 Abs. 1, § 18 Abs. 1 Z 1, § 20 Abs. 1, § 22 Abs. 1 bis 5 und 7, § 25 Abs. 1, § 29 Abs. 2, § 30 Abs. 2 und 6, § 32 Abs. 2, 3 und 6, § 35 Abs. 2 und 6, § 36 Abs. 2 und 7, § 38 Abs. 2, 6 und 7, § 39 Abs. 1 und 9, § 40 Abs. 2, 4 und 9, § 42 Abs. 3, 5 und 10, § 44 Abs. 2, 3 und 5, § 47 Abs. 3, 7 und 8, § 48 Abs. 6, 8, 8b und 8d, § 49 Abs. 2, 3, 9 und 11 ausschließlich in elektronischer Form zu erfolgen haben sowie bestimmten Gliederungen, technischen Mindestanforderungen und Übermittlungsmodalitäten zu entsprechen haben. Die FMA hat sich dabei an den Grundsätzen der Wirtschaftlichkeit und Zweckmäßigkeit zu orientieren und dafür zu sorgen, dass die jederzeitige elektronische Verfügbarkeit der Daten für die FMA gewährleistet bleibt und Aufsichtsinteressen nicht beeinträchtigt werden. Die FMA hat geeignete Vorkehrungen dafür zu treffen, dass sich die Meldepflichtigen oder gegebenenfalls ihre Einbringungsverantwortlichen während eines angemessenen Zeitraums im System über die Richtigkeit und Vollständigkeit der von ihnen oder ihren Einbringungsverantwortlichen erstatteten Meldedaten vergewissern können.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR40153904","since":"2013-07-22"} -->
@@ -1002,14 +1003,15 @@ Die AIFM haben der FMA alle erforderlichen Auskünfte über die Grundlagen der K
 (4) Die FMA als zuständige Behörde des Referenzmitgliedstaats des betreffenden Nicht-EU-AIFM kann ESMA auffordern, einen Beschluss gemäß Art. 47 Abs. 5 ff der Richtlinie 2011/61/EU zu überprüfen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40163823","since":"2014-08-12","amended_by":"BGBl. I Nr. 70/2014"} -->
+<!-- {"label":"§ 60","id":"NOR40177454","since":"2015-12-29","amended_by":"BGBl. I Nr. 150/2015"} -->
 
 **Verwaltungsstrafen und Veröffentlichungen**
-§ 60. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 100 000 Euro zu bestrafen, wer
+§ 60. (1) Wer
 - 1. gegen das Erfordernis einer Konzession gemäß § 4 Abs. 1 oder das Erfordernis einer Registrierung gemäß § 1 Abs. 5 Z 1 verstößt;
-- 2. trotz Untersagung des Vertriebs durch die FMA gemäß §§ 29 Abs. 5, 30 Abs. 6, 31 Abs. 2, 32 Abs. 6, 35 Abs. 6, 36 Abs. 7, 38 Abs. 6, 40 Abs. 8 und 9, 41 Abs. 4, 42 Abs. 9 und 10, 43 Abs. 4, 44 Abs. 5, 47 Abs. 6 und 7, 49 Abs. 9, 50 oder 56 Abs. 2 Z 5, 10 und 11 sowie Abs. 4 Anteile an AIF vertreibt;
-- 3. entgegen der Anordnung der FMA gemäß § 56 Abs. 4, die Verwaltung von AIF einzustellen, AIF weiter verwaltet.
-(2) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen, wer
+- 2. trotz Untersagung des Vertriebs durch die FMA gemäß § 29 Abs. 5, § 30 Abs. 6, § 31 Abs. 2, § 32 Abs. 6, § 35 Abs. 6, § 36 Abs. 7, § 38 Abs. 6, § 40 Abs. 8 und 9, § 41 Abs. 4, § 42 Abs. 9 und 10, § 43 Abs. 4, § 44 Abs. 5, § 47 Abs. 6 und 7, § 49 Abs. 9, § 50 oder § 56 Abs. 2 Z 5, 10 und 11 sowie Abs. 4 Anteile an AIF vertreibt oder
+- 3. entgegen der Anordnung der FMA gemäß § 56 Abs. 4, die Verwaltung von AIF einzustellen, AIF weiter verwaltet,
+begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 100 000 Euro zu bestrafen.
+(2) Wer
 - 1. es unterlässt, die FMA gemäß § 1 Abs. 5 Z 4 zu unterrichten;
 - 2. gegen die Bestimmung des § 1 Abs. 5 Z 5 verstößt;
 - 3. entgegen § 3 neben einem anderen AIFM einen AIF verwaltet;
@@ -1017,24 +1019,25 @@ Die AIFM haben der FMA alle erforderlichen Auskünfte über die Grundlagen der K
 - 5. der FMA nicht unverzüglich gemäß § 6 Abs. 1 Z 3 die Namen der Nachfolger der Personen, die die Geschäfte der AIFM tatsächlich führen, anzeigt;
 - 6. gegen die Vorschrift des § 7 Abs. 5 verstößt;
 - 7. der FMA entgegen § 8 Abs. 1 nicht alle wesentlichen Änderungen der Voraussetzungen für die Konzessionserteilung vor deren Anwendung anzeigt;
-- 8. gegen die Vorschriften der §§ 10 Abs. 2, 11 bis 17 verstößt;
+- 8. gegen die Vorschriften des § 10 Abs. 2 und der §§ 11 bis 17 verstößt;
 - 9. der FMA nicht unverzüglich die Übertragung von Aufgaben an Dritte gemäß § 18 Abs. 1 Z 1 anzeigt;
 - 10. die Pflichten gemäß § 19 verletzt;
 - 11. gegen die Bestimmungen der §§ 21 bis 23 verstößt;
 - 12. gegen die Informationspflichten des § 25 verstößt;
 - 13. gegen die Offenlegungspflicht des § 26 verstößt;
-- 14. gegen die Bestimmungen der §§ 27 und 28 Abs. 1 verstößt;
-- 15. entgegen der §§ 29 Abs. 5, 30 Abs. 6, 32 Abs. 6, 35 Abs. 6, 36 Abs. 7, 38 Abs. 6, 40 Abs. 9, 42 Abs. 10, 44 Abs. 5, 47 Abs. 7 oder 49 Abs. 9 der FMA die wesentlichen Änderungen der Angaben nicht rechtzeitig mitteilt;
+- 14. gegen die Bestimmungen der § 27 und § 28 Abs. 1 verstößt;
+- 15. entgegen der § 29 Abs. 5, § 30 Abs. 6, § 32 Abs. 6, § 35 Abs. 6, § 36 Abs. 7, § 38 Abs. 6, § 40 Abs. 9, § 42 Abs. 10, § 44 Abs. 5, § 47 Abs. 7 oder § 49 Abs. 9 der FMA die wesentlichen Änderungen der Angaben nicht rechtzeitig mitteilt;
 - 16. trotz Untersagung des Vertriebs gemäß § 51 Abs. 3 weiter Anteile vertreibt;
 - 17. gegen die Bestimmungen der §§ 52 oder 53 verstößt;
 - 18. entgegen § 57 Abs. 1 die Unterrichtung der FMA unterlässt;
 - 19. entgegen § 57 Abs. 2 nicht die Bestellung für die Verwaltung des betroffenen AIF zurücklegt oder einen AIF weiter vertreibt;
-- 20. gegen eine Bestimmung der auf Basis der Richtlinie 2011/61/EU erlassenen delegierten Rechtsakte verstößt.
-- 21. gegen eine gemäß diesem Bundesgesetz von der FMA erlassene Verordnung verstößt.
-(3) Wer als Verantwortlicher (§ 9 VStG) eines AIFM gemäß § 10 Abs. 3 die Pflichten gemäß §§ 40, 40a, 40b, 41 Abs. 1 bis 4 BWG verletzt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe bis zu 150 000 Euro zu bestrafen.
-(4) Wer als Treuhänder gegenüber einem AIFM gemäß § 10 Abs. 3 seiner Offenlegungsverpflichtung gemäß § 40 Abs. 2 BWG nicht nachkommt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit einer Freiheitsstrafe bis zu sechs Wochen oder mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen.
-(5) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung oder einer unter Abs. 1 fallende Verwaltungsübertretung bildet, begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen, wer gegen die Bestimmungen der Verordnung (EU) Nr. 345/2013 oder gegen Bestimmungen der Verordnung (EU) Nr. 346/2013 verstößt.
-(6) Die FMA als zuständige Behörde kann jede Maßnahme oder Sanktion, die bei einem Verstoß gegen die nach diesem Bundesgesetz oder der Richtlinie 2011/61/EU erlassenen Vorschriften oder gegen die Verordnung (EU) Nr. 345/2013 oder die Verordnung (EU) Nr. 346/2013 verhängt wird, öffentlich bekannt machen, sofern eine solche Bekanntgabe die Stabilität der Finanzmärkte nicht ernstlich gefährdet, die Interessen der Anleger nicht beeinträchtigt oder den Beteiligten keinen unverhältnismäßig hohen Schaden zufügt.
+- 20. gegen eine Bestimmung der auf Basis der Richtlinie 2011/61/EU erlassenen delegierten Rechtsakte verstößt oder
+- 21. gegen eine gemäß diesem Bundesgesetz von der FMA erlassene Verordnung verstößt,
+begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen.
+(3) Wer als Verantwortlicher (§ 9 VStG) eines AIFM gemäß § 10 Abs. 3 die Pflichten gemäß § 40, § 40a, § 40b, § 41 Abs. 1 bis 4 BWG verletzt, begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe bis zu 150 000 Euro zu bestrafen.
+(4) Wer als Treuhänder gegenüber einem AIFM gemäß § 10 Abs. 3 seiner Offenlegungsverpflichtung gemäß § 40 Abs. 2 BWG nicht nachkommt, begeht eine Verwaltungsübertretung und ist von der FMA mit einer Freiheitsstrafe bis zu sechs Wochen oder mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen.
+(5) Sofern die Tat nicht den Tatbestand einer unter Abs. 1 fallenden Verwaltungsübertretung bildet, begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen, wer gegen die Bestimmungen der Verordnung (EU) Nr. 345/2013, der Verordnung (EU) Nr. 346/2013 oder der Verordnung (EU) 2015/760 verstößt.
+(6) Die FMA als zuständige Behörde kann jede Maßnahme oder Sanktion, die bei einem Verstoß gegen die nach diesem Bundesgesetz oder der Richtlinie 2011/61/EU erlassenen Vorschriften oder gegen die Verordnung (EU) Nr. 345/2013, die Verordnung (EU) Nr. 346/2013 oder die Verordnung (EU) 2015/760 verhängt wird, öffentlich bekannt machen, sofern eine solche Bekanntgabe die Stabilität der Finanzmärkte nicht ernstlich gefährdet, die Interessen der Anleger nicht beeinträchtigt oder den Beteiligten keinen unverhältnismäßig hohen Schaden zufügt.
 (7) Der von der Veröffentlichung Betroffene kann eine Überprüfung der Rechtmäßigkeit der Veröffentlichung gemäß Abs. 6 in einem bescheidmäßig zu erledigenden Verfahren bei der FMA beantragen. Die FMA hat diesfalls die Einleitung eines solchen Verfahrens in gleicher Weise bekannt zu machen. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Veröffentlichung festgestellt, so hat die FMA die Veröffentlichung richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen. Wird einer Beschwerde gegen einen Bescheid, der gemäß Abs. 6 bekannt gemacht worden ist, in einem Verfahren vor den Gerichtshöfen öffentlichen Rechts aufschiebende Wirkung zuerkannt, so hat die FMA dies in gleicher Weise bekannt zu machen. Die Veröffentlichung ist richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen, wenn der Bescheid aufgehoben wird.
 (8) Bei Verwaltungsübertretungen nach dieser Bestimmung gilt anstelle der Verjährungsfrist des § 31 Abs. 1 VStG eine Verjährungsfrist von 18 Monaten.
 (9) Die von der FMA gemäß diesem Bundesgesetz verhängten Geldstrafen fließen dem Bund zu.
@@ -1131,7 +1134,7 @@ Die FMA als zuständige Behörde hat die ersuchenden zuständigen Behörden übe
 - 6. sonstige Informationen, die wichtig sind, um zu verstehen, wie die Verwaltung und der Vertrieb von AIF durch AIFM in der Union in der Praxis funktioniert.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40171355","since":"2015-07-20","amended_by":"BGBl. I Nr. 68/2015"} -->
+<!-- {"label":"§ 71","id":"NOR40177455","since":"2015-12-29","amended_by":"BGBl. I Nr. 150/2015"} -->
 
 **Verweise und Verordnungen**
 § 71. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden, außer es ist ausdrücklich anderes angeordnet.
@@ -1156,7 +1159,8 @@ Die FMA als zuständige Behörde hat die ersuchenden zuständigen Behörden übe
 - 18. Verordnung (EU) Nr. 1094/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/79/EG der Kommission, ABl. Nr. L 331 vom 15.12.2010 S. 48;
 - 19. Richtlinie 95/46/EG zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten und zum freien Datenverkehr, ABl. Nr. L 281 vom 23.11.1995 S. 31, in der Fassung der Verordnung (EG) Nr. 1882/2003, ABl. Nr. L 284 vom 31.10.2003 S. 1
 - 20. Verordnung (EU) Nr. 345/2013 über Europäische Risikokapitalfonds, ABl. Nr. L 115 vom 25.04.2013, S 1;
-- 21. Verordnung (EU) Nr. 346/2013 über Europäische Fonds für soziales Unternehmertum, ABl. Nr. L 115 vom 25.04,2013, S 18.
+- 21. Verordnung (EU) Nr. 346/2013 über Europäische Fonds für soziales Unternehmertum, ABl. Nr. L 115 vom 25.04,2013, S 18;
+- 22. Verordnung (EU) 2015/760 über europäische langfristige Investmentfonds, ABl. Nr. L 123 vom 19.05.2015, S. 98.
 (3) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 
 ## § 72
