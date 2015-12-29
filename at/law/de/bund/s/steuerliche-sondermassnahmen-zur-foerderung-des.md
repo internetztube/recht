@@ -44,3 +44,8 @@ Wandelschuldverschreibungen gleichzuhalten sind Schuldverschreibungen, die von W
 <!-- {"label":"§ 4","id":"NOR12052306","since":"1993-04-21"} -->
 
 § 4. Mit der Vollziehung der §§ 1 bis 3 ist der Bundesminister für Finanzen betraut.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40177659","since":"2015-12-29","amended_by":"BGBl. I Nr. 157/2015"} -->
+
+§ 5. § 1 Abs. 2 Z 1 lit. a und § 1 Abs. 2 Z 2 in der Fassung des BGBl. I Nr. 157/2015 treten mit 1. Jänner 2016 in Kraft.
