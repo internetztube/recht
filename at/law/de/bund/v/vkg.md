@@ -316,7 +316,7 @@ liegen.
 - 4. im übrigen der Bundesminister für Arbeit und Soziales, hinsichtlich der Befreiung von Bundesverwaltungsabgaben im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40172065","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 14","id":"NOR40178160","since":"2015-12-29","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Inkrafttreten**
 § 14. (1) § 8 Abs. 2 bis 5, § 8 Abs. 6 zweiter Satz, § 9 Abs. 1, §§ 12 und 13 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -341,6 +341,9 @@ liegen.
 - 3. § 10 Abs. 12a, § 10 Abs. 13 Z 2 sowie § 10 Abs. 16 und 19 mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 120/2012 folgenden Tag.
 (14) § 5, § 6, § 8g sowie § 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013 treten mit 1. August 2013 in Kraft und gelten für Väter, deren Kinder nach dem 31. Juli 2013 adoptiert oder in unentgeltliche Pflege genommen werden.
 (15) § 10 Abs. 6 und 10 in der Fassung des Bundesgesetzes BGBl I Nr. 65/2015 tritt mit 1. September 2015 in Kraft.
+(16) § 5 Abs. 1, 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015 tritt mit 1. Jänner 2016 in Kraft.
+(17) § 1 Abs. 1a, § 2 Abs. 5 und § 5 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2015 treten mit 1. Jänner 2016 in Kraft.
+(18) § 8 Abs. 1, § 8a, § 8b Abs. 2, 5, 6 und 10, § 8c Abs. 1, § 8d Abs. 1 sowie § 10 Abs. 11a, 14 und 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2015 treten mit 1. Jänner 2016 in Kraft und gelten für Väter (Adoptiv- oder Pflegeväter), deren Kinder ab diesem Zeitpunkt geboren (adoptiert oder in unentgeltliche Pflege genommen) werden.
 
 ## Art. 18
 <!-- {"label":"Art. 18","id":"NOR12104239","since":"1990-01-01"} -->
