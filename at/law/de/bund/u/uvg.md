@@ -311,7 +311,7 @@ language_status: "official"
 - 3. des § 34a Abs. 2 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40108934","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
+<!-- {"label":"§ 37","id":"NOR40177071","since":"2015-12-29","amended_by":"BGBl. I Nr. 156/2015"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 37. (1) Die §§ 3, 4, 6, 7, 8, 9, 10a, 12, 13, 14, 16, 18, 19, 21, 22, 24, 26, 27, 28, 33, 34a, 34b und 36 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2009 treten mit 1. Jänner 2010 in Kraft.
@@ -326,6 +326,7 @@ language_status: "official"
 (10) § 19 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2009 ist auf Verfahren anzuwenden, in denen der Antrag auf Vorschussgewährung auf Grund des § 4 Z 4 oder einer einstweiligen Verfügung nach dem 31. Dezember 2009 bei Gericht eingelangt ist.
 (11) § 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2009 ist auf Handlungen und Unterlassungen anzuwenden, die nach dem 31. Dezember 2009 vorgenommen worden sind.
 (12) § 28 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2009 ist auf Verfahren anzuwenden, für die der Exekutionsantrag durch den Präsidenten des Oberlandesgerichtes nach dem 31. Dezember 2009 bei Gericht eingelangt ist.
+(13) § 24 in der Fassung der Gerichtsgebühren-Novelle 2015, BGBl. I Nr. 156/2015 tritt mit 1. Jänner 2016 in Kraft und ist auf Fälle anzuwenden, in denen das Rechtsmittel nach dem 31. Dezember 2015 erhoben wird.
 
 ## Art. 18 § 1
 <!-- {"label":"Art. 18 § 1","id":"NOR40109647","since":"2010-01-01"} -->
