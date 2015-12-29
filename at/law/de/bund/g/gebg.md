@@ -392,6 +392,11 @@ Tarifpost
 (4) Die gemäß Abs. 3 vergebührten Schriften sind von der Gebührenpflicht gemäß § 14 Tarifpost 4, 13 und 14 befreit.
 (5) Die Gebührenschuld entsteht mit der Einbringung des Antrages auf Ermittlung der Fähigkeit, eine eingetragene Partnerschaft begründen zu können. Gebührenschuldner sind die Antragsteller zur ungeteilten Hand.
 
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR40178484","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
+
+§ 14a. Der Bundesminister für Finanzen wird ermächtigt, zur Abgeltung der Inflation die festen Gebührensätze des § 11 Abs. 3 und § 14 einmal jährlich im Verordnungsweg zu erhöhen. Der Vergleichsstichtag für die erste Inflationsanpassung ist der 31. Dezember 2005. Die Verordnung ist bis spätestens 30. Juni eines jeden Kalenderjahres im Bundesgesetzblatt kundzumachen und gilt für die jeweiligen Gebühren ab 1. Juli des Jahres der Kundmachung.
+
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40105812","since":"2009-08-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
@@ -684,7 +689,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 (6) Schriften, die unmittelbar durch die Geburt eines Kindes veranlasst sind (insbesondere Geburtsurkunde, Staatsbürgerschaftsnachweis, Reisedokument), sofern sie innerhalb von zwei Jahren ab der Geburt ausgestellt werden, sind von den Stempelgebühren und den Verwaltungsabgaben des Bundes befreit; dies gilt auch für jene ausländischen Schriften, die in diesem Zusammenhang zum amtlichen Gebrauch vorgelegt werden. Die Befreiung ist auf Schriften gemäß § 14 Tarifpost 2 Abs. 1 Z 3 sowie auf Reisedokumente gemäß § 14 Tarifpost 9 Abs. 1 Z 4 und 4a nicht anzuwenden. Den Städten mit eigenem Statut (einschließlich Wien) sowie den Gemeinden Leoben und Schwechat steht für die Ausstellung von gebührenfreien Reisedokumenten und Aufenthaltstiteln ein Pauschalbetrag zu, der für die Städte mit eigenem Statut 0,12 Euro jährlich je Einwohner und für die Gemeinden Leoben und Schwechat 0,20 Euro jährlich je Einwohner (§ 9 Abs. 9 des Finanzausgleichsgesetzes 2008, BGBl. I Nr. 103/2007, in der jeweils geltenden Fassung) beträgt.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40173440","since":"2015-08-14","amended_by":"BGBl. I Nr. 105/2015"} -->
+<!-- {"label":"§ 37","id":"NOR40178485","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 § 37. (1) § 14 TP 6 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 tritt am 1. September 1997 in Kraft.
 (2) Die festen Gebührensätze, § 2 Z 3, § 4, § 5 Abs. 2, § 14 Tarifpost 1 Abs. 1 Z 1 und Abs. 3, Tarifpost 6 Abs. 3, Tarifpost 6 Abs. 5 Z 3, Z 4, Z 4a, Z 8, Z 14, Z 17, Z 19, Tarifpost 11 und Tarifpost 14 Abs. 2 Z 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997, treten mit 1. Dezember 1997 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 30. November 1997 verwirklicht werden. § 14 Tarifpost 1 Abs. 4 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 130/1997 ist auf Sachverhalte anzuwenden, die vor dem 1. Dezember 1997 verwirklicht wurden. Abweichend vom ersten Satz treten die Gebührensätze des § 14 Tarifpost 15 (Anm.: idF BGBl. I Nr. 103/1997) mit 1. März 1998 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 28. Februar 1998 verwirklicht werden. § 14 Tarifpost 6 Abs. 5 Z 22 tritt mit 1. März 1998 in Kraft und ersetzt Art. IV Z 1 des Bundesgesetzes, mit dem das Kraftfahrgesetz 1967 (19. KFG-Novelle), die 4. Kraftfahrgesetz-Novelle und das Gebührengesetz 1957 geändert werden, BGBl. I Nr. 103/1997.
@@ -732,6 +737,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 (34) § 14 Tarifpost 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2014 tritt mit 1. Jänner 2015 in Kraft und ist auf alle Anträge anzuwenden, die nach dem 31. Dezember 2014 eingebracht werden. § 14 Tarifpost 8 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 105/2014 ist auf die Erteilung jener Einreisetitel anzuwenden, für die ein Ansuchen auf Erteilung vor dem 1. Jänner 2015 eingebracht wird.
 (35) § 35 Abs. 6 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2015 tritt mit 1. Jänner 2014 in Kraft.
 (36) § 33 Tarifpost 20 Abs. 2 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2015 tritt mit 9. Jänner 2016 in Kraft.
+(37) § 11 Abs. 3 tritt mit 1. Jänner 2016 in Kraft.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12042983","since":"1957-12-20"} -->
