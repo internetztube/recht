@@ -1301,6 +1301,11 @@ Diese Verpflichtungen gelten vorbehaltlich des Abs. 7 nicht, wenn die technische
 § 116h. (1) § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014 tritt mit 1. März 2014 in Kraft.
 (2) § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2012 ist weiterhin auf Erzeugnisse anzuwenden, für welche die Steuerschuld vor dem 1. März 2014 entstanden ist.
 
+## § 116i
+<!-- {"label":"§ 116i","id":"NOR40178498","since":"2015-12-29"} -->
+
+§ 116i. § 1 Abs. 3 Z 2 bis Z 8 sowie Abs. 9, § 4 Abs. 4 Z 4 und Z 8, § 38 Abs. 3, § 39 Abs. 3, § 45 Abs. 1 und Abs. 3, § 46 Abs. 6, § 47 Abs. 1 und Abs. 2, § 48 einschließlich der Überschrift sowie § 86 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015 treten mit 1. Mai 2016 in Kraft.
+
 ## § 117
 <!-- {"label":"§ 117","id":"NOR12053445","since":"1995-01-01"} -->
 
