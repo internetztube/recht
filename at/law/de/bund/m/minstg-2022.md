@@ -86,84 +86,35 @@ ein zusätzlicher Verzicht auf die Anwendung der Mineralöl betreffenden Bestimm
   - b) beim Eingang aus Drittgebieten der Ort, an dem das Mineralöl in sinngemäßer Anwendung von Art. 40 des Zollkodex zu gestellen ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40124371","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40178586","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **Steuersätze**
 § 3. (1) Die Mineralölsteuer beträgt:
-- 1. für 1 000 l Benzin der Unterpositionen 2710 11 31 (soweit der Bleigehalt 0,013 g je Liter nicht übersteigt), 2710 11 41, 2710 11 45 und 2710 11 49 der Kombinierten Nomenklatur,
-  - a) wenn die Steuerschuld nach dem 31. Dezember 2004 und vor dem 1. Juli 2007 entsteht,
-    - aa) mit einem Schwefelgehalt von höchstens 10 mg/kg 417 Euro;
-    - bb) mit einem Schwefelgehalt von mehr als 10 mg/kg 432 Euro;
-  - b) wenn die Steuerschuld nach dem 30. Juni 2007 und vor dem 1. Oktober 2007 entsteht,
-    - aa) mit einem Schwefelgehalt von höchstens 10 mg/kg 447 Euro;
-    - bb) mit einem Schwefelgehalt von mehr als 10 mg/kg 462 Euro;
-  - c) wenn die Steuerschuld nach dem 30. September 2007 entsteht,
-    - aa) mit einem Gehalt an biogenen Stoffen von mindestens 44 l und einem Schwefelgehalt von höchstens 10 mg/kg 442 Euro;
-    - bb) ansonsten 475 Euro;
-  - d) wenn die Steuerschuld nach dem 31. Dezember 2009 entsteht,
-    - aa) mit einem Gehalt an biogenen Stoffen von mindestens 46 l und einem Schwefelgehalt von höchstens 10 mg/kg 442 Euro;
-    - bb) ansonsten 475 Euro;
-  - e) wenn die Steuerschuld nach dem 31. Dezember 2010 entsteht,
-    - aa) mit einem Gehalt an biogenen Stoffen von mindestens 46 l und einem Schwefelgehalt von höchstens 10 mg/kg 482 Euro;
-    - bb) ansonsten 515 Euro;
-- 2. für 1 000 l Benzin der Unterpositionen 2710 11 31, 2710 11 51 und 2710 11 59 der Kombinierten Nomenklatur,
-  - a) wenn die Steuerschuld nach dem 31. Dezember 2004 und vor dem 1. Juli 2007 entsteht,
-    - aa) mit einem Schwefelgehalt von höchstens 10 mg/kg 489 Euro;
-    - bb) mit einem Schwefelgehalt von mehr als 10 mg/kg 504 Euro;
-  - b) wenn die Steuerschuld nach dem 30. Juni 2007 und vor dem 1. Oktober 2007 entsteht,
-    - aa) mit einem Schwefelgehalt von höchstens 10 mg/kg 519 Euro;
-    - bb) mit einem Schwefelgehalt von mehr als 10 mg/kg 534 Euro;
-  - c) wenn die Steuerschuld nach dem 30. September 2007 entsteht,
-    - aa) mit einem Gehalt an biogenen Stoffen von mindestens 44 l und einem Schwefelgehalt von höchstens 10 mg/kg 514 Euro;
-    - bb) ansonsten 547 Euro;
-  - d) wenn die Steuerschuld nach dem 31. Dezember 2009 entsteht,
-    - aa) mit einem Gehalt an biogenen Stoffen von mindestens 46 l und einem Schwefelgehalt von höchstens 10 mg/kg 514 Euro;
-    - bb) ansonsten 547 Euro;
-  - e) wenn die Steuerschuld nach dem 31. Dezember 2010 entsteht,
-    - aa) mit einem Gehalt an biogenen Stoffen von mindestens 46 l und einem Schwefelgehalt von höchstens 10 mg/kg 554 Euro;
-    - bb) ansonsten 587 Euro;
-- 3. für 1 000 l mittelschwere Öle der Unterpositionen 2710 19 21 und 2710 19 25 der Kombinierten Nomenklatur,
-  - a) 325 Euro, wenn die Steuerschuld nach dem 30. September 2005 und vor dem 1. Juli 2007 entsteht;
-  - b) 355 Euro, wenn die Steuerschuld nach dem 30. Juni 2007 entsteht;
-  - c) 397 Euro, wenn die Steuerschuld nach dem 31. Dezember 2010 entsteht;
+- 1. für 1 000 l Benzin der Unterpositionen 2710 11 31 (soweit der Bleigehalt 0,013 g je Liter nicht übersteigt), 2710 11 41, 2710 11 45 und 2710 11 49 der Kombinierten Nomenklatur
+  - a) mit einem Gehalt an biogenen Stoffen von mindestens 46 l und einem Schwefelgehalt von höchstens 10 mg/kg, sofern jeweils gleichmäßig verteilt, 482 Euro;
+  - b) ansonsten 515 Euro;
+- 2. für 1 000 l Benzin der Unterpositionen 2710 11 31, 2710 11 51 und 2710 11 59 der Kombinierten Nomenklatur
+  - a) mit einem Gehalt an biogenen Stoffen von mindestens 46 l und einem Schwefelgehalt von höchstens 10 mg/kg, sofern jeweils gleichmäßig verteilt, 554 Euro;
+  - b) ansonsten 587 Euro;
+- 3. für 1 000 l mittelschwere Öle der Unterpositionen 2710 19 21 und 2710 19 25 der Kombinierten Nomenklatur, 397 Euro;
 - 4. für 1 000 l Gasöle der Unterpositionen 2710 19 41 bis 2710 19 49 der Kombinierten Nomenklatur, ausgenommen gekennzeichnetes Gasöl,
-  - a) wenn die Steuerschuld nach dem 30. September 2005 und vor dem 1. Juli 2007 entsteht,
-    - aa) mit einem Gehalt an biogenen Stoffen von mindestens 44 l und einem Schwefelgehalt von höchstens 10 mg/kg 297 Euro;
-    - bb) ansonsten 325 Euro;
-  - b) wenn die Steuerschuld nach dem 30. Juni 2007 entsteht,
-    - aa) mit einem Gehalt an biogenen Stoffen von mindestens 44 l und einem Schwefelgehalt von höchstens 10 mg/kg 347 Euro;
-    - bb) ansonsten 375 Euro;
-  - c) wenn die Steuerschuld nach dem 31. Dezember 2009 entsteht,
-    - aa) mit einem Gehalt an biogenen Stoffen von mindestens 66 l und einem Schwefelgehalt von höchstens 10 mg/kg 347 Euro;
-    - bb) ansonsten 375 Euro;
-  - d) wenn die Steuerschuld nach dem 31. Dezember 2010 entsteht,
-    - aa) mit einem Gehalt an biogenen Stoffen von mindestens 66 l und einem Schwefelgehalt von höchstens 10 mg/kg 397 Euro;
-    - bb) ansonsten 425 Euro;
+  - a) mit einem Gehalt an biogenen Stoffen von mindestens 66 l und einem Schwefelgehalt von höchstens 10 mg/kg, sofern jeweils gleichmäßig verteilt, 397 Euro;
+  - b) ansonsten 425 Euro;
 - 5. für 1 000 l gekennzeichnetes Gasöl (§ 9)
-  - a) mit einem Schwefelgehalt von höchstens 10 mg/kg 98 Euro;
-  - b) mit einem Schwefelgehalt von mehr als 10 mg/kg 128 Euro;
-- 6. für 1 000 kg gasförmige Kohlenwasserstoffe, die als Treibstoff verwendet werden, ausgenommen Erdgas, 261 €;
+  - a) mit einem Schwefelgehalt von höchstens 10 mg/kg, sofern gleichmäßig verteilt, 98 Euro;
+  - b) ansonsten 128 Euro;
+- 6. für 1 000 kg gasförmige Kohlenwasserstoffe, die als Treibstoff verwendet werden, ausgenommen Erdgas, 261 Euro;
 - 7. für Heizöle der Unterpositionen 2710 19 61 bis 2710 19 69 der Kombinierten Nomenklatur,
-  - a) wenn sie zum Verheizen oder zu einem nach § 4 Abs. 1 Z 9 lit. a begünstigten Zweck verwendet werden, für 1 000 kg 60 Euro,
-  - b) ansonsten für 1 000 l, wenn die Steuerschuld nach dem 30. September 2005 und vor dem 1. Juli 2007 entsteht,
-    - aa) mit einem Gehalt an biogenen Stoffen von mindestens 44 l und einem Schwefelgehalt von höchstens 10 mg/kg 297 Euro;
-    - bb) ansonsten 325 Euro;
-  - c) ansonsten für 1 000 l, wenn die Steuerschuld nach dem 30. Juni 2007 entsteht,
-    - aa) mit einem Gehalt an biogenen Stoffen von mindestens 44 l und einem Schwefelgehalt von höchstens 10 mg/kg 347 Euro;
-    - bb) ansonsten 375 Euro;
-  - d) ansonsten für 1 000 l, wenn die Steuerschuld nach dem 31. Dezember 2009 entsteht,
-    - aa) mit einem Gehalt an biogenen Stoffen von mindestens 66 l und einem Schwefelgehalt von höchstens 10 mg/kg 347 Euro;
-    - bb) ansonsten 375 Euro;
-  - e) ansonsten für 1 000 l, wenn die Steuerschuld nach dem 31. Dezember 2010 entsteht,
-    - aa) mit einem Gehalt an biogenen Stoffen von mindestens 66 l und einem Schwefelgehalt von höchstens 10 mg/kg 397 Euro;
-    - bb) ansonsten 425 Euro;
-- 8. für 1 000 kg Flüssiggase, wenn sie als Treibstoff verwendet werden, 261 €, ansonsten 43 €;
+  - a) wenn sie zum Verheizen verwendet werden, für 1 000 kg 60 Euro;
+  - b) ansonsten für 1 000 l
+    - aa) mit einem Gehalt an biogenen Stoffen von mindestens 66 l und einem Schwefelgehalt von höchstens 10 mg/kg, sofern jeweils gleichmäßig verteilt, 397 Euro;
+- bb) ansonsten 425 Euro; 8. für 1 000 kg Flüssiggase, wenn sie als Treibstoff verwendet werden, 261 €, ansonsten 43 €;
 - 9. andere als die in Z 1 bis 8 angeführten Mineralöle, einschließlich der Mineralöle, auf die gemäß § 2 Abs. 8 die Bestimmungen dieses Bundesgesetzes über Kraftstoffe und Heizstoffe anzuwenden sind, unterliegen demselben Steuersatz wie jene Mineralöle, denen sie nach ihrer Beschaffenheit und ihrem Verwendungszweck am nächsten stehen.
 (1a) Zur Erreichung des Gehaltes an biogenen Stoffen im Sinne von Abs. 1 können Bioethanol, Fettsäuremethylester, Biogas, Biomethanol, Biodimethylether, Bio-ETBE, Bio-MTBE, synthetische Biokraftstoffe, Biowasserstoff und reines Pflanzenöl eingesetzt werden, wobei die Anrechnung auf den Anteil mit biogenem Ursprung beschränkt ist, insbesondere im Falle von Bio-ETBE auf einen Anteil in Höhe von 47% des beigemischten Bio-ETBE und im Falle von Bio-MTBE auf einen Anteil von 36% des beigemischten Bio-MTBE.
 (2) Die Mineralölsteuer für Kraftstoffe beträgt 515 Euro für 1 000 l, wenn sie anstelle von Benzin als Treibstoff verwendet werden sollen, ansonsten 425 Euro.
 (3) Die Mineralölsteuer für Heizstoffe beträgt für 1 000 l
-- a) mit einem Schwefelgehalt von höchstens 10 mg/kg 98 Euro;
-- b) mit einem Schwefelgehalt von mehr als 10 mg/kg 128 Euro.
+  - a) mit einem Schwefelgehalt von höchstens 10 mg/kg, sofern gleichmäßig verteilt, 98 Euro;
+  - b) ansonsten 128 Euro.
 (4) Liter (l) im Sinne dieses Bundesgesetzes ist das Liter bei +15 °C. Das Gewicht der Umschließungen gehört nicht zum Gewicht des Mineralöls.
 
 ## § 4
@@ -1007,6 +958,12 @@ Diese Verpflichtungen gelten vorbehaltlich des Abs. 7 nicht, wenn die technische
 <!-- {"label":"§ 64p","id":"NOR40173971","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 § 64p. § 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 tritt mit 1. Jänner 2016 in Kraft.
+
+## § 64q
+<!-- {"label":"§ 64q","id":"NOR40178598","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
+
+§ 64q. (1) § 2 Abs. 7, § 2a Z 2 bis 8, § 4 Abs. 2 Z 1 und 4, § 9 Abs. 2 und Abs. 11, § 21 Abs. 1 Z 1, § 30 Abs. 3, § 37 Abs. 1 und Abs. 3, § 38 Abs. 6, § 39 Abs. 1 und Abs. 2, § 40 einschließlich der Überschrift sowie § 47 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015, treten mit 1. Mai 2016 in Kraft.
+(2) § 11 Abs. 3 vorletzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015 tritt mit 1. Jänner 2016 in Kraft.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12053747","since":"1995-01-01"} -->
