@@ -434,7 +434,7 @@ gebührt für jeden Tag der Vertretung eine Vergütung in Höhe des verhältnism
 § 31. Mit dem Inkrafttreten dieses Bundesgesetzes ist auf die nach § 1 Abs. 1 unter dieses Bundesgesetz fallenden Personen das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, nicht mehr anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40172197","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 32","id":"NOR40179052","since":"2015-12-29","amended_by":"BGBl. I Nr. 164/2015"} -->
 
 § 32. (1) Dieses Bundesgesetz tritt am 1. September 1966 in Kraft.
 (2) Der Titel sowie § 1, § 2 Abs. 2 lit. d bis i und § 4 in der Fassung des Bundesgesetzes BGBl. Nr. 644/1994 treten mit 1. September 1994 in Kraft.
@@ -461,9 +461,14 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 - 2. § 19 Abs. 8 mit 1. September 2019.
 (17) § 2 Abs. 1a und Abs. 2 lit. o in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2015 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (18) In der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015 treten in Kraft:
-- 1. § 2 Abs. 2 lit. o mit 12. Februar 2015,
-- 2. § 14 Abs. 1, § 17a Abs. 1, § 18 samt Überschrift, § 19 Abs. 10, § 29 Abs. 1, § 33 Abs. 2 und die Anlage zu § 8 mit 1. September 2015,
+- 1. § 2 Abs. 2 lit. o und § 18 samt Überschrift mit 12. Februar 2015,
+- 2. § 14 Abs. 1, § 17a Abs. 1, § 19 Abs. 10, § 29 Abs. 1, § 33 Abs. 2 und die Anlage zu § 8 mit 1. September 2015,
 - 3. der bisherige § 7 sowie der Entfall des § 32 Abs. 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013, des § 32 Abs. 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2014 und des § 32 Abs. 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2015 mit dem der Kundmachung folgenden Tag.
+(19) In der Fassung des Bundesgesetzes BGBl. I Nr. 164/2015 treten in Kraft:
+- 1. § 26 Abs. 1b (§ 2 Abs. 1b in der bis zum Ablauf des 31. August 2015 geltenden Fassung) mit 12. Februar 2015,
+- 2. § 2 Abs. 2a sowie der Entfall des § 2 Abs. 1a mit 1. September 2015,
+- 3. § 18 Abs. 1, § 19 Abs. 9 und 10, § 20 Abs. 2, § 21 Abs. 2, § 22 Abs. 2, § 23 Abs. 4 und § 24 Abs. 1 und 2 mit 1. Jänner 2016,
+- 4. § 19 Abs. 8 mit 1. September 2019.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40172153","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
