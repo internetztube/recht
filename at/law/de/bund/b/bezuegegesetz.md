@@ -694,7 +694,7 @@ des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Europ�
   - d) beträgt für die Teile der wiederkehrenden Leistung, die das Dreifache der jeweils geltenden monatlichen Höchstbeitragsgrundlage nach § 45 ASVG übersteigen, sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 25%.
 
 ## Art. 7 § 45
-<!-- {"label":"Art. 7 § 45","id":"NOR40172070","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"Art. 7 § 45","id":"NOR40179134","since":"2015-12-29","amended_by":"BGBl. I Nr. 164/2015"} -->
 
 **ABSCHNITT III**
 **Artikel VII**
@@ -752,6 +752,7 @@ des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Europ�
 (26) § 44n Z 2 lit. a und b in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Juli 2012 in Kraft.
 (27) § 44n in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 tritt mit 1. Jänner 2015 in Kraft.
 (28) § 29, § 34 Abs. 3, § 43 Abs. 1 und § 44f in der Fassung des Bundesgesetzes BGBl I Nr. 65/2015 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(29) § 49k Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2015 tritt mit 1. Jänner 2016 in Kraft.
 
 ## Art. 7 § 45a
 <!-- {"label":"Art. 7 § 45a","id":"NOR12015427","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
