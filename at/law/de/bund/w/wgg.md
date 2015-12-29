@@ -83,7 +83,7 @@ so gelten – frühestens mit Wirkung ab 1. Jänner 1994 – die Bestimmungen di
 (3) Die Übertragung von Geschäftsanteilen an einer Gesellschaft mit beschränkter Haftung oder die Übertragung von Aktien muß an die Zustimmung des Aufsichtsrates gebunden sein.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"NOR40105112","since":"2009-01-01","amended_by":"BGBl. I Nr. 25/2009"} -->
+<!-- {"label":"Art. 1 § 7","id":"NOR40177522","since":"2015-12-29","amended_by":"BGBl. I Nr. 157/2015"} -->
 
 **Geschäftskreis**
 § 7. (1) Die Bauvereinigung hat sich nach ihrem Genossenschaftsvertrag (Gesellschaftsvertrag, Satzung) und tatsächlich mit der Errichtung und Verwaltung von Wohnungen mit einer Nutzfläche von höchstens 150 m2 mit normaler Ausstattung, von Eigenheimen mit höchstens zwei Wohnungen dieser Art und von Heimen sowie mit Sanierungen größeren Umfanges im Inland zu befassen und ihr Eigenkapital vornehmlich für diese Zwecke einzusetzen. Diesfalls wird die Bauvereinigung im eigenen Namen und auf eigene Rechnung tätig. Mit der Errichtung und Verwaltung zusammenhängende Geschäfte und Tätigkeiten können auch für andere gemeinnützige Bauvereinigungen vorgenommen werden. Die Verwaltung schließt alle Maßnahmen der Gebäudebewirtschaftung, insbesondere die Instandhaltung und Instandsetzung samt der Errichtung von Hauswerkstätten zur Durchführung kleinerer Instandhaltungs- und Instandsetzungsarbeiten im Umfang des nötigen Bedarfs sowie die befugte Ausstellung von Energieausweisen und die Verbesserung mit ein.
@@ -120,7 +120,7 @@ Die Gesellschaft gilt diesfalls als Unternehmen im Sinne des § 1 Abs. 2 des Gen
 (5) Hat eine Bauvereinigung Wohnungen im eigenen Namen tatsächlich errichtet und muß sie diese Tätigkeit später wegen Fehlens der wirtschaftlichen Voraussetzungen (Wohnungsbedarf oder Finanzierungsmöglichkeit) zeitweise einstellen, so hat sie bei der Landesregierung einen Antrag auf Bewilligung der Unterbrechung der Bautätigkeit einzubringen. Die Landesregierung kann nach Anhörung der nach dem Sitz der Bauvereinigung zuständigen Finanzbehörde einen Zeitraum von höchstens fünf Jahren festlegen, innerhalb dessen die Bautätigkeit unterbrochen werden darf.
 (6) Verfügt eine Bauvereinigung über Eigenkapital, das nicht zur Deckung langfristiger Vermögensbestände oder der vorausschauenden Sicherung des laufenden Geschäftsbetriebes und sich daraus ergebender Finanzierungserfordernisse unter Berücksichtigung einer Liquiditätsreserve von 20 vH verwendet wurde, so hat sie dieses Eigenkapital (Reservekapital) innerhalb der folgenden drei Geschäftsjahre für Geschäfte im Sinne der Abs. 1 bis 4b zu widmen. In diesen Zeitraum werden Geschäftsjahre, für die im Sinne des Abs. 5 von der Landesregierung festgelegt wurde, daß die Bautätigkeit unterbrochen werden darf, nicht eingerechnet.
 (6a) Der Bundesminister für Finanzen hat im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit bei einer Änderung der wirtschaftlichen Voraussetzungen im Sinne des Abs. 5 (Wohnungsbedarf oder Finanzierungsmöglichkeiten) durch Verordnung Richtlinien zu erlassen, die eine Erhöhung der zulässigen Liquiditätsreserve und des Verwendungszeitraumes gemäß Abs. 6 auf höchstens 110 vH bzw. fünf Jahre vorsehen. Vor Erlassung einer Verordnung ist auch jeder Revisionsverband im Sinne des § 5 Abs. 1 anzuhören.
-(7) Verbindlichkeiten der Bauvereinigung, die der langfristigen Finanzierung von Baulichkeiten dienen und dem Entgelt für die Überlassung des Gebrauchs (§ 14 Abs. 1 Z 1 und 2) oder dem Preis für die Übertragung ins Eigentum (§§ 15 und 15a) von Wohnungen und Geschäftsräumen zugrunde liegen, sind bei der Errechnung der fiktiven Schuldentilgungsdauer gemäß § 24 Abs. 1 des Unternehmensreorganisationsgesetzes, BGBl. I Nr. 114/1997, in dem Ausmaß zu berücksichtigen, das dem Ausfallsrisiko an Mieten, Nutzungsentgelten oder Kaufpreiszahlungen entspricht.
+(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 157/2015)
 
 ## Art. 1 § 8
 <!-- {"label":"Art. 1 § 8","id":"NOR12154523","since":"1994-01-01","amended_by":"BGBl. Nr. 800/1993"} -->
@@ -890,7 +890,7 @@ Das Körperschaftsteuergesetz 1988, zuletzt geändert durch BGBl. Nr. 699/1991, 
   - b) Eigenkapital im Sinne des § 7 Abs. 6 des Wohnungsgemeinnützigkeitsgesetzes, das zu Beginn des ersten Wirtschaftsjahres, das nach dem 31. Dezember 1992 endet, vorhanden ist, gilt am Schluß des unmittelbar vorangegangenen Wirtschaftsjahres als gebildet.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR40167126","since":"2014-12-30","amended_by":"BGBl. I Nr. 100/2014"} -->
+<!-- {"label":"Art. 4","id":"NOR40177554","since":"2015-12-29","amended_by":"BGBl. I Nr. 157/2015"} -->
 
 **ARTIKEL IV**
 **Inkrafttreten und Vollziehung**
@@ -911,7 +911,7 @@ Das Körperschaftsteuergesetz 1988, zuletzt geändert durch BGBl. Nr. 699/1991, 
 (1d) Die Aufhebung des § 30 Abs. 3 tritt mit Ablauf des 31. Dezember 1997 in Kraft. Diese Bestimmung ist jedoch auch nach dem 31. Dezember 1997 anzuwenden, wenn der Antrag, mit dem die Eintragung begehrt wird, noch vor dem 1. Jänner 1998 bei Gericht eingelangt ist.
 (1e) § 30 samt Überschrift tritt mit Ablauf des 31. Mai 2000 außer Kraft. Diese Bestimmung ist noch auf alle Schriften und Amtshandlungen anzuwenden, hinsichtlich derer der Anspruch auf die Gebühr vor dem 1. Juni 2000 begründet wird.
 (1f) § 7 Abs. 3 Z 6a, § 7 Abs. 4b, § 9b, § 20 Abs. 1 Z 3, § 39 Abs. 6a bis 6d und § 39 Abs. 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft.
-(Anm.: Abs. 1g aufgehoben durch VfGH, BGBl. I Nr. 5/2003)
+(Anm.: Abs. 1 g aufgehoben durch VfGH, BGBl. I Nr. 5/2003)
 (1h) § 6 Abs. 1 und 2, § 14d Abs. 2 Z 1 und § 38 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 treten mit 1. Jänner 2002 in Kraft.
 (1i) § 7 Abs. 3 Z 6a, § 7 Abs. 3 Z 12, § 7 Abs. 4b, § 7 Abs. 6 und 6a, § 13 Abs. 1, § 15 Abs. 1, § 15a, § 15b, § 15c lit. b, §§ 15d bis f, § 17a, § 17b, § 18 Abs. 3 und Abs. 3a, § 23 Abs. 4b und Abs. 4c, § 39 Abs. 6e, 6f, 21 bis 21c in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2001 treten mit 1. Jänner 2002 in Kraft.
 (1j) § 15c lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2001 tritt mit 1. Juli 2000 in Kraft.
@@ -921,6 +921,8 @@ Das Körperschaftsteuergesetz 1988, zuletzt geändert durch BGBl. Nr. 699/1991, 
 (1n) § 7 Abs. 1 und § 14d Abs. 1a in der Fassung BGBl. I Nr. 25/2009 treten mit 1. Jänner 2009 in Kraft.
 (1o) § 9a in der Fassung des Bundesgesetzes, BGBl. I Nr. 135/2009, tritt mit 1. Jänner 2010 in Kraft.
 (1p) § 14a Abs. 2 Z 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2014 tritt mit 1. Jänner 2015 in Kraft. Die Bestimmung ist in dieser Fassung auch in gerichtlichen Verfahren anzuwenden, die am 1. Jänner 2015 bereits anhängig geworden, aber noch nicht rechtskräftig entschieden worden sind. Im Übrigen ist sie in dieser Fassung ab ihrem Inkrafttreten auch auf Mietverträge anzuwenden, die vor dem 1. Jänner 2015 geschlossen wurden.
+(1q) § 1 Abs. 3, § 3, § 6 Abs. 2, § 7 Abs. 1, Abs. 3 Z 6 und Z 10, Abs. 3a, 4 bis 4d, Abs. 5 und 6, § 9 Abs. 1 und 3, § 9a Abs. 2 bis 3 sowie Abs. 5 und 6, § 9b, § 10 Abs. 1, 5 und 6, § 10a Abs. 1 und 2, § 10b, § 13 Abs. 4a und 4b, § 14 Abs. 1, 2 bis 3a, 5 und 8, § 14a, § 14b, § 14c Abs. 1 und 1a, § 14d Abs. 1a, 3 bis 5, § 15g, § 17 Abs. 1 und 3, § 17b, 17c, § 18 Abs. 3, § 19 Abs. 1, § 19d Abs. 1 Z 2, § 20 Abs. 1 Z 1 und Abs. 4, § 22 Abs. 1 Z 12, 12a, 13a und 14, § 23 Abs. 2, 4, 4c und 4e, § 24, § 28 Abs. 3, § 33 Abs. 2, § 36 Abs. 1 bis 3, § 39 Abs. 20 und Abs. 32 bis 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2015 treten mit 1. Jänner 2016 in Kraft, § 14c Abs. 1a jedoch mit der Maßgabe, dass die Neuregelung im Hinblick auf Maßnahmen iSd § 14a Abs. 2 Z 2b nur auf Mietverträge anzuwenden ist, die nach dem 31. Dezember 2015 geschlossen worden sind, § 13 Abs. 4a und 4b jedoch mit der Maßgabe, dass die Neuregelungen nur auf Mietverträge anzuwenden sind, die nach dem 31. Dezember 2015 geschlossen worden sind; § 13 Abs. 6, § 14 Abs. 7a, § 14d Abs. 2 und § 39 Abs. 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2015 treten mit 1. Juli 2016 – ungeachtet bisheriger vertraglicher Vereinbarungen – in Kraft.
+(1r) Auf Verfahren gemäß § 22 Abs. 1 Z 1,3,4,6,6c,7,8,10 und 11a, die am 31. Dezember 2015 anhängig sind, sind die bis dahin geltenden Vorschriften weiter anzuwenden. Auf Verfahren gemäß § 22 Abs. 1 Z 11, die am 30. Juni 2016 anhängig sind, sind nach Maßgabe des § 39 Abs. 32 bis 34 die bis dahin geltenden Vorschriften weiter anzuwenden.
 (2) Mit der Vollziehung sind betraut:
 - 1. der Bundesminister für Justiz hinsichtlich des § 9a Abs. 1, des § 10a, soweit er die Rechtsunwirksamkeit von Vereinbarungen betrifft, des § 13 Abs. 4, 5 und 6, des § 14 Abs. 1 bis 6, der §§ 14a, 14b, 14c und 14d, des § 15 Abs. 1, der §§ 15a und 15b, des § 15c Abs. 2 und 3, der §§ 16 bis 22, des § 37 Abs. 1 und 2, des § 39 Abs. 4, 8 bis 13, 16, 18 Z 1 bis 4 und 10 sowie Abs. 19;
 - 2. der Bundesminister für Finanzen hinsichtlich des § 36a;
