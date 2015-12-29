@@ -5630,7 +5630,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (2) Die Verjährung beginnt mit dem Ablaufe des Jahres, in welchem die versicherte Reise beendigt ist, und bei der Versicherung auf Zeit mit dem Ablaufe des Tages, an welchem die Versicherungszeit endet. Sie beginnt, wenn das Schiff verschollen ist, mit dem Ablaufe des Tages, an welchem die Verschollenheitsfrist endet.
 
 ## § 906
-<!-- {"label":"§ 906","id":"NOR40181544","since":"2015-07-20","amended_by":"BGBl. I Nr. 43/2016"} -->
+<!-- {"label":"§ 906","id":"NOR40181545","since":"2015-12-29","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **Inkrafttreten**
 § 906. (1) § 17 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1999 in Kraft.
@@ -5672,6 +5672,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (37) §§ 283, 284 und 285 sind auf Verstöße gegen die in § 283 Abs. 1 und § 284 genannten Pflichten anzuwenden, die nach dem 19. Juli 2015 gesetzt werden oder fortdauern. Anträge auf Stundung und Nachlass können ab dem 20. Juli 2015 bei allen Zwangsstrafen gestellt werden; auf bereits anhängige Anträge auf Stundung und Nachlass ist § 285 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2015 sinngemäß anzuwenden.
 (38) § 269, § 270 Abs. 3 und § 274 sind in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2015 auf die Abschlussprüfung von Geschäftsjahren anzuwenden, die nach dem 31. Dezember 2015 beginnen. § 268 Abs. 3 tritt mit 20. Juli 2015 außer Kraft; auf die Abschlussprüfung von Geschäftsjahren, die vor dem 1. Jänner 2016 begonnen haben, sind die Bestimmungen in der Fassung vor dem Bundesgesetzes BGBl. I Nr. 22/2015 weiterhin anzuwenden.“
 (39) § 131 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2015 tritt mit 1. Jänner 2015 in Kraft.
+(40) § 235 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015 tritt mit 1. Jänner 2016 in Kraft. § 235 Abs. 1 Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015 sind auf nach dem 31. Mai 2015 beschlossene Umgründungsvorgänge anzuwenden und gelten für Ausschüttungsbeschlüsse nach dem 31. Dezember 2015. § 235 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015 ist auf nach dem 31. Mai 2015 stattfindende Übergänge des Gesellschaftsvermögens gemäß § 142 anzuwenden und gilt für Ausschüttungsbeschlüsse nach dem 31. Dezember 2015.
 
 ## § 907
 <!-- {"label":"§ 907","id":"NOR40098026","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->
