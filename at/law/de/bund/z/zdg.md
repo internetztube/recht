@@ -994,7 +994,7 @@ Sofern diesen Empfängern eine Abfragemöglichkeit im Wege des Datenfernverkehrs
 (11) Mit Ablauf des 31. Dezember 2013 beim Zivildienstbeschwerderat anhängige Verfahren werden ab 1. Jänner 2014 vom Unabhängigen Beirat für Zivildienstbeschwerdeangelegenheiten weitergeführt.
 
 ## § 76c
-<!-- {"label":"§ 76c","id":"NOR40154859","since":"2013-08-01","amended_by":"BGBl. I Nr. 163/2013"} -->
+<!-- {"label":"§ 76c","id":"NOR40176867","since":"2015-12-29","amended_by":"BGBl. I Nr. 146/2015"} -->
 
 § 76c. (Anm.: Abs. 1 durch Art. 2 § 2 Abs. 2 Z 23, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt.)
 (2) § 3, § 4 Abs. 1, § 4 Abs. 5 und 5a, § 5 Abs. 1 bis 4 und 6, § 5a, § 6 Abs. 1 bis 4, § 7 Abs. 2 bis 5, § 14 Z 3, § 21 Abs. 1, 4 und 5, § 23a Abs. 1 Z 2, § 34b, § 43 Abs. 2 Z 4, § 51 Abs. 1, § 56 Abs. 1, Abschnitt IXa und § 76 in der Fassung des Bundesgesetzes, BGBl. Nr. 187/1994, treten rückwirkend mit 1. Jänner 1994 in Kraft.
@@ -1026,8 +1026,10 @@ Sofern diesen Empfängern eine Abfragemöglichkeit im Wege des Datenfernverkehrs
 (28) § 6b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2012 tritt mit 1. April 2012 in Kraft.
 (29) § 5 Abs. 5 und § 57a Abs. 3 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 (30) § 2a Abs. 4, § 5a Abs. 2, § 31 Abs. 3, § 34 Abs. 3 und 4, § 37 Abs. 1 und 2, die Überschrift zum Abschnitt VII, § 43 Abs. 1 und 2, § 44 Abs. 1, § 45 Abs. 1, 2 und 3, § 46, § 47 Abs. 1, 2, 3, 4 und 5, § 48 Abs. 3, § 49 Abs. 1, § 50, § 51 Abs. 1 und 2, § 52 Abs. 1 und 2, § 53, § 54 Abs. 1 und 2, § 57a Abs. 3 Z 3 und 5 sowie §§ 60, 70 und 76b Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig tritt § 8 Abs. 1 letzter Satz außer Kraft.
-(30) Die §§ 4 Abs. 1 Z 1 und 2, 4 Abs. 4 Z 2 bis 4, 8 Abs. 2 und 3, 15 Abs. 2 Z 3, 23c Abs. 2 Z 2, 28a Abs. 2 und 3, 32 Abs. 5 bis 8, 34 Abs. 2 Z 1, 38 Abs. 1 Z 2 und 3 sowie Abs. 3 und 6, 38a samt Überschrift, 39 Abs. 1 Z 1 bis 5, 39 Abs. 4, 40, 41 samt Überschrift und 77 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2013 treten mit 1. Oktober 2013 in Kraft. Mit 1. Jänner 2014 entfällt in § 32 Abs. 6 der letzte Satz; gleichzeitig tritt § 32 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2013 in Kraft. § 34 Abs. 2 Z 2 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 163/2013 tritt mit Ablauf des 30. September 2013 außer Kraft. § 38a in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2013 tritt mit Ablauf des 31. Dezember 2017 außer Kraft.
-(31) (Verfassungsbestimmung) § 12c in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2013 tritt mit 1. Oktober 2013 in Kraft.
+(31) Die §§ 4 Abs. 1 Z 1 und 2, 4 Abs. 4 Z 2 bis 4, 8 Abs. 2 und 3, 15 Abs. 2 Z 3, 23c Abs. 2 Z 2, 28a Abs. 2 und 3, 32 Abs. 5 bis 8, 34 Abs. 2 Z 1, 38 Abs. 1 Z 2 und 3 sowie Abs. 3 und 6, 38a samt Überschrift, 39 Abs. 1 Z 1 bis 5, 39 Abs. 4, 40, 41 samt Überschrift und 77 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2013 treten mit 1. Oktober 2013 in Kraft. Mit 1. Jänner 2014 entfällt in § 32 Abs. 6 der letzte Satz; gleichzeitig tritt § 32 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2013 in Kraft. § 34 Abs. 2 Z 2 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 163/2013 tritt mit Ablauf des 30. September 2013 außer Kraft. § 38a in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2013 tritt mit Ablauf des 31. Dezember 2017 außer Kraft.
+(32) (Verfassungsbestimmung) § 12c in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2013 tritt mit 1. Oktober 2013 in Kraft.
+(33) (Verfassungsbestimmung) § 12c in der Fassung des Bundesgesetzes BGBl. I Nr. 146/2015 tritt mit 1. Jänner 2016 in Kraft. Gleichzeitig tritt § 12b außer Kraft. Auf Personen, die am 31. Dezember 2015 einen Auslandsdienst nach § 12b des Zivildienstgesetzes 1986 leisten, ist § 12b in der an diesem Tag geltenden Fassung weiterhin anzuwenden.
+(34) § 77 Abs. 1 Z 5a tritt mit Ablauf des 31. Dezember 2015 außer Kraft.
 
 ## § 76d
 <!-- {"label":"§ 76d","id":"NOR12065711","since":"1997-01-01","amended_by":"BGBl. Nr. 788/1996"} -->
