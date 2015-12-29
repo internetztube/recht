@@ -1834,8 +1834,6 @@ Der Umfang der Auskunfts-, Vorlage- und Einschaurechte der Abwicklungsbehörde g
 ## § 114
 <!-- {"label":"§ 114","id":"NOR40178130","since":"2015-12-29"} -->
 
-**7. Hauptstück**
-**Verfahren**
 **Mitteilungspflichten**
 § 114. (1) Fällt ein Institut oder ein Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 der Einschätzung der Geschäftsleiter zufolge gemäß § 51 aus oder droht es auszufallen, so haben sie dies der FMA unverzüglich schriftlich mitzuteilen.
 (2) Die FMA hat die Abwicklungsbehörde über alle gemäß Abs. 1 eingegangen Mitteilungen und über alle Krisenpräventionsmaßnahmen sowie sonstige für die Abwicklungsbehörde relevanten Aufsichtsmaßnahmen, die sie einem Institut oder einem Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 auferlegen, unverzüglich zu unterrichten.
