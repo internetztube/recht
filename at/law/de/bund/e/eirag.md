@@ -351,6 +351,13 @@ language_status: "official"
 
 § 43. Die in diesem Bundesgesetz verwendete Bezeichnung „international tätiger Rechtsanwalt“ darf als Berufsbezeichnung und in der Werbung nicht verwendet werden.
 
+## § 44
+<!-- {"label":"§ 44","id":"NOR40177152","since":"2015-12-29","amended_by":"BGBl. I Nr. 156/2015"} -->
+
+**6. Teil**
+**Inkrafttreten und Übergangsbestimmungen ab 1. Jänner 2016**
+§ 44. §§ 27, 37 und 37a in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2015 treten mit 1. Jänner 2016 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40052546","since":"2004-06-22"} -->
 
@@ -358,6 +365,14 @@ language_status: "official"
 **Umsetzung von Gemeinschaftsrecht**
 **(Anm.: aus BGBl. I Nr. 59/2004, zu § 26 und Anlage 1, BGBl. I Nr. 27/2000)**
 Durch Artikel I (Änderung des § 26 sowie der Anlage zu § 1 des Bundesgesetzes über den freien Dienstleistungsverkehr und die Niederlassung von europäischen Rechtsanwälten in Österreich) werden die Richtlinien 98/5/EG und 77/249/EWG des Europäischen Parlaments und des Rates in der Fassung des Beitrittsvertrages zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten mit der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik umgesetzt.
+
+## Art. 7
+<!-- {"label":"Art. 7","id":"NOR40177153","since":"2015-12-29"} -->
+
+**Artikel 7**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 156/2015, zu den §§ 27, 37 und 37a, BGBl. I Nr. 27/2000)**
+Mit Art. 5 und 6 dieses Bundesgesetzes wird die Richtlinie 2013/55/EU zur Änderung der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen und der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems („IMI-Verordnung“), ABl. Nr. L 354 vom 28. Dezember 2013, S. 132, umgesetzt.
 
 ## Art. 11 § 12
 <!-- {"label":"Art. 11 § 12","id":"NOR40154444","since":"2013-08-01"} -->
