@@ -23,13 +23,6 @@ language_status: "official"
 - 3. Jugendstraftat: eine mit gerichtlicher Strafe bedrohte Handlung, die von einem Jugendlichen begangen wird;
 - 4. Jugendstrafsache: ein Strafverfahren wegen einer Jugendstraftat.
 
-## § 2
-<!-- {"label":"§ 2","id":"NOR40177396","since":"2008-01-01"} -->
-
-**ZWEITER ABSCHNITT**
-**Familien- und jugendwohlfahrtsrechtliche Verfügungen**
-(Anm.: § 2 aufgehoben durch BGBl. I Nr. 93/2007)
-
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40093020","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
 
@@ -282,9 +275,9 @@ kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 (2) Neben den im § 230 StPO genannten Personen können im Falle eines Ausschlusses der Öffentlichkeit auch der gesetzliche Vertreter des Jugendlichen, die Erziehungsberechtigten, ein dem Jugendlichen bestellter Bewährungshelfer sowie Vertreter des Jugendwohlfahrtsträgers, der Jugendgerichtshilfe und der Bewährungshilfe der Hauptverhandlung beiwohnen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40093036","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 43","id":"NOR40177407","since":"2015-12-29","amended_by":"BGBl. I Nr. 154/2015"} -->
 
-**Besondere Jugenderhebungen**
+**Jugenderhebungen**
 § 43. (1) Die Lebens- und Familienverhältnisse des Beschuldigten, seine Entwicklung und alle anderen Umstände, die zur Beurteilung seiner körperlichen, geistigen und seelischen Eigenart dienen können, sind zu erforschen. Solche Erhebungen haben zu unterbleiben, soweit unter Berücksichtigung der Art der Tat ein näheres Eingehen auf die Person des Beschuldigten entbehrlich erscheint. In Zweifelsfällen ist die Untersuchung des Beschuldigten durch einen Arzt, Psychologen oder Psychotherapeuten anzuordnen.
 (2) Von der Verlesung der Schriftstücke über diese Erhebungen in der Hauptverhandlung ist im Interesse des Beschuldigten ganz oder teilweise abzusehen, soweit dieser, sein gesetzlicher Vertreter, die Staatsanwaltschaft und der Verteidiger auf die Verlesung verzichten. In diesem Umfang dürfen die Schriftstücke bei der Urteilsfällung berücksichtigt werden. Im übrigen ist die Verlesung, soweit davon ein nachteiliger Einfluß auf den jugendlichen Beschuldigten zu befürchten ist, in seiner Abwesenheit vorzunehmen (§ 41).
 
@@ -430,6 +423,55 @@ kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 **Kosten des Strafvollzuges**
 § 60. Jugendliche und erwachsene Strafgefangene, die dem Jugendstrafvollzug unterstellt sind, sind zur Leistung eines Beitrages zu den Kosten des Strafvollzuges nach § 32 Abs. 2 zweiter Fall StVG nicht verpflichtet.
 
+## § 61
+<!-- {"label":"§ 61","id":"NOR40177421","since":"2015-12-29","amended_by":"BGBl. I Nr. 154/2015"} -->
+
+**ACHTER ABSCHNITT**
+**Schluss-, Inkrafttretens- und Übergangsbestimmungen**
+**Verweisungen**
+§ 61. Verweisungen in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen. Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
+
+## § 62
+<!-- {"label":"§ 62","id":"NOR40177422","since":"2015-12-29","amended_by":"BGBl. I Nr. 154/2015"} -->
+
+**Inkrafttretens- und Übergangsbestimmungen zur Stammfassung**
+§ 62. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1989 in Kraft, soweit im folgenden nichts anderes bestimmt wird.
+(2) Art. III tritt mit 1. Jänner 1990 in Kraft.
+(3) Mit Ablauf des 31. Dezember 1988 tritt mit den sich aus Abs. 4 bis 8 und § 64 ergebenden Einschränkungen das Bundesgesetz vom 26. Oktober 1961, BGBl. Nr. 278, über die Behandlung junger Rechtsbrecher (Jugendgerichtsgesetz 1961 – JGG 1961) in seiner geltenden Fassung außer Kraft. Mit diesem Zeitpunkt tritt auch, soweit diese Rechtsvorschrift noch als Bundesgesetz in Geltung steht, die Verordnung vom 27. Feber 1855, RGBl. Nr. 39, außer Kraft.
+(4) Der dritte und vierte Abschnitt dieses Bundesgesetzes, die durch den Art. II geänderten Bestimmungen des Strafgesetzbuches und die durch Art. V Z 1 bis 4 geänderten Bestimmungen des Finanzstrafgesetzes sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil oder Erkenntnis in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils oder Erkenntnisses infolge Nichtigkeitsbeschwerde, Berufung oder Wiederaufnahme des Strafverfahrens ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
+(5) Die nachträgliche Straffestsetzung zu einer bedingten Verurteilung richtet sich nach den §§ 15 und 16 dieses Bundesgesetzes.
+(6) Soweit in einem Strafverfahren vor Inkrafttreten dieses Bundesgesetzes vormundschafts- oder pflegschaftsbehördliche oder jugendwohlfahrtsrechtliche Verfügungen getroffen werden, gelten für die Erhebung eines Rechtsmittels und das Verfahren hierüber die bisherigen Bestimmungen.
+(7) Die durch Art. III geänderten Bestimmungen des Tilgungsgesetzes 1972 sind auf Verurteilungen nicht anzuwenden, die vor dem 1. Jänner 1990 rechtskräftig werden.
+(8) Im Strafregister sind Verurteilungen nach den §§ 12 und 13 dieses Bundesgesetzes sowie alle sich auf solche Verurteilungen beziehenden Entschließungen, Entscheidungen und Mitteilungen bis zum 31. Dezember 1989 unter den Bezeichnungen der §§ 12 und 13 des Jugendgerichtsgesetzes 1961 ersichtlich zu machen. Mit 1. Jänner 1990 sind alle Verurteilungen nach den §§ 12 und 13 des Jugendgerichtsgesetzes 1961 und den §§ 12 und 13 dieses Bundesgesetzes sowie alle sich auf solche Verurteilungen beziehenden Entschließungen, Entscheidungen und Mitteilungen unter den neuen Bezeichnungen der §§ 12 und 13 dieses Bundesgesetzes ersichtlich zu machen.
+
+## § 63
+<!-- {"label":"§ 63","id":"NOR40177423","since":"2015-12-29","amended_by":"BGBl. I Nr. 154/2015"} -->
+
+**Inkrafttretens- und Übergangsbestimmungen zu Novellen ab dem Jahr 2004**
+§ 63. (1) § 24 und seine Überschrift treten mit Ablauf des 31. Dezember 2004 außer Kraft.
+(2) Die §§ 32 Abs. 2 und 60 in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2004, treten mit 1. März 2005 in Kraft.
+(3) Die §§ 55 Abs. 5, 56 Abs. 1 und 57 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2006 treten mit 1. Jänner 2007 in Kraft.
+(4) Die §§ 2 Abs. 2, 3, 4 Abs. 2, 5 Z 7, 6 bis 8, 27, 29, 32 bis 40, 43, 44, 45 Abs. 2, 48, 49 Abs. 2 und 50 in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2007, treten mit 1. Jänner 2008 in Kraft.
+(5) Die Bestimmungen des §§ 27 Abs. 1 Z 2 und 58 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009, treten mit 1. Juni 2009 in Kraft. Die Bestimmung des § 27 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009, ist auf Verfahren anzuwenden, in denen nach dem 1. Juni 2009 die Anklage eingebracht wurde.
+(6) Die Bestimmung des § 58 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2009, tritt mit 1. Jänner 2010 in Kraft.
+(7) Die Aufhebung des § 25 durch das Budgetbegleitgesetz 2011, BGBl. I Nr. 111/2010, wird mit 1. Jänner 2011 wirksam; Verfahren, die bis zum Ablauf des 31. Dezember 2010 bei Gericht anhängig wurden, sind auf Grund der aufgehobenen Bestimmung bei diesem Gericht weiter zu führen. Wenn nach Inkrafttreten dieses Bundesgesetzes ein Urteil auf Grund einer Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens aufgehoben wird, so ist das Verfahren vor dem nunmehr zuständigen Gericht durchzuführen.
+(8) Die Bestimmungen des §§ 32 Abs. 2, 36 Abs. 2, 58 Abs. 7 und 60 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2013 treten mit 1. Jänner 2013 in Kraft.
+(9) § 32 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 tritt mit 1. Jänner 2015 in Kraft.
+(10) §§ 55 Abs. 5, 56 Abs. 1 und 57 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2015 treten mit 1. Juli 2015 in Kraft.
+(11) § 46 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 154/2015 tritt mit 1. Juli 2012, die §§ 1 Z 5, 5 Z 6a und 11, § 7 Abs. 3, § 8 Abs. 1, 2 und 4, § 15 Abs. 1, die §§ 17a, 19, 27 Abs. 1, 28 Abs. 1, 33 Abs. 1, 2 und 3, § 35 Abs. 1a, 1b, 3a und 4, die §§ 35a, 37 Abs. 2, 42 Abs. 2, 43 Abs. 1, 44 Abs. 2, 46a Abs. 1 und 2, 47 Abs. 3 und 4, § 48 Z 1, 3 und 4, die §§ 49, 50 Abs. 1 und 2, § 52 und § 58 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 154/2015 treten mit 1. Jänner 2016 in Kraft.
+
+## § 64
+<!-- {"label":"§ 64","id":"NOR40177424","since":"2015-12-29","amended_by":"BGBl. I Nr. 154/2015"} -->
+
+**Übergangsbestimmungen zu Änderungen der sachlichen Zuständigkeit und der Gerichtszusammensetzung**
+§ 64. Änderungen der sachlichen Zuständigkeit und der Zusammensetzung der Gerichte durch dieses Bundesgesetz haben auf anhängige Strafverfahren keinen Einfluß. Ist jedoch im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes eine Anklageschrift oder ein Strafantrag noch nicht eingebracht worden, so sind diese beim nunmehr zuständigen Gericht einzubringen. Dieses Gericht ist auch zuständig, wenn nach Inkrafttreten dieses Bundesgesetzes ein Urteil infolge einer Nichtigkeitsbeschwerde, Berufung oder Wiederaufnahme des Strafverfahrens aufgehoben wird.
+
+## § 66
+<!-- {"label":"§ 66","id":"NOR40177425","since":"2015-12-29","amended_by":"BGBl. I Nr. 154/2015"} -->
+
+**Vollziehung**
+§ 66. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+
 ## Art. 3 § 2
 <!-- {"label":"Art. 3 § 2","id":"NOR40041481","since":"2003-06-07"} -->
 
@@ -477,50 +519,3 @@ Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen 
 **Übergangsbestimmung**
 **(Anm.: aus BGBl. I Nr. 109/2007, zu § 17, BGBl. Nr. 599/1988)**
 Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
-
-## Art. 8
-<!-- {"label":"Art. 8","id":"NOR40168020","since":"2015-01-14"} -->
-
-**Artikel VIII**
-**Inkrafttreten**
-(1) Dieses Bundesgesetz tritt mit 1. Jänner 1989 in Kraft, soweit im folgenden nichts anderes bestimmt wird.
-(2) Art. III tritt mit 1. Jänner 1990 in Kraft.
-(3) Mit Ablauf des 31. Dezember 1988 tritt mit den sich aus dem Art. IX ergebenden Einschränkungen das Bundesgesetz vom 26. Oktober 1961, BGBl. Nr. 278, über die Behandlung junger Rechtsbrecher (Jugendgerichtsgesetz 1961 – JGG 1961) in seiner geltenden Fassung außer Kraft. Mit diesem Zeitpunkt tritt auch, soweit diese Rechtsvorschrift noch als Bundesgesetz in Geltung steht, die Verordnung vom 27. Feber 1855, RGBl. Nr. 39, außer Kraft.
-(4) § 24 und seine Überschrift treten mit Ablauf des 31. Dezember 2004 außer Kraft.
-(4a) Die §§ 32 Abs. 2 und 60 in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2004, treten mit 1. März 2005 in Kraft.
-(4b) Die §§ 2 Abs. 2, 3, 4 Abs. 2, 5 Z 7, 6 bis 8, 27, 29, 32 bis 40, 43, 44, 45 Abs. 2, 48, 49 Abs. 2 und 50 in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2007, treten mit 1. Jänner 2008 in Kraft.
-(4c) Die Bestimmungen des Art. I §§ 27 Abs. 1 Z 2 und 58 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009, treten mit 1. Juni 2009 in Kraft. Die Bestimmung des Art. I § 27 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009, ist auf Verfahren anzuwenden, in denen nach dem 1. Juni 2009 die Anklage eingebracht wurde.
-(4d) Die Bestimmung des Art. I § 58 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2009, tritt mit 1. Jänner 2010 in Kraft.
-(4e) Die Aufhebung des Art. I § 25 durch das Budgetbegleitgesetz 2011, BGBl. I Nr. 111/2010, wird mit 1. Jänner 2011 wirksam; Verfahren, die bis zum Ablauf des 31. Dezember 2010 bei Gericht anhängig wurden, sind auf Grund der aufgehobenen Bestimmung bei diesem Gericht weiter zu führen. Wenn nach Inkrafttreten dieses Bundesgesetzes ein Urteil auf Grund einer Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens aufgehoben wird, so ist das Verfahren vor dem nunmehr zuständigen Gericht durchzuführen.
-(4f) Die Bestimmungen des Art. I §§ 32 Abs. 2, 36 Abs. 2, 58 Abs. 7 und 60 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2013 treten mit 1. Jänner 2013 in Kraft.
-(4g) § 32 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 tritt mit 1. Jänner 2015 in Kraft.
-(4h) §§ 55 Abs. 5, 56 Abs. 1 und 57 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2015 treten mit 1. Juli 2015 in Kraft.
-(5) Die am 31. Dezember 2004 beim Bezirksgericht Linz-Land anhängigen Straf-, Pflegschafts- und Jugendschutzsachen (§§ 24 Abs. 3 und 25 JGG) sind von den jeweils örtlich zuständigen Bezirksgerichten weiterzuführen.
-(6) Soweit durch Abs. 5 keine Änderung in der Person des Richters eintritt, sind Verhandlungen nicht neu durchzuführen.
-(7) Abs. 5 ist auch anzuwenden, wenn nach der rechtskräftigen Beendigung von Verfahren, die beim Bezirksgericht Linz-Land anhängig waren, Verfahrenshandlungen, Entscheidungen oder Verfügungen – etwa auch in Folge eines Antrags auf Wiederaufnahme des Verfahrens – vorzunehmen sind oder vorgenommen werden.
-(8) Schriftsätze, die in den in Abs. 5 erwähnten Straf- und Pflegschaftssachen an das Bezirksgericht Linz-Land gerichtet werden, gelten als beim nunmehr zuständigen Gericht angebracht.
-
-## Art. 9
-<!-- {"label":"Art. 9","id":"NOR40093044","since":"2007-12-05"} -->
-
-**Artikel IX**
-**Übergangs- und Schlußbestimmungen**
-(1) Der dritte und vierte Abschnitt dieses Bundesgesetzes, die durch den Art. II geänderten Bestimmungen des Strafgesetzbuches und die durch Art. V Z 1 bis 4 geänderten Bestimmungen des Finanzstrafgesetzes sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil oder Erkenntnis in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils oder Erkenntnisses infolge Nichtigkeitsbeschwerde, Berufung oder Wiederaufnahme des Strafverfahrens ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
-(1a) § 516 StPO ist sinngemäß anzuwenden.
-(2) Die nachträgliche Straffestsetzung zu einer bedingten Verurteilung richtet sich nach den §§ 15 und 16 dieses Bundesgesetzes.
-(3) Soweit in einem Strafverfahren vor Inkrafttreten dieses Bundesgesetzes vormundschafts- oder pflegschaftsbehördliche oder jugendwohlfahrtsrechtliche Verfügungen getroffen werden, gelten für die Erhebung eines Rechtsmittels und das Verfahren hierüber die bisherigen Bestimmungen.
-(4) Änderungen der sachlichen Zuständigkeit und der Zusammensetzung der Gerichte durch dieses Bundesgesetz haben auf anhängige Strafverfahren keinen Einfluß. Ist jedoch im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes eine Anklageschrift oder ein Strafantrag noch nicht eingebracht worden, so sind diese beim nunmehr zuständigen Gericht einzubringen. Dieses Gericht ist auch zuständig, wenn nach Inkrafttreten dieses Bundesgesetzes ein Urteil infolge einer Nichtigkeitsbeschwerde, Berufung oder Wiederaufnahme des Strafverfahrens aufgehoben wird.
-(5) Die durch Art. III geänderten Bestimmungen des Tilgungsgesetzes 1972 sind auf Verurteilungen nicht anzuwenden, die vor dem 1. Jänner 1990 rechtskräftig werden.
-(6) Im Strafregister sind Verurteilungen nach den §§ 12 und 13 dieses Bundesgesetzes sowie alle sich auf solche Verurteilungen beziehenden Entschließungen, Entscheidungen und Mitteilungen bis zum 31. Dezember 1989 unter den Bezeichnungen der §§ 12 und 13 des Jugendgerichtsgesetzes 1961 ersichtlich zu machen. Mit 1. Jänner 1990 sind alle Verurteilungen nach den §§ 12 und 13 des Jugendgerichtsgesetzes 1961 und den §§ 12 und 13 dieses Bundesgesetzes sowie alle sich auf solche Verurteilungen beziehenden Entschließungen, Entscheidungen und Mitteilungen unter den neuen Bezeichnungen der §§ 12 und 13 dieses Bundesgesetzes ersichtlich zu machen.
-(7) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie dürfen frühestens gleichzeitig mit denjenigen Bestimmungen dieses Bundesgesetzes in Kraft treten, auf die sie sich gründen.
-(8) Verweisungen in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen. Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
-
-## Art. 10
-<!-- {"label":"Art. 10","id":"NOR12037868","since":"1994-10-01"} -->
-
-**Artikel X**
-**Vollziehung**
-Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich der Art. I, II, III, IV, VII, VIII und IX der Bundesminister für Justiz, der hinsichtlich des Art. I § 20 Abs. 6 das Einvernehmen mit dem Bundesminister für Arbeit und Soziales, hinsichtlich des Art. I §§ 35 Abs. 4 und 37 das Einvernehmen mit dem Bundesminister für Inneres und hinsichtlich des Art. VIII Abs. 3 zweiter Satz das Einvernehmen mit den Bundesministern für Unterricht, Kunst und Sport und für Wissenschaft und Forschung zu pflegen hat;
-- 2. hinsichtlich des Art. V der Bundesminister für Finanzen und der Bundesminister für Justiz nach Maßgabe des Bundesministeriengesetzes 1986 in der Fassung der Bundesgesetze BGBl. Nr. 78/1987 und 287/1987 und
-(Anm.: Z 3 aufgehoben durch BGBl. Nr. 522/1994)
