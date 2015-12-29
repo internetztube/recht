@@ -236,7 +236,7 @@ Sie haben den Verfügungsberechtigten auf die Rechtswidrigkeit seines Verhaltens
 (3) Die verfallenen Gegenstände sind bestmöglich zu verwerten oder, sofern dies nicht möglich ist, schadlos auf Kosten des früheren Eigentümers zu beseitigen. Ein sich aus der Verwertung ergebender Erlös ist nach Abzug der Transport-, Lager- und Verwertungskosten dem früheren Eigentümer der Gegenstände auszufolgen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40126820","since":"2011-06-14"} -->
+<!-- {"label":"§ 17","id":"NOR40178705","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **Inkrafttreten und Aufhebung von Rechtsvorschriften**
 § 17. (1) Dieses Bundesgesetz, ausgenommen § 13 und § 14, tritt am 14. Juni 2011 in Kraft. Mit Inkrafttreten dieses Bundesgesetzes tritt das Pflanzenschutzmittelgesetz 1997 – PMG 1997, BGBl. I Nr. 60/1997, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 86/2009, außer Kraft.
@@ -246,7 +246,8 @@ Sie haben den Verfügungsberechtigten auf die Rechtswidrigkeit seines Verhaltens
 - 2. Gleichstellungsverordnung Bundesrepublik Deutschland, BGBl. II Nr. 109/1998,
 - 3. Gleichstellungsverordnung Königreich der Niederlande, BGBl. II Nr. 52/2002,
 - 4. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über das Verbot von Pflanzenschutzmitteln, die bestimmte Wirkstoffe enthalten, BGBl. II Nr. 308/2002, geändert durch die Verordnung BGBl. II Nr. 128/2004,
-- 5. Pflanzenschutzmittelgebührentarif 2003 - PGT 2003, BGBl. II Nr. 332/2003.
+- 5. Pflanzenschutzmittelgebührentarif 2003 – PGT 2003, BGBl. II Nr. 332/2003.
+(4) § 12 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015 tritt mit 1. Mai 2016 in Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40151925","since":"2013-08-15","amended_by":"BGBl. I Nr. 189/2013"} -->
