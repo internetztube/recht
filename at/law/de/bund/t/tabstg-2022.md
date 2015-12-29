@@ -695,6 +695,11 @@ Diese Verpflichtungen gelten vorbehaltlich des Abs. 7 nicht, wenn die technische
 § 44n. (1) § 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2014 tritt mit 1. April 2015 in Kraft.
 (2) § 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014 ist weiterhin auf Waren anzuwenden, für welche die Steuerschuld vor dem 1. April 2015 entstanden ist.
 
+## § 44o
+<!-- {"label":"§ 44o","id":"NOR40178875","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
+
+§ 44o. § 3a Z 2 bis 8, § 6 Abs. 3 Z 1 und 5, § 17 Abs. 3, § 18 Abs. 3, § 23 Abs. 1 und 3, § 24 Abs. 6, § 25 Abs. 1 und Abs. 2, § 26 einschließlich der Überschrift sowie § 32 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015 treten mit 1. Mai 2016 in Kraft.
+
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12053490","since":"1995-01-01"} -->
 
