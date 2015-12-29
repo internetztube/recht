@@ -643,6 +643,11 @@ jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2009, die nach Ablauf 
 - 1. der Versender ein elektronisches Verwaltungsdokument nach Artikel 21 der Systemrichtlinie, das den in Art. 2 und 3 der Verordnung (EG) Nr. 684/2009 zur Durchführung der Richtlinie 2008/118/EG in Bezug auf die EDV-gestützten Verfahren für die Beförderung verbrauchsteuerpflichtiger Waren unter Steueraussetzung (ABl. Nr. L 197 vom 29.07.2009, S. 24) genannten Anforderungen entspricht, zu übermitteln;
 - 2. der Inhaber des beziehenden Steuerlagers eine den Anforderungen des Art. 24 der Systemrichtlinie und des Art. 7 der Verordnung (EG) Nr. 684/2009 zur Durchführung der Richtlinie 2008/118/EG in Bezug auf die EDV-gestützten Verfahren für die Beförderung verbrauchsteuerpflichtiger Waren unter Steueraussetzung entsprechende Eingangsmeldung auf elektronischem Wege zu übermitteln.
 
+## § 48h
+<!-- {"label":"§ 48h","id":"NOR40178728","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
+
+§ 48h. § 2 Abs. 3, § 2a Z 2 bis 8, § 4 Abs. 2 Z 1 und 5, § 12 Abs. 4, § 13 Abs. 3, § 19 Abs. 1 und 3, § 20 Abs. 6, § 21 Abs. 1 und Abs. 2, § 22 einschließlich der Überschrift sowie § 29 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015 treten mit 1. Mai 2016 in Kraft.
+
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12053328","since":"1995-01-01"} -->
 
