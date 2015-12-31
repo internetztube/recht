@@ -60,7 +60,7 @@ Die Meldung gemäß der Anlage A3c hat ab dem ersten Meldestichtag des auf den B
 <!-- {"label":"§ 6","id":"NOR40175152","since":"2015-12-31","amended_by":"BGBl. II Nr. 301/2015"} -->
 
 § 6. (1) Der Risikoausweis gemäß
-- 1. Anlage A3a;
+(Anm.: Z 1 aufgehoben durch BGBl. II Nr. 301/2015)
 - 2. Anlage A3b;
 - 3. Anlage A3c;
 - 4. Anlage A3d
@@ -105,9 +105,9 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 <!-- {"label":"§ 11","id":"NOR40175155","since":"2015-12-31","amended_by":"BGBl. II Nr. 301/2015"} -->
 
 § 11. (1) Der Risikoausweis gemäß
-- 1. Anlage B3a;
+(Anm.: Z 1 aufgehoben durch BGBl. II Nr. 301/2015)
 - 2. Anlage B3b;
-- 3. Anlage B3c;
+(Anm.: Z 1 aufgehoben durch BGBl. II Nr. 301/2015)
 - 4. Anlage B3d;
 - 5. Anlage C3b
 ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber zwei Monate nach dem Meldestichtag zu übermitteln.
