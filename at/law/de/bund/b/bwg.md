@@ -1996,11 +1996,11 @@ Repräsentanzen von Kreditinstituten aus Drittländern haben darüber hinaus der
   - c) Informationen, die eine Beurteilung und Überwachung der Einhaltung der risikospezifischen Sorgfaltspflichten gemäß den §§ 39 und 39a ermöglichen.
 
 ## § 74a
-<!-- {"label":"§ 74a","id":"NOR40156209","since":"2014-12-31","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 74a","id":"NOR40156210","since":"2015-12-31"} -->
 
 **Meldeplattform**
 § 74a. (1) Kreditinstitute haben nach Maßgabe der Verordnung gemäß Abs. 2 an die FMA zu melden:
-- 1. (Anm.: Tritt mit 31.12.2015 in Kraft.)
+- 1. Höhe, Risikoinformationen und weitere Klassifikationsmerkmale hinsichtlich nicht verbriefter Forderungen und Anteilsrechte je Einzelkunde;
 - 2. Höhe, Risikoinformationen und weitere Klassifikationsmerkmale hinsichtlich verbriefter Forderungen, Verbindlichkeiten und Anteilsrechte auf Einzelwertpapierbasis;
 - 3. Höhe, Risikoinformationen und weitere Klassifikationsmerkmale hinsichtlich außerbilanzieller Geschäfte gemäß Anhang I und II der Verordnung (EU) Nr. 575/2013.
 (2) Die FMA hat mit Zustimmung des Bundesministers für Finanzen durch Verordnung für die Meldungen gemäß Abs. 1 Meldestichtage, Intervalle, Zeitpunkt, Umfang und Form sowie den Inhalt und die Gliederung der Meldungen festzusetzen und dabei auf eine aussagekräftige Ausweisung im Rahmen der laufenden Beaufsichtigung von Kreditinstituten zu achten; Meldungen nach Abs. 1 Z 1 und 3 zu Forderungen und Anteilsrechten, außerbilanziellen Geschäften und Derivaten unter 350 000 Euro sind nach von der FMA vorzugebenden Kriterien zusammenzufassen, bei den übrigen Meldungen nach Abs. 1 kann die FMA die Zusammenfassung von Einzelpositionen nach von ihr vorgegebenen Kategorien festsetzen.
