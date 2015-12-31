@@ -134,6 +134,11 @@ Beträgt der Apothekeneinstandspreis der Arzneispezialitäten
 
 § 10b. Für die Umsätze der hausapothekenführenden Ärztinnen/Ärzte mit den begünstigten Beziehern in den Jahren 2012 bis einschließlich 2015 gelten die §§ 3a Abs. 3 und 10 Abs. 4 mit der Maßgabe, dass der Sondernachlass 3,85 vH beträgt.
 
+## § 10c
+<!-- {"label":"§ 10c","id":"NOR40178858","since":"2015-12-31","amended_by":"BGBl. II Nr. 465/2015"} -->
+
+§ 10c. Für die Umsätze der hausapothekenführenden Ärztinnen/Ärzte mit den begünstigten Beziehern ab dem Jahr 2016 gelten die §§ 3a Abs. 3 und 10 Abs. 4 mit der Maßgabe, dass der Sondernachlass 3,85 vH beträgt.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40176913","since":"2015-12-16","amended_by":"BGBl. II Nr. 411/2015"} -->
 
