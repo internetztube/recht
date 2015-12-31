@@ -29,14 +29,22 @@ language_status: "official"
 § 2. Ausschließlich die Münze Österreich Aktiengesellschaft ist berechtigt, in Österreich Scheidemünzen und Handelsmünzen nach diesem Bundesgesetz zu prägen und Münzgeld in Verkehr zu setzen und einzuziehen. Die Münze Österreich Aktiengesellschaft führt in ihrem Siegel das Wappen der Republik Österreich.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40162430","since":"2014-07-01","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 3","id":"NOR40180179","since":"2015-12-31","amended_by":"BGBl. I Nr. 13/2016"} -->
 
 § 3. (1) Der Bundesminister für Finanzen ist ermächtigt, die gegen Sacheinlage gemäß § 1 Abs. 1 gewährten Aktien an die Oesterreichische Nationalbank mit Wirkung vom 1. Jänner 1989 gegen die Entrichtung eines Kaufpreises von mindestens acht Milliarden Schilling zu übertragen. Diese wird ermächtigt, die Aktien zu erwerben und Vorauszahlungen auf den Kaufpreis ab 1. Jänner 1989 zu entrichten. Der Kaufpreis ist bis spätestens 31. Dezember 1989 zu entrichten. Für die Zeit vom 1. Jänner 1989 bis zur Entrichtung des Kaufpreises ist dieser mit den gewichteten durchschnittlichen Gesamtkosten für die erste Bundesanleihe des Jahres 1989 zu verzinsen.
 (2) Jede vermögensrechtliche Verfügung über die Aktien der Münze Österreich Aktiengesellschaft, insbesondere die gänzliche oder teilweise Veräußerung der Aktien der Münze Österreich Aktiengesellschaft durch die Oesterreichische Nationalbank oder durch spätere Erwerber dieser Aktien bedarf zu ihrer Wirksamkeit der Bewilligung des Bundesministers für Finanzen; diese Bewilligung darf nur erteilt werden, wenn ihr volkswirtschaftliche Interessen nicht entgegenstehen.
-(3) Die Münze Österreich Aktiengesellschaft hat für die Verpflichtungen gemäß § 8 Abs. 4, § 10 und § 11 keine Rückstellungen zu bilden. Eine Rückstellung für Verpflichtungen gemäß § 14 ist höchstens in Höhe von 4 vH des Münzumlaufs zulässig.
+(3) Die Münze Österreich Aktiengesellschaft hat für die Verpflichtungen gemäß § 8 Abs. 4, § 10, § 11 und § 14 keine Rückstellungen zu bilden.
 (4) Der Jahresabschluss ist so zeitgerecht aufzustellen, dass eine phasenkongruente Dividendenaktivierung beim Aktionär möglich ist.
-(5) Die Bildung von Gewinnrücklagen gemäß § 229 Abs. 3 UGB ist nur in jenem Ausmaß zulässig, als diese gesetzlich gefordert oder bei vernünftiger kaufmännischer Beurteilung wirtschaftlich begründet ist und die Höhe der Gewinnrücklagen 30 vH des Münzumlaufs nicht übersteigt; ein übersteigender Betrag ist aufzulösen.
+(5) Die Bildung von Gewinnrücklagen gemäß § 229 Abs. 3 des Unternehmensgesetzbuches – UGB, dRGBl. S 219/1897, in der jeweils geltenden Fassung ist für die Verpflichtungen gemäß § 8 Abs. 4, § 10, § 11 und § 14 nicht zulässig; die diesbezüglichen Gewinnrücklagen sind aufzulösen.
 (6) Ein sich allfällig unter Berücksichtigung von Abs. 3 und 5 ergebender Bilanzgewinn ist zu 90vH dem Aktionär zuzuführen; der Rest ist gemäß Beschluss der Hauptversammlung zu verwenden.
+
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40180180","since":"2015-12-31","amended_by":"BGBl. I Nr. 13/2016"} -->
+
+**Schadloshaltung des Bundes**
+§ 3a. (1) Der Bund hält die Münze Österreich Aktiengesellschaft aus ihren sich gemäß § 8 Abs. 4, § 10, § 11 und § 14 Abs. 1 ergebenden Rücklöseverpflichtungen für Scheidemünzen gemäß § 8 Abs. 1 schadlos, und zwar bis zur Höhe des Umlaufs von Scheidemünzen gemäß § 8 Abs. 1 Z 1 lit. a, Z 2 und Z 3, wenn diese in einem Geschäftsjahr aus der Erfüllung dieser Rücklöseverpflichtungen Zahlungen zu leisten hat, die nicht aus den mit den Scheidemünzen gemäß § 8 Abs. 1 Z 1 lit. a, Z 2 und Z 3 im Zusammenhang stehenden Erlösen unter Berücksichtigung der Prägeaufwendungen dieser Scheidemünzen gedeckt werden können.
+(Anm.: Abs. 2 tritt mit 1.1.2017 in Kraft)
+(3) Die Münze Österreich Aktiengesellschaft hat die Verpflichtungen gemäß § 82 Abs. 2 Z 1 bis 4 Bundeshaushaltsgesetz 2013 – BHG 2013, BGBl. I Nr. 139/2009, in der jeweils geltenden Fassung einzuhalten. Der Bundesminister für Finanzen und die Münze Österreich Aktiengesellschaft haben zur näheren Regelung binnen drei Monaten nach Verlautbarung dieses Bundesgesetzes im Bundesgesetzblatt eine Vereinbarung gemäß § 82 Abs. 2 BHG 2013 abzuschließen. Es besteht keine Verpflichtung der Münze Österreich Aktiengesellschaft zur Entrichtung eines Haftungsentgeltes gemäß § 82 Abs. 2 Z 5 BHG 2013 sowie kein Rückgriffsrecht des Bundes gemäß § 82 Abs. 2 Z 6 BHG 2013.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12050005","since":"1989-01-01"} -->
@@ -107,9 +115,9 @@ angenommen werden.
 (2) Zur Information der Bevölkerung hat die Münze Österreich Aktiengesellschaft die von anderen an der dritten Stufe der Wirtschafts- und Währungsunion ohne Ausnahmeregelung teilnehmenden Mitgliedstaaten verfügte Ausgabe von Euro- und Cent-Münzen, die in allen an der dritten Stufe der Wirtschafts- und Währungsunion teilnehmenden Mitgliedstaaten gesetzliche Zahlungsmittel sind, unverzüglich im Amtsblatt zur Wiener Zeitung bekannt zu machen. Die Bekanntmachung hat die in Abs. 1 Z 1 bis 3 vorgesehenen Angaben zu enthalten.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40010250","since":"2002-01-01","amended_by":"BGBl. I Nr. 72/2000"} -->
+<!-- {"label":"§ 10","id":"NOR40180182","since":"2015-12-31","amended_by":"BGBl. I Nr. 13/2016"} -->
 
-§ 10. (1) Die Münze Österreich Aktiengesellschaft hat Scheidemünzen einzuziehen, soweit die Einziehung auf Grund von Maßnahmen des Rates gemäß Artikel 106 Abs. 2 EG-Vertrag notwendig wird. Sofern dies mit solchen Maßnahmen nicht im Widerspruch steht, kann sie darüber hinaus von ihr ausgeprägte Scheidemünzen mit Zustimmung der Oesterreichischen Nationalbank einziehen, wenn dies aus münzpolitischen Gründen erforderlich ist.
+§ 10. (1) Die Münze Österreich Aktiengesellschaft hat Scheidemünzen einzuziehen, soweit die Einziehung auf Grund von Maßnahmen des Rates gemäß Artikel 106 Abs. 2 EG-Vertrag notwendig wird. Sofern dies mit solchen Maßnahmen nicht im Widerspruch steht, kann sie darüber hinaus von ihr ausgeprägte Scheidemünzen mit Zustimmung der Oesterreichischen Nationalbank und des Bundesministers für Finanzen einziehen, wenn dies aus münzpolitischen Gründen erforderlich ist.
 (2) Vor der Einziehung von Scheidemünzen gemäß § 8 Abs. 1 Z 1 lit. a, Z 2 und Z 3 hat die Münze Österreich Aktiengesellschaft im Amtsblatt zur Wiener Zeitung kundzumachen:
 - 1. die Bezeichnung der einzuziehenden Scheidemünzen;
 - 2. Beginn und Ende der Einlieferungsfrist;
