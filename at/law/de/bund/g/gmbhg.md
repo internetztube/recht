@@ -242,10 +242,11 @@ Die Gesellschaft wird durch die von den Geschäftsführern in ihrem Namen geschl
 § 24a. Geschäftsführer sind der Gesellschaft gegenüber für die Dauer von fünf Jahren nach Beendigung ihrer Organstellung verpflichtet, im Rahmen des Zumutbaren Auskunft über die Geschäfte und Vermögenswerte der Gesellschaft aller Art zu geben.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40119917","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 25","id":"NOR40173820","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
 
 **§ 25.**
 (1) Die Geschäftsführer sind der Gesellschaft gegenüber verpflichtet, bei ihrer Geschäftsführung die Sorgfalt eines ordentlichen Geschäftsmannes anzuwenden.
+(1a) Ein Geschäftsführer handelt jedenfalls im Einklang mit der Sorgfalt eines ordentlichen Geschäftsmannes, wenn er sich bei einer unternehmerischen Entscheidung nicht von sachfremden Interessen leiten lässt und auf der Grundlage angemessener Information annehmen darf, zum Wohle der Gesellschaft zu handeln.
 (2) Geschäftsführer, die ihre Obliegenheiten verletzen, haften der Gesellschaft zur ungeteilten Hand für den daraus entstandenen Schaden.
 (3) Insbesondere sind sie zum Ersatze verpflichtet, wenn
 - 1. gegen die Vorschriften dieses Gesetzes oder des Gesellschaftsvertrages Gesellschaftsvermögen verteilt wird, namentlich Stammeinlagen oder Nachschüsse an Gesellschafter gänzlich oder teilweise zurückgegeben, Zinsen oder Gewinnanteile ausgezahlt, für die Gesellschaft eigene Geschäftsanteile erworben, zum Pfande genommen oder eingezogen werden;
@@ -1077,23 +1078,6 @@ Anm. 1: Gemäß § 105 Abs. 2 Bankwesengesetz, BGBl. Nr. 532/1993, treten bei Ve
 **Strafbestimmungen, Schlußbestimmung.**
 **§ 121.**
 (Anm.: aufgehoben durch Art. III Z 17 BGBl. Nr. 475/1990)
-
-## § 122
-<!-- {"label":"§ 122","id":"NOR40078418","since":"2007-01-01"} -->
-
-§ 122. (1) Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen ist vom Gericht zu bestrafen, wer als Geschäftsführer, Mitglied des Aufsichtsrates, Beauftragter oder Liquidator
-- 1. in Berichten, Darstellungen und Übersichten betreffend die Gesellschaft oder mit ihr verbundene Unternehmen, die an die Öffentlichkeit oder an die Gesellschafter gerichtet sind, wie insbesondere Jahresabschluss (Konzernabschluss) und Lagebericht
-(Konzernlagebericht),
-- 2. in einer öffentlichen Aufforderung zur Beteiligung an der Gesellschaft,
-- 3. in Vorträgen oder Auskünften in der Generalversammlung,
-- 4. in Auskünften, die nach § 272 UGB einem Abschlussprüfer oder die sonstigen Prüfern der Gesellschaft zu geben sind, oder
-- 5. in Berichten, Darstellungen und Übersichten an den Aufsichtsrat oder seinen Vorsitzenden
-die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erhebliche Umstände, auch wenn sie nur einzelne Geschäftsfälle betreffen, unrichtig wiedergibt, verschleiert oder verschweigt.
-(2) Ebenso ist zu bestrafen, wer
-- 1. als Geschäftsführer in den zum Zweck der Eintragung der Gesellschaft oder der Eintragung der Erhöhung oder Herabsetzung des Stammkapitals nach den § 10 Abs. 3 oder § 56 Abs. 2 abzugebenden Erklärungen falsche Angaben macht oder erhebliche Umstände verschweigt,
-- 2. als Geschäftsführer oder Liquidator bei Angaben nach § 26 die Vermögenslage unrichtig wiedergibt oder erhebliche Umstände verschweigt oder
-- 3. als Geschäftsführer oder Liquidator einen gemäß § 28a Abs. 1 angesichts einer drohenden Gefährdung der Liquidität der Gesellschaft gebotenen Sonderbericht nicht erstattet.
-(3) Das Strafverfahren obliegt den Gerichtshöfen erster Instanz.
 
 ## § 125
 <!-- {"label":"§ 125","id":"NOR40167763","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->

@@ -715,10 +715,11 @@ Soll durch die Depotbestätigung der Nachweis der gegenwärtigen Eigenschaft als
 § 83. Ergibt sich bei Aufstellung der Jahresbilanz oder einer Zwischenbilanz oder ist anzunehmen, daß ein Verlust in der Höhe des halben Grundkapitals besteht, so hat der Vorstand unverzüglich die Hauptversammlung einzuberufen und dieser davon Anzeige zu machen.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40119923","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 84","id":"NOR40173818","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
 
 **Sorgfaltspflicht und Verantwortlichkeit der Vorstandsmitglieder**
 § 84. (1) Die Vorstandsmitglieder haben bei ihrer Geschäftsführung die Sorgfalt eines ordentlichen und gewissenhaften Geschäftsleiters anzuwenden. Über vertrauliche Angaben haben sie Stillschweigen zu bewahren.
+(1a) Ein Vorstandsmitglied handelt jedenfalls im Einklang mit der Sorgfalt eines ordentlichen und gewissenhaften Geschäftsleiters, wenn er sich bei einer unternehmerischen Entscheidung nicht von sachfremden Interessen leiten lässt und auf der Grundlage angemessener Information annehmen darf, zum Wohle der Gesellschaft zu handeln.
 (2) Vorstandsmitglieder, die ihre Obliegenheiten verletzen, sind der Gesellschaft zum Ersatz des daraus entstehenden Schadens als Gesamtschuldner verpflichtet. Sie können sich von der Schadenersatzpflicht durch den Gegenbeweis befreien, daß sie die Sorgfalt eines ordentlichen und gewissenhaften Geschäftsleiters angewendet haben.
 (3) Die Vorstandsmitglieder sind namentlich zum Ersatz verpflichtet, wenn entgegen diesem Bundesgesetz
 - 1. Einlagen an die Aktionäre zurückgewährt,
@@ -2421,21 +2422,6 @@ Die Prüfung der Angemessenheit der Barabfindung ist nicht erforderlich, wenn si
 (6) Die Eröffnung oder die Abweisung eines Insolvenz- oder ähnlichen Verfahrens über das Vermögen der Gesellschaft sowie Änderungen der Satzung sind zur Eintragung in das Firmenbuch anzumelden. Für die Anmeldung der Satzungsänderung gilt § 148 Abs. 1 und 2 sinngemäß, soweit nicht das ausländische Recht Abweichungen notwendig macht.
 (7) Für Anmeldungen zur Eintragung in das Firmenbuch, ausgenommen die Anmeldung gemäß Abs. 1, ist neben dem Vorstand auch der ständige Vertreter gemäß Abs. 2 befugt. Im übrigen gilt § 12 Abs. 4 UGB.
 (8) Die Abwicklung der Geschäfte der inländischen Zweigniederlassung hat unter sinngemäßer Anwendung der Bestimmungen über die Abwicklung von Aktiengesellschaften zu erfolgen.
-
-## § 255
-<!-- {"label":"§ 255","id":"NOR40070183","since":"2007-01-01"} -->
-
-**DREIZEHNTER TEIL**
-**Strafbestimmung**
-§ 255. (1) Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen ist vom Gericht zu bestrafen, wer als Mitglied des Vorstandes oder des Aufsichtsrates, Beauftragter oder Abwickler
-- 1. in Berichten, Darstellungen und Übersichten betreffend die Gesellschaft oder mit ihr verbundene Unternehmen, die an die Öffentlichkeit oder an die Gesellschafter gerichtet sind, wie insbesondere Jahresabschluss (Konzernabschluss) und Lagebericht (Konzernlagebericht),
-- 2. in einer öffentlichen Aufforderung zur Beteiligung an der Gesellschaft,
-- 3. in Vorträgen oder Auskünften in der Hauptversammlung,
-- 4. in Auskünften, die nach § 272 UGB einem Abschlussprüfer oder die sonstigen Prüfern der Gesellschaft zu geben sind, oder
-- 5. in Berichten, Darstellungen und Übersichten an den Aufsichtsrat oder seinen Vorsitzenden
-die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erhebliche Umstände, auch wenn sie nur einzelne Geschäftsfälle betreffen, unrichtig wiedergibt, verschleiert oder verschweigt.
-(2) Ebenso ist zu bestrafen, wer als Mitglied des Vorstandes oder als Abwickler einen gemäß § 81 Abs. 1 angesichts einer drohenden Gefährdung der Liquidität der Gesellschaft gebotenen Sonderbericht nicht erstattet.
-(3) Das Strafverfahren obliegt den Gerichtshöfen erster Instanz.
 
 ## § 258
 <!-- {"label":"§ 258","id":"NOR40167758","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->

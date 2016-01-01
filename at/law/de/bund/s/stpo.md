@@ -174,21 +174,21 @@ aufzuheben.
 (3) Die Staatsanwaltschaft ist auch für die Erledigung von Rechtshilfeersuchen in- und ausländischer Justizbehörden zuständig, soweit im Einzelnen nichts anderes bestimmt wird.
 
 ## § 20a
-<!-- {"label":"§ 20a","id":"NOR40153712","since":"2014-01-01","amended_by":"BGBl. I Nr. 195/2013"} -->
+<!-- {"label":"§ 20a","id":"NOR40173759","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
 
 **Zentrale Staatsanwaltschaft zur Verfolgung von Wirtschaftsstrafsachen und Korruption (WKStA)**
 § 20a. (1) Der WKStA obliegt für das gesamte Bundesgebiet die Leitung des Ermittlungsverfahrens, dessen Beendigung im Sinne des 10. und 11. Hauptstücks sowie die Einbringung der Anklage und deren Vertretung im Hauptverfahren und im Verfahren vor dem Oberlandesgericht wegen folgender Vergehen oder Verbrechen:
-- 1. Veruntreuung, schwerer oder gewerbsmäßig schwerer Betrug, betrügerischer Datenverarbeitungsmissbrauch, Untreue, Förderungsmissbrauch und betrügerische Krida, soweit auf Grund bestimmter Tatsachen anzunehmen ist, dass der durch die Tat herbeigeführte Schaden 5 000 000 Euro übersteigt (§§ 133 Abs. 2 2. Fall, 147 Abs. 3, 148 2. Fall, 148a Abs. 2 2. Fall, § 153 Abs. 2 zweiter Fall, 153b Abs. 4 und 156 Abs. 2 StGB);
-- 2. Betrügerisches Vorenthalten von Sozialversicherungsbeiträgen und Zuschlägen nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz, soweit auf Grund bestimmter Tatsachen anzunehmen ist, dass das Ausmaß der vorenthaltenen Beiträge oder Zuschläge 5 000 000 Euro übersteigt (§ 153d Abs. 2 und 3 StGB) und Organisierte Schwarzarbeit (§ 153e StGB);
+- 1. Veruntreuung, schwerer oder gewerbsmäßig schwerer Betrug, betrügerischer Datenverarbeitungsmissbrauch, Untreue, Förderungsmissbrauch und betrügerische Krida, soweit auf Grund bestimmter Tatsachen anzunehmen ist, dass der durch die Tat herbeigeführte Schaden 5 000 000 Euro übersteigt oder sich der Vorsatz darauf erstreckt (§§ 133 Abs. 2 zweiter Fall, 147 Abs. 3, 148 zweiter Fall, 148a Abs. 2 zweiter Fall, § 153 Abs. 3 zweiter Fall, 153b Abs. 4 und 156 Abs. 2 StGB);
+- 2. Betrügerisches Anmelden zur Sozialversicherung oder Bauarbeiter-Urlaubs- und Abfertigungskasse, soweit auf Grund bestimmter Tatsachen anzunehmen ist, dass das Ausmaß der vorenthaltenen Beiträge oder Zuschläge 5 000 000 Euro übersteigt oder sich der Vorsatz darauf erstreckt (§ 153d Abs. 2 und 3 StGB) und Organisierte Schwarzarbeit (§ 153e StGB);
 - 3. Grob fahrlässige Beeinträchtigung von Gläubigerinteressen gemäß § 159 Abs. 4 StGB, in den Fällen des § 159 Abs. 4 Z 1 und 2 StGB jedoch nur, soweit auf Grund bestimmter Tatsachen anzunehmen ist, dass der Befriedigungsausfall 5 000 000 Euro übersteigt;
 - 4. Ketten- oder Pyramidenspiele gemäß § 168a Abs. 2 StGB;
-- 5. Geschenkannahme durch Machthaber (§ 153a StGB), wettbewerbsbeschränkende Absprachen bei Vergabeverfahren (§ 168b StGB) und soweit auf Grund bestimmter Tatsachen anzunehmen ist, dass die Tat in Bezug auf einen 3 000 Euro übersteigenden Wert des Vorteils begangen wurde, strafbare Verletzungen der Amtspflicht, Korruption und verwandte strafbare Handlungen nach den §§ 304 bis 309 StGB;
-- 6. Vergehen nach dem Aktiengesetz, BGBl. Nr. 98/1965, GmbH-Gesetz, RGBl. Nr. 58/1906, Genossenschaftsgesetz, RGBl. Nr. 70/1873, Immobilien-Investmentfondsgesetz, BGBl. I Nr. 80/2003, Investmentfondsgesetz 2011, BGBl. I Nr. 77/2011, Kapitalmarktgesetz, BGBl. Nr. 625/1991, ORF-Gesetz, BGBl. Nr. 379/1984, PSG, BGBl. Nr. 694/1993, SE-Gesetz, BGBl. I Nr. 67/2004, SpaltG, BGBl. Nr. 304/1996, und VAG, BGBl. Nr. 569/1978, jeweils jedoch nur soweit die betroffene Gesellschaft über ein Stammkapital von zumindest 5 000 000 Euro oder über mehr als 2000 Beschäftigte verfügt, sowie Verfahren nach dem BörseG, BGBl. Nr. 555/1989, nach dem ElWOG 2010, BGBl. I Nr. 110/2010 und dem GWG 2011, BGBl. I Nr. 107/2011.
-- 7. in die Zuständigkeit der Gerichte fallende Finanzvergehen, soweit auf Grund bestimmter Tatsachen anzunehmen ist, dass der strafbestimmende Wertbetrag 5 000 000 Euro übersteigt;
+- 5. Geschenkannahme durch Machthaber (§ 153a StGB), wettbewerbsbeschränkende Absprachen bei Vergabeverfahren (§ 168b StGB) und soweit auf Grund bestimmter Tatsachen anzunehmen ist, dass die Tat in Bezug auf einen 3 000 Euro übersteigenden Wert des Vorteils begangen wurde, strafbare Verletzungen der Amtspflicht, Korruption und verwandte strafbare Handlungen nach den §§ 304 bis 309 StGB oder sich der Vorsatz darauf erstreckt;
+- 6. Unvertretbare Darstellung wesentlicher Informationen über bestimmte Verbände (§ 163a StGB) und unvertretbare Berichte von Prüfern bestimmter Verbände (§ 163b StGB) sowie Vergehen nach dem Immobilien-Investmentfondsgesetz, BGBl. I Nr. 80/2003, Investmentfondsgesetz 2011, BGBl. I Nr. 77/2011, Kapitalmarktgesetz, BGBl. Nr. 625/1991, jeweils jedoch nur soweit die betroffene Gesellschaft über ein Stammkapital von zumindest 5 000 000 Euro oder über mehr als 2000 Beschäftigte verfügt, sowie Vergehen nach dem BörseG, BGBl. Nr. 555/1989, nach dem ElWOG 2010, BGBl. I Nr. 110/2010 und dem GWG 2011, BGBl. I Nr. 107/2011;
+- 7. in die Zuständigkeit der Gerichte fallende Finanzvergehen, soweit auf Grund bestimmter Tatsachen anzunehmen ist, dass der strafbestimmende Wertbetrag 5 000 000 Euro übersteigt oder sich der Vorsatz darauf erstreckt;
 - 8. Geldwäscherei (§ 165 StGB), soweit die Vermögensbestandteile aus einer in den vorstehenden Ziffern genannten Straftat herrühren;
-- 9. Kriminelle Vereinigung oder kriminelle Organisation (§§ 278 und 278a StGB), soweit die Vereinigung oder Organisation oder die Begehung auf eine der in den vorstehenden Ziffern genannten Straftaten ausgerichtet ist.
+- 9. Kriminelle Vereinigung oder kriminelle Organisation (§§ 278 und 278a StGB), soweit die Vereinigung oder Organisation auf die Begehung einer in den vorstehenden Ziffern genannten Straftaten ausgerichtet ist.
 (2) Ermittlungsverfahren wegen der in Abs. 1 Z 5 und in § 20b Abs. 3 erwähnten Straftaten und mit diesen in Zusammenhang stehende Straftaten nach Abs. 1 Z 8 und 9 hat die WKStA nach den Bestimmungen dieses Bundesgesetzes in Zusammenarbeit mit dem Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung zu führen, es sei denn, dass dessen Organe nicht rechtzeitig einschreiten können, das Bundesamt die Ermittlungen einer anderen kriminalpolizeilichen Behörde oder Dienststelle übertragen hat oder sonst ein wichtiger Grund vorliegt, Anordnungen an andere kriminalpolizeiliche Behörden oder Dienststellen zu richten.
-(3) Die WKStA ist auch für das Verfahren wegen Rechtshilfe oder strafrechtlicher Zusammenarbeit mit den zuständigen Einrichtungen der Europäischen Union sowie mit den Justizbehörden der Mitgliedstaaten der Europäischen Union wegen der in Abs. 1 erwähnten Straftaten zuständig. Sie ist zentrale nationale Verbindungsstelle gegenüber OLAF und Eurojust, soweit Verfahren wegen derartiger Straftaten betroffen sind.
+(3) Wegen der in Abs. 1 erwähnten Straftaten ist die WKStA auch für ausländische Ersuchen um Rechtshilfe und Übernahme der Strafverfolgung nach dem IV. Hauptstück und § 60 ARHG, BGBl. Nr. 529/1979, die Anerkennung und Vollstreckung justizieller Entscheidungen nach § 1 Abs. 1 Z 1 lit. b EU-JZG, BGBl. I Nr. 36/2004, und die Rechtshilfe in Strafsachen nach § 1 Abs. 1 Z 2 EU-JZG sowie entsprechende ausländische Ersuchen nach zwischenstaatlichen Übereinkommen zuständig. Sie ist zentrale nationale Verbindungsstelle gegenüber OLAF und Eurojust, soweit Verfahren wegen derartiger Straftaten betroffen sind.
 (4) In den Fällen des Zusammenhangs mit in Abs. 1 erwähnten Straftaten hat die WKStA gemäß den §§ 26 und 27 vorzugehen. Hinsichtlich anderer Taten hat die WKStA das Verfahren zu trennen und der danach zuständigen Staatsanwaltschaft abzutreten, soweit ihre Zuständigkeit nicht gemäß § 20b begründet wäre; darüber hinaus kann die WKStA auf diese Weise vorgehen, wenn das Verfahren wegen der ihre Zuständigkeit begründenden Straftaten beendet wird. Im Übrigen hat die Staatsanwaltschaft, die zuerst von einer Straftat im Sinne des Abs. 1 Kenntnis erlangt, die keinen Aufschub duldenden Anordnungen zu treffen und das Verfahren an die WKStA abzutreten.
 
 ## § 20b
@@ -276,14 +276,16 @@ aufzuheben.
 (2) Soweit sich die Zuständigkeit der Gerichte nach der Höhe der angedrohten Freiheitsstrafe richtet, sind die Beschränkung der Strafbemessung durch § 287 Abs. 1 letzter Satz StGB und die Möglichkeit einer Überschreitung des Höchstmaßes der Strafe nach § 313 StGB bei der Bestimmung der sachlichen Zuständigkeit zu berücksichtigen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40132518","since":"2012-01-01","amended_by":"BGBl. I Nr. 103/2011"} -->
+<!-- {"label":"§ 30","id":"NOR40173760","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
 
 **Bezirksgericht**
 § 30. (1) Dem Bezirksgericht obliegt das Hauptverfahren wegen Straftaten, die nur mit einer Geldstrafe oder mit einer Geldstrafe und einer ein Jahr nicht übersteigenden Freiheitsstrafe oder nur mit einer solchen Freiheitsstrafe bedroht sind, mit Ausnahme
 - 1. des Vergehens der Nötigung (§ 105 StGB),
 - 2. des Vergehens der gefährlichen Drohung (§ 107 StGB),
 - 3. des Vergehens der beharrlichen Verfolgung (§ 107a StGB),
-- 3a. des Vergehens der Geschenkannahme durch Machthaber (§ 153a StGB),
+- 3a. des Vergehens der fortgesetzten Belästigung im Wege einer Telekommunikation oder eines Computersystems (§ 107c StGB),
+- 3b. des Vergehens der Geschenkannahme durch Machthaber (§ 153a StGB),
+- 3c. des Vergehens des Vorenthaltens von Dienstnehmerbeiträgen zur Sozialversicherung (§ 153c StGB),
 - 4. des Vergehens der grob fahrlässigen Beeinträchtigung von Gläubigerinteressen (§ 159 StGB),
 - 5. des Vergehens des fahrlässigen unerlaubten Umganges mit Kernmaterial, radioaktiven Stoffen oder Strahleneinrichtungen (§ 177c StGB),
 - 5a. des Vergehens des vorsätzlichen unerlaubten Umgangs mit Stoffen, die zum Abbau der Ozonschicht beitragen (§ 177d StGB),
@@ -294,12 +296,13 @@ aufzuheben.
 - 8. des Vergehens des grob fahrlässigen umweltgefährdenden Betreibens von Anlagen (§ 181e StGB),
 - 8a. des Vergehens der grob fahrlässigen Schädigung des Tier- oder Pflanzenbestandes (§ 181g StGB),
 - 8b. des Vergehens der grob fahrlässigen Schädigung von Lebensräumen in geschützten Gebieten (§ 181i StGB)
-- 9. des Vergehens der pornographischen Darstellung Minderjähriger (§ 207a Abs. 3 1. Fall und 3a StGB) und
+- 9. des Vergehens der pornographischen Darstellung Minderjähriger (§ 207a Abs. 3 1. Fall und 3a StGB),
+- 9a. des Vergehens der Verhetzung (§ 283 Abs. 4 StGB) und
 - 10. der Vergehen, für die auf Grund besonderer Bestimmungen das Landesgericht zuständig ist.
 (2) Das Bezirksgericht entscheidet durch Einzelrichter.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40164010","since":"2015-01-01","amended_by":"BGBl. I Nr. 71/2014"} -->
+<!-- {"label":"§ 31","id":"NOR40173761","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
 
 **Landesgericht**
 § 31. (1) Dem Einzelrichter des Landesgerichts obliegt im Ermittlungsverfahren
@@ -319,15 +322,17 @@ aufzuheben.
 - 8. des Vergehens bewaffneter Verbindungen (§ 279 StGB),
 - 9. des Vergehens des Ansammelns von Kampfmitteln (§ 280 StGB),
 - 10. der Verbrechen und Vergehen der Störung der Beziehungen zum Ausland (§§ 316 bis 320 StGB),
-- 11. des Vergehens der Aufforderung zu mit Strafe bedrohten Handlungen und der Gutheißung mit Strafe bedrohter Handlungen (§ 282 StGB) sowie des Vergehens der Unterlassung der Verhinderung einer mit Strafe bedrohten Handlung (§ 286 StGB), wenn die Tat mit Beziehung auf eine der unter Z 2 bis 10 angeführten strafbaren Handlungen begangen worden ist, und
+- 10a. des Verbrechens der Aggression (§ 321k StGB),
+- 11. des Vergehens der Aufforderung zu mit Strafe bedrohten Handlungen und der Gutheißung mit Strafe bedrohter Handlungen (§ 282 StGB) sowie des Vergehens der Unterlassung der Verhinderung einer mit Strafe bedrohten Handlung (§ 286 StGB), wenn die Tat mit Beziehung auf eine der unter Z 2 bis 10a angeführten strafbaren Handlungen begangen worden ist, und
 - 12. strafbarer Handlungen, für die es auf Grund besonderer Bestimmungen zuständig ist.
 (3) Dem Landesgericht als Schöffengericht obliegt, soweit es nicht als Geschworenengericht zuständig ist, das Hauptverfahren wegen
 - 1. Straftaten, die mit einer fünf Jahre übersteigenden Freiheitsstrafe bedroht sind,
 - 2. der Verbrechen der Tötung auf Verlangen (§ 77 StGB), der Mitwirkung am Selbstmord (§ 78 StGB) und der Tötung eines Kindes bei der Geburt (§ 79 StGB),
 - 3. der Verbrechen des räuberischen Diebstahls (§ 131 StGB), der Gewaltanwendung eines Wilderers (§ 140 StGB) und des minderschweren Raubes (§ 142 Abs. 2 StGB),
 - 4. der Verbrechen der geschlechtlichen Nötigung (§ 202 StGB), des sexuellen Missbrauchs einer wehrlosen Person (§ 205 StGB) und des sexuellen Missbrauchs von Unmündigen (§ 207 StGB),
-- 5. des Vergehens des Landfriedensbruchs und des Verbrechens oder Vergehens des Landzwangs (§§ 274 und 275 StGB),
-- 6. des Verbrechens des Missbrauchs der Amtsgewalt (§ 302 StGB) und
+- 5. des Vergehens der schweren gemeinschaftlichen Gewalt und des Verbrechens oder Vergehens des Landzwangs (§§ 274 und 275 StGB),
+- 6. des Verbrechens des Missbrauchs der Amtsgewalt (§ 302 StGB),
+- 6a. wegen des Vergehens des schweren Diebstahls (§ 128 Abs. 1 Z 5 StGB), des Verbrechens des gewerbsmäßig schweren Diebstahls (§ 130 zweiter Satz erster Fall StGB), der Vergehen der Entziehung von Energie (§ 132 Abs. 2 erster Fall StGB), der Veruntreuung (§ 133 Abs. 2 erster Fall StGB), des schweren Betrugs (§ 147 Abs. 2 StGB), der Untreue (§ 153 Abs. 3 erster Fall StGB), der Verbrechen der betrügerischen Krida (§ 156 Abs. 1 StGB) und der Schädigung fremder Gläubiger (§ 157 StGB), wenn der durch die Tat herbeigeführte Schaden 50.000 Euro übersteigt oder die Tat in Bezug auf einen 50.000 Euro übersteigenden Wert des Vorteils begangen wurde oder sich jeweils der Vorsatz darauf erstreckt,
 - 7. strafbarer Handlungen, für die es auf Grund besonderer Bestimmungen zuständig ist.
 (4) Dem Einzelrichter des Landesgerichts obliegt, soweit nicht das Landesgericht als Geschworenen- oder Schöffengericht zuständig ist, das Hauptverfahren wegen
 - 1. Straftaten, die mit einer ein Jahr übersteigenden Freiheitsstrafe bedroht sind,
@@ -342,7 +347,7 @@ aufzuheben.
 - 3. die Entscheidung über Anträge auf Fortführung (§ 195).
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40166610","since":"2015-01-01","amended_by":"BGBl. I Nr. 106/2014"} -->
+<!-- {"label":"§ 32","id":"NOR40173762","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
 
 **Landesgericht als Geschworenen- und Schöffengericht**
 § 32. (1) Das Landesgericht als Geschworenengericht setzt sich aus dem Schwurgerichtshof und der Geschworenenbank zusammen. Der Schwurgerichtshof besteht aus drei Richtern, die Geschworenenbank ist mit acht Geschworenen besetzt. Das Landesgericht als Schöffengericht besteht – ausgenommen den Fall des Abs. 1a – aus einem Richter und zwei Schöffen.
@@ -351,10 +356,11 @@ aufzuheben.
 - 2. Schwerer Raub (§ 143 StGB) und andere strafbare Handlungen gegen fremdes Vermögen, soweit die Höhe der Strafdrohung von dem ziffernmäßig bestimmten Wert der Sache, gegen die sich die Handlung richtet, oder von der ziffernmäßig bestimmten Höhe des Schadens abhängt, den die Handlung verursacht oder auf den sich der Vorsatz erstreckt, sofern die Werte oder Schadensbeträge 1 000 000 Euro übersteigen;
 - 3. Brandstiftung (§ 169 StGB), vorsätzliche Gefährdung durch Kernenergie oder ionisierende Strahlen (§ 171 StGB), vorsätzliche Gefährdung durch Sprengmittel (§ 173 StGB), vorsätzliche Gemeingefährdung (§ 176 StGB) und Herstellung und Verbreitung von Massenvernichtungswaffen (§ 177a StGB);
 - 4. Vergewaltigung (§ 201 StGB), Schwerer sexueller Missbrauch von Unmündigen (§ 206 StGB) und die in § 31 Abs. 3 Z 4 genannten Verbrechen;
-- 5. Missbrauch der Amtsgewalt gemäß § 302 Abs. 2 zweiter Satz StGB und Straftaten nach den §§ 304 bis 309 StGB, soweit dem Angeklagten die Herbeiführung eines 100 000 Euro übersteigenden Schadens oder die Begehung der Tat in Bezug auf einen 100 000 Euro übersteigenden Vorteil zur Last gelegt wird;
-- 6. Finanzvergehen, soweit der angelastete strafbestimmende Wertbetrag 1 000 000 Euro übersteigt; sowie
-- 7. Terroristische Vereinigung (§ 278b StGB) sowie sonstige unter die vorstehenden Ziffern fallende strafbare Handlungen, die im Rahmen einer kriminellen Vereinigung oder einer kriminellen Organisation (§§ 278 und 278a StGB) begangen werden;
+- 5. Missbrauch der Amtsgewalt gemäß § 302 Abs. 2 zweiter Satz StGB und Straftaten nach den §§ 304 und 307 StGB, soweit dem Angeklagten die Herbeiführung eines 100 000 Euro übersteigenden Schadens oder die Begehung der Tat in Bezug auf einen 100 000 Euro übersteigenden Vorteil zur Last gelegt wird oder sich jeweils der Vorsatz darauf erstreckt;
+- 6. Finanzvergehen, soweit der angelastete strafbestimmende Wertbetrag 1 000 000 Euro übersteigt oder sich der Vorsatz darauf erstreckt sowie
+- 7. Terroristische Vereinigung (§ 278b StGB) sowie sonstige strafbare Handlungen, die qualifiziert im Rahmen oder als Mitglied einer kriminellen Vereinigung (§ 278 StGB) begangen werden;
 - 8. die in die Zuständigkeit des Landesgerichts als Schöffengericht fallenden Verbrechen nach dem 25. Abschnitt des Strafgesetzbuchs.
+(1b) Ein Besetzungsmangel nach Abs. 1a kann nur geltend gemacht werden, wenn die Staatsanwaltschaft in der Anklageschrift oder der Angeklagte innerhalb der Einspruchsfrist (§ 213 Abs. 2) eine solche Besetzung verlangt hat. Wurde ein solches Verlangen rechtzeitig gestellt, so ist das Landesgericht als Schöffengericht unabhängig von den Voraussetzungen des Abs. 1a mit zwei Richtern und zwei Schöffen zu besetzen.
 (2) Liegt dem Angeklagten die Begehung einer strafbaren Handlung nach den §§ 201 bis 207 StGB zur Last, so müssen dem Geschworenengericht mindestens zwei Geschworene, dem Schöffengericht mindestens ein Richter oder Schöffe des Geschlechtes des Angeklagten sowie dem Geschworenengericht mindestens zwei Geschworene, dem Schöffengericht mindestens ein Richter oder Schöffe des Geschlechtes jener Person angehören, die durch die Straftat in ihrer Geschlechtssphäre verletzt worden sein könnte.
 (3) Soweit in diesem Gesetz nichts anderes bestimmt wird, entscheidet außerhalb der Hauptverhandlung der Vorsitzende allein.
 (4) Die Geschworenen werden in dem vom Gesetz (15. Hauptstück) vorgesehenen Umfang tätig; die Schöffen üben in der Hauptverhandlung das Richteramt im vollen Umfang aus. Soweit im Einzelnen nichts anderes bestimmt wird, sind die für Richter geltenden Vorschriften auch auf Geschworene und Schöffen anzuwenden. Die Voraussetzungen und das Verfahren zur Berufung von Geschworenen und Schöffen sind im Geschworenen- und Schöffengesetz 1990, BGBl. Nr. 256, geregelt.
@@ -645,7 +651,7 @@ aufzuheben.
 (3) Der Ausschluss ist aufzuheben, sobald seine Voraussetzungen weggefallen sind.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40050520","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 61","id":"NOR40173763","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
 
 **Beigebung eines Verteidigers**
 § 61. (1) In folgenden Fällen muss der Beschuldigte durch einen Verteidiger vertreten sein (notwendige Verteidigung):
@@ -653,7 +659,7 @@ aufzuheben.
 - 2. im gesamten Verfahren zur Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 StGB (§§ 429 Abs. 2, 430 Abs. 3, 436, 439 Abs. 1),
 - 3. in der Hauptverhandlung zur Unterbringung in einer der in den §§ 22 und 23 StGB genannten Anstalten (§ 439 Abs. 1),
 - 4. in der Hauptverhandlung vor dem Landesgericht als Geschworenen- oder Schöffengericht,
-- 5. in der Hauptverhandlung vor dem Landesgericht als Einzelrichter, wenn für die Straftat, außer in den Fällen der §§ 129 Z 1 bis 3 und 164 Abs. 4 StGB, eine drei Jahre übersteigende Freiheitsstrafe angedroht ist,
+- 5. in der Hauptverhandlung vor dem Landesgericht als Einzelrichter, wenn für die Straftat, außer in den Fällen des § 129 Abs. 2 Z 1 und 164 Abs. 4 StGB, eine drei Jahre übersteigende Freiheitsstrafe angedroht ist,
 - 6. im Rechtsmittelverfahren auf Grund einer Anmeldung einer Nichtigkeitsbeschwerde oder einer Berufung gegen ein Urteil des Schöffen- oder des Geschworenengerichts,
 - 7. bei der Ausführung eines Antrags auf Erneuerung des Strafverfahrens und beim Gerichtstag zur öffentlichen Verhandlung über einen solchen (§§ 363a Abs. 2 und 363c).
 (2) Ist der Beschuldigte außerstande, ohne Beeinträchtigung des für ihn und seine Familie, für deren Unterhalt er zu sorgen hat, zu einer einfachen Lebensführung notwendigen Unterhaltes die gesamten Kosten der Verteidigung zu tragen, so hat das Gericht auf Antrag des Beschuldigten zu beschließen, dass diesem ein Verteidiger beigegeben wird, dessen Kosten er nicht oder nur zum Teil (§ 393 Abs. 1a) zu tragen hat, wenn und soweit dies im Interesse der Rechtspflege, vor allem im Interesse einer zweckentsprechenden Verteidigung, erforderlich ist (Verfahrenshilfeverteidiger). Die Beigebung eines Verteidigers ist in diesem Sinn jedenfalls erforderlich:
@@ -1749,12 +1755,12 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 (2) Eine Verpflichtung zur Verschwiegenheit nach Abs. 1 Z 2 besteht jedenfalls nicht, soweit der Zeuge im Dienste der Strafrechtspflege Wahrnehmungen zum Gegenstand des Verfahrens gemacht hat oder Anzeigepflicht (§ 78) besteht.
 
 ## § 156
-<!-- {"label":"§ 156","id":"NOR40114304","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 156","id":"NOR40173766","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
 
 **Aussagebefreiung**
 § 156. (1) Von der Pflicht zur Aussage sind befreit:
 - 1. Personen, die im Verfahren gegen einen Angehörigen (§ 72 StGB) aussagen sollen, wobei die durch eine Ehe oder eingetragene Partnerschaft begründete Eigenschaft einer Person als Angehöriger für die Beurteilung der Berechtigung zur Aussageverweigerung aufrecht bleibt, auch wenn die Ehe oder eingetragene Partnerschaft nicht mehr besteht;
-- 2. Personen, die durch die dem Beschuldigten zur Last gelegte Straftat verletzt worden sein könnten und zur Zeit ihrer Vernehmung das vierzehnte Lebensjahr noch nicht vollendet haben oder in ihrer Geschlechtssphäre verletzt worden sein könnten, wenn die Parteien Gelegenheit hatten, sich an einer vorausgegangenen kontradiktorischen Einvernahme zu beteiligen (§§ 165, 247).
+- 2. Personen, die durch die dem Beschuldigten zur Last gelegte Straftat verletzt worden sein könnten und zur Zeit ihrer Vernehmung das vierzehnte Lebensjahr noch nicht vollendet haben oder in ihrer Geschlechtssphäre verletzt worden sein könnten, wenn die Parteien Gelegenheit hatten, sich an einer vorausgegangenen kontradiktorischen Vernehmung zu beteiligen (§§ 165, 247).
 (2) Nach Abs. 1 Z 1 ist eine erwachsene Person, die als Privatbeteiligte am Verfahren mitwirkt (§ 67), von der Aussage nicht befreit.
 (3) Besteht die Befreiung von der Aussage im Verfahren gegen mehrere Beschuldigte nur gegenüber einem von ihnen, so ist der Zeuge hinsichtlich der anderen nur dann befreit, wenn eine Trennung der Aussagen nicht möglich ist. Gleiches gilt, wenn sich der Befreiungsgrund nur auf einen von mehreren Sachverhalten bezieht.
 
@@ -1796,9 +1802,9 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 (3) Der Vernehmung einer Person, die psychisch krank oder geistig behindert ist oder die das vierzehnte Lebensjahr noch nicht zurückgelegt hat, ist jedenfalls eine Person ihres Vertrauens beizuziehen.
 
 ## § 161
-<!-- {"label":"§ 161","id":"NOR40050620","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 161","id":"NOR40173767","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
 
-§ 161. (1) Der Zeuge ist vor Beginn der Vernehmung zu ermahnen, richtig, vollständig und derart auszusagen, dass er seine Aussage erforderlichenfalls vor Gericht beeiden könne. Sodann ist er über Vor- und Familienname, Geburtsort und datum, Beruf und Wohnort oder eine sonstige zur Ladung geeignete Anschrift sowie über sein Verhältnis zum Beschuldigten zu befragen. Im Falle der Anwesenheit anderer Personen ist darauf zu achten, dass die persönlichen Verhältnisse des Zeugen möglichst nicht öffentlich bekannt werden.
+§ 161. (1) Der Zeuge ist vor Beginn der Vernehmung zu ermahnen, richtig und vollständig auszusagen. Sodann ist er über Vor- und Familienname, Geburtsort und -datum, Beruf und Wohnort oder eine sonstige zur Ladung geeignete Anschrift sowie über sein Verhältnis zum Beschuldigten zu befragen. Im Falle der Anwesenheit anderer Personen ist darauf zu achten, dass die persönlichen Verhältnisse des Zeugen möglichst nicht öffentlich bekannt werden.
 (2) Danach ist der Zeuge um eine zusammenhängende Darstellung seiner Wahrnehmungen zu ersuchen. Sodann sind allfällige Unklarheiten oder Widersprüche aufzuklären.
 (3) Fragen, mit denen dem Zeugen Umstände vorgehalten werden, die erst durch seine Antwort festgestellt werden sollen, dürfen nur dann gestellt werden, wenn dies zum Verständnis des Zusammenhanges erforderlich ist; solche Fragen und die darauf gegebenen Antworten sind wörtlich zu protokollieren. Fragen nach allfälligen strafgerichtlichen Verfahren gegen den Zeugen und nach deren Ausgang sowie Fragen nach Umständen aus dem höchstpersönlichen Lebensbereich des Zeugen dürfen nicht gestellt werden, es sei denn, dass dies nach den besonderen Umständen des Falles unerlässlich ist.
 
@@ -1913,12 +1919,12 @@ Ist die schriftliche Belehrung in einer Sprache, die der Beschuldigten versteht,
 (3) Ist der Beschuldigte nicht nach Abs. 2 freizulassen, so hat ihn die Kriminalpolizei ohne unnötigen Aufschub, spätestens aber binnen 48 Stunden nach der Festnahme, in die Justizanstalt des zuständigen Gerichts einzuliefern oder – im Fall seiner Erkrankung (Abs. 1) – einer Krankenanstalt zu überstellen. Sie hat jedoch vor der Einlieferung rechtzeitig die Staatsanwaltschaft zu verständigen. Erklärt diese, keinen Antrag auf Verhängung der Untersuchungshaft zu stellen, so hat die Kriminalpolizei den Beschuldigten sogleich freizulassen.
 
 ## § 172a
-<!-- {"label":"§ 172a","id":"NOR40120415","since":"2010-09-01","amended_by":"BGBl. I Nr. 64/2010"} -->
+<!-- {"label":"§ 172a","id":"NOR40173768","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
 
 **Sicherheitsleistung**
 § 172a. (1) Der Auftrag an den Beschuldigten, eine angemessene Sicherheit zur Sicherstellung der Durchführung des Strafverfahrens, der Zahlung der zu erwartenden Geldstrafe und der Kosten des Verfahrens sowie der dem Opfer zustehenden Entschädigung (§ 67 Abs. 1) zu leisten, ist zulässig, wenn der Beschuldigte einer bestimmten Straftat dringend verdächtig ist sowie zur Sache, zum Tatverdacht und zu den Voraussetzungen der Sicherheitsleistung vernommen wurde und auf Grund bestimmter Tatsachen zu besorgen ist, dass sich der Beschuldigte dem Verfahren entziehen oder die Durchführung des Strafverfahrens sonst offenbar unmöglich oder wesentlich erschwert sein werde.
 (2) Die Sicherheitsleistung und deren Höhe sind von der Staatsanwaltschaft anzuordnen und von der Kriminalpolizei durchzuführen. Für den Fall, dass die aufgetragene Sicherheitsleistung nicht unverzüglich in barem Geld erfolgt, hat die Kriminalpolizei Gegenstände zwangsweise sicherzustellen, die der Beschuldigte mit sich führt, die ihm allem Anschein nach gehören und deren Wert nach Möglichkeit die Höhe des zulässigen Betrags der Sicherheit nicht übersteigt. Die Kriminalpolizei hat der Staatsanwaltschaft die Ergebnisse der Ermittlungen samt der übergebenen Sicherheit oder den sichergestellten Gegenständen unverzüglich zu übermitteln.
-(3) Die Sicherheit wird frei, sobald das Strafverfahren rechtswirksam beendet ist, im Fall der Verurteilung des Angeklagten jedoch erst zu, sobald er die Geldstrafe und die ihm auferlegten Kosten des Verfahrens und gegebenenfalls dem Privatbeteiligten die im Strafurteil zugesprochene Entschädigung gezahlt sowie im Fall einer nicht bedingt nachgesehenen Geld – oder Freiheitsstrafe die Freiheitsstrafe angetreten hat. Als Sicherheit sichergestellte Gegenstände und Vermögenswerte werden auch frei, sobald der Beschuldigte die aufgetragene Sicherheit in Geld erlegt oder ein Dritter, dem keine Beteiligung an der Tat zur Last liegt, Rechte an den Gegenständen oder Vermögenswerten glaubhaft macht.
+(3) Die Sicherheit wird frei, sobald das Strafverfahren rechtswirksam beendet ist, im Fall der Verurteilung des Angeklagten jedoch erst, sobald er die Geldstrafe und die ihm auferlegten Kosten des Verfahrens und gegebenenfalls dem Privatbeteiligten die im Strafurteil zugesprochene Entschädigung gezahlt sowie im Fall einer nicht bedingt nachgesehenen Geld – oder Freiheitsstrafe die Freiheitsstrafe angetreten hat. Als Sicherheit sichergestellte Gegenstände und Vermögenswerte werden auch frei, sobald der Beschuldigte die aufgetragene Sicherheit in Geld erlegt oder ein Dritter, dem keine Beteiligung an der Tat zur Last liegt, Rechte an den Gegenständen oder Vermögenswerten glaubhaft macht.
 (4) Die Sicherheit ist vom Gericht auf Antrag der Staatsanwaltschaft oder von Amts wegen mit Beschluss für verfallen zu erklären, wenn sich der Beschuldigte dem Verfahren oder der Vollstreckung der Strafe und der Kosten des Verfahrens oder der Zahlung der Entschädigung an den Privatbeteiligten entzieht, insbesondere dadurch, dass er eine Ladung oder die Aufforderung zum Strafantritt oder Zahlung der Geldstrafe oder der Kosten des Verfahrens nicht befolgt. § 180 Abs. 4 letzter Satz und Abs. 5 gelten sinngemäß.
 
 ## § 173
@@ -2147,11 +2153,12 @@ Ist die schriftliche Belehrung in einer Sprache, die der Beschuldigten versteht,
 (2) Nach Einbringen der Anklage, im Verfahren vor dem Landesgericht als Geschworenen- oder Schöffengericht nach Rechtswirksamkeit der Anklageschrift wegen Begehung einer strafbaren Handlung, die von Amts wegen zu verfolgen ist, hat das Gericht unter denselben Voraussetzungen (Abs. 1) das Verfahren bis zum Schluss der Hauptverhandlung mit Beschluss einzustellen. § 209 Abs. 2 erster Satz gilt sinngemäß.
 
 ## § 192
-<!-- {"label":"§ 192","id":"NOR40050651","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 192","id":"NOR40173769","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
 
 **Einstellung bei mehreren Straftaten**
 § 192. (1) Von der Verfolgung einzelner Straftaten kann die Staatsanwaltschaft endgültig oder unter Vorbehalt späterer Verfolgung absehen und das Ermittlungsverfahren insoweit einstellen, wenn dem Beschuldigten mehrere Straftaten zur Last liegen und
 - 1. dies voraussichtlich weder auf die Strafen oder vorbeugenden Maßnahmen, auf die mit der Verurteilung verbundenen Rechtsfolgen noch auf diversionelle Maßnahmen wesentlichen Einfluss hat oder
+- 1a. die Ermittlungen zur Aufklärung des Verdachts jener Straftaten, deren Nachweis im Fall gemeinsamer Führung keinen Einfluss auf den anzuwendenden Strafrahmen hätte, mit einem beträchtlichen Aufwand verbunden wären und die Erledigung in der Hauptsache verzögern würden, oder
 - 2. der Beschuldigte schon im Ausland für die ihm zur Last liegende Straftat bestraft oder dort nach Diversion außer Verfolgung gesetzt worden ist und nicht anzunehmen ist, dass das inländische Gericht eine strengere Strafe verhängen werde oder er wegen Begehung anderer strafbarer Handlungen an einen anderen Staat ausgeliefert wird und die im Inland zu erwartenden Strafen oder vorbeugenden Maßnahmen gegenüber jenen, auf die voraussichtlich im Ausland erkannt werden wird, nicht ins Gewicht fallen.
 (2) Eine nach Abs. 1 vorbehaltene Verfolgung kann innerhalb dreier Monate nach rechtskräftigem Abschluss des inländischen oder innerhalb eines Jahres nach rechtskräftigem Abschluss des ausländischen Strafverfahrens wieder aufgenommen werden. Ein abermaliger Vorbehalt wegen einzelner Straftaten ist sodann unzulässig.
 
@@ -2206,7 +2213,7 @@ ist überdies der Rechtsschutzbeauftragte unter Anführung des Grundes der Einst
 (4) Einem abwesenden oder flüchtigen Beschuldigten, der freiwillig erklärt, sich dem Verfahren stellen zu wollen, kann sicheres Geleit vom Bundesministerium für Justiz nach Stellungnahme der Oberstaatsanwaltschaft, in deren Sprengel die zuständige Staatsanwaltschaft ihren Sitz hat, allenfalls gegen Sicherheitsleistung sowie gegen Ablegung der im § 173 Abs. 5 Z 1 und 2 erwähnten Gelöbnisse mit der Wirkung erteilt werden, dass der Beschuldigte wegen der Straftat, für die das sichere Geleit erteilt wurde, bis zur Urteilsfällung in erster Instanz von der Haft befreit bleiben soll. Für die Sicherheitsleistung, ihren Verfall und den Verlust der Wirkung des sicheren Geleits gilt § 180 sinngemäß.
 
 ## § 198
-<!-- {"label":"§ 198","id":"NOR40153722","since":"2014-01-01","amended_by":"BGBl. I Nr. 195/2013"} -->
+<!-- {"label":"§ 198","id":"NOR40173770","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
 
 **11. Hauptstück**
 **Rücktritt von der Verfolgung (Diversion)**
@@ -2218,10 +2225,10 @@ ist überdies der Rechtsschutzbeauftragte unter Anführung des Grundes der Einst
 - 4. einen Tatausgleich (§ 204)
 nicht geboten erscheint, um den Beschuldigten von der Begehung strafbarer Handlungen abzuhalten oder der Begehung strafbarer Handlungen durch andere entgegenzuwirken.
 (2) Ein Vorgehen nach diesem Hauptstück ist jedoch nur zulässig, wenn
-- 1. die Straftat nicht in die Zuständigkeit des Landesgerichts als Schöffen- oder Geschworenengericht fällt,
+- 1. die Tat nicht mit mehr als fünf Jahren Freiheitsstrafe bedroht ist,
 - 2. die Schuld des Beschuldigten nicht als schwer (§ 32 StGB) anzusehen wäre und
 - 3. die Tat nicht den Tod eines Menschen zur Folge gehabt hat.
-(3) Abweichend von Abs. 2 Z 1 kann nach diesem Hauptstück auch im Fall des Missbrauchs der Amtsgewalt nach § 302 Abs. 1 StGB vorgegangen werden, soweit der Beschuldigte durch die Tat keine oder eine bloß geringfügige oder sonst unbedeutende Schädigung an Rechten herbeigeführt hat und die Tat nicht auch nach § 304 StGB mit Strafe bedroht ist.
+(3) Nach diesem Hauptstück darf im Fall des Missbrauchs der Amtsgewalt nach § 302 Abs. 1 StGB nur vorgegangen werden, soweit der Beschuldigte durch die Tat keine oder eine bloß geringfügige oder sonst unbedeutende Schädigung an Rechten herbeigeführt hat und die Tat nicht auch nach §§ 304 oder 307 StGB mit Strafe bedroht ist. Im Übrigen ist ein Vorgehen nach diesem Hauptstück ausgeschlossen, soweit es sich um eine im Zehnten Abschnitt des Besonderen Teils des StGB geregelte strafbare Handlung handelt, die mit mehr als dreijähriger Freiheitsstrafe bedroht ist.
 
 ## § 199
 <!-- {"label":"§ 199","id":"NOR40123720","since":"2011-01-01","amended_by":"BGBl. I Nr. 108/2010"} -->
@@ -2267,12 +2274,12 @@ nicht geboten erscheint, um den Beschuldigten von der Begehung strafbarer Handlu
 (4) Nach Ablauf der Probezeit und Erfüllung allfälliger Pflichten hat die Staatsanwaltschaft von der Verfolgung endgültig zurückzutreten, sofern das Verfahren nicht gemäß § 205 nachträglich fortzusetzen ist.
 
 ## § 204
-<!-- {"label":"§ 204","id":"NOR40164028","since":"2015-01-01","amended_by":"BGBl. I Nr. 71/2014"} -->
+<!-- {"label":"§ 204","id":"NOR40173771","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
 
 **Tatausgleich**
 § 204. (1) Unter den Voraussetzungen des § 198 kann die Staatsanwaltschaft von der Verfolgung einer Straftat zurücktreten oder im Fall eines Vorgehens nach Abs. 3 endgültig zurücktreten, wenn durch die Tat Rechtsgüter einer Person unmittelbar beeinträchtigt sein könnten und der Beschuldigte bereit ist, für die Tat einzustehen und sich mit deren Ursachen auseinander zu setzen, wenn er allfällige Folgen der Tat auf eine den Umständen nach geeignete Weise ausgleicht, insbesondere dadurch, dass er aus der Tat entstandenen Schaden gutmacht oder sonst zum Ausgleich der Folgen der Tat beiträgt, und wenn er erforderlichenfalls Verpflichtungen eingeht, die seine Bereitschaft bekunden, Verhaltensweisen, die zur Tat geführt haben, künftig zu unterlassen.
-(2) Das Opfer ist in Bemühungen um einen Tatausgleich einzubeziehen, soweit es dazu bereit ist. Das Zustandekommen eines Ausgleichs ist von seiner Zustimmung abhängig, es sei denn, dass es diese aus Gründen nicht erteilt, die im Strafverfahren nicht berücksichtigungswürdig sind. Seine berechtigten Interessen sind jedenfalls zu berücksichtigen (§ 206).
-(3) Die Staatsanwaltschaft kann einen Konfliktregler ersuchen, das Opfer und den Beschuldigten über die Möglichkeit eines Tatausgleichs sowie im Sinne der §§ 206 und 207 zu informieren und bei ihren Bemühungen um einen solchen Ausgleich anzuleiten und zu unterstützen (§ 29a des Bewährungshilfegesetzes). In diesem Fall hat die Staatsanwaltschaft von der Verfolgung vorläufig zurückzutreten.
+(2) Das Opfer und sein Vertreter sind in Bemühungen um einen Tatausgleich einzubeziehen, soweit sie dazu bereit sind. Das Zustandekommen eines Ausgleichs ist von der Zustimmung des Opfers abhängig, es sei denn, dass es diese aus Gründen nicht erteilt, die im Strafverfahren nicht berücksichtigungswürdig sind. Die berechtigten Interessen des Opfers sind jedenfalls zu berücksichtigen (§ 206).
+(3) Die Staatsanwaltschaft kann einen Konfliktregler ersuchen, das Opfer und den Beschuldigten und ihre Vertreter über die Möglichkeit eines Tatausgleichs sowie im Sinne der §§ 206 und 207 zu informieren und bei ihren Bemühungen um einen solchen Ausgleich anzuleiten und zu unterstützen (§ 29a des Bewährungshilfegesetzes). In diesem Fall hat die Staatsanwaltschaft von der Verfolgung vorläufig zurückzutreten.
 (4) Der Konfliktregler hat der Staatsanwaltschaft über Ausgleichsvereinbarungen zu berichten und deren Erfüllung zu überprüfen. Einen abschließenden Bericht hat er zu erstatten, wenn der Beschuldigte seinen Verpflichtungen zumindest soweit nachgekommen ist, dass unter Berücksichtigung seines übrigen Verhaltens angenommen werden kann, er werde die Vereinbarungen weiter einhalten, oder wenn nicht mehr zu erwarten ist, dass ein Ausgleich zustande kommt.
 
 ## § 205
@@ -2289,10 +2296,10 @@ nicht geboten erscheint, um den Beschuldigten von der Begehung strafbarer Handlu
 (5) Verpflichtungen, die der Beschuldigte übernommen, und Zahlungen und sonstige Ausgleichsmaßnahmen, zu denen er sich bereit erklärt hat, werden mit der nachträglichen Fortsetzung des Verfahrens gegenstandslos. Die Bewährungshilfe endet; § 179 bleibt jedoch unberührt. Geldbeträge, die der Beschuldigte geleistet hat (§ 200), sind auf eine nicht bedingt nachgesehene Geldstrafe unter sinngemäßer Anwendung des § 38 Abs. 1 Z 1 StGB anzurechnen; im Übrigen sind sie zurückzuzahlen. Andere Leistungen sind nicht zu ersetzen, im Fall einer Verurteilung jedoch gleichfalls angemessen auf die Strafe anzurechnen. Dabei sind insbesondere Art und Dauer der Leistung zu berücksichtigen.
 
 ## § 206
-<!-- {"label":"§ 206","id":"NOR40050665","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 206","id":"NOR40173772","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
 
 **Rechte und Interessen der Opfer**
-§ 206. (1) Bei einem Vorgehen nach diesem Hauptstück sind stets die Interessen des Opfers zu prüfen und im größtmöglichen Ausmaß zu fördern. Das Opfer hat das Recht, eine Vertrauensperson beizuziehen. Es ist jedenfalls so bald wie möglich umfassend über seine Rechte und über geeignete Opferschutzeinrichtungen zu informieren. Wenn noch keine volle Schadensgutmachung erfolgt ist oder dies zur Wahrung seiner Interessen sonst geboten erscheint, ist dem Opfer vor einem Rücktritt von der Verfolgung Gelegenheit zur Stellungnahme zu geben.
+§ 206. (1) Bei einem Vorgehen nach diesem Hauptstück sind stets die Interessen des Opfers, insbesondere jenes auf Wiedergutmachung zu prüfen und im größtmöglichen Ausmaß zu fördern. Das Opfer hat das Recht, eine Vertrauensperson beizuziehen. Jedenfalls sind Opfer unverzüglich im Sinne von § 70 Abs. 1 über ihre Rechte, insbesondere jenes auf Prozessbegleitung und die in Betracht kommenden Opferschutzeinrichtungen zu informieren. Soweit dies zur Wahrung ihrer Interessen und Rechte, insbesondere jenem auf Schadensgutmachung geboten erscheint, ist ihnen und ihrer Vertretung, jedenfalls im Fall von Gewalt in Wohnungen (§ 38a SPG) und bei Opfern im Sinn des § 65 Z 1 lit. a vor einem Rücktritt von der Verfolgung ausreichend Zeit zur Stellungnahme zu geben.
 (2) Das Opfer ist jedenfalls zu verständigen, wenn sich der Beschuldigte bereit erklärt, aus der Tat entstandenen Schaden gutzumachen oder sonst zum Ausgleich der Folgen der Tat beizutragen. Gleiches gilt für den Fall, dass der Beschuldigte eine Pflicht übernimmt, welche die Interessen des Geschädigten unmittelbar berührt.
 
 ## § 207
@@ -2477,10 +2484,10 @@ kann die nach Abs. 3 vorbehaltene Verfolgung wieder aufgenommen werden, es sei d
 (4) Die Verkündung des Urteils (§§ 259, 260) hat stets in öffentlicher Sitzung zu erfolgen.
 
 ## § 230
-<!-- {"label":"§ 230","id":"NOR40092960","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 230","id":"NOR40173773","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
 
 § 230. (1) Nach der öffentlichen Verkündung dieses Beschlusses müssen sich alle Zuhörer entfernen.
-(2) Richter und Staatsanwälte des Dienststandes, Richteramtsanwärter und Rechtspraktikanten sowie die in § 48 Abs. 1 Z 4 genannten Personen dürfen niemals ausgeschlossen werden. Angeklagte, Opfer, Privatbeteiligte oder Privatankläger können verlangen, dass drei Personen ihres Vertrauens der Zutritt gestattet werde. § 160 Abs. 2 und 3 ist sinngemäß anzuwenden.
+(2) Richter und Staatsanwälte des Dienststandes, Richteramtsanwärter und Rechtspraktikanten sowie die in § 48 Abs. 1 Z 5 genannten Personen dürfen niemals ausgeschlossen werden. Angeklagte, Opfer, Privatbeteiligte oder Privatankläger können verlangen, dass drei Personen ihres Vertrauens der Zutritt gestattet werde. § 160 Abs. 2 und 3 ist sinngemäß anzuwenden.
 
 ## § 230a
 <!-- {"label":"§ 230a","id":"NOR12030535","since":"1975-12-31"} -->
@@ -3478,9 +3485,9 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 § 354. Den Antrag auf Wiederaufnahme des Strafverfahrens zugunsten des Angeklagten können, und zwar auch nach dessen Tod, alle Personen stellen, die berechtigt wären, zu seinen Gunsten die Nichtigkeitsbeschwerde oder Berufung zu ergreifen. Erlangt die Staatsanwaltschaft die Kenntnis eines Umstandes, der einen Antrag auf Wiederaufnahme des Strafverfahrens zugunsten des Angeklagten begründen kann (§ 353), so ist sie verpflichtet, hievon den Angeklagten oder sonst eine zur Stellung dieses Antrages berechtigte Person in Kenntnis zu setzen oder selbst den Antrag zu stellen.
 
 ## § 355
-<!-- {"label":"§ 355","id":"NOR40093406","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 355","id":"NOR40173774","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
 
-§ 355. Die Staatsanwaltschaft oder der Privatankläger kann die Wiederaufnahme des Strafverfahrens wegen einer Handlung, hinsichtlich der der Angeklagte rechtskräftig freigesprochen worden ist, nur aus den in § 352 Abs. 1 genannten Gründen beantragen.
+§ 355. Die Staatsanwaltschaft oder der Privatankläger können die Wiederaufnahme des Strafverfahrens wegen einer Handlung, hinsichtlich der der Angeklagte rechtskräftig freigesprochen worden ist, nur aus den in § 352 Abs. 1 genannten Gründen beantragen.
 
 ## § 356
 <!-- {"label":"§ 356","id":"NOR40093408","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
@@ -3903,12 +3910,13 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 (3) Ersatzfreiheitsstrafen sind wie andere Freiheitsstrafen nach den Bestimmungen des StVG anzuordnen und zu vollziehen.
 
 ## § 409a
-<!-- {"label":"§ 409a","id":"NOR40093502","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 409a","id":"NOR40173775","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
 
 § 409a. (1) Wenn die unverzügliche Zahlung einer Geldstrafe oder eines Geldbetrages nach § 20 StGB den Zahlungspflichtigen unbillig hart träfe, hat der Vorsitzende auf Antrag durch Beschluß einen angemessenen Aufschub zu gewähren.
 (2) Der Aufschub darf jedoch
 - 1. bei Zahlung der ganzen Strafe oder des gesamten Geldbetrages nach § 20 StGB auf einmal oder bei Entrichtung einer 180 Tagessätze nicht übersteigenden Strafe in Teilbeträgen nicht länger sein als ein Jahr,
-- 2. bei Entrichtung einer 180 Tagessätze übersteigenden Strafe in Teilbeträgen nicht länger als zwei Jahre und
+- 2. bei Entrichtung einer 180, nicht aber 360 Tagessätze übersteigenden Strafe in Teilbeträgen nicht länger als zwei Jahre und
+- 2a. bei Entrichtung einer 360 Tagessätze übersteigenden Strafe in Teilbeträgen nicht länger als drei Jahre sowie
 - 3. bei Entrichtung einer nicht in Tagessätzen bemessenen Geldstrafe oder eines Geldbetrages nach § 20 StGB in Teilbeträgen nicht länger als fünf Jahre.
 (3) In die gewährte Aufschubsfrist werden Zeiten, in denen der Zahlungspflichtige auf behördliche Anordnung angehalten worden ist, nicht eingerechnet. Leistet der Zahlungspflichtige zur Schadloshaltung oder Genugtuung eines durch die strafbare Handlung Geschädigten Zahlungen, so ist dies bei der Entscheidung über einen Antrag auf Aufschub angemessen zu berücksichtigen. Mit Rücksicht auf Entschädigungszahlungen, die innerhalb der zur Zahlung der Geldstrafe oder des Geldbetrages nach § 20 StGB gewährten Frist geleistet werden, kann der Aufschub angemessen längstens aber um ein weiteres Jahr verlängert werden.
 (4) Die Entrichtung einer Geldstrafe oder eines Geldbetrages nach § 20 StGB in Teilbeträgen darf nur mit der Maßgabe gestattet werden, daß alle noch aushaftenden Teilbeträge sofort fällig werden, wenn der Zahlungspflichtige mit mindestens zwei Ratenzahlungen in Verzug ist.
@@ -4066,10 +4074,11 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 (2) Machen Haftungsbeteiligte ihr Recht erst nach Rechtskraft der Entscheidung über den Verfall, den erweiterter Verfall oder die Einziehung geltend, so steht es ihnen frei, ihre Ansprüche auf den Gegenstand oder dessen Kaufpreis (§ 408) binnen dreißig Jahren nach der Entscheidung gegen den Bund im Zivilrechtsweg geltend zu machen.
 
 ## § 445
-<!-- {"label":"§ 445","id":"NOR40123730","since":"2011-01-01","amended_by":"BGBl. I Nr. 108/2010"} -->
+<!-- {"label":"§ 445","id":"NOR40173776","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
 
 § 445. (1) Liegen hinreichende Gründe für die Annahme vor, daß die Voraussetzungen des Verfalls (§ 20 StGB), des erweiterten Verfalls (§ 20b StGB) oder der Einziehung (§ 26 StGB) gegeben seien, ohne daß darüber in einem Strafverfahren oder in einem auf Unterbringung in einer der in den §§ 21 bis 23 StGB genannten Anstalten gerichteten Verfahren entschieden werden kann, so hat der Ankläger einen selbständigen Antrag auf Erlassung einer solchen vermögensrechtlichen Anordnung zu stellen.
 (2) Über einen Antrag auf Verfall oder auf erweiterten Verfall hat das Gericht, welches für die Verhandlung und Urteilsfällung wegen jener Tat, die die Anordnung begründen soll, zuständig war oder wäre, mangels einer solchen Zuständigkeit aber das Landesgericht, in dessen Sprengel sich der Vermögenswert oder Gegenstand befindet, in einem selbständigen Verfahren nach öffentlicher mündlicher Verhandlung durch Urteil zu entscheiden. Das Landesgericht entscheidet durch Einzelrichter. Hat ein Schöffen- oder Geschworenengericht über die Tat geurteilt, die die Anordnung begründen soll, oder die Entscheidung vorbehalten (§ 443 Abs. 2), so ist dessen Vorsitzender als Einzelrichter zuständig.
+(2a) Die vorstehenden Absätze gelten sinngemäß auch für eine Anordnung der Konfiskation (§ 19 StGB), wenn das Verfahren wegen Straftaten, die mit dem Vorsatz der unrechtmäßigen Bereicherung oder der Erlangung eines Vorteils begangen wurden, wegen Krankheit oder Flucht nach § 197 abgebrochen wurde, jedoch auf Grund ausreichend geklärten Sachverhalts nahe liegt, dass im Fall einer Verurteilung eine Konfiskation (§ 19a StGB) ausgesprochen würde und der Angeklagte gemäß §§ 164 oder 165 zum Anklagevorwurf und zu den Voraussetzungen der Anordnung der Konfiskation vernommen wurde.
 (3) Über einen Antrag auf Einziehung hat das Bezirksgericht des Tatortes, ist dieser aber nicht bekannt oder im Ausland gelegen, das Bezirksgericht, in dessen Sprengel sich der Gegenstand befindet, in einem selbständigen Verfahren nach öffentlicher mündlicher Verhandlung in der Regel (§ 445a) durch Urteil zu entscheiden. Die Bestimmungen über die Hauptverhandlung im Verfahren vor den Bezirksgerichten sowie § 444 sind dem Sinne nach anzuwenden.
 (4) Das Urteil kann in sinngemäßer Anwendung der §§ 463 bis 468 (§ 489) zugunsten und zum Nachteil des Betroffenen mit Berufung angefochten werden; § 444 Abs. 1 letzter Satz gilt entsprechend.
 
@@ -4284,9 +4293,9 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 52/2009)
 
 ## § 489
-<!-- {"label":"§ 489","id":"NOR40164039","since":"2015-01-01","amended_by":"BGBl. I Nr. 71/2014"} -->
+<!-- {"label":"§ 489","id":"NOR40173777","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
 
-§ 489. (1) Gegen die vom Landesgericht als Einzelrichter ausgesprochenen Urteile kann außer dem Einspruch gemäß § 427 Abs. 3 nur das Rechtsmittel der Berufung wegen der in § 281 Abs. 1 Z 1 bis 5 und 6 bis 11 und § 468 Abs. 1 Z 1 und 2 aufgezählten Nichtigkeitsgründe oder gegen die im § 464 Z 2 und 3 genannten Aussprüche ergriffen werden. Für das Verfahren gelten die §§ 281, 282 Abs. 2, 285 Abs. 2 bis Abs. 5, 465 bis 467, 469 bis 476 und 479 sinngemäß. Für den Nichtigkeitsgrund des § 281 Abs. 1 Z 3 gelten die in § 468 Abs. 1 Z 3 zitierten Bestimmungen.
+§ 489. (1) Gegen die vom Landesgericht als Einzelrichter ausgesprochenen Urteile kann außer dem Einspruch gemäß § 427 Abs. 3 nur das Rechtsmittel der Berufung wegen der in § 281 Abs. 1a bis 5 und 6 bis 11 und § 468 Abs. 1 Z 1 und 2 aufgezählten Nichtigkeitsgründe oder gegen die im § 464 Z 2 und 3 genannten Aussprüche ergriffen werden. Für das Verfahren gelten die §§ 281, 282 Abs. 2, 285 Abs. 2 bis Abs. 5, 465 bis 467, 469 bis 476 und 479 sinngemäß. Für den Nichtigkeitsgrund des § 281 Abs. 1 Z 3 gelten die in § 468 Abs. 1 Z 3 zitierten Bestimmungen.
 (2) Die Gerichtstage zur öffentlichen Verhandlung über die Berufung finden am Sitz des Oberlandesgerichts statt. Doch kann der Vorsitzende mit Rücksicht auf den Aufenthalt der Beteiligten des Verfahrens oder nach Anhörung des Anklägers und des Angeklagten auch aus anderen wichtigen Gründen anordnen, dass der Gerichtstag an einem anderen im Sprengel des Oberlandesgerichts gelegenen Ort abgehalten wird. Einer solchen Anhörung bedarf es nicht, wenn sich der Angeklagte im Sprengel des Landesgerichts in Haft befindet, bei welchem der Gerichtstag abgehalten wird.
 (3) Von der Verhandlung und Entscheidung über eine Berufung sind auch Mitglieder des Oberlandesgerichts ausgeschlossen, die im vorangegangenen Verfahren an der Entscheidung über eine Beschwerde gegen die vom Landesgericht als Einzelrichter beschlossene Zurückweisung oder Einstellung (§ 485) beteiligt waren.
 
@@ -4329,12 +4338,12 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 § 491b. (Aufgehoben; BGBl. Nr. 423/1974, Art. I Z. 148)
 
 ## § 492
-<!-- {"label":"§ 492","id":"NOR40093589","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 492","id":"NOR40173778","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
 
 **24. Hauptstück**
 **Verfahren bei bedingter Strafnachsicht, bedingter Nachsicht von vorbeugenden Maßnahmen, Erteilung von Weisungen und Anordnung der Bewährungshilfe**
 **I. Bedingte Nachsicht einer Strafe, der Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher und einer Rechtsfolge**
-§ 492. (1) Die bedingte Nachsicht einer Strafe, der Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher und einer Rechtsfolge ist in das Urteil aufzunehmen.
+§ 492. (1) Die bedingte Nachsicht einer Strafe, der Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher, der Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher und einer Rechtsfolge ist in das Urteil aufzunehmen.
 (2) Das Gericht hat den Verurteilten über den Sinn der bedingten Nachsicht zu belehren und ihm, sobald die Entscheidung darüber rechtskräftig geworden ist, eine Urkunde zuzustellen, die kurz und in einfachen Worten den wesentlichen Inhalt der Entscheidung, die ihm auferlegten Verpflichtungen und die Gründe angibt, aus denen die Nachsicht widerrufen werden kann.
 
 ## § 493
