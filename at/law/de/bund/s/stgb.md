@@ -312,10 +312,17 @@ language_status: "official"
 - 2. schon wegen einer auf der gleichen schädlichen Neigung beruhenden Tat verurteilt worden ist;
 - 3. einen anderen zur strafbaren Handlung verführt hat;
 - 4. der Urheber oder Anstifter einer von mehreren begangenen strafbaren Handlung oder an einer solchen Tat führend beteiligt gewesen ist;
-- 5. aus rassistischen, fremdenfeindlichen oder anderen besonders verwerflichen Beweggründen gehandelt hat;
+- 5. aus rassistischen, fremdenfeindlichen oder anderen besonders verwerflichen Beweggründen, insbesondere solchen, die sich gegen eine der in § 283 Abs. 1 Z 1 genannten Gruppen von Personen oder ein Mitglied einer solchen Gruppe ausdrücklich wegen der Zugehörigkeit zu dieser Gruppe richten, gehandelt hat;
 - 6. heimtückisch, grausam oder in einer für das Opfer qualvollen Weise gehandelt hat;
-- 7. bei Begehung der Tat die Wehr- oder Hilflosigkeit eines anderen ausgenützt hat.
-(2) Ein Erschwerungsgrund ist es außer in den Fällen des § 39a Abs. 1 auch, wenn ein volljähriger Täter die Tat unter Anwendung von Gewalt oder gefährlicher Drohung gegen eine unmündige Person begangen hat.
+- 7. bei Begehung der Tat die Wehr- oder Hilflosigkeit eines anderen ausgenützt hat;
+- 8. die Tat unter Missbrauch der personenbezogenen Daten einer anderen Person begangen hat, um das Vertrauen eines Dritten zu gewinnen, wodurch dem rechtmäßigen Identitätseigentümer ein Schaden zugefügt wird.
+(2) Ein Erschwerungsgrund ist es außer in den Fällen des § 39a Abs. 1 auch, wenn ein volljähriger Täter vorsätzlich eine strafbare Handlung unter Anwendung von Gewalt oder gefährlicher Drohung gegen eine unmündige Person oder für diese wahrnehmbar gegen eine ihr nahestehende Person begangen hat.
+(3) Ein Erschwerungsgrund ist es ferner auch, wenn der Täter vorsätzlich eine strafbare Handlung nach dem ersten bis dritten oder zehnten Abschnitt des Besonderen Teils,
+- 1. gegen eine Angehörige oder einen Angehörigen (§ 72), einschließlich einer früheren Ehefrau, eingetragenen Partnerin oder Lebensgefährtin oder eines früheren Ehemanns, eingetragenen Partners oder Lebensgefährten, als mit dem Opfer zusammenlebende Person oder eine ihre Autoritätsstellung missbrauchende Person;
+- 2. gegen eine aufgrund besonderer Umstände schutzbedürftige Person unter Ausnützung deren besonderer Schutzbedürftigkeit;
+- 3. unter Einsatz eines außergewöhnlich hohen Ausmaßes an Gewalt oder nachdem der Tat eine solche Gewaltanwendung vorausgegangen ist;
+- 4. unter Einsatz oder Drohung mit einer Waffe
+begangen hat.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40017123","since":"2001-07-01","amended_by":"BGBl. I Nr. 19/2001"} -->
@@ -353,14 +360,14 @@ language_status: "official"
 <!-- {"label":"§ 36","id":"NOR40177250","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
 
 **Verhängung von Freiheitsstrafen über Personen unter einundzwanzig Jahren**
-§ 36. Gegen eine Person, die zur Zeit der Tat das einundzwanzigste Lebensjahr noch nicht vollendet hat, darf auf keine strengere als eine Freiheitsstrafe von zwanzig Jahren erkannt werden. An die Stelle der Androhung einer lebenslangen Freiheitsstrafe und der Androhung einer Freiheitsstrafe von zehn bis zu zwanzig Jahren oder lebenslanger Freiheitsstrafe tritt die Androhung einer Freiheitsstrafe von fünf bis zu zwanzig Jahren. Ein ein Jahr Freiheitsstrafe übersteigendes Mindestmaß der Strafdrohung wird auf dieses Maß, ein Mindestmaß von einem Jahr auf sechs Monate herabgesetzt. Soweit jedoch keine strengere Strafe als eine fünfjährige Freiheitsstrafe angedroht ist, entfällt das Mindestmaß.
+§ 36. Für eine Person, die zur Zeit der Tat das einundzwanzigste Lebensjahr noch nicht vollendet hat, gelten die in § 19 JGG vorgesehenen Strafdrohungen.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40177251","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
 
 **Verhängung von Geldstrafen an Stelle von Freiheitsstrafen**
-§ 37. (1) Ist für eine Tat keine strengere Strafe als Freiheitsstrafe bis zu fünf Jahren, sei es auch in Verbindung mit einer Geldstrafe, angedroht, so ist statt auf eine Freiheitsstrafe von nicht mehr als sechs Monaten gleichwohl auf eine Geldstrafe von nicht mehr als 360 Tagessätzen zu erkennen, wenn es nicht der Verurteilung zu einer Freiheitsstrafe bedarf, um den Täter von weiteren strafbaren Handlungen abzuhalten oder der Begehung strafbarer Handlungen durch andere entgegenzuwirken.
-(2) Ist für eine Tat eine strengere Freiheitsstrafe als nach Abs. 1, aber keine strengere als eine zehnjährige Freiheitsstrafe, sei es auch in Verbindung mit einer Geldstrafe, angedroht, so ist die Verhängung einer Geldstrafe von nicht mehr als 360 Tagessätzen an Stelle einer Freiheitsstrafe von nicht mehr als sechs Monaten nur zulässig, wenn es nicht der Verurteilung zu einer Freiheitsstrafe bedarf, um den Täter von weiteren strafbaren Handlungen abzuhalten, und die Verhängung einer Geldstrafe aus besonderen Gründen, so etwa, weil die Umstände des Falles einem Rechtfertigungs- oder Entschuldigungsumstand nahekommen, genügt, um der Begehung strafbarer Handlungen durch andere entgegenzuwirken.
+§ 37. (1) Ist für eine Tat keine strengere Strafe als Freiheitsstrafe bis zu fünf Jahren angedroht, so ist statt auf eine Freiheitsstrafe von nicht mehr als einem Jahr gleichwohl auf eine Geldstrafe von nicht mehr als 720 Tagessätzen zu erkennen, wenn es nicht der Verurteilung zu einer Freiheitsstrafe bedarf, um den Täter von weiteren strafbaren Handlungen abzuhalten.
+(2) Ist für eine Tat eine strengere Freiheitsstrafe als nach Abs. 1, aber keine strengere als eine zehnjährige Freiheitsstrafe, angedroht, so ist die Verhängung einer Geldstrafe von nicht mehr als 720 Tagessätzen an Stelle einer Freiheitsstrafe von nicht mehr als einem Jahr nur zulässig, wenn es nicht der Verurteilung zu einer Freiheitsstrafe bedarf, um den Täter von weiteren strafbaren Handlungen abzuhalten, und die Verhängung einer Geldstrafe genügt, um der Begehung strafbarer Handlungen durch andere entgegenzuwirken.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12029580","since":"1975-01-01"} -->
@@ -462,7 +469,7 @@ so kann ein gesetzliches Mindestmaß der Strafe nach Maßgabe des § 41 untersch
 **Bedingte Entlassung aus einer Freiheitsstrafe**
 § 46. (1) Hat ein Verurteilter die Hälfte der im Urteil verhängten oder im Gnadenweg festgesetzten zeitlichen Freiheitsstrafe oder des nicht bedingt nachgesehenen Teils einer solchen Strafe, mindestens aber drei Monate verbüßt, so ist ihm der Rest der Strafe unter Bestimmung einer Probezeit bedingt nachzusehen, sobald unter Berücksichtigung der Wirkung von Maßnahmen gemäß §§ 50 bis 52 anzunehmen ist, dass der Verurteilte durch die bedingte Entlassung nicht weniger als durch die weitere Verbüßung der Strafe von der Begehung strafbarer Handlungen abgehalten wird.
 (2) Hat ein Verurteilter die Hälfte, aber noch nicht zwei Drittel einer Freiheitsstrafe verbüßt, so ist er trotz Vorliegens der Voraussetzungen nach Abs. 1 solange nicht bedingt zu entlassen, als es im Hinblick auf die Schwere der Tat ausnahmsweise des weiteren Vollzuges der Strafe bedarf, um der Begehung strafbarer Handlungen durch andere entgegenzuwirken.
-(3) Ist die Freiheitsstrafe wegen einer vor Vollendung des einundzwanzigsten Lebensjahres begangenen Tat verhängt worden, so beträgt die mindestens zu verbüßende Strafzeit (Abs. 1) einen Monat.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 154/2015)
 (4) Bei Entscheidungen nach Abs. 1 ist auf den Umstand Bedacht zu nehmen, inwieweit durch den bisherigen Vollzug der Strafe, insbesondere auch durch eine während des Vollzugs begonnene freiwillige Behandlung im Sinne von § 51 Abs. 3, die der Verurteilte in Freiheit fortzusetzen bereit ist, eine Änderung der Verhältnisse, unter denen die Tat begangen wurde, eingetreten ist, oder durch Maßnahmen gemäß §§ 50 bis 52 erreicht werden kann.
 (5) Verbüßt ein Verurteilter mehrere Freiheitsstrafen, Strafteile oder Strafreste, so ist ihre Gesamtdauer maßgebend, sofern sie unmittelbar nacheinander verbüßt oder lediglich durch Zeiten unterbrochen werden, in denen er sonst auf behördliche Anordnung angehalten wird. Nach spätestens fünfzehn Jahren ist jedoch in jedem Fall über die bedingte Entlassung zu entscheiden. Wurde auf eine Zusatzstrafe erkannt (§§ 31, 40), so sind auch bei unterbrochenem Vollzug alle Strafen maßgebend, auf die beim Ausspruch der Zusatzstrafe Bedacht zu nehmen war; wurde der Verurteilte aus einer dieser Strafen bedingt entlassen, so ist bei Berechnung des Stichtages (§ 46 Abs. 1 und 2) sowie der noch zu verbüßenden Strafzeit die tatsächlich in Haft zugebrachte Zeit in Abzug zu bringen. Eine frühere Strafe, zu der eine Zusatzstrafe verhängt wurde, hat jedoch außer Betracht zu bleiben, soweit der Verurteilte daraus vor Verbüßung der Hälfte der Strafzeit entlassen wurde.
 (6) Ein zu einer lebenslangen Freiheitsstrafe Verurteilter darf nur bedingt entlassen werden, wenn er mindestens fünfzehn Jahre verbüßt hat und anzunehmen ist, dass er keine weiteren strafbaren Handlungen begehen werde.
@@ -792,14 +799,15 @@ in allen übrigen Fällen.
   - d) als Organ oder Bediensteter eines Unternehmens tätig ist, an dem eine oder mehrere inländische oder ausländische Gebietskörperschaften unmittelbar oder mittelbar mit mindestens 50 vH des Stamm-, Grund- oder Eigenkapitals beteiligt sind, das eine solche Gebietskörperschaft allein oder gemeinsam mit anderen solchen Gebietskörperschaften betreibt oder durch finanzielle oder sonstige wirtschaftliche oder organisatorische Maßnahmen tatsächlich beherrscht, jedenfalls aber jedes Unternehmens, dessen Gebarung der Überprüfung durch den Rechnungshof, dem Rechnungshof gleichartige Einrichtungen der Länder oder einer vergleichbaren internationalen oder ausländischen Kontrolleinrichtung unterliegt.
 - 4b. Gemeinschaftsbeamter: jeder, der Beamter oder Vertragsbediensteter im Sinne des Statuts der Beamten der Europäischen Gemeinschaften oder der Beschäftigungsbedingungen für die sonstigen Bediensteten der Europäischen Gemeinschaften ist oder der den Europäischen Gemeinschaften von den Mitgliedstaaten oder von öffentlichen oder privaten Einrichtungen zur Verfügung gestellt wird und dort mit Aufgaben betraut ist, die den Aufgaben der Beamten oder sonstigen Bediensteten der Europäischen Gemeinschaften entsprechen; Gemeinschaftsbeamte sind auch die Mitglieder von Einrichtungen, die nach den Verträgen zur Gründung der Europäischen Gemeinschaften errichtet wurden, und die Bediensteten dieser Einrichtungen, die Mitglieder der Kommission, des Europäischen Parlaments, des Gerichtshofs und des Rechnungshofs der Europäischen Gemeinschaften sowie die Organwalter und Bediensteten des Europäischen Polizeiamtes (Europol);
 - 4c. Schiedsrichter: jeder Entscheidungsträger eines Schiedsgerichtes im Sinne der §§ 577 ff ZPO mit Sitz im Inland oder noch nicht bestimmtem Sitz (österreichischer Schiedsrichter) oder mit Sitz im Ausland;
-- 5. gefährliche Drohung: eine Drohung mit einer Verletzung an Körper, Freiheit, Ehre oder Vermögen, die geeignet ist, dem Bedrohten mit Rücksicht auf die Verhältnisse und seine persönliche Beschaffenheit oder die Wichtigkeit des angedrohten Übels begründete Besorgnisse einzuflößen, ohne Unterschied, ob das angedrohte Übel gegen den Bedrohten selbst, gegen dessen Angehörige oder gegen andere unter seinen Schutz gestellte oder ihm persönlich nahestehende Personen gerichtet ist;
+- 5. gefährliche Drohung: eine Drohung mit einer Verletzung an Körper, Freiheit, Ehre, Vermögen oder des höchstpersönlichen Lebensbereiches durch Zugänglichmachen, Bekanntgeben oder Veröffentlichen von Tatsachen oder Bildaufnahmen, die geeignet ist, dem Bedrohten mit Rücksicht auf die Verhältnisse und seine persönliche Beschaffenheit oder die Wichtigkeit des angedrohten Übels begründete Besorgnisse einzuflößen, ohne Unterschied, ob das angedrohte Übel gegen den Bedrohten selbst, gegen dessen Angehörige oder gegen andere unter seinen Schutz gestellte oder ihm persönlich nahestehende Personen gerichtet ist;
 - 6. Entgelt: jede einer Bewertung in Geld zugängliche Gegenleistung, auch wenn sie einer anderen Person zugute kommen soll als der, der sie angeboten oder gegeben wird;
 - 7. Urkunde: eine Schrift, die errichtet worden ist, um ein Recht oder ein Rechtsverhältnis zu begründen, abzuändern oder aufzuheben oder eine Tatsache von rechtlicher Bedeutung zu beweisen;
 - 8. Computersystem: sowohl einzelne als auch verbundene Vorrichtungen, die der automationsunterstützten Datenverarbeitung dienen;
 - 9. Prostitution: die Vornahme geschlechtlicher Handlungen oder die Duldung geschlechtlicher Handlungen am eigenen Körper gegen Entgelt durch
   - a) eine minderjährige Person oder
   - b) eine volljährige Person in der Absicht, sich oder einem Dritten durch die wiederkehrende Vornahme oder Duldung eine fortlaufende Einnahme zu verschaffen;
-- 10. unbares Zahlungsmittel: jedes personengebundene oder übertragbare körperliche Zahlungsmittel, das den Aussteller erkennen lässt, durch Codierung, Ausgestaltung oder Unterschrift gegen Fälschung oder missbräuchliche Verwendung geschützt ist und im Rechtsverkehr bargeldvertretende Funktion hat oder der Ausgabe von Bargeld dient.
+- 10. unbares Zahlungsmittel: jedes personengebundene oder übertragbare körperliche Zahlungsmittel, das den Aussteller erkennen lässt, durch Codierung, Ausgestaltung oder Unterschrift gegen Fälschung oder missbräuchliche Verwendung geschützt ist und im Rechtsverkehr bargeldvertretende Funktion hat oder der Ausgabe von Bargeld dient;
+- 11. kritische Infrastruktur: Einrichtungen, Anlagen, Systeme oder Teile davon, die eine wesentliche Bedeutung für die Aufrechterhaltung der öffentlichen Sicherheit, die Landesverteidigung oder den Schutz der Zivilbevölkerung gegen Kriegsgefahren, die Funktionsfähigkeit öffentlicher Informations- und Kommunikationstechnologie, die Verhütung oder Bekämpfung von Katastrophen, den öffentlichen Gesundheitsdienst, die öffentliche Versorgung mit Wasser, Energie sowie lebenswichtigen Gütern, das öffentliche Abfallentsorgungs- und Kanalwesen oder den öffentlichen Verkehr haben.
 (2) Im Sinne dieses Bundesgesetzes sind Daten sowohl personenbezogene und nicht personenbezogene Daten als auch Programme.
 (3) Unter leitenden Angestellten sind Angestellte eines Unternehmens, auf dessen Geschäftsführung ihnen ein maßgeblicher Einfluss zusteht, zu verstehen. Ihnen stehen Geschäftsführer, Mitglieder des Vorstands oder Aufsichtsrats und Prokuristen ohne Angestelltenverhältnis gleich.
 
@@ -863,30 +871,32 @@ in allen übrigen Fällen.
 <!-- {"label":"§ 83","id":"NOR40177254","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
 
 **Körperverletzung**
-§ 83. (1) Wer einen anderen am Körper verletzt oder an der Gesundheit schädigt, ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+§ 83. (1) Wer einen anderen am Körper verletzt oder an der Gesundheit schädigt, ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 720 Tagessätzen zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer einen anderen am Körper mißhandelt und dadurch fahrlässig verletzt oder an der Gesundheit schädigt.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR40177255","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
 
 **Schwere Körperverletzung**
-§ 84. (1) Hat die Tat eine länger als vierundzwanzig Tage dauernde Gesundheitsschädigung oder Berufsunfähigkeit zur Folge oder ist die Verletzung oder Gesundheitsschädigung an sich schwer, so ist der Täter mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(2) Ebenso ist der Täter zu bestrafen, wenn die Tat begangen worden ist
-- 1. mit einem solchen Mittel und auf solche Weise, womit in der Regel Lebensgefahr verbunden ist,
-- 2. von mindestens drei Personen in verabredeter Verbindung,
-- 3. unter Zufügung besonderer Qualen oder
-- 4. an einem Beamten, Zeugen oder Sachverständigen während oder wegen der Vollziehung seiner Aufgaben oder der Erfüllung seiner Pflichten.
-(3) Ebenso ist der Täter zu bestrafen, wenn er mindestens drei selbständige Taten ohne begreiflichen Anlaß und unter Anwendung erheblicher Gewalt begangen hat.
+§ 84. (1) Wer einen anderen am Körper misshandelt und dadurch fahrlässig eine länger als vierundzwanzig Tage dauernde Gesundheitsschädigung oder Berufsunfähigkeit oder eine an sich schwere Verletzung oder Gesundheitsschädigung zufügt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(2) Ebenso ist zu bestrafen, wer eine Körperverletzung (§ 83 Abs. 1 oder Abs. 2) an einem Beamten, Zeugen oder Sachverständigen während oder wegen der Vollziehung seiner Aufgaben oder der Erfüllung seiner Pflichten begeht.
+(3) Ebenso ist der Täter zu bestrafen, wenn er mindestens drei selbstständige Taten (§ 83 Abs. 1 oder Abs. 2) ohne begreiflichen Anlass und unter Anwendung erheblicher Gewalt begangen hat.
+(4) Mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren ist zu bestrafen, wer einen anderen am Körper verletzt oder an der Gesundheit schädigt und dadurch, wenn auch nur fahrlässig, eine schwere Körperverletzung oder Gesundheitsschädigung (Abs. 1) des anderen herbeiführt.
+(5) Ebenso ist zu bestrafen, wer eine Körperverletzung (§ 83 Abs. 1 oder Abs. 2) begeht
+- 1. auf eine Weise, mit der Lebensgefahr verbunden ist,
+- 2. mit mindestens zwei Personen in verabredeter Verbindung oder
+- 3. unter Zufügung besonderer Qualen.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR40177256","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
 
 **Körperverletzung mit schweren Dauerfolgen**
-§ 85. Hat die Tat für immer oder für lange Zeit
+§ 85. (1) Wer einen anderen am Körper misshandelt und dadurch fahrlässig für immer oder für lange Zeit
 - 1. den Verlust oder eine schwere Schädigung der Sprache, des Sehvermögens, des Gehörs oder der Fortpflanzungsfähigkeit,
 - 2. eine erhebliche Verstümmelung oder eine auffallende Verunstaltung oder
-- 3. ein schweres Leiden, Siechtum oder Berufsunfähigkeit des Geschädigten zur Folge,
-so ist der Täter mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+- 3. ein schweres Leiden, Siechtum oder Berufsunfähigkeit des Geschädigten,
+herbeiführt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+(2) Mit Freiheitsstrafe von einem bis zu zehn Jahren ist zu bestrafen, wer einen anderen am Körper verletzt oder an der Gesundheit schädigt und dadurch fahrlässig eine schwere Dauerfolge (Abs. 1) beim Verletzten herbeiführt.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR40173617","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
@@ -907,13 +917,13 @@ so ist der Täter mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu b
 
 **Fahrlässige Körperverletzung**
 § 88. (1) Wer fahrlässig einen anderen am Körper verletzt oder an der Gesundheit schädigt, ist mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen zu bestrafen.
-(2) Trifft den Täter kein schweres Verschulden und ist entweder
+(2) Handelt der Täter nicht grob fahrlässig (§ 6 Abs. 3) und ist
 - 1. die verletzte Person mit dem Täter in auf- oder absteigender Linie verwandt oder verschwägert oder sein Ehegatte, sein eingetragener Partner, sein Bruder oder seine Schwester oder nach § 72 Abs. 2 wie ein Angehöriger des Täters zu behandeln,
-(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 111/2010)
-- 3. aus der Tat keine Gesundheitsschädigung oder Berufsunfähigkeit einer anderen Person von mehr als vierzehntägiger Dauer erfolgt,
+- 2. aus der Tat keine Gesundheitsschädigung oder Berufsunfähigkeit einer anderen Person von mehr als vierzehntägiger Dauer erfolgt oder
+- 3. der Täter ein Angehöriger eines gesetzlich geregelten Gesundheitsberufes und die Körperverletzung in Ausübung seines Berufes zugefügt worden,
 so ist der Täter nach Abs. 1 nicht zu bestrafen.
-(3) In den im § 81 Abs. 1 Z 1 bis 3 bezeichneten Fällen ist der Täter mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(4) Hat die Tat eine schwere Körperverletzung (§ 84 Abs. 1) zur Folge, so ist der Täter mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen, in den im § 81 Abs. 1 Z 1 bis 3 bezeichneten Fällen aber mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(3) Wer grob fahrlässig (§ 6 Abs. 3) oder in dem in § 81 Abs. 2 bezeichneten Fall einen anderen am Körper verletzt oder an der Gesundheit schädigt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(4) Hat die Tat nach Abs. 1 eine schwere Körperverletzung (§ 84 Abs. 1) zur Folge, so ist der Täter mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Hat die Tat nach Abs. 3 eine schwere Körperverletzung (§ 84 Abs. 1) zur Folge, ist der Täter mit Freiheitsstrafe bis zu zwei Jahren, hat sie jedoch eine schwere Körperverletzung (§ 84 Abs. 1) einer größeren Zahl von Menschen zur Folge, mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 
 ## § 89
 <!-- {"label":"§ 89","id":"NOR40173620","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
@@ -1113,6 +1123,16 @@ ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 (4) Wer eine Tat nach Abs. 3 auf qualvolle Weise begeht oder im Rahmen einer fortgesetzten Gewaltausübung nach Abs. 3 wiederholt Straftaten gegen die sexuelle Selbstbestimmung und Integrität begeht, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen. Hat eine Tat nach Abs. 3 eine Körperverletzung mit schweren Dauerfolgen (§ 85) zur Folge oder wird die Gewalt nach Abs. 3 länger als ein Jahr ausgeübt, so ist der Täter mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren, hat sie aber den Tod der verletzten Person zur Folge, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren zu bestrafen.
 (5) Der Täter ist nicht nach den vorstehenden Bestimmungen zu bestrafen, wenn die Tat nach einer anderen Bestimmung mit strengerer Strafe bedroht ist.
 
+## § 107c
+<!-- {"label":"§ 107c","id":"NOR40177258","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
+
+**Fortgesetzte Belästigung im Wege einer Telekommunikation oder eines Computersystems**
+§ 107c. (1) Wer im Wege einer Telekommunikation oder unter Verwendung eines Computersystems in einer Weise, die geeignet ist, eine Person in ihrer Lebensführung unzumutbar zu beeinträchtigen, eine längere Zeit hindurch fortgesetzt
+- 1. eine Person für eine größere Zahl von Menschen wahrnehmbar an der Ehre verletzt oder
+- 2. Tatsachen oder Bildaufnahmen des höchstpersönlichen Lebensbereiches einer Person ohne deren Zustimmung für eine größere Zahl von Menschen wahrnehmbar macht,
+ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 720 Tagessätzen zu bestrafen.
+(2) Hat die Tat den Selbstmord oder einen Selbstmordversuch der im Sinn des Abs. 1 verletzten Person zu Folge, so ist der Täter mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+
 ## § 108
 <!-- {"label":"§ 108","id":"NOR40173631","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
 
@@ -1289,22 +1309,27 @@ ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tage
 <!-- {"label":"§ 126","id":"NOR40177259","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
 
 **Schwere Sachbeschädigung**
-§ 126. (1) Mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen ist zu bestrafen, wer eine Sachbeschädigung begeht
+§ 126. (1) Mit Freiheitsstrafe bis zu zwei Jahren ist zu bestrafen, wer eine Sachbeschädigung begeht
 - 1. an einer Sache, die dem Gottesdienst oder der Verehrung durch eine im Inland bestehende Kirche oder Religionsgesellschaft gewidmet ist,
 - 2. an einem Grab, einer anderen Beisetzungsstätte, einem Grabmal oder an einer Totengedenkstätte, die sich in einem Friedhof oder einem der Religionsübung dienenden Raum befindet,
 - 3. an einem öffentlichen Denkmal oder an einem Gegenstand, der unter Denkmalschutz steht,
 - 4. an einer Sache von allgemein anerkanntem wissenschaftlichem, volkskundlichem, künstlerischem oder geschichtlichem Wert, die sich in einer allgemein zugänglichen Sammlung oder sonst an einem solchen Ort oder in einem öffentlichen Gebäude befindet,
-- 5. an einer Einrichtung, Anlage oder anderen Sache, die der öffentlichen Sicherheit, der Verhütung oder Bekämpfung von Katastrophen, dem öffentlichen Gesundheitsdienst, der öffentlichen Versorgung mit Wasser, Licht, Wärme oder Kraft oder dem öffentlichen Verkehr dient, oder an einer für diesen Verkehr oder sonst für öffentliche Zwecke bestimmten Fernmeldeanlage,
-- 6. an einem Wehrmittel oder an einer Einrichtung oder Anlage, die ausschließlich oder vorwiegend der Landesverteidigung oder dem Schutz der Zivilbevölkerung gegen Kriegsgefahren dient, und dadurch die Landesverteidigung oder die Einsatzbereitschaft des Bundesheeres gefährdet, einen den Zweck eines Einsatzes gefährdenden Mangel an Menschen oder Material herbeiführt oder den Schutz der Zivilbevölkerung gefährdet, oder
-- 7. durch die der Täter an der Sache einen 3 000 Euro übersteigenden Schaden herbeiführt.
-(2) Wer durch die Tat an der Sache einen 50 000 Euro übersteigenden Schaden herbeiführt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+- 5. an einem wesentlichen Bestandteil der kritischen Infrastruktur (§ 74 Abs. 1 Z 11) oder
+(Anm.: Z 6 aufgehoben durch BGBl. I Nr. 154/2015)
+- 7. durch die der Täter an der Sache einen 5 000 Euro übersteigenden Schaden herbeiführt.
+(2) Wer durch die Tat an der Sache einen 300 000 Euro übersteigenden Schaden herbeiführt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 
 ## § 126a
 <!-- {"label":"§ 126a","id":"NOR40177260","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
 
 **Datenbeschädigung**
 § 126a. (1) Wer einen anderen dadurch schädigt, daß er automationsunterstützt verarbeitete, übermittelte oder überlassene Daten, über die er nicht oder nicht allein verfügen darf, verändert, löscht oder sonst unbrauchbar macht oder unterdrückt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(2) Wer durch die Tat an den Daten einen 3 000 Euro übersteigenden Schaden herbeiführt, ist mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen, wer einen 50 000 Euro übersteigenden Schaden herbeiführt oder die Tat als Mitglied einer kriminellen Vereinigung begeht, mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+(2) Wer durch die Tat an den Daten einen 5 000 Euro übersteigenden Schaden herbeiführt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(3) Wer durch die Tat viele Computersysteme unter Verwendung eines Computerprogramms, eines Computerpasswortes, Zugangscodes oder vergleichbarer Daten, die den Zugriff auf ein Computersystem oder einen Teil davon ermöglichen, sofern diese Mittel nach ihrer besonderen Beschaffenheit ersichtlich dafür geschaffen oder adaptiert wurden, beeinträchtigt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(4) Mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren ist zu bestrafen, wer
+- 1. durch die Tat einen 300 000 Euro übersteigenden Schaden herbeiführt,
+- 2. durch die Tat wesentliche Bestandteile der kritischen Infrastruktur (§ 74 Abs. 1 Z 11) beeinträchtigt oder
+- 3. die Tat als Mitglied einer kriminellen Vereinigung begeht.
 
 ## § 126b
 <!-- {"label":"§ 126b","id":"NOR40173643","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
@@ -1341,19 +1366,23 @@ mit dem Vorsatz herstellt, einführt, vertreibt, veräußert, sonst zugänglich 
 § 128. (1) Mit Freiheitsstrafe bis zu drei Jahren ist zu bestrafen, wer einen Diebstahl begeht
 - 1. während einer Feuersbrunst, einer Überschwemmung oder einer allgemeinen oder doch dem Bestohlenen zugestoßenen Bedrängnis oder unter Ausnützung eines Zustands des Bestohlenen, der ihn hilflos macht,
 - 2. in einem der Religionsübung dienenden Raum oder an einer Sache, die dem Gottesdienst oder der Verehrung durch eine im Inland bestehende Kirche oder Religionsgesellschaft gewidmet ist,
-- 3. an einer Sache von allgemein anerkanntem wissenschaftlichem, volkskundlichem, künstlerischem oder geschichtlichem Wert, die sich in einer allgemein zugänglichen Sammlung oder sonst an einem solchen Ort oder in einem öffentlichen Gebäude befindet, oder
-- 4. an einer Sache, deren Wert 3 000 Euro übersteigt.
-(2) Wer eine Sache stiehlt, deren Wert 50 000 Euro übersteigt, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+- 3. an einer Sache von allgemein anerkanntem wissenschaftlichem, volkskundlichem, künstlerischem oder geschichtlichem Wert, die sich in einer allgemein zugänglichen Sammlung oder sonst an einem solchen Ort oder in einem öffentlichen Gebäude befindet,
+- 4. an einem wesentlichen Bestandteil der kritischen Infrastruktur (§ 74 Abs. 1 Z 11) oder
+- 5. an einer Sache, deren Wert 5 000 Euro übersteigt.
+(2) Wer eine Sache stiehlt, deren Wert 300 000 Euro übersteigt, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 
 ## § 129
 <!-- {"label":"§ 129","id":"NOR40177262","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
 
 **Diebstahl durch Einbruch oder mit Waffen**
-§ 129. Mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren ist zu bestrafen, wer einen Diebstahl begeht,
-- 1. indem er in ein Gebäude, in ein Transportmittel, in eine Wohnstätte oder sonst einen abgeschlossenen Raum, der sich in einem Gebäude oder Transportmittel befindet, oder in einen Lagerplatz einbricht, einsteigt oder mit einem nachgemachten oder widerrechtlich erlangten Schlüssel oder einem anderen nicht zur ordnungsgemäßen Öffnung bestimmten Werkzeug eindringt,
-- 2. indem er ein Behältnis aufbricht oder mit einem der in Z 1 genannten Mittel öffnet,
-- 3. indem er sonst eine Sperrvorrichtung aufbricht oder mit einem der in Z 1 genannten Mittel öffnet oder
-- 4. bei dem er oder mit seinem Wissen ein anderer Beteiligter (§ 12) eine Waffe oder ein anderes Mittel bei sich führt, um den Widerstand einer Person zu überwinden oder zu verhindern.
+§ 129. (1) Mit Freiheitsstrafe bis zu drei Jahren ist zu bestrafen, wer einen Diebstahl begeht, indem er zur Ausführung der Tat
+- 1. in ein Gebäude, in ein Transportmittel, einen Lagerplatz oder sonst in einen anderen umschlossenen Raum einbricht, einsteigt, mit einem nachgemachten oder widerrechtlich erlangten Schlüssel, einem anderen nicht zur ordnungsmäßigen Öffnung bestimmten Werkzeug oder einem widerrechtlich erlangten Zugangscode eindringt,
+- 2. ein Behältnis aufbricht oder mit einem der in Z 1 genannten Mittel öffnet,
+- 3. eine Sperrvorrichtung aufbricht oder mit einem der in Z 1 genannten Mittel öffnet oder
+- 4. eine Zugangssperre elektronisch außer Kraft setzt.
+(2) Mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren ist zu bestrafen, wer einen Diebstahl begeht,
+- 1. indem er in eine Wohnstätte auf die in Abs. 1 Z 1 oder 4 genannte Art gelangt oder
+- 2. bei dem er oder mit seinem Wissen ein anderer Beteiligter (§ 12) eine Waffe oder ein anderes Mittel bei sich führt, um den Widerstand einer Person zu überwinden oder zu verhindern.
 
 ## § 130
 <!-- {"label":"§ 130","id":"NOR40173646","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
@@ -1456,7 +1485,8 @@ begeht.
 <!-- {"label":"§ 143","id":"NOR40177263","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
 
 **Schwerer Raub**
-§ 143. Wer einen Raub als Mitglied einer kriminellen Vereinigung unter Mitwirkung (§ 12) eines anderen Mitglieds dieser Vereinigung begeht oder wer einen Raub unter Verwendung einer Waffe verübt, ist mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren zu bestrafen. Ebenso ist der Täter zu bestrafen, wenn durch die ausgeübte Gewalt jemand schwer verletzt wird (§ 84 Abs. 1). Hat die Gewaltanwendung jedoch eine Körperverletzung mit schweren Dauerfolgen (§ 85) zur Folge, ist der Täter mit Freiheitsstrafe von zehn bis zu zwanzig Jahren, hat sie aber den Tod eines Menschen zur Folge, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe zu bestrafen.
+§ 143. (1) Wer einen Raub als Mitglied einer kriminellen Vereinigung unter Mitwirkung (§ 12) eines anderen Mitglieds dieser Vereinigung begeht oder wer einen Raub unter Verwendung einer Waffe verübt, ist mit Freiheitsstrafe von einem bis zu fünfzehn Jahren zu bestrafen.
+(2) Wird durch die ausgeübte Gewalt jemand schwer verletzt (§ 84 Abs. 1), so ist der Täter mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren zu bestrafen. Hat die Gewaltanwendung jedoch eine Körperverletzung mit schweren Dauerfolgen (§ 85 Abs. 1) zur Folge, so ist der Täter mit Freiheitsstrafe von zehn bis zu zwanzig Jahren, hat sie aber den Tod eines Menschen zur Folge, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe zu bestrafen.
 
 ## § 144
 <!-- {"label":"§ 144","id":"NOR12029688","since":"1975-01-01"} -->
@@ -1489,13 +1519,13 @@ ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 
 **Schwerer Betrug**
 § 147. (1) Wer einen Betrug begeht, indem er zur Täuschung
-- 1. eine falsche oder verfälschte Urkunde, ein falsches, verfälschtes oder entfremdetes unbares Zahlungsmittel, falsche oder verfälschte Daten, ein anderes solches Beweismittel oder ein unrichtiges Meßgerät benützt,
-- 2. ein zur Bezeichnung der Grenze oder des Wasserstands bestimmtes Zeichen unrichtig setzt, verrückt, beseitigt oder unkenntlich macht oder
+- 1. eine falsche oder verfälschte Urkunde, ein falsches, verfälschtes oder entfremdetes unbares Zahlungsmittel, ausgespähte Daten eines unbaren Zahlungsmittels, falsche oder verfälschte Daten, ein anderes solches Beweismittel oder ein unrichtiges Meßgerät benützt oder
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 112/2015)
 - 3. sich fälschlich für einen Beamten ausgibt,
 ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (1a) Ebenso ist zu bestrafen, wer einen Betrug mit mehr als geringem Schaden begeht, indem er über die Anwendung eines verbotenen Wirkstoffs oder einer verbotenen Methode nach der Anlage der Anti-Doping-Konvention, BGBl. Nr. 451/1991, zu Zwecken des Dopings im Sport täuscht.
-(2) Ebenso ist zu bestrafen, wer einen Betrug mit einem 3 000 Euro übersteigenden Schaden begeht.
-(3) Wer durch die Tat einen 50 000 Euro übersteigenden Schaden herbeiführt, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+(2) Ebenso ist zu bestrafen, wer einen Betrug mit einem 5 000 Euro übersteigenden Schaden begeht.
+(3) Wer durch die Tat einen 300 000 Euro übersteigenden Schaden herbeiführt, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 
 ## § 148
 <!-- {"label":"§ 148","id":"NOR40173655","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
@@ -1548,8 +1578,9 @@ ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 <!-- {"label":"§ 153","id":"NOR40177265","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
 
 **Untreue**
-§ 153. (1) Wer die ihm durch Gesetz, behördlichen Auftrag oder Rechtsgeschäft eingeräumte Befugnis, über fremdes Vermögen zu verfügen oder einen anderen zu verpflichten, wissentlich mißbraucht und dadurch dem anderen einen Vermögensnachteil zufügt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(2) Wer durch die Tat einen 3 000 Euro übersteigenden Schaden herbeiführt, ist mit Freiheitsstrafe bis zu drei Jahren, wer einen 50 000 Euro übersteigenden Schaden herbeiführt, mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+§ 153. (1) Wer seine Befugnis, über fremdes Vermögen zu verfügen oder einen anderen zu verpflichten, wissentlich missbraucht und dadurch den anderen am Vermögen schädigt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Seine Befugnis missbraucht, wer in unvertretbarer Weise gegen solche Regeln verstößt, die dem Vermögensschutz des wirtschaftlich Berechtigten dienen.
+(3) Wer durch die Tat einen 5 000 Euro übersteigenden Schaden herbeiführt, ist mit Freiheitsstrafe bis zu drei Jahren, wer einen 300 000 Euro übersteigenden Schaden herbeiführt, mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 
 ## § 153a
 <!-- {"label":"§ 153a","id":"NOR40173659","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
@@ -1775,7 +1806,7 @@ in unvertretbarer Weise wesentliche Informationen (§ 163a Abs. 1) falsch oder u
 <!-- {"label":"§ 166","id":"NOR40177266","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
 
 **Begehung im Familienkreis**
-§ 166. (1) Wer eine Sachbeschädigung, eine Datenbeschädigung, eine Störung der Funktionsfähigkeit eines Computersystems, einen Diebstahl mit Ausnahme der in den §§ 129 Z 4, 131 genannten Fälle, eine Entziehung von Energie, eine Veruntreuung, eine Unterschlagung, eine dauernde Sachentziehung, einen Eingriff in fremdes Jagd- oder Fischereirecht mit Ausnahme der in den §§ 138 Z 2 und 3, 140 genannten Fälle, einen Betrug, einen betrügerischen Datenverarbeitungsmißbrauch, eine Untreue, eine Geschenkannahme durch Machthaber oder eine Hehlerei zum Nachteil seines Ehegatten, seines eingetragenen Partners, eines Verwandten in gerader Linie, seines Bruders oder seiner Schwester oder zum Nachteil eines anderen Angehörigen begeht, sofern er mit diesem in Hausgemeinschaft lebt, ist mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen, wenn die Tat jedoch sonst mit einer Freiheitsstrafe bedroht wäre, die drei Jahre erreicht oder übersteigt, mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Ein Vormund, Kurator oder Sachwalter, der zum Nachteil desjenigen handelt, für den er bestellt worden ist, wird jedoch nicht begünstigt.
+§ 166. (1) Wer eine Sachbeschädigung, eine Datenbeschädigung, eine Störung der Funktionsfähigkeit eines Computersystems, einen Diebstahl mit Ausnahme der in den §§ 129 Abs. 2 Z 2, 131 genannten Fälle, eine Entziehung von Energie, eine Veruntreuung, eine Unterschlagung, eine dauernde Sachentziehung, einen Eingriff in fremdes Jagd- oder Fischereirecht mit Ausnahme der in den §§ 138 Z 2 und 3, 140 genannten Fälle, einen Betrug, einen betrügerischen Datenverarbeitungsmißbrauch, eine Untreue, eine Geschenkannahme durch Machthaber, eine Hehlerei nach § 164 Abs. 1 bis 4, eine Fälschung unbarer Zahlungsmittel, eine Annahme, eine Weitergabe oder einen Besitz falscher oder verfälschter unbarer Zahlungsmittel, eine Vorbereitung der Fälschung unbarer Zahlungsmittel, eine Entfremdung unbarer Zahlungsmittel, eine Annahme, eine Weitergabe oder einen Besitz entfremdeter unbarer Zahlungsmittel oder ein Ausspähen von Daten eines unbaren Zahlungsmittels zum Nachteil seines Ehegatten, seines eingetragenen Partners, eines Verwandten in gerader Linie, seines Bruders oder seiner Schwester oder zum Nachteil eines anderen Angehörigen begeht, sofern er mit diesem in Hausgemeinschaft lebt, ist mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen, wenn die Tat jedoch sonst mit einer Freiheitsstrafe bedroht wäre, die drei Jahre erreicht oder übersteigt, mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Ein Vormund, Kurator oder Sachwalter, der zum Nachteil desjenigen handelt, für den er bestellt worden ist, wird jedoch nicht begünstigt.
 (2) Ebenso ist zu bestrafen, wer sich an der Tat bloß zum Vorteil eines anderen beteiligt (§ 12), der zum Verletzten in einer der genannten Beziehungen steht.
 (3) Der Täter ist nur auf Verlangen des Verletzten zu verfolgen.
 
@@ -1783,7 +1814,7 @@ in unvertretbarer Weise wesentliche Informationen (§ 163a Abs. 1) falsch oder u
 <!-- {"label":"§ 167","id":"NOR40177267","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
 
 **Tätige Reue**
-§ 167. (1) Die Strafbarkeit wegen Sachbeschädigung, Datenbeschädigung, Störung der Funktionsfähigkeit eines Computersystems, Diebstahls, Entziehung von Energie, Veruntreuung, Unterschlagung, dauernder Sachentziehung, Eingriffs in fremdes Jagd- oder Fischereirecht, Entwendung, Betrugs, betrügerischen Datenverarbeitungsmißbrauchs, Erschleichung einer Leistung, Notbetrugs, Untreue, Geschenkannahme durch Machthaber, Förderungsmißbrauchs, betrügerischen Vorenthaltens von Sozialversicherungsbeiträgen und Zuschlägen nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz, Wuchers, betrügerischer Krida, Schädigung fremder Gläubiger, Begünstigung eines Gläubigers, grob fahrlässiger Beeinträchtigung von Gläubigerinteressen, Vollstreckungsvereitelung und Hehlerei wird durch tätige Reue aufgehoben.
+§ 167. (1) Die Strafbarkeit wegen Sachbeschädigung, Datenbeschädigung, Störung der Funktionsfähigkeit eines Computersystems, Diebstahls, Entziehung von Energie, Veruntreuung, Unterschlagung, dauernder Sachentziehung, Eingriffs in fremdes Jagd- oder Fischereirecht, Entwendung, Betrugs, betrügerischen Datenverarbeitungsmißbrauchs, Erschleichung einer Leistung, Notbetrugs, Untreue, Geschenkannahme durch Machthaber, Förderungsmißbrauchs, betrügerischen Anmeldens zur Sozialversicherung oder Bauarbeiter- Urlaubs- und Abfertigungskasse, Wuchers, betrügerischer Krida, Schädigung fremder Gläubiger, Begünstigung eines Gläubigers, grob fahrlässiger Beeinträchtigung von Gläubigerinteressen, Vollstreckungsvereitelung und Hehlerei wird durch tätige Reue aufgehoben.
 (2) Dem Täter kommt tätige Reue zustatten, wenn er, bevor die Behörde (§ 151 Abs. 3) von seinem Verschulden erfahren hat, wenngleich auf Andringen des Verletzten, so doch ohne hiezu gezwungen zu sein,
 - 1. den ganzen aus seiner Tat entstandenen Schaden gutmacht oder
 - 2. sich vertraglich verpflichtet, dem Verletzten binnen einer bestimmten Zeit solche Schadensgutmachung zu leisten. In letzterem Fall lebt die Strafbarkeit wieder auf, wenn der Täter seine Verpflichtung nicht einhält.
@@ -2253,8 +2284,8 @@ ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 - 1. herstellt oder
 - 2. einem anderen anbietet, verschafft, überlässt, vorführt oder sonst zugänglich macht,
 ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(2) Mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren ist zu bestrafen, wer eine pornographische Darstellung einer minderjährigen Person (Abs. 4) zum Zweck der Verbreitung herstellt, einführt, befördert oder ausführt oder eine Tat nach Abs. 1 gewerbsmäßig begeht. Mit Freiheitsstrafe von einem bis zu zehn Jahren ist zu bestrafen, wer die Tat als Mitglied einer kriminellen Vereinigung oder so begeht, dass sie einen besonders schweren Nachteil der minderjährigen Person zur Folge hat; ebenso ist zu bestrafen, wer eine pornographische Darstellung einer minderjährigen Person (Abs. 4) unter Anwendung schwerer Gewalt herstellt oder bei der Herstellung das Leben der dargestellten minderjährigen Person vorsätzlich oder grob fahrlässig gefährdet.
-(3) Wer sich eine pornographische Darstellung einer mündigen minderjährigen Person (Abs. 4 Z 3 und 4) verschafft oder eine solche besitzt, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen. Mit Freiheitsstrafe bis zu zwei Jahren ist zu bestrafen, wer sich eine pornographische Darstellung einer unmündigen Person (Abs. 4) verschafft oder eine solche besitzt.
+(2) Mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren ist zu bestrafen, wer eine pornographische Darstellung einer minderjährigen Person (Abs. 4) zum Zweck der Verbreitung herstellt, einführt, befördert oder ausführt oder eine Tat nach Abs. 1 gewerbsmäßig begeht. Mit Freiheitsstrafe von einem bis zu zehn Jahren ist zu bestrafen, wer die Tat als Mitglied einer kriminellen Vereinigung oder so begeht, dass sie einen besonders schweren Nachteil der minderjährigen Person zur Folge hat; ebenso ist zu bestrafen, wer eine pornographische Darstellung einer minderjährigen Person (Abs. 4) unter Anwendung schwerer Gewalt herstellt oder bei der Herstellung das Leben der dargestellten minderjährigen Person vorsätzlich oder grob fahrlässig (§ 6 Abs. 3) gefährdet.
+(3) Wer sich eine pornographische Darstellung einer mündigen minderjährigen Person (Abs. 4 Z 3 und 4) verschafft oder eine solche besitzt, ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 720 Tagessätzen zu bestrafen. Mit Freiheitsstrafe bis zu zwei Jahren ist zu bestrafen, wer sich eine pornographische Darstellung einer unmündigen Person (Abs. 4) verschafft oder eine solche besitzt.
 (3a) Nach Abs. 3 wird auch bestraft, wer im Internet wissentlich auf eine pornographische Darstellung Minderjähriger zugreift.
 (4) Pornographische Darstellungen Minderjähriger sind
 - 1. wirklichkeitsnahe Abbildungen einer geschlechtlichen Handlung an einer unmündigen Person oder einer unmündigen Person an sich selbst, an einer anderen Person oder mit einem Tier,
@@ -2264,8 +2295,9 @@ ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
   - b) der Genitalien oder der Schamgegend Minderjähriger,
 soweit es sich um reißerisch verzerrte, auf sich selbst reduzierte und von anderen Lebensäußerungen losgelöste Abbildungen handelt, die der sexuellen Erregung des Betrachters dienen;
 - 4. bildliche Darstellungen, deren Betrachtung zufolge Veränderung einer Abbildung oder ohne Verwendung einer solchen nach den Umständen den Eindruck vermittelt, es handle sich um eine Abbildung nach den Z 1 bis 3.
-(5) Nach Abs. 1 Z 1 und Abs. 3 ist nicht zu bestrafen, wer
-- 1. eine pornographische Darstellung einer mündigen minderjährigen Person mit deren Einwilligung und zu deren eigenem Gebrauch herstellt oder besitzt oder
+(5) Nach Abs. 1 und Abs. 3 ist nicht zu bestrafen, wer
+- 1. eine pornographische Darstellung einer mündigen minderjährigen Person mit deren Einwilligung und zu deren oder seinem eigenen Gebrauch herstellt oder besitzt,
+- 1a. eine pornographische Darstellung einer mündigen minderjährigen Person von sich selbst herstellt, besitzt, oder einem anderen zu dessen eigenen Gebrauch anbietet, verschafft, überlässt, vorführt oder sonst zugänglich macht oder
 - 2. eine pornographische Darstellung einer mündigen minderjährigen Person nach Abs. 4 Z 4 zu seinem eigenen Gebrauch herstellt oder besitzt, sofern mit der Tat keine Gefahr der Verbreitung der Darstellung verbunden ist.
 
 ## § 207b
@@ -2616,6 +2648,17 @@ ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 § 241g. (1) Nach den §§ 241e und 241f ist nicht zu bestrafen, wer freiwillig, bevor das entfremdete unbare Zahlungsmittel im Rechtsverkehr oder zur Fälschung eines unbaren Zahlungsmittels verwendet worden ist, durch Übergabe an die Behörde (§ 151 Abs. 3) oder auf andere Art die Gefahr einer solchen Verwendung beseitigt.
 (2) Besteht die Gefahr einer solchen Verwendung nicht oder ist sie ohne Zutun des Täters beseitigt worden, so ist er nicht zu bestrafen, wenn er sich in Unkenntnis dessen freiwillig und ernstlich bemüht, sie zu beseitigen.
 
+## § 241h
+<!-- {"label":"§ 241h","id":"NOR40177269","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
+
+**Ausspähen von Daten eines unbaren Zahlungsmittels**
+§ 241h. (1) Wer Daten eines unbaren Zahlungsmittels mit dem Vorsatz ausspäht,
+- 1. dass er oder ein Dritter durch deren Verwendung im Rechtsverkehr unrechtmäßig bereichert werde oder
+- 2. sich oder einem anderen eine Fälschung unbarer Zahlungsmittel (§ 241a) zu ermöglichen,
+ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 720 Tagessätzen zu bestrafen.
+(2) Wer die Tat gewerbsmäßig oder als Mitglied einer kriminellen Vereinigung begeht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(3) Der Täter ist nicht zu bestrafen, wenn er freiwillig, bevor die ausgespähten Daten im Sinne des Abs. 1 Z 1 oder 2 verwendet wurden, die Gefahr ihrer Verwendung durch Verständigung der Behörde, des Berechtigten oder auf andere Weise beseitigt. Besteht die Gefahr einer solchen Verwendung nicht oder ist sie ohne Zutun des Täters beseitigt worden, so ist er nicht zu bestrafen, wenn er sich in Unkenntnis dessen freiwillig und ernstlich bemüht, sie zu beseitigen.
+
 ## § 242
 <!-- {"label":"§ 242","id":"NOR12029791","since":"1975-01-01"} -->
 
@@ -2857,10 +2900,10 @@ ein falsches Beweismittel herstellt oder ein echtes verfälscht, vernichtet, bes
 
 **Zwanzigster Abschnitt**
 **Strafbare Handlungen gegen den öffentlichen Frieden**
-**Landfriedensbruch**
-§ 274. (1) Wer wissentlich an einer Zusammenrottung einer Menschenmenge teilnimmt, die darauf abzielt, daß unter ihrem Einfluß ein Mord (§ 75), ein Totschlag (§ 76), eine Körperverletzung (§§ 83 bis 87) oder eine schwere Sachbeschädigung (§ 126) begangen werde, ist, wenn es zu einer solchen Gewalttat gekommen ist, mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
-(2) Wer an der Zusammenrottung führend teilnimmt oder als Teilnehmer eine der im Abs. 1 angeführten strafbaren Handlungen ausführt oder zu ihrer Ausführung beigetragen hat (§ 12), ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(3) Nach Abs. 1 ist nicht zu bestrafen, wer sich freiwillig aus der Zusammenrottung zurückzieht oder ernstlich zurückzuziehen sucht, bevor sie zu einer Gewaltanwendung geführt hat, es sei denn, daß er an der Zusammenrottung führend teilgenommen hat.
+**Schwere gemeinschaftliche Gewalt**
+§ 274. (1) Wer wissentlich an einer Zusammenkunft vieler Menschen teilnimmt, die darauf abzielt, dass durch ihre vereinten Kräfte ein Mord (§ 75), ein Totschlag (§ 76), eine Körperverletzung (§§ 84 bis 87) oder eine schwere Sachbeschädigung nach § 126 Abs. 1 Z 5 oder Abs. 2 begangen werde, ist, wenn es zu einer solchen Gewalttat gekommen ist, mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(2) Wer an einer solchen Zusammenkunft führend oder dadurch teilnimmt, dass er zur Begehung einer der im Abs. 1 angeführten strafbaren Handlungen aufstachelt, oder als Teilnehmer eine solche strafbare Handlung ausführt oder zu ihrer Ausführung beiträgt (§ 12), ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(3) Nach Abs. 1 ist nicht zu bestrafen, wer sich freiwillig aus der Zusammenkunft zurückzieht oder ernstlich zurückzuziehen sucht, bevor sie zu einer Gewaltanwendung geführt hat, es sei denn, dass er an der Zusammenkunft in der in Abs. 2 umschriebenen Weise teilgenommen hat.
 
 ## § 275
 <!-- {"label":"§ 275","id":"NOR40023140","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
@@ -2994,8 +3037,14 @@ bereitstellt oder sammelt.
 <!-- {"label":"§ 283","id":"NOR40177271","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
 
 **Verhetzung**
-§ 283. (1) Wer öffentlich auf eine Weise, die geeignet ist, die öffentliche Ordnung zu gefährden, oder wer für eine breite Öffentlichkeit wahrnehmbar zu Gewalt gegen eine Kirche oder Religionsgesellschaft oder eine andere nach den Kriterien der Rasse, der Hautfarbe, der Sprache, der Religion oder Weltanschauung, der Staatsangehörigkeit, der Abstammung oder nationalen oder ethnischen Herkunft, des Geschlechts, einer Behinderung, des Alters oder der sexuellen Ausrichtung definierte Gruppe von Personen oder gegen ein Mitglied einer solchen Gruppe ausdrücklich wegen dessen Zugehörigkeit zu dieser Gruppe auffordert oder aufreizt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
-(2) Ebenso ist zu bestrafen, wer für eine breite Öffentlichkeit wahrnehmbar gegen eine in Abs. 1 bezeichnete Gruppe hetzt oder sie in einer die Menschenwürde verletzenden Weise beschimpft und dadurch verächtlich zu machen sucht.
+§ 283. (1) Wer öffentlich auf eine Weise, dass es vielen Menschen zugänglich wird,
+- 1. zu Gewalt gegen eine Kirche oder Religionsgesellschaft oder eine andere nach den vorhandenen oder fehlenden Kriterien der Rasse, der Hautfarbe, der Sprache, der Religion oder Weltanschauung, der Staatsangehörigkeit, der Abstammung oder nationalen oder ethnischen Herkunft, des Geschlechts, einer körperlichen oder geistigen Behinderung, des Alters oder der sexuellen Ausrichtung definierte Gruppe von Personen oder gegen ein Mitglied einer solchen Gruppe ausdrücklich wegen der Zugehörigkeit zu dieser Gruppe auffordert oder zu Hass gegen sie aufstachelt,
+- 2. in der Absicht, die Menschenwürde anderer zu verletzen, eine der in Z 1 bezeichneten Gruppen in einer Weise beschimpft, die geeignet ist, diese Gruppe in der öffentlichen Meinung verächtlich zu machen oder herabzusetzen, oder
+- 3. Verbrechen im Sinne der §§ 321 bis 321f sowie § 321k, die von einem inländischen oder einem internationalen Gericht rechtskräftig festgestellt wurden, billigt, leugnet, gröblich verharmlost oder rechtfertigt, wobei die Handlung gegen eine der in Z 1 bezeichneten Gruppen oder gegen ein Mitglied einer solchen Gruppe ausdrücklich wegen der Zugehörigkeit zu dieser Gruppe gerichtet ist und in einer Weise begangen wird, die geeignet ist, zu Gewalt oder Hass gegen solch eine Gruppe oder gegen ein Mitglied einer solchen Gruppe aufzustacheln,
+ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(2) Wer die Tat nach Abs. 1 in einem Druckwerk, im Rundfunk oder sonst auf eine Weise begeht, wodurch die in Abs. 1 bezeichneten Handlungen einer breiten Öffentlichkeit zugänglich werden, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(3) Wer durch eine Tat nach Abs. 1 oder 2 bewirkt, dass andere Personen gegen eine in Abs. 1 Z 1 bezeichnete Gruppe oder gegen ein Mitglied einer solchen Gruppe wegen dessen Zugehörigkeit zu dieser Gruppe Gewalt ausüben, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+(4) Wer, wenn er nicht als an einer Handlung nach den Abs. 1 bis 3 Beteiligter (§ 12) mit strengerer Strafe bedroht ist, schriftliches Material, Bilder oder andere Darstellungen von Ideen oder Theorien, die Hass oder Gewalt gegen eine in Abs. 1 Z 1 bezeichnete Gruppe oder gegen ein Mitglied einer solchen Gruppe wegen dessen Zugehörigkeit zu dieser Gruppe befürworten, fördern oder dazu aufstacheln, in einem Druckwerk, im Rundfunk oder sonst auf eine Weise, wodurch diese einer breiten Öffentlichkeit zugänglich werden, in gutheißender oder rechtfertigender Weise verbreitet oder anderweitig öffentlich verfügbar macht, ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 720 Tagessätzen zu bestrafen.
 
 ## § 284
 <!-- {"label":"§ 284","id":"NOR40173727","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
