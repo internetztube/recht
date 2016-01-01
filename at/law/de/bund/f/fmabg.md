@@ -248,7 +248,7 @@ Für jeden Vertreter haben die genannten Institutionen einen im Sinne des Abs. 3
 (7) Der Vorstand hat den Mitgliedern des Aufsichtsrates und den kostenpflichtigen Institutionen im Wege von deren gesetzlicher Interessensvertretung aussagekräftige Informationen über die wesentlichen Positionen des Finanzplans und des Investitions- und Stellenplans ehestmöglich, in der Regel zwei Wochen vor der betreffenden Sitzung des Aufsichtsrates, zu übermitteln. Der Vorstand hat hierbei erforderlichenfalls jene Informationen zu bezeichnen, über die die Amtsverschwiegenheit zu wahren ist. Die kostenpflichtigen Institutionen sind berechtigt, zu den übermittelten Informationen im Wege ihrer gesetzlichen Interessensvertretung sowie durch innerhalb dieser Interessensvertretung bestehende Fachorganisationen Stellung zu nehmen. Der Vorstand ist verpflichtet, solche Stellungnahmen dem Aufsichtsrat unverzüglich zur Kenntnis zu bringen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40166904","since":"2015-01-01","amended_by":"BGBl. I Nr. 98/2014"} -->
+<!-- {"label":"§ 18","id":"NOR40174362","since":"2016-01-01","amended_by":"BGBl. I Nr. 117/2015"} -->
 
 **Jahresabschluss**
 § 18. (1) Die FMA hat für das vergangene Geschäftsjahr den Jahresabschluss in Form der Jahresbilanz und der Gewinn- und Verlustrechnung unter Beachtung der Fristen gemäß Abs. 3 aufzustellen. Im Übrigen sind die Bestimmungen des dritten Buches des Unternehmensgesetzbuches – UGB, DRGBl. 1897 S 219, auf den Jahresabschluss anzuwenden, sofern in diesem Bundesgesetz nichts anderes bestimmt ist. Die von der Oesterreichischen Nationalbank mitgeteilten direkten Kosten der Bankenaufsicht gemäß § 79 Abs. 4b BWG, soweit sie acht Millionen Euro nicht übersteigen, sowie gemäß § 3 Abs. 5 BaSAG in Verbindung mit § 79 Abs. 4b BWG, soweit sie eine Million Euro nicht übersteigen, und der Versicherungsaufsicht gemäß § 129l VAG, soweit sie 500 000 Euro nicht übersteigen, sind in der Gewinn- und Verlustrechnung der FMA unter den sonstigen betrieblichen Aufwendungen gesondert auszuweisen.
@@ -259,7 +259,7 @@ Für jeden Vertreter haben die genannten Institutionen einen im Sinne des Abs. 3
 (6) Der Vorstand hat den geprüften und vom Aufsichtsrat genehmigten Jahresabschluss in der Internet-Homepage der FMA zu veröffentlichen und eine Hinweisbekanntmachung mit Angabe der Internet-Adresse der FMA in der Wiener Zeitung oder einem anderen im gesamten Bundesgebiet erhältlichen Bekanntmachungsblatt zu veranlassen. Der Jahresabschluss ist jeweils bis zur Veröffentlichung des nächstfolgenden Jahresabschlusses zur Einsicht im Internet bereit zu halten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40174363","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
+<!-- {"label":"§ 19","id":"NOR40178077","since":"2016-01-01","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Kosten der Aufsicht**
 § 19. (1) Die FMA hat für jeden der in § 2 Abs. 1 bis 4 genannten Aufsichtsbereiche einen eigenen Rechnungskreis zu bilden. Sie hat bei der internen Organisation für die weitestmögliche direkte Zuordnung der Aufsichtskosten (Personal- und Sachaufwand, Abschreibungen und sonstige Aufwendungen) zu diesen Rechnungskreisen Vorsorge zu treffen. Jene Kosten, die einem bestimmten Rechnungskreis nicht direkt zugeordnet werden können, sind gemäß Abs. 2 auf die einzelnen Rechnungskreise aufzuteilen. Diese Rechnungskreise sind:
@@ -337,7 +337,7 @@ berechtigt und verpflichtet.
 (5) Abweichend von § 9 Abs. 2 VStG wird die Bestellung von verantwortlichen Beauftragten für die Einhaltung der Bestimmungen der in § 2 genannten Gesetze, die mit Verwaltungsstrafe bedroht sind, erst rechtswirksam, nachdem bei der FMA eine schriftliche Mitteilung über die Bestellung samt einem Nachweis der Zustimmung des Bestellten eingelangt ist. Dies gilt nicht für die Bestellung von verantwortlichen Beauftragten auf Verlangen der Behörde gemäß § 9 Abs. 2 VStG.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40089476","since":"2007-11-01","amended_by":"BGBl. I Nr. 60/2007"} -->
+<!-- {"label":"§ 22a","id":"NOR40168730","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 **Säumnisgebühr**
 § 22a. Kommt ein der Aufsicht der FMA gemäß § 1 unterliegendes Unternehmen oder eine sonstige Person oder Einrichtung
@@ -348,33 +348,36 @@ berechtigt und verpflichtet.
   - d) § 21 Abs. 8 PKG,
   - e) § 30a Abs. 1 PKG,
   - f) § 36 Abs. 2 und 3 PKG,
-  - g) § 24a Abs. 3 zweiter Satz VAG,
-  - h) § 79b Abs. 1 dritter Satz und Abs. 1a erster Satz VAG,
-  - i) § 83 Abs. 1 bis 4 VAG,
+  - g) § 116 Abs. 3 zweiter Satz VAG 2016,
+  - h) § 248 Abs. 1 bis 5 VAG 2016,
+  - i) § 249 Abs. 1 zweiter Satz VAG 2016,
 - 2. den Vorlagepflichten auf Grund einer Anordnung gemäß
   - a) § 70 Abs. 1 Z 1 und 2 BWG,
   - b) § 91 Abs. 3 Z 1 bis 4 und 8 WAG 2007,
   - c) § 33 Abs. 3 Z 1 und 2 PKG,
-  - d) § 79b Abs. 1 fünfter Satz und Abs. 2,
-  - e) § 85a Abs. 1 und 2,
-  - f) § 86 Abs. 4 Z 1 VAG oder
+  - d) § 79 Abs. 3 Z 3 VAG 2016,
+  - e) § 248 Abs. 8 VAG 2016 oder
+  - f) (Anm.: aufgehoben durch BGBl. I Nr. 34/2015)
 - 3. einer mit einer Fristsetzung verbundenen Anordnung gemäß
   - a) § 33b PKG,
-  - b) § 104 VAG,
-  - c) § 104a VAG
+  - b) § 275 VAG 2016,
+  - c) § 277 VAG 2016,
+  - d) § 278 bis § 280 VAG 2016,
+  - e) § 282 Abs. 2 VAG 2016,
+  - f) § 283 VAG 2016
 nicht rechtzeitig nach, so kann die FMA dem Unternehmen oder der sonstigen Person oder Einrichtung gleichzeitig mit der Aufforderung zur Nachholung für den Fall, dass sie erfolglos bleibt, oder nach vorangegangener erfolgloser Aufforderung die Zahlung einer Säumnisgebühr bis 7 000 Euro an den Bund vorschreiben. Hiebei ist auf das Ausmaß der Verspätung sowie auf die Behinderung der Überwachung der Geschäftsgebarung und die Mehrkosten Bedacht zu nehmen, die durch die verspätete Vorlage verursacht werden. Der Vorgang der Vorschreibung der Säumnisgebühr kann bis zum Wegfall der Säumnis mehrmals wiederholt werden.
 
 ## § 22b
-<!-- {"label":"§ 22b","id":"NOR40171406","since":"2015-06-19","amended_by":"BGBl. I Nr. 69/2015"} -->
+<!-- {"label":"§ 22b","id":"NOR40171408","since":"2016-01-01","amended_by":"BGBl. I Nr. 69/2015"} -->
 
 **Unerlaubter Geschäftsbetrieb und Verstöße im Zusammenhang mit der Bekämpfung von Geldwäscherei und Terrorismusfinanzierung**
 § 22b. (1) Zur Verfolgung der in § 98 Abs. 1, 1a und 5 BWG, § 99 Abs. 1 Z 9 und Abs. 2 BWG, § 66 Abs. 1 ZaDiG, § 67 Abs. 11 ZaDiG, § 29 Abs. 1, 3, 4 Z 3 und Abs. 11 E-Geldgesetz 2010, § 60 Abs. 1 Z 1 AIFMG, § 94 Abs. 1 WAG 2007 und § 95 Abs. 10 WAG 2007, § 48 Abs. 1 Z 1 und Abs. 6 BörseG, § 4 Abs. 1 Z 1 ZvVG, § 47 PKG, § 108a Abs. 3 VAG und § 110 VAG genannten Übertretungen ist die FMA berechtigt, von natürlichen und juristischen Personen sowie von sonstigen Einrichtungen mit Rechtspersönlichkeit die erforderlichen Auskünfte einzuholen und die erforderlichen Daten zu verarbeiten; dieses Recht umfasst auch die Befugnis, in Bücher, Schriftstücke und EDV-Datenträger vor Ort Einsicht zu nehmen und sich Auszüge davon herstellen zu lassen.
 (2) Nach anderen als in Abs. 1 genannten Bundesgesetzen bestehende Vorschriften über das Berufsgeheimnis bleiben von den Bestimmungen dieses Bundesgesetzes unberührt.
 
 ## § 22c
-<!-- {"label":"§ 22c","id":"NOR40163773","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
+<!-- {"label":"§ 22c","id":"NOR40168732","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
 
-§ 22c. (1) Die FMA kann Maßnahmen oder Sanktionen, die wegen Verstößen gemäß § 98 Abs. 1a BWG, § 66 Abs. 1 ZaDiG, § 67 Abs. 11 ZaDiG, § 29 Abs. 1, 3, 4 Z 3 und Abs. 11 E-Geldgesetz 2010, § 60 Abs. 1 Z 1 AIFMG, § 94 Abs. 1 WAG 2007 und § 95 Abs. 10 WAG 2007, § 48 Abs. 1 Z 1 und Abs. 6 BörseG, § 47 PKG, § 108a Abs. 3 VAG und § 110 VAG gesetzt wurden, nur nach Maßgabe der Z 1 bis 3 beauskunften oder öffentlich bekannt geben.
+§ 22c. (1) Die FMA kann Maßnahmen oder Sanktionen, die wegen Verstößen gemäß § 98 Abs. 1a BWG, § 66 Abs. 1 ZaDiG, § 67 Abs. 11 ZaDiG, § 29 Abs. 1, 3, 4 Z 3 und Abs. 11 E-Geldgesetz 2010, § 60 Abs. 1 Z 1 AIFMG, § 94 Abs. 1 WAG 2007 und § 95 Abs. 10 WAG 2007, § 48 Abs. 1 Z 1 und Abs. 6 BörseG, § 47 PKG, § 322 und § 329 VAG 2016 gesetzt wurden, nur nach Maßgabe der Z 1 bis 3 beauskunften oder öffentlich bekannt geben.
 - 1. Im Falle einer Amtshandlung in einem laufenden Verfahren hat die FMA die Nennung der Namen der betroffenen Beteiligten zu unterlassen, es sei denn, diese sind bereits öffentlich bekannt oder es besteht ein überwiegendes Interesse der Öffentlichkeit an der Kenntnis dieser Namen.
 - 2. Im Falle der Verhängung einer Sanktion kann die FMA die Namen der Personen oder Unternehmen, gegen die die Sanktion verhängt wurde, die Namen der Unternehmen, für die Personen verantwortlich sind, gegen die eine Sanktion verhängt wurde, sowie die verhängte Sanktion beauskunften oder veröffentlichen. Als Sanktionen im Sinne dieser Bestimmung gelten alle von der FMA nach Abschluss eines Verfahrens mit Bescheid gesetzten Rechtsakte.
 - 3. Die FMA hat von der Erteilung einer Auskunft über Amtshandlungen oder einer diesbezüglichen Veröffentlichung abzusehen, wenn
@@ -384,7 +387,7 @@ nicht rechtzeitig nach, so kann die FMA dem Unternehmen oder der sonstigen Perso
 (2) Der von der Veröffentlichung oder Beauskunftung Betroffene kann eine Überprüfung der Rechtmäßigkeit der Veröffentlichung oder Beauskunftung gemäß Abs. 1 in einem bescheidmäßig zu erledigenden Verfahren bei der FMA beantragen. Die FMA hat diesfalls die Einleitung eines solchen Verfahrens in gleicher Weise bekannt zu machen. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Veröffentlichung oder Beauskunftung festgestellt, so hat die FMA die Veröffentlichung oder Beauskunftung richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen. Wird einer Beschwerde gegen einen Bescheid, der gemäß Abs. 1 bekannt gemacht worden ist, in einem Verfahren vor den Gerichtshöfen öffentlichen Rechts aufschiebende Wirkung zuerkannt, so hat die FMA dies in gleicher Weise bekannt zu machen. Die Veröffentlichung oder Beauskunftung ist richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen, wenn der Bescheid aufgehoben wird.
 
 ## § 22d
-<!-- {"label":"§ 22d","id":"NOR40171407","since":"2015-06-19","amended_by":"BGBl. I Nr. 69/2015"} -->
+<!-- {"label":"§ 22d","id":"NOR40171409","since":"2016-01-01","amended_by":"BGBl. I Nr. 69/2015"} -->
 
 § 22d. (1) Besteht der Verdacht einer Übertretung gemäß § 98 Abs. 1 und 1a BWG, § 66 Abs. 1 ZaDiG, § 29 Abs. 1 E-Geldgesetz 2010, § 60 Abs. 1 Z 1 AIFMG, § 94 Abs. 1 WAG 2007, § 48 Abs. 1 Z 1 BörseG, § 4 Abs. 1 Z 1 ZvVG, § 47 PKG oder § 110 VAG, so hat die FMA unabhängig von der Einleitung eines Strafverfahrens die den verdächtigen Geschäftsbetrieb ausübenden Unternehmen mit Verfahrensanordnung zur Herstellung des der Rechtsordnung entsprechenden Zustandes innerhalb einer angemessenen, von der FMA zu bestimmenden Frist aufzufordern. Kommt ein aufgefordertes Unternehmen dieser Aufforderung innerhalb der gesetzten Frist nicht nach, so hat die FMA mit Bescheid die zur Herstellung des der Rechtsordnung entsprechenden Zustandes jeweils notwendigen Maßnahmen, wie die Schließung von Teilen des Betriebes oder die Schließung des gesamten Betriebes zu verfügen.
 (2) Liegen die Voraussetzungen für die Erlassung eines Bescheides gemäß Abs. 1 zweiter Satz nicht mehr vor und ist zu erwarten, dass in Hinkunft jene konzessionsrechtlichen Vorschriften, deren Nichteinhaltung für die Maßnahmen nach Abs. 1 zweiter Satz bestimmend waren, von dem Unternehmen eingehalten werden, das die Tätigkeit ausüben will, so hat die FMA auf Antrag dieses Unternehmens die mit Bescheid gemäß Abs. 1 zweiter Satz getroffenen Maßnahmen ehestens zu widerrufen.
@@ -421,7 +424,7 @@ Der erste Aufsichtsrat hat sich unverzüglich eine Geschäftsordnung zu geben so
 Der Finanzplan für das FMA-Geschäftsjahr 2002 ist unverzüglich, spätestens jedoch bis zum 28. Februar 2002, zu erstellen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40081238","since":"2006-08-12","amended_by":"BGBl. I Nr. 141/2006"} -->
+<!-- {"label":"§ 26","id":"NOR40168734","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 § 26. (zu § 19)
 (1) Die Kostenpflichtigen haben für die FMA-Geschäftsjahre 2002 und 2003 Vorauszahlungen zu leisten. Hierbei sind jene natürlichen und juristischen Personen zahlungspflichtig, die jeweils am 30. November 2001 und am 31. Oktober 2002 über die Berechtigung zum Betrieb des Bankgeschäftes, Versicherungsgeschäftes, Finanzdienstleistungsgeschäftes oder Pensionskassengeschäftes verfügen.
@@ -438,7 +441,7 @@ Der Finanzplan für das FMA-Geschäftsjahr 2002 ist unverzüglich, spätestens j
   - d) Rechnungskreis 4: 0,340 Millionen Euro.
 (3) Die Aufteilung des auf die einzelnen Rechnungskreise entfallenden Vorauszahlungsbetrages auf die Kostenpflichtigen hat zu erfolgen:
 - 1. für den Rechnungskreis 1 gemäß § 69a BWG;
-- 2. für den Rechnungskreis 2 gemäß § 117 VAG;
+- 2. für den Rechnungskreis 2 gemäß § 271 VAG 2016;
 - 3. für den Rechnungskreis 3 gemäß § 7 WAG und der BWA-Kostenverordnung, wobei § 7 WAG mit der Maßgabe anzuwenden ist, dass auf die meldepflichtigen Institute 80 vH, auf die Emittenten mit Ausnahme des Bundes 10 vH und auf die Wertpapierdienstleistungsunternehmen 10 vH entfallen;
 - 4. für den Rechnungskreis 4 gemäß § 35 PKG, wobei für die Kostenermittlung gemäß § 35 Abs. 1 Z 2 bis 4 PKG für die Vorauszahlungen für das Geschäftsjahr 2002 der Bilanzstichtag 31. Dezember 2000, für das Geschäftsjahr 2003 der Bilanzstichtag 31. Dezember 2001 maßgeblich ist.
 Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur Zahlung vorzuschreiben.
