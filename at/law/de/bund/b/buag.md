@@ -235,7 +235,9 @@ tätig sind, gebührt für je acht Wochen Schichtarbeit innerhalb der Anwartscha
 - 7. bei Inanspruchnahme einer vorzeitigen Alterspension wegen geminderter Arbeitsfähigkeit aus einer gesetzlichen Pensionsversicherung;
 - 8. bei Inanspruchnahme einer Gleitpension aus einer gesetzlichen Pensionsversicherung;
 - 9. bei Inanspruchnahme einer Alterspension aus der gesetzlichen Pensionsversicherung nach § 4 Abs. 2 Allgemeines Pensionsgesetz (APG), BGBl. I Nr. 142/2004;
-- 10. bei Inanspruchnahme einer Alterspension nach § 4 Abs. 3 APG.
+- 10. bei Inanspruchnahme einer Alterspension nach § 4 Abs. 3 APG;
+- 11. bei Feststellung einer voraussichtlich mindestens sechs Monate andauernden Invalidität durch den Versicherungsträger gemäß § 367 Abs. 4 ASVG;
+- 12. im Fall der Arbeitsverhinderung gemäß § 2 EFZG nach Ende des Anspruchs auf Entgeltfortzahlung und nach Beendigung des Krankengeldanspruches gemäß § 138 ASVG während eines anhängigen Leistungsstreitverfahrens gemäß § 354 ASVG über Invalidität (§ 255 ASVG).
 (1a) Dem Arbeitnehmer gebührt die Abfertigung bei Erfüllung der Voraussetzungen gemäß §§ 13b und 13c auch bei Inanspruchnahme einer Alterspension im Anschluss an den Bezug von Überbrückungsgeld.
 (2) Arbeitnehmerinnen haben bei Erfüllung der Voraussetzungen gemäß § 13b und Vorliegen von mindestens 260 Beschäftigungswochen Anspruch auf die Hälfte der zustehenden Abfertigung (§§ 13b Abs. 7, 13d), höchstens jedoch auf drei Monatsentgelte, wenn sie
 - 1. nach der Geburt eines lebenden Kindes innerhalb der Schutzfrist (§ 5 Abs. 1 des Mutterschutzgesetzes 1979 – MSchG, BGBl. Nr. 221, in der jeweils geltenden Fassung) oder
@@ -280,7 +282,7 @@ Beschäftigungszeiten, die im Zeitpunkt ihrer Geltendmachung gegenüber der Urla
 - 3. vorzeitigen Austritt des Arbeitnehmers ohne wichtigen Grund oder
 - 4. Entlassung aus Verschulden des Arbeitnehmers
 aufgelöst wird, soweit im folgenden nicht anderes bestimmt ist.
-(5) Endet ein Arbeitsverhältnis in den Fällen des § 13a Abs. 1 Z 1 bis 5 sowie Z 7 bis 10 durch Kündigung seitens des Arbeitnehmers, so sind die Beschäftigungszeiten aus diesem Arbeitsverhältnis sowohl für die Erfüllung der Voraussetzung des § 13b als auch bei der Anrechnung gemäß Abs. 1 zu berücksichtigen. Dasselbe gilt, wenn das Arbeitsverhältnis wegen Inanspruchnahme des Überbrückungsgeldes durch Kündigung seitens des Arbeitnehmers oder durch Einvernehmen zwischen Arbeitgeber und Arbeitnehmer endet.
+(5) Endet ein Arbeitsverhältnis in den Fällen des § 13a Abs. 1 Z 1 bis 5 sowie 7 bis 12 durch Kündigung seitens des Arbeitnehmers, so sind die Beschäftigungszeiten aus diesem Arbeitsverhältnis sowohl für die Erfüllung der Voraussetzung des § 13b als auch bei der Anrechnung gemäß Abs. 1 zu berücksichtigen. Dasselbe gilt, wenn das Arbeitsverhältnis wegen Inanspruchnahme des Überbrückungsgeldes durch Kündigung seitens des Arbeitnehmers oder durch Einvernehmen zwischen Arbeitgeber und Arbeitnehmer endet.
 (6) Zeiten eines Lehrverhältnisses sind dann zu berücksichtigen, wenn die Zahl der Beschäftigungswochen einschließlich der Lehrzeit 364 Beschäftigungswochen beträgt. Überdies muß der Arbeitnehmer nach Vollendung der Lehrzeit die Voraussetzung des § 13b erfüllen, es sei denn, diese wurde bereits in einem dem Lehrverhältnis vorangegangenen Arbeitsverhältnis erbracht. Zur Erfüllung der Voraussetzung des § 13b in einem Arbeitsverhältnis nach Vollendung der Lehrzeit sind Beschäftigungszeiten aus einem unmittelbar vor dem Lehrverhältnis liegenden Arbeitsverhältnis zum selben Arbeitgeber heranzuziehen. Sofern die Lehrzeit bei Berechnung eines Abfertigungsanspruches gemäß § 13d unberücksichtigt geblieben ist, gilt § 13e Abs. 2 sinngemäß.
 (7) Der Arbeitgeber hat der Urlaubs- und Abfertigungskasse im Rahmen der Meldung gemäß § 22 die zur Beurteilung der Anrechnung nach Abs. 1 erforderlichen Angaben mitzuteilen.
 
