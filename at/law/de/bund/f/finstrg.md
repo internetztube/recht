@@ -411,8 +411,12 @@ bewirkt und dies nicht nur für möglich, sondern für gewiß hält.
 <!-- {"label":"Art. 1 § 38","id":"NOR40178605","since":"2016-01-01"} -->
 
 **Strafe bei gewerbsmäßiger Tatbegehung**
-§ 38. (1) Mit Geldstrafe bis zum Dreifachen des Betrages, nach dem sich sonst die Strafdrohung richtet, ist zu bestrafen, wer, ohne den Tatbestand des § 38a oder des § 39 zu erfüllen, die Abgabenhinterziehung, den Schmuggel, die Hinterziehung von Eingangs- oder Ausgangsabgaben oder die Abgabenhehlerei nach § 37 Abs. 1 begeht, wobei es ihm darauf ankommt, sich durch die wiederkehrende Begehung eine fortlaufende Einnahme zu verschaffen (gewerbsmäßige Begehung). Daneben ist nach Maßgabe des § 15 auf Freiheitsstrafe bis zu drei Jahren, bei einem strafbestimmenden Wertbetrag von mehr als 500 000 Euro auf Freiheitsstrafe bis zu fünf Jahren zu erkennen. Außerdem sind die Bestimmungen der §§ 33, 35 und 37 über den Verfall anzuwenden; der Verfall umfasst auch die Beförderungsmittel im Sinne des § 17 Abs. 2 lit. c Z 3.
-(2) Die Strafdrohung gilt nur für diejenigen Beteiligten, deren Vorsatz die gewerbsmäßige Begehung umfasst.
+§ 38. (1) Mit Geldstrafe bis zum Dreifachen des Betrages, nach dem sich sonst die Strafdrohung richtet, ist zu bestrafen, wer, ohne den Tatbestand des § 38a oder des § 39 zu erfüllen, die Abgabenhinterziehung, den Schmuggel, die Hinterziehung von Eingangs- oder Ausgangsabgaben oder die Abgabenhehlerei nach § 37 Abs. 1 gewerbsmäßig begeht. Daneben ist nach Maßgabe des § 15 auf Freiheitsstrafe bis zu drei Jahren, bei einem strafbestimmenden Wertbetrag von mehr als 500 000 Euro auf Freiheitsstrafe bis zu fünf Jahren zu erkennen. Außerdem sind die Bestimmungen der §§ 33, 35 und 37 über den Verfall anzuwenden; der Verfall umfasst auch die Beförderungsmittel im Sinne des § 17 Abs. 2 lit. c Z 3. Die Strafdrohung gilt nur für diejenigen Beteiligten, deren Vorsatz die gewerbsmäßige Begehung umfasst.
+(2) Gewerbsmäßig begeht eine in Abs. 1 genannte Tat, wer sie mit der Absicht ausführt, sich durch ihre wiederkehrende Begehung einen nicht bloß geringfügigen fortlaufenden abgabenrechtlichen Vorteil zu verschaffen, und
+- 1. unter Einsatz besonderer Fähigkeiten oder Mittel handelt, die eine wiederkehrende Begehung nahelegen, oder
+- 2. zwei weitere solche Taten schon im Einzelnen geplant hat oder
+- 3. bereits zwei solche Taten begangen hat oder einmal wegen einer solchen Tat bestraft worden ist.
+Ein nicht bloß geringfügiger abgabenrechtlicher Vorteil ist ein solcher, der nach einer jährlichen Durchschnittsbetrachtung monatlich den Betrag von 400 Euro übersteigt.
 
 ## Art. 1 § 38a
 <!-- {"label":"Art. 1 § 38a","id":"NOR40143682","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
