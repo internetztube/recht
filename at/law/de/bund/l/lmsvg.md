@@ -295,7 +295,7 @@ sicherzustellen.
 (2) Für die Erstbewertung im Rahmen von Antragsverfahren gemäß § 4 Abs. 4 ist vom Antragsteller eine Gebühr nach Maßgabe eines Tarifs gemäß § 66 an die Agentur zu entrichten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40163918","since":"2014-08-12","amended_by":"BGBl. I Nr. 67/2014"} -->
+<!-- {"label":"§ 24","id":"NOR40175753","since":"2016-01-01","amended_by":"BGBl. I Nr. 130/2015"} -->
 
 **2. Hauptstück**
 **Amtliche Kontrolle**
@@ -303,7 +303,7 @@ sicherzustellen.
 **Aufsichtsorgane**
 **Allgemeines**
 § 24. (1) Die Kontrolle der Einhaltung der lebensmittelrechtlichen Vorschriften obliegt dem Landeshauptmann. Dem Landeshauptmann obliegt daher auch die Kontrolle der Einhaltung
-- 1. der Verordnung (EU) Nr. 1151/2012 vom 21. November 2012 über Qualitätsregelungen für Agrarerzeugnisse und Lebensmittel (ABl. Nr. L 343 vom 14. Dezember 2012) soweit diese geschützte Ursprungsbezeichnungen und geschützte geografische Angaben gemäß Titel II betrifft sowie
+(Anm.: Z 1 aufgehoben durch BGBl. I Nr. 130/2015)
 - 2. des Bundesgesetzes über den Verkehr mit Speisesalz, BGBl. Nr. 112/1963.
 (2) Die amtliche Kontrolle hat in Übereinstimmung mit der Verordnung (EG) Nr. 178/2002, der Verordnung (EG) Nr. 882/2004 vom 29. April 2004 über amtliche Kontrollen zur Überprüfung der Einhaltung des Lebensmittel- und Futtermittelrechts sowie der Bestimmungen über Tiergesundheit und Tierschutz (ABl. Nr. L 165 vom 30. April 2004, berichtigt durch ABl. Nr. L 191 vom 28. Mai 2004) und der Verordnung (EG) Nr. 854/2004 samt Änderungsverordnungen und Durchführungsvorschriften sowie entsprechend dem Stand der Wissenschaft und Technologie zu erfolgen.
 (3) Der Landeshauptmann hat sich zur Erfüllung seiner Aufgaben besonders geschulter Organe als Aufsichtsorgane zu bedienen, die in einem Dienstverhältnis zu einer Gebietskörperschaft stehen und deren Bestellung durch einen entsprechenden Bestellungsakt kundzutun ist. Als besonders geschult gelten Aufsichtsorgane, die den Ausbildungserfordernissen gemäß § 29 entsprechen. Für die Schlachttier- und Fleischuntersuchung sowie für Hygienekontrollen von Schlacht-, Zerlegungs- und Wildbearbeitungsbetrieben müssen die Aufsichtsorgane, ausgenommen Personen gemäß Abs. 5, ein Studium der Veterinärmedizin abgeschlossen haben. Sie gelten als amtliche Tierärzte im Sinne der Verordnung (EG) Nr. 854/2004. Die Aufsichtsorgane können auch in einem Dienstverhältnis zu einer juristischen Person, die sich im Eigentum eines Landes oder mehrerer Länder befindet, stehen.
@@ -563,25 +563,6 @@ gegebenenfalls die erforderlichen Maßnahmen gemäß Abs. 1 anzuordnen.
 (3) Die Betreiber von Wasserversorgungsanlagen haben sicherzustellen, dass dem Landeshauptmann alle zur Erstellung des Berichtes erforderlichen Unterlagen durch die gemäß § 5 Z 2 der Trinkwasserverordnung, BGBl. II Nr. 304/2001, genannten Untersuchungsstellen elektronisch übermittelt werden.
 (4) Der Bundesminister für Gesundheit kann durch Verordnung nähere Vorschriften für die Gestaltung der Berichte gemäß Abs. 2 sowie für Inhalt und Format der erforderlichen Unterlagen gemäß Abs. 3 erlassen.
 
-## § 45
-<!-- {"label":"§ 45","id":"NOR40163947","since":"2014-08-12"} -->
-
-**Kontrolle gemäß Titel V der Verordnung (EU) Nr. 1151/2012**
-§ 45. (1) Die Kontrolle der Einhaltung der Produktspezifikation gemäß Art. 7 und 19 der Verordnung (EU) Nr. 1151/2012 wird von Kontrollstellen, die gemäß Abs. 4 für die Produktspezifikation zugelassenen sind, durchgeführt. Eine Spezifikation wird von nur einer Kontrollstelle kontrolliert.
-(2) Jede Vereinigung gemäß Art. 3 Z 2 der Verordnung (EU) Nr. 1151/2012, die einen Antrag auf Eintragung gestellt hat, hat dem Bundesministerium für Gesundheit vor der Vermarktung des Agrarerzeugnisses oder Lebensmittels eine Kontrollstelle namhaft zu machen, die die Einhaltung der Produktspezifikation kontrolliert. Änderungen der Kontrollstelle sind dem Bundesministerium für Gesundheit unverzüglich mitzuteilen.
-(3) Jeder Unternehmer, der Erzeugnisse in Verbindung mit geschützten Angaben, Bezeichnungen oder Namen nach den Verordnungen gemäß Abs. 1 herstellt, ist verpflichtet, seine Tätigkeit der Kontrolle gemäß Abs. 1 zu unterstellen und dies dem Landeshauptmann zu melden.
-(4) Die Zulassung als Kontrollstelle hat auf Grund eines schriftlichen Antrages an den Landeshauptmann unter Nachweis der folgenden Voraussetzungen mit Bescheid zu erfolgen:
-- 1. Akkreditierung als Zertifizierungsstelle für Produkte gemäß dem Bundesgesetz über die Akkreditierung von Konformitätsbewertungsstellen (Akkreditierungsgesetz 2012 – AkkG 2012), BGBl. I Nr. 28/2012, oder bei einer Kontrollstelle mit Sitz in einem anderen Mitglied- oder Vertragsstaat der EU oder EWR-Staat eine dieser gleichzuhaltende Akkreditierung,
-- 2. Einhaltung der Bedingungen gemäß Art. 5 Abs. 2 der Verordnung (EG) Nr. 882/2004 und der Mindestanforderungen und Verfahren für die Kontrolle in Bezug auf das Agrarerzeugnis oder Lebensmittel.
-Die Zulassung kann bis zum Nachweis der Voraussetzung nach Z 1 befristet erteilt werden. Die Zulassung wird für das gesamte Bundesgebiet erteilt.
-(5) Der Landeshauptmann hat die Tätigkeit der Kontrollstellen regelmäßig zu überprüfen. Er kann Anordnungen zur Behebung von Mängeln treffen. Den Anordnungen und Weisungen des Landeshauptmannes ist Folge zu leisten. Über jede Kontrolle ist ein Bericht zu erstellen.
-(6) Der Landeshauptmann hat einen Bescheid gemäß Abs. 4 zurückzunehmen, wenn die Voraussetzungen für dessen Erteilung weggefallen sind oder die Kontrollstelle ihrer Kontrollaufgabe nicht mehr oder in nicht ausreichendem Maße nachkommt.
-(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 80/2013)
-(8) Der Kontrollstelle stehen die Befugnisse und Pflichten zu, die nach § 35 mit Ausnahme des Abs. 7 den Aufsichtsorganen zukommen. Stellt die Kontrollstelle fest, dass ein mit einer geschützten Bezeichnung versehenes Agrarerzeugnis oder Lebensmittel österreichischer Herkunft oder dass ein Agrarerzeugnis oder Lebensmittel, für das eine auf Antrag einer Vereinigung ausgestellte Anerkennung als traditionelle Spezialität vorliegt, die Anforderungen der Produktspezifikation nicht erfüllt, ist gemäß EN 45011 vorzugehen. Die Kontrollstelle hat von ihr wahrgenommene Verstöße gegen die in Abs. 1 genannten Rechtsvorschriften und nicht vorschriftsmäßig geduldete oder unterstützte Kontrollen unverzüglich dem Landeshauptmann, in dessen Bundesland die Vereinigung ihren und der Unternehmer seinen Geschäftssitz haben, mitzuteilen.
-(9) Die Kontrollstellen übermitteln dem Landeshauptmann einen Tätigkeitsbericht über das abgelaufene Jahr bis zum 1. März des Folgejahres. Der Bundesminister für Gesundheit kann mit Erlass Form und Umfang des Tätigkeitsberichtes festlegen.
-(10) Die Kontrollstelle hat jede wesentliche Änderung der für die Zulassung maßgeblichen Umstände dem Landeshauptmann unverzüglich schriftlich anzuzeigen. Diese Mitteilungen sind von den Gebühren im Sinne des Gebührengesetzes 1957 befreit.
-(Anm.: Abs. 11 und 12 aufgehoben durch BGBl. I Nr. 24/2007)
-
 ## § 45a
 <!-- {"label":"§ 45a","id":"NOR40122341","since":"2010-11-30","amended_by":"BGBl. I Nr. 95/2010"} -->
 
@@ -761,7 +742,7 @@ zu verstehen.
 § 60. Für die Behandlung oder Beseitigung von Lebensmitteln tierischer Herkunft, die für den menschlichen Verzehr nicht oder nicht mehr geeignet oder bestimmt sind, sowie für nicht zum menschlichen Verzehr bestimmte tierische Nebenprodukte, die bei der Schlachtung und bei der Bearbeitung von Fleisch anfallen, gelten die Vorschriften des Tiermaterialiengesetzes, BGBl. I Nr. 141/2003, sowie die Verordnung (EG) Nr. 1069/2009.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40163936","since":"2014-08-12","amended_by":"BGBl. I Nr. 67/2014"} -->
+<!-- {"label":"§ 61","id":"NOR40176710","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **6. Abschnitt**
 **Gebühren**
@@ -775,14 +756,14 @@ zu entrichten haben.
 (4) und (5) (Anm.: aufgehoben durch BGBl. I Nr. 95/2010)
 
 ## § 61a
-<!-- {"label":"§ 61a","id":"NOR40122807","since":"2010-11-30","amended_by":"BGBl. I Nr. 95/2010"} -->
+<!-- {"label":"§ 61a","id":"NOR40176711","since":"2016-01-01"} -->
 
 **Einfuhrkontrollen**
 § 61a. (1) Der Bundesminister für Gesundheit hat im Einvernehmen mit dem Bundesminister für Finanzen die Höhe von Verwaltungsabgaben festzulegen, die Unternehmer auf Grund der behördlichen Tätigkeit gemäß § 48 im Rahmen der amtlichen Kontrolle bei der Einfuhr zu entrichten haben.
 (2) Die Verwaltungsabgaben sind der Sendung anzulasten und von den Organen gemäß § 47 Abs. 3 einzuheben. Sie sind zur Finanzierung der Tätigkeiten dieser Organe zweckgebunden zu verwenden.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40122315","since":"2010-11-30","amended_by":"BGBl. I Nr. 95/2010"} -->
+<!-- {"label":"§ 62","id":"NOR40176712","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Zulassung von Kontrollstellen**
 § 62. (1) Der Bundesminister für Gesundheit hat nach Anhörung der Landeshauptmänner mit Verordnung die Höhe von Verwaltungsabgaben für die Zulassung von Kontrollstellen gemäß § 45 Abs. 4 im Einvernehmen mit dem Bundesminister für Finanzen festzulegen.
@@ -795,7 +776,7 @@ zu entrichten haben.
 § 62a. Für Tätigkeiten der Agentur in Vollziehung der in § 4 Abs. 6 angeführten hoheitlichen Aufgaben ist eine Gebühr nach Maßgabe eines Tarifes (§ 57 AVG) zu entrichten, den die Agentur mit Zustimmung des Bundesministers für Gesundheit und des Bundesministers für Finanzen kostendeckend festzusetzen hat. Die Zustimmung gilt als erteilt, sofern innerhalb einer Frist von einem Monat ab Einlangen im jeweiligen Ressort kein schriftlicher Widerspruch durch zumindest einen der angeführten Bundesminister erfolgt. In diesem Tarif können Vorschriften über die Einhebung der Gebühr, insbesondere über den Zeitpunkt der Entrichtung, vorgesehen werden. Der Tarif ist in den „Amtlichen Nachrichten des Bundesamtes für Ernährungssicherheit“ gemäß § 6 Abs. 7 GESG kundzumachen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40163937","since":"2014-08-12","amended_by":"BGBl. I Nr. 67/2014"} -->
+<!-- {"label":"§ 63","id":"NOR40176713","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Ausfuhrberechtigung**
 § 63. (1) Der Bundesminister für Gesundheit hat mit Verordnung unter Bedachtnahme auf die Rechtsakte der Europäischen Union kostendeckende Gebühren für die Erteilung einer Ausfuhrberechtigung gemäß § 51 Abs. 1 sowie die Höhe von Verwaltungsabgaben für Kontrollen gemäß § 51 Abs. 1 und 3, soweit diese über die normale Kontrolltätigkeit gemäß diesem Bundesgesetz hinausgehen, im Einvernehmen mit dem Bundesminister für Finanzen festzulegen.
@@ -803,7 +784,7 @@ zu entrichten haben.
 (3) Die Verwaltungsabgaben sind von der in der Sache in erster Instanz zuständigen Behörde einzuheben und fließen der Gebietskörperschaft zu, die den Aufwand dieser Behörde zu tragen hat.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40163938","since":"2014-08-12","amended_by":"BGBl. I Nr. 67/2014"} -->
+<!-- {"label":"§ 64","id":"NOR40176714","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Schlachttier- und Fleischuntersuchung**
 § 64. (1) Der Unternehmer hat für die Schlachttier- und Fleischuntersuchung der in der Verordnung (EG) Nr. 854/2004 genannten Tierarten und die amtlichen Hygienekontrollen in Schlacht-, Zerlegungs- und Wildbearbeitungsbetrieben gemäß Abschnitt 4 sowie für die Rückstandskontrollen gemäß Abschnitt 5 dieses Hauptstückes Gebühren zu entrichten.
@@ -830,7 +811,7 @@ durch Verordnung festzusetzen.
 (2) Der Bundesminister für Gesundheit hat mit Verordnung den örtlichen Zuständigkeitsbereich der Institute für Lebensmitteluntersuchung der Agentur zur Übernahme von amtlichen Proben festzulegen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40122319","since":"2010-11-30","amended_by":"BGBl. I Nr. 95/2010"} -->
+<!-- {"label":"§ 66","id":"NOR40176715","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Gebührentarif**
 § 66. Für die Tätigkeiten der Agentur im Rahmen der amtlichen Kontrolle sind von dem Bundesminister für Gesundheit im Einvernehmen mit dem Bundesminister für Finanzen auf Vorschlag der Agentur mit Verordnung Gebühren nach Maßgabe eines Tarifs kostendeckend festzusetzen.
@@ -1051,7 +1032,7 @@ Die Zustimmung des Bundesministeriums für Gesundheit ist einzuholen.
 § 89. Das Gericht oder die Staatsanwaltschaft haben den jeweils zuständigen Landeshauptmann und den Bundesminister für Gesundheit über den Ausgang der nach diesem Abschnitt anhängigen Strafverfahren zu verständigen.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40163943","since":"2014-08-12","amended_by":"BGBl. I Nr. 67/2014"} -->
+<!-- {"label":"§ 90","id":"NOR40175754","since":"2016-01-01","amended_by":"BGBl. I Nr. 130/2015"} -->
 
 **2. Abschnitt**
 **Verwaltungsstrafbestimmungen**
@@ -1079,7 +1060,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 1. den Bestimmungen der §§ 9 Abs. 1, 10 Abs. 1 oder 17 Abs. 1 zuwiderhandelt,
 - 2. den Verpflichtungen der §§ 21, 22, 36 Abs. 7, 38, 47 Abs. 1 oder 52 zuwiderhandelt,
 - 3. einer Anordnung gemäß den §§ 39, 58 Abs. 1 oder 59 Abs. 1 oder 4 zuwiderhandelt,
-- 4. als Vereinigung der Verpflichtung des § 45 Abs. 2, als Unternehmer der Verpflichtung des § 45 Abs. 3 oder als Kontrollstelle den Verpflichtungen des § 45 Abs. 1, 5, 8, 9 und 10 zuwiderhandelt,
+(Anm.: Z 4 aufgehoben durch BGBl. I Nr. 130/2015)
 - 5. gegen eine auf Grund von § 50 erlassene nähere Vorschrift verstößt,
 - 6. Anordnungen von Maßnahmen gemäß § 49 Abs. 3 oder 6 nicht Folge leistet,
 - 7. ohne Bewilligung gemäß § 73 entgeltlich Untersuchungen durchführt und Gutachten im Sinne dieses Bundesgesetzes erstattet, den Bestimmungen des § 73 Abs. 3, 4 oder 6 zuwiderhandelt oder die Durchführung der Bestimmung des § 73 Abs. 5 verweigert,
@@ -1236,12 +1217,6 @@ Das Kontrollsystem für Erzeugnisse aus biologischer Landwirtschaft gemäß Z 1 
 (2) Der Begriff des Inverkehrbringens in auf Grund des LMG 1975 erlassenen Verordnungen gilt mit der Maßgabe des § 3 Z 9 2. Absatz.
 (3) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen des LMG 1975 oder des Fleischuntersuchungsgesetzes verwiesen wird, erhalten diese Verweisungen ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
 (4) Abweichend von Abs. 3 in Bezug auf Bestimmungen des LMG 1975 gilt der Begriff des Inverkehrbringens sinngemäß mit der Maßgabe des § 3 Z 9 2. Absatz.
-
-## § 103
-<!-- {"label":"§ 103","id":"NOR40122336","since":"2010-11-30"} -->
-
-§ 103. (1) Jede Vereinigung, für deren Agrarerzeugnis oder Lebensmittel eine Anerkennung gemäß den Verordnungen (EWG) Nr. 2081/92 oder 2082/92 erfolgt ist, hat binnen zwei Jahren ab In-Kraft-Treten dieses Bundesgesetzes dafür Sorge zu tragen, dass eine gemäß § 45 Abs. 4 zugelassene Kontrollstelle die Anforderungen der jeweiligen Verordnung kontrolliert. Der Landeshauptmann und der Bundesminister für Gesundheit sind darüber unverzüglich zu unterrichten.
-(2) Unternehmer gemäß § 45 Abs. 3 haben binnen zwei Jahren ab In-Kraft-Treten dieses Bundesgesetzes ihre Tätigkeit dem Kontrollverfahren gemäß § 45 Abs. 1 zu unterstellen und dies dem Landeshauptmann zu melden.
 
 ## § 104
 <!-- {"label":"§ 104","id":"NOR40074201","since":"2006-01-21"} -->
