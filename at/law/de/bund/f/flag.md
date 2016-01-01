@@ -140,26 +140,26 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 
 § 8. (1) Der einer Person zustehende Betrag an Familienbeihilfe bestimmt sich nach der Anzahl und dem Alter der Kinder, für die ihr Familienbeihilfe gewährt wird.
 (2) Die Familienbeihilfe beträgt monatlich
-- 1. ab 1. Juli 2014
-  - a) 109,7 € für jedes Kind ab Beginn des Kalendermonats der Geburt,
-  - b) 117,3 € für jedes Kind ab Beginn des Kalendermonats, in dem es das 3. Lebensjahr vollendet,
-  - c) 136,2 € für jedes Kind ab Beginn des Kalendermonats, in dem es das 10. Lebensjahr vollendet,
-  - d) 158,9 € für jedes Kind ab Beginn des Kalendermonats, in dem es das 19. Lebensjahr vollendet;
-- 2. (Anm.: tritt mit 1.1.2016 in Kraft)
+- 1. (Anm.: tritt mit 31.12.2015 außer Kraft)
+- 2. ab 1. Jänner 2016
+  - a) 111,8 € für jedes Kind ab Beginn des Kalendermonats der Geburt,
+  - b) 119,6 € für jedes Kind ab Beginn des Kalendermonats, in dem es das 3. Lebensjahr vollendet,
+  - c) 138,8 € für jedes Kind ab Beginn des Kalendermonats, in dem es das 10. Lebensjahr vollendet,
+  - d) 162 € für jedes Kind ab Beginn des Kalendermonats, in dem es das 19. Lebensjahr vollendet;
 - 3. (Anm.: tritt mit 1.1.2018 in Kraft)
 (3) Die Familienbeihilfe erhöht sich monatlich für jedes Kind
-- 1. ab 1. Juli 2014, wenn sie
-  - a) für zwei Kinder gewährt wird, um 6,7 €,
-  - b) für drei Kinder gewährt wird, um 16,6 €,
-  - c) für vier Kinder gewährt wird, um 25,5 €,
-  - d) für fünf Kinder gewährt wird, um 30,8 €,
-  - e) für sechs Kinder gewährt wird, um 34,3 €,
-  - f) für sieben und mehr Kinder gewährt wird, um 50 €;
-- 2. (Anm.: tritt mit 1.1.2016 in Kraft)
+- 1. (Anm.: tritt mit 31.12.2015 außer Kraft)
+- 2. ab 1. Jänner 2016, wenn sie
+  - a) für zwei Kinder gewährt wird, um 6,9 €,
+  - b) für drei Kinder gewährt wird, um 17 €,
+  - c) für vier Kinder gewährt wird, um 26 €,
+  - d) für fünf Kinder gewährt wird, um 31,4 €,
+  - e) für sechs Kinder gewährt wird, um 35 €,
+  - f) für sieben und mehr Kinder gewährt wird, um 51 €;
 - 3. (Anm.: tritt mit 1.1.2018 in Kraft)
 (4) Die Familienbeihilfe erhöht sich monatlich für jedes Kind, das erheblich behindert ist,
-- 1. ab 1. Juli 2014 um 150 €;
-- 2. (Anm.: tritt mit 1.1.2016 in Kraft)
+- 1. (Anm.: tritt mit 31.12.2015 außer Kraft)
+- 2. ab 1. Jänner 2016 um 152,9 €;
 - 3. (Anm.: tritt mit 1.1.2018 in Kraft)
 (5) Als erheblich behindert gilt ein Kind, bei dem eine nicht nur vorübergehende Funktionsbeeinträchtigung im körperlichen, geistigen oder psychischen Bereich oder in der Sinneswahrnehmung besteht. Als nicht nur vorübergehend gilt ein Zeitraum von voraussichtlich mehr als drei Jahren. Der Grad der Behinderung muß mindestens 50 vH betragen, soweit es sich nicht um ein Kind handelt, das voraussichtlich dauernd außerstande ist, sich selbst den Unterhalt zu verschaffen. Für die Einschätzung des Grades der Behinderung sind § 14 Abs. 3 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, in der jeweils geltenden Fassung, und die Verordnung des Bundesministers für Arbeit, Soziales und Konsumentenschutz betreffend nähere Bestimmungen über die Feststellung des Grades der Behinderung (Einschätzungsverordnung) vom 18. August 2010, BGBl. II Nr. 261/2010, in der jeweils geltenden Fassung anzuwenden. Die erhebliche Behinderung ist spätestens nach fünf Jahren neu festzustellen, soweit nicht Art und Umfang eine Änderung ausschließen.
 (6) Der Grad der Behinderung oder die voraussichtlich dauernde Unfähigkeit, sich selbst den Unterhalt zu verschaffen, ist durch eine Bescheinigung des Bundesamtes für Soziales und Behindertenwesen auf Grund eines ärztlichen Sachverständigengutachtens nachzuweisen. Die diesbezüglichen Kosten sind aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu ersetzen.
