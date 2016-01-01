@@ -75,7 +75,7 @@ Erbringung von Leistungen und Schaffung der dafür erforderlichen Voraussetzunge
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 24/2000)
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40160156","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 17","id":"NOR40177219","since":"2016-01-01","amended_by":"BGBl. I Nr. 147/2015"} -->
 
 **Übernahme der Beamten und der Ruhe- und Versorgungsgenußempfänger**
 § 17. (1) Die bisher bei der Post- und Telegraphenverwaltung beschäftigten aktiven Beamten werden auf die Dauer ihres Dienststandes der Post und Telekom Austria Aktiengesellschaft oder ihrer Rechtsnachfolgerin oder einem der Unternehmen, die durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus der Post und Telekom Austria Aktiengesellschaft hervorgegangen sind und an denen sie oder die Post und Telekombeteiligungsverwaltungsgesellschaft direkt oder indirekt einen Anteil von mehr als 25% hält, zur Dienstleistung zugewiesen. Der Anwendungsbereich von Rechtsvorschriften des Bundes in ihrer jeweils geltenden Fassung, die auf Rechtsverhältnisse dieser Beamten abstellen, bleibt mit der Maßgabe unberührt, daß im § 24 Abs. 5 Z 2 sowie im ersten Satz des § 229 Abs. 3 des Beamten-Dienstrechtsgesetzes 1979 und jeweils im letzten Satz des § 105 Abs. 3 und 6 des Gehaltsgesetzes 1956 die Worte „im Einvernehmen mit dem Bundeskanzler”, und die Zustimmung des Bundeskanzlers oder des Bundesministers für Finanzen im § 15 des Gehaltsgesetzes 1956, im § 75 des Beamten-Dienstrechtsgesetzes 1979 und im § 68 der Reisegebührenvorschrift 1955 entfallen, soweit damit nicht Belastungen des Bundeshaushaltes verbunden sind.
@@ -122,7 +122,7 @@ Ist nach besoldungsrechtlichen Vorschriften für einen bestimmten Zeitraum trotz
 - 2. dem Bundeskanzler diejenigen mit dem Dienstverhältnis der zur Dienstleistung zugewiesenen Beamten in unmittelbarem Zusammenhang stehenden Daten anonymisiert und aggregiert zur Verfügung zu stellen, die eine wesentliche Voraussetzung der Wahrnehmung der ihm übertragenen Aufgaben im Bereich der allgemeinen Personalangelegenheiten und der finanziellen Angelegenheiten öffentlich Bediensteter bilden. Die auszuwertenden Daten und die Art der Übermittlung sind vom Bundeskanzler durch Verordnung festzulegen; und
 - 3. zur Wahrnehmung der nach Z 1 übertragenen Aufgaben die erforderlichen Daten bezüglich der davon betroffenen, zur Dienstleistung zugewiesenen Beamten dem Bundesminister für Finanzen entsprechend Z 2 zur Verfügung zu stellen. Die auszuwertenden Daten und die Art der Übermittlung sind vom Bundesminister für Finanzen durch Verordnung festzulegen.
 (7c) Ab In-Kraft-Treten dieses Bundesgesetzes von Versicherungsträgern geleistete Überweisungsbeträge sind in voller Höhe an den Bund zu überweisen. Für den Vollzug des Bundespflegegeldgesetzes ist der Versicherungsanstalt öffentlich Bediensteter Kostenersatz durch den Bund nach Maßgabe des § 23 Abs. 5 BPGG zu leisten.
-(7d) Das Unternehmen, dem der Beamte nach Abs. 1a zugewiesen ist, hat einen Anteil am Beitragsaufkommen für Versicherte gemäß § 22 B-KUVG, der einem Beitragssatz von 0,8 v.H. enspricht, an den Bund zu leisten.
+(Anm.: Abs. 7d aufgehoben durch BGBl. I Nr. 147/2015)
 (8) Die Berechnung und die Zahlbarstellung
 - 1. der Bezüge für die in Abs. 1a genannten Beamten sowie der im Pensionsrecht vorgesehenen Geldleistungen für die in Abs. 7 genannten Ruhegenußempfänger, die nach dem Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 161/1999 aus dem Dienststand ausscheiden, und deren Angehörigen und Hinterbliebenen obliegt demjenigen Unternehmen, dem sie nach Abs. 1a zugewiesen waren;
 - 2. der im Pensionsrecht vorgesehenen Geldleistungen für die in Abs. 7 genannten Ruhegenußempfänger, die vor dem Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 161/1999 aus dem Dienststand ausgeschieden sind, und ihrer Angehörigen und Hinterbliebenen obliegt der Österreichischen Post Aktiengesellschaft. Die Telekom Austria Aktiengesellschaft hat der Österreichischen Post Aktiengesellschaft 50% des nachgewiesenen Aufwands für die Berechnung und Zahlbarstellung dieser Geldleistungen zu ersetzen.
@@ -134,7 +134,7 @@ Ist nach besoldungsrechtlichen Vorschriften für einen bestimmten Zeitraum trotz
 - 5. ein Mitglied des zuständigen Senates des Bundesverwaltungsgerichts ein einem Unternehmen nach Abs. 1a zugewiesener Beamter sein muss,
 - 6. zu Mitgliedern der Senate nach Z 2 und 5 nach Möglichkeit rechtskundige Beamte der Verwendungsgruppen PT1 oder PT2 bestellt werden sollen, und
 - 7. vom jeweiligen Vorstand Disziplinaranwälte zu bestellen sind, die nach Möglichkeit rechtskundige Beamte der Verwendungsgruppen PT1 oder PT2 sein sollen.
-(Anm.: Abs. 10 aufgehoben durch BGBl. I Nr. 210/2013)
+(Anm.: Abs 10 aufgehoben durch BGBl. I Nr. 210/2013)
 
 ## § 17a
 <!-- {"label":"§ 17a","id":"NOR40160157","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
