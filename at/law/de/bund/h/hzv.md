@@ -37,7 +37,7 @@ language_status: "official"
 - 4. unter „Bachelorstudium“ jene Studien gemäß § 35 Z 1 und 1b des Hochschulgesetzes 2005, die als Voraussetzung für die Zulassung zu einem Masterstudium für die Erlangung eines Lehramtes (§ 38 Abs. 2 des Hochschulgesetzes 2005) oder der Erlangung eines Lehramtes (nach Maßgabe einer Verordnung gemäß § 8 Abs. 2 des Hochschulgesetzes 2005) dienen;
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40158232","since":"2015-01-01","amended_by":"BGBl. II Nr. 336/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40158233","since":"2016-01-01","amended_by":"BGBl. II Nr. 336/2013"} -->
 
 **2. Abschnitt**
 **Eignung**
@@ -47,44 +47,30 @@ language_status: "official"
 - 2. fachliche und künstlerische Eignung wie im Curriculum für das jeweilige Studium nach alters-, fach- oder schwerpunktspezifischen Kriterien festgelegt;
 - 3. pädagogische Eignung nach professionsorientierten Kompetenzen wie den didaktischen, sozialen, inklusiven und interkulturellen Kompetenzen, Diversitäts- und Genderkompetenzen sowie Beratungskompetenzen.
 Die Feststellung der Eignung gemäß Abs. 1 hat sich auf wissenschaftlich fundierte diagnostische Verfahren zu stützen. Diese müssen einen klaren Bezug zu den genannten Kriterien der Eignung aufweisen. Das Eignungsfeststellungsverfahren ist laufenden wissenschaftlichen Evaluierungen zu unterziehen.
-(2) Neben der allgemeinen Universitätsreife (§ 51 Abs. 1 bis 2a des Hochschulgesetzes 2005) und der allgemeinen Eignung zum Bachelorstudium gemäß Abs. 1 umfasst die besondere Eignung zum Bachelorstudium für Lehrämter im Bereich der Berufsbildung:
-- 1. Für das Lehramt für Berufsschulen:
-  - a) für die Fachgruppe I (allgemein bildende und betriebswirtschaftliche Unterrichtsgegenstände) und die Fachgruppe II (fachtheoretische Unterrichtsgegenstände) die erfolgreiche Ablegung der Reife- und Diplomprüfung einer einschlägigen berufsbildenden höheren Schule oder die erfolgreiche Ablegung einer Reifeprüfung und eine einschlägige Ausbildung,
-  - b) für die Fachgruppe III (fachpraktische Unterrichtsgegenstände) die erfolgreiche Ablegung einer einschlägigen Meisterprüfung oder eine gleichwertige einschlägige Befähigung und
-  - c) in allen Fällen die Zurücklegung einer mindestens dreijährigen einschlägigen Berufspraxis.
-- 2. Für das Lehramt für den technisch-gewerblichen Fachbereich an berufsbildenden mittleren und höheren Schulen:
-  - a) Für die Fachgruppe A (fachtheoretische Unterrichtsgegenstände) die erfolgreiche Ablegung einer Reife- und Diplomprüfung einer einschlägigen berufsbildenden höheren Schule oder die erfolgreiche Ablegung einer Reifeprüfung und eine einschlägige Ausbildung,
-  - b) für die Fachgruppe B (fachpraktische Unterrichtsgegenstände) die erfolgreiche Ablegung einer einschlägigen Meisterprüfung oder eine gleichwertige einschlägige Befähigung und
-  - c) in beiden Fällen die Zurücklegung einer einschlägigen Berufspraxis, die für Absolventinnen und Absolventen einer einschlägigen berufsbildenden höheren Schule mindestens zwei, im Übrigen mindestens drei Jahre zu umfassen hat.
-- 3. Für das Lehramt für den Fachbereich Mode und Design an berufsbildenden mittleren und höheren Schulen:
-  - a) Für die fachtheoretischen Unterrichtsgegenstände die erfolgreiche Ablegung einer Reife- und Diplomprüfung einer einschlägigen berufsbildenden höheren Schule oder die erfolgreiche Ablegung einer Reifeprüfung und eine einschlägige Ausbildung,
-  - b) für die fachpraktischen Unterrichtsgegenstände die erfolgreiche Ablegung einer einschlägigen Meisterprüfung oder eine gleichwertige einschlägige Befähigung.
-- 4. Für das Lehramt für den Fachbereich Information und Kommunikation an berufsbildenden mittleren und höheren Schulen:
-  - a) die erfolgreiche Ablegung einer Reife- und Diplomprüfung einer einschlägigen berufsbildenden höheren Schule oder
-  - b) die erfolgreiche Ablegung einer Reifeprüfung und eine gleichwertige einschlägige Befähigung.
-- 5. Für das Lehramt für den Fachbereich Ernährung an berufsbildenden mittleren und höheren Schulen:
-  - a) die erfolgreiche Ablegung einer Reife- und Diplomprüfung einer einschlägigen berufsbildenden höheren Schule oder
-  - b) die erfolgreiche Ablegung einer Reifeprüfung und eine einschlägige Ausbildung.
-- 6. Für das Lehramt für land- und forstwirtschaftliche Berufs- und Fachschulen sowie für den Fachbereich Agrar und Umwelt an höheren land- und forstwirtschaftlichen Schulen:
-  - a) Die erfolgreiche Ablegung der Reife- und Diplomprüfung einer höheren land- und forstwirtschaftlichen Lehranstalt oder
-  - b) die erfolgreiche Ablegung der Reife- und Diplomprüfung einer anderen berufsbildenden höheren Schule in Verbindung mit dem erfolgreichen Abschluss einer mindestens dreijährigen land- und forstwirtschaftlichen Fachschule oder
-  - c) die erfolgreiche Ablegung der Reifeprüfung und
-    - aa) die erfolgreiche Ausbildung zum Meister gemäß Abschnitt 4 des Land- und forstwirtschaftlichen Berufsausbildungsgesetzes, BGBl. Nr. 298/1990, oder
-    - bb) der erfolgreiche Abschluss eines einschlägigen Universitätsstudiums oder
-    - cc) der erfolgreiche Abschluss eines einschlägigen Fachhochschulstudiums.
-- 7. Für das Lehramt für fachpraktische Unterrichtsgegenstände des Fachbereiches Umwelt an berufsbildenden mittleren und höheren Schulen:
-  - a) Die erfolgreiche Ablegung der Reife- und Diplomprüfung einer höheren land- und forstwirtschaftlichen Lehranstalt oder einer anderen berufsbildenden höheren Schule oder
-  - b) die erfolgreiche Ablegung der Reifeprüfung und
-    - aa) die erfolgreiche Ausbildung zum Meister gemäß Abschnitt 4 des Land- und forstwirtschaftlichen Berufsausbildungsgesetzes, BGBl. Nr. 298/1990, oder
-    - bb) der erfolgreiche Abschluss einer mindestens dreijährigen land- und forstwirtschaftlichen Fachschule oder
-    - cc) der erfolgreiche Abschluss eines einschlägigen Universitätsstudiums oder
-    - dd) der erfolgreiche Abschluss eines einschlägigen Fachhochschulstudiums.
+(2) Neben der allgemeinen Universitätsreife (§ 51 Abs. 1 bis 2a des Hochschulgesetzes 2005) und der allgemeinen Eignung zum Bachelorstudium gemäß Abs. 1 umfasst die besondere Eignung zum Bachelorstudium für die Sekundarstufe (Berufsbildung):
+- 1. Für die Fachbereiche der dualen Berufsausbildung sowie in Technik und Gewerbe:
+  - a) für das Fächerbündel „allgemeinbildende und betriebswirtschaftliche Unterrichtsgegenstände“ die erfolgreiche Ablegung der Reife- und Diplomprüfung einer einschlägigen berufsbildenden höheren Schule oder die erfolgreiche Ablegung einer Reifeprüfung und eine einschlägige Ausbildung,
+  - b) für das Fächerbündel „fachtheoretische Unterrichtsgegenstände“ die erfolgreiche Ablegung der Reife- und Diplomprüfung einer einschlägigen berufsbildenden höheren Schule oder die erfolgreiche Ablegung einer Reifeprüfung und eine einschlägige Ausbildung oder erfolgreiche Absolvierung eines facheinschlägigen Studiums an einer postsekundären Bildungseinrichtung im Ausmaß von mindestens 240 ECTS-Credits,
+  - c) für das Fächerbündel „fachpraktische Unterrichtsgegenstände“ die erfolgreiche Ablegung einer einschlägigen Meisterprüfung oder eine gleichwertige einschlägige Befähigung sowie
+  - d) für die Fächerbündel gemäß lit. a bis c die Absolvierung einer facheinschlägigen Berufspraxis:
+    - aa) für die Absolventinnen und Absolventen einer einschlägigen berufsbildenden höheren Schule im Ausmaß von mindestens zwei Jahren,
+    - bb) im Übrigen im Ausmaß von mindestens drei Jahren;
+- 2. für den Fachbereich Mode und Design:
+  - a) für das Fächerbündel „fachtheoretische Unterrichtsgegenstände“ die erfolgreiche Ablegung einer Reife- und Diplomprüfung einer einschlägigen berufsbildenden höheren Schule oder die erfolgreiche Ablegung einer Reifeprüfung und eine einschlägige Ausbildung,
+  - b) für das Fächerbündel „fachpraktische Unterrichtsgegenstände“ die erfolgreiche Ablegung einer einschlägigen Meisterprüfung oder eine gleichwertige einschlägige Befähigung sowie
+  - c) für die Fächerbündel gemäß lit. a und b je nach Festlegung durch die Studienkommission die Absolvierung einer facheinschlägigen Berufspraxis;
+- 3. für den Fachbereich Information und Kommunikation sowie für den Fachbereich Ernährung:
+  - a) für das Fächerbündel „fachtheoretische und fachpraktische Unterrichtsgegenstände“ die erfolgreiche Ablegung einer Reife- und Diplomprüfung einer einschlägigen berufsbildenden höheren Schule oder die erfolgreiche Ablegung einer Reifeprüfung und eine gleichwertige einschlägige Befähigung sowie
+  - b) je nach Festlegung durch die Studienkommission die Absolvierung einer facheinschlägigen Berufspraxis;
+- 4. für die Fachbereiche der land- und forstwirtschaftlichen Berufsbildung sowie für den Fachbereich Agrar, Ernährung und Biologie (Umwelt):
+  - a) für das Fächerbündel „fachtheoretische und allgemeinbildende Unterrichtsgegenstände“ die erfolgreiche Ablegung einer Reifeprüfung oder einer Reife- und Diplomprüfung oder den erfolgreichen Abschluss eines einschlägigen Universitätsstudiums oder eines einschlägigen Fachhochschulstudiums,
+  - b) für das Fächerbündel „fachpraktische Unterrichtsgegenstände“ im Fachbereich Agrar die erfolgreiche Ablegung einer einschlägigen Meisterprüfung oder eine gleichwertige einschlägige Befähigung sowie
+  - c) für beide Fächerbündel je nach Festlegung der Studienkommission die Absolvierung einer facheinschlägigen Berufspraxis.
 (3) Die Studienkommissionen haben durch Verordnungen festzulegen:
 - 1. die Anforderungen an die persönliche, leistungsbezogene, fachliche, künstlerische und pädagogische Eignung gemäß Abs. 1 Z 1 bis 3,
-- 2. und 3. (Anm.: aufgehoben durch BGBl. II Nr. 336/2013)
-- 4. die Unterrichtsgegenstände den Fachgruppen gemäß Abs. 2 Z 1 bis 2 zuzuordnen;
-- 5. die Mindestdauer und Art der Berufspraxis gemäß Abs. 2 Z 1 und 2 festzulegen, wobei auf die besondere Situation von Studierenden in der Übergangsphase Bedacht zu nehmen ist
-- 6. die höheren Schulen, Ausbildungen, Meisterprüfungen, Befähigungen sowie Universitäts- und Fachhochschulstudien, die im Sinne der Z 1 bis 7 einschlägig bzw. gleichwertig sind, festzulegen.
+- 2. die Mindestdauer und Art einer allfällig erforderlichen Berufspraxis gemäß Abs. 2 Z 2 bis 4 sowie
+- 3. die höheren Schulen, Ausbildungen, Meisterprüfungen, Befähigungen sowie Universitäts- und Fachhochschulstudien, die im Sinne der Abs. 2 Z 1 bis 4 einschlägig bzw. gleichwertig sind.
+(Anm.: Z 4 bis 6 aufgehoben durch BGBl. II Nr. 336/2013)
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40087488","since":"2007-10-01"} -->
