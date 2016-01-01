@@ -219,14 +219,6 @@ Werden die dazu erforderlichen Stimmen nicht in der Gesellschafterversammlung ab
 - 6. sämtliche Mitglieder des Vorstands der übertragenden Gesellschaft und der Vorstand der übernehmenden Gesellschaft haben die Spaltung zur Aufnahme zur Eintragung beim Gericht, in dessen Sprengel ihre Gesellschaft den Sitz hat, anzumelden. Die erforderlichen Unterlagen sind der Anmeldung der übertragenden Gesellschaft beizufügen. Wird zur Durchführung der Spaltung zur Aufnahme das Nennkapital erhöht, so sind die hiefür erforderlichen Anmeldungen zur Eintragung in das Firmenbuch mit der Anmeldung der Spaltung gemäß § 12 zu verbinden;
 - 7. befinden sich alle Anteile der übertragenden Gesellschaft direkt oder indirekt in der Hand der übernehmenden Gesellschaft(en), so bedarf die Spaltung nicht der Beschlussfassung durch die Anteilsinhaber der übertragenden Gesellschaft. Findet auch in der übernehmenden Gesellschaft keine Beschlussfassung über die Spaltung zur Aufnahme statt, so darf die Eintragung der Spaltung gemäß § 14 erst erfolgen, wenn bei Aktiengesellschaften seit der Veröffentlichung oder Bereitstellung nach § 7 Abs. 1, 1a und 2 ein Monat, bei Gesellschaften mit beschränkter Haftung seit Übersendung der Unterlagen nach § 7 Abs. 4 14 Tage vergangen sind.
 
-## § 18
-<!-- {"label":"§ 18","id":"NOR12038587","since":"1996-07-01"} -->
-
-**4. Teil:**
-**Strafbestimmung**
-§ 18. (1) Mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen ist vom Gericht zu bestrafen, wer als Mitglied des Vorstands (der Geschäftsführung), als Mitglied eines Aufsichtsrats oder als Abwickler (Liquidator) einer an der Spaltung beteiligten Gesellschaft bei der Spaltung in den Unterlagen, Erklärungen und Auskünften, welche die Spaltung einschließlich der Gründung der neuen Gesellschaft und der Behandlung des Spaltungsvorgangs bei der aufnehmenden Gesellschaft betreffen, die Verhältnisse der Gesellschaft, einschließlich ihrer Beziehungen zu verbundenen Unternehmen, unrichtig wiedergibt oder erhebliche Umstände verschweigt.
-(2) Die Strafbarkeit gemäß Abs. 1 wird unter den Voraussetzungen des § 167 StGB durch tätige Reue aufgehoben.
-
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40173826","since":"2015-08-14","amended_by":"BGBl. I Nr. 112/2015"} -->
 
