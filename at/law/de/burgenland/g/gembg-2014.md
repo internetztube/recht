@@ -1125,11 +1125,11 @@ Nach Maßgabe der vorhandenen Mittel können Gemeindebediensteten für besondere
 
 **§ 87**
 **Vergütung nach § 23 des Volksgruppengesetzes**
-(1) Gemeindebedienstete, die bei einer Gemeinde beschäftigt sind, die in der auf Grund des § 2 Abs. 1 Z 3 des Volksgruppengesetzes ergangenen Verordnung angeführt sind, die die dort zugelassene Sprache einer Volksgruppe im Sinne des § 1 Abs. 2 des Volksgruppengesetzes beherrschen und diese Sprache in Vollziehung des Volksgruppengesetzes tatsächlich verwenden, gebührt auf Antrag eine monatliche Vergütung.
+(1) Gemeindebedienstete, die bei einer in der Anlage 2 zum Volksgruppengesetz - VoGrG, BGBl. Nr. 396/1976, angeführten Gemeinde beschäftigt sind, die dort zugelassene Sprache einer Volksgruppe im Sinne des § 1 Abs. 2 VoGrG beherrschen und diese Sprache in Vollziehung des VoGrG tatsächlich verwenden, gebührt auf Antrag eine monatliche Vergütung.
 (2) Die Vergütung gilt als Erschwerniszulage. Sie ist nach Art und Umfang der tatsächlichen Anwendung der Sprache gemäß Abs. 1 in Prozentsätzen der im § 52c LBBG 2001 angeführten Dienstzulage zu bemessen.
 (3) Auf den Anspruch und das Ruhen der Vergütung ist § 74 Abs. 5, 6 und 7 sinngemäß anzuwenden.
 (4) Sind - bezogen auf den Zeitraum eines Kalenderjahres - erhebliche Änderungen in den Bemessungsvoraussetzungen des Abs. 2 eingetreten, so ist die Vergütung mit Beginn des Folgejahres neu festzusetzen.
-(5) Die Abs. 1 bis 4 sind auf Gemeindebedienstete, die eine Dienstzulage gemäß § 6 Abs. 2 des Bgld. Kindergarten- und Hortedienstrechtsgesetzes beziehen, und auf Gemeindebedienstete, die die Sprache einer Volksgruppe im Sinne des Abs. 1 ausschließlich in ihrer Eigenschaft als hiefür bestellte Dolmetscherinnen oder Dolmetscher oder Übersetzerinnen oder Übersetzer verwenden, nicht anzuwenden.
+(5) Die Abs. 1 bis 4 sind auf Gemeindebedienstete, die eine Dienstzulage gemäß § 151e Abs. 1 beziehen, und auf Gemeindebedienstete, die die Sprache einer Volksgruppe im Sinne des Abs. 1 ausschließlich in ihrer Eigenschaft als hiefür bestellte Dolmetscherinnen oder Dolmetscher oder Übersetzerinnen oder Übersetzer verwenden, nicht anzuwenden.
 
 ## § 88
 <!-- {"label":"§ 88","id":"LBG40017448","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
@@ -2277,6 +2277,7 @@ Auf die am 31. Oktober 2015 in einem Dienstverhältnis zur Gemeinde stehenden Ge
 (1) Pädagogische Fachkräfte (VIIa. Hauptstück), die vor dem 1. November 2008 in einem Dienstverhältnis zu einem öffentlichen oder privaten Rechtsträger in einer Verwendung als pädagogische Fachkraft gestanden sind, gebührt - abweichend von §§ 151h und 149 Abs. 1 Z 1 - ein Urlaubsausmaß von 41 Arbeitstagen.
 (2) Auf pädagogische Fachkräfte (VIIa. Hauptstück), die im Zeitpunkt des Inkrafttretens des Gesetzes LGBl. Nr. 48/2015 dem Entlohnungsschema IIL angehören, sind anstelle des § 151c der § 90c Abs. 3 und die §§ 90h bis 90o, 90s und 91a VBG sinngemäß anzuwenden.
 (3) § 143 Abs. 4 und § 144a Abs. 3, jeweils in der Fassung des Gesetzes LGBl. Nr. 48/2015, sind auf Freizeitpädagoginnen und Freizeitpädagogen (VII. Hauptstück), deren Dienstverhältnis zur Gemeinde bereits vor dem 1. Jänner 2016 begonnen hat, nicht anzuwenden.
+(4) Auf pädagogische Fachkräfte ist das VIIa. Hauptstück mit jenen Abweichungen anzuwenden, die für sie dienstvertraglich am 31. Dezember 2015 gegolten haben.
 
 ## § 158
 <!-- {"label":"§ 158","id":"LBG40017473","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
