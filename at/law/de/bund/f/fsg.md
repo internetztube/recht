@@ -220,7 +220,7 @@ Diese Bestimmungen gelten auch für den Fall, dass der Betreffende bei Erwerb de
 (3) Wurde die Lenkberechtigung auf mehr als 18 Monate entzogen, so ist die zweite Ausbildungsphase nach einer eventuellen Wiedererteilung der Lenkberechtigung zu durchlaufen, sofern sie nicht bereits im Rahmen der Ersterteilung der Lenkberechtigung absolviert wurde.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40147653","since":"2013-02-26","amended_by":"BGBl. I Nr. 43/2013"} -->
+<!-- {"label":"§ 5","id":"NOR40172235","since":"2016-01-01","amended_by":"BGBl. I Nr. 74/2015"} -->
 
 **Verfahren bei der Erteilung einer Lenkberechtigung**
 § 5. (1) Ein Antrag auf Erteilung einer Lenkberechtigung darf nur gestellt werden, wenn der Antragsteller
@@ -228,7 +228,7 @@ Diese Bestimmungen gelten auch für den Fall, dass der Betreffende bei Erwerb de
 - 2. das für die Absolvierung der Fahrausbildung erforderliche Mindestalter (§ 6 Abs. 2) erreicht hat und
 - 3. noch keine Lenkberechtigung für die angestrebte Klasse besitzt.
 Der Bewerber um eine Lenkberechtigung hat den Antrag auf Erteilung einer Lenkberechtigung und Ausdehnung einer Lenkberechtigung auf andere Klassen bei der von ihm besuchten Fahrschule seiner Wahl mit Sitz im Bundesgebiet einzubringen. Die Fahrschule hat den Antrag unverzüglich, spätestens am nächsten Arbeitstag im Führerscheinregister zu erfassen. Mit Erfassen des Antrages im Führerscheinregister durch die Fahrschule gilt der Antrag als eingelangt. Über diesen Antrag hat die Behörde zu entscheiden, in deren Sprengel die vom Antragsteller besuchte Fahrschule ihren Sitz hat. In den Fällen, in denen für die Erteilung einer Lenkberechtigung eine Ausbildung in der Fahrschule nicht zwingend vorgeschrieben ist oder bei Anträgen auf Eintragung des Zahlencodes 111 hat der Antragsteller den Antrag bei einer Führerscheinbehörde seiner Wahl einzubringen.
-(2) Ein Wohnsitz in Österreich gemäß Abs. 1 Z 1 liegt vor, wenn sich die betreffende Person aufgrund ihrer persönlichen und – sofern vorhanden – beruflichen Bindungen innerhalb der letzten zwölf Monate nachweislich während mindestens 185 Tagen in Österreich aufgehalten hat oder glaubhaft macht, dass sie beabsichtigt, sich für mindestens 185 Tage in Österreich aufzuhalten. Als Wohnsitz eines Führerscheinwerbers oder besitzers, dessen berufliche Bindungen in einem anderen Staat als seine persönlichen Bindungen liegen, gilt unabhängig von der 185-tägigen Frist der Ort der persönlichen Bindungen, sofern er regelmäßig dorthin zurückkehrt.
+(2) Ein Wohnsitz in Österreich gemäß Abs. 1 Z 1 liegt vor, wenn sich die betreffende Person aufgrund ihrer persönlichen und – sofern vorhanden – beruflichen Bindungen innerhalb der letzten zwölf Monate nachweislich während mindestens 185 Tagen in Österreich aufgehalten hat oder glaubhaft macht, dass sie beabsichtigt, sich für mindestens 185 Tage in Österreich aufzuhalten. Als Wohnsitz eines Führerscheinwerbers oder besitzers, dessen berufliche Bindungen in einem anderen Staat als seine persönlichen Bindungen liegen, gilt unabhängig von der 185-tägigen Frist der Ort der persönlichen Bindungen, sofern er regelmäßig dorthin zurückkehrt. Auch wenn die Person nicht regelmäßig an den Ort der persönlichen Bindungen zurückkehrt, gilt der Ort der persönlichen Bindungen als Wohnsitz, wenn sich die Person in dem anderen Staat nur zur Ausführung eines Auftrages von bestimmter Dauer aufhält. Der Besuch einer Universität oder einer Schule hat keine Verlegung des Wohnsitzes zur Folge.
 (3) Die Behörde kann bei festgestellten Mängeln gegenüber der Fahrschule Anordnungen hinsichtlich der Entgegennahme der Anträge, Eintragungen der Daten im Führerscheinregister und anderer mit der Abwicklung des Erteilungsverfahrens in Zusammenhang stehender Angelegenheiten treffen. Die Fahrschule hat den Anordnungen der Behörde unverzüglich zu entsprechen.
 (4) Die Lenkberechtigung ist zu erteilen, wenn das in den §§ 6 bis 11 angeführte Verfahren ergibt, dass die Voraussetzungen für die Erteilung vorliegen. Sind seit der Einbringung des Antrages auf Erteilung der angestrebten Lenkberechtigung mehr als 18 Monate verstrichen, so hat die Behörde neuerlich zu prüfen, ob der Antragsteller verkehrszuverlässig ist.
 (5) Die Lenkberechtigung ist, soweit dies auf Grund des ärztlichen Gutachtens oder wegen der Art der Lenkberechtigung nach den Erfordernissen der Verkehrssicherheit nötig ist, unter den entsprechenden Befristungen, Auflagen oder zeitlichen, örtlichen oder sachlichen Beschränkungen der Gültigkeit zu erteilen (§ 8 Abs. 3 Z 2). Personen, die nach dem ärztlichen Gutachten „beschränkt geeignet“ sind, darf nur eine eingeschränkte Lenkberechtigung erteilt werden, die ausschließlich zum Lenken eines oder mehrerer, auf Grund der Beobachtungsfahrt bestimmter Ausgleichkraftfahrzeuge berechtigt (§ 9 Abs. 5). Die aufgrund des ärztlichen Gutachtens erforderlichen Befristungen, Beschränkungen oder Auflagen sind dem Antragsteller von der Behörde zur Kenntnis zu bringen.
@@ -236,7 +236,7 @@ Der Bewerber um eine Lenkberechtigung hat den Antrag auf Erteilung einer Lenkber
 (7) Vor der Erteilung einer Lenkberechtigung an einen Antragsteller aus einem anderen EWR-Staat, der seinen Wohnsitz (Abs. 1 Z 1) nach Österreich verlegt hat, hat sich die Behörde durch Anfrage bei der zuständigen Behörde des Herkunftstaates des Antragstellers zu vergewissern, dass dieser keine Lenkberechtigung für die betreffende Klasse besitzt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40129878","since":"2013-01-19","amended_by":"BGBl. I Nr. 61/2011"} -->
+<!-- {"label":"§ 6","id":"NOR40172236","since":"2016-01-01","amended_by":"BGBl. I Nr. 74/2015"} -->
 
 **2. Abschnitt**
 **Voraussetzungen für die Erteilung einer Lenkberechtigung**
@@ -245,7 +245,8 @@ Der Bewerber um eine Lenkberechtigung hat den Antrag auf Erteilung einer Lenkber
 - 1. Klasse AM: vollendetes 15. Lebensjahr,
 - 2. Klasse A1: vollendetes 16. Lebensjahr,
 - 3. Klasse A2: vollendetes 18. Lebensjahr,
-- 4. Klasse A: vollendetes 20. Lebensjahr bei vorangegangenem zweijährigem Besitz der Klasse A2,
+- 4. Klasse A: vollendetes 20. Lebensjahr bei vorangegangenem zweijährigem Besitz der Klasse A2 – ausgenommen dreirädrige Kraftfahrzeuge mit einer Leistung von mehr als 15 kW,
+- 4a. Klasse A: vollendetes 21. Lebensjahr für dreirädrige Kraftfahrzeuge mit einer Leistung von mehr als 15 kW – ein Verstoß gegen diese Bestimmung stellt keine Übertretung nach § 1 Abs. 3 dar,
 - 5. Klasse A: vollendetes 24. Lebensjahr ohne vorangegangenem zweijährigem Besitz der Klasse A2,
 - 6. Klasse B: vollendetes 18. Lebensjahr, ausgenommen im Fall des § 19,
 - 7. Klassen BE, C1 und C1E: vollendetes 18. Lebensjahr,
@@ -450,7 +451,7 @@ und auf Verlangen die entsprechenden Dokumente den gemäß § 35 Abs. 2 zuständ
 (5) Der Bundesminister für Verkehr, Innovation und Technologie hat durch Verordnung für die Ausstellung eines Führerscheines gemäß Abs. 3 festzusetzen, in welchem Berechtigungsumfang jene ausländischen Führerscheine umzuschreiben sind, die nicht der Richtlinie des Rates Nr. 91/439/EWG entsprechen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40172242","since":"2015-10-01","amended_by":"BGBl. I Nr. 74/2015"} -->
+<!-- {"label":"§ 16","id":"NOR40172287","since":"2016-01-01","amended_by":"BGBl. I Nr. 74/2015"} -->
 
 **Führerscheinregister – Allgemeines**
 § 16. (1) Verfahren und Amtshandlungen nach diesem Bundesgesetz, die Administration des Sachverständigenwesens, zu leistende Vergütungen für die Fahrprüfung sowie die Erfassung der Fahrschulen, sachverständigen Ärzte und verkehrspsychologischen Untersuchungsstellen sind mittels automationsunterstützter Datenverarbeitung in Form des Führerscheinregisters durchzuführen. Das Führerscheinregister ist als Informationsverbund (§ 50 DSG) zu führen. Auftraggeber im Sinne des § 4 Z 4 des Datenschutzgesetzes, BGBl. I Nr. 165/1999, sind die Behörden, Betreiber ist das Bundesministerium für Verkehr, Innovation und Technologie. Das Bundesministerium für Verkehr, Innovation und Technologie hat das Führerscheinregister bei der Bundesrechenzentrum GmbH zu führen.
@@ -992,7 +993,7 @@ Im Bestellungsdekret ist insbesondere festzuhalten, für welche Klassen der Fahr
 - 10. die Voraussetzungen um als Fahrprüferprüfer und/oder als Auditor herangezogen zu werden.
 
 ## § 34b
-<!-- {"label":"§ 34b","id":"NOR40172258","since":"2015-10-01","amended_by":"BGBl. I Nr. 74/2015"} -->
+<!-- {"label":"§ 34b","id":"NOR40172288","since":"2016-01-01","amended_by":"BGBl. I Nr. 74/2015"} -->
 
 **Persönliche Voraussetzungen der Fahrprüfer**
 § 34b. (1) Zum Fahrprüfer für die Klasse B darf nur bestellt werden, wer
@@ -1153,7 +1154,7 @@ Die Eintragung zusätzlicher Berechtigungen auf bestehenden Dokumenten von Moped
 (11) Bewilligungen zur Durchführung von Ausbildungsfahrten, die vor dem 1. März 2013 erteilt wurden, bleiben weiterhin gültig. Anträge auf Erteilung einer Bewilligung von Ausbildungsfahrten gemäß § 19, die vor dem 1. März eingebracht wurden, sind nach der bis zu diesem Zeitpunkt geltenden Rechtslage zu Ende zu führen.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40129887","since":"2013-01-19","amended_by":"BGBl. I Nr. 61/2011"} -->
+<!-- {"label":"§ 41a","id":"NOR40172261","since":"2016-01-01","amended_by":"BGBl. I Nr. 74/2015"} -->
 
 **Übergangsbestimmungen und bisher erworbene Rechte im Rahmen der Umsetzung der Richtlinie 2006/126/EG**
 § 41a. (1) Eine Lenkberechtigung für die Vorstufe A, die vor dem 19. Jänner 2013 erteilt wurde, gilt nach dem 19. Jänner 2013 als Lenkberechtigung für die Klasse A2.
@@ -1171,6 +1172,9 @@ Im Fall einer Wiedererteilung der Lenkberechtigung gehen die vor dem 19. Jänner
 (9) Vor dem 19. Jänner 2013 bereits bestellte Fahrprüfer sind vom Nachweis der Grundausbildung sowie von der Verpflichtung zur Ablegung einer Befähigungsprüfung zum Fahrprüfer für jene Klasse(n) ausgenommen, für die sie bereits vor dem 19. Jänner 2013 zum Fahrprüfer bestellt wurden. Sie unterliegen jedoch den Vorschriften der Weiterbildung der Fahrprüfer und haben daher bis spätestens zum 19. Jänner 2015 die erste theoretische Weiterbildung und bis spätestens zum 19. Jänner 2018 die erste praktische Weiterbildung nachzuweisen.
 (10) Verfahren zur Ausstellung von Mopedausweisen, die vor dem 19. Jänner 2013 anhängig waren, sind bis zum 30. April 2013 nach der bis 19. Jänner 2013 geltenden Rechtslage zu Ende zu führen. In diesen Fällen ist jedoch nicht ein Mopedausweis auszustellen, sondern eine Lenkberechtigung für die Klasse AM zu erteilen. Die Daten gemäß § 16a Abs. 1 Z 7 über Mopedausweise die vor dem 19. Jänner 2013 ausgestellt wurden, sind auch noch nach dem 19. Jänner 2013 im Führerscheinregister einzutragen.
 (11) Personen, die vor dem 19. Jänner 2013 zum Lenken von Invalidenkraftfahrzeugen berechtigt waren, dürfen diese Berechtigung auch nach dem 19. Jänner 2013 unter den bis dahin geltenden Bedingungen ausüben. Liegen die Voraussetzungen des § 15 Abs. 2 vor, so ist dem Betreffenden ein Führerschein für die Klasse AM auszustellen.
+(12) Verfahren auf Erteilung der Lenkberechtigung, die vor dem 1. Oktober 2015 anhängig waren, sind nach der bis dahin geltenden Rechtslage zu Ende zu führen. Verfahren auf Entziehung der Lenkberechtigung, die vor dem 1. Oktober 2015 anhängig waren und bei denen nunmehr vom Fehlen eines Wohnsitzes (§ 5 Abs. 1 Z 1) auszugehen ist, sind einzustellen und ist stattdessen gemäß § 30 Abs. 1 vorzugehen.
+(13) § 6 Abs. 1 Z 4a ist nur anzuwenden, wenn der Lenker die Lenkberechtigung für die Klasse A nach dem 1. Jänner 2016 erworben hat.
+(14) Fahrprüfer die bis zum 19. Jänner 2013 Fahrprüfungen für die Klasse D und DE abgenommen haben, dürfen auch weiterhin Fahrprüfungen für Klasse D(DE) und D1(D1E) abnehmen, auch wenn sie nicht die in § 34b Abs. 3 dritter Satz genannte Prüfberechtigung besitzen. Das gilt auch für die Wiederbestellung solcher Fahrprüfer. Fahrprüfer, die nach dem 19. Jänner 2013 bis zum 1. Jänner 2016 zum Fahrprüfer für die Klasse CE bestellt wurden und die (weiterhin) Fahrprüfungen für die Klasse D(DE) und D1(D1E) abnehmen wollen, müssen ab dem 1. Juni 2016 im Besitz der Prüfberechtigung für die Klasse DE sein.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12157963","since":"1997-11-01"} -->
