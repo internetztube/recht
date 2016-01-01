@@ -97,7 +97,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (4) Kein Anspruch auf Familienbeihilfe besteht für Kinder, für die Anspruch auf eine gleichartige ausländische Beihilfe besteht. Die Gewährung einer Ausgleichszahlung (§ 4 Abs. 2) wird dadurch nicht ausgeschlossen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40176588","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 6","id":"NOR40209076","since":"2016-01-01","amended_by":"BGBl. I Nr. 77/2018"} -->
 
 § 6. (1) Anspruch auf Familienbeihilfe haben auch minderjährige Vollwaisen, wenn
 - a) sie im Inland einen Wohnsitz oder ihren gewöhnlichen Aufenthalt haben,
@@ -107,7 +107,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 - a) das 24. Lebensjahr noch nicht vollendet haben und für einen Beruf ausgebildet werden oder in einem erlernten Beruf in einer Fachschule fortgebildet werden, wenn ihnen durch den Schulbesuch die Ausübung ihres Berufes nicht möglich ist. § 2 Abs. 1 lit. b zweiter bis letzter Satz sind anzuwenden; oder
 - b) das 24. Lebensjahr noch nicht vollendet haben, für die Zeit zwischen dem Abschluss der Schulausbildung und dem Beginn einer weiteren Berufsausbildung, wenn die weitere Berufsausbildung zum frühestmöglichen Zeitpunkt nach Abschluss der Schulausbildung begonnen wird, oder
 - c) das 24. Lebensjahr noch nicht vollendet haben, für die Zeit zwischen Beendigung des Präsenz- oder Zivildienstes und dem Beginn oder der Fortsetzung der Berufsausbildung, wenn die Berufsausbildung zum frühestmöglichen Zeitpunkt nach dem Ende des Präsenz- oder Ausbildungs- oder Zivildienstes begonnen oder fortgesetzt wird, oder
-- d) wegen einer vor Vollendung des 21. Lebensjahres oder während einer späteren Berufsausbildung, jedoch spätestens vor Vollendung des 25. Lebensjahres, eingetretenen körperlichen oder geistigen Behinderung voraussichtlich dauernd außerstande sind, sich selbst den Unterhalt zu verschaffen, und sich in keiner Anstaltspflege befinden, oder
+- d) wegen einer vor Vollendung des 21. Lebensjahres oder während einer späteren Berufsausbildung, jedoch spätestens vor Vollendung des 25. Lebensjahres, eingetretenen körperlichen oder geistigen Behinderung voraussichtlich dauernd außerstande sind, sich selbst den Unterhalt zu verschaffen, und deren Unterhalt nicht zur Gänze aus Mitteln der Kinder- und Jugendhilfe oder nicht zur Gänze aus öffentlichen Mitteln zur Sicherung des Lebensunterhaltes und des Wohnbedarfes getragen wird, sofern die Vollwaise nicht einen eigenständigen Haushalt führt; dies gilt nicht für Vollwaisen, die Personen im Sinne des § 1 Z 3 und Z 4 des Strafvollzugsgesetzes, BGBl. Nr. 144/1969, sind, sofern die Bestimmungen des Strafvollzugsgesetzes, BGBl. Nr. 144/1969, auf sie Anwendung finden, oder
 (Anm.: lit. e aufgehoben durch BGBl. I Nr. 111/2010)
 - f) In dem Monat, in dem sie das 24. Lebensjahr vollenden, den Präsenz- oder Ausbildungsdienst oder Zivildienst leisten oder davor geleistet haben, bis längstens zur Vollendung des 25. Lebensjahres, sofern sie nach Ableistung des Präsenz- oder Ausbildungsdienstes oder Zivildienstes für einen Beruf ausgebildet oder in einem erlernten Beruf in einer Fachschule fortgebildet werden, wenn ihnen durch den Schulbesuch die Ausübung ihres Berufes nicht möglich ist; Vollwaisen die eine in § 3 des Studienförderungsgesetzes 1992 genannte Einrichtung besuchen, jedoch nur im Rahmen der in § 2 Abs. 1 lit. b vorgesehenen Studiendauer. Diese Regelung findet in Bezug auf jene Vollwaisen keine Anwendung, für die vor Vollendung des 24. Lebensjahres Familienbeihilfe nach lit. k gewährt wurde und die nach § 12c des Zivildienstgesetzes nicht zum Antritt des ordentlichen Zivildienstes herangezogen werden,
 - g) erheblich behindert sind (§ 8 Abs. 5), das 25. Lebensjahr noch nicht vollendet haben und für einen Beruf ausgebildet oder in einem erlernten Beruf in einer Fachschule fortgebildet werden, wenn ihnen durch den Schulbesuch die Ausübung ihres Berufes nicht möglich ist; § 2 Abs. 1 lit. b zweiter bis letzter Satz sind nicht anzuwenden,
@@ -127,7 +127,8 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 - b) Entschädigungen aus einem anerkannten Lehrverhältnis,
 - c) Waisenpensionen und Waisenversorgungsgenüsse.
 (4) Als Vollwaisen gelten Personen, deren Vater verstorben, verschollen oder nicht festgestellt und deren Mutter verstorben, verschollen oder unbekannt ist.
-(5) Kinder, deren Eltern ihnen nicht überwiegend Unterhalt leisten und die sich nicht auf Kosten der Jugendwohlfahrtspflege oder der Sozialhilfe in Heimerziehung befinden, haben unter denselben Voraussetzungen Anspruch auf Familienbeihilfe, unter denen eine Vollwaise Anspruch auf Familienbeihilfe hat (Abs. 1 bis 3).
+(5) Kinder, deren Eltern ihnen nicht überwiegend Unterhalt leisten und deren Unterhalt nicht zur Gänze aus Mitteln der Kinder- und Jugendhilfe oder nicht zur Gänze aus öffentlichen Mitteln zur Sicherung des Lebensunterhaltes und des Wohnbedarfes getragen wird, haben unter denselben Voraussetzungen Anspruch auf Familienbeihilfe, unter denen eine Vollwaise Anspruch auf Familienbeihilfe hat (Abs. 1 bis 3). Erheblich behinderte Kinder im Sinne des § 2 Abs. 1 lit. c, deren Eltern ihnen nicht überwiegend den Unterhalt leisten und die einen eigenständigen Haushalt führen, haben unter denselben Voraussetzungen Anspruch auf Familienbeihilfe, unter denen eine Vollwaise Anspruch auf Familienbeihilfe hat (Abs. 1 und 3).
+(6) § 6 Abs. 5 gilt nicht für Personen im Sinne des § 1 Z 3 und Z 4 des Strafvollzugsgesetzes, BGBl. Nr. 144/1969, sofern die Bestimmungen des Strafvollzugsgesetzes, BGBl. Nr. 144/1969, auf sie Anwendung finden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12095367","since":"1968-01-01"} -->
@@ -135,7 +136,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 § 7. Für ein Kind wird Familienbeihilfe nur einer Person gewährt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40163691","since":"2014-08-02","amended_by":"BGBl. I Nr. 53/2014"} -->
+<!-- {"label":"§ 8","id":"NOR40163692","since":"2016-01-01","amended_by":"BGBl. I Nr. 53/2014"} -->
 
 § 8. (1) Der einer Person zustehende Betrag an Familienbeihilfe bestimmt sich nach der Anzahl und dem Alter der Kinder, für die ihr Familienbeihilfe gewährt wird.
 (2) Die Familienbeihilfe beträgt monatlich
