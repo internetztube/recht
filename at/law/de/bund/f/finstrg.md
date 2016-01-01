@@ -208,6 +208,7 @@ Hiebei genügt es, wenn der Vorwurf zwar nicht den Eigentümer des Gegenstands, 
 § 22. (1) Hat jemand durch eine Tat oder durch mehrere selbständige Taten Finanzvergehen und strafbare Handlungen anderer Art begangen und wird über diese vom Gericht gleichzeitig erkannt, so sind die Strafen für die Finanzvergehen nach Maßgabe des § 21 gesondert von den Strafen für die anderen strafbaren Handlungen zu verhängen.
 (2) Ist ein Finanzvergehen auf betrügerische Weise oder durch Täuschung begangen worden, so ist die Tat ausschließlich nach diesem Bundesgesetz zu ahnden.
 (3) Sind von einem Täter Finanzvergehen und im Zusammenhang damit strafbare Handlungen nach § 223 StGB oder § 293 StGB begangen worden, so sind ausschließlich die Finanzvergehen zu ahnden.
+(4) Hat jemand strafbare Handlungen nach §§ 163a oder 163b StGB ausschließlich im Zusammenhang mit einer Abgabenhinterziehung (§ 33) begangen, indem er eine wesentliche Information wirtschaftlich nachteilig falsch oder unvollständig darstellt, so ist nur das Finanzvergehen zu bestrafen.
 
 ## Art. 1 § 23
 <!-- {"label":"Art. 1 § 23","id":"NOR40123212","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
@@ -1941,6 +1942,11 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 
 **Zum 11. Hauptstück**
 § 202a. Vor einer Mitteilung nach den §§ 200 Abs. 4, 201 Abs. 4 oder 203 Abs. 3 StPO hat die Staatsanwaltschaft oder das Gericht die Finanzstrafbehörde zu hören.
+
+## Art. 1 § 203
+<!-- {"label":"Art. 1 § 203","id":"NOR40178612","since":"2016-01-01","amended_by":"BGBl. I Nr. 163/2015"} -->
+
+§ 203. Ein Vorgehen nach §§ 198 bis 209 StPO und nach § 19 VbVG ist in Finanzstrafsachen vorbehaltlich der Sonderbestimmungen für Jugendstrafsachen (§ 24) nicht zulässig.
 
 ## Art. 1 § 205
 <!-- {"label":"Art. 1 § 205","id":"NOR40143698","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
