@@ -32,32 +32,30 @@ language_status: "official"
 (8) Haftungen von außerbudgetären Einheiten des Bundes gemäß Abs. 2 Z 2, für die eine Schadloshaltungsverpflichtung des Bundes gemäß Abs. 2 Z 1 besteht, sind nicht auf den Gesamtbetrag gemäß Abs. 3 Z 2 anzurechnen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40134823","since":"2012-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40176561","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Verfahren**
 § 2. (1) Bei Haftungsübernahmen gemäß § 1 Abs. 2 Z 1 bestimmen sich das Verfahren bei Haftungsübernahmen, die Bildung von Risikovorsorgen und die Berichtspflichten gegenüber dem Nationalrat nach den Vorschriften des Bundeshaushaltsgesetzes und der diesbezüglichen Verordnungen oder nach den Vorschriften der Bundesgesetze, die die jeweilige Bundeshaftung regeln.
 (2) Bei Haftungsübernahmen gemäß § 1 Abs. 2 Z 2 bestimmen sich das Verfahren bei Haftungsübernahmen und die Bildung von Risikovorsorgen nach den zivilrechtlichen, gesellschaftsrechtlichen und unternehmensrechtlichen Vorschriften.
-(3) Der Bundesminister für Finanzen hat dem mit der Vorberatung von Bundesfinanzgesetzen betrauten Ausschuss des Nationalrates jeweils bis zum 30. September eines jeden Jahres einen Bericht über die Haftungsübernahmen gemäß § 1 Abs. 2 Z 2 des Vorjahres vorzulegen.
-(4) Im Bundesrechnungsabschluss sind der Gesamtrahmen gemäß § 1 Abs. 1 sowie die Gesamtrahmen gemäß § 1 Abs. 3 Z 1 und Z 2 dem Ausnützungsstand der Haftungen gemäß § 1 Abs. 2 Z 1 und Z 2 gegenüberzustellen.
+(3) Im Bundesrechnungsabschluss sind der Gesamtrahmen gemäß § 1 Abs. 1 sowie die Gesamtrahmen gemäß § 1 Abs. 3 Z 1 und Z 2 dem Ausnützungsstand der Haftungen gemäß § 1 Abs. 2 Z 1 und Z 2 gegenüberzustellen. Darüber hinaus sind im Bundesrechnungsabschluss jene außerbudgetären Einheiten des Bundes, die Haftungen gemäß § 1 Abs. 2 Z 2 übernommen haben, sowie die jeweiligen Stände dieser Haftungen darzustellen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40134824","since":"2012-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40176562","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Meldepflichten**
-§ 3. (1) Der Bundesminister für Finanzen hat jährlich bis zum 31. Oktober durch Verordnung alle außerbudgetären Einheiten des Bundes, die dem Sektor Staat zugehören und im Verantwortungsbereich des Bundes liegen, festzulegen. Bei der Festlegung der Zugehörigkeit zum Verantwortungsbereich des Bundes sind insbesondere gesetzlich festgelegte Finanzierungsverpflichtungen des Bundes, Finanzierungsgarantien des Bundes und Beteiligungen des Bundes zu berücksichtigen.
+§ 3. (1) Der Bundesminister für Finanzen hat jährlich bis zum 30. November durch Verordnung alle außerbudgetären Einheiten des Bundes, die dem Sektor Staat zugehören und im Verantwortungsbereich des Bundes liegen, festzulegen. Bei der Festlegung der Zugehörigkeit zum Verantwortungsbereich des Bundes sind insbesondere gesetzlich festgelegte Finanzierungsverpflichtungen des Bundes, Finanzierungsgarantien des Bundes und Beteiligungen des Bundes zu berücksichtigen.
 (2) In den der Aufnahme in die Verordnung folgenden Jahren sind sämtliche bestehenden und neu eingegangenen Haftungen dieser außerbudgetären Einheiten des Bundes auf den Gesamtbetrag gemäß § 1 Abs. 3 Z 2 anzurechnen.
 (3) Außerbudgetäre Einheiten des Bundes, die in die Verordnung gemäß Abs. 1 aufgenommen wurden, haben der Bundesanstalt „Statistik Österreich“ in elektronischer Form
-- 1. bis spätestens 31. März eines jeden Jahres den Gesamtstand ihrer Haftungen gemäß § 1 Abs. 2 Z 2 zum Stichtag 31. Dezember des Vorjahres gegliedert nach Haftungsart zu melden,
-- 2. bis spätestens 30. November eines jeden Jahres eine Vorschau des Gesamthöchststandes ihrer Haftungen gemäß § 1 Abs. 2 Z 2 für das Folgejahr zu melden und
+- 1. bis spätestens 31. Jänner eines jeden Jahres den Gesamtstand ihrer Haftungen gemäß § 1 Abs. 2 Z 2 zum Stichtag 31. Dezember des Vorjahres gegliedert nach Haftungsart zu melden,
+- 2. bis spätestens 31. Jänner eines jeden Jahres eine Vorschau des Gesamthöchststandes ihrer Haftungen gemäß § 1 Abs. 2 Z 2 für das jeweilige Jahr zu melden und
 - 3. unverzüglich jede 10 %, zumindest jedoch eine Million Euro, übersteigende Überschreitung ihrer gemeldeten Vorschau gemäß Z 2 bekanntzugeben.
-(4) Wird eine außerbudgetäre Einheit des Bundes neu in die Verordnung aufgenommen, hat sie die Meldung gemäß Abs. 3 Z 2 bereits im Jahr ihrer Aufnahme in die Verordnung zu erstatten.
-(5) Wird eine außerbudgetäre Einheit des Bundes aus der Verordnung gestrichen, sind sämtliche bestehenden und neu eingegangenen Haftungen bis zum 31. Dezember des Jahres, in dem die Streichung erfolgt ist, auf den Gesamtbetrag gemäß § 1 Abs. 3 Z 2 anzurechnen. Die Meldungen gemäß Abs. 3 Z 3 sind in diesem Jahr, die Meldung gemäß Abs. 3 Z 1 auch noch im Folgejahr zu erstatten.
+(4) Wird eine außerbudgetäre Einheit des Bundes aus der Verordnung gestrichen, sind sämtliche bestehenden und neu eingegangenen Haftungen bis zum 31. Dezember des Jahres, in dem die Streichung erfolgt ist, auf den Gesamtbetrag gemäß § 1 Abs. 3 Z 2 anzurechnen. Die Meldungen gemäß Abs. 3 Z 3 sind in diesem Jahr, die Meldung gemäß Abs. 3 Z 1 auch noch im Folgejahr zu erstatten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40134825","since":"2012-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40176563","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 § 4. (1) Die Bundesanstalt „Statistik Österreich“ hat jährlich zum Stichtag 30. Juni eine Liste sämtlicher außerbudgetären Einheiten des Bundes, die dem Sektor Staat zugehören und im Verantwortungsbereich des Bundes liegen, zu erstellen und diese bis spätestens 31. August eines jeden Jahres dem Bundesminister für Finanzen zu übermitteln.
-(2) Die Bundesanstalt „Statistik Österreich“ hat dem Bundesminister für Finanzen bis spätestens 31. Mai die erforderlichen Daten für den Bericht gemäß § 2 Abs. 3 und für die Aufnahme in den Bundesrechnungsabschluss gemäß § 2 Abs. 4 zu übermitteln.
+(2) Die Bundesanstalt „Statistik Österreich“ hat dem Bundesminister für Finanzen bis spätestens 20. März die erforderlichen Daten für die Aufnahme in den Bundesrechnungsabschluss gemäß § 2 Abs. 3 zu übermitteln.
 (3) Art und Zeitpunkt der Übermittlung der Daten gemäß § 3 Abs. 3 Z 2 und 3 an den Bundesminister für Finanzen, deren Aufbereitung sowie der der Bundesanstalt „Statistik Österreich“ dafür gebührende Kostenersatz bestimmt sich nach einer zwischen der Bundesanstalt „Statistik Österreich“ und dem Bundesminister für Finanzen abzuschließenden Vereinbarung.
 (4) Die gemäß § 3 Abs. 3 oder in anderer Form erhobenen Daten zu Haftungen gemäß § 1 Abs. 2 Z 2 dürfen dem Bundesminister für Finanzen auch in personenbezogener Form übermittelt werden. Die Übermittlung kann auch elektronisch erfolgen. Meldungen gemäß § 3 Abs. 3 Z 1 bis 3 dürfen durch die Bundesanstalt „Statistik Österreich“ nicht veröffentlicht werden.
 (5) Unter dem Begriff Daten gemäß Abs. 2 bis 4 sind
@@ -73,12 +71,13 @@ zu verstehen.
 § 5. Wer seinen in § 3 Abs. 3 bis 5 oder § 6 Abs. 3 normierten Meldeverpflichtungen nicht vollständig oder fristgerecht nachkommt, oder wer wissentlich unrichtige Angaben macht, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde – im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion – mit Geldstrafe bis zu 10 000 Euro zu bestrafen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40134827","since":"2012-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40176564","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Übergangsbestimmungen**
 § 6. (1) Die Bundesanstalt „Statistik Österreich“ hat die Liste gemäß § 4 Abs. 1 zum Stichtag 30. Juni 2011 binnen 14 Tagen nach Kundmachung dieses Bundesgesetzes zu übermitteln.
 (2) Die erstmalige Erlassung der Verordnung gemäß § 3 Abs. 1 hat bis spätestens 31. Jänner 2012 zu erfolgen.
 (3) Die erstmalige Meldung der in die Verordnung aufgenommenen außerbudgetären Einheiten des Bundes gemäß § 3 Abs. 3 Z 2 hat binnen vier Wochen nach Inkrafttreten der Verordnung gemäß § 3 Abs. 1 zu erfolgen.
+(4) Die Meldung der Vorschau gemäß § 3 Abs. 3 Z 2 in der Fassung des Budgetbegleitgesetzes 2016, BGBl. I Nr. 144/2015, hat erstmals für das Jahr 2017 bis spätestens 31. Jänner 2017 zu erfolgen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40134828","since":"2012-01-01"} -->
