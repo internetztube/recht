@@ -132,14 +132,14 @@ language_status: "official"
 (2) Für Zustellungen durch die Post sind Briefumschläge mit Rückschein nur dann zu verwenden, wenn ein Nachweis der Zustellung benötigt wird oder zu eigenen Handen zuzustellen ist.
 
 ## Art. 1 § 14
-<!-- {"label":"Art. 1 § 14","id":"NOR40094318","since":"2008-01-01","amended_by":"BGBl. II Nr. 396/2007"} -->
+<!-- {"label":"Art. 1 § 14","id":"NOR40176360","since":"2016-01-01","amended_by":"BGBl. II Nr. 388/2015"} -->
 
 **Berichte**
 § 14. (1) Berichte nach §§ 8 und 8a StAG sind schriftlich und im Dienstweg zu erstatten. Sie bedürfen in jedem Fall der Genehmigung des Leiters der Staatsanwaltschaft.
 (2) Ist es aus besonderen Gründen zweckmäßig, so ist vor der schriftlichen Berichterstattung nach Rücksprache mit dem Leiter der Staatsanwaltschaft im voraus mündlich (fernmündlich) zu berichten, der schriftliche Bericht jedoch ehestens nachzureichen.
-(3) Einem Bericht sind der Ermittlungs- oder Strafakt oder die für eine Beurteilung des beabsichtigten weiteren Vorgehens notwendigen Teile desselben anzuschließen, wenn das nicht für die Behandlung des Berichtes offensichtlich entbehrlich ist. Nach Tunlichkeit oder zur Vermeidung von Verzögerungen sind statt der Urschriften Ablichtungen anzuschließen. Einem Bericht über die beabsichtigte Anklageerhebung ist ein Entwurf der Anklageschrift (des Strafantrages) anzuschließen.
-(4) In die gemäß §§ 8 Abs. 1 und 8a Abs. 2 StAG zum beabsichtigten weiteren Vorgehen abzugebende Stellungnahme sind auch die in Betracht kommenden rechtlichen Erwägungen und Überlegungen zur Beweisführung aufzunehmen.
-(5) Erscheint der Inhalt eines Anfallsberichtes (§§ 8 Abs. 1 und 8a Abs. 2 StAG) überholt, so ist ein Nachtragsbericht im Sinne der Grundsätze des § 8 Abs. 3 StAG zu erstatten. Abs. 2 gilt entsprechend.
+(3) Einem Bericht sind der Ermittlungs- oder Strafakt oder die für eine Beurteilung des beabsichtigten weiteren Vorgehens notwendigen Teile desselben anzuschließen, wenn das nicht für die Behandlung des Berichtes offensichtlich entbehrlich ist. Nach Tunlichkeit oder zur Vermeidung von Verzögerungen sind statt der Urschriften Ablichtungen anzuschließen. Bei einem Bericht der Oberstaatsanwaltschaft an den Bundesminister für Justiz (§ 8a Abs. 2 StAG) sind der Ermittlungs- oder Strafakt oder einzelne Aktenteile nur über Verlangen des Bundesministers für Justiz vorzulegen.
+(4) In die gemäß §§ 8 Abs. 1 und 8a Abs. 2 StAG erster Satz StAG zum beabsichtigten weiteren Vorgehen abzugebende Stellungnahme sind auch die in Betracht kommenden rechtlichen Erwägungen und Überlegungen zur Beweisführung aufzunehmen.
+(Anm.: Abs. 5 aufgehoben durch BGBl. II Nr. 388/2015)
 
 ## Art. 1 § 15
 <!-- {"label":"Art. 1 § 15","id":"NOR40094320","since":"2008-01-01","amended_by":"BGBl. II Nr. 396/2007"} -->
