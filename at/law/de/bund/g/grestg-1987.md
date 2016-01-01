@@ -13,7 +13,7 @@ language_status: "official"
 # Grunderwerbsteuergesetz 1987
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12049297","since":"1987-07-17"} -->
+<!-- {"label":"§ 1","id":"NOR40173902","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Erwerbsvorgänge**
 § 1. (1) Der Grunderwerbsteuer unterliegen die folgenden Rechtsvorgänge, soweit sie sich auf inländische Grundstücke beziehen:
@@ -23,12 +23,15 @@ language_status: "official"
 - 4. ein Rechtsgeschäft, das den Anspruch auf Abtretung der Rechte aus einem Kaufanbot begründet. Dem Kaufanbot steht ein Anbot zum Abschluß eines anderen Vertrages gleich, kraft dessen die Übereignung verlangt werden kann,
 - 5. der Erwerb eines der in den Z 3 und 4 bezeichneten Rechte, wenn kein Rechtsgeschäft vorausgegangen ist, das den Anspruch auf Erwerb der Rechte begründet.
 (2) Der Grunderwerbsteuer unterliegen auch Rechtsvorgänge, die es ohne Begründung eines Anspruches auf Übereignung einem anderen rechtlich oder wirtschaftlich ermöglichen, ein inländisches Grundstück auf eigene Rechnung zu verwerten.
-(3) Gehört zum Vermögen einer Gesellschaft ein inländisches Grundstück, so unterliegen der Steuer außerdem:
-- 1. ein Rechtsgeschäft, das den Anspruch auf Übertragung eines oder mehrerer Anteile der Gesellschaft begründet, wenn durch die Übertragung alle Anteile der Gesellschaft in der Hand des Erwerbers allein oder in der Hand von Unternehmen im Sinne des § 2 Abs. 2 des Umsatzsteuergesetzes (herrschende und abhängige Unternehmen) vereinigt werden würden,
-- 2. die Vereinigung aller Anteile der Gesellschaft, wenn kein schuldrechtliches Geschäft im Sinne der Z 1 vorausgegangen ist,
-- 3. ein Rechtsgeschäft, das den Anspruch auf Übertragung aller Anteile der Gesellschaft begründet,
-- 4. der Erwerb aller Anteile der Gesellschaft, wenn kein schuldrechtliches Geschäft im Sinne der Z 3 vorausgegangen ist.
-(4) Ein im Abs. 1 bezeichneter Rechtsvorgang unterliegt der Steuer auch dann, wenn ihm einer der in den Abs. 2 und 3 bezeichneten Rechtsvorgänge vorausgegangen ist. Ein im Abs. 2 bezeichneter Rechtsvorgang unterliegt der Steuer auch dann, wenn ihm einer der im Abs. 1 bezeichneten Rechtsvorgänge vorausgegangen ist. Die Steuer wird jedoch nur insoweit erhoben, als beim späteren Rechtsvorgang eine Gegenleistung vereinbart wird, deren Wert den Betrag übersteigt, von dem beim vorausgegangenen Rechtsvorgang die Steuer berechnet worden ist.
+(2a) Gehört zum Vermögen einer Personengesellschaft ein inländisches Grundstück, unterliegt der Steuer eine Änderung des Gesellschafterbestandes dergestalt, dass innerhalb von fünf Jahren mindestens 95% der Anteile am Gesellschaftsvermögen auf neue Gesellschafter übergehen. Treuhändig gehaltene Gesellschaftsanteile sind dem Treugeber zuzurechnen.
+(3) Gehört zum Vermögen einer Gesellschaft ein inländisches Grundstück, so unterliegen der Steuer, soweit eine Besteuerung nach Abs. 2a nicht in Betracht kommt, außerdem:
+- 1. ein Rechtsgeschäft, das den Anspruch auf Übertragung eines oder mehrerer Anteile am Gesellschaftsvermögen oder der Gesellschaft begründet, wenn durch die Übertragung mindestens 95% aller Anteile am Gesellschaftsvermögen oder der Gesellschaft in der Hand des Erwerbers allein oder in der Hand einer Unternehmensgruppe gemäß § 9 des Körperschaftsteuergesetzes 1988 vereinigt werden würden;
+- 2. die Vereinigung von mindestens 95% aller Anteile am Gesellschaftsvermögen oder der Gesellschaft, wenn kein schuldrechtliches Geschäft im Sinne der Z 1 vorausgegangen ist;
+- 3. ein Rechtsgeschäft, das den Anspruch auf Übertragung von mindestens 95% aller Anteile am Gesellschaftsvermögen oder der Gesellschaft begründet;
+- 4. der Erwerb von mindestens 95% aller Anteile am Gesellschaftsvermögen oder der Gesellschaft, wenn kein schuldrechtliches Geschäft im Sinne der Z 3 vorausgegangen ist.
+Treuhändig gehaltene Gesellschaftsanteile sind dem Treugeber zuzurechnen.
+(4) Ein im Abs. 1 bezeichneter Rechtsvorgang unterliegt der Steuer auch dann, wenn ihm einer der in den Abs. 2 und 3 bezeichneten Rechtsvorgänge vorausgegangen ist. Ein im Abs. 2 bezeichneter Rechtsvorgang unterliegt der Steuer auch dann, wenn ihm einer der im Abs. 1 bezeichneten Rechtsvorgänge vorausgegangen ist. Die Steuer wird jedoch nur insoweit erhoben, als die Bemessungsgrundlage für den späteren Rechtsvorgang den Betrag übersteigt, von dem beim vorausgegangenen Rechtsvorgang die Steuer berechnet worden ist.
+(5) Ein im Abs. 3 bezeichneter Rechtsvorgang unterliegt der Steuer auch dann, wenn ein in Abs. 3 bezeichneter Rechtsvorgang vorausgegangen ist. Sofern die Rechtsvorgänge nach Abs. 3 in der gleichen Unternehmensgruppe verwirklicht werden, wird die Steuer nur insoweit erhoben, als die Bemessungsgrundlage für den späteren Rechtsvorgang den Betrag übersteigt, von dem beim vorausgegangenen Rechtsvorgang die Steuer berechnet worden ist.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12049298","since":"1987-07-17"} -->
@@ -43,7 +46,7 @@ language_status: "official"
 (3) Bezieht sich ein Rechtsvorgang auf mehrere Grundstücke, die zu einer wirtschaftlichen Einheit gehören, so werden diese Grundstücke als ein Grundstück behandelt. Bezieht sich ein Rechtsvorgang auf einen oder mehrere Teile eines Grundstückes, so werden diese Teile als ein Grundstück behandelt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40162263","since":"2014-05-31","amended_by":"BGBl. I Nr. 36/2014"} -->
+<!-- {"label":"§ 3","id":"NOR40178349","since":"2016-01-01","amended_by":"BGBl. I Nr. 160/2015"} -->
 
 **Ausnahmen von der Besteuerung**
 § 3. (1) Von der Besteuerung sind ausgenommen:
@@ -75,7 +78,7 @@ Bei einem Erwerb durch mehrere Erwerber steht jedem Erwerber unter Berücksichti
 (2) Wird ein Grundstück, das mehreren Miteigentümern gehört, von diesen der Fläche nach geteilt, so wird die Steuer nicht erhoben, soweit der Wert des Teilgrundstückes, das der einzelne Erwerber erhält, dem Bruchteil entspricht, mit dem er am gesamten zu verteilenden Grundstück beteiligt ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40178735","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 4","id":"NOR40178351","since":"2016-01-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **Art der Berechnung**
 § 4. (1) Die Steuer ist vom Wert der Gegenleistung (§ 5) zu berechnen. Bei Vorgängen gemäß § 1 Abs. 2a und 3, bei Vorgängen nach dem Umgründungssteuergesetz sowie bei Erwerben gemäß § 7 Abs. 1 Z 1 lit. b und c ist die Steuer immer vom Grundstückswert zu berechnen.
@@ -128,7 +131,7 @@ die Entschädigung. Wird ein Grundstück enteignet, das zusammen mit anderen Gru
 (3) Haben sich die Verhältnisse zwischen dem unmittelbar vorausgegangenen Feststellungszeitpunkt und dem Zeitpunkt des Erwerbsvorganges (Stichtag) dergestalt geändert, dass nach den Vorschriften des Bewertungsgesetzes die Voraussetzungen für eine Wertfortschreibung oder eine Artfortschreibung oder spätestens durch den Erwerbsvorgang die Voraussetzungen für eine Nachfeststellung gegeben sind, so ist auf den Zeitpunkt des Erwerbsvorganges (Stichtag) ein besonderer Einheitswert unter sinngemäßer Anwendung der Grundsätze für Fortschreibungen oder Nachfeststellungen zu ermitteln; in den Fällen des Abs. 2 aber nur dann, wenn sich die Wertabweichung auch auf den Teil der wirtschaftlichen Einheit erstreckt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40162266","since":"2014-05-31","amended_by":"BGBl. I Nr. 36/2014"} -->
+<!-- {"label":"§ 7","id":"NOR40178352","since":"2016-01-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **Steuersatz**
 § 7. (1) Die Steuer beträgt beim Erwerb von Grundstücken:
@@ -148,23 +151,24 @@ die Entschädigung. Wird ein Grundstück enteignet, das zusammen mit anderen Gru
 (4) Bei Erwerben durch Erbanfall entsteht die Steuerschuld mit der Rechtskraft des Beschlusses über die Einantwortung und bei Erwerben durch Vermächtnis mit Bestätigung des Verlassenschaftsgerichts gemäß § 182 Abs. 3 Außerstreitgesetz, BGBl. I Nr. 111/2003, in der jeweils geltenden Fassung.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40099515","since":"2008-06-27","amended_by":"BGBl. I Nr. 85/2008"} -->
+<!-- {"label":"§ 9","id":"NOR40173906","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Steuerschuldner**
 § 9. Steuerschuldner sind
 - 1. beim Erwerb kraft Gesetzes der bisherige Eigentümer und Erwerber, bei Erwerben von Todes wegen und bei Schenkungen auf den Todesfall der Erwerber,
 - 2. beim Enteignungsverfahren und beim Zuschlag im Zwangsversteigerungsverfahren
 der Erwerber,
-  - 3. a) bei der Vereinigung aller Anteile einer Gesellschaft derjenige, in dessen Hand die Anteile vereinigt werden,
-  - b) bei der Vereinigung aller Anteile einer Gesellschaft in der Hand von herrschenden und abhängigen Unternehmen die Beteiligten,
+  - 3. a) bei der Änderung des Gesellschafterbestandes einer Personengesellschaft die Personengesellschaft,
+  - b) bei der Vereinigung von mindestens 95% der Anteile am Gesellschaftsvermögen oder einer Gesellschaft in der Hand des Erwerbers, derjenige in dessen Hand die Anteile vereinigt werden,
+  - c) bei der Vereinigung von mindestens 95% der Anteile am Gesellschaftsvermögen oder einer Gesellschaft in der Hand einer Unternehmensgruppe, die am Erwerbsvorgang Beteiligten.
 - 4. bei allen übrigen Erwerbsvorgängen
 die am Erwerbsvorgang beteiligten Personen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40143653","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 10","id":"NOR40173907","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Abgabenerklärung**
-§ 10. (1) Erwerbsvorgänge, die diesem Bundesgesetz unterliegen, sind bis zum 15. Tag des auf den Kalendermonat, in dem die Steuerschuld entstanden ist, zweitfolgenden Monats beim Finanzamt mit einer Abgabenerklärung anzuzeigen. Hierzu sind die in § 9 genannten Personen sowie die Notare, Rechtsanwälte und sonstigen Bevollmächtigten, die beim Erwerb des Grundstückes oder bei Errichtung der Vertragsurkunde über den Erwerb mitgewirkt haben, zur ungeteilten Hand verpflichtet. Sind Erwerbsvorgänge von der Besteuerung ausgenommen, ist die Abgabenerklärung bis zum 15. Tag des auf den Kalendermonat, in dem die Steuerschuld entstanden wäre, zweitfolgenden Monats vorzulegen; in den Fällen des § 3 Abs. 1 Z 1 lit. b ist keine Abgabenerklärung vorzulegen. Ist über den Erwerbsvorgang eine Schrift (Urkunde, Beschluss, usw.) ausgefertigt worden, so ist sie unter Angabe des im automationsunterstützten Verfahren vergebenen Ordnungsbegriffes (Erfassungsnummer) dem Finanzamt in Abschrift zu übermitteln. Diese Verpflichtungen entfallen insgesamt bei Erwerbsvorgängen, für die gemäß § 11 eine Selbstberechnung der Steuer erfolgt.
+§ 10. (1)Erwerbsvorgänge, die diesem Bundesgesetz unterliegen, sind bis zum 15. Tag des auf den Kalendermonat, in dem die Steuerschuld entstanden ist, zweitfolgenden Monats beim Finanzamt mit einer Abgabenerklärung anzuzeigen; die Abgabenerklärung hat die Sozialversicherungsnummer oder Steuernummer der am Erwerbsvorgang Beteiligten zu enthalten. Hierzu sind die in § 9 genannten Personen sowie die Notare, Rechtsanwälte und sonstigen Bevollmächtigten, die beim Erwerb des Grundstückes oder bei Errichtung der Vertragsurkunde über den Erwerb mitgewirkt haben, zur ungeteilten Hand verpflichtet. Sind Erwerbsvorgänge von der Besteuerung ausgenommen, ist die Abgabenerklärung bis zum 15. Tag des auf den Kalendermonat, in dem die Steuerschuld entstanden wäre, zweitfolgenden Monats vorzulegen; in den Fällen des § 3 Abs. 1 Z 1 lit. b ist keine Abgabenerklärung vorzulegen. Ist über den Erwerbsvorgang eine Schrift (Urkunde, Beschluss, usw.) ausgefertigt worden, so ist sie unter Angabe des im automationsunterstützten Verfahren vergebenen Ordnungsbegriffes (Erfassungsnummer) dem Finanzamt in Abschrift zu übermitteln. Diese Verpflichtungen entfallen insgesamt bei Erwerbsvorgängen, für die gemäß § 11 eine Selbstberechnung der Steuer erfolgt.
 (2) Die Abgabenerklärung ist durch einen Parteienvertreter im Sinne des § 11 vorzulegen und elektronisch zu übermitteln. In den Fällen des § 3 Abs. 1 Z 4 und 5 kann die Abgabenerklärung auch durch die in § 9 genannten Personen vorgelegt und elektronisch übermittelt werden. Ist über den in der elektronischen Abgabenerklärung enthaltenen Erwerbsvorgang eine Urkunde errichtet worden, die in ein durch Bundesgesetz vorgesehenes Urkundenarchiv aufgenommen wurde, so ist der Abgabenbehörde der Zugriffscode zu dieser Urkunde bekannt zu geben. Die Abgabenbehörden sind berechtigt, auf diese Urkunden lesend zuzugreifen. Abweichend von Abs. 1 ist die Schrift nur über Verlangen der Abgabenbehörde vorzulegen; auf der Schrift ist der im automationsunterstützten Verfahren vergebene Ordnungsbegriff (Erfassungsnummer) anzugeben. Der Bundesminister für Finanzen wird ermächtigt, die Übermittlung der elektronischen Abgabenerklärung mit Verordnung näher zu regeln.
 (3) Eine Abgabenerklärung (Abs. 1) ist bis zum 15. Tag des auf den Kalendermonat, in dem die Leistung gewährt wird, zweitfolgenden Monats jedenfalls dann vorzulegen, wenn
 - 1. die Gegenleistung des Erwerbers durch Gewährung von zusätzlichen Leistungen neben der beim Erwerbsvorgang vereinbarten Gegenleistung erhöht wird,
@@ -172,12 +176,12 @@ die am Erwerbsvorgang beteiligten Personen.
 - 3. ein anderer als der Erwerber des Grundstückes dem Veräußerer nachträglich eine Leistung als Gegenleistung dafür gewährt, daß der Veräußerer dem Erwerber das Grundstück überläßt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40124250","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 11","id":"NOR40173908","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Befugnis zur Selbstberechnung**
 § 11. (1) Rechtsanwälte und Notare (Parteienvertreter) sind nach Maßgabe der §§ 12, 13 und 15 befugt, die Steuer für Erwerbsvorgänge, die diesem Bundesgesetz unterliegen, als Bevollmächtigte eines Steuerschuldners selbst zu berechnen, wenn die Selbstberechnung innerhalb der Frist für die Vorlage der Abgabenerklärung (§ 10) erfolgt. Die Anwendung des § 17 ist von der Selbstberechnung ausgenommen.
 (2) Das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel kann die Befugnisse gemäß Abs. 1 mit Bescheid aberkennen, wenn der Parteienverteter vorsätzlich oder wiederholt grob fahrlässig die Bestimmungen der §§ 13 und 15 verletzt. Die Aberkennung kann für mindestens drei Jahre oder unbefristet erfolgen. Von der Aberkennung sowie von deren Aufhebung sind die vier Präsidenten der Oberlandesgerichte zu verständigen. Bei unbefristeter Aberkennung kann frühestens fünf Jahre nach Aberkennung auf Antrag des Parteienvertreters der Aberkennungsbescheid aufgehoben werden, wenn glaubhaft ist, daß der Parteienvertreter in Hinkunft seinen abgabenrechtlichen Pflichten nachkommen wird.
-(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 28/1999)
+(3) Der Steuerschuldner hat dem selbstberechnenden Parteienvertreter die Grundlagen für die Selbstberechnung anzugeben und deren Richtigkeit und Vollständigkeit schriftlich zu bestätigen. Entsprechen die der Selbstberechnung zugrundeliegenden Angaben nicht den tatsächlichen Gegebenheiten, haben die in § 9 genannten Personen die Verpflichtungen des § 10 zu erfüllen; § 10 Abs. 1 letzter Satz ist nicht anzuwenden.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40162268","since":"2014-05-31","amended_by":"BGBl. I Nr. 36/2014"} -->
@@ -186,10 +190,10 @@ die am Erwerbsvorgang beteiligten Personen.
 § 12. Der Parteienvertreter ist befugt, gegenüber dem Grundbuchsgericht je Erwerbsvorgang elektronisch zu erklären, dass eine Selbstberechnung gemäß § 11 vorgenommen worden ist und die Grunderwerbsteuer sowie die Eintragungsgebühr nach dem Gerichtsgebührengesetz – GGG, BGBl. Nr. 501/1984 in der jeweils geltenden Fassung, soweit das GGG die gemeinsame Entrichtung mit der Grunderwerbsteuer vorsieht, gemäß § 13 abgeführt werden. Die nähere Regelung betreffend die Form, den Inhalt und den elektronischen Übermittlungsweg der Selbstberechnungserklärung wird einer Verordnung des Bundesministers für Finanzen im Einvernehmen mit dem Bundesminister für Justiz vorbehalten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40162269","since":"2014-05-31","amended_by":"BGBl. I Nr. 36/2014"} -->
+<!-- {"label":"§ 13","id":"NOR40173909","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Erhebung der Steuer bei Selbstberechnung**
-§ 13. (1) Parteienvertreter haben für Erwerbsvorgänge, für die sie eine Selbstberechnung vornehmen, spätestens am 15. Tag (Fälligkeitstag) des auf den Kalendermonat (Anmeldungszeitraum), in dem die Selbstberechnung erfolgt, zweitfolgenden Kalendermonats eine Anmeldung über die selbst berechneten Erwerbsvorgänge beim Finanzamt vorzulegen. Die Selbstberechnung und Anmeldung hat elektronisch zu erfolgen. Ist über einen der in der elektronischen Anmeldung enthaltenen Erwerbsvorgänge eine Urkunde errichtet worden, die in ein durch Bundesgesetz vorgesehenes Urkundenarchiv aufgenommen wurde, so ist der Abgabenbehörde der Zugriffscode zu dieser Urkunde bekannt zu geben. Die Abgabenbehörden sind berechtigt, auf diese Urkunde lesend zuzugreifen. Der Bundesminister für Finanzen wird ermächtigt, die elektronische Selbstberechnung und Anmeldung durch Verordnung näher zu regeln, soweit sich die Regelungen auf die gerichtlichen Eintragungsgebühren und die elektronische Übermittlung der Daten an die Justiz beziehen, im Einvernehmen mit dem Bundesminister für Justiz. Aus der Anmeldung muss sich ergeben, für welchen Steuerschuldner in welchem Ausmaß die Steuer und – nach Maßgabe der Bestimmungen im GGG – die Eintragungsgebühren nach dem GGG selbst berechnet und entrichtet wurden. Im Zweifel ist bei den betreffenden Steuerschuldnern eine verhältnismäßige Entrichtung anzunehmen. Die Anmeldung gilt als Abgabenerklärung.
+§ 13. (1) Parteienvertreter haben für Erwerbsvorgänge, für die sie eine Selbstberechnung vornehmen, spätestens am 15. Tag (Fälligkeitstag) des auf den Kalendermonat (Anmeldungszeitraum), in dem die Selbstberechnung erfolgt, zweitfolgenden Kalendermonats eine Anmeldung über die selbst berechneten Erwerbsvorgänge beim Finanzamt vorzulegen; die Anmeldung hat die Sozialversicherungsnummer oder Steuernummer der am Erwerbsvorgang Beteiligten zu enthalten. Die Selbstberechnung und Anmeldung hat elektronisch zu erfolgen. Ist über einen der in der elektronischen Anmeldung enthaltenen Erwerbsvorgänge eine Urkunde errichtet worden, die in ein durch Bundesgesetz vorgesehenes Urkundenarchiv aufgenommen wurde, so ist der Abgabenbehörde der Zugriffscode zu dieser Urkunde bekannt zu geben. Die Abgabenbehörden sind berechtigt, auf diese Urkunde lesend zuzugreifen. Der Bundesminister für Finanzen wird ermächtigt, die elektronische Selbstberechnung und Anmeldung durch Verordnung näher zu regeln, soweit sich die Regelungen auf die gerichtlichen Eintragungsgebühren und die elektronische Übermittlung der Daten an die Justiz beziehen, im Einvernehmen mit dem Bundesminister für Justiz. Aus der Anmeldung muss sich ergeben, für welchen Steuerschuldner in welchem Ausmaß die Steuer und – nach Maßgabe der Bestimmungen im GGG – die Eintragungsgebühren nach dem GGG selbst berechnet und entrichtet wurden. Im Zweifel ist bei den betreffenden Steuerschuldnern eine verhältnismäßige Entrichtung anzunehmen. Die Anmeldung gilt als Abgabenerklärung.
 (2) Ist über den Erwerbsvorgang eine Schrift errichtet worden, so ist darauf der Umstand der Selbstberechnung und der im automationsunterstützten Verfahren vergebene Ordnungsbegriff (Erfassungsnummer) zu vermerken.
 (3) Ein gemäß § 201 BAO festgesetzter Steuerbetrag hat den im Abs. 1 genannten Fälligkeitstag. Die selbstzuberechnende Steuer ist spätestens am Fälligkeitstag zu entrichten.
 (4) Die Parteienvertreter haften für die Entrichtung der selbstberechneten Steuer.
