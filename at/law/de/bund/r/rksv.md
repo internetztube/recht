@@ -1,0 +1,106 @@
+---
+title: "Registrierkassensicherheitsverordnung"
+short: "RKSV"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 410/2015"
+source_id: "20009390"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Registrierkassensicherheitsverordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40176886","since":"2016-01-01"} -->
+
+**1. Hauptstück Allgemeiner Teil**
+**Anwendungsbereich**
+§ 1. Die Registrierkassensicherheitsverordnung regelt
+- 1. die zur technischen Umsetzung der Manipulationssicherheit elektronischer Aufzeichnungssysteme erforderlichen technischen Merkmale
+  - a) der Registrierkasse,
+  - b) der Signaturerstellungseinheit,
+  - c) der Kommunikation zwischen Registrierkasse und Signaturerstellungseinheit,
+- 2. die zusätzlichen Anforderungen an den Beleg gemäß § 132a Abs. 8 der Bundesabgabenordnung
+/Dokumente/Bundesnormen/NOR40176886/image001.png
+  BAO, BGBl. Nr. 164/1961,
+- 3. Einzelheiten über die Erlassung von Feststellungsbescheiden betreffend geschlossene Gesamtsysteme und
+- 4. den Zugriff der Behörden auf die dafür erforderlichen Daten für aufsichts- und abgabenrechtliche Zwecke.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40176887","since":"2016-01-01"} -->
+
+**Personenbezogene Bezeichnungen**
+§ 2. Alle in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40176888","since":"2016-01-01"} -->
+
+**Abkürzungen und Begriffsbestimmungen**
+§ 3. Im Sinne dieser Verordnung ist oder sind:
+- 1. AES-256: Verschlüsselungsverfahren nach dem Advanced Encryption Standard (AES FIPS 197 26/11/2001) mit einer Schlüssellänge von 256 Bit
+- 2. Barcode: Standard „Code 128“, definiert in ISO/IEC 15417:2007
+- 3. Barumsatz: Umsätze im Sinne § 131b Abs. 1 Z 3 BAO
+- 4. Datenbank über Sicherheitseinrichtungen in Registrierkassen: Datenbank des Bundesministeriums für Finanzen, in der die in § 18 Abs. 2 genannten Daten betreffend die Sicherheitseinrichtungen in Registrierkassen und Kontrollen der Sicherheitseinrichtungen festgehalten werden
+- 5. Datenerfassungsprotokoll (DEP): eine im Speicher der Registrierkasse oder in einem externen Speicher mitlaufende Ereignisprotokolldatei, die in Echtzeit jeweils mit Belegerstellung vollständig, fortlaufend chronologisch die Barumsätze mit Beleginhalten dokumentiert
+- 6. Eingabestation: Einrichtung zur Erfassung von Barumsätzen, die mit einer Registrierkasse insbesondere zur Signierung und Dokumentation der Barumsätze verbunden ist
+- 7. Elektronische Aufzeichnung: vollständige, fortlaufend chronologisch geordnete Dokumentation von Bargeschäften in elektronischer Form
+- 8. Elektronische (kryptographische) Signatur: elektronische Daten, die anderen elektronischen Daten beigefügt oder mit diesen logisch verknüpft werden und die der Authentifizierung dienen im Sinne des § 2 Z 1 des Signaturgesetzes
+/Dokumente/Bundesnormen/NOR40176888/image001.png
+  SigG, BGBl. I Nr. 190/1999
+- 9. FinanzOnline: elektronisches Verfahren der Abgabenbehörde nach der FinanzOnline-Verordnung 2006, BGBl. II Nr. 97/2006, in der jeweils geltenden Fassung
+- 10. Geschlossenes Gesamtsystem: elektronisches Aufzeichnungssystem, in welchem Warenwirtschafts-, Buchhaltungs- und Kassensysteme lückenlos miteinander verbunden sind und das mit mehr als 30 Registrierkassen verbunden ist
+- 11. Global Location Number (GLN): von der Bundesanstalt Statistik Österreich unter der Bezeichnung „Sekundär ID“ vergebener Ordnungsbegriff
+- 12. Hardware-Sicherheitsmodul (HSM): Signaturerstellungseinheit, die zur Erstellung (qualifizierter) elektronischer Signaturen verwendet wird und vor allem bei serverbasierten Lösungen zum Einsatz kommt
+- 13. Homepage des Bundesministeriums für Finanzen (BMF): www.bmf.gv.at
+- 14. Kassenidentifikationsnummer: über FinanzOnline gemeldetes Kennzeichen einer Registrierkasse, das auch die Unterscheidung verschiedener Registrierkassen mit gleicher Signaturerstellungseinheit ermöglicht
+- 15. Maschinenlesbarer Code: Eingangswert für OCR-, Barcode- oder QR-Code-Repräsentation
+- 16. Monatszähler: Summenspeicher in der Registrierkasse, der die Zwischenstände des Umsatzzählers zum Monatsende festhält
+- 17. Object Identifier (OID): weltweit eindeutiger Bezeichner nach ISO/IEC 9834-1 und A 2642, der benutzt wird, um ein Informationsobjekt zu benennen. In dieser Verordnung wird der OID verwendet, um die Verwendung des Signaturzertifikates nach § 5 Abs. 1 Z 8 SigG in der jeweils geltenden Fassung, auf den Zweck 'Österreichische Finanzverwaltung Registrierkasseninhaber' einzuschränken
+- 18. Optical Character Recognition (OCR): Standard OCR-A, definiert in ISO 1073-1:1976
+- 19. Ordnungsbegriff des Unternehmers: ein der Abgabenbehörde bekannter Schlüssel zur Identifizierung des Unternehmers (Steuernummer, UID-Nummer, GLN)
+- 20. QR-Code: zweidimensionales Symbol nach Standard JIS X 0510/2004
+- 21. Registrierkasse (auch elektronische Registrierkasse): verallgemeinerte Form jedes elektronischen Datenverarbeitungssystems, das elektronische Aufzeichnungen zur Losungsermittlung und Dokumentation von einzelnen Barumsätzen erstellt, insbesondere elektronische Registrierkassen jeglicher Bauart, serverbasierte Aufzeichnungssysteme (auch zur Abwicklung von Online-Geschäften), Waagen mit Kassenfunktionen und Taxameter. Eine Registrierkasse kann mit Eingabestationen verbunden sein
+- 22. Seriennummer des Signaturzertifikates: eine durch den Zertifizierungsdiensteanbieter ausgegebene, im Zertifikat enthaltene, eindeutige Kennung des Zertifikates zum erleichterten Auffinden des Zertifikates im Verzeichnis des ZDA
+- 23. Sichere Signaturerstellungseinheit: konfigurierte Software oder Hardware, die zur Verarbeitung der Signaturerstellungsdaten verwendet wird und die den Sicherheitsanforderungen des SigG sowie den dazu erlassenen Verordnungen entspricht (§ 2 Z 5 SigG)
+- 24. Signaturprüfdaten: Daten wie Codes oder öffentliche Signaturschlüssel, die zur Überprüfung einer elektronischen Signatur verwendet werden (§ 2 Z 6 SigG)
+- 25. Signaturwert: im Rahmen der Signaturerstellung ermittelter elektronischer Wert der Signatur
+- 26. Startbeleg: erster Beleg, der unter Verwendung einer Kassenidentifikationsnummer erstellt wird und die vollständige Verkettung aller unter dieser Kassenidentifikationsnummer erzeugten und gespeicherten Belege sicherstellt
+- 27. Summenspeicher: Speicher in der Registrierkasse, die Zwischen- oder einen aktuellen Endstand aufsummierter Beträge wiedergeben
+- 28. Trust-List (vertrauenswürdige Liste gemäß der Entscheidung der Kommission 2009/767/EG über Maßnahmen zur Erleichterung der Nutzung elektronischer Verfahren über einheitliche Ansprechpartner gemäß der Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 274 vom 20.10.2009 S. 36): nach den Verpflichtungen aus Artikel 2 der Entscheidung 2009/767/EG von allen Mitgliedstaaten zu führende Liste der ZDAs für qualifizierte Zertifikate
+- 29. Umsatzzähler: Summenspeicher in der Registrierkasse, der die Barumsätze der Registrierkasse laufend aufsummiert
+- 30. Verifikation: Überprüfung signierter Daten auf Integrität und Authentizität, dass die Daten nach der Signaturerstellung von der korrekten Signaturerstellungseinheit signiert und nicht verändert wurden
+- 31. Zahlungsbeleg (Beleg): Bestätigung mit bestimmten formalen Inhalten, die in Papierform oder in elektronischer Form den wesentlichen Inhalt des Rechtsgeschäftes zwischen den Geschäftspartnern dokumentiert und bei Bezahlung übergeben bzw. elektronisch übermittelt wird
+- 32. Zertifikat: eine elektronische Bescheinigung, mit der Signaturprüfdaten einer bestimmten Person zugeordnet werden und deren Identität bestätigt wird im Sinne des § 2 Z 8 SigG
+- 33. Zertifizierungsdiensteanbieter (ZDA): Organisation, die Zertifikate ausstellt oder anderweitige Dienste im Zusammenhang mit elektronischen Signaturen bereitstellt im Sinne der Richtlinie 1999/93/EG über gemeinschaftliche Rahmenbedingungen für elektronische Signaturen, ABl. Nr. L 13 vom 19.01.2000 S. 12.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40176890","since":"2016-01-01"} -->
+
+**2. Abschnitt Anforderungen an die Registrierkasse**
+**Allgemeine Anforderungen**
+§ 5. (1) Jede Registrierkasse muss über ein Datenerfassungsprotokoll und einen Drucker zur Erstellung oder eine Vorrichtung zur elektronischen Übermittlung von Zahlungsbelegen verfügen.
+(Anm.: Abs. 2 bis 6 treten mit 1.4.2017 in Kraft)
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40176892","since":"2016-01-01"} -->
+
+**Datenerfassungsprotokoll**
+§ 7. (1) Jede Registrierkasse hat ein Datenerfassungsprotokoll zu führen, in dem jeder einzelne Barumsatz zu erfassen und abzuspeichern ist. Für jeden Barumsatz sind zumindest die Belegdaten gemäß § 132a Abs. 3 BAO festzuhalten.
+(Anm.: Abs. 2 bis 5 treten mit 1.4.2017 in Kraft)
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40176902","since":"2016-01-01"} -->
+
+**Bekanntgabe der Außerbetriebnahme der Sicherheitseinrichtung für die Registrierkasse**
+§ 17. (Anm.: Abs. 1 bis 4 treten mit 1.4.2017 in Kraft)
+(5) Bei jedem Ausfall einer Registrierkasse sind die Barumsätze auf anderen Registrierkassen zu erfassen. Sollte dies nicht möglich sein, sind die Barumsätze händisch zu erfassen und Zweitschriften der Belege aufzubewahren. Nach der Fehlerbehebung sind die Einzelumsätze anhand der aufbewahrten Zweitschriften nach zu erfassen und die Zweitschriften dieser Zahlungsbelege aufzubewahren (§ 132 BAO).
+(Anm.: Abs. 6 bis 8 treten mit 1.4.2017 in Kraft)
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40176904","since":"2016-01-01"} -->
+
+**Kontrolle und Prüfung der Datensicherheit für die Registrierkassen**
+§ 19. (Anm.: Abs. 1 tritt mit 1.4.2017 in Kraft)
+(2) Auf Verlangen der Organe der Abgabenbehörde hat der Unternehmer das Datenerfassungsprotokoll für einen vom Organ der Abgabenbehörde vorgegebenen Zeitraum auf einen externen Datenträger zu exportieren und zu übergeben. Der Datenträger ist vom Unternehmer bereitzustellen.
