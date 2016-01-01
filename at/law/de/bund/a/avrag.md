@@ -108,6 +108,19 @@ endet.
 **Konventionalstrafen**
 § 2e. Konventionalstrafen unterliegen dem richterlichen Mäßigungsrecht.
 
+## § 2f
+<!-- {"label":"§ 2f","id":"NOR40177164","since":"2016-01-01","amended_by":"BGBl. I Nr. 152/2015"} -->
+
+**Abrechnung der Bezüge**
+§ 2f. (1) Dem/Der Arbeitnehmer/in ist bei Fälligkeit des Entgelts eine schriftliche, übersichtliche, nachvollziehbare und vollständige Abrechnung von Entgelt und Aufwandsentschädigungen zu übermitteln. Die Abrechnung kann dem/der Arbeitnehmer/in auch auf elektronischem Weg zur Verfügung gestellt werden.
+(2) Der/die Arbeitgeber/in hat dem/der Arbeitnehmer/in eine Kopie der Anmeldung zur Sozialversicherung gemäß § 33 ASVG unverzüglich auszuhändigen.
+
+## § 2g
+<!-- {"label":"§ 2g","id":"NOR40177165","since":"2016-01-01","amended_by":"BGBl. I Nr. 152/2015"} -->
+
+**Entgelt bei Pauschalentgeltvereinbarungen**
+§ 2g. Enthält der Arbeitsvertrag oder der Dienstzettel das Entgelt als Gesamtsumme, die Grundgehalt oder -lohn und andere Entgeltbestandteile einschließt, ohne den Grundgehalt oder -lohn im Sinne des § 2 Abs. 2 Z 9 betragsmäßig anzuführen, hat dieser/diese Arbeitnehmer/in zwingend Anspruch auf den Grundgehalt oder -lohn einschließlich der branchen- und ortsüblichen Überzahlungen, der am Arbeitsort vergleichbaren Arbeitnehmer/innen von vergleichbaren Arbeitgeber/innen gebührt (Ist-Grundgehalt, Ist-Grundlohn). Der Ist-Grundgehalt oder Ist-Grundlohn ist der Berechnung der abzugeltenden Entgeltbestandteile zugrunde zu legen, soweit der Kollektivvertrag in Bezug auf die Berechnung von Entgeltbestandteilen nicht Abweichendes vorsieht, das zwingenden gesetzlichen Bestimmungen nicht entgegenstehen darf.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40118123","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
@@ -528,6 +541,12 @@ begründet ist.
 
 **Kündigungs- und Entlassungsschutz bei Sterbebegleitung und der Begleitung schwersterkrankter Kinder**
 § 15a. Der Arbeitnehmer kann ab Bekanntgabe einer in § 14a Abs. 1 vorgesehenen Maßnahme und bis zum Ablauf von vier Wochen nach deren Ende rechtswirksam weder gekündigt noch entlassen werden. Abweichend vom ersten Satz kann eine Kündigung oder Entlassung rechtswirksam ausgesprochen werden, wenn vorher die Zustimmung des zuständigen Arbeits- und Sozialgerichts eingeholt wurde. Das Gericht hat über eine Kündigung unter Berücksichtigung der betrieblichen Erfordernisse und der Interessen des Arbeitnehmers zu entscheiden. Dasselbe gilt bei der Begleitung von schwersterkrankten Kindern.
+
+## § 15b
+<!-- {"label":"§ 15b","id":"NOR40177166","since":"2016-01-01","amended_by":"BGBl. I Nr. 152/2015"} -->
+
+§ 15b. (1) Bei einer vom Versicherungsträger gemäß § 367 Abs. 4 ASVG festgestellten Invalidität eines Arbeitnehmers/einer Arbeitnehmerin ruhen für die Dauer des Bezuges von Rehabilitationsgeld nach § 143a ASVG oder Umschulungsgeld nach § 39b AlVG die wechselseitigen sich aus dem Arbeitsverhältnis ergebenden Hauptleistungspflichten des Arbeitnehmers/der Arbeitnehmerin und des Arbeitgebers/der Arbeitgeberin sowie die Verpflichtung des Arbeitgebers/der Arbeitgeberin zur Fortzahlung des Entgelts, es sei denn, der Arbeitnehmer/die Arbeitnehmerin wird im Sinne des § 4 Abs. 2 des Entgeltfortzahlungsgesetzes, BGBl. Nr. 399/1974, für arbeitsfähig erklärt.
+(2) § 15f Abs. 1 mit Ausnahme des letzten Satzes und Abs. 2 MSchG gilt für die Dauer des Bezuges von Rehabilitationsgeld nach § 143a ASVG oder Umschulungsgeld nach § 39b AlVG sinngemäß, es sei denn, der Arbeitnehmer/die Arbeitnehmerin wird im Sinne des § 4 Abs. 2 EFZG für arbeitsfähig erklärt.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40031564","since":"2002-07-01","amended_by":"BGBl. I Nr. 89/2002"} -->
