@@ -12,6 +12,11 @@ language_status: "official"
 
 # BUAG-Überbrückungsgeldverordnung
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR40174706","since":"2016-01-01"} -->
+
+§ 1. Abweichend von § 13l Abs. 3 BUAG gebührt das Überbrückungsgeld für einen Zeitraum von höchstens 18 Monaten.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40174707","since":"2015-09-11"} -->
 
