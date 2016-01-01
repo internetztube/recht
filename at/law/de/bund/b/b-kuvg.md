@@ -152,7 +152,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 § 7. (1) Die Versicherung wird für die Zeit eines Urlaubes gegen Einstellung der Bezüge (Karenzurlaub) unterbrochen.
 (2) Die Unterbrechung der Krankenversicherung tritt nicht ein,
 - 1. sofern der Urlaub die Dauer eines Monates nicht überschreitet;
-- 2. während einer Karenz nach dem Mutterschutzgesetz 1979 (MSchG), BGBl. Nr. 221, oder dem Väter-Karenzgesetz (VKG), BGBl. Nr. 651/1989, längstens bis zur Vollendung des zweiten Lebensjahres des Kindes sowie während der Dauer eines aufgeschobenen Karenzurlaubes nach § 15b MSchG oder § 4 VKG oder einer gleichartigen landesgesetzlichen Regelung oder eines Frühkarenzurlaubes für Väter, soweit keine Pflichtversicherung aufgrund eines Kinderbetreuungsgeldbezuges besteht;
+- 2. während einer Karenz nach dem Mutterschutzgesetz 1979 (MSchG), BGBl. Nr. 221, oder dem Väter-Karenzgesetz (VKG), BGBl. Nr. 651/1989, längstens bis zur Vollendung des zweiten Lebensjahres des Kindes sowie während der Dauer eines aufgeschobenen Karenzurlaubes nach § 15b MSchG oder § 4 VKG oder einer gleichartigen landesgesetzlichen Regelung oder eines Frühkarenzurlaubes, soweit keine Pflichtversicherung aufgrund eines Kinderbetreuungsgeldbezuges besteht;
 - 3. wenn der Versicherte die Aufrechterhaltung der Krankenversicherung innerhalb von sechs Wochen ab dem Zeitpunkt beantragt, ab dem sonst die Unterbrechung eintreten würde.
 (3) Eine Unterbrechung der Unfallversicherung tritt nicht ein für den Zeitraum, in dem Versicherte während einer Karenz nach dem MSchG, nach dem VKG, nach gleichartigen landesgesetzlichen Regelungen oder während eines Frühkarenzurlaubes für Väter an beruflichen Aus- und Fortbildungsveranstaltungen teilnehmen, soweit dieser Besuch geeignet ist, das berufliche Fortkommen der/des Versicherten zu fördern.
 
@@ -192,7 +192,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 § 9. (1) Träger der Kranken- und Unfallversicherung nach diesem Bundesgesetz für das gesamte Bundesgebiet ist die Versicherungsanstalt öffentlich Bediensteter mit dem Sitz in Wien.
 (2) Die Versicherungsanstalt öffentlich Bediensteter gehört dem Hauptverband der österreichischen Sozialversicherungsträger an.
 (3) Zur Erfüllung ihrer Aufgaben ist die Versicherungsanstalt nach Maßgabe der jeweils hiefür geltenden Vorschriften berechtigt,
-- a) Krankenanstalten, Heil- und Kuranstalten, Erholungs- und Genesungsheime, sonstige Einrichtungen der Krankenbehandlung sowie Unfallkrankenhäuser, Unfallstationen, Sonderkrankenanstalten zur Untersuchung und Behandlung von Berufskrankheiten, Krankenanstalten, die vorwiegend der Rehabilitation dienen und Einrichtungen für berufliche Rehabilitation und
+- a) Krankenanstalten, Heil- und Kuranstalten, sonstige Einrichtungen der Krankenbehandlung sowie Unfallkrankenhäuser, Unfallstationen, Sonderkrankenanstalten zur Untersuchung und Behandlung von Berufskrankheiten, Krankenanstalten, die vorwiegend der Rehabilitation dienen und Einrichtungen für berufliche Rehabilitation und
 - b) Einrichtungen zur Feststellung des Gesundheitszustandes
 zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu beteiligen. Die Neuerrichtung von Ambulatorien oder deren Erweiterung ist nur zulässig, wenn der Bedarf von der zur Genehmigung berufenen Behörde festgestellt ist.
 
@@ -314,16 +314,13 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 1. Abs. 1 Z 2 sinngemäß anzuwenden, wobei Bestandteile der Pensionsleistung gemäß Z 2 außer Betracht bleiben;
 - 2. § 73 ASVG auf die Pension nach dem ASVG anzuwenden, die einen Bestandteil des von einer im § 4 zweiter Satz genannten Einrichtung gewährten Ruhe(Versorgungs)bezuges bildet.
 (3) Für Versicherte, deren Gehalt nicht in Monatsbeträgen festgesetzt ist, gilt als Beitragsgrundlage ein Zwölftel des Jahresbezuges.
-(4) Grundlage für die Bemessung der Beiträge bildet in den Fällen des § 7 Abs. 2 Z 1 bis 3 die letzte unmittelbar vor der Beurlaubung bestandene Beitragsgrundlage, wobei sich diese jeweils um den auf eine Dezimalstelle gerundeten Hundertsatz erhöht, um den sich bei Bundesbeamten des Dienststandes das Gehalt der Gehaltsstufe 2 der Dienstklasse V nach dem Gehaltsgesetz 1956 einschließlich einer allfälligen Teuerungszulage ändert.
+(4) Grundlage für die Bemessung der Beiträge bildet in den Fällen des § 7 Abs. 2 Z 1 bis 3 die letzte unmittelbar vor der Beurlaubung bestandene Beitragsgrundlage, wobei sich diese jeweils um den auf eine Dezimalstelle gerundeten Hundertsatz erhöht, um den sich der Referenzbetrag gemäß § 3 Abs. 4 des Gehaltsgesetzes 1956 ändert.
 (5) Grundlage für die Bemessung der Beiträge bei Kürzung, teilweisem oder gänzlichem Entfall der Bezüge sowie teilweisem oder gänzlichem Verzicht auf die Bezüge bildet die letzte vor der Herabsetzung der Bezüge bestandene Beitragsgrundlage im Sinne des Abs. 1.
-(6) Die Beitragsgrundlage darf die Höchstbeitragsgrundlage nicht überschreiten. Als monatliche Höchstbeitragsgrundlage gilt das 30fache des nach § 108 Abs. 3 ASVG festgesetzten Betrages. Der sich hienach ergebende Betrag ist durch Verordnung kundzumachen. (Anm. 1)
+(6) Die Beitragsgrundlage darf die Höchstbeitragsgrundlage nicht überschreiten. Als monatliche Höchstbeitragsgrundlage gilt das 30fache des nach § 108 Abs. 3 ASVG festgesetzten Betrages. Der sich hienach ergebende Betrag ist kundzumachen. (Anm. 1)
 (7) Ist ein Versicherter in der Krankenversicherung nach diesem Bundesgesetz mehrfach versichert, so ist für die Bemessung der allgemeinen Beiträge jede der jeweils nach den Abs. 1 bis 5 in Frage kommenden Beitragsgrundlagen gesondert und bis zur Höchstbeitragsgrundlage zu berücksichtigen.
 (8) Monatliche Beitragsgrundlage für die in der Krankenversicherung nach § 7a Selbstversicherten ist der Betrag gemäß § 5 Abs. 2 Z 2 ASVG.
 (__________________
-Anm. 1: Ab 1.1.2012 beträgt die Höchstbeitragsgrundlage 4 230,00 € vgl. BGBl. II Nr. 421/2011.
-Ab 1.1.2013 beträgt die Höchstbeitragsgrundlage 4 440,00 € vgl. BGBl. II Nr. 392/2012.
-Ab 1.1.2014 beträgt die Höchstbeitragsgrundlage 4 530,00 € vgl. BGBl. II Nr. 498/2013.
-Ab 1.1.2015 beträgt die Höchstbeitragsgrundlage 4 650,00 € vgl. BGBl. II Nr. 289/2014.)
+Anm. 1: ab 1.1.2015 beträgt die Höchstbeitragsgrundlage 4 650,00 € vgl. BGBl. II Nr. 289/2014)
 
 ## § 19a
 <!-- {"label":"§ 19a","id":"NOR40066228","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
@@ -450,7 +447,7 @@ erfasst ist, so ist, wenn ein Anspruch des Beziehers/der Bezieherin der ausländ
 - 6. für die in § 1 Abs. 1 Z 23 genannten Versicherten der Beitrag nach § 3a Abs. 5 des Lehrbeauftragtengesetzes.
 (2) Sonderzahlungen sind bei der Bemessung der Beiträge außer Betracht zu lassen.
 (3) Für die nach § 4 durch Verordnung einbezogenen Versicherten gelten die Bestimmungen des Abs. 1 Z. 1 und des Abs. 2 entsprechend.
-(4) Grundlage für die Bemessung der Beiträge bildet in den Fällen des § 7 Abs. 3 die letzte unmittelbar vor der Karenzierung bestandene Beitragsgrundlage, wobei sich diese jeweils um den auf eine Dezimalstelle gerundeten Hundertsatz erhöht, um den sich bei Bundesbeamten des Dienststandes das Gehalt der Gehaltsstufe 2 der Dienstklasse V nach dem Gehaltsgesetz 1956 einschließlich einer allfälligen Teuerungszulage ändert.
+(4) Grundlage für die Bemessung der Beiträge bildet in den Fällen des § 7 Abs. 3 die letzte unmittelbar vor der Karenzierung bestandene Beitragsgrundlage, wobei sich diese jeweils um den auf eine Dezimalstelle gerundeten Hundertsatz erhöht, um den sich der Referenzbetrag nach § 3 Abs. 4 des Gehaltsgesetzes 1956 ändert.
 
 ## § 26a
 <!-- {"label":"§ 26a","id":"NOR40178548","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
@@ -464,21 +461,11 @@ erfasst ist, so ist, wenn ein Anspruch des Beziehers/der Bezieherin der ausländ
 - 4. für jeden nach § 1 Abs. 1 Z. 13 versicherten ehrenamtlich tätigen Bewährungshelfer bzw. Sachwalter die in Betracht kommende Dienststelle für Bewährungshilfe bzw. die in Betracht kommende private Vereinigung, der die Führung der Bewährungshilfe übertragen ist bzw. die den ehrenamtlich tätigen Sachwalter namhaft gemacht hat;
 - 5. für jede nach § 1 Abs. 1 Z. 15 versicherte Person der Bund.
 Die angeführten Stellen haben den Beitrag zur Gänze zu tragen.
-(3) An die Stelle des in Abs. 2 genannten Betrages tritt ab 1. Jänner eines jeden Jahres jener Betrag, der sich durch die Erhöhung um den jeweiligen auf eine Dezimalstelle gerundeten Hundertsatz ergibt, um den sich zu diesem Zeitpunkt das Gehalt der Gehaltsstufe 2 der Dienstklasse V nach dem Gehaltsgesetz 1956 einschließlich einer allfälligen Teuerungszulage gegenüber dem vergleichbaren Gehalt am 1. Jänner des vorangegangenen Jahres ändert oder geändert hat. Tritt eine Änderung des genannten Gehaltes am 1. Jänner des in Betracht kommenden Jahres nicht ein, so gilt der zuletzt festgestellte Betrag als Beitrag. § 19 Abs. 6 letzter Satz und § 22 Abs. 6 erster Satz gelten entsprechend.
+(3) An die Stelle des in Abs. 2 genannten Betrages tritt ab 1. Jänner eines jeden Jahres jener Betrag, der sich durch die Erhöhung um den jeweiligen auf eine Dezimalstelle gerundeten Hundertsatz ergibt, um den sich zu diesem Zeitpunkt der Referenzbetrag nach § 3 Abs. 4 des Gehaltsgesetzes 1956 gegenüber dem vergleichbaren Gehalt am 1. Jänner des vorangegangenen Jahres ändert oder geändert hat. Tritt eine Änderung des genannten Gehaltes am 1. Jänner des in Betracht kommenden Jahres nicht ein, so gilt der zuletzt festgestellte Betrag als Beitrag. § 19 Abs. 6 letzter Satz und § 22 Abs. 6 gelten entsprechend.
 (_____________________
-Anm. 1: gemäß BGBl. II Nr. 474/2001 für 2002: 15,90 €
-gemäß BGBl. II Nr. 456/2002 für 2003: 16,23 €
-gemäß BGBl. II Nr. 612/2003 für 2004: 16,70 €
-gemäß BGBl. II Nr. 531/2004 für 2005: 17,08 €
-gemäß BGBl. II Nr. 447/2005 für 2006: 17,54 €
-gemäß BGBl. II Nr. 531/2006 für 2007: 17,96 €
-gemäß BGBl. II Nr. 360/2007 für 2008: 18,44 €
-gemäß BGBl. II Nr. 10/2009 für 2009: 19,09 €
-gemäß BGBl. II Nr. 449/2009 für 2010: 19,30 €
-gemäß BGBl. II Nr. 398/2010 für 2011: 19,51 €
-gemäß BGBl. II Nr. 421/2011 für 2012, mit Ausnahme des Jänners: 20,10 €
-gemäß BGBl. II Nr. 392/2012 für 2013: 20,10 €
-gemäß BGBl. II Nr. 289/2014 für 2015: 20,50 €)
+Anm. 1: gemäß BGBl. II Nr. 289/2014 für 2015: 20,50 €
+gemäß BGBl. II Nr. 391/2016 für 2017: 21,41 €
+gemäß BGBl. II Nr. 339/2017 für 2018: 21,90 €)
 
 ## § 26b
 <!-- {"label":"§ 26b","id":"NOR12095494","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
@@ -712,7 +699,7 @@ Vergütung für die Mitwirkung an fremden Aufgaben gemäß § 82.
 <!-- {"label":"§ 49","id":"NOR40178549","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Rückforderung zu Unrecht erbrachter Leistungen**
-§ 49. (1) Zu Unrecht erbrachte Geldleistungen sowie der Aufwand für zu Unrecht erbrachte Sachleistungen sind von der Versicherungsanstalt zurückzufordern, wenn der Empfänger die Gewährung der Leistung durch bewußt unwahre Angaben, bewußte Verschweigung maßgebender Tatsachen oder Verletzung der Meldevorschriften (§ 15) herbeigeführt hat oder wenn der Empfänger erkennen mußte, daß die Leistung nicht oder nicht in dieser Höhe gebührte.
+§ 49. (1) Zu Unrecht erbrachte Geldleistungen sowie der Aufwand für zu Unrecht erbrachte Sachleistungen sind von der Versicherungsanstalt zurückzufordern, wenn der Empfänger die Gewährung der Leistung durch bewußt unwahre Angaben, bewußte Verschweigung maßgebender Tatsachen oder Verletzung der Meldevorschriften (§ 15) herbeigeführt hat oder wenn der Empfänger erkennen mußte, daß die Leistung nicht oder nicht in dieser Höhe gebührte. Geldleistungen sind ferner zurückzufordern, wenn und soweit sich wegen eines nachträglich festgestellten Anspruches auf Weiterleistung der Geld- und Sachbezüge herausstellt, dass sie zu Unrecht erbracht wurden.
 (2) Das Recht auf Rückforderung nach Abs. 1
 - a) besteht nicht, wenn die Versicherungsanstalt zum Zeitpunkt, in dem sie erkennen mußte, daß die Leistung zu Unrecht erbracht worden ist, die für eine bescheidmäßige Feststellung erforderlichen Maßnahmen innerhalb einer angemessenen Frist unterlassen hat;
 - b) verjährt binnen drei Jahren nach dem Zeitpunkt, in dem der Versicherungsanstalt bekannt geworden ist, daß die Leistung zu Unrecht erbracht worden ist.
@@ -781,7 +768,7 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 
 **Organspende**
 § 53a. (1) Einer Krankheit im Sinne des § 53 Z 1 ist gleichzuhalten, wenn ein Versicherter/eine Versicherte (Angehöriger/Angehörige) in nicht auf Gewinn gerichteter Absicht einen Teil seines/ihres Körpers zur Übertragung in den Körper eines anderen Menschen spendet. Der Versicherungsfall der Krankheit gilt mit dem Zeitpunkt als eingetreten, in dem die erste ärztliche Maßnahme gesetzt wird, die der späteren Entnahme des Körperteiles voranzugehen hat. Der Versicherungsfall umfasst auch die Nachkontrolle nach § 9 Organtransplantationsgesetz OTPG, BGBl. I Nr. 108/2012.
-(2) In grenzüberschreitenden Fällen, in denen weder nach dem Gemeinschaftsrecht oder einem von Österreich geschlossenen Abkommen noch nach den jeweiligen ausländischen Rechtsvorschriften eine Erstattung der Kosten der Spende durch den ausländischen Träger vorgesehen ist, hat der Träger der Krankenversicherung der Empfängerin/des Empfängers die mit der Spende notwendig verbundenen Sachleistungen für die Spenderin/den Spender wie für eine/n eigene/n Versicherte/n zu erbringen.
+(2) In grenzüberschreitenden Fällen, in denen weder nach dem Unionsrecht oder einem von Österreich geschlossenen Abkommen noch nach den jeweiligen ausländischen Rechtsvorschriften eine Erstattung der Kosten der Spende durch den ausländischen Träger vorgesehen ist, hat der Träger der Krankenversicherung der Empfängerin/des Empfängers die mit der Spende notwendig verbundenen Sachleistungen für die Spenderin/den Spender wie für eine/n eigene/n Versicherte/n zu erbringen.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12095525","since":"1967-07-01"} -->
@@ -833,7 +820,7 @@ Die ständige Hausgemeinschaft im Sinne der Z 5 besteht weiter, wenn sich das Ki
 - 2. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z. 1 genannten Zeitraumes
   - a) infolge Krankheit oder Gebrechens erwerbsunfähig sind oder
   - b) erwerbslos sind;
-- 3. an einem Programm der Europäischen Gemeinschaften zur Förderung der Mobilität junger Menschen teilnehmen, längstens bis zur Vollendung des 27. Lebensjahres.
+- 3. an einem Programm der Europäischen Union zur Förderung der Mobilität junger Menschen teilnehmen, längstens bis zur Vollendung des 27. Lebensjahres.
 Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für die Dauer von 24 Monaten ab den in Z 2 genannten Zeitpunkten gewahrt.
 (4) Kinder und Enkel (Abs. 2 Z 2 bis 6) gelten im Rahmen der Altersgrenzen des Abs. 3 Z 1 auch dann als Angehörige, wenn sie sich im Ausland in einer Schul- oder Berufsausbildung befinden; dies gilt auch bei nur vorübergehendem Aufenthalt im Inland.
 (5) Besteht für anspruchsberechtigte Angehörige nach diesem Bundesgesetz auch ein Leistungsanspruch gegen andere Träger einer gesetzlichen Krankenversicherung, so werden diese Leistungen nur einmal gewährt. Leistungspflichtig ist der Versicherungsträger, der zuerst in Anspruch genommen wird.
@@ -936,12 +923,12 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
   - b) logopädisch-phoniatrisch-audiologische oder
   - c) ergotherapeutische
 Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelung der gehobenen medizinisch-technischen Dienste, BGBl. Nr. 460/1992, zur freiberuflichen Ausübung des physiotherapeutischen Dienstes, des logopädisch-phoniatrisch-audiologischen Dienstes bzw. des ergotherapeutischen Dienstes berechtigt sind;
-- 2. eine auf Grund ärztlicher Verschreibung oder psychotherapeutischer Zuweisung erforderliche diagnostische Leistung eines klinischen Psychologen (einer klinischen Psychologin) gemäß § 12 Abs. 1 Z 2 des Psychologengesetzes, BGBl. Nr. 360/1990, der (die) zur selbständigen Ausübung des psychologischen Berufes gemäß § 10 Abs. 1 des Psychologengesetzes berechtigt ist;
+- 2. eine auf Grund ärztlicher Verschreibung oder psychotherapeutischer Zuweisung erforderliche diagnostische Leistung eines klinischen Psychologen oder einer klinischen Psychologin nach § 29 Abs. 1 des Psychologengesetzes 2013, BGBl. I Nr. 182/2013;
 - 3. eine psychotherapeutische Behandlung durch Personen, die gemäß § 11 des Psychotherapiegesetzes, BGBl. Nr. 361/1990, zur selbständigen Ausübung der Psychotherapie berechtigt sind, wenn nachweislich vor oder nach der ersten, jedenfalls vor der zweiten psychotherapeutischen Behandlung innerhalb desselben Abrechnungszeitraumes eine ärztliche Untersuchung (§ 2 Abs. 2 Z 1 des Ärztegesetzes 1998) stattgefunden hat;
 - 4. eine auf Grund ärztlicher Verschreibung erforderliche Leistung eines Heilmasseurs, der nach § 46 des Medizinischer Masseur- und Heilmasseurgesetzes, BGBl. I Nr. 169/2002, zur freiberuflichen Berufsausübung berechtigt ist.
 (2) In der Regel soll die Auswahl zwischen mindestens zwei zur Behandlung berufenen, für den Erkrankten in angemessener Zeit erreichbaren Ärzten oder Gruppenpraxen freigestellt sein. Bestehen bei der Versicherungsanstalt eigene Einrichtungen für die Gewährung der ärztlichen Hilfe oder wird diese durch Vertragseinrichtungen gewährt, muß die Wahl der Behandlung zwischen einer dieser Einrichtungen und einem oder mehreren Vertragsärzten (Wahlärzten) bzw. einer oder mehreren Vertrags-Gruppenpraxen (Wahl-Gruppenpraxen) unter gleichen Bedingungen freigestellt sein. Insoweit Zuzahlungen zu den Leistungen vorgesehen sind, müssen diese in den Ambulatorien, bei den freiberuflich tätigen Vertragsärzten und in den Vertrags-Gruppenpraxen gleich hoch sein.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 171/2004)
-(4) In den durch die Satzung unter Bedachtnahme auf eine ökonomische Beistellung der ärztlichen Hilfe und auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt festzusetzenden Fällen der Inanspruchnahme der ärztlichen Hilfe hat der Versicherte einen Behandlungsbeitrag zu entrichten. Die Höhe des Behandlungsbeitrags ist durch die Satzung unter Bedachtnahme auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt festzusetzen, wobei der Kostenanteil 20 % der dem Versicherungsträger erwachsenden Kosten nicht überschreiten darf. § 22 Abs. 6 erster Satz gilt entsprechend. Für jene Leistungen, die durch Zahlungen der Landesgesundheitsfonds abgegolten werden oder die die Versicherungsanstalt mit einem Pauschale abgilt, kann die Höhe des Behandlungsbeitrages in der Satzung bestimmt werden. Diese Behandlungsbeiträge haben sich an jenen Beträgen zu orientieren, die bei Inanspruchnahme eines Vertragspartners mit Einzelleistungshonorierung vorgeschrieben werden. Der Behandlungsbeitrag ist in der Regel nachträglich vorzuschreiben. Er ist längstens innerhalb eines Monates nach erfolgter Vorschreibung einzuzahlen. Erfolgt die Einzahlung nicht innerhalb dieser Zeit, erhöht sich der Behandlungsbeitrag um 10 v. H. Zur Eintreibung des Behandlungsbeitrages wird der Versicherungsanstalt die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1950). Die Versicherungsanstalt kann bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten von der Einhebung des Behandlungsbeitrages absehen oder einen bereits entrichteten Behandlungsbeitrag rückerstatten.
+(4) In den durch die Satzung unter Bedachtnahme auf eine ökonomische Beistellung der ärztlichen Hilfe und auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt festzusetzenden Fällen der Inanspruchnahme der ärztlichen Hilfe hat der Versicherte einen Behandlungsbeitrag zu entrichten. Die Höhe des Behandlungsbeitrags ist durch die Satzung unter Bedachtnahme auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt festzusetzen, wobei der Kostenanteil 20 % der dem Versicherungsträger erwachsenden Kosten nicht überschreiten darf. § 22 Abs. 6 gilt entsprechend. Für jene Leistungen, die durch Zahlungen der Landesgesundheitsfonds abgegolten werden oder die die Versicherungsanstalt mit einem Pauschale abgilt, kann die Höhe des Behandlungsbeitrages in der Satzung bestimmt werden. Diese Behandlungsbeiträge haben sich an jenen Beträgen zu orientieren, die bei Inanspruchnahme eines Vertragspartners mit Einzelleistungshonorierung vorgeschrieben werden. Der Behandlungsbeitrag ist in der Regel nachträglich vorzuschreiben. Er ist längstens innerhalb eines Monates nach erfolgter Vorschreibung einzuzahlen. Erfolgt die Einzahlung nicht innerhalb dieser Zeit, erhöht sich der Behandlungsbeitrag um 10 v. H. Zur Eintreibung des Behandlungsbeitrages wird der Versicherungsanstalt die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1950). Die Versicherungsanstalt kann bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten von der Einhebung des Behandlungsbeitrages absehen oder einen bereits entrichteten Behandlungsbeitrag rückerstatten.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40094921","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
@@ -1050,7 +1037,7 @@ für 2019: 20,31 €)
 - 3. wenn der Erkrankte wiederholt den Bestimmungen der Krankenordnung zuwidergehandelt hat, oder
 - 4. wenn es sich um eine ansteckende Krankheit handelt.
 (3) Ist die Anstaltspflege oder die medizinische Hauskrankenpflege nicht durch die Notwendigkeit ärztlicher Behandlung bedingt, so wird sie nicht gewährt.
-(4) Als Anstaltspflege gilt nicht die Unterbringung in einem Heim für Genesende, die ärztlicher Behandlung und besonderer Pflege bedürfen (§ 2 Abs. 1 Z. 3 des Bundesgesetzes über Krankenanstalten und Kuranstalten – KAKuG), und in einer Pflegeanstalt für chronisch Kranke, die ärztlicher Betreuung und besonderer Pflege bedürfen (§ 2 Abs. 1 Z. 4 KAKuG).
+(4) Als Anstaltspflege gilt nicht die Unterbringung in einer Pflegeanstalt für chronisch Kranke, die ärztlicher Betreuung und besonderer Pflege bedürfen (§ 2 Abs. 1 Z 3 KAKuG).
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12095544","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
@@ -1107,11 +1094,10 @@ für 2019: 20,31 €)
 § 70a. (1) Die Versicherungsanstalt kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft sowie nach Maßgabe des § 70 Maßnahmen zur Festigung der Gesundheit gewähren.
 (2) Als Maßnahmen im Sinne des Abs. 1 kommen insbesondere in Betracht:
 - 1. Landaufenthalt sowie Aufenthalt in Kurorten;
-- 2. Unterbringung in Genesungs- und Erholungsheimen;
-- 3. Unterbringung in Kuranstalten zur Verhinderung
+- 2. Unterbringung in Kuranstalten zur Verhinderung
   - a) einer unmittelbar drohenden Krankheit,
   - b) der Verschlimmerung einer bestehenden Krankheit;
-- 4. die Übernahme der Reisekosten in den Fällen der Z 1 bis 3 gemäß § 83 Abs. 5.
+- 3. die Übernahme der Reisekosten in den Fällen der Z 1 bis 3 gemäß § 83 Abs. 5.
 (3) Werden Versicherte (Angehörige) für Rechnung der Versicherungsanstalt in einer der in Abs. 2 Z 1 bis 3 angeführten Einrichtungen (ausgenommen die Fälle der Zuschussgewährung durch die Versicherungsanstalt) untergebracht, so haben diese eine Zuzahlung zu leisten, deren Höhe sich nach § 65a Abs. 5 zweiter bis vierter Satz richtet. Sie ist sogleich bei Antritt des Aufenthaltes im Voraus an die Versicherungsanstalt zu leisten.
 (4) Die Maßnahmen zur Festigung der Gesundheit können auch nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 28 des Allgemeinen Sozialversicherungsgesetzes) durch Gewährung von Zuschüssen für Landaufenthalt und Aufenthalt in Kurorten bzw. Kuranstalten erbracht werden.
 
@@ -1317,7 +1303,7 @@ Wochengeld gemäß den §§ 162 sowie 165 bis 168.
 (3a) Bemessungsgrundlage für die im § 1 Abs. 1 Z 17, 21 und 22 genannten Versicherten ist ihr Entgelt im Sinne des § 49 ASVG im Monat des Eintrittes des Versicherungsfalles.
 (3b) Die Bemessungsgrundlage für die im § 91 Abs. 2 genannten Personen ist, sofern die betreffende Person nicht nach diesem Bundesgesetz unfallversichert ist, nach § 181a Abs. 2 erster Satz ASVG oder nach § 182 ASVG zu ermitteln.
 (3c) Bemessungsgrundlage für die in § 7 Abs. 3 genannten Personen ist die letzte unmittelbar vor der Karenzierung bestandene Beitragsgrundlage.
-(4) Die Bemessungsgrundlage nach Abs. 1 bis 3c ändert sich jeweils um den auf eine Dezimalstelle gerundeten Hundertsatz, um den sich bei Bundesbeamten des Dienststandes das Gehalt der Gehaltsstufe 2 der Dienstklasse V nach dem Gehaltsgesetz 1956 einschließlich einer allfälligen Teuerungszulage ändert. Die Renten sind unter Berücksichtigung der neuen Bemessungsgrundlage von Amts wegen festzustellen.
+(4) Die Bemessungsgrundlage nach Abs. 1 bis 3c ändert sich jeweils um den auf eine Dezimalstelle gerundeten Hundertsatz, um den sich der Referenzbetrag nach § 3 Abs. 4 des Gehaltsgesetzes 1956 ändert. Die Renten sind unter Berücksichtigung der neuen Bemessungsgrundlage von Amts wegen festzustellen.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR12095574","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
@@ -1553,7 +1539,7 @@ erreicht, so sind solche Versicherungsfälle nach diesem Bundesgesetz auf Antrag
 § 113. (1) Die Bestimmungen über den Anspruch auf Witwen(Witwer)rente und das Ausmaß der Witwen(Witwer)rente – ausgenommen die Bestimmungen des § 112 Abs. 3 und 4 – gelten, soweit im folgenden nichts anderes bestimmt ist, sinngemäß für die frühere Ehefrau (den früheren Ehemann) des (der) verstorbenen Versicherten, wenn dieser (diese) zur Zeit seines (ihres) Todes aufgrund eines gerichtlichen Urteiles, eines gerichtlichen Vergleiches oder einer vor der Auflösung oder Nichtigerklärung der Ehe schriftlich eingegangenen Verpflichtung für den Lebensunterhalt seiner früheren Ehefrau (ihres früheren Ehemannes) aufzukommen oder dazu beizutragen hatte.
 (2) Die Witwen(Witwer)rente gebührt der früheren Ehefrau (dem früheren Ehemann) nur auf Antrag. Sie fällt, wenn der Antrag nicht innerhalb von drei Monaten nach dem Tod des (der) Versicherten gestellt wird, mit dem der Antragstellung folgenden Monatsersten, wenn der Antrag an einem Monatsersten gestellt wird, mit diesem Tage an.
 (3) Hat die frühere Ehefrau (der frühere Ehemann) gegen den verstorbenen Versicherten (die verstorbene Versicherte) nur einen befristeten Anspruch auf Unterhaltsleistungen gehabt, so besteht der Anspruch auf Witwen(Witwer)rente längstens bis zum Ablauf der Frist.
-(4) Die Witwen(Witwer)rente wird – wenn nicht die Voraussetzungen des Abs. 7 gegeben sind – mit dem Betrag gewährt, der dem gegen den (die) Versicherten (Versicherte) zur Zeit seines (ihres) Todes bestehenden Anspruch auf Unterhalt (Unterhaltsbeitrag), vermindert um einen der (dem) Anspruchsberechtigten nach dem (der) Versicherten gebührenden Versorgungsbezug, entspricht; sie darf die Höhe der der Witwe (dem Witwer) des (der) Versehrten unter Bedachtnahme auf die Bestimmung des § 116 gebührenden Witwen(Witwer)rente nicht übersteigen. Der der Bemessung der Witwen(Witwer)rente zugrunde gelegte Unterhaltsbeitrag ändert sich jeweils um den auf eine Dezimalstelle gerundeten Hundertsatz, um den sich bei Bundesbeamten des Dienststandes das Gehalt der Gehaltsstufe 2 der Dienstklasse V nach dem Gehaltsgesetz 1956 einschließlich einer allfälligen Teuerungszulage ändert.
+(4) Die Witwen(Witwer)rente wird – wenn nicht die Voraussetzungen des Abs. 7 gegeben sind – mit dem Betrag gewährt, der dem gegen den (die) Versicherten (Versicherte) zur Zeit seines (ihres) Todes bestehenden Anspruch auf Unterhalt (Unterhaltsbeitrag), vermindert um einen der (dem) Anspruchsberechtigten nach dem (der) Versicherten gebührenden Versorgungsbezug, entspricht; sie darf die Höhe der der Witwe (dem Witwer) des (der) Versehrten unter Bedachtnahme auf die Bestimmung des § 116 gebührenden Witwen(Witwer)rente nicht übersteigen. Der der Bemessung der Witwen(Witwer)rente zugrunde gelegte Unterhaltsbeitrag ändert sich jeweils um den auf eine Dezimalstelle gerundeten Hundertsatz, um den sich der Referenzbetrag nach § 3 Abs. 4 des Gehaltsgesetzes 1956 ändert.
 (5) Eine Erhöhung der Unterhaltsleistungen durch gerichtlichen Vergleich oder durch schriftlichen Vertrag ist unbeachtlich, wenn zwischen dem Abschluß des Vergleiches oder des Vertrages und dem Sterbetag des (der) Versicherten nicht mindestens ein Jahr vergangen ist.
 (6) Unterhaltsleistungen, die die Erben des (der) verstorbenen Versicherten aufgrund gesetzlicher Verpflichtungen der früheren Ehefrau (dem früheren Ehemann) erbringen, sind auf die Witwen(Witwer)rente der früheren Ehefrau (des früheren Ehemannes) anzurechnen.
 (7) Abs. 4 erster Halbsatz ist nicht anzuwenden, wenn
@@ -1607,7 +1593,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 ## § 118a
 <!-- {"label":"§ 118a","id":"NOR40178557","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
-**Belastungsausgleich für den Aufwand für Anstalts(Entbindungsheim)pflege**
+**Belastungsausgleich für den Aufwand für Anstaltspflege**
 § 118a. Für den Ausgleich der sich aus der Durchführung der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens ergebenden unterschiedlichen Belastungen der Krankenversicherungsträger ist § 322a des Allgemeinen Sozialversicherungsgesetzes entsprechend anzuwenden.
 
 ## § 118b
@@ -2034,16 +2020,17 @@ Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 od
 <!-- {"label":"§ 152","id":"NOR40178558","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Vermögensanlage**
-§ 152. (1) Die zur Anlage verfügbaren Mittel des Versicherungsträgers sind zinsenbringend anzulegen. Sie dürfen unbeschadet des Abs. 3 und des § 153 nur angelegt werden:
-- 1. in verzinslichen Wertpapieren, die in Euro von Mitgliedstaaten des EWR begeben wurden, deren Bonität als zweifelsfrei vorhanden erachtet wird, oder
-- 2. in verzinslichen Wertpapieren, die in Euro von Kreditinstituten begeben wurden, deren Bonität als zweifelsfrei vorhanden erachtet wird, oder
-- 3. in auf Euro lautenden Einlagen bei Kreditinstituten, deren Bonität als zweifelsfrei vorhanden erachtet wird, oder
-- 4. in Fonds, ausgenommen Immobilienfonds, unter den Beschränkungen nach den Z 1 bis 3 und nach Abs. 2 oder
-- 5. in Immobilienfonds.
-Für die Beurteilung der Bonität von Mitgliedstaaten des EWR sowie von Kreditinstituten können Mindest-Ratings der vom Markt anerkannten Rating-Agenturen herangezogen werden. Veranlagungen in Aktien und Aktienfonds sind nicht zulässig.
-(2) Der Einsatz derivativer Instrumente im Sinne der besonderen außerbilanzmäßigen Geschäfte nach Z 1 der Anlage 2 zu § 22 des Bankwesengesetzes ist zulässig, wenn er nachweislich zur Absicherung bestehender Positionen nach Abs. 1 dient.
-(3) Beschlüsse der Verwaltungskörper über Vermögensanlagen, die von den Vorschriften der Abs. 1 und 2 abweichen, bedürfen zu ihrer Wirksamkeit der Genehmigung der Bundesministerin für Gesundheit und Frauen; handelt es sich um Angelegenheiten, die auch in den Wirkungsbereich des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz fallen, so bedürfen solche Beschlüsse der Genehmigung durch die Bundesministerin für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz. Dabei ist jeweils das Einvernehmen mit dem Bundesminister für Finanzen herzustellen. Gegenstand solcher Beschlüsse können sowohl konkrete Vermögensanlagen in einem einzelnen Fall als auch durch gemeinsame Gruppenmerkmale gekennzeichnete und voraussichtlich vorzunehmende Vermögensanlagen sein; letzterenfalls sind die wesentlichen Gruppenmerkmale (zB die Art und die sonstigen näheren Umstände der beabsichtigten Vermögensanlagen, insbesondere auch der vorzusehende Mindestertrag) im Beschlußwortlaut festzulegen.
-(4) Der Versicherungsträger hat dafür Sorge zu tragen, dass die Veranlagung durch Personen erfolgt, die dafür fachlich geeignet sind und eine entsprechende Berufserfahrung nachweisen können. Für jede Vermögensanlage ist begleitend ein Risikomanagement durchzuführen.
+§ 152. (1) Die zur Anlage verfügbaren Mittel des Versicherungsträgers sind grundsätzlich zinsenbringend anzulegen. Anlagesicherheit und Liquidität haben Vorrang gegenüber der Erzielung eines angemessenen Ertrages. Die Mittel dürfen im Sinne der Anlagesicherheit unbeschadet des Abs. 3 und des § 153 nur angelegt werden:
+- 1. in verzinslichen Schuldverschreibungen (verzinslichen Wertpapieren), die in Euro von Mitgliedstaaten (bzw. deren Teilstaaten, Bundesländern, Provinzen) des EWR begeben wurden, deren Bonität als zweifelsfrei vorhanden erachtet wird, oder
+- 2. in verzinslichen Schuldverschreibungen, die in Euro von Kreditinstituten begeben wurden, deren Bonität als zweifelsfrei vorhanden erachtet wird und die ihren Sitz in einem Mitgliedstaat des EWR haben, oder
+- 3. in auf Euro lautenden Einlagen bei Kreditinstituten, deren Bonität als zweifelsfrei vorhanden erachtet wird und die ihren Sitz in einem Mitgliedstaat des EWR haben, oder
+- 4. in verzinslichen Schuldverschreibungen (Emissionen), deren Bonität als zweifelsfrei vorhanden erachtet wird und die von Emittenten/Emittentinnen mit Sitz in einem Mitgliedstaat des EWR begeben wurden, oder
+- 5. in Unternehmensanleihen von Emittenten/Emittentinnen, deren Bonität als zweifelsfrei vorhanden erachtet wird und die ihren Sitz in einem Mitgliedstaat des EWR haben, oder
+- 6. in Fonds im Sinne des Investmentfondsgesetzes 2011, BGBl. I Nr. 77/2011, die den Kriterien nach den Z 1 bis 5 entsprechen.
+Für die Beurteilung der Bonität können Mindest-Ratings der vom Markt anerkannten Rating-Agenturen herangezogen werden. Veranlagungen in nachrangige Schuldverschreibungen (nachrangige Wertpapiere) sind nicht zulässig.
+(2) Der Einsatz derivativer Instrumente im Sinne der Arten von Derivatgeschäften nach Anhang II Abs. 1 lit. a bis d der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 646/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, zuletzt geändert durch die Delegierte Verordnung (EU) 2015/1556, ABl. Nr. L 244 vom 19.09.2015 S. 9, ist zulässig, wenn er nachweislich zur Absicherung bestehender Positionen nach Abs. 1 dient.
+(3) Beschlüsse der Verwaltungskörper über Vermögensveranlagungen, die in den Abs. 1 und 2 nicht erwähnt sind, bedürfen zu ihrer Wirksamkeit der Genehmigung durch die Bundesministerin für Gesundheit; handelt es sich um Angelegenheiten, die auch in den Wirkungsbereich des Bundesministers für Arbeit, Soziales und Konsumentenschutz fallen, so bedürfen solche Beschlüsse der Genehmigung durch die Bundesministerin für Gesundheit im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz. Dabei ist jeweils das Einvernehmen mit dem Bundesminister für Finanzen herzustellen. Kriterien für die Genehmigung der beabsichtigten Vermögensveranlagung sind jedenfalls Anlagensicherheit, Liquidität und Ertragsangemessenheit. Gegenstand solcher Beschlüsse können sowohl konkrete Vermögensanlagen in einem einzelnen Fall als auch durch gemeinsame Gruppenmerkmale gekennzeichnete und voraussichtlich vorzunehmende Vermögensanlagen sein.
+(4) Der Versicherungsträger hat dafür zu sorgen, dass die Veranlagung durch Personen erfolgt, die dafür fachlich geeignet sind und eine entsprechende Berufserfahrung nachweisen können. Für jede Vermögensanlage ist begleitend ein Risikomanagement durchzuführen. Eine angemessene Funktionstrennung zwischen der Veranlagung und dem Risikomanagement ist zu gewährleisten.
 
 ## § 153
 <!-- {"label":"§ 153","id":"NOR40043427","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -2858,7 +2845,8 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 <!-- {"label":"§ 241","id":"NOR40178559","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 79/2015**
-§ 241. Die §§ 2 Abs. 1 Z 5, 8 Abs. 4, 12 samt Überschrift, 15a Abs. 1 und 19 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2015 treten mit 1. Jänner 2017 in Kraft.
+§ 241. (1) Die §§ 12 samt Überschrift und 15a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2015 treten mit 1. Jänner 2018 in Kraft.
+(2) Die §§ 2 Abs. 1 Z 5, 8 Abs. 4 und 19 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2015 treten gleichzeitig mit den in § 689 Abs. 1a ASVG genannten Bestimmungen in Kraft.
 
 ## § 242
 <!-- {"label":"§ 242","id":"NOR40174446","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
