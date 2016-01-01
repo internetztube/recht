@@ -78,7 +78,7 @@ language_status: "official"
 § 10. Unter Schriften im Sinne des § 1 sind die in den Tarifbestimmungen (§ 14) angeführten Eingaben und Beilagen, amtlichen Ausfertigungen, Protokolle, Rechnungen und Zeugnisse zu verstehen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40118958","since":"2010-07-01","amended_by":"BGBl. I Nr. 34/2010"} -->
+<!-- {"label":"§ 11","id":"NOR40178483","since":"2016-01-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 § 11. (1) Die Gebührenschuld entsteht
 - 1. bei Ansuchen um Erteilung und Ausfolgung eines Aufenthaltstitels (§ 14 Tarifpost 8 Abs. 5) sowie bei den im § 14 Tarifpost 10 Abs. 1 Z 1 bis 9 angeführten Schriften in Patent-, Gebrauchsmuster-, Marken- und Musterangelegenheiten mit Überreichung, bei den übrigen Eingaben sowie bei Beilagen und Protokollen gemäß § 14 Tarifpost 7 Abs. 1 Z 1 und 2 in dem Zeitpunkt, in dem die das Verfahren in einer Instanz schriftlich ergehende abschließende Erledigung über die in der Eingabe enthaltenen Anbringen zugestellt wird;
@@ -88,6 +88,11 @@ language_status: "official"
 - 5. bei Zeugnissen im Zeitpunkt der Unterzeichnung oder der Hinausgabe; bei den im Ausland ausgestellten Zeugnissen, sobald von ihnen im Inland ein amtlicher Gebrauch gemacht wird;
 - 6. bei Unterschriftsbeglaubigungen im Zeitpunkt der Unterzeichnung durch die Urkundsperson; bei Unterschriftsbeglaubigungen durch vergleichbare ausländische Urkundspersonen, sobald von der Beglaubigung im Inland ein amtlicher Gebrauch gemacht wird.
 (2) Automationsunterstützt oder in jeder anderen technisch möglichen Weise eingebrachte Eingaben und Beilagen sowie auf die Weise ergehende Erledigungen, amtliche Ausfertigungen, Protokolle und Zeugnisse stehen schriftlichen Eingaben und Beilagen, Erledigungen, amtlichen Ausfertigungen, Protokollen und Zeugnissen gleich.
+(3) Für Eingaben und Beilagen, die auf elektronischem Weg unter Inanspruchnahme der Funktion Bürgerkarte (§§ 4 ff E-GovG) eingebracht werden, ermäßigen sich die in den Tarifposten 5 Abs. 1 und 6 Abs. 1 und 2 des § 14 angeführten Beträge
+- – von 3,90 Euro auf 2,30 Euro,
+- – von 14,30 Euro auf 8,60 Euro,
+- – von 21,80 Euro auf 13,10 Euro,
+- – von 47,30 Euro auf 28,40 Euro.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12042957","since":"1957-12-20"} -->
