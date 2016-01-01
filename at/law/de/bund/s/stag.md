@@ -28,23 +28,24 @@ language_status: "official"
 (2) Den Staatsanwaltschaften, Oberstaatsanwaltschaften und der Generalprokuratur steht ein Leiter vor. Dieser vertritt die Behörde nach außen, beaufsichtigt die Tätigkeiten der ihm unterstehenden Organe und erteilt ihnen erforderlichenfalls Weisungen. Er ist im Einzelfall befugt, die Amtsverrichtungen aller ihm untergeordneten Organe selbst zu übernehmen oder mit der Wahrnehmung staatsanwaltschaftlicher Aufgaben aus schwerwiegenden Gründen einen anderen als den nach der Geschäftsverteilung zuständigen Staatsanwalt zu betrauen.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40123733","since":"2011-09-01","amended_by":"BGBl. I Nr. 108/2010"} -->
+<!-- {"label":"§ 2a","id":"NOR40173107","since":"2016-01-01","amended_by":"BGBl. I Nr. 96/2015"} -->
 
 **Zentrale Staatsanwaltschaft zur Verfolgung von Wirtschaftsstrafsachen und Korruption**
 § 2a. (1) Zur wirksamen bundesweiten Verfolgung von Wirtschaftskriminalität, Korruption und entsprechenden Organisationsdelikten (§ 20a Abs. 1 StPO) und zur Führung von großen und komplexen Verfahren wegen Wirtschaftsstrafsachen und wegen Missbrauchs der Amtsgewalt gemäß § 302 StGB sowie zur Wahrnehmung zentraler Funktionen im Bereich der justiziellen Rechtshilfe und der Zusammenarbeit mit den zuständigen Einrichtungen der Europäischen Union sowie den Justizbehörden der Mitgliedstaaten der Europäischen Union wegen solcher Straftaten besteht am Sitz der Oberstaatsanwaltschaft Wien für das gesamte Bundesgebiet unter der Bezeichnung „Zentrale Staatsanwaltschaft zur Verfolgung von Wirtschaftsstrafsachen und Korruption“ eine zentrale Staatsanwaltschaft (WKStA).
 (2) Der Wirkungsbereich der WKStA erstreckt sich auf das gesamte Bundesgebiet. Die personelle Ausstattung der WKStA hat auf die für ihre Aufgaben erforderlichen rechtlichen, betriebswirtschaftlichen und sonstigen Kenntnisse, Fähigkeiten und Eignung sowie auf hinreichende Erfahrungen im Tätigkeitsbereich sowie zur konzentrierten Führung solcher Verfahren Bedacht zu nehmen.
-(3) Die WKStA hat in den im Gesetz vorgesehenen Fällen der OStA Wien zu berichten; § 8 Abs. 1 erster Satz gilt sinngemäß mit der Maßgabe, dass die WKStA vor einer Beendigung des Ermittlungsverfahrens nach den Bestimmungen des 10. bis 12. Hauptstückes der StPO zu berichten hat. Davor hat sie über bedeutende Verfahrensschritte zu informieren, nachdem diese angeordnet wurden.
+(3) In den im Gesetz vorgesehenen Fällen hat die WKStA der OStA Wien zu berichten.
 (4) Die WKStA hat dem Bundesminister für Justiz bis Ende April eines jeden Jahres über die im abgelaufenen Kalenderjahr erledigten und über die noch anhängigen Strafsachen zu berichten. In diesem Bericht hat die WKStA ihre Wahrnehmungen über Zustand und Gang der Bekämpfung von Wirtschaftskriminalität sowie Korruptions- und entsprechenden Organisationsdelikten und über Mängel der Gesetzgebung oder des Geschäftsganges aufzunehmen und gegebenenfalls geeignete Änderungsvorschläge zu unterbreiten.
 (5) Es ist in geeigneter Weise – gegebenenfalls im Wege des § 2 Abs. 5a Justizbetreuungsagentur-Gesetz (JBA-G), BGBl. I Nr. 101/2008 – dafür Sorge zu tragen, dass der WKStA zumindest fünf Experten aus dem Finanz- oder Wirtschaftsbereich zur Verfügung stehen.
+(6) Bei der WKStA besteht ein internetbasiertes Hinweisgebersystem, über welches Hinweise insbesondere wegen der in § 20a Abs. 1 StPO genannten Vergehen oder Verbrechen auch anonym gemeldet werden können. § 80 StPO bleibt unberührt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40093873","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 3","id":"NOR40173108","since":"2016-01-01","amended_by":"BGBl. I Nr. 96/2015"} -->
 
 **Abschnitt II**
 **Organe der Staatsanwaltschaften**
 **Staatsanwälte**
 § 3. (1) Die Staatsanwaltschaften üben ihre ihnen von den Gesetzen zugewiesene Tätigkeit unbeschadet des § 4 Abs. 1 zweiter Satz durch Staatsanwälte aus.
-(2) Die bei den Staatsanwaltschaften ernannten und ständig tätigen Staatsanwälte sind in Erfüllung der Aufgaben dieser Behörden Organe der Rechtspflege.
+(2) Die bei den Staatsanwaltschaften ernannten und ständig tätigen Staatsanwälte sind Organe der ordentlichen Gerichtsbarkeit. In Verfahren wegen mit gerichtlicher Strafe bedrohter Handlungen nehmen sie Ermittlungs- und Anklagefunktionen wahr.
 (3) Außer den Staatsanwälten können auch Richter und Richteramtsanwärter nach erfolgreicher Ablegung der Richteramtsprüfung, die Staatsanwaltschaften zur Dienstleistung zugewiesen sind, als deren Organe tätig sein.
 
 ## § 4
@@ -70,13 +71,13 @@ language_status: "official"
 (6) Die Zusammenfassung von Referaten in Gruppen und die Übertragung bestimmter Geschäfte zur selbständigen Behandlung entbinden den Behördenleiter nicht von seinen Aufsichtspflichten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40164058","since":"2015-01-01","amended_by":"BGBl. I Nr. 71/2014"} -->
+<!-- {"label":"§ 6","id":"NOR40173109","since":"2016-01-01","amended_by":"BGBl. I Nr. 96/2015"} -->
 
 **Geschäftsverteilung**
 § 6. (1) Die Leiter der Staatsanwaltschaften haben die Einteilung der Staatsanwälte auf die einzelnen Referate und deren erforderliche Zusammenfassung zu Gruppen alljährlich so vorzunehmen, daß eine möglichst gleichmäßige Auslastung aller Staatsanwälte erreicht wird. Zu diesem Zweck haben erforderlichenfalls auch der Behördenleiter, der (die) Erste(n) Stellvertreter und allfällige Gruppenleiter ein eigenes Referat zu führen.
 (2) Die Leiter der Staatsanwaltschaften können im Rahmen der Geschäftsverteilung einen Teil ihrer Befugnisse (§ 2 Abs. 2) dem Ersten Stellvertreter übertragen, soweit dies zum Auslastungsausgleich notwendig ist. Die Leiter der Medienstellen (Mediensprecher) und deren Vertreter sind in der Geschäftsverteilung für Justizverwaltungssachen gesondert auszuweisen.
-(3) Die Geschäftsverteilungen der Staatsanwaltschaften sind ehestens – tunlichst vor ihrem Wirksamwerden – der Oberstaatsanwaltschaft zur Kenntnis zu bringen; aus wichtigen Gründen kann der Leiter der Oberstaatsanwaltschaft anordnen, daß die Geschäftsverteilung geändert wird.
-(4) Die Oberstaatsanwaltschaften und die Generalprokuratur haben ihre Geschäftsverteilung dem Bundesministerium für Justiz zur Kenntnis zu bringen.
+(3) Die Geschäftsverteilungen der Staatsanwaltschaften sind ehestens – tunlichst vor ihrem Wirksamwerden – der Oberstaatsanwaltschaft in geeigneter Weise zur Kenntnis zu bringen; aus wichtigen Gründen kann der Leiter der Oberstaatsanwaltschaft anordnen, daß die Geschäftsverteilung geändert wird.
+(4) Die Oberstaatsanwaltschaften und die Generalprokuratur haben ihre Geschäftsverteilung dem Bundesministerium für Justiz in geeigneter Weise zur Kenntnis zu bringen.
 (5) Während des Kalenderjahres darf die Geschäftsverteilung nur aus schwerwiegenden Gründen geändert werden.
 (6) Im Gebäude jeder Staatsanwaltschaft ist eine Geschäftsverteilungsübersicht anzuschlagen.
 
@@ -95,20 +96,24 @@ language_status: "official"
 § 7. Bei den Staatsanwaltschaften wird eine Geschäftsstelle eingerichtet, die mit der erforderlichen Anzahl von Beamten oder Vertragsbediensteten zu besetzen ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40110138","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
+<!-- {"label":"§ 8","id":"NOR40173110","since":"2016-01-01","amended_by":"BGBl. I Nr. 96/2015"} -->
 
 **Berichte der Staatsanwaltschaften**
-§ 8. (1) Die Staatsanwaltschaften haben über Strafverfahren, an denen wegen der Bedeutung der aufzuklärenden Straftat oder der Person des Tatverdächtigen ein besonderes öffentliches Interesse besteht, oder in denen noch nicht hinreichend geklärte Rechtsfragen von grundsätzlicher Bedeutung zu beurteilen sind, von sich aus der jeweils übergeordneten Oberstaatsanwaltschaft unter Mitteilung der etwa schon getroffenen Anordnungen zu berichten und in diesen Berichten zum beabsichtigten weiteren Vorgehen Stellung zu nehmen. Über Strafverfahren gegen Mitglieder eines allgemeinen Vertretungskörpers ist jedenfalls zu berichten, es sei denn, dass ein Zusammenhang mit der politischen Tätigkeit des Mitglieds auszuschließen ist.
-(2) Die Oberstaatsanwaltschaften können in Wahrnehmung ihrer Aufsichts- und Weisungsbefugnisse, insbesondere auch zur Förderung einer einheitlichen Rechtsanwendung, schriftlich anordnen, dass ihnen über bestimmte Gruppen von Strafsachen Bericht erstattet werde; sie können auch in Einzelfällen Berichte anfordern.
-(3) Berichte nach Abs. 1 sind anlässlich der ersten Anordnung zu erstatten, in zweifelhaften Fällen schon davor (Anfallsbericht). Im Übrigen richten sich Zeitpunkt und Art der Berichterstattung über den Fortgang des Verfahrens nach den besonderen Anordnungen der Oberstaatsanwaltschaften.
+§ 8. (1) Die Staatsanwaltschaften haben über Strafsachen, an denen wegen der Bedeutung der aufzuklärenden Straftat oder der Funktion des Verdächtigen im öffentlichen Leben ein besonderes öffentliches Interesse besteht, oder in denen noch nicht hinreichend geklärte Rechtsfragen von grundsätzlicher Bedeutung zu beurteilen sind, von sich aus der jeweils übergeordneten Oberstaatsanwaltschaft zu berichten.
+(1a) Berichte nach Abs. 1 haben das beabsichtigte Vorgehen darzustellen und zu begründen. Ihnen ist der Entwurf der beabsichtigten Erledigung anzuschließen. Soweit sich diese Angaben nicht aus dem Entwurf der Erledigung ergeben, haben sie insbesondere zu enthalten:
+- 1. eine Darstellung des dem Bericht zu Grunde liegenden Sachverhalts;
+- 2. die aufgenommenen Beweise und deren Würdigung;
+- 3. die rechtliche Beurteilung des Sachverhalts.
+(2) Die Oberstaatsanwaltschaften können in Wahrnehmung ihrer Aufsichts- und Weisungsbefugnisse, insbesondere auch zur Förderung einer einheitlichen Rechtsanwendung, schriftlich anordnen, dass ihnen über bestimmte Gruppen von Strafsachen Bericht erstattet werde; sie können auch in Einzelfällen Berichte anfordern, wobei sich Zeitpunkt und Art der Berichterstattung nach den besonderen Anordnungen der Oberstaatsanwaltschaften richten.
+(3) Berichte nach Abs. 1 sind grundsätzlich vor einem Absehen von der Einleitung des Ermittlungsverfahrens (§ 35c), einer Beendigung des Ermittlungsverfahrens nach den Bestimmungen des 10. und 11. Hauptstückes der StPO, dem Einbringen (§ 210 StPO) oder dem Rücktritt von einer Anklage (§ 227), oder vor der Entscheidung über einen Rechtsmittelverzicht oder die Ausführung eines Rechtsmittels im Hauptverfahren zu erstatten, es sei denn, dass zuvor eine Anordnung oder ein Antrag von der Beurteilung einer noch nicht hinreichend geklärten Rechtsfrage von grundsätzlicher Bedeutung abhängt. Im Übrigen haben die Staatsanwaltschaften in Strafverfahren, die einer Berichtspflicht nach Abs. 1 unterliegen, über bedeutende Verfahrensschritte, insbesondere Zwangsmaßnahmen (§§ 102 Abs. 1 zweiter Satz, 105 Abs. 1 StPO), zu informieren, nachdem diese angeordnet wurden.
 (4) Der Pflicht zur Berichterstattung über eine beabsichtige Verfügung oder Erledigung stehen Anordnungen und Anträge, die wegen Gefahr im Verzug sofort gestellt werden müssen, nicht entgegen.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40164059","since":"2015-01-01","amended_by":"BGBl. I Nr. 71/2014"} -->
+<!-- {"label":"§ 8a","id":"NOR40173111","since":"2016-01-01","amended_by":"BGBl. I Nr. 96/2015"} -->
 
 **Erlässe und Berichte der Oberstaatsanwaltschaften**
-§ 8a. (1) Die Oberstaatsanwaltschaften haben Berichte gemäß § 8 zu prüfen und gegebenenfalls die erforderlichen Anordnungen zu erteilen.
-(2) Soweit nicht bloß Strafsachen mit räumlich begrenzter Bedeutung betroffen sind, haben die Oberstaatsanwaltschaften Berichte gemäß § 8 Abs. 1 mit einer Stellungnahme, ob gegen das beabsichtigte Vorgehen oder die Art der zur Genehmigung vorgelegten Erledigung ein Einwand besteht, dem Bundesminister für Justiz vorzulegen, der sodann gegenüber der berichtenden Oberstaatsanwaltschaft gemäß Abs. 1 vorzugehen hat.
+§ 8a. (1) Die Oberstaatsanwaltschaften haben Berichte gemäß § 8 zu prüfen und gegebenenfalls die erforderlichen Weisungen (§ 29) zu erteilen. Diese haben sich vor einem beabsichtigten Vorgehen nach Abs. 2 auf bloße Aufträge zur Beseitigung von Unvollständigkeiten der vorgelegten Berichte (§ 8 Abs. 1a) zu beschränken.
+(2) Soweit nicht bloß Strafsachen mit räumlich begrenzter Bedeutung betroffen sind oder eine noch nicht hinreichend geklärte Rechtsfrage von grundsätzlicher Bedeutung zu beurteilen ist, haben die Oberstaatsanwaltschaften Berichte gemäß § 8 Abs. 1 mit einer Stellungnahme, ob gegen das beabsichtigte Vorgehen oder die Art der zur Genehmigung vorgelegten Erledigung ein Einwand besteht, dem Bundesminister für Justiz vorzulegen, der sodann gegenüber der berichtenden Oberstaatsanwaltschaft gemäß Abs. 1 vorzugehen hat.
 (3) In Wahrnehmung seiner Aufsichts- und Weisungsbefugnisse (§ 29a), zur Förderung einer einheitlichen Rechtsanwendung sowie zur Berichterstattung gegenüber gesetzgebenden Körperschaften, ihren Organen und internationalen Organisationen kann der Bundesminister für Justiz gemäß § 8 Abs. 2 vorgehen. Er kann in diesen Fällen von den Oberstaatsanwaltschaften auch Berichte über die Sachbehandlung in einzelnen Verfahren anfordern. Dies ist im Tagebuch ersichtlich zu machen.
 (4) Formlose Auskünfte und Informationen an das Bundesministerium für Justiz über den Gegenstand und Stand eines Verfahrens zur Beantwortung von medialen Anfragen stellen keine Berichte im Sinne des Abs. 3 dar.
 
@@ -119,12 +124,12 @@ language_status: "official"
 § 9. In den im § 8 genannten Fällen haben die staatsanwaltschaftlichen Organe bei den Bezirksgerichten der Staatsanwaltschaft von sich aus Bericht zu erstatten und außer bei Gefahr im Verzug deren Weisungen abzuwarten.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40093881","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 10","id":"NOR40173112","since":"2016-01-01","amended_by":"BGBl. I Nr. 96/2015"} -->
 
 **Monats- und Jahresberichte**
 § 10. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 112/2007)
 (2) Alljährlich haben die Staatsanwaltschaften der Oberstaatsanwaltschaft über die auf Grund öffentlicher Anklage geführten Strafverfahren einen Geschäftsausweis vorzulegen und die Entwicklung des Geschäftsanfalles zu erläutern. Die Oberstaatsanwaltschaften haben diese Geschäftsausweise zu prüfen, sie gegebenenfalls richtigstellen zu lassen oder sonst erforderliche Verfügungen zu treffen. Sie haben eine Gesamtübersicht zusammenzustellen, der die Ausweiszahlen der ihnen unterstellten Staatsanwaltschaften zu entnehmen sind.
-(3) Die Oberstaatsanwaltschaften und die Generalprokuratur haben dem Bundesministerium für Justiz nach Ablauf jedes Jahres über die im Laufe dieses Jahres erledigten und über die noch anhängigen Strafsachen zu berichten. Die Oberstaatsanwaltschaften haben ferner Übersichten über die Disziplinarsachen der Richter und der Notare vorzulegen.
+(3) Die Oberstaatsanwaltschaften haben dem Bundesministerium für Justiz Übersichten über die Disziplinarsachen der Richter und der Notare vorzulegen.
 (4) Alljährlich haben die Staatsanwaltschaften den Oberstaatsanwaltschaften und diese sowie die Generalprokuratur dem Bundesministerium für Justiz ihre Wahrnehmungen über Zustand und Gang der Rechtspflege sowie über Mängel der Gesetzgebung oder des Geschäftsganges zu berichten und gegebenenfalls geeignete Änderungsvorschläge zu unterbreiten.
 (5) Die Staatsanwaltschaften und die Oberstaatsanwaltschaften haben unbeschadet der Verpflichtung nach Abs. 2 an Statistiken und automationsunterstützten Informationssystemen im Justizbereich durch Beistellung von Daten und Unterlagen mitzuwirken. Auch die Generalprokuratur hat gegebenenfalls einen Beitrag zu Statistiken und Informationssystemen zu leisten.
 
@@ -141,22 +146,52 @@ language_status: "official"
 (4) Der Bundesminister für Justiz hat auf Grundlage der Berichte der Staatsanwaltschaften und des Berichtes des Rechtsschutzbeauftragten alljährlich dem Nationalrat, dem Datenschutzrat und der Datenschutzbehörde einen Gesamtbericht über den Einsatz besonderer Ermittlungsmaßnahmen zu erstatten, soweit diese mit gerichtlicher Bewilligung durchgeführt wurden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40093883","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 29","id":"NOR40173113","since":"2016-01-01","amended_by":"BGBl. I Nr. 96/2015"} -->
 
 **Abschnitt V**
 **WEISUNGEN**
 **Weisungen der Oberstaatsanwaltschaften**
 § 29. (1) Weisungen der Oberstaatsanwaltschaften zur Sachbehandlung in einem bestimmten Verfahren sind den Staatsanwaltschaften schriftlich unter Bezugnahme auf diese Gesetzesstelle zu erteilen und zu begründen. Ist das aus besonderen Gründen, insbesondere wegen Gefahr im Verzug, nicht möglich, so ist eine mündlich erteilte Weisung so bald wie möglich schriftlich zu bestätigen.
-(2) Wird die Sachbehandlung in einem bestimmten Verfahren mündlich erörtert, so hat die Staatsanwaltschaft das Ergebnis einer solchen Erörterung in einer Niederschrift festzuhalten, in der insbesondere anzuführen ist, ob sich eine übereinstimmende Rechtsauffassung ergeben hat oder die Oberstaatsanwaltschaft eine Weisung erteilt hat.
+(2) Wird die Sachbehandlung in einem bestimmten Verfahren mündlich erörtert, so hat die Staatsanwaltschaft das Ergebnis einer solchen Erörterung in einer Niederschrift festzuhalten, in der insbesondere anzuführen ist, ob sich eine übereinstimmende Rechtsauffassung ergeben hat oder die Oberstaatsanwaltschaft eine Weisung erteilt hat. Die Niederschrift ist von sämtlichen anwesenden Personen zu unterfertigen.
 (3) Die Staatsanwaltschaft hat die Weisung oder die Niederschrift dem Tagebuch anzuschließen. Eine Ausfertigung der Weisung oder der Niederschrift hat sie im Ermittlungsverfahren dem Ermittlungsakt (§ 34c), im Haupt- und Rechtsmittelverfahren dem auf eine gerichtliche Entscheidung abzielenden Antrag anzuschließen.
 
 ## § 29a
-<!-- {"label":"§ 29a","id":"NOR40093884","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 29a","id":"NOR40173114","since":"2016-01-01","amended_by":"BGBl. I Nr. 96/2015"} -->
 
 **Weisungen an die Oberstaatsanwaltschaft**
-§ 29a. (1) Weisungen des Bundesministers für Justiz zur Sachbehandlung in einem bestimmten Verfahren sind den Oberstaatsanwaltschaften schriftlich unter Bezugnahme auf diese Gesetzesstelle zu erteilen und zu begründen. Die Oberstaatsanwaltschaften haben sodann gemäß § 29 vorzugehen.
+§ 29a. (1) Der Bundesminister für Justiz hat die Berichte der Oberstaatsanwaltschaften sowie das beabsichtigte Vorgehen zu prüfen. Weisungen sind unter Bezugnahme auf diese Gesetzesstelle schriftlich auszufertigen und zu begründen. Die Oberstaatsanwaltschaften haben sodann gemäß § 29 vorzugehen.
+(1a) Der Bundesminister für Justiz prüft das beabsichtigte Vorgehen grundsätzlich aufgrund der vorgelegten Berichte. Er kann jedoch Ermittlungs- oder Strafakten oder einzelne Aktenteile anfordern, um insbesondere begründete Bedenken oder Anhaltspunkte für Unvollständigkeiten der vorgelegten Berichte (§ 8 Abs. 1a) aufzuklären. Eine Weisung hat der Bundesminister für Justiz jedenfalls zu erteilen, wenn
+- 1. der Bericht über entscheidende Tatsachen undeutlich, unvollständig, mit sich im Widerspruch oder nur offenbar unzureichend begründet ist,
+- 2. zwischen den Angaben des Berichts und jenen des Erledigungsentwurfs ein erheblicher Widerspruch besteht, oder
+- 3. im Rahmen der rechtlichen Beurteilung des Sachverhalts ein Gesetz verletzt oder unrichtig angewendet wurde.
 (2) Für die mündliche Erörterung der Sachbehandlung in einem bestimmten Verfahren gilt § 29 Abs. 2 sinngemäß, wobei die Niederschrift durch die Oberstaatsanwaltschaft abzufassen ist, soweit die Staatsanwaltschaft an der mündlichen Erörterung nicht beteiligt war.
 (3) Der Bundesminister für Justiz hat dem Nationalrat und dem Bundesrat jährlich über die von ihm erteilten Weisungen zu berichten, nachdem das der Weisung zu Grunde liegende Verfahren beendet wurde.
+
+## § 29b
+<!-- {"label":"§ 29b","id":"NOR40173118","since":"2016-01-01","amended_by":"BGBl. I Nr. 96/2015"} -->
+
+**Beirat für den ministeriellen Weisungsbereich („Weisungsrat“)**
+§ 29b. (1) Bei der Generalprokuratur besteht ein Beirat für den ministeriellen Weisungsbereich („Weisungsrat“). Diesem gehören der Generalprokurator als Vorsitzender und zwei weitere Mitglieder an. Im Fall ihrer Verhinderung werden der Generalprokurator durch seine Ersten Stellvertreter in der Rangfolge (§ 182 Abs. 3 RStDG), die beiden weiteren Mitglieder durch Ersatzmitglieder vertreten.
+(2) Die beiden weiteren Mitglieder und zwei Ersatzmitglieder werden auf Basis einer Vorauswahl durch den Rechtsschutzbeauftragten der Justiz (§ 47a StPO) nach Anhörung der Präsidenten des Verfassungsgerichtshofs, des Verwaltungsgerichtshofs und des Obersten Gerichtshofs über Vorschlag der Bundesregierung vom Bundespräsidenten für die Dauer von sieben Jahren bestellt. Wiederbestellungen sind nicht zulässig. Der Vorschlag hat zumindest doppelt so viele Namen zu enthalten, wie Personen als Mitglieder zu bestellen sind. Bei vorzeitigem Ausscheiden eines Mitglieds oder Ersatzmitglieds ist ein Nachfolger für den Rest der Funktionsperiode zu bestellen.
+(3) Die Bestellung der weiteren Mitglieder und der Ersatzmitglieder endet bei Verzicht, im Fall des Todes, mit Ende der Funktionsperiode oder wegen nachträglicher Unvereinbarkeit gemäß Abs. 4, im Fall des Endes der Funktionsperiode jedoch nicht vor einer Neubestellung gemäß Abs. 2. Jedes Mitglied des Weisungsrats hat eine Befangenheit im Sinne des § 47 Abs. 1 StPO unverzüglich den anderen Mitgliedern anzuzeigen.
+(4) Die gemäß Abs. 2 bestellten weiteren Mitglieder und Ersatzmitglieder des Weisungsrats müssen besondere Kenntnisse und Erfahrungen auf dem Gebiet des Straf- und Strafverfahrensrechts aufweisen sowie mindestens fünfzehn Jahre in einem Beruf im Bereich des Strafrechts tätig gewesen sein, für den der Abschluss des Studiums der Rechtswissenschaften Berufsvoraussetzung ist. Richter- und Staatsanwälte des Dienststandes, der Rechtsschutzbeauftragte und seine Stellvertreter, Rechtsanwälte, die in die Liste der Rechtsanwälte eingetragen sind, und andere Personen, die vom Amt eines Geschworenen oder Schöffen ausgeschlossen oder zu diesem nicht berufen sind (§§ 2 und 3 des Geschworenen- und Schöffengesetzes) dürfen als weitere Mitglieder nicht bestellt werden. Das Gleichbehandlungsgebot ist zu beachten.
+(5) Der Weisungsrat ist beschlussfähig, wenn der Vorsitzende oder seine Vertretung und zwei weitere Personen als Mitglieder oder Ersatzmitglieder anwesend sind. Er trifft seine Entscheidungen mit einfacher Mehrheit. Eine Stimmenthaltung ist unzulässig. Eine Beschlussfassung im Umlaufweg ist zulässig, wenn sich sämtliche Mitglieder des Weisungsrats damit im Einzelfall einverstanden erklären.
+(6) Die Sitzungen und Abstimmungen des Weisungsrats sind nicht öffentlich. Die Mitglieder des Weisungsrats unterliegen der Amtsverschwiegenheit. Sie sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden. Die Äußerungen (§ 29c Abs. 3) des Weisungsrats können von diesem in sinngemäßer Anwendung des § 35b bekannt gegeben werden.
+(7) Die näheren Regelungen über die Aufgaben des Vorsitzenden, Rechte und Pflichten der Mitglieder, die Einberufung von Sitzungen, die Vertretung der weiteren Mitglieder im Verhinderungsfall, die Bedingungen der Beschlussfassung im Umlaufweg und die Protokollierung sind in einer Geschäftsordnung des Weisungsrats zu treffen, die der Genehmigung des Bundesministers für Justiz bedarf.
+(8) Die Kanzleigeschäfte des Weisungsrats werden von der Geschäftsstelle der Generalprokuratur wahrgenommen. Den gemäß Abs. 2 bestellten Mitgliedern und Ersatzmitgliedern des Weisungsrats gebührt als Entschädigung für die Erfüllung ihrer Aufgaben nach diesem Bundesgesetz für jede, wenn auch nur begonnene Stunde ein Zehntel der Entschädigung eines Ersatzmitgliedes des Verfassungsgerichtshofes für einen Sitzungstag (§ 4 Abs. 3 des Verfassungsgerichtshofgesetzes). Für die Vergütung ihrer Reisekosten gelten die Bestimmungen der Reisegebührenvorschrift für Bundesbedienstete sinngemäß mit der Maßgabe, dass ihr Wohnsitz als Dienstort gilt und dass ihnen die Reisezulage in der Gebührenstufe 3 gebührt. Für die Bemessung der den gemäß Abs. 2 bestellten Mitgliedern und Ersatzmitgliedern des Weisungsrats zustehenden Gebühren ist der Bundesminister für Justiz zuständig.
+
+## § 29c
+<!-- {"label":"§ 29c","id":"NOR40173119","since":"2016-01-01","amended_by":"BGBl. I Nr. 96/2015"} -->
+
+**Aufgaben des Weisungsrats**
+§ 29c. (1) Der Bundesminister für Justiz hat dem Weisungsrat (§ 29b) zu seiner Beratung in folgenden Fällen den Bericht der Staatsanwaltschaft über ihr beabsichtigtes Vorgehen nach § 8 Abs. 1, die Stellungnahme der Oberstaatsanwaltschaft sowie einen begründeten Erledigungsentwurf vorzulegen:
+- 1. wenn eine Weisung zur Sachbehandlung in einem bestimmten Verfahren (§ 29a Abs. 1) erteilt werden soll;
+- 2. bei Strafsachen gegen oberste Organe der Vollziehung (Art. 19 B-VG), Mitglieder des Verfassungsgerichtshofs, des Verwaltungsgerichtshofs und des Obersten Gerichtshofs sowie der Generalprokuratur;
+- 3. wenn es der Bundesminister für Justiz wegen des außergewöhnlichen Interesses der Öffentlichkeit an der Strafsache, insbesondere bei wiederholter und überregionaler medialer Berichterstattung oder wiederholter öffentlicher Kritik am Vorgehen der Staatsanwaltschaft und der Kriminalpolizei, oder aus Befangenheitsgründen für erforderlich hält.
+(2) Wird dem Weisungsrat vom Bundesminister für Justiz ein Erledigungsvorschlag gemäß Abs. 1 vorgelegt, so hat der Vorsitzende ehestmöglich eine Sitzung des Weisungsrats anzuberaumen; auf Verlangen sind ihm einzelne Aktenbestandteile oder der gesamte Ermittlungsakt zu übersenden.
+(3) Der Weisungsrat erstattet unter Beachtung des Beschleunigungsgebotes (§ 9 StPO) ehestmöglich eine schriftliche Äußerung zum Erledigungsentwurf des Bundesministers für Justiz. Trägt der Bundesminister für Justiz der Äußerung des Weisungsrats im Ergebnis nicht Rechnung, so ist die Äußerung samt der Begründung, weshalb ihr nicht Rechnung getragen wurde, jedenfalls im Bericht an den Nationalrat und den Bundesrat gemäß § 29a Abs. 3 StAG zu veröffentlichen.
+(4) Wird der Weisungsrat gemäß Abs. 1 befasst und in weiterer Folge eine Weisung auf Einstellung des Ermittlungsverfahrens erteilt, so hat die Staatsanwaltschaft den Rechtsschutzbeauftragten im Sinne des § 194 Abs. 3 StPO mit den Wirkungen des § 195 Abs. 2a zu verständigen.
+(5) In Angelegenheiten der internationalen strafrechtlichen Zusammenarbeit der Justizbehörden und in anderen keinen Aufschub duldenden Fällen, insbesondere in Haftsachen und der Frage der Erklärung eines Rechtsmittelverzichts und der Ausführung von Rechtsmitteln genügt es, den Weisungsrat im Nachhinein zu befassen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40093885","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
@@ -198,11 +233,11 @@ language_status: "official"
 (4) Bei Einbringung eines Strafantrages sind Umstände, die für die Anklageerhebung, die Beweisführung und die Strafzumessung wichtig sind, stichwortartig zu vermerken.
 
 ## § 34a
-<!-- {"label":"§ 34a","id":"NOR40093889","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 34a","id":"NOR40173116","since":"2016-01-01","amended_by":"BGBl. I Nr. 96/2015"} -->
 
 **Register, sonstige Geschäftsbehelfe und elektronischer Rechtsverkehr**
 § 34a. (1) Bei jeder Staatsanwaltschaft sind Register und sonstige Geschäftsbehelfe zu führen, um einen Überblick über die Gesamtheit der angefallenen Sachen, deren Auffindbarkeit und den Stand der einzelnen Angelegenheiten zu bieten, die für die Erledigung der einzelnen Strafsache nötige Übersicht zu erhalten und zugleich die unentbehrlichen Anhaltspunkte für die Überwachung des gesamten Geschäftsganges und der Vollziehung der einzelnen staatsanwaltschaftlichen Verfügungen, Anträge, Anordnungen und Aufträge zu sichern.
-(2) In die Register und Geschäftsbehelfe sowie Tagebücher und Ermittlungsakten dürfen nur solche Daten aufgenommen werden, die erforderlich sind, um den Zweck des Registers, Geschäftsbehelfs, Tagebuchs oder Ermittlungsakts zu erfüllen. Die Führung der Register, Tagebücher, Ermittlungsakten und sonstigen Geschäftsbehelfe sowie die Speicherung des Inhalts der Ermittlungsakten, Aktenbestandteile, staatsanwaltschaftlichen Tagebücher, Behelfe und sonstigen Unterlagen haben nach Maßgabe der technischen und personellen Möglichkeiten mit Hilfe der Verfahrensautomation Justiz (VJ) zu erfolgen. Die Daten der Register und sonstigen Geschäftsbehelfe dürfen vom Inhalt der Ermittlungsakten bzw. Tagebücher und den sonstigen Geschäftsbehelfen nicht abweichen.
+(2) In die Register und Geschäftsbehelfe sowie Tagebücher und Ermittlungsakten dürfen nur solche Daten aufgenommen werden, die erforderlich sind, um den Zweck des Registers, Geschäftsbehelfs, Tagebuchs oder Ermittlungsakts zu erfüllen. Die Führung der Register, Tagebücher, Ermittlungsakten und sonstigen Geschäftsbehelfe sowie die Speicherung des Inhalts der Ermittlungsakten, Aktenbestandteile, staatsanwaltschaftlichen Tagebücher, Behelfe und sonstigen Unterlagen haben nach Maßgabe der technischen und personellen Möglichkeiten mit Hilfe der Verfahrensautomation Justiz zu erfolgen. Die Daten der Register und sonstigen Geschäftsbehelfe haben den Inhalt der Ermittlungsakten bzw. Tagebücher und der sonstigen Geschäftsbehelfe vollständig wiederzugeben.
 (3) Der Bundesminister für Justiz hat durch Verordnung zu bestimmen, welche Register und Geschäftsbehelfe bei den staatsanwaltschaftlichen Behörden zu führen sowie welche Gattungen von Angelegenheiten darin einzutragen sind, welche Organe sie zu führen haben und wie lange sie aufzubewahren oder verfügbar zu halten sind. Die Form und Einrichtung der Register und Geschäftsbehelfe und wie bei deren Führung im Einzelnen zu verfahren ist, ist im VJ-Online-Handbuch oder in sonstigen Erlässen zu regeln. Das VJ-Online-Handbuch ist in der jeweils aktuellen Fassung über die Intranethomepage der Justiz abrufbar zu halten; die sonstigen Erlässe sind dort zu verlautbaren.
 (4) Soweit Behörden oder Beteiligten ein Recht auf Einsicht in den Ermittlungsakt oder das Tagebuch zusteht, haben sie nach Maßgabe der vorhandenen technischen Möglichkeiten Anspruch darauf, Ablichtungen oder Ausdrucke der ihre Sache betreffenden Akten und Aktenteile zu erhalten. Den Genannten kann unter Bedachtnahme auf eine einfache und sparsame Verwaltung sowie eine ausreichende Sicherung vor Missbrauch durch dritte Personen auch elektronische Einsicht in sämtliche nach den Vorschriften der StPO oder dieses Gesetzes zugängliche, ihre Sache betreffende Daten, die in der Verfahrensautomation Justiz gespeichert sind, ermöglicht werden.
 (5) Für den elektronischen Rechtsverkehr mit den Staatsanwaltschaften sind die §§ 89a bis 89g GOG anzuwenden.
