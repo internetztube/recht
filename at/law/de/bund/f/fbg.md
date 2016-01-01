@@ -40,7 +40,7 @@ language_status: "official"
 - 13. sonstige Rechtsträger, deren Eintragung gesetzlich vorgesehen ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40130202","since":"2011-08-01","amended_by":"BGBl. I Nr. 53/2011"} -->
+<!-- {"label":"§ 3","id":"NOR40173972","since":"2016-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
 
 **Allgemeine Eintragungen**
 § 3. (1) Bei allen Rechtsträgern sind einzutragen:
@@ -116,11 +116,11 @@ bei eingetragenen Personengesellschaften außerdem:
 (2) Eintragungen gemäß Abs. 1 Z 6 und 7 gelten als bekanntgemacht und müssen nicht veröffentlicht werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12035633","since":"1991-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40168752","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 § 7. Bei Versicherungsvereinen auf Gegenseitigkeit sind ferner einzutragen:
 - 1. die Höhe des Gründungsfonds und der Tag, an dem der Geschäftsbetrieb erlaubt worden ist;
-- 2. die Verschmelzung nach § 59 VAG, die Vermögensübertragung nach § 60 VAG und die Umwandlung nach § 61 VAG;
+- 2. die Verschmelzung nach § 60 des Versicherungsaufsichtsgesetzes 2016 (VAG 2016), BGBl. I Nr. 34/2015, und die Umwandlung nach § 61 VAG 2016;
 - 3. Urteile, durch die ein in das Firmenbuch eingetragener Beschluß des obersten Organs eines Versicherungsvereins auf Gegenseitigkeit rechtskräftig für nichtig erklärt wird.
 
 ## § 8
@@ -310,7 +310,7 @@ bei eingetragenen Personengesellschaften außerdem:
 (5) Auf Verlangen können auch die im § 13 Abs. 2 angeführten Daten aus dem zentralen Gewerberegister sowie die OeNB-Identnummer im Firmenbuchauszug wiedergegeben werden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40078464","since":"2007-01-01","amended_by":"BGBl. I Nr. 103/2006"} -->
+<!-- {"label":"§ 34","id":"NOR40177117","since":"2016-01-01","amended_by":"BGBl. I Nr. 156/2015"} -->
 
 **Firmenbuchabfrage**
 § 34. (1) Nach Maßgabe der technischen und personellen Möglichkeiten ist jedermann zur Einzelabfrage aus dem Firmenbuch mittels automationsunterstützter Datenübermittlung befugt.
