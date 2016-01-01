@@ -818,21 +818,22 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 **Gehalt des Richters**
 § 66. (1) Das Gehalt der Richterin oder des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
 | in der | in der Gehaltsgruppe |
-| Gehalts- | R 1a | R 1b | R 2 | R 3 |
+| Gehalts- | R 1a | R 1b | R 1c | R 2 | R 3 |
 | stufe | Euro |
-| 1 | 3 600 | 3 600 | -- | -- |
-| 2 | 3 930 | 3 930 | - | - |
-| 3 | 4 427 | 4 427 | - | - |
-| 4 | 4 907 | 4 907 | 5 662 | - |
-| 5 | 5 386 | 5 476 | 6 022 | 7 580 |
-| 6 | 5 836 | 5 980 | 6 597 | 8 000 |
-| 7 | 6 207 | 6 351 | 7 172 | 8 671 |
-| 8 | 6 513 | 6 657 | 7 718 | 9 598 |
-| 9 | 6 621 | 6 765 | 7 916 | 10 004 |
+| 1 | 3 711,6 | 3 711,6 | 3 711,6 | -- | -- |
+| 2 | 4 052,0 | 4 052,0 | 4 052,0 | -- | -- |
+| 3 | 4 564,6 | 4 564,6 | 4 564,6 | -- | -- |
+| 4 | 5 058,9 | 5 058,9 | 5 211,9 | 5 837,9 | -- |
+| 5 | 5 553,3 | 5 645,4 | 5 881,5 | 6 208,7 | 7 815,3 |
+| 6 | 6 017,2 | 6 165,1 | 6 474,1 | 6 801,3 | 8 247,8 |
+| 7 | 6 399,1 | 6 548,0 | 6 943,1 | 7 393,9 | 8 939,7 |
+| 8 | 6 715,2 | 6 863,1 | 7 290,6 | 7 957,1 | 9 895,0 |
+| 9 | 6 826,6 | 6 974,5 | 7 407,1 | 8 161,7 | 10 314,4 |
 Ein festes Gehalt gebührt:
-- 1. der Präsidentin oder dem Präsidenten des Oberlandesgerichtes im Ausmaß von 11 053,5 €,
-- 2. der Vizepräsidentin oder dem Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 11 013,8 €,
-- 3. der Präsidentin oder dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 12 152,6 €.
+- 1. der Präsidentin oder dem Präsidenten des Oberlandesgerichtes im Ausmaß von 11 396,3 €,
+- 2. der Vizepräsidentin oder dem Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 11 354,7 €,
+- 3. der Präsidentin oder dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 12 528,8 €,
+- 4. der Präsidentin oder dem Präsidenten des Bundesverwaltungsgerichts und des Bundesfinanzgerichts im Ausmaß von 10 313,4 €.
 (2) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach dem für die Vorrückung in höhere Bezüge maßgebenden Besoldungsdienstalter. Für die Vorrückungen ist § 8 Abs. 1 und 2 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, dass anstelle eines zweijährigen Zeitraumes ein vierjähriger Zeitraum erforderlich ist.
 (3) Mit dem Gehalt sind alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Ausgenommen sind bei Richtern der für Strafsachen zuständigen Gerichtshöfe erster Instanz Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft.
 (4) Die Richterin oder der Richter der Gehaltsgruppe R 1a oder R 1b erreicht die Gehaltsstufe 4 nur dann, wenn sie oder er mindestens eine ihrem oder seinem Besoldungsdienstalter entsprechende Durchschnittsleistung erbringt.
@@ -852,7 +853,7 @@ Ein festes Gehalt gebührt:
 (Anm.: Abs. 9 aufgehoben durch BGBl. I Nr. 140/2011)
 (10) Durch die Ernennung einer Richterin oder eines Richters zur Richterin oder zum Richter einer anderen Gehaltsgruppe ändert sich das Besoldungsdienstalter nicht. Bei einer Ernennung zur Richterin oder zum Richter der Gehaltsgruppe R 3 wird das Besoldungsdienstalter jedoch mit 17 Jahren und sechs Monaten im Zeitpunkt des Wirksamwerdens der Ernennung festgesetzt, wenn ihr oder sein Besoldungsdienstalter diese Dauer nicht überschreitet. In diesem Fall wird bei späterer Ernennung auf eine nicht der Gehaltsgruppe R 3 zugeordnete Planstelle das Besoldungsdienstalter wieder mit dem vor Wirksamwerden der Ernennung auf die Planstelle der Gehaltsgruppe R 3 erreichten Ausmaß festgesetzt, wobei die seitdem vergangene für die Vorrückung wirksame Zeit entsprechend zu berücksichtigen ist.
 (Anm.: Abs. 11 aufgehoben durch BGBl. I Nr. 65/2015)
-(12) Der Präsidentin oder dem Präsidenten eines Gerichtshofes erster Instanz gebührt statt des Gehalts nach Abs. 1 ein Gehalt im Ausmaß von 7 388,3 €. Dieses Gehalt erhöht sich ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten auf das Ausmaß von 7 916 €.
+(12) Der Präsidentin oder dem Präsidenten eines Gerichtshofes erster Instanz gebührt statt des Gehalts nach Abs. 1 ein Gehalt im Ausmaß von 7 617,8 €. Dieses Gehalt erhöht sich ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten auf das Ausmaß von 8 161,7 €.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40179156","since":"2016-01-01","amended_by":"BGBl. I Nr. 164/2015"} -->
@@ -2153,18 +2154,18 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 **Leistungsstrukturzulage für bestimmte Richter der Gehaltsgruppen I und II**
 § 170. (1) Eine Leistungsstrukturzulage gebührt in folgendem Ausmaß:
 - 1. den Richterinnen und Richtern der Gehaltsgruppe I
-- a) ab einem Besoldungsdienstalter von 19 Jahren und sechs Monaten 121,1 €,
-- b) ab einem Besoldungsdienstalter von 21 Jahren und sechs Monaten 111,6 €,
-- c) ab einem Besoldungsdienstalter von 23 Jahren und sechs Monaten 102,0 €,
-- d) ab einem Besoldungsdienstalter von 25 Jahren und sechs Monaten 92,4 €,
-- e) ab einem Besoldungsdienstalter von 27 Jahren und sechs Monaten 82,6 €,
-- f) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 72,7 €,
-- g) ab einem Besoldungsdienstalter von 31 Jahren und sechs Monaten 62,9 €,
+- a) ab einem Besoldungsdienstalter von 19 Jahren und sechs Monaten 125,6 €,
+- b) ab einem Besoldungsdienstalter von 21 Jahren und sechs Monaten 115,5 €,
+- c) ab einem Besoldungsdienstalter von 23 Jahren und sechs Monaten 105,4 €,
+- d) ab einem Besoldungsdienstalter von 25 Jahren und sechs Monaten 96,2 €,
+- e) ab einem Besoldungsdienstalter von 27 Jahren und sechs Monaten 86,1 €,
+- f) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 75,0 €,
+- g) ab einem Besoldungsdienstalter von 31 Jahren und sechs Monaten 65,8 €,
 - 2. den Richterinnen und Richtern der Gehaltsgruppe II
-- a) ab einem Besoldungsdienstalter von 25 Jahren und sechs Monaten 87,3 €,
-- b) ab einem Besoldungsdienstalter von 27 Jahren und sechs Monaten 77,8 €,
-- c) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 67,9 €,
-- d) ab einem Besoldungsdienstalter von 31 Jahren und sechs Monaten 58,4 €.
+- a) ab einem Besoldungsdienstalter von 25 Jahren und sechs Monaten 90,2 €,
+- b) ab einem Besoldungsdienstalter von 27 Jahren und sechs Monaten 81,0 €,
+- c) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 70,9 €,
+- d) ab einem Besoldungsdienstalter von 31 Jahren und sechs Monaten 60,8 €.
 (2) Steht dem Richter die Dienstalterszulage zu, gebührt keine Leistungsstrukturzulage.
 
 ## § 170a
@@ -2363,16 +2364,16 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 | in der Gehaltsstufe | in der Gehaltsgruppe |
 | St 1 | St 2 | St 3 |
 | Euro |
-| 1 | 3 820 | -- | -- |
-| 2 | 4 150 | -- | -- |
-| 3 | 4 648 | -- | -- |
-| 4 | 5 127 | 5 662 | -- |
-| 5 | 5 607 | 6 022 | 7 580 |
-| 6 | 6 056 | 6 597 | 8 000 |
-| 7 | 6 428 | 7 172 | 8 671 |
-| 8 | 6 734 | 7 718 | 9 598 |
-| 9 | 6 842 | 7 916 | 10 004 |
-Ein festes Gehalt gebührt der Leiterin oder dem Leiter der Generalprokuratur im Ausmaß von 11 251,2 €.
+| 1 | 3 938,5 | -- | -- |
+| 2 | 4 278,9 | -- | -- |
+| 3 | 4 792,5 | -- | -- |
+| 4 | 5 285,8 | 5 837,9 | -- |
+| 5 | 5 781,2 | 6 208,7 | 7 815,3 |
+| 6 | 6 244,1 | 6 801,3 | 8 247,8 |
+| 7 | 6 627,0 | 7 393,9 | 8 939,7 |
+| 8 | 6 943,1 | 7 957,1 | 9 895,0 |
+| 9 | 7 054,5 | 8 161,7 | 10 314,4 |
+Ein festes Gehalt gebührt der Leiterin oder dem Leiter der Generalprokuratur im Ausmaß von 11 599,9 €.
 (2) Es haben Anspruch auf ein Gehalt der
 - 1. Gehaltsgruppe St 1:
   - a) Staatsanwälte für den Sprengel der Oberstaatsanwaltschaft (Sprengelstaatsanwälte),
@@ -2396,14 +2397,14 @@ Ein festes Gehalt gebührt der Leiterin oder dem Leiter der Generalprokuratur im
 (Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 65/2015)
 (7) Als monatliches Gehalt gebühren abweichend von der Tabelle in Abs. 1
 - 1. der Leiterin oder dem Leiter der Oberstaatsanwaltschaft
-- a) bis zu einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 8 922,8 €
-- b) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 10 004,0 €
+- a) bis zu einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 9 199,1 €
+- b) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 10 314,4 €
 - 2. der Ersten Stellvertreterin oder dem Ersten Stellvertreter der Leiterin oder des Leiters der Oberstaatsanwaltschaft
-- a) bis zu einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 7 388,3 €
-- b) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 7 916,0 €
+- a) bis zu einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 7 617,8 €
+- b) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 8 161,7 €
 - 3. der Leiterin oder dem Leiter der Staatsanwaltschaft
-- a) bis zu einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 7 388,3 €
-- b) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 7 916,0 €.
+- a) bis zu einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 7 617,8 €
+- b) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 8 161,7 €.
 
 ## § 192
 <!-- {"label":"§ 192","id":"NOR40179166","since":"2016-01-01","amended_by":"BGBl. I Nr. 164/2015"} -->
@@ -2535,18 +2536,18 @@ Es beträgt:
 **Leistungsstrukturzulage für bestimmte Staatsanwälte der Gehaltsgruppen I und II**
 § 200. (1) Eine Leistungsstrukturzulage gebührt in folgendem Ausmaß:
 - 1. den Staatsanwältinnen und Staatsanwälten der Gehaltsgruppe I
-- a) ab einem Besoldungsdienstalter von 19 Jahren und sechs Monaten 121,1 €,
-- b) ab einem Besoldungsdienstalter von 21 Jahren und sechs Monaten 111,6 €,
-- c) ab einem Besoldungsdienstalter von 23 Jahren und sechs Monaten 102,0 €,
-- d) ab einem Besoldungsdienstalter von 25 Jahren und sechs Monaten 92,4 €,
-- e) ab einem Besoldungsdienstalter von 27 Jahren und sechs Monaten 82,6 €,
-- f) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 72,7 €,
-- g) ab einem Besoldungsdienstalter von 31 Jahren und sechs Monaten 62,9 €,
+- a) ab einem Besoldungsdienstalter von 19 Jahren und sechs Monaten 125,6 €,
+- b) ab einem Besoldungsdienstalter von 21 Jahren und sechs Monaten 115,5 €,
+- c) ab einem Besoldungsdienstalter von 23 Jahren und sechs Monaten 105,4 €,
+- d) ab einem Besoldungsdienstalter von 25 Jahren und sechs Monaten 96,2 €,
+- e) ab einem Besoldungsdienstalter von 27 Jahren und sechs Monaten 86,1 €,
+- f) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 75,0 €,
+- g) ab einem Besoldungsdienstalter von 31 Jahren und sechs Monaten 65,8 €,
 - 2. den Staatsanwältinnen und Staatsanwälten der Gehaltsgruppe II
-- a) ab einem Besoldungsdienstalter von 25 Jahren und sechs Monaten 87,3 €,
-- b) ab einem Besoldungsdienstalter von 27 Jahren und sechs Monaten 77,8 €,
-- c) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 67,9 €,
-- d) ab einem Besoldungsdienstalter von 31 Jahren und sechs Monaten 58,4 €.
+- a) ab einem Besoldungsdienstalter von 25 Jahren und sechs Monaten 90,2 €,
+- b) ab einem Besoldungsdienstalter von 27 Jahren und sechs Monaten 81,0 €,
+- c) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 70,9 €,
+- d) ab einem Besoldungsdienstalter von 31 Jahren und sechs Monaten 60,8 €.
 (2) Steht dem Staatsanwalt die Dienstalterszulage zu, gebührt keine Leistungsstrukturzulage.
 
 ## § 201
