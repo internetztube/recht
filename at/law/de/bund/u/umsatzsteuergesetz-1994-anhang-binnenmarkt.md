@@ -156,14 +156,19 @@ Der Gegenstand der Lieferung kann durch Beauftragte vor der Beförderung oder Ve
 (4) Hat der Unternehmer eine Lieferung als steuerfrei behandelt, obwohl die Voraussetzungen nach Abs. 1 nicht vorliegen, so ist die Lieferung dennoch als steuerfrei anzusehen, wenn die Inanspruchnahme der Steuerbefreiung auf unrichtigen Angaben des Abnehmers beruht und der Unternehmer die Unrichtigkeit dieser Angaben auch bei Beachtung der Sorgfalt eines ordentlichen Kaufmanns nicht erkennen konnte. In diesem Fall schuldet der Abnehmer die entgangene Steuer. In Abholfällen hat der Unternehmer die Identität des Abholenden festzuhalten.
 
 ## Art. 11
-<!-- {"label":"Art. 11","id":"NOR40143631","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"Art. 11","id":"NOR40173900","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Ausstellung von Rechnungen in besonderen Fällen**
-Art. 11. (1) Führt der Unternehmer steuerfreie Lieferungen im Sinne des Art. 6 Abs. 1 aus, so ist er spätestens am fünfzehnten Tag des Kalendermonates, der auf den Kalendermonat folgt, in dem die Lieferung ausgeführt worden ist, zur Ausstellung einer Rechnung verpflichtet, in der er auf die Steuerfreiheit hinweist. Soweit Unternehmer Lieferungen im Sinne des Art. 3 Abs. 3 und sonstige Leistungen im Sinne des Art. 3a Abs. 1 im Inland ausführen, sind sie zur Ausstellung von Rechnungen mit gesondertem Ausweis der Steuer verpflichtet. Der erste Satz gilt auch für Fahrzeuglieferer (Art. 2).
+Art. 11. (1) Der Unternehmer ist zur Ausstellung von Rechnungen verpflichtet für:
+- 1. steuerfreie Lieferungen im Sinne des Art. 6 Abs. 1;
+- 2. Lieferungen im Sinne des Art. 2;
+- 3. sonstige Leistungen, die gemäß Art. 3a Abs. 1 im Inland ausgeführt werden;
+- 4. Lieferungen, die gemäß Art. 3 Abs. 3 im Inland ausgeführt werden.
+In Fällen der Z 1 und 2 ist die Rechnung bis spätestens am fünfzehnten Tag des Kalendermonates, der auf den Kalendermonat folgt, in dem die Lieferung ausgeführt worden ist, unter Hinweis auf die Steuerfreiheit auszustellen. Besteht eine Verpflichtung gemäß Z 3 muss die Steuer gesondert auf der Rechnung ausgewiesen werden.
 (2) Wird in Rechnungen über steuerfreie Lieferungen im Sinne des Art. 7 abgerechnet, so sind die Umsatzsteuer-Identifikationsnummer des Unternehmers und die des Leistungsempfängers anzugeben. Das gilt nicht in den Fällen des Art. 1 Abs. 7 und des Art. 2.
 (3) Rechnungen über die innergemeinschaftlichen Lieferungen von neuen Fahrzeugen an die nicht in Art. 1 Abs. 2 Z 2 genannten Erwerber müssen die in Art. 1 Abs. 8 und 9 bezeichneten Merkmale enthalten. Das gilt auch in den Fällen des Art. 2.
 (4) Vereinnahmt der Unternehmer das Entgelt oder einen Teil des Entgeltes für eine noch nicht ausgeführte steuerfreie innergemeinschaftliche Lieferung, besteht hiefür keine Verpflichtung zur Rechnungsausstellung.
-(5) § 11 Abs. 6 gilt nicht für Rechnungen über innergemeinschaftliche Lieferungen und für Rechnungen gemäß Art. 25 Abs. 4.
+(5) § 11 Abs. 6 gilt nicht für Rechnungen über innergemeinschaftliche Lieferungen, Rechnungen über gemäß Art. 3 Abs. 3 im Inland ausgeführte Lieferungen und für Rechnungen gemäß Art. 25 Abs. 4.
 
 ## Art. 12
 <!-- {"label":"Art. 12","id":"NOR40062056","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
