@@ -2307,12 +2307,12 @@ Die Informationen gemäß Z 2 sind auch dem ESRB im Einklang mit Art. 15 der Ver
 § 170. Ausschüttungen eines Pensionsinvestmentfonds sind unzulässig.
 
 ## § 171
-<!-- {"label":"§ 171","id":"NOR40153983","since":"2013-08-01","amended_by":"BGBl. I Nr. 156/2013"} -->
+<!-- {"label":"§ 171","id":"NOR40168784","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 **Veranlagungsvorschriften**
 § 171. Für einen Pensionsinvestmentfonds dürfen Wertpapiere nur unter folgenden Voraussetzungen und Beschränkungen erworben werden:
 - 1. Bis zu 50 vH des Fondsvermögens dürfen Wertpapiere von Ausstellern, die ihren Sitz außerhalb des EWR haben, erworben werden.
-- 2. Mindestens 5 vH des Fondsvermögens müssen in Aktien, Wertpapieren über Partizipationskapital im Sinne des § 23 Abs. 4 BWG und § 73c Abs. 1 VAG, Genussscheinen und Gewinnschuldverschreibungen angelegt werden.
+- 2. Mindestens 5 vH des Fondsvermögens müssen in Aktien, Wertpapieren über Partizipationskapital im Sinne des § 23 Abs. 4 BWG in der Fassung vor dem Bundesgesetz BGBl. I Nr. 184/2013, Instrumente ohne Stimmrecht im Sinne des § 26a BWG oder nachrangigen Verbindlichkeiten im Sinne des § 170 Abs. 1 Z 2 des Versicherungsaufsichtsgesetzes 2016, BGBl. I Nr. 34/2015, Genussscheinen und Gewinnschuldverschreibungen angelegt werden.
 - 3. Mindestens 30 vH des Fondsvermögens müssen in Teilschuldverschreibungen, Kassenobligationen, Wandelschuldverschreibungen, Pfandbriefen, Kommunalschuldverschreibungen und Bundesschatzscheinen angelegt werden.
 - 4. Bis zu 10 vH des Fondsvermögens dürfen Anteile an Immobilienfonds gemäß § 1 Abs. 1 ImmoInvFG und Anteile an Immobilienfonds, die von einer Kapitalanlagegesellschaft mit Sitz im EWR verwaltet werden, erworben werden.
 - 5. Optionsscheine dürfen nicht erworben werden.
