@@ -175,7 +175,7 @@ in dem im § 7 Abs. 3 oder 4 genannten Ausmaß zur Verfügung stand oder
 (5) Die Beitragsgrundlage für Kalendermonate, in denen Pflegeteilzeit in Anspruch genommen wird, erhöht sich um die Beitragsgrundlage gemäß § 44 Abs. 1 Z 19 ASVG, sofern ein aliquotes Pflegekarenzgeld nach § 21c des Bundespflegegeldgesetzes – BPGG, BGBl. Nr. 110/1993, bezogen wird.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR40160097","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 5b","id":"NOR40160096","since":"2016-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Ruhegenußbemessungsgrundlage**
 § 5b. (1) Die volle Ruhegenußbemessungsgrundlage beträgt 80% der Ruhegenußberechnungsgrundlage.
@@ -193,7 +193,7 @@ in dem im § 7 Abs. 3 oder 4 genannten Ausmaß zur Verfügung stand oder
 - 1. jeder Monat des Dienstverhältnisses, für den das Ballettmitglied einen erhöhten Pensionsbeitrag nach § 10 Abs. 2 Z 1 oder Abs. 3 Z 1 geleistet hat, und
 - 2. Zeiten des Beschäftigungsverbotes nach dem MSchG oder einer Karenz (eines Karenzurlaubes) nach dem MSchG oder dem VKG oder entsprechenden Regelungen.
 (9) Abs. 7 ist nur auf Ballettmitglieder anzuwenden, die vor dem 1. Mai 1996 dem Anwendungsbereich dieses Bundesgesetzes unterstellt worden sind. Nach diesem Datum angefallene Ruhegenüsse oder von solchen abgeleitete Versorgungsgenüsse sind erforderlichenfalls nach den Abs. 7 und 8 neu zu bemessen.
-(10) Bei ab 1. Jänner 1955 geborenen Bundestheaterbediensteten darf die Ruhegenussbemessungsgrundlage bei einer Versetzung in den Ruhestand nach § 2 66,8% nach dem vollendeten 57. Lebensjahr der Ruhegenussberechnungsgrundlage nicht unterschreiten, wenn innerhalb der letzten 240 Kalendermonate vor dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand mindestens 120 Schwerarbeitsmonate (§ 2e Abs. 2) vorliegen.
+(Anm.: Abs. 10 tritt mit Ablauf des 31.12.2015 außer Kraft)
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40043469","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->

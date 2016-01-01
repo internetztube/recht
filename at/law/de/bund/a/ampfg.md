@@ -39,8 +39,9 @@ language_status: "official"
 - 12. für die Abgeltung der Personal- und Sachaufwendungen der Versicherungsträger und des Hauptverbandes der Sozialversicherungsträger nach dem Dienstleistungsscheckgesetz (DLSG), BGBl. I Nr. 45/2005,
 - 13. für Beiträge nach § 7 Abs. 6a des Betrieblichen Mitarbeiter- und Selbständigen-Vorsorgegesetzes (BMSVG), BGBl. I Nr. 100/2002, und nach § 39k des Landarbeitsgesetzes 1984, BGBl. Nr. 287, für Bezieher von Weiterbildungsgeld,
 - 14. für Aufwendungen nach dem Arbeit-und-Gesundheit-Gesetz (AGG), BGBl. I Nr. 111/2010,
-- 15. für Beiträge zur Ausbildung von Zivildienstleistenden gemäß § 38a des Zivildienstgesetzes 1986 (ZDG), BGBl. Nr. 679/1986, und
-- 16. für sonstige in diesem Bundesgesetz vorgesehene Überweisungen.
+- 15. für Beiträge zur Ausbildung von Zivildienstleistenden gemäß § 38a des Zivildienstgesetzes 1986 (ZDG), BGBl. Nr. 679/1986,
+- 16. für Aufwendungen des Bundesministers für Arbeit, Soziales und Konsumentenschutz zur Förderung der Freiwilligendienste nach den Abschnitten 2 und 4 des Freiwilligengesetzes, BGBl. I Nr. 17/2012, und
+- 17. für sonstige in diesem Bundesgesetz vorgesehene Überweisungen.
 (3) Beihilfen bei Kurzarbeit gemäß § 37b AMSG und Beihilfen bei Kurzarbeit mit Qualifizierung gemäß § 37c AMSG sowie sonstige Beihilfen nach dem AMSG wie insbesondere Aktivierungsbeihilfen und Fachkräftestipendien gemäß § 34b AMSG können aus dem für Leistungen nach dem AlVG vorgesehenen Aufwand bedeckt werden. Insbesondere sind Beihilfen und Maßnahmen für Personen, die das 50. Lebensjahr vollendet haben und länger als 180 Tage beim Arbeitsmarktservice vorgemerkt sind, aus dem für Leistungen nach dem AlVG vorgesehenen Aufwand zu bedecken.
 (4) Abgänge in der Gebarung Arbeitsmarktpolitik sind vom Bund zu tragen.
 (5) Die Mittel der Gebarung Arbeitsmarktpolitik sind insbesondere auch zur Förderung der Beschäftigung älterer Personen mit dem Ziel, eine dem Anteil älterer Personen an der Bevölkerung im erwerbsfähigen Alter entsprechende Beschäftigungsquote älterer Personen zu erreichen, einzusetzen.
