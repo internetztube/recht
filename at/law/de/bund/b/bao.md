@@ -319,6 +319,18 @@ Nebenzwecken, keine anderen als gemeinnützige, mildtätige oder kirchliche Zwec
 § 40. (1) Unmittelbare Förderung liegt vor, wenn eine Körperschaft den gemeinnützigen, mildtätigen oder kirchlichen Zweck selbst erfüllt. Dies kann auch durch einen Dritten geschehen, wenn dessen Wirken wie eigenes Wirken der Körperschaft anzusehen ist.
 (2) Eine Körperschaft, die sich auf die Zusammenfassung, insbesondere Leitung ihrer Unterverbände beschränkt, dient gemeinnützigen, mildtätigen oder kirchlichen Zwecken, wenn alle Unterverbände gemeinnützigen, mildtätigen oder kirchlichen Zwecken dienen.
 
+## § 40a
+<!-- {"label":"§ 40a","id":"NOR40178358","since":"2016-01-01","amended_by":"BGBl. I Nr. 160/2015"} -->
+
+§ 40a. Eine Körperschaft verliert ihre wegen Betätigung für gemeinnützige, mildtätige oder kirchliche Zwecke zustehenden Begünstigungen auf abgabenrechtlichem Gebiet nicht dadurch, dass sie
+- 1. Mittel (insbesondere Wirtschaftsgüter und wirtschaftliche Vorteile) begünstigten Einrichtungen im Sinn des § 4a Abs. 3 bis 6 und des § 4b EStG 1988 zur unmittelbaren Förderung derselben Zwecke wie die zuwendende Körperschaft zuwendet,
+- 2. Lieferungen oder sonstige Leistungen entgeltlich, aber ohne Gewinnerzielungsabsicht gegenüber Körperschaften erbringt, deren Tätigkeit dieselben Zwecke wie die leistungserbringende Körperschaft fördert.
+
+## § 40b
+<!-- {"label":"§ 40b","id":"NOR40178359","since":"2016-01-01","amended_by":"BGBl. I Nr. 160/2015"} -->
+
+§ 40b. Eine Körperschaft verliert ihre wegen Betätigung für gemeinnützige Zwecke zustehenden Begünstigungen auf abgabenrechtlichem Gebiet nicht dadurch, dass sie Mittel für Stipendien und Preise für der Wissenschaft dienende Forschungsaufgaben oder für der Erwachsenenbildung dienende Lehraufgaben sowie für damit verbundene wissenschaftliche Publikationen und Dokumentationen oder für Stipendien an Studierende an der betreffenden Einrichtung im Sinn des § 4a Abs. 3 Z 1 und 3 EStG 1988 oder einer Fachhochschule zur Verfügung stellt, soweit die Körperschaft die Entscheidung über solche Zuwendungen einer Einrichtung im Sinn des § 4a Abs. 3 Z 1 und 3 EStG 1988 oder einer Fachhochschule übertragen hat.
+
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12055710","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
 
