@@ -128,7 +128,7 @@ Für die Dauer einer Schul- oder Berufsausbildung – mit Ausnahme einer land(fo
 a) Präsenz- oder Ausbildungsdienst leisten, ausgenommen die in lit. b genannten Personen,
 b) Ausbildungsdienst leisten, ab dem 13. Monat des Ausbildungsdienstes,
 wenn sie zuletzt nach diesem Bundesgesetz, nicht jedoch nach dem ASVG, GSVG oder FSVG pensionsversichert waren;
-- 2. Personen, die auf Grund des Zivildienstgesetzes ordentlichen oder außerordentlichen Zivildienst oder einen Auslandsdienst nach § 12b des Zivildienstgesetzes leisten, wenn sie zuletzt nach diesem Bundesgesetz, nicht jedoch nach dem ASVG, GSVG oder FSVG pensionsversichert waren;
+- 2. Personen, die auf Grund des Zivildienstgesetzes ordentlichen oder außerordentlichen Zivildienst leisten, wenn sie zuletzt nach diesem Bundesgesetz, nicht jedoch nach dem ASVG, GSVG oder FSVG pensionsversichert waren;
 - 3. Personen, die Übergangsgeld nach diesem Bundesgesetz beziehen, wenn sie nicht nach § 2 Abs. 6 pflichtversichert sind;
 - 4. Personen, die ihr Kind (§ 107a Abs. 2) in den ersten 48 Kalendermonaten nach der Geburt oder im Fall einer Mehrlingsgeburt ihre Kinder in den ersten 60 Kalendermonaten nach der Geburt tatsächlich und überwiegend im Sinne des § 107a Abs. 4 bis 7 im Inland erziehen, wenn sie zuletzt nach diesem Bundesgesetz, nicht jedoch nach dem ASVG, GSVG oder FSVG pensionsversichert waren.
 (2) Abs. 1 Z 1, 2 und 4 ist nicht auf Personen in einem pensionsversicherungsfreien Dienstverhältnis (§ 308 Abs. 2 ASVG) anzuwenden, die
@@ -161,10 +161,10 @@ wenn sie zuletzt nach diesem Bundesgesetz, nicht jedoch nach dem ASVG, GSVG oder
 (2) Wurde ein Antrag auf Zuerkennung einer Pension (Übergangspension) gestellt, deren Bezug die Krankenversicherung nach § 4 Z. 1 begründet, und liegt kein Ausnahmegrund vor, so hat der Versicherungsträger zu prüfen, ob die Zuerkennung der Pension wahrscheinlich ist. Trifft dies zu, so hat er eine Bescheinigung darüber auszustellen, daß die Krankenversicherung vorläufig mit dem Tage des voraussichtlichen Pensionsanfalles beginnt. Eine solche Bescheinigung ist mit der gleichen Rechtswirkung und unter der gleichen Voraussetzung auch auszustellen, wenn der Pensionswerber ein Verfahren in Sozialrechtssachen anhängig gemacht hat. Die Bescheinigung ist dem Pensionswerber zuzustellen. Die Ausstellung oder die Ablehnung der Bescheinigung kann durch ein Rechtsmittel nicht angefochten werden.
 (3) Die Pflichtversicherung in der Pensionsversicherung beginnt mit dem Ersten eines Kalendermonates, wenn die Voraussetzungen für die Pflichtversicherung bis einschließlich zum 15. dieses Monates eintreten, sonst mit dem folgenden Monatsersten. Das gleiche gilt entsprechend für den Wegfall eines Ausnahmegrundes gemäß § 5.
 (3a) Abweichend von Abs. 3 beginnt die Pensionsversicherung nach § 4a
-- 1. bei den im § 4a Z 1 genannten Personen mit dem Tag, an dem der Präsenz- oder Ausbildungsdienst angetreten wird;
-- 2. bei den im § 4a Z 2 genannten Personen mit dem Tag, an dem der Zivildienst oder Auslandsdienst angetreten wird;
-- 3. bei den im § 4a Z 3 genannten Personen mit dem Tag, ab dem Übergangsgeld bezogen wird;
-- 4. bei den im § 4a Z 4 genannten Personen
+- 1. bei den im § 4a Abs. 1 Z 1 genannten Personen mit dem Tag, an dem der Präsenz- oder Ausbildungsdienst angetreten wird;
+- 2. bei den im § 4a Abs. 1 Z 2 genannten Personen mit dem Tag, an dem der Zivildienst angetreten wird;
+- 3. bei den im § 4a Abs. 1 Z 3 genannten Personen mit dem Tag, ab dem Übergangsgeld bezogen wird;
+- 4. bei den im § 4a Abs. 1 Z 4 genannten Personen
   - – mit dem der Geburt des Kindes folgenden Kalendermonat,
   - – mit dem Kalendermonat, in dem die Annahme an Kindes Statt oder die Übernahme der unentgeltlichen Pflege erfolgt.
 (4) Die Pflichtversicherung in der Unfallversicherung beginnt mit dem Tag der Aufnahme der versicherungspflichtigen Tätigkeit.
@@ -181,7 +181,7 @@ wenn sie zuletzt nach diesem Bundesgesetz, nicht jedoch nach dem ASVG, GSVG oder
 - 5. bei den im § 4 Z 3 genannten Pflichtversicherten mit Ablauf des Kalendertages, für den letztmalig Kinderbetreuungsgeld gebührt.
 (2) Die vorläufige Krankenversicherung (§ 6 Abs. 2) endet spätestens mit der Zustellung des abweisenden Pensionsbescheides bzw. mit der rechtskräftigen Beendigung des Leistungsstreitverfahrens.
 (3) Die Pflichtversicherung in der Pensionsversicherung endet mit dem Ersten eines Kalendermonates, wenn die Voraussetzungen für die Pflichtversicherung bis einschließlich 15. dieses Monates wegfallen, sonst mit dem folgenden Monatsersten. Das gleiche gilt entsprechend für den Eintritt eines Ausnahmegrundes gemäß § 5.
-(3a) Abweichend von Abs. 3 endet die Pensionsversicherung der im § 6 Abs. 3a genannten Personen mit dem Wegfall des für die Versicherung maßgeblichen Tatbestandes, wobei die Pensionsversicherung nach § 4a Z 2 jedenfalls nach 14 Monaten des Auslandsdienstes endet und sich das Ende der Pensionsversicherung nach § 4a Z 4 nach den Bestimmungen des § 107a Abs. 3 richtet.
+(3a) Abweichend von Abs. 3 endet die Pensionsversicherung der im § 6 Abs. 3a genannten Personen mit dem Wegfall des für die Versicherung maßgeblichen Tatbestandes, wobei sich das Ende der Pensionsversicherung nach § 4a Abs. 1 Z 4 nach den Bestimmungen des § 107a Abs. 3 richtet.
 (4) Die Pflichtversicherung in der Unfallversicherung endet mit dem Ende der die Pflichtversicherung begründenden Tätigkeit.
 
 ## § 8
@@ -320,10 +320,10 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (3) Die Meldepflichtigen können die Erfüllung der ihnen gemäß den Abs. 1 und 2 obliegenden Pflichten auf Bevollmächtigte übertragen. Name und Anschrift dieser Bevollmächtigten sind unter deren Mitfertigung dem Versicherungsträger bekanntzugeben.
 (4) Die Meldepflichten für die im § 2 Abs. 6 genannten Pflichtversicherten obliegen dem Träger der Einrichtung, in der die Ausbildung erfolgt.
 (5) Die Meldepflichten obliegen
-- 1. für die nach § 4a Z 1 pflichtversicherten Präsenz- oder Ausbildungsdienst Leistenden dem Bundesministerium für Landesverteidigung;
-- 2. für die nach § 4a Z 2 pflichtversicherten Zivil- oder Auslandsdienstleistenden dem Bundesministerium für Inneres;
-- 3. für die nach § 4a Z 3 pflichtversicherten BezieherInnen von Übergangsgeld dem Unfall- oder Pensionsversicherungsträger;
-- 4. für die nach § 4a Z 4 pflichtversicherten Erziehenden dem Krankenversicherungsträger.
+- 1. für die nach § 4a Abs. 1 Z 1 pflichtversicherten Präsenz- oder Ausbildungsdienst Leistenden dem Bundesministerium für Landesverteidigung;
+- 2. für die nach § 4a Abs. 1 Z 2 pflichtversicherten Zivildienstleistenden dem Bundesministerium für Inneres;
+- 3. für die nach § 4a Abs. 1 Z 3 pflichtversicherten BezieherInnen von Übergangsgeld dem Unfall- oder Pensionsversicherungsträger;
+- 4. für die nach § 4a Abs. 1 Z 4 pflichtversicherten Erziehenden dem Krankenversicherungsträger.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40006027","since":"1980-01-01","amended_by":"BGBl. Nr. 532/1979"} -->
@@ -498,12 +498,10 @@ Anm. 3: für 2015: 1 407,77 €)
 <!-- {"label":"§ 23a","id":"NOR40176671","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Beitragsgrundlage in besonderen Fällen**
-§ 23a. Beitragsgrundlage für die nach § 4a Z 1 lit. a, 2 und 4 Pflichtversicherten ist der Betrag von 1 560,98 € (Anm. 1), Beitragsgrundlage für die nach § 4a Z 3 Pflichtversicherten ist das Übergangsgeld. Beitragsgrundlage für die nach § 4a Abs. 1 Z 1 lit. b pflichtversicherten Ausbildungsdienst Leistenden sind 133 % des Monatsgeldes, der Dienstgradzulage, der Anerkennungsprämie, der Monatsprämie, der Einsatzvergütung, der Ausbildungsprämie, der Journaldienstvergütung und der Auslandsübungszulage nach dem Heeresgebührengesetz 2001. An die Stelle des im ersten Satz genannten Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2012, der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag.
+§ 23a. Beitragsgrundlage für die nach § 4a Abs. 1 Z 1 lit. a, 2 und 4 Pflichtversicherten ist der Betrag von 1 560,98 € (Anm. 1), Beitragsgrundlage für die nach § 4a Abs. 1 Z 3 Pflichtversicherten ist das Übergangsgeld. Beitragsgrundlage für die nach § 4a Abs. 1 Z 1 lit. b pflichtversicherten Ausbildungsdienst Leistenden sind 133 % des Monatsgeldes, der Dienstgradzulage, der Anerkennungsprämie, der Monatsprämie, der Einsatzvergütung, der Ausbildungsprämie, der Journaldienstvergütung und der Auslandsübungszulage nach dem Heeresgebührengesetz 2001. An die Stelle des im ersten Satz genannten Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2012, der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag.
 (______________________
-Anm. 1: gemäß BGBl. II Nr. 398/2011 für 2012: 1 570,35 €
-gemäß BGBl. II Nr. 441/2012 für 2013: 1 614,32 €
-gemäß BGBl. II Nr. 434/2013 für 2014: 1 649,84 €
-gemäß BGBl. II Nr. 288/2014 für 2015: 1 694,39 €)
+Anm. 1: gemäß BGBl. II Nr. 417/2015 für 2016: 1 735,06 €
+gemäß BGBl. II Nr. 391/2016 für 2017: 1 776,70 €)
 
 ## § 23b
 <!-- {"label":"§ 23b","id":"NOR40120830","since":"2009-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
@@ -559,9 +557,9 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 
 **Beitrag für Teilversicherte in der Pensionsversicherung**
 § 24e. Die Beiträge für Teilversicherte nach § 4a sind mit 22,8% der Beitragsgrundlage (§ 23a) zu bemessen. Diese Beiträge sind zu tragen
-- 1. für Teilversicherte nach § 4a Z 1 lit. a sowie Z 2 und 3 vom Bund;
-- 1a. für Teilversicherte nach § 4a Z 1 lit. b aus Mitteln des Bundesministeriums für Landesverteidigung;
-- 2. für Teilversicherte nach § 4a Z 4 zu 75% aus Mitteln des Familienlastenausgleichsfonds und zu 25% aus Mitteln des Bundes.
+- 1. für Teilversicherte nach § 4a Abs. 1 Z 1 lit. a sowie Z 2 und 3 vom Bund;
+- 1a. für Teilversicherte nach § 4a Abs. 1 Z 1 lit. b aus Mitteln des Bundesministeriums für Landesverteidigung;
+- 2. für Teilversicherte nach § 4a Abs. 1 Z 4 zu 75% aus Mitteln des Familienlastenausgleichsfonds und zu 25% aus Mitteln des Bundes.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40125262","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -1312,7 +1310,7 @@ gemäß BGBl. II Nr. 391/2016 für 2017: 9,61 €)
 § 81. (1) Der Versicherungsträger hat die bei ihm pflichtversicherten Jugendlichen, zwecks Überwachung ihres Gesundheitszustandes jährlich mindestens einmal einer ärztlichen Untersuchung zu unterziehen. Für die Durchführung der Untersuchungen kommen insbesondere Vertragsärzte, Einrichtungen der Vertragsärzte und sonstiger Vertragspartner, Vertrags-Gruppenpraxen sowie eigene Einrichtungen in Betracht.
 (2) Als Jugendliche im Sinne des Abs. 1 gelten Personen nach Vollendung des 15. Lebensjahres, soweit sie aber das 15. Lebensjahr vor Beendigung der allgemeinen Schulpflicht vollendet haben, nach dem Ablauf des letzten Schuljahres, alle diese, solange sie das 18. Lebensjahr noch nicht vollendet haben.
 (3) Der Versicherungsträger hat dem Jugendlichen die im Zusammenhang mit der Untersuchung entstehenden Fahrtkosten nach Maßgabe der Bestimmungen des § 85 Abs. 4 zu ersetzen.
-(4) Der Bund ersetzt dem Versicherungsträger 50 v. H. der tatsächlich entstandenen, nachgewiesenen Untersuchungskosten gemäß Abs. 1 sowie 60 v. H. des Aufwandes gemäß Abs. 3. Wenn dies der Verwaltungsvereinfachung dient, kann der Ersatz des Bundes durch einen Pauschbetrag abgegolten werden, der vom Bundesminister für soziale Verwaltung unter Bedachtnahme auf die Zahl der vom Versicherungsträger vorzunehmenden Untersuchungen, die durchschnittlichen Kosten der Untersuchungen und die durchschnittliche Höhe der entstehenden Fahrtkosten festzusetzen ist.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 144/2015)
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40006106","since":"1990-07-01","amended_by":"BGBl. Nr. 296/1990"} -->
