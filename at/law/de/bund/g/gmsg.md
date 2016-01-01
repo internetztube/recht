@@ -973,6 +973,12 @@ macht sich eines Finanzvergehens schuldig und ist mit Geldstrafe bis zu 200 000 
 **Ausschluss der gerichtlichen Verfolgung**
 § 109. Die Finanzvergehen nach den §§ 107 und 108 hat das Gericht niemals zu ahnden.
 
+## § 110
+<!-- {"label":"§ 110","id":"NOR40174257","since":"2016-01-01"} -->
+
+**Zuständigkeit**
+§ 110. Zur Durchführung des Finanzstrafverfahrens ist das für die Erhebung der Abgaben des meldepflichtigen Finanzinstitutes zuständige Finanzamt als Finanzstrafbehörde zuständig. § 58 Abs. 1 lit. f letzter Halbsatz des Finanzstrafgesetzes – FinStrG, BGBl. Nr. 129/1958, gilt sinngemäß.
+
 ## § 111
 <!-- {"label":"§ 111","id":"NOR40174258","since":"2016-01-01"} -->
 
