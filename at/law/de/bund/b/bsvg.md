@@ -292,7 +292,7 @@ sowie Personen, die aus der Versicherung gemäß lit. a einen bescheidmäßig zu
 **Sozialversicherungsanstalt der Bauern**
 § 13. (1) Träger der Kranken-, Unfall- und Pensionsversicherung nach diesem Bundesgesetz ist für das ganze Bundesgebiet die Sozialversicherungsanstalt der Bauern mit dem Sitz in Wien.
 (2) Zur Erfüllung der dem Versicherungsträger obliegenden Aufgaben ist er berechtigt, nach Maßgabe der hiefür geltenden gesetzlichen Vorschriften
-- a) Krankenanstalten, Heil- und Kuranstalten, Erholungs- und Genesungsheime, sonstige Einrichtungen der Krankenbehandlung,
+- a) Krankenanstalten, Heil- und Kuranstalten, sonstige Einrichtungen der Krankenbehandlung,
 - b) Einrichtungen zur Feststellung des Gesundheitszustandes,
 - c) Unfallkrankenhäuser, Unfallstationen, Sonderkrankenanstalten zur Untersuchung und Behandlung von Berufskrankheiten und
 - d) Krankenanstalten, die vorwiegend der Rehabilitation dienen, sowie Einrichtungen für berufliche Rehabilitation
