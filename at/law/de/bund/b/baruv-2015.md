@@ -21,6 +21,21 @@ language_status: "official"
 (3) Die Ermittlung des Kassenanfangs- und Kassenendbestandes sowie der Tageslosung durch Rückrechnung muss nachvollziehbar und entsprechend dokumentiert werden. Sie hat spätestens zu Beginn des nächstfolgenden Arbeitstages und für jede Kassa gesondert zu erfolgen.
 (4) Wenn die vereinfachte Losungsermittlung nach den §§ 2 bis 4 zulässig ist, besteht weder eine Registrierkassenpflicht gemäß § 131b BAO noch eine Belegerteilungspflicht nach § 132a BAO.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR40185799","since":"2016-01-01","amended_by":"BGBl. II Nr. 209/2016"} -->
+
+**Umsätze im Freien**
+§ 2. (1) Für Umsätze, bzw. Umsatzteile gemäß § 131 Abs. 4 Z 1 BAO in der Fassung BGBl. I Nr. 77/2016 kann die vereinfachte Losungsermittlung gemäß § 1 Abs. 2 in Anspruch genommen werden. Ob die jeweilige Jahresumsatzgrenze überschritten wird, ist gemäß § 1 Abs. 3 zu ermitteln.
+(2) Die Verpflichtungen zur Losungsermittlung mit elektronischem Aufzeichnungssystem gemäß § 131b BAO und zur Belegerteilung gemäß § 132a BAO bestehen mit Beginn des viertfolgenden Monats nach Ablauf des Voranmeldungszeitraums, in dem die Umsatzgrenze (Abs. 1) erstmalig überschritten wurde.
+(3) Wird die Umsatzgrenze (Abs. 1) in einem Folgejahr nicht überschritten und ist aufgrund besonderer Umstände absehbar, dass diese Grenze auch künftig nicht überschritten wird, so fallen die Verpflichtungen zur Losungsermittlung mit elektronischem Aufzeichnungssystem gemäß § 131b BAO und zur Belegerteilung gemäß § 132a BAO mit Beginn des nächstfolgenden Kalenderjahres weg.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40185801","since":"2016-01-01","amended_by":"BGBl. II Nr. 209/2016"} -->
+
+**Sonderregelungen für wirtschaftliche Geschäftsbetriebe**
+§ 3. (1) Die vereinfachte Losungsermittlung kann bei Umsätzen von wirtschaftlichen Geschäftsbetrieben im Sinn des § 45 Abs. 2 BAO von abgabenrechtlich begünstigten Körperschaften in Anspruch genommen werden.
+(2) Bei Umsätzen von wirtschaftlichen Geschäftsbetrieben im Sinn des § 45 Abs. 1a BAO von abgabenrechtlich begünstigten Körperschaften kann die vereinfachte Losungsermittlung in Anspruch genommen werden.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40174695","since":"2016-01-01"} -->
 
@@ -44,6 +59,12 @@ durchgeführt werden. Darüber hinaus sind anlässlich jeder Kassenentleerung, d
 - bei denen keine Gegenleistung durch Bezahlung mit Bargeld unmittelbar an den Leistungserbringer erfolgt und
 - denen im Wege einer Online-Plattform abgeschlossene Vereinbarungen zugrunde liegen,
 von der Registrierkassenpflicht nach § 131b BAO ausgenommen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40185802","since":"2016-01-01","amended_by":"BGBl. II Nr. 209/2016"} -->
+
+**Leistungen außerhalb der Betriebsstätte**
+§ 7. (1) Unternehmer, die ihre Lieferungen und sonstigen Leistungen außerhalb einer Betriebsstätte erbringen und nach § 131b BAO zur Führung von Registrierkassen verpflichtet sind, müssen diese Umsätze nicht sofort, sondern dürfen diese nach Rückkehr in die Betriebsstätte ohne unnötigen Aufschub in der Registrierkasse erfassen, wenn sie bei Barzahlung dem Leistungsempfänger einen Beleg im Sinn des § 132a Abs. 3 BAO ausfolgen und hiervon eine Durchschrift aufbewahren.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40174700","since":"2016-01-01"} -->
