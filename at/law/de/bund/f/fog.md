@@ -193,33 +193,6 @@ language_status: "official"
 § 23. (1) Wissenschaftliche Arbeiten schließen auch Arbeiten ein, die mit standardisierten wissenschaftlichen Methoden Aussagen oder Vorhersagen über die zeitliche und/oder räumliche Verteilung meteorologischer oder geophysikalischer Größen treffen einschließlich der anschaulichen Darstellung und Präsentation der Ergebnisse.
 (2) § 18 Abs. 5, § 18a sowie die §§ 19 und 20 gelten sinngemäß.
 
-## § 24
-<!-- {"label":"§ 24","id":"NOR40053707","since":"2004-07-15"} -->
-
-**Österreichisches Archäologisches Institut**
-§ 24. (1) Das Österreichische Archäologische Institut ist eine Einrichtung des Bundes. Es untersteht der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Kultur.
-(2) Seine Aufgaben umfassen Forschung und Dokumentation sowie Information über deren Ergebnisse auf dem Gebiet der Archäologie. Weitere Festlegungen können im Rahmen der Anstaltsordnung durch Verordnung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Kultur getroffen werden, wobei insbesondere auf die Aufgaben und die Organisationsstruktur der Universität Wien in Hinblick auf einen effizienten Ressourceneinsatz Bedacht zu nehmen ist.
-(3) § 18 Abs. 5, § 18a sowie die §§ 19 und 20 gelten sinngemäß.
-
-## § 25
-<!-- {"label":"§ 25","id":"NOR40053708","since":"2004-07-15"} -->
-
-§ 25. Die innere Organisation des Österreichischen Archäologischen Instituts ist durch Verordnung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Kultur festzulegen.
-§ 24 Abs. 2 letzter Satz gilt sinngemäß. Einnahmen des Österreichischen Archäologischen Instituts, die über den Ersatz von Kosten hinausgehen und nicht unter § 24 Abs. 3 fallen, sind im Sinne des § 17 Abs. 5 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, unter Bedachtnahme auf seine Aufgaben (§ 24 Abs. 2) zweckgebunden für Personalausgaben sowie Aufwendungen für Geräte und Einrichtungen sowie Betriebsmittel und sonstige Aufgaben zu verwenden.
-
-## § 26
-<!-- {"label":"§ 26","id":"NOR40053709","since":"2004-07-15"} -->
-
-**Institut für Österreichische Geschichtsforschung**
-§ 26. (1) Das Institut für Österreichische Geschichtsforschung ist eine Einrichtung des Bundes. Es untersteht der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Kultur.
-(2) Seine Aufgaben umfassen Forschung und Dokumentation sowie Information über deren Ergebnisse auf dem Gebiet der österreichischen Geschichte in ihrem internationalen Kontext und die vertiefte Forschung und Ausbildung im Bereich der österreichischen Geschichtswissenschaften unter Einschluss der Historischen Hilfswissenschaften, insbesondere auch die Abhaltung von Lehrgängen, die Abnahme von Staatsprüfungen und die Vergabe von Stipendien. Weitere Festlegungen können im Rahmen der Anstaltsordnung durch Verordnung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Kultur getroffen werden, wobei insbesondere auf die Aufgaben und die Organisationsstruktur der Universität Wien in Hinblick auf einen effizienten Ressourceneinsatz Bedacht zu nehmen ist.
-(3) § 18 Abs. 5, § 18a sowie die §§ 19 und 20 gelten sinngemäß.
-
-## § 27
-<!-- {"label":"§ 27","id":"NOR12120726","since":"1981-07-25"} -->
-
-§ 27. Der § 25 gilt sinngemäß.
-
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40053710","since":"2004-07-15","amended_by":"BGBl. I Nr. 74/2004"} -->
 
