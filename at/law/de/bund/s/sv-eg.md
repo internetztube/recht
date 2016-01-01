@@ -172,6 +172,20 @@ Näheres zu den Abs. 4 und 5 wird insbesondere durch die Krankenordnung entsprec
 **Erhöhte Alterspension nach einem Abkommen**
 § 8b. Entsteht ein Leistungsanspruch ausschließlich unter Zusammenrechnung der Versicherungszeiten in Anwendung eines Abkommens, so ist die Wartezeit für die Inanspruchnahme der erhöhten Alterspension frühestens mit dem Zeitpunkt des Inkrafttretens dieses Abkommens erfüllt.
 
+## § 8c
+<!-- {"label":"§ 8c","id":"NOR40178480","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+
+**Freiwillige Weiterversicherung trotz Pflichtversicherung in einem anderen Staat**
+§ 8c. Eine Pflichtversicherung nach den Rechtsvorschriften eines anderen Staates, für den die Verordnung oder ein Abkommen gilt, steht einer Weiterversicherung in der österreichischen Pensionsversicherung nicht entgegen, sofern unmittelbar vor dieser Weiterversicherung zwölf Monate der Pflichtversicherung in der österreichischen Pensionsversicherung auf Grund einer Erwerbstätigkeit vorliegen. Eine Zusammenrechnung mit ausländischen Versicherungszeiten findet hinsichtlich dieser Voraussetzung nicht statt.
+
+## § 8d
+<!-- {"label":"§ 8d","id":"NOR40178481","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+
+**Berücksichtigung von Beschäftigungszeiten bei einer internationalen Organisation bzw. bei EUEinrichtungen**
+§ 8d. (1) Hat eine Person Versicherungszeiten in der österreichischen Pensionsversicherung und Beschäftigungszeiten bei einer internationalen Organisation in einem Staat, für den die Verordnung gilt, oder bei einer Einrichtung der Europäischen Union, für die das EUB-SVG gilt, zurückgelegt, so hat der zuständige österreichische Versicherungsträger diese Beschäftigungszeiten wie Versicherungszeiten eines anderen Mitgliedstaates zu berücksichtigen und die österreichische Pension nach der Verordnung festzustellen.
+(2) Die Beschäftigungszeiten bei einer internationalen Organisation bzw. bei einer Einrichtung der Europäischen Union sind für die Anwendung des Abs. 1 nur dann wie eine Versicherungszeit zu berücksichtigen, wenn die betreffende Person während einer solchen Beschäftigung dem Pensionsfonds der Organisation oder einer sonstigen Pensionsvorsorge, die für die Bediensteten der Organisation geschaffen wurde, angehört hat. Sofern die internationale Organisation bzw. die Einrichtung der Europäischen Union die Beschäftigungszeiten nicht bekannt gibt, hat die betroffene Person diese nachzuweisen.
+(3) Abs. 1 ist nicht anzuwenden, wenn von der in einem Bundesgesetz oder einem von Österreich geschlossenen Abkommen vorgesehenen Möglichkeit des Erwerbs von Versicherungszeiten in der österreichischen Pensionsversicherung für Beschäftigungszeiten bei einer internationalen Organisation bzw. einer Einrichtung der Europäischen Union Gebrauch gemacht wurde oder ein Abkommen für diesen Fall bereits eine Zusammenrechnung von Zeiten vorsieht.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12108123","since":"1994-01-01"} -->
 
