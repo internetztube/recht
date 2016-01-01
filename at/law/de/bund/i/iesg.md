@@ -13,7 +13,7 @@ language_status: "official"
 # Insolvenz-Entgeltsicherungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40118090","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 1","id":"NOR40168775","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 **Voraussetzungen des Anspruches**
 § 1. (1) Anspruch auf Insolvenz-Entgelt haben Arbeitnehmer, freie Dienstnehmer im Sinne des § 4 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, Heimarbeiter und ihre Hinterbliebenen sowie ihre Rechtsnachfolger von Todes wegen (Anspruchsberechtigte) für die nach Abs. 2 gesicherten Ansprüche, wenn sie in einem Arbeitsverhältnis (freien Dienstverhältnis, Auftragsverhältnis) stehen oder gestanden sind und gemäß § 3 Abs. 1 oder Abs. 2 lit. a bis d ASVG als im Inland beschäftigt gelten (galten) und über das Vermögen des Arbeitgebers (Auftraggebers) im Inland ein Verfahren nach der Insolvenzordnung (IO), RGBl. Nr. 337/1914 eröffnet wird. Den Verfahren nach der IO (im folgenden „Insolvenzverfahren“) stehen gleich:
@@ -49,7 +49,7 @@ abgeschlossen wurde, soweit die Ansprüche über den durch Gesetz, Kollektivvert
   - 3a. für Ansprüche auf laufendes Entgelt, wenn für denselben Zeitraum Anspruch auf Kündigungsentschädigung nach Z 3 besteht, es sei denn, dass im Insolvenzverfahren die Insolvenzmasse, ansonsten der Arbeitgeber nicht in der Lage ist, das laufende Entgelt zum Teil oder zur Gänze dem Anspruchsberechtigten zu zahlen, höchstens jedoch bis zum Zeitpunkt des arbeitsrechtlich frühestmöglichen Austritts wegen Vorenthaltung des gebührenden Entgeltes;
   - 4. für Entgeltansprüche ausgenommen solche nach Abs. 4a , wenn der als Insolvenz-Entgelt begehrte Bruttobetrag im Zeitpunkt der bedungenen Zahlung den Grenzbetrag nach Maßgabe des Abs. 4 übersteigt.
   - 5. für Ansprüche nach Abs. 2, sofern auf Grund gesetzlicher Anordnung ein anderer als der Arbeitgeber (ehemaliger Arbeitgeber) zur Zahlung verpflichtet ist;
-  - 6. für Ansprüche nach dem Betriebspensionsgesetz (BPG), BGBl. Nr. 282/1990, gegenüber einer Pensionskasse im Sinne des Pensionskassengesetzes (PKG), BGBl. Nr. 281/1990 oder einem Versicherungsunternehmen im Sinne des Versicherungsaufsichtsgesetzes (VAG), BGBl. Nr. 569/1978.
+  - 6. für Ansprüche nach dem Betriebspensionsgesetz (BPG), BGBl. Nr. 282/1990, gegenüber einer Pensionskasse im Sinne des Pensionskassengesetzes (PKG), BGBl. Nr. 281/1990 oder einem Unternehmen gemäß § 1 Abs. 1 Z 1, 2, 4 oder 5 des Versicherungsaufsichtsgesetzes 2016, BGBl. I Nr. 34/2015.
 (4) Als Grenzbetrag gemäß Abs. 3 Z 4 gilt der zweifache Betrag der Höchstbeitragsgrundlage gemäß § 45 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, der
 - 1. bei Entgeltansprüchen, die nach Zeiträumen bemessen werden, mit der Anzahl der Tage des jeweiligen Entlohnungszeitraumes zu vervielfachen ist;
 - 2. bei Entgeltansprüchen, die nicht nach Zeiträumen bemessen werden, mit der Anzahl der Tage des jeweiligen Kalendervierteljahres zu vervielfachen ist, in welchem der Anspruch abzurechnen gewesen wäre.
@@ -146,7 +146,7 @@ Der jeweilige Grenzbetrag ist um die, vom Arbeitgeber bzw. der Masse auf den Ein
 auch nach dem Stichtag (§ 3 Abs. 1). Insolvenz-Entgelt gebührt im Fall des aufrechten Insolvenzverfahrens nur unter den Voraussetzungen für die Ausfallshaftung nach § 3a Abs. 4.
 
 ## § 3d
-<!-- {"label":"§ 3d","id":"NOR40099574","since":"2008-07-01","amended_by":"BGBl. I Nr. 82/2008"} -->
+<!-- {"label":"§ 3d","id":"NOR40173992","since":"2016-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
 
 **Für Betriebspensionen**
 § 3d. (1) Besteht zum Stichtag
@@ -163,7 +163,7 @@ unbeachtlich ist, ob eine Verfügung gemäß § 7 Abs. 3 Z 1 bis 3 BPG erfolgt o
 § 4. Bei Vorliegen berücksichtigungswürdiger Gründe hat die Geschäftsstelle über den Antrag auf Insolvenz-Entgelt des Anspruchsberechtigten besonders rasch zu entscheiden. Berücksichtigungswürdige Gründe liegen insbesondere vor, wenn der Anspruchsberechtigte glaubhaft macht, dass er sich in einer die Existenz gefährdenden Situation befindet und die Deckung des Lebensunterhaltes in anderer zumutbarer Weise nicht gewährleistet ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40128682","since":"2011-07-01","amended_by":"BGBl. I Nr. 39/2011"} -->
+<!-- {"label":"§ 5","id":"NOR40173993","since":"2016-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
 
 § 5. (1) Für das Verfahren nach diesem Bundesgesetz ist jene Geschäftsstelle zuständig, in deren Sprengel sich das Gericht befindet, das das Insolvenzverfahren eröffnet oder den Beschluss nach § 1 Abs. 1 Z 1 bis 6 gefasst hat:
 - 1. Geschäftsstelle Eisenstadt für die Sprengel der Landesgerichte Eisenstadt und Wiener Neustadt,
@@ -200,7 +200,7 @@ Berücksichtigungswürdige Gründe liegen insbesondere vor, wenn dem Arbeitnehme
 (8) Die Berechtigung zur Antragstellung kommt nur dem Anspruchsberechtigten zu. Werden der Anspruch auf Insolvenz-Entgelt oder die nach § 1 Abs. 2 gesicherten Ansprüche gepfändet, verpfändet oder übertragen, ist der Anspruchsberechtigte zur Antragstellung hinsichtlich des pfändbaren Teils der gesicherten Ansprüche verpflichtet. Kommt der Anspruchsberechtigte der Verpflichtung zur Antragstellung nicht innerhalb der Antragsfrist nach Abs. 1 nach, so ist der Gläubiger zur Antragstellung hinsichtlich des pfändbaren Teils der gesicherten Ansprüche berechtigt, wenn er gegen den Anspruchsberechtigten einen rechtskräftigen Exekutionstitel betreffend die Verpflichtung zur Antragstellung erwirkt hat und diesen gemeinsam mit einem den Erfordernissen des Abs. 2 entsprechenden Antrag binnen sechs Monaten nach dem Ende der Antragsfrist nach Abs. 1 vorlegt. Die Verfahrensrechte und pflichten eines antragsberechtigten Gläubigers entsprechen jener des Anspruchsberechtigten. Der Ablauf der Antragsfrist des Gläubigers ist während des Verfahrens zur Erlangung des Exekutionstitels betreffend die Verpflichtung des Anspruchsberechtigten zur Antragstellung gehemmt. Eine durch Nachsicht ermöglichte verspätete Antragstellung des betroffenen Anspruchsberechtigten ist auf jenen Teil der gesicherten Ansprüche beschränkt, der nicht bereits anderen Personen zuerkannt wurde.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40118099","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 7","id":"NOR40173994","since":"2016-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
 
 **Entscheidung und Auszahlung**
 § 7. (1) Die Geschäftsstelle ist bei der Beurteilung des Vorliegens eines gesicherten Anspruches an die hierüber ergangenen gerichtlichen Entscheidungen gebunden, die gegenüber dem Antragsteller rechtskräftig geworden sind. Diese Bindung tritt nicht ein, wenn der gerichtlichen Entscheidung kein streitiges Verfahren vorangegangen ist oder ein Anerkenntnisurteil gefällt wurde, sofern diese Gerichtsentscheidung vor weniger als sechs Monaten vor Eröffnung des Insolvenzverfahrens oder vor Erlassung eines nach § 1 Abs. 1 gleichzuhaltenden Gerichtsbeschlusses rechtskräftig geworden ist. Soweit der dritte Satz des § 6 Abs. 5 anzuwenden ist, hat die Geschäftsstelle dem Antrag ohne weitere Prüfung insoweit stattzugeben, als nach dem übersendeten Auszug (Abschrift) des Anmeldungsverzeichnisses der gesicherte Anspruch im Insolvenzverfahren festgestellt ist, es sei denn, daß die gerichtliche Feststellung auf einer nicht bindenden gerichtlichen Entscheidung im Sinne des zweiten Satzes beruht. Im übrigen sind die §§ 45 bis 55 AVG anzuwenden. Zur Ermittlung des Nettoanspruches nach § 3 Abs. 1 erster Satz ist die Geschäftsstelle berechtigt, einen Steuerberater heranzuziehen, wenn hiezu der Arbeitgeber nach § 6 Abs. 4 nicht in der Lage ist. Durch den fristgerechten Antrag (§ 6 Abs. 1) werden Verjährungs- und Verfallfristen unterbrochen.
